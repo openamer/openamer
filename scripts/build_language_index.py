@@ -249,6 +249,32 @@ def _read_raw(path: Path) -> str:
         return handle.read()
 
 
+_GENERATED_LINE = re.compile(r"^Generated \d{4}-\d{2}-\d{2} from the repository\.", re.M)
+_DATE_PLACEHOLDER = "Generated <DATE> from the repository."
+
+
+def _freeze_date(existing: str, rendered: str) -> str:
+    """Keep the committed date when nothing but the date moved.
+
+    The page states the day it was last *materially* generated. Letting that
+    date float makes ``--check`` fail at 00:00 UTC every day until someone
+    regenerates by hand -- measured 2026-11-29: the required CI check went red
+    on every open PR overnight, on a diff of one line containing today's date.
+
+    So: compare the two renderings with the date removed. Identical means the
+    only difference is the calendar, and the file is left exactly as it is.
+    """
+    old = _GENERATED_LINE.search(existing)
+    new = _GENERATED_LINE.search(rendered)
+    if not old or not new:
+        return rendered
+    if (existing[:old.start()] + _DATE_PLACEHOLDER + existing[old.end():]) == (
+        rendered[:new.start()] + _DATE_PLACEHOLDER + rendered[new.end():]
+    ):
+        return existing
+    return rendered
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true", help="fail if artifacts are stale")
@@ -256,7 +282,8 @@ def main() -> int:
 
     index = collect()
     payload = json.dumps(index, ensure_ascii=False, indent=2, sort_keys=False) + "\n"
-    markdown = render_markdown(index)
+    rendered = render_markdown(index)
+    markdown = _freeze_date(_read_raw(OUT_MD) if OUT_MD.exists() else "", rendered)
 
     if args.check:
         stale = []

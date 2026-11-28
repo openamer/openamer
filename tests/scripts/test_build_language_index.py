@@ -7,6 +7,7 @@ test fails the moment it drifts.
 """
 from __future__ import annotations
 
+import importlib.util
 import json
 import subprocess
 import sys
@@ -57,3 +58,34 @@ def test_page_lists_every_locale() -> None:
     page = PAGE.read_text(encoding="utf-8")
     for row in _index()["languages"]:
         assert f"| `{row['code']}` |" in page, row["code"]
+
+
+def _generator():
+    spec = importlib.util.spec_from_file_location("build_language_index_under_test", SCRIPT)
+    assert spec is not None and spec.loader is not None
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def test_a_new_calendar_day_alone_does_not_make_the_page_stale() -> None:
+    """The generated date must not turn a required CI check red overnight.
+
+    Measured 2026-11-29: both open PRs failed ``test_artifacts_are_up_to_date``
+    on a one-line diff that contained nothing but tomorrow's date. The page
+    states the day it was last *materially* generated, so a pure date bump
+    keeps the committed file.
+    """
+    module = _generator()
+    committed = "intro\nGenerated 2026-11-27 from the repository. RTL = x\n| a |\n"
+    rendered = committed.replace("2026-11-27", "2026-11-29")
+
+    assert module._freeze_date(committed, rendered) == committed
+
+
+def test_a_real_content_change_still_regenerates_the_page() -> None:
+    module = _generator()
+    committed = "intro\nGenerated 2026-11-27 from the repository. RTL = x\n| a |\n"
+    rendered = "intro\nGenerated 2026-11-29 from the repository. RTL = x\n| a |\n| b |\n"
+
+    assert module._freeze_date(committed, rendered) == rendered
