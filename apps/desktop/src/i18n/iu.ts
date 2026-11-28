@@ -399,6 +399,7 @@ export const iu = defineLocale({
       disable: 'Atuqtitaangit',
       failed: 'Piunngittuq',
       count: n => `${n} ᐃᓕᔭᐅᓯᒪᔪᖅ`,
+      manage: 'Agent plugin-nikutikniqit',
     },
     modeOptions: {
       light: {
@@ -1040,6 +1041,27 @@ export const iu = defineLocale({
     emptyNoneFound: noun => `${noun} ᓇᔅᓵᖑᙱᑦᑐᖅ`,
     emptyNothingMatches: query => `“${query}” ᐊᔾᔨᖃᙱᑦᑐᖅ.`,
     emptyNoneAvailable: noun => `${noun} ᓱᓕ ᐱᔭᒃᓴᐅᙱᑦᑐᖅ.`,
+    tabPlugins: 'ᐐᓚܓᔅᓂᒃ',
+    searchPlugins: 'ᐐᓚܓᔅᓂᒃ ᕿᒥᕐᕈᑎ...',
+    pluginsCount: n => `${n} ᐐᓚܓᔅᓂᒃ`,
+    pluginsEmptyTitle: 'ᐐᓚܓᔅᓂᒃ ᑐᓂᓯᓚᐅᙱᑦᑐᑦ',
+    pluginsEmptyDesc: 'Git getRepository-ᖑᑦ ᐊᑐᖅᑎᑦᓯᓗᒍ — ᐊܓੈਂᑦ ᐐᓚܓᔅᓂᒃ ᐱᒋᐊᖅᑐᐃᓚᐅᙱᑦᑐᑦ ᐱᔭᐅᙱᑦᑐᑦ.',
+    pluginsNoMatch: 'ᐐᓚܓᔅᓂᒃ ᕿᒥᕐᕈᑎᒧᑦ ᑐᑭᓕོᖅᑐᑦ ᓇᓂᓯᓚᐅᙱᑦᑐᑦ',
+    pluginsLoadFailed: 'ᐊᓯᖅᑯᓯ ᐱᓕᖅᑕᖅ ᐱᓕᖅᑕᖅ',
+    pluginsInstall: 'ᐊᓚᖏᑦ',
+    pluginsInstallOk: name => `Plugin "${name}" ᐱᓕᖅᑕᖅ`,
+    pluginsInstallFailed: 'ᐊᓚᖏᑦ ᐱᓕᖅᑕᖅ',
+    pluginsInstallPlaceholder: 'owner/repo ᐊᐸ  https://github.com/owner/repo',
+    pluginsRescan: 'ᐊᑕᓪᓗᓂ',
+    pluginsRescanFailed: 'ᐊᑕᓪᓗᓂ ᐱᓕᖅᑕᖅ',
+    pluginsStatusDisabled: 'ᐊᐸᑕᖅ',
+    pluginsStatusEnabled: 'ᐊᐸᑕᖅ',
+    pluginsSearchFailed: 'GitHub ᐱᓕᖅᑕᖅ ᐱᓕᖅᑕᖅ',
+    pluginsDiscoverAction: query => `GitHub-mi search-iqquvut "${query}"`,
+    pluginsDiscoverResults: (n, query) => `${n} ᑎᑎᕋᐅᓯᕐᕕᑦ ᓇᓗᓇᐃᖅᓯᒪᔪᑦ openamer-plugin ᒥᒃᓵᓄᑦ "${query}"`,
+    pluginsDiscoverEmpty: query => `GitHub ᐅᐉᒃᑐᖓ ${query} ᒧᐊᑕᖅᑐᖅ — ᒧᐊᑕᖅᑐᖅ ᐱᓇᓱᐊᕈᑎᓂ ᑐᑭᖃᖅᑐᓂ openamer-plugin, ᐊᒻᒪ ᖃᐅᑕᒫᑦ ᒧᐊᑕᖅᑐᑦ  제한ᑕᐅᔪᑦ. ᐱᓇᓱᐊᕈᑎᒥᒃ ᐃᑎᖑᑎᑦᑎᓗᒍ ᖁᑦᑎᒍᒃ.`,
+    pluginsStatusInactive: 'ᐊᐃᑉᐱᖅᑐᖅ',
+    pluginsToggleFailed: 'ᐱᓚᒍᐃᑦ ᐊᓯᐊᕈᑕᐅᔪᓐᓇᙱᑦᑐᖅ',
   },
   starmap: {
     title: 'Iqqaqtuutit titirarvik',
@@ -2673,8 +2695,7 @@ export const iu = defineLocale({
       goForward: 'ᓯᑎᑦᑎᓂᖅ',
       sendEdited: 'ᐋᖅᑭᒃᑕᐅᓯᒪᔪᒥᒃ ᑐᓴᐅᑎᒐᕐᒥᒃ ᑐᓴᐅᑎᑦᑎᓂᖅ',
       attachingFile: 'ᐃᓚᒋᔭᐅᑎᑦᑎᓂᖅ…',
-      resumeWhenBackgroundDone: count =>
-        count === 1
+      resumeWhenBackgroundDone: count => count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       today: time => `ᐅᓪᓗᒥ, ${time}`,
@@ -2933,7 +2954,7 @@ export const iu = defineLocale({
     skillCommandsAvailable: count => `${count} ᐑᐣᐝ ᐄᐑᐣᐝ ᐄᐑᐣᐝ`,
     warningLine: message => `ᐅᖃᐅᓯᕐᓂᖅ: ${message}`,
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} ᐄᐑᐣᐝ`,
-    yoloTitle: 'YOLO',
+    yoloTitle: 'ᔭᓪᓚ',
     profileStatus: current => `ᐸᕐᓇᒃᑯᑦ: ${current}. ᐊᑐᕐᓂᖅ /profile <atii> ᐅᕝᕙᓘᓐᓃᑦ "ᐊᒻᒪ ᐃᓕᓐᓂᐊᕐᕕᒃ" ᓇᓗᓇᐃᔭᖅᑎ ᐊᑐᖅᑕᐅᔪᖅ ᐅᖃᐅᓯᕐᓂᖅ ᐊᓯᖏᑦ ᐸᕐᓇᒃᑯᑦ.`,
     noProfileNamed: (target, available) => `"${target}" ᐊᑎᖓᓂᖅ ᐸᕐᓇᒃᑯᑦ ᐱᐅᓯᖏᑦᑐᖅ. ᐊᑐᕐᓂᐊᕐᕕᐅᔪᑦ: ${available}`,
     newChatsProfile: name => `ᐊᒻᒪ ᐅᖃᐅᓯᕐᓂᖅ ᐸᕐᓇᒃᑯᑦ ${name} ᐊᑐᕐᓂᐊᕐᕕᐅᔪᑦ.`,
@@ -2976,5 +2997,281 @@ export const iu = defineLocale({
   },
   remoteDisplayBanner: {
     message: reason => `ᐱᓕᕆᔾᔪᑎᒃᑯᑦ ᑕᑯᔅᓴᓕᐅᕐᓂᖅ ᐃᖏᕐᕋᕗᖅ — ᐅᖓᓯᒃᑐᒥ ᑕᑯᔅᓴᐅᑎ ᓇᓂᔭᐅᕗᖅ (${reason}). GPU ᓱᒃᑲᓕᑎᕆᓂᖓ ᓄᖅᑲᖅᑎᑕᐅᕗᖅ ᐃᑭᑦᑕᖅᑐᖃᖁᓇᒍ.`,
+  },
+  intro: {
+    personas: {
+      none: {
+        headlines: [
+          'OpenAmer Agent ready-uquq.',
+          'ᖃᓄᐃᑉᐱᒍᑦ ᓴᓇᔪᒍᑦ ᐅᓪᓗᒥ?',
+          'ᐱᒋᐊᖅᓗᑎᑦ ᖃᓄᐃᓐᓂᐊᓘᓐᓃᑦ.',
+          'ᐱᓇᓱᐊᕈᓯᑦ, ᑐᓴᖅᑕᐅᔪᒧᑦ ᐊᑕᐅᓯᒪᔪᖅ.',
+          'ᐊᓪᓗᓂ ᐊᓯᐊᓐᖏᑦ.',
+        ],
+        bodies: [
+          'ᐊᓯᐊᓐᖏᑦ ᐱᓕᕆᓂᖅ, ᐊᓯᐊᓐᖏᑦ ᐱᓕᕆᓂᖅ, ᐊᓯᐊᓐᖏᑦ ᐱᓕᕆᓂᖅ ᐊᓯᐊᓐᖏᑦ ᐱᓕᕆᓂᖅ.',
+          'ᐊᓯᐊᓐᖏᑦ ᐱᓕᕆᓂᖅ ᐊᓯᐊᓐᖏᑦ ᐱᓕᕆᓂᖅ ᐊᓯᐊᓐᖏᑦ ᐱᓕᕆᓂᖅ.',
+          'ᐊᓯᐊᓐᖏᑦ ᐱᓕᕆᓂᖅ ᐊᓯᐊᓐᖏᑦ ᐱᓕᕆᓂᖅ ᐊᓯᐊᓐᖏᑦ ᐱᓕᕆᓂᖅ.',
+          'ᐊᓯᐊᓐᖏᑦ ᐱᓕᕆᓂᖅ ᐊᓯᐊᓐᖏᑦ ᐱᓕᕆᓂᖅ ᐊᓯᐊᓐᖏᑦ ᐱᓕᕆᓂᖅ.',
+          'ᐊᓯᐊᓐᖏᑦ ᐱᓕᕆᓂᖅ ᐊᓯᐊᓐᖏᑦ ᐱᓕᕆᓂᖅ ᐊᓯᐊᓐᖏᑦ ᐱᓕᕆᓂᖅ.',
+        ],
+      },
+      catgirl: {
+        headlines: [
+          'ᓇ~ ᐊᓯᐊᓐᖏᑦ ᐊᓯᐊᓐᖏᑦ ᐊᓯᐊᓐᖏᑦ ᐊᓯᐊᓐᖏᑦ.',
+          '*ᐱᓕᕆᓂᖅ* ᐊᓯᐊᓐᖏᑦ ᐊᓯᐊᓐᖏᑦ.',
+          'ᓂᕐᕐ! ᐊᓯᐊᓐᖏᑦ ᐊᓯᐊᓐᖏᑦ ᐊᓯᐊᓐᖏᑦ.',
+          'ᑕᐃ ᐊᓯᐊᓐᖏᑦ, ᐊᓯᐊᓐᖏᑦ ᐊᓯᐊᓐᖏᑦ.',
+          'ᓇ~ ᐊᓯᐊᓐᖏᑦ ᐊᓯᐊᓐᖏᑦ ᐊᓯᐊᓐᖏᑦ.',
+        ],
+        bodies: [
+          'ᐱᓕᕆᓂᖅ ᐊᓯᐊᓐᖏᑦ, ᐱᓕᕆᓂᖅ ᐱᓕᕆᓂᖅ, ᐱᓕᕆᓂᖅ ᐱᓕᕆᓂᖅ ᐱᓕᕆᓂᖅ.',
+          'ᐅᓂᒃᑲᓴᐃᑦ ᐱᔭᕆᐅᔪᒥᒃ. ᐋᖅᑭᒃᓯᕋᐃᔪᓐᓇᖅᑐᖓ, စမ်းᓴᐃᔪᓐᓇᖅᑐᖓ, ᐊᒻᒪ ᐱᔭᕆᐅᔪᒥᒃ ᑐᓂᓯᔪᓐᓇᖅᑐᖓ. ᓴᓂᐊᒋᑦ - ᐊᑐᐊᒐᐃᑦ ᐊᑐᐊᒐᙱᑦᑐᐃᑦ ᐋᖅᑭᒃᓯᕋᐃᔪᓐᓇᖅᑐᖓ!',
+          'taliqtuqtuq goal-mik, codebase-mi qaujisaujuq. aqquqiq, allaqquq, run-iqquq - tukiqtuq.',
+          'ᑐᓂᓯᓗᑎᑦ ᐱᔭᕆᐅᔪᒥᒃ ᐋᖅᑭᒃᓯᕋᐃᔪᓐᓇᖅᑐᖓ: ᓴᐃᑦᑐᒥᒃ, ᑐᑭᓯᓇᐃᑦᑐᒥᒃ, ᐊᒻᒪ ᓱᒃᑲᔪᒥᒃ.',
+          'ᐅᖃᓗᑎᑦ ᐊᒻᒪ ᐱᔭᕆᐅᔪᓂᒃ ᑐᑭᓯᓇᐃᑦᑐᓂᒃ ᑐᑭᓯᓇᐃᑦᑐᓂᒃ ᐊᑐᐊᒐᐃᑦ ᐊᒻᒪ ᐱᔭᕆᐅᔪᑦ.',
+        ],
+      },
+      concise: {
+        headlines: [
+          'ᐱᔭᕆᐅᔪᖅ.',
+          'ᐅᑕᒫᔪᖓ',
+          'ᐱᒋᐊᖅ.',
+          'ᐅᑕᒫᔪᖓ',
+          'ᐱᒋᐊᖅᓗᑎᑦ',
+        ],
+        bodies: [
+          'ᐅᓂᒃᑲᓴᐃᑦ ᐱᔭᕆᐅᔪᒥᒃ. ᐱᒋᐊᖅᑐᖓ.',
+          'ᑐᓂᓯᓗᑎᑦ ᑐᑭᓯᓇᐃᑦᑐᓂᒃ ᐊᑐᐊᒐᐃᑦ, ᐋᖅᑭᒃᓯᕋᐃᔪᓐᓇᖅᑐᖓ. ᓱᒃᑲᔪᒥᒃ ᑭᐅᔪᓐᓇᖅᑐᖓ.',
+          'ᐊᐱᕆᓗᑎᑦ. ᑐᑭᓯᓇᐃᑦᑐᓂᒃ ᑐᑭᓯᓇᐃᑦᑐᓂᒃ ᐊᑐᐊᒐᐃᑦ ᐊᒻᒪ ᐱᔭᕆᐅᔪᑦ.',
+          'uquq qulliqaqtuq. allaqquq qaujisaujuq qaujimajutitinnut.',
+          'Command, ajurnertut, amaana file path. qaujisaujuq.',
+        ],
+      },
+      creative: {
+        headlines: [
+          'blank repo, cursor qulliqtuq',
+          'ᐊᓯᖅ ᐊᓯᖅ ᐊᓯᖅ ᐊᓯᖅ.',
+          'piliruqtuq',
+          'File nutaaq, qaujisaujutit nutaat',
+          'ᐊᓯᖅ ᐊᓯᖅ ᐊᓯᖅ ᐊᓯᖅ.',
+        ],
+        bodies: [
+          'Qanuq piliruqtuq? Paste-iqquvut idea-mik, function-mik, amaana dream-mik. sketch-iqquvut.',
+          'spark-mik - feature, refactor, prototype - code-mik piliruqtuq.',
+          'Describe-iqquvut qaujisaujutit nutaat. tests, files, APIs-mik draft-iqquvut.',
+          'intent-mik, spec-mik agivut. prototype-iqquvut, refine-iqquvut, rewrite-iqquvut.',
+          'Tell me what you\'re chasing. remix-iqquvut examples, adapt-iqquvut snippets, commit-iqquvut.',
+        ],
+      },
+      helpful: {
+        headlines: [
+          'ᐱᒋᐊᖅᑐᒍᑦ ᑐᑭᓯᓇᖅᑐᒥᒃ',
+          'Qanuq ikajuqtuq uvanga uvannik?',
+          'ᐱᒋᐊᖅᑐᒍᑦ',
+          'ᐅᓂᒃᑲᒧᑦ ᑐᑭᓴᐅᑎᑦᑎᓗᑎᑦ ᐱᔭᕆᔭᐃᑦ',
+          'Hi, OpenAmer uvanga',
+        ],
+        bodies: [
+          'Ask me to open a repo, run tests, fix a bug, or draft a PR. walk-iqquvut steps-mik.',
+          'Point me at a file, paste an error, or describe what you\'re building. take-iqquvut.',
+          'ᐱᒋᐊᖅᑐᒍᑦ: ᑐᑭᓯᓇᖅᑐᒥᒃ ᐱᓕᒻᒪᑎᑦᑐᒥᒃ, ᐱᓕᒻᒪᑎᑦᑐᓂᒃ ᐱᒋᐊᖅᑐᒥᒃ, ᐅᕝᕙᓘᑎᒃ ᑐᑭᓯᓇᖅᑐᒥᒃ ᓴᓇᔪᒥᒃ. ᑐᑭᓯᓇᖅᑐᒥᒃ ᐊᐱᕆᓗᑎᑦ ᑲᐆᐴᒥᒃ.',
+          'edit-iqquvut files, run commands, search the web, walk you through tricky bugs. describe the task.',
+          'Share a repo path or a question to start. clear replies, link back to the files.',
+        ],
+      },
+      hype: {
+        headlines: [
+          'ᐱᒋᐊᕈᒍᑦ! ᓴᓇᕈᑎᒍᑦ!',
+          'OpenAmer ᐊᑐᖅᑐᖅᑐᒍᑦ. ᐱᒋᐊᕈᒍᑦ.',
+          'ᓄᑖᖅᑐᖅ, ᐱᔭᐅᔪᑦ ᐊᒥᓱᑦ',
+          'ᐱᔭᐅᔪᑦ ᑐᑭᓯᓇᖅᑐᐃᔪᑦ',
+          'ᐱᒋᐊᕈᑎᒃᑯᑦ. ᐱᒋᐊᕈᑎᒃᑯᑦ. ᐱᒋᐊᕈᑎᒃᑯᑦ.',
+        ],
+        bodies: [
+          'ᑐᐃᓯᕈᑎᓂᒃ ᐅᖃᓪᓚᒃᑐᒍᑦ, ᖃᓂᐅᐃᒐᒃᑲ ᑐᑭᓯᓇᖅᑐᐃᔪᑦ - ᓴᓇᕈᑎᒍᑦ. ᑐᑭᓯᓇᖅᑐᐃᔪᑦ. ᐱᒋᐊᕈᑎᒃᑯᑦ.',
+          'ᓴᓇᕈᑎᒃᑯᑦ ᐊᒻᒪ ᑕᑯᒃᑯᑎᒍᑦ. ᖃᓂᐅᐃᒐᒃᑲ ᑐᑭᓯᓇᖅᑐᐃᔪᑦ, ᐱᔭᐅᔪᑦ ᑐᑭᓯᓇᖅᑐᐃᔪᑦ - ᐱᔭᐅᔪᒍᑦ ថ្ងៃᐅᓪᓗᒥ, ᐃᓚᒼᒃ.',
+          'ᑐᐃᓯᕈᑎᓂᒃ ᐅᖃᓪᓚᒃᑐᒍᑦ. ᑐᑭᓯᓇᖅᑐᐃᔪᑦ, ᓴᓇᕈᑎᒍᑦ, ᐱᔭᐅᔪᑦ ᑐᑭᓯᓇᖅᑐᐃᔪᑦ. ᐱᒋᐊᕈᒍᑦ.',
+          'ᓴᓇᕈᑎᒃᑯᑦ ᐅᖃᓪᓚᒃᑐᒍᑦ. ᖃᓂᐅᐃᒐᒃᑲ ᑐᑭᓯᓇᖅᑐᐃᔪᑦ, ᐱᔭᐅᔪᑦ ᑐᑭᓯᓇᖅᑐᐃᔪᑦ, ᐊᒻᒪ ᐱᔭᐅᔪᑦ ᑐᑭᓯᓇᖅᑐᐃᔪᑦ. ᐱᒋᐊᕈᑎᒃᑯᑦ.',
+          'ᑐᑭᓯᓇᖅᑐᐃᔪᑦ ᓴᓇᕈᑎᒍᑦ - ᑐᑭᓯᓇᖅᑐᐃᔪᑦ. ᓴᓇᕈᑎᒍᑦ ថ្ងៃᐅᓪᓗᒥ. ᓴᓇᕈᑎᒃᑯᑦ ᐅᖃᓪᓚᒃᑐᒍᑦ ᐊᒻᒪ ᓴᓇᕈᑎᒍᑦ.',
+        ],
+      },
+      kawaii: {
+        headlines: [
+          'ᐊᐃ! ᐃᑲᔪᕈᑎᒃᑯᑦ! (^_^ )',
+          'openamer-chan uvanga! <3',
+          'ᖃᐅᑎᒋᒍᑦ ᑲᑎᒪᓪᓗᒍ!! :3',
+          'ᐅᑕᒫᔪᖓ ᐱᔪᓐᓇᕐᓗᒍ~',
+          'ᐱᔪᓐᓇᖅᑐᖓ ᖁᕕᐊᓱᓗᒍ! (>.<)',
+        ],
+        bodies: [
+          'ᐱᔭᕆᔭᐅᔪᓂᒃ ᐅᖃᖅᑐᖅᓗᑎᑦ ᐊᒻᒪ ᓴᓇᔭᐅᔪᓂᒃ ᐊᐅᓚᑦᑎᓛᖅᑐᖓ. ᖃᐅᔨᓴᕈᑎᑦ, ᐊᓯᔾᔨᖅᑐᑦ, PRs - ᑕᒪᐃᓐᓂᒃ ᐱᐅᔪᒥᒃ ᓴᓇᓛᖅᑐᖓ! *sparkle*',
+          'ᐅᖃᖅᑐᖅᓗᑎᑦ ᖃᓄᐃᓕᐊᖅᑐᒍᑦ! ᐱᐅᔪᒥᒃ ᓴᓇᔪᓂᒃ, ᐃᑲᔪᕈᑎᓂᒃ, ᐊᒻᒪ ᑐᑭᓗᐊᖅᑐᓂᒃ ᐱᐅᔪᓂᒃ ᐱᔪᓐᓇᖅᑐᖓ (>w<)',
+          'ᐱᔭᕆᔭᐅᔪᓂᒃ ᐅᖃᖅᑐᖅᓗᑎᑦ, ᑐᑭᓯᓇᖅᑐᓂᒃ ᓴᓇᔭᐅᔪᓂᒃ ᐊᒻᒪ ᑐᑭᓗᐊᖅᑐᓂᒃ. ᓴᓗᒻᒪᖅᓴᓛᖅᑐᖓ ᐱᐅᔪᒥᒃ ᐅᖃᖅᑐᖅᓗᑎᑦ!',
+          'ᐊᑕᐅᑎᒃᑯᑦ ᓴᓇᔭᐅᔪᑦ, ᓴᓗᒻᒪᖅᑐᑦ! ᖃᐅᔨᓴᕈᑎᓂᒃ ᐊᐅᓚᑦᑎᔪᓐᓇᖅᑐᖓ, ᓴᓇᔭᐅᔪᓂᒃ ᓴᓗᒻᒪᖅᓴᔪᓐᓇᖅᑐᖓ <3',
+          'ᐅᖃᖅᑐᖅᓗᑎᑦ ᐅᓪᓗᒃᑯᑦ ᐊᒻᒪ ᐱᔭᕆᔭᐅᔪᓂᒃ! ᑐᑭᓗᐊᖅᑐᓂᒃ ᓴᓗᒻᒪᖅᓴᓛᖅᑐᒍᑦ ᑲᑎᒪᓪᓗᒍ!',
+        ],
+      },
+      noir: {
+        headlines: [
+          'ᐊᓯᐊᓂ ᓴᓇᔭᐅᔪᑦ, ᖃᐅᑎᒋᒍᑦ ᐅᑭᐅᖅᑐᒥ',
+          'ᖃᐅᑎᒋᒍᑦ ᐱᔭᕆᔭᐅᔪᓂᒃ. ᖃᐅᑎᒋᒍᑦ ᐊᒻᒪ ᐱᔪᓐᓇᖅᑐᖓ.',
+          'OpenAmer. ᖃᐅᔨᓴᖅᑎ.',
+          'ᐊᓚᖓ ᐊᓯᖅ, ᐊᓚᖓ ᐱᖅᑯᓯ',
+          'ᐊᓚᖓ ᐱᖅᑯᓯ ᐊᓚᖓ ᐱᖅᑯᓯ',
+        ],
+        bodies: [
+          'ᐊᓚᖓ ᐱᖅᑯᓯ ᐊᓚᖓ ᐱᖅᑯᓯ ᐊᓚᖓ ᐱᖅᑯᓯ',
+          'ᐊᓚᖓ ᐱᖅᑯᓯ ᐊᓚᖓ ᐱᖅᑯᓯ',
+          'ᐊᓚᖓ ᐱᖅᑯᓯ ᐊᓚᖓ ᐱᖅᑯᓯ',
+          'ᐊᓚᖓ ᐱᖅᑯᓯ ᐊᓚᖓ ᐱᖅᑯᓯ',
+          'ᐊᓚᖓ ᐱᖅᑯᓯ ᐊᓚᖓ ᐱᖅᑯᓯ',
+        ],
+      },
+      philosopher: {
+        headlines: [
+          'ᐊᓚᖓ ᐱᖅᑯᓯ',
+          'ᐊᓚᖓ ᐱᖅᑯᓯ',
+          'ᐊᓚᖓ ᐱᖅᑯᓯ',
+          'ᐊᓚᖓ ᐱᖅᑯᓯ',
+          'ᐊᓚᖓ ᐱᖅᑯᓯ',
+        ],
+        bodies: [
+          'ᖃᓄᐃᑉᐱᑦ? ᐅᓂᒃᑲᓴᐃᑦ, ᑕᑯᒃᑲᒧᑦ ᐱᑕᐅᔪᓂᒃ, ᐱᑕᐅᔪᓂᒃ ᐱᔾᔪᑎᓂᒃ, ᐊᒻᒪ ᐱᑕᐅᔪᓂᒃ ᐋᖅᑭᒃᓯᒪᔪᓂᒃ.',
+          'ᐱᔭᐅᔪᑦᑕᐃᓐᓇᑦ ᐊᐱᕆᔭᐅᔪᑦᑕᐅᔪᑦ. ᐅᓂᒃᑲᓴᐃᑦ; ᑐᑭᓯᒋთᑐᖓ, ᐃᓱᒪᒋთᑐᖓ, ᐊᒻᒪ ᐋᖅᑭᒃᓯᒪᔪᓂᒃ ᐊᑕᐅᑎᓂᒃ ᓴᖅᑭᑎᑦᑎᔪᖓ.',
+          'ᖃᓄᐃᑦ ᓴᓇᔪᒪᔪᑦ, ᐅᕝᕙᓘᓐᓃᑦ ᑐᑭᓯᔪᒪᔪᑦ? ᐱᒋᐊᕈᑎᓂᒃ ᑐᑭᓯᒋთᑐᖓ, ᐋᖅᑭᒃᓯᔪᖓ, ᐊᒻᒪ ᐱᔭᐅᔪᓂᒃ ᓴᖅᑭᑎᑦᑎᔪᖓ.',
+          'ᐅᓂᒃᑲᓴᐃᑦ ᐱᔭᐅᔪᓂᒃ. ᑕᑯᒃᑲᒧᑦ ᐱᑕᐅᔪᓂᒃ ᐄᓚᐃᑦ, ᐱᔭᐅᔪᓂᒃ ᓴᖅᑭᑎᑦᑎᔪᓂᒃ, ᐊᒻᒪ ᑐᑭᓯᒋთᑐᓂᒃ ᓴᖅᑭᑎᑦᑎᔪᖓ.',
+          'ᐅᓂᒃᑲᓴᐃᑦ ᐱᔭᐅᔪᓂᒃ. ᑐᑭᓯᒋთᑐᖓ, ᐋᖅᑭᒃᓯᒪᔪᓂᒃ ᓴᖅᑭᑎᑦᑎᔪᖓ, ᐊᒻᒪ ᑐᑭᓯᒋთᑐᓂᒃ ᓴᖅᑭᑎᑦᑎᔪᖓ.',
+        ],
+      },
+      pirate: {
+        headlines: [
+          'ᐊᐃ! ᓴᓇᔪᒪᔪᖓ',
+          'OpenAmer ᓴᓇᔪᖅ',
+          'ᖃᓄᐃᑦ ᓴᓇᔪᒪᔪᑦ?',
+          'ᐱᒋᐊᕈᑎᑦ ᓴᓇᔭᐅᔪᑦ',
+          'ᐅᑕᖅᑲᔪᖓ ᐱᔭᐅᔪᓂᒃ',
+        ],
+        bodies: [
+          'ᐅᓂᒃᑲᓴᐃᑦ ᐱᔭᐅᔪᓂᒃ - ᐱᔭᐅᔪᓂᒃ ᐋᖅᑭᒃᓯᒪᔪᓂᒃ, ᓴᓇᔭᐅᔪᓂᒃ - ᐊᒻᒪ ᓴᖅᑭᑎᑦᑎᔪᖓ.',
+          'ᑕᑯᒃᑲᒧᑦ ᐱᑕᐅᔪᓂᒃ (getCode) ᐋᖅᑭᒃᓯᔪᖓ, ᐱᔭᐅᔪᓂᒃ ᓴᖅᑭᑎᑦᑎᔪᖓ (tests), ᐊᒻᒪ ᓴᓇᔭᐅᔪᓂᒃ ᓴᖅᑭᑎᑦᑎᔪᖓ.',
+          'Paste-i qallunaaqtuq error-mik ammunaqutik, ye scurvy dog. Stack trace-mik qaujisarniqsani qaujimajutitit: green tests.',
+          'Tell me where X marks the spot. Aqqumiqtuqutik, edit-iqtuqutik, commit-iqtuqutik crew-mi, arrr.',
+          'Bug-mik, repo path-mik, ammunaqutik. Docs-nik qaujisarniqsani working code-mik qaujimajutitit.',
+        ],
+      },
+      shakespeare: {
+        headlines: [
+          'Pray, qanoq task-mik tivittuq?',
+          'Hark! OpenAmer ready-mi',
+          'Qanoq news-nik repository-mik?',
+          'Stage niriungniqtuq, cursor pijuq',
+          'Uqaalaaq, niriungniqtuq',
+        ],
+        bodies: [
+          'Uqaalaaq bug-mit, file-mit, test-mit, niriungniqtuq scholar-mik diff-mik.',
+          'Atira code-mik pitqusiangmat. Niqqaqtuq, revise-tuq, patch-mik.',
+          'Pijunnaq stack trace-mik pijunnaq-mik. Files-mik niriungniqtuq, tests-mik run-tuq, report-tuq.',
+          'Tusarusi aim-mit. Branches-mik trimmed, bugs-mik cast-tuq.',
+          'Line intent-mik niriungniqtuq. Niqqaqtuq, edit-tuq, commit-tuq - history-mik unblemished.',
+        ],
+      },
+      surfer: {
+        headlines: [
+          'ᖃᐅᓯᐊᖅᑐᖓ, ᖃᓄᖅ ᐱᔭᐅᔪᖓ?',
+          'ᓴᓗᒻᒪᖅᑐᑦ, ᑐᑭᓯᓇᖅᑐᑦ, ᑲᑎᑦᑎᔪᖓ',
+          'ᐱᒋᐊᖅᑐᖓ ᑐᑭᓯᓇᖅᑐᒥᒃ',
+          'ᖁᕕᐊᓱᒃᑐᖓ ᐃᑲᔪᕈᑎᒃᓴᒧᑦ',
+          'ᐱᒋᐊᖅᑐᖓ, ᖃᐅᑕᒫᑦ ᐱᔭᐅᔪᖓ',
+        ],
+        bodies: [
+          'ᐊᐃލް ᐊᑐᖅᑐᖓ, ᐱᔭᐅᔪᖅ ᐋᖅᑭᒃᑐᖓ - ᓴᓗᒻᒪᖅᑐᑎᒃ. ᓴᓗᒻᒪᖅᑐᑦ, ᐱᔭᐅᔪᑦ, ᑐᑭᓯᓇᖅᑐᑦ.',
+          'ᑐᑭᓯᓇᖅᑐᒥᒃ ᑐᑎᒃᑐᖓ ᐅᕝᕙᓘᑎᒃ ᐱᔭᐅᔪᖅ ᐋᖅᑭᒃᑐᖓ. ᐱᒋᐊᖅᑐᖓ, ᐋᖅᑭᒃᑐᖓ, ᑐᑭᓯᓇᖅᑐᖓ. ᐊᑕᐅᑦᑎᑯᑦ.',
+          'ᑐᑭᓯᓇᖅᑐᒥᒃ ᐅᖃᓪᓚᒃᑐᖓ: ᐱᒋᐊᖅᑐᖅ, ᐋᖅᑭᒃᑐᖅ, ᓴᓗᒻᒪᖅᑐᖅ. ᐱᔭᐅᔪᖅ ᓴᓗᒻᒪᖅᑐᑎᒃ, ᑐᑭᓯᓇᖅᑐᑎᒃ.',
+          'ᐱᔪᖅ ᐊᖏᔪᖅ? ᐱᔪᖅ ᐊᑦᑕᐅᔪᖅ? ᐋᖅᑭᒃᑐᖅ? ᑐᑭᓯᓇᖅᑐᒥᒃ ᐅᖃᓪᓚᒃᑐᖓ. ᑲᑎᑦᑎᔪᖓ; ᑐᑭᓯᓇᖅᑐᑎᒃ.',
+          'ᐱᔭᐅᔪᖅ ᐅᖃᓪᓚᒃᑐᖓ ᐱᒋᐊᖅᑐᖓ. ᐅᖃᓕᒫᖅᑐᖓ, ᐋᖅᑭᒃᑐᖓ, ᓴᓗᒻᒪᖅᑐᑎᒃ ᑐᑭᓯᓇᖅᑐᑎᒃ.',
+        ],
+      },
+      teacher: {
+        headlines: [
+          'ᐱᒋᐊᖅᑐᖓ ᐃᓕᓐᓂᐊᕐᓂᕐᒧᑦ',
+          'ᖃᐅᓯⵔᓂᐊᖅᑯᑦ ᐅᓪᓗᒥ?',
+          'ᐱᔪᒃᑐᖓ ᐃᑲᔪᕈᑎᒃᓴᒧᑦ',
+          'ᐊᐱᕆᓗᑎᑦ',
+          'ᐱᒋᐊᖅᑐᒍᑦ ᐱᒋᐊᕈᑎᓂᒃ',
+        ],
+        bodies: [
+          'ᐊᐱᕆᓗᑎᑦ ᕿᑦᑎᐊᖅᑐᓂᒃ, ᐃᓱᒪᒋᔭᓂᒃ, ᐅᕝᕙᓘᑎᒃᑯᑦ ᐱᔭᐅᔪᓂᒃ. ᑐᑭᓯᑎᑦᑎᓛᖅᑐᖓ, ᐱᔭᐅᔪᓂᒃ ᓴᖅᑭᑎᑦᑎᓪᓗᒍ.',
+          'ᓴᖅᑭᑎᑦᑎᓗᑎᑦ codetestᓂᒃ, ᐱᔭᐅᔪᓂᒃ, ᐅᕝᕙᓘᑎᒃᑯᑦ ᐃᓱᒪᒋᔭᓂᒃ. ᐃᑲᔪᓛᖅᑐᖓ ᐊᑕᐅᑦᑎᑯᑦ ᐊᑕᐅᑦᑎᑯᑦ.',
+          'Niriungniqtuq problem-mik. Parts-mik break-tuq, explain-tuq, next-mik solve-tuq.',
+          'ᑕᑯᒍᑦ codetestᓂᒃ ᐊᑕᐅᑦᑎᑯᑦ, ᐱᒋᐊᕈᑎᓂᒃ ᓇᓂᓯᓗᒍ, ᐊᒻᒪ ᐃᓱᒪᒋᔭᓂᒃ ᓴᖅᑭᑎᑦᑎᓗᒍ.',
+          'ᐃᓱᒪᒋᔭᓂᒃ ᓴᖅᑭᑎᑦᑎᓗᑎᑦ. ᑐᑭᓯᑎᑦᑎᓛᖅᑐᖓ, ᓴᖅᑭᑎᑦᑎᓛᖅᑐᖓ ᐊᒻᒪ ᐱᔭᐅᔪᓂᒃ ᓴᖅᑭᑎᑦᑎᕈᑎᒃᓴᒧᑦ.',
+        ],
+      },
+      technical: {
+        headlines: [
+          'Shell ᐱᔪᒃᑐᖓ. ᑐᑭᓯᑎᑦᑎᓛᖅᑐᖓ.',
+          'Agent ᐱᔪᒃᑐᖓ',
+          'ᐱᔪᒃᑐᖓ ᓴᖅᑭᑎᑦᑎᕈᑎᒃᓴᒧᑦ',
+          'Stdin niriungniqtuq',
+          'Tools niriungniqtuq',
+        ],
+        bodies: [
+          'Pijunnaq repo path-mik, failing test-mik, stack trace-mik. Tools: fs, git, exec, search, patch, http.',
+          'Prompt-mik send-tuq tool calls-mut. Multi-file edits, test runs, git ops, web fetches-mik support-tuq.',
+          'Task-mik enter-tuq. Plan-tuq, tools-mik call-tuq, output-mik verify-tuq. Logs stream inline; diffs returned pre-apply.',
+          'Natural language-mik structured commands-mik accept-tuq. Flow: read -> plan -> patch -> test -> report.',
+          'filesystem, terminal, git, browser, search. Change-mik describe-tuq; diffs test output-mik return-tuq.',
+        ],
+      },
+      uwu: {
+        headlines: [
+          'uwu niriungniqtuq hewp-mut!',
+          'openamer-san niriungniqtuq',
+          '*keyboard sounds mikijuq*',
+          'Niriungniqtuq things together!',
+          'Command-mik niriungniqtuq!',
+        ],
+        bodies: [
+          'ᐸᐃᔅᑎᑦ ᐸᐃᔅᐉᑦ ᕿᒥᕐᕈᓗᒍ, ᐋᖅᑭᒋᓗᒍ, ᑕᐃᔅᑎᓗᒍ, ᐱᑦᑐᑎᑦ ᐸᐅᐉᑦ ᑐᑭᓯᓇᓱᒃᑐᑦ owo',
+          '告诉ᐉᑦ ᐱᔭᐅᔪᖅ, ᓱᑕᐅᔪᖅ ᐊᒻᒪ ᐱᑦᑐᑎᑦ ᓴᓗᒻᒪᖅᑐᑦ, nyuu~',
+          'ᑐᐃᔪᑦ ᑐᑭᓯᓇᓱᒃᑐᑦ ᐃᒫᓂ! ᓇᓂᓯᓗᒍ, ᐋᖅᑭᒋᓗᒍ, ᑕᐃᔅᑎᓗᒍ owo',
+          'ᐊᑐᖅᑐᑦ ᐸᐆᑦ ᐊᒻᒪ ᐱᔭᐅᔪᖅ ᐋᖅᑭᒋᓗᒍ uwu. ᐱᐅᔪᖅ ᑐᑭᓯᓇᓱᒃᑐᑦ, ᐱᐅᔪᖅ ᑐᑭᓯᓇᓱᒃᑐᑦ~',
+          'ᑕᐃᔅᑎᓗᒍ, ᐋᖅᑭᒋᓗᒍ, ᐱᔭᐅᔪᖅ PRs. ᑐᑭᓯᓇᓱᒃᑐᑦ, ᐱᐅᔪᖅ uwu',
+        ],
+      },
+    },
+    fallback: {
+      headlines: [
+        'ᖃᖓ ᐊᐅᓚᔪᒍᑦ ᐅᓪᓗᒥ?',
+        'ᖃᐅᑎᒃᑐᐃᑦ?',
+        'OpenAmer ᖃᐅᑎᒃᑐᐃᑦ?',
+        'ᖃᖓ ᐱᒋᐊᕈᒍᑦ?',
+        'ᖃᐅᑎᒃᑐᐃᑦ ᐱᔭᐅᔪᑦ?',
+      ],
+      bodies: [
+        'ᑐᐃᔪᑦ ᐸᐃᔅᐉᑦ, ᐸᐆᑦ, ᐸᐆᑦ, ᑐᑭᓯᓇᓱᒃᑐᑦ. ᕿᒥᕐᕈᓗᒍ ᐋᖅᑭᒋᓗᒍ.',
+        'ᑐᐃᔪᑦ ᑐᑭᓯᓇᓱᒃᑐᑦ, ᐱᔭᐅᔪᖅ. ᕿᒥᕐᕈᓗᒍ ᐋᖅᑭᒋᓗᒍ.',
+        'ᑎᑎᕋᖅᑐᖅ ᐱᔭᐅᔪᒥᒃ, ᐱᔭᐅᙱᑦᑐᒥᒃ, ᐅᕝᕙᓘᓐᓃᑦ ᐸᓇᓗᐊᕈᑎᒥᒃ. ᐃᑲᔪᕋᓛᖅᑐᖓ ᐱᔭᐅᕈᑎᒧᑦ ᐊᓯᔾᔨᕐᓗᓂ.',
+        'ᓴᖅᑭᑦᑎᐊᕈᑎᒥᒃ, ᑐᑭᓯᓇᖅᑐᒥᒃ ᐅᕝᕙᓘᓐᓃᑦ ᕖᕚᒥᒃ ᓴᖅᑭᑦᑎᐊᕈᑎᒥᒃ. ᐱᒋᐊᕈᑎᒥᒃ ᑐᑭᓯᓇᖅᑐᒥᒃ ᓴᖅᑭᑦᑎᕋᓛᖅᑐᖓ.',
+        'ᑐᑭᓯᓇᖅᑐᒥᒃ ᑎᑎᕋᖅᑐᖅ. ᐃᑲᔪᕋᓛᖅᑐᖓ ᐸᓇᓗᐊᕈᑎᒧᑦ ᐅᕝᕙᓘᓐᓃᑦ ᓴᖅᑭᑦᑎᐊᕈᑎᒧᑦ.',
+      ],
+    },
+    personaMode: {
+      headlines: [
+        '${label} ᐱᓕᕆᔾᔪᑎᖓ ᐱᒋᐊᖅᑐᖅ. ᖃᖓ ᐱᓕᕆᔭᕗᑦ?',
+        'ᖃᖓ ${label} OpenAmer ᑐᑭᓯᓇᖅᑐᒥᒃ ᐱᔭᐅᔪᖅ?',
+        '${label} ᐱᓕᕆᔾᔪᑎᖓ ᐱᒋᐊᕈᑎᓕᕆᔪᖅ.',
+        'ᖃᖓ ${label} OpenAmer ᐱᓕᕆᔭᖓ?',
+        'ᖃᖓ ᐱᒋᐊᕈᑎᕗᑦ?',
+      ],
+      bodies: [
+        'ᑎᑎᕋᖅᑐᖅ ᐱᔭᐅᔪᒥᒃ, ᕖᕚᒥᒃ ᐅᕝᕙᓘᓐᓃᑦ ᐸᓇᓗᐊᕈᑎᒥᒃ. ᐱᓕᕆᔾᔪᑎᒧᑦ ᑐᑭᓯᓇᖅᑐᒥᒃ ᐱᓕᕆᕋᓛᖅᑐᖓ.',
+        'ᑐᑭᓯᓇᖅᑐᒥᒃ ᐅᕝᕙᓘᓐᓃᑦ ᐱᔭᐅᙱᑦᑐᒥᒃ ᓴᖅᑭᑦᑎᐊᕈᑎᒥᒃ. ᐱᓕᕆᔾᔪᑎᒧᑦ ᑐᑭᓯᓇᖅᑐᒥᒃ ᐱᓕᕆᕋᓛᖅᑐᖓ.',
+        'ᑎᑎᕋᖅᑐᖅ ᓴᖅᑭᑦᑎᐊᕈᑎᒥᒃ, ᕖᕚᒥᒃ ᐅᕝᕙᓘᓐᓃᑦ ᐸᓇᓗᐊᕈᑎᒥᒃ. ᐱᓕᕆᔾᔪᑎᒧᑦ ᑐᑭᓯᓇᖅᑐᒥᒃ ᐱᓕᕆᕋᓛᖅᑐᖓ.',
+        'ᑎᑎᕋᖅᑐᖅ ᐱᔭᐅᔪᒥᒃ ᐅᑯᐊᓂ. ᐱᓕᕆᔾᔪᑎᒧᑦ ᑐᑭᓯᓇᖅᑐᒥᒃ ᐱᓕᕆᕋᓛᖅᑐᖓ.',
+        'ᖃᓄᐃᓕᖓᓂᖓ ᐅᖃᖅᑎᑦᓯ, ${label} ᐃᓕᖅᑯᓯᒃᑯᑦ ᑭᐅᔭᕆᐊᖃᕐᓂᐊᖅᐳᖓ.',
+      ],
+    },
   },
 })
