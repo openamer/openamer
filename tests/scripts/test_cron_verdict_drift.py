@@ -50,13 +50,13 @@ def write_history(path: Path, rows: list[dict]) -> None:
                 f"id{index}",
                 row["job_id"],
                 "builtin",
-                None,
-                None,
-                None,
+                None,                   # process_id
+                row.get("pid"),         # pid
+                None,                   # process_started_at
                 row["status"],
-                row.get("at"),
-                row.get("at"),
-                row.get("at"),
+                row.get("at"),          # claimed_at
+                row.get("at"),          # started_at
+                row.get("at"),          # finished_at
                 row.get("error"),
             ),
         )
@@ -64,22 +64,30 @@ def write_history(path: Path, rows: list[dict]) -> None:
     connection.close()
 
 
+NOW = datetime(2026, 11, 24, 23, 0, tzinfo=timezone.utc)
+
+
 def job(**overrides) -> dict:
+    """Defaults are anchored to NOW, never to the wall clock.
+
+    Measured 2026-11-29: the fixture used datetime.now() while every test pins
+    NOW to a fixed instant. Once the wall clock moved five days past NOW, each
+    default created_at landed *after* NOW, the "first tick has not arrived"
+    exclusion swallowed the job, and a green checker went red -- the test was
+    measuring the calendar, not the code.
+    """
     base = {
         "id": "job1",
         "name": "Test Job",
         "enabled": True,
         "last_status": "ok",
         "schedule": {"kind": "interval", "minutes": 30},
-        "created_at": (datetime.now(timezone.utc) - timedelta(days=3)).isoformat(),
-        "last_run_at": (datetime.now(timezone.utc) - timedelta(minutes=10)).isoformat(),
-        "next_run_at": (datetime.now(timezone.utc) + timedelta(minutes=20)).isoformat(),
+        "created_at": (NOW - timedelta(days=3)).isoformat(),
+        "last_run_at": (NOW - timedelta(minutes=10)).isoformat(),
+        "next_run_at": (NOW + timedelta(minutes=20)).isoformat(),
     }
     base.update(overrides)
     return base
-
-
-NOW = datetime(2026, 11, 24, 23, 0, tzinfo=timezone.utc)
 
 
 def test_agreement_produces_no_finding(checker):
@@ -124,6 +132,43 @@ def test_running_slot_past_its_grace_becomes_hung(checker):
     found = checker.findings(now=NOW)
 
     assert [item["check"] for item in found] == ["HUNG"]
+
+
+def test_claimed_slot_is_not_a_contradiction(checker):
+    """Claimed = the dispatcher took the job but has not started it. Measured
+    2026-11-26: five jobs flagged one second after being claimed."""
+    write_board(checker.JOBS, [job(last_status="ok")])
+    write_history(checker.EXECUTIONS, [{"job_id": "job1", "status": "claimed", "at": (NOW - timedelta(seconds=1)).isoformat()}])
+
+    assert checker.findings(now=NOW) == []
+
+
+def test_scheduler_exit_is_an_interruption_not_a_lie(checker):
+    """A run whose owner exited with the scheduler has no verdict to fix."""
+    message = "Scheduler restarted after this execution's owner exited before a durable terminal state"
+    write_board(checker.JOBS, [job(last_status="ok")])
+    write_history(checker.EXECUTIONS, [{"job_id": "job1", "status": "unknown",
+                                        "at": (NOW - timedelta(minutes=5)).isoformat(),
+                                        "error": message}])
+
+    found = checker.findings(now=NOW)
+
+    assert [item["check"] for item in found] == ["INTERRUPTED"]
+    assert found[0]["explained"] is True
+
+
+def test_running_row_whose_process_is_gone_is_a_zombie(checker):
+    """Measured 2026-11-26: a run stays 'running' after its process is gone.
+    The row outlives the process, and the board says nothing for an hour."""
+    write_board(checker.JOBS, [job(last_status="ok")])
+    write_history(checker.EXECUTIONS, [{"job_id": "job1", "status": "running",
+                                        "at": (NOW - timedelta(minutes=2)).isoformat(),
+                                        "pid": 999999}])
+
+    found = checker.findings(now=NOW)
+
+    assert [item["check"] for item in found] == ["ZOMBIE"]
+    assert "999999" in found[0]["detail"]
 
 
 def test_job_whose_first_tick_has_not_arrived_is_silent(checker):
