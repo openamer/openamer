@@ -171,6 +171,47 @@ def test_running_row_whose_process_is_gone_is_a_zombie(checker):
     assert "999999" in found[0]["detail"]
 
 
+def test_posix_probe_uses_a_signal_not_tasklist(checker, monkeypatch):
+    """The Linux CI runner has no tasklist.
+
+    Measured 2026-11-29: the first version of _pid_alive shelled out to tasklist
+    unconditionally. On the Linux runner the call raised, every pid looked
+    unmeasurable, `gone` was False, and this zombie finding silently vanished --
+    the suite caught it but only on a runner, not on the Windows host where it
+    was written. Pin both platform paths.
+    """
+    monkeypatch.setattr(checker.os, "name", "posix")
+    seen = {}
+
+    def fake_kill(pid, sig):
+        seen["pid"], seen["sig"] = pid, sig
+        raise ProcessLookupError
+
+    monkeypatch.setattr(checker.os, "kill", fake_kill)
+
+    assert checker._pid_alive(999999) is False
+    assert seen == {"pid": 999999, "sig": 0}
+
+
+def test_posix_alive_pid_is_true(checker, monkeypatch):
+    monkeypatch.setattr(checker.os, "name", "posix")
+    monkeypatch.setattr(checker.os, "kill", lambda pid, sig: None)
+
+    assert checker._pid_alive(4321) is True
+
+
+def test_posix_foreign_process_counts_as_alive(checker, monkeypatch):
+    """EPERM means the pid exists and belongs to someone else -- not dead."""
+    monkeypatch.setattr(checker.os, "name", "posix")
+
+    def deny(pid, sig):
+        raise PermissionError
+
+    monkeypatch.setattr(checker.os, "kill", deny)
+
+    assert checker._pid_alive(4321) is True
+
+
 def test_job_whose_first_tick_has_not_arrived_is_silent(checker):
     write_board(
         checker.JOBS,

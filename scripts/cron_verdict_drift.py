@@ -104,9 +104,16 @@ def load_jobs() -> list[dict]:
 def _pid_alive(pid) -> bool | None:
     """True/False for a live/dead pid, None when it cannot be measured.
 
-    tasklist, decoded with errors="replace": on this host a strict utf-8 read
-    raises inside the reader thread and every pid then looks dead (the same
-    defect that made the gateway watchdog see "no state" on a healthy gateway).
+    Two platform paths, on purpose. On Windows ``tasklist`` decoded with
+    errors="replace": a strict utf-8 read raises inside the reader thread and
+    every pid then looks dead (the same defect that made the gateway watchdog
+    see "no state" on a healthy gateway). On POSIX ``os.kill(pid, 0)`` is the
+    portable probe -- signal 0 runs the permission and existence checks without
+    sending anything.
+
+    Measured 2026-11-29: the Windows-only version returned None on the Linux CI
+    runner, so ``gone`` was False for every row and the zombie finding silently
+    disappeared. The Linux test caught it on the first push.
     """
     try:
         pid = int(pid)
@@ -114,6 +121,16 @@ def _pid_alive(pid) -> bool | None:
         return None
     if pid <= 0:
         return None
+    if os.name != "nt":
+        try:
+            os.kill(pid, 0)
+        except ProcessLookupError:
+            return False
+        except PermissionError:
+            return True          # exists, just not ours
+        except OSError:
+            return None
+        return True
     try:
         out = subprocess.run(
             ["tasklist", "/FI", f"PID eq {pid}", "/NH"],
