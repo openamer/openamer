@@ -123,7 +123,7 @@ def _pid_alive(pid) -> bool | None:
         return None
     if os.name != "nt":
         try:
-            os.kill(pid, 0)
+            os.kill(pid, 0)  # windows-footgun: ok — this branch is POSIX-only (guarded above)
         except ProcessLookupError:
             return False
         except PermissionError:
