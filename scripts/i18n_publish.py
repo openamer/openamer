@@ -219,11 +219,28 @@ def publish(locales: list[str], dry: bool) -> int:
             return 0
 
         stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        # The dashboard index is generated FROM the catalogs, so it goes stale
+        # the moment this commit lands. Rebuild it in the same worktree and ship
+        # it in the same batch: measured 2026-11-29, the nightly watchdog went
+        # red on test_build_language_index.py because a rolling PR carried the
+        # catalogs but never their index -- a gate that can never go green.
+        idx_paths: list[str] = []
+        idx_script = WORKTREE / "scripts" / "build_language_index.py"
+        if idx_script.is_file():
+            built = subprocess.run([sys.executable, str(idx_script)],
+                                   cwd=str(WORKTREE), capture_output=True, text=True, timeout=600)
+            if built.returncode == 0:
+                idx_paths = [p for p in ("website/static/api/languages.json",
+                                         "website/docs/reference/languages.md")
+                             if (WORKTREE / p).is_file()]
+            else:
+                log(f"index rebuild failed: {(built.stderr or '')[-300:]}")
         msg = (f"feat(i18n): publish translated catalogs ({stamp})\n\n"
                f"{copied} locale file(s) produced by the converge pipeline and\n"
                f"verified by scripts/i18n_verify_locales.py before publishing.\n"
                f"Locales: {', '.join(locales)}\n")
-        git("-C", str(WORKTREE), "add", "--", *[str(I18N_REL / f"{l}.ts") for l in locales])
+        git("-C", str(WORKTREE), "add", "--",
+            *[str(I18N_REL / f"{l}.ts") for l in locales], *idx_paths)
         commit = git("-C", str(WORKTREE), "commit", "-q", "-m", msg)
         if commit.returncode != 0:
             log(f"commit failed: {(commit.stderr or commit.stdout)[-300:]}")
