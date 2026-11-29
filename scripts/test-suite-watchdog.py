@@ -142,6 +142,15 @@ DEFAULT_TARGET = "tests/"
 # with 3 workers, i.e. ~5000s for a healthy run — the old flat 3000s timeout
 # reported that healthy run as a failure. Progress, not wall-clock, decides.
 STALL_TIMEOUT_S = 900     # no new output for 15 min => genuinely stuck
+# Per-file cap handed to the runner (OPENAMER_TEST_FILE_TIMEOUT). The runner's
+# own default is 600s, which is enough for test *logic* but not for the
+# isolation plugin's per-test interpreter startup: tests/test_openamer_state.py
+# collects ~480 tests and needs >600s just to boot 480 processes. Measured
+# 2026-11-29: a 4620s nightly SIGKILL'd five healthy files at exactly 600s
+# (test_openamer_state.py was at 77% and still going) and reported them as
+# "produced NO verdict" -- a red sensor that measured nothing. 1200s still
+# bounds a genuinely hung file.
+FILE_TIMEOUT_S = 1200
 TIMEOUT_S = 14400         # absolute ceiling (4h) -- safety net, not the mechanism
 LAST_TIMEOUT_REASON = ""  # why the last run was killed, for the alert text
 SUMMARY_RE = re.compile(
@@ -403,6 +412,9 @@ def main() -> int:
     target = sys.argv[1] if len(sys.argv) > 1 else DEFAULT_TARGET
     env = dict(os.environ)
     env["OPENAMER_PYTHON"] = str(PYTHON)
+    # Raise the runner's per-file cap (see FILE_TIMEOUT_S). setdefault keeps an
+    # explicit operator override intact.
+    env.setdefault("OPENAMER_TEST_FILE_TIMEOUT", str(FILE_TIMEOUT_S))
     started = time.time()
     output_path = state_path.with_suffix(".runner.log")
     timed_out = False
