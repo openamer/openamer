@@ -894,7 +894,7 @@ export function ContribWiring({ children }: { children: ReactNode }) {
   const measuredOverlayWidth = useWindowControlsOverlayWidth()
   // Windows reserves native min/max/close on the right via titleBarOverlay,
   // so the in-app cluster must stop short of that band.
-  const nativeOverlayWidth = measuredOverlayWidth > 0 ? measuredOverlayWidth : 0
+  const nativeOverlayWidth = measuredOverlayWidth ?? 0
   const titlebarToolsRight = nativeOverlayWidth > 0 ? `${nativeOverlayWidth}px` : '0.75rem'
   // Pane-registered tools (preview's monitor/devtools cluster) anchor flush
   // against the static system cluster — in the tree layout the titlebar band
