@@ -399,7 +399,7 @@ export const iu = defineLocale({
       disable: 'Atuqtitaangit',
       failed: 'Piunngittuq',
       count: n => `${n} ᐃᓕᔭᐅᓯᒪᔪᖅ`,
-      manage: 'Manage agent plugins',
+      manage: 'Agent plugins-nik aaqqissuiniq',
     },
     modeOptions: {
       light: {
@@ -1045,7 +1045,7 @@ export const iu = defineLocale({
     searchPlugins: 'ᕿᒥᕐᕈᓗᒍᑦ ᐳᓚᐃᓐꯁᓂᒃ...',
     pluginsCount: n => `${n} ᐐᓚܓᔅᓂᒃ`,
     pluginsEmptyTitle: 'ᐳᓚᐃᓐꯁ ᖃᐅᑕᖅᑕᐅ지ᐊᖅᑐᐃᑦ',
-    pluginsEmptyDesc: 'Install one from a Git repository above — agent plugins stay inert until enabled.',
+    pluginsEmptyDesc: 'Qulaaniittumit Git repository-mit ataaseq nassaan — agent plugins atuqpallaannginnagata suli atuqtausimangittut.',
     pluginsNoMatch: 'ᐳᓚᐃᓐᔅ ᖃᐅᑕᖅᑕᐅ지ᐊᖅᑐᐃᑦ ᕿᒥᕐᕈᓂᒃᑯᑦ',
     pluginsLoadFailed: 'ᐳᓚᐃᓐꯁ ᐱᔭᐅ지ᐊᖅᑐᐃᑦ',
     pluginsInstall: 'ᐊᓚᖏᑦ',
@@ -1059,7 +1059,7 @@ export const iu = defineLocale({
     pluginsSearchFailed: 'GitHub ᕿᒥᕐᕈᓂᖅ ᐱᔭᐅ지ᐊᖅᑐᐃᑦ',
     pluginsDiscoverAction: query => `ᕿᒥᕐᕈᓗᒍᑦ GitHub-ᒥ "${query}"`,
     pluginsDiscoverResults: (n, query) => `${n} ᑎᑎᕋᐅᓯᕐᕕᑦ ᓇᓗᓇᐃᖅᓯᒪᔪᑦ openamer-plugin ᒥᒃᓵᓄᑦ "${query}"`,
-    pluginsDiscoverEmpty: query => `Nothing on GitHub for "${query}" — the search only finds repositories carrying the openamer-plugin topic, and unauthenticated GitHub search is rate limited. Install an exact owner/repo above instead.`,
+    pluginsDiscoverEmpty: query => `GitHub-mi "${query}"-mut sunaituk — qiniuqtuq openamer-plugin topic-mik piginnittunik repository-nik kisutuqaqtuq, GitHub qiniquq atuisimanngitsumik qasugijaaqtuq. Qulaani owner/repo ilitarijaq nassaan.`,
     pluginsStatusInactive: 'ᐊᑐᐃᓐᓇᖅᑐᐃᑦᑐᖅ',
     pluginsToggleFailed: 'ᐳᓚᐃᓐᔅ ᐊᑐᐃᓐᓇᖅᑎᑦᑎᓂᖅ ᐱᔭᐅ지ᐊᖅᑐᐃᑦ',
   },
