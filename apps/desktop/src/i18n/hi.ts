@@ -2920,7 +2920,7 @@ export const hi = defineLocale({
     yoloArmed: 'इस चैट के लिए YOLO सक्रिय',
     yoloOff: 'YOLO बंद',
     yoloSystem: active => `इस सत्र के लिए YOLO ${active ? 'चालू' : 'बंद'}`,
-    yoloTitle: 'योलो',
+    yoloTitle: 'YOLO',
     yoloToggleFailed: 'YOLO टॉगल नहीं हो सका',
     profileStatus: current => `प्रोफ़ाइल: ${current}. दूसरी प्रोफ़ाइल में चैट शुरू करने के लिए /profile <name> या "नया सत्र" पिकर का उपयोग करें।`,
     unknownProfile: 'अज्ञात प्रोफ़ाइल',

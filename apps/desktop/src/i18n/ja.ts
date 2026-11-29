@@ -1803,7 +1803,7 @@ export const ja = defineLocale({
     itemsLink: 'リンク',
     itemsFile: 'ファイル',
     itemsGeneric: '項目',
-    zero: '０',
+    zero: '0',
     rangeOf: (start, end, total) => `${start}-${end}（${total}件中）`,
     goToPage: (itemLabel, page) => `${itemLabel} ページ ${page} に移動`,
     colTitleLink: 'リンクタイトル',
