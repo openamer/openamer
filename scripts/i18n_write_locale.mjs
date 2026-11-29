@@ -36,6 +36,19 @@ function findExportObject(sourceFile) {
   throw new Error('no exported object literal found')
 }
 
+// ESLint's no-irregular-whitespace is a hard error in apps/desktop, and a
+// translated string legitimately contains one: U+200B is the Khmer word
+// separator, U+00A0 a non-breaking space. Written raw they produce a source
+// file that fails `check:lint` -- measured 2026-11-29: km.ts carried 8 literal
+// U+200B and kept the generated-snapshot PR red. Escaping keeps the runtime
+// value identical while the source holds no raw irregular whitespace.
+// The class below is copied from eslint/lib/rules/no-irregular-whitespace.js:22
+// so it cannot drift from what the linter actually rejects (U+200B is inside
+// \u2000-\u200B; a first attempt with \u2000-\u200A silently missed it).
+const IRREGULAR_WS =
+  /[\u000B\u000C\u0085\u00A0\u1680\u180E\u2000-\u200B\u2028\u2029\u202F\u205F\u3000\uFEFF]/g
+const escapeIrregular = (c) => '\\u' + c.charCodeAt(0).toString(16).toUpperCase().padStart(4, '0')
+
 // Escape a JS/TS single-quoted string literal.
 function tsString(text, quote = "'") {
   const q = quote === '"' ? '"' : "'"
@@ -44,6 +57,7 @@ function tsString(text, quote = "'") {
     .replace(new RegExp(q, 'g'), '\\' + q)
     .replace(/\n/g, '\\n')
     .replace(/\r/g, '\\r')
+    .replace(IRREGULAR_WS, escapeIrregular)
   return q + esc + q
 }
 
@@ -184,7 +198,7 @@ function escapeTemplateBody(text) {
     }
     out += c
   }
-  return out
+  return out.replace(IRREGULAR_WS, escapeIrregular)
 }
 
 function tsKey(key) {
