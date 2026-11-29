@@ -3,6 +3,24 @@ import { FIELD_DESCRIPTIONS, FIELD_LABELS } from '@/app/settings/constants'
 import type { Translations } from './types'
 
 export const en: Translations = {
+  menu: {
+    file: 'File',
+    view: 'View',
+    agent: 'Agent',
+    help: 'Help',
+    newSession: 'New session',
+    settings: 'Settings',
+    sidebar: 'Sidebar',
+    fileBrowser: 'File browser',
+    layoutEditor: 'Layout editor',
+    skills: 'Skills',
+    cron: 'Scheduled jobs',
+    profiles: 'Profiles',
+    agents: 'Agents',
+    artifacts: 'Artifacts',
+    keybinds: 'Keyboard shortcuts',
+    about: 'About OpenAmer'
+  },
   common: {
     apply: 'Apply',
     back: 'Back',
