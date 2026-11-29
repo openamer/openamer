@@ -322,9 +322,6 @@ export function TitlebarControls({ leftTools = [], tools = [], onOpenSettings }:
           <TitlebarToolButton key={tool.id} navigate={navigate} tool={tool} />
         ))}
         <TitlebarToolButton navigate={navigate} tool={rightSidebarTool} />
-        {windowTools.map(tool => (
-          <TitlebarToolButton key={tool.id} navigate={navigate} tool={tool} />
-        ))}
       </div>
     </>
   )
