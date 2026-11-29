@@ -177,6 +177,32 @@ export function TitlebarControls({ leftTools = [], tools = [], onOpenSettings }:
     }
   }
 
+  const windowAction = (action: string) =>
+    (window as unknown as { openamerDesktop?: { windowAction?: (a: string) => void } }).openamerDesktop?.windowAction?.(
+      action
+    )
+
+  const windowTools: TitlebarTool[] = [
+    {
+      icon: <Codicon name="chrome-minimize" />,
+      id: 'win-minimize',
+      label: t.titlebar.minimize,
+      onSelect: () => windowAction('minimize')
+    },
+    {
+      icon: <Codicon name="chrome-maximize" />,
+      id: 'win-maximize',
+      label: t.titlebar.maximize,
+      onSelect: () => windowAction('maximize')
+    },
+    {
+      icon: <Codicon name="chrome-close" />,
+      id: 'win-close',
+      label: t.titlebar.closeWindow,
+      onSelect: () => windowAction('close')
+    }
+  ]
+
   // Static system tools — always pinned to the screen's right edge.
   const systemTools: TitlebarTool[] = [
     {
@@ -227,48 +253,6 @@ export function TitlebarControls({ leftTools = [], tools = [], onOpenSettings }:
       }
     }
   ]
-
-  // Fallback for the window controls: on some Windows setups the hit test
-  // resolves the toolbar container instead of the button, so pointerdown never
-  // reaches the React handler. This maps the coordinate onto the button rects
-  // and drives the same IPC path.
-  useEffect(() => {
-    const onPointerDown = (event: PointerEvent) => {
-      if (event.button !== 0 || event.clientY > 36) {
-        return
-      }
-
-      if ((event.target as HTMLElement | null)?.closest('[data-win-action]')) {
-        return
-      }
-
-      const hit = Array.from(document.querySelectorAll<HTMLElement>('[data-win-action]')).find(element => {
-        const rect = element.getBoundingClientRect()
-
-        return (
-          event.clientX >= rect.left &&
-          event.clientX <= rect.right &&
-          event.clientY >= rect.top &&
-          event.clientY <= rect.bottom
-        )
-      })
-
-      const action = hit?.dataset.winAction
-
-      if (!action) {
-        return
-      }
-
-      const bridge = (window as unknown as { openamerDesktop?: { windowAction?: (a: string) => void } })
-        .openamerDesktop
-
-      bridge?.windowAction?.(action)
-    }
-
-    document.addEventListener('pointerdown', onPointerDown, true)
-
-    return () => document.removeEventListener('pointerdown', onPointerDown, true)
-  }, [])
 
   // While a full-screen overlay (settings, command center, …) is open it should
   // visually own the window. These control clusters are `fixed` at a higher
@@ -338,9 +322,9 @@ export function TitlebarControls({ leftTools = [], tools = [], onOpenSettings }:
           <TitlebarToolButton key={tool.id} navigate={navigate} tool={tool} />
         ))}
         <TitlebarToolButton navigate={navigate} tool={rightSidebarTool} />
-        <WinButton action="minimize" icon="chrome-minimize" label={t.titlebar.minimize} />
-        <WinButton action="maximize" icon="chrome-maximize" label={t.titlebar.maximize} />
-        <WinButton action="close" danger icon="chrome-close" label={t.titlebar.closeWindow} />
+        {windowTools.map(tool => (
+          <TitlebarToolButton key={tool.id} navigate={navigate} tool={tool} />
+        ))}
       </div>
     </>
   )
@@ -406,24 +390,3 @@ function TitlebarToolButton({ navigate, tool }: { navigate: ReturnType<typeof us
   )
 }
 
-function WinButton({ action, icon, label, danger }: { action: string; danger?: boolean; icon: string; label: string }) {
-  const act = () =>
-    (window as unknown as { openamerDesktop?: { windowAction?: (a: string) => void } }).openamerDesktop?.windowAction?.(
-      action
-    )
-
-  return (
-    <button
-      aria-label={label}
-      data-win-action={action}
-      className={cn(
-        'pointer-events-auto relative z-[80] flex h-7 w-7 shrink-0 items-center justify-center rounded-md text-(--ui-text-secondary) hover:bg-(--ui-control-hover-background) hover:text-foreground [-webkit-app-region:no-drag]',
-        danger && 'hover:bg-red-600 hover:text-white'
-      )}
-      onPointerDown={act}
-      type="button"
-    >
-      <Codicon name={icon} />
-    </button>
-  )
-}
