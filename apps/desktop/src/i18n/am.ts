@@ -1060,7 +1060,7 @@ export const am = defineLocale({
     pluginsDiscoverAction: query => `በGitHub "${query}"ን ፈልግ`,
     pluginsDiscoverResults: (n, query) => `${n} በopenamer-plugin ምልክት የተደረገባቸው ማከማቻዎች ለ"${query}"`,
     pluginsDiscoverEmpty: query => `በGitHub ለ "${query}" ምንም አልተገኘም — ፍለጋው openamer-plugin የሚል ርዕስ ያላቸውን ሪፖዚቶሪዎች ብቻ ነው የሚያገኘው፣ እንዲሁም ያልተረጋገጠ የGitHub ፍለጋ የተገደበ ነው። በምትኩ ትክክለኛውን ባለቤት/ሪፖ ከላይ ያስገቡ።`,
-    pluginsStatusInactive: 'inactive',
+    pluginsStatusInactive: 'ንቁ ያልሆነ',
     pluginsToggleFailed: 'የፕለጊኑን ሁኔታ መቀየር አልተቻለም',
   },
   starmap: {
@@ -2258,7 +2258,7 @@ export const am = defineLocale({
     authNeedsOauth: provider => `ይህንን መግቢያ ከመሞከርዎ በፊት በ ${provider} ይግቡ።`,
     signInWith: provider => `በ ${provider} ይግቡ`,
     testSucceeded: (baseUrl, version) => `ከ ${baseUrl}${version ? ` (${version})` : ''} ጋር ተገናኝቷል።`,
-    progress: (completed, total) => `ከ${total} ደረጃዎች ውስጥ ${completed} ተጠናቅቀዋል`,
+    progress: (completed, total) => `${completed} ከ${total} ደረጃ ተጠናቅቋል`,
     currentStage: stage => ` -- አሁን: ${stage}`,
     lines: count => `${count} መስመር${count === 1 ? '' : 's'}`,
   },

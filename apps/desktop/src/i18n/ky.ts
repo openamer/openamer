@@ -2954,7 +2954,7 @@ export const ky = defineLocale({
     skillCommandsAvailable: count => `${count} навык буйруктары жеткиликтүү.`,
     warningLine: message => `эскертуу: ${message}`,
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} бул сессия үчүн`,
-    yoloTitle: 'YOLO',
+    yoloTitle: 'ЙОЛО',
     profileStatus: current => `Профиль: ${current}. Башка профильде чатты баштоо үчүн /profile <name> же "Жаңы сессия" тандоочуну колдонуңуз.`,
     noProfileNamed: (target, available) => `"${target}" деген профиль жок. Жеткиликтүү: ${available}`,
     newChatsProfile: name => `Жаңы чаттар ${name} профилин колдонот.`,
