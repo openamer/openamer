@@ -8718,7 +8718,7 @@ function spawnPetOverlayWindow(bounds) {
     height: Math.max(80, Math.round(bounds?.height || 220)),
     x: Number.isFinite(bounds?.x) ? Math.round(bounds.x) : undefined,
     y: Number.isFinite(bounds?.y) ? Math.round(bounds.y) : undefined,
-    frame: false,
+    titleBarStyle: 'hidden',
     transparent: true,
     resizable: false,
     movable: true,

@@ -182,26 +182,7 @@ export function TitlebarControls({ leftTools = [], tools = [], onOpenSettings }:
       action
     )
 
-  const windowTools: TitlebarTool[] = [
-    {
-      icon: <Codicon name="chrome-minimize" />,
-      id: 'win-minimize',
-      label: t.titlebar.minimize,
-      onSelect: () => windowAction('minimize')
-    },
-    {
-      icon: <Codicon name="chrome-maximize" />,
-      id: 'win-maximize',
-      label: t.titlebar.maximize,
-      onSelect: () => windowAction('maximize')
-    },
-    {
-      icon: <Codicon name="chrome-close" />,
-      id: 'win-close',
-      label: t.titlebar.closeWindow,
-      onSelect: () => windowAction('close')
-    }
-  ]
+
 
   // Static system tools — always pinned to the screen's right edge.
   const systemTools: TitlebarTool[] = [
@@ -322,9 +303,6 @@ export function TitlebarControls({ leftTools = [], tools = [], onOpenSettings }:
           <TitlebarToolButton key={tool.id} navigate={navigate} tool={tool} />
         ))}
         <TitlebarToolButton navigate={navigate} tool={rightSidebarTool} />
-        {windowTools.map(tool => (
-          <TitlebarToolButton key={tool.id} navigate={navigate} tool={tool} />
-        ))}
       </div>
     </>
   )
