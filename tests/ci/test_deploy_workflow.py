@@ -65,6 +65,26 @@ def test_index_workflow_no_longer_dispatches_the_deploy() -> None:
     )
 
 
+def test_index_workflow_steps_have_no_duplicate_ids() -> None:
+    """A repeated step ``id:`` makes GitHub reject the whole file, not the step.
+
+    Measured 2026-11-28 (run 46201401699 on main): the run reported ``completed``
+    in the same second it was created, with ``total_count: 0`` jobs. A stray
+    ``id: app-token`` block had been left at ``steps:`` indentation after a
+    comment, so it silently continued ``build-index.steps`` and duplicated the
+    id the token step above it already used. Nothing in the repo failed -- the
+    schedule was simply dead for three days, and no test noticed.
+    """
+    workflow = yaml.safe_load(INDEX_WORKFLOW.read_text(encoding="utf-8"))
+    for job_name, job in workflow["jobs"].items():
+        ids = [step["id"] for step in job.get("steps", []) if "id" in step]
+        duplicates = sorted({step_id for step_id in ids if ids.count(step_id) > 1})
+        assert not duplicates, (
+            f"{job_name}: duplicate step ids {duplicates} -- GitHub refuses the "
+            "whole workflow file and the run completes with zero jobs"
+        )
+
+
 def test_the_pages_artifact_is_waited_for_before_deploying():
     """deploy-pages sees an empty artifact list for a moment after upload.
 
