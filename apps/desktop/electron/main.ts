@@ -8569,7 +8569,7 @@ function spawnSecondaryWindow({ sessionId, watch }: { sessionId?: string; watch?
     minHeight: SESSION_WINDOW_MIN_HEIGHT,
     title: 'OpenAmer',
     titleBarStyle: 'hidden',
-    titleBarOverlay: getTitleBarOverlayOptions(),
+    titleBarOverlay: false,
     trafficLightPosition: IS_MAC ? WINDOW_BUTTON_POSITION : undefined,
     vibrancy: IS_MAC ? 'sidebar' : undefined,
     opacity: windowOpacity(),
@@ -8652,7 +8652,7 @@ function createInstanceWindow() {
     minHeight: WINDOW_MIN_HEIGHT,
     title: 'OpenAmer',
     titleBarStyle: 'hidden',
-    titleBarOverlay: getTitleBarOverlayOptions(),
+    titleBarOverlay: false,
     trafficLightPosition: IS_MAC ? WINDOW_BUTTON_POSITION : undefined,
     vibrancy: IS_MAC ? 'sidebar' : undefined,
     opacity: windowOpacity(),
@@ -8851,7 +8851,7 @@ function createWindow() {
     // to paint native min/max/close in the top-right of the renderer; on
     // macOS it just reserves a content inset alongside the traffic lights.
     titleBarStyle: 'hidden',
-    titleBarOverlay: getTitleBarOverlayOptions(),
+    titleBarOverlay: false,
     trafficLightPosition: IS_MAC ? WINDOW_BUTTON_POSITION : undefined,
     vibrancy: IS_MAC ? 'sidebar' : undefined,
     opacity: windowOpacity(),
@@ -9149,6 +9149,17 @@ ipcMain.on('openamer:zoom:set-percent', (event, percent) => {
   }
 
   setAndPersistZoomLevel(window, percentToZoomLevel(Number(percent)))
+})
+
+ipcMain.handle('openamer:window:action', (event, action) => {
+  const target = BrowserWindow.fromWebContents(event.sender)
+
+  if (!target || target.isDestroyed()) return false
+  if (action === 'minimize') target.minimize()
+  else if (action === 'maximize') target.isMaximized() ? target.unmaximize() : target.maximize()
+  else if (action === 'close') target.close()
+
+  return true
 })
 
 // --- Pet overlay (pop-out mascot) -----------------------------------------

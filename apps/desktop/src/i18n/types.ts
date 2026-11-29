@@ -55,6 +55,30 @@ export interface IntroCopyBlock {
 export type IntroPersona = 'none' | 'catgirl' | 'concise' | 'creative' | 'helpful' | 'hype' | 'kawaii' | 'noir' | 'philosopher' | 'pirate' | 'shakespeare' | 'surfer' | 'teacher' | 'technical' | 'uwu'
 
 export interface Translations {
+  menu: {
+    file: string
+    view: string
+    agent: string
+    help: string
+    newSession: string
+    settings: string
+    sidebar: string
+    fileBrowser: string
+    layoutEditor: string
+    skills: string
+    cron: string
+    profiles: string
+    agents: string
+    artifacts: string
+    keybinds: string
+    about: string
+    search: string
+    language: string
+    theme: string
+    themeLight: string
+    themeDark: string
+    themeSystem: string
+  }
   common: {
     apply: string
     back: string
@@ -237,6 +261,9 @@ export interface Translations {
   }
 
   titlebar: {
+    minimize: string
+    maximize: string
+    closeWindow: string
     hideSidebar: string
     showSidebar: string
     search: string
