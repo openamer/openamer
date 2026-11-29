@@ -1,12 +1,12 @@
 ---
-title: "OpenAmer Agent — Use, configure, theme, extend, and orchestrate OpenAmer Agent"
-sidebar_label: "OpenAmer Agent"
+title: "Openamer Agent — Use, configure, theme, extend, and orchestrate OpenAmer Agent"
+sidebar_label: "Openamer Agent"
 description: "Use, configure, theme, extend, and orchestrate OpenAmer Agent"
 ---
 
 {/* This page is auto-generated from the skill's SKILL.md by website/scripts/generate-skill-docs.py. Edit the source SKILL.md, not this page. */}
 
-# OpenAmer Agent
+# Openamer Agent
 
 Use, configure, theme, extend, and orchestrate OpenAmer Agent.
 
