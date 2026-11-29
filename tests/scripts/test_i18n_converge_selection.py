@@ -76,3 +76,54 @@ def test_no_normalize_flag_exists(mod):
     parser.add_argument("--no-normalize", action="store_true")
     ns = parser.parse_args(["--no-normalize"])
     assert ns.no_normalize is True
+
+
+# ── settled locale detection ─────────────────────────────────────────────────
+# `--order nearest` keeps picking the almost-done locale. Measured 2026-11-29:
+# `af` sat at 98.16% over five consecutive passes with delta 0.0 while two
+# locales were at 26% -- the slot kept re-picking a locale whose remaining
+# strings are proper nouns ('MCP', 'URL', 'discord'). A locale that moved
+# nothing N passes in a row must stop consuming slots.
+
+def _ledger(mod, monkeypatch, tmp_path, rows):
+    import json
+    path = tmp_path / "i18n-converge-ledger.jsonl"
+    path.write_text("".join(json.dumps(r) + "\n" for r in rows), encoding="utf-8")
+    monkeypatch.setattr(mod, "LEDGER", path)
+    return path
+
+
+def test_settled_after_three_zero_progress_passes(mod, monkeypatch, tmp_path):
+    _ledger(mod, monkeypatch, tmp_path, [{"locale": "af", "delta_pts": 0.0}] * 3)
+    assert mod.settled_locales() == {"af"}
+
+
+def test_settled_needs_the_full_window(mod, monkeypatch, tmp_path):
+    _ledger(mod, monkeypatch, tmp_path, [{"locale": "af", "delta_pts": 0.0}] * 2)
+    assert mod.settled_locales() == set(), "two quiet passes are not yet a verdict"
+
+
+def test_settled_reads_only_the_most_recent_passes(mod, monkeypatch, tmp_path):
+    rows = [{"locale": "af", "delta_pts": d} for d in (0.0, 0.0, 5.0, 0.0, 0.0)]
+    _ledger(mod, monkeypatch, tmp_path, rows)
+    assert mod.settled_locales() == set(), "an older move must not be ignored forever"
+
+
+def test_settled_is_per_locale(mod, monkeypatch, tmp_path):
+    rows = ([{"locale": "af", "delta_pts": 0.0}] * 3
+            + [{"locale": "am", "delta_pts": 0.0}] * 2
+            + [{"locale": "am", "delta_pts": 4.0}])
+    _ledger(mod, monkeypatch, tmp_path, rows)
+    assert mod.settled_locales() == {"af"}
+
+
+def test_broken_ledger_never_blocks_convergence(mod, monkeypatch, tmp_path):
+    path = tmp_path / "i18n-converge-ledger.jsonl"
+    path.write_text("{not json\n{\"locale\": \"af\"}\n", encoding="utf-8")
+    monkeypatch.setattr(mod, "LEDGER", path)
+    assert mod.settled_locales() == set()
+
+
+def test_missing_ledger_settles_nothing(mod, monkeypatch, tmp_path):
+    monkeypatch.setattr(mod, "LEDGER", tmp_path / "nope.jsonl")
+    assert mod.settled_locales() == set()
