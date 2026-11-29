@@ -11143,11 +11143,12 @@ app.whenReady().then(() => {
     rememberLog(`[tls] could not load Windows system CA certificates: ${systemCa.error}`)
   }
 
-  if (IS_MAC) {
-    Menu.setApplicationMenu(buildApplicationMenu())
-  } else {
-    Menu.setApplicationMenu(null)
-  }
+  // Windows and Linux used to get `null` here, so their windows had NO menu at
+  // all -- File/Edit/View/Window/Help were built by buildApplicationMenu() and
+  // then thrown away, while macOS users had them. Discoverability must not
+  // depend on the OS: the template is already platform-aware (File gets
+  // `role: 'quit'` off macOS, the app submenu is macOS-only).
+  Menu.setApplicationMenu(buildApplicationMenu())
 
   installMediaPermissions()
   registerMediaProtocol()
