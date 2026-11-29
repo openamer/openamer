@@ -21,6 +21,7 @@ so they assert the clamp, not a fixed number.
 from __future__ import annotations
 
 import importlib.util
+import os
 from pathlib import Path
 
 import pytest
@@ -129,3 +130,21 @@ def test_available_ram_is_measurable_on_this_host() -> None:
     assert avail is None or avail > 0
     if avail is not None:
         assert runner._default_worker_count() >= runner._MIN_WORKERS
+
+
+def test_headroom_never_exceeds_physical_memory_on_windows() -> None:
+    """The figure is a min(), so commit headroom cannot exceed free physical RAM.
+
+    Measured 2026-11-28 04:00, the nightly suite had physical RAM to spare and
+    still failed to spawn 16 files with ERROR_COMMITMENT_LIMIT (1455). The probe
+    therefore reports ``min(ullAvailPhys, ullAvailPageFile)``; if it ever
+    reported more than the physical figure, the clamp would plan work the commit
+    limit refuses. 2% slack for the two measurements being taken moments apart.
+    """
+    if os.name != "nt":
+        pytest.skip("Windows-only: the commit limit is what GlobalMemoryStatusEx adds")
+    import psutil
+
+    headroom = runner._available_ram_bytes()
+    assert headroom is not None, "unmeasurable headroom would silently disable the clamp"
+    assert headroom <= psutil.virtual_memory().available * 1.02
