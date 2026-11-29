@@ -8569,7 +8569,7 @@ function spawnSecondaryWindow({ sessionId, watch }: { sessionId?: string; watch?
     minHeight: SESSION_WINDOW_MIN_HEIGHT,
     title: 'OpenAmer',
     frame: false,
-    titleBarOverlay: false,
+    titleBarOverlay: getTitleBarOverlayOptions(),
     trafficLightPosition: IS_MAC ? WINDOW_BUTTON_POSITION : undefined,
     vibrancy: IS_MAC ? 'sidebar' : undefined,
     opacity: windowOpacity(),
@@ -8652,7 +8652,7 @@ function createInstanceWindow() {
     minHeight: WINDOW_MIN_HEIGHT,
     title: 'OpenAmer',
     frame: false,
-    titleBarOverlay: false,
+    titleBarOverlay: getTitleBarOverlayOptions(),
     trafficLightPosition: IS_MAC ? WINDOW_BUTTON_POSITION : undefined,
     vibrancy: IS_MAC ? 'sidebar' : undefined,
     opacity: windowOpacity(),
@@ -8851,7 +8851,7 @@ function createWindow() {
     // to paint native min/max/close in the top-right of the renderer; on
     // macOS it just reserves a content inset alongside the traffic lights.
     frame: false,
-    titleBarOverlay: false,
+    titleBarOverlay: getTitleBarOverlayOptions(),
     trafficLightPosition: IS_MAC ? WINDOW_BUTTON_POSITION : undefined,
     vibrancy: IS_MAC ? 'sidebar' : undefined,
     opacity: windowOpacity(),
