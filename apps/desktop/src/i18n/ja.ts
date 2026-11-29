@@ -194,6 +194,9 @@ export const ja = defineLocale({
     openKeybinds: 'キーボードショートカット',
     layoutEditor: 'レイアウトエディター',
     layoutEditorTitle: 'レイアウトエディター — ⌘クリックでレイアウトをリセット',
+    minimize: '最小化',
+    maximize: '最大化',
+    closeWindow: '閉じる',
   },
   keybinds: {
     title: 'キーボードショートカット',
@@ -1800,7 +1803,7 @@ export const ja = defineLocale({
     itemsLink: 'リンク',
     itemsFile: 'ファイル',
     itemsGeneric: '項目',
-    zero: '0',
+    zero: '０',
     rangeOf: (start, end, total) => `${start}-${end}（${total}件中）`,
     goToPage: (itemLabel, page) => `${itemLabel} ページ ${page} に移動`,
     colTitleLink: 'リンクタイトル',

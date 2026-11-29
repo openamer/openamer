@@ -195,6 +195,9 @@ export const be = defineLocale({
     openKeybinds: 'Спалучэнні клавіш',
     layoutEditor: 'Рэдактар кампаноўкі',
     layoutEditorTitle: 'Рэдактар кампаноўкі — націсніце ⌘, каб скінуць кампаноўку',
+    minimize: 'Мінімізаваць',
+    maximize: 'Максімізаваць',
+    closeWindow: 'Закрыць',
   },
   keybinds: {
     title: 'Спалучэнні клавіш',
@@ -3283,7 +3286,7 @@ export const be = defineLocale({
     settings: 'Налады',
     sidebar: 'Баковая панэль',
     fileBrowser: 'Праглядальнік файлаў',
-    layoutEditor: 'Рэдактар раскладкі',
+    layoutEditor: 'Рэдактар макета',
     skills: 'Навыкі',
     cron: 'Плановыя задачы',
     profiles: 'Прафілі',

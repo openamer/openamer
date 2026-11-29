@@ -195,6 +195,9 @@ export const zh = defineLocale({
     openKeybinds: '键盘快捷键',
     layoutEditor: '布局编辑器',
     layoutEditorTitle: '布局编辑器 — ⌘ 点击重置布局',
+    minimize: '最小化',
+    maximize: '最大化',
+    closeWindow: '关闭',
   },
   keybinds: {
     title: '键盘快捷键',
@@ -2021,7 +2024,7 @@ export const zh = defineLocale({
     itemsLink: '链接',
     itemsFile: '个文件',
     itemsGeneric: '条目',
-    zero: '0',
+    zero: '零',
     rangeOf: (start, end, total) => `${start}-${end},共 ${total}`,
     goToPage: (itemLabel, page) => `前往${itemLabel}第 ${page} 页`,
     colTitleLink: '链接标题',
