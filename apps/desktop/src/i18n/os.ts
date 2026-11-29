@@ -2470,7 +2470,7 @@ export const os = defineLocale({
       openModelPicker: 'Модель равзарæн байгом кæн',
       modelPinned: 'Ды æй бафидардтай; ног чаттæ Æвæрдты стандарты бæсты уый пайда кæнынц',
       commitsBehind: (count, branch) => `${count} коммит${count === 1 ? '' : 's'} фарнæ ${branch}`,
-      desktopVersion: version => `OpenAmer Desktop v${version}`,
+      desktopVersion: version => `OpenAmer Десктоп v${version}`,
       backendVersion: version => `Бэкенд v${version}`,
       clientLabel: version => `клиент v${version}`,
       connectionSsh: host => `SSH: ${host}`,
@@ -2698,8 +2698,8 @@ export const os = defineLocale({
       resumeWhenBackgroundDone: count => count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
-      today: time => `Today, ${time}`,
-      yesterday: time => `Yesterday, ${time}`,
+      today: time => `Хъуыг, ${time}`,
+      yesterday: time => `Мынг, ${time}`,
     },
     approval: {
       gatewayDisconnected: 'OpenAmer шлюз æбаст не у',
@@ -2713,7 +2713,7 @@ export const os = defineLocale({
       reject: 'Нæ бар кæн',
       alwaysTitle: 'Ацы командæн æдзух бар раттын?',
       alwaysAllow: 'Æдзух бар ратт',
-      alwaysDescription: pattern => `This adds the “${pattern}” pattern to your permanent allowlist (~/.openamer/config.yaml). OpenAmer won’t ask again for commands like this — in this session or any future one.`,
+      alwaysDescription: pattern => `Ды «${pattern}» шаблон дзабад хъуы ахсӕр разрешенияты хъуы (~/.openamer/config.yaml). OpenAmer нэ фыццаг кай команд хъуыг — ни ды сессие, ни ахсӕр фарстаг сессие.`,
     },
     clarify: {
       notReady: 'Баясгæнæн бафарст ныридæг нæ цæттæ',
@@ -2727,7 +2727,7 @@ export const os = defineLocale({
       continueLabel: 'Дарддæр',
       lateAnswerTip: 'Ацы дзуапп дарддæр хабарæн черновик скæн',
       lateAnswerHint: 'Ацы промпт нал æнхъæлмæ кæсы. Йæ дарддæр хабарæн черновик скæнынæн равзар вариант.',
-      lateAnswer: (question, choice) => `Re: "${question}" — my answer: ${choice}`,
+      lateAnswer: (question, choice) => `Re: "${question}" — уан хеттаз: ${choice}`,
     },
     tool: {
       statusRecovered: 'Растгонд',
@@ -2879,14 +2879,14 @@ export const os = defineLocale({
       failedOne: '1 къахæг нæ бантыст',
       statusRunning: 'Цæуы',
       statusError: 'Рæдыд',
-      recoveredMany: count => `Recovered after ${count} failed steps`,
-      failedMany: count => `${count} steps failed`,
+      recoveredMany: count => `Хъыстау ${count} фтауын шаг хъуы`,
+      failedMany: count => `${count} шагъёс фтаууты`,
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,
         actionQuoted: (action, value) => `${action} “${value}”`,
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
-        runningPrefixedTool: (prefix, action) => `Running ${prefix.toLowerCase()} ${action.toLowerCase()}`,
+        runningPrefixedTool: (prefix, action) => `Дзабад ${prefix.toLowerCase()} ${action.toLowerCase()}`,
         runningTool: action => `Аразтæй ${action.toLowerCase()}`,
       },
     },
