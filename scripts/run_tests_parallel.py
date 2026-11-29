@@ -94,20 +94,24 @@ _MIN_WORKERS = 2
 
 
 def _available_ram_bytes() -> int | None:
-    """Currently available RAM in bytes, or None when it cannot be measured.
+    """Headroom a new test worker can *commit*, in bytes, or None if unmeasurable.
 
     Returns None rather than a guess so the caller can be explicit about the
     fallback: an unmeasurable machine keeps the CPU-derived default instead of
     silently inheriting an invented number.
-    """
-    try:
-        import psutil  # local import — psutil is not a hard dep of the runner
 
-        return int(psutil.virtual_memory().available)
-    except Exception:  # ImportError, AccessDenied, platform quirk
-        pass
-    try:
-        if os.name == "nt":
+    On Windows the binding limit is commit charge, not free physical RAM.
+    Measured 2026-11-28 04:00 (nightly suite): 2.4 GB physical was still
+    available while 16 in-flight files failed to *start* with
+    ``OSError(22, 'Die Auslagerungsdatei ist zu klein...', None, 1455)`` --
+    ERROR_COMMITMENT_LIMIT. Those files reported no verdict at all and read like
+    collection errors; run one at a time, all 143 tests in two of them passed.
+    So the Windows figure is ``min(ullAvailPhys, ullAvailPageFile)``: both come
+    out of one GlobalMemoryStatusEx call, and sizing on physical alone plans
+    work the commit limit will refuse to spawn.
+    """
+    if os.name == "nt":
+        try:
             import ctypes
 
             class _MEMORYSTATUSEX(ctypes.Structure):
@@ -126,8 +130,16 @@ def _available_ram_bytes() -> int | None:
             stat = _MEMORYSTATUSEX()
             stat.dwLength = ctypes.sizeof(_MEMORYSTATUSEX)
             if ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(stat)):
-                return int(stat.ullAvailPhys)
-            return None
+                return int(min(stat.ullAvailPhys, stat.ullAvailPageFile))
+        except Exception:  # ctypes quirk, restricted environment
+            pass
+    try:
+        import psutil  # local import — psutil is not a hard dep of the runner
+
+        return int(psutil.virtual_memory().available)
+    except Exception:  # ImportError, AccessDenied, platform quirk
+        pass
+    try:
         with open("/proc/meminfo", encoding="ascii") as fh:
             for line in fh:
                 if line.startswith("MemAvailable:"):
@@ -1277,6 +1289,10 @@ def main() -> int:
     # Capture and print on completion (out-of-order is fine — keeps the
     # terminal clean rather than interleaving N parallel pytest outputs).
     failures: List[Tuple[Path, str, Dict[str, int]]] = []
+    # Files whose subprocess could not be *started* (spawn/resource error, not a
+    # test outcome). Retried serially once the pool has drained — see the pass
+    # after the ThreadPoolExecutor block.
+    spawn_failed: List[Path] = []
     file_times: List[Tuple[Path, float]] = []  # (file, subprocess_wall) for distribution
     started = time.monotonic()
     files_done = 0
@@ -1304,6 +1320,11 @@ def main() -> int:
                 tests_done += n_tests
                 fail_count += 1
                 failures.append((file, f"runner crashed: {exc!r}", {}))
+                # A failed *spawn* never ran the file, so counting it as a
+                # verdict would invent a result. Remember it for the serial
+                # second pass instead.
+                if isinstance(exc, OSError):
+                    spawn_failed.append(file)
                 _print_progress(
                     tests_done, approx_total_tests, file, 1,
                     time.monotonic() - started_at,
@@ -1354,6 +1375,46 @@ def main() -> int:
         # control flow obvious.
         for fut in futures:
             fut.result() if fut.exception() is None else None
+
+    # Serial second pass for files that could not be spawned while the pool was
+    # full. Measured 2026-11-28 04:00: 16 gateway files died that way with
+    # OSError 1455 and were reported as "no tests ran", which reads like 16
+    # broken modules. Run one at a time, they pass — the box simply had no
+    # commit headroom left with 16 workers in flight. Now that the pool has
+    # drained, measure them for real instead of leaving a hole in the verdict.
+    if spawn_failed:
+        print(
+            f"\n--- serial retry for {len(spawn_failed)} file(s) that could not be "
+            f"started in parallel ---",
+            flush=True,
+        )
+        for file in spawn_failed:
+            display = _format_file(file, repo_root)
+            try:
+                fpath, rc, output, summary, subproc_wall = _run_one_file(
+                    file, pytest_passthrough, repo_root,
+                    args.file_timeout, args.file_retries,
+                )
+            except Exception as exc:  # noqa: BLE001 — still unstartable
+                print(f"  {display}: still cannot start ({exc!r})", flush=True)
+                continue
+            # Drop the placeholder "runner crashed" entry: it was not a verdict.
+            failures[:] = [f for f in failures if f[0] != file]
+            tests_passed += summary.get("passed", 0)
+            tests_failed += summary.get("failed", 0)
+            tests_collected += sum(
+                summary.get(k, 0)
+                for k in ("passed", "failed", "skipped", "errors", "xfailed", "xpassed")
+            )
+            print(
+                f"  {display}: rc={rc} "
+                f"{summary.get('passed', 0)} passed, {summary.get('failed', 0)} failed "
+                f"({subproc_wall:.1f}s, serial)",
+                flush=True,
+            )
+            if rc != 0:
+                failures.append((fpath, output, summary))
+                _print_inline_failure(fpath, output, repo_root, pytest_passthrough)
 
     elapsed = time.monotonic() - started
     print()
