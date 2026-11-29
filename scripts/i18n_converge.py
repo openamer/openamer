@@ -154,6 +154,39 @@ def needs_work(row: dict) -> bool:
     return (row.get("real_gaps", 1) > 0) or (row.get("script_gaps", 0) > 0)
 
 
+SETTLED_AFTER = 3  # zero-progress passes before a locale stops being retried
+
+
+def settled_locales(after: int = SETTLED_AFTER) -> set[str]:
+    """Locales whose last ``after`` passes moved nothing at all.
+
+    ``--order nearest`` closes the almost-done locales first, which is right
+    until the remainder is untranslatable. Measured 2026-11-29: ``af`` sat at
+    98.16% through five consecutive passes with ``delta_pts: 0.0`` while two
+    other locales were at 26% -- every slot re-picked the locale that cannot
+    move, because the 25 values it "misses" are proper nouns and symbols
+    ('MCP', 'URL', 'A-Z', '0', 'discord') that are already correct in
+    Afrikaans. Evidence beats guessing which strings are untranslatable: a
+    locale that delivered nothing N times in a row is done for this translator.
+    """
+    if not LEDGER.is_file():
+        return set()
+    try:
+        rows = [json.loads(line) for line in
+                LEDGER.read_text(encoding="utf-8").splitlines() if line.strip()]
+    except (OSError, ValueError):
+        return set()  # a broken ledger must never stop convergence
+    tail: dict[str, list[float]] = {}
+    for row in rows:
+        locale = row.get("locale")
+        if not locale:
+            continue
+        delta = row.get("delta_pts")
+        tail[locale] = (tail.get(locale, []) + [float(delta or 0.0)])[-after:]
+    return {loc for loc, deltas in tail.items()
+            if len(deltas) >= after and not any(deltas)}
+
+
 def translate(locale: str, seconds: float) -> tuple[bool, str]:
     """Fill the cache for one locale, bounded by BATCH COUNT, not by a kill.
 
@@ -221,11 +254,19 @@ def main() -> int:
 
     for row in rows:
         row["script_gaps"] = script_gap_count(row["locale"])
-    pending = [r for r in rows if needs_work(r)]
-    done = len(rows) - len(pending)
-    print(f"start: {done}/{len(rows)} at target, {len(pending)} pending, "
-          f"worst {pending[0]['locale']}:{pending[0]['share']*100:.1f}%" if pending
-          else f"start: {done}/{len(rows)} at target - nothing to do")
+    # An explicit --only is an operator override: never filter it away.
+    settled = set() if wanted else settled_locales()
+    pending = [r for r in rows if needs_work(r) and r["locale"] not in settled]
+    stuck = sorted(r["locale"] for r in rows if needs_work(r) and r["locale"] in settled)
+    done = len(rows) - len(pending) - len(stuck)
+    parts = [f"start: {done}/{len(rows)} at target", f"{len(pending)} pending"]
+    if stuck:
+        more = "..." if len(stuck) > 8 else ""
+        parts.append(f"{len(stuck)} settled (no progress in {SETTLED_AFTER} passes: "
+                     f"{','.join(stuck[:8])}{more})")
+    if pending:
+        parts.append(f"worst {pending[0]['locale']}:{pending[0]['share']*100:.1f}%")
+    print(", ".join(parts))
 
     if not args.report and pending:
         deadline = time.monotonic() + args.budget_minutes * 60
@@ -276,12 +317,17 @@ def main() -> int:
             after = after_row["share"] if after_row else before
             ledger({"locale": locale, "before": before, "after": after,
                     "translated": translated, "reason": reason,
+                    "no_progress": abs(after - before) < 1e-9,
                     "strict": strict_ok, "strict_reason": strict_reason,
                     "delivered": delivered, "budget_s": round(slice_s),
                     "script_gaps_before": row.get("script_gaps", 0),
                     "delta_pts": round((after - before) * 100, 2)})
-            print(f"  {locale:>8} {before*100:5.1f}% -> {after*100:5.1f}%"
-                  f"{'  (cap reached)' if after < TARGET else '  DONE'}"
+            # "(cap reached)" was a lie when the share did not move: the cap is
+            # not what stopped it, the remainder is untranslatable. Say which.
+            verdict = ("  DONE" if after >= TARGET
+                       else "  no progress" if abs(after - before) < 1e-9
+                       else "  (cap reached)")
+            print(f"  {locale:>8} {before*100:5.1f}% -> {after*100:5.1f}%{verdict}"
                   f"{'  [' + reason + ']' if reason else ''}")
 
     final = [measure(r["locale"], en) for r in rows]
