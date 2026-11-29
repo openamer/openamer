@@ -7,6 +7,7 @@ contextBridge.exposeInMainWorld('openamerDesktop', {
   getGatewayWsUrl: profile => ipcRenderer.invoke('openamer:gateway:ws-url', profile),
   openSessionWindow: (sessionId, opts) => ipcRenderer.invoke('openamer:window:openSession', sessionId, opts),
   openWindow: () => ipcRenderer.invoke('openamer:window:openInstance'),
+  windowAction: action => ipcRenderer.invoke('openamer:window:action', action),
   claimAmbientCue: key => ipcRenderer.invoke('openamer:ambient:claim', key),
   petOverlay: {
     // Main renderer → main process: window lifecycle + drag. `request` is
