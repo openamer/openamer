@@ -3042,7 +3042,7 @@ export const mt = defineLocale({
         ],
         bodies: [
           'Deskrivi t-task. Jien nagħmlu.',
-          'Paste code, errors, or a goal. Short answers, fast edits.',
+          'Ippejstja kodiċi, żbalji, jew għan. Tweġibiet qosra, modifiki malajr.',
           'Staqsi. Naqra fajls, nirun tests, nibgħat patches. Mingħajr żuqq.',
           'Linja waħda hija biżżejjed. Nespliqa biss meta jkun importanti.',
           'Kmand, mistoqsija, jew path ta\' fajl. Jien nittilejja l-bqija.',
