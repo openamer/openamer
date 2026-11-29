@@ -228,6 +228,48 @@ export function TitlebarControls({ leftTools = [], tools = [], onOpenSettings }:
     }
   ]
 
+  // Fallback for the window controls: on some Windows setups the hit test
+  // resolves the toolbar container instead of the button, so pointerdown never
+  // reaches the React handler. This maps the coordinate onto the button rects
+  // and drives the same IPC path.
+  useEffect(() => {
+    const onPointerDown = (event: PointerEvent) => {
+      if (event.button !== 0 || event.clientY > 36) {
+        return
+      }
+
+      if ((event.target as HTMLElement | null)?.closest('[data-win-action]')) {
+        return
+      }
+
+      const hit = Array.from(document.querySelectorAll<HTMLElement>('[data-win-action]')).find(element => {
+        const rect = element.getBoundingClientRect()
+
+        return (
+          event.clientX >= rect.left &&
+          event.clientX <= rect.right &&
+          event.clientY >= rect.top &&
+          event.clientY <= rect.bottom
+        )
+      })
+
+      const action = hit?.dataset.winAction
+
+      if (!action) {
+        return
+      }
+
+      const bridge = (window as unknown as { openamerDesktop?: { windowAction?: (a: string) => void } })
+        .openamerDesktop
+
+      bridge?.windowAction?.(action)
+    }
+
+    document.addEventListener('pointerdown', onPointerDown, true)
+
+    return () => document.removeEventListener('pointerdown', onPointerDown, true)
+  }, [])
+
   // While a full-screen overlay (settings, command center, …) is open it should
   // visually own the window. These control clusters are `fixed` at a higher
   // z-index than the overlay card, so they'd otherwise bleed over it — hide them
@@ -373,8 +415,9 @@ function WinButton({ action, icon, label, danger }: { action: string; danger?: b
   return (
     <button
       aria-label={label}
+      data-win-action={action}
       className={cn(
-        'pointer-events-auto relative z-[80] flex h-6 w-6 shrink-0 items-center justify-center rounded-md text-(--ui-text-secondary) hover:bg-(--ui-control-hover-background) hover:text-foreground [-webkit-app-region:no-drag]',
+        'pointer-events-auto relative z-[80] flex h-7 w-7 shrink-0 items-center justify-center rounded-md text-(--ui-text-secondary) hover:bg-(--ui-control-hover-background) hover:text-foreground [-webkit-app-region:no-drag]',
         danger && 'hover:bg-red-600 hover:text-white'
       )}
       onPointerDown={act}
