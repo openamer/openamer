@@ -1058,7 +1058,7 @@ export const as = defineLocale({
     pluginsStatusEnabled: 'সক্ৰিয়',
     pluginsSearchFailed: 'GitHub সন্ধান বিফল হ\'ল',
     pluginsDiscoverAction: query => `GitHub-ত "${query}"-ৰ বাবে খোজক`,
-    pluginsDiscoverResults: (n, query) => `"${query}"ৰ বাবে openamer-plugin টেগ থকা ${n} টা ৰিপ'জিটৰি`,
+    pluginsDiscoverResults: (n, query) => `${n} ৰিপোজিটরি openamer-plugin ট্যাগ কৰা হৈছে "${query}"`,
     pluginsDiscoverEmpty: query => `GitHub-ত "${query}"-ৰ বাবে একো পোৱা নগ'ল — এই সন্ধানত কেৱল openamer-plugin টপিক থকা ৰিপজিটৰীসমূহহে পোৱা যায়, আৰু প্ৰমাণীকৰণবিহীন GitHub সন্ধানৰ এটা সীমা থাকে। তাৰ পৰিৱৰ্তে ওপৰত সঠিক owner/repo সংস্থাপন কৰক।`,
     pluginsStatusInactive: 'নিষ্ক্ৰিয়',
     pluginsToggleFailed: 'প্লাগইনৰ অৱস্থা সলনি কৰিব নোৱাৰিল',
@@ -2695,8 +2695,7 @@ export const as = defineLocale({
       goForward: 'আগলৈ যাওক',
       sendEdited: 'সম্পাদিত বাৰ্তা প্ৰেৰণ কৰক',
       attachingFile: 'সংলগ্ন কৰি আছে…',
-      resumeWhenBackgroundDone: count =>
-        count === 1
+      resumeWhenBackgroundDone: count => count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       today: time => `আজি, ${time}`,
@@ -3274,5 +3273,29 @@ export const as = defineLocale({
         'মোক প্ৰসংগ দিয়ক, মই ${label} ম\'ডত উত্তৰ দিম।',
       ],
     },
+  },
+  menu: {
+    file: 'ফাইল',
+    view: 'দৃশ্য',
+    agent: 'এজেন্ট',
+    help: 'সাহায্য',
+    newSession: 'নতুন সেশন',
+    settings: 'সেটিংস',
+    sidebar: 'সাইডবাৰ',
+    fileBrowser: 'ফাইল ব্রাউজাৰ',
+    layoutEditor: 'লেআউট সম্পাদক',
+    skills: 'দক্ষতা',
+    cron: 'নিৰ্দিষ্ট কাৰ্য্য',
+    profiles: 'প্রোফাইল',
+    agents: 'এজেন্টসমূহ',
+    artifacts: 'আর্টিফ্যাক্টসমূহ',
+    keybinds: 'কীবোৰ্ড শর্টকাট',
+    about: 'OpenAmer বাবে',
+    search: 'অনুসন্ধান',
+    language: 'ভাষা',
+    theme: 'থিম',
+    themeLight: 'উজ্জ্বল',
+    themeDark: 'অন্ধকাৰ',
+    themeSystem: 'সিস্টেম',
   },
 })
