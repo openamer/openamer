@@ -194,6 +194,9 @@ export const zhHant = defineLocale({
     openKeybinds: '鍵盤快速鍵',
     layoutEditor: '版面配置編輯器',
     layoutEditorTitle: '版面配置編輯器 — ⌘ 點擊可重設版面配置',
+    minimize: '最小化',
+    maximize: '最大化',
+    closeWindow: '關閉',
   },
   keybinds: {
     title: '鍵盤快速鍵',

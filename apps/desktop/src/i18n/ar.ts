@@ -194,6 +194,9 @@ export const ar = defineLocale({
     openKeybinds: 'اختصارات لوحة المفاتيح',
     layoutEditor: 'محرر التخطيط',
     layoutEditorTitle: 'محرر التخطيط — انقر مع ⌘ لإعادة ضبط التخطيط',
+    minimize: 'تصغير',
+    maximize: 'تكبير',
+    closeWindow: 'إغلاق',
   },
   keybinds: {
     title: 'اختصارات لوحة المفاتيح',

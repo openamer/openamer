@@ -194,6 +194,9 @@ export const el = defineLocale({
     openKeybinds: 'Συντομεύσεις πληκτρολογίου',
     layoutEditor: 'Επεξεργαστής διάταξης',
     layoutEditorTitle: 'Επεξεργαστής διάταξης — κλικ με ⌘ επαναφέρει τη διάταξη',
+    minimize: 'Ελαχιστοποίηση',
+    maximize: 'Μεγιστοποίηση',
+    closeWindow: 'Κλείσιμο',
   },
   keybinds: {
     title: 'Συντομεύσεις πληκτρολογίου',
