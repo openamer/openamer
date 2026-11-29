@@ -374,7 +374,7 @@ function WinButton({ action, icon, label, danger }: { action: string; danger?: b
     <button
       aria-label={label}
       className={cn(
-        'pointer-events-auto relative z-10 flex h-6 w-6 shrink-0 items-center justify-center rounded-md text-(--ui-text-secondary) hover:bg-(--ui-control-hover-background) hover:text-foreground [-webkit-app-region:no-drag]',
+        'pointer-events-auto relative z-[80] flex h-6 w-6 shrink-0 items-center justify-center rounded-md text-(--ui-text-secondary) hover:bg-(--ui-control-hover-background) hover:text-foreground [-webkit-app-region:no-drag]',
         danger && 'hover:bg-red-600 hover:text-white'
       )}
       onPointerDown={act}
