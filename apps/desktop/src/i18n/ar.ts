@@ -2673,8 +2673,7 @@ export const ar = defineLocale({
       loadingSession: 'جار تحميل الجلسة...',
       showEarlier: 'عرض الرسائل الأقدم',
       loadingResponse: 'جار تحميل الرد...',
-      resumeWhenBackgroundDone: count =>
-        count === 1
+      resumeWhenBackgroundDone: count => count === 1
           ? 'سيُستأنف عند انتهاء المهمة في الخلفية'
           : `سيُستأنف عند انتهاء ${count} مهام في الخلفية`,
       thinking: 'يفكر...',
@@ -3273,5 +3272,29 @@ export const ar = defineLocale({
         'أعطني السياق وسأجيب في وضع ${label}.',
       ],
     },
+  },
+  menu: {
+    file: 'ملف',
+    view: 'عرض',
+    agent: 'وكيل',
+    help: 'مساعدة',
+    newSession: 'جلسة جديدة',
+    settings: 'إعدادات',
+    sidebar: 'الشريط الجانبي',
+    fileBrowser: 'مستعرض الملفات',
+    layoutEditor: 'محرر التخطيط',
+    skills: 'مهارات',
+    cron: 'المهام المجدولة',
+    profiles: 'ملفات تعريفية',
+    agents: 'الوكلاء',
+    artifacts: 'المصنوعات',
+    keybinds: 'اختصارات لوحة المفاتيح',
+    about: 'حول OpenAmer',
+    search: 'بحث',
+    language: 'اللغة',
+    theme: 'السمة',
+    themeLight: 'فاتح',
+    themeDark: 'داكن',
+    themeSystem: 'النظام',
   },
 })

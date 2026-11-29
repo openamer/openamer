@@ -19,7 +19,13 @@ export const en: Translations = {
     agents: 'Agents',
     artifacts: 'Artifacts',
     keybinds: 'Keyboard shortcuts',
-    about: 'About OpenAmer'
+    about: 'About OpenAmer',
+    search: 'Search',
+    language: 'Language',
+    theme: 'Theme',
+    themeLight: 'Light',
+    themeDark: 'Dark',
+    themeSystem: 'System'
   },
   common: {
     apply: 'Apply',

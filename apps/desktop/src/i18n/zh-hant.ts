@@ -2426,7 +2426,7 @@ export const zhHant = defineLocale({
       restart: '重新啟動',
       update: '更新',
       updateInProgress: '更新中',
-      commitsBehind: (count, branch) => `落後 ${branch} ${count} 提交${count === 1 ? '提交' : '提交'}`,
+      commitsBehind: (count, branch) => `${count} 提交${count === 1 ? '提交' : '提交'} 落後 ${branch}`,
       desktopVersion: version => `OpenAmer 桌面版 v${version}`,
       backendVersion: version => `後端 v${version}`,
       clientLabel: version => `用戶端 v${version}`,
@@ -2673,8 +2673,7 @@ export const zhHant = defineLocale({
       loadingSession: '正在載入工作階段',
       showEarlier: '顯示較早的訊息',
       loadingResponse: 'OpenAmer 正在載入回覆',
-      resumeWhenBackgroundDone: count =>
-        count === 1
+      resumeWhenBackgroundDone: count => count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       thinking: '思考中',
@@ -3273,5 +3272,29 @@ export const zhHant = defineLocale({
         '給我背景，我會以 ${label} 模式回答。',
       ],
     },
+  },
+  menu: {
+    file: '檔案',
+    view: '檢視',
+    agent: '代理程式',
+    help: '說明',
+    newSession: '新增工作階段',
+    settings: '設定',
+    sidebar: '側邊欄',
+    fileBrowser: '檔案瀏覽器',
+    layoutEditor: '版面編輯器',
+    skills: '技能',
+    cron: '排程工作',
+    profiles: '設定檔',
+    agents: '代理程式',
+    artifacts: '構件',
+    keybinds: '鍵盤快速鍵',
+    about: '關於 OpenAmer',
+    search: 'Search',
+    language: 'Language',
+    theme: 'Theme',
+    themeLight: 'Light',
+    themeDark: 'Dark',
+    themeSystem: 'System',
   },
 })

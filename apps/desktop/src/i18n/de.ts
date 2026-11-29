@@ -5,6 +5,30 @@ import { FIELD_DESCRIPTIONS, FIELD_LABELS } from './field-copy/de'
 // Every section of en.ts is present. Strings not yet translated keep their
 // English text so the file stays type-correct and the UI never breaks.
 export const de = defineLocale({
+  menu: {
+    file: 'Datei',
+    view: 'Ansicht',
+    agent: 'Agent',
+    help: 'Hilfe',
+    newSession: 'Neue Sitzung',
+    settings: 'Einstellungen',
+    sidebar: 'Seitenleiste',
+    fileBrowser: 'Dateibrowser',
+    layoutEditor: 'Layout-Editor',
+    skills: 'Fähigkeiten',
+    cron: 'Geplante Aufgaben',
+    profiles: 'Profile',
+    agents: 'Agenten',
+    artifacts: 'Artefakte',
+    keybinds: 'Tastaturkürzel',
+    about: 'Über OpenAmer',
+    search: 'Suchen',
+    language: 'Sprache',
+    theme: 'Design',
+    themeLight: 'Hell',
+    themeDark: 'Dunkel',
+    themeSystem: 'System'
+  },
   common: {
     apply: 'Übernehmen',
     back: 'Zurück',
