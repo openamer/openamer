@@ -32,6 +32,14 @@ from pathlib import Path
 HOME = Path(os.environ.get("OPENAMER_HOME")
             or (Path.home() / "AppData" / "Local" / "openamer-laptop"))
 EPISODES = HOME / "memory" / "longterm_episodes.jsonl"
+# Second recall tier. Episodes older than the active store were compressed to
+# one-line summaries (fields: ts, kind, summary, original_hash, compressed_at)
+# and carry NO embedding, so the vector path below cannot see them at all.
+# Measured 2026-11-30: 53,540 summaries covering 2026-09-02 .. 2026-10-28, not
+# one of them reachable through rank_query() — a query about September came
+# back with a November hit and nothing else. That is a silent gap: recall looks
+# like it works because it always returns *something*.
+ARCHIVE = HOME / "memory" / "compressed_episodes.jsonl"
 CONTEXT = HOME / "memory" / "recall_context.md"
 
 sys.path.insert(0, str(HOME / "scripts"))
@@ -169,6 +177,10 @@ def polarity(text: str) -> int:
 # match strong enough to stand without shared words.
 MIN_OVERLAP = 1
 SIM_ESCAPE = 0.45
+# Episodes skipped in the last rank() because their vector lived in a different
+# embedding space. Reported by --stats: a non-zero value means the store is
+# mixed again and recall is silently blind to those rows.
+_LAST_SKIPPED_DIM = 0
 
 
 def rank(query: str, rows: list[dict], k: int) -> list[dict]:
@@ -179,12 +191,24 @@ def rank(query: str, rows: list[dict], k: int) -> list[dict]:
     """
     if embed is None or cosine is None:
         raise SystemExit("scripts/embeddings.py is required for recall")
+    global _LAST_SKIPPED_DIM
+    _LAST_SKIPPED_DIM = 0
     qv = embed(query)
     qt = tokens(query)
+    dim = len(qv)
     scored = []
+    skipped_dim = 0
     n = max(1, len(rows))
     for idx, row in enumerate(rows):
-        sim = cosine(qv, row["embedding"])
+        vec = row["embedding"]
+        if len(vec) != dim:
+            # A different embedding space cannot be compared at all. Measured
+            # 2026-11-30: 388 of 1,771 episodes carried 768-dim nomic vectors
+            # in this 384-dim store. Scoring them 0 would bury them silently;
+            # skipping keeps them out of the ranking where they belong.
+            skipped_dim += 1
+            continue
+        sim = cosine(qv, vec)
         overlap = len(qt & tokens(row.get("text", "")))
         # Lexical overlap dominates on purpose: measured 2026-11-18 the char
         # n-gram cosine peaks around 0.26 for unrelated episodes, so a 0.02
@@ -192,6 +216,7 @@ def rank(query: str, rows: list[dict], k: int) -> list[dict]:
         # (the store is append-ordered), it never outranks a lexical match.
         recency = 0.03 * (idx / n)
         scored.append((sim + 0.15 * overlap + recency, sim, overlap, row))
+    _LAST_SKIPPED_DIM = skipped_dim  # surfaced by --stats
     scored.sort(key=lambda x: -x[0])
     kept = [s for s in scored if s[2] >= MIN_OVERLAP or s[1] >= SIM_ESCAPE]
     out = []
@@ -200,6 +225,77 @@ def rank(query: str, rows: list[dict], k: int) -> list[dict]:
                     "ts": row.get("ts", ""), "kind": row.get("kind", ""),
                     "text": row.get("text", "")[:400],
                     "topic": sorted(qt & tokens(row.get("text", "")))[:6]})
+    return out
+
+
+# ---------------------------------------------------------------------------
+# Archive tier (2026-11-30). Lexical only — the compressed summaries have no
+# embedding, so cosine is not available and pretending otherwise would be a lie
+# in the score column.
+# ---------------------------------------------------------------------------
+ARCHIVE_MIN_OVERLAP = 2
+_ARCHIVE_CACHE: list[dict] | None = None
+
+
+def load_archive() -> list[dict]:
+    """Summaries from the compressed store; empty list when the file is absent."""
+    global _ARCHIVE_CACHE
+    if _ARCHIVE_CACHE is not None:
+        return _ARCHIVE_CACHE
+    rows: list[dict] = []
+    if ARCHIVE.exists():
+        with ARCHIVE.open(encoding="utf-8", errors="replace") as fh:
+            for line in fh:
+                line = line.strip()
+                if not line:
+                    continue
+                try:
+                    row = json.loads(line)
+                except json.JSONDecodeError:
+                    continue
+                if row.get("summary"):
+                    rows.append(row)
+    _ARCHIVE_CACHE = rows
+    return rows
+
+
+def rank_archive(query: str, k: int) -> list[dict]:
+    """Keyword recall over the compressed summaries.
+
+    Stricter floor than the active tier (2 shared words instead of 1) on
+    purpose: a summary is a lossy stand-in and one shared word across 53k
+    one-liners matches practically everything. Hits are tagged
+    `source: "archive"` so no caller can mistake a summary for a full episode.
+    """
+    qt = tokens(query)
+    if not qt:
+        return []
+    # A one-word query can never clear a fixed 2-word floor — the tier would be
+    # silently unreachable for exactly the queries that need it most (a name, a
+    # project, a term). Measured 2026-11-30: `indiehackers` has 821 archive
+    # summaries and returned 0 hits under a fixed floor.
+    floor = min(ARCHIVE_MIN_OVERLAP, len(qt))
+    scored = []
+    seen: set[str] = set()
+    for row in load_archive():
+        summary = row.get("summary", "")
+        key = summary.strip().lower()
+        if key in seen:  # the same line is logged repeatedly; one hit is enough
+            continue
+        shared = qt & tokens(summary)
+        if len(shared) >= floor:
+            seen.add(key)
+            scored.append((len(shared), row, shared))
+    # Two stable passes instead of one clever key: newest first, then strongest
+    # overlap first. A single key cannot mix ascending and descending fields.
+    scored.sort(key=lambda x: x[1].get("ts", ""), reverse=True)
+    scored.sort(key=lambda x: -x[0])
+    out = []
+    for overlap, row, shared in scored[:k]:
+        out.append({"score": float(overlap), "sim": 0.0, "overlap": overlap,
+                    "ts": row.get("ts", ""), "kind": row.get("kind", ""),
+                    "text": row.get("summary", "")[:400],
+                    "topic": sorted(shared)[:6], "source": "archive"})
     return out
 
 
@@ -299,12 +395,20 @@ def _native_rank(query: str, k: int):
         return None
 
 
-def rank_query(query: str, k: int = 5) -> list[dict]:
-    """Recall for one query: native index when available, else load + rank."""
+def rank_query(query: str, k: int = 5, archive: bool = True) -> list[dict]:
+    """Recall for one query: native index when available, else load + rank.
+
+    The archive tier is consulted only when the active store comes up thin —
+    fewer than k hits, or not one hit sharing 2+ words. Otherwise a September
+    summary would crowd out a current episode that actually answers the
+    question. Callers that want the archive regardless pass archive=True
+    explicitly; `--no-archive` turns it off.
+    """
     native = _native_rank(query, k)
-    if native is not None:
-        return native
-    return rank(query, load_episodes(), k)
+    hits = native if native is not None else rank(query, load_episodes(), k)
+    if archive and (len(hits) < k or max((h["overlap"] for h in hits), default=0) < 2):
+        hits = hits + rank_archive(query, k)
+    return hits
 
 
 def contradictions(hits: list[dict]) -> list[dict]:
@@ -330,7 +434,12 @@ def render(query: str, hits: list[dict], contra: list[dict]) -> str:
     if not hits:
         return "\n".join(lines + ["_nothing relevant in the episode store_", ""])
     for i, hit in enumerate(hits, 1):
-        lines.append(f"{i}. [{hit['ts'][:16]}] (sim {hit['sim']:.2f}) {hit['text']}")
+        if hit.get("source") == "archive":
+            # Marked loudly: this is a compressed one-liner, not the episode.
+            lines.append(f"{i}. [{hit['ts'][:16]}] (ARCHIVE summary, "
+                         f"{hit['overlap']} shared words) {hit['text']}")
+        else:
+            lines.append(f"{i}. [{hit['ts'][:16]}] (sim {hit['sim']:.2f}) {hit['text']}")
     if contra:
         lines += ["", "## Contradictions in these hits — read the newer one"]
         for c in contra:
@@ -349,15 +458,29 @@ def main(argv: list[str]) -> int:
                     help="write memory/recall_context.md instead of printing")
     ap.add_argument("--stats", action="store_true")
     ap.add_argument("--json", action="store_true")
+    ap.add_argument("--archive", dest="archive", action="store_true", default=None,
+                    help="always consult the compressed archive tier (Sep/Oct)")
+    ap.add_argument("--no-archive", dest="archive", action="store_false",
+                    help="never consult the compressed archive tier")
     args = ap.parse_args(argv)
 
     if args.stats:
         rows = load_episodes()
         kinds: dict[str, int] = {}
+        dims: dict[int, int] = {}
         for row in rows:
             kinds[row.get("kind", "?")] = kinds.get(row.get("kind", "?"), 0) + 1
-        print(json.dumps({"episodes": len(rows), "dim": len(rows[-1]["embedding"]),
+            d = len(row["embedding"])
+            dims[d] = dims.get(d, 0) + 1
+        print(json.dumps({"episodes": len(rows),
+                          "dim": len(rows[-1]["embedding"]),
+                          # A store with more than one dimension is broken: the
+                          # vectors cannot be compared. This is the measurement
+                          # that makes it visible instead of silent.
+                          "dims": {str(k): v for k, v in sorted(dims.items())},
+                          "mixed_space": len(dims) > 1,
                           "kinds": dict(sorted(kinds.items(), key=lambda kv: -kv[1])[:8]),
+                          "archive": {"rows": len(load_archive()), "path": str(ARCHIVE)},
                           "store": str(EPISODES)}, indent=1))
         return 0
 
@@ -365,7 +488,7 @@ def main(argv: list[str]) -> int:
     if not query:
         raise SystemExit("give a query, or --stats")
 
-    hits = rank_query(query, args.k)
+    hits = rank_query(query, args.k, archive=True if args.archive is None else args.archive)
     contra = contradictions(hits)
     text = render(query, hits, contra)
     if args.inject:
