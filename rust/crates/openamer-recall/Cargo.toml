@@ -1,0 +1,17 @@
+[package]
+name = "openamer-recall"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "OpenAmer episodic recall core (behaviour-parity Rust port of scripts/episode_recall.py rank/tokens)"
+
+[lib]
+name = "openamer_recall"
+path = "src/lib.rs"
+crate-type = ["cdylib", "rlib"]
+
+[[bin]]
+name = "openamer-recall"
+path = "src/main.rs"
+
+[dependencies]

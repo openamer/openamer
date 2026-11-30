@@ -272,3 +272,7 @@ apps/vscode/*.vsix
 
 # Rust build artifacts of the OpenAmer OS
 os/target/
+
+# Rust hot-path islands (rust/): build output and shared libraries
+rust/target/
+rust/lib/

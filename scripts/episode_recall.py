@@ -21,9 +21,11 @@ timestamps and the direction (`superseded` = the older one).
 from __future__ import annotations
 
 import argparse
+import ctypes
 import json
 import os
 import re
+import struct
 import sys
 from pathlib import Path
 
@@ -46,9 +48,27 @@ NEGATIVE = {
     "fehlgeschlagen", "fehler", "kaputt", "falsch", "defekt", "abgebrochen",
 }
 POSITIVE = {
-    "fixed", "works", "working", "passed", "green", "solved", "behoben",
+    "fixed", "works", "work", "working", "passed", "green", "solved", "behoben",
     "funktioniert", "grün", "gruen", "gelöst", "geloest", "erfolgreich",
 }
+
+# Negation cues flip the polarity of a nearby polarity word. Word lists alone
+# cannot see a negation, and the failure is silent: measured 2026-11-19,
+# `polarity('index no longer works')` returned +1, `polarity('the gate does not
+# work')` returned 0 and `polarity('der Test ist nicht kaputt')` returned -1 —
+# exactly backwards. Every contradiction pair built from a negated sentence was
+# therefore labelled the wrong way round.
+NEGATION_CUES = {
+    "no", "not", "never", "nothing", "none", "neither", "nor", "without",
+    "nicht", "kein", "keine", "keinen", "keinem", "keiner", "keines", "keinerlei",
+    "nie", "niemals", "nichts", "ohne", "weder", "kaum",
+}
+NEGATION_WINDOW = 4  # cue tokens between the negation and the word it flips
+# German negates after the verb ("funktioniert nicht", "behoben wurde es nicht"),
+# so a cue just BEHIND the polarity word has to flip it too. Kept at 2 tokens:
+# a longer forward window starts flipping words the speaker never negated.
+NEGATION_FORWARD = 2
+_CLAUSE_SPLIT = re.compile(r"[.;:!?,()\[\]\n]|\b(?:aber|and|but|doch)\b")
 STOP = set("""der die das und oder aber ein eine einen einem eines des dem den
 the a an and or but is are was were be been to of in on for with from that this
 ich du er sie es wir ihr mein dein sein ihre habe hat hatte wurde wird werden
@@ -101,19 +121,62 @@ def tokens(text: str) -> set[str]:
     return {w for w in re.findall(r"[a-zäöüß]{4,}", normalise(text)) if w not in STOP}
 
 
+def _clauses(text: str) -> list[list[str]]:
+    """Token lists per clause — a negation never reaches across punctuation."""
+    low = text.lower().replace("\u2019", "'")
+    low = re.sub(r"n't\b", " not", low)  # doesn't -> does not
+    out = []
+    for chunk in _CLAUSE_SPLIT.split(low):
+        toks = re.findall(r"[a-zäöüß]+", chunk)
+        if toks:
+            out.append(toks)
+    return out
+
+
 def polarity(text: str) -> int:
-    words = set(re.findall(r"[a-zäöüß]+", text.lower()))
-    neg = len(words & NEGATIVE)
-    pos = len(words & POSITIVE)
-    if neg > pos:
-        return -1
-    if pos > neg:
+    """-1 / 0 / +1, negation-aware.
+
+    Counted per occurrence inside a clause, and a polarity word whose preceding
+    window holds a negation cue contributes the opposite sign: "the gate does
+    not work" is -1, "nothing failed" is +1.
+    """
+    score = 0
+    for toks in _clauses(text):
+        for i, tok in enumerate(toks):
+            if tok in NEGATIVE:
+                sign = -1
+            elif tok in POSITIVE:
+                sign = 1
+            else:
+                continue
+            around = toks[max(0, i - NEGATION_WINDOW):i] + toks[i + 1:i + 1 + NEGATION_FORWARD]
+            if any(w in NEGATION_CUES for w in around):
+                sign = -sign
+            score += sign
+    if score > 0:
         return 1
+    if score < 0:
+        return -1
     return 0
 
 
+# Abstention floor. Measured 2026-11-19 on the live 8,412-episode store: the
+# nonsense query `zzqxjvzz nonexistentzzqxjv` scored cosine 0.22-0.25 with
+# lexical overlap 0 on EVERY row and still returned k/k "hits", while a real
+# query (`windows installer release provenance`) reached overlap 3 at cosine
+# 0.25 — the stored char-n-gram cosine does not separate the two, so lexical
+# overlap has to decide and cosine survives only as an escape hatch for a
+# match strong enough to stand without shared words.
+MIN_OVERLAP = 1
+SIM_ESCAPE = 0.45
+
+
 def rank(query: str, rows: list[dict], k: int) -> list[dict]:
-    """Cosine over the stored vectors; lexical overlap as the tie-breaker."""
+    """Cosine over the stored vectors; lexical overlap as the tie-breaker.
+
+    Returns [] when nothing clears the abstention floor — a caller that wants
+    "no relevant memory" has to be able to get it.
+    """
     if embed is None or cosine is None:
         raise SystemExit("scripts/embeddings.py is required for recall")
     qv = embed(query)
@@ -130,13 +193,118 @@ def rank(query: str, rows: list[dict], k: int) -> list[dict]:
         recency = 0.03 * (idx / n)
         scored.append((sim + 0.15 * overlap + recency, sim, overlap, row))
     scored.sort(key=lambda x: -x[0])
+    kept = [s for s in scored if s[2] >= MIN_OVERLAP or s[1] >= SIM_ESCAPE]
     out = []
-    for total, sim, overlap, row in scored[:k]:
+    for total, sim, overlap, row in kept[:k]:
         out.append({"score": round(total, 4), "sim": round(sim, 4), "overlap": overlap,
                     "ts": row.get("ts", ""), "kind": row.get("kind", ""),
                     "text": row.get("text", "")[:400],
                     "topic": sorted(qt & tokens(row.get("text", "")))[:6]})
     return out
+
+
+# ---------------------------------------------------------------------------
+# Native fast path (island 2, 2026-11-30).
+#
+# `recall_index` keeps the same vectors and texts in append-friendly binary
+# files; `openamer/lib/openamer_recall.dll` ranks them natively.  Falls back
+# silently to the pure-Python `rank` above when either is missing, so a caller
+# cannot tell the difference beyond the speed.
+# ---------------------------------------------------------------------------
+_NATIVE = None
+_NATIVE_TRIED = False
+
+
+def _load_native():
+    global _NATIVE, _NATIVE_TRIED
+    if _NATIVE_TRIED:
+        return _NATIVE
+    _NATIVE_TRIED = True
+    try:
+        import recall_index  # noqa: E402
+        dll = None
+        cands = [
+            HOME / "openamer" / "lib" / "openamer_recall.dll",
+            HOME / "openamer" / "target" / "release" / "openamer_recall.dll",
+            HOME / "rust" / "lib" / "openamer_recall.dll",
+            HOME / "rust" / "target" / "release" / "openamer_recall.dll",
+        ]
+        for cand in cands:
+            if cand.exists():
+                dll = cand
+                break
+        if dll is None:
+            return None
+        lib = ctypes.CDLL(str(dll))
+        lib.oa_recall_rank.restype = ctypes.c_size_t
+        lib.oa_recall_rank.argtypes = [
+            ctypes.c_void_p, ctypes.c_size_t, ctypes.c_size_t,
+            ctypes.c_char_p, ctypes.c_size_t,
+            ctypes.c_char_p, ctypes.c_size_t,
+            ctypes.c_void_p, ctypes.c_char_p, ctypes.c_size_t,
+            ctypes.c_size_t,
+            ctypes.c_void_p, ctypes.c_void_p, ctypes.c_void_p, ctypes.c_void_p,
+        ]
+        recall_index.ensure()
+        _NATIVE = (lib, recall_index)
+    except Exception:
+        _NATIVE = None
+    return _NATIVE
+
+
+def _native_rank(query: str, k: int):
+    """Native recall, or None when the DLL / index is unavailable."""
+    nat = _load_native()
+    if nat is None or embed is None:
+        return None
+    try:
+        lib, ridx = nat
+        n, dim, vec, meta, blob = ridx.load()
+        if n == 0:
+            return None
+        qv = embed(query)
+        if len(qv) != dim:
+            return None
+        qarr = (ctypes.c_double * dim)(*qv)
+        idx = (ctypes.c_int64 * k)()
+        score = (ctypes.c_double * k)()
+        sim = (ctypes.c_double * k)()
+        ov = (ctypes.c_int64 * k)()
+        qb = query.encode("utf-8")
+        m = lib.oa_recall_rank(
+            ctypes.c_void_p(int(vec.ctypes.data)), n, dim,
+            meta, len(meta), blob, len(blob),
+            ctypes.c_void_p(ctypes.addressof(qarr)), qb, len(qb), k,
+            ctypes.c_void_p(ctypes.addressof(idx)),
+            ctypes.c_void_p(ctypes.addressof(score)),
+            ctypes.c_void_p(ctypes.addressof(sim)),
+            ctypes.c_void_p(ctypes.addressof(ov)),
+        )
+        qt = tokens(query)
+        out = []
+        for i in range(m):
+            j = int(idx[i])
+            t_off, t_len, ts_off, ts_len, k_len = struct.unpack_from("<IIIHH", meta, j * 16)
+            text = blob[t_off:t_off + t_len].decode("utf-8", "replace")
+            out.append({
+                "score": round(score[i], 4), "sim": round(sim[i], 4),
+                "overlap": int(ov[i]),
+                "ts": blob[ts_off:ts_off + ts_len].decode("utf-8", "replace"),
+                "kind": blob[ts_off + ts_len:ts_off + ts_len + k_len].decode("utf-8", "replace"),
+                "text": text[:400],
+                "topic": sorted(qt & tokens(text))[:6],
+            })
+        return out
+    except Exception:
+        return None
+
+
+def rank_query(query: str, k: int = 5) -> list[dict]:
+    """Recall for one query: native index when available, else load + rank."""
+    native = _native_rank(query, k)
+    if native is not None:
+        return native
+    return rank(query, load_episodes(), k)
 
 
 def contradictions(hits: list[dict]) -> list[dict]:
@@ -183,8 +351,8 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--json", action="store_true")
     args = ap.parse_args(argv)
 
-    rows = load_episodes()
     if args.stats:
+        rows = load_episodes()
         kinds: dict[str, int] = {}
         for row in rows:
             kinds[row.get("kind", "?")] = kinds.get(row.get("kind", "?"), 0) + 1
@@ -197,7 +365,7 @@ def main(argv: list[str]) -> int:
     if not query:
         raise SystemExit("give a query, or --stats")
 
-    hits = rank(query, rows, args.k)
+    hits = rank_query(query, args.k)
     contra = contradictions(hits)
     text = render(query, hits, contra)
     if args.inject:

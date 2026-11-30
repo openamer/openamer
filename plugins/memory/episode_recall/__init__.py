@@ -147,12 +147,9 @@ class EpisodeRecallProvider(MemoryProvider):
             return ""
 
         try:
-            from episode_recall import rank as _rank  # noqa: E402
+            from episode_recall import rank_query as _rank_query  # noqa: E402
 
-            rows = self._load_episodes_local()
-            if not rows:
-                return ""
-            hits = _rank(query, rows, self._max_hits)
+            hits = _rank_query(query, self._max_hits)
             if not hits:
                 return ""
             return _render_recall(query, hits)
