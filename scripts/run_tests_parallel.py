@@ -632,9 +632,24 @@ def _run_one_file_once(
     
     subproc_start = time.monotonic()
     # launch the pytest process
+    #
+    # stdin=DEVNULL is load-bearing on Windows, not hygiene. The watchdog is
+    # launched headless (cron / gateway) with no usable stdin, so the inherited
+    # STD_INPUT_HANDLE is invalid. Without an explicit stdin, CPython's
+    # subprocess._get_handles tries to make that invalid handle inheritable,
+    # prints "warning: Making stdin inheritable failed", and hands it to
+    # CreateProcess anyway — every child then dies with
+    # OSError(9, 'Das Handle ist ungültig', None, 6) (WinError 6,
+    # ERROR_INVALID_HANDLE) before pytest is ever reached. Measured
+    # 2026-11-30: 2629/2629 files "could not start", the run reported
+    # "NO TESTS RAN" and the serial retry failed the same way, so the nightly
+    # watchdog was blind — it could not distinguish a broken suite from a
+    # broken launcher. pytest never reads stdin (and `-p no:cacheprovider`-style
+    # capture writes to NUL anyway), so DEVNULL is the correct child stdin.
     proc = subprocess.Popen(
         cmd,
         cwd=repo_root,
+        stdin=subprocess.DEVNULL,
         stdout=subprocess.PIPE,
         stderr=subprocess.STDOUT,
         text=True, encoding="utf-8", errors="replace",
