@@ -1943,7 +1943,7 @@ Ostavite prazno za zadržavanje ${mode} podrazumijevanog.`,
       ageNow: 'sada',
       ageDay: 'd',
       ageHour: 'h',
-      ageMin: 'm',
+      ageMin: 'min',
     },
     dateDivider: {
       today: 'Ranije danas',

@@ -2730,7 +2730,7 @@ Deixa o campo baleiro para manter o valor predeterminado de ${mode}.`,
       },
       prefixes: {
         browser: 'Navegador',
-        web: 'Rede',
+        web: 'Web',
       },
       recoveredMany: count => `Recuperado tras ${count} pasos fallidos`,
       failedMany: count => `Fallaron ${count} pasos`,
