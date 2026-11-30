@@ -237,7 +237,8 @@ def _run_suite(command: list[str], env: dict, output_path: Path):
     output_path.parent.mkdir(parents=True, exist_ok=True)
     with output_path.open("w", encoding="utf-8") as output:
         proc = subprocess.Popen(command, cwd=str(REPO), env=env, stdout=output,
-                                stderr=subprocess.STDOUT, start_new_session=True)
+                                stderr=subprocess.STDOUT, start_new_session=True,
+                                stdin=subprocess.DEVNULL)
         hard_deadline = time.time() + TIMEOUT_S
         last_size = -1
         last_progress = time.time()
