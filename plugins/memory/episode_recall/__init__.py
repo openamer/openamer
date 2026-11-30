@@ -229,10 +229,19 @@ class EpisodeRecallProvider(MemoryProvider):
 def _render_recall(query: str, hits: List[dict]) -> str:
     lines = [f"# Episode recall for: {query[:160]}", ""]
     for i, hit in enumerate(hits, 1):
-        lines.append(
-            f"{i}. [{hit.get('ts', '')[:16]}] (sim {hit.get('sim', 0):.2f}) "
-            f"{hit.get('text', '')[:400]}"
-        )
+        if hit.get("source") == "archive":
+            # A compressed one-liner, not the episode. Say so, or the agent
+            # quotes a summary as if it were the full record.
+            lines.append(
+                f"{i}. [{hit.get('ts', '')[:16]}] (ARCHIVE SUMMARY, not the full "
+                f"episode \u2014 {hit.get('overlap', 0)} shared words) "
+                f"{hit.get('text', '')[:400]}"
+            )
+        else:
+            lines.append(
+                f"{i}. [{hit.get('ts', '')[:16]}] (sim {hit.get('sim', 0):.2f}) "
+                f"{hit.get('text', '')[:400]}"
+            )
     return "\n".join(lines) + "\n"
 
 
