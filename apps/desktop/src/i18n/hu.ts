@@ -194,8 +194,8 @@ export const hu = defineLocale({
     openKeybinds: 'Gyorsbillentyűk',
     layoutEditor: 'Elrendezésszerkesztő',
     layoutEditorTitle: 'Elrendezésszerkesztő — ⌘-click visszaállítja az elrendezést',
-    minimize: 'Kicsinyítés',
-    maximize: 'Nagyítás',
+    minimize: 'Minimalizálás',
+    maximize: 'Maximalizálás',
     closeWindow: 'Bezárás',
   },
   keybinds: {

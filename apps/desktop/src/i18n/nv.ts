@@ -192,9 +192,9 @@ export const nv = defineLocale({
     openKeybinds: 'Naaltsoos yá\'átʼéehgo',
     layoutEditor: 'Layout yá\'átʼéehgo',
     layoutEditorTitle: 'Layout bee haneʼ — âŒ˜-click bee layout áłtsé ádíílííł',
-    minimize: 'Tʼááʼááł',
-    maximize: 'Doo',
-    closeWindow: 'Doo',
+    minimize: 'Tʼáá ályaa',
+    maximize: 'Tʼáá hólǫ́',
+    closeWindow: 'Chʼééh naatʼaʼ',
   },
   keybinds: {
     actions: {
@@ -3297,8 +3297,8 @@ ${mode} tʼáá ałtso átʼéego baa nanináago, tʼáadoo bee naaltsoos da.`,
     search: 'Náháʼá',
     language: 'Béésh',
     theme: 'Hózhó',
-    themeLight: 'Hózhóóh',
-    themeDark: 'Tʼááʼááł',
+    themeLight: 'Tʼáá łah',
+    themeDark: 'Tʼáá tʼáá łah',
     themeSystem: 'Nahatʼá',
   },
 })

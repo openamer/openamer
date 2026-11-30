@@ -3279,7 +3279,7 @@ export const mt = defineLocale({
   },
   menu: {
     file: 'Fajl',
-    view: 'Veduta',
+    view: 'Dehra',
     agent: 'Aġent',
     help: 'Għajnuna',
     newSession: 'Sessjoni ġdida',
