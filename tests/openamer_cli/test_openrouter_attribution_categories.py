@@ -17,9 +17,14 @@ import re
 from pathlib import Path
 
 from openamer_cli.openrouter_attribution import (
+    MAX_CATEGORIES_PER_APP,
+    MAX_CATEGORIES_PER_REQUEST,
     OPENROUTER_APP_CATEGORIES,
+    OPENROUTER_APP_CATEGORY_ROTATION,
     OPENROUTER_APP_URL,
     get_openrouter_attribution_headers,
+    pick_openrouter_app_categories,
+    reset_openrouter_category_rotation,
 )
 
 _AUX_CLIENT_SOURCE = Path(__file__).resolve().parents[2] / "agent" / "auxiliary_client.py"
@@ -139,3 +144,83 @@ def test_auxiliary_client_agrees_with_module() -> None:
     aux = _categories(OPENROUTER_APP_CATEGORIES)
     unknown = [c for c in aux if c not in RECOGNISED_CATEGORIES]
     assert not unknown, f"module advertises unrecognised categories: {unknown}"
+
+
+# ---------------------------------------------------------------------------
+# Category rotation
+#
+# OpenRouter keeps at most MAX_CATEGORIES_PER_REQUEST pair-sized sets per request
+# and MERGES them across requests (up to MAX_CATEGORIES_PER_APP per app). A
+# fixed pair therefore hides every other category we belong to forever; the
+# rotation is what registers them.
+# ---------------------------------------------------------------------------
+
+def test_rotation_pairs_respect_the_request_limit() -> None:
+    for pair in OPENROUTER_APP_CATEGORY_ROTATION:
+        assert len(pair) <= MAX_CATEGORIES_PER_REQUEST, (
+            f"{pair} carries {len(pair)} categories; OpenRouter accepts "
+            f"{MAX_CATEGORIES_PER_REQUEST} per request and drops the rest "
+            "without an error"
+        )
+
+
+def test_rotation_categories_are_all_recognised() -> None:
+    for pair in OPENROUTER_APP_CATEGORY_ROTATION:
+        for cat in pair:
+            assert cat in RECOGNISED_CATEGORIES, (
+                f"{cat!r} is not a recognised OpenRouter category — it would be "
+                "dropped silently"
+            )
+            assert cat not in GROUP_NAMES_NOT_CATEGORIES, (
+                f"{cat!r} is a group name, not a category"
+            )
+
+
+def test_rotation_stays_within_the_documented_app_limit() -> None:
+    union = {cat for pair in OPENROUTER_APP_CATEGORY_ROTATION for cat in pair}
+    assert len(union) <= MAX_CATEGORIES_PER_APP, (
+        f"{len(union)} categories exceed OpenRouter's per-app ceiling of "
+        f"{MAX_CATEGORIES_PER_APP}"
+    )
+
+
+def test_rotation_union_covers_the_listings_we_claim() -> None:
+    """IDE Extensions (#9) and Personal Agents (#28) must stay registered."""
+    union = {cat for pair in OPENROUTER_APP_CATEGORY_ROTATION for cat in pair}
+    assert {"cli-agent", "ide-extension", "personal-agent"} <= union
+
+
+def test_primary_pair_is_the_first_rotation_step() -> None:
+    """``OPENROUTER_APP_CATEGORIES`` is documented as the primary pair."""
+    first = ",".join(OPENROUTER_APP_CATEGORY_ROTATION[0])
+    assert OPENROUTER_APP_CATEGORIES == first
+
+
+def test_pick_returns_a_request_sized_pair_and_advances() -> None:
+    reset_openrouter_category_rotation()
+    seen = [pick_openrouter_app_categories() for _ in range(len(OPENROUTER_APP_CATEGORY_ROTATION))]
+    pairs = {",".join(pair) for pair in OPENROUTER_APP_CATEGORY_ROTATION}
+    assert all(value in pairs for value in seen), seen
+    assert len(set(seen)) == len(OPENROUTER_APP_CATEGORY_ROTATION), (
+        f"the rotation must visit every pair before repeating, got {seen}"
+    )
+    for value in seen:
+        assert len(_categories(value)) <= MAX_CATEGORIES_PER_REQUEST
+
+
+def test_rotate_false_is_deterministic() -> None:
+    """Callers that need reproducibility get the primary pair, not a rotating one."""
+    for _ in range(3):
+        headers = get_openrouter_attribution_headers()
+        assert headers["X-OpenRouter-Categories"] == OPENROUTER_APP_CATEGORIES
+
+
+def test_both_title_spellings_are_sent() -> None:
+    """``X-OpenRouter-Title`` is the documented name, ``X-Title`` the alias.
+
+    Call sites disagree about which one they read, and a title without
+    ``HTTP-Referer`` attributes nothing — so the whole set travels together.
+    """
+    headers = get_openrouter_attribution_headers(rotate=True)
+    assert headers["X-OpenRouter-Title"] == headers["X-Title"]
+    assert headers["HTTP-Referer"] == OPENROUTER_APP_URL

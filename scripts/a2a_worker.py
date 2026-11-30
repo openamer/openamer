@@ -28,6 +28,9 @@ sys.path.insert(0, _os.environ.get("OPENAMER_PYTHONPATH", "."))
 from openamer_cli.a2a.core import IdentityStore, Envelope          # noqa: E402
 from openamer_cli.a2a import relay as R                              # noqa: E402
 from openamer_cli.a2a.relay import verify_note                       # noqa: E402
+from openamer_cli.openrouter_attribution import (                    # noqa: E402
+    get_openrouter_attribution_headers,
+)
 
 WORKER_MAILBOX = "nodeworker"
 DEFAULT_MODEL = "nex-agi/nex-n2.5-mini:free"
@@ -198,11 +201,15 @@ def _ask_openrouter(prompt: str, model: str, key: str) -> dict:
                                       "and helpful."},
                                      {"role": "user", "content": prompt}],
                         "max_tokens": 400}).encode()
+    # Attribution: HTTP-Referer is the *required* identifier — a title without it
+    # creates no app page, so this worker's tokens used to be attributed to
+    # nobody. Share the one app identity instead of inventing a second one.
+    headers = {"Authorization": f"Bearer {key}",
+               "Content-Type": "application/json"}
+    headers.update(get_openrouter_attribution_headers(rotate=True))
     req = urllib.request.Request(
         "https://openrouter.ai/api/v1/chat/completions", data=body, method="POST",
-        headers={"Authorization": f"Bearer {key}",
-                 "Content-Type": "application/json",
-                 "X-Title": "openamer-a2a-worker"})
+        headers=headers)
     try:
         with urllib.request.urlopen(req, timeout=120) as resp:
             data = _json.loads(resp.read().decode("utf-8", "replace"))

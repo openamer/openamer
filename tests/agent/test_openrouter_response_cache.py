@@ -16,21 +16,25 @@ class TestBuildOrHeaders:
     def test_base_attribution_always_present(self):
         """Attribution headers must always be included regardless of cache setting."""
         from agent.auxiliary_client import build_or_headers
-        from openamer_cli.openrouter_attribution import OPENROUTER_APP_CATEGORIES
+        from openamer_cli.openrouter_attribution import OPENROUTER_APP_CATEGORY_ROTATION
 
         headers = build_or_headers(or_config={"response_cache": False})
         assert headers["HTTP-Referer"] == "https://github.com/openamer/openamer"
         assert headers["X-Title"] == "OpenAmer Agent"
-        # Assert against the canonical constant, not a copy of its value: the
+        # Assert against the canonical rotation, not a copy of one value: the
         # category list is OpenRouter's, and it changed once already (the old
         # "coding,productivity" were GROUP names, so OpenRouter discarded both
-        # and the app never appeared in any ranking). Hardcoding the current
-        # string here just re-creates that drift for the next change.
-        assert headers["X-OpenRouter-Categories"] == OPENROUTER_APP_CATEGORIES
+        # and the app never appeared in any ranking). build_or_headers advances
+        # the rotation per client, so the exact pair depends on call order —
+        # what must hold is that it is always a legitimate, documented pair.
+        pairs = {",".join(pair) for pair in OPENROUTER_APP_CATEGORY_ROTATION}
+        assert headers["X-OpenRouter-Categories"] in pairs
         # ...and each entry must be a real OpenRouter category, not a group.
-        for cat in OPENROUTER_APP_CATEGORIES.split(","):
+        for cat in headers["X-OpenRouter-Categories"].split(","):
             assert cat in {
                 "cli-agent", "ide-extension", "personal-agent", "cloud-agent",
+                "programming-app", "native-app-builder", "general-chat",
+                "writing-assistant",
             }, f"{cat!r} is not a recognised OpenRouter category"
 
     def test_cache_enabled(self):
@@ -114,14 +118,26 @@ class TestBuildOrHeaders:
         assert headers["X-OpenRouter-Cache-TTL"] == "600"
 
     def test_returns_fresh_dict(self):
-        """Each call returns a new dict so mutations don't leak."""
+        """Each call returns a new dict so mutations don't leak.
+
+        Compared without the category header: that one legitimately rotates per
+        call (OpenRouter keeps two per request and merges them per app), so it is
+        the one value two consecutive calls may disagree on by design.
+        """
         from agent.auxiliary_client import build_or_headers
 
         cfg = {"response_cache": True}
         h1 = build_or_headers(or_config=cfg)
         h2 = build_or_headers(or_config=cfg)
         assert h1 is not h2
+        cats1 = h1.pop("X-OpenRouter-Categories")
+        cats2 = h2.pop("X-OpenRouter-Categories")
         assert h1 == h2
+        assert len(cats1.split(",")) <= 2 and len(cats2.split(",")) <= 2
+
+        # Mutating one dict must not affect the next result.
+        h1["X-Test"] = "polluted"
+        assert "X-Test" not in build_or_headers(or_config=cfg)
 
     def test_none_config_falls_back_to_load_config(self):
         """When or_config is None, build_or_headers reads from load_config()."""
