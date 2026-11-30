@@ -3285,7 +3285,7 @@ export const zhHant = defineLocale({
     settings: '設定',
     sidebar: '側邊欄',
     fileBrowser: '檔案瀏覽器',
-    layoutEditor: '版面編輯器',
+    layoutEditor: '版面配置編輯器',
     skills: '技能',
     cron: '排程工作',
     profiles: '設定檔',

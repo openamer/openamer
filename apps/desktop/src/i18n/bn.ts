@@ -192,8 +192,8 @@ export const bn = defineLocale({
     openKeybinds: 'কীবোর্ড শর্টকাট',
     layoutEditor: 'লেআউট এডিটর',
     layoutEditorTitle: 'লেআউট এডিটর — ⌘-click করলে লেআউট রিসেট হয়',
-    minimize: 'ন্যূনতম করুন',
-    maximize: 'সর্বাধিক করুন',
+    minimize: 'মিনিমাইজ',
+    maximize: 'ম্যাক্সিমাইজ',
     closeWindow: 'বন্ধ করুন',
   },
   keybinds: {
@@ -3279,9 +3279,9 @@ export const bn = defineLocale({
   },
   menu: {
     file: 'ফাইল',
-    view: 'দৃশ্য',
+    view: 'ভিউ',
     agent: 'এজেন্ট',
-    help: 'সাহায্য',
+    help: 'সহায়তা',
     newSession: 'নতুন সেশন',
     settings: 'সেটিংস',
     sidebar: 'সাইডবার',
@@ -3297,8 +3297,8 @@ export const bn = defineLocale({
     search: 'অনুসন্ধান',
     language: 'ভাষা',
     theme: 'থিম',
-    themeLight: 'হালকা',
-    themeDark: 'গাঢ়',
+    themeLight: 'লাইট',
+    themeDark: 'ডার্ক',
     themeSystem: 'সিস্টেম',
   },
 })

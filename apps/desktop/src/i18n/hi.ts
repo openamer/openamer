@@ -194,8 +194,8 @@ export const hi = defineLocale({
     openKeybinds: 'कीबोर्ड शॉर्टकट',
     layoutEditor: 'लेआउट संपादक',
     layoutEditorTitle: 'लेआउट संपादक — Cmd/Ctrl+क्लिक लेआउट रीसेट करता है',
-    minimize: 'न्यूनतम करें',
-    maximize: 'अधिकतम करें',
+    minimize: 'छोटा करें',
+    maximize: 'बड़ा करें',
     closeWindow: 'बंद करें',
   },
   keybinds: {
@@ -3278,7 +3278,7 @@ export const hi = defineLocale({
   },
   menu: {
     file: 'फ़ाइल',
-    view: 'दृश्य',
+    view: 'देखें',
     agent: 'एजेंट',
     help: 'सहायता',
     newSession: 'नया सत्र',
