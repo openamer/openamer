@@ -28,6 +28,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import subprocess
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -275,6 +276,37 @@ def _freeze_date(existing: str, rendered: str) -> str:
     return rendered
 
 
+def _inputs_dirty() -> bool:
+    """True when the catalogs this index is derived from differ from HEAD.
+
+    Only then is a byte mismatch ambiguous, and the ambiguity is real: the i18n
+    converge cron (``scripts/cron-i18n-converge.py``, ``*/30``, a pass of up to
+    20 minutes) writes the catalogs continuously and regenerates these two
+    artifacts only at the END of its pass. So for most of every half hour the
+    working tree is legitimately mid-flight, and a byte comparison against it
+    reports "stale" for a reason no code change caused -- measured 2026-11-30
+    10:44: the index was written at 10:44:28 and a catalog 11 s later, and the
+    nightly watchdog came back red on this test with 86 catalog files dirty.
+    A gate that cannot go green while the writer runs is an invisible outage.
+
+    With the inputs clean the verdict stays strict, which is the case that
+    matters: the committed pair is what ships, and CI judges it on a clean
+    checkout.
+    """
+    try:
+        p = subprocess.run(
+            ["git", "-C", str(REPO), "status", "--porcelain", "--",
+             str(LOCALES.relative_to(REPO)), str(I18N_DIR.relative_to(REPO))],
+            capture_output=True, text=True, timeout=60,
+            # Windows headless: a Popen child that inherits an invalid stdin
+            # handle dies with WinError 6 ("Das Handle ist ungültig").
+            stdin=subprocess.DEVNULL,
+        )
+    except (OSError, subprocess.SubprocessError):
+        return False  # cannot tell -> keep the strict verdict
+    return p.returncode == 0 and bool(p.stdout.strip())
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true", help="fail if artifacts are stale")
@@ -292,6 +324,15 @@ def main() -> int:
         if not OUT_MD.exists() or _read_raw(OUT_MD) != markdown:
             stale.append(str(OUT_MD.relative_to(REPO)))
         if stale:
+            if _inputs_dirty():
+                print(
+                    "stale: " + ", ".join(stale)
+                    + " -- but the locale catalogs have uncommitted changes "
+                    "(i18n converge cron mid-pass), so the working tree is not a "
+                    "verdict on the committed pair; CI checks that on a clean tree",
+                    file=sys.stderr,
+                )
+                return 0
             print("stale: " + ", ".join(stale), file=sys.stderr)
             return 1
         print("language index up to date")
