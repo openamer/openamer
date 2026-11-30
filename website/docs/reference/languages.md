@@ -53,7 +53,7 @@ A new language is done when its catalog differs from English, the desktop
 
 ## The full list
 
-Generated 2026-11-28 from the repository. RTL = right-to-left script.
+Generated 2026-11-30 from the repository. RTL = right-to-left script.
 
 | Code | Language | English | CLI | Desktop | Dir |
 |---|---|---|---|---|---|
@@ -131,7 +131,7 @@ Generated 2026-11-28 from the repository. RTL = right-to-left script.
 | `ga` | Gaeilge | Irish | 95% | 98% | LTR |
 | `it` | Italiano | Italian | 92% | 88% | LTR |
 | `ja` | 日本語 | Japanese | 96% | 99% | LTR |
-| `jv` | Basa Jawa | Javanese | 92% | 97% | LTR |
+| `jv` | Basa Jawa | Javanese | 92% | 96% | LTR |
 | `kl` | Kalaallisut | Kalaallisut | 94% | 97% | LTR |
 | `kn` | ಕನ್ನಡ | Kannada | 95% | 97% | LTR |
 | `kr` | Kanuri | Kanuri | 92% | 79% | LTR |
