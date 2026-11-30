@@ -1027,7 +1027,7 @@ export const ml = defineLocale({
     projectEmpty: 'സെഷനുകൾ ഇല്ല',
     noSessions: 'സെഷനുകൾ ഇല്ല',
     newSessionIn: label => `${label}-ൽ പുതിയ സെഷൻ`,
-    showMoreIn: (count, label) => `${label}-ൽ ${count} കൂടുതൽ കാണിക്കുക`,
+    showMoreIn: (count, label) => `${label} ൽ ${count} കൂടുതൽ കാണിക്കുക`,
     loadCount: step => `${step} കൂടുതൽ ലോഡ് ചെയ്യുക`,
   },
   composer: {
@@ -3292,7 +3292,7 @@ export const ml = defineLocale({
     agents: 'ഏജന്റുകൾ',
     artifacts: 'ആർട്ടിഫാക്ടുകൾ',
     keybinds: 'കീബോർഡ് കുറുക്കുവഴികൾ',
-    about: 'OpenAmer-നെക്കുറിച്ച്',
+    about: 'OpenAmer-നെ കുറിച്ച്',
     search: 'തിരയുക',
     language: 'ഭാഷ',
     theme: 'തീം',

@@ -1957,9 +1957,9 @@ export const he = defineLocale({
     openKeybinds: 'קיצורי מקלדת',
     layoutEditor: 'עורך פריסה',
     layoutEditorTitle: 'עורך פריסה — ⌘-לחיצה מאפסת את הפריסה',
-    minimize: 'מזער',
-    maximize: 'הגדל',
-    closeWindow: 'סגור',
+    minimize: 'מזעור',
+    maximize: 'הגדלה',
+    closeWindow: 'סגירה',
   },
   messaging: {
     search: 'חפש הודעות...',
