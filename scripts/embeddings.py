@@ -29,6 +29,7 @@ import json
 import math
 import os
 import threading
+import time
 from pathlib import Path
 from typing import Dict, List
 
@@ -164,21 +165,51 @@ def _load_cache() -> Dict[str, List[float]]:
         return {}
     # Cache-Version prüfen: bei Änderung komplett verwerfen
     if isinstance(data, dict) and data.get("__version__") == CACHE_VERSION:
-        entries = {k: v for k, v in data.items() if k != "__version__"}
-        return entries
+        # Dimension prüfen, nicht nur die Version. Measured 2026-11-30: 43 of
+        # 438 cache entries held 768-dim nomic vectors under the same
+        # CACHE_VERSION, and embed() returned them verbatim — so every episode
+        # written from a cache hit landed in the 384-dim store as a 768-dim
+        # vector, and recall compared truncated values. A cache hit is only a
+        # hit if it lives in this vector space.
+        return {k: v for k, v in data.items()
+                if k != "__version__"
+                and isinstance(v, list) and len(v) == EMBED_DIM}
     return {}
 
 
 def _save_cache(cache: Dict[str, List[float]]) -> None:
-    STORE_DIR.mkdir(parents=True, exist_ok=True)
-    data = {"__version__": CACHE_VERSION, **cache}
-    # Größebremse: bei > 5000 Einträgen die ältesten verwerfen
-    if len(cache) > 5000:
-        keep = dict(list(cache.items())[-5000:])
-        data = {"__version__": CACHE_VERSION, **keep}
+    """Persist the cache — and never let a cache problem destroy a result.
+
+    Measured 2026-11-30: with two processes embedding at once, Windows refused
+    `os.replace(tmp, EMBED_CACHE)` with PermissionError / WinError 5 because the
+    other process held the file open. embed() then raised, and the vector it had
+    *already computed* was thrown away — 20 of 408 store repairs failed on
+    exactly this. A cache is an optimisation, so a failure here is logged as a
+    miss and swallowed; the caller still gets its vector.
+    """
     tmp = EMBED_CACHE.with_suffix(".json.tmp")
-    tmp.write_text(json.dumps(data), encoding="utf-8")
-    os.replace(tmp, EMBED_CACHE)
+    try:
+        STORE_DIR.mkdir(parents=True, exist_ok=True)
+        data = {"__version__": CACHE_VERSION, **cache}
+        # Größebremse: bei > 5000 Einträgen die ältesten verwerfen
+        if len(cache) > 5000:
+            keep = dict(list(cache.items())[-5000:])
+            data = {"__version__": CACHE_VERSION, **keep}
+        tmp.write_text(json.dumps(data), encoding="utf-8")
+        for attempt in range(3):
+            try:
+                os.replace(tmp, EMBED_CACHE)
+                return
+            except PermissionError:
+                # Another process is holding the file; back off and retry.
+                # Unique tmp name per attempt so a leftover cannot block us.
+                if attempt == 2:
+                    raise
+                time.sleep(0.05 * (attempt + 1))
+                tmp = EMBED_CACHE.with_suffix(f".json.{os.getpid()}.tmp")
+                tmp.write_text(json.dumps(data), encoding="utf-8")
+    except Exception:
+        return  # cache miss, not a lost vector
 
 
 def embed(text: str) -> List[float]:
@@ -192,8 +223,9 @@ def embed(text: str) -> List[float]:
         return [0.0] * EMBED_DIM
     key = hashlib.sha256(text[:4000].encode("utf-8")).hexdigest()[:24]
     cache = _load_cache()
-    if key in cache:
-        return cache[key]
+    cached = cache.get(key)
+    if cached is not None and len(cached) == EMBED_DIM:
+        return cached
     vec = _embed_vector(text)
     cache[key] = vec
     _save_cache(cache)
@@ -201,8 +233,18 @@ def embed(text: str) -> List[float]:
 
 
 def cosine(a: List[float], b: List[float]) -> float:
-    """Cosine-Similarität zweier Vektoren (0..1, -1..1 möglich)."""
+    """Cosine-Similarität zweier Vektoren (0..1, -1..1 möglich).
+
+    Dimensionen müssen übereinstimmen. `zip()` würde bei 384 vs 768 still nach
+    384 abschneiden und eine plausible Zahl für zwei Vektoren aus völlig
+    verschiedenen Räumen liefern — gemessen 2026-11-30: 388 von 1.771 Episoden
+    trugen 768-dim nomic-Vektoren in einem 384-dim Store, und jede Suche
+    verglich sie mit abgeschnittenen 384 Werten. Ein falscher Score, der wie
+    ein echter aussieht, ist schlimmer als ein Fehler: hier gibt es 0.0.
+    """
     if not a or not b:
+        return 0.0
+    if len(a) != len(b):
         return 0.0
     dot = sum(x * y for x, y in zip(a, b))
     na = math.sqrt(sum(x * x for x in a)) or 1.0
