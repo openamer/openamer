@@ -9154,10 +9154,17 @@ ipcMain.on('openamer:zoom:set-percent', (event, percent) => {
 ipcMain.handle('openamer:window:action', (event, action) => {
   const target = BrowserWindow.fromWebContents(event.sender)
 
-  if (!target || target.isDestroyed()) return false
-  if (action === 'minimize') target.minimize()
-  else if (action === 'maximize') target.isMaximized() ? target.unmaximize() : target.maximize()
-  else if (action === 'close') target.close()
+  if (!target || target.isDestroyed()) {
+    return false
+  }
+
+  if (action === 'minimize') {
+    target.minimize()
+  } else if (action === 'maximize') {
+    target.isMaximized() ? target.unmaximize() : target.maximize()
+  } else if (action === 'close') {
+    target.close()
+  }
 
   return true
 })
