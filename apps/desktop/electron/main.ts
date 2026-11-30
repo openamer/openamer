@@ -8718,7 +8718,7 @@ function spawnPetOverlayWindow(bounds) {
     height: Math.max(80, Math.round(bounds?.height || 220)),
     x: Number.isFinite(bounds?.x) ? Math.round(bounds.x) : undefined,
     y: Number.isFinite(bounds?.y) ? Math.round(bounds.y) : undefined,
-    frame: false,
+    titleBarStyle: 'hidden',
     transparent: true,
     resizable: false,
     movable: true,
@@ -9149,6 +9149,24 @@ ipcMain.on('openamer:zoom:set-percent', (event, percent) => {
   }
 
   setAndPersistZoomLevel(window, percentToZoomLevel(Number(percent)))
+})
+
+ipcMain.handle('openamer:window:action', (event, action) => {
+  const target = BrowserWindow.fromWebContents(event.sender)
+
+  if (!target || target.isDestroyed()) {
+    return false
+  }
+
+  if (action === 'minimize') {
+    target.minimize()
+  } else if (action === 'maximize') {
+    target.isMaximized() ? target.unmaximize() : target.maximize()
+  } else if (action === 'close') {
+    target.close()
+  }
+
+  return true
 })
 
 // --- Pet overlay (pop-out mascot) -----------------------------------------
@@ -11143,11 +11161,12 @@ app.whenReady().then(() => {
     rememberLog(`[tls] could not load Windows system CA certificates: ${systemCa.error}`)
   }
 
-  if (IS_MAC) {
-    Menu.setApplicationMenu(buildApplicationMenu())
-  } else {
-    Menu.setApplicationMenu(null)
-  }
+  // Windows and Linux used to get `null` here, so their windows had NO menu at
+  // all -- File/Edit/View/Window/Help were built by buildApplicationMenu() and
+  // then thrown away, while macOS users had them. Discoverability must not
+  // depend on the OS: the template is already platform-aware (File gets
+  // `role: 'quit'` off macOS, the app submenu is macOS-only).
+  Menu.setApplicationMenu(buildApplicationMenu())
 
   installMediaPermissions()
   registerMediaProtocol()

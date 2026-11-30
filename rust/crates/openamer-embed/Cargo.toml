@@ -1,0 +1,18 @@
+[package]
+name = "openamer-embed"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "OpenAmer embedding core (numpy-exact Rust port of scripts/embeddings.py)"
+
+[lib]
+name = "openamer_embed"
+path = "src/lib.rs"
+crate-type = ["cdylib", "rlib"]
+
+[[bin]]
+name = "openamer-embed"
+path = "src/main.rs"
+
+[dependencies]
+sha2 = "0.10"

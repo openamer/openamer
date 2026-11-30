@@ -12542,6 +12542,120 @@ def _taskkill_reports_missing_process(returncode: int, reason: str) -> bool:
     return any(marker in lowered for marker in _TASKKILL_MISSING_PROCESS_MARKERS)
 
 
+_DESKTOP_LAUNCHER_NAMES = {"openamer.exe", "openamer"}
+
+
+def _desktop_launcher_running() -> bool:
+    """Return True if an OpenAmer *Desktop* launcher process is alive right now.
+
+    ``_desktop_managed_pids`` answers "which holders would the desktop
+    respawn?" — but it answers it by walking ancestor chains, and an ancestor
+    chain outlives the ancestor: once the Electron app has quit, its recorded
+    parent PIDs are still on the children, so a naive walk can keep calling
+    them "desktop-managed" forever. That is the exact shape of the dead end
+    measured on 2026-11-30: the desktop handoff exited the app, the Python
+    side re-measured, found two holders it believed the app still owned, and
+    aborted the update with "close all OpenAmer windows" — a message printed
+    into the very window the user was being told to close. The update button
+    could never complete, on any install, from the app itself.
+
+    The question that actually decides killability is not "who was your
+    parent" but "is the thing that would respawn you still alive". That is
+    this function.
+
+    The CLI shim (``venv\\Scripts\\openamer.exe``) is NOT a desktop launcher:
+    excluding it keeps an update started from a terminal from mistaking its
+    own parent for the Electron app.
+    """
+    if not _is_windows():
+        return False
+    try:
+        import psutil
+    except Exception:
+        return False
+
+    own_pid = os.getpid()
+    try:
+        proc_iter = psutil.process_iter(["pid", "name", "exe"])
+    except Exception:
+        return False
+    for proc in proc_iter:
+        try:
+            info = proc.info
+        except Exception:
+            continue
+        name = (info.get("name") or "").lower()
+        if name not in _DESKTOP_LAUNCHER_NAMES:
+            continue
+        try:
+            pid = int(info.get("pid"))
+        except (TypeError, ValueError):
+            continue
+        if pid == own_pid:
+            continue
+        exe_low = str(info.get("exe") or "").lower().replace("/", "\\")
+        if "\\scripts\\" in exe_low:
+            # venv CLI shim, not the Electron app.
+            continue
+        return True
+    return False
+
+
+def _kill_venv_holders_for_update(
+    holders: list[tuple[int, str, str]],
+    *,
+    rounds: int = 3,
+    launcher_wait_s: float = 30.0,
+) -> list[tuple[int, str, str]]:
+    """Clear venv-interpreter holders so the dependency sync can proceed.
+
+    Desktop-aware: holders the Electron app would respawn are only protected
+    while that app is actually running. Once it has exited they are orphans,
+    nothing restarts them, and refusing them strands the update on a message
+    the user cannot act on (see ``_desktop_launcher_running``).
+
+    Returns whatever is *still* holding the venv after the attempts, so the
+    caller decides between aborting and continuing — this helper never assumes
+    a kill landed; it re-measures (``_detect_venv_python_processes``).
+    """
+    import time
+
+    remaining = list(holders)
+    launch_deadline = time.time() + max(launcher_wait_s, 0.0)
+    announced_wait = False
+
+    for _ in range(max(rounds, 1)):
+        if not remaining:
+            return []
+        launcher_alive = _desktop_launcher_running()
+        managed = _desktop_managed_pids() if launcher_alive else set()
+        killable = [pid for pid, _name, _cmd in remaining if pid not in managed]
+        if killable:
+            print(
+                f"⟲ --auto-kill: terminating {len(killable)} blocking "
+                f"background process(es)…"
+            )
+            killed, failed = _auto_kill_blocking_processes(killable)
+            for pid in killed:
+                print(f"    ✓ stopped PID {pid}")
+            for pid, reason in failed:
+                print(f"    ✗ could not stop PID {pid}: {reason}")
+        elif launcher_alive and not announced_wait:
+            print("→ Waiting for the OpenAmer Desktop to exit before updating…")
+            announced_wait = True
+
+        remaining = _detect_venv_python_processes()
+        if not remaining:
+            return []
+        if not _desktop_launcher_running():
+            # Orphans now — the next round kills them instead of protecting them.
+            continue
+        if time.time() >= launch_deadline:
+            break
+        time.sleep(1.0)
+    return remaining
+
+
 def _auto_kill_blocking_processes(pids: list[int]) -> tuple[list[int], list[tuple[int, str]]]:
     """Terminate the background processes that block ``openamer update``.
 
@@ -12771,29 +12885,17 @@ def _cmd_update_impl(args, gateway_mode: bool):
             if getattr(args, "auto_kill", False) or getattr(args, "force", False):
                 # --auto-kill: terminate the standalone daemons (session_to_brain
                 # watchers, fixed-port gateway) but leave the Desktop app's own
-                # supervised backend alone — killing it is futile (the app
-                # respawns it). If only desktop-managed holders remain, fall
-                # through to the normal abort so the user closes the app.
-                _managed = _desktop_managed_pids()
-                _killable = [p for p, _, _ in _venv_holders if p not in _managed]
-                if _killable:
-                    print(
-                        f"⟲ --auto-kill: terminating {len(_killable)} blocking "
-                        f"background process(es)…"
-                    )
-                    _killed, _failed = _auto_kill_blocking_processes(_killable)
-                    for _pid in _killed:
-                        print(f"    ✓ stopped PID {_pid}")
-                    for _pid, _reason in _failed:
-                        print(f"    ✗ could not stop PID {_pid}: {_reason}")
-                # Re-measure instead of trusting the kill. A stop that did not
-                # actually land (stale PID, access denied, respawned by a
-                # watchdog) must NOT be read as "cleared": this guard exists so
-                # the dependency sync never rewrites .pyd files under a live
-                # interpreter, and assuming success would recreate exactly the
-                # half-updated venv it protects against. Anything still holding
-                # the venv -- managed, unkillable, or newly spawned -- aborts.
-                _remaining = _detect_venv_python_processes()
+                # supervised backend alone while the app is alive — killing it is
+                # futile, the app respawns it. Once the app has exited those same
+                # PIDs are orphans: nobody respawns them, and refusing them was
+                # the trap that made the Desktop Update button impossible to
+                # complete (measured 2026-11-30: handoff exited the app, the
+                # holder re-measure still called two orphans "desktop-managed",
+                # and the update aborted with "close all OpenAmer windows" —
+                # printed inside the window it told the user to close).
+                # _kill_venv_holders_for_update decides on "is the app alive?",
+                # not "who is your ancestor?", and re-measures every round.
+                _remaining = _kill_venv_holders_for_update(_venv_holders)
                 if _remaining:
                     print(_format_venv_python_holders_message(_remaining))
                     _resume_windows_gateways_after_update(_windows_gateway_resume)

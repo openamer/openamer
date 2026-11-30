@@ -54,6 +54,7 @@ import argparse
 import json
 import os
 import sqlite3
+import subprocess
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -100,6 +101,46 @@ def load_jobs() -> list[dict]:
     return [job for job in jobs if isinstance(job, dict)]
 
 
+def _pid_alive(pid) -> bool | None:
+    """True/False for a live/dead pid, None when it cannot be measured.
+
+    Two platform paths, on purpose. On Windows ``tasklist`` decoded with
+    errors="replace": a strict utf-8 read raises inside the reader thread and
+    every pid then looks dead (the same defect that made the gateway watchdog
+    see "no state" on a healthy gateway). On POSIX ``os.kill(pid, 0)`` is the
+    portable probe -- signal 0 runs the permission and existence checks without
+    sending anything.
+
+    Measured 2026-11-29: the Windows-only version returned None on the Linux CI
+    runner, so ``gone`` was False for every row and the zombie finding silently
+    disappeared. The Linux test caught it on the first push.
+    """
+    try:
+        pid = int(pid)
+    except (TypeError, ValueError):
+        return None
+    if pid <= 0:
+        return None
+    if os.name != "nt":
+        try:
+            os.kill(pid, 0)  # windows-footgun: ok — this branch is POSIX-only (guarded above)
+        except ProcessLookupError:
+            return False
+        except PermissionError:
+            return True          # exists, just not ours
+        except OSError:
+            return None
+        return True
+    try:
+        out = subprocess.run(
+            ["tasklist", "/FI", f"PID eq {pid}", "/NH"],
+            capture_output=True, timeout=30, encoding="utf-8", errors="replace",
+        ).stdout or ""
+    except (OSError, subprocess.SubprocessError):
+        return None
+    return str(pid) in out
+
+
 def newest_executions() -> tuple[dict[str, dict], timedelta]:
     """job_id -> its newest durable execution row, plus the window those rows cover."""
     if not EXECUTIONS.is_file():
@@ -108,13 +149,13 @@ def newest_executions() -> tuple[dict[str, dict], timedelta]:
     connection = sqlite3.connect(uri, uri=True, timeout=15)
     try:
         cursor = connection.execute(
-            "SELECT job_id, status, started_at, finished_at, claimed_at, error "
+            "SELECT job_id, status, started_at, finished_at, claimed_at, error, pid "
             "FROM executions"
         )
         newest: dict[str, dict] = {}
         earliest = None
         latest = None
-        for job_id, status, started_at, finished_at, claimed_at, error in cursor:
+        for job_id, status, started_at, finished_at, claimed_at, error, pid in cursor:
             stamp = parse_time(finished_at) or parse_time(started_at) or parse_time(claimed_at)
             if stamp is None:
                 continue
@@ -128,6 +169,7 @@ def newest_executions() -> tuple[dict[str, dict], timedelta]:
                     "status": status,
                     "at": stamp,
                     "error": (error or "")[:160],
+                    "pid": pid,
                 }
         window = (latest - earliest) if earliest and latest else timedelta(0)
         return newest, window
@@ -190,29 +232,52 @@ def findings(now: datetime | None = None) -> list[dict]:
             continue
 
         expected = STATUS_EQUIVALENTS.get(verdict)
-        if run["status"] == "running":
+        if run["status"] in ("running", "claimed"):
             # In flight is not a contradiction; only a run that overstays is.
-            if now - run["at"] > hung_after:
+            # "claimed" belongs here too: the dispatcher has taken the job but
+            # not started it yet. Measured 2026-11-26: five jobs flagged as
+            # disagreeing one second after being claimed -- a gate that cries
+            # on every dispatch tick is a gate nobody reads.
+            #
+            # But "running" with a pid that no longer exists is not in flight at
+            # all: measured 2026-11-26, two runs of the Growth Loop sat in the
+            # table as 'running' while no process carried them, and the board
+            # stayed quiet for an hour until the grace expired. The row outlives
+            # the process, and only the process was ever alive.
+            gone = _pid_alive(run.get("pid")) is False
+            if gone or now - run["at"] > hung_after:
                 out.append(
                     {
-                        "check": "HUNG",
+                        "check": "ZOMBIE" if gone else "HUNG",
                         "job": name,
                         "id": job_id,
                         "detail": (
-                            f"execution still 'running' since {run['at'].isoformat()} "
+                            f"execution '{run['status']}' since {run['at'].isoformat()} but pid "
+                            f"{run.get('pid')} is gone -- the row outlived its process"
+                            if gone else
+                            f"execution still '{run['status']}' since {run['at'].isoformat()} "
                             f"({now - run['at']} > {hung_after})"
                         ),
                     }
                 )
         elif run["status"] == "unknown":
+            # An owner that exited with the scheduler (machine suspended, gateway
+            # restarted) leaves this exact shape. That is an interruption, not a
+            # job that lied -- and a check that reports it as a lie every time the
+            # laptop sleeps is a check you learn to ignore.
+            explained = "scheduler restarted" in (run["error"] or "").lower()
             out.append(
                 {
-                    "check": "UNKNOWN",
+                    "check": "INTERRUPTED" if explained else "UNKNOWN",
                     "job": name,
                     "id": job_id,
+                    "explained": explained,
                     "detail": (
                         f"newest execution ({run['at'].isoformat()}) never reached a terminal "
                         "state; side effects are unknown"
+                        + (" -- the owner exited with the scheduler (machine suspended or "
+                           "gateway restarted), which is an interruption, not a verdict"
+                           if explained else "")
                     ),
                 }
             )
@@ -259,16 +324,27 @@ def main() -> int:
         print(f"CRON-DRIFT: cannot read the inputs: {exc}", file=sys.stderr)
         return 2
 
+    unexplained = [f for f in found if not f.get("explained")]
+
     if args.json:
-        print(json.dumps({"findings": found, "count": len(found)}, indent=2, ensure_ascii=False))
-        return 1 if found else 0
+        print(json.dumps({"findings": found, "count": len(found),
+                          "unexplained": len(unexplained)}, indent=2, ensure_ascii=False))
+        return 1 if unexplained else 0
 
     if not found:
         return 0  # healthy stays silent
 
-    print(f"CRON-DRIFT: {len(found)} job(s) whose reported verdict is not their history")
+    if not unexplained:
+        # Everything was caused by the scheduler exiting under the run. Worth
+        # stating once, but not an alarm: nobody has a verdict to fix.
+        print(f"CRON-DRIFT: {len(found)} interruption(s), all explained by a scheduler exit")
+        for item in found:
+            print(f"  {item['check']:<11} {item['job'][:42]:<42} {item['detail']}")
+        return 0
+
+    print(f"CRON-DRIFT: {len(unexplained)} job(s) whose reported verdict is not their history")
     for item in found:
-        print(f"  {item['check']:<9} {item['job'][:42]:<42} {item['detail']}")
+        print(f"  {item['check']:<11} {item['job'][:42]:<42} {item['detail']}")
     return 1
 
 

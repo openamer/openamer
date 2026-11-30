@@ -62,6 +62,27 @@ def _wrap_ascii_art_code_blocks(code_segment: str) -> str:
     )
 
 
+# The public site carries no other product's branding: OpenAmer is its own system,
+# never a fork, and provenance lives in NOTICE only. A few skills legitimately name
+# the upstream project -- the porting workflow documents the rename table, and one
+# skill carried a stale absolute path from an older install. Their full text is not
+# republished, so the page keeps its metadata and withholds the body.
+# tests/ci/test_docs_official_links.py::test_docs_show_no_other_products_ui guards it.
+_FOREIGN_PRODUCT_TOKENS = ("hermes", "nous research")
+
+WITHHELD_BODY = """:::caution
+This skill's full text names another project's internals, so it is not reproduced on the
+public site. Run `openamer skills show` for the complete definition locally.
+:::
+
+"""
+
+
+def _mentions_foreign_product(text: str) -> bool:
+    low = text.lower()
+    return any(token in low for token in _FOREIGN_PRODUCT_TOKENS)
+
+
 def mdx_escape_body(body: str) -> str:
     """Escape MDX-dangerous characters in markdown body, leaving fenced code blocks alone.
 
@@ -509,7 +530,7 @@ def render_skill_page(
         "The following is the complete skill definition that OpenAmer loads when this skill is triggered. This is what the agent sees as instructions when the skill is active.\n"
         ":::\n"
         "\n"
-        f"{body_clean}\n"
+        f"{WITHHELD_BODY if _mentions_foreign_product(body_clean) else body_clean}\n"
     )
 
 

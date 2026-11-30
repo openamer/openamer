@@ -2,6 +2,8 @@ import { useStore } from '@nanostores/react'
 import { type ComponentProps, type MouseEvent, type ReactNode, useEffect, useState } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
 
+import logoUrl from '@/assets/logo-64.png'
+import { LanguageSwitcher } from '@/components/language-switcher'
 import { toggleLayoutEditMode } from '@/components/pane-shell/edit-mode'
 import { resetLayoutTree } from '@/components/pane-shell/tree/store'
 import { Button } from '@/components/ui/button'
@@ -10,6 +12,7 @@ import { Tip, TipKeybindLabel } from '@/components/ui/tooltip'
 import { useI18n } from '@/i18n'
 import { triggerHaptic } from '@/lib/haptics'
 import { cn } from '@/lib/utils'
+import { setCommandPaletteOpen } from '@/store/command-palette'
 import { $hapticsMuted, toggleHapticsMuted } from '@/store/haptics'
 import {
   $fileBrowserOpen,
@@ -18,6 +21,7 @@ import {
   togglePanesFlipped,
   toggleSidebarOpen
 } from '@/store/layout'
+import { useTheme } from '@/themes/context'
 
 import { appViewForPath, isOverlayView, SETTINGS_ROUTE } from '../routes'
 
@@ -123,7 +127,21 @@ export function TitlebarControls({ leftTools = [], tools = [], onOpenSettings }:
   const leftEdge = { open: sidebarOpen, toggle: toggleSidebarOpen }
   const rightEdge = { open: fileBrowserOpen, toggle: toggleFileBrowserOpen }
 
-  const leftToolbarTools: TitlebarTool[] = [
+  const { mode: themeMode, setMode } = useTheme()
+  const nextThemeMode = themeMode === 'light' ? 'dark' : themeMode === 'dark' ? 'system' : 'light'
+  const themeIcon = themeMode === 'dark' ? 'circle-filled' : themeMode === 'system' ? 'device-desktop' : 'circle-outline'
+
+  const leftToolbarTools: TitlebarTool[] = [    {
+      actionId: 'view.cycleTheme',
+      icon: <Codicon name={themeIcon} />,
+      id: 'theme',
+      label: `${t.menu.theme}: ${themeMode}`,
+      onSelect: () => {
+        triggerHaptic('tap')
+        setMode(nextThemeMode)
+      }
+    },
+
     {
       actionId: 'view.toggleSidebar',
       icon: <Codicon name="layout-sidebar-left" />,
@@ -158,6 +176,13 @@ export function TitlebarControls({ leftTools = [], tools = [], onOpenSettings }:
       rightEdge.toggle()
     }
   }
+
+  const windowAction = (action: string) =>
+    (window as unknown as { openamerDesktop?: { windowAction?: (a: string) => void } }).openamerDesktop?.windowAction?.(
+      action
+    )
+
+
 
   // Static system tools — always pinned to the screen's right edge.
   const systemTools: TitlebarTool[] = [
@@ -227,11 +252,28 @@ export function TitlebarControls({ leftTools = [], tools = [], onOpenSettings }:
         aria-label={t.shell.windowControls}
         className="fixed left-(--titlebar-controls-left) top-(--titlebar-controls-top) z-70 flex translate-y-0.5 flex-row items-center gap-x-1 pointer-events-auto select-none [-webkit-app-region:no-drag]"
       >
+        <img alt="OpenAmer" className="h-5 w-5 shrink-0 select-none" src={logoUrl} />
+
+        <LanguageSwitcher collapsed />
+
         {leftToolbarTools
           .filter(tool => !tool.hidden)
           .map(tool => (
             <TitlebarToolButton key={tool.id} navigate={navigate} tool={tool} />
           ))}
+      </div>
+
+      <div className="pointer-events-auto fixed left-1/2 top-(--titlebar-controls-top) z-70 -translate-x-1/2 select-none [-webkit-app-region:no-drag]">
+        <button
+          aria-label={t.menu.search}
+          className="flex h-6 w-56 items-center gap-2 rounded-md border border-(--ui-stroke-tertiary) px-2 text-(--ui-text-tertiary) hover:text-foreground"
+          onPointerDown={() => setCommandPaletteOpen(true)}
+          type="button"
+        >
+          <Codicon name="search" />
+          <span className="flex-1 text-left text-xs">{t.menu.search}</span>
+          <span className="text-[0.65rem] opacity-60">Ctrl K</span>
+        </button>
       </div>
 
       {/*
@@ -303,14 +345,19 @@ function TitlebarToolButton({ navigate, tool }: { navigate: ReturnType<typeof us
         aria-pressed={tool.active ?? undefined}
         className={className}
         disabled={tool.disabled}
-        onClick={event => {
+        onPointerDown={event => {
+          event.stopPropagation()
+
+          if (event.button !== 0) {
+            return
+          }
+
           if (tool.to) {
             navigate(tool.to)
           }
 
           tool.onSelect?.(event)
         }}
-        onPointerDown={event => event.stopPropagation()}
         size="icon-titlebar"
         type="button"
         variant="ghost"
@@ -320,3 +367,4 @@ function TitlebarToolButton({ navigate, tool }: { navigate: ReturnType<typeof us
     </Tip>
   )
 }
+

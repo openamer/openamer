@@ -142,6 +142,15 @@ DEFAULT_TARGET = "tests/"
 # with 3 workers, i.e. ~5000s for a healthy run — the old flat 3000s timeout
 # reported that healthy run as a failure. Progress, not wall-clock, decides.
 STALL_TIMEOUT_S = 900     # no new output for 15 min => genuinely stuck
+# Per-file cap handed to the runner (OPENAMER_TEST_FILE_TIMEOUT). The runner's
+# own default is 600s, which is enough for test *logic* but not for the
+# isolation plugin's per-test interpreter startup: tests/test_openamer_state.py
+# collects ~480 tests and needs >600s just to boot 480 processes. Measured
+# 2026-11-29: a 4620s nightly SIGKILL'd five healthy files at exactly 600s
+# (test_openamer_state.py was at 77% and still going) and reported them as
+# "produced NO verdict" -- a red sensor that measured nothing. 1200s still
+# bounds a genuinely hung file.
+FILE_TIMEOUT_S = 1200
 TIMEOUT_S = 14400         # absolute ceiling (4h) -- safety net, not the mechanism
 LAST_TIMEOUT_REASON = ""  # why the last run was killed, for the alert text
 SUMMARY_RE = re.compile(
@@ -228,7 +237,8 @@ def _run_suite(command: list[str], env: dict, output_path: Path):
     output_path.parent.mkdir(parents=True, exist_ok=True)
     with output_path.open("w", encoding="utf-8") as output:
         proc = subprocess.Popen(command, cwd=str(REPO), env=env, stdout=output,
-                                stderr=subprocess.STDOUT, start_new_session=True)
+                                stderr=subprocess.STDOUT, start_new_session=True,
+                                stdin=subprocess.DEVNULL)
         hard_deadline = time.time() + TIMEOUT_S
         last_size = -1
         last_progress = time.time()
@@ -326,9 +336,54 @@ def _install_kill_handlers(state_path: Path, log_path: Path, target: str,
             pass
 
 
+def _lower_own_priority() -> str:
+    """Drop this process (and every child) to a low CPU priority class.
+
+    Inherited by children on both platforms, so one call here covers bash, the
+    canonical runner and every per-file pytest subprocess beneath them. Done on
+    our own process rather than per child: the watchdog spawns from a single
+    thread but the runner it starts is multi-threaded, and ``preexec_fn`` is
+    unsafe with threads -- inheritance needs no such trick.
+
+    Never raises: a scheduling nicety must not turn a green suite into an alert.
+    """
+    if os.environ.get("OPENAMER_TEST_LOW_PRIORITY", "1").strip() == "0":
+        return "normal (OPENAMER_TEST_LOW_PRIORITY=0)"
+    try:
+        if os.name == "nt":
+            import ctypes
+            from ctypes import wintypes
+
+            BELOW_NORMAL_PRIORITY_CLASS = 0x00004000
+            kernel32 = ctypes.WinDLL("kernel32", use_last_error=True)
+            # Without explicit signatures ctypes truncates the pseudo-handle
+            # (-1) to 32 bits and SetPriorityClass fails with err=0 -- the
+            # documented shape of "it silently did nothing".
+            kernel32.GetCurrentProcess.restype = wintypes.HANDLE
+            kernel32.SetPriorityClass.argtypes = [wintypes.HANDLE, wintypes.DWORD]
+            kernel32.SetPriorityClass.restype = wintypes.BOOL
+            if kernel32.SetPriorityClass(kernel32.GetCurrentProcess(), BELOW_NORMAL_PRIORITY_CLASS):
+                return "below-normal (win32)"
+            return f"normal (SetPriorityClass failed, err={ctypes.get_last_error()})"
+        os.nice(10)
+        return f"nice+10 (now {os.nice(0)})"
+    except Exception as exc:  # pragma: no cover - platform dependent
+        return f"normal (could not lower priority: {exc})"
+
+
 def main() -> int:
     state_path = _env_override("STATE", STATE)
     log_path = _env_override("LOG", LOG)
+
+    # The nightly run must not make the machine unusable. Measured 2026-11-27:
+    # the 04:00 run held the CPU at 96-100% for ~65 minutes, so the desktop and
+    # the learning daemon were starved and the growth loop stayed paused the
+    # whole time. Lowering our own priority class makes the whole tree (bash ->
+    # runner -> pytest) lose every contest against interactive work while still
+    # using every free cycle. ``OPENAMER_TEST_LOW_PRIORITY=0`` opts out.
+    # Logged, never printed: this watchdog's contract is that empty stdout means
+    # "all green", so an informational line on stdout would look like an alert.
+    _log(log_path, f"SCHEDULING CLASS -> {_lower_own_priority()}")
 
     if not RUNNER.exists() or not PYTHON.exists():
         print("TEST-WATCHDOG: runner or venv python missing")
@@ -358,6 +413,9 @@ def main() -> int:
     target = sys.argv[1] if len(sys.argv) > 1 else DEFAULT_TARGET
     env = dict(os.environ)
     env["OPENAMER_PYTHON"] = str(PYTHON)
+    # Raise the runner's per-file cap (see FILE_TIMEOUT_S). setdefault keeps an
+    # explicit operator override intact.
+    env.setdefault("OPENAMER_TEST_FILE_TIMEOUT", str(FILE_TIMEOUT_S))
     started = time.time()
     output_path = state_path.with_suffix(".runner.log")
     timed_out = False
