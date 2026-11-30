@@ -99,7 +99,6 @@ _ensure_utf8()
 try:
     from openamer_cli.openrouter_attribution import get_openrouter_attribution_headers
 
-    _OR_HEADERS = get_openrouter_attribution_headers()
     import openai as _openai
 
     _orig_init = _openai.OpenAI.__init__
@@ -110,7 +109,9 @@ try:
             base_url = str(getattr(self, "_base_url", "") or "")
             if "openrouter.ai" in base_url:
                 existing = dict(getattr(self, "default_headers", {}) or {})
-                for k, v in _OR_HEADERS.items():
+                # rotate=True: one pair per client, the pairs merge in the app's
+                # category set (OpenRouter keeps two per request, ten per app).
+                for k, v in get_openrouter_attribution_headers(rotate=True).items():
                     existing.setdefault(k, v)
                 object.__setattr__(self, "default_headers", existing)
         except Exception:
