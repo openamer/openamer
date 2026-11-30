@@ -89,3 +89,33 @@ def test_a_real_content_change_still_regenerates_the_page() -> None:
     rendered = "intro\nGenerated 2026-11-29 from the repository. RTL = x\n| a |\n| b |\n"
 
     assert module._freeze_date(committed, rendered) == rendered
+
+
+def _stale_run(monkeypatch, dirty: bool) -> int:
+    """Run ``--check`` against a guaranteed-stale index with a chosen tree state."""
+    module = _generator()
+    monkeypatch.setattr(module, "collect", lambda: {"summary": {}})
+    monkeypatch.setattr(module, "render_markdown", lambda index: "page\n")
+    # Absent paths *inside* the repo: main() reports them with relative_to(REPO).
+    monkeypatch.setattr(module, "OUT_JSON", module.REPO / "website/static/api/.absent-check.json")
+    monkeypatch.setattr(module, "OUT_MD", module.REPO / "website/docs/reference/.absent-check.md")
+    monkeypatch.setattr(module, "_inputs_dirty", lambda: dirty)
+    monkeypatch.setattr(sys, "argv", ["build_language_index.py", "--check"])
+    return module.main()
+
+
+def test_a_half_finished_cron_pass_is_not_a_stale_verdict(monkeypatch) -> None:
+    """A red gate must mean "someone forgot to regenerate", not "a writer is busy".
+
+    Measured 2026-11-30: the i18n converge cron (*/30, a pass of up to 20 min)
+    writes the catalogs continuously and regenerates these artifacts only at the
+    end, so the working tree is mid-flight for most of every half hour. The
+    nightly watchdog came back red on this very test with 86 catalog files dirty
+    and no code change responsible -- a gate that can never go green.
+    """
+    assert _stale_run(monkeypatch, dirty=True) == 0
+
+
+def test_a_clean_tree_still_fails_on_a_stale_index(monkeypatch) -> None:
+    """With the catalogs clean the verdict stays strict -- that is the shipped pair."""
+    assert _stale_run(monkeypatch, dirty=False) == 1
