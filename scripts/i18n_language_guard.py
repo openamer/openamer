@@ -271,6 +271,98 @@ def check(code: str, verbose: bool = True) -> int:
     return 0 if not foreign else 1
 
 
+BASELINE = Path(__file__).resolve().parent / "i18n_script_baseline.json"
+# Files in the i18n directory that are not locale catalogs.
+NOT_CATALOGS = {
+    "catalog", "context", "define-locale", "index", "languages",
+    "plugin-i18n", "runtime", "types", "context.test", "languages.test",
+    "runtime.test", "plugin-i18n.test",
+}
+
+
+def catalog_codes() -> list[str]:
+    """Every locale catalog file in the i18n directory, sorted."""
+    return sorted(p.stem for p in I18N.glob("*.ts") if p.stem not in NOT_CATALOGS)
+
+
+def measure(code: str) -> dict:
+    """Foreign share of one catalog — locale-agnostic.
+
+    Deliberately does NOT use the Avestan regex that `check()` uses for its
+    `native script` column: that makes the old report ae-specific and reports 0
+    native values for every other locale.
+    """
+    path = I18N / f"{code}.ts"
+    if not path.exists():
+        return {"code": code, "missing": True}
+    en = values_by_path(I18N / "en.ts")
+    tokens = parse(path.read_text(encoding="utf-8"))
+    allowed = _locale_scripts(tokens)
+    foreign = [t for t in tokens
+               if t.value != en.get(t.path) and is_foreign(t.value, code, allowed)]
+    total = len(tokens)
+    return {
+        "code": code,
+        "values": total,
+        "english_source": sum(1 for t in tokens if en.get(t.path) == t.value),
+        "foreign": len(foreign),
+        "foreign_pct": round(100.0 * len(foreign) / max(1, total), 2),
+        "examples": [f"{t.path} = {t.value[:60]}" for t in foreign[:3]],
+    }
+
+
+def load_baseline() -> set[str]:
+    """Locales whose foreign share is already known — reported, not fatal."""
+    if not BASELINE.exists():
+        return set()
+    import json
+    try:
+        data = json.loads(BASELINE.read_text(encoding="utf-8"))
+    except (ValueError, OSError):
+        return set()
+    return set(data.get("known", []))
+
+
+def check_all(threshold_pct: float = 1.0, baseline: set[str] | None = None,
+              verbose: bool = True, codes: list[str] | None = None) -> int:
+    """Run the guard over every catalog; fail only on NEW violations.
+
+    A locale at or below the threshold passes. A locale above it passes when it
+    is in the baseline (damage we measured and accepted for now) and fails when
+    it is not (damage the next change introduced). This is the difference
+    between a gate that guards the property and a gate that cannot be satisfied.
+    """
+    baseline = baseline or set()
+    rows: list[dict] = []
+    new_bad: list[dict] = []
+    for code in (codes if codes is not None else catalog_codes()):
+        m = measure(code)
+        if m.get("missing"):
+            continue
+        rows.append(m)
+        if m["foreign_pct"] > threshold_pct and code not in baseline:
+            new_bad.append(m)
+
+    rows.sort(key=lambda r: -r["foreign_pct"])
+    if verbose:
+        print(f"{len(rows)} catalog(s) checked, threshold {threshold_pct}% foreign")
+        for r in rows[:20]:
+            flag = "NEW" if r["code"] in {b["code"] for b in new_bad} else (
+                "known" if r["code"] in baseline else "")
+            print(f"  {r['code']:8s} {r['foreign_pct']:6.2f}%  "
+                  f"foreign {r['foreign']:5d}/{r['values']:5d}  {flag}")
+        if new_bad:
+            print("\nNEW violations (not in the baseline):")
+            for r in new_bad:
+                print(f"  {r['code']}: {r['foreign_pct']}% foreign")
+                for ex in r["examples"]:
+                    print(f"     {ex}")
+        elif rows and rows[0]["foreign_pct"] > threshold_pct:
+            print("only known violations — pass (baseline: "
+                  f"{len(baseline)} locale(s))")
+    return 1 if new_bad else 0
+
+
 def _reencode(value: str, quote: str) -> str:
     """Re-delimit an already-escaped TS string value for a different quote.
 
@@ -323,6 +415,12 @@ if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else "check"
     code = sys.argv[2] if len(sys.argv) > 2 else "ae"
     if mode == "check":
+        if code in ("--all", "all"):
+            thr = 1.0
+            for arg in sys.argv[3:]:
+                if arg.startswith("--threshold="):
+                    thr = float(arg.split("=", 1)[1])
+            raise SystemExit(check_all(thr, load_baseline()))
         raise SystemExit(check(code))
     if mode == "repair":
         raise SystemExit(repair(code, dry="--dry" in sys.argv))
