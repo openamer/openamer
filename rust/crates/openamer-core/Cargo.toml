@@ -1,0 +1,9 @@
+[package]
+name = "openamer-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "OpenAmer Rust core — first building block: episodic memory store with semantic search"
+
+[dependencies]
+openamer-embed = { path = "../openamer-embed" }
