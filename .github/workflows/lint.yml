@@ -141,33 +141,19 @@ jobs:
         run: |
           ruff check .
 
-  i18n-script-guard:
-    # Issue #377. The guard existed and was unit-tested, but `check` takes one
-    # locale and defaults to `ae` — so 187 catalogs were never watched and 20
-    # of them carry a foreign writing system (measured 2026-11-30: `pi` holds
-    # Gurmukhi, `oj` holds Canadian Aboriginal Syllabics inside Latin catalogs).
-    #
-    # Existing violations are listed in scripts/i18n_script_baseline.json and
-    # are reported, not fatal: a gate that is red on arrival would block every
-    # PR and be switched off. A locale that crosses the threshold and is NOT in
-    # the baseline fails this job. Removing a locale from the baseline is how a
-    # repair gets locked in.
-    #
-    # Standard library only — no numpy, no npm, so this job stays cheap.
-    name: i18n writing-system guard (blocking)
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - name: Checkout code
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-
-      - name: Set up Python
-        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v6.0.0
-        with:
-          python-version: '3.11'
-
-      - name: Every catalog, new violations fail
-        run: python scripts/i18n_language_guard.py check --all
+      - name: i18n writing-system guard
+        # Issue #377. Lives inside this already-required job instead of its own
+        # job for one concrete reason: a new job only blocks if it is listed in
+        # `required_status_checks`, and the available token carries `repo` but
+        # not `admin:repo`, so PUT .../protection/required_status_checks answers
+        # 404 even though the account is repo admin. A separate job would run
+        # green and gate nothing — the exact failure this repo keeps producing.
+        # Here the exit code blocks merge immediately.
+        #
+        # `check --all` sweeps every catalog. Violations listed in
+        # scripts/i18n_script_baseline.json are reported; a NEW one fails.
+        # Standard library only, ~40 s.
+        run: python3 scripts/i18n_language_guard.py check --all
 
   windows-footguns:
     # Static guardrails on Windows-unsafe Python primitives — os.kill(pid, 0),
