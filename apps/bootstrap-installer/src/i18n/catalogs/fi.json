@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Peruuta",
+    "copy": "Kopioi",
     "done": "Valmis",
+    "elapsed": "Kulunut",
+    "follow": "Seuraa",
     "hideDetails": "Piilota tiedot",
     "lead": "Kertaluonteinen käyttöönotto: OpenAmer lataa tarvitsemansa tiedostot ja määrittää tämän koneen asetukset. Myöhemmillä käynnistyskerroilla tämä ohitetaan.",
     "leadUpdate": "OpenAmer korvaa edellisen version. Istuntosi, muistisi ja asetuksesi säilyvät ennallaan.",
     "lines": "riviä",
     "liveOutput": "Reaaliaikainen tuloste",
+    "search": "Suodata rivit…",
     "showDetails": "Näytä tiedot",
+    "showFile": "Näytä tiedosto",
+    "steps": "Vaiheet",
     "stepsComplete": "{done}/{total} vaihetta valmiina",
     "title": "OpenAmerin käyttöönotto",
-    "titleUpdate": "OpenAmerin päivitys"
+    "titleUpdate": "OpenAmerin päivitys",
+    "wrap": "Rivitys"
   },
   "stages": {
     "bootstrap-marker": "Merkitään asennus valmiiksi",

@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Aoka ihany",
+    "copy": "Kopia",
     "done": "Vonona",
+    "elapsed": "Fotoana lasa",
+    "follow": "Araho",
     "hideDetails": "Afeno ny antsipiriany",
     "lead": "Fanamboarana indray mandeha: maka izay ilainy ny OpenAmer ary manamboatra ity solosaina ity. Tsy haverina izany rehefa alefa any aoriana.",
     "leadUpdate": "Manolo ny kinova teo aloha ny OpenAmer. Tsy ovana ny fotoam-piasanao, ny fitadidiana ary ny kiranao.",
     "lines": "andalana",
     "liveOutput": "Vokatra mivantana",
+    "search": "Sivano ny andalana…",
     "showDetails": "Asehoy ny antsipiriany",
+    "showFile": "Asehoy ny rakitra",
+    "steps": "Dingana",
     "stepsComplete": "Dingana {done} amin’ny {total} no vita",
     "title": "Manamboatra OpenAmer",
-    "titleUpdate": "Manavao OpenAmer"
+    "titleUpdate": "Manavao OpenAmer",
+    "wrap": "Aforitra"
   },
   "stages": {
     "bootstrap-marker": "Manamarika fa vita ny fametrahana",

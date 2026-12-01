@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Anullar",
+    "copy": "Copiar",
     "done": "Prèst",
+    "elapsed": "Temps escorregut",
+    "follow": "Seguir",
     "hideDetails": "Amagar los detalhs",
     "lead": "Configuracion unica : OpenAmer telecarga çò que li cal e configura aquesta maquina. Los aviaments seguents sautan aquelas etapas.",
     "leadUpdate": "OpenAmer remplaça la version precedenta. Vòstras sessions, vòstra memòria e vòstres paramètres demòran intactes.",
     "lines": "linhas",
     "liveOutput": "Sortida en dirècte",
+    "search": "Filtrar las linhas…",
     "showDetails": "Mostrar los detalhs",
+    "showFile": "Mostrar lo fichièr",
+    "steps": "Etapas",
     "stepsComplete": "{done} etapas acabadas sus {total}",
     "title": "Configuracion d’OpenAmer",
-    "titleUpdate": "Mesa a jorn d’OpenAmer"
+    "titleUpdate": "Mesa a jorn d’OpenAmer",
+    "wrap": "Retorn de linha"
   },
   "stages": {
     "bootstrap-marker": "Marcatge de l’installacion coma acabada",

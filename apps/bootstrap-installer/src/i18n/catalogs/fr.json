@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Annuler",
+    "copy": "Copier",
     "done": "Prêt",
+    "elapsed": "Durée",
+    "follow": "Suivre",
     "hideDetails": "Masquer les détails",
     "lead": "Configuration initiale : OpenAmer télécharge les éléments nécessaires et configure cet ordinateur. Ces étapes ne seront pas répétées aux prochains lancements.",
     "leadUpdate": "OpenAmer remplace la version précédente. Vos sessions, votre mémoire et vos paramètres restent intacts.",
     "lines": "lignes",
     "liveOutput": "Sortie en direct",
+    "search": "Filtrer les lignes…",
     "showDetails": "Afficher les détails",
+    "showFile": "Afficher le fichier",
+    "steps": "Étapes",
     "stepsComplete": "{done} étapes sur {total} terminées",
     "title": "Configuration d'OpenAmer",
-    "titleUpdate": "Mise à jour d'OpenAmer"
+    "titleUpdate": "Mise à jour d'OpenAmer",
+    "wrap": "Retour à la ligne"
   },
   "stages": {
     "bootstrap-marker": "Finalisation de l’installation",

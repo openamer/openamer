@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Batal",
+    "copy": "Salin",
     "done": "Sampun",
+    "elapsed": "Durasi",
+    "follow": "Tutake",
     "hideDetails": "Wenehi rincian",
     "lead": "Setelan sakwiji: OpenAmer lagi ngundhuh apa sing dibutuhake lan nyetel mesin iki. Luncuran sabanjure nglirwakake kabeh.",
     "leadUpdate": "OpenAmer ngganti versi sadurunge. Sesi, memori lan setelan sampeyan tetep ora diowahi.",
     "lines": "baris",
     "liveOutput": "Output langsung",
+    "search": "Filter baris…",
     "showDetails": "Tampil rincian",
+    "showFile": "Tampilake file",
+    "steps": "Langkah",
     "stepsComplete": "{done} saka {total} langkah rampung",
     "title": "Nyiapake OpenAmer",
-    "titleUpdate": "Nganyari OpenAmer"
+    "titleUpdate": "Nganyari OpenAmer",
+    "wrap": "Bungkus"
   },
   "stages": {
     "bootstrap-marker": "Nandhani instalasi rampung",

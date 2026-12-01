@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Gaskkalduhte",
+    "copy": "Máŋge",
     "done": "Gárvvis",
+    "elapsed": "Geavvan",
+    "follow": "Čuovo",
     "hideDetails": "Čiega dieđuid",
     "lead": "Oktageardásaš heiveheapmi: OpenAmer viežžá dan maid dárbbaša ja heiveha dán mašiinna. Maŋit vuolggademat njuiket dán badjel.",
     "leadUpdate": "OpenAmer lonuha ovddit veršuvnna. Du bargovuorut, muitu ja heivehusat eai rievdda.",
     "lines": "linnjá",
     "liveOutput": "Olggosboađus duohtaáiggis",
+    "search": "Filtter linjáid…",
     "showDetails": "Čájet dieđuid",
+    "showFile": "Čájet fiilla",
+    "steps": "Lávkkit",
     "stepsComplete": "{done} muttu {total} muttus geargan",
     "title": "Heiveheamen OpenAmer",
-    "titleUpdate": "Ođasmahttimin OpenAmer"
+    "titleUpdate": "Ođasmahttimin OpenAmer",
+    "wrap": "Máhccat"
   },
   "stages": {
     "bootstrap-marker": "Merken sajáiduhttima geargan",

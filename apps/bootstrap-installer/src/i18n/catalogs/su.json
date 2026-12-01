@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Bolay",
+    "copy": "Salin",
     "done": "Siap",
+    "elapsed": "Lilana",
+    "follow": "Turutan",
     "hideDetails": "Sumputkeun wincikan",
     "lead": "Pangaturan sakali: OpenAmer keur ngundeur pangabutuhna sarta ngatur komputer ieu. Engké dibuka deui, ieu kabéh moal diulang.",
     "leadUpdate": "OpenAmer keur ngaganti vérsi saméméhna. Sési, mémori, jeung setélan anjeun tetep teu robah.",
     "lines": "baris",
     "liveOutput": "Kaluaran langsung",
+    "search": "Saring garis…",
     "showDetails": "Témbongkeun wincikan",
+    "showFile": "Témbongkeun berkas",
+    "steps": "Léngkah",
     "stepsComplete": "{done} tina {total} léngkah réngsé",
     "title": "Keur ngatur OpenAmer",
-    "titleUpdate": "Keur ngapdet OpenAmer"
+    "titleUpdate": "Keur ngapdet OpenAmer",
+    "wrap": "Bungkus"
   },
   "stages": {
     "bootstrap-marker": "Keur nandaan pamasangan réngsé",

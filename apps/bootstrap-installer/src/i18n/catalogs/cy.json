@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Canslo",
+    "copy": "Copïo",
     "done": "Yn barod",
+    "elapsed": "Amser a dreulwyd",
+    "follow": "Dilyn",
     "hideDetails": "Cuddio manylion",
     "lead": "Gosod unwaith: mae OpenAmer yn lawrlwytho'r hyn sydd ei angen ac yn ffurfweddu'r peiriant hwn. Caiff hyn i gyd ei hepgor wrth gychwyn yn nes ymlaen.",
     "leadUpdate": "Mae OpenAmer yn disodli'r fersiwn flaenorol. Ni chaiff eich sesiynau, cof na gosodiadau eu newid.",
     "lines": "llinellau",
     "liveOutput": "Allbwn byw",
+    "search": "Hidlo llinellau…",
     "showDetails": "Dangos manylion",
+    "showFile": "Dangos ffeil",
+    "steps": "Camau",
     "stepsComplete": "{done} o {total} cam wedi'u cwblhau",
     "title": "Yn gosod OpenAmer",
-    "titleUpdate": "Yn diweddaru OpenAmer"
+    "titleUpdate": "Yn diweddaru OpenAmer",
+    "wrap": "Amlapio"
   },
   "stages": {
     "bootstrap-marker": "Yn nodi bod y gosod wedi'i gwblhau",

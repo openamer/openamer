@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "취소",
+    "copy": "복사",
     "done": "준비 완료",
+    "elapsed": "경과",
+    "follow": "따라가기",
     "hideDetails": "상세 숨기기",
     "lead": "일회성 설정: OpenAmer가 필요한 것을 다운로드하고 이 기계를 구성합니다. 이후 실행은 모두 건너뜁니다.",
     "leadUpdate": "OpenAmer가 이전 버전을 교체합니다. 세션, 메모리, 설정은 그대로 유지됩니다.",
     "lines": "줄",
     "liveOutput": "실시간 출력",
+    "search": "줄 필터링…",
     "showDetails": "상세 표시",
+    "showFile": "파일 보기",
+    "steps": "단계",
     "stepsComplete": "{done} / {total} 단계 완료",
     "title": "OpenAmer 설정 중",
-    "titleUpdate": "OpenAmer 업데이트 중"
+    "titleUpdate": "OpenAmer 업데이트 중",
+    "wrap": "줄 바꿈"
   },
   "stages": {
     "bootstrap-marker": "설치 완료로 표시 중",

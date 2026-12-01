@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Thiga",
+    "copy": "Kopa",
     "done": "Sha longekidhwa",
+    "elapsed": "Lya pita",
+    "follow": "Landula",
     "hideDetails": "Holeka uuyelele",
     "lead": "Elongekidho lyolumwe: OpenAmer otayi hulu shoka ya pumbwa nokulongekidha okompiuta ndjika. Ngele tayi tamekwa konima, inayi pumbwa okuninga ishi natango.",
     "leadUpdate": "OpenAmer otayi pingathana oshipewa shoshito. Iikala yoye, edhimbuluko nomalongekidho otayi kala inaayi lundululwa.",
     "lines": "omikweyo",
     "liveOutput": "Oshizemo sho pethimbo ndika",
+    "search": "Filtela omihangahanga…",
     "showDetails": "Ulika uuyelele",
+    "showFile": "Uulike efayilo",
+    "steps": "Iitepo",
     "stepsComplete": "Oonkatu {done} momwa {total} dha pwa",
     "title": "Ta longekidha OpenAmer",
-    "titleUpdate": "Ta hwepopaleke OpenAmer"
+    "titleUpdate": "Ta hwepopaleke OpenAmer",
+    "wrap": "Pota"
   },
   "stages": {
     "bootstrap-marker": "Ta ndhindhilike kutya okutula kwa pwa",

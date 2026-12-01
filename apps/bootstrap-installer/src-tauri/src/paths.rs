@@ -211,3 +211,21 @@ pub fn open_log_dir(app: tauri::AppHandle) -> Result<(), String> {
         .open_path(path.to_string_lossy(), None::<&str>)
         .map_err(|e| e.to_string())
 }
+
+/// Open the installer's own log file with the OS default handler.
+///
+/// The live-output panel is a scrollback that dies with the window; this file is
+/// the durable copy of the same lines (timestamped, stage-tagged, plus the Rust
+/// tracing lines the panel never shows), which is what a person needs when the
+/// update did not do what they expected. Falls back to the folder when the file
+/// does not exist yet — an early enough failure that nothing was logged must not
+/// turn the button into an error.
+#[tauri::command]
+pub fn open_log_file(app: tauri::AppHandle) -> Result<(), String> {
+    use tauri_plugin_opener::OpenerExt;
+    let file = log_path();
+    let target = if file.exists() { file } else { log_dir() };
+    app.opener()
+        .open_path(target.to_string_lossy(), None::<&str>)
+        .map_err(|e| e.to_string())
+}

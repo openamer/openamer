@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Hagarika",
+    "copy": "Koporora",
     "done": "Biriteguye",
+    "elapsed": "Igihe cyashize",
+    "follow": "Kurikira",
     "hideDetails": "Nyegeza insiguro",
     "lead": "Itunganywa rikorwa rimwe gusa: OpenAmer iriko irakurura ivyo ikeneye yongera itunganya iyi mashini. Niwayifungura mu nyuma, ivyo vyose ntibizosubirwamwo.",
     "leadUpdate": "OpenAmer iriko irasubirira verisiyo ya kera. Ibiringo vyawe, ivyibukwa n’amahitamwo biguma uko biri.",
     "lines": "imirongo",
     "liveOutput": "Ibisohoka ubu nyene",
+    "search": "Yungurura imirongo…",
     "showDetails": "Erekana insiguro",
+    "showFile": "Erekana dosiye",
+    "steps": "Intambwe",
     "stepsComplete": "Intambwe {done} kuri {total} zaraheze",
     "title": "Gutunganya OpenAmer",
-    "titleUpdate": "Kuvugurura OpenAmer"
+    "titleUpdate": "Kuvugurura OpenAmer",
+    "wrap": "Kuzinga"
   },
   "stages": {
     "bootstrap-marker": "Kwemeza ko ishirwamwo ryarangiye",

@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Չեղարկել",
+    "copy": "Պատճենել",
     "done": "Պատրաստ",
+    "elapsed": "Անցած ժամանակ",
+    "follow": "Հետևել",
     "hideDetails": "Թաքցնել մանրամասները",
     "lead": "Մի անգամյա կարգաբերում: OpenAmer ներբեռնում է, թե ինչ է պետք և կարգավորում է այս մեքենան. Հետո գործարկումները բաց թողնում են ամենը",
     "leadUpdate": "OpenAmer փոխարինում է նախորդ տարբերակը. Ձեր սեսիաները, հիշողությունը և կարգավորումները անփոփոխ են",
     "lines": "տողեր",
     "liveOutput": "Կանոնավոր ելք",
+    "search": "Զտել տողերը…",
     "showDetails": "Ցուցադրել մանրամասները",
+    "showFile": "Ցույց տալ ֆայլը",
+    "steps": "Քայլեր",
     "stepsComplete": "{done} of {total} steps complete",
     "title": "Կարգաբերում OpenAmer",
-    "titleUpdate": "Թարմացում OpenAmer"
+    "titleUpdate": "Թարմացում OpenAmer",
+    "wrap": "Փաթաթել"
   },
   "stages": {
     "bootstrap-marker": "Նշում է, որ տեղադրումը ավարտված է",

@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "ሰርዝ",
+    "copy": "ቅዳሕ",
     "done": "ድሉው",
+    "elapsed": "ዝሓለፈ",
+    "follow": "ተኸተል",
     "hideDetails": "ዝርዝራት ሕባእ",
     "lead": "ናይ ሓደ ግዜ ምድላው፦ OpenAmer ዘድልዮ የውርድን ነዚ ኮምፒዩተር የዋቕርን ኣሎ። ድሕሪ ሕጂ ክኽፈት ከሎ ነዚ ኹሉ ይሰግሮ።",
     "leadUpdate": "OpenAmer ነቲ ዝነበረ ስሪት ይትክኦ ኣሎ። ክፍለ ግዜታትካ፣ ዝኽርን ቅጥዕታትን ኣይትንከፉን።",
     "lines": "መስመራት",
     "liveOutput": "ቀጥታዊ ውጽኢት",
+    "search": "መስመራት ኣጻርይ…",
     "showDetails": "ዝርዝራት ኣርኢ",
+    "showFile": "ፋይል ኣርኢ",
+    "steps": "ስጉምትታት",
     "stepsComplete": "{done} ካብ {total} ስጉምትታት ተዛዚሙ",
     "title": "OpenAmer ይዳሎ ኣሎ",
-    "titleUpdate": "OpenAmer ይሕደስ ኣሎ"
+    "titleUpdate": "OpenAmer ይሕደስ ኣሎ",
+    "wrap": "ጠቕልል"
   },
   "stages": {
     "bootstrap-marker": "ምጽዓን ከም ዝተዛዘመ ይምልከት ኣሎ",

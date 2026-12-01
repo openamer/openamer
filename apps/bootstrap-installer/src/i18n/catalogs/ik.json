@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Hætta við",
+    "copy": "Aaqqiqiaq",
     "done": "Klar",
+    "elapsed": "Aaqqiqiaqtuq",
+    "follow": "Aaqqiqiaq",
     "hideDetails": "Fela upplýsingar",
     "lead": "Ein-kröftu uppsetning: OpenAmer er að hlaða niður því sem þarf og stilla þessa vél. Síðari ræsir sleppa öllu þessu.",
     "leadUpdate": "OpenAmer er að skipta út fyrri útgáfu. Sýnir, minni og stillingar eru óbreyttar.",
     "lines": "línur",
     "liveOutput": "Lífandi úttak",
+    "search": "Aaqqiqiaq",
     "showDetails": "Sýna upplýsingar",
+    "showFile": "Aaqqiqiaq",
+    "steps": "Aaqqiqiaq",
     "stepsComplete": "{done} af {total} skrefum lokið",
     "title": "Stilla upp OpenAmer",
-    "titleUpdate": "Uppfæra OpenAmer"
+    "titleUpdate": "Uppfæra OpenAmer",
+    "wrap": "Aaqqiqiaq"
   },
   "stages": {
     "bootstrap-marker": "Merki um lokun uppsetningar",

@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Odustani",
+    "copy": "Kopiraj",
     "done": "Spremno",
+    "elapsed": "Proteklo",
+    "follow": "Prati",
     "hideDetails": "Sakrij pojedinosti",
     "lead": "Jednokratno postavljanje: OpenAmer preuzima sve što mu treba i konfigurira ovo računalo. Pri sljedećim pokretanjima sve se to preskače.",
     "leadUpdate": "OpenAmer zamjenjuje prethodnu verziju. Vaše sesije, memorija i postavke ostaju netaknute.",
     "lines": "redaka",
     "liveOutput": "Ispis uživo",
+    "search": "Filtriraj retke…",
     "showDetails": "Prikaži pojedinosti",
+    "showFile": "Prikaži datoteku",
+    "steps": "Koraci",
     "stepsComplete": "Dovršeno koraka: {done} od {total}",
     "title": "Postavljanje aplikacije OpenAmer",
-    "titleUpdate": "Ažuriranje aplikacije OpenAmer"
+    "titleUpdate": "Ažuriranje aplikacije OpenAmer",
+    "wrap": "Prelomi"
   },
   "stages": {
     "bootstrap-marker": "Označavanje instalacije dovršenom",

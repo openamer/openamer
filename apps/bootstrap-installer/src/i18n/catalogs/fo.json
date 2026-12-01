@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Avbryta",
+    "copy": "Kopiera",
     "done": "Klar",
+    "elapsed": "Liðin tíð",
+    "follow": "Fylg",
     "hideDetails": "Gøym detaljar",
     "lead": "Einstøða uppsetning: OpenAmer lastar niður, hvørt tað er neyðigt, og stillir upp maskini. Seinari startir skipar alt.",
     "leadUpdate": "OpenAmer skiftar fyrri útgávi. Túra øðrum, minnis og stillingar eru óskift.",
     "lines": "línir",
     "liveOutput": "Lív úttak",
+    "search": "Filtra linjur…",
     "showDetails": "Vís detaljar",
+    "showFile": "Vís fílu",
+    "steps": "Stig",
     "stepsComplete": "{done} av {total} skref fullførdur",
     "title": "Set upp OpenAmer",
-    "titleUpdate": "Uppdaterar OpenAmer"
+    "titleUpdate": "Uppdaterar OpenAmer",
+    "wrap": "Vikla"
   },
   "stages": {
     "bootstrap-marker": "Merki install fullførdur",

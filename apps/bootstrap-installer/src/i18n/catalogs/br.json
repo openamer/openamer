@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Nullañ",
+    "copy": "Eilañ",
     "done": "Prest",
+    "elapsed": "Amzer dremenet",
+    "follow": "Heuliañ",
     "hideDetails": "Kuzhat ar munudoù",
     "lead": "Staliadur ur wech hepken: OpenAmer a bellgarg ar pezh en deus ezhomm hag a gefluni an urzhiataer-mañ. Ne vo ket adgraet kement-se pa vo adlañset.",
     "leadUpdate": "OpenAmer a erlec'h an handelv kent. Ho talc'hoù, ho memor hag hoc'h arventennoù a chom digemm.",
     "lines": "linenn",
     "liveOutput": "Ec'hank war-eeun",
+    "search": "Silañ linennoù…",
     "showDetails": "Diskouez ar munudoù",
+    "showFile": "Diskouez ar restr",
+    "steps": "Pazennoù",
     "stepsComplete": "{done} pazenn echuet diwar {total}",
     "title": "O staliañ OpenAmer",
-    "titleUpdate": "Oc'h hizivaat OpenAmer"
+    "titleUpdate": "Oc'h hizivaat OpenAmer",
+    "wrap": "Gronnañ"
   },
   "stages": {
     "bootstrap-marker": "O verkañ ar staliadur evel echuet",

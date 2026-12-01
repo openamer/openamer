@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Atšaukti",
+    "copy": "Kopijuoti",
     "done": "Paruošta",
+    "elapsed": "Praėjęs laikas",
+    "follow": "Sekti",
     "hideDetails": "Slėpti išsamią informaciją",
     "lead": "Vienkartinis paruošimas: OpenAmer atsisiunčia, ko reikia, ir sukonfigūruoja šį kompiuterį. Vėliau paleidžiant visa tai praleidžiama.",
     "leadUpdate": "OpenAmer keičia ankstesnę versiją. Jūsų seansai, atmintis ir nuostatos lieka nepakeisti.",
     "lines": "eilutės",
     "liveOutput": "Išvestis realiuoju laiku",
+    "search": "Filtruoti eilutes…",
     "showDetails": "Rodyti išsamią informaciją",
+    "showFile": "Rodyti failą",
+    "steps": "Veiksmai",
     "stepsComplete": "Atlikta veiksmų: {done} iš {total}",
     "title": "Ruošiama OpenAmer",
-    "titleUpdate": "Naujinama OpenAmer"
+    "titleUpdate": "Naujinama OpenAmer",
+    "wrap": "Perkelti"
   },
   "stages": {
     "bootstrap-marker": "Diegimas žymimas kaip baigtas",

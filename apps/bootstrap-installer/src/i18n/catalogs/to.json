@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Kaniseli",
+    "copy": "Kopya",
     "done": "Mateuteu",
+    "elapsed": "Vaimele",
+    "follow": "Tutulei",
     "hideDetails": "Fufū e fakaikiiki",
     "lead": "Teuteu tuʻo taha: ʻOku tukuhifo ʻe OpenAmer ʻa e meʻa ʻoku ne fiemaʻu pea fokotuʻutuʻu ʻa e mīsini ni. He ʻikai toe fai ia ʻi he ngaahi fakaava ka hoko.",
     "leadUpdate": "ʻOku fetongi ʻe OpenAmer ʻa e tatau motuʻa. ʻOku ʻikai liliu hoʻo ngaahi taimi ngāue, manatu mo e fokotuʻutuʻu.",
     "lines": "ngaahi laine",
     "liveOutput": "Ola ʻi he taimi ni",
+    "search": "Filuta e tofi…",
     "showDetails": "Fakahā e fakaikiiki",
+    "showFile": "Niho e faili",
+    "steps": "Nga hoko",
     "stepsComplete": "Kuo ʻosi e sitepu ʻe {done} mei he {total}",
     "title": "ʻOku teuteuʻi ʻa OpenAmer",
-    "titleUpdate": "ʻOku fakafoʻou ʻa OpenAmer"
+    "titleUpdate": "ʻOku fakafoʻou ʻa OpenAmer",
+    "wrap": "Kofo"
   },
   "stages": {
     "bootstrap-marker": "ʻOku fakaʻilongaʻi kuo ʻosi e fokotuʻu",

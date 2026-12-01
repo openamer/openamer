@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "ይቅር",
+    "copy": "ቅዳ",
     "done": "ዝግጁ",
+    "elapsed": "ያለፈ ጊዜ",
+    "follow": "ተከተል",
     "hideDetails": "ዝርዝሮችን ይደብቁ",
     "lead": "የአንድ ጊዜ ማዋቀር፦ OpenAmer የሚያስፈልገውን እያወረደና ይህን መሣሪያ እያዋቀረ ነው። በኋላ ሲከፈት ይህ ሁሉ ይዘለላል።",
     "leadUpdate": "OpenAmer የቀድሞውን ስሪት እየተካ ነው። ክፍለ ጊዜዎችዎ፣ ማህደረ ትውስታዎ እና ቅንብሮችዎ አይነኩም።",
     "lines": "መስመሮች",
     "liveOutput": "ቀጥታ ውጤት",
+    "search": "መስመሮችን አጣራ…",
     "showDetails": "ዝርዝሮችን ያሳዩ",
+    "showFile": "ፋይል አሳይ",
+    "steps": "ደረጃዎች",
     "stepsComplete": "{done} ከ{total} ደረጃዎች ተጠናቋል",
     "title": "OpenAmer እየተዋቀረ ነው",
-    "titleUpdate": "OpenAmer እየተዘመነ ነው"
+    "titleUpdate": "OpenAmer እየተዘመነ ነው",
+    "wrap": "ጠቅልል"
   },
   "stages": {
     "bootstrap-marker": "መጫኑ እንደተጠናቀቀ ምልክት እየተደረገ ነው",

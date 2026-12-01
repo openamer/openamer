@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Fhelisani",
+    "copy": "Kopi",
     "done": "Zwo lugela",
+    "elapsed": "Tshifhinga tsho fhela",
+    "follow": "Tevhedza",
     "hideDetails": "Dzumbani zwidodombedzwa",
     "lead": "Nzudzanyo ya luthihi: OpenAmer i khou dzhenisa zwine ya zwi ṱoḓa na u dzudzanya uyu mutshini. Musi i tshi vulwa nga murahu, hezwi zwoṱhe zwi a pfukwa.",
     "leadUpdate": "OpenAmer i khou dzhiela lushaka lwa kale vhudzulo. Zwifhinga zwaṋu zwa mushumo, muhumbulo na nzudzanyo a zwi kwamiwi.",
     "lines": "mitaladzi",
     "liveOutput": "Mvelelo dza zwino",
+    "search": "Sefa mitsetse…",
     "showDetails": "Sumbedzani zwidodombedzwa",
+    "showFile": "Sumbedza faela",
+    "steps": "Sitepe",
     "stepsComplete": "Maga a {done} kha {total} o fhela",
     "title": "Hu khou dzudzanywa OpenAmer",
-    "titleUpdate": "Hu khou khwinifhadzwa OpenAmer"
+    "titleUpdate": "Hu khou khwinifhadzwa OpenAmer",
+    "wrap": "Pota"
   },
   "stages": {
     "bootstrap-marker": "Hu khou swaywa u dzhenisa sa ho fhelaho",

@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Annullà",
+    "copy": "Cupià",
     "done": "Prontu",
+    "elapsed": "Tempu passatu",
+    "follow": "Siguità",
     "hideDetails": "Piattà i ditagli",
     "lead": "Cunfigurazione unica: OpenAmer scarica ciò chì li ci vole è cunfigureghja st'urdinatore. I prossimi avvii saltanu tuttu què.",
     "leadUpdate": "OpenAmer rimpiazza a versione precedente. E vostre sessioni, a memoria è i paràmetri fermanu intatti.",
     "lines": "righe",
     "liveOutput": "Risultati in diretta",
+    "search": "Filtrà e righe…",
     "showDetails": "Mustrà i ditagli",
+    "showFile": "Mustrà u schedariu",
+    "steps": "Passi",
     "stepsComplete": "{done} tappe compie nant'à {total}",
     "title": "Cunfigurazione di OpenAmer",
-    "titleUpdate": "Aghjurnamentu di OpenAmer"
+    "titleUpdate": "Aghjurnamentu di OpenAmer",
+    "wrap": "Ripiegà"
   },
   "stages": {
     "bootstrap-marker": "Marcatura di l'installazione cum'è compia",

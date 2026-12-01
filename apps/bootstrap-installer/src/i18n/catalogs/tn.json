@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Khansela",
+    "copy": "Kopisa",
     "done": "E siametse",
+    "elapsed": "E fetile",
+    "follow": "Latela",
     "hideDetails": "Fitlha dintlha",
     "lead": "Thulaganyo ya gangwe fela: OpenAmer e kopolola se e se tlhokang mme e baakanya khomphiutha eno. Fa e bulwa gape, e tlola tsotlhe tseno.",
     "leadUpdate": "OpenAmer e emisetsa kgatiso ya pele. Ditiragalo tsa gago, dikgakologelo le dithulaganyo ga di fetolwe.",
     "lines": "mela",
     "liveOutput": "Diphetho tse di tswang ka tlhamalalo",
+    "search": "Sefa mela…",
     "showDetails": "Bontsha dintlha",
+    "showFile": "Bontsha faele",
+    "steps": "Dikgato",
     "stepsComplete": "Go fedile dikgato di le {done} mo go {total}",
     "title": "Go rulaganya OpenAmer",
-    "titleUpdate": "Go ntšhwafatsa OpenAmer"
+    "titleUpdate": "Go ntšhwafatsa OpenAmer",
+    "wrap": "Phutha"
   },
   "stages": {
     "bootstrap-marker": "Go tshwaya gore go tsenya go fedile",

@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Khansela",
+    "copy": "Khutshela",
     "done": "Kulungele",
+    "elapsed": "Kudlulile",
+    "follow": "Landela",
     "hideDetails": "Fihla imininingwana",
     "lead": "Ukuhlelwa kwakanye: I-OpenAmer ikhuphela ekutlhogako begodu ihlela ikhomphyutha le. Nayithonyiswa ngokuzako, koke lokhu kuyeqiwa.",
     "leadUpdate": "I-OpenAmer ijamiselela inguqulo yangaphambilini. Iinkhathi zakho zokusebenza, imemori namasethingi akutjhugululwa.",
     "lines": "imida",
     "liveOutput": "Imiphumela yanje",
+    "search": "Hlunga imigqa…",
     "showDetails": "Veza imininingwana",
+    "showFile": "Khombisa ifayela",
+    "steps": "Izinyathelo",
     "stepsComplete": "Kuqedwe amagadango angu-{done} kwangu-{total}",
     "title": "Kuhlelwa i-OpenAmer",
-    "titleUpdate": "Kubuyekezwa i-OpenAmer"
+    "titleUpdate": "Kubuyekezwa i-OpenAmer",
+    "wrap": "Songa"
   },
   "stages": {
     "bootstrap-marker": "Kutshwaywa bona ukufaka kuphelile",

@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Prekliči",
+    "copy": "Kopiraj",
     "done": "Pripravljeno",
+    "elapsed": "Preteklo",
+    "follow": "Sledi",
     "hideDetails": "Skrij podrobnosti",
     "lead": "Enkratna nastavitev: OpenAmer prenaša, kar potrebuje, in nastavlja ta računalnik. Ob poznejših zagonih se vse to preskoči.",
     "leadUpdate": "OpenAmer nadomešča prejšnjo različico. Vaše seje, pomnilnik in nastavitve ostanejo nedotaknjeni.",
     "lines": "vrstic",
     "liveOutput": "Sprotni izpis",
+    "search": "Filtriraj vrstice…",
     "showDetails": "Pokaži podrobnosti",
+    "showFile": "Prikaži datoteko",
+    "steps": "Koraki",
     "stepsComplete": "Dokončanih korakov: {done} od {total}",
     "title": "Nastavljanje OpenAmer",
-    "titleUpdate": "Posodabljanje OpenAmer"
+    "titleUpdate": "Posodabljanje OpenAmer",
+    "wrap": "Prelomi"
   },
   "stages": {
     "bootstrap-marker": "Označevanje namestitve kot dokončane",

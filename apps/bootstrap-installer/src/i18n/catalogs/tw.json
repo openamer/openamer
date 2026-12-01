@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Twa mu",
+    "copy": "Twerɛ ase",
     "done": "Ayɛ krado",
+    "elapsed": "Bere a atwam",
+    "follow": "Di akyi",
     "hideDetails": "Fa nkyerɛkyerɛmu sie",
     "lead": "Nhyehyɛe a wɔyɛ pɛnkoro: OpenAmer retwe nea ehia na ɛresiesie saa afiri yi. Sɛ wobue no akyiri yi a, ɛrentwam saa anammɔn yi mu bio.",
     "leadUpdate": "OpenAmer de foforo rehyɛ nea edi kan no ananmu. Wɔrenka wo dwumadi bere, nkae ne nhyehyɛe.",
     "lines": "nkyerɛwde",
     "liveOutput": "Nea ɛreba seesei",
+    "search": "Filta nkyerɛw…",
     "showDetails": "Kyerɛ nkyerɛkyerɛmu",
+    "showFile": "Kyerɛ fael",
+    "steps": "Anammɔntuo",
     "stepsComplete": "Anammɔn {done} wɔ {total} mu awie",
     "title": "Wɔrehyehyɛ OpenAmer",
-    "titleUpdate": "Wɔreyɛ OpenAmer foforo"
+    "titleUpdate": "Wɔreyɛ OpenAmer foforo",
+    "wrap": "Bɔ mu"
   },
   "stages": {
     "bootstrap-marker": "Wɔrehyɛ sɛ wɔawie afiriso gu no",

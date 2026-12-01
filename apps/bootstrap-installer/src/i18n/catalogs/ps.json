@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "لغوه کړئ",
+    "copy": "کاپي کړه",
     "done": "چمتو",
+    "elapsed": "تېر شوی",
+    "follow": "تعقیب کړه",
     "hideDetails": "جزییات پټ کړئ",
     "lead": "یو ځل چمتو کول: OpenAmer اړین توکي ښکته کوي او دا کمپیوټر برابروي. په راتلونکو پرانیستلو کې دا ټول پرېښودل کېږي.",
     "leadUpdate": "OpenAmer پخوانۍ نسخه بدلوي. ستاسو ناستې، حافظه او امستنې نه بدلېږي.",
     "lines": "کرښې",
     "liveOutput": "ژوندۍ پایله",
+    "search": "کرښې فلټر کړه…",
     "showDetails": "جزییات وښایئ",
+    "showFile": "فایل وښایه",
+    "steps": "ګامونه",
     "stepsComplete": "{done} له {total} څخه ګامونه بشپړ شوي",
     "title": "د OpenAmer چمتو کول",
-    "titleUpdate": "د OpenAmer اوسمهالول"
+    "titleUpdate": "د OpenAmer اوسمهالول",
+    "wrap": "پېچل"
   },
   "stages": {
     "bootstrap-marker": "نصب د بشپړ شوي په توګه نښه کېږي",

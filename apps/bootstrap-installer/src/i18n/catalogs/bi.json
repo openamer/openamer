@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Kanselem",
+    "copy": "Kopim",
     "done": "Rere",
+    "elapsed": "Taem i pas",
+    "follow": "Folem",
     "hideDetails": "Haedem ol ditel",
     "lead": "Rere wan taem nomo: OpenAmer i stap daonlodem wanem i nidim mo setemap kompiuta ya. Taem yu openem afta, i no mekem ol samting ya bakegen.",
     "leadUpdate": "OpenAmer i stap tekem ples blong olfala vesin. Ol sesen, memori mo seting blong yu oli stap semak.",
     "lines": "laen",
     "liveOutput": "Risalt we i stap kamaot",
+    "search": "Filtaem lain…",
     "showDetails": "Soem ol ditel",
+    "showFile": "Soem fail",
+    "steps": "Ol step",
     "stepsComplete": "{done} long {total} step oli finis",
     "title": "Stap setemap OpenAmer",
-    "titleUpdate": "Stap apdetem OpenAmer"
+    "titleUpdate": "Stap apdetem OpenAmer",
+    "wrap": "Rap"
   },
   "stages": {
     "bootstrap-marker": "Stap makem se instolesen i finis",

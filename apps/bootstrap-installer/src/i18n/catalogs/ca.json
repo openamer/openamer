@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Cancel·la",
+    "copy": "Copia",
     "done": "A punt",
+    "elapsed": "Transcorregut",
+    "follow": "Segueix",
     "hideDetails": "Amaga els detalls",
     "lead": "Configuració única: OpenAmer està baixant el que necessita i configurant aquest ordinador. En les properes arrencades, tot això s'omet.",
     "leadUpdate": "OpenAmer està substituint la versió anterior. Les sessions, la memòria i la configuració es mantenen intactes.",
     "lines": "línies",
     "liveOutput": "Sortida en directe",
+    "search": "Filtra les línies…",
     "showDetails": "Mostra els detalls",
+    "showFile": "Mostra el fitxer",
+    "steps": "Passos",
     "stepsComplete": "{done} de {total} passos completats",
     "title": "S'està configurant OpenAmer",
-    "titleUpdate": "S'està actualitzant OpenAmer"
+    "titleUpdate": "S'està actualitzant OpenAmer",
+    "wrap": "Ajusta"
   },
   "stages": {
     "bootstrap-marker": "S'està marcant la instal·lació com a completada",

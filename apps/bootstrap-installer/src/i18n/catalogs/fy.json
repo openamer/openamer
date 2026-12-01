@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Annulearje",
+    "copy": "Kopiearje",
     "done": "Klaar",
+    "elapsed": "Ferrûn",
+    "follow": "Folgje",
     "hideDetails": "Ferbergje details",
     "lead": "Éénkoppeling ynstellings: OpenAmer downloade wat it nedich hat en konfigurearret dizze masine. Letterste launchen skipje alles.",
     "leadUpdate": "OpenAmer ferfange de foarige ferzje. Dyn sesjes, memorie en ynstellings bliuwen ûnberik.",
     "lines": "rigels",
     "liveOutput": "Live útfier",
+    "search": "Filter rigels…",
     "showDetails": "Toon details",
+    "showFile": "Bestân toane",
+    "steps": "Stappen",
     "stepsComplete": "{done} fan {total} stappen foltôge",
     "title": "OpenAmer ynstelle",
-    "titleUpdate": "OpenAmer ferzje"
+    "titleUpdate": "OpenAmer ferzje",
+    "wrap": "Ofbrekke"
   },
   "stages": {
     "bootstrap-marker": "Markearje ynstellings foltôge",

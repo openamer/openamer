@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "İmtina",
+    "copy": "Paṭiti",
     "done": "Hazır",
+    "elapsed": "Aitəm",
+    "follow": "Anugam",
     "hideDetails": "Detalları gizlət",
     "lead": "Bir dəfəlik qurulum: OpenAmer ehtiyac duyduğu hər şeyi yükləyir və bu maşını konfiqurasiya edir. Sonrakı işə başlamaq bu addımları keçəcək.",
     "leadUpdate": "OpenAmer əvvəlki versiyanı əvəz edir. Sessiyalarınız, yaddaşınız və parametrləriniz toxunulmadan qalır.",
     "lines": "sətirlər",
     "liveOutput": "Canlı çıxış",
+    "search": "Vīčārišn rāzā…",
     "showDetails": "Detalları göstər",
+    "showFile": "Darsa nipištəm",
+    "steps": "Gāmā",
     "stepsComplete": "{done} of {total} addım tamamlandı",
     "title": "OpenAmer qurulur",
-    "titleUpdate": "OpenAmer yenilənir"
+    "titleUpdate": "OpenAmer yenilənir",
+    "wrap": "Pairivās"
   },
   "stages": {
     "bootstrap-marker": "Quraşdırma tamamlandı",

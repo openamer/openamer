@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Chwiso",
+    "copy": "Kopia",
     "done": "Junbi wanryo",
+    "elapsed": "Waktə",
+    "follow": "Apadə",
     "hideDetails": "Sangse jeongbo sumgigi",
     "lead": "Chohoe seolchi: OpenAmer-ga piryohan hangmogeul daunlodeuhago i gigireul guseonghamnida. Daeum silhaengbuteoneun i gwajeongeul geonneottwimnida.",
     "leadUpdate": "OpenAmer-ga ijeon beojeoneul gyochehago itseumnida. Sesyeon, gieok, seoljeongeun geudaero yujidoemnida.",
     "lines": "jul",
     "liveOutput": "Silsigan chullyeok",
+    "search": "Line filter…",
     "showDetails": "Sangse jeongbo bogi",
+    "showFile": "Fayil nzəzə",
+    "steps": "Stepwa",
     "stepsComplete": "{done} / {total} dan-gye wallyo",
     "title": "OpenAmer seolchi jung",
-    "titleUpdate": "OpenAmer eopdeiteu jung"
+    "titleUpdate": "OpenAmer eopdeiteu jung",
+    "wrap": "Kəmbə"
   },
   "stages": {
     "bootstrap-marker": "Seolchi wanryo pyosi jung",

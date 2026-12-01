@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Hủy",
+    "copy": "Sao chép",
     "done": "Sẵn sàng",
+    "elapsed": "Đã trôi qua",
+    "follow": "Theo dõi",
     "hideDetails": "Ẩn chi tiết",
     "lead": "Thiết lập một lần: OpenAmer đang tải xuống các thành phần cần thiết và cấu hình máy này. Những lần khởi chạy sau sẽ bỏ qua toàn bộ quá trình này.",
     "leadUpdate": "OpenAmer đang thay thế phiên bản trước. Các phiên làm việc, bộ nhớ và cài đặt của bạn được giữ nguyên.",
     "lines": "dòng",
     "liveOutput": "Đầu ra trực tiếp",
+    "search": "Lọc dòng…",
     "showDetails": "Hiện chi tiết",
+    "showFile": "Hiện tệp",
+    "steps": "Bước",
     "stepsComplete": "Đã hoàn tất {done}/{total} bước",
     "title": "Đang thiết lập OpenAmer",
-    "titleUpdate": "Đang cập nhật OpenAmer"
+    "titleUpdate": "Đang cập nhật OpenAmer",
+    "wrap": "Xuống dòng"
   },
   "stages": {
     "bootstrap-marker": "Đánh dấu cài đặt hoàn tất",

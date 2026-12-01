@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Cancelar",
+    "copy": "Copiar",
     "done": "Presto",
+    "elapsed": "Transcorrito",
+    "follow": "Seguir",
     "hideDetails": "Amagar los detalles",
     "lead": "Configuración unica: OpenAmer ye descargando lo que ameneste y configurando esta maquina. En las siguients ubiertas no caldra fer-lo.",
     "leadUpdate": "OpenAmer ye substituyindo la versión anterior. Las tuyas sesions, memoria y achustes no se cambian.",
     "lines": "linias",
     "liveOutput": "Salida en directo",
+    "search": "Filtrar linias…",
     "showDetails": "Amostrar los detalles",
+    "showFile": "Amostrar fichero",
+    "steps": "Pasos",
     "stepsComplete": "{done} de {total} pasos completados",
     "title": "Configurando OpenAmer",
-    "titleUpdate": "Actualizando OpenAmer"
+    "titleUpdate": "Actualizando OpenAmer",
+    "wrap": "Ajustar"
   },
   "stages": {
     "bootstrap-marker": "Marcando la instalación como completada",

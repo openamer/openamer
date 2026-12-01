@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Lungula",
+    "copy": "Kope",
     "done": "Awe",
+    "elapsed": "Ngoi si a hon",
+    "follow": "Landa",
     "hideDetails": "Bata ndâ ti ni",
     "lead": "Lekengo fâni oko: OpenAmer ayeke mû aye so lo yeke na bezöin ni na leke ordinatêre so. Tongana mo zi ni na pekô, kua so kûê ayeke sara encore pëpe.",
     "leadUpdate": "OpenAmer ayeke mû ndo ti sêndâ ti kôzo. Asesio, yê ti bîrî na alekengo ti mo angbâ tongaso.",
     "lines": "alîni",
     "liveOutput": "Yê so ayeke fa fadeso",
+    "search": "Filtre ligne…",
     "showDetails": "Fa ndâ ti ni",
+    "showFile": "Fa fichier",
+    "steps": "Etape",
     "stepsComplete": "Akota-kua {done} na yâ ti {total} awe",
     "title": "Ayeke leke OpenAmer",
-    "titleUpdate": "Ayeke mû sêndâ fini ti OpenAmer"
+    "titleUpdate": "Ayeke mû sêndâ fini ti OpenAmer",
+    "wrap": "Bongbi"
   },
   "stages": {
     "bootstrap-marker": "Ayeke sû sô ziango ni awe",

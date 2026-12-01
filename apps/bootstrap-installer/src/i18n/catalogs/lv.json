@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Atcelt",
+    "copy": "Kopēt",
     "done": "Gatavs",
+    "elapsed": "Pagājis laiks",
+    "follow": "Sekot",
     "hideDetails": "Slēpt informāciju",
     "lead": "Vienreizēja iestatīšana: OpenAmer lejupielādē nepieciešamo un konfigurē šo datoru. Nākamajās palaišanas reizēs tas nebūs vajadzīgs.",
     "leadUpdate": "OpenAmer aizstāj iepriekšējo versiju. Jūsu sesijas, atmiņa un iestatījumi paliek neskarti.",
     "lines": "rindas",
     "liveOutput": "Izvade reāllaikā",
+    "search": "Filtrēt rindas…",
     "showDetails": "Rādīt informāciju",
+    "showFile": "Rādīt failu",
+    "steps": "Soļi",
     "stepsComplete": "Pabeigtas {done} no {total} darbībām",
     "title": "OpenAmer iestatīšana",
-    "titleUpdate": "OpenAmer atjaunināšana"
+    "titleUpdate": "OpenAmer atjaunināšana",
+    "wrap": "Pārtīt"
   },
   "stages": {
     "bootstrap-marker": "Instalācijas atzīmēšana kā pabeigta",

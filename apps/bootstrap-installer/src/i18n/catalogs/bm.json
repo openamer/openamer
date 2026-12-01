@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "A dabila",
+    "copy": "Kɔpi",
     "done": "A labɛnnen don",
+    "elapsed": "Tuma tɛmɛnen",
+    "follow": "Landɔ",
     "hideDetails": "Kunnafoni dafalanw dogo",
     "lead": "Labɛnni siɲɛ kelen: OpenAmer bɛ a mago fɛnw telesarse ka nin masin labɛn. Daminɛni nataw tɛ o kɛ tuguni.",
     "leadUpdate": "OpenAmer bɛ suguya kɔrɔ falen. I ka baarada ɲɛnabɔw, hakilijagabɔ ani labɛnniw tɛ maga.",
     "lines": "sɛbɛn kunw",
     "liveOutput": "Kunnafoni bɔlenw o waati yɛrɛ la",
+    "search": "Layini filtiri…",
     "showDetails": "Kunnafoni dafalanw jira",
+    "showFile": "Fayili jira",
+    "steps": "Taamaw",
     "stepsComplete": "Taabolo {done} dafalen don {total} la",
     "title": "OpenAmer labɛnni",
-    "titleUpdate": "OpenAmer lakuralikan"
+    "titleUpdate": "OpenAmer lakuralikan",
+    "wrap": "Marali"
   },
   "stages": {
     "bootstrap-marker": "Sigili dafalen taamasiyɛn dɔli",

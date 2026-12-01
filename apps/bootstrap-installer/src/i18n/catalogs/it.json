@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Annulla",
+    "copy": "Copia",
     "done": "Pronto",
+    "elapsed": "Tempo trascorso",
+    "follow": "Segui",
     "hideDetails": "Nascondi dettagli",
     "lead": "Configurazione iniziale: OpenAmer sta scaricando il necessario e configurando questo computer. Non sarà necessario ripetere la procedura agli avvii successivi.",
     "leadUpdate": "OpenAmer sta sostituendo la versione precedente. Le tue sessioni, la memoria e le impostazioni restano invariate.",
     "lines": "righe",
     "liveOutput": "Risultati in tempo reale",
+    "search": "Filtra righe…",
     "showDetails": "Mostra dettagli",
+    "showFile": "Mostra file",
+    "steps": "Passaggi",
     "stepsComplete": "{done} passaggi completati su {total}",
     "title": "Configurazione di OpenAmer",
-    "titleUpdate": "Aggiornamento di OpenAmer"
+    "titleUpdate": "Aggiornamento di OpenAmer",
+    "wrap": "A capo"
   },
   "stages": {
     "bootstrap-marker": "Completamento dell'installazione",

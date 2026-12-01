@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Annuller",
+    "copy": "Kopiér",
     "done": "Klar",
+    "elapsed": "Forløbet",
+    "follow": "Følg",
     "hideDetails": "Skjul detaljer",
     "lead": "Engangsopsætning: OpenAmer henter det nødvendige og konfigurerer denne computer. Alt dette springes over ved senere starter.",
     "leadUpdate": "OpenAmer erstatter den tidligere version. Dine sessioner, din hukommelse og dine indstillinger forbliver uændrede.",
     "lines": "linjer",
     "liveOutput": "Løbende output",
+    "search": "Filtrer linjer…",
     "showDetails": "Vis detaljer",
+    "showFile": "Vis fil",
+    "steps": "Trin",
     "stepsComplete": "{done} af {total} trin fuldført",
     "title": "Opsætter OpenAmer",
-    "titleUpdate": "Opdaterer OpenAmer"
+    "titleUpdate": "Opdaterer OpenAmer",
+    "wrap": "Ombryd"
   },
   "stages": {
     "bootstrap-marker": "Markerer installationen som fuldført",

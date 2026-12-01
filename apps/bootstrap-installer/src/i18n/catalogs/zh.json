@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "取消",
+    "copy": "复制",
     "done": "就绪",
+    "elapsed": "耗时",
+    "follow": "跟随",
     "hideDetails": "隐藏详情",
     "lead": "一次性安装：OpenAmer 正在下载所需内容并配置本机。以后启动时无需重复。",
     "leadUpdate": "OpenAmer 正在替换上一版本。你的会话、记忆和设置保持不变。",
     "lines": "行",
     "liveOutput": "实时输出",
+    "search": "筛选行…",
     "showDetails": "显示详情",
+    "showFile": "显示文件",
+    "steps": "步骤",
     "stepsComplete": "已完成 {done} 步，共 {total} 步",
     "title": "正在安装 OpenAmer",
-    "titleUpdate": "正在更新 OpenAmer"
+    "titleUpdate": "正在更新 OpenAmer",
+    "wrap": "自动换行"
   },
   "stages": {
     "bootstrap-marker": "标记安装完成",

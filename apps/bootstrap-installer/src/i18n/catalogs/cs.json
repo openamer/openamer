@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Zrušit",
+    "copy": "Kopírovat",
     "done": "Připraveno",
+    "elapsed": "Uplynulo",
+    "follow": "Sledovat",
     "hideDetails": "Skrýt podrobnosti",
     "lead": "Jednorázové nastavení: OpenAmer stahuje potřebné součásti a nastavuje tento počítač. Při dalších spuštěních už to nebude potřeba.",
     "leadUpdate": "OpenAmer nahrazuje předchozí verzi. Vaše relace, paměť i nastavení zůstanou beze změny.",
     "lines": "řádků",
     "liveOutput": "Průběžný výstup",
+    "search": "Filtrovat řádky…",
     "showDetails": "Zobrazit podrobnosti",
+    "showFile": "Zobrazit soubor",
+    "steps": "Kroky",
     "stepsComplete": "Dokončené kroky: {done} z {total}",
     "title": "Nastavování OpenAmer",
-    "titleUpdate": "Aktualizace OpenAmer"
+    "titleUpdate": "Aktualizace OpenAmer",
+    "wrap": "Zalamovat"
   },
   "stages": {
     "bootstrap-marker": "Označování instalace jako dokončené",

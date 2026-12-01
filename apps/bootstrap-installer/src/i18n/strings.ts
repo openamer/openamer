@@ -44,16 +44,23 @@ export interface Strings {
   }
   progress: {
     cancel: string
+    copy: string
     done: string
+    elapsed: string
+    follow: string
     hideDetails: string
     lead: string
     leadUpdate: string
     lines: string
     liveOutput: string
+    search: string
     showDetails: string
+    showFile: string
+    steps: string
     stepsComplete: Template
     title: string
     titleUpdate: string
+    wrap: string
   }
   stepper: {
     done: string
@@ -129,3 +136,40 @@ export async function loadCatalogue(lang: Lang): Promise<Strings | undefined> {
 
   return mod.default
 }
+
+/**
+ * A catalogue with English filled in underneath it.
+ *
+ * 185 catalogues are hand-maintained; a key added today exists in `en` and `de`
+ * and nowhere else yet. Returning the raw catalogue made every untranslated key
+ * render as the literal string "undefined" in a window the user cannot escape —
+ * worse than English, because it looks broken. So the shipped catalogue always
+ * wins per key and English supplies the rest. One level deep is enough for this
+ * shape (every section is a flat bag of strings plus `stages`), and arrays are
+ * taken whole rather than merged, so a translated list stays translated.
+ */
+export function withFallback(lang: Lang): Strings {
+  const base = CATALOGS[FALLBACK] as unknown as Record<string, unknown>
+  const over = CATALOGS[lang] as unknown as Record<string, unknown> | undefined
+
+  if (!over || lang === FALLBACK) {
+    return CATALOGS[FALLBACK]!
+  }
+
+  const merged: Record<string, unknown> = { ...base }
+
+  for (const [key, value] of Object.entries(over)) {
+    const underneath = base[key]
+
+    const bothBags =
+      typeof value === 'object' && value !== null && !Array.isArray(value) &&
+      typeof underneath === 'object' && underneath !== null && !Array.isArray(underneath)
+
+    merged[key] = bothBags
+      ? { ...(underneath as Record<string, unknown>), ...(value as Record<string, unknown>) }
+      : (value ?? underneath)
+  }
+
+  return merged as unknown as Strings
+}
+

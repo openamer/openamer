@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "ꀋꃅ",
+    "copy": "ꄉ",
     "done": "ꃅꉬꄉ",
+    "elapsed": "ꁧꄮ",
+    "follow": "ꐥꌠ",
     "hideDetails": "ꀉꑌ ꁱꂷ ꉜꀋꄿꃅ ꄉ",
     "lead": "ꄓꅑ ꃅꐨ ꋍꃅꌤ：OpenAmer ꆹ ꌤꑴꌠ ꏭꃅꄉ ꇈꁱꌠ ꈀꐥꌠ ꃅꐨ ꄻꄉ。ꄓꅑꇬ ꁱꃅꑴꆏ ꀉꄂ ꈀꌠꂷꃅ ꀋꃅ。",
     "leadUpdate": "OpenAmer ꆹ ꀉꂿꌠ ꄻꄉ。ꆏꊿ ꅇꄜ、ꉪꐨ ꅇꄉꌠ ꌋꆀ ꃅꐨ ꄻꄉꌠ ꀋꄻ。",
     "lines": "ꁱꂷꈤ",
     "liveOutput": "ꃅꄉꌠ ꁱꂷ",
+    "search": "ꄉꌠꇬ…",
     "showDetails": "ꀉꑌ ꁱꂷ ꉜꄿꃅ ꄉ",
+    "showFile": "ꄉꇬ",
+    "steps": "ꃅꌋꀕ",
     "stepsComplete": "{done}/{total} ꈌꈬꃅꀐ",
     "title": "OpenAmer ꄓꅑ ꃅꄉ",
-    "titleUpdate": "OpenAmer ꀉꋂ ꄻꄉ"
+    "titleUpdate": "OpenAmer ꀉꋂ ꄻꄉ",
+    "wrap": "ꄉꀋ"
   },
   "stages": {
     "bootstrap-marker": "ꄉꉬꄉꌠ ꁱꄉ",

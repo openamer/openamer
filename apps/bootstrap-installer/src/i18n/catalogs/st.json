@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Hlakola",
+    "copy": "Kopisa",
     "done": "E lokile",
+    "elapsed": "Nako e fetileng",
+    "follow": "Latela",
     "hideDetails": "Pata dintlha",
     "lead": "Tlhophiso ya hang feela: OpenAmer e jarolla seo e se hlokang mme e hlophisa khomphutha ena. Ha e qalwa hamorao e tlola tsena tsohle.",
     "leadUpdate": "OpenAmer e nkela mofuta o fetileng sebaka. Dinako tsa hao tsa tshebetso, mohopolo le ditlhophiso ha di fetolwe.",
     "lines": "mela",
     "liveOutput": "Sephetho se hlahang hona jwale",
+    "search": "Sefa mela…",
     "showDetails": "Bontsha dintlha",
+    "showFile": "Bontša faele",
+    "steps": "Mehato",
     "stepsComplete": "Mehato e {done} ho e {total} e phethilwe",
     "title": "Ho hlophisa OpenAmer",
-    "titleUpdate": "Ho ntlafatsa OpenAmer"
+    "titleUpdate": "Ho ntlafatsa OpenAmer",
+    "wrap": "Phutha"
   },
   "stages": {
     "bootstrap-marker": "Ho tshwaya hore ho kenya ho phethilwe",

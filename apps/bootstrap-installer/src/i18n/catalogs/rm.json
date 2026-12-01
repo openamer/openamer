@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Interrumper",
+    "copy": "Copiar",
     "done": "Pront",
+    "elapsed": "Temp passà",
+    "follow": "Suondar",
     "hideDetails": "Zuppentar ils detagls",
     "lead": "Configuraziun unica: OpenAmer telechargia quai ch'i dovra e configurescha quest computer. Ils proxims aviaments sursiglian tut quai.",
     "leadUpdate": "OpenAmer remplazza la versiun precedenta. Tias sesidas, tia memoria e tes parameters restan intactes.",
     "lines": "lingias",
     "liveOutput": "Emissiun en temp real",
+    "search": "Filtrar lingias…",
     "showDetails": "Mussar ils detagls",
+    "showFile": "Mussar il file",
+    "steps": "Pass",
     "stepsComplete": "{done} da {total} pass terminads",
     "title": "Configuraziun dad OpenAmer",
-    "titleUpdate": "Actualisaziun dad OpenAmer"
+    "titleUpdate": "Actualisaziun dad OpenAmer",
+    "wrap": "Arcunar"
   },
   "stages": {
     "bootstrap-marker": "Marcar l'installaziun sco terminada",
