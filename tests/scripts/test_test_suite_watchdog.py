@@ -354,3 +354,132 @@ def test_posix_bash_skips_the_windowsapps_entry(wd, monkeypatch, tmp_path):
     )
 
     assert wd._posix_bash() == str(real), "must skip WindowsApps and take the next real bash"
+
+
+# --- property 4: never start a second suite while the first is alive --------
+# Regression, measured 2026-11-30: `_previous_was_killed()` read
+# status=="running" as "it died" without asking whether the process still
+# existed. A run that was still going (~5000s on this box) was treated as dead
+# by the next trigger, two suites ran at once, the younger died after 40s with
+# "2629 file(s) produced NO verdict" and the cron row went red while the state
+# file itself went green at the same day.
+
+def test_live_pid_is_not_treated_as_a_dead_run(wd, monkeypatch, tmp_path, capsys):
+    """A running suite owns the verdict: the tick exits 0 and starts nothing."""
+    state = tmp_path / "state.json"
+    log = tmp_path / "wd.log"
+    state.write_text(json.dumps({
+        "status": "running",
+        "target": "tests/",
+        "started": "2026-11-30T04:00:00+01:00",
+        "started_epoch": 1,
+        "pid": os.getpid(),          # this test process is alive on purpose
+    }), encoding="utf-8")
+    monkeypatch.setenv("TEST_WATCHDOG_STATE", str(state))
+    monkeypatch.setenv("TEST_WATCHDOG_LOG", str(log))
+    monkeypatch.setattr(wd, "PYTHON", Path(sys.executable))
+
+    def _must_not_run(*a, **k):
+        raise AssertionError("a second suite was started while the first was alive")
+
+    monkeypatch.setattr(wd, "_run_suite", _must_not_run)
+
+    rc = wd.main()
+
+    assert rc == 0, "skipping a live run is not a failure"
+    assert capsys.readouterr().out == "", "silence: the live run still owns the verdict"
+    assert "SKIP" in log.read_text(encoding="utf-8")
+    assert json.loads(state.read_text(encoding="utf-8"))["status"] == "running", \
+        "the live run's marker must survive — otherwise its own verdict is lost"
+
+
+def test_dead_pid_still_reports_the_killed_run_and_restarts(wd, monkeypatch, tmp_path, capsys):
+    """A PID that no longer exists is the original case: report it, then run."""
+    state = tmp_path / "state.json"
+    log = tmp_path / "wd.log"
+    state.write_text(json.dumps({
+        "status": "running",
+        "target": "tests/",
+        "started": "2026-11-30T04:00:00+01:00",
+        "started_epoch": 1,
+        "pid": -1,
+    }), encoding="utf-8")
+    monkeypatch.setenv("TEST_WATCHDOG_STATE", str(state))
+    monkeypatch.setenv("TEST_WATCHDOG_LOG", str(log))
+    monkeypatch.setattr(wd, "PYTHON", Path(sys.executable))
+    monkeypatch.setattr(wd, "_run_suite", lambda *a, **k: _Proc(LIVE_GREEN, 0))
+
+    rc = wd.main()
+
+    out = capsys.readouterr().out
+    assert rc == 0
+    assert "never finished" in out
+    assert json.loads(state.read_text(encoding="utf-8"))["failed"] == 0
+
+
+# --- property 5: an aborted run keeps the evidence of what it already judged --
+# Regression, measured 2026-12-01: the 04:00 run reached 78.4% (41399 passed,
+# 2 failed) and was killed. The next start reused the single runner-log path and
+# truncated it, so the only surviving trace of *which* two files were red was the
+# count in a progress line. A watchdog that deletes its own last measurement
+# cannot be investigated after the fact.
+
+def test_aborted_run_log_is_preserved_before_the_next_run_truncates_it(
+        wd, monkeypatch, tmp_path, capsys):
+    state = tmp_path / "state.json"
+    log = tmp_path / "wd.log"
+    runner_log = tmp_path / "state.runner.log"
+    runner_log.write_text(LIVE_RED, encoding="utf-8")
+    state.write_text(json.dumps({
+        "status": "running",
+        "target": "tests/",
+        "started": "2026-12-01T04:00:39+01:00",
+        "started_epoch": 1,
+        "pid": -1,
+    }), encoding="utf-8")
+    monkeypatch.setenv("TEST_WATCHDOG_STATE", str(state))
+    monkeypatch.setenv("TEST_WATCHDOG_LOG", str(log))
+    monkeypatch.setattr(wd, "PYTHON", Path(sys.executable))
+    monkeypatch.setattr(wd, "_run_suite", lambda *a, **k: _Proc(LIVE_GREEN, 0))
+
+    rc = wd.main()
+
+    assert rc == 0
+    preserved = sorted(tmp_path.glob("state.runner.log.aborted-*"))
+    assert len(preserved) == 1, f"aborted log not preserved: {sorted(p.name for p in tmp_path.iterdir())}"
+    assert preserved[0].read_text(encoding="utf-8") == LIVE_RED, \
+        "the preserved copy must be the dead run's own bytes, verbatim"
+    assert runner_log.read_text(encoding="utf-8") == LIVE_GREEN, \
+        "the live path still belongs to the current run"
+    assert "preserved aborted runner log" in log.read_text(encoding="utf-8")
+
+
+def test_no_runner_log_means_nothing_to_preserve(wd, monkeypatch, tmp_path, capsys):
+    """A dead marker without a runner log must not leave an empty artifact."""
+    state = tmp_path / "state.json"
+    log = tmp_path / "wd.log"
+    state.write_text(json.dumps({
+        "status": "running",
+        "target": "tests/",
+        "started": "2026-12-01T04:00:39+01:00",
+        "started_epoch": 1,
+        "pid": -1,
+    }), encoding="utf-8")
+    monkeypatch.setenv("TEST_WATCHDOG_STATE", str(state))
+    monkeypatch.setenv("TEST_WATCHDOG_LOG", str(log))
+    monkeypatch.setattr(wd, "PYTHON", Path(sys.executable))
+    monkeypatch.setattr(wd, "_run_suite", lambda *a, **k: _Proc(LIVE_GREEN, 0))
+
+    assert wd.main() == 0
+    assert list(tmp_path.glob("*.aborted-*")) == []
+
+
+def test_empty_runner_log_is_not_preserved(wd, tmp_path):
+    """Zero bytes carry no evidence; copying them only adds noise."""
+    runner_log = tmp_path / "state.runner.log"
+    runner_log.write_bytes(b"")
+    log = tmp_path / "wd.log"
+
+    assert wd._preserve_aborted_log(
+        runner_log, log, {"started": "2026-12-01T04:00:39+01:00"}) is None
+    assert list(tmp_path.glob("*.aborted-*")) == []

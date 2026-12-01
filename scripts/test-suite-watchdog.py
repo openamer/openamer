@@ -26,6 +26,7 @@ Exit codes:
 import json
 import os
 import re
+import shutil
 import signal
 import subprocess
 import sys
@@ -293,6 +294,42 @@ def _announce_run(state_path: Path, target: str) -> None:
     }, indent=1), encoding="utf-8")
 
 
+def _pid_alive(pid) -> bool:
+    """Does this PID still name a live process?
+
+    Windows is checked through OpenProcess/GetExitCodeProcess because
+    os.kill(pid, 0) is not a probe there: CPython maps any signal other than
+    CTRL_C_EVENT/CTRL_BREAK_EVENT to TerminateProcess, so the "check" would
+    kill the run it is asking about.
+    """
+    try:
+        pid = int(pid)
+    except (TypeError, ValueError):
+        return False
+    if pid <= 0:
+        return False
+    if os.name == "nt":
+        import ctypes
+        PROCESS_QUERY_LIMITED_INFORMATION = 0x1000
+        STILL_ACTIVE = 259
+        kernel32 = ctypes.windll.kernel32
+        handle = kernel32.OpenProcess(PROCESS_QUERY_LIMITED_INFORMATION, False, pid)
+        if not handle:
+            return False
+        try:
+            code = ctypes.c_ulong()
+            if not kernel32.GetExitCodeProcess(handle, ctypes.byref(code)):
+                return False
+            return code.value == STILL_ACTIVE
+        finally:
+            kernel32.CloseHandle(handle)
+    try:
+        os.kill(pid, 0)
+        return True
+    except OSError:
+        return False
+
+
 def _previous_was_killed(state_path: Path) -> dict:
     """Was the last recorded run left mid-flight?"""
     try:
@@ -302,6 +339,32 @@ def _previous_was_killed(state_path: Path) -> dict:
     if isinstance(prev, dict) and prev.get("status") == "running":
         return prev
     return {}
+
+
+def _preserve_aborted_log(output_path: Path, log_path: Path,
+                          stale: dict) -> Path | None:
+    """Keep the evidence of a run that died mid-flight.
+
+    The runner log has one fixed path, so the *next* run truncates it. Measured
+    2026-12-01: a run that had reached 78.4% (41399 passed, 2 failed) was killed
+    by a machine shutdown; the next start wiped the log, so the only surviving
+    trace of which 2 files were red was the count. A watchdog that loses the
+    evidence of its own last measurement cannot be investigated.
+    """
+    try:
+        if not output_path.is_file() or output_path.stat().st_size == 0:
+            return None
+    except OSError:
+        return None
+    stamp = re.sub(r"[^0-9A-Za-z_-]", "", str(stale.get("started") or "")) or "unknown"
+    preserved = output_path.with_name(f"{output_path.name}.aborted-{stamp}")
+    try:
+        shutil.copy2(output_path, preserved)
+    except OSError as exc:
+        _log(log_path, f"WARN: aborted runner log not preserved: {exc}")
+        return None
+    _log(log_path, f"preserved aborted runner log -> {preserved.name}")
+    return preserved
 
 
 def _install_kill_handlers(state_path: Path, log_path: Path, target: str,
@@ -402,6 +465,15 @@ def main() -> int:
 
     # Report a run that died without a verdict — otherwise it is invisible.
     stale = _previous_was_killed(state_path)
+    if stale and _pid_alive(stale.get("pid")):
+        # A suite run is still going and it owns the verdict. Starting another
+        # one does not produce a second measurement, it produces two starved
+        # runs: measured 2026-11-30, the younger died in 40s with 2629 files
+        # and no verdict and turned a green night into a red cron row.
+        age = int(time.time()) - int(stale.get("started_epoch") or 0)
+        _log(log_path, f"SKIP: run pid={stale.get('pid')} still alive "
+                       f"(started {stale.get('started')}, {age}s ago) — it owns the verdict")
+        return 0
     if stale:
         age = int(time.time()) - int(stale.get("started_epoch") or 0)
         _log(log_path, f"PREVIOUS RUN DID NOT FINISH (target={stale.get('target')}, "
@@ -409,6 +481,9 @@ def main() -> int:
         print(f"TEST-WATCHDOG: the previous run never finished — it was killed "
               f"after {age}s with no verdict (target={stale.get('target')}, "
               f"pid={stale.get('pid')}). Starting a fresh run.")
+        # Rescue the dead run's log before this run truncates it: it is the only
+        # place that names the files it had already judged red.
+        _preserve_aborted_log(state_path.with_suffix(".runner.log"), log_path, stale)
 
     target = sys.argv[1] if len(sys.argv) > 1 else DEFAULT_TARGET
     env = dict(os.environ)
