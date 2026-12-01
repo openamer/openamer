@@ -274,7 +274,7 @@ def _run_suite(command: list[str], env: dict, output_path: Path):
                                        output_path.read_text(encoding="utf-8"), "")
 
 
-def _announce_run(state_path: Path, target: str) -> None:
+def _announce_run(state_path: Path, target: str, output_path: Path) -> None:
     """Write an in-flight marker before the suite starts.
 
     A full run takes over an hour here. If the process is killed from outside
@@ -282,6 +282,9 @@ def _announce_run(state_path: Path, target: str) -> None:
     end — and a cron row with no verdict is indistinguishable from "never ran".
     The marker makes the death visible: it stays behind with status "running"
     and a start timestamp, so the next tick can report it.
+
+    It also records ``output_path``: since each run writes its own log file, the
+    marker is the only place that says which log belongs to this run.
     """
     state_path.parent.mkdir(parents=True, exist_ok=True)
     state_path.write_text(json.dumps({
@@ -290,7 +293,28 @@ def _announce_run(state_path: Path, target: str) -> None:
         "started": datetime.now().astimezone().isoformat(timespec="seconds"),
         "started_epoch": int(time.time()),
         "pid": os.getpid(),
+        "output_path": str(output_path),
     }, indent=1), encoding="utf-8")
+
+
+def _pid_alive(pid) -> bool:
+    """Does this PID still name a live process?
+
+    ``psutil.pid_exists()`` is the only probe that is correct on both platforms.
+    ``os.kill(pid, 0)`` is *not* a no-op on Windows: CPython maps any signal
+    other than CTRL_C_EVENT/CTRL_BREAK_EVENT to TerminateProcess, so that
+    "check" would kill the run it is asking about (bpo-14484). psutil does the
+    OpenProcess/GetExitCodeProcess dance there and a real signal-0 probe on
+    POSIX, which also keeps scripts/check-windows-footguns.py satisfied.
+    """
+    try:
+        pid = int(pid)
+    except (TypeError, ValueError):
+        return False
+    if pid <= 0:
+        return False
+    import psutil
+    return psutil.pid_exists(pid)
 
 
 def _previous_was_killed(state_path: Path) -> dict:
@@ -402,6 +426,15 @@ def main() -> int:
 
     # Report a run that died without a verdict — otherwise it is invisible.
     stale = _previous_was_killed(state_path)
+    if stale and _pid_alive(stale.get("pid")):
+        # A suite run is still going and it owns the verdict. Starting another
+        # one does not produce a second measurement, it produces two starved
+        # runs: measured 2026-11-30, the younger died in 40s with 2629 files
+        # and no verdict and turned a green night into a red cron row.
+        age = int(time.time()) - int(stale.get("started_epoch") or 0)
+        _log(log_path, f"SKIP: run pid={stale.get('pid')} still alive "
+                       f"(started {stale.get('started')}, {age}s ago) — it owns the verdict")
+        return 0
     if stale:
         age = int(time.time()) - int(stale.get("started_epoch") or 0)
         _log(log_path, f"PREVIOUS RUN DID NOT FINISH (target={stale.get('target')}, "
@@ -409,6 +442,12 @@ def main() -> int:
         print(f"TEST-WATCHDOG: the previous run never finished — it was killed "
               f"after {age}s with no verdict (target={stale.get('target')}, "
               f"pid={stale.get('pid')}). Starting a fresh run.")
+        # Each run writes its own log, so the dead run's evidence is still on
+        # disk under the path its own marker recorded — name it instead of
+        # copying anything around.
+        old_log = stale.get("output_path")
+        if old_log and Path(old_log).is_file():
+            print(f"  its log is at {old_log}")
 
     target = sys.argv[1] if len(sys.argv) > 1 else DEFAULT_TARGET
     env = dict(os.environ)
@@ -417,9 +456,15 @@ def main() -> int:
     # explicit operator override intact.
     env.setdefault("OPENAMER_TEST_FILE_TIMEOUT", str(FILE_TIMEOUT_S))
     started = time.time()
-    output_path = state_path.with_suffix(".runner.log")
+    # One log per run. A single shared path meant two concurrent runs opened the
+    # same file: the second truncated it while the first kept writing at its old
+    # offset, and Windows filled the gap with NUL bytes. Measured 2026-12-01:
+    # the nightly log was 81.7% NUL and the names of the 2 red files in it were
+    # unrecoverable. A per-run name also means an interrupted run keeps its own
+    # evidence without anyone having to copy it out of the way first.
+    output_path = state_path.with_name(f"{state_path.stem}.{int(started)}.runner.log")
     timed_out = False
-    _announce_run(state_path, target)
+    _announce_run(state_path, target, output_path)
     _install_kill_handlers(state_path, log_path, target, started)
     try:
         proc = _run_suite([BASH, str(RUNNER), target, "-q"], env, output_path)
