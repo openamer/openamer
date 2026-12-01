@@ -297,10 +297,12 @@ def _announce_run(state_path: Path, target: str) -> None:
 def _pid_alive(pid) -> bool:
     """Does this PID still name a live process?
 
-    Windows is checked through OpenProcess/GetExitCodeProcess because
-    os.kill(pid, 0) is not a probe there: CPython maps any signal other than
-    CTRL_C_EVENT/CTRL_BREAK_EVENT to TerminateProcess, so the "check" would
-    kill the run it is asking about.
+    ``psutil.pid_exists()`` is the only probe that is correct on both platforms.
+    ``os.kill(pid, 0)`` is *not* a no-op on Windows: CPython maps any signal
+    other than CTRL_C_EVENT/CTRL_BREAK_EVENT to TerminateProcess, so that
+    "check" would kill the run it is asking about (bpo-14484). psutil does the
+    OpenProcess/GetExitCodeProcess dance there and a real signal-0 probe on
+    POSIX, which also keeps scripts/check-windows-footguns.py satisfied.
     """
     try:
         pid = int(pid)
@@ -308,26 +310,8 @@ def _pid_alive(pid) -> bool:
         return False
     if pid <= 0:
         return False
-    if os.name == "nt":
-        import ctypes
-        PROCESS_QUERY_LIMITED_INFORMATION = 0x1000
-        STILL_ACTIVE = 259
-        kernel32 = ctypes.windll.kernel32
-        handle = kernel32.OpenProcess(PROCESS_QUERY_LIMITED_INFORMATION, False, pid)
-        if not handle:
-            return False
-        try:
-            code = ctypes.c_ulong()
-            if not kernel32.GetExitCodeProcess(handle, ctypes.byref(code)):
-                return False
-            return code.value == STILL_ACTIVE
-        finally:
-            kernel32.CloseHandle(handle)
-    try:
-        os.kill(pid, 0)
-        return True
-    except OSError:
-        return False
+    import psutil
+    return psutil.pid_exists(pid)
 
 
 def _previous_was_killed(state_path: Path) -> dict:
