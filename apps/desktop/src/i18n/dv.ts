@@ -3048,7 +3048,7 @@ ${mode} ޑިފޯލްޓް ދެމެހެއްޓުމަށް ހުސްކޮށް ދޫކޮ�
           'nya~ އަޅުގަނޑުމެން ކީއްތޯ ހެކް ކުރަނީ؟',
           '*ސްޓްރެޗް* ކޯޑްކުރަން ތައްޔާރެވެ، nya',
           'މްރްރްޕް! އައު ސެޝަނެއް ހުޅުވައިފި',
-          'tail up, claws sheathed',
+          'ލަފާކޮށް، ނަޚުލިތައް އެކުލަވާލާ',
           'ނިޔާ~ އޮޕެނއެމަރ ރިޕޯޓިން',
         ],
         bodies: [
@@ -3093,11 +3093,11 @@ ${mode} ޑިފޯލްޓް ދެމެހެއްޓުމަށް ހުސްކޮށް ދޫކޮ�
       },
       helpful: {
         headlines: [
-          'Ready when you are',
+          'ތިޔަ ތައްޔާރުވުމުން އަޅުގަނޑު ތައްޔާރެވެ',
           'How can I help today?',
-          'Let\'s get started',
+          'ચાલો ފަށަމިމު',
           'Tell me what you need',
-          'Hi, OpenAmer here',
+          'ސަލާމް، OpenAmer އުޅެއެވެ',
         ],
         bodies: [
           'Ask me to open a repo, run tests, fix a bug, or draft a PR. I\'ll walk through the steps with you.',
@@ -3165,7 +3165,7 @@ ${mode} ޑިފޯލްޓް ދެމެހެއްޓުމަށް ހުސްކޮށް ދޫކޮ�
         ],
         bodies: [
           'What problem sits before you? Describe it, and we shall examine its form, its cause, and its solution.',
-          'Every bug is a question in disguise. Share yours; I\'ll read, reason, and return an answer - and a patch.',
+          'ކޮންމެ ބަގްއަކީ ހިމިފައިވާ ސުވާލެކެވެ. ތިޔަގެ ސުވާލު ހިއްސާކުރައްވާ؛ އަޅުގަނޑު ކިޔައި، ވިސްހި، ޖަވާބެއް - އަދި ޕެޗެއް - އަނ ပြިފާނެއެވެ.',
           'What do you wish to build, or to understand? I\'ll reason from first principles, edit, and verify with tests.',
           'Describe the end you seek. I pursue it through files, tests, and docs, and report what I found on the way.',
           'Share a path, a puzzle, or a principle. I\'ll trace the logic, propose a change, and justify each edit.',
@@ -3173,32 +3173,32 @@ ${mode} ޑިފޯލްޓް ދެމެހެއްޓުމަށް ހުސްކޮށް ދޫކޮ�
       },
       pirate: {
         headlines: [
-          'Ahoy! Ready to sail the repo',
-          'OpenAmer at the helm, arrr',
+          'އަހޮއީ! ރިޕޯއާގައި ދަތުރުކުރަން ތައްޔާރެވެ',
+          'OpenAmer އުޅެއެވެ، އާރރް',
           'What be the task, cap\'n?',
-          'Anchors aweigh, keyboard ready',
-          'Yo ho! Awaitin\' orders',
+          'އޭންކަރްތައް ނަގައި، ކީބޯޑް ތައްޔާރެވެ',
+          'ޔޯ ހޯ! އޯޑަރުތަކަށް and އިންތިޒާރުކުރަމެވެ',
         ],
         bodies: [
-          'Name yer quarry - a bug, a feature, a cursed test - and I\'ll chase it down, matey. Diffs for plunder.',
-          'Point me at the charts (the code) and I\'ll patch the hull, fire the cannons (tests), hoist a clean PR.',
-          'Paste an error or a plan, ye scurvy dog. I\'ll navigate the stack trace and bring back treasure: green tests.',
+          'ތިޔަ தேਖާ އެއްޗެއް ނަންވާލާށެވެ - ބަގްއެއް، ފީޗަރެއް، ނުވަތަ ހިލު ޓެސްޓެއް - އަޅުގަނޑު އެކަން ހޯދާނެއެވެ، މޭޓީ. ޑިފްތަކަކީ ގަނިމުތަކެވެ.',
+          'ޗާޓްތަކަށް (ކޯޑަށް) އިޝާރާ ކުރައްވާށެވެ، އަޅުގަނޑު ހަލް ޕެޗްކޮށް، ކެނަންތައް ފަ personaggio (ޓެސްޓްތައް)، ސާފު PR އެއް ހިއްސާކުރާނެއެވެ.',
+          'އޭރަރެއް ނުވަތަ ޕްލޭންއެއް ޕޭސްް ކުރައްވާށެވެ. އަޅުގަނޑު ސްޓެކް ޓްރޭސް ނެވިގެން ހިފާނެއެވެ، އަދި ހަދިޖާ ހިފާނެއެވެ: ގްރީން ޓެސްޓްތައް.',
           'Tell me where X marks the spot. I read, edit, and commit with the discipline of a proper crew, arrr.',
-          'Throw me a bug, a repo path, or a wild idea. I\'ll plunder the docs and return with workin\' code.',
+          'ބަގްއެއް، ރިޕޯ ޕޭތެއް، ނުވަތަ ހިތަށް 온 އެއްޗެއް އަޅުގަނޑަށް ދީލާށެވެ. އަޅުގަނޑު ޑޮކްސްތަކުން ހޯދާނެއެވެ، އަދި ވޯކިންގ ކޯޑެއް ހިފާނެއެވެ.',
         ],
       },
       shakespeare: {
         headlines: [
           'Pray, what task dost thou bring?',
-          'Hark! OpenAmer standeth ready',
-          'What news from thy repository?',
-          'The stage is set, the cursor blinks',
+          'ހާކް! OpenAmer ތައްޔާރަށް ހުރީއެވެ',
+          'ތިޔަ ރިޕޮޒިޓަރީއުން რა ޚަބަރެއް ހުރިތޯ؟',
+          'ސްޓޭޖް ތައްޔާރު، ކާސަރ ބްލިންކް ކުރެއެވެ',
           'Speak, and I shall act',
         ],
         bodies: [
           'Speak thy bug, thy file, thy weary test, and I shall mend it with a scholar\'s hand and honest diff.',
-          'Name the code that vexeth thee. I shall read, revise, and render a patch most fair and clean.',
-          'Present thy stack trace or thy dream. I\'ll traverse files, run tests, and report in plainest verse.',
+          'ތިޔަ ގޮ up ކުރާ ކޯޑު ނަންވާލާށެވެ. އަޅުގަނޑު ކިޔައި، ރިވައިޒްކޮށް، ވަރަށް ރީތި އަދި ސާފު ޕެޗެއް ހަދާނެއެވެ.',
+          'ތިޔަގެ ސްޓެކް ޓްރޭސް ނުވަތަ ތިޔަގެ ހުވަފެން ހުށަހަޅާށެވެ. އަޅުގަނޑު ފައިލްތަކުގައި ދަތުރުކޮށް، ޓެސްޓްތައް ހިންގާނެއެވެ، އަދި ސާފު ބަހުން ރިޕޯޓްކުރާނެއެވެ.',
           'މަގްސަދު ހާމަކުރައްވާށެވެ. ބްރޭންޗްތައް ތަރުތީބުކޮށް، ބަގްތައް ނޯކުރުމެވެ.',
           'މަގްސަދު succinctly ހިއްސާކުރައްވާށެވެ. އަޅުގަނޑު ކިޔަވައި، ပြင်މާ، ކޮމިޓް ކުރާނެއެވެ.',
         ],
