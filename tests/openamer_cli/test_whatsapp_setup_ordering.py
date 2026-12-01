@@ -14,6 +14,7 @@ succeeds (creds.json exists).  Aborted setup leaves no enabled state.
 from __future__ import annotations
 
 import io
+import json
 import os
 from contextlib import redirect_stdout
 from pathlib import Path
@@ -93,9 +94,18 @@ def test_existing_pairing_skip_branch_enables_whatsapp(isolated_home, monkeypatc
     from openamer_cli.main import cmd_whatsapp
 
     # Pre-create a paired session WITHOUT WHATSAPP_ENABLED in .env.
+    # A real completed pairing: me.lid plus app-state keys. An empty {} is
+    # deliberately treated as an interrupted pairing by
+    # _whatsapp_session_is_paired(), so it cannot stand in for "paired" here.
     session = isolated_home / "whatsapp" / "session"
     session.mkdir(parents=True)
-    (session / "creds.json").write_text("{}")
+    (session / "creds.json").write_text(
+        json.dumps({
+            "me": {"lid": "15551234567@lid", "name": "Test User"},
+            "myAppStateKeyId": "TESTAPPSTATEKEY",
+        }),
+        encoding="utf-8",
+    )
     monkeypatch.setenv("WHATSAPP_MODE", "bot")
     monkeypatch.setenv("WHATSAPP_ALLOWED_USERS", "15551234567")
 
