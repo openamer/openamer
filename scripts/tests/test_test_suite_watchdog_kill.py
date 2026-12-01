@@ -40,12 +40,15 @@ def wd():
 
 def test_announce_writes_an_in_flight_marker(wd, tmp_path):
     state = tmp_path / "state.json"
-    wd._announce_run(state, "tests/")
+    runner_log = tmp_path / "state.1700000000.runner.log"
+    wd._announce_run(state, "tests/", runner_log)
     data = json.loads(state.read_text(encoding="utf-8"))
     assert data["status"] == "running"
     assert data["target"] == "tests/"
     assert data["pid"]
     assert abs(data["started_epoch"] - int(time.time())) < 5
+    # Each run owns one log, so the marker is the only pointer to it.
+    assert data["output_path"] == str(runner_log)
 
 
 def test_previous_was_killed_detects_a_stale_run(wd, tmp_path):

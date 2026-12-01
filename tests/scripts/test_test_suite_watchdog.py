@@ -417,53 +417,71 @@ def test_dead_pid_still_reports_the_killed_run_and_restarts(wd, monkeypatch, tmp
     assert json.loads(state.read_text(encoding="utf-8"))["failed"] == 0
 
 
-# --- property 5: an aborted run keeps the evidence of what it already judged --
-# Regression, measured 2026-12-01: the 04:00 run reached 78.4% (41399 passed,
-# 2 failed) and was killed. The next start reused the single runner-log path and
-# truncated it, so the only surviving trace of *which* two files were red was the
-# count in a progress line. A watchdog that deletes its own last measurement
-# cannot be investigated after the fact.
+# --- property 5: one run = one log ------------------------------------------
+# Regression, measured 2026-12-01. The runner log had a single fixed path, so
+# two runs that overlapped opened the same file: the second truncated it while
+# the first kept writing at its old offset, and Windows filled the gap with NUL
+# bytes. The nightly log was 81.7% NUL (real text to byte 1026, then 17 KB of
+# NUL, then text again at 18456) and the names of the 2 red files it had already
+# judged were unrecoverable. Copying the log out of the way fixed the symptom;
+# a per-run path removes the collision that creates the NULs in the first place
+# and keeps an interrupted run's evidence on disk by construction.
 
-def test_aborted_run_log_is_preserved_before_the_next_run_truncates_it(
-        wd, monkeypatch, tmp_path, capsys):
+def test_each_run_writes_its_own_log(wd, monkeypatch, tmp_path, capsys):
+    """Two runs must not share a log path, or the second truncates the first."""
     state = tmp_path / "state.json"
     log = tmp_path / "wd.log"
-    runner_log = tmp_path / "state.runner.log"
-    runner_log.write_text(LIVE_RED, encoding="utf-8")
-    state.write_text(json.dumps({
-        "status": "running",
-        "target": "tests/",
-        "started": "2026-12-01T04:00:39+01:00",
-        "started_epoch": 1,
-        "pid": -1,
-    }), encoding="utf-8")
     monkeypatch.setenv("TEST_WATCHDOG_STATE", str(state))
     monkeypatch.setenv("TEST_WATCHDOG_LOG", str(log))
     monkeypatch.setattr(wd, "PYTHON", Path(sys.executable))
     monkeypatch.setattr(wd, "_run_suite", lambda *a, **k: _Proc(LIVE_GREEN, 0))
 
-    rc = wd.main()
+    assert wd.main() == 0
+    first = sorted(tmp_path.glob("state.*.runner.log"))
+    assert len(first) == 1, f"expected one per-run log, got {[p.name for p in tmp_path.iterdir()]}"
 
-    assert rc == 0
-    preserved = sorted(tmp_path.glob("state.runner.log.aborted-*"))
-    assert len(preserved) == 1, f"aborted log not preserved: {sorted(p.name for p in tmp_path.iterdir())}"
-    assert preserved[0].read_text(encoding="utf-8") == LIVE_RED, \
-        "the preserved copy must be the dead run's own bytes, verbatim"
-    assert runner_log.read_text(encoding="utf-8") == LIVE_GREEN, \
-        "the live path still belongs to the current run"
-    assert "preserved aborted runner log" in log.read_text(encoding="utf-8")
+    # force a different start second so the names cannot collide by accident
+    import time as _t
+    real_time = _t.time
+    monkeypatch.setattr(wd.time, "time", lambda: real_time() + 1000)
+    assert wd.main() == 0
+    monkeypatch.setattr(wd.time, "time", real_time)
+
+    logs = sorted(tmp_path.glob("state.*.runner.log"))
+    assert len(logs) == 2, f"the second run reused a log path: {[p.name for p in logs]}"
+    assert logs[0].read_text(encoding="utf-8") == LIVE_GREEN, \
+        "the first run's log must still be readable after the second run"
+    assert logs[1].read_text(encoding="utf-8") == LIVE_GREEN
 
 
-def test_no_runner_log_means_nothing_to_preserve(wd, monkeypatch, tmp_path, capsys):
-    """A dead marker without a runner log must not leave an empty artifact."""
+def test_the_marker_names_the_log_of_its_own_run(wd, monkeypatch, tmp_path, capsys):
+    """A reader must be able to get from the state to that run's log."""
     state = tmp_path / "state.json"
     log = tmp_path / "wd.log"
+    monkeypatch.setenv("TEST_WATCHDOG_STATE", str(state))
+    monkeypatch.setenv("TEST_WATCHDOG_LOG", str(log))
+    monkeypatch.setattr(wd, "PYTHON", Path(sys.executable))
+    monkeypatch.setattr(wd, "_run_suite", lambda *a, **k: _Proc(LIVE_GREEN, 0))
+
+    assert wd.main() == 0
+    recorded = json.loads(state.read_text(encoding="utf-8"))["output_path"]
+    assert Path(recorded).is_file(), "the state must point at a log that exists"
+    assert Path(recorded).read_text(encoding="utf-8") == LIVE_GREEN
+
+
+def test_dead_runs_log_path_is_reported(wd, monkeypatch, tmp_path, capsys):
+    """A killed run's evidence is named instead of copied around."""
+    state = tmp_path / "state.json"
+    log = tmp_path / "wd.log"
+    dead_log = tmp_path / "state.1700000000.runner.log"
+    dead_log.write_text(LIVE_RED, encoding="utf-8")
     state.write_text(json.dumps({
         "status": "running",
         "target": "tests/",
         "started": "2026-12-01T04:00:39+01:00",
         "started_epoch": 1,
         "pid": -1,
+        "output_path": str(dead_log),
     }), encoding="utf-8")
     monkeypatch.setenv("TEST_WATCHDOG_STATE", str(state))
     monkeypatch.setenv("TEST_WATCHDOG_LOG", str(log))
@@ -471,15 +489,8 @@ def test_no_runner_log_means_nothing_to_preserve(wd, monkeypatch, tmp_path, caps
     monkeypatch.setattr(wd, "_run_suite", lambda *a, **k: _Proc(LIVE_GREEN, 0))
 
     assert wd.main() == 0
-    assert list(tmp_path.glob("*.aborted-*")) == []
-
-
-def test_empty_runner_log_is_not_preserved(wd, tmp_path):
-    """Zero bytes carry no evidence; copying them only adds noise."""
-    runner_log = tmp_path / "state.runner.log"
-    runner_log.write_bytes(b"")
-    log = tmp_path / "wd.log"
-
-    assert wd._preserve_aborted_log(
-        runner_log, log, {"started": "2026-12-01T04:00:39+01:00"}) is None
-    assert list(tmp_path.glob("*.aborted-*")) == []
+    out = capsys.readouterr().out
+    assert "never finished" in out
+    assert str(dead_log) in out, "the dead run's log path must be reported"
+    assert dead_log.read_text(encoding="utf-8") == LIVE_RED, \
+        "the dead run's own bytes must survive untouched"

@@ -26,7 +26,6 @@ Exit codes:
 import json
 import os
 import re
-import shutil
 import signal
 import subprocess
 import sys
@@ -275,7 +274,7 @@ def _run_suite(command: list[str], env: dict, output_path: Path):
                                        output_path.read_text(encoding="utf-8"), "")
 
 
-def _announce_run(state_path: Path, target: str) -> None:
+def _announce_run(state_path: Path, target: str, output_path: Path) -> None:
     """Write an in-flight marker before the suite starts.
 
     A full run takes over an hour here. If the process is killed from outside
@@ -283,6 +282,9 @@ def _announce_run(state_path: Path, target: str) -> None:
     end — and a cron row with no verdict is indistinguishable from "never ran".
     The marker makes the death visible: it stays behind with status "running"
     and a start timestamp, so the next tick can report it.
+
+    It also records ``output_path``: since each run writes its own log file, the
+    marker is the only place that says which log belongs to this run.
     """
     state_path.parent.mkdir(parents=True, exist_ok=True)
     state_path.write_text(json.dumps({
@@ -291,6 +293,7 @@ def _announce_run(state_path: Path, target: str) -> None:
         "started": datetime.now().astimezone().isoformat(timespec="seconds"),
         "started_epoch": int(time.time()),
         "pid": os.getpid(),
+        "output_path": str(output_path),
     }, indent=1), encoding="utf-8")
 
 
@@ -323,32 +326,6 @@ def _previous_was_killed(state_path: Path) -> dict:
     if isinstance(prev, dict) and prev.get("status") == "running":
         return prev
     return {}
-
-
-def _preserve_aborted_log(output_path: Path, log_path: Path,
-                          stale: dict) -> Path | None:
-    """Keep the evidence of a run that died mid-flight.
-
-    The runner log has one fixed path, so the *next* run truncates it. Measured
-    2026-12-01: a run that had reached 78.4% (41399 passed, 2 failed) was killed
-    by a machine shutdown; the next start wiped the log, so the only surviving
-    trace of which 2 files were red was the count. A watchdog that loses the
-    evidence of its own last measurement cannot be investigated.
-    """
-    try:
-        if not output_path.is_file() or output_path.stat().st_size == 0:
-            return None
-    except OSError:
-        return None
-    stamp = re.sub(r"[^0-9A-Za-z_-]", "", str(stale.get("started") or "")) or "unknown"
-    preserved = output_path.with_name(f"{output_path.name}.aborted-{stamp}")
-    try:
-        shutil.copy2(output_path, preserved)
-    except OSError as exc:
-        _log(log_path, f"WARN: aborted runner log not preserved: {exc}")
-        return None
-    _log(log_path, f"preserved aborted runner log -> {preserved.name}")
-    return preserved
 
 
 def _install_kill_handlers(state_path: Path, log_path: Path, target: str,
@@ -465,9 +442,12 @@ def main() -> int:
         print(f"TEST-WATCHDOG: the previous run never finished — it was killed "
               f"after {age}s with no verdict (target={stale.get('target')}, "
               f"pid={stale.get('pid')}). Starting a fresh run.")
-        # Rescue the dead run's log before this run truncates it: it is the only
-        # place that names the files it had already judged red.
-        _preserve_aborted_log(state_path.with_suffix(".runner.log"), log_path, stale)
+        # Each run writes its own log, so the dead run's evidence is still on
+        # disk under the path its own marker recorded — name it instead of
+        # copying anything around.
+        old_log = stale.get("output_path")
+        if old_log and Path(old_log).is_file():
+            print(f"  its log is at {old_log}")
 
     target = sys.argv[1] if len(sys.argv) > 1 else DEFAULT_TARGET
     env = dict(os.environ)
@@ -476,9 +456,15 @@ def main() -> int:
     # explicit operator override intact.
     env.setdefault("OPENAMER_TEST_FILE_TIMEOUT", str(FILE_TIMEOUT_S))
     started = time.time()
-    output_path = state_path.with_suffix(".runner.log")
+    # One log per run. A single shared path meant two concurrent runs opened the
+    # same file: the second truncated it while the first kept writing at its old
+    # offset, and Windows filled the gap with NUL bytes. Measured 2026-12-01:
+    # the nightly log was 81.7% NUL and the names of the 2 red files in it were
+    # unrecoverable. A per-run name also means an interrupted run keeps its own
+    # evidence without anyone having to copy it out of the way first.
+    output_path = state_path.with_name(f"{state_path.stem}.{int(started)}.runner.log")
     timed_out = False
-    _announce_run(state_path, target)
+    _announce_run(state_path, target, output_path)
     _install_kill_handlers(state_path, log_path, target, started)
     try:
         proc = _run_suite([BASH, str(RUNNER), target, "-q"], env, output_path)
