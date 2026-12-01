@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "取消",
+    "copy": "複製",
     "done": "已就緒",
+    "elapsed": "耗時",
+    "follow": "跟隨",
     "hideDetails": "隱藏詳細資訊",
     "lead": "一次性設定：OpenAmer 正在下載所需內容並設定這台電腦。之後啟動時會略過這些步驟。",
     "leadUpdate": "OpenAmer 正在替換先前版本。你的工作階段、記憶與設定都會保留。",
     "lines": "行",
     "liveOutput": "即時輸出",
+    "search": "篩選行…",
     "showDetails": "顯示詳細資訊",
+    "showFile": "顯示檔案",
+    "steps": "步驟",
     "stepsComplete": "已完成 {done} 個步驟，共 {total} 個",
     "title": "正在設定 OpenAmer",
-    "titleUpdate": "正在更新 OpenAmer"
+    "titleUpdate": "正在更新 OpenAmer",
+    "wrap": "換行"
   },
   "stages": {
     "bootstrap-marker": "標記安裝完成",

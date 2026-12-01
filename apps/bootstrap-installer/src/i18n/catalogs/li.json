@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Annulere",
+    "copy": "Kopieer",
     "done": "Gereid",
+    "elapsed": "Verstreken",
+    "follow": "Volg",
     "hideDetails": "Details verberge",
     "lead": "Einmaolige installatie: OpenAmer downloadt wat 't neudig haet en stelt deze computer in. Bie later sjtarte weurt dit allemaol euvergesjlage.",
     "leadUpdate": "OpenAmer vervink de veurege versie. Dien sessies, geheugen en insjtèllinge blieve ónaangeraak.",
     "lines": "regels",
     "liveOutput": "Live oetveur",
+    "search": "Filter regels…",
     "showDetails": "Details tuine",
+    "showFile": "Toon bestand",
+    "steps": "Stappe",
     "stepsComplete": "{done} van {total} sjtappe aafgerónd",
     "title": "OpenAmer insjtèlle",
-    "titleUpdate": "OpenAmer biewirke"
+    "titleUpdate": "OpenAmer biewirke",
+    "wrap": "Terugloop"
   },
   "stages": {
     "bootstrap-marker": "Installatie es aafgerónd markere",

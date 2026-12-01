@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Whakakore",
+    "copy": "Tārua",
     "done": "Kua rite",
+    "elapsed": "Kua hipa",
+    "follow": "Whai",
     "hideDetails": "Huna taipitopito",
     "lead": "Tatūnga kotahi anake: e tikiake ana a OpenAmer i ngā mea e hiahiatia ana, e whirihora ana hoki i tēnei rorohiko. Ka tīpoka ēnei katoa i ngā whakarewanga o muri.",
     "leadUpdate": "E whakakapi ana a OpenAmer i te putanga o mua. Ka noho tonu ō wātū, tō pūmahara me ō tautuhinga.",
     "lines": "rārangi",
     "liveOutput": "Putanga mataora",
+    "search": "Tātari rārangi…",
     "showDetails": "Whakaatu taipitopito",
+    "showFile": "Whakaatu kōnae",
+    "steps": "Hipanga",
     "stepsComplete": "Kua oti ngā hipanga {done} o te {total}",
     "title": "E tatū ana i a OpenAmer",
-    "titleUpdate": "E whakahou ana i a OpenAmer"
+    "titleUpdate": "E whakahou ana i a OpenAmer",
+    "wrap": "Tākai"
   },
   "stages": {
     "bootstrap-marker": "E tohu ana kua oti te tāuta",

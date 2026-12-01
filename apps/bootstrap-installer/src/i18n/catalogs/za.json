@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Dingz",
+    "copy": "Dawzok",
     "done": "Cingj ndei",
+    "elapsed": "Gvaq",
+    "follow": "Doengq",
     "hideDetails": "Sou gij vah ciengz",
     "lead": "Cihvuengh baez ndeu: OpenAmer dangx dawz gij souh yiengh de yieuq dauq caemh cihvuengh daiz gih neix. Gajlaeng hai mbouj guh daeuq.",
     "leadUpdate": "OpenAmer dangx vuenh banj gauh gaxgonq. Gij caezvah, geiq’it caeuq cihvuengh mwngz mbouj bienq.",
     "lines": "hangz",
     "liveOutput": "Gij ok saedseiz",
+    "search": "Cij hangz…",
     "showDetails": "Hienj gij vah ciengz",
+    "showFile": "Hienh aen wenh",
+    "steps": "Buenz",
     "stepsComplete": "Guh sat {done} bouh, gungh {total} bouh",
     "title": "Dangx cihvuengh OpenAmer",
-    "titleUpdate": "Dangx gaijmoq OpenAmer"
+    "titleUpdate": "Dangx gaijmoq OpenAmer",
+    "wrap": "Baenz gvaq"
   },
   "stages": {
     "bootstrap-marker": "Dangx dajbiau caeuq sat",

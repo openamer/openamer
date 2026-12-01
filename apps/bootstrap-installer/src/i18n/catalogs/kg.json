@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Otmena",
+    "copy": "Kopa",
     "done": "Gotovo",
+    "elapsed": "Ntangu me luta",
+    "follow": "Landa",
     "hideDetails": "Skryt' detali",
     "lead": "Ednorazovaya ustanovka: OpenAmer zagruzhayet neobkhodimye dannye i konfiguriruyet etu mashinu. Sleduyushchie zapuski proputyat etot etap.",
     "leadUpdate": "OpenAmer zamenyayet predydushchuyu versiyu. Vashi sessii, pamyat' i nastroyki ostayutsya neizmennymi.",
     "lines": "strok",
     "liveOutput": "Vyvod v real'nom vremeni",
+    "search": "Filtra milongo…",
     "showDetails": "Pokazat' detali",
+    "showFile": "Monisa fisye",
+    "steps": "Bietapi",
     "stepsComplete": "{done} iz {total} shagov zaversheno",
     "title": "Ustanovka OpenAmer",
-    "titleUpdate": "Obnovleniye OpenAmer"
+    "titleUpdate": "Obnovleniye OpenAmer",
+    "wrap": "Zinga"
   },
   "stages": {
     "bootstrap-marker": "Otmetka o zavershenii ustanovki",

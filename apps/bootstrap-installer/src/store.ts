@@ -365,6 +365,25 @@ export async function openLogDir(): Promise<void> {
   await invoke('open_log_dir')
 }
 
+/**
+ * Open the installer's own log file in whatever the OS uses for text files.
+ *
+ * The live-output panel is a scrollback that dies with the window; the log file
+ * is the durable copy of the same lines (with timestamps and stage tags), which
+ * is what you attach when the update did not do what you expected. Falls back to
+ * the folder when the binary predates `open_log_file` (an update that started
+ * before the window itself was updated), so the button never dead-ends.
+ */
+export async function openLogFile(): Promise<void> {
+  if (fakeMode()) {return}
+
+  try {
+    await invoke('open_log_file')
+  } catch {
+    await invoke('open_log_dir')
+  }
+}
+
 // ---------------------------------------------------------------------------
 // Dev-only isolated preview ("fake boot")
 //
@@ -415,11 +434,50 @@ let fakeCancelled = false
 const fakeStage = (name: string, state: StageState, durationMs?: number, error?: string) =>
   $bootstrap.set(withStageState($bootstrap.get(), name, state, durationMs, error))
 
-const fakeLog = (stage: string, line: string) =>
-  $bootstrap.set({ ...$bootstrap.get(), logs: [...$bootstrap.get().logs, { stage, line, stream: 'stdout' }] })
+const fakeLog = (stage: string, line: string, stream: 'stdout' | 'stderr' = 'stdout') =>
+  $bootstrap.set({ ...$bootstrap.get(), logs: [...$bootstrap.get().logs, { stage, line, stream }] })
 
 const fakeFail = (error: string) =>
-  $bootstrap.set({ ...$bootstrap.get(), status: 'failed', error, currentStage: null })
+  $bootstrap.set({ ...$bootstrap.get(), error, status: 'failed', currentStage: null })
+
+/*
+ * Preview output shaped like the real `openamer update` stream (same prefixes,
+ * same long git/pip lines, one stderr line) so the details panel is reviewed
+ * against realistic material: line numbers, wrapping, filtering and stderr
+ * styling are only meaningful if the preview is not six tidy sentences.
+ */
+const FAKE_LOG_SCRIPT: Record<string, Array<[string, 'stdout' | 'stderr']>> = {
+  handoff: [
+    ['[handoff] force-killed 2 process(es) still running from this install’s venv: [18172, 23664]', 'stdout'],
+    ['  ✓ stopped PID 4692', 'stdout'],
+    ['  ✓ stopped PID 25352', 'stdout'],
+    ['→ Fetching updates…', 'stdout']
+  ],
+  update: [
+    ['  ⚠ Currently on branch ‘fix/recall-archive-marking’ — switching to main for update…', 'stdout'],
+    ['→ Local changes detected — stashing before update…', 'stdout'],
+    ['Saved working directory and index state On fix/recall-archive-marking: openamer-update-autostash-20261201-015735', 'stdout'],
+    ['→ Found 5 new commit(s)', 'stdout'],
+    ['→ Pulling updates…', 'stdout'],
+    ['  ⚠ Snapshot: skipping state.db (1.6 GB exceeds 1.0 GB limit)', 'stderr'],
+    ['  ◆ Pre-update snapshot: 20261201-015728-pre-update', 'stdout'],
+    ['→ Restoring local changes…', 'stdout'],
+    ['  ✓ Cleared 108 stale __pycache__ directories', 'stdout'],
+    ['  ✓ Dependency spec unchanged and venv imports clean — skipping the reinstall', 'stdout']
+  ],
+  rebuild: [
+    ['→ Checking if desktop app needs rebuilding…', 'stdout'],
+    ['→ Building the desktop app (electron-vite build && electron-builder --dir)…', 'stdout'],
+    ['    rendering chunks … dist/assets/index-Ck2e9QpF.js 2,184.31 kB │ gzip: 612.44 kB', 'stdout'],
+    ['    electron-main.mjs 405.58 kB │ built in 8.42s', 'stdout'],
+    ['  ✓ Desktop app rebuilt', 'stdout']
+  ],
+  install: [
+    ['→ Replacing the previous installation…', 'stdout'],
+    ['  ✓ Wrote .openamer-installed marker', 'stdout'],
+    ['→ Relaunching OpenAmer…', 'stdout']
+  ]
+}
 
 async function runFakeBoot(kind: FakeMode): Promise<void> {
   if (fakeRunning) {return}
@@ -440,6 +498,7 @@ async function runFakeBoot(kind: FakeMode): Promise<void> {
     $bootstrap.set({
       ...INITIAL,
       status: 'running',
+      installRoot: 'C:\\Users\\damir\\AppData\\Local\\openamer-laptop',
       stageOrder: stages.map((s) => s.name),
       stages: Object.fromEntries(
         stages.map((s): [string, StageRecord] => [
@@ -457,14 +516,17 @@ async function runFakeBoot(kind: FakeMode): Promise<void> {
       if (cancelled()) {return}
       fakeStage(s.name, 'running')
 
-      const durationMs = 700 + Math.floor(Math.random() * 2200)
-      const lines = Math.max(2, Math.round(durationMs / 450))
+      const durationMs = 1400 + Math.floor(Math.random() * 2200)
 
-      for (let l = 0; l < lines; l++) {
-        await sleep(durationMs / lines)
+      const script = FAKE_LOG_SCRIPT[s.name] ?? [
+        [`[${s.name}] ${s.title.toLowerCase()} — working…`, 'stdout' as const]
+      ]
+
+      for (const [line, stream] of script) {
+        await sleep(durationMs / Math.max(1, script.length))
 
         if (cancelled()) {return}
-        fakeLog(s.name, `[${s.name}] ${s.title.toLowerCase()} — step ${l + 1}/${lines}…`)
+        fakeLog(s.name, line, stream)
       }
 
       if (s.name === failAt) {

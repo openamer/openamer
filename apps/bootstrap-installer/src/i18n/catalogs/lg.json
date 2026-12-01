@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Sazaamu",
+    "copy": "Koppola",
     "done": "Kyeteeseteese",
+    "elapsed": "Ebiyise",
+    "follow": "Gobera",
     "hideDetails": "Kweka ebisingawo",
     "lead": "Okuteekateeka okw'omulundi gumu: OpenAmer ewanula ebyetaagisa era eteekateeka ekyuma kino. Bw'ogitandika oluvannyuma, bino byonna tebiddaamu.",
     "leadUpdate": "OpenAmer ekyusaamu enfulumya eyasooka. Entuula zo, ebijjukirwa n'enteekateeka tebituusibwako.",
     "lines": "ennyiriri",
     "liveOutput": "Ebivaamu nga bigenda mu maaso",
+    "search": "Longoosa layini…",
     "showDetails": "Laga ebisingawo",
+    "showFile": "Laga fayiro",
+    "steps": "Amattapuli",
     "stepsComplete": "Emitendera {done} ku {total} giwedde",
     "title": "Okuteekateeka OpenAmer",
-    "titleUpdate": "Okuzza OpenAmer obuggya"
+    "titleUpdate": "Okuzza OpenAmer obuggya",
+    "wrap": "Zinga"
   },
   "stages": {
     "bootstrap-marker": "Okulamba nti okuteeka ku kyuma kuwedde",

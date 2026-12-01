@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Cire",
+    "copy": "Kwafa",
     "done": "Gabaɗaya",
+    "elapsed": "Tsawon lokaci",
+    "follow": "Bi",
     "hideDetails": "Rufe bayanai",
     "lead": "Saitin ɗaya: OpenAmer yana sauke abin da yake buƙata kuma yana saita wannan na'ura. Bayan haka, kowane farawa yana tsallake dukkanin.",
     "leadUpdate": "OpenAmer yana maye gurbin sigar da ta gabata. Zama, ƙwaƙwalwa da saituna suna nan ba tare da canji ba.",
     "lines": "layi",
     "liveOutput": "Fitarwa kai tsaye",
+    "search": "Tace layuka…",
     "showDetails": "Nuna bayanai",
+    "showFile": "Nuna fayil",
+    "steps": "Matakai",
     "stepsComplete": "{done} na {total} matakai sun kammala",
     "title": "Saitin OpenAmer",
-    "titleUpdate": "Sabunta OpenAmer"
+    "titleUpdate": "Sabunta OpenAmer",
+    "wrap": "Nadewa"
   },
   "stages": {
     "bootstrap-marker": "Alamar shigarwa ta kammala",

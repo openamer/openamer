@@ -40,23 +40,23 @@
   },
   "progress": {
     "cancel": "Abbrechen",
+    "copy": "Kopieren",
     "done": "Fertig",
+    "elapsed": "Laufzeit",
+    "follow": "Folgen",
     "hideDetails": "Details ausblenden",
     "lead": "Einmalige Einrichtung: OpenAmer lädt herunter, was es braucht, und richtet diesen Rechner ein. Spätere Starts überspringen das.",
     "leadUpdate": "OpenAmer ersetzt die vorherige Version. Sitzungen, Gedächtnis und Einstellungen bleiben unangetastet.",
     "lines": "Zeilen",
     "liveOutput": "Live-Ausgabe",
+    "search": "Zeilen filtern…",
     "showDetails": "Details anzeigen",
+    "showFile": "Datei anzeigen",
+    "steps": "Schritte",
     "stepsComplete": "{done} von {total} Schritten fertig",
     "title": "OpenAmer wird eingerichtet",
-    "titleUpdate": "OpenAmer wird aktualisiert"
-  },
-  "stepper": {
-    "done": "Fertig",
-    "install": "Installation",
-    "language": "Sprache",
-    "update": "Update",
-    "welcome": "Willkommen"
+    "titleUpdate": "OpenAmer wird aktualisiert",
+    "wrap": "Umbruch"
   },
   "stages": {
     "bootstrap-marker": "Installation wird als abgeschlossen markiert",
@@ -79,6 +79,13 @@
     "update": "Neueste Version wird geladen",
     "uv": "uv-Paketmanager wird installiert",
     "venv": "Virtuelle Python-Umgebung wird erstellt"
+  },
+  "stepper": {
+    "done": "Fertig",
+    "install": "Installation",
+    "language": "Sprache",
+    "update": "Update",
+    "welcome": "Willkommen"
   },
   "success": {
     "cards": [

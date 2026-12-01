@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Eow",
+    "copy": "Kapi",
     "done": "Ar oyon",
+    "elapsed": "E iri",
+    "follow": "Anin",
     "hideDetails": "Ateiy imin an makur",
     "lead": "Oagada etai: OpenAmer a bwouda imin e eo me a oagada kompiuta aiy. An edae imwin eko aeoen riring.",
     "leadUpdate": "OpenAmer a aduwawe berjon an mo. Am dorer, anem me oagada eko aduwawe.",
     "lines": "kor",
     "liveOutput": "Imin an makur ngage",
+    "search": "Filtar lain…",
     "showDetails": "Engame imin an makur",
+    "showFile": "Oea fail",
+    "steps": "Itug",
     "stepsComplete": "{done} ian {total} makur ar oyon",
     "title": "Oagada OpenAmer",
-    "titleUpdate": "Edae OpenAmer"
+    "titleUpdate": "Edae OpenAmer",
+    "wrap": "Rap"
   },
   "stages": {
     "bootstrap-marker": "Engame an ita ar oyon",

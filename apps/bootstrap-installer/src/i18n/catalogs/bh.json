@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "रद्द करीं",
+    "copy": "कॉपी करू",
     "done": "तइयार",
+    "elapsed": "बीतल समय",
+    "follow": "फॉलो करू",
     "hideDetails": "विवरण लुकाईं",
     "lead": "एक बेर के सेटअप: OpenAmer जरूरी चीज डाउनलोड करत बा आ एह मशीन के कॉन्फिगर करत बा। अगिला बेर खुलला पर ई सब ना करे के पड़ी।",
     "leadUpdate": "OpenAmer पिछला संस्करण के बदलत बा। रउआ सत्र, याददाश्त आ सेटिंग जस के तस रही।",
     "lines": "पाँत",
     "liveOutput": "लाइव आउटपुट",
+    "search": "लाइन फिल्टर करू…",
     "showDetails": "विवरण देखाईं",
+    "showFile": "फाइल देखावू",
+    "steps": "चरण",
     "stepsComplete": "{done} में से {total} चरण पूरा",
     "title": "OpenAmer के सेटअप होत बा",
-    "titleUpdate": "OpenAmer अपडेट होत बा"
+    "titleUpdate": "OpenAmer अपडेट होत बा",
+    "wrap": "रैप"
   },
   "stages": {
     "bootstrap-marker": "इंस्टॉल पूरा भइला के निशान लगावत बा",

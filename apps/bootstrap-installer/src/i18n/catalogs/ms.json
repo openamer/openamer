@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Batal",
+    "copy": "Salin",
     "done": "Sedia",
+    "elapsed": "Masa berlalu",
+    "follow": "Ikut",
     "hideDetails": "Sembunyikan butiran",
     "lead": "Persediaan sekali sahaja: OpenAmer sedang memuat turun keperluannya dan mengkonfigurasi komputer ini. Pelancaran seterusnya melangkau semua ini.",
     "leadUpdate": "OpenAmer sedang menggantikan versi sebelumnya. Sesi, ingatan dan tetapan anda kekal tanpa perubahan.",
     "lines": "baris",
     "liveOutput": "Output langsung",
+    "search": "Tapis baris…",
     "showDetails": "Tunjukkan butiran",
+    "showFile": "Paparkan fail",
+    "steps": "Langkah",
     "stepsComplete": "{done} daripada {total} langkah selesai",
     "title": "Menyediakan OpenAmer",
-    "titleUpdate": "Mengemas kini OpenAmer"
+    "titleUpdate": "Mengemas kini OpenAmer",
+    "wrap": "Balut"
   },
   "stages": {
     "bootstrap-marker": "Menandakan pemasangan selesai",

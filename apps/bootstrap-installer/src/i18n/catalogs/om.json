@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Haqi",
+    "copy": "Garagalchi",
     "done": "Qophaa'eera",
+    "elapsed": "Yeroo dabre",
+    "follow": "Hordofi",
     "hideDetails": "Bal'ina dhoksi",
     "lead": "Qindaa'ina yeroo tokkoo: OpenAmer waan isa barbaachisu buusaa fi kompiitara kana qindeessaa jira. Yeroo itti aanu banamu kana hunda irra darba.",
     "leadUpdate": "OpenAmer gulantaa duraanii bakka buusaa jira. Taa'amoonni, yaadannoo fi qindaa'inoonni kee osoo hin tuqamin turu.",
     "lines": "sararoota",
     "liveOutput": "Bu'aa kallattii",
+    "search": "Sararoota filteerii…",
     "showDetails": "Bal'ina agarsiisi",
+    "showFile": "Faayilii agarsiisi",
+    "steps": "Tarkaanfiiwwan",
     "stepsComplete": "{done} tarkaanfiiwwan {total} keessaa xumuraman",
     "title": "OpenAmer qindeessaa jira",
-    "titleUpdate": "OpenAmer haaromsaa jira"
+    "titleUpdate": "OpenAmer haaromsaa jira",
+    "wrap": "Marsee"
   },
   "stages": {
     "bootstrap-marker": "Dhaabbiin xumuramuu mallatteessaa jira",

@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Nosükön",
+    "copy": "Kopiedön",
     "done": "Küpik",
+    "elapsed": "Paspelöl",
+    "follow": "Sukön",
     "hideDetails": "Klänedön patis",
     "lead": "Pladükam balnaik: OpenAmer donädon utosi, kelosi nedon, e parameton nünömi at. Startams latikum nedons osi no plu.",
     "leadUpdate": "OpenAmer replädon fomami büik. Sean olik, mem e paramets no pavotükons.",
     "lines": "liens",
     "liveOutput": "Segivam anuik",
+    "search": "Filtön lins…",
     "showDetails": "Jonön patis",
+    "showFile": "Jonön ragivi",
+    "steps": "Stegs",
     "stepsComplete": "{done} de stegs {total} pefinükons",
     "title": "Pladükam ela OpenAmer",
-    "titleUpdate": "Nulükam ela OpenAmer"
+    "titleUpdate": "Nulükam ela OpenAmer",
+    "wrap": "Völön"
   },
   "stages": {
     "bootstrap-marker": "Malükan pladükami äsä pefinüköl",

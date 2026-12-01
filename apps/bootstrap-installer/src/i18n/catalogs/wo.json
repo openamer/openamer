@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Neenal",
+    "copy": "Koppi",
     "done": "Jeex na",
+    "elapsed": "Waxtu bi doxe",
+    "follow": "Topp",
     "hideDetails": "Nëbb benn-bennal yi",
     "lead": "Samp gu benn yoon: OpenAmer mi ngi yebbi li mu soxla te di jekk-jekkal masin bii. Boo ko ubbiwaatee, dina tëb lépp loolu.",
     "leadUpdate": "OpenAmer mi ngi wuutal sumb bi jiitu. Say sesiyoŋ, li mu fàttaliku ak say jekk-jekkal duñu laal.",
     "lines": "rëdd",
     "liveOutput": "Li mu génne ci saa si",
+    "search": "Filter liñ yi…",
     "showDetails": "Wone benn-bennal yi",
+    "showFile": "Wone fichier bi",
+    "steps": "Etap yi",
     "stepsComplete": "{done} ci {total} jéego jeex nañu",
     "title": "Mi ngi samp OpenAmer",
-    "titleUpdate": "Mi ngi yeesal OpenAmer"
+    "titleUpdate": "Mi ngi yeesal OpenAmer",
+    "wrap": "Rëdde"
   },
   "stages": {
     "bootstrap-marker": "Mi ngi màndargaal ne samp gi jeex na",

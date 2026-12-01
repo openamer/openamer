@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Avbryt",
+    "copy": "Kopiera",
     "done": "Klart",
+    "elapsed": "Förfluten tid",
+    "follow": "Följ",
     "hideDetails": "Dölj detaljer",
     "lead": "Engångskonfiguration: OpenAmer laddar ned det som behövs och konfigurerar den här datorn. Vid senare starter hoppas allt detta över.",
     "leadUpdate": "OpenAmer ersätter den tidigare versionen. Dina sessioner, ditt minne och dina inställningar lämnas orörda.",
     "lines": "rader",
     "liveOutput": "Utdata i realtid",
+    "search": "Filtrera rader…",
     "showDetails": "Visa detaljer",
+    "showFile": "Visa fil",
+    "steps": "Steg",
     "stepsComplete": "{done} av {total} steg slutförda",
     "title": "Konfigurerar OpenAmer",
-    "titleUpdate": "Uppdaterar OpenAmer"
+    "titleUpdate": "Uppdaterar OpenAmer",
+    "wrap": "Radbryt"
   },
   "stages": {
     "bootstrap-marker": "Markerar installationen som slutförd",

@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "İptal",
+    "copy": "Kopyala",
     "done": "Hazır",
+    "elapsed": "Geçen süre",
+    "follow": "Takip et",
     "hideDetails": "Ayrıntıları gizle",
     "lead": "Tek seferlik kurulum: OpenAmer ihtiyaç duyduğu dosyaları indiriyor ve bu makineyi yapılandırıyor. Sonraki başlatmalarda hepsi atlanır.",
     "leadUpdate": "OpenAmer önceki sürümü değiştiriyor. Oturumlarınız, hafızanız ve ayarlarınız dokunulmaz kalır.",
     "lines": "satırlar",
     "liveOutput": "Canlı çıktı",
+    "search": "Satırları filtrele…",
     "showDetails": "Ayrıntıları göster",
+    "showFile": "Dosyayı göster",
+    "steps": "Adımlar",
     "stepsComplete": "{done} / {total} adım tamamlandı",
     "title": "OpenAmer kuruluyor",
-    "titleUpdate": "OpenAmer güncelleniyor"
+    "titleUpdate": "OpenAmer güncelleniyor",
+    "wrap": "Sar"
   },
   "stages": {
     "bootstrap-marker": "Kurulum tamamlandı olarak işaretleniyor",

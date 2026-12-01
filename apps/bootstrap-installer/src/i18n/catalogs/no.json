@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Avbryt",
+    "copy": "Kopier",
     "done": "Klar",
+    "elapsed": "Forløpt",
+    "follow": "Følg",
     "hideDetails": "Skjul detaljer",
     "lead": "Engangsoppsett: OpenAmer laster ned det som trengs og konfigurerer denne maskinen. Dette hoppes over ved senere oppstarter.",
     "leadUpdate": "OpenAmer erstatter forrige versjon. Økter, minne og innstillinger beholdes uendret.",
     "lines": "linjer",
     "liveOutput": "Løpende utdata",
+    "search": "Filtrer linjer…",
     "showDetails": "Vis detaljer",
+    "showFile": "Vis fil",
+    "steps": "Trinn",
     "stepsComplete": "{done} av {total} trinn fullført",
     "title": "Setter opp OpenAmer",
-    "titleUpdate": "Oppdaterer OpenAmer"
+    "titleUpdate": "Oppdaterer OpenAmer",
+    "wrap": "Bryt"
   },
   "stages": {
     "bootstrap-marker": "Markerer installasjonen som fullført",

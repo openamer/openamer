@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "বাতিল",
+    "copy": "কপি",
     "done": "প্রস্তুত",
+    "elapsed": "অতিবাহিত",
+    "follow": "অনুসরণ করুন",
     "hideDetails": "বিস্তারিত লুকান",
     "lead": "একবারের সেটআপ: OpenAmer যা দরকার তা ডাউনলোড করছে এবং এই মেশিন কনফিগার করছে। পরবর্তী চালনায় সব এড়িয়ে যায়।",
     "leadUpdate": "OpenAmer আগের সংস্করণ প্রতিস্থাপন করছে। আপনার সেশন, স্মৃতি ও সেটিংস অপরিবর্তিত থাকে।",
     "lines": "লাইন",
     "liveOutput": "লাইভ আউটপুট",
+    "search": "লাইন ফিল্টার করুন…",
     "showDetails": "বিস্তারিত দেখান",
+    "showFile": "ফাইল দেখান",
+    "steps": "ধাপ",
     "stepsComplete": "{done} of {total} ধাপ সম্পন্ন",
     "title": "OpenAmer সেটআপ",
-    "titleUpdate": "OpenAmer আপডেট"
+    "titleUpdate": "OpenAmer আপডেট",
+    "wrap": "মোড়ানো"
   },
   "stages": {
     "bootstrap-marker": "ইনস্টল সম্পন্ন হিসেবে চিহ্নিত করা হচ্ছে",

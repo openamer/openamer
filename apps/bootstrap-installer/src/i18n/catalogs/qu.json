@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Sayachiy",
+    "copy": "Kusqay",
     "done": "Wakisqa",
+    "elapsed": "Pasanchisqa",
+    "follow": "Qatiy",
     "hideDetails": "K'itikunata pakay",
     "lead": "Huk kutilla wakichiy: OpenAmer necesitasqanta uraykachichkan, kay computadoratapas wakichichkan. Qhipa qallariykunapiqa kaykuna mana ruwakunqachu.",
     "leadUpdate": "OpenAmer ñawpaq rikch'ayninta rantichichkan. Rimanakuy mit'aykikuna, yuyay waqaychanayki, tupachiykikunapas mana kuyurinqachu.",
     "lines": "sinr'akuna",
     "liveOutput": "Kunan lluqsimuq willay",
+    "search": "Siqikunata suysuy…",
     "showDetails": "K'itikunata rikuchiy",
+    "showFile": "Willañiqita qhawachiy",
+    "steps": "Ruwaykuna",
     "stepsComplete": "{done}/{total} wank'ita piñaq",
     "title": "OpenAmer wakichichkan",
-    "titleUpdate": "OpenAmer musuqchakuchkan"
+    "titleUpdate": "OpenAmer musuqchakuchkan",
+    "wrap": "Q'ipiy"
   },
   "stages": {
     "bootstrap-marker": "Churay tukusqata chimpuchachkan",

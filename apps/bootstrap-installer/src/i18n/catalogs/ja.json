@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "キャンセル",
+    "copy": "コピー",
     "done": "準備完了",
+    "elapsed": "経過時間",
+    "follow": "追従",
     "hideDetails": "詳細を隠す",
     "lead": "一度限りのセットアップ：OpenAmerは必要なものをダウンロードし、このマシンを設定します。次回以降の起動ではすべてスキップされます。",
     "leadUpdate": "OpenAmerは前のバージョンを置き換えます。セッション、メモリ、設定はそのままです。",
     "lines": "行",
     "liveOutput": "ライブ出力",
+    "search": "行をフィルター…",
     "showDetails": "詳細を表示",
+    "showFile": "ファイルを表示",
+    "steps": "ステップ",
     "stepsComplete": "{done} / {total} ステップ完了",
     "title": "OpenAmerを設定中",
-    "titleUpdate": "OpenAmerを更新中"
+    "titleUpdate": "OpenAmerを更新中",
+    "wrap": "折り返し"
   },
   "stages": {
     "bootstrap-marker": "インストール完了を記録中",

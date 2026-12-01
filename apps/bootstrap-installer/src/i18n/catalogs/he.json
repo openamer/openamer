@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "ביטול",
+    "copy": "העתק",
     "done": "מוכן",
+    "elapsed": "זמן שחלף",
+    "follow": "עקוב",
     "hideDetails": "הסתרת פרטים",
     "lead": "התקנה חד־פעמית: OpenAmer מוריד את הדרוש ומגדיר את המחשב הזה. בהפעלות הבאות כל זה לא יידרש.",
     "leadUpdate": "OpenAmer מחליף את הגרסה הקודמת. ההפעלות, הזיכרון וההגדרות שלך נשארים ללא שינוי.",
     "lines": "שורות",
     "liveOutput": "פלט בזמן אמת",
+    "search": "סינון שורות…",
     "showDetails": "הצגת פרטים",
+    "showFile": "הצג קובץ",
+    "steps": "שלבים",
     "stepsComplete": "הושלמו {done} מתוך {total} שלבים",
     "title": "מתבצעת התקנה של OpenAmer",
-    "titleUpdate": "מתבצע עדכון של OpenAmer"
+    "titleUpdate": "מתבצע עדכון של OpenAmer",
+    "wrap": "עטיפה"
   },
   "stages": {
     "bootstrap-marker": "סימון ההתקנה כהושלמה",

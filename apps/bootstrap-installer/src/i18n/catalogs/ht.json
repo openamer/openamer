@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Anile",
+    "copy": "Kopye",
     "done": "Pare",
+    "elapsed": "Tan pase",
+    "follow": "Swiv",
     "hideDetails": "Kache detay yo",
     "lead": "Rekòmansman yon sèl fwa: OpenAmer ap telechaje sa li bezwen epi konfigire machin sa a. Lanse pita yo sote tout sa.",
     "leadUpdate": "OpenAmer ap ranplase vèsyon an anvan an. Sesyon ou yo, memwa ak anviwònman rete san chanjman.",
     "lines": "liy",
     "liveOutput": "Sòti vivan",
+    "search": "Filtre liy…",
     "showDetails": "Montre detay yo",
+    "showFile": "Montre fichye",
+    "steps": "Etap",
     "stepsComplete": "{done} nan {total} etap konplete",
     "title": "Ap mete kanpe OpenAmer",
-    "titleUpdate": "Ap mete ajou OpenAmer"
+    "titleUpdate": "Ap mete ajou OpenAmer",
+    "wrap": "Anvlope"
   },
   "stages": {
     "bootstrap-marker": "Mete kanpe enstalasyon an",

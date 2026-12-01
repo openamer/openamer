@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Mégse",
+    "copy": "Másolás",
     "done": "Kész",
+    "elapsed": "Eltelt",
+    "follow": "Követés",
     "hideDetails": "Részletek elrejtése",
     "lead": "Egyszeri beállítás: az OpenAmer letölti a szükséges összetevőket és beállítja a gépet. A későbbi indításoknál ez már kimarad.",
     "leadUpdate": "Az OpenAmer lecseréli az előző verziót. A munkamenetek, az emlékek és a beállítások érintetlenek maradnak.",
     "lines": "sor",
     "liveOutput": "Élő kimenet",
+    "search": "Sorok szűrése…",
     "showDetails": "Részletek megjelenítése",
+    "showFile": "Fájl megjelenítése",
+    "steps": "Lépések",
     "stepsComplete": "{done} / {total} lépés kész",
     "title": "Az OpenAmer beállítása",
-    "titleUpdate": "Az OpenAmer frissítése"
+    "titleUpdate": "Az OpenAmer frissítése",
+    "wrap": "Tördelés"
   },
   "stages": {
     "bootstrap-marker": "A telepítés készre jelölése",

@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Бас тарту",
+    "copy": "Көшіру",
     "done": "Дайын",
+    "elapsed": "Өткен уақыт",
+    "follow": "Қадағалау",
     "hideDetails": "Көруді жасыру",
     "lead": "Бір рет орнату: OpenAmer қажетті нәрсені жүктеп, осы машинаны баптайды. Кейінгі іске қосулар бәрін өткізіп жібереді.",
     "leadUpdate": "OpenAmer алдыңғы нұсқаны ауыстырады. Сессияларыңыз, естелігіңіз және баптауларыңыз өзгермейді.",
     "lines": "жолдар",
     "liveOutput": "Тікелей шығыс",
+    "search": "Жолдарды сүзу…",
     "showDetails": "Көруді көрсету",
+    "showFile": "Файлды көрсету",
+    "steps": "Қадамдар",
     "stepsComplete": "{done} / {total} қадам аяқталды",
     "title": "OpenAmer орнату",
-    "titleUpdate": "OpenAmer жаңарту"
+    "titleUpdate": "OpenAmer жаңарту",
+    "wrap": "Орау"
   },
   "stages": {
     "bootstrap-marker": "Орнату аяқталды",

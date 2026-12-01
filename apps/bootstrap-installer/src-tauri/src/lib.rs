@@ -293,6 +293,7 @@ pub fn run() {
             paths::get_log_path,
             paths::get_openamer_home,
             paths::open_log_dir,
+            paths::open_log_file,
         ])
         .run(tauri::generate_context!())
         .expect("error while running OpenAmer Setup");

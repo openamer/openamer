@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Letsani",
+    "copy": "Kopa",
     "done": "Zakonzeka",
+    "elapsed": "Nthawi yatha",
+    "follow": "Tsatirani",
     "hideDetails": "Bisani tsatanetsatane",
     "lead": "Kukonza koyamba kokha: OpenAmer ikutsitsa zofunika ndi kukonza kompyuta iyi. Mukadzaiyambitsanso, zonsezi sizidzabwerezedwa.",
     "leadUpdate": "OpenAmer ikulowa m'malo mwa mtundu wakale. Magawo anu ogwirira ntchito, zokumbukira ndi zoikamo sizikhudzidwa.",
     "lines": "mizere",
     "liveOutput": "Zotuluka panopa",
+    "search": "Fyulutani mizere…",
     "showDetails": "Onetsani tsatanetsatane",
+    "showFile": "Onetsani fayilo",
+    "steps": "Masitepe",
     "stepsComplete": "Magawo {done} mwa {total} atha",
     "title": "Ikukonza OpenAmer",
-    "titleUpdate": "Ikusintha OpenAmer"
+    "titleUpdate": "Ikusintha OpenAmer",
+    "wrap": "Lungani"
   },
   "stages": {
     "bootstrap-marker": "Ikulemba kuti kuika kwatha",

@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Kanzura",
+    "copy": "Kopa",
     "done": "Zvagadzirira",
+    "elapsed": "Yapfuura",
+    "follow": "Tevera",
     "hideDetails": "Viga zvakadzama",
     "lead": "Kugadzirira kamwe chete: OpenAmer iri kudhaunirodha zvainoda nekugadzirisa muchina uyu. Paunozoivhura zvakare, zvose izvi zvinosvetukwa.",
     "leadUpdate": "OpenAmer iri kutsiva shanduro yapfuura. Zvirongwa zvako zvebasa, ndangariro nemasetingi hazvichinjwi.",
     "lines": "mitsetse",
     "liveOutput": "Zviri kubuda izvozvi",
+    "search": "Sefa mitsetse…",
     "showDetails": "Ratidza zvakadzama",
+    "showFile": "Ratidza faira",
+    "steps": "Nhanho",
     "stepsComplete": "Nhanho {done} pa{total} dzapera",
     "title": "Kugadzirira OpenAmer",
-    "titleUpdate": "Kuvandudza OpenAmer"
+    "titleUpdate": "Kuvandudza OpenAmer",
+    "wrap": "Peta"
   },
   "stages": {
     "bootstrap-marker": "Kumaka kuti kuisa kwapera",

@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Bōjrak",
+    "copy": "Kope",
     "done": "Pojak",
+    "elapsed": "Iien ekar ļo̧k",
+    "follow": "Āje",
     "hideDetails": "Tilek meļeļe ko",
     "lead": "Kōpooj juon alen wōt: OpenAmer ej bōk men ko ej aikuj jān internet im kōpooj kein jerbal in. Ñe ej bar jino tokālik, ejjab aikuj bar kōm̧m̧an men kein.",
     "leadUpdate": "OpenAmer ej ukot kōttōpar eo jinoin. Iien jerbal ko am̧, kememej im karōk ko reban oktak.",
     "lines": "lain ko",
     "liveOutput": "Tōprak ko ilo iien in",
+    "search": "Kōkkōtā lain…",
     "showDetails": "Kwaļo̧k meļeļe ko",
+    "showFile": "Kōjepļa̧ fail",
+    "steps": "Stap",
     "stepsComplete": "{done} jān {total} buñten ne em̧ōj",
     "title": "Ej kōpooj OpenAmer",
-    "titleUpdate": "Ej kōkāāl OpenAmer"
+    "titleUpdate": "Ej kōkāāl OpenAmer",
+    "wrap": "Kōppān"
   },
   "stages": {
     "bootstrap-marker": "Ej kakōļļe bwe likūt eo em̧ōj",

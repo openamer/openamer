@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Kanselleer",
+    "copy": "Kopieer",
     "done": "Gereed",
+    "elapsed": "Verstreke",
+    "follow": "Volg",
     "hideDetails": "Versteek besonderhede",
     "lead": "Eenmalige opstelling: OpenAmer laai af wat dit nodig het en stel hierdie rekenaar op. Wanneer dit later begin, word dit alles oorgeslaan.",
     "leadUpdate": "OpenAmer vervang die vorige weergawe. Jou sessies, geheue en instellings bly onaangeraak.",
     "lines": "reëls",
     "liveOutput": "Regstreekse uitvoer",
+    "search": "Filtreer reëls…",
     "showDetails": "Wys besonderhede",
+    "showFile": "Wys lêer",
+    "steps": "Stappe",
     "stepsComplete": "{done} van {total} stappe voltooi",
     "title": "Besig om OpenAmer op te stel",
-    "titleUpdate": "Besig om OpenAmer op te dateer"
+    "titleUpdate": "Besig om OpenAmer op te dateer",
+    "wrap": "Vou"
   },
   "stages": {
     "bootstrap-marker": "Merk installasie as voltooi",

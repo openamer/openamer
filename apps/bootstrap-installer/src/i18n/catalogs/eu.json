@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Ezeztatu",
+    "copy": "Kopiatu",
     "done": "Prest",
+    "elapsed": "Igarotako denbora",
+    "follow": "Jarraitu",
     "hideDetails": "Xehetasunak ezkutatu",
     "lead": "Behin behineko konfigurazioa: OpenAmer behar dena deskargatzen du eta makina hau konfiguratzen du. Hurrengo abiarazketetan guztia saltatzen da.",
     "leadUpdate": "OpenAmer aurreko bertsioa ordezkatzen du. Zure saioak, oroitzapena eta ezarpenak ukitu gabe daude.",
     "lines": "lerroak",
     "liveOutput": "Irteera zuzena",
+    "search": "Iragazi lerroak…",
     "showDetails": "Xehetasunak erakutsi",
+    "showFile": "Erakutsi fitxategia",
+    "steps": "Pausoak",
     "stepsComplete": "{done} / {total} urratsak osatu dira",
     "title": "OpenAmer konfiguratzen",
-    "titleUpdate": "OpenAmer eguneratzen"
+    "titleUpdate": "OpenAmer eguneratzen",
+    "wrap": "Egokitu"
   },
   "stages": {
     "bootstrap-marker": "Instalazioa osatuta markatuta",

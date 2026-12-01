@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Khansela",
+    "copy": "Kopa",
     "done": "Swi lunghekile",
+    "elapsed": "Nkarhi lowu hundzeke",
+    "follow": "Landzela",
     "hideDetails": "Fihla vuxokoxoko",
     "lead": "Malulamiselo ya kan'we: OpenAmer yi dawuniloda leswi yi swi lavaka ni ku lulamisa muchini lowu. Loko yi sungula enkarhini lowu taka, yi ta tlulela leswi hinkwaro.",
     "leadUpdate": "OpenAmer yi siva nkandziyiso wa khale. Tiseshini, miehleketo leyi hlayisiweke ni swiyimiso swa wena a swi cinciwi.",
     "lines": "tilayini",
     "liveOutput": "Vuyelo bya nkarhi wolowo",
+    "search": "Hlawula mintila…",
     "showDetails": "Kombisa vuxokoxoko",
+    "showFile": "Kombisa fayili",
+    "steps": "Miphemu",
     "stepsComplete": "Ku hetiwile magoza ya {done} eka {total}",
     "title": "Ku lulamisa OpenAmer",
-    "titleUpdate": "Ku pfuxeta OpenAmer"
+    "titleUpdate": "Ku pfuxeta OpenAmer",
+    "wrap": "Peta"
   },
   "stages": {
     "bootstrap-marker": "Ku fungha ku nghenisa ku ri loku hetiweke",

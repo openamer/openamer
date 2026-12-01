@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Ikkanċella",
+    "copy": "Ikkopja",
     "done": "Lest",
+    "elapsed": "Għadda",
+    "follow": "Segwi",
     "hideDetails": "Aħbi d-dettalji",
     "lead": "Konfigurazzjoni ta' darba: OpenAmer qed iniżżel dak li jeħtieġ u jikkonfigura dan il-kompjuter. Meta terġa' tiftħu, jaqbeż dan kollu.",
     "leadUpdate": "OpenAmer qed jissostitwixxi l-verżjoni ta' qabel. Is-sessjonijiet, il-memorja u s-settings tiegħek jibqgħu bla mittiefsa.",
     "lines": "linji",
     "liveOutput": "Ħruġ dirett",
+    "search": "Iffiltra l-linji…",
     "showDetails": "Uri d-dettalji",
+    "showFile": "Uri l-fajl",
+    "steps": "Passi",
     "stepsComplete": "{done} minn {total} passi lesti",
     "title": "Qed jiġi kkonfigurat OpenAmer",
-    "titleUpdate": "Qed jiġi aġġornat OpenAmer"
+    "titleUpdate": "Qed jiġi aġġornat OpenAmer",
+    "wrap": "Dawwar"
   },
   "stages": {
     "bootstrap-marker": "Qed tiġi mmarkata l-installazzjoni bħala lesta",

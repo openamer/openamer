@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Unitsiguk",
+    "copy": "Kopiit",
     "done": "Piareerpoq",
+    "elapsed": "Nalaatut",
+    "follow": "Sinerit",
     "hideDetails": "Sukumiinerusut toqqukkit",
     "lead": "Ataasiarluni inissitsiterineq: OpenAmer pisariaqartitaminik aallerpoq qarasaasiarlu manna inissitsiterlugu. Kingusinnerusukkut aallartinnerni tamanna pisariaqassanngilaq.",
     "leadUpdate": "OpenAmer saqqummersitamik siulianik taarsiivoq. Sulineritit, eqqaamasatit inissititernerillu attorneqassanngillat.",
     "lines": "titarnerit",
     "liveOutput": "Maannakkut aniasut",
+    "search": "Sullissivik qarsuunneq…",
     "showDetails": "Sukumiinerusut takukkit",
+    "showFile": "Aqquutit",
+    "steps": "Ukiutut",
     "stepsComplete": "{done} af {total} skridt færdi",
     "title": "OpenAmer inissitsiterneqarpoq",
-    "titleUpdate": "OpenAmer nutarterneqarpoq"
+    "titleUpdate": "OpenAmer nutarterneqarpoq",
+    "wrap": "Sullissivik"
   },
   "stages": {
     "bootstrap-marker": "Ikkussinerup naammassineranik nalunaaqutsiineq",

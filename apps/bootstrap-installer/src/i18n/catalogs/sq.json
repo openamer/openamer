@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Anulo",
+    "copy": "Kopjo",
     "done": "Gati",
+    "elapsed": "Kohë e kaluar",
+    "follow": "Ndiq",
     "hideDetails": "Fshih hollësitë",
     "lead": "Konfigurim vetëm një herë: OpenAmer po shkarkon çfarë i nevojitet dhe po konfiguron këtë pajisje. Nisjet e mëvonshme i anashkalojnë të gjitha këto.",
     "leadUpdate": "OpenAmer po zëvendëson versionin e mëparshëm. Seancat, kujtesa dhe cilësimet tuaja mbeten të paprekura.",
     "lines": "rreshta",
     "liveOutput": "Dalja në kohë reale",
+    "search": "Filtro rreshtat…",
     "showDetails": "Shfaq hollësitë",
+    "showFile": "Shfaq skedarin",
+    "steps": "Hapat",
     "stepsComplete": "U përfunduan {done} nga {total} hapa",
     "title": "Po konfigurohet OpenAmer",
-    "titleUpdate": "Po përditësohet OpenAmer"
+    "titleUpdate": "Po përditësohet OpenAmer",
+    "wrap": "Mbështjell"
   },
   "stages": {
     "bootstrap-marker": "Po shënohet instalimi si i përfunduar",

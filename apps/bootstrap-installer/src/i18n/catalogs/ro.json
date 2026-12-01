@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Anulează",
+    "copy": "Copiază",
     "done": "Gata",
+    "elapsed": "Durată",
+    "follow": "Urmărește",
     "hideDetails": "Ascunde detaliile",
     "lead": "Configurare unică: OpenAmer descarcă ce îi trebuie și configurează acest calculator. La pornirile ulterioare, acești pași sunt omiși.",
     "leadUpdate": "OpenAmer înlocuiește versiunea anterioară. Sesiunile, memoria și setările tale rămân intacte.",
     "lines": "rânduri",
     "liveOutput": "Ieșire în timp real",
+    "search": "Filtrează liniile…",
     "showDetails": "Arată detaliile",
+    "showFile": "Afișează fișierul",
+    "steps": "Pași",
     "stepsComplete": "{done} din {total} pași finalizați",
     "title": "Se configurează OpenAmer",
-    "titleUpdate": "Se actualizează OpenAmer"
+    "titleUpdate": "Se actualizează OpenAmer",
+    "wrap": "Împăturește"
   },
   "stages": {
     "bootstrap-marker": "Marcarea instalării ca finalizată",

@@ -4,7 +4,7 @@ import { atom } from 'nanostores'
 import { useMemo } from 'react'
 
 import names from './language-names.json'
-import { CATALOGS, FALLBACK, type Lang, LANGUAGES, loadCatalogue, type Strings, type Template } from './strings'
+import { FALLBACK, type Lang, LANGUAGES, loadCatalogue, type Strings, type Template, withFallback } from './strings'
 
 export * from './strings'
 
@@ -121,7 +121,7 @@ export async function appLanguage(): Promise<Lang | null> {
 
 /** Catalogue for a language, falling back to English for a missing key. */
 export function strings(lang: Lang = $lang.get()): Strings {
-  return CATALOGS[lang] ?? CATALOGS[FALLBACK]!
+  return withFallback(lang)
 }
 
 /** Re-renders a screen when the language changes. */

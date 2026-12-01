@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Batal",
+    "copy": "Salin",
     "done": "Siap",
+    "elapsed": "Durasi",
+    "follow": "Ikuti",
     "hideDetails": "Sembunyikan detail",
     "lead": "Penyiapan satu kali: OpenAmer sedang mengunduh komponen yang diperlukan dan mengonfigurasi perangkat ini. Semua ini akan dilewati saat aplikasi dibuka lagi.",
     "leadUpdate": "OpenAmer sedang mengganti versi sebelumnya. Sesi, memori, dan pengaturan Anda tidak diubah.",
     "lines": "baris",
     "liveOutput": "Keluaran langsung",
+    "search": "Filter baris…",
     "showDetails": "Tampilkan detail",
+    "showFile": "Tampilkan berkas",
+    "steps": "Langkah",
     "stepsComplete": "{done} dari {total} langkah selesai",
     "title": "Menyiapkan OpenAmer",
-    "titleUpdate": "Memperbarui OpenAmer"
+    "titleUpdate": "Memperbarui OpenAmer",
+    "wrap": "Bungkus"
   },
   "stages": {
     "bootstrap-marker": "Menandai instalasi selesai",

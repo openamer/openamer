@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Cealaigh",
+    "copy": "Copiar",
     "done": "Réidh",
+    "elapsed": "Passat",
+    "follow": "Sequer",
     "hideDetails": "Folaigh na sonraí",
     "lead": "Roinn uair amháin: Is íoslódáil OpenAmer cad atá ag teastáil agus cumraíonn sé an mhacáine seo. Leagann sé leaganacha a tharlaíonn ar an gcéad uair.",
     "leadUpdate": "Tá OpenAmer ag ionadú an leagan roimhe. Roinn do sheisiúin, cuimhne agus socruithe fós gan athrú.",
     "lines": "líneanna",
     "liveOutput": "Aschur beo",
+    "search": "Filtrar lineas…",
     "showDetails": "Taispeáin na sonraí",
+    "showFile": "Monstrar file",
+    "steps": "Passus",
     "stepsComplete": "{done} de {total} céimeanna críochnaithe",
     "title": "Ag socrú OpenAmer",
-    "titleUpdate": "Ag nuashonrú OpenAmer"
+    "titleUpdate": "Ag nuashonrú OpenAmer",
+    "wrap": "Replegar"
   },
   "stages": {
     "bootstrap-marker": "Cuirtear an suiteáil i gcrích",

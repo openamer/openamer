@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Fa'a'ore",
+    "copy": "Tāpa'ō",
     "done": "Ineine",
+    "elapsed": "Ua hipa",
+    "follow": "A pee",
     "hideDetails": "Huna i te mau ha'amāramaramara'a",
     "lead": "Fa'aineinera'a hō'ē noa taime: tē fa'auta mai nei OpenAmer i te mau mea e hina'arohia e ana e tē fa'atano nei i teie roro uira. E'ita teie mau 'ohipa e rave-fa'ahou-hia i te mau ha'amatara'a i muri iho.",
     "leadUpdate": "Tē mono nei OpenAmer i te huru tahito. E vai noa tā 'oe mau tau 'ohipara'a, mau ha'amana'ora'a e mau fa'atanora'a.",
     "lines": "rēni",
     "liveOutput": "Fa'a'itera'a ti'a",
+    "search": "Tātari i te reni…",
     "showDetails": "Fa'a'ite i te mau ha'amāramaramara'a",
+    "showFile": "Fa'a'ite i te puta",
+    "steps": "Ta'ahira'a",
     "stepsComplete": "{done} tuha'a i oti i ni'a i te {total}",
     "title": "Fa'aineinera'a ia OpenAmer",
-    "titleUpdate": "Fa'a'āpīra'a ia OpenAmer"
+    "titleUpdate": "Fa'a'āpīra'a ia OpenAmer",
+    "wrap": "Ta'ai"
   },
   "stages": {
     "bootstrap-marker": "Tāpa'ora'a ē ua oti te ha'amaura'a",

@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Kanselahin",
+    "copy": "Kopyahin",
     "done": "Handa",
+    "elapsed": "Lumipas",
+    "follow": "Sundan",
     "hideDetails": "Itago ang mga detalye",
     "lead": "Isang beses na pag-setup: Dina-download ng OpenAmer ang kailangan nito at kino-configure ang makinang ito. Lalaktawan ito sa mga susunod na pagbukas.",
     "leadUpdate": "Pinapalitan ng OpenAmer ang dating bersyon. Hindi gagalawin ang iyong mga sesyon, alaala at setting.",
     "lines": "linya",
     "liveOutput": "Kasalukuyang resulta",
+    "search": "I-filter ang mga linya…",
     "showDetails": "Ipakita ang mga detalye",
+    "showFile": "Ipakita ang file",
+    "steps": "Mga hakbang",
     "stepsComplete": "{done} sa {total} hakbang ang tapos na",
     "title": "Sine-set up ang OpenAmer",
-    "titleUpdate": "Ina-update ang OpenAmer"
+    "titleUpdate": "Ina-update ang OpenAmer",
+    "wrap": "I-wrap"
   },
   "stages": {
     "bootstrap-marker": "Minamarkahang tapos na ang pag-install",
