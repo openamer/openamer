@@ -2822,6 +2822,64 @@ def cmd_proxy(args):
         raise SystemExit(rc)
 
 
+def _normalize_whatsapp_phone_input(typed: str) -> str:
+    """Normalise operator-typed phone input into the allowlist form.
+
+    ``0049…`` and ``+49…`` both become ``49…``; spaces, dashes and parentheses
+    are dropped; a comma-separated list is normalised element by element.
+    ``*`` (allow everyone) and an empty field are passed through untouched.
+
+    A SINGLE leading zero is deliberately left alone: ``015123193379`` is a
+    national number whose country code the operator did not state, and guessing
+    one would silently produce a wrong allowlist -- i.e. a stranger let in.
+    """
+    parts = []
+    for raw in (typed or "").split(","):
+        item = raw.strip()
+        if not item or item == "*":
+            parts.append(item)
+            continue
+        digits = re.sub(r"[^\d]", "", item)
+        if not digits:
+            parts.append(item)
+            continue
+        parts.append(digits[2:] if digits.startswith("00") else digits)
+    return ",".join(parts)
+
+
+def _whatsapp_session_is_paired(session_path) -> bool:
+    """Is this WhatsApp session actually usable, not merely present?
+
+    Three states were observed live on this install and they are not the same
+    thing:
+
+    * ``registered: true`` with a ``me`` block  -> paired.
+    * ``registered: false`` but ``me.lid`` plus ``myAppStateKeyId`` -> a linked
+      device that works. Keying success off ``registered`` alone discarded
+      exactly this session and re-paired over a healthy one.
+    * ``me`` filled in by a pairing-code request while ``registered`` stays
+      false and ``myAppStateKeyId`` stays ``None`` -> NOT paired. Reading ``me``
+      as proof reported success over a session that could not decode a single
+      mutation.
+
+    Anything unreadable (missing file, zero bytes, invalid JSON, no ``me``) is
+    not paired.
+    """
+    creds = Path(session_path) / "creds.json"
+    try:
+        payload = json.loads(creds.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return False
+    if not isinstance(payload, dict):
+        return False
+    me = payload.get("me")
+    if not isinstance(me, dict) or not me:
+        return False
+    if payload.get("registered") is True:
+        return True
+    return bool(me.get("lid") and payload.get("myAppStateKeyId"))
+
+
 def cmd_whatsapp(args):
     """Set up WhatsApp: choose mode, configure, install bridge, pair via QR."""
     _require_tty("whatsapp")
@@ -3010,13 +3068,21 @@ def cmd_whatsapp(args):
     print()
 
     try:
+        # A QR rotates every ~20s and strands the operator mid-scan; a pairing
+        # code stays valid long enough to type. The code path needs the number
+        # on the command line, so pass the configured one when there is one.
+        # Only the FIRST allowlist entry is used: the bridge pairs one device.
+        pair_args = ["--pair-only", "--session", str(session_dir)]
+        allowed = (get_env_value("WHATSAPP_ALLOWED_USERS") or "").strip()
+        phone = _normalize_whatsapp_phone_input(allowed).split(",")[0] if allowed else ""
+        if phone and phone != "*":
+            pair_args += ["--pair-phone", phone]
+
         subprocess.run(
             [
                 find_node_executable("node") or "node",
                 str(bridge_script),
-                "--pair-only",
-                "--session",
-                str(session_dir),
+                *pair_args,
             ],
             cwd=str(bridge_dir),
             env=with_openamer_node_path(),
