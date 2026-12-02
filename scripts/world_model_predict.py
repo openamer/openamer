@@ -104,68 +104,57 @@ def main() -> int:
         r["cc"] = cause_class(r["cause"])
         r["ec"] = effect_class(r["effect"])
 
-    pairs = collections.Counter((r["cc"], r["ec"]) for r in rows)
-    print(f"clean edges: {len(rows)}   distinct (cause_class, effect_class): {len(pairs)}\n")
+    # Placeholder effects must not enter the score: "unknown" for two thirds of
+    # the store makes the model look accurate while it learns nothing. Measured
+    # 2026-12-02: over all edges lift was +0.231; over real effects +0.005.
+    real = [r for r in rows if not r.get("effect_stale")]
+    print(f"clean edges: {len(rows)}   with a real effect: {len(real)}")
 
-    print("contingency (rows = caused, cols = effect):")
+    for label, sel in (("all edges (incl. placeholders)", rows),
+                       ("real effects only", real)):
+        if len(sel) < 2:
+            print(f"{label:32} n={len(sel):4d}  -- too few to score")
+            continue
+        score(sel, label)
+
+    pairs = collections.Counter((r["cc"], r["ec"]) for r in real)
     ecs = [n for n, _ in EFFECT_CLASSES]
-    hdr = "".join(f"{c:>10}" for c in ecs)
-    print(f"{'':14}{hdr}")
-    for cc in sorted({r["cc"] for r in rows}):
+    print(f"\ncontingency over real effects (rows = caused, cols = effect):")
+    print(f"{'':14}" + "".join(f"{c:>10}" for c in ecs))
+    for cc in sorted({r["cc"] for r in real}):
         cells = "".join(f"{pairs.get((cc, e), 0):>10}" for e in ecs)
         print(f"{cc:14}{cells}")
-
-    # Leave-one-out prediction: for each edge, predict its effect class from
-    # the remaining edges, using the most frequent effect for its cause class.
-    correct = 0
-    covered = 0
-    detail = []
-    for i, r in enumerate(rows):
-        rest = rows[:i] + rows[i + 1:]
-        same = collections.Counter(x["ec"] for x in rest if x["cc"] == r["cc"])
-        if not same:
-            detail.append((r["cc"], r["ec"], "-- none --", False))
-            continue
-        covered += 1
-        pred = same.most_common(1)[0][0]
-        hit = (pred == r["ec"])
-        correct += hit
-        detail.append((r["cc"], r["ec"], pred, hit))
-
-    acc = correct / len(rows)
-    cover = covered / len(rows)
-
-    # Majority baseline: always predict the most common effect overall.
-    glob = collections.Counter(r["ec"] for r in rows).most_common(1)[0]
-    maj_acc = glob[1] / len(rows)
-
-    print(f"\nleave-one-out accuracy : {acc:.3f}")
-    print(f"majority-class baseline: {maj_acc:.3f}  (always '{glob[0]}')")
-    print(f"edges the model could address: {cover:.1%}")
-    lift = acc - maj_acc
-    verdict = ("structure is present" if lift > 0.05 else
-               "no lift over the baseline -- the classes do not predict yet")
-    print(f"lift: {lift:+.3f}  ->  {verdict}")
-
-    wrong = [d for d in detail if not d[3]][:8]
-    if wrong:
-        print("\nfirst mispredictions (cause_class, actual, predicted):")
-        for cc, ec, pred, _ in wrong:
-            print(f"  {cc:12} actual={ec:9} predicted={pred}")
 
     out = HOME / "reports" / "world_model_predict.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps({
-        "edges": len(rows),
-        "accuracy": round(acc, 4),
-        "majority_baseline": round(maj_acc, 4),
-        "lift": round(lift, 4),
-        "coverage": round(cover, 4),
-        "verdict": verdict,
-        "contingency": {f"{cc}|{ec}": n for (cc, ec), n in pairs.items()},
+        "edges_total": len(rows),
+        "edges_with_real_effect": len(real),
+        "contingency_real": {f"{cc}|{ec}": n for (cc, ec), n in pairs.items()},
+        "note": "scored on real effects only; placeholders collapse to unknown "
+                "and inflate accuracy without adding structure",
     }, indent=1), encoding="utf-8")
     print(f"\nwrote {out}")
     return 0
+
+
+def score(sel, label):
+    """Leave-one-out prediction against the majority baseline."""
+    ok = covered = 0
+    for i, r in enumerate(sel):
+        rest = sel[:i] + sel[i + 1:]
+        same = collections.Counter(x["ec"] for x in rest if x["cc"] == r["cc"])
+        if not same:
+            continue
+        covered += 1
+        ok += (same.most_common(1)[0][0] == r["ec"])
+    acc = ok / max(len(sel), 1)
+    glob = collections.Counter(r["ec"] for r in sel).most_common(1)[0]
+    maj = glob[1] / len(sel)
+    lift = acc - maj
+    print(f"{label:32} n={len(sel):4d}  acc={acc:.3f}  baseline={maj:.3f} "
+          f"({glob[0]})  lift={lift:+.3f}  cover={covered/len(sel):.0%}")
+    return acc, maj, lift
 
 
 if __name__ == "__main__":
