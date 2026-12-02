@@ -52,7 +52,9 @@ CONSEQUENCE_SIGNALS = re.compile(
     r"implement|add |use |rotate|retry|backoff|lock|cleanup|reclaim|"
     r"restart|revert|pin|isolate|reduce|increase|avoid|prefer|"
     r"needs? |requires? |must |falls? |drops? |grows? |stops? |breaks?|"
-    r"free space|no space|truncat|cascad|propagat|degrad",
+    r"free space|no space|truncat|cascad|propagat|degrad|"
+    r"produced? no|stale|stays? |remains? |skipped|left behind|"
+    r"loses? |cannot |unable to",
     re.I,
 )
 

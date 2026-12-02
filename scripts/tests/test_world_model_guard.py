@@ -121,3 +121,18 @@ def test_guard_is_not_vacuous_it_accepts_more_than_one_shape():
     for cause, effect in accepted:
         ok, why = G.verdict(cause, effect)
         assert ok, f"{cause} -> {effect} rejected: {why}"
+
+
+def test_accepts_the_repaired_cron_ingest_shape():
+    """active_learn used to write a constant effect; the replacement must pass.
+
+    If this fails, the world model silently stops growing: every new edge from
+    the learning loop would be refused, which looks like health and is not.
+    """
+    ok, why = G.verdict(
+        "cron job 'Nightly Test-Suite Watchdog' exited with an error: "
+        "wrapper exited with code 1",
+        "job 'Nightly Test-Suite Watchdog' produced no result in this run, "
+        "so what it maintains stays stale until a run succeeds",
+    )
+    assert ok, why
