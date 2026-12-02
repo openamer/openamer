@@ -54,7 +54,9 @@ CONSEQUENCE_SIGNALS = re.compile(
     r"needs? |requires? |must |falls? |drops? |grows? |stops? |breaks?|"
     r"free space|no space|truncat|cascad|propagat|degrad|"
     r"produced? no|stale|stays? |remains? |skipped|left behind|"
-    r"loses? |cannot |unable to",
+    r"loses? |cannot |unable to|"
+    r"install|return the|load the|log the|launch from|pass the|"
+    r"reports? failure|retries|matching the",
     re.I,
 )
 
