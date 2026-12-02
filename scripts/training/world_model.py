@@ -116,7 +116,9 @@ def _node_alive(pid):
         finally:
             k32.CloseHandle(h)
     try:
-        os.kill(pid, 0)
+        # POSIX-only: the Windows branch above returns before this line, where
+        # os.kill(pid, 0) is NOT a probe but a CTRL_C_EVENT (bpo-14484).
+        os.kill(pid, 0)  # windows-footgun: ok
         return True
     except ProcessLookupError:
         return False
