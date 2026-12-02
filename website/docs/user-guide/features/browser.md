@@ -363,14 +363,13 @@ Then launch the OpenAmer CLI and run `/browser connect`.
 
 When connected via CDP, all browser tools (`browser_navigate`, `browser_click`, etc.) operate on your live browser instance instead of spinning up a cloud session.
 
+#### Hosted Chrome over CDP
+
+To attach to an existing hosted Chrome, set `BROWSER_CDP_URL` in the environment before starting OpenAmer. Use the complete browser-level `wss://` URL, including its path and any query parameters, and load it from a secret store. The [Cloudbrowser connection guide](https://cloudbrowser.tv/docs/connections) shows one way to get a hosted CDP endpoint.
+
 #### One browser, many tasks (no per-task launch)
 
-There is no separate "batching" mode, because the CDP override already does the
-job: while `BROWSER_CDP_URL` or `browser.cdp_url` is set, **every** task key
-attaches to that one endpoint instead of launching a browser or opening a cloud
-session. Each task key gets its own `agent-browser` session (its own tab), so
-parallel subagents share one Chromium process without fighting over a single
-tab:
+While `BROWSER_CDP_URL` or `browser.cdp_url` is set, every task in that OpenAmer process attaches to the same browser endpoint. Each task has a separate `agent-browser` daemon. Tasks can select the same existing tab and share the browser profile's cookies and site data. For independent navigation and sign-ins, give each OpenAmer process a separate browser endpoint.
 
 ```yaml
 # config.yaml — persistent: reuse this browser for every task
@@ -383,11 +382,7 @@ browser:
 export BROWSER_CDP_URL="ws://127.0.0.1:9222/devtools/browser/<uuid>"
 ```
 
-OpenAmer does not coordinate tab focus between clients sharing a browser (same
-caveat as Camofox below): if an external app is also driving that Chrome,
-sequence ownership at the application layer. The hermetic smoke for this wiring
-— two tasks, one endpoint, zero cloud sessions — is
-`tests/tools/test_browser_existing_session_sharing.py`.
+Coordinate tab changes when several tasks or programs are driving the same Chrome. The hermetic test `tests/tools/test_browser_existing_session_sharing.py` covers how OpenAmer assigns task sessions to the same endpoint.
 
 #### Playwright MCP / existing tabs: what works today
 
