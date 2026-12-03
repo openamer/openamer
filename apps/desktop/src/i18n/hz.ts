@@ -3048,7 +3048,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
           'nya~ tu na okuhaka omutongoro upeke?',
           '*stretches* me na okukoda, nya',
           'mrrp! session nawa ya purirwa',
-          'tail up, claws sheathed',
+          'omurungu kombanda, oukwiyu mou',
           'nyaaa~ OpenAmer me na okupurira',
         ],
         bodies: [
