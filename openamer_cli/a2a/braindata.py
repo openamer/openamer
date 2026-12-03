@@ -69,8 +69,52 @@ def iter_trajectory_files(paths: Iterable[Path]) -> Iterator[list]:
             yield msgs
 
 
-def insight_records(memory_path: Path) -> Iterator[Record]:
-    """Convert mesh-memory '#mesh:topic: Title — body' lines to training turns."""
+# --- quality gate on mesh-memory insights (added 03.12.26) -------------------
+# Measured before this existed: of 601 insight rows in a2a/openamer-brain.jsonl,
+# the first sampled one was
+#   user      "Share a lesson you learned: guten tag , wie ist deine name"
+#   assistant "Guten Tag, Damir! Wie kann ich dir heute behilflich sein?"
+# A greeting with a "lesson" label. Training on those teaches the student to
+# greet, not to think -- and the student then carries the habit into answers it
+# was never asked to greet in. The mesh-memory line format guarantees a title
+# and a body, not that either one carries content, so the content is checked.
+_MIN_INSIGHT_CHARS = 120
+_GREETING_OPEN = re.compile(
+    r"^\s*(?:guten\s+tag|guten\s+morgen|guten\s+abend|hallo|hi|hey|servus|moin"
+    r"|gr(?:ü|ue)(?:ß|ss)\s*(?:gott|dich)?|hello|greetings)\b",
+    re.IGNORECASE,
+)
+_SELF_INTRO = re.compile(
+    r"\b(?:ich\s+bin|i\s+am)\s+(?:qwen|ein\s+(?:gro(?:ß|ss)es\s+)?"
+    r"(?:sprachmodell|ki-modell|sprachmodell\s+von))",
+    re.IGNORECASE,
+)
+
+
+def insight_is_substantial(title: str, body: str) -> bool:
+    """True only when `body` could teach something a model should repeat.
+
+    Rejects the four measured noise shapes: too short to carry content, a
+    greeting, a self-introduction ("Ich bin Qwen3.5..."), and a body that just
+    echoes the title.
+    """
+    b = (body or "").strip()
+    if len(b) < _MIN_INSIGHT_CHARS:
+        return False
+    if _GREETING_OPEN.match(b) or _SELF_INTRO.search(b):
+        return False
+    if b.casefold() == (title or "").strip().casefold():
+        return False
+    return True
+
+
+def insight_records(memory_path: Path, stats: dict | None = None) -> Iterator[Record]:
+    """Convert mesh-memory '#mesh:topic: Title — body' lines to training turns.
+
+    Lines whose body fails `insight_is_substantial` are skipped and counted in
+    `stats["rejected"]` (when a dict is passed) so a caller can report how much
+    of the mesh memory was noise instead of silently shipping it as training.
+    """
     if not memory_path.exists():
         return
     pat = re.compile(r"^#mesh:([^:]+):\s*(.+?)\s*(?:[—–-]{1,2})\s*(.*)$")
@@ -79,6 +123,10 @@ def insight_records(memory_path: Path) -> Iterator[Record]:
         if not m:
             continue
         topic, title, body = m.group(1).strip(), m.group(2).strip(), m.group(3).strip()
+        if not insight_is_substantial(title, body):
+            if stats is not None:
+                stats["rejected"] = stats.get("rejected", 0) + 1
+            continue
         msgs = _chat("You are OpenAmer, a capable autonomous AI agent.",
                      f"Share a lesson you learned: {title}", body)
         yield Record(engine="insight", messages=msgs, topic=topic)

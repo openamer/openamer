@@ -259,7 +259,11 @@ def test_braindata_build_dataset(tmp_path):
                         {"role": "assistant", "content": "do Y"}]}
     tj.write_text(json.dumps(rec) + "\n", encoding="utf-8")
     mem = tmp_path / "MEMORY.md"
-    mem.write_text("#mesh:debug: Close DB conn - use finally block.\n", encoding="utf-8")
+    mem.write_text(
+        "#mesh:debug: Close DB conn - always release the connection inside a "
+        "finally block, otherwise the pool leaks sockets until the process "
+        "exits and the next query blocks forever.\n",
+        encoding="utf-8")
     out = tmp_path / "brain.jsonl"
     res = bd.build_dataset(trajectories=[tj], insights=mem, out=out)
     assert res["records"] == 2
@@ -349,8 +353,14 @@ def test_publish_curated_redacts_private(tmp_path):
     """brain publish shares only privacy-scrubbed curated insights."""
     from openamer_cli.a2a import braindata as bd
     mem = tmp_path / "MEMORY.md"
-    mem.write_text("#mesh:security: call +49 152 1234567 - urgent\n"
-                   "#mesh:devops: cache layers - speeds CI\n", encoding="utf-8")
+    mem.write_text(
+        "#mesh:security: call +49 152 1234567 - an urgent incident has to page "
+        "the on-call engineer within five minutes of the alert firing, because "
+        "every minute of delay multiplies the blast radius.\n"
+        "#mesh:devops: cache layers - caching the dependency layer cuts CI from "
+        "eleven minutes to under two, because the install step disappears and "
+        "the runner no longer re-resolves the whole lockfile.\n",
+        encoding="utf-8")
     out = tmp_path / "shared"
     n = bd.publish_curated(insights=mem, out_dir=out)
     assert n >= 2
