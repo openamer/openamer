@@ -1944,7 +1944,7 @@ Gadewch yn wag i gadw'r ${mode} diofyn.`,
       ageNow: 'nawr',
       ageDay: 'd',
       ageHour: 'a',
-      ageMin: 'm',
+      ageMin: 'mun',
     },
     dateDivider: {
       today: 'Yn gynharach heddiw',
