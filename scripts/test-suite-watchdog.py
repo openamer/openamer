@@ -156,6 +156,24 @@ LAST_TIMEOUT_REASON = ""  # why the last run was killed, for the alert text
 SUMMARY_RE = re.compile(
     r"Summary:\s*(\d+)\s*files,\s*(\d+)\s*tests passed,\s*(\d+)\s*failed"
 )
+
+
+def _slice_count() -> int:
+    """How many slices the run is split into (1 disables slicing)."""
+    try:
+        n = int(os.environ.get("OPENAMER_WATCHDOG_SLICES", "12"))
+    except ValueError:
+        return 1
+    return max(1, min(n, 40))
+
+
+def _sum_summaries(out):
+    f = p = x = 0
+    for m in SUMMARY_RE.finditer(out):
+        f += int(m.group(1)); p += int(m.group(2)); x += int(m.group(3))
+    return f, p, x
+
+
 # The runner marks a failing file as "✗ tests\path\file.py"; the same glyph also
 # appears as the running counter ("✗ 2]"), so match the path explicitly.
 FAILING_FILE_RE = re.compile(r"✗\s+(tests[\\/][^\s(]+\.py)")
@@ -272,6 +290,24 @@ def _run_suite(command: list[str], env: dict, output_path: Path):
             raise
     return subprocess.CompletedProcess(command, proc.returncode,
                                        output_path.read_text(encoding="utf-8"), "")
+
+
+def _run_sliced(target, env, log_dir, stem, slices):
+    """Run the suite as N duration-balanced slices, one log each."""
+    chunks, worst = [], 0
+    for i in range(1, slices + 1):
+        p = log_dir / f"{stem}.slice{i:02d}of{slices:02d}.log"
+        cmd = [BASH, str(RUNNER), target, "-q", "--slice", f"{i}/{slices}"]
+        try:
+            proc = _run_suite(cmd, env, p)
+        except subprocess.TimeoutExpired:
+            part = p.read_text(encoding="utf-8") if p.is_file() else ""
+            chunks.append(part)
+            return subprocess.CompletedProcess(cmd, 124, "".join(chunks), ""), True
+        chunks.append(proc.stdout or "")
+        if proc.returncode != 0:
+            worst = proc.returncode
+    return subprocess.CompletedProcess([], worst, "".join(chunks), ""), False
 
 
 def _announce_run(state_path: Path, target: str, output_path: Path) -> None:
@@ -466,22 +502,29 @@ def main() -> int:
     timed_out = False
     _announce_run(state_path, target, output_path)
     _install_kill_handlers(state_path, log_path, target, started)
-    try:
-        proc = _run_suite([BASH, str(RUNNER), target, "-q"], env, output_path)
-    except subprocess.TimeoutExpired:
-        timed_out = True
-        proc = subprocess.CompletedProcess([], 124, output_path.read_text(encoding="utf-8"), "")
+    slices = _slice_count()
+    if slices > 1:
+        proc, timed_out = _run_sliced(target, env, output_path.parent,
+                                      output_path.stem, slices)
+    else:
+        try:
+            proc = _run_suite([BASH, str(RUNNER), target, "-q"], env, output_path)
+        except subprocess.TimeoutExpired:
+            timed_out = True
+            proc = subprocess.CompletedProcess([], 124, output_path.read_text(encoding="utf-8"), "")
 
     elapsed = int(time.time() - started)
     out = (proc.stdout or "") + (proc.stderr or "")
     # Also supports injected runners in tests; the real runner streams here.
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(out, encoding="utf-8")
-    m = SUMMARY_RE.search(out)
     no_verdict = _no_verdict_files(out)
     counts = {path: int(failed) for path, _passed, failed in FAILED_FILE_LINE_RE.findall(out)}
-    n_files, n_passed, n_failed = (int(g) for g in m.groups()) if m else (None, None, None)
-    status = ("timeout" if timed_out else "incomplete" if m is None or no_verdict
+    n_files, n_passed, n_failed = _sum_summaries(out)
+    have = (n_files + n_passed + n_failed) > 0
+    if not have:
+        n_files = n_passed = n_failed = None
+    status = ("timeout" if timed_out else "incomplete" if not have or no_verdict
               or "NO TESTS RAN" in out else "green" if n_failed == 0
               and proc.returncode == 0 else "red")
     state_path.parent.mkdir(parents=True, exist_ok=True)
@@ -499,7 +542,7 @@ def main() -> int:
         _log(log_path, f"TIMEOUT: {reason} (target={target}, elapsed={elapsed}s)")
         print(f"TEST-WATCHDOG: suite aborted — {reason} "
               f"(after {elapsed}s; partial output in {output_path})")
-    elif m is None:
+    elif not have:
         _log(log_path, f"NO SUMMARY rc={proc.returncode} in {elapsed}s")
         print("TEST-WATCHDOG: could not read a summary from the runner output")
     elif status == "incomplete" or (n_failed == 0 and proc.returncode != 0):
