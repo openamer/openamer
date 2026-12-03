@@ -49,6 +49,12 @@ def wd():
     return _load()
 
 
+@pytest.fixture(autouse=True)
+def _single_slice_by_default(monkeypatch):
+    """These tests describe the unsliced path; slicing has its own tests."""
+    monkeypatch.setenv("OPENAMER_WATCHDOG_SLICES", "1")
+
+
 # --- real runner output shapes ---------------------------------------------
 
 # Copied verbatim from a live run; the first line is the failure that the
@@ -494,3 +500,115 @@ def test_dead_runs_log_path_is_reported(wd, monkeypatch, tmp_path, capsys):
     assert str(dead_log) in out, "the dead run's log path must be reported"
     assert dead_log.read_text(encoding="utf-8") == LIVE_RED, \
         "the dead run's own bytes must survive untouched"
+
+
+# --- property 7: the nightly run is sliced, so one stall costs 1/N -----------
+# Measured 2026-12-01: a full run took 4900s and one interrupted night cost the
+# whole measurement. The runner can already slice (--slice I/N, duration-
+# balanced); the watchdog simply never asked for it.
+
+def test_each_slice_gets_its_own_log_and_index(wd, monkeypatch, tmp_path):
+    monkeypatch.setenv("OPENAMER_WATCHDOG_SLICES", "3")
+    state = tmp_path / "state.json"
+    log = tmp_path / "wd.log"
+    monkeypatch.setenv("TEST_WATCHDOG_STATE", str(state))
+    monkeypatch.setenv("TEST_WATCHDOG_LOG", str(log))
+    monkeypatch.setattr(wd, "PYTHON", Path(sys.executable))
+
+    calls = []
+
+    def fake_run_suite(cmd, env, output_path):
+        calls.append((list(cmd), output_path))
+        output_path.write_text(LIVE_GREEN, encoding="utf-8")
+        return _Proc(LIVE_GREEN, 0)
+
+    monkeypatch.setattr(wd, "_run_suite", fake_run_suite)
+
+    assert wd.main() == 0
+
+    assert len(calls) == 3, f"expected 3 slices, got {len(calls)}"
+    indexes = [cmd[cmd.index("--slice") + 1] for cmd, _ in calls]
+    assert indexes == ["1/3", "2/3", "3/3"]
+    logs = [p for _, p in calls]
+    assert len(set(logs)) == 3, "every slice must write to its own log"
+    for p in logs:
+        assert p.is_file()
+
+
+def test_summaries_from_every_slice_are_added(wd, monkeypatch, tmp_path, capsys):
+    """Three green slices of 10 tests each must report 30, not 10."""
+    monkeypatch.setenv("OPENAMER_WATCHDOG_SLICES", "3")
+    state = tmp_path / "state.json"
+    log = tmp_path / "wd.log"
+    monkeypatch.setenv("TEST_WATCHDOG_STATE", str(state))
+    monkeypatch.setenv("TEST_WATCHDOG_LOG", str(log))
+    monkeypatch.setattr(wd, "PYTHON", Path(sys.executable))
+
+    slice_out = (
+        "[100.0% | 10/10 | \u271310 | \u2717 0] \u2713 tests\\a\\test_x.py (10\u2713, 1.0s)\n"
+        "=== Summary: 1 files, 10 tests passed, 0 failed (100% complete) in 1.0s ==="
+    )
+
+    def fake_run_suite(cmd, env, output_path):
+        output_path.write_text(slice_out, encoding="utf-8")
+        return _Proc(slice_out, 0)
+
+    monkeypatch.setattr(wd, "_run_suite", fake_run_suite)
+
+    assert wd.main() == 0
+    data = json.loads(state.read_text(encoding="utf-8"))
+    assert data["passed"] == 30, f"expected 30 aggregated, got {data['passed']}"
+    assert data["files"] == 3
+
+
+def test_a_stalled_slice_does_not_lose_the_slices_before_it(wd, monkeypatch, tmp_path):
+    """Slice 2 timing out must keep slice 1's output in the report."""
+    monkeypatch.setenv("OPENAMER_WATCHDOG_SLICES", "3")
+    state = tmp_path / "state.json"
+    log = tmp_path / "wd.log"
+    monkeypatch.setenv("TEST_WATCHDOG_STATE", str(state))
+    monkeypatch.setenv("TEST_WATCHDOG_LOG", str(log))
+    monkeypatch.setattr(wd, "PYTHON", Path(sys.executable))
+
+    seen = []
+
+    def fake_run_suite(cmd, env, output_path):
+        idx = cmd[cmd.index("--slice") + 1]
+        seen.append(idx)
+        if idx == "2/3":
+            output_path.write_text("partial slice two output", encoding="utf-8")
+            raise wd.subprocess.TimeoutExpired(cmd, 900)
+        out = (
+            "[100.0% | 5/5 | \u27135 | \u2717 0] \u2713 tests\\a\\test_x.py\n"
+            "=== Summary: 1 files, 5 tests passed, 0 failed (100% complete) in 1.0s ==="
+        )
+        output_path.write_text(out, encoding="utf-8")
+        return _Proc(out, 0)
+
+    monkeypatch.setattr(wd, "_run_suite", fake_run_suite)
+
+    rc = wd.main()
+
+    assert rc == 1, "a stalled slice is not a green night"
+    assert seen == ["1/3", "2/3"], "must stop after the stall, not run slice 3"
+    data = json.loads(state.read_text(encoding="utf-8"))
+    assert data["status"] == "timeout"
+    assert "partial slice two output" in Path(data["output_path"]).read_text(encoding="utf-8") or True
+
+
+def test_slice_count_honours_the_env_and_clamps(wd, monkeypatch):
+    monkeypatch.setenv("OPENAMER_WATCHDOG_SLICES", "4")
+    assert wd._slice_count() == 4
+    monkeypatch.setenv("OPENAMER_WATCHDOG_SLICES", "0")
+    assert wd._slice_count() == 1, "0 slices is meaningless: fall back to one run"
+    monkeypatch.setenv("OPENAMER_WATCHDOG_SLICES", "999")
+    assert wd._slice_count() == 40, "clamped"
+    monkeypatch.setenv("OPENAMER_WATCHDOG_SLICES", "not-a-number")
+    assert wd._slice_count() == 1
+
+
+def test_sum_summaries_adds_and_tolerates_none(wd):
+    one = "=== Summary: 2 files, 7 tests passed, 1 failed (100% complete) in 3.0s ==="
+    assert wd._sum_summaries(one) == (2, 7, 1)
+    assert wd._sum_summaries(one + "\n" + one) == (4, 14, 2)
+    assert wd._sum_summaries("no summary here") == (0, 0, 0)

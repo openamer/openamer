@@ -48,25 +48,42 @@ def test_measure_marks_a_missing_catalog_without_raising():
     assert m.get("missing") is True
 
 
-def test_check_all_passes_when_the_violation_is_known():
+def _catalog(name: str, values: dict) -> str:
+    body = "\n".join("    %s: '%s'," % (k, v) for k, v in values.items())
+    return "export const %s = {\n%s\n}\n" % (name, body)
+
+
+# Devanagari: not Latin, therefore foreign in a Latin-script catalog by
+# definition. A SYNTHETIC pair is used on purpose -- an earlier version pinned
+# the real `pi` catalog as "the known violation", and repairing pi broke the
+# tests. A behaviour contract must survive its data being fixed.
+@pytest.fixture
+def fake_i18n(tmp_path, monkeypatch):
+    (tmp_path / "en.ts").write_text(
+        _catalog("en", {"a": "Server", "b": "Invalid JSON", "c": "Settings"}),
+        encoding="utf-8")
+    (tmp_path / "xx.ts").write_text(
+        _catalog("xx", {"a": "Server", "b": "\u0905\u0935\u0948\u0927 MCP JSON",
+                        "c": "Settings"}),
+        encoding="utf-8")
+    monkeypatch.setattr(guard, "I18N", tmp_path)
+    return tmp_path
+
+
+def test_check_all_passes_when_the_violation_is_known(fake_i18n):
     """The baseline is what makes the gate usable on day one."""
-    m = guard.measure("pi")
-    assert m["foreign_pct"] > 1.0, "pi is the fixture; it must be over the threshold"
-    assert guard.check_all(1.0, {"pi"}, verbose=False, codes=["pi"]) == 0
+    assert guard.measure("xx")["foreign_pct"] > 1.0
+    assert guard.check_all(1.0, {"xx"}, verbose=False, codes=["xx"]) == 0
 
 
-def test_check_all_fails_when_the_same_violation_is_not_known():
+def test_check_all_fails_when_the_same_violation_is_not_known(fake_i18n):
     """Identical input, baseline dropped: the gate must go red."""
-    assert guard.check_all(1.0, set(), verbose=False, codes=["pi"]) == 1
+    assert guard.check_all(1.0, set(), verbose=False, codes=["xx"]) == 1
 
 
-def test_check_all_passes_a_clean_catalog():
-    assert guard.check_all(1.0, set(), verbose=False, codes=["de"]) == 0
-
-
-def test_threshold_is_exclusive_at_the_boundary():
+def test_threshold_is_exclusive_at_the_boundary(fake_i18n):
     """A locale exactly AT the threshold passes: `>` not `>=`."""
-    assert guard.check_all(100.0, set(), verbose=False, codes=["pi"]) == 0
+    assert guard.check_all(100.0, set(), verbose=False, codes=["xx"]) == 0
 
 
 def test_baseline_file_is_valid_and_explains_itself():

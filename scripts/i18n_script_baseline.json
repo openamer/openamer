@@ -1,18 +1,12 @@
 {
-  "_why": "Locales whose foreign-writing-system share was already present when the --all gate was introduced. They are REPORTED by `i18n_language_guard.py check --all` but do not fail the run, so the gate guards the property (no new damage) without being red-on-arrival. Removing a locale from this list is how its repair gets locked in: the next violation there turns CI red.",
-  "_measured": "2026-11-30, threshold 1.0% foreign values",
+  "_why": "Locales whose foreign-writing-system share was already present when the --all gate was introduced. The list is EMPTY: oj (39 values) and pi (36 values) were repaired on 2026-12-02 by replacing the foreign values with the English source string. Keeping them out of this list is what locks the repair in — the next violation in either catalog turns CI red.",
+  "_measured": "2026-12-02, threshold 1.0% foreign values (after repairing oj and pi)",
   "_method": "python scripts/i18n_language_guard.py check --all",
   "_totals": {
     "catalogs_checked": 187,
-    "catalogs_over_threshold": 2,
-    "catalogs_with_any_foreign": 20
+    "catalogs_over_threshold": 0,
+    "catalogs_with_any_foreign": 18
   },
-  "known": [
-    "oj",
-    "pi"
-  ],
-  "_findings": {
-    "oj": "1.57% — Canadian Aboriginal Syllabics values inside a Latin-script catalog (e.g. settings.about.heading = 'OpenAmer áá£á£«á£«')",
-    "pi": "1.49% — Gurmukhi values inside a Pali catalog (e.g. settings.mcp.invalidJson = 'ਅਵੈਧ MCP JSON')"
-  }
+  "known": [],
+  "_findings": {}
 }
