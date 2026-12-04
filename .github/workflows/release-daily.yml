@@ -152,8 +152,19 @@ jobs:
           # LF endings and no BOM: the layout sha256sum(1) expects, so the same
           # file verifies on Linux, macOS and Windows.
           [System.IO.File]::WriteAllText($sums, (($rows -join "`n") + "`n"), (New-Object System.Text.UTF8Encoding($false)))
-          gh release upload $tag $sums --repo $repo --clobber
-          if ($LASTEXITCODE -ne 0) { Write-Error "Could not upload SHA256SUMS.txt to $tag"; exit 1 }
+          # Same bounded retry and same diagnostic as the two installer uploads
+          # above: the checksum file is the only way a user can tell a good
+          # unsigned download from a tampered one, so a silent "release not
+          # found" here removes exactly the guarantee this step exists for.
+          $sumsOk = $false
+          for ($i = 1; $i -le 3; $i++) {
+            gh release upload $tag $sums --repo $repo --clobber
+            if ($LASTEXITCODE -eq 0) { $sumsOk = $true; break }
+            Write-Warning "checksum upload attempt $i for $tag failed; what gh sees:"
+            gh release view $tag --repo $repo --json tagName,isDraft,assets 2>&1 | Out-Host
+            Start-Sleep -Seconds 15
+          }
+          if (-not $sumsOk) { Write-Error "Could not upload SHA256SUMS.txt to $tag after 3 attempts"; exit 1 }
           Get-Content $sums | Out-Host
 
   setup-window:

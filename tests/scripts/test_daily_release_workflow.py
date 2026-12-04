@@ -66,7 +66,16 @@ def test_both_artifact_jobs_retry_and_name_the_release() -> None:
     workflow = WORKFLOW.read_text(encoding="utf-8")
     uploads = [line.strip() for line in workflow.splitlines() if "gh release upload" in line]
 
-    assert len(uploads) == 3, f"expected three upload sites, found {len(uploads)}: {uploads}"
+    # Every asset the release publishes needs its own upload site. Asserted as
+    # the set of assets that must be published, never as a frozen count: a
+    # fixed "== 3" red-lit the build the moment SHA256SUMS.txt was added
+    # (measured 2026-12-04), while a dropped upload still has to fail here.
+    expected_assets = ("$($exe.FullName)", "$alias", "$sums", "$name")
+    for asset in expected_assets:
+        assert sum(asset in line for line in uploads) == 1, (
+            f"expected exactly one upload site for {asset}, found {uploads}"
+        )
+    assert len(uploads) == len(expected_assets), f"unexpected upload sites: {uploads}"
     for line in uploads:
         assert "--repo $repo" in line, f"the upload must name the repo, not infer it: {line}"
         assert "--clobber" in line, f"a re-run must replace the asset: {line}"
