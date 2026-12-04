@@ -1810,7 +1810,7 @@ ${mode} ޑިފޯލްޓް ދެމެހެއްޓުމަށް ހުސްކޮށް ދޫކޮ�
     colTitleLink: 'ލިންކް ސުރުޚީ',
     colTitleFile: 'ނަން',
     colTitleDefault: 'ސުރުޚީ / ނަން',
-    colLocationLink: 'URL',
+    colLocationLink: 'ޔޫއާރްއެލް',
     colLocationFile: 'ޕަތް',
     colLocationDefault: 'ތަން',
     colSession: 'ސެޝަން',
@@ -3189,7 +3189,7 @@ ${mode} ޑިފޯލްޓް ދެމެހެއްޓުމަށް ހުސްކޮށް ދޫކޮ�
       },
       shakespeare: {
         headlines: [
-          'Pray, what task dost thou bring?',
+          'މަގުލާލާ، ތިޔަބޭފުޅާ ގެންއައިވަނީ કޮން టాސްކެއް ހެއްޔެވެ؟',
           'ހާކް! OpenAmer ތައްޔާރަށް ހުރީއެވެ',
           'ތިޔަ ރިޕޮޒިޓަރީއުން რა ޚަބަރެއް ހުރިތޯ؟',
           'ސްޓޭޖް ތައްޔާރު، ކާސަރ ބްލިންކް ކުރެއެވެ',

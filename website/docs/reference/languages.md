@@ -94,7 +94,7 @@ Generated 2026-12-04 from the repository. RTL = right-to-left script.
 | `hr` | Hrvatski | Croatian | 93% | 98% | LTR |
 | `cs` | Čeština | Czech | 93% | 98% | LTR |
 | `da` | Dansk | Danish | 92% | 98% | LTR |
-| `dv` | ދިވެހި | Divehi | 94% | 96% | RTL |
+| `dv` | ދިވެހި | Divehi | 94% | 97% | RTL |
 | `nl` | Nederlands | Dutch | 91% | 98% | LTR |
 | `dz` | རྫོང་ཁ | Dzongkha | 95% | 97% | LTR |
 | `en` | English | English | 0% | 0% | LTR |
@@ -173,7 +173,7 @@ Generated 2026-12-04 from the repository. RTL = right-to-left script.
 | `se` | Davvisámegiella | Northern Sami | 94% | 97% | LTR |
 | `no` | Norsk | Norwegian | 95% | 98% | LTR |
 | `nb` | Norwegian Bokmal | Norwegian Bokmal | 94% | 96% | LTR |
-| `nn` | Norwegian Nynorsk | Norwegian Nynorsk | 93% | 90% | LTR |
+| `nn` | Norwegian Nynorsk | Norwegian Nynorsk | 93% | 96% | LTR |
 | `oc` | Occitan | Occitan | 94% | 94% | LTR |
 | `oj` | Anishinaabemowin | Ojibwa | 91% | 95% | LTR |
 | `or` | ଓଡ଼ିଆ | Oriya | 94% | 97% | LTR |
