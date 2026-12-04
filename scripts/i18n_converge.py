@@ -155,10 +155,12 @@ def needs_work(row: dict) -> bool:
 
 
 SETTLED_AFTER = 3  # zero-progress passes before a locale stops being retried
+SHARE_EPS = 1e-6   # slack when comparing shares; the ledger rounds to 4 places
 
 
-def settled_locales(after: int = SETTLED_AFTER) -> set[str]:
-    """Locales whose last ``after`` passes moved nothing at all.
+def settled_locales(current: list[dict] | None = None,
+                    after: int = SETTLED_AFTER) -> set[str]:
+    """Locales that plateaued AND have not regressed since.
 
     ``--order nearest`` closes the almost-done locales first, which is right
     until the remainder is untranslatable. Measured 2026-11-29: ``af`` sat at
@@ -168,6 +170,15 @@ def settled_locales(after: int = SETTLED_AFTER) -> set[str]:
     ('MCP', 'URL', 'A-Z', '0', 'discord') that are already correct in
     Afrikaans. Evidence beats guessing which strings are untranslatable: a
     locale that delivered nothing N times in a row is done for this translator.
+
+    A plateau is only evidence about the catalog that was measured. When
+    ``en.ts`` grows afterwards, every locale's share drops while its own file
+    is untouched, so the old verdict is stale -- the locale now misses fresh
+    keys that no pass will ever pick up. Measured 2026-12-04: ``af``/``ca``/
+    ``ia``/``lb`` sat frozen at ~98.1% since 2026-11-29, yet a forced
+    ``--only af`` filled its 22 missing ``menu.*`` keys in a single slice.
+    So a locale stays settled only while its current share is at or above the
+    share it plateaued at; a drop below that un-settles it.
     """
     if not LEDGER.is_file():
         return set()
@@ -176,15 +187,25 @@ def settled_locales(after: int = SETTLED_AFTER) -> set[str]:
                 LEDGER.read_text(encoding="utf-8").splitlines() if line.strip()]
     except (OSError, ValueError):
         return set()  # a broken ledger must never stop convergence
-    tail: dict[str, list[float]] = {}
+    tail: dict[str, list[tuple[float, float]]] = {}
     for row in rows:
         locale = row.get("locale")
         if not locale:
             continue
-        delta = row.get("delta_pts")
-        tail[locale] = (tail.get(locale, []) + [float(delta or 0.0)])[-after:]
-    return {loc for loc, deltas in tail.items()
-            if len(deltas) >= after and not any(deltas)}
+        delta = float(row.get("delta_pts") or 0.0)
+        after_share = float(row.get("after") or 0.0)
+        tail[locale] = (tail.get(locale, []) + [(delta, after_share)])[-after:]
+    now = {r["locale"]: float(r.get("share") or 0.0)
+           for r in (current or []) if r.get("locale")}
+    settled: set[str] = set()
+    for locale, hist in tail.items():
+        if len(hist) < after or any(delta for delta, _ in hist):
+            continue
+        plateau = max(share for _, share in hist)
+        if locale in now and now[locale] < plateau - SHARE_EPS:
+            continue  # en.ts grew since the plateau: fresh keys, retry
+        settled.add(locale)
+    return settled
 
 
 def translate(locale: str, seconds: float) -> tuple[bool, str]:
@@ -255,7 +276,7 @@ def main() -> int:
     for row in rows:
         row["script_gaps"] = script_gap_count(row["locale"])
     # An explicit --only is an operator override: never filter it away.
-    settled = set() if wanted else settled_locales()
+    settled = set() if wanted else settled_locales(rows)
     pending = [r for r in rows if needs_work(r) and r["locale"] not in settled]
     stuck = sorted(r["locale"] for r in rows if needs_work(r) and r["locale"] in settled)
     done = len(rows) - len(pending) - len(stuck)
