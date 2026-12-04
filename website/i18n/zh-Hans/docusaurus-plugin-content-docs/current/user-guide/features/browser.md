@@ -329,6 +329,12 @@ google-chrome \
 
 通过 CDP 连接后，所有浏览器工具（`browser_navigate`、`browser_click` 等）将在您的实时浏览器实例上运行，而非启动云端会话。
 
+#### 通过 CDP 连接托管 Chrome
+
+启动 OpenAmer 前，将完整的浏览器级 `wss://` 地址设为环境变量 `BROWSER_CDP_URL`，保留路径和查询参数。可从密钥管理服务加载该地址。[Cloudbrowser 连接指南](https://cloudbrowser.tv/docs/connections)演示了获取托管 CDP 地址的一种方式。
+
+同一 OpenAmer 进程中的任务通过这个地址连接同一个浏览器。各任务使用独立的 `agent-browser` 守护进程，但可能选中同一个已有标签页，也会共享浏览器资料中的 Cookie 和站点数据。如果任务需要独立导航和登录，可以为各 OpenAmer 进程分配不同的浏览器及 CDP 地址。
+
 ### WSL2 + Windows Chrome：优先使用 MCP 而非 `/browser connect`
 
 若 OpenAmer 在 WSL2 内运行，但您想控制的 Chrome 窗口在 Windows 宿主机上，`/browser connect` 通常不是最佳方案。
