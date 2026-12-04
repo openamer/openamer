@@ -162,7 +162,23 @@ jobs:
   supply-chain:
     name: Supply-chain scan
     needs: detect
-    if: needs.detect.outputs.event_name == 'pull_request' && (needs.detect.outputs.scan == 'true' || needs.detect.outputs.deps == 'true')
+    # Called on every pull request, deliberately NOT gated on scan/deps.
+    #
+    # Two of this workflow's inner jobs are listed in branch protection
+    # ("Scan PR for critical supply chain risks" and "Aggregate review
+    # statuses"). A skipped *caller* job creates no check-run for the jobs it
+    # would have called, so those two required contexts stay at "Expected --
+    # waiting for status to be reported" forever. Measured 2026-12-04 on
+    # PR #564 (uv.lock + website files only: scan=false, deps=false): the only
+    # supply-chain check-run on that head was the caller itself, conclusion
+    # "skipped", and the two required names did not exist at all. Any PR
+    # without a .py / .pth / setup.cfg / pyproject.toml change was therefore
+    # unmergeable for anyone without the admin bypass.
+    #
+    # The inner jobs keep their own `if: inputs.scan` / `inputs.deps` gates, so
+    # a PR with nothing to scan reports "skipped" -- which satisfies a required
+    # check -- instead of never reporting at all. The scan itself is unchanged.
+    if: needs.detect.outputs.event_name == 'pull_request'
     uses: ./.github/workflows/supply-chain-audit.yml
     with:
       event_name: ${{ needs.detect.outputs.event_name }}
