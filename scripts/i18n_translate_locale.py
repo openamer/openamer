@@ -384,16 +384,21 @@ SCRIPT_HUMAN = {
 def script_requirement(locale: str) -> str:
     """A prompt sentence pinning the target writing system, or '' if unknown."""
     try:
-        from i18n_script_check import LOCALE_SCRIPT, LATIN_LOCALES
+        from i18n_script_check import LATIN_LOCALES, LOCALE_SCRIPT, expected_for
     except ImportError:
         return ""
     if locale in LATIN_LOCALES:
         return ("Write the translations in the Latin alphabet (product names such as "
                 "OpenAmer stay as they are).")
     declared = LOCALE_SCRIPT.get(locale)
-    if not declared:
-        return ""
-    names = [declared] if isinstance(declared, str) else list(declared)
+    if declared:
+        names = [declared] if isinstance(declared, str) else list(declared)
+    else:
+        # Not declared anywhere: take the script from the committed catalog, the
+        # same way the checker does. Empty means Latin.
+        names = sorted(expected_for(locale))
+        if not names:
+            return ""
     human = " or ".join(SCRIPT_HUMAN.get(n, f"the {n} script") for n in names)
     return (f"Write every translation in {human}. Text in any other writing system "
             f"is wrong output, even if it is the right language spoken in another country.")
@@ -402,15 +407,13 @@ def script_requirement(locale: str) -> str:
 def foreign_ratio(texts: list[str], locale: str) -> float:
     """Share of non-empty strings written in a script this locale does not use."""
     try:
-        from i18n_script_check import expected_script, foreign_values
+        from i18n_script_check import expected_for, foreign_values
     except ImportError:
         return 0.0
     useful = [t for t in texts if t.strip()]
     if not useful:
         return 0.0
-    expected = expected_script(locale, "")
-    return len(foreign_values(useful, expected)) / len(useful)
-
+    return len(foreign_values(useful, expected_for(locale))) / len(useful)
 
 
 def load_env() -> dict[str, str]:
