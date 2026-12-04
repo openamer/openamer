@@ -200,7 +200,7 @@ def drop_foreign_values(locale: str) -> int:
     if not path.exists():
         return 0
     try:
-        from i18n_script_check import expected_script, foreign_values
+        from i18n_script_check import expected_for, foreign_values
     except ImportError:
         return 0
     try:
@@ -209,7 +209,7 @@ def drop_foreign_values(locale: str) -> int:
         return 0
     if not isinstance(data, dict):
         return 0
-    expected = expected_script(locale, "")
+    expected = expected_for(locale)
     bad = {text for text, _ in foreign_values(
         [v for v in data.values() if isinstance(v, str)], expected)}
     if not bad:
@@ -238,10 +238,10 @@ def strip_foreign_in_catalog(locale: str, en: dict[str, str]) -> int:
     if not cur:
         return 0
     try:
-        from i18n_script_check import expected_script, foreign_values
+        from i18n_script_check import expected_for, foreign_values
     except ImportError:
         return 0
-    expected = expected_script(locale, "")
+    expected = expected_for(locale)
     bad = {text for text, _ in foreign_values(list(cur.values()), expected)}
     if not bad:
         return 0

@@ -35,6 +35,7 @@ from __future__ import annotations
 
 import argparse
 import collections
+import functools
 import json
 import pathlib
 import re
@@ -222,6 +223,22 @@ def head_text(path: pathlib.Path) -> str | None:
     r = subprocess.run(["git", "show", f"HEAD:{rel}"], cwd=REPO,
                        capture_output=True, text=True, encoding="utf-8", errors="replace")
     return r.stdout if r.returncode == 0 else None
+
+
+@functools.lru_cache(maxsize=None)
+def expected_for(locale: str) -> frozenset[str]:
+    """The writing system `locale` is expected to use, read from its committed catalog.
+
+    The single source of truth for callers that need an expectation but do not
+    hold the catalog text themselves. They used to pass `""` to
+    `expected_script()`, and an empty baseline silently means "Latin" for every
+    locale that is in neither static map. Measured 2026-12-04 on `cu` (Church
+    Slavonic, Cyrillic): the translator rejected every correct reply as "100%
+    foreign script", `drop_foreign_values()` deleted the cache, and
+    `strip_foreign_in_catalog()` replaced the catalog with English -- six
+    converge runs, 12 minutes of budget each, zero net progress.
+    """
+    return expected_script(locale, head_text(I18N / f"{locale}.ts") or "")
 
 
 def main() -> int:
