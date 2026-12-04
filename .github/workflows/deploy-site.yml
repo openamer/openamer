@@ -6,6 +6,11 @@ on:
   push:
     branches: [main]
     paths:
+      # The marketing pages in docs/ are published as the site root. Without
+      # this path a landing-page change merged to main is never deployed:
+      # measured 2026-11-26, openamer.com served a 17 KB page two days after
+      # docs/index.html had already been rebuilt.
+      - 'docs/**'
       - 'website/**'
       - 'skills/**'
       - 'optional-skills/**'
@@ -21,7 +26,15 @@ on:
         required: false
         default: false
         type: boolean
-
+  # A finished index build feeds the deploy directly. Dispatching the deploy from
+  # inside the crawl (the old trigger-deploy job) needed an API call from a
+  # workflow whose own crawl had just spent the installation's hourly quota;
+  # measured 2026-11-25: "HTTP 403: API rate limit exceeded for installation" in
+  # trigger-deploy, every scheduled run. An event needs no quota.
+  workflow_run:
+    workflows: ["Build Skills Index"]
+    types: [completed]
+    branches: [main]
 permissions:
   contents: read
   actions: read
@@ -39,15 +52,31 @@ jobs:
     # main commit needs to ship live before the next release tag — e.g.
     # a skills-index PR that doesn't touch website/** paths and so
     # doesn't auto-deploy via the deploy-docs path.
+    # Event-gated only. The "only when a hook exists" guard lives on the step
+    # below, NOT here: `jobs.<id>.if` may use only `github`, `needs`, `vars` and
+    # `inputs`. `secrets` is not available to it, and referencing an unavailable
+    # context does not fail the step or the job -- it makes the whole workflow
+    # invalid, which GitHub reports as a startup failure with ZERO jobs and no
+    # error on this line. Measured 2026-12-04: deploy-site.yml failed 89 of its
+    # last 100 runs that way (from 2026-12-02) and openamer.com stopped
+    # deploying while every job in the file looked untouched.
     if: github.event_name == 'release' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - name: Trigger Vercel Deploy
-        run: curl -fsS --retry 3 --retry-delay 10 -X POST "${{ secrets.VERCEL_DEPLOY_HOOK }}"
+        # `env` IS available to a step's `if`, so the empty-secret case is
+        # handled here: the step is skipped instead of curl failing on an empty
+        # URL, and the job stays green.
+        if: env.VERCEL_DEPLOY_HOOK != ''
+        env:
+          VERCEL_DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: curl -fsS --retry 3 --retry-delay 10 -X POST "$VERCEL_DEPLOY_HOOK"
 
   deploy-docs:
-    if: github.repository == 'openamer/openamer'
+    if: >-
+      github.repository == 'openamer/openamer' &&
+      (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-latest
     # The "Prepare skills index" step can fall back to a fresh crawl when no
     # healthy artifact or live index is available. That crawl measured 3900s
@@ -86,9 +115,15 @@ jobs:
 
       - name: Prepare skills index (unified multi-source catalog)
         env:
-          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          # `gh run download` below needs Actions:read on THIS repository. The
+          # App token does not carry it here, so the artifact download 403'd and
+          # the step fell through to a fresh crawl that then hit the
+          # installation rate limit (measured 2026-11-25). The workflow token
+          # has actions:read from the permissions block above; the crawl keeps
+          # the App token for its higher quota.
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
-          SKILLS_INDEX_RUN_ID: ${{ github.event.inputs.skills_index_run_id || '' }}
+          SKILLS_INDEX_RUN_ID: ${{ github.event.inputs.skills_index_run_id || github.event.workflow_run.id || '' }}
           REBUILD_SKILLS_INDEX: ${{ github.event.inputs.rebuild_skills_index || 'false' }}
         run: |
           # The unified external catalog is expensive to crawl and can burn
@@ -173,13 +208,34 @@ jobs:
           working-directory: website
 
       - name: Build Docusaurus
+        env:
+          # GitHub Pages caps a published site at 1 GB. Measured 2026-11-25 on a
+          # local build: one locale is 130 MB (52 MB user-guide incl. screenshots,
+          # 38 MB JS/CSS chunks, 15 MB search index, 15 MB img), so the full 14
+          # locales land near 1.8 GB and the artifact has to be ~1 GB zipped —
+          # which is why step 14 fails with "Fetching artifact metadata failed".
+          # Measured 2026-11-25: every locale dir under website/i18n is a 8-12 KB
+          # stub (config only) except zh-Hans, which is 5.1 MB of real
+          # translation. Building all 14 therefore duplicates the English site
+          # 13 times with zero translated content - that is the 1.8 GB.
+          # Build the locales that actually have content; add each new one here
+          # as its i18n/<locale> tree grows, and the budget stays honest.
+          DOCUSAURUS_LOCALES: en,zh-Hans
         run: npm run build
         working-directory: website
 
       - name: Stage deployment
         run: |
+          # Two trees, one site. The marketing pages live in the repository's
+          # `docs/` directory (that is what carries the CNAME), and the built
+          # Docusaurus output is served under /docs/ because its baseUrl is
+          # /docs/. Staging only the second tree produced an artifact with no
+          # root page, so publishing it would have turned openamer.com/ into a
+          # 404 while fixing openamer.com/docs/.
+          mkdir -p _site
+          cp -R docs/. _site/
           mkdir -p _site/docs
-          cp -r website/build/* _site/docs/
+          cp -R website/build/. _site/docs/
           # llms.txt / llms-full.txt are also published at the site root
           # (https://github.com/openamer/openamer/llms.txt) because some
           # agents and IDE plugins probe the classic root-level path rather
@@ -190,11 +246,34 @@ jobs:
           if [ -f website/build/llms-full.txt ]; then
             cp website/build/llms-full.txt _site/llms-full.txt
           fi
+          # A staged site without a root page is the failure this step exists to
+          # prevent, so fail here rather than on the CDN.
+          test -f _site/index.html
+          test -f _site/docs/index.html
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa  # v3
         with:
           path: _site
+
+      - name: Wait for the Pages artifact to be visible
+        # deploy-pages lists this run's artifacts and can see an empty list for
+        # a few seconds after upload-pages-artifact returned (measured
+        # 2026-11-25, run 45702845227: upload "Final size is 139257634 bytes",
+        # 0.5 s later "Found 0 artifact(s)"). The artifact existed; the API had
+        # not listed it yet. Poll until it is visible, then deploy.
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          for i in $(seq 1 30); do
+            if gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts" --jq '.artifacts[].name' | grep -qx github-pages; then
+              echo "github-pages visible after $i attempt(s)"
+              exit 0
+            fi
+            sleep 4
+          done
+          echo "::error::the github-pages artifact never became visible to the artifacts API"
+          exit 1
 
       - name: Deploy to GitHub Pages
         id: deploy

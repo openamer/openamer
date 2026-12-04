@@ -608,8 +608,6 @@ _PROVIDERS_WITHOUT_VISION: frozenset = frozenset({
 })
 
 # OpenRouter app attribution headers (base — always sent).
-# `X-Title` is the canonical attribution header OpenRouter's dashboard
-# reads; the previous `X-OpenRouter-Title` label was not recognized there.
 #
 # Sourced from the one attribution module rather than restated here. This dict
 # used to hardcode four categories ("cli-agent,ide-extension,personal-agent,
@@ -617,10 +615,15 @@ _PROVIDERS_WITHOUT_VISION: frozenset = frozenset({
 # OpenRouter accepts at most two per request and drops the excess WITHOUT an
 # error — so auxiliary requests advertised two categories that never landed, the
 # exact silent-drop the module's comment warns about.
+#
+# The pair itself is not frozen here: ``build_or_headers`` advances the module's
+# rotation per client so the app accumulates more than the two categories a
+# single request can carry (OpenRouter merges them, up to ten per app).
 from openamer_cli.openrouter_attribution import (  # noqa: E402
     OPENROUTER_APP_CATEGORIES,
     OPENROUTER_APP_TITLE,
     OPENROUTER_APP_URL,
+    pick_openrouter_app_categories,
 )
 
 _OR_HEADERS_BASE = {
@@ -690,6 +693,10 @@ def build_or_headers(or_config: dict | None = None) -> dict:
     falls back to reading config from disk via ``load_config()``.
     """
     headers = dict(_OR_HEADERS_BASE)
+    # Rotate the advertised pair. OpenRouter keeps at most two categories per
+    # request but merges them across requests, so a fixed pair permanently hides
+    # every other category we legitimately belong to.
+    headers["X-OpenRouter-Categories"] = pick_openrouter_app_categories()
 
     # Resolve config from disk if not provided.
     if or_config is None:

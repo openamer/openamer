@@ -118,6 +118,55 @@ jobs:
           }
           if (-not $ok) { Write-Error "Could not upload $($exe.Name) to $tag after 3 attempts"; exit 1 }
 
+          # Stable download alias. Every docs page (en + 12 translated landing
+          # pages) links to
+          #   https://github.com/openamer/openamer/releases/latest/download/OpenAmer-Setup.exe
+          # which only resolves while each release carries that exact asset name.
+          # The versioned name changes every day, so publish the same installer a
+          # second time under the stable name; the docs link then survives every
+          # release instead of 404ing the day after it was written.
+          $alias = Join-Path $exe.DirectoryName "OpenAmer-Setup.exe"
+          Copy-Item $exe.FullName $alias -Force
+          # Same bounded retry as the versioned asset: this one upload carries every
+          # download link we publish, so a single "release not found" here breaks the
+          # site while the release itself looks fine.
+          $aliasOk = $false
+          for ($i = 1; $i -le 3; $i++) {
+            gh release upload $tag "$alias" --repo $repo --clobber
+            if ($LASTEXITCODE -eq 0) { $aliasOk = $true; break }
+            Write-Warning "alias upload attempt $i for $tag failed; what gh sees:"
+            gh release view $tag --repo $repo --json tagName,isDraft,assets 2>&1 | Out-Host
+            Start-Sleep -Seconds 15
+          }
+          if (-not $aliasOk) { Write-Error "Could not upload the stable alias OpenAmer-Setup.exe to $tag after 3 attempts"; exit 1 }
+
+          # Publish SHA-256 checksums next to the artifacts. The Windows
+          # installer is not code-signed yet, so comparing a hash that travelled
+          # a different path is the only way a user can tell a good download
+          # from a truncated or tampered one. Both published names are hashed:
+          # the versioned asset and the stable alias.
+          $sums = Join-Path $exe.DirectoryName "SHA256SUMS.txt"
+          $rows = foreach ($f in @($exe, (Get-Item $alias))) {
+            "{0}  {1}" -f (Get-FileHash $f.FullName -Algorithm SHA256).Hash.ToLower(), $f.Name
+          }
+          # LF endings and no BOM: the layout sha256sum(1) expects, so the same
+          # file verifies on Linux, macOS and Windows.
+          [System.IO.File]::WriteAllText($sums, (($rows -join "`n") + "`n"), (New-Object System.Text.UTF8Encoding($false)))
+          # Same bounded retry and same diagnostic as the two installer uploads
+          # above: the checksum file is the only way a user can tell a good
+          # unsigned download from a tampered one, so a silent "release not
+          # found" here removes exactly the guarantee this step exists for.
+          $sumsOk = $false
+          for ($i = 1; $i -le 3; $i++) {
+            gh release upload $tag $sums --repo $repo --clobber
+            if ($LASTEXITCODE -eq 0) { $sumsOk = $true; break }
+            Write-Warning "checksum upload attempt $i for $tag failed; what gh sees:"
+            gh release view $tag --repo $repo --json tagName,isDraft,assets 2>&1 | Out-Host
+            Start-Sleep -Seconds 15
+          }
+          if (-not $sumsOk) { Write-Error "Could not upload SHA256SUMS.txt to $tag after 3 attempts"; exit 1 }
+          Get-Content $sums | Out-Host
+
   setup-window:
     # The setup/update window is its own small Tauri binary (8-9 MB). It used to
     # live only on whatever machine happened to build it, so a release never

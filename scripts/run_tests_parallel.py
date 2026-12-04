@@ -94,20 +94,24 @@ _MIN_WORKERS = 2
 
 
 def _available_ram_bytes() -> int | None:
-    """Currently available RAM in bytes, or None when it cannot be measured.
+    """Headroom a new test worker can *commit*, in bytes, or None if unmeasurable.
 
     Returns None rather than a guess so the caller can be explicit about the
     fallback: an unmeasurable machine keeps the CPU-derived default instead of
     silently inheriting an invented number.
-    """
-    try:
-        import psutil  # local import — psutil is not a hard dep of the runner
 
-        return int(psutil.virtual_memory().available)
-    except Exception:  # ImportError, AccessDenied, platform quirk
-        pass
-    try:
-        if os.name == "nt":
+    On Windows the binding limit is commit charge, not free physical RAM.
+    Measured 2026-11-28 04:00 (nightly suite): 2.4 GB physical was still
+    available while 16 in-flight files failed to *start* with
+    ``OSError(22, 'Die Auslagerungsdatei ist zu klein...', None, 1455)`` --
+    ERROR_COMMITMENT_LIMIT. Those files reported no verdict at all and read like
+    collection errors; run one at a time, all 143 tests in two of them passed.
+    So the Windows figure is ``min(ullAvailPhys, ullAvailPageFile)``: both come
+    out of one GlobalMemoryStatusEx call, and sizing on physical alone plans
+    work the commit limit will refuse to spawn.
+    """
+    if os.name == "nt":
+        try:
             import ctypes
 
             class _MEMORYSTATUSEX(ctypes.Structure):
@@ -126,8 +130,16 @@ def _available_ram_bytes() -> int | None:
             stat = _MEMORYSTATUSEX()
             stat.dwLength = ctypes.sizeof(_MEMORYSTATUSEX)
             if ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(stat)):
-                return int(stat.ullAvailPhys)
-            return None
+                return int(min(stat.ullAvailPhys, stat.ullAvailPageFile))
+        except Exception:  # ctypes quirk, restricted environment
+            pass
+    try:
+        import psutil  # local import — psutil is not a hard dep of the runner
+
+        return int(psutil.virtual_memory().available)
+    except Exception:  # ImportError, AccessDenied, platform quirk
+        pass
+    try:
         with open("/proc/meminfo", encoding="ascii") as fh:
             for line in fh:
                 if line.startswith("MemAvailable:"):
@@ -174,6 +186,51 @@ def _env_or_default_worker_count() -> int:
         return int(raw)
     except (TypeError, ValueError):
         return _default_worker_count()
+
+
+def _lower_own_priority() -> str:
+    """Drop this process (and every child it spawns) to a low CPU class.
+
+    Measured 2026-11-27 on the 8-core / 24 GB laptop: a full run held the CPU
+    at 96-100% for ~65 minutes, and everything else on the box -- the desktop,
+    the gateway, the learning daemon -- was starved for that whole window. The
+    suite is batch work; it should lose every scheduling contest against
+    interactive processes and still consume every CPU cycle nobody else wants.
+
+    Priority class is inherited by children on both platforms, so lowering it
+    once here covers the per-file pytest subprocesses and anything they spawn.
+    That is also why this is done on *our own* process instead of via
+    ``preexec_fn``: this runner is multi-threaded (ThreadPoolExecutor), and
+    ``preexec_fn`` is documented as unsafe in the presence of threads.
+
+    Opt out with ``OPENAMER_TEST_LOW_PRIORITY=0`` (a dedicated CI runner has
+    nothing to protect). Returns a short human-readable description for the
+    run header, and never raises -- a scheduling nicety must not fail a run.
+    """
+    if os.environ.get("OPENAMER_TEST_LOW_PRIORITY", "1").strip() == "0":
+        return "normal (OPENAMER_TEST_LOW_PRIORITY=0)"
+    try:
+        if os.name == "nt":
+            import ctypes
+            from ctypes import wintypes
+
+            BELOW_NORMAL_PRIORITY_CLASS = 0x00004000
+            kernel32 = ctypes.WinDLL("kernel32", use_last_error=True)
+            # Without these signatures ctypes truncates the pseudo-handle (-1)
+            # to a 32-bit int and SetPriorityClass fails with error 0 -- the
+            # documented shape of "it silently did nothing".
+            kernel32.GetCurrentProcess.restype = wintypes.HANDLE
+            kernel32.SetPriorityClass.argtypes = [wintypes.HANDLE, wintypes.DWORD]
+            kernel32.SetPriorityClass.restype = wintypes.BOOL
+            if kernel32.SetPriorityClass(kernel32.GetCurrentProcess(), BELOW_NORMAL_PRIORITY_CLASS):
+                return "below-normal (win32)"
+            return f"normal (SetPriorityClass failed, err={ctypes.get_last_error()})"
+
+        os.nice(10)  # POSIX: inherited by children, relative to current nice
+        return f"nice+10 (now {os.nice(0)})"
+    except Exception as exc:  # pragma: no cover - platform dependent
+        return f"normal (could not lower priority: {exc})"
+
 
 
 def _split_path_list(raw: str) -> list[str]:
@@ -575,9 +632,24 @@ def _run_one_file_once(
     
     subproc_start = time.monotonic()
     # launch the pytest process
+    #
+    # stdin=DEVNULL is load-bearing on Windows, not hygiene. The watchdog is
+    # launched headless (cron / gateway) with no usable stdin, so the inherited
+    # STD_INPUT_HANDLE is invalid. Without an explicit stdin, CPython's
+    # subprocess._get_handles tries to make that invalid handle inheritable,
+    # prints "warning: Making stdin inheritable failed", and hands it to
+    # CreateProcess anyway — every child then dies with
+    # OSError(9, 'Das Handle ist ungültig', None, 6) (WinError 6,
+    # ERROR_INVALID_HANDLE) before pytest is ever reached. Measured
+    # 2026-11-30: 2629/2629 files "could not start", the run reported
+    # "NO TESTS RAN" and the serial retry failed the same way, so the nightly
+    # watchdog was blind — it could not distinguish a broken suite from a
+    # broken launcher. pytest never reads stdin (and `-p no:cacheprovider`-style
+    # capture writes to NUL anyway), so DEVNULL is the correct child stdin.
     proc = subprocess.Popen(
         cmd,
         cwd=repo_root,
+        stdin=subprocess.DEVNULL,
         stdout=subprocess.PIPE,
         stderr=subprocess.STDOUT,
         text=True, encoding="utf-8", errors="replace",
@@ -937,6 +1009,10 @@ def main() -> int:
     # line belongs to a file that *finished*.
     _install_kill_dump()
 
+    # Batch work must not starve the desktop it runs on: drop to below-normal
+    # before the first child is spawned, so the whole tree inherits it.
+    _priority_note = _lower_own_priority()
+
     parser = argparse.ArgumentParser(
         description=__doc__,
         formatter_class=argparse.RawDescriptionHelpFormatter,
@@ -1215,19 +1291,23 @@ def main() -> int:
         roots_str = [str(r.relative_to(repo_root)) if r.is_relative_to(repo_root) else str(r) for r in roots]
         print(
             f"Discovered {len(files)} test files (~{approx_total_tests} tests) under "
-            f"{roots_str}; running with -j {args.jobs}",
+            f"{roots_str}; running with -j {args.jobs} (priority: {_priority_note})",
             flush=True,
         )
     else:
         print(
             f"Running {len(files)} test files (~{approx_total_tests} tests) "
-            f"with -j {args.jobs}",
+            f"with -j {args.jobs} (priority: {_priority_note})",
             flush=True,
         )
 
     # Capture and print on completion (out-of-order is fine — keeps the
     # terminal clean rather than interleaving N parallel pytest outputs).
     failures: List[Tuple[Path, str, Dict[str, int]]] = []
+    # Files whose subprocess could not be *started* (spawn/resource error, not a
+    # test outcome). Retried serially once the pool has drained — see the pass
+    # after the ThreadPoolExecutor block.
+    spawn_failed: List[Path] = []
     file_times: List[Tuple[Path, float]] = []  # (file, subprocess_wall) for distribution
     started = time.monotonic()
     files_done = 0
@@ -1255,6 +1335,11 @@ def main() -> int:
                 tests_done += n_tests
                 fail_count += 1
                 failures.append((file, f"runner crashed: {exc!r}", {}))
+                # A failed *spawn* never ran the file, so counting it as a
+                # verdict would invent a result. Remember it for the serial
+                # second pass instead.
+                if isinstance(exc, OSError):
+                    spawn_failed.append(file)
                 _print_progress(
                     tests_done, approx_total_tests, file, 1,
                     time.monotonic() - started_at,
@@ -1305,6 +1390,46 @@ def main() -> int:
         # control flow obvious.
         for fut in futures:
             fut.result() if fut.exception() is None else None
+
+    # Serial second pass for files that could not be spawned while the pool was
+    # full. Measured 2026-11-28 04:00: 16 gateway files died that way with
+    # OSError 1455 and were reported as "no tests ran", which reads like 16
+    # broken modules. Run one at a time, they pass — the box simply had no
+    # commit headroom left with 16 workers in flight. Now that the pool has
+    # drained, measure them for real instead of leaving a hole in the verdict.
+    if spawn_failed:
+        print(
+            f"\n--- serial retry for {len(spawn_failed)} file(s) that could not be "
+            f"started in parallel ---",
+            flush=True,
+        )
+        for file in spawn_failed:
+            display = _format_file(file, repo_root)
+            try:
+                fpath, rc, output, summary, subproc_wall = _run_one_file(
+                    file, pytest_passthrough, repo_root,
+                    args.file_timeout, args.file_retries,
+                )
+            except Exception as exc:  # noqa: BLE001 — still unstartable
+                print(f"  {display}: still cannot start ({exc!r})", flush=True)
+                continue
+            # Drop the placeholder "runner crashed" entry: it was not a verdict.
+            failures[:] = [f for f in failures if f[0] != file]
+            tests_passed += summary.get("passed", 0)
+            tests_failed += summary.get("failed", 0)
+            tests_collected += sum(
+                summary.get(k, 0)
+                for k in ("passed", "failed", "skipped", "errors", "xfailed", "xpassed")
+            )
+            print(
+                f"  {display}: rc={rc} "
+                f"{summary.get('passed', 0)} passed, {summary.get('failed', 0)} failed "
+                f"({subproc_wall:.1f}s, serial)",
+                flush=True,
+            )
+            if rc != 0:
+                failures.append((fpath, output, summary))
+                _print_inline_failure(fpath, output, repo_root, pytest_passthrough)
 
     elapsed = time.monotonic() - started
     print()

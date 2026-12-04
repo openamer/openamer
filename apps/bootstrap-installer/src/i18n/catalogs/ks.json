@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "منسوٗخ کٔرِو",
+    "copy": "کاپی کریو",
     "done": "تیار",
+    "elapsed": "گزرنہٕ وقت",
+    "follow": "فالو کریو",
     "hideDetails": "تفصیل ژورِو",
     "lead": "اکہِ لٹہٕ ہُنٛد سیٹ اَپ: OpenAmer چھُ ضرورتٕچ چیزٕ ڈاؤن لوڈ کران تہٕ یہٕ مشین ترتیب دِوان۔ پتہٕ کھولنہٕ وِزِ یِیہِ یہٕ سٲری نظرانداز کرنہٕ۔",
     "leadUpdate": "OpenAmer چھُ پرون نسخہٕ بدلاوان۔ تُہنٛد سیشن، یادداشت تہٕ ترتیبات روزن بدلاونہٕ بغیر۔",
     "lines": "سطرہٕ",
     "liveOutput": "براہِ راست نتیجہٕ",
+    "search": "لائن فلٹر کریو…",
     "showDetails": "تفصیل ہٲوِو",
+    "showFile": "فائل ہاوِیو",
+    "steps": "قدم",
     "stepsComplete": "{done} منز {total} قدم مکمل",
     "title": "OpenAmer سیٹ اَپ گژھان",
-    "titleUpdate": "OpenAmer اَپڈیٹ گژھان"
+    "titleUpdate": "OpenAmer اَپڈیٹ گژھان",
+    "wrap": "لپیٹ"
   },
   "stages": {
     "bootstrap-marker": "تنصیب مُکمل نشان لگاوان",

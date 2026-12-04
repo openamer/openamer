@@ -330,7 +330,7 @@ export function TreeGroup({
       {wcOverlap && (
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute z-10 [-webkit-app-region:drag]"
+          className="pointer-events-none absolute z-10 [-webkit-app-region:no-drag]"
           style={{ height: wcOverlap.height, left: wcOverlap.x, top: wcOverlap.y, width: wcOverlap.width }}
         />
       )}

@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Rinoncî",
+    "copy": "Copiyî",
     "done": "Presse",
+    "elapsed": "Tins passé",
+    "follow": "Shure",
     "hideDetails": "Catchî les detays",
     "lead": "Astalaedje on seul côp : OpenAmer aberwete çou k' i lyi fåt et apontia ciste éndjin ci. Les côps d' après, tot çoula serè passé.",
     "leadUpdate": "OpenAmer replaecêye li modêye di dvant. Vos sessions, vosse memwere et vos apontiaedjes ni candjèt nén.",
     "lines": "royes",
     "liveOutput": "Rexhowe e direk",
+    "search": "Filtroz les royes…",
     "showDetails": "Mostrer les detays",
+    "showFile": "Mostrer l' fitchî",
+    "steps": "Pazeas",
     "stepsComplete": "{done} etapes fwaites so {total}",
     "title": "Astalaedje d' OpenAmer",
-    "titleUpdate": "Metaedje a djoû d' OpenAmer"
+    "titleUpdate": "Metaedje a djoû d' OpenAmer",
+    "wrap": "Rawronde"
   },
   "stages": {
     "bootstrap-marker": "Marcaedje di l' astalaedje come fini",

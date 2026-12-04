@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Jan sañam",
+    "copy": "Copiar",
     "done": "Wakicht'ata",
+    "elapsed": "Tiempo transcurrido",
+    "follow": "Seguir",
     "hideDetails": "Juk'amp yatiyäwinak imantam",
     "lead": "Mä kutik wakichäwi: OpenAmer ukax kunatix wakiski uk apaqaski ukat aka makina wakichaski. Qhipa qalltäwinakanx janiw ukanak lurxaniti.",
     "leadUpdate": "OpenAmer ukax nayra mistäw turkaski. Irnaqäwinakama, amtañ utamsa ukat wakichäwinakamas janiw llamkt'atäkaniti.",
     "lines": "siqinaka",
     "liveOutput": "Jichha mistuwi",
+    "search": "Filtrar líneas…",
     "showDetails": "Juk'amp yatiyäwinak uñacht'ayam",
+    "showFile": "Mostrar archivo",
+    "steps": "Pasos",
     "stepsComplete": "{done} / {total} pasonaka tukuyata",
     "title": "OpenAmer wakichasa",
-    "titleUpdate": "OpenAmer machaqt'ayasa"
+    "titleUpdate": "OpenAmer machaqt'ayasa",
+    "wrap": "Ajustar líneas"
   },
   "stages": {
     "bootstrap-marker": "Utt'ayäwi tukuyatat chimpuntasa",

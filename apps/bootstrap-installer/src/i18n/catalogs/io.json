@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Nuligu",
+    "copy": "Kopiar",
     "done": "Preta",
+    "elapsed": "Pasinta",
+    "follow": "Sequar",
     "hideDetails": "Kaŝu detalojn",
     "lead": "Unufoja agordo: OpenAmer elŝutas tion, kio necesas, kaj agordas ĉi tiun maŝinon. Poste lanĉoj saltas ĉion.",
     "leadUpdate": "OpenAmer anstataŭigas la antaŭan version. Viaj seancoj, memoro kaj agordoj restas neŝanĝitaj.",
     "lines": "linioj",
     "liveOutput": "Vivoa eligo",
+    "search": "Filtrar linei…",
     "showDetails": "Montri detalojn",
+    "showFile": "Montrar dosiero",
+    "steps": "Pazi",
     "stepsComplete": "{done} de {total} paŝoj kompletaj",
     "title": "Agordante OpenAmer",
-    "titleUpdate": "Ĝisdatigante OpenAmer"
+    "titleUpdate": "Ĝisdatigante OpenAmer",
+    "wrap": "Volvar"
   },
   "stages": {
     "bootstrap-marker": "Markante instalon kompletan",

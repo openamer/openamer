@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Tee",
+    "copy": "Ɖɔ",
     "done": "Esɔ gbɔ",
+    "elapsed": "Va yi",
+    "follow": "Ɖo eŋu",
     "hideDetails": "Ɣla numeɖeɖewo",
     "lead": "Zi ɖeka ɖoɖowɔwɔ: OpenAmer le nu siwo hiãna nɛ xɔm eye wòle mɔ̃ sia ɖom ɖe ɖoɖo nu. Ne èʋui emegbe la, magahiã be nàgawɔ esiawo o.",
     "leadUpdate": "OpenAmer le eƒe tɔtrɔ xoxo la teƒe ɖɔm. Wò dɔwɔɣiwo, ŋkuɖoɖo kple ɖoɖowo manɔ tɔtrɔ aɖeke me o.",
     "lines": "fliwo",
     "liveOutput": "Nusiwo le dzɔdzɔm fifia",
+    "search": "Filta fliwo…",
     "showDetails": "Fia numeɖeɖewo",
+    "showFile": "Fia faɛl la",
+    "steps": "Afɔɖeɖewo",
     "stepsComplete": "Akpa {done} le {total} me wu enu",
     "title": "Wole OpenAmer ɖom ɖe ɖoɖo nu",
-    "titleUpdate": "Wole OpenAmer wɔm yeye"
+    "titleUpdate": "Wole OpenAmer wɔm yeye",
+    "wrap": "Ƒo nuwo ɖe gɔme"
   },
   "stages": {
     "bootstrap-marker": "Wole dzesim be mɔ̃didzi wu enu",

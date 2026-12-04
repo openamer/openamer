@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Annulla",
+    "copy": "Copia",
     "done": "Prontu",
+    "elapsed": "Tempi coladu",
+    "follow": "Sighi",
     "hideDetails": "Cua is detàllios",
     "lead": "Cunfiguratzione ùnica: OpenAmer est iscarrigande su chi li serbit e cunfigurande custa màchina. Is aviamentos chi sighint brìncant totu custu.",
     "leadUpdate": "OpenAmer est remplassande sa versione pretzedente. Is sessiones, sa memòria e is impostatziones tuas abarrant intatas.",
     "lines": "lìnias",
     "liveOutput": "Essida in tempus reale",
+    "search": "Filtra lìnias…",
     "showDetails": "Ammustra is detàllios",
+    "showFile": "Mustra file",
+    "steps": "Passos",
     "stepsComplete": "{done} passos cumpletados de {total}",
     "title": "Cunfigurende OpenAmer",
-    "titleUpdate": "Agiornende OpenAmer"
+    "titleUpdate": "Agiornende OpenAmer",
+    "wrap": "Adobbi"
   },
   "stages": {
     "bootstrap-marker": "Sinnalende s'installatzione comente cumpletada",

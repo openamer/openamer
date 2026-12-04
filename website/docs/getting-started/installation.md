@@ -15,7 +15,20 @@ platform-gated features are supported), see **[Platform Support](./platform-supp
 
 ## Quick Install
 ### With the OpenAmer Desktop installer on macOS or Windows (recommended)
-To easily install the command-line and desktop applications, [download the OpenAmer Setup for Windows](https://github.com/openamer-max/desktop/releases/latest/download/OpenAmer-Setup.exe) and run it.
+To easily install the command-line and desktop applications, [download the OpenAmer Setup for Windows](https://github.com/openamer/openamer/releases/latest/download/OpenAmer-Setup.exe) and run it.
+
+:::warning Windows: "Windows protected your PC"
+The installer is not code-signed yet, so the first run shows a SmartScreen
+prompt. That is expected — click **More info → Run anyway**. To confirm the
+file arrived intact, compare its SHA-256 against `SHA256SUMS.txt` on the
+[releases page](https://github.com/openamer/openamer/releases):
+
+```powershell
+Get-FileHash .\OpenAmer-Setup.exe -Algorithm SHA256
+```
+
+If the hash differs, delete the file and download it again.
+:::
 
 ### Without OpenAmer Desktop:
 For a command-line only install without OpenAmer Desktop, run:

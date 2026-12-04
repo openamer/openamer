@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Annuleren",
+    "copy": "Kopiëren",
     "done": "Gereed",
+    "elapsed": "Verstreken",
+    "follow": "Volgen",
     "hideDetails": "Details verbergen",
     "lead": "Eenmalige installatie: OpenAmer downloadt wat nodig is en configureert deze computer. Bij volgende keren opstarten wordt dit allemaal overgeslagen.",
     "leadUpdate": "OpenAmer vervangt de vorige versie. Je sessies, geheugen en instellingen blijven ongewijzigd.",
     "lines": "regels",
     "liveOutput": "Live-uitvoer",
+    "search": "Regels filteren…",
     "showDetails": "Details tonen",
+    "showFile": "Bestand tonen",
+    "steps": "Stappen",
     "stepsComplete": "{done} van {total} stappen voltooid",
     "title": "OpenAmer installeren",
-    "titleUpdate": "OpenAmer bijwerken"
+    "titleUpdate": "OpenAmer bijwerken",
+    "wrap": "Terugloop"
   },
   "stages": {
     "bootstrap-marker": "Installatie als voltooid markeren",

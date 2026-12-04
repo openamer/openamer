@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Rhoxisa",
+    "copy": "Kopa",
     "done": "Ilungile",
+    "elapsed": "Kudlulile",
+    "follow": "Landela",
     "hideDetails": "Fihla iinkcukacha",
     "lead": "Useto lwexesha elinye: i-OpenAmer ikhuphela oko ikufunayo kwaye iqwalasela lo matshini. Xa iphinda ivulwa, iyakutsiba konke oku.",
     "leadUpdate": "I-OpenAmer ithatha indawo yenguqulelo yangaphambili. Iiseshoni zakho, inkumbulo neesetingi azichatshazelwa.",
     "lines": "imigca",
     "liveOutput": "Imveliso ephilayo",
+    "search": "Hluza imigca…",
     "showDetails": "Bonisa iinkcukacha",
+    "showFile": "Bonisa ifayile",
+    "steps": "Amanyathelo",
     "stepsComplete": "Kugqitywe amanyathelo ayi-{done} kwangama-{total}",
     "title": "Kusetwa i-OpenAmer",
-    "titleUpdate": "Kuhlaziywa i-OpenAmer"
+    "titleUpdate": "Kuhlaziywa i-OpenAmer",
+    "wrap": "Songa"
   },
   "stages": {
     "bootstrap-marker": "Kuphawulwa ukuba ufakelo lugqityiwe",

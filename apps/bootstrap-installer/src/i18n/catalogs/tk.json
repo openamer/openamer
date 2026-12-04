@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Ýatyr",
+    "copy": "Göçür",
     "done": "Taýýar",
+    "elapsed": "Geçen wagt",
+    "follow": "Yzarla",
     "hideDetails": "Jikme-jiklikleri gizle",
     "lead": "Bir gezeklik gurnama: OpenAmer zerur zatlaryny göçürip alýar we bu kompýuteri sazlaýar. Soňky açylyşlarda bularyň hiç biri gaýtalanmaz.",
     "leadUpdate": "OpenAmer öňki wersiýany çalyşýar. Seanslaryňyz, ýadyňyz we sazlamalaryňyz üýtgemez.",
     "lines": "setir",
     "liveOutput": "Göni çykyş",
+    "search": "Setirleri süz…",
     "showDetails": "Jikme-jiklikleri görkez",
+    "showFile": "Faýly görkez",
+    "steps": "Ädimler",
     "stepsComplete": "{done} / {total} ädim tamamlandy",
     "title": "OpenAmer gurnalýar",
-    "titleUpdate": "OpenAmer täzelenýär"
+    "titleUpdate": "OpenAmer täzelenýär",
+    "wrap": "Sargy"
   },
   "stages": {
     "bootstrap-marker": "Gurnama tamamlandy diýlip bellenýär",

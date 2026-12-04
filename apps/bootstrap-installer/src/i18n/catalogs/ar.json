@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "إلغاء",
+    "copy": "نسخ",
     "done": "جاهز",
+    "elapsed": "الوقت المنقضي",
+    "follow": "تتبع",
     "hideDetails": "إخفاء التفاصيل",
     "lead": "إعداد لمرة واحدة: ينزّل OpenAmer ما يحتاجه ويهيئ هذا الجهاز. لن تتكرر هذه الخطوات عند تشغيله لاحقاً.",
     "leadUpdate": "يستبدل OpenAmer الإصدار السابق. تبقى جلساتك وذاكرتك وإعداداتك دون تغيير.",
     "lines": "أسطر",
     "liveOutput": "المخرجات المباشرة",
+    "search": "تصفية الأسطر…",
     "showDetails": "عرض التفاصيل",
+    "showFile": "إظهار الملف",
+    "steps": "الخطوات",
     "stepsComplete": "اكتملت {done} من {total} خطوة",
     "title": "جارٍ إعداد OpenAmer",
-    "titleUpdate": "جارٍ تحديث OpenAmer"
+    "titleUpdate": "جارٍ تحديث OpenAmer",
+    "wrap": "التفاف"
   },
   "stages": {
     "bootstrap-marker": "تعيين التثبيت كمكتمل",

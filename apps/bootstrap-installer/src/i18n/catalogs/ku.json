@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Betal bike",
+    "copy": "Kopî bike",
     "done": "Amade",
+    "elapsed": "Derbasbûyî",
+    "follow": "Şopîne",
     "hideDetails": "Hûrguliyan veşêre",
     "lead": "Sazkirina yekcarî: OpenAmer tiştên pêwîst dadixe û vê makîneyê saz dike. Di vekirinên paşîn de van hemûyan derbas dike.",
     "leadUpdate": "OpenAmer guhertoya berê diguherîne. Danişîn, bîr û mîhengên te nayên destlêdan.",
     "lines": "rêz",
     "liveOutput": "Derana zindî",
+    "search": "Rêzan fîlter bike…",
     "showDetails": "Hûrguliyan nîşan bide",
+    "showFile": "Pelê nîşan bide",
+    "steps": "Gav",
     "stepsComplete": "{done} ji {total} gavan qediyan",
     "title": "OpenAmer tê sazkirin",
-    "titleUpdate": "OpenAmer tê nûkirin"
+    "titleUpdate": "OpenAmer tê nûkirin",
+    "wrap": "Pêçan"
   },
   "stages": {
     "bootstrap-marker": "Sazkirin wek qediyayî tê nîşankirin",

@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Khansela",
+    "copy": "Kopa",
     "done": "Sekulungile",
+    "elapsed": "Kudlulile",
+    "follow": "Landzela",
     "hideDetails": "Fihla imininingwane",
     "lead": "Kusetha kwenteka kanye: OpenAmer ilanda lokudzingako futsi ilungisa lomshini. Nawuyivula kamuva, konkhe loku kuyeqiwa.",
     "leadUpdate": "OpenAmer ifaka esikhundleni senguculo yangaphambilini. Tikhatsi takho tekusebenta, inkhumbulo netilungiselelo akutsintfwa.",
     "lines": "imigca",
     "liveOutput": "Lokukhishwako nyalo",
+    "search": "Hlunga imigca…",
     "showDetails": "Khombisa imininingwane",
+    "showFile": "Khombisa ifayela",
+    "steps": "Tinyatfo",
     "stepsComplete": "Kuphele tinyatselo letingu-{done} kuletingu-{total}",
     "title": "Kusethwa OpenAmer",
-    "titleUpdate": "Kubuyeketwa OpenAmer"
+    "titleUpdate": "Kubuyeketwa OpenAmer",
+    "wrap": "Sonta"
   },
   "stages": {
     "bootstrap-marker": "Kumakwa kutsi kufaka kuphelile",

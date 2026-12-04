@@ -222,7 +222,13 @@ def score_answer_gpt(question, expected):
             headers={
                 "Content-Type": "application/json",
                 "Authorization": f"Bearer {api_key}" if api_key else "",
-                "HTTP-Referer": "https://openamer.github.io",
+                # OpenRouter identifies an app by HTTP-Referer. This used to send
+                # https://openamer.github.io, which is not our identity, so the
+                # benchmark's tokens landed on a different app page.
+                "HTTP-Referer": "https://github.com/openamer/openamer",
+                "X-OpenRouter-Title": "OpenAmer Agent",
+                "X-Title": "OpenAmer Agent",
+                "X-OpenRouter-Categories": "cloud-agent,programming-app",
             }
         )
         resp = json.loads(urllib.request.urlopen(req, timeout=30).read())

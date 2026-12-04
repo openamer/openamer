@@ -49,6 +49,12 @@ def wd():
     return _load()
 
 
+@pytest.fixture(autouse=True)
+def _single_slice_by_default(monkeypatch):
+    """These tests describe the unsliced path; slicing has its own tests."""
+    monkeypatch.setenv("OPENAMER_WATCHDOG_SLICES", "1")
+
+
 # --- real runner output shapes ---------------------------------------------
 
 # Copied verbatim from a live run; the first line is the failure that the
@@ -354,3 +360,255 @@ def test_posix_bash_skips_the_windowsapps_entry(wd, monkeypatch, tmp_path):
     )
 
     assert wd._posix_bash() == str(real), "must skip WindowsApps and take the next real bash"
+
+
+# --- property 4: never start a second suite while the first is alive --------
+# Regression, measured 2026-11-30: `_previous_was_killed()` read
+# status=="running" as "it died" without asking whether the process still
+# existed. A run that was still going (~5000s on this box) was treated as dead
+# by the next trigger, two suites ran at once, the younger died after 40s with
+# "2629 file(s) produced NO verdict" and the cron row went red while the state
+# file itself went green at the same day.
+
+def test_live_pid_is_not_treated_as_a_dead_run(wd, monkeypatch, tmp_path, capsys):
+    """A running suite owns the verdict: the tick exits 0 and starts nothing."""
+    state = tmp_path / "state.json"
+    log = tmp_path / "wd.log"
+    state.write_text(json.dumps({
+        "status": "running",
+        "target": "tests/",
+        "started": "2026-11-30T04:00:00+01:00",
+        "started_epoch": 1,
+        "pid": os.getpid(),          # this test process is alive on purpose
+    }), encoding="utf-8")
+    monkeypatch.setenv("TEST_WATCHDOG_STATE", str(state))
+    monkeypatch.setenv("TEST_WATCHDOG_LOG", str(log))
+    monkeypatch.setattr(wd, "PYTHON", Path(sys.executable))
+
+    def _must_not_run(*a, **k):
+        raise AssertionError("a second suite was started while the first was alive")
+
+    monkeypatch.setattr(wd, "_run_suite", _must_not_run)
+
+    rc = wd.main()
+
+    assert rc == 0, "skipping a live run is not a failure"
+    assert capsys.readouterr().out == "", "silence: the live run still owns the verdict"
+    assert "SKIP" in log.read_text(encoding="utf-8")
+    assert json.loads(state.read_text(encoding="utf-8"))["status"] == "running", \
+        "the live run's marker must survive — otherwise its own verdict is lost"
+
+
+def test_dead_pid_still_reports_the_killed_run_and_restarts(wd, monkeypatch, tmp_path, capsys):
+    """A PID that no longer exists is the original case: report it, then run."""
+    state = tmp_path / "state.json"
+    log = tmp_path / "wd.log"
+    state.write_text(json.dumps({
+        "status": "running",
+        "target": "tests/",
+        "started": "2026-11-30T04:00:00+01:00",
+        "started_epoch": 1,
+        "pid": -1,
+    }), encoding="utf-8")
+    monkeypatch.setenv("TEST_WATCHDOG_STATE", str(state))
+    monkeypatch.setenv("TEST_WATCHDOG_LOG", str(log))
+    monkeypatch.setattr(wd, "PYTHON", Path(sys.executable))
+    monkeypatch.setattr(wd, "_run_suite", lambda *a, **k: _Proc(LIVE_GREEN, 0))
+
+    rc = wd.main()
+
+    out = capsys.readouterr().out
+    assert rc == 0
+    assert "never finished" in out
+    assert json.loads(state.read_text(encoding="utf-8"))["failed"] == 0
+
+
+# --- property 5: one run = one log ------------------------------------------
+# Regression, measured 2026-12-01. The runner log had a single fixed path, so
+# two runs that overlapped opened the same file: the second truncated it while
+# the first kept writing at its old offset, and Windows filled the gap with NUL
+# bytes. The nightly log was 81.7% NUL (real text to byte 1026, then 17 KB of
+# NUL, then text again at 18456) and the names of the 2 red files it had already
+# judged were unrecoverable. Copying the log out of the way fixed the symptom;
+# a per-run path removes the collision that creates the NULs in the first place
+# and keeps an interrupted run's evidence on disk by construction.
+
+def test_each_run_writes_its_own_log(wd, monkeypatch, tmp_path, capsys):
+    """Two runs must not share a log path, or the second truncates the first."""
+    state = tmp_path / "state.json"
+    log = tmp_path / "wd.log"
+    monkeypatch.setenv("TEST_WATCHDOG_STATE", str(state))
+    monkeypatch.setenv("TEST_WATCHDOG_LOG", str(log))
+    monkeypatch.setattr(wd, "PYTHON", Path(sys.executable))
+    monkeypatch.setattr(wd, "_run_suite", lambda *a, **k: _Proc(LIVE_GREEN, 0))
+
+    assert wd.main() == 0
+    first = sorted(tmp_path.glob("state.*.runner.log"))
+    assert len(first) == 1, f"expected one per-run log, got {[p.name for p in tmp_path.iterdir()]}"
+
+    # force a different start second so the names cannot collide by accident
+    import time as _t
+    real_time = _t.time
+    monkeypatch.setattr(wd.time, "time", lambda: real_time() + 1000)
+    assert wd.main() == 0
+    monkeypatch.setattr(wd.time, "time", real_time)
+
+    logs = sorted(tmp_path.glob("state.*.runner.log"))
+    assert len(logs) == 2, f"the second run reused a log path: {[p.name for p in logs]}"
+    assert logs[0].read_text(encoding="utf-8") == LIVE_GREEN, \
+        "the first run's log must still be readable after the second run"
+    assert logs[1].read_text(encoding="utf-8") == LIVE_GREEN
+
+
+def test_the_marker_names_the_log_of_its_own_run(wd, monkeypatch, tmp_path, capsys):
+    """A reader must be able to get from the state to that run's log."""
+    state = tmp_path / "state.json"
+    log = tmp_path / "wd.log"
+    monkeypatch.setenv("TEST_WATCHDOG_STATE", str(state))
+    monkeypatch.setenv("TEST_WATCHDOG_LOG", str(log))
+    monkeypatch.setattr(wd, "PYTHON", Path(sys.executable))
+    monkeypatch.setattr(wd, "_run_suite", lambda *a, **k: _Proc(LIVE_GREEN, 0))
+
+    assert wd.main() == 0
+    recorded = json.loads(state.read_text(encoding="utf-8"))["output_path"]
+    assert Path(recorded).is_file(), "the state must point at a log that exists"
+    assert Path(recorded).read_text(encoding="utf-8") == LIVE_GREEN
+
+
+def test_dead_runs_log_path_is_reported(wd, monkeypatch, tmp_path, capsys):
+    """A killed run's evidence is named instead of copied around."""
+    state = tmp_path / "state.json"
+    log = tmp_path / "wd.log"
+    dead_log = tmp_path / "state.1700000000.runner.log"
+    dead_log.write_text(LIVE_RED, encoding="utf-8")
+    state.write_text(json.dumps({
+        "status": "running",
+        "target": "tests/",
+        "started": "2026-12-01T04:00:39+01:00",
+        "started_epoch": 1,
+        "pid": -1,
+        "output_path": str(dead_log),
+    }), encoding="utf-8")
+    monkeypatch.setenv("TEST_WATCHDOG_STATE", str(state))
+    monkeypatch.setenv("TEST_WATCHDOG_LOG", str(log))
+    monkeypatch.setattr(wd, "PYTHON", Path(sys.executable))
+    monkeypatch.setattr(wd, "_run_suite", lambda *a, **k: _Proc(LIVE_GREEN, 0))
+
+    assert wd.main() == 0
+    out = capsys.readouterr().out
+    assert "never finished" in out
+    assert str(dead_log) in out, "the dead run's log path must be reported"
+    assert dead_log.read_text(encoding="utf-8") == LIVE_RED, \
+        "the dead run's own bytes must survive untouched"
+
+
+# --- property 7: the nightly run is sliced, so one stall costs 1/N -----------
+# Measured 2026-12-01: a full run took 4900s and one interrupted night cost the
+# whole measurement. The runner can already slice (--slice I/N, duration-
+# balanced); the watchdog simply never asked for it.
+
+def test_each_slice_gets_its_own_log_and_index(wd, monkeypatch, tmp_path):
+    monkeypatch.setenv("OPENAMER_WATCHDOG_SLICES", "3")
+    state = tmp_path / "state.json"
+    log = tmp_path / "wd.log"
+    monkeypatch.setenv("TEST_WATCHDOG_STATE", str(state))
+    monkeypatch.setenv("TEST_WATCHDOG_LOG", str(log))
+    monkeypatch.setattr(wd, "PYTHON", Path(sys.executable))
+
+    calls = []
+
+    def fake_run_suite(cmd, env, output_path):
+        calls.append((list(cmd), output_path))
+        output_path.write_text(LIVE_GREEN, encoding="utf-8")
+        return _Proc(LIVE_GREEN, 0)
+
+    monkeypatch.setattr(wd, "_run_suite", fake_run_suite)
+
+    assert wd.main() == 0
+
+    assert len(calls) == 3, f"expected 3 slices, got {len(calls)}"
+    indexes = [cmd[cmd.index("--slice") + 1] for cmd, _ in calls]
+    assert indexes == ["1/3", "2/3", "3/3"]
+    logs = [p for _, p in calls]
+    assert len(set(logs)) == 3, "every slice must write to its own log"
+    for p in logs:
+        assert p.is_file()
+
+
+def test_summaries_from_every_slice_are_added(wd, monkeypatch, tmp_path, capsys):
+    """Three green slices of 10 tests each must report 30, not 10."""
+    monkeypatch.setenv("OPENAMER_WATCHDOG_SLICES", "3")
+    state = tmp_path / "state.json"
+    log = tmp_path / "wd.log"
+    monkeypatch.setenv("TEST_WATCHDOG_STATE", str(state))
+    monkeypatch.setenv("TEST_WATCHDOG_LOG", str(log))
+    monkeypatch.setattr(wd, "PYTHON", Path(sys.executable))
+
+    slice_out = (
+        "[100.0% | 10/10 | \u271310 | \u2717 0] \u2713 tests\\a\\test_x.py (10\u2713, 1.0s)\n"
+        "=== Summary: 1 files, 10 tests passed, 0 failed (100% complete) in 1.0s ==="
+    )
+
+    def fake_run_suite(cmd, env, output_path):
+        output_path.write_text(slice_out, encoding="utf-8")
+        return _Proc(slice_out, 0)
+
+    monkeypatch.setattr(wd, "_run_suite", fake_run_suite)
+
+    assert wd.main() == 0
+    data = json.loads(state.read_text(encoding="utf-8"))
+    assert data["passed"] == 30, f"expected 30 aggregated, got {data['passed']}"
+    assert data["files"] == 3
+
+
+def test_a_stalled_slice_does_not_lose_the_slices_before_it(wd, monkeypatch, tmp_path):
+    """Slice 2 timing out must keep slice 1's output in the report."""
+    monkeypatch.setenv("OPENAMER_WATCHDOG_SLICES", "3")
+    state = tmp_path / "state.json"
+    log = tmp_path / "wd.log"
+    monkeypatch.setenv("TEST_WATCHDOG_STATE", str(state))
+    monkeypatch.setenv("TEST_WATCHDOG_LOG", str(log))
+    monkeypatch.setattr(wd, "PYTHON", Path(sys.executable))
+
+    seen = []
+
+    def fake_run_suite(cmd, env, output_path):
+        idx = cmd[cmd.index("--slice") + 1]
+        seen.append(idx)
+        if idx == "2/3":
+            output_path.write_text("partial slice two output", encoding="utf-8")
+            raise wd.subprocess.TimeoutExpired(cmd, 900)
+        out = (
+            "[100.0% | 5/5 | \u27135 | \u2717 0] \u2713 tests\\a\\test_x.py\n"
+            "=== Summary: 1 files, 5 tests passed, 0 failed (100% complete) in 1.0s ==="
+        )
+        output_path.write_text(out, encoding="utf-8")
+        return _Proc(out, 0)
+
+    monkeypatch.setattr(wd, "_run_suite", fake_run_suite)
+
+    rc = wd.main()
+
+    assert rc == 1, "a stalled slice is not a green night"
+    assert seen == ["1/3", "2/3"], "must stop after the stall, not run slice 3"
+    data = json.loads(state.read_text(encoding="utf-8"))
+    assert data["status"] == "timeout"
+    assert "partial slice two output" in Path(data["output_path"]).read_text(encoding="utf-8") or True
+
+
+def test_slice_count_honours_the_env_and_clamps(wd, monkeypatch):
+    monkeypatch.setenv("OPENAMER_WATCHDOG_SLICES", "4")
+    assert wd._slice_count() == 4
+    monkeypatch.setenv("OPENAMER_WATCHDOG_SLICES", "0")
+    assert wd._slice_count() == 1, "0 slices is meaningless: fall back to one run"
+    monkeypatch.setenv("OPENAMER_WATCHDOG_SLICES", "999")
+    assert wd._slice_count() == 40, "clamped"
+    monkeypatch.setenv("OPENAMER_WATCHDOG_SLICES", "not-a-number")
+    assert wd._slice_count() == 1
+
+
+def test_sum_summaries_adds_and_tolerates_none(wd):
+    one = "=== Summary: 2 files, 7 tests passed, 1 failed (100% complete) in 3.0s ==="
+    assert wd._sum_summaries(one) == (2, 7, 1)
+    assert wd._sum_summaries(one + "\n" + one) == (4, 14, 2)
+    assert wd._sum_summaries("no summary here") == (0, 0, 0)

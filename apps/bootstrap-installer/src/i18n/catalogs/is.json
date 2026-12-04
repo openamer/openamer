@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Hætta við",
+    "copy": "Afrita",
     "done": "Klar",
+    "elapsed": "Liðinn tími",
+    "follow": "Fylgja",
     "hideDetails": "Fela upplýsingar",
     "lead": "Ein-kröftu uppsetning: OpenAmer hleður það sem þarf og stillir þessa vél. Síðari ræsingu sleppur allt þessu.",
     "leadUpdate": "OpenAmer er að skipta út fyrri útgáfu. Sýningar, minnis og stillingar eru óbreyttar.",
     "lines": "línur",
     "liveOutput": "Lífandi úttak",
+    "search": "Sía línur…",
     "showDetails": "Sýna upplýsingar",
+    "showFile": "Sýna skrá",
+    "steps": "Skref",
     "stepsComplete": "{done} af {total} skrefum lokið",
     "title": "Stilla upp OpenAmer",
-    "titleUpdate": "Uppfæra OpenAmer"
+    "titleUpdate": "Uppfæra OpenAmer",
+    "wrap": "Vefja"
   },
   "stages": {
     "bootstrap-marker": "Merki um lokun setningar",

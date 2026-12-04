@@ -64,26 +64,13 @@ jobs:
           path: website/static/api/skills-index.json
           retention-days: 7
 
-  # Re-trigger the docs deploy so the refreshed index lands on the live site.
-  # The deploy itself is owned by deploy-site.yml (which crawls and deploys
-  # everything in one pipeline); we just kick it on a schedule.
-  trigger-deploy:
-    needs: build-index
-    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    environment: trusted-automation
-    steps:
-      # Same reason as above: `uses: ./...` needs the repo in the workspace.
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+# The docs deploy is triggered by deploy-site.yml's `workflow_run` listener on
+# this workflow -- not from inside it. An in-workflow `gh workflow run` died on
+# HTTP 403 (installation rate limit); `workflow_run` replaced it.
+#
+# Nothing may be added below this line at any indentation that belongs to
+# `steps:`. A stray step sitting after a comment silently continues
+# `build-index.steps`, and repeating a step `id:` there makes GitHub refuse the
+# entire file instead of failing a step: run 46201401699 on main (2026-11-28)
+# reported `completed` in the same second it was created, with zero jobs.
 
-      - name: Get GitHub App token
-        id: app-token
-        uses: ./.github/actions/get-app-token
-        with:
-          client-id: ${{ vars.APP_CLIENT_ID }}
-          private-key: ${{ secrets.APP_PRIVATE_KEY }}
-      - name: Trigger Deploy Site workflow
-        env:
-          GH_TOKEN: ${{ steps.app-token.outputs.token }}
-        run: gh workflow run deploy-site.yml --repo ${{ github.repository }} -f skills_index_run_id=${{ github.run_id }}

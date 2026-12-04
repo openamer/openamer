@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Otkaži",
+    "copy": "Dèan lethbhreac",
     "done": "Spreman",
+    "elapsed": "Seachad",
+    "follow": "Lean",
     "hideDetails": "Sakrij detalje",
     "lead": "Jednokratna instalacija: OpenAmer preuzima ono što mu je potrebno i konfiguriše ovu mašinu. Kasniji pokretanja preskaču sve to.",
     "leadUpdate": "OpenAmer zamenjuje prethodnu verziju. Vaše sesije, memorija i podešavanja ostaju netaknuti.",
     "lines": "linija",
     "liveOutput": "Izlaz u realnom vremenu",
+    "search": "Criathraich loidhnichean…",
     "showDetails": "Prikaži detalje",
+    "showFile": "Seall am faidhle",
+    "steps": "Ceumannan",
     "stepsComplete": "{done} od {total} koraka završeno",
     "title": "Instalacija OpenAmer",
-    "titleUpdate": "Ažuriranje OpenAmer"
+    "titleUpdate": "Ažuriranje OpenAmer",
+    "wrap": "Pasg"
   },
   "stages": {
     "bootstrap-marker": "Označavanje instalacije kao završene",

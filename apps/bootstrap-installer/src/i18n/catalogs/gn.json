@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Cancelar",
+    "copy": "Kopia",
     "done": "Listo",
+    "elapsed": "Ohasava'ekue",
+    "follow": "Eipyru",
     "hideDetails": "Ocultar detalles",
     "lead": "Configuración única: OpenAmer está descargando o que necesita e configurando esta máquina. As seguintes execucións saltaranse isto.",
     "leadUpdate": "OpenAmer está substituindo a versión anterior. As túas sesións, memoria e axustes permanecen intactos.",
     "lines": "liñas",
     "liveOutput": "Saída en directo",
+    "search": "Emboguaha línea…",
     "showDetails": "Mostrar detalles",
+    "showFile": "Ehechauka marandurenda",
+    "steps": "Paso",
     "stepsComplete": "{done} de {total} pasos completados",
     "title": "Configurando OpenAmer",
-    "titleUpdate": "Actualizando OpenAmer"
+    "titleUpdate": "Actualizando OpenAmer",
+    "wrap": "Mbojere"
   },
   "stages": {
     "bootstrap-marker": "Marcando instalación como completa",

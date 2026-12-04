@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Ghairi",
+    "copy": "Nakili",
     "done": "Tayari",
+    "elapsed": "Muda uliopita",
+    "follow": "Fuata",
     "hideDetails": "Ficha maelezo",
     "lead": "Usanidi wa mara moja: OpenAmer inapakua inachohitaji na kusanidi kompyuta hii. Ukizindua baadaye, hatua hizi zote zitarukwa.",
     "leadUpdate": "OpenAmer inachukua nafasi ya toleo la awali. Vipindi, kumbukumbu na mipangilio yako havitabadilishwa.",
     "lines": "mistari",
     "liveOutput": "Matokeo ya moja kwa moja",
+    "search": "Chuja mistari…",
     "showDetails": "Onyesha maelezo",
+    "showFile": "Onyesha faili",
+    "steps": "Hatua",
     "stepsComplete": "Hatua {done} kati ya {total} zimekamilika",
     "title": "Inasanidi OpenAmer",
-    "titleUpdate": "Inasasisha OpenAmer"
+    "titleUpdate": "Inasasisha OpenAmer",
+    "wrap": "Zungusha"
   },
   "stages": {
     "bootstrap-marker": "Inaweka alama kuwa usakinishaji umekamilika",

@@ -142,11 +142,38 @@ DEFAULT_TARGET = "tests/"
 # with 3 workers, i.e. ~5000s for a healthy run — the old flat 3000s timeout
 # reported that healthy run as a failure. Progress, not wall-clock, decides.
 STALL_TIMEOUT_S = 900     # no new output for 15 min => genuinely stuck
+# Per-file cap handed to the runner (OPENAMER_TEST_FILE_TIMEOUT). The runner's
+# own default is 600s, which is enough for test *logic* but not for the
+# isolation plugin's per-test interpreter startup: tests/test_openamer_state.py
+# collects ~480 tests and needs >600s just to boot 480 processes. Measured
+# 2026-11-29: a 4620s nightly SIGKILL'd five healthy files at exactly 600s
+# (test_openamer_state.py was at 77% and still going) and reported them as
+# "produced NO verdict" -- a red sensor that measured nothing. 1200s still
+# bounds a genuinely hung file.
+FILE_TIMEOUT_S = 1200
 TIMEOUT_S = 14400         # absolute ceiling (4h) -- safety net, not the mechanism
 LAST_TIMEOUT_REASON = ""  # why the last run was killed, for the alert text
 SUMMARY_RE = re.compile(
     r"Summary:\s*(\d+)\s*files,\s*(\d+)\s*tests passed,\s*(\d+)\s*failed"
 )
+
+
+def _slice_count() -> int:
+    """How many slices the run is split into (1 disables slicing)."""
+    try:
+        n = int(os.environ.get("OPENAMER_WATCHDOG_SLICES", "12"))
+    except ValueError:
+        return 1
+    return max(1, min(n, 40))
+
+
+def _sum_summaries(out):
+    f = p = x = 0
+    for m in SUMMARY_RE.finditer(out):
+        f += int(m.group(1)); p += int(m.group(2)); x += int(m.group(3))
+    return f, p, x
+
+
 # The runner marks a failing file as "✗ tests\path\file.py"; the same glyph also
 # appears as the running counter ("✗ 2]"), so match the path explicitly.
 FAILING_FILE_RE = re.compile(r"✗\s+(tests[\\/][^\s(]+\.py)")
@@ -228,7 +255,8 @@ def _run_suite(command: list[str], env: dict, output_path: Path):
     output_path.parent.mkdir(parents=True, exist_ok=True)
     with output_path.open("w", encoding="utf-8") as output:
         proc = subprocess.Popen(command, cwd=str(REPO), env=env, stdout=output,
-                                stderr=subprocess.STDOUT, start_new_session=True)
+                                stderr=subprocess.STDOUT, start_new_session=True,
+                                stdin=subprocess.DEVNULL)
         hard_deadline = time.time() + TIMEOUT_S
         last_size = -1
         last_progress = time.time()
@@ -264,7 +292,25 @@ def _run_suite(command: list[str], env: dict, output_path: Path):
                                        output_path.read_text(encoding="utf-8"), "")
 
 
-def _announce_run(state_path: Path, target: str) -> None:
+def _run_sliced(target, env, log_dir, stem, slices):
+    """Run the suite as N duration-balanced slices, one log each."""
+    chunks, worst = [], 0
+    for i in range(1, slices + 1):
+        p = log_dir / f"{stem}.slice{i:02d}of{slices:02d}.log"
+        cmd = [BASH, str(RUNNER), target, "-q", "--slice", f"{i}/{slices}"]
+        try:
+            proc = _run_suite(cmd, env, p)
+        except subprocess.TimeoutExpired:
+            part = p.read_text(encoding="utf-8") if p.is_file() else ""
+            chunks.append(part)
+            return subprocess.CompletedProcess(cmd, 124, "".join(chunks), ""), True
+        chunks.append(proc.stdout or "")
+        if proc.returncode != 0:
+            worst = proc.returncode
+    return subprocess.CompletedProcess([], worst, "".join(chunks), ""), False
+
+
+def _announce_run(state_path: Path, target: str, output_path: Path) -> None:
     """Write an in-flight marker before the suite starts.
 
     A full run takes over an hour here. If the process is killed from outside
@@ -272,6 +318,9 @@ def _announce_run(state_path: Path, target: str) -> None:
     end — and a cron row with no verdict is indistinguishable from "never ran".
     The marker makes the death visible: it stays behind with status "running"
     and a start timestamp, so the next tick can report it.
+
+    It also records ``output_path``: since each run writes its own log file, the
+    marker is the only place that says which log belongs to this run.
     """
     state_path.parent.mkdir(parents=True, exist_ok=True)
     state_path.write_text(json.dumps({
@@ -280,7 +329,28 @@ def _announce_run(state_path: Path, target: str) -> None:
         "started": datetime.now().astimezone().isoformat(timespec="seconds"),
         "started_epoch": int(time.time()),
         "pid": os.getpid(),
+        "output_path": str(output_path),
     }, indent=1), encoding="utf-8")
+
+
+def _pid_alive(pid) -> bool:
+    """Does this PID still name a live process?
+
+    ``psutil.pid_exists()`` is the only probe that is correct on both platforms.
+    ``os.kill(pid, 0)`` is *not* a no-op on Windows: CPython maps any signal
+    other than CTRL_C_EVENT/CTRL_BREAK_EVENT to TerminateProcess, so that
+    "check" would kill the run it is asking about (bpo-14484). psutil does the
+    OpenProcess/GetExitCodeProcess dance there and a real signal-0 probe on
+    POSIX, which also keeps scripts/check-windows-footguns.py satisfied.
+    """
+    try:
+        pid = int(pid)
+    except (TypeError, ValueError):
+        return False
+    if pid <= 0:
+        return False
+    import psutil
+    return psutil.pid_exists(pid)
 
 
 def _previous_was_killed(state_path: Path) -> dict:
@@ -326,9 +396,54 @@ def _install_kill_handlers(state_path: Path, log_path: Path, target: str,
             pass
 
 
+def _lower_own_priority() -> str:
+    """Drop this process (and every child) to a low CPU priority class.
+
+    Inherited by children on both platforms, so one call here covers bash, the
+    canonical runner and every per-file pytest subprocess beneath them. Done on
+    our own process rather than per child: the watchdog spawns from a single
+    thread but the runner it starts is multi-threaded, and ``preexec_fn`` is
+    unsafe with threads -- inheritance needs no such trick.
+
+    Never raises: a scheduling nicety must not turn a green suite into an alert.
+    """
+    if os.environ.get("OPENAMER_TEST_LOW_PRIORITY", "1").strip() == "0":
+        return "normal (OPENAMER_TEST_LOW_PRIORITY=0)"
+    try:
+        if os.name == "nt":
+            import ctypes
+            from ctypes import wintypes
+
+            BELOW_NORMAL_PRIORITY_CLASS = 0x00004000
+            kernel32 = ctypes.WinDLL("kernel32", use_last_error=True)
+            # Without explicit signatures ctypes truncates the pseudo-handle
+            # (-1) to 32 bits and SetPriorityClass fails with err=0 -- the
+            # documented shape of "it silently did nothing".
+            kernel32.GetCurrentProcess.restype = wintypes.HANDLE
+            kernel32.SetPriorityClass.argtypes = [wintypes.HANDLE, wintypes.DWORD]
+            kernel32.SetPriorityClass.restype = wintypes.BOOL
+            if kernel32.SetPriorityClass(kernel32.GetCurrentProcess(), BELOW_NORMAL_PRIORITY_CLASS):
+                return "below-normal (win32)"
+            return f"normal (SetPriorityClass failed, err={ctypes.get_last_error()})"
+        os.nice(10)
+        return f"nice+10 (now {os.nice(0)})"
+    except Exception as exc:  # pragma: no cover - platform dependent
+        return f"normal (could not lower priority: {exc})"
+
+
 def main() -> int:
     state_path = _env_override("STATE", STATE)
     log_path = _env_override("LOG", LOG)
+
+    # The nightly run must not make the machine unusable. Measured 2026-11-27:
+    # the 04:00 run held the CPU at 96-100% for ~65 minutes, so the desktop and
+    # the learning daemon were starved and the growth loop stayed paused the
+    # whole time. Lowering our own priority class makes the whole tree (bash ->
+    # runner -> pytest) lose every contest against interactive work while still
+    # using every free cycle. ``OPENAMER_TEST_LOW_PRIORITY=0`` opts out.
+    # Logged, never printed: this watchdog's contract is that empty stdout means
+    # "all green", so an informational line on stdout would look like an alert.
+    _log(log_path, f"SCHEDULING CLASS -> {_lower_own_priority()}")
 
     if not RUNNER.exists() or not PYTHON.exists():
         print("TEST-WATCHDOG: runner or venv python missing")
@@ -347,6 +462,15 @@ def main() -> int:
 
     # Report a run that died without a verdict — otherwise it is invisible.
     stale = _previous_was_killed(state_path)
+    if stale and _pid_alive(stale.get("pid")):
+        # A suite run is still going and it owns the verdict. Starting another
+        # one does not produce a second measurement, it produces two starved
+        # runs: measured 2026-11-30, the younger died in 40s with 2629 files
+        # and no verdict and turned a green night into a red cron row.
+        age = int(time.time()) - int(stale.get("started_epoch") or 0)
+        _log(log_path, f"SKIP: run pid={stale.get('pid')} still alive "
+                       f"(started {stale.get('started')}, {age}s ago) — it owns the verdict")
+        return 0
     if stale:
         age = int(time.time()) - int(stale.get("started_epoch") or 0)
         _log(log_path, f"PREVIOUS RUN DID NOT FINISH (target={stale.get('target')}, "
@@ -354,31 +478,53 @@ def main() -> int:
         print(f"TEST-WATCHDOG: the previous run never finished — it was killed "
               f"after {age}s with no verdict (target={stale.get('target')}, "
               f"pid={stale.get('pid')}). Starting a fresh run.")
+        # Each run writes its own log, so the dead run's evidence is still on
+        # disk under the path its own marker recorded — name it instead of
+        # copying anything around.
+        old_log = stale.get("output_path")
+        if old_log and Path(old_log).is_file():
+            print(f"  its log is at {old_log}")
 
     target = sys.argv[1] if len(sys.argv) > 1 else DEFAULT_TARGET
     env = dict(os.environ)
     env["OPENAMER_PYTHON"] = str(PYTHON)
+    # Raise the runner's per-file cap (see FILE_TIMEOUT_S). setdefault keeps an
+    # explicit operator override intact.
+    env.setdefault("OPENAMER_TEST_FILE_TIMEOUT", str(FILE_TIMEOUT_S))
     started = time.time()
-    output_path = state_path.with_suffix(".runner.log")
+    # One log per run. A single shared path meant two concurrent runs opened the
+    # same file: the second truncated it while the first kept writing at its old
+    # offset, and Windows filled the gap with NUL bytes. Measured 2026-12-01:
+    # the nightly log was 81.7% NUL and the names of the 2 red files in it were
+    # unrecoverable. A per-run name also means an interrupted run keeps its own
+    # evidence without anyone having to copy it out of the way first.
+    output_path = state_path.with_name(f"{state_path.stem}.{int(started)}.runner.log")
     timed_out = False
-    _announce_run(state_path, target)
+    _announce_run(state_path, target, output_path)
     _install_kill_handlers(state_path, log_path, target, started)
-    try:
-        proc = _run_suite([BASH, str(RUNNER), target, "-q"], env, output_path)
-    except subprocess.TimeoutExpired:
-        timed_out = True
-        proc = subprocess.CompletedProcess([], 124, output_path.read_text(encoding="utf-8"), "")
+    slices = _slice_count()
+    if slices > 1:
+        proc, timed_out = _run_sliced(target, env, output_path.parent,
+                                      output_path.stem, slices)
+    else:
+        try:
+            proc = _run_suite([BASH, str(RUNNER), target, "-q"], env, output_path)
+        except subprocess.TimeoutExpired:
+            timed_out = True
+            proc = subprocess.CompletedProcess([], 124, output_path.read_text(encoding="utf-8"), "")
 
     elapsed = int(time.time() - started)
     out = (proc.stdout or "") + (proc.stderr or "")
     # Also supports injected runners in tests; the real runner streams here.
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(out, encoding="utf-8")
-    m = SUMMARY_RE.search(out)
     no_verdict = _no_verdict_files(out)
     counts = {path: int(failed) for path, _passed, failed in FAILED_FILE_LINE_RE.findall(out)}
-    n_files, n_passed, n_failed = (int(g) for g in m.groups()) if m else (None, None, None)
-    status = ("timeout" if timed_out else "incomplete" if m is None or no_verdict
+    n_files, n_passed, n_failed = _sum_summaries(out)
+    have = (n_files + n_passed + n_failed) > 0
+    if not have:
+        n_files = n_passed = n_failed = None
+    status = ("timeout" if timed_out else "incomplete" if not have or no_verdict
               or "NO TESTS RAN" in out else "green" if n_failed == 0
               and proc.returncode == 0 else "red")
     state_path.parent.mkdir(parents=True, exist_ok=True)
@@ -396,7 +542,7 @@ def main() -> int:
         _log(log_path, f"TIMEOUT: {reason} (target={target}, elapsed={elapsed}s)")
         print(f"TEST-WATCHDOG: suite aborted — {reason} "
               f"(after {elapsed}s; partial output in {output_path})")
-    elif m is None:
+    elif not have:
         _log(log_path, f"NO SUMMARY rc={proc.returncode} in {elapsed}s")
         print("TEST-WATCHDOG: could not read a summary from the runner output")
     elif status == "incomplete" or (n_failed == 0 and proc.returncode != 0):

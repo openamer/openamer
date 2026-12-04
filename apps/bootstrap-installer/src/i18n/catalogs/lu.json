@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Leka",
+    "copy": "Kopia",
     "done": "Byatekane",
+    "elapsed": "Yapite",
+    "follow": "Landa",
     "hideDetails": "Fya bishinte",
     "lead": "Kutekanya kwa mususa umo: OpenAmer ibuusha bintu byayifwaninwa ne itekanya kino kyuma. Pa kutendeka kunyima, bino byonso tabipitululwa.",
     "leadUpdate": "OpenAmer itenteka lupeta lupya pa kyaba kya lwa kala. Miyukilu yobe, bivulukilu ne matekanyino tabikumbibwa.",
     "lines": "milongo",
     "liveOutput": "Bifumamo bya pano pene",
+    "search": "Filitre maloba…",
     "showDetails": "Leja bishinte",
+    "showFile": "Ke ba fayilu",
+    "steps": "Bikondo",
     "stepsComplete": "Bitupa {done} pa {total} bipwile",
     "title": "Kutekanya OpenAmer",
-    "titleUpdate": "Kulululula OpenAmer"
+    "titleUpdate": "Kulululula OpenAmer",
+    "wrap": "Zungulula"
   },
   "stages": {
     "bootstrap-marker": "Kuleja'mba kuteka kwapwa",

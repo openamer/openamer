@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Tʼáadoo áníléiʼ",
+    "copy": "Kʼedąąʼ",
     "done": "Tʼáá ałtso ályaa",
+    "elapsed": "Tʼáá áłtsé",
+    "follow": "Hózhóóh",
     "hideDetails": "Baa ákonítʼínígíí náályééh",
     "lead": "Tʼááłáʼídi bee áníłʼį́į́h: OpenAmer bee yáhootʼééhígíí naanááłtʼį́ dóó díí béésh yáʼátʼéehgo áníłʼį́. Tʼáadoo leʼé náánááʼíínééhgo díí doo náánáádaalniish da.",
     "leadUpdate": "OpenAmer tʼáá ałtso dah naaznilígíí biyiʼ náánááłtʼį́. Ninaalnish, hwiinidzin dóó bee áníłʼį́į́hígíí doo ałnánádaalyeeda.",
     "lines": "naaltsoos tséél",
     "liveOutput": "Tʼáá íiyisí ályaaígíí",
+    "search": "Yááʼáshíi bikoohʼááh",
     "showDetails": "Baa ákonítʼínígíí haaníłtį́",
+    "showFile": "Hózhóóh",
+    "steps": "Hózhóóh",
     "stepsComplete": "{done} éí {total} ninaʼí bitsʼą́ą́dóó hazʼą́",
     "title": "OpenAmer bee áníłʼį́į́h",
-    "titleUpdate": "OpenAmer ániidígíí ádaalyaa"
+    "titleUpdate": "OpenAmer ániidígíí ádaalyaa",
+    "wrap": "Hózhóóh"
   },
   "stages": {
     "bootstrap-marker": "Biyiʼ níłtį́į́ʼígíí ałtso ályaa níigo áníłʼį́",

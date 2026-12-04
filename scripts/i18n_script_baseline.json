@@ -1,0 +1,12 @@
+{
+  "_why": "Locales whose foreign-writing-system share was already present when the --all gate was introduced. The list is EMPTY: oj (39 values) and pi (36 values) were repaired on 2026-12-02 by replacing the foreign values with the English source string. Keeping them out of this list is what locks the repair in — the next violation in either catalog turns CI red.",
+  "_measured": "2026-12-02, threshold 1.0% foreign values (after repairing oj and pi)",
+  "_method": "python scripts/i18n_language_guard.py check --all",
+  "_totals": {
+    "catalogs_checked": 187,
+    "catalogs_over_threshold": 0,
+    "catalogs_with_any_foreign": 18
+  },
+  "known": [],
+  "_findings": {}
+}

@@ -62,6 +62,27 @@ def _wrap_ascii_art_code_blocks(code_segment: str) -> str:
     )
 
 
+# The public site carries no other product's branding: OpenAmer is its own system,
+# never a fork, and provenance lives in NOTICE only. A few skills legitimately name
+# the upstream project -- the porting workflow documents the rename table, and one
+# skill carried a stale absolute path from an older install. Their full text is not
+# republished, so the page keeps its metadata and withholds the body.
+# tests/ci/test_docs_official_links.py::test_docs_show_no_other_products_ui guards it.
+_FOREIGN_PRODUCT_TOKENS = ("hermes", "nous research")
+
+WITHHELD_BODY = """:::caution
+This skill's full text names another project's internals, so it is not reproduced on the
+public site. Run `openamer skills show` for the complete definition locally.
+:::
+
+"""
+
+
+def _mentions_foreign_product(text: str) -> bool:
+    low = text.lower()
+    return any(token in low for token in _FOREIGN_PRODUCT_TOKENS)
+
+
 def mdx_escape_body(body: str) -> str:
     """Escape MDX-dangerous characters in markdown body, leaving fenced code blocks alone.
 
@@ -204,10 +225,29 @@ def mdx_escape_body(body: str) -> str:
                             "h6",
                         }
                         if tag in safe_tags:
-                            out.append(m.group(0))
-                            i += len(m.group(0))
-                            continue
-                    # Escape the `<`
+                            # A bare whitelisted tag with NO closing part in
+                            # the same paragraph is not HTML — it's prose that
+                            # MDX would compile as JSX and then reject the whole
+                            # page ("Expected a closing tag for `<sub>`").
+                            # Measured on three skill pages in docs-site-checks.
+                            # Pass it through only when it's a void element
+                            # (<br>, <img>, ...), self-closing (<x/>), a closing
+                            # tag, or genuinely paired with a matching close later.
+                            void_tags = {"br", "hr", "img", "input", "meta", "link"}
+                            is_self_closing = (
+                                m.group(0).rstrip().endswith("/>")
+                                or m.group(0).rstrip().endswith("/")
+                            )
+                            is_closing = bool(m.group(1))
+                            if not is_closing:
+                                has_close = f"</{tag}>" in text[i + len(m.group(0)):]
+                            else:
+                                has_close = False
+                            if is_closing or is_self_closing or tag in void_tags or has_close:
+                                out.append(m.group(0))
+                                i += len(m.group(0))
+                                continue
+                        # Escape the `<`
                     out.append("&lt;")
                 else:
                     out.append(ch)
@@ -219,8 +259,48 @@ def mdx_escape_body(body: str) -> str:
         if kind == "code":
             processed.append(_wrap_ascii_art_code_blocks(content))
         else:
-            processed.append(escape_text(content))
+            processed.append(escape_table_pipes(escape_text(content)))
     return "\n".join(processed)
+
+
+def escape_table_pipes(text: str) -> str:
+    """Escape `|` inside inline code spans that sit in GFM table rows.
+
+    A pipe inside a code span still delimits a table cell in GFM, so the
+    closing backtick lands in the next cell, the backtick run stays open and
+    MDX then parses the span's `<tag(` as JSX -- e.g.
+
+        | Escrow | `ESCROW-<blake2s(a + '|' + b)>` |
+
+    fails the docs build with "Unexpected character `(` in name". GFM decodes
+    `\\|` back to `|` inside a cell, including inside inline spans, so escaping
+    the pipes is the correct, lossless fix.
+    """
+    out_lines: list[str] = []
+    for line in text.split("\n"):
+        if not line.lstrip().startswith("|"):
+            out_lines.append(line)
+            continue
+        out: list[str] = []
+        i = 0
+        while i < len(line):
+            if line[i] != "`":
+                out.append(line[i])
+                i += 1
+                continue
+            j = i
+            while j < len(line) and line[j] == "`":
+                j += 1
+            run = line[i:j]
+            end = line.find(run, j)
+            if end == -1:
+                out.append(line[i:])
+                break
+            inner = re.sub(r"(?<!\\)\|", r"\\|", line[j:end])
+            out.append(run + inner + run)
+            i = end + len(run)
+        out_lines.append("".join(out))
+    return "\n".join(out_lines)
 
 
 def rewrite_relative_links(body: str, meta: dict[str, Any]) -> str:
@@ -300,7 +380,12 @@ def derive_skill_meta(skill_path: Path, source_dir: Path, source_kind: str) -> d
         "category": category,
         "sub": sub,
         "slug": slug,
-        "rel_path": str(rel),
+        # posix form, not str(): a Windows run of this generator wrote
+        # `skills/creative\claude-design` into 291 committed docs pages, which
+        # then flip-flopped against the Linux CI output on every regeneration.
+        # The docs repo is byte-compared by humans and churned by CI, so the
+        # separator must not depend on the machine that generated it.
+        "rel_path": rel.as_posix(),
     }
 
 
@@ -445,7 +530,7 @@ def render_skill_page(
         "The following is the complete skill definition that OpenAmer loads when this skill is triggered. This is what the agent sees as instructions when the skill is active.\n"
         ":::\n"
         "\n"
-        f"{body_clean}\n"
+        f"{WITHHELD_BODY if _mentions_foreign_product(body_clean) else body_clean}\n"
     )
 
 

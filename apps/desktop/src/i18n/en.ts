@@ -213,6 +213,9 @@ export const en: Translations = {
   },
 
   titlebar: {
+    minimize: 'Minimize',
+    maximize: 'Maximize',
+    closeWindow: 'Close',
     hideSidebar: 'Hide sidebar',
     showSidebar: 'Show sidebar',
     search: 'Search',

@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Баш тарту",
+    "copy": "Күчерү",
     "done": "Әзер",
+    "elapsed": "Үткән вакыт",
+    "follow": "Күзәтү",
     "hideDetails": "Тәфсилләрне яшерү",
     "lead": "Бер тапкыр көйләү: OpenAmer кирәкле әйберләрне йөкли һәм бу санакны көйли. Киләсе эшләтүләрдә болар кабатланмый.",
     "leadUpdate": "OpenAmer элекке версияне алыштыра. Сеансларыгыз, хәтер һәм көйләүләр үзгәрешсез кала.",
     "lines": "юл",
     "liveOutput": "Агымдагы чыгыш",
+    "search": "Юлларны фильтрлау…",
     "showDetails": "Тәфсилләрне күрсәтү",
+    "showFile": "Файлны күрсәтү",
+    "steps": "Адымнар",
     "stepsComplete": "{done}/{total} адым тәмам",
     "title": "OpenAmer көйләнә",
-    "titleUpdate": "OpenAmer яңартыла"
+    "titleUpdate": "OpenAmer яңартыла",
+    "wrap": "Төрү"
   },
   "stages": {
     "bootstrap-marker": "Урнаштыруны тәмамланган дип билгеләү",

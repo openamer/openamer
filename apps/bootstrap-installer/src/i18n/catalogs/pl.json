@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Anuluj",
+    "copy": "Kopiuj",
     "done": "Gotowe",
+    "elapsed": "Upłynęło",
+    "follow": "Śledź",
     "hideDetails": "Ukryj szczegóły",
     "lead": "Jednorazowa konfiguracja: OpenAmer pobiera potrzebne składniki i konfiguruje ten komputer. Przy kolejnych uruchomieniach ten etap jest pomijany.",
     "leadUpdate": "OpenAmer zastępuje poprzednią wersję. Twoje sesje, pamięć i ustawienia pozostają bez zmian.",
     "lines": "wiersze",
     "liveOutput": "Dane wyjściowe na żywo",
+    "search": "Filtruj wiersze…",
     "showDetails": "Pokaż szczegóły",
+    "showFile": "Pokaż plik",
+    "steps": "Kroki",
     "stepsComplete": "Ukończone kroki: {done} z {total}",
     "title": "Konfigurowanie OpenAmer",
-    "titleUpdate": "Aktualizowanie OpenAmer"
+    "titleUpdate": "Aktualizowanie OpenAmer",
+    "wrap": "Zawijaj"
   },
   "stages": {
     "bootstrap-marker": "Oznaczanie instalacji jako ukończonej",

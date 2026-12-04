@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "रद्द करा",
+    "copy": "कॉपी करा",
     "done": "तयार",
+    "elapsed": "गेलेला वेळ",
+    "follow": "फॉलो करा",
     "hideDetails": "तपशील लपवा",
     "lead": "एकदाच करायचा सेटअप: OpenAmer आवश्यक गोष्टी डाउनलोड करत आहे आणि हा संगणक संरचित करत आहे. पुढच्या वेळी सुरू करताना हे करावे लागणार नाही.",
     "leadUpdate": "OpenAmer मागील आवृत्ती बदलत आहे. तुमची सत्रे, स्मृती आणि सेटिंग्ज तशीच राहतील.",
     "lines": "ओळी",
     "liveOutput": "थेट आउटपुट",
+    "search": "ओळी फिल्टर करा…",
     "showDetails": "तपशील दाखवा",
+    "showFile": "फाइल दाखवा",
+    "steps": "पायऱ्या",
     "stepsComplete": "{done} / {total} पायऱ्या पूर्ण",
     "title": "OpenAmer चा सेटअप होत आहे",
-    "titleUpdate": "OpenAmer अद्यतनित होत आहे"
+    "titleUpdate": "OpenAmer अद्यतनित होत आहे",
+    "wrap": "गुंडाळा"
   },
   "stages": {
     "bootstrap-marker": "स्थापना पूर्ण झाल्याची नोंद होत आहे",

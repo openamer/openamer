@@ -253,5 +253,96 @@ def test_label_rerun_resolves_the_latest_run_again_after_waiting() -> None:
     )
 
 
+# ---------------------------------------------------------------------------
+# A context that is unavailable where it is used does not fail a step or a job:
+# it makes the whole workflow invalid, and GitHub reports that as a startup
+# failure with ZERO jobs and no error naming the line.
+#
+# `deploy-site.yml` referenced `secrets.VERCEL_DEPLOY_HOOK` from
+# `jobs.deploy-vercel.if` to avoid a red run when the hook was unset. The
+# `secrets` context is not available to `jobs.<id>.if`, so from 2026-12-02 the
+# workflow failed 89 of its last 100 runs as a startup failure and
+# openamer.com silently stopped deploying -- the Pages deploy never even got a
+# runner. The guard belongs on the step, where `env` (not `secrets`) is the
+# readable context.
+# ---------------------------------------------------------------------------
+
+# https://docs.github.com/actions/reference/accessing-contextual-information-about-workflow-runs
+_JOB_IF_CONTEXTS = frozenset({"github", "needs", "vars", "inputs"})
+_STEP_IF_CONTEXTS = frozenset(
+    {
+        "github",
+        "needs",
+        "strategy",
+        "matrix",
+        "job",
+        "runner",
+        "env",
+        "vars",
+        "steps",
+        "inputs",
+    }
+)
+
+# A path *root*: the first segment of a context path. Two traps: segments after a
+# `.` are not roots (`needs.detect.outputs.x` -> only `needs`), and a hyphen is
+# part of an id, not a separator (`needs.supply-chain.outputs.x` -> `needs`, not
+# `chain`). String literals can also hold filenames that look like paths
+# (`hashFiles('ci-timings.json')`), so they are blanked out first.
+_STRING_LITERAL = re.compile(r"'[^']*'")
+_PATH_ROOT = re.compile(r"(?<![\w.\-])([A-Za-z_][A-Za-z0-9_\-]*)\s*\.")
+
+
+def _unavailable_contexts(expression: str, allowed: frozenset[str]) -> list[str]:
+    stripped = _STRING_LITERAL.sub("''", expression)
+    return sorted({root for root in _PATH_ROOT.findall(stripped) if root not in allowed})
+
+
+def _workflow_files() -> list[Path]:
+    return sorted(_WORKFLOWS.glob("*.yml")) + sorted(_WORKFLOWS.glob("*.yaml"))
+
+
+def test_no_if_uses_a_context_that_is_unavailable_there() -> None:
+    offenders: list[str] = []
+    for path in _workflow_files():
+        data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+        for job_id, job in (data.get("jobs") or {}).items():
+            if not isinstance(job, dict):
+                continue
+            if job.get("if"):
+                bad = _unavailable_contexts(str(job["if"]), _JOB_IF_CONTEXTS)
+                if bad:
+                    offenders.append(f"{path.name}: jobs.{job_id}.if -> {bad}")
+            for index, step in enumerate(job.get("steps") or []):
+                if not isinstance(step, dict) or not step.get("if"):
+                    continue
+                bad = _unavailable_contexts(str(step["if"]), _STEP_IF_CONTEXTS)
+                if bad:
+                    label = step.get("name") or step.get("uses") or f"#{index}"
+                    offenders.append(f"{path.name}: jobs.{job_id}.steps[{label}].if -> {bad}")
+    assert not offenders, (
+        "a context used in an `if:` must be available at that level or the whole "
+        "workflow becomes a startup failure with zero jobs: " + "; ".join(offenders)
+    )
+
+
+def test_the_vercel_hook_guard_can_still_read_the_secret() -> None:
+    """The empty-secret guard must live where the value is actually readable."""
+    job = _jobs(_load("deploy-site.yml"))["deploy-vercel"]
+    assert "secrets." not in str(job.get("if", "")), (
+        "the hook check cannot sit in the job's if: - `secrets` is unavailable "
+        "there and the workflow would fail to start"
+    )
+    step = _find_step(job, "Trigger Vercel")
+    assert "secrets." not in str(step.get("if", "")), (
+        "`secrets` is unavailable to a step's if: as well - expose the hook via env:"
+    )
+    hook = step.get("env", {}).get("VERCEL_DEPLOY_HOOK", "")
+    assert "secrets.VERCEL_DEPLOY_HOOK" in str(hook), (
+        "the hook must reach the step through env: so the step-level if: can test it"
+    )
+    assert str(step.get("if", "")).strip(), "expected an explicit empty-hook guard on the step"
+
+
 if __name__ == "__main__":  # pragma: no cover
     raise SystemExit(pytest.main([__file__, "-v"]))

@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Cealaigh",
+    "copy": "Cóipeáil",
     "done": "Réidh",
+    "elapsed": "Am caite",
+    "follow": "Lean",
     "hideDetails": "Folaigh sonraí",
     "lead": "Socrú aonuaire: tá OpenAmer ag íoslódáil a bhfuil de dhíth air agus ag cumrú an ríomhaire seo. Ní bheidh gá leis seo ar fad nuair a sheolfar arís é.",
     "leadUpdate": "Tá OpenAmer ag cur an leagain nua in áit an tseanleagain. Ní athrófar do sheisiúin, do chuimhne ná do shocruithe.",
     "lines": "líne",
     "liveOutput": "Aschur beo",
+    "search": "Scag línte…",
     "showDetails": "Taispeáin sonraí",
+    "showFile": "Taispeáin comhad",
+    "steps": "Céimeanna",
     "stepsComplete": "{done} de {total} céim críochnaithe",
     "title": "OpenAmer á shocrú",
-    "titleUpdate": "OpenAmer á nuashonrú"
+    "titleUpdate": "OpenAmer á nuashonrú",
+    "wrap": "Timfhill"
   },
   "stages": {
     "bootstrap-marker": "Ag marcáil na suiteála mar chríochnaithe",

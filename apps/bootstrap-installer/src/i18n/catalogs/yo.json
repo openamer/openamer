@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Fagilé",
+    "copy": "Dá kópù",
     "done": "Ó ti ṣe tán",
+    "elapsed": "Àkókò tó kọjá",
+    "follow": "Tẹ̀lé",
     "hideDetails": "Fi àlàyé pamọ́",
     "lead": "Ètò ìbẹ̀rẹ̀ ẹ̀ẹ̀kan ṣoṣo: OpenAmer ń ṣe ìgbàsílẹ̀ ohun tó nílò, ó sì ń ṣètò ẹ̀rọ yìí. Kì yóò tún èyí ṣe nígbà tí o bá ṣí i lẹ́yìn náà.",
     "leadUpdate": "OpenAmer ń rọ́pò ẹ̀dà ìṣáájú. Àwọn sáà iṣẹ́, ìrántí àti ètò rẹ yóò wà láìyípadà.",
     "lines": "àwọn ìlà",
     "liveOutput": "Àbájáde lójú ẹsẹ̀",
+    "search": "Àwọn ìlà àlẹmọ…",
     "showDetails": "Fi àlàyé hàn",
+    "showFile": "Fi fáìlì hàn",
+    "steps": "Àwọn ìgbésẹ̀",
     "stepsComplete": "Ìgbésẹ̀ {done} nínú {total} ti parí",
     "title": "Ń ṣètò OpenAmer",
-    "titleUpdate": "Ń ṣe ìmúdójúìwọ̀n OpenAmer"
+    "titleUpdate": "Ń ṣe ìmúdójúìwọ̀n OpenAmer",
+    "wrap": "Yí"
   },
   "stages": {
     "bootstrap-marker": "Ń sàmì sí fífi sí ẹ̀rọ gẹ́gẹ́ bí èyí tó parí",

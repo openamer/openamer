@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Reka",
+    "copy": "Koporora",
     "done": "Biriteguye",
+    "elapsed": "Igihe cyashize",
+    "follow": "Kurikira",
     "hideDetails": "Hisha ibisobanuro",
     "lead": "Iyinjizamo rikorwa rimwe gusa: OpenAmer iri kuvana kuri interineti ibyo ikeneye no kugena iyi mudasobwa. Mu kuyitangiza ubutaha, ibi byose ntibizongera gukorwa.",
     "leadUpdate": "OpenAmer iri gusimbura verisiyo ya mbere. Ibihe byawe by'akazi, ibyo yibuka n'amagenamiterere ntibihinduka.",
     "lines": "imirongo",
     "liveOutput": "Ibisohoka ako kanya",
+    "search": "Filitiri imirongo…",
     "showDetails": "Erekana ibisobanuro",
+    "showFile": "Erekana dosiye",
+    "steps": "Intambwe",
     "stepsComplete": "Intambwe {done} kuri {total} zarangiye",
     "title": "Kwinjiza OpenAmer",
-    "titleUpdate": "Kuvugurura OpenAmer"
+    "titleUpdate": "Kuvugurura OpenAmer",
+    "wrap": "Zinga"
   },
   "stages": {
     "bootstrap-marker": "Kwemeza ko iyinjizamo ryarangiye",

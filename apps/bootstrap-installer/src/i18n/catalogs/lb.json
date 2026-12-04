@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Ofbriechen",
+    "copy": "Kopéieren",
     "done": "Prett",
+    "elapsed": "Verstrichen",
+    "follow": "Follgen",
     "hideDetails": "Detailer verstoppen",
     "lead": "Eemoleg Ariichtung: OpenAmer luet erof, wat et brauch, a konfiguréiert dëse Computer. Bei spéidere Starte gëtt dat alles iwwersprongen.",
     "leadUpdate": "OpenAmer ersetzt déi viregt Versioun. Är Sessiounen, Erënnerungen an Astellunge bleiwen onverännert.",
     "lines": "Zeilen",
     "liveOutput": "Live-Ausgab",
+    "search": "Zeilen filteren…",
     "showDetails": "Detailer weisen",
+    "showFile": "Datei weisen",
+    "steps": "Schrëtt",
     "stepsComplete": "{done} vu {total} Schrëtt ofgeschloss",
     "title": "OpenAmer gëtt ageriicht",
-    "titleUpdate": "OpenAmer gëtt aktualiséiert"
+    "titleUpdate": "OpenAmer gëtt aktualiséiert",
+    "wrap": "Zeilëmbroch"
   },
   "stages": {
     "bootstrap-marker": "Installatioun gëtt als ofgeschloss markéiert",

@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Jooji",
+    "copy": "Koobi",
     "done": "Diyaar",
+    "elapsed": "Waqtiga dhaafay",
+    "follow": "Raac",
     "hideDetails": "Qari faahfaahinta",
     "lead": "Dejin hal mar ah: OpenAmer wuxuu soo dejinayaa waxa uu u baahan yahay, wuxuuna habaynayaa kombiyuutarkan. Furitaannada dambe intaas oo dhan way ka boodaan.",
     "leadUpdate": "OpenAmer wuxuu beddelayaa noocii hore. Fadhiyadaada, xusuustaada iyo dejimahaaga lama taabanayo.",
     "lines": "sadar",
     "liveOutput": "Wax-soo-saarka tooska ah",
+    "search": "Shaandhee xariiqyada…",
     "showDetails": "Muuji faahfaahinta",
+    "showFile": "Muuji faylka",
+    "steps": "Tallaabooyin",
     "stepsComplete": "{done} ka mid ah {total} tallaabo ayaa dhammaaday",
     "title": "Dejinta OpenAmer",
-    "titleUpdate": "Cusboonaysiinta OpenAmer"
+    "titleUpdate": "Cusboonaysiinta OpenAmer",
+    "wrap": "Duub"
   },
   "stages": {
     "bootstrap-marker": "Rakibidda oo loo calaamadinayo inay dhammaatay",

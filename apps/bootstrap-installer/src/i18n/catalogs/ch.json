@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Kansela",
+    "copy": "Kopia",
     "done": "Listo",
+    "elapsed": "Ma'pos",
+    "follow": "Dadalak",
     "hideDetails": "Na'na' i detåye siha",
     "lead": "Instalasion un biåhi ha': OpenAmer ha dedeskåtga i nisisita ya ha konfigura este na kompyutadora. I otro na tinutuhon siha ti para u cho'gue este ta'lo.",
     "leadUpdate": "OpenAmer ha tulaika i bihu na betsión. Ti para u matulaika i sesion-mu siha, i memoria, yan i inayek-mu siha.",
     "lines": "raya siha",
     "liveOutput": "Resulta gi mismo na tiempo",
+    "search": "Filtra i linia…",
     "showDetails": "Na'annok i detåye siha",
+    "showFile": "Na'li'e i fayilu",
+    "steps": "Påsos",
     "stepsComplete": "{done} gi {total} na pasu manmåkpo",
     "title": "Ma'instala OpenAmer",
-    "titleUpdate": "Marinueba OpenAmer"
+    "titleUpdate": "Marinueba OpenAmer",
+    "wrap": "Na'få'få'"
   },
   "stages": {
     "bootstrap-marker": "Mana'seña na måkpo i instalasion",

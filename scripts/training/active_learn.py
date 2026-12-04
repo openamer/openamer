@@ -12,12 +12,12 @@ Each action feeds results into: brain buffer + world model + structures.
 The agent GROWS actively instead of waiting passively.
 """
 import os
-import json, os, re, sys, time, random, datetime, urllib.request, subprocess
+import json, re, sys, time, random, datetime, urllib.request, subprocess
 from pathlib import Path
-sys.path.insert(0, os.path.join(os.environ.get("OPENAMER_HOME", str(Path.home() / "AppData" / "Local" / "openamer")), "scripts"))
-sys.path.insert(0, os.path.join(os.environ.get("OPENAMER_HOME", str(Path.home() / "AppData" / "Local" / "openamer")), "scripts", "training"))
+sys.path.insert(0, os.path.join(os.environ.get("OPENAMER_HOME", str(Path.home() / "AppData" / "Local" / "openamer-laptop")), "scripts"))
+sys.path.insert(0, os.path.join(os.environ.get("OPENAMER_HOME", str(Path.home() / "AppData" / "Local" / "openamer-laptop")), "scripts", "training"))
 
-T = os.path.join(os.environ.get("OPENAMER_HOME", str(Path.home() / "AppData" / "Local" / "openamer")), "scripts", "training")
+T = os.path.join(os.environ.get("OPENAMER_HOME", str(Path.home() / "AppData" / "Local" / "openamer-laptop")), "scripts", "training")
 BUFFER = os.path.join(T, "online_buffer.jsonl")
 LIVE = "http://localhost:8081"
 ROTATION_FILE = os.path.join(T, ".learn_rotation")
@@ -205,10 +205,10 @@ def world_explore():
         # REAL failure source: cron scheduler job status (exit codes), not
         # text-mining of report files. Measured 2026-09-10: ~95% of
         # output-line matches were docs/monitor content, not failures.
-        jobs_path = os.path.join(os.environ.get("OPENAMER_HOME", str(Path.home() / "AppData" / "Local" / "openamer")), "cron", "jobs.json")
+        jobs_path = os.path.join(os.environ.get("OPENAMER_HOME", str(Path.home() / "AppData" / "Local" / "openamer-laptop")), "cron", "jobs.json")
         recent_errors = []
         try:
-            data = json.loads(Path(jobs_path).read_text(encoding="utf-8"))
+            data = json.load(open(jobs_path, encoding="utf-8"))
             jobs = data.get("jobs") if isinstance(data, dict) else data
             for j in jobs or []:
                 if (j.get("last_status") or "").lower() in ("error", "failed"):
@@ -231,8 +231,17 @@ def world_explore():
             return f"world-explore: synthetic pattern ({cause[:40]})"
         # record real errors as world-model edges
         err = random.choice(recent_errors[:5])
-        observe_world(f"System error: {err[:100]}",
-                     "Needs investigation and root-cause fix")
+        # The effect used to be the literal string "Needs investigation and
+        # root-cause fix" -- identical for every error, which made 601 of 926
+        # edges carry the same target and left the model unable to predict
+        # anything. What we actually know at this point is narrower: which job
+        # failed, and that its work is now missing. Say that instead.
+        job = err.split(":")[0].strip() or "unknown job"
+        observe_world(
+            f"cron job '{job}' exited with an error: {err[:100]}",
+            f"job '{job}' produced no result in this run, so what it maintains "
+            f"stays stale until a run succeeds",
+        )
         return f"world-explore: recorded {len(recent_errors)} recent errors"
     except Exception as e:
         return f"error: {str(e)[:100]}"

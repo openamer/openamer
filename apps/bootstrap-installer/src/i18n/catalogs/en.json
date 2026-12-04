@@ -40,23 +40,23 @@
   },
   "progress": {
     "cancel": "Cancel",
+    "copy": "Copy",
     "done": "Ready",
+    "elapsed": "Elapsed",
+    "follow": "Follow",
     "hideDetails": "Hide details",
     "lead": "One-time setup: OpenAmer is downloading what it needs and configuring this machine. Later launches skip all of it.",
     "leadUpdate": "OpenAmer is replacing the previous version. Your sessions, memory and settings stay untouched.",
     "lines": "lines",
     "liveOutput": "Live output",
+    "search": "Filter lines…",
     "showDetails": "Show details",
+    "showFile": "Show file",
+    "steps": "Steps",
     "stepsComplete": "{done} of {total} steps complete",
     "title": "Setting up OpenAmer",
-    "titleUpdate": "Updating OpenAmer"
-  },
-  "stepper": {
-    "done": "Ready",
-    "install": "Install",
-    "language": "Language",
-    "update": "Update",
-    "welcome": "Welcome"
+    "titleUpdate": "Updating OpenAmer",
+    "wrap": "Wrap"
   },
   "stages": {
     "bootstrap-marker": "Marking install complete",
@@ -79,6 +79,13 @@
     "update": "Downloading the latest version",
     "uv": "Installing the uv package manager",
     "venv": "Creating the Python virtual environment"
+  },
+  "stepper": {
+    "done": "Ready",
+    "install": "Install",
+    "language": "Language",
+    "update": "Update",
+    "welcome": "Welcome"
   },
   "success": {
     "cards": [

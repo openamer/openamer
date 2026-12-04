@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Longolá",
+    "copy": "Kopi",
     "done": "Ebongi",
+    "elapsed": "Ntango eleki",
+    "follow": "Landá",
     "hideDetails": "Bombá makambo ya sikisiki",
     "lead": "Kobongisa mbala moko: OpenAmer ezali kozwa oyo esengeli mpe kobongisa masini oyo. Soki ofungoli yango na nsima, ekosɛnga lisusu nyonso wana te.",
     "leadUpdate": "OpenAmer ezali kotya ebimeli ya sika na esika ya oyo ya liboso. Misala na yo, makundoli mpe mabongisi ekotikala ndenge ezali.",
     "lines": "milɔngɔ",
     "liveOutput": "Bimoniseli ya ntango oyo",
+    "search": "Filtre mikɔlɔ…",
     "showDetails": "Lakisá makambo ya sikisiki",
+    "showFile": "Lakisa fisye",
+    "steps": "Bitepe",
     "stepsComplete": "Matambe {done} kati na {total} esili",
     "title": "Kobongisa OpenAmer",
-    "titleUpdate": "Kozongisa OpenAmer na sika"
+    "titleUpdate": "Kozongisa OpenAmer na sika",
+    "wrap": "Kobongisa"
   },
   "stages": {
     "bootstrap-marker": "Kotia elembo ete kotya esili",

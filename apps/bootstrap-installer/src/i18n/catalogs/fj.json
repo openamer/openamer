@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Avbryt",
+    "copy": "Kopitaka",
     "done": "Klar",
+    "elapsed": "Gauna sa oti",
+    "follow": "Vukica",
     "hideDetails": "Gøgn skjul",
     "lead": "Ein gong setup: OpenAmer lastar niður, hvørt tað er neyðugt, og stillir hesi maskini. Seinari start skippar alt hetta.",
     "leadUpdate": "OpenAmer er byttur fyrri útgávi. Tínar øðrum, minnis og stillingar eru óbreytt.",
     "lines": "línur",
     "liveOutput": "Lívutgangur",
+    "search": "Sivisivi na laini…",
     "showDetails": "Vís skjul",
+    "showFile": "Vakaraitaka na faili",
+    "steps": "Itavi",
     "stepsComplete": "{done} av {total} skref fullførdir",
     "title": "Set upp OpenAmer",
-    "titleUpdate": "Uppdaterar OpenAmer"
+    "titleUpdate": "Uppdaterar OpenAmer",
+    "wrap": "Vakavolivolita"
   },
   "stages": {
     "bootstrap-marker": "Markera installering fullførd",

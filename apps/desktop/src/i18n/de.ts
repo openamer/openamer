@@ -203,6 +203,9 @@ export const de = defineLocale({
     dismiss: 'Schließen',
   },
   titlebar: {
+    minimize: 'Minimieren',
+    maximize: 'Maximieren',
+    closeWindow: 'Schließen',
     hideSidebar: 'Seitenleiste ausblenden',
     showSidebar: 'Seitenleiste einblenden',
     search: 'Suchen',

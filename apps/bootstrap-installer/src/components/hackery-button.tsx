@@ -1,6 +1,6 @@
-import { Loader2 } from 'lucide-react'
-
 import { cn } from '../lib/utils'
+
+import { BrandSpinner } from './brand-spinner'
 
 /*
  * HackeryButton — the onboarding "Begin" CTA, ported standalone.
@@ -28,7 +28,7 @@ export function HackeryButton({
       type="button"
     >
       <span className="text-primary/40 transition-colors group-hover:text-primary">[</span>
-      {loading ? <Loader2 className="size-3 animate-spin" /> : null}
+      {loading ? <BrandSpinner className="size-3.5" /> : null}
       <span className="-mr-[0.25em] pl-[0.25em] tracking-[0.25em]">{label}</span>
       <span className="text-primary/40 transition-colors group-hover:text-primary">]</span>
     </button>

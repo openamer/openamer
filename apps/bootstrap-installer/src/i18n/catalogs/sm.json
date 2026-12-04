@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Fa'aleaogā",
+    "copy": "Kopi",
     "done": "Sauni",
+    "elapsed": "Taimi ua mavae",
+    "follow": "Mulimuli",
     "hideDetails": "Nana fa'amatalaga",
     "lead": "Fa'atulagaina e tasi lava le taimi: o lo'o la'u mai e OpenAmer mea e mana'omia ma fa'atulaga lenei masini. E lē toe faia nei mea pe a toe tatala.",
     "leadUpdate": "O lo'o sui e OpenAmer le lomiga muamua. E lē suia au sauniga, manatuaga ma fa'atulagaga.",
     "lines": "laina",
     "liveOutput": "I'uga i le taimi nei",
+    "search": "Fa'amamā laina…",
     "showDetails": "Fa'aali fa'amatalaga",
+    "showFile": "Fa'aali le faila",
+    "steps": "La'asaga",
     "stepsComplete": "Ua mae'a la'asaga e {done} mai le {total}",
     "title": "O lo'o fa'atulaga OpenAmer",
-    "titleUpdate": "O lo'o fa'afou OpenAmer"
+    "titleUpdate": "O lo'o fa'afou OpenAmer",
+    "wrap": "Fa'ata'amilo"
   },
   "stages": {
     "bootstrap-marker": "O lo'o fa'ailoga ua mae'a le fa'apipi'iga",

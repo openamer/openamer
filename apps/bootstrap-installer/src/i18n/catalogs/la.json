@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Cancel",
+    "copy": "Exscribe",
     "done": "Paratus",
+    "elapsed": "Elapsum",
+    "follow": "Sequere",
     "hideDetails": "Detegere detales",
     "lead": "Una tantum configuratio: OpenAmer downloadat quod opus est et machinam configurat. Posteriores initia omnia praeterunt.",
     "leadUpdate": "OpenAmer praecedentem versionem substituit. Sessiones, memoria et configuratio intacts manent.",
     "lines": "lineae",
     "liveOutput": "Output vivum",
+    "search": "Filtra versus…",
     "showDetails": "Monstra detales",
+    "showFile": "Fasciculum ostende",
+    "steps": "Gradus",
     "stepsComplete": "{done} ex {total} gradibus completis",
     "title": "OpenAmer configurans",
-    "titleUpdate": "OpenAmer renovans"
+    "titleUpdate": "OpenAmer renovans",
+    "wrap": "Involve"
   },
   "stages": {
     "bootstrap-marker": "Installatio finita",

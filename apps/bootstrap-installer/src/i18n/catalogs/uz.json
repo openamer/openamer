@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Bekor qilish",
+    "copy": "Nusxalash",
     "done": "Tayyor",
+    "elapsed": "O‘tgan vaqt",
+    "follow": "Kuzatish",
     "hideDetails": "Tafsilotlarni yashirish",
     "lead": "Bir martalik sozlash: OpenAmer kerakli narsalarni yuklab olib, bu kompyuterni sozlamoqda. Keyingi ishga tushirishlarda bular o‘tkazib yuboriladi.",
     "leadUpdate": "OpenAmer oldingi versiyani almashtirmoqda. Seanslar, xotira va sozlamalaringiz o‘zgarishsiz qoladi.",
     "lines": "satr",
     "liveOutput": "Jonli chiqish",
+    "search": "Satrlarni filtrlash…",
     "showDetails": "Tafsilotlarni ko‘rsatish",
+    "showFile": "Faylni ko‘rsatish",
+    "steps": "Qadamlar",
     "stepsComplete": "{done} / {total} bosqich bajarildi",
     "title": "OpenAmer sozlanmoqda",
-    "titleUpdate": "OpenAmer yangilanmoqda"
+    "titleUpdate": "OpenAmer yangilanmoqda",
+    "wrap": "O‘rash"
   },
   "stages": {
     "bootstrap-marker": "O‘rnatish tugallangan deb belgilanmoqda",

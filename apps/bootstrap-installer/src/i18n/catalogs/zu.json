@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Khansela",
+    "copy": "Kopisha",
     "done": "Kulungile",
+    "elapsed": "Isikhathi esidlulile",
+    "follow": "Landela",
     "hideDetails": "Fihla imininingwane",
     "lead": "Ukusetha kanye kuphela: I-OpenAmer ilanda ekudingayo futhi ilungiselela lo mshini. Uma ivulwa ngokuzayo, konke lokhu kuyeqiwa.",
     "leadUpdate": "I-OpenAmer ifaka inguqulo entsha esikhundleni seyangaphambilini. Amaseshini, inkumbulo nezilungiselelo zakho akuthintwa.",
     "lines": "imigqa",
     "liveOutput": "Okuphumayo bukhoma",
+    "search": "Hlunga imigqa…",
     "showDetails": "Bonisa imininingwane",
+    "showFile": "Bonisa ifayela",
+    "steps": "Izinyathelo",
     "stepsComplete": "Kuqedwe izinyathelo ezingu-{done} kwezingu-{total}",
     "title": "Isetha i-OpenAmer",
-    "titleUpdate": "Ibuyekeza i-OpenAmer"
+    "titleUpdate": "Ibuyekeza i-OpenAmer",
+    "wrap": "Songa"
   },
   "stages": {
     "bootstrap-marker": "Imaka ukufaka njengokuqediwe",

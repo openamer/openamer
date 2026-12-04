@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Loobu",
+    "copy": "Kopeeri",
     "done": "Valmis",
+    "elapsed": "Möödunud",
+    "follow": "Jälgi",
     "hideDetails": "Peida üksikasjad",
     "lead": "Ühekordne seadistus: OpenAmer laadib alla vajaliku ja seadistab selle arvuti. Järgmistel käivitustel jäetakse see kõik vahele.",
     "leadUpdate": "OpenAmer asendab eelmist versiooni. Sinu seansid, mälu ja seaded jäävad puutumata.",
     "lines": "rida",
     "liveOutput": "Väljund reaalajas",
+    "search": "Filtreeri ridu…",
     "showDetails": "Näita üksikasju",
+    "showFile": "Näita faili",
+    "steps": "Sammud",
     "stepsComplete": "{done}/{total} sammu tehtud",
     "title": "OpenAmeri seadistamine",
-    "titleUpdate": "OpenAmeri uuendamine"
+    "titleUpdate": "OpenAmeri uuendamine",
+    "wrap": "Murra"
   },
   "stages": {
     "bootstrap-marker": "Paigalduse lõpetatuks märkimine",

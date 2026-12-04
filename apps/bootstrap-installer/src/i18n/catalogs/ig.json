@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Kwụsị",
+    "copy": "Detuo",
     "done": "Kwadebere",
+    "elapsed": "Oge gafere",
+    "follow": "Soro",
     "hideDetails": "Zere nkọwa",
     "lead": "Usoro otu oge: OpenAmer na-ebudata ihe ọ chọrọ ma na-emejuputa igwe a. Nchọpụta mgbe e mesịrị na-ebugharị ihe niile.",
     "leadUpdate": "OpenAmer na-agbanwe ụdị gara aga. Nzukọ gị, ncheta na ntọala ga-anọgide na-enweghị mgbanwe.",
     "lines": "ahịrị",
     "liveOutput": "Nsonaazụ ndụ",
+    "search": "Nzacha ahịrị…",
     "showDetails": "Gosi nkọwa",
+    "showFile": "Gosi faịlụ",
+    "steps": "Nzọụkwụ",
     "stepsComplete": "{done} nke {total} nzọụkwụ zuru ezu",
     "title": "Na-emejuputa OpenAmer",
-    "titleUpdate": "Na-emezi OpenAmer"
+    "titleUpdate": "Na-emezi OpenAmer",
+    "wrap": "Fụkọta"
   },
   "stages": {
     "bootstrap-marker": "Na-emejuputa wụnye zuru ezu",

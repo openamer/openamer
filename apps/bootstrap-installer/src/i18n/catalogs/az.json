@@ -40,16 +40,23 @@
   },
   "progress": {
     "cancel": "Ləğv et",
+    "copy": "Kopyala",
     "done": "Hazırdır",
+    "elapsed": "Keçən vaxt",
+    "follow": "İzlə",
     "hideDetails": "Təfərrüatları gizlət",
     "lead": "Birdəfəlik quraşdırma: OpenAmer lazım olanları endirir və bu kompüteri sazlayır. Sonrakı açılışlarda bunlar təkrarlanmayacaq.",
     "leadUpdate": "OpenAmer əvvəlki versiyanı əvəzləyir. Sessiyalarınız, yaddaşınız və ayarlarınız dəyişməz qalır.",
     "lines": "sətir",
     "liveOutput": "Canlı çıxış",
+    "search": "Sətirləri filtrlə…",
     "showDetails": "Təfərrüatları göstər",
+    "showFile": "Faylı göstər",
+    "steps": "Addımlar",
     "stepsComplete": "{done} / {total} addım tamamlandı",
     "title": "OpenAmer quraşdırılır",
-    "titleUpdate": "OpenAmer yenilənir"
+    "titleUpdate": "OpenAmer yenilənir",
+    "wrap": "Sar"
   },
   "stages": {
     "bootstrap-marker": "Quraşdırma tamamlanmış kimi işarələnir",
