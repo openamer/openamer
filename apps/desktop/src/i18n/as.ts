@@ -192,6 +192,9 @@ export const as = defineLocale({
     openKeybinds: 'কীবৰ্ড চৰ্টকাটসমূহ',
     layoutEditor: 'লেআউট এডিটৰ',
     layoutEditorTitle: 'লেআউট এডিটৰ — ⌘ ক্লিকে লেআউট ৰিছেট কৰে',
+    minimize: 'সৰু কৰক',
+    maximize: 'ডাঙৰ কৰক',
+    closeWindow: 'বন্ধ কৰক',
   },
   keybinds: {
     title: 'কীবৰ্ড চৰ্টকাটসমূহ',
@@ -1058,7 +1061,7 @@ export const as = defineLocale({
     pluginsStatusEnabled: 'সক্ৰিয়',
     pluginsSearchFailed: 'GitHub সন্ধান বিফল হ\'ল',
     pluginsDiscoverAction: query => `GitHub-ত "${query}"-ৰ বাবে খোজক`,
-    pluginsDiscoverResults: (n, query) => `"${query}"ৰ বাবে openamer-plugin টেগ থকা ${n} টা ৰিপ'জিটৰি`,
+    pluginsDiscoverResults: (n, query) => `${n} openamer-plugin টেগ দিয়া ৰিপ'জিটৰীসমূহ "${query}"ৰ বাবে`,
     pluginsDiscoverEmpty: query => `GitHub-ত "${query}"-ৰ বাবে একো পোৱা নগ'ল — এই সন্ধানত কেৱল openamer-plugin টপিক থকা ৰিপজিটৰীসমূহহে পোৱা যায়, আৰু প্ৰমাণীকৰণবিহীন GitHub সন্ধানৰ এটা সীমা থাকে। তাৰ পৰিৱৰ্তে ওপৰত সঠিক owner/repo সংস্থাপন কৰক।`,
     pluginsStatusInactive: 'নিষ্ক্ৰিয়',
     pluginsToggleFailed: 'প্লাগইনৰ অৱস্থা সলনি কৰিব নোৱাৰিল',
@@ -2695,8 +2698,7 @@ export const as = defineLocale({
       goForward: 'আগলৈ যাওক',
       sendEdited: 'সম্পাদিত বাৰ্তা প্ৰেৰণ কৰক',
       attachingFile: 'সংলগ্ন কৰি আছে…',
-      resumeWhenBackgroundDone: count =>
-        count === 1
+      resumeWhenBackgroundDone: count => count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       today: time => `আজি, ${time}`,
@@ -3274,5 +3276,29 @@ export const as = defineLocale({
         'মোক প্ৰসংগ দিয়ক, মই ${label} ম\'ডত উত্তৰ দিম।',
       ],
     },
+  },
+  menu: {
+    file: 'ফাইল',
+    view: 'দৃশ্য',
+    agent: 'এজেন্ট',
+    help: 'সহায়',
+    newSession: 'নতুন ছেছন',
+    settings: 'ছেটিংছ',
+    sidebar: 'ছাইডবাৰ',
+    fileBrowser: 'ফাইল ব্ৰাউজাৰ',
+    layoutEditor: 'লেআউট সম্পাদক',
+    skills: 'দক্ষতা',
+    cron: 'নিৰ্ধাৰিত কাৰ্য',
+    profiles: 'প্রোফাইল',
+    agents: 'এজেন্টসমূহ',
+    artifacts: 'আর্টিফ্যাক্টসমূহ',
+    keybinds: 'কীবৰ্ড চমুপথ',
+    about: 'OpenAmer সম্পৰ্কে',
+    search: 'অনুসন্ধান',
+    language: 'ভাষা',
+    theme: 'থীম',
+    themeLight: 'পোহৰ',
+    themeDark: 'আন্ধাৰ',
+    themeSystem: 'সিস্টেম',
   },
 })

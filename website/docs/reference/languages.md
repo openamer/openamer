@@ -68,7 +68,7 @@ Generated 2026-12-04 from the repository. RTL = right-to-left script.
 | `hy` | Հայերեն | Armenian | 95% | 97% | LTR |
 | `as` | অসমীয়া | Assamese | 95% | 97% | LTR |
 | `av` | Авар | Avaric | 94% | 92% | LTR |
-| `ae` | Avesta | Avestan | 94% | 71% | LTR |
+| `ae` | Avesta | Avestan | 94% | 97% | LTR |
 | `ay` | Aymar aru | Aymara | 93% | 96% | LTR |
 | `az` | Azərbaycan | Azerbaijani | 93% | 97% | LTR |
 | `bm` | Bamanankan | Bambara | 95% | 82% | LTR |
@@ -77,31 +77,31 @@ Generated 2026-12-04 from the repository. RTL = right-to-left script.
 | `be` | Беларуская | Belarusian | 94% | 90% | LTR |
 | `bn` | বাংলা | Bengali | 94% | 97% | LTR |
 | `bh` | भोजपुरी | Bihari | 94% | 97% | LTR |
-| `bi` | Bislama | Bislama | 91% | 67% | LTR |
+| `bi` | Bislama | Bislama | 91% | 97% | LTR |
 | `bs` | Bosanski | Bosnian | 93% | 98% | LTR |
 | `br` | Brezhoneg | Breton | 94% | 97% | LTR |
 | `bg` | Български | Bulgarian | 94% | 99% | LTR |
-| `my` | မြန်မာ | Burmese | 95% | 73% | LTR |
+| `my` | မြန်မာ | Burmese | 95% | 97% | LTR |
 | `ca` | Català | Catalan | 89% | 95% | LTR |
 | `ch` | Chamoru | Chamorro | 93% | 93% | LTR |
-| `ce` | Нохчийн | Chechen | 94% | 88% | LTR |
+| `ce` | Нохчийн | Chechen | 94% | 90% | LTR |
 | `ny` | Chichewa | Chichewa | 95% | 91% | LTR |
-| `cu` | Словѣньскъ | Church Slavic | 94% | 62% | LTR |
+| `cu` | Словѣньскъ | Church Slavic | 94% | 58% | LTR |
 | `cv` | Чӑвашла | Chuvash | 94% | 96% | LTR |
-| `kw` | Cornish | Cornish | 92% | 77% | LTR |
+| `kw` | Cornish | Cornish | 92% | 96% | LTR |
 | `co` | Corsu | Corsican | 94% | 95% | LTR |
 | `cr` | Cree | Cree | 90% | 97% | LTR |
 | `hr` | Hrvatski | Croatian | 93% | 98% | LTR |
 | `cs` | Čeština | Czech | 93% | 98% | LTR |
 | `da` | Dansk | Danish | 92% | 98% | LTR |
-| `dv` | ދިވެހި | Divehi | 94% | 65% | RTL |
+| `dv` | ދިވެހި | Divehi | 94% | 96% | RTL |
 | `nl` | Nederlands | Dutch | 91% | 98% | LTR |
 | `dz` | རྫོང་ཁ | Dzongkha | 95% | 97% | LTR |
 | `en` | English | English | 0% | 0% | LTR |
 | `eo` | Esperanto | Esperanto | 95% | 99% | LTR |
 | `et` | Eesti | Estonian | 94% | 98% | LTR |
 | `ee` | Eʋegbe | Ewe | 95% | 97% | LTR |
-| `fo` | Føroyskt | Faroese | 94% | 77% | LTR |
+| `fo` | Føroyskt | Faroese | 94% | 97% | LTR |
 | `fj` | Na Vosa Vakaviti | Fijian | 95% | 97% | LTR |
 | `fi` | Suomi | Finnish | 95% | 99% | LTR |
 | `fr` | Français | French | 96% | 92% | LTR |
@@ -111,61 +111,61 @@ Generated 2026-12-04 from the repository. RTL = right-to-left script.
 | `ka` | ქართული | Georgian | 95% | 97% | LTR |
 | `de` | Deutsch | German | 95% | 97% | LTR |
 | `el` | Ελληνικά | Greek | 95% | 99% | LTR |
-| `gn` | Avañe\'ẽ | Guarani | 90% | 80% | LTR |
-| `gu` | ગુજરાતી | Gujarati | 95% | 69% | LTR |
+| `gn` | Avañe\'ẽ | Guarani | 90% | 94% | LTR |
+| `gu` | ગુજરાતી | Gujarati | 95% | 97% | LTR |
 | `ht` | Kreyòl ayisyen | Haitian Creole | 93% | 97% | LTR |
 | `ha` | Hausa | Hausa | 93% | 94% | LTR |
 | `he` | עברית | Hebrew | 94% | 96% | RTL |
-| `hz` | Otjiherero | Herero | 93% | 75% | LTR |
+| `hz` | Otjiherero | Herero | 93% | 97% | LTR |
 | `hi` | हिन्दी | Hindi | 95% | 99% | LTR |
-| `ho` | Hiri Motu | Hiri Motu | 91% | 63% | LTR |
+| `ho` | Hiri Motu | Hiri Motu | 91% | 97% | LTR |
 | `hu` | Magyar | Hungarian | 95% | 98% | LTR |
 | `is` | Íslenska | Icelandic | 94% | 97% | LTR |
-| `io` | Ido | Ido | 95% | 56% | LTR |
+| `io` | Ido | Ido | 95% | 97% | LTR |
 | `ig` | Igbo | Igbo | 95% | 94% | LTR |
 | `id` | Bahasa Indonesia | Indonesian | 92% | 98% | LTR |
 | `ia` | Interlingua | Interlingua | 93% | 88% | LTR |
 | `ie` | Interlingue | Interlingue | 92% | 75% | LTR |
 | `iu` | ᐃᓄᒃᑎᑐᑦ | Inuktitut | 90% | 97% | LTR |
-| `ik` | Inupiaq | Inupiaq | 92% | 84% | LTR |
+| `ik` | Inupiaq | Inupiaq | 92% | 76% | LTR |
 | `ga` | Gaeilge | Irish | 95% | 98% | LTR |
 | `it` | Italiano | Italian | 92% | 88% | LTR |
 | `ja` | 日本語 | Japanese | 96% | 99% | LTR |
-| `jv` | Basa Jawa | Javanese | 92% | 96% | LTR |
+| `jv` | Basa Jawa | Javanese | 92% | 97% | LTR |
 | `kl` | Kalaallisut | Kalaallisut | 94% | 97% | LTR |
 | `kn` | ಕನ್ನಡ | Kannada | 95% | 97% | LTR |
-| `kr` | Kanuri | Kanuri | 92% | 79% | LTR |
+| `kr` | Kanuri | Kanuri | 92% | 95% | LTR |
 | `ks` | کٲشُر | Kashmiri | 95% | 97% | LTR |
 | `kk` | Қазақша | Kazakh | 94% | 97% | LTR |
 | `km` | ខ្មែរ | Khmer | 91% | 97% | LTR |
-| `ki` | Gĩkũyũ | Kikuyu | 93% | 91% | LTR |
+| `ki` | Gĩkũyũ | Kikuyu | 93% | 97% | LTR |
 | `rw` | Ikinyarwanda | Kinyarwanda | 95% | 96% | LTR |
-| `rn` | Ikirundi | Kirundi | 94% | 84% | LTR |
+| `rn` | Ikirundi | Kirundi | 94% | 96% | LTR |
 | `kv` | Komi | Komi | 92% | 97% | LTR |
-| `kg` | Kikongo | Kongo | 95% | 67% | LTR |
+| `kg` | Kikongo | Kongo | 95% | 69% | LTR |
 | `ko` | 한국어 | Korean | 94% | 99% | LTR |
 | `kj` | Kuanyama | Kuanyama | 93% | 97% | LTR |
-| `ku` | Kurdî | Kurdish | 94% | 40% | RTL |
+| `ku` | Kurdî | Kurdish | 94% | 38% | RTL |
 | `ky` | Кыргызча | Kyrgyz | 95% | 97% | LTR |
 | `lo` | ລາວ | Lao | 94% | 97% | LTR |
 | `la` | Latina | Latin | 95% | 97% | LTR |
 | `lv` | Latviešu | Latvian | 94% | 98% | LTR |
-| `li` | Limburgish | Limburgish | 92% | 80% | LTR |
-| `ln` | Lingála | Lingala | 89% | 81% | LTR |
+| `li` | Limburgish | Limburgish | 92% | 94% | LTR |
+| `ln` | Lingála | Lingala | 89% | 90% | LTR |
 | `lt` | Lietuvių | Lithuanian | 94% | 98% | LTR |
-| `lu` | Tshiluba | Luba-Katanga | 80% | 65% | LTR |
+| `lu` | Tshiluba | Luba-Katanga | 80% | 97% | LTR |
 | `lb` | Lëtzebuergesch | Luxembourgish | 93% | 93% | LTR |
 | `mk` | Македонски | Macedonian | 74% | 97% | LTR |
-| `mg` | Malagasy | Malagasy | 94% | 76% | LTR |
+| `mg` | Malagasy | Malagasy | 94% | 94% | LTR |
 | `ms` | Bahasa Melayu | Malay | 92% | 96% | LTR |
 | `ml` | മലയാളം | Malayalam | 75% | 97% | LTR |
 | `mt` | Malti | Maltese | 95% | 96% | LTR |
-| `gv` | Manx | Manx | 93% | 73% | LTR |
+| `gv` | Manx | Manx | 93% | 89% | LTR |
 | `mi` | Te Reo Māori | Maori | 86% | 97% | LTR |
-| `mr` | मराठी | Marathi | 94% | 76% | LTR |
-| `mh` | Kajin M̧ajeļ | Marshallese | 79% | 84% | LTR |
-| `mn` | Монгол | Mongolian | 95% | 59% | LTR |
-| `na` | Dorerin Naoero | Nauru | 85% | 77% | LTR |
+| `mr` | मराठी | Marathi | 94% | 97% | LTR |
+| `mh` | Kajin M̧ajeļ | Marshallese | 79% | 97% | LTR |
+| `mn` | Монгол | Mongolian | 95% | 97% | LTR |
+| `na` | Dorerin Naoero | Nauru | 85% | 89% | LTR |
 | `nv` | Diné bizaad | Navajo | 64% | 95% | LTR |
 | `ng` | Ndonga | Ndonga | 94% | 97% | LTR |
 | `ne` | नेपाली | Nepali | 94% | 97% | LTR |
@@ -174,12 +174,12 @@ Generated 2026-12-04 from the repository. RTL = right-to-left script.
 | `no` | Norsk | Norwegian | 95% | 98% | LTR |
 | `nb` | Norwegian Bokmal | Norwegian Bokmal | 94% | 96% | LTR |
 | `nn` | Norwegian Nynorsk | Norwegian Nynorsk | 93% | 69% | LTR |
-| `oc` | Occitan | Occitan | 94% | 70% | LTR |
-| `oj` | Anishinaabemowin | Ojibwa | 91% | 94% | LTR |
-| `or` | ଓଡ଼ିଆ | Oriya | 94% | 78% | LTR |
-| `om` | Afaan Oromoo | Oromo | 94% | 76% | LTR |
+| `oc` | Occitan | Occitan | 94% | 94% | LTR |
+| `oj` | Anishinaabemowin | Ojibwa | 91% | 95% | LTR |
+| `or` | ଓଡ଼ିଆ | Oriya | 94% | 97% | LTR |
+| `om` | Afaan Oromoo | Oromo | 94% | 94% | LTR |
 | `os` | Ирон | Ossetian | 95% | 97% | LTR |
-| `pi` | पालि | Pali | 94% | 67% | LTR |
+| `pi` | पालि | Pali | 94% | 97% | LTR |
 | `ps` | پښتو | Pashto | 94% | 97% | RTL |
 | `fa` | فارسی | Persian | 95% | 99% | RTL |
 | `pl` | Polski | Polish | 93% | 98% | LTR |
@@ -192,54 +192,54 @@ Generated 2026-12-04 from the repository. RTL = right-to-left script.
 | `sm` | Gagana Samoa | Samoan | 94% | 97% | LTR |
 | `sg` | Sängö | Sango | 95% | 97% | LTR |
 | `sa` | संस्कृतम् | Sanskrit | 95% | 97% | LTR |
-| `sc` | Sardu | Sardinian | 95% | 68% | LTR |
+| `sc` | Sardu | Sardinian | 95% | 92% | LTR |
 | `gd` | Gàidhlig | Scottish Gaelic | 92% | 97% | LTR |
 | `sr` | Српски | Serbian | 95% | 97% | LTR |
-| `sn` | chiShona | Shona | 92% | 77% | LTR |
+| `sn` | chiShona | Shona | 92% | 97% | LTR |
 | `ii` | Sichuan Yi | Sichuan Yi | 94% | 95% | LTR |
 | `zh` | 简体中文 | Simplified Chinese | 96% | 99% | LTR |
-| `sd` | سنڌي | Sindhi | 91% | 70% | RTL |
+| `sd` | سنڌي | Sindhi | 91% | 97% | RTL |
 | `si` | සිංහල | Sinhala | 95% | 97% | LTR |
 | `sk` | Slovenčina | Slovak | 93% | 98% | LTR |
 | `sl` | Slovenščina | Slovenian | 95% | 98% | LTR |
 | `so` | Soomaali | Somali | 92% | 97% | LTR |
-| `nr` | isiNdebele | South Ndebele | 94% | 67% | LTR |
-| `st` | Sesotho | Southern Sotho | 94% | 70% | LTR |
+| `nr` | isiNdebele | South Ndebele | 94% | 97% | LTR |
+| `st` | Sesotho | Southern Sotho | 94% | 74% | LTR |
 | `es` | Español | Spanish | 94% | 98% | LTR |
-| `su` | Basa Sunda | Sundanese | 93% | 77% | LTR |
-| `sw` | Kiswahili | Swahili | 94% | 68% | LTR |
-| `ss` | siSwati | Swati | 94% | 64% | LTR |
+| `su` | Basa Sunda | Sundanese | 93% | 96% | LTR |
+| `sw` | Kiswahili | Swahili | 94% | 97% | LTR |
+| `ss` | siSwati | Swati | 94% | 97% | LTR |
 | `sv` | Svenska | Swedish | 94% | 98% | LTR |
-| `tl` | Tagalog | Tagalog | 91% | 96% | LTR |
+| `tl` | Tagalog | Tagalog | 91% | 97% | LTR |
 | `ty` | Reo Tahiti | Tahitian | 96% | 97% | LTR |
-| `tg` | Тоҷикӣ | Tajik | 94% | 81% | LTR |
+| `tg` | Тоҷикӣ | Tajik | 94% | 97% | LTR |
 | `ta` | தமிழ் | Tamil | 94% | 97% | LTR |
 | `tt` | Татарча | Tatar | 95% | 97% | LTR |
 | `te` | తెలుగు | Telugu | 95% | 97% | LTR |
 | `th` | ไทย | Thai | 95% | 99% | LTR |
 | `bo` | བོད་སྐད | Tibetan | 94% | 97% | LTR |
 | `ti` | ትግርኛ | Tigrinya | 95% | 97% | LTR |
-| `to` | Lea faka-Tonga | Tonga | 94% | 68% | LTR |
-| `torbeski` | Torbeški | Torbeški | 95% | 73% | LTR |
+| `to` | Lea faka-Tonga | Tonga | 94% | 78% | LTR |
+| `torbeski` | Torbeški | Torbeški | 95% | 97% | LTR |
 | `zh-hant` | 繁體中文 | Traditional Chinese | 96% | 99% | LTR |
 | `ts` | Xitsonga | Tsonga | 93% | 94% | LTR |
-| `tn` | Setswana | Tswana | 92% | 60% | LTR |
+| `tn` | Setswana | Tswana | 92% | 97% | LTR |
 | `tr` | Türkçe | Turkish | 93% | 97% | LTR |
-| `tk` | Türkmençe | Turkmen | 94% | 78% | LTR |
+| `tk` | Türkmençe | Turkmen | 94% | 79% | LTR |
 | `tw` | Twi | Twi | 96% | 84% | LTR |
 | `uk` | Українська | Ukrainian | 95% | 99% | LTR |
-| `ur` | اردو | Urdu | 94% | 83% | RTL |
+| `ur` | اردو | Urdu | 94% | 97% | RTL |
 | `ug` | ئۇيغۇرچە | Uyghur | 96% | 97% | RTL |
-| `uz` | Oʻzbekcha | Uzbek | 95% | 73% | LTR |
-| `ve` | Tshivenḓa | Venda | 96% | 75% | LTR |
+| `uz` | Oʻzbekcha | Uzbek | 95% | 96% | LTR |
+| `ve` | Tshivenḓa | Venda | 96% | 97% | LTR |
 | `vi` | Tiếng Việt | Vietnamese | 95% | 99% | LTR |
 | `vo` | Volapük | Volapuk | 96% | 97% | LTR |
 | `wa` | Walon | Walloon | 96% | 97% | LTR |
-| `cy` | Cymraeg | Welsh | 93% | 81% | LTR |
-| `fy` | Frysk | Western Frisian | 93% | 77% | LTR |
-| `wo` | Wolof | Wolof | 96% | 74% | LTR |
+| `cy` | Cymraeg | Welsh | 93% | 95% | LTR |
+| `fy` | Frysk | Western Frisian | 93% | 96% | LTR |
+| `wo` | Wolof | Wolof | 96% | 97% | LTR |
 | `xh` | isiXhosa | Xhosa | 95% | 97% | LTR |
 | `yi` | ייִדיש | Yiddish | 96% | 97% | RTL |
 | `yo` | Yorùbá | Yoruba | 96% | 97% | LTR |
-| `za` | Vahcuengh | Zhuang | 96% | 85% | LTR |
+| `za` | Vahcuengh | Zhuang | 96% | 97% | LTR |
 | `zu` | isiZulu | Zulu | 95% | 97% | LTR |
