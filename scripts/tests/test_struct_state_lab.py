@@ -95,6 +95,10 @@ def test_rotor_learns_the_running_sum_on_a_toy_prefix_set():
         chars = "(" * n + ")" * rng.randrange(0, n + 1)
         data.append(([ssl.encode(c) for c in chars], ssl.net_balance(chars)))
     model = lab.Rotor(1, 8, ssl.MAX_DEPTH + 1, random.Random(1))
+    # adam() shuffles with the global RNG, so seeding only the data and the
+    # model is not enough: the test passed alone and failed in the shared run,
+    # where another module had moved the global sequence. Measured 2026-12-02.
+    random.seed(0)
     lab.adam(model, data, 30, 0.05, "ce")
 
     hits = sum(
