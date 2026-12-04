@@ -71,6 +71,42 @@ def check_auth(headers):
 _snapshot_cache = {"ts": 0, "data": {}}
 _snapshot_lock = threading.Lock()
 
+# Values that cannot change while this process runs are resolved behind a TTL
+# instead of on every refresh. Measured 2026-12-04: ``openamer version`` alone
+# cost 5.21s of the snapshot's 9.3s (a full Python CLI start per refresh) and
+# the 1437-file skill walk 1.3s. A client that allows 8s for /api/status saw
+# the endpoint time out, so neither may stay on the request path.
+_cli_version = {"value": "", "ts": 0.0}
+CLI_VERSION_TTL = 300  # seconds a resolved version stays valid
+_skills_cache = {"ts": 0.0, "data": {}}
+SKILLS_TTL = 300  # seconds a cached skill list stays valid
+
+
+def cli_version() -> str:
+    """``openamer version`` behind a TTL and a hard 8s cap.
+
+    Resolving it on every refresh made the snapshot far too slow for a request
+    path, so it is resolved at most once per CLI_VERSION_TTL and never blocks
+    longer than the cap.
+    """
+    now = time.time()
+    if _cli_version["value"] and now - _cli_version["ts"] < CLI_VERSION_TTL:
+        return _cli_version["value"]
+    out, _, _ = run_cmd("openamer version", 8)
+    _cli_version["value"] = out[:200] if out else "?"
+    _cli_version["ts"] = now
+    return _cli_version["value"]
+
+
+def collect_skills_json_cached():
+    """collect_skills_json() behind a TTL — skills change on the order of days."""
+    if _skills_cache["data"] and time.time() - _skills_cache["ts"] < SKILLS_TTL:
+        return _skills_cache["data"]
+    data = collect_skills_json()
+    _skills_cache["ts"] = time.time()
+    _skills_cache["data"] = data
+    return data
+
 
 def run_cmd(cmd, timeout=10):
     """Run shell command, return (stdout, stderr, exit_code)."""
@@ -209,12 +245,8 @@ def collect_system_snapshot():
     snapshot["python"]["version"] = sys.version.split()[0]
     snapshot["python"]["executable"] = sys.executable
 
-    # OpenAmer info
-    try:
-        out, _, _ = run_cmd("openamer version", 10)
-        snapshot["openamer"]["version"] = out[:200] if out else "?"
-    except Exception:
-        snapshot["openamer"]["version"] = "?"
+    # OpenAmer info — resolved behind a TTL, see cli_version()
+    snapshot["openamer"]["version"] = cli_version()
 
     # Health (RAM, CPU, Disk)
     try:
@@ -223,7 +255,7 @@ def collect_system_snapshot():
         snapshot["health"]["ram_total_gb"] = round(mem.total / (1024**3), 1)
         snapshot["health"]["ram_used_gb"] = round(mem.used / (1024**3), 1)
         snapshot["health"]["ram_percent"] = mem.percent
-        cpu = psutil.cpu_percent(interval=0.5)
+        cpu = psutil.cpu_percent(interval=None)  # delta since last call, never blocks
         snapshot["health"]["cpu_percent"] = cpu
         disk = psutil.disk_usage(OPENAMER_HOME.drive + "/" if OPENAMER_HOME.drive else "/")
         snapshot["disk"]["total_gb"] = round(disk.total / (1024**3), 1)
@@ -252,7 +284,7 @@ def collect_system_snapshot():
             snapshot["disk"]["total_gb"] = "?"
 
     # Skills count
-    skills = collect_skills_json()
+    skills = collect_skills_json_cached()
     snapshot["skills_count"] = len(skills)
     snapshot["skills_categories"] = {}
     for sk in skills.values():
@@ -761,8 +793,20 @@ def main():
     t = threading.Thread(target=snapshot_worker, daemon=True)
     t.start()
 
-    # Wait for first snapshot
-    time.sleep(2)
+    # Wait until the cache is actually warm, not for a blind interval.
+    # /api/status serves the cached snapshot and only builds on cold start, so
+    # sleeping a fixed 2s let the socket bind while the first build was still
+    # running and made the first caller pay the whole build again (measured
+    # 2026-12-04: 9.3s inside the request, over the 8s a client allows).
+    warm_deadline = time.time() + 30
+    while time.time() < warm_deadline:
+        with _snapshot_lock:
+            if _snapshot_cache["data"]:
+                break
+        time.sleep(0.1)
+    else:
+        print("[remote-web] Snapshot-Warmup nicht fertig — Server startet trotzdem.",
+              file=sys.stderr)
 
     # Print auth info
     print(f"[remote-web] Auth-Token: {AUTH_TOKEN}", file=sys.stderr)
