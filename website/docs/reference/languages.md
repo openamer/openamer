@@ -53,7 +53,7 @@ A new language is done when its catalog differs from English, the desktop
 
 ## The full list
 
-Generated 2026-11-30 from the repository. RTL = right-to-left script.
+Generated 2026-12-04 from the repository. RTL = right-to-left script.
 
 | Code | Language | English | CLI | Desktop | Dir |
 |---|---|---|---|---|---|
@@ -175,11 +175,11 @@ Generated 2026-11-30 from the repository. RTL = right-to-left script.
 | `nb` | Norwegian Bokmal | Norwegian Bokmal | 94% | 96% | LTR |
 | `nn` | Norwegian Nynorsk | Norwegian Nynorsk | 93% | 69% | LTR |
 | `oc` | Occitan | Occitan | 94% | 70% | LTR |
-| `oj` | Anishinaabemowin | Ojibwa | 91% | 95% | LTR |
+| `oj` | Anishinaabemowin | Ojibwa | 91% | 94% | LTR |
 | `or` | ଓଡ଼ିଆ | Oriya | 94% | 78% | LTR |
 | `om` | Afaan Oromoo | Oromo | 94% | 76% | LTR |
 | `os` | Ирон | Ossetian | 95% | 97% | LTR |
-| `pi` | पालि | Pali | 94% | 64% | LTR |
+| `pi` | पालि | Pali | 94% | 67% | LTR |
 | `ps` | پښتو | Pashto | 94% | 97% | RTL |
 | `fa` | فارسی | Persian | 95% | 99% | RTL |
 | `pl` | Polski | Polish | 93% | 98% | LTR |
