@@ -24,7 +24,7 @@
     "cli_keys": 330,
     "cli_at_least_90pct": 174,
     "cli_at_least_50pct": 185,
-    "desktop_at_least_50pct": 184,
+    "desktop_at_least_50pct": 185,
     "fully_english_locales": []
   },
   "languages": [
@@ -500,8 +500,8 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 2589,
-        "translated_share": 0.898
+        "strings": 2588,
+        "translated_share": 0.8906
       }
     },
     {
@@ -534,8 +534,8 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 2607,
-        "translated_share": 0.5827
+        "strings": 2603,
+        "translated_share": 0.8771
       }
     },
     {
@@ -1537,8 +1537,8 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 2598,
-        "translated_share": 0.3753
+        "strings": 2590,
+        "translated_share": 0.9035
       }
     },
     {
@@ -2013,8 +2013,8 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 2597,
-        "translated_share": 0.692
+        "strings": 2596,
+        "translated_share": 0.7045
       }
     },
     {
@@ -2540,8 +2540,8 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 2611,
-        "translated_share": 0.7365
+        "strings": 2609,
+        "translated_share": 0.7673
       }
     },
     {
