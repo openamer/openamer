@@ -7,6 +7,18 @@ on:
         description: Number of parallel test slices
         type: number
         default: 8
+      enabled:
+        description: >
+          Whether the Python lane is affected by this change. The caller always
+          invokes this workflow so the three required status checks it reports
+          ("Generate slices", "e2e", "OAC genesis contract is generated")
+          always exist; when false every job is skipped, and a skipped required
+          check is satisfied. Gating the *caller* instead left those checks at
+          "Expected - waiting for status to be reported" forever, which made a
+          docs-only pull request unmergeable for anyone without an admin bypass
+          (measured 2026-12-04 on PR #566).
+        type: boolean
+        default: true
 
 permissions:
   contents: read
@@ -19,6 +31,7 @@ concurrency:
 jobs:
   generate:
     name: "Generate slices"
+    if: inputs.enabled
     runs-on: ubuntu-latest
     timeout-minutes: 10
     outputs:
@@ -47,6 +60,7 @@ jobs:
 
   oac-genesis:
     name: "OAC genesis contract is generated"
+    if: inputs.enabled
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -81,6 +95,7 @@ jobs:
 
   test:
     name: Run tests slice ${{ matrix.slice.index }}/${{ inputs.slice_count }}
+    if: inputs.enabled
     needs: generate
     runs-on: ubuntu-latest
     timeout-minutes: 30
@@ -203,7 +218,7 @@ jobs:
     # last measured green — so the mis-bucketing that caused the failure was
     # replayed on every subsequent run. Slices that did finish still publish
     # their durations; the merge below simply unions what arrived.
-    if: always() && github.ref == 'refs/heads/main'
+    if: always() && inputs.enabled && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -274,6 +289,7 @@ jobs:
           key: test-durations-${{ github.run_id }}
 
   e2e:
+    if: inputs.enabled
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:

@@ -67,7 +67,13 @@ jobs:
   tests:
     name: Python tests
     needs: detect
-    if: needs.detect.outputs.python == 'true'
+    # Always called on pull requests, deliberately NOT gated on the python
+    # lane. Three of this workflow's jobs are required status checks, and a
+    # skipped *caller* creates no check-run for the jobs it would have called:
+    # they stay at "Expected - waiting for status to be reported" forever,
+    # which makes a docs-only PR unmergeable for anyone without an admin
+    # bypass (measured 2026-12-04, PR #566). The lane is gated inside the
+    # workflow instead, on the `enabled` input.
     uses: ./.github/workflows/tests.yml
     # No `timeout-minutes` on this job. A job that calls a reusable workflow
     # accepts only name, uses, with, secrets, needs, if, permissions,
@@ -84,14 +90,18 @@ jobs:
     # Smaller slices finish inside the window instead of being cut off by it.
     with:
       slice_count: 12
+      enabled: ${{ needs.detect.outputs.python == 'true' }}
 
   lint:
     name: Python lints
     needs: detect
-    if: needs.detect.outputs.python == 'true'
+    # Same reasoning as `tests` above: "ruff enforcement (blocking)" and
+    # "Windows footguns (blocking)" are required status checks, so the caller
+    # must run on every pull request. The lane is gated inside, on `enabled`.
     uses: ./.github/workflows/lint.yml
     with:
       event_name: ${{ needs.detect.outputs.event_name }}
+      enabled: ${{ needs.detect.outputs.python == 'true' }}
 
   js-tests:
     name: JS & TS checks
@@ -128,9 +138,12 @@ jobs:
     uses: ./.github/workflows/history-check.yml
 
   contributor-check:
+    # Not lane-gated: attribution is about the commits in the pull request, not
+    # about the Python lane, and "Check contributors / check-attribution" is a
+    # required status check - gating the caller meant it never reported at all
+    # on a docs-only PR. Runs on every change.
     name: Check contributors
     needs: detect
-    if: needs.detect.outputs.python == 'true'
     uses: ./.github/workflows/contributor-check.yml
 
   uv-lockfile:
