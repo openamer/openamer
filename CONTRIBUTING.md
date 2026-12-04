@@ -948,6 +948,47 @@ refactor/description   # Code restructuring
 3. **Check cross-platform impact**: If you touch file I/O, process management, or terminal handling, consider macOS, Linux, and WSL2
 4. **Keep PRs focused**: One logical change per PR. Don't mix a bug fix with a refactor with a new feature.
 
+### Required status checks
+
+`main` is protected. A PR merges only when the branch is up to date with
+`main` (`strict: true`), it has at least one approving review, and all 14
+required status checks pass.
+
+Lints and tests:
+
+- `Detect affected areas`
+- `Python tests / Generate slices`
+- `Python tests / e2e`
+- `Python tests / OAC genesis contract is generated`
+- `Python lints / ruff enforcement (blocking)`
+- `Python lints / Windows footguns (blocking)`
+- `Check uv.lock / uv lock --check`
+
+Policy and supply chain:
+
+- `Deny unrelated histories / check-common-ancestor`
+- `Check contributors / check-attribution`
+- `Upstream independence / upstream independence (blocking)`
+- `Supply-chain scan / Scan PR for critical supply chain risks`
+- `Supply-chain scan / Aggregate review statuses`
+- `OSV scan / Scan lockfiles / osv-scan`
+- `openamer-assist`
+
+Most of these live in lane-gated workflows. `scripts/ci/classify_changes.py`
+maps the changed paths to lanes, and `ci.yml` passes that result into each
+reusable workflow, which then gates its own jobs on it. Two consequences are
+worth knowing before you wonder why a check is missing:
+
+- **A change anywhere under `.github/` fails open.** Every lane counts as
+  affected, so all checks run even for a workflow-only edit.
+- **A lane with nothing to do reports `skipped`, not nothing.** A required
+  check has to produce a check-run either way. A *caller* job that is skipped
+  by a path gate creates no check-run for the jobs it would have called, which
+  leaves those required contexts stuck at "Expected — waiting for status to be
+  reported" indefinitely. For a PR that touches no `.py`, `.pth`, `setup.cfg`
+  or `pyproject.toml` file, the two `Supply-chain scan` checks therefore report
+  `skipped`, which satisfies the requirement.
+
 ### PR description
 
 Include:

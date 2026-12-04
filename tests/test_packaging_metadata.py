@@ -3,6 +3,8 @@ import re
 import tomllib
 from pathlib import Path
 
+from packaging.version import InvalidVersion, Version
+
 import pytest
 
 
@@ -388,11 +390,22 @@ def test_uv_lock_pins_the_pyproject_version():
 
     Asserted as a relation between the two files (never a frozen literal), so
     the next release keeps it true without editing this test.
+
+    Compared as PEP 440 versions, not as raw strings. ``uv lock`` writes the
+    normalised form, so a pyproject that says ``2026.12.01`` is pinned in
+    uv.lock as ``2026.12.1``; a byte comparison called two spellings of the
+    same version a mismatch and red-lit every slice (measured 2026-12-04, main
+    head c5dbbb0a3). ``scripts/daily-release.py`` writes the unpadded CalVer
+    form, but a hand repair can introduce the padded one.
     """
     declared = _project_version_from_pyproject()
     locked = _uv_lock_pinned_version("openamer-agent")
     assert locked is not None, "openamer-agent not found in uv.lock"
-    assert locked == declared, (
+    try:
+        same = Version(locked) == Version(declared)
+    except InvalidVersion:
+        same = locked == declared
+    assert same, (
         f"uv.lock pins openamer-agent {locked} but pyproject.toml declares "
         f"{declared} — run `uv lock` and commit the lockfile; `uv sync "
         f"--locked` fails on every CI slice until then"
