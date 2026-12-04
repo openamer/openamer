@@ -1,0 +1,5 @@
+{
+  "assistant.tool.prefixes.browser": "Browser",
+  "shell.statusbar.backendVersion": "Backend v${version}",
+  "shell.statusbar.desktopVersion": "OpenAmer Desktop v${version}"
+}

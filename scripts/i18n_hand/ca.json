@@ -1,0 +1,5 @@
+{
+  "cron.states.error": "error",
+  "profiles.color": "Color…",
+  "shell.statusbar.clientLabel": "client v${version}"
+}
