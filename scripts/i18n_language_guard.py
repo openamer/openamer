@@ -285,6 +285,23 @@ def catalog_codes() -> list[str]:
     return sorted(p.stem for p in I18N.glob("*.ts") if p.stem not in NOT_CATALOGS)
 
 
+def foreign_tokens(code: str, i18n: Path | None = None) -> list[Token]:
+    """Tokens whose value is visibly not written in ``code``'s language.
+
+    The detector ``measure()`` counts, exposed so a repair tool can rewrite
+    exactly what the guard flags instead of guessing which values are foreign.
+    """
+    base = i18n or I18N
+    path = base / f"{code}.ts"
+    if not path.exists():
+        return []
+    en = values_by_path(base / "en.ts")
+    tokens = parse(path.read_text(encoding="utf-8"))
+    allowed = _locale_scripts(tokens)
+    return [t for t in tokens
+            if t.value != en.get(t.path) and is_foreign(t.value, code, allowed)]
+
+
 def measure(code: str) -> dict:
     """Foreign share of one catalog — locale-agnostic.
 
@@ -297,9 +314,7 @@ def measure(code: str) -> dict:
         return {"code": code, "missing": True}
     en = values_by_path(I18N / "en.ts")
     tokens = parse(path.read_text(encoding="utf-8"))
-    allowed = _locale_scripts(tokens)
-    foreign = [t for t in tokens
-               if t.value != en.get(t.path) and is_foreign(t.value, code, allowed)]
+    foreign = foreign_tokens(code)
     total = len(tokens)
     return {
         "code": code,
