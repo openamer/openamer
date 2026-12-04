@@ -1901,8 +1901,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       goForward: 'Ya phambili',
       sendEdited: 'Ruma mbuelo yo hulisiwaho',
       attachingFile: 'U vhambadza…',
-      resumeWhenBackgroundDone: count =>
-        count === 1
+      resumeWhenBackgroundDone: count => count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       today: time => `Ṋamusi, ${time}`,
@@ -3111,7 +3110,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       hype: {
         headlines: [
           'A YA KHA KHA! NDI LINGILE UKU SHIPA!',
-          'OPENAMER ONLINE. LFG.',
+          'OPENAMER KHA INTHANETE. NDI KHOU ṰOḒA TSHIGWADA.',
           'Seshini ya vhutshilo, W dza vhunzhi',
           'KHAKHA U DIRIWE',
           'Ndi lingile. Ndi lingile kha khulu. Ndi lingile zwavhuḓi.',

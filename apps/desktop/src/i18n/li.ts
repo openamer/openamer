@@ -2100,8 +2100,7 @@ Laot leeg um de ${mode} standaard te behawen.`,
       stopReading: 'Stop mit veurleze',
       readAloud: 'Veurleze',
       editMessage: 'Bericht bewirke',
-      resumeWhenBackgroundDone: count =>
-        count === 1
+      resumeWhenBackgroundDone: count => count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       today: time => `Huuj, ${time}`,

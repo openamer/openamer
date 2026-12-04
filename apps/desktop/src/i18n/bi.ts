@@ -3063,7 +3063,7 @@ Litim i emti blong kipim ${mode} difolt.`,
         headlines: [
           'Redi.',
           'Wetem input',
-          'Go.',
+          'Ale.',
           'Stendim bai',
           'Yu move nao',
         ],
