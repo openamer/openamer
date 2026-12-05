@@ -45,18 +45,19 @@ export const fo = defineLocale({
     off: 'Af',
     formatJson: 'Skrá JSON',
     send: 'Senda',
-    tryHint: term => `Próva “${term}”`,
+    tryHint: term => `Próva “${term}”`
   },
   notifications: {
     errors: {
       elevenLabsRejectedKey: 'ElevenLabs hafnaði API-nøkklan (401).',
       gatewayAuthFailed: 'Gateway-oyðkenning mislukin — sítt API_SERVER_KEY.',
-      methodNotAllowed: 'Desktop-bakgrunnur hafnaði hesi roynd (405 Method Not Allowed). Reynir aftur OpenAmer Desktop.',
+      methodNotAllowed:
+        'Desktop-bakgrunnur hafnaði hesi roynd (405 Method Not Allowed). Reynir aftur OpenAmer Desktop.',
       microphonePermission: 'Mikrofon-leyfi var hafnað.',
       openaiRejectedApiKey: 'OpenAI hafnaði API-nøkklan.',
       openaiTtsNeedsKey: 'OpenAI TTS tørkar VOICE_TOOLS_OPENAI_KEY ella OPENAI_API_KEY.',
       elevenLabsNeedsKey: 'ElevenLabs STT tørkar ELEVENLABS_API_KEY.',
-      openaiRejectedApiKeyWithStatus: status => `OpenAI avvísti API lyklin (${status} invalid_api_key).`,
+      openaiRejectedApiKeyWithStatus: status => `OpenAI avvísti API lyklin (${status} invalid_api_key).`
     },
     voice: {
       configureSpeechToText: 'Stilla tal-til-tekst til at brúka tal-tilstand.',
@@ -75,7 +76,7 @@ export const fo = defineLocale({
       transcriptionFailed: 'Tal-umskrift feilnað.',
       transcriptionUnavailable: 'Tónleika-tekstur er ikki til tilgongd enn.',
       tryRecordingAgain: 'Prøv at taka upp aftur.',
-      unavailable: 'Tónleika ikki til tilgongd',
+      unavailable: 'Tónleika ikki til tilgongd'
     },
     region: 'Tilkynningar',
     hide: 'Goli',
@@ -86,7 +87,8 @@ export const fo = defineLocale({
     copyDetail: 'Kopiera detalj',
     copyDetailFailed: 'Kundi ikki kopiera tilkynning detalj',
     backendOutOfDateTitle: 'Backend er útdatert',
-    backendOutOfDateMessage: 'Dín OpenAmer backend er eldri enn hesi desktop-útgáva og kann ikki virka rætt. Uppdatera fyri at samstilla.',
+    backendOutOfDateMessage:
+      'Dín OpenAmer backend er eldri enn hesi desktop-útgáva og kann ikki virka rætt. Uppdatera fyri at samstilla.',
     installMethodUnsupportedTitle: 'Óstøttur installasjónarmót',
     updateOpenAmer: 'Uppdatera OpenAmer',
     updateReadyTitle: 'Uppdatering fúll',
@@ -102,10 +104,10 @@ export const fo = defineLocale({
       turnErrorTitle: 'Rúð miseydnaðist',
       backgroundDoneTitle: 'Bakgrunnsgerð lokið',
       backgroundFailedTitle: 'Bakgrunnsgerð miseydnaðist',
-      creditsTitle: 'Krediter',
+      creditsTitle: 'Krediter'
     },
     more: count => `${count} meira ${count === 1 ? 'notification' : 'notifications'}`,
-    updateReadyMessage: count => `${count} nýr broytingur ${count === 1 ? '' : 's'} tilgjengeg.`,
+    updateReadyMessage: count => `${count} nýr broytingur ${count === 1 ? '' : 's'} tilgjengeg.`
   },
   keybinds: {
     set: 'Setta',
@@ -114,7 +116,7 @@ export const fo = defineLocale({
       profiles: 'Profilir',
       session: 'Sesión',
       navigation: 'Navigering',
-      view: 'Sýn',
+      view: 'Sýn'
     },
     actions: {
       'keybinds.openPanel': 'Opna tastaturskort',
@@ -193,7 +195,7 @@ export const fo = defineLocale({
       'view.toggleSidebar': 'Umskift samtalasíðu',
       'view.toggleRightSidebar': 'Umskift fílaleiðara',
       'view.toggleReview': 'Umskift yfirlitsglugga',
-      'view.showFiles': 'Vís fílaleiðara',
+      'view.showFiles': 'Vís fílaleiðara'
     },
     title: 'Tastatøkur',
     search: 'Leita í tastatøkur…',
@@ -202,7 +204,7 @@ export const fo = defineLocale({
     resetAll: 'Endurstilla øll',
     pressKey: 'Trýst á ein lykil…',
     subtitle: open => `Trýst á stuttur fyri at skifta hann · ${open} opnar hesi paneli aftur.`,
-    conflictWith: label => `Eisini knýtt at “${label}”`,
+    conflictWith: label => `Eisini knýtt at “${label}”`
   },
   language: {
     label: 'Tungumál',
@@ -211,7 +213,7 @@ export const fo = defineLocale({
     saveError: 'Tungumál uppfærslu mistókst',
     switchTo: 'Skip tungumál',
     searchPlaceholder: 'Leita eftir tungumálum…',
-    noResults: 'Einki tungumál funnin',
+    noResults: 'Einki tungumál funnin'
   },
   settings: {
     closeSettings: 'Loysa stillingar',
@@ -236,17 +238,18 @@ export const fo = defineLocale({
       billing: 'Fakturering',
       notifications: 'Frætingar',
       plugins: 'Tíðendir',
-      mcp: 'MCP',
+      mcp: 'MCP'
     },
     plugins: {
       empty: 'Einki desktop-plugins enn installerað.',
       kinds: {
         bundled: 'bundin',
         disk: 'á diski',
-        runtime: 'tíðarvirkni',
+        runtime: 'tíðarvirkni'
       },
       title: 'Sniðartíðendir',
-      blurb: 'UI-útbøtingar eru lodnar inn í appina — innbygdar í buildinum, ella droppaðar í desktop-plugins-mappa (har á meðal tíðendir, sum OpenAmer skrivar). At gera eina tíðend óvirka tekur henni úr live og heldur fram við endurræstingar.',
+      blurb:
+        'UI-útbøtingar eru lodnar inn í appina — innbygdar í buildinum, ella droppaðar í desktop-plugins-mappa (har á meðal tíðendir, sum OpenAmer skrivar). At gera eina tíðend óvirka tekur henni úr live og heldur fram við endurræstingar.',
       openFolder: 'Opna tíðendamappa',
       rescan: 'Skanna endur',
       reveal: 'Vís í skráastjóra',
@@ -254,39 +257,40 @@ export const fo = defineLocale({
       disable: 'Gera óvirkt',
       failed: 'Mishekkur',
       count: n => `${n} installerað`,
-      manage: 'Stýra agent-pluginum',
+      manage: 'Stýra agent-pluginum'
     },
     notifications: {
       title: 'Tilkynningar',
-      intro: 'Innbyggdar desktop-tilkynningar, atskildar frá app-tilkynningar. Hetta er tænastur-álag — hvør tölva heldur sínum eigum stillingum.',
+      intro:
+        'Innbyggdar desktop-tilkynningar, atskildar frá app-tilkynningar. Hetta er tænastur-álag — hvør tölva heldur sínum eigum stillingum.',
       enableAll: 'Virkja tilkynningar',
       enableAllDesc: 'Hovedskiftur. Sløttu av fyri at sløtta allar tilkynningar neðrá.',
       focusedHint: 'Fullgerð tilkynningar berast eingin ein, tá OpenAmer er í bakgrunni.',
       kinds: {
         approval: {
           label: 'Samtykkni tørv',
-          description: 'Ein skipun bíður eftir at tú samtykkir ella hafnar.',
+          description: 'Ein skipun bíður eftir at tú samtykkir ella hafnar.'
         },
         input: {
           label: 'Inngangur tørv',
-          description: 'OpenAmer spurgði ein spurningar ella tørvar loyniorð ella heili.',
+          description: 'OpenAmer spurgði ein spurningar ella tørvar loyniorð ella heili.'
         },
         turnDone: {
           label: 'Svar klár',
-          description: 'Ein vegin klárað, tá OpenAmer var í bakgrunni.',
+          description: 'Ein vegin klárað, tá OpenAmer var í bakgrunni.'
         },
         turnError: {
           label: 'Vegin miseyd',
-          description: 'Ein vegin lokaði við eini villa.',
+          description: 'Ein vegin lokaði við eini villa.'
         },
         backgroundDone: {
           label: 'Bakgrunnsverkandi klárað',
-          description: 'Ein bakgrunns terminalskipun klárað.',
+          description: 'Ein bakgrunns terminalskipun klárað.'
         },
         credits: {
           label: 'Kredit tilkynningar',
-          description: 'Kreditágangur er haldið í hvørð ella endurheimt.',
-        },
+          description: 'Kreditágangur er haldið í hvørð ella endurheimt.'
+        }
       },
       test: 'Send test notifikasjon',
       testTitle: 'OpenAmer',
@@ -295,7 +299,7 @@ export const fo = defineLocale({
       testUnsupported: 'Tað system støttar ikki native notifikasjonir.',
       completionSoundTitle: 'Fullføring lyti',
       completionSoundDesc: 'Spilar, tá ein agentur runde er fullførð. Vel ein forstilling og forhoyr her.',
-      completionSoundPreview: 'Forhoyr',
+      completionSoundPreview: 'Forhoyr'
     },
     config: {
       none: 'Einki',
@@ -311,7 +315,7 @@ export const fo = defineLocale({
       imported: 'Stillingar innimportaðar',
       invalidJson: 'Ógildur stilling JSON',
       keepAwakeTitle: 'Halda tölvu vakna',
-      keepAwakeDesc: 'Støðva at tölvan dør, so at naturnirðir heldur áfram. Skjárinn kann enn dýpa.',
+      keepAwakeDesc: 'Støðva at tölvan dør, so at naturnirðir heldur áfram. Skjárinn kann enn dýpa.'
     },
     credentials: {
       pasteKey: 'Líma lykil',
@@ -321,7 +325,7 @@ export const fo = defineLocale({
       remove: 'Fjarlægja',
       getKey: 'Fá lykil',
       saving: 'Goymir',
-      pasteLabelKey: label => `Lísta ${label} lykkel`,
+      pasteLabelKey: label => `Lísta ${label} lykkel`
     },
     mcp: {
       reloadFailed: 'MCP endurloðning mislukkin',
@@ -383,10 +387,11 @@ export const fo = defineLocale({
       catalogInstallStarted: name => `Setur ${name} upp... gildir fyri nýjar sessiónir tá tað er liðugt.`,
       catalogInstallFailed: name => `Misstukkist at seta ${name} upp`,
       catalogEnvPrompt: name => `${name} krevur skilríki`,
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} virkt`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} virkt`,
       authenticatedMessage: (server, count) => `${server}: ${count} tól`,
       enableTool: tool => `Virkja ${tool}`,
-      disableTool: tool => `Ovirkja ${tool}`,
+      disableTool: tool => `Ovirkja ${tool}`
     },
     model: {
       model: 'Modell',
@@ -397,7 +402,8 @@ export const fo = defineLocale({
       defaultsFailed: 'Gat ikki sparað standardar fyri modell',
       auxiliaryTitle: 'Yvirligar modeller',
       resetAllToMain: 'Endursettu alt til heildar',
-      auxiliaryDesc: 'Hjálparverk keyra sjálvvirkandi á heildar-modellina. Tildýð ein dedikerad modell til at yvirskrifa.',
+      auxiliaryDesc:
+        'Hjálparverk keyra sjálvvirkandi á heildar-modellina. Tildýð ein dedikerad modell til at yvirskrifa.',
       setToMain: 'Set til heildar',
       change: 'Breyta',
       autoUseMain: 'auto · brúka heildar-modell',
@@ -408,40 +414,40 @@ export const fo = defineLocale({
       tasks: {
         vision: {
           label: 'Sjón',
-          hint: 'Mynd-analys',
+          hint: 'Mynd-analys'
         },
         web_extract: {
           label: 'Vefur-úttak',
-          hint: 'Síðu-samantekt',
+          hint: 'Síðu-samantekt'
         },
         compression: {
           label: 'Kompresjon',
-          hint: 'Samstøða samlagning',
+          hint: 'Samstøða samlagning'
         },
         skills_hub: {
           label: 'Færdigahópur',
-          hint: 'Færdigaskur',
+          hint: 'Færdigaskur'
         },
         approval: {
           label: 'Afturkomment',
-          hint: 'Snar sjálv-æftur',
+          hint: 'Snar sjálv-æftur'
         },
         mcp: {
           hint: 'MCP verktyr rútning',
-          label: 'MCP',
+          label: 'MCP'
         },
         title_generation: {
           label: 'Títulgerð',
-          hint: 'Økuttítlar',
+          hint: 'Økuttítlar'
         },
         curator: {
           label: 'Kuratør',
-          hint: 'Færdiganvøtnur greining',
-        },
+          hint: 'Færdiganvøtnur greining'
+        }
       },
       loading: 'Hleð inn modellstillingar…',
       appliesDesc: 'Gildir á nýggjar økurnar. Brúka modellvalið í samrøðarin fyri at skipta aktivt samrøð.',
-      provider: 'Teyðari',
+      provider: 'Teyðari'
     },
     sections: {
       appearance: 'Útseð',
@@ -451,7 +457,7 @@ export const fo = defineLocale({
       voice: 'Tón',
       advanced: 'Avanzert',
       model: 'Mynstur',
-      chat: 'Samtal',
+      chat: 'Samtal'
     },
     searchPlaceholder: {
       about: 'Um OpenAmer Desktop',
@@ -459,11 +465,12 @@ export const fo = defineLocale({
       gateway: 'Gateway samanslutning...',
       keys: 'Leita eftir API-nøkulum...',
       mcp: 'Leita eftir MCP-tenarum...',
-      sessions: 'Leita eftir arkhiverðum samtalalotum...',
+      sessions: 'Leita eftir arkhiverðum samtalalotum...'
     },
     appearance: {
       embedsTitle: 'Innryktar innbyggingar',
-      embedsDesc: 'Ríkar forsýnir hleðjast frá ytri síðum (YouTube, X, …). Spørg viser ein staðhal, før tú loyvir; Alltid hleðst sjálvvirk; Af heldur vanliga links.',
+      embedsDesc:
+        'Ríkar forsýnir hleðjast frá ytri síðum (YouTube, X, …). Spørg viser ein staðhal, før tú loyvir; Alltid hleðst sjálvvirk; Af heldur vanliga links.',
       embedsAsk: 'Spørg',
       embedsAlways: 'Alltid',
       embedsOff: 'Af',
@@ -474,7 +481,8 @@ export const fo = defineLocale({
       themeTitle: 'Tema',
       themeDesc: 'Buregarðspaletter einungis. Valin mód er viðmótið.',
       installTitle: 'Setta upp frá VS Code',
-      installDesc: 'Líma Marketplace-útreiðslur ID (t.d. dracula-theme.theme-dracula) til at umbreyta hans fargtema til einu buregarðspalett.',
+      installDesc:
+        'Líma Marketplace-útreiðslur ID (t.d. dracula-theme.theme-dracula) til at umbreyta hans fargtema til einu buregarðspalett.',
       installButton: 'Setta upp',
       installing: 'Sett upp…',
       installError: 'Kundi ikki setta upp tað tema.',
@@ -484,8 +492,10 @@ export const fo = defineLocale({
         title: 'Dýr',
         turnOnFailed: 'Kundi ikki slá petin á.',
         turnOffFailed: 'Kundi ikki slá petin av.',
-        intro: 'Tak ein hendingardygna petdex-varð, sum flýst yvir appin og svarar til tíð OpenAmer ger — rennir medan verkstoy vógu, gleðisk at sleppi, og sulur í villum.',
-        restartHint: 'Dýrini tríva ein skjótan endurstart — appið í gongu varð startað, áðrenn hesin feature varð lögd. Sítt OpenAmer og opnað tað aftur, síðan kom aftur her.',
+        intro:
+          'Tak ein hendingardygna petdex-varð, sum flýst yvir appin og svarar til tíð OpenAmer ger — rennir medan verkstoy vógu, gleðisk at sleppi, og sulur í villum.',
+        restartHint:
+          'Dýrini tríva ein skjótan endurstart — appið í gongu varð startað, áðrenn hesin feature varð lögd. Sítt OpenAmer og opnað tað aftur, síðan kom aftur her.',
         on: 'Tá',
         off: 'Frá',
         scaleTitle: 'Stærð',
@@ -515,10 +525,11 @@ export const fo = defineLocale({
         adoptFailed: slug => `Kundi ikki taka við ${slug}`,
         uninstallFailed: slug => `Kundi ikki deinstallera ${slug}`,
         renameFailed: slug => `Kundi ikki heita ${slug} øðrutrú`,
-        exportFailed: slug => `Kundi ikki eksporta ${slug}`,
+        exportFailed: slug => `Kundi ikki eksporta ${slug}`
       },
       title: 'Útsýni',
-      intro: 'Hetta eru skjástillingar einast á sniði. Stillingin stýrir birktu, meðan þemað stýrir accenti-litunum og útsýni samtalaflakanna.',
+      intro:
+        'Hetta eru skjástillingar einast á sniði. Stillingin stýrir birktu, meðan þemað stýrir accenti-litunum og útsýni samtalaflakanna.',
       colorMode: 'Litaform',
       colorModeDesc: 'Veldu fast form ella let OpenAmer fylgja systemstillingini þinni.',
       toolViewTitle: 'Kall av amboðum',
@@ -528,11 +539,12 @@ export const fo = defineLocale({
       translucencyDesc: 'Sjáð heimafrí gjøgnum allan gluggan. Bert macOS og Windows.',
       backdropTitle: 'Chatbakgrunnur',
       backdropDesc: 'Svørt mjóka mynd av støðuni bak fyri samrøðuna.',
-      uiScaleDesc: (percent: number) => `Skalar tekst og stýringum í øllum appinum. Cmd/Ctrl við +, - og 0 virkar eisini. Núverandi: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `Skalar tekst og stýringum í øllum appinum. Cmd/Ctrl við +, - og 0 virkar eisini. Núverandi: ${percent}%.`,
       embedsReset: (count: number) => `Nulstilling ${count} loyvt ${count === 1 ? 'service' : 'services'}`,
       themeProfileNote: profile => `Savdað fyri ${profile} profilin — hvør profil heldur sín eigið tema.`,
       installPlaceholder: 'útgevari.viðbót',
-      installed: name => `Installerað “${name}”.`,
+      installed: name => `Installerað “${name}”.`
     },
     about: {
       versionUnavailable: 'Útgáva ikki tilgjøng',
@@ -549,7 +561,8 @@ export const fo = defineLocale({
       tapCheck: 'Trykka á "Skoðað núna" fyri at leita eftir uppdateringum.',
       justNowSuffix: '· núna',
       automaticUpdates: 'Sjálvvirkandi uppdateringar',
-      automaticUpdatesDesc: 'OpenAmer letur eftir uppdateringar sjálvvirkandi í bakgrunni og lítur til at vita, hvenær ein er fúna.',
+      automaticUpdatesDesc:
+        'OpenAmer letur eftir uppdateringar sjálvvirkandi í bakgrunni og lítur til at vita, hvenær ein er fúna.',
       never: 'aldrei',
       justNow: 'núna',
       heading: 'OpenAmer Skriviborð',
@@ -559,7 +572,7 @@ export const fo = defineLocale({
       branchCommit: (branch, commit) => `Grein ${branch} · Commit ${commit}`,
       minAgo: count => `fyri ${count} min síðani`,
       hoursAgo: count => `fyri ${count} tímar síðani`,
-      daysAgo: count => `fyri ${count} dagar síðani`,
+      daysAgo: count => `fyri ${count} dagar síðani`
     },
     envActions: {
       credentialActions: 'Kennitala-aksjónir',
@@ -570,7 +583,7 @@ export const fo = defineLocale({
       replace: 'Skipta út',
       clear: 'Tøm',
       actionsFor: label => `Handlingar fyri ${label}`,
-      set: 'Setja',
+      set: 'Setja'
     },
     gateway: {
       loading: 'Hentar gateway-innstillingar...',
@@ -578,12 +591,14 @@ export const fo = defineLocale({
       unavailableDesc: 'Desktop IPC-broin eksponera ikki gateway-innstillingar.',
       title: 'Gateway-tilkopling',
       envOverride: 'Umhverfis-tilbøkur',
-      intro: 'OpenAmer Desktop byrjar sjálvvirk lokál gateway. Brúka fjar-gateway, tá tú vil at appin stýra ein núverandi OpenAmer backend á ein annan maskini ella á bak við ein tryggur proxy. Vel eitt profil neðans at gefa tað sín egna fjar-host.',
+      intro:
+        'OpenAmer Desktop byrjar sjálvvirk lokál gateway. Brúka fjar-gateway, tá tú vil at appin stýra ein núverandi OpenAmer backend á ein annan maskini ella á bak við ein tryggur proxy. Vel eitt profil neðans at gefa tað sín egna fjar-host.',
       appliesTo: 'Gildir fyri',
       allProfiles: 'Allir profilar',
       defaultConnection: 'Sjálvvirk tilkopling fyri kvart profil, sum ikki hevur ein egna tilbøkur.',
       envOverrideTitle: 'Umhverfisvariablar stýra hesi desktop-sesjón.',
-      envOverrideDesc: 'Tømma OPENAMER_DESKTOP_REMOTE_URL og OPENAMER_DESKTOP_REMOTE_TOKEN at brúka innstillingarnar neðans.',
+      envOverrideDesc:
+        'Tømma OPENAMER_DESKTOP_REMOTE_URL og OPENAMER_DESKTOP_REMOTE_TOKEN at brúka innstillingarnar neðans.',
       diagnosticsDesc: 'Sýna desktop.log í skráarstjóranum — gagnleg við gateway‑feil',
       openLogs: 'Opna loggar',
       incompleteTitle: 'Fjarlæg gateway ófullkomin',
@@ -616,7 +631,7 @@ export const fo = defineLocale({
       cloudNoAgents: {
         before: 'Ongin agentar funn á hesum konta. Skap eina í',
         linkText: 'OpenAmer-portalin',
-        after: ', og endurvak ein.',
+        after: ', og endurvak ein.'
       },
       cloudRefresh: 'Endurvaka',
       cloudConnect: 'Knýta',
@@ -632,15 +647,19 @@ export const fo = defineLocale({
       remoteUrlTitle: 'Fjarlægt URL',
       remoteUrlDesc: 'Grunn-URL fyri bakendan á fjarlæta stýriborði. Prefiks av vegum eru stuð, til dømis /openamer.',
       probing: 'Kontrollar hvussu hetta gatewayen autentiserar…',
-      probeError: 'Kundi ikki ná hetta gatewayen enn. Kannað URL-ið — autentiseringsmátreurin kemur fram, tá hon svarar.',
+      probeError:
+        'Kundi ikki ná hetta gatewayen enn. Kannað URL-ið — autentiseringsmátreurin kemur fram, tá hon svarar.',
       signedIn: 'Innskrivaður',
       signIn: 'Log inn',
       signOut: 'Log út',
       authTitle: 'Autentisering',
-      authSignedInPassword: 'Hetta gatewayen brúkar notandanafn og lyklið. Þú ert innskrivaður; sessionin endurvak sjálvvirkandi.',
+      authSignedInPassword:
+        'Hetta gatewayen brúkar notandanafn og lyklið. Þú ert innskrivaður; sessionin endurvak sjálvvirkandi.',
       authSignedInOauth: 'Hetta gatewayen brúkar OAuth. Þú ert innskrivaður; sessionin endurvak sjálvvirkandi.',
-      authNeedsPassword: 'Hetta gatewayen brúkar notandanafn og lyklið. Log inn til at hevja leyfi fyri hetta skrivstovaforrit.',
-      tokenDesc: 'Session-tokenurin, ið brúkast til REST- og WebSocket-aðgong, á stýriborðinu. Lat tey vera 空 fyri at halda tannoyvðna tokeninum.',
+      authNeedsPassword:
+        'Hetta gatewayen brúkar notandanafn og lyklið. Log inn til at hevja leyfi fyri hetta skrivstovaforrit.',
+      tokenDesc:
+        'Session-tokenurin, ið brúkast til REST- og WebSocket-aðgong, á stýriborðinu. Lat tey vera 空 fyri at halda tannoyvðna tokeninum.',
       savedToken: 'sýslt',
       pasteSessionToken: 'Set session token inn',
       testRemote: 'Testa fjarlægt',
@@ -653,13 +672,15 @@ export const fo = defineLocale({
       remoteTitle: 'Fjarlæg gátt',
       remoteDesc: 'Tengja henda desktop-shellin við ein fjarlægan OpenAmer bakenda.',
       remoteAuthHint: 'Hýsaðar gáttir brúka OAuth ella bruktarnavn og lykill; sjálv hýsta kunna brúka session-token.',
-      cloudDesc: 'Logja inn ein skapti á OpenAmer Cloud og veldu millum agentanna á konta tínum — eingin URL atlimpa inn.',
+      cloudDesc:
+        'Logja inn ein skapti á OpenAmer Cloud og veldu millum agentanna á konta tínum — eingin URL atlimpa inn.',
       tokenTitle: 'Sessionarbeiðið',
       saveAndReconnect: 'Halda og tengja aftur',
       diagnostics: 'Diagnostikk',
       saveFailed: 'Kunde ikki halda gátestillingarnar',
       sshTitle: 'Tengja við SSH',
-      sshDesc: 'OpenAmer verður startað á fjarlæga høvið yvir SSH og tunnelert til hesin app — tú hevur ikki atð byrja nakað ella setja sjálv út fyri tær. Krevst virkin SSH-ognanoyting við lykli á høvið.',
+      sshDesc:
+        'OpenAmer verður startað á fjarlæga høvið yvir SSH og tunnelert til hesin app — tú hevur ikki atð byrja nakað ella setja sjálv út fyri tær. Krevst virkin SSH-ognanoyting við lykli á høvið.',
       sshTrustHint: 'Fyrsta høvarlykillin, ið er vístur, er festur; seinni broytingar føroya ikki.',
       sshHostTitle: 'Høvur',
       sshHostDesc: 'user@host, ella eitt Høv-alias frá ~/.ssh/config.',
@@ -681,25 +702,31 @@ export const fo = defineLocale({
       sshButtonsHint: 'Halda verður nýtt á næsta starti. Tengja tengir aftur nú.',
       sshIncompleteHost: 'Skriv eitt SSH-høv áðrenn tú tengir.',
       sshErrUnreachable: 'Kunde ikki náka høvið yvir SSH. Kontrollér høvið, portin og netverkið.',
-      sshErrAuth: 'SSH-authentisering mislingdi. Slepptu lyklinum í ssh-agent (ssh-add) ella sett eitt IdentityFile í ~/.ssh/config — OpenAmer keyrir ssh uttan samrøðu.',
-      sshErrHostKey: 'Høvarlykillin hevur BROYTT síðani tú last tengjast. Víst, at hetta er økkt, og køyr síðan ssh-keygen -R <host> og tengja aftur.',
-      sshErrNotInstalled: 'OpenAmer er ikki installað á fjarlæga høvið. Installera tað har (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) ella sett OpenAmer-leiðina.',
-      sshErrPlatform: 'Ónýtsam fjarlægtan pallur. SSH-háttur hjá OpenAmer Desktop stoyttar Linux, macOS og Windows høv á fjarlægum.',
+      sshErrAuth:
+        'SSH-authentisering mislingdi. Slepptu lyklinum í ssh-agent (ssh-add) ella sett eitt IdentityFile í ~/.ssh/config — OpenAmer keyrir ssh uttan samrøðu.',
+      sshErrHostKey:
+        'Høvarlykillin hevur BROYTT síðani tú last tengjast. Víst, at hetta er økkt, og køyr síðan ssh-keygen -R <host> og tengja aftur.',
+      sshErrNotInstalled:
+        'OpenAmer er ikki installað á fjarlæga høvið. Installera tað har (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) ella sett OpenAmer-leiðina.',
+      sshErrPlatform:
+        'Ónýtsam fjarlægtan pallur. SSH-háttur hjá OpenAmer Desktop stoyttar Linux, macOS og Windows høv á fjarlægum.',
       sshErrTimeout: 'SSH-tengingin tíðar út. Høvið kann vera utilnáknigt ella sova.',
       sshErrUpdateRequired: 'Uppdatér OpenAmer á fjarlæga høvið áðrenn tú tengir við Desktop SSH.',
       sshErrUnknown: 'SSH-tengingin mislingdi.',
-      profileConnection: profile => `Tenging brúkt bara tá “${profile}” er virkaðu profilið. Vel “Brúka default gateway” fyri at fjarna ovurskrivningini.`,
+      profileConnection: profile =>
+        `Tenging brúkt bara tá “${profile}” er virkaðu profilið. Vel “Brúka default gateway” fyri at fjarna ovurskrivningini.`,
       cloudTitle: 'OpenAmer Skýggj',
       cloudSignInTitle: 'OpenAmer Skýggj',
       cloudOrgRole: role => `Rolla: ${role}`,
       cloudConnectedTo: name => `Tingið við ${name}.`,
       cloudStatusLabel: status => `Støða: ${status}`,
       signInWith: provider => `Logga inn við ${provider}`,
-      authNeedsOauth: provider => `Henda gateway-ið brúkar OAuth. Logga inn við ${provider} fyri at loyva hesum desktop appi.`,
+      authNeedsOauth: provider =>
+        `Henda gateway-ið brúkar OAuth. Logga inn við ${provider} fyri at loyva hesum desktop appi.`,
       existingToken: value => `Tókni ${value}`,
       connectedTo: (baseUrl, version) => `Tingið við ${baseUrl}${version ? ` · OpenAmer ${version}` : ''}`,
       sshTestConnection: 'Próva SSH',
-      sshReachable: (host, platform) => `Náttruð: ${host} (${platform}) — OpenAmer funneð`,
+      sshReachable: (host, platform) => `Náttruð: ${host} (${platform}) — OpenAmer funneð`
     },
     toolsets: {
       webCapabilityUnset: 'ikkje sett',
@@ -723,7 +750,7 @@ export const fo = defineLocale({
         selectedTitle: 'Backend valdur',
         needsSetupHint: 'Tú kanst velja hendan backend nú — skipanir verða mislukkað til uppsetning er fullførd.',
         selectedMessage: backend => `Terminal-kommandoir koyra nú via ${backend}. Gildir fyri nýjar sessiónir.`,
-        failedSelect: backend => `Misstukkist at velja ${backend}`,
+        failedSelect: backend => `Misstukkist at velja ${backend}`
       },
       loadingConfig: 'Hleði konfigurering',
       savedTitle: 'Innrittingin er goymd',
@@ -732,7 +759,8 @@ export const fo = defineLocale({
       notSet: 'Ikki sett',
       selectedTitle: 'Veitari valdur',
       failedLoad: 'Kundi ikki hlaða verktyaskipan',
-      noProviderOptions: 'Þetta verktysett hefur engar veitara — koyr tað á, so virkar tað við núverandi uppsetningina tær.',
+      noProviderOptions:
+        'Þetta verktysett hefur engar veitara — koyr tað á, so virkar tað við núverandi uppsetningina tær.',
       noProviders: 'Engir veitarar eru tær nú fyri hetta verktysettið.',
       ready: 'Til reiðu',
       needsSignIn: 'Krev skráning',
@@ -760,8 +788,10 @@ export const fo = defineLocale({
       removeConfirm: key => `Fjarliga ${key} úr .env?`,
       selectedMessage: provider => `${provider} er nú virkið.`,
       failedSelect: provider => `Misstukkist at velja ${provider}`,
-      openamerAuthNeededMessage: provider => `${provider} er goymt, men verður ikki virkjað fyrr enn tú ritar inn á OpenAmer-portalin.`,
-      postSetupHint: step => `Henda backendin krevur eint einasta uppseting (${step}). Køyrir á hesum tólvinum — kann taka nøkur minuttir.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} er goymt, men verður ikki virkjað fyrr enn tú ritar inn á OpenAmer-portalin.`,
+      postSetupHint: step =>
+        `Henda backendin krevur eint einasta uppseting (${step}). Køyrir á hesum tólvinum — kann taka nøkur minuttir.`,
       postSetupCompleteMessage: step => `${step} lagt inn.`,
       postSetupErrorMessage: step => `Kanna ${step} loggin.`,
       postSetupFailed: step => `Misstukkist at køyra ${step} uppseting`,
@@ -772,12 +802,13 @@ export const fo = defineLocale({
       modelSectionTitle: 'Modell',
       modelCount: count => `${count} modell${count === 1 ? '' : 's'}`,
       modelSelectedMessage: model => `${model} er galdandi fyri nýggjar setur.`,
-      failedSelectModel: model => `Misstukkist at velja ${model}`,
+      failedSelectModel: model => `Misstukkist at velja ${model}`
     },
     providers: {
       connectAccount: 'Tengja ein konta',
       haveApiKey: 'Hevur tú eitt API-nøkli í staðin?',
-      intro: 'Logg inn við eini áskript — tú hevur ikki nakað API-nøkli at kopiera. OpenAmer keyrir innlogginan í brúkaranum fyri teig, beint í appini.',
+      intro:
+        'Logg inn við eini áskript — tú hevur ikki nakað API-nøkli at kopiera. OpenAmer keyrir innlogginan í brúkaranum fyri teig, beint í appini.',
       connected: 'Týnt',
       collapse: 'Fekkja saman',
       connectAnother: 'Týn annan veitara',
@@ -790,30 +821,31 @@ export const fo = defineLocale({
       noKeysMatch: 'Ongir veitarar passa til tína leiting.',
       localEndpoint: {
         title: 'Staðbundin / serstakur endapunktur',
-        description: 'Rett OpenAmer á einhver OpenAI-kompatibel endapunkt (Zyphra, vLLM, llama.cpp, Ollama, etc.).',
+        description: 'Rett OpenAmer á einhver OpenAI-kompatibel endapunkt (Zyphra, vLLM, llama.cpp, Ollama, etc.).'
       },
       loading: 'Hleð veitarum...',
       removeConfirm: provider => `Fjarliga ${provider}?`,
       removeExternalGeneric: provider => `${provider} verður stýrt av sínum egnu CLI — strika tað har.`,
       removeKeyManaged: provider => `${provider} verður sett upp við einum API-lykli. Strika tað úr API-lyklum.`,
-      removeTerminalConfirm: (provider, command) => `Kopla ${provider} frá? Hetta køyrir "${command}" í terminalinum fyri at hreinsa upplýsingarnar.`,
+      removeTerminalConfirm: (provider, command) =>
+        `Kopla ${provider} frá? Hetta køyrir "${command}" í terminalinum fyri at hreinsa upplýsingarnar.`,
       removeTerminalRunning: provider => `Køyrir ${provider} disconnect í terminalinum…`,
       removedMessage: provider => `${provider} var strikað.`,
-      failedRemove: provider => `Kundi ikki fjarliga ${provider}`,
+      failedRemove: provider => `Kundi ikki fjarliga ${provider}`
     },
     modeOptions: {
       light: {
         label: 'Ljós',
-        description: 'Björt skjáflöt',
+        description: 'Björt skjáflöt'
       },
       dark: {
         label: 'Myrkur',
-        description: 'Vinnustaður við lítið gler',
+        description: 'Vinnustaður við lítið gler'
       },
       system: {
         description: 'Fylgja útsýni OS',
-        label: 'Skipan',
-      },
+        label: 'Skipan'
+      }
     },
     sessions: {
       clear: 'Streym',
@@ -831,27 +863,31 @@ export const fo = defineLocale({
       deletePermanently: 'Sletta endakomst',
       restored: 'Endurvendt',
       autoArchiveTitle: 'Sjálvarkivera eldri samtøl',
-      autoArchiveDesc: 'Arkivera automatisk samtøl, tú hevur ikki rørt í eina tíð. Festi samtøl eru aldri arkiverað, og eingin verður slettað — arkiverð samtøl flytast bara her.',
+      autoArchiveDesc:
+        'Arkivera automatisk samtøl, tú hevur ikki rørt í eina tíð. Festi samtøl eru aldri arkiverað, og eingin verður slettað — arkiverð samtøl flytast bara her.',
       autoArchiveDaysLabel: 'Arkivera eftir',
       autoArchiveDaysUnit: 'dagar av óvirksemi',
       autoArchiveFailed: 'Kundi ikki uppdatera sjálvarkiveringina',
       defaultDirTitle: 'Forvalta verkefnimappa',
-      defaultDirDesc: 'Nýggjar sessjonir byrja í hesari mappu nema tú velur eina aðra. Lat tað stóð upprættat at brúka heima mappina þitt.',
+      defaultDirDesc:
+        'Nýggjar sessjonir byrja í hesari mappu nema tú velur eina aðra. Lat tað stóð upprættat at brúka heima mappina þitt.',
       change: 'Broyt',
       choose: 'Vel',
-      archivedIntro: 'Arkiveraðir chattar eru faldir frá sidebarinum, men varðveita allar boðini. Ctrl/⌘-klikka á chat í sidebarinum fyri at arkivera hann.',
+      archivedIntro:
+        'Arkiveraðir chattar eru faldir frá sidebarinum, men varðveita allar boðini. Ctrl/⌘-klikka á chat í sidebarinum fyri at arkivera hann.',
       messages: count => `${count} ${count === 1 ? 'message' : 'messages'}`,
       deleteConfirm: title => `Sletta "${title}" varla? Hetta kann ikki afturgerast.`,
-      defaultDirUpdated: 'Default projekt-vipan er uppdaterað — starta nýggjan chat (Ctrl/⌘+N) fyri at tað havi verknad',
-      defaultsTo: label => `Default er ${label}.`,
+      defaultDirUpdated:
+        'Default projekt-vipan er uppdaterað — starta nýggjan chat (Ctrl/⌘+N) fyri at tað havi verknad',
+      defaultsTo: label => `Default er ${label}.`
     },
     keys: {
       loading: 'Hleð upp API-lyklum og innrittingum...',
       failedLoad: 'API-lyklar kunde ikki hleðast upp',
-      empty: 'Eingin er sett upp í hesini flokki enn.',
+      empty: 'Eingin er sett upp í hesini flokki enn.'
     },
     fieldLabels: FIELD_LABELS,
-    fieldDescriptions: FIELD_DESCRIPTIONS,
+    fieldDescriptions: FIELD_DESCRIPTIONS
   },
   skills: {
     hub: {
@@ -861,7 +897,7 @@ export const fo = defineLocale({
       trust: {
         builtin: 'innbyggd',
         trusted: 'tryggur',
-        community: 'samfelag',
+        community: 'samfelag'
       },
       verdictSafe: 'Tryggur',
       verdictCaution: 'Varúð',
@@ -883,7 +919,8 @@ export const fo = defineLocale({
       connectingHubs: 'Koplar til skill-hubbar...',
       connectedHubs: 'Tektir hubbar:',
       featured: 'Utvaldar skills',
-      landingHint: 'Leita í hubbinum fyri at síggja installerbar skills frá offisielum indexi, GitHub og community-keldum.',
+      landingHint:
+        'Leita í hubbinum fyri at síggja installerbar skills frá offisielum indexi, GitHub og community-keldum.',
       noResults: ' Eingin samsvarandi førleikar fundnir í hubbinum.',
       resultCount: (count, ms) => `${count} úrslit${count === 1 ? '' : 's'}${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `Tíðin rann út: ${sources}`,
@@ -899,7 +936,7 @@ export const fo = defineLocale({
       scanning: 'Skannar...',
       findings: count => `${count} fundur${count === 1 ? '' : 's'}`,
       installStarted: name => `Setur ${name} upp...`,
-      uninstallStarted: name => `Fjarlar ${name}...`,
+      uninstallStarted: name => `Fjarlar ${name}...`
     },
     tabSkills: 'Færni',
     tabToolsets: 'Tól',
@@ -935,7 +972,7 @@ export const fo = defineLocale({
     provenance: {
       agent: 'Lært',
       bundled: 'Innbyggt',
-      hub: 'Miðstøð',
+      hub: 'Miðstøð'
     },
     changesApplyNewSessions: 'Breytingar gerast gjøgnum nýggjar økningar.',
     skillUpdated: 'Færdigur uppdateraður',
@@ -959,7 +996,8 @@ export const fo = defineLocale({
     searchPlugins: 'Leita eftir pluginum...',
     pluginsCount: n => `${n} ískoyti`,
     pluginsEmptyTitle: 'Ongin plugin funnin',
-    pluginsEmptyDesc: 'Set eitt upp frá einum Git-repository ovani — agent-plugin verða ikki virk til tey verða virkjað',
+    pluginsEmptyDesc:
+      'Set eitt upp frá einum Git-repository ovani — agent-plugin verða ikki virk til tey verða virkjað',
     pluginsNoMatch: 'Ongin plugin samsvara hesum leitini',
     pluginsLoadFailed: 'Kundi ikki lada plugins',
     pluginsInstall: 'Set inn',
@@ -973,9 +1011,10 @@ export const fo = defineLocale({
     pluginsSearchFailed: 'GitHub-leiting misstukkist',
     pluginsDiscoverAction: query => `Leita á GitHub eftir "${query}"`,
     pluginsDiscoverResults: (n, query) => `${n} goymslur merktar openamer-plugin fyri "${query}"`,
-    pluginsDiscoverEmpty: query => `Einki á GitHub fyri "${query}" — leitin finnur bert repositorys við openamer-plugin topic, og óviðskilnað GitHub-leiting er takmarkað. Set eitt nákvæmt eigari/repo upp ovani í staðin.`,
+    pluginsDiscoverEmpty: query =>
+      `Einki á GitHub fyri "${query}" — leitin finnur bert repositorys við openamer-plugin topic, og óviðskilnað GitHub-leiting er takmarkað. Set eitt nákvæmt eigari/repo upp ovani í staðin.`,
     pluginsStatusInactive: 'óvirkt',
-    pluginsToggleFailed: 'Kundi ikki skifta plugin-status',
+    pluginsToggleFailed: 'Kundi ikki skifta plugin-status'
   },
   starmap: {
     title: 'Minnisgraf',
@@ -991,7 +1030,8 @@ export const fo = defineLocale({
     emptyTitle: 'Einki lærð enn',
     emptyDesc: 'Sá OpenAmer byggir ferdir og minnis fyri yvirvini, síð koma hesa.',
     share: 'Deil kort',
-    shareHint: 'Kopier kóðann fyri at deila hetta kort, ella lim inn ein til at lasta. Hetta inniheldur bert layout, ikki yvirvini ella ferdir.',
+    shareHint:
+      'Kopier kóðann fyri at deila hetta kort, ella lim inn ein til at lasta. Hetta inniheldur bert layout, ikki yvirvini ella ferdir.',
     shareTitle: 'Importera / eksportera kort',
     sharePlaceholder: 'Lim inn kortkód…',
     copy: 'Kopier kortkód',
@@ -1002,7 +1042,7 @@ export const fo = defineLocale({
     importedBadge: 'innhlaðað kort',
     resetToMine: 'Til baka til mína kort',
     subtitle: (nodes, clusters) => `${nodes} færni í ${clusters} flokkum`,
-    importSuccess: nodes => `Kort lagt inn við ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`,
+    importSuccess: nodes => `Kort lagt inn við ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`
   },
   agents: {
     close: 'Loysa áli',
@@ -1032,7 +1072,7 @@ export const fo = defineLocale({
     ageDays: days => `${days}d síðani`,
     durationSeconds: seconds => `${seconds}sek`,
     durationMinutes: (minutes, seconds) => `${minutes}min ${seconds}s`,
-    tokens: value => `${value} tákn`,
+    tokens: value => `${value} tákn`
   },
   commandCenter: {
     close: 'Loysa styrkurstøð',
@@ -1044,16 +1084,16 @@ export const fo = defineLocale({
     sectionEntries: {
       usage: {
         title: 'Notkunspane',
-        detail: 'Token, kostnad og ferdigheit',
+        detail: 'Token, kostnad og ferdigheit'
       },
       sessions: {
         title: 'Sessionapanelur',
-        detail: 'Leita, festi og umseta sessionir',
+        detail: 'Leita, festi og umseta sessionir'
       },
       system: {
         title: 'Systemapanelur',
-        detail: 'Gáttarstøða, logg, endurstart/enduruppdating',
-      },
+        detail: 'Gáttarstøða, logg, endurstart/enduruppdating'
+      }
     },
     providerNavigate: 'Navigera',
     providerSessions: 'Sesiónar',
@@ -1098,7 +1138,8 @@ export const fo = defineLocale({
       backup: 'Stoðna backup',
       backupDesc: 'Zip uppseting, minni, færi og sessíónir',
       debugShare: 'Deil villufreaking',
-      debugShareDesc: 'Legja upp skýrslu við fjarlægðum upplýsingum og logg, få deililinkar (sløttar sjálv eftir 6 kl.)',
+      debugShareDesc:
+        'Legja upp skýrslu við fjarlægðum upplýsingum og logg, få deililinkar (sløttar sjálv eftir 6 kl.)',
       debugShareRunning: 'Legja upp villufreakingsskýrslu...',
       debugShareLinks: 'Deililinkar',
       debugShareFailed: 'Deiling av villufreaking mislykst',
@@ -1115,41 +1156,41 @@ export const fo = defineLocale({
       resetConfirm: target => `Sletta ${target}? Hetta kann ikki afturgerast.`,
       resetDone: files => `Slettað ${files}.`,
       actionStarted: name => `${name} byrjaði — fylgir logginum...`,
-      actionFailed: name => `${name} miseydnaðist at byrja`,
+      actionFailed: name => `${name} miseydnaðist at byrja`
     },
     sections: {
       sessions: 'Sessionir',
       usage: 'Nýtsla',
       maintenance: 'Viðhald',
-      system: 'Kerfi',
+      system: 'Kerfi'
     },
     sectionDescriptions: {
       maintenance: 'Greining, backupar, kurator og minnisgögn',
       sessions: 'Leita og umseta sessionir',
       system: 'Støða, logg og systemhandlinger',
-      usage: 'Token, kostnaður og hæfileikavirksemi yvir tid',
+      usage: 'Token, kostnaður og hæfileikavirksemi yvir tid'
     },
     nav: {
       newChat: {
         title: 'Ný session',
-        detail: 'Byrja nýja session',
+        detail: 'Byrja nýja session'
       },
       settings: {
         title: 'Stillingar',
-        detail: 'Sett upp OpenAmer skrivborð',
+        detail: 'Sett upp OpenAmer skrivborð'
       },
       skills: {
         title: 'Hæfileikar',
-        detail: 'Hæfileikar, amtøk og MCP-servarar',
+        detail: 'Hæfileikar, amtøk og MCP-servarar'
       },
       messaging: {
         title: 'Boðskapar',
-        detail: 'Sett upp Telegram, Slack, Discord og meira',
+        detail: 'Sett upp Telegram, Slack, Discord og meira'
       },
       artifacts: {
         title: 'Útgögn',
-        detail: 'Fletta framleiðslum',
-      },
+        detail: 'Fletta framleiðslum'
+      }
     },
     actionStartedWaiting: 'Verk í boði, bíði eftir støðu...',
     loadingStatus: 'Hleð støðu...',
@@ -1183,7 +1224,7 @@ export const fo = defineLocale({
       installed: 'Uppsett',
       generatedTag: 'Genererað',
       adoptFailed: 'Kundi ikki taka hesi kæledýrið.',
-      toggleFailed: 'Kundi ikki skifta kæledýrið.',
+      toggleFailed: 'Kundi ikki skifta kæledýrið.'
     },
     generatePet: {
       title: 'Generera eitt húsdýr',
@@ -1206,13 +1247,14 @@ export const fo = defineLocale({
       slowProviderHint: 'Tað kann taka nærri minuttir',
       remix: 'Blanda um',
       remixConfirmTitle: 'Blanda um hetta útlit?',
-      remixConfirmBody: 'Hetta genererer eitt nýtt sett av uppskøtum við at bruka hetta sum upphav. Tað kann taka nærri minuttir.',
+      remixConfirmBody:
+        'Hetta genererer eitt nýtt sett av uppskøtum við at bruka hetta sum upphav. Tað kann taka nærri minuttir.',
       genericError: 'Genereringin mishekk — royp aftur ella velja eitt uppskøt.',
       referenceImageTooLarge: 'Referansumyndin er ov stór. Brúka eina undir 16 MB.',
       referenceImageInvalid: 'Kundi ikki lesa referansumynda. Royp PNG, JPG, WebP ella GIF.',
       adopt: 'Adoptera',
       startOver: 'Byrja frá upptaki',
-      hatchRow: (_state, done, total) => `Teiknar rammu ${done} av ${total}...`,
+      hatchRow: (_state, done, total) => `Teiknar rammu ${done} av ${total}...`
     },
     installTheme: {
       title: 'Installa tema…',
@@ -1224,7 +1266,7 @@ export const fo = defineLocale({
       install: 'Installa',
       installing: 'Installerer...',
       installed: 'Installert',
-      installs: count => `${count} installeringar`,
+      installs: count => `${count} installeringar`
     },
     settingsFields: 'Stillingarfelter',
     mcpServers: 'MCP-servarar',
@@ -1243,7 +1285,7 @@ export const fo = defineLocale({
     days: count => `${count}dag`,
     actualCost: cost => `verulig ${cost}`,
     noUsage: period => ` Eingin notnan í seinastu ${period} døgunum.`,
-    actions: count => `${count} atgerðir`,
+    actions: count => `${count} atgerðir`
   },
   messaging: {
     search: 'Leita í skilaboð...',
@@ -1258,130 +1300,130 @@ export const fo = defineLocale({
       not_configured: 'Krevst uppseting',
       pending_restart: 'Endran endis',
       retrying: 'Reynir aftur',
-      startup_failed: 'Uppstart mislykst',
+      startup_failed: 'Uppstart mislykst'
     },
     fieldCopy: {
       DISCORD_REPLY_TO_MODE: {
         label: 'Svarstil',
-        help: 'først, alt, eller sløttu.',
+        help: 'først, alt, eller sløttu.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Lat alt Discord-brúkar.',
-        help: 'Einungis í þróun. Um tað er sannt, kann øll ein DM til botnini utan lista.',
+        help: 'Einungis í þróun. Um tað er sannt, kann øll ein DM til botnini utan lista.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'Heimskannil ID',
-        help: 'Kannil, har botnini sendir proaktivar boð (cron-útgangur, minniskir).',
+        help: 'Kannil, har botnini sendir proaktivar boð (cron-útgangur, minniskir).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Heimskannilnamn',
-        help: 'Sýniravn fyri heimskannilin í loggar og status-útgang.',
+        help: 'Sýniravn fyri heimskannilin í loggar og status-útgang.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Lat alt iMessage-brúkar.',
-        help: 'Um tað er sannt, slepp BlueBubbles lista.',
+        help: 'Um tað er sannt, slepp BlueBubbles lista.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Lat alt Mattermost-brúkar.',
+        label: 'Lat alt Mattermost-brúkar.'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Heimskannil',
+        label: 'Heimskannil'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Lat alt QQ-brúkar.',
+        label: 'Lat alt QQ-brúkar.'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'QQ heimskannil',
-        help: 'Standardkannil ella hógr fyri cron-leið.',
+        help: 'Standardkannil ella hógr fyri cron-leið.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'QQ heimskannilnamn',
+        label: 'QQ heimskannilnamn'
       },
       SLACK_BOT_TOKEN: {
         label: 'Slack botn-token',
         help: 'Brúgðu botn-token frá OAuth & Permissions eftir at setja upp Slack-uppsetningina.',
-        placeholder: 'Líma Slack botn-token',
+        placeholder: 'Líma Slack botn-token'
       },
       SLACK_APP_TOKEN: {
         label: 'Slack app-token',
         help: 'Brúðu app-lykli til Socket Mode.',
-        placeholder: 'Líma Slack app-lykli',
+        placeholder: 'Líma Slack app-lykli'
       },
       TELEGRAM_BOT_TOKEN: {
         help: 'Stovna ein bot við @BotFather, og lím tokenið tú fær.',
         placeholder: 'Lím Telegram bot token',
-        label: 'Bot-token',
+        label: 'Bot-token'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'Leytt Telegram notendauðkenni',
-        help: 'Fráhent. Kommaseparerte tal-IDs frá @userinfobot. Um tú setur tað, kunnu eingin DM yvir botin.',
+        help: 'Fráhent. Kommaseparerte tal-IDs frá @userinfobot. Um tú setur tað, kunnu eingin DM yvir botin.'
       },
       TELEGRAM_PROXY: {
         help: 'Berre neyðugt á netum har Telegram er blokkerað.',
-        label: 'Proxy-URL',
+        label: 'Proxy-URL'
       },
       DISCORD_BOT_TOKEN: {
         help: 'Stovna ein app í Discord Developer Portal, legg bot, og lím tokenið.',
-        label: 'Bot-token',
+        label: 'Bot-token'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'Leytt Discord notendauðkenni',
-        help: 'Fráhent. Kommaseparerte Discord notendauðkenni.',
+        help: 'Fráhent. Kommaseparerte Discord notendauðkenni.'
       },
       SLACK_ALLOWED_USERS: {
         label: 'Tiltekn Slack notendadøttur',
-        help: 'Ráðlagt. Komma-umskild Slack notendadøttur.',
+        help: 'Ráðlagt. Komma-umskild Slack notendadøttur.'
       },
       MATTERMOST_URL: {
         label: 'Server-URL',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Bot-lykli',
+        label: 'Bot-lykli'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'Tiltekn notendadøttur',
-        help: 'Ráðlagt. Komma-umskild Mattermost notendadøttur.',
+        help: 'Ráðlagt. Komma-umskild Mattermost notendadøttur.'
       },
       MATRIX_HOMESERVER: {
         label: 'Homeserver-URL',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Aðgangslykli',
+        label: 'Aðgangslykli'
       },
       MATRIX_USER_ID: {
         label: 'Bot notendadøttur',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'Tiltekn Matrix notendadøttur',
-        help: 'Ráðlagt. Komma-umskild notendadøttur í @user:server formi.',
+        help: 'Ráðlagt. Komma-umskild notendadøttur í @user:server formi.'
       },
       SIGNAL_HTTP_URL: {
         label: 'Signal-bro-URL',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'URL av eini laufandi signal-cli REST-bro.',
+        help: 'URL av eini laufandi signal-cli REST-bro.'
       },
       SIGNAL_ACCOUNT: {
         label: 'Símanúmer',
-        help: 'Nummarið, sum er skráð í signal-cli-brúgini.',
+        help: 'Nummarið, sum er skráð í signal-cli-brúgini.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Loyptir Signal-brúkarar',
-        help: 'Mælt er til. Signal-ID, skild vi komma.',
+        help: 'Mælt er til. Signal-ID, skild vi komma.'
       },
       WHATSAPP_ENABLED: {
         label: 'Virkja WhatsApp-brúg',
-        help: 'Verður sett automatisk av milli niðanfor. Lat vera, nema tú vitst, at tú hevur brúk fyri.',
+        help: 'Verður sett automatisk av milli niðanfor. Lat vera, nema tú vitst, at tú hevur brúk fyri.'
       },
       WHATSAPP_MODE: {
-        label: 'Brúgarmáður',
+        label: 'Brúgarmáður'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Loyptir WhatsApp-brúkarar',
-        help: 'Mælt er til. Telefonnummar ella WhatsApp-ID, skild vi komma.',
-      },
+        help: 'Mælt er til. Telefonnummar ella WhatsApp-ID, skild vi komma.'
+      }
     },
     disabled: 'Óvirkt',
     unsavedChanges: 'Ólagðingar',
@@ -1402,7 +1444,8 @@ export const fo = defineLocale({
     openSetupGuide: 'Opna uppsetingarvegleiða',
     required: 'Kravst',
     recommended: 'Mælt við',
-    noTokenNeeded: 'Hesin platformi træn ikki token her. Brúka uppsetingarvegleiðuna oman og síðan aktivera hann niðurher.',
+    noTokenNeeded:
+      'Hesin platformi træn ikki token her. Brúka uppsetingarvegleiðuna oman og síðan aktivera hann niðurher.',
     enabled: 'Virkt',
     advanced: count => `Avanserað (${count})`,
     clearField: key => `Tøm ${key}`,
@@ -1416,8 +1459,7 @@ export const fo = defineLocale({
     failedUpdate: name => `Misstukkst við at uppdatera ${name}`,
     failedSave: name => `Misstukkst við at sava ${name}`,
     failedClear: key => `Misstukkst við at tøma ${key}`,
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   fileMenu: {
     revealFinder: 'Sýna í Finder',
@@ -1432,7 +1474,7 @@ export const fo = defineLocale({
     renameLabel: 'Nýtt navn',
     deleteBody: 'Tað verður flyttið til roskaskápin — tú kanst endurheimta tað frá hesi.',
     pathCopied: 'Sti kopiert',
-    deleteTitle: name => `Sletta ${name}?`,
+    deleteTitle: name => `Sletta ${name}?`
   },
   webhooks: {
     deliverOptions: {
@@ -1441,7 +1483,7 @@ export const fo = defineLocale({
       log: 'Logg',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     search: 'Søk webhooks...',
     loading: 'Løsir webhooks...',
@@ -1449,7 +1491,8 @@ export const fo = defineLocale({
     hint: 'Ýtingar í abonnementum verða endurvísnar harðan, tá móttakarin renna. Deil abonnementum avvísa innkoma hendelser.',
     empty: 'Engin webhook-abonnement enn.',
     disabledTitle: 'Webhook-móttakari deilir',
-    disabledBody: 'Webhooks eru sín egna gateway-platforma. Virkt þær her at taka inn HTTP-hendelser; chatveðingar eru einar til at ein abonnement leverer til Telegram, Discord, Slack ella ein annor leið.',
+    disabledBody:
+      'Webhooks eru sín egna gateway-platforma. Virkt þær her at taka inn HTTP-hendelser; chatveðingar eru einar til at ein abonnement leverer til Telegram, Discord, Slack ella ein annor leið.',
     enable: 'Virkja webhooks',
     enabling: 'Virkjar...',
     enableRow: 'Virkja',
@@ -1496,7 +1539,7 @@ export const fo = defineLocale({
     deleteFailed: (name: string) => `Misstukkst við at sletta "${name}"`,
     toggleFailed: (name: string) => `Misstukkst við at uppdatera "${name}"`,
     restartFailed: (detail: string) => `Gateway-restart misstukkst${detail}`,
-    createFailed: (detail: string) => `Misstukkst við at skapa: ${detail}`,
+    createFailed: (detail: string) => `Misstukkst við at skapa: ${detail}`
   },
   profiles: {
     close: 'Lukkir profílir',
@@ -1574,7 +1617,7 @@ export const fo = defineLocale({
     skills: count => `${count} ${count === 1 ? 'skill' : 'skills'}`,
     soulPlaceholder: mode => `System-prompt / persona fyri hesa profilin.
 Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
-    invalidName: hint => `Ógilt navn. ${hint}`,
+    invalidName: hint => `Ógilt navn. ${hint}`
   },
   cron: {
     deliveryLabels: {
@@ -1582,7 +1625,7 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       local: 'Þetta skjáborð',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'Dagligur',
@@ -1591,7 +1634,7 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       monthly: 'Månadslegur',
       hourly: 'Tíðarlegur',
       'every-15-minutes': 'Hvert 15 minutt',
-      custom: 'Sérløg',
+      custom: 'Sérløg'
     },
     scheduleHints: {
       daily: 'Dagligur kl. 9:00',
@@ -1600,7 +1643,7 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       monthly: 'Førsta dagur á hvørjum mánuð kl. 9:00',
       hourly: 'Øvst í hvørjum tíðar',
       'every-15-minutes': 'Hvert 15 minutt',
-      custom: 'Cron-syntaks ella náttúrulegt mál',
+      custom: 'Cron-syntaks ella náttúrulegt mál'
     },
     days: {
       '0': 'Sunnudagur',
@@ -1610,7 +1653,7 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       '4': 'Hósdagur',
       '5': 'Fríggjadagur',
       '6': 'Leygardagur',
-      '7': 'Sunnudagur',
+      '7': 'Sunnudagur'
     },
     close: 'Lukka cron',
     title: 'Tísettar uppgavir',
@@ -1623,11 +1666,12 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       paused: 'í bið',
       disabled: 'óvirkin',
       error: 'feil',
-      completed: 'fullgilt',
+      completed: 'fullgilt'
     },
     topOfHour: 'Á topp av hvørjari tíma',
     newCron: 'Nýtt cron',
-    emptyDescNew: 'Set ein prompt til at koyra á ein cron-formulering. OpenAmer keyrir hann og førir úrslit til destinationina, tú velur.',
+    emptyDescNew:
+      'Set ein prompt til at koyra á ein cron-formulering. OpenAmer keyrir hann og førir úrslit til destinationina, tú velur.',
     count: count => `${count} ${count === 1 ? 'job' : 'jobs'}`,
     dayFallback: value => `dagur ${value}`,
     everyDayAt: time => `Kvart dag kl. ${time}`,
@@ -1671,7 +1715,8 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
     editTitle: 'Reyða cron-uppgávu',
     createTitle: 'Ný cron-uppgáva',
     editDesc: 'Uppdatera tíðarlýsingina, prompt-ið ella sendingarstaðin. Breytingar gilda við næstu køyrslu.',
-    createDesc: 'Set tíðarlýsing fyri prompt, so tað køyrir sjálvvirkt. Brúka cron-syntaks ella eina einfalda setning sum "kvarðan 15. minutt".',
+    createDesc:
+      'Set tíðarlýsing fyri prompt, so tað køyrir sjálvvirkt. Brúka cron-syntaks ella eina einfalda setning sum "kvarðan 15. minutt".',
     nameLabel: 'Navn',
     namePlaceholder: 'Morgunfrágreiðing',
     promptLabel: 'Beining',
@@ -1693,7 +1738,7 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
     createAction: 'Skapa cron',
     tabs: {
       jobs: 'Verk',
-      blueprints: 'Fyrimyndir',
+      blueprints: 'Fyrimyndir'
     },
     blueprints: {
       tab: 'Fyrimyndir',
@@ -1707,8 +1752,8 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       loading: 'Lesur bláprønt inn...',
       failedLoad: 'Innlesing av bláprøntum miseydnaðist',
       emptyTitle: 'Ongi bláprønt tøk',
-      emptyDesc: 'Ongi bláprønt til sjálvvirkni eru tøk á hesum bakenda.',
-    },
+      emptyDesc: 'Ongi bláprønt til sjálvvirkni eru tøk á hesum bakenda.'
+    }
   },
   sidebar: {
     groupAriaUngrouped: 'Gruppera økurnar eftir arbeiðsrum',
@@ -1753,12 +1798,16 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       removeFromSidebar: 'Goli frá síðublað',
       createFailed: 'Kundi ikki skapa projekt',
       removeWorktreeFailed: 'Gat ikki fjarlægja arbeiðsstræti (óinnskriftaðar broytingar?)',
-      removeWorktreeConfirm: 'Fjarlægja frá git (eyðlar arbeiðsstræti, greinin heldur seg), ella fela laneið frá sidebar og lat tað vera á disken.',
-      removeWorktreeDirty: 'Tað arbeiðsstræti hevur óinnskriftaðar broytingar. Tvinga fjarlægning (eyðlar broytingarnar), ella fela laneið og lat tað vera á disken.',
+      removeWorktreeConfirm:
+        'Fjarlægja frá git (eyðlar arbeiðsstræti, greinin heldur seg), ella fela laneið frá sidebar og lat tað vera á disken.',
+      removeWorktreeDirty:
+        'Tað arbeiðsstræti hevur óinnskriftaðar broytingar. Tvinga fjarlægning (eyðlar broytingarnar), ella fela laneið og lat tað vera á disken.',
       forceRemove: 'Tvinga fjarlægning',
       back: 'Allar verk',
-      staleBackend: 'Dagfør OpenAmer-bakenduna fyri at gera verkætlanir — bakendan er eldri enn henda skrivborðsappin (Stillingar → Dagføringar → Bakenda).',
-      deleteConfirm: 'Hetta strikar goymdu verkætlanina úr OpenAmer. Fílur, git-goymslur og arbeiðstrær verða ikki rørd.',
+      staleBackend:
+        'Dagfør OpenAmer-bakenduna fyri at gera verkætlanir — bakendan er eldri enn henda skrivborðsappin (Stillingar → Dagføringar → Bakenda).',
+      deleteConfirm:
+        'Hetta strikar goymdu verkætlanina úr OpenAmer. Fílur, git-goymslur og arbeiðstrær verða ikki rørd.',
       startWork: 'Nýtt arbeiðstræ',
       newWorktreeTitle: 'Nýtt arbeiðstræ',
       newWorktreeDesc: 'Navngev greinina fyri hetta arbeiðstræið.',
@@ -1780,7 +1829,7 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       removeWorktree: 'Strika arbeiðstræ',
       enter: label => `Opna ${label}`,
       reorder: label => `Umraða ${label}`,
-      toggle: label => `Skift ${label} sessjónum`,
+      toggle: label => `Skift ${label} sessjónum`
     },
     loading: 'Hent…',
     loadMore: 'Hent meira',
@@ -1815,13 +1864,13 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       ageNow: 'nú',
       ageDay: 'd',
       ageHour: 't',
-      ageMin: 'min',
+      ageMin: 'min'
     },
     nav: {
       'new-session': 'Nýggj sessjón',
       skills: 'Møguleikar',
       messaging: 'Boðsending',
-      artifacts: 'Artefaktir',
+      artifacts: 'Artefaktir'
     },
     searchAria: 'Leita eftir sessjónum',
     searchPlaceholder: 'Leita eftir sessjónum…',
@@ -1840,8 +1889,8 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       yesterday: 'Í gjár',
       thisWeek: 'Fyrr hesa vikuna',
       lastWeek: 'Í síðstu viku',
-      thisMonth: 'Fyrr henda mánaðin',
-    },
+      thisMonth: 'Fyrr henda mánaðin'
+    }
   },
   composer: {
     snippetsTitle: 'Prompt‑snippir',
@@ -1852,18 +1901,18 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       codeReview: {
         label: 'Kóða‑skoðan',
         description: 'Reikna núverandi broytingu fyri at finna afturkalla, tapte kantfall og manglar prófunir.',
-        text: 'Vinaliga skoðaður hetta fyri buggar, afturkalla og manglar prófunir.',
+        text: 'Vinaliga skoðaður hetta fyri buggar, afturkalla og manglar prófunir.'
       },
       implementationPlan: {
         label: 'Implementeringsplan',
         description: 'Skildur ein áferð før at berra kóða, so diffin heldur fokuserað.',
-        text: 'Vinaliga ger eina korta implementeringsplan før at berra kóða.',
+        text: 'Vinaliga ger eina korta implementeringsplan før at berra kóða.'
       },
       explainThis: {
         label: 'Útskýrðu hetta',
         description: 'Ganga gjennom valda kóða og linka til nøkkelfílar.',
-        text: 'Vinaliga útskýrðu korrekte og vís til nøkkelfílar.',
-      },
+        text: 'Vinaliga útskýrðu korrekte og vís til nøkkelfílar.'
+      }
     },
     editingInComposer: 'Verður redigert í ritara',
     editingQueuedInComposer: 'Verður redigert í ritara í biðrøðu',
@@ -1874,7 +1923,8 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
     queueResume: 'Halda fram',
     queueResumeTip: 'Støðgilt við Stop — halda fram við at sendinga tey í biðrøðu',
     queueStuckTitle: 'Løg til sendingar ikki send',
-    queueStuckBody: 'Ein samrøra í biðrøðu hevur ikki klárað at senda. Hon er enn í biðrøðuni — roynd at senda hana aftur.',
+    queueStuckBody:
+      'Ein samrøra í biðrøðu hevur ikki klárað at senda. Hon er enn í biðrøðuni — roynd at senda hana aftur.',
     previewUnavailable: 'Forhåndssjón ikki tøk',
     dictating: 'Diktering',
     preparingAudio: 'Útbúar ljóð',
@@ -1920,7 +1970,7 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       '/resume': 'endurvaka undanari sessjón',
       '/details': 'stýra nøgvum á frammistøðisupplýsing',
       '/copy': 'kopiera val eða seinasta assistentsvar',
-      '/quit': 'lukka OpenAmer',
+      '/quit': 'lukka OpenAmer'
     },
     hotkeyDescs: {
       'composer.mention': 'tilvísanfilir, mappir, URL-ir, git',
@@ -1930,7 +1980,7 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       'composer.sendQueued': 'senda næsta í biðingu varmá',
       'keybinds.openPanel': 'øll ørkeystaleiðir',
       'composer.cancel': 'lukka popover · stoppa koyring',
-      'composer.history': 'skipta um popover / søgu',
+      'composer.history': 'skipta um popover / søgu'
     },
     attachUrlTitle: 'Hengja URL við',
     attachUrlDesc: 'OpenAmer fer síðuna og tekur við henni sambúti fyri hesari.',
@@ -1944,20 +1994,20 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
     newSessionPlaceholders: [
       'Hvat byggja vit?',
       'Gev OpenAmer eina uppgávu',
-      "Hvat hevur tú í huga?",
+      'Hvat hevur tú í huga?',
       'Lýs hvat tú hevur tørv á',
       'Hvat skulu vit takast við?',
       'Spyr um hvat sum helst',
-      'Byrja við einum máli',
+      'Byrja við einum máli'
     ],
     followUpPlaceholders: [
       'Send eitt fylgiboð',
       'Legg meira samhengi aftrat',
       'Fínstilla umbønina',
-      "Hvat kemur næst?",
+      'Hvat kemur næst?',
       'Halt fram',
       'Drív tað longri',
-      'Tillaga ella halt fram',
+      'Tillaga ella halt fram'
     ],
     startVoice: 'Byrja talusamrøðu',
     queueMessage: 'Set boð í røð',
@@ -1974,7 +2024,7 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
     previewLabel: label => `Forskoða ${label}`,
     couldNotPreview: label => `Kundi ikki forskoða ${label}`,
     removeAttachment: label => `Strika ${label}`,
-    url: 'URL…',
+    url: 'URL…'
   },
   statusStack: {
     agents: 'Aðilar',
@@ -1997,8 +2047,10 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       viewAsList: 'Skoða sum lista',
       revert: 'Endursetja',
       revertAll: 'Endursetja alt',
-      revertConfirm: 'Gera frá hendi breytingar á hesi fíl og endursetja hana til innskráðrar ástand? Hetta kann ikki vera afturkast.',
-      revertAllConfirm: 'Gera frá hendi allar breytingar og endursetja fílur til innskráðrar ástand? Hetta kann ikki vera afturkast.',
+      revertConfirm:
+        'Gera frá hendi breytingar á hesi fíl og endursetja hana til innskráðrar ástand? Hetta kann ikki vera afturkast.',
+      revertAllConfirm:
+        'Gera frá hendi allar breytingar og endursetja fílur til innskráðrar ástand? Hetta kann ikki vera afturkast.',
       staged: 'Staðlað',
       noChanges: 'Engar breytingar',
       notRepo: 'Eitt git-repositor',
@@ -2014,7 +2066,8 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       openPr: 'Opna PR',
       ghMissing: 'Installera GitHub CLI (gh) og logg inn fyri at opna PR',
       agentShip: 'Bid OpenAmer um at opna PR',
-      agentShipPrompt: 'Skoða núverandi breytingar, leggja tær á við einum greinum conventional-commit-løgi, pusha greinina og opna pull request.',
+      agentShipPrompt:
+        'Skoða núverandi breytingar, leggja tær á við einum greinum conventional-commit-løgi, pusha greinina og opna pull request.',
       newBranch: 'Nýggj grein',
       changed: count => `${count} broytt`,
       ahead: count => `${count} frammanfyri`,
@@ -2023,12 +2076,12 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       branchOffFrom: base => `Nýggj grein frá ${base}`,
       switchTo: branch => `Skift til ${branch}`,
       switchFailed: branch => `Kundi ikki skifta til ${branch}`,
-      worktrees: 'Arbeiðstrø',
+      worktrees: 'Arbeiðstrø'
     },
     background: count => `${count} Bakgrund`,
     subagents: count => `${count} Undirumboð${count === 1 ? '' : 's'}`,
     todos: (done, total) => `Uppgávur ${done}/${total}`,
-    exit: code => `útganga ${code}`,
+    exit: code => `útganga ${code}`
   },
   updates: {
     applyStatus: {
@@ -2037,11 +2090,12 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       pulling: 'Backend uppdaterar…',
       restarting: 'Backend endurtaka til at hlaða uppdateringina…',
       notAvailable: 'Oppdatering ikki tilgjøng fyri hendan backend.',
-      failed: 'Backend uppdatering mislukknað.',
+      failed: 'Backend uppdatering mislukknað.'
     },
     appErrors: {
-      updateLocked: 'Uppdatering broytt: ein annan OpenAmer-vindu ella ein terminal, ið keyrir openamer, heldur installeringu opna. Lat tað stansa og royna aftur.',
-      updateFailed: 'Uppdateringin kom ikki til fullt. Orð ikki — eingin tap. Tú kanst royna aftur nú.',
+      updateLocked:
+        'Uppdatering broytt: ein annan OpenAmer-vindu ella ein terminal, ið keyrir openamer, heldur installeringu opna. Lat tað stansa og royna aftur.',
+      updateFailed: 'Uppdateringin kom ikki til fullt. Orð ikki — eingin tap. Tú kanst royna aftur nú.'
     },
     stages: {
       idle: 'Fyrireikar…',
@@ -2055,7 +2109,7 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       done: 'Oppdatering fullførð',
       manual: 'Oppdater frá terminalin',
       guiSkew: 'Oppdater desktop appið',
-      error: 'Oppdatering haldið',
+      error: 'Oppdatering haldið'
     },
     checking: 'Leitar eftir uppdateringar…',
     checkFailedTitle: 'Kundi ikki hava uppdateringar',
@@ -2075,19 +2129,23 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
     maybeLater: 'Kanskje seinni',
     moreChanges: count => `+ ${count} fleiri broyting${count === 1 ? '' : 's'} innifalnar.`,
     manualTitle: 'Oppdater frá terminalin',
-    manualBody: 'Tú hevur installerað OpenAmer frá komandlinju, so uppdateringar keyrir eisini der. Kopíera hetta í terminalin:',
+    manualBody:
+      'Tú hevur installerað OpenAmer frá komandlinju, so uppdateringar keyrir eisini der. Kopíera hetta í terminalin:',
     manualPickedUp: 'OpenAmer vil taka upp nýggja útgávuna næst tú startar hana.',
     guiSkewTitle: 'Oppdater desktop appið',
-    guiSkewBody: 'Backendið var uppdaterað, men hendan desktop app pakkuna var ikki broytt. Uppdatera ella reinstallera OpenAmer desktop appið (di AppImage / .deb / .rpm) til at passa.',
+    guiSkewBody:
+      'Backendið var uppdaterað, men hendan desktop app pakkuna var ikki broytt. Uppdatera ella reinstallera OpenAmer desktop appið (di AppImage / .deb / .rpm) til at passa.',
     copy: 'Avrita',
     copied: 'Kopíerað',
     done: 'Fædd',
-    applyingBody: 'OpenAmer uppdatering tekur over í sínum egna vindu og opnar OpenAmer sjálvvirkandi når tað er klár. Vinaliga ikki opna OpenAmer sjálv meðan tað er uppdaterandi.',
-    applyingBodyBackend: 'Fremstunda backend er í at setta uppdateringina og vil endurtaka. OpenAmer vil sjálvvirkandi rekonektast når tað er aftur til at hava.',
+    applyingBody:
+      'OpenAmer uppdatering tekur over í sínum egna vindu og opnar OpenAmer sjálvvirkandi når tað er klár. Vinaliga ikki opna OpenAmer sjálv meðan tað er uppdaterandi.',
+    applyingBodyBackend:
+      'Fremstunda backend er í at setta uppdateringina og vil endurtaka. OpenAmer vil sjálvvirkandi rekonektast når tað er aftur til at hava.',
     applyingClose: 'Títt vindu vil lokast meðan uppdatering keyrir, síðar vil OpenAmer opna seg sjálv.',
     errorTitle: 'Oppdatering fullførde ikki',
     errorBody: 'Ekkert áhyggju — eingin tap. Tú kanst prøva aftur nú.',
-    notNow: 'Ekkert nú',
+    notNow: 'Ekkert nú'
   },
   install: {
     stageStates: {
@@ -2095,7 +2153,7 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       running: 'Installerar',
       succeeded: 'Ferdig',
       skipped: 'Hoppað',
-      failed: 'Miseyd',
+      failed: 'Miseyd'
     },
     oneTimeTitle: 'OpenAmer tørvar eina einganga-installering',
     installCommand: 'Install-kommando',
@@ -2104,10 +2162,12 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
     installTo: 'Vist installera til',
     retryAfterRun: 'Eg har keyrt tað — royna aftur',
     setupChoiceTitle: 'Set upp OpenAmer Desktop',
-    setupChoiceDesc: 'Tengdu hesi app til ein OpenAmer-gateway, tú hevur altíð keyrt, ella installer OpenAmer lokalt á hesi maskini.',
+    setupChoiceDesc:
+      'Tengdu hesi app til ein OpenAmer-gateway, tú hevur altíð keyrt, ella installer OpenAmer lokalt á hesi maskini.',
     connectExistingTitle: 'Tengdu til eksisterandi OpenAmer',
     connectExistingShort: 'Tengdu eksisterandi',
-    connectExistingDesc: 'Brúka ein fjartengda bakgrunnstøð við einu øktatoken ella browser-innskráning. Ein lokál installeringur startar ikki.',
+    connectExistingDesc:
+      'Brúka ein fjartengda bakgrunnstøð við einu øktatoken ella browser-innskráning. Ein lokál installeringur startar ikki.',
     installLocalTitle: 'Installer OpenAmer lokalt',
     incompleteTokenTest: 'Skriva inn øktatoken før test.',
     testConnection: 'Testa samband',
@@ -2116,8 +2176,10 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
     failedTitle: 'Installation mislukkandi',
     settingUpTitle: 'Set upp OpenAmer Agent',
     finishingTitle: 'Fullføra',
-    failedDesc: 'Ein av installasjonstrinnunum mislukkandi. På Windows ger tað seg, um ein annan OpenAmer CLI- eller desktop-instans er í gangi. Stoppar allar kjørandi OpenAmer-instansir og prúa aftur. Skoðaðu detaljur neðrá ella desktop-loggen fyri fulla skrift.',
-    activeDesc: 'Hetta er ein ein-gongur uppsetning. OpenAmer-installerin lastar niður afhendingar og stillar upp tín maskini. Næstu startir skipar hetta stigin.',
+    failedDesc:
+      'Ein av installasjonstrinnunum mislukkandi. På Windows ger tað seg, um ein annan OpenAmer CLI- eller desktop-instans er í gangi. Stoppar allar kjørandi OpenAmer-instansir og prúa aftur. Skoðaðu detaljur neðrá ella desktop-loggen fyri fulla skrift.',
+    activeDesc:
+      'Hetta er ein ein-gongur uppsetning. OpenAmer-installerin lastar niður afhendingar og stillar upp tín maskini. Næstu startir skipar hetta stigin.',
     fetchingManifest: 'Hent installer manifest...',
     error: 'Villa',
     hideOutput: 'Goym installer-útgang',
@@ -2129,7 +2191,8 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
     copiedOutput: 'Kopíerað!',
     copyOutput: 'Kopíera útgang',
     reloadRetry: 'Endurloða og prúa aftur',
-    unsupportedDesc: platform => `Automatiserað fyrsta-útgáva install er ikki tilgjøng á ${platform} enn. Opna Terminal og keyra komanduna neðrá, síðar starta appin aftur. Næstu startir vil skipa hendan stegin.`,
+    unsupportedDesc: platform =>
+      `Automatiserað fyrsta-útgáva install er ikki tilgjøng á ${platform} enn. Opna Terminal og keyra komanduna neðrá, síðar starta appin aftur. Næstu startir vil skipa hendan stegin.`,
     installLocalDesc: 'Niðurhal OpenAmer, skapa Python umhvørfið og keyra backend á hesi datavél.',
     localStartUnavailable: 'Lokale installering kundi ikki byrja. Endurtaka OpenAmer Desktop og prøv aftur.',
     remoteSetupTitle: 'Tengja til eksisterandi OpenAmer',
@@ -2155,34 +2218,35 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
     testSucceeded: (baseUrl, version) => `Tengt við ${baseUrl}${version ? ` (${version})` : ''}.`,
     progress: (completed, total) => `${completed} av ${total} stigum lokið`,
     currentStage: stage => ` -- nú: ${stage}`,
-    lines: count => `${count} linja${count === 1 ? '' : 's'}`,
+    lines: count => `${count} linja${count === 1 ? '' : 's'}`
   },
   onboarding: {
     apiKeyOptions: {
       gemini: {
         short: 'Gemini-Model',
-        description: 'Umum tilgang til Google Gemini-Model',
+        description: 'Umum tilgang til Google Gemini-Model'
       },
       xai: {
         short: 'Grok-Model',
-        description: 'Umum tilgang til xAI Grok-Model',
+        description: 'Umum tilgang til xAI Grok-Model'
       },
       local: {
         short: 'Sjálvvirkað',
-        description: 'Stilla OpenAmer til lokalt eller sjálvvirkt OpenAI-samsvarandi endpoint (vLLM, llama.cpp, Ollama, o.s.frv.)',
+        description:
+          'Stilla OpenAmer til lokalt eller sjálvvirkt OpenAI-samsvarandi endpoint (vLLM, llama.cpp, Ollama, o.s.frv.)'
       },
       fireworks: {
         short: 'bein leið til modela-API',
-        description: 'Bein atgong til modellar hýstir av Fireworks AI.',
+        description: 'Bein atgong til modellar hýstir av Fireworks AI.'
       },
       openrouter: {
         short: 'ein lykill, margir modellar',
-        description: 'Hýstir hundrað modellar aftan fyri ein lykil. Góður standardur til nýggja installeringar.',
+        description: 'Hýstir hundrað modellar aftan fyri ein lykil. Góður standardur til nýggja installeringar.'
       },
       openai: {
         short: 'GPT-flokksmodellar',
-        description: 'Bein atgong til OpenAI-modellar.',
-      },
+        description: 'Bein atgong til OpenAI-modellar.'
+      }
     },
     backToSignIn: 'Til baka til innskrivni',
     getKey: 'Fá ein lykil',
@@ -2195,7 +2259,7 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
     flowSubtitles: {
       pkce: 'Opnar yvirvísara til innskrivni, síðar heldur áfram her',
       device_code: 'Opnar ein verifikasjónssíðu í yvirvísara — OpenAmer tengir sjálfkrafa',
-      external: 'Skrá inn ein gong í terminal, síðar kom aftur til samrøður',
+      external: 'Skrá inn ein gong í terminal, síðar kom aftur til samrøður'
     },
     signInFailed: 'Innskrivning mislukkin. Reynir aftur.',
     pickDifferentProvider: 'Vel ein annan leverandør',
@@ -2219,9 +2283,10 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
     free: 'Ókyndingar',
     change: 'Broyta',
     startChatting: 'Byrja',
-    headerTitle: "Vit seta OpenAmer Agent upp",
+    headerTitle: 'Vit seta OpenAmer Agent upp',
     headerDesc: 'Teng ein módelveitara fyri at byrja at spjakka. Tey flestu valini taka eitt klikk.',
-    preparingInstall: 'OpenAmer er at vera liðugt við uppsetingina. Hetta tekur vanliga minni enn eina minuttu fyrstu ferð.',
+    preparingInstall:
+      'OpenAmer er at vera liðugt við uppsetingina. Hetta tekur vanliga minni enn eina minuttu fyrstu ferð.',
     starting: 'OpenAmer byrjar…',
     lookingUpProviders: 'Leitar eftir veitarum...',
     collapse: 'Fald saman',
@@ -2233,12 +2298,14 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
     connectedPicking: provider => `${provider} tengd. Velur smalstøð...`,
     signInWith: provider => `Skrái teg inn við ${provider}`,
     openedBrowser: provider => `Vit opnadu ${provider} í tínum browseri.`,
-    autoBrowser: provider => `Vit opnadu ${provider} í tínum browseri. Godkenn OpenAmer har, og tú verður tengd sjálvvirkt — einginging at kopiera ella pasta.`,
-    externalPending: provider => `${provider} skráir seg inn gjøgnum eiga CLI. Koyri hesa kommando í einum terminali, og vel síðan "Eg havi skráð meg inn":`,
+    autoBrowser: provider =>
+      `Vit opnadu ${provider} í tínum browseri. Godkenn OpenAmer har, og tú verður tengd sjálvvirkt — einginging at kopiera ella pasta.`,
+    externalPending: provider =>
+      `${provider} skráir seg inn gjøgnum eiga CLI. Koyri hesa kommando í einum terminali, og vel síðan "Eg havi skráð meg inn":`,
     deviceCodeOpened: provider => `Vit opnadu ${provider} í tínum browseri. Slá hesa kodað inn har:`,
     pro: 'Fagligur',
     price: (input, output) => `${input} inn / ${output} út pr. Mtok`,
-    docs: provider => `${provider} handbók`,
+    docs: provider => `${provider} handbók`
   },
   billingBlock: {
     dismiss: 'Henda',
@@ -2246,7 +2313,7 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
     fallbackMessage: 'Talan hjá tær er uttøka. Legg til krediter at halda áfram.',
     openBilling: 'Opna greiðslu',
     addCredits: 'Legg til krediter',
-    titleProvider: provider => `Engir kredittar eftir — ${provider}`,
+    titleProvider: provider => `Engir kredittar eftir — ${provider}`
   },
   titlebar: {
     hideSidebar: 'Goym síðublað',
@@ -2266,7 +2333,7 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
     layoutEditorTitle: 'Layout-redigerari — ⌘-klikk nullstillir layoutið',
     minimize: 'Minimera',
     maximize: 'Maksimera',
-    closeWindow: 'Luta',
+    closeWindow: 'Luta'
   },
   boot: {
     failure: {
@@ -2278,9 +2345,11 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       signInToRemoteGateway: 'Innskrá í fjartengda gateway',
       identityProvider: 'Dín identitets-tilveita',
       title: 'OpenAmer kunde ikki byrja',
-      description: 'Bakgrundsgáttin kom ikki upp. Royn eitt av endurvætingarstigunum niðanfyri. Ekkis hetta slettar tey chats ella stillingarnar tínar.',
+      description:
+        'Bakgrundsgáttin kom ikki upp. Royn eitt av endurvætingarstigunum niðanfyri. Ekkis hetta slettar tey chats ella stillingarnar tínar.',
       remoteTitle: 'Innskráning í fjarlæga gátt er neyðig',
-      remoteDescription: 'Setan á fjarlægu gáttini er útgulgin. Innskránast aftur fyri at sambandið skal endurvæðast. Ekkis hetta slettar tey chats ella stillingarnar tínar.',
+      remoteDescription:
+        'Setan á fjarlægu gáttini er útgulgin. Innskránast aftur fyri at sambandið skal endurvæðast. Ekkis hetta slettar tey chats ella stillingarnar tínar.',
       retry: 'Roya aftur',
       repairInstall: 'Viðgerð av installering',
       useLocalGateway: 'Brúka lokalu gátt',
@@ -2289,11 +2358,13 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       openLogs: 'Opna logg',
       repairHint: 'Viðgerðin rennar installeringina upp á nýggjum og kann taka nøkur minuttir á nýggjum eindarværi.',
       signOutAndSignIn: 'Útskráning og innskráning',
-      remoteFailureHint: 'Kanna URL-gáttina og innskráningina undir stillingar fyri gáttina, ella skift til lokalu gáttina.',
+      remoteFailureHint:
+        'Kanna URL-gáttina og innskráningina undir stillingar fyri gáttina, ella skift til lokalu gáttina.',
       hideRecentLogs: 'Skjul nýggj logg',
       showRecentLogs: 'Vís nýggj logg',
-      remoteSignInHint: signInLabel => `Loggar út úr savdau remote browser sesjunini, og opnar síðan ${signInLabel}. Brúka lokal gateway fyri at skifta til bundled backend í staðin.`,
-      signInWithProvider: provider => `Logga inn við ${provider}`,
+      remoteSignInHint: signInLabel =>
+        `Loggar út úr savdau remote browser sesjunini, og opnar síðan ${signInLabel}. Brúka lokal gateway fyri at skifta til bundled backend í staðin.`,
+      signInWithProvider: provider => `Logga inn við ${provider}`
     },
     ready: 'OpenAmer Desktop er klár',
     steps: {
@@ -2301,7 +2372,7 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       loadingSettings: 'Loysi OpenAmer stillingar',
       loadingSessions: 'Loysi nýliga øðrum øktir',
       startingDesktopConnection: 'Starta desktop samband',
-      startingOpenAmerDesktop: 'Starta OpenAmer Desktop…',
+      startingOpenAmerDesktop: 'Starta OpenAmer Desktop…'
     },
     errors: {
       backgroundExited: 'OpenAmer bakgrunnsprosessur har farið út.',
@@ -2310,9 +2381,9 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       desktopBootFailed: 'Skrivstovurin startaði ikki',
       gatewayConnectionLost: 'Sambandið við gáttina mistið',
       gatewaySignInRequired: 'Innskráning í gátt er neyðig',
-      ipcBridgeUnavailable: 'IPC-brúg er ikki tilgjengelig.',
+      ipcBridgeUnavailable: 'IPC-brúg er ikki tilgjengelig.'
     },
-    desktopBootFailedWithMessage: message => `Desktop boot mislukkaði: ${message}`,
+    desktopBootFailedWithMessage: message => `Desktop boot mislukkaði: ${message}`
   },
   assistant: {
     tool: {
@@ -2337,123 +2408,123 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
         ran: 'Koyrt',
         running: 'Í gongu',
         ranCode: 'Koyrt kodu',
-        runningCode: 'Skripting',
+        runningCode: 'Skripting'
       },
       prefixes: {
         browser: 'Netbrýv',
-        web: 'Net',
+        web: 'Net'
       },
       titles: {
         browser_click: {
           done: 'Klikkti á element á síðu',
           pending: 'Klikkir á element á síðu',
-          pendingAction: 'Klikkir',
+          pendingAction: 'Klikkir'
         },
         browser_fill: {
           done: 'Útfylti formfälti',
           pending: 'Fyldir formfälti',
-          pendingAction: 'Fyldir',
+          pendingAction: 'Fyldir'
         },
         browser_navigate: {
           done: 'Opnaði síðu',
           pending: 'Opnir síðu',
-          pendingAction: 'Opnar',
+          pendingAction: 'Opnar'
         },
         browser_snapshot: {
           done: 'Tók mynd av síðu',
           pending: 'Tekur mynd av síðu',
-          pendingAction: 'Tekur',
+          pendingAction: 'Tekur'
         },
         browser_take_screenshot: {
           done: 'Tók skjermmyndu',
           pending: 'Tekur skjermmyndu',
-          pendingAction: 'Tekur',
+          pendingAction: 'Tekur'
         },
         browser_type: {
           done: 'Skrivaði á síðu',
           pending: 'Skrivar á síðu',
-          pendingAction: 'Skrivar',
+          pendingAction: 'Skrivar'
         },
         clarify: {
           done: 'Spurdi ein spurning',
           pending: 'Spyr ein spurning',
-          pendingAction: 'Spyr',
+          pendingAction: 'Spyr'
         },
         cronjob: {
           done: 'Cron-arbeiði',
           pending: 'Planleggur Cron-arbeiði',
-          pendingAction: 'Planlegging',
+          pendingAction: 'Planlegging'
         },
         edit_file: {
           done: 'Rættaði fílu',
           pending: 'Rættar fílu',
-          pendingAction: 'Rætting',
+          pendingAction: 'Rætting'
         },
         execute_code: {
           done: 'Koyrdi kotu',
           pending: 'Skriptgerð',
-          pendingAction: 'Skriptgerð',
+          pendingAction: 'Skriptgerð'
         },
         image_generate: {
           done: 'Framleiddi mynd',
           pending: 'Framleiðir mynd',
-          pendingAction: 'Framleiðir',
+          pendingAction: 'Framleiðir'
         },
         list_files: {
           done: 'Listaðar skrár',
           pending: 'Listar skrár',
-          pendingAction: 'Listar',
+          pendingAction: 'Listar'
         },
         patch: {
           done: 'Bøtt skrá',
           pending: 'Bøtir skrá',
-          pendingAction: 'Bøtir',
+          pendingAction: 'Bøtir'
         },
         read_file: {
           done: 'Lisin skrá',
           pending: 'Lesur skrá',
-          pendingAction: 'Lesur',
+          pendingAction: 'Lesur'
         },
         search_files: {
           done: 'Leitaðar skrár',
           pending: 'Leitar skrár',
-          pendingAction: 'Leitar',
+          pendingAction: 'Leitar'
         },
         session_search_recall: {
           done: 'Leitaði í setusøgu',
           pending: 'Leitar í setusøgu',
-          pendingAction: 'Leitar',
+          pendingAction: 'Leitar'
         },
         terminal: {
           done: 'Koyrdi skipan',
           pending: 'Koyrir skipan',
-          pendingAction: 'Koyrir',
+          pendingAction: 'Koyrir'
         },
         todo: {
           done: 'Dagførde uppgávur',
           pending: 'Dagførir uppgávur',
-          pendingAction: 'Dagførir',
+          pendingAction: 'Dagførir'
         },
         vision_analyze: {
           done: 'Greinaði mynd',
           pending: 'Greinar mynd',
-          pendingAction: 'Greinir',
+          pendingAction: 'Greinir'
         },
         web_extract: {
           done: 'Les vefsíðu',
           pending: 'Lesur vefsíðu',
-          pendingAction: 'Lesur',
+          pendingAction: 'Lesur'
         },
         web_search: {
           done: 'Leitaði á vefnum',
           pending: 'Leitar á vefnum',
-          pendingAction: 'Leitar',
+          pendingAction: 'Leitar'
         },
         write_file: {
           done: 'Rættaði fílu',
           pending: 'Rættar fílu',
-          pendingAction: 'Rættar',
-        },
+          pendingAction: 'Rættar'
+        }
       },
       code: 'Kóði',
       copyCode: 'Avrita kóða',
@@ -2473,14 +2544,15 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Koyrir ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Koyrir ${action.toLowerCase()}`,
-      },
+        runningTool: action => `Koyrir ${action.toLowerCase()}`
+      }
     },
     thread: {
       loadingSession: 'Ladar sessión',
       showEarlier: 'Vís fyrri boðskapar',
       loadingResponse: 'OpenAmer ladar svar',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       thinking: 'Hugsar',
@@ -2503,12 +2575,13 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       restoreCheckpoint: 'Endurheimt kontrolstøðu',
       restoreFromHere: 'Endurheimt kontrolstøðu — koyr aftur frá hesum fyrispurningi',
       restoreTitle: 'Endurheimta til hesa kontrolstøðu?',
-      restoreBody: 'Alt eftir hendan fyrispurning verður tikið burt úr samrøðuni, og fyrispurningurin koyrir aftur hiðani.',
+      restoreBody:
+        'Alt eftir hendan fyrispurning verður tikið burt úr samrøðuni, og fyrispurningurin koyrir aftur hiðani.',
       restoreConfirm: 'Endurheimt & koyr aftur',
       restoreNext: 'Endurheimt næstu kontrolstøðu',
       goForward: 'Far fram',
       sendEdited: 'Send broytta boðskap',
-      attachingFile: 'Festar…',
+      attachingFile: 'Festar…'
     },
     approval: {
       gatewayDisconnected: 'OpenAmer-gáttin er ikki sambundin',
@@ -2521,8 +2594,9 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       jumpToApproval: 'Samtykki krevst',
       reject: 'Nokta',
       alwaysTitle: 'Loyva altíð hesi skipan?',
-      alwaysDescription: pattern => `Hetta leggur mynstrið “${pattern}” í tína varandi loyvislistu (~/.openamer/config.yaml). OpenAmer spyr ikki aftur um skipanir sum hesa — hvorki í hesi setu ella nakari seinni.`,
-      alwaysAllow: 'Loyva altíð',
+      alwaysDescription: pattern =>
+        `Hetta leggur mynstrið “${pattern}” í tína varandi loyvislistu (~/.openamer/config.yaml). OpenAmer spyr ikki aftur um skipanir sum hesa — hvorki í hesi setu ella nakari seinni.`,
+      alwaysAllow: 'Loyva altíð'
     },
     clarify: {
       notReady: 'Beiðni um greiðing er ikki klár enn',
@@ -2536,8 +2610,8 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       continueLabel: 'Halt fram',
       lateAnswer: (question, choice) => `Sv: "${question}" — mítt svar: ${choice}`,
       lateAnswerTip: 'Skriva hetta svarið sum eftirfylgjandi boð',
-      lateAnswerHint: 'Hetta ákallið bíðar ikki longur. Vel ein valmøguleika at skriva tað sum eftirfylgjandi boð.',
-    },
+      lateAnswerHint: 'Hetta ákallið bíðar ikki longur. Vel ein valmøguleika at skriva tað sum eftirfylgjandi boð.'
+    }
   },
   ui: {
     pagination: {
@@ -2545,16 +2619,16 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       previousAria: 'Gá til fyrri síðu',
       next: 'Næsta',
       nextAria: 'Gá til næstu síðu',
-      label: 'síðuskipting',
+      label: 'síðuskipting'
     },
     sidebar: {
       title: 'Sidebalk',
       description: 'Vísir mobil-sidebalkin.',
-      toggle: 'Umskipt sidebalk',
+      toggle: 'Umskipt sidebalk'
     },
     search: {
-      clear: 'Strika leiting',
-    },
+      clear: 'Strika leiting'
+    }
   },
   modelPicker: {
     title: 'Skrifa um model',
@@ -2570,7 +2644,7 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
     freeTier: 'Ókyndingarstig',
     priceTitle: 'Inn- og útgongspris per milljón tokens',
     wasPrice: 'var',
-    pro: 'Fagligur',
+    pro: 'Fagligur'
   },
   preview: {
     console: {
@@ -2591,7 +2665,7 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       messages: count => `${count} konsoluboð`,
       resize: 'Endra stórleika á fyriskoðun',
       selected: count => `${count} vald`,
-      sentMessage: count => `${count} loggførsla${count === 1 ? 'y' : 'ies'} løgd til skrivifeltið`,
+      sentMessage: count => `${count} loggførsla${count === 1 ? 'y' : 'ies'} løgd til skrivifeltið`
     },
     web: {
       appFailedToBoot: 'Forsøysappan fekk atsaka í gongu',
@@ -2612,20 +2686,23 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       reloadingNow: 'Løsi forsøyið upp nú.',
       restartFailedTitle: 'Endurbyrjan av forsøysserverini fekk atsaka',
       restartFailedMessage: 'OpenAmer kunde ikki endurbyrja serverin.',
-      stillWorking: 'OpenAmer arbeðir enn, men úrslit av endurbyrjan er ikki komið enn. Serverommælið kann vera í gongu á framsíðuni.',
+      stillWorking:
+        'OpenAmer arbeðir enn, men úrslit av endurbyrjan er ikki komið enn. Serverommælið kann vera í gongu á framsíðuni.',
       workspaceReloading: 'Arbeidsøkið broytt, løsi forsøyið upp',
-      moduleMimeDescription: 'Modulscript eru serverað við tevri MIME-típi. Hetta merkir vanliga at ein statisk filserver serverar eina Vite/React-app í staðin fyri verkið eigin devserver.',
+      moduleMimeDescription:
+        'Modulscript eru serverað við tevri MIME-típi. Hetta merkir vanliga at ein statisk filserver serverar eina Vite/React-app í staðin fyri verkið eigin devserver.',
       unreachableDescription: 'Forsøyssíðan kunde ikki nálast.',
       fallbackTitle: 'Forsøy',
       lookingRestart: taskId => `OpenAmer leitar eftir einum fyriskoðunar-serveri at endurstarta (${taskId})`,
       startRestartFailed: message => `Kundi ikki starta endurstart av serveri: ${message}`,
-      finishedRestarting: message => `OpenAmer er liðugt við at endurstarta fyriskoðunar-serverin${message ? `: ${message}` : ''}`,
+      finishedRestarting: message =>
+        `OpenAmer er liðugt við at endurstarta fyriskoðunar-serverin${message ? `: ${message}` : ''}`,
       failedRestarting: message => `Endurstart av serveri mislukkaði: ${message}`,
       fileChanged: url => `Fíla broytt, endurladar fyriskoðun: ${url}`,
       filesChanged: (count, url) => `${count} fílubroytingar, endurlesur forskoðan: ${url}`,
       watchFailed: message => `Kundi ikki fylgja fyriskoðunar-fílu: ${message}`,
       loadFailedConsole: (code, message) => `Lading mislukkaði${code ? ` (${code})` : ''}: ${message}`,
-      openTarget: url => `Opna ${url}`,
+      openTarget: url => `Opna ${url}`
     },
     tab: 'Forskoðan',
     closeTab: label => `Stong ${label}`,
@@ -2658,9 +2735,10 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
     unsavedChanges: 'Ógoymdar broytingar',
     saveFailed: message => `Kundi ikki goyma: ${message}`,
     diskChangedTitle: 'Fílan broyttist á diski',
-    diskChangedBody: 'Henda fílan broyttist síðan tú opnaði hana. Yvurskriva hana við tínari útgávu, ella vraka tínum broytingum og endurlesa?',
+    diskChangedBody:
+      'Henda fílan broyttist síðan tú opnaði hana. Yvurskriva hana við tínari útgávu, ella vraka tínum broytingum og endurlesa?',
     overwrite: 'Yvirskriva',
-    discardReload: 'Kasta & endurlada',
+    discardReload: 'Kasta & endurlada'
   },
   zones: {
     showHeader: 'Vís høvd',
@@ -2668,7 +2746,8 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
     minimize: 'Minimer',
     restore: 'Endurstilla',
     closeRunningTitle: 'Loka fíl í gongu?',
-    closeRunningBody: 'Hesin chat er enn í gongu (ella bíðar eftir innputinið þitt). At loka fílunum skjølir hana — gongin heldur framdrætt sínum og kann opnaast aftan frá sidebardin.',
+    closeRunningBody:
+      'Hesin chat er enn í gongu (ella bíðar eftir innputinið þitt). At loka fílunum skjølir hana — gongin heldur framdrætt sínum og kann opnaast aftan frá sidebardin.',
     closeRunningConfirm: 'Loka fíl',
     closeOthers: 'Loka øðrum',
     closeToRight: 'Loka til høgra',
@@ -2705,11 +2784,12 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
     layoutNamePlaceholder: fallback => `Heiti á útsetning (${fallback})`,
     saveApply: 'Vinna & brúka',
     notExpressible: 'hesi uppsetingin er samantvinnað (pinwheel) — kann ikki lýsast sum klyvjaðu rúm enn',
-    zoneCount: count => `${count} øki`,
+    zoneCount: count => `${count} øki`
   },
   desktop: {
     resumeStrandedTitle: 'Kundi ikki hlaða upp hetta skeiðið',
-    resumeStrandedBody: 'Tengingin við skeiðið feilaði, og automatiskar endurtýningar gábu upp. Kannað um gatewayin kørir, og roynd so ein.',
+    resumeStrandedBody:
+      'Tengingin við skeiðið feilaði, og automatiskar endurtýningar gábu upp. Kannað um gatewayin kørir, og roynd so ein.',
     resumeRetry: 'Endurtýna',
     nothingToBranch: 'Ekkja at greina frá',
     branchNeedsChat: 'Byrja ellaur halda fram chat áðrenn du greinir frá.',
@@ -2748,7 +2828,7 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       timedOut: 'Tíðar svartaði á at bíta eftir gateway. Er `openamer gateway` kørir?',
       success: platform => `Overført til ${platform}. Áterupphev hvar sum helst.`,
       systemNote: platform => `↻ Overført til ${platform} — återupphev hvar sum helst.`,
-      failed: error => `Overføring misstóðst: ${error}`,
+      failed: error => `Overføring misstóðst: ${error}`
     },
     audioReadFailed: 'Kundi ikki lesa upptikið ljóð',
     sessionUnavailable: 'Setan er ikki tøk',
@@ -2764,7 +2844,8 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} fyri hesa setuna`,
     yoloTitle: 'YOLO',
     yoloToggleFailed: 'Kundi ikki skifta YOLO',
-    profileStatus: current => `Profilur: ${current}. Brúka /profile <name> ella "Nýggj seta"-valið at byrja eitt spjall í øðrum profili.`,
+    profileStatus: current =>
+      `Profilur: ${current}. Brúka /profile <name> ella "Nýggj seta"-valið at byrja eitt spjall í øðrum profili.`,
     unknownProfile: 'Ókendur profilur',
     noProfileNamed: (target, available) => `Eingin profilur eitur "${target}". Til taks: ${available}`,
     newChatsProfile: name => `Nýir chattar fara at brúka profilin ${name}.`,
@@ -2774,17 +2855,18 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
     regenerateFailed: 'Endurtøkan misstóðst',
     editFailed: 'Reyting misstóðst',
     resumeFailed: 'Áteruppheving misstóðst',
-    branchTitle: n => `Klahvørsl: Grein #${n}`,
+    branchTitle: n => `Klahvørsl: Grein #${n}`
   },
   errors: {
     genericFailure: 'Nakað gekk mis',
     boundaryTitle: 'Nakað brýt í grunninum',
     boundaryDesc: 'Síggin feil í eina serit upp. Ditt chat og tínar stillingar eru trygg.',
     reloadWindow: 'Endurlest glugga',
-    openLogs: 'Opna loggar',
+    openLogs: 'Opna loggar'
   },
   remoteDisplayBanner: {
-    message: reason => `Software rendering virkar — remote display funneð (${reason}). GPU acceleration er sløkt fyri at sleppa undan flakkari.`,
+    message: reason =>
+      `Software rendering virkar — remote display funneð (${reason}). GPU acceleration er sløkt fyri at sleppa undan flakkari.`
   },
   artifacts: {
     search: 'Leita eftir artefaktum...',
@@ -2818,13 +2900,13 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
     kindLink: 'leinkja',
     chat: 'Kjak',
     copyUrl: 'Avrita URL',
-    copyPath: 'Avrita slóð',
+    copyPath: 'Avrita slóð'
   },
   modelVisibility: {
     title: 'Modellar',
     search: 'Leita eftir modellum',
     noAuthenticatedProviders: 'Einki innskráðir úrræðir.',
-    addProvider: 'Leggja við úrræði…',
+    addProvider: 'Leggja við úrræði…'
   },
   shell: {
     windowControls: 'Gluggastýringar',
@@ -2835,7 +2917,7 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       noModels: 'Einki modellir funnir',
       editModels: 'Breyta modellum…',
       refreshModels: 'Endurloða modellir',
-      fast: 'Flýt',
+      fast: 'Flýt'
     },
     modelOptions: {
       noOptions: 'Einki valkostir fyri hendan modell',
@@ -2851,7 +2933,7 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       max: 'Maks',
       ultra: 'Súper',
       updateFailed: 'Model valkostur uppdatering mislukkandi',
-      fastFailed: 'Flýt-líking uppdatering mislukkandi',
+      fastFailed: 'Flýt-líking uppdatering mislukkandi'
     },
     gatewayMenu: {
       gateway: 'Gátt',
@@ -2866,7 +2948,7 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       connection: label => `Tenging: ${label}`,
       recentActivity: 'Nýliga virkni',
       viewAllLogs: 'Skoða øll loggar →',
-      messagingPlatforms: 'Messaging plattformer',
+      messagingPlatforms: 'Messaging plattformer'
     },
     approvalMode: {
       title: 'Godkendslur mód',
@@ -2876,7 +2958,7 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       smart: 'Klók',
       smartDescription: 'Skoða atgerðir sjálvvirk og spurgur við behov',
       off: 'Af',
-      offDescription: 'Kør utan godkendslur spurningar',
+      offDescription: 'Kør utan godkendslur spurningar'
     },
     statusbar: {
       unknown: 'ókenna',
@@ -2932,18 +3014,19 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
           skills: 'Førleikar',
           subagent_definitions: 'Skilgreiningar av undiragentum',
           system_prompt: 'Kerfispmt',
-          tool_definitions: 'Tólskilnaðir',
+          tool_definitions: 'Tólskilnaðir'
         },
         empty: 'Ongin samhengisgøgn enn',
         loading: 'Hleður sundurliðing…',
         percentFull: percent => `${percent}% Fullt`,
         title: 'Samhengisnýtsla',
-        tokenSummary: (used, max) => `${used} / ${max} tekin`,
+        tokenSummary: (used, max) => `${used} / ${max} tekin`
       },
       openContextUsage: 'Opna lýsing av samhengisnýtslu',
       session: 'Sessión',
       runtimeSessionElapsed: 'Tíð síðan runtime sessión byrjaði',
-      yoloOn: 'YOLO tændt — sjálvvirkt góðkenning av vandaligum boðum. Klikka fyri at slökkva. Shift+klikka skiftir heilt',
+      yoloOn:
+        'YOLO tændt — sjálvvirkt góðkenning av vandaligum boðum. Klikka fyri at slökkva. Shift+klikka skiftir heilt',
       yoloOff: 'YOLO sløkt — klikka fyri at góðkenna vandalig boð sjálvvirkt. Shift+klikka skiftir heilt',
       modelNone: 'eingin',
       noModel: 'Eingin modell',
@@ -2951,8 +3034,8 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       openModelPicker: 'Opna modellval',
       modelPinned: 'fest av tær; nýggjar samrøður brúka hetta í stað sjálvvalsins í Innstillingum',
       modelTitle: (provider, model) => `Modell · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
-    },
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
+    }
   },
   rightSidebar: {
     aria: 'Høgri síðustika',
@@ -2988,18 +3071,19 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
     terminalNew: 'Nýtt terminal',
     terminalCloseOthers: 'Stong onnur',
     terminalCloseAll: 'Stong øll',
-    addToChat: 'Legg í kjatt',
+    addToChat: 'Legg í kjatt'
   },
   prompts: {
     gatewayDisconnected: 'OpenAmer-gáttin er ikki tengd',
     sudoSendFailed: 'Kundi ikki senda sudo-loyniorð',
     secretSendFailed: 'Kundi ikki senda loyndarmál',
     sudoTitle: 'Umsitaraloyniorð',
-    sudoDesc: 'OpenAmer hevur tørv á tínum sudo-loyniorði fyri at koyra eina skipan við serrættindum. Tað verður bert sent til tann lokala agentin hjá tær.',
+    sudoDesc:
+      'OpenAmer hevur tørv á tínum sudo-loyniorði fyri at koyra eina skipan við serrættindum. Tað verður bert sent til tann lokala agentin hjá tær.',
     sudoPlaceholder: 'sudo-loyniorð',
     secretTitle: 'Loyndarmál kravt',
     secretDesc: 'OpenAmer hevur tørv á einum innloggingarprógvi fyri at halda fram.',
-    secretPlaceholder: 'loyndarmálsvirði',
+    secretPlaceholder: 'loyndarmálsvirði'
   },
   menu: {
     file: 'Fíla',
@@ -3023,7 +3107,7 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
     theme: 'Tema',
     themeLight: 'Lýst',
     themeDark: 'Myrkt',
-    themeSystem: 'Skipan',
+    themeSystem: 'Skipan'
   },
   intro: {
     personas: {
@@ -3033,15 +3117,15 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
           'Hvat skal vit byggja í dag?',
           'Byrja hvar sum helst.',
           'Títt arbeiðsrum, ein prompt burtur.',
-          'Til reiðar tá tú ert.',
+          'Til reiðar tá tú ert.'
         ],
         bodies: [
           'Still eina spurning, set inn ein feil, ella vís mér eina repo. Eg kann lesa koda, koyra tól og hjálpa tær at senda út.',
           'Lýs uppgávuna við tínum egnum orðum. Eg vel rættu tólini, greiði frá plani mínum og spyr áðrenn eg geri vágnandi stig.',
           'Set inn ein fíltilvísing, ein traceback, ella eina røfta hugsan. Eg kann granska, mæla næstu stig og tryggja at alt kannst endurgeraðast.',
           'Leita í repo, reyta fíler, koyra próv, opna PRs. Seið mær málið og eg rør við tøkniligu partinum.',
-          'Skriva uppgávu, spurning ella koda-stykki. Eg minnist sessjónina, vísi til keldurnar og stansa fyri at spyrja tá eg eri óviss.',
-        ],
+          'Skriva uppgávu, spurning ella koda-stykki. Eg minnist sessjónina, vísi til keldurnar og stansa fyri at spyrja tá eg eri óviss.'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3049,31 +3133,25 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
           '*strekkir seg* til reiðar at koda, nya',
           'mrrp! ný sessjón opnað',
           'hala uppi, klórini inni',
-          'nyaaa~ openamer meldar frá',
+          'nyaaa~ openamer meldar frá'
         ],
         bodies: [
           'set inn eina fíl, rør við einum bug, ella kasta mær eina repo. eg skal kasta meg yvir feilandi próv og lata rein diff, nyan~',
           'lýs uppgávuna. eg skal lapa, próva og purra yvir tínum PR. varsamt - eg bita í ónotaðar imports!',
           'gev mær eitt mál og eg skal jaga tað gjøgnum koda-basan. les, reytar, koyrar - alt við einum rørandi hala.',
           'set inn ein feil ella ein plan. eg debugga sum eg jagi: hljóðlaust, grundigt, við tí og tjaðum zoomie.',
-          'seið orðið og eg skal lesa tínar fíler, koyra tínar próv og kurla meg upp í tínari grein við einum reinum commit.',
-        ],
+          'seið orðið og eg skal lesa tínar fíler, koyra tínar próv og kurla meg upp í tínari grein við einum reinum commit.'
+        ]
       },
       concise: {
-        headlines: [
-          'Til reiðar.',
-          'Venta á input',
-          'Far.',
-          'Standa til reiðar',
-          'Títt dróg',
-        ],
+        headlines: ['Til reiðar.', 'Venta á input', 'Far.', 'Standa til reiðar', 'Títt dróg'],
         bodies: [
           'Lýs uppgávuna. Eg geri tað.',
           'Set inn koda, feil ella eit mál. Stutt svar, skjótar reytingar.',
           'Spyr. Eg les fíler, koyri próv, sendi lapa. Ongin óumsóttur tekstur.',
           'Ein linja er nóg. Eg útvíka bara tá tað skiptir máli.',
-          'Kommando, spurning ella fíltilvísing. Eg rør við restini.',
-        ],
+          'Kommando, spurning ella fíltilvísing. Eg rør við restini.'
+        ]
       },
       creative: {
         headlines: [
@@ -3081,15 +3159,15 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
           'Nýt lærret, varmur compiler',
           'Lat okkum gera okkurt',
           'Ný fíl, nýjar møguleikar',
-          'Musan er lapað inni',
+          'Musan er lapað inni'
         ],
         bodies: [
           'Hvat skulu vit byggja? Set inn eina hugsan, ein hálv-brotin funksjón ella ein draum. Eg skal teikna tað upp.',
           'Gev mær ein gneisti - ein feature, ein refactor, ein villur prototype - og eg skal gera tað til koda sum tú kanst koyra.',
           'Lýs uti tað sum ikki finst enn. Eg skal draga próv, fíler og API-ar inn í eitt virkandi utkast.',
           'Komi við eini hugsan, ikki einum spec. Vit kunnu prototype skjótt, fíngera seinni og skriva heimin om í margina.',
-          'Seið mær hvat tú jagar. Eg skal remixa dømi, adapta stykki og lata ein reinan commit eftir mær.',
-        ],
+          'Seið mær hvat tú jagar. Eg skal remixa dømi, adapta stykki og lata ein reinan commit eftir mær.'
+        ]
       },
       helpful: {
         headlines: [
@@ -3097,31 +3175,31 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
           'Hvussu kann eg hjálpa í dag?',
           'Lat okkum byrja',
           'Seið mær hvat tú havir brúk fyri',
-          'Hey, OpenAmer her',
+          'Hey, OpenAmer her'
         ],
         bodies: [
           'Spyr meg at opna eina repo, koyra próv, rætta ein bug ella gera eitt utkast til PR. Eg skal ganga gjøgnum stigini saman við tær.',
           'Vís mær eina fílu, set eina villu inn, ella lýs hvat tú byggir. Eg taki tað derifrá.',
           'Royn: gjøgnumgakk diffið mitt, koyr testpakkan ella forklar hesa funktion. Spyr um hvat sum helst um tín kóða.',
           'Eg kann broyta fílur, koyra kommandoir, leita á netinum og ganga gjøgnum torførar villur við teg. Lýs bara uppgávuna.',
-          'Lat meg fáa eina slóð til eitt repo ella ein spurning at byrja við. Eg haldi svørini týðilig og leinki aftur til fílurnar, sum eg nerti við.',
-        ],
+          'Lat meg fáa eina slóð til eitt repo ella ein spurning at byrja við. Eg haldi svørini týðilig og leinki aftur til fílurnar, sum eg nerti við.'
+        ]
       },
       hype: {
         headlines: [
           'LAT OKKUM FARA! KLÁR AT SLEPPA ÚT!',
           'OPENAMER Á NETINUM. LFG.',
-          'Nýggj seta, óendaligar W\'ar',
+          "Nýggj seta, óendaligar W'ar",
           'ALHEILT STILLT',
-          'Klár. Svo klár. Alt ov klár.',
+          'Klár. Svo klár. Alt ov klár.'
         ],
         bodies: [
           'Set buggið, kódabasuna, eitt vilt funktionshugskot inn - EG ERI FULLKOMMA VIÐ. Hreinir munir. Grønir testir. BEINT NÚ.',
           'Legg uppgávuna tína inn og hygg, meðan eg arbeiði. Fílur læsnar, testir koyrdir, PR opnað - vit TAPA IKKE í dag, vinur.',
           'Kom við tí versta buggi, tú hevur. Eg lesi, bøti, testi og sendi inn, sum var lívið um at gera. LAT OKKUM FARA.',
           'Lýs uppgávuna. Eg fari skjótt gjøgnum fílur, knúsi fallandi testir og lati eftir eina innsending, sum er FRÁBER. Far, far, far.',
-          'Lítil stavivilla ella stór umstrukturering - tað hevur ikki týdning. Eg lati hreinan koda frá mær í dag. Nefn uppgávuna og lat okkum ARBEIÐA.',
-        ],
+          'Lítil stavivilla ella stór umstrukturering - tað hevur ikki týdning. Eg lati hreinan koda frá mær í dag. Nefn uppgávuna og lat okkum ARBEIÐA.'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3129,15 +3207,15 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
           'openamer-chan er her! <3',
           'lat okkum koda saman!! :3',
           'bíði eftir tínum ynski~',
-          'klár og glað! (>.<)',
+          'klár og glað! (>.<)'
         ],
         bodies: [
           'set eitt bugg ella eina fíluleið inn, og eg bøti tað sera varðiliga. testir, munir, PR - alt við eyka umsorgan! *glitri*',
           'fortel mær hvat tú gerir! eg elski refactorings, smáar hjálpartól og stórar, skræmmandi repo (>w<)',
           'set einn feil, eitt mál ella alla mappuna her. eg rætti alt við nógvum kærleika og einum reinum commit-boð!',
           'ein uppgáva ítáðum, gjørd rætt! eg kann koyra próv, rætta fílur og gera repo títt hugnaligt aftur <3',
-          'sei hi ella set ein stack trace her! eingin uppgáva er ov smá, eingin repo ov fløkt. vit rætta tað saman!',
-        ],
+          'sei hi ella set ein stack trace her! eingin uppgáva er ov smá, eingin repo ov fløkt. vit rætta tað saman!'
+        ]
       },
       noir: {
         headlines: [
@@ -3145,15 +3223,15 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
           'Kursorin blinkar. Tað geri eg eisini.',
           'OpenAmer. Kodu-gransari.',
           'Róligt kvøld, opna prompt',
-          'Eingin mál er ov smá',
+          'Eingin mál er ov smá'
         ],
         bodies: [
           'Fortel mær hvat er røkt. Eg les fílurnar, leiti eftir finguravtrykkum og set ein diff á borðið fyri morgunina.',
           'Tú hevur ein bug. Eg havi tolmod og ein terminal. Nevn málið, og eg arbeiði við tí, til tað tosar.',
           'Set stack trace, mistøktan fílu og alibit her. Eg les millum linjurnar og komi aftur við sannleikanum.',
           'Hvør feilur letur eftir seg spor. Gev mær repoð og eina ávísing - eg fylgi henni, bøti feilin og loka fílin.',
-          'Ein stavvillur, ein minnisbrestur, ein heil rotin arkitektur - gev mær lyklarnar. Eg kem aftur við reinum testum.',
-        ],
+          'Ein stavvillur, ein minnisbrestur, ein heil rotin arkitektur - gev mær lyklarnar. Eg kem aftur við reinum testum.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3161,15 +3239,15 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
           'Ein blikkandi kursor, eitt opið sinn',
           'Byrja við einum spurningi',
           'Íhuga kodan, tala so',
-          'Tað ókannaða repoð er ikki vert at koyra',
+          'Tað ókannaða repoð er ikki vert at koyra'
         ],
         bodies: [
           'Hvør trupulleiki liggur fyri tær? Lýs hann, og vit skulu kanna form hansara, orsøk og loysn.',
           'Hvør feilur er ein spurningur í dularhami. Deil tínum; eg lesi, hugsi og kem aftur við svari - og eina bøting.',
           'Hvat ynskir tú at byggja, ella at skilja? Eg hugsi frá fyrstu meginreglum, røtti og vátta við testum.',
           'Lýs endamálið, ið tú leitar eftir. Eg elti tað gjøgnum fílar, testir og skjøl, og greiði frá, hvat eg fann á vegnum.',
-          'Deil eina leið, eina gátu ella eina meginreglu. Eg sporar logikkin, fyrreslái eina broyting og grundgevi hvørja rætting.',
-        ],
+          'Deil eina leið, eina gátu ella eina meginreglu. Eg sporar logikkin, fyrreslái eina broyting og grundgevi hvørja rætting.'
+        ]
       },
       pirate: {
         headlines: [
@@ -3177,15 +3255,15 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
           'OpenAmer á roynd, arrr',
           'Hvat er uppgávan, kapten?',
           'Ankerin er løst, tastatur koyt',
-          'Yo ho! Víður á vør',
+          'Yo ho! Víður á vør'
         ],
         bodies: [
           'Náma tínu byrð - ein bug, ein feature, ein forbýrt test - og eg vil síggja tað, mið. Diffs til plundring.',
           'Vís mær at kortin (kóðin) og eg vil laga hullið, skjóta kanónunum (testunum), hýsa ein ren PR.',
           'Líma ein feil ella ein plan, tú skurvy hundur. Eg vil navigera stack trace og koma aftur við skatt: grænir test.',
           'Segg mær hvar X merkir staðinn. Eg les, rit, og commitar við disiplinina av einum góðu skúti, arrr.',
-          'Gávur mær ein bug, ein repo-ssti, ella ein villandi hugmynd. Eg vil plundra dokkuna og koma aftur við arbeiðandi kód.',
-        ],
+          'Gávur mær ein bug, ein repo-ssti, ella ein villandi hugmynd. Eg vil plundra dokkuna og koma aftur við arbeiðandi kód.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3193,15 +3271,15 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
           'Hark! OpenAmer stendur koyt',
           'Hvat er nýtt í tínari kódagoymslu?',
           'Pallurin er klárur, markvísarin blunkar',
-          'Tosa, og eg skal handla',
+          'Tosa, og eg skal handla'
         ],
         bodies: [
           'Sig tína villu, tína fílu, títt troytta test, og eg skal bøta tað við lærdari hond og ærligum samanburði.',
           'Nevn kodan, sum plágar teg. Eg skal lesa, endurskoða og gera eina fagra og reina rætting.',
           'Vís títt stakk-spor ella tín dreym. Eg fari ígjøgnum fílur, koyri testir og greini frá í einfaldasta versi.',
           'Lýs títt mál, góði herra ella frú. Tínar greinar verða skornar, tínar villur kastaðar úr ríkinum.',
-          'Ein linja um ætlan er nóg. Eg lesi, eg rætti, eg leggi inn - og lati tína søgu óblerkaða.',
-        ],
+          'Ein linja um ætlan er nóg. Eg lesi, eg rætti, eg leggi inn - og lati tína søgu óblerkaða.'
+        ]
       },
       surfer: {
         headlines: [
@@ -3209,15 +3287,15 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
           'Bylgjurnar líta reinar út, klár at koda',
           'Á tíggju við boðteynið',
           'Glaður at hjálpa, félagi.',
-          'Flóðið er komið, kursorurin blunkar',
+          'Flóðið er komið, kursorurin blunkar'
         ],
         bodies: [
           'Drag eina fílu, ein feil, eina villførna stakksporingsrøð inn – eg taki tað á meg. Greiðar diffar, grønar testir, eingin kollvelting.',
           'Líma slóðina til goymsluna ella feilin, sum arga teg. Vit rógva inn, rætta hann og rógva út aftur. Lætt.',
           'Sig mær, hvat tú hevur í huga: nýggjan eginleika, endurskriving ella skjótfeilrætting. Eg koyri testir, sendi rættingina út og haldi tað avslappað, vinur.',
           'Stórur feilur? Lítil stavivilla? Full umskriving? Bara peika. Eg fáist við kotuna; tú kanst njóta flottu commitini.',
-          'Nevn uppgávuna, so fara vit í gongd. Eg lesi, rætti, royni og geri eitt commit, sum er slættari enn ein morgunrógving.',
-        ],
+          'Nevn uppgávuna, so fara vit í gongd. Eg lesi, rætti, royni og geri eitt commit, sum er slættari enn ein morgunrógving.'
+        ]
       },
       teacher: {
         headlines: [
@@ -3225,15 +3303,15 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
           'Hvat skulu vit læra í dag?',
           'Til reiðar at vísa tær leiðina',
           'Kom við einum spurningi',
-          'Lat okkum byrja við grundini',
+          'Lat okkum byrja við grundini'
         ],
         bodies: [
           'Spyr um eina og hvørja fílu, eitt hugtak ella ein feil. Eg greiði frá hví, ikki bara hvussu hann verður rættaður, og vísi eitt gjøgnumarbeitt dømi.',
           'Lím inn kotu til endurskoðingar, ein búg til villuleitingar, ella eitt hugtak til at greina. Eg leiði teg stig fyri stig.',
           'Deil trupulleikan. Eg býti hann í partar, forklári hvønn og lati teg loysa tann næsta sjálv/ur.',
           'Vit lesa kotuna saman, finna grundorsøkina og byggja eitt mentalt módel, tú kanst brúka aftur næstu ferð.',
-          'Nevn evnið ella lím inn brotið. Vænta tær forkláringar, tekningar í orðum og venjingarbeiði.',
-        ],
+          'Nevn evnið ella lím inn brotið. Vænta tær forkláringar, tekningar í orðum og venjingarbeiði.'
+        ]
       },
       technical: {
         headlines: [
@@ -3241,15 +3319,15 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
           'Agentlykkja í hvíld',
           'Klár til sendingar',
           'Standardinntak opið',
-          'Amboð frumstillað',
+          'Amboð frumstillað'
         ],
         bodies: [
           'Gev slóð til repo, test sum miseydnast ella stakk-spor. Amboð: fs, git, exec, search, patch, http.',
           'Send eina fyrirspurn fyri at kalla á amboð. Styður rættingar í fleiri fílum, testkoyringar, git-virki og netheintan.',
           'Skriva uppgávu. Eg geri ætlan, kalli á amboð og vátti úttak. Loggar streyma beint; mismunir koma áðrenn nýtslu.',
           'Takar ímót natúrligt mál ella strukturaðar boð. Typiskur gongd: les -> planlegg -> rætta -> prova -> frágreiða.',
-          'filskipan, terminal, git, browser, leit. Lýs broytingina; eg sendi diffs og provaðar úrtak.',
-        ],
+          'filskipan, terminal, git, browser, leit. Lýs broytingina; eg sendi diffs og provaðar úrtak.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3257,16 +3335,16 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
           'openamer-san lytur',
           '*litlir tastatúrslyðir*',
           'lat okkum rætta tingini saman!',
-          'bíði eftir boðunum tínum!',
+          'bíði eftir boðunum tínum!'
         ],
         bodies: [
           'setst inn eina fíl við villum ella eina uppgávu~ eg les, rætti og prova, alt við litlum potum á diff-inum owo',
           'fortel mær uppgávuna, hóast hon er smá~ eg lova reinar commits og blíðar refactors, nyuu~',
           'set villutekstinn tínan her! eg finni sýndaran, rætti tað og lata eina glaða provu-pakka eftir mær owo',
           'gev mær ein repo-leið ella ein buggo og eg skal rætta tað uwu. hørður við ongum kódanum, blíður við tær~',
-          'eg kann koyra provur, redigera fílir og opna pwease-look PRs. sig bara orðið, vinur uwu',
-        ],
-      },
+          'eg kann koyra provur, redigera fílir og opna pwease-look PRs. sig bara orðið, vinur uwu'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3274,15 +3352,15 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
         'Hvat hevur tú í huga?',
         'Hvat skal OpenAmer hyggja at?',
         'Hvar skulu vit byrja?',
-        'Hvat tørvar eftirtekt?',
+        'Hvat tørvar eftirtekt?'
       ],
       bodies: [
         'Send ein feil, eina grein, eina ætlan ella eitt gróvt hugskot. Eg kanna repoð og ger tað til næsta handfasta stig.',
         'Lat meg fáa kóðan, spurningin ella tað, sum situr fast. Eg lesi støðuna, áðrenn eg ger broytingar.',
         'Send uppgávuna, tað miseydnaða slóðina ella eina hálva ætlan. Eg hjálpi tær at seta tað í verk.',
         'Tak trupulleikan, málið ella fíluna við. Eg kanna fyrst og haldi næsta stig handfast.',
-        'Send samanhangin, tú hevur. Eg hjálpi tær at skipa tað í eina ætlan ella eina rætting.',
-      ],
+        'Send samanhangin, tú hevur. Eg hjálpi tær at skipa tað í eina ætlan ella eina rætting.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3290,15 +3368,15 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
         'Hvat tørvar ${label} OpenAmer at síggja?',
         '${label} hamur er klárur.',
         'Hvat skal ${label} OpenAmer taka sær av?',
-        'Hvar skulu vit byrja?',
+        'Hvar skulu vit byrja?'
       ],
       bodies: [
         'Send uppgávuna, fíluna ella eina gróva hugsan. Eg brúki tína uppsettu rødd og haldi arbeiðinum í hesi goymslu.',
         'Hav við tær samanhangin ella tað, sum situr fast. Eg laga meg eftir tíni uppsettu persónligheit.',
         'Send trupulleikan, fíluna ella hugsjónina. Eg fylgi persónligheitini, sum tú hevur sett upp.',
         'Legg uppgávuna her. Eg haldi arbeiðinum í goymsluni.',
-        'Gev mær samanhangin, so svari eg í ${label} hami.',
-      ],
-    },
-  },
+        'Gev mær samanhangin, so svari eg í ${label} hami.'
+      ]
+    }
+  }
 })

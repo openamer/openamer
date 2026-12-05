@@ -45,7 +45,7 @@ export const sw = defineLocale({
     update: 'Sasisha',
     tryHint: term => `Jaribu “${term}”`,
     on: 'Washa',
-    off: 'Zima',
+    off: 'Zima'
   },
   fileMenu: {
     revealFinder: 'Onyesha kwenye Finder',
@@ -60,7 +60,7 @@ export const sw = defineLocale({
     renameLabel: 'Jina jipya',
     deleteTitle: name => `Futa ${name}?`,
     deleteBody: 'Itahamishwa kwenye Tupio — unaweza kuirejesha kutoka hapo.',
-    pathCopied: 'Njia imenakiliwa',
+    pathCopied: 'Njia imenakiliwa'
   },
   boot: {
     ready: 'OpenAmer Desktop iko tayari',
@@ -70,7 +70,7 @@ export const sw = defineLocale({
       loadingSettings: 'Inapakia mipangilio ya OpenAmer',
       loadingSessions: 'Inapakia vikao vya hivi karibuni',
       startingDesktopConnection: 'Inaanzisha muunganisho wa kompyuta',
-      startingOpenAmerDesktop: 'Inaanzisha OpenAmer Desktop…',
+      startingOpenAmerDesktop: 'Inaanzisha OpenAmer Desktop…'
     },
     errors: {
       backgroundExited: 'Mchakato wa chinichini wa OpenAmer umeisha.',
@@ -79,13 +79,15 @@ export const sw = defineLocale({
       desktopBootFailed: 'Uanzishaji wa kompyuta umeshindikana',
       gatewayConnectionLost: 'Imepoteza muunganisho na lango',
       gatewaySignInRequired: 'Kuingia kwenye lango kunahitajika',
-      ipcBridgeUnavailable: 'Daraja la IPC la kompyuta halipatikani.',
+      ipcBridgeUnavailable: 'Daraja la IPC la kompyuta halipatikani.'
     },
     failure: {
-      title: "OpenAmer haikuweza kuanza",
-      description: "Lango la chinichini halikuanza. Jaribu mojawapo ya hatua za urejeshaji hapa chini. Hakuna kinachofuta mazungumzo au mipangilio yako.",
+      title: 'OpenAmer haikuweza kuanza',
+      description:
+        'Lango la chinichini halikuanza. Jaribu mojawapo ya hatua za urejeshaji hapa chini. Hakuna kinachofuta mazungumzo au mipangilio yako.',
       remoteTitle: 'Kuingia kwenye lango la mbali kunahitajika',
-      remoteDescription: 'Kikao chako cha lango la mbali kimeisha muda. Ingia tena ili kuunganisha upya. Hakuna kinachofuta mazungumzo au mipangilio yako.',
+      remoteDescription:
+        'Kikao chako cha lango la mbali kimeisha muda. Ingia tena ili kuunganisha upya. Hakuna kinachofuta mazungumzo au mipangilio yako.',
       retry: 'Jaribu tena',
       repairInstall: 'Rekebisha usakinishaji',
       useLocalGateway: 'Tumia lango la ndani',
@@ -93,9 +95,11 @@ export const sw = defineLocale({
       back: 'Rudi',
       openLogs: 'Fungua kumbukumbu',
       repairHint: 'Urekebishaji huendesha kisakinishi tena na unaweza kuchukua dakika chache kwenye mashine mpya.',
-      remoteSignInHint: signInLabel => `Inatoka kwenye kikao cha kivinjari cha mbali kilichohifadhiwa, kisha inafungua ${signInLabel}. Tumia gateway ya ndani ili kubadilisha kwenda kwenye backend iliyojumuishwa.`,
+      remoteSignInHint: signInLabel =>
+        `Inatoka kwenye kikao cha kivinjari cha mbali kilichohifadhiwa, kisha inafungua ${signInLabel}. Tumia gateway ya ndani ili kubadilisha kwenda kwenye backend iliyojumuishwa.`,
       signOutAndSignIn: 'Toka na uingie tena',
-      remoteFailureHint: 'Angalia URL ya lango na kuingia chini ya Mipangilio ya lango, au badilisha hadi lango la ndani.',
+      remoteFailureHint:
+        'Angalia URL ya lango na kuingia chini ya Mipangilio ya lango, au badilisha hadi lango la ndani.',
       hideRecentLogs: 'Ficha kumbukumbu za hivi karibuni',
       showRecentLogs: 'Onyesha kumbukumbu za hivi karibuni',
       signedInTitle: 'Umeingia',
@@ -105,8 +109,8 @@ export const sw = defineLocale({
       signInFailed: 'Kuingia kumeshindikana',
       signInToRemoteGateway: 'Ingia kwenye gateway ya mbali',
       signInWithProvider: provider => `Ingia kwa ${provider}`,
-      identityProvider: 'mtoa huduma wako wa utambulisho',
-    },
+      identityProvider: 'mtoa huduma wako wa utambulisho'
+    }
   },
   notifications: {
     region: 'Arifa',
@@ -119,21 +123,23 @@ export const sw = defineLocale({
     copyDetail: 'Nakili maelezo',
     copyDetailFailed: 'Imeshindikana kunakili maelezo ya taarifa',
     backendOutOfDateTitle: 'Backend imepitwa na wakati',
-    backendOutOfDateMessage: 'Backend yako ya OpenAmer ni ya zamani kuliko toleo hili la desktop na inaweza isifanye kazi kwa usahihi. Sasisha ili zilingane.',
+    backendOutOfDateMessage:
+      'Backend yako ya OpenAmer ni ya zamani kuliko toleo hili la desktop na inaweza isifanye kazi kwa usahihi. Sasisha ili zilingane.',
     installMethodUnsupportedTitle: 'Njia ya usakinishaji haiyungwi mkono',
     updateOpenAmer: 'Sasisha OpenAmer',
     updateReadyTitle: 'Sasisho lipo tayari',
     updateReadyMessage: count => `${count} mabadiliko mapya${count === 1 ? '' : 's'} yanapatikana.`,
-    seeWhatsNew: "Ona nini kipya",
+    seeWhatsNew: 'Ona nini kipya',
     errors: {
       elevenLabsNeedsKey: 'ElevenLabs STT inahitaji ELEVENLABS_API_KEY.',
       elevenLabsRejectedKey: 'ElevenLabs imekataa API key (401).',
       gatewayAuthFailed: 'Uthibitishaji wa Gateway umeshindikana — kagua API_SERVER_KEY yako.',
-      methodNotAllowed: 'Mfumo wa nyuma wa programu ya kompyuta umekataa ombi hilo (405 Njia Hairuhusiwi). Jaribu kuanzisha upya OpenAmer ya Kompyuta.',
+      methodNotAllowed:
+        'Mfumo wa nyuma wa programu ya kompyuta umekataa ombi hilo (405 Njia Hairuhusiwi). Jaribu kuanzisha upya OpenAmer ya Kompyuta.',
       microphonePermission: 'Ruhusa ya kutumia maikrofoni imekataliwa.',
       openaiRejectedApiKey: 'OpenAI imekataa ufunguo wa API.',
       openaiRejectedApiKeyWithStatus: status => `OpenAI imekataa ufunguo wa API (${status} invalid_api_key).`,
-      openaiTtsNeedsKey: 'TTS ya OpenAI inahitaji VOICE_TOOLS_OPENAI_KEY au OPENAI_API_KEY.',
+      openaiTtsNeedsKey: 'TTS ya OpenAI inahitaji VOICE_TOOLS_OPENAI_KEY au OPENAI_API_KEY.'
     },
     voice: {
       configureSpeechToText: 'Sanidi ubadilishaji wa sauti kuwa maandishi ili kutumia hali ya sauti.',
@@ -152,7 +158,7 @@ export const sw = defineLocale({
       transcriptionFailed: 'Unukuzi wa sauti umeshindwa',
       transcriptionUnavailable: 'Unukuzi wa sauti bado haupatikani.',
       tryRecordingAgain: 'Jaribu kurekodi tena.',
-      unavailable: 'Sauti haipatikani',
+      unavailable: 'Sauti haipatikani'
     },
     native: {
       approvalTitle: 'Uidhinishaji unahitajika',
@@ -165,11 +171,12 @@ export const sw = defineLocale({
       turnErrorTitle: 'Zamu imeshindikana',
       backgroundDoneTitle: 'Kazi ya chinichini imekamilika',
       backgroundFailedTitle: 'Kazi ya chinichini imeshindikana',
-      creditsTitle: 'Salio',
-    },
+      creditsTitle: 'Salio'
+    }
   },
   remoteDisplayBanner: {
-    message: reason => `Uonyeshaji kwa programu unatumika — skrini ya mbali imetambuliwa (${reason}). Uharakishaji wa GPU umezimwa ili kuzuia kumetameta.`,
+    message: reason =>
+      `Uonyeshaji kwa programu unatumika — skrini ya mbali imetambuliwa (${reason}). Uharakishaji wa GPU umezimwa ili kuzuia kumetameta.`
   },
   billingBlock: {
     titleOpenamer: 'Salio la OpenAmer limeisha',
@@ -177,7 +184,7 @@ export const sw = defineLocale({
     fallbackMessage: 'Akaunti yako haina salio. Ongeza salio ili kuendelea.',
     openBilling: 'Fungua malipo',
     addCredits: 'Ongeza salio',
-    dismiss: 'Ondoa',
+    dismiss: 'Ondoa'
   },
   titlebar: {
     hideSidebar: 'Ficha upau wa kando',
@@ -197,7 +204,7 @@ export const sw = defineLocale({
     layoutEditorTitle: 'Kihariri cha mpangilio — ⌘-click huweka upya mpangilio',
     minimize: 'Punguza',
     maximize: 'Panua',
-    closeWindow: 'Funga',
+    closeWindow: 'Funga'
   },
   keybinds: {
     title: 'Njia za mkato za kibodi',
@@ -214,7 +221,7 @@ export const sw = defineLocale({
       profiles: 'Wasifu',
       session: 'Kipindi',
       navigation: 'Urambazaji',
-      view: 'Mwonekano',
+      view: 'Mwonekano'
     },
     actions: {
       'keybinds.openPanel': 'Fungua mikato ya kibodi',
@@ -293,8 +300,8 @@ export const sw = defineLocale({
       'composer.slash': 'Paleti ya amri za mkwaju',
       'composer.help': 'Msaada wa haraka',
       'composer.history': 'Zungusha popover / historia',
-      'composer.cancel': 'Funga popover · ghairi utekelezaji',
-    },
+      'composer.cancel': 'Funga popover · ghairi utekelezaji'
+    }
   },
   language: {
     label: 'Lugha',
@@ -303,7 +310,7 @@ export const sw = defineLocale({
     saveError: 'Sasisho la lugha limeshindikana',
     switchTo: 'Badilisha lugha',
     searchPlaceholder: 'Tafuta lugha…',
-    noResults: 'Hakuna lugha zilizopatikana',
+    noResults: 'Hakuna lugha zilizopatikana'
   },
   settings: {
     closeSettings: 'Funga mipangilio',
@@ -328,11 +335,12 @@ export const sw = defineLocale({
       about: 'Kuhusu',
       billing: 'Malipo',
       notifications: 'Arifa',
-      plugins: 'Viendelezi',
+      plugins: 'Viendelezi'
     },
     plugins: {
       title: 'Viendelezi vya eneo-kazi',
-      blurb: 'Viendelezi vya UI vilivyopakiwa kwenye programu hii — vimeunganishwa na toleo, au kuwekwa kwenye folda ya desktop-plugins (pamoja na vile OpenAmer huandika). Kuzima huondoa kiendelezi papo hapo na hudumu baada ya kuwasha upya.',
+      blurb:
+        'Viendelezi vya UI vilivyopakiwa kwenye programu hii — vimeunganishwa na toleo, au kuwekwa kwenye folda ya desktop-plugins (pamoja na vile OpenAmer huandika). Kuzima huondoa kiendelezi papo hapo na hudumu baada ya kuwasha upya.',
       count: n => `${n} imesakinishwa`,
       openFolder: 'Fungua folda ya viendelezi',
       rescan: 'Changanua upya',
@@ -344,50 +352,52 @@ export const sw = defineLocale({
       kinds: {
         bundled: 'imejumuishwa',
         disk: 'kwenye diski',
-        runtime: 'muda wa utekelezaji',
+        runtime: 'muda wa utekelezaji'
       },
-      manage: 'Simamia plugini za wakala',
+      manage: 'Simamia plugini za wakala'
     },
     notifications: {
       title: 'Arifa',
-      intro: 'Arifa asilia za eneo-kazi, tofauti na arifa za ndani ya programu. Hizi ni za kifaa — kila kompyuta huhifadhi mipangilio yake.',
+      intro:
+        'Arifa asilia za eneo-kazi, tofauti na arifa za ndani ya programu. Hizi ni za kifaa — kila kompyuta huhifadhi mipangilio yake.',
       enableAll: 'Washa arifa',
       enableAllDesc: 'Swichi kuu. Izime hii ili kunyamazisha arifa zote hapa chini.',
       focusedHint: 'Arifa za kukamilika hutokea tu wakati OpenAmer iko chinichini.',
       kinds: {
         approval: {
           label: 'Uidhinishaji unahitajika',
-          description: 'Amri inasubiri uidhinishe au uikatae.',
+          description: 'Amri inasubiri uidhinishe au uikatae.'
         },
         input: {
           label: 'Uingizaji unahitajika',
-          description: 'OpenAmer imeuliza swali au inahitaji nenosiri au siri.',
+          description: 'OpenAmer imeuliza swali au inahitaji nenosiri au siri.'
         },
         turnDone: {
           label: 'Jibu liko tayari',
-          description: 'Zamu ilikamilika wakati OpenAmer iko chinichini.',
+          description: 'Zamu ilikamilika wakati OpenAmer iko chinichini.'
         },
         turnError: {
           label: 'Zamu imeshindikana',
-          description: 'Zamu ilimalizika kwa hitilafu.',
+          description: 'Zamu ilimalizika kwa hitilafu.'
         },
         backgroundDone: {
           label: 'Kazi ya chinichini imekamilika',
-          description: 'Amri ya terminal iliyowekwa chinichini imekamilika.',
+          description: 'Amri ya terminal iliyowekwa chinichini imekamilika.'
         },
         credits: {
           label: 'Arifa za krediti',
-          description: 'Ufikiaji wa krediti umesitishwa au umerejeshwa.',
-        },
+          description: 'Ufikiaji wa krediti umesitishwa au umerejeshwa.'
+        }
       },
       test: 'Tuma arifa ya majaribio',
       testTitle: 'OpenAmer',
       testBody: 'Arifa zinafanya kazi.',
-      testSent: 'Jaribio limetumwa. Ikiwa hakuna kinachoonekana, angalia ruhusa za arifa za Mfumo wako wa Uendeshaji na Makini/Usisumbue.',
+      testSent:
+        'Jaribio limetumwa. Ikiwa hakuna kinachoonekana, angalia ruhusa za arifa za Mfumo wako wa Uendeshaji na Makini/Usisumbue.',
       testUnsupported: 'Mfumo huu hautoi mkono arifa asilia.',
       completionSoundTitle: 'Sauti ya kukamilika',
       completionSoundDesc: 'Hupigwa wakati zamu ya wakala inakamilika. Chagua chaguo tayari na uione hapa.',
-      completionSoundPreview: 'Hakiki',
+      completionSoundPreview: 'Hakiki'
     },
     sections: {
       model: 'Modeli',
@@ -397,7 +407,7 @@ export const sw = defineLocale({
       safety: 'Usalama',
       memory: 'Kumbukumbu na Muktadha',
       voice: 'Sauti',
-      advanced: 'Juu',
+      advanced: 'Juu'
     },
     searchPlaceholder: {
       about: 'Kuhusu OpenAmer Desktop',
@@ -405,37 +415,40 @@ export const sw = defineLocale({
       gateway: 'Muunganisho wa lango...',
       keys: 'Tafuta funguo za API...',
       mcp: 'Tafuta seva za MCP...',
-      sessions: 'Tafuta vikao vilivyohifadhiwa...',
+      sessions: 'Tafuta vikao vilivyohifadhiwa...'
     },
     modeOptions: {
       light: {
         label: 'Mwanga',
-        description: 'Nyuso angavu za eneo-kazi',
+        description: 'Nyuso angavu za eneo-kazi'
       },
       dark: {
         label: 'Giza',
-        description: 'Eneo la kazi lenye mwanga hafifu',
+        description: 'Eneo la kazi lenye mwanga hafifu'
       },
       system: {
         label: 'Mfumo',
-        description: 'Fuata mwonekano wa OS',
-      },
+        description: 'Fuata mwonekano wa OS'
+      }
     },
     appearance: {
       title: 'Mwonekano',
-      intro: 'Hizi ni mapendeleo ya onyesho ya eneo-kazi pekee. Hali hudhibiti mwangaza; mandhari hudhibiti rangi ya aksenti na mtindo wa uso wa gumzo.',
+      intro:
+        'Hizi ni mapendeleo ya onyesho ya eneo-kazi pekee. Hali hudhibiti mwangaza; mandhari hudhibiti rangi ya aksenti na mtindo wa uso wa gumzo.',
       colorMode: 'Hali ya Rangi',
       colorModeDesc: 'Chagua hali isiyobadilika au acha OpenAmer ifuate mipangilio ya mfumo wako.',
       toolViewTitle: 'Onyesho la Wito wa Zana',
       toolViewDesc: 'Bidhaa huficha data ghafi ya zana; Kiufundi huonyesha pembejeo/mazao kamili.',
       uiScaleTitle: 'Ukubwa wa UI',
-      uiScaleDesc: (percent: number) => `Badilisha ukubwa wa maandishi na vidhibiti kwenye programu nzima. Cmd/Ctrl pamoja na +, - na 0 pia hufanya kazi. Sasa: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `Badilisha ukubwa wa maandishi na vidhibiti kwenye programu nzima. Cmd/Ctrl pamoja na +, - na 0 pia hufanya kazi. Sasa: ${percent}%.`,
       translucencyTitle: 'Uwazi wa Dirisha',
       translucencyDesc: 'Ona eneo-kazi lako kupitia dirisha zima. macOS na Windows pekee.',
       backdropTitle: 'Mandhari ya Nyuma ya Gumzo',
       backdropDesc: 'Picha hafifu ya sanamu nyuma ya mazungumzo.',
       embedsTitle: 'Uambatishaji wa Ndani',
-      embedsDesc: 'Onyesho tajiri hupakiwa kutoka tovuti za wahusika wengine (YouTube, X, …). Uliza huonyesha kishika nafasi hadi uidhinishe kila moja; Daima huzipakia kiotomatiki; Zima huweka viungo tupu.',
+      embedsDesc:
+        'Onyesho tajiri hupakiwa kutoka tovuti za wahusika wengine (YouTube, X, …). Uliza huonyesha kishika nafasi hadi uidhinishe kila moja; Daima huzipakia kiotomatiki; Zima huweka viungo tupu.',
       embedsAsk: 'Uliza',
       embedsAlways: 'Daima',
       embedsOff: 'Zima',
@@ -448,7 +461,8 @@ export const sw = defineLocale({
       themeDesc: 'Rangi za eneo-kazi pekee. Hali iliyochaguliwa hutumika juu.',
       themeProfileNote: profile => `Imehifadhiwa kwa wasifu wa ${profile} — kila wasifu huhifadhi mandhari yake.`,
       installTitle: 'Sakinisha kutoka VS Code',
-      installDesc: 'Bandika kitambulisho cha kiendelezi cha Marketplace (k.m. dracula-theme.theme-dracula) ili kubadilisha mandhari yake ya rangi kuwa palette ya eneo-kazi.',
+      installDesc:
+        'Bandika kitambulisho cha kiendelezi cha Marketplace (k.m. dracula-theme.theme-dracula) ili kubadilisha mandhari yake ya rangi kuwa palette ya eneo-kazi.',
       installPlaceholder: 'mchapishaji.kiendelezi',
       installButton: 'Sakinisha',
       installing: 'Inasakinisha…',
@@ -458,8 +472,10 @@ export const sw = defineLocale({
       importedBadge: 'Imeingizwa',
       pet: {
         title: 'Kipenzi',
-        intro: 'Pokea kinyago cha petdex chenye uhuishaji kinachoelea juu ya programu na kuitikia OpenAmer anachofanya — kikikimbia wakati zana zinatekelezwa, kikisherehekea kinapofanikiwa, kikinyong\'onyea kinapokosea.',
-        restartHint: 'Wanyama kipenzi wanahitaji kuwashwa upya haraka — programu inayoendesha ilianza kabla kipengele hiki kuongezwa. Toka na ufungue OpenAmer tena, kisha urudi hapa.',
+        intro:
+          "Pokea kinyago cha petdex chenye uhuishaji kinachoelea juu ya programu na kuitikia OpenAmer anachofanya — kikikimbia wakati zana zinatekelezwa, kikisherehekea kinapofanikiwa, kikinyong'onyea kinapokosea.",
+        restartHint:
+          'Wanyama kipenzi wanahitaji kuwashwa upya haraka — programu inayoendesha ilianza kabla kipengele hiki kuongezwa. Toka na ufungue OpenAmer tena, kisha urudi hapa.',
         on: 'Imewashwa',
         off: 'Imezimwa',
         scaleTitle: 'Ukubwa',
@@ -469,7 +485,7 @@ export const sw = defineLocale({
         chooseTitle: 'Chagua mnyama kipenzi',
         chooseDesc: 'Kuchagua moja huisakinisha (ikihitajika) na kuifanya iwe hai.',
         searchPlaceholder: 'Tafuta wanyama kipenzi…',
-        unreachable: "Imeshindwa kufikia galari ya petdex. Angalia muunganisho wako na ufungue ukurasa huu tena.",
+        unreachable: 'Imeshindwa kufikia galari ya petdex. Angalia muunganisho wako na ufungue ukurasa huu tena.',
         noMatch: query => `Hakuna wanyama vipenzi wanaolingana na "${query}".`,
         installedTag: 'imesakinishwa',
         generatedTag: 'Imezalishwa',
@@ -478,7 +494,7 @@ export const sw = defineLocale({
         uninstall: name => `Sakinusha ${name}`,
         delete: name => `Futa ${name}`,
         deleteTitle: name => `Futa ${name}?`,
-        deleteBody: "Hii hufuta mnyama kipenzi kabisa — hauwezi kusakinishwa tena.",
+        deleteBody: 'Hii hufuta mnyama kipenzi kabisa — hauwezi kusakinishwa tena.',
         deleteConfirm: 'Futa',
         rename: name => `Badilisha jina la ${name}`,
         renameTitle: 'Badilisha jina la kipenzi',
@@ -491,8 +507,8 @@ export const sw = defineLocale({
         exportFailed: slug => `Imeshindikana kuhamisha ${slug}`,
         noneAvailable: 'Hakuna wanyama kipenzi wanaoweza kuwashwa sasa hivi.',
         turnOnFailed: 'Imeshindwa kuwasha mnyama kipenzi.',
-        turnOffFailed: 'Imeshindwa kuzima mnyama kipenzi.',
-      },
+        turnOffFailed: 'Imeshindwa kuzima mnyama kipenzi.'
+      }
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
@@ -503,13 +519,13 @@ export const sw = defineLocale({
       updates: 'Masasisho',
       checkNow: 'Angalia sasa',
       checking: 'Inaangalia…',
-      seeWhatsNew: "Ona yaliyo mpya",
+      seeWhatsNew: 'Ona yaliyo mpya',
       updateNow: 'Sasisha sasa',
       releaseNotes: 'Maelezo ya toleo',
-      onLatest: "Uko kwenye toleo la hivi punde.",
+      onLatest: 'Uko kwenye toleo la hivi punde.',
       installing: 'Sasisho linasakinishwa sasa.',
-      cantUpdate: "Toleo hili haliwezi kujisasisha kutoka ndani ya programu.",
-      cantReach: "Hatukuweza kufikia seva ya masasisho.",
+      cantUpdate: 'Toleo hili haliwezi kujisasisha kutoka ndani ya programu.',
+      cantReach: 'Hatukuweza kufikia seva ya masasisho.',
       tapCheck: 'Gusa "Angalia sasa" kutafuta masasisho.',
       updateReady: count => `Sasisho jipya liko tayari (mabadiliko ${count}${count === 1 ? '' : 's'} yamejumuishwa).`,
       lastChecked: age => `Ilikaguliwa mwisho ${age}`,
@@ -521,7 +537,7 @@ export const sw = defineLocale({
       justNow: 'sasa hivi',
       minAgo: count => `Dakika ${count} zilizopita`,
       hoursAgo: count => `Saa ${count} zilizopita`,
-      daysAgo: count => `Siku ${count} zilizopita`,
+      daysAgo: count => `Siku ${count} zilizopita`
     },
     config: {
       none: 'Hakuna',
@@ -537,7 +553,8 @@ export const sw = defineLocale({
       imported: 'Usanidi umeingizwa',
       invalidJson: 'JSON ya usanidi si sahihi',
       keepAwakeTitle: 'Zuia kompyuta kulala',
-      keepAwakeDesc: 'Zuia mashine hii kulala ili michakato mirefu au ya usiku mzima iendelee. Skrini bado inaweza kupungua mwanga.',
+      keepAwakeDesc:
+        'Zuia mashine hii kulala ili michakato mirefu au ya usiku mzima iendelee. Skrini bado inaweza kupungua mwanga.'
     },
     credentials: {
       pasteKey: 'Bandika ufunguo',
@@ -547,7 +564,7 @@ export const sw = defineLocale({
       couldNotSave: 'Imeshindwa kuhifadhi kitambulisho.',
       remove: 'Ondoa',
       getKey: 'Pata ufunguo',
-      saving: 'Inahifadhi',
+      saving: 'Inahifadhi'
     },
     envActions: {
       actionsFor: label => `Vitendo vya ${label}`,
@@ -558,7 +575,7 @@ export const sw = defineLocale({
       revealValue: 'Onyesha thamani',
       replace: 'Badilisha',
       set: 'Weka',
-      clear: 'Futa',
+      clear: 'Futa'
     },
     gateway: {
       loading: 'Inapakia mipangilio ya lango...',
@@ -566,23 +583,29 @@ export const sw = defineLocale({
       unavailableDesc: 'Daraja la IPC la eneo-kazi halionyeshi mipangilio ya lango.',
       title: 'Muunganisho wa Lango',
       envOverride: 'ubatilishaji wa env',
-      intro: 'OpenAmer Desktop huanzisha lango lake la ndani kwa chaguo-msingi. Tumia lango la mbali unapotaka programu hii idhibiti backend ya OpenAmer inayoendesha tayari kwenye mashine nyingine au nyuma ya proksi inayoaminika. Chagua wasifu hapa chini ili kuipa seva yake ya mbali.',
+      intro:
+        'OpenAmer Desktop huanzisha lango lake la ndani kwa chaguo-msingi. Tumia lango la mbali unapotaka programu hii idhibiti backend ya OpenAmer inayoendesha tayari kwenye mashine nyingine au nyuma ya proksi inayoaminika. Chagua wasifu hapa chini ili kuipa seva yake ya mbali.',
       appliesTo: 'Inatumika kwa',
       allProfiles: 'Wasifu wote',
       defaultConnection: 'Muunganisho chaguo-msingi kwa kila wasifu usio na ubatilishaji wake.',
-      profileConnection: profile => `Muunganisho hutumika tu wakati “${profile}” ni wasifu unaotumika. Chagua Tumia lango chaguomsingi ili kuondoa mpangilio wake maalumu.`,
+      profileConnection: profile =>
+        `Muunganisho hutumika tu wakati “${profile}” ni wasifu unaotumika. Chagua Tumia lango chaguomsingi ili kuondoa mpangilio wake maalumu.`,
       envOverrideTitle: 'Vigeu vya mazingira vinadhibiti kipindi hiki cha eneo-kazi.',
-      envOverrideDesc: 'Ondoa OPENAMER_DESKTOP_REMOTE_URL na OPENAMER_DESKTOP_REMOTE_TOKEN ili kutumia mpangilio uliohifadhiwa hapa chini.',
+      envOverrideDesc:
+        'Ondoa OPENAMER_DESKTOP_REMOTE_URL na OPENAMER_DESKTOP_REMOTE_TOKEN ili kutumia mpangilio uliohifadhiwa hapa chini.',
       modeTitle: 'Hali ya muunganisho',
       localTitle: 'Lango la ndani',
-      localDesc: 'Anzisha mfumo wa nyuma wa OpenAmer wa faragha kwenye mwenyeji wa ndani. Hili ndilo chaguo-msingi na hufanya kazi bila intaneti.',
+      localDesc:
+        'Anzisha mfumo wa nyuma wa OpenAmer wa faragha kwenye mwenyeji wa ndani. Hili ndilo chaguo-msingi na hufanya kazi bila intaneti.',
       inheritTitle: 'Tumia lango chaguo-msingi',
-      inheritDesc: "Ondoa mpangilio maalum wa wasifu huu na utumie muunganisho chaguo-msingi.",
+      inheritDesc: 'Ondoa mpangilio maalum wa wasifu huu na utumie muunganisho chaguo-msingi.',
       remoteTitle: 'Lango la mbali',
       remoteDesc: 'Unganisha kiolesura hiki cha kompyuta na mfumo wa nyuma wa OpenAmer wa mbali.',
-      remoteAuthHint: 'Malango yanayopangishwa hutumia OAuth au jina la mtumiaji na nenosiri; unayojipangishia yanaweza kutumia tokeni ya kipindi.',
+      remoteAuthHint:
+        'Malango yanayopangishwa hutumia OAuth au jina la mtumiaji na nenosiri; unayojipangishia yanaweza kutumia tokeni ya kipindi.',
       cloudTitle: 'Wingu la OpenAmer',
-      cloudDesc: 'Ingia mara moja kwenye Wingu la OpenAmer na uchague kati ya mawakala kwenye akaunti yako — hakuna URL ya kubandika.',
+      cloudDesc:
+        'Ingia mara moja kwenye Wingu la OpenAmer na uchague kati ya mawakala kwenye akaunti yako — hakuna URL ya kubandika.',
       cloudSignInTitle: 'Wingu la OpenAmer',
       cloudSignIn: 'Ingia kwenye Wingu la OpenAmer',
       cloudSignedIn: 'Umeingia kwenye Wingu la OpenAmer',
@@ -597,7 +620,7 @@ export const sw = defineLocale({
       cloudNoAgents: {
         before: 'Hakuna mawakala waliopatikana kwenye akaunti hii. Unda mmoja kwenye ',
         linkText: 'tovuti ya OpenAmer',
-        after: ', kisha onyesha upya.',
+        after: ', kisha onyesha upya.'
       },
       cloudRefresh: 'Onyesha upya',
       cloudConnect: 'Unganisha',
@@ -613,7 +636,8 @@ export const sw = defineLocale({
       cloudAgentProvisioning: 'Inaandaa…',
       cloudStatusLabel: status => `Hali: ${status}`,
       remoteUrlTitle: 'URL ya mbali',
-      remoteUrlDesc: 'URL ya msingi kwa ajili ya backend ya dashibodi ya mbali. Viambishi vya njia vinakubalika, kwa mfano /openamer.',
+      remoteUrlDesc:
+        'URL ya msingi kwa ajili ya backend ya dashibodi ya mbali. Viambishi vya njia vinakubalika, kwa mfano /openamer.',
       probing: 'Inakagua jinsi lango hili linavyothibitisha...',
       probeError: 'Hakuweza kufikia lango hili bado. Angalia URL — njia ya uthibitisho itaonekana mara tu itakapojibu.',
       signedIn: 'Umeingia',
@@ -621,12 +645,16 @@ export const sw = defineLocale({
       signOut: 'Toka',
       signInWith: provider => `Ingia kwa ${provider}`,
       authTitle: 'Uthibitishaji',
-      authSignedInPassword: 'Lango hili hutumia jina la mtumiaji na nenosiri. Umeingia; kipindi husasishwa kiotomatiki.',
+      authSignedInPassword:
+        'Lango hili hutumia jina la mtumiaji na nenosiri. Umeingia; kipindi husasishwa kiotomatiki.',
       authSignedInOauth: 'Lango hili hutumia OAuth. Umeingia; kipindi husasishwa kiotomatiki.',
-      authNeedsPassword: 'Lango hili hutumia jina la mtumiaji na nenosiri. Ingia ili kuidhinisha programu hii ya mezani.',
-      authNeedsOauth: provider => `Lango hili linatumia OAuth. Ingia kwa ${provider} ili kuruhusu programu hii ya desktop.`,
+      authNeedsPassword:
+        'Lango hili hutumia jina la mtumiaji na nenosiri. Ingia ili kuidhinisha programu hii ya mezani.',
+      authNeedsOauth: provider =>
+        `Lango hili linatumia OAuth. Ingia kwa ${provider} ili kuruhusu programu hii ya desktop.`,
       tokenTitle: 'Tokeni ya kipindi',
-      tokenDesc: 'Tokeni ya kipindi cha dashibodi hutumika kwa ufikiaji wa REST na WebSocket. Acha wazi ili kubaki na tokeni iliyohifadhiwa.',
+      tokenDesc:
+        'Tokeni ya kipindi cha dashibodi hutumika kwa ufikiaji wa REST na WebSocket. Acha wazi ili kubaki na tokeni iliyohifadhiwa.',
       existingToken: value => `Token iliyopo ${value}`,
       savedToken: 'imehifadhiwa',
       pasteSessionToken: 'Bandika tokeni ya kipindi',
@@ -644,7 +672,8 @@ export const sw = defineLocale({
       enterUrlFirst: 'Weka URL ya mbali kwanza.',
       restartingTitle: 'Muunganisho wa lango unaanzishwa upya',
       savedTitle: 'Mipangilio ya lango imehifadhiwa',
-      restartingMessage: 'OpenAmer Desktop itaunganisha tena kwa kutumia mipangilio iliyohifadhiwa — ganda litabaki wazi.',
+      restartingMessage:
+        'OpenAmer Desktop itaunganisha tena kwa kutumia mipangilio iliyohifadhiwa — ganda litabaki wazi.',
       savedMessage: 'Imehifadhiwa kwa kuanzisha upya ijayo.',
       connectedTo: (baseUrl, version) => `Imeunganishwa kwa ${baseUrl}${version ? ` · OpenAmer ${version}` : ''}`,
       reachableTitle: 'Lango la mbali linaweza kufikiwa',
@@ -657,13 +686,15 @@ export const sw = defineLocale({
       applyFailed: 'Imeshindwa kutumia mipangilio ya lango',
       saveFailed: 'Imeshindwa kuhifadhi mipangilio ya lango',
       sshTitle: 'Unganisha kupitia SSH',
-      sshDesc: 'OpenAmer huzinduliwa kwenye mwenyeji wa mbali kupitia SSH na kupitishwa kwa handaki hadi programu hii — hakuna cha kuanzisha au kuweka wazi mwenyewe. Inahitaji ufikiaji wa SSH kwa ufunguo unaofanya kazi kwenye mwenyeji.',
-      sshTrustHint: 'Ufunguo wa kwanza wa mwenyeji unaowasilishwa huaminiwa na kubandikwa; mabadiliko ya baadaye hukataliwa kwa usalama.',
+      sshDesc:
+        'OpenAmer huzinduliwa kwenye mwenyeji wa mbali kupitia SSH na kupitishwa kwa handaki hadi programu hii — hakuna cha kuanzisha au kuweka wazi mwenyewe. Inahitaji ufikiaji wa SSH kwa ufunguo unaofanya kazi kwenye mwenyeji.',
+      sshTrustHint:
+        'Ufunguo wa kwanza wa mwenyeji unaowasilishwa huaminiwa na kubandikwa; mabadiliko ya baadaye hukataliwa kwa usalama.',
       sshHostTitle: 'Mwenyeji',
       sshHostDesc: 'user@host, au jina la mbadala la Host kutoka ~/.ssh/config.',
       sshHostPick: 'Chagua mwenyeji…',
       sshHostPickTitle: 'Mwenyeji',
-      sshHostPickDesc: 'Jina mbadala la Host kutoka ~/.ssh/config, au \'Custom\' ili kuandika moja.',
+      sshHostPickDesc: "Jina mbadala la Host kutoka ~/.ssh/config, au 'Custom' ili kuandika moja.",
       sshHostCustom: 'Custom (ingiza mwenyewe)...',
       sshUserTitle: 'Mtumiaji',
       sshUserDesc: 'Wazi = ~/.ssh/config au mtumiaji wako wa sasa.',
@@ -681,18 +712,22 @@ export const sw = defineLocale({
       sshReachable: (host, platform) => `Inafikika: ${host} (${platform}) — OpenAmer imepatikana`,
       sshIncompleteHost: 'Ingiza host ya SSH kabla ya kuunganisha.',
       sshErrUnreachable: 'Hakuweza kufikia host hiyo kupitia SSH. Angalia host, bandari, na mtandao wako.',
-      sshErrAuth: 'Uthibitisho wa SSH umefeli. Pakia ufunguo wako kwenye ssh-agent (ssh-add) au weka IdentityFile katika ~/.ssh/config — OpenAmer inatumia ssh bila mwingiliano.',
-      sshErrHostKey: 'Ufunguo wa host UMEBADILIKA tangu mara ya mwisho kuunganisha. Hakikisha hili linatarajiwa, kisha endesha ssh-keygen -R <host> na uunganishe tena.',
-      sshErrNotInstalled: 'OpenAmer haijasakinishwa kwenye host ya mbali. Isakinishe huko (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) au weka njia ya OpenAmer.',
-      sshErrPlatform: 'Jukwaa la mbali halikubaliki. OpenAmer Desktop SSH mode inasaidia host za mbali za Linux, macOS, na Windows.',
+      sshErrAuth:
+        'Uthibitisho wa SSH umefeli. Pakia ufunguo wako kwenye ssh-agent (ssh-add) au weka IdentityFile katika ~/.ssh/config — OpenAmer inatumia ssh bila mwingiliano.',
+      sshErrHostKey:
+        'Ufunguo wa host UMEBADILIKA tangu mara ya mwisho kuunganisha. Hakikisha hili linatarajiwa, kisha endesha ssh-keygen -R <host> na uunganishe tena.',
+      sshErrNotInstalled:
+        'OpenAmer haijasakinishwa kwenye host ya mbali. Isakinishe huko (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) au weka njia ya OpenAmer.',
+      sshErrPlatform:
+        'Jukwaa la mbali halikubaliki. OpenAmer Desktop SSH mode inasaidia host za mbali za Linux, macOS, na Windows.',
       sshErrTimeout: 'Muunganisho wa SSH umeisha muda. Host inaweza kuwa haifikiki au imelala.',
       sshErrUpdateRequired: 'Sasisha OpenAmer kwenye host ya mbali kabla ya kuunganisha kwa Desktop SSH.',
-      sshErrUnknown: 'Muunganisho wa SSH umefeli.',
+      sshErrUnknown: 'Muunganisho wa SSH umefeli.'
     },
     keys: {
       loading: 'Inapakia funguo za API na sifa...',
       failedLoad: 'Funguo za API zimeshindwa kupakia',
-      empty: 'Hakuna kitu kilichosanidiwa katika kundi hili bado.',
+      empty: 'Hakuna kitu kilichosanidiwa katika kundi hili bado.'
     },
     mcp: {
       loading: 'Inapakia seva za MCP...',
@@ -744,7 +779,8 @@ export const sw = defineLocale({
       catalogInstallFailed: name => `Imeshindwa kusakinisha ${name}`,
       catalogEnvPrompt: name => `${name} inahitaji vitambulisho`,
       catalogEnvRequired: 'Jaza thamani zinazohitajika kabla ya kusakinisha.',
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} imewashwa`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} imewashwa`,
       statusConnecting: 'Inaunganisha…',
       statusNeedsAuth: 'Inahitaji uthibitishaji',
       statusError: 'Hitilafu',
@@ -757,11 +793,12 @@ export const sw = defineLocale({
       unsavedConnect: 'Haijahifadhiwa — hifadhi mcp.json ili kuunganisha.',
       enableTool: tool => `Washa ${tool}`,
       disableTool: tool => `Zima ${tool}`,
-      noOutput: 'Hakuna pato bado.',
+      noOutput: 'Hakuna pato bado.'
     },
     model: {
       loading: 'Inapakia usanidi wa modeli...',
-      appliesDesc: 'Inatumika kwa vipindi vipya. Tumia kichaguzi cha modeli kwenye sehemu ya kuandika ili kubadilisha mazungumzo amilifu papo hapo.',
+      appliesDesc:
+        'Inatumika kwa vipindi vipya. Tumia kichaguzi cha modeli kwenye sehemu ya kuandika ili kubadilisha mazungumzo amilifu papo hapo.',
       provider: 'Mtoa huduma',
       model: 'Modeli',
       applying: 'Inatumika...',
@@ -771,53 +808,55 @@ export const sw = defineLocale({
       defaultsFailed: 'Imeshindwa kuhifadhi chaguo-msingi za modeli',
       auxiliaryTitle: 'Modeli saidizi',
       resetAllToMain: 'Rudisha zote kwa modeli kuu',
-      auxiliaryDesc: 'Kazi za usaidizi huendeshwa kwenye modeli kuu kwa chaguo-msingi. Weka modeli maalum kwa kazi yoyote ili kubadilisha.',
+      auxiliaryDesc:
+        'Kazi za usaidizi huendeshwa kwenye modeli kuu kwa chaguo-msingi. Weka modeli maalum kwa kazi yoyote ili kubadilisha.',
       setToMain: 'Weka kwa kuu',
       change: 'Badilisha',
       autoUseMain: 'otomatiki · tumia modeli kuu',
       providerDefault: '(chaguo-msingi la mtoa huduma)',
       fallbackAdd: 'Ongeza mbadala',
       fallbackEmpty: 'Hakuna modeli mbadala — modeli chaguo-msingi hutumika isiposhindwa.',
-      notInCatalog: "haiko kwenye orodha ya modeli za mtoa huduma huyu — maombi yanaweza kurudi kwenye mbadala.",
+      notInCatalog: 'haiko kwenye orodha ya modeli za mtoa huduma huyu — maombi yanaweza kurudi kwenye mbadala.',
       tasks: {
         vision: {
           label: 'Uoni',
-          hint: 'Uchambuzi wa picha',
+          hint: 'Uchambuzi wa picha'
         },
         web_extract: {
           label: 'Uchimbaji wa wavuti',
-          hint: 'Muhtasari wa ukurasa',
+          hint: 'Muhtasari wa ukurasa'
         },
         compression: {
           label: 'Mkandamizo',
-          hint: 'Ukandamizaji wa muktadha',
+          hint: 'Ukandamizaji wa muktadha'
         },
         skills_hub: {
           label: 'Kitovu cha ujuzi',
-          hint: 'Utafutaji wa ujuzi',
+          hint: 'Utafutaji wa ujuzi'
         },
         approval: {
           label: 'Idhini',
-          hint: 'Idhini otomatiki mahiri',
+          hint: 'Idhini otomatiki mahiri'
         },
         mcp: {
           label: 'MCP',
-          hint: 'Uelekezaji wa zana za MCP',
+          hint: 'Uelekezaji wa zana za MCP'
         },
         title_generation: {
           label: 'Uzalishaji wa kichwa',
-          hint: 'Vichwa vya vipindi',
+          hint: 'Vichwa vya vipindi'
         },
         curator: {
           label: 'Msimamizi',
-          hint: 'Ukaguzi wa matumizi ya ujuzi',
-        },
-      },
+          hint: 'Ukaguzi wa matumizi ya ujuzi'
+        }
+      }
     },
     providers: {
       connectAccount: 'Unganisha akaunti',
       haveApiKey: 'Una ufunguo wa API badala yake?',
-      intro: 'Ingia kwa usajili — hakuna ufunguo wa API wa kunakili. OpenAmer huendesha uingiaji wa kivinjari kwa ajili yako, hapa hapa kwenye programu.',
+      intro:
+        'Ingia kwa usajili — hakuna ufunguo wa API wa kunakili. OpenAmer huendesha uingiaji wa kivinjari kwa ajili yako, hapa hapa kwenye programu.',
       connected: 'Imeunganishwa',
       collapse: 'Kunja',
       connectAnother: 'Unganisha mtoa huduma mwingine',
@@ -827,7 +866,8 @@ export const sw = defineLocale({
       removeConfirm: provider => `Ondoa ${provider}?`,
       removeExternalGeneric: provider => `${provider} inasimamiwa na CLI yake yenyewe — iondoe huko.`,
       removeKeyManaged: provider => `${provider} inasanidiwa kwa ufunguo wa API. Iondoe kutoka Funguo za API.`,
-      removeTerminalConfirm: (provider, command) => `Tenganisha ${provider}? Hii itaendesha "${command}" kwenye terminal kufuta kitambulisho.`,
+      removeTerminalConfirm: (provider, command) =>
+        `Tenganisha ${provider}? Hii itaendesha "${command}" kwenye terminal kufuta kitambulisho.`,
       removeTerminalRunning: provider => `Inaendesha utenganishaji wa ${provider} kwenye terminal…`,
       removedTitle: 'Akaunti imeondolewa',
       removedMessage: provider => `${provider} imeondolewa.`,
@@ -837,14 +877,16 @@ export const sw = defineLocale({
       noKeysMatch: 'Hakuna watoa huduma wanaolingana na utafutaji wako.',
       localEndpoint: {
         title: 'Kituo cha ndani / maalum',
-        description: 'Elekeza OpenAmer kwenye kituo chochote kinacholingana na OpenAI (Zyphra, vLLM, llama.cpp, Ollama, n.k.).',
+        description:
+          'Elekeza OpenAmer kwenye kituo chochote kinacholingana na OpenAI (Zyphra, vLLM, llama.cpp, Ollama, n.k.).'
       },
-      loading: 'Inapakia watoa huduma...',
+      loading: 'Inapakia watoa huduma...'
     },
     sessions: {
       loading: 'Inapakia sesheni zilizohifadhiwa…',
       archivedTitle: 'Sesheni zilizohifadhiwa',
-      archivedIntro: 'Gumzo zilizohifadhiwa hufichwa kwenye upau wa kando lakini huhifadhi jumbe zake zote. Ctrl/⌘-click gumzo kwenye upau wa kando ili kulihifadhi.',
+      archivedIntro:
+        'Gumzo zilizohifadhiwa hufichwa kwenye upau wa kando lakini huhifadhi jumbe zake zote. Ctrl/⌘-click gumzo kwenye upau wa kando ili kulihifadhi.',
       emptyArchivedTitle: 'Hakuna kilichohifadhiwa',
       emptyArchivedDesc: 'Hifadhi gumzo ili kulificha hapa.',
       unarchive: 'Ondoa kwenye hifadhi',
@@ -853,12 +895,14 @@ export const sw = defineLocale({
       restored: 'Imerejeshwa',
       deleteConfirm: title => `Futa "${title}" kabisa? Hili haliwezi kutenduliwa.`,
       autoArchiveTitle: 'Hifadhi kiotomatiki gumzo zilizopitwa na wakati',
-      autoArchiveDesc: "Hifadhi kiotomatiki gumzo ambazo hujazigusa kwa muda. Gumzo zilizobandikwa hazihifadhiwi kamwe, na hakuna kinachofutwa — gumzo zilizohifadhiwa huhamia hapa tu.",
+      autoArchiveDesc:
+        'Hifadhi kiotomatiki gumzo ambazo hujazigusa kwa muda. Gumzo zilizobandikwa hazihifadhiwi kamwe, na hakuna kinachofutwa — gumzo zilizohifadhiwa huhamia hapa tu.',
       autoArchiveDaysLabel: 'Hifadhi baada ya',
       autoArchiveDaysUnit: 'siku bila shughuli',
       autoArchiveFailed: 'Imeshindwa kusasisha hifadhi kiotomatiki',
       defaultDirTitle: 'Saraka chaguo-msingi ya mradi',
-      defaultDirDesc: 'Sesheni mpya huanza katika folda hii isipokuwa uchague nyingine. Acha bila kuweka ili kutumia saraka yako ya nyumbani.',
+      defaultDirDesc:
+        'Sesheni mpya huanza katika folda hii isipokuwa uchague nyingine. Acha bila kuweka ili kutumia saraka yako ya nyumbani.',
       defaultDirUpdated: 'Saraka chaguo-msingi ya mradi imesasishwa — anza gumzo jipya (Ctrl/⌘+N) ili iweze kutumika',
       defaultsTo: label => `Chaguo-msingi ni ${label}.`,
       change: 'Badilisha',
@@ -869,7 +913,7 @@ export const sw = defineLocale({
       unarchiveFailed: 'Imeshindwa kuondoa kwenye hifadhi',
       deleteFailed: 'Imeshindwa kufuta',
       updateDirFailed: 'Imeshindwa kusasisha saraka chaguo-msingi',
-      clearDirFailed: 'Imeshindwa kufuta saraka chaguo-msingi',
+      clearDirFailed: 'Imeshindwa kufuta saraka chaguo-msingi'
     },
     toolsets: {
       loadingConfig: 'Inapakia usanidi',
@@ -887,20 +931,23 @@ export const sw = defineLocale({
       selectedMessage: provider => `${provider} sasa ni amilifu.`,
       failedSelect: provider => `Imeshindwa kuchagua ${provider}`,
       failedLoad: 'Usanidi wa zana umeshindwa kupakia',
-      noProviderOptions: 'Seti hii ya zana haina chaguo za mtoa huduma — iwashe na itafanya kazi na usanidi wako wa sasa.',
+      noProviderOptions:
+        'Seti hii ya zana haina chaguo za mtoa huduma — iwashe na itafanya kazi na usanidi wako wa sasa.',
       noProviders: 'Hakuna watoa huduma wanaopatikana kwa seti hii ya zana kwa sasa.',
       ready: 'Tayari',
       needsSignIn: 'Inahitaji kuingia',
       needsSetup: 'Inahitaji usanidi',
       openamerIncluded: 'Imejumuishwa na usajili wa OpenAmer — ingia OpenAmer Portal ili kuiwasha.',
       openamerAuthNeededTitle: 'Ingia OpenAmer Portal',
-      openamerAuthNeededMessage: provider => `${provider} imehifadhiwa lakini haitaamilishwa hadi uingie kwenye OpenAmer Portal.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} imehifadhiwa lakini haitaamilishwa hadi uingie kwenye OpenAmer Portal.`,
       openamerAuthSignIn: 'Ingia',
       openamerAuthDoneTitle: 'OpenAmer Portal imeunganishwa',
       openamerAuthDoneMessage: 'Backend za usajili wako sasa zinafanya kazi.',
       openamerAuthFailed: 'Kuingia OpenAmer Portal hakukamilika',
       noApiKeyRequired: 'Hakuna ufunguo wa API unaohitajika.',
-      postSetupHint: step => `Backend hii inahitaji usakinishaji wa mara moja (${step}). Inaendeshwa kwenye mashine hii — inaweza kuchukua dakika chache.`,
+      postSetupHint: step =>
+        `Backend hii inahitaji usakinishaji wa mara moja (${step}). Inaendeshwa kwenye mashine hii — inaweza kuchukua dakika chache.`,
       postSetupInstalledHint: 'Imesakinishwa. Endesha usanidi tena ikiwa tu kuna kitu kimeharibika.',
       postSetupRun: 'Endesha usanidi',
       postSetupRerun: 'Endesha usanidi tena',
@@ -941,9 +988,9 @@ export const sw = defineLocale({
         selectedTitle: 'Backend imechaguliwa',
         selectedMessage: backend => `Amri za terminal sasa zinaendeshwa kupitia ${backend}. Inatumika kwa vikao vipya.`,
         failedSelect: backend => `Imeshindwa kuchagua ${backend}`,
-        needsSetupHint: 'Unaweza kuchagua backend hii sasa — amri zitashindwa hadi usanidi ukamilike.',
-      },
-    },
+        needsSetupHint: 'Unaweza kuchagua backend hii sasa — amri zitashindwa hadi usanidi ukamilike.'
+      }
+    }
   },
   skills: {
     tabSkills: 'Ujuzi',
@@ -963,7 +1010,8 @@ export const sw = defineLocale({
     noDescription: 'Hakuna maelezo.',
     configured: 'Imesanidiwa',
     needsKeys: 'Inahitaji funguo',
-    visionModelHint: 'Maono hutumia usanidi wa modeli msaidizi — modeli inayoweza picha huchaguliwa hapo, si kwa mtoa huduma hapa.',
+    visionModelHint:
+      'Maono hutumia usanidi wa modeli msaidizi — modeli inayoweza picha huchaguliwa hapo, si kwa mtoa huduma hapa.',
     visionModelLink: 'Chagua modeli ya maono katika Mipangilio → Modeli',
     toolsetsEnabled: (enabled, total) => `seti za zana za ${enabled}/${total} zimewashwa`,
     configureToolset: label => `Sanidi ${label}`,
@@ -989,7 +1037,7 @@ export const sw = defineLocale({
     provenance: {
       agent: 'Imejifunza',
       bundled: 'Imejengewa ndani',
-      hub: 'Kituo',
+      hub: 'Kituo'
     },
     emptyNoneFound: noun => `Hakuna ${noun} iliyopatikana`,
     emptyNothingMatches: query => `Hakuna kinacholingana na “${query}”.`,
@@ -1007,7 +1055,8 @@ export const sw = defineLocale({
       connectingHubs: 'Inaunganisha na vitovu vya ujuzi...',
       connectedHubs: 'Vitovu vilivyounganishwa:',
       featured: 'Ujuzi ulioangaziwa',
-      landingHint: 'Tafuta kwenye kitovu ili kuvinjari ujuzi unaoweza kusakinishwa kutoka orodha rasmi, GitHub, na vyanzo vya jamii.',
+      landingHint:
+        'Tafuta kwenye kitovu ili kuvinjari ujuzi unaoweza kusakinishwa kutoka orodha rasmi, GitHub, na vyanzo vya jamii.',
       noResults: 'Hakuna ujuzi unaolingana uliopatikana kwenye kitovu.',
       resultCount: (count, ms) => `${count} matokeo${count === 1 ? '' : 's'}${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `Muda umeisha: ${sources}`,
@@ -1027,7 +1076,7 @@ export const sw = defineLocale({
       trust: {
         builtin: 'iliyojengwa ndani',
         trusted: 'inaaminika',
-        community: 'jamii',
+        community: 'jamii'
       },
       verdictSafe: 'Salama',
       verdictCaution: 'Tahadhari',
@@ -1045,13 +1094,14 @@ export const sw = defineLocale({
       loadFailed: 'Kitovu cha ujuzi kimeshindwa kupakia',
       previewFailed: 'Onyesho la ujuzi limeshindwa',
       scanFailed: 'Uchanganuzi wa usalama umeshindwa',
-      searchFailed: 'Utafutaji kwenye kitovu umeshindwa',
+      searchFailed: 'Utafutaji kwenye kitovu umeshindwa'
     },
     tabPlugins: 'Plugini',
     searchPlugins: 'Tafuta plugins...',
     pluginsCount: n => `${n} plugini`,
     pluginsEmptyTitle: 'Hakuna plugin zilizopatikana',
-    pluginsEmptyDesc: 'Sakinisha moja kutoka kwenye repository ya Git hapo juu — plugin za agent hubaki bila kufanya kazi hadi ziwashwe.',
+    pluginsEmptyDesc:
+      'Sakinisha moja kutoka kwenye repository ya Git hapo juu — plugin za agent hubaki bila kufanya kazi hadi ziwashwe.',
     pluginsNoMatch: 'Hakuna plugin inayolingana na utafutaji huu',
     pluginsLoadFailed: 'Imeshindwa kupakia plugins',
     pluginsInstall: 'Sakinisha',
@@ -1065,9 +1115,10 @@ export const sw = defineLocale({
     pluginsSearchFailed: 'Utafutaji wa GitHub umeshindwa',
     pluginsDiscoverAction: query => `Tafuta GitHub kwa "${query}"`,
     pluginsDiscoverResults: (n, query) => `${n} hifadhi zilizowekwa alama ya openamer-plugin kwa "${query}"`,
-    pluginsDiscoverEmpty: query => `Hakuna kitu kwenye GitHub kwa "${query}" — utafutaji unapata tu repository zenye mada ya openamer-plugin, na utafutaji wa GitHub usio na uthibitisho una kikomo cha kasi. Sakinisha mmiliki/repo kamili hapo juu badala yake.`,
+    pluginsDiscoverEmpty: query =>
+      `Hakuna kitu kwenye GitHub kwa "${query}" — utafutaji unapata tu repository zenye mada ya openamer-plugin, na utafutaji wa GitHub usio na uthibitisho una kikomo cha kasi. Sakinisha mmiliki/repo kamili hapo juu badala yake.`,
     pluginsStatusInactive: 'haihai',
-    pluginsToggleFailed: 'Imeshindwa kubadilisha hali ya plugin',
+    pluginsToggleFailed: 'Imeshindwa kubadilisha hali ya plugin'
   },
   starmap: {
     title: 'Grafu ya Kumbukumbu',
@@ -1084,7 +1135,8 @@ export const sw = defineLocale({
     emptyTitle: 'Bado hakuna kilichojifunza',
     emptyDesc: 'OpenAmer anapojenga ujuzi na kumbukumbu kwa kazi yako, zinaonekana hapa.',
     share: 'Shiriki ramani',
-    shareHint: 'Nakili msimbo ili kushiriki ramani hii, au bandika mmoja ili kuipakia. Unajumuisha mpangilio tu, si maandishi ya kumbukumbu au ujuzi wako.',
+    shareHint:
+      'Nakili msimbo ili kushiriki ramani hii, au bandika mmoja ili kuipakia. Unajumuisha mpangilio tu, si maandishi ya kumbukumbu au ujuzi wako.',
     shareTitle: 'Ingiza / Hamisha ramani',
     sharePlaceholder: 'Bandika msimbo wa ramani…',
     copy: 'Nakili msimbo wa ramani',
@@ -1094,7 +1146,7 @@ export const sw = defineLocale({
     importEmpty: 'Bandika msimbo wa ramani ili kuipakia.',
     importSuccess: nodes => `Imepakia ramani yenye ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`,
     importedBadge: 'ramani iliyoingizwa',
-    resetToMine: 'Rudi kwenye ramani yangu',
+    resetToMine: 'Rudi kwenye ramani yangu'
   },
   agents: {
     close: 'Funga mawakala',
@@ -1124,7 +1176,7 @@ export const sw = defineLocale({
     ageDays: days => `siku ${days} zilizopita`,
     durationSeconds: seconds => `sekunde ${seconds}`,
     durationMinutes: (minutes, seconds) => `dakika ${minutes} sekunde ${seconds}`,
-    tokens: value => `${value} toki`,
+    tokens: value => `${value} toki`
   },
   commandCenter: {
     close: 'Funga kituo cha amri',
@@ -1154,7 +1206,7 @@ export const sw = defineLocale({
       generatedTag: 'Imetengenezwa',
       adoptFailed: 'Imeshindwa kumchukua kipenzi hicho.',
       toggleFailed: 'Imeshindwa kubadilisha hali ya kipenzi.',
-      noneAvailable: 'Hakuna vipenzi vinavyopatikana — chagua kimoja hapa chini ili kusakinisha.',
+      noneAvailable: 'Hakuna vipenzi vinavyopatikana — chagua kimoja hapa chini ili kusakinisha.'
     },
     generatePet: {
       title: 'Tengeneza kipenzi',
@@ -1178,12 +1230,13 @@ export const sw = defineLocale({
       slowProviderHint: 'Hii inaweza kuchukua dakika kadhaa',
       remix: 'Changanya',
       remixConfirmTitle: 'Changanya mwonekano huu?',
-      remixConfirmBody: 'Hii huzalisha seti mpya ya rasimu kwa kutumia hii kama msingi. Inaweza kuchukua dakika kadhaa.',
+      remixConfirmBody:
+        'Hii huzalisha seti mpya ya rasimu kwa kutumia hii kama msingi. Inaweza kuchukua dakika kadhaa.',
       genericError: 'Uzalishaji umeshindikana — jaribu tena au chagua pendekezo.',
       referenceImageTooLarge: 'Picha rejea ni kubwa mno. Tumia iliyo chini ya MB 16.',
       referenceImageInvalid: 'Imeshindwa kusoma picha rejea hiyo. Jaribu PNG, JPG, WebP, au GIF.',
       adopt: 'Kubali',
-      startOver: 'Anza upya',
+      startOver: 'Anza upya'
     },
     installTheme: {
       title: 'Sakinisha mandhari…',
@@ -1195,7 +1248,7 @@ export const sw = defineLocale({
       install: 'Sakinisha',
       installing: 'Inasakinisha...',
       installed: 'Imesakinishwa',
-      installs: count => `${count} usakinishaji`,
+      installs: count => `${count} usakinishaji`
     },
     settingsFields: 'Sehemu za mipangilio',
     mcpServers: 'Seva za MCP',
@@ -1204,49 +1257,49 @@ export const sw = defineLocale({
       maintenance: 'Matengenezo',
       sessions: 'Vipindi',
       system: 'Mfumo',
-      usage: 'Matumizi',
+      usage: 'Matumizi'
     },
     sectionDescriptions: {
       maintenance: 'Utambuzi, nakala rudufu, mlezi, na data ya kumbukumbu',
       sessions: 'Tafuta na dhibiti vipindi',
       system: 'Hali, rekodi, na vitendo vya mfumo',
-      usage: 'Tokeni, gharama, na shughuli za ujuzi kwa muda',
+      usage: 'Tokeni, gharama, na shughuli za ujuzi kwa muda'
     },
     nav: {
       newChat: {
         title: 'Kipindi kipya',
-        detail: 'Anzisha kipindi kipya',
+        detail: 'Anzisha kipindi kipya'
       },
       settings: {
         title: 'Mipangilio',
-        detail: 'Sanidi OpenAmer desktop',
+        detail: 'Sanidi OpenAmer desktop'
       },
       skills: {
         title: 'Uwezo',
-        detail: 'Ujuzi, zana, na seva za MCP',
+        detail: 'Ujuzi, zana, na seva za MCP'
       },
       messaging: {
         title: 'Ujumbe',
-        detail: 'Weka Telegram, Slack, Discord, na zaidi',
+        detail: 'Weka Telegram, Slack, Discord, na zaidi'
       },
       artifacts: {
         title: 'Vifaa',
-        detail: 'Vinjari matokeo yaliyozalishwa',
-      },
+        detail: 'Vinjari matokeo yaliyozalishwa'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'Paneli ya vipindi',
-        detail: 'Tafuta, bandika, na dhibiti vipindi',
+        detail: 'Tafuta, bandika, na dhibiti vipindi'
       },
       system: {
         title: 'Paneli ya mfumo',
-        detail: 'Hali ya lango, rekodi, anzisha upya/sasisha',
+        detail: 'Hali ya lango, rekodi, anzisha upya/sasisha'
       },
       usage: {
         title: 'Paneli ya matumizi',
-        detail: 'Shughuli za tokeni, gharama na ujuzi',
-      },
+        detail: 'Shughuli za tokeni, gharama na ujuzi'
+      }
     },
     providerNavigate: 'Sogeza',
     providerSessions: 'Vikao',
@@ -1334,8 +1387,8 @@ export const sw = defineLocale({
       actionStarted: name => `${name} imeanza — inafuatilia logi...`,
       actionFailed: name => `${name} imeshindwa kuanza`,
       running: 'Inatekeleza...',
-      viewLog: 'Logi ya vitendo',
-    },
+      viewLog: 'Logi ya vitendo'
+    }
   },
   messaging: {
     search: 'Tafuta ujumbe...',
@@ -1350,7 +1403,7 @@ export const sw = defineLocale({
       not_configured: 'Inahitaji usanidi',
       pending_restart: 'Inahitaji kuanzishwa upya',
       retrying: 'Inajaribu tena',
-      startup_failed: 'Kuanza kulishindwa',
+      startup_failed: 'Kuanza kulishindwa'
     },
     unknown: 'Haijulikani',
     hintPendingRestart: 'Anzisha upya gatewayi kutoka kwenye bar ya hali ili kutumia mabadiliko haya.',
@@ -1389,127 +1442,126 @@ export const sw = defineLocale({
       TELEGRAM_BOT_TOKEN: {
         label: 'Tokeni ya bot',
         help: 'Tengeneza bot kwa @BotFather, kisha bandika tokeni inayokupa.',
-        placeholder: 'Bandika tokeni ya bot ya Telegram',
+        placeholder: 'Bandika tokeni ya bot ya Telegram'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'ID za watumiaji wa Telegram zilizoruhusiwa',
-        help: 'Inapendekezwa. ID za namba zilizotenganishwa kwa koma kutoka @userinfobot. Bila hii, mtu yeyote anaweza kutuma ujumbe wa DM kwa bot yako.',
+        help: 'Inapendekezwa. ID za namba zilizotenganishwa kwa koma kutoka @userinfobot. Bila hii, mtu yeyote anaweza kutuma ujumbe wa DM kwa bot yako.'
       },
       TELEGRAM_PROXY: {
         label: 'URL ya Proxy',
-        help: 'Inahitajika tu kwenye mitandao ambapo Telegram imezuia.',
+        help: 'Inahitajika tu kwenye mitandao ambapo Telegram imezuia.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Token ya Bot',
-        help: 'Tengeneza programu katika Portal ya Mdevelopment wa Discord, ongeza bot, kisha bandika token yake.',
+        help: 'Tengeneza programu katika Portal ya Mdevelopment wa Discord, ongeza bot, kisha bandika token yake.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'ID za watumiaji wa Discord zilizoruhusiwa',
-        help: 'Inapendekezwa. ID za watumiaji wa Discord zilizotenganishwa kwa koma.',
+        help: 'Inapendekezwa. ID za watumiaji wa Discord zilizotenganishwa kwa koma.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Mtindo wa kujibu',
-        help: 'first, all, au off.',
+        help: 'first, all, au off.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Ruhusu watumiaji wote wa Discord',
-        help: 'Tengenezo tu. Wakati ni kweli, mtu yeyote anaweza kutuma DM kwa bot bila orodha ya ruhusa.',
+        help: 'Tengenezo tu. Wakati ni kweli, mtu yeyote anaweza kutuma DM kwa bot bila orodha ya ruhusa.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'ID ya chaneli ya nyumbani',
-        help: 'Chaneli ambapo bot inatuma ujumbe wa kujitegemea (matokeo ya cron, kumbukumbu).',
+        help: 'Chaneli ambapo bot inatuma ujumbe wa kujitegemea (matokeo ya cron, kumbukumbu).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Jina la chaneli ya nyumbani',
-        help: 'Jina la kuonyesha kwa chaneli ya nyumbani katika logi na matokeo ya hali.',
+        help: 'Jina la kuonyesha kwa chaneli ya nyumbani katika logi na matokeo ya hali.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Ruhusu watumiaji wote wa iMessage',
-        help: 'Wakati ni kweli, epuka orodha ya ruhusa ya BlueBubbles.',
+        help: 'Wakati ni kweli, epuka orodha ya ruhusa ya BlueBubbles.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Ruhusu watumiaji wote wa Mattermost',
+        label: 'Ruhusu watumiaji wote wa Mattermost'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Chaneli ya nyumbani',
+        label: 'Chaneli ya nyumbani'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Ruhusu watumiaji wote wa QQ',
+        label: 'Ruhusu watumiaji wote wa QQ'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'Chaneli ya nyumbani ya QQ',
-        help: 'Chaneli au kikundi cha msingi kwa utoaji wa cron.',
+        help: 'Chaneli au kikundi cha msingi kwa utoaji wa cron.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'Jina la chaneli ya nyumbani ya QQ',
+        label: 'Jina la chaneli ya nyumbani ya QQ'
       },
       SLACK_BOT_TOKEN: {
         label: 'Token ya bot ya Slack',
         help: 'Tumia token ya bot kutoka OAuth & Permissions baada ya kusakinisha programu yako ya Slack.',
-        placeholder: 'Bandika token ya bot ya Slack',
+        placeholder: 'Bandika token ya bot ya Slack'
       },
       SLACK_APP_TOKEN: {
         label: 'Token ya programu ya Slack',
         help: 'Tumia token ya kiwango cha programu kinachohitajika kwa Socket Mode.',
-        placeholder: 'Bandika token ya programu ya Slack',
+        placeholder: 'Bandika token ya programu ya Slack'
       },
       SLACK_ALLOWED_USERS: {
         label: 'ID za watumiaji wa Slack zilizoruhusiwa',
-        help: 'Inapendekezwa. ID za watumiaji wa Slack zilizotenganishwa kwa koma.',
+        help: 'Inapendekezwa. ID za watumiaji wa Slack zilizotenganishwa kwa koma.'
       },
       MATTERMOST_URL: {
         label: 'URL ya seva',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Token ya Bot',
+        label: 'Token ya Bot'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'ID za watumiaji zilizoruhusiwa',
-        help: 'Inapendekezwa. ID za watumiaji wa Mattermost zilizotenganishwa kwa koma.',
+        help: 'Inapendekezwa. ID za watumiaji wa Mattermost zilizotenganishwa kwa koma.'
       },
       MATRIX_HOMESERVER: {
         label: 'URL ya Homeserver',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Token ya ufikiaji',
+        label: 'Token ya ufikiaji'
       },
       MATRIX_USER_ID: {
         label: 'ID ya mtumiaji wa bot',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'ID za watumiaji wa Matrix zilizoruhusiwa',
-        help: 'Inapendekezwa. ID za watumiaji zilizotenganishwa kwa koma katika muundo wa @user:server.',
+        help: 'Inapendekezwa. ID za watumiaji zilizotenganishwa kwa koma katika muundo wa @user:server.'
       },
       SIGNAL_HTTP_URL: {
         label: 'URL ya mostari wa Signal',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'URL ya mostari wa signal-cli unaofanya kazi kwa REST.',
+        help: 'URL ya mostari wa signal-cli unaofanya kazi kwa REST.'
       },
       SIGNAL_ACCOUNT: {
         label: 'Nambari ya simu',
-        help: 'Nambari iliyosajiliwa na mostari wako wa signal-cli.',
+        help: 'Nambari iliyosajiliwa na mostari wako wa signal-cli.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Watumiaji wa Signal walio ruhusiwa',
-        help: 'Inapendekezwa. Viambishi vya Signal vilivyotenganishwa kwa koma.',
+        help: 'Inapendekezwa. Viambishi vya Signal vilivyotenganishwa kwa koma.'
       },
       WHATSAPP_ENABLED: {
         label: 'Washa mostari wa WhatsApp',
-        help: 'Inayosanidiwa kiotomatiki kwa toggle hapa chini. Achia bila kubadilisha isipokuwa unajua unahitaji.',
+        help: 'Inayosanidiwa kiotomatiki kwa toggle hapa chini. Achia bila kubadilisha isipokuwa unajua unahitaji.'
       },
       WHATSAPP_MODE: {
-        label: 'Njia ya mostari',
+        label: 'Njia ya mostari'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Watumiaji wa WhatsApp walio ruhusiwa',
-        help: 'Inapendekezwa. Nambari za simu au ID za WhatsApp zilizotenganishwa kwa koma.',
-      },
+        help: 'Inapendekezwa. Nambari za simu au ID za WhatsApp zilizotenganishwa kwa koma.'
+      }
     },
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   webhooks: {
     search: 'Tafuta webhooks...',
@@ -1519,7 +1571,8 @@ export const sw = defineLocale({
     hint: 'Mabadiliko ya usajili yana reload kiotomatiki baada ya mpokeaji kuendesha. Usajili uliokuwepo unakataa matukio yanayotokea.',
     empty: 'Hakuna usajili wa webhook bado.',
     disabledTitle: 'Mpokeaji wa webhook umezimwa',
-    disabledBody: 'Webhooks ni jukwaa la kujitegemea. Washa hapa ili kupokea matukio ya HTTP yanayotokea; chaneli za mazungumzo zinahitajika tu wakati usajili unawasilisha kwa Telegram, Discord, Slack, au chaneli nyingine.',
+    disabledBody:
+      'Webhooks ni jukwaa la kujitegemea. Washa hapa ili kupokea matukio ya HTTP yanayotokea; chaneli za mazungumzo zinahitajika tu wakati usajili unawasilisha kwa Telegram, Discord, Slack, au chaneli nyingine.',
     enable: 'Washa webhooks',
     enabling: 'Inawasha...',
     enabled: (name: string) => `Zimewashwa: "${name}"`,
@@ -1536,7 +1589,8 @@ export const sw = defineLocale({
     toggleFailed: (name: string) => `Imeshindwa kusasisha "${name}"`,
     newSubscription: 'Usajili mpya',
     restarting: 'Gateway inaanza upya...',
-    restartNeeded: 'Webhooks zimewezeshwa, lakini gateway bado inahitaji kuanza upya kabla ya mpokeaji kuweza kufanya kazi.',
+    restartNeeded:
+      'Webhooks zimewezeshwa, lakini gateway bado inahitaji kuanza upya kabla ya mpokeaji kuweza kufanya kazi.',
     restartGateway: 'Anzisha gateway upya',
     restartingGateway: 'Inaanza upya...',
     restartFailed: (detail: string) => `Kuanza upya kwa gateway kumeshindwa${detail}`,
@@ -1572,8 +1626,8 @@ export const sw = defineLocale({
       discord: 'Discord',
       slack: 'Slack',
       email: 'Barua pepe',
-      github_comment: 'Maoni ya GitHub',
-    },
+      github_comment: 'Maoni ya GitHub'
+    }
   },
   profiles: {
     close: 'Funga wasifu',
@@ -1651,7 +1705,7 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
     failedLoadSoul: 'Imeshindwa kupakia SOUL.md',
     failedSaveSoul: 'Imeshindwa kuhifadhi SOUL.md',
     failedCreate: 'Imeshindwa kuunda wasifu',
-    failedRename: 'Imeshindwa kubadilisha jina la wasifu',
+    failedRename: 'Imeshindwa kubadilisha jina la wasifu'
   },
   cron: {
     close: 'Funga cron',
@@ -1666,14 +1720,14 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
       paused: 'imesimamishwa',
       disabled: 'imezimwa',
       error: 'hitilafu',
-      completed: 'imekamilika',
+      completed: 'imekamilika'
     },
     deliveryLabels: {
       local: 'Kompyuta hii',
       telegram: 'Telegram',
       discord: 'Discord',
       slack: 'Slack',
-      email: 'Barua pepe',
+      email: 'Barua pepe'
     },
     scheduleLabels: {
       daily: 'Kila siku',
@@ -1682,7 +1736,7 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
       monthly: 'Kila mwezi',
       hourly: 'Kila saa',
       'every-15-minutes': 'Kila dakika 15',
-      custom: 'Maalum',
+      custom: 'Maalum'
     },
     scheduleHints: {
       daily: 'Kila siku saa 9:00 asubuhi',
@@ -1691,7 +1745,7 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
       monthly: 'Siku ya kwanza ya kila mwezi saa 9:00 asubuhi',
       hourly: 'Mwanzoni mwa kila saa',
       'every-15-minutes': 'Kila dakika 15',
-      custom: 'Sintaksia ya cron au lugha asilia',
+      custom: 'Sintaksia ya cron au lugha asilia'
     },
     days: {
       '0': 'Jumapili',
@@ -1701,7 +1755,7 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
       '4': 'Alhamisi',
       '5': 'Ijumaa',
       '6': 'Jumamosi',
-      '7': 'Jumapili',
+      '7': 'Jumapili'
     },
     dayFallback: value => `siku ${value}`,
     everyDayAt: time => `Kila siku saa ${time}`,
@@ -1711,7 +1765,8 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
     topOfHour: 'Kila saa kamili',
     everyHourAt: minute => `Kila saa kwa :${minute}`,
     newCron: 'Cron mpya',
-    emptyDescNew: 'Panga kidokezo kiendeshwe kwa usemi wa cron. OpenAmer atakiendesha na kuwasilisha matokeo unapochagua.',
+    emptyDescNew:
+      'Panga kidokezo kiendeshwe kwa usemi wa cron. OpenAmer atakiendesha na kuwasilisha matokeo unapochagua.',
     emptyDescSearch: 'Jaribu utafutaji mpana zaidi.',
     emptyTitleNew: 'Bado hakuna kazi zilizopangwa',
     emptyTitleSearch: 'Hakuna matokeo',
@@ -1748,7 +1803,8 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
     editTitle: 'Hariri kazi ya cron',
     createTitle: 'Kazi mpya ya cron',
     editDesc: 'Sasisha ratiba, kidokezo, au lengo la uwasilishaji. Mabadiliko yatatumika kwenye utekelezaji ujao.',
-    createDesc: 'Panga kidokezo kiendeshwe kiotomatiki. Tumia sintaksia ya cron au maneno ya kawaida kama "kila dakika 15".',
+    createDesc:
+      'Panga kidokezo kiendeshwe kiotomatiki. Tumia sintaksia ya cron au maneno ya kawaida kama "kila dakika 15".',
     nameLabel: 'Jina',
     namePlaceholder: 'Muhtasari wa asubuhi',
     promptLabel: 'Kidokezo',
@@ -1770,7 +1826,7 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
     createAction: 'Unda cron',
     tabs: {
       jobs: 'Kazi',
-      blueprints: 'Michoro',
+      blueprints: 'Michoro'
     },
     blueprints: {
       tab: 'Michoro',
@@ -1784,8 +1840,8 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
       loading: 'Inapakia michoro...',
       failedLoad: 'Imeshindwa kupakia mipangilio',
       emptyTitle: 'Hakuna mipangilio inayopatikana',
-      emptyDesc: 'Hakuna mipangilio ya ufanisi inayopatikana kwenye backend hii.',
-    },
+      emptyDesc: 'Hakuna mipangilio ya ufanisi inayopatikana kwenye backend hii.'
+    }
   },
   artifacts: {
     search: 'Tafuta vitu...',
@@ -1819,14 +1875,14 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
     kindLink: 'kiungo',
     chat: 'Majadiliano',
     copyUrl: 'Nakili URL',
-    copyPath: 'Nakili njia',
+    copyPath: 'Nakili njia'
   },
   sidebar: {
     nav: {
       'new-session': 'Kikao kipya',
       skills: 'Uwezo',
       messaging: 'Ujumbe',
-      artifacts: 'Vitu',
+      artifacts: 'Vitu'
     },
     searchAria: 'Tafuta kikao',
     searchPlaceholder: 'Tafuta kikao…',
@@ -1858,7 +1914,7 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
       namePlaceholder: 'k.m. Skunkworks',
       foldersLabel: 'Folda',
       ideaLabel: 'Wazo',
-      ideaPlaceholder: "Mradi huu unahusu nini? (huhifadhiwa kwenye IDEA.md)",
+      ideaPlaceholder: 'Mradi huu unahusu nini? (huhifadhiwa kwenye IDEA.md)',
       ideaGenerate: 'Zalisha wazo',
       ideaGenerating: 'Inazalisha…',
       ideaShuffle: 'Changanya violezo',
@@ -1878,8 +1934,10 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
       copyPath: 'Nakili njia',
       removeFromSidebar: 'Ficha kutoka kwenye upau wa kando',
       createFailed: 'Imeshindwa kuunda mradi',
-      staleBackend: 'Sasisha backend ya OpenAmer ili kuunda miradi — backend yako ni ya zamani kuliko programu hii ya mezani (Mipangilio → Masasisho → Backend).',
-      deleteConfirm: 'Hii huondoa mradi uliohifadhiwa kutoka OpenAmer. Faili, hifadhi za git, na worktree hazibadilishwa.',
+      staleBackend:
+        'Sasisha backend ya OpenAmer ili kuunda miradi — backend yako ni ya zamani kuliko programu hii ya mezani (Mipangilio → Masasisho → Backend).',
+      deleteConfirm:
+        'Hii huondoa mradi uliohifadhiwa kutoka OpenAmer. Faili, hifadhi za git, na worktree hazibadilishwa.',
       startWork: 'Worktree mpya',
       newWorktreeTitle: 'Worktree mpya',
       newWorktreeDesc: 'Taja tawi la worktree hii.',
@@ -1900,13 +1958,15 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
       noBranches: 'Hakuna matawi yaliyopatikana',
       removeWorktree: 'Ondoa worktree',
       removeWorktreeFailed: 'Imeshindwa kuondoa worktree (mabadiliko ambayo hayajafanyiwa commit?)',
-      removeWorktreeConfirm: 'Iondoe kutoka git (hufuta folda ya worktree; tawi hubaki), au ficha tu mstari kwenye upau wa kando na uache worktree kwenye diski.',
-      removeWorktreeDirty: 'Worktree hii ina mabadiliko ambayo hayajafanyiwa commit. Iondoe kwa nguvu (hutupa mabadiliko hayo), au ficha tu mstari na uiache kwenye diski.',
+      removeWorktreeConfirm:
+        'Iondoe kutoka git (hufuta folda ya worktree; tawi hubaki), au ficha tu mstari kwenye upau wa kando na uache worktree kwenye diski.',
+      removeWorktreeDirty:
+        'Worktree hii ina mabadiliko ambayo hayajafanyiwa commit. Iondoe kwa nguvu (hutupa mabadiliko hayo), au ficha tu mstari na uiache kwenye diski.',
       forceRemove: 'Ondoa kwa nguvu',
       enter: label => `Fungua ${label}`,
       reorder: label => `Rekebisha ${label}`,
       toggle: label => `Tengeneza ${label} mikutano`,
-      back: 'Miradi yote',
+      back: 'Miradi yote'
     },
     newSessionIn: label => `Kikao kipya katika ${label}`,
     showMoreIn: (count, label) => `Onyesha ${count} zaidi katika ${label}`,
@@ -1944,15 +2004,15 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
       ageNow: 'sasa',
       ageDay: 'sk',
       ageHour: 'sa',
-      ageMin: 'dak',
+      ageMin: 'dak'
     },
     dateDivider: {
       today: 'Mbele leo',
       yesterday: 'Jana',
       thisWeek: 'Mapema wiki hii',
       lastWeek: 'Wiki iliyopita',
-      thisMonth: 'Mapema mwezi huu',
-    },
+      thisMonth: 'Mapema mwezi huu'
+    }
   },
   composer: {
     message: 'Ujumbe',
@@ -1963,20 +2023,20 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
     newSessionPlaceholders: [
       'Tunajenga nini?',
       'Mpe OpenAmer kazi',
-      "Unafikiria nini?",
+      'Unafikiria nini?',
       'Eleza unachohitaji',
       'Tushughulikie nini?',
       'Uliza chochote',
-      'Anza na lengo',
+      'Anza na lengo'
     ],
     followUpPlaceholders: [
       'Tuma ufuatiliaji',
       'Ongeza maelezo zaidi',
       'Boresha ombi',
-      "Nini kifuatacho?",
+      'Nini kifuatacho?',
       'Endelea',
       'Endeleza zaidi',
-      'Rekebisha au endelea',
+      'Rekebisha au endelea'
     ],
     startVoice: 'Anza mazungumzo ya sauti',
     queueMessage: 'Weka ujumbe kwenye foleni',
@@ -2012,7 +2072,7 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
       '/resume': 'endelea na kikao cha awali',
       '/details': 'dhibiti kiwango cha maelezo ya maandishi',
       '/copy': 'nakili uteuzi au ujumbe wa mwisho wa msaidizi',
-      '/quit': 'toka openamer',
+      '/quit': 'toka openamer'
     },
     hotkeyDescs: {
       'composer.mention': 'rejelea faili, folda, urls, git',
@@ -2022,7 +2082,7 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
       'composer.sendQueued': 'tuma zamu inayofuata kwenye foleni',
       'keybinds.openPanel': 'njia zote za mkato za kibodi',
       'composer.cancel': 'funga popover · ghairi uendeshaji',
-      'composer.history': 'zungusha popover / historia',
+      'composer.history': 'zungusha popover / historia'
     },
     attachUrlTitle: 'Ambatisha URL',
     attachUrlDesc: 'OpenAmer ataleta ukurasa na kuujumuisha kama muktadha wa zamu hii.',
@@ -2043,7 +2103,8 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
     queueResume: 'Endelea',
     queueResumeTip: 'Imesitishwa na Stop — endelea kutuma zamu zilizofoleni',
     queueStuckTitle: 'Ujumbe kwenye foleni haujatumwa',
-    queueStuckBody: 'Zamu iliyo kwenye foleni ilishindwa kutumwa mara kwa mara. Bado iko kwenye foleni — jaribu kuituma tena.',
+    queueStuckBody:
+      'Zamu iliyo kwenye foleni ilishindwa kutumwa mara kwa mara. Bado iko kwenye foleni — jaribu kuituma tena.',
     previewUnavailable: 'Onyesho la awali halipatikani',
     previewLabel: label => `Hakiki ${label}`,
     couldNotPreview: label => `Imeshindwa kuhakiki ${label}`,
@@ -2072,20 +2133,21 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
     snippets: {
       codeReview: {
         label: 'Ukaguzi wa msimbo',
-        description: 'Kagua mabadiliko ya sasa kwa hitilafu zinazorudi, hali za pembezoni zilizoachwa, na majaribio yaliyokosekana.',
-        text: 'Tafadhali kagua hili kwa hitilafu, matatizo yanayorudi, na majaribio yaliyokosekana.',
+        description:
+          'Kagua mabadiliko ya sasa kwa hitilafu zinazorudi, hali za pembezoni zilizoachwa, na majaribio yaliyokosekana.',
+        text: 'Tafadhali kagua hili kwa hitilafu, matatizo yanayorudi, na majaribio yaliyokosekana.'
       },
       implementationPlan: {
         label: 'Mpango wa utekelezaji',
         description: 'Bainisha mbinu kabla ya kugusa msimbo ili tofauti ibaki ikiwa na lengo moja.',
-        text: 'Tafadhali tengeneza mpango mfupi wa utekelezaji kabla ya kubadilisha msimbo.',
+        text: 'Tafadhali tengeneza mpango mfupi wa utekelezaji kabla ya kubadilisha msimbo.'
       },
       explainThis: {
         label: 'Eleza hili',
         description: 'Pitia jinsi msimbo uliochaguliwa unavyofanya kazi na uweke viungo vya faili muhimu.',
-        text: 'Tafadhali eleza jinsi hili linavyofanya kazi na unielekeze kwenye faili muhimu.',
-      },
-    },
+        text: 'Tafadhali eleza jinsi hili linavyofanya kazi na unielekeze kwenye faili muhimu.'
+      }
+    }
   },
   statusStack: {
     agents: 'Mawakala',
@@ -2115,8 +2177,10 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
       viewAsList: 'Tazama kama orodha',
       revert: 'Rejesha',
       revertAll: 'Rejesha zote',
-      revertConfirm: 'Utupilie mbali mabadiliko ya faili hii na kuirejesha kwenye hali iliyohifadhiwa? Hatua hii haiwezi kutenduliwa.',
-      revertAllConfirm: 'Utupilie mbali mabadiliko yote na kurejesha faili kwenye hali iliyohifadhiwa? Hatua hii haiwezi kutenduliwa.',
+      revertConfirm:
+        'Utupilie mbali mabadiliko ya faili hii na kuirejesha kwenye hali iliyohifadhiwa? Hatua hii haiwezi kutenduliwa.',
+      revertAllConfirm:
+        'Utupilie mbali mabadiliko yote na kurejesha faili kwenye hali iliyohifadhiwa? Hatua hii haiwezi kutenduliwa.',
       staged: 'Zimewekwa kwenye hatua',
       noChanges: 'Hakuna mabadiliko',
       notRepo: 'Hii si hazina ya git',
@@ -2133,13 +2197,14 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
       openPr: 'Fungua PR',
       ghMissing: 'Sakinisha GitHub CLI (gh) na uingie ili kufungua PR',
       agentShip: 'Omba OpenAmer afungue PR',
-      agentShipPrompt: 'Kagua mabadiliko ya sasa, yafanye commit na ujumbe wazi wa conventional-commit, sukuma tawi, na ufungue pull request.',
+      agentShipPrompt:
+        'Kagua mabadiliko ya sasa, yafanye commit na ujumbe wazi wa conventional-commit, sukuma tawi, na ufungue pull request.',
       newBranch: 'Tawi jipya',
       branchOffFrom: base => `Tawi jipya kutoka ${base}`,
       switchTo: branch => `Badilisha hadi ${branch}`,
       switchFailed: branch => `Imeshindwa kubadilisha hadi ${branch}`,
-      worktrees: 'Miti ya kazi',
-    },
+      worktrees: 'Miti ya kazi'
+    }
   },
   updates: {
     stages: {
@@ -2154,7 +2219,7 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
       done: 'Sasisho limekamilika',
       manual: 'Sasisha kutoka terminal yako',
       guiSkew: 'Sasisha programu ya kompyuta',
-      error: 'Sasisho limesitishwa',
+      error: 'Sasisho limesitishwa'
     },
     checking: 'Inatafuta masasisho…',
     checkFailedTitle: 'Imeshindwa kuangalia masasisho',
@@ -2169,20 +2234,25 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
     availableBody: 'Toleo jipya la OpenAmer liko tayari kusakinishwa.',
     availableTitleBackend: 'Sasisho la seva ya nyuma linapatikana.',
     availableBodyBackend: 'Toleo jipya zaidi la seva ya nyuma ya OpenAmer iliyounganishwa liko tayari kusakinishwa.',
-    availableBodyNoChangelog: 'Toleo jipya zaidi liko tayari. Maelezo ya toleo hayapatikani kwa aina hii ya usakinishaji.',
+    availableBodyNoChangelog:
+      'Toleo jipya zaidi liko tayari. Maelezo ya toleo hayapatikani kwa aina hii ya usakinishaji.',
     updateNow: 'Sasisha sasa',
     maybeLater: 'Labda baadaye',
     moreChanges: count => `+ ${count} mabadiliko zaidi${count === 1 ? '' : 's'} yamejumuishwa.`,
     manualTitle: 'Sasisha kutoka kwenye terminali yako',
-    manualBody: 'Uliweka OpenAmer kupitia mstari wa amri (command line), hivyo sasisho pia hufanyika huko. Nakili hii kwenye terminal yako:',
+    manualBody:
+      'Uliweka OpenAmer kupitia mstari wa amri (command line), hivyo sasisho pia hufanyika huko. Nakili hii kwenye terminal yako:',
     manualPickedUp: 'OpenAmer itapakia toleo jipya wakati utakapozindua tena.',
     guiSkewTitle: 'Sasisha programu ya desktop',
-    guiSkewBody: 'Backend imesasishwa, lakini kifurushi hiki cha programu ya desktop hakikubadilishwa. Sasisha au weka upya programu ya desktop ya OpenAmer (AppImage / .deb / .rpm yako) ili ziendane.',
+    guiSkewBody:
+      'Backend imesasishwa, lakini kifurushi hiki cha programu ya desktop hakikubadilishwa. Sasisha au weka upya programu ya desktop ya OpenAmer (AppImage / .deb / .rpm yako) ili ziendane.',
     copy: 'Nakili',
     copied: 'Imenakiliwa',
     done: 'Imekamilika',
-    applyingBody: 'Kisasishaji cha OpenAmer hufanya kazi katika dirisha lake na kufungua OpenAmer kiotomatiki baada ya kukamilika. Tafadhali usifungue OpenAmer mwenyewe wakati inasasishwa.',
-    applyingBodyBackend: 'Backend ya mbali inatumia sasisho na itaanza upya. OpenAmer itaunganishwa kiotomatiki itakaporudi.',
+    applyingBody:
+      'Kisasishaji cha OpenAmer hufanya kazi katika dirisha lake na kufungua OpenAmer kiotomatiki baada ya kukamilika. Tafadhali usifungue OpenAmer mwenyewe wakati inasasishwa.',
+    applyingBodyBackend:
+      'Backend ya mbali inatumia sasisho na itaanza upya. OpenAmer itaunganishwa kiotomatiki itakaporudi.',
     applyingClose: 'Dirisha hili litafungwa wakati sasisho likiendelea, kisha OpenAmer itajifungua yenyewe.',
     errorTitle: 'Sasisho halikukamilika',
     errorBody: 'Usijali — hakuna kitu kilichopotea. Unaweza kujaribu tena sasa.',
@@ -2193,12 +2263,13 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
       restarting: 'Backend inaanza upya ili kupakia sasisho…',
       notAvailable: 'Sasisho halipatikani kwa backend hii.',
       failed: 'Sasisho la backend limefeli.',
-      noReturn: 'Backend haijarudi mtandaoni. Sasisho huenda halijakamilika — kagua host ya backend.',
+      noReturn: 'Backend haijarudi mtandaoni. Sasisho huenda halijakamilika — kagua host ya backend.'
     },
     appErrors: {
-      updateLocked: 'Sasisho limebatilishwa: dirisha jingine la OpenAmer au terminal inayokimbiza openamer imezuia usakinishaji huu. Ifunge na ujaribu tena.',
-      updateFailed: 'Sasisho halikukamilika. Usijali — hakuna kitu kilichopotea. Unaweza kujaribu tena sasa.',
-    },
+      updateLocked:
+        'Sasisho limebatilishwa: dirisha jingine la OpenAmer au terminal inayokimbiza openamer imezuia usakinishaji huu. Ifunge na ujaribu tena.',
+      updateFailed: 'Sasisho halikukamilika. Usijali — hakuna kitu kilichopotea. Unaweza kujaribu tena sasa.'
+    }
   },
   install: {
     stageStates: {
@@ -2206,25 +2277,29 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
       running: 'Inasakinisha',
       succeeded: 'Imekamilika',
       skipped: 'Imerukwa',
-      failed: 'Imefeli',
+      failed: 'Imefeli'
     },
     oneTimeTitle: 'OpenAmer inahitaji usakinishaji wa mara moja',
-    unsupportedDesc: platform => `Usakinishaji wa kiotomatiki wa uzinduo wa kwanza haupatikani kwenye ${platform} bado. Fungua Terminal na ukimbize amri hapa chini, kisha uzindue tena programu hii. Uzinduo wa baadaye utaruka hatua hii.`,
+    unsupportedDesc: platform =>
+      `Usakinishaji wa kiotomatiki wa uzinduo wa kwanza haupatikani kwenye ${platform} bado. Fungua Terminal na ukimbize amri hapa chini, kisha uzindue tena programu hii. Uzinduo wa baadaye utaruka hatua hii.`,
     installCommand: 'Amri ya usakinishaji',
     copyCommand: 'Nakili amri',
     viewDocs: 'Angalia nyaraka za usakinishaji',
     installTo: 'Itasakiniwa kwenye',
     retryAfterRun: 'Nimeikimbiza -- jaribu tena',
     setupChoiceTitle: 'Sanidi OpenAmer Desktop',
-    setupChoiceDesc: 'Unganisha programu hii kwenye gateway ya OpenAmer ambayo tayari unaiendesha, au sakinisha OpenAmer ndani ya kompyuta hii.',
+    setupChoiceDesc:
+      'Unganisha programu hii kwenye gateway ya OpenAmer ambayo tayari unaiendesha, au sakinisha OpenAmer ndani ya kompyuta hii.',
     connectExistingTitle: 'Unganisha kwenye OpenAmer iliyopo',
     connectExistingShort: 'Unganisha iliyopo',
-    connectExistingDesc: 'Tumia backend ya mbali yenye token ya kikao au kuingia kupitia kivinjari. Hakuna usakinishaji wa ndani utakaanza.',
+    connectExistingDesc:
+      'Tumia backend ya mbali yenye token ya kikao au kuingia kupitia kivinjari. Hakuna usakinishaji wa ndani utakaanza.',
     installLocalTitle: 'Sakinisha OpenAmer ndani',
     installLocalDesc: 'Pakua OpenAmer, tengeneza mazingira yake ya Python, na uendeshe backend kwenye kompyuta hii.',
     localStartUnavailable: 'Usakinishaji wa ndani haukuweza kuanza. Anzisha upya OpenAmer Desktop na ujaribu tena.',
     remoteSetupTitle: 'Unganisha kwenye OpenAmer iliyopo',
-    remoteSetupDesc: 'Ingiza URL ya gateway yako. OpenAmer Desktop itatambua ikiwa inahitaji token au kuingia kupitia kivinjari.',
+    remoteSetupDesc:
+      'Ingiza URL ya gateway yako. OpenAmer Desktop itatambua ikiwa inahitaji token au kuingia kupitia kivinjari.',
     remoteUrlTitle: 'URL ya Gateway',
     remoteUrlDesc: 'Tumia URL ya msingi ya gateway ya OpenAmer, ikijumuisha https:// ikiwa ni ya mbali.',
     remoteUrlPlaceholder: 'https://gateway.example.com/openamer',
@@ -2251,8 +2326,10 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
     failedTitle: 'Usakinishaji umeshindikana',
     settingUpTitle: 'Inasanidi OpenAmer Agent',
     finishingTitle: 'Inakamilisha',
-    failedDesc: 'Hatua moja ya usakinishaji imeshindikana. Kwenye Windows, hili linaweza kutokea ikiwa nakala nyingine ya OpenAmer CLI au ya desktop inaendelea kufanya kazi. Simamisha nakala zozote za OpenAmer zinazoendelea, kisha ujaribu tena. Angalia maelezo hapa chini au logi ya desktop kwa rekodi kamili.',
-    activeDesc: 'Huu ni usanidi wa mara moja. Kisakinishi cha OpenAmer kinapakua vitegemezi na kusanidi mashine yako. Uzinduzi unaofuata utaruka hatua hii.',
+    failedDesc:
+      'Hatua moja ya usakinishaji imeshindikana. Kwenye Windows, hili linaweza kutokea ikiwa nakala nyingine ya OpenAmer CLI au ya desktop inaendelea kufanya kazi. Simamisha nakala zozote za OpenAmer zinazoendelea, kisha ujaribu tena. Angalia maelezo hapa chini au logi ya desktop kwa rekodi kamili.',
+    activeDesc:
+      'Huu ni usanidi wa mara moja. Kisakinishi cha OpenAmer kinapakua vitegemezi na kusanidi mashine yako. Uzinduzi unaofuata utaruka hatua hii.',
     progress: (completed, total) => `Hatua ${completed} kati ya ${total} zimekamilika`,
     currentStage: stage => ` -- sasa: ${stage}`,
     fetchingManifest: 'Inapakua faili ya maelezo ya kisakinishi...',
@@ -2266,18 +2343,19 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
     transcriptSaved: 'Nakala kamili imehifadhiwa kwenye',
     copiedOutput: 'Imenakiliwa!',
     copyOutput: 'Nakili matokeo',
-    reloadRetry: 'Pakia upya na ujaribu tena',
+    reloadRetry: 'Pakia upya na ujaribu tena'
   },
   onboarding: {
-    headerTitle: "Tukusanidi na OpenAmer Agent",
+    headerTitle: 'Tukusanidi na OpenAmer Agent',
     headerDesc: 'Unganisha mtoa huduma wa modeli ili kuanza kuzungumza. Chaguo nyingi zinahitaji mbofyo mmoja.',
-    preparingInstall: 'OpenAmer inakamilisha usakinishaji. Hii kwa kawaida huchukua chini ya dakika moja kwenye mbio za kwanza.',
+    preparingInstall:
+      'OpenAmer inakamilisha usakinishaji. Hii kwa kawaida huchukua chini ya dakika moja kwenye mbio za kwanza.',
     starting: 'Inaanzisha OpenAmer…',
     lookingUpProviders: 'Inatafuta watoa huduma...',
     collapse: 'Kunja',
     otherProviders: 'Watoa huduma wengine',
     haveApiKey: 'Nina ufunguo wa API',
-    chooseLater: "Nitachagua mtoa huduma baadaye",
+    chooseLater: 'Nitachagua mtoa huduma baadaye',
     recommended: 'Inapendekezwa',
     connected: 'Imeunganishwa',
     featuredPitch: 'Usajili mmoja, modeli 300+ za kiwango cha juu — njia inayopendekezwa ya kuendesha OpenAmer',
@@ -2286,28 +2364,29 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
     apiKeyOptions: {
       fireworks: {
         short: 'API ya modeli moja kwa moja',
-        description: 'Ufikiaji wa moja kwa moja kwa modeli zinazohifadhiwa na Fireworks AI.',
+        description: 'Ufikiaji wa moja kwa moja kwa modeli zinazohifadhiwa na Fireworks AI.'
       },
       openrouter: {
         short: 'ufunguo mmoja, modeli nyingi',
-        description: 'Inahifadhi mamia ya modeli chini ya ufunguo mmoja. Chaguo-msingi kizuri kwa usakinishaji mpya.',
+        description: 'Inahifadhi mamia ya modeli chini ya ufunguo mmoja. Chaguo-msingi kizuri kwa usakinishaji mpya.'
       },
       openai: {
         short: 'Modeli za daraja la GPT',
-        description: 'Ufikiaji wa moja kwa moja kwa modeli za OpenAI.',
+        description: 'Ufikiaji wa moja kwa moja kwa modeli za OpenAI.'
       },
       gemini: {
         short: 'Modeli za Gemini',
-        description: 'Ufikiaji wa moja kwa moja wa modeli za Google Gemini.',
+        description: 'Ufikiaji wa moja kwa moja wa modeli za Google Gemini.'
       },
       xai: {
         short: 'Modeli za Grok',
-        description: 'Ufikiaji wa moja kwa moja wa modeli za xAI Grok.',
+        description: 'Ufikiaji wa moja kwa moja wa modeli za xAI Grok.'
       },
       local: {
         short: 'inayojiendesha',
-        description: 'Elekeza OpenAmer kwenye kituo cha ndani au kinachojiendesha kinachooana na OpenAI (vLLM, llama.cpp, Ollama, n.k).',
-      },
+        description:
+          'Elekeza OpenAmer kwenye kituo cha ndani au kinachojiendesha kinachooana na OpenAI (vLLM, llama.cpp, Ollama, n.k).'
+      }
     },
     backToSignIn: 'Rudi kwenye kuingia',
     getKey: 'Pata ufunguo',
@@ -2320,7 +2399,7 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
     flowSubtitles: {
       pkce: 'Inafungua kivinjari chako ili kuingia, kisha inapita hapa',
       device_code: 'Inafungua ukurasa wa uthibitishaji katika kivinjari chako — OpenAmer inakuunganisha kiotomatiki',
-      external: 'Ingia mara moja katika terminal yako, kisha rudi kwenye mazungumzo',
+      external: 'Ingia mara moja katika terminal yako, kisha rudi kwenye mazungumzo'
     },
     startingSignIn: provider => `Inaanza kuingia kwa ajili ya ${provider}...`,
     verifyingCode: provider => `Inathibitisha msimbo wako na ${provider}...`,
@@ -2334,11 +2413,13 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
     copyAuthCode: 'Nakili msimbo wa uthibitisho na uweke hapa chini.',
     pasteAuthCode: 'Weka msimbo wa uthibitisho',
     reopenAuthPage: 'Fungua tena ukurasa wa uthibitisho',
-    autoBrowser: provider => `Tuliifungua ${provider} katika kivinjari chako. Thibitisha OpenAmer hapo na utakuwa umeunganishwa kiotomatiki — hakuna kitu cha nakili au kuweka.`,
+    autoBrowser: provider =>
+      `Tuliifungua ${provider} katika kivinjari chako. Thibitisha OpenAmer hapo na utakuwa umeunganishwa kiotomatiki — hakuna kitu cha nakili au kuweka.`,
     reopenSignInPage: 'Fungua tena ukurasa wa kuingia',
     waitingAuthorize: 'Inasubiri unathibitisha...',
-    externalPending: provider => `${provider} huingia kupitia CLI yake mwenyewe. Endesha amri hii kwenye terminal, kisha rudi na uchague "Nimeingia":`,
-    signedIn: "Nimeingia",
+    externalPending: provider =>
+      `${provider} huingia kupitia CLI yake mwenyewe. Endesha amri hii kwenye terminal, kisha rudi na uchague "Nimeingia":`,
+    signedIn: 'Nimeingia',
     deviceCodeOpened: provider => `Tuliifungua ${provider} katika kivinjari chako. Ingiza msimbo huu hapo:`,
     reopenVerification: 'Fungua tena ukurasa wa uthibitishaji',
     copy: 'Nakili',
@@ -2349,7 +2430,7 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
     price: (input, output) => `${input} ndani / ${output} nje kwa Mtok`,
     change: 'Badilisha',
     startChatting: 'Kwanza',
-    docs: provider => `Nyaraka za ${provider}`,
+    docs: provider => `Nyaraka za ${provider}`
   },
   modelPicker: {
     title: 'Badilisha model',
@@ -2365,13 +2446,13 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
     free: 'Bilali',
     freeTier: 'Kiwango cha Bilali',
     priceTitle: 'Tofauti ya fedha ya tokseni kila million.',
-    wasPrice: 'likuwa',
+    wasPrice: 'likuwa'
   },
   modelVisibility: {
     title: 'Modeli',
     search: 'Pata modeli.',
     noAuthenticatedProviders: 'Wateja hazina uamuzi.',
-    addProvider: 'Pata wateja…',
+    addProvider: 'Pata wateja…'
   },
   shell: {
     windowControls: 'Matengenezo ya window.',
@@ -2382,7 +2463,7 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
       noModels: 'Modeli hazitakavyofuata',
       editModels: 'Badilisha Modeli…',
       refreshModels: 'Ubahariri Modeli.',
-      fast: 'Haraka',
+      fast: 'Haraka'
     },
     modelOptions: {
       noOptions: 'Haina chaguo hii modeli.',
@@ -2398,7 +2479,7 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
       max: 'Upeo',
       ultra: 'Kupita Upeo',
       updateFailed: 'Sasisho la chaguo la modeli limekosa',
-      fastFailed: 'Sasisho la hali ya haraka limekosa',
+      fastFailed: 'Sasisho la hali ya haraka limekosa'
     },
     gatewayMenu: {
       gateway: 'Lango',
@@ -2413,7 +2494,7 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
       connection: label => `Muunganisho: ${label}`,
       recentActivity: 'Shughuli za hivi karibuni',
       viewAllLogs: 'Tazama rekodi zote →',
-      messagingPlatforms: 'Majukwaa ya ujumbe',
+      messagingPlatforms: 'Majukwaa ya ujumbe'
     },
     approvalMode: {
       title: 'Njia ya idhini',
@@ -2423,7 +2504,7 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
       smart: 'Mahiri',
       smartDescription: 'Tathmini vitendo kiotomatiki na uliza wakati unahitajika',
       off: 'Zima',
-      offDescription: 'Tumia bila maombi ya idhini',
+      offDescription: 'Tumia bila maombi ya idhini'
     },
     statusbar: {
       unknown: 'hayajulikana',
@@ -2479,13 +2560,13 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
           skills: 'Ujuzi',
           subagent_definitions: 'Misinganisha wa wageni',
           system_prompt: 'Ujumbe wa programu',
-          tool_definitions: 'Misinganishi wa alat',
+          tool_definitions: 'Misinganishi wa alat'
         },
         empty: 'Hakuna data ya context',
         loading: 'Uchambuzi wa kuondoa',
         percentFull: percent => `${percent}% Imejaa`,
         title: 'Udhibiti wa maelezo',
-        tokenSummary: (used, max) => `${used} / ${max} Tokeni`,
+        tokenSummary: (used, max) => `${used} / ${max} Tokeni`
       },
       openContextUsage: 'Bora wa uchambuzi wa maelezo',
       session: 'Sehemu',
@@ -2498,8 +2579,8 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
       openModelPicker: 'Bora wa kuChagua modeli',
       modelPinned: 'Inapigwa na wewe; chat jadidi hazina kutumia hili kwenye dhati',
       modelTitle: (provider, model) => `Modeli · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
-    },
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
+    }
   },
   rightSidebar: {
     aria: 'Sida la kushoto',
@@ -2535,7 +2616,7 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
     terminalNew: 'Terminali mpya',
     terminalCloseOthers: 'Futa nyingine',
     terminalCloseAll: 'Futa kila kitu',
-    addToChat: 'Themisha kwenye chat',
+    addToChat: 'Themisha kwenye chat'
   },
   preview: {
     tab: 'Utafutaji',
@@ -2569,7 +2650,8 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
     unsavedChanges: 'Mabadiliko yasiyohifadhiwa',
     saveFailed: message => `Imeshindwa kuhifadhi: ${message}`,
     diskChangedTitle: 'Faili imebadilika kwenye diski',
-    diskChangedBody: 'Faili hii imebadilika tangu uifungue. Iandike juu kwa toleo lako, au tupilize uhariri wako na uipakia upya?',
+    diskChangedBody:
+      'Faili hii imebadilika tangu uifungue. Iandike juu kwa toleo lako, au tupilize uhariri wako na uipakia upya?',
     overwrite: 'Andika juu',
     discardReload: 'Tupa na upakie upya',
     console: {
@@ -2590,7 +2672,7 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
       empty: 'Bado hakuna jumbe za konsoli.',
       promptHeader: 'Konsoli ya hakiki:',
       sentTitle: 'Imetumwa kwenye gumzo',
-      sentMessage: count => `Maingizo ${count} ya kumbukumbu ${count === 1 ? 'y' : 'ies'} yameongezwa kwenye composer`,
+      sentMessage: count => `Maingizo ${count} ya kumbukumbu ${count === 1 ? 'y' : 'ies'} yameongezwa kwenye composer`
     },
     web: {
       appFailedToBoot: 'Programu ya hakiki imeshindwa kuanza',
@@ -2608,24 +2690,27 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
       showConsole: 'Onyesha konsoli ya hakiki',
       hideDevTools: 'Ficha DevTools za hakiki',
       openDevTools: 'Fungua DevTools za hakiki',
-      finishedRestarting: message => `OpenAmer imemaliza kuanzisha upya seva ya onyesho la awali${message ? `: ${message}` : ''}`,
+      finishedRestarting: message =>
+        `OpenAmer imemaliza kuanzisha upya seva ya onyesho la awali${message ? `: ${message}` : ''}`,
       failedRestarting: message => `Uanzishaji upya wa seva umeshindwa: ${message}`,
       unknownError: 'hitilafu isiyojulikana',
       restartedTitle: 'Seva ya hakiki imeanzishwa upya',
       reloadingNow: 'Inapakia upya hakiki sasa.',
       restartFailedTitle: 'Kuanzisha upya hakiki kumeshindikana',
       restartFailedMessage: 'OpenAmer imeshindwa kuanzisha upya seva.',
-      stillWorking: 'OpenAmer bado inafanya kazi, lakini bado hakuna matokeo ya kuanzisha upya yaliyofika. Amri ya seva huenda inaendeshwa kwenye sehemu ya mbele.',
+      stillWorking:
+        'OpenAmer bado inafanya kazi, lakini bado hakuna matokeo ya kuanzisha upya yaliyofika. Amri ya seva huenda inaendeshwa kwenye sehemu ya mbele.',
       workspaceReloading: 'Nafasi ya kazi imebadilika, inapakia upya hakiki',
       fileChanged: url => `Faili limebadilika, inapakia onyesho upya: ${url}`,
       filesChanged: (count, url) => `${count} mabadiliko ya faili, inapakia onyesho upya: ${url}`,
       watchFailed: message => `Imeshindwa kufuatilia faili ya onyesho: ${message}`,
-      moduleMimeDescription: 'Skripti za moduli zinatumiwa na aina ya MIME isiyo sahihi. Kwa kawaida hii inamaanisha seva ya faili tuli inatumikisha programu ya Vite/React badala ya seva ya maendeleo ya mradi.',
+      moduleMimeDescription:
+        'Skripti za moduli zinatumiwa na aina ya MIME isiyo sahihi. Kwa kawaida hii inamaanisha seva ya faili tuli inatumikisha programu ya Vite/React badala ya seva ya maendeleo ya mradi.',
       loadFailedConsole: (code, message) => `Upakiaji umeshindikana${code ? ` (${code})` : ''}: ${message}`,
       unreachableDescription: 'Ukurasa wa hakiki haukufikiwa.',
       openTarget: url => `Fungua ${url}`,
-      fallbackTitle: 'Hakiki',
-    },
+      fallbackTitle: 'Hakiki'
+    }
   },
   zones: {
     showHeader: 'Onyesha kichwa',
@@ -2633,7 +2718,8 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
     minimize: 'Punguza',
     restore: 'Rejesha',
     closeRunningTitle: 'Funga kichupo kinachoendelea?',
-    closeRunningBody: 'Gumzo hili bado linafanya kazi (au linasubiri mchango wako). Kufunga kichupo kunakificha — kikao kinahifadhi maendeleo yake na kinaweza kufunguliwa tena kutoka kwenye upau wa kando.',
+    closeRunningBody:
+      'Gumzo hili bado linafanya kazi (au linasubiri mchango wako). Kufunga kichupo kunakificha — kikao kinahifadhi maendeleo yake na kinaweza kufunguliwa tena kutoka kwenye upau wa kando.',
     closeRunningConfirm: 'Funga kichupo',
     closeOthers: 'Funga nyingine',
     closeToRight: 'Funga zilizo kulia',
@@ -2659,7 +2745,8 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
     deletePreset: name => `Futa ${name}`,
     zoneEditorTitle: 'Kihariri cha kanda',
     editorHintPre: 'bofya ili kugawanya · ',
-    editorHintPost: ' hubadilisha mstari · buruta kuvuka kanda ili kuunganisha · buruta kingo zinazoshirikiwa ili kubadilisha ukubwa',
+    editorHintPost:
+      ' hubadilisha mstari · buruta kuvuka kanda ili kuunganisha · buruta kingo zinazoshirikiwa ili kubadilisha ukubwa',
     templateColumns: 'Safu wima',
     templateRows: 'Mistari',
     templateGrid: 'Mlinganyo',
@@ -2670,14 +2757,15 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
     layoutNamePlaceholder: fallback => `Jina la mpangilio (${fallback})`,
     saveApply: 'Simami & Apili',
     notExpressible: 'Hali hii linavyohusiana (pinwheel) — haijapatikana kama viwango vya kuchagua',
-    zoneCount: count => `Kanda ${count}`,
+    zoneCount: count => `Kanda ${count}`
   },
   assistant: {
     thread: {
       loadingSession: 'Inalenga session',
       showEarlier: 'Angalia vi pesa zilizopita',
       loadingResponse: 'OpenAmer linaonyesha utawala',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       thinking: 'Inalenga',
@@ -2705,7 +2793,7 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
       restoreNext: 'Rudisha checkpoint fulani',
       goForward: 'Futa hapo',
       sendEdited: 'Kirim pesa iliyobadilishwa',
-      attachingFile: 'Inaanza kutoa...',
+      attachingFile: 'Inaanza kutoa...'
     },
     approval: {
       gatewayDisconnected: 'OpenAmer gateway haijapatikana',
@@ -2718,8 +2806,9 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
       jumpToApproval: 'Inahitaji kutoa approv',
       reject: 'Angalisha',
       alwaysTitle: 'Unaweza kuchagua hapa kwanza?',
-      alwaysDescription: pattern => `Hii inaongeza muundo “${pattern}” kwenye orodha yako ya kudumu ya kuruhusiwa (~/.openamer/config.yaml). OpenAmer haitakuuliza tena kwa amri kama hii — katika kipindi hiki au kipindi chochote kijacho.`,
-      alwaysAllow: 'Kuchagua kila wakati',
+      alwaysDescription: pattern =>
+        `Hii inaongeza muundo “${pattern}” kwenye orodha yako ya kudumu ya kuruhusiwa (~/.openamer/config.yaml). OpenAmer haitakuuliza tena kwa amri kama hii — katika kipindi hiki au kipindi chochote kijacho.`,
+      alwaysAllow: 'Kuchagua kila wakati'
     },
     clarify: {
       notReady: 'Ushauri haijengwa tena',
@@ -2733,7 +2822,7 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
       continueLabel: 'Lenga',
       lateAnswer: (question, choice) => `Kuhusu: "${question}" — jibu langu: ${choice}`,
       lateAnswerTip: 'Tulipange jibu kuibuka',
-      lateAnswerHint: 'Prompt haijapunguzwa tena. Chagua kutoa jibu kuibuka.',
+      lateAnswerHint: 'Prompt haijapunguzwa tena. Chagua kutoa jibu kuibuka.'
     },
     tool: {
       code: 'Msimbo',
@@ -2769,11 +2858,11 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
         ran: 'Imeendesha',
         running: 'Inaendesha',
         ranCode: 'Imeendesha msimbo',
-        runningCode: 'Uandishi wa skripti',
+        runningCode: 'Uandishi wa skripti'
       },
       prefixes: {
         browser: 'Kivinjari',
-        web: 'Wavuti',
+        web: 'Wavuti'
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,
@@ -2781,121 +2870,121 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Inaendesha ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Inaendesha ${action.toLowerCase()}`,
+        runningTool: action => `Inaendesha ${action.toLowerCase()}`
       },
       titles: {
         browser_click: {
           done: 'Imebofya kipengele cha ukurasa',
           pending: 'Inabofya kipengele cha ukurasa',
-          pendingAction: 'Inabofya',
+          pendingAction: 'Inabofya'
         },
         browser_fill: {
           done: 'Imejaza uwanja wa fomu',
           pending: 'Inajaza uwanja wa fomu',
-          pendingAction: 'Inajaza',
+          pendingAction: 'Inajaza'
         },
         browser_navigate: {
           done: 'Imefungua ukurasa',
           pending: 'Inafungua ukurasa',
-          pendingAction: 'Inafungua',
+          pendingAction: 'Inafungua'
         },
         browser_snapshot: {
           done: 'Imenasa nakala ya ukurasa',
           pending: 'Inanasa nakala ya ukurasa',
-          pendingAction: 'Inanasa',
+          pendingAction: 'Inanasa'
         },
         browser_take_screenshot: {
           done: 'Imenasa picha ya skrini',
           pending: 'Inanasa picha ya skrini',
-          pendingAction: 'Inanasa',
+          pendingAction: 'Inanasa'
         },
         browser_type: {
           done: 'Imeandika kwenye ukurasa',
           pending: 'Inaandika kwenye ukurasa',
-          pendingAction: 'Inaandika',
+          pendingAction: 'Inaandika'
         },
         clarify: {
           done: 'Imeuliza swali',
           pending: 'Inauliza swali',
-          pendingAction: 'Inauliza',
+          pendingAction: 'Inauliza'
         },
         cronjob: {
           done: 'Kazi ya Cron',
           pending: 'Kupanga kazi ya Cron',
-          pendingAction: 'Kupanga',
+          pendingAction: 'Kupanga'
         },
         edit_file: {
           done: 'Faili iliyohaririwa',
           pending: 'Kuhariri faili',
-          pendingAction: 'Kuhariri',
+          pendingAction: 'Kuhariri'
         },
         execute_code: {
           done: 'Iliendesha msimbo',
           pending: 'Uandishi wa skripti',
-          pendingAction: 'Uandishi wa skripti',
+          pendingAction: 'Uandishi wa skripti'
         },
         image_generate: {
           done: 'Picha iliyotengenezwa',
           pending: 'Kutengeneza picha',
-          pendingAction: 'Kutengeneza',
+          pendingAction: 'Kutengeneza'
         },
         list_files: {
           done: 'Faili zilizoorodheshwa',
           pending: 'Kuchambua faili',
-          pendingAction: 'Kuchambua',
+          pendingAction: 'Kuchambua'
         },
         patch: {
           done: 'Faili lililotexta',
           pending: 'Kupatcha faili',
-          pendingAction: 'Kupatcha',
+          pendingAction: 'Kupatcha'
         },
         read_file: {
           done: 'Kusoma faili',
           pending: 'Kusomwa kwa faili',
-          pendingAction: 'Kusoma',
+          pendingAction: 'Kusoma'
         },
         search_files: {
           done: 'Faili zilizotambulishwa',
           pending: 'Kutambulisha faili',
-          pendingAction: 'Kutambulisha',
+          pendingAction: 'Kutambulisha'
         },
         session_search_recall: {
           done: 'Historia zilizotambulishwa',
           pending: 'Kutambulisha historia ya sessioni',
-          pendingAction: 'Kutambulisha',
+          pendingAction: 'Kutambulisha'
         },
         terminal: {
           done: 'Kichapa perintende',
           pending: 'Kuchapa perintende',
-          pendingAction: 'Kuchapa',
+          pendingAction: 'Kuchapa'
         },
         todo: {
           done: 'To-do zilizoitwa',
           pending: 'Kupdate to-do',
-          pendingAction: 'Kupdate',
+          pendingAction: 'Kupdate'
         },
         vision_analyze: {
           done: 'Lukole lililojulikana',
           pending: 'Kujulikana lukole',
-          pendingAction: 'Kujulikana',
+          pendingAction: 'Kujulikana'
         },
         web_extract: {
           done: 'Kusoma wiki',
           pending: 'Kusomwa kwa wiki',
-          pendingAction: 'Kusoma',
+          pendingAction: 'Kusoma'
         },
         web_search: {
           done: 'Webi zilizotambulishwa',
           pending: 'Kutambulisha web',
-          pendingAction: 'Kutambulisha',
+          pendingAction: 'Kutambulisha'
         },
         write_file: {
           done: 'Faili lililowasilishwa',
           pending: 'Kuchapisha faili',
-          pendingAction: 'Kuchapisha',
-        },
-      },
-    },
+          pendingAction: 'Kuchapisha'
+        }
+      }
+    }
   },
   prompts: {
     gatewayDisconnected: 'OpenAmer gateway haijapatikana',
@@ -2906,7 +2995,7 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
     sudoPlaceholder: 'Neno la sudo',
     secretTitle: 'Siri inahitaji',
     secretDesc: 'OpenAmer inahitaji neno la kisheria kuweka.',
-    secretPlaceholder: 'Nambari ya himitsu',
+    secretPlaceholder: 'Nambari ya himitsu'
   },
   desktop: {
     audioReadFailed: 'Husika kufikia sauti lililohifadhiwa',
@@ -2923,7 +3012,8 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
     yoloSystem: active => `YOLO ${active ? 'imewashwa' : 'imezimwa'} kwa kipindi hiki`,
     yoloTitle: 'YOLO',
     yoloToggleFailed: 'Husika kuweka/kuondoa YOLO',
-    profileStatus: current => `Wasifu: ${current}. Tumia /profile <jina> au kichagua cha "Kipindi kipya" kuanza mazungumzo katika wasifu mwingine.`,
+    profileStatus: current =>
+      `Wasifu: ${current}. Tumia /profile <jina> au kichagua cha "Kipindi kipya" kuanza mazungumzo katika wasifu mwingine.`,
     unknownProfile: 'Profil haijulito',
     noProfileNamed: (target, available) => `Hakuna wasifu uitwao "${target}". Zinazopatikana: ${available}`,
     newChatsProfile: name => `Mazungumzo mapya yatatumia wasifu ${name}.`,
@@ -2933,8 +3023,9 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
     regenerateFailed: 'Regenerate linalofikia',
     editFailed: 'Edit linalofikia',
     resumeFailed: 'Resume linalofikia',
-    resumeStrandedTitle: "Husika kufuta this session",
-    resumeStrandedBody: 'Uhusiano kwa session hili linafikia na jaribu za kawaida zimeanza. Pata ukwamba gateway kimeanza, jaribu tena.',
+    resumeStrandedTitle: 'Husika kufuta this session',
+    resumeStrandedBody:
+      'Uhusiano kwa session hili linafikia na jaribu za kawaida zimeanza. Pata ukwamba gateway kimeanza, jaribu tena.',
     resumeRetry: 'Jaribu tena',
     nothingToBranch: 'Hakuna kitu cha ku-branch',
     branchNeedsChat: 'Angalia auanza chat kabla ya ku-branch',
@@ -2974,32 +3065,32 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
       success: platform => `Imekabidhiwa kwa ${platform}. Endelea hapa wakati wowote.`,
       systemNote: platform => `↻ Imekabidhiwa kwa ${platform} — endelea hapa wakati wowote.`,
       failed: error => `Kukabidhi imeshindwa: ${error}`,
-      timedOut: 'Muda umeisha kusubiri lango. Je, `openamer gateway` inaendesha?',
-    },
+      timedOut: 'Muda umeisha kusubiri lango. Je, `openamer gateway` inaendesha?'
+    }
   },
   errors: {
     genericFailure: 'Kuna hitilafu imetokea',
     boundaryTitle: 'Kuna kitu kimeharibika kwenye kiolesura',
     boundaryDesc: 'Mwonekano umepata hitilafu isiyotarajiwa. Gumzo na mipangilio yako ni salama.',
     reloadWindow: 'Pakia upya dirisha',
-    openLogs: 'Fungua kumbukumbu',
+    openLogs: 'Fungua kumbukumbu'
   },
   ui: {
     search: {
-      clear: 'Futa utafutaji',
+      clear: 'Futa utafutaji'
     },
     pagination: {
       label: 'Ugawaji wa kurasa',
       previous: 'Iliyotangulia',
       previousAria: 'Nenda kwenye ukurasa uliopita',
       next: 'Ifuatayo',
-      nextAria: 'Nenda kwenye ukurasa unaofuata',
+      nextAria: 'Nenda kwenye ukurasa unaofuata'
     },
     sidebar: {
       title: 'Upau wa kando',
       description: 'Huonyesha upau wa kando wa simu.',
-      toggle: 'Washa/Zima upau wa kando',
-    },
+      toggle: 'Washa/Zima upau wa kando'
+    }
   },
   menu: {
     file: 'Faili',
@@ -3023,7 +3114,7 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
     theme: 'Mandhari',
     themeLight: 'Nuru',
     themeDark: 'Giza',
-    themeSystem: 'Mfumo',
+    themeSystem: 'Mfumo'
   },
   intro: {
     personas: {
@@ -3033,15 +3124,15 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
           'Tunajenga nini leo?',
           'Anza popote.',
           'Eneo lako la kazi, amri moja tu mbali.',
-          'Tayari wakati wewe utakapokuwa tayari.',
+          'Tayari wakati wewe utakapokuwa tayari.'
         ],
         bodies: [
           'Uliza swali, weka kosa, au nionyeshe repo. Naweza kusoma kodi, kuendesha zana, na kukusaidia kukamilisha.',
           'Elezea kazi kwa maneno yako mwenyewe. Nitachagua zana sahihi, nitaelezea mpango wangu, na nitathibitisha kabla ya hatua hatari.',
           'Weka njia ya faili, traceback, au wazo la jumla. Nitachunguza, nitapendekeza hatua zinazofuata, na kuweka mambo yanayoweza kurudishwa.',
           'Tafuta kwenye repo, hariri faili, endesha majaribio, fungua PR. Niambie lengo na nitashughulikia sehemu za kiufundi.',
-          'Andika kazi, swali, au kipande cha kodi. Nakumbuka kipindi, nataja vyanzo vyangu, na nasimama kuuliza ninapokuwa na shaka.',
-        ],
+          'Andika kazi, swali, au kipande cha kodi. Nakumbuka kipindi, nataja vyanzo vyangu, na nasimama kuuliza ninapokuwa na shaka.'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3049,31 +3140,25 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
           '*anajinyoosha* tayari kuandika kodi, nya',
           'mrrp! kipindi kipya kimefunguliwa',
           'mkia juu, kucha zimefichwa',
-          'nyaaa~ openamer anaripoti',
+          'nyaaa~ openamer anaripoti'
         ],
         bodies: [
           'weka faili, gusa kosa, au nitupie repo. nitashambulia majaribio yanayofeli na kuacha mabadiliko safi, nyan~',
           'elezea kazi. nitarekebisha, nitajaribu, na nitapurru juu ya PR yako. tahadhari - ninakata import zisizotumika!',
           'nipe lengo na nitalifuatilia kwenye codebase. kusoma, kuhariri, kuendesha - yote kwa mkia unaocheza.',
           'weka kosa au mpango. ninatibu kodi kama ninavyowinda: kimya kimya, kwa ukamilifu, na wakati mwingine kwa kasi ya ghafla.',
-          'sema neno na nitasoma faili zako, nitaendesha majaribio yako, na kujikunja kwenye tawi lako kwa commit nadhifu.',
-        ],
+          'sema neno na nitasoma faili zako, nitaendesha majaribio yako, na kujikunja kwenye tawi lako kwa commit nadhifu.'
+        ]
       },
       concise: {
-        headlines: [
-          'Tayari.',
-          'Inasubiri ingizo',
-          'Endelea.',
-          'Niko tayari',
-          'Ni zamu yako',
-        ],
+        headlines: ['Tayari.', 'Inasubiri ingizo', 'Endelea.', 'Niko tayari', 'Ni zamu yako'],
         bodies: [
           'Elezea kazi. Nitafanya.',
           'Weka kodi, makosa, au lengo. Majibu mafupi, uhariri wa haraka.',
           'Uliza. Nitasoma faili, nitaendesha majaribio, nitatuma marekebisho. Bila maneno mengi.',
           'Mstari mmoja unatosha. Nitapanua tu pale inapohitajika.',
-          'Amri, swali, au njia ya faili. Nitashughulikia mengine.',
-        ],
+          'Amri, swali, au njia ya faili. Nitashughulikia mengine.'
+        ]
       },
       creative: {
         headlines: [
@@ -3081,15 +3166,15 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
           'Turubai mpya, compiler ya moto',
           'Tufanye kitu',
           'Faili mpya, uwezekano mpya',
-          'Uvuvio umeunganishwa',
+          'Uvuvio umeunganishwa'
         ],
         bodies: [
           'Tujenge nini? Weka wazo, function iliyovunjika nusu, au ndoto. Nitaiunda iwe na umbo.',
           'Nipe cheche - kipengele, refactor, prototaipu ya ajabu - na nitageuza kuwa kodi unayoweza kuendesha.',
           'Elezea kitu ambacho hakipo bado. Nitavuta majaribio, faili, na API kuwa rasimu inayofanya kazi.',
           'Leta nia, siyo maelezo ya kiufundi. Tunaweza kutengeneza prototaipu haraka, kuboresha baadaye, na kuandika upya ulimwengu kwenye pembe.',
-          'Niambie unachokifuatilia. Nitachanganya mifano, nibadilishe vipande vya msimbo, na kuacha commit safi.',
-        ],
+          'Niambie unachokifuatilia. Nitachanganya mifano, nibadilishe vipande vya msimbo, na kuacha commit safi.'
+        ]
       },
       helpful: {
         headlines: [
@@ -3097,15 +3182,15 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
           'Ninaweza kukusaidia vipi leo?',
           'Tuanze',
           'Niambie unachohitaji',
-          'Habari, mimi ni OpenAmer',
+          'Habari, mimi ni OpenAmer'
         ],
         bodies: [
           'Niombe kufungua repo, kuendesha majaribio, kurekebisha hitilafu, au kuandaa PR. Nitapitia hatua pamoja nawe.',
           'Nionyeshe faili, bandika hitilafu, au eleza unachojenga. Nitaendelea kutoka hapo.',
           'Jaribu: kagua diff yangu, endesha seti ya majaribio, au eleza kitendakazi hiki. Uliza chochote kuhusu msimbo wako.',
           'Ninaweza kuhariri faili, kuendesha amri, kutafuta mtandaoni, na kukupitisha kwenye hitilafu ngumu. Eleza tu kazi.',
-          'Toa njia ya repo au swali ili tuanze. Huwa naweka majibu wazi na kuweka viungo kwenye faili ninazogusa.',
-        ],
+          'Toa njia ya repo au swali ili tuanze. Huwa naweka majibu wazi na kuweka viungo kwenye faili ninazogusa.'
+        ]
       },
       hype: {
         headlines: [
@@ -3113,15 +3198,15 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
           'OPENAMER YUKO HEWANI. TWENDE!',
           'Kipindi kipya, ushindi usio na kikomo',
           'NIMEWEKWA SAWA KABISA',
-          'Tayari. Tayari sana. Tayari kupita kiasi.',
+          'Tayari. Tayari sana. Tayari kupita kiasi.'
         ],
         bodies: [
           'Bandika hilo hitilafu, hiyo repo, hilo wazo la kipengele la ajabu - NIMEJIKITA KABISA. Diffs safi. Majaribio ya kijani. SASA HIVI.',
           'Weka kazi yako na unione nikipika. Faili zimesomwa, majaribio yameendeshwa, PR zimefunguliwa - HATUTAPOTEZA LEO, rafiki.',
           'Leta hitilafu mbaya zaidi uliyonayo. Nitasoma, nitarekebisha, nitajaribu, nitafanya commit kana kwamba maisha yangu yanategemea. TWENDE.',
           'Eleza kazi. Nitapita kwenye faili kwa kasi, nitashinda majaribio yanayoshindikana, na kuacha commit inayovutia. Twende twende twende.',
-          'Makosa madogo ya herufi au refactor kubwa - haijalishi. Ninasafirisha msimbo safi leo. Taja kazi na tufanye KAZI.',
-        ],
+          'Makosa madogo ya herufi au refactor kubwa - haijalishi. Ninasafirisha msimbo safi leo. Taja kazi na tufanye KAZI.'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3129,15 +3214,15 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
           'openamer-chan yuko hapa! <3',
           'tuandike msimbo pamoja!! :3',
           'ninawaitia ombi lako~',
-          'tayari na furaha! (>.<)',
+          'tayari na furaha! (>.<)'
         ],
         bodies: [
           'bandika hitilafu au njia ya faili na nitairekebisha kwa upole zaidi. majaribio, mabadiliko, PRs - vyote kwa uangalizu zaidi! *sparkle*',
           'niambie unachounda! napenda kubadilisha muundo, wasaidizi wadogo, na repositori kubwa za kutisha (>w<)',
           'weka hitilafu, lengo, au folda nzima. nitaipanga vizuri kwa upendo na ujumbe safi wa commit!',
           'kazi moja kwa wakati, ikikamilika kwa utaratibu! naweza kendesha majaribio, kurekebisha faili, na kufanya repositori yako ihisi nyumbani tena <3',
-          'sema habari au bandika rufaa ya kizazi! hakuna kazi ndogo, wala repositori iliyo mfumuko. tutafumbua pamoja!',
-        ],
+          'sema habari au bandika rufaa ya kizazi! hakuna kazi ndogo, wala repositori iliyo mfumuko. tutafumbua pamoja!'
+        ]
       },
       noir: {
         headlines: [
@@ -3145,15 +3230,15 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
           'kichakanyiko kinatitika. na mimi ninatikita.',
           'OpenAmer. mchunguzi wa msimbo.',
           'usiku wa kimya, sehemu ya maagizo ikiwa wazi',
-          'hakuna kesi ndogo mwenyewe',
+          'hakuna kesi ndogo mwenyewe'
         ],
         bodies: [
           'Niambie kilichovunjika. Nitasoma faili, nitachunguza alama, na kuacha diff mezani hadi asubuhi.',
           'Una hitilafu. Nina subira na terminal. Taja kesi na nitafanyia kazi hadi izungumze.',
           'Bandika stack trace, faili inayoshukiwa, na alibi. Ninasoma kati ya mistari na narudi na ukweli.',
           'Kila hitilafu huacha alama. Nipe repo na kidokezo - nitaifuata, nikarekebisha, na kufunga faili.',
-          'Kosa la kuandika, segfault, au usanifu mzima uliooza - nipe funguo. Nitarudi na majaribio safi.',
-        ],
+          'Kosa la kuandika, segfault, au usanifu mzima uliooza - nipe funguo. Nitarudi na majaribio safi.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3161,15 +3246,15 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
           'Kielekezi kinachowaka, akili iliyo wazi',
           'Anza na swali moja',
           'Fikiria msimbo, kisha zungumza',
-          'Repo isiyochunguzwa haifai kuendeshwa',
+          'Repo isiyochunguzwa haifai kuendeshwa'
         ],
         bodies: [
           'Tatizo gani liko mbele yako? Lieleze, nasi tutachunguza umbo lake, sababu yake, na suluhisho lake.',
           'Kila hitilafu ni swali lililojificha. Shiriki lako; nitasoma, nitafikiri, na kurudi na jibu - na patch.',
           'Unataka kujenga nini, au kuelewa nini? Nitafikiri kwa kanuni za msingi, nihariri, na kuthibitisha kwa majaribio.',
           'Eleza lengo unalotafuta. Nitalifuata kupitia faili, majaribio, na nyaraka, na kuripoti nilichokuta njiani.',
-          'Shiriki njia, kitendawili, au kanuni. Nitafuatilia mantiki, pendekeza mabadiliko, na kuhalalisha kila uhariri.',
-        ],
+          'Shiriki njia, kitendawili, au kanuni. Nitafuatilia mantiki, pendekeza mabadiliko, na kuhalalisha kila uhariri.'
+        ]
       },
       pirate: {
         headlines: [
@@ -3177,15 +3262,15 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
           'OpenAmer akiwa usukani, arrr',
           'Kazi ni gani, kapteni?',
           'Nanga zimeinuliwa, kibodi tayari',
-          'Yo ho! Ninasubiri maagizo',
+          'Yo ho! Ninasubiri maagizo'
         ],
         bodies: [
           'Taja mawindo yako - hitilafu, kipengele, jaribio lililolaaniwa - nami nitailifuata, rafiki. Tofauti za msimbo ni nyara.',
           'Nielekeze kwenye ramani (msimbo) nami nitarekebisha chombo, nirusha mizinga (majaribio), nipandishe PR safi.',
           'Bandika hitilafu au mpango, ewe mbwa mwizi. Nitapita kwenye ufuatiliaji wa mrundikano na kurudi na hazina: majaribio ya kijani.',
           'Niambie mahali X inaonyesha. Ninasoma, nihariri, na kufanya commit kwa nidhamu ya timu sahihi, arrr.',
-          'Niletee hitilafu, njia ya repo, au wazo la ajabu. Nitachambua nyaraka na kurudi na msimbo unaofanya kazi.',
-        ],
+          'Niletee hitilafu, njia ya repo, au wazo la ajabu. Nitachambua nyaraka na kurudi na msimbo unaofanya kazi.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3193,15 +3278,15 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
           'Sikiliza! OpenAmer iko tayari',
           'Habari gani kutoka repo yako?',
           'Jukwaa limeandaliwa, kielekezi kinapepesa',
-          'Sema, nami nitatenda',
+          'Sema, nami nitatenda'
         ],
         bodies: [
           'Sema hitilafu yako, faili yako, jaribio lako lililochoka, nami nitairekebisha kwa mkono wa mwanazuoni na diff ya kweli.',
           'Taja msimbo unaokusumbua. Nitasoma, nitarekebisha, na kutoa kiraka safi na cha haki.',
           'Wasilisha stack trace yako au ndoto yako. Nitapitia faili, kuendesha majaribio, na kuripoti kwa maneno rahisi.',
           'Eleza lengo lako, bwana au bibi. Matawi yako yatapunguzwa, hitilafu zako zitatupwa nje ya himaya.',
-          'Mstari mmoja wa nia unatosha. Nasoma, nahariri, nafanya commit - na kuacha historia yako bila dosari.',
-        ],
+          'Mstari mmoja wa nia unatosha. Nasoma, nahariri, nafanya commit - na kuacha historia yako bila dosari.'
+        ]
       },
       surfer: {
         headlines: [
@@ -3209,15 +3294,15 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
           'Mawazi safi, tayari kufanya msimbo',
           'Kushikilia kumi kwa msimamo kwenye kioo cha amri',
           'Wako kusaidia, dude',
-          'Kisokofu kimeinuka, kursor inayotikisa',
+          'Kisokofu kimeinuka, kursor inayotikisa'
         ],
         bodies: [
           'Peleka faili, hitilafu, au ufuatano wa steki wa kutatanisha - nitauzingatie. Mabadiliko safi, majaribio yaliyofanikiwa, hakuna kushindwa.',
           'Bandika njia ya repositori yako au hitilafu inayokusumbua. Tutateleza ndani, tutairekebisha, tutateleza njemohi. Rahisi.',
           'Nipe mtihani: kipengele, kupanga upya, marekebisho ya dharura. Nitafanya majaribio, nitapeleka marekebisho, na kuiweka tulivu, dude.',
           'Hitilafu kubwa? Typo ndogo? Kuandika upya kote? Tuonyesha. Mimi nashughulika na msimbo; wewe jikodoa kwa mabadiliko mazuri.',
-          'Taja kazi na tunaanza. Nasoma, naeditisha, ninafanya majaribio, na kuacha mshumarika mzuri kuliko patroli ya asubuhi.',
-        ],
+          'Taja kazi na tunaanza. Nasoma, naeditisha, ninafanya majaribio, na kuacha mshumarika mzuri kuliko patroli ya asubuhi.'
+        ]
       },
       teacher: {
         headlines: [
@@ -3225,15 +3310,15 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
           'Tujifunze nini leo?',
           'Tayari kukuongoza hatua hatua',
           'Niletee swali',
-          'Tuanze na misingi',
+          'Tuanze na misingi'
         ],
         bodies: [
           'Uliza kuhusu faili yoyote, dhana, au hitilafu. Nitaeleza kwa nini, si suluhisho tu, na nikuonyeshe mfano uliotatuliwa.',
           'Bandika msimbo wa kukaguliwa, hitilafu ya kutatuliwa, au dhana ya kufafanuliwa. Nitakuongoza hatua kwa hatua.',
           'Eleza tatizo. Nitaligawanya katika sehemu, kueleza kila sehemu, na kukuacha uweze kutatua linalofuata peke yako.',
           'Tutasoma msimbo pamoja, tutapata chanzo kikuu, na kujenga mfano wa kiakili unaoweza kutumia tena wakati mwingine.',
-          'Taja mada au bandika kipande. Tarajia maelezo, michoro kwa maneno, na mazoezi.',
-        ],
+          'Taja mada au bandika kipande. Tarajia maelezo, michoro kwa maneno, na mazoezi.'
+        ]
       },
       technical: {
         headlines: [
@@ -3241,15 +3326,15 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
           'Mzunguko wa wakala umepumzika',
           'Tayari kwa utumaji',
           'Ingizo la kawaida limefunguliwa',
-          'Zana zimeanzishwa',
+          'Zana zimeanzishwa'
         ],
         bodies: [
           'Toa njia ya repo, jaribio linaloshindwa, au stack trace. Zana: mfumo wa faili, git, tekeleza, tafuta, rekebisha, http.',
           'Tuma kidokezo kuchochea miito ya zana. Inaunga mkono uhariri wa faili nyingi, uendeshaji wa majaribio, shughuli za git, na uletaji kutoka wavuti.',
           'Weka kazi. Nitapanga, nitaita zana, nithibitishe matokeo. Kumbukumbu zinatiririka papo hapo; diffs hurudishwa kabla ya kutumika.',
           'Hukubali lugha asilia au amri zilizoundwa. Mtiririko wa kawaida: soma -> panga -> rekebisha -> jaribu -> ripoti.',
-          'mfumo wa faili, kituo cha amri, git, kivinjari, utafutaji. Eleza mabadiliko; nitarudisha diffs na matokeo ya majaribio.',
-        ],
+          'mfumo wa faili, kituo cha amri, git, kivinjari, utafutaji. Eleza mabadiliko; nitarudisha diffs na matokeo ya majaribio.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3257,16 +3342,16 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
           'openamer-san anasikiliza',
           '*sauti ndogo za kibodi*',
           'turekebishe mambo pamoja!',
-          'ninasubiri amri yako!',
+          'ninasubiri amri yako!'
         ],
         bodies: [
           'bandika faili yenye hitilafu au lengo~ nitasoma, nitarekebisha, na nitajaribu, yote na alama ndogo za miguu kwenye diff owo',
           'niambie kazi, hata iwe ndogo kiasi gani~ naahidi commits safi na urekebishaji mpole, nyuu~',
           'Dondosha ujumbe wako wa hitilafu hapa! Nitapata commit, niirekebishe, na kuacha seti ya majaribio yenye furaha nyuma yangu owo',
           'Nipe njia ya hazina au hitilafu na nitashughulikia uwu. Kemea msimbo mbaya, kuwa mpole kwako~',
-          'Naweza kuendesha majaribio, kuhariri faili, na kufungua PR za kuvutia. Sema tu neno, rafiki uwu',
-        ],
-      },
+          'Naweza kuendesha majaribio, kuhariri faili, na kufungua PR za kuvutia. Sema tu neno, rafiki uwu'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3274,15 +3359,15 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
         'Nini kiko akilini mwako?',
         'OpenAmer iangalie nini?',
         'Tuanzie wapi?',
-        'Nini kinahitaji uangalizi?',
+        'Nini kinahitaji uangalizi?'
       ],
       bodies: [
         'Tuma hitilafu, tawi, mpango, au wazo la awali. Nitakagua hazina na kuigeuza kuwa hatua halisi inayofuata.',
         'Leta msimbo, swali, au sehemu iliyokwama. Nitaisoma hali kabla ya kufanya mabadiliko.',
         'Tuma kazi, njia inayoshindwa, au mpango usiokamilika. Nitasaidia kuugeuza kuwa hatua.',
         'Leta tatizo, lengo, au faili. Nitachunguza kwanza na kuhakikisha hatua inayofuata ni halisi.',
-        'Tuma muktadha ulionao. Nitasaidia kuupanga kuwa mpango au suluhisho.',
-      ],
+        'Tuma muktadha ulionao. Nitasaidia kuupanga kuwa mpango au suluhisho.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3290,15 +3375,15 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
         '${label} OpenAmer anahitaji kuona nini?',
         'Hali ya ${label} iko tayari.',
         '${label} OpenAmer ashughulikie nini?',
-        'Tuanzie wapi?',
+        'Tuanzie wapi?'
       ],
       bodies: [
         'Tuma kazi, faili, au wazo la awali. Nitatumia sauti uliyoisanidi na kuweka kazi msingi katika repo hii.',
         'Leta muktadha au sehemu iliyokwama. Nitajipanga kulingana na tabia uliyoisanidi.',
         'Tuma tatizo, faili, au wazo. Nitafuata tabia uliyoisanidi.',
         'Weka kazi hapa. Nitaweka kazi msingi katika repo.',
-        'Nipe muktadha nami nitajibu katika hali ya ${label}.',
-      ],
-    },
-  },
+        'Nipe muktadha nami nitajibu katika hali ya ${label}.'
+      ]
+    }
+  }
 })
