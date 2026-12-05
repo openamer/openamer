@@ -84,7 +84,7 @@ export const sc = defineLocale({
       'view.showFiles': 'Mustrare su navegadore de ficheros',
       'composer.help': 'Ajuda rapida',
       'composer.history': 'Ciclare finestra emergent / istoria',
-      'composer.cancel': 'Tancare finestra emergent · cancelare l\'esecuzione',
+      'composer.cancel': "Tancare finestra emergent · cancelare l'esecuzione"
     },
     title: 'Atzocos de tastiera',
     subtitle: open => `Clicka un atzoco pro rebindare · ${open} torrat a ispalla custu paneli.`,
@@ -100,34 +100,37 @@ export const sc = defineLocale({
       profiles: 'Perfis',
       session: 'Sessione',
       navigation: 'Navegatzione',
-      view: 'Bista',
-    },
+      view: 'Bista'
+    }
   },
   settings: {
     appearance: {
       pet: {
-        intro: 'Adotta un mascote animadu de petdex chi fluttuat subra a s\'app e reagis a sas aziones de OpenAmer — curreret mentre sos strumenti s\'esecutan, festeggiat quandu succeeds, e si arrabbia in casu d\'errore.',
-        restartHint: 'S\'animale depet fàre un riavviu rapidu — s\'app in esecutione est partita prima de chi custu funziunalidad si fesset addita. Serra OpenAmer, rialrutralu, e torra a issu.',
+        intro:
+          "Adotta un mascote animadu de petdex chi fluttuat subra a s'app e reagis a sas aziones de OpenAmer — curreret mentre sos strumenti s'esecutan, festeggiat quandu succeeds, e si arrabbia in casu d'errore.",
+        restartHint:
+          "S'animale depet fàre un riavviu rapidu — s'app in esecutione est partita prima de chi custu funziunalidad si fesset addita. Serra OpenAmer, rialrutralu, e torra a issu.",
         on: 'Attivatu',
         off: 'Disactivatu',
         scaleTitle: 'Dimensione',
         scaleDesc: 'Ridimensiona su mascote fluttuante. Si apliche a totu istantaneamente.',
         roamTitle: 'Vagà',
-        roamDesc: 'Fà cum\' custu animal vaguet da peru sa finestra in su soli.',
+        roamDesc: "Fà cum' custu animal vaguet da peru sa finestra in su soli.",
         chooseTitle: 'Sceghe un animal',
         chooseDesc: 'Sceghene unuInstallat, si dipendet, e activate.',
         searchPlaceholder: 'Busca animales…',
-        unreachable: 'No s\'est poghutu reached a sas galerias de petdex. Controlla sa connessione e rialrutra esta pagina.',
+        unreachable:
+          "No s'est poghutu reached a sas galerias de petdex. Controlla sa connessione e rialrutra esta pagina.",
         installedTag: 'Installadu',
         generatedTag: 'Generadu',
-        deleteBody: 'Custu eliminat permanently s\'animal — no si podet reinstallare.',
+        deleteBody: "Custu eliminat permanently s'animal — no si podet reinstallare.",
         deleteConfirm: 'Eliminà',
-        renameTitle: 'Rinomina s\'animal',
-        renamePlaceholder: 'Dae un nomen a s\'animal',
+        renameTitle: "Rinomina s'animal",
+        renamePlaceholder: "Dae un nomen a s'animal",
         renameSave: 'Salva',
         noneAvailable: 'Non hay@No animals available to turn on right now.',
-        turnOnFailed: 'No si est podutu activate s\'animal.',
-        turnOffFailed: 'No si est podutu deactivate s\'animal.',
+        turnOnFailed: "No si est podutu activate s'animal.",
+        turnOffFailed: "No si est podutu deactivate s'animal.",
         title: 'Animale',
         noMatch: query => `Nessunu animale corraspundet a "${query}".`,
         countCapped: (cap, total) => `Mustrat ${cap} de ${total} — scrivi pro restrengere.`,
@@ -140,22 +143,26 @@ export const sc = defineLocale({
         adoptFailed: slug => `No podiat adoptare ${slug}`,
         uninstallFailed: slug => `No podiat desinstalla ${slug}`,
         renameFailed: slug => `No podiat rennomina ${slug}`,
-        exportFailed: slug => `No podiat esportare ${slug}`,
+        exportFailed: slug => `No podiat esportare ${slug}`
       },
       title: 'Aspettu',
-      intro: 'Custu sunt preferentzas de bista solu po su desktop. Su modu controllat sa luminosidade; su tema controllat sa paleta de accenti e su stile de sa superfìcie de sa conversatzione.',
+      intro:
+        'Custu sunt preferentzas de bista solu po su desktop. Su modu controllat sa luminosidade; su tema controllat sa paleta de accenti e su stile de sa superfìcie de sa conversatzione.',
       colorMode: 'Modu de Colore',
       colorModeDesc: 'Scegli un modu fixu o lassa OpenAmer seguire sa configuratzione de su to sistema.',
       toolViewTitle: 'Bista de Chiamada de Istrumentu',
-      toolViewDesc: 'Su prodotu ascundet su payload greu de su strumentu; su modu tecnicu mustrat s\'input/output completu.',
+      toolViewDesc:
+        "Su prodotu ascundet su payload greu de su strumentu; su modu tecnicu mustrat s'input/output completu.",
       uiScaleTitle: 'Scala UI',
-      uiScaleDesc: (percent: number) => `Scala su testu e sos controllos in totu s'applicatzione. Cmd/Ctrl cun +, - e 0 funtzionat puru. Attuale: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `Scala su testu e sos controllos in totu s'applicatzione. Cmd/Ctrl cun +, - e 0 funtzionat puru. Attuale: ${percent}%.`,
       translucencyTitle: 'Translucentza de sa Finestra',
       translucencyDesc: 'Bidi to desktop traversu tota sa finestra. Disponibile solu in macOS e Windows.',
       backdropTitle: 'Sfundu de sa Conversatzione',
-      backdropDesc: 'S\'imagine de sa statua debile darrere sa conversatzione.',
+      backdropDesc: "S'imagine de sa statua debile darrere sa conversatzione.",
       embedsTitle: 'Incorporatziones Inline',
-      embedsDesc: 'Sas previsualizaziones riccas carrant da sitos de terce partes (YouTube, X, …). \'Chere\' mustrat un placeholder finas a ke non permetti cadunu; \'Semper\' carrat automaticament; \'Desactivadu\' mantes sos linkos planos.',
+      embedsDesc:
+        "Sas previsualizaziones riccas carrant da sitos de terce partes (YouTube, X, …). 'Chere' mustrat un placeholder finas a ke non permetti cadunu; 'Semper' carrat automaticament; 'Desactivadu' mantes sos linkos planos.",
       embedsAsk: 'Chere',
       embedsAlways: 'Semper',
       embedsOff: 'Desactivadu',
@@ -168,14 +175,15 @@ export const sc = defineLocale({
       themeDesc: 'Solu palettas desktop. Su modu selzionatat est aplicadu in supra.',
       themeProfileNote: profile => `Arregistradu pro su profilu ${profile} — ognunu profilu mantein su tema soa.`,
       installTitle: 'Installa dae VS Code',
-      installDesc: 'Incollai un id de estensione de su Marketplace (e.g. dracula-theme.theme-dracula) pro convertire su tema de coloris in una paletta desktop.',
+      installDesc:
+        'Incollai un id de estensione de su Marketplace (e.g. dracula-theme.theme-dracula) pro convertire su tema de coloris in una paletta desktop.',
       installPlaceholder: 'editore.estensione',
       installButton: 'Installa',
       installing: 'Instalende…',
       installError: 'No podiat installare issu tema.',
       installed: name => `Installadu “${name}”.`,
       removeTheme: 'Elimina tema',
-      importedBadge: 'Importadu',
+      importedBadge: 'Importadu'
     },
     about: {
       versionUnavailable: 'Versione non disponibile',
@@ -187,26 +195,29 @@ export const sc = defineLocale({
       releaseNotes: 'Notes de publicazione',
       onLatest: 'Uses sa versione più recente.',
       installing: 'Un atzializament si est installandu immo.',
-      cantUpdate: 'Custu build no si podet atzializare da solu in s\'app.',
-      cantReach: 'No s\'est poghutu reached a su server de atzializament.',
+      cantUpdate: "Custu build no si podet atzializare da solu in s'app.",
+      cantReach: "No s'est poghutu reached a su server de atzializament.",
       tapCheck: 'Toca "Controlla immo" pro cercare atzializament.',
       justNowSuffix: '· immo',
       automaticUpdates: 'Atzializament automaticu',
-      automaticUpdatesDesc: 'OpenAmer controlla automaticamente sa presenza d\'atzializament in secondu piana e ti avisa cando unu est prontu.',
+      automaticUpdatesDesc:
+        "OpenAmer controlla automaticamente sa presenza d'atzializament in secondu piana e ti avisa cando unu est prontu.",
       never: 'mai',
       justNow: 'immo',
-      heading: 'OpenAmer pro s\'iscrivania',
+      heading: "OpenAmer pro s'iscrivania",
       version: value => `Bertzione ${value}`,
-      updateReady: count => `Una nova actualizatzione est pronta (${count} cambiamentu${count === 1 ? '' : 's'} inclusu).`,
+      updateReady: count =>
+        `Una nova actualizatzione est pronta (${count} cambiamentu${count === 1 ? '' : 's'} inclusu).`,
       lastChecked: age => `Ultimu controladu ${age}`,
       branchCommit: (branch, commit) => `Ramu ${branch} · Commit ${commit}`,
       minAgo: count => `${count} min fa`,
       hoursAgo: count => `${count} oras fa`,
-      daysAgo: count => `${count} dies fa`,
+      daysAgo: count => `${count} dies fa`
     },
     toolsets: {
-      noProviderOptions: 'Custu strumentu non tenet opzioni de furnidore — ativalu e funzionat cun sa configurazione atuale.',
-      noProviders: 'In custu momentu non c\'è nessun furnidore dispunìbile pro custu strumentu.',
+      noProviderOptions:
+        'Custu strumentu non tenet opzioni de furnidore — ativalu e funzionat cun sa configurazione atuale.',
+      noProviders: "In custu momentu non c'è nessun furnidore dispunìbile pro custu strumentu.",
       ready: 'Prontu',
       needsSignIn: 'Cessidad de acessu',
       needsSetup: 'Cessidad de configurazione',
@@ -214,9 +225,9 @@ export const sc = defineLocale({
       openamerAuthNeededTitle: 'Intra in u portale OpenAmer',
       openamerAuthSignIn: 'Intra',
       openamerAuthDoneTitle: 'Portale OpenAmer connettidu',
-      openamerAuthDoneMessage: 'Is retorches de s\'abbonamentu sunt ora ativos.',
-      openamerAuthFailed: 'L\'acessu a u portale OpenAmer no est completadu',
-      noApiKeyRequired: 'N\'este richiestu nessuna clave API.',
+      openamerAuthDoneMessage: "Is retorches de s'abbonamentu sunt ora ativos.",
+      openamerAuthFailed: "L'acessu a u portale OpenAmer no est completadu",
+      noApiKeyRequired: "N'este richiestu nessuna clave API.",
       postSetupInstalledHint: 'Installadu. Rialinea sa configurazione solo si custu est ruptu.',
       postSetupRun: 'Fissa sa configurazione',
       postSetupRerun: 'Rialinea sa configurazione',
@@ -239,15 +250,17 @@ export const sc = defineLocale({
       terminalBackend: {
         sectionTitle: 'Retorche de esecuzione',
         loading: 'Verificande retorches de esecuzione…',
-        failedLoad: 'No s\'est pòidu caricare retorches de terminale',
+        failedLoad: "No s'est pòidu caricare retorches de terminale",
         ready: 'Prontu',
         needsSetup: 'Cessidad de configurazione',
         unavailable: 'Non dispunìbile',
         inUse: 'In usu',
         selectedTitle: 'Retorche seletzionadu',
-        needsSetupHint: 'Podes seletzionare custu retorche oe — is comandos fallaran fintzas a sa configurazione no est completada.',
-        selectedMessage: backend => `Is cumandos de su terminale immoe s'esecutant pro mèdiu de ${backend}. Si àplicat a is sessiones noas.`,
-        failedSelect: backend => `Impossìbile seletzionare ${backend}`,
+        needsSetupHint:
+          'Podes seletzionare custu retorche oe — is comandos fallaran fintzas a sa configurazione no est completada.',
+        selectedMessage: backend =>
+          `Is cumandos de su terminale immoe s'esecutant pro mèdiu de ${backend}. Si àplicat a is sessiones noas.`,
+        failedSelect: backend => `Impossìbile seletzionare ${backend}`
       },
       loadingConfig: 'Carrigamentu de sa cunfiguratzione',
       savedTitle: 'Credentziale sarvada',
@@ -263,9 +276,11 @@ export const sc = defineLocale({
       selectedTitle: 'Fornidore seletzionadu',
       selectedMessage: provider => `${provider} est ativu immoe.`,
       failedSelect: provider => `Seletzione de ${provider} faddida`,
-      failedLoad: 'Carrigamentu de sa cunfiguratzione de s\'istrumentu faddidu',
-      openamerAuthNeededMessage: provider => `${provider} est sarvadu, ma no s'at a ativare fintzas a cando no intras in su portale de OpenAmer.`,
-      postSetupHint: step => `Custu motore at bisòngiu de un'installatzione una borta ebbia (${step}). S'esecutat in custu elaboradore — podet rechèdere unos cantos minutos.`,
+      failedLoad: "Carrigamentu de sa cunfiguratzione de s'istrumentu faddidu",
+      openamerAuthNeededMessage: provider =>
+        `${provider} est sarvadu, ma no s'at a ativare fintzas a cando no intras in su portale de OpenAmer.`,
+      postSetupHint: step =>
+        `Custu motore at bisòngiu de un'installatzione una borta ebbia (${step}). S'esecutat in custu elaboradore — podet rechèdere unos cantos minutos.`,
       postSetupCompleteMessage: step => `${step} installadu.`,
       postSetupErrorMessage: step => `Controlla su registru de ${step}.`,
       postSetupFailed: step => `Esecutzione de sa cunfiguratzione de ${step} faddida`,
@@ -275,7 +290,7 @@ export const sc = defineLocale({
       failedSelectCapability: provider => `Impossìbile cunfigurare ${provider}`,
       modelCount: count => `${count} modellu${count === 1 ? '' : 's'}`,
       modelSelectedMessage: model => `${model} si àplicat a is sessiones noas.`,
-      failedSelectModel: model => `Impossìbile seletzionare ${model}`,
+      failedSelectModel: model => `Impossìbile seletzionare ${model}`
     },
     closeSettings: 'Tancare sas impostatziones',
     exportConfig: 'Esportare configuratzione',
@@ -299,11 +314,12 @@ export const sc = defineLocale({
       about: 'Informatziones',
       billing: 'Fatturatzione',
       notifications: 'Notificatziones',
-      plugins: 'Modulos',
+      plugins: 'Modulos'
     },
     plugins: {
       title: 'Modulos desktop',
-      blurb: 'Estensionis UI carradas in custu app — inclas in su build, o lassadas in sa cartella desktop-plugins (inclusas sas de OpenAmer). Desabilitare descarica un plugin in tempus reale e mantenet sa configuratzione dopu su restart.',
+      blurb:
+        'Estensionis UI carradas in custu app — inclas in su build, o lassadas in sa cartella desktop-plugins (inclusas sas de OpenAmer). Desabilitare descarica un plugin in tempus reale e mantenet sa configuratzione dopu su restart.',
       count: n => `${n} installadu`,
       openFolder: 'Ipercartella de modulos',
       rescan: 'Riscaneare',
@@ -315,50 +331,52 @@ export const sc = defineLocale({
       kinds: {
         bundled: 'inclusu',
         disk: 'in disco',
-        runtime: 'in executzione',
+        runtime: 'in executzione'
       },
-      manage: 'Gesti plugins de l\'agente',
+      manage: "Gesti plugins de l'agente"
     },
     notifications: {
       title: 'Notificatziones',
-      intro: 'Notificatziones desktop native, separadas da sas in-app. Custas sunt locale a su dispositivu — ogne computadore tene sas proprias impostatziones.',
+      intro:
+        'Notificatziones desktop native, separadas da sas in-app. Custas sunt locale a su dispositivu — ogne computadore tene sas proprias impostatziones.',
       enableAll: 'Abilitare notificatziones',
       enableAllDesc: 'Interrutore principale. Desabilitare per silenziare ogne notificatzione sotu.',
-      focusedHint: 'L\'alertas de completamentu si attivano solu mentras OpenAmer est in background.',
+      focusedHint: "L'alertas de completamentu si attivano solu mentras OpenAmer est in background.",
       kinds: {
         approval: {
           label: 'Approvatzione necessaria',
-          description: 'Un comandu atzetta ca o aprovades o o rezetades.',
+          description: 'Un comandu atzetta ca o aprovades o o rezetades.'
         },
         input: {
           label: 'Input necessariu',
-          description: 'OpenAmer at dimandadu una pregunta o ncessitat una password o un segredu.',
+          description: 'OpenAmer at dimandadu una pregunta o ncessitat una password o un segredu.'
         },
         turnDone: {
           label: 'Resposta pronta',
-          description: 'Un turnu est finidu mentras OpenAmer est in background.',
+          description: 'Un turnu est finidu mentras OpenAmer est in background.'
         },
         turnError: {
           label: 'Turnu fallidu',
-          description: 'Un turnu est finidu cun un error.',
+          description: 'Un turnu est finidu cun un error.'
         },
         backgroundDone: {
           label: 'Compitu in background completadu',
-          description: 'Un comandu terminale in background est completadu.',
+          description: 'Un comandu terminale in background est completadu.'
         },
         credits: {
           label: 'Alertas de creditu',
-          description: 'L\'accesu al creditu est pausadu o restauradu.',
-        },
+          description: "L'accesu al creditu est pausadu o restauradu."
+        }
       },
       test: 'Inbiare notificatzione de prova',
       testTitle: 'OpenAmer',
       testBody: 'Las notificatziones funcionant.',
-      testSent: 'Prova inbiada. Si non apparet nudda, controlare permisos de notificatziones de su SO e Focus/Non disturbare.',
+      testSent:
+        'Prova inbiada. Si non apparet nudda, controlare permisos de notificatziones de su SO e Focus/Non disturbare.',
       testUnsupported: 'Custu sistema non supportat notificatziones native.',
       completionSoundTitle: 'Sonu de completamentu',
-      completionSoundDesc: 'Reproduchet cando un turnu d\'agente finischet. Scegli un preset e previsualizza-lo aicì.',
-      completionSoundPreview: 'Previsualizare',
+      completionSoundDesc: "Reproduchet cando un turnu d'agente finischet. Scegli un preset e previsualizza-lo aicì.",
+      completionSoundPreview: 'Previsualizare'
     },
     sections: {
       model: 'Modelu',
@@ -368,7 +386,7 @@ export const sc = defineLocale({
       safety: 'Segurtade',
       memory: 'Memoria & Contestu',
       voice: 'Boke',
-      advanced: 'Avanzadu',
+      advanced: 'Avanzadu'
     },
     searchPlaceholder: {
       about: 'Informatziones su OpenAmer Desktop',
@@ -376,21 +394,21 @@ export const sc = defineLocale({
       gateway: 'Conexione Gateway...',
       keys: 'Cherchare chaves API...',
       mcp: 'Cherchare servidores MCP...',
-      sessions: 'Cherchare sessiones archiviadas...',
+      sessions: 'Cherchare sessiones archiviadas...'
     },
     modeOptions: {
       light: {
         label: 'Claru',
-        description: 'Superfìcies de scrivania luminosas',
+        description: 'Superfìcies de scrivania luminosas'
       },
       dark: {
         label: 'Oscuru',
-        description: 'Spaziu de lavore a bassu abbagliu',
+        description: 'Spaziu de lavore a bassu abbagliu'
       },
       system: {
         label: 'Sistema',
-        description: 'Segui l\'aspettu de su SO',
-      },
+        description: "Segui l'aspettu de su SO"
+      }
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
@@ -408,7 +426,8 @@ export const sc = defineLocale({
       imported: 'Configuratzione importada',
       invalidJson: 'JSON de configuratzione non validu',
       keepAwakeTitle: 'Manteni computadore svegliu',
-      keepAwakeDesc: 'Impedi a chesta machina de andare in standby pro permitere a l\'esecutzione de l\'operatziones longas o notturnas. Su display podet comunque oscurarse.',
+      keepAwakeDesc:
+        "Impedi a chesta machina de andare in standby pro permitere a l'esecutzione de l'operatziones longas o notturnas. Su display podet comunque oscurarse."
     },
     credentials: {
       pasteKey: 'Chiave de incollamentu',
@@ -418,7 +437,7 @@ export const sc = defineLocale({
       couldNotSave: 'Non est possibile salvare sa credenziale.',
       remove: '移除',
       getKey: 'Obteni una chiave',
-      saving: 'Salvende',
+      saving: 'Salvende'
     },
     envActions: {
       actionsFor: label => `Atziones pro ${label}`,
@@ -429,7 +448,7 @@ export const sc = defineLocale({
       revealValue: 'Mostra valore',
       replace: '替换',
       set: 'Imposta',
-      clear: '清除',
+      clear: '清除'
     },
     gateway: {
       loading: 'Carreghente settings de gateway...',
@@ -437,21 +456,25 @@ export const sc = defineLocale({
       unavailableDesc: 'Su bridge IPC de desktop non espone sos settings de gateway.',
       title: 'Connessione Gateway',
       envOverride: 'override de env',
-      intro: 'OpenAmer Desktop Printing cumencia su so gateway locale per default. Usa unu gateway remotu candu quiseras ca chesta app controlli unu backend de OpenAmer gia in esecutzione in unu altra machina o detru a unu proxy fidadu. Iscegi unu profile sottu pro dare a issu su so host remotu.',
-      appliesTo: 'S\'aplica a',
+      intro:
+        'OpenAmer Desktop Printing cumencia su so gateway locale per default. Usa unu gateway remotu candu quiseras ca chesta app controlli unu backend de OpenAmer gia in esecutzione in unu altra machina o detru a unu proxy fidadu. Iscegi unu profile sottu pro dare a issu su so host remotu.',
+      appliesTo: "S'aplica a",
       allProfiles: 'Tutos sos profiles',
       defaultConnection: 'Connessione default pro ogni profile ca non hat unu override propiu.',
-      profileConnection: profile => `Connessione usada solament candu “${profile}” est su profile atu. Iscegi 'Usa gateway default' pro rimuovere su override.`,
-      envOverrideTitle: 'Sas variables d\'ambiente sunt a controllare chesta sessione de desktop.',
-      envOverrideDesc: 'Rimuove OPENAMER_DESKTOP_REMOTE_URL e OPENAMER_DESKTOP_REMOTE_TOKEN pro usare su setting salvadu sottu.',
+      profileConnection: profile =>
+        `Connessione usada solament candu “${profile}” est su profile atu. Iscegi 'Usa gateway default' pro rimuovere su override.`,
+      envOverrideTitle: "Sas variables d'ambiente sunt a controllare chesta sessione de desktop.",
+      envOverrideDesc:
+        'Rimuove OPENAMER_DESKTOP_REMOTE_URL e OPENAMER_DESKTOP_REMOTE_TOKEN pro usare su setting salvadu sottu.',
       modeTitle: 'Modu de connessione',
       localTitle: 'Gateway locale',
       localDesc: 'Cumencia unu backend privadu de OpenAmer in localhost. Chestu est su default e funtziat offline.',
       inheritTitle: 'Usa gateway default',
-      inheritDesc: "Rimuove su override de chestu profile e usa sa connessione default.",
+      inheritDesc: 'Rimuove su override de chestu profile e usa sa connessione default.',
       remoteTitle: 'Gateway remotu',
       remoteDesc: 'Connetti chestu shell de desktop a unu backend remotu de OpenAmer.',
-      remoteAuthHint: 'I gateway ospitati impiegant OAuth o un nome utente e una password; is gateway auto-ospitati podent impiegare un token de sessione.',
+      remoteAuthHint:
+        'I gateway ospitati impiegant OAuth o un nome utente e una password; is gateway auto-ospitati podent impiegare un token de sessione.',
       cloudTitle: 'OpenAmer Nue',
       cloudDesc: 'Iscriviti una volta a OpenAmer Cloud e scegli da is agents de su contu tuo — no URL de incollare.',
       cloudSignInTitle: 'OpenAmer Nue',
@@ -468,7 +491,7 @@ export const sc = defineLocale({
       cloudNoAgents: {
         before: 'No agents agatados in custu contu. Crea unu in su ',
         linkText: 'OpenAmer 门户',
-        after: ', a pustis annoa.',
+        after: ', a pustis annoa.'
       },
       cloudRefresh: 'Annoa',
       cloudConnect: 'Connete',
@@ -484,20 +507,26 @@ export const sc = defineLocale({
       cloudAgentProvisioning: 'Preparende…',
       cloudStatusLabel: status => `Istadu: ${status}`,
       remoteUrlTitle: 'URL remotu',
-      remoteUrlDesc: 'URL de base pro su servidore de su pannellu de controllu remotu. Sunt suportados sos prefissos de percursu, pro esèmpiu /openamer.',
-      probing: 'Verifichende comente custa porta de retza s\'autenticat…',
-      probeError: 'Impossìbile cuntatare custa porta de retza pro immoe. Controlla s\'URL: su mètodu de autenticatzione at a aparèssere cando rispondet.',
+      remoteUrlDesc:
+        'URL de base pro su servidore de su pannellu de controllu remotu. Sunt suportados sos prefissos de percursu, pro esèmpiu /openamer.',
+      probing: "Verifichende comente custa porta de retza s'autenticat…",
+      probeError:
+        "Impossìbile cuntatare custa porta de retza pro immoe. Controlla s'URL: su mètodu de autenticatzione at a aparèssere cando rispondet.",
       signedIn: 'Ses intradu',
       signIn: 'Intra',
       signOut: 'Essi',
       signInWith: provider => `Intra cun ${provider}`,
       authTitle: 'Autenticatzione',
-      authSignedInPassword: 'Custu nodu de intrada impreat unu nòmine utente e una crae. Ses intradu; sa sessione si renovat in automàticu.',
+      authSignedInPassword:
+        'Custu nodu de intrada impreat unu nòmine utente e una crae. Ses intradu; sa sessione si renovat in automàticu.',
       authSignedInOauth: 'Custu nodu de intrada impreat OAuth. Ses intradu; sa sessione si renovat in automàticu.',
-      authNeedsPassword: 'Custu nodu de intrada impreat unu nòmine utente e una crae. Intra pro autorizare custa aplicatzione de iscrivania.',
-      authNeedsOauth: provider => `Custu nodu de intrada impreat OAuth. Intra cun ${provider} pro autorizare custa aplicatzione de iscrivania.`,
+      authNeedsPassword:
+        'Custu nodu de intrada impreat unu nòmine utente e una crae. Intra pro autorizare custa aplicatzione de iscrivania.',
+      authNeedsOauth: provider =>
+        `Custu nodu de intrada impreat OAuth. Intra cun ${provider} pro autorizare custa aplicatzione de iscrivania.`,
       tokenTitle: 'Còdighe de sessione',
-      tokenDesc: 'Su còdighe de sessione de su pannellu de controllu impreadu pro s\'atzessu REST e WebSocket. Lassa bòidu pro mantènnere su còdighe sarvadu.',
+      tokenDesc:
+        "Su còdighe de sessione de su pannellu de controllu impreadu pro s'atzessu REST e WebSocket. Lassa bòidu pro mantènnere su còdighe sarvadu.",
       existingToken: value => `Còdighe esistente ${value}`,
       savedToken: 'sarvadu',
       pasteSessionToken: 'Incolla su getone de sessione',
@@ -505,17 +534,19 @@ export const sc = defineLocale({
       saveForRestart: 'Sarva pro su pròssimu reinìtziu',
       saveAndReconnect: 'Sarva e torra a connètere',
       diagnostics: 'Diagnòstica',
-      diagnosticsDesc: 'Mustra desktop.log in su gestore de archìvios — ùtile cando sa porta de intrada non si pòdet aviare.',
+      diagnosticsDesc:
+        'Mustra desktop.log in su gestore de archìvios — ùtile cando sa porta de intrada non si pòdet aviare.',
       openLogs: 'Aberi sos registros',
       incompleteTitle: 'Porta de intrada remota incompleta',
-      incompleteSignIn: 'Inserta un\'URL remota e intra prima de passare a sa connessione remota.',
-      incompleteToken: 'Inserta un\'URL remota e unu getone de sessione prima de passare a sa connessione remota.',
-      incompleteSignInTest: 'Inserta un\'URL remota e intra prima de proare.',
+      incompleteSignIn: "Inserta un'URL remota e intra prima de passare a sa connessione remota.",
+      incompleteToken: "Inserta un'URL remota e unu getone de sessione prima de passare a sa connessione remota.",
+      incompleteSignInTest: "Inserta un'URL remota e intra prima de proare.",
       incompleteTokenTest: 'Inserta un’URL remotu e un getone de sessione prima de fàghere sa proa.',
       enterUrlFirst: 'Inserta prima un’URL remotu.',
       restartingTitle: 'Sa connessione a sa porta de retza est torrende a s’aviu',
       savedTitle: 'Cunfiguratzione de sa porta de retza sarvada',
-      restartingMessage: 'OpenAmer Desktop s’at a torrare a connètere cun sa cunfiguratzione sarvada — s’interfàtzia de cumandos abarrat aberta.',
+      restartingMessage:
+        'OpenAmer Desktop s’at a torrare a connètere cun sa cunfiguratzione sarvada — s’interfàtzia de cumandos abarrat aberta.',
       savedMessage: 'Sarvadu pro su pròssimu aviamentu.',
       connectedTo: (baseUrl, version) => `Connètidu a ${baseUrl}${version ? ` · OpenAmer ${version}` : ''}`,
       reachableTitle: 'Porta de retza remota reghessìbile',
@@ -528,16 +559,18 @@ export const sc = defineLocale({
       applyFailed: 'Impossìbile aplicare sa cunfiguratzione de sa porta de retza',
       saveFailed: 'Impossìbile sarvare sa cunfiguratzione de sa porta de retza',
       sshTitle: 'Connete tràmite SSH',
-      sshDesc: 'OpenAmer s\'aviat in su serbidore remotu tràmite SSH e si connetet a custa aplicatzione tràmite unu tùnel: non depes aviare nen esponner nudda tue. Si rechedet un\'atzessu SSH funtzionante a su serbidore cun autentificatzione a crae.',
-      sshTrustHint: 'Sa prima crae de su serbidore presentada est atzetada e fissada; is càmbios imbenientes blocant sa connessione.',
+      sshDesc:
+        "OpenAmer s'aviat in su serbidore remotu tràmite SSH e si connetet a custa aplicatzione tràmite unu tùnel: non depes aviare nen esponner nudda tue. Si rechedet un'atzessu SSH funtzionante a su serbidore cun autentificatzione a crae.",
+      sshTrustHint:
+        'Sa prima crae de su serbidore presentada est atzetada e fissada; is càmbios imbenientes blocant sa connessione.',
       sshHostTitle: 'Serbidore',
-      sshHostDesc: 'utente@serbidore, o un\'àlias de serbidore dae ~/.ssh/config.',
+      sshHostDesc: "utente@serbidore, o un'àlias de serbidore dae ~/.ssh/config.",
       sshHostPick: 'Seletziona unu serbidore…',
       sshHostPickTitle: 'Serbidore',
-      sshHostPickDesc: 'Un\'àlias de serbidore dae ~/.ssh/config, o Personalizadu pro nde iscrìere unu.',
+      sshHostPickDesc: "Un'àlias de serbidore dae ~/.ssh/config, o Personalizadu pro nde iscrìere unu.",
       sshHostCustom: 'Personalizadu (inserta a manu)…',
       sshUserTitle: 'Utente',
-      sshUserDesc: 'Bòidu = ~/.ssh/config o s\'utente atuale.',
+      sshUserDesc: "Bòidu = ~/.ssh/config o s'utente atuale.",
       sshUserPlaceholder: 'dae ~/.ssh/config',
       sshPortTitle: 'Portu',
       sshPortDesc: 'Bòidu = 22 o su portu de ~/.ssh/config.',
@@ -548,36 +581,42 @@ export const sc = defineLocale({
       sshOpenAmerPathPlaceholder: 'rilevamentu automàticu',
       sshTestConnection: 'Prova SSH',
       sshConnect: 'Connete',
-      sshButtonsHint: 'Sarva àplicat is modìficas a s\'aviu imbeniente. Connete torrat a connètere immoe.',
+      sshButtonsHint: "Sarva àplicat is modìficas a s'aviu imbeniente. Connete torrat a connètere immoe.",
       sshReachable: (host, platform) => `Atzessìbile: ${host} (${platform}) — OpenAmer agatadu`,
       sshIncompleteHost: 'Inserta unu servidore SSH prima de connètere.',
-      sshErrUnreachable: 'No at fatu a cuntatare cussu servidore tràmite SSH. Controlla su servidore, sa porta e sa rete tua.',
-      sshErrAuth: 'Autenticatzione SSH fallida. Càrriga sa crae tua in ssh-agent (ssh-add) o cunfigura un IdentityFile in ~/.ssh/config — OpenAmer esecutat ssh in manera no interativa.',
-      sshErrHostKey: 'Sa crae de su servidore est CAMBIADA dae s\'ùrtima connessione. Verìfica chi siat unu càmbiu prevìdidu, pustis esecuta ssh-keygen -R <host> e torra a connètere.',
-      sshErrNotInstalled: 'OpenAmer no est installadu in su servidore remotu. Installa·lu in cue (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) o cunfigura su percursu de OpenAmer.',
-      sshErrPlatform: 'Prataforma remota no cumpatìbile. Sa modalidade SSH de OpenAmer pro s\'iscrivania suportat servidores remotos Linux, macOS e Windows.',
-      sshErrTimeout: 'Tempus de isetu de sa connessione SSH iscàdidu. Su servidore diat pòdere èssere inatzessìbile o in suspensione.',
-      sshErrUpdateRequired: 'Agiorna OpenAmer in su servidore remotu prima de connètere cun SSH pro s\'iscrivania.',
-      sshErrUnknown: 'Connessione SSH fallida.',
+      sshErrUnreachable:
+        'No at fatu a cuntatare cussu servidore tràmite SSH. Controlla su servidore, sa porta e sa rete tua.',
+      sshErrAuth:
+        'Autenticatzione SSH fallida. Càrriga sa crae tua in ssh-agent (ssh-add) o cunfigura un IdentityFile in ~/.ssh/config — OpenAmer esecutat ssh in manera no interativa.',
+      sshErrHostKey:
+        "Sa crae de su servidore est CAMBIADA dae s'ùrtima connessione. Verìfica chi siat unu càmbiu prevìdidu, pustis esecuta ssh-keygen -R <host> e torra a connètere.",
+      sshErrNotInstalled:
+        'OpenAmer no est installadu in su servidore remotu. Installa·lu in cue (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) o cunfigura su percursu de OpenAmer.',
+      sshErrPlatform:
+        "Prataforma remota no cumpatìbile. Sa modalidade SSH de OpenAmer pro s'iscrivania suportat servidores remotos Linux, macOS e Windows.",
+      sshErrTimeout:
+        'Tempus de isetu de sa connessione SSH iscàdidu. Su servidore diat pòdere èssere inatzessìbile o in suspensione.',
+      sshErrUpdateRequired: "Agiorna OpenAmer in su servidore remotu prima de connètere cun SSH pro s'iscrivania.",
+      sshErrUnknown: 'Connessione SSH fallida.'
     },
     keys: {
       loading: 'Carrighende claves API e credentziales...',
       failedLoad: 'Impossìbile carrigare sas claves API',
-      empty: 'Ancora nudda cunfiguradu in custa categoria.',
+      empty: 'Ancora nudda cunfiguradu in custa categoria.'
     },
     mcp: {
       loading: 'Carrighende sos serbidores MCP...',
       failedLoad: 'Impossìbile carrigare sa cunfiguratzione MCP',
       nameRequiredTitle: 'Nòmine rechèdidu',
       nameRequiredMessage: 'Dae una clave de cunfiguratzione a custu serbidore MCP.',
-      objectRequired: 'Sa cunfiguratzione de su serbidore depet èssere un\'ogetu JSON',
+      objectRequired: "Sa cunfiguratzione de su serbidore depet èssere un'ogetu JSON",
       invalidJson: 'JSON MCP non vàlidu',
       saveFailed: 'Salvamentu fallidu',
       removeFailed: 'Eliminatzione fallida',
       gatewayUnavailableTitle: 'Porta de retza non a disponimentu',
       gatewayUnavailableMessage: 'Torra a connètere sa porta de intrada in antis de torràre a carrigare MCP.',
       reloadedTitle: 'Istrumentos MCP torrados a carrigare',
-      reloadedMessage: 'Sos ischemas nòos de sos istrumentos s\'àplicant a sos turnos nòos.',
+      reloadedMessage: "Sos ischemas nòos de sos istrumentos s'àplicant a sos turnos nòos.",
       reloadFailed: 'Carrigamentu nou de MCP faddidu',
       savedTitle: 'Serbidore MCP sarvadu',
       savedMessage: name => `${name} s'àplicat a pustis de su carrigamentu nou de MCP.`,
@@ -611,11 +650,13 @@ export const sc = defineLocale({
       catalogNeedsInstall: 'Rechedet sa compilatzione',
       catalogInstall: 'Installa',
       catalogInstalling: 'Installende...',
-      catalogInstallStarted: name => `Installende ${name}... s'at a aplicare a sas sessiones novas a installatzione acabada.`,
+      catalogInstallStarted: name =>
+        `Installende ${name}... s'at a aplicare a sas sessiones novas a installatzione acabada.`,
       catalogInstallFailed: name => `Installatzione de ${name} fallida`,
       catalogEnvPrompt: name => `${name} rechedet credentziales`,
       catalogEnvRequired: 'Cumpleta sos valores rechestos prima de installare.',
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} abilitadu`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} abilitadu`,
       statusConnecting: 'Connetende…',
       statusNeedsAuth: 'Autenticatzione rechesta',
       statusError: 'Errore',
@@ -628,11 +669,12 @@ export const sc = defineLocale({
       unsavedConnect: 'Non sarvadu — sarva mcp.json pro ti connètere.',
       enableTool: tool => `Ativa ${tool}`,
       disableTool: tool => `Disativa ${tool}`,
-      noOutput: 'Ancora peruna essida.',
+      noOutput: 'Ancora peruna essida.'
     },
     model: {
       loading: 'Carrighende sa cunfiguratzione de su modellu...',
-      appliesDesc: 'S\'àplicat a sas sessiones noas. Imprea su seletore de modellu in su composidore pro cambiare su modellu de sa tzarrada ativa.',
+      appliesDesc:
+        "S'àplicat a sas sessiones noas. Imprea su seletore de modellu in su composidore pro cambiare su modellu de sa tzarrada ativa.",
       provider: 'Fornidore',
       model: 'Modellu',
       applying: 'Aplicande...',
@@ -642,63 +684,66 @@ export const sc = defineLocale({
       defaultsFailed: 'Impossìbile sarvare is impostatziones predefinidas de su modellu',
       auxiliaryTitle: 'Modellos ausiliàrios',
       resetAllToMain: 'Torra a impostare totu a su printzipale',
-      auxiliaryDesc: 'Is tarefas de agiudu impread su modellu printzipale in manera predefinida. Assigna unu modellu dedicadu a una tarea pro cambiare custa impostatzione.',
+      auxiliaryDesc:
+        'Is tarefas de agiudu impread su modellu printzipale in manera predefinida. Assigna unu modellu dedicadu a una tarea pro cambiare custa impostatzione.',
       setToMain: 'Imposta comente printzipale',
       change: 'Càmbia',
       autoUseMain: 'automàticu · imprea su modellu printzipale',
       providerDefault: '(predefinidu de su frunidore)',
       fallbackAdd: 'Agiunghe unu modellu de riserva',
-      fallbackEmpty: 'Perunu modellu de riserva — s\'impre ad su modellu predefinidu, francu si non funtzionat.',
-      notInCatalog: "non est in sa lista de modelos de custu provider — is chiamadas podent tornare a un backup.",
+      fallbackEmpty: "Perunu modellu de riserva — s'impre ad su modellu predefinidu, francu si non funtzionat.",
+      notInCatalog: 'non est in sa lista de modelos de custu provider — is chiamadas podent tornare a un backup.',
       tasks: {
         vision: {
           label: 'Visione',
-          hint: 'Analisi de imagini',
+          hint: 'Analisi de imagini'
         },
         web_extract: {
           label: 'Estrazione web',
-          hint: 'Summariu de pagina',
+          hint: 'Summariu de pagina'
         },
         compression: {
           label: 'Cumpressione',
-          hint: 'Compattamentu de contèxtu',
+          hint: 'Compattamentu de contèxtu'
         },
         skills_hub: {
           label: 'Hub de habilidades',
-          hint: 'Cerca de habilidades',
+          hint: 'Cerca de habilidades'
         },
         approval: {
           label: '批准',
-          hint: 'Aprovatzione automàtica intelligente',
+          hint: 'Aprovatzione automàtica intelligente'
         },
         mcp: {
           label: 'MCP',
-          hint: 'Indiritzamentu de sas ainas MCP',
+          hint: 'Indiritzamentu de sas ainas MCP'
         },
         title_generation: {
           label: 'Generatzione de tìtulos',
-          hint: 'Tìtulos de sas sessiones',
+          hint: 'Tìtulos de sas sessiones'
         },
         curator: {
           label: 'Curadore',
-          hint: 'Revisione de s\'impreu de is cumpetèntzias',
-        },
-      },
+          hint: "Revisione de s'impreu de is cumpetèntzias"
+        }
+      }
     },
     providers: {
       connectAccount: 'Connete unu contu',
       haveApiKey: 'Tenes una crae API, imbetzes?',
-      intro: 'Intra cun un\'abonamentu — sena craes API de copiare. OpenAmer faghet s\'atzessu cun su navigadore pro te, deretu in s\'aplicatzione.',
+      intro:
+        "Intra cun un'abonamentu — sena craes API de copiare. OpenAmer faghet s'atzessu cun su navigadore pro te, deretu in s'aplicatzione.",
       connected: 'Connetidu',
       collapse: 'Serra',
-      connectAnother: 'Connete un\'àteru frunidore',
+      connectAnother: "Connete un'àteru frunidore",
       otherProviders: 'Àteros frunidores',
       disconnect: 'Disconnete',
       disconnectInTerminal: 'Disconnete (eseguit su cumandu de bogadura in su terminale)',
       removeConfirm: provider => `Bogare ${provider}?`,
       removeExternalGeneric: provider => `${provider} est gestidu dae sa CLI sua — boga·lu dae in cue.`,
       removeKeyManaged: provider => `${provider} est cunfiguradu cun una crae API. Boga·lu dae sas Craes API.`,
-      removeTerminalConfirm: (provider, command) => `Disconnètere ${provider}? Custu eseguit «${command}» in su terminale pro bogare sa credentziale.`,
+      removeTerminalConfirm: (provider, command) =>
+        `Disconnètere ${provider}? Custu eseguit «${command}» in su terminale pro bogare sa credentziale.`,
       removeTerminalRunning: provider => `Disconnessione de ${provider} in esecutzione in su terminale…`,
       removedTitle: 'Contu bogadu',
       removedMessage: provider => `${provider} est istadu bogadu.`,
@@ -708,40 +753,45 @@ export const sc = defineLocale({
       noKeysMatch: 'Perunu furnidore currispondet a sa chirca tua.',
       localEndpoint: {
         title: 'Puntu finale locale / personalizadu',
-        description: 'Indiritza OpenAmer a cale si siat puntu finale cumpatìbile cun OpenAI (Zyphra, vLLM, llama.cpp, Ollama, etc.).',
+        description:
+          'Indiritza OpenAmer a cale si siat puntu finale cumpatìbile cun OpenAI (Zyphra, vLLM, llama.cpp, Ollama, etc.).'
       },
-      loading: 'Carrigamentu de sos furnidores...',
+      loading: 'Carrigamentu de sos furnidores...'
     },
     sessions: {
       loading: 'Carrighende sas sessiones archiviadas…',
       archivedTitle: 'Sessiones archiviadas',
-      archivedIntro: 'Sas conversatziones archiviadas sunt cuadas dae sa barra laterale, ma mantenent totu sos messàgios issoro. Faghe Ctrl/⌘-clic in una conversatzione in sa barra laterale pro dda archiviare.',
+      archivedIntro:
+        'Sas conversatziones archiviadas sunt cuadas dae sa barra laterale, ma mantenent totu sos messàgios issoro. Faghe Ctrl/⌘-clic in una conversatzione in sa barra laterale pro dda archiviare.',
       emptyArchivedTitle: 'Nudda de archiviadu',
       emptyArchivedDesc: 'Archivia una conversatzione pro dda cuare inoghe.',
-      unarchive: 'Boga dae s\'archìviu',
+      unarchive: "Boga dae s'archìviu",
       deletePermanently: 'Cantzella pro semper',
       messages: count => `${count} ${count === 1 ? 'message' : 'messages'}`,
       restored: 'Ripristinadu',
       deleteConfirm: title => `Cantzellare pro semper "${title}"? Custa atzione non si podet annullare.`,
       autoArchiveTitle: 'Archivia in automàticu sas conversatziones inativas',
-      autoArchiveDesc: "Archivia in automàticu sas conversatziones chi non impreas dae unu pagu de tempus. Sas conversatziones fissadas non si archiviant mai e non si cantzellat nudda: sas conversatziones archiviadas si tramudant inoghe.",
+      autoArchiveDesc:
+        'Archivia in automàticu sas conversatziones chi non impreas dae unu pagu de tempus. Sas conversatziones fissadas non si archiviant mai e non si cantzellat nudda: sas conversatziones archiviadas si tramudant inoghe.',
       autoArchiveDaysLabel: 'Archìvia a pustis de',
       autoArchiveDaysUnit: 'dies de inatividade',
-      autoArchiveFailed: 'Impossìbile agiornare s\'archiviatzione automàtica',
+      autoArchiveFailed: "Impossìbile agiornare s'archiviatzione automàtica",
       defaultDirTitle: 'Cartella predefinida de su progetu',
-      defaultDirDesc: 'Is sessiones noas cumintzant in custa cartella, francu si nde sèberas un\'àtera. Lassa chene impostare pro impreare sa cartella personale.',
-      defaultDirUpdated: 'Cartella predefinida de su progetu agiornada — cumintza una tzarrada noa (Ctrl/⌘+N) pro aplicare sa modìfica',
+      defaultDirDesc:
+        "Is sessiones noas cumintzant in custa cartella, francu si nde sèberas un'àtera. Lassa chene impostare pro impreare sa cartella personale.",
+      defaultDirUpdated:
+        'Cartella predefinida de su progetu agiornada — cumintza una tzarrada noa (Ctrl/⌘+N) pro aplicare sa modìfica',
       defaultsTo: label => `Su valore predefinidu est ${label}.`,
       change: 'Muda',
       choose: 'Sèbera',
       clear: 'Lìmpia',
       notSet: 'No impostadu',
       failedLoad: 'Impossìbile carrigare is sessiones archiviadas',
-      unarchiveFailed: 'Bogadura dae s\'archìviu fallida',
+      unarchiveFailed: "Bogadura dae s'archìviu fallida",
       deleteFailed: 'Eliminatzione fallida',
       updateDirFailed: 'Impossìbile agiornare sa cartella predefinida',
-      clearDirFailed: 'Impossìbile isboidare sa cartella predefinida',
-    },
+      clearDirFailed: 'Impossìbile isboidare sa cartella predefinida'
+    }
   },
   commandCenter: {
     generatePet: {
@@ -771,19 +821,19 @@ export const sc = defineLocale({
       slowProviderHint: 'Pòet pigliar unos minotos',
       remix: 'Cambia sa iomada',
       remixConfirmTitle: 'Cambias sa custa iomada?',
-      hatchRow: (_state, done, total) => `Frame de sketching ${done} de ${total}…`,
+      hatchRow: (_state, done, total) => `Frame de sketching ${done} de ${total}…`
     },
     installTheme: {
       title: 'Installa su tema…',
       pageTitle: 'Installa su tema',
       placeholder: 'Cherca in su VS Code Marketplace...',
-      loading: 'Ch\'estazi consultando su Marketplace...',
+      loading: "Ch'estazi consultando su Marketplace...",
       error: 'No fintrasede a su Marketplace.',
       empty: 'Non hay temas coincidentes.',
       install: 'Installa',
       installing: 'Installande...',
       installed: 'Installadu',
-      installs: count => `${count} installatziones`,
+      installs: count => `${count} installatziones`
     },
     settingsFields: 'Campos de configurazione',
     mcpServers: 'Servidors MCP',
@@ -792,49 +842,49 @@ export const sc = defineLocale({
       maintenance: 'Mantenimentu',
       sessions: 'Sessionis',
       system: 'Sistema',
-      usage: 'Utilizu',
+      usage: 'Utilizu'
     },
     sectionDescriptions: {
       maintenance: 'Diagnostica, copies di segurtatza, curadore e datos de memoria',
       sessions: 'Cherca e gesti sessionis',
       system: 'Estadu, registus e aziones de sistema',
-      usage: 'Attivitade de tokens, costus e cumpetzencias in su cursu de su tempus',
+      usage: 'Attivitade de tokens, costus e cumpetzencias in su cursu de su tempus'
     },
     nav: {
       newChat: {
         title: 'Sessione nouva',
-        detail: 'Inizia una sessione nouva',
+        detail: 'Inizia una sessione nouva'
       },
       settings: {
         title: 'Configurazione',
-        detail: 'Configura l\'aplicazione desktop OpenAmer',
+        detail: "Configura l'aplicazione desktop OpenAmer"
       },
       skills: {
         title: 'Capacidades',
-        detail: 'Cumpetzencias, utensilios e servidors MCP',
+        detail: 'Cumpetzencias, utensilios e servidors MCP'
       },
       messaging: {
         title: 'Messageria',
-        detail: 'Configura Telegram, Slack, Discord e àutu',
+        detail: 'Configura Telegram, Slack, Discord e àutu'
       },
       artifacts: {
         title: 'Artefacts',
-        detail: 'Navega in sos resultantis generadas',
-      },
+        detail: 'Navega in sos resultantis generadas'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'Pannellu de sessionis',
-        detail: 'Cherca, affighe e gesti sessionis',
+        detail: 'Cherca, affighe e gesti sessionis'
       },
       system: {
         title: 'Pannellu de sistema',
-        detail: 'Estadu de su gateway, registus, reinitzializazione e actualizazione',
+        detail: 'Estadu de su gateway, registus, reinitzializazione e actualizazione'
       },
       usage: {
-        title: 'Pannellu de s\'impreu',
-        detail: 'Atividade de token, costu e abilidades',
-      },
+        title: "Pannellu de s'impreu",
+        detail: 'Atividade de token, costu e abilidades'
+      }
     },
     branches: 'Rames',
     commands: 'Comandos',
@@ -856,7 +906,7 @@ export const sc = defineLocale({
       generatedTag: 'Generadas',
       adoptFailed: 'No si podet adottare custa mascotida.',
       toggleFailed: 'No si podet activare o disactivare sa mascotida.',
-      noneAvailable: 'No animales disponibles — scegliu unu in deas pro instalare.',
+      noneAvailable: 'No animales disponibles — scegliu unu in deas pro instalare.'
     },
     goToSession: 'Bae a sa sessione',
     providerNavigate: 'Navega',
@@ -877,24 +927,24 @@ export const sc = defineLocale({
     actionRunning: 'in cursu',
     actionDone: 'fatu',
     actionFailed: 'faddidu',
-    actionStartedWaiting: 'Atzione aviada, abetende s\'istadu...',
-    loadingStatus: 'Carrighende s\'istadu...',
+    actionStartedWaiting: "Atzione aviada, abetende s'istadu...",
+    loadingStatus: "Carrighende s'istadu...",
     recentLogs: 'Registros reghentes',
     noLogs: 'Galu non bi sunt registros carrigados.',
     statSessions: 'Sessiones',
     statApiCalls: 'Ciamadas API',
     statTokens: 'Token de intrada/essida',
     statCost: 'Costu stimadu',
-    loadingUsage: 'Carrighende s\'impreu...',
+    loadingUsage: "Carrighende s'impreu...",
     retry: 'Torra a proare',
     dailyTokens: 'Token diàrios',
     input: 'intrada',
     output: 'essida',
     noDailyActivity: 'Nudda atividade diària.',
     topModels: 'Modellos printzipales',
-    noModelUsage: 'Galu non b\'est impreu de modellos.',
+    noModelUsage: "Galu non b'est impreu de modellos.",
     topSkills: 'Abilidades printzipales',
-    noSkillActivity: 'Galu non b\'est atividade de abilidades.',
+    noSkillActivity: "Galu non b'est atividade de abilidades.",
     logFile: 'Archivu de registru',
     close: 'Chìrri su centru de comandos',
     paletteTitle: 'Paleta de comandos',
@@ -912,20 +962,21 @@ export const sc = defineLocale({
     maintenance: {
       runOps: 'Diagnosticos',
       doctor: 'Esegui doctor',
-      doctorDesc: 'Verifica sa salute de s\'installatzione, de sa configuratzione e de sos providers',
+      doctorDesc: "Verifica sa salute de s'installatzione, de sa configuratzione e de sos providers",
       securityAudit: 'Audit de seguretat',
       securityAuditDesc: 'Scanna configuratzione e habilidades pro impostatziones periculos',
       backup: 'Crea backup',
       backupDesc: 'Cumprimi in zip cunfiguratzione, memòrias, abilitades e sessiones',
       debugShare: 'Cumpartzidura de debug',
-      debugShareDesc: 'Càrriga unu rapportu anonimizadu + log, otènghe ligàmenes a cumpartzire (s\'iscantzellat automaticamente in 6h)',
+      debugShareDesc:
+        "Càrriga unu rapportu anonimizadu + log, otènghe ligàmenes a cumpartzire (s'iscantzellat automaticamente in 6h)",
       debugShareRunning: 'Càrrighende su rapportu de debug...',
       debugShareLinks: 'Ligàmenes a cumpartzire',
       debugShareFailed: 'Cumpartzidura de debug fallida',
       copyLink: 'Còpia ligàmene',
       linkCopied: 'Ligàmene copiadu',
       curator: 'Curatore de sas abilidades',
-      curatorDesc: 'Revisione in s\'isfundu chi archiviat sas abilidades betzas creadas dae s\'agente',
+      curatorDesc: "Revisione in s'isfundu chi archiviat sas abilidades betzas creadas dae s'agente",
       curatorPaused: 'In pausa',
       curatorActive: 'Ativu',
       curatorDisabled: 'Disabilitadu',
@@ -938,8 +989,8 @@ export const sc = defineLocale({
       memoryDataDesc: 'Archivos de memòria integrados inzertados in cada sessione',
       memoryProvider: name => `Furnidore ativu: ${name}`,
       builtinMemory: 'integratu',
-      memoryFile: 'Memòria de s\'agente (MEMORY.md)',
-      userFile: 'Profilu de s\'utente (USER.md)',
+      memoryFile: "Memòria de s'agente (MEMORY.md)",
+      userFile: "Profilu de s'utente (USER.md)",
       bytes: size => size,
       empty: 'buidu',
       resetMemory: 'Reimposta memòria',
@@ -951,18 +1002,21 @@ export const sc = defineLocale({
       actionStarted: name => `${name} comintzadu — seguende su registru...`,
       actionFailed: name => `${name} non est resèssidu a partire`,
       running: 'In cursu...',
-      viewLog: 'Registru de s\'atzione',
-    },
+      viewLog: "Registru de s'atzione"
+    }
   },
   cron: {
     failedSave: 'Fintu a salvare su cron job',
     editTitle: 'Modifica su cron job',
     createTitle: 'Cron job nou',
-    editDesc: 'Actualiza su pianu, su prompt o sa destinatzione de consegna. I chbiosmentos si aplicant a s\'urridu esecutzione.',
-    createDesc: 'Pianifica un prompt pro esse esecutadu automaticamente. Usa sa sintassi cron o una frase naturale comente "cada 15 minutos".',
+    editDesc:
+      "Actualiza su pianu, su prompt o sa destinatzione de consegna. I chbiosmentos si aplicant a s'urridu esecutzione.",
+    createDesc:
+      'Pianifica un prompt pro esse esecutadu automaticamente. Usa sa sintassi cron o una frase naturale comente "cada 15 minutos".',
     nameLabel: 'Nome',
     namePlaceholder: 'Informe de sa mattina',
-    promptPlaceholder: 'Fazi unu riassuntu de is meus thread de Slack non letos e imbia mi per email is 5 principals...',
+    promptPlaceholder:
+      'Fazi unu riassuntu de is meus thread de Slack non letos e imbia mi per email is 5 principals...',
     frequencyLabel: 'Frequenza',
     deliverLabel: 'Consigna a',
     deliverNeedsHomeChannel: 'defini primu unu canale domesticu',
@@ -980,7 +1034,7 @@ export const sc = defineLocale({
     createAction: 'Crea un cron',
     tabs: {
       blueprints: 'Schemi',
-      jobs: 'Trabajos',
+      jobs: 'Trabajos'
     },
     blueprints: {
       tab: 'Schemi',
@@ -994,7 +1048,7 @@ export const sc = defineLocale({
       loading: 'Carricamentu de is schemi...',
       failedLoad: 'Fintu a caricare is schemi',
       emptyTitle: 'Nissun schema dispunibile',
-      emptyDesc: 'Nissun schema de automatismu est dispunibile in custu backend.',
+      emptyDesc: 'Nissun schema de automatismu est dispunibile in custu backend.'
     },
     failedDelete: 'Impossibilu de eliminare su cron job',
     promptLabel: 'Richiesta',
@@ -1010,23 +1064,23 @@ export const sc = defineLocale({
       paused: 'pausadu',
       disabled: 'disativadu',
       error: 'errore',
-      completed: 'completadu',
+      completed: 'completadu'
     },
     deliveryLabels: {
       local: 'Custu desktop',
       telegram: 'Telegram',
       discord: 'Discord',
       slack: 'Slack',
-      email: 'Posta eletrònica',
+      email: 'Posta eletrònica'
     },
     scheduleLabels: {
       daily: 'Giorno',
-      weekdays: 'Dies de s\'impresu',
+      weekdays: "Dies de s'impresu",
       weekly: 'Settimanale',
       monthly: 'Mensile',
       hourly: 'Oràriu',
       'every-15-minutes': 'Cada 15 minutus',
-      custom: 'Personalizadu',
+      custom: 'Personalizadu'
     },
     scheduleHints: {
       daily: 'Cada dì a as 9:00',
@@ -1035,7 +1089,7 @@ export const sc = defineLocale({
       monthly: 'Su primu dì de ogni mese a as 9:00',
       hourly: 'A su primu de ogni ora',
       'every-15-minutes': 'Cada 15 minutus',
-      custom: 'Sintassi Cron o linguaggiu naturale',
+      custom: 'Sintassi Cron o linguaggiu naturale'
     },
     days: {
       '0': 'Doméniga',
@@ -1045,7 +1099,7 @@ export const sc = defineLocale({
       '4': 'Gioves',
       '5': 'Bèneras',
       '6': 'Sàbadu',
-      '7': 'Doméniga',
+      '7': 'Doméniga'
     },
     dayFallback: value => `dì ${value}`,
     everyDayAt: time => `Cada dì a as ${time}`,
@@ -1055,7 +1109,8 @@ export const sc = defineLocale({
     topOfHour: 'A su primu de ogni ora',
     everyHourAt: minute => `Cada ora a as :${minute}`,
     newCron: 'Nou cron',
-    emptyDescNew: 'Programa un prompt pro essere eseguidu cun una espressione cron. OpenAmer lo executet e manda sos resultados a sa destination chi elighes.',
+    emptyDescNew:
+      'Programa un prompt pro essere eseguidu cun una espressione cron. OpenAmer lo executet e manda sos resultados a sa destination chi elighes.',
     emptyDescSearch: 'Tenta una cherca più generale.',
     emptyTitleNew: 'Nenun traballu programmadu',
     emptyTitleSearch: 'Nenuna coincidencia',
@@ -1076,7 +1131,7 @@ export const sc = defineLocale({
     edit: 'Èdita cron',
     deleteTitle: 'Cancellare traballu cron?',
     deleteDescPrefix: 'Custu at a bogare ',
-    deleteDescSuffix: ' in manera permanente. At a firmare s\'esecutzione subitu.',
+    deleteDescSuffix: " in manera permanente. At a firmare s'esecutzione subitu.",
     deleting: 'Iscantzellende...',
     resumed: 'Cron ripresu',
     paused: 'Cron in pausa',
@@ -1085,8 +1140,8 @@ export const sc = defineLocale({
     created: 'Cron creadu',
     updated: 'Cron agiornadu',
     failedLoad: 'Faddina in su carrigamentu de sos traballos cron',
-    failedUpdate: 'Faddina in s\'agiornamentu de su traballu cron',
-    failedTrigger: 'Ativamentu de su traballu cron fallidu',
+    failedUpdate: "Faddina in s'agiornamentu de su traballu cron",
+    failedTrigger: 'Ativamentu de su traballu cron fallidu'
   },
   artifacts: {
     search: 'Cherca artifacts...',
@@ -1120,7 +1175,7 @@ export const sc = defineLocale({
     copyUrl: 'Copia URL',
     copyPath: 'Copia percorsu',
     rangeOf: (start, end, total) => `${start}-${end} de ${total}`,
-    goToPage: (itemLabel, page) => `Bae a ${itemLabel} pàgina ${page}`,
+    goToPage: (itemLabel, page) => `Bae a ${itemLabel} pàgina ${page}`
   },
   composer: {
     queueStuckTitle: 'Messagiu in coda inviatu',
@@ -1149,18 +1204,18 @@ export const sc = defineLocale({
       codeReview: {
         label: 'Revisione de codice',
         description: 'Controlla su cambiamentu atuale pro regressions, casus limite omissos e testes mancantes.',
-        text: 'Revisa custu pro bugs, regressions e testes mancantes.',
+        text: 'Revisa custu pro bugs, regressions e testes mancantes.'
       },
       implementationPlan: {
         label: 'Planu de implementazione',
         description: 'Disegna unu appruzzamentu prima de toccare codice, pro mantèere su diff concentradu.',
-        text: 'Fatzi un planu de implementazione concisu prima de mudare codice.',
+        text: 'Fatzi un planu de implementazione concisu prima de mudare codice.'
       },
       explainThis: {
         label: 'Explica custu',
         description: 'Explica como funziona su codice seletzionadu eLiga a sos archivios clave.',
-        text: 'Explica como funziona custu e indicami sos archivios clave.',
-      },
+        text: 'Explica como funziona custu e indicami sos archivios clave.'
+      }
     },
     transcribingDictation: 'Trascritzione de sa dettadu',
     voiceDictation: 'Dettadu vocale',
@@ -1179,7 +1234,7 @@ export const sc = defineLocale({
       '/resume': 'arratza una sessione precedente',
       '/details': 'controla su livellu de detall de sa transcript',
       '/copy': 'copia sa seletzione o sa ùrtima messu de s’assistent',
-      '/quit': 'essi de OpenAmer',
+      '/quit': 'essi de OpenAmer'
     },
     hotkeyDescs: {
       'composer.mention': 'archivi, cartellas, URL e Git de referentzia',
@@ -1189,7 +1244,7 @@ export const sc = defineLocale({
       'composer.sendQueued': 'invia su prossimu turnu in coda',
       'keybinds.openPanel': 'toți sos atajos de tastu',
       'composer.cancel': 'serra su popover · annulla sa esecutione',
-      'composer.history': 'alterna popover / istoricu',
+      'composer.history': 'alterna popover / istoricu'
     },
     attachUrlTitle: 'Attacca unu URL',
     attachUrlDesc: 'OpenAmer ateyeret sa pàgina e l’includerà comu contestu pro custu turnu.',
@@ -1214,20 +1269,20 @@ export const sc = defineLocale({
     newSessionPlaceholders: [
       'Ite semus costruende?',
       'Dai un compitu a OpenAmer',
-      "Cosa ti chi si in mente?",
+      'Cosa ti chi si in mente?',
       'Descrìbbi ciò chi ti bisòni',
       'Cosa avissimu a affrontare?',
       'Chiedi totu',
-      'Inizia cun un obiettivu',
+      'Inizia cun un obiettivu'
     ],
     followUpPlaceholders: [
       'Manda un seguitu',
       'Aggiungi prus contèxtu',
       'Raffina su precheda',
-      "Cosa seguitu?",
+      'Cosa seguitu?',
       'Continua',
       'Spingi prus',
-      'Ajusta o continua',
+      'Ajusta o continua'
     ],
     startVoice: 'Inizia una conversazione vocale',
     queueMessage: 'Metti in fila su messàgiu',
@@ -1241,7 +1296,7 @@ export const sc = defineLocale({
     listening: 'Ascoltende',
     muteMic: 'Silenzia su micròfonu',
     unmuteMic: 'Attiva su micròfonu',
-    stopListening: 'Ferma l\'ascolto e manda',
+    stopListening: "Ferma l'ascolto e manda",
     stopShort: 'Firma',
     endConversation: 'Finisci su conversazione vocale',
     endShort: 'Fin',
@@ -1253,7 +1308,7 @@ export const sc = defineLocale({
     couldNotPreview: label => `Non si podet previsualizare ${label}`,
     removeAttachment: label => `Elimina ${label}`,
     themeTryPre: 'Prova ',
-    url: 'URL…',
+    url: 'URL…'
   },
   statusStack: {
     agents: 'Agentes',
@@ -1297,21 +1352,22 @@ export const sc = defineLocale({
       openPr: 'Abera PR',
       ghMissing: 'Installa sa GitHub CLI (gh) e intra pro abèrrere PR',
       agentShip: 'Pedi a OpenAmer de abèrrere PR',
-      agentShipPrompt: 'Ripassa is cambios atuales, faghe commit cun unu messàgiu conventional-commit craru, faghe push de sa branch e abera una pull request.',
+      agentShipPrompt:
+        'Ripassa is cambios atuales, faghe commit cun unu messàgiu conventional-commit craru, faghe push de sa branch e abera una pull request.',
       newBranch: 'Branch noa',
       branchOffFrom: base => `Branch noa dae ${base}`,
       switchTo: branch => `Passa a ${branch}`,
       switchFailed: branch => `Non si podet passare a ${branch}`,
-      worktrees: 'Arbores de traballu',
+      worktrees: 'Arbores de traballu'
     },
     background: count => `${count} Fundu`,
     subagents: count => `${count} Suta-agente${count === 1 ? '' : 's'}`,
     todos: (done, total) => `Compiti ${done}/${total}`,
-    exit: code => `esci de ${code}`,
+    exit: code => `esci de ${code}`
   },
   shell: {
     gatewayMenu: {
-      checkingInference: 'Verificà s\'inferenzia',
+      checkingInference: "Verificà s'inferenzia",
       disconnected: 'Disconnessu',
       openSystem: 'Aperi su pannellu de su sistema',
       recentActivity: 'Atividità recente',
@@ -1323,17 +1379,17 @@ export const sc = defineLocale({
       offline: 'Foras de lìnia',
       inferenceReady: 'Inferèntzia pronta',
       inferenceNotReady: 'Inferèntzia non pronta',
-      connection: label => `Connessione: ${label}`,
+      connection: label => `Connessione: ${label}`
     },
     approvalMode: {
       title: 'Modu de approvazione',
       manual: 'Manuale',
       manualDescription: 'Dimanda in antis de sos actes chi pigheint approvazione',
       smart: 'Intelligente',
-      smartDescription: 'Valuta automaticamente sos actes e dimanda s\'essere necessariu',
-      offDescription: 'Esegui senza messaxes d\'approvazione',
+      smartDescription: "Valuta automaticamente sos actes e dimanda s'essere necessariu",
+      offDescription: "Esegui senza messaxes d'approvazione",
       ariaLabel: mode => `Moda de approvatzione: ${mode}`,
-      off: 'Ispertu',
+      off: 'Ispertu'
     },
     statusbar: {
       unknown: 'Isconnessu',
@@ -1351,7 +1407,7 @@ export const sc = defineLocale({
       gatewayConnecting: 'Connectà',
       gatewayOffline: 'Fora de linea',
       gatewayRestarting: 'Ripristiz…',
-      gatewayTitle: 'Statu de su gateway d\'inferenzia OpenAmer',
+      gatewayTitle: "Statu de su gateway d'inferenzia OpenAmer",
       agents: 'Agentes',
       closeAgents: 'Serra sos agentes',
       openAgents: 'Aperi sos agentes',
@@ -1389,36 +1445,38 @@ export const sc = defineLocale({
           skills: 'Abbilidades',
           subagent_definitions: 'Definiduras de sos subagentes',
           system_prompt: 'Prompt de sistema',
-          tool_definitions: 'Definiduras de sos istrumentos',
+          tool_definitions: 'Definiduras de sos istrumentos'
         },
         empty: 'Galu no bi sunt datos de su contestu',
         loading: 'Carrighende su detallu…',
         percentFull: percent => `${percent}% Pienu`,
         title: 'Impreu de su cuntestu',
-        tokenSummary: (used, max) => `${used} / ${max} Tokenes`,
+        tokenSummary: (used, max) => `${used} / ${max} Tokenes`
       },
-      openContextUsage: 'Aberi su detallu de s\'impreu de su cuntestu',
+      openContextUsage: "Aberi su detallu de s'impreu de su cuntestu",
       session: 'Sessione',
       runtimeSessionElapsed: 'Tempus passadu de sa sessione',
-      yoloOn: 'YOLO ativu — aprovat automaticamente cumandos perigulosos. Clicca pro ddu disativare. Shift+clic ddu cambiat in totu su programma.',
-      yoloOff: 'YOLO disativu — clicca pro aprovare automaticamente cumandos perigulosos. Shift+clic ddu cambiat in totu su programma.',
+      yoloOn:
+        'YOLO ativu — aprovat automaticamente cumandos perigulosos. Clicca pro ddu disativare. Shift+clic ddu cambiat in totu su programma.',
+      yoloOff:
+        'YOLO disativu — clicca pro aprovare automaticamente cumandos perigulosos. Shift+clic ddu cambiat in totu su programma.',
       modelNone: 'nudda',
       noModel: 'perunu modellu',
       switchModel: 'Cambia modellu',
       openModelPicker: 'Aberi sa lista de sos modellos',
       modelPinned: 'fissadu dae tue; sas tzarras noas impreant custu in logu de su predefinidu de sas Cunfiguratziones',
       modelTitle: (provider, model) => `Modellu · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
     },
     windowControls: 'Controles de sa finestra',
     paneControls: 'Controles de su pannu',
-    appControls: 'Controles de l\'app',
+    appControls: "Controles de l'app",
     modelMenu: {
       search: 'Cherca modellos',
       noModels: 'Nenun modellu trobadu',
       editModels: 'Èdita Modellos…',
       refreshModels: 'Atualiza Modellos',
-      fast: 'Ràpidu',
+      fast: 'Ràpidu'
     },
     modelOptions: {
       noOptions: 'Nenuna opzione pro custu modellu',
@@ -1433,9 +1491,9 @@ export const sc = defineLocale({
       xhigh: 'Estrèmu Altu',
       max: 'Màssimu',
       ultra: 'Ultra',
-      updateFailed: 'L\'atualizatzione de l\'opzione de su modellu est fallida',
-      fastFailed: 'L\'atualizatzione de sa moda ràpida est fallida',
-    },
+      updateFailed: "L'atualizatzione de l'opzione de su modellu est fallida",
+      fastFailed: "L'atualizatzione de sa moda ràpida est fallida"
+    }
   },
   rightSidebar: {
     emptyTitle: 'Vidu',
@@ -1469,9 +1527,9 @@ export const sc = defineLocale({
     remotePickerSelect: 'Sèbera cartella',
     folderTip: cwd => `${cwd} — clicca pro mudare cartella`,
     openFolder: 'Aperi sa cartella',
-    refreshTree: 'Agiorna s\'arbore',
+    refreshTree: "Agiorna s'arbore",
     couldNotPreview: path => `Impossìdere visualizare ${path}`,
-    unreadableBody: error => `Impossìdere legere custa cartella (${error}).`,
+    unreadableBody: error => `Impossìdere legere custa cartella (${error}).`
   },
   preview: {
     tab: 'Antividu',
@@ -1500,68 +1558,73 @@ export const sc = defineLocale({
     editing: 'In modificatione',
     unsavedChanges: 'Modificationes non sarvadas',
     diskChangedTitle: 'Su file est cangiadu in su discu',
-    diskChangedBody: 'Custu file est cangiadu desde chi l’has apertu. Substituescilu cun sa tua versione, odroppa is tue modificationes e torra a caricare?',
+    diskChangedBody:
+      'Custu file est cangiadu desde chi l’has apertu. Substituescilu cun sa tua versione, odroppa is tue modificationes e torra a caricare?',
     overwrite: 'Subraiscriere',
     discardReload: 'Iscarta & ricàrriga',
     console: {
-      deselect: 'Desseleziona s\'elementu',
-      select: 'Selezziona s\'elementu',
-      copyFailed: 'Non si podet copiare s\'output de sa consola',
+      deselect: "Desseleziona s'elementu",
+      select: "Selezziona s'elementu",
+      copyFailed: "Non si podet copiare s'output de sa consola",
       copyEntry: 'Còpia custu elementu',
       sendEntry: 'Invia custu elementu a su chat',
-      resize: 'Ridimensiona sa consola de s\'antiprima',
-      title: 'Consola de s\'antiprima',
+      resize: "Ridimensiona sa consola de s'antiprima",
+      title: "Consola de s'antiprima",
       sendToChat: 'Invia a su chat',
       copySelected: 'Còpia su selezionadu in is appuntos',
       copyAll: 'Còpia totu in is appuntos',
       copy: 'Còpia',
       clear: 'Isbùida',
       empty: 'Ancora perunu messàgiu in sa consola.',
-      promptHeader: 'Consola de s\'antiprima:',
+      promptHeader: "Consola de s'antiprima:",
       sentTitle: 'Inviadu a su chat',
       messages: count => `${count} messagios de sa console`,
       selected: count => `${count} sceziunu`,
-      sentMessage: count => `${count} entradas de log ${count === 1 ? 'y' : 'ies'} agradias a su compositor`,
+      sentMessage: count => `${count} entradas de log ${count === 1 ? 'y' : 'ies'} agradias a su compositor`
     },
     web: {
-      appFailedToBoot: 'S\'app de s\'antiprima non at pòtidu aviare.',
+      appFailedToBoot: "S'app de s'antiprima non at pòtidu aviare.",
       serverNotFound: 'Serbidore non agatadu',
-      failedToLoad: 'S\'antiprima non at pòtidu carrigare',
+      failedToLoad: "S'antiprima non at pòtidu carrigare",
       tryAgain: 'Torra a proare',
       restarting: 'OpenAmer est torrende a aviare...',
       askRestart: 'Pedi a OpenAmer de torrare a aviare su serbidore',
-      restartingTitle: 'Torrende a aviare su serbidore de s\'antiprima',
-      restartingMessage: 'OpenAmer est traballende in segundu pianu. Guarda sa consola de s\'antiprima pro su progressu.',
+      restartingTitle: "Torrende a aviare su serbidore de s'antiprima",
+      restartingMessage:
+        "OpenAmer est traballende in segundu pianu. Guarda sa consola de s'antiprima pro su progressu.",
       restartFailed: 'Su torrare a aviare su serbidore est fallidu',
-      hideConsole: 'Cua sa consola de s\'antiprima',
-      showConsole: 'Mustra sa consola de s\'antiprima',
-      hideDevTools: 'Cua is DevTools de s\'antiprima',
-      openDevTools: 'Aberi is DevTools de s\'antiprima',
+      hideConsole: "Cua sa consola de s'antiprima",
+      showConsole: "Mustra sa consola de s'antiprima",
+      hideDevTools: "Cua is DevTools de s'antiprima",
+      openDevTools: "Aberi is DevTools de s'antiprima",
       unknownError: 'Errore disconnotu',
-      restartedTitle: 'Serbidore de s\'antiprima torradu a aviare',
-      reloadingNow: 'Torrende a carrigare s\'antiprima como.',
+      restartedTitle: "Serbidore de s'antiprima torradu a aviare",
+      reloadingNow: "Torrende a carrigare s'antiprima como.",
       lookingRestart: taskId => `OpenAmer est chirchende unu serbidore de anteprima de torrare a aviare (${taskId})`,
       startRestartFailed: message => `Non si podet aviare sa torrada a aviare de su serbidore: ${message}`,
-      finishedRestarting: message => `OpenAmer at acabau de torrare a aviare su serbidore de anteprima${message ? `: ${message}` : ''}`,
+      finishedRestarting: message =>
+        `OpenAmer at acabau de torrare a aviare su serbidore de anteprima${message ? `: ${message}` : ''}`,
       failedRestarting: message => `Sa torrada a aviare de su serbidore est fallida: ${message}`,
-      restartFailedTitle: 'Sa torrada a aviare de s\'anteprima est fallida',
+      restartFailedTitle: "Sa torrada a aviare de s'anteprima est fallida",
       restartFailedMessage: 'OpenAmer non at pòtidu torrare a aviare su serbidore.',
-      stillWorking: 'OpenAmer est galu traballende, ma non est arribau galu perunu resurtadu de sa torrada a aviare. Su cumandu de su serbidore podet èssere in esecutzione in primu pianu.',
-      workspaceReloading: 'S\'ispàtziu de traballu est cambiau, torrende a carrigare s\'anteprima',
+      stillWorking:
+        'OpenAmer est galu traballende, ma non est arribau galu perunu resurtadu de sa torrada a aviare. Su cumandu de su serbidore podet èssere in esecutzione in primu pianu.',
+      workspaceReloading: "S'ispàtziu de traballu est cambiau, torrende a carrigare s'anteprima",
       fileChanged: url => `Su documentu est cambiau, torrende a carrigare s'anteprima: ${url}`,
       filesChanged: (count, url) => `${count} modìficas de documentos, torrende a carrigare s'anteprima: ${url}`,
       watchFailed: message => `Non si podet controllare su documentu de anteprima: ${message}`,
-      moduleMimeDescription: 'Is iscrittos de mòdulu benint servidos cun su tipu MIME isballiadu. Custu normalmente cheret nàrrere chi unu serbidore de documentos istàticos est servende un\'aplicatzione Vite/React imbetze de su serbidore de isvilupu de su progetu.',
+      moduleMimeDescription:
+        "Is iscrittos de mòdulu benint servidos cun su tipu MIME isballiadu. Custu normalmente cheret nàrrere chi unu serbidore de documentos istàticos est servende un'aplicatzione Vite/React imbetze de su serbidore de isvilupu de su progetu.",
       loadFailedConsole: (code, message) => `Càrriga fallida${code ? ` (${code})` : ''}: ${message}`,
       unreachableDescription: 'No si podet arribare a sa pàgina de anteprima.',
       openTarget: url => `Aperi ${url}`,
-      fallbackTitle: 'Anteprima',
+      fallbackTitle: 'Anteprima'
     },
     closeTab: label => `Serra ${label}`,
     binaryBody: label => `Visualizare ${label} podet mustrare testu illegibile.`,
     largeBody: (label, size) => `${label} est ${size}. OpenAmer ammustretet s'primu 512 KB.`,
     noInlineBody: mimeType => `${mimeType || 'This file type'} podet ancora èntrare comu contestu.`,
-    saveFailed: message => `Impossìdere salvare: ${message}`,
+    saveFailed: message => `Impossìdere salvare: ${message}`
   },
   assistant: {
     tool: {
@@ -1569,117 +1632,117 @@ export const sc = defineLocale({
         session_search_recall: {
           done: 'Cronologia de sesiones chirchadas',
           pending: 'Chirchendu cronologia de sesiones',
-          pendingAction: 'Chirchendu',
+          pendingAction: 'Chirchendu'
         },
         terminal: {
           done: 'Comandu esjestidu',
           pending: 'Comandu in execuzzione',
-          pendingAction: 'In execuzzione',
+          pendingAction: 'In execuzzione'
         },
         todo: {
           done: 'Furas atualizadas',
           pending: 'Actualizende furas',
-          pendingAction: 'Actualizende',
+          pendingAction: 'Actualizende'
         },
         vision_analyze: {
           done: 'Immagine analizzada',
           pending: 'Analizende immagine',
-          pendingAction: 'Analizende',
+          pendingAction: 'Analizende'
         },
         web_extract: {
           done: 'Pagu web leghida',
           pending: 'Leghende pagu web',
-          pendingAction: 'Leghende',
+          pendingAction: 'Leghende'
         },
         web_search: {
           done: 'Web chirchada',
           pending: 'Chirchendu in su web',
-          pendingAction: 'Chirchendu',
+          pendingAction: 'Chirchendu'
         },
         write_file: {
           done: 'File modificadu',
           pending: 'Modificande file',
-          pendingAction: 'Modificande',
+          pendingAction: 'Modificande'
         },
         browser_fill: {
           pendingAction: 'Impletamentu',
           done: 'Campu de furmulario compiladu',
-          pending: 'Compilazione de unu campu de furmulario',
+          pending: 'Compilazione de unu campu de furmulario'
         },
         browser_navigate: {
           done: 'Pagina abierta',
           pending: 'Apertura de pagina',
-          pendingAction: 'Apertura',
+          pendingAction: 'Apertura'
         },
         browser_snapshot: {
           done: 'Snapshot de pagina capturadu',
           pending: 'Capturandu snapshot de pagina',
-          pendingAction: 'Capturandu',
+          pendingAction: 'Capturandu'
         },
         browser_take_screenshot: {
           done: 'Screenshot capturadu',
           pending: 'Capturandu screenshot',
-          pendingAction: 'Capturandu',
+          pendingAction: 'Capturandu'
         },
         browser_type: {
           done: 'Digitadu in pagina',
           pending: 'Digitande in pagina',
-          pendingAction: 'Digitandu',
+          pendingAction: 'Digitandu'
         },
         clarify: {
           done: 'Domandà fintzada',
           pending: 'Fintendu sa domandà',
-          pendingAction: 'Fintendu',
+          pendingAction: 'Fintendu'
         },
         cronjob: {
           done: 'Travagliu cron',
           pending: 'Programandu travagliu cron',
-          pendingAction: 'Programandu',
+          pendingAction: 'Programandu'
         },
         edit_file: {
           done: 'File editadu',
           pending: 'Editande file',
-          pendingAction: 'Editandu',
+          pendingAction: 'Editandu'
         },
         execute_code: {
           done: 'Codici esecutadu',
           pending: 'Scriptere',
-          pendingAction: 'Scriptere',
+          pendingAction: 'Scriptere'
         },
         image_generate: {
           done: 'Immagine generadu',
           pending: 'Generande immagine',
-          pendingAction: 'Generandu',
+          pendingAction: 'Generandu'
         },
         list_files: {
           done: 'File listados',
           pending: 'Listando file',
-          pendingAction: 'Listandu',
+          pendingAction: 'Listandu'
         },
         patch: {
           done: 'File patchadu',
           pending: 'Patchande file',
-          pendingAction: 'Patchandu',
+          pendingAction: 'Patchandu'
         },
         read_file: {
           done: 'File letidu',
           pending: 'Letende file',
-          pendingAction: 'Letende',
+          pendingAction: 'Letende'
         },
         search_files: {
           done: 'File cercados',
           pending: 'Cercando file',
-          pendingAction: 'Cercande',
+          pendingAction: 'Cercande'
         },
         browser_click: {
           done: 'Elementu de pàgina cliccadu',
           pending: 'Cliccamentu de unu elementu de pàgina',
-          pendingAction: 'Cliccamentu',
-        },
+          pendingAction: 'Cliccamentu'
+        }
       },
       code: 'Còdighe',
       copyCode: 'Còpia còdighe',
-      renderingImage: 'Rendende s\'immàgine',
+      renderingImage: "Rendende s'immàgine",
       copyOutput: 'Còpia essida',
       copyCommand: 'Còpia cumandu',
       copyContent: 'Còpia cuntenutu',
@@ -1710,11 +1773,11 @@ export const sc = defineLocale({
         ran: 'Executadu',
         running: 'In esecuzione',
         ranCode: 'Codighi executadu',
-        runningCode: 'Scrittura de codighi',
+        runningCode: 'Scrittura de codighi'
       },
       prefixes: {
         browser: 'Navigador',
-        web: 'Rete',
+        web: 'Rete'
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,
@@ -1722,8 +1785,8 @@ export const sc = defineLocale({
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `In esecuzione ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `In esecuzione ${action.toLowerCase()}`,
-      },
+        runningTool: action => `In esecuzione ${action.toLowerCase()}`
+      }
     },
     thread: {
       loadingSession: 'Carrighende sa sessione',
@@ -1734,9 +1797,9 @@ export const sc = defineLocale({
       refresh: 'Annoa',
       moreActions: 'Prus atziones',
       branchNewChat: 'Ramu in tzata noa',
-      dismissError: 'Iscarta s\'errore',
+      dismissError: "Iscarta s'errore",
       readAloudFailed: 'Lèghere in boghe faddidu',
-      preparingAudio: 'Apprestende s\'àudiu...',
+      preparingAudio: "Apprestende s'àudiu...",
       stopReading: 'Firma sa leghidura',
       readAloud: 'Lèghe in boghe',
       editMessage: 'Modìfica su messàgiu',
@@ -1747,21 +1810,23 @@ export const sc = defineLocale({
       restoreCheckpoint: 'Riprìstina su puntu de controllu',
       restoreFromHere: 'Riprìstina su puntu de controllu — torra a esecutare da custu invitu',
       restoreTitle: 'Riprìstina a custu puntu de controllu?',
-      restoreBody: 'Totu su chi sighit custu invitu est bogadu dae sa conversatzione, e s\'invitu torrat a esecutare da inoghe.',
+      restoreBody:
+        "Totu su chi sighit custu invitu est bogadu dae sa conversatzione, e s'invitu torrat a esecutare da inoghe.",
       restoreConfirm: 'Riprìstina & torra a esecutare',
       restoreNext: 'Riprìstina su puntu de controllu imbeniente',
       goForward: 'Bae in antis',
       sendEdited: 'Imbia su messàgiu modificadu',
       attachingFile: 'Allighende...',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       today: time => `Oe, ${time}`,
-      yesterday: time => `Eris, ${time}`,
+      yesterday: time => `Eris, ${time}`
     },
     approval: {
       gatewayDisconnected: 'Sa porta de intrada de OpenAmer no est collegada',
-      sendFailed: 'No s\'est pòtidu imbiare sa risposta de aprobatzione',
+      sendFailed: "No s'est pòtidu imbiare sa risposta de aprobatzione",
       run: 'Esecuta',
       command: 'Cumandu',
       moreOptions: 'Prus opsiones de aprobatzione',
@@ -1771,7 +1836,8 @@ export const sc = defineLocale({
       reject: 'Refuda',
       alwaysTitle: 'Permite semper custu cumandu?',
       alwaysAllow: 'Permite semper',
-      alwaysDescription: pattern => `Custu agiunghet su modellu “${pattern}” a sa lista de permessos permanentes (~/.openamer/config.yaml). OpenAmer non at a torrare a preguntare pro cumandos che custu — in custa sessione o in una futura.`,
+      alwaysDescription: pattern =>
+        `Custu agiunghet su modellu “${pattern}” a sa lista de permessos permanentes (~/.openamer/config.yaml). OpenAmer non at a torrare a preguntare pro cumandos che custu — in custa sessione o in una futura.`
     },
     clarify: {
       notReady: 'Sa rechesta de crarimentu no est galu pronta',
@@ -1785,19 +1851,21 @@ export const sc = defineLocale({
       continueLabel: 'Sighi',
       lateAnswer: (question, choice) => `In risposta a: "${question}" — sa risposta mia: ${choice}`,
       lateAnswerTip: 'Iscrie custa risposta comente messàgiu de sighida',
-      lateAnswerHint: 'Custa pregunta no est prus isetende. Sèbera un\'opzione pro dda iscriere comente messàgiu de sighida.',
-    },
+      lateAnswerHint:
+        "Custa pregunta no est prus isetende. Sèbera un'opzione pro dda iscriere comente messàgiu de sighida."
+    }
   },
   prompts: {
     gatewayDisconnected: 'OpenAmer gateway non est connectadu',
     sudoSendFailed: 'No si potet inviare sa password sudo',
     secretSendFailed: 'No si potet inviare su segretu',
     sudoTitle: 'Password de amministratore',
-    sudoDesc: 'OpenAmer pighet sa password sudo tuo pro essecutare unu comandu privilegiau. Inviat sulu a tuu agent local.',
+    sudoDesc:
+      'OpenAmer pighet sa password sudo tuo pro essecutare unu comandu privilegiau. Inviat sulu a tuu agent local.',
     sudoPlaceholder: 'Password sudo',
     secretTitle: 'Segretu necessariu',
     secretDesc: 'OpenAmer pighet una credenziale pro continuare.',
-    secretPlaceholder: 'Valor de su segretu',
+    secretPlaceholder: 'Valor de su segretu'
   },
   desktop: {
     audioReadFailed: 'No si potet leghere s’audio registratu',
@@ -1809,12 +1877,12 @@ export const sc = defineLocale({
     desktopCommands: 'Comandos de desktop',
     yoloArmed: 'YOLO prontu pro custu chat',
     yoloOff: 'YOLO disactivadu',
-    downloadImage: 'Iscàrriga s\'immàgine',
-    savingImage: 'Sarvende s\'immàgine',
-    imagePreviewFailed: 'Anteprima de s\'immàgine fallida',
+    downloadImage: "Iscàrriga s'immàgine",
+    savingImage: "Sarvende s'immàgine",
+    imagePreviewFailed: "Anteprima de s'immàgine fallida",
     imageAttach: 'Allegà immàgine',
-    imageWriteFailed: 'No si podet iscriere s\'immàgine in discu.',
-    imageAttachFailed: 'Allegada de s\'immàgine fallida',
+    imageWriteFailed: "No si podet iscriere s'immàgine in discu.",
+    imageAttachFailed: "Allegada de s'immàgine fallida",
     attachImages: 'Allegà immàgines',
     clipboard: 'Appuntos',
     noClipboardImage: 'Nissuna immàgine in sos appuntos',
@@ -1825,14 +1893,15 @@ export const sc = defineLocale({
       timedOut: 'Tempus iscadu a isetare su gateway. `openamer gateway` est in cursu?',
       success: platform => `Tramandadu a ${platform}. Torra a sighire inoghe cando boles.`,
       systemNote: platform => `↻ Tramandadu a ${platform} — torra a sighire inoghe cando boles.`,
-      failed: error => `Tramandu fallidu: ${error}`,
+      failed: error => `Tramandu fallidu: ${error}`
     },
     skillCommandsAvailable: count => `${count} cumandos de abilidade disponìbiles.`,
     warningLine: message => `avvisu: ${message}`,
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} pro custa sessione`,
     yoloTitle: 'YOLO',
-    yoloToggleFailed: 'No si po\' alternare YOLO',
-    profileStatus: current => `Profilu: ${current}. Impiega /profile <name> o su selettore "Sessione nova" pro cumenzare una chat in unu aliu profilu.`,
+    yoloToggleFailed: "No si po' alternare YOLO",
+    profileStatus: current =>
+      `Profilu: ${current}. Impiega /profile <name> o su selettore "Sessione nova" pro cumenzare una chat in unu aliu profilu.`,
     unknownProfile: 'Profilu disconhejutu',
     noProfileNamed: (target, available) => `Nissun profilu nominadu "${target}". Disponibles: ${available}`,
     newChatsProfile: name => `Sa chat nova usarà su profilu ${name}.`,
@@ -1843,7 +1912,8 @@ export const sc = defineLocale({
     editFailed: 'Fallit a modificare',
     resumeFailed: 'Fallit a continuare',
     resumeStrandedTitle: "No si po' carricare sa sessione",
-    resumeStrandedBody: 'Sa connessione a sa sessione est fallita e i tentativi automaticos ant cedidu. Verifica chi su gateway est in esecuzione, epo torra a tentare.',
+    resumeStrandedBody:
+      'Sa connessione a sa sessione est fallita e i tentativi automaticos ant cedidu. Verifica chi su gateway est in esecuzione, epo torra a tentare.',
     resumeRetry: 'Torra a tentare',
     nothingToBranch: 'Nudda de ramificare',
     branchNeedsChat: 'Cumenza o continua una chat prima de ramificare sa chat.',
@@ -1857,7 +1927,8 @@ export const sc = defineLocale({
     archiveFailed: 'Fallit a archiviare',
     cwdChangeFailed: 'Fallit a cambiare sa cartella de traballu',
     cwdStagedTitle: 'Cartella de traballu preparada',
-    cwdStagedMessage: 'Reinitzia su backend de desktop pro aplicare is cambiamentos de sa cartella de traballu a sa sessione ativa.',
+    cwdStagedMessage:
+      'Reinitzia su backend de desktop pro aplicare is cambiamentos de sa cartella de traballu a sa sessione ativa.',
     modelSwitchFailed: 'Fallit a cambiare de modellu',
     sessionExported: 'Sessione esportada',
     sessionExportFailed: 'Non si podet esportare sa sessione',
@@ -1865,22 +1936,23 @@ export const sc = defineLocale({
     downloadStarted: 'Iscarrigamentu cumintzadu',
     restartToUseSaveImage: 'Reavvia OpenAmer Desktop pro impiegare Sarva imagine.',
     restartToSaveImages: 'Reavvia OpenAmer Desktop pro sarvare sas immàgines',
-    imageDownloadFailed: 'Iscarrigamentu de s\'imagine fallidu',
-    openImage: 'Aberi s\'imagine',
+    imageDownloadFailed: "Iscarrigamentu de s'imagine fallidu",
+    openImage: "Aberi s'imagine"
   },
   skills: {
     archive: 'Archìvia',
     skillArchivedTitle: 'Abilidade archiviada',
     skillArchivedMessage: 'Restaurabile cun openamer curator restore.',
     hub: {
-      searchPlaceholder: 'Chirca in s\'hub de abilidades',
+      searchPlaceholder: "Chirca in s'hub de abilidades",
       search: 'Chirca',
       searching: 'Chirchende...',
       connectingHubs: 'Connettende a sos hub de abilidades...',
       connectedHubs: 'Hub connettidos:',
       featured: 'Abilidades in evidèntzia',
-      landingHint: 'Chirca in s\'hub pro navigare sas abilidades installàbiles dae s\'inditu oficiale, GitHub e fontes de comunidade.',
-      noResults: 'Peruna abilidade corrispondente agatada in s\'hub.',
+      landingHint:
+        "Chirca in s'hub pro navigare sas abilidades installàbiles dae s'inditu oficiale, GitHub e fontes de comunidade.",
+      noResults: "Peruna abilidade corrispondente agatada in s'hub.",
       installed: 'Installadas',
       install: 'Installa',
       installing: 'Installende...',
@@ -1893,11 +1965,11 @@ export const sc = defineLocale({
       scanning: 'Iscansionende...',
       close: 'Serra',
       files: 'Archivos',
-      noReadme: 'Cust\'abilidade non tenet anteprima de SKILL.md.',
+      noReadme: "Cust'abilidade non tenet anteprima de SKILL.md.",
       trust: {
         builtin: 'integratu',
         trusted: 'fidu',
-        community: 'comunidade',
+        community: 'comunidade'
       },
       verdictSafe: 'Seguru',
       verdictCaution: 'Cautela',
@@ -1907,17 +1979,17 @@ export const sc = defineLocale({
       policyBlock: 'Installatzione blocada dae sa polìtica',
       noFindings: 'Perunu problema de seguridade agatadu.',
       updateStarted: 'Agiornende sas abilidades installadas...',
-      actionFailed: 'Atzione de s\'abilidade fallida',
+      actionFailed: "Atzione de s'abilidade fallida",
       actionLog: 'Registru de sas atziones',
-      loadFailed: 'Carrigamentu de s\'hub de abilidades fallidu',
-      previewFailed: 'Anteprima de s\'abilidade fallida',
+      loadFailed: "Carrigamentu de s'hub de abilidades fallidu",
+      previewFailed: "Anteprima de s'abilidade fallida",
       scanFailed: 'Iscansionamentu de seguridade fallidu',
       resultCount: (count, ms) => `${count} resurtadu${count === 1 ? '' : 's'}${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `Tempus iscàdidu: ${sources}`,
       findings: count => `${count} resurtadu${count === 1 ? '' : 's'}`,
       installStarted: name => `Installende ${name}...`,
       uninstallStarted: name => `Disinstallende ${name}...`,
-      searchFailed: 'Chirca in su tzentru faddida',
+      searchFailed: 'Chirca in su tzentru faddida'
     },
     tabSkills: 'Abilidades',
     tabToolsets: 'Istrumentos',
@@ -1930,13 +2002,14 @@ export const sc = defineLocale({
     refreshing: 'Atualizende sas abilidades',
     loading: 'Carrighende sas capacidades...',
     noSkillsTitle: 'Peruna abilidade agatada',
-    noSkillsDesc: 'Pròva una chirca prus ampla o un\'àtera categoria.',
+    noSkillsDesc: "Pròva una chirca prus ampla o un'àtera categoria.",
     noToolsetsTitle: 'Perunu grupu de ainas agatadu',
     noToolsetsDesc: 'Pròva una chirca prus ampla.',
     noDescription: 'Peruna descritzione.',
     configured: 'Cunfiguradu',
     needsKeys: 'Rechere craes',
-    visionModelHint: 'Sa visione impreat sa cunfiguratzione de su modellu ausiliàriu — su modellu chi pò elaborare imàgines si sèberat in cue, non pro ònnia fornitore inoghe.',
+    visionModelHint:
+      'Sa visione impreat sa cunfiguratzione de su modellu ausiliàriu — su modellu chi pò elaborare imàgines si sèberat in cue, non pro ònnia fornitore inoghe.',
     visionModelLink: 'Sèbera su modellu de visione in Cunfiguratzione → Modellos',
     toolsetsEnabled: (enabled, total) => `${enabled}/${total} conjuntos de istrumentos abilitados`,
     configureToolset: label => `Cunfigura ${label}`,
@@ -1962,19 +2035,20 @@ export const sc = defineLocale({
     provenance: {
       agent: 'Imparadu',
       bundled: 'Integradu',
-      hub: 'Tzentru',
+      hub: 'Tzentru'
     },
     emptyNoneFound: noun => `Perunu ${noun} agatadu`,
     emptyNothingMatches: query => `Nudda currispondet a “${query}”.`,
     emptyNoneAvailable: noun => `Ancora perunu ${noun} a disponimentu.`,
-    changesApplyNewSessions: 'Sas modìficas s\'àplicant a sas sessiones noas.',
+    changesApplyNewSessions: "Sas modìficas s'àplicant a sas sessiones noas.",
     skillUpdated: 'Capatzidade atualizada',
     edit: 'Modìfica',
     tabPlugins: 'Estensiones',
     searchPlugins: 'Cerca plugins...',
     pluginsCount: n => `${n} plugin`,
     pluginsEmptyTitle: 'No plugins agatados',
-    pluginsEmptyDesc: 'Installa unu dae un repo Git de sos deas — is plugins de agent restant inertes fintzas chi si abilitados.',
+    pluginsEmptyDesc:
+      'Installa unu dae un repo Git de sos deas — is plugins de agent restant inertes fintzas chi si abilitados.',
     pluginsNoMatch: 'Nissunu plugin correspundit a custu ricerca',
     pluginsLoadFailed: 'No podet carrigare plugins',
     pluginsInstall: 'Installa',
@@ -1988,17 +2062,20 @@ export const sc = defineLocale({
     pluginsSearchFailed: 'Cerca in GitHub fallida',
     pluginsDiscoverAction: query => `Cerca in GitHub pro "${query}"`,
     pluginsDiscoverResults: (n, query) => `${n} depòsitos etiquetados openamer-plugin pro "${query}"`,
-    pluginsDiscoverEmpty: query => `Nissunu in GitHub pro "${query}" — sa ricerca at a agata sultis repositorios chi tenent su topic openamer-plugin, e sa ricerca non autenticada in GitHub est limitada de taxa. Installa un owner/repo precisu deas in su deas inoghe.`,
+    pluginsDiscoverEmpty: query =>
+      `Nissunu in GitHub pro "${query}" — sa ricerca at a agata sultis repositorios chi tenent su topic openamer-plugin, e sa ricerca non autenticada in GitHub est limitada de taxa. Installa un owner/repo precisu deas in su deas inoghe.`,
     pluginsStatusInactive: 'inattivu',
-    pluginsToggleFailed: 'No podet cambià su statu de su plugin',
+    pluginsToggleFailed: 'No podet cambià su statu de su plugin'
   },
   sidebar: {
     projects: {
       copyPath: 'Còpia su caminu',
       removeFromSidebar: 'Cua dae sa barra laterale',
       createFailed: 'Non si podet creare su progetu',
-      staleBackend: 'Agiorna su backend de OpenAmer pro creare progetos — su backend tuo est prus betzu de custa aplicatzione de desktop (Impostatziones → Agiornamentos → Backend).',
-      deleteConfirm: 'Custu bogat su progetu sarvadu dae OpenAmer. Sos archivos, sos repositorios git e sos worktrees abarant intocados.',
+      staleBackend:
+        'Agiorna su backend de OpenAmer pro creare progetos — su backend tuo est prus betzu de custa aplicatzione de desktop (Impostatziones → Agiornamentos → Backend).',
+      deleteConfirm:
+        'Custu bogat su progetu sarvadu dae OpenAmer. Sos archivos, sos repositorios git e sos worktrees abarant intocados.',
       startWork: 'Worktree nou',
       newWorktreeTitle: 'Worktree nou',
       newWorktreeDesc: 'Nòmina su ramu pro custu worktree.',
@@ -2018,24 +2095,26 @@ export const sc = defineLocale({
       noBranches: 'Perunu ramu agatadu',
       removeWorktree: 'Boga su worktree',
       removeWorktreeFailed: 'Non si podet bogare su worktree (modìficas no commitidas?)',
-      removeWorktreeConfirm: 'Boga·lu dae git (cantzellat sa cartella de su worktree; su ramu abarrat), o cua·lu petzi dae sa barra laterale e lassa su worktree in su discu.',
-      removeWorktreeDirty: 'Custu worktree tenet modìficas no commitidas. Boga·lu a fortza (iscarta cussas modìficas), o cua sa carrera e lassa·lu in su discu.',
+      removeWorktreeConfirm:
+        'Boga·lu dae git (cantzellat sa cartella de su worktree; su ramu abarrat), o cua·lu petzi dae sa barra laterale e lassa su worktree in su discu.',
+      removeWorktreeDirty:
+        'Custu worktree tenet modìficas no commitidas. Boga·lu a fortza (iscarta cussas modìficas), o cua sa carrera e lassa·lu in su discu.',
       forceRemove: 'Boga a fortza',
       back: 'Totu sos progetos',
       sectionLabel: 'Progetos',
       newButton: 'Progetu nou',
       createTitle: 'Progetu nou',
-      createDesc: 'Dona un nùmene a un\'ispàtziu de traballu e annade una o prus cartellas.',
+      createDesc: "Dona un nùmene a un'ispàtziu de traballu e annade una o prus cartellas.",
       renameTitle: 'Renomina su progetu',
       addFolderTitle: 'Annanghe cartella',
       namePlaceholder: 'es. Skunkworks',
       foldersLabel: 'Cartellas',
       ideaLabel: 'Idei',
-      ideaPlaceholder: "De chi tratat custu progetu? (sarvadu in IDEA.md)",
+      ideaPlaceholder: 'De chi tratat custu progetu? (sarvadu in IDEA.md)',
       ideaGenerate: 'Gènera idea',
       ideaGenerating: 'Generende…',
       ideaShuffle: 'Mescamenta modellos',
-      noFolders: 'Galu non b\'at cartellas annanghidas.',
+      noFolders: "Galu non b'at cartellas annanghidas.",
       addFolder: 'Annanghe cartella',
       primaryBadge: 'primàriu',
       removeFolder: 'Bogar',
@@ -2051,7 +2130,7 @@ export const sc = defineLocale({
       branchOff: () => ({ after: '', before: 'branch off ' }),
       enter: label => `Aberi ${label}`,
       reorder: label => `Torra a ordinare ${label}`,
-      toggle: label => `Ativa/disativa ${label} sessiones`,
+      toggle: label => `Ativa/disativa ${label} sessiones`
     },
     loading: 'Carrighende…',
     loadMore: 'Carriga àteros',
@@ -2067,11 +2146,11 @@ export const sc = defineLocale({
       hideTabBar: 'Cua sa barra de sas linguetas',
       openInNewTab: 'Aberi in una lingueta noa',
       openInSplit: 'Abrè in partzidura',
-      copyIdFailed: 'Non si podet copiare s\'ID de sa sessione',
+      copyIdFailed: "Non si podet copiare s'ID de sa sessione",
       actionsFor: title => `Atziones pro ${title}`,
       sessionActions: 'Atziones de sa sessione',
       sessionRunning: 'Sessione in cursu',
-      needsInput: 'Tenet bisòngiu de s\'input tuo',
+      needsInput: "Tenet bisòngiu de s'input tuo",
       waitingForAnswer: 'A isetare sa risposta tua',
       finishedUnread: 'Finidu — non lèghidu',
       backgroundRunning: 'Tarea in segundu pianu in cursu',
@@ -2080,19 +2159,19 @@ export const sc = defineLocale({
       renamed: 'Nòmine cambiadu',
       renameFailed: 'Càmbiu de nòmine faddidu',
       renameTitle: 'Càmbia nòmine de sa sessione',
-      renameDesc: 'Dona a custa tzarrada unu tìtulu chi si nd\'ammentat. Lassa bòidu pro iscantzellare.',
+      renameDesc: "Dona a custa tzarrada unu tìtulu chi si nd'ammentat. Lassa bòidu pro iscantzellare.",
       untitledPlaceholder: 'Sessione chene tìtulu',
       untitledChat: id => `Tzarrada ${id}`,
       ageNow: 'como',
       ageDay: 'd',
       ageHour: 'o',
-      ageMin: 'min',
+      ageMin: 'min'
     },
     nav: {
       'new-session': 'Nova sesione',
       skills: 'Capacità',
       messaging: 'Messaggiu',
-      artifacts: 'Artefatos',
+      artifacts: 'Artefatos'
     },
     searchAria: 'Cerca sesiones',
     searchPlaceholder: 'Cerca sesiones…',
@@ -2122,21 +2201,24 @@ export const sc = defineLocale({
       yesterday: 'Eris',
       thisWeek: 'Custa chida in antis',
       lastWeek: 'Chida colada',
-      thisMonth: 'Custu mese in antis',
-    },
+      thisMonth: 'Custu mese in antis'
+    }
   },
   updates: {
     applyStatus: {
       preparing: 'Agiurnende su backend…',
       pulling: 'Backend in agiurnamentu…',
-      restarting: 'Su backend si reaviat pro carrigare s\'agiurnamentu…',
+      restarting: "Su backend si reaviat pro carrigare s'agiurnamentu…",
       notAvailable: 'Agiurnamentu non disponìbile pro custu backend.',
       failed: 'Agiurnamentu de su backend fallidu.',
-      noReturn: 'Su backend no est torradu in lìnia. S\'agiurnamentu podet non esser cumpletadu — controlla s\'host de su backend.',
+      noReturn:
+        "Su backend no est torradu in lìnia. S'agiurnamentu podet non esser cumpletadu — controlla s'host de su backend."
     },
     appErrors: {
-      updateLocked: 'Agiurnamentu interrùmpidu: un\'àtera ventana de OpenAmer o un terminale chi esecutat openamer tenet custa installatzione aberta. Serralu e torra a proare.',
-      updateFailed: 'S\'agiurnamentu no est cumpletadu. Non ti preocupes — non s\'est pèrdidu nudda. Podes torrare a proare como.',
+      updateLocked:
+        "Agiurnamentu interrùmpidu: un'àtera ventana de OpenAmer o un terminale chi esecutat openamer tenet custa installatzione aberta. Serralu e torra a proare.",
+      updateFailed:
+        "S'agiurnamentu no est cumpletadu. Non ti preocupes — non s'est pèrdidu nudda. Podes torrare a proare como."
     },
     stages: {
       idle: 'Aprestande…',
@@ -2145,44 +2227,50 @@ export const sc = defineLocale({
       pull: 'Casi a puntu…',
       pydeps: 'Acabende…',
       update: 'Agiornende OpenAmer…',
-      rebuild: 'Torrende a fraigare s\'aplicatzione de iscrivania…',
+      rebuild: "Torrende a fraigare s'aplicatzione de iscrivania…",
       restart: 'Torrende a aviare OpenAmer…',
       done: 'Agiornamento cumpredu',
       manual: 'Agiorna dae su terminale tuo',
-      guiSkew: 'Agiorna s\'aplicatzione de iscrivania',
-      error: 'Agiornamento in pausa',
+      guiSkew: "Agiorna s'aplicatzione de iscrivania",
+      error: 'Agiornamento in pausa'
     },
     checking: 'Chirchende agiornamentos…',
     checkFailedTitle: 'Non si podet controllare is agiornamentos',
     tryAgain: 'Torra a proare',
     notAvailableTitle: 'Agiornamento non disponìbile',
-    unsupportedMessage: 'Custa versione de OpenAmer non si podet agiornare dae intro de s\'aplicatzione.',
+    unsupportedMessage: "Custa versione de OpenAmer non si podet agiornare dae intro de s'aplicatzione.",
     connectionRetry: 'Controlla sa connessione e torra a proare.',
-    latestBody: 'Ses impreende s\'ùrtima versione.',
-    latestBodyBackend: 'Su servidore de segus est impreende s\'ùrtima versione.',
+    latestBody: "Ses impreende s'ùrtima versione.",
+    latestBodyBackend: "Su servidore de segus est impreende s'ùrtima versione.",
     allSetTitle: 'Totu a postu',
     availableTitle: 'Agiornamento nou disponìbile',
     availableBody: 'Una versione noa de OpenAmer est pronta pro s’installatzione.',
     availableTitleBackend: 'Atziornamentu de su backend a disponimentu',
     availableBodyBackend: 'Una versione prus noa de su backend de OpenAmer connessu est pronta pro s’installatzione.',
-    availableBodyNoChangelog: 'Una versione prus noa est pronta. Sos detàllios de sa versione no sunt a disponimentu pro custu tipu de installatzione.',
+    availableBodyNoChangelog:
+      'Una versione prus noa est pronta. Sos detàllios de sa versione no sunt a disponimentu pro custu tipu de installatzione.',
     updateNow: 'Atziorna immoe',
     maybeLater: 'Fortzis prus tardu',
     moreChanges: count => `+ ${count} Cambodian mudu${count === 1 ? '' : 's'} includidos.`,
     manualTitle: 'Atziorna dae su terminale',
-    manualBody: 'As installadu OpenAmer dae sa lìnia de cumandu, gasi fintzas sos atziornamentos si faghen inoghe. Incolla custu in su terminale tuo:',
+    manualBody:
+      'As installadu OpenAmer dae sa lìnia de cumandu, gasi fintzas sos atziornamentos si faghen inoghe. Incolla custu in su terminale tuo:',
     manualPickedUp: 'OpenAmer at a impreare sa versione noa sa pròssima borta chi l’avres.',
     guiSkewTitle: 'Atziorna s’aplicatzione de iscrivania',
-    guiSkewBody: 'Su backend est istadu atziornadu, ma su pachete de custa aplicatzione de iscrivania no est cambiadu. Atziorna o torra a installare s’aplicatzione de iscrivania OpenAmer (s’AppImage / .deb / .rpm tuo) pro l’adeguare.',
+    guiSkewBody:
+      'Su backend est istadu atziornadu, ma su pachete de custa aplicatzione de iscrivania no est cambiadu. Atziorna o torra a installare s’aplicatzione de iscrivania OpenAmer (s’AppImage / .deb / .rpm tuo) pro l’adeguare.',
     copy: 'Còpia',
     copied: 'Copiadu',
     done: 'Fatu',
-    applyingBody: 'S\'aggiornador de OpenAmer s\'ocupat in sa ventana sua e torrat a abèrrere OpenAmer in automaticu cando at acabau. Pro piàghere, non torres a abèrrere OpenAmer tu mentres s\'aggiornat.',
-    applyingBodyBackend: 'Su servidore remotu est aplichende s\'aggiornamentu e at a torrare a partire. OpenAmer si torrat a collegare in automaticu cando est torradu.',
-    applyingClose: 'Custa ventana at a serrare mentres s\'aggiornamentu est in cursu, e poi OpenAmer torrat a abèrrere a sa sola.',
-    errorTitle: 'S\'aggiornamentu non est acabau',
-    errorBody: 'Non ti preoccupes — no s\'est pèrdidu nudda. Podes torrare a proare como.',
-    notNow: 'Como no',
+    applyingBody:
+      "S'aggiornador de OpenAmer s'ocupat in sa ventana sua e torrat a abèrrere OpenAmer in automaticu cando at acabau. Pro piàghere, non torres a abèrrere OpenAmer tu mentres s'aggiornat.",
+    applyingBodyBackend:
+      "Su servidore remotu est aplichende s'aggiornamentu e at a torrare a partire. OpenAmer si torrat a collegare in automaticu cando est torradu.",
+    applyingClose:
+      "Custa ventana at a serrare mentres s'aggiornamentu est in cursu, e poi OpenAmer torrat a abèrrere a sa sola.",
+    errorTitle: "S'aggiornamentu non est acabau",
+    errorBody: "Non ti preoccupes — no s'est pèrdidu nudda. Podes torrare a proare como.",
+    notNow: 'Como no'
   },
   install: {
     stageStates: {
@@ -2190,41 +2278,46 @@ export const sc = defineLocale({
       running: 'Installende',
       succeeded: 'Fatu',
       skipped: 'Sartadu',
-      failed: 'Fallidu',
+      failed: 'Fallidu'
     },
-    oneTimeTitle: 'OpenAmer tenet bisòngiu de un\'installatzione ùnica',
+    oneTimeTitle: "OpenAmer tenet bisòngiu de un'installatzione ùnica",
     installCommand: 'Comandu de installatzione',
     copyCommand: 'Còpia comandu',
     viewDocs: 'Bìde documentos de installatzione',
-    installTo: 'S\'at a installare in',
-    retryAfterRun: 'L\'apo esecutadu -- torra a proare',
+    installTo: "S'at a installare in",
+    retryAfterRun: "L'apo esecutadu -- torra a proare",
     setupChoiceTitle: 'Cunfigura OpenAmer Desktop',
-    setupChoiceDesc: 'Connete custa aplicatzione a un gateway OpenAmer chi giai esecutas, o installa OpenAmer in locale in custu computer.',
+    setupChoiceDesc:
+      'Connete custa aplicatzione a un gateway OpenAmer chi giai esecutas, o installa OpenAmer in locale in custu computer.',
     connectExistingTitle: 'Connete a OpenAmer esistenti',
     connectExistingShort: 'Connete esistenti',
-    connectExistingDesc: 'Usa un backend remotu cun un token de sessione o cun s\'accessu dae su navigadore. Non at a comintzare perunu installu locale.',
+    connectExistingDesc:
+      "Usa un backend remotu cun un token de sessione o cun s'accessu dae su navigadore. Non at a comintzare perunu installu locale.",
     installLocalTitle: 'Installa OpenAmer in locale',
     installLocalDesc: 'Iscàrriga OpenAmer, crea su ambiente Python suo, e esecuta su backend in custu computer.',
-    localStartUnavailable: 'S\'installatzione locale no at pòtidu comintzare. Torra a aviare OpenAmer Desktop e torra a proare.',
+    localStartUnavailable:
+      "S'installatzione locale no at pòtidu comintzare. Torra a aviare OpenAmer Desktop e torra a proare.",
     remoteSetupTitle: 'Connete a OpenAmer esistenti',
-    remoteSetupDesc: 'Inserta s\'URL de su gateway tuo. OpenAmer Desktop at a detetare si tenet bisòngiu de un token o de s\'accessu dae su navigadore.',
+    remoteSetupDesc:
+      "Inserta s'URL de su gateway tuo. OpenAmer Desktop at a detetare si tenet bisòngiu de un token o de s'accessu dae su navigadore.",
     remoteUrlTitle: 'URL de su gateway',
-    remoteUrlDesc: 'Usa s\'URL base de su gateway OpenAmer, incluende https:// cando est remotu.',
+    remoteUrlDesc: "Usa s'URL base de su gateway OpenAmer, incluende https:// cando est remotu.",
     remoteUrlPlaceholder: 'https://gateway.example.com/openamer',
-    probing: 'Detetende s\'autenticatzione de su gateway...',
+    probing: "Detetende s'autenticatzione de su gateway...",
     probeError: 'No fiat possìbile arribare a cussu gateway OpenAmer.',
     identityProvider: 'su frunidore de identidade tuo',
     authTitle: 'Autenticatzione',
     authSignedIn: 'Accessu dae su navigadore cumpletadu.',
     connected: 'Connetidu',
     signIn: 'Accede',
-    enterUrlFirst: 'Inserta prima un\'URL de gateway.',
-    unsupportedDesc: platform => `S'installatzione automatica de sa prima apertura no est ancora disponibile in ${platform}. Aberi Terminale e esecuta su cumandu de suta, poi torra a abèrrere custa aplicatzione. Sas aperturas imbenientes ant a saltare custu passu.`,
+    enterUrlFirst: "Inserta prima un'URL de gateway.",
+    unsupportedDesc: platform =>
+      `S'installatzione automatica de sa prima apertura no est ancora disponibile in ${platform}. Aberi Terminale e esecuta su cumandu de suta, poi torra a abèrrere custa aplicatzione. Sas aperturas imbenientes ant a saltare custu passu.`,
     authNeedsOauth: provider => `Intra cun ${provider} innantis de proare custu portale de accessu.`,
     signInWith: provider => `Intra cun ${provider}`,
-    signInIncomplete: 'Sa ventana de intrada s\'est serrada prima de cumpletare s\'autenticatzione.',
+    signInIncomplete: "Sa ventana de intrada s'est serrada prima de cumpletare s'autenticatzione.",
     tokenTitle: 'Token de sessione',
-    tokenDesc: 'Incolla su token de sessione dae s\'archìviu .env de su passadore remotu.',
+    tokenDesc: "Incolla su token de sessione dae s'archìviu .env de su passadore remotu.",
     pasteSessionToken: 'Incolla su token de sessione',
     incompleteSignInTest: 'Intra prima de proare custu passadore protèghidu dae OAuth.',
     incompleteTokenTest: 'Inserta un token de sessione prima de proare custu passadore.',
@@ -2235,46 +2328,49 @@ export const sc = defineLocale({
     failedTitle: 'Installatzione fallida',
     settingUpTitle: 'Cunfigurant OpenAmer Agent',
     finishingTitle: 'Acabende',
-    failedDesc: 'Una de is passadas de installatzione est fallida. In Windows, custu podet acuntèssere si un\'àtera istàntzia de OpenAmer CLI o de iscrivania est in cursu. Firma is istàntzias de OpenAmer chi sunt in cursu, e torra a proare. Controlla is detàllios in bassu o su registru de iscrivania pro sa trascrizione completa.',
-    activeDesc: 'Custa est una cunfiguratzione chi si faghet una bia ebbia. S\'installadore de OpenAmer est iscarreghende is dipendèntzias e cunfigurade sa màchina tua. Is aberturas imbenientes ant a brincare custa passada.',
+    failedDesc:
+      "Una de is passadas de installatzione est fallida. In Windows, custu podet acuntèssere si un'àtera istàntzia de OpenAmer CLI o de iscrivania est in cursu. Firma is istàntzias de OpenAmer chi sunt in cursu, e torra a proare. Controlla is detàllios in bassu o su registru de iscrivania pro sa trascrizione completa.",
+    activeDesc:
+      "Custa est una cunfiguratzione chi si faghet una bia ebbia. S'installadore de OpenAmer est iscarreghende is dipendèntzias e cunfigurade sa màchina tua. Is aberturas imbenientes ant a brincare custa passada.",
     progress: (completed, total) => `${completed} de ${total} passadas cumpletadas`,
     currentStage: stage => ` -- como: ${stage}`,
-    fetchingManifest: 'Recuperende su manifestu de s\'installadore...',
+    fetchingManifest: "Recuperende su manifestu de s'installadore...",
     error: 'Errore',
-    hideOutput: 'Cua s\'èssida de s\'installadore',
-    showOutput: 'Ammustra s\'èssida de s\'installadore',
+    hideOutput: "Cua s'èssida de s'installadore",
+    showOutput: "Ammustra s'èssida de s'installadore",
     lines: count => `${count} linia${count === 1 ? '' : 's'}`,
     noOutput: 'Nissuna èssida galu.',
     cancelling: 'Anullende...',
-    cancelInstall: 'Annulla s\'installatzione',
+    cancelInstall: "Annulla s'installatzione",
     transcriptSaved: 'Trascritzione completa sarvada in',
     copiedOutput: 'Copiadu!',
-    copyOutput: 'Còpia s\'essida',
-    reloadRetry: 'Torra a carrigare e torra a proare',
+    copyOutput: "Còpia s'essida",
+    reloadRetry: 'Torra a carrigare e torra a proare'
   },
   errors: {
     genericFailure: 'Carchi cosa est andada male',
-    boundaryTitle: 'Carchi cosa s\'est rùmpida in s\'interfache',
-    boundaryDesc: 'Sa vista at agatadu un\'errore imprevidu. Sas conversatziones e sas impostatziones tuas sunt seguras.',
+    boundaryTitle: "Carchi cosa s'est rùmpida in s'interfache",
+    boundaryDesc:
+      "Sa vista at agatadu un'errore imprevidu. Sas conversatziones e sas impostatziones tuas sunt seguras.",
     reloadWindow: 'Torra a carrigare sa ventana',
-    openLogs: 'Abèri sos registros',
+    openLogs: 'Abèri sos registros'
   },
   ui: {
     search: {
-      clear: 'Isbòida sa chirca',
+      clear: 'Isbòida sa chirca'
     },
     pagination: {
       label: 'paginatzione',
       previous: 'Ant.',
       previousAria: 'Bae a sa pàgina anteriore',
       next: 'Sig.',
-      nextAria: 'Bae a sa pàgina chi sighit',
+      nextAria: 'Bae a sa pàgina chi sighit'
     },
     sidebar: {
       title: 'Barra laterale',
       description: 'Amostat sa barra laterale mòbile.',
-      toggle: 'Càmbia sa barra laterale',
-    },
+      toggle: 'Càmbia sa barra laterale'
+    }
   },
   common: {
     apply: 'Aplica',
@@ -2315,7 +2411,7 @@ export const sc = defineLocale({
     update: 'Aggiornare',
     tryHint: term => `Proba “${term}”`,
     on: 'Acensu',
-    off: 'Apagadu',
+    off: 'Apagadu'
   },
   fileMenu: {
     revealFinder: 'Mustrare in Finder',
@@ -2330,7 +2426,7 @@ export const sc = defineLocale({
     renameLabel: 'Nome Nou',
     deleteTitle: name => `Eliminare ${name}?`,
     deleteBody: 'At a esser movidu a su Cestinu — podes restaurare de lì.',
-    pathCopied: 'Percorru copiatu',
+    pathCopied: 'Percorru copiatu'
   },
   boot: {
     ready: 'OpenAmer Desktop est prontu',
@@ -2340,43 +2436,47 @@ export const sc = defineLocale({
       loadingSettings: 'Carregande impostatziones OpenAmer',
       loadingSessions: 'Carregande sessions recentes',
       startingDesktopConnection: 'Iniziande connexione desktop',
-      startingOpenAmerDesktop: 'Iniziande OpenAmer Desktop…',
+      startingOpenAmerDesktop: 'Iniziande OpenAmer Desktop…'
     },
     errors: {
       backgroundExited: 'Prozessu in background de OpenAmer finidu.',
-      backgroundExitedDuringStartup: 'Su processo in background de OpenAmer s\'at finidu durante s\'arrancu.',
+      backgroundExitedDuringStartup: "Su processo in background de OpenAmer s'at finidu durante s'arrancu.",
       backendStopped: 'Backend istampadu',
-      desktopBootFailed: 'S\'arrancu de su Desktop fallidu',
+      desktopBootFailed: "S'arrancu de su Desktop fallidu",
       gatewayConnectionLost: 'Conexione cun sa gateway perdida',
       gatewaySignInRequired: 'Login gateway necessariu',
-      ipcBridgeUnavailable: 'Su bridge IPC de su Desktop no est dispònibile.',
+      ipcBridgeUnavailable: 'Su bridge IPC de su Desktop no est dispònibile.'
     },
     failure: {
       title: "OpenAmer no s'at podidu arrancare",
-      description: "Sa gateway in background no s'at arrancada. Proa unu de sos passos de recuperu sotzos. Nulla qui cancella sas tus conversatziones o impostatziones.",
+      description:
+        "Sa gateway in background no s'at arrancada. Proa unu de sos passos de recuperu sotzos. Nulla qui cancella sas tus conversatziones o impostatziones.",
       remoteTitle: 'Necessariu su login de sa gateway remota',
-      remoteDescription: 'Sa tùa sessione de gateway remota est espirada. Torra a fare login po torrare a connettere. Nulla qui cancella sas tus conversatziones o impostatziones.',
+      remoteDescription:
+        'Sa tùa sessione de gateway remota est espirada. Torra a fare login po torrare a connettere. Nulla qui cancella sas tus conversatziones o impostatziones.',
       retry: 'Riprova',
       repairInstall: 'Ripara instalatzione',
       useLocalGateway: 'Usa sa gateway locale',
       gatewaySettings: 'Impostatziones de sa gateway',
       back: 'Torra',
       openLogs: 'Apri sos logs',
-      repairHint: 'Sa riparatzione torrat a executa l\'instaladore e podet durare unos minutos in una machina nova.',
-      remoteSignInHint: signInLabel => `Fait logout de sa sessione de browser remota salvada, po apri ${signInLabel}. Usa sa gateway locale po cambiare al backend integradu invezze.`,
+      repairHint: "Sa riparatzione torrat a executa l'instaladore e podet durare unos minutos in una machina nova.",
+      remoteSignInHint: signInLabel =>
+        `Fait logout de sa sessione de browser remota salvada, po apri ${signInLabel}. Usa sa gateway locale po cambiare al backend integradu invezze.`,
       signOutAndSignIn: 'Iscir & Entrà',
-      remoteFailureHint: 'Controlla l\'URL de sa gateway e su login sotzo Impostatziones de sa gateway, o cambiat a sa gateway locale.',
+      remoteFailureHint:
+        "Controlla l'URL de sa gateway e su login sotzo Impostatziones de sa gateway, o cambiat a sa gateway locale.",
       hideRecentLogs: 'Ammutta log recenti',
       showRecentLogs: 'Mustra log recenti',
       signedInTitle: 'Accessu efectuadu',
       signedInMessage: 'In connessione de nou a sa porta remota…',
       signInIncompleteTitle: 'Accessu incompletu',
-      signInIncompleteMessage: 'Sa bentana de accessu serrat prima ca l\'autenticazione finisset.',
+      signInIncompleteMessage: "Sa bentana de accessu serrat prima ca l'autenticazione finisset.",
       signInFailed: 'Accessu fallidu',
       signInToRemoteGateway: 'Accede a sa porta remota',
       signInWithProvider: provider => `Accede cun ${provider}`,
-      identityProvider: 'su tuiu provedore de identidade',
-    },
+      identityProvider: 'su tuiu provedore de identidade'
+    }
   },
   notifications: {
     region: 'Notificaciones',
@@ -2389,7 +2489,8 @@ export const sc = defineLocale({
     copyDetail: 'Copiat detalhe',
     copyDetailFailed: 'No podiat copiare su detalhe de sa notificacione',
     backendOutOfDateTitle: 'Backend desactualizadu',
-    backendOutOfDateMessage: 'Su backend OpenAmer est più betzu de custu build desktop e podet non funcionare correttamente. Aggiorna po alineare los.',
+    backendOutOfDateMessage:
+      'Su backend OpenAmer est più betzu de custu build desktop e podet non funcionare correttamente. Aggiorna po alineare los.',
     installMethodUnsupportedTitle: 'Metodu de installatzione non supportadu',
     updateOpenAmer: 'Aggiorna OpenAmer',
     updateReadyTitle: 'Aggiornamentu prontu',
@@ -2399,11 +2500,12 @@ export const sc = defineLocale({
       elevenLabsNeedsKey: 'ElevenLabs STT nescit ELEVENLABS_API_KEY.',
       elevenLabsRejectedKey: 'ElevenLabs at rezzagadu sa chiave API (401).',
       gatewayAuthFailed: 'Autenticatzione gateway fallida — berrida to API_SERVER_KEY.',
-      methodNotAllowed: 'Su backend desktop at rezzagadu custa pitzida (405 Metodu Non Permissu). Proba a ristorare OpenAmer Desktop.',
+      methodNotAllowed:
+        'Su backend desktop at rezzagadu custa pitzida (405 Metodu Non Permissu). Proba a ristorare OpenAmer Desktop.',
       microphonePermission: 'Permissu microfonu rezzagadu.',
       openaiRejectedApiKey: 'OpenAI at rezzagadu sa chiave API.',
       openaiRejectedApiKeyWithStatus: status => `OpenAI at rezzagadu sa chiave API (${status} invalid_api_key).`,
-      openaiTtsNeedsKey: 'OpenAI TTS nescit VOICE_TOOLS_OPENAI_KEY o OPENAI_API_KEY.',
+      openaiTtsNeedsKey: 'OpenAI TTS nescit VOICE_TOOLS_OPENAI_KEY o OPENAI_API_KEY.'
     },
     voice: {
       configureSpeechToText: 'Configura speech-to-text po usare su modu boke.',
@@ -2422,7 +2524,7 @@ export const sc = defineLocale({
       transcriptionFailed: 'Transcrizzione de boze fallida',
       transcriptionUnavailable: 'Transcrizzione de boze no disonibile ancora.',
       tryRecordingAgain: 'Proba a registrare de nou.',
-      unavailable: 'Boze no disonibile',
+      unavailable: 'Boze no disonibile'
     },
     native: {
       approvalTitle: 'Approvatzione necessaria',
@@ -2435,11 +2537,12 @@ export const sc = defineLocale({
       turnErrorTitle: 'Turnu fallidu',
       backgroundDoneTitle: 'Tasca in background finida',
       backgroundFailedTitle: 'Attività in background fallida',
-      creditsTitle: 'Creditos',
-    },
+      creditsTitle: 'Creditos'
+    }
   },
   remoteDisplayBanner: {
-    message: reason => `Rendering software attivu — display remoto detettadu (${reason}). Accelerazione GPU desattivada po evitare su flickering.`,
+    message: reason =>
+      `Rendering software attivu — display remoto detettadu (${reason}). Accelerazione GPU desattivada po evitare su flickering.`
   },
   billingBlock: {
     titleOpenamer: 'Fora de creditos OpenAmer',
@@ -2447,7 +2550,7 @@ export const sc = defineLocale({
     fallbackMessage: 'Su to contu est fora de creditos. Aggiongi creditos po continuare.',
     openBilling: 'Apri fatturazione',
     addCredits: 'Aggiongi creditos',
-    dismiss: 'Ignora',
+    dismiss: 'Ignora'
   },
   titlebar: {
     hideSidebar: 'Ammenta barra laterale',
@@ -2467,16 +2570,16 @@ export const sc = defineLocale({
     layoutEditorTitle: 'Editor de layout — ⌘-click resetat layout',
     minimize: 'Minimiza',
     maximize: 'Massimiza',
-    closeWindow: 'Chiudi',
+    closeWindow: 'Chiudi'
   },
   language: {
     label: 'Limba',
-    description: 'Selzionare sa limba pro s\'interfàtzia desktop.',
+    description: "Selzionare sa limba pro s'interfàtzia desktop.",
     saving: 'Salvende sa limba…',
     saveError: 'Aggiornamentu de limba fallidu',
     switchTo: 'Cambià limba',
     searchPlaceholder: 'Bercare limbas…',
-    noResults: 'Nessuna limba trobada',
+    noResults: 'Nessuna limba trobada'
   },
   starmap: {
     title: 'Gràficu de sa memòria',
@@ -2491,9 +2594,11 @@ export const sc = defineLocale({
     loadFailed: 'Impossìbile carrigare su gràficu de sa memòria',
     loading: 'Carrighende…',
     emptyTitle: 'Ancora nudda de imparadu',
-    emptyDesc: 'A manu a manu chi OpenAmer creat cumpetèntzias e ammentos pro su traballu tuo, ant a aparèssere inoghe.',
+    emptyDesc:
+      'A manu a manu chi OpenAmer creat cumpetèntzias e ammentos pro su traballu tuo, ant a aparèssere inoghe.',
     share: 'Cumpartzi su mapa',
-    shareHint: 'Còpia su còdighe pro cumpartzire custu mapa, o incòlla·nde unu pro ddu carrigare. Includet isceti sa dispositzione, non su testu de sa memòria o de sas cumpetèntzias tuas.',
+    shareHint:
+      'Còpia su còdighe pro cumpartzire custu mapa, o incòlla·nde unu pro ddu carrigare. Includet isceti sa dispositzione, non su testu de sa memòria o de sas cumpetèntzias tuas.',
     shareTitle: 'Importa / esporta su mapa',
     sharePlaceholder: 'Incòlla unu còdighe de mapa…',
     copy: 'Còpia su còdighe de su mapa',
@@ -2503,7 +2608,7 @@ export const sc = defineLocale({
     importEmpty: 'Incolla unu còdighe de mapa pro dda carrigare.',
     importSuccess: nodes => `Carrigada una mapa cun ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`,
     importedBadge: 'mapa importada',
-    resetToMine: 'Torra a sa mapa mea',
+    resetToMine: 'Torra a sa mapa mea'
   },
   agents: {
     close: 'Serra is agentes',
@@ -2533,7 +2638,7 @@ export const sc = defineLocale({
     ageDays: days => `${days} die a inghìriu`,
     durationSeconds: seconds => `${seconds} seg`,
     durationMinutes: (minutes, seconds) => `${minutes} min ${seconds} seg`,
-    tokens: value => `${value} token`,
+    tokens: value => `${value} token`
   },
   messaging: {
     search: 'Chirca in sa messagistica...',
@@ -2548,7 +2653,7 @@ export const sc = defineLocale({
       not_configured: 'Bisòngiat cunfiguratzione',
       pending_restart: 'Bisòngiat torrare a aviare',
       retrying: 'Torrende a proare',
-      startup_failed: 'Aviamentu fallidu',
+      startup_failed: 'Aviamentu fallidu'
     },
     unknown: 'Disconnotu',
     hintPendingRestart: 'Torra a aviare su gateway dae sa barra de istadu pro aplicare custa modìfica.',
@@ -2561,7 +2666,8 @@ export const sc = defineLocale({
     required: 'Rechedidu',
     recommended: 'Racumandadu',
     advanced: count => `Avanzadu (${count})`,
-    noTokenNeeded: 'Custa prataforma non tenet bisognu de unu token inoghe. Imprea sa ghia de cunfiguratzione in subra, poi abilitala in sutta.',
+    noTokenNeeded:
+      'Custa prataforma non tenet bisognu de unu token inoghe. Imprea sa ghia de cunfiguratzione in subra, poi abilitala in sutta.',
     enabled: 'Abilitadu',
     disabled: 'Disabilitadu',
     unsavedChanges: 'Modìficas non sarvadas',
@@ -2587,127 +2693,126 @@ export const sc = defineLocale({
       TELEGRAM_BOT_TOKEN: {
         label: 'Token de su bot',
         help: 'Crea unu bot cun @BotFather, tando incolla su token chi ti donat.',
-        placeholder: 'Incolla su token de su bot Telegram',
+        placeholder: 'Incolla su token de su bot Telegram'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'IDs de utente Telegram permìtidos',
-        help: 'Cussizadu. IDs numèricos separados da virgulas, da @userinfobot. Chena custu, calesisiat podet iscrier in privadu a su bot tuo.',
+        help: 'Cussizadu. IDs numèricos separados da virgulas, da @userinfobot. Chena custu, calesisiat podet iscrier in privadu a su bot tuo.'
       },
       TELEGRAM_PROXY: {
         label: 'URL de proxy',
-        help: 'Serbit petzi in sas retes in ue Telegram est blocadu.',
+        help: 'Serbit petzi in sas retes in ue Telegram est blocadu.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Token de su bot',
-        help: 'Crea un\'aplicatzione in su Discord Developer Portal, annade unu bot, poi incolla su token suu.',
+        help: "Crea un'aplicatzione in su Discord Developer Portal, annade unu bot, poi incolla su token suu."
       },
       DISCORD_ALLOWED_USERS: {
         label: 'IDs de utente Discord permìtidos',
-        help: 'Cussizadu. IDs de utente Discord separados da virgulas.',
+        help: 'Cussizadu. IDs de utente Discord separados da virgulas.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Istile de risposta',
-        help: 'primu, totu, o disattivadu.',
+        help: 'primu, totu, o disattivadu.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Permite totu is utentes Discord',
-        help: 'Sviluppu solu. Si est veru, caleu podet mandare DM a su bot senza una lista de permissu.',
+        help: 'Sviluppu solu. Si est veru, caleu podet mandare DM a su bot senza una lista de permissu.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'ID de su canale de casa',
-        help: 'Canale inoghe su bot manda messàgios proattivos (output de cron, ricordos).',
+        help: 'Canale inoghe su bot manda messàgios proattivos (output de cron, ricordos).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Nùmene de su canale de casa',
-        help: 'Nùmene de visualizatzione pro su canale de casa in is logs e in su output de status.',
+        help: 'Nùmene de visualizatzione pro su canale de casa in is logs e in su output de status.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Permite totu is utentes iMessage',
-        help: 'Si est veru, omite sa lista de permissu de BlueBubbles.',
+        help: 'Si est veru, omite sa lista de permissu de BlueBubbles.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Permite totu is utentes Mattermost',
+        label: 'Permite totu is utentes Mattermost'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Canale de casa',
+        label: 'Canale de casa'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Permite totu is utentes QQ',
+        label: 'Permite totu is utentes QQ'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'Canale de casa QQ',
-        help: 'Canale o grupu predefinidu pro sa entrega de cron.',
+        help: 'Canale o grupu predefinidu pro sa entrega de cron.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'Nùmene de su canale de casa QQ',
+        label: 'Nùmene de su canale de casa QQ'
       },
       SLACK_BOT_TOKEN: {
         label: 'Token de su bot Slack',
         help: 'Usa su token de su bot dae OAuth & Permissions postu de instalare su app Slack.',
-        placeholder: 'Pega su token de su bot Slack',
+        placeholder: 'Pega su token de su bot Slack'
       },
       SLACK_APP_TOKEN: {
         label: 'Token de su app Slack',
         help: 'Usa su token de nivel de app necessàriu pro Socket Mode.',
-        placeholder: 'Pega su token de su app Slack',
+        placeholder: 'Pega su token de su app Slack'
       },
       SLACK_ALLOWED_USERS: {
         label: 'ID de utentes Slack permissu',
-        help: 'Recomandadu. ID de utentes Slack separadu cun virgula.',
+        help: 'Recomandadu. ID de utentes Slack separadu cun virgula.'
       },
       MATTERMOST_URL: {
         label: 'URL de su servidore',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Token de su bot',
+        label: 'Token de su bot'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'ID de utentes permissu',
-        help: 'Recomandadu. ID de utentes Mattermost separadu cun virgula.',
+        help: 'Recomandadu. ID de utentes Mattermost separadu cun virgula.'
       },
       MATRIX_HOMESERVER: {
         label: 'URL de su homeserver',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Token de accesu',
+        label: 'Token de accesu'
       },
       MATRIX_USER_ID: {
         label: 'ID de utente bot',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'ID de utentes Matrix permissu',
-        help: 'Recomandadu. ID de utentes separadu cun virgula in formatu @utente:servidore.',
+        help: 'Recomandadu. ID de utentes separadu cun virgula in formatu @utente:servidore.'
       },
       SIGNAL_HTTP_URL: {
         label: 'URL de su ponte Signal',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'URL de un ponte REST signal-cli in corsu.',
+        help: 'URL de un ponte REST signal-cli in corsu.'
       },
       SIGNAL_ACCOUNT: {
         label: 'Nùmeru de telefono',
-        help: 'Su nùmeru registradu cun su ponte signal-cli tuo.',
+        help: 'Su nùmeru registradu cun su ponte signal-cli tuo.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Utentes Signal permissu',
-        help: 'Recomandadu. Identificadores Signal separadu cun virgula.',
+        help: 'Recomandadu. Identificadores Signal separadu cun virgula.'
       },
       WHATSAPP_ENABLED: {
         label: 'Abilita su ponte WhatsApp',
-        help: 'Imposta automaticamente dae su toggle de suta. Deja inalteradu a menos chi saes chi ti servet.',
+        help: 'Imposta automaticamente dae su toggle de suta. Deja inalteradu a menos chi saes chi ti servet.'
       },
       WHATSAPP_MODE: {
-        label: 'Modo de ponte',
+        label: 'Modo de ponte'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Utentes WhatsApp permissu',
-        help: 'Recomandadu. Nùmeros de telefono o ID de WhatsApp separadu cun virgula.',
-      },
+        help: 'Recomandadu. Nùmeros de telefono o ID de WhatsApp separadu cun virgula.'
+      }
     },
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   webhooks: {
     search: 'Cerca webhooks...',
@@ -2717,7 +2822,8 @@ export const sc = defineLocale({
     hint: 'Is cambiamentos de sottoscritzione hot-reload una volta chi su receptor est in corsu. Sottoscritziones disattivadas refudant is eventus intrantes.',
     empty: 'Nissuna sottoscritzione de webhook ancora.',
     disabledTitle: 'Receptor de webhook disattivadu',
-    disabledBody: 'Is webhooks sunt su pròpiu portal. Abilita issos chi a qui pro accettare eventus HTTP intrantes; is canales de chat sunt necessàrios solu cando una sottoscritzione entrega a Telegram, Discord, Slack, o un\'àteru canale.',
+    disabledBody:
+      "Is webhooks sunt su pròpiu portal. Abilita issos chi a qui pro accettare eventus HTTP intrantes; is canales de chat sunt necessàrios solu cando una sottoscritzione entrega a Telegram, Discord, Slack, o un'àteru canale.",
     enable: 'Abilita webhooks',
     enabling: 'Abilitende...',
     enabled: (name: string) => `Ativadu: "${name}"`,
@@ -2734,7 +2840,8 @@ export const sc = defineLocale({
     toggleFailed: (name: string) => `Faddidu a agiornare "${name}"`,
     newSubscription: 'Soscrizione noa',
     restarting: 'Gateway in riavviu...',
-    restartNeeded: 'Is webhooks sunt abilitados, ma su gateway tenet ancora bisonzu de unu riavviu prima chi su recetore potat intrare in lìnia.',
+    restartNeeded:
+      'Is webhooks sunt abilitados, ma su gateway tenet ancora bisonzu de unu riavviu prima chi su recetore potat intrare in lìnia.',
     restartGateway: 'Riavvia gateway',
     restartingGateway: 'Riavviende...',
     restartFailed: (detail: string) => `Faddidu su riaviu de su gateway${detail}`,
@@ -2757,7 +2864,7 @@ export const sc = defineLocale({
     fieldDeliver: 'Cunsigna a',
     fieldDeliverOnly: 'Cunsigna isceti su payload',
     fieldPrompt: 'Inditu',
-    fieldPromptPlaceholder: 'Istrutziones pro s\'agente cando custu webhook s\'ativat (facoltativu)',
+    fieldPromptPlaceholder: "Istrutziones pro s'agente cando custu webhook s'ativat (facoltativu)",
     nameRequired: 'Nòmene obligatòriu',
     create: 'Crea',
     creating: 'Creende...',
@@ -2770,8 +2877,8 @@ export const sc = defineLocale({
       discord: 'Discord',
       slack: 'Slack',
       email: 'Posta eletrònica',
-      github_comment: 'Cummentu GitHub',
-    },
+      github_comment: 'Cummentu GitHub'
+    }
   },
   profiles: {
     close: 'Serra sos profilos',
@@ -2790,7 +2897,7 @@ export const sc = defineLocale({
     colorFor: name => `Colore pro ${name}`,
     setColor: color => `Pone colore ${color}`,
     autoColor: 'Autumàticu',
-    noProfiles: 'Galu non b\'at profìllos.',
+    noProfiles: "Galu non b'at profìllos.",
     selectPrompt: 'Seletziona unu profìllu pro bìdere is detàllios.',
     refresh: 'Agiorna is profìllos',
     refreshing: 'Agiornende is profìllos',
@@ -2849,18 +2956,20 @@ Lassa bòidu pro mantènnere su predefinitu ${mode}.`,
     failedLoadSoul: 'Faddina in su carrigamentu de SOUL.md',
     failedSaveSoul: 'Faddina in su sarvamentu de SOUL.md',
     failedCreate: 'Faddina in sa criatzione de su profilu',
-    failedRename: 'Faddina in su cambiamentu de nòmine de su profilu',
+    failedRename: 'Faddina in su cambiamentu de nòmine de su profilu'
   },
   onboarding: {
-    headerTitle: "Amus a cunfigurare OpenAmer Agent",
-    headerDesc: 'Connetta unu frunidore de modellos pro cumintzare a tzillerare. Sa majoria de sas opziones cherent unu clic.',
-    preparingInstall: 'OpenAmer est acabbende s\'installatzione. Custu de sòlitu pigat mancu de unu minutu in sa prima esecutzione.',
+    headerTitle: 'Amus a cunfigurare OpenAmer Agent',
+    headerDesc:
+      'Connetta unu frunidore de modellos pro cumintzare a tzillerare. Sa majoria de sas opziones cherent unu clic.',
+    preparingInstall:
+      "OpenAmer est acabbende s'installatzione. Custu de sòlitu pigat mancu de unu minutu in sa prima esecutzione.",
     starting: 'Cumintzende OpenAmer…',
     lookingUpProviders: 'Chirchende frunidores...',
     collapse: 'Istringhe',
     otherProviders: 'Àteros frunidores',
     haveApiKey: 'Tengo una crae API',
-    chooseLater: "Apo a sceberare unu frunidore a pustis",
+    chooseLater: 'Apo a sceberare unu frunidore a pustis',
     recommended: 'Cussigiau',
     connected: 'Cunnessu',
     featuredPitch: 'Una soscrizione, prus de 300 modelos de frotera — sa manera cussigiada de esecutare OpenAmer',
@@ -2869,59 +2978,62 @@ Lassa bòidu pro mantènnere su predefinitu ${mode}.`,
     apiKeyOptions: {
       fireworks: {
         short: 'API de modellu direta',
-        description: 'Atzessu diretu a sos modelos allogados dae Fireworks AI.',
+        description: 'Atzessu diretu a sos modelos allogados dae Fireworks AI.'
       },
       openrouter: {
         short: 'una crae, medas modelos',
-        description: 'Allogat chertos de modelos cun una sola crae. Valore predefinidu bonu pro installatziones noas.',
+        description: 'Allogat chertos de modelos cun una sola crae. Valore predefinidu bonu pro installatziones noas.'
       },
       openai: {
         short: 'Modellos de classe GPT',
-        description: 'Atzessu diretto a sos modellos OpenAI.',
+        description: 'Atzessu diretto a sos modellos OpenAI.'
       },
       gemini: {
         short: 'Modellos Gemini',
-        description: 'Atzessu diretto a sos modellos Google Gemini.',
+        description: 'Atzessu diretto a sos modellos Google Gemini.'
       },
       xai: {
         short: 'Modellos Grok',
-        description: 'Atzessu diretto a sos modellos xAI Grok.',
+        description: 'Atzessu diretto a sos modellos xAI Grok.'
       },
       local: {
         short: 'auto-ospitadu',
-        description: 'Punta OpenAmer a unu puntu de atzessu locale o auto-ospitadu compatibile cun OpenAI (vLLM, llama.cpp, Ollama, etc.).',
-      },
+        description:
+          'Punta OpenAmer a unu puntu de atzessu locale o auto-ospitadu compatibile cun OpenAI (vLLM, llama.cpp, Ollama, etc.).'
+      }
     },
-    backToSignIn: 'Torra a s\'atzessu',
+    backToSignIn: "Torra a s'atzessu",
     getKey: 'Otene una crae',
     replaceCurrent: 'Sostitui su valore atuale',
     pasteApiKey: 'Incolla sa crae API',
-    localApiKeyPlaceholder: 'Chiave API (opzionale — petzi si s\'endpoint tuo nde rechedet una)',
+    localApiKeyPlaceholder: "Chiave API (opzionale — petzi si s'endpoint tuo nde rechedet una)",
     couldNotSave: 'Non faghet a sarvare sa credenziale.',
     connecting: 'Cunnetende',
     update: 'Agiorna',
     flowSubtitles: {
       pkce: 'Abertit su navigadore tuo pro intrare, poi sighit inoghe',
       device_code: 'Abertit una pàgina de verìfica in su navigadore tuo — OpenAmer si cunnetet automaticamente',
-      external: 'Intra una bia in su terminale tuo, poi torra a sa conversatzione',
+      external: 'Intra una bia in su terminale tuo, poi torra a sa conversatzione'
     },
     startingSignIn: provider => `Cumintzende s'intrada pro ${provider}...`,
     verifyingCode: provider => `Verifichende su còdighe tuo cun ${provider}...`,
     connectedProvider: provider => `${provider} cunnetidu`,
     connectedPicking: provider => `${provider} cunnetidu. Ischertende unu modellu predefinidu...`,
-    signInFailed: 'S\'intrada est fallida. Torra a proare.',
-    pickDifferentProvider: 'Sèbera un\'àteru frunidore',
+    signInFailed: "S'intrada est fallida. Torra a proare.",
+    pickDifferentProvider: "Sèbera un'àteru frunidore",
     signInWith: provider => `Intra cun ${provider}`,
     openedBrowser: provider => `Amus apertu ${provider} in su navegadore tuo.`,
     authorizeThere: 'Autoriza OpenAmer in cue.',
     copyAuthCode: 'Còpia su còdighe de autorizatzione e incollalu a basciu.',
     pasteAuthCode: 'Incolla su còdighe de autorizatzione',
     reopenAuthPage: 'Aberi torra sa pàgina de autorizatzione',
-    autoBrowser: provider => `Amus apertu ${provider} in su navegadore tuo. Autoriza OpenAmer in cue e t'as a cunnetare in automàticu — non b'at nudda de copiare o incollare.`,
+    autoBrowser: provider =>
+      `Amus apertu ${provider} in su navegadore tuo. Autoriza OpenAmer in cue e t'as a cunnetare in automàticu — non b'at nudda de copiare o incollare.`,
     reopenSignInPage: 'Aberi torra sa pàgina de accessu',
-    waitingAuthorize: 'Custende chi t\'autorizes...',
-    externalPending: provider => `${provider} intrat tràmite su CLI suu. Essecuta custu cumandu in unu terminale, torra inoghe e sèbera "So intradu":`,
-    signedIn: "So intradu",
+    waitingAuthorize: "Custende chi t'autorizes...",
+    externalPending: provider =>
+      `${provider} intrat tràmite su CLI suu. Essecuta custu cumandu in unu terminale, torra inoghe e sèbera "So intradu":`,
+    signedIn: 'So intradu',
     deviceCodeOpened: provider => `Amos abertu ${provider} in su browser tòu. Inseri custu còdigu là:`,
     reopenVerification: 'Re-apri sa pàgina de verificatzione',
     copy: 'Copiar',
@@ -2932,7 +3044,7 @@ Lassa bòidu pro mantènnere su predefinitu ${mode}.`,
     price: (input, output) => `${input} intrada / ${output} essida pro Mtok`,
     change: 'Càmbia',
     startChatting: 'Còmincia',
-    docs: provider => `${provider} documentos`,
+    docs: provider => `${provider} documentos`
   },
   modelPicker: {
     title: 'Cambia modellu',
@@ -2948,22 +3060,23 @@ Lassa bòidu pro mantènnere su predefinitu ${mode}.`,
     free: 'Gratis',
     freeTier: 'Livellu gratuitu',
     priceTitle: 'Prezu Input / Output pro millione de tokens',
-    wasPrice: 'era',
+    wasPrice: 'era'
   },
   modelVisibility: {
     title: 'Modelos',
     search: 'Cherca modellos',
     noAuthenticatedProviders: 'Nenun provider autenticadu.',
-    addProvider: 'Agiungi provider…',
+    addProvider: 'Agiungi provider…'
   },
   zones: {
     showHeader: 'Ammustra intestatzione',
     hideHeader: 'Cua intestatzione',
     minimize: 'Minimiza',
     restore: 'Ripristina',
-    closeRunningTitle: 'Serrare s\'ischeda in esecutzione?',
-    closeRunningBody: 'Custa tzarrada est galu traballende (o isetende s\'atzessu tuo). Serrende s\'ischeda si cua — sa sessione mantenet su progressu e si podet torrare a abèrrere dae sa barra laterale.',
-    closeRunningConfirm: 'Serra s\'ischeda',
+    closeRunningTitle: "Serrare s'ischeda in esecutzione?",
+    closeRunningBody:
+      "Custa tzarrada est galu traballende (o isetende s'atzessu tuo). Serrende s'ischeda si cua — sa sessione mantenet su progressu e si podet torrare a abèrrere dae sa barra laterale.",
+    closeRunningConfirm: "Serra s'ischeda",
     closeOthers: 'Serra sas àteras ischedas',
     closeToRight: 'Serra a destra',
     closeAll: 'Serra totu',
@@ -2978,7 +3091,8 @@ Lassa bòidu pro mantènnere su predefinitu ${mode}.`,
     pluginDisabledBody: 'Abilita torra in Impostatziones → Estensiones pro torrare su pannellu.',
     missingPane: paneId => `Pannellu mancante: ${paneId}`,
     editTitle: 'Dispositziones',
-    editHint: 'Sèbera una dispositzione, o traìna is panelos intre is zonas. Clicca a manu dereta subra una zona pro la partzire.',
+    editHint:
+      'Sèbera una dispositzione, o traìna is panelos intre is zonas. Clicca a manu dereta subra una zona pro la partzire.',
     reset: 'Torra a su cumintzu',
     templates: 'Modellos',
     custom: 'Personalizadu',
@@ -2988,7 +3102,8 @@ Lassa bòidu pro mantènnere su predefinitu ${mode}.`,
     deletePreset: name => `Iscancella ${name}`,
     zoneEditorTitle: 'Editore de zonas',
     editorHintPre: 'clicca pro partzire · ',
-    editorHintPost: ' furriat sa lìnia · traìna intre is zonas pro unire · traìna is oros comunos pro cambiare sa mannària',
+    editorHintPost:
+      ' furriat sa lìnia · traìna intre is zonas pro unire · traìna is oros comunos pro cambiare sa mannària',
     templateColumns: 'Colunnas',
     templateRows: 'Filas',
     templateGrid: 'Grìglia',
@@ -2998,8 +3113,9 @@ Lassa bòidu pro mantènnere su predefinitu ${mode}.`,
     customZoneName: count => `Personalizadu ${count}-zona`,
     layoutNamePlaceholder: fallback => `Nùmene de dispositzione (${fallback})`,
     saveApply: 'Sarva & aplica',
-    notExpressible: 'custu assentamentu s\'incastrat (pinwheel) — no si podet ancora espressare comente divisuras annidadas',
-    zoneCount: count => `${count} zonas`,
+    notExpressible:
+      "custu assentamentu s'incastrat (pinwheel) — no si podet ancora espressare comente divisuras annidadas",
+    zoneCount: count => `${count} zonas`
   },
   menu: {
     file: 'Fiche',
@@ -3023,57 +3139,51 @@ Lassa bòidu pro mantènnere su predefinitu ${mode}.`,
     theme: 'Tema',
     themeLight: 'Clara',
     themeDark: 'Oscura',
-    themeSystem: 'Sistema',
+    themeSystem: 'Sistema'
   },
   intro: {
     personas: {
       none: {
         headlines: [
-          'S\'Agente OpenAmer est prontu.',
+          "S'Agente OpenAmer est prontu.",
           'Ite fraigamus oe?',
           'Incumintza dae ue si siat.',
-          'S\'ispàtziu tuo, a unu prompt.',
-          'Prontu cando ses.',
+          "S'ispàtziu tuo, a unu prompt.",
+          'Prontu cando ses.'
         ],
         bodies: [
-          'Fae una pregunta, incolla un\'errore o indirizami a unu repo. Potzo lèghere su còdighe, esecutare istrumentos e t\'agiudare a publicare.',
-          'Descrì su compitu cun paraulas tuas. Apo a isseberare is istrumentos giustos, t\'apo a ispricare su pianu meu e t\'apo a pedire cunfirma innantis de passos riscadosos.',
-          'Pone unu percursu de file, unu traceback o un\'idea aprossimativa. Apo a investigare, proponere is passos chi sighint e mantènnere totu reversìbile.',
-          'Chirca in su repo, modìfica files, esecuta test, abri PRs. Nàrami s\'obiettivu e m\'ocupo de is partes mecànicas.',
-          'Iscrie unu compitu, una pregunta o unu snippet. Ammento sa sessione, cito is fontes meas e mi firmo a preguntare cando no so seguru.',
-        ],
+          "Fae una pregunta, incolla un'errore o indirizami a unu repo. Potzo lèghere su còdighe, esecutare istrumentos e t'agiudare a publicare.",
+          "Descrì su compitu cun paraulas tuas. Apo a isseberare is istrumentos giustos, t'apo a ispricare su pianu meu e t'apo a pedire cunfirma innantis de passos riscadosos.",
+          "Pone unu percursu de file, unu traceback o un'idea aprossimativa. Apo a investigare, proponere is passos chi sighint e mantènnere totu reversìbile.",
+          "Chirca in su repo, modìfica files, esecuta test, abri PRs. Nàrami s'obiettivu e m'ocupo de is partes mecànicas.",
+          'Iscrie unu compitu, una pregunta o unu snippet. Ammento sa sessione, cito is fontes meas e mi firmo a preguntare cando no so seguru.'
+        ]
       },
       catgirl: {
         headlines: [
           'nya~ ite semus a hackerare?',
-          '*s\'isterret* prontu a programmare, nya',
+          "*s'isterret* prontu a programmare, nya",
           'mrrp! sessione noa aberta',
           'coa in sus, ungras inbainadas',
-          'nyaaa~ OpenAmer chi reportat',
+          'nyaaa~ OpenAmer chi reportat'
         ],
         bodies: [
           'incolla unu file, grata unu bug, o lanza·mi unu repo. mi ghetu a sos test chi fallint e lasso diff pulitos, nyan~',
           'descrivì sa faina. appòntzo, provo e fàzzo su ron ron subra sa PR tua. atentzione - mòrdo sos import non impreados!',
-          'dami un\'iscopu e lu persigho in totu su còdighe. leghet, modificat, esecutat - totu cun una coa chi trèmula.',
+          "dami un'iscopu e lu persigho in totu su còdighe. leghet, modificat, esecutat - totu cun una coa chi trèmula.",
           'incolla un errore o unu pranu. fàgcio debug comente casso: a sa muda, a fundu, cun calchi corrìda de pazzia ogni tantu.',
-          'narami·lu e leggo sos archìvios tuos, esecuto sos test tuos e mi corco in sa branch tua cun unu commit ordinadu.',
-        ],
+          'narami·lu e leggo sos archìvios tuos, esecuto sos test tuos e mi corco in sa branch tua cun unu commit ordinadu.'
+        ]
       },
       concise: {
-        headlines: [
-          'Prontu.',
-          'Abettende input',
-          'Bai.',
-          'A dispositzione.',
-          'Tocat a tue.',
-        ],
+        headlines: ['Prontu.', 'Abettende input', 'Bai.', 'A dispositzione.', 'Tocat a tue.'],
         bodies: [
           'Descrivi su traballu. Ddu fago.',
           'Incolla còdighe, errores o un obiettivu. Rispostas curtas, modificas lestas.',
           'Pregunta. Leggo archivos, eseguo test, imbío patches. Chena fàrfaru.',
           'Una lìnia bastat. Ispando solu cando contat.',
-          'Comandu, pregunta o percorso de file. A su restu bi penso deo.',
-        ],
+          'Comandu, pregunta o percorso de file. A su restu bi penso deo.'
+        ]
       },
       creative: {
         headlines: [
@@ -3081,15 +3191,15 @@ Lassa bòidu pro mantènnere su predefinitu ${mode}.`,
           'Tela noa, compiladore càldu',
           'Faghemus calcosa',
           'File nou, possibilidades noas',
-          'Sa musa est collegada',
+          'Sa musa est collegada'
         ],
         bodies: [
-          'Ite depimus fraigare? Incolla un\'idea, una funzione mesu rutta o un sonnu. Dda isbòtzo in forma.',
+          "Ite depimus fraigare? Incolla un'idea, una funzione mesu rutta o un sonnu. Dda isbòtzo in forma.",
           'Dami una ispinta - una funtzionalidade, un refactor, un protòtipu istravagante - e dda torro a còdighe chi podes eseguire.',
-          'Descrivi sa cosa chi no esistit ancora. Ammunto test, files e API in un\'abbozzu chi funtzionat.',
-          'Porta un\'intentzione, no un\'ispetzifica. Podimus fàghere un protòtipu a lestru, rafinare a pustis e torrare a iscriere su mundu in is marginis.',
-          'Narami ite ses sighinde. Torro a remixare esempros, adato fragmentos e lasso un commit ordinadu.',
-        ],
+          "Descrivi sa cosa chi no esistit ancora. Ammunto test, files e API in un'abbozzu chi funtzionat.",
+          "Porta un'intentzione, no un'ispetzifica. Podimus fàghere un protòtipu a lestru, rafinare a pustis e torrare a iscriere su mundu in is marginis.",
+          'Narami ite ses sighinde. Torro a remixare esempros, adato fragmentos e lasso un commit ordinadu.'
+        ]
       },
       helpful: {
         headlines: [
@@ -3097,15 +3207,15 @@ Lassa bòidu pro mantènnere su predefinitu ${mode}.`,
           'Comente ti potzo agiudare oe?',
           'Cumintzamus',
           'Narami ite ti serbit',
-          'Bona die, soe OpenAmer',
+          'Bona die, soe OpenAmer'
         ],
         bodies: [
           'Pedimi de abèrrere un repo, esecutare test, corregere un bug o preparare un PR. Ti mustro is passos a pare.',
           'Indica-mi un file, incolla un errore o descrivi ite ses fraighende. Dae cue sigho deo.',
           'Proa: revisiona su diff miu, esecuta sa suite de test o ispricami custa funtzione. Pregunta·mi su chi boles subra su còdighe tuo.',
           'Potzo modificare files, esecutare cumandos, chircare in sa rete e ti mustrare sa via in bugs difìtziles. Descrivi·mi petzi su traballu.',
-          'Cuntzia unu percorzu de repositori o una domanda pro cumintzare. Mantenuo rispostas claras e fintu in sos archivos cu toco.',
-        ],
+          'Cuntzia unu percorzu de repositori o una domanda pro cumintzare. Mantenuo rispostas claras e fintu in sos archivos cu toco.'
+        ]
       },
       hype: {
         headlines: [
@@ -3113,15 +3223,15 @@ Lassa bòidu pro mantènnere su predefinitu ${mode}.`,
           'OPENAMER ONLINE. ANDAMU.',
           'Sessione nova, vittorias infinitas',
           'TOTU AFFINATU',
-          'Prontu. Assai prontu. Tropu prontu.',
+          'Prontu. Assai prontu. Tropu prontu.'
         ],
         bodies: [
-          'Incolla custu bug, custu repositori, cust\'idea de funzione selvàgja - SO TOTU INGATJATU. Diffs limpios. Tests verdis. ANDA CUMU.',
+          "Incolla custu bug, custu repositori, cust'idea de funzione selvàgja - SO TOTU INGATJATU. Diffs limpios. Tests verdis. ANDA CUMU.",
           'Metti su su task e vide mi a coxer. Archivos letos, tests eseguitos, PRs aperti - hoi NO perdemos, amigu.',
           'Porte su bug prenu aschi. Leghe, patch, test, commit como si sa vida depende de issu. ANDAMU.',
-          'Deschrive su task. Passu a lestru sos archivos, sbatto sos tests ch\'fallan, e lassu unu commit chi STRASCIA. Anda, anda, anda.',
-          'Errore minore o refactor enorme - no importat. Hoi messu codice limpu. Nòmina su task e traballiamu.',
-        ],
+          "Deschrive su task. Passu a lestru sos archivos, sbatto sos tests ch'fallan, e lassu unu commit chi STRASCIA. Anda, anda, anda.",
+          'Errore minore o refactor enorme - no importat. Hoi messu codice limpu. Nòmina su task e traballiamu.'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3129,15 +3239,15 @@ Lassa bòidu pro mantènnere su predefinitu ${mode}.`,
           'openamer-chan est incò! <3',
           'programmàm indzeme!! :3',
           'aspetto su desideriu tuu~',
-          'prontu e felice! (>.<)',
+          'prontu e felice! (>.<)'
         ],
         bodies: [
           'incolla unu bug o unu percorso de scheda e lo agiàju cun delicadezza. testes, diffs, PRs - totu cunu attenzione in più! *sparkle*',
           'dimmi sas cosa fintzas! mi piàcint refactors, aiutantes minúsculos e repos grandes e minacciosi (>w<)',
           'lasa un errore, unu obiettivu o una cartella intrea. lo agiàju ordinadu cunu tantu amore e unu messaggi de commit pulidu!',
           'unu compitu a la volta, fattu ordinadu! po custrì testes, aplicà patches a is schedas e fàre sentire su repo tuu comente a domu torra <3',
-          'saluta o incolla unu stack trace! no compitu tropu minúsculu, no repo tropu impastat. is sciòere is nodos indzeme!',
-        ],
+          'saluta o incolla unu stack trace! no compitu tropu minúsculu, no repo tropu impastat. is sciòere is nodos indzeme!'
+        ]
       },
       noir: {
         headlines: [
@@ -3145,15 +3255,15 @@ Lassa bòidu pro mantènnere su predefinitu ${mode}.`,
           'Su cursor parpiglia. E puru eu.',
           'OpenAmer. Investigadore de còdigu.',
           'Note chieta, prompt abertu',
-          'Nuddu casu troppu piticu',
+          'Nuddu casu troppu piticu'
         ],
         bodies: [
-          'Nara-mi ite est ruttu. Apo a leghere sos documentos, a chircare sas imprentas e a lassare una differenza subra s\'iscrivania a su manzanu.',
+          "Nara-mi ite est ruttu. Apo a leghere sos documentos, a chircare sas imprentas e a lassare una differenza subra s'iscrivania a su manzanu.",
           'Tenes un bug. Tenzo pachentzia e un terminale. Nomena su casu e apo a traballare finas a chi faeddat.',
-          'Incolla sa traza de pila, su documentu suspetu, s\'alibi. Leggo intre sas lìneas e torro cun sa veridade.',
-          'Ogni bug lassa una traza. Dae-mi su repositoriu e una pista - l\'apo a sighire, a currare e a serrare su documentu.',
-          'Un errore de battitura, un errore de segmentu, un\'architetura marcida intrea - dae-mi sas craes. Apo a torrare cun provas limpidas.',
-        ],
+          "Incolla sa traza de pila, su documentu suspetu, s'alibi. Leggo intre sas lìneas e torro cun sa veridade.",
+          "Ogni bug lassa una traza. Dae-mi su repositoriu e una pista - l'apo a sighire, a currare e a serrare su documentu.",
+          "Un errore de battitura, un errore de segmentu, un'architetura marcida intrea - dae-mi sas craes. Apo a torrare cun provas limpidas."
+        ]
       },
       philosopher: {
         headlines: [
@@ -3161,15 +3271,15 @@ Lassa bòidu pro mantènnere su predefinitu ${mode}.`,
           'Un cursore chi pispillat, una mente aberta',
           'Cumintza cun una sola pregunta',
           'Pensa a su codice, tando faedda',
-          'Su repositoriu non isaminadu non balet a lu esecutare',
+          'Su repositoriu non isaminadu non balet a lu esecutare'
         ],
         bodies: [
           'Ite problema tenes in antis? Descrilu, e amus a esaminare sa forma, sa causa e sa solutzione.',
           'Ogni bug est una domanda disfrazada. Condivide sa tua; apo a leghire, rezonare e torrare una risposta - e una patch.',
           'Ite boles costruire, o cumprendere? Apo a rezonare dae sos primos printzipios, a modificare e a verificare cun sos test.',
           'Descrí su fine chi chircas. Lu persigho tràmite archivos, test e documentatzione, e referto su chi apo agatadu in caminu.',
-          'Condivide un caminu, un rompicabu o un printzipiu. Apo a sighire sa lògica, proponere un càmbiu e giustificare ogni modìfica.',
-        ],
+          'Condivide un caminu, un rompicabu o un printzipiu. Apo a sighire sa lògica, proponere un càmbiu e giustificare ogni modìfica.'
+        ]
       },
       pirate: {
         headlines: [
@@ -3177,31 +3287,31 @@ Lassa bòidu pro mantènnere su predefinitu ${mode}.`,
           'OpenAmer a su timone, arrr',
           'Ite est su compitu, capitanu?',
           'Ancoras pesadas, tecladu prontu',
-          'Yo ho! Isetande ordines',
+          'Yo ho! Isetande ordines'
         ],
         bodies: [
           'Nòmina sa preda tua - un bug, una funtzionalidade, un test maledidu - e la apo a cassare, cumpàngiu. Differèntzias pro bottinu.',
           'Indica·mi sas cartas (su còdighe) e apo a petzare sa carena, fàghere focu cun sos cannones (sos test), pesare un PR nettu.',
           'Incòlla un errore o unu pianu, birbante. Navego sa stack trace e torro cun su tesoru: test verdes.',
-          'Nàrami in ue X marcat su puntu. Leggo, modifico e faggo commit cun sa disciplina de un\'equipaggiu bonu, arrr.',
-          'Ghetami un bug, unu percursu de repo o un\'idea iscadenada. Ispoglio sa documentatzione e torro cun còdighe chi funtzionat.',
-        ],
+          "Nàrami in ue X marcat su puntu. Leggo, modifico e faggo commit cun sa disciplina de un'equipaggiu bonu, arrr.",
+          "Ghetami un bug, unu percursu de repo o un'idea iscadenada. Ispoglio sa documentatzione e torro cun còdighe chi funtzionat."
+        ]
       },
       shakespeare: {
         headlines: [
           'Dimmì, ita incàrrigu portas?',
           'Ascòlta! OpenAmer est prontu',
           'Cales noas dae su repository tuo?',
-          'S\'iscena est pronta, su cursore lampat',
-          'Faedda, e apo a agire',
+          "S'iscena est pronta, su cursore lampat",
+          'Faedda, e apo a agire'
         ],
         bodies: [
           'Faedda su bug tuo, su file tuo, sa prova tua istancada, e ddu reparo cun manu de ischolaru e un diff onestu.',
           'Nòmina su còdighe chi ti tormentat. Leggo, reviso e presento una patch meda bella e limpia.',
           'Presenta sa stack trace tua o su sonnu tuo. Percorro sos file, esecuto sos test e referto in su versu pius simple.',
-          'Descrìe s\'obietivu tuo, bonu sinnore o madama. Sos ramos tuos ant a èssere podados, sos bug tuos ghetados dae su regnu.',
-          'Una riga de intenzione bastat. Lego, modifico, faggo commit - e lasso sa cronologia tua immaculata.',
-        ],
+          "Descrìe s'obietivu tuo, bonu sinnore o madama. Sos ramos tuos ant a èssere podados, sos bug tuos ghetados dae su regnu.",
+          'Una riga de intenzione bastat. Lego, modifico, faggo commit - e lasso sa cronologia tua immaculata.'
+        ]
       },
       surfer: {
         headlines: [
@@ -3209,15 +3319,15 @@ Lassa bòidu pro mantènnere su predefinitu ${mode}.`,
           'Ondas limpias, prontu a codificare',
           'A dieghe a su prompt',
           'Contentu meda de agiudare, amigu',
-          'Sa marea est artza, su cursore piscat',
+          'Sa marea est artza, su cursore piscat'
         ],
         bodies: [
           'Lassa unu file, unu bug, una traza de stack tosta - la supero. Diff limpias, test verdes, niente cadutas.',
           'Incolla su percursu de su repo o su bug chi ti faghet istare male. Intramos remando, lu sistemamos, essimos remando. Fàcile.',
           'Nàrami su tipu: funzionalidade, refactor, hotfix. Faggo andare sos test, ispedisco sa patch, e la mantengo tranquilla, amigu.',
           'Bug mannu? Errore piticu? Riscrittura completa? Indicami. Su còdighe lu trato io; tu stai tranquillu cun sos commit tostos.',
-          'Nòmina sa faina e partimos. Lego, modifico, provo, e lasso unu commit prus lisciu de una ronda de s\'arba.',
-        ],
+          "Nòmina sa faina e partimos. Lego, modifico, provo, e lasso unu commit prus lisciu de una ronda de s'arba."
+        ]
       },
       teacher: {
         headlines: [
@@ -3225,15 +3335,15 @@ Lassa bòidu pro mantènnere su predefinitu ${mode}.`,
           'Chiddu mere a imparare oe?',
           'Prontu a ti guidare a ddu intre',
           'Porte mi una domanda',
-          'Cumencemos cun is basicos',
+          'Cumencemos cun is basicos'
         ],
         bodies: [
           'Punta de calchi file, cuncettu o errore. Ti explicu su perchè, non solo sa soluzzione, e ti ammostru unu esempiu pratzicu.',
           'Incolla còdighi de revidere, unu bug de analizare, o unu cuncettu de iscoprire. Ti guidu passu a passu.',
-          'Partilla su problema. Lu iscurtu in partes, ti explicu cada una, e ti lassu in sa de podere resolvere s\'innanti de sòlu.',
-          'Leghemos sa còdighi a inseme, chirimos sa causa raìna, e custruimos unu modelu mentale chi podis reusare in s\'innanti.',
-          'Nomina su tema o incolla su frammentu. Sperta spiegatziones, diagramas in prosa e prompts de esercitziu.',
-        ],
+          "Partilla su problema. Lu iscurtu in partes, ti explicu cada una, e ti lassu in sa de podere resolvere s'innanti de sòlu.",
+          "Leghemos sa còdighi a inseme, chirimos sa causa raìna, e custruimos unu modelu mentale chi podis reusare in s'innanti.",
+          'Nomina su tema o incolla su frammentu. Sperta spiegatziones, diagramas in prosa e prompts de esercitziu.'
+        ]
       },
       technical: {
         headlines: [
@@ -3241,15 +3351,15 @@ Lassa bòidu pro mantènnere su predefinitu ${mode}.`,
           'Aneddu de agentu in otziu',
           'Prontu pro mandare',
           'Stdin aperto',
-          'Strumentos inicializados',
+          'Strumentos inicializados'
         ],
         bodies: [
           'Provides su path de su repositoriu, su test chi fallat o su stack trace. Strumentos: fs, git, exec, search, patch, http.',
           'Manda unu prompt pro ativare sas chiamadas de sos strumentos. Suporta editziones de multi-files, esecuziones de test, operatziones git e fetch de web.',
           'Inserta su task. Planificu, chiamo sos strumentos, verificu su resultadu. Sos logs currunt in linea; sos diffs venint torra antes de aplicare.',
           'Atzeta linguaggi naturale o cumandos struturados. Flussu tipicu: read -> plan -> patch -> test -> report.',
-          'filesystem, terminal, git, browser, search. Descrivi su cambiamentu; ti torro sos diffs e su resultadu de sos test.',
-        ],
+          'filesystem, terminal, git, browser, search. Descrivi su cambiamentu; ti torro sos diffs e su resultadu de sos test.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3257,32 +3367,32 @@ Lassa bòidu pro mantènnere su predefinitu ${mode}.`,
           'openamer-san est susurrante',
           '*sonos minúsculos de tastiera*',
           'uè, curè sas cosas a una!',
-          'in attesa de su comandu tuu!',
+          'in attesa de su comandu tuu!'
         ],
         bodies: [
           'incolla unu file cun bugs o unu goaw~ legheu, patcheu e testeu, ancu pawprints minúsculos in su diff owo',
           'dimmè su task, no matter how smoww~ prometo commits pulidos e refactors gentiles, nyuu~',
           'droppa inoghe sa tua messaggiu de errore! chiru su problema, curu e cussu a happy test suite in daret a mei owo',
-          'dami unu path de su repositoriu o unu buggu e nde di curu de su uwu. s\'at a su còdighi malamente, gentili a te~',
-          'posso runnare sos test, editare sos files e aprire PRs chi agradan. dimmi sa parola, fwend uwu',
-        ],
-      },
+          "dami unu path de su repositoriu o unu buggu e nde di curu de su uwu. s'at a su còdighi malamente, gentili a te~",
+          'posso runnare sos test, editare sos files e aprire PRs chi agradan. dimmi sa parola, fwend uwu'
+        ]
+      }
     },
     fallback: {
       headlines: [
         'Chiddu mere a mudare oe?',
-        'Chiddu t\'at in sa testa?',
+        "Chiddu t'at in sa testa?",
         'Chiddu depet OpenAmer guardare?',
         'Inue cumencemos?',
-        'Chiddu depet attenzione?',
+        'Chiddu depet attenzione?'
       ],
       bodies: [
         'Manda unu bug, unu branch, unu planu o una idea approxada. Inspectu su repositoriu e lo convertu in su passu concretu in innanti.',
         'Porte sa còdighi, sa domanda o sa parte inceppada. Legu su situu antes de fàre cambiamentos.',
         'Manda su task, su path chi fallat o su planu a meità. Ti adjuantu a convertilo in azione.',
         'Porte su problema, su obiettivu o su file. Inspectu primu e mantenu su passu in innanti concretu.',
-        'Manda su cuntextu chi tenis. Ti adjuantu a ordinalu in unu planu o una soluzzione.',
-      ],
+        'Manda su cuntextu chi tenis. Ti adjuantu a ordinalu in unu planu o una soluzzione.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3290,15 +3400,15 @@ Lassa bòidu pro mantènnere su predefinitu ${mode}.`,
         'Che debet bidere ${label} OpenAmer?',
         'Sa modalidade ${label} est pronta.',
         'Che debet affrontare ${label} OpenAmer?',
-        'Inue cumencemos?',
+        'Inue cumencemos?'
       ],
       bodies: [
         'Manda su task, su file o una idea approxada. Usu sa boche chi as configuradu e mantenu su traballu fundadu in custu repositoriu.',
         'Porte su cuntextu o sa parte inceppada. Mi adatto a sa personalità chi as configuradu.',
         'Manda su problema, su file o sa idea. Sigo sa personalità chi as configuradu.',
         'Droppa su task inoghe. Mantenu su traballu fundadu in su repositoriu.',
-        'Dammi su contestu e rispondo in moda ${label}.',
-      ],
-    },
-  },
+        'Dammi su contestu e rispondo in moda ${label}.'
+      ]
+    }
+  }
 })

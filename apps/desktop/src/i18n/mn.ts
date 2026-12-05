@@ -14,9 +14,11 @@ export const mn = defineLocale({
       signInToRemoteGateway: 'Алсын шлюз руу нэвтрэх',
       identityProvider: 'таны таних үйлчилгээ үзүүлэгч',
       title: 'OpenAmer эхлэхгүй боллоо',
-      description: 'Арын шлюз ажиллаагүй байна. Доорх сэргээх аргаас нэгийг оролдоно. Эдгээр үйлдэл яриа эсвэл тохиргоо таныг устгахгүй.',
+      description:
+        'Арын шлюз ажиллаагүй байна. Доорх сэргээх аргаас нэгийг оролдоно. Эдгээр үйлдэл яриа эсвэл тохиргоо таныг устгахгүй.',
       remoteTitle: 'Аль холбооны шлюз руу нэвтэрэх шаардлагатай',
-      remoteDescription: 'Аль холбооны шлюз сессийн хугацаа дуусаж болно. Холбогдохын тулд дахин нэвтэрнэ. Эдгээр үйлдэл яриа эсвэл тохиргоо таныг устгахгүй.',
+      remoteDescription:
+        'Аль холбооны шлюз сессийн хугацаа дуусаж болно. Холбогдохын тулд дахин нэвтэрнэ. Эдгээр үйлдэл яриа эсвэл тохиргоо таныг устгахгүй.',
       retry: 'Дахин оролдох',
       repairInstall: 'Суулгалтыг заслах',
       useLocalGateway: 'Орон шлюз ашиглах',
@@ -30,8 +32,9 @@ export const mn = defineLocale({
       showRecentLogs: 'Сүүлийн бүртгэлүүдийг харуулах',
       signedInTitle: 'Нэвтэрсэн',
       signedInMessage: 'Аль холбооны шлюзтэй дахин холбогдож байна…',
-      remoteSignInHint: signInLabel => `Хадгалагдсан холбоос браузер сессийг гаргаж, ${signInLabel}-г нээх. Орон нутгийн гейтийг ашиглан нэгдсэн бэкенд рүү шилжүүлнэ үү.`,
-      signInWithProvider: provider => `${provider}-аар нэвтрэх`,
+      remoteSignInHint: signInLabel =>
+        `Хадгалагдсан холбоос браузер сессийг гаргаж, ${signInLabel}-г нээх. Орон нутгийн гейтийг ашиглан нэгдсэн бэкенд рүү шилжүүлнэ үү.`,
+      signInWithProvider: provider => `${provider}-аар нэвтрэх`
     },
     ready: 'OpenAmer Десктэп дарагт байг',
     steps: {
@@ -39,7 +42,7 @@ export const mn = defineLocale({
       loadingSettings: 'OpenAmer сэтгэцээний сэтгэцээг хадгалт байг',
       loadingSessions: 'Нуурхан сэтгэцээний сэтгэцээг хадгалт байг',
       startingDesktopConnection: 'Десктэп хандал байг',
-      startingOpenAmerDesktop: 'OpenAmer Десктэп байг…',
+      startingOpenAmerDesktop: 'OpenAmer Десктэп байг…'
     },
     errors: {
       backgroundExited: 'OpenAmer дарагт хадгалт процесс туслах.',
@@ -48,9 +51,9 @@ export const mn = defineLocale({
       desktopBootFailed: 'Десктэп туслах зорилготголд хайгдэг',
       gatewayConnectionLost: 'Шлюзтэй холбоо тасарсан',
       gatewaySignInRequired: 'Шлюз руу нэвтэрэх шаардлагатай',
-      ipcBridgeUnavailable: 'Desktop IPC холбоос ашиглах боломжгүй байна.',
+      ipcBridgeUnavailable: 'Desktop IPC холбоос ашиглах боломжгүй байна.'
     },
-    desktopBootFailedWithMessage: message => `Десктоп эхлүүлэх амжилтгүй: ${message}`,
+    desktopBootFailedWithMessage: message => `Десктоп эхлүүлэх амжилтгүй: ${message}`
   },
   notifications: {
     region: 'Мэдэгдлүүд',
@@ -62,7 +65,8 @@ export const mn = defineLocale({
     copyDetail: 'Дэлгэрэнгүйг хуулах',
     copyDetailFailed: 'Мэдэгдлийн дэлгэрэнгүйг хуулж чадсангүй',
     backendOutOfDateTitle: 'Бэкэнд хуучирсан',
-    backendOutOfDateMessage: 'Таны OpenAmer бэкэнд энэ десктоп хувилбараас хуучин тул зөв ажиллахгүй байж магадгүй. Илүү тааруулахын тулд шинэчилнэ үү.',
+    backendOutOfDateMessage:
+      'Таны OpenAmer бэкэнд энэ десктоп хувилбараас хуучин тул зөв ажиллахгүй байж магадгүй. Илүү тааруулахын тулд шинэчилнэ үү.',
     installMethodUnsupportedTitle: 'Дэмжигдэхгүй суулгах арга',
     updateOpenAmer: 'OpenAmer-ийг шинэчлэх',
     updateReadyTitle: 'Шинэчлэлт бэлэн',
@@ -71,11 +75,12 @@ export const mn = defineLocale({
       elevenLabsNeedsKey: 'ElevenLabs STT-д ELEVENLABS_API_KEY шаардлагатай.',
       elevenLabsRejectedKey: 'ElevenLabs API түлхүүрийг татгалзлаа (401).',
       gatewayAuthFailed: 'Шлюзийн баталгаажуулалт амжилтгүй — API_SERVER_KEY-ээ шалгана уу.',
-      methodNotAllowed: 'Десктоп бэкэнд тухайн хүсэлтийг татгалзлаа (405 Method Not Allowed). OpenAmer Desktop-ийг дахин эхлүүлээд үзнэ үү.',
+      methodNotAllowed:
+        'Десктоп бэкэнд тухайн хүсэлтийг татгалзлаа (405 Method Not Allowed). OpenAmer Desktop-ийг дахин эхлүүлээд үзнэ үү.',
       microphonePermission: 'Микрофоны зөвшөөрөл татгалзсан.',
       openaiRejectedApiKey: 'OpenAI API түлхүүрийг татгалзлаа.',
       openaiTtsNeedsKey: 'OpenAI TTS-д VOICE_TOOLS_OPENAI_KEY эсвэл OPENAI_API_KEY шаардлагатай.',
-      openaiRejectedApiKeyWithStatus: status => `OpenAI API түлхүүрийг татгалзалаа (${status} invalid_api_key).`,
+      openaiRejectedApiKeyWithStatus: status => `OpenAI API түлхүүрийг татгалзалаа (${status} invalid_api_key).`
     },
     voice: {
       configureSpeechToText: 'Ярианы горим ашиглахын тулд яриаг текст болгохыг тохируулна уу.',
@@ -94,7 +99,7 @@ export const mn = defineLocale({
       transcriptionFailed: 'Дууны транскрипц амжилтгүй',
       transcriptionUnavailable: 'Цөмдөлбөлдөөгэн хурилсан нь хариултгүй болсон.',
       tryRecordingAgain: 'Тэмдэггэнд тэмдэглэх.',
-      unavailable: 'Цөмдөлбөлдөөгэн хурилсан байхгүй.',
+      unavailable: 'Цөмдөлбөлдөөгэн хурилсан байхгүй.'
     },
     native: {
       approvalTitle: 'Гаралтайг хариултгүй.',
@@ -107,10 +112,10 @@ export const mn = defineLocale({
       turnErrorTitle: 'Тэрбэрлэх.',
       backgroundDoneTitle: 'Таслалт гэрлэж.',
       backgroundFailedTitle: 'Таслалт гэрлэж эхлэх.',
-      creditsTitle: 'Буудалалт',
+      creditsTitle: 'Буудалалт'
     },
     more: count => `${count} нэмэлт ${count === 1 ? 'notification' : 'notifications'}`,
-    updateReadyMessage: count => `${count} шинэ өөрчлөлт${count === 1 ? '' : 's'} боломжтой.`,
+    updateReadyMessage: count => `${count} шинэ өөрчлөлт${count === 1 ? '' : 's'} боломжтой.`
   },
   keybinds: {
     actions: {
@@ -190,7 +195,7 @@ export const mn = defineLocale({
       'view.showFiles': 'Файл хөтөчийг харуулах',
       'composer.help': 'Туршилтын тусламж',
       'composer.history': 'Пайдаланал / түүх',
-      'composer.cancel': 'Пайдаланалыг хаах · ажиллуулахыг цуцлах',
+      'composer.cancel': 'Пайдаланалыг хаах · ажиллуулахыг цуцлах'
     },
     set: 'Тохируулах',
     categories: {
@@ -198,7 +203,7 @@ export const mn = defineLocale({
       profiles: 'Профайлууд',
       session: 'Сесс',
       navigation: 'Навигаци',
-      view: 'Харах',
+      view: 'Харах'
     },
     title: 'Гарын товчлолууд',
     search: 'Товчлолуудыг хайх…',
@@ -207,13 +212,15 @@ export const mn = defineLocale({
     resetAll: 'Бүгдийг сэргээх',
     pressKey: 'Товч дарах…',
     subtitle: open => `Товчлуурыг дарж дахин тохируулна уу · ${open} энэхүү панелийг дахин нэнэ.`,
-    conflictWith: label => `“${label}”-тайгаа холбогдсон`,
+    conflictWith: label => `“${label}”-тайгаа холбогдсон`
   },
   settings: {
     appearance: {
       pet: {
-        intro: 'OpenAmer-ийн хийж буй үйлдэлд хариу үзүүлж, апп дээр хөвөх хөдөлгөөнт petdex маскотыг үрчилж ав. Багаж ажиллах үед гүйж, амжилттай үед баярлаж, алдаа гарвал гомддог.',
-        restartHint: 'Петүүдийг хурдан дахин эхлүүлэх шаардлагатай — ажиллаж буй апп энэ функцийг нэмэхээс өмнө эхэлсэн. OpenAmer-аас гарч дахин нээгээд, энд буцаж ирнэ үү.',
+        intro:
+          'OpenAmer-ийн хийж буй үйлдэлд хариу үзүүлж, апп дээр хөвөх хөдөлгөөнт petdex маскотыг үрчилж ав. Багаж ажиллах үед гүйж, амжилттай үед баярлаж, алдаа гарвал гомддог.',
+        restartHint:
+          'Петүүдийг хурдан дахин эхлүүлэх шаардлагатай — ажиллаж буй апп энэ функцийг нэмэхээс өмнө эхэлсэн. OpenAmer-аас гарч дахин нээгээд, энд буцаж ирнэ үү.',
         on: 'Асаалттай',
         off: 'Унтраалттай',
         scaleTitle: 'Хэмжээ',
@@ -246,10 +253,11 @@ export const mn = defineLocale({
         adoptFailed: slug => `${slug}-г эзэмших боломжгүй`,
         uninstallFailed: slug => `${slug}-г анхдагчлах боломжгүй`,
         renameFailed: slug => `${slug}-г нэр солих боломжгүй`,
-        exportFailed: slug => `${slug}-г экспортлох боломжгүй`,
+        exportFailed: slug => `${slug}-г экспортлох боломжгүй`
       },
       title: 'Дүрс',
-      intro: 'Энэ нь агашдогдолд хүншүчлэх хуульдөө. Модус тулгартуудыг нуур дурсан; тема акц дарагт хуульдөө, чат буюу хуульдөө дүрснийг дурсан.',
+      intro:
+        'Энэ нь агашдогдолд хүншүчлэх хуульдөө. Модус тулгартуудыг нуур дурсан; тема акц дарагт хуульдөө, чат буюу хуульдөө дүрснийг дурсан.',
       colorMode: 'Цөм мод',
       colorModeDesc: 'Тэндээ сэтгэсэн модусыг хүрлээ эсвэл OpenAmer-ын систем дүрснийг хүрлээ.',
       toolViewTitle: 'Цэргэн хууль дарагт',
@@ -260,7 +268,8 @@ export const mn = defineLocale({
       backdropTitle: 'Чат хууль',
       backdropDesc: 'Чат дарагт дурсан хуульд нүрхэг статуар.',
       embedsTitle: 'Шууд оруулах',
-      embedsDesc: 'Баялаг харагдац гурав дахь талын сайтуудаас (YouTube, X, …) ачаалагдана. «Асуу» сонголт та бүр зөвшөөрөх хүртэл орон тэмдэглэгээ харуулна; «Үргэлж» тэдгээрийг автоматаар ачаална; «Хаасан» нь зөвхөн энгийн холбоосуудыг үлдээнэ.',
+      embedsDesc:
+        'Баялаг харагдац гурав дахь талын сайтуудаас (YouTube, X, …) ачаалагдана. «Асуу» сонголт та бүр зөвшөөрөх хүртэл орон тэмдэглэгээ харуулна; «Үргэлж» тэдгээрийг автоматаар ачаална; «Хаасан» нь зөвхөн энгийн холбоосуудыг үлдээнэ.',
       embedsAsk: 'Асуу',
       embedsAlways: 'Үргэлж',
       embedsOff: 'Хаасан',
@@ -271,17 +280,19 @@ export const mn = defineLocale({
       themeTitle: 'Загвар',
       themeDesc: 'Зөвхөн десктоп палитрууд. Сонгосон горимыг дээр нь хэрэглэнэ.',
       installTitle: 'VS Code-оос суурилуулах',
-      installDesc: 'Marketplace расширенийн id-г оруулна (жишээ нь dracula-theme.theme-dracula), хэрэв түүний өнгөний загварыг десктоп палитр болгоно.',
+      installDesc:
+        'Marketplace расширенийн id-г оруулна (жишээ нь dracula-theme.theme-dracula), хэрэв түүний өнгөний загварыг десктоп палитр болгоно.',
       installButton: 'Суурилуулах',
       installing: 'Суурилж байна…',
       installError: 'Тэр загварыг суурилуулж чадсангүй.',
       removeTheme: 'Загвар арилгах',
       importedBadge: 'Импортлогдсон',
-      uiScaleDesc: (percent: number) => `Бүх апп дотроос текст болон удирдлагуудыг хэмжээснэ. Cmd/Ctrl +, -, 0 ашиглаж болно. Одоо: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `Бүх апп дотроос текст болон удирдлагуудыг хэмжээснэ. Cmd/Ctrl +, -, 0 ашиглаж болно. Одоо: ${percent}%.`,
       embedsReset: (count: number) => `${count} сэргээх боломжтой ${count === 1 ? 'service' : 'services'}`,
       themeProfileNote: profile => `${profile} профилд хадгалагдлаа — тус профайл бүр өөрийн сэдвийг хадгална.`,
       installPlaceholder: 'нийтлэгч.өргөтгөл',
-      installed: name => `“${name}” суулгагдлаа.`,
+      installed: name => `“${name}” суулгагдлаа.`
     },
     about: {
       versionUnavailable: 'Хувилбар боломжгүй',
@@ -308,7 +319,7 @@ export const mn = defineLocale({
       branchCommit: (branch, commit) => `Загвар ${branch} · Коммит ${commit}`,
       minAgo: count => `${count} минут өмнө`,
       hoursAgo: count => `${count} цаг өмнө`,
-      daysAgo: count => `${count} өдөр өмнө`,
+      daysAgo: count => `${count} өдөр өмнө`
     },
     closeSettings: 'Тохиргоог хаах',
     exportConfig: 'Тохиргоог экспортлох',
@@ -332,11 +343,12 @@ export const mn = defineLocale({
       billing: 'Биллинг',
       notifications: 'Бодлолт',
       plugins: 'Плагин',
-      mcp: 'MCP',
+      mcp: 'MCP'
     },
     plugins: {
       title: 'Десктоп плагин',
-      blurb: 'Эсрэгтэг UI хөндөцүүр — билдерийн дээр бүтэлгэсэн, эсрэгтэг UI хөндөцүүр дээр (OpenAmer-ын оруутайгад байрлахад). Түсүүнд хөндөцүүр нь дээрх плагин нь дээрхдог.',
+      blurb:
+        'Эсрэгтэг UI хөндөцүүр — билдерийн дээр бүтэлгэсэн, эсрэгтэг UI хөндөцүүр дээр (OpenAmer-ын оруутайгад байрлахад). Түсүүнд хөндөцүүр нь дээрх плагин нь дээрхдог.',
       openFolder: 'Плагин дээр эсрэгтэг',
       rescan: 'Тарчилж',
       reveal: 'Файл менеджерд тайлах',
@@ -347,10 +359,10 @@ export const mn = defineLocale({
       kinds: {
         bundled: 'бүлдэг',
         disk: 'дарт',
-        runtime: 'рэнгэр',
+        runtime: 'рэнгэр'
       },
       count: n => `${n} суулгагдлаа`,
-      manage: 'Агент нэмэлтүүдийг удирдах',
+      manage: 'Агент нэмэлтүүдийг удирдах'
     },
     notifications: {
       title: 'Нотфициационин',
@@ -361,28 +373,28 @@ export const mn = defineLocale({
       kinds: {
         approval: {
           label: 'Болоболоо',
-          description: 'Эхэрхүү өгөх ёсчил ёсчил.',
+          description: 'Эхэрхүү өгөх ёсчил ёсчил.'
         },
         input: {
           label: 'Хуульд хуульд.',
-          description: 'OpenAmer нэе хуульд хуульд эсвэл пароло эсвэл шилтэлийг хуульд.',
+          description: 'OpenAmer нэе хуульд хуульд эсвэл пароло эсвэл шилтэлийг хуульд.'
         },
         turnDone: {
           label: 'Хооролдол.',
-          description: 'Эхэрхүү дарааха OpenAmer дарааха.',
+          description: 'Эхэрхүү дарааха OpenAmer дарааха.'
         },
         turnError: {
           label: 'Эхэрхүү хуульд хуульд.',
-          description: 'Эхэрхүү дарааха шилтэл сэргэчил.',
+          description: 'Эхэрхүү дарааха шилтэл сэргэчил.'
         },
         backgroundDone: {
           label: 'Дарааха эхэрхүү дарааха.',
-          description: 'Дарааха эхэрхүү дарааха терминал хуульд хуульд.',
+          description: 'Дарааха эхэрхүү дарааха терминал хуульд хуульд.'
         },
         credits: {
           label: 'Кредит хуульд хуульд.',
-          description: 'Банкхэр хандал хагуулах болоосо хурлалд хурлалд.',
-        },
+          description: 'Банкхэр хандал хагуулах болоосо хурлалд хурлалд.'
+        }
       },
       test: 'Тест хандал туслах.',
       testTitle: 'OpenAmer',
@@ -391,7 +403,7 @@ export const mn = defineLocale({
       testUnsupported: 'Энэхүү систем нь натив хандалт нь хурлалд хурлалд.',
       completionSoundTitle: 'Хадгалт сэтгэл',
       completionSoundDesc: 'Агент хурл хурлалд хурлалд. Премейт дээр хадгалт байж, түүнийг түүнийдээ хайж болно.',
-      completionSoundPreview: 'Түүнийдээ',
+      completionSoundPreview: 'Түүнийдээ'
     },
     sections: {
       model: 'Модел',
@@ -401,7 +413,7 @@ export const mn = defineLocale({
       safety: 'Бүтэн',
       memory: 'Эрхэнд & Контекст',
       voice: 'Цөөн',
-      advanced: 'Нэгтхүү',
+      advanced: 'Нэгтхүү'
     },
     searchPlaceholder: {
       about: 'OpenAmer Десктэнд',
@@ -409,21 +421,21 @@ export const mn = defineLocale({
       gateway: 'Гейтитэй хандалт...',
       keys: 'API тулгартууд...',
       mcp: 'MCP серверүүдийн тэндээ',
-      sessions: 'Архивдаган сессийүүдийн тэндээ',
+      sessions: 'Архивдаган сессийүүдийн тэндээ'
     },
     modeOptions: {
       light: {
         label: 'Нуур',
-        description: 'Агаш нуур',
+        description: 'Агаш нуур'
       },
       dark: {
         label: 'Нарь',
-        description: 'Нарьт хувилс',
+        description: 'Нарьт хувилс'
       },
       system: {
         label: 'Систем',
-        description: 'Систем дүрснийг хүрлээ',
-      },
+        description: 'Систем дүрснийг хүрлээ'
+      }
     },
     config: {
       none: 'Немеэ',
@@ -439,7 +451,7 @@ export const mn = defineLocale({
       invalidJson: 'Хаагдсан хадгаладалсан JSON',
       keepAwakeTitle: 'Эрвэл өргөн болно',
       keepAwakeDesc: 'Энэ машин нь хуучьсан хүншүүр хадгалдсан гүйгдэхгүй болно. Эрвэл нь хайрлах болно.',
-      noneParen: '(байхгүй)',
+      noneParen: '(байхгүй)'
     },
     credentials: {
       pasteKey: 'Тэмдэг дахин',
@@ -449,7 +461,7 @@ export const mn = defineLocale({
       remove: 'Буруулах',
       getKey: 'Тайл авах',
       saving: 'Боллох',
-      pasteLabelKey: label => `${label} түлхүүрийг хийх`,
+      pasteLabelKey: label => `${label} түлхүүрийг хийх`
     },
     envActions: {
       credentialActions: 'Тайлчилт нээ',
@@ -460,7 +472,7 @@ export const mn = defineLocale({
       replace: 'Тайллах',
       set: 'Тал',
       clear: 'Тайллах',
-      actionsFor: label => `${label}-ийн үйлдлүүд`,
+      actionsFor: label => `${label}-ийн үйлдлүүд`
     },
     gateway: {
       loading: 'Гэргэсэн тулгар тулгар...',
@@ -468,7 +480,8 @@ export const mn = defineLocale({
       unavailableDesc: 'Десктоп IPC мостал гэргэсэн тулгар тулгарыг хааран байжгүй',
       title: 'Гэргэсэн тулгар тулгар',
       envOverride: 'env тулгар',
-      intro: 'OpenAmer Desktop нь дараахаар тусгайлсан гэргэсэн тулгар нь тусгайлсан. Энэ прик нь ийм OpenAmer бэкенд нь хааран байж болно, эсвэл тэмдэгт байж болно. Тусгайлсан тусгайлсан тулгарыг хааран байж болно.',
+      intro:
+        'OpenAmer Desktop нь дараахаар тусгайлсан гэргэсэн тулгар нь тусгайлсан. Энэ прик нь ийм OpenAmer бэкенд нь хааран байж болно, эсвэл тэмдэгт байж болно. Тусгайлсан тусгайлсан тулгарыг хааран байж болно.',
       appliesTo: 'Тулгар',
       allProfiles: 'Тусгайлсан тусгайлсан',
       defaultConnection: 'Тусгайлсан тусгайлсан үүсчээ гэргэсэн тулгар тулгар.',
@@ -481,7 +494,8 @@ export const mn = defineLocale({
       inheritDesc: 'Энэ профилын оверрайдгыг хувилж, дэвшилттэй тулгаргээр хадгалж.',
       remoteTitle: 'Рэмзай гэве',
       remoteDesc: 'Энэ desktop shell-ыг remote OpenAmer бэкендт тулгарлах.',
-      remoteAuthHint: 'Хостед гэве OAuth-ыг хайрлах эсвэл нэр зүйж, тулгар зүйж; само-хостед гэве сессон тулгарыг хайрлах боломжтой.',
+      remoteAuthHint:
+        'Хостед гэве OAuth-ыг хайрлах эсвэл нэр зүйж, тулгар зүйж; само-хостед гэве сессон тулгарыг хайрлах боломжтой.',
       cloudDesc: 'OpenAmer Cloud-ар нэгэн үед тулгарлах гэсэн, түүний тулгард ашигтай агентүүт хайж. URL хайрлахгүй.',
       cloudSignIn: 'OpenAmer Cloud-ар тулгарлах',
       cloudSignedIn: 'OpenAmer Cloud-ар тулгарлах боломжтой',
@@ -495,7 +509,7 @@ export const mn = defineLocale({
       cloudNoAgents: {
         before: 'Энэ агаарада агентүүтээ байхгүй. Энэ дээр бийээ гүйжээ.',
         linkText: 'OpenAmer портал',
-        after: 'Та, танд тэнд хурлж.',
+        after: 'Та, танд тэнд хурлж.'
       },
       cloudRefresh: 'Тэнд хурлж.',
       cloudConnect: 'Тайлжин',
@@ -516,21 +530,28 @@ export const mn = defineLocale({
       sshButtonsHint: 'Хадгалах нь дараагийн эхлүүлэлтэд хэрэглэгдэнэ. Холбогдол нь одоо дахин холбогдоно.',
       sshIncompleteHost: 'Холбохоос өмнө SSH хост оруулна уу.',
       sshErrUnreachable: 'SSH-ээр тэр хост руу хүрч чадсангүй. Хост, порт, сүлжээгээ шалгана уу.',
-      sshErrAuth: 'SSH баталгаажуулалт амжилтандгүй боллоо. Түлхүүрээ ssh-agent-д ачаалаад (ssh-add) эсвэл ~/.ssh/config дотор IdentityFile тохируулна уу — OpenAmer ssh-гээр интерактивгүй ажиллуулна.',
-      sshErrHostKey: 'Өмнө холбогдох байснаас хойш хостын түлхүүр өөрчлөгдсөн. Энэ нь хэвийн зүйл болохыг баталгаажуулж, дараа нь ssh-keygen -R <host> ажиллуулж, дахин холбоно уу.',
-      sshErrNotInstalled: 'OpenAmer алслагч хост дээр суугаалагдаагүй байна. Тэнд суулгана уу (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) эсвэл OpenAmer-ийн зам байрлуулна уу.',
-      sshErrPlatform: 'Алслагч платформ дэмжигдэхгүй байна. OpenAmer Desktop SSH горим нь Linux, macOS, Windows алслагч хостыг дэмжинэ.',
+      sshErrAuth:
+        'SSH баталгаажуулалт амжилтандгүй боллоо. Түлхүүрээ ssh-agent-д ачаалаад (ssh-add) эсвэл ~/.ssh/config дотор IdentityFile тохируулна уу — OpenAmer ssh-гээр интерактивгүй ажиллуулна.',
+      sshErrHostKey:
+        'Өмнө холбогдох байснаас хойш хостын түлхүүр өөрчлөгдсөн. Энэ нь хэвийн зүйл болохыг баталгаажуулж, дараа нь ssh-keygen -R <host> ажиллуулж, дахин холбоно уу.',
+      sshErrNotInstalled:
+        'OpenAmer алслагч хост дээр суугаалагдаагүй байна. Тэнд суулгана уу (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) эсвэл OpenAmer-ийн зам байрлуулна уу.',
+      sshErrPlatform:
+        'Алслагч платформ дэмжигдэхгүй байна. OpenAmer Desktop SSH горим нь Linux, macOS, Windows алслагч хостыг дэмжинэ.',
       sshErrTimeout: 'SSH холбооны хугацаа дуусав. Хост хүрч чадахгүй эсвэл унтаж байгаа бололтой.',
       sshErrUpdateRequired: 'Desktop SSH-ээр холбохоос өмнө алслагч хост дээр OpenAmer-ийг шинэчилнэ уу.',
       sshErrUnknown: 'SSH холбоо амжилтандгүй боллоо.',
       signIn: 'Нэвтэрэх',
       signOut: 'Гарах',
       authTitle: 'Баталгаажуулалт',
-      authSignedInPassword: 'Энэ шлюз хэрэглэгчийн нэр болон нууц зэвлэгээ хэрэглэнэ. Та нэвтэрсэн байна; сеанс автоматаар шинэчлэгдэнэ.',
+      authSignedInPassword:
+        'Энэ шлюз хэрэглэгчийн нэр болон нууц зэвлэгээ хэрэглэнэ. Та нэвтэрсэн байна; сеанс автоматаар шинэчлэгдэнэ.',
       authSignedInOauth: 'Энэ шлюз OAuth ашиглана. Та нэвтэрсэн байна; сеанс автоматаар шинэчлэгдэнэ.',
-      authNeedsPassword: 'Энэ шлюз хэрэглэгчийн нэр болон нууц зэвлэгээ хэрэглэнэ. Энэ десктоп аппликейшийг зөвшөөрхийн тулд нэвтэрнэ үү.',
+      authNeedsPassword:
+        'Энэ шлюз хэрэглэгчийн нэр болон нууц зэвлэгээ хэрэглэнэ. Энэ десктоп аппликейшийг зөвшөөрхийн тулд нэвтэрнэ үү.',
       tokenTitle: 'Сеансын токен',
-      tokenDesc: 'REST болон WebSocket холбоцод ашиглах хяналтын самбарын сеансын токен. Хадгалсан токенээр үргэлжлүүлэхийн тулд хоосон орхино.',
+      tokenDesc:
+        'REST болон WebSocket холбоцод ашиглах хяналтын самбарын сеансын токен. Хадгалсан токенээр үргэлжлүүлэхийн тулд хоосон орхино.',
       savedToken: 'хадгалагдсан',
       pasteSessionToken: 'Сеансын токен оруулах',
       testRemote: 'Алсыг шалгах',
@@ -539,7 +560,8 @@ export const mn = defineLocale({
       diagnostics: 'Диагностик',
       diagnosticsDesc: 'Файлын менежертээ desktop.log-ийг харуулна — шлюз эхлэхгүй бол хэрэгтэй.',
       openLogs: 'Түүхүүдийг нээх',
-      profileConnection: profile => `“${profile}” идэвхтэй профайл байхад л холболт ажиллана. Нэвтрэх шлюз ашиглахыг сонгоод дахин тохируулалтыг арилгана.`,
+      profileConnection: profile =>
+        `“${profile}” идэвхтэй профайл байхад л холболт ажиллана. Нэвтрэх шлюз ашиглахыг сонгоод дахин тохируулалтыг арилгана.`,
       cloudTitle: 'OpenAmer Үүл',
       cloudSignInTitle: 'OpenAmer Үүл',
       cloudOrgRole: role => `Үүрэг: ${role}`,
@@ -569,7 +591,8 @@ export const mn = defineLocale({
       applyFailed: 'Шлюз тохиргоо хэрэгжүүлэх боломжгүй',
       saveFailed: 'Шлюз тохиргоо хадгалах боломжгүй',
       sshTitle: 'SSH-аар холбогдох',
-      sshDesc: 'OpenAmer SSH-аар холбоо барих дээр эхлэн энэ апп руу тунеллагдана — эхлүүлэх эсвэл өөрийгөө нээлттэй байдлаар байршуулах шаардлагагүй. Хост руу түлхүүр-багаас SSH хандалт ажиллаж байх ёстой.',
+      sshDesc:
+        'OpenAmer SSH-аар холбоо барих дээр эхлэн энэ апп руу тунеллагдана — эхлүүлэх эсвэл өөрийгөө нээлттэй байдлаар байршуулах шаардлагагүй. Хост руу түлхүүр-багаас SSH хандалт ажиллаж байх ёстой.',
       sshTrustHint: 'Эхний үзүүлэгдсэн хост түлхүүр итгэж хадгалагдана; дараагийн өөрчлөлтүүд алдаатай хаагдана.',
       sshHostTitle: 'Хост',
       sshHostDesc: 'user@host, эсвэл ~/.ssh/config-аас Host нэр.',
@@ -589,7 +612,7 @@ export const mn = defineLocale({
       sshOpenAmerPathPlaceholder: 'автоматаар илрүүлэх',
       sshTestConnection: 'SSH шалгах',
       sshConnect: 'Холбох',
-      sshReachable: (host, platform) => `Холбогдож болно: ${host} (${platform}) — OpenAmer олдлоо`,
+      sshReachable: (host, platform) => `Холбогдож болно: ${host} (${platform}) — OpenAmer олдлоо`
     },
     mcp: {
       removeFailed: 'Хаа гүйдэг',
@@ -651,14 +674,16 @@ export const mn = defineLocale({
       catalogInstallStarted: name => `${name} суулгаж байна... дуусахад шинэ сессүүдэд хүчинтэй.`,
       catalogInstallFailed: name => `${name} суулгах амжилтгүй`,
       catalogEnvPrompt: name => `${name} нууц үг шаарддаг`,
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} идэвхжсэн`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} идэвхжсэн`,
       authenticatedMessage: (server, count) => `${server}: ${count} tool-ууд`,
       enableTool: tool => `${tool} идэвхжүүлэх`,
-      disableTool: tool => `${tool} идэвхгүй болгох`,
+      disableTool: tool => `${tool} идэвхгүй болгох`
     },
     model: {
       loading: 'Модлийн тохиргоог ачаалж байна...',
-      appliesDesc: 'Шинэ сессид хамаарна. Идэвхтэй чатыг шууд солихын тулд бичлэгийн хэсэгт модлийн сонголтчийг ашиглана уу.',
+      appliesDesc:
+        'Шинэ сессид хамаарна. Идэвхтэй чатыг шууд солихын тулд бичлэгийн хэсэгт модлийн сонголтчийг ашиглана уу.',
       provider: 'Провайдер',
       model: 'Модель',
       applying: 'Хэрэглэж байна...',
@@ -668,7 +693,8 @@ export const mn = defineLocale({
       defaultsFailed: 'Модлийн үндсэн тохиргоог хадгалж чадсангүй',
       auxiliaryTitle: 'Туслах моделүүд',
       resetAllToMain: 'Бүгдийг үндсэнд буцааж тохируулах',
-      auxiliaryDesc: 'Туслах даалгарууд анхны моделээр гүйдэг. Аль ч даалгарын хувьд тусгай модель онооход анхны модлийн хэрэглээг хүчингүй болгоно.',
+      auxiliaryDesc:
+        'Туслах даалгарууд анхны моделээр гүйдэг. Аль ч даалгарын хувьд тусгай модель онооход анхны модлийн хэрэглээг хүчингүй болгоно.',
       setToMain: 'Үндсэнд тохируулах',
       change: 'Солих',
       autoUseMain: 'авто · үндсэн модель ашиглах',
@@ -679,42 +705,43 @@ export const mn = defineLocale({
       tasks: {
         vision: {
           label: 'Дүрслэл',
-          hint: 'Зургийн шинжилгээ',
+          hint: 'Зургийн шинжилгээ'
         },
         web_extract: {
           label: 'Вэбээс мэдээлэл татах',
-          hint: 'Хуудсны товчлол',
+          hint: 'Хуудсны товчлол'
         },
         compression: {
           label: 'Шахалт',
-          hint: 'Контекстыг багасгах',
+          hint: 'Контекстыг багасгах'
         },
         skills_hub: {
           label: 'Ур чадварын төв',
-          hint: 'Ур чадварын хайлт',
+          hint: 'Ур чадварын хайлт'
         },
         approval: {
           label: 'Зөвшөөрөл',
-          hint: 'Ухаалаг автомат зөвшөөрөл',
+          hint: 'Ухаалаг автомат зөвшөөрөл'
         },
         mcp: {
           hint: 'MCP хэрэгслийн маршрутизац',
-          label: 'MCP',
+          label: 'MCP'
         },
         title_generation: {
           label: 'Гарчиг үүсгэх',
-          hint: 'Сессийн гарчигууд',
+          hint: 'Сессийн гарчигууд'
         },
         curator: {
           label: 'Хянагч',
-          hint: 'Ур чадварын хэрэглээг хянах',
-        },
-      },
+          hint: 'Ур чадварын хэрэглээг хянах'
+        }
+      }
     },
     providers: {
       connectAccount: 'Аккаунт холбох',
       haveApiKey: 'Үнэхээр API түлхүүртэй юу?',
-      intro: 'Гүйлгээрээр нэгдэж, API түлхүүр хуулж авах шаардлагагүй. OpenAmer апп дотор браузерийн нэгдэл үйлдлийг таны оронд гүйцэтгэнэ.',
+      intro:
+        'Гүйлгээрээр нэгдэж, API түлхүүр хуулж авах шаардлагагүй. OpenAmer апп дотор браузерийн нэгдэл үйлдлийг таны оронд гүйцэтгэнэ.',
       connected: 'Холбогдсон',
       collapse: 'Хураах',
       connectAnother: 'Өөр провайдер холбох',
@@ -727,16 +754,18 @@ export const mn = defineLocale({
       noKeysMatch: 'Хайлтад тохирох провайдер олдсонгүй.',
       localEndpoint: {
         title: 'Локал / өөрчилсөн эцэг цэг',
-        description: 'OpenAmer-ийг OpenAI-тай нийцэх дурын эцэг цэг рүү чиглүүлээрэй (Zyphra, vLLM, llama.cpp, Ollama, г.м.).',
+        description:
+          'OpenAmer-ийг OpenAI-тай нийцэх дурын эцэг цэг рүү чиглүүлээрэй (Zyphra, vLLM, llama.cpp, Ollama, г.м.).'
       },
       loading: 'Провайдер ачаалж байна...',
       removeConfirm: provider => `${provider} устгах уу?`,
       removeExternalGeneric: provider => `${provider}-г өөрийн CLI-ар удирддаг — тэндээс устгана уу.`,
       removeKeyManaged: provider => `${provider} API түлхүүрээс тохируулагдсан. API түлхүүрүүдээс устгана уу.`,
-      removeTerminalConfirm: (provider, command) => `${provider} салгах уу? Энэ терминалд "${command}" ажиллуулан нууц үгийг арилгана.`,
+      removeTerminalConfirm: (provider, command) =>
+        `${provider} салгах уу? Энэ терминалд "${command}" ажиллуулан нууц үгийг арилгана.`,
       removeTerminalRunning: provider => `Терминалд ${provider} салгах ажиллуулж байна…`,
       removedMessage: provider => `${provider} устгагдлаа.`,
-      failedRemove: provider => `${provider} устгаж чадсангүй`,
+      failedRemove: provider => `${provider} устгаж чадсангүй`
     },
     sessions: {
       loading: 'Архивласан сессийг ачаалж байна…',
@@ -747,12 +776,14 @@ export const mn = defineLocale({
       deletePermanently: 'Бүрмөсөн хасах',
       restored: 'Сэргээсэн',
       autoArchiveTitle: 'Хуурин чатуудыг автоматаар архивлах',
-      autoArchiveDesc: 'Хэдэн өдөр үл хөндөгдсөн чатуудыг автоматаар архивлана. Зүүлсэн чатууд хэзээ ч архивлагдахгүй, юу ч хасагдахгүй — архивласан чатууд зүгээр энд шилжинэ.',
+      autoArchiveDesc:
+        'Хэдэн өдөр үл хөндөгдсөн чатуудыг автоматаар архивлана. Зүүлсэн чатууд хэзээ ч архивлагдахгүй, юу ч хасагдахгүй — архивласан чатууд зүгээр энд шилжинэ.',
       autoArchiveDaysLabel: 'Дараах хугацааны дараа архивлах',
       autoArchiveDaysUnit: 'идэвхгүй байдлын өдөр',
       autoArchiveFailed: 'Автомат архивлалтыг шинэчлэж чадсангүй',
       defaultDirTitle: 'Төслийн стандарт директор',
-      defaultDirDesc: 'Өөр хавтаг сонгоогүй бол шинэ сесси энэ хавтагт эхэлнэ. Үүнийг тохируулаагүй бол гэр хэрэглээгийн директорыг ашиглана.',
+      defaultDirDesc:
+        'Өөр хавтаг сонгоогүй бол шинэ сесси энэ хавтагт эхэлнэ. Үүнийг тохируулаагүй бол гэр хэрэглээгийн директорыг ашиглана.',
       change: 'Өөрчлөх',
       choose: 'Сонгох',
       clear: 'Цэвэрлэх',
@@ -762,11 +793,13 @@ export const mn = defineLocale({
       deleteFailed: 'Хасаж чадсангүй',
       updateDirFailed: 'Стандарт директорыг шинэчлэж чадсангүй',
       clearDirFailed: 'Стандарт директорыг цэвэрлэж чадсангүй',
-      archivedIntro: 'Архивласан чатууд мөрлөгөөс нуугдах боловч бүх мессежээ хадгална. Чат архивлахын тулд мөрлөг дээр Ctrl/⌘-click хийнэ.',
-      defaultDirUpdated: 'Төслийн стандарт директор шинэчилсэн — үр нэгээр орхилохын тулд шинэ чат эхлүүлээрэй (Ctrl/⌘+N)',
+      archivedIntro:
+        'Архивласан чатууд мөрлөгөөс нуугдах боловч бүх мессежээ хадгална. Чат архивлахын тулд мөрлөг дээр Ctrl/⌘-click хийнэ.',
+      defaultDirUpdated:
+        'Төслийн стандарт директор шинэчилсэн — үр нэгээр орхилохын тулд шинэ чат эхлүүлээрэй (Ctrl/⌘+N)',
       messages: count => `${count} ${count === 1 ? 'message' : 'messages'}`,
       deleteConfirm: title => `Үнэхээр устгах уу "${title}"? Энэг буцааж болохгүй.`,
-      defaultsTo: label => `Анхны утга ${label}.`,
+      defaultsTo: label => `Анхны утга ${label}.`
     },
     toolsets: {
       loadingConfig: 'Тохиргоог ачаалж байна',
@@ -776,7 +809,8 @@ export const mn = defineLocale({
       notSet: 'Тогтоогүй',
       selectedTitle: 'Провайдер сонгогдсон',
       failedLoad: 'Хэрэгслийн тохиргоо ачаалагдаагүй',
-      noProviderOptions: 'Энэ хэрэгслийн багцод провайдерийн сонголт байхгүй — илүүлгээд одоогийн тохиргоогоор ашиглаж болно.',
+      noProviderOptions:
+        'Энэ хэрэгслийн багцод провайдерийн сонголт байхгүй — илүүлгээд одоогийн тохиргоогоор ашиглаж болно.',
       noProviders: 'Энэ хэрэгслийн багцод одоогоор провайдер боломжгүй байна.',
       ready: 'Бэлэн',
       needsSignIn: 'Нэвтэрч орох шаардлагатай',
@@ -818,7 +852,7 @@ export const mn = defineLocale({
         selectedTitle: 'Ард үйлчилгээ сонгогдсон',
         needsSetupHint: 'Энэ ард үйлчилгээг одоо сонгож болно — тохируулалт дуусахаас өмнө тушаал ажиллахгүй.',
         selectedMessage: backend => `Терминал командыг одоо ${backend}-аар ажиллуулна. Шинэ сессүүдэд хэрэгжнэ.`,
-        failedSelect: backend => `${backend} сонгоход алдаа гарлаа`,
+        failedSelect: backend => `${backend} сонгоход алдаа гарлаа`
       },
       savedMessage: key => `${key} шинэчлэгдлээ.`,
       removedMessage: key => `${key} устгагдлаа.`,
@@ -828,8 +862,10 @@ export const mn = defineLocale({
       removeConfirm: key => `.env-ээс ${key} устгах уу?`,
       selectedMessage: provider => `${provider} одоо идэвхтэй.`,
       failedSelect: provider => `${provider} сонгоход алдаа гарлаа`,
-      openamerAuthNeededMessage: provider => `${provider} хадгалагдлаа, OpenAmer Portal-д нэвтрэх хүртэл идэвхжүүлэхгүй.`,
-      postSetupHint: step => `Энэ backend-даа нэг удаа суулгах (${step}) шаардлагатай. Энэ компьютер дээр ажиллана — зарим минут авна.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} хадгалагдлаа, OpenAmer Portal-д нэвтрэх хүртэл идэвхжүүлэхгүй.`,
+      postSetupHint: step =>
+        `Энэ backend-даа нэг удаа суулгах (${step}) шаардлагатай. Энэ компьютер дээр ажиллана — зарим минут авна.`,
       postSetupCompleteMessage: step => `${step} суулагдлаа.`,
       postSetupErrorMessage: step => `${step} лог шалгана уу.`,
       postSetupFailed: step => `${step} тохиргоо ажиллуулахад алдаа гарлаа`,
@@ -839,15 +875,15 @@ export const mn = defineLocale({
       failedSelectCapability: provider => `${provider} тохируулахад алдаа гарлаа`,
       modelCount: count => `${count} загвар${count === 1 ? '' : 's'}`,
       modelSelectedMessage: model => `${model} шинэ сессүүдэд хэрэгжнэ.`,
-      failedSelectModel: model => `${model} сонгоход алдаа гарлаа`,
+      failedSelectModel: model => `${model} сонгоход алдаа гарлаа`
     },
     keys: {
       loading: 'API түлхүүр ба итгэмжлэл ачаалж байна...',
       failedLoad: 'API түлхүүрүүдийг ачаалах боломжгүй боллоо',
-      empty: 'Энэ ангилалд одоогоор юу ч тохируулаагүй байна.',
+      empty: 'Энэ ангилалд одоогоор юу ч тохируулаагүй байна.'
     },
     fieldLabels: FIELD_LABELS,
-    fieldDescriptions: FIELD_DESCRIPTIONS,
+    fieldDescriptions: FIELD_DESCRIPTIONS
   },
   language: {
     label: 'Хэл',
@@ -856,7 +892,7 @@ export const mn = defineLocale({
     saveError: 'Хэл шинэчлэлт амжилтгүй боллоо',
     switchTo: 'Хэл солих',
     searchPlaceholder: 'Хэл хайх…',
-    noResults: 'Хэл олдсонгүй',
+    noResults: 'Хэл олдсонгүй'
   },
   common: {
     error: 'Тэмдэг',
@@ -897,7 +933,7 @@ export const mn = defineLocale({
     delete: 'Тоглоом',
     docs: 'Доктор',
     done: 'Толгоо',
-    tryHint: term => `“${term}”-г оролдоно уу`,
+    tryHint: term => `“${term}”-г оролдоно уу`
   },
   fileMenu: {
     revealFinder: 'Finder дээр хааран',
@@ -912,7 +948,7 @@ export const mn = defineLocale({
     renameLabel: 'Нов нэр',
     deleteBody: 'Энэ нь сэтгэцээний тулгалд ходгалт болно — түүнийг түүнд хурлалт.',
     pathCopied: 'Улв хулааар байг',
-    deleteTitle: name => `${name}-г устгах уу?`,
+    deleteTitle: name => `${name}-г устгах уу?`
   },
   billingBlock: {
     titleOpenamer: 'OpenAmer буудалалтгүй',
@@ -920,7 +956,7 @@ export const mn = defineLocale({
     openBilling: 'Биллинг авах',
     addCredits: 'Буудалалт авах',
     dismiss: 'Хаацав',
-    titleProvider: provider => `Кредит дууссан — ${provider}`,
+    titleProvider: provider => `Кредит дууссан — ${provider}`
   },
   titlebar: {
     hideSidebar: 'Сайдбарыг гэрлэх',
@@ -940,7 +976,7 @@ export const mn = defineLocale({
     layoutEditorTitle: 'Байрлалын редактор — ⌘-дээр дарж байрлалыг сэргээнэ',
     minimize: 'Багасгах',
     maximize: 'Томруулах',
-    closeWindow: 'Хаах',
+    closeWindow: 'Хаах'
   },
   skills: {
     tabSkills: 'Ур чадварууд',
@@ -959,7 +995,8 @@ export const mn = defineLocale({
     noDescription: 'Тайлбаргүй.',
     configured: 'Тохируулсан',
     needsKeys: 'Түлхүүр хэрэгтэй',
-    visionModelHint: 'Дүрслэл нь туслах загварын тохируулгыг ашиглана — зураг дээр ажиллах загварыг энд тус бүрийн хангамжаар сонгохгүй, тэнд сонгоно.',
+    visionModelHint:
+      'Дүрслэл нь туслах загварын тохируулгыг ашиглана — зураг дээр ажиллах загварыг энд тус бүрийн хангамжаар сонгохгүй, тэнд сонгоно.',
     visionModelLink: 'Тохиргоо → Загварууд дахь дүрслэлийн загварыг сонгоно уу',
     skillsLoadFailed: 'Ур чадваруудыг ачаалахтад алдаа гарлаа',
     toolsetsRefreshFailed: 'Хэрэгслийн олонлогуудыг шинэчлэхэд алдаа гарлаа',
@@ -977,7 +1014,7 @@ export const mn = defineLocale({
     provenance: {
       agent: 'Сурсан',
       bundled: 'Суурилуулсан',
-      hub: 'Төв',
+      hub: 'Төв'
     },
     changesApplyNewSessions: 'Өөрчлөлтүүд шинэ сессид хамаарна.',
     skillUpdated: 'Ур чадварыг шинэчлээд',
@@ -992,7 +1029,8 @@ export const mn = defineLocale({
       connectingHubs: 'Ур чадварын төвүүдэд холбогдож байна...',
       connectedHubs: 'Холбогдсон төвүүд:',
       featured: 'Онцгой ур чадварууд',
-      landingHint: 'Төвийг хайж, албан ёсны индекс, GitHub болон нийгмийн эх сурвалжуудаас суурилуулж болох ур чадваруудыг үзэх.',
+      landingHint:
+        'Төвийг хайж, албан ёсны индекс, GitHub болон нийгмийн эх сурвалжуудаас суурилуулж болох ур чадваруудыг үзэх.',
       noResults: 'Төв дээр тохирох ур чадварыг олсонгүй.',
       installed: 'Суурилуулсан',
       install: 'Суурилуулах',
@@ -1010,7 +1048,7 @@ export const mn = defineLocale({
       trust: {
         builtin: 'Ур нэгдсэн',
         trusted: 'Итгэмжлэгдсэн',
-        community: 'Нийтийн',
+        community: 'Нийтийн'
       },
       verdictSafe: 'Аюулгүй',
       verdictCaution: 'Анхаарах',
@@ -1030,7 +1068,7 @@ export const mn = defineLocale({
       loadFailed: 'Skill hub ачаалахад алдаа гарлаа',
       previewFailed: 'Skill preview ажиллахад алдаа гарлаа',
       scanFailed: 'Эрсдэл сканирлахдаа алдаа гарлаа',
-      searchFailed: 'Хаб хайлт амжилтгүй',
+      searchFailed: 'Хаб хайлт амжилтгүй'
     },
     tabMcp: 'MCP',
     toolsetsEnabled: (enabled, total) => `${enabled}/${total} toolsets идэвхжүүлэгдлээ`,
@@ -1062,9 +1100,10 @@ export const mn = defineLocale({
     pluginsSearchFailed: 'GitHub хайлт амжилтгүй боллоо',
     pluginsDiscoverAction: query => `"${query}"-ийг GitHub-ээс хайх`,
     pluginsDiscoverResults: (n, query) => `${n} "${query}"-д зориулсан openamer-plugin шошготой репозиторууд`,
-    pluginsDiscoverEmpty: query => `"${query}"-ийг GitHub-ээс олдсонгүй — хайлт нь зөвхөн openamer-plugin сэдэвтэй репозиторуудыг олдог бөгөөд нэвтрээгүй GitHub хайлт нь хязгаарлалттай байдаг. Үүний оронд дээрх хэсэгт эзэмшигч/репо-г нарийн зааж суулгана уу.`,
+    pluginsDiscoverEmpty: query =>
+      `"${query}"-ийг GitHub-ээс олдсонгүй — хайлт нь зөвхөн openamer-plugin сэдэвтэй репозиторуудыг олдог бөгөөд нэвтрээгүй GitHub хайлт нь хязгаарлалттай байдаг. Үүний оронд дээрх хэсэгт эзэмшигч/репо-г нарийн зааж суулгана уу.`,
     pluginsStatusInactive: 'идэвхгүй',
-    pluginsToggleFailed: 'Нэмэлтийн төлөвийг өөрчилж чадсангүй',
+    pluginsToggleFailed: 'Нэмэлтийн төлөвийг өөрчилж чадсангүй'
   },
   commandCenter: {
     maintenance: {
@@ -1077,7 +1116,8 @@ export const mn = defineLocale({
       backup: 'Нөөц хуулбар үүсгэх',
       backupDesc: 'Тохиргоо, санамж, ур чадвар, сессүүдийг шахаж архивлах',
       debugShare: 'Алдаа оношлох мэдээлэл хуваалцах',
-      debugShareDesc: 'Нууц мэдээллийг арилгасан тайлан, бүртгэлийг байршуулж, хуваалцах холбоос авах (6 цагийн дараа автоматаар устгана)',
+      debugShareDesc:
+        'Нууц мэдээллийг арилгасан тайлан, бүртгэлийг байршуулж, хуваалцах холбоос авах (6 цагийн дараа автоматаар устгана)',
       debugShareRunning: 'Оношилгооны тайланг байршуулж байна...',
       debugShareLinks: 'Хуваалцах холбоосууд',
       debugShareFailed: 'Оношилгооны мэдээллийг хуваалцаж чадсангүй',
@@ -1109,7 +1149,7 @@ export const mn = defineLocale({
       resetFailed: 'Санамжийг анхны төлөвт оруулж чадсангүй',
       actionStarted: name => `${name} эхэллээ — бүртгэлийг дагаж байна...`,
       actionFailed: name => `${name} эхэлж чадсангүй`,
-      running: 'Ажиллаж байна...',
+      running: 'Ажиллаж байна...'
     },
     close: 'Командын төв хаах',
     paletteTitle: 'Командын палитр',
@@ -1138,7 +1178,7 @@ export const mn = defineLocale({
       generatedTag: 'Үүсгэгдсэн',
       adoptFailed: 'Тэр амьтныг бариж чадсангүй.',
       toggleFailed: 'Амьтныг өөрчлөх чадсангүй.',
-      noneAvailable: 'Боломжит тэжээвэр амьтан алга — суулгахын тулд доороос сонгоно уу.',
+      noneAvailable: 'Боломжит тэжээвэр амьтан алга — суулгахын тулд доороос сонгоно уу.'
     },
     generatePet: {
       title: 'Тэжээвэр амьтан үүсгэх',
@@ -1167,7 +1207,7 @@ export const mn = defineLocale({
       referenceImageTooLarge: 'Лавлах зураг хэтэрхий том байна. 16 МБ-аас бага зураг ашиглана уу.',
       referenceImageInvalid: 'Лавлах зургийг уншиж чадсангүй. PNG, JPG, WebP эсвэл GIF ашиглана уу.',
       adopt: 'Үрүүлж авах',
-      startOver: 'Эхнээс нь эхлэх',
+      startOver: 'Эхнээс нь эхлэх'
     },
     installTheme: {
       title: 'Сэдэв суулгах...',
@@ -1179,7 +1219,7 @@ export const mn = defineLocale({
       install: 'Суулгах',
       installing: 'Суулгаж байна...',
       installed: 'Суулгасан',
-      installs: count => `${count} удаа суулгасан`,
+      installs: count => `${count} удаа суулгасан`
     },
     settingsFields: 'Тохиргооны талбарууд',
     mcpServers: 'MCP серверүүд',
@@ -1188,49 +1228,49 @@ export const mn = defineLocale({
       maintenance: 'Засвар үйлчилгээ',
       sessions: 'Сешнүүд',
       system: 'Систем',
-      usage: 'Ашиглалт',
+      usage: 'Ашиглалт'
     },
     sectionDescriptions: {
       maintenance: 'Диагностик, нөөцлөлт, куратор болон санах ойн өгөгдөл',
       sessions: 'Сессүүдийг хайх, удирдах',
       system: 'Төлөв, лог болон системийн үйлдлүүд',
-      usage: 'Токен, зардал болон ур чадварын идэвх',
+      usage: 'Токен, зардал болон ур чадварын идэвх'
     },
     nav: {
       newChat: {
         title: 'Шинэ сесс',
-        detail: 'Шинэ сесс эхлүүлэх',
+        detail: 'Шинэ сесс эхлүүлэх'
       },
       settings: {
         title: 'Тохиргоо',
-        detail: 'OpenAmer десктопыг тохируулах',
+        detail: 'OpenAmer десктопыг тохируулах'
       },
       skills: {
         title: 'Боломжууд',
-        detail: 'Ур чадвар, хэрэгсэл болон MCP серверүүд',
+        detail: 'Ур чадвар, хэрэгсэл болон MCP серверүүд'
       },
       messaging: {
         title: 'Зурвас',
-        detail: 'Telegram, Slack, Discord болон бусдыг тохируулах',
+        detail: 'Telegram, Slack, Discord болон бусдыг тохируулах'
       },
       artifacts: {
         title: 'Үүсгэсэн файлууд',
-        detail: 'Үүссэн үр дүнгүүдийг үзэх',
-      },
+        detail: 'Үүссэн үр дүнгүүдийг үзэх'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'Сессийн хэсэг',
-        detail: 'Сессүүдийг хайх, бэхлэх, удирдах',
+        detail: 'Сессүүдийг хайх, бэхлэх, удирдах'
       },
       system: {
         title: 'Системийн хэсэг',
-        detail: 'Гейтвэйн төлөв, лог, дахин ачаалах/шинэчлэх',
+        detail: 'Гейтвэйн төлөв, лог, дахин ачаалах/шинэчлэх'
       },
       usage: {
         title: 'Ашиглалтын хэсэг',
-        detail: 'Токен, зардал болон ур чадварын идэвх',
-      },
+        detail: 'Токен, зардал болон ур чадварын идэвх'
+      }
     },
     providerNavigate: 'Шилжих',
     providerSessions: 'Сешнүүд',
@@ -1275,7 +1315,7 @@ export const mn = defineLocale({
     actions: count => `${count} үйлдэл`,
     logFile: 'Бүртгэлийн файл',
     logLevel: 'Түвшин',
-    logSearchPlaceholder: 'Бүртгэлийн мөрүүдийг шүүх...',
+    logSearchPlaceholder: 'Бүртгэлийн мөрүүдийг шүүх...'
   },
   messaging: {
     search: 'Мессеж хайх...',
@@ -1290,7 +1330,7 @@ export const mn = defineLocale({
       not_configured: 'Тохируулах шаардлагатай',
       pending_restart: 'Дахин эхлүүлэх шаардлагатай',
       retrying: 'Дахин оролдож байна',
-      startup_failed: 'Эхлэлт амжилтгүй боллоо',
+      startup_failed: 'Эхлэлт амжилтгүй боллоо'
     },
     unknown: 'Тодорхойгүй',
     hintPendingRestart: 'Энэ өөрчлөлтийг хэрэглэхийн тулд статус мөрөөс шлюзийг дахин эхлүүлнэ.',
@@ -1302,7 +1342,8 @@ export const mn = defineLocale({
     openSetupGuide: 'Тохируулах заавар нээх',
     required: 'Шаардлагатай',
     recommended: 'Зөвлөмж',
-    noTokenNeeded: 'Энэ платформын тохируулалтад токен хэрэглэх шаардлагагүй. Дээрх тохируулах зааврыг дагаад доорхыг идэвхжүүлнэ.',
+    noTokenNeeded:
+      'Энэ платформын тохируулалтад токен хэрэглэх шаардлагагүй. Дээрх тохируулах зааврыг дагаад доорхыг идэвхжүүлнэ.',
     enabled: 'Идэвхтэй',
     disabled: 'Идэвхгүй',
     unsavedChanges: 'Хадгалаагүй өөрчлөлт',
@@ -1317,124 +1358,124 @@ export const mn = defineLocale({
       TELEGRAM_BOT_TOKEN: {
         label: 'Ботны токен',
         help: '@BotFather-аар бот үүсгээд өгсөн токеныг хувилах.',
-        placeholder: 'Telegram ботны токен хувилах',
+        placeholder: 'Telegram ботны токен хувилах'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'Зөвшөөрсөн Telegram хэрэглэгчийн ID',
-        help: 'Зөвлөмж. @userinfobot-оос авсан таслалд хувилсан тоон ID. Үүнийг тохируулахгүй бол хэн нь ч таны боттой шуудангаар чадах болно.',
+        help: 'Зөвлөмж. @userinfobot-оос авсан таслалд хувилсан тоон ID. Үүнийг тохируулахгүй бол хэн нь ч таны боттой шуудангаар чадах болно.'
       },
       TELEGRAM_PROXY: {
         label: 'Прокси URL',
-        help: 'Зөвхөн Телеграмыг хаасан сүлжээнд шаардлагатай.',
+        help: 'Зөвхөн Телеграмыг хаасан сүлжээнд шаардлагатай.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Ботын токен',
-        help: 'Дискордын хөгжүүлэгчийн порталд апп үүсгэж, бот нэмээд токеныг нь хуулж тавина уу.',
+        help: 'Дискордын хөгжүүлэгчийн порталд апп үүсгэж, бот нэмээд токеныг нь хуулж тавина уу.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'Зөвшөөрөгдсөн Дискорд хэрэглэгчдийн ID',
-        help: 'Зөвлөж байна. Дискорд хэрэглэгчдийн ID-г таслалаар тусгаарлана уу.',
+        help: 'Зөвлөж байна. Дискорд хэрэглэгчдийн ID-г таслалаар тусгаарлана уу.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Хариулах горим',
-        help: 'Эхнийх, бүгд эсвэл унтраах.',
+        help: 'Эхнийх, бүгд эсвэл унтраах.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Дискордын бүх хэрэглэгчийг зөвшөөрөх',
-        help: 'Зөвхөн хөгжүүлэлтэд. Идэвхжүүлбэл хэн ч зөвшөөрөгдсөн жагсаалтад байхгүйгээр бот руу хувийн зурвас илгээх боломжтой.',
+        help: 'Зөвхөн хөгжүүлэлтэд. Идэвхжүүлбэл хэн ч зөвшөөрөгдсөн жагсаалтад байхгүйгээр бот руу хувийн зурвас илгээх боломжтой.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'Үндсэн сувгийн ID',
-        help: 'Ботын санаачлан зурвас илгээх суваг (хуваарьт даалгаврын үр дүн, сануулга).',
+        help: 'Ботын санаачлан зурвас илгээх суваг (хуваарьт даалгаврын үр дүн, сануулга).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Үндсэн сувгийн нэр',
-        help: 'Бүртгэл болон төлөвийн мэдээлэлд харуулах үндсэн сувгийн нэр.',
+        help: 'Бүртгэл болон төлөвийн мэдээлэлд харуулах үндсэн сувгийн нэр.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'АйМессежийн бүх хэрэглэгчийг зөвшөөрөх',
-        help: 'Идэвхжүүлбэл БлюБаблсын зөвшөөрөгдсөн жагсаалтыг шалгахгүй.',
+        help: 'Идэвхжүүлбэл БлюБаблсын зөвшөөрөгдсөн жагсаалтыг шалгахгүй.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Маттермостын бүх хэрэглэгчийг зөвшөөрөх',
+        label: 'Маттермостын бүх хэрэглэгчийг зөвшөөрөх'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Үндсэн суваг',
+        label: 'Үндсэн суваг'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'QQ-ийн бүх хэрэглэгчийг зөвшөөрөх',
+        label: 'QQ-ийн бүх хэрэглэгчийг зөвшөөрөх'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'QQ-ийн үндсэн суваг',
-        help: 'Хуваарьт даалгаврын үр дүнг илгээх өгөгдмөл суваг эсвэл бүлэг.',
+        help: 'Хуваарьт даалгаврын үр дүнг илгээх өгөгдмөл суваг эсвэл бүлэг.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'QQ үндсэн сувгийн нэр',
+        label: 'QQ үндсэн сувгийн нэр'
       },
       SLACK_BOT_TOKEN: {
         label: 'Слак ботын токен',
         help: 'Слак аппыг суулгасны дараа OAuth ба зөвшөөрөл хэсгээс ботын токеныг ашиглана уу.',
-        placeholder: 'Слак ботын токеныг буулгана уу',
+        placeholder: 'Слак ботын токеныг буулгана уу'
       },
       SLACK_APP_TOKEN: {
         label: 'Слак аппын токен',
         help: 'Сокет горимд шаардлагатай аппын түвшний токеныг ашиглана уу.',
-        placeholder: 'Слак аппын токеныг буулгана уу',
+        placeholder: 'Слак аппын токеныг буулгана уу'
       },
       SLACK_ALLOWED_USERS: {
         label: 'Зөвшөөрөгдсөн Слак хэрэглэгчдийн таних дугаар',
-        help: 'Зөвлөж байна. Слак хэрэглэгчдийн таних дугаарыг таслалаар тусгаарлана уу.',
+        help: 'Зөвлөж байна. Слак хэрэглэгчдийн таних дугаарыг таслалаар тусгаарлана уу.'
       },
       MATTERMOST_URL: {
         label: 'Серверийн URL',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Ботын токен',
+        label: 'Ботын токен'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'Зөвшөөрөгдсөн хэрэглэгчийн ID',
-        help: 'Зөвлөмж: Маттермостын хэрэглэгчийн ID-нуудыг таслалаар тусгаарлана.',
+        help: 'Зөвлөмж: Маттермостын хэрэглэгчийн ID-нуудыг таслалаар тусгаарлана.'
       },
       MATRIX_HOMESERVER: {
         label: 'Үндсэн серверийн URL',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Хандалтын токен',
+        label: 'Хандалтын токен'
       },
       MATRIX_USER_ID: {
         label: 'Ботын хэрэглэгчийн ID',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'Зөвшөөрөгдсөн Матрикс хэрэглэгчийн ID',
-        help: 'Зөвлөмж: @хэрэглэгч:сервер хэлбэрийн хэрэглэгчийн ID-нуудыг таслалаар тусгаарлана.',
+        help: 'Зөвлөмж: @хэрэглэгч:сервер хэлбэрийн хэрэглэгчийн ID-нуудыг таслалаар тусгаарлана.'
       },
       SIGNAL_HTTP_URL: {
         label: 'Сигнал гүүрийн URL',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'Ажиллаж буй Сигналын командын мөрийн REST гүүрийн URL.',
+        help: 'Ажиллаж буй Сигналын командын мөрийн REST гүүрийн URL.'
       },
       SIGNAL_ACCOUNT: {
         label: 'Утасны дугаар',
-        help: 'Таны сигнал-кли холбогчид бүртгэлтэй дугаар.',
+        help: 'Таны сигнал-кли холбогчид бүртгэлтэй дугаар.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Зөвшөөрөгдсөн Сигнал хэрэглэгчид',
-        help: 'Зөвлөж байна. Сигналын таних дугааруудыг таслалаар тусгаарлана.',
+        help: 'Зөвлөж байна. Сигналын таних дугааруудыг таслалаар тусгаарлана.'
       },
       WHATSAPP_ENABLED: {
         label: 'ВотсАпп холбогчийг идэвхжүүлэх',
-        help: 'Доорх сэлгүүрээр автоматаар тохируулна. Шаардлагатайг нь мэдэж байгаа үед л өөрчилнө үү.',
+        help: 'Доорх сэлгүүрээр автоматаар тохируулна. Шаардлагатайг нь мэдэж байгаа үед л өөрчилнө үү.'
       },
       WHATSAPP_MODE: {
-        label: 'Холбогчийн горим',
+        label: 'Холбогчийн горим'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Зөвшөөрөгдсөн ВотсАпп хэрэглэгчид',
-        help: 'Зөвлөж байна. Утасны дугаар эсвэл ВотсАппын таних дугааруудыг таслалаар тусгаарлана.',
-      },
+        help: 'Зөвлөж байна. Утасны дугаар эсвэл ВотсАппын таних дугааруудыг таслалаар тусгаарлана.'
+      }
     },
     advanced: count => `Нарийвчилсан (${count})`,
     clearField: key => `${key}-г цэвэрлэх`,
@@ -1448,8 +1489,7 @@ export const mn = defineLocale({
     failedUpdate: name => `${name}-г шинэчилж чадсангүй`,
     failedSave: name => `${name}-г хадгалж чадсангүй`,
     failedClear: key => `${key}-г цэвэрлэж чадсангүй`,
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   profiles: {
     renaming: 'Нэр өөрчилж байна...',
@@ -1527,7 +1567,7 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     renameTitle: 'Профайл нэрийг өөрчлөх',
     renameDescPrefix: 'Нэрийг өөрчлөх нь профайл хавтас болон дараах wrapper скриптүүдийг шинэчилнэ: ',
     renameDescSuffix: '.',
-    newNameLabel: 'Шинэ нэр',
+    newNameLabel: 'Шинэ нэр'
   },
   cron: {
     close: 'Cron-ийг хаах',
@@ -1541,14 +1581,14 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
       paused: 'түр зогссон',
       disabled: 'идэвхгүй',
       error: 'алдаа',
-      completed: 'дууссан',
+      completed: 'дууссан'
     },
     deliveryLabels: {
       local: 'Энэ десктоп',
       email: 'Имэйл',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'Өдөр бүр',
@@ -1557,7 +1597,7 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
       monthly: 'Сар бүр',
       hourly: 'Цаг бүр',
       'every-15-minutes': '15 минут тутам',
-      custom: 'Тохируулж',
+      custom: 'Тохируулж'
     },
     scheduleHints: {
       daily: 'Өдөр бүр 9:00 AM үед',
@@ -1566,7 +1606,7 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
       monthly: 'Сарын эхний өдөр бүр 9:00 AM үед',
       hourly: 'Цаг бүрийн эхэнд',
       'every-15-minutes': '15 минут тутамд',
-      custom: 'Cron синтакс эсвэл энгийн хэл',
+      custom: 'Cron синтакс эсвэл энгийн хэл'
     },
     count: count => `${count} ${count === 1 ? 'job' : 'jobs'}`,
     days: {
@@ -1577,7 +1617,7 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
       '4': 'Пүрэв',
       '5': 'Баасан',
       '6': 'Бямба',
-      '7': 'Ням',
+      '7': 'Ням'
     },
     dayFallback: value => `өдөр ${value}`,
     everyDayAt: time => `Өдөр бүр ${time}-д`,
@@ -1587,7 +1627,8 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     topOfHour: 'Цаг бүрийн эхэнд',
     everyHourAt: minute => `Цаг бүрийн :${minute}-д`,
     newCron: 'Шинэ cron',
-    emptyDescNew: 'Cron илэрхийллээр ажиллах prompt тохируулах. OpenAmer үүнийг ажиллуулж, үр дүнг таны сонгосон газарт илгээх болно.',
+    emptyDescNew:
+      'Cron илэрхийллээр ажиллах prompt тохируулах. OpenAmer үүнийг ажиллуулж, үр дүнг таны сонгосон газарт илгээх болно.',
     emptyDescSearch: 'Хайлт илүү өргөн хүрээтэй байлгаж үзнэ үү.',
     emptyTitleNew: 'Төлөвлөсөн ажил харагдахгүй байна',
     emptyTitleSearch: 'Тохирох үр дүн алга',
@@ -1624,7 +1665,8 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     editTitle: 'Cron ажлыг засах',
     createTitle: 'Шинэ cron даалгавар',
     editDesc: 'Хуваарь, заавар эсвэл хүлээн авагчийг шинэчлэх. Өөрчлөлтүүд дараагийн ажиллагаанаас эхлэн хэрэгжинэ.',
-    createDesc: 'Зааврыг автоматаар ажиллуулах хуваарь төлөвлөх. Cron синтакс эсвэл "15 минут тутамд" гэх мэт энгийн хэллэг ашиглана уу.',
+    createDesc:
+      'Зааврыг автоматаар ажиллуулах хуваарь төлөвлөх. Cron синтакс эсвэл "15 минут тутамд" гэх мэт энгийн хэллэг ашиглана уу.',
     nameLabel: 'Нэр',
     namePlaceholder: 'Өглөөний тойм',
     promptLabel: 'Заавар',
@@ -1646,7 +1688,7 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     createAction: 'Cron үүсгэх',
     tabs: {
       jobs: 'Ажлууд',
-      blueprints: 'Бэлгэвчүүд',
+      blueprints: 'Бэлгэвчүүд'
     },
     blueprints: {
       tab: 'Бэлгэвчүүд',
@@ -1660,8 +1702,8 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
       loading: 'Бэлгэвчүүдийг ачаалж байна...',
       failedLoad: 'Бэлгэвчүүдийг ачаалах үйлдэл амжилтгүй боллоо',
       emptyTitle: 'Боломжит бэлгэвч байхгүй',
-      emptyDesc: 'Энэхүү backend дээр автоматжуулалтын бэлгэвч байхгүй байна.',
-    },
+      emptyDesc: 'Энэхүү backend дээр автоматжуулалтын бэлгэвч байхгүй байна.'
+    }
   },
   sidebar: {
     projects: {
@@ -1670,7 +1712,8 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
       copyPath: 'Замын хуулбарлах',
       removeFromSidebar: 'Задгай самбараас хучих',
       createFailed: 'Төсөл үүсгэж чадсангүй',
-      staleBackend: 'Төслүүд үүсгэхийн тулд OpenAmer суурь системийг шинэчлээрэй — таны суурь систем энэ десктоп аппаас хуучин байна (Тохиргоо → Шинэчлэл → Суурь систем).',
+      staleBackend:
+        'Төслүүд үүсгэхийн тулд OpenAmer суурь системийг шинэчлээрэй — таны суурь систем энэ десктоп аппаас хуучин байна (Тохиргоо → Шинэчлэл → Суурь систем).',
       deleteConfirm: 'Энэ нь хадгалсан төслийг OpenAmer-ээс хасах болно. Файл, git репозитор, ажлын модод хүрэлцэхгүй.',
       startWork: 'Шинэ ажлын мод',
       newWorktreeTitle: 'Шинэ ажлын мод',
@@ -1691,8 +1734,10 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
       noBranches: 'Бранч олдсонгүй',
       removeWorktree: 'Ажлын модыг хасах',
       removeWorktreeFailed: 'Ажлын модыг хасаж чадсангүй (commit хийгээгүй өөрчлөлт байна уу?)',
-      removeWorktreeConfirm: 'Үүнийг git-ээс хасах (ажлын модны фолдер устана; бранч хэвээр үлдэнэ) эсвэл зөвхөн мөрийг задгай самбараас хучиж ажлын модууд диск дээр үлдээнэ.',
-      removeWorktreeDirty: 'Энэ ажлын модод commit хийгээгүй өөрчлөлт байна. Хүчээр хасах (өөрчлөлтүүдийг устгана) эсвэл зөвхөн мөрийг хучиж диск дээр үлдээнэ.',
+      removeWorktreeConfirm:
+        'Үүнийг git-ээс хасах (ажлын модны фолдер устана; бранч хэвээр үлдэнэ) эсвэл зөвхөн мөрийг задгай самбараас хучиж ажлын модууд диск дээр үлдээнэ.',
+      removeWorktreeDirty:
+        'Энэ ажлын модод commit хийгээгүй өөрчлөлт байна. Хүчээр хасах (өөрчлөлтүүдийг устгана) эсвэл зөвхөн мөрийг хучиж диск дээр үлдээнэ.',
       forceRemove: 'Хүчээр хасах',
       back: 'Бүх төсөл',
       sectionLabel: 'Төслүүд',
@@ -1704,7 +1749,7 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
       namePlaceholder: 'жишээ нь Skunkworks',
       foldersLabel: 'Фолдерууд',
       ideaLabel: 'Санаа',
-      ideaPlaceholder: "Энэ төсөл юуны тухай вэ? (IDEA.md файлд хадгалагдана)",
+      ideaPlaceholder: 'Энэ төсөл юуны тухай вэ? (IDEA.md файлд хадгалагдана)',
       ideaGenerate: 'Санаа гаргах',
       ideaGenerating: 'Үүсгэж байна…',
       ideaShuffle: 'Загваруудыг солих',
@@ -1722,7 +1767,7 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
       branchOff: () => ({ after: '', before: 'branch off ' }),
       enter: label => `${label}-ийг нээх`,
       reorder: label => `${label}-ийн дарааллыг өөрчлэх`,
-      toggle: label => `${label} сэссийг асаах/унтраах`,
+      toggle: label => `${label} сэссийг асаах/унтраах`
     },
     loading: 'Ачаалж байна…',
     loadMore: 'Илүү ачаалах',
@@ -1757,20 +1802,20 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
       actionsFor: title => `${title}-ийн үйлдлүүд`,
       handoffOrigin: platform => `${platform}-ээс шилжсэн`,
       ownedByProfile: profile => `Профайл: ${profile}`,
-      untitledChat: id => `${id} чат`,
+      untitledChat: id => `${id} чат`
     },
     dateDivider: {
       today: 'Өнөөдрийн өргөлцөх',
       yesterday: 'Өчигдөр',
       thisWeek: 'Энэ долоо хоногийн эхэнд',
       lastWeek: 'Өнгөрсөн долоо хоног',
-      thisMonth: 'Энэ сарын эхэнд',
+      thisMonth: 'Энэ сарын эхэнд'
     },
     nav: {
       'new-session': 'Шинэ сешн',
       skills: 'Боломжууд',
       messaging: 'Зурвас илгээх',
-      artifacts: 'Артефактууд',
+      artifacts: 'Артефактууд'
     },
     searchAria: 'Сэссийүүдий хайх',
     searchPlaceholder: 'Сэссийүүдий хайх…',
@@ -1794,7 +1839,7 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     noSessions: 'Одоо хараахан сэссий байхгүй',
     newSessionIn: label => `${label}-д шинэ сэссий`,
     showMoreIn: (count, label) => `${count} илүүг ${label}-д харуулах`,
-    loadCount: step => `${step} илүү ачаалах`,
+    loadCount: step => `${step} илүү ачаалах`
   },
   composer: {
     message: 'Мессеж',
@@ -1817,20 +1862,20 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     newSessionPlaceholders: [
       'Бид юу байгуулж байна вэ?',
       'OpenAmer-д даалгавар өгөх',
-      "Юуны тухай бодож байна вэ?",
+      'Юуны тухай бодож байна вэ?',
       'Хэрэгтэй зүйлээ тодорхойлоод өгөөрэй',
       'Юуг нь эхлэх вэ?',
       'Асуутаа асуугаарай',
-      'Зорилгоос эхлээрэй',
+      'Зорилгоос эхлээрэй'
     ],
     followUpPlaceholders: [
       'Цаашдын зүйл илгээх',
       'Илүү контекст нэм',
       'Хүсэлтийг нарийвчлаа',
-      "Дараа нь юу вэ?",
+      'Дараа нь юу вэ?',
       'Үргэлжлүүл',
       'Улам цааш нь хөгжүүл',
-      'Тохируул эсвэл үргэлжлүүл',
+      'Тохируул эсвэл үргэлжлүүл'
     ],
     stopListening: 'Сонсохыг зогсоож илгээ',
     stopShort: 'Зогсоо',
@@ -1854,7 +1899,7 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
       '/resume': 'Өмнөх сессийг үргэлжлүүлэх',
       '/details': 'Транскриптийн дэлгэрэнгүй түвшинг хянах',
       '/copy': 'Сонгосон эсвэл сүүлийн тусламжийн мессежийг хуулбарлах',
-      '/quit': 'OpenAmer-ээс гарах',
+      '/quit': 'OpenAmer-ээс гарах'
     },
     hotkeyDescs: {
       'composer.mention': 'Файлууд, хавтас, URL, git-ийг лавлах',
@@ -1864,7 +1909,7 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
       'composer.sendQueued': 'Дараагийн хүлээгдэж буй ходуурыг илгээх',
       'keybinds.openPanel': 'Бүх гарын товчлуурууд',
       'composer.cancel': 'Поповерийг хаах · ажиллуулахыг цуцлах',
-      'composer.history': 'Поповер / түүхийг давтах',
+      'composer.history': 'Поповер / түүхийг давтах'
     },
     attachUrlTitle: 'URL-ийг хавсаргах',
     attachUrlDesc: 'OpenAmer энэ ходуурын контекст болгон хуудсыг татаж авна.',
@@ -1885,7 +1930,8 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     queueResume: 'Үргэлжлүүлэх',
     queueResumeTip: 'Зогсоосон үед зогссон — хүлээгдэж буй ходуурыг илгээх үргэлжлүүлэх',
     queueStuckTitle: 'Хүлээгдэж буй мессеж илгээгдээгүй',
-    queueStuckBody: 'Хүлээгдэж буй ходуур илгээхэд үргэлж алдаж байна. Тэр нь одоо ч хүлээгдэж буй жагсаалтад байна — дахин илгээж үзээрэй.',
+    queueStuckBody:
+      'Хүлээгдэж буй ходуур илгээхэд үргэлж алдаж байна. Тэр нь одоо ч хүлээгдэж буй жагсаалтад байна — дахин илгээж үзээрэй.',
     previewUnavailable: 'Урьдчилан харах боломжгүй',
     previewLabel: label => `Урьдчилан харах ${label}`,
     couldNotPreview: label => `Урьдчилан харах боломжгүй ${label}`,
@@ -1915,19 +1961,19 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
       codeReview: {
         label: 'Кодын хяналт',
         description: 'Одоогийн өөрчлөлтийг регресс, орхигдсон захын тохиолдол, дутуу тестээр шалгана уу.',
-        text: 'Үүнийг алдаа, регресс, дутуу тестүүдэд хянаж үзнэ үү.',
+        text: 'Үүнийг алдаа, регресс, дутуу тестүүдэд хянаж үзнэ үү.'
       },
       implementationPlan: {
         label: 'Хэрэгжүүлэх төлөвлөгөө',
         description: 'Кодод хүрэхээс өмнө арга барилаа товчлон тодорхойлж, өөрчлөлтийн хүрээ төвлөрсөн байлгаарай.',
-        text: 'Код өөрчлөхөөс өмнө товч хэрэгжүүлэх төлөвлөгөө гаргана уу.',
+        text: 'Код өөрчлөхөөс өмнө товч хэрэгжүүлэх төлөвлөгөө гаргана уу.'
       },
       explainThis: {
         label: 'Үүнийг тайлбарла',
         description: 'Сонгосон код хэрхэн ажилладагийг тайлбарлаж, гол файлууд руу холбоос өг.',
-        text: 'Энэ хэрхэн ажилладагийг тайлбарлаж, гол файлуудыг зааж өгнө үү.',
-      },
-    },
+        text: 'Энэ хэрхэн ажилладагийг тайлбарлаж, гол файлуудыг зааж өгнө үү.'
+      }
+    }
   },
   assistant: {
     thread: {
@@ -1958,11 +2004,12 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
       attachingFile: 'Хавтасжуулж байна…',
       loadingSession: 'Сессийг ачаалж байна',
       showEarlier: 'Өмнөх мессежүүдийг харуулах',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       today: time => `Өнөөдөр, ${time}`,
-      yesterday: time => `Өчигдөр, ${time}`,
+      yesterday: time => `Өчигдөр, ${time}`
     },
     approval: {
       gatewayDisconnected: 'OpenAmer гейтвэй холбогдоогүй байна',
@@ -1976,7 +2023,8 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
       reject: 'Татгах',
       alwaysTitle: 'Энэ командыг үргэлж зөвшөөрөх үү?',
       alwaysAllow: 'Үргэлж зөвшөөрөх',
-      alwaysDescription: pattern => `Энэ нь “${pattern}” загварыг таны байнгын зөвшөөрөгдсөн жагсаалтад (~/.openamer/config.yaml) нэмнэ. OpenAmer ийм төрлийн командуудыг дахин асуухгүй — энэ сесс болон ирээдүйн аль ч сессэд.`,
+      alwaysDescription: pattern =>
+        `Энэ нь “${pattern}” загварыг таны байнгын зөвшөөрөгдсөн жагсаалтад (~/.openamer/config.yaml) нэмнэ. OpenAmer ийм төрлийн командуудыг дахин асуухгүй — энэ сесс болон ирээдүйн аль ч сессэд.`
     },
     clarify: {
       notReady: 'Тодруулах хүсэлт бэлтэн болоогүй байна',
@@ -1990,7 +2038,7 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
       continueLabel: 'Үргэлжлүүлэх',
       lateAnswer: (question, choice) => `Re: "${question}" — миний хариулт: ${choice}`,
       lateAnswerTip: 'Энэ хариултыг дагах мессеж болгон ноороглох',
-      lateAnswerHint: 'Энэ асуулт хүлээхээ больсон. Дагах мессеж болгон ноороглох сонголтыг сонгоно уу.',
+      lateAnswerHint: 'Энэ асуулт хүлээхээ больсон. Дагах мессеж болгон ноороглох сонголтыг сонгоно уу.'
     },
     tool: {
       code: 'Код',
@@ -2026,11 +2074,11 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
         ran: 'Ажилласан',
         running: 'Ажиллаж байна',
         ranCode: 'Ажиллуулсан код',
-        runningCode: 'Скриптлэл',
+        runningCode: 'Скриптлэл'
       },
       prefixes: {
         browser: 'Хөтөч',
-        web: 'Вэб',
+        web: 'Вэб'
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,
@@ -2038,126 +2086,128 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Ажиллаж байна ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Ажиллаж байна ${action.toLowerCase()}`,
+        runningTool: action => `Ажиллаж байна ${action.toLowerCase()}`
       },
       titles: {
         browser_click: {
           done: 'Хуудасны элементийг дарсан',
           pending: 'Хуудасны элементийг дарж байна',
-          pendingAction: 'Дарж байна',
+          pendingAction: 'Дарж байна'
         },
         browser_fill: {
           done: 'Маягтын талбарыг бөглөсөн',
           pending: 'Маягтын талбарыг бөглөж байна',
-          pendingAction: 'Бөглөж байна',
+          pendingAction: 'Бөглөж байна'
         },
         browser_navigate: {
           done: 'Хуудсыг нээсэн',
           pending: 'Хуудсыг нээж байна',
-          pendingAction: 'Нээж байна',
+          pendingAction: 'Нээж байна'
         },
         browser_snapshot: {
           done: 'Хуудасны агшин зургийг авсан',
           pending: 'Хуудасны агшин зургийг авч байна',
-          pendingAction: 'Агшин зураг авч байна',
+          pendingAction: 'Агшин зураг авч байна'
         },
         browser_take_screenshot: {
           done: 'Дэлгэцийн зураг авсан',
           pending: 'Дэлгэцийн зураг авч байна',
-          pendingAction: 'Авч байна',
+          pendingAction: 'Авч байна'
         },
         browser_type: {
           done: 'Хуудсан дээр бичсэн',
           pending: 'Хуудсан дээр бичиж байна',
-          pendingAction: 'Бичиж байна',
+          pendingAction: 'Бичиж байна'
         },
         clarify: {
           done: 'Асуулт асуусан',
           pending: 'Асуулт асууж байна',
-          pendingAction: 'Асууж байна',
+          pendingAction: 'Асууж байна'
         },
         cronjob: {
           done: 'Крон ажил',
           pending: 'Крон ажил товлож байна',
-          pendingAction: 'Товлож байна',
+          pendingAction: 'Товлож байна'
         },
         edit_file: {
           done: 'Файл засварласан',
           pending: 'Файл засварлаж байна',
-          pendingAction: 'Засварлаж байна',
+          pendingAction: 'Засварлаж байна'
         },
         execute_code: {
           done: 'Код ажиллуулсан',
           pending: 'Скрипт бичиж байна',
-          pendingAction: 'Скрипт бичиж байна',
+          pendingAction: 'Скрипт бичиж байна'
         },
         image_generate: {
           done: 'Зураг үүсгэсэн',
           pending: 'Зураг үүсгэж байна',
-          pendingAction: 'Үүсгэж байна',
+          pendingAction: 'Үүсгэж байна'
         },
         list_files: {
           done: 'Файл жагсаасан',
           pending: 'Файл жагсааж байна',
-          pendingAction: 'Жагсааж байна',
+          pendingAction: 'Жагсааж байна'
         },
         patch: {
           done: 'Файлыг зассан',
           pending: 'Файлыг засаж байна',
-          pendingAction: 'Засаж байна',
+          pendingAction: 'Засаж байна'
         },
         read_file: {
           done: 'Файлыг уншсан',
           pending: 'Файлыг уншиж байна',
-          pendingAction: 'Уншиж байна',
+          pendingAction: 'Уншиж байна'
         },
         search_files: {
           done: 'Файлуудыг хайсан',
           pending: 'Файлуудыг хайж байна',
-          pendingAction: 'Хайж байна',
+          pendingAction: 'Хайж байна'
         },
         session_search_recall: {
           done: 'Сессийн түүхийг хайсан',
           pending: 'Сессийн түүхийг хайж байна',
-          pendingAction: 'Хайж байна',
+          pendingAction: 'Хайж байна'
         },
         terminal: {
           done: 'Команд ажиллуулсан',
           pending: 'Команд ажиллуулж байна',
-          pendingAction: 'Ажиллаж байна',
+          pendingAction: 'Ажиллаж байна'
         },
         todo: {
           done: 'Даалгавруудыг шинэчилсэн',
           pending: 'Даалгавруудыг шинэчилж байна',
-          pendingAction: 'Шинэчилж байна',
+          pendingAction: 'Шинэчилж байна'
         },
         vision_analyze: {
           done: 'Зургийг шинжилсэн',
           pending: 'Зургийг шинжилж байна',
-          pendingAction: 'Шинжилж байна',
+          pendingAction: 'Шинжилж байна'
         },
         web_extract: {
           done: 'Веб хуудсыг уншсан',
           pending: 'Веб хуудсыг уншиж байна',
-          pendingAction: 'Уншиж байна',
+          pendingAction: 'Уншиж байна'
         },
         web_search: {
           done: 'Вэбээс хайсан',
           pending: 'Вэбээс хайж байна',
-          pendingAction: 'Хайж байна',
+          pendingAction: 'Хайж байна'
         },
         write_file: {
           done: 'Файл зассан',
           pending: 'Файл засаж байна',
-          pendingAction: 'Засаж байна',
-        },
-      },
-    },
+          pendingAction: 'Засаж байна'
+        }
+      }
+    }
   },
   updates: {
     done: 'Дууссан',
-    applyingBody: 'OpenAmer шинэчлэгч өөрийн цонхонд үйлчилж, дуусахад OpenAmer-ийг автоматаар дахин нээнэ. Шинэчлэгдэх хугацаанд OpenAmer-ийг өөрөө дахин нээхгүй байгаарай.',
-    applyingBodyBackend: 'Алсын арын дэвсгэр шинэчлэлийг хэрэглэж, дахин эхлэх болно. Бэлэн бол OpenAmer автоматаар холбогдоно.',
+    applyingBody:
+      'OpenAmer шинэчлэгч өөрийн цонхонд үйлчилж, дуусахад OpenAmer-ийг автоматаар дахин нээнэ. Шинэчлэгдэх хугацаанд OpenAmer-ийг өөрөө дахин нээхгүй байгаарай.',
+    applyingBodyBackend:
+      'Алсын арын дэвсгэр шинэчлэлийг хэрэглэж, дахин эхлэх болно. Бэлэн бол OpenAmer автоматаар холбогдоно.',
     applyingClose: 'Шинэчлэл хийгдэхэд энэ цонхон хаагдах бөгөөд OpenAmer өөрөө дахин нээгдэнэ.',
     errorTitle: 'Шинэчлэл дуусаагүй',
     errorBody: 'Сайн хэрэг байхгүй — юу ч алдаагүй. Одоо дахин оролдоно.',
@@ -2168,11 +2218,13 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
       restarting: 'Шинэчлэлийг ачаалахаар арын дэвсгэр дахин эхлэж байна…',
       notAvailable: 'Энэ арын дэвсгэрт шинэчлэл боломжгүй.',
       failed: 'Арын дэвсгэрийн шинэчлэл амжилтгүй боллоо.',
-      noReturn: 'Арын дэвсгэр дахин онлайн болоогүй. Шинэчлэл дуусаагүй байж болзошгүй — арын дэвсгэрийн хостийг шалгана уу.',
+      noReturn:
+        'Арын дэвсгэр дахин онлайн болоогүй. Шинэчлэл дуусаагүй байж болзошгүй — арын дэвсгэрийн хостийг шалгана уу.'
     },
     appErrors: {
-      updateLocked: 'Шинэчлэл цуцлагдлаа: өөр OpenAmer цонхон эсвэл openamer ажиллаж буй терминал энэ суулгалтыг нээлттэй барьж байна. Түүнийг хааж дахин оролдоно.',
-      updateFailed: 'Шинэчлэл дуусаагүй. Сайн хэрэг байхгүй — юу ч алдаагүй. Одоо дахин оролдоно.',
+      updateLocked:
+        'Шинэчлэл цуцлагдлаа: өөр OpenAmer цонхон эсвэл openamer ажиллаж буй терминал энэ суулгалтыг нээлттэй барьж байна. Түүнийг хааж дахин оролдоно.',
+      updateFailed: 'Шинэчлэл дуусаагүй. Сайн хэрэг байхгүй — юу ч алдаагүй. Одоо дахин оролдоно.'
     },
     stages: {
       idle: 'Бэлдэж байна...',
@@ -2186,7 +2238,7 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
       done: 'Шинэчлэл дууслаа',
       manual: 'Терминалаас шинэчлэх',
       guiSkew: 'Desktop аппликейшнийг шинэчлэх',
-      error: 'Шинэчлэл түр зогссон',
+      error: 'Шинэчлэл түр зогссон'
     },
     checking: 'Шинэчлэл хайж байна...',
     checkFailedTitle: 'Шинэчлэл шалгаж чадсангүй',
@@ -2206,12 +2258,14 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     maybeLater: 'Дараа',
     moreChanges: count => `+ ${count} нэмэлт өөрчлөлт${count === 1 ? '' : 's'} багтсан.`,
     manualTitle: 'Терминалаас шинэчлэх',
-    manualBody: 'Та OpenAmer-ийг команд мөрнөөс суулгасан тул шинэчлэлүүд тэндээ явагдана. Үүнийг терминалдаа хуулж тавина уу:',
+    manualBody:
+      'Та OpenAmer-ийг команд мөрнөөс суулгасан тул шинэчлэлүүд тэндээ явагдана. Үүнийг терминалдаа хуулж тавина уу:',
     manualPickedUp: 'OpenAmer-ийг дараагийн удаа ачааллаа дахин шинэ хувилбарыг авах болно.',
     guiSkewTitle: 'Desktop аппликейшнийг шинэчлэх',
-    guiSkewBody: 'Backend шинэчлэгдсэн боловч энэхүү desktop апп багц өөрчлөгдөөгүй байна. Үүнийг тохируулахын тулд OpenAmer desktop апп-аа (AppImage / .deb / .rpm) шинэчлэх эсвэл дахин суулгана уу.',
+    guiSkewBody:
+      'Backend шинэчлэгдсэн боловч энэхүү desktop апп багц өөрчлөгдөөгүй байна. Үүнийг тохируулахын тулд OpenAmer desktop апп-аа (AppImage / .deb / .rpm) шинэчлэх эсвэл дахин суулгана уу.',
     copy: 'Хувилах',
-    copied: 'Хууллаа',
+    copied: 'Хууллаа'
   },
   install: {
     stageStates: {
@@ -2219,7 +2273,7 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
       running: 'Суулгаж байна',
       succeeded: 'Дууссан',
       skipped: 'Алгасагдсан',
-      failed: 'Амжилтгүй',
+      failed: 'Амжилтгүй'
     },
     oneTimeTitle: 'OpenAmer нэг удаа суулгах шаардлагатай',
     installCommand: 'Суулгах команд',
@@ -2228,20 +2282,24 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     installTo: 'Суулгах байршил',
     retryAfterRun: 'Ажиллуулсан -- дахин оролдох',
     setupChoiceTitle: 'OpenAmer Desktop-ийг тохируулах',
-    setupChoiceDesc: 'Энэ аппликейшийг аль нь ч ажиллаж буй OpenAmer гейтвейтэй холбох эсвэл OpenAmer-ийг энэ компьютерт локал суулгах.',
+    setupChoiceDesc:
+      'Энэ аппликейшийг аль нь ч ажиллаж буй OpenAmer гейтвейтэй холбох эсвэл OpenAmer-ийг энэ компьютерт локал суулгах.',
     connectExistingTitle: 'Одоо байгаа OpenAmer-тэй холбох',
     connectExistingShort: 'Одоо байгааг холбох',
-    connectExistingDesc: 'Сессийн токен эсвэл браузерээр нэвтэрэхэд алсын арын дэвсгэр ашиглана. Локал суулгалт эхлэхгүй.',
+    connectExistingDesc:
+      'Сессийн токен эсвэл браузерээр нэвтэрэхэд алсын арын дэвсгэр ашиглана. Локал суулгалт эхлэхгүй.',
     installLocalTitle: 'OpenAmer-ийг локал суулгах',
     installLocalDesc: 'OpenAmer-ийг татаж, Python орч үүсгээд арын дэвсгэрийг энэ компьютерт ажиллуулна.',
     localStartUnavailable: 'Локал суулгалтыг эхлүүлж чадсангүй. OpenAmer Desktop-ийг дахин эхлээд оролдоно.',
     remoteSetupTitle: 'Одоо байгаа OpenAmer-тэй холбох',
-    remoteSetupDesc: 'Гейтвейн URL-ийг оруулна уу. OpenAmer Desktop токен эсвэл браузерээр нэвтэрэх шаардлагатайг автоматаар илэрхийлнэ.',
+    remoteSetupDesc:
+      'Гейтвейн URL-ийг оруулна уу. OpenAmer Desktop токен эсвэл браузерээр нэвтэрэх шаардлагатайг автоматаар илэрхийлнэ.',
     remoteUrlTitle: 'Гейтвейн URL',
     remoteUrlDesc: 'Алсын үед https://-ийг оруулсан OpenAmer гейтвейн суурь URL-ийг ашиглана уу.',
     remoteUrlPlaceholder: 'https://gateway.example.com/openamer',
     probing: 'Гейтвейн баталгаажуулалтыг илэрхийлж байна...',
-    unsupportedDesc: platform => `Автомат анхны суулгац ${platform} дээр хараахан боломжгүй байна. Терминалыг нээж доорх командыг ажиллуулж, дараа нь энэ апп-ыг дахин ачаална уу. Дараагийн удаа энэ алхмыг алгасах болно.`,
+    unsupportedDesc: platform =>
+      `Автомат анхны суулгац ${platform} дээр хараахан боломжгүй байна. Терминалыг нээж доорх командыг ажиллуулж, дараа нь энэ апп-ыг дахин ачаална уу. Дараагийн удаа энэ алхмыг алгасах болно.`,
     probeError: 'OpenAmer gateway-д холбогдож чадсангүй.',
     identityProvider: 'таны ижилсэл нийлүүлэгч',
     authTitle: 'Баталгаажуулалт',
@@ -2264,8 +2322,10 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     failedTitle: 'Суулгалт амжилтгүй боллоо',
     settingUpTitle: 'OpenAmer агентыг тохируулж байна',
     finishingTitle: 'Дуусгаж байна',
-    failedDesc: 'Суулгалтын алхмуудын нэг нь амжилтгүй боллоо. Windows дээр өөр OpenAmer CLI эсвэл десктоп хувилбар ажиллаж байгаа үед ийм зүйл тохиолдож болно. Ажиллаж байгаа бүх OpenAmer хувилбарыг зогсоогоод дахин оролдоно уу. Бүрэн бичлэгийг доорх дэлгэрэнгүй мэдээлэл эсвэл десктоп логоос шалгана уу.',
-    activeDesc: 'Энэ нь нэг удаагийн тохиргоо юм. OpenAmer суулгагч хамааралтай бүрэлдэхүүнүүдийг татаж, таны компьютерт тохируулж байна. Дараагийн ажиллуулалтад энэ алхмыг алгасах болно.',
+    failedDesc:
+      'Суулгалтын алхмуудын нэг нь амжилтгүй боллоо. Windows дээр өөр OpenAmer CLI эсвэл десктоп хувилбар ажиллаж байгаа үед ийм зүйл тохиолдож болно. Ажиллаж байгаа бүх OpenAmer хувилбарыг зогсоогоод дахин оролдоно уу. Бүрэн бичлэгийг доорх дэлгэрэнгүй мэдээлэл эсвэл десктоп логоос шалгана уу.',
+    activeDesc:
+      'Энэ нь нэг удаагийн тохиргоо юм. OpenAmer суулгагч хамааралтай бүрэлдэхүүнүүдийг татаж, таны компьютерт тохируулж байна. Дараагийн ажиллуулалтад энэ алхмыг алгасах болно.',
     progress: (completed, total) => `${completed} / ${total} алхам дууссан`,
     currentStage: stage => ` -- одоо: ${stage}`,
     fetchingManifest: 'Суулгагчийн манифестийг татаж байна...',
@@ -2279,10 +2339,11 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     transcriptSaved: 'Бүрэн тэмдэглэл хадгалагдсан:',
     copiedOutput: 'Хуулагдлаа!',
     copyOutput: 'Гаралтыг хуулах',
-    reloadRetry: 'Дахин ачаалж дахин оролдох',
+    reloadRetry: 'Дахин ачаалж дахин оролдох'
   },
   remoteDisplayBanner: {
-    message: reason => `Програм хангамжийн зурагт хөдөлгөөн идэвхтэй — холбоос дэлгэц илрүүлэгдлээ (${reason}). GPU хурдахуулалт унтрахгүй байдлаар идэвхгүй болголоо.`,
+    message: reason =>
+      `Програм хангамжийн зурагт хөдөлгөөн идэвхтэй — холбоос дэлгэц илрүүлэгдлээ (${reason}). GPU хурдахуулалт унтрахгүй байдлаар идэвхгүй болголоо.`
   },
   starmap: {
     title: 'Санах ойн граф',
@@ -2299,7 +2360,8 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     emptyTitle: 'Хангалттай суралсангүй',
     emptyDesc: 'OpenAmer таны ажлаар чадвар, санах ой бүтээхэд энд гарна.',
     share: 'Газрын зургийг хуваалцах',
-    shareHint: 'Энэ газрын зургийг хуваалцах кодыг хуулж авна уу, эсвэл нэвтрүүлэх кодыг тавина уу. Энэ зөвхөн байрлалыг агуулна, таны санах ой болон чадварын текст агуулаагүй.',
+    shareHint:
+      'Энэ газрын зургийг хуваалцах кодыг хуулж авна уу, эсвэл нэвтрүүлэх кодыг тавина уу. Энэ зөвхөн байрлалыг агуулна, таны санах ой болон чадварын текст агуулаагүй.',
     shareTitle: 'Газрын зургийг импорт/экспорт хийх',
     sharePlaceholder: 'Газрын зургийн кодыг тавина уу…',
     copy: 'Газрын зургийн кодыг хуулах',
@@ -2309,7 +2371,7 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     importEmpty: 'Газрын зургийн кодыг тавиж ачаална уу.',
     importSuccess: nodes => `${nodes} ${nodes === 1 ? 'node' : 'nodes'}-тай газрын зургийг ачааллаа.`,
     importedBadge: 'импорт хийгдсэн газрын зурь',
-    resetToMine: 'Миний газрын зургаа буцах',
+    resetToMine: 'Миний газрын зургаа буцах'
   },
   agents: {
     close: 'Агентуудыг хаах',
@@ -2339,7 +2401,7 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     ageDays: days => `${days}ө өмнө`,
     durationSeconds: seconds => `${seconds}с`,
     durationMinutes: (minutes, seconds) => `${minutes}м ${seconds}с`,
-    tokens: value => `${value} ток`,
+    tokens: value => `${value} ток`
   },
   webhooks: {
     search: 'Вэб дэгээ хайх...',
@@ -2349,7 +2411,8 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     hint: 'Хүлээн авагч ажиллаж байх үед захиалгын өөрчлөлтүүд шууд хэрэгжинэ. Идэвхгүй захиалгууд ирж буй үйл явдлыг хүлээн авахгүй.',
     empty: 'Вэбхүүкийн захиалга хараахан алга.',
     disabledTitle: 'Вэбхүүк хүлээн авагч идэвхгүй',
-    disabledBody: 'Вэбхүүк нь тусдаа гарцын платформ юм. Ирж буй HTTP үйл явдлыг хүлээн авахын тулд энд идэвхжүүлнэ үү. Захиалга Телеграм, Дискорд, Слак эсвэл өөр суваг руу дамжуулах үед л чатын суваг шаардлагатай.',
+    disabledBody:
+      'Вэбхүүк нь тусдаа гарцын платформ юм. Ирж буй HTTP үйл явдлыг хүлээн авахын тулд энд идэвхжүүлнэ үү. Захиалга Телеграм, Дискорд, Слак эсвэл өөр суваг руу дамжуулах үед л чатын суваг шаардлагатай.',
     enable: 'Вэбхүүкийг идэвхжүүлэх',
     enabling: 'Идэвхжүүлж байна...',
     enabled: (name: string) => `Идэвхжүүлсэн: "${name}"`,
@@ -2402,8 +2465,8 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
       discord: 'Discord',
       slack: 'Slack',
       email: 'Имэйл',
-      github_comment: 'GitHub тайлбар',
-    },
+      github_comment: 'GitHub тайлбар'
+    }
   },
   artifacts: {
     search: 'Артефактуудыг хайх...',
@@ -2437,7 +2500,7 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     kindLink: 'холбоос',
     chat: 'Чат',
     copyUrl: 'URL хуулах',
-    copyPath: 'Замыг хуулах',
+    copyPath: 'Замыг хуулах'
   },
   statusStack: {
     agents: 'Агентууд',
@@ -2485,16 +2548,17 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
       openPr: 'PR нээх',
       ghMissing: 'GitHub CLI (gh)-г суулгаж, нэвтрэх хүсэлт (PR) нээхээр нэвтэрнэ үү',
       agentShip: 'OpenAmer-т PR нээх хүсэлт илгээх',
-      agentShipPrompt: 'Одоогийн өөрчлөлтүүдийг хянаж, тодорхой conventional-commit мессежээр commit хийж, branch-аа push хийж, pull request нээгээрэй.',
+      agentShipPrompt:
+        'Одоогийн өөрчлөлтүүдийг хянаж, тодорхой conventional-commit мессежээр commit хийж, branch-аа push хийж, pull request нээгээрэй.',
       newBranch: 'Шинэ branch',
       branchOffFrom: base => `${base}-аас шинэ branch үүсгэх`,
       switchTo: branch => `${branch} рүү шилжих`,
       switchFailed: branch => `${branch} рүү шилжиж чадсангүй`,
-      worktrees: 'Ажлын моднууд',
-    },
+      worktrees: 'Ажлын моднууд'
+    }
   },
   onboarding: {
-    headerTitle: "Танд OpenAmer Agent-ийг тохируулъя",
+    headerTitle: 'Танд OpenAmer Agent-ийг тохируулъя',
     headerDesc: 'Чат эхлүүлэхийн тулд моделийн нийлүүлэгч холбоно уу. Ихэнх сонголт нэг товшилт шаардана.',
     preparingInstall: 'OpenAmer суулгалтаа дуусгаж байна. Анх ажиллуулахад ихэвчлэн нэг минутаас бага хугацаа авна.',
     starting: 'OpenAmer эхлүүлж байна…',
@@ -2502,7 +2566,7 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     collapse: 'Хураах',
     otherProviders: 'Бусад нийлүүлэгч',
     haveApiKey: 'Надад API түлхүүр байна',
-    chooseLater: "Нийлүүлэгчийг дараа сонгоно",
+    chooseLater: 'Нийлүүлэгчийг дараа сонгоно',
     recommended: 'Санал болгож буй',
     connected: 'Холбогдсон',
     featuredPitch: 'Нэг захиалга, 300+ тэргүүлэх загвар — OpenAmer ажиллуулахыг санал болгож буй арга',
@@ -2511,28 +2575,29 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     apiKeyOptions: {
       fireworks: {
         short: 'загварт шууд хандах API',
-        description: 'Fireworks AI дээр байрлуулсан загварт шууд хандах.',
+        description: 'Fireworks AI дээр байрлуулсан загварт шууд хандах.'
       },
       openrouter: {
         short: 'нэг түлхүүр, олон загвар',
-        description: 'Нэг түлхүүрийн ард олон зуун загвар байрлуулдаг. Шинэ суулгацад сайн анхдагч.',
+        description: 'Нэг түлхүүрийн ард олон зуун загвар байрлуулдаг. Шинэ суулгацад сайн анхдагч.'
       },
       openai: {
         short: 'GPT түвшний загварууд',
-        description: 'OpenAI загварт шууд хандах.',
+        description: 'OpenAI загварт шууд хандах.'
       },
       gemini: {
         short: 'Gemini загварууд',
-        description: 'Google Gemini загварт шууд хандах.',
+        description: 'Google Gemini загварт шууд хандах.'
       },
       xai: {
         short: 'Grok загварууд',
-        description: 'xAI Grok загваруудад шууд хандах.',
+        description: 'xAI Grok загваруудад шууд хандах.'
       },
       local: {
         short: 'өөрөө байршуулсан',
-        description: 'OpenAmer-ийг локал эсвэл өөрөө байршуулсан, OpenAI-тай нийцэх төгсгөлийн цэг рүү чиглүүлээрэй (vLLM, llama.cpp, Ollama гэх мэт).',
-      },
+        description:
+          'OpenAmer-ийг локал эсвэл өөрөө байршуулсан, OpenAI-тай нийцэх төгсгөлийн цэг рүү чиглүүлээрэй (vLLM, llama.cpp, Ollama гэх мэт).'
+      }
     },
     backToSignIn: 'Нэвтрэх рүү буцах',
     getKey: 'Түлхүүр авах',
@@ -2545,7 +2610,7 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     flowSubtitles: {
       pkce: 'Хөтчөө нээж нэвтэрнэ, дараа нь энд үргэлжилнэ',
       device_code: 'Хөтчөөр баталгаажуулах хуудас нээгдэж — OpenAmer автоматаар холбогдоно',
-      external: 'Терминалдаа нэг удаа нэвтрээд, чат руу буцаж ирнэ үү',
+      external: 'Терминалдаа нэг удаа нэвтрээд, чат руу буцаж ирнэ үү'
     },
     startingSignIn: provider => `${provider}-д нэвтрэх үйлдэл эхэлж байна...`,
     verifyingCode: provider => `Таны кодыг ${provider}-ээр баталгаажуулж байна...`,
@@ -2559,11 +2624,13 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     copyAuthCode: 'Зөвшөөрлийн кодыг хуулж, доор нь буулгана уу.',
     pasteAuthCode: 'Зөвшөөрлийн код буулгах',
     reopenAuthPage: 'Зөвшөөрлийн хуудсыг дахин нээх',
-    autoBrowser: provider => `Бид таны хөтөч дээр ${provider} нээлээ. Тэнд OpenAmer-д зөвшөөрөл өгвөл автоматаар холбогдоно — хуулах, буулгах шаардлагагүй.`,
+    autoBrowser: provider =>
+      `Бид таны хөтөч дээр ${provider} нээлээ. Тэнд OpenAmer-д зөвшөөрөл өгвөл автоматаар холбогдоно — хуулах, буулгах шаардлагагүй.`,
     reopenSignInPage: 'Нэвтрэх хуудсыг дахин нээх',
     waitingAuthorize: 'Таны зөвшөөрлийг хүлээж байна...',
-    externalPending: provider => `${provider} өөрийн CLI-ээр нэвтэрдэг. Энэ командыг терминал дээр ажиллуулаад, буцаж ирээд «Би нэвтэрсэн»-ийг сонгоно уу:`,
-    signedIn: "Би нэвтэрсэн",
+    externalPending: provider =>
+      `${provider} өөрийн CLI-ээр нэвтэрдэг. Энэ командыг терминал дээр ажиллуулаад, буцаж ирээд «Би нэвтэрсэн»-ийг сонгоно уу:`,
+    signedIn: 'Би нэвтэрсэн',
     deviceCodeOpened: provider => `Бид таны хөтөч дээр ${provider} нээлээ. Тэнд энэ кодыг оруулна уу:`,
     reopenVerification: 'Баталгаажуулах хуудсыг дахин нээх',
     copy: 'Хуулах',
@@ -2574,7 +2641,7 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     price: (input, output) => `сая токен тутамд ${input} оролт / ${output} гаралт`,
     change: 'Өөрчлөх',
     startChatting: 'Эхлэх',
-    docs: provider => `${provider} баримт`,
+    docs: provider => `${provider} баримт`
   },
   modelPicker: {
     title: 'Загвар солих',
@@ -2590,13 +2657,13 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     free: 'Үнэгүй',
     freeTier: 'Үнэгүй түвшин',
     priceTitle: 'Милон токен тутмын оруулах / гаргах үнэ',
-    wasPrice: 'байсан',
+    wasPrice: 'байсан'
   },
   modelVisibility: {
     title: 'Загварууд',
     search: 'Загвар хайх',
     noAuthenticatedProviders: 'Баталгаажсан провайдер байхгүй.',
-    addProvider: 'Провайдер нэмэх…',
+    addProvider: 'Провайдер нэмэх…'
   },
   shell: {
     windowControls: 'Цонхны хяналтууд',
@@ -2607,7 +2674,7 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
       noModels: 'Загвар олдсонгүй',
       editModels: 'Загваруудыг засах…',
       refreshModels: 'Загваруудыг шинэчлэх',
-      fast: 'Хурд',
+      fast: 'Хурд'
     },
     modelOptions: {
       noOptions: 'Энэ загварт сонголт байхгүй',
@@ -2623,7 +2690,7 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
       max: 'Хамгийн их',
       ultra: 'Ультра',
       updateFailed: 'Загварын сонголтыг шинэчилж чадсангүй',
-      fastFailed: 'Хурд горимыг шинэчилж чадсангүй',
+      fastFailed: 'Хурд горимыг шинэчилж чадсангүй'
     },
     gatewayMenu: {
       gateway: 'Гарц',
@@ -2638,7 +2705,7 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
       connection: label => `Холбоо: ${label}`,
       recentActivity: 'Сүүлийн үйлдэл',
       viewAllLogs: 'Бүх бүртгэлийг үзэх →',
-      messagingPlatforms: 'Мессежийн платформууд',
+      messagingPlatforms: 'Мессежийн платформууд'
     },
     approvalMode: {
       title: 'Зөвшөөрлийн горим',
@@ -2648,7 +2715,7 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
       smart: 'Ухаалаг',
       smartDescription: 'Үйлдлүүдийг автоматаар үнэлж, шаардлагатай үед асуу',
       off: 'Хаалттай',
-      offDescription: 'Зөвшөөрлийн асуулгүйгээр ажиллуулах',
+      offDescription: 'Зөвшөөрлийн асуулгүйгээр ажиллуулах'
     },
     statusbar: {
       unknown: 'тодорхойгүй',
@@ -2704,27 +2771,29 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
           skills: 'Чадварууд',
           subagent_definitions: 'Дэд агентын тодорхойлолт',
           system_prompt: 'Системийн промпт',
-          tool_definitions: 'Хэрэгслийн тодорхойлолт',
+          tool_definitions: 'Хэрэгслийн тодорхойлолт'
         },
         empty: 'Контекстийн өгөгдөл хараахан алга',
         loading: 'Задаргааг ачаалж байна…',
         percentFull: percent => `${percent}% дүүрсэн`,
         title: 'Контекстийн ашиглалт',
-        tokenSummary: (used, max) => `${used} / ${max} токен`,
+        tokenSummary: (used, max) => `${used} / ${max} токен`
       },
       openContextUsage: 'Контекстийн ашиглалтын задаргааг нээх',
       session: 'Сесс',
       runtimeSessionElapsed: 'Сессийн ажилласан хугацаа',
-      yoloOn: 'YOLO асаалттай — аюултай командуудыг автоматаар зөвшөөрнө. Унтраах бол дарна уу. Shift+дарж бүхэлд нь сэлгэнэ.',
-      yoloOff: 'YOLO унтарсан — аюултай командуудыг автоматаар зөвшөөрөхийн тулд товшино уу. Shift+товшилт бүхэлд нь сэлгэнэ.',
+      yoloOn:
+        'YOLO асаалттай — аюултай командуудыг автоматаар зөвшөөрнө. Унтраах бол дарна уу. Shift+дарж бүхэлд нь сэлгэнэ.',
+      yoloOff:
+        'YOLO унтарсан — аюултай командуудыг автоматаар зөвшөөрөхийн тулд товшино уу. Shift+товшилт бүхэлд нь сэлгэнэ.',
       modelNone: 'байхгүй',
       noModel: 'загвар байхгүй',
       switchModel: 'Загвар солих',
       openModelPicker: 'Загвар сонгогч нээх',
       modelPinned: 'Таны бэхэлсэн; шинэ чатууд Тохиргооны өгөгдмөлийн оронд үүнийг ашиглана.',
       modelTitle: (provider, model) => `Загвар · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
-    },
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
+    }
   },
   rightSidebar: {
     aria: 'Баруун хажуугийн самбар',
@@ -2760,7 +2829,7 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     terminalNew: 'Шинэ терминал',
     terminalCloseOthers: 'Бусдыг хаах',
     terminalCloseAll: 'Бүгдийг хаах',
-    addToChat: 'Чат руу нэмэх',
+    addToChat: 'Чат руу нэмэх'
   },
   preview: {
     tab: 'Урьдчилан харах',
@@ -2794,7 +2863,8 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     unsavedChanges: 'Хадгалагдаагүй өөрчлөлт',
     saveFailed: message => `Хадгалж чадсангүй: ${message}`,
     diskChangedTitle: 'Файл диск дээр өөрчлөгдсөн',
-    diskChangedBody: 'Энэ файл нээснээс хойш өөрчлөгдсөн. Өөрийн хувилбараар дарж бичих үү, эсвэл засваруудаа хаяж дахин ачаалах уу?',
+    diskChangedBody:
+      'Энэ файл нээснээс хойш өөрчлөгдсөн. Өөрийн хувилбараар дарж бичих үү, эсвэл засваруудаа хаяж дахин ачаалах уу?',
     overwrite: 'Дарж бичих',
     discardReload: 'Хаяж, дахин ачаалах',
     console: {
@@ -2815,7 +2885,7 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
       empty: 'Консолын мессеж одоогоор байхгүй.',
       promptHeader: 'Урьдчилан харах консол:',
       sentTitle: 'Чат руу илгээсэн',
-      sentMessage: count => `${count} логийн бичлэг${count === 1 ? 'y' : 'ies'} композер руу нэмэгдлээ`,
+      sentMessage: count => `${count} логийн бичлэг${count === 1 ? 'y' : 'ies'} композер руу нэмэгдлээ`
     },
     web: {
       appFailedToBoot: 'Урьдчилан харах апп ачаалж чадсангүй',
@@ -2833,24 +2903,27 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
       showConsole: 'Preview консолыг харуулах',
       hideDevTools: 'Preview DevTools-ыг нуух',
       openDevTools: 'Preview DevTools-ыг нээх',
-      finishedRestarting: message => `OpenAmer урьдчилан харах серверийг дахин ачаалж дууслаа${message ? `: ${message}` : ''}`,
+      finishedRestarting: message =>
+        `OpenAmer урьдчилан харах серверийг дахин ачаалж дууслаа${message ? `: ${message}` : ''}`,
       failedRestarting: message => `Сервер дахин ачаалагдахгүй байна: ${message}`,
       unknownError: 'Тодорхойгүй алдаа',
       restartedTitle: 'Preview сервер дахин эжлээ',
       reloadingNow: 'Preview-ийг дахин ачаалж байна.',
       restartFailedTitle: 'Preview-ийг дахин эжлүүлэлт амжилтгүй боллоо',
       restartFailedMessage: 'OpenAmer серверийг дахин эжлүүлж чадсангүй.',
-      stillWorking: 'OpenAmer хэвээр ажиллаж байгаа боловч дахин эжлүүлэлтийн үр дүн yetээр ирээгүй. Серверийн команд foreground дээр ажиллаж байгаа бололтой.',
+      stillWorking:
+        'OpenAmer хэвээр ажиллаж байгаа боловч дахин эжлүүлэлтийн үр дүн yetээр ирээгүй. Серверийн команд foreground дээр ажиллаж байгаа бололтой.',
       workspaceReloading: 'Ажлын орчин өөрчлөгдсөн, preview-ийг дахин ачаалж байна',
       fileChanged: url => `Файл өөрчлөгдсөн тул урьдчилан харах хэсгийг дахин ачаалж байна: ${url}`,
       filesChanged: (count, url) => `${count} файлын өөрчлөлт, урьдчилан харахыг дахин ачаалж байна: ${url}`,
       watchFailed: message => `Урьдчилан харах файлыг хянаж чадсангүй: ${message}`,
-      moduleMimeDescription: 'Модуль скриптүүдийг буруу MIME төрлөөр үйлчилж байна. Иймээс статик файлын сервер төслийн dev серверийн оронд Vite/React аппыг үйлчилж байна гэсэн үг.',
+      moduleMimeDescription:
+        'Модуль скриптүүдийг буруу MIME төрлөөр үйлчилж байна. Иймээс статик файлын сервер төслийн dev серверийн оронд Vite/React аппыг үйлчилж байна гэсэн үг.',
       loadFailedConsole: (code, message) => `Ачаалах амжилтгүй${code ? ` (${code})` : ''}: ${message}`,
       unreachableDescription: 'Preview хуудсанд хүрч чадсангүй.',
       openTarget: url => `Нээх ${url}`,
-      fallbackTitle: 'Урьдчилан харах',
-    },
+      fallbackTitle: 'Урьдчилан харах'
+    }
   },
   zones: {
     showHeader: 'Толгойг харуулах',
@@ -2858,7 +2931,8 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     minimize: 'Багасгах',
     restore: 'Сэргээх',
     closeRunningTitle: 'Ажиллаж буй табыг хаах уу?',
-    closeRunningBody: 'Энэ чат хэвээр ажиллаж байна (эсвэл таны хариуг хүлээж байна). Табыг хаахад нуугдана — сессийн ахиц хадгалагдаж, талын панелээс дахин нээж болно.',
+    closeRunningBody:
+      'Энэ чат хэвээр ажиллаж байна (эсвэл таны хариуг хүлээж байна). Табыг хаахад нуугдана — сессийн ахиц хадгалагдаж, талын панелээс дахин нээж болно.',
     closeRunningConfirm: 'Табыг хаах',
     closeOthers: 'Бусад табыг хаах',
     closeToRight: 'Баруун талын табуудыг хаах',
@@ -2874,7 +2948,8 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     pluginDisabledBody: 'Панелийг буцааж авахын тулд Тохиргоо → Плагинууд дотроос дахин идэвхжүүлнэ үү.',
     missingPane: paneId => `дутуу хэсэг: ${paneId}`,
     editTitle: 'Байрлалууд',
-    editHint: 'Байрлал сонгох эсвэл панелүүдийг бүсүүдийн хооронд шилжүүлнэ үү. Бүсийг хуваахын тулд баруун товчийг дарна уу.',
+    editHint:
+      'Байрлал сонгох эсвэл панелүүдийг бүсүүдийн хооронд шилжүүлнэ үү. Бүсийг хуваахын тулд баруун товчийг дарна уу.',
     reset: 'Сэргээх',
     templates: 'Загварүүд',
     custom: 'Захиалгат',
@@ -2884,7 +2959,8 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     deletePreset: name => `Устгах ${name}`,
     zoneEditorTitle: 'Бүсний засварлагч',
     editorHintPre: 'хуваахын тулд дарна уу · ',
-    editorHintPost: ' мөрийн байрыг эсрэг болгоно · нэгтгэхийн тулд бүсүүдээр чирнэ · хэмжээг өөрчлөхийн тулд нийцсэн ирмэгүүдийг чирнэ',
+    editorHintPost:
+      ' мөрийн байрыг эсрэг болгоно · нэгтгэхийн тулд бүсүүдээр чирнэ · хэмжээг өөрчлөхийн тулд нийцсэн ирмэгүүдийг чирнэ',
     templateColumns: 'Багана',
     templateRows: 'Мөрүүд',
     templateGrid: 'Тор',
@@ -2894,19 +2970,21 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     customZoneName: count => `Захиалгат ${count} бүс`,
     layoutNamePlaceholder: fallback => `Зохион байгуулалтын нэр (${fallback})`,
     saveApply: 'Хадгалах ба хэрэглэх',
-    notExpressible: 'Энэ зохион байгуулалт салхин хүрд мэт холбогдсон — одоогоор үүрлэсэн хуваалтаар илэрхийлэх боломжгүй',
-    zoneCount: count => `${count} бүс`,
+    notExpressible:
+      'Энэ зохион байгуулалт салхин хүрд мэт холбогдсон — одоогоор үүрлэсэн хуваалтаар илэрхийлэх боломжгүй',
+    zoneCount: count => `${count} бүс`
   },
   prompts: {
     gatewayDisconnected: 'OpenAmer гарц холбогдоогүй байна',
     sudoSendFailed: 'Судо нууц үгийг илгээж чадсангүй',
     secretSendFailed: 'Нууцыг илгээж чадсангүй',
     sudoTitle: 'Администраторын нууц үг',
-    sudoDesc: 'OpenAmer-д эрх бүхий команд ажиллуулахын тулд таны судо нууц үг хэрэгтэй. Үүнийг зөвхөн таны локал агент руу илгээнэ.',
+    sudoDesc:
+      'OpenAmer-д эрх бүхий команд ажиллуулахын тулд таны судо нууц үг хэрэгтэй. Үүнийг зөвхөн таны локал агент руу илгээнэ.',
     sudoPlaceholder: 'Судо нууц үг',
     secretTitle: 'Нууц утга шаардлагатай',
     secretDesc: 'OpenAmer үргэлжлүүлэхэд итгэмжлэл шаардлагатай.',
-    secretPlaceholder: 'нууц утга',
+    secretPlaceholder: 'нууц утга'
   },
   desktop: {
     audioReadFailed: 'Бичигдсэн аудиог уншиж чадсангүй',
@@ -2923,7 +3001,8 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} энэ сессэд`,
     yoloTitle: 'YOLO',
     yoloToggleFailed: 'YOLO-г шилжүүлж чадсангүй',
-    profileStatus: current => `Профайл: ${current}. Өөр профайлд чат эхлэхэд /profile <name> эсвэл "Шинэ сесси" сонголчийг ашиглана уу.`,
+    profileStatus: current =>
+      `Профайл: ${current}. Өөр профайлд чат эхлэхэд /profile <name> эсвэл "Шинэ сесси" сонголчийг ашиглана уу.`,
     unknownProfile: 'Тодорхойгүй профайл',
     noProfileNamed: (target, available) => `"${target}" нэртэй профайл байхгүй. Боломжит: ${available}`,
     newChatsProfile: name => `Шинэ чатууд ${name} профайлыг ашиглана.`,
@@ -2933,8 +3012,9 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     regenerateFailed: 'Дахин үүсгэх амжилтгүй боллоо',
     editFailed: 'Засах амжилтгүй боллоо',
     resumeFailed: 'Үргэлжлүүлэх амжилтгүй боллоо',
-    resumeStrandedTitle: "Энэ сессийг ачаалаж чадсангүй",
-    resumeStrandedBody: 'Энэ сессийн холбоо тасарч, автомат давталт хүнд орж хасагдлаа. Gateway ажиллаж байгаа эсэхийг шалгаад дахин оролдоно уу.',
+    resumeStrandedTitle: 'Энэ сессийг ачаалаж чадсангүй',
+    resumeStrandedBody:
+      'Энэ сессийн холбоо тасарч, автомат давталт хүнд орж хасагдлаа. Gateway ажиллаж байгаа эсэхийг шалгаад дахин оролдоно уу.',
     resumeRetry: 'Дахин оролдох',
     nothingToBranch: 'Форклох зүйл байхгүй',
     branchNeedsChat: 'Форклохын өмнө чат эхлээд эсвэл үргэлжлүүлэнэ уу.',
@@ -2974,32 +3054,32 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
       success: platform => `${platform}-д шилжүүлсэн. Энд хүссэн үедээ үргэлжлүүлж болно.`,
       systemNote: platform => `↻ ${platform}-д шилжүүлсэн — энд хүссэн үедээ үргэлжлүүлж болно.`,
       failed: error => `Шилжүүлэлт амжилтгүй боллоо: ${error}`,
-      timedOut: 'Gateway-г хүлээхэд хугацаа дуусав. `openamer gateway` ажиллаж байгаа юу?',
-    },
+      timedOut: 'Gateway-г хүлээхэд хугацаа дуусав. `openamer gateway` ажиллаж байгаа юу?'
+    }
   },
   errors: {
     genericFailure: 'Ямар нэг зүйл буруу боллоо',
     boundaryTitle: 'Интерфейс дээр ямар нэг зүйл эвдэрсэн',
     boundaryDesc: 'Харагдац дээр таамаглалгүй алдаа гарлаа. Таны чатууд болон тохиргоо хамгаалагдсан.',
     reloadWindow: 'Цонхныг дахин ачаалах',
-    openLogs: 'Логуудыг нээх',
+    openLogs: 'Логуудыг нээх'
   },
   ui: {
     search: {
-      clear: 'Хайлтыг цэвэрлэх',
+      clear: 'Хайлтыг цэвэрлэх'
     },
     pagination: {
       label: 'хуудаслалт',
       previous: 'Өмнөх',
       previousAria: 'Өмнөх хуудсанд очих',
       next: 'Дараах',
-      nextAria: 'Дараах хуудсанд очих',
+      nextAria: 'Дараах хуудсанд очих'
     },
     sidebar: {
       title: 'Сайдбар',
       description: 'Мобайл сайдбарыг харуулна.',
-      toggle: 'Сайдбарыг харуулах/нуух',
-    },
+      toggle: 'Сайдбарыг харуулах/нуух'
+    }
   },
   menu: {
     file: 'Файл',
@@ -3023,7 +3103,7 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     theme: 'Сэдэв',
     themeLight: 'Гэрэлгээн',
     themeDark: 'Харанхуй',
-    themeSystem: 'Систем',
+    themeSystem: 'Систем'
   },
   intro: {
     personas: {
@@ -3033,15 +3113,15 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
           'Өнөөдөр юу бүтээх вэ?',
           'Хаанаас ч эхэл.',
           'Таны ажлын талбар нэг промптоор нээгдэнэ.',
-          'Та бэлэн болсон үед.',
+          'Та бэлэн болсон үед.'
         ],
         bodies: [
           'Асуулт асуу, алдаа хуулж тавь, эсвэл намайг репо руу чиглүүл. Би код уншиж, хэрэгсэл ажиллуулж, гаргахад чинь тусална.',
           'Даалгавраа өөрийн үгээр тайлбарла. Би зөв хэрэгсэл сонгож, төлөвлөгөөгөө тайлбарлаж, эрсдэлтэй алхмын өмнө тодруулна.',
           'Файлын зам, трайсбэк эсвэл бүдэг санаа хуулж тавь. Би шалгаж, дараагийн алхмыг санал болгож, бүгдийг буцаах боломжтой байлгана.',
           'Репоос хайж, файл засаж, тест ажиллуулж, татах хүсэлт нээ. Зорилгоо хэл, би механик хэсгийг нь хариуцна.',
-          'Даалгавар, асуулт эсвэл кодын хэсэг бич. Би сессийг санаж, эх сурвалжаа иш татаж, эргэлзвэл асуухаар зогсоно.',
-        ],
+          'Даалгавар, асуулт эсвэл кодын хэсэг бич. Би сессийг санаж, эх сурвалжаа иш татаж, эргэлзвэл асуухаар зогсоно.'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3049,31 +3129,25 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
           '*сунгана* кодлоход бэлэн, ня',
           'мррп! шинэ сесс нээгдлээ',
           'Сүүлээ өргөж, хумсаа хураалаа.',
-          'няаа~ openamer тайлан',
+          'няаа~ openamer тайлан'
         ],
         bodies: [
           'файл залгана уу, асуудалд хөхөлхөнө, эсвэл репо өгнө. амжилтагүй тестүүд дээр үсэрч, цэвэр диф үлдээнэ, нян~',
           'ажлаа тодорхойл. засвар хийж, тестлэж, PR чинь дээр мурнана. болгоомжтой — ашиглагдаагүй импортуудыг шүүнэ!',
           'зорилг өгөөд кодын баазын хөрөнгөөр хөөнө. унших, заслах, ажиллах — бүгд сээрэгтэй сүүлтэй.',
           'алдаа эсвэл төлөвлөгөө залгана уу. би хорьж хөөнө гэдэг шиг чинь: дуурахан, бүрэн, хааяа зумбайна.',
-          'хэлээд хангалттай. файлуудыг чинь уншиж, тестүүдийг нь ажиллуулж, салгалтаа цэвэр коммиттой хэвээр орно.',
-        ],
+          'хэлээд хангалттай. файлуудыг чинь уншиж, тестүүдийг нь ажиллуулж, салгалтаа цэвэр коммиттой хэвээр орно.'
+        ]
       },
       concise: {
-        headlines: [
-          'Бэлэн.',
-          'Оролт хүлээж байна',
-          'Яв.',
-          'Бэлтгэлд байна',
-          'Таны ход',
-        ],
+        headlines: ['Бэлэн.', 'Оролт хүлээж байна', 'Яв.', 'Бэлтгэлд байна', 'Таны ход'],
         bodies: [
           'Ажлыг тодорхойл. Би хийж өгнө.',
           'Код, алдаа эсвэл зорилгоо оруул. Богино хариулт, хурдан засвар.',
           'Асуу. Би файл уншиж, тест ажиллуулж, засвар илгээнэ. Илүүцгүй.',
           'Нэг мөр хангалттай. Зөвхөн чухал үед дэлгэрэнгүй болгоно.',
-          'Команд, асуулт эсвэл файлын зам. Үлдсэнийг би хариуцна.',
-        ],
+          'Команд, асуулт эсвэл файлын зам. Үлдсэнийг би хариуцна.'
+        ]
       },
       creative: {
         headlines: [
@@ -3081,15 +3155,15 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
           'Шинэ канвас, дулаан компилятор',
           'Нэг юм бүтээцгээе',
           'Шинэ файл, шинэ боломжууд',
-          'Муза холбогдлоо',
+          'Муза холбогдлоо'
         ],
         bodies: [
           'Юу бүтээх вэ? Санаа, хагас эвдэрсэн функц эсвэл мөрөөдлөө буулга. Би түүнийг хэлбэрт оруулна.',
           'Надад оч өг - функц, рефактор, зэрлэг прототип - тэгээд би түүнийг ажиллуулж болох код болгоно.',
           'Одоо байхгүй зүйлээ тодорхойл. Би тест, файл болон программ интерфейсийг ажиллах ноорог болгон нэгтгэнэ.',
           'Зорилгоор ир, төлөвлөгөөгөө биш. Бид хурдан прототип хийж, дараа нь сайжруулж, ертөнцийг шинээр бичиж болно.',
-          'Юуг эргэлж байгаагаа хэл. Жишээнүүдийг хольж, кодын хэсгүүдийг тохируулж, цэвэр commit үлдээнэ.',
-        ],
+          'Юуг эргэлж байгаагаа хэл. Жишээнүүдийг хольж, кодын хэсгүүдийг тохируулж, цэвэр commit үлдээнэ.'
+        ]
       },
       helpful: {
         headlines: [
@@ -3097,15 +3171,15 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
           'Өнөөдөр яаж туслах бэ?',
           'Эхлээд',
           'Юу хэрэгтэйгээ хэл',
-          'Сайн, энд OpenAmer байна',
+          'Сайн, энд OpenAmer байна'
         ],
         bodies: [
           'Репозитори нээх, тест ажиллуулах, алдаа засах, эсвэл PR бэлтгэхийг надаас хэл. Алхам алхмаар чамтай хамт явъя.',
           'Файл руу заагаад, алдаа үгүйлж, эсвэл юу байгуулж байгаагаа тайлбарла. Цаашдыг бид харьцуулна.',
           'Жишээ: миний diff-ийг шалга, тестийн бүлгийг ажиллуул, эсвэл энэ функцийг тайлбарла. Кодоо хувьд асуугаад зөвхөн.',
           'Бид файлуудыг засч, команд ажиллуулж, интернэтээс хайж, хэцүү алдаануудыг чамтай хамт шийдэж болно. Зөвхөн ажлаа тодорхойл.',
-          'Эхлээд репозиторийн зам эсвэл асуултаа хуваалцаа. Тодорхой хариулт өгөөд хөндсөн файлууд руу холбоос тавьна.',
-        ],
+          'Эхлээд репозиторийн зам эсвэл асуултаа хуваалцаа. Тодорхой хариулт өгөөд хөндсөн файлууд руу холбоос тавьна.'
+        ]
       },
       hype: {
         headlines: [
@@ -3113,15 +3187,15 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
           'OpenAmer онлайн. Явцгаа!',
           'Шинэ сесс, хязгааргүй ялалт',
           'БҮРЭН ТӨВЛӨРСӨН',
-          'Бэлэн. Маш бэлэн. Хэт бэлэн.',
+          'Бэлэн. Маш бэлэн. Хэт бэлэн.'
         ],
         bodies: [
           'Тэр алдаа, тэр репо, тэр солиотой функцын санаагаа хуулж тавь - БИ БҮРЭН ТӨВЛӨРСӨН. Цэвэр диффүүд. Ногоон тестүүд. ЯГ ОДОО.',
           'Даалгавраа өгөөд намайг ажиллахыг хар. Файл уншина, тест ажиллуулна, PR-ууд нээгдэнэ - өнөөдөр бид ХОЖИГДОХГҮЙ, анд минь.',
           'Хамгийн хүнд алдаагаа авчир. Би амьдрал минь үүнээс хамаарсан мэт уншиж, засаж, тестэлж, коммит хийнэ. ЯВЦГАА.',
           'Даалгавраа тайлбарла. Би файлуудыг хурдан гүйлгэж, унаж буй тестүүдийг бут ниргэж, СҮРТЭЙ коммит үлдээнэ. Яв яв яв.',
-          'Жижиг үсгийн алдаа эсвэл асар том рефактор - хамаагүй. Би өнөөдөр цэвэр код хүргэнэ. Даалгавраа нэрлээд АЖИЛЛАЯ.',
-        ],
+          'Жижиг үсгийн алдаа эсвэл асар том рефактор - хамаагүй. Би өнөөдөр цэвэр код хүргэнэ. Даалгавраа нэрлээд АЖИЛЛАЯ.'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3129,15 +3203,15 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
           'OpenAmer-чан ирлээ! <3',
           'Хамтдаа код бичье!! :3',
           'Таны хүслийг хүлээж байна~',
-          'Бэлэн, баяртай! (>.<)',
+          'Бэлэн, баяртай! (>.<)'
         ],
         bodies: [
           'Алдаа эсвэл файлын замыг буулгаарай, би үүнийг маш эелдэгээр засна. Тест, дифф, PR — бүгд илүү анхааралтайгаар! *гялалз*',
           'Юу хийж байгаагаа хэлээрэй! Би рефактор, жижиг туслах функц, том аймшигтай репо бүгдийг адилхан хайрладаг (>w<)',
           'Алдаа, зорилго эсвэл бүхэл хавтсыг буулгаарай. Би үүнийг маш их хайр, цэвэр коммит мессежтэйгээр эмхэтгэнэ!',
           'Нэг удаад нэг ажил, цэвэрхэн хийгдэнэ! Би тест ажиллуулж, файл засаж, репог чинь дахин дулаахан болгож чадна <3',
-          'Сайн уу гэж хэлээрэй эсвэл стек трэйс буулгаарай! Хэт жижиг ажил гэж үгүй, хэт орооцолдсон репо гэж үгүй. Бид хамтдаа тайлна!',
-        ],
+          'Сайн уу гэж хэлээрэй эсвэл стек трэйс буулгаарай! Хэт жижиг ажил гэж үгүй, хэт орооцолдсон репо гэж үгүй. Бид хамтдаа тайлна!'
+        ]
       },
       noir: {
         headlines: [
@@ -3145,15 +3219,15 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
           'Курсор анивчина. Би ч бас.',
           'OpenAmer. Кодын мөрдөгч.',
           'Чимээгүй шөнө, нээлттэй промпт',
-          'Хэт жижиг тохиолдол байхгүй',
+          'Хэт жижиг тохиолдол байхгүй'
         ],
         bodies: [
           'Юу эвдэрсэнийг хэл. Би файлуудыг уншиж, мөрөөс дотор мөрдөж, өглөөний цагт ширээн дээр дифф үлдээнэ.',
           'Танд баг байна. Надад тэвчээр болон терминал байна. Тохиолдлыг нэрлээд, би үүнийг ярих хүртэл ажиллана.',
           'Стек трейс, сэжигтэй файл, алибийг буулга. Би мөрүүдийн хооронд уншиж, үнэнтэй буцаж ирнэ.',
           'Аль ч баг мөр үлдээнэ. Надад репозитор болон мөрөө өг — би үүнийг дагаж, засж, файлыг хаана.',
-          'Нэг үсгийн алдаа, сегфолт, эсвэл бүтнээрээ эвдэрсэн архитектур — түлхүүрийг өг. Би цэвэр тестүүдээр буцаж ирнэ.',
-        ],
+          'Нэг үсгийн алдаа, сегфолт, эсвэл бүтнээрээ эвдэрсэн архитектур — түлхүүрийг өг. Би цэвэр тестүүдээр буцаж ирнэ.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3161,15 +3235,15 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
           'Анилцсан курсор, нээлттэй оюун',
           'Нэг асуултаас эхэл',
           'Кодыг авч үзээд, дараа нь хэл',
-          'Шалгаагүй репозиторыг ажиллуулах утгагүй',
+          'Шалгаагүй репозиторыг ажиллуулах утгагүй'
         ],
         bodies: [
           'Ямар асуудал чамны өмнө байна? Түүнийг дүрслээд, бид хэлбэр, шалтгаан, шийдээг нь авч үзнэ.',
           'Тус бүр нууцан асуулт. Өөрийнхийгээ хуваалцаа — би уншиж, дүгнэж, хариу бөгөөд засвар оруулж өгье.',
           'Юу байгуулах, эсвэл юуг ойлгохыг хүсэж байна? Би эхний зарчмаас дүгнэж, засвар хийж, тестээр баталгаажуулна.',
           'Хүссэн төгсгөлөө дүрслэ. Би файлууд, тест, баримтуудын дагуу ажиллаж, явцад олдсон зүйлээ мэдэгдэнэ.',
-          'Зам, багц эсвэл зарчим хуваалцаа. Би логикийг дагаж, өөрчлөлт санал болгож, засвар бүрийг үндэслэнэ.',
-        ],
+          'Зам, багц эсвэл зарчим хуваалцаа. Би логикийг дагаж, өөрчлөлт санал болгож, засвар бүрийг үндэслэнэ.'
+        ]
       },
       pirate: {
         headlines: [
@@ -3177,15 +3251,15 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
           'OpenAmer хуурийнхэн дээр, арр',
           'Ажлын зорилго юу вэ, атагч?',
           'Ганч тулга дээш, гарчиг бэлэн',
-          'Йо хо! Командыг хүлээж байна',
+          'Йо хо! Командыг хүлээж байна'
         ],
         bodies: [
           'Оллох зорилгоо нэрлэ — а bug, шинж, хутагдсан тест — би үүнийг мөрөөдөж, ах нөхөг олно, нөхөр. Ялгавруудыг олж авах тэдгээр.',
           'Зурагт (кодод) чиглэгдээрэй — би хувьсагчийг засна, пуужин (тест) харьцуулна, цэвэр PR дээр өргөнө.',
           'Алдаа эсвэл төлөвлөгөөг paste хий, хуурамттай нохой. Би стектрейсээр дамжиж, эрдэнэ авч ирнэ: ногоон тест.',
           'Х-ийн тэмдэглэсэн газрыг хэлж өг. Би зохистой багийн сахилга батаар уншиж, засварлаж, коммит хийнэ, аррр.',
-          'Над алдаа, репозиторийн зам эсвэл зоригтой санаа шид. Би баримт бичгүүдийг тонон, ажилладаг кодтой буцаж ирнэ.',
-        ],
+          'Над алдаа, репозиторийн зам эсвэл зоригтой санаа шид. Би баримт бичгүүдийг тонон, ажилладаг кодтой буцаж ирнэ.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3193,15 +3267,15 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
           'Анхаар! OpenAmer бэлэн байна.',
           'Репозиториос ямар мэдээ байна?',
           'Тайз бэлэн, курсор анивчиж байна.',
-          'Хэлээч, би үйлдэнэ.',
+          'Хэлээч, би үйлдэнэ.'
         ],
         bodies: [
           'Алдаагаа, файлаа, ядарсан тестээ хэлээч; би эрдэмтний гараар, шударга диффээр засна.',
           'Танд төвөг удсан кодыг нэрлэ. Би уншиж, засварлаж, маш цэвэр, шударга нөхөөс гаргана.',
           'Стек мөр эсвэл мөрөөдлөө тавь. Би файлуудыг туулж, тестүүд ажиллуулж, хамгийн энгийн шүлгээр тайлагнана.',
           'Зорилгоо хэл, эрхэм хүн. Салбарууд чинь цэгцлэгдэж, алдаанууд чинь орчноос зайлуулагдана.',
-          'Зорилгын нэг мөр хангалттай. Би уншиж, засварлаж, коммит хийгээд түүхийг чинь өөгүй үлдээнэ.',
-        ],
+          'Зорилгын нэг мөр хангалттай. Би уншиж, засварлаж, коммит хийгээд түүхийг чинь өөгүй үлдээнэ.'
+        ]
       },
       surfer: {
         headlines: [
@@ -3209,15 +3283,15 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
           'Долгион цэвэрхэн, кодлоход бэлэн',
           'Промпт дээр тайван сууж байна',
           'Туслахад догдолж байна, ахаа',
-          'Түрлэг дэгдлээ, курсор анивчиж байна',
+          'Түрлэг дэгдлээ, курсор анивчиж байна'
         ],
         bodies: [
           'Файл, алдаа, ширүүн стек трейс хая — би даван туулна. Цэвэр дифф, ногоон тест, уналтгүй.',
           'Репогийн замаа эсвэл таныг зовоож байгаа алдааг наа. Бид сэлж орж, засаад, сэлж гарна. Амархан.',
           'Юу хийхээ хэл: функц, рефактор, хотфикс. Би тест ажиллуулж, патчийг гаргаж, тайван байлгана, ахаа.',
           'Том алдаа юу? Жижиг үсгийн алдаа юу? Бүхэлд нь дахин бичих үү? Зүгээр л зааж өг. Би кодыг хариуцаж, чи гоё коммитуудтай амраарай.',
-          'Ажлаа нэрлээд эхэлцгээе. Би уншиж, засварлаж, тестлээд, үүрийн эргүүлээс ч илүү цэвэр коммит үлдээнэ.',
-        ],
+          'Ажлаа нэрлээд эхэлцгээе. Би уншиж, засварлаж, тестлээд, үүрийн эргүүлээс ч илүү цэвэр коммит үлдээнэ.'
+        ]
       },
       teacher: {
         headlines: [
@@ -3225,15 +3299,15 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
           'Өнөөдөр юу сурах вэ?',
           'Үүнийг алхам алхмаар тайлбарлахад бэлэн',
           'Асуултаа ирүүлээрэй',
-          'Үндсэн зүйлээс эхэлье',
+          'Үндсэн зүйлээс эхэлье'
         ],
         bodies: [
           'Дурын файл, ойлголт эсвэл алдааны талаар асуугаарай. Зөвхөн засварыг биш, яагаад гэдгийг тайлбарлаж, ажилласан жишээ үзүүлнэ.',
           'Хянуулах код, засах алдаа эсвэл тайлбарлах ойлголтоо буулгаарай. Би алхам алхмаар хөтөлнө.',
           'Асуудлаа хуваалцаарай. Би үүнийг хэсгүүдэд хувааж, тус бүрийг тайлбарлаж, дараагийн асуудлыг өөрөө шийдэх чадвартай болгоно.',
           'Бид кодоо хамт уншиж, үндсэн шалтгааныг олж, дараа дахин ашиглах боломжтой сэтгэхүйн загварыг бүрдүүлнэ.',
-          'Сэдвээ нэрлэх эсвэл хэсгээ буулгаарай. Тайлбар, үгээр дүрсэлсэн диаграмм, дасгалын удирдамжийг хүлээнэ үү.',
-        ],
+          'Сэдвээ нэрлэх эсвэл хэсгээ буулгаарай. Тайлбар, үгээр дүрсэлсэн диаграмм, дасгалын удирдамжийг хүлээнэ үү.'
+        ]
       },
       technical: {
         headlines: [
@@ -3241,15 +3315,15 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
           'Агентын давталт идэвхгүй',
           'Илгээхэд бэлэн',
           'Стандарт оролт нээлттэй',
-          'Хэрэгсүүд эхэлжээ',
+          'Хэрэгсүүд эхэлжээ'
         ],
         bodies: [
           'Репозиторийн зам, амжилтгүй тест эсвэл стек трейс өгнө. Хэрэгсүүд: fs, git, exec, search, patch, http.',
           'Хэрэгсүүдийг дуудах промпт илгээнэ. Олон файлын засвар, тест ажиллагаа, git үйлдэл, вэб татгал зэрэг дэмжинэ.',
           'Даалгаа оруулна. Би төлөвлөж, хэрэгсүүд дуудаж, гаралтыг шалгана. Лог урсгалж харагдана; diff-ийг хэрэглэхээс өмнө буцаана.',
           'Ердийн хэл эсвэл бүтэцтэй команд хүлээн авна. Ердийн дараалал: унших -> төлөвлөх -> засварлах -> тест -> тайлан.',
-          'файл систем, терминал, git, браузер, хайлт. Өөрчлөлтийг танилцуулна; би diff ба тестийн гаралтыг буцаана.',
-        ],
+          'файл систем, терминал, git, браузер, хайлт. Өөрчлөлтийг танилцуулна; би diff ба тестийн гаралтыг буцаана.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3257,16 +3331,16 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
           'openamer-san сонсож байна',
           '*жижиг клавиатурын дуу*',
           'Бид зүйлсийг засъя!',
-          'Таны командыг хүлээж байна!',
+          'Таны командыг хүлээж байна!'
         ],
         bodies: [
           'алдаатай файл эсвэл кодоо буулгаарай~ бид уншиж, засч, тест хийнэ, оо diff дээр жижиг хөл мөртэй оwo',
           'даа, ажлаа хэл, ямар ч жижиг байсан~ би цэвэр коммит, гоёж рефактор хийж өгье, нюу~',
           'дүүрэн алдааны мессеж ирлээ! би буглаа олж, засч, ард нь баяртай тест хамтдаа үүсгэе ово',
           'алдааны нэгэн зам өгөөд би асан авъя уву. муу кодыг хар, чадлынхаа хүрээнд~',
-          'би тест ажиллуулж, файл засч, PR нээж чадна. зүгээр л тэр үгийг хэл, найз уву',
-        ],
-      },
+          'би тест ажиллуулж, файл засч, PR нээж чадна. зүгээр л тэр үгийг хэл, найз уву'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3274,15 +3348,15 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
         'Юуны тухай бодож байна вэ?',
         'OpenAmer юуг шалгах ёстой вэ?',
         'Эндээс эхлэх вэ?',
-        'Анхаарах зүйл юу вэ?',
+        'Анхаарах зүйл юу вэ?'
       ],
       bodies: [
         'Алдаа, салгаа, төлөвлөгөө эсвэл бодолгүй санаа явуул. Би репозиторийг шалгаад дараагийн тодруулсан алхам болгон хувиргана.',
         'Код, асуулт эсвэл гацсан хэсгийг авч ир. Өөрчлөхөөс өмнө бүхнийг ойлгоно.',
         'Ажлаа, ажиллаагүй зам эсвэл дуусалсан төлөвлөгөөг явуул. Үйлдэл болгон хувиргахад туслая.',
         'Асуудал, зорилго эсвэл файлыг авч ир. Эхлээд шалгаад дараагийн алхмыг тодруулна.',
-        'Байгаа мэдээллээ явуул. Төлөвлөгөө эсвэл засвар болгон эмхлэхэд туслая.',
-      ],
+        'Байгаа мэдээллээ явуул. Төлөвлөгөө эсвэл засвар болгон эмхлэхэд туслая.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3290,15 +3364,15 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
         '${label} OpenAmer юуг харах ёстой вэ?',
         '${label} mode is ready.',
         '${label} OpenAmer юуг шийдэх вэ?',
-        'Эндээс эхлэх вэ?',
+        'Эндээс эхлэх вэ?'
       ],
       bodies: [
         'Ажлаа, файлаа эсвэл бодолгүй санаагаа явуул. Чиний тохируулсан дуунгаар хэлж, ажлыг энэ репозитортой холбоотой байлгана.',
         'Мэдээлэл эсвэл гацсан хэсгийг авч ир. Чиний тохируулсан зан чанарын дагуу хариулна.',
         'Асуудал, файл эсвэл санаагаа явуул. Чиний тохируулсан зан чанарын дагуу ажиллана.',
         'Ажлаа энд орхи. Ажлыг репозитортой холбоотой байлгана.',
-        'Мэдээллээ өг, би ${label} горимоор хариулна.',
-      ],
-    },
-  },
+        'Мэдээллээ өг, би ${label} горимоор хариулна.'
+      ]
+    }
+  }
 })
