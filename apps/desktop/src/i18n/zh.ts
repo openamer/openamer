@@ -474,7 +474,7 @@ export const zh = defineLocale({
         installedTag: '已安装',
         generatedTag: '生成',
         countCapped: (cap, total) => `显示 ${cap} / ${total} — 输入以筛选。`,
-        count: n => `${n} 宠物${n === 1 ? '宠物' : '宠物'}。`,
+        count: n => `${n} ${n === 1 ? '宠物' : '宠物'}。`,
         uninstall: name => `卸载 ${name}`,
         delete: name => `删除 ${name}`,
         deleteTitle: name => `删除 ${name}？`,
