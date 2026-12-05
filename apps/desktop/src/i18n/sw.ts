@@ -2677,8 +2677,7 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
       loadingSession: 'Inalenga session',
       showEarlier: 'Angalia vi pesa zilizopita',
       loadingResponse: 'OpenAmer linaonyesha utawala',
-      resumeWhenBackgroundDone: count =>
-        count === 1
+      resumeWhenBackgroundDone: count => count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       thinking: 'Inalenga',
