@@ -197,6 +197,97 @@ def publish_version_bump(branch: str, tag: str, date_str: str) -> tuple[bool, bo
     return True, True
 
 
+def previous_tag(tag: str) -> str:
+    """The newest other daily tag, used as the base for 'what changed'.
+
+    Daily tags are ``v`` + six digits (v261205). The filter is a regex over the
+    full tag list rather than a ``git tag --list`` glob: a glob has to count its
+    own wildcards right, and ``v2??????`` (one ``?`` too many) silently matched
+    nothing, which turned every release's "what changed" into the fallback.
+    """
+    r = git("tag", "--list", "--sort=-creatordate")
+    if r.returncode != 0:
+        return ""
+    for line in r.stdout.splitlines():
+        t = line.strip()
+        if t and t != tag and re.fullmatch(r"v\d{6}", t):
+            return t
+    return ""
+
+
+def commit_highlights(since: str, limit: int = 12) -> list[str]:
+    """Subject lines worth showing a downloader, newest first.
+
+    A release page is read by someone deciding whether to download, so only
+    feat/fix/perf land here: 'chore: bump lockfile' is noise to them. The daily
+    release's own bump commit is filtered out for the same reason.
+    """
+    window = f"{since}..HEAD" if since else "-60"
+    r = git("log", window, "--no-merges", "--pretty=%s")
+    if r.returncode != 0:
+        return []
+    out: list[str] = []
+    for line in r.stdout.splitlines():
+        subject = line.strip()
+        if not subject:
+            continue
+        if subject.startswith(("chore: daily release", "chore(release)")):
+            continue
+        if not subject.startswith(("feat", "fix", "perf")):
+            continue
+        out.append(subject)
+        if len(out) >= limit:
+            break
+    return out
+
+
+def release_notes(vernum: str, date_str: str, since: str, highlights: list[str]) -> str:
+    """The text a person sees on the release page.
+
+    Measured 2026-11-28 (issue #521): the notes were one line, the page offered
+    three assets where two have the same size and the smallest one had zero
+    downloads. Nobody could tell which file to take, what it needs, or what
+    changed. So: name the files, say what each is for, state the prerequisites,
+    and list the commits that actually changed behaviour.
+    """
+    if highlights:
+        changed = "\n".join(f"- {h}" for h in highlights)
+    else:
+        changed = f"- Daily build with no behavioural change since {since or 'the previous release'}."
+
+    return f"""## OpenAmer Agent {vernum} — Windows x64 ({date_str})
+
+### Which file do I need?
+
+| File | Size | What it is |
+|---|---|---|
+| `OpenAmer-Setup.exe` | ~108 MB | **The normal installer.** Ships the app and its runtime; no Python, no Node required. |
+| `OpenAmer-<version>-win-x64.exe` | ~108 MB | The same installer under a version-pinned name — for scripts and archiving. |
+| `OpenAmer-Setup-<tag>-win-x64.exe` | ~9 MB | A small bootstrapper that fetches the rest on first start. Fastest path for an update. |
+
+All three install the same application. If unsure, take `OpenAmer-Setup.exe`.
+
+### Start
+
+Double-click → setup runs → the assistant opens. An API key is **optional**:
+without one OpenAmer keeps working with local models through Ollama.
+
+On first start OpenAmer asks for the language — all catalogs are included,
+Bosanski, Deutsch, Shqip and English among them.
+
+### What changed
+
+{changed}
+
+### Checksums
+
+Every asset carries its SHA-256 in this release's asset list. Compare it before
+running a file you did not download from this page.
+
+Full history: https://github.com/openamer/openamer/commits/main
+"""
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--publish", action="store_true", help="Actually create + push the release")
@@ -280,15 +371,27 @@ def main() -> int:
         print(f"tag push failed: {pt.stderr.strip()[:400]}")
         return 1
 
+    # The release page is where every download is decided, so the notes have to
+    # answer "which file, what does it need, what changed". One-line notes left
+    # three assets unexplained and the smallest one at zero downloads
+    # (2026-11-28, issue #521). Written to a file so multi-line markdown cannot
+    # be mangled by shell quoting.
+    since = previous_tag(tag)
+    notes = release_notes(vernum, date_str, since, commit_highlights(since))
+    notes_file = REPO_ROOT / "tmp" / f"release-notes-{tag}.md"
+    notes_file.parent.mkdir(parents=True, exist_ok=True)
+    notes_file.write_text(notes, encoding="utf-8")
+
     rel = subprocess.run(
         ["gh", "release", "create", tag,
          "--title", f"OpenAmer Agent v{vernum} ({date_str})",
-         "--notes", f"Daily release v{vernum} — {date_str}."],
+         "--notes-file", str(notes_file)],
         cwd=REPO_ROOT, capture_output=True, text=True,
     )
     if rel.returncode != 0:
         print(f"gh release create failed: {rel.stderr.strip()}")
         return 1
+    notes_file.unlink(missing_ok=True)
 
     print(f"🎉 Released v{vernum} as {tag}")
     return 0
