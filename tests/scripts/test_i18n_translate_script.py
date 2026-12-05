@@ -308,3 +308,64 @@ def test_delivery_drops_bad_cache_entries_instead_of_the_whole_locale(tmp_path):
     kept = json.loads(cache.read_text(encoding="utf-8"))
     assert set(kept) == {"a", "c"}
     assert all("аген" not in v for v in kept.values())
+
+
+# --- placeholder masking must not leak digits -------------------------------
+#
+# Measured 2026-12-05 (issue #586): one `i18n_close_gaps.py --max-rounds 3` run
+# doubled a word in 443 strings across 34 catalogs. `mask_placeholders` encoded
+# `${count}` as MASK+"0"+MASK and the plural ternary as MASK+"1"+MASK; the
+# sentinels are invisible, so the model saw "0 1" -- precisely the ternary's
+# decision point -- and "explained" it by emitting "0 Werkzeug1", which unmask
+# faithfully restored as a doubled word. Letters cannot be read that way.
+
+
+def test_mask_markers_carry_no_digits(mod):
+    """The masked payload a model sees must contain no ASCII digit at all."""
+    text = "${count} ${count === 1 ? 'Werkzeug' : 'Werkzeuge'} verfügbar"
+    masked, found = mod.mask_placeholders(text)
+    assert found == ["${count}", "${count === 1 ? 'Werkzeug' : 'Werkzeuge'}"]
+    assert [ch for ch in masked if ch.isdigit()] == [], masked
+    assert masked.replace(mod.MASK, "") == "A B verfügbar"
+
+
+def test_plural_ternary_round_trips_through_mask(mod):
+    """A plural ternary that comes back untouched must survive unmask untouched."""
+    text = "${count} ${count === 1 ? 'Werkzeug' : 'Werkzeuge'} verfügbar"
+    masked, found = mod.mask_placeholders(text)
+    assert mod.unmask_placeholders(masked, found) == text
+
+
+def test_mask_indices_stay_unique_past_the_alphabet(mod):
+    """Bijective base-26 keeps every index distinct, so 30 placeholders round-trip."""
+    tokens = [mod.mask_token(i) for i in range(30)]
+    assert len(set(tokens)) == 30
+    assert tokens[0] == mod.MASK + "A" + mod.MASK
+    assert tokens[25] == mod.MASK + "Z" + mod.MASK
+    assert tokens[26] == mod.MASK + "AA" + mod.MASK
+    found = [f"${{p{i}}}" for i in range(30)]
+    text = " ".join(found)
+    masked, seen = mod.mask_placeholders(text)
+    assert mod.unmask_placeholders(masked, seen) == text
+
+
+def test_an_invented_or_mangled_marker_is_dropped(mod):
+    """A token the model invents must not survive into a catalog string."""
+    assert mod.unmask_placeholders(f"{mod.MASK}Z{mod.MASK}fertig", []) == "fertig"
+
+
+def test_cli_locale_masker_uses_the_same_letter_scheme():
+    """The second masker under scripts/ carried the same defect class."""
+    sys.path.insert(0, str(REPO / "scripts"))
+    spec = importlib.util.spec_from_file_location(
+        "i18n_fill_cli_locales", REPO / "scripts" / "i18n_fill_cli_locales.py")
+    fill_mod = importlib.util.module_from_spec(spec)
+    sys.modules["i18n_fill_cli_locales"] = fill_mod
+    assert spec.loader is not None
+    spec.loader.exec_module(fill_mod)
+
+    text = "{count} von {total} Dateien"
+    masked, found = fill_mod.mask(text)
+    assert not any(ch.isdigit() for ch in masked), masked
+    assert fill_mod.unmask(masked, found) == text
+    assert fill_mod.mask_token(1) == fill_mod.MASK + "B" + fill_mod.MASK

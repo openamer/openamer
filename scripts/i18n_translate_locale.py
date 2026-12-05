@@ -343,6 +343,29 @@ LANGUAGE_NAMES = {
 
 MASK = "\uE000"  # private use area marker
 
+# Marker indices are LETTERS, never digits. A digit index reads as data: the
+# private-use sentinels are invisible to the model, so `MASK0MASK MASK1MASK`
+# looks like the prose "0 1", and for a plural string
+# `${count} ${count === 1 ? 'Werkzeug' : 'Werkzeuge'}` that is exactly the
+# ternary's own decision point -- the model "explains" it as `0 Werkzeug1` and
+# unmask faithfully restores a doubled word (443 occurrences across 34
+# catalogs, measured 2026-12-05, issue #586). Letters carry no such meaning.
+_MASK_LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+_MASK_TOKEN_RE = re.compile(r"\uE000([A-Z]+)\uE000")
+
+
+def mask_token(index: int) -> str:
+    """Encode a placeholder index as a letter token the model cannot read as data."""
+    if index < 0:
+        raise ValueError("mask index must be non-negative")
+    out = ""
+    n = index + 1  # bijective base-26: A..Z, AA..AZ, BA..
+    while n:
+        n, rem = divmod(n - 1, 26)
+        out = _MASK_LETTERS[rem] + out
+    return f"{MASK}{out}{MASK}"
+
+
 # Human names for the writing systems we pin in the prompt. A model that is only
 # told "translate into Pashto" will happily answer in Urdu, Persian or Russian;
 # naming the script removes that freedom (measured 2026-11-17: `ps` came back in
@@ -609,7 +632,7 @@ def mask_placeholders(text: str) -> tuple[str, list[str]]:
     last = 0
     for start, end, ph in find_placeholders(text):
         out.append(text[last:start])
-        out.append(f"{MASK}{len(found)}{MASK}")
+        out.append(mask_token(len(found)))
         found.append(ph)
         last = end
     out.append(text[last:])
@@ -619,9 +642,9 @@ def mask_placeholders(text: str) -> tuple[str, list[str]]:
 def unmask_placeholders(text: str, found: list[str]) -> str:
     """Restore the original ${…} placeholders."""
     for i, ph in enumerate(found):
-        text = text.replace(f"{MASK}{i}{MASK}", ph)
-    # any leftover marker (the model mangled the count) is dropped
-    text = re.sub(f"{re.escape(MASK)}\\d+{re.escape(MASK)}", "", text)
+        text = text.replace(mask_token(i), ph)
+    # any leftover marker (the model mangled or invented one) is dropped
+    text = _MASK_TOKEN_RE.sub("", text)
     return text
 
 
