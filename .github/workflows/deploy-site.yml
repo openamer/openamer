@@ -37,7 +37,9 @@ on:
     branches: [main]
 permissions:
   contents: read
-  actions: read
+  # actions: write (not read) is required to delete a duplicate
+  # github-pages artifact that a rerun uploaded -- see the resolve step.
+  actions: write
   pages: write
   id-token: write
 
@@ -256,18 +258,39 @@ jobs:
         with:
           path: _site
 
-      - name: Wait for the Pages artifact to be visible
-        # deploy-pages lists this run's artifacts and can see an empty list for
-        # a few seconds after upload-pages-artifact returned (measured
-        # 2026-11-25, run 45702845227: upload "Final size is 139257634 bytes",
-        # 0.5 s later "Found 0 artifact(s)"). The artifact existed; the API had
-        # not listed it yet. Poll until it is visible, then deploy.
+      - name: Resolve the Pages artifact to exactly one
+        # Two separate traps, both measured on this workflow:
+        #
+        #  1) deploy-pages can see an empty artifact list for a few seconds
+        #     after upload-pages-artifact returns (2026-11-25, run 45702845227:
+        #     upload "Final size is 139257634 bytes", 0.5 s later "Found 0
+        #     artifact(s)"). The artifact existed; the API had not listed it
+        #     yet. So the artifact has to be waited for.
+        #
+        #  2) A *rerun* of this job uploads the artifact a second time, and
+        #     deploy-pages refuses to choose between them: "Multiple artifacts
+        #     named github-pages were unexpectedly found for this workflow run.
+        #     Artifact count is 2." (2026-12-05, run 47535232589). That turned a
+        #     transient API hiccup into a permanently red deploy, because every
+        #     rerun added one more artifact. So this step leaves exactly one.
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          api="repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts"
+          q='[.artifacts[] | select(.name == "github-pages")]'
           for i in $(seq 1 30); do
-            if gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts" --jq '.artifacts[].name' | grep -qx github-pages; then
-              echo "github-pages visible after $i attempt(s)"
+            found=$(gh api "$api" --jq "$q | length" 2>/dev/null || echo 0)
+            if [ "${found:-0}" -ge 1 ]; then
+              if [ "$found" -gt 1 ]; then
+                echo "found $found github-pages artifacts; keeping the newest, deleting the rest"
+                gh api "$api" --jq "$q | sort_by(.created_at) | .[0:-1] | .[].id" |
+                  while read -r id; do
+                    [ -n "$id" ] || continue
+                    echo "deleting duplicate github-pages artifact $id"
+                    gh api -X DELETE "repos/${{ github.repository }}/actions/artifacts/$id"
+                  done
+              fi
+              echo "github-pages resolved after $i attempt(s)"
               exit 0
             fi
             sleep 4
