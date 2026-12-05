@@ -18,6 +18,17 @@ on:
   pull_request:
   push:
     branches: [main]
+  # The daily release dispatches this workflow on the tag it is about to
+  # publish, and waits for the result before any artifact is uploaded
+  # (release-daily.yml -> verify-release-source, scripts/verify-release-source.py).
+  #
+  # Without a dispatch trigger, CI can never run for a release tag at all: the
+  # bump branch and its PR are created with the release workflow's own
+  # GITHUB_TOKEN, and GitHub starts no push/pull_request workflow for events that
+  # token creates. Measured 2026-12-05: release v261205 published a Windows
+  # installer for commit 49b60ee2, which had zero check runs. `workflow_dispatch`
+  # is the one event exempt from that suppression.
+  workflow_dispatch:
 
 permissions:
   contents: read

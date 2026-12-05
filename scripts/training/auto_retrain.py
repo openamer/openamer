@@ -61,7 +61,20 @@ def main():
     if new < MIN_NEW_PAIRS:
         return  # silent: not enough new data
 
-    # RAM guard: need ~8GB free of 22GB
+    # RAM guard: bf16 halves the resident 2B weights, so an AVX512-BF16 host
+    # needs ~5.5GB (measured: trained fine at 5.2GB free), not the fp32-
+    # calibrated 8GB that blocked every run here.
+    _dt = os.environ.get("OPENAMER_TRAIN_DTYPE", "auto").strip().lower()
+    _min_gb = 8.0
+    if _dt in {"bf16", "bfloat16"}:
+        _min_gb = 5.5
+    elif _dt == "auto":
+        try:
+            import torch as _t
+            if _t.cpu._is_avx512_bf16_supported():
+                _min_gb = 5.5
+        except Exception:
+            pass
     import ctypes
     class MEMORYSTATUSEX(ctypes.Structure):
         _fields_ = [("dwLength", ctypes.c_ulong), ("dwMemoryLoad", ctypes.c_ulong),
@@ -71,8 +84,8 @@ def main():
                     ("ullAvailExtendedVirtual", ctypes.c_ulonglong)]
     m = MEMORYSTATUSEX(); m.dwLength = ctypes.sizeof(MEMORYSTATUSEX)
     ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(m))
-    if m.ullAvailPhys < 8 * 1024**3:
-        print(f"SKIP: only {m.ullAvailPhys//1024**3}GB RAM free (need 8GB)")
+    if m.ullAvailPhys < _min_gb * 1024**3:
+        print(f"SKIP: only {m.ullAvailPhys//1024**3}GB RAM free (need {_min_gb:g}GB)")
         sys.exit(1)
 
     print(f"RETRAIN: {new} new brain records ({brain_ct} total)")
