@@ -612,3 +612,46 @@ def test_sum_summaries_adds_and_tolerates_none(wd):
     assert wd._sum_summaries(one) == (2, 7, 1)
     assert wd._sum_summaries(one + "\n" + one) == (4, 14, 2)
     assert wd._sum_summaries("no summary here") == (0, 0, 0)
+
+
+# --- the stall detector must not fire on a legal slow file ------------------
+#
+# The runner prints one line per FILE completion, so a silent stretch is bounded
+# below by the slowest file still in flight. Measured 2026-12-05 across the
+# watched runner logs on this host: tests/test_run_tests_parallel.py 1420.9s,
+# openamer_cli/test_web_server.py 1200.4s, openamer_cli/test_update_yes_flag.py
+# 1022.1s, openamer_cli/test_doctor.py 1019.4s, and thirteen files over 600s.
+# A 900s stall threshold is therefore BELOW the cost of one legitimate file: it
+# killed run 1796439648 at 41.5% of 47658 tests ("no output for 900s (runner
+# stalled)") while cron jobs kept firing on schedule, so the box was awake and
+# nothing had hung.
+SLOWEST_MEASURED_FILE_S = 1420.9
+
+
+def test_the_stall_threshold_cannot_be_shorter_than_one_legal_file(wd):
+    """A file may run FILE_TIMEOUT_S without a completion line; silence below
+    that is health, not a stall."""
+    assert wd.STALL_TIMEOUT_S > wd.FILE_TIMEOUT_S, (
+        f"stall threshold {wd.STALL_TIMEOUT_S}s <= per-file cap {wd.FILE_TIMEOUT_S}s: "
+        "one slow file would be reported as a hung runner"
+    )
+
+
+def test_the_stall_threshold_clears_the_slowest_file_measured_here(wd):
+    assert wd.STALL_TIMEOUT_S >= SLOWEST_MEASURED_FILE_S, (
+        f"stall threshold {wd.STALL_TIMEOUT_S}s is below the slowest file measured "
+        f"on this host ({SLOWEST_MEASURED_FILE_S}s) -- it would kill a healthy run"
+    )
+
+
+def test_the_per_file_cap_clears_the_slowest_file_measured_here(wd):
+    assert wd.FILE_TIMEOUT_S >= SLOWEST_MEASURED_FILE_S, (
+        f"per-file cap {wd.FILE_TIMEOUT_S}s would SIGKILL a healthy "
+        f"{SLOWEST_MEASURED_FILE_S}s file and report it as 'no verdict'"
+    )
+
+
+def test_the_stall_threshold_stays_under_the_hard_ceiling(wd):
+    """A stall must be noticed before the 4h safety net, or the net is the only
+    thing that ever fires and the run dies with no partial verdict."""
+    assert wd.STALL_TIMEOUT_S < wd.TIMEOUT_S

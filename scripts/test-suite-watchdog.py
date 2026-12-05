@@ -141,16 +141,32 @@ DEFAULT_TARGET = "tests/"
 # 2-3 workers and needs well over an hour. Measured 2026-11-09: 60% at 3000s
 # with 3 workers, i.e. ~5000s for a healthy run — the old flat 3000s timeout
 # reported that healthy run as a failure. Progress, not wall-clock, decides.
-STALL_TIMEOUT_S = 900     # no new output for 15 min => genuinely stuck
-# Per-file cap handed to the runner (OPENAMER_TEST_FILE_TIMEOUT). The runner's
-# own default is 600s, which is enough for test *logic* but not for the
-# isolation plugin's per-test interpreter startup: tests/test_openamer_state.py
+STALL_TIMEOUT_S = 3600    # silence only means "stuck" beyond any legal single file
+
+# MEASURED 2026-12-05 (why 900 was wrong): the runner prints one line per FILE
+# completion, so "no output" is bounded below by the slowest file still in
+# flight, not by health. Across the watched runner logs, four files exceed 900s
+# on this host -- tests/test_run_tests_parallel.py 1420.9s,
+# openamer_cli/test_web_server.py 1200.4s, openamer_cli/test_update_yes_flag.py
+# 1022.1s, openamer_cli/test_doctor.py 1019.4s -- and thirteen exceed 600s. With
+# 8 workers a wave's tail can therefore be silent for >900s with everything
+# working. That is what happened to run 1796439648: killed as "no output for
+# 900s (runner stalled)" at 06:09 after 41.5% of 47658 tests, while cron jobs
+# kept firing on schedule (04:00, 04:15, 04:31, 04:45, 05:00, 05:31, 06:00), so the
+# box was never asleep and no test had hung.
+# The invariant that matters: a single file may legally run FILE_TIMEOUT_S
+# without a completion line, so a stall threshold at or below that number
+# reports health as death. STALL_TIMEOUT_S must exceed FILE_TIMEOUT_S --
+# pinned by a test.
+FILE_TIMEOUT_S = 1800     # one file, measured: 1420.9s worst case on this host
+# Why a per-file cap is needed at all: the runner's own default is 600s, which
+# bounds test *logic* but not the isolation plugin per-test interpreter startup:
+# tests/test_openamer_state.py
 # collects ~480 tests and needs >600s just to boot 480 processes. Measured
 # 2026-11-29: a 4620s nightly SIGKILL'd five healthy files at exactly 600s
 # (test_openamer_state.py was at 77% and still going) and reported them as
 # "produced NO verdict" -- a red sensor that measured nothing. 1200s still
-# bounds a genuinely hung file.
-FILE_TIMEOUT_S = 1200
+# bounds a genuinely hung file; 1800s is what the slowest measured file needs.
 TIMEOUT_S = 14400         # absolute ceiling (4h) -- safety net, not the mechanism
 LAST_TIMEOUT_REASON = ""  # why the last run was killed, for the alert text
 SUMMARY_RE = re.compile(
