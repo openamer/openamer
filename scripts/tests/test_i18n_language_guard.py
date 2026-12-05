@@ -121,3 +121,28 @@ def test_reencode_escapes_a_conflicting_delimiter():
 
 def test_reencode_does_not_double_an_existing_escape():
     assert guard._reencode("it\\'s", "'") == "it\\'s"
+
+
+# ------------------------------------------------------------------- repair
+def test_repair_keeps_the_catalogs_line_endings(tmp_path, monkeypatch):
+    """Repairing a value must not rewrite the file's line endings.
+
+    Measured 2026-12-05 on `ae`: 160 real edits produced a 6,607-line diff,
+    because `write_text` translates every "\\n" to os.linesep on Windows. The
+    catalogs are LF in git, so a repair that flips them buries the change under
+    a whole-file rewrite and reviewers stop reading it.
+    """
+    (tmp_path / "en.ts").write_bytes(
+        b"export const en = defineLocale({\n  a: {\n    title: 'Settings',\n  },\n});\n")
+    cat = tmp_path / "ae.ts"
+    cat.write_bytes(
+        "export const ae = defineLocale({\n  a: {\n    title: 'S\u00f6nd\u00fcr',\n"
+        "  },\n});\n".encode("utf-8"))
+    monkeypatch.setattr(guard, "I18N", tmp_path)
+
+    assert guard.repair("ae") == 0
+
+    after = cat.read_bytes()
+    assert b"\r\n" not in after, "repair introduced CRLF into an LF catalog"
+    assert "S\u00f6nd\u00fcr".encode() not in after, "foreign value survived"
+    assert b"'Settings'" in after, "English source was not substituted"

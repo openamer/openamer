@@ -88,3 +88,64 @@ def test_split_verdict_rejects_an_unjudgeable_locale(mod):
         _row("ja"),
     ])
     assert clean == ["ja"] and rejected and "catalog.test" in rejected[0]
+
+
+# ── the language guard is part of the publish gate ───────────────────────────
+# `wrong_script` in the verifier only knows the 19 non-Latin locales, so a Latin
+# catalog carrying another writing system passes it. Measured 2026-12-05: `ae`
+# (6.39% foreign, Greek letters), `dv` (1.44%, Tamil+Ethiopic+Myanmar) and `oj`
+# (1.20%, Inuktitut syllabics) went through this gate and turned the blocking CI
+# guard red afterwards. The gate asks the guard itself, not a weaker rule.
+
+GUARD_OUT = """\
+187 catalog(s) checked, threshold 1.0% foreign
+  ae        6.39%  foreign   160/ 2502  NEW
+  fj        0.60%  foreign    15/ 2502  \x20
+  oj        1.20%  foreign    30/ 2502  NEW
+
+NEW violations (not in the baseline):
+  ae: 6.39% foreign
+  oj: 1.2% foreign
+"""
+
+
+class _Proc:
+    def __init__(self, rc: int, out: str) -> None:
+        self.returncode, self.stdout, self.stderr = rc, out, ""
+
+
+def _guard_says(monkeypatch, mod, rc: int, out: str):
+    monkeypatch.setattr(
+        mod, "subprocess",
+        type("_S", (), {"run": staticmethod(lambda *a, **k: _Proc(rc, out))}))
+    return mod.foreign_script_codes()
+
+
+def test_guard_violations_are_read_from_the_new_section(mod, monkeypatch):
+    assert _guard_says(monkeypatch, mod, 1, GUARD_OUT) == {"ae", "oj"}
+
+
+def test_a_below_threshold_row_is_not_a_violation(mod, monkeypatch):
+    found = _guard_says(monkeypatch, mod, 1, GUARD_OUT)
+    assert found is not None and "fj" not in found
+
+
+def test_a_guard_without_a_verdict_refuses_instead_of_passing(mod, monkeypatch):
+    """An empty set and a crashed guard must not look the same to the caller."""
+    assert _guard_says(monkeypatch, mod, 2, "") is None
+
+
+def test_repo_defaults_to_the_scripts_own_tree(monkeypatch):
+    """A sibling clone named ``~/openamer-repo`` is not this install's tree.
+
+    Measured 2026-12-05: the default was ``~/openamer-repo``, a stale sibling
+    clone. The script read *that* tree's catalogs, so the new guard step looked
+    at clean files while the real tree was contaminated and the gate reported
+    "no violations" for the wrong repository.
+    """
+    monkeypatch.delenv("OPENAMER_REPO", raising=False)
+    spec = importlib.util.spec_from_file_location("i18n_publish_default", SCRIPT)
+    module = importlib.util.module_from_spec(spec)
+    assert spec.loader is not None
+    spec.loader.exec_module(module)
+    assert module.REPO == REPO
