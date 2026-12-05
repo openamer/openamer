@@ -85,16 +85,37 @@ def test_index_workflow_steps_have_no_duplicate_ids() -> None:
         )
 
 
-def test_the_pages_artifact_is_waited_for_before_deploying():
-    """deploy-pages sees an empty artifact list for a moment after upload.
+def test_the_pages_artifact_is_resolved_before_deploying():
+    """The step between upload and deploy must wait for the artifact AND leave one.
 
-    Measured 2026-11-25 (run 45702845227): upload reported "Final size is
-    139257634 bytes" and the very next step logged "Found 0 artifact(s)" and
-    failed. The wait step makes that race visible instead of fatal.
+    Two separate traps, both measured on this workflow:
+
+    1) deploy-pages can see an empty artifact list for a moment after
+       upload-pages-artifact returns (2026-11-25, run 45702845227: upload
+       "Final size is 139257634 bytes", 0.5 s later "Found 0 artifact(s)").
+
+    2) A rerun of the job uploads the artifact a second time and deploy-pages
+       refuses to choose: "Multiple artifacts named github-pages were
+       unexpectedly found... Artifact count is 2" (2026-12-05, run
+       47535232589). Every rerun added one more artifact, so a transient API
+       hiccup became a permanently red deploy.
+
+    The step's own name is not the contract -- both mechanisms are. A step
+    renamed without one of them is the regression this test exists to catch,
+    and it fails on the runner (not in review) if either half goes missing.
     """
     workflow = yaml.safe_load(WORKFLOW.read_text(encoding="utf-8"))
     steps = workflow["jobs"]["deploy-docs"]["steps"]
     names = [step.get("name", step.get("uses", "")) for step in steps]
-    wait = "Wait for the Pages artifact to be visible"
-    assert wait in names, names
-    assert names.index(wait) < names.index("Deploy to GitHub Pages")
+    upload = names.index("Upload artifact")
+    deploy = names.index("Deploy to GitHub Pages")
+    between = steps[upload + 1 : deploy]
+    assert between, "nothing resolves the artifact between upload and deploy"
+    run = "\n".join(str(step.get("run", "")) for step in between)
+
+    # waits for the artifact to appear instead of trusting the upload result
+    assert "gh api" in run and "sleep" in run, run
+    # and leaves exactly one, so a rerun cannot make deploy-pages ambiguous
+    assert "-X DELETE" in run, run
+    # a vanished artifact must fail the job, not fall through to deploy-pages
+    assert "exit 1" in run, run
