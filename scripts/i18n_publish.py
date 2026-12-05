@@ -39,6 +39,9 @@ ROLLING_SEARCH = "in:title rolling"
 WORKTREE = Path(os.environ.get("OPENAMER_I18N_WT", r"C:\Users\damir\oa_i18n_wt"))
 GH = shutil.which("gh") or "gh"
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from i18n_verify_locales import repeated_stem  # noqa: E402
+
 
 def log(msg: str) -> None:
     print(f"[i18n-publish] {msg}", flush=True)
@@ -71,6 +74,8 @@ def problems_of(row: dict) -> list[str]:
         problems.append(f"{len(row['broken_placeholders'])} broken placeholders")
     if row.get("brand"):
         problems.append("brand")
+    if row.get("dup_stem"):
+        problems.append(f"{len(row['dup_stem'])} repeated stem")
     if row.get("missing_sections"):
         problems.append(f"{len(row['missing_sections'])} missing")
     if row.get("extra"):
@@ -93,21 +98,26 @@ def judge(rows: list[dict]) -> tuple[bool, str]:
     return True, f"{len(rows)} locale(s) clean"
 
 
-def split_verdict(rows: list[dict]) -> tuple[list[str], list[str]]:
+def split_verdict(rows: list[dict]) -> tuple[list[str], list[str], list[str]]:
     """Sort the verifier's rows into shippable locales and rejected ones.
 
     One incomplete catalogue must not hold back the 180 that are done. Measured
     2026-11-23: a single locale missing 226 new keys refused every rolling batch,
     so finished translations sat on disk while users kept reading English.
+
+    Returns ``(clean, rejected_messages, rejected_codes)``. The codes travel with
+    the messages because holding a locale back is not enough on its own: one that
+    already reached the branch on an earlier run keeps its old bytes there.
     """
-    clean, rejected = [], []
+    clean, rejected, codes = [], [], []
     for row in rows:
         problems = problems_of(row)
         if problems:
             rejected.append(f"{row['locale']}: {', '.join(problems)}")
+            codes.append(row["locale"])
         else:
             clean.append(row["locale"])
-    return clean, rejected
+    return clean, rejected, codes
 
 
 def verify_rows(locales: list[str]) -> tuple[list[dict] | None, str]:
@@ -204,7 +214,7 @@ def publish(locales: list[str], dry: bool) -> int:
     if rows is None:
         log(f"gate: REFUSED — {err}")
         return 3
-    clean, rejected = split_verdict(rows)
+    clean, rejected, rejected_codes = split_verdict(rows)
     if rejected:
         log(f"gate: holding back {len(rejected)} locale(s) — {'; '.join(rejected[:6])}")
     foreign = foreign_script_codes()
@@ -261,6 +271,22 @@ def publish(locales: list[str], dry: bool) -> int:
             dst.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(src, dst)
             copied += 1
+
+        # A locale held back on THIS run may already sit on the branch from an
+        # earlier run of the same PR. Leaving that copy in place is right while it
+        # is clean — it is the last known-good state — but a copy that repeats a
+        # stem word must not survive there. Measured 2026-12-04: `lu` reached the
+        # branch as `mpindupindupu`, `check:test:ui` went red, and every re-push
+        # kept the bad bytes because "holding back" only meant "do not copy".
+        reverted = 0
+        for loc in [*rejected_codes, *held]:
+            rel = I18N_REL / f"{loc}.ts"
+            path = WORKTREE / rel
+            if path.is_file() and repeated_stem(path):
+                git("-C", str(WORKTREE), "checkout", base, "--", str(rel))
+                reverted += 1
+        if reverted:
+            log(f"reset {reverted} held-back locale(s) to the base commit")
 
         if not git("-C", str(WORKTREE), "status", "--porcelain").stdout.strip():
             log("nothing to publish — origin already carries these bytes")
