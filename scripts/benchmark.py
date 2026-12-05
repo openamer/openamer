@@ -14,6 +14,7 @@ CLI:
   python benchmark.py --report       # Letzte Ergebnisse anzeigen
   python benchmark.py --cron         # Leichten Benchmark für Cron (10 Min)
 """
+import contextlib
 import json, os, sys, datetime, subprocess, random, urllib.request, time, re
 from pathlib import Path
 
@@ -191,10 +192,21 @@ def load_results():
 
 
 def save_results(results):
+    """Write the store atomically.
+
+    Two processes benchmark this box concurrently (rsi_gate check, desire-cycle,
+    self-improvement-loop). A plain ``write_text`` leaves a reader seeing half a
+    file: ``load_results`` then catches JSONDecodeError, returns ``{}``, and the
+    caller reads "0 sets, 95 fresh items" from a store that actually holds a full
+    history. Measured 2026-12-05: bench_rotation_report.py reported sets=0/fresh=95
+    seconds after a run had recorded sets=1. tmp + os.replace closes that window.
+    """
     results.setdefault("history", results.get("runs", []))
     results.setdefault("sets", [])
     BENCH_FILE.parent.mkdir(parents=True, exist_ok=True)
-    BENCH_FILE.write_text(json.dumps(results, indent=2, ensure_ascii=False), encoding="utf-8")
+    tmp = BENCH_FILE.with_name(BENCH_FILE.name + f".tmp{os.getpid()}")
+    tmp.write_text(json.dumps(results, indent=2, ensure_ascii=False), encoding="utf-8")
+    os.replace(tmp, BENCH_FILE)
 
 
 def score_answer_gpt(question, expected):
@@ -211,30 +223,56 @@ def score_answer_gpt(question, expected):
                     break
 
         model = "deepseek/deepseek-v4-flash"
-        req = urllib.request.Request(
-            "https://openrouter.ai/api/v1/chat/completions",
-            data=json.dumps({
-                "model": model,
-                "messages": [{"role": "user", "content": f"Answer concisely in one word or short phrase: {question}"}],
-                "temperature": 0.1,
-                "max_tokens": 50,
-            }).encode(),
-            headers={
-                "Content-Type": "application/json",
-                "Authorization": f"Bearer {api_key}" if api_key else "",
-                # OpenRouter identifies an app by HTTP-Referer. This used to send
-                # https://openamer.github.io, which is not our identity, so the
-                # benchmark's tokens landed on a different app page.
-                "HTTP-Referer": "https://github.com/openamer/openamer",
-                "X-OpenRouter-Title": "OpenAmer Agent",
-                "X-Title": "OpenAmer Agent",
-                "X-OpenRouter-Categories": "cloud-agent,programming-app",
-            }
-        )
-        resp = json.loads(urllib.request.urlopen(req, timeout=30).read())
+
+        def _ask(max_tokens):
+            req = urllib.request.Request(
+                "https://openrouter.ai/api/v1/chat/completions",
+                data=json.dumps({
+                    "model": model,
+                    "messages": [{"role": "user", "content": f"Answer concisely in one word or short phrase: {question}"}],
+                    "temperature": 0.1,
+                    "max_tokens": max_tokens,
+                }).encode(),
+                headers={
+                    "Content-Type": "application/json",
+                    "Authorization": f"Bearer {api_key}" if api_key else "",
+                    # OpenRouter identifies an app by HTTP-Referer. This used to send
+                    # https://openamer.github.io, which is not our identity, so the
+                    # benchmark's tokens landed on a different app page.
+                    "HTTP-Referer": "https://github.com/openamer/openamer",
+                    "X-OpenRouter-Title": "OpenAmer Agent",
+                    "X-Title": "OpenAmer Agent",
+                    "X-OpenRouter-Categories": "cloud-agent,programming-app",
+                }
+            )
+            return json.loads(urllib.request.urlopen(req, timeout=60).read())
+
+        # 50 tokens is not enough for a reasoning model: it spends the whole budget
+        # on reasoning and returns content="" with finish_reason="length".
+        # Measured 2026-12-05 on this exact question set: 7 of 23 knowledge items
+        # came back empty, the score read 0.608 knowledge / 0.704 overall, and the
+        # RSI gate reported a -0.209 "regression" against a best of 0.935. The
+        # model had not got worse -- the harness had stopped letting it answer.
+        # Same question, same hour: max_tokens=50 -> content "" (finish=length),
+        # max_tokens=512 -> "Gross Domestic Product" (finish=stop).
+        budget = 512
+        resp = _ask(budget)
+        choice = resp["choices"][0]
+        if not (choice["message"].get("content") or "").strip() and \
+                choice.get("finish_reason") == "length":
+            resp = _ask(2048)
+            choice = resp["choices"][0]
+
         # A reasoning model can return content=None; .strip() on it used to raise and
         # the except branch reported {"correct": None} instead of False.
-        answer = (resp["choices"][0]["message"].get("content") or "").strip().lower()
+        answer = (choice["message"].get("content") or "").strip().lower()
+        if not answer:
+            # No answer is not a wrong answer. Returning correct=False here is what
+            # let a truncated harness look like a capability regression; the caller
+            # counts harness failures separately and refuses to score the run.
+            return {"correct": None, "answer": "", "expected": expected[:100],
+                    "harness_error": f"empty content (finish_reason={choice.get('finish_reason')})",
+                    "finish_reason": choice.get("finish_reason")}
         expected_lower = expected.lower().strip()
         
         # Boundary-aware matching, not bare substring containment:
@@ -327,6 +365,7 @@ def run_knowledge_benchmark(quick=False, history=None):
     selection = benchmark_items.select_items(MMLU_QUESTIONS, per_domain, history or [])
 
     results = {"type": "knowledge", "questions": {}, "correct": 0, "total": 0,
+               "unscored": 0,
                "set_id": selection["set_id"], "item_ids": selection["item_ids"],
                "pool_exhausted": selection["exhausted"],
                "pool_health": selection["health"]}
@@ -337,25 +376,79 @@ def run_knowledge_benchmark(quick=False, history=None):
             results["questions"][f"{domain}:{q['q'][:40]}"] = score
             if score.get("correct"):
                 results["correct"] += 1
+            if score.get("correct") is None:
+                results["unscored"] += 1
             results["total"] += 1
 
-    results["accuracy"] = results["correct"] / max(results["total"], 1)
+    # An unscored item is not a wrong answer: the harness failed to obtain one.
+    # Dividing by the full total would silently turn "the model did not answer"
+    # into "the model does not know", which is exactly how a truncated request
+    # became a reported regression (2026-12-05).
+    scored = results["total"] - results["unscored"]
+    results["scored"] = scored
+    results["accuracy"] = results["correct"] / max(scored, 1)
     return results
 
 
 def run_reasoning_benchmark():
     """Reasoning benchmark."""
-    results = {"type": "reasoning", "tasks": [], "correct": 0, "total": len(REASONING_TASKS)}
-    
+    results = {"type": "reasoning", "tasks": [], "correct": 0, "total": len(REASONING_TASKS),
+               "unscored": 0}
+
     for t in REASONING_TASKS:
         score = score_answer_gpt(t["q"], t["a"])
         score["question"] = t["q"]
         results["tasks"].append(score)
         if score.get("correct"):
             results["correct"] += 1
-    
-    results["accuracy"] = results["correct"] / max(results["total"], 1)
+        if score.get("correct") is None:
+            results["unscored"] += 1
+
+    scored = results["total"] - results["unscored"]
+    results["scored"] = scored
+    results["accuracy"] = results["correct"] / max(scored, 1)
     return results
+
+
+@contextlib.contextmanager
+def _store_lock():
+    """Serialize the load-modify-save cycle on the store across processes.
+
+    rsi_gate, desire-cycle and self-improvement-loop all benchmark this box. Each
+    one did ``load_results()`` ... 36 s of model calls ... ``save_results()``, so
+    the last writer won and every concurrent run was silently discarded: the store
+    kept exactly ONE run no matter how many were scored (measured 2026-12-05:
+    four runs, ``runs: 1``). A wasted measurement is worse than no measurement,
+    because it looks like data.
+    """
+    BENCH_FILE.parent.mkdir(parents=True, exist_ok=True)
+    fh = open(BENCH_FILE.with_name(BENCH_FILE.name + ".lock"), "a+b")
+    try:
+        if os.name == "nt":
+            import msvcrt
+            while True:
+                try:
+                    fh.seek(0)
+                    msvcrt.locking(fh.fileno(), msvcrt.LK_LOCK, 1)
+                    break
+                except OSError:
+                    time.sleep(0.05)
+        else:
+            import fcntl
+            fcntl.flock(fh.fileno(), fcntl.LOCK_EX)
+        yield
+    finally:
+        try:
+            if os.name == "nt":
+                import msvcrt
+                fh.seek(0)
+                msvcrt.locking(fh.fileno(), msvcrt.LK_UNLCK, 1)
+            else:
+                import fcntl
+                fcntl.flock(fh.fileno(), fcntl.LOCK_UN)
+        except OSError:
+            pass
+        fh.close()
 
 
 def run_full(quick=False):
@@ -388,21 +481,40 @@ def run_full(quick=False):
     accs = [result["knowledge"]["accuracy"], result["reasoning"]["accuracy"]]
     result["overall_accuracy"] = round(sum(accs) / len(accs), 3)
 
-    # Save
-    all_results["runs"].append(result)
-    all_results["sets"].append({
-        "set_id": knowledge["set_id"],
-        "ts": NOW,
-        "item_ids": knowledge["item_ids"],
-        "items": knowledge["total"],
-        "pool_exhausted": knowledge["pool_exhausted"],
-    })
-    all_results["best"] = {
-        "overall": max(r.get("overall_accuracy", 0) for r in all_results["runs"]),
-        "knowledge": max(r.get("knowledge", {}).get("accuracy", 0) for r in all_results["runs"]),
-        "reasoning": max(r.get("reasoning", {}).get("accuracy", 0) for r in all_results["runs"]),
-    }
-    save_results(all_results)
+    # Reliability: a run where the harness could not obtain an answer for a
+    # large share of items is not a measurement of the model. Store that verdict
+    # next to the score so a consumer (rsi_gate) can refuse to compare it,
+    # instead of reporting a capability regression the model never had.
+    total_items = result["knowledge"]["total"] + result["reasoning"]["total"]
+    unscored = result["knowledge"]["unscored"] + result["reasoning"]["unscored"]
+    result["unscored"] = unscored
+    result["scored_items"] = total_items - unscored
+    result["harness_ok"] = unscored <= max(1, int(total_items * 0.1))
+
+    # Save under the store lock, off a FRESH load: the 36 s of model calls above
+    # must not sit inside the critical section, but the append must not resurrect
+    # the stale snapshot taken before them.
+    with _store_lock():
+        all_results = load_results()
+        all_results["runs"].append(result)
+        all_results["sets"].append({
+            "set_id": knowledge["set_id"],
+            "ts": NOW,
+            "item_ids": knowledge["item_ids"],
+            "items": knowledge["total"],
+            "pool_exhausted": knowledge["pool_exhausted"],
+        })
+        # Only reliable runs may define the record: a run whose requests were
+        # truncated can score artificially either way, and best_ever is what the
+        # gate compares against.
+        trustworthy = [r for r in all_results["runs"] if r.get("harness_ok", True)] \
+            or all_results["runs"]
+        all_results["best"] = {
+            "overall": max(r.get("overall_accuracy", 0) for r in trustworthy),
+            "knowledge": max(r.get("knowledge", {}).get("accuracy", 0) for r in trustworthy),
+            "reasoning": max(r.get("reasoning", {}).get("accuracy", 0) for r in trustworthy),
+        }
+        save_results(all_results)
 
     return result
 
