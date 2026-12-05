@@ -400,7 +400,13 @@ def _reencode(value: str, quote: str) -> str:
 
 def repair(code: str, dry: bool = False) -> int:
     path = I18N / f"{code}.ts"
-    src = path.read_text(encoding="utf-8")
+    # newline="" on both ends: without it Python translates every "\n" to
+    # os.linesep on Windows, so repairing one value rewrites an LF catalog as
+    # CRLF and the diff becomes the whole file instead of the repaired lines.
+    # Measured 2026-12-05 on `ae`: 160 real edits produced a 6,607-line diff.
+    # (`Path.read_text` only grew a `newline` argument in 3.13; this runs on 3.11.)
+    with path.open(encoding="utf-8", newline="") as fh:
+        src = fh.read()
     en = values_by_path(I18N / "en.ts")
     tokens = parse(src)
     allowed = _locale_scripts(tokens)
@@ -420,7 +426,8 @@ def repair(code: str, dry: bool = False) -> int:
         src = src[:start] + text + src[end:]
 
     if not dry:
-        path.write_text(src, encoding="utf-8")
+        with path.open("w", encoding="utf-8", newline="") as fh:
+            fh.write(src)
     print(f"{code}: replaced {len(edits)} foreign value(s) with the English "
           f"source; {missing} had no English counterpart; dry={dry}")
     return 0
