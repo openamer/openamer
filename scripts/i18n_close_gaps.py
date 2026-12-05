@@ -34,7 +34,7 @@ TMP = REPO / "tmp"
 
 sys.path.insert(0, str(SCRIPTS))
 
-from i18n_audit_locales import SKIP, is_real_gap, leaves_of  # noqa: E402
+from i18n_audit_locales import SKIP, hand_table, is_real_gap, leaves_of  # noqa: E402
 from i18n_translate_locale import load_env  # noqa: E402
 
 
@@ -48,7 +48,13 @@ def locale_codes() -> list[str]:
 def gaps_of(locale: str, en_text: dict[str, str]) -> list[str]:
     lv = leaves_of(locale)
     tgt = {p: l["text"] for p, l in lv.items() if l["kind"] in ("string", "func")}
-    same = [p for p, t in en_text.items() if p in tgt and tgt[p] == t]
+    # The hand table is the authority for cognates and loanwords: a path it
+    # lists is a deliberate, correct translation even when it equals English.
+    # Without this filter close_gaps re-translates every cognate forever and
+    # can never converge -- the same trap the audit already avoids.
+    hand = hand_table(locale)
+    same = [p for p, t in en_text.items()
+            if p in tgt and tgt[p] == t and p not in hand]
     return [p for p in same if is_real_gap(p, en_text[p])]
 
 
