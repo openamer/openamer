@@ -2258,7 +2258,7 @@ export const bg = defineLocale({
     error: 'Грешка',
     hideOutput: 'Скрий изхода на инсталатора',
     showOutput: 'Покажи изхода на инсталатора',
-    lines: count => `${count} ред${count === 1 ? 'ред' : 'редове'}`,
+    lines: count => `${count} ${count === 1 ? 'ред' : 'редове'}`,
     noOutput: 'Все още няма изход.',
     cancelling: 'Отмяна...',
     cancelInstall: 'Отмени инсталацията',

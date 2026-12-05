@@ -131,6 +131,25 @@ FIXED_KEY_RUNS = {
 }
 
 MASK = "\uE000"
+# Letter indices, never digits: an invisible-sentinel "0"/"1" reads as data to the
+# model and gets "explained" inside the sentence (issue #586). Imported name kept
+# identical to i18n_translate_locale so both paths behave the same.
+_MASK_LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+_MASK_TOKEN_RE = re.compile("\uE000([A-Z]+)\uE000")
+
+
+def mask_token(index: int) -> str:
+    """Encode a placeholder index as a letter token the model cannot read as data."""
+    if index < 0:
+        raise ValueError("mask index must be non-negative")
+    out = ""
+    n = index + 1  # bijective base-26
+    while n:
+        n, rem = divmod(n - 1, 26)
+        out = _MASK_LETTERS[rem] + out
+    return f"{MASK}{out}{MASK}"
+
+
 PH_RE = re.compile(r"\{([a-zA-Z_][a-zA-Z0-9_]*)\}")
 BRACKET_RE = re.compile(r"\[[^\]\n]*\]")
 
@@ -243,7 +262,7 @@ def mask(text: str) -> tuple[str, list[str]]:
     found, out, last = [], [], 0
     for m in PH_RE.finditer(text):
         out.append(text[last:m.start()])
-        out.append(f"{MASK}{len(found)}{MASK}")
+        out.append(mask_token(len(found)))
         found.append(m.group(0))
         last = m.end()
     out.append(text[last:])
@@ -252,8 +271,8 @@ def mask(text: str) -> tuple[str, list[str]]:
 
 def unmask(text: str, found: list[str]) -> str:
     for i, ph in enumerate(found):
-        text = text.replace(f"{MASK}{i}{MASK}", ph)
-    return re.sub(f"{re.escape(MASK)}\\d+{re.escape(MASK)}", "", text)
+        text = text.replace(mask_token(i), ph)
+    return _MASK_TOKEN_RE.sub("", text)
 
 
 def parse_json_object(reply: str) -> dict | None:
