@@ -15,6 +15,9 @@ on:
 permissions:
   contents: read
   issues: write
+  # Needed to republish the site from the newest built index (see the Repair
+  # step): a watchdog that can only report leaves what it watches broken.
+  actions: write
 
 jobs:
   check-freshness:
@@ -115,7 +118,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Get GitHub App token
-        if: steps.probe.outputs.status != 'ok'
+        if: steps.probe.outputs.status != ''
         id: app-token
         uses: ./.github/actions/get-app-token
         with:
@@ -162,3 +165,58 @@ jobs:
               --title "$TITLE_PREFIX Skills index is stale or degraded ($STATUS)" \
               --body "$BODY"
           fi
+
+      # Reporting is not repairing. Measured 2026-12-05: the live index sat at
+      # 160.4h stale for three days while this workflow appended a comment every
+      # ~11h. The index build itself was healthy all along (run 47534225829,
+      # success, 11.7 MB artifact); only the publish had died -- deploy run
+      # 47535232589 failed with "Multiple artifacts named github-pages", so the
+      # site kept serving the old file. Republishing from the newest built
+      # artifact fixes exactly that, costs no crawl and touches nothing else.
+      - name: "Repair: republish the site from the newest built index"
+        if: steps.probe.outputs.status != 'ok'
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+        run: |
+          set -euo pipefail
+          repo="${{ github.repository }}"
+          # Never pile a second deploy onto one already in flight: that is how
+          # the multiple-artifact failure above was produced in the first place.
+          inflight=$(gh run list --repo "$repo" --workflow=deploy-site.yml \
+            --json status \
+            --jq '[.[] | select(.status == "queued" or .status == "in_progress")] | length')
+          if [ "${inflight:-0}" -gt 0 ]; then
+            echo "a Deploy Site run is already queued/running ($inflight) - not dispatching another"
+            exit 0
+          fi
+          run_id=$(gh run list --repo "$repo" --workflow=skills-index.yml \
+            --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')
+          if [ -z "$run_id" ]; then
+            echo "no successful Build Skills Index run to reuse - leaving the rebuild to the 6/18 UTC cron"
+            exit 0
+          fi
+          echo "republishing the site with the skills-index artifact from run $run_id"
+          gh workflow run deploy-site.yml --repo "$repo" --ref main -f skills_index_run_id="$run_id"
+
+      # The other half of the loop: a watchdog that only ever opens issues turns
+      # red into wallpaper. When the probe is healthy again, close what it opened
+      # and say what the recovery looked like.
+      - name: Close the watchdog issue once the index is healthy
+        if: steps.probe.outputs.status == 'ok'
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          DETAIL: ${{ steps.probe.outputs.detail }}
+        run: |
+          set -euo pipefail
+          repo="${{ github.repository }}"
+          TITLE_PREFIX="[skills-index-watchdog]"
+          existing=$(gh issue list --repo "$repo" --state open \
+            --search "in:title \"$TITLE_PREFIX\"" --json number,title \
+            --jq '.[] | select(.title | startswith("'"$TITLE_PREFIX"'")) | .number' \
+            | head -1)
+          if [ -z "$existing" ]; then
+            echo "no open watchdog issue - nothing to close"
+            exit 0
+          fi
+          gh issue close "$existing" --repo "$repo" \
+            --comment "Recovered at $(date -u +%FT%TZ): $DETAIL. Closed automatically by .github/workflows/skills-index-freshness.yml; it reopens if the index goes stale again."
