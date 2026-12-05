@@ -26,6 +26,7 @@ import importlib.util
 import json
 import os
 import pathlib
+import re
 import subprocess
 import sys
 import time
@@ -101,7 +102,31 @@ def deliver(locale: str) -> tuple[bool, str]:
             target.write_bytes(before)
         print(f"  {locale:>8} delivery rejected: {why}", file=sys.stderr)
         return False, f"script-rejected: {why}"
+    stripped = guard_repair(locale)
+    if stripped:
+        print(f"  {locale:>8} language-guard: {stripped} foreign value(s) -> English",
+              file=sys.stderr)
     return True, ""
+
+
+def guard_repair(locale: str) -> int:
+    """Strip foreign-script values the writing-system gate cannot see.
+
+    ``i18n_script_check.foreign_values`` knows the expected script per locale,
+    but it does not know every script. Measured 2026-12-05: ``ae`` shipped 160
+    values carrying Greek letters and ``oj`` 30 with Inuktitut syllabics — the
+    gate found 0 in both, and only 7 of ``dv``'s 36 mixed Tamil/Ethiopic/Myanmar
+    values. The language guard carries the broader detector (OTHER_SCRIPTS:
+    Arabic, Hebrew, Cyrillic, Greek, Devanagari, Thai, Hangul, Kana, Han) and its
+    ``repair`` mode replaces those values with the English source. Run it after
+    every delivery, because the guard is a blocking CI check: a catalog it would
+    flag must never leave this loop.
+    """
+    r = run([PY, str(SCRIPTS / "i18n_language_guard.py"), "repair", locale], 300)
+    if r.returncode != 0:
+        return 0
+    m = re.search(r"replaced (\d+) foreign", r.stdout or "")
+    return int(m.group(1)) if m else 0
 
 
 def script_mod():

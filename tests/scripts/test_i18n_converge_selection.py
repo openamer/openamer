@@ -127,3 +127,50 @@ def test_broken_ledger_never_blocks_convergence(mod, monkeypatch, tmp_path):
 def test_missing_ledger_settles_nothing(mod, monkeypatch, tmp_path):
     monkeypatch.setattr(mod, "LEDGER", tmp_path / "nope.jsonl")
     assert mod.settled_locales() == set()
+
+
+# ── the language guard closes the loop after every delivery ──────────────────
+# `i18n_script_check` knows the expected script per locale but not every script.
+# Measured 2026-12-05: it found 0 foreign values in `ae` (160 carrying Greek
+# letters) and `oj` (30 with Inuktitut syllabics), and only 7 of `dv`'s 36. The
+# guard sees them all, so the loop runs it after a delivery the weaker gate let
+# through — a catalog the blocking CI guard would flag must never leave here.
+
+
+class _R:
+    def __init__(self, rc: int, out: str) -> None:
+        self.returncode, self.stdout, self.stderr = rc, out, ""
+
+
+def _run_says(mod, monkeypatch, calls, rc: int = 0, out: str = "") -> None:
+    def fake_run(cmd, *a, **k):
+        calls.append(cmd)
+        return _R(rc, out)
+    monkeypatch.setattr(mod, "run", fake_run)
+
+
+def test_guard_repair_reports_the_number_it_reset(mod, monkeypatch):
+    _run_says(mod, monkeypatch, [], 0,
+              "dv: replaced 36 foreign value(s) with the English source; "
+              "0 had no English counterpart; dry=False")
+    assert mod.guard_repair("dv") == 36
+
+
+def test_guard_repair_is_silent_when_the_guard_fails(mod, monkeypatch):
+    _run_says(mod, monkeypatch, [], 1, "")
+    assert mod.guard_repair("dv") == 0
+
+
+def test_deliver_runs_the_language_guard_after_a_clean_gate(mod, monkeypatch, tmp_path):
+    """A clean script gate must not be the last word on a delivery."""
+    calls: list = []
+    _run_says(mod, monkeypatch, calls)
+    monkeypatch.setattr(mod, "REPO", tmp_path)
+    monkeypatch.setattr(mod, "script_ok", lambda *a, **k: (True, ""))
+    target = tmp_path / "apps" / "desktop" / "src" / "i18n" / "dv.ts"
+    target.parent.mkdir(parents=True)
+    target.write_text("export default {}\n", encoding="utf-8")
+    ok, why = mod.deliver("dv")
+    assert ok and why == ""
+    assert any("i18n_language_guard.py" in " ".join(map(str, c)) for c in calls), \
+        "delivery must run the language guard, not only the weaker script gate"

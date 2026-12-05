@@ -22,13 +22,14 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-REPO = Path(os.environ.get("OPENAMER_REPO", str(Path.home() / "openamer-repo")))
+REPO = Path(os.environ.get("OPENAMER_REPO") or Path(__file__).resolve().parent.parent)
 I18N_REL = Path("apps") / "desktop" / "src" / "i18n"
 BRANCH = "i18n/rolling"
 # Title of the single rolling PR, and the search that finds it again. Both live
@@ -160,6 +161,44 @@ def open_pr() -> tuple[str, str]:
     return row.get("url", ""), row.get("headRefName", "")
 
 
+def foreign_script_codes() -> set[str] | None:
+    """Locales the language guard rejects as foreign-script contaminated.
+
+    The verifier's ``wrong_script`` only knows the 19 non-Latin locales, so a
+    catalog that should be Latin but carries another writing system passes it.
+    Measured 2026-12-05: ``ae`` (160 values with Greek letters), ``oj`` (30 with
+    Inuktitut syllabics) and ``dv`` (36 mixing Tamil, Ethiopic and Myanmar) went
+    through this gate and turned the blocking CI guard red afterwards. The guard
+    is the authority — same 1.0% threshold, same baseline — so the publish gate
+    asks it directly instead of re-deriving a weaker rule.
+
+    An empty result on a broken guard run is indistinguishable from "no
+    violations", so the return code is part of the contract: a non-zero exit
+    with no parsable section is reported as a refusal, never as a clean pass.
+    """
+    r = subprocess.run(
+        [sys.executable, str(REPO / "scripts" / "i18n_language_guard.py"),
+         "check", "--all"],
+        cwd=str(REPO), capture_output=True, text=True,
+        encoding="utf-8", errors="replace", timeout=900)
+    codes: set[str] = set()
+    for line in (r.stdout or "").splitlines():
+        # The "NEW violations" section: "  ae: 6.39% foreign"
+        m = re.match(r"^\s{2}([a-z]{2,3}):\s+[\d.]+%\s+foreign\s*$", line)
+        if m:
+            codes.add(m.group(1))
+            continue
+        # A table row: "  ae     6.39%  foreign   160/ 2502  NEW"
+        m = re.match(r"^\s{2}([a-z]{2,3})\s+[\d.]+%\s+foreign\s+\d+\s*/\s*\d+\s+NEW\s*$",
+                     line)
+        if m:
+            codes.add(m.group(1))
+    if r.returncode != 0 and not codes:
+        log("gate: language guard failed without a parsable verdict")
+        return None
+    return codes
+
+
 def publish(locales: list[str], dry: bool) -> int:
     rows, err = verify_rows(locales)
     if rows is None:
@@ -168,6 +207,15 @@ def publish(locales: list[str], dry: bool) -> int:
     clean, rejected = split_verdict(rows)
     if rejected:
         log(f"gate: holding back {len(rejected)} locale(s) — {'; '.join(rejected[:6])}")
+    foreign = foreign_script_codes()
+    if foreign is None:
+        log("gate: REFUSED — the language guard gave no verdict")
+        return 3
+    held = [c for c in clean if c in foreign]
+    if held:
+        log(f"gate: holding back {len(held)} locale(s) the language guard rejects "
+            f"(>1% foreign script): {', '.join(sorted(held)[:8])}")
+        clean = [c for c in clean if c not in foreign]
     if not clean:
         log("gate: REFUSED — no locale passed verification")
         return 3
