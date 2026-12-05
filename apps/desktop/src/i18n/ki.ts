@@ -45,7 +45,7 @@ export const ki = defineLocale({
     update: 'Sasisha',
     tryHint: term => `“${term}”-i try-i`,
     on: 'Iko',
-    off: 'Haiko',
+    off: 'Haiko'
   },
   fileMenu: {
     revealFinder: 'Onyesha kwenye `Finder`',
@@ -60,7 +60,7 @@ export const ki = defineLocale({
     renameLabel: 'Jina jipya',
     deleteTitle: name => `Tharia ${name}?`,
     deleteBody: 'Itatupwa kwenye Taka - unaweza kuiokoa kutoka huko.',
-    pathCopied: 'Njia imeandikwa',
+    pathCopied: 'Njia imeandikwa'
   },
   boot: {
     ready: 'Desktop ya OpenAmer iko tayari',
@@ -70,7 +70,7 @@ export const ki = defineLocale({
       loadingSettings: 'Kusubiri mipangilio ya OpenAmer',
       loadingSessions: 'Kusubirisessions za hivi karibuni',
       startingDesktopConnection: 'Kuanzisha uhusiano wa desktop',
-      startingOpenAmerDesktop: 'Kuanzisha Desktop ya OpenAmer…',
+      startingOpenAmerDesktop: 'Kuanzisha Desktop ya OpenAmer…'
     },
     errors: {
       backgroundExited: 'Mchakato wa nyuma ya OpenAmer umeshuka.',
@@ -79,13 +79,15 @@ export const ki = defineLocale({
       desktopBootFailed: 'Boot ya desktop imeshindwa',
       gatewayConnectionLost: 'Uunganisho umepotea kwa gateway',
       gatewaySignInRequired: 'Ufungashaji unahitajika kwa gateway',
-      ipcBridgeUnavailable: 'Daraja la IPC la desktop halipatikani.',
+      ipcBridgeUnavailable: 'Daraja la IPC la desktop halipatikani.'
     },
     failure: {
-      title: "OpenAmer haiwezi kuanza.",
-      description: "Gateway ya nyuma haikupanda. Jaribu hatua moja ya urejesho chini. Hapa hakuna kinachifuta mazungumzo yako au mipangilio yako.",
+      title: 'OpenAmer haiwezi kuanza.',
+      description:
+        'Gateway ya nyuma haikupanda. Jaribu hatua moja ya urejesho chini. Hapa hakuna kinachifuta mazungumzo yako au mipangilio yako.',
       remoteTitle: 'Ufungashaji unahitajika kwa gateway ya mbali',
-      remoteDescription: 'Session yako ya gateway ya mbali imekwisha. Funga tena ili uunganishwe. Hapa hakuna kinachifuta mazungumzo yako au mipangilio yako.',
+      remoteDescription:
+        'Session yako ya gateway ya mbali imekwisha. Funga tena ili uunganishwe. Hapa hakuna kinachifuta mazungumzo yako au mipangilio yako.',
       retry: 'Jaribu tena',
       repairInstall: 'Rekebisha usakinishaji',
       useLocalGateway: 'Tumia gateway ya ndani',
@@ -93,9 +95,11 @@ export const ki = defineLocale({
       back: 'Nyuma',
       openLogs: 'Fungua logs',
       repairHint: 'Rekebisha inairudisha installer na inaweza kuchukua dakika chache kwenye mashine mpya.',
-      remoteSignInHint: signInLabel => `Ikuumagia kĩhũthĩro-inĩ gĩa baraũsa ya kũraya kĩrĩa kĩigĩtwo, thuutha igtũrũre ${signInLabel}. Hũthĩra mũrango wa haha nĩguo ũgarũrĩre mũtambo wa thutha ũrĩa ũrĩ hamwe nayo.`,
+      remoteSignInHint: signInLabel =>
+        `Ikuumagia kĩhũthĩro-inĩ gĩa baraũsa ya kũraya kĩrĩa kĩigĩtwo, thuutha igtũrũre ${signInLabel}. Hũthĩra mũrango wa haha nĩguo ũgarũrĩre mũtambo wa thutha ũrĩa ũrĩ hamwe nayo.`,
       signOutAndSignIn: 'Funga & fungua',
-      remoteFailureHint: 'Angalia URL ya gateway na ufungashaji chini ya Mipangilio ya gateway, au badilisha kwa gateway ya ndani.',
+      remoteFailureHint:
+        'Angalia URL ya gateway na ufungashaji chini ya Mipangilio ya gateway, au badilisha kwa gateway ya ndani.',
       hideRecentLogs: 'Ficha logs za hivi karibuni',
       showRecentLogs: 'Onyesha logs za hivi karibuni',
       signedInTitle: 'Imefungwa',
@@ -105,8 +109,8 @@ export const ki = defineLocale({
       signInFailed: 'Ingira ilishindwa',
       signInToRemoteGateway: 'Ingira kwa kituo ya mbali',
       signInWithProvider: provider => `Toonya na ${provider}`,
-      identityProvider: 'msimamo wako wa utambuzi',
-    },
+      identityProvider: 'msimamo wako wa utambuzi'
+    }
   },
   notifications: {
     region: 'Arifa',
@@ -119,21 +123,23 @@ export const ki = defineLocale({
     copyDetail: 'Nakili maelezo',
     copyDetailFailed: 'Haikuweza kunakili maelezo ya arifa',
     backendOutOfDateTitle: 'Backend ya OpenAmer ni ya kale',
-    backendOutOfDateMessage: 'Backend yako ya OpenAmer ni ya kale kuliko desktop build hii na inaweza isishe kwa njia sahihi. Sasisha ili kuzishana.',
+    backendOutOfDateMessage:
+      'Backend yako ya OpenAmer ni ya kale kuliko desktop build hii na inaweza isishe kwa njia sahihi. Sasisha ili kuzishana.',
     installMethodUnsupportedTitle: 'Njia ya kufungulia haistandiki',
     updateOpenAmer: 'Sasisha OpenAmer',
     updateReadyTitle: 'Sasisho linawezekana',
     updateReadyMessage: count => `${count} ũgarũku mwerũ${count === 1 ? '' : 's'} ũrĩ ho.`,
-    seeWhatsNew: "Angalia mambo mapya",
+    seeWhatsNew: 'Angalia mambo mapya',
     errors: {
       elevenLabsNeedsKey: 'ElevenLabs STT inahitaji ELEVENLABS_API_KEY.',
       elevenLabsRejectedKey: 'ElevenLabs imekataa API key (401).',
       gatewayAuthFailed: 'Uthibitishaji wa kituo kilishindwa — angalia API_SERVER_KEY yako.',
-      methodNotAllowed: 'Backend ya desktop imekataa ombi hilo (405 Njia Haijulikani). Jaribu kuanzisha upya OpenAmer Desktop.',
+      methodNotAllowed:
+        'Backend ya desktop imekataa ombi hilo (405 Njia Haijulikani). Jaribu kuanzisha upya OpenAmer Desktop.',
       microphonePermission: 'Ruha ya maikrofoni ilizukaliwa.',
       openaiRejectedApiKey: 'OpenAI imekataa API key.',
       openaiRejectedApiKeyWithStatus: status => `OpenAI nĩyarega kĩhũũrĩro kĩa API (${status} invalid_api_key).`,
-      openaiTtsNeedsKey: 'OpenAI TTS inahitaji VOICE_TOOLS_OPENAI_KEY au OPENAI_API_KEY.',
+      openaiTtsNeedsKey: 'OpenAI TTS inahitaji VOICE_TOOLS_OPENAI_KEY au OPENAI_API_KEY.'
     },
     voice: {
       configureSpeechToText: 'Lenga utambuzi wa sauti ili kutumia hali ya sauti.',
@@ -152,7 +158,7 @@ export const ki = defineLocale({
       transcriptionFailed: 'Kuandika sauti kulishindwa',
       transcriptionUnavailable: 'Sauti ya kurekodi haipatikani bado.',
       tryRecordingAgain: 'Jaribu kurekodi tena.',
-      unavailable: 'Sauti isiyopatikana',
+      unavailable: 'Sauti isiyopatikana'
     },
     native: {
       approvalTitle: 'Idhini inahitajika',
@@ -165,11 +171,12 @@ export const ki = defineLocale({
       turnErrorTitle: 'Mwisho umeshindwa',
       backgroundDoneTitle: 'Kazi ya nyuma imekamilika',
       backgroundFailedTitle: 'Kazi ya nyuma imeshindwa',
-      creditsTitle: 'Mikopo',
-    },
+      creditsTitle: 'Mikopo'
+    }
   },
   remoteDisplayBanner: {
-    message: reason => `Ũthondeki wa mĩhianano na mũbango wa kompiuta nĩũrathii na mbere — kĩrathi kĩa kũraya nĩkĩonekĩtwo (${reason}). Kũhĩũhĩria na GPU nĩkũhingĩtwo nĩguo kĩrathi gĩtige gũthitha.`,
+    message: reason =>
+      `Ũthondeki wa mĩhianano na mũbango wa kompiuta nĩũrathii na mbere — kĩrathi kĩa kũraya nĩkĩonekĩtwo (${reason}). Kũhĩũhĩria na GPU nĩkũhingĩtwo nĩguo kĩrathi gĩtige gũthitha.`
   },
   billingBlock: {
     titleOpenamer: 'nje ya Mikopo ya OpenAmer',
@@ -177,7 +184,7 @@ export const ki = defineLocale({
     fallbackMessage: 'Akaunti yako imekwisha mikopo. Ongeza mikopo ili uendelee.',
     openBilling: 'Fungua bili',
     addCredits: 'Ongeza mikopo',
-    dismiss: 'Ficha',
+    dismiss: 'Ficha'
   },
   titlebar: {
     hideSidebar: 'Ficha sidebar',
@@ -197,7 +204,7 @@ export const ki = defineLocale({
     layoutEditorTitle: 'Mhariri wa mpangilio — ⌘-click inarejesha mpangilio',
     minimize: 'Niniha',
     maximize: 'Neneha',
-    closeWindow: 'Hura',
+    closeWindow: 'Hura'
   },
   keybinds: {
     title: 'Vifaa vya haraka vya kibodi',
@@ -214,7 +221,7 @@ export const ki = defineLocale({
       profiles: 'Majina',
       session: 'Kipindi',
       navigation: 'Usafirishaji',
-      view: 'Mtazamo',
+      view: 'Mtazamo'
     },
     actions: {
       'keybinds.openPanel': 'Fungua njia za mkato za keyboard',
@@ -293,8 +300,8 @@ export const ki = defineLocale({
       'composer.slash': 'Paleti ya macĩrĩo ma slash',
       'composer.help': 'Msaada wa haraka',
       'composer.history': 'Kipindi cha popover / historia',
-      'composer.cancel': 'Funga popover · kufuta',
-    },
+      'composer.cancel': 'Funga popover · kufuta'
+    }
   },
   language: {
     label: 'Lugha',
@@ -303,7 +310,7 @@ export const ki = defineLocale({
     saveError: 'Lugha update imeshindwa',
     switchTo: 'Badilisha lugha',
     searchPlaceholder: 'Tafuta lugha…',
-    noResults: 'Hakuna lugha zilizopatikana',
+    noResults: 'Hakuna lugha zilizopatikana'
   },
   settings: {
     closeSettings: 'Funga mipangilio',
@@ -328,11 +335,12 @@ export const ki = defineLocale({
       about: 'Kuhusu',
       billing: 'Malipo',
       notifications: 'Menyithio',
-      plugins: 'Mĩongerero',
+      plugins: 'Mĩongerero'
     },
     plugins: {
       title: 'Plugins desktop',
-      blurb: 'UI extensions loaded katika programu hii — bundled na build, au dropped katika folder desktop-plugins (ikiwa ni zile ambazo OpenAmer anaandika). Kuzima unloads plugin live na survives restart.',
+      blurb:
+        'UI extensions loaded katika programu hii — bundled na build, au dropped katika folder desktop-plugins (ikiwa ni zile ambazo OpenAmer anaandika). Kuzima unloads plugin live na survives restart.',
       count: n => `${n} nĩciigĩtwo`,
       openFolder: 'Fungua folda ya plugins',
       rescan: 'Re-scan',
@@ -344,50 +352,52 @@ export const ki = defineLocale({
       kinds: {
         bundled: 'ĩrĩ hamwe',
         disk: 'disk-inĩ',
-        runtime: 'Ũrũmi',
+        runtime: 'Ũrũmi'
       },
-      manage: 'Rũrũrũ rwa plugin cia agent',
+      manage: 'Rũrũrũ rwa plugin cia agent'
     },
     notifications: {
       title: 'Menyithio',
-      intro: 'Menyithio ya desktop ya kĩmĩrĩ, itharĩ hamwe na toasts cia thĩinĩ wa app. Ici nĩ cia kĩndũ — kompiuta o yothe ĩhũthĩra mĩbango yayo.',
+      intro:
+        'Menyithio ya desktop ya kĩmĩrĩ, itharĩ hamwe na toasts cia thĩinĩ wa app. Ici nĩ cia kĩndũ — kompiuta o yothe ĩhũthĩra mĩbango yayo.',
       enableAll: 'Rekeria menyithio',
       enableAllDesc: 'Kĩhingo kĩnene. Hinda gĩkĩ nĩguo menyithio ciothe ciĩ thĩinĩ ithikĩre.',
       focusedHint: 'Menyithio cia kũrĩka ciumĩkaga tu gĩkĩa OpenAmer arĩ background.',
       kinds: {
         approval: {
           label: 'Ũrũmĩrĩri nĩ gũkenere',
-          description: 'Komandi ĩrĩgĩte nĩguo ũrũmĩrĩre kana ũrege.',
+          description: 'Komandi ĩrĩgĩte nĩguo ũrũmĩrĩre kana ũrege.'
         },
         input: {
           label: 'Kũingiza nĩ gũkenere',
-          description: 'OpenAmer ũrĩũkĩte kĩũria kana nĩ gũkenere password kana kĩhitho.',
+          description: 'OpenAmer ũrĩũkĩte kĩũria kana nĩ gũkenere password kana kĩhitho.'
         },
         turnDone: {
           label: 'Mũcokio nĩ tayari',
-          description: 'Mũthĩngĩrĩ ũrĩkĩte gĩkĩa OpenAmer arĩ background.',
+          description: 'Mũthĩngĩrĩ ũrĩkĩte gĩkĩa OpenAmer arĩ background.'
         },
         turnError: {
           label: 'Mũthĩngĩrĩ ũhĩtĩte',
-          description: 'Mũthĩngĩrĩ ũrĩkĩte na kĩĩhĩtio.',
+          description: 'Mũthĩngĩrĩ ũrĩkĩte na kĩĩhĩtio.'
         },
         backgroundDone: {
           label: 'Wĩra wa background ũrĩkĩte',
-          description: 'Komandi ya terminal ĩrĩa yarĩ background nĩ ĩrĩkĩte.',
+          description: 'Komandi ya terminal ĩrĩa yarĩ background nĩ ĩrĩkĩte.'
         },
         credits: {
           label: 'Menyithio cia krediti',
-          description: 'Ũhoti wa krediti nĩ gũthimĩtio kana gũcoketio.',
-        },
+          description: 'Ũhoti wa krediti nĩ gũthimĩtio kana gũcoketio.'
+        }
       },
       test: 'Tũma menyithio ya kĩgero',
       testTitle: 'OpenAmer',
       testBody: 'Menyithio nĩ irĩ kũrũma.',
-      testSent: 'Kĩgero kĩtũmĩtio. Angĩkorwo gũtirĩ kĩndũ kĩonekaga, rora ũhoti wa menyithio wa OS yaku na Focus/Do Not Disturb.',
+      testSent:
+        'Kĩgero kĩtũmĩtio. Angĩkorwo gũtirĩ kĩndũ kĩonekaga, rora ũhoti wa menyithio wa OS yaku na Focus/Do Not Disturb.',
       testUnsupported: 'Sistĩmu ĩno ndĩhũthĩraga menyithio ya kĩmĩrĩ.',
       completionSoundTitle: 'Mũgambo wa kũrĩka',
       completionSoundDesc: 'Ĩhũũraga gĩkĩa mũthĩngĩrĩ wa agent ũrĩkĩte. Chagua preset na ũmone haha.',
-      completionSoundPreview: 'Rora',
+      completionSoundPreview: 'Rora'
     },
     sections: {
       model: 'Modeli',
@@ -397,7 +407,7 @@ export const ki = defineLocale({
       safety: 'Ũgitĩ',
       memory: 'Kĩririkano na Mũtaratara',
       voice: 'Mũgambo',
-      advanced: 'Mbere',
+      advanced: 'Mbere'
     },
     searchPlaceholder: {
       about: 'Ũndũ wa OpenAmer Desktop',
@@ -405,37 +415,40 @@ export const ki = defineLocale({
       gateway: 'Ũhuĩ wa Gateway...',
       keys: 'Caria thũmbĩ cia API...',
       mcp: 'Caria seva cia MCP...',
-      sessions: 'Caria mĩcemanio mĩthirĩte...',
+      sessions: 'Caria mĩcemanio mĩthirĩte...'
     },
     modeOptions: {
       light: {
         label: 'Mwerũ',
-        description: 'Mesũ cia desktop mwerũ',
+        description: 'Mesũ cia desktop mwerũ'
       },
       dark: {
         label: 'Mũĩndũ',
-        description: 'Kĩharo kĩa wĩra kĩa mwerũ mũnene',
+        description: 'Kĩharo kĩa wĩra kĩa mwerũ mũnene'
       },
       system: {
         label: 'Mũtaratara',
-        description: 'Ũmĩrĩre mũonekano wa OS',
-      },
+        description: 'Ũmĩrĩre mũonekano wa OS'
+      }
     },
     appearance: {
       title: 'Mũonekano',
-      intro: 'Aya nĩ mĩbango ya kũonanĩria ya desktop gĩkĩ. Mũtaratara nĩũgũtũma mwerũ; rangi nĩyo ĩgũtũma palette ya accent na mũonekano wa chat.',
+      intro:
+        'Aya nĩ mĩbango ya kũonanĩria ya desktop gĩkĩ. Mũtaratara nĩũgũtũma mwerũ; rangi nĩyo ĩgũtũma palette ya accent na mũonekano wa chat.',
       colorMode: 'Mũtaratara wa Rangi',
       colorModeDesc: 'Chagua mũtaratara ũtarĩ ũguĩka kana ũtĩkĩrie OpenAmer ũmĩrĩre mũbango wa mũtaratara waku.',
       toolViewTitle: 'Kũonanĩria Kũĩta kwa Kĩrũũ',
       toolViewDesc: 'Kĩũmĩ kĩhĩtĩte payloads cia kĩrũũ cia mũbango; Ũhũthĩku ũonanĩria input/output yothe.',
       uiScaleTitle: 'Ũkũũ wa UI',
-      uiScaleDesc: (percent: number) => `Ĩnenehagia kana ĩnyihagia maandĩko na ciĩhuthĩro thĩinĩ wa thafuti yothe. Cmd/Ctrl hamwe na +, - na 0 no ihũthĩke o na cio. Rĩu: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `Ĩnenehagia kana ĩnyihagia maandĩko na ciĩhuthĩro thĩinĩ wa thafuti yothe. Cmd/Ctrl hamwe na +, - na 0 no ihũthĩke o na cio. Rĩu: ${percent}%.`,
       translucencyTitle: 'Ũũkũ wa Window',
       translucencyDesc: 'Ona desktop yaku kũrĩa window yothe. macOS na Windows gĩkĩ.',
       backdropTitle: 'Mũthĩnĩ wa Chat',
       backdropDesc: 'Kĩũmĩ kĩa mũũri kĩrĩa kĩrĩ thĩnĩ ya mahũũnĩro.',
       embedsTitle: 'Embeds cia thĩnĩ',
-      embedsDesc: 'Previews cia ũũgĩ hĩkaga kuuma sites cia andũ angĩ (YouTube, X, …). Ũria ũonanĩria kĩũmĩ nginya ũtĩkĩria kĩmwe kĩmwe; Ciothe hĩkaga ũtũũku; Hĩndĩ ĩgũtũma links cia mũbango.',
+      embedsDesc:
+        'Previews cia ũũgĩ hĩkaga kuuma sites cia andũ angĩ (YouTube, X, …). Ũria ũonanĩria kĩũmĩ nginya ũtĩkĩria kĩmwe kĩmwe; Ciothe hĩkaga ũtũũku; Hĩndĩ ĩgũtũma links cia mũbango.',
       embedsAsk: 'Ũria',
       embedsAlways: 'Ciothe',
       embedsOff: 'Hĩndĩ',
@@ -446,9 +459,11 @@ export const ki = defineLocale({
       technicalDesc: 'Hĩka args/results cia kĩrũũ cia mũbango na ũndũ wa thĩnĩ.',
       themeTitle: 'Rangi',
       themeDesc: 'Palettes cia desktop gĩkĩ. Mũtaratara ũchagũrĩtwo ũhũthĩkaga igũrũ.',
-      themeProfileNote: profile => `Nĩĩhĩtwo nĩ ũndũ wa kĩranga kĩa ${profile} — o kĩranga gĩkoragwo na mũhianĩre wakĩo.`,
+      themeProfileNote: profile =>
+        `Nĩĩhĩtwo nĩ ũndũ wa kĩranga kĩa ${profile} — o kĩranga gĩkoragwo na mũhianĩre wakĩo.`,
       installTitle: 'Hĩka kuuma VS Code',
-      installDesc: 'Bandika ID ya extension ya Marketplace (kĩonereria dracula-theme.theme-dracula) nĩguo ũgarũre theme yayo ya rangi ta palette ya desktop.',
+      installDesc:
+        'Bandika ID ya extension ya Marketplace (kĩonereria dracula-theme.theme-dracula) nĩguo ũgarũre theme yayo ya rangi ta palette ya desktop.',
       installPlaceholder: 'mũcithania.kĩongere',
       installButton: 'Handa',
       installing: 'Ĩrĩhandwo…',
@@ -458,8 +473,10 @@ export const ki = defineLocale({
       importedBadge: 'Ĩkĩnjirwo',
       pet: {
         title: 'Nyamũ ya mũciĩ',
-        intro: 'Tũra mascot ya petdex ĩrĩ na mwĩthĩa ĩrĩa ĩgũtũũra igũrũ wa app na ĩgũcokia mahũtĩro mũrĩa OpenAmer arĩkaga — ĩgũtungata rĩrĩa tũmĩthĩrĩti twahũthĩka, ĩgũkena rĩrĩa gũtĩĩ na ũhoro, na ĩgũmũrĩka rĩrĩa kũrĩ mahĩtĩa.',
-        restartHint: 'Nyamũ cia mũciĩ cĩthũrĩte kũhĩtũkio — app ĩrĩa ĩrĩkũgamba yambĩrĩirie mbere ya feature ĩno kĩongerwo. Ruta OpenAmer na ũmũkĩre, nĩguo ũcoke gũkũ.',
+        intro:
+          'Tũra mascot ya petdex ĩrĩ na mwĩthĩa ĩrĩa ĩgũtũũra igũrũ wa app na ĩgũcokia mahũtĩro mũrĩa OpenAmer arĩkaga — ĩgũtungata rĩrĩa tũmĩthĩrĩti twahũthĩka, ĩgũkena rĩrĩa gũtĩĩ na ũhoro, na ĩgũmũrĩka rĩrĩa kũrĩ mahĩtĩa.',
+        restartHint:
+          'Nyamũ cia mũciĩ cĩthũrĩte kũhĩtũkio — app ĩrĩa ĩrĩkũgamba yambĩrĩirie mbere ya feature ĩno kĩongerwo. Ruta OpenAmer na ũmũkĩre, nĩguo ũcoke gũkũ.',
         on: 'Ĩrĩ',
         off: 'Ĩtĩrĩ',
         scaleTitle: 'Ũnene',
@@ -469,7 +486,7 @@ export const ki = defineLocale({
         chooseTitle: 'Thuura nyamũ ya mũciĩ',
         chooseDesc: 'Kũthuura ĩmwe kũĩhandaga (mũhaka bata) na gũĩtũma ĩrĩ mũhũthĩri.',
         searchPlaceholder: 'Roria nyamũ cia mũciĩ…',
-        unreachable: "Tiũhota kũgĩa na gallery ya petdex. Rora connection yaku na ũcoke ũhĩndũre page ĩno.",
+        unreachable: 'Tiũhota kũgĩa na gallery ya petdex. Rora connection yaku na ũcoke ũhĩndũre page ĩno.',
         noMatch: query => `Gũtirĩ nyamũ cia mũciĩ ciiganaine na "${query}".`,
         installedTag: 'handĩtwo',
         generatedTag: 'Ĩbũkĩtwo',
@@ -478,7 +495,7 @@ export const ki = defineLocale({
         uninstall: name => `Eheria ${name}`,
         delete: name => `Tharia ${name}`,
         deleteTitle: name => `Tharia ${name}?`,
-        deleteBody: "Ĩno ĩrũtaga nyamũ nginya tene — ndĩngĩhandwo rĩngĩ.",
+        deleteBody: 'Ĩno ĩrũtaga nyamũ nginya tene — ndĩngĩhandwo rĩngĩ.',
         deleteConfirm: 'Ruta',
         rename: name => `Garũra rĩĩtwa rĩa ${name}`,
         renameTitle: 'Ĩta nyamũ rĩĩtwa rĩngĩ',
@@ -491,8 +508,8 @@ export const ki = defineLocale({
         exportFailed: slug => `Gũtiarahoteka kũruta ${slug} nja`,
         noneAvailable: 'Gũtĩrĩ nyamũ cia mũciĩ cĩrĩho cia kũmĩkĩra hĩndĩ ĩno.',
         turnOnFailed: 'Tiũhota kũmĩkĩra nyamũ.',
-        turnOffFailed: 'Tiũhota kũmĩtĩrĩria nyamũ.',
-      },
+        turnOffFailed: 'Tiũhota kũmĩtĩrĩria nyamũ.'
+      }
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
@@ -503,13 +520,13 @@ export const ki = defineLocale({
       updates: 'Mĩhĩtũkĩre',
       checkNow: 'Rora rĩu',
       checking: 'Ĩrĩkũrora…',
-      seeWhatsNew: "Rora maũndũ marĩa maũrũ",
+      seeWhatsNew: 'Rora maũndũ marĩa maũrũ',
       updateNow: 'Hĩtũkĩria rĩu',
       releaseNotes: 'Mabũĩ ma release',
-      onLatest: "Ũrĩ kũrĩ version ĩrĩa njerũ.",
+      onLatest: 'Ũrĩ kũrĩ version ĩrĩa njerũ.',
       installing: 'Mũhĩtũkĩre ũrĩkũhandwo rĩu.',
-      cantUpdate: "Kĩigo gĩkĩ gĩtingĩhota kwĩhĩndũra kuuma thĩinĩ wa mũhũthĩri.",
-      cantReach: "Tũtingĩahotire kũgĩa na mũtũngĩri wa mĩhĩndũro.",
+      cantUpdate: 'Kĩigo gĩkĩ gĩtingĩhota kwĩhĩndũra kuuma thĩinĩ wa mũhũthĩri.',
+      cantReach: 'Tũtingĩahotire kũgĩa na mũtũngĩri wa mĩhĩndũro.',
       tapCheck: 'Kanda Tinga rĩu nĩguo ũcaria mĩhĩndũro.',
       updateReady: count => `Mũgarũro mwerũ nĩ wĩhaarĩrie (ũrĩ na magarũrũko ${count}${count === 1 ? '' : 's'}).`,
       lastChecked: age => `Yacungũzirwo mũico ${age}`,
@@ -521,7 +538,7 @@ export const ki = defineLocale({
       justNow: 'rĩu rĩu',
       minAgo: count => `Ndagĩka ${count} ithirĩte`,
       hoursAgo: count => `Mathaa ${count} mathirĩte`,
-      daysAgo: count => `Matukũ ${count} mathirĩte`,
+      daysAgo: count => `Matukũ ${count} mathirĩte`
     },
     config: {
       none: 'Gũtirĩ',
@@ -537,7 +554,7 @@ export const ki = defineLocale({
       imported: 'Mĩbango nĩ yĩngĩrĩtio',
       invalidJson: 'JSON ya mĩbango ndĩrĩ mwega',
       keepAwakeTitle: 'Tigĩrĩria kompyuta ĩtarĩra',
-      keepAwakeDesc: 'Tigĩrĩria mũchini ũyũ kũrĩra nĩguo mĩtũkĩ ya ũtukũ ĩendelee. Kĩratũ gĩtingĩhota gũhũthia.',
+      keepAwakeDesc: 'Tigĩrĩria mũchini ũyũ kũrĩra nĩguo mĩtũkĩ ya ũtukũ ĩendelee. Kĩratũ gĩtingĩhota gũhũthia.'
     },
     credentials: {
       pasteKey: 'Ĩka kĩhũngĩro',
@@ -547,7 +564,7 @@ export const ki = defineLocale({
       couldNotSave: 'Ndĩahotire kũhĩnga ũmenyikĩri.',
       remove: 'Ruta',
       getKey: 'Nora kĩhũngĩro',
-      saving: 'Gũhĩnga',
+      saving: 'Gũhĩnga'
     },
     envActions: {
       actionsFor: label => `Ciĩko cia ${label}`,
@@ -558,7 +575,7 @@ export const ki = defineLocale({
       revealValue: 'Ororia mũgwanĩto',
       replace: 'Hĩndũra',
       set: 'Hĩnga',
-      clear: 'Thũrania',
+      clear: 'Thũrania'
     },
     gateway: {
       loading: 'Gũthoma mĩbango ya kĩhingo...',
@@ -566,23 +583,29 @@ export const ki = defineLocale({
       unavailableDesc: 'Kĩhingo kĩa IPC kĩa desktop gĩtiororagia mĩbango ya kĩhingo.',
       title: 'Uhusikani wa Kijiji',
       envOverride: 'kubatilisha mazingira',
-      intro: 'OpenAmer Desktop inanzisha kijiji chake cha ndogo kwa default. Tumia kijiji cha mbali unapotaka programu hii kudhibiti OpenAmer backend inayoendelea kwenye kompyuta nyingine au nyuma ya mchakato wa kuaminika. Chagua wasifu hapa chini ili kipewe kijiji chake cha mbali.',
+      intro:
+        'OpenAmer Desktop inanzisha kijiji chake cha ndogo kwa default. Tumia kijiji cha mbali unapotaka programu hii kudhibiti OpenAmer backend inayoendelea kwenye kompyuta nyingine au nyuma ya mchakato wa kuaminika. Chagua wasifu hapa chini ili kipewe kijiji chake cha mbali.',
       appliesTo: 'Inatumika kwa',
       allProfiles: 'Wasifu wote',
       defaultConnection: 'Uhusikani wa default kwa kila wasifu ambao hana mabadiliko yake mwenyewe.',
-      profileConnection: profile => `Mũhũrĩrĩre ũhũ ũhũthagĩrwo tu rĩrĩa “${profile}” nĩguo mũhianĩre ũrĩa ũratherema. Thuura Hũthĩra mũrango wa kĩambĩrĩria nĩguo weherie mũgarũro waguo.`,
+      profileConnection: profile =>
+        `Mũhũrĩrĩre ũhũ ũhũthagĩrwo tu rĩrĩa “${profile}” nĩguo mũhianĩre ũrĩa ũratherema. Thuura Hũthĩra mũrango wa kĩambĩrĩria nĩguo weherie mũgarũro waguo.`,
       envOverrideTitle: 'Mabadiliko ya mazingira yanadhibiti kikaizi hiki cha desktop.',
-      envOverrideDesc: 'Ondoa OPENAMER_DESKTOP_REMOTE_URL na OPENAMER_DESKTOP_REMOTE_TOKEN ili kutumia mpangilio ulioko hapa chini.',
+      envOverrideDesc:
+        'Ondoa OPENAMER_DESKTOP_REMOTE_URL na OPENAMER_DESKTOP_REMOTE_TOKEN ili kutumia mpangilio ulioko hapa chini.',
       modeTitle: 'Mode ya uunganisho',
       localTitle: 'Gateway ya ndani',
-      localDesc: 'Anza backend ya kibinafsi ya OpenAmer kwenye localhost. Hii ni default na inafanya kazi bila mtandao.',
+      localDesc:
+        'Anza backend ya kibinafsi ya OpenAmer kwenye localhost. Hii ni default na inafanya kazi bila mtandao.',
       inheritTitle: 'Tumia gateway default',
-      inheritDesc: "Ondoa override hii ya profile na tumia uunganisho default.",
+      inheritDesc: 'Ondoa override hii ya profile na tumia uunganisho default.',
       remoteTitle: 'Gateway ya mbali',
       remoteDesc: 'unganisha shell ya desktop hii kwa backend ya OpenAmer ya mbali.',
-      remoteAuthHint: 'Gateways zilizowezeshwa hutumia OAuth au jina la mtumiaji na neno la siri; zile zilizowekwa mwenyewe zinaweza kutumia token ya session.',
+      remoteAuthHint:
+        'Gateways zilizowezeshwa hutumia OAuth au jina la mtumiaji na neno la siri; zile zilizowekwa mwenyewe zinaweza kutumia token ya session.',
       cloudTitle: 'Itu rĩa OpenAmer',
-      cloudDesc: 'Jisajili mara moja kwa OpenAmer Cloud na chagua kutoka kwa wakala kwenye akaunti yako — hakuna URL daire ya kuingiza.',
+      cloudDesc:
+        'Jisajili mara moja kwa OpenAmer Cloud na chagua kutoka kwa wakala kwenye akaunti yako — hakuna URL daire ya kuingiza.',
       cloudSignInTitle: 'Itu rĩa OpenAmer',
       cloudSignIn: 'Jisajili kwa OpenAmer Cloud',
       cloudSignedIn: 'Umewajisajili kwa OpenAmer Cloud',
@@ -597,7 +620,7 @@ export const ki = defineLocale({
       cloudNoAgents: {
         before: 'Hakuna wakala aliyopatikana kwenye akaunti hii. Fanyia moja katika',
         linkText: 'portal ya OpenAmer',
-        after: 'kisha sasisha.',
+        after: 'kisha sasisha.'
       },
       cloudRefresh: 'Sasisha',
       cloudConnect: 'unganisha',
@@ -613,7 +636,8 @@ export const ki = defineLocale({
       cloudAgentProvisioning: 'Inatengeneza…',
       cloudStatusLabel: status => `Ũhoro: ${status}`,
       remoteUrlTitle: 'URL ya mbali',
-      remoteUrlDesc: 'URL ya msingi kwa backend dashibodi ya mbali. Mabandari ya njia yanasaidiwa, kwa mfano /openamer.',
+      remoteUrlDesc:
+        'URL ya msingi kwa backend dashibodi ya mbali. Mabandari ya njia yanasaidiwa, kwa mfano /openamer.',
       probing: 'Inakagua jinsi gateway hii inavyothibitisha…',
       probeError: 'Haikuweza kufikia gateway hii bado. Angalia URL — njia ya uthibitishaji itaonekea mara itakapojibu.',
       signedIn: 'Umewajisajili',
@@ -621,12 +645,16 @@ export const ki = defineLocale({
       signOut: 'Tokoka',
       signInWith: provider => `Toonya na ${provider}`,
       authTitle: 'Uthibitishaji',
-      authSignedInPassword: 'Kijiji hiki hutumia jina la mtumiaji na nenosiri. Umeingia; kikaizi kinajisasisha kwa automatic.',
+      authSignedInPassword:
+        'Kijiji hiki hutumia jina la mtumiaji na nenosiri. Umeingia; kikaizi kinajisasisha kwa automatic.',
       authSignedInOauth: 'Kijiji hiki hutumia OAuth. Umeingia; kikaizi kinajisasisha kwa automatic.',
-      authNeedsPassword: 'Kijiji hiki hutumia jina la mtumiaji na nenosiri. Ingia ili kuidhinisha programu hii ya desktop.',
-      authNeedsOauth: provider => `Kĩhingo gĩkĩ kĩhũthagĩra OAuth. Toonya na ${provider} nĩguo wĩtĩkĩrie apu ĩno ya kompiuta.`,
+      authNeedsPassword:
+        'Kijiji hiki hutumia jina la mtumiaji na nenosiri. Ingia ili kuidhinisha programu hii ya desktop.',
+      authNeedsOauth: provider =>
+        `Kĩhingo gĩkĩ kĩhũthagĩra OAuth. Toonya na ${provider} nĩguo wĩtĩkĩrie apu ĩno ya kompiuta.`,
       tokenTitle: 'Alama ya kikaizi',
-      tokenDesc: 'Alama ya kikaizi inayotumika kwa dashboard kwenye ufikiaji wa REST na WebSocket. Acha tupu ili kuendelea kutumia alama iliyohifadhiwa.',
+      tokenDesc:
+        'Alama ya kikaizi inayotumika kwa dashboard kwenye ufikiaji wa REST na WebSocket. Acha tupu ili kuendelea kutumia alama iliyohifadhiwa.',
       existingToken: value => `Kĩmenyithia kĩrĩho ${value}`,
       savedToken: 'imehifadhiwa',
       pasteSessionToken: 'Bandika alama ya kikaizi',
@@ -644,7 +672,8 @@ export const ki = defineLocale({
       enterUrlFirst: 'Weka URL ya mbali kwanza.',
       restartingTitle: 'Uhusikani wa kijiji unaj restart',
       savedTitle: 'Mipangilio ya kijiji imehifadhiwa',
-      restartingMessage: 'OpenAmer Desktop itaunganisha tena kwa kutumia mipangilio iliyohifadhiwa — programu itabaki wazi.',
+      restartingMessage:
+        'OpenAmer Desktop itaunganisha tena kwa kutumia mipangilio iliyohifadhiwa — programu itabaki wazi.',
       savedMessage: 'Imehifadhiwa kwa restart inayofuata.',
       connectedTo: (baseUrl, version) => `Nĩĩhũnganĩtio na ${baseUrl}${version ? ` · OpenAmer ${version}` : ''}`,
       reachableTitle: 'Kijiji cha mbali kinafikika',
@@ -657,7 +686,8 @@ export const ki = defineLocale({
       applyFailed: 'Ti ũhoro wa kũhũthĩra mĩbango ya kĩhingo',
       saveFailed: 'Ti ũhoro wa kũhĩka mĩbango ya kĩhingo',
       sshTitle: 'Hũnga na SSH',
-      sshDesc: 'OpenAmer nĩ ĩrũgamĩte kũrĩ mũthĩni wa kũraya na SSH na ĩhũthĩrĩte tunnel harĩ app ĩno — gũtirĩ kĩndũ kĩa kũmbĩrĩria kana kũhũra. Nĩĩhũthĩra SSH ya kĩũrĩ kũrĩ host.',
+      sshDesc:
+        'OpenAmer nĩ ĩrũgamĩte kũrĩ mũthĩni wa kũraya na SSH na ĩhũthĩrĩte tunnel harĩ app ĩno — gũtirĩ kĩndũ kĩa kũmbĩrĩria kana kũhũra. Nĩĩhũthĩra SSH ya kĩũrĩ kũrĩ host.',
       sshTrustHint: 'Kĩũrĩ kĩa mbere kĩa host kĩhĩtĩkĩrĩtie na kĩhĩtĩkĩrĩtie; mĩtũndũ ĩngĩ ĩthĩnĩte nĩ ĩhĩtĩkĩrĩte.',
       sshHostTitle: 'Mũtugĩ',
       sshHostDesc: 'user@host, kana alias ya Host kuuma ~/.ssh/config.',
@@ -681,18 +711,22 @@ export const ki = defineLocale({
       sshReachable: (host, platform) => `Nĩĩkinyĩrĩku: ${host} (${platform}) — OpenAmer nĩĩonekire`,
       sshIncompleteHost: 'Andĩka host ya SSH mbere ya kũhũnga.',
       sshErrUnreachable: 'Ti ũhoro wa kũhũta host ĩyo na SSH. Rora host, port, na network yaku.',
-      sshErrAuth: 'Kũhĩtĩkĩrĩka kwa SSH nĩ gũtĩkĩrĩte. Hĩka key yaku mũhĩtĩkĩrĩki wa ssh-agent (ssh-add) kana ĩkie IdentityFile in ~/.ssh/config — OpenAmer ĩhũthĩrĩte ssh non-interactively.',
-      sshErrHostKey: 'Key ya host nĩ ĩGŨKĨTE kuuma rĩrĩa wahũnga mũthĩnĩ. Rora kana ĩno nĩ yĩtĩkĩrĩte, hĩndĩ ĩyo hũthĩra ssh-keygen -R <host> na ũhũnge rĩngĩ.',
-      sshErrNotInstalled: 'OpenAmer ndĩrĩ kũhĩtĩkĩrĩka kũrĩ host ya kũraya. Ĩhĩke kuo (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) kana ũkie njĩra ya OpenAmer.',
-      sshErrPlatform: 'Platform ya kũraya ndĩrĩ kũhũthĩrĩka. OpenAmer Desktop SSH mode nĩhũthĩrĩte Linux, macOS, na Windows remote hosts.',
+      sshErrAuth:
+        'Kũhĩtĩkĩrĩka kwa SSH nĩ gũtĩkĩrĩte. Hĩka key yaku mũhĩtĩkĩrĩki wa ssh-agent (ssh-add) kana ĩkie IdentityFile in ~/.ssh/config — OpenAmer ĩhũthĩrĩte ssh non-interactively.',
+      sshErrHostKey:
+        'Key ya host nĩ ĩGŨKĨTE kuuma rĩrĩa wahũnga mũthĩnĩ. Rora kana ĩno nĩ yĩtĩkĩrĩte, hĩndĩ ĩyo hũthĩra ssh-keygen -R <host> na ũhũnge rĩngĩ.',
+      sshErrNotInstalled:
+        'OpenAmer ndĩrĩ kũhĩtĩkĩrĩka kũrĩ host ya kũraya. Ĩhĩke kuo (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) kana ũkie njĩra ya OpenAmer.',
+      sshErrPlatform:
+        'Platform ya kũraya ndĩrĩ kũhũthĩrĩka. OpenAmer Desktop SSH mode nĩhũthĩrĩte Linux, macOS, na Windows remote hosts.',
       sshErrTimeout: 'Kũhũnga SSH nĩgũthirĩte. Host no ĩtĩkĩrĩke kana ĩrĩte tũrĩ.',
       sshErrUpdateRequired: 'Hĩndũrĩra OpenAmer kũrĩ host ya kũraya mbere ya kũhũnga na Desktop SSH.',
-      sshErrUnknown: 'Kũhũnga SSH nĩ gũtĩkĩrĩte.',
+      sshErrUnknown: 'Kũhũnga SSH nĩ gũtĩkĩrĩte.'
     },
     keys: {
       loading: 'Gũthĩnja API keys na credentials...',
       failedLoad: 'Gũthĩnja API keys nĩ gũtĩkĩrĩte',
-      empty: 'Gũtirĩ kĩndũ kĩhĩtĩkĩrĩtie gĩcũnĩ ĩno.',
+      empty: 'Gũtirĩ kĩndũ kĩhĩtĩkĩrĩtie gĩcũnĩ ĩno.'
     },
     mcp: {
       loading: 'Nĩ gũthĩnja server cia MCP...',
@@ -744,7 +778,8 @@ export const ki = defineLocale({
       catalogInstallFailed: name => `Gũtirĩ hotekete kũĩkĩra ${name}`,
       catalogEnvPrompt: name => `${name} nĩĩbatarĩte ũhoro wa kwĩmenyithia`,
       catalogEnvRequired: 'Wĩyũrĩrie mabĩti ma bata mbere ya gũiga.',
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} nĩĩakĩtwo`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} nĩĩakĩtwo`,
       statusConnecting: 'Nĩ gũhũngana…',
       statusNeedsAuth: 'Uthibitisho wakunoda',
       statusError: 'Mchere',
@@ -752,15 +787,15 @@ export const ki = defineLocale({
       allServers: 'Mithi yambili',
       authenticatedTitle: 'Athibitishwe',
       authenticatedMessage: (server, count) => `${server}: indo cia wĩra ${count}`,
-      waitingForBrowser: 'Inong\' nyuma wa browser…',
+      waitingForBrowser: "Inong' nyuma wa browser…",
       authenticate: 'Thibitisha',
       unsavedConnect: 'Ondinyi — chithe mcp.json kuti uunganie.',
       enableTool: tool => `Wakia ${tool}`,
       disableTool: tool => `Thimia ${tool}`,
-      noOutput: 'Hapana ing\'ejery.',
+      noOutput: "Hapana ing'ejery."
     },
     model: {
-      loading: 'Inong\' nyuma kwenye wirinire ya mweleke...',
+      loading: "Inong' nyuma kwenye wirinire ya mweleke...",
       appliesDesc: 'Kunakatikirwa maveere mpya. Tora tukule model mu composer kuti ubhadhare gukwa chat.',
       provider: 'Muprovideri',
       model: 'Mfano',
@@ -771,53 +806,55 @@ export const ki = defineLocale({
       defaultsFailed: 'Kushindwa kuhifadhi mfano makubaliano',
       auxiliaryTitle: 'Mifano ya msaidizi',
       resetAllToMain: 'Rejesha yote hadi mfano kuu',
-      auxiliaryDesc: 'Kazi za msaidizi zinaendesha kwenye mfano kuu kwa default. Weka mfano maalum kwenye kazi yoyote ili uibadilisha.',
+      auxiliaryDesc:
+        'Kazi za msaidizi zinaendesha kwenye mfano kuu kwa default. Weka mfano maalum kwenye kazi yoyote ili uibadilisha.',
       setToMain: 'Weka hadi mfano kuu',
       change: 'Badilisha',
       autoUseMain: 'auto · tumia mfano kuu',
       providerDefault: '(default ya mtoa huduma)',
       fallbackAdd: 'Ongeza msaada',
       fallbackEmpty: 'Hakuna mifano ya msaada — mfano kuu unatumiwa isipokuukishindwa.',
-      notInCatalog: "siko si katika orodha ya mifano ya mtoa huduma hii — simu zinaweza kurudi nyuma hadi backup.",
+      notInCatalog: 'siko si katika orodha ya mifano ya mtoa huduma hii — simu zinaweza kurudi nyuma hadi backup.',
       tasks: {
         vision: {
           label: 'Maono',
-          hint: 'Uchambuzi wa picha',
+          hint: 'Uchambuzi wa picha'
         },
         web_extract: {
           label: 'Kutolewa data kutoka wavuti',
-          hint: 'Muhtasari wa ukurasa',
+          hint: 'Muhtasari wa ukurasa'
         },
         compression: {
           label: 'Ufungashaji',
-          hint: 'Ufungashaji wa muktadha',
+          hint: 'Ufungashaji wa muktadha'
         },
         skills_hub: {
           label: 'Hub ya ujuzi',
-          hint: 'Utafutaji wa ujuzi',
+          hint: 'Utafutaji wa ujuzi'
         },
         approval: {
           label: 'Idhini',
-          hint: 'Idhini kiotomatiki cha busara',
+          hint: 'Idhini kiotomatiki cha busara'
         },
         mcp: {
           label: 'MCP',
-          hint: 'Usafirishaji wa zana za MCP',
+          hint: 'Usafirishaji wa zana za MCP'
         },
         title_generation: {
           label: 'Utengenezaji wa kichwa',
-          hint: 'Vichwa vya kikao',
+          hint: 'Vichwa vya kikao'
         },
         curator: {
           label: 'Mhifadhi',
-          hint: 'Mapitio ya matumizi ya ujuzi',
-        },
-      },
+          hint: 'Mapitio ya matumizi ya ujuzi'
+        }
+      }
     },
     providers: {
       connectAccount: 'Fungua akaunti',
       haveApiKey: 'Una API key badala yake?',
-      intro: 'Ingia kwa usajili — hakuna API key ya kunakili. OpenAmer inafanya sign-in ya kivinjari kwako, hapa ndani ya app.',
+      intro:
+        'Ingia kwa usajili — hakuna API key ya kunakili. OpenAmer inafanya sign-in ya kivinjari kwako, hapa ndani ya app.',
       connected: 'Imeunganishwa',
       collapse: 'Funga',
       connectAnother: 'Unganisha mtoa huduma mwingine',
@@ -827,7 +864,8 @@ export const ki = defineLocale({
       removeConfirm: provider => `Ruta ${provider}?`,
       removeExternalGeneric: provider => `${provider} ĩtaaragĩrwo nĩ CLI yayo — ĩrute kũu.`,
       removeKeyManaged: provider => `${provider} ĩthondeketwo na rũfunguo rwa API. Ĩrute harĩ Funguo cia API.`,
-      removeTerminalConfirm: (provider, command) => `Tigania ${provider}? Ũndũ ũyũ ũrathĩĩnia "${command}" gĩthandũkũ-inĩ kĩa maathani nĩguo ũrute ũhoro wa kũingĩra.`,
+      removeTerminalConfirm: (provider, command) =>
+        `Tigania ${provider}? Ũndũ ũyũ ũrathĩĩnia "${command}" gĩthandũkũ-inĩ kĩa maathani nĩguo ũrute ũhoro wa kũingĩra.`,
       removeTerminalRunning: provider => `Gũthĩĩnia itigania rĩa ${provider} gĩthandũkũ-inĩ kĩa maathani…`,
       removedTitle: 'Akaunti imetolewa',
       removedMessage: provider => `${provider} nĩ yarutwo.`,
@@ -837,14 +875,15 @@ export const ki = defineLocale({
       noKeysMatch: 'Hakuna watoa huduri wanaofanana na utafutaji wako.',
       localEndpoint: {
         title: 'Mwisho wa eneo la ndani / wa desturi',
-        description: 'Tumia OpenAmer kwenye mwisho wowote unaopatana na OpenAI (Zyphra, vLLM, llama.cpp, Ollama, nk).',
+        description: 'Tumia OpenAmer kwenye mwisho wowote unaopatana na OpenAI (Zyphra, vLLM, llama.cpp, Ollama, nk).'
       },
-      loading: 'Inashughulikia watoa huduri...',
+      loading: 'Inashughulikia watoa huduri...'
     },
     sessions: {
       loading: 'Inashughulikia vipindi vya kumbukumbu…',
       archivedTitle: 'Vipindi vya kumbukummu',
-      archivedIntro: 'Mĩario ĩrĩa ĩigĩtwo nĩ ĩhithagwo mũhari-inĩ wa rũhonge no ndũmĩrĩri ciayo ciothe igatiga irĩ ho. Nyita Ctrl/⌘ ũgĩkĩhata mũario mũhari-inĩ wa rũhonge nĩguo ũũige.',
+      archivedIntro:
+        'Mĩario ĩrĩa ĩigĩtwo nĩ ĩhithagwo mũhari-inĩ wa rũhonge no ndũmĩrĩri ciayo ciothe igatiga irĩ ho. Nyita Ctrl/⌘ ũgĩkĩhata mũario mũhari-inĩ wa rũhonge nĩguo ũũige.',
       emptyArchivedTitle: 'Hakuna kitu kilichohifadhiwa',
       emptyArchivedDesc: 'Ficha kituo cha kumbukummu ili kukiweka hapa.',
       unarchive: 'Fungua kituo cha kumbukummu',
@@ -853,12 +892,14 @@ export const ki = defineLocale({
       restored: 'Imerudishwa',
       deleteConfirm: title => `Tharia "${title}" nginya tene? Ũndũ ũyũ ndũngĩhũndũrwo.`,
       autoArchiveTitle: 'Kuficha vitu visivyofanyiwa kazi kiotomatiki',
-      autoArchiveDesc: "Kuficha vitu ambavyo huvifanyi kwa muda mrefu. Vitambulisho havifichiwi, na hakuna kitu kinachofutwa — vitu vilivyohifadhiwa vinahamia hapa tu.",
+      autoArchiveDesc:
+        'Kuficha vitu ambavyo huvifanyi kwa muda mrefu. Vitambulisho havifichiwi, na hakuna kitu kinachofutwa — vitu vilivyohifadhiwa vinahamia hapa tu.',
       autoArchiveDaysLabel: 'Baada ya',
       autoArchiveDaysUnit: 'siku za kutokuwa na shughuli',
       autoArchiveFailed: 'Haiwezi kusasisha kuficha kiotomatiki',
       defaultDirTitle: 'Njia ya mradi ya default',
-      defaultDirDesc: 'Vipindi vipya huanza katika folda hii isipokuwa ukichagua nyingine. Acha isiwe imewekwa ili utumie folda yako ya nyumbani.',
+      defaultDirDesc:
+        'Vipindi vipya huanza katika folda hii isipokuwa ukichagua nyingine. Acha isiwe imewekwa ili utumie folda yako ya nyumbani.',
       defaultDirUpdated: 'Njia ya mradi ya default imesasishwa — anza kituo kipya (Ctrl/⌘+N) ili ianze kufanya kazi',
       defaultsTo: label => `Ĩhũthagĩra ${label} angĩkorwo gũtirĩ ũrĩa ũthuurĩte.`,
       change: 'Badilisha',
@@ -869,7 +910,7 @@ export const ki = defineLocale({
       unarchiveFailed: 'Kufungua kituo cha kumbukummu kilishindwa',
       deleteFailed: 'Futa kilishindwa',
       updateDirFailed: 'Haiwezi kusasisha njia ya default',
-      clearDirFailed: 'Haiwezi fua njia ya default',
+      clearDirFailed: 'Haiwezi fua njia ya default'
     },
     toolsets: {
       loadingConfig: 'Inashughulikia usanidi',
@@ -900,7 +941,8 @@ export const ki = defineLocale({
       openamerAuthDoneMessage: 'Ma backend ya subscription yakho manje ayirile.',
       openamerAuthFailed: 'OpenAmer Portal ukuthyolwa akakapheli',
       noApiKeyRequired: 'Aka API key ayadingeki.',
-      postSetupHint: step => `Mũtambo ũyũ wa thutha nĩ ũbataraga gwĩkĩrwo rĩmwe (${step}). Ũrutaga wĩra kompiuta-inĩ ĩno — no ũoe ndagĩka nini.`,
+      postSetupHint: step =>
+        `Mũtambo ũyũ wa thutha nĩ ũbataraga gwĩkĩrwo rĩmwe (${step}). Ũrutaga wĩra kompiuta-inĩ ĩno — no ũoe ndagĩka nini.`,
       postSetupInstalledHint: 'Isetshiwe. Kuvhela setup kuphela uma chinthu chikaphele.',
       postSetupRun: 'Vuka setup',
       postSetupRerun: 'Vuka setup upenyu',
@@ -919,7 +961,8 @@ export const ki = defineLocale({
       webUseForExtract: 'Rukuse kukwirha',
       webUsedForSearch: 'Ibhodhi yophefumlo',
       webUsedForExtract: 'Ibhodhi yokuwirha',
-      webCapabilitySelectedMessage: (provider, capability) => `${provider} nĩyo ĩrũgamĩrĩra ${capability} ya mũtaratara wa thĩ yothe rĩu.`,
+      webCapabilitySelectedMessage: (provider, capability) =>
+        `${provider} nĩyo ĩrũgamĩrĩra ${capability} ya mũtaratara wa thĩ yothe rĩu.`,
       failedSelectCapability: provider => `Nĩkũremwo gũtũma ${provider}`,
       loadingModels: 'Kudlulwa kwesakhiwo…',
       modelSectionTitle: 'Isakhiwo',
@@ -939,11 +982,12 @@ export const ki = defineLocale({
         unavailable: 'Akutha',
         inUse: 'Ata chaka',
         selectedTitle: 'Ngome yathenjwe',
-        selectedMessage: backend => `Maathani ma kĩheo kĩa maathani nĩmarũgamio na ${backend} rĩu. Ũguo nĩ thaa cia wĩra njerũ.`,
+        selectedMessage: backend =>
+          `Maathani ma kĩheo kĩa maathani nĩmarũgamio na ${backend} rĩu. Ũguo nĩ thaa cia wĩra njerũ.`,
         failedSelect: backend => `Nĩkũremwo gũthuura ${backend}`,
-        needsSetupHint: 'Wakwaga ngome yoo — mabizari anoshega kwa kugwiraasa kusimbisana.',
-      },
-    },
+        needsSetupHint: 'Wakwaga ngome yoo — mabizari anoshega kwa kugwiraasa kusimbisana.'
+      }
+    }
   },
   skills: {
     tabSkills: 'Mabugoro',
@@ -963,7 +1007,7 @@ export const ki = defineLocale({
     noDescription: 'Hakuna mavoti.',
     configured: 'Ata vavhenyithwa',
     needsKeys: 'Inahitaji indhiyo',
-    visionModelHint: 'Ukuva ũri kuwina mwaka wa mawunji wakwiyo — mawaka ombi ari kuva kuuru, ee n\'inyi.',
+    visionModelHint: "Ukuva ũri kuwina mwaka wa mawunji wakwiyo — mawaka ombi ari kuva kuuru, ee n'inyi.",
     visionModelLink: 'Chagua mawaka ombi ku Mepashe → Mawaka',
     toolsetsEnabled: (enabled, total) => `Magurubu ma indo cia wĩra ${enabled}/${total} nĩmekĩrĩtwo`,
     configureToolset: label => `Thondeka ${label}`,
@@ -983,13 +1027,14 @@ export const ki = defineLocale({
     enableAll: 'Wururu ondo',
     disableAll: 'Arawuru ondo',
     disableUnused: 'Arawuru amakaya',
-    bulkUpdated: count => `Nĩgũcookereriwo ${count} ${count === 1 ? 'item' : 'items'} nĩ ũndũ wa cihinda njerũ cia wĩra.`,
+    bulkUpdated: count =>
+      `Nĩgũcookereriwo ${count} ${count === 1 ? 'item' : 'items'} nĩ ũndũ wa cihinda njerũ cia wĩra.`,
     bulkNoChange: 'Chilichini hakuna kuchinja.',
     usageCount: count => `nĩĩhũthĩrĩtwo ${count}×`,
     provenance: {
       agent: 'Wakakira',
       bundled: 'Ndani',
-      hub: 'Ya kukos',
+      hub: 'Ya kukos'
     },
     emptyNoneFound: noun => `Gũtirĩ ${noun} yonetwo`,
     emptyNothingMatches: query => `Gũtirĩ gĩkũigana na “${query}”.`,
@@ -1027,7 +1072,7 @@ export const ki = defineLocale({
       trust: {
         builtin: 'Ndani',
         trusted: 'Kĩtĩ',
-        community: 'Dịka',
+        community: 'Dịka'
       },
       verdictSafe: 'Ũgitĩri',
       verdictCaution: 'Ũmenyithia',
@@ -1045,13 +1090,14 @@ export const ki = defineLocale({
       loadFailed: 'Kĩũngũyũ kĩa ũũgĩ nĩkĩhĩtĩkĩte gũcokio',
       previewFailed: 'Kũrora mbere ũũgĩ nĩkũhĩtĩkĩte',
       scanFailed: 'Kũcũũria ũgitĩri nĩkũhĩtĩkĩte',
-      searchFailed: 'Kũcaria kĩũngũyũ nĩkũhĩtĩkĩte',
+      searchFailed: 'Kũcaria kĩũngũyũ nĩkũhĩtĩkĩte'
     },
     tabPlugins: 'Plugin',
     searchPlugins: 'Rũta plugins...',
     pluginsCount: n => `${n} plugini`,
     pluginsEmptyTitle: 'Hatirĩ plugin o na imwe yaoneka',
-    pluginsEmptyDesc: 'Hũra imwe kuuma kũrĩ Git repository hĩndĩ ĩno — plugin cia agent ndĩrĩ hinya nginya rĩrĩ hũthĩrĩrwo.',
+    pluginsEmptyDesc:
+      'Hũra imwe kuuma kũrĩ Git repository hĩndĩ ĩno — plugin cia agent ndĩrĩ hinya nginya rĩrĩ hũthĩrĩrwo.',
     pluginsNoMatch: 'Hatirĩ plugin o na imwe ĩhotanĩte na rũta rũu',
     pluginsLoadFailed: 'Ndĩhotikaga kũrehe plugin',
     pluginsInstall: 'Kũĩkĩra',
@@ -1065,9 +1111,10 @@ export const ki = defineLocale({
     pluginsSearchFailed: 'Rũta rwa GitHub nĩ kũneneire',
     pluginsDiscoverAction: query => `Rũta GitHub nĩ ĩrĩ "${query}"`,
     pluginsDiscoverResults: (n, query) => `Repositori ${n} irĩ na kĩmenyithia openamer-plugin cia "${query}"`,
-    pluginsDiscoverEmpty: query => `Hatirĩ kĩndũ GitHub kĩrĩ "${query}" — rũta rũu rũoneaga repositories hotĩte topic ya openamer-plugin, na rũta rwa GitHub rũtarĩ authentication nĩ rũrĩmĩtwo. Hũra owner/repo ĩrĩa ĩganu nĩ kũrĩ igũrũ.`,
+    pluginsDiscoverEmpty: query =>
+      `Hatirĩ kĩndũ GitHub kĩrĩ "${query}" — rũta rũu rũoneaga repositories hotĩte topic ya openamer-plugin, na rũta rwa GitHub rũtarĩ authentication nĩ rũrĩmĩtwo. Hũra owner/repo ĩrĩa ĩganu nĩ kũrĩ igũrũ.`,
     pluginsStatusInactive: 'ndĩrĩ hinya',
-    pluginsToggleFailed: 'Ndĩhotikaga gũciana kĩrĩra kĩa plugin',
+    pluginsToggleFailed: 'Ndĩhotikaga gũciana kĩrĩra kĩa plugin'
   },
   starmap: {
     title: 'Grafu ya Mũrũũgĩ',
@@ -1084,7 +1131,8 @@ export const ki = defineLocale({
     emptyTitle: 'Gũtirĩ kĩndũ kĩmanyĩtĩo',
     emptyDesc: 'O ta ũrĩa OpenAmer yaka ũũgĩ na mũrũũgĩ wa wĩra waku, nĩhonekaga gũku.',
     share: 'Gaya mapa',
-    shareHint: 'Kopĩra koodĩ nĩ guo ũgaye mapa ĩno, kana ũĩkĩre ĩmwe nĩ guo ũcokie. Ĩrĩ na mũbango tũrĩ, ti mũrũũgĩ waku kana maandĩko ma ũũgĩ.',
+    shareHint:
+      'Kopĩra koodĩ nĩ guo ũgaye mapa ĩno, kana ũĩkĩre ĩmwe nĩ guo ũcokie. Ĩrĩ na mũbango tũrĩ, ti mũrũũgĩ waku kana maandĩko ma ũũgĩ.',
     shareTitle: 'Ĩkĩra / Ĩrũsĩa mapa',
     sharePlaceholder: 'Ĩkĩra koodĩ ya mapa…',
     copy: 'Kopĩra koodĩ ya mapa',
@@ -1094,7 +1142,7 @@ export const ki = defineLocale({
     importEmpty: 'Ĩkĩra koodĩ ya mapa nĩ guo ũcokie.',
     importSuccess: nodes => `Mabu ĩrĩ na ${nodes} ${nodes === 1 ? 'node' : 'nodes'} nĩyĩrĩkĩtio.`,
     importedBadge: 'mapa ĩrĩkĩtĩo',
-    resetToMine: 'Coka kũrĩ mapa yakwa',
+    resetToMine: 'Coka kũrĩ mapa yakwa'
   },
   agents: {
     close: 'Funga agenti',
@@ -1117,14 +1165,14 @@ export const ki = defineLocale({
     toolsCount: count => `Indo cia wĩra ${count}`,
     filesCount: count => `Mafaili ${count}`,
     updatedAgo: age => `Gĩcookereriirio ${age}`,
-    ageNow: 'N\'oge a',
+    ageNow: "N'oge a",
     ageSeconds: seconds => `Sekondi ${seconds} mbere`,
     ageMinutes: minutes => `Ndagĩka ${minutes} mbere`,
     ageHours: hours => `Mathaa ${hours} mbere`,
     ageDays: days => `Matukũ ${days} mbere`,
     durationSeconds: seconds => `Sekondi ${seconds}`,
     durationMinutes: (minutes, seconds) => `Ndagĩka ${minutes} sekondi ${seconds}`,
-    tokens: value => `Itokeni ${value}`,
+    tokens: value => `Itokeni ${value}`
   },
   commandCenter: {
     close: 'Vala agwa etiti',
@@ -1154,7 +1202,7 @@ export const ki = defineLocale({
       generatedTag: 'Imetengenezwa',
       adoptFailed: 'Haikuweza kupitisha mnyama huyo.',
       toggleFailed: 'Haikuweza kugeuza mnyama.',
-      noneAvailable: 'Hakuna wanyama inapatikana — chagua moja hapa chini ili kuiweka.',
+      noneAvailable: 'Hakuna wanyama inapatikana — chagua moja hapa chini ili kuiweka.'
     },
     generatePet: {
       title: 'Tengeneze mnyama',
@@ -1183,7 +1231,7 @@ export const ki = defineLocale({
       referenceImageTooLarge: 'Picha reria kakwi. Tichako picha chitatu chikomo 16 MB.',
       referenceImageInvalid: 'Akakwi kusoma picha reria. Tichako PNG, JPG, WebP, kana GIF.',
       adopt: 'Rurura',
-      startOver: 'Panga tano',
+      startOver: 'Panga tano'
     },
     installTheme: {
       title: 'Buka themithi…',
@@ -1195,7 +1243,7 @@ export const ki = defineLocale({
       install: 'Buka',
       installing: 'Bukira...',
       installed: 'Irupi',
-      installs: count => `Maikio ${count}`,
+      installs: count => `Maikio ${count}`
     },
     settingsFields: 'Izibato michi',
     mcpServers: 'MCP vaum',
@@ -1204,49 +1252,49 @@ export const ki = defineLocale({
       maintenance: 'Kubatwa',
       sessions: 'Vichwa',
       system: 'Usali',
-      usage: 'Riri',
+      usage: 'Riri'
     },
     sectionDescriptions: {
       maintenance: 'Kuv?thira kuchinja kuhiri ne data ya marima',
       sessions: 'Tafuta ne kudzi vichwa',
       system: 'Status, logs, ne ma?zo ya usali',
-      usage: 'Token, cost, ne m?ng? ya skill over time',
+      usage: 'Token, cost, ne m?ng? ya skill over time'
     },
     nav: {
       newChat: {
         title: 'Mpya va vichwa',
-        detail: 'Thira vichwa mpya',
+        detail: 'Thira vichwa mpya'
       },
       settings: {
         title: 'Izibato',
-        detail: 'G?q? OpenAmer desktop',
+        detail: 'G?q? OpenAmer desktop'
       },
       skills: {
         title: 'Nguvu',
-        detail: 'Ndevu, tools, ne MCP vaum',
+        detail: 'Ndevu, tools, ne MCP vaum'
       },
       messaging: {
         title: 'M?ng?lia',
-        detail: 'G?q? Telegram, Slack, Discord, ne akūme',
+        detail: 'G?q? Telegram, Slack, Discord, ne akūme'
       },
       artifacts: {
         title: 'Ithukuthu',
-        detail: 'Buka Iziphuphu Zikorowethwa',
-      },
+        detail: 'Buka Iziphuphu Zikorowethwa'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'Ipeli Yesesheni',
-        detail: 'Fihla, Xisa, kwaye Themba Seshonis',
+        detail: 'Fihla, Xisa, kwaye Themba Seshonis'
       },
       system: {
         title: 'Ipeli Lesisitemu',
-        detail: 'Status Yegethani, Imilo, Mishaithishe/update',
+        detail: 'Status Yegethani, Imilo, Mishaithishe/update'
       },
       usage: {
         title: 'Ipeli Yokusetyenziswa',
-        detail: 'Token, Inzuzo, kwaye Isenzo Seskil',
-      },
+        detail: 'Token, Inzuzo, kwaye Isenzo Seskil'
+      }
     },
     providerNavigate: 'Hambisa',
     providerSessions: 'Seshoni',
@@ -1334,8 +1382,8 @@ export const ki = defineLocale({
       actionStarted: name => `${name} nĩyambĩrĩria — gũrũmĩrĩra maandĩko...`,
       actionFailed: name => `${name} ndĩambĩrĩirie`,
       running: 'Ira...',
-      viewLog: 'Log ya mate',
-    },
+      viewLog: 'Log ya mate'
+    }
   },
   messaging: {
     search: 'Sukuza messaging...',
@@ -1350,7 +1398,7 @@ export const ki = defineLocale({
       not_configured: 'Kubatsira',
       pending_restart: 'Chakubalwa muhuchu',
       retrying: 'Reripi',
-      startup_failed: 'Kuyuvutirika pambozima',
+      startup_failed: 'Kuyuvutirika pambozima'
     },
     unknown: 'Ongorari',
     hintPendingRestart: 'Cheki kubalika kuchukua ibarua status kuti ibadilie.',
@@ -1389,127 +1437,126 @@ export const ki = defineLocale({
       TELEGRAM_BOT_TOKEN: {
         label: 'Token ya bot',
         help: 'Ĩka bot na @BotFather, nĩ ũndũ ũcio ũmĩkĩre token ĩrĩa ĩkũheaga.',
-        placeholder: 'Mĩkĩra token ya bot ya Telegram',
+        placeholder: 'Mĩkĩra token ya bot ya Telegram'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'IDs cĩhĩtĩkĩtĩ cia mũhũthĩri wa Telegram',
-        help: 'Nĩ mwĩhĩtĩkĩri. IDs cia nũmba ithũkĩte na koma kuuma @userinfobot. Ũtarĩ ũyũ, ũrĩa wothe no amũtũme bot yaku DM.',
+        help: 'Nĩ mwĩhĩtĩkĩri. IDs cia nũmba ithũkĩte na koma kuuma @userinfobot. Ũtarĩ ũyũ, ũrĩa wothe no amũtũme bot yaku DM.'
       },
       TELEGRAM_PROXY: {
         label: 'URL ya proxy',
-        help: 'Ĩhũthĩrũo gũkũa harĩ network iria Telegram ĩhingĩte.',
+        help: 'Ĩhũthĩrũo gũkũa harĩ network iria Telegram ĩhingĩte.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Token ya bot',
-        help: 'Ĩka application harĩ Discord Developer Portal, oĩcie bot, nĩ ũndũ ũcio ũmĩkĩre token yayo.',
+        help: 'Ĩka application harĩ Discord Developer Portal, oĩcie bot, nĩ ũndũ ũcio ũmĩkĩre token yayo.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'IDs cĩhĩtĩkĩtĩ cia mũhũthĩri wa Discord',
-        help: 'Nĩ mwĩhĩtĩkĩri. IDs cia mũhũthĩri wa Discord ithũkĩte na koma.',
+        help: 'Nĩ mwĩhĩtĩkĩri. IDs cia mũhũthĩri wa Discord ithũkĩte na koma.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Mũtindo wa gũcokia',
-        help: 'mbere, ciothe, kana kũima.',
+        help: 'mbere, ciothe, kana kũima.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Hĩtĩkĩa mũhũthĩri othe wa Discord',
-        help: 'Nĩ ya ũthĩniĩ rĩĩga. Rĩrĩa nĩ true, ũrĩa wothe no amũtũme bot DM hatarĩ allowlist.',
+        help: 'Nĩ ya ũthĩniĩ rĩĩga. Rĩrĩa nĩ true, ũrĩa wothe no amũtũme bot DM hatarĩ allowlist.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'ID ya channel ya mũciĩ',
-        help: 'Channel ĩrĩa bot ĩtũmaga mĩrũmu ya mbere (cron output, kũririkana).',
+        help: 'Channel ĩrĩa bot ĩtũmaga mĩrũmu ya mbere (cron output, kũririkana).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Ĩrĩtwa rĩa channel ya mũciĩ',
-        help: 'Ĩrĩtwa rĩa kuonania channel ya mũciĩ harĩ logs na status output.',
+        help: 'Ĩrĩtwa rĩa kuonania channel ya mũciĩ harĩ logs na status output.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Hĩtĩkĩa mũhũthĩri othe wa iMessage',
-        help: 'Rĩrĩa nĩ true, hĩndĩra allowlist ya BlueBubbles.',
+        help: 'Rĩrĩa nĩ true, hĩndĩra allowlist ya BlueBubbles.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Hĩtĩkĩa mũhũthĩri othe wa Mattermost',
+        label: 'Hĩtĩkĩa mũhũthĩri othe wa Mattermost'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Channel ya mũciĩ',
+        label: 'Channel ya mũciĩ'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Hĩtĩkĩa mũhũthĩri othe wa QQ',
+        label: 'Hĩtĩkĩa mũhũthĩri othe wa QQ'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'Channel ya mũciĩ ya QQ',
-        help: 'Channel kana group ya mũthũngũrũrũ ya ũtũmĩ wa cron.',
+        help: 'Channel kana group ya mũthũngũrũrũ ya ũtũmĩ wa cron.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'Ĩrĩtwa rĩa channel ya mũciĩ ya QQ',
+        label: 'Ĩrĩtwa rĩa channel ya mũciĩ ya QQ'
       },
       SLACK_BOT_TOKEN: {
         label: 'Token ya bot ya Slack',
         help: 'Hũthĩra token ya bot kuuma OAuth & Permissions thutha wa kũĩkĩra app yaku ya Slack.',
-        placeholder: 'Mĩkĩra token ya bot ya Slack',
+        placeholder: 'Mĩkĩra token ya bot ya Slack'
       },
       SLACK_APP_TOKEN: {
         label: 'Token ya app ya Slack',
         help: 'Hũthĩra token ya app ĩrĩa ĩhĩtĩkĩtĩo nĩ Socket Mode.',
-        placeholder: 'Mĩkĩra token ya app ya Slack',
+        placeholder: 'Mĩkĩra token ya app ya Slack'
       },
       SLACK_ALLOWED_USERS: {
         label: 'IDs cĩhĩtĩkĩtĩ cia mũhũthĩri wa Slack',
-        help: 'Nĩ mwĩhĩtĩkĩri. IDs cia mũhũthĩri wa Slack ithũkĩte na koma.',
+        help: 'Nĩ mwĩhĩtĩkĩri. IDs cia mũhũthĩri wa Slack ithũkĩte na koma.'
       },
       MATTERMOST_URL: {
         label: 'URL ya server',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Token ya bot',
+        label: 'Token ya bot'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'Okweseritwa wa user IDs',
-        help: 'Ithinji. IDs ya user ya Mattermost inweke kowininja.',
+        help: 'Ithinji. IDs ya user ya Mattermost inweke kowininja.'
       },
       MATRIX_HOMESERVER: {
         label: 'URL ya homeserver',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Token ya kunyirira',
+        label: 'Token ya kunyirira'
       },
       MATRIX_USER_ID: {
         label: 'ID ya bot user',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'Vunyarĩ Matrix user IDs',
-        help: 'Sikirĩ. IDs ya user ya comma-separated in @user:server format.',
+        help: 'Sikirĩ. IDs ya user ya comma-separated in @user:server format.'
       },
       SIGNAL_HTTP_URL: {
         label: 'URL ya Signal bridge',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'URL ya bridge REST ya signal-cli iri.',
+        help: 'URL ya bridge REST ya signal-cli iri.'
       },
       SIGNAL_ACCOUNT: {
         label: 'Nambari ya foni',
-        help: 'Nambari yakarĩria na bridge ya signal-cli yako.',
+        help: 'Nambari yakarĩria na bridge ya signal-cli yako.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Vunyarĩ Signal users',
-        help: 'Sikirĩ. Identifiers ya Signal ya comma-separated.',
+        help: 'Sikirĩ. Identifiers ya Signal ya comma-separated.'
       },
       WHATSAPP_ENABLED: {
         label: 'Ruhisa WhatsApp bridge',
-        help: 'Rora ne toggle ya che. Nyoki kwandikwa uchaka kana uchi kra.',
+        help: 'Rora ne toggle ya che. Nyoki kwandikwa uchaka kana uchi kra.'
       },
       WHATSAPP_MODE: {
-        label: 'Hali ya bridge',
+        label: 'Hali ya bridge'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Vunyarĩ WhatsApp users',
-        help: 'Sikirĩ. Nambari za foni kana IDs za WhatsApp.',
-      },
+        help: 'Sikirĩ. Nambari za foni kana IDs za WhatsApp.'
+      }
     },
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   webhooks: {
     search: 'Tafuta webhooks...',
@@ -1519,7 +1566,8 @@ export const ki = defineLocale({
     hint: 'Subscription kuchage hot-reload puku receiver iri. Adakunye subscriptions kutengwa incoming events.',
     empty: 'Maka webhooks subscriptions mchanga.',
     disabledTitle: 'Webhook receiver adakunye',
-    disabledBody: 'Webhooks ndi platformi ya gateway yao. Ruhururaga kuwena kuti thiriki ma HTTP events achikabika; matulivu ya chat irwe chete mgonjwa subscription ichiari Telegram, Discord, Slack, kana nayo channel.',
+    disabledBody:
+      'Webhooks ndi platformi ya gateway yao. Ruhururaga kuwena kuti thiriki ma HTTP events achikabika; matulivu ya chat irwe chete mgonjwa subscription ichiari Telegram, Discord, Slack, kana nayo channel.',
     enable: 'Ruhurura webhooks',
     enabling: 'Ruhururwa...',
     enabled: (name: string) => `Ĩambĩrĩirio: "${name}"`,
@@ -1536,7 +1584,8 @@ export const ki = defineLocale({
     toggleFailed: (name: string) => `Nĩkũremwo gũcokia "${name}" na hĩndĩ`,
     newSubscription: 'Kwĩyandĩkĩra kũerũ',
     restarting: 'Kiungo kinaendelea...',
-    restartNeeded: 'Webhooks zimefunguliwa, lakini kiungo bado kinahitaji kuendelezwa kabla mpokeaji aweze kufanya kazi.',
+    restartNeeded:
+      'Webhooks zimefunguliwa, lakini kiungo bado kinahitaji kuendelezwa kabla mpokeaji aweze kufanya kazi.',
     restartGateway: 'Endeleza kiungo',
     restartingGateway: 'Inaendelea...',
     restartFailed: (detail: string) => `Nĩkũremwo gũcokia mũrango wĩra${detail}`,
@@ -1572,8 +1621,8 @@ export const ki = defineLocale({
       discord: 'Discord',
       slack: 'Slack',
       email: 'Barua pepe',
-      github_comment: 'Msimu wa GitHub',
-    },
+      github_comment: 'Msimu wa GitHub'
+    }
   },
   profiles: {
     close: 'Funga wasifu',
@@ -1651,7 +1700,7 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
     failedLoadSoul: 'Yakapokere kuyithira SOUL.md',
     failedSaveSoul: 'Yakapokere kusave SOUL.md',
     failedCreate: 'Yakapokere kundwa profile',
-    failedRename: 'Mageni kuchana kwa kumbukumbu',
+    failedRename: 'Mageni kuchana kwa kumbukumbu'
   },
   cron: {
     close: 'Mala cron',
@@ -1666,14 +1715,14 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
       paused: 'Anopedwa',
       disabled: 'Akatengeswi',
       error: 'Kikwazo',
-      completed: 'Kuhwima',
+      completed: 'Kuhwima'
     },
     deliveryLabels: {
       local: 'Iyi desktop',
       telegram: 'Telegram',
       discord: 'Discord',
       slack: 'Slack',
-      email: 'Irimi',
+      email: 'Irimi'
     },
     scheduleLabels: {
       daily: 'Tsoka',
@@ -1682,7 +1731,7 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
       monthly: 'Nja',
       hourly: 'Awa',
       'every-15-minutes': 'Kwa minitisi 15',
-      custom: 'Kighariri',
+      custom: 'Kighariri'
     },
     scheduleHints: {
       daily: 'Kwa ụtụtụ kwi awa 9:00 AM',
@@ -1691,7 +1740,7 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
       monthly: 'Nja nta wa kwi awa 9:00 AM',
       hourly: 'Kiri kwa awa',
       'every-15-minutes': 'Kwa minitisi 15',
-      custom: 'Cron syntax kana uto',
+      custom: 'Cron syntax kana uto'
     },
     days: {
       '0': 'Itot',
@@ -1701,7 +1750,7 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
       '4': 'Ndirĩ',
       '5': 'Murangari',
       '6': 'Kwi',
-      '7': 'Itot',
+      '7': 'Itot'
     },
     dayFallback: value => `mũthenya ${value}`,
     everyDayAt: time => `O mũthenya thaa ${time}`,
@@ -1711,7 +1760,8 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
     topOfHour: 'Kiri kwa awa',
     everyHourAt: minute => `O thaa :${minute}`,
     newCron: 'Mũtaratara mwerũ wa ihinda',
-    emptyDescNew: 'Panga ũria wa gũtwarithia ta ũrĩa mũtaratara wa ihinda wĩtigĩrĩire. OpenAmer nĩĩkũũtwarithia na ĩtũme macokio kũrĩa ũthuĩte.',
+    emptyDescNew:
+      'Panga ũria wa gũtwarithia ta ũrĩa mũtaratara wa ihinda wĩtigĩrĩire. OpenAmer nĩĩkũũtwarithia na ĩtũme macokio kũrĩa ũthuĩte.',
     emptyDescSearch: 'Geragia gũcaria na ciugo cia gũtambũrũka.',
     emptyTitleNew: 'Gũtirĩ mawĩra mapangĩtwo ihinda o na ũmwe',
     emptyTitleSearch: 'Gũtirĩ ikĩngʼana',
@@ -1747,7 +1797,8 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
     failedSave: 'Kũhiga wĩra wa ihinda nĩkũremete',
     editTitle: 'Thondeka wĩra wa ihinda',
     createTitle: 'Wĩra mwerũ wa cron',
-    editDesc: 'Update rũrũrũ, prompt, kana kũrĩkĩrĩria. Maũndũ marĩa mahindũkĩte makinyĩra wĩra ũrĩa ũreka kũambĩrĩria.',
+    editDesc:
+      'Update rũrũrũ, prompt, kana kũrĩkĩrĩria. Maũndũ marĩa mahindũkĩte makinyĩra wĩra ũrĩa ũreka kũambĩrĩria.',
     createDesc: 'Hũthĩra prompt nĩguo ĩrũgĩre wĩra weyene. Hũthĩra cron syntax kana ciugo ta "mĩinĩ 15 ĩrĩa ĩrĩkĩte".',
     nameLabel: 'Rĩĩtwa',
     namePlaceholder: 'Ũhoro wa rũcinĩ',
@@ -1770,7 +1821,7 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
     createAction: 'Ũmbe cron',
     tabs: {
       jobs: 'Mĩwĩra',
-      blueprints: 'Mĩcemanĩo',
+      blueprints: 'Mĩcemanĩo'
     },
     blueprints: {
       tab: 'Mĩcemanĩo',
@@ -1784,8 +1835,8 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
       loading: 'Kuyithirira mifumo...',
       failedLoad: 'Kudhirowa kuyithirira mifumo',
       emptyTitle: 'Hakuna mifumo iripo',
-      emptyDesc: 'Hakuna automation mifumo iripo kwa backend iyi.',
-    },
+      emptyDesc: 'Hakuna automation mifumo iripo kwa backend iyi.'
+    }
   },
   artifacts: {
     search: 'Tafuta zinyorisi...',
@@ -1819,14 +1870,14 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
     kindLink: 'linki',
     chat: 'Ũrathi',
     copyUrl: 'Kopia URL',
-    copyPath: 'Kope njia',
+    copyPath: 'Kope njia'
   },
   sidebar: {
     nav: {
       'new-session': 'Seshoni Mpya',
       skills: 'Ikweli',
       messaging: 'Sema',
-      artifacts: 'Mamwambu',
+      artifacts: 'Mamwambu'
     },
     searchAria: 'Ketaga seshoni',
     searchPlaceholder: 'Ketaga seshoni…',
@@ -1858,7 +1909,7 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
       namePlaceholder: 'ta Skunkworks',
       foldersLabel: 'Folda',
       ideaLabel: 'Ũhoro',
-      ideaPlaceholder: "Mũbango ũyũ nĩ ũhoro wa kĩ? (ũrekĩtwo kũrĩ IDEA.md)",
+      ideaPlaceholder: 'Mũbango ũyũ nĩ ũhoro wa kĩ? (ũrekĩtwo kũrĩ IDEA.md)',
       ideaGenerate: 'Thondeka ũhoro',
       ideaGenerating: 'Gũthondeka…',
       ideaShuffle: 'Cinca templati',
@@ -1878,8 +1929,10 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
       copyPath: 'Kopi rũrĩrĩ',
       removeFromSidebar: 'Hithirĩria kuuma kĩrĩra-mũhaka',
       createFailed: 'Ndĩhotikaga kũũmbĩra prọjekiti',
-      staleBackend: 'Update backend ya OpenAmer nĩguo ũũmbĩre prọjekiti — backend yaku nĩ ya tene gũkĩra app ĩno ya desktop (Settings → Updates → Backend).',
-      deleteConfirm: 'Ũndũ ũyũ nĩũhokaga prọjekiti yaigĩrĩirũo kuuma OpenAmer. Maandĩko, git repos, na worktrees ndĩhũthĩrũkaga.',
+      staleBackend:
+        'Update backend ya OpenAmer nĩguo ũũmbĩre prọjekiti — backend yaku nĩ ya tene gũkĩra app ĩno ya desktop (Settings → Updates → Backend).',
+      deleteConfirm:
+        'Ũndũ ũyũ nĩũhokaga prọjekiti yaigĩrĩirũo kuuma OpenAmer. Maandĩko, git repos, na worktrees ndĩhũthĩrũkaga.',
       startWork: 'Worktree njerũ',
       newWorktreeTitle: 'Worktree njerũ',
       newWorktreeDesc: 'Twa branch ya worktree ĩno rĩĩtwa.',
@@ -1900,13 +1953,15 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
       noBranches: 'Che mizani haikapati',
       removeWorktree: 'Thika worktree',
       removeWorktreeFailed: 'Haikwaga kuthika worktree (michanganyo isiijayo?)',
-      removeWorktreeConfirm: 'Thika ku git (iyichua folder worktree; ibara mizani ira), kana ikomeza ukome lane kwisidebar kwa kusanya worktree pa disk.',
-      removeWorktreeDirty: 'Worktree iyi iki na michanganyo isiijayo. Thika kuthika (ichuchura michanganyo), kana ikomeza ukome lane kikae na icheke worktree pa disk.',
+      removeWorktreeConfirm:
+        'Thika ku git (iyichua folder worktree; ibara mizani ira), kana ikomeza ukome lane kwisidebar kwa kusanya worktree pa disk.',
+      removeWorktreeDirty:
+        'Worktree iyi iki na michanganyo isiijayo. Thika kuthika (ichuchura michanganyo), kana ikomeza ukome lane kikae na icheke worktree pa disk.',
       forceRemove: 'Thika kuthika',
       enter: label => `Gũgũra ${label}`,
       reorder: label => `Gũkũrũria ${label}`,
       toggle: label => `Hindura ${label} mĩhĩtũku`,
-      back: 'Mitundu yose',
+      back: 'Mitundu yose'
     },
     newSessionIn: label => `Kĩhĩtũku kĩerũ thĩinĩ wa ${label}`,
     showMoreIn: (count, label) => `Onania ${count} ingĩ thĩinĩ wa ${label}`,
@@ -1944,15 +1999,15 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
       ageNow: 'sasa',
       ageDay: 'siku',
       ageHour: 'saa',
-      ageMin: 'dak',
+      ageMin: 'dak'
     },
     dateDivider: {
       today: 'Mapema ya leo',
       yesterday: 'E njoro',
       thisWeek: 'Mapema ya wikū',
       lastWeek: 'Wikū yaci',
-      thisMonth: 'Mapema ya mwezi',
-    },
+      thisMonth: 'Mapema ya mwezi'
+    }
   },
   composer: {
     message: 'Ujumbe',
@@ -1963,20 +2018,20 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
     newSessionPlaceholders: [
       'Tũrĩ kwaka kĩĩ?',
       'He OpenAmer ũtĩĩri',
-      "Ũrĩ na kĩĩ mũinĩ?",
+      'Ũrĩ na kĩĩ mũinĩ?',
       'Tavetia ũrĩa ũkwendaga',
       'Tũhĩndĩre maũndũ mage?',
       'Ũria kĩndũ kĩothe',
-      'Ambĩrĩria na mũbango',
+      'Ambĩrĩria na mũbango'
     ],
     followUpPlaceholders: [
       'Tũma ũhoro mũngĩ',
       'Ongerera ũhoro mũingĩ',
       'Thondeka ũũria',
-      "Kĩĩ kĩngĩ?",
+      'Kĩĩ kĩngĩ?',
       'Thiĩ mbere',
       'Thiĩ mbere mũno',
-      'Hĩndĩra kana ũthiĩ mbere',
+      'Hĩndĩra kana ũthiĩ mbere'
     ],
     startVoice: 'Anza mazungumano ya sauti',
     queueMessage: 'Panga ujumbe',
@@ -2012,7 +2067,7 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
       '/resume': 'cooka kũrĩ mũcemanio mũrĩa mbere',
       '/details': 'hĩndĩra mũtĩndo wa maandĩko',
       '/copy': 'kopa kĩĩ ũthuurĩte kana ũhoro wa mũteithia wa mũthia',
-      '/quit': 'uma openamer',
+      '/quit': 'uma openamer'
     },
     hotkeyDescs: {
       'composer.mention': 'referensia: mafaĩru, mafolda, urls, git',
@@ -2022,7 +2077,7 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
       'composer.sendQueued': 'tumia rũrutũ rũrũrũrũ rũrĩa rũrĩ kĩndũ',
       'keybinds.openPanel': 'nyamũ ciothe cia kĩhandũ kia keyboard',
       'composer.cancel': 'firagĩria · thuthuria',
-      'composer.history': 'garũra popover / historia',
+      'composer.history': 'garũra popover / historia'
     },
     attachUrlTitle: 'Ongega URL',
     attachUrlDesc: 'OpenAmer nĩĩkũruta rũrutũ rũu na ĩrũtũmie ta ũhoro wa rũrutũ rũrũ.',
@@ -2072,20 +2127,21 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
     snippets: {
       codeReview: {
         label: 'Kũrũngĩra code',
-        description: 'Thuthuria mĩnyamũ ya rĩu nĩ kũmenya kũrĩ na phuutu, mĩnyamũ ĩrĩa ĩtũmĩrĩirũo, na thithio itarĩho.',
-        text: 'Thuthuria ĩno nĩ kũmenya phuutu, mĩnyamũ ĩrĩa ĩtũmĩrĩirũo, na thithio itarĩho.',
+        description:
+          'Thuthuria mĩnyamũ ya rĩu nĩ kũmenya kũrĩ na phuutu, mĩnyamũ ĩrĩa ĩtũmĩrĩirũo, na thithio itarĩho.',
+        text: 'Thuthuria ĩno nĩ kũmenya phuutu, mĩnyamũ ĩrĩa ĩtũmĩrĩirũo, na thithio itarĩho.'
       },
       implementationPlan: {
         label: 'Mũbango wa kũhũthĩra',
         description: 'Andĩka mũbango mbere ya kũhũthĩra code nĩguo mĩnyamũ ĩtũũre ĩrĩ na kĩndũ kĩmwe.',
-        text: 'Andĩka mũbango mũkũrũ mbere ya kũhũthĩra code.',
+        text: 'Andĩka mũbango mũkũrũ mbere ya kũhũthĩra code.'
       },
       explainThis: {
         label: 'Taonania ĩno',
         description: 'Taonania ũrĩa code ĩno ĩrĩkũrũka na onania maandĩko ma kũrĩ.',
-        text: 'Taonania ũrĩa ĩno ĩrĩkũrũka na onania maandĩko ma kũrĩ.',
-      },
-    },
+        text: 'Taonania ũrĩa ĩno ĩrĩkũrũka na onania maandĩko ma kũrĩ.'
+      }
+    }
   },
   statusStack: {
     agents: 'Wakili',
@@ -2138,8 +2194,8 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
       branchOffFrom: base => `Rũrutũ rũrũ rũtheru kuuma ${base}`,
       switchTo: branch => `Garũra kũrĩa ${branch}`,
       switchFailed: branch => `Ndĩhotire kũgarũra kũrĩa ${branch}`,
-      worktrees: 'Mĩtĩ ya wĩra',
-    },
+      worktrees: 'Mĩtĩ ya wĩra'
+    }
   },
   updates: {
     stages: {
@@ -2154,7 +2210,7 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
       done: 'Kũambahũra nĩ kũrĩkĩtie',
       manual: 'Ambahũra kuuma terminal yaku',
       guiSkew: 'Ambahũra app ya desktop',
-      error: 'Kũambahũra kũhagarĩtie',
+      error: 'Kũambahũra kũhagarĩtie'
     },
     checking: 'Kũcaria ambahũra…',
     checkFailedTitle: 'Ndingĩhota kũrora ambahũra',
@@ -2174,15 +2230,19 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
     maybeLater: 'Hĩndĩ ĩngĩ',
     moreChanges: count => `+ ${count} maũndũ mangĩ maũhũreire ${count === 1 ? '' : 's'} nĩmarĩ hamwe.`,
     manualTitle: 'Hũgũra kuuma terminal yaku',
-    manualBody: 'Wahĩkire OpenAmer kuuma mũtaratara wa command, nĩ ũndũ ũcio updates nĩcookaga harĩa. Haka ĩno terminal yaku:',
+    manualBody:
+      'Wahĩkire OpenAmer kuuma mũtaratara wa command, nĩ ũndũ ũcio updates nĩcookaga harĩa. Haka ĩno terminal yaku:',
     manualPickedUp: 'OpenAmer nĩgũtora version njerũ rĩrĩa ũgatumbũra rĩngĩ.',
     guiSkewTitle: 'Hũgũra desktop app',
-    guiSkewBody: 'Backend yahũgũrĩtwo, no package ĩno ya desktop app ndĩahindũkire. Hũgũra kana hĩka rĩngĩ OpenAmer desktop app (AppImage / .deb / .rpm yaku) nĩguo ĩhũũrane.',
+    guiSkewBody:
+      'Backend yahũgũrĩtwo, no package ĩno ya desktop app ndĩahindũkire. Hũgũra kana hĩka rĩngĩ OpenAmer desktop app (AppImage / .deb / .rpm yaku) nĩguo ĩhũũrane.',
     copy: 'Kopia',
     copied: 'Nĩkopia',
     done: 'Hĩndĩ',
-    applyingBody: 'Mũhũgũri wa OpenAmer nĩatwara ihinda rĩake mwena wa window yake na acooke ahũre OpenAmer nĩ we mwene rĩrĩa arĩkĩrĩria. Ndũkacooke ũhũre OpenAmer wee rĩrĩa ĩrĩ hũgũra.',
-    applyingBodyBackend: 'Backend ya kũraya ĩrĩ hũthĩra hũgũra na nĩgũcooka ĩthĩnĩkwo. OpenAmer nĩgũcooka ĩhũũranĩre nĩ yo rĩrĩa ĩgarũka.',
+    applyingBody:
+      'Mũhũgũri wa OpenAmer nĩatwara ihinda rĩake mwena wa window yake na acooke ahũre OpenAmer nĩ we mwene rĩrĩa arĩkĩrĩria. Ndũkacooke ũhũre OpenAmer wee rĩrĩa ĩrĩ hũgũra.',
+    applyingBodyBackend:
+      'Backend ya kũraya ĩrĩ hũthĩra hũgũra na nĩgũcooka ĩthĩnĩkwo. OpenAmer nĩgũcooka ĩhũũranĩre nĩ yo rĩrĩa ĩgarũka.',
     applyingClose: 'Window ĩno nĩgũhinga rĩrĩa hũgũra ĩgĩthii, ĩrĩa ĩrĩkĩrĩria OpenAmer nĩgũcooka ĩhũrũke nĩ yo.',
     errorTitle: 'Hũgũra ndĩathirire',
     errorBody: 'Ndũkĩeha — gũtirĩ kĩndũ kĩahũthĩkire. Nũngĩgeria rĩngĩ rĩu.',
@@ -2193,12 +2253,13 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
       restarting: 'Backend ĩrĩ gũcooka ĩthĩnĩkwo nĩguo ĩhĩke hũgũra…',
       notAvailable: 'Hũgũra ndĩrĩ ho kũrĩ backend ĩno.',
       failed: 'Hũgũra ya backend ndĩahotire.',
-      noReturn: 'Backend ndĩacookire online. Hũgũra nĩ ta ndĩathirire — cũgũria backend host.',
+      noReturn: 'Backend ndĩacookire online. Hũgũra nĩ ta ndĩathirire — cũgũria backend host.'
     },
     appErrors: {
-      updateLocked: 'Hũgũra ĩtigĩtĩtwo: window ĩngĩ ya OpenAmer kana terminal ĩrĩ thĩinĩ ya openamer nĩĩrĩkĩrĩria install ĩno. Hinga ĩyo na ũgerie rĩngĩ.',
-      updateFailed: 'Hũgũra ndĩathirire. Ndũkĩeha — gũtirĩ kĩndũ kĩahũthĩkire. Nũngĩgeria rĩngĩ rĩu.',
-    },
+      updateLocked:
+        'Hũgũra ĩtigĩtĩtwo: window ĩngĩ ya OpenAmer kana terminal ĩrĩ thĩinĩ ya openamer nĩĩrĩkĩrĩria install ĩno. Hinga ĩyo na ũgerie rĩngĩ.',
+      updateFailed: 'Hũgũra ndĩathirire. Ndũkĩeha — gũtirĩ kĩndũ kĩahũthĩkire. Nũngĩgeria rĩngĩ rĩu.'
+    }
   },
   install: {
     stageStates: {
@@ -2206,10 +2267,11 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
       running: 'Ĩrĩ gũhĩkwo',
       succeeded: 'Hĩndĩ',
       skipped: 'Nĩtigĩtĩtwo',
-      failed: 'Ndĩahotire',
+      failed: 'Ndĩahotire'
     },
     oneTimeTitle: 'OpenAmer nĩĩhĩtĩrĩria gũhĩkwo rĩmwe',
-    unsupportedDesc: platform => `Kũhaka kũrĩa kwĩrĩte kũambĩrĩria nĩ gũtiĩrĩ ${platform} rĩu. Kura Terminal na ũkenerere rĩrĩ, thutha ũcio ũkure app ĩno rĩngĩ. Kũrũgama kũrĩa gũtũũraga gũtikaarĩ na kĩndũ ũyũ.`,
+    unsupportedDesc: platform =>
+      `Kũhaka kũrĩa kwĩrĩte kũambĩrĩria nĩ gũtiĩrĩ ${platform} rĩu. Kura Terminal na ũkenerere rĩrĩ, thutha ũcio ũkure app ĩno rĩngĩ. Kũrũgama kũrĩa gũtũũraga gũtikaarĩ na kĩndũ ũyũ.`,
     installCommand: 'Command ya gũhĩka',
     copyCommand: 'Kopia command',
     viewDocs: 'Ona docs cia gũhĩka',
@@ -2219,7 +2281,8 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
     setupChoiceDesc: 'Hũũranya app ĩno na gateway ya OpenAmer ũtũmaga, kana hĩka OpenAmer haha komputa-inĩ ĩno.',
     connectExistingTitle: 'Hũũranya na OpenAmer ĩrĩ ho',
     connectExistingShort: 'Hũũranya ĩrĩ ho',
-    connectExistingDesc: 'Tũma backend ya kũraya na token ya session kana sign-in ya browser. Gũtirĩ hĩka ya haha nĩgũtambĩra.',
+    connectExistingDesc:
+      'Tũma backend ya kũraya na token ya session kana sign-in ya browser. Gũtirĩ hĩka ya haha nĩgũtambĩra.',
     installLocalTitle: 'Hĩka OpenAmer haha',
     installLocalDesc: 'Download OpenAmer, thondeka Python environment yayo, na tũma backend komputa-inĩ ĩno.',
     localStartUnavailable: 'Kusambaza kwa kwera kwakwi kwa kwambukira. Hamba OpenAmer Desktop kwa mbiri kisha ujirage.',
@@ -2251,8 +2314,10 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
     failedTitle: 'Inish kwa kuuraya',
     settingUpTitle: 'Iniza OpenAmer Agent',
     finishingTitle: 'Rara',
-    failedDesc: 'Hatua moja ya kusakinisha imeshindwa. Kwenye Windows, hii inaweza kutokea ikiwa mfano mwingine wa OpenAmer CLI au wa kidesktopi unaoendeshwa. Acha mifano zote za OpenAmer zinazoendeshwa, kisha jaribu tena. Angalia maelezo hapa chini au kumbukumbu ya kidesktopi kwa rekodi kamili.',
-    activeDesc: 'Kili ni usanidi wa mara moja. Kisakinishaji cha OpenAmer kinapakua vitegemezi na kuandaa mashine yako. Mifumo inayofuata ya kufunguliwa zita hatua hii.',
+    failedDesc:
+      'Hatua moja ya kusakinisha imeshindwa. Kwenye Windows, hii inaweza kutokea ikiwa mfano mwingine wa OpenAmer CLI au wa kidesktopi unaoendeshwa. Acha mifano zote za OpenAmer zinazoendeshwa, kisha jaribu tena. Angalia maelezo hapa chini au kumbukumbu ya kidesktopi kwa rekodi kamili.',
+    activeDesc:
+      'Kili ni usanidi wa mara moja. Kisakinishaji cha OpenAmer kinapakua vitegemezi na kuandaa mashine yako. Mifumo inayofuata ya kufunguliwa zita hatua hii.',
     progress: (completed, total) => `${completed} kati ya hatua ${total} zimekamilika`,
     currentStage: stage => ` -- sasa: ${stage}`,
     fetchingManifest: 'Inapata manifesto ya kisakinishaji...',
@@ -2266,10 +2331,10 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
     transcriptSaved: 'Mwandĩko wothe wĩkĩtio kũrĩ',
     copiedOutput: 'Nĩkũcopiitio!',
     copyOutput: 'Copia gĩthĩkĩro',
-    reloadRetry: 'Hĩndũra na ũgerage rĩngĩ',
+    reloadRetry: 'Hĩndũra na ũgerage rĩngĩ'
   },
   onboarding: {
-    headerTitle: "Tũgũkũthondeka na OpenAmer Agent",
+    headerTitle: 'Tũgũkũthondeka na OpenAmer Agent',
     headerDesc: 'Ũnganĩrie mũheani wa modeli nĩguo ũambĩre gũchat. Mĩgwate mĩingĩ ĩhũthagĩra kũmbũra ĩmwe.',
     preparingInstall: 'OpenAmer nĩrĩgũthia gwĩkĩra. Ũyũ ũhũthagĩra mbere ya mũnũo ũmwe rĩrĩa rĩambĩrĩria.',
     starting: 'Nĩgũambĩrĩria OpenAmer…',
@@ -2277,7 +2342,7 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
     collapse: 'Hinga',
     otherProviders: 'Aheani angĩ',
     haveApiKey: 'Nĩ ndĩ na kĩhiũrio kĩa API',
-    chooseLater: "Nĩ ngathura mũheani thutha",
+    chooseLater: 'Nĩ ngathura mũheani thutha',
     recommended: 'Ĩrũmĩrĩrio',
     connected: 'Kĩnyitĩtio',
     featuredPitch: 'Mũbango ũmwe, modeli 300+ cia mbere — njĩra ĩrũmĩrĩrio ya kũhũthĩra OpenAmer',
@@ -2286,28 +2351,30 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
     apiKeyOptions: {
       fireworks: {
         short: 'API ya modeli thĩĩ',
-        description: 'Kĩhũthĩro kĩa thĩĩ kĩa modeli irĩ kũ Fireworks AI.',
+        description: 'Kĩhũthĩro kĩa thĩĩ kĩa modeli irĩ kũ Fireworks AI.'
       },
       openrouter: {
         short: 'Kĩhiũrio kĩmwe, modeli nyingĩ',
-        description: 'Ĩgũtũra mamodheli magana-inĩ ma igana thĩinĩ wa rũthiomi rũmwe. Nĩ kĩega kũruta gũtũma ndagĩtũra cia mbere.',
+        description:
+          'Ĩgũtũra mamodheli magana-inĩ ma igana thĩinĩ wa rũthiomi rũmwe. Nĩ kĩega kũruta gũtũma ndagĩtũra cia mbere.'
       },
       openai: {
         short: 'Mamodheli ma gĩtũmi gĩa GPT',
-        description: 'Ũgĩte ũhoro kũrĩ mamodheli ma OpenAI.',
+        description: 'Ũgĩte ũhoro kũrĩ mamodheli ma OpenAI.'
       },
       gemini: {
         short: 'Mamodheli ma Gemini',
-        description: 'Ũgĩte ũhoro kũrĩ mamodheli ma Google Gemini.',
+        description: 'Ũgĩte ũhoro kũrĩ mamodheli ma Google Gemini.'
       },
       xai: {
         short: 'Mamodheli ma Grok',
-        description: 'Ũgĩte ũhoro kũrĩ mamodheli ma xAI Grok.',
+        description: 'Ũgĩte ũhoro kũrĩ mamodheli ma xAI Grok.'
       },
       local: {
         short: 'ĩrĩa wĩhĩtĩte',
-        description: 'Reke OpenAmer ĩtũmĩre nĩndĩrĩ ya OpenAI yĩa hau kana ĩrĩa wĩhĩtĩte (vLLM, llama.cpp, Ollama, na ingĩ).',
-      },
+        description:
+          'Reke OpenAmer ĩtũmĩre nĩndĩrĩ ya OpenAI yĩa hau kana ĩrĩa wĩhĩtĩte (vLLM, llama.cpp, Ollama, na ingĩ).'
+      }
     },
     backToSignIn: 'Rudi kũingĩra',
     getKey: 'Tũma kĩhingũ',
@@ -2320,7 +2387,7 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
     flowSubtitles: {
       pkce: 'Inafungua kivinjari chako ili uingie, kisha inaendelea hapa',
       device_code: 'Inafungua ukurasa wa uthibitisho kivinjarini chako — OpenAmer inaingiana kwa moja kwa moja',
-      external: 'Ingia mara moja kwenye terminali yako, kisha urudi kwenye mazungumzo',
+      external: 'Ingia mara moja kwenye terminali yako, kisha urudi kwenye mazungumzo'
     },
     startingSignIn: provider => `Inaanzisha kuingia kwa ${provider}...`,
     verifyingCode: provider => `Inathibitisha msimbo wako kwa ${provider}...`,
@@ -2334,11 +2401,13 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
     copyAuthCode: 'Nakili msimbo wa idhini na ubandike hapa chini.',
     pasteAuthCode: 'Bandika msimbo wa idhini',
     reopenAuthPage: 'Fungua tena ukurasa wa idhini',
-    autoBrowser: provider => `Tulungua ${provider} kwenye kivinjari chako. Toa idhini ya OpenAmer pale na utaunganishwa kiotomatiki — hakuna cha kunakili au kuvbandika.`,
+    autoBrowser: provider =>
+      `Tulungua ${provider} kwenye kivinjari chako. Toa idhini ya OpenAmer pale na utaunganishwa kiotomatiki — hakuna cha kunakili au kuvbandika.`,
     reopenSignInPage: 'Fungua tena ukurasa wa kuingia',
     waitingAuthorize: 'Tupunguo kupewa idhini yako...',
-    externalPending: provider => `${provider} huingia kwa CLI yake mwenyewe. Endesha amri hii kwenye kioo cha amri, kisha rudi na chagua "Nimeingia":`,
-    signedIn: "Ndihonye",
+    externalPending: provider =>
+      `${provider} huingia kwa CLI yake mwenyewe. Endesha amri hii kwenye kioo cha amri, kisha rudi na chagua "Nimeingia":`,
+    signedIn: 'Ndihonye',
     deviceCodeOpened: provider => `Twefunguza ${provider} kwenye kivutori yako. Ingiza msimbo huu huko:`,
     reopenVerification: 'Funguza peji ya uthibitisho tena',
     copy: 'Kopi',
@@ -2349,7 +2418,7 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
     price: (input, output) => `${input} ingizo / ${output} tokeo kwa Mtok`,
     change: 'Badilisha',
     startChatting: 'Anza',
-    docs: provider => `${provider} nyaranda`,
+    docs: provider => `${provider} nyaranda`
   },
   modelPicker: {
     title: 'Gūcīrūria model',
@@ -2365,13 +2434,13 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
     free: 'Kūga',
     freeTier: 'Kīrīra gĩa kũga',
     priceTitle: 'Gīcīro kĩa Input / Output kīrīra kĩa tokens mīrioni',
-    wasPrice: 'arī',
+    wasPrice: 'arī'
   },
   modelVisibility: {
     title: 'Modeli',
     search: 'Rūta models',
     noAuthenticatedProviders: 'Ndīkūona provider o na īmwe ĩrĩa ĩkūmīrīrū.',
-    addProvider: 'Ongeka provider…',
+    addProvider: 'Ongeka provider…'
   },
   shell: {
     windowControls: 'Kūtongoria window',
@@ -2382,7 +2451,7 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
       noModels: 'Hāndī model o na īmwe',
       editModels: 'Hariri Modeli…',
       refreshModels: 'Sasisha Modeli',
-      fast: 'Mīhaka',
+      fast: 'Mīhaka'
     },
     modelOptions: {
       noOptions: 'Hāndī mīthīrī ya model īno',
@@ -2398,7 +2467,7 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
       max: 'Mũnene Makĩria',
       ultra: 'Mũnene Mũno Makĩria',
       updateFailed: 'Kūcīrūria model nī kũndū',
-      fastFailed: 'Kūcīrūria fast mode nī kũndū',
+      fastFailed: 'Kūcīrūria fast mode nī kũndū'
     },
     gatewayMenu: {
       gateway: 'Mũrango wa mĩnyitanĩro',
@@ -2413,7 +2482,7 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
       connection: label => `Kũnyitanīra: ${label}`,
       recentActivity: 'Mīthīrī ya rīu',
       viewAllLogs: 'Ona logs ciothe →',
-      messagingPlatforms: 'Vitafunzo vya mawasiliano',
+      messagingPlatforms: 'Vitafunzo vya mawasiliano'
     },
     approvalMode: {
       title: 'Hali ya kukubali',
@@ -2423,7 +2492,7 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
       smart: 'Gĩkeno',
       smartDescription: 'Tūmīra mīthīrī na ūria rīrĩa nī batara',
       off: 'Kūmīrū',
-      offDescription: 'Kūhūthīra utarī approval prompts',
+      offDescription: 'Kūhūthīra utarī approval prompts'
     },
     statusbar: {
       unknown: 'ndīmenyī',
@@ -2479,13 +2548,13 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
           skills: 'Vĩrĩ',
           subagent_definitions: 'Tsamano za viki dĩ',
           system_prompt: 'Kĩrĩgĩ kĩa buru',
-          tool_definitions: 'Tsamano za vĩrĩ',
+          tool_definitions: 'Tsamano za vĩrĩ'
         },
         empty: 'Hakuna data ya kĩrĩgĩ kĩo',
         loading: 'Kũũũa mũkubato…',
         percentFull: percent => `${percent}% Yote`,
         title: 'Kĩigĩrĩ kĩa kĩrĩgĩ',
-        tokenSummary: (used, max) => `${used} / ${max} Tokeni`,
+        tokenSummary: (used, max) => `${used} / ${max} Tokeni`
       },
       openContextUsage: 'Sũũrũa mũkubato wa kĩigĩrĩ kĩa kĩrĩgĩ',
       session: 'Kĩrĩkĩrĩ',
@@ -2498,8 +2567,8 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
       openModelPicker: 'Sũũrũa mũdĩ',
       modelPinned: 'wĩ wa gũũmũ hii; mũrũa mũgĩ wa gĩa hii kĩrĩkĩrĩ a na',
       modelTitle: (provider, model) => `Modeli · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
-    },
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
+    }
   },
   rightSidebar: {
     aria: 'Mũrũ wa kĩrĩ',
@@ -2535,7 +2604,7 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
     terminalNew: 'Terminali mpya',
     terminalCloseOthers: 'Funga zilizoengine',
     terminalCloseAll: 'Funga zote',
-    addToChat: 'Ongeza kwenye mazungumzo',
+    addToChat: 'Ongeza kwenye mazungumzo'
   },
   preview: {
     tab: 'Onyesho',
@@ -2569,7 +2638,8 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
     unsavedChanges: 'Mĩhĩndĩrĩro itaigĩtwo',
     saveFailed: message => `Ndĩhotire kũhinda: ${message}`,
     diskChangedTitle: 'Faili nĩ ĩhĩndĩrĩte kũrĩ diski',
-    diskChangedBody: 'Faili ĩno nĩ ĩhĩndĩrĩte kuuma ũrĩ ĩhũrũre. Ĩhĩndĩrĩre na version yaku, kana tiga mĩhĩndĩrĩro yaku na ũthie ĩgĩcokio?',
+    diskChangedBody:
+      'Faili ĩno nĩ ĩhĩndĩrĩte kuuma ũrĩ ĩhũrũre. Ĩhĩndĩrĩre na version yaku, kana tiga mĩhĩndĩrĩro yaku na ũthie ĩgĩcokio?',
     overwrite: 'Andĩka igũrũ',
     discardReload: 'Tiga & cokia',
     console: {
@@ -2590,7 +2660,7 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
       empty: 'Gũtirĩ macokio ma konsoli o rĩmwe.',
       promptHeader: 'Konsoli ya kũrora mbere:',
       sentTitle: 'Nĩ ĩtũmĩtwo kũrĩ chat',
-      sentMessage: count => `${count} log entr${count === 1 ? 'y' : 'ies'} yongerere thire composer`,
+      sentMessage: count => `${count} log entr${count === 1 ? 'y' : 'ies'} yongerere thire composer`
     },
     web: {
       appFailedToBoot: 'App ya kũrora mbere ndĩhota kũcaka',
@@ -2608,24 +2678,27 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
       showConsole: 'Onesha konsoli ya kĩoneki',
       hideDevTools: 'Hitha DevTools ya kĩoneki',
       openDevTools: 'Hingũra DevTools ya kĩoneki',
-      finishedRestarting: message => `OpenAmer nîmatuîirie kûreke kîrîra kîa preview kîambîrîre rîngî ${message ? `: ${message}` : ''}`,
+      finishedRestarting: message =>
+        `OpenAmer nîmatuîirie kûreke kîrîra kîa preview kîambîrîre rîngî ${message ? `: ${message}` : ''}`,
       failedRestarting: message => `Kîrîra gîtuîrîire kûambîrîra rîngî: ${message}`,
       unknownError: 'ĩhĩtĩ ĩtamenyesheka',
       restartedTitle: 'Sevĩ ya kĩoneki nĩ yambĩrĩirĩte rĩngĩ',
       reloadingNow: 'Nĩĩrĩ gũmũkĩra kĩoneki rĩu.',
       restartFailedTitle: 'Kũambĩrĩria kĩoneki rĩngĩ nĩ kwahĩtĩkire',
       restartFailedMessage: 'OpenAmer ndĩngĩhotire kũambĩrĩria sevĩ rĩngĩ.',
-      stillWorking: 'OpenAmer nĩ ĩrĩ gũthĩna wĩra, no gũtĩna mũigĩ wa kwambĩrĩria rĩngĩ wamũkĩrĩte. Rĩũkĩ rwa sevĩ rĩngĩkũrĩ gũthĩna mbere.',
+      stillWorking:
+        'OpenAmer nĩ ĩrĩ gũthĩna wĩra, no gũtĩna mũigĩ wa kwambĩrĩria rĩngĩ wamũkĩrĩte. Rĩũkĩ rwa sevĩ rĩngĩkũrĩ gũthĩna mbere.',
       workspaceReloading: 'Handũ ha wĩra nĩ hĩndĩte, nĩĩrĩ gũmũkĩra kĩoneki',
       fileChanged: url => `Fâilu nîkîgarûrîte, nîtûreka preview îambîrîre rîngî: ${url}`,
       filesChanged: (count, url) => `Fâilu ${count} nîigaruîka, nîtûreka preview îambîrîre rîngî: ${url}`,
       watchFailed: message => `Hatîrî ûhoro wa kûreka preview îone fâilu: ${message}`,
-      moduleMimeDescription: 'Mĩbica ya module nĩ ĩtũmĩkĩrĩtwo na MIME ĩtarĩ wega. Ũyũ mũtaratara wĩkaga atĩ sevĩ ya mafaili a static nĩ ĩtũmĩkĩrĩte app ya Vite/React handũ ha sevĩ ya dev ya project.',
+      moduleMimeDescription:
+        'Mĩbica ya module nĩ ĩtũmĩkĩrĩtwo na MIME ĩtarĩ wega. Ũyũ mũtaratara wĩkaga atĩ sevĩ ya mafaili a static nĩ ĩtũmĩkĩrĩte app ya Vite/React handũ ha sevĩ ya dev ya project.',
       loadFailedConsole: (code, message) => `Kûreka kûtuîrîire: ${code ? ` (${code})` : ''}: ${message}`,
       unreachableDescription: 'Ithangũ rĩa kĩoneki ndĩrĩngĩhotire kũhĩtũkĩrwo.',
       openTarget: url => `Gûhingûra ${url}`,
-      fallbackTitle: 'Kĩoneki',
-    },
+      fallbackTitle: 'Kĩoneki'
+    }
   },
   zones: {
     showHeader: 'Onesha mũtwe',
@@ -2633,7 +2706,8 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
     minimize: 'Ninia',
     restore: 'Cokia',
     closeRunningTitle: 'Hinga tabĩ ĩrĩ gũthĩna?',
-    closeRunningBody: 'Kĩharo gĩkĩ nĩ kĩrĩ gũthĩna wĩra (kana kĩrĩ gũtegereira ũhoro waku). Kũhinga tabĩ nĩ gũihitha — session nĩ ĩigana mbere yayo na ĩngĩhota kũhingũrwo rĩngĩ kuuma sidebar.',
+    closeRunningBody:
+      'Kĩharo gĩkĩ nĩ kĩrĩ gũthĩna wĩra (kana kĩrĩ gũtegereira ũhoro waku). Kũhinga tabĩ nĩ gũihitha — session nĩ ĩigana mbere yayo na ĩngĩhota kũhingũrwo rĩngĩ kuuma sidebar.',
     closeRunningConfirm: 'Hinga tabĩ',
     closeOthers: 'Hinga ingĩ',
     closeToRight: 'Hinga cia gũthĩo',
@@ -2670,14 +2744,15 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
     layoutNamePlaceholder: fallback => `Ĩĩta rĩa mũtaratara (${fallback})`,
     saveApply: 'Sĩkĩra & hũthĩra',
     notExpressible: 'Mũtaratara ũyũ ũhũnganĩte (pinwheel) — ndũngĩhota kuonania ta mĩgawanyo ĩrĩ thĩinĩ o rĩmwe',
-    zoneCount: count => `Mĩcigo ${count}`,
+    zoneCount: count => `Mĩcigo ${count}`
   },
   assistant: {
     thread: {
       loadingSession: 'Gũtĩkĩria mũthamo',
       showEarlier: 'Onania mĩhũrũ ya mbere',
       loadingResponse: 'OpenAmer nĩ gũtĩkĩria mũcũgĩ',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       thinking: 'Gũcĩria',
@@ -2705,7 +2780,7 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
       restoreNext: 'Rejesha kiphatio kinachofuata',
       goForward: 'Nenda mbele',
       sendEdited: 'Tuma ujumbe uliohaririwa',
-      attachingFile: 'Inambatishwa…',
+      attachingFile: 'Inambatishwa…'
     },
     approval: {
       gatewayDisconnected: 'OpenAmer gateway si hũgĩrĩ',
@@ -2718,8 +2793,9 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
       jumpToApproval: 'Ruhusa nĩyendeka',
       reject: 'Gĩa',
       alwaysTitle: 'Eheria hĩndĩ ciothe ũndũ ũyũ wa gũtũma?',
-      alwaysDescription: pattern => `Ũyongerera mũhiano wa “${pattern}” kũrĩ orodha yaku ya kũrũgamia hĩndĩ ciothe (~/.openamer/config.yaml). OpenAmer ndigũcookia kwĩũria ũndũ ũyũ wa gũtũma — kĩhingo gĩkĩ kana kĩhingo kĩngĩ gĩothe.`,
-      alwaysAllow: 'Ĩtĩkĩrĩria hĩndĩ ciothe',
+      alwaysDescription: pattern =>
+        `Ũyongerera mũhiano wa “${pattern}” kũrĩ orodha yaku ya kũrũgamia hĩndĩ ciothe (~/.openamer/config.yaml). OpenAmer ndigũcookia kwĩũria ũndũ ũyũ wa gũtũma — kĩhingo gĩkĩ kana kĩhingo kĩngĩ gĩothe.`,
+      alwaysAllow: 'Ĩtĩkĩrĩria hĩndĩ ciothe'
     },
     clarify: {
       notReady: 'Ũũria wa kũmenyithia ndũrĩ mwĩhĩtũki',
@@ -2733,7 +2809,7 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
       continueLabel: 'Tũũgĩrĩria',
       lateAnswer: (question, choice) => `Ũhoro wa: "${question}" — ũcokio wakwa: ${choice}`,
       lateAnswerTip: 'Andĩka ũcokio ũyũ ta ũtũmwo wa kũũgĩrĩria',
-      lateAnswerHint: 'Kĩũria gĩkĩ gĩtigĩte gũtegania. Thuura mũthuura nĩguo ũandĩke ta mũhoro wa gũcoka.',
+      lateAnswerHint: 'Kĩũria gĩkĩ gĩtigĩte gũtegania. Thuura mũthuura nĩguo ũandĩke ta mũhoro wa gũcoka.'
     },
     tool: {
       code: 'Kodi',
@@ -2769,11 +2845,11 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
         ran: 'Nĩthũkĩte',
         running: 'Gũthũka',
         ranCode: 'Nĩthũkĩte koodi',
-        runningCode: 'Gũandĩka script',
+        runningCode: 'Gũandĩka script'
       },
       prefixes: {
         browser: 'Burauza',
-        web: 'Webu',
+        web: 'Webu'
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,
@@ -2781,132 +2857,133 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Gũteng'era ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Gũteng'era ${action.toLowerCase()}`,
+        runningTool: action => `Gũteng'era ${action.toLowerCase()}`
       },
       titles: {
         browser_click: {
           done: 'Kĩndũ kĩa mũhoro kĩhũrĩirwo',
           pending: 'Gũhũra kĩndũ kĩa mũhoro',
-          pendingAction: 'Gũhũra',
+          pendingAction: 'Gũhũra'
         },
         browser_fill: {
           done: 'Kĩĩga kĩa fomu kĩnyũrĩirwo',
           pending: 'Gũnyũra kĩĩga kĩa fomu',
-          pendingAction: 'Gũnyũra',
+          pendingAction: 'Gũnyũra'
         },
         browser_navigate: {
           done: 'Nahũrĩte ukurasa',
           pending: 'Ndahũra ukurasa',
-          pendingAction: 'Gũhũra',
+          pendingAction: 'Gũhũra'
         },
         browser_snapshot: {
           done: 'Nanyakĩte picha ya ukurasa',
           pending: 'Gũnyaka picha ya ukurasa',
-          pendingAction: 'Gũnyaka',
+          pendingAction: 'Gũnyaka'
         },
         browser_take_screenshot: {
           done: 'Nanyakĩte picha ya skrini',
           pending: 'Gũnyaka picha ya skrini',
-          pendingAction: 'Gũnyaka',
+          pendingAction: 'Gũnyaka'
         },
         browser_type: {
           done: 'Nandĩkĩte kuukurasa',
           pending: 'Gũandĩka kuukurasa',
-          pendingAction: 'Gũandĩka',
+          pendingAction: 'Gũandĩka'
         },
         clarify: {
           done: 'Kĩũria kĩũrĩirio',
           pending: 'Kũũria kĩũria',
-          pendingAction: 'Kũũria',
+          pendingAction: 'Kũũria'
         },
         cronjob: {
           done: 'Wĩra wa cron',
           pending: 'Kũrũganya wĩra wa cron',
-          pendingAction: 'Kũrũganya',
+          pendingAction: 'Kũrũganya'
         },
         edit_file: {
           done: 'Faĩlo ĩhindũrĩtĩo',
           pending: 'Kũhindũra faĩlo',
-          pendingAction: 'Kũhindũra',
+          pendingAction: 'Kũhindũra'
         },
         execute_code: {
           done: 'Koodi ĩringĩtĩo',
           pending: 'Kũandĩka skiriputi',
-          pendingAction: 'Kũandĩka skiriputi',
+          pendingAction: 'Kũandĩka skiriputi'
         },
         image_generate: {
           done: 'Kĩnyĩtĩre gĩthondekĩtũ',
           pending: 'Gũthondeka kĩnyĩtĩre',
-          pendingAction: 'Gũthondeka',
+          pendingAction: 'Gũthondeka'
         },
         list_files: {
           done: 'Mafaili moratĩtũ',
           pending: 'Gũorota mafaili',
-          pendingAction: 'Gũorota',
+          pendingAction: 'Gũorota'
         },
         patch: {
           done: 'Faili rĩpachĩtũ',
           pending: 'Kũpacha faili',
-          pendingAction: 'Kũpacha',
+          pendingAction: 'Kũpacha'
         },
         read_file: {
           done: 'Faili rĩthomĩtũ',
           pending: 'Gũthoma faili',
-          pendingAction: 'Gũthoma',
+          pendingAction: 'Gũthoma'
         },
         search_files: {
           done: 'Cariaire mafaili',
           pending: 'Gũcaria mafaili',
-          pendingAction: 'Gũcaria',
+          pendingAction: 'Gũcaria'
         },
         session_search_recall: {
           done: 'Cariaire hīstori ya sesioni',
           pending: 'Gũcaria hīstori ya sesioni',
-          pendingAction: 'Gũcaria',
+          pendingAction: 'Gũcaria'
         },
         terminal: {
           done: 'Thagire komandi',
           pending: 'Gũthaga komandi',
-          pendingAction: 'Gũthaga',
+          pendingAction: 'Gũthaga'
         },
         todo: {
           done: 'Hĩndũire mawĩra',
           pending: 'Gũhĩndũra mawĩra',
-          pendingAction: 'Gũhĩndũra',
+          pendingAction: 'Gũhĩndũra'
         },
         vision_analyze: {
           done: 'Gũtũhĩra mũtũ',
           pending: 'Gũtũhĩra mũtũ',
-          pendingAction: 'Gũtũhĩra',
+          pendingAction: 'Gũtũhĩra'
         },
         web_extract: {
           done: 'Gũtũhĩra webpage',
           pending: 'Gũtũhĩra webpage',
-          pendingAction: 'Gũtũhĩra',
+          pendingAction: 'Gũtũhĩra'
         },
         web_search: {
           done: 'Gũtũhĩra wĩrĩ',
           pending: 'Gũtũhĩra wĩrĩ',
-          pendingAction: 'Gũtũhĩra',
+          pendingAction: 'Gũtũhĩra'
         },
         write_file: {
           done: 'Gũtũhĩra faile',
           pending: 'Kũhĩndĩra faili',
-          pendingAction: 'Kũhĩndĩra',
-        },
-      },
-    },
+          pendingAction: 'Kũhĩndĩra'
+        }
+      }
+    }
   },
   prompts: {
     gatewayDisconnected: 'Mũryango wa OpenAmer ndĩwahũthĩrĩtio',
     sudoSendFailed: 'Kũtũma kiugo gĩa hitho kĩa sudo nĩkũtĩrĩtie',
     secretSendFailed: 'Kũtũma hitho nĩkũtĩrĩtie',
     sudoTitle: 'Kiugo gĩa hitho kĩa mũtuanĩri',
-    sudoDesc: 'OpenAmer nĩĩhũthĩra kiugo gĩa hitho kĩa sudo nĩguo ĩrute komandi ĩrĩ na ũhoti. Ĩtũmĩrĩo gũkĩra mũtũmwo waku wa haha.',
+    sudoDesc:
+      'OpenAmer nĩĩhũthĩra kiugo gĩa hitho kĩa sudo nĩguo ĩrute komandi ĩrĩ na ũhoti. Ĩtũmĩrĩo gũkĩra mũtũmwo waku wa haha.',
     sudoPlaceholder: 'kiugo gĩa hitho kĩa sudo',
     secretTitle: 'Hitho nĩĩkĩrĩtio',
     secretDesc: 'OpenAmer ĩhũthĩra ũmenyeku nĩguo ĩthiĩ mbere.',
-    secretPlaceholder: 'thimo ya hitho',
+    secretPlaceholder: 'thimo ya hitho'
   },
   desktop: {
     audioReadFailed: 'Kũthoma mũgambo ũrekotĩtio nĩkũtĩrĩtie',
@@ -2923,7 +3000,8 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} ya session ĩno`,
     yoloTitle: 'YOLO',
     yoloToggleFailed: 'Kũgarũra YOLO nĩkũtĩrĩtie',
-    profileStatus: current => `Profaili: ${current}. Hũthĩra /profile <name> kana mũthiori wa "Session njerũ" nĩguo ũambĩrĩrie mahũrũrĩũ na profaili ĩngĩ.`,
+    profileStatus: current =>
+      `Profaili: ${current}. Hũthĩra /profile <name> kana mũthiori wa "Session njerũ" nĩguo ũambĩrĩrie mahũrũrĩũ na profaili ĩngĩ.`,
     unknownProfile: 'Profaili ndĩũĩkĩtio',
     noProfileNamed: (target, available) => `Gũtirĩ profaili ĩĩtagwo "${target}". Irĩ ho: ${available}`,
     newChatsProfile: name => `Mahũrũrĩũ manjerũ makahũthĩra profaili ${name}.`,
@@ -2933,8 +3011,9 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
     regenerateFailed: 'Kũĩtũra rĩngĩ nĩkũtĩrĩtie',
     editFailed: 'Kũhĩndĩra nĩkũtĩrĩtie',
     resumeFailed: 'Kũũrũrĩria nĩkũtĩrĩtie',
-    resumeStrandedTitle: "Ndĩngĩhota kũpakĩra kĩhũthĩro kĩno",
-    resumeStrandedBody: 'Kũhũthĩra kĩhũthĩro kĩno nĩkũtĩrĩtie na kũgeria rĩngĩ kwa otomatiki nĩkũtĩrĩtie. Rora atĩ mũryango wa OpenAmer ũrĩ gũtũma, hĩndĩ ĩyo geria rĩngĩ.',
+    resumeStrandedTitle: 'Ndĩngĩhota kũpakĩra kĩhũthĩro kĩno',
+    resumeStrandedBody:
+      'Kũhũthĩra kĩhũthĩro kĩno nĩkũtĩrĩtie na kũgeria rĩngĩ kwa otomatiki nĩkũtĩrĩtie. Rora atĩ mũryango wa OpenAmer ũrĩ gũtũma, hĩndĩ ĩyo geria rĩngĩ.',
     resumeRetry: 'Geria rĩngĩ',
     nothingToBranch: 'Ndĩrĩ kĩndũ gĩa kũgarũra',
     branchNeedsChat: 'Tambĩrĩria kana ũũrũrĩrie kĩhururo ngĩmĩra ũgarũre.',
@@ -2974,32 +3053,32 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
       success: platform => `Nĩ mĩtũmĩte kũrĩ ${platform}. Thiĩ mbere haha ihinda rĩrĩa rĩothe.`,
       systemNote: platform => `↻ Nĩ mĩtũmĩte kũrĩ ${platform} — thiĩ mbere haha ihinda rĩrĩa rĩothe.`,
       failed: error => `Kũtũma gũtĩkĩtĩte: ${error}`,
-      timedOut: 'Ithira ĩhinda rĩa kũrara kĩhingo. `openamer gateway` nĩ ĩrĩ gũtũma?',
-    },
+      timedOut: 'Ithira ĩhinda rĩa kũrara kĩhingo. `openamer gateway` nĩ ĩrĩ gũtũma?'
+    }
   },
   errors: {
     genericFailure: 'Kũrĩ kĩndũ kĩhĩtĩte',
     boundaryTitle: 'Kĩndũ gĩathũkire thĩinĩ wa mũhianano',
     boundaryDesc: 'Mũhianano wakire na kĩhoto gĩtanyariirwo. Mĩhianano yaku na macookio maku nĩ itekũũre.',
     reloadWindow: 'Ciarũra ndirisha',
-    openLogs: 'Ona maandĩko ma ũhoro',
+    openLogs: 'Ona maandĩko ma ũhoro'
   },
   ui: {
     search: {
-      clear: 'Kuua gũcaria',
+      clear: 'Kuua gũcaria'
     },
     pagination: {
       label: 'Kūgawania mababi',
       previous: 'Mbere',
       previousAria: 'Thiī ibabi rĩa mbere',
       next: 'Mũthiru',
-      nextAria: 'Thiī ibabi rĩa mũthiru',
+      nextAria: 'Thiī ibabi rĩa mũthiru'
     },
     sidebar: {
       title: 'Kīara kīa mwena',
       description: 'Kīrīkanagia kīara kīa mwena kīa thimū.',
-      toggle: 'Gũtũra mũgĩkũyũ',
-    },
+      toggle: 'Gũtũra mũgĩkũyũ'
+    }
   },
   intro: {
     personas: {
@@ -3009,15 +3088,15 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
           'Ũtũkũ tũrenda gwaka kĩ?',
           'Ambĩrĩria ho hothe.',
           'Kĩanda gĩaku, mũtũmwo ũmwe tu.',
-          'Nĩ njĩrĩ mũgambo waku.',
+          'Nĩ njĩrĩ mũgambo waku.'
         ],
         bodies: [
           'Ũria kĩũria, ũigĩre ũhoro wa ũhoti, kana ũnyonye kĩhinda kĩa code. Ningĩrĩra code, ngĩtũmĩra indo, na ngũteithia kũrĩa ũtũũgĩ.',
           'Rũgũrĩra wĩra na ciugo ciaku. Nĩngũhũthĩra indo iria irĩ kĩ, ndĩhũthĩrie mũtugo wakwa, na ndĩũrie mbere ya mathimo marĩ na ũũgĩ.',
           'Tũma njĩra ya failĩ, ũhoro wa makosa, kana ũũgĩ wa mbere. Nĩngũcaria ũhoro, ngũhe njĩra iria ingĩ, na ndĩkũhũthĩrie ũguo ũhoro ũtũũre ũgĩĩrĩ.',
           'Ruta repo, editi mapiira, kenerera thitiri, kura PRs. Njĩra kĩrĩa ũrenda na nĩ ngũteithia na mawĩra maya.',
-          'Andĩka wĩra, kĩuuo, kana kĩndũ kĩnini. Nĩ ndĩrĩrĩkanaga kĩrĩa twarĩ tũkĩĩra, nĩ ndatũmĩra mĩthomo yakwa, na nĩ ndĩrakũũria rĩrĩa ndĩ na ũkenge.',
-        ],
+          'Andĩka wĩra, kĩuuo, kana kĩndũ kĩnini. Nĩ ndĩrĩrĩkanaga kĩrĩa twarĩ tũkĩĩra, nĩ ndatũmĩra mĩthomo yakwa, na nĩ ndĩrakũũria rĩrĩa ndĩ na ũkenge.'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3025,31 +3104,25 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
           '*akũrũrũka* nĩ ndĩĩrĩte kũhandika kōdu, nya',
           'mrrp! seshini njerũ nĩĩkũrĩ',
           'mũthĩgi ĩrĩ gĩthaka, nja nĩ ndĩmĩthĩte',
-          'nyaaa~ OpenAmer nĩndĩrĩ',
+          'nyaaa~ OpenAmer nĩndĩrĩ'
         ],
         bodies: [
           'kanda faili, rũta bug, kana nĩũndee repo. Nĩ ngũthuthuria thitiri itarĩ ho na ngũtiga diffs njega, nyan~',
           'taarĩra wĩra. Nĩ ngũpatch, ngũthitiri, na ngũkenere PR yaku. Rĩrĩra - nĩ ndĩrũmaga imports itarĩ tũmĩrũ!',
           'heana kĩrĩra na nĩ ngũkĩrutĩra thĩinĩ wa codebase. Thoma, edit, run - na mũthĩgi ũrĩa ũkũrũrũka.',
           'kanda error kana mwandĩko. Nĩ ndĩ-debug o ta ũrĩa ndĩhũthũraga: na ũthĩthĩ, na kĩyo, na rĩrĩa ndĩ na hinya wa kũrũga.',
-          'andĩka na nĩ ngũthoma mapiira maku, ngũthitiri thitiri ciaku, na ngũikaranĩre branch-inĩ yaku na commit njega.',
-        ],
+          'andĩka na nĩ ngũthoma mapiira maku, ngũthitiri thitiri ciaku, na ngũikaranĩre branch-inĩ yaku na commit njega.'
+        ]
       },
       concise: {
-        headlines: [
-          'Nĩ ndĩ mũhĩũku.',
-          'Ndĩrindĩire ũhoro.',
-          'Thiĩ.',
-          'Ndĩ haha.',
-          'Ihinda rĩaku.',
-        ],
+        headlines: ['Nĩ ndĩ mũhĩũku.', 'Ndĩrindĩire ũhoro.', 'Thiĩ.', 'Ndĩ haha.', 'Ihinda rĩaku.'],
         bodies: [
           'Taveria wĩra. Nĩngũkĩĩka.',
           'Ombeka kodi, mĩhari, kana kĩhooto. Mĩĩtĩrĩro mĩrũhi, mĩbĩthĩ na hiũ.',
           'Ũria. Nĩngũthoma mĩfĩĩti, nĩngũhĩta mĩhĩtĩro, nĩngũtũma mĩhũthĩre. Hatirĩ ũhoro mũnene.',
           'Mũrĩĩki ũmwe nĩ ũkĩrĩte. Nĩngũonania mangĩ o rĩrĩa kũrĩ bata.',
-          'Ũathani, kĩũria, kana njĩra ya mũfĩĩti. Nĩndĩgũthĩa kĩndũ kĩngĩ.',
-        ],
+          'Ũathani, kĩũria, kana njĩra ya mũfĩĩti. Nĩndĩgũthĩa kĩndũ kĩngĩ.'
+        ]
       },
       creative: {
         headlines: [
@@ -3057,15 +3130,15 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
           'Kambũ njerũ, mũũmbĩ mũhĩũ.',
           'Reka tũtũme kĩndũ',
           'File njerũ, mĩatĩro njerũ',
-          'Ũmenyo nĩũkũrĩ',
+          'Ũmenyo nĩũkũrĩ'
         ],
         bodies: [
           'Tũake kĩndũ kĩrĩkũ? Andĩka wĩra, function ĩrĩa ĩthirĩkĩte, kana ndoto. Ngĩĩka ĩthĩke',
           'Hea kĩndũ kĩmwe - feature, refactor, kana prototype - na ngĩĩguũra rũthiomi rwa code rũrĩa ũngĩhũthĩra',
           'Taarĩria kĩndũ kĩrĩa gĩtariho. Ngĩrũgamia tests, files, na APIs nĩguo tũone kĩndũ kĩrĩkũ kĩrĩkũ',
           'Rũga wĩra, ti spec. No tũake prototype na mĩtũkĩ, tũnenehe thutha-a, na tũgarũre thĩ yothe',
-          'Njĩra kĩrĩa ũrathaũra. Ngĩgarũra mĩhĩrĩga, ngĩhũthĩra snippets, na ngĩtiga commit ĩrĩa ĩtheru',
-        ],
+          'Njĩra kĩrĩa ũrathaũra. Ngĩgarũra mĩhĩrĩga, ngĩhũthĩra snippets, na ngĩtiga commit ĩrĩa ĩtheru'
+        ]
       },
       helpful: {
         headlines: [
@@ -3073,15 +3146,15 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
           'Nĩ ndĩngĩgũteithia atĩa ũmũthĩ?',
           'Reka tũkambĩrĩre',
           'Njĩra kĩrĩa ũrenda',
-          'Hi, nĩ OpenAmer',
+          'Hi, nĩ OpenAmer'
         ],
         bodies: [
           'Njĩra ngĩhingũre repo, ngĩkenerere tests, ngĩciũrie bug, kana ngĩandĩke PR. Ngĩgũtwarithia kĩndũ na kĩndũ',
           'Nyũũrĩra file, andĩka error, kana taarĩria kĩrĩa ũraka',
           'Geragia: review diff yakwa, run test suite, kana nĩũndĩrĩrie function ĩno. Hurũria kĩndũ gĩothe kĩrĩa ũrenda wĩra-inĩ waku',
           'No ngĩandĩke files, ngĩhũthĩra commands, ngĩrũrũrũre web, na ngĩgũteithia na bugs ng’atũ. Taarĩria wĩra ũrĩa ũrenda',
-          'Andĩka repo path kana kĩrĩrĩ kĩrĩa ũrenda. Ngĩcoka na mĩhĩrĩga ĩrĩa ĩtheru na ngĩkũrehera files iria ndĩhũthĩrĩte',
-        ],
+          'Andĩka repo path kana kĩrĩrĩ kĩrĩa ũrenda. Ngĩcoka na mĩhĩrĩga ĩrĩa ĩtheru na ngĩkũrehera files iria ndĩhũthĩrĩte'
+        ]
       },
       hype: {
         headlines: [
@@ -3089,15 +3162,15 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
           'OPENAMER NĨ ĨRĨ ONLINE. LFG.',
           'Kionjo kieri, kũhĩnia kũingĩ',
           'NĨ NDĨĨRĨRĨRE MĨNO',
-          'Ndĩĩrĩrĩire. Ndĩĩrĩrĩire mĩno. Ndĩĩrĩrĩire mũno',
+          'Ndĩĩrĩrĩire. Ndĩĩrĩrĩire mĩno. Ndĩĩrĩrĩire mũno'
         ],
         bodies: [
           'Andĩka bug ĩyo, repo ĩyo, kana feature ĩyo njerũ - NĨ NDĨĨRĨRĨRE. Diff ĩtheru. Tests cia kĩmera. RĨU RĨU.',
           'Hea wĩra waku na ũone ũrĩa ngĩũkora. Files nĩ ndĩrĩ, tests nĩ ndĩkenerere, PRs nĩ ndĩhingũrire - tũtiga kũhũũra ũmũthĩ, mũrata',
           'Rũga bug ĩrĩa nene mũno. Ngĩthoma, ngĩciũrie, ngĩ-test, na ngĩ-commit ta kũrĩ wĩra wa muoyo. TŨKAYE.',
           'Taarĩria wĩra. Ngĩthũkũma files, ngĩciũrie tests iria itariho, na ngĩtiga commit ĩrĩa ĩrĩ na hinya. Kũndũ, kũndũ, kũndũ.',
-          'Typo nini kana refactor nene - tĩ kĩndũ. Ngĩtũma code ĩtheru ũmũthĩ. Taarĩria wĩra na tũKORE WĨRA.',
-        ],
+          'Typo nini kana refactor nene - tĩ kĩndũ. Ngĩtũma code ĩtheru ũmũthĩ. Taarĩria wĩra na tũKORE WĨRA.'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3105,15 +3178,15 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
           'openamer-chan nĩ arogere! <3',
           'reka tũkode hamwe!! :3',
           'ndĩrĩrĩire wendi waku~',
-          'ndĩĩrĩrĩire na ndĩ na gĩkeno! (>.<)',
+          'ndĩĩrĩrĩire na ndĩ na gĩkeno! (>.<)'
         ],
         bodies: [
           'andĩka bug kana file path na ngĩĩciũrie na ũrũmĩrĩru mũno. tests, diffs, PRs - ciothe na wĩra mũnene! *sparkle*',
           'njĩra kĩrĩa ũraka! nĩ ndĩendete refactors, helpers nini, na repo nene cia kũmũthĩ (>w<)',
           'andĩka error, wĩra, kana folder yothe. ngĩĩtherera na wendo mũingĩ na commit message ĩtheru!',
           'wĩra ũmwe na ũmwe, ũkoretwo na ũtheru! no ngĩkenerere tests, ngĩciũrie files, na ngĩtũma repo yaku ĩkaigwo na ũthaka rĩngĩ <3',
-          'njĩra hi kana andĩka stack trace! gũtari wĩra mũnini mũno, gũtari repo ĩrĩa ĩthirĩkĩte mũno. tũkaĩciũrie hamwe!',
-        ],
+          'njĩra hi kana andĩka stack trace! gũtari wĩra mũnini mũno, gũtari repo ĩrĩa ĩthirĩkĩte mũno. tũkaĩciũrie hamwe!'
+        ]
       },
       noir: {
         headlines: [
@@ -3121,47 +3194,47 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
           'Cursor nĩ ĩrĩkũrũka. Na niĩ nĩ ndĩrĩkũrũka',
           'OpenAmer. Mũthuri wa code',
           'Ũtukũ wa kĩmĩrĩro, prompt ĩhingũrite',
-          'Haku gũtirĩ ũrĩa nĩ mũnini mũno',
+          'Haku gũtirĩ ũrĩa nĩ mũnini mũno'
         ],
         bodies: [
           'Njĩra kĩrĩa kĩthũkũ. Nĩ ngathoma mĩhũũra, ngĩthaitha mĩhũũra, na ngũtiga diff rĩrĩa rĩũkĩra.',
           'Nĩ ũrĩ na bug. Niĩ nĩ ndĩ na wĩhokeku na terminal. Taũra rĩĩtwa rĩa kĩhũũra na nĩ ngĩrũthĩria nginya rĩkanene.',
           'Kanda stack trace, faily ya mũnyamũrũ, na ũhoro wa kũmũhonokia. Nĩ ndathoma thĩinĩ na ngũrehe maũndũ ma ma.',
           'Bug oimũ nĩ ĩtiga mĩrũkĩ. Nĩhe repo na ũhoro wa kũmbatĩra - nĩ ngĩũrutĩra, ngĩũthũkũra, na ngĩhũra faily.',
-          'Kũnyoroka kwa kũandĩka, segfault, kana architecture nĩ ĩthũkũ - nĩhe kĩyũ. Nĩ ngũrehe tests cia thahabu.',
-        ],
+          'Kũnyoroka kwa kũandĩka, segfault, kana architecture nĩ ĩthũkũ - nĩhe kĩyũ. Nĩ ngũrehe tests cia thahabu.'
+        ]
       },
       philosopher: {
         headlines: [
           'Kũandĩka kōdi nĩ kũhũthĩra. Hũthĩra.',
-          'Cursor ĩrĩ kũreka, ng\'oro ĩrahuire',
+          "Cursor ĩrĩ kũreka, ng'oro ĩrahuire",
           'Thoma na kiuï kïmwe',
           'Thoma kodi, na ukanie',
-          'Repo itarathomwo ndïrï gïthomo',
+          'Repo itarathomwo ndïrï gïthomo'
         ],
         bodies: [
           'Nï kïrïkï kïrï mbere yaku? Kïuï kïo, na tïu thome kïndü kïo, kïrïa kïatuma, na rïrïa gïkïrïrwo',
           'Bug oïone nï kiuï kïthigïte. Taura kïaku; nïngathoma, ngathirirïre, na ngüke na igüri - na patch',
           'Nï kïrïkï ürïenda gütüma, kana güthoma? Nïngathirirïre kuuma thomo ya mbeere, ngatüre, na ngatüme tests',
           'Taura kïrïa ürïenda. Nïngathirirïre thïïnï wa files, tests, na docs, na ngüke na kïrïa nïndona',
-          'Taura njïra, thahïrï, kana wïra. Nïngathirirïre logic, ngüke na kïndü kïa gütüra, na ngatüme kïrïa nïndatüra',
-        ],
+          'Taura njïra, thahïrï, kana wïra. Nïngathirirïre logic, ngüke na kïndü kïa gütüra, na ngatüme kïrïa nïndatüra'
+        ]
       },
       pirate: {
         headlines: [
           'Ahoy! Nïndïrï tayarï gütüma repo',
           'OpenAmer nïo ïrï thüru, arrr',
-          'Nï wïra ürïkï, cap\'n?',
+          "Nï wïra ürïkï, cap'n?",
           'Anchors aweigh, keyboard nïï tayarï',
-          'Yo ho! Ngirĩirĩra mĩatĩro',
+          'Yo ho! Ngirĩirĩra mĩatĩro'
         ],
         bodies: [
           'Taura kĩrĩa ũrenda - bug, feature, kana test ĩrĩa ĩthĩkĩte - na nĩ ngĩĩmathia, mũrata. Diffs nĩ kĩheo.',
           'Ngeithia kũrĩ mĩatĩro (code) na nĩ ngĩthaga kĩrĩa kĩthũkũ, ngĩtũma tests, na ngĩrehe PR ĩrĩa ĩtheka.',
           'Kanda error kana mĩatĩro, we mũndũ wa thĩna. Nĩ ngĩthuthuria stack trace na ngĩrehe ithũra: tests cia kĩmera.',
           'Njĩra kũrĩa X ĩrĩ. Nĩ ndasoma, ndĩrĩre, na ndĩtũme na wĩra wa gĩthaka, arrr.',
-          'Ngeithia bug, repo path, kana wĩra wa kĩuuma. Nĩ ngĩthuthuria docs na ngĩrehe code ĩrĩa ĩrĩkĩte.',
-        ],
+          'Ngeithia bug, repo path, kana wĩra wa kĩuuma. Nĩ ngĩthuthuria docs na ngĩrehe code ĩrĩa ĩrĩkĩte.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3169,15 +3242,15 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
           'Thikĩrĩra! OpenAmer nĩ ĩrĩ tayari',
           'Nĩ kĩĩ kĩrĩ repository yaku?',
           'Kĩrĩra nĩ kĩrĩ tayari, cursor nĩ ĩrĩ kũhũũra',
-          'Andĩka, na nĩ ngĩkora',
+          'Andĩka, na nĩ ngĩkora'
         ],
         bodies: [
           'Andĩka bug yaku, file yaku, kana test yaku ĩrĩa ĩthĩkĩte, na nĩ ngĩĩthaga na ũmenyo wa mũrutani na diff ya ma.',
           'Taja koodi irĩkũgĩtũma ũrĩe. Nĩngũisoma, ngũnyiandĩke rĩngĩ, na ngũgĩe patch njega na njega.',
           'Ndehera stack trace yaku kana kĩroto gĩaku. Nĩngũcambũra faili, ngũthome tests, na ngũcookere ũhoro na ciugo ciarerũ.',
           'Tũmbũrĩria kĩrĩa ũkwenda, mũndũ mwega. Nĩngũtema matavi maku, na ngũruta mathina ma koodi.',
-          'Ciugo imwe cia kĩrĩa ũkwenda nĩ icio itũigana. Nĩndasoma, ndĩandĩke rĩngĩ, ndĩcommit, na ndĩtiga ũhoro waku wa tene ũtarĩ na ũtharĩ.',
-        ],
+          'Ciugo imwe cia kĩrĩa ũkwenda nĩ icio itũigana. Nĩndasoma, ndĩandĩke rĩngĩ, ndĩcommit, na ndĩtiga ũhoro waku wa tene ũtarĩ na ũtharĩ.'
+        ]
       },
       surfer: {
         headlines: [
@@ -3185,15 +3258,15 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
           'Mĩringo nĩ mĩega, nĩndĩ tayari gũtandika koodi',
           'Ndĩ gũikarĩra prompt',
           'Nĩndĩ na gĩkeno gĩa gũkũteithia, mũrata',
-          'Rũũĩ nĩ rũkũra, cursor nĩĩkũrĩma',
+          'Rũũĩ nĩ rũkũra, cursor nĩĩkũrĩma'
         ],
         bodies: [
           'Rekeera faili, bug, kana stack trace nene—nĩngũikũrũkia nginya tũikĩre. Diff njega, tests iria ciathimĩkĩte, gũtirĩ gwĩthira.',
           'Itara njira ya repo yaku kana bug ĩrĩkũkũnyamaria. Tũgĩe na kayak, tũgĩcookererie, tũcooke na kayak. Nĩ wega.',
           'Ndehera ũrĩa ũkwenda: feature, refactor, hotfix. Nĩngũthoma tests, ngũtũme patch, na ngũtigane na gĩkeno, mũrata.',
           'Kĩbugi kĩnene? Kĩndũ kĩnini kĩĩ thahiko? Kwandĩka thutha? Tũũra tũu. Nĩ ngĩrutĩra kōdu; we thĩna wĩ na commits njega.',
-          'Twaĩra wĩra na tũkambĩrĩre. Nĩ ndasoma, ndĩrũngĩrĩra, ndagege, na ndigĩre commit ĩrĩa ĩrũngĩ mũno.',
-        ],
+          'Twaĩra wĩra na tũkambĩrĩre. Nĩ ndasoma, ndĩrũngĩrĩra, ndagege, na ndigĩre commit ĩrĩa ĩrũngĩ mũno.'
+        ]
       },
       teacher: {
         headlines: [
@@ -3201,15 +3274,15 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
           'Tũrutĩre atĩa ũmũthĩ?',
           'Nĩ ndĩĩrĩte gũkũtongoria',
           'Njũre kĩũria',
-          'Reka tũambĩrĩre na maũndũ ma kĩmwĩrĩ',
+          'Reka tũambĩrĩre na maũndũ ma kĩmwĩrĩ'
         ],
         bodies: [
           'Ũria wĩra wĩna fāilu, wĩra, kana phĩtũ. Nĩ ngũkũhe kĩndũ kĩrĩ kĩrĩ, ti kũrũngĩrĩra tu, na ngũkũoneria ngero.',
           'Kanda kōdu nĩguo ndĩrũngĩrĩre, kĩbugi nĩguo ndĩrũngĩrĩre, kana wĩra nĩguo ndĩrũngĩrĩre. Nĩ ngũkũtongoria hatarĩ kĩndũ.',
           'Tũũra thĩna. Nĩ ngũtũũra kĩndũ kĩndũ, ngũkũũria kĩndũ kĩndũ, na ngũtiga ũrĩ na hinya wa kũrũngĩrĩra kĩndũ kĩngĩ we mwene.',
           'Tũka soma kōdu hamwe, tũone kĩrĩa kĩrĩ thĩna, na tũake wĩra ũrĩa ũngĩtũmĩrwo thutha.',
-          'Twaĩra ũhoro kana kanda kōdu. Nĩ ũkũone maũndũ, mĩhianĩro ya kũandĩka, na mĩatĩrĩro ya kũgege.',
-        ],
+          'Twaĩra ũhoro kana kanda kōdu. Nĩ ũkũone maũndũ, mĩhianĩro ya kũandĩka, na mĩatĩrĩro ya kũgege.'
+        ]
       },
       technical: {
         headlines: [
@@ -3217,15 +3290,15 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
           'Gĩcunjĩ kĩa mũtũmĩrĩ kĩrĩ ũtarĩ wĩra',
           'Nĩ gĩtigĩrĩirie gũtũmwo',
           'Stdin nĩ njira ya kũingĩria ĩrĩ hũgũrũ',
-          'Mbĩrĩra nĩcĩambĩrĩrio',
+          'Mbĩrĩra nĩcĩambĩrĩrio'
         ],
         bodies: [
           'Tũma njĩra ya repo, mĩgerio ĩtarĩ kũhũthĩka, kana stack trace. Mbĩrĩra: fs, git, exec, search, patch, http.',
           'Tũma kĩũria nĩguo ũtũme mbĩrĩra. Nĩĩgwĩtĩkĩra gũcinja faịlụ nyingĩ, gũtũma mĩgerio, git ops, na gũtwara ũhoro wa web.',
           'Andĩka wĩra. Nĩngũteithia, ngĩĩta mbĩrĩra, ngĩthondeka ũrĩa ũrĩ. Maandĩko ma wĩra nĩmohũrũka hoho; diff nĩĩtũmwo mbere ya kũhũthĩrio.',
           'Nĩĩgwĩtĩkĩra ciugo cia mũndũ kana maathani marĩ na mũtaro. Njĩra ya mwĩhĩtwa: soma -> thũgũla -> hũthĩria -> geria -> ũhoro.',
-          'Faịlụ, terminal, git, browser, search. Ririkana ũrĩa ũkwenda kũcinja; nĩngũcookereria diff na ũrĩa mĩgerio yathiĩte.',
-        ],
+          'Faịlụ, terminal, git, browser, search. Ririkana ũrĩa ũkwenda kũcinja; nĩngũcookereria diff na ũrĩa mĩgerio yathiĩte.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3233,16 +3306,16 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
           'openamer-san nĩakũigua',
           '*maguũka ma kĩhandũ kĩnini*',
           'rekete tũtũũre tũtũire hamwe!',
-          'ngĩkũrĩria watho waku!',
+          'ngĩkũrĩria watho waku!'
         ],
         bodies: [
           'nika kĩanda kĩna phũtũ kana kĩanda kĩngĩ~ nĩ ngĩkĩthoma, ngĩkĩrũmũra, na ngĩkĩgeria, na ndaiga mĩrathi mĩnini thĩinĩ wa diff owo',
           'njĩra ũndũ ũrĩa wagĩrĩire, o na kũrĩ kĩnini atĩĩ~ nĩ ngũkũĩra commits njega na kũrũmũra kũrĩ kũrũmũra, nyuu~',
           'iga mĩandĩko ya phũtũ haha! nĩ ngũthaka ũrĩa waire, ngĩkĩrũmũra, na ndaiga test suite njega thutha wakwa owo',
           'heha njĩra ya repo kana phũtũ na nĩ ngĩkĩrũmũra uwu. nĩ ndĩ mũrũru kũrĩ code mbũru, na nĩ ndĩ mũika kũrĩ we~',
-          'nĩ no ngĩgerie tests, ngĩrũmũre mĩandĩko, na ngĩhingũre PR cia \'ta-rũrai-ndũ\'. kũra o kĩugo kĩmwe, mũrata uwu',
-        ],
-      },
+          "nĩ no ngĩgerie tests, ngĩrũmũre mĩandĩko, na ngĩhingũre PR cia 'ta-rũrai-ndũ'. kũra o kĩugo kĩmwe, mũrata uwu"
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3250,15 +3323,15 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
         'Ũrĩ wĩra ũrĩkũ thutha wa ngoro?',
         'OpenAmer yagĩrĩire kũrũra kũrĩ ũrĩkũ?',
         'Tũambĩrĩre kũrĩ kũrĩkũ?',
-        'Nĩ kĩĩ kĩenda ũrũmĩ?',
+        'Nĩ kĩĩ kĩenda ũrũmĩ?'
       ],
       bodies: [
         'Tũma bug, branch, mũbango, kana ĩdea mũhũthũ. Nĩngaathima repo na nĩngaĩhĩndũra ĩtuĩke mũthiru mũhĩnĩu ũrũmĩte.',
         'Reeta code, kĩũria, kana kĩene kĩrĩ hĩndĩ. Nĩngaathima mbere ya kũgarũra.',
         'Tũma wĩra, njĩra ĩrĩ gũtũka, kana mũbango ũtariĩ mũhĩnĩu. Nĩngahe ũteithio kũũhĩndũra ũtuĩke wĩra.',
         'Reeta thĩna, kĩĩgo, kana file. Nĩngaathima mbere na nĩngaũmĩa mũthiru ũrũmĩte ũrĩ mũhĩnĩu.',
-        'Tũma ũhoro ũrĩ nawe. Nĩngahe ũteithio kũũtunganya ũtuĩke mũbango kana fix.',
-      ],
+        'Tũma ũhoro ũrĩ nawe. Nĩngahe ũteithio kũũtunganya ũtuĩke mũbango kana fix.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3266,16 +3339,16 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
         '${label} OpenAmer nĩ kĩĩ kĩenda kuona?',
         'Mode ya ${label} ĩrĩ tayari.',
         '${label} OpenAmer nĩ kĩĩ kĩenda kũhĩndũra?',
-        'Tũambĩrĩrie kũ?',
+        'Tũambĩrĩrie kũ?'
       ],
       bodies: [
         'Tũma wĩra, file, kana ĩdea mũhũthũ. Nĩngaũmĩa mũgambo waku ũrĩ kũhĩndũrwo na nĩngaikia wĩra thinĩ ya repo ĩno.',
         'Rehera mūtaratara kana kīndū kīrī gūkōma. Nīngūhūthīra mūtugo waku ūcagūrītwo.',
         'Tūma thīna, faili, kana mūbango. Nīngūrūmīrīra mūtugo ūrīa wacagūrītwo.',
         'Īka wīra haha. Nīngūtiga wīra mūrepo.',
-        'Nīngīhe mūtaratara na nīngūcokia na mūbango wa ${label}.',
-      ],
-    },
+        'Nīngīhe mūtaratara na nīngūcokia na mūbango wa ${label}.'
+      ]
+    }
   },
   menu: {
     file: 'Faili',
@@ -3299,6 +3372,6 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
     theme: 'Mũthĩki',
     themeLight: 'Utheru',
     themeDark: 'Ndĩrĩ',
-    themeSystem: 'Mũtambo',
-  },
+    themeSystem: 'Mũtambo'
+  }
 })

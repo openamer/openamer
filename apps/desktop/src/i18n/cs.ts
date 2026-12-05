@@ -44,7 +44,7 @@ export const cs = defineLocale({
     update: 'Aktualizovat',
     tryHint: term => `Zkuste „${term}“`,
     on: 'Zapnuto',
-    off: 'Vypnuto',
+    off: 'Vypnuto'
   },
   fileMenu: {
     revealFinder: 'Zobrazit ve Finder',
@@ -59,7 +59,7 @@ export const cs = defineLocale({
     renameLabel: 'Nový název',
     deleteTitle: name => `Smazat ${name}?`,
     deleteBody: 'Položka bude přesunuta do Koše — lze ji tam obnovit.',
-    pathCopied: 'Cesta zkopírována',
+    pathCopied: 'Cesta zkopírována'
   },
   boot: {
     ready: 'OpenAmer Desktop je připraven',
@@ -69,7 +69,7 @@ export const cs = defineLocale({
       loadingSettings: 'Načítání nastavení OpenAmer',
       loadingSessions: 'Načítání nedávných sezení',
       startingDesktopConnection: 'Spouštění desktopového připojení',
-      startingOpenAmerDesktop: 'Spouštění OpenAmer Desktop…',
+      startingOpenAmerDesktop: 'Spouštění OpenAmer Desktop…'
     },
     errors: {
       backgroundExited: 'Proces OpenAmer na pozadí skončil.',
@@ -78,13 +78,15 @@ export const cs = defineLocale({
       desktopBootFailed: 'Spuštění desktopu selhalo',
       gatewayConnectionLost: 'Spojení s bránou bylo ztraceno',
       gatewaySignInRequired: 'Vyžadováno přihlášení ke bráně',
-      ipcBridgeUnavailable: 'Desktopový IPC-most není dostupný.',
+      ipcBridgeUnavailable: 'Desktopový IPC-most není dostupný.'
     },
     failure: {
-      title: "OpenAmer se nepodařilo spustit",
-      description: "Brána na pozadí se nespustila. Zkuste jeden z kroků obnovy níže. Nic zde nesmaže vaše konverzace ani nastavení.",
+      title: 'OpenAmer se nepodařilo spustit',
+      description:
+        'Brána na pozadí se nespustila. Zkuste jeden z kroků obnovy níže. Nic zde nesmaže vaše konverzace ani nastavení.',
       remoteTitle: 'Vyžadováno přihlášení ke vzdálené bráně',
-      remoteDescription: 'Vaše relace vzdálené brány vypršela. Přihlaste se znovu kvůli obnovení spojení. Nic zde nesmaže vaše konverzace ani nastavení.',
+      remoteDescription:
+        'Vaše relace vzdálené brány vypršela. Přihlaste se znovu kvůli obnovení spojení. Nic zde nesmaže vaše konverzace ani nastavení.',
       retry: 'Zkusit znovu',
       repairInstall: 'Opravit instalaci',
       useLocalGateway: 'Použít místní bránu',
@@ -92,7 +94,8 @@ export const cs = defineLocale({
       back: 'Zpět',
       openLogs: 'Otevřít protokoly',
       repairHint: 'Oprava znovu spustí instalační program a na novém počítači může trvat několik minut.',
-      remoteSignInHint: signInLabel => `Odhlásí uloženou relaci vzdáleného prohlížeče a poté otevře ${signInLabel}. Pomocí „Použít místní bránu“ se vrátíte k vestavěnému backendu.`,
+      remoteSignInHint: signInLabel =>
+        `Odhlásí uloženou relaci vzdáleného prohlížeče a poté otevře ${signInLabel}. Pomocí „Použít místní bránu“ se vrátíte k vestavěnému backendu.`,
       signOutAndSignIn: 'Odhlásit a přihlásit',
       remoteFailureHint: 'Zkontrolujte URL a přihlášení v nastavení brány, nebo přejděte na místní bránu.',
       hideRecentLogs: 'Skrýt nedávné protokoly',
@@ -104,8 +107,8 @@ export const cs = defineLocale({
       signInFailed: 'Přihlášení selhalo',
       signInToRemoteGateway: 'Přihlásit ke vzdálené bráně',
       signInWithProvider: provider => `Přihlásit se přes ${provider}`,
-      identityProvider: 'váš poskytovatel identity',
-    },
+      identityProvider: 'váš poskytovatel identity'
+    }
   },
   notifications: {
     region: 'Oznámení',
@@ -118,21 +121,23 @@ export const cs = defineLocale({
     copyDetail: 'Kopírovat podrobnosti',
     copyDetailFailed: 'Podrobnosti oznámení nelze zkopírovat',
     backendOutOfDateTitle: 'Backend je zastaralý',
-    backendOutOfDateMessage: 'Váš OpenAmer backend je starší než tato desktopová verze a nemusí fungovat správně. Aktualizujte je, aby byly sladěny.',
+    backendOutOfDateMessage:
+      'Váš OpenAmer backend je starší než tato desktopová verze a nemusí fungovat správně. Aktualizujte je, aby byly sladěny.',
     installMethodUnsupportedTitle: 'Nepodporovaný způsob instalace',
     updateOpenAmer: 'Aktualizovat OpenAmer',
     updateReadyTitle: 'Aktualizace připravena',
     updateReadyMessage: count => `K dispozici ${count} nová ${count === 1 ? 'změna' : 'změny'}.`,
-    seeWhatsNew: "Zobrazit novinky",
+    seeWhatsNew: 'Zobrazit novinky',
     errors: {
       elevenLabsNeedsKey: 'ElevenLabs STT vyžaduje ELEVENLABS_API_KEY.',
       elevenLabsRejectedKey: 'ElevenLabs odmítl klíč API (401).',
       gatewayAuthFailed: 'Ověření brány selhalo — zkontrolujte svůj API_SERVER_KEY.',
-      methodNotAllowed: 'Desktopový backend odmítl tento požadavek (405 Method Not Allowed). Zkuste restartovat OpenAmer Desktop.',
+      methodNotAllowed:
+        'Desktopový backend odmítl tento požadavek (405 Method Not Allowed). Zkuste restartovat OpenAmer Desktop.',
       microphonePermission: 'Oprávnění k mikrofonu bylo zamítnuto.',
       openaiRejectedApiKey: 'OpenAI odmítl klíč API.',
       openaiRejectedApiKeyWithStatus: status => `OpenAI odmítl klíč API (${status} invalid_api_key).`,
-      openaiTtsNeedsKey: 'OpenAI TTS vyžaduje VOICE_TOOLS_OPENAI_KEY nebo OPENAI_API_KEY.',
+      openaiTtsNeedsKey: 'OpenAI TTS vyžaduje VOICE_TOOLS_OPENAI_KEY nebo OPENAI_API_KEY.'
     },
     voice: {
       configureSpeechToText: 'Nakonfigurujte převod řeči na text pro použití hlasového režimu.',
@@ -151,7 +156,7 @@ export const cs = defineLocale({
       transcriptionFailed: 'Přepis hlasu selhal',
       transcriptionUnavailable: 'Přepis hlasu zatím není dostupný.',
       tryRecordingAgain: 'Zkuste nahrát znovu.',
-      unavailable: 'Hlas není dostupný',
+      unavailable: 'Hlas není dostupný'
     },
     native: {
       approvalTitle: 'Vyžadováno schválení',
@@ -164,11 +169,12 @@ export const cs = defineLocale({
       turnErrorTitle: 'Kolo selhalo',
       backgroundDoneTitle: 'Úloha na pozadí dokončena',
       backgroundFailedTitle: 'Úloha na pozadí selhala',
-      creditsTitle: 'Kredity',
-    },
+      creditsTitle: 'Kredity'
+    }
   },
   remoteDisplayBanner: {
-    message: reason => `Softwarové vykreslování aktivní — zjištěn vzdálený displej (${reason}). GPU akcelerace je zakázána, aby se zabránilo mrání.`,
+    message: reason =>
+      `Softwarové vykreslování aktivní — zjištěn vzdálený displej (${reason}). GPU akcelerace je zakázána, aby se zabránilo mrání.`
   },
   billingBlock: {
     titleOpenamer: 'Došly kredity OpenAmer',
@@ -176,7 +182,7 @@ export const cs = defineLocale({
     fallbackMessage: 'Váš účet nemá žádné kredity. Přidejte kredity pro pokračování.',
     openBilling: 'Otevřít fakturaci',
     addCredits: 'Přidat kredity',
-    dismiss: 'Zrušit',
+    dismiss: 'Zrušit'
   },
   titlebar: {
     hideSidebar: 'Skrýt postranní panel',
@@ -196,7 +202,7 @@ export const cs = defineLocale({
     layoutEditorTitle: 'Editor rozvržení — Cmd/Ctrl+klik obnoví rozvržení',
     minimize: 'Minimalizovat',
     maximize: 'Maximalizovat',
-    closeWindow: 'Zavřít',
+    closeWindow: 'Zavřít'
   },
   keybinds: {
     title: 'Klávesové zkratky',
@@ -213,7 +219,7 @@ export const cs = defineLocale({
       profiles: 'Profily',
       session: 'Relace',
       navigation: 'Navigace',
-      view: 'Zobrazení',
+      view: 'Zobrazení'
     },
     actions: {
       'keybinds.openPanel': 'Otevřít klávesové zkratky',
@@ -292,8 +298,8 @@ export const cs = defineLocale({
       'composer.slash': 'Paleta příkazů se lomítkem',
       'composer.help': 'Rychlá nápověda',
       'composer.history': 'Procházet bublinu / historii',
-      'composer.cancel': 'Zavřít bublinu · zrušit běh',
-    },
+      'composer.cancel': 'Zavřít bublinu · zrušit běh'
+    }
   },
   language: {
     label: 'Jazyk',
@@ -302,7 +308,7 @@ export const cs = defineLocale({
     saveError: 'Aktualizace jazyka selhala',
     switchTo: 'Změnit jazyk',
     searchPlaceholder: 'Hledat jazyky…',
-    noResults: 'Nebyly nalezeny žádné jazyky',
+    noResults: 'Nebyly nalezeny žádné jazyky'
   },
   settings: {
     closeSettings: 'Zavřít nastavení',
@@ -327,11 +333,12 @@ export const cs = defineLocale({
       about: 'O aplikaci',
       billing: 'Fakturace',
       notifications: 'Oznámení',
-      plugins: 'Pluginy',
+      plugins: 'Pluginy'
     },
     plugins: {
       title: 'Doplněky pro desktop',
-      blurb: 'Rozšíření UI načtená do této aplikace — zabalená s buildem nebo vložená do složky desktop-plugins (včetně těch, které zapisuje OpenAmer). Zakázání odstraňuje plugin za běhu a trvá i po restartu.',
+      blurb:
+        'Rozšíření UI načtená do této aplikace — zabalená s buildem nebo vložená do složky desktop-plugins (včetně těch, které zapisuje OpenAmer). Zakázání odstraňuje plugin za běhu a trvá i po restartu.',
       count: n => `${n} nainstalováno`,
       openFolder: 'Otevřít složku pluginů',
       rescan: 'Přeprohledat',
@@ -343,50 +350,52 @@ export const cs = defineLocale({
       kinds: {
         bundled: 'sbalené',
         disk: 'na disku',
-        runtime: 'běh',
+        runtime: 'běh'
       },
-      manage: 'Správa pluginů agenta',
+      manage: 'Správa pluginů agenta'
     },
     notifications: {
       title: 'Upozornění',
-      intro: 'Nativní desktopová upozornění, oddělená od v aplikaci. Jsou lokální pro zařízení – každý počítač si uchovává vlastní nastavení.',
+      intro:
+        'Nativní desktopová upozornění, oddělená od v aplikaci. Jsou lokální pro zařízení – každý počítač si uchovává vlastní nastavení.',
       enableAll: 'Povolit upozornění',
       enableAllDesc: 'Hlavní přepínač. Vypněte pro potlačení všech upozornění níže.',
       focusedHint: 'Upozornění na dokončení se spouští pouze když je OpenAmer na pozadí.',
       kinds: {
         approval: {
           label: 'Potřebné schválení',
-          description: 'Příkaz čeká na vaše schválení nebo zamítnutí.',
+          description: 'Příkaz čeká na vaše schválení nebo zamítnutí.'
         },
         input: {
           label: 'Potřebný vstup',
-          description: 'OpenAmer se zeptal nebo potřebuje heslo nebo tajemství.',
+          description: 'OpenAmer se zeptal nebo potřebuje heslo nebo tajemství.'
         },
         turnDone: {
           label: 'Odpověď připravena',
-          description: 'Kolo skončilo, zatímco byl OpenAmer na pozadí.',
+          description: 'Kolo skončilo, zatímco byl OpenAmer na pozadí.'
         },
         turnError: {
           label: 'Kolo selhalo',
-          description: 'Kolo skončilo s chybou.',
+          description: 'Kolo skončilo s chybou.'
         },
         backgroundDone: {
           label: 'Úloha na pozadí dokončena',
-          description: 'Příkaz terminálu na pozadí byl dokončen.',
+          description: 'Příkaz terminálu na pozadí byl dokončen.'
         },
         credits: {
           label: 'Upozornění kreditů',
-          description: 'Přístup k kreditům je pozastaven nebo obnoven.',
-        },
+          description: 'Přístup k kreditům je pozastaven nebo obnoven.'
+        }
       },
       test: 'Odeslat testovací upozornění',
       testTitle: 'OpenAmer',
       testBody: 'Upozornění fungují.',
-      testSent: 'Test odeslán. Pokud se nic nezobrazí, zkontrolujte oprávnění upozornění v OS a režim Soustředění/Nerušit.',
+      testSent:
+        'Test odeslán. Pokud se nic nezobrazí, zkontrolujte oprávnění upozornění v OS a režim Soustředění/Nerušit.',
       testUnsupported: 'Tento systém nepodporuje nativní upozornění.',
       completionSoundTitle: 'Zvuk dokončení',
       completionSoundDesc: 'Přehrává se po skončení tahu agenta. Vyberte předvolbu a přehrajte ji zde.',
-      completionSoundPreview: 'Náhled',
+      completionSoundPreview: 'Náhled'
     },
     sections: {
       model: 'Model',
@@ -396,7 +405,7 @@ export const cs = defineLocale({
       safety: 'Bezpečnost',
       memory: 'Paměť a kontext',
       voice: 'Hlas',
-      advanced: 'Pokročilé',
+      advanced: 'Pokročilé'
     },
     searchPlaceholder: {
       about: 'O OpenAmer Desktop',
@@ -404,37 +413,40 @@ export const cs = defineLocale({
       gateway: 'Připojení brány...',
       keys: 'Hledat klíče API...',
       mcp: 'Hledat servery MCP...',
-      sessions: 'Hledat archivované relace...',
+      sessions: 'Hledat archivované relace...'
     },
     modeOptions: {
       light: {
         label: 'Světlý',
-        description: 'Světlé povrchy',
+        description: 'Světlé povrchy'
       },
       dark: {
         label: 'Tmavý',
-        description: 'Prostor s nízkým oslněním',
+        description: 'Prostor s nízkým oslněním'
       },
       system: {
         label: 'Systém',
-        description: 'Následovat vzhled systému',
-      },
+        description: 'Následovat vzhled systému'
+      }
     },
     appearance: {
       title: 'Vzhled',
-      intro: 'Toto jsou předvolby zobrazení jen pro desktop. Režim řídí jas; motiv řídí paletu akcentů a styl konverzace.',
+      intro:
+        'Toto jsou předvolby zobrazení jen pro desktop. Režim řídí jas; motiv řídí paletu akcentů a styl konverzace.',
       colorMode: 'Barevný režim',
       colorModeDesc: 'Vyberte pevný režim nebo nechte OpenAmer následovat nastavení systému.',
       toolViewTitle: 'Zobrazení volání nástrojů',
       toolViewDesc: 'Produkt skrývá surová data nástrojů; Technické zobrazuje kompletní vstup/výstup.',
       uiScaleTitle: 'Měřítko rozhraní',
-      uiScaleDesc: (percent: number) => `Škáluje text a ovládací prvky v celé aplikaci. Funguje také Cmd/Ctrl s +, - a 0. Aktuální: ${percent} %.`,
+      uiScaleDesc: (percent: number) =>
+        `Škáluje text a ovládací prvky v celé aplikaci. Funguje také Cmd/Ctrl s +, - a 0. Aktuální: ${percent} %.`,
       translucencyTitle: 'Průhlednost okna',
       translucencyDesc: 'Viděte svou plochu skrz celé okno. Pouze macOS a Windows.',
       backdropTitle: 'Pozadí konverzace',
       backdropDesc: 'Tmavý obraz sochy za konverzací.',
       embedsTitle: 'Vložený obsah',
-      embedsDesc: 'Bohaté náhledy se načítají z webů třetích stran (YouTube, X, …). „Zeptat se“ zobrazuje zástupný symbol, dokud každý nepovolíte; „Vždy“ je načítá automaticky; „Vypnuto“ ponechá jen odkazy.',
+      embedsDesc:
+        'Bohaté náhledy se načítají z webů třetích stran (YouTube, X, …). „Zeptat se“ zobrazuje zástupný symbol, dokud každý nepovolíte; „Vždy“ je načítá automaticky; „Vypnuto“ ponechá jen odkazy.',
       embedsAsk: 'Zeptat se',
       embedsAlways: 'Vždy',
       embedsOff: 'Vypnuto',
@@ -447,7 +459,8 @@ export const cs = defineLocale({
       themeDesc: 'Pouze desktopové palety. Vybraný režim se aplikuje navrch.',
       themeProfileNote: profile => `Uloženo pro profil ${profile} — každý profil si uchovává vlastní motiv.`,
       installTitle: 'Nainstalovat z VS Code',
-      installDesc: 'Vložte ID rozšíření z Marketplace (např. dracula-theme.theme-dracula) a jeho barevný motiv se převede na desktopovou paletu.',
+      installDesc:
+        'Vložte ID rozšíření z Marketplace (např. dracula-theme.theme-dracula) a jeho barevný motiv se převede na desktopovou paletu.',
       installPlaceholder: 'vydavatel.rozšíření',
       installButton: 'Instalovat',
       installing: 'Instalace…',
@@ -457,8 +470,10 @@ export const cs = defineLocale({
       importedBadge: 'Importováno',
       pet: {
         title: 'Mazlíček',
-        intro: 'Přijměte animovaného mazlíčka Petdex, který plave nad aplikací a reaguje na to, co dělá OpenAmer — běží při spuštění nástrojů, slaví úspěch, smutní při chybách.',
-        restartHint: 'Mazlíčci vyžadují rychlý restart — běžící aplikace byla spuštěna před přidáním této funkce. Ukončete a znovu otevřete OpenAmer, pak se vraťte sem.',
+        intro:
+          'Přijměte animovaného mazlíčka Petdex, který plave nad aplikací a reaguje na to, co dělá OpenAmer — běží při spuštění nástrojů, slaví úspěch, smutní při chybách.',
+        restartHint:
+          'Mazlíčci vyžadují rychlý restart — běžící aplikace byla spuštěna před přidáním této funkce. Ukončete a znovu otevřete OpenAmer, pak se vraťte sem.',
         on: 'Zapnuto',
         off: 'Vypnuto',
         scaleTitle: 'Velikost',
@@ -468,7 +483,7 @@ export const cs = defineLocale({
         chooseTitle: 'Vyberte mazlíčka',
         chooseDesc: 'Výběr nainstaluje ho (pokud je potřeba) a aktivuje.',
         searchPlaceholder: 'Hledat mazlíčky…',
-        unreachable: "Nelze načíst galerii petdex. Zkontrolujte připojení a znovu otevřete tuto stránku.",
+        unreachable: 'Nelze načíst galerii petdex. Zkontrolujte připojení a znovu otevřete tuto stránku.',
         noMatch: query => `Žádné mazlíčky neodpovídají „${query}“.`,
         installedTag: 'nainstalováno',
         generatedTag: 'Vygenerováno',
@@ -477,7 +492,7 @@ export const cs = defineLocale({
         uninstall: name => `Odinstalovat ${name}`,
         delete: name => `Smazat ${name}`,
         deleteTitle: name => `Smazat ${name}?`,
-        deleteBody: "Toto trvale smaže mazlíčka — nelze ho znovu nainstalovat.",
+        deleteBody: 'Toto trvale smaže mazlíčka — nelze ho znovu nainstalovat.',
         deleteConfirm: 'Smazat',
         rename: name => `Přejmenovat ${name}`,
         renameTitle: 'Přejmenovat mazlíčka',
@@ -490,8 +505,8 @@ export const cs = defineLocale({
         exportFailed: slug => `Nelze exportovat ${slug}`,
         noneAvailable: 'Žádné mazlíčky k zapnutí momentálně nejsou k dispozici.',
         turnOnFailed: 'Nelze zapnout mazlíčka.',
-        turnOffFailed: 'Nelze vypnout mazlíčka.',
-      },
+        turnOffFailed: 'Nelze vypnout mazlíčka.'
+      }
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
@@ -502,25 +517,26 @@ export const cs = defineLocale({
       updates: 'Aktualizace',
       checkNow: 'Zkontrolovat nyní',
       checking: 'Kontrolování…',
-      seeWhatsNew: "Zobrazit novinky",
+      seeWhatsNew: 'Zobrazit novinky',
       updateNow: 'Aktualizovat nyní',
       releaseNotes: 'Poznámky k vydání',
-      onLatest: "Máte nejnovější verzi.",
+      onLatest: 'Máte nejnovější verzi.',
       installing: 'Právě se instaluje aktualizace.',
-      cantUpdate: "Tato sestava se nemůže aktualizovat zevnitř aplikace.",
-      cantReach: "Nepodařilo se spojit s aktualizačním serverem.",
+      cantUpdate: 'Tato sestava se nemůže aktualizovat zevnitř aplikace.',
+      cantReach: 'Nepodařilo se spojit s aktualizačním serverem.',
       tapCheck: 'Klepnutím na „Zkontrolovat nyní“ vyhledáte aktualizace.',
       updateReady: count => `K dispozici je nová aktualizace (včetně ${count} ${count === 1 ? 'změna' : 'změny'}).`,
       lastChecked: age => `Naposledy zkontrolováno ${age}`,
       justNowSuffix: ' · právě teď',
       automaticUpdates: 'Automatické aktualizace',
-      automaticUpdatesDesc: 'OpenAmer automaticky kontroluje aktualizace na pozadí a upozorní vás, když je jedna připravena.',
+      automaticUpdatesDesc:
+        'OpenAmer automaticky kontroluje aktualizace na pozadí a upozorní vás, když je jedna připravena.',
       branchCommit: (branch, commit) => `Větev ${branch} · Revize ${commit}`,
       never: 'nikdy',
       justNow: 'právě teď',
       minAgo: count => `před ${count} min`,
       hoursAgo: count => `před ${count} hod`,
-      daysAgo: count => `před ${count} dny`,
+      daysAgo: count => `před ${count} dny`
     },
     config: {
       none: 'Žádné',
@@ -536,7 +552,7 @@ export const cs = defineLocale({
       imported: 'Konfigurace importována',
       invalidJson: 'Neplatný JSON konfigurace',
       keepAwakeTitle: 'Zabránit uspání počítače',
-      keepAwakeDesc: 'Zabraňte uspání počítače, aby dlouhé nebo noční běhy pokračovaly. Displej se stále může ztmavit.',
+      keepAwakeDesc: 'Zabraňte uspání počítače, aby dlouhé nebo noční běhy pokračovaly. Displej se stále může ztmavit.'
     },
     credentials: {
       pasteKey: 'Vložit klíč',
@@ -546,7 +562,7 @@ export const cs = defineLocale({
       couldNotSave: 'Nelze uložit přihlašovací údaj.',
       remove: 'Odebrat',
       getKey: 'Získat klíč',
-      saving: 'Ukládání',
+      saving: 'Ukládání'
     },
     envActions: {
       actionsFor: label => `Akce pro ${label}`,
@@ -557,7 +573,7 @@ export const cs = defineLocale({
       revealValue: 'Zobrazit hodnotu',
       replace: 'Nahradit',
       set: 'Nastavit',
-      clear: 'Vymazat',
+      clear: 'Vymazat'
     },
     gateway: {
       loading: 'Načítání nastavení brány...',
@@ -565,21 +581,25 @@ export const cs = defineLocale({
       unavailableDesc: 'Desktopový IPC most nevystavuje nastavení brány.',
       title: 'Připojení brány',
       envOverride: 'Přepis env',
-      intro: 'OpenAmer Desktop ve výchozím nastavení spouští vlastní lokální bránu. Použijte vzdálenou bránu, když chcete, aby tato aplikace ovládala již běžící backend OpenAmer na jiném počítači nebo za důvěryhodným proxy. Vyberte níže profil, aby získal vlastní vzdálený hostitel.',
+      intro:
+        'OpenAmer Desktop ve výchozím nastavení spouští vlastní lokální bránu. Použijte vzdálenou bránu, když chcete, aby tato aplikace ovládala již běžící backend OpenAmer na jiném počítači nebo za důvěryhodným proxy. Vyberte níže profil, aby získal vlastní vzdálený hostitel.',
       appliesTo: 'Platí pro',
       allProfiles: 'Všechny profily',
       defaultConnection: 'Výchozí připojení pro každý profil, který nemá vlastní přepis.',
-      profileConnection: profile => `Připojení používané pouze při aktivním profilu „${profile}“. Zvolte Použít výchozí bránu pro odstranění jeho přepisu.`,
+      profileConnection: profile =>
+        `Připojení používané pouze při aktivním profilu „${profile}“. Zvolte Použít výchozí bránu pro odstranění jeho přepisu.`,
       envOverrideTitle: 'Proměnné prostředí ovládají tuto desktopovou relaci.',
-      envOverrideDesc: 'Odstraňte OPENAMER_DESKTOP_REMOTE_URL a OPENAMER_DESKTOP_REMOTE_TOKEN, aby se použilo uložené nastavení níže.',
+      envOverrideDesc:
+        'Odstraňte OPENAMER_DESKTOP_REMOTE_URL a OPENAMER_DESKTOP_REMOTE_TOKEN, aby se použilo uložené nastavení níže.',
       modeTitle: 'Režim připojení',
       localTitle: 'Lokální brána',
       localDesc: 'Spusťte privátní backend OpenAmer na localhostu. Je to výchozí a funguje offline.',
       inheritTitle: 'Použít výchozí bránu',
-      inheritDesc: "Odebrat přepsání tohoto profilu a použít výchozí připojení.",
+      inheritDesc: 'Odebrat přepsání tohoto profilu a použít výchozí připojení.',
       remoteTitle: 'Vzdálená brána',
       remoteDesc: 'Připojit desktopový shell k vzdálenému backendu OpenAmer.',
-      remoteAuthHint: 'Hostované brány používají OAuth nebo uživatelské jméno a heslo; u vlastních může být token relace.',
+      remoteAuthHint:
+        'Hostované brány používají OAuth nebo uživatelské jméno a heslo; u vlastních může být token relace.',
       cloudTitle: 'OpenAmer Cloud',
       cloudDesc: 'Přihlaste se jednou k OpenAmer Cloud a vyberte z agentů na svém účtu — žádná URL k vložení.',
       cloudSignInTitle: 'OpenAmer Cloud',
@@ -596,7 +616,7 @@ export const cs = defineLocale({
       cloudNoAgents: {
         before: 'Na tomto účtu nebyli nalezeni žádní agenti. Vytvořte jeden v ',
         linkText: 'Portál OpenAmer',
-        after: ', pak aktualizujte.',
+        after: ', pak aktualizujte.'
       },
       cloudRefresh: 'Aktualizovat',
       cloudConnect: 'Připojit',
@@ -620,12 +640,16 @@ export const cs = defineLocale({
       signOut: 'Odhlásit se',
       signInWith: provider => `Přihlásit se pomocí ${provider}`,
       authTitle: 'Autentizace',
-      authSignedInPassword: 'Tato brána používá uživatelské jméno a heslo. Jste přihlášen; relace se obnovuje automaticky.',
+      authSignedInPassword:
+        'Tato brána používá uživatelské jméno a heslo. Jste přihlášen; relace se obnovuje automaticky.',
       authSignedInOauth: 'Tato brána používá OAuth. Jste přihlášen; relace se obnovuje automaticky.',
-      authNeedsPassword: 'Tato brána používá uživatelské jméno a heslo. Přihlaste se, abyste autorizovali tuto desktopovou aplikaci.',
-      authNeedsOauth: provider => `Tato brána používá OAuth. Přihlaste se pomocí ${provider}, abyste autorizovali tuto desktopovou aplikaci.`,
+      authNeedsPassword:
+        'Tato brána používá uživatelské jméno a heslo. Přihlaste se, abyste autorizovali tuto desktopovou aplikaci.',
+      authNeedsOauth: provider =>
+        `Tato brána používá OAuth. Přihlaste se pomocí ${provider}, abyste autorizovali tuto desktopovou aplikaci.`,
       tokenTitle: 'Token relace',
-      tokenDesc: 'Token relace dashboardu používaný pro přístup k REST a WebSocket. Nechte prázdné, chcete-li zachovat uložený token.',
+      tokenDesc:
+        'Token relace dashboardu používaný pro přístup k REST a WebSocket. Nechte prázdné, chcete-li zachovat uložený token.',
       existingToken: value => `Stávající token ${value}`,
       savedToken: 'Uloženo',
       pasteSessionToken: 'Vložit token relace',
@@ -656,7 +680,8 @@ export const cs = defineLocale({
       applyFailed: 'Nepodařilo se aplikovat nastavení brány',
       saveFailed: 'Nepodařilo se uložit nastavení brány',
       sshTitle: 'Připojit přes SSH',
-      sshDesc: 'OpenAmer se spouští na vzdáleném počítači přes SSH a tuneluje se do této aplikace — nic nemusíte spouštět ani vystavovat. Vyžaduje funkční klíčový přístup SSH k hostiteli.',
+      sshDesc:
+        'OpenAmer se spouští na vzdáleném počítači přes SSH a tuneluje se do této aplikace — nic nemusíte spouštět ani vystavovat. Vyžaduje funkční klíčový přístup SSH k hostiteli.',
       sshTrustHint: 'První předložený klíč hostitele je důvěryhodný a připnutý; pozdější změny selžou uzavřeně.',
       sshHostTitle: 'Hostitel',
       sshHostDesc: 'user@host, nebo alias Host z ~/.ssh/config.',
@@ -680,18 +705,22 @@ export const cs = defineLocale({
       sshReachable: (host, platform) => `Dosažitelný: ${host} (${platform}) — OpenAmer nalezen`,
       sshIncompleteHost: 'Zadejte SSH host před připojením.',
       sshErrUnreachable: 'Nelze dosáhnout tohoto hostitele přes SSH. Zkontrolujte hostitele, port a síť.',
-      sshErrAuth: 'SSH autentizace selhala. Načtěte svůj klíč do ssh-agent (ssh-add) nebo nastavte IdentityFile v ~/.ssh/config — OpenAmer spouští ssh neinteraktivně.',
-      sshErrHostKey: 'Hostitelský klíč se ZMĚNIL od posledního připojení. Ověřte, že je to očekáváno, pak spusťte ssh-keygen -R <host> a znovu se připojte.',
-      sshErrNotInstalled: 'OpenAmer není nainstalován na vzdáleném hostiteli. Nainstalujte ho tam (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) nebo nastavte cestu k OpenAmer.',
-      sshErrPlatform: 'Nepodporovaná vzdálená platforma. Režim OpenAmer Desktop SSH podporuje vzdálené hostitele Linux, macOS a Windows.',
+      sshErrAuth:
+        'SSH autentizace selhala. Načtěte svůj klíč do ssh-agent (ssh-add) nebo nastavte IdentityFile v ~/.ssh/config — OpenAmer spouští ssh neinteraktivně.',
+      sshErrHostKey:
+        'Hostitelský klíč se ZMĚNIL od posledního připojení. Ověřte, že je to očekáváno, pak spusťte ssh-keygen -R <host> a znovu se připojte.',
+      sshErrNotInstalled:
+        'OpenAmer není nainstalován na vzdáleném hostiteli. Nainstalujte ho tam (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) nebo nastavte cestu k OpenAmer.',
+      sshErrPlatform:
+        'Nepodporovaná vzdálená platforma. Režim OpenAmer Desktop SSH podporuje vzdálené hostitele Linux, macOS a Windows.',
       sshErrTimeout: 'Připojení SSH vypršelo. Hostitel může být nedosažitelný nebo ve spánku.',
       sshErrUpdateRequired: 'Aktualizujte OpenAmer na vzdáleném hostiteli před připojením přes Desktop SSH.',
-      sshErrUnknown: 'Připojení SSH selhalo.',
+      sshErrUnknown: 'Připojení SSH selhalo.'
     },
     keys: {
       loading: 'Načítání API klíčů a přihlašovacích údajů...',
       failedLoad: 'Načtení API klíčů selhalo',
-      empty: 'V této kategorii ještě nic není nakonfigurováno.',
+      empty: 'V této kategorii ještě nic není nakonfigurováno.'
     },
     mcp: {
       loading: 'Načítání MCP serverů...',
@@ -743,7 +772,8 @@ export const cs = defineLocale({
       catalogInstallFailed: name => `Nepodařilo se nainstalovat ${name}`,
       catalogEnvPrompt: name => `${name} vyžaduje přihlašovací údaje`,
       catalogEnvRequired: 'Vyplňte požadované hodnoty před instalací.',
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} povoleno`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} povoleno`,
       statusConnecting: 'Připojování…',
       statusNeedsAuth: 'Vyžaduje ověření',
       statusError: 'Chyba',
@@ -756,7 +786,7 @@ export const cs = defineLocale({
       unsavedConnect: 'Neuloženo — uložte mcp.json pro připojení.',
       enableTool: tool => `Povolit ${tool}`,
       disableTool: tool => `Zakázat ${tool}`,
-      noOutput: 'Žádný výstup zatím.',
+      noOutput: 'Žádný výstup zatím.'
     },
     model: {
       loading: 'Načítání konfigurace modelu...',
@@ -777,46 +807,47 @@ export const cs = defineLocale({
       providerDefault: '(výchozí poskytovatele)',
       fallbackAdd: 'Přidat záložní',
       fallbackEmpty: 'Žádné záložní modely — používá se výchozí model, pokud neselže.',
-      notInCatalog: "není v seznamu modelů tohoto poskytovatele — volání může přejít na záložní.",
+      notInCatalog: 'není v seznamu modelů tohoto poskytovatele — volání může přejít na záložní.',
       tasks: {
         vision: {
           label: 'Vize',
-          hint: 'Analýza obrázků',
+          hint: 'Analýza obrázků'
         },
         web_extract: {
           label: 'Extrahování webu',
-          hint: 'Shrnutí stránky',
+          hint: 'Shrnutí stránky'
         },
         compression: {
           label: 'Komprese',
-          hint: 'Komprese kontextu',
+          hint: 'Komprese kontextu'
         },
         skills_hub: {
           label: 'Centrum dovedností',
-          hint: 'Vyhledávání dovedností',
+          hint: 'Vyhledávání dovedností'
         },
         approval: {
           label: 'Schválení',
-          hint: 'Chytré automatické schvalování',
+          hint: 'Chytré automatické schvalování'
         },
         mcp: {
           label: 'MCP',
-          hint: 'Směrování nástrojů MCP',
+          hint: 'Směrování nástrojů MCP'
         },
         title_generation: {
           label: 'Generování titulů',
-          hint: 'Názvy relací',
+          hint: 'Názvy relací'
         },
         curator: {
           label: 'Kurátor',
-          hint: 'Revize používání dovedností',
-        },
-      },
+          hint: 'Revize používání dovedností'
+        }
+      }
     },
     providers: {
       connectAccount: 'Připojit účet',
       haveApiKey: 'Máte místo toho API klíč?',
-      intro: 'Přihlaste se pomocí předplatného — není potřeba kopírovat API klíč. OpenAmer spustí přihlášení v prohlížeči za vás, přímo v aplikaci.',
+      intro:
+        'Přihlaste se pomocí předplatného — není potřeba kopírovat API klíč. OpenAmer spustí přihlášení v prohlížeči za vás, přímo v aplikaci.',
       connected: 'Připojeno',
       collapse: 'Sbalit',
       connectAnother: 'Připojit jiného poskytovatele',
@@ -826,7 +857,8 @@ export const cs = defineLocale({
       removeConfirm: provider => `Odebrat ${provider}?`,
       removeExternalGeneric: provider => `${provider} spravuje jeho vlastní CLI — odeberte ho tam.`,
       removeKeyManaged: provider => `${provider} je nakonfigurován z API klíče. Odeberte ho z API klíčů.`,
-      removeTerminalConfirm: (provider, command) => `Odpojit ${provider}? Tím se v terminálu spustí "${command}" pro vymazání přihlašovacích údajů.`,
+      removeTerminalConfirm: (provider, command) =>
+        `Odpojit ${provider}? Tím se v terminálu spustí "${command}" pro vymazání přihlašovacích údajů.`,
       removeTerminalRunning: provider => `Probíhá odpojení ${provider} v terminálu…`,
       removedTitle: 'Účet odebrán',
       removedMessage: provider => `${provider} byl odebrán.`,
@@ -836,14 +868,16 @@ export const cs = defineLocale({
       noKeysMatch: 'Žádní poskytovatelé neodpovídají vašemu hledání.',
       localEndpoint: {
         title: 'Lokální / vlastní koncový bod',
-        description: 'Nasměrujte OpenAmer na libovolný koncový bod kompatibilní s OpenAI (Zyphra, vLLM, llama.cpp, Ollama atd.).',
+        description:
+          'Nasměrujte OpenAmer na libovolný koncový bod kompatibilní s OpenAI (Zyphra, vLLM, llama.cpp, Ollama atd.).'
       },
-      loading: 'Načítání poskytovatelů...',
+      loading: 'Načítání poskytovatelů...'
     },
     sessions: {
       loading: 'Načítání archivovaných relací…',
       archivedTitle: 'Archivované relace',
-      archivedIntro: 'Archivované chaty jsou skryté z postranního panelu, ale zachovávají všechny své zprávy. Ctrl/⌘-klikněte na chat v postranním panelu pro jeho archivaci.',
+      archivedIntro:
+        'Archivované chaty jsou skryté z postranního panelu, ale zachovávají všechny své zprávy. Ctrl/⌘-klikněte na chat v postranním panelu pro jeho archivaci.',
       emptyArchivedTitle: 'Nic nearchivováno',
       emptyArchivedDesc: 'Archivujte chat, abyste ho skryli zde.',
       unarchive: 'Obnovit z archivu',
@@ -852,12 +886,14 @@ export const cs = defineLocale({
       restored: 'Obnoveno',
       deleteConfirm: title => `Trvale smazat "${title}"? Toto nelze vrátit.`,
       autoArchiveTitle: 'Automaticky archivovat neaktivní chaty',
-      autoArchiveDesc: "Automaticky archivujte chaty, které jste dlouho nepoužívali. Připnuté chaty nikdy nejsou archivovány a nic není smazáno — archivované chaty se jen přesunou sem.",
+      autoArchiveDesc:
+        'Automaticky archivujte chaty, které jste dlouho nepoužívali. Připnuté chaty nikdy nejsou archivovány a nic není smazáno — archivované chaty se jen přesunou sem.',
       autoArchiveDaysLabel: 'Archivovat po',
       autoArchiveDaysUnit: 'dnech neaktivity',
       autoArchiveFailed: 'Nepodařilo se aktualizovat automatické archivování',
       defaultDirTitle: 'Výchozí adresář projektu',
-      defaultDirDesc: 'Nové seance začínají ve této složce, pokud nevyberete jinou. Nechte to nenastavené pro použití domovského adresáře.',
+      defaultDirDesc:
+        'Nové seance začínají ve této složce, pokud nevyberete jinou. Nechte to nenastavené pro použití domovského adresáře.',
       defaultDirUpdated: 'Výchozí adresář projektu aktualizován — spusťte nový chat (Ctrl/⌘+N), aby se projevilo',
       defaultsTo: label => `Výchozí je ${label}.`,
       change: 'Změnit',
@@ -868,7 +904,7 @@ export const cs = defineLocale({
       unarchiveFailed: 'Obnova z archivu selhala',
       deleteFailed: 'Smazání selhalo',
       updateDirFailed: 'Nepodařilo se aktualizovat výchozí adresář',
-      clearDirFailed: 'Nepodařilo se vymazat výchozí adresář',
+      clearDirFailed: 'Nepodařilo se vymazat výchozí adresář'
     },
     toolsets: {
       loadingConfig: 'Načítání konfigurace',
@@ -886,20 +922,23 @@ export const cs = defineLocale({
       selectedMessage: provider => `${provider} je nyní aktivní.`,
       failedSelect: provider => `Nepodařilo se vybrat ${provider}`,
       failedLoad: 'Načtení konfigurace nástroje selhalo',
-      noProviderOptions: 'Tato sada nástrojů nemá možnosti poskytovatele — povolte ji, aby fungovala s vaším nastavením.',
+      noProviderOptions:
+        'Tato sada nástrojů nemá možnosti poskytovatele — povolte ji, aby fungovala s vaším nastavením.',
       noProviders: 'Pro tuto sadu nástrojů momentálně nejsou k dispozici žádní poskytovatelé.',
       ready: 'Připraveno',
       needsSignIn: 'Vyžaduje přihlášení',
       needsSetup: 'Vyžaduje nastavení',
       openamerIncluded: 'Zahrnuto v předplatném OpenAmer — přihlaste se do OpenAmer Portal pro aktivaci.',
       openamerAuthNeededTitle: 'Přihlásit se do OpenAmer Portal',
-      openamerAuthNeededMessage: provider => `${provider} je uloženo, ale nebude aktivováno, dokud se nepřihlásíte do OpenAmer Portal.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} je uloženo, ale nebude aktivováno, dokud se nepřihlásíte do OpenAmer Portal.`,
       openamerAuthSignIn: 'Přihlásit se',
       openamerAuthDoneTitle: 'OpenAmer Portal připojen',
       openamerAuthDoneMessage: 'Vaše back-endy předplatného jsou nyní aktivní.',
       openamerAuthFailed: 'Přihlášení do OpenAmer Portal nebylo dokončeno',
       noApiKeyRequired: 'API klíč není vyžadován.',
-      postSetupHint: step => `Tento back-end vyžaduje jednorázovou instalaci (${step}). Běží na tomto počítači — může trvat několik minut.`,
+      postSetupHint: step =>
+        `Tento back-end vyžaduje jednorázovou instalaci (${step}). Běží na tomto počítači — může trvat několik minut.`,
       postSetupInstalledHint: 'Nainstalováno. Spusťte nastavení znovu pouze v případě problému.',
       postSetupRun: 'Spustit nastavení',
       postSetupRerun: 'Spustit nastavení znovu',
@@ -940,9 +979,9 @@ export const cs = defineLocale({
         selectedTitle: 'Backend vybrán',
         selectedMessage: backend => `Terminálové příkazy nyní běží přes ${backend}. Platí pro nové relace.`,
         failedSelect: backend => `Nepodařilo se vybrat ${backend}`,
-        needsSetupHint: 'Tento backend můžete vybrat nyní — příkazy selžou, dokud není nastavení dokončeno.',
-      },
-    },
+        needsSetupHint: 'Tento backend můžete vybrat nyní — příkazy selžou, dokud není nastavení dokončeno.'
+      }
+    }
   },
   skills: {
     tabSkills: 'Dovednosti',
@@ -962,7 +1001,8 @@ export const cs = defineLocale({
     noDescription: 'Bez popisu.',
     configured: 'Nakonfigurováno',
     needsKeys: 'Vyžaduje klíče',
-    visionModelHint: 'Vize používá vaši pomocnou konfiguraci modelu — model schopný obrázků se vybírá tam, ne podle poskytovatele zde.',
+    visionModelHint:
+      'Vize používá vaši pomocnou konfiguraci modelu — model schopný obrázků se vybírá tam, ne podle poskytovatele zde.',
     visionModelLink: 'Vyberte model vize v Nastavení → Modely',
     toolsetsEnabled: (enabled, total) => `${enabled}/${total} sady nástrojů povoleny`,
     configureToolset: label => `Konfigurovat ${label}`,
@@ -988,7 +1028,7 @@ export const cs = defineLocale({
     provenance: {
       agent: 'Naučeno',
       bundled: 'Vestavěné',
-      hub: 'Centrum',
+      hub: 'Centrum'
     },
     emptyNoneFound: noun => `Žádné ${noun} nenalezeno`,
     emptyNothingMatches: query => `Nic neodpovídá „${query}“.`,
@@ -1006,9 +1046,11 @@ export const cs = defineLocale({
       connectingHubs: 'Připojování k centrům dovedností...',
       connectedHubs: 'Připojená centra:',
       featured: 'Doporučené dovednosti',
-      landingHint: 'Prohledejte centrum pro instalovatelné dovednosti z oficiálního indexu, GitHub a komunitních zdrojů.',
+      landingHint:
+        'Prohledejte centrum pro instalovatelné dovednosti z oficiálního indexu, GitHub a komunitních zdrojů.',
       noResults: 'V centru nebyly nalezeny žádné odpovídající dovednosti.',
-      resultCount: (count, ms) => `${count} ${count === 1 ? 'výsledek' : 'výsledky'}${ms !== null ? ` in ${ms}ms` : ''}`,
+      resultCount: (count, ms) =>
+        `${count} ${count === 1 ? 'výsledek' : 'výsledky'}${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `Vypršel časový limit: ${sources}`,
       installed: 'Nainstalováno',
       install: 'Nainstalovat',
@@ -1026,7 +1068,7 @@ export const cs = defineLocale({
       trust: {
         builtin: 'vestavěná',
         trusted: 'důvěryhodná',
-        community: 'komunitní',
+        community: 'komunitní'
       },
       verdictSafe: 'Bezpečné',
       verdictCaution: 'Pozor',
@@ -1044,13 +1086,14 @@ export const cs = defineLocale({
       loadFailed: 'Centrum dovedností se nepodařilo načíst',
       previewFailed: 'Náhled dovednosti selhal',
       scanFailed: 'Bezpečnostní skenování selhalo',
-      searchFailed: 'Hledání v centru selhalo',
+      searchFailed: 'Hledání v centru selhalo'
     },
     tabPlugins: 'Pluginy',
     searchPlugins: 'Hledat pluginy...',
     pluginsCount: n => `Pluginy: ${n}`,
     pluginsEmptyTitle: 'Žádné pluginy nenalezeny',
-    pluginsEmptyDesc: 's instalujte jeden z Git repozitáře výše — pluginy agenta zůstávají neaktivní, dokud nejsou zapnuto.',
+    pluginsEmptyDesc:
+      's instalujte jeden z Git repozitáře výše — pluginy agenta zůstávají neaktivní, dokud nejsou zapnuto.',
     pluginsNoMatch: 'Žádný plugin neodpovídá vyhledávání',
     pluginsLoadFailed: 'Nepodařilo se načíst pluginy',
     pluginsInstall: 'Nainstalovat',
@@ -1064,9 +1107,10 @@ export const cs = defineLocale({
     pluginsSearchFailed: 'Vyhledávání na GitHubu selhalo',
     pluginsDiscoverAction: query => `Hledat na GitHubu "${query}"`,
     pluginsDiscoverResults: (n, query) => `${n} repozitářů označených openamer-plugin pro "${query}"`,
-    pluginsDiscoverEmpty: query => `Na GitHubu nic pro "${query}" — vyhledávání nachází pouze repozitáře s tématem openamer-plugin a neautentizované vyhledávání na GitHubu má limit požadavků. Místo toho nainstalujte přesný vlastník/repo výše.`,
+    pluginsDiscoverEmpty: query =>
+      `Na GitHubu nic pro "${query}" — vyhledávání nachází pouze repozitáře s tématem openamer-plugin a neautentizované vyhledávání na GitHubu má limit požadavků. Místo toho nainstalujte přesný vlastník/repo výše.`,
     pluginsStatusInactive: 'neaktivní',
-    pluginsToggleFailed: 'Nepodařilo se změnit stav pluginu',
+    pluginsToggleFailed: 'Nepodařilo se změnit stav pluginu'
   },
   starmap: {
     title: 'Graf paměti',
@@ -1083,7 +1127,8 @@ export const cs = defineLocale({
     emptyTitle: 'Zatím nic nenaučeno',
     emptyDesc: 'Jak OpenAmer vytváří dovednosti a paměti pro vaši práci, zobrazují se zde.',
     share: 'Sdílet mapu',
-    shareHint: 'Zkopírujte kód pro sdílení této mapy, nebo vložte kód pro načtení. Obsahuje pouze rozvržení, ne vaši paměť ani text dovedností.',
+    shareHint:
+      'Zkopírujte kód pro sdílení této mapy, nebo vložte kód pro načtení. Obsahuje pouze rozvržení, ne vaši paměť ani text dovedností.',
     shareTitle: 'Import / export mapy',
     sharePlaceholder: 'Vložit kód mapy…',
     copy: 'Zkopírovat kód mapy',
@@ -1093,7 +1138,7 @@ export const cs = defineLocale({
     importEmpty: 'Vložte kód mapy pro načtení.',
     importSuccess: nodes => `Načtena mapa s ${nodes} ${nodes === 1 ? 'uzel' : 'uzly'}.`,
     importedBadge: 'importovaná mapa',
-    resetToMine: 'Zpět na mou mapu',
+    resetToMine: 'Zpět na mou mapu'
   },
   agents: {
     close: 'Zavřít agenty',
@@ -1123,7 +1168,7 @@ export const cs = defineLocale({
     ageDays: days => `před ${days} dny`,
     durationSeconds: seconds => `${seconds} s`,
     durationMinutes: (minutes, seconds) => `${minutes} m ${seconds} s`,
-    tokens: value => `${value} tokenů`,
+    tokens: value => `${value} tokenů`
   },
   commandCenter: {
     close: 'Zavřít centrum příkazů',
@@ -1153,7 +1198,7 @@ export const cs = defineLocale({
       generatedTag: 'Vygenerováno',
       adoptFailed: 'Nelze adoptovat toho mazlíčka.',
       toggleFailed: 'Nelze přepnout mazlíčka.',
-      noneAvailable: 'Žádné mazlíčky k dispozici — vyberte jeden níže k instalaci.',
+      noneAvailable: 'Žádné mazlíčky k dispozici — vyberte jeden níže k instalaci.'
     },
     generatePet: {
       title: 'Vygenerovat mazlíčka',
@@ -1182,7 +1227,7 @@ export const cs = defineLocale({
       referenceImageTooLarge: 'Referenční obrázek je příliš velký. Použijte obrázek do 16 MB.',
       referenceImageInvalid: 'Nelze přečíst referenční obrázek. Zkuste PNG, JPG, WebP nebo GIF.',
       adopt: 'Přijmout',
-      startOver: 'Začít znovu',
+      startOver: 'Začít znovu'
     },
     installTheme: {
       title: 'Nainstalovat téma…',
@@ -1194,7 +1239,7 @@ export const cs = defineLocale({
       install: 'Nainstalovat',
       installing: 'Instalace...',
       installed: 'Nainstalováno',
-      installs: count => `${count} instalací`,
+      installs: count => `${count} instalací`
     },
     settingsFields: 'Pole nastavení',
     mcpServers: 'MCP servery',
@@ -1203,49 +1248,49 @@ export const cs = defineLocale({
       maintenance: 'Údržba',
       sessions: 'Relace',
       system: 'Systém',
-      usage: 'Využití',
+      usage: 'Využití'
     },
     sectionDescriptions: {
       maintenance: 'Diagnostika, zálohy, kurátor a paměťová data',
       sessions: 'Hledat a spravovat relace',
       system: 'Stav, protokoly a systémové akce',
-      usage: 'Tokeny, náklady a aktivita dovedností v čase',
+      usage: 'Tokeny, náklady a aktivita dovedností v čase'
     },
     nav: {
       newChat: {
         title: 'Nová relace',
-        detail: 'Spustit novou relaci',
+        detail: 'Spustit novou relaci'
       },
       settings: {
         title: 'Nastavení',
-        detail: 'Konfigurovat desktop OpenAmer',
+        detail: 'Konfigurovat desktop OpenAmer'
       },
       skills: {
         title: 'Schopnosti',
-        detail: 'Dovednosti, nástroje a servery MCP',
+        detail: 'Dovednosti, nástroje a servery MCP'
       },
       messaging: {
         title: 'Zprávy',
-        detail: 'Nastavit Telegram, Slack, Discord a další',
+        detail: 'Nastavit Telegram, Slack, Discord a další'
       },
       artifacts: {
         title: 'Artefakty',
-        detail: 'Procházet vygenerované výstupy',
-      },
+        detail: 'Procházet vygenerované výstupy'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'Panel relací',
-        detail: 'Hledat, připnout a spravovat relace',
+        detail: 'Hledat, připnout a spravovat relace'
       },
       system: {
         title: 'Systémový panel',
-        detail: 'Stav brány, protokoly, restart/aktualizace',
+        detail: 'Stav brány, protokoly, restart/aktualizace'
       },
       usage: {
         title: 'Panel využití',
-        detail: 'Tokeny, náklady a aktivita dovedností',
-      },
+        detail: 'Tokeny, náklady a aktivita dovedností'
+      }
     },
     providerNavigate: 'Navigovat',
     providerSessions: 'Relace',
@@ -1333,8 +1378,8 @@ export const cs = defineLocale({
       actionStarted: name => `${name} spuštěn — sledování logu...`,
       actionFailed: name => `${name} se nepodařilo spustit`,
       running: 'Běží...',
-      viewLog: 'Protokol akcí',
-    },
+      viewLog: 'Protokol akcí'
+    }
   },
   messaging: {
     search: 'Hledání zpráv...',
@@ -1349,7 +1394,7 @@ export const cs = defineLocale({
       not_configured: 'Vyžaduje nastavení',
       pending_restart: 'Potřebný restart',
       retrying: 'Opakování',
-      startup_failed: 'Start selhal',
+      startup_failed: 'Start selhal'
     },
     unknown: 'Neznámé',
     hintPendingRestart: 'Restartujte bránu z panelu stavu, aby se změna projevila.',
@@ -1388,127 +1433,126 @@ export const cs = defineLocale({
       TELEGRAM_BOT_TOKEN: {
         label: 'Token bota',
         help: 'Vytvořte bota přes @BotFather a vložte token, který vám dá.',
-        placeholder: 'Vložte token Telegram bota',
+        placeholder: 'Vložte token Telegram bota'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'Povolená ID uživatelů Telegram',
-        help: 'Doporučeno. Čárkou oddělená číselná ID z @userinfobot. Bez toho může kdokoliv posílat DM vašemu botu.',
+        help: 'Doporučeno. Čárkou oddělená číselná ID z @userinfobot. Bez toho může kdokoliv posílat DM vašemu botu.'
       },
       TELEGRAM_PROXY: {
         label: 'URL proxy',
-        help: 'Potřebné jen v sítích, kde je Telegram zablokován.',
+        help: 'Potřebné jen v sítích, kde je Telegram zablokován.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Token bota',
-        help: 'Vytvořte aplikaci v Discord Developer Portal, přidejte bota a vložte jeho token.',
+        help: 'Vytvořte aplikaci v Discord Developer Portal, přidejte bota a vložte jeho token.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'Povolená ID uživatelů Discord',
-        help: 'Doporučeno. Čárkou oddělená ID uživatelů Discord.',
+        help: 'Doporučeno. Čárkou oddělená ID uživatelů Discord.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Styl odpovědi',
-        help: 'first, all, nebo off.',
+        help: 'first, all, nebo off.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Povolit všem uživatelům Discord',
-        help: 'Jen pro vývoj. Pokud je zapnuto, kdokoliv může posílat DM botu bez allowlistu.',
+        help: 'Jen pro vývoj. Pokud je zapnuto, kdokoliv může posílat DM botu bez allowlistu.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'ID domovského kanálu',
-        help: 'Kanál, kam bot posílá proaktivní zprávy (výstup cron, připomínky).',
+        help: 'Kanál, kam bot posílá proaktivní zprávy (výstup cron, připomínky).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Název domovského kanálu',
-        help: 'Zobrazovaný název domovského kanálu v logu a stavovém výstupu.',
+        help: 'Zobrazovaný název domovského kanálu v logu a stavovém výstupu.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Povolit všem uživatelům iMessage',
-        help: 'Pokud je zapnuto, přeskočí se allowlist BlueBubbles.',
+        help: 'Pokud je zapnuto, přeskočí se allowlist BlueBubbles.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Povolit všem uživatelům Mattermost',
+        label: 'Povolit všem uživatelům Mattermost'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Domovský kanál',
+        label: 'Domovský kanál'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Povolit všem uživatelům QQ',
+        label: 'Povolit všem uživatelům QQ'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'Domovský kanál QQ',
-        help: 'Výchozí kanál nebo skupina pro doručování cron.',
+        help: 'Výchozí kanál nebo skupina pro doručování cron.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'Název domovského kanálu QQ',
+        label: 'Název domovského kanálu QQ'
       },
       SLACK_BOT_TOKEN: {
         label: 'Token bota Slack',
         help: 'Použijte token bota z OAuth & Permissions po instalaci vaší Slack aplikace.',
-        placeholder: 'Vložte token bota Slack',
+        placeholder: 'Vložte token bota Slack'
       },
       SLACK_APP_TOKEN: {
         label: 'Token aplikace Slack',
         help: 'Použijte token úrovně aplikace vyžadovaný pro Socket Mode.',
-        placeholder: 'Vložte token aplikace Slack',
+        placeholder: 'Vložte token aplikace Slack'
       },
       SLACK_ALLOWED_USERS: {
         label: 'Povolená ID uživatelů Slack',
-        help: 'Doporučeno. ID uživatelů Slack oddělená čárkami.',
+        help: 'Doporučeno. ID uživatelů Slack oddělená čárkami.'
       },
       MATTERMOST_URL: {
         label: 'URL serveru',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Token bota',
+        label: 'Token bota'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'Povolená ID uživatelů',
-        help: 'Doporučeno. ID uživatelů Mattermost oddělená čárkami.',
+        help: 'Doporučeno. ID uživatelů Mattermost oddělená čárkami.'
       },
       MATRIX_HOMESERVER: {
         label: 'URL domovského serveru',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Přístupový token',
+        label: 'Přístupový token'
       },
       MATRIX_USER_ID: {
         label: 'ID uživatele bota',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'Povolená ID uživatelů Matrix',
-        help: 'Doporučeno. ID uživatelů oddělená čárkami ve formátu @user:server.',
+        help: 'Doporučeno. ID uživatelů oddělená čárkami ve formátu @user:server.'
       },
       SIGNAL_HTTP_URL: {
         label: 'URL mostu Signal',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'URL běžícího REST mostu signal-cli.',
+        help: 'URL běžícího REST mostu signal-cli.'
       },
       SIGNAL_ACCOUNT: {
         label: 'Telefonní číslo',
-        help: 'Číslo registrované u vašeho signal-cli mostu.',
+        help: 'Číslo registrované u vašeho signal-cli mostu.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Povolení uživatelé Signal',
-        help: 'Doporučeno. Identifikátory Signal oddělené čárkami.',
+        help: 'Doporučeno. Identifikátory Signal oddělené čárkami.'
       },
       WHATSAPP_ENABLED: {
         label: 'Povolit WhatsApp most',
-        help: 'Nastaví se automaticky přepínačem níže. Nechte beze změny, pokud nevíte, že to potřebujete.',
+        help: 'Nastaví se automaticky přepínačem níže. Nechte beze změny, pokud nevíte, že to potřebujete.'
       },
       WHATSAPP_MODE: {
-        label: 'Režim mostu',
+        label: 'Režim mostu'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Povolení uživatelé WhatsApp',
-        help: 'Doporučeno. Telefonní čísla nebo WhatsApp ID oddělená čárkami.',
-      },
+        help: 'Doporučeno. Telefonní čísla nebo WhatsApp ID oddělená čárkami.'
+      }
     },
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   webhooks: {
     search: 'Hledat webhooky...',
@@ -1518,7 +1562,8 @@ export const cs = defineLocale({
     hint: 'Změny předplatných se znovu načtou, jakmile běží přijímač. Zakázaná předplatná odmítají příchozí události.',
     empty: 'Zatím žádná předplatná webhooků.',
     disabledTitle: 'Přijímač webhooků zakázán',
-    disabledBody: 'Webhooky jsou samostatná platforma brány. Povolte je zde pro příjem příchozích HTTP událostí; chatové kanály jsou potřeba jen při doručení předplatného do Telegramu, Discordu, Slacku nebo jiného kanálu.',
+    disabledBody:
+      'Webhooky jsou samostatná platforma brány. Povolte je zde pro příjem příchozích HTTP událostí; chatové kanály jsou potřeba jen při doručení předplatného do Telegramu, Discordu, Slacku nebo jiného kanálu.',
     enable: 'Povolit webhooky',
     enabling: 'Povolování...',
     enabled: (name: string) => `Povoleno: "${name}"`,
@@ -1571,8 +1616,8 @@ export const cs = defineLocale({
       discord: 'Discord',
       slack: 'Slack',
       email: 'E-mail',
-      github_comment: 'Komentář na GitHubu',
-    },
+      github_comment: 'Komentář na GitHubu'
+    }
   },
   profiles: {
     close: 'Zavřít profily',
@@ -1650,7 +1695,7 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
     failedLoadSoul: 'Nepodařilo se načíst SOUL.md',
     failedSaveSoul: 'Nepodařilo se uložit SOUL.md',
     failedCreate: 'Nepodařilo se vytvořit profil',
-    failedRename: 'Nepodařilo se přejmenovat profil',
+    failedRename: 'Nepodařilo se přejmenovat profil'
   },
   cron: {
     close: 'Zavřít cron',
@@ -1665,14 +1710,14 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
       paused: 'pozastaveno',
       disabled: 'zakázáno',
       error: 'chyba',
-      completed: 'dokončeno',
+      completed: 'dokončeno'
     },
     deliveryLabels: {
       local: 'Tento počítač',
       telegram: 'Telegram',
       discord: 'Discord',
       slack: 'Slack',
-      email: 'E-mail',
+      email: 'E-mail'
     },
     scheduleLabels: {
       daily: 'Denně',
@@ -1681,7 +1726,7 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
       monthly: 'Měsíčně',
       hourly: 'Hodinově',
       'every-15-minutes': 'Každých 15 minut',
-      custom: 'Vlastní',
+      custom: 'Vlastní'
     },
     scheduleHints: {
       daily: 'Každý den v 9:00',
@@ -1690,7 +1735,7 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
       monthly: 'První den měsíce v 9:00',
       hourly: 'Na začátku každé hodiny',
       'every-15-minutes': 'Každých 15 minut',
-      custom: 'Cron syntax nebo přirozený jazyk',
+      custom: 'Cron syntax nebo přirozený jazyk'
     },
     days: {
       '0': 'Neděle',
@@ -1700,7 +1745,7 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
       '4': 'Čtvrtek',
       '5': 'Pátek',
       '6': 'Sobota',
-      '7': 'Neděle',
+      '7': 'Neděle'
     },
     dayFallback: value => `den ${value}`,
     everyDayAt: time => `Každý den v ${time}`,
@@ -1710,7 +1755,8 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
     topOfHour: 'Na začátku každé hodiny',
     everyHourAt: minute => `Každou hodinu v :${minute}`,
     newCron: 'Nový cron',
-    emptyDescNew: 'Naplánujte spuštění dotazu podle cron výrazu. OpenAmer ho spustí a doručí výsledky do vybraného cíle.',
+    emptyDescNew:
+      'Naplánujte spuštění dotazu podle cron výrazu. OpenAmer ho spustí a doručí výsledky do vybraného cíle.',
     emptyDescSearch: 'Zkuste širší vyhledávací dotaz.',
     emptyTitleNew: 'Zatím žádné naplánované úlohy',
     emptyTitleSearch: 'Žádné shody',
@@ -1747,7 +1793,8 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
     editTitle: 'Upravit cron úlohu',
     createTitle: 'Nová cron úloha',
     editDesc: 'Aktualizovat plán, prompt nebo cíl doručení. Změny se projeví při příštím spuštění.',
-    createDesc: 'Naplánovat prompt pro automatické spuštění. Použijte cron syntaxi nebo přirozený výraz jako „každých 15 minut“.',
+    createDesc:
+      'Naplánovat prompt pro automatické spuštění. Použijte cron syntaxi nebo přirozený výraz jako „každých 15 minut“.',
     nameLabel: 'Název',
     namePlaceholder: 'Ranní briefing',
     promptLabel: 'Výzva',
@@ -1769,7 +1816,7 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
     createAction: 'Vytvořit cron',
     tabs: {
       jobs: 'Úlohy',
-      blueprints: 'Šablony',
+      blueprints: 'Šablony'
     },
     blueprints: {
       tab: 'Plány',
@@ -1783,8 +1830,8 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
       loading: 'Načítání plánů…',
       failedLoad: 'Načtení plánů selhalo',
       emptyTitle: 'Žádné plány nejsou k dispozici',
-      emptyDesc: 'Na tomto backendu nejsou k dispozici žádné plány automatizace.',
-    },
+      emptyDesc: 'Na tomto backendu nejsou k dispozici žádné plány automatizace.'
+    }
   },
   artifacts: {
     search: 'Hledat artefakty…',
@@ -1818,14 +1865,14 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
     kindLink: 'odkaz',
     chat: 'Konverzace',
     copyUrl: 'Zkopírovat URL',
-    copyPath: 'Zkopírovat cestu',
+    copyPath: 'Zkopírovat cestu'
   },
   sidebar: {
     nav: {
       'new-session': 'Nová relace',
       skills: 'Schopnosti',
       messaging: 'Zasílání zpráv',
-      artifacts: 'Artefakty',
+      artifacts: 'Artefakty'
     },
     searchAria: 'Hledat relace',
     searchPlaceholder: 'Hledat relace…',
@@ -1857,7 +1904,7 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
       namePlaceholder: 'např. Skunkworks',
       foldersLabel: 'Složky',
       ideaLabel: 'Nápad',
-      ideaPlaceholder: "O čem je tento projekt? (uloženo do IDEA.md)",
+      ideaPlaceholder: 'O čem je tento projekt? (uloženo do IDEA.md)',
       ideaGenerate: 'Vygenerovat nápad',
       ideaGenerating: 'Generování…',
       ideaShuffle: 'Zamíchat šablony',
@@ -1877,8 +1924,10 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
       copyPath: 'Zkopírovat cestu',
       removeFromSidebar: 'Skrýt z postranního panelu',
       createFailed: 'Nepodařilo se vytvořit projekt',
-      staleBackend: 'Aktualizujte backend OpenAmer pro vytváření projektů – váš backend je starší než tato desktopová aplikace (Nastavení → Aktualizace → Backend).',
-      deleteConfirm: 'Toto odstraní uložený projekt z OpenAmer. Soubory, git repozitáře a worktrees zůstanou nezměněny.',
+      staleBackend:
+        'Aktualizujte backend OpenAmer pro vytváření projektů – váš backend je starší než tato desktopová aplikace (Nastavení → Aktualizace → Backend).',
+      deleteConfirm:
+        'Toto odstraní uložený projekt z OpenAmer. Soubory, git repozitáře a worktrees zůstanou nezměněny.',
       startWork: 'Nový worktree',
       newWorktreeTitle: 'Nový worktree',
       newWorktreeDesc: 'Nazvěte větev pro tento worktree.',
@@ -1899,13 +1948,15 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
       noBranches: 'Žádné větve nenalezeny',
       removeWorktree: 'Odstranit worktree',
       removeWorktreeFailed: 'Nepodařilo se odstranit worktree (necommitované změny?)',
-      removeWorktreeConfirm: 'Odebrat z gitu (smaže adresář worktree; větev zůstane), nebo jen skrýt řádek z postranního panelu a nechat worktree na disku.',
-      removeWorktreeDirty: 'Tento worktree má necommitované změny. Vynutit odstranění (zahodí změny), nebo jen skrýt řádek a nechat ho na disku.',
+      removeWorktreeConfirm:
+        'Odebrat z gitu (smaže adresář worktree; větev zůstane), nebo jen skrýt řádek z postranního panelu a nechat worktree na disku.',
+      removeWorktreeDirty:
+        'Tento worktree má necommitované změny. Vynutit odstranění (zahodí změny), nebo jen skrýt řádek a nechat ho na disku.',
       forceRemove: 'Vynutit odstranění',
       enter: label => `Otevřít ${label}`,
       reorder: label => `Přesunout ${label}`,
       toggle: label => `Přepnout ${label} relace`,
-      back: 'Všechny projekty',
+      back: 'Všechny projekty'
     },
     newSessionIn: label => `Nová relace v ${label}`,
     showMoreIn: (count, label) => `Zobrazit ${count} dalších v ${label}`,
@@ -1943,15 +1994,15 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
       ageNow: 'teď',
       ageDay: 'd',
       ageHour: 'h',
-      ageMin: 'm',
+      ageMin: 'm'
     },
     dateDivider: {
       today: 'Dříve dnes',
       yesterday: 'Včera',
       thisWeek: 'Dříve tento týden',
       lastWeek: 'Minulý týden',
-      thisMonth: 'Dříve tento měsíc',
-    },
+      thisMonth: 'Dříve tento měsíc'
+    }
   },
   composer: {
     message: 'Zpráva',
@@ -1962,20 +2013,20 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
     newSessionPlaceholders: [
       'Co vytváříme?',
       'Dej OpenAmer úkol',
-      "Co máš na mysli?",
+      'Co máš na mysli?',
       'Popiš, co potřebuješ',
       'Co bychom měli řešit?',
       'Zeptejte se čehokoli',
-      'Začněte s cílem',
+      'Začněte s cílem'
     ],
     followUpPlaceholders: [
       'Pošlete doplněk',
       'Přidejte více kontextu',
       'Upřesněte požadavek',
-      "Co dál?",
+      'Co dál?',
       'Pokračujte',
       'Posuňte to dál',
-      'Upravte nebo pokračujte',
+      'Upravte nebo pokračujte'
     ],
     startVoice: 'Začít hlasový rozhovor',
     queueMessage: 'Zařadit zprávu do fronty',
@@ -2011,7 +2062,7 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
       '/resume': 'pokračovat v předchozí relaci',
       '/details': 'ovládat úroveň detailu přepisu',
       '/copy': 'zkopírovat výběr nebo poslední zprávu asistence',
-      '/quit': 'ukončit OpenAmer',
+      '/quit': 'ukončit OpenAmer'
     },
     hotkeyDescs: {
       'composer.mention': 'odkazovat soubory, složky, URL, git',
@@ -2021,7 +2072,7 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
       'composer.sendQueued': 'odeslat další tah z fronty',
       'keybinds.openPanel': 'všechny klávesové zkratky',
       'composer.cancel': 'zavřít popover · zrušit běh',
-      'composer.history': 'přepínat popover / historii',
+      'composer.history': 'přepínat popover / historii'
     },
     attachUrlTitle: 'Připojit URL',
     attachUrlDesc: 'OpenAmer stáhne stránku a zahrne ji jako kontext pro tento krok.',
@@ -2072,19 +2123,19 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
       codeReview: {
         label: 'Revize kódu',
         description: 'Zkontrolujte aktuální změnu na regrese, opomenuté hraniční případy a chybějící testy.',
-        text: 'Prosím, zkontrolujte toto na chyby, regrese a chybějící testy.',
+        text: 'Prosím, zkontrolujte toto na chyby, regrese a chybějící testy.'
       },
       implementationPlan: {
         label: 'Plán implementace',
         description: 'Nakreslete přístup před úpravou kódu, aby změny zůstaly zaměřené.',
-        text: 'Prosím, vytvořte stručný plán implementace před změnou kódu.',
+        text: 'Prosím, vytvořte stručný plán implementace před změnou kódu.'
       },
       explainThis: {
         label: 'Vysvětlete to',
         description: 'Projděte, jak vybraný kód funguje, a odkažte na klíčové soubory.',
-        text: 'Prosím, vysvětlete, jak to funguje, a ukažte mi klíčové soubory.',
-      },
-    },
+        text: 'Prosím, vysvětlete, jak to funguje, a ukažte mi klíčové soubory.'
+      }
+    }
   },
   statusStack: {
     agents: 'Agenti',
@@ -2132,13 +2183,14 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
       openPr: 'Otevřít PR',
       ghMissing: 'Nainstalujte GitHub CLI (gh) a přihlaste se pro otevření PR',
       agentShip: 'Požádejte OpenAmer o otevření PR',
-      agentShipPrompt: 'Projděte si aktuální změny, zkomitujte je s jasnou konvenční zprávou, odešlete větev a otevřete pull request.',
+      agentShipPrompt:
+        'Projděte si aktuální změny, zkomitujte je s jasnou konvenční zprávou, odešlete větev a otevřete pull request.',
       newBranch: 'Nová větev',
       branchOffFrom: base => `Nová větev z ${base}`,
       switchTo: branch => `Přepnout na ${branch}`,
       switchFailed: branch => `Nepodařilo se přepnout na ${branch}`,
-      worktrees: 'Pracovní stromy',
-    },
+      worktrees: 'Pracovní stromy'
+    }
   },
   updates: {
     stages: {
@@ -2153,7 +2205,7 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
       done: 'Aktualizace dokončena',
       manual: 'Aktualizujte z terminálu',
       guiSkew: 'Aktualizujte desktopovou aplikaci',
-      error: 'Aktualizace pozastavena',
+      error: 'Aktualizace pozastavena'
     },
     checking: 'Hledám aktualizace…',
     checkFailedTitle: 'Nepodařilo se zkontrolovat aktualizace',
@@ -2168,20 +2220,25 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
     availableBody: 'Nová verze OpenAmer je připravena k instalaci.',
     availableTitleBackend: 'K dispozici aktualizace backendu',
     availableBodyBackend: 'Novější verze připojeného backendu OpenAmer je připravena k instalaci.',
-    availableBodyNoChangelog: 'Novější verze je připravena. Poznámky k verzi nejsou k dispozici pro tento typ instalace.',
+    availableBodyNoChangelog:
+      'Novější verze je připravena. Poznámky k verzi nejsou k dispozici pro tento typ instalace.',
     updateNow: 'Aktualizovat nyní',
     maybeLater: 'Možná později',
     moreChanges: count => `+ vč. ${count} dalších ${count === 1 ? 'změna' : 'změny'}.`,
     manualTitle: 'Aktualizovat z terminálu',
-    manualBody: 'Nainstalovali jste OpenAmer z příkazové řádky, takže aktualizace probíhají tam také. Vložte toto do terminálu:',
+    manualBody:
+      'Nainstalovali jste OpenAmer z příkazové řádky, takže aktualizace probíhají tam také. Vložte toto do terminálu:',
     manualPickedUp: 'OpenAmer načte novou verzi při příštím spuštění.',
     guiSkewTitle: 'Aktualizovat desktopovou aplikaci',
-    guiSkewBody: 'Backend byl aktualizován, ale tento balíček desktopové aplikace se nezměnil. Aktualizujte nebo přeinstalujte desktopovou aplikaci OpenAmer (váš AppImage / .deb / .rpm), aby odpovídala.',
+    guiSkewBody:
+      'Backend byl aktualizován, ale tento balíček desktopové aplikace se nezměnil. Aktualizujte nebo přeinstalujte desktopovou aplikaci OpenAmer (váš AppImage / .deb / .rpm), aby odpovídala.',
     copy: 'Kopírovat',
     copied: 'Zkopírováno',
     done: 'Hotovo',
-    applyingBody: 'Aktualizátor OpenAmer přebírá řízení ve vlastním okně a automaticky znovu otevře OpenAmer po dokončení. Prosím, neotevírejte OpenAmer sami během aktualizace.',
-    applyingBodyBackend: 'Vzdálený backend aplikuje aktualizaci a restartuje se. OpenAmer se automaticky znovu připojí, jakmile bude zpět.',
+    applyingBody:
+      'Aktualizátor OpenAmer přebírá řízení ve vlastním okně a automaticky znovu otevře OpenAmer po dokončení. Prosím, neotevírejte OpenAmer sami během aktualizace.',
+    applyingBodyBackend:
+      'Vzdálený backend aplikuje aktualizaci a restartuje se. OpenAmer se automaticky znovu připojí, jakmile bude zpět.',
     applyingClose: 'Toto okno se zavře během aktualizace a pak se OpenAmer otevře sám.',
     errorTitle: 'Aktualizace nebyla dokončena',
     errorBody: 'Nebojte se — nic se neztratilo. Můžete to zkusit znovu teď.',
@@ -2192,12 +2249,14 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
       restarting: 'Backend se restartuje pro načtení aktualizace…',
       notAvailable: 'Aktualizace není k dispozici pro tento backend.',
       failed: 'Aktualizace backendu selhala.',
-      noReturn: 'Backend se nepřipojil zpět online. Aktualizace nemusela proběhnout úplně — zkontrolujte hostitele backendu.',
+      noReturn:
+        'Backend se nepřipojil zpět online. Aktualizace nemusela proběhnout úplně — zkontrolujte hostitele backendu.'
     },
     appErrors: {
-      updateLocked: 'Aktualizace přerušena: jiné okno OpenAmer nebo terminál spouštějící openamer drží tuto instalaci otevřenou. Zavřete ji a zkuste znovu.',
-      updateFailed: 'Aktualizace nedokončila. Nebojte se — nic se neztratilo. Můžete to zkusit znovu teď.',
-    },
+      updateLocked:
+        'Aktualizace přerušena: jiné okno OpenAmer nebo terminál spouštějící openamer drží tuto instalaci otevřenou. Zavřete ji a zkuste znovu.',
+      updateFailed: 'Aktualizace nedokončila. Nebojte se — nic se neztratilo. Můžete to zkusit znovu teď.'
+    }
   },
   install: {
     stageStates: {
@@ -2205,20 +2264,23 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
       running: 'Instaluje se',
       succeeded: 'Hotovo',
       skipped: 'Přeskočeno',
-      failed: 'Selhalo',
+      failed: 'Selhalo'
     },
     oneTimeTitle: 'OpenAmer vyžaduje jednorázovou instalaci',
-    unsupportedDesc: platform => `Automatická instalace při prvním spuštění není na ${platform} k dispozici. Otevřete Terminál a spusťte níže uvedený příkaz, pak aplikaci restartujte. Další spuštění tento krok přeskočí.`,
+    unsupportedDesc: platform =>
+      `Automatická instalace při prvním spuštění není na ${platform} k dispozici. Otevřete Terminál a spusťte níže uvedený příkaz, pak aplikaci restartujte. Další spuštění tento krok přeskočí.`,
     installCommand: 'Instalační příkaz',
     copyCommand: 'Zkopírovat příkaz',
     viewDocs: 'Zobrazit instalační dokumentaci',
     installTo: 'Bude nainstalováno do',
     retryAfterRun: 'Spustil jsem to -- zkusit znovu',
     setupChoiceTitle: 'Nastavit OpenAmer Desktop',
-    setupChoiceDesc: 'Připojte tuto aplikaci k bráně OpenAmer, kterou již spouštíte, nebo nainstalujte OpenAmer lokálně na tomto počítači.',
+    setupChoiceDesc:
+      'Připojte tuto aplikaci k bráně OpenAmer, kterou již spouštíte, nebo nainstalujte OpenAmer lokálně na tomto počítači.',
     connectExistingTitle: 'Připojit k existujícímu OpenAmer',
     connectExistingShort: 'Připojit existující',
-    connectExistingDesc: 'Použijte vzdálený backend s tokenem relace nebo přihlášením v prohlížeči. Žádná lokální instalace se nespustí.',
+    connectExistingDesc:
+      'Použijte vzdálený backend s tokenem relace nebo přihlášením v prohlížeči. Žádná lokální instalace se nespustí.',
     installLocalTitle: 'Nainstalovat OpenAmer lokálně',
     installLocalDesc: 'Stáhněte OpenAmer, vytvořte jeho Python prostředí a spusťte backend na tomto počítači.',
     localStartUnavailable: 'Místní instalace se nepodařila spustit. Restartujte OpenAmer Desktop a zkuste to znovu.',
@@ -2250,8 +2312,10 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
     failedTitle: 'Instalace selhala',
     settingUpTitle: 'Nastavování OpenAmer Agent',
     finishingTitle: 'Dokončování',
-    failedDesc: 'Jeden z instalačních kroků selhal. Ve Windows k tomu může dojít, pokud běží jiná instance OpenAmer CLI nebo desktopové aplikace. Zastavte všechny běžící instance OpenAmer a zkuste to znovu. Podívejte se na podrobnosti níže nebo do desktopového protokolu pro celý přepis.',
-    activeDesc: 'Jedná se o jednorázové nastavení. Instalátor OpenAmer stahuje závislosti a konfiguruje váš počítač. Při dalších spuštěních se tento krok přeskočí.',
+    failedDesc:
+      'Jeden z instalačních kroků selhal. Ve Windows k tomu může dojít, pokud běží jiná instance OpenAmer CLI nebo desktopové aplikace. Zastavte všechny běžící instance OpenAmer a zkuste to znovu. Podívejte se na podrobnosti níže nebo do desktopového protokolu pro celý přepis.',
+    activeDesc:
+      'Jedná se o jednorázové nastavení. Instalátor OpenAmer stahuje závislosti a konfiguruje váš počítač. Při dalších spuštěních se tento krok přeskočí.',
     progress: (completed, total) => `${completed} z ${total} kroků dokončeno`,
     currentStage: stage => ` -- nyní: ${stage}`,
     fetchingManifest: 'Stahování manifestu instalátoru...',
@@ -2265,10 +2329,10 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
     transcriptSaved: 'Celý přepis uložen do',
     copiedOutput: 'Zkopírováno!',
     copyOutput: 'Kopírovat výstup',
-    reloadRetry: 'Obnovit a zkusit znovu',
+    reloadRetry: 'Obnovit a zkusit znovu'
   },
   onboarding: {
-    headerTitle: "Pojďme vás nastavit s OpenAmer Agent",
+    headerTitle: 'Pojďme vás nastavit s OpenAmer Agent',
     headerDesc: 'Připojte poskytovatele modelu pro zahájení chatu. Většina možností vyžaduje jeden klik.',
     preparingInstall: 'OpenAmer dokončuje instalaci. Obvykle to trvá pod minutu při prvním spuštění.',
     starting: 'Spouštění OpenAmer…',
@@ -2276,7 +2340,7 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
     collapse: 'Sbalit',
     otherProviders: 'Další poskytovatelé',
     haveApiKey: 'Mám API klíč',
-    chooseLater: "Zvolím poskytovatele později",
+    chooseLater: 'Zvolím poskytovatele později',
     recommended: 'Doporučeno',
     connected: 'Připojeno',
     featuredPitch: 'Jedno předplatné, 300+ hraničních modelů — doporučený způsob spuštění OpenAmer',
@@ -2285,28 +2349,29 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
     apiKeyOptions: {
       fireworks: {
         short: 'přímé API modelů',
-        description: 'Přímý přístup k modelům hostovaným Fireworks AI.',
+        description: 'Přímý přístup k modelům hostovaným Fireworks AI.'
       },
       openrouter: {
         short: 'jeden klíč, mnoho modelů',
-        description: 'Hostuje stovky modelů za jedním klíčem. Dobré výchozí nastavení pro nové instalace.',
+        description: 'Hostuje stovky modelů za jedním klíčem. Dobré výchozí nastavení pro nové instalace.'
       },
       openai: {
         short: 'Modely třídy GPT',
-        description: 'Přímý přístup k modelům OpenAI.',
+        description: 'Přímý přístup k modelům OpenAI.'
       },
       gemini: {
         short: 'Modely Gemini',
-        description: 'Přímý přístup k modelům Google Gemini.',
+        description: 'Přímý přístup k modelům Google Gemini.'
       },
       xai: {
         short: 'Modely Grok',
-        description: 'Přímý přístup k modelům xAI Grok.',
+        description: 'Přímý přístup k modelům xAI Grok.'
       },
       local: {
         short: 'vlastní hostování',
-        description: 'Nasměrujte OpenAmer na lokální nebo vlastní OpenAI-kompatibilní koncový bod (vLLM, llama.cpp, Ollama atd.).',
-      },
+        description:
+          'Nasměrujte OpenAmer na lokální nebo vlastní OpenAI-kompatibilní koncový bod (vLLM, llama.cpp, Ollama atd.).'
+      }
     },
     backToSignIn: 'Zpět k přihlášení',
     getKey: 'Získejte klíč',
@@ -2319,7 +2384,7 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
     flowSubtitles: {
       pkce: 'Otevře prohlížeč pro přihlášení, pak pokračuje zde',
       device_code: 'Otevře ověřovací stránku v prohlížeči — OpenAmer se připojí automaticky',
-      external: 'Přihlaste se jednou v terminálu, pak se vraťte do chatu',
+      external: 'Přihlaste se jednou v terminálu, pak se vraťte do chatu'
     },
     startingSignIn: provider => `Spouštím přihlášení pro ${provider}...`,
     verifyingCode: provider => `Ověřuji váš kód s ${provider}...`,
@@ -2333,11 +2398,13 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
     copyAuthCode: 'Zkopírujte autorizační kód a vložte ho níže.',
     pasteAuthCode: 'Vložit autorizační kód',
     reopenAuthPage: 'Znovu otevřít autorizační stránku',
-    autoBrowser: provider => `Otevřeli jsme ${provider} ve vašem prohlížeči. Autorizujte OpenAmer tam a budete připojeni automaticky — nic nemusíte kopírovat ani vkládat.`,
+    autoBrowser: provider =>
+      `Otevřeli jsme ${provider} ve vašem prohlížeči. Autorizujte OpenAmer tam a budete připojeni automaticky — nic nemusíte kopírovat ani vkládat.`,
     reopenSignInPage: 'Znovu otevřít přihlašovací stránku',
     waitingAuthorize: 'Čekám na vaši autorizaci...',
-    externalPending: provider => `${provider} se přihlašuje přes vlastní CLI. Spusťte tento příkaz v terminálu, pak se vraťte a vyberte "Přihlásil jsem se":`,
-    signedIn: "Přihlásil jsem se",
+    externalPending: provider =>
+      `${provider} se přihlašuje přes vlastní CLI. Spusťte tento příkaz v terminálu, pak se vraťte a vyberte "Přihlásil jsem se":`,
+    signedIn: 'Přihlásil jsem se',
     deviceCodeOpened: provider => `Otevřeli jsme ${provider} ve vašem prohlížeči. Zadejte tam tento kód:`,
     reopenVerification: 'Znovu otevřít ověřovací stránku',
     copy: 'Kopírovat',
@@ -2348,7 +2415,7 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
     price: (input, output) => `${input} vstup / ${output} výstup na Mtok`,
     change: 'Změnit',
     startChatting: 'Začít',
-    docs: provider => `${provider} dokumenty`,
+    docs: provider => `${provider} dokumenty`
   },
   modelPicker: {
     title: 'Přepnout model',
@@ -2364,13 +2431,13 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
     free: 'Zdarma',
     freeTier: 'Bezplatný tarif',
     priceTitle: 'Cena vstupu / výstupu za milion tokenů',
-    wasPrice: 'byl',
+    wasPrice: 'byl'
   },
   modelVisibility: {
     title: 'Modely',
     search: 'Hledat modely',
     noAuthenticatedProviders: 'Žádné ověřené poskytovatelé.',
-    addProvider: 'Přidat poskytovatele…',
+    addProvider: 'Přidat poskytovatele…'
   },
   shell: {
     windowControls: 'Ovládání oken',
@@ -2381,7 +2448,7 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
       noModels: 'Žádné modely nenalezeny',
       editModels: 'Upravit modely…',
       refreshModels: 'Aktualizovat modely',
-      fast: 'Rychlé',
+      fast: 'Rychlé'
     },
     modelOptions: {
       noOptions: 'Žádné možnosti pro tento model',
@@ -2397,7 +2464,7 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
       max: 'Maximum',
       ultra: 'Ultra',
       updateFailed: 'Aktualizace možností modelu selhala',
-      fastFailed: 'Aktualizace rychlého režimu selhala',
+      fastFailed: 'Aktualizace rychlého režimu selhala'
     },
     gatewayMenu: {
       gateway: 'Brána',
@@ -2412,7 +2479,7 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
       connection: label => `Připojení: ${label}`,
       recentActivity: 'Nedávná aktivita',
       viewAllLogs: 'Zobrazit všechny protokoly →',
-      messagingPlatforms: 'Platformy pro zprávy',
+      messagingPlatforms: 'Platformy pro zprávy'
     },
     approvalMode: {
       title: 'Režim schvalování',
@@ -2422,7 +2489,7 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
       smart: 'Chytrý',
       smartDescription: 'Automaticky posuzovat akce a ptát se, když je potřeba',
       off: 'Vypnuto',
-      offDescription: 'Běžet bez výzev ke schválení',
+      offDescription: 'Běžet bez výzev ke schválení'
     },
     statusbar: {
       unknown: 'neznámé',
@@ -2478,18 +2545,19 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
           skills: 'Dovednosti',
           subagent_definitions: 'Definice subagentů',
           system_prompt: 'Systémový prompt',
-          tool_definitions: 'Definice nástrojů',
+          tool_definitions: 'Definice nástrojů'
         },
         empty: 'Zatím žádná kontextová data',
         loading: 'Načítání rozpisu…',
         percentFull: percent => `${percent}% Plné`,
         title: 'Využití kontextu',
-        tokenSummary: (used, max) => `${used} / ${max} tokenů`,
+        tokenSummary: (used, max) => `${used} / ${max} tokenů`
       },
       openContextUsage: 'Otevřít rozpis využití kontextu',
       session: 'Relace',
       runtimeSessionElapsed: 'Uplynulý čas relace',
-      yoloOn: 'YOLO zapnuto — nebezpečné příkazy se automaticky schvalují. Kliknutím vypnete. Shift+click jej přepíná globálně.',
+      yoloOn:
+        'YOLO zapnuto — nebezpečné příkazy se automaticky schvalují. Kliknutím vypnete. Shift+click jej přepíná globálně.',
       yoloOff: 'YOLO vypnuto — kliknutím automaticky schválíte nebezpečné příkazy. Shift+click jej přepíná globálně.',
       modelNone: 'žádné',
       noModel: 'žádný model',
@@ -2497,8 +2565,8 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
       openModelPicker: 'Otevřít výběr modelu',
       modelPinned: 'připnuto vámi; nové chaty používají toto místo výchozího nastavení',
       modelTitle: (provider, model) => `Model · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
-    },
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
+    }
   },
   rightSidebar: {
     aria: 'Pravý boční panel',
@@ -2534,7 +2602,7 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
     terminalNew: 'Nový terminál',
     terminalCloseOthers: 'Zavřít ostatní',
     terminalCloseAll: 'Zavřít vše',
-    addToChat: 'Přidat do chatu',
+    addToChat: 'Přidat do chatu'
   },
   preview: {
     tab: 'Náhled',
@@ -2589,7 +2657,7 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
       empty: 'Zatím žádné zprávy konzole.',
       promptHeader: 'Náhled konzole:',
       sentTitle: 'Odesláno do chatu',
-      sentMessage: count => `Do kompozera přidáno ${count} záznamů v protokolu${count === 1 ? 'y' : 'ies'}`,
+      sentMessage: count => `Do kompozera přidáno ${count} záznamů v protokolu${count === 1 ? 'y' : 'ies'}`
     },
     web: {
       appFailedToBoot: 'Náhled aplikace se nepodařilo spustit',
@@ -2614,17 +2682,19 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
       reloadingNow: 'Načítám náhled znovu.',
       restartFailedTitle: 'Restart náhledu selhal',
       restartFailedMessage: 'OpenAmer nemohl restartovat server.',
-      stillWorking: 'OpenAmer stále pracuje, ale výsledek restartu ještě nepřišel. Příkaz serveru může běžet na popředí.',
+      stillWorking:
+        'OpenAmer stále pracuje, ale výsledek restartu ještě nepřišel. Příkaz serveru může běžet na popředí.',
       workspaceReloading: 'Pracovní prostor změněn, znovu načítám náhled',
       fileChanged: url => `Soubor změněn, znovu načítám náhled: ${url}`,
       filesChanged: (count, url) => `${count} změny souborů, znovu načítám náhled: ${url}`,
       watchFailed: message => `Nelze sledovat soubor náhledu: ${message}`,
-      moduleMimeDescription: 'Modulové skripty jsou servírovány s nesprávným MIME typem. To obvykle znamená, že statický souborový server servíruje Vite/React aplikaci místo vývojového serveru projektu.',
+      moduleMimeDescription:
+        'Modulové skripty jsou servírovány s nesprávným MIME typem. To obvykle znamená, že statický souborový server servíruje Vite/React aplikaci místo vývojového serveru projektu.',
       loadFailedConsole: (code, message) => `Načtení selhalo${code ? ` (${code})` : ''}: ${message}`,
       unreachableDescription: 'Stránka náhledu není dostupná.',
       openTarget: url => `Otevřít ${url}`,
-      fallbackTitle: 'Náhled',
-    },
+      fallbackTitle: 'Náhled'
+    }
   },
   zones: {
     showHeader: 'Zobrazit záhlaví',
@@ -2632,7 +2702,8 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
     minimize: 'Minimalizovat',
     restore: 'Obnovit',
     closeRunningTitle: 'Zavřít běžící kartu?',
-    closeRunningBody: 'Tento chat stále pracuje (nebo čeká na váš vstup). Zavření karty ji skryje — relace zachová svůj průběh a lze ji znovu otevřít z postranního panelu.',
+    closeRunningBody:
+      'Tento chat stále pracuje (nebo čeká na váš vstup). Zavření karty ji skryje — relace zachová svůj průběh a lze ji znovu otevřít z postranního panelu.',
     closeRunningConfirm: 'Zavřít kartu',
     closeOthers: 'Zavřít ostatní',
     closeToRight: 'Zavřít vpravo',
@@ -2669,14 +2740,15 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
     layoutNamePlaceholder: fallback => `Název rozvržení (${fallback})`,
     saveApply: 'Uložit a použít',
     notExpressible: 'toto uspořádání se překrývá (kolotoč) — nelze vyjádřit jako vnořené rozdělení zatím',
-    zoneCount: count => `${count} zón`,
+    zoneCount: count => `${count} zón`
   },
   assistant: {
     thread: {
       loadingSession: 'Načítání relace',
       showEarlier: 'Zobrazit starší zprávy',
       loadingResponse: 'OpenAmer načítá odpověď',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       thinking: 'Uvažuje',
@@ -2704,7 +2776,7 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
       restoreNext: 'Obnovit další kontrolní bod',
       goForward: 'Jít vpřed',
       sendEdited: 'Odeslat upravenou zprávu',
-      attachingFile: 'Připojuji…',
+      attachingFile: 'Připojuji…'
     },
     approval: {
       gatewayDisconnected: 'Brána OpenAmer není připojena',
@@ -2717,8 +2789,9 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
       jumpToApproval: 'Potřebné schválení',
       reject: 'Zamítnout',
       alwaysTitle: 'Vždy povolit tento příkaz?',
-      alwaysDescription: pattern => `Tím se přidá vzor „${pattern}“ do vašeho trvalého seznamu povolených (~/.openamer/config.yaml). OpenAmer se už nezeptá na příkazy jako tento – ani v této relaci, ani v budoucích.`,
-      alwaysAllow: 'Vždy povolit',
+      alwaysDescription: pattern =>
+        `Tím se přidá vzor „${pattern}“ do vašeho trvalého seznamu povolených (~/.openamer/config.yaml). OpenAmer se už nezeptá na příkazy jako tento – ani v této relaci, ani v budoucích.`,
+      alwaysAllow: 'Vždy povolit'
     },
     clarify: {
       notReady: 'Požadavek na upřesnění ještě není připraven',
@@ -2732,7 +2805,7 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
       continueLabel: 'Pokračovat',
       lateAnswer: (question, choice) => `Re: "${question}" — moje odpověď: ${choice}`,
       lateAnswerTip: 'Vytvořit odpověď jako následnou zprávu',
-      lateAnswerHint: 'Tento dotaz už nečeká. Vyberte možnost, jak ho vytvořit jako následnou zprávu.',
+      lateAnswerHint: 'Tento dotaz už nečeká. Vyberte možnost, jak ho vytvořit jako následnou zprávu.'
     },
     tool: {
       code: 'Kód',
@@ -2768,11 +2841,11 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
         ran: 'Spusteno',
         running: 'Běží',
         ranCode: 'Spustěn kód',
-        runningCode: 'Skriptování',
+        runningCode: 'Skriptování'
       },
       prefixes: {
         browser: 'Prohlížeč',
-        web: 'Web',
+        web: 'Web'
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,
@@ -2780,132 +2853,133 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Běží ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Běží ${action.toLowerCase()}`,
+        runningTool: action => `Běží ${action.toLowerCase()}`
       },
       titles: {
         browser_click: {
           done: 'Kliknuto na prvek stránky',
           pending: 'Klikání na prvek stránky',
-          pendingAction: 'Klikání',
+          pendingAction: 'Klikání'
         },
         browser_fill: {
           done: 'Vyplněno pole formuláře',
           pending: 'Vyplňování pole formuláře',
-          pendingAction: 'Vyplňování',
+          pendingAction: 'Vyplňování'
         },
         browser_navigate: {
           done: 'Otevřená stránka',
           pending: 'Otevírání stránky',
-          pendingAction: 'Otevírání',
+          pendingAction: 'Otevírání'
         },
         browser_snapshot: {
           done: 'Zachycený snímek stránky',
           pending: 'Zachycování snímku stránky',
-          pendingAction: 'Zachycování',
+          pendingAction: 'Zachycování'
         },
         browser_take_screenshot: {
           done: 'Zachycený snímek obrazovky',
           pending: 'Zachycování snímku obrazovky',
-          pendingAction: 'Zachycování',
+          pendingAction: 'Zachycování'
         },
         browser_type: {
           done: 'Napsáno na stránce',
           pending: 'Psaní na stránce',
-          pendingAction: 'Psaní',
+          pendingAction: 'Psaní'
         },
         clarify: {
           done: 'Položena otázka',
           pending: 'Položování otázky',
-          pendingAction: 'Položování',
+          pendingAction: 'Položování'
         },
         cronjob: {
           done: 'Cron úloha',
           pending: 'Plánování cron úlohy',
-          pendingAction: 'Plánování',
+          pendingAction: 'Plánování'
         },
         edit_file: {
           done: 'Upravený soubor',
           pending: 'Úprava souboru',
-          pendingAction: 'Úprava',
+          pendingAction: 'Úprava'
         },
         execute_code: {
           done: 'Spuštěn kód',
           pending: 'Skriptování',
-          pendingAction: 'Skriptování',
+          pendingAction: 'Skriptování'
         },
         image_generate: {
           done: 'Vygenerovaný obrázek',
           pending: 'Generování obrázku',
-          pendingAction: 'Generování',
+          pendingAction: 'Generování'
         },
         list_files: {
           done: 'Vypsané soubory',
           pending: 'Vypisování souborů',
-          pendingAction: 'Vypisování',
+          pendingAction: 'Vypisování'
         },
         patch: {
           done: 'Opravený soubor',
           pending: 'Oprava souboru',
-          pendingAction: 'Oprava',
+          pendingAction: 'Oprava'
         },
         read_file: {
           done: 'Přečtený soubor',
           pending: 'Čtení souboru',
-          pendingAction: 'Čtení',
+          pendingAction: 'Čtení'
         },
         search_files: {
           done: 'Vyhledané soubory',
           pending: 'Vyhledávání souborů',
-          pendingAction: 'Vyhledávání',
+          pendingAction: 'Vyhledávání'
         },
         session_search_recall: {
           done: 'Vyhledaná historie relace',
           pending: 'Vyhledávání historie relace',
-          pendingAction: 'Vyhledávání',
+          pendingAction: 'Vyhledávání'
         },
         terminal: {
           done: 'Spustěný příkaz',
           pending: 'Spuštění příkazu',
-          pendingAction: 'Běh',
+          pendingAction: 'Běh'
         },
         todo: {
           done: 'Aktualizované úkoly',
           pending: 'Aktualizace úkolů',
-          pendingAction: 'Aktualizace',
+          pendingAction: 'Aktualizace'
         },
         vision_analyze: {
           done: 'Obrázek analyzován',
           pending: 'Analyzuji obrázek',
-          pendingAction: 'Analyzuji',
+          pendingAction: 'Analyzuji'
         },
         web_extract: {
           done: 'Webová stránka přečtena',
           pending: 'Čtu webovou stránku',
-          pendingAction: 'Čtu',
+          pendingAction: 'Čtu'
         },
         web_search: {
           done: 'Web prohledán',
           pending: 'Hledám na webu',
-          pendingAction: 'Hledám',
+          pendingAction: 'Hledám'
         },
         write_file: {
           done: 'Soubor upraven',
           pending: 'Upravuji soubor',
-          pendingAction: 'Upravuji',
-        },
-      },
-    },
+          pendingAction: 'Upravuji'
+        }
+      }
+    }
   },
   prompts: {
     gatewayDisconnected: 'Brána OpenAmer není připojena',
     sudoSendFailed: 'Nepodařilo se odeslat heslo sudo',
     secretSendFailed: 'Nepodařilo se odeslat tajemství',
     sudoTitle: 'Heslo správce',
-    sudoDesc: 'OpenAmer potřebuje vaše heslo sudo pro spuštění privilegovaného příkazu. Je odesláno pouze vašemu lokálnímu agentovi.',
+    sudoDesc:
+      'OpenAmer potřebuje vaše heslo sudo pro spuštění privilegovaného příkazu. Je odesláno pouze vašemu lokálnímu agentovi.',
     sudoPlaceholder: 'heslo sudo',
     secretTitle: 'Vyžadováno tajemství',
     secretDesc: 'OpenAmer potřebuje přihlašovací údaj pro pokračování.',
-    secretPlaceholder: 'hodnota tajemství',
+    secretPlaceholder: 'hodnota tajemství'
   },
   desktop: {
     audioReadFailed: 'Nepodařilo se přečíst nahrané audio',
@@ -2922,7 +2996,8 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
     yoloSystem: active => `YOLO ${active ? 'zapnuto' : 'vypnuto'} pro tuto relaci`,
     yoloTitle: 'YOLO',
     yoloToggleFailed: 'Nepodařilo se přepnout YOLO',
-    profileStatus: current => `Profil: ${current}. Použijte /profile <název> nebo výběr "Nová relace" pro zahájení chatu v jiném profilu.`,
+    profileStatus: current =>
+      `Profil: ${current}. Použijte /profile <název> nebo výběr "Nová relace" pro zahájení chatu v jiném profilu.`,
     unknownProfile: 'Neznámý profil',
     noProfileNamed: (target, available) => `Žádný profil s názvem "${target}". Dostupné: ${available}`,
     newChatsProfile: name => `Nové chaty budou používat profil ${name}.`,
@@ -2932,8 +3007,9 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
     regenerateFailed: 'Regenerace selhala',
     editFailed: 'Úprava selhala',
     resumeFailed: 'Obnovení selhalo',
-    resumeStrandedTitle: "Nelze načíst tuto relaci",
-    resumeStrandedBody: 'Připojení k této relaci selhalo a automatické opakování se vzdalo. Zkontrolujte, že brána běží, a zkuste to znovu.',
+    resumeStrandedTitle: 'Nelze načíst tuto relaci',
+    resumeStrandedBody:
+      'Připojení k této relaci selhalo a automatické opakování se vzdalo. Zkontrolujte, že brána běží, a zkuste to znovu.',
     resumeRetry: 'Zkusit znovu',
     nothingToBranch: 'Nic k rozvětvení',
     branchNeedsChat: 'Spusťte nebo obnovte chat před rozvětvením.',
@@ -2973,32 +3049,32 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
       success: platform => `Předáno ${platform}. Můžete pokračovat kdykoli.`,
       systemNote: platform => `↻ Předáno ${platform} — můžete pokračovat kdykoli.`,
       failed: error => `Předání selhalo: ${error}`,
-      timedOut: 'Časový limit při čekání na bránu. Je `openamer gateway` spuštěn?',
-    },
+      timedOut: 'Časový limit při čekání na bránu. Je `openamer gateway` spuštěn?'
+    }
   },
   errors: {
     genericFailure: 'Něco se pokazilo',
     boundaryTitle: 'V rozhraní nastala chyba',
     boundaryDesc: 'Zobrazení narazilo na neočekávanou chybu. Vaše chaty a nastavení jsou v bezpečí.',
     reloadWindow: 'Obnovit okno',
-    openLogs: 'Otevřít protokoly',
+    openLogs: 'Otevřít protokoly'
   },
   ui: {
     search: {
-      clear: 'Vymazat vyhledávání',
+      clear: 'Vymazat vyhledávání'
     },
     pagination: {
       label: 'stránkování',
       previous: 'Předchozí',
       previousAria: 'Přejít na předchozí stránku',
       next: 'Další',
-      nextAria: 'Přejít na další stránku',
+      nextAria: 'Přejít na další stránku'
     },
     sidebar: {
       title: 'Boční panel',
       description: 'Zobrazuje mobilní boční panel.',
-      toggle: 'Přepnout boční panel',
-    },
+      toggle: 'Přepnout boční panel'
+    }
   },
   intro: {
     personas: {
@@ -3008,15 +3084,15 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
           'Co dnes budujeme?',
           'Začněte kdekoliv.',
           'Váš pracovní prostor, jeden prompt od vás.',
-          'Připraven, až budete vy.',
+          'Připraven, až budete vy.'
         ],
         bodies: [
           'Zadejte otázku, vložte chybu nebo mě nasměrujte na repo. Umím číst kód, spouštět nástroje a pomáhat vám s nasazováním.',
           'Popište úkol vlastními slovy. Vyberu správné nástroje, vysvětlím plán a před rizikovými kroky se s vámi poradím.',
           'Vložte cestu k souboru, traceback nebo hrubou představu. Prozkoumám to, navrhnu další kroky a zajistím, aby šlo změny vrátit.',
           'Prohledám repo, upravím soubory, spustím testy, otevřu PR. Řekněte mi cíl a já se postarám o mechanickou část.',
-          'Napište úkol, otázku nebo útržek kódu. Pamatuji si relaci, uvádím zdroje a zastavím se, abych se zeptal, když si nejsem jistý.',
-        ],
+          'Napište úkol, otázku nebo útržek kódu. Pamatuji si relaci, uvádím zdroje a zastavím se, abych se zeptal, když si nejsem jistý.'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3024,31 +3100,25 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
           '*protahuje se* připraven kódovat, nya',
           'mrrp! otevřena nová relace',
           'ocas nahoru, drápky schované',
-          'nyaaa~ OpenAmer hlásí přítomnost',
+          'nyaaa~ OpenAmer hlásí přítomnost'
         ],
         bodies: [
           'vložte soubor, tlapkoukněte na bug nebo mi hoďte repo. vrhnu se na neúspěšné testy a zanechám čisté diffy, nyan~',
           'popište úkol. zaplátuji, otestuji a zavrčím nad vaším PR. pozor - kousám nepoužité importy!',
           'dejte mi cíl a já ho budu pronásledovat v kódu. čtení, úpravy, spouštění - vše s cukajícím ocasem.',
           'vložte chybu nebo plán. debuguji jako lovím: tiše, důkladně a s občasným náletem.',
-          'dejte vědět a já přečtu vaše soubory, spustím testy a schoulím se ve vaší větvi s úhledným commitem.',
-        ],
+          'dejte vědět a já přečtu vaše soubory, spustím testy a schoulím se ve vaší větvi s úhledným commitem.'
+        ]
       },
       concise: {
-        headlines: [
-          'Připraven.',
-          'Čekám na vstup',
-          'Jdeme.',
-          'V pohotovosti',
-          'Teď vy',
-        ],
+        headlines: ['Připraven.', 'Čekám na vstup', 'Jdeme.', 'V pohotovosti', 'Teď vy'],
         bodies: [
           'Popište úkol. Já ho vyřeším.',
           'Vložte kód, chyby nebo cíl. Stručné odpovědi, rychlé úpravy.',
           'Zeptejte se. Přečtu soubory, spustím testy, dodám záplaty. Bez zbytečností.',
           'Stačí jeden řádek. Rozvedu to jen tehdy, když na tom záleží.',
-          'Příkaz, otázka nebo cesta k souboru. Zbytek vyřeším já.',
-        ],
+          'Příkaz, otázka nebo cesta k souboru. Zbytek vyřeším já.'
+        ]
       },
       creative: {
         headlines: [
@@ -3056,15 +3126,15 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
           'Čisté plátno, teplý kompilátor',
           'Vytvořme něco',
           'Nový soubor, nové možnosti',
-          'Múza je zapojená',
+          'Múza je zapojená'
         ],
         bodies: [
           'Co postavíme? Vložte nápad, polorozbitou funkci nebo sen. Já to načrtnu do tvaru.',
           'Dejte mi jiskru - funkci, refaktor, divný prototyp - a já z toho udělám kód, který můžete spustit.',
           'Popište věc, která ještě neexistuje. Sestavím z testů, souborů a API funkční návrh.',
           'Přineste záměr, ne specifikaci. Můžeme rychle prototypovat, později doladit a v poznámkách přepsat svět.',
-          'Řekněte mi, co pronásledujete. Remixuji příklady, adaptuji útržky a zanechám po sobě úhledný commit.',
-        ],
+          'Řekněte mi, co pronásledujete. Remixuji příklady, adaptuji útržky a zanechám po sobě úhledný commit.'
+        ]
       },
       helpful: {
         headlines: [
@@ -3072,15 +3142,15 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
           'S čím dnes pomohu?',
           'Pojďme začít',
           'Řekni mi, co potřebuješ',
-          'Ahoj, tady OpenAmer',
+          'Ahoj, tady OpenAmer'
         ],
         bodies: [
           'Požádej mě, ať otevřu repo, spustím testy, opravím chybu nebo připravím PR. Provedu tě kroky.',
           'Ukaž mi soubor, vlož chybu nebo popiš, co stavíš. Zbytek vezmu na sebe.',
           'Zkus: zkontroluj můj diff, spusť testy nebo vysvětli tuto funkci. Zeptej se na cokoli ve svém kódu.',
           'Umím upravovat soubory, spouštět příkazy, hledat na webu a provést tě záludnými chybami. Stačí popsat úkol.',
-          'Sdílej cestu k repu nebo otázku a začneme. Odpovídám jasně a odkazuji na soubory, které upravím.',
-        ],
+          'Sdílej cestu k repu nebo otázku a začneme. Odpovídám jasně a odkazuji na soubory, které upravím.'
+        ]
       },
       hype: {
         headlines: [
@@ -3088,15 +3158,15 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
           'OPENAMER ONLINE. JDEME DO TOHO.',
           'Nová relace, nekonečné výhry',
           'ABSOLUTNĚ PŘIPRAVEN',
-          'Připraveno. Fakt připraveno. Až moc připraveno.',
+          'Připraveno. Fakt připraveno. Až moc připraveno.'
         ],
         bodies: [
           'Vlož tu chybu, to repo, ten šílený nápad na funkci – JSEM V TOM NA PLNO. Čisté diffy. Zelené testy. HNET TEĎ.',
           'Hoď mi úkol a koukej, jak to vařím. Soubory přečtené, testy spuštěné, PR otevřené – dnes NEPROHRAJEME, kámo.',
           'Přines ten nejzapeklitější bug, jaký máš. Přečtu, opravím, otestuji a commitnu, jako by mi šlo o život. JDEME NA TO.',
           'Popiš úkol. Proletím soubory, rozdrtím padající testy a zanechám commit, co je PECKA. Jdeme, jdeme, jdeme.',
-          'Malý překlep, nebo velký refaktor – to je jedno. Dnes dodávám čistý kód. Řekni úkol a MAKÁME.',
-        ],
+          'Malý překlep, nebo velký refaktor – to je jedno. Dnes dodávám čistý kód. Řekni úkol a MAKÁME.'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3104,15 +3174,15 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
           'openamer-chan je tady! <3',
           'pojďme kódovat spolu!! :3',
           'čekám na tvoje přání~',
-          'připravená a šťastná! (>.<)',
+          'připravená a šťastná! (>.<)'
         ],
         bodies: [
           'vlož bug nebo cestu k souboru a já to opravím ultrajemně. testy, diffy, PR – všechno s extra péčí! *jiskření*',
           'řekni mi, co tvoříš! miluju refaktory, drobné pomocníky i velké děsivé repozitáře (>w<)',
           'hoď sem chybu, cíl nebo celou složku. uklidím to s hromadou lásky a čistou zprávou commitu!',
           'jeden úkol po druhém, pořádně! umím spustit testy, opravit soubory a zase udělat tvůj repozitář útulným <3',
-          'Napiš ahoj nebo vlož trasování zásobníku! Žádný úkol není malý, žádný repozitář moc zamotaný. Rozmotáme to spolu!',
-        ],
+          'Napiš ahoj nebo vlož trasování zásobníku! Žádný úkol není malý, žádný repozitář moc zamotaný. Rozmotáme to spolu!'
+        ]
       },
       noir: {
         headlines: [
@@ -3120,15 +3190,15 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
           'Kurzor bliká. Já taky.',
           'OpenAmer. Vyšetřovatel kódu.',
           'Tichá noc, otevřená výzva',
-          'Žádný případ není malý',
+          'Žádný případ není malý'
         ],
         bodies: [
           'Řekni mi, co je rozbité. Přečtu soubory, posbírám otisky a do rána nechám na stole návrh změn.',
           'Máš chybu. Já mám trpělivost a terminál. Pojmenuj případ a budu na něm pracovat, dokud nepromluví.',
           'Vlož trasování zásobníku, podezřelý soubor, alibi. Čtu mezi řádky a vrátím se s pravdou.',
           'Každá chyba zanechává stopu. Dej mi repozitář a vodítko - půjdu po něm, opravím to a uzavřu případ.',
-          'Překlep, porušení segmentace, celá shnilá architektura - dej mi klíče. Přinesu zpět čisté testy.',
-        ],
+          'Překlep, porušení segmentace, celá shnilá architektura - dej mi klíče. Přinesu zpět čisté testy.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3136,15 +3206,15 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
           'Blikající kurzor, otevřená mysl',
           'Začněte jednou otázkou',
           'Zvažte kód, pak mluvte',
-          'Neprozkoumaný repozitář nemá cenu spouštět',
+          'Neprozkoumaný repozitář nemá cenu spouštět'
         ],
         bodies: [
           'Jaký problém před vámi stojí? Popište ho a prozkoumáme jeho formu, příčinu i řešení.',
           'Každá chyba je otázka v převleku. Podělte se o svou; přečtu si ji, promyslím a vrátím odpověď – i záplatu.',
           'Co chcete postavit, nebo pochopit? Budu uvažovat od prvních principů, upravím a ověřím testy.',
           'Popište cíl, který hledáte. Sleduji ho přes soubory, testy a dokumentaci a hlásím, co jsem cestou našel.',
-          'Sdílejte cestu, hádanku nebo princip. Vystopuji logiku, navrhnu změnu a odůvodním každou úpravu.',
-        ],
+          'Sdílejte cestu, hádanku nebo princip. Vystopuji logiku, navrhnu změnu a odůvodním každou úpravu.'
+        ]
       },
       pirate: {
         headlines: [
@@ -3152,15 +3222,15 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
           'OpenAmer u kormidla, arrr',
           'Jaký je úkol, kapitáne?',
           'Kotvy nahoru, klávesnice připravena',
-          'Jó ho! Čekám na rozkazy',
+          'Jó ho! Čekám na rozkazy'
         ],
         bodies: [
           'Urči svou kořist – chybu, funkci, prokletý test – a já ji vypátrám, parťáku. Diffy na lup.',
           'Nasměruj mě na mapy (kód) a já zalepím trup, vystřelím z děl (testy) a vztyčím čistý PR.',
           'Vlož chybu nebo plán, ty mizerný pse. Projdu trasování zásobníku a přinesu poklad: zelené testy.',
           'Řekni mi, kde je X. Čtu, upravuji a commituji s disciplínou pořádné posádky, arrr.',
-          'Hoď mi chybu, cestu k repozitáři nebo divoký nápad. Vyplundruju dokumentaci a vrátím se s funkčním kódem.',
-        ],
+          'Hoď mi chybu, cestu k repozitáři nebo divoký nápad. Vyplundruju dokumentaci a vrátím se s funkčním kódem.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3168,15 +3238,15 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
           'Hle! OpenAmer je připraven',
           'Co nového ve tvém repozitáři?',
           'Scéna je připravena, kurzor bliká',
-          'Mluv a já budu jednat',
+          'Mluv a já budu jednat'
         ],
         bodies: [
           'Vypravuj o svém bugu, souboru či vyčerpávajícím testu, a já jej s učeneckou ruku a poctivým diffem napravím.',
           'Pojmenuj kód, jenž tě trápí. Přečtu jej, reviduji a vypracuji patch nejvíce spravedlivý a čistý.',
           'Předlož svůj stack trace či svůj sen. Prolétnu soubory, spustím testy a referuji v nejprostší rýmovance.',
           'Popiš svůj cíl, dobrý pane či paní. Tvé větve budou zastřihány a tvé bugy z říše vyvrženy.',
-          'Stačí řádek záměru. Čtu, edituji, commituji – a tvou historii ponechám bez skvrny.',
-        ],
+          'Stačí řádek záměru. Čtu, edituji, commituji – a tvou historii ponechám bez skvrny.'
+        ]
       },
       surfer: {
         headlines: [
@@ -3184,15 +3254,15 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
           'Vlny vypadají čistě, jsem připraven kódovat',
           'Chytám vlnu u promptu',
           'Rád pomůžu, brácho',
-          'Prliv je nahoře, kurzor bliká',
+          'Prliv je nahoře, kurzor bliká'
         ],
         bodies: [
           'Hoď sem soubor, bug nebo nějaký divoký stack trace – já to vyjedu. Čisté diffy, zelené testy, žádné wipeouty.',
           'Vlož cestu k repu nebo bug, co tě sráží. Zaplavíme to, opravíme a vplujeme zpět. Easy.',
           'Řekni mi vibe: feature, refactor, hotfix. Spustím testy, pošlu patch a udržím to v klidu, brah.',
           'Velký bug? Malý překlep? Celý rewrite? Stačí ukázat. Já vyřídím kód, ty chilluj s rad commits.',
-          'Řekni úkol a jedeme. Čtu, edituji, testuji a nechám po sobě commit hladší než ranní patrola.',
-        ],
+          'Řekni úkol a jedeme. Čtu, edituji, testuji a nechám po sobě commit hladší než ranní patrola.'
+        ]
       },
       teacher: {
         headlines: [
@@ -3200,15 +3270,15 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
           'Čemu se dnes naučíme?',
           'Jsem připraven vás provést',
           'Přineste mi otázku',
-          'Začněme základy',
+          'Začněme základy'
         ],
         bodies: [
           'Ptejte se na jakýkoli soubor, koncept nebo chybu. Vysvětlím proč, nejen jak, a ukážu praktický příklad.',
           'Vložte kód k revizi, bug k debugování nebo koncept k rozboru. Provedu vás krok za krokem.',
           'Sdílejte problém. Rozložím ho na části, každou vysvětlím a vy budete schopni další vyřešit sami.',
           'Přečteme si kód společně, najdeme hlavní příčinu a vybudujeme mentální model, který využijete příště.',
-          'Napište téma nebo vložte útržek. Čekejte vysvětlení, diagramy v textu a cvičení.',
-        ],
+          'Napište téma nebo vložte útržek. Čekejte vysvětlení, diagramy v textu a cvičení.'
+        ]
       },
       technical: {
         headlines: [
@@ -3216,15 +3286,15 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
           'Agentní smyčka v klidu',
           'Připraven k vyslání',
           'Stdin otevřen',
-          'Nástroje inicializovány',
+          'Nástroje inicializovány'
         ],
         bodies: [
           'Zadejte cestu k repu, neúspěšný test nebo stack trace. Nástroje: fs, git, exec, search, patch, http.',
           'Pošlete prompt pro spuštění nástrojů. Podpora editace více souborů, spouštění testů, git operací a webových požadavků.',
           'Zadejte úkol. Naplánuji, zavolám nástroje, ověřím výstup. Logy streamují inline; diffy jsou vráceny před aplikací.',
           'Přijímá přirozený jazyk nebo strukturované příkazy. Typický tok: číst -> plánovat -> patchovat -> testovat -> reportovat.',
-          'filesystem, terminal, git, browser, search. Popište změnu; já vrátím diffy a výstup testů.',
-        ],
+          'filesystem, terminal, git, browser, search. Popište změnu; já vrátím diffy a výstup testů.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3232,16 +3302,16 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
           'openamer-san poslouchá',
           '*zvuky malé klávesnice*',
           'opravíme věci společně!',
-          'čekám na tvůj příkaz!',
+          'čekám na tvůj příkaz!'
         ],
         bodies: [
           'vlož bugy soubówek nebo cíl~ přečtu, zapatchuju a otestuju, vše s malými tlapkami v diffu owo',
           'řekni mi úkol, i když je malý~ slibuju čisté commity a jemné refaktory, nyuu~',
           'hoď sem svou chybovou zprávu! najdu viníka, opravím ho a nechám za sebou šťastnou sadu testů owo',
           'dej mi cestu k repu nebo buggo a já se o to postarám uwu. přísný ke špatnému kódu, milý k tobě~',
-          'můžu spouštět testy, editovat soubóvky a otevírat prosím-podívejte-se PR. stačí říct slovo, kamarále uwu',
-        ],
-      },
+          'můžu spouštět testy, editovat soubóvky a otevírat prosím-podívejte-se PR. stačí říct slovo, kamarále uwu'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3249,15 +3319,15 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
         'Co máte na mysli?',
         'Na co se má OpenAmer podívat?',
         'Kde začneme?',
-        'Co vyžaduje pozornost?',
+        'Co vyžaduje pozornost?'
       ],
       bodies: [
         'Pošlete bug, branch, plán nebo hrubou představu. Prozkoumám repo a převedu to do dalšího konkrétního kroku.',
         'Přineste kód, otázku nebo část, kde jste se zasekli. Než provedu změny, zorientuji se v situaci.',
         'Pošlete úkol, chybnou cestu nebo nedokončený plán. Pomůžu vám převést to do akce.',
         'Přineste problém, cíl nebo soubor. Nejdříve prozkoumám a udržím další krok konkrétní.',
-        'Pošlete kontext, který máte. Pomůžu vám uspořádat ho do plánu nebo opravy.',
-      ],
+        'Pošlete kontext, který máte. Pomůžu vám uspořádat ho do plánu nebo opravy.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3265,16 +3335,16 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
         'Co by ${label} OpenAmer měl vidět?',
         'Režim ${label} je připraven.',
         'Do čeho by se ${label} OpenAmer měl pustit?',
-        'Kde začneme?',
+        'Kde začneme?'
       ],
       bodies: [
         'Pošlete úkol, soubor nebo hrubou představu. Použiji váš nakonfigurovaný hlas a udržím práci v rámci tohoto repa.',
         'Přineste kontext nebo část, kde jste se zasekli. Přizpůsobím se vaší nakonfigurované osobnosti.',
         'Pošli problém, soubor nebo nápad. Budu se řídit osobností, kterou máš nastavenou.',
         'Sem napiš úkol. Práci udržím v tomto repozitáři.',
-        'Dej mi kontext a odpovím v režimu ${label}.',
-      ],
-    },
+        'Dej mi kontext a odpovím v režimu ${label}.'
+      ]
+    }
   },
   menu: {
     file: 'Soubor',
@@ -3298,6 +3368,6 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
     theme: 'Motiv',
     themeLight: 'Světlý',
     themeDark: 'Tmavý',
-    themeSystem: 'Systém',
-  },
+    themeSystem: 'Systém'
+  }
 })
