@@ -8,7 +8,10 @@ A locale is "complete" only when all of these hold:
 3. every string that was translated still carries the same ${…}
    placeholders as the English source,
 4. no string contains a broken brand name ("OpenAmeric", "OpenAmerAI" …),
-5. no string contains a leftover translation marker.
+5. no string contains a leftover translation marker,
+6. its "more changes" plural template repeats no stem word — the same rule
+   apps/desktop/src/i18n/catalog.test.ts enforces in the UI suite, so a catalog
+   that passes here cannot turn `check:test:ui` red.
 
 Usage:
     python i18n_verify_locales.py            # all locales
@@ -39,6 +42,67 @@ SKIP = {
 # Words that must never appear in a translation.
 BRAND_BROKEN = ["OpenAmeric", "OpenAmerAI", "OpenAmeriC", "OpenAmer Inc", "OpenAmerLLM"]
 MARKER = "\uE000"
+
+# --- duplicated stem in the "more changes" plural template ------------------
+# apps/desktop/src/i18n/catalog.test.ts asserts that no locale repeats a stem
+# word in `updates.moreChanges`: the plural branch is meant to SUPPLY the word,
+# not repeat it. Measured 2026-12-04: `lu` converged to `mpindu` + `pindu`
+# ("mpindupindupu") and turned `check:test:ui` red on the rolling PR, while every
+# earlier gate called the catalog clean. Enforce the same rule here so such a
+# catalog is held back BEFORE it can reach a branch.
+MORE_CHANGES = re.compile(r"moreChanges:\s*count\s*=>\s*`([^`]*)`")
+STEM_REPEAT = re.compile(r"([^\W\d_]{4,})\1", re.UNICODE)
+_SPAN = re.compile(r"\$\{([^{}]*)\}")
+_SPAN_IDENT = re.compile(r"^[A-Za-z_$][\w$]*$")
+_SPAN_TERNARY = re.compile(r"===\s*1\s*\?")
+_LITERAL = re.compile(r"'([^']*)'|\"([^\"]*)\"")
+
+
+def _resolve_span(expr: str, n: int) -> str | None:
+    """Value of one ``${…}`` for a count, or None when the shape is unknown."""
+    expr = expr.strip()
+    if _SPAN_IDENT.match(expr):
+        return str(n)
+    if _SPAN_TERNARY.search(expr):
+        literals = [a if a is not None else b for a, b in _LITERAL.findall(expr)]
+        if literals:
+            return literals[0] if n == 1 else literals[-1]
+    return None
+
+
+def render_more_changes(template: str, n: int) -> str | None:
+    """Render a plural template for `n`; None when a span cannot be resolved.
+
+    Returning None rather than guessing keeps the check free of false positives:
+    an unreadable template is left to the UI suite, which evaluates the real
+    function.
+    """
+    out: list[str] = []
+    pos = 0
+    for m in _SPAN.finditer(template):
+        out.append(template[pos:m.start()])
+        value = _resolve_span(m.group(1), n)
+        if value is None:
+            return None
+        out.append(value)
+        pos = m.end()
+    out.append(template[pos:])
+    return "".join(out)
+
+
+def repeated_stem(path: Path) -> list[str]:
+    """Offenders in one catalog file's `updates.moreChanges` template."""
+    hits: list[str] = []
+    text = path.read_text(encoding="utf-8", errors="replace")
+    for m in MORE_CHANGES.finditer(text):
+        for n in (1, 2, 5):
+            rendered = render_more_changes(m.group(1), n)
+            if rendered is None:
+                continue
+            dup = STEM_REPEAT.search(rendered)
+            if dup:
+                hits.append(f"{n}: {dup.group(1)!r} in {rendered!r}")
+    return hits
 
 
 def extract(locale: str) -> dict:
@@ -190,6 +254,7 @@ def verify(locale: str, en: dict) -> dict:
         "untranslated": untranslated,
         "total_strings": len(translatable),
         "parse_errors": parse_errors(locale),
+        "dup_stem": repeated_stem(I18N / f"{locale}.ts"),
         "wrong_script": wrong_script(locale, prose_text, en_text),
     }
 
@@ -219,20 +284,21 @@ def main() -> int:
 
     bad = 0
     print(f"{'locale':10} {'leaves':>7} {'strings':>8} {'translated':>10} {'untr.':>6} "
-          f"{'missing':>7} {'badPH':>6} {'brand':>6} {'parseErr':>9}")
+          f"{'missing':>7} {'badPH':>6} {'brand':>6} {'parseErr':>9} {'dupStem':>7}")
     for r in results:
         if "fatal" in r:
             print(f"{r['locale']:10} FATAL {r['fatal'][:60]}")
             bad += 1
             continue
         ok = (not r["missing_sections"] and not r["extra"] and not r["broken_placeholders"]
-              and not r["brand"] and not r["parse_errors"])
+              and not r["brand"] and not r["parse_errors"] and not r["dup_stem"])
         if not ok:
             bad += 1
         print(f"{r['locale']:10} {r['leaves']:>7} {r['total_strings']:>8} {r['translated']:>10} "
               f"{r['untranslated']:>6} {len(r['missing_sections']):>7} "
-              f"{len(r['broken_placeholders']):>6} {len(r['brand']):>6} {len(r['parse_errors']):>9}")
-        for key in ("missing_sections", "extra", "broken_placeholders"):
+              f"{len(r['broken_placeholders']):>6} {len(r['brand']):>6} {len(r['parse_errors']):>9} "
+              f"{len(r['dup_stem']):>7}")
+        for key in ("missing_sections", "extra", "broken_placeholders", "dup_stem"):
             if r[key]:
                 print(f"    {key}: {r[key][:6]}")
         if r["brand"]:
