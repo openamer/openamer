@@ -14,9 +14,11 @@ export const na = defineLocale({
       signInToRemoteGateway: 'Torar kei kei nokopwindo gateway',
       identityProvider: 'aiyap kei kei nokopwindo',
       title: 'OpenAmer eab ko stat',
-      description: 'Geitwei bakgraun eab omer. Kona tamo am ngeiy nge step rikavri atak. Eab aeb nge ie e diro am tsat ian setin.',
+      description:
+        'Geitwei bakgraun eab omer. Kona tamo am ngeiy nge step rikavri atak. Eab aeb nge ie e diro am tsat ian setin.',
       remoteTitle: 'Sain in geitwei remo e aeb',
-      remoteDescription: 'Am sesen geitwei remo e ekspae. Sain in ekea ngo rikonek. Eab aeb nge ie e diro am tsat ian setin.',
+      remoteDescription:
+        'Am sesen geitwei remo e ekspae. Sain in ekea ngo rikonek. Eab aeb nge ie e diro am tsat ian setin.',
       retry: 'Retri',
       repairInstall: 'Ripie instol',
       useLocalGateway: 'Aeb geitwei lokal',
@@ -30,8 +32,9 @@ export const na = defineLocale({
       showRecentLogs: 'Kelea log bwio',
       signedInTitle: 'E sain in',
       signedInMessage: 'Rikonek ngo geitwei remo…',
-      remoteSignInHint: signInLabel => `Cierra la sesión del navegador remoto guardado y abre ${signInLabel}. Usa la puerta de enlace local para cambiar al backend incluido.`,
-      signInWithProvider: provider => `Iniciar sesión con ${provider}`,
+      remoteSignInHint: signInLabel =>
+        `Cierra la sesión del navegador remoto guardado y abre ${signInLabel}. Usa la puerta de enlace local para cambiar al backend incluido.`,
+      signInWithProvider: provider => `Iniciar sesión con ${provider}`
     },
     ready: 'OpenAmer Desktap e redi',
     steps: {
@@ -39,7 +42,7 @@ export const na = defineLocale({
       loadingSettings: 'Lod setin OpenAmer',
       loadingSessions: 'Lod sesen bwio',
       startingDesktopConnection: 'Stat koneksen desktap',
-      startingOpenAmerDesktop: 'Stat OpenAmer Desktap…',
+      startingOpenAmerDesktop: 'Stat OpenAmer Desktap…'
     },
     errors: {
       backgroundExited: 'OpenAmer proses bakgraun e eder.',
@@ -48,9 +51,9 @@ export const na = defineLocale({
       desktopBootFailed: 'But desktap e fael',
       gatewayConnectionLost: 'Koneksen ngo geitwei e mage',
       gatewaySignInRequired: 'Sain in geitwei e aeb',
-      ipcBridgeUnavailable: 'Brij IPC desktap eab we.',
+      ipcBridgeUnavailable: 'Brij IPC desktap eab we.'
     },
-    desktopBootFailedWithMessage: message => `Error de arranque de escritorio: ${message}`,
+    desktopBootFailedWithMessage: message => `Error de arranque de escritorio: ${message}`
   },
   notifications: {
     region: 'Arikapwa',
@@ -62,7 +65,8 @@ export const na = defineLocale({
     copyDetail: 'Kopwodo mmwodo',
     copyDetailFailed: 'Edo a koneke kopwodo arikapwa mmwodo',
     backendOutOfDateTitle: 'Backend akek',
-    backendOutOfDateMessage: 'OpenAmer backend kei kei akek kuna desktobu, ma kane kee mwokarai. Mwakatorea kei kei bukaa.',
+    backendOutOfDateMessage:
+      'OpenAmer backend kei kei akek kuna desktobu, ma kane kee mwokarai. Mwakatorea kei kei bukaa.',
     installMethodUnsupportedTitle: 'Edo a mai itokar installation',
     updateOpenAmer: 'Mwakatorea OpenAmer',
     updateReadyTitle: 'Mwakatorea parao',
@@ -75,7 +79,7 @@ export const na = defineLocale({
       microphonePermission: 'Microphone permission ora bwato.',
       openaiRejectedApiKey: 'OpenAI ore api key.',
       openaiTtsNeedsKey: 'OpenAI TTS e arater VOICE_TOOLS_OPENAI_KEY ma OPENAI_API_KEY.',
-      openaiRejectedApiKeyWithStatus: status => `OpenAI rechazó la clave API (${status} invalid_api_key).`,
+      openaiRejectedApiKeyWithStatus: status => `OpenAI rechazó la clave API (${status} invalid_api_key).`
     },
     voice: {
       configureSpeechToText: 'Mwakatorea speech-to-text kei kei atar voice mode.',
@@ -94,7 +98,7 @@ export const na = defineLocale({
       transcriptionFailed: 'Voice transcription ora bwato',
       transcriptionUnavailable: 'Transkripsion ij e jia etsim.',
       tryRecordingAgain: 'Anga rekoed baren.',
-      unavailable: 'Ij e jia etsim.',
+      unavailable: 'Ij e jia etsim.'
     },
     native: {
       approvalTitle: 'Aproval e men.',
@@ -107,10 +111,10 @@ export const na = defineLocale({
       turnErrorTitle: 'Turn e jia owa.',
       backgroundDoneTitle: 'Task ijo e dube.',
       backgroundFailedTitle: 'Task ijo e jia owa.',
-      creditsTitle: 'Kredit',
+      creditsTitle: 'Kredit'
     },
     more: count => `${count} eibwen ${count === 1 ? 'notification' : 'notifications'}`,
-    updateReadyMessage: count => `${count} aijiein aea${count === 1 ? '' : 's'} eiy ogoda.`,
+    updateReadyMessage: count => `${count} aijiein aea${count === 1 ? '' : 's'} eiy ogoda.`
   },
   settings: {
     toolsets: {
@@ -153,7 +157,7 @@ export const na = defineLocale({
         needsSetupHint: 'Ko mbo select koe backend man — command tara a kaora e kate setup era kumi.',
         sectionTitle: 'Paka backend',
         selectedMessage: backend => `Dorerin ane ibuin e makur ngune ian ${backend}. E tsimine ian eowen obwen.`,
-        failedSelect: backend => `Eko a riri ${backend}`,
+        failedSelect: backend => `Eko a riri ${backend}`
       },
       loadingConfig: 'Loading configuration now',
       savedTitle: 'Credential saved.',
@@ -170,8 +174,10 @@ export const na = defineLocale({
       selectedMessage: provider => `${provider} a aia ngage.`,
       failedSelect: provider => `Eko reit edorer ${provider}`,
       failedLoad: 'Tool configuration e paka rō',
-      openamerAuthNeededMessage: provider => `${provider} a itsimine, me eko reit makur ngago wo a log in i OpenAmer Portal.`,
-      postSetupHint: step => `Backend aio a oagan instol atsin (${step}). A makur i kompiuta aio — a kona animin minit.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} a itsimine, me eko reit makur ngago wo a log in i OpenAmer Portal.`,
+      postSetupHint: step =>
+        `Backend aio a oagan instol atsin (${step}). A makur i kompiuta aio — a kona animin minit.`,
       postSetupCompleteMessage: step => `${step} a instol.`,
       postSetupErrorMessage: step => `Odog i rekod in ${step}.`,
       postSetupFailed: step => `Eko reit makur setap in ${step}`,
@@ -184,7 +190,7 @@ export const na = defineLocale({
       modelSectionTitle: 'Moden',
       modelCount: count => `${count} moden${count === 1 ? '' : 's'}`,
       modelSelectedMessage: model => `${model} e tsimine ian eowen obwen.`,
-      failedSelectModel: model => `Eko a riri ${model}`,
+      failedSelectModel: model => `Eko a riri ${model}`
     },
     gateway: {
       signOut: 'Lokaut',
@@ -222,7 +228,8 @@ export const na = defineLocale({
       applyFailed: 'Eij dera ñe aplai setin geitwei',
       saveFailed: 'Eij dera ñe ebet setin geitwei',
       sshTitle: 'Konek kai SSH',
-      sshDesc: 'OpenAmer ej lons i rimot kai SSH ma tunnel ñe app eñe — ijok ñe start o ekspos ko. Ej aik kai SSH key eñe ej mou ñe host.',
+      sshDesc:
+        'OpenAmer ej lons i rimot kai SSH ma tunnel ñe app eñe — ijok ñe start o ekspos ko. Ej aik kai SSH key eñe ej mou ñe host.',
       sshTrustHint: 'Key host etan eñe ej tora ma pin; murin me ej dera ñe closed.',
       sshHostDesc: 'user@host, o Host alias eman ~/.ssh/config.',
       sshHostPick: 'Filim host…',
@@ -236,7 +243,7 @@ export const na = defineLocale({
       cloudNoAgents: {
         before: 'Atsi ajen ijo akaunt. Wone ijo',
         linkText: 'OpenAmer pōta',
-        after: ', ma refes.',
+        after: ', ma refes.'
       },
       cloudRefresh: 'Refes',
       cloudConnect: 'Konekta',
@@ -274,10 +281,13 @@ export const na = defineLocale({
       sshButtonsHint: 'Ange ekoe mae launch aon. Dok reok ngea.',
       sshIncompleteHost: 'Iri SSH host mae dok.',
       sshErrUnreachable: 'Eaia keme host ngea mae SSH. Iji host, port, ma network.',
-      sshErrAuth: 'SSH auth ebar. Ange key mae ssh-agent (ssh-add) namo set IdentityFile in ~/.ssh/config — OpenAmer ekow ssh ngea auto.',
+      sshErrAuth:
+        'SSH auth ebar. Ange key mae ssh-agent (ssh-add) namo set IdentityFile in ~/.ssh/config — OpenAmer ekow ssh ngea auto.',
       sshErrHostKey: 'Host key ebar CHANGED ngage last dok. Iji eiy expected, mae run ssh-keygen -R <host> ma dok.',
-      sshErrNotInstalled: 'OpenAmer eia install mae remote host. Install ie (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) namo set OpenAmer path.',
-      sshErrPlatform: 'Remote platform eia supported. OpenAmer Desktop SSH mode ekow Linux, macOS, ma Windows remote hosts.',
+      sshErrNotInstalled:
+        'OpenAmer eia install mae remote host. Install ie (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) namo set OpenAmer path.',
+      sshErrPlatform:
+        'Remote platform eia supported. OpenAmer Desktop SSH mode ekow Linux, macOS, ma Windows remote hosts.',
       sshErrTimeout: 'SSH dok ebar timeout. Host eia reachable namo asleep.',
       sshErrUpdateRequired: 'Update OpenAmer mae remote host mae dok ke Desktop SSH.',
       sshErrUnknown: 'SSH dok ebar.',
@@ -286,7 +296,8 @@ export const na = defineLocale({
       unavailableDesc: 'IPC bridge desktop ino ekan kakioe seting gatawei.',
       title: 'Ijo gatawei',
       envOverride: 'Override env',
-      intro: 'OpenAmer Desktop e ija local gateway own default. Mee remote gateway ngea eko app in control OpenAmer backend e ija etan masin o behind proxy trusted. Wae profile atako in ae remote host own.',
+      intro:
+        'OpenAmer Desktop e ija local gateway own default. Mee remote gateway ngea eko app in control OpenAmer backend e ija etan masin o behind proxy trusted. Wae profile atako in ae remote host own.',
       appliesTo: 'E ana to',
       allProfiles: 'Profail aos',
       defaultConnection: 'Ijo default profail aos eiy override own.',
@@ -303,17 +314,19 @@ export const na = defineLocale({
       cloudDesc: 'Sign in etan go OpenAmer Cloud ma wae agents account am - eiy URL in paste.',
       cloudSignIn: 'Sign in go OpenAmer Cloud',
       cloudSignedIn: 'Signed in go OpenAmer Cloud',
-      profileConnection: profile => `Conexión utilizada solo cuando “${profile}” es el perfil activo. Elige 'Usar puerta de enlace predeterminada' para eliminar la anulación.`,
+      profileConnection: profile =>
+        `Conexión utilizada solo cuando “${profile}” es el perfil activo. Elige 'Usar puerta de enlace predeterminada' para eliminar la anulación.`,
       cloudTitle: 'OpenAmer Kla',
       cloudSignInTitle: 'OpenAmer Kla',
       cloudOrgRole: role => `Rol: ${role}`,
       cloudConnectedTo: name => `Conectado a ${name}.`,
       cloudStatusLabel: status => `Etang: ${status}`,
       signInWith: provider => `Iniciar sesión con ${provider}`,
-      authNeedsOauth: provider => `Esta puerta de enlace utiliza OAuth. Inicia sesión con ${provider} para autorizar esta aplicación de escritorio.`,
+      authNeedsOauth: provider =>
+        `Esta puerta de enlace utiliza OAuth. Inicia sesión con ${provider} para autorizar esta aplicación de escritorio.`,
       existingToken: value => `Token existente ${value}`,
       connectedTo: (baseUrl, version) => `Conectado a ${baseUrl}${version ? ` · OpenAmer ${version}` : ''}`,
-      sshReachable: (host, platform) => `Alcanzable: ${host} (${platform}) — OpenAmer encontrado`,
+      sshReachable: (host, platform) => `Alcanzable: ${host} (${platform}) — OpenAmer encontrado`
     },
     resetToDefaults: 'Riset ki default',
     resetConfirm: 'Riset nga seting ki default OpenAmer?',
@@ -334,11 +347,12 @@ export const na = defineLocale({
       billing: 'Pee',
       notifications: 'Notifikesen',
       plugins: 'Plugin',
-      mcp: 'MCP',
+      mcp: 'MCP'
     },
     plugins: {
       title: 'Plugin desktop',
-      blurb: 'UI extension nōn i app nei — bundle ma build, ke dorop ki folder desktop-plugins (mō OpenAmer e wirin). Eña awe e unload plugin i live ma e mōr i restart.',
+      blurb:
+        'UI extension nōn i app nei — bundle ma build, ke dorop ki folder desktop-plugins (mō OpenAmer e wirin). Eña awe e unload plugin i live ma e mōr i restart.',
       openFolder: 'Open folder plugin',
       rescan: 'Scan io',
       reveal: 'Kasinoe i file manager',
@@ -349,10 +363,10 @@ export const na = defineLocale({
       kinds: {
         bundled: 'bundle',
         disk: 'i disk',
-        runtime: 'tiempo de ejecución',
+        runtime: 'tiempo de ejecución'
       },
       count: n => `Eibin oiy ${n}`,
-      manage: 'Manage agent plugin',
+      manage: 'Manage agent plugin'
     },
     notifications: {
       title: 'Notifikesen',
@@ -363,28 +377,28 @@ export const na = defineLocale({
       kinds: {
         approval: {
           label: 'Approval ma',
-          description: 'A command e awaiting ki approve ke reject.',
+          description: 'A command e awaiting ki approve ke reject.'
         },
         input: {
           label: 'Input ma',
-          description: 'OpenAmer e tia question ke e need password ke secret.',
+          description: 'OpenAmer e tia question ke e need password ke secret.'
         },
         turnDone: {
           label: 'Ekan e etōn',
-          description: 'E turn e dūr ngā OpenAmer e nōnōr in background.',
+          description: 'E turn e dūr ngā OpenAmer e nōnōr in background.'
         },
         turnError: {
           label: 'Turn e etor',
-          description: 'E turn e dūr me etor.',
+          description: 'E turn e dūr me etor.'
         },
         backgroundDone: {
           label: 'Task background e dūr.',
-          description: 'Command terminal background e dūr.',
+          description: 'Command terminal background e dūr.'
         },
         credits: {
           label: 'Alerts kredit',
-          description: 'Access kredit e pause o restore.',
-        },
+          description: 'Access kredit e pause o restore.'
+        }
       },
       test: 'Anera notifikation test',
       testTitle: 'OpenAmer',
@@ -393,7 +407,7 @@ export const na = defineLocale({
       testUnsupported: 'System ia e õ support notifikation native.',
       completionSoundTitle: 'Sound completion',
       completionSoundDesc: 'E plays ngā turn agent e dūr. Pick preset mo preview ia.',
-      completionSoundPreview: 'Folem',
+      completionSoundPreview: 'Folem'
     },
     closeSettings: 'Aij setting',
     exportConfig: 'Aea config',
@@ -406,7 +420,7 @@ export const na = defineLocale({
       workspace: 'Waka',
       safety: 'Saf',
       voice: 'Vos',
-      advanced: 'Avan',
+      advanced: 'Avan'
     },
     searchPlaceholder: {
       about: 'Eko OpenAmer Desktop',
@@ -414,24 +428,25 @@ export const na = defineLocale({
       gateway: 'Connection gateway...',
       keys: 'Kō API keys...',
       mcp: 'Kō MCP servers...',
-      sessions: 'Kō archived sessions...',
+      sessions: 'Kō archived sessions...'
     },
     modeOptions: {
       light: {
         description: 'Surfaces desktop bright',
-        label: 'Lig',
+        label: 'Lig'
       },
       dark: {
         description: 'Workspace low-glare',
-        label: 'Dak',
+        label: 'Dak'
       },
       system: {
         description: 'Follow appearance OS',
-        label: 'Sis',
-      },
+        label: 'Sis'
+      }
     },
     appearance: {
-      intro: 'Ia e preference display desktop ma. Mode e control brightness; theme e control accent palette mo chat surface styling.',
+      intro:
+        'Ia e preference display desktop ma. Mode e control brightness; theme e control accent palette mo chat surface styling.',
       colorMode: 'Mode color',
       colorModeDesc: 'Pick mode fixed o let OpenAmer follow setting system.',
       pet: {
@@ -445,7 +460,8 @@ export const na = defineLocale({
         turnOnFailed: 'Eña kem kaon man.',
         turnOffFailed: 'Eña kem off man.',
         title: 'Piet',
-        intro: 'Ate maskot petdex animet e tõe iũ ap me e õpp OpenAmer e aõ — e kũnõm me tul e aõ, e iãmõ me anõ, e mõrõ me rõõ.',
+        intro:
+          'Ate maskot petdex animet e tõe iũ ap me e õpp OpenAmer e aõ — e kũnõm me tul e aõ, e iãmõ me anõ, e mõrõ me rõõ.',
         restartHint: 'Piet e anõ restart pidõ — ap e kũnõm e tapi mõ õmõ õma eo. Owa me tapin OpenAmer, e mõ aõ rõgu.',
         on: 'Aõ',
         off: 'Mõ',
@@ -469,7 +485,7 @@ export const na = defineLocale({
         adoptFailed: slug => `No se pudo adoptar ${slug}`,
         uninstallFailed: slug => `No se pudo desinstalar ${slug}`,
         renameFailed: slug => `No se pudo renombrar ${slug}`,
-        exportFailed: slug => `No se pudo exportar ${slug}`,
+        exportFailed: slug => `No se pudo exportar ${slug}`
       },
       toolViewTitle: 'Itima Tul Boe',
       toolViewDesc: 'Produk e õmõ deta tul õab; Teknik e itima input/output õpp.',
@@ -479,7 +495,8 @@ export const na = defineLocale({
       backdropTitle: 'Õppa Wõn',
       backdropDesc: 'Põto itar mõrõ iõm wõn.',
       embedsTitle: 'Embed Inlain',
-      embedsDesc: 'Preview mwõ e kainõm mõ site etũ (YouTube, X, …). Iò e itima teba õmõ ame ko aõ eiy; Eitõn e kainõm õp eken; Mõ e aõ link mõ.',
+      embedsDesc:
+        'Preview mwõ e kainõm mõ site etũ (YouTube, X, …). Iò e itima teba õmõ ame ko aõ eiy; Eitõn e kainõm õp eken; Mõ e aõ link mõ.',
       embedsAsk: 'Iò',
       embedsAlways: 'Eitõn',
       embedsOff: 'Mõ',
@@ -490,18 +507,20 @@ export const na = defineLocale({
       themeTitle: 'Tema',
       themeDesc: 'Palet desktop õ. Mõd kõnõ e aõ iũ.',
       installTitle: 'Kainõm mõ VS Code',
-      installDesc: 'Pate id ekstensõn Marketplace (e.g. dracula-theme.theme-dracula) õmõ aki tema kõlõr õp palet desktop.',
+      installDesc:
+        'Pate id ekstensõn Marketplace (e.g. dracula-theme.theme-dracula) õmõ aki tema kõlõr õp palet desktop.',
       installButton: 'Kainõm',
       installing: 'E kainõm…',
       installError: 'E õmõ kainõm tema eo.',
       removeTheme: 'Owa tema',
       importedBadge: 'Impot',
       title: 'Tana',
-      uiScaleDesc: (percent: number) => `Escala el texto y los controles de toda la aplicación. Cmd/Ctrl con +, - y 0 también funciona. Actual: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `Escala el texto y los controles de toda la aplicación. Cmd/Ctrl con +, - y 0 también funciona. Actual: ${percent}%.`,
       embedsReset: (count: number) => `Oiy ekam ${count} e kõreit ${count === 1 ? 'service' : 'services'}`,
       themeProfileNote: profile => `Guardado para el perfil ${profile}; cada perfil mantiene su propio tema.`,
       installPlaceholder: 'ame anga.angabwen',
-      installed: name => `Instalado “${name}”.`,
+      installed: name => `Instalado “${name}”.`
     },
     about: {
       versionUnavailable: 'Vosen eña',
@@ -523,12 +542,13 @@ export const na = defineLocale({
       justNow: 'ngone',
       heading: 'OpenAmer Dese',
       version: value => `Bertion ${value}`,
-      updateReady: count => `Hay una nueva actualización disponible (incluye ${count} cambio${count === 1 ? '' : 's'}).`,
+      updateReady: count =>
+        `Hay una nueva actualización disponible (incluye ${count} cambio${count === 1 ? '' : 's'}).`,
       lastChecked: age => `Última comprobación ${age}`,
       branchCommit: (branch, commit) => `Rama ${branch} · Commit ${commit}`,
       minAgo: count => `${count} minit i mwe`,
       hoursAgo: count => `${count} awa i mwe`,
-      daysAgo: count => `${count} ibum i mwe`,
+      daysAgo: count => `${count} ibum i mwe`
     },
     config: {
       none: 'Eña',
@@ -544,12 +564,12 @@ export const na = defineLocale({
       imported: 'Konfig e import',
       invalidJson: 'Konfig JSON eña valid',
       keepAwakeTitle: 'Ka computer eña mod',
-      keepAwakeDesc: 'Mee masin in iro ino me au ija ran boe. Display ekan dim.',
+      keepAwakeDesc: 'Mee masin in iro ino me au ija ran boe. Display ekan dim.'
     },
     keys: {
       loading: 'Aga API keys ma credentials...',
       failedLoad: 'API keys ebar load',
-      empty: 'Eia config mae category ngea.',
+      empty: 'Eia config mae category ngea.'
     },
     mcp: {
       loading: 'Aga MCP servers...',
@@ -601,7 +621,8 @@ export const na = defineLocale({
       catalogInstallFailed: name => `Error al instalar ${name}`,
       catalogEnvPrompt: name => `${name} a oija imin an etea`,
       catalogEnvRequired: 'Naoero Fill in the required values before installing.',
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} a tsimine`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} a tsimine`,
       statusConnecting: 'Naoero Connecting…',
       statusNeedsAuth: 'Naoero Needs authentication',
       statusError: 'Naoero Error',
@@ -611,10 +632,10 @@ export const na = defineLocale({
       authenticatedMessage: (server, count) => `${server}: ${count} imin eangan`,
       waitingForBrowser: 'Naoero Waiting for browser…',
       authenticate: 'Naoero Authenticate',
-      unsavedConnect: 'A m\'oron — m\'oron mcp.json ao dinao.',
+      unsavedConnect: "A m'oron — m'oron mcp.json ao dinao.",
       enableTool: tool => `Habilitar ${tool}`,
       disableTool: tool => `Deshabilitar ${tool}`,
-      noOutput: 'A wuow aro.',
+      noOutput: 'A wuow aro.'
     },
     credentials: {
       pasteKey: 'Wan ki',
@@ -624,7 +645,7 @@ export const na = defineLocale({
       remove: 'Awe',
       getKey: 'Awe ki',
       saving: 'Save ekan',
-      pasteLabelKey: label => `Pegar clave ${label}`,
+      pasteLabelKey: label => `Pegar clave ${label}`
     },
     envActions: {
       credentialActions: 'Temo kredensial',
@@ -635,20 +656,20 @@ export const na = defineLocale({
       replace: 'Wewe',
       set: 'Oe',
       clear: 'Aita',
-      actionsFor: label => `Acciones para ${label}`,
+      actionsFor: label => `Acciones para ${label}`
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
     model: {
       loading: 'Dow model configuration...',
-      appliesDesc: 'E m\'oron dina sessions. Yae model picker in composer ao hot-swap active chat.',
+      appliesDesc: "E m'oron dina sessions. Yae model picker in composer ao hot-swap active chat.",
       provider: 'Ame anga',
       model: 'Dango',
-      applying: 'M\'oron dina...',
+      applying: "M'oron dina...",
       defaultsLabel: 'Predeterminados',
       reasoning: 'Razonamiento',
       reasoningOff: 'Desactivado',
-      defaultsFailed: 'M\'oron model defaults failed',
+      defaultsFailed: "M'oron model defaults failed",
       auxiliaryTitle: 'Modelos auxiliares',
       resetAllToMain: 'Restablecer todo al principal',
       auxiliaryDesc: 'Helper tasks run on main model by default. Assign dedicated model to any task to override.',
@@ -658,41 +679,41 @@ export const na = defineLocale({
       providerDefault: '(predeterminado del proveedor)',
       fallbackAdd: 'Añadir respaldo',
       fallbackEmpty: 'No fallback models — default model is used unless it fails.',
-      notInCatalog: "Ae",
+      notInCatalog: 'Ae',
       tasks: {
         vision: {
           label: 'Mwe',
-          hint: 'Dage',
+          hint: 'Dage'
         },
         web_extract: {
           label: 'Wep',
-          hint: 'Gau',
+          hint: 'Gau'
         },
         compression: {
           label: 'Gau',
-          hint: 'Gau',
+          hint: 'Gau'
         },
         skills_hub: {
           label: 'Bwen',
-          hint: 'Wian',
+          hint: 'Wian'
         },
         approval: {
           label: 'Dagam',
-          hint: 'Dagam',
+          hint: 'Dagam'
         },
         mcp: {
           label: 'MCP',
-          hint: 'Bwe',
+          hint: 'Bwe'
         },
         title_generation: {
           label: 'Gau',
-          hint: 'Gau',
+          hint: 'Gau'
         },
         curator: {
           label: 'Curador',
-          hint: 'Dagam',
-        },
-      },
+          hint: 'Dagam'
+        }
+      }
     },
     providers: {
       connectAccount: 'Bwe',
@@ -707,7 +728,8 @@ export const na = defineLocale({
       removeConfirm: provider => `¿Eliminar ${provider}?`,
       removeExternalGeneric: provider => `${provider} eiy ian an CLI — eow eiy inan.`,
       removeKeyManaged: provider => `${provider} eiy atsina me API key. Eow eiy inan API Keys.`,
-      removeTerminalConfirm: (provider, command) => `¿Desconectar ${provider}? Esto ejecutará "${command}" en la terminal para borrar la credencial.`,
+      removeTerminalConfirm: (provider, command) =>
+        `¿Desconectar ${provider}? Esto ejecutará "${command}" en la terminal para borrar la credencial.`,
       removeTerminalRunning: provider => `Ejecutando desconexión de ${provider} en la terminal…`,
       removedTitle: 'Akaun doro',
       removedMessage: provider => `${provider} a ekam õ.`,
@@ -717,9 +739,9 @@ export const na = defineLocale({
       noKeysMatch: 'Ao provaida tago sê i om',
       localEndpoint: {
         title: 'Lokal / kastom endpoint',
-        description: 'Point OpenAmer i e ro OpenAI-kompatibel endpoint (Zyphra, vLLM, llama.cpp, Ollama, etc).',
+        description: 'Point OpenAmer i e ro OpenAI-kompatibel endpoint (Zyphra, vLLM, llama.cpp, Ollama, etc).'
       },
-      loading: 'Yaren provaida...',
+      loading: 'Yaren provaida...'
     },
     sessions: {
       loading: 'Yaren archived seson...',
@@ -733,12 +755,13 @@ export const na = defineLocale({
       restored: 'Restor',
       deleteConfirm: title => `Ekam õ "${title}" indeit? Eab tub õaeo bwe eko.`,
       autoArchiveTitle: 'Auto pwe koms e dorerin',
-      autoArchiveDesc: "Auto pwe koms e ba koms i a. Pinned koms e ba pwe. Bae deleted. Archived koms move here.",
+      autoArchiveDesc: 'Auto pwe koms e ba koms i a. Pinned koms e ba pwe. Bae deleted. Archived koms move here.',
       autoArchiveDaysLabel: 'Pwe a',
       autoArchiveDaysUnit: 'a days e ba koms',
       autoArchiveFailed: 'E ba update auto pwe',
       defaultDirTitle: 'e default project directory',
-      defaultDirDesc: 'Drew sessions start in this folder unless you pick another. Leave it unset to use your home directory.',
+      defaultDirDesc:
+        'Drew sessions start in this folder unless you pick another. Leave it unset to use your home directory.',
       defaultDirUpdated: 'Updated default project directory — start a new chat (Ctrl/⌘+N) for it to take effect',
       defaultsTo: label => `A ekam ${label} ni ngea eko.`,
       change: 'Sae',
@@ -749,8 +772,8 @@ export const na = defineLocale({
       unarchiveFailed: 'E ba unarchive',
       deleteFailed: 'E ba delete',
       updateDirFailed: 'E ba update default directory',
-      clearDirFailed: 'E ba clear default directory',
-    },
+      clearDirFailed: 'E ba clear default directory'
+    }
   },
   assistant: {
     thread: {
@@ -768,7 +791,7 @@ export const na = defineLocale({
       restoreCheckpoint: 'Bua checkpoint',
       restoreFromHere: 'Bua checkpoint — mōt bwi promit',
       restoreTitle: 'Bua koei checkpoint?',
-      restoreBody: 'A\'ana ko promit bwi, tao promit kōmōrō ma bwaibwagōi conversation, tao promit mōt bwi.',
+      restoreBody: "A'ana ko promit bwi, tao promit kōmōrō ma bwaibwagōi conversation, tao promit mōt bwi.",
       restoreConfirm: 'Bua ma mōt',
       restoreNext: 'Bua checkpoint muri',
       goForward: 'Eis',
@@ -777,7 +800,8 @@ export const na = defineLocale({
       loadingSession: 'Loding session',
       showEarlier: 'Showim bipo mesij',
       loadingResponse: 'OpenAmer i loding wanpela response',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       thinking: 'Tingting',
@@ -785,11 +809,11 @@ export const na = defineLocale({
       yesterday: time => `Yesterdei, ${time}`,
       copy: 'Kopai',
       refresh: 'Refres',
-      moreActions: 'Moa aksens',
+      moreActions: 'Moa aksens'
     },
     approval: {
-      gatewayDisconnected: 'OpenAmer gateway a\'ana connected',
-      sendFailed: 'A\'ana men kōm approval response',
+      gatewayDisconnected: "OpenAmer gateway a'ana connected",
+      sendFailed: "A'ana men kōm approval response",
       run: 'Mōt',
       command: 'Ami',
       moreOptions: 'Approval options tōlōlōlō',
@@ -799,12 +823,13 @@ export const na = defineLocale({
       reject: 'Tāno',
       alwaysTitle: 'Bō ami nai akina?',
       alwaysAllow: 'Bō akina',
-      alwaysDescription: pattern => `Disia addim “${pattern}” pattern long permanent allowlist (~/.openamer/config.yaml). OpenAmer no abo askim again for commands olsem disia — in disia session o eni future wan.`,
+      alwaysDescription: pattern =>
+        `Disia addim “${pattern}” pattern long permanent allowlist (~/.openamer/config.yaml). OpenAmer no abo askim again for commands olsem disia — in disia session o eni future wan.`
     },
     clarify: {
-      notReady: 'Clarify request a\'ana ready bwi',
-      gatewayDisconnected: 'OpenAmer gateway a\'ana connected',
-      sendFailed: 'A\'ana men kōm clarify response',
+      notReady: "Clarify request a'ana ready bwi",
+      gatewayDisconnected: "OpenAmer gateway a'ana connected",
+      sendFailed: "A'ana men kōm clarify response",
       loadingQuestion: 'Eo tōkōrō question…',
       other: 'Aōtō (type answer)',
       placeholder: 'Type answer…',
@@ -813,7 +838,7 @@ export const na = defineLocale({
       continueLabel: 'Toki',
       lateAnswer: (question, choice) => `Re: "${question}" — mi aropwe: ${choice}`,
       lateAnswerTip: 'Raaropwe in aropwe kei a mesen a bwai',
-      lateAnswerHint: 'Prompt eñe e jõõrõ ijo. Kõõp am eiyen ngõ eõ am õmõn mõõrõmõn.',
+      lateAnswerHint: 'Prompt eñe e jõõrõ ijo. Kõõp am eiyen ngõ eõ am õmõn mõõrõmõn.'
     },
     tool: {
       code: 'Kood',
@@ -849,11 +874,11 @@ export const na = defineLocale({
         ran: 'Karo',
         running: 'Karo',
         ranCode: 'Karo code',
-        runningCode: 'Wok script',
+        runningCode: 'Wok script'
       },
       prefixes: {
         browser: 'Browsa',
-        web: 'Web',
+        web: 'Web'
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,
@@ -861,121 +886,121 @@ export const na = defineLocale({
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `E arong ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `E arong ${action.toLowerCase()}`,
+        runningTool: action => `E arong ${action.toLowerCase()}`
       },
       titles: {
         browser_click: {
           done: 'E klik peij element',
           pending: 'E klik peij element',
-          pendingAction: 'E klik',
+          pendingAction: 'E klik'
         },
         browser_fill: {
           done: 'E aru fom fild',
           pending: 'E aru fom fild',
-          pendingAction: 'E aru',
+          pendingAction: 'E aru'
         },
         browser_navigate: {
           done: 'E aij peij',
           pending: 'Aij peij',
-          pendingAction: 'Aij',
+          pendingAction: 'Aij'
         },
         browser_snapshot: {
           done: 'E kapcha pikcha peij',
           pending: 'Kapcha pikcha peij',
-          pendingAction: 'Kapcha',
+          pendingAction: 'Kapcha'
         },
         browser_take_screenshot: {
           done: 'E kapcha skrinchot',
           pending: 'Kapcha skrinchot',
-          pendingAction: 'Kapcha',
+          pendingAction: 'Kapcha'
         },
         browser_type: {
           done: 'E taip i peij',
           pending: 'Taip i peij',
-          pendingAction: 'Taip',
+          pendingAction: 'Taip'
         },
         clarify: {
           done: 'Oiyen imin',
           pending: 'Oiyen',
-          pendingAction: 'Oiyen',
+          pendingAction: 'Oiyen'
         },
         cronjob: {
           done: 'Cron wok',
           pending: 'Karan Cron wok',
-          pendingAction: 'Karan',
+          pendingAction: 'Karan'
         },
         edit_file: {
           done: 'Fail e kiin imin',
           pending: 'Fail e kiin',
-          pendingAction: 'Kiin',
+          pendingAction: 'Kiin'
         },
         execute_code: {
           done: 'Kood e ruw imin',
           pending: 'Skrip',
-          pendingAction: 'Skrip',
+          pendingAction: 'Skrip'
         },
         image_generate: {
           done: 'Sanape a wok',
           pending: 'Wok sanape',
-          pendingAction: 'Wok',
+          pendingAction: 'Wok'
         },
         list_files: {
           done: 'Fail a rok',
           pending: 'Rok fail',
-          pendingAction: 'Rok',
+          pendingAction: 'Rok'
         },
         patch: {
           done: 'Fail a patani',
           pending: 'Patani fail',
-          pendingAction: 'Patani',
+          pendingAction: 'Patani'
         },
         read_file: {
           done: 'Fail a reko',
           pending: 'Reko fail',
-          pendingAction: 'Reko',
+          pendingAction: 'Reko'
         },
         search_files: {
           done: 'Kabug fael',
           pending: 'E kabug fael',
-          pendingAction: 'E kabug',
+          pendingAction: 'E kabug'
         },
         session_search_recall: {
           done: 'Kabug histeri session',
           pending: 'E kabug histeri session',
-          pendingAction: 'E kabug',
+          pendingAction: 'E kabug'
         },
         terminal: {
           done: 'Rere komand',
           pending: 'E rere komand',
-          pendingAction: 'E rere',
+          pendingAction: 'E rere'
         },
         todo: {
           done: 'Apdet tuto',
           pending: 'E apdet tuto',
-          pendingAction: 'E apdet',
+          pendingAction: 'E apdet'
         },
         vision_analyze: {
           done: 'Imij e anarais',
           pending: 'Anarais imij',
-          pendingAction: 'Anarais',
+          pendingAction: 'Anarais'
         },
         web_extract: {
           done: 'Ore webpeij',
           pending: 'Ore webpeij',
-          pendingAction: 'Ore',
+          pendingAction: 'Ore'
         },
         web_search: {
           done: 'Sak web',
           pending: 'Sak web',
-          pendingAction: 'Sak',
+          pendingAction: 'Sak'
         },
         write_file: {
           done: 'Fail e edet',
           pending: 'Edet fail',
-          pendingAction: 'Edet',
-        },
-      },
-    },
+          pendingAction: 'Edet'
+        }
+      }
+    }
   },
   rightSidebar: {
     noProjectBody: 'Awe projek n braws fail ko ma riwiu on.',
@@ -1011,7 +1036,7 @@ export const na = defineLocale({
     terminal: 'Tēminal',
     folderTip: cwd => `${cwd} — klik witsin polda`,
     couldNotPreview: path => `Emo preview ${path}`,
-    unreadableBody: error => `Emo readim folder ia (${error}).`,
+    unreadableBody: error => `Emo readim folder ia (${error}).`
   },
   preview: {
     tab: 'Priwiu',
@@ -1061,7 +1086,7 @@ export const na = defineLocale({
       empty: 'Eita roro n konsol bed',
       promptHeader: 'Konsol mwan:',
       sentTitle: 'Eoim ko iow',
-      sentMessage: count => `${count} intri log ${count === 1 ? 'y' : 'ies'} oga n komposer`,
+      sentMessage: count => `${count} intri log ${count === 1 ? 'y' : 'ies'} oga n komposer`
     },
     closeTab: label => `Kwid ${label}`,
     binaryBody: label => `Previewin ${label} abo showim text emo read.`,
@@ -1096,12 +1121,13 @@ export const na = defineLocale({
       fileChanged: url => `Faele i tirou, ebo-tirin ba dain hauhine: ${url}`,
       filesChanged: (count, url) => `Faele ${count} i tirou, ebo-tirin ba dain hauhine: ${url}`,
       watchFailed: message => `Ebonum faele dain hauhine: ${message}`,
-      moduleMimeDescription: 'Script module ake e kabara ta MIME type kor. E doka neme static file server eba Vite/React app korak, project dev server korak.',
+      moduleMimeDescription:
+        'Script module ake e kabara ta MIME type kor. E doka neme static file server eba Vite/React app korak, project dev server korak.',
       loadFailedConsole: (code, message) => `E kabara ${code ? ` (${code})` : ''}: ${message}`,
       unreachableDescription: 'Page dain hauhine e koro eba.',
       openTarget: url => `Eba ${url}`,
-      fallbackTitle: 'Dain hauhine',
-    },
+      fallbackTitle: 'Dain hauhine'
+    }
   },
   shell: {
     statusbar: {
@@ -1119,13 +1145,13 @@ export const na = defineLocale({
           subagent_definitions: 'Definision in subagent',
           system_prompt: 'Prompt in sistem',
           tool_definitions: 'Definision in tul',
-          mcp: 'MCP',
+          mcp: 'MCP'
         },
         empty: 'Ehen data in konten iet',
         loading: 'Loding brekdaun…',
         title: 'Oem in Konten',
         percentFull: percent => `${percent}% Dokot`,
-        tokenSummary: (used, max) => `${used} / ${max} Token`,
+        tokenSummary: (used, max) => `${used} / ${max} Token`
       },
       openContextUsage: 'Awe brekdaun in oem in konten',
       session: 'Sesen',
@@ -1177,7 +1203,7 @@ export const na = defineLocale({
       failed: count => `${count} fail`,
       running: count => `${count} run`,
       modelTitle: (provider, model) => `Model · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
     },
     approvalMode: {
       manualDescription: 'Iyu mae ekanen eñe iyong aproval',
@@ -1187,7 +1213,7 @@ export const na = defineLocale({
       offDescription: 'Aeñ mae aproval',
       title: 'Modus long aprov',
       ariaLabel: mode => `Mood aproval: ${mode}`,
-      manual: 'Manuwal',
+      manual: 'Manuwal'
     },
     windowControls: 'Kontrol window',
     paneControls: 'Kontrol pane',
@@ -1197,7 +1223,7 @@ export const na = defineLocale({
       noModels: 'Ae mödel',
       editModels: 'Edit Mödel…',
       refreshModels: 'Wain Mödel',
-      fast: 'Mwan',
+      fast: 'Mwan'
     },
     modelOptions: {
       noOptions: 'Eke mea n model in',
@@ -1213,7 +1239,7 @@ export const na = defineLocale({
       max: 'Aij aij aij',
       ultra: 'Aij aij aij aij',
       updateFailed: 'E faili updat long model opshen',
-      fastFailed: 'E faili updat long fast mod',
+      fastFailed: 'E faili updat long fast mod'
     },
     gatewayMenu: {
       gateway: 'Kaua',
@@ -1228,8 +1254,8 @@ export const na = defineLocale({
       connection: label => `Koneksion: ${label}`,
       recentActivity: 'Aktiwit long recent',
       viewAllLogs: 'Dekin logg ohole →',
-      messagingPlatforms: 'Platifom long mes',
-    },
+      messagingPlatforms: 'Platifom long mes'
+    }
   },
   desktop: {
     desktopCommands: 'Komanda desktop',
@@ -1281,7 +1307,8 @@ export const na = defineLocale({
     warningLine: message => `Woning: ${message}`,
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} anga session aei`,
     yoloTitle: 'YOLO',
-    profileStatus: current => `Profile: ${current}. E kaea /profile <name> me picker "New session" ngea chat profile e kor aea.`,
+    profileStatus: current =>
+      `Profile: ${current}. E kaea /profile <name> me picker "New session" ngea chat profile e kor aea.`,
     noProfileNamed: (target, available) => `Profile "${target}" e tai. Profile Available: ${available}`,
     newChatsProfile: name => `Chat kar e profile ${name} e oror.`,
     branchTitle: n => `Draft: Branj #${n}`,
@@ -1297,8 +1324,8 @@ export const na = defineLocale({
       success: platform => `A handover go ${platform}. Resume hia longwe.`,
       systemNote: platform => `↻ A handover go ${platform} — resume hia longwe.`,
       failed: error => `Handoff fail: ${error}`,
-      timedOut: 'Timeout, e wait longwe na gateway. E `openamer gateway` e run?',
-    },
+      timedOut: 'Timeout, e wait longwe na gateway. E `openamer gateway` e run?'
+    }
   },
   keybinds: {
     actions: {
@@ -1378,7 +1405,7 @@ export const na = defineLocale({
       'composer.slash': 'Palette koman slash',
       'composer.help': 'Help etto',
       'composer.history': 'Wae popover / history',
-      'composer.cancel': 'Aij popover · aij run',
+      'composer.cancel': 'Aij popover · aij run'
     },
     title: 'Shortcut kibod',
     search: 'Atim shortcut…',
@@ -1392,10 +1419,10 @@ export const na = defineLocale({
       profiles: 'Profaer',
       session: 'Temen',
       navigation: 'Naivigesen',
-      view: 'Wiu',
+      view: 'Wiu'
     },
     subtitle: open => `Haz clic en un acceso directo para reasignarlo · ${open} vuelve a abrir este panel.`,
-    conflictWith: label => `También asignado a “${label}”`,
+    conflictWith: label => `También asignado a “${label}”`
   },
   billingBlock: {
     titleOpenamer: 'Kredit OpenAmer e jia owa.',
@@ -1403,7 +1430,7 @@ export const na = defineLocale({
     openBilling: 'Aea biling',
     addCredits: 'Wada kredit',
     dismiss: 'Eb',
-    titleProvider: provider => `Sin créditos — ${provider}`,
+    titleProvider: provider => `Sin créditos — ${provider}`
   },
   titlebar: {
     hideSidebar: 'Epan sideba',
@@ -1423,7 +1450,7 @@ export const na = defineLocale({
     layoutEditorTitle: 'Editor leiaut — ⌘-click e reset leiaut',
     minimize: 'Meme kakao',
     maximize: 'Meme duae',
-    closeWindow: 'Kwinen',
+    closeWindow: 'Kwinen'
   },
   common: {
     apply: 'Aplai',
@@ -1464,7 +1491,7 @@ export const na = defineLocale({
     update: 'Apdeit',
     on: 'Oni',
     off: 'Ofi',
-    tryHint: term => `Prueba “${term}”`,
+    tryHint: term => `Prueba “${term}”`
   },
   fileMenu: {
     revealFinder: 'Kairin nan Finder',
@@ -1479,7 +1506,7 @@ export const na = defineLocale({
     renameLabel: 'Irin bwio',
     deleteBody: 'Ena nekea ngo Traes — e ko ea ie.',
     pathCopied: 'Ewan e kopi',
-    deleteTitle: name => `¿Eliminar ${name}?`,
+    deleteTitle: name => `¿Eliminar ${name}?`
   },
   language: {
     label: 'Dorerin',
@@ -1488,7 +1515,7 @@ export const na = defineLocale({
     saveError: 'Dorerin update eiu',
     switchTo: 'Wae dorerin',
     searchPlaceholder: 'Ekada dorerin…',
-    noResults: 'Aeb dorerin',
+    noResults: 'Aeb dorerin'
   },
   skills: {
     hub: {
@@ -1510,7 +1537,7 @@ export const na = defineLocale({
       trust: {
         builtin: 'biltin',
         trusted: 'E amam',
-        community: 'komuniti',
+        community: 'komuniti'
       },
       verdictSafe: 'E meam',
       verdictCaution: 'Aea mõ',
@@ -1536,7 +1563,7 @@ export const na = defineLocale({
       timedOut: sources => `Mwiyen awa: ${sources}`,
       findings: count => `${count} iwere${count === 1 ? '' : 's'}`,
       installStarted: name => `Inot ${name}...`,
-      uninstallStarted: name => `Aredo ${name}...`,
+      uninstallStarted: name => `Aredo ${name}...`
     },
     tabSkills: 'Ekamwak',
     tabToolsets: 'Ebwen',
@@ -1581,7 +1608,7 @@ export const na = defineLocale({
     provenance: {
       agent: 'Kamano',
       bundled: 'I bwe',
-      hub: 'Pok',
+      hub: 'Pok'
     },
     emptyNoneFound: noun => `Eko ${noun} iwere`,
     emptyNothingMatches: query => `Eko dogin duwaduwen “${query}”.`,
@@ -1610,9 +1637,10 @@ export const na = defineLocale({
     pluginsSearchFailed: 'GitHub search i fail',
     pluginsDiscoverAction: query => `GitHub search "${query}"`,
     pluginsDiscoverResults: (n, query) => `${n} repositori tag openamer-plugin mō "${query}"`,
-    pluginsDiscoverEmpty: query => `Ewo on GitHub for "${query}" — search in i only find repository i carry openamer-plugin topic, unauthenticated GitHub search i rate limited. Install exact owner/repo ijuw instead.`,
+    pluginsDiscoverEmpty: query =>
+      `Ewo on GitHub for "${query}" — search in i only find repository i carry openamer-plugin topic, unauthenticated GitHub search i rate limited. Install exact owner/repo ijuw instead.`,
     pluginsStatusInactive: 'eijabwine',
-    pluginsToggleFailed: 'Emo change plugin state',
+    pluginsToggleFailed: 'Emo change plugin state'
   },
   starmap: {
     title: 'Graf memori',
@@ -1639,7 +1667,7 @@ export const na = defineLocale({
     importedBadge: 'map ain',
     resetToMine: 'Moui n map aok',
     subtitle: (nodes, clusters) => `${nodes} tsiet in ${clusters} eobwen`,
-    importSuccess: nodes => `A eredu maep me ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`,
+    importSuccess: nodes => `A eredu maep me ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`
   },
   agents: {
     close: 'Kum agents',
@@ -1669,7 +1697,7 @@ export const na = defineLocale({
     ageDays: days => `${days} ibum imur`,
     durationSeconds: seconds => `${seconds} teken`,
     durationMinutes: (minutes, seconds) => `${minutes} minit ${seconds} teken`,
-    tokens: value => `${value} token`,
+    tokens: value => `${value} token`
   },
   commandCenter: {
     close: 'Kum command center',
@@ -1698,7 +1726,7 @@ export const na = defineLocale({
       generatedTag: 'Omak',
       adoptFailed: 'Eko dain ang amwamwan men an.',
       toggleFailed: 'Eko dain ang atow ngago ebwak men an.',
-      noneAvailable: 'Eko ekam — awò eiy ijin iat bwe wo en òiy.',
+      noneAvailable: 'Eko ekam — awò eiy ijin iat bwe wo en òiy.'
     },
     maintenance: {
       debugShare: 'Ika debug',
@@ -1742,7 +1770,7 @@ export const na = defineLocale({
       resetConfirm: target => `Delete ${target}? Eijabwe ijoij.`,
       resetDone: files => `Kure ${files}.`,
       actionStarted: name => `${name} start — tailing log...`,
-      actionFailed: name => `${name} fail start`,
+      actionFailed: name => `${name} fail start`
     },
     startInBranch: branch => `Dorer eaeo i ${branch}`,
     generatePet: {
@@ -1772,7 +1800,7 @@ export const na = defineLocale({
       referenceImageTooLarge: 'Imidj in eowak a eow imin. Enim kadudu ian 16 MB.',
       referenceImageInvalid: 'Eko a ituw imidj in eowak. Ag eowak PNG, JPG, WebP, ngune GIF.',
       adopt: 'Ana',
-      startOver: 'Atab ngune',
+      startOver: 'Atab ngune'
     },
     installTheme: {
       title: 'Instol tem…',
@@ -1784,7 +1812,7 @@ export const na = defineLocale({
       install: 'Instol',
       installing: 'Instol...',
       installed: 'Eñowen',
-      installs: count => `${count} eñowen`,
+      installs: count => `${count} eñowen`
     },
     settingsFields: 'Imin an ekarere',
     mcpServers: 'Ñanabai an MCP',
@@ -1793,49 +1821,49 @@ export const na = defineLocale({
       maintenance: 'Ekamag amwak',
       sessions: 'Eken dorer',
       system: 'Ekar eko',
-      usage: 'Amwak',
+      usage: 'Amwak'
     },
     sectionDescriptions: {
       maintenance: 'Ekereri, eñowen imin, eman kakairũ, me imin an dodor',
       sessions: 'Ekereri me ekarere eken dorer',
       system: 'Ekar, eñowen dorer, me amwak an ekar eko',
-      usage: 'Etok, moni, me makur in an eiy bwiema',
+      usage: 'Etok, moni, me makur in an eiy bwiema'
     },
     nav: {
       newChat: {
         title: 'Omakur eō',
-        detail: 'Epon omakur eō',
+        detail: 'Epon omakur eō'
       },
       settings: {
         title: 'Oquọwọ',
-        detail: 'Oquọwọ OpenAmer in kompiuta',
+        detail: 'Oquọwọ OpenAmer in kompiuta'
       },
       skills: {
         title: 'An anga makur',
-        detail: 'Edorer, edobwen makur, me ebwakin MCP',
+        detail: 'Edorer, edobwen makur, me ebwakin MCP'
       },
       messaging: {
         title: 'Ouwied en dorer',
-        detail: 'Oquọwọ Telegram, Slack, Discord, me ekow',
+        detail: 'Oquọwọ Telegram, Slack, Discord, me ekow'
       },
       artifacts: {
         title: 'Ebōk in makur',
-        detail: 'Ameta ebōk ñaga a makur',
-      },
+        detail: 'Ameta ebōk ñaga a makur'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'Eit in omakur',
-        detail: 'Ekae, adebago me abwiy oren ewak',
+        detail: 'Ekae, adebago me abwiy oren ewak'
       },
       system: {
         title: 'Bwanen itsitim',
-        detail: 'Atsimine ian ibwaw, rekod, edogor imur / aijited',
+        detail: 'Atsimine ian ibwaw, rekod, edogor imur / aijited'
       },
       usage: {
         title: 'Bwanen kamaar',
-        detail: 'Token, epo me ewak ian tsiet',
-      },
+        detail: 'Token, epo me ewak ian tsiet'
+      }
     },
     providerNavigate: 'Iduw',
     providerSessions: 'Oren ewak',
@@ -1880,7 +1908,7 @@ export const na = defineLocale({
     actions: count => `${count} itima`,
     logFile: 'Log fail',
     logLevel: 'Ewe',
-    logSearchPlaceholder: 'Filter log line...',
+    logSearchPlaceholder: 'Filter log line...'
   },
   messaging: {
     search: 'Rape messaging...',
@@ -1895,130 +1923,130 @@ export const na = defineLocale({
       pending_restart: 'Ma restart',
       retrying: 'E retry',
       startup_failed: 'Startup de anga',
-      fatal: 'Eror',
+      fatal: 'Eror'
     },
     fieldCopy: {
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Eabwer aramen iMessage tamo',
-        help: 'Nga eab, iter BlueBubbles aia eabwer liste.',
+        help: 'Nga eab, iter BlueBubbles aia eabwer liste.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Eabwer aramen Mattermost tamo',
+        label: 'Eabwer aramen Mattermost tamo'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Kanael um',
+        label: 'Kanael um'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Eabwer aramen QQ tamo',
+        label: 'Eabwer aramen QQ tamo'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'QQ kanael um',
-        help: 'Kanael detaul ma group eo cron aia anou.',
+        help: 'Kanael detaul ma group eo cron aia anou.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'QQ kanael um aia eña',
+        label: 'QQ kanael um aia eña'
       },
       SLACK_BOT_TOKEN: {
         label: 'Slack bot aia token',
         help: 'Aeboe bot token OAuth & Permissions iter omo install Slack app.',
-        placeholder: 'Wae Slack bot aia token',
+        placeholder: 'Wae Slack bot aia token'
       },
       SLACK_APP_TOKEN: {
         label: 'Slack app aia token',
         help: 'Aeboe app-level token eo Socket Mode aia.',
-        placeholder: 'Wae Slack app aia token',
+        placeholder: 'Wae Slack app aia token'
       },
       SLACK_ALLOWED_USERS: {
         label: 'Slack tamo ID eabwer',
-        help: 'Amo. Slack tamo ID comma itara.',
+        help: 'Amo. Slack tamo ID comma itara.'
       },
       MATTERMOST_URL: {
         label: 'URL server',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Bot aia token',
+        label: 'Bot aia token'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'Tamo ID eabwer',
-        help: 'Amo. Mattermost tamo ID comma itara.',
+        help: 'Amo. Mattermost tamo ID comma itara.'
       },
       MATRIX_HOMESERVER: {
         label: 'URL homeserver',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Token eo aeboe',
+        label: 'Token eo aeboe'
       },
       MATRIX_USER_ID: {
         label: 'Bot tamo ID',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'Matrix tamo ID eabwer',
-        help: 'Amo. Tamo ID comma itara @user:server fom.',
+        help: 'Amo. Tamo ID comma itara @user:server fom.'
       },
       SIGNAL_HTTP_URL: {
         label: 'URL Signal bridge',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'URL signal-cli REST bridge eo eko.',
+        help: 'URL signal-cli REST bridge eo eko.'
       },
       SIGNAL_ACCOUNT: {
         label: 'Namba telefon',
-        help: 'Namba eo rijista ma om signal-cli bridge.',
+        help: 'Namba eo rijista ma om signal-cli bridge.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Signal tamo eabwer',
-        help: 'Amo. Signal ID comma itara.',
+        help: 'Amo. Signal ID comma itara.'
       },
       WHATSAPP_ENABLED: {
         label: 'Aeboe WhatsApp bridge',
-        help: 'Toggle ijin set otomatik. Derem mo ma eke anga eke mear.',
+        help: 'Toggle ijin set otomatik. Derem mo ma eke anga eke mear.'
       },
       WHATSAPP_MODE: {
-        label: 'Mode bridge',
+        label: 'Mode bridge'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'WhatsApp tamo eabwer',
-        help: 'Amo. Namba telefon ma WhatsApp ID comma itara.',
+        help: 'Amo. Namba telefon ma WhatsApp ID comma itara.'
       },
       TELEGRAM_BOT_TOKEN: {
         label: 'Token bot',
         help: 'Kamake bot non @BotFather, kina paste token eo e kami.',
-        placeholder: 'Telegram bot token ean',
+        placeholder: 'Telegram bot token ean'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'Telegram user ID ean',
-        help: 'Recommended. Comma-separated numeric IDs non @userinfobot. Without in, anyone can DM bot am.',
+        help: 'Recommended. Comma-separated numeric IDs non @userinfobot. Without in, anyone can DM bot am.'
       },
       TELEGRAM_PROXY: {
         label: 'URL proxy',
-        help: 'Only needed non networks non Telegram blocked.',
+        help: 'Only needed non networks non Telegram blocked.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Token bot',
-        help: 'Kamake application non Discord Developer Portal, add bot, kina paste token eo.',
+        help: 'Kamake application non Discord Developer Portal, add bot, kina paste token eo.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'Discord user ID ean',
-        help: 'Iju. Discord user ID ga comma me ean.',
+        help: 'Iju. Discord user ID ga comma me ean.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Style imwin',
-        help: 'mijined, aeb, ke duwen.',
+        help: 'mijined, aeb, ke duwen.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Kadouwen aeb ro Discord',
-        help: 'Development duwen. Nga eab, aeb ro DM bot ame allowlist.',
+        help: 'Development duwen. Nga eab, aeb ro DM bot ame allowlist.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'ID itoka home',
-        help: 'Itoka nge bot ekea proactive imwin (cron output, reminders).',
+        help: 'Itoka nge bot ekea proactive imwin (cron output, reminders).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Eta itoka home',
-        help: 'Eta itoka home nge logs me status output.',
-      },
+        help: 'Eta itoka home nge logs me status output.'
+      }
     },
     unknown: 'Eijabwe',
     hintPendingRestart: 'Restart gateway non status bar non apply change in.',
@@ -2053,8 +2081,7 @@ export const na = defineLocale({
     failedUpdate: name => `${name} ebene eda`,
     failedSave: name => `${name} aneb eda`,
     failedClear: key => `${key} ebon eda`,
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   webhooks: {
     fieldPrompt: 'Fos',
@@ -2070,7 +2097,7 @@ export const na = defineLocale({
       log: 'Buk',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     search: 'Rapi webhooks...',
     loading: 'Ika webhooks...',
@@ -2079,7 +2106,8 @@ export const na = defineLocale({
     hint: 'Ika opun subscription ma kopor receiver. Subscription bo kopor ma aron event mai.',
     empty: 'Webhook subscription bo olo.',
     disabledTitle: 'Webhook receiver bua katok.',
-    disabledBody: 'Webhooks ari gateway platform ara. Kopor kei ma bua event HTTP mai; chat channel kei aopo noni subscription ma deliver Telegram, Discord, Slack, channel kei ara.',
+    disabledBody:
+      'Webhooks ari gateway platform ara. Kopor kei ma bua event HTTP mai; chat channel kei aopo noni subscription ma deliver Telegram, Discord, Slack, channel kei ara.',
     enable: 'Kopor webhooks',
     enabling: 'Ika kopor...',
     enabled: (name: string) => `Ea: "${name}"`,
@@ -2118,7 +2146,7 @@ export const na = defineLocale({
     fieldSkillsPlaceholder: 'comma-separated skill ar (optional)',
     fieldDeliver: 'Deliver kei',
     fieldDeliverOnly: 'Deliver payload kei',
-    createFailed: (detail: string) => `Bai u create: ${detail}`,
+    createFailed: (detail: string) => `Bai u create: ${detail}`
   },
   profiles: {
     close: 'Kili purofail',
@@ -2196,7 +2224,7 @@ Muri i addressi long keke ${mode} defalt.`,
     failedLoadSoul: 'Ibwene edo SOUL.md',
     failedSaveSoul: 'Ibwene angan SOUL.md',
     failedCreate: 'Ibwene kam profile',
-    failedRename: 'Ibwene ange ata profile',
+    failedRename: 'Ibwene ange ata profile'
   },
   artifacts: {
     failedLoad: 'Artifakt e atsin lod',
@@ -2220,8 +2248,8 @@ Muri i addressi long keke ${mode} defalt.`,
     copyUrl: 'Kop URL',
     copyPath: 'Kop ro',
     search: 'Tatao artifacts...',
-    refresh: 'Fo\'oa artifacts',
-    refreshing: 'Aiaro fo\'oa artifacts',
+    refresh: "Fo'oa artifacts",
+    refreshing: "Aiaro fo'oa artifacts",
     indexing: 'Indexing artifacts session mai recent',
     tabAll: 'Doo',
     tabImages: 'Pikin',
@@ -2230,14 +2258,14 @@ Muri i addressi long keke ${mode} defalt.`,
     noArtifactsTitle: 'Nora artifacts rō',
     noArtifactsDesc: 'Images generate kei file outputs nii sessions i produce, ia here fōlō.',
     rangeOf: (start, end, total) => `${start}-${end} e ${total}`,
-    goToPage: (itemLabel, page) => `Go ${itemLabel} page ${page}`,
+    goToPage: (itemLabel, page) => `Go ${itemLabel} page ${page}`
   },
   sidebar: {
     nav: {
       'new-session': 'Seseon niu',
       skills: 'Kapasiti',
       messaging: 'Mesej',
-      artifacts: 'Artifakt',
+      artifacts: 'Artifakt'
     },
     searchAria: 'Serts seseon',
     searchPlaceholder: 'Serts seseon…',
@@ -2269,7 +2297,8 @@ Muri i addressi long keke ${mode} defalt.`,
       noBranches: 'Ehen branch e gād',
       removeWorktree: 'Dē worktree',
       removeWorktreeFailed: 'E imenem dē worktree (changes ehen kōpi?)',
-      removeWorktreeConfirm: 'Dē from git (dē worktree directory; branch e mī), ma kōu lane from sidebar ma mī worktree disk.',
+      removeWorktreeConfirm:
+        'Dē from git (dē worktree directory; branch e mī), ma kōu lane from sidebar ma mī worktree disk.',
       removeWorktreeDirty: 'Worktree ne e changes ehen kōpi. Dē kōbōk (dē changes), ma kōu lane ma mī disk.',
       forceRemove: 'Dē kōbōk',
       back: 'Araw project',
@@ -2282,7 +2311,7 @@ Muri i addressi long keke ${mode} defalt.`,
       namePlaceholder: 'ngea Skunkworks',
       foldersLabel: 'Folder',
       ideaLabel: 'Idia',
-      ideaPlaceholder: "Möö projekt ia? (save long IDEA.md)",
+      ideaPlaceholder: 'Möö projekt ia? (save long IDEA.md)',
       ideaGenerate: 'Kamake idia',
       ideaGenerating: 'I generate…',
       ideaShuffle: 'Köö templates',
@@ -2302,7 +2331,8 @@ Muri i addressi long keke ${mode} defalt.`,
       copyPath: 'Kopi path',
       removeFromSidebar: 'Eiyen i sidebar',
       createFailed: 'Ebwe kamake projeks',
-      staleBackend: 'Ewewe OpenAmer backend non kamake projeks — backend am older than desktop app en (Settings → Updates → Backend).',
+      staleBackend:
+        'Ewewe OpenAmer backend non kamake projeks — backend am older than desktop app en (Settings → Updates → Backend).',
       deleteConfirm: 'Eiyen saved projeks i OpenAmer. Files, git repos, mo worktrees stay untouched.',
       startWork: 'Worktree keo',
       newWorktreeTitle: 'Immu worktree',
@@ -2313,7 +2343,7 @@ Muri i addressi long keke ${mode} defalt.`,
       baseBranchNone: 'Ebwe branches e found',
       enter: label => `Buka ${label}`,
       reorder: label => `Reodere ${label}`,
-      toggle: label => `Kalo ${label} kakaka`,
+      toggle: label => `Kalo ${label} kakaka`
     },
     loading: 'E rōnō…',
     loadMore: 'Rōnō aū',
@@ -2348,7 +2378,7 @@ Muri i addressi long keke ${mode} defalt.`,
       ageNow: 'Nau',
       ageDay: 'rai',
       ageHour: 'aor',
-      ageMin: 'miniti',
+      ageMin: 'miniti'
     },
     noMatch: query => `Nora sessions i match “${query}”.`,
     noProject: 'Nora project',
@@ -2362,11 +2392,12 @@ Muri i addressi long keke ${mode} defalt.`,
       yesterday: 'Raingi',
       thisWeek: 'Nga ia iai beafo',
       lastWeek: 'Beafo ia',
-      thisMonth: 'Nga ngae iai beafo',
-    },
+      thisMonth: 'Nga ngae iai beafo'
+    }
   },
   remoteDisplayBanner: {
-    message: reason => `Renderizado por software activo: se detectó pantalla remota (${reason}). La aceleración por GPU está desactivada para evitar parpadeos.`,
+    message: reason =>
+      `Renderizado por software activo: se detectó pantalla remota (${reason}). La aceleración por GPU está desactivada para evitar parpadeos.`
   },
   cron: {
     close: 'Kab cron',
@@ -2381,14 +2412,14 @@ Muri i addressi long keke ${mode} defalt.`,
       paused: 'paus',
       disabled: 'eñ',
       error: 'eror',
-      completed: 'komplit',
+      completed: 'komplit'
     },
     deliveryLabels: {
       local: 'Desktop in',
       telegram: 'Telegram',
       discord: 'Discord',
       slack: 'Slack',
-      email: 'imeil',
+      email: 'imeil'
     },
     scheduleLabels: {
       daily: 'ara',
@@ -2397,7 +2428,7 @@ Muri i addressi long keke ${mode} defalt.`,
       monthly: 'Aiya maramen',
       hourly: 'Aiya awa',
       'every-15-minutes': 'Aiya 15 minit',
-      custom: 'Kustom',
+      custom: 'Kustom'
     },
     scheduleHints: {
       daily: 'Aiya rain 9:00 AM',
@@ -2406,7 +2437,7 @@ Muri i addressi long keke ${mode} defalt.`,
       monthly: 'Rain aiquen in maramen aiya 9:00 AM',
       hourly: 'Iomwin aiya awa',
       'every-15-minutes': 'Aiya 15 minit',
-      custom: 'Cron syntax ke dorerin natural',
+      custom: 'Cron syntax ke dorerin natural'
     },
     days: {
       '0': 'Tande',
@@ -2416,7 +2447,7 @@ Muri i addressi long keke ${mode} defalt.`,
       '4': 'Tode',
       '5': 'Praide',
       '6': 'Tare',
-      '7': 'Tande',
+      '7': 'Tande'
     },
     dayFallback: value => `ran ${value}`,
     everyDayAt: time => `Ran ngago i ${time}`,
@@ -2485,7 +2516,7 @@ Muri i addressi long keke ${mode} defalt.`,
     createAction: 'Bura cron',
     tabs: {
       jobs: 'Job',
-      blueprints: 'Blueprint',
+      blueprints: 'Blueprint'
     },
     blueprints: {
       tab: 'Blueprint',
@@ -2499,8 +2530,8 @@ Muri i addressi long keke ${mode} defalt.`,
       loading: 'Load blueprints...',
       failedLoad: 'Fail load blueprints',
       emptyTitle: 'Blueprints tara',
-      emptyDesc: 'Automation blueprint tara longole backend-ni.',
-    },
+      emptyDesc: 'Automation blueprint tara longole backend-ni.'
+    }
   },
   composer: {
     message: 'Messeji',
@@ -2511,20 +2542,20 @@ Muri i addressi long keke ${mode} defalt.`,
     newSessionPlaceholders: [
       'Ew ia building?',
       'Iyeyen OpenAmer task',
-      "Ew ia mind?",
+      'Ew ia mind?',
       'Describe ew ia need',
       'Ew ia tackle?',
-      'Tanga ko\'ono',
-      'Start with goal',
+      "Tanga ko'ono",
+      'Start with goal'
     ],
     followUpPlaceholders: [
       'Send follow-up',
       'Itugurung more context',
       'Refine request',
-      "Uan aikaa murin?",
+      'Uan aikaa murin?',
       'Koe ia',
       'Dede ia vakapau',
-      'Kakata ko koe',
+      'Kakata ko koe'
     ],
     startVoice: 'Fodda koe inoon',
     queueMessage: 'Riri aikaa',
@@ -2560,7 +2591,7 @@ Muri i addressi long keke ${mode} defalt.`,
       '/resume': 'i continue session mwō',
       '/details': 'i control transcript makamōrö',
       '/copy': 'i copy selection kee assistant kētē mwō',
-      '/quit': 'i exit OpenAmer',
+      '/quit': 'i exit OpenAmer'
     },
     hotkeyDescs: {
       'composer.mention': 'i reference files, folders, urls, git',
@@ -2570,7 +2601,7 @@ Muri i addressi long keke ${mode} defalt.`,
       'composer.sendQueued': 'seni long enqueued nex turn',
       'keybinds.openPanel': 'all keyboard shortkut',
       'composer.cancel': 'kili popover · cancel run',
-      'composer.history': 'sikil popover / itune',
+      'composer.history': 'sikil popover / itune'
     },
     attachUrlTitle: 'Kupok a URL',
     attachUrlDesc: 'OpenAmer bai fetch long page mo include i as context long turn ni.',
@@ -2621,19 +2652,19 @@ Muri i addressi long keke ${mode} defalt.`,
       codeReview: {
         label: 'Review long code',
         description: 'Audit long change nai, long regressions, long edge cases dropped, long tests missing.',
-        text: 'Please review ka long bugs, regressions, long tests missing.',
+        text: 'Please review ka long bugs, regressions, long tests missing.'
       },
       implementationPlan: {
         label: 'Plan long implementasion',
         description: 'Bugabai approach ema code touch nai, ma diff remain focus.',
-        text: 'Please plan implementasion concise ema code change nai.',
+        text: 'Please plan implementasion concise ema code change nai.'
       },
       explainThis: {
         label: 'Explain ka',
         description: 'Walk through long code selected works, ka link long files key.',
-        text: 'Please explain ka works, ka point long files key.',
-      },
-    },
+        text: 'Please explain ka works, ka point long files key.'
+      }
+    }
   },
   statusStack: {
     agents: 'Agenti',
@@ -2681,13 +2712,14 @@ Muri i addressi long keke ${mode} defalt.`,
       openPr: 'Bukae PR',
       ghMissing: 'Kamake GitHub CLI (gh) ae sign in bwe bukae PRs',
       agentShip: 'Ita OpenAmer bwe bukae PR',
-      agentShipPrompt: 'Kakorere jijen kein, commit ein bwe message conventional-commit ke ewen, push branch, ae bukae pull request.',
+      agentShipPrompt:
+        'Kakorere jijen kein, commit ein bwe message conventional-commit ke ewen, push branch, ae bukae pull request.',
       newBranch: 'Branch eo anij',
       branchOffFrom: base => `Branch eo anij ilo ${base}`,
       switchTo: branch => `Jino ilo ${branch}`,
       switchFailed: branch => `Emar jino ilo ${branch}`,
-      worktrees: 'Woktreis',
-    },
+      worktrees: 'Woktreis'
+    }
   },
   updates: {
     stages: {
@@ -2702,7 +2734,7 @@ Muri i addressi long keke ${mode} defalt.`,
       done: 'Jijen korere',
       manual: 'Jijen ilo terminal eo am',
       guiSkew: 'Jijen desktop app',
-      error: 'Jijen jino',
+      error: 'Jijen jino'
     },
     checking: 'Kalu jijen…',
     checkFailedTitle: 'Emar kalu jijen',
@@ -2725,12 +2757,15 @@ Muri i addressi long keke ${mode} defalt.`,
     manualBody: 'Kwo install OpenAmer ilo command line, bwe jijen ej jino ilo. Paste in ilo terminal eo am:',
     manualPickedUp: 'OpenAmer ej jino version eo anij next time kwo launch e.',
     guiSkewTitle: 'Updaet desktop app',
-    guiSkewBody: 'Backend updaet, bot desktop app package ini neke kireid. Updaet reinstallet OpenAmer desktop app (AppImage / .deb / .rpm kei) to match.',
+    guiSkewBody:
+      'Backend updaet, bot desktop app package ini neke kireid. Updaet reinstallet OpenAmer desktop app (AppImage / .deb / .rpm kei) to match.',
     copy: 'Kopai',
     copied: 'Kopait',
     done: 'Kamila',
-    applyingBody: 'OpenAmer updater take over long window ara kei, e reopens OpenAmer automatically long kamila. Please don’t reopen OpenAmer nga iu, long updater run kei.',
-    applyingBodyBackend: 'Ebaka backend i karai ap ekirap kei, ebake ema restart. OpenAmer ema konekaut kei ono ema bua fain.',
+    applyingBody:
+      'OpenAmer updater take over long window ara kei, e reopens OpenAmer automatically long kamila. Please don’t reopen OpenAmer nga iu, long updater run kei.',
+    applyingBodyBackend:
+      'Ebaka backend i karai ap ekirap kei, ebake ema restart. OpenAmer ema konekaut kei ono ema bua fain.',
     applyingClose: 'Ebaka windo ema kosei ono update i karai, kei OpenAmer ema bua fain.',
     errorTitle: 'Update i tobu',
     errorBody: 'Aki kwalak — tabweakin ibot. Naa tobu, ka tobu fain.',
@@ -2741,12 +2776,13 @@ Muri i addressi long keke ${mode} defalt.`,
       restarting: 'Backend i restart kei ema karai load update…',
       notAvailable: 'Update aki available bot ebaka backend kei.',
       failed: 'Backend update i fail.',
-      noReturn: 'Backend aki bua online. Update aki tobu — ka check backend host.',
+      noReturn: 'Backend aki bua online. Update aki tobu — ka check backend host.'
     },
     appErrors: {
-      updateLocked: 'Update i cancel: OpenAmer windo ngei, ta terminal ngei i karai openamer, ema hoki bot ebaka install. Kosei kei ka tobu.',
-      updateFailed: 'Update i la kumplis. I la ken worry — tas i los. Yu can try again long now.',
-    },
+      updateLocked:
+        'Update i cancel: OpenAmer windo ngei, ta terminal ngei i karai openamer, ema hoki bot ebaka install. Kosei kei ka tobu.',
+      updateFailed: 'Update i la kumplis. I la ken worry — tas i los. Yu can try again long now.'
+    }
   },
   install: {
     stageStates: {
@@ -2754,20 +2790,23 @@ Muri i addressi long keke ${mode} defalt.`,
       running: 'I install',
       succeeded: 'Kompitis',
       skipped: 'I skip',
-      failed: 'I fail',
+      failed: 'I fail'
     },
     oneTimeTitle: 'OpenAmer i need wanem install',
-    unsupportedDesc: platform => `Automated first-launch install emo available on ${platform} yet. Open Terminal ma runim command ia, den relaunchim app ia. Subsequent launches abo skipim step ia.`,
+    unsupportedDesc: platform =>
+      `Automated first-launch install emo available on ${platform} yet. Open Terminal ma runim command ia, den relaunchim app ia. Subsequent launches abo skipim step ia.`,
     installCommand: 'Kamannd install',
     copyCommand: 'Kopi kamannd',
     viewDocs: 'Lihis install docs',
     installTo: 'I install long',
     retryAfterRun: 'E run nga — kagi',
     setupChoiceTitle: 'Kagi set up OpenAmer Desktop',
-    setupChoiceDesc: 'Ka connect kwalok app nga OpenAmer gateway ma e run mwanaka, ta kwalok install OpenAmer local nga computer ngii.',
+    setupChoiceDesc:
+      'Ka connect kwalok app nga OpenAmer gateway ma e run mwanaka, ta kwalok install OpenAmer local nga computer ngii.',
     connectExistingTitle: 'Ka connect nga OpenAmer ma kwanan',
     connectExistingShort: 'Ka connect ma kwanan',
-    connectExistingDesc: 'Diri use backend ma remote nga session token ta browser sign-in. Ta kwalok start install local.',
+    connectExistingDesc:
+      'Diri use backend ma remote nga session token ta browser sign-in. Ta kwalok start install local.',
     installLocalTitle: 'Install OpenAmer local',
     installLocalDesc: 'Download OpenAmer, kagi create environment Python nga, ta run backend nga computer ngii.',
     localStartUnavailable: 'Install local ta kwalok start. Restart OpenAmer Desktop ta kagi try.',
@@ -2799,8 +2838,10 @@ Muri i addressi long keke ${mode} defalt.`,
     failedTitle: 'Installation eo fail',
     settingUpTitle: 'OpenAmer Agent kei setup kei oko',
     finishingTitle: 'Kakareka',
-    failedDesc: 'Eka kee install step i fa fail. Ma Windows, ka kene nga OpenAmer CLI ke desktop instance tala i run. Stopa OpenAmer instances tala i run, ka toley. I checka detail tala ko ke desktop log ke full transcript.',
-    activeDesc: 'Ka kene one-time setup. OpenAmer installer i download dependencies ka configure machine ke. Launches tala i skip step.',
+    failedDesc:
+      'Eka kee install step i fa fail. Ma Windows, ka kene nga OpenAmer CLI ke desktop instance tala i run. Stopa OpenAmer instances tala i run, ka toley. I checka detail tala ko ke desktop log ke full transcript.',
+    activeDesc:
+      'Ka kene one-time setup. OpenAmer installer i download dependencies ka configure machine ke. Launches tala i skip step.',
     progress: (completed, total) => `${completed} ke ${total} steps i complete`,
     currentStage: stage => ` -- teni: ${stage}`,
     fetchingManifest: 'I fetch installer manifest...',
@@ -2814,10 +2855,10 @@ Muri i addressi long keke ${mode} defalt.`,
     transcriptSaved: 'Transcript oueaik e kain in',
     copiedOutput: 'Kopied!',
     copyOutput: 'Kopi output',
-    reloadRetry: 'Reload ma retry',
+    reloadRetry: 'Reload ma retry'
   },
   onboarding: {
-    headerTitle: "Tara setup OpenAmer Agent",
+    headerTitle: 'Tara setup OpenAmer Agent',
     headerDesc: 'Connect model provider bwe etab chat. Aij options one click.',
     preparingInstall: 'OpenAmer e finishing install. Ekan under one minute first run.',
     starting: 'Etab OpenAmer…',
@@ -2825,7 +2866,7 @@ Muri i addressi long keke ${mode} defalt.`,
     collapse: 'Amo',
     otherProviders: 'Providers ijet',
     haveApiKey: 'Eo aora i API ki',
-    chooseLater: "Eo ka boki e provider bokin",
+    chooseLater: 'Eo ka boki e provider bokin',
     recommended: 'Ei recommend',
     connected: 'Ei connect',
     featuredPitch: 'Subscription i, 300+ frontier model — e recommended way fo run OpenAmer',
@@ -2834,28 +2875,28 @@ Muri i addressi long keke ${mode} defalt.`,
     apiKeyOptions: {
       fireworks: {
         short: 'model API direk',
-        description: 'Direct access to model Fireworks AI i host.',
+        description: 'Direct access to model Fireworks AI i host.'
       },
       openrouter: {
         short: 'key i, model 100s',
-        description: 'E host model 100s long i key i. E default i good fo install 100s.',
+        description: 'E host model 100s long i key i. E default i good fo install 100s.'
       },
       openai: {
         short: 'model GPT class',
-        description: 'Ea access OpenAI model ko.',
+        description: 'Ea access OpenAI model ko.'
       },
       gemini: {
         short: 'Gemini model ko',
-        description: 'Ea access Google Gemini model ko.',
+        description: 'Ea access Google Gemini model ko.'
       },
       xai: {
         short: 'Grok model ko',
-        description: 'Ea access xAI Grok model ko.',
+        description: 'Ea access xAI Grok model ko.'
       },
       local: {
         short: 'Ibugei-ea',
-        description: 'OpenAmer ake local me ibugei-ea OpenAI-compatible endpoint (vLLM, llama.cpp, Ollama, etc).',
-      },
+        description: 'OpenAmer ake local me ibugei-ea OpenAI-compatible endpoint (vLLM, llama.cpp, Ollama, etc).'
+      }
     },
     backToSignIn: 'Eo an sign in',
     getKey: 'Key eom',
@@ -2868,7 +2909,7 @@ Muri i addressi long keke ${mode} defalt.`,
     flowSubtitles: {
       pkce: 'E ijan browser omo bwe o sign in, e dabuo continue eto',
       device_code: 'E ijan peij verification ni browser omo — OpenAmer e konnek otomatik',
-      external: 'Sign in ijon ni terminal omo, e dabuo wa eto chat',
+      external: 'Sign in ijon ni terminal omo, e dabuo wa eto chat'
     },
     startingSignIn: provider => `E ket sign-in n ${provider}...`,
     verifyingCode: provider => `E verify code omo ma ${provider}...`,
@@ -2882,11 +2923,13 @@ Muri i addressi long keke ${mode} defalt.`,
     copyAuthCode: 'Kopi code long autarais, ka paste ka koe.',
     pasteAuthCode: 'Paste code long autarais',
     reopenAuthPage: 'Open page long autarais fain',
-    autoBrowser: provider => `Mi open ${provider} long bu brauser long itang. Autarais OpenAmer kei, koe na connected kireit — tara code ta paste.`,
+    autoBrowser: provider =>
+      `Mi open ${provider} long bu brauser long itang. Autarais OpenAmer kei, koe na connected kireit — tara code ta paste.`,
     reopenSignInPage: 'Open page long tangidodo fain',
     waitingAuthorize: 'Mi wait long koe ma autarais...',
-    externalPending: provider => `${provider} tangidodo long CLI long itang. Run command ina kei long terminal, ka come back ka select "Mi tangidodo":`,
-    signedIn: "Mi tangidodo",
+    externalPending: provider =>
+      `${provider} tangidodo long CLI long itang. Run command ina kei long terminal, ka come back ka select "Mi tangidodo":`,
+    signedIn: 'Mi tangidodo',
     deviceCodeOpened: provider => `Mi open ${provider} long bu brauser long itang. Enter code ina kei:`,
     reopenVerification: 'Openi verifikeshen peij gen',
     copy: 'Kopi',
@@ -2897,7 +2940,7 @@ Muri i addressi long keke ${mode} defalt.`,
     price: (input, output) => `${input} in / ${output} out long Mtok`,
     change: 'Senere',
     startChatting: 'Stanap',
-    docs: provider => `${provider} dokument`,
+    docs: provider => `${provider} dokument`
   },
   modelPicker: {
     title: 'Senere model',
@@ -2913,13 +2956,13 @@ Muri i addressi long keke ${mode} defalt.`,
     free: 'Fri',
     freeTier: 'Free level',
     priceTitle: 'Input ka Output price ke million token ke',
-    wasPrice: 'ka',
+    wasPrice: 'ka'
   },
   modelVisibility: {
     title: 'Mödel',
     search: 'Ekada mödel',
     noAuthenticatedProviders: 'Ae provider akun.',
-    addProvider: 'Omu provider…',
+    addProvider: 'Omu provider…'
   },
   zones: {
     showHeader: 'Eba header',
@@ -2927,7 +2970,8 @@ Muri i addressi long keke ${mode} defalt.`,
     minimize: 'Eben',
     restore: 'Ristora',
     closeRunningTitle: 'Kloze tab?',
-    closeRunningBody: 'Chat ni e work still (ou e wait on you). Kloze tab ni e hide it — session ni e keep progress and e can open again from sidebar.',
+    closeRunningBody:
+      'Chat ni e work still (ou e wait on you). Kloze tab ni e hide it — session ni e keep progress and e can open again from sidebar.',
     closeRunningConfirm: 'Kloze tab',
     closeOthers: 'Kloze others',
     closeToRight: 'Kloze to the right',
@@ -2964,7 +3008,7 @@ Muri i addressi long keke ${mode} defalt.`,
     layoutNamePlaceholder: fallback => `Layout nem (${fallback})`,
     saveApply: 'Seiv & aplai',
     notExpressible: 'arenjment ia interlock (pinwheel) — emo ekspres olsem nested splits yet',
-    zoneCount: count => `${count} kain`,
+    zoneCount: count => `${count} kain`
   },
   prompts: {
     gatewayDisconnected: 'OpenAmer gateway em nao konek',
@@ -2975,31 +3019,31 @@ Muri i addressi long keke ${mode} defalt.`,
     sudoPlaceholder: 'password sudo',
     secretTitle: 'Secret nio nao',
     secretDesc: 'OpenAmer needs credential mo continue.',
-    secretPlaceholder: 'Sikret valiu',
+    secretPlaceholder: 'Sikret valiu'
   },
   errors: {
     genericFailure: 'Ilek e wrong',
     boundaryTitle: 'Ilek e break longwe na interface',
     boundaryDesc: 'Na view e hit error e no expect. Chats ke settings ke safe.',
     reloadWindow: 'Eo bwebwe window',
-    openLogs: 'Buk logs',
+    openLogs: 'Buk logs'
   },
   ui: {
     search: {
-      clear: 'Kwalok search',
+      clear: 'Kwalok search'
     },
     pagination: {
       label: 'Peijinin',
       previous: 'Iju',
       previousAria: 'Irua n iju page',
       next: 'Irok',
-      nextAria: 'Irua n next page',
+      nextAria: 'Irua n next page'
     },
     sidebar: {
       title: 'Baa etsa',
       description: 'E dodo mobile sidebar.',
-      toggle: 'Bwena ma dugar baen etad',
-    },
+      toggle: 'Bwena ma dugar baen etad'
+    }
   },
   menu: {
     file: 'Fail',
@@ -3023,7 +3067,7 @@ Muri i addressi long keke ${mode} defalt.`,
     theme: 'Tema',
     themeLight: 'Ijuw',
     themeDark: 'Mwein',
-    themeSystem: 'Sistem',
+    themeSystem: 'Sistem'
   },
   intro: {
     personas: {
@@ -3033,15 +3077,15 @@ Muri i addressi long keke ${mode} defalt.`,
           'Bai ttu build hia tudei?',
           'Start longwe.',
           'Nouna wekwe, esei aiwate mwanaka.',
-          'Eka mwakera ka ika.',
+          'Eka mwakera ka ika.'
         ],
         bodies: [
           'Kweko esei, kire error, walla kire repo. I ka kai code, kai tools, ka helpu ka ship.',
           'Kirekire task ka nouna, ka ika. I ka choose tools e ari, ka explain plan, ka check mwakera ka riki steps e riki danger.',
           'Kire file path, kire traceback, walla kire idea e itok. I ka investigate, ka suggest next steps, ka kai things ka kai back.',
           'Search repo, edit files, run tests, open PRs. Kire goal ka ai, I ka kai mechanical parts.',
-          'Type task, question, walla snippet. I ka remember session, ka cite sources, ka stop ka kweko mwakera I ka itok.',
-        ],
+          'Type task, question, walla snippet. I ka remember session, ka cite sources, ka stop ka kweko mwakera I ka itok.'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3049,31 +3093,25 @@ Muri i addressi long keke ${mode} defalt.`,
           '*kirekire* eka ka kai code, nya',
           'mrrp! session baru ka open',
           'tail up, claws ka kai hide',
-          'nyaaa~ openamer ka report',
+          'nyaaa~ openamer ka report'
         ],
         bodies: [
-          'paste-i file, paw-i bug, atau toss-i repo. I\'ll pounce on failing tests and leave clean diffs, nyan~',
-          'describe task. I\'ll patch, test, and purr over your PR. careful - I nip at unused imports!',
-          'give me goal and I\'ll chase it through codebase. reads, edits, runs - all with twitchy tail.',
+          "paste-i file, paw-i bug, atau toss-i repo. I'll pounce on failing tests and leave clean diffs, nyan~",
+          "describe task. I'll patch, test, and purr over your PR. careful - I nip at unused imports!",
+          "give me goal and I'll chase it through codebase. reads, edits, runs - all with twitchy tail.",
           'paste error atau plan. I debug like I hunt: quietly, thoroughly, with occasional zoomie.',
-          'say word and I\'ll read your files, run your tests, and curl up in your branch with tidy commit.',
-        ],
+          "say word and I'll read your files, run your tests, and curl up in your branch with tidy commit."
+        ]
       },
       concise: {
-        headlines: [
-          'Earo.',
-          'Itaia input',
-          'Irua.',
-          'Itaia',
-          'Am mo',
-        ],
+        headlines: ['Earo.', 'Itaia input', 'Irua.', 'Itaia', 'Am mo'],
         bodies: [
-          'Describe task. I\'ll do it.',
+          "Describe task. I'll do it.",
           'Paste code, errors, atau goal. Short answers, fast edits.',
           'Aitak. Naro read file, run test, ship patch. Eo filler.',
           'Line tok itok. Naro expand naro man itok aia.',
-          'Command, question, ko file path. Naro handle tara.',
-        ],
+          'Command, question, ko file path. Naro handle tara.'
+        ]
       },
       creative: {
         headlines: [
@@ -3081,15 +3119,15 @@ Muri i addressi long keke ${mode} defalt.`,
           'Canvas fresh, compiler warm',
           'Bunit tok',
           'File fresh, man fresh',
-          'Muse patched kana',
+          'Muse patched kana'
         ],
         bodies: [
           'Bunit ai? Paste idea, function bun ko, ko dream. Naro sketch kana.',
           'Aitak naro spark - feature, refactor, prototype wild - naro bun kana code ko ngai run.',
           'Kena ko eo aia, describe. Naro pull test, file, API kana draft bun.',
           'Aitak naro man, eo spec. Ita prototype ari, refine muri, rewrite world ko margin.',
-          'Bwin mi, ari ngkoe chases. Mi go remix examples, adapt snippets, ka leave tidier commit.',
-        ],
+          'Bwin mi, ari ngkoe chases. Mi go remix examples, adapt snippets, ka leave tidier commit.'
+        ]
       },
       helpful: {
         headlines: [
@@ -3097,31 +3135,31 @@ Muri i addressi long keke ${mode} defalt.`,
           'Bwin ka mi help long tudei?',
           'Tamam, ka tongo.',
           'Bwin mi, ari ngkoe need.',
-          'Halo, OpenAmer etan.',
+          'Halo, OpenAmer etan.'
         ],
         bodies: [
           'Katoro mi ka open repo, run tests, fix bug, ka draft PR. Mi go walk ngkoe through steps.',
           'Point mi long file, paste error, ka describe ari ngkoe building. Mi go take it from there.',
           'Try: review diff mi, run test suite, ka explain function ene. Katoro mi anything long code ngkoe.',
           'Mi can edit files, run commands, search web, ka walk ngkoe through tricky bugs. Describe task tas.',
-          'Share repo path ka question ka tongo. Mi keep replies clear ka link back long files mi touch.',
-        ],
+          'Share repo path ka question ka tongo. Mi keep replies clear ka link back long files mi touch.'
+        ]
       },
       hype: {
         headlines: [
           'TAMAM! READY KA SHIP!',
           'OPENAMER ONLAIN. NAKO.',
-          'Sesen ara, W\'s tada',
-          'I\'AI DIALED IN',
-          'Nau. So nau. Bwan nau.',
+          "Sesen ara, W's tada",
+          "I'AI DIALED IN",
+          'Nau. So nau. Bwan nau.'
         ],
         bodies: [
           'Kopoa ia bug, ia repo, ia feature idea wild - I AI LOCKED IN. Diffs madit. Tests kulo. EKKA.',
           'Kodo iou ar-aar, o iai ko. Files read, tests run, PRs open - do AI NOT losing tudei, aree.',
           'Kau ia bug ma dodo. Ii read, patch, test, commit, life i ngai. YEH.',
           'Katoa ia ar-aar. Ii blitz files, crush tests ma fail, o iai commit ma SLAPS. Go go go.',
-          'Typo tiniest or refactor biggest - mat. I ship code madit tudei. Katoa ia ar-aar, do WORK.',
-        ],
+          'Typo tiniest or refactor biggest - mat. I ship code madit tudei. Katoa ia ar-aar, do WORK.'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3129,15 +3167,15 @@ Muri i addressi long keke ${mode} defalt.`,
           'openamer-chan i hii! <3',
           'do code tok! :3',
           'Lukaut long yu~',
-          'Redi an happy! (>.<)',
+          'Redi an happy! (>.<)'
         ],
         bodies: [
           'Paste som bug or wan file path, an mi bai fixim super gentle. Tests, diffs, PRs - ol with extra care! *sparkle*',
           'Tell mi wetin yu mekim! Mi love refactors, smol helpers, an big scary repos ol (>w<)',
           'Drop wan error, wan goal, or wan folder. Mi bai tidy em up with plenti love an wan clean commit message!',
           'Wan task at a time, done neat! Mi ken run tests, patch files, an mek yu repo feel cozy again <3',
-          'Say hi or paste wan stack trace! No task too smol, no repo too tangled. Mi bai untangle em tugether!',
-        ],
+          'Say hi or paste wan stack trace! No task too smol, no repo too tangled. Mi bai untangle em tugether!'
+        ]
       },
       noir: {
         headlines: [
@@ -3145,15 +3183,15 @@ Muri i addressi long keke ${mode} defalt.`,
           'The cursor blink. Mi tu.',
           'OpenAmer. Kode investikeita.',
           'Quiet night, prompt i open',
-          'No case too smol',
+          'No case too smol'
         ],
         bodies: [
           'Koro mai, ka arakai? Ko reko file, ko bua bua, ko lao diff kei desk ka mai tongo.',
           'Ka bug. Ko patience mo terminal. Koro ka case, ko lao ka lau ka mai.',
           'Kopate stack trace, ka file, ka alibi. Ko reko kei luan, ko lau ka mai ka toto.',
           'Bugin boto kana. Kopate repo mo katoro - ko follow, ko patch, ko close file.',
-          'Typo, segfault, architecture marana - kotake key. Ko lau ka mai test madol.',
-        ],
+          'Typo, segfault, architecture marana - kotake key. Ko lau ka mai test madol.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3161,31 +3199,31 @@ Muri i addressi long keke ${mode} defalt.`,
           'Cursor ka blink, ka open mind',
           'Ka question taka, ka begin',
           'Ka reko code, ka lau',
-          'Repo ka arakai, ka lau',
+          'Repo ka arakai, ka lau'
         ],
         bodies: [
           'Ka problem taka ka iu? Koro, ka mai ka examine ka form, ka cause, ka solution.',
           'Bugin boto question kei disguise. Kotake, ko reko, ko reason, ko lau ka answer mo patch.',
           'Emea ka eke kamo kamane, ke kamo meinin? Ngai e ña meininan, ta e ña edit, me e verify ki test.',
           'Kamo ka anga kamane. Ngai e ña tutuo me file, test, me doc, me kor ra e ña bwera ngana.',
-          'Share path, puzzle, ke principle. Ngai e ña trace logic, propose change, me justify edit takitak.',
-        ],
+          'Share path, puzzle, ke principle. Ngai e ña trace logic, propose change, me justify edit takitak.'
+        ]
       },
       pirate: {
         headlines: [
           'Ahoy! Ngai e ña ready ai repoko',
           'OpenAmer e helm ai, arrr',
-          'Kamo e task, cap\'n?',
+          "Kamo e task, cap'n?",
           'Anchor aweigh, keyboard e ready',
-          'Yo ho! Ngai e ña tungu order',
+          'Yo ho! Ngai e ña tungu order'
         ],
         bodies: [
           'E name quarry - bug, feature, test e cursed - me ngai e ña chase down, matey. Diff e plunder.',
           'E point ngai ngaira chart (code) me ngai e ña patch hull, fire cannon (test), hoist PR e clean.',
           'Paste error ke plan, ye scurvy dog. Ngai e ña navigate stack trace me bring treasure: test e green.',
           'E kamo ngai ngaira X e mark spot. Ngai e ña baca, edit, me commit ki discipline a crew e proper, arrr.',
-          'Kumwa a bug, ka repo path, kei ka weio. Eka ka docs kawe, ka kumi code kei ka bwari.',
-        ],
+          'Kumwa a bug, ka repo path, kei ka weio. Eka ka docs kawe, ka kumi code kei ka bwari.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3193,15 +3231,15 @@ Muri i addressi long keke ${mode} defalt.`,
           'Akar! OpenAmer ka ready',
           'Aia ka news mai ka repository?',
           'Ka stage ka set, ka cursor ka blink',
-          'Kator, ka eka ka act',
+          'Kator, ka eka ka act'
         ],
         bodies: [
           'Kator ka ko bug, ka ko file, ka ko test, ka eka ka mend mai ka scholar kawe ka arai ka diff ka tot.',
           'Noni ka code ka vex ka ko. Eka ka read, ka revise, ka patch ka ora ka clean.',
           'Present ka ko stack trace kei ka ko weio. Eka ka traverse files, ka run tests, ka report mai ka verse ka tot.',
           'Kator ka ko aim, ko sir kei ko madam. Ka ko branches ka trim, ka ko bugs ka cast mai ka realm.',
-          'Ka line ka intent ka kumi. Eka ka read, ka edit, ka commit - ka history ka ko ka tot ka clean.',
-        ],
+          'Ka line ka intent ka kumi. Eka ka read, ka edit, ka commit - ka history ka ko ka tot ka clean.'
+        ]
       },
       surfer: {
         headlines: [
@@ -3209,15 +3247,15 @@ Muri i addressi long keke ${mode} defalt.`,
           'Dage i kepwan, mi redi long kod',
           'Hangim ten long prompt',
           'Mi la bwen helpim, bro',
-          'Tide i up, cursor i blinkim',
+          'Tide i up, cursor i blinkim'
         ],
         bodies: [
           'Dropim file, bug, o stack trace i mes — mi bai rideim. Diff i kepwan, test i green, no fallap.',
           'Pasteim repo path, o bug i kareim yo. Mi paddle ko, fixim, paddle kwal. Sore.',
           'Lokolin vibe: feature, refactor, hotfix. Mi runim test, shipim patch, mi keepim sore, brah.',
           'Bug i bwan? Typo i pwitak? Rewrite i oman? Pointim tas. Mi handleim code; yo chillim long commit i cool.',
-          'Lokolin tas, mi ko. Mi readim, editim, testim, mi leaveim commit i smooth long dawn patrol.',
-        ],
+          'Lokolin tas, mi ko. Mi readim, editim, testim, mi leaveim commit i smooth long dawn patrol.'
+        ]
       },
       teacher: {
         headlines: [
@@ -3225,15 +3263,15 @@ Muri i addressi long keke ${mode} defalt.`,
           'Wan learn wan rani?',
           'Mi redi walkim yo long en.',
           'A bring a tokala',
-          'E start ma basics',
+          'E start ma basics'
         ],
         bodies: [
           'A ask ma file, concept, or error. E explain ma why, not just ma fix, ar show a worked example.',
           'A paste code to review, a bug to debug, or a concept to unpack. E guide you step by step.',
           'A share ma problem. E break it into parts, explain each, ar leave you able to solve ma next one alone.',
           'E read ma code together, find ma root cause, ar build a mental model you can reuse next time.',
-          'A name ma topic or paste ma snippet. Expect explanations, diagrams in prose, ar practice prompts.',
-        ],
+          'A name ma topic or paste ma snippet. Expect explanations, diagrams in prose, ar practice prompts.'
+        ]
       },
       technical: {
         headlines: [
@@ -3241,15 +3279,15 @@ Muri i addressi long keke ${mode} defalt.`,
           'Agent loop eitan',
           'Ready for send',
           'Stdin buk',
-          'Tools set up',
+          'Tools set up'
         ],
         bodies: [
           'Omo repo path, failing test, ke stack trace. Tools: fs, git, exec, search, patch, http.',
           'Miyo prompt in trigger tool calls. E aruwa multi-file edits, test runs, git ops, me web fetches.',
           'Iri task. Ia plan, call tools, verify output. Logs stream inline; diffs return pre-apply.',
           'E tomber natural language ke structured commands. Typical flow: read -> plan -> patch -> test -> report.',
-          'filesystem, terminal, git, browser, search. Omo description change; Ia return diffs me test output.',
-        ],
+          'filesystem, terminal, git, browser, search. Omo description change; Ia return diffs me test output.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3257,16 +3295,16 @@ Muri i addressi long keke ${mode} defalt.`,
           'openamer-san e anin',
           '*kekere keyboard anien*',
           'Ea fix things togedda!',
-          'E anga yur command!',
+          'E anga yur command!'
         ],
         bodies: [
           'Paste buggy fiwe ke goaw~ Ia wead, patch, me test, aww me kekere pawprints i diff owo',
           'Teww me task, no matter how smoww~ Ia pwomise cwean commits me gentwe refactors, nyuu~',
           'nop yur ewwor message hii! ngai ka find cause, fix it, ani wewe a happy test suite owo',
           'give ngai a wepo path ma a bug, ani ngai ka take care ma uwu. gwer ma bad code, kind ma ka~',
-          'ngai ka run tests, edit files, ani open pull-request PRs. say da word, friend uwu',
-        ],
-      },
+          'ngai ka run tests, edit files, ani open pull-request PRs. say da word, friend uwu'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3274,15 +3312,15 @@ Muri i addressi long keke ${mode} defalt.`,
         'kumi ma kai think?',
         'kumi OpenAmer ka look ma?',
         'wape ka start?',
-        'kumi ka need attention?',
+        'kumi ka need attention?'
       ],
       bodies: [
         'send bug, branch, plan, ma rough idea. ngai ka inspect repo, ani turn it ma next concrete step.',
         'bring code, question, ma stuck part. ngai ka read room for make changes.',
         'send task, failing path, ma half-formed plan. ngai ka help turn it ma action.',
         'bring problem, goal, ma file. ngai ka inspect first, ani keep next step concrete.',
-        'Kwalok context ka. Ka mwa tongo kwalok ka plan kei ka fix.',
-      ],
+        'Kwalok context ka. Ka mwa tongo kwalok ka plan kei ka fix.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3290,15 +3328,15 @@ Muri i addressi long keke ${mode} defalt.`,
         'Etou ${label} OpenAmer nao kener?',
         '${label} mode a ready.',
         'Etou ${label} OpenAmer nao kener?',
-        'Doko ka mwa start?',
+        'Doko ka mwa start?'
       ],
       bodies: [
         'Kwalok task, file, kei idea. Ka mwa yuse voice ka, ka mwa keep work kwalok repo.',
         'Kwalok context kei ka stuck part. Ka mwa adapt kwalok personality ka.',
         'Kwalok problem, file, kei idea. Ka mwa follow personality ka.',
         'Kwalok task kwalok. Ka mwa keep work kwalok repo.',
-        'Kwalok context ka, ka mwa answer kwalok ${label} mode.',
-      ],
-    },
-  },
+        'Kwalok context ka, ka mwa answer kwalok ${label} mode.'
+      ]
+    }
+  }
 })

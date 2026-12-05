@@ -15,12 +15,13 @@ export const nn = defineLocale({
       noKeysMatch: 'Ingen leverandørar høver med søket ditt.',
       localEndpoint: {
         title: 'Lokal / eig avsluttnad',
-        description: 'Reknar OpenAmer mot nokon OpenAI-kompatible avsluttnad (Zyphra, vLLM, llama.cpp, Ollama, m.fl.).',
+        description: 'Reknar OpenAmer mot nokon OpenAI-kompatible avsluttnad (Zyphra, vLLM, llama.cpp, Ollama, m.fl.).'
       },
       loading: 'Lastar oppleverandørar...',
       connectAccount: 'Koble til ein konto',
       haveApiKey: 'Har du ein API-nøkkel i staden?',
-      intro: 'Logg på med abonnement — ingen API-nøkkel å kopiere. OpenAmer køyrer nettlesar-pålogginga for deg, rett her i appen.',
+      intro:
+        'Logg på med abonnement — ingen API-nøkkel å kopiere. OpenAmer køyrer nettlesar-pålogginga for deg, rett her i appen.',
       connected: 'Kobla til',
       collapse: 'Falte saman',
       connectAnother: 'Koble til ein annan leverandør',
@@ -29,27 +30,31 @@ export const nn = defineLocale({
       removeConfirm: provider => `Fjern ${provider}?`,
       removeExternalGeneric: provider => `${provider} vert handa av eige CLI — fjern det der.`,
       removeKeyManaged: provider => `${provider} er konfigurerte frå ein API-nøkkel. Fjern det frå API-nøklar.`,
-      removeTerminalConfirm: (provider, command) => `Kopla frå ${provider}? Dette køyrer "${command}" i terminalen for å fjerne legitimasjonen.`,
+      removeTerminalConfirm: (provider, command) =>
+        `Kopla frå ${provider}? Dette køyrer "${command}" i terminalen for å fjerne legitimasjonen.`,
       removeTerminalRunning: provider => `Køyrer ${provider} disconnect i terminalen…`,
       removedMessage: provider => `${provider} vart fjerna.`,
-      failedRemove: provider => `Kunne ikkje fjerne ${provider}`,
+      failedRemove: provider => `Kunne ikkje fjerne ${provider}`
     },
     sessions: {
       loading: 'Lastar arkiverte sesjonar…',
       archivedTitle: 'Arkiverte sesjonar',
-      archivedIntro: 'Arkiverte samtalar vert skilde frå margen men bevarer alle meldingane. Ctrl/⌘-klikk ein samtale i margen for å arkivere den.',
+      archivedIntro:
+        'Arkiverte samtalar vert skilde frå margen men bevarer alle meldingane. Ctrl/⌘-klikk ein samtale i margen for å arkivere den.',
       emptyArchivedTitle: 'Ingenting arkivert',
       emptyArchivedDesc: 'Arkiver ein samtale for å skilde henne her.',
       unarchive: 'Frigjarr',
       deletePermanently: 'Slett permanent',
       restored: 'Gjenoppretta',
       autoArchiveTitle: 'Autark arkivering av gamle samtalar',
-      autoArchiveDesc: 'Arkiver automatisk samtalar du ikkje har rørt på på lenge. Flikka samtalar vert aldri arkiverte, og noko vert ikkje sletta — arkiverte samtalar flyttar berre hit.',
+      autoArchiveDesc:
+        'Arkiver automatisk samtalar du ikkje har rørt på på lenge. Flikka samtalar vert aldri arkiverte, og noko vert ikkje sletta — arkiverte samtalar flyttar berre hit.',
       autoArchiveDaysLabel: 'Arkiver etter',
       autoArchiveDaysUnit: 'dagar utan aktivitet',
       autoArchiveFailed: 'Kunne ikkje oppdatera autark arkivering',
       defaultDirTitle: 'Standard prosjektmappe',
-      defaultDirDesc: 'Nye sesjonar startar i denne mappa så vel som du vel ein annan. Lat den stå ute for å bruke heimemappa di.',
+      defaultDirDesc:
+        'Nye sesjonar startar i denne mappa så vel som du vel ein annan. Lat den stå ute for å bruke heimemappa di.',
       defaultDirUpdated: 'Standard prosjektmappe oppdatert — start ein ny samtale (Ctrl/⌘+N) for at det skal ta effekt',
       change: 'Endre',
       choose: 'Vel',
@@ -62,7 +67,7 @@ export const nn = defineLocale({
       clearDirFailed: 'Kunne ikkje tømme standard mappe',
       messages: count => `${count} ${count === 1 ? 'message' : 'messages'}`,
       deleteConfirm: title => `Slett "${title}" permanent? Dette kan ikkje angres.`,
-      defaultsTo: label => `Standard er ${label}.`,
+      defaultsTo: label => `Standard er ${label}.`
     },
     toolsets: {
       loadingConfig: 'Lastar konfigurasjon',
@@ -72,7 +77,8 @@ export const nn = defineLocale({
       notSet: 'Ikke sett',
       selectedTitle: 'Leverandør valt',
       failedLoad: 'Verktøykonfigurasjon feila med å lastast',
-      noProviderOptions: 'Dette verktøysettet har ingen tilbyderinnstillingar — aktiver den og den fungerer med ditt nåværende oppsett.',
+      noProviderOptions:
+        'Dette verktøysettet har ingen tilbyderinnstillingar — aktiver den og den fungerer med ditt nåværende oppsett.',
       noProviders: 'Ingen tilbydere er tilgjengelege for dette verktøysettet no.',
       ready: 'Klar',
       needsSignIn: 'Treng pålogging',
@@ -114,7 +120,7 @@ export const nn = defineLocale({
         selectedTitle: 'Bakendene valt',
         needsSetupHint: 'Du kan velje denne bakendene no — kommandoane vil mislykkast før oppsettet er ferdig.',
         selectedMessage: backend => `Terminalkommandoar køyrer no via ${backend}. Gjelder nye økter.`,
-        failedSelect: backend => `Klarte ikkje å velja ${backend}`,
+        failedSelect: backend => `Klarte ikkje å velja ${backend}`
       },
       savedMessage: key => `${key} oppdatert.`,
       removedMessage: key => `${key} fjerna.`,
@@ -124,8 +130,10 @@ export const nn = defineLocale({
       removeConfirm: key => `Fjern ${key} frå .env?`,
       selectedMessage: provider => `${provider} er no aktiv.`,
       failedSelect: provider => `Klarte ikkje velje ${provider}`,
-      openamerAuthNeededMessage: provider => `${provider} er lagra, men blir ikkje aktivert før du loggar inn på OpenAmer-portalen.`,
-      postSetupHint: step => `Denne backenden treng ein einingsinstallasjon (${step}). Kjer på denne maskina — kan ta nokre minutt.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} er lagra, men blir ikkje aktivert før du loggar inn på OpenAmer-portalen.`,
+      postSetupHint: step =>
+        `Denne backenden treng ein einingsinstallasjon (${step}). Kjer på denne maskina — kan ta nokre minutt.`,
       postSetupCompleteMessage: step => `${step} er installert.`,
       postSetupErrorMessage: step => `Kontroller ${step}-loggen.`,
       postSetupFailed: step => `Klarte ikkje å køyre ${step}-oppsett`,
@@ -135,17 +143,18 @@ export const nn = defineLocale({
       failedSelectCapability: provider => `Klarte ikkje å setja ${provider}`,
       modelCount: count => `${count} modell${count === 1 ? '' : 's'}`,
       modelSelectedMessage: model => `${model} gjeld for nye økter.`,
-      failedSelectModel: model => `Klarte ikkje å velja ${model}`,
+      failedSelectModel: model => `Klarte ikkje å velja ${model}`
     },
     plugins: {
       empty: 'Ingen skrivebordsplugins er installert enno.',
       kinds: {
         bundled: 'bunde',
         disk: 'på disk',
-        runtime: 'kjøretid',
+        runtime: 'kjøretid'
       },
       title: 'Skrivebordsutvidelser',
-      blurb: 'Brukargrensesnitt-utvidelser lasta inn i denne appen — pakka med bygget, eller lagt i desktop-plugins-mappa (inkludert dei OpenAmer skriv). Deaktivering lastar ut ein plugin live og held fram over omstarte.',
+      blurb:
+        'Brukargrensesnitt-utvidelser lasta inn i denne appen — pakka med bygget, eller lagt i desktop-plugins-mappa (inkludert dei OpenAmer skriv). Deaktivering lastar ut ein plugin live og held fram over omstarte.',
       count: n => `${n} installert`,
       openFolder: 'Opne plugin-mappe',
       rescan: 'Skann på nytt',
@@ -153,48 +162,51 @@ export const nn = defineLocale({
       enable: 'Aktiver',
       disable: 'Deaktiver',
       failed: 'mislyktes',
-      manage: 'Handter agent-plugins',
+      manage: 'Handter agent-plugins'
     },
     notifications: {
       title: 'Varslar',
-      intro: 'Native skrivebordsvarslar, skildra frå toast-varslar i appen. Desse er lokale for enheten — kvar datamaskin har sine eigne innstillingar.',
+      intro:
+        'Native skrivebordsvarslar, skildra frå toast-varslar i appen. Desse er lokale for enheten — kvar datamaskin har sine eigne innstillingar.',
       enableAll: 'Slå på varslar',
       enableAllDesc: 'Hovudbrytar. Slå denne av for å dempe alle varsla nedanfor.',
       focusedHint: 'Fullføringsvarslar blir berre utløyst medan OpenAmer er i bakgrunnen.',
       kinds: {
         approval: {
           label: 'Godkjenning nødvendig',
-          description: 'Ein kommando ventar på at du godkjenner eller avviser ho.',
+          description: 'Ein kommando ventar på at du godkjenner eller avviser ho.'
         },
         input: {
           label: 'Inndata nødvendig',
-          description: 'OpenAmer stilte eit spørsmål eller treng ein passord eller hemlegheit.',
+          description: 'OpenAmer stilte eit spørsmål eller treng ein passord eller hemlegheit.'
         },
         turnDone: {
           label: 'Svar klart',
-          description: 'Ein runde blei ferdig medan OpenAmer var i bakgrunnen.',
+          description: 'Ein runde blei ferdig medan OpenAmer var i bakgrunnen.'
         },
         turnError: {
           label: 'Runden feila',
-          description: 'Ein runde enda med ein feil.',
+          description: 'Ein runde enda med ein feil.'
         },
         backgroundDone: {
           label: 'Bakgrunnsoppgåve fullført',
-          description: 'Ein terminalkommando i bakgrunnen blei fullført.',
+          description: 'Ein terminalkommando i bakgrunnen blei fullført.'
         },
         credits: {
           label: 'Kredittvarslar',
-          description: 'Kredittilgang er pauset eller gjenoppretta.',
-        },
+          description: 'Kredittilgang er pauset eller gjenoppretta.'
+        }
       },
       test: 'Send testvarsel',
       testTitle: 'OpenAmer',
       testBody: 'Varslar fungerer.',
-      testSent: 'Test sendt. Dersom ingenting kjem fram, sjekk varselrettstokkane for operativsystemet og Fokus/Ikkje forstyrr.',
+      testSent:
+        'Test sendt. Dersom ingenting kjem fram, sjekk varselrettstokkane for operativsystemet og Fokus/Ikkje forstyrr.',
       testUnsupported: 'Dette systemet støttar ikkje native varslar.',
       completionSoundTitle: 'Fullføringslyd',
-      completionSoundDesc: 'Vert spelt når ein agentrunde er ferdig. Vel ein forhåndsinnstilling og førehandsvis han her.',
-      completionSoundPreview: 'Førehandsvis',
+      completionSoundDesc:
+        'Vert spelt når ein agentrunde er ferdig. Vel ein forhåndsinnstilling og førehandsvis han her.',
+      completionSoundPreview: 'Førehandsvis'
     },
     sections: {
       model: 'Modell',
@@ -204,7 +216,7 @@ export const nn = defineLocale({
       safety: 'Tryggheit',
       memory: 'Minne og kontekst',
       voice: 'Stemme',
-      advanced: 'Avansert',
+      advanced: 'Avansert'
     },
     searchPlaceholder: {
       about: 'Om OpenAmer Desktop',
@@ -212,7 +224,7 @@ export const nn = defineLocale({
       gateway: 'Gateway-tilkopling...',
       keys: 'Søk etter API-nøklar...',
       mcp: 'Søk etter MCP-tenar...',
-      sessions: 'Søk etter arkiverte sesjonar...',
+      sessions: 'Søk etter arkiverte sesjonar...'
     },
     closeSettings: 'Lukk innstillingar',
     exportConfig: 'Eksporter konfig',
@@ -236,37 +248,40 @@ export const nn = defineLocale({
       about: 'Om',
       billing: 'Fakturering',
       notifications: 'Varslar',
-      plugins: 'Tillegg',
+      plugins: 'Tillegg'
     },
     modeOptions: {
       light: {
         label: 'Lys',
-        description: 'Lys skrivebordsoverflatar',
+        description: 'Lys skrivebordsoverflatar'
       },
       dark: {
         label: 'Mørk',
-        description: 'Låg-glare arbeidsflate',
+        description: 'Låg-glare arbeidsflate'
       },
       system: {
         label: 'System',
-        description: 'Følg OS-utseendet',
-      },
+        description: 'Følg OS-utseendet'
+      }
     },
     appearance: {
       title: 'Utseende',
-      intro: 'Dette er skrivebordsvisningsinnstillinger. Modus styrer lysstyrke; tema styrer akkentsjargongen og chat-overflatestilen.',
+      intro:
+        'Dette er skrivebordsvisningsinnstillinger. Modus styrer lysstyrke; tema styrer akkentsjargongen og chat-overflatestilen.',
       colorMode: 'Fargemodus',
       colorModeDesc: 'Velg ein fast modus eller la OpenAmer følgje systeminnstillinga di.',
       toolViewTitle: 'Verktøykallvisning',
       toolViewDesc: 'Produktet gjemmer rå verktøydata; Teknisk viser full inngang/utgang.',
       uiScaleTitle: 'Brukargrensesnitt-skala',
-      uiScaleDesc: (percent: number) => `Skalar tekst og kontroller i heile appen. Cmd/Ctrl med +, - og 0 fungerer òg. Nåverande: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `Skalar tekst og kontroller i heile appen. Cmd/Ctrl med +, - og 0 fungerer òg. Nåverande: ${percent}%.`,
       translucencyTitle: 'Vindusgjennomsiktighet',
       translucencyDesc: 'Sjå skrivebordet ditt gjennom heile vindauget. Berre macOS og Windows.',
       backdropTitle: 'Chat-bakgrunn',
       backdropDesc: 'Det fage statuettbildet bak samtalen.',
       embedsTitle: 'Innebygde innbyggingar',
-      embedsDesc: 'Rike förhandsvisningar lastast frå tredjepartsnettsider (YouTube, X, …). Spør viser ein plasshalder til du godkjenner kvar ein; Alltid lastar dei automatisk; Av held plain lenker.',
+      embedsDesc:
+        'Rike förhandsvisningar lastast frå tredjepartsnettsider (YouTube, X, …). Spør viser ein plasshalder til du godkjenner kvar ein; Alltid lastar dei automatisk; Av held plain lenker.',
       embedsAsk: 'Spør',
       embedsAlways: 'Alltid',
       embedsOff: 'Av',
@@ -279,7 +294,8 @@ export const nn = defineLocale({
       themeDesc: 'Bare skrivebords-paletter. Det valde moduset vert brukt på toppen.',
       themeProfileNote: profile => `Lagra for ${profile} profilen — kvar profil held sitt eige tema.`,
       installTitle: 'Installer frå VS Code',
-      installDesc: 'Lim inn ein Marketplace-utvidelses-id (t.d. dracula-theme.theme-dracula) for å konvertere fargetemaet til ein skrivebords-palett.',
+      installDesc:
+        'Lim inn ein Marketplace-utvidelses-id (t.d. dracula-theme.theme-dracula) for å konvertere fargetemaet til ein skrivebords-palett.',
       installPlaceholder: 'utgjevar.utvidelse',
       installButton: 'Installer',
       installing: 'Installerer…',
@@ -289,8 +305,10 @@ export const nn = defineLocale({
       importedBadge: 'Importert',
       pet: {
         title: 'Husdyr',
-        intro: 'Ta i bruk ein animert petdex-maskot som flyt over appen og reagerer på kva OpenAmer gjer — køyrer medan verktøy køyrer, feirar ved suksess, surrar ved feil.',
-        restartHint: 'Husdyr treng ein rask omstart — den køyrande appen starta før denne funksjonen kom. Avslutt og opna OpenAmer på nytt, så kom til baks her.',
+        intro:
+          'Ta i bruk ein animert petdex-maskot som flyt over appen og reagerer på kva OpenAmer gjer — køyrer medan verktøy køyrer, feirar ved suksess, surrar ved feil.',
+        restartHint:
+          'Husdyr treng ein rask omstart — den køyrande appen starta før denne funksjonen kom. Avslutt og opna OpenAmer på nytt, så kom til baks her.',
         on: 'På',
         off: 'Av',
         scaleTitle: 'Storleik',
@@ -300,7 +318,7 @@ export const nn = defineLocale({
         chooseTitle: 'Vel eit dyr',
         chooseDesc: 'Når du vel ein, installeres det (om nødvendig) og blir aktivt.',
         searchPlaceholder: 'Søk etter dyr…',
-        unreachable: "Kunne ikkje nå petdex-galleriet. Sjekk tilkoplinga og opne sida på nytt.",
+        unreachable: 'Kunne ikkje nå petdex-galleriet. Sjekk tilkoplinga og opne sida på nytt.',
         noMatch: query => `Ingen dyr matchar "${query}".`,
         installedTag: 'installert',
         generatedTag: 'Generert',
@@ -309,7 +327,7 @@ export const nn = defineLocale({
         uninstall: name => `Avinstaller ${name}`,
         delete: name => `Slett ${name}`,
         deleteTitle: name => `Slett ${name}?`,
-        deleteBody: "Dette slettar dyret permanent — det kan ikkje installerast på nytt.",
+        deleteBody: 'Dette slettar dyret permanent — det kan ikkje installerast på nytt.',
         deleteConfirm: 'Slett',
         rename: name => `Omnamn ${name}`,
         renameTitle: 'Omnamn kjæledyr',
@@ -322,8 +340,8 @@ export const nn = defineLocale({
         exportFailed: slug => `Kunne ikkje eksportere ${slug}`,
         noneAvailable: 'Ingen kjæledyr tilgjengelege for å slå på no.',
         turnOnFailed: 'Kunne ikkje slå på kjæledyret.',
-        turnOffFailed: 'Kunne ikkje slå av kjæledyret.',
-      },
+        turnOffFailed: 'Kunne ikkje slå av kjæledyret.'
+      }
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
@@ -334,25 +352,26 @@ export const nn = defineLocale({
       updates: 'Oppdateringar',
       checkNow: 'Sjekk no',
       checking: 'Sjekkar…',
-      seeWhatsNew: "Sjå kva som er nytt",
+      seeWhatsNew: 'Sjå kva som er nytt',
       updateNow: 'Oppdater no',
       releaseNotes: 'Utgivelsesnotatar',
-      onLatest: "Du er på den nyaste versjonen.",
+      onLatest: 'Du er på den nyaste versjonen.',
       installing: 'Ein oppdatering installerer seg no.',
-      cantUpdate: "Dette bygget kan ikkje oppdatere seg sjølv frå innan appen.",
-      cantReach: "Vi klarte ikkje nå oppdateringsserveren.",
+      cantUpdate: 'Dette bygget kan ikkje oppdatere seg sjølv frå innan appen.',
+      cantReach: 'Vi klarte ikkje nå oppdateringsserveren.',
       tapCheck: 'Trykk «Sjekk no» for å søkje etter oppdateringar.',
       updateReady: count => `Ein ny oppdatering er klar (${count} endring${count === 1 ? '' : 's'} inkludert).`,
       lastChecked: age => `Sist sjekka ${age}`,
       justNowSuffix: ' · akkurat no',
       automaticUpdates: 'Automatiske oppdateringar',
-      automaticUpdatesDesc: 'OpenAmer sjekker etter oppdateringar automatisk i bakgrunnen og gir deg beskjed når ein er klar.',
+      automaticUpdatesDesc:
+        'OpenAmer sjekker etter oppdateringar automatisk i bakgrunnen og gir deg beskjed når ein er klar.',
       branchCommit: (branch, commit) => `Gren ${branch} · Innsjekking ${commit}`,
       never: 'aldri',
       justNow: 'akkurat no',
       minAgo: count => `${count} min sidan`,
       hoursAgo: count => `${count} timar sidan`,
-      daysAgo: count => `${count} dagar sidan`,
+      daysAgo: count => `${count} dagar sidan`
     },
     config: {
       none: 'Ingen',
@@ -368,7 +387,8 @@ export const nn = defineLocale({
       imported: 'Konfigurasjon importert',
       invalidJson: 'Ugyldig konfig-JSON',
       keepAwakeTitle: 'Hald datamaskinen vaken',
-      keepAwakeDesc: 'Stopp at denne maskinen går i sovemodus så lenge eller at nattlege kjøyrer held fram. Skjermen kan fortsatt dimmast.',
+      keepAwakeDesc:
+        'Stopp at denne maskinen går i sovemodus så lenge eller at nattlege kjøyrer held fram. Skjermen kan fortsatt dimmast.'
     },
     credentials: {
       pasteKey: 'Lim inn nøkkel',
@@ -378,7 +398,7 @@ export const nn = defineLocale({
       couldNotSave: 'Klarte ikkje lagre legitimasjon.',
       remove: 'Fjern',
       getKey: 'Hent ein nøkkel',
-      saving: 'Lagrar',
+      saving: 'Lagrar'
     },
     envActions: {
       actionsFor: label => `Handlingar for ${label}`,
@@ -389,7 +409,7 @@ export const nn = defineLocale({
       revealValue: 'Vis verdi',
       replace: 'Erstatt',
       set: 'Sett',
-      clear: 'Tøm',
+      clear: 'Tøm'
     },
     gateway: {
       loading: 'Lastar inn gateway-innstillingar...',
@@ -397,21 +417,25 @@ export const nn = defineLocale({
       unavailableDesc: 'Skrivebords-IPC-brua eksponerer ikkje gateway-innstillingar.',
       title: 'Gateway-tilkopling',
       envOverride: 'miljøvariabel-overstyring',
-      intro: 'OpenAmer Desktop startar sin eigen lokale gateway som standard. Bruk ein fjarngateway når du vil at denne appen skal styre ein allere kjørande OpenAmer-backend på ein annan maskin eller bakom ein pålitelig proxy. Vel ein profil nedanfor for å gje den sin eigen fjarnhost.',
+      intro:
+        'OpenAmer Desktop startar sin eigen lokale gateway som standard. Bruk ein fjarngateway når du vil at denne appen skal styre ein allere kjørande OpenAmer-backend på ein annan maskin eller bakom ein pålitelig proxy. Vel ein profil nedanfor for å gje den sin eigen fjarnhost.',
       appliesTo: 'Gjelder for',
       allProfiles: 'Alle profilar',
       defaultConnection: 'Standardtilkopling for kvar profil som har ingen egen overstyring.',
-      profileConnection: profile => `Tilkopling som berre blir brukt når “${profile}” er den aktive profilen. Velg Bruk standardgateway for å fjerne overstyringa.`,
+      profileConnection: profile =>
+        `Tilkopling som berre blir brukt når “${profile}” er den aktive profilen. Velg Bruk standardgateway for å fjerne overstyringa.`,
       envOverrideTitle: 'Miljøvariablar styrer denne skrivebordssesjonen.',
-      envOverrideDesc: 'Fjern OPENAMER_DESKTOP_REMOTE_URL og OPENAMER_DESKTOP_REMOTE_TOKEN for å bruke den lagrede innstillinga nedanfor.',
+      envOverrideDesc:
+        'Fjern OPENAMER_DESKTOP_REMOTE_URL og OPENAMER_DESKTOP_REMOTE_TOKEN for å bruke den lagrede innstillinga nedanfor.',
       modeTitle: 'Tilkoplingmodus',
       localTitle: 'Lokal gate',
       localDesc: 'Start ein privat OpenAmer-backend på localhost. Dette er standard og fungerer offline.',
       inheritTitle: 'Bruk standardgate',
-      inheritDesc: "Fjern overstyring for denne profilen og bruk standardtilkoplinga.",
+      inheritDesc: 'Fjern overstyring for denne profilen og bruk standardtilkoplinga.',
       remoteTitle: 'Fjern gate',
       remoteDesc: 'Koble dette skrivebordsskalet til ein fjern OpenAmer-backend.',
-      remoteAuthHint: 'Hostede gates brukar OAuth eller brukernamn og passord; sjølvhostede kan bruke ein sesjonstoken.',
+      remoteAuthHint:
+        'Hostede gates brukar OAuth eller brukernamn og passord; sjølvhostede kan bruke ein sesjonstoken.',
       cloudTitle: 'OpenAmer Sky',
       cloudDesc: 'Logg deg inn ein gong til OpenAmer Cloud og vel agentar på kontoen din — ingen URL å lime inn.',
       cloudSignInTitle: 'OpenAmer Sky',
@@ -428,7 +452,7 @@ export const nn = defineLocale({
       cloudNoAgents: {
         before: 'Ingen agenter funne på denne kontoen. Opprett ein i ',
         linkText: 'OpenAmer-portal',
-        after: ', og oppdater.',
+        after: ', og oppdater.'
       },
       cloudRefresh: 'Oppdater',
       cloudConnect: 'Koble til',
@@ -446,18 +470,23 @@ export const nn = defineLocale({
       remoteUrlTitle: 'Fjern-URL',
       remoteUrlDesc: 'Grunn-URL for fjern-dashboard-bakenden. Sti-prefiks er støtta, til dømes /openamer.',
       probing: 'Sjekkar korleis denne gatewayen autentiserer…',
-      probeError: 'Kunne ikkje nå denne gatewayen ennå. Sjekk URL-en — autentiseringsmetoden dukkar opp når den svarar.',
+      probeError:
+        'Kunne ikkje nå denne gatewayen ennå. Sjekk URL-en — autentiseringsmetoden dukkar opp når den svarar.',
       signedIn: 'Innlogga',
       signIn: 'Logg inn',
       signOut: 'Logg ut',
       signInWith: provider => `Logg inn med ${provider}`,
       authTitle: 'Autentisering',
-      authSignedInPassword: 'Denne gatewayen brukar brukernamn og passord. Du er innlogga; sesjonen oppdaterast automatisk.',
+      authSignedInPassword:
+        'Denne gatewayen brukar brukernamn og passord. Du er innlogga; sesjonen oppdaterast automatisk.',
       authSignedInOauth: 'Denne gatewayen brukar OAuth. Du er innlogga; sesjonen oppdaterast automatisk.',
-      authNeedsPassword: 'Denne gatewayen brukar brukernamn og passord. Logg inn for å autorisere denne skrivebordsappen.',
-      authNeedsOauth: provider => `Denne gatewayen brukar OAuth. Logg inn med ${provider} for å autorisere denne skrivebordsappen.`,
+      authNeedsPassword:
+        'Denne gatewayen brukar brukernamn og passord. Logg inn for å autorisere denne skrivebordsappen.',
+      authNeedsOauth: provider =>
+        `Denne gatewayen brukar OAuth. Logg inn med ${provider} for å autorisere denne skrivebordsappen.`,
       tokenTitle: 'Sesjonstoken',
-      tokenDesc: 'Sesjonstokenet på instrumentpanelet brukt for REST- og WebSocket-tilgang. La vere tomt for å beholde det lagra tokenet.',
+      tokenDesc:
+        'Sesjonstokenet på instrumentpanelet brukt for REST- og WebSocket-tilgang. La vere tomt for å beholde det lagra tokenet.',
       existingToken: value => `Eksisterande token ${value}`,
       savedToken: 'lagra',
       pasteSessionToken: 'Lim inn sesjonstoken',
@@ -488,7 +517,8 @@ export const nn = defineLocale({
       applyFailed: 'Kunne ikkje bruke gate-innstillingar',
       saveFailed: 'Kunne ikkje lagre gateway-innstillingar',
       sshTitle: 'Koble til via SSH',
-      sshDesc: 'OpenAmer startar på fjernmaskinen over SSH og tunnelast til denne appen — ingenting å starte eller eksponere sjølv. Krev fungerande nøkkelbasert SSH-tilgang til verten.',
+      sshDesc:
+        'OpenAmer startar på fjernmaskinen over SSH og tunnelast til denne appen — ingenting å starte eller eksponere sjølv. Krev fungerande nøkkelbasert SSH-tilgang til verten.',
       sshTrustHint: 'Den første presenterte vertnøkkelen vert truga og fest; seinare endringar feilar lukka.',
       sshHostTitle: 'Vert',
       sshHostDesc: 'brukar@vert, eller ein Vert-alias frå ~/.ssh/config.',
@@ -512,18 +542,22 @@ export const nn = defineLocale({
       sshReachable: (host, platform) => `Nåd: ${host} (${platform}) — OpenAmer funnen`,
       sshIncompleteHost: 'Skriv inn ein SSH-vert før du koblar til.',
       sshErrUnreachable: 'Kunne ikkje nå den verten over SSH. Sjekk vert, port og nettverk ditt.',
-      sshErrAuth: 'SSH-autentisering mislyktes. Last inn nøkkelen din i ssh-agent (ssh-add) eller sett ein IdentityFile i ~/.ssh/config — OpenAmer køyrer ssh uinteraktivt.',
-      sshErrHostKey: 'Vertnøkkelen har ENDRA seg sidan du kobla til sist. Verifiser at dette erventa, så køyr ssh-keygen -R <vert> og koble til att.',
-      sshErrNotInstalled: 'OpenAmer er ikkje installert på den fjerndistuerte verten. Installer det der (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) eller sett OpenAmer-stien.',
-      sshErrPlatform: 'Ustøtta fjerndistuert plattform. OpenAmer Desktop SSH-modus støttar Linux, macOS og Windows fjerndistuerte vertar.',
+      sshErrAuth:
+        'SSH-autentisering mislyktes. Last inn nøkkelen din i ssh-agent (ssh-add) eller sett ein IdentityFile i ~/.ssh/config — OpenAmer køyrer ssh uinteraktivt.',
+      sshErrHostKey:
+        'Vertnøkkelen har ENDRA seg sidan du kobla til sist. Verifiser at dette erventa, så køyr ssh-keygen -R <vert> og koble til att.',
+      sshErrNotInstalled:
+        'OpenAmer er ikkje installert på den fjerndistuerte verten. Installer det der (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) eller sett OpenAmer-stien.',
+      sshErrPlatform:
+        'Ustøtta fjerndistuert plattform. OpenAmer Desktop SSH-modus støttar Linux, macOS og Windows fjerndistuerte vertar.',
       sshErrTimeout: 'SSH-tilkobling tida ut. Verten kan vere uoppnåeleg eller sovande.',
       sshErrUpdateRequired: 'Oppdater OpenAmer på den fjerndistuerte verten før du koblar til med Desktop SSH.',
-      sshErrUnknown: 'SSH-tilkobling mislyktes.',
+      sshErrUnknown: 'SSH-tilkobling mislyktes.'
     },
     keys: {
       loading: 'Lastar inn API-nøkklar og legitimasjon...',
       failedLoad: 'API-nøkklar mislyktes å lasta inn',
-      empty: 'Ingenting konfigurert i denne kategorien ennå.',
+      empty: 'Ingenting konfigurert i denne kategorien ennå.'
     },
     mcp: {
       loading: 'Lastar inn MCP-tenestar...',
@@ -575,7 +609,8 @@ export const nn = defineLocale({
       catalogInstallFailed: name => `Klarte ikkje installere ${name}`,
       catalogEnvPrompt: name => `${name} krev autentisering`,
       catalogEnvRequired: 'Fyll inn påkrevde verdiar før installasjon.',
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} aktivert`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} aktivert`,
       statusConnecting: 'Koplar opp…',
       statusNeedsAuth: 'Treng autentisering',
       statusError: 'Feil',
@@ -588,7 +623,7 @@ export const nn = defineLocale({
       unsavedConnect: 'Ulagra — lagre mcp.json for å kople til.',
       enableTool: tool => `Aktiver ${tool}`,
       disableTool: tool => `Deaktiver ${tool}`,
-      noOutput: 'Ingen utdata ennå.',
+      noOutput: 'Ingen utdata ennå.'
     },
     model: {
       loading: 'Lastar inn modellkonfigurasjon...',
@@ -609,42 +644,42 @@ export const nn = defineLocale({
       providerDefault: '(tilbyderstandard)',
       fallbackAdd: 'Legg til fallback',
       fallbackEmpty: 'Ingen fallback-modellar — standardmodellen brukes med mindre den feilar.',
-      notInCatalog: "Finnes ikkje i tilbyderens modelliste — kall kan falle til reserve.",
+      notInCatalog: 'Finnes ikkje i tilbyderens modelliste — kall kan falle til reserve.',
       tasks: {
         vision: {
           label: 'Syn',
-          hint: 'Bildeanalyse',
+          hint: 'Bildeanalyse'
         },
         web_extract: {
           label: 'Web-uttrekk',
-          hint: 'Sidesammendrag',
+          hint: 'Sidesammendrag'
         },
         compression: {
           label: 'Komprimering',
-          hint: 'Kontekstkomprimering',
+          hint: 'Kontekstkomprimering'
         },
         skills_hub: {
           label: 'Ferdighetssenter',
-          hint: 'Ferdighetssøk',
+          hint: 'Ferdighetssøk'
         },
         approval: {
           label: 'Godkjenning',
-          hint: 'Smart automatisk godkjenning',
+          hint: 'Smart automatisk godkjenning'
         },
         mcp: {
           label: 'MCP',
-          hint: 'MCP-verktøyrouting',
+          hint: 'MCP-verktøyrouting'
         },
         title_generation: {
           label: 'Tittelgenerering',
-          hint: 'Øktstitlar',
+          hint: 'Øktstitlar'
         },
         curator: {
           label: 'Kurator',
-          hint: 'Ferdighetsbruksgjennomgang',
-        },
-      },
-    },
+          hint: 'Ferdighetsbruksgjennomgang'
+        }
+      }
+    }
   },
   skills: {
     tabSkills: 'Kunnskapar',
@@ -663,7 +698,8 @@ export const nn = defineLocale({
     noDescription: 'Ingen beskriving.',
     configured: 'Konfigurert',
     needsKeys: 'Treng nøkkler',
-    visionModelHint: 'Synst nyttar du hjelpemodellkonfigurasjonen — bileteføraren vert valt der, ikkje her per-tilbydar.',
+    visionModelHint:
+      'Synst nyttar du hjelpemodellkonfigurasjonen — bileteføraren vert valt der, ikkje her per-tilbydar.',
     visionModelLink: 'Vel synsmodell i Innstillingar → Modellar',
     skillsLoadFailed: 'Kunnskapar feila til å lasta',
     toolsetsRefreshFailed: 'Verktøysett feila til å oppdatera',
@@ -681,7 +717,7 @@ export const nn = defineLocale({
     provenance: {
       agent: 'Lært',
       bundled: 'Innebygd',
-      hub: 'HUB',
+      hub: 'HUB'
     },
     changesApplyNewSessions: 'Endringar gjeld nye sessions.',
     skillUpdated: 'Kunnskapar oppdatert',
@@ -708,7 +744,8 @@ export const nn = defineLocale({
       connectingHubs: 'Koplar til ferdigheitshubbar…',
       connectedHubs: 'Kopla hubbar:',
       featured: 'Framheva ferdigheiter',
-      landingHint: 'Søk i hubben for å bla gjennom installerbare ferdigheiter frå den offisielle indeksen, GitHub og fellesskapskjelder.',
+      landingHint:
+        'Søk i hubben for å bla gjennom installerbare ferdigheiter frå den offisielle indeksen, GitHub og fellesskapskjelder.',
       noResults: 'Ingen samsvarande ferdigheiter funne i hubben.',
       resultCount: (count, ms) => `${count} treff${count === 1 ? '' : 's'}${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `Tidsavbrot: ${sources}`,
@@ -728,7 +765,7 @@ export const nn = defineLocale({
       trust: {
         builtin: 'innebygd',
         trusted: 'tillit',
-        community: 'fellesskap',
+        community: 'fellesskap'
       },
       verdictSafe: 'Trygg',
       verdictCaution: 'Forsiktig',
@@ -746,7 +783,7 @@ export const nn = defineLocale({
       loadFailed: 'Ferdigheitshub feila ved lasting',
       previewFailed: 'Ferdigheitsutsikt feila',
       scanFailed: 'Sikkerheitsskanning feila',
-      searchFailed: 'Hub-søk feila',
+      searchFailed: 'Hub-søk feila'
     },
     tabPlugins: 'Utvidingar',
     searchPlugins: 'Søk plugins...',
@@ -766,13 +803,15 @@ export const nn = defineLocale({
     pluginsSearchFailed: 'GitHub-søk feila',
     pluginsDiscoverAction: query => `Søk GitHub etter "${query}"`,
     pluginsDiscoverResults: (n, query) => `${n} repositoria merkte med openamer-plugin for "${query}"`,
-    pluginsDiscoverEmpty: query => `Ingenting på GitHub for "${query}" — søket finn berre repositorium som har openamer-plugin-emnet, og uautentisert GitHub-søk er rate-limitt. Installer ein eksakt owner/repo ovanfor i staden.`,
+    pluginsDiscoverEmpty: query =>
+      `Ingenting på GitHub for "${query}" — søket finn berre repositorium som har openamer-plugin-emnet, og uautentisert GitHub-søk er rate-limitt. Installer ein eksakt owner/repo ovanfor i staden.`,
     pluginsStatusInactive: 'inaktiv',
-    pluginsToggleFailed: 'Kunne ikkje endre plugin-tilstanden',
+    pluginsToggleFailed: 'Kunne ikkje endre plugin-tilstanden'
   },
   commandCenter: {
     generatePet: {
-      remixConfirmBody: 'Dette genererer eit nytt sett med forslag frå dette som utgangspunkt. Det kan ta nokre minutt.',
+      remixConfirmBody:
+        'Dette genererer eit nytt sett med forslag frå dette som utgangspunkt. Det kan ta nokre minutt.',
       genericError: 'Generasjonen feila — prøv igjen eller velg ein forslag.',
       referenceImageTooLarge: 'Referansemotstanden er for stor. Bruk ein som er under 16 MB.',
       referenceImageInvalid: 'Kunne ikkje lese referansemotstanden. Prøv ein PNG, JPG, WebP, eller GIF.',
@@ -798,7 +837,7 @@ export const nn = defineLocale({
       slowProviderHint: 'Dette kan ta fleire minutt',
       remix: 'Retime',
       hatchRow: (_state, done, total) => `Skisserer biletramme ${done} av ${total}…`,
-      remixConfirmTitle: 'Lag ein ny vri på denne stilen?',
+      remixConfirmTitle: 'Lag ein ny vri på denne stilen?'
     },
     installTheme: {
       title: 'Installer tema…',
@@ -810,7 +849,7 @@ export const nn = defineLocale({
       install: 'Installer',
       installing: 'Installerer…',
       installed: 'Installasert',
-      installs: count => `${count} installasjonar`,
+      installs: count => `${count} installasjonar`
     },
     settingsFields: 'Innstillingsfelt',
     mcpServers: 'MCP-serverar',
@@ -819,49 +858,49 @@ export const nn = defineLocale({
       maintenance: 'Vedlikehald',
       sessions: 'Samtalar',
       usage: 'Bruksområde',
-      system: 'System',
+      system: 'System'
     },
     sectionDescriptions: {
       maintenance: 'Diagnostikk, sikkerheitskopier, curator og minnedata',
       sessions: 'Søk og administrer samtalar',
       system: 'Status, loggar og systemhandlar',
-      usage: 'Tegn, kostnad og ferdigheita aktivitet over tid',
+      usage: 'Tegn, kostnad og ferdigheita aktivitet over tid'
     },
     nav: {
       newChat: {
         title: 'Ny samtal',
-        detail: 'Start ein ny samtal',
+        detail: 'Start ein ny samtal'
       },
       settings: {
         title: 'Innstillinger',
-        detail: 'Konfigurer OpenAmer-skrivebordet',
+        detail: 'Konfigurer OpenAmer-skrivebordet'
       },
       skills: {
         title: 'Funksjonar',
-        detail: 'Ferdigheitar, verktøy og MCP-serverar',
+        detail: 'Ferdigheitar, verktøy og MCP-serverar'
       },
       messaging: {
         title: 'Meldingssystem',
-        detail: 'Set opp Telegram, Slack, Discord og meir',
+        detail: 'Set opp Telegram, Slack, Discord og meir'
       },
       artifacts: {
         title: 'Arter',
-        detail: 'Utforsk genererte utdata',
-      },
+        detail: 'Utforsk genererte utdata'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'Samtalar-panel',
-        detail: 'Søk, merk og administrer samtalar',
+        detail: 'Søk, merk og administrer samtalar'
       },
       system: {
         title: 'System-panel',
-        detail: 'Vestagerstatus, loggar, oppstart/oppdatering',
+        detail: 'Vestagerstatus, loggar, oppstart/oppdatering'
       },
       usage: {
         title: 'Brukspanel',
-        detail: 'Token, kostnader og ferdigheitsaktivitet',
-      },
+        detail: 'Token, kostnader og ferdigheitsaktivitet'
+      }
     },
     branches: 'Trådar',
     commands: 'Kommandarar',
@@ -883,7 +922,7 @@ export const nn = defineLocale({
       generatedTag: 'Generert',
       adoptFailed: 'Kunne ikkje adoptera dette dyret.',
       toggleFailed: 'Kunne ikkje veksla dyret.',
-      noneAvailable: 'Inga hovuddyr tilgjengeleg — vel ein nedanfor for å installera.',
+      noneAvailable: 'Inga hovuddyr tilgjengeleg — vel ein nedanfor for å installera.'
     },
     logSearchPlaceholder: 'Filtrer log-linjer...',
     maintenance: {
@@ -928,7 +967,7 @@ export const nn = defineLocale({
       resetConfirm: target => `Slette ${target}? Dette kan ikkje angrast.`,
       resetDone: files => `Sletta ${files}.`,
       actionStarted: name => `${name} er starta — følgjer loggen …`,
-      actionFailed: name => `Klarte ikkje å starte ${name}`,
+      actionFailed: name => `Klarte ikkje å starte ${name}`
     },
     close: 'Lukk kommandosenteret',
     paletteTitle: 'Kommandopalett',
@@ -979,7 +1018,7 @@ export const nn = defineLocale({
     noSkillActivity: 'Ingen ferdigheitsaktivitet enno.',
     actions: count => `${count} handlingar`,
     logFile: 'Loggfil',
-    logLevel: 'Nivå',
+    logLevel: 'Nivå'
   },
   messaging: {
     search: 'Søk i meldingar...',
@@ -994,7 +1033,7 @@ export const nn = defineLocale({
       not_configured: 'Må setjast opp',
       pending_restart: 'Omstart krevst',
       retrying: 'Prøver på nytt',
-      startup_failed: 'Oppstart feila',
+      startup_failed: 'Oppstart feila'
     },
     unknown: 'Ukjend',
     hintPendingRestart: 'Start meldingsporten på nytt frå statuslinja for å ta i bruk denne endringa.',
@@ -1007,7 +1046,8 @@ export const nn = defineLocale({
     required: 'Påkravd',
     recommended: 'Tilrådd',
     advanced: count => `Avansert (${count})`,
-    noTokenNeeded: 'Denne plattforma treng ikkje noko tilgangsteikn her. Bruk oppsettsrettleiinga ovanfor, og aktiver henne nedanfor.',
+    noTokenNeeded:
+      'Denne plattforma treng ikkje noko tilgangsteikn her. Bruk oppsettsrettleiinga ovanfor, og aktiver henne nedanfor.',
     enabled: 'Aktivert',
     disabled: 'Deaktivert',
     unsavedChanges: 'Ulagra endringar',
@@ -1033,127 +1073,126 @@ export const nn = defineLocale({
       TELEGRAM_BOT_TOKEN: {
         label: 'Bottoken',
         help: 'Opprett ein bot med @BotFather, og lim inn tokenet du får.',
-        placeholder: 'Lim inn Telegram-bottoken',
+        placeholder: 'Lim inn Telegram-bottoken'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'Tillatne Telegram-brukar-ID-ar',
-        help: 'Tilrådd. Kommaskilde numeriske ID-ar frå @userinfobot. Utan dette kan kven som helst sende direktemeldingar til boten din.',
+        help: 'Tilrådd. Kommaskilde numeriske ID-ar frå @userinfobot. Utan dette kan kven som helst sende direktemeldingar til boten din.'
       },
       TELEGRAM_PROXY: {
         label: 'Mellomtenar-URL',
-        help: 'Berre nødvendig på nettverk der Telegram er blokkert.',
+        help: 'Berre nødvendig på nettverk der Telegram er blokkert.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Bottoken',
-        help: 'Opprett ein applikasjon i utviklarportalen til Discord, legg til ein bot, og lim inn tokenet til boten.',
+        help: 'Opprett ein applikasjon i utviklarportalen til Discord, legg til ein bot, og lim inn tokenet til boten.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'Tillatne Discord-brukar-ID-ar',
-        help: 'Tilrådd. Kommaskilde Discord-brukar-ID-ar.',
+        help: 'Tilrådd. Kommaskilde Discord-brukar-ID-ar.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Svarstil',
-        help: 'første, alle eller av.',
+        help: 'første, alle eller av.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Tillat alle Discord-brukarar',
-        help: 'Berre for utvikling. Når dette er på, kan alle sende direktemeldingar til boten utan ei tillatingsliste.',
+        help: 'Berre for utvikling. Når dette er på, kan alle sende direktemeldingar til boten utan ei tillatingsliste.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'ID for heimkanal',
-        help: 'Kanal der boten sender meldingar på eige initiativ (cron-utdata, påminningar).',
+        help: 'Kanal der boten sender meldingar på eige initiativ (cron-utdata, påminningar).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Namn på heimkanal',
-        help: 'Visingsnamn for heimkanalen i loggar og statusutdata.',
+        help: 'Visingsnamn for heimkanalen i loggar og statusutdata.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Tillat alle iMessage-brukarar',
-        help: 'Når dette er på, blir tillatingslista for BlueBubbles hoppa over.',
+        help: 'Når dette er på, blir tillatingslista for BlueBubbles hoppa over.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Tillat alle Mattermost-brukarar',
+        label: 'Tillat alle Mattermost-brukarar'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Heimekanal',
+        label: 'Heimekanal'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Tillat alle QQ-brukarar',
+        label: 'Tillat alle QQ-brukarar'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'Heimekanal for QQ',
-        help: 'Standardkanal eller -gruppe for cron-levering.',
+        help: 'Standardkanal eller -gruppe for cron-levering.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'Namn på heimekanal for QQ',
+        label: 'Namn på heimekanal for QQ'
       },
       SLACK_BOT_TOKEN: {
         label: 'Bottoken for Slack',
         help: 'Bruk bottokenet frå OAuth og løyve etter at du har installert Slack-appen din.',
-        placeholder: 'Lim inn bottoken for Slack',
+        placeholder: 'Lim inn bottoken for Slack'
       },
       SLACK_APP_TOKEN: {
         label: 'Apptoken for Slack',
         help: 'Bruk tokenet på appnivå som krevst for sokkelmodus.',
-        placeholder: 'Lim inn apptoken for Slack',
+        placeholder: 'Lim inn apptoken for Slack'
       },
       SLACK_ALLOWED_USERS: {
         label: 'Tillatne brukar-ID-ar for Slack',
-        help: 'Tilrådd. Kommaskilde Slack-brukar-ID-ar.',
+        help: 'Tilrådd. Kommaskilde Slack-brukar-ID-ar.'
       },
       MATTERMOST_URL: {
         label: 'Tenar-URL',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Bot-token',
+        label: 'Bot-token'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'Tillatne brukar-ID-ar',
-        help: 'Tilrådd. Kommaskilde Mattermost-brukar-ID-ar.',
+        help: 'Tilrådd. Kommaskilde Mattermost-brukar-ID-ar.'
       },
       MATRIX_HOMESERVER: {
         label: 'Heimetenar-URL',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Tilgangstoken',
+        label: 'Tilgangstoken'
       },
       MATRIX_USER_ID: {
         label: 'Brukar-ID for bot',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'Tillatne Matrix-brukar-ID-ar',
-        help: 'Tilrådd. Kommaskilde brukar-ID-ar i formatet @brukar:tenar.',
+        help: 'Tilrådd. Kommaskilde brukar-ID-ar i formatet @brukar:tenar.'
       },
       SIGNAL_HTTP_URL: {
         label: 'URL til Signal-bru',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'URL til ei køyrande signal-cli REST-bru.',
+        help: 'URL til ei køyrande signal-cli REST-bru.'
       },
       SIGNAL_ACCOUNT: {
         label: 'Telefonnummer',
-        help: 'Nummeret som er registrert med signal-cli-brua di.',
+        help: 'Nummeret som er registrert med signal-cli-brua di.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Tillatne Signal-brukarar',
-        help: 'Tilrådd. Kommaskilde Signal-identifikatorar.',
+        help: 'Tilrådd. Kommaskilde Signal-identifikatorar.'
       },
       WHATSAPP_ENABLED: {
         label: 'Slå på WhatsApp-bru',
-        help: 'Vert sett automatisk av brytaren nedanfor. Ikkje endre dette med mindre du veit at du treng det.',
+        help: 'Vert sett automatisk av brytaren nedanfor. Ikkje endre dette med mindre du veit at du treng det.'
       },
       WHATSAPP_MODE: {
-        label: 'Brumodus',
+        label: 'Brumodus'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Tillatne WhatsApp-brukarar',
-        help: 'Tilrådd. Telefonnummer eller WhatsApp-ID-ar skilde med komma.',
-      },
+        help: 'Tilrådd. Telefonnummer eller WhatsApp-ID-ar skilde med komma.'
+      }
     },
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   profiles: {
     soulSaved: 'SOUL.md spart',
@@ -1231,7 +1270,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     created: 'Profil oppretta',
     renamed: 'Profil endra',
     deleted: 'Profil sletta',
-    setupCopied: 'Oppsettskommando kopiert',
+    setupCopied: 'Oppsettskommando kopiert'
   },
   cron: {
     close: 'Stopp cron',
@@ -1245,14 +1284,14 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       paused: 'pause',
       disabled: 'deaktivert',
       error: 'feil',
-      completed: 'fullført',
+      completed: 'fullført'
     },
     deliveryLabels: {
       local: 'Denne datamaskina',
       email: 'E-post',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'Dagleg',
@@ -1261,7 +1300,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       monthly: 'Månadsleg',
       hourly: 'Timeligg',
       'every-15-minutes': 'Kvar 15 minutt',
-      custom: 'Eigendefinert',
+      custom: 'Eigendefinert'
     },
     scheduleHints: {
       daily: 'Kvar dag kl. 09:00',
@@ -1270,7 +1309,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       monthly: 'Den første dagen i kvar månad kl. 09:00',
       hourly: 'På toppen av kvart time',
       'every-15-minutes': 'Kvar 15 minutt',
-      custom: 'Cron-syntaks eller naturlig språk',
+      custom: 'Cron-syntaks eller naturlig språk'
     },
     days: {
       '0': 'Søndag',
@@ -1280,7 +1319,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       '4': 'Torsdag',
       '5': 'Fredag',
       '6': 'Laurdag',
-      '7': 'Søndag',
+      '7': 'Søndag'
     },
     count: count => `${count} ${count === 1 ? 'job' : 'jobs'}`,
     dayFallback: value => `dag ${value}`,
@@ -1291,7 +1330,8 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     topOfHour: 'Ved starten av kvar time',
     everyHourAt: minute => `Kvar time kl. :${minute}`,
     newCron: 'Ny cron',
-    emptyDescNew: 'Planlegg ein prompt til å køyre med eit cron-uttrykk. OpenAmer vil køyre han og levere resultata til destinasjonen du vel.',
+    emptyDescNew:
+      'Planlegg ein prompt til å køyre med eit cron-uttrykk. OpenAmer vil køyre han og levere resultata til destinasjonen du vel.',
     emptyDescSearch: 'Prøv eit breiare søk.',
     emptyTitleNew: 'Ingen planlagde oppgåver enno',
     emptyTitleSearch: 'Ingen treff',
@@ -1328,7 +1368,8 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     editTitle: 'Rediger cron-oppgåve',
     createTitle: 'Ny cron-oppgåve',
     editDesc: 'Oppdater planen, prompten eller leveringsmålet. Endringar gjeld ved neste køyrig.',
-    createDesc: 'Planlegg ein prompt til å køyre automatisk. Bruk cron-syntaks eller ei naturleg frase som "kvart 15. minutt".',
+    createDesc:
+      'Planlegg ein prompt til å køyre automatisk. Bruk cron-syntaks eller ei naturleg frase som "kvart 15. minutt".',
     nameLabel: 'Namn',
     namePlaceholder: 'Morgonbriefing',
     promptLabel: 'Ledetekst',
@@ -1350,7 +1391,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     createAction: 'Opprett cron',
     tabs: {
       jobs: 'Jobbar',
-      blueprints: 'Blåkopiar',
+      blueprints: 'Blåkopiar'
     },
     blueprints: {
       tab: 'Blåkopiar',
@@ -1364,8 +1405,8 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       loading: 'Lastar blåkopiar...',
       failedLoad: 'Kunne ikkje laste blåkopiar',
       emptyTitle: 'Ingen blåkopiar tilgjengelege',
-      emptyDesc: 'Ingen automatiseringsblåkopiar er tilgjengelege på denne bakenden.',
-    },
+      emptyDesc: 'Ingen automatiseringsblåkopiar er tilgjengelege på denne bakenden.'
+    }
   },
   install: {
     incompleteTokenTest: 'Skriv inn ein sessions token før du testar dette grensesnittet.',
@@ -1375,8 +1416,10 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     failedTitle: 'Installasjonen feila',
     settingUpTitle: 'Set opp OpenAmer Agent',
     finishingTitle: 'Ferdigstiller',
-    failedDesc: 'Ein av installasjonstrinnane feila. På Windows kan dette skje om ein OpenAmer CLI eller skrivebordsimplement er køyrande. Stopp alle køyrande OpenAmer instansar, så prøv igjen. Sjå detaliane nedanfor eller loggen på skrivebordet for heile teksten.',
-    activeDesc: 'Dette er ein engangsinstallasjon. OpenAmer-installatøren nedlastar avhengigheiter og konfigurerar maskina di. Køyringar etterpå vil hoppe over dette steget.',
+    failedDesc:
+      'Ein av installasjonstrinnane feila. På Windows kan dette skje om ein OpenAmer CLI eller skrivebordsimplement er køyrande. Stopp alle køyrande OpenAmer instansar, så prøv igjen. Sjå detaliane nedanfor eller loggen på skrivebordet for heile teksten.',
+    activeDesc:
+      'Dette er ein engangsinstallasjon. OpenAmer-installatøren nedlastar avhengigheiter og konfigurerar maskina di. Køyringar etterpå vil hoppe over dette steget.',
     fetchingManifest: 'Henter installatørmanifest...',
     error: 'Feil',
     hideOutput: 'Gjem installatørutdata',
@@ -1393,7 +1436,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       running: 'Installerer',
       succeeded: 'Ferdig',
       skipped: 'Hoppa over',
-      failed: 'Mislykkast',
+      failed: 'Mislykkast'
     },
     oneTimeTitle: 'OpenAmer treng ein ein gangs installasjon',
     installCommand: 'Installasjonskommando',
@@ -1402,15 +1445,19 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     installTo: 'Blir installert til',
     retryAfterRun: 'Eg har køyrt den -- prøv på nytt',
     setupChoiceTitle: 'Set opp OpenAmer Desktop',
-    setupChoiceDesc: 'Kople denne appen til ein OpenAmer-gateway du allereid køyrer, eller installer OpenAmer lokalt på denne datamaskinen.',
+    setupChoiceDesc:
+      'Kople denne appen til ein OpenAmer-gateway du allereid køyrer, eller installer OpenAmer lokalt på denne datamaskinen.',
     connectExistingTitle: 'Kople til eksisterande OpenAmer',
     connectExistingShort: 'Kople til eksisterande',
-    connectExistingDesc: 'Bruk ein fjernbackend med ein sesjonstoken eller innlogging i nettlesaren. Ingen lokal installasjon vil starte.',
+    connectExistingDesc:
+      'Bruk ein fjernbackend med ein sesjonstoken eller innlogging i nettlesaren. Ingen lokal installasjon vil starte.',
     installLocalTitle: 'Installer OpenAmer lokalt',
     installLocalDesc: 'Last ned OpenAmer, opprett Python-miljøet, og køyr backenden på denne datamaskinen.',
-    localStartUnavailable: 'Den lokale installasjonen kunne ikkje starte. Start OpenAmer Desktop på nytt og prøv på nytt.',
+    localStartUnavailable:
+      'Den lokale installasjonen kunne ikkje starte. Start OpenAmer Desktop på nytt og prøv på nytt.',
     remoteSetupTitle: 'Kople til eksisterande OpenAmer',
-    remoteSetupDesc: 'Skriv inn gateway-URL-en. OpenAmer Desktop oppdagar om ein treng token eller innlogging i nettlesaren.',
+    remoteSetupDesc:
+      'Skriv inn gateway-URL-en. OpenAmer Desktop oppdagar om ein treng token eller innlogging i nettlesaren.',
     remoteUrlTitle: 'Gateway-URL',
     remoteUrlDesc: 'Bruk grunn-URL-en til OpenAmer-gatewayen, inkludert https:// når fjern.',
     remoteUrlPlaceholder: 'https://gateway.example.com/openamer',
@@ -1418,7 +1465,8 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     probeError: 'Kunne ikkje nå den OpenAmer-gatewayen.',
     identityProvider: 'identitetsleverandøren din',
     authTitle: 'Autentisering',
-    unsupportedDesc: platform => `Automatisk installasjon ved første oppstart er enno ikkje tilgjengeleg på ${platform}. Opne terminalen og køyr kommandoen nedanfor, og start deretter dette programmet på nytt. Seinare oppstartar hoppar over dette trinnet.`,
+    unsupportedDesc: platform =>
+      `Automatisk installasjon ved første oppstart er enno ikkje tilgjengeleg på ${platform}. Opne terminalen og køyr kommandoen nedanfor, og start deretter dette programmet på nytt. Seinare oppstartar hoppar over dette trinnet.`,
     authNeedsOauth: provider => `Logg inn med ${provider} før du testar denne inngangsporten.`,
     authSignedIn: 'Innlogging i nettlesaren er fullført.',
     connected: 'Tilkopla',
@@ -1433,7 +1481,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     testSucceeded: (baseUrl, version) => `Tilkopla til ${baseUrl}${version ? ` (${version})` : ''}.`,
     progress: (completed, total) => `${completed} av ${total} steg fullført`,
     currentStage: stage => ` -- no: ${stage}`,
-    lines: count => `${count} linje${count === 1 ? '' : 's'}`,
+    lines: count => `${count} linje${count === 1 ? '' : 's'}`
   },
   onboarding: {
     headerTitle: 'La oss sette opp deg med OpenAmer Agent',
@@ -1453,28 +1501,29 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     apiKeyOptions: {
       fireworks: {
         short: 'direkte modell API',
-        description: 'Direkte tilgang til modellar hosta av Fireworks AI.',
+        description: 'Direkte tilgang til modellar hosta av Fireworks AI.'
       },
       openrouter: {
         short: 'ein nøkkel, mange modellar',
-        description: 'Hostar hundrevis av modellar bak ein enkelt nøkkel. God standard for nye installasjonar.',
+        description: 'Hostar hundrevis av modellar bak ein enkelt nøkkel. God standard for nye installasjonar.'
       },
       openai: {
         short: 'GPT-klass modellar',
-        description: 'Direkte tilgang til OpenAI-modellar.',
+        description: 'Direkte tilgang til OpenAI-modellar.'
       },
       gemini: {
         short: 'Gemini-modellar',
-        description: 'Direkte tilgang til Google Gemini-modellar.',
+        description: 'Direkte tilgang til Google Gemini-modellar.'
       },
       xai: {
         short: 'Grok-modellar',
-        description: 'Direkte tilgang til xAI Grok-modellar.',
+        description: 'Direkte tilgang til xAI Grok-modellar.'
       },
       local: {
         short: 'Selv-verta',
-        description: 'Pepp OpenAmer til ein lokal eller selv-verta OpenAI-kompatibel slutpunkt (vLLM, llama.cpp, Ollama, osv).',
-      },
+        description:
+          'Pepp OpenAmer til ein lokal eller selv-verta OpenAI-kompatibel slutpunkt (vLLM, llama.cpp, Ollama, osv).'
+      }
     },
     backToSignIn: 'Tilbake til pålogging',
     getKey: 'Få ein nøkkel',
@@ -1487,7 +1536,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     flowSubtitles: {
       pkce: 'Opnar nettlesaren din for pålogging, og held fram her',
       device_code: 'Opnar ei verifiseringsside i nettlesaren — OpenAmer koblar automatisk',
-      external: 'Logg på ein gong i terminalen, og kome attende til chatt',
+      external: 'Logg på ein gong i terminalen, og kome attende til chatt'
     },
     signInFailed: 'Pålogging mislykkast. Prøv igjen.',
     pickDifferentProvider: 'Vel ein annan leverandør',
@@ -1511,12 +1560,14 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     connectedPicking: provider => `${provider} tilkopla. Vel ein standardmodell...`,
     signInWith: provider => `Logg inn med ${provider}`,
     openedBrowser: provider => `Vi opna ${provider} i nettlesaren din.`,
-    autoBrowser: provider => `Vi opna ${provider} i nettlesaren din. Godkjenn OpenAmer der, så blir du automatisk kopla til — ingenting å kopiere eller lime inn.`,
-    externalPending: provider => `${provider} loggar inn via eigen CLI. Køyr denne kommandoen i ein terminal, kom så tilbake og vel «Eg har logga inn»:`,
+    autoBrowser: provider =>
+      `Vi opna ${provider} i nettlesaren din. Godkjenn OpenAmer der, så blir du automatisk kopla til — ingenting å kopiere eller lime inn.`,
+    externalPending: provider =>
+      `${provider} loggar inn via eigen CLI. Køyr denne kommandoen i ein terminal, kom så tilbake og vel «Eg har logga inn»:`,
     deviceCodeOpened: provider => `Vi opna ${provider} i nettlesaren din. Skriv inn denne koden der:`,
     pro: 'Proff',
     price: (input, output) => `${input} inn / ${output} ut per Mtok`,
-    docs: provider => `Dokumentasjon for ${provider}`,
+    docs: provider => `Dokumentasjon for ${provider}`
   },
   modelPicker: {
     title: 'Bytt modell',
@@ -1532,7 +1583,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     free: 'Gratis',
     freeTier: 'Gratisnivå',
     priceTitle: 'Pris for inndata / utdata per million tokens',
-    wasPrice: 'var',
+    wasPrice: 'var'
   },
   fileMenu: {
     revealFileManager: 'Opne innehaldsmappe',
@@ -1547,7 +1598,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     pathCopied: 'Sti kopiert',
     revealFinder: 'Vis i Finder',
     revealExplorer: 'Visa i filutforskaren',
-    deleteTitle: name => `Slett ${name}?`,
+    deleteTitle: name => `Slett ${name}?`
   },
   boot: {
     ready: 'OpenAmer Desktop er klar',
@@ -1556,7 +1607,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       loadingSettings: 'Lastar OpenAmer-innstillingar',
       loadingSessions: 'Lastar nylige økter',
       startingDesktopConnection: 'Startar desktop-tilkopling',
-      startingOpenAmerDesktop: 'Startar OpenAmer Desktop…',
+      startingOpenAmerDesktop: 'Startar OpenAmer Desktop…'
     },
     errors: {
       backgroundExited: 'OpenAmer bakgrunnsprosess avslutta.',
@@ -1565,13 +1616,15 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       desktopBootFailed: 'Desktop-oppstart mislukkast',
       gatewayConnectionLost: 'Mista tilkoplinga til gatewayen',
       gatewaySignInRequired: 'Gateway-innlogging er nødvendig',
-      ipcBridgeUnavailable: 'Desktop IPC-brugga er utilgjengeleg.',
+      ipcBridgeUnavailable: 'Desktop IPC-brugga er utilgjengeleg.'
     },
     failure: {
       title: 'OpenAmer kunne ikkje starte',
-      description: 'Bakgrunnsgatewayen starta ikkje. Prøv eit av rekupereringstapa nedan. Ingenting her slettar samtalane eller innstillingane dine.',
+      description:
+        'Bakgrunnsgatewayen starta ikkje. Prøv eit av rekupereringstapa nedan. Ingenting her slettar samtalane eller innstillingane dine.',
       remoteTitle: 'Innlogging til fjerngateway er nødvendig',
-      remoteDescription: 'Fjerngateway-økta di er utgått. Logg inn på nytt for å kople til igjen. Ingenting her slettar samtalane eller innstillingane dine.',
+      remoteDescription:
+        'Fjerngateway-økta di er utgått. Logg inn på nytt for å kople til igjen. Ingenting her slettar samtalane eller innstillingane dine.',
       retry: 'Prøv igjen',
       repairInstall: 'Reparer installasjonen',
       useLocalGateway: 'Bruk lokal gateway',
@@ -1580,20 +1633,22 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       openLogs: 'Opn loggar',
       repairHint: 'Reparering køyrer installasjonsprogrammet på nytt og kan ta nokre minutt på ein ny maskin.',
       signOutAndSignIn: 'Logg ut og inn',
-      remoteFailureHint: 'Kontroller gateway-URL-en og innlogginga under Gateway-innstillingar, eller bytt til lokal gateway.',
+      remoteFailureHint:
+        'Kontroller gateway-URL-en og innlogginga under Gateway-innstillingar, eller bytt til lokal gateway.',
       hideRecentLogs: 'Skjul nylige loggar',
       showRecentLogs: 'Vis nylige loggar',
       signedInTitle: 'Innlogga',
       signedInMessage: 'Kople til fjerngatewayen på nytt…',
-      remoteSignInHint: signInLabel => `Loggar ut av den lagrede eksterne nettlesarsesjonen, opnar deretter ${signInLabel}. Bruk lokal gate for å bytte til den inkluderte bakenden i staden.`,
+      remoteSignInHint: signInLabel =>
+        `Loggar ut av den lagrede eksterne nettlesarsesjonen, opnar deretter ${signInLabel}. Bruk lokal gate for å bytte til den inkluderte bakenden i staden.`,
       signInIncompleteTitle: 'Innlogging ufullstendig',
       signInIncompleteMessage: 'Innloggingsvindauget lukkast før autentisering var ferdig.',
       signInFailed: 'Innlogging mislyktes',
       signInToRemoteGateway: 'Logg inn på ekstern gate',
       signInWithProvider: provider => `Logg inn med ${provider}`,
-      identityProvider: 'din identitetsleverandør',
+      identityProvider: 'din identitetsleverandør'
     },
-    desktopBootFailedWithMessage: message => `Oppstart av skrivebord mislyktes: ${message}`,
+    desktopBootFailedWithMessage: message => `Oppstart av skrivebord mislyktes: ${message}`
   },
   sidebar: {
     row: {
@@ -1627,20 +1682,20 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       handoffOrigin: platform => `Overført frå ${platform}`,
       ownedByProfile: profile => `Profil: ${profile}`,
       untitledChat: id => `Samtale ${id}`,
-      ageDay: 'd',
+      ageDay: 'd'
     },
     dateDivider: {
       today: 'Tidlegare i dag',
       yesterday: 'I går',
       thisWeek: 'Tidlegare denne veka',
       lastWeek: 'Forrige veka',
-      thisMonth: 'Tidlegare denne månaden',
+      thisMonth: 'Tidlegare denne månaden'
     },
     nav: {
       artifacts: 'Artefaktar',
       'new-session': 'Ny økt',
       skills: 'Kapabilitetar',
-      messaging: 'Meldingar',
+      messaging: 'Meldingar'
     },
     searchAria: 'Søk i økter',
     searchPlaceholder: 'Søk i økter…',
@@ -1691,8 +1746,10 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       copyPath: 'Kopier bane',
       removeFromSidebar: 'Skjul frå sidefeltet',
       createFailed: 'Kunne ikkje opprette prosjekt',
-      staleBackend: 'Oppdater OpenAmer-backend for å opprette prosjekt — backenden din er eldre enn denne skrivebordsappen (Innstillingar → Oppdateringar → Backend).',
-      deleteConfirm: 'Dette fjernar det lagra prosjektet frå OpenAmer. Filer, git-repo og arbeidstre vert ikkje påverka.',
+      staleBackend:
+        'Oppdater OpenAmer-backend for å opprette prosjekt — backenden din er eldre enn denne skrivebordsappen (Innstillingar → Oppdateringar → Backend).',
+      deleteConfirm:
+        'Dette fjernar det lagra prosjektet frå OpenAmer. Filer, git-repo og arbeidstre vert ikkje påverka.',
       startWork: 'Nytt arbeidstre',
       newWorktreeTitle: 'Nytt arbeidstre',
       newWorktreeDesc: 'Gje greina eit namn for dette arbeidstreet.',
@@ -1713,20 +1770,22 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       noBranches: 'Ingen greiner funne',
       removeWorktree: 'Fjern arbeidstre',
       removeWorktreeFailed: 'Kunne ikkje fjerne arbeidstre (ikkje committa endringar?)',
-      removeWorktreeConfirm: 'Fjern det frå git (slettar arbeidstremappa; greina vert bevart), eller berre skjul feltet frå sidefeltet og lat arbeidstreet liggje på disken.',
-      removeWorktreeDirty: 'Dette arbeidstreet har ikkje committa endringar. Tving fjerning (kastar desse endringane), eller berre skjul feltet og behald det på disken.',
+      removeWorktreeConfirm:
+        'Fjern det frå git (slettar arbeidstremappa; greina vert bevart), eller berre skjul feltet frå sidefeltet og lat arbeidstreet liggje på disken.',
+      removeWorktreeDirty:
+        'Dette arbeidstreet har ikkje committa endringar. Tving fjerning (kastar desse endringane), eller berre skjul feltet og behald det på disken.',
       forceRemove: 'Tving fjerning',
       enter: label => `Opne ${label}`,
       reorder: label => `Endre rekkjefølgje på ${label}`,
       toggle: label => `Veksle ${label}-sesjonar`,
-      back: 'Alle prosjekt',
+      back: 'Alle prosjekt'
     },
     noMatch: query => `Ingen økter samsvarar med «${query}».`,
     newSessionIn: label => `Ny sesjon i ${label}`,
     showMoreIn: (count, label) => `Vis ${count} fleire i ${label}`,
     loading: 'Lastar…',
     loadMore: 'Last fleire',
-    loadCount: step => `Last ${step} fleire`,
+    loadCount: step => `Last ${step} fleire`
   },
   composer: {
     message: 'Melding',
@@ -1744,20 +1803,20 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     newSessionPlaceholders: [
       'Kva byggjer vi?',
       'Gje OpenAmer ei oppgåve',
-      "Kva tenkjer du på?",
+      'Kva tenkjer du på?',
       'Beskriv kva du treng',
       'Kva skal vi ta tak i?',
       'Spør om kva som helst',
-      'Start med eit mål',
+      'Start med eit mål'
     ],
     followUpPlaceholders: [
       'Send ei oppfølging',
       'Legg til meir kontekst',
       'Presiser førespurnaden',
-      "Kva er neste steg?",
+      'Kva er neste steg?',
       'Hald fram',
       'Press det vidare',
-      'Juster eller hald fram',
+      'Juster eller hald fram'
     ],
     send: 'Send',
     muted: 'Dempet',
@@ -1786,7 +1845,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       '/resume': 'hald fram ein tidlegare økt',
       '/details': 'kontroller detaljnivået på samtalen',
       '/copy': 'kopier utval eller siste assistentmelding',
-      '/quit': 'avslutt openamer',
+      '/quit': 'avslutt openamer'
     },
     hotkeyDescs: {
       'composer.mention': 'referanse til filer, mapper, url-ar, git',
@@ -1796,7 +1855,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       'composer.sendQueued': 'send neste køyrde tur',
       'keybinds.openPanel': 'alle tastatursnarvegar',
       'composer.cancel': 'lukk popover · avbryt køyring',
-      'composer.history': 'veksle mellom popover / historikk',
+      'composer.history': 'veksle mellom popover / historikk'
     },
     attachUrlTitle: 'Legg ved ein URL',
     attachUrlDesc: 'OpenAmer vil hente sida og inkludere han som kontekst for denne turen.',
@@ -1846,20 +1905,21 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     snippets: {
       codeReview: {
         label: 'Kodegjennomgang',
-        description: 'Gjennomfør ein revisjon av denne endringa for regresjonar, manglande kanttilfelle og manglande testar.',
-        text: 'Gå gjennom dette for feil, regresjonar og manglande testar.',
+        description:
+          'Gjennomfør ein revisjon av denne endringa for regresjonar, manglande kanttilfelle og manglande testar.',
+        text: 'Gå gjennom dette for feil, regresjonar og manglande testar.'
       },
       implementationPlan: {
         label: 'Implementeringsplan',
         description: 'Skisser ein framgangsmåte før du rører koden, slik at diffen held seg fokusert.',
-        text: 'Lag ein kort implementeringsplan før du endrar kode.',
+        text: 'Lag ein kort implementeringsplan før du endrar kode.'
       },
       explainThis: {
         label: 'Forklar dette',
         description: 'Gå gjennom korleis den valde koden fungerer og lenk til nøkkelfilene.',
-        text: 'Forklar korleis dette fungerer og peik meg til nøkkelfilene.',
-      },
-    },
+        text: 'Forklar korleis dette fungerer og peik meg til nøkkelfilene.'
+      }
+    }
   },
   updates: {
     applyingClose: 'Dette vinduet blir lukka medan oppdateringa køyrer, og OpenAmer startar seg på nytt.',
@@ -1872,11 +1932,13 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       restarting: 'Starter backend på nytt for å laste inn oppdateringa…',
       notAvailable: 'Oppdatering er ikkje tilgjengeleg for denne backenden.',
       failed: 'Oppdateringa av backenden mislukkast.',
-      noReturn: 'Backenden kom ikkje tilbake på nett. Oppdateringa er kanskje ikkje fullført — sjekk verten for backenden.',
+      noReturn:
+        'Backenden kom ikkje tilbake på nett. Oppdateringa er kanskje ikkje fullført — sjekk verten for backenden.'
     },
     appErrors: {
-      updateLocked: 'Oppdateringa avslutta: eit anna OpenAmer-vindu eller ein terminal som køyrer openamer held denne installasjonen open. Lukk det og prøv på nytt.',
-      updateFailed: 'Oppdateringa blei ikkje fullført. Ingen problem — ingenting gjekk tapt. Du kan prøve på nytt no.',
+      updateLocked:
+        'Oppdateringa avslutta: eit anna OpenAmer-vindu eller ein terminal som køyrer openamer held denne installasjonen open. Lukk det og prøv på nytt.',
+      updateFailed: 'Oppdateringa blei ikkje fullført. Ingen problem — ingenting gjekk tapt. Du kan prøve på nytt no.'
     },
     stages: {
       idle: 'Gjer klar…',
@@ -1890,7 +1952,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       done: 'Oppdatering fullført',
       manual: 'Oppdater frå terminalen din',
       guiSkew: 'Oppdater skrivebordsappen',
-      error: 'Oppdatering pausa',
+      error: 'Oppdatering pausa'
     },
     checking: 'Leitar etter oppdateringar…',
     checkFailedTitle: 'Kunne ikkje sjekke etter oppdateringar',
@@ -1905,20 +1967,25 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     availableBody: 'Ein ny versjon av OpenAmer er klar til å installerast.',
     availableTitleBackend: 'Oppdatering for bakenden tilgjengeleg',
     availableBodyBackend: 'Ein nyare versjon av den tilkopla OpenAmer-backenden er klar til å installerast.',
-    availableBodyNoChangelog: 'Ein nyare versjon er klar. Utgjevingsnotat er ikkje tilgjengelege for denne installasjonstypen.',
+    availableBodyNoChangelog:
+      'Ein nyare versjon er klar. Utgjevingsnotat er ikkje tilgjengelege for denne installasjonstypen.',
     updateNow: 'Oppdater no',
     maybeLater: 'Kanskje seinare',
     moreChanges: count => `+ ${count} fleire endringar${count === 1 ? '' : 's'} inkludert.`,
     manualTitle: 'Oppdater frå terminalen din',
-    manualBody: 'Du installerte OpenAmer frå kommandolinja, så oppdateringar køyrer òg der. Lim inn dette i terminalen din:',
+    manualBody:
+      'Du installerte OpenAmer frå kommandolinja, så oppdateringar køyrer òg der. Lim inn dette i terminalen din:',
     manualPickedUp: 'OpenAmer tek i bruk den nye versjonen neste gong du startar det.',
     guiSkewTitle: 'Oppdater skrivebordsappen',
-    guiSkewBody: 'Backenden vart oppdatert, men denne skrivebordsapp-pakken vart ikkje endra. Oppdater eller installer OpenAmer-skrivebordsappen på nytt (AppImage / .deb / .rpm) slik at dei passar saman.',
+    guiSkewBody:
+      'Backenden vart oppdatert, men denne skrivebordsapp-pakken vart ikkje endra. Oppdater eller installer OpenAmer-skrivebordsappen på nytt (AppImage / .deb / .rpm) slik at dei passar saman.',
     copy: 'Kopier',
     copied: 'Kopiert',
     done: 'Ferdig',
-    applyingBody: 'OpenAmer-oppdateraren tek over i eige vindauge og opnar OpenAmer automatisk på nytt når han er ferdig. Ikkje opne OpenAmer sjølv medan oppdateringa går føre seg.',
-    applyingBodyBackend: 'Den eksterne serverdelen utfører oppdateringa og vil starte på nytt. OpenAmer koplar seg automatisk til på nytt når han er tilbake.',
+    applyingBody:
+      'OpenAmer-oppdateraren tek over i eige vindauge og opnar OpenAmer automatisk på nytt når han er ferdig. Ikkje opne OpenAmer sjølv medan oppdateringa går føre seg.',
+    applyingBodyBackend:
+      'Den eksterne serverdelen utfører oppdateringa og vil starte på nytt. OpenAmer koplar seg automatisk til på nytt når han er tilbake.'
   },
   preview: {
     binaryTitle: 'Dette ser ut som ein binær fil',
@@ -1930,7 +1997,8 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     editing: 'Redigerer',
     unsavedChanges: 'Ulagra endringar',
     diskChangedTitle: 'Fila er endra på disk',
-    diskChangedBody: 'Denne fila er endra sidan du opna den. Vil du overskrive ho med versjonen din, eller forkaste endringane dine og laste ho på nytt?',
+    diskChangedBody:
+      'Denne fila er endra sidan du opna den. Vil du overskrive ho med versjonen din, eller forkaste endringane dine og laste ho på nytt?',
     overwrite: 'Overskriv',
     discardReload: 'Forkast og last på nytt',
     console: {
@@ -1951,7 +2019,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       sentTitle: 'Send til chat',
       messages: count => `${count} konsollmeldingar`,
       selected: count => `${count} valde`,
-      sentMessage: count => `${count} logginnslag${count === 1 ? 'y' : 'ies'} lagt til i skrivefeltet`,
+      sentMessage: count => `${count} logginnslag${count === 1 ? 'y' : 'ies'} lagt til i skrivefeltet`
     },
     web: {
       appFailedToBoot: 'Førevisingsappen klarte ikkje å startast',
@@ -1976,16 +2044,18 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       reloadingNow: 'Lastar førehandsvisinga på nytt no.',
       restartFailedTitle: 'Omstart av førehandsvisinga feila',
       restartFailedMessage: 'OpenAmer kunne ikkje starte serveren på nytt.',
-      stillWorking: 'OpenAmer arbeider framleis, men det har ikkje kome noko resultat frå omstarten enno. Serverkommandoen kan køyre i forgrunnen.',
+      stillWorking:
+        'OpenAmer arbeider framleis, men det har ikkje kome noko resultat frå omstarten enno. Serverkommandoen kan køyre i forgrunnen.',
       workspaceReloading: 'Arbeidsområdet vart endra, lastar førehandsvisinga på nytt',
       fileChanged: url => `Fila er endra, lastar førehandsvisinga på nytt: ${url}`,
       filesChanged: (count, url) => `${count} filendringar, lastar førehandsvisinga på nytt: ${url}`,
       watchFailed: message => `Klarte ikkje å overvake førehandsvisingfila: ${message}`,
-      moduleMimeDescription: 'Modulskript vert serverte med feil MIME-type. Dette tyder vanlegvis at ein statisk filserver serverer ein Vite/React-app i staden for utviklingsserveren til prosjektet.',
+      moduleMimeDescription:
+        'Modulskript vert serverte med feil MIME-type. Dette tyder vanlegvis at ein statisk filserver serverer ein Vite/React-app i staden for utviklingsserveren til prosjektet.',
       loadFailedConsole: (code, message) => `Lasting feila${code ? ` (${code})` : ''}: ${message}`,
       unreachableDescription: 'Førehandsvisinga kunne ikkje nåast.',
       openTarget: url => `Opne ${url}`,
-      fallbackTitle: 'Førehandsvising',
+      fallbackTitle: 'Førehandsvising'
     },
     tab: 'Førehandsvising',
     closeTab: label => `Lukk ${label}`,
@@ -2008,7 +2078,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     binaryBody: label => `Førehandsvising av ${label} kan vise uleseleg tekst.`,
     largeBody: (label, size) => `${label} er ${size}. OpenAmer viser berre dei første 512 KB.`,
     noInlineBody: mimeType => `${mimeType || 'This file type'} kan framleis leggjast ved som kontekst.`,
-    saveFailed: message => `Kunne ikkje lagre: ${message}`,
+    saveFailed: message => `Kunne ikkje lagre: ${message}`
   },
   shell: {
     statusbar: {
@@ -2033,18 +2103,19 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
           subagent_definitions: 'Definisjonar for underagentar',
           system_prompt: 'Systemprompt',
           tool_definitions: 'Verktøydefinisjonar',
-          mcp: 'MCP',
+          mcp: 'MCP'
         },
         empty: 'Ingen kontekstdata enno',
         loading: 'Lastar oppdeling…',
         title: 'Kontekstbruk',
         percentFull: percent => `${percent} % fullt`,
-        tokenSummary: (used, max) => `${used} / ${max} token`,
+        tokenSummary: (used, max) => `${used} / ${max} token`
       },
       openContextUsage: 'Opne oppdeling av kontekstbruk',
       session: 'Økt',
       runtimeSessionElapsed: 'Tid brukt i køyretidsøkta',
-      yoloOn: 'YOLO på — godkjenner farlege kommandoar automatisk. Klikk for å slå av. Shift+click vekslar det globalt.',
+      yoloOn:
+        'YOLO på — godkjenner farlege kommandoar automatisk. Klikk for å slå av. Shift+click vekslar det globalt.',
       yoloOff: 'YOLO av — klikk for å godkjenne farlege kommandoar automatisk. Shift+click vekslar det globalt.',
       modelNone: 'ingen',
       noModel: 'ingen modell',
@@ -2084,7 +2155,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       running: count => `${count} køyrer`,
       cron: 'Cron',
       modelTitle: (provider, model) => `Modell · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
     },
     windowControls: 'Vinduskontrollar',
     paneControls: 'Panelkontrollar',
@@ -2094,7 +2165,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       noModels: 'Ingen modellar funne',
       editModels: 'Rediger modellar…',
       refreshModels: 'Oppdater modellar',
-      fast: 'Rask',
+      fast: 'Rask'
     },
     modelOptions: {
       noOptions: 'Ingen alternativ for denne modellen',
@@ -2110,7 +2181,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       max: 'Maks',
       ultra: 'Ultra',
       updateFailed: 'Oppdatering av modellalternativ mislukkast',
-      fastFailed: 'Oppdatering av rask modus mislukkast',
+      fastFailed: 'Oppdatering av rask modus mislukkast'
     },
     gatewayMenu: {
       gateway: 'Nettport',
@@ -2125,7 +2196,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       connection: label => `Tilkopling: ${label}`,
       recentActivity: 'Nyleg aktivitet',
       viewAllLogs: 'Sjå alle loggar →',
-      messagingPlatforms: 'Meldingsplattformer',
+      messagingPlatforms: 'Meldingsplattformer'
     },
     approvalMode: {
       title: 'Godkjenningsmodus',
@@ -2135,8 +2206,8 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       smart: 'Smart',
       smartDescription: 'Vurder handlingar automatisk og spør når det trengst',
       off: 'Av',
-      offDescription: 'Køyr utan godkjenningsspørsmål',
-    },
+      offDescription: 'Køyr utan godkjenningsspørsmål'
+    }
   },
   rightSidebar: {
     aria: 'Høgre sidepanel',
@@ -2172,7 +2243,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     terminalNew: 'Ny terminal',
     terminalCloseOthers: 'Lukk andre',
     terminalCloseAll: 'Lukk alle',
-    addToChat: 'Legg til i samtalen',
+    addToChat: 'Legg til i samtalen'
   },
   assistant: {
     tool: {
@@ -2180,113 +2251,113 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
         image_generate: {
           done: 'Generert bilete',
           pending: 'Genererer bilete',
-          pendingAction: 'Genererer',
+          pendingAction: 'Genererer'
         },
         list_files: {
           done: 'Lista filer',
           pending: 'Listar filer',
-          pendingAction: 'Listar',
+          pendingAction: 'Listar'
         },
         patch: {
           done: 'Lappa fil',
           pending: 'Lappar fil',
-          pendingAction: 'Lappar',
+          pendingAction: 'Lappar'
         },
         read_file: {
           done: 'Las fil',
           pending: 'Les fil',
-          pendingAction: 'Les',
+          pendingAction: 'Les'
         },
         search_files: {
           done: 'Søkte i filer',
           pending: 'Søkjer i filer',
-          pendingAction: 'Søkjer',
+          pendingAction: 'Søkjer'
         },
         session_search_recall: {
           done: 'Søkte i økthistorikk',
           pending: 'Søkjer i økthistorikk',
-          pendingAction: 'Søkjer',
+          pendingAction: 'Søkjer'
         },
         terminal: {
           done: 'Køyrde kommando',
           pending: 'Køyrer kommando',
-          pendingAction: 'Køyrer',
+          pendingAction: 'Køyrer'
         },
         todo: {
           done: 'Oppdaterte gjeremål',
           pending: 'Oppdaterer gjeremål',
-          pendingAction: 'Oppdaterer',
+          pendingAction: 'Oppdaterer'
         },
         vision_analyze: {
           done: 'Analyserte bilete',
           pending: 'Analyserer bilete',
-          pendingAction: 'Analyserer',
+          pendingAction: 'Analyserer'
         },
         web_extract: {
           done: 'Las nettside',
           pending: 'Les nettside',
-          pendingAction: 'Les',
+          pendingAction: 'Les'
         },
         web_search: {
           done: 'Søkte på nettet',
           pending: 'Søkjer på nettet',
-          pendingAction: 'Søkjer',
+          pendingAction: 'Søkjer'
         },
         write_file: {
           done: 'Redigerte fil',
           pending: 'Redigerer fil',
-          pendingAction: 'Redigerer',
+          pendingAction: 'Redigerer'
         },
         browser_click: {
           done: 'Klikka på sideelement',
           pending: 'Klikkar på sideelement',
-          pendingAction: 'Klikkar',
+          pendingAction: 'Klikkar'
         },
         browser_fill: {
           done: 'Fylte ut skjemafelt',
           pending: 'Fyller ut skjemafelt',
-          pendingAction: 'Fyller ut',
+          pendingAction: 'Fyller ut'
         },
         browser_navigate: {
           done: 'Opna side',
           pending: 'Opnar side',
-          pendingAction: 'Opnar',
+          pendingAction: 'Opnar'
         },
         browser_snapshot: {
           done: 'Fanga sidebilete',
           pending: 'Fangar sidebilete',
-          pendingAction: 'Fangar',
+          pendingAction: 'Fangar'
         },
         browser_take_screenshot: {
           done: 'Skjermbilde teke',
           pending: 'Tek skjermbilde',
-          pendingAction: 'Tek',
+          pendingAction: 'Tek'
         },
         browser_type: {
           done: 'Skreiv på sida',
           pending: 'Skriv på sida',
-          pendingAction: 'Skriv',
+          pendingAction: 'Skriv'
         },
         clarify: {
           done: 'Stilte eit spørsmål',
           pending: 'Still eit spørsmål',
-          pendingAction: 'Spør',
+          pendingAction: 'Spør'
         },
         cronjob: {
           done: 'Cron-jobb',
           pending: 'Planlegg cron-jobb',
-          pendingAction: 'Planlegg',
+          pendingAction: 'Planlegg'
         },
         edit_file: {
           done: 'Endra fil',
           pending: 'Endrar fil',
-          pendingAction: 'Endrar',
+          pendingAction: 'Endrar'
         },
         execute_code: {
           done: 'Køyrde kode',
           pending: 'Skripting',
-          pendingAction: 'Skripting',
-        },
+          pendingAction: 'Skripting'
+        }
       },
       code: 'Kode',
       copyCode: 'Kopier kode',
@@ -2321,11 +2392,11 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
         ran: 'Køyrde',
         running: 'Køyrer',
         ranCode: 'Køyrde kode',
-        runningCode: 'Skripting',
+        runningCode: 'Skripting'
       },
       prefixes: {
         browser: 'Nettlesar',
-        web: 'Nett',
+        web: 'Nett'
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,
@@ -2333,14 +2404,15 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Køyrer ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Køyrer ${action.toLowerCase()}`,
-      },
+        runningTool: action => `Køyrer ${action.toLowerCase()}`
+      }
     },
     thread: {
       loadingSession: 'Lastar økt',
       showEarlier: 'Vis tidlegare meldingar',
       loadingResponse: 'OpenAmer lastar eit svar',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       thinking: 'Tenkjer',
@@ -2368,7 +2440,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       restoreNext: 'Gjenopprett neste kontrollpunkt',
       goForward: 'Gå framover',
       sendEdited: 'Send redigert melding',
-      attachingFile: 'Festar…',
+      attachingFile: 'Festar…'
     },
     approval: {
       gatewayDisconnected: 'OpenAmer-gateway er ikkje tilkopla',
@@ -2381,8 +2453,9 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       jumpToApproval: 'Godkjenning trengst',
       reject: 'Avvis',
       alwaysTitle: 'Alltid tillat denne kommandoen?',
-      alwaysDescription: pattern => `Dette legg mønsteret «${pattern}» til den permanente tillatingslista di (~/.openamer/config.yaml). OpenAmer vil ikkje spørje igjen om kommandoar som dette — i denne økta eller i framtidige økter.`,
-      alwaysAllow: 'Alltid tillat',
+      alwaysDescription: pattern =>
+        `Dette legg mønsteret «${pattern}» til den permanente tillatingslista di (~/.openamer/config.yaml). OpenAmer vil ikkje spørje igjen om kommandoar som dette — i denne økta eller i framtidige økter.`,
+      alwaysAllow: 'Alltid tillat'
     },
     clarify: {
       notReady: 'Avklaring av førespurnad er ikkje klar enno',
@@ -2396,19 +2469,21 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       continueLabel: 'Hald fram',
       lateAnswer: (question, choice) => `Svar: "${question}" — mitt svar: ${choice}`,
       lateAnswerTip: 'Utkast til dette svaret som ei oppfølgingsmelding',
-      lateAnswerHint: 'Denne ledeteksten ventar ikkje lenger. Vel eit alternativ for å lage eit utkast som ei oppfølgingsmelding.',
-    },
+      lateAnswerHint:
+        'Denne ledeteksten ventar ikkje lenger. Vel eit alternativ for å lage eit utkast som ei oppfølgingsmelding.'
+    }
   },
   prompts: {
     gatewayDisconnected: 'OpenAmer-gateway er ikkje tilkopla',
     sudoSendFailed: 'Kunne ikkje senda sudo-passord',
     secretSendFailed: 'Kunne ikkje senda hemmelegheit',
     sudoTitle: 'Administratorpassord',
-    sudoDesc: 'OpenAmer treng sudo-passordet ditt for å køyre ein privilegert kommando. Det blir berre sendt til den lokale agenten din.',
+    sudoDesc:
+      'OpenAmer treng sudo-passordet ditt for å køyre ein privilegert kommando. Det blir berre sendt til den lokale agenten din.',
     sudoPlaceholder: 'sudo-passord',
     secretTitle: 'Hemmelegheit krevst',
     secretDesc: 'OpenAmer treng ein legitimasjon for å halde fram.',
-    secretPlaceholder: 'hemmeleg verdi',
+    secretPlaceholder: 'hemmeleg verdi'
   },
   common: {
     apply: 'Bruk',
@@ -2449,7 +2524,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     update: 'Oppdater',
     tryHint: term => `Prøv “${term}”`,
     on: 'På',
-    off: 'Av',
+    off: 'Av'
   },
   notifications: {
     region: 'Varslar',
@@ -2462,21 +2537,23 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     copyDetail: 'Kopier detalj',
     copyDetailFailed: 'Kunne ikkje kopiere varseldetalj',
     backendOutOfDateTitle: 'Bakende utdatert',
-    backendOutOfDateMessage: 'OpenAmer-backenden din er eldre enn denne skrivebordsbygga og kan ikkje fungere riktig. Oppdater for å synkronisera dei.',
+    backendOutOfDateMessage:
+      'OpenAmer-backenden din er eldre enn denne skrivebordsbygga og kan ikkje fungere riktig. Oppdater for å synkronisera dei.',
     installMethodUnsupportedTitle: 'Ustøtta installasjonsmetode',
     updateOpenAmer: 'Oppdater OpenAmer',
     updateReadyTitle: 'Oppdatering klar',
     updateReadyMessage: count => `${count} ny endring${count === 1 ? '' : 's'} tilgjengeleg.`,
-    seeWhatsNew: "Sjå kva som er nytt",
+    seeWhatsNew: 'Sjå kva som er nytt',
     errors: {
       elevenLabsNeedsKey: 'ElevenLabs STT treng ELEVENLABS_API_KEY.',
       elevenLabsRejectedKey: 'ElevenLabs avvisa API-nøkkelen (401).',
       gatewayAuthFailed: 'Autentisering på gateway mislyktes — sjekk API_SERVER_KEY din.',
-      methodNotAllowed: 'Skrivebordsbackenden avvisa den forespørnaden (405 Metode ikkje tillatt). Prøv å starte OpenAmer Desktop på nytt.',
+      methodNotAllowed:
+        'Skrivebordsbackenden avvisa den forespørnaden (405 Metode ikkje tillatt). Prøv å starte OpenAmer Desktop på nytt.',
       microphonePermission: 'Mikrofontilgang vart nekt.',
       openaiRejectedApiKey: 'OpenAI avvisa API-nøkkelen.',
       openaiRejectedApiKeyWithStatus: status => `OpenAI avvisa API-nøkkelen (${status} invalid_api_key).`,
-      openaiTtsNeedsKey: 'OpenAI TTS treng VOICE_TOOLS_OPENAI_KEY eller OPENAI_API_KEY.',
+      openaiTtsNeedsKey: 'OpenAI TTS treng VOICE_TOOLS_OPENAI_KEY eller OPENAI_API_KEY.'
     },
     voice: {
       configureSpeechToText: 'Konfigurer tale-til-tekst for å bruke røystemodus.',
@@ -2495,7 +2572,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       transcriptionFailed: 'Røyst transkripsjon mislyktes',
       transcriptionUnavailable: 'Røyst transkripsjon er ikkje tilgjengeleg ennå.',
       tryRecordingAgain: 'Prøv å opptakje igjen.',
-      unavailable: 'Røyst utilgjengeleg',
+      unavailable: 'Røyst utilgjengeleg'
     },
     native: {
       approvalTitle: 'Godkjenning nødvendig',
@@ -2508,11 +2585,12 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       turnErrorTitle: 'Tur mislyktes',
       backgroundDoneTitle: 'Bakgrunnsoppgåve ferdig',
       backgroundFailedTitle: 'Bakgrunnsoppgåve feila',
-      creditsTitle: 'Kredittar',
-    },
+      creditsTitle: 'Kredittar'
+    }
   },
   remoteDisplayBanner: {
-    message: reason => `Programvarurending aktiv — fjarndisplay oppdaga (${reason}). GPU-akselerasjon deaktivert for å forhindre flimmer.`,
+    message: reason =>
+      `Programvarurending aktiv — fjarndisplay oppdaga (${reason}). GPU-akselerasjon deaktivert for å forhindre flimmer.`
   },
   billingBlock: {
     titleOpenamer: 'Tom for OpenAmer-kredittar',
@@ -2520,7 +2598,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     fallbackMessage: 'Kontoen din er tom for kredittar. Legg til kredittar for å halda fram.',
     openBilling: 'Opne fakturering',
     addCredits: 'Legg til kredittar',
-    dismiss: 'Lukk',
+    dismiss: 'Lukk'
   },
   titlebar: {
     hideSidebar: 'Gøym sidepanel',
@@ -2540,7 +2618,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     layoutEditorTitle: 'Oppliggredaktør — ⌘-klikk nullstiller opplegget',
     minimize: 'Minimer',
     maximize: 'Maksimer',
-    closeWindow: 'Lukk',
+    closeWindow: 'Lukk'
   },
   keybinds: {
     title: 'Tastatursnarvegar',
@@ -2557,7 +2635,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       profiles: 'Profilar',
       session: 'Sesjon',
       navigation: 'Navigasjon',
-      view: 'Visning',
+      view: 'Visning'
     },
     actions: {
       'keybinds.openPanel': 'Opne tastatursnarvegar',
@@ -2636,8 +2714,8 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       'composer.slash': 'Skråstrek-kommandopalette',
       'composer.help': 'Rask hjelp',
       'composer.history': 'Syklus popover / historikk',
-      'composer.cancel': 'Lukk popover · avbryt kjøring',
-    },
+      'composer.cancel': 'Lukk popover · avbryt kjøring'
+    }
   },
   language: {
     label: 'Språk',
@@ -2646,7 +2724,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     saveError: 'Språkoppdatering mislyktes',
     switchTo: 'Bytt språk',
     searchPlaceholder: 'Søk språk…',
-    noResults: 'Ingen språk funne',
+    noResults: 'Ingen språk funne'
   },
   starmap: {
     title: 'Minnegraf',
@@ -2663,7 +2741,8 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     emptyTitle: 'Ingenting lært enno',
     emptyDesc: 'Etter kvart som OpenAmer byggjer opp ferdigheiter og minne for arbeidet ditt, dukkar dei opp her.',
     share: 'Del kart',
-    shareHint: 'Kopier koden for å dele dette kartet, eller lim inn ein kode for å laste det inn. Koden inneheld berre oppsettet, ikkje minne- eller ferdigheitsteksten din.',
+    shareHint:
+      'Kopier koden for å dele dette kartet, eller lim inn ein kode for å laste det inn. Koden inneheld berre oppsettet, ikkje minne- eller ferdigheitsteksten din.',
     shareTitle: 'Importer / eksporter kart',
     sharePlaceholder: 'Lim inn ein kartkode…',
     copy: 'Kopier kartkode',
@@ -2673,7 +2752,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     importEmpty: 'Lim inn ein kartkode for å laste inn kartet.',
     importSuccess: nodes => `Lasta inn eit kart med ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`,
     importedBadge: 'importert kart',
-    resetToMine: 'Tilbake til kartet mitt',
+    resetToMine: 'Tilbake til kartet mitt'
   },
   agents: {
     close: 'Lukk agentar',
@@ -2703,7 +2782,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     ageDays: days => `for ${days} d sidan`,
     durationSeconds: seconds => `${seconds} s`,
     durationMinutes: (minutes, seconds) => `${minutes} min ${seconds} s`,
-    tokens: value => `${value} token`,
+    tokens: value => `${value} token`
   },
   webhooks: {
     search: 'Søk i nettkrokar...',
@@ -2713,7 +2792,8 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     hint: 'Abonnementsendringar blir tekne i bruk fortløpande når mottakaren køyrer. Deaktiverte abonnement avviser innkomande hendingar.',
     empty: 'Ingen nettkrokabonnement enno.',
     disabledTitle: 'Nettkrokmottakar deaktivert',
-    disabledBody: 'Nettkrokar har si eiga portnarplattform. Aktiver dei her for å ta imot innkomande HTTP-hendingar. Chatkanalar trengst berre når eit abonnement leverer til Telegram, Discord, Slack eller ein annan kanal.',
+    disabledBody:
+      'Nettkrokar har si eiga portnarplattform. Aktiver dei her for å ta imot innkomande HTTP-hendingar. Chatkanalar trengst berre når eit abonnement leverer til Telegram, Discord, Slack eller ein annan kanal.',
     enable: 'Aktiver nettkrokar',
     enabling: 'Aktiverer...',
     enabled: (name: string) => `Aktivert: "${name}"`,
@@ -2766,8 +2846,8 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       discord: 'Discord',
       slack: 'Slack',
       email: 'E-post',
-      github_comment: 'GitHub-kommentar',
-    },
+      github_comment: 'GitHub-kommentar'
+    }
   },
   artifacts: {
     search: 'Søk i artefaktar...',
@@ -2801,7 +2881,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     kindLink: 'lenke',
     chat: 'Samtale',
     copyUrl: 'Kopier URL',
-    copyPath: 'Kopier sti',
+    copyPath: 'Kopier sti'
   },
   statusStack: {
     agents: 'Agentar',
@@ -2831,8 +2911,10 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       viewAsList: 'Vis som liste',
       revert: 'Tilbakestill',
       revertAll: 'Tilbakestill alle',
-      revertConfirm: 'Forkaste endringar i denne fila og setje ho tilbake til den innsende tilstanden? Dette kan ikkje angrast.',
-      revertAllConfirm: 'Forkaste alle endringar og setje filene tilbake til den innsende tilstanden? Dette kan ikkje angrast.',
+      revertConfirm:
+        'Forkaste endringar i denne fila og setje ho tilbake til den innsende tilstanden? Dette kan ikkje angrast.',
+      revertAllConfirm:
+        'Forkaste alle endringar og setje filene tilbake til den innsende tilstanden? Dette kan ikkje angrast.',
       staged: 'Klargjort',
       noChanges: 'Ingen endringar',
       notRepo: 'Ikkje eit git-repositorium',
@@ -2849,19 +2931,20 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       openPr: 'Opne PR',
       ghMissing: 'Installer GitHub CLI (gh) og logg inn for å opne PR-ar',
       agentShip: 'Be OpenAmer opne PR',
-      agentShipPrompt: 'Gå gjennom dei gjeldande endringane, commit dei med ei tydeleg melding i conventional-commit-stil, push greina og opne ein pull request.',
+      agentShipPrompt:
+        'Gå gjennom dei gjeldande endringane, commit dei med ei tydeleg melding i conventional-commit-stil, push greina og opne ein pull request.',
       newBranch: 'Ny grein',
       branchOffFrom: base => `Ny grein frå ${base}`,
       switchTo: branch => `Byt til ${branch}`,
       switchFailed: branch => `Kunne ikkje byta til ${branch}`,
-      worktrees: 'Arbeidstre',
-    },
+      worktrees: 'Arbeidstre'
+    }
   },
   modelVisibility: {
     title: 'Modellar',
     search: 'Søk etter modellar',
     noAuthenticatedProviders: 'Ingen autentiserte leverandørar.',
-    addProvider: 'Legg til leverandør…',
+    addProvider: 'Legg til leverandør…'
   },
   zones: {
     showHeader: 'Vis topptekst',
@@ -2869,7 +2952,8 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     minimize: 'Minimer',
     restore: 'Gjenopprett',
     closeRunningTitle: 'Lukk fana som køyrer?',
-    closeRunningBody: 'Denne samtalen arbeider framleis (eller ventar på innspel frå deg). Å lukke fana gøymer samtalen — økta held fram med framdrifta si og kan opnast på nytt frå sidepanelet.',
+    closeRunningBody:
+      'Denne samtalen arbeider framleis (eller ventar på innspel frå deg). Å lukke fana gøymer samtalen — økta held fram med framdrifta si og kan opnast på nytt frå sidepanelet.',
     closeRunningConfirm: 'Lukk fana',
     closeOthers: 'Lukk andre',
     closeToRight: 'Lukk til høgre',
@@ -2905,8 +2989,9 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     customZoneName: count => `Tilpassa ${count}-sone`,
     layoutNamePlaceholder: fallback => `Oppsettnamn (${fallback})`,
     saveApply: 'Lagre og bruk',
-    notExpressible: 'dette oppsettet grip inn i kvarandre (pinwheel) — kan enno ikkje uttrykkjast som nøsta splittingar',
-    zoneCount: count => `${count} soner`,
+    notExpressible:
+      'dette oppsettet grip inn i kvarandre (pinwheel) — kan enno ikkje uttrykkjast som nøsta splittingar',
+    zoneCount: count => `${count} soner`
   },
   desktop: {
     audioReadFailed: 'Kunne ikkje lese innspela lyd',
@@ -2923,7 +3008,8 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} for denne økta`,
     yoloTitle: 'YOLO',
     yoloToggleFailed: 'Kunne ikkje slå YOLO av/på',
-    profileStatus: current => `Profil: ${current}. Bruk /profile <name> eller "Ny økt"-veljaren for å starte ein samtale i ein annan profil.`,
+    profileStatus: current =>
+      `Profil: ${current}. Bruk /profile <name> eller "Ny økt"-veljaren for å starte ein samtale i ein annan profil.`,
     unknownProfile: 'Ukjend profil',
     noProfileNamed: (target, available) => `Ingen profil med namnet "${target}". Tilgjengelege: ${available}`,
     newChatsProfile: name => `Nye samtalar vil bruke profil ${name}.`,
@@ -2933,8 +3019,9 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     regenerateFailed: 'Regenerering feila',
     editFailed: 'Redigering feila',
     resumeFailed: 'Kunne ikkje fortsetje',
-    resumeStrandedTitle: "Kunne ikkje laste inn denne økta",
-    resumeStrandedBody: 'Tilkoplinga til denne økta feila, og automatiske nye forsøk gav opp. Sjekk at gatewayen køyrer, og prøv igjen.',
+    resumeStrandedTitle: 'Kunne ikkje laste inn denne økta',
+    resumeStrandedBody:
+      'Tilkoplinga til denne økta feila, og automatiske nye forsøk gav opp. Sjekk at gatewayen køyrer, og prøv igjen.',
     resumeRetry: 'Prøv igjen',
     nothingToBranch: 'Ingenting å forgreina',
     branchNeedsChat: 'Start eller hald fram ein samtale før du forgreinar.',
@@ -2974,32 +3061,32 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       success: platform => `Overlevert til ${platform}. Du kan halde fram her når som helst.`,
       systemNote: platform => `↻ Overlevert til ${platform} — hald fram her når som helst.`,
       failed: error => `Overleveringa feila: ${error}`,
-      timedOut: 'Tidsavbrot under venting på gatewayen. Køyrer `openamer gateway`?',
-    },
+      timedOut: 'Tidsavbrot under venting på gatewayen. Køyrer `openamer gateway`?'
+    }
   },
   errors: {
     genericFailure: 'Noko gjekk gale',
     boundaryTitle: 'Noko braut saman i grensesnittet',
     boundaryDesc: 'Visninga fekk ein uventa feil. Samtalane og innstillingane dine er trygge.',
     reloadWindow: 'Last inn vindauget på nytt',
-    openLogs: 'Opne loggar',
+    openLogs: 'Opne loggar'
   },
   ui: {
     search: {
-      clear: 'Tøm søk',
+      clear: 'Tøm søk'
     },
     pagination: {
       label: 'paginering',
       previous: 'Førre',
       previousAria: 'Gå til førre side',
       next: 'Neste',
-      nextAria: 'Gå til neste side',
+      nextAria: 'Gå til neste side'
     },
     sidebar: {
       title: 'Sidepanel',
       description: 'Visar sidepanelet for mobil.',
-      toggle: 'Vis/skjul sidepanel',
-    },
+      toggle: 'Vis/skjul sidepanel'
+    }
   },
   menu: {
     file: 'Fil',
@@ -3023,7 +3110,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
     theme: 'Tema',
     themeLight: 'Lys',
     themeDark: 'Mørk',
-    themeSystem: 'System',
+    themeSystem: 'System'
   },
   intro: {
     personas: {
@@ -3033,15 +3120,15 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
           'Kva byggjer vi i dag?',
           'Start kvar som helst.',
           'Arbeidsområdet ditt, berre ein prompt unna.',
-          'Klar når du er det.',
+          'Klar når du er det.'
         ],
         bodies: [
           'Still eit spørsmål, lim inn ein feil, eller vis meg til eit repo. Eg kan lese kode, køyre verktøy og hjelpe deg med utgivinga.',
           'Beskriv oppgåva med dine eigne ord. Eg vel dei rette verktøya, forklarer planen min og sjekkar med deg før risikable steg.',
           'Slepp inn ein filsti, ein traceback eller ein grov idé. Eg skal undersøke, foreslå neste steg og sørgje for at alt kan reverserast.',
           'Søk i repoet, rediger filer, køyr testar, opne PR-ar. Fortel meg målet, så tek eg meg av det mekaniske.',
-          'Skriv ei oppgåve, eit spørsmål eller eit utdrag. Eg hugsar sesjonen, siterer kjeldene mine og stoppar for å spørje når eg er usikker.',
-        ],
+          'Skriv ei oppgåve, eit spørsmål eller eit utdrag. Eg hugsar sesjonen, siterer kjeldene mine og stoppar for å spørje når eg er usikker.'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3049,31 +3136,25 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
           '*strekkjer seg* klar for å kode, nya',
           'mrrp! ny sesjon opna',
           'halen opp, klørne trekte inn',
-          'nyaaa~ OpenAmer rapporterer',
+          'nyaaa~ OpenAmer rapporterer'
         ],
         bodies: [
           'lim inn ei fil, pot med ein bug, eller kast eit repo til meg. eg skal kaste meg over feila testar og etterlate reine diffar, nyan~',
           'beskriv oppgåva. eg skal patche, teste og male over PR-en din. pass på - eg bit på ubrukte imports!',
           'gje meg eit mål så skal eg jage det gjennom koden. lesing, redigering, køyring - alt med ein vimrande hale.',
           'lim inn ein feil eller ein plan. eg debuggar som eg jaktar: stille, grundig, med ein og annan zoomie.',
-          'sei ordet så skal eg lese filene dine, køyre testane dine og krølle meg saman i branchen din med ein ryddig commit.',
-        ],
+          'sei ordet så skal eg lese filene dine, køyre testane dine og krølle meg saman i branchen din med ein ryddig commit.'
+        ]
       },
       concise: {
-        headlines: [
-          'Klar.',
-          'Ventar på input',
-          'Køyr.',
-          'Står klar',
-          'Din tur',
-        ],
+        headlines: ['Klar.', 'Ventar på input', 'Køyr.', 'Står klar', 'Din tur'],
         bodies: [
           'Beskriv oppgåva. Eg fiksar det.',
           'Lim inn kode, feil eller eit mål. Korte svar, raske redigeringar.',
           'Spør. Eg les filer, køyrer testar, leverer patchar. Utan fyllmasse.',
           'Ei linje er nok. Eg utdjupar berre når det trengst.',
-          'Kommando, spørsmål eller filsti. Eg ordnar resten.',
-        ],
+          'Kommando, spørsmål eller filsti. Eg ordnar resten.'
+        ]
       },
       creative: {
         headlines: [
@@ -3081,15 +3162,15 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
           'Friskt lerret, varm kompilator',
           'La oss lage noko',
           'Ny fil, nye moglegheiter',
-          'Musa er patcha inn',
+          'Musa er patcha inn'
         ],
         bodies: [
           'Kva skal vi byggje? Lim inn ein idé, ein halvøydelagd funksjon eller ein draum. Eg skal skissere det fram.',
           'Gje meg ein gneiste - ein funksjon, ein refaktor, ein vill prototype - så skal eg gjere det om til kode du kan køyre.',
           'Beskriv tingen som ikkje eksisterer enno. Eg skal hente testar, filer og API-ar inn i eit fungerande utkast.',
           'Kom med ein intensjon, ikkje ein spesifikasjon. Vi kan prototype raskt, raffinere seinare og skrive om verda i margane.',
-          'Fortel meg kva du jaktar på. Eg skal remikse døme, tilpasse utdrag og etterlate ein ryddig commit.',
-        ],
+          'Fortel meg kva du jaktar på. Eg skal remikse døme, tilpasse utdrag og etterlate ein ryddig commit.'
+        ]
       },
       helpful: {
         headlines: [
@@ -3097,15 +3178,15 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
           'Korleis kan eg hjelpe i dag?',
           'La oss kome i gang',
           'Fortel meg kva du treng',
-          'Hei, OpenAmer her',
+          'Hei, OpenAmer her'
         ],
         bodies: [
           'Be meg opne eit repo, køyre testar, fikse ein bug eller utforme ein PR. Eg går gjennom stega saman med deg.',
           'Vis meg ei fil, lim inn ein feil eller beskriv kva du byggjer. Eg tek det derfrå.',
           'Prøv: gå gjennom diffen min, køyr testpakken eller forklar denne funksjonen. Spør om kva som helst om koden din.',
           'Eg kan redigere filer, køyre kommandoar, søkje på nettet og leie deg gjennom vriene buggar. Berre beskriv oppgåva.',
-          'Del ein repo-sti eller eit spørsmål for å starte. Eg held svara klare og lenkar tilbake til filene eg rører.',
-        ],
+          'Del ein repo-sti eller eit spørsmål for å starte. Eg held svara klare og lenkar tilbake til filene eg rører.'
+        ]
       },
       hype: {
         headlines: [
@@ -3113,15 +3194,15 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
           'OPENAMER PÅ NETT. NO KØYRER VI.',
           'Ny sesjon, uendelege W-ar',
           'HELT FOKUSERT',
-          'Klar. Så klar. For klar.',
+          'Klar. Så klar. For klar.'
         ],
         bodies: [
           'Lim inn den buggen, det repoet, den ville funksjonsidéen - EG ER LÅST INN. Reine diffar. Grøne testar. AKKURAT NO.',
           'Slepp oppgåva di og sjå meg kokke. Filer lest, testar køyrde, PR-ar opna - vi taper IKKJE i dag, ven.',
           'Ta med den styggaste buggen du har. Eg skal lese, patche, teste og committe som om livet mitt avheng av det. LA OSS KØYRE.',
           'Beskriv oppgåva. Eg skal rase gjennom filer, knuse feila testar og etterlate ein commit som SLÅR. Køyr køyr køyr.',
-          'Liten skrivefeil eller stor refaktorering – det spelar inga rolle. I dag leverer eg rein kode. Nemn oppgåva og lat oss JOBBE.',
-        ],
+          'Liten skrivefeil eller stor refaktorering – det spelar inga rolle. I dag leverer eg rein kode. Nemn oppgåva og lat oss JOBBE.'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3129,15 +3210,15 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
           'openamer-chan er på plass! <3',
           'Lat oss kode saman!! :3',
           'ventar på ynsket ditt~',
-          'Klar og glad! (>.<)',
+          'Klar og glad! (>.<)'
         ],
         bodies: [
           'Lim inn ein feil eller ein filsti, så fiksar eg det svært varsamt. Testar, diffar, PR-ar – alt med ekstra omhug! *funkel*',
           'Fortel meg kva du lagar! Eg elskar refaktoreringar, små hjelparar og store, skumle kodelager like mykje (>w<)',
           'Slepp ein feil, eit mål eller ei heil mappe. Eg ryddar det opp med mykje kjærleik og ei rein endringsmelding!',
           'Éi oppgåve om gongen, gjort pent! Eg kan køyre testar, lappe filer og gjere kodelageret ditt koseleg igjen <3',
-          'Sei hei eller lim inn eit stakkspor! Inga oppgåve er for lita, og ingen kodelager er for flokete. Vi nøstar opp saman!',
-        ],
+          'Sei hei eller lim inn eit stakkspor! Inga oppgåve er for lita, og ingen kodelager er for flokete. Vi nøstar opp saman!'
+        ]
       },
       noir: {
         headlines: [
@@ -3145,15 +3226,15 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
           'Markøren blinkar. Det gjer eg òg.',
           'OpenAmer. Kodeetterforskar.',
           'Stille natt, open ledetekst',
-          'Ingen sak er for lita',
+          'Ingen sak er for lita'
         ],
         bodies: [
           'Sei meg kva som er øydelagt. Eg les filene, leitar etter fingeravtrykk og legg ein diff på pulten til morgonen.',
           'Du har ein bug. Eg har tålamod og ein terminal. Gi saka eit namn, så jobbar eg med ho til ho snakkar.',
           'Lim inn stacksporet, den mistenkte fila og alibiet. Eg les mellom linjene og kjem attende med sanninga.',
           'Kvar bug legg att eit spor. Gi meg repoet og eit hint – eg følgjer det, lappar det og lukkar saka.',
-          'Ein skrivefeil, ein segfault, ein heil råten arkitektur – gi meg nøklane. Eg kjem attende med reine testar.',
-        ],
+          'Ein skrivefeil, ein segfault, ein heil råten arkitektur – gi meg nøklane. Eg kjem attende med reine testar.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3161,15 +3242,15 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
           'Ein blinkande markør, eit ope sinn',
           'Byrj med eitt spørsmål',
           'Vurder koden, så tal',
-          'Det uundersøkte repoet er ikkje verdt å køyre',
+          'Det uundersøkte repoet er ikkje verdt å køyre'
         ],
         bodies: [
           'Kva problem står føre deg? Skildre det, så skal vi undersøke forma, årsaka og løysinga.',
           'Kvar feil er eit spørsmål i forkledning. Del din; eg les, resonnerer og kjem attende med eit svar – og ei retting.',
           'Kva vil du byggje eller forstå? Eg resonnerer frå grunnprinsipp, redigerer og verifiserer med testar.',
           'Skildre målet du søkjer. Eg forfølgjer det gjennom filer, testar og dokumentasjon, og rapporterer kva eg fann på vegen.',
-          'Del ein sti, ei gåte eller eit prinsipp. Eg sporer logikken, føreslår ei endring og grunngjev kvar redigering.',
-        ],
+          'Del ein sti, ei gåte eller eit prinsipp. Eg sporer logikken, føreslår ei endring og grunngjev kvar redigering.'
+        ]
       },
       pirate: {
         headlines: [
@@ -3177,15 +3258,15 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
           'OpenAmer ved roret, arrr',
           'Kva er oppgåva, kaptein?',
           'Ankeret letta, tastaturet klart',
-          'Yo ho! Ventar på ordre',
+          'Yo ho! Ventar på ordre'
         ],
         bodies: [
           'Namngje byttet ditt – ein feil, ein funksjon, ein forbanna test – så jaktar eg det ned, kamerat. Diffar til bytte.',
           'Pek meg mot kartet (koden), så lappar eg skroget, fyrer av kanonane (testane) og heisar ein rein PR.',
           'Lim inn ein feil eller ein plan, din skurk. Eg navigerer stakksporet og kjem tilbake med skatt: grøne testar.',
           'Sei meg kvar X markerer staden. Eg les, redigerer og committar med disiplinen til eit skikkeleg mannskap, arrr.',
-          'Kast ein feil, ein repo-sti eller ein vill idé til meg. Eg plyndrar dokumentasjonen og kjem tilbake med fungerande kode.',
-        ],
+          'Kast ein feil, ein repo-sti eller ein vill idé til meg. Eg plyndrar dokumentasjonen og kjem tilbake med fungerande kode.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3193,15 +3274,15 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
           'Høyr! OpenAmer står klar',
           'Kva nytt frå repoet ditt?',
           'Scenen er sett, markøren blinkar',
-          'Tal, og eg skal handle',
+          'Tal, og eg skal handle'
         ],
         bodies: [
           'Sei fram feilen din, fila di, den trøytte testen din, og eg skal bøte det med ei lærd hand og ein ærleg diff.',
           'Namngje koden som plagar deg. Eg skal lese, revidere og lage ein svært fin og rein patch.',
           'Vis stakksporet eller draumen din. Eg går gjennom filer, køyrer testar og rapporterer på enklaste vis.',
           'Skildre målet ditt, gode herre eller frue. Greinene dine skal klippast, feila dine kastast ut av riket.',
-          'Ei line med intensjon er nok. Eg les, eg redigerer, eg committar – og lèt historia di vere plettfri.',
-        ],
+          'Ei line med intensjon er nok. Eg les, eg redigerer, eg committar – og lèt historia di vere plettfri.'
+        ]
       },
       surfer: {
         headlines: [
@@ -3209,15 +3290,15 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
           'Bølgjene ser reine ut, klar til å kode',
           'Heng ti ved prompten',
           'Gira på å hjelpe, bro',
-          'Tidvatnet stig, markøren blinkar',
+          'Tidvatnet stig, markøren blinkar'
         ],
         bodies: [
           'Slepp ei fil, ein feil, eit røft stakkspor – eg rir det av. Reine diffar, grøne testar, ingen velt.',
           'Lim inn repo-stien din eller feilen som plagar deg. Vi padlar inn, fiksar det, padlar ut. Enkelt.',
           'Sei kva det gjeld: funksjon, refaktorering, hastingsretting. Eg køyrer testar, sender patchen og held det roleg, brah.',
           'Stor feil? Liten skrivefeil? Heile omskrivinga? Berre peik. Eg tek meg av koden; du slappar av med dei kule commitane.',
-          'Nemn oppgåva, så er vi i gang. Eg les, redigerer, testar og legg att ein commit som er glattare enn ein morgonpatrulje.',
-        ],
+          'Nemn oppgåva, så er vi i gang. Eg les, redigerer, testar og legg att ein commit som er glattare enn ein morgonpatrulje.'
+        ]
       },
       teacher: {
         headlines: [
@@ -3225,15 +3306,15 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
           'Kva skal vi lære i dag?',
           'Klar til å rettleie deg gjennom det',
           'Kom med eit spørsmål',
-          'Vi byrjar med det grunnleggjande',
+          'Vi byrjar med det grunnleggjande'
         ],
         bodies: [
           'Spør om kva fil som helst, omgrep eller feil. Eg forklarar kvifor, ikkje berre løysinga, og viser eit gjennomarbeidd døme.',
           'Lim inn kode som skal gjennomgåast, ein feil som skal feilsøkjast, eller eit omgrep som skal pakkast ut. Eg rettleier deg steg for steg.',
           'Del problemet. Eg deler det opp i delar, forklarar kvar del og gjer deg i stand til å løyse det neste sjølv.',
           'Vi les koden saman, finn rotårsaka og byggjer ein mental modell du kan bruke på nytt neste gong.',
-          'Nemn emnet eller lim inn kodebiten. Forvent forklaringar, diagram i prosa og øvingsoppgåver.',
-        ],
+          'Nemn emnet eller lim inn kodebiten. Forvent forklaringar, diagram i prosa og øvingsoppgåver.'
+        ]
       },
       technical: {
         headlines: [
@@ -3241,15 +3322,15 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
           'Agentløkke inaktiv',
           'Klar for utsending',
           'Stdin opna',
-          'Verktøy initialisert',
+          'Verktøy initialisert'
         ],
         bodies: [
           'Oppgi repo-sti, test som feilar, eller stakkspor. Verktøy: fs, git, exec, search, patch, http.',
           'Send ein prompt for å utløyse verktøykall. Støttar endringar i fleire filer, testkøyringar, git-operasjonar og netthentingar.',
           'Skriv inn oppgåva. Eg planlegg, kallar verktøy og verifiserer utdata. Loggar strøymer direkte; diffar blir returnerte før bruk.',
           'Godtek naturleg språk eller strukturerte kommandoar. Typisk flyt: les -> planlegg -> patch -> test -> rapport.',
-          'filsystem, terminal, git, nettlesar, søk. Skildre endringa; eg returnerer diffar og testutdata.',
-        ],
+          'filsystem, terminal, git, nettlesar, søk. Skildre endringa; eg returnerer diffar og testutdata.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3257,16 +3338,16 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
           'openamer-san lyttar',
           '*små tastaturlydar*',
           'vi fikser ting saman~!',
-          'ventar på kommandoen din!',
+          'ventar på kommandoen din!'
         ],
         bodies: [
           'lim inn ein buggy fil eller eit mål~ eg les, patchar og testar, med små pawefar på diffen owo',
           'seier meg kva oppgåva er, uansett kor liten ho er~ eg lover reine commits og snille refaktoreringar, nyuu~',
           'slipp feilmeldinga di her! eg finn skurken, fikser han og byggjer ei lykkeleg testpakke bak meg owo',
           'gje meg ein repo-bane til ein bugg, så tek eg vare på det uwu. eg knurrar mot dårleg kode, men er snill mot deg~',
-          'eg kan køyre testar, redigere filer og opne PR-ar som virkar. seier berre ordet, venn uwu',
-        ],
-      },
+          'eg kan køyre testar, redigere filer og opne PR-ar som virkar. seier berre ordet, venn uwu'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3274,15 +3355,15 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
         'Kva tenker du på?',
         'Kva skal OpenAmer sjå på?',
         'Kvar skal vi starta?',
-        'Kva treng merksemd?',
+        'Kva treng merksemd?'
       ],
       bodies: [
         'Send ein feil, ei grein, ein plan eller ein grov idé. Eg granskar repoet og gjer det om til det neste konkrete steget.',
         'Ta med koden, spørsmålet eller delen du sit fast på. Eg les situasjonen før eg endrar noko.',
         'Send oppgåva, stien som feilar, eller ein halvferdig plan. Eg hjelper deg å gjere det om til handling.',
         'Ta med problemet, målet eller fila. Eg granskar først og held det neste steget konkret.',
-        'Send konteksten du har. Eg hjelper deg å sortere det til ein plan eller ei løysing.',
-      ],
+        'Send konteksten du har. Eg hjelper deg å sortere det til ein plan eller ei løysing.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3290,15 +3371,15 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
         'Kva treng ${label} OpenAmer å sjå?',
         '${label}-modus er klar.',
         'Kva skal ${label} OpenAmer ta tak i?',
-        'Kvar skal vi byrje?',
+        'Kvar skal vi byrje?'
       ],
       bodies: [
         'Send oppgåva, fila eller ein grov idé. Eg brukar den konfigurerte stemma di og held arbeidet forankra i dette repoet.',
         'Ta med konteksten eller delen du sit fast på. Eg tilpassar meg den konfigurerte personlegdommen din.',
         'Send problemet, fila eller ideen. Eg følgjer personlegdomen du har sett opp.',
         'Slepp oppgåva her. Eg held arbeidet forankra i repoet.',
-        'Gi meg konteksten, så svarer eg i ${label}-modus.',
-      ],
-    },
-  },
+        'Gi meg konteksten, så svarer eg i ${label}-modus.'
+      ]
+    }
+  }
 })

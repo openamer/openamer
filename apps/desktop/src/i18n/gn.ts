@@ -45,7 +45,7 @@ export const gn = defineLocale({
     update: 'Actualizar',
     on: 'Activar',
     off: 'Apagado',
-    tryHint: term => `Prueba “${term}”`,
+    tryHint: term => `Prueba “${term}”`
   },
   fileMenu: {
     revealFinder: 'Revelar no Finder',
@@ -60,7 +60,7 @@ export const gn = defineLocale({
     renameLabel: 'Nuevo nombre',
     deleteBody: 'Será movido ao Papelera — pode restauralo dende ali.',
     pathCopied: 'Camino copiado',
-    deleteTitle: name => `¿Eliminar ${name}?`,
+    deleteTitle: name => `¿Eliminar ${name}?`
   },
   boot: {
     errors: {
@@ -70,13 +70,15 @@ export const gn = defineLocale({
       backgroundExited: 'O proceso de background de OpenAmer terminou.',
       backgroundExitedDuringStartup: 'O proceso de background de OpenAmer terminou durante o arranque.',
       backendStopped: 'Backend parouse',
-      desktopBootFailed: 'Arranque de Desktop fallou',
+      desktopBootFailed: 'Arranque de Desktop fallou'
     },
     failure: {
       title: 'OpenAmer no pudo iniciar',
-      description: 'El gateway de fondo no se activó. Intenta uno de los pasos de recuperación. Nada aquí borra tus chats o ajustes.',
+      description:
+        'El gateway de fondo no se activó. Intenta uno de los pasos de recuperación. Nada aquí borra tus chats o ajustes.',
       remoteTitle: 'Entrada necesaria en la puerta de entrada remota',
-      remoteDescription: 'Tu sesión en la puerta de entrada remota ha expirado. Inicia sesión de nuevo para reconectarte. Nada aquí borra tus chats o ajustes.',
+      remoteDescription:
+        'Tu sesión en la puerta de entrada remota ha expirado. Inicia sesión de nuevo para reconectarte. Nada aquí borra tus chats o ajustes.',
       retry: 'Reintentar',
       repairInstall: 'Reparar instalación',
       useLocalGateway: 'Usar puerta de entrada local',
@@ -85,7 +87,8 @@ export const gn = defineLocale({
       openLogs: 'Abrir registros',
       repairHint: 'Reparar vuelve a ejecutar el instalador y puede tardar unos minutos en una máquina nueva.',
       signOutAndSignIn: 'Cerrar sesión e iniciar sesión',
-      remoteFailureHint: 'Verifica la URL de la puerta de entrada y la entrada en los ajustes de la puerta de entrada, o cambia a la puerta de entrada local.',
+      remoteFailureHint:
+        'Verifica la URL de la puerta de entrada y la entrada en los ajustes de la puerta de entrada, o cambia a la puerta de entrada local.',
       hideRecentLogs: 'Ocultar registros recientes',
       showRecentLogs: 'Mostrar registros recientes',
       signedInTitle: 'Conectado',
@@ -95,8 +98,9 @@ export const gn = defineLocale({
       signInFailed: 'Acceso fallou',
       signInToRemoteGateway: 'Acceder a gateway remoto',
       identityProvider: 'o seu provedor de identidade',
-      remoteSignInHint: signInLabel => `Cierra la sesión del navegador remoto guardado y luego abre ${signInLabel}. Usa la puerta de enlace local para cambiar al backend incluido.`,
-      signInWithProvider: provider => `Iniciar sesión con ${provider}`,
+      remoteSignInHint: signInLabel =>
+        `Cierra la sesión del navegador remoto guardado y luego abre ${signInLabel}. Usa la puerta de enlace local para cambiar al backend incluido.`,
+      signInWithProvider: provider => `Iniciar sesión con ${provider}`
     },
     ready: 'O Desktop de OpenAmer está listo',
     steps: {
@@ -104,9 +108,9 @@ export const gn = defineLocale({
       loadingSettings: 'Cargando configuracións de OpenAmer',
       loadingSessions: 'Cargando sesións recentes',
       startingDesktopConnection: 'Iniciando conexión de escritorio',
-      startingOpenAmerDesktop: 'Iniciando O Desktop de OpenAmer…',
+      startingOpenAmerDesktop: 'Iniciando O Desktop de OpenAmer…'
     },
-    desktopBootFailedWithMessage: message => `El arranque de escritorio falló: ${message}`,
+    desktopBootFailedWithMessage: message => `El arranque de escritorio falló: ${message}`
   },
   keybinds: {
     actions: {
@@ -154,29 +158,29 @@ export const gn = defineLocale({
       'view.reopenTab': 'Reabrir pestaña cerrada',
       'view.flipPanes': 'Intercambiar lados de la barra lateral',
       'appearance.toggleMode': 'Alternar claro / oscuro',
-      'profile.default': 'Eiporu mba\'ete ijypykuéva',
-      'profile.switch.1': 'Eiporu mba\'ete 1',
-      'profile.switch.2': 'Eiporu mba\'ete 2',
-      'profile.switch.3': 'Eiporu mba\'ete 3',
-      'profile.switch.4': 'Eiporu mba\'ete 4',
-      'profile.switch.5': 'Eiporu mba\'ete 5',
-      'profile.switch.6': 'Eiporu mba\'ete 6',
-      'profile.switch.7': 'Eiporu mba\'ete 7',
-      'profile.switch.8': 'Eiporu mba\'ete 8',
-      'profile.switch.9': 'Ehasa mba\'ete 9-pe',
-      'profile.switch.10': 'Ehasa mba\'ete 10-pe',
-      'profile.switch.11': 'Ehasa mba\'ete 11-pe',
-      'profile.switch.12': 'Ehasa mba\'ete 12-pe',
-      'profile.switch.13': 'Ehasa mba\'ete 13-pe',
-      'profile.switch.14': 'Ehasa mba\'ete 14-pe',
-      'profile.switch.15': 'Ehasa mba\'ete 15-pe',
-      'profile.switch.16': 'Ehasa mba\'ete 16-pe',
-      'profile.switch.17': 'Ehasa mba\'ete 17-pe',
-      'profile.switch.18': 'Ehasa mba\'ete 18-pe',
-      'profile.next': 'Mba\'ete oúva',
-      'profile.prev': 'Mba\'ete mboyvegua',
-      'profile.toggleAll': 'Emyendy/embogue opaite mba\'ete jehecha',
-      'profile.create': 'Ejapo mba\'ete',
+      'profile.default': "Eiporu mba'ete ijypykuéva",
+      'profile.switch.1': "Eiporu mba'ete 1",
+      'profile.switch.2': "Eiporu mba'ete 2",
+      'profile.switch.3': "Eiporu mba'ete 3",
+      'profile.switch.4': "Eiporu mba'ete 4",
+      'profile.switch.5': "Eiporu mba'ete 5",
+      'profile.switch.6': "Eiporu mba'ete 6",
+      'profile.switch.7': "Eiporu mba'ete 7",
+      'profile.switch.8': "Eiporu mba'ete 8",
+      'profile.switch.9': "Ehasa mba'ete 9-pe",
+      'profile.switch.10': "Ehasa mba'ete 10-pe",
+      'profile.switch.11': "Ehasa mba'ete 11-pe",
+      'profile.switch.12': "Ehasa mba'ete 12-pe",
+      'profile.switch.13': "Ehasa mba'ete 13-pe",
+      'profile.switch.14': "Ehasa mba'ete 14-pe",
+      'profile.switch.15': "Ehasa mba'ete 15-pe",
+      'profile.switch.16': "Ehasa mba'ete 16-pe",
+      'profile.switch.17': "Ehasa mba'ete 17-pe",
+      'profile.switch.18': "Ehasa mba'ete 18-pe",
+      'profile.next': "Mba'ete oúva",
+      'profile.prev': "Mba'ete mboyvegua",
+      'profile.toggleAll': "Emyendy/embogue opaite mba'ete jehecha",
+      'profile.create': "Ejapo mba'ete",
       'composer.send': 'Emondo marandu',
       'composer.newline': 'Emoĩ tairenda pyahu',
       'composer.steer': 'Emboguata jere oikóva',
@@ -184,9 +188,9 @@ export const gn = defineLocale({
       'composer.sendQueued': 'Emondo jere oúva tysýipe',
       'composer.mention': 'Embojoaju marandurenda, ñongatuha ha URLs',
       'composer.slash': 'Tembiapoukapy / ryru',
-      'composer.help': 'Ñepytyvõ pya\'e',
+      'composer.help': "Ñepytyvõ pya'e",
       'composer.history': 'Ehasa ovetãmi / tembiasakuére',
-      'composer.cancel': 'Emboty ovetãmi · ejoko ñemboguata',
+      'composer.cancel': 'Emboty ovetãmi · ejoko ñemboguata'
     },
     title: 'Atajos de teclado',
     search: 'Buscar atajos…',
@@ -200,10 +204,10 @@ export const gn = defineLocale({
       profiles: 'Perfiles',
       session: 'Sesión',
       navigation: 'Navegación',
-      view: 'Vista',
+      view: 'Vista'
     },
     subtitle: open => `Haz clic en un acceso directo para reasignarlo · ${open} vuelve a abrir este panel.`,
-    conflictWith: label => `También asignado a “${label}”`,
+    conflictWith: label => `También asignado a “${label}”`
   },
   settings: {
     plugins: {
@@ -211,59 +215,62 @@ export const gn = defineLocale({
       kinds: {
         bundled: 'bundlado',
         disk: 'no disco',
-        runtime: 'Ñemboguata jave',
+        runtime: 'Ñemboguata jave'
       },
-      title: 'Mba\'apoha ñemoĩvekuéra',
-      blurb: 'Ñemohendaha jehechapy rehegua oñemyenyhẽva ko tembiporúpe — oúva hendive, térã oñemoĩva mba\'apoha-ñemoĩve ñongatuhápe (oike avei umi OpenAmer ohaíva). Embogue ramo, ñemoĩve ojeipe\'a upepete ha opyta péicha emoñepyrũ jeýramo jepe.',
+      title: "Mba'apoha ñemoĩvekuéra",
+      blurb:
+        "Ñemohendaha jehechapy rehegua oñemyenyhẽva ko tembiporúpe — oúva hendive, térã oñemoĩva mba'apoha-ñemoĩve ñongatuhápe (oike avei umi OpenAmer ohaíva). Embogue ramo, ñemoĩve ojeipe'a upepete ha opyta péicha emoñepyrũ jeýramo jepe.",
       count: n => `${n} oñemoĩmbyre`,
-      openFolder: 'Eipe\'a ñemoĩvekuéra ñongatuha',
+      openFolder: "Eipe'a ñemoĩvekuéra ñongatuha",
       rescan: 'Eheka jey',
       reveal: 'Ehechauka marandurenda ñangarekohápe',
       enable: 'Emyandy',
       disable: 'Embogue',
       failed: 'Ojavy',
-      manage: 'Eñangareko agente plugin-kuéra',
+      manage: 'Eñangareko agente plugin-kuéra'
     },
     notifications: {
       title: 'Notificações',
-      intro: 'Notificações de desktop nativas, separadas dos pop-ups. São locais do dispositivo — cada computador guarda suas próprias configurações.',
+      intro:
+        'Notificações de desktop nativas, separadas dos pop-ups. São locais do dispositivo — cada computador guarda suas próprias configurações.',
       enableAll: 'Habilitar notificações',
       enableAllDesc: 'Interruptor mestre. Desligue para silenciar todas as notificações abaixo.',
       focusedHint: 'Alertas de conclusão apenas acendem enquanto OpenAmer está em segundo plano.',
       kinds: {
         approval: {
           label: 'Aprovação necessária',
-          description: 'Uma comando espera sua aprovação ou rejeição.',
+          description: 'Uma comando espera sua aprovação ou rejeição.'
         },
         input: {
           label: 'Entrada necessária',
-          description: 'OpenAmer pediu uma pergunta ou precisa de uma senha ou segredo.',
+          description: 'OpenAmer pediu uma pergunta ou precisa de uma senha ou segredo.'
         },
         turnDone: {
           label: 'Resposta pronta',
-          description: 'Uma rodada terminou enquanto OpenAmer estava em segundo plano.',
+          description: 'Uma rodada terminou enquanto OpenAmer estava em segundo plano.'
         },
         turnError: {
           label: 'Rodada falhou',
-          description: 'Uma rodada terminou com um erro.',
+          description: 'Uma rodada terminou com um erro.'
         },
         backgroundDone: {
           label: 'Tarefa em segundo plano concluída',
-          description: 'Comando terminal em segundo plano concluído.',
+          description: 'Comando terminal em segundo plano concluído.'
         },
         credits: {
           label: 'Alertas de crédito',
-          description: 'Kredito jeporu oñemombyta térã oñemoĩjey.',
-        },
+          description: 'Kredito jeporu oñemombyta térã oñemoĩjey.'
+        }
       },
-      test: 'Emondo marandu ñeha\'ãrã',
+      test: "Emondo marandu ñeha'ãrã",
       testTitle: 'OpenAmer',
-      testBody: 'Marandukuéra omba\'apo porã.',
-      testSent: 'Ñeha\'ã oñemondo. Ndaipóriramo ojehecháva, ehecha ne apopyvusu ñemboguata marandu ñemoneĩ ha Eñatende/Ani chemyangekói.',
+      testBody: "Marandukuéra omba'apo porã.",
+      testSent:
+        "Ñeha'ã oñemondo. Ndaipóriramo ojehecháva, ehecha ne apopyvusu ñemboguata marandu ñemoneĩ ha Eñatende/Ani chemyangekói.",
       testUnsupported: 'Ko apopyvusu ndoipurukuaái marandu tee.',
-      completionSoundTitle: 'Ñemohu\'ã pu',
-      completionSoundDesc: 'Ipu opávo pytyvõhára jere. Eiporavo peteĩ oñembohekopyréva ha ehendu ko\'ápe.',
-      completionSoundPreview: 'Ehendu raẽ',
+      completionSoundTitle: "Ñemohu'ã pu",
+      completionSoundDesc: "Ipu opávo pytyvõhára jere. Eiporavo peteĩ oñembohekopyréva ha ehendu ko'ápe.",
+      completionSoundPreview: 'Ehendu raẽ'
     },
     searchPlaceholder: {
       keys: 'Buscar chaves API...',
@@ -271,25 +278,26 @@ export const gn = defineLocale({
       sessions: 'Buscar sesiones archivadas...',
       about: 'OpenAmer mohendahápe rehegua',
       config: 'Eheka ñemboheko...',
-      gateway: 'Joaju okẽrusu ndive...',
+      gateway: 'Joaju okẽrusu ndive...'
     },
     modeOptions: {
       light: {
         label: 'Claro',
-        description: 'Escritorio brillante',
+        description: 'Escritorio brillante'
       },
       dark: {
         label: 'Oscuro',
-        description: 'Trabajo sin reflejos',
+        description: 'Trabajo sin reflejos'
       },
       system: {
         label: 'Sistema',
-        description: 'Seguir apariencia del SO',
-      },
+        description: 'Seguir apariencia del SO'
+      }
     },
     appearance: {
       title: 'Apariencia',
-      intro: 'Estas preferencias de pantalla son exclusivas para escritorio. El modo controla la brillantez; el tema controla los colores de acento y la superficie de chat.',
+      intro:
+        'Estas preferencias de pantalla son exclusivas para escritorio. El modo controla la brillantez; el tema controla los colores de acento y la superficie de chat.',
       colorMode: 'Modo de color',
       colorModeDesc: 'Elije un modo fijo o deja que OpenAmer siga tu ajuste del sistema.',
       toolViewTitle: 'Visualización de llamada de herramientas',
@@ -300,7 +308,8 @@ export const gn = defineLocale({
       backdropTitle: 'Fondo de chat',
       backdropDesc: 'Imagen tenue de estatua detrás de conversación.',
       embedsTitle: 'Embedidos Inline',
-      embedsDesc: 'Pré-visualizações ricas carregam de sites de terceiros (YouTube, X, …). Pergunta mostra um placeholder até que você permita cada um; Sempre carrega automaticamente; Desligado mantém links simples.',
+      embedsDesc:
+        'Pré-visualizações ricas carregam de sites de terceiros (YouTube, X, …). Pergunta mostra um placeholder até que você permita cada um; Sempre carrega automaticamente; Desligado mantém links simples.',
       embedsAsk: 'Pergunta',
       embedsAlways: 'Sempre',
       embedsOff: 'Desligado',
@@ -311,29 +320,33 @@ export const gn = defineLocale({
       themeTitle: 'Tema',
       themeDesc: 'Apenas paletas de desktop. O modo selecionado é aplicado no topo.',
       installTitle: 'Instalar do VS Code',
-      installDesc: 'Colar um id de extensão da loja (ex. dracula-theme.theme-dracula) para converter seu tema de cores em uma paleta de desktop.',
+      installDesc:
+        'Colar um id de extensão da loja (ex. dracula-theme.theme-dracula) para converter seu tema de cores em uma paleta de desktop.',
       installButton: 'Instalar',
       installing: 'Instalando…',
       installError: 'Não foi possível instalar aquele tema.',
       removeTheme: 'Remover tema',
       importedBadge: 'Importado',
-      uiScaleDesc: (percent: number) => `Omohenda jehaipy ha ñangarekoha tuichakue tembipuru'i tuichakuépe. Cmd/Ctrl ndive +, - ha 0 avei oiko. Ko'ág̃a: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `Omohenda jehaipy ha ñangarekoha tuichakue tembipuru'i tuichakuépe. Cmd/Ctrl ndive +, - ha 0 avei oiko. Ko'ág̃a: ${percent}%.`,
       embedsReset: (count: number) => `Emoñepyrũjey ${count} oñemoneĩva ${count === 1 ? 'service' : 'services'}`,
       themeProfileNote: profile => `Oñongatu ${profile} mba’ete peguarã — peteĩteĩ mba’ete oguereko ijehegua téma.`,
       installPlaceholder: 'moherakuãhára.jepysokue',
       installed: name => `Oñemohenda “${name}”.`,
       pet: {
         title: 'Tymba',
-        intro: 'Eguereko peteĩ tymba ra’anga oku’éva, ovevéva tembipuru’i ári ha ombohováiva OpenAmer rembiapo — oñani tembipuru omba’apo aja, ovy’a osẽporãramo ha ipochy oĩramo jejavy.',
-        restartHint: 'Tymbakuéra oikotevẽ emoñepyrũjey — tembipuru’i oñepyrũkuri ko tembiapo pyahu oñemoĩ mboyve. Emboty ha eipe’ajey OpenAmer, upéi ejujey ko’ápe.',
+        intro:
+          'Eguereko peteĩ tymba ra’anga oku’éva, ovevéva tembipuru’i ári ha ombohováiva OpenAmer rembiapo — oñani tembipuru omba’apo aja, ovy’a osẽporãramo ha ipochy oĩramo jejavy.',
+        restartHint:
+          'Tymbakuéra oikotevẽ emoñepyrũjey — tembipuru’i oñepyrũkuri ko tembiapo pyahu oñemoĩ mboyve. Emboty ha eipe’ajey OpenAmer, upéi ejujey ko’ápe.',
         on: 'Hendy',
         off: 'Ogue',
         scaleTitle: 'Tuichakue',
         scaleDesc: 'Emoambue tymba ra’anga ovevéva tuichakue. Ojeporu pya’e opa hendápe.',
         roamTitle: 'Toiko sãso',
-        roamDesc: 'Eheja ne rymba toguata ijehegui ovetãre mba\'eve ndojejapói aja.',
+        roamDesc: "Eheja ne rymba toguata ijehegui ovetãre mba'eve ndojejapói aja.",
         chooseTitle: 'Eiporavo peteĩ tymba',
-        chooseDesc: 'Eiporavóramo peteĩ, oñemohenda (tekotevẽramo) ha oñemoĩ omba\'apo hag̃ua.',
+        chooseDesc: "Eiporavóramo peteĩ, oñemohenda (tekotevẽramo) ha oñemoĩ omba'apo hag̃ua.",
         searchPlaceholder: 'Eheka tymba…',
         unreachable: "Ndaikatúi ojeike petdex ra'ãngaryrúpe. Ehecha ne joaju ha eipe'a jey ko kuatiarogue.",
         noMatch: query => `Ndaipóri tymba ojogueraháva "${query}" ndive.`,
@@ -357,8 +370,8 @@ export const gn = defineLocale({
         exportFailed: slug => `Ndaikatúi ojegueraha okápe ${slug}`,
         noneAvailable: 'Ndaipóri mymba emyendy hag̃ua koʼág̃a.',
         turnOnFailed: 'Ndaikatúi oñemyendy pe mymba.',
-        turnOffFailed: 'Ndaikatúi oñembogue pe mymba.',
-      },
+        turnOffFailed: 'Ndaikatúi oñembogue pe mymba.'
+      }
     },
     credentials: {
       saving: 'Guardar',
@@ -368,7 +381,7 @@ export const gn = defineLocale({
       couldNotSave: 'No se pudo guardar la credencial.',
       remove: 'Eliminar',
       getKey: 'Obtener una llave',
-      pasteLabelKey: label => `Emboja ${label} ñemigua`,
+      pasteLabelKey: label => `Emboja ${label} ñemigua`
     },
     envActions: {
       credentialActions: 'Acciones de credenciales',
@@ -379,7 +392,7 @@ export const gn = defineLocale({
       replace: 'Reemplazar',
       set: 'Establecer',
       clear: 'Borrar',
-      actionsFor: label => `Tembiaporã ${label} rehegua`,
+      actionsFor: label => `Tembiaporã ${label} rehegua`
     },
     gateway: {
       loading: 'Cargando configuración de puerta...',
@@ -387,16 +400,18 @@ export const gn = defineLocale({
       unavailableDesc: 'Puente IPC de escritorio no expone configuración de puerta.',
       title: 'Conexión de puerta',
       envOverride: 'override de variables de entorno',
-      intro: 'OpenAmer Desktop inicia su propia puerta local por defecto. Use una puerta remota cuando desee que esta aplicación controle un backend de OpenAmer ya corriendo en otra máquina o detrás de un proxy confiable. Elija un perfil abajo para darle su propio host remoto.',
+      intro:
+        'OpenAmer Desktop inicia su propia puerta local por defecto. Use una puerta remota cuando desee que esta aplicación controle un backend de OpenAmer ya corriendo en otra máquina o detrás de un proxy confiable. Elija un perfil abajo para darle su propio host remoto.',
       appliesTo: 'Aplica a',
       allProfiles: 'Todos los perfiles',
       defaultConnection: 'Conexión predeterminada para todos los perfiles sin override.',
       envOverrideTitle: 'Variables de entorno controlan esta sesión de escritorio.',
-      envOverrideDesc: 'Vacíe OPENAMER_DESKTOP_REMOTE_URL y OPENAMER_DESKTOP_REMOTE_TOKEN para usar la configuración guardada abajo.',
+      envOverrideDesc:
+        'Vacíe OPENAMER_DESKTOP_REMOTE_URL y OPENAMER_DESKTOP_REMOTE_TOKEN para usar la configuración guardada abajo.',
       cloudNoAgents: {
         before: 'No agentes atopetíndes con esta conta. Crea unha en el.',
         after: ', luego refresca.',
-        linkText: 'Portal de OpenAmer',
+        linkText: 'Portal de OpenAmer'
       },
       cloudRefresh: 'Refrescar',
       cloudConnect: 'Conectar',
@@ -410,13 +425,17 @@ export const gn = defineLocale({
       cloudConnectedPill: 'Conectado',
       cloudAgentProvisioning: 'Provisionando…',
       remoteUrlTitle: 'URL remoto',
-      remoteUrlDesc: 'URL base para o backend do panel remoto. Prefixos de caminho son suportados, por exemplo /openamer.',
+      remoteUrlDesc:
+        'URL base para o backend do panel remoto. Prefixos de caminho son suportados, por exemplo /openamer.',
       probing: 'Verificando como autentica este gateway…',
-      probeError: 'Non podes chegar a este gateway todavía. Revisa a URL — o método de autenticación aparecerá cando responda.',
+      probeError:
+        'Non podes chegar a este gateway todavía. Revisa a URL — o método de autenticación aparecerá cando responda.',
       signedIn: 'Entrado',
       signIn: 'Entrar',
-      sshErrNotInstalled: 'OpenAmer no ta instalado en el host remoto. Instálalo ahí (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) o configura a ruta de OpenAmer.',
-      sshErrPlatform: 'Plataforma remota descontinuada. El modo SSH de OpenAmer Desktop soporta Linux, macOS y Windows hosts remotos.',
+      sshErrNotInstalled:
+        'OpenAmer no ta instalado en el host remoto. Instálalo ahí (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) o configura a ruta de OpenAmer.',
+      sshErrPlatform:
+        'Plataforma remota descontinuada. El modo SSH de OpenAmer Desktop soporta Linux, macOS y Windows hosts remotos.',
       sshErrTimeout: 'Conexión SSH agotada. El host puede estar sin respuesta o durmiendo.',
       sshErrUpdateRequired: 'Actualiza OpenAmer en el host remoto antes de conectar con Desktop SSH.',
       sshErrUnknown: 'Conexión SSH fallida.',
@@ -435,8 +454,10 @@ export const gn = defineLocale({
       applyFailed: 'Fallou ao aplicar a configuración de Gateway',
       saveFailed: 'Fallou ao gardar a configuración de Gateway',
       sshTitle: 'Conectar polo SSH',
-      sshDesc: 'OpenAmer é lanzado no remoto polo SSH e tunnelado a esta app — nada que comezar ou expose vostede. Require acceso SSH por chaves axeitado ao hospedeiro.',
-      sshTrustHint: 'A primeira chave hospedeira presentada é confiada e clavada; os cambios posteriores fallan pechados.',
+      sshDesc:
+        'OpenAmer é lanzado no remoto polo SSH e tunnelado a esta app — nada que comezar ou expose vostede. Require acceso SSH por chaves axeitado ao hospedeiro.',
+      sshTrustHint:
+        'A primeira chave hospedeira presentada é confiada e clavada; os cambios posteriores fallan pechados.',
       sshHostTitle: 'Hospedeiro',
       sshHostDesc: 'usuario@hospedeiro, ou un alias de Hospedeiro de ~/.ssh/config.',
       sshHostPick: 'Seleccione un hospedeiro…',
@@ -458,18 +479,23 @@ export const gn = defineLocale({
       sshButtonsHint: 'Guardar se aplica en el siguiente lanzamiento. Conectar reconecta ahora.',
       sshIncompleteHost: 'Escriba un host SSH antes de conectar.',
       sshErrUnreachable: 'No pudo alcanzarse ese host sobre SSH. Verifique el host, puerto y red.',
-      sshErrAuth: 'Autenticación SSH fallida. Cargue su llave en el ssh-agent (ssh-add) o defina un IdentityFile en ~/.ssh/config — OpenAmer ejecuta ssh sin interacción.',
-      sshErrHostKey: 'La clave de host cambió desde la última conexión. Verifique que sea esperado, luego ejecute ssh-keygen -R <host> y reconecte.',
+      sshErrAuth:
+        'Autenticación SSH fallida. Cargue su llave en el ssh-agent (ssh-add) o defina un IdentityFile en ~/.ssh/config — OpenAmer ejecuta ssh sin interacción.',
+      sshErrHostKey:
+        'La clave de host cambió desde la última conexión. Verifique que sea esperado, luego ejecute ssh-keygen -R <host> y reconecte.',
       cloudOrgSelect: 'Ele',
       cloudOrgChange: 'Cambio de ἐργον',
       cloudLoadingAgents: 'Cargando sus agentes…',
       signOut: 'Desloguearse',
       authTitle: 'Autenticación',
-      authSignedInPassword: 'Esta pasarela usa un usuario y contraseña. Está autenticado; a sessión se recarga automaticamente.',
+      authSignedInPassword:
+        'Esta pasarela usa un usuario y contraseña. Está autenticado; a sessión se recarga automaticamente.',
       authSignedInOauth: 'Esta pasarela usa OAuth. Está autenticado; a sessión se recarga automaticamente.',
-      authNeedsPassword: 'Esta pasarela usa un usuario y contraseña. Autentíquese para autorizar esta aplicación de escritorio.',
+      authNeedsPassword:
+        'Esta pasarela usa un usuario y contraseña. Autentíquese para autorizar esta aplicación de escritorio.',
       tokenTitle: 'Token de sessión',
-      tokenDesc: 'O token de sessión do painel usado para o acesso REST e WebSocket. Deixe em branco para manter o token salvo.',
+      tokenDesc:
+        'O token de sessión do painel usado para o acesso REST e WebSocket. Deixe em branco para manter o token salvo.',
       savedToken: 'Salvo',
       pasteSessionToken: 'Pegar token de sessión',
       testRemote: 'Testar remoto',
@@ -483,21 +509,25 @@ export const gn = defineLocale({
       incompleteToken: 'Ingrese um URL remoto e token de sessão antes de mudar para remoto.',
       incompleteSignInTest: 'Ingrese um URL remoto e autentíquese antes de testar.',
       incompleteTokenTest: 'Ingrese um URL remoto e token de sessão antes de testar.',
-      profileConnection: profile => `Ko joaju ojeporu “${profile}” ha’éramo añoite mba’ete ojeporúva. Eiporavo Eiporu jeikeha ijypykuéva eipe’a hag̃ua iñemboheko tee.`,
+      profileConnection: profile =>
+        `Ko joaju ojeporu “${profile}” ha’éramo añoite mba’ete ojeporúva. Eiporavo Eiporu jeikeha ijypykuéva eipe’a hag̃ua iñemboheko tee.`,
       modeTitle: 'Joaju reko',
       localTitle: 'Jeikeha ko mohendahapegua',
-      localDesc: 'Emoñepyrũ peteĩ OpenAmer rembiguái ñemigua ne mohendahápe. Kóva ha’e pe ijypykuéva ha omba’apo ñanduti’ỹre.',
+      localDesc:
+        'Emoñepyrũ peteĩ OpenAmer rembiguái ñemigua ne mohendahápe. Kóva ha’e pe ijypykuéva ha omba’apo ñanduti’ỹre.',
       inheritTitle: 'Eiporu jeikeha ijypykuéva',
-      inheritDesc: "Eipe’a ko mba’ete ñemboheko tee ha eiporu joaju ijypykuéva.",
+      inheritDesc: 'Eipe’a ko mba’ete ñemboheko tee ha eiporu joaju ijypykuéva.',
       remoteTitle: 'Jeikeha mombyrygua',
-      remoteDesc: 'Embojoaju ko mba\'apo renda ape peteĩ OpenAmer sistema kupepegua mombyryguáre.',
-      remoteAuthHint: 'Jeikeha oñemohendáva ambue rendápe oiporu OAuth térã puruhára réra ha ñe\'ẽñemi; umi nde reñemohendáva ikatu oiporu tembiapo jehechaukaha.',
+      remoteDesc: "Embojoaju ko mba'apo renda ape peteĩ OpenAmer sistema kupepegua mombyryguáre.",
+      remoteAuthHint:
+        "Jeikeha oñemohendáva ambue rendápe oiporu OAuth térã puruhára réra ha ñe'ẽñemi; umi nde reñemohendáva ikatu oiporu tembiapo jehechaukaha.",
       cloudTitle: 'OpenAmer Arai',
-      cloudDesc: 'Eike peteĩ jey OpenAmer Araípe ha eiporavo umi pytyvõhára nde mba\'etépe oĩva apytégui — natekotevẽi emboja URL.',
+      cloudDesc:
+        "Eike peteĩ jey OpenAmer Araípe ha eiporavo umi pytyvõhára nde mba'etépe oĩva apytégui — natekotevẽi emboja URL.",
       cloudSignInTitle: 'OpenAmer Arai',
       cloudSignIn: 'Eike OpenAmer Araípe',
       cloudSignedIn: 'Reikéma OpenAmer Araípe',
-      cloudNeedsSignIn: 'Eike OpenAmer Araípe ehecha hag̃ua umi pytyvõhára nde mba\'etépe oĩva.',
+      cloudNeedsSignIn: "Eike OpenAmer Araípe ehecha hag̃ua umi pytyvõhára nde mba'etépe oĩva.",
       cloudSignedInDesc: 'Reikéma. Eiporavo peteĩ pytyvõhára iguýpe; ne tembiapo oñembopyahu ijehegui.',
       cloudAgentsTitle: 'Ne pytyvõharakuéra',
       cloudOrgPickerTitle: 'Eiporavo peteĩ atyguasu',
@@ -508,7 +538,7 @@ export const gn = defineLocale({
       authNeedsOauth: provider => `Ko gateway oipuru OAuth. Eñembo'y ${provider}-ndive ko app-pe g̃uarã.`,
       existingToken: value => `Token orekóva ${value}`,
       connectedTo: (baseUrl, version) => `Konektado ${baseUrl}-pe${version ? ` · OpenAmer ${version}` : ''}`,
-      sshReachable: (host, platform) => `Oikoteĩ: ${host} (${platform}) — OpenAmer ojehecha`,
+      sshReachable: (host, platform) => `Oikoteĩ: ${host} (${platform}) — OpenAmer ojehecha`
     },
     config: {
       none: 'Nada',
@@ -524,12 +554,13 @@ export const gn = defineLocale({
       imported: 'Configuración importada',
       invalidJson: 'Configuración JSON inválida',
       keepAwakeTitle: 'Mantener la computadora despierta',
-      keepAwakeDesc: 'Detener este equipo de dormir por mucho tiempo, o que las ejecuciones nocturnas continúen. La pantalla puede seguir encendida.',
+      keepAwakeDesc:
+        'Detener este equipo de dormir por mucho tiempo, o que las ejecuciones nocturnas continúen. La pantalla puede seguir encendida.'
     },
     keys: {
       loading: 'Cargando llaves API y credenciales...',
       failedLoad: 'Llaves API fallaron al cargar',
-      empty: 'Nada configurado nesta categoría todavía.',
+      empty: 'Nada configurado nesta categoría todavía.'
     },
     mcp: {
       loading: 'Cargando servidores MCP...',
@@ -590,11 +621,12 @@ export const gn = defineLocale({
       catalogInstallStarted: name => `Oñemoĩramo ${name}... oipytyvõ sesión pyahupe`,
       catalogInstallFailed: name => `Ndopenai oñemoĩ ${name}`,
       catalogEnvPrompt: name => `${name} oikotevẽ credencial.`,
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} oñemoñepyrũma`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} oñemoñepyrũma`,
       statusOff: 'Oñembogue',
       authenticatedMessage: (server, count) => `${server}: ${count} tembiporu`,
       enableTool: tool => `Kygua ${tool}`,
-      disableTool: tool => `Pe'a ${tool}`,
+      disableTool: tool => `Pe'a ${tool}`
     },
     model: {
       model: 'Modelo',
@@ -605,7 +637,8 @@ export const gn = defineLocale({
       defaultsFailed: 'Error al guardar los predios del modelo',
       auxiliaryTitle: 'Modelos auxiliares',
       resetAllToMain: 'Restablecer todo al modelo principal',
-      auxiliaryDesc: 'Tareas auxiliares usan el modelo principal por defecto. Asigne un modelo dedicado para sobrescribir.',
+      auxiliaryDesc:
+        'Tareas auxiliares usan el modelo principal por defecto. Asigne un modelo dedicado para sobrescribir.',
       setToMain: 'Establecer al modelo principal',
       change: 'Cambiar',
       autoUseMain: 'auto · usar modelo principal',
@@ -616,45 +649,46 @@ export const gn = defineLocale({
       tasks: {
         vision: {
           label: 'Visión',
-          hint: 'Análisis de imagen',
+          hint: 'Análisis de imagen'
         },
         web_extract: {
           label: 'Extracción web',
-          hint: 'Resumen de página',
+          hint: 'Resumen de página'
         },
         compression: {
           label: 'Compresión',
-          hint: 'Compactación de contexto',
+          hint: 'Compactación de contexto'
         },
         skills_hub: {
           label: 'Hub de habilidades',
-          hint: 'Búsqueda de habilidades',
+          hint: 'Búsqueda de habilidades'
         },
         approval: {
           label: 'Aprobación',
-          hint: 'Aprobar automáticamente inteligente',
+          hint: 'Aprobar automáticamente inteligente'
         },
         mcp: {
           hint: 'Ruteo de herramientas MCP',
-          label: 'MCP',
+          label: 'MCP'
         },
         title_generation: {
           label: 'Generación de títulos',
-          hint: 'Títulos de sesión',
+          hint: 'Títulos de sesión'
         },
         curator: {
           label: 'Curador',
-          hint: 'Revisión de uso de habilidades',
-        },
+          hint: 'Revisión de uso de habilidades'
+        }
       },
       loading: 'Cargando configuración del modelo...',
       appliesDesc: 'Aplica a nuevas sesiones. Cambie el modelo en el compositor.',
-      provider: 'Proveedor',
+      provider: 'Proveedor'
     },
     providers: {
       connectAccount: 'Conecte una cuenta',
       haveApiKey: '¿Tiene una clave de API en su lugar?',
-      intro: 'Inicie sesión con una suscripción — no hay clave de API que copiar. OpenAmer realiza el inicio de sesión en el navegador por usted, aquí mismo en la aplicación.',
+      intro:
+        'Inicie sesión con una suscripción — no hay clave de API que copiar. OpenAmer realiza el inicio de sesión en el navegador por usted, aquí mismo en la aplicación.',
       connected: 'Conectado',
       collapse: 'Colapsar',
       connectAnother: 'Conecte otro proveedor',
@@ -667,21 +701,24 @@ export const gn = defineLocale({
       noKeysMatch: 'Nenhum provedor corresponde à sua busca.',
       localEndpoint: {
         title: 'Local / endpoint personalizado',
-        description: 'Aponte o OpenAmer para qualquer endpoint compatível com OpenAI (Zyphra, vLLM, llama.cpp, Ollama, etc).',
+        description:
+          'Aponte o OpenAmer para qualquer endpoint compatível com OpenAI (Zyphra, vLLM, llama.cpp, Ollama, etc).'
       },
       loading: 'Carregando provedores...',
       removeConfirm: provider => `¿Sapy'ã ${provider}?`,
       removeExternalGeneric: provider => `${provider} oñeñangareko iCLI tee rupive — eipe'a upégui.`,
       removeKeyManaged: provider => `${provider} oñembohete peteĩ API ñe'ẽñemi rupive. Eipe'a API ñe'ẽñemi kuéragui.`,
-      removeTerminalConfirm: (provider, command) => `¿Konektado pe'a ${provider}? Ko'ãva oipytyvõ "${command}" terminal-pe credential-pe g̃uarã.`,
+      removeTerminalConfirm: (provider, command) =>
+        `¿Konektado pe'a ${provider}? Ko'ãva oipytyvõ "${command}" terminal-pe credential-pe g̃uarã.`,
       removeTerminalRunning: provider => `Oñembopy ${provider} disconnect terminal-pe…`,
       removedMessage: provider => `${provider} ojeipe'a.`,
-      failedRemove: provider => `Ndopenai ojepe'a ${provider}`,
+      failedRemove: provider => `Ndopenai ojepe'a ${provider}`
     },
     sessions: {
       autoArchiveFailed: 'No atualizou auto-arquivo',
       defaultDirTitle: 'Diretorio proyéctilo padrón',
-      defaultDirDesc: 'Nuevas sesións nesta carpeta a menos que elijas outra. Sen configurar usa o directorio principal.',
+      defaultDirDesc:
+        'Nuevas sesións nesta carpeta a menos que elijas outra. Sen configurar usa o directorio principal.',
       change: 'Cambiar',
       choose: 'Escolher',
       clear: 'Limpar',
@@ -699,14 +736,16 @@ export const gn = defineLocale({
       deletePermanently: 'Excluir permanentemente',
       restored: 'Restaurado',
       autoArchiveTitle: 'Arquivar automaticamente chats antigos',
-      autoArchiveDesc: 'Arquivar automaticamente os chats que você não tocou há um tempo. Os chats fixados nunca são arquivados e nada é excluído — os chats arquivados apenas se movem aqui.',
+      autoArchiveDesc:
+        'Arquivar automaticamente os chats que você não tocou há um tempo. Os chats fixados nunca são arquivados e nada é excluído — os chats arquivados apenas se movem aqui.',
       autoArchiveDaysLabel: 'Arquivar após',
       autoArchiveDaysUnit: 'dias de inatividade',
-      archivedIntro: 'Chat archived-va ndojehechái kováipe, hákatu oĩ opaite ñe\'ẽ. Ctrl/⌘-click peteĩ chat-pe archive-g̃uarã.',
+      archivedIntro:
+        "Chat archived-va ndojehechái kováipe, hákatu oĩ opaite ñe'ẽ. Ctrl/⌘-click peteĩ chat-pe archive-g̃uarã.",
       messages: count => `${count} ${count === 1 ? 'message' : 'messages'}`,
       deleteConfirm: title => `¿Sapy'ã permanently "${title}"? Ko'ãva ndaikatúi oñemoĩ pyahu.`,
-      defaultDirUpdated: 'Project directory default ojehepyme\'ẽ — eñepyrũ chat pyahu (Ctrl/⌘+N) oikove g̃uarã',
-      defaultsTo: label => `Default ${label}-pe.`,
+      defaultDirUpdated: "Project directory default ojehepyme'ẽ — eñepyrũ chat pyahu (Ctrl/⌘+N) oikove g̃uarã",
+      defaultsTo: label => `Default ${label}-pe.`
     },
     toolsets: {
       loadingConfig: 'Cargando configuración',
@@ -716,7 +755,8 @@ export const gn = defineLocale({
       notSet: 'Sen configurar',
       selectedTitle: 'Proveedor escollido',
       failedLoad: 'Configuración de ferramienta fallou ao cargar',
-      noProviderOptions: 'Esta ferramienta non ten opciónes de proveedores — activa e funciona co seu actual configuración.',
+      noProviderOptions:
+        'Esta ferramienta non ten opciónes de proveedores — activa e funciona co seu actual configuración.',
       noProviders: 'Agora non hai provedores dispoñíbeis para esta ferramienta.',
       ready: 'Listo',
       needsSignIn: 'Precisa inicio de sesión',
@@ -756,9 +796,10 @@ export const gn = defineLocale({
         unavailable: 'No disponible',
         inUse: 'En uso',
         selectedTitle: 'Backend seleccionado',
-        needsSetupHint: 'Puede seleccionar este backend ahora — las comandos fallarán hasta que la configuración esté completa.',
+        needsSetupHint:
+          'Puede seleccionar este backend ahora — las comandos fallarán hasta que la configuración esté completa.',
         selectedMessage: backend => `Terminal commands oñembopy ko'ág̃a ${backend}-pe. Oipytyvõ sesión pyahupe.`,
-        failedSelect: backend => `Ndopenai ojelecho ${backend}`,
+        failedSelect: backend => `Ndopenai ojelecho ${backend}`
       },
       savedMessage: key => `${key} oñembohekopyrũ.`,
       removedMessage: key => `${key} ojeipe'a.`,
@@ -769,7 +810,8 @@ export const gn = defineLocale({
       selectedMessage: provider => `${provider} oikóma ko'ág̃a.`,
       failedSelect: provider => `Ndopenai ojelecho ${provider}`,
       openamerAuthNeededMessage: provider => `${provider} oñeñongatu, hákatu ndoikomo'ãi OpenAmer Portal-pe eike peve.`,
-      postSetupHint: step => `Ko backend oiporũva peteĩ install (${step}). Omba'apo ko máquinape — ikatu ohe'ẽ peteĩ minutu`,
+      postSetupHint: step =>
+        `Ko backend oiporũva peteĩ install (${step}). Omba'apo ko máquinape — ikatu ohe'ẽ peteĩ minutu`,
       postSetupCompleteMessage: step => `${step} instalado.`,
       postSetupErrorMessage: step => `Ehecha ${step} log.`,
       postSetupFailed: step => `Ndopenai oñembopy ${step} setup`,
@@ -779,7 +821,7 @@ export const gn = defineLocale({
       failedSelectCapability: provider => `Ndopenai oñemoĩ ${provider}`,
       modelCount: count => `${count} modelo${count === 1 ? '' : 's'}`,
       modelSelectedMessage: model => `${model} se aplica a sesiones nuevas.`,
-      failedSelectModel: model => `Ndopenai ojelecho ${model}`,
+      failedSelectModel: model => `Ndopenai ojelecho ${model}`
     },
     closeSettings: 'Emboty ñemboheko',
     exportConfig: 'Emondo ñemboheko',
@@ -802,18 +844,18 @@ export const gn = defineLocale({
       archivedChats: 'Ñomongeta oñeñongatúva',
       about: 'Marandu',
       billing: 'Jepagakuéra',
-      notifications: 'Marandu\'i',
-      plugins: 'Ñemoĩvekuéra',
+      notifications: "Marandu'i",
+      plugins: 'Ñemoĩvekuéra'
     },
     sections: {
       model: 'Tembiecharã',
       chat: 'Ñomongeta',
       appearance: 'Hechapy',
-      workspace: 'Mba\'aporenda',
+      workspace: "Mba'aporenda",
       safety: 'Tekorosã',
-      memory: 'Mandu\'a ha Jeregua',
-      voice: 'Ñe\'ẽ',
-      advanced: 'Ñemboheko tenondegua',
+      memory: "Mandu'a ha Jeregua",
+      voice: "Ñe'ẽ",
+      advanced: 'Ñemboheko tenondegua'
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
@@ -824,26 +866,26 @@ export const gn = defineLocale({
       updates: 'Ñembohekopyahu',
       checkNow: 'Ehecha koʼág̃a',
       checking: 'Ojehechahína…',
-      seeWhatsNew: "Ehecha mbaʼépa ipyahu",
+      seeWhatsNew: 'Ehecha mbaʼépa ipyahu',
       updateNow: 'Embohekopyahu koʼág̃a',
       releaseNotes: 'Ñeguenohẽ rehegua ñehaipy',
-      onLatest: "Reiporu apopyre ipyahuvéva.",
+      onLatest: 'Reiporu apopyre ipyahuvéva.',
       installing: 'Oñemohenda hína peteĩ ñembopyahu.',
-      cantUpdate: "Ko apopyre ndaikatúi oñembopyahu tembiporu ryepýgui.",
-      cantReach: "Ndoroikekuaái ñembopyahu mohendahavusúpe.",
+      cantUpdate: 'Ko apopyre ndaikatúi oñembopyahu tembiporu ryepýgui.',
+      cantReach: 'Ndoroikekuaái ñembopyahu mohendahavusúpe.',
       tapCheck: 'Eikutu "Ehecha ko\'ág̃a" eheka hag̃ua ñembopyahu.',
       updateReady: count => `Oĩma peteĩ ñembopyahu pyahu (oguereko ${count} ñemoambue${count === 1 ? '' : 's'}).`,
       lastChecked: age => `Ojehecha ramovéva ${age}`,
-      justNowSuffix: ' · ko\'ág̃aite',
+      justNowSuffix: " · ko'ág̃aite",
       automaticUpdates: 'Ñembopyahu ijeheguíva',
       automaticUpdatesDesc: 'OpenAmer oheka ijehegui ñembopyahu tapykuépe ha nemomarandu oĩma vove peteĩ.',
       branchCommit: (branch, commit) => `Takã ${branch} · Ñemoañete ${commit}`,
-      never: 'araka\'eve',
+      never: "araka'eve",
       justNow: 'Ko’ag̃aite',
       minAgo: count => `Ojapo ${count} aravo’i`,
       hoursAgo: count => `Ojapo ${count} aravo`,
-      daysAgo: count => `Ojapo ${count} ára`,
-    },
+      daysAgo: count => `Ojapo ${count} ára`
+    }
   },
   skills: {
     toolsetsRefreshFailed: 'Herramientas non refrescarán',
@@ -861,7 +903,7 @@ export const gn = defineLocale({
     provenance: {
       agent: 'Aprendido',
       bundled: 'Integrado',
-      hub: 'Centro',
+      hub: 'Centro'
     },
     changesApplyNewSessions: 'Cambios se aplican a nuevas sesiones.',
     skillUpdated: 'Actualizado',
@@ -883,7 +925,8 @@ export const gn = defineLocale({
     noDescription: 'Sin descripción.',
     configured: 'Configurado',
     needsKeys: 'Necesita claves',
-    visionModelHint: 'La visión usa su configuración auxiliar del modelo. El modelo de imagen se selecciona allí, no aquí por proveedor.',
+    visionModelHint:
+      'La visión usa su configuración auxiliar del modelo. El modelo de imagen se selecciona allí, no aquí por proveedor.',
     visionModelLink: 'Elija el modelo de visión en Configuración → Modelos',
     skillsLoadFailed: 'Habilidades fallaron al cargarse',
     skillArchivedTitle: 'Habilidad archivada',
@@ -895,7 +938,8 @@ export const gn = defineLocale({
       connectingHubs: 'Conectando a los centros de habilidades...',
       connectedHubs: 'Centros conectados:',
       featured: 'Habilidades destacadas',
-      landingHint: 'Busque en el centro para explorar habilidades instalables desde el índice oficial, GitHub y las fuentes comunitarias.',
+      landingHint:
+        'Busque en el centro para explorar habilidades instalables desde el índice oficial, GitHub y las fuentes comunitarias.',
       noResults: 'No se encontraron habilidades coincidentes en el centro.',
       installed: 'Instaladas',
       install: 'Instalar',
@@ -913,7 +957,7 @@ export const gn = defineLocale({
       trust: {
         trusted: 'confiável',
         community: 'komunitario',
-        builtin: 'Hyepypegua',
+        builtin: 'Hyepypegua'
       },
       verdictSafe: 'Seguro',
       verdictCaution: 'Cuidado',
@@ -933,7 +977,7 @@ export const gn = defineLocale({
       timedOut: sources => `Oñembohasa ára: ${sources}`,
       findings: count => `${count} jeheka${count === 1 ? '' : 's'}`,
       installStarted: name => `Oñemohenda hína ${name}...`,
-      uninstallStarted: name => `Oñembogue hína ${name}...`,
+      uninstallStarted: name => `Oñembogue hína ${name}...`
     },
     tabMcp: 'MCP',
     toolsetsEnabled: (enabled, total) => `${enabled}/${total} tembiporu aty oikóva`,
@@ -951,7 +995,7 @@ export const gn = defineLocale({
     searchPlugins: 'Rekove plugins...',
     pluginsCount: n => `${n} extensiones`,
     pluginsEmptyTitle: 'Ndoreko plugins',
-    pluginsEmptyDesc: 'Install peteĩ Git repository-gui — agent plugins ndoikéi okygua\'ỹre.',
+    pluginsEmptyDesc: "Install peteĩ Git repository-gui — agent plugins ndoikéi okygua'ỹre.",
     pluginsNoMatch: 'Ndoreko plugin oñemoîva ko rekutúpe',
     pluginsLoadFailed: 'Ndohaihúi plugins',
     pluginsInstall: 'Instalar',
@@ -965,9 +1009,10 @@ export const gn = defineLocale({
     pluginsSearchFailed: 'GitHub rekutú ndoikoporãi',
     pluginsDiscoverAction: query => `Rekutú GitHub-pe "${query}"`,
     pluginsDiscoverResults: (n, query) => `Repositorios "${n}" etiquetados como openamer-plugin para "${query}"`,
-    pluginsDiscoverEmpty: query => `Nada oĩ GitHub-pe "${query}"-pe g̃uarã — ko rekutú oreko repositories openamer-plugin topic-gui, ha GitHub rekutú ndoikoporãi aníke oñemoĩ account. Install peteĩ owner/repo arriba`,
+    pluginsDiscoverEmpty: query =>
+      `Nada oĩ GitHub-pe "${query}"-pe g̃uarã — ko rekutú oreko repositories openamer-plugin topic-gui, ha GitHub rekutú ndoikoporãi aníke oñemoĩ account. Install peteĩ owner/repo arriba`,
     pluginsStatusInactive: 'ndoikói',
-    pluginsToggleFailed: 'Ndoikoporãi ñemoambue ko plugin estado',
+    pluginsToggleFailed: 'Ndoikoporãi ñemoambue ko plugin estado'
   },
   starmap: {
     title: 'Gráfica de Memoria',
@@ -983,7 +1028,8 @@ export const gn = defineLocale({
     emptyTitle: 'Aún no se aprendió nada',
     emptyDesc: 'A medida que OpenAmer construye habilidades y memorias para su trabajo, aparecen aquí.',
     share: 'Compartir mapa',
-    shareHint: 'Copie el código para compartir este mapa, o pegue uno para cargarlo. Solo incluye el diseño, no su texto de memoria ni de habilidades.',
+    shareHint:
+      'Copie el código para compartir este mapa, o pegue uno para cargarlo. Solo incluye el diseño, no su texto de memoria ni de habilidades.',
     shareTitle: 'Importar / exportar mapa',
     sharePlaceholder: 'Pegue un código de mapa…',
     copy: 'Copiar código de mapa',
@@ -994,22 +1040,22 @@ export const gn = defineLocale({
     importedBadge: 'mapa importado',
     resetToMine: 'Volver al meu mapa.',
     subtitle: (nodes, clusters) => `${nodes} katupyry ${clusters} atýpe`,
-    importSuccess: nodes => `Loaded peteĩ map ${nodes} ${nodes === 1 ? 'node' : 'nodes'} ndive.`,
+    importSuccess: nodes => `Loaded peteĩ map ${nodes} ${nodes === 1 ? 'node' : 'nodes'} ndive.`
   },
   commandCenter: {
     sectionEntries: {
       usage: {
         title: 'Panel de uso',
-        detail: 'Token, costo y actividad de habilidad',
+        detail: 'Token, costo y actividad de habilidad'
       },
       sessions: {
         title: 'Sesiones panel',
-        detail: 'Rekuaa, eñemoĩ ha remaneja sesión-kuéra',
+        detail: 'Rekuaa, eñemoĩ ha remaneja sesión-kuéra'
       },
       system: {
         title: 'Sistema panel',
-        detail: 'Gateway estado, logs, restart/update',
-      },
+        detail: 'Gateway estado, logs, restart/update'
+      }
     },
     providerNavigate: 'Navegar',
     providerSessions: 'Sesiones',
@@ -1061,7 +1107,7 @@ export const gn = defineLocale({
       copyLink: 'Copiar enlace',
       linkCopied: 'Link oñekopia',
       curator: 'Habilidad curador',
-      curatorDesc: 'Background review oñemoñepy\'apyva agent-created skills',
+      curatorDesc: "Background review oñemoñepy'apyva agent-created skills",
       curatorPaused: 'Pausado',
       curatorActive: 'Activo',
       curatorDisabled: 'Oñemboyke',
@@ -1071,7 +1117,7 @@ export const gn = defineLocale({
       resetConfirm: target => `Embopy'apy ${target}? Ko mba'e ndoikoporãi jey.`,
       resetDone: files => `Oñembopy'apy ${files}.`,
       actionStarted: name => `${name} oñepyrũ — ohechahína registro...`,
-      actionFailed: name => `${name} ndoñepyrũkuaái`,
+      actionFailed: name => `${name} ndoñepyrũkuaái`
     },
     actionStartedWaiting: 'Acción iniciada, esperando estado...',
     loadingStatus: 'Cargando estado...',
@@ -1120,16 +1166,16 @@ export const gn = defineLocale({
       generatedTag: 'Ojejapopyre',
       adoptFailed: 'Ndoikoporãi adoptávo ko pet',
       toggleFailed: 'Ndoikoporãi toggle-vo ko pet',
-      noneAvailable: 'Ndoreko pets available — eleẽ peteĩ install haguã.',
+      noneAvailable: 'Ndoreko pets available — eleẽ peteĩ install haguã.'
     },
     generatePet: {
       title: 'Generate pet',
       placeholder: 'Emoĩ peteĩ pet description generate haguã…',
-      promptHint: 'Ehai peteĩ mombe\'u, upéi eikutu Enter ejapo hag̃ua irundy techa.',
-      readyHint: 'Eikutu Enter ejapo hag̃ua irundy techa nde mombe\'u guive.',
+      promptHint: "Ehai peteĩ mombe'u, upéi eikutu Enter ejapo hag̃ua irundy techa.",
+      readyHint: "Eikutu Enter ejapo hag̃ua irundy techa nde mombe'u guive.",
       generate: 'Ejapo',
       generating: 'Ojejapóvo…',
-      retry: 'Eha\'ã jey',
+      retry: "Eha'ã jey",
       hatch: 'Eclosionar',
       spawning: 'Generando…',
       hatching: 'Eclosionando tu mascota…',
@@ -1144,12 +1190,13 @@ export const gn = defineLocale({
       slowProviderHint: 'Esto puede tardar varios minutos',
       remix: 'Emoambue',
       remixConfirmTitle: '¿Emoambuéta ko jehecha?',
-      remixConfirmBody: 'Kóva omoheñói peteĩ aty pyahu kuatia ñepyrũrã, kóva ojeporúvo ñepyrũrã ramo. Ikatu ohasa heta aravo\'i.',
-      genericError: 'Ojavy ñemoheñói — eñeha\'ã jey térã eiporavo peteĩ ñe\'ẽme\'ẽ.',
-      referenceImageTooLarge: 'Ta\'anga jehechauka ituichaiterei. Eiporu peteĩ 16 MB guýpe.',
-      referenceImageInvalid: 'Ndaikatúi ojelee ta\'anga jehechauka. Eñeha\'ã PNG, JPG, WebP térã GIF.',
+      remixConfirmBody:
+        "Kóva omoheñói peteĩ aty pyahu kuatia ñepyrũrã, kóva ojeporúvo ñepyrũrã ramo. Ikatu ohasa heta aravo'i.",
+      genericError: "Ojavy ñemoheñói — eñeha'ã jey térã eiporavo peteĩ ñe'ẽme'ẽ.",
+      referenceImageTooLarge: "Ta'anga jehechauka ituichaiterei. Eiporu peteĩ 16 MB guýpe.",
+      referenceImageInvalid: "Ndaikatúi ojelee ta'anga jehechauka. Eñeha'ã PNG, JPG, WebP térã GIF.",
       adopt: 'Eiporu',
-      startOver: 'Eñepyrũ jey',
+      startOver: 'Eñepyrũ jey'
     },
     installTheme: {
       title: 'Emoinge téma…',
@@ -1161,51 +1208,51 @@ export const gn = defineLocale({
       install: 'Emohenda',
       installing: 'Oñemoambue...',
       installed: 'Oñemoambue',
-      installs: count => `${count} instalación`,
+      installs: count => `${count} instalación`
     },
     settingsFields: 'Settings rekove',
     mcpServers: 'MCP servidoras',
-    archivedChats: 'Chat-kuéra oñemoñepy\'apyva',
+    archivedChats: "Chat-kuéra oñemoñepy'apyva",
     sections: {
       maintenance: 'Ñangareko',
       sessions: 'Sesión',
       system: 'Sistema',
-      usage: 'Tembiapo',
+      usage: 'Tembiapo'
     },
     sectionDescriptions: {
       maintenance: 'Diagnósticos, backup, curator ha memory dato-kuéra',
       sessions: 'Rekuaa ha remaneja sesión-kuéra',
       system: 'Estado, logs ha system action-kuéra',
-      usage: 'Token, costo ha skill activity ára ha ára',
+      usage: 'Token, costo ha skill activity ára ha ára'
     },
     nav: {
       newChat: {
         title: 'Sesión pyahu',
-        detail: 'Eñepyrũ sesión pyahu',
+        detail: 'Eñepyrũ sesión pyahu'
       },
       settings: {
         title: 'Configuración',
-        detail: 'Mbohapy OpenAmer desktop',
+        detail: 'Mbohapy OpenAmer desktop'
       },
       skills: {
         title: 'Capacidades',
-        detail: 'Skills, tools ha MCP servidoras',
+        detail: 'Skills, tools ha MCP servidoras'
       },
       messaging: {
         title: 'Mensajería',
-        detail: 'Emoambue Telegram, Slack, Discord ha ambue',
+        detail: 'Emoambue Telegram, Slack, Discord ha ambue'
       },
       artifacts: {
-        title: 'Mba\'e osẽva',
-        detail: 'Ereko\'ã outputs ojehecháva',
-      },
+        title: "Mba'e osẽva",
+        detail: "Ereko'ã outputs ojehecháva"
+      }
     },
     openamerActiveSessions: (version, count) => `OpenAmer ${version} · Sesiones active ${count}`,
     days: count => `${count} ára`,
     actualCost: cost => `ag̃agua ${cost}`,
     noUsage: period => `Ndorekoい tembiapo ${period} ára rupi.`,
     actions: count => `${count} tembiapo`,
-    logSearchPlaceholder: 'Filtra log lines...',
+    logSearchPlaceholder: 'Filtra log lines...'
   },
   messaging: {
     search: 'Buscar mensagens...',
@@ -1220,7 +1267,7 @@ export const gn = defineLocale({
       not_configured: 'Configuración precisio',
       pending_restart: 'Reinicio precisio',
       retrying: 'Reintentando',
-      startup_failed: 'Inicio falló',
+      startup_failed: 'Inicio falló'
     },
     disabled: 'Desabilitado',
     unsavedChanges: 'Cambios no guardados',
@@ -1235,124 +1282,124 @@ export const gn = defineLocale({
       TELEGRAM_BOT_TOKEN: {
         label: 'Token de bot',
         help: 'Crea un bot con @BotFather, luego pega el token que te da.',
-        placeholder: 'Pega el token de Telegram bot',
+        placeholder: 'Pega el token de Telegram bot'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'IDs permitidos de Telegram',
-        help: 'Recomendado. IDs numéricos separados por comas de @userinfobot. Sin esto, cualquiera puede DMear tu bot.',
+        help: 'Recomendado. IDs numéricos separados por comas de @userinfobot. Sin esto, cualquiera puede DMear tu bot.'
       },
       TELEGRAM_PROXY: {
         label: 'URL de proxy',
-        help: 'Solo necesario en redes donde está bloqueado Telegram.',
+        help: 'Solo necesario en redes donde está bloqueado Telegram.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Token de bot',
-        help: 'Crea una aplicación en el portal de desarrolladores de Discord, añade un bot, luego pega su token.',
+        help: 'Crea una aplicación en el portal de desarrolladores de Discord, añade un bot, luego pega su token.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'IDs permitidos de Discord',
-        help: 'Recomendado. IDs de usuarios de Discord separados por comas.',
+        help: 'Recomendado. IDs de usuarios de Discord separados por comas.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Estilo de resposta',
-        help: 'primeiro, todos ou desligado.',
+        help: 'primeiro, todos ou desligado.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Permitir todos os usuários Discord',
-        help: 'Apenas para desenvolvimento. Quando verdadeiro, qualquer pessoa pode enviar mensagens diretas ao bot sem lista de permissões.',
+        help: 'Apenas para desenvolvimento. Quando verdadeiro, qualquer pessoa pode enviar mensagens diretas ao bot sem lista de permissões.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'ID do canal principal',
-        help: 'Canal onde o bot envia mensagens proativas (saída do cron, lembretes).',
+        help: 'Canal onde o bot envia mensagens proativas (saída do cron, lembretes).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Nome do canal principal',
-        help: 'Nome exibido para o canal principal nos registros e status.',
+        help: 'Nome exibido para o canal principal nos registros e status.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Permitir todos os usuários iMessage',
-        help: 'Quando verdadeiro, pular a lista de permissões BlueBubbles.',
+        help: 'Quando verdadeiro, pular a lista de permissões BlueBubbles.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Permitir todos os usuários Mattermost',
+        label: 'Permitir todos os usuários Mattermost'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Canal principal',
+        label: 'Canal principal'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Permitir todos os usuários QQ',
+        label: 'Permitir todos os usuários QQ'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'Canal principal QQ',
-        help: 'Canal ou grupo padrão para entrega do cron.',
+        help: 'Canal ou grupo padrão para entrega do cron.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'Nome do canal principal QQ',
+        label: 'Nome do canal principal QQ'
       },
       SLACK_BOT_TOKEN: {
         label: 'Token do bot Slack',
         help: 'Use o token do bot obtido com OAuth & Permissões após instalar seu aplicativo Slack.',
-        placeholder: 'Colar token do bot Slack',
+        placeholder: 'Colar token do bot Slack'
       },
       SLACK_APP_TOKEN: {
         label: 'Token do aplicativo Slack',
         help: 'Eipuru token app-pe oikotevẽva Socket Mode-pe.',
-        placeholder: 'Emboja Slack app token',
+        placeholder: 'Emboja Slack app token'
       },
       SLACK_ALLOWED_USERS: {
         label: 'Slack poruhára ID oñemoneĩva',
-        help: 'Oñemomorã. Slack poruhára ID oñemboja\'óva komápe.',
+        help: "Oñemomorã. Slack poruhára ID oñemboja'óva komápe."
       },
       MATTERMOST_URL: {
         label: 'URL servidor',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Token bot',
+        label: 'Token bot'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'ID puruhára oñemoneĩva',
-        help: 'Oñemoañete. ID puruhára Mattermost oñembojáva komápe.',
+        help: 'Oñemoañete. ID puruhára Mattermost oñembojáva komápe.'
       },
       MATRIX_HOMESERVER: {
         label: 'URL homeserver',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Token jeike',
+        label: 'Token jeike'
       },
       MATRIX_USER_ID: {
         label: 'ID puruhára bot',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'ID puruhára Matrix oñemoneĩva',
-        help: 'Oñemoañete. ID puruhára oñembojáva komápe, formato @user:server-pe.',
+        help: 'Oñemoañete. ID puruhára oñembojáva komápe, formato @user:server-pe.'
       },
       SIGNAL_HTTP_URL: {
         label: 'URL joaju Signal',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'URL peteĩ joaju REST signal-cli oikóva.',
+        help: 'URL peteĩ joaju REST signal-cli oikóva.'
       },
       SIGNAL_ACCOUNT: {
         label: 'Pumbyry papapy',
-        help: 'Pe papapy ojehaíva nde signal-cli bridge-pe.',
+        help: 'Pe papapy ojehaíva nde signal-cli bridge-pe.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Signal poruhára oñemoneíva',
-        help: 'Ojehecharamóva. Signal ID oñemboja\'óva komápe.',
+        help: "Ojehecharamóva. Signal ID oñemboja'óva komápe."
       },
       WHATSAPP_ENABLED: {
         label: 'Emoneĩ WhatsApp bridge',
-        help: 'Pe toggle oĩva guýpe omohenda ijehegui. Ani repoko hese, ndereikuaáiramo reikotevẽha.',
+        help: 'Pe toggle oĩva guýpe omohenda ijehegui. Ani repoko hese, ndereikuaáiramo reikotevẽha.'
       },
       WHATSAPP_MODE: {
-        label: 'Bridge modo',
+        label: 'Bridge modo'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'WhatsApp poruhára oñemoneíva',
-        help: 'Ojehecharamóva. Pumbyry papapy térã WhatsApp ID oñemboja\'óva komápe.',
-      },
+        help: "Ojehecharamóva. Pumbyry papapy térã WhatsApp ID oñemboja'óva komápe."
+      }
     },
     unknown: 'Jasuka',
     hintPendingRestart: 'Restart-e gateway status bar-gui ko change-pe g̃uarã.',
@@ -1361,11 +1408,12 @@ export const gn = defineLocale({
     needsSetup: 'Oikotevê ñemohenda',
     gatewayStopped: 'Marandu jeikeha oñemboyke',
     getCredentials: 'Eguereko nde jeikeha marandu',
-    openSetupGuide: 'Eipe\'a kuatiañe\'ẽ jeheraguapy',
+    openSetupGuide: "Eipe'a kuatiañe'ẽ jeheraguapy",
     required: 'Tekotevẽva',
-    recommended: 'Oñemokyre\'ỹva',
+    recommended: "Oñemokyre'ỹva",
     advanced: count => `Oñemotenondeva (${count})`,
-    noTokenNeeded: 'Ko plataforma ndojeruréi peteĩ token ko\'ápe. Eiporu kuatiañe\'ẽ jeheraguapy oĩva yvate, ha upéi emombarete iguýpe.',
+    noTokenNeeded:
+      "Ko plataforma ndojeruréi peteĩ token ko'ápe. Eiporu kuatiañe'ẽ jeheraguapy oĩva yvate, ha upéi emombarete iguýpe.",
     enabled: 'Oñemombarete',
     clearField: key => `Embogue ${key}`,
     enableAria: name => `Emombarete ${name}`,
@@ -1378,8 +1426,7 @@ export const gn = defineLocale({
     failedUpdate: name => `Ndoikatúi oñembopyahu ${name}`,
     failedSave: name => `Ndoikatúi oñeñongatu ${name}`,
     failedClear: key => `Ndoikatúi oñemopotĩ ${key}`,
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   profiles: {
     renameMenu: 'Renombrar…',
@@ -1405,10 +1452,10 @@ export const gn = defineLocale({
     soulSaved: 'SOUL.md gardi',
     failedLoad: 'Profailas nahera',
     failedDelete: 'Profailas haha',
-    failedCopy: 'Comando setup ha\'a',
+    failedCopy: "Comando setup ha'a",
     failedLoadSoul: 'SOUL.md nahera',
     failedSaveSoul: 'SOUL.md gardi',
-    failedCreate: 'Profailas ha\'e',
+    failedCreate: "Profailas ha'e",
     failedRename: 'Profailas renomear',
     close: 'Cerrar perfiles',
     nameHint: 'Letras minúsculas, dígitos, guiones y guiones bajos. Debe empezar con letra o dígito.',
@@ -1457,7 +1504,7 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     created: 'Profile oikambúma',
     renamed: 'Profile oñemoambue',
     deleted: 'Profile oñembohasáma',
-    setupCopied: 'Setup command oñembohapýma',
+    setupCopied: 'Setup command oñembohapýma'
   },
   cron: {
     close: 'Cron haha',
@@ -1471,14 +1518,14 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       paused: 'pausado',
       disabled: 'desabilitado',
       error: 'erro',
-      completed: 'completado',
+      completed: 'completado'
     },
     deliveryLabels: {
       local: 'Este desktop',
       email: 'Correo',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'Diariamente',
@@ -1487,7 +1534,7 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       monthly: 'Mensualmente',
       hourly: 'Por hora',
       'every-15-minutes': 'Cada 15 minutos',
-      custom: 'Personalizado',
+      custom: 'Personalizado'
     },
     scheduleHints: {
       daily: 'Todos los días a las 9:00 AM',
@@ -1496,7 +1543,7 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       monthly: 'El primer día de cada mes a las 9:00 AM',
       hourly: 'Al inicio de cada hora',
       'every-15-minutes': 'Cada 15 minutos',
-      custom: 'Sintaxis de cron o lenguaje natural',
+      custom: 'Sintaxis de cron o lenguaje natural'
     },
     days: {
       '0': 'domingo',
@@ -1506,13 +1553,14 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       '4': 'Jueves',
       '5': 'Viernes',
       '6': 'Sábado',
-      '7': 'Domingo',
+      '7': 'Domingo'
     },
     failedSave: 'Falta surje crono job',
     editTitle: 'Modificar crono job',
     createTitle: 'Nuevo crono job',
     editDesc: 'Atualizar programación, prompt o destinatario. Cambios aplican en próximo run.',
-    createDesc: 'Programar prompt pa surjir automaticamente. Uso sintaxis crono o frase natural como "cada 15 minutos".',
+    createDesc:
+      'Programar prompt pa surjir automaticamente. Uso sintaxis crono o frase natural como "cada 15 minutos".',
     nameLabel: 'Nome',
     namePlaceholder: 'Resumo matinal',
     promptPlaceholder: 'Resumi meis threads desunreados de Slack y me envía os 5 primarios...',
@@ -1537,7 +1585,7 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     everyHourAt: minute => `Opa hora :${minute}-pe`,
     newCron: 'Cron pyahu',
     emptyDescNew: 'Emohenda prompt petẽi cron expression-pe. OpenAmer ombohasata ha emohenda results-pe reiporũva.',
-    emptyDescSearch: 'Ejerure ambue mba\'épe',
+    emptyDescSearch: "Ejerure ambue mba'épe",
     emptyTitleNew: 'Ndói kei job schedule-va',
     emptyTitleSearch: 'Ndói match-va',
     last: 'Kuarahy:',
@@ -1545,53 +1593,53 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     noRuns: 'Ndói run-va',
     manage: 'Maneja',
     showRuns: 'Ehecha run-kuéra',
-    hideRuns: 'Emohye\'ã run-kuéra',
-    runHistory: 'Oñe\'ẽ araka\'e',
+    hideRuns: "Emohye'ã run-kuéra",
+    runHistory: "Oñe'ẽ araka'e",
     actionsFor: title => `Tembiapo ${title}-pe g̃uarã`,
     actionsTitle: 'Cron job tembiapo',
     resume: 'Epytyvõ cron',
     pause: 'Epytyvõ cron',
     resumeTitle: 'Epytyvõ',
     pauseTitle: 'Mbyepoti',
-    triggerNow: 'Embohasa ko\'ág̃a',
+    triggerNow: "Embohasa ko'ág̃a",
     edit: 'Mbojapova cron',
     deleteTitle: '¿Emohasáta cron job?',
-    deleteDescPrefix: 'Ko\'ápe oñembohasáta ',
-    deleteDescSuffix: ' tapeteapy. Ohejáta pya\'eite ojejapo.',
-    deleting: 'Ojeipe\'ahína...',
+    deleteDescPrefix: "Ko'ápe oñembohasáta ",
+    deleteDescSuffix: " tapeteapy. Ohejáta pya'eite ojejapo.",
+    deleting: "Ojeipe'ahína...",
     resumed: 'Cron oñepyrũjeýma',
     paused: 'Cron oñemboyke',
     triggered: 'Cron ojejapo',
-    deleted: 'Cron ojeipe\'áma',
+    deleted: "Cron ojeipe'áma",
     created: 'Cron oñemoheñóima',
     updated: 'Cron oñembohekopyahúma',
     failedLoad: 'Ndoikói oñemyenyhẽ cron rembiapo',
     failedUpdate: 'Ndoikói oñembohekopyahu cron rembiapo',
     failedTrigger: 'Ndoikói ojejapo cron rembiapo',
-    failedDelete: 'Ndoikói ojeipe\'a cron rembiapo',
-    promptLabel: 'Ñe\'ẽme\'ẽ',
+    failedDelete: "Ndoikói ojeipe'a cron rembiapo",
+    promptLabel: "Ñe'ẽme'ẽ",
     scheduleRequired: 'Oñeikotevẽ aravo.',
-    scriptOnlyEditHint: 'Tembiapo script añónte (ndaipóri AI ñe\'ẽme\'ẽ). Tembiapo ID:',
+    scriptOnlyEditHint: "Tembiapo script añónte (ndaipóri AI ñe'ẽme'ẽ). Tembiapo ID:",
     saveChanges: 'Eñongatu ñemoambue',
     createAction: 'Ejapo cron',
     tabs: {
       jobs: 'Tembiapo',
-      blueprints: 'Plano',
+      blueprints: 'Plano'
     },
     blueprints: {
       tab: 'Plano',
       startFrom: 'Eñepyrũ guive',
       custom: 'Ndeipotáva',
       subtitle: 'Automatización ojejapopáma',
-      dialogDesc: 'Emyenyhẽ umi mba\'emi\'i ha emoĩ aravo.',
+      dialogDesc: "Emyenyhẽ umi mba'emi'i ha emoĩ aravo.",
       scheduleIt: 'Programá ey',
       scheduling: 'Programando...',
       scheduled: 'Plano programado',
       loading: 'Cargando planos...',
       failedLoad: 'No se pudieron cargar los planos',
       emptyTitle: 'No hay planos disponibles',
-      emptyDesc: 'No hay planos de automatización disponibles en este servidor.',
-    },
+      emptyDesc: 'No hay planos de automatización disponibles en este servidor.'
+    }
   },
   artifacts: {
     refreshing: 'Arra refreshena',
@@ -1620,12 +1668,12 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     goToPage: (itemLabel, page) => `Ir a ${itemLabel} la página ${page}`,
     colLocationDefault: 'Tenda',
     colSession: 'Ñembyaty',
-    kindImage: 'Ta\'anga',
+    kindImage: "Ta'anga",
     kindFile: 'Kuatia',
     kindLink: 'Joaju',
     chat: 'Ñemongeta',
     copyUrl: 'Embohasa URL',
-    copyPath: 'Embohasa tape',
+    copyPath: 'Embohasa tape'
   },
   sidebar: {
     groupAriaUngrouped: 'Añípare sesiones por espacio de trabajo',
@@ -1669,8 +1717,10 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       copyPath: 'Copiar ruta',
       removeFromSidebar: 'Ocultar en barra lateral',
       createFailed: 'No se pudo crear el proyecto',
-      staleBackend: 'Actualizar el backend de OpenAmer para crear proyectos — tu backend es más antiguo que esta aplicación de escritorio (Configuración → Actualizaciones → Backend).',
-      deleteConfirm: 'Esto elimina el proyecto guardado de OpenAmer. Archivos, repos de git y worktrees permanecen sin tocar.',
+      staleBackend:
+        'Actualizar el backend de OpenAmer para crear proyectos — tu backend es más antiguo que esta aplicación de escritorio (Configuración → Actualizaciones → Backend).',
+      deleteConfirm:
+        'Esto elimina el proyecto guardado de OpenAmer. Archivos, repos de git y worktrees permanecen sin tocar.',
       startWork: 'Nuevo worktree',
       newWorktreeTitle: 'Nuevo worktree',
       newWorktreeDesc: 'Nombre la rama para este worktree.',
@@ -1690,20 +1740,22 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       noBranches: 'No se encontraron ramas',
       removeWorktree: 'Eliminar worktree',
       removeWorktreeFailed: 'No se pudo eliminar worktree (Cambios no confirmados?)',
-      removeWorktreeConfirm: 'Eliminarlo de git (borra el directorio del worktree; la rama permanece), o simplemente ocultar la vía del lateral y dejar el worktree en el disco.',
-      removeWorktreeDirty: 'Este worktree tiene cambios no confirmados. Elimínalo forzadamente (descarta esos cambios), o simplemente oculta la vía y manténlo en el disco.',
+      removeWorktreeConfirm:
+        'Eliminarlo de git (borra el directorio del worktree; la rama permanece), o simplemente ocultar la vía del lateral y dejar el worktree en el disco.',
+      removeWorktreeDirty:
+        'Este worktree tiene cambios no confirmados. Elimínalo forzadamente (descarta esos cambios), o simplemente oculta la vía y manténlo en el disco.',
       forceRemove: 'Eliminar forzadamente',
       back: 'Todos los proyectos',
       branchOff: () => ({ after: '', before: 'branch off ' }),
       enter: label => `Eipe'a ${label}`,
       reorder: label => `Embojopyru jey ${label}`,
-      toggle: label => `Emoambue ${label} sesión`,
+      toggle: label => `Emoambue ${label} sesión`
     },
     nav: {
       messaging: 'Mensajería',
       artifacts: 'Artefactos',
       'new-session': 'Ñembyaty pyahu',
-      skills: 'Ikatúva',
+      skills: 'Ikatúva'
     },
     searchAria: 'Sesiones de busca',
     searchPlaceholder: 'Sesiones de busca…',
@@ -1725,28 +1777,28 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       archive: 'Eñongatu',
       newWindow: 'Ovetã pyahu',
       hideTabBar: 'Eñomi pestaña barra',
-      openInNewTab: 'Ire\'ẽ taquaty pyahu',
-      openInSplit: 'Ire\'ẽ taquaty joaju',
+      openInNewTab: "Ire'ẽ taquaty pyahu",
+      openInSplit: "Ire'ẽ taquaty joaju",
       copyIdFailed: 'Ndajukytýi session ID',
       actionsFor: title => `Tembiapo ${title} guarã`,
       sessionActions: 'Session tembiapo',
-      sessionRunning: 'Session oñembosako\'i',
+      sessionRunning: "Session oñembosako'i",
       needsInput: 'Oprecisa ne rembiapo',
       waitingForAnswer: 'Orepoty ne ñembohovái',
-      finishedUnread: 'Katu — nda\'ejúi',
-      backgroundRunning: 'Tembiapo oñembosako\'i yvoty',
+      finishedUnread: "Katu — nda'ejúi",
+      backgroundRunning: "Tembiapo oñembosako'i yvoty",
       handoffOrigin: platform => `Oñemoambue ${platform} guive`,
       ownedByProfile: profile => `Perfil: ${profile}`,
       renamed: 'Oñemoambue',
       renameFailed: 'Ndambueíi',
       renameTitle: 'Emoambue session',
-      renameDesc: 'Eme\'ẽ ko ñemongu\'e peve peteĩ téra. He\'i\'i ramo oñembyahýi.',
-      untitledPlaceholder: 'Session he\'ise\'i',
+      renameDesc: "Eme'ẽ ko ñemongu'e peve peteĩ téra. He'i'i ramo oñembyahýi.",
+      untitledPlaceholder: "Session he'ise'i",
       untitledChat: id => `Ñomongeta ${id}`,
-      ageNow: 'ko\'ágã',
+      ageNow: "ko'ágã",
       ageDay: 'á',
       ageHour: 'ar',
-      ageMin: 'min',
+      ageMin: 'min'
     },
     noMatch: query => `Ndaipóri ñembyaty ojojáva “${query}”.`,
     newSessionIn: label => `Sesión pyahu ${label}-pe`,
@@ -1757,8 +1809,8 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       yesterday: 'Kuehe',
       thisWeek: 'Ko semana',
       lastWeek: 'Semana okakuaa',
-      thisMonth: 'Ko jasy',
-    },
+      thisMonth: 'Ko jasy'
+    }
   },
   composer: {
     placeholderStarting: 'Iniciando OpenAmer...',
@@ -1798,7 +1850,7 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       '/resume': 'continuar una sesión previa',
       '/details': 'controlar el nivel de detalle del transcript',
       '/copy': 'copiar selección o último mensaje del asistente',
-      '/quit': 'salir de openamer',
+      '/quit': 'salir de openamer'
     },
     hotkeyDescs: {
       'composer.mention': 'referenciar archivos, carpetas, urls, git',
@@ -1808,50 +1860,50 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       'composer.sendQueued': 'envia pe turn oñemoirũva',
       'keybinds.openPanel': 'atuete keyboard shortcuts',
       'composer.cancel': 'perre popover · pytyvõ',
-      'composer.history': 'Mbojere ovetã\'i / tembiasakue',
+      'composer.history': "Mbojere ovetã'i / tembiasakue"
     },
-    queueStuckTitle: 'Porã oquejapegua oje\'ẽ',
-    queueStuckBody: 'Oquejapegua porã oje\'ẽ. Oje\'ẽ oquejapegua.',
-    previewUnavailable: 'Porã oje\'ẽ',
-    dictating: 'Oje\'ẽ',
-    preparingAudio: 'Oha\'e oje\'ẽ',
-    speakingResponse: 'Oha\'e oje\'ẽ',
-    readingAloud: 'Oha\'e oje\'ẽ',
-    themeSuggestions: 'Oha\'e oje\'ẽ oha\'e',
-    noMatchingThemes: 'Oha\'e oje\'ẽ oha\'e',
-    themeTryPre: 'Oje\'ẽ',
+    queueStuckTitle: "Porã oquejapegua oje'ẽ",
+    queueStuckBody: "Oquejapegua porã oje'ẽ. Oje'ẽ oquejapegua.",
+    previewUnavailable: "Porã oje'ẽ",
+    dictating: "Oje'ẽ",
+    preparingAudio: "Oha'e oje'ẽ",
+    speakingResponse: "Oha'e oje'ẽ",
+    readingAloud: "Oha'e oje'ẽ",
+    themeSuggestions: "Oha'e oje'ẽ oha'e",
+    noMatchingThemes: "Oha'e oje'ẽ oha'e",
+    themeTryPre: "Oje'ẽ",
     themeTryPost: '.',
-    attachLabel: 'Oje\'ẽ',
-    files: 'Oha\'e oje\'ẽ',
-    folder: 'Oha\'e oje\'ẽ',
-    images: 'Oha\'e oje\'ẽ',
-    pasteImage: 'Oje\'ẽ oha\'e',
-    url: 'Oha\'e oje\'ẽ',
-    promptSnippets: 'Oha\'e oje\'ẽ oha\'e',
-    tipPre: 'Oje\'ẽ oha\'e',
-    tipPost: 'Oha\'e oje\'ẽ oha\'e',
+    attachLabel: "Oje'ẽ",
+    files: "Oha'e oje'ẽ",
+    folder: "Oha'e oje'ẽ",
+    images: "Oha'e oje'ẽ",
+    pasteImage: "Oje'ẽ oha'e",
+    url: "Oha'e oje'ẽ",
+    promptSnippets: "Oha'e oje'ẽ oha'e",
+    tipPre: "Oje'ẽ oha'e",
+    tipPost: "Oha'e oje'ẽ oha'e",
     message: 'Marandu',
     wakingProfile: profile => `Oñemombarete ${profile}...`,
     newSessionPlaceholders: [
-      'Mba\'épa ñambogue?',
-      'Eme\'ẽ OpenAmer peteĩ tembiapo',
+      "Mba'épa ñambogue?",
+      "Eme'ẽ OpenAmer peteĩ tembiapo",
       "Mba'épa reipota?",
-      'Emyatyrõ mba\'épa reprecisa',
-      'Mba\'épa ñambohopy?',
+      "Emyatyrõ mba'épa reprecisa",
+      "Mba'épa ñambohopy?",
       'Epreguntáke',
-      'Eñepyrũ peteĩ meta',
+      'Eñepyrũ peteĩ meta'
     ],
     followUpPlaceholders: [
-      'Emoĩ peteĩ ñemongu\'e',
-      'Eme\'ẽ ambue tata',
+      "Emoĩ peteĩ ñemongu'e",
+      "Eme'ẽ ambue tata",
       'Ehechaukave',
       "Mba'épa oho?",
       'Eseguíke',
-      'Eme\'ẽve',
-      'Emoambue térã seguíke',
+      "Eme'ẽve",
+      'Emoambue térã seguíke'
     ],
     attachUrlTitle: 'Emoĩ peteĩ URL',
-    attachUrlDesc: 'OpenAmer ojekuaa pe página ha ome\'ẽ context ko turn-pe.',
+    attachUrlDesc: "OpenAmer ojekuaa pe página ha ome'ẽ context ko turn-pe.",
     urlPlaceholder: 'https://example.com/post',
     urlHintPre: 'Emoĩ pe URL pukuku, paje: ',
     attach: 'Emoĩ',
@@ -1871,27 +1923,27 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     previewLabel: label => `Jehecha mboyve ${label}`,
     couldNotPreview: label => `Ndajukytýi preview ${label}`,
     removeAttachment: label => `Saka ${label}`,
-    snippetsTitle: 'Ñe\'ẽme\'ẽ pehẽngue',
-    snippetsDesc: 'Eiporavo peteĩ ñe\'ẽme\'ẽ ñepyrũrã oñemoĩ hag̃ua jehaipyrépe.',
+    snippetsTitle: "Ñe'ẽme'ẽ pehẽngue",
+    snippetsDesc: "Eiporavo peteĩ ñe'ẽme'ẽ ñepyrũrã oñemoĩ hag̃ua jehaipyrépe.",
     dropFiles: 'Eity marandurenda embojuaju hag̃ua',
     dropSession: 'Eitypo embojoaju hag̃ua ko ñomongeta',
     snippets: {
       codeReview: {
         label: 'Kódigo jehechajey',
-        description: 'Ehechajey ko ñemoambue ko\'ág̃a rehegua: jepysokue, caso límite ojehejáva ha prueba oikymbyréva.',
-        text: 'Ehechajey ko mba\'e jejavy, jepysokue ha prueba oikymbyréva rehe.',
+        description: "Ehechajey ko ñemoambue ko'ág̃a rehegua: jepysokue, caso límite ojehejáva ha prueba oikymbyréva.",
+        text: "Ehechajey ko mba'e jejavy, jepysokue ha prueba oikymbyréva rehe."
       },
       implementationPlan: {
         label: 'Plan implementación',
-        description: 'Ehai peteĩ rape rejapo mboyve kódigo, upéicha ñemoambue oñemomba\'e peteĩ mba\'e ári.',
-        text: 'Ejapo peteĩ plan implementación mbykymi reñemoambue mboyve kódigo.',
+        description: "Ehai peteĩ rape rejapo mboyve kódigo, upéicha ñemoambue oñemomba'e peteĩ mba'e ári.",
+        text: 'Ejapo peteĩ plan implementación mbykymi reñemoambue mboyve kódigo.'
       },
       explainThis: {
-        label: 'Emohesakã ko mba\'e',
-        description: 'Emombe\'u mba\'éichapa oiko kódigo ojeiporavóva ha embojoaju umi kuatiañe\'ẽ tee ndive.',
-        text: 'Emohesakã mba\'éichapa oiko ko mba\'e ha ehechauka chéve umi kuatiañe\'ẽ tee.',
-      },
-    },
+        label: "Emohesakã ko mba'e",
+        description: "Emombe'u mba'éichapa oiko kódigo ojeiporavóva ha embojoaju umi kuatiañe'ẽ tee ndive.",
+        text: "Emohesakã mba'éichapa oiko ko mba'e ha ehechauka chéve umi kuatiañe'ẽ tee."
+      }
+    }
   },
   statusStack: {
     coding: {
@@ -1904,12 +1956,13 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       openPr: 'Abrir PR',
       ghMissing: 'Instalar la CLI de GitHub (gh) e iniciar sesión para abrir PRs',
       agentShip: 'Preguntar a OpenAmer para abrir PR',
-      agentShipPrompt: 'Revisar los cambios actuales, confirmarlos con un mensaje claro de estilo convencional, subir la rama y abrir una solicitud de Pull Request.',
+      agentShipPrompt:
+        'Revisar los cambios actuales, confirmarlos con un mensaje claro de estilo convencional, subir la rama y abrir una solicitud de Pull Request.',
       newBranch: 'Nueva rama',
       worktrees: 'Áreas de trabajo',
       title: 'Yvyra tembiapo',
       noBranch: 'Ramo ndaipóri',
-      detached: 'Ojeipe\'áva',
+      detached: "Ojeipe'áva",
       clean: 'Potĩ',
       changed: count => `${count} oñemoambue`,
       ahead: count => `${count} tenondépe`,
@@ -1919,33 +1972,33 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       openChanges: 'Embojuruja ñemoambue',
       openFile: 'Embojuruja kuatia',
       stage: 'Emoĩ',
-      unstage: 'Eipe\'a',
+      unstage: "Eipe'a",
       stageAll: 'Emoĩ opavave',
       viewAsTree: 'Ehecha yvyramáta ramo',
       viewAsList: 'Ehecha lista ramo',
       revert: 'Embojevy',
       revertAll: 'Embojevy opavave',
-      revertConfirm: '¿Reity ko kuatiañe\'ẽ moambue ha regueruje estado oñemoneĩmavape? Ndaikatúi ojejapo jey.',
-      revertAllConfirm: '¿Reity opa moambue ha regueruje umi kuatiañe\'ẽ estado oñemoneĩmavape? Ndaikatúi ojejapo jey.',
+      revertConfirm: "¿Reity ko kuatiañe'ẽ moambue ha regueruje estado oñemoneĩmavape? Ndaikatúi ojejapo jey.",
+      revertAllConfirm: "¿Reity opa moambue ha regueruje umi kuatiañe'ẽ estado oñemoneĩmavape? Ndaikatúi ojejapo jey.",
       staged: 'Oñembyaty',
       noChanges: 'Ndaipóri moambue',
-      notRepo: 'Nda\'éi peteĩ git ñongatuha',
-      noDiff: 'Ndaipóri mba\'e ojehechauka',
+      notRepo: "Nda'éi peteĩ git ñongatuha",
+      noDiff: "Ndaipóri mba'e ojehechauka",
       scopeUncommitted: 'Ndoñemoneĩi',
       scopeBranch: 'Ramo',
       commitPlaceholder: 'Marandu (⌘↵ oñemoneĩ hag̃ua)',
       branchOffFrom: base => `Ramo pyahu ${base}gui`,
       switchTo: branch => `Emoambue ${branch}pe`,
-      switchFailed: branch => `Ndaikatúi oñemoambue ${branch}pe`,
+      switchFailed: branch => `Ndaikatúi oñemoambue ${branch}pe`
     },
     agents: 'Agentekuéra',
     background: count => `${count} Tapiagua`,
     subagents: count => `${count} Subagente${count === 1 ? '' : 's'}`,
     todos: (done, total) => `Tembiapo ${done}/${total}`,
-    running: 'Oñemongu\'e',
+    running: "Oñemongu'e",
     stop: 'Joko',
     dismiss: 'Mboyke',
-    exit: code => `Sẽ ${code}`,
+    exit: code => `Sẽ ${code}`
   },
   updates: {
     stages: {
@@ -1960,19 +2013,23 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       done: 'Atualização concluída',
       manual: 'Atualize desde seu terminal',
       guiSkew: 'Atualize o aplicativo de desktop',
-      error: 'Atualização pausada',
+      error: 'Atualização pausada'
     },
-    maybeLater: 'Mba\'é retũ',
+    maybeLater: "Mba'é retũ",
     manualTitle: 'Actualizar desde su terminal',
-    manualBody: 'Instaló OpenAmer desde la línea de comandos, así las actualizaciones también se ejecutan allí. Pegue esto en su terminal:',
+    manualBody:
+      'Instaló OpenAmer desde la línea de comandos, así las actualizaciones también se ejecutan allí. Pegue esto en su terminal:',
     manualPickedUp: 'OpenAmer va a tomar la nueva versión la próxima vez que lo lance.',
     guiSkewTitle: 'Actualizar la aplicación de escritorio',
-    guiSkewBody: 'El backend fue actualizado, pero este paquete de aplicación de escritorio no cambió. Actualice o reinstale la aplicación de escritorio de OpenAmer (su AppImage / .deb / .rpm) para coincidir.',
+    guiSkewBody:
+      'El backend fue actualizado, pero este paquete de aplicación de escritorio no cambió. Actualice o reinstale la aplicación de escritorio de OpenAmer (su AppImage / .deb / .rpm) para coincidir.',
     copy: 'Copiar',
     copied: 'Copiado',
     done: 'Listo',
-    applyingBody: 'El actualizador de OpenAmer toma el control en su propia ventana y reabre OpenAmer automáticamente cuando ha terminado. Por favor, no reabra OpenAmer usted mismo mientras se actualiza.',
-    applyingBodyBackend: 'El backend remoto está aplicando la actualización y reiniciará. OpenAmer se reconecta automáticamente cuando vuelva.',
+    applyingBody:
+      'El actualizador de OpenAmer toma el control en su propia ventana y reabre OpenAmer automáticamente cuando ha terminado. Por favor, no reabra OpenAmer usted mismo mientras se actualiza.',
+    applyingBodyBackend:
+      'El backend remoto está aplicando la actualización y reiniciará. OpenAmer se reconecta automáticamente cuando vuelva.',
     applyingClose: 'Esta ventana se cerrará mientras se ejecuta la actualización, luego OpenAmer se abrirá solo.',
     errorTitle: 'La actualización no terminó',
     errorBody: 'No hay problema — nada se perdió. Puede intentar de nuevo ahora.',
@@ -1983,7 +2040,7 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       restarting: 'Backend reiniciando para cargar la actualización…',
       notAvailable: 'La actualización no está disponible para este backend.',
       failed: 'La actualización del backend falló.',
-      noReturn: 'Backend no llegó online. La actualización puede no haber completado — revise el host del backend.',
+      noReturn: 'Backend no llegó online. La actualización puede no haber completado — revise el host del backend.'
     },
     checking: 'Buscando atualizações…',
     checkFailedTitle: 'Não foi possível verificar atualizações',
@@ -1998,13 +2055,15 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     availableBody: 'Uma nova versão do OpenAmer está pronta para instalar.',
     availableTitleBackend: 'Atualização do backend disponível',
     availableBodyBackend: 'Uma versão mais recente do backend conectado do OpenAmer está pronta para instalar.',
-    availableBodyNoChangelog: 'Uma versão mais recente está pronta. As notas de lançamento não estão disponíveis para este tipo de instalação.',
+    availableBodyNoChangelog:
+      'Uma versão mais recente está pronta. As notas de lançamento não estão disponíveis para este tipo de instalação.',
     updateNow: 'Atualize agora',
     appErrors: {
-      updateLocked: 'Actualización cancelada: otra ventana de OpenAmer o una terminal con openamer mantiene esta instalación abierta. Cierre y reintente.',
-      updateFailed: 'La actualización no completó. No se preocupe — nada se perdió. Puede intentarlo ahora.',
+      updateLocked:
+        'Actualización cancelada: otra ventana de OpenAmer o una terminal con openamer mantiene esta instalación abierta. Cierre y reintente.',
+      updateFailed: 'La actualización no completó. No se preocupe — nada se perdió. Puede intentarlo ahora.'
     },
-    moreChanges: count => `+ ${count} moambueve ${count === 1 ? '' : 's'} oikehápe.`,
+    moreChanges: count => `+ ${count} moambueve ${count === 1 ? '' : 's'} oikehápe.`
   },
   install: {
     stageStates: {
@@ -2012,7 +2071,7 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       running: 'Instalando',
       succeeded: 'Hecho',
       skipped: 'Omitido',
-      failed: 'Fallido',
+      failed: 'Fallido'
     },
     oneTimeTitle: 'OpenAmer necesita una instalación única',
     installCommand: 'Comando de instalación',
@@ -2021,10 +2080,12 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     installTo: 'Instalará en',
     retryAfterRun: 'Lo he corrido — reintente',
     setupChoiceTitle: 'Configurar OpenAmer Desktop',
-    setupChoiceDesc: 'Conecte esta aplicación a una puerta de enlace OpenAmer que ya ejecuta, o instale OpenAmer localmente en este computador.',
+    setupChoiceDesc:
+      'Conecte esta aplicación a una puerta de enlace OpenAmer que ya ejecuta, o instale OpenAmer localmente en este computador.',
     connectExistingTitle: 'Conectar con OpenAmer existente',
     connectExistingShort: 'Conectar existente',
-    connectExistingDesc: 'Use un backend remoto con un token de sesión o inicio de sesión en el navegador. No se iniciará la instalación local.',
+    connectExistingDesc:
+      'Use un backend remoto con un token de sesión o inicio de sesión en el navegador. No se iniciará la instalación local.',
     installLocalTitle: 'Instalar OpenAmer localmente',
     incompleteTokenTest: 'Ingresar un token de sesión antes de probar esta pasarela.',
     testConnection: 'Probar conexión',
@@ -2033,8 +2094,10 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     failedTitle: 'Instalación falló',
     settingUpTitle: 'Configurando OpenAmer Agente',
     finishingTitle: 'Terminando',
-    failedDesc: 'Falló un paso de instalación. En Windows, puede pasar si otra instancia de OpenAmer CLI o escritorio está corriendo. Detenga las instancias de OpenAmer que estén corriendo, luego reintente. Revisa los detalles abajo o el registro del escritorio para la transcripción completa.',
-    activeDesc: 'Esta es una configuración única. El instalador de OpenAmer está descargando dependencias y configurando su máquina. Lanzamientos posteriores omitirán este paso.',
+    failedDesc:
+      'Falló un paso de instalación. En Windows, puede pasar si otra instancia de OpenAmer CLI o escritorio está corriendo. Detenga las instancias de OpenAmer que estén corriendo, luego reintente. Revisa los detalles abajo o el registro del escritorio para la transcripción completa.',
+    activeDesc:
+      'Esta es una configuración única. El instalador de OpenAmer está descargando dependencias y configurando su máquina. Lanzamientos posteriores omitirán este paso.',
     fetchingManifest: 'Descargando manifiesto del instalador...',
     hideOutput: 'Ocultar salida del instalador',
     showOutput: 'Mostrar salida del instalador',
@@ -2045,11 +2108,13 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     copiedOutput: 'Copiado!',
     copyOutput: 'Copiar salida',
     reloadRetry: 'Recargar y reintentar',
-    unsupportedDesc: platform => `Ñepyrũha peteĩha ñemohenda ijeheguíva ndojeguerekói gueteri ${platform}-pe. Eike Terminal-pe ha emongu’e pe tembiapoukapy oĩva ko’ápe, upéi emoñepyrũjey ko tembiporu’i. Ñepyrũ tenondegua rire, ndojapojeýmo’ãi ko mba’e.`,
+    unsupportedDesc: platform =>
+      `Ñepyrũha peteĩha ñemohenda ijeheguíva ndojeguerekói gueteri ${platform}-pe. Eike Terminal-pe ha emongu’e pe tembiapoukapy oĩva ko’ápe, upéi emoñepyrũjey ko tembiporu’i. Ñepyrũ tenondegua rire, ndojapojeýmo’ãi ko mba’e.`,
     installLocalDesc: 'Emboguejy OpenAmer, ejapo ipypegua Python, ha emongu’e backend ko mohendahápe.',
     localStartUnavailable: 'Ndaikatúi oñepyrũ ñemohenda tendaguápe. Emoñepyrũjey OpenAmer Desktop ha eha’ãjey.',
     remoteSetupTitle: 'Embojoaju OpenAmer oĩmavare',
-    remoteSetupDesc: 'Ehai ne gateway URL. OpenAmer Desktop ohechakuaáta oikotevẽpa peteĩ token térã eike hag̃ua kundahára rupive.',
+    remoteSetupDesc:
+      'Ehai ne gateway URL. OpenAmer Desktop ohechakuaáta oikotevẽpa peteĩ token térã eike hag̃ua kundahára rupive.',
     remoteUrlTitle: 'URL del gateway',
     remoteUrlDesc: 'Eipuru OpenAmer gateway URL iñepyrũha, emoĩhápe https:// mombyrygua ramo.',
     remoteUrlPlaceholder: 'https://gateway.example.com/openamer',
@@ -2058,62 +2123,62 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     identityProvider: 'ne reko tee me’ẽha',
     authTitle: 'Mbohechakuaa',
     authNeedsOauth: provider => `Eike ${provider} ndive eha'ã mboyve ko okẽ.`,
-    authSignedIn: 'Jeike kundahárape oñemohu\'ã.',
+    authSignedIn: "Jeike kundahárape oñemohu'ã.",
     connected: 'Ojoajúma',
     signIn: 'Eike',
     signInWith: provider => `Eike ${provider} ndive`,
     enterUrlFirst: 'Emoĩ peteĩ URL okẽ rehegua raẽ.',
-    signInIncomplete: 'Ventána jeikegua oñemboty mbohechakuaa oñemohu\'ã mboyve.',
+    signInIncomplete: "Ventána jeikegua oñemboty mbohechakuaa oñemohu'ã mboyve.",
     tokenTitle: 'Tóken sesión',
     tokenDesc: 'Emoĩ tóken sesión .env marandurenda okẽ mombyryguágui.',
     pasteSessionToken: 'Emoĩ tóken sesión',
-    incompleteSignInTest: 'Eike eha\'ã mboyve ko okẽ OAuth ojeruréva.',
+    incompleteSignInTest: "Eike eha'ã mboyve ko okẽ OAuth ojeruréva.",
     testSucceeded: (baseUrl, version) => `Conektado a ${baseUrl}${version ? ` (${version})` : ''}.`,
     progress: (completed, total) => `${completed} de ${total} pasos completados`,
     currentStage: stage => ` -- ahora: ${stage}`,
     error: 'Jejavy',
-    lines: count => `${count} línea${count === 1 ? '' : 's'}`,
+    lines: count => `${count} línea${count === 1 ? '' : 's'}`
   },
   onboarding: {
     headerTitle: 'Apeko porã oha ohetegua OpenAmer Agent',
-    headerDesc: 'Apeko porã oha ohetegua model provider para oha oha. Mokoko oje oje py\'á.',
-    preparingInstall: 'OpenAmer ohetegua. Oje py\'á oje oje oje py\'á.',
+    headerDesc: "Apeko porã oha ohetegua model provider para oha oha. Mokoko oje oje py'á.",
+    preparingInstall: "OpenAmer ohetegua. Oje py'á oje oje oje py'á.",
     starting: 'Ohetegua OpenAmer…',
-    lookingUpProviders: 'Opy\'a ohetegua…',
+    lookingUpProviders: "Opy'a ohetegua…",
     collapse: 'Apeko',
-    otherProviders: 'Ohetegua oje py\'á',
-    haveApiKey: 'Ohetegua API oje py\'á',
-    chooseLater: 'Ohetegua oje py\'á oje oje py\'á',
-    recommended: 'Opy\'á ohetegua',
+    otherProviders: "Ohetegua oje py'á",
+    haveApiKey: "Ohetegua API oje py'á",
+    chooseLater: "Ohetegua oje py'á oje oje py'á",
+    recommended: "Opy'á ohetegua",
     connected: 'Ohetegua',
-    featuredPitch: 'Ohetegua oje py\'á, 300+ ohetegua py\'á — ohetegua oje py\'á oje ohetegua OpenAmer',
-    fireworksPitch: 'Ohetegua model API — ohetegua py\'á ohetegua Fireworks',
-    openRouterPitch: 'Ohetegua oje py\'á, mokoko ohetegua oje py\'á — oje py\'á oje ohetegua',
+    featuredPitch: "Ohetegua oje py'á, 300+ ohetegua py'á — ohetegua oje py'á oje ohetegua OpenAmer",
+    fireworksPitch: "Ohetegua model API — ohetegua py'á ohetegua Fireworks",
+    openRouterPitch: "Ohetegua oje py'á, mokoko ohetegua oje py'á — oje py'á oje ohetegua",
     apiKeyOptions: {
       fireworks: {
         short: 'Ohetegua model API',
-        description: 'Ohetegua oje py\'á ohetegua py\'á ohetegua Fireworks AI.',
+        description: "Ohetegua oje py'á ohetegua py'á ohetegua Fireworks AI."
       },
       openrouter: {
-        short: 'Ohetegua oje py\'á, mokoko ohetegua oje py\'á',
-        description: 'Ohetegua mokoko ohetegua oje py\'á ohetegua oje py\'á. Oje py\'á oje ohetegua oje oje py\'á.',
+        short: "Ohetegua oje py'á, mokoko ohetegua oje py'á",
+        description: "Ohetegua mokoko ohetegua oje py'á ohetegua oje py'á. Oje py'á oje ohetegua oje oje py'á."
       },
       openai: {
-        short: 'Ohetegua GPT oje py\'á',
-        description: 'Ohetegua oje py\'á ohetegua OpenAI oje py\'á.',
+        short: "Ohetegua GPT oje py'á",
+        description: "Ohetegua oje py'á ohetegua OpenAI oje py'á."
       },
       gemini: {
         short: 'Modelos Gemini',
-        description: 'Acceso directo a modelos Gemini',
+        description: 'Acceso directo a modelos Gemini'
       },
       xai: {
         short: 'Modelos Grok',
-        description: 'Acceso directo a modelos Grok',
+        description: 'Acceso directo a modelos Grok'
       },
       local: {
         short: 'autoalojado',
-        description: 'Apunte OpenAmer a un endpoint OpenAI local o autoalojado (vLLM, llama.cpp, Ollama, etc)',
-      },
+        description: 'Apunte OpenAmer a un endpoint OpenAI local o autoalojado (vLLM, llama.cpp, Ollama, etc)'
+      }
     },
     backToSignIn: 'Volver al inicio de sesión',
     getKey: 'Obtener clave',
@@ -2126,7 +2191,7 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     flowSubtitles: {
       pkce: 'Abre navegador para iniciar sesión, luego aquí',
       device_code: 'Abre página de verificación en navegador — OpenAmer se conecta automáticamente',
-      external: 'Inicia sesión en terminal, luego regresa al chat',
+      external: 'Inicia sesión en terminal, luego regresa al chat'
     },
     signInFailed: 'Inicio de sesión fallido. Reinténtalo',
     pickDifferentProvider: 'Seleccionar proveedor diferente',
@@ -2139,14 +2204,16 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     openedBrowser: provider => `Abrimos ${provider} en tu navegador.`,
     copyAuthCode: 'Copiá el código de autorización y pegalo debajo.',
     pasteAuthCode: 'Emoĩ kodigo autorización',
-    reopenAuthPage: 'Ejepe\'a jey kuatiarogue autorización',
-    autoBrowser: provider => `Rombojuruja ${provider} nde kundahárape. Emoneĩ OpenAmer upépe ha reñeñapytĩta ijeheguiete — ndaipóri mba'e rekokuaa térã remoĩva.`,
-    reopenSignInPage: 'Ejepe\'a jey kuatiarogue jeike',
-    waitingAuthorize: 'Roha\'arõ remoneĩ hag̃ua...',
-    externalPending: provider => `${provider} oike CLI tee rupive. Emongu'e ko comando peteĩ terminal-pe, ha upéi eju jey ha eiporavo "Aikéma":`,
-    signedIn: "Aikéma",
+    reopenAuthPage: "Ejepe'a jey kuatiarogue autorización",
+    autoBrowser: provider =>
+      `Rombojuruja ${provider} nde kundahárape. Emoneĩ OpenAmer upépe ha reñeñapytĩta ijeheguiete — ndaipóri mba'e rekokuaa térã remoĩva.`,
+    reopenSignInPage: "Ejepe'a jey kuatiarogue jeike",
+    waitingAuthorize: "Roha'arõ remoneĩ hag̃ua...",
+    externalPending: provider =>
+      `${provider} oike CLI tee rupive. Emongu'e ko comando peteĩ terminal-pe, ha upéi eju jey ha eiporavo "Aikéma":`,
+    signedIn: 'Aikéma',
     deviceCodeOpened: provider => `Rombojuruja ${provider} nde kundahárape. Emoĩ ko kodigo upépe:`,
-    reopenVerification: 'Ejepe\'a jey kuatiarogue jehechajey',
+    reopenVerification: "Ejepe'a jey kuatiarogue jehechajey",
     copy: 'Embohasa',
     defaultModel: 'Modelo ypykue',
     freeTier: 'Nivel reí',
@@ -2155,7 +2222,7 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     price: (input, output) => `${input} ike / ${output} osẽ peteĩ Mtok-pe`,
     change: 'Moambue',
     startChatting: 'Ñepyrũ',
-    docs: provider => `${provider} documentos`,
+    docs: provider => `${provider} documentos`
   },
   shell: {
     statusbar: {
@@ -2169,13 +2236,13 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
           subagent_definitions: 'Definiciones de subagente',
           system_prompt: 'Prompt del sistema',
           tool_definitions: 'Definiciones de herramienta',
-          mcp: 'MCP',
+          mcp: 'MCP'
         },
         empty: 'Sin datos de contexto aún',
         loading: 'Cargando desglose…',
         title: 'Contexto de uso',
         percentFull: percent => `${percent}% Henyhẽ`,
-        tokenSummary: (used, max) => `${used} / ${max} Tóken`,
+        tokenSummary: (used, max) => `${used} / ${max} Tóken`
       },
       openContextUsage: 'Abrir desglose de contexto',
       session: 'Sesión',
@@ -2217,12 +2284,12 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       hideTerminal: 'Emoñe terminal',
       gateway: 'Okẽha',
       gatewayReady: 'iporã',
-      gatewayNeedsSetup: 'Oikotevẽ ñehesa\'yhy',
+      gatewayNeedsSetup: "Oikotevẽ ñehesa'yhy",
       gatewayChecking: 'ehechakue',
       gatewayConnecting: 'Ojejoajúvo',
-      gatewayOffline: 'Red\'ỹre',
+      gatewayOffline: "Red'ỹre",
       gatewayRestarting: 'Oñepyrũjey…',
-      gatewayTitle: 'OpenAmer ñeimo\'ã jeikeha rekotee',
+      gatewayTitle: "OpenAmer ñeimo'ã jeikeha rekotee",
       subagents: count => `${count} subagente${count === 1 ? '' : 's'}`,
       failed: count => `${count} ndoikói`,
       running: count => `${count} oiko hína`,
@@ -2231,7 +2298,7 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       yoloOn: 'YOLO on — autoaprobando comandos perigosos. Click para apagar. Shift+click lo alterna globalmente.',
       yoloOff: 'YOLO off — click para autoaprobar comandos perigosos. Shift+click lo alterna globalmente.',
       modelTitle: (provider, model) => `Modelo · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
     },
     windowControls: 'Controles de la ventana',
     paneControls: 'Controles del panel',
@@ -2241,15 +2308,15 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       noModels: 'No se encontraron modelos',
       editModels: 'Editar modelos…',
       refreshModels: 'Actualizar modelos',
-      fast: 'Rápido',
+      fast: 'Rápido'
     },
     modelOptions: {
       noOptions: 'Sin opciones para este modelo',
       options: 'Jeporavokuéra',
       thinking: 'Pensando',
       fast: 'Rápido',
-      effort: 'Ñeha\'ã',
-      minimal: 'Sa\'ivéva',
+      effort: "Ñeha'ã",
+      minimal: "Sa'ivéva",
       low: 'Bajo',
       medium: 'Medio',
       high: 'Alto',
@@ -2257,13 +2324,13 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       max: 'Tuichavéva',
       ultra: 'Tuichaitéva',
       updateFailed: 'Falló la actualización de la opción del modelo',
-      fastFailed: 'Falló la actualización del modo rápido',
+      fastFailed: 'Falló la actualización del modo rápido'
     },
     gatewayMenu: {
       gateway: 'Jeikeha',
       connected: 'Conectado',
       connecting: 'Conectando',
-      offline: 'Línea\'ỹre',
+      offline: "Línea'ỹre",
       inferenceReady: 'Inferencia lista',
       inferenceNotReady: 'Inferencia no lista',
       checkingInference: 'Verificando la inferencia',
@@ -2272,7 +2339,7 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       connection: label => `Conexión: ${label}`,
       recentActivity: 'Actividad reciente',
       viewAllLogs: 'Ver todos los registros →',
-      messagingPlatforms: 'Plataformas de mensajería',
+      messagingPlatforms: 'Plataformas de mensajería'
     },
     approvalMode: {
       title: 'Modo de aprobación',
@@ -2282,8 +2349,8 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       smart: 'Katupyry',
       smartDescription: 'Evaluar las acciones automáticamente y preguntar cuando sea necesario',
       off: 'Apagado',
-      offDescription: 'Ejecutar sin avisos de aprobación',
-    },
+      offDescription: 'Ejecutar sin avisos de aprobación'
+    }
   },
   rightSidebar: {
     aria: 'Barra lateral direita',
@@ -2319,7 +2386,7 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     terminal: 'Terináal',
     folderTip: cwd => `${cwd} — Eikutu emoambue hag̃ua ñongatuha`,
     couldNotPreview: path => `Ndaijúi ojehechávo ${path}`,
-    unreadableBody: error => `Ndaijúi oñemoĩva ko folder-pe (${error}).`,
+    unreadableBody: error => `Ndaijúi oñemoĩva ko folder-pe (${error}).`
   },
   titlebar: {
     showSidebar: 'Mostrar barra lateral',
@@ -2339,7 +2406,7 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     layoutEditorTitle: 'Editor de diseño: ⌘-clic restablece el diseño',
     minimize: 'Mbykymi',
     maximize: 'Haku',
-    closeWindow: 'Pe\'a',
+    closeWindow: "Pe'a"
   },
   notifications: {
     region: 'Notificacións',
@@ -2351,7 +2418,8 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     copyDetail: 'Copiar detalle',
     copyDetailFailed: 'Non se pudo copiar o detalle da notificación',
     backendOutOfDateTitle: 'Backend desactualizado',
-    backendOutOfDateMessage: 'O seu backend de OpenAmer é máis antigo ca esta build do Desktop e pode non funcionar correctamente. Actualice para axustalos.',
+    backendOutOfDateMessage:
+      'O seu backend de OpenAmer é máis antigo ca esta build do Desktop e pode non funcionar correctamente. Actualice para axustalos.',
     installMethodUnsupportedTitle: 'Método de instalación non soportado',
     updateOpenAmer: 'Actualizar OpenAmer',
     updateReadyTitle: 'Actualización lista',
@@ -2360,11 +2428,12 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       elevenLabsNeedsKey: 'O ElevenLabs STT precisa ELEVENLABS_API_KEY.',
       elevenLabsRejectedKey: 'ElevenLabs rechazó la clave API (401).',
       gatewayAuthFailed: 'La autenticación de la puerta de enlace falló; verifica tu API_SERVER_KEY.',
-      methodNotAllowed: 'El backend de escritorio rechazó la solicitud (405 Método No Permitido). Intenta reiniciar OpenAmer Desktop.',
+      methodNotAllowed:
+        'El backend de escritorio rechazó la solicitud (405 Método No Permitido). Intenta reiniciar OpenAmer Desktop.',
       microphonePermission: 'Se denegó el permiso del micrófono.',
       openaiRejectedApiKey: 'OpenAI rechazó la clave API.',
       openaiRejectedApiKeyWithStatus: status => `OpenAI rechazó la clave API (${status} invalid_api_key).`,
-      openaiTtsNeedsKey: 'OpenAI TTS requiere VOICE_TOOLS_OPENAI_KEY o OPENAI_API_KEY.',
+      openaiTtsNeedsKey: 'OpenAI TTS requiere VOICE_TOOLS_OPENAI_KEY o OPENAI_API_KEY.'
     },
     more: count => `${count} hetave ${count === 1 ? 'notification' : 'notifications'}`,
     updateReadyMessage: count => `Oĩ ${count} ñemoambue pyahu${count === 1 ? '' : 's'}.`,
@@ -2385,7 +2454,7 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       transcriptionFailed: 'La transcripción de voz falló',
       transcriptionUnavailable: 'La transcripción de voz aún no está disponible.',
       tryRecordingAgain: 'Intenta grabar de nuevo.',
-      unavailable: 'Voz no disponible',
+      unavailable: 'Voz no disponible'
     },
     native: {
       approvalTitle: 'Aprobación necesaria',
@@ -2398,8 +2467,8 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       turnErrorTitle: 'El turno falló',
       backgroundDoneTitle: 'Tarea de fondo finalizada',
       backgroundFailedTitle: 'Tarea de fondo fallida',
-      creditsTitle: 'Viru jepururã',
-    },
+      creditsTitle: 'Viru jepururã'
+    }
   },
   agents: {
     close: 'Cerrar agentes.',
@@ -2429,7 +2498,7 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     ageDays: days => `${days} ára oikóvo`,
     durationSeconds: seconds => `${seconds} segúndo`,
     durationMinutes: (minutes, seconds) => `${minutes} min ${seconds} seg`,
-    tokens: value => `${value} token`,
+    tokens: value => `${value} token`
   },
   webhooks: {
     copy: 'Copiar',
@@ -2439,16 +2508,17 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       email: 'Correo electrónico',
       github_comment: 'Comentario de GitHub',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     search: 'Eheka webhooks...',
     loading: 'Oñemyasãi webhooks...',
     loadFailed: 'Webhooks ndoñemyasãiri',
     subscriptions: (count: number) => `Jehaipyre (${count})`,
-    hint: 'Umi jehaipyre ñemoambue oñemyandyrã jey pya\'e oñepyrũvo pe recebidor. Umi jehaipyre oñemboykeva ndoguerohorýi umi evento oúva.',
+    hint: "Umi jehaipyre ñemoambue oñemyandyrã jey pya'e oñepyrũvo pe recebidor. Umi jehaipyre oñemboykeva ndoguerohorýi umi evento oúva.",
     empty: 'Webhook jehaipyre ndaipóri gueteri.',
     disabledTitle: 'Webhook recebidor oñemboyke',
-    disabledBody: 'Webhook ha\'e peteĩ plataforma gateway ojeíva. Emyandyrã ko\'ápe eguerohory hag̃ua umi evento HTTP oúva; umi chat kanál oikotevẽnte jave peteĩ jehaipyre ombohasa Telegram, Discord, Slack térã ambue kanálpe.',
+    disabledBody:
+      "Webhook ha'e peteĩ plataforma gateway ojeíva. Emyandyrã ko'ápe eguerohory hag̃ua umi evento HTTP oúva; umi chat kanál oikotevẽnte jave peteĩ jehaipyre ombohasa Telegram, Discord, Slack térã ambue kanálpe.",
     enable: 'Emyandyrã webhook',
     enabling: 'Oñemyandyrãvo...',
     enabled: (name: string) => `Oñemyandyrã: "${name}"`,
@@ -2459,19 +2529,19 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     deleting: 'Oñemboguehína...',
     deleted: 'Webhook oñembogue',
     deleteTitle: 'Embogue webhook',
-    deleteDescPrefix: 'Kóva oipe\'áta tapiaite ',
+    deleteDescPrefix: "Kóva oipe'áta tapiaite ",
     deleteDescSuffix: '. Ndaikatúi oñembojevy.',
     deleteFailed: (name: string) => `Ndoñemboguekuaái "${name}"`,
     toggleFailed: (name: string) => `Ndoñembohekopyahukuaái "${name}"`,
     newSubscription: 'Ñeñapytĩ pyahu',
     restarting: 'Gateway oñepyrũhína jey...',
-    restartNeeded: 'Webhook-kuéra oñemoneĩmba, ha katu gateway oñepyrũ jey va\'erã receptor ikatu hag̃ua oike línea-pe.',
+    restartNeeded: "Webhook-kuéra oñemoneĩmba, ha katu gateway oñepyrũ jey va'erã receptor ikatu hag̃ua oike línea-pe.",
     restartGateway: 'Emoñepyrũ jey gateway',
     restartingGateway: 'Oñepyrũhína jey...',
     restartFailed: (detail: string) => `Okẽ oñepyrũ jey ndoikói${detail}`,
     enabledRestarting: 'Webhooks oñemoneĩ; okẽ oñepyrũ jey hína...',
     all: '(opa)',
-    deliverOnly: 'eme\'ẽ añónte',
+    deliverOnly: "eme'ẽ añónte",
     createdTitle: 'Suscripción ojejapo',
     createdSecretHint: 'Ekopi ko ñemi ág̃a — ojehechauka peteĩ jey añónte.',
     webhookUrl: 'URL del Webhook',
@@ -2479,8 +2549,8 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     done: 'Ojejapo',
     fieldName: 'Téra',
     fieldNamePlaceholder: 'techapyrã: github-push',
-    fieldDescription: 'Ñemombe\'u',
-    fieldDescriptionPlaceholder: 'Mba\'épa rejapo webhook ko\'ápe (opcional)',
+    fieldDescription: "Ñemombe'u",
+    fieldDescriptionPlaceholder: "Mba'épa rejapo webhook ko'ápe (opcional)",
     fieldEvents: 'Areguáre',
     fieldEventsPlaceholder: 'comma-separated, reguáre opaite',
     fieldSkills: 'Katupyry',
@@ -2488,12 +2558,12 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     fieldDeliver: 'Emohenda',
     fieldDeliverOnly: 'Emohenda payload añónte',
     fieldPrompt: 'Marandu',
-    fieldPromptPlaceholder: 'Instrucción agente-pe arapáre webhook ko\'ápe (opcional)',
+    fieldPromptPlaceholder: "Instrucción agente-pe arapáre webhook ko'ápe (opcional)",
     nameRequired: 'Téra oñembyaty',
     create: 'Ikambú',
     creating: 'Oikambúma...',
     created: 'Oikambúma',
-    createFailed: (detail: string) => `Ndóiike ikambúvo: ${detail}`,
+    createFailed: (detail: string) => `Ndóiike ikambúvo: ${detail}`
   },
   preview: {
     tab: 'Pré-visualização',
@@ -2514,7 +2584,7 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     renderedPreview: 'JEHECHA',
     diff: 'DIFERENSA',
     unknownSize: 'Ndojeikuaái tuichakue',
-    binaryTitle: 'Kóva ha\'e peteĩ marandurenda binario',
+    binaryTitle: "Kóva ha'e peteĩ marandurenda binario",
     binaryBody: label => `Jahecha jave ${label} ikatu ohechauka jehaipyre ndojeikuaái.`,
     largeTitle: 'Ko marandurenda tuicha',
     largeBody: (label, size) => `${label} ha'e ${size}. OpenAmer ohechaukáta añónte peteĩha 512 KB.`,
@@ -2527,11 +2597,12 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     unsavedChanges: 'Ñemoambue noñeñongatúi',
     saveFailed: message => `Ndojeñongatúi: ${message}`,
     diskChangedTitle: 'Marandurenda ojeambue diskópe',
-    diskChangedBody: 'Ko marandurenda ojeambue reipe\'a guive. ¿Eñongatu hi\'ári ne versión-pe, térã eheja ne ñemoambue ha eike jey?',
-    overwrite: 'Eñongatu hi\'ári',
+    diskChangedBody:
+      "Ko marandurenda ojeambue reipe'a guive. ¿Eñongatu hi'ári ne versión-pe, térã eheja ne ñemoambue ha eike jey?",
+    overwrite: "Eñongatu hi'ári",
     discardReload: 'Eheja ha eike jey',
     console: {
-      deselect: 'Eipe\'a poravo jehaipy',
+      deselect: "Eipe'a poravo jehaipy",
       select: 'Eiporavo jehaipy',
       copyFailed: 'Ndikatúi ojecopia konsola osẽva',
       copyEntry: 'Emocopia ko jehaipy',
@@ -2542,48 +2613,50 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       selected: count => `${count} poravopyre`,
       sendToChat: 'Emondo ñomongetápe',
       copySelected: 'Embohasa poravopyre kuatia ñongatuhápe',
-      copyAll: 'Embohasa opa mba\'e kuatia ñongatuhápe',
+      copyAll: "Embohasa opa mba'e kuatia ñongatuhápe",
       copy: 'Embohasa',
       clear: 'Mopotĩ',
       empty: 'Ndaipóri gueteri marandu consola',
       promptHeader: 'Consola jehechauka:',
       sentTitle: 'Oñemondo ñomongetápe',
-      sentMessage: count => `Oñemoĩ ${count} registro jeike ${count === 1 ? 'y' : 'ies'} compositor-pe`,
+      sentMessage: count => `Oñemoĩ ${count} registro jeike ${count === 1 ? 'y' : 'ies'} compositor-pe`
     },
     web: {
       appFailedToBoot: 'App jehechauka ndoñepyrũi',
       serverNotFound: 'Servidor ndojejuhúi',
       failedToLoad: 'Jehechauka ndojehupytyrýi',
-      tryAgain: 'Eha\'ã jey',
+      tryAgain: "Eha'ã jey",
       restarting: 'OpenAmer oñepyrũjey hína...',
       askRestart: 'Ejerure OpenAmer-pe oñepyrũjey hag̃ua servidor',
       lookingRestart: taskId => `OpenAmer oheka hína peteĩ servidor jehechauka oñepyrũjey hag̃ua (${taskId})`,
       restartingTitle: 'Oñepyrũjey hína servidor jehechauka',
-      restartingMessage: 'OpenAmer omba\'apo hína tapykuepe. Ema\'ẽ consola jehechauka-pe oñemotenonde hag̃ua.',
+      restartingMessage: "OpenAmer omba'apo hína tapykuepe. Ema'ẽ consola jehechauka-pe oñemotenonde hag̃ua.",
       startRestartFailed: message => `Ndaikatúi oñepyrũ servidor ñepyrũjey: ${message}`,
       restartFailed: 'Servidor ñepyrũjey ndoikói',
       hideConsole: 'Erase konsola de mbeigy',
       showConsole: 'Ehecha konsola de mbeigy',
       hideDevTools: 'Erase DevTools de mbeigy',
-      openDevTools: 'Eipe\'a DevTools de mbeigy',
-      finishedRestarting: message => `OpenAmer he'i ojejapo oje restarta rejey server de mbeigy${message ? `: ${message}` : ''}`,
+      openDevTools: "Eipe'a DevTools de mbeigy",
+      finishedRestarting: message =>
+        `OpenAmer he'i ojejapo oje restarta rejey server de mbeigy${message ? `: ${message}` : ''}`,
       failedRestarting: message => `Oje restarta rejey server nojereve: ${message}`,
-      unknownError: 'Jaha añeteg̃u\'i',
+      unknownError: "Jaha añeteg̃u'i",
       restartedTitle: 'Server de mbeigy oje restarta',
       reloadingNow: 'Ambue oje recarga mbeigy.',
       restartFailedTitle: 'Oje restarta mbeigy nojereve',
       restartFailedMessage: 'OpenAmer noipota oje restarta rejey server.',
-      stillWorking: 'OpenAmer ambue oñe\'ẽ, pero noha\'e mba\'e oje restarta. Ko mba\'e server oiporúva oñe\'ẽ ñe\'ẽme.',
+      stillWorking: "OpenAmer ambue oñe'ẽ, pero noha'e mba'e oje restarta. Ko mba'e server oiporúva oñe'ẽ ñe'ẽme.",
       workspaceReloading: 'Teko gua changed, ojejokóva preview',
       fileChanged: url => `Archivo ojecambia, oñembohasa jey preview: ${url}`,
       filesChanged: (count, url) => `${count} marandurenda moambue, oñemyanyhẽjey jehechauka: ${url}`,
       watchFailed: message => `Ndaijúi ojehechávo ko preview archivo: ${message}`,
-      moduleMimeDescription: 'Módulo scripts ojeentega MIME type incorrecto. Ko\'ã mba\'e ohẽva ku\'ã ojeentega servidor archivo estático ojeporú app Vite/React, ojej̃ekúvo proyecto dev server.',
+      moduleMimeDescription:
+        "Módulo scripts ojeentega MIME type incorrecto. Ko'ã mba'e ohẽva ku'ã ojeentega servidor archivo estático ojeporú app Vite/React, ojej̃ekúvo proyecto dev server.",
       loadFailedConsole: (code, message) => `Ndaijúi oñembohasa ${code ? ` (${code})` : ''}: ${message}`,
       unreachableDescription: 'Ndaikatúi jeikéi kaa preview.',
       openTarget: url => `Uke ${url}`,
-      fallbackTitle: 'Jehechauka',
-    },
+      fallbackTitle: 'Jehechauka'
+    }
   },
   assistant: {
     tool: {
@@ -2598,137 +2671,137 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
         runningCode: 'Escribiendo script',
         read: 'Ojelee',
         reading: 'Ojeleévo',
-        opened: 'Ojepe\'a',
+        opened: "Ojepe'a"
       },
       prefixes: {
         browser: 'Navegador',
-        web: 'Ñandutí',
+        web: 'Ñandutí'
       },
       titles: {
         browser_click: {
           done: 'Hizo clic en elemento de página',
           pending: 'Haciendo clic en elemento de página',
-          pendingAction: 'Haciendo clic',
+          pendingAction: 'Haciendo clic'
         },
         browser_fill: {
           done: 'Rellenó campo de formulario',
           pending: 'Rellenando campo de formulario',
-          pendingAction: 'Rellenando',
+          pendingAction: 'Rellenando'
         },
         browser_navigate: {
           done: 'Apertura de página',
           pending: 'Aperturando página',
-          pendingAction: 'Aperturando',
+          pendingAction: 'Aperturando'
         },
         browser_snapshot: {
           done: 'Capturó instantánea de página',
           pending: 'Capturando instantánea de página',
-          pendingAction: 'Capturando',
+          pendingAction: 'Capturando'
         },
         browser_take_screenshot: {
           done: 'Capturó captura de pantalla',
           pending: 'Capturando captura de pantalla',
-          pendingAction: 'Capturando',
+          pendingAction: 'Capturando'
         },
         browser_type: {
           done: 'Tipó en página',
           pending: 'Tipando en página',
-          pendingAction: 'Tipando',
+          pendingAction: 'Tipando'
         },
         clarify: {
           done: 'Hizo una pregunta',
           pending: 'Haciendo una pregunta',
-          pendingAction: 'Haciendo',
+          pendingAction: 'Haciendo'
         },
         cronjob: {
           pending: 'Programando cron job',
           pendingAction: 'Programando',
-          done: 'Cron tembiapo',
+          done: 'Cron tembiapo'
         },
         edit_file: {
           done: 'Editó archivo',
           pending: 'Editando archivo',
-          pendingAction: 'Editando',
+          pendingAction: 'Editando'
         },
         execute_code: {
           done: 'Ejecutó código',
           pending: 'Escribiendo script',
-          pendingAction: 'Escribiendo script',
+          pendingAction: 'Escribiendo script'
         },
         image_generate: {
-          done: 'Ta\'anga ojejapóva',
-          pending: 'Ojejapo hína ta\'anga',
-          pendingAction: 'Ojejapo hína',
+          done: "Ta'anga ojejapóva",
+          pending: "Ojejapo hína ta'anga",
+          pendingAction: 'Ojejapo hína'
         },
         list_files: {
           done: 'Marandurenda ojehechaukáva',
           pending: 'Ojehechauka hína marandurenda',
-          pendingAction: 'Ojehechauka hína',
+          pendingAction: 'Ojehechauka hína'
         },
         patch: {
           done: 'Marandurenda oñemyatyrõva',
           pending: 'Oñemyatyrõ hína marandurenda',
-          pendingAction: 'Oñemyatyrõ hína',
+          pendingAction: 'Oñemyatyrõ hína'
         },
         read_file: {
           done: 'Marandurenda ojeleéva',
           pending: 'Ojelee hína marandurenda',
-          pendingAction: 'Ojelee hína',
+          pendingAction: 'Ojelee hína'
         },
         search_files: {
-          done: 'Ojeheka va\'ekue marandu\'aty',
-          pending: 'Ojeheka hína marandu\'aty',
-          pendingAction: 'Ojeheka hína',
+          done: "Ojeheka va'ekue marandu'aty",
+          pending: "Ojeheka hína marandu'aty",
+          pendingAction: 'Ojeheka hína'
         },
         session_search_recall: {
-          done: 'Ojeheka va\'ekue sesión rembiasakue',
+          done: "Ojeheka va'ekue sesión rembiasakue",
           pending: 'Ojeheka hína sesión rembiasakue',
-          pendingAction: 'Ojeheka hína',
+          pendingAction: 'Ojeheka hína'
         },
         terminal: {
-          done: 'Ojapo va\'ekue je\'epy',
-          pending: 'Ojapo hína je\'epy',
-          pendingAction: 'Ojapo hína',
+          done: "Ojapo va'ekue je'epy",
+          pending: "Ojapo hína je'epy",
+          pendingAction: 'Ojapo hína'
         },
         todo: {
-          done: 'Oñembohekopyahu va\'ekue tembiaporã',
+          done: "Oñembohekopyahu va'ekue tembiaporã",
           pending: 'Oñembohekopyahu hína tembiaporã',
-          pendingAction: 'Oñembohekopyahu hína',
+          pendingAction: 'Oñembohekopyahu hína'
         },
         vision_analyze: {
           done: 'Imaxe analizáva',
           pending: 'Analizando imaxe',
-          pendingAction: 'Analizando',
+          pendingAction: 'Analizando'
         },
         web_extract: {
           done: 'Webpaje rejeyó',
           pending: 'Rejeyando webpaje',
-          pendingAction: 'Rejeyando',
+          pendingAction: 'Rejeyando'
         },
         web_search: {
           done: 'Web buskó',
           pending: 'Buskando web',
-          pendingAction: 'Buskando',
+          pendingAction: 'Buskando'
         },
         write_file: {
-          done: 'Akore ñe\'ẽva',
-          pending: 'Akore ñe\'ẽndo',
-          pendingAction: 'Ñe\'ẽndo',
-        },
+          done: "Akore ñe'ẽva",
+          pending: "Akore ñe'ẽndo",
+          pendingAction: "Ñe'ẽndo"
+        }
       },
       code: 'Ayvu',
       copyCode: 'Embohasa ayvu',
-      renderingImage: 'Oñembosako\'i ta\'ãnga',
+      renderingImage: "Oñembosako'i ta'ãnga",
       copyOutput: 'Embohasa osẽva',
       copyCommand: 'Embohasa jerure',
-      copyContent: 'Embohasa mba\'epy',
+      copyContent: "Embohasa mba'epy",
       copyUrl: 'Embohasa URL',
       copyResults: 'Embohasa resultado',
       copyQuery: 'Embohasa porandu',
       copyFile: 'Kopia marandurenda',
       copyPath: 'Kopia tape',
       outputAlt: 'Tembiporu osẽva',
-      rawResponse: 'Ñe\'ẽmbou oñemba\'apó\'ỹva',
+      rawResponse: "Ñe'ẽmbou oñemba'apó'ỹva",
       copyActivity: 'Kopia tembiapo',
       recoveredOne: 'Oñemyatyrõ 1 jepyso ojejavy rire',
       recoveredMany: count => `Oñemyatyrõ ${count} jepyso ojejavy rire`,
@@ -2744,17 +2817,18 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Oñemýi ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Oñemýi ${action.toLowerCase()}`,
-      },
+        runningTool: action => `Oñemýi ${action.toLowerCase()}`
+      }
     },
     thread: {
       loadingSession: 'Ojejokóva sesión',
       showEarlier: 'Ehecha mensajes anteriores',
       loadingResponse: 'OpenAmer ojejokóva respuesta',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
-      thinking: 'Oñeñe\'ẽ',
+      thinking: "Oñeñe'ẽ",
       today: time => `Ko ára, ${time}`,
       yesterday: time => `Kuehe, ${time}`,
       copy: 'Emombojo',
@@ -2762,10 +2836,10 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       moreActions: 'Hetave jejapo',
       branchNewChat: 'Emoheñói rakã ñemongeta pyahúpe',
       dismissError: 'Embogue jejavy',
-      readAloudFailed: 'Ojejavy oñemoñe\'ẽvo',
-      preparingAudio: 'Oñembosako\'i hína audio...',
-      stopReading: 'Embogue ñemoñe\'ẽ',
-      readAloud: 'Emoñe\'ẽ pu\'aka',
+      readAloudFailed: "Ojejavy oñemoñe'ẽvo",
+      preparingAudio: "Oñembosako'i hína audio...",
+      stopReading: "Embogue ñemoñe'ẽ",
+      readAloud: "Emoñe'ẽ pu'aka",
       editMessage: 'Emoambue marandu',
       expandMessage: 'Embotuicha marandu',
       scrollToBottom: 'Embosyry guýpe',
@@ -2774,26 +2848,27 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       restoreCheckpoint: 'Embojevy tenda jesarekoha',
       restoreFromHere: 'Embojevy tenda jesarekoha — eñepyrũjey ko jerure guive',
       restoreTitle: 'Embojevy ko tenda jesarekohápe?',
-      restoreBody: 'Opa mba\'e ko jerure rire oñembogue ñemongeta gui, ha ko jerure oñepyrũjey ko\'águi.',
+      restoreBody: "Opa mba'e ko jerure rire oñembogue ñemongeta gui, ha ko jerure oñepyrũjey ko'águi.",
       restoreConfirm: 'Embojevy ha eñepyrũjey',
       restoreNext: 'Embojevy tenda jesarekoha tenondegua',
       goForward: 'Tereho tenondépe',
       sendEdited: 'Mondo marandu oñemyatyrõva',
-      attachingFile: 'Oñemoĩhína…',
+      attachingFile: 'Oñemoĩhína…'
     },
     approval: {
       gatewayDisconnected: 'OpenAmer jeikeha ndojoajúi',
       sendFailed: 'Ndaikatúi oñemondo ñemoneĩ mbohovái',
-      run: 'Mongu\'e',
-      command: 'Ñe\'ẽme\'ẽ',
+      run: "Mongu'e",
+      command: "Ñe'ẽme'ẽ",
       moreOptions: 'Hetave ñemoneĩ jeporavo',
       allowSession: 'Eheja ko sesión',
       alwaysAllowMenu: 'Eheja tapia…',
       jumpToApproval: 'Oñeikotevẽ ñemoneĩ',
       reject: 'Mboyke',
       alwaysTitle: '¿Emoneĩ meme ko komándo?',
-      alwaysDescription: pattern => `Ko omoĩ pe patrón “${pattern}” nde lista permanente de permisos-pe (~/.openamer/config.yaml). OpenAmer ndaiporandúi jey ko'ãichagua komándore — ko sesiónpe térã peteĩ sesión oútavape.`,
-      alwaysAllow: 'Emoneĩ meme',
+      alwaysDescription: pattern =>
+        `Ko omoĩ pe patrón “${pattern}” nde lista permanente de permisos-pe (~/.openamer/config.yaml). OpenAmer ndaiporandúi jey ko'ãichagua komándore — ko sesiónpe térã peteĩ sesión oútavape.`,
+      alwaysAllow: 'Emoneĩ meme'
     },
     clarify: {
       notReady: 'Jerure ñemyesakã ndoikói gueteri',
@@ -2807,11 +2882,12 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       continueLabel: 'Motenonde',
       lateAnswer: (question, choice) => `Re: "${question}" — che mbohovái: ${choice}`,
       lateAnswerTip: 'Ehai ko mbohovái peteĩ marandu oúvape',
-      lateAnswerHint: 'Ko jerure ndoha\'arõvéimai. Eiporavo peteĩ jeporavo ehai haguã peteĩ marandu oúvape.',
-    },
+      lateAnswerHint: "Ko jerure ndoha'arõvéimai. Eiporavo peteĩ jeporavo ehai haguã peteĩ marandu oúvape."
+    }
   },
   remoteDisplayBanner: {
-    message: reason => `Renderizado de software activo: se detectó pantalla remota (${reason}). La aceleración por GPU está desactivada para evitar parpadeos.`,
+    message: reason =>
+      `Renderizado de software activo: se detectó pantalla remota (${reason}). La aceleración por GPU está desactivada para evitar parpadeos.`
   },
   billingBlock: {
     titleOpenamer: 'Sin créditos de OpenAmer',
@@ -2819,16 +2895,16 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     fallbackMessage: 'Tu cuenta se ha quedado sin créditos. Añade créditos para continuar.',
     openBilling: 'Abrir facturación',
     addCredits: 'Añadir créditos',
-    dismiss: 'Descartar',
+    dismiss: 'Descartar'
   },
   language: {
-    label: 'Ñe\'ẽ',
-    description: 'Eiporavo mba\'erechaha ñe\'ẽ.',
-    saving: 'Oñongatu ñe\'ẽ…',
-    saveError: 'Ndaikatúi oñembopyahu ñe\'ẽ',
-    switchTo: 'Emoambue ñe\'ẽ',
-    searchPlaceholder: 'Eheka ñe\'ẽnguéra…',
-    noResults: 'Ndojejuhúi ñe\'ẽ',
+    label: "Ñe'ẽ",
+    description: "Eiporavo mba'erechaha ñe'ẽ.",
+    saving: "Oñongatu ñe'ẽ…",
+    saveError: "Ndaikatúi oñembopyahu ñe'ẽ",
+    switchTo: "Emoambue ñe'ẽ",
+    searchPlaceholder: "Eheka ñe'ẽnguéra…",
+    noResults: "Ndojejuhúi ñe'ẽ"
   },
   modelPicker: {
     title: 'Moambue modelo',
@@ -2844,24 +2920,25 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     free: 'Gratis',
     freeTier: 'Nivel gratuito',
     priceTitle: 'Precio de entrada / salida por millón de tokens',
-    wasPrice: 'era',
+    wasPrice: 'era'
   },
   modelVisibility: {
     title: 'Modelokuéra',
     search: 'Buscar modelos',
     noAuthenticatedProviders: 'No hay proveedores autenticados.',
-    addProvider: 'Agregar proveedor…',
+    addProvider: 'Agregar proveedor…'
   },
   zones: {
     showHeader: 'Ehechá header',
     hideHeader: 'Ehide header',
     minimize: 'Emini',
     restore: 'Ejere',
-    closeRunningTitle: '¿Emboty tab oñeñe\'ẽ?',
-    closeRunningBody: 'Ko chat añónte oñeñe\'ẽ (o oguereko nde reipotára). Emboty tab oescondé — sesión oguereko ojejajáva, ojeike ha ojeipe\'a ojeikei barra lateral.',
+    closeRunningTitle: "¿Emboty tab oñeñe'ẽ?",
+    closeRunningBody:
+      "Ko chat añónte oñeñe'ẽ (o oguereko nde reipotára). Emboty tab oescondé — sesión oguereko ojejajáva, ojeike ha ojeipe'a ojeikei barra lateral.",
     closeRunningConfirm: 'Emboty tab',
     closeOthers: 'Emboty ambue',
-    closeToRight: 'Emboty che ñe\'ẽme',
+    closeToRight: "Emboty che ñe'ẽme",
     closeAll: 'Emboty opa',
     newSessionTab: 'Tab sesión nuevo',
     split: dir => `Epyta ${dir}`,
@@ -2874,17 +2951,17 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     pluginDisabledBody: 'Ejere ha embohasa Settings → Plugins kóva ojejere pane.',
     missingPane: paneId => `ndaijúi pane: ${paneId}`,
     editTitle: 'Disposiciones',
-    editHint: 'Eiporavo disposición, o emyengy pane entre zonas. Eclick derecho zona kóva oñe\'ẽ.',
+    editHint: "Eiporavo disposición, o emyengy pane entre zonas. Eclick derecho zona kóva oñe'ẽ.",
     reset: 'Tornar',
     templates: 'Plantillas',
     custom: 'Eig̃uaháva',
     newGridLayout: 'Disposición rejilla nueva',
-    saveCurrentAs: 'Eñongatu ñe\'ẽme ko\'ág̃agua oñe\'ẽme plantilla',
-    nameLayoutPlaceholder: 'Eñe\'ẽme ko\'á…',
+    saveCurrentAs: "Eñongatu ñe'ẽme ko'ág̃agua oñe'ẽme plantilla",
+    nameLayoutPlaceholder: "Eñe'ẽme ko'á…",
     deletePreset: name => `Epyta ${name}`,
     zoneEditorTitle: 'Editor zona',
-    editorHintPre: 'Eclick oñe\'ẽ · ',
-    editorHintPost: ' ojejere línea · emyengy zonas oñemoĩve · emyengy borde común oñemoĩve ñe\'ẽme',
+    editorHintPre: "Eclick oñe'ẽ · ",
+    editorHintPost: " ojejere línea · emyengy zonas oñemoĩve · emyengy borde común oñemoĩve ñe'ẽme",
     templateColumns: 'Columnas',
     templateRows: 'Filas',
     templateGrid: 'Rejilla',
@@ -2894,36 +2971,38 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     customZoneName: count => `Personalizado ${count}-zona`,
     layoutNamePlaceholder: fallback => `Layout téra (${fallback})`,
     saveApply: 'Eñongatu & ohohó',
-    notExpressible: 'ko ñe\'ẽme añónte oñemoĩve (pinwheel) — ndaikatúi ojeñe\'ẽ ñe\'ẽme anidada',
-    zoneCount: count => `${count} zona`,
+    notExpressible: "ko ñe'ẽme añónte oñemoĩve (pinwheel) — ndaikatúi ojeñe'ẽ ñe'ẽme anidada",
+    zoneCount: count => `${count} zona`
   },
   prompts: {
     gatewayDisconnected: 'OpenAmer jeikeha ndojoajúi',
-    sudoSendFailed: 'Ndaikatúi amondo sudo ñe\'ẽñemi',
-    secretSendFailed: 'Ndaikatúi amondo mba\'eñemi',
-    sudoTitle: 'Sãmbyhyhára ñe\'ẽñemi',
-    sudoDesc: 'OpenAmer oikotevẽ nde sudo ñe\'ẽñemi rehe oiporu hag̃ua peteĩ komando privilegiado. Oñemondo añónte nde agente local-pe.',
-    sudoPlaceholder: 'sudo ñe\'ẽñemi',
-    secretTitle: 'Oikotevẽ mba\'eñemi',
+    sudoSendFailed: "Ndaikatúi amondo sudo ñe'ẽñemi",
+    secretSendFailed: "Ndaikatúi amondo mba'eñemi",
+    sudoTitle: "Sãmbyhyhára ñe'ẽñemi",
+    sudoDesc:
+      "OpenAmer oikotevẽ nde sudo ñe'ẽñemi rehe oiporu hag̃ua peteĩ komando privilegiado. Oñemondo añónte nde agente local-pe.",
+    sudoPlaceholder: "sudo ñe'ẽñemi",
+    secretTitle: "Oikotevẽ mba'eñemi",
     secretDesc: 'OpenAmer oikotevẽ peteĩ credencial oñemotenonde hag̃ua.',
-    secretPlaceholder: 'mba\'eñemi valor',
+    secretPlaceholder: "mba'eñemi valor"
   },
   desktop: {
-    audioReadFailed: 'Ndaikatúi amoñe\'ẽ audio oñeñongatúva',
+    audioReadFailed: "Ndaikatúi amoñe'ẽ audio oñeñongatúva",
     sessionUnavailable: 'Sesión ndoikói',
     createSessionFailed: 'Ndaikatúi ajapo peteĩ sesión pyahu',
     promptFailed: 'Ndoikói pe jerure',
-    providerCredentialRequired: 'Emoĩ peteĩ mba\'ekuaarã me\'ẽha rehegua emondo mboyve nde ñe\'ẽme\'ẽ peteĩha.',
+    providerCredentialRequired: "Emoĩ peteĩ mba'ekuaarã me'ẽha rehegua emondo mboyve nde ñe'ẽme'ẽ peteĩha.",
     emptySlashCommand: 'comando slash nandi',
     desktopCommands: 'Comandos mesa arigua',
     skillCommandsAvailable: count => `${count} comandos katupyry oĩ.`,
     warningLine: message => `Kyhyjerã: ${message}`,
-    yoloArmed: 'YOLO oñembosako\'i ko ñemongetápe',
+    yoloArmed: "YOLO oñembosako'i ko ñemongetápe",
     yoloOff: 'YOLO oñembotymby',
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} ko tembiapope`,
     yoloTitle: 'YOLO',
     yoloToggleFailed: 'Ndoikatúi oñembohasa YOLO',
-    profileStatus: current => `Perfil: ${current}. Eipuru /profile <téra> térã pe jeporavo "Sesión pyahu" eñepyrũ hag̃ua ñemongeta ambue perfilpe.`,
+    profileStatus: current =>
+      `Perfil: ${current}. Eipuru /profile <téra> térã pe jeporavo "Sesión pyahu" eñepyrũ hag̃ua ñemongeta ambue perfilpe.`,
     unknownProfile: 'Perfil desconocido',
     noProfileNamed: (target, available) => `No hay perfil llamado "${target}". Disponibles: ${available}`,
     newChatsProfile: name => `Los chats nuevos usarán el perfil ${name}.`,
@@ -2933,8 +3012,9 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     regenerateFailed: 'No se pudo regenerar',
     editFailed: 'No se pudo editar',
     resumeFailed: 'No se pudo reanudar',
-    resumeStrandedTitle: "No se pudo cargar esta sesión",
-    resumeStrandedBody: 'Falló la conexión con esta sesión y los reintentos automáticos se agotaron. Verificá que la puerta de enlace esté en ejecución y volvé a intentarlo.',
+    resumeStrandedTitle: 'No se pudo cargar esta sesión',
+    resumeStrandedBody:
+      'Falló la conexión con esta sesión y los reintentos automáticos se agotaron. Verificá que la puerta de enlace esté en ejecución y volvé a intentarlo.',
     resumeRetry: 'Reintentar',
     nothingToBranch: 'Nada que ramificar',
     branchNeedsChat: 'Iniciá o reanudá un chat antes de ramificar.',
@@ -2948,7 +3028,8 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     archiveFailed: 'No se pudo archivar',
     cwdChangeFailed: 'No se pudo cambiar el directorio de trabajo',
     cwdStagedTitle: 'Directorio de trabajo preparado',
-    cwdStagedMessage: 'Reiniciá el backend de escritorio para aplicar los cambios de directorio de trabajo a esta sesión activa.',
+    cwdStagedMessage:
+      'Reiniciá el backend de escritorio para aplicar los cambios de directorio de trabajo a esta sesión activa.',
     modelSwitchFailed: 'No se pudo cambiar el modelo',
     sessionExported: 'Sesión exportada',
     sessionExportFailed: 'No se pudo exportar la sesión',
@@ -2974,32 +3055,32 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       success: platform => `Transferido a ${platform}. Reanudá aquí cuando quieras.`,
       systemNote: platform => `↻ Transferido a ${platform} — reanudá aquí cuando quieras.`,
       failed: error => `Falló la transferencia: ${error}`,
-      timedOut: 'Se agotó el tiempo de espera de la puerta de enlace. ¿Está en ejecución `openamer gateway`?',
-    },
+      timedOut: 'Se agotó el tiempo de espera de la puerta de enlace. ¿Está en ejecución `openamer gateway`?'
+    }
   },
   errors: {
     genericFailure: 'Algo salió mal',
     boundaryTitle: 'Algo se rompió en la interfaz',
     boundaryDesc: 'La vista encontró un error inesperado. Tus chats y ajustes están a salvo.',
     reloadWindow: 'Recargar ventana',
-    openLogs: 'Abrir registros',
+    openLogs: 'Abrir registros'
   },
   ui: {
     search: {
-      clear: 'Eipe\'a ñehesa\'ỹijo',
+      clear: "Eipe'a ñehesa'ỹijo"
     },
     pagination: {
       label: 'paginación',
       previous: 'Anterior',
       previousAria: 'Eho kóga anterior-pe',
       next: 'Sigiente',
-      nextAria: 'Eho kóga sigiente-pe',
+      nextAria: 'Eho kóga sigiente-pe'
     },
     sidebar: {
       title: 'Barra lateral',
       description: 'Ohecha barra lateral móvil.',
-      toggle: 'Eñemoambue barra lateral',
-    },
+      toggle: 'Eñemoambue barra lateral'
+    }
   },
   menu: {
     file: 'Kuatia',
@@ -3012,18 +3093,18 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     fileBrowser: 'Kuatia rekove',
     layoutEditor: 'Ñemohenda mohendahára',
     skills: 'Kuaapy',
-    cron: 'Tembiapo mapu\'ã',
+    cron: "Tembiapo mapu'ã",
     profiles: 'Perfil',
     agents: 'Tembiguái',
-    artifacts: 'Mba\'ejapopyre',
+    artifacts: "Mba'ejapopyre",
     keybinds: 'Teclado atajo',
     about: 'OpenAmer rehegua',
     search: 'Eheka',
-    language: 'Ñe\'ẽ',
+    language: "Ñe'ẽ",
     theme: 'Tema',
     themeLight: 'Hasy',
     themeDark: 'Poty',
-    themeSystem: 'Sistema',
+    themeSystem: 'Sistema'
   },
   intro: {
     personas: {
@@ -3033,95 +3114,89 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
           '¿Qué vamos a construir hoy?',
           'Empezá donde quieras.',
           'Tu espacio de trabajo, a un prompt de distancia.',
-          'Listo cuando vos lo estés.',
+          'Listo cuando vos lo estés.'
         ],
         bodies: [
           'Eporandu, emboja peteĩ jejavy, térã ehechauka chéve peteĩ repo. Ikatu aiporu código, amboguata tembiporu, ha aipytyvõ ndéve emosẽ hag̃ua.',
-          'Emombe\'u tembiapo nde ñe\'ẽme. Aiporavo tembiporu oikóva, amohesakã che apañuãi, ha aporandu ndéve mboyve jajapo mba\'e iñarakuáva.',
-          'Emoĩ peteĩ tape marandurenda, peteĩ traceback, térã peteĩ idea ojejapóva. Ahechakuaa, ahechauka mba\'e oúva, ha ambyaty mba\'e ikatu hag̃ua ojejapo jey.',
-          'Eheka repo-pe, emoambue marandurenda, emoguata prueba, eipe\'a PR. Ehechauka chéve mba\'épa pe objetivo ha ajapo umi mba\'e mecánica.',
-          'Ehai peteĩ tembiapo, porandu, térã snippet. Aimandu pe sesión, ahechauka che ñe\'ẽnguéra, ha aheja aporandu ndéve ndaikuaáiramo.',
-        ],
+          "Emombe'u tembiapo nde ñe'ẽme. Aiporavo tembiporu oikóva, amohesakã che apañuãi, ha aporandu ndéve mboyve jajapo mba'e iñarakuáva.",
+          "Emoĩ peteĩ tape marandurenda, peteĩ traceback, térã peteĩ idea ojejapóva. Ahechakuaa, ahechauka mba'e oúva, ha ambyaty mba'e ikatu hag̃ua ojejapo jey.",
+          "Eheka repo-pe, emoambue marandurenda, emoguata prueba, eipe'a PR. Ehechauka chéve mba'épa pe objetivo ha ajapo umi mba'e mecánica.",
+          "Ehai peteĩ tembiapo, porandu, térã snippet. Aimandu pe sesión, ahechauka che ñe'ẽnguéra, ha aheja aporandu ndéve ndaikuaáiramo."
+        ]
       },
       catgirl: {
         headlines: [
-          'nya~ mba\'épa ñamomba\'apo?',
+          "nya~ mba'épa ñamomba'apo?",
           '*ojepysóvo* aime codificar hag̃ua, nya',
           'mrrp! ojejapo peteĩ sesión pyahu',
           'Tuguái yvate, pysã oñemi',
-          'nyaaa~ OpenAmer omombe\'u',
+          "nyaaa~ OpenAmer omombe'u"
         ],
         bodies: [
-          'Emboja peteĩ marandurenda, epoko peteĩ jejavy, térã eme\'ẽ chéve peteĩ repo. Añapytĩ umi prueba ojavyva, ha aheja diff ipotĩva, nyan~',
-          'Emombe\'u tembiapo. Amoambue, amboguata prueba, ha ambopurahéi nde PR ári. ¡Ema\'ẽ - aikytĩ umi import ndojeporúiva!',
-          'Eme\'ẽ chéve peteĩ objetivo ha ahekáta codebase-pe. Amoñe\'ẽ, amohenda, amongu\'e — opa mba\'e peteĩ tuguái kũi kũi ndive.',
-          'Emboja peteĩ error térã peteĩ plan. Ahecháta mba\'épa oiko, jaguáicha: kirirĩme, opa mba\'e, ha sapy\'ánte peteĩ zoomie.',
-          'Ere peteĩ ñe\'ẽ ha amoñe\'ẽ nde archivo, amongu\'e nde test, ha ake nde branch-pe peteĩ commit porã.',
-        ],
+          "Emboja peteĩ marandurenda, epoko peteĩ jejavy, térã eme'ẽ chéve peteĩ repo. Añapytĩ umi prueba ojavyva, ha aheja diff ipotĩva, nyan~",
+          "Emombe'u tembiapo. Amoambue, amboguata prueba, ha ambopurahéi nde PR ári. ¡Ema'ẽ - aikytĩ umi import ndojeporúiva!",
+          "Eme'ẽ chéve peteĩ objetivo ha ahekáta codebase-pe. Amoñe'ẽ, amohenda, amongu'e — opa mba'e peteĩ tuguái kũi kũi ndive.",
+          "Emboja peteĩ error térã peteĩ plan. Ahecháta mba'épa oiko, jaguáicha: kirirĩme, opa mba'e, ha sapy'ánte peteĩ zoomie.",
+          "Ere peteĩ ñe'ẽ ha amoñe'ẽ nde archivo, amongu'e nde test, ha ake nde branch-pe peteĩ commit porã."
+        ]
       },
       concise: {
-        headlines: [
-          'Oĩma.',
-          'Aha\'arõ jehai.',
-          'Jaha.',
-          'Aha\'arõvo.',
-          'Nde turno.',
-        ],
+        headlines: ['Oĩma.', "Aha'arõ jehai.", 'Jaha.', "Aha'arõvo.", 'Nde turno.'],
         bodies: [
-          'Emombe\'u tembiapo. Ajapóta.',
-          'Emboja código, error térã peteĩ objetivo. Ñe\'ẽ mbyky, edición pya\'e.',
-          'Eporandu. Amoñe\'ẽ archivo, amongu\'e test, amondo patch. Ndaipóri ñe\'ẽ rei.',
+          "Emombe'u tembiapo. Ajapóta.",
+          "Emboja código, error térã peteĩ objetivo. Ñe'ẽ mbyky, edición pya'e.",
+          "Eporandu. Amoñe'ẽ archivo, amongu'e test, amondo patch. Ndaipóri ñe'ẽ rei.",
           'Peteĩ línea oiko. Ambotuichave añónte oikotevẽramo.',
-          'Umi, karandu térã jepe araka. Che ajoguáta che restope.',
-        ],
+          'Umi, karandu térã jepe araka. Che ajoguáta che restope.'
+        ]
       },
       creative: {
         headlines: [
-          'Repo ipekue, cursor oñeha\'arõi',
+          "Repo ipekue, cursor oñeha'arõi",
           'Lienzo nuevo, compilador caliente',
           'Eñemoĩ peteĩ añó',
-          'Archivo nuevo, mba\'eichapa mba\'eve',
-          'La musa oñemoĩva che kópe',
+          "Archivo nuevo, mba'eichapa mba'eve",
+          'La musa oñemoĩva che kópe'
         ],
         bodies: [
-          '¿Mba\'e eñemoĩta? Emohenda peteĩ idea, peteĩ función che mbere, térã peteĩ sueño. Che oñemohenda ha añó.',
+          "¿Mba'e eñemoĩta? Emohenda peteĩ idea, peteĩ función che mbere, térã peteĩ sueño. Che oñemohenda ha añó.",
           'Emóõ che ha peteĩ chaha - peteĩ característica, peteĩ refactor, peteĩ prototipo salvaje - ha che oñemoĩta código emohenda.',
-          'Emoñe\'ẽ mba\'e tsy oĩva ko\'ápe. Che oñemoĩta tests, archivos ha APIs peteĩ borrador funcional.',
-          'Emohenda peteĩ intención, ndaha\'éi peteĩ especificación. Eñemoĩta prototipo rápido, oñemohenda taytamarãve, ha oñescrituriza mundo paragua.',
-          'Eñe\'ẽ che mba\'e oñehasáva. Che oñemixuáta ejemplos, oñemoĩta snippets, ha oñeĩta peteĩ commit asu.',
-        ],
+          "Emoñe'ẽ mba'e tsy oĩva ko'ápe. Che oñemoĩta tests, archivos ha APIs peteĩ borrador funcional.",
+          "Emohenda peteĩ intención, ndaha'éi peteĩ especificación. Eñemoĩta prototipo rápido, oñemohenda taytamarãve, ha oñescrituriza mundo paragua.",
+          "Eñe'ẽ che mba'e oñehasáva. Che oñemixuáta ejemplos, oñemoĩta snippets, ha oñeĩta peteĩ commit asu."
+        ]
       },
       helpful: {
         headlines: [
-          'Taymba\'e reko emohenda',
-          '¿Mba\'épa ñe\'ẽme ko\'ápe?',
-          'Eñe\'ẽ emoháramo',
-          'Eñe\'ẽ mba\'épa reikua',
-          'Hola, OpenAmer ko\'ápe',
+          "Taymba'e reko emohenda",
+          "¿Mba'épa ñe'ẽme ko'ápe?",
+          "Eñe'ẽ emoháramo",
+          "Eñe'ẽ mba'épa reikua",
+          "Hola, OpenAmer ko'ápe"
         ],
         bodies: [
-          'Eñe\'ẽ ha eñe\'ẽme hajapo: emoháva repo, oñe\'ẽme test, emoipyhy bug, ojejapóva PR. Che ñe\'ẽme ha reikua.',
-          'Ehecha archivo, oñemoháva error, oñe\'ẽme mba\'épa reimo. Che oguero.',
-          'Ehai: ehecha che diff, eñe\'ẽme test reko, oñe\'ẽme mba\'épa ojapo ko función. Eñe\'ẽme mba\'épa reipota che kódi.',
-          'Che aikóva emoipyhy archivo, oñe\'ẽme commande, oñe\'ẽme web, ha che ñe\'ẽme bug apu\'ã. Eñe\'ẽme mba\'épa reikua.',
-          'Embohasa peteĩ ruta repo térã peteĩ porandu ñepyrũ. Emyengovia ta\'anga che rohayhu ha embohasa che ombojape.',
-        ],
+          "Eñe'ẽ ha eñe'ẽme hajapo: emoháva repo, oñe'ẽme test, emoipyhy bug, ojejapóva PR. Che ñe'ẽme ha reikua.",
+          "Ehecha archivo, oñemoháva error, oñe'ẽme mba'épa reimo. Che oguero.",
+          "Ehai: ehecha che diff, eñe'ẽme test reko, oñe'ẽme mba'épa ojapo ko función. Eñe'ẽme mba'épa reipota che kódi.",
+          "Che aikóva emoipyhy archivo, oñe'ẽme commande, oñe'ẽme web, ha che ñe'ẽme bug apu'ã. Eñe'ẽme mba'épa reikua.",
+          "Embohasa peteĩ ruta repo térã peteĩ porandu ñepyrũ. Emyengovia ta'anga che rohayhu ha embohasa che ombojape."
+        ]
       },
       hype: {
         headlines: [
-          '¡EÑE\'ẼE! ¡REIKUA OJEJAPÓVA!',
-          'OPENAMER ONLINE. ¡EÑE\'ẼE!',
-          'Sesión nova, W\'s infinita',
+          "¡EÑE'ẼE! ¡REIKUA OJEJAPÓVA!",
+          "OPENAMER ONLINE. ¡EÑE'ẼE!",
+          "Sesión nova, W's infinita",
           'PERFECTAMENTE AJUSTADO',
-          'Listo. Tan listo. Demasiado listo.',
+          'Listo. Tan listo. Demasiado listo.'
         ],
         bodies: [
           'Pegá ese bug, ese repo, esa idea de feature salvaje - YO ESTOY ENFOCADO. Diffs limpios. Tests en verde. AHORA MISMO.',
           'Soltá tu tarea y mirame cocinar. Archivos leídos, tests ejecutados, PRs abiertos - HOY NO PERDEMOS, amigo.',
           'Traé el bug más enrevesado que tengas. Voy a leer, parchear, testear y commitear como si mi vida dependiera de eso. VAMOS.',
           'Describí la tarea. Voy a cruzar los archivos a toda velocidad, aplastar los tests que fallan y dejar un commit que PEGA. Dale dale dale.',
-          'Un typo chiquito o un refactor gigante - da igual. Hoy entrego código limpio. Nombrá la tarea y TRABAJEMOS.',
-        ],
+          'Un typo chiquito o un refactor gigante - da igual. Hoy entrego código limpio. Nombrá la tarea y TRABAJEMOS.'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3129,31 +3204,31 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
           'openamer-chan está aquí! <3',
           '¡codifiquemos juntos!! :3',
           'esperando tu deseo~',
-          '¡listo y feliz! (>.<)',
+          '¡listo y feliz! (>.<)'
         ],
         bodies: [
-          'emohenda va\'ekue térã térã térã ha ema\'arãta peteĩ jepe. tests, diffs, PRs - opa ohendúva! *sparkle*',
-          'e\'u mba\'épa rejapo! ai añeteg̃u refactors, mbyky helper-kue, ha mba\'e iju pachakua repo-kue (>w<)',
-          'hai va\'ekue, aimba\'e térã térã, térã jeikaha. aipota emopotĩ ha ema\'arãta mba\'e iju pukukue commit message!',
-          'peteĩ tarea peteĩteĩ, ema\'arãta ipekua! aikuaa ema\'arãta tests, ema\'arãta patch files, ha ema\'arãta nde repo ha\'emýi hogã <3',
-          'e\'u "hi" térã emohenda stack trace! ndaikéi tarea mbyky, ndaikéi repo jokua. ema\'arãta ajogua che ñe\'ẽ!',
-        ],
+          "emohenda va'ekue térã térã térã ha ema'arãta peteĩ jepe. tests, diffs, PRs - opa ohendúva! *sparkle*",
+          "e'u mba'épa rejapo! ai añeteg̃u refactors, mbyky helper-kue, ha mba'e iju pachakua repo-kue (>w<)",
+          "hai va'ekue, aimba'e térã térã, térã jeikaha. aipota emopotĩ ha ema'arãta mba'e iju pukukue commit message!",
+          "peteĩ tarea peteĩteĩ, ema'arãta ipekua! aikuaa ema'arãta tests, ema'arãta patch files, ha ema'arãta nde repo ha'emýi hogã <3",
+          "e'u \"hi\" térã emohenda stack trace! ndaikéi tarea mbyky, ndaikéi repo jokua. ema'arãta ajogua che ñe'ẽ!"
+        ]
       },
       noir: {
         headlines: [
-          'Repo peteĩteĩ, ñemi mba\'e peteĩteĩ',
+          "Repo peteĩteĩ, ñemi mba'e peteĩteĩ",
           'Cursor ojejogua. Che too.',
           'OpenAmer. Kódigo ohaijajáva.',
           'Ñemi kirirĩ, prompt iabierto',
-          'Ndaikéi caso mbyky',
+          'Ndaikéi caso mbyky'
         ],
         bodies: [
-          'E\'u mba\'épa oñemoherakuáva. Ajogua maranduk\'a, ajogua ñandeve mba\'e iju, ha ajohéi diff mesa rréne ko\'ág̃a.',
-          'Ndepo va\'ekue. Chepo sãmbyekue ha terminal. E\'u caso ha ema\'arãta che rohayhu peve.',
+          "E'u mba'épa oñemoherakuáva. Ajogua maranduk'a, ajogua ñandeve mba'e iju, ha ajohéi diff mesa rréne ko'ág̃a.",
+          "Ndepo va'ekue. Chepo sãmbyekue ha terminal. E'u caso ha ema'arãta che rohayhu peve.",
           'Emoĩ pe pila rapykuere, kuatia’atã rehegua, térã mba’e ojehecha vaíva. Alee umi ñe’ẽ mbytépe ha agueru pe añetegua.',
           'Káda apañuãi oheja hapykuere. Eme’ẽ chéve pe repo ha peteĩ techaukaha; aha’arõta, amyatyrõta ha ambotýta pe káso.',
-          'Peteĩ jehai vai, segfault, térã peteĩ arquitectura tuicha oñembyaíva: eme’ẽ chéve pe llave. Aguerúta jehasa porãva umi prueba.',
-        ],
+          'Peteĩ jehai vai, segfault, térã peteĩ arquitectura tuicha oñembyaíva: eme’ẽ chéve pe llave. Aguerúta jehasa porãva umi prueba.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3161,79 +3236,79 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
           'Cursor omimbipáva, akã ojepe’áva',
           'Eñepyrũ peteĩ porandu año reheve',
           'Ehesa’ỹijo pe código, upéi eñe’ẽ',
-          'Pe repo ndojehechaporãiva ndovaléi oñemboguata',
+          'Pe repo ndojehechaporãiva ndovaléi oñemboguata'
         ],
         bodies: [
           'Mba’e apañuãi piko renondépe? Emombe’u, ha jahecháta mba’éichapa, mba’érepa ha mba’éichapa ñasolusionáta.',
           'Káda apañuãi ha’e peteĩ porandu oñeñomíva. Emombe’u chéve ne mba’e; amoñe’ẽta, ajepy’amongetáta ha aguerúta mbohovái ha peteĩ myatyrõ.',
           'Mba’épa remopu’ãse térã reikũmbyse? Añe’ẽta umi principio ñepyrũ guive, amoambuéta ha ahechajeyta umi prueba rupive.',
           'Emombe’u pe paha rehupytyséva. Aha hese kuatia’atã, prueba ha kuatiañ’ẽ rupive, ha amombe’úta ndéve mba’épa ajuhu tape pukukue.',
-          'Embohasy ñe\'ẽ, un problema térã un principio. Emohatyrõ pe rã, emyatyõ ñemoamby\'ỹ ha ema\'ẽcheguáme opavavéme.',
-        ],
+          "Embohasy ñe'ẽ, un problema térã un principio. Emohatyrõ pe rã, emyatyõ ñemoamby'ỹ ha ema'ẽcheguáme opavavéme."
+        ]
       },
       pirate: {
         headlines: [
-          '¡Ahoy! Apy\'ỹma ñe\'ẽme repo',
+          "¡Ahoy! Apy'ỹma ñe'ẽme repo",
           'OpenAmer ohóga rupive, arrr',
-          '¿Mba\'e pa\'i, kapitã?',
-          'Ankue oñe\'ẽ, teclado apy\'ỹma',
-          '¡Yo ho! Oma\'ẽrõ ñe\'ẽme',
+          "¿Mba'e pa'i, kapitã?",
+          "Ankue oñe'ẽ, teclado apy'ỹma",
+          "¡Yo ho! Oma'ẽrõ ñe'ẽme"
         ],
         bodies: [
-          'Ehai ñe\'ẽme — un mba\'e, un ñe\'ẽ térã un test ñe\'ẽmbyky — ha ema\'ẽcheguáme, che róga. Diffs ñe\'ẽme ojejuhúi.',
-          'Ehecha ñe\'ẽme karaku (kódigo) ha emoamby\'ũ ñe\'ẽme, emopu\'ã mbare (tests), emyendy PR iñarandúva.',
-          'Embohasa un error térã un plan, che mba\'e ñe\'ẽmbyky. Emohatyrõ stack trace ha emyendy tekove: tests jaha.',
-          'Ehai ñe\'ẽme X ojejuhúi. Ajohéi, emoamby\'ũ ha emocommiti ñe\'ẽme ñe\'ẽmbyky crew, arrr.',
-          'Eme\'ẽ mba\'e, repo ñe\'ẽ térã un idea rarã. Emohai dokumentu ha emyendy kódigo ojejuhúi.',
-        ],
+          "Ehai ñe'ẽme — un mba'e, un ñe'ẽ térã un test ñe'ẽmbyky — ha ema'ẽcheguáme, che róga. Diffs ñe'ẽme ojejuhúi.",
+          "Ehecha ñe'ẽme karaku (kódigo) ha emoamby'ũ ñe'ẽme, emopu'ã mbare (tests), emyendy PR iñarandúva.",
+          "Embohasa un error térã un plan, che mba'e ñe'ẽmbyky. Emohatyrõ stack trace ha emyendy tekove: tests jaha.",
+          "Ehai ñe'ẽme X ojejuhúi. Ajohéi, emoamby'ũ ha emocommiti ñe'ẽme ñe'ẽmbyky crew, arrr.",
+          "Eme'ẽ mba'e, repo ñe'ẽ térã un idea rarã. Emohai dokumentu ha emyendy kódigo ojejuhúi."
+        ]
       },
       shakespeare: {
         headlines: [
-          'Tayta, mba\'e pa\'i ohai?',
+          "Tayta, mba'e pa'i ohai?",
           '¡Escuchá! OpenAmer está listo',
           '¿Qué noticias hay de tu repositorio?',
           'El escenario está preparado, el cursor parpadea',
-          'Hablá, y yo actuaré',
+          'Hablá, y yo actuaré'
         ],
         bodies: [
           'Hablá tu bug, tu archivo, tu test cansado, y yo lo repararé con mano de erudito y un diff honesto.',
           'Nombrá el código que te aflige. Yo leeré, revisaré y generaré un parche justo y limpio.',
           'Presentá tu stack trace o tu sueño. Recorreré archivos, ejecutaré tests y lo reportaré en la verso más llano.',
           'Describí tu objetivo, buen señor o señora. Tus ramas serán podadas, tus bugs arrojados del reino.',
-          'Una línea de intención alcanza. Leo, edito, hago commit - y dejo tu historial intacto.',
-        ],
+          'Una línea de intención alcanza. Leo, edito, hago commit - y dejo tu historial intacto.'
+        ]
       },
       surfer: {
         headlines: [
           'Ey, che, ¿cuál es la tarea?',
           'Las olas se ven limpias, listo para codear',
           'Colgando de a diez en el prompt',
-          'Avy\'aeterei roipytyvõ haguã, che kyvy',
-          'Y guasu ojupi, cursor osapy',
+          "Avy'aeterei roipytyvõ haguã, che kyvy",
+          'Y guasu ojupi, cursor osapy'
         ],
         bodies: [
-          'Eity peteĩ file, peteĩ bug, peteĩ stack trace ijetu\'úva - aha\'ãta. Diffs potĩ, tests hovy, ndaipóri mba\'e vai',
-          'Emoĩ nde repo rape térã pe bug ndéve ijetu\'úva. Roike, rojapo porã, rojepoi. Hasy\'ỹ',
-          'Ere chéve mba\'épa: feature, refactor, hotfix. Ajapóta tests, amondóta patch, ha apyta py\'aguapýpe, che kyvy',
-          'Bug guasu? Typo michĩ? Reescritura oĩmbáva? Ehechauka chéve. Che ajapo código; nde eipyta py\'aguapýpe, commits porã ndive',
-          'Emombe\'u tembiapo ha roñepyrũ. Añemoñe\'ẽ, amoambue, ajapo test, ha aheja peteĩ commit potĩ peteĩ pyhareve guive',
-        ],
+          "Eity peteĩ file, peteĩ bug, peteĩ stack trace ijetu'úva - aha'ãta. Diffs potĩ, tests hovy, ndaipóri mba'e vai",
+          "Emoĩ nde repo rape térã pe bug ndéve ijetu'úva. Roike, rojapo porã, rojepoi. Hasy'ỹ",
+          "Ere chéve mba'épa: feature, refactor, hotfix. Ajapóta tests, amondóta patch, ha apyta py'aguapýpe, che kyvy",
+          "Bug guasu? Typo michĩ? Reescritura oĩmbáva? Ehechauka chéve. Che ajapo código; nde eipyta py'aguapýpe, commits porã ndive",
+          "Emombe'u tembiapo ha roñepyrũ. Añemoñe'ẽ, amoambue, ajapo test, ha aheja peteĩ commit potĩ peteĩ pyhareve guive"
+        ]
       },
       teacher: {
         headlines: [
           'Clase oñepyrũma',
-          'Mba\'épa jaikuaáta ko árape?',
+          "Mba'épa jaikuaáta ko árape?",
           'Aĩma ndéve roipytyvõvo ehasávo',
           'Eru chéve peteĩ porandu',
-          'Jañepyrũta básico guive',
+          'Jañepyrũta básico guive'
         ],
         bodies: [
           'Pregunta sobre cualquier archivo, concepto o error. Explicaré el porqué, no solo la solución, y mostraré un ejemplo resuelto.',
           'Pegá el código para revisar, un error para depurar o un concepto para desglosar. Te guiaré paso a paso.',
           'Compartí el problema. Lo dividiré en partes, explicaré cada una y te dejaré capaz de resolver el próximo por tu cuenta.',
           'Vamos a leer el código juntos, encontrar la causa raíz y construir un modelo mental que puedas reutilizar la próxima vez.',
-          'Nombrá el tema o pegá el fragmento. Esperá explicaciones, diagramas en prosa y consignas de práctica.',
-        ],
+          'Nombrá el tema o pegá el fragmento. Esperá explicaciones, diagramas en prosa y consignas de práctica.'
+        ]
       },
       technical: {
         headlines: [
@@ -3241,15 +3316,15 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
           'Ciclo del agente inactivo',
           'Listo para despacho',
           'Stdin abierto',
-          'Herramientas inicializadas',
+          'Herramientas inicializadas'
         ],
         bodies: [
           'Proporcioná la ruta del repositorio, la prueba que falla o la traza de pila. Herramientas: fs, git, exec, search, patch, http.',
           'Enviá un prompt para activar las llamadas a herramientas. Admite ediciones de varios archivos, ejecuciones de pruebas, operaciones de git y descargas web.',
           'Ehai tarea. Che planeara, llamo herramientas, verifico la salida. Los logs se muestran en línea; los diffs se devuelven antes de aplicar.',
           'Acepta comandos en lenguaje natural o estructurados. Flujo típico: leer -> planificar -> parchar -> probar -> informar.',
-          'sistema de archivos, terminal, git, navegador, búsqueda. Describí el cambio; te devuelvo diffs y la salida de las pruebas.',
-        ],
+          'sistema de archivos, terminal, git, navegador, búsqueda. Describí el cambio; te devuelvo diffs y la salida de las pruebas.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3257,48 +3332,48 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
           'openamer-san está escuchando',
           '*sonidos chiquitos del teclado*',
           '¡vamos a arreglar las cosas juntos!',
-          '¡esperando tu comando!',
+          '¡esperando tu comando!'
         ],
         bodies: [
           'pegá un archivo con errores o un fallo~ voy a leer, parchar y probar, con huellitas en el diff owo',
           'decime la tarea, por más pequeña que sea~ prometo commits limpios y refactors amables, nya~',
           'soltá tu mensaje de error acá! voy a encontrar al culpable, arreglarlo y dejar una suite de pruebas feliz atrás owo',
           'dame un camino claro o un bug y me encargo uwu. Cuidado con el código malo, amable con vos~',
-          'i can wun tests, edit fiwes, and open pwease-wook PRs. simply eñe\'ẽ, amigó ñe\'ẽ ñe\'ẽ',
-        ],
-      },
+          "i can wun tests, edit fiwes, and open pwease-wook PRs. simply eñe'ẽ, amigó ñe'ẽ ñe'ẽ"
+        ]
+      }
     },
     fallback: {
       headlines: [
-        'Mba\'e rejapo ko árape?',
-        'Mba\'e ohóva nde róga?',
-        'Mba\'e oñehecha OpenAmer?',
-        'Mba\'épe rejapo ñepyrũ?',
-        'Mba\'e oguereko tekoporã?',
+        "Mba'e rejapo ko árape?",
+        "Mba'e ohóva nde róga?",
+        "Mba'e oñehecha OpenAmer?",
+        "Mba'épe rejapo ñepyrũ?",
+        "Mba'e oguereko tekoporã?"
       ],
       bodies: [
         'Embohasa peteĩ bug, branch, plan térã idea ñemohenda. Ehecha repo ha ambohasa peteĩ paso concreto.',
-        'Embohasa código, porandu térã parte oñemombyky. Ehecha ñe\'ẽ mboyve ema\'ẽ.',
-        'Embohasa tarea, ruta oñemohenda térã plan ñemi. Amypy oñemoherakuáta ha ambohasa ha\'e.',
+        "Embohasa código, porandu térã parte oñemombyky. Ehecha ñe'ẽ mboyve ema'ẽ.",
+        "Embohasa tarea, ruta oñemohenda térã plan ñemi. Amypy oñemoherakuáta ha ambohasa ha'e.",
         'Embohasa problema, meta térã archivo. Ehecha teko ha eipyso paso siguiente concreto.',
-        'Embohasa contexto ohova. Amypy oñemohenda ha\'e plan térã solución-pe.',
-      ],
+        "Embohasa contexto ohova. Amypy oñemohenda ha'e plan térã solución-pe."
+      ]
     },
     personaMode: {
       headlines: [
-        '${label} modo hendy. Mba\'épa jajapóta?',
-        'Mba\'e oguereko ${label} OpenAmer oñehecha?',
+        "${label} modo hendy. Mba'épa jajapóta?",
+        "Mba'e oguereko ${label} OpenAmer oñehecha?",
         '${label} mode is ready.',
-        'Mba\'e oñeñeñe ${label} OpenAmer?',
-        'Mba\'épe ñepyrũ?',
+        "Mba'e oñeñeñe ${label} OpenAmer?",
+        "Mba'épe ñepyrũ?"
       ],
       bodies: [
-        'Embohasa tarea, archivo térã idea ñemohenda. Eipyso nde reko ñe\'ẽ ha emyengovia ko trabajo ñe\'ẽ repo-pe.',
+        "Embohasa tarea, archivo térã idea ñemohenda. Eipyso nde reko ñe'ẽ ha emyengovia ko trabajo ñe'ẽ repo-pe.",
         'Embohasa contexto térã parte oñemombyky. Emoambue nde reko personalidad.',
         'Embohasa problema, archivo térã idea. Emohenda nde reko personalidad.',
-        'Ehai tarea ko\'ápe. Emyengovia ko trabajo ñe\'ẽ repo-pe.',
-        'Eme\'ẽ contexto ha emohenda ${label} modo-pe.',
-      ],
-    },
-  },
+        "Ehai tarea ko'ápe. Emyengovia ko trabajo ñe'ẽ repo-pe.",
+        "Eme'ẽ contexto ha emohenda ${label} modo-pe."
+      ]
+    }
+  }
 })

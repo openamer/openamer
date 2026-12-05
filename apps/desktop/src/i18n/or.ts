@@ -24,7 +24,7 @@ export const or = defineLocale({
       noSpeechDetected: 'କୌଣସି କଥନ ଚିହ୍ନଟ ହେଲା ନାହିଁ',
       playbackFailed: 'ଭଏସ୍ ପ୍ଲେବ୍ୟାକ୍ ବିଫଳ ହେଲା',
       recordingFailed: 'ଭଏସ୍ ରେକର୍ଡିଂ ବିଫଳ ହେଲା',
-      transcriptionFailed: 'ଭଏସ୍ ଟ୍ରାନ୍ସକ୍ରିପ୍ସନ୍ ବିଫଳ ହେଲା',
+      transcriptionFailed: 'ଭଏସ୍ ଟ୍ରାନ୍ସକ୍ରିପ୍ସନ୍ ବିଫଳ ହେଲା'
     },
     native: {
       approvalTitle: 'ଅନୁମୋଦନ ଆବଶ୍ୟକ',
@@ -37,7 +37,7 @@ export const or = defineLocale({
       turnErrorTitle: 'ଟର୍ନ ବିଫଳ ହେଲା',
       backgroundDoneTitle: 'ବ୍ୟାକଗ୍ରାଉଣ୍ଡ କାର୍ଯ୍ୟ ସମାପ୍ତ ହୋଇଛି',
       backgroundFailedTitle: 'ବ୍ୟାକଗ୍ରାଉଣ୍ଡ କାର୍ଯ୍ୟ ବିଫଳ ହେଲା',
-      creditsTitle: 'କ୍ରେଡିଟ୍',
+      creditsTitle: 'କ୍ରେଡିଟ୍'
     },
     region: 'ବିଜ୍ଞପ୍ତିଗୁଡ଼ିକ',
     hide: 'ଲୁଚାନ୍ତୁ',
@@ -48,7 +48,8 @@ export const or = defineLocale({
     copyDetail: 'ବିବରଣୀ କପି କରନ୍ତୁ',
     copyDetailFailed: 'ବିଜ୍ଞପ୍ତି ବିବରଣୀ କପି କରିପାରିଲୁ ନାହିଁ',
     backendOutOfDateTitle: 'ବ୍ୟାକେଣ୍ଡ ପୁରୁଣା ହୋଇଗଲା',
-    backendOutOfDateMessage: 'ଆପଣଙ୍କ OpenAmer ବ୍ୟାକେଣ୍ଡ ଏହି ଡେସ୍କଟପ୍ ବିଲ୍ଡଠାରୁ ପୁରୁଣା ଏବଂ ସଠିକ୍ ଭାବରେ କାମ ନକରିପାରେ। ସେମାନଙ୍କୁ ମେଳ କରିବାକୁ ଅଦ୍ୟତନ କରନ୍ତୁ।',
+    backendOutOfDateMessage:
+      'ଆପଣଙ୍କ OpenAmer ବ୍ୟାକେଣ୍ଡ ଏହି ଡେସ୍କଟପ୍ ବିଲ୍ଡଠାରୁ ପୁରୁଣା ଏବଂ ସଠିକ୍ ଭାବରେ କାମ ନକରିପାରେ। ସେମାନଙ୍କୁ ମେଳ କରିବାକୁ ଅଦ୍ୟତନ କରନ୍ତୁ।',
     installMethodUnsupportedTitle: 'ଅସମର୍ଥିତ ସ୍ଥାପନ ପଦ୍ଧତି',
     updateOpenAmer: 'OpenAmer ଅଦ୍ୟତନ କରନ୍ତୁ',
     updateReadyTitle: 'ଅଦ୍ୟତନ ପ୍ରସ୍ତୁତ',
@@ -57,14 +58,15 @@ export const or = defineLocale({
       elevenLabsNeedsKey: 'ElevenLabs STT ପାଇଁ ELEVENLABS_API_KEY ଆବଶ୍ୟକ।',
       elevenLabsRejectedKey: 'ElevenLabs API କୀକୁ ଅଗ୍ରାହ୍ୟ କଲା (401)।',
       gatewayAuthFailed: 'ଗେଟୱେ ପ୍ରମାଣୀକରଣ ବିଫଳ ହେଲା — ଆପଣଙ୍କ API_SERVER_KEY ଯାଞ୍ଚ କରନ୍ତୁ।',
-      methodNotAllowed: 'ଡେସ୍କଟପ୍ ବ୍ୟାକେଣ୍ଡ ସେହି ଅନୁରୋଧକୁ ଅଗ୍ରାହ୍ୟ କଲା (405 ପଦ୍ଧତି ଅନୁମୋଦିତ ନୁହେଁ)। OpenAmer Desktop ପୁନଃଚାଲୁ କରିବାକୁ ଚେଷ୍ଟା କରନ୍ତୁ।',
+      methodNotAllowed:
+        'ଡେସ୍କଟପ୍ ବ୍ୟାକେଣ୍ଡ ସେହି ଅନୁରୋଧକୁ ଅଗ୍ରାହ୍ୟ କଲା (405 ପଦ୍ଧତି ଅନୁମୋଦିତ ନୁହେଁ)। OpenAmer Desktop ପୁନଃଚାଲୁ କରିବାକୁ ଚେଷ୍ଟା କରନ୍ତୁ।',
       microphonePermission: 'ମାଇକ୍ରୋଫୋନ୍ ଅନୁମତି ଅଗ୍ରାହ୍ୟ ହୋଇଛି।',
       openaiRejectedApiKey: 'OpenAI API କୀକୁ ଅଗ୍ରାହ୍ୟ କଲା।',
       openaiTtsNeedsKey: 'OpenAI TTS ପାଇଁ VOICE_TOOLS_OPENAI_KEY କିମ୍ବା OPENAI_API_KEY ଆବଶ୍ୟକ।',
-      openaiRejectedApiKeyWithStatus: status => `OpenAI odrzuciło klucz API (${status} invalid_api_key).`,
+      openaiRejectedApiKeyWithStatus: status => `OpenAI odrzuciło klucz API (${status} invalid_api_key).`
     },
     more: count => `ଆହୁରି ${count} ${count === 1 ? 'notification' : 'notifications'}`,
-    updateReadyMessage: count => `${count} ନୂଆ ପରିବର୍ତ୍ତନ${count === 1 ? '' : 's'} ଉପଲବ୍ଧ।`,
+    updateReadyMessage: count => `${count} ନୂଆ ପରିବର୍ତ୍ତନ${count === 1 ? '' : 's'} ଉପଲବ୍ଧ।`
   },
   billingBlock: {
     titleOpenamer: 'OpenAmer କ୍ରେଡିଟ୍ ସମାପ୍ତ',
@@ -72,7 +74,7 @@ export const or = defineLocale({
     openBilling: 'ବିଲିଂ ଖୋଲନ୍ତୁ',
     addCredits: 'କ୍ରେଡିଟ୍ ଯୋଡନ୍ତୁ',
     dismiss: 'ଖାରଜ କରନ୍ତୁ',
-    titleProvider: provider => `Brak kredytów — ${provider}`,
+    titleProvider: provider => `Brak kredytów — ${provider}`
   },
   titlebar: {
     hideSidebar: 'ସାଇଡବାର୍ ଲୁଚାନ୍ତୁ',
@@ -92,7 +94,7 @@ export const or = defineLocale({
     layoutEditorTitle: 'ଲେଆଉଟ୍ ଏଡିଟର — ⌘-କ୍ଲିକ୍ ଲେଆଉଟ୍ ରିସେଟ୍ କରେ',
     minimize: 'ନ୍ୟୁନତମ',
     maximize: 'ଅଧିକତମ',
-    closeWindow: 'ବନ୍ଦ',
+    closeWindow: 'ବନ୍ଦ'
   },
   keybinds: {
     title: 'କୀବୋର୍ଡ୍ ସର୍ଟକଟ୍',
@@ -178,7 +180,7 @@ export const or = defineLocale({
       'view.showFiles': 'ଫାଇଲ୍ ବ୍ରାଉଜର୍ ଦେଖାନ୍ତୁ',
       'composer.help': 'Szybka pomoc',
       'composer.history': 'Przełącz okno pop-up / historię',
-      'composer.cancel': 'Zamknij okno pop-up · anuluj uruchamianie',
+      'composer.cancel': 'Zamknij okno pop-up · anuluj uruchamianie'
     },
     set: 'ସେଟ୍',
     categories: {
@@ -186,10 +188,10 @@ export const or = defineLocale({
       profiles: 'ପ୍ରୋଫାଇଲ୍ସ',
       session: 'ସେସନ୍',
       navigation: 'ନାଭିଗେସନ୍',
-      view: 'ଭ୍ୟୁ',
+      view: 'ଭ୍ୟୁ'
     },
     subtitle: open => `Kliknij skrót, aby go zmienić · ${open} ponownie otwiera ten panel.`,
-    conflictWith: label => `Przypisane również do „${label}”`,
+    conflictWith: label => `Przypisane również do „${label}”`
   },
   common: {
     apply: 'ପ୍ରୟୋଗ କରନ୍ତୁ',
@@ -230,7 +232,7 @@ export const or = defineLocale({
     update: 'ଅପଡେଟ୍ କରନ୍ତୁ',
     on: 'ଚାଲୁ',
     off: 'ବନ୍ଦ',
-    tryHint: term => `Próbuj „${term}”`,
+    tryHint: term => `Próbuj „${term}”`
   },
   fileMenu: {
     revealFinder: 'Finder ରେ ଦେଖାନ୍ତୁ',
@@ -245,7 +247,7 @@ export const or = defineLocale({
     renameLabel: 'ନୂଆ ନାମ',
     deleteBody: 'ଏହା ଟ୍ରାଶ୍‌କୁ ସ୍ଥାନାନ୍ତରିତ ହେବ — ସେଠାରୁ ଆପଣ ପୁନଃସ୍ଥାପିତ କରିପାରିବେ।',
     pathCopied: 'ପଥ କପି ହେଲା',
-    deleteTitle: name => `Usunąć ${name}?`,
+    deleteTitle: name => `Usunąć ${name}?`
   },
   boot: {
     failure: {
@@ -255,9 +257,11 @@ export const or = defineLocale({
       signInToRemoteGateway: 'ରିମୋଟ୍ ଗେଟୱେକୁ ସାଇନ୍ ଇନ୍ କରନ୍ତୁ',
       identityProvider: 'ଆପଣଙ୍କ ପରିଚୟ ପ୍ରଦାନକାରୀ',
       title: 'OpenAmer ଆରମ୍ଭ ହୋଇପାରିଲା ନାହିଁ',
-      description: 'ପୃଷ୍ଠଭୂମି ଗେଟ୍‌ୱେ ଉଠିଲା ନାହିଁ। ତଳେ ଦିଆଯାଇଥିବା ପୁନରୁଦ୍ଧାର ପଦକ୍ଷେପଗୁଡ଼ିକରୁ ଗୋଟିଏ ଚେଷ୍ଟା କରନ୍ତୁ। ଏଠାରେ କିଛି ଆପଣଙ୍କ ଚାଟ୍ କିମ୍ବା ସେଟିଂସ୍ ଡିଲିଟ୍ କରେ ନାହିଁ।',
+      description:
+        'ପୃଷ୍ଠଭୂମି ଗେଟ୍‌ୱେ ଉଠିଲା ନାହିଁ। ତଳେ ଦିଆଯାଇଥିବା ପୁନରୁଦ୍ଧାର ପଦକ୍ଷେପଗୁଡ଼ିକରୁ ଗୋଟିଏ ଚେଷ୍ଟା କରନ୍ତୁ। ଏଠାରେ କିଛି ଆପଣଙ୍କ ଚାଟ୍ କିମ୍ବା ସେଟିଂସ୍ ଡିଲିଟ୍ କରେ ନାହିଁ।',
       remoteTitle: 'ରିମୋଟ୍ ଗେଟ୍‌ୱେ ସାଇନ୍-ଇନ୍ ଆବଶ୍ୟକ',
-      remoteDescription: 'ଆପଣଙ୍କ ରିମୋଟ୍ ଗେଟ୍‌ୱେ ସେସନ୍ ସମାପ୍ତ ହୋଇଛି। ପୁନଃସଂଯୋଗ ପାଇଁ ପୁଣି ସାଇନ୍-ଇନ୍ କରନ୍ତୁ। ଏଠାରେ କିଛି ଆପଣଙ୍କ ଚାଟ୍ କିମ୍ବା ସେଟିଂସ୍ ଡିଲିଟ୍ କରେ ନାହିଁ।',
+      remoteDescription:
+        'ଆପଣଙ୍କ ରିମୋଟ୍ ଗେଟ୍‌ୱେ ସେସନ୍ ସମାପ୍ତ ହୋଇଛି। ପୁନଃସଂଯୋଗ ପାଇଁ ପୁଣି ସାଇନ୍-ଇନ୍ କରନ୍ତୁ। ଏଠାରେ କିଛି ଆପଣଙ୍କ ଚାଟ୍ କିମ୍ବା ସେଟିଂସ୍ ଡିଲିଟ୍ କରେ ନାହିଁ।',
       retry: 'ପୁନଃଚେଷ୍ଟା',
       repairInstall: 'ସଂସ୍ଥାପନ ମରାମତି',
       useLocalGateway: 'ସ୍ଥାନୀୟ ଗେଟ୍‌ୱେ ବ୍ୟବହାର କରନ୍ତୁ',
@@ -266,13 +270,15 @@ export const or = defineLocale({
       openLogs: 'ଲଗ୍ ଖୋଲନ୍ତୁ',
       repairHint: 'ମରାମତି ଇନଷ୍ଟଲର୍ ପୁନଃଚାଲିତ କରେ ଏବଂ ନୂଆ ମେସିନ୍‌ରେ କିଛି ମିନିଟ୍ ନେଇପାରେ।',
       signOutAndSignIn: 'ସାଇନ୍ ଆଉଟ୍ ଓ ସାଇନ୍ ଇନ୍',
-      remoteFailureHint: 'ଗେଟ୍‌ୱେ ସେଟିଂସ୍ ଅଧୀନରେ ଗେଟ୍‌ୱେ URL ଏବଂ ସାଇନ୍-ଇନ୍ ଯାଞ୍ଚ କରନ୍ତୁ, କିମ୍ବା ସ୍ଥାନୀୟ ଗେଟ୍‌ୱେକୁ ସ୍ୱିଚ୍ କରନ୍ତୁ।',
+      remoteFailureHint:
+        'ଗେଟ୍‌ୱେ ସେଟିଂସ୍ ଅଧୀନରେ ଗେଟ୍‌ୱେ URL ଏବଂ ସାଇନ୍-ଇନ୍ ଯାଞ୍ଚ କରନ୍ତୁ, କିମ୍ବା ସ୍ଥାନୀୟ ଗେଟ୍‌ୱେକୁ ସ୍ୱିଚ୍ କରନ୍ତୁ।',
       hideRecentLogs: 'ସମ୍ପ୍ରତି ଲଗ୍ ଲୁଚାନ୍ତୁ',
       showRecentLogs: 'ସମ୍ପ୍ରତି ଲଗ୍ ଦେଖାନ୍ତୁ',
       signedInTitle: 'ସାଇନ୍ ଇନ୍ ହୋଇଛି',
       signedInMessage: 'ରିମୋଟ୍ ଗେଟ୍‌ୱେକୁ ପୁନଃସଂଯୋଗ କରୁଛି…',
-      remoteSignInHint: signInLabel => `Wylogowuje z zapisanej zdalnej sesji przeglądarki, a następnie otwiera ${signInLabel}. Użyj lokalnej bramy, aby przełączyć się na dołączony backend.`,
-      signInWithProvider: provider => `Zaloguj się przez ${provider}`,
+      remoteSignInHint: signInLabel =>
+        `Wylogowuje z zapisanej zdalnej sesji przeglądarki, a następnie otwiera ${signInLabel}. Użyj lokalnej bramy, aby przełączyć się na dołączony backend.`,
+      signInWithProvider: provider => `Zaloguj się przez ${provider}`
     },
     ready: 'OpenAmer ଡେସ୍କଟପ୍ ପ୍ରସ୍ତୁତ',
     steps: {
@@ -280,7 +286,7 @@ export const or = defineLocale({
       loadingSettings: 'OpenAmer ସେଟିଂସ୍ ଲୋଡ୍ ହେଉଛି',
       loadingSessions: 'ସମ୍ପ୍ରତି ସେସନ୍ ଲୋଡ୍ ହେଉଛି',
       startingDesktopConnection: 'ଡେସ୍କଟପ୍ ସଂଯୋଗ ଆରମ୍ଭ ହେଉଛି',
-      startingOpenAmerDesktop: 'OpenAmer ଡେସ୍କଟପ୍ ଆରମ୍ଭ ହେଉଛି…',
+      startingOpenAmerDesktop: 'OpenAmer ଡେସ୍କଟପ୍ ଆରମ୍ଭ ହେଉଛି…'
     },
     errors: {
       backgroundExited: 'OpenAmer ପୃଷ୍ଠଭୂମି ପ୍ରକ୍ରିୟା ବନ୍ଦ ହୋଇଗଲା।',
@@ -289,9 +295,9 @@ export const or = defineLocale({
       desktopBootFailed: 'ଡେସ୍କଟପ୍ ବୁଟ୍ ବିଫଳ ହେଲା',
       gatewayConnectionLost: 'ଗେଟ୍‌ୱେ ସହିତ ସଂଯୋଗ ହଜିଗଲା',
       gatewaySignInRequired: 'ଗେଟ୍‌ୱେ ସାଇନ୍-ଇନ୍ ଆବଶ୍ୟକ',
-      ipcBridgeUnavailable: 'ଡେସ୍କଟପ୍ IPC ବ୍ରିଜ୍ ଉପଲବ୍ଧ ନାହିଁ।',
+      ipcBridgeUnavailable: 'ଡେସ୍କଟପ୍ IPC ବ୍ରିଜ୍ ଉପଲବ୍ଧ ନାହିଁ।'
     },
-    desktopBootFailedWithMessage: message => `Błąd uruchamiania aplikacji: ${message}`,
+    desktopBootFailedWithMessage: message => `Błąd uruchamiania aplikacji: ${message}`
   },
   settings: {
     gateway: {
@@ -302,8 +308,10 @@ export const or = defineLocale({
       inheritDesc: 'ଏହି ପ୍ରୋଫାଇଲ୍‌ର ଓଭରରାଇଡ୍ ହଟାନ୍ତୁ ଏବଂ ଡିଫଲ୍ଟ ସଂଯୋଗ ବ୍ୟବହାର କରନ୍ତୁ।',
       remoteTitle: 'ରିମୋଟ୍ ଗେଟୱେ',
       remoteDesc: 'ଏହି ଡେସ୍କଟପ୍ ଶେଲ୍‌କୁ ରିମୋଟ୍ OpenAmer ବ୍ୟାକ୍‌ଏଣ୍ଡ ସହିତ ସଂଯୋଗ କରନ୍ତୁ।',
-      remoteAuthHint: 'ହୋଷ୍ଟେଡ୍ ଗେଟୱେଗୁଡ଼ିକ OAuth କିମ୍ବା ଉପଯୋଗକର୍ତ୍ତାନାମ ଏବଂ ପାସ୍‌ୱାର୍ଡ ବ୍ୟବହାର କରେ; ସ୍ୱ-ହୋଷ୍ଟେଡ୍ ଗେଟୱେଗୁଡ଼ିକ ସେସନ୍ ଟୋକେନ୍ ବ୍ୟବହାର କରିପାରେ।',
-      cloudDesc: 'OpenAmer Cloud‌କୁ ଥରେ ସାଇନ୍ ଇନ୍ କରନ୍ତୁ ଏବଂ ଆପଣଙ୍କ ଖାତାରେ ଥିବା ଏଜେଣ୍ଟଗୁଡ଼ିକରୁ ବାଛନ୍ତୁ — ପେସ୍ଟ କରିବାକୁ URL ନାହିଁ।',
+      remoteAuthHint:
+        'ହୋଷ୍ଟେଡ୍ ଗେଟୱେଗୁଡ଼ିକ OAuth କିମ୍ବା ଉପଯୋଗକର୍ତ୍ତାନାମ ଏବଂ ପାସ୍‌ୱାର୍ଡ ବ୍ୟବହାର କରେ; ସ୍ୱ-ହୋଷ୍ଟେଡ୍ ଗେଟୱେଗୁଡ଼ିକ ସେସନ୍ ଟୋକେନ୍ ବ୍ୟବହାର କରିପାରେ।',
+      cloudDesc:
+        'OpenAmer Cloud‌କୁ ଥରେ ସାଇନ୍ ଇନ୍ କରନ୍ତୁ ଏବଂ ଆପଣଙ୍କ ଖାତାରେ ଥିବା ଏଜେଣ୍ଟଗୁଡ଼ିକରୁ ବାଛନ୍ତୁ — ପେସ୍ଟ କରିବାକୁ URL ନାହିଁ।',
       cloudSignIn: 'OpenAmer Cloud‌କୁ ସାଇନ୍ ଇନ୍ କରନ୍ତୁ',
       cloudSignedIn: 'OpenAmer Cloud‌କୁ ସାଇନ୍ ଇନ୍ ହୋଇଛି',
       cloudNeedsSignIn: 'ଆପଣଙ୍କ ଖାତାରେ ଥିବା ଏଜେଣ୍ଟଗୁଡ଼ିକୁ ଆବିଷ୍କାର କରିବାକୁ OpenAmer Cloud‌କୁ ସାଇନ୍ ଇନ୍ କରନ୍ତୁ।',
@@ -316,7 +324,7 @@ export const or = defineLocale({
       cloudNoAgents: {
         before: 'ଏହି ଖାତାରେ କୌଣସି ଏଜେଣ୍ଟ ମିଳିଲା ନାହିଁ। ଏଥିରେ ଏକ ତିଆରି କରନ୍ତୁ',
         linkText: 'OpenAmer ପୋର୍ଟାଲ୍',
-        after: ', ତାପରେ ରିଫ୍ରେଶ କରନ୍ତୁ।',
+        after: ', ତାପରେ ରିଫ୍ରେଶ କରନ୍ତୁ।'
       },
       cloudRefresh: 'ରିଫ୍ରେଶ କରନ୍ତୁ',
       cloudConnect: 'ସଂଯୋଗ କରନ୍ତୁ',
@@ -332,7 +340,8 @@ export const or = defineLocale({
       remoteUrlTitle: 'ରିମୋଟ୍ URL',
       remoteUrlDesc: 'ରିମୋଟ୍ ଡ୍ୟାସବୋର୍ଡ ବ୍ୟାକ୍‌ଏଣ୍ଡ ପାଇଁ ବେସ୍ URL। ପାଥ୍ ପ୍ରିଫିକ୍ସ ସମର୍ଥିତ, ଉଦାହରଣ ସ୍ୱରୂପ /openamer।',
       probing: 'ଏହି ଗେଟୱେ କିପରି ପ୍ରମାଣୀକରଣ କରେ ତାହା ଯାଞ୍ଚ ହେଉଛି…',
-      probeError: 'ଏହି ଗେଟୱେ ପର୍ଯ୍ୟନ୍ତ ଏପର୍ଯ୍ୟନ୍ତ ପହଞ୍ଚିପାରିଲା ନାହିଁ। URL ଯାଞ୍ଚ କରନ୍ତୁ — ଏହା ପ୍ରତିକ୍ରିୟା ଦେଲେ ପ୍ରମାଣୀକରଣ ପଦ୍ଧତି ଦେଖାଯିବ।',
+      probeError:
+        'ଏହି ଗେଟୱେ ପର୍ଯ୍ୟନ୍ତ ଏପର୍ଯ୍ୟନ୍ତ ପହଞ୍ଚିପାରିଲା ନାହିଁ। URL ଯାଞ୍ଚ କରନ୍ତୁ — ଏହା ପ୍ରତିକ୍ରିୟା ଦେଲେ ପ୍ରମାଣୀକରଣ ପଦ୍ଧତି ଦେଖାଯିବ।',
       signedIn: 'ସାଇନ୍ ଇନ୍ ହୋଇଛି',
       signIn: 'ସାଇନ୍ ଇନ୍ କରନ୍ତୁ',
       sshHostPickTitle: 'ହୋଷ୍ଟ',
@@ -352,11 +361,16 @@ export const or = defineLocale({
       sshConnect: 'ସଂଯୋଗ କରନ୍ତୁ',
       sshButtonsHint: 'ସେଭ୍ ପରବର୍ତ୍ତୀ ଲଞ୍ଚରେ ଲାଗୁ ହେବ। ସଂଯୋଗ ଏବେ ପୁନଃସଂଯୋଗ କରେ।',
       sshIncompleteHost: 'ସଂଯୋଗ କରିବା ପୂର୍ବରୁ ଏକ SSH ହୋଷ୍ଟ ଦିଅନ୍ତୁ।',
-      sshErrUnreachable: 'SSH ମାଧ୍ୟମରେ ସେହି ହୋଷ୍ଟକୁ ପହଞ୍ଚି ପାରିଲୁ ନାହିଁ। ହୋଷ୍ଟ, ପୋର୍ଟ ଏବଂ ଆପଣଙ୍କ ନେଟୱାର୍କ ଯାଞ୍ଚ କରନ୍ତୁ।',
-      sshErrAuth: 'SSH ପ୍ରମାଣୀକରଣ ବିଫଳ ହେଲା। ଆପଣଙ୍କ କୀକୁ ssh-agent (ssh-add) ରେ ଲୋଡ୍ କରନ୍ତୁ ଅଥବା ~/.ssh/config ରେ IdentityFile ସେଟ୍ କରନ୍ତୁ — OpenAmer ssh କୁ ଅଣ-ଇଣ୍ଟରାକ୍ଟିଭ୍ ଭାବରେ ଚଲାଏ।',
-      sshErrHostKey: 'ଆପଣ ଶେଷ ଥର ସଂଯୋଗ କରିବା ପରେ ହୋଷ୍ଟ କୀ ବଦଳିଯାଇଛି। ଏହା ଆଶାନୁରୂପ କି ନାହିଁ ଯାଞ୍ଚ କରନ୍ତୁ, ତାପରେ ssh-keygen -R <host> ଚଲାନ୍ତୁ ଏବଂ ପୁନଃସଂଯୋଗ କରନ୍ତୁ।',
-      sshErrNotInstalled: 'ରିମୋଟ୍ ହୋଷ୍ଟରେ OpenAmer ସ୍ଥାପିତ ହୋଇନାହିଁ। ସେଠାରେ ଏହାକୁ ସ୍ଥାପନ କରନ୍ତୁ (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) କିମ୍ବା OpenAmer ପାଥ୍ ସେଟ୍ କରନ୍ତୁ।',
-      sshErrPlatform: 'ଅସମର୍ଥିତ ରିମୋଟ୍ ପ୍ଲାଟଫର୍ମ। OpenAmer Desktop SSH ମୋଡ୍ Linux, macOS ଏବଂ Windows ରିମୋଟ୍ ହୋଷ୍ଟକୁ ସମର୍ଥନ କରେ।',
+      sshErrUnreachable:
+        'SSH ମାଧ୍ୟମରେ ସେହି ହୋଷ୍ଟକୁ ପହଞ୍ଚି ପାରିଲୁ ନାହିଁ। ହୋଷ୍ଟ, ପୋର୍ଟ ଏବଂ ଆପଣଙ୍କ ନେଟୱାର୍କ ଯାଞ୍ଚ କରନ୍ତୁ।',
+      sshErrAuth:
+        'SSH ପ୍ରମାଣୀକରଣ ବିଫଳ ହେଲା। ଆପଣଙ୍କ କୀକୁ ssh-agent (ssh-add) ରେ ଲୋଡ୍ କରନ୍ତୁ ଅଥବା ~/.ssh/config ରେ IdentityFile ସେଟ୍ କରନ୍ତୁ — OpenAmer ssh କୁ ଅଣ-ଇଣ୍ଟରାକ୍ଟିଭ୍ ଭାବରେ ଚଲାଏ।',
+      sshErrHostKey:
+        'ଆପଣ ଶେଷ ଥର ସଂଯୋଗ କରିବା ପରେ ହୋଷ୍ଟ କୀ ବଦଳିଯାଇଛି। ଏହା ଆଶାନୁରୂପ କି ନାହିଁ ଯାଞ୍ଚ କରନ୍ତୁ, ତାପରେ ssh-keygen -R <host> ଚଲାନ୍ତୁ ଏବଂ ପୁନଃସଂଯୋଗ କରନ୍ତୁ।',
+      sshErrNotInstalled:
+        'ରିମୋଟ୍ ହୋଷ୍ଟରେ OpenAmer ସ୍ଥାପିତ ହୋଇନାହିଁ। ସେଠାରେ ଏହାକୁ ସ୍ଥାପନ କରନ୍ତୁ (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) କିମ୍ବା OpenAmer ପାଥ୍ ସେଟ୍ କରନ୍ତୁ।',
+      sshErrPlatform:
+        'ଅସମର୍ଥିତ ରିମୋଟ୍ ପ୍ଲାଟଫର୍ମ। OpenAmer Desktop SSH ମୋଡ୍ Linux, macOS ଏବଂ Windows ରିମୋଟ୍ ହୋଷ୍ଟକୁ ସମର୍ଥନ କରେ।',
       sshErrTimeout: 'SSH ସଂଯୋଗ ସମୟ ସମାପ୍ତ ହେଲା। ହୋଷ୍ଟ ପହଞ୍ଚିବାଯୋଗ୍ୟ ନଥାଇପାରେ କିମ୍ବା ସୁପ୍ତ ଅବସ୍ଥାରେ ଥାଇପାରେ।',
       sshErrUpdateRequired: 'Desktop SSH ସହିତ ସଂଯୋଗ କରିବା ପୂର୍ବରୁ ରିମୋଟ୍ ହୋଷ୍ଟରେ OpenAmer ଅପଡେଟ୍ କରନ୍ତୁ।',
       sshErrUnknown: 'SSH ସଂଯୋଗ ବିଫଳ ହେଲା।',
@@ -365,13 +379,16 @@ export const or = defineLocale({
       unavailableDesc: 'ଡେସ୍କଟପ୍ IPC ବ୍ରିଜ୍ ଗେଟୱେ ସେଟିଂସ୍ ଉପଲବ୍ଧ କରାଏ ନାହିଁ।',
       title: 'ଗେଟୱେ ସଂଯୋଗ',
       envOverride: 'ପରିବେଶ ସେଟିଂ ଅଗ୍ରାଧିକାର',
-      intro: 'OpenAmer ଡେସ୍କଟପ୍ ସାଧାରଣତଃ ନିଜର ସ୍ଥାନୀୟ ଗେଟୱେ ଆରମ୍ଭ କରେ। ଅନ୍ୟ ଏକ କମ୍ପ୍ୟୁଟରରେ କିମ୍ବା ଏକ ବିଶ୍ୱସ୍ତ ପ୍ରକ୍ସି ପଛରେ ପୂର୍ବରୁ ଚାଲୁଥିବା OpenAmer ବ୍ୟାକଏଣ୍ଡକୁ ଏହି ଆପ୍ ମାଧ୍ୟମରେ ନିୟନ୍ତ୍ରଣ କରିବାକୁ ଦୂରସ୍ଥ ଗେଟୱେ ବ୍ୟବହାର କରନ୍ତୁ। ଏକ ପ୍ରୋଫାଇଲ୍ ପାଇଁ ଅଲଗା ଦୂରସ୍ଥ ହୋଷ୍ଟ ନିର୍ଦ୍ଧାରଣ କରିବାକୁ ତଳେ ସେହି ପ୍ରୋଫାଇଲ୍ ବାଛନ୍ତୁ।',
+      intro:
+        'OpenAmer ଡେସ୍କଟପ୍ ସାଧାରଣତଃ ନିଜର ସ୍ଥାନୀୟ ଗେଟୱେ ଆରମ୍ଭ କରେ। ଅନ୍ୟ ଏକ କମ୍ପ୍ୟୁଟରରେ କିମ୍ବା ଏକ ବିଶ୍ୱସ୍ତ ପ୍ରକ୍ସି ପଛରେ ପୂର୍ବରୁ ଚାଲୁଥିବା OpenAmer ବ୍ୟାକଏଣ୍ଡକୁ ଏହି ଆପ୍ ମାଧ୍ୟମରେ ନିୟନ୍ତ୍ରଣ କରିବାକୁ ଦୂରସ୍ଥ ଗେଟୱେ ବ୍ୟବହାର କରନ୍ତୁ। ଏକ ପ୍ରୋଫାଇଲ୍ ପାଇଁ ଅଲଗା ଦୂରସ୍ଥ ହୋଷ୍ଟ ନିର୍ଦ୍ଧାରଣ କରିବାକୁ ତଳେ ସେହି ପ୍ରୋଫାଇଲ୍ ବାଛନ୍ତୁ।',
       appliesTo: 'ପ୍ରଯୁଜ୍ୟ',
       allProfiles: 'ସମସ୍ତ ପ୍ରୋଫାଇଲ୍',
       defaultConnection: 'ନିଜସ୍ୱ ଅଗ୍ରାଧିକାର ସେଟିଂ ନଥିବା ପ୍ରତ୍ୟେକ ପ୍ରୋଫାଇଲ୍ ପାଇଁ ପୂର୍ବନିର୍ଦ୍ଧାରିତ ସଂଯୋଗ।',
-      profileConnection: profile => `କେବଳ “${profile}” ସକ୍ରିୟ ପ୍ରୋଫାଇଲ୍ ଥିଲେ ଏହି ସଂଯୋଗ ବ୍ୟବହାର ହୁଏ। ଏହାର ଅଗ୍ରାଧିକାର ସେଟିଂ ହଟାଇବାକୁ ପୂର୍ବନିର୍ଦ୍ଧାରିତ ଗେଟୱେ ବ୍ୟବହାର କରନ୍ତୁ ବାଛନ୍ତୁ।`,
+      profileConnection: profile =>
+        `କେବଳ “${profile}” ସକ୍ରିୟ ପ୍ରୋଫାଇଲ୍ ଥିଲେ ଏହି ସଂଯୋଗ ବ୍ୟବହାର ହୁଏ। ଏହାର ଅଗ୍ରାଧିକାର ସେଟିଂ ହଟାଇବାକୁ ପୂର୍ବନିର୍ଦ୍ଧାରିତ ଗେଟୱେ ବ୍ୟବହାର କରନ୍ତୁ ବାଛନ୍ତୁ।`,
       envOverrideTitle: 'ପରିବେଶ ଚଳଗୁଡ଼ିକ ଏହି ଡେସ୍କଟପ୍ ଅଧିବେଶନକୁ ନିୟନ୍ତ୍ରଣ କରୁଛନ୍ତି।',
-      envOverrideDesc: 'ତଳେ ସଞ୍ଚିତ ସେଟିଂ ବ୍ୟବହାର କରିବାକୁ OPENAMER_DESKTOP_REMOTE_URL ଓ OPENAMER_DESKTOP_REMOTE_TOKEN ର ମୂଲ୍ୟ ହଟାନ୍ତୁ।',
+      envOverrideDesc:
+        'ତଳେ ସଞ୍ଚିତ ସେଟିଂ ବ୍ୟବହାର କରିବାକୁ OPENAMER_DESKTOP_REMOTE_URL ଓ OPENAMER_DESKTOP_REMOTE_TOKEN ର ମୂଲ୍ୟ ହଟାନ୍ତୁ।',
       cloudTitle: 'OpenAmer କ୍ଲାଉଡ୍',
       cloudSignInTitle: 'OpenAmer କ୍ଲାଉଡ୍',
       cloudOrgRole: role => `ଭୂମିକା: ${role}`,
@@ -380,10 +397,13 @@ export const or = defineLocale({
       signOut: 'ସାଇନ୍ ଆଉଟ୍ କରନ୍ତୁ',
       signInWith: provider => `${provider} ସହ ସାଇନ୍ ଇନ୍ କରନ୍ତୁ`,
       authTitle: 'ପ୍ରମାଣୀକରଣ',
-      authSignedInPassword: 'ଏହି ଗେଟୱେ ଏକ ଉପଯୋଗକର୍ତ୍ତା ନାମ ଓ ପାସୱାର୍ଡ ବ୍ୟବହାର କରେ। ଆପଣ ସାଇନ୍ ଇନ୍ କରିଛନ୍ତି; ଅଧିବେଶନ ଆପେ ଆପେ ନବୀକରଣ ହୁଏ।',
+      authSignedInPassword:
+        'ଏହି ଗେଟୱେ ଏକ ଉପଯୋଗକର୍ତ୍ତା ନାମ ଓ ପାସୱାର୍ଡ ବ୍ୟବହାର କରେ। ଆପଣ ସାଇନ୍ ଇନ୍ କରିଛନ୍ତି; ଅଧିବେଶନ ଆପେ ଆପେ ନବୀକରଣ ହୁଏ।',
       authSignedInOauth: 'ଏହି ଗେଟୱେ OAuth ବ୍ୟବହାର କରେ। ଆପଣ ସାଇନ୍ ଇନ୍ କରିଛନ୍ତି; ଅଧିବେଶନ ଆପେ ଆପେ ନବୀକରଣ ହୁଏ।',
-      authNeedsPassword: 'ଏହି ଗେଟୱେ ଏକ ଉପଯୋଗକର୍ତ୍ତା ନାମ ଓ ପାସୱାର୍ଡ ବ୍ୟବହାର କରେ। ଏହି ଡେସ୍କଟପ୍ ଆପ୍‌କୁ ଅନୁମତି ଦେବାକୁ ସାଇନ୍ ଇନ୍ କରନ୍ତୁ।',
-      authNeedsOauth: provider => `ଏହି ଗେଟୱେ OAuth ବ୍ୟବହାର କରେ। ଏହି ଡେସ୍କଟପ୍ ଆପ୍‌କୁ ଅନୁମତି ଦେବାକୁ ${provider} ସହ ସାଇନ୍ ଇନ୍ କରନ୍ତୁ।`,
+      authNeedsPassword:
+        'ଏହି ଗେଟୱେ ଏକ ଉପଯୋଗକର୍ତ୍ତା ନାମ ଓ ପାସୱାର୍ଡ ବ୍ୟବହାର କରେ। ଏହି ଡେସ୍କଟପ୍ ଆପ୍‌କୁ ଅନୁମତି ଦେବାକୁ ସାଇନ୍ ଇନ୍ କରନ୍ତୁ।',
+      authNeedsOauth: provider =>
+        `ଏହି ଗେଟୱେ OAuth ବ୍ୟବହାର କରେ। ଏହି ଡେସ୍କଟପ୍ ଆପ୍‌କୁ ଅନୁମତି ଦେବାକୁ ${provider} ସହ ସାଇନ୍ ଇନ୍ କରନ୍ତୁ।`,
       tokenTitle: 'ଅଧିବେଶନ ଟୋକେନ୍',
       tokenDesc: 'REST ଓ ୱେବସକେଟ୍ ପ୍ରବେଶ ପାଇଁ ବ୍ୟବହୃତ ଡ୍ୟାସବୋର୍ଡ ଅଧିବେଶନ ଟୋକେନ୍। ସଞ୍ଚିତ ଟୋକେନ୍ ରଖିବାକୁ ଖାଲି ଛାଡ଼ନ୍ତୁ।',
       existingToken: value => `ବିଦ୍ୟମାନ ଟୋକେନ୍ ${value}`,
@@ -416,17 +436,19 @@ export const or = defineLocale({
       applyFailed: 'ଗେଟୱେ ସେଟିଂସ୍ ଲାଗୁ କରିହେଲା ନାହିଁ',
       saveFailed: 'ଗେଟୱେ ସେଟିଂସ୍ ସଞ୍ଚୟ କରିହେଲା ନାହିଁ',
       sshTitle: 'SSH ମାଧ୍ୟମରେ ସଂଯୋଗ କରନ୍ତୁ',
-      sshDesc: 'OpenAmer କୁ SSH ମାଧ୍ୟମରେ ଦୂରସ୍ଥ ହୋଷ୍ଟରେ ଚାଲୁ କରି ଏହି ଆପ୍ ସହ ଟନେଲ୍ ଦ୍ୱାରା ସଂଯୋଗ କରାଯାଏ — ଆପଣଙ୍କୁ ନିଜେ କିଛି ଚାଲୁ କରିବାକୁ କିମ୍ବା ବାହାରୁ ପ୍ରବେଶ ପାଇଁ ଖୋଲିବାକୁ ପଡ଼ିବ ନାହିଁ। ହୋଷ୍ଟକୁ କି-ଆଧାରିତ SSH ପ୍ରବେଶ କାର୍ଯ୍ୟକ୍ଷମ ଥିବା ଆବଶ୍ୟକ।',
-      sshTrustHint: 'ପ୍ରଥମେ ମିଳିଥିବା ହୋଷ୍ଟ କିକୁ ବିଶ୍ୱସ୍ତ ମାନି ସ୍ଥିର କରାଯାଏ; ପରେ ଏହା ବଦଳିଲେ ସୁରକ୍ଷା ପାଇଁ ସଂଯୋଗ ବନ୍ଦ କରାଯାଏ।',
+      sshDesc:
+        'OpenAmer କୁ SSH ମାଧ୍ୟମରେ ଦୂରସ୍ଥ ହୋଷ୍ଟରେ ଚାଲୁ କରି ଏହି ଆପ୍ ସହ ଟନେଲ୍ ଦ୍ୱାରା ସଂଯୋଗ କରାଯାଏ — ଆପଣଙ୍କୁ ନିଜେ କିଛି ଚାଲୁ କରିବାକୁ କିମ୍ବା ବାହାରୁ ପ୍ରବେଶ ପାଇଁ ଖୋଲିବାକୁ ପଡ଼ିବ ନାହିଁ। ହୋଷ୍ଟକୁ କି-ଆଧାରିତ SSH ପ୍ରବେଶ କାର୍ଯ୍ୟକ୍ଷମ ଥିବା ଆବଶ୍ୟକ।',
+      sshTrustHint:
+        'ପ୍ରଥମେ ମିଳିଥିବା ହୋଷ୍ଟ କିକୁ ବିଶ୍ୱସ୍ତ ମାନି ସ୍ଥିର କରାଯାଏ; ପରେ ଏହା ବଦଳିଲେ ସୁରକ୍ଷା ପାଇଁ ସଂଯୋଗ ବନ୍ଦ କରାଯାଏ।',
       sshHostTitle: 'ହୋଷ୍ଟ',
       sshHostDesc: 'ବ୍ୟବହାରକାରୀ@ହୋଷ୍ଟ, କିମ୍ବା ~/.ssh/config ରେ ଥିବା ହୋଷ୍ଟର ବିକଳ୍ପ ନାମ।',
       sshHostPick: 'ଏକ ହୋଷ୍ଟ ବାଛନ୍ତୁ…',
-      sshReachable: (host, platform) => `ପହଞ୍ଚଯୋଗ୍ୟ: ${host} (${platform}) — OpenAmer ମିଳିଲା`,
+      sshReachable: (host, platform) => `ପହଞ୍ଚଯୋଗ୍ୟ: ${host} (${platform}) — OpenAmer ମିଳିଲା`
     },
     keys: {
       loading: 'API କୀ ଏବଂ କ୍ରେଡେନ୍ସିଆଲ୍ସ ଲୋଡ୍ ହେଉଛି...',
       failedLoad: 'API କୀ ଲୋଡ୍ ହେବାରେ ବିଫଳ ହେଲା',
-      empty: 'ଏହି ବର୍ଗରେ ଏପର୍ଯ୍ୟନ୍ତ କିଛି କନଫିଗର୍ ହୋଇନାହିଁ।',
+      empty: 'ଏହି ବର୍ଗରେ ଏପର୍ଯ୍ୟନ୍ତ କିଛି କନଫିଗର୍ ହୋଇନାହିଁ।'
     },
     mcp: {
       loading: 'MCP ସର୍ଭରଗୁଡ଼ିକ ଲୋଡ୍ ହେଉଛି...',
@@ -478,7 +500,8 @@ export const or = defineLocale({
       catalogInstallFailed: name => `${name} ସଂସ୍ଥାପନ ହୋଇପାରିଲା ନାହିଁ`,
       catalogEnvPrompt: name => `${name} ପାଇଁ ପରିଚୟ ପ୍ରମାଣ ଆବଶ୍ୟକ`,
       catalogEnvRequired: 'ସଂସ୍ଥାପନ ପୂର୍ବରୁ ଆବଶ୍ୟକ ମୂଲ୍ୟଗୁଡ଼ିକ ପୂରଣ କରନ୍ତୁ।',
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} ସକ୍ଷମ`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} ସକ୍ଷମ`,
       statusConnecting: 'ସଂଯୋଗ ହେଉଛି…',
       statusNeedsAuth: 'ପ୍ରମାଣୀକରଣ ଆବଶ୍ୟକ',
       statusError: 'ତ୍ରୁଟି',
@@ -491,7 +514,7 @@ export const or = defineLocale({
       unsavedConnect: 'ସଞ୍ଚୟ ହୋଇନାହିଁ — ସଂଯୋଗ କରିବାକୁ mcp.json ସଞ୍ଚୟ କରନ୍ତୁ।',
       enableTool: tool => `${tool} ସକ୍ଷମ କରନ୍ତୁ`,
       disableTool: tool => `${tool} ଅକ୍ଷମ କରନ୍ତୁ`,
-      noOutput: 'ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ଫଳାଫଳ ନାହିଁ।',
+      noOutput: 'ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ଫଳାଫଳ ନାହିଁ।'
     },
     searchPlaceholder: {
       keys: 'API କୀ ଖୋଜନ୍ତୁ...',
@@ -499,25 +522,26 @@ export const or = defineLocale({
       sessions: 'ଆର୍କାଇଭ୍ ହୋଇଥିବା ସେସନ୍ ଖୋଜନ୍ତୁ...',
       about: 'OpenAmer ଡେସ୍କଟପ୍ ବିଷୟରେ',
       config: 'ସେଟିଂସ୍ ଖୋଜନ୍ତୁ...',
-      gateway: 'ଗେଟୱେ ସଂଯୋଗ...',
+      gateway: 'ଗେଟୱେ ସଂଯୋଗ...'
     },
     modeOptions: {
       light: {
         label: 'ହାଲୁକା',
-        description: 'ଉଜ୍ଜ୍ୱଳ ଡେସ୍କଟପ୍ ପୃଷ୍ଠ',
+        description: 'ଉଜ୍ଜ୍ୱଳ ଡେସ୍କଟପ୍ ପୃଷ୍ଠ'
       },
       dark: {
         label: 'ଅନ୍ଧାର',
-        description: 'କମ୍ ଝଲସା କାର୍ଯ୍ୟକ୍ଷେତ୍ର',
+        description: 'କମ୍ ଝଲସା କାର୍ଯ୍ୟକ୍ଷେତ୍ର'
       },
       system: {
         label: 'ସିଷ୍ଟମ',
-        description: 'OS ରୂପ ଅନୁସରଣ କରନ୍ତୁ',
-      },
+        description: 'OS ରୂପ ଅନୁସରଣ କରନ୍ତୁ'
+      }
     },
     appearance: {
       title: 'ରୂପ',
-      intro: 'ଏଗୁଡ଼ିକ କେବଳ ଡେସ୍କଟପ୍ ପାଇଁ ପ୍ରଦର୍ଶନ ପସନ୍ଦ। ମୋଡ୍ ଉଜ୍ଜ୍ୱଳତା ନିୟନ୍ତ୍ରଣ କରେ; ଥିମ୍ ଆକ୍ସେଣ୍ଟ ପ୍ୟାଲେଟ୍ ଏବଂ ଚାଟ୍ ପୃଷ୍ଠ ଷ୍ଟାଇଲିଂ ନିୟନ୍ତ୍ରଣ କରେ।',
+      intro:
+        'ଏଗୁଡ଼ିକ କେବଳ ଡେସ୍କଟପ୍ ପାଇଁ ପ୍ରଦର୍ଶନ ପସନ୍ଦ। ମୋଡ୍ ଉଜ୍ଜ୍ୱଳତା ନିୟନ୍ତ୍ରଣ କରେ; ଥିମ୍ ଆକ୍ସେଣ୍ଟ ପ୍ୟାଲେଟ୍ ଏବଂ ଚାଟ୍ ପୃଷ୍ଠ ଷ୍ଟାଇଲିଂ ନିୟନ୍ତ୍ରଣ କରେ।',
       colorMode: 'ରଙ୍ଗ ମୋଡ୍',
       colorModeDesc: 'ଏକ ସ୍ଥିର ମୋଡ୍ ବାଛନ୍ତୁ କିମ୍ବା OpenAmer କୁ ଆପଣଙ୍କ ସିଷ୍ଟମ ସେଟିଂ ଅନୁସରଣ କରିବାକୁ ଦିଅନ୍ତୁ।',
       toolViewTitle: 'ଟୁଲ୍ କଲ୍ ପ୍ରଦର୍ଶନ',
@@ -528,7 +552,8 @@ export const or = defineLocale({
       backdropTitle: 'ଚାଟ୍ ବ୍ୟାକଡ୍ରପ୍',
       backdropDesc: 'ବାର୍ତ୍ତାଳାପ ପଛରେ ଥିବା ଅସ୍ପଷ୍ଟ ପ୍ରତିମୂର୍ତ୍ତି ଚିତ୍ର।',
       embedsTitle: 'ଇନଲାଇନ୍ ଏମ୍ବେଡ୍',
-      embedsDesc: 'YouTube, X, … ପରି ତୃତୀୟ-ପକ୍ଷ ସାଇଟ୍‌ରୁ ସମୃଦ୍ଧ ପ୍ରିଭ୍ୟୁ ଲୋଡ୍ ହୁଏ। ପଚାରନ୍ତୁ ପ୍ରତ୍ୟେକଟିକୁ ଅନୁମତି ଦେବା ପର୍ଯ୍ୟନ୍ତ ଏକ ପ୍ଲେସହୋଲ୍ଡର ଦେଖାଏ; ସର୍ବଦା ସେଗୁଡ଼ିକୁ ସ୍ୱଚାଳିତଭାବେ ଲୋଡ୍ କରେ; ବନ୍ଦ ସାଧାରଣ ଲିଙ୍କ୍ ରଖେ।',
+      embedsDesc:
+        'YouTube, X, … ପରି ତୃତୀୟ-ପକ୍ଷ ସାଇଟ୍‌ରୁ ସମୃଦ୍ଧ ପ୍ରିଭ୍ୟୁ ଲୋଡ୍ ହୁଏ। ପଚାରନ୍ତୁ ପ୍ରତ୍ୟେକଟିକୁ ଅନୁମତି ଦେବା ପର୍ଯ୍ୟନ୍ତ ଏକ ପ୍ଲେସହୋଲ୍ଡର ଦେଖାଏ; ସର୍ବଦା ସେଗୁଡ଼ିକୁ ସ୍ୱଚାଳିତଭାବେ ଲୋଡ୍ କରେ; ବନ୍ଦ ସାଧାରଣ ଲିଙ୍କ୍ ରଖେ।',
       embedsAsk: 'ପଚାରନ୍ତୁ',
       embedsAlways: 'ସର୍ବଦା',
       embedsOff: 'ବନ୍ଦ',
@@ -539,7 +564,8 @@ export const or = defineLocale({
       themeTitle: 'ଥିମ୍',
       themeDesc: 'କେବଳ ଡେସ୍କଟପ୍ ପ୍ୟାଲେଟ୍। ମନୋନୀତ ମୋଡ୍ ଉପରେ ଲାଗୁ ହୁଏ।',
       installTitle: 'VS Code ରୁ ଇନଷ୍ଟଲ୍ କରନ୍ତୁ',
-      installDesc: 'ଏହାର ରଙ୍ଗ ଥିମ୍କୁ ଡେସ୍କଟପ୍ ପ୍ୟାଲେଟ୍କୁ ରୂପାନ୍ତର କରିବାକୁ ଏକ Marketplace ଏକ୍ସଟେନ୍ସନ୍ ଆଇଡି ପେଷ୍ଟ କରନ୍ତୁ (ଯଥା dracula-theme.theme-dracula)।',
+      installDesc:
+        'ଏହାର ରଙ୍ଗ ଥିମ୍କୁ ଡେସ୍କଟପ୍ ପ୍ୟାଲେଟ୍କୁ ରୂପାନ୍ତର କରିବାକୁ ଏକ Marketplace ଏକ୍ସଟେନ୍ସନ୍ ଆଇଡି ପେଷ୍ଟ କରନ୍ତୁ (ଯଥା dracula-theme.theme-dracula)।',
       installButton: 'ଇନଷ୍ଟଲ୍ କରନ୍ତୁ',
       installing: 'ଇନଷ୍ଟଲ୍ ହେଉଛି…',
       installError: 'ସେହି ଥିମ୍ ଇନଷ୍ଟଲ୍ କରାଯାଇପାରିଲା ନାହିଁ।',
@@ -547,8 +573,10 @@ export const or = defineLocale({
       importedBadge: 'ଆମଦାନୀ ହୋଇଛି',
       pet: {
         title: 'ପୋଷା',
-        intro: 'ଏକ ଚଳନ୍ତା ପେଟ୍‌ଡେକ୍ସ ଶୁଭଙ୍କର ଆପଣାନ୍ତୁ, ଯାହା ଆପ୍ ଉପରେ ଭାସି ରହେ ଓ OpenAmerର କାମ ଅନୁସାରେ ପ୍ରତିକ୍ରିୟା କରେ — ଉପକରଣ ଚାଲିବାବେଳେ ଦୌଡ଼େ, ସଫଳ ହେଲେ ଉତ୍ସବ କରେ, ତ୍ରୁଟି ହେଲେ ମୁହଁ ଫୁଲାଏ।',
-        restartHint: 'ପୋଷା ପ୍ରାଣୀଙ୍କ ପାଇଁ ଆପ୍ ପୁନଃଚାଳନ ଆବଶ୍ୟକ — ଏହି ସୁବିଧା ଯୋଡ଼ାଯିବା ପୂର୍ବରୁ ଆପ୍ ଚାଲୁ ହୋଇଥିଲା। OpenAmer ବନ୍ଦ କରି ପୁଣି ଖୋଲନ୍ତୁ, ତାପରେ ଏଠାକୁ ଫେରନ୍ତୁ।',
+        intro:
+          'ଏକ ଚଳନ୍ତା ପେଟ୍‌ଡେକ୍ସ ଶୁଭଙ୍କର ଆପଣାନ୍ତୁ, ଯାହା ଆପ୍ ଉପରେ ଭାସି ରହେ ଓ OpenAmerର କାମ ଅନୁସାରେ ପ୍ରତିକ୍ରିୟା କରେ — ଉପକରଣ ଚାଲିବାବେଳେ ଦୌଡ଼େ, ସଫଳ ହେଲେ ଉତ୍ସବ କରେ, ତ୍ରୁଟି ହେଲେ ମୁହଁ ଫୁଲାଏ।',
+        restartHint:
+          'ପୋଷା ପ୍ରାଣୀଙ୍କ ପାଇଁ ଆପ୍ ପୁନଃଚାଳନ ଆବଶ୍ୟକ — ଏହି ସୁବିଧା ଯୋଡ଼ାଯିବା ପୂର୍ବରୁ ଆପ୍ ଚାଲୁ ହୋଇଥିଲା। OpenAmer ବନ୍ଦ କରି ପୁଣି ଖୋଲନ୍ତୁ, ତାପରେ ଏଠାକୁ ଫେରନ୍ତୁ।',
         on: 'ଚାଲୁ',
         off: 'ବନ୍ଦ',
         scaleTitle: 'ଆକାର',
@@ -558,7 +586,7 @@ export const or = defineLocale({
         chooseTitle: 'ଏକ ପୋଷା ପ୍ରାଣୀ ବାଛନ୍ତୁ',
         chooseDesc: 'ଗୋଟିଏ ବାଛିଲେ ତାହା ସ୍ଥାପିତ ହୁଏ (ଆବଶ୍ୟକ ହେଲେ) ଓ ସକ୍ରିୟ ହୁଏ।',
         searchPlaceholder: 'ପୋଷା ପ୍ରାଣୀ ଖୋଜନ୍ତୁ…',
-        unreachable: "ପେଟଡେକ୍ସ ଗ୍ୟାଲେରୀ ସହ ସଂଯୋଗ ହୋଇପାରିଲା ନାହିଁ। ଆପଣଙ୍କ ସଂଯୋଗ ଯାଞ୍ଚ କରି ଏହି ପୃଷ୍ଠା ପୁଣି ଖୋଲନ୍ତୁ।",
+        unreachable: 'ପେଟଡେକ୍ସ ଗ୍ୟାଲେରୀ ସହ ସଂଯୋଗ ହୋଇପାରିଲା ନାହିଁ। ଆପଣଙ୍କ ସଂଯୋଗ ଯାଞ୍ଚ କରି ଏହି ପୃଷ୍ଠା ପୁଣି ଖୋଲନ୍ତୁ।',
         noMatch: query => `"${query}" ସହ ମେଳ ଖାଉଥିବା ପୋଷା ପ୍ରାଣୀ ନାହିଁ।`,
         installedTag: 'ସଂସ୍ଥାପିତ',
         generatedTag: 'ତିଆରି ହୋଇଛି',
@@ -567,7 +595,7 @@ export const or = defineLocale({
         uninstall: name => `${name} ଅପସାରଣ କରନ୍ତୁ`,
         delete: name => `${name} ବିଲୋପ କରନ୍ତୁ`,
         deleteTitle: name => `${name} ବିଲୋପ କରିବେ?`,
-        deleteBody: "ଏହା ପୋଷା ପ୍ରାଣୀକୁ ସ୍ଥାୟୀ ଭାବେ ବିଲୋପ କରିବ — ଏହାକୁ ପୁଣି ସଂସ୍ଥାପନ କରିହେବ ନାହିଁ।",
+        deleteBody: 'ଏହା ପୋଷା ପ୍ରାଣୀକୁ ସ୍ଥାୟୀ ଭାବେ ବିଲୋପ କରିବ — ଏହାକୁ ପୁଣି ସଂସ୍ଥାପନ କରିହେବ ନାହିଁ।',
         deleteConfirm: 'ବିଲୋପ କରନ୍ତୁ',
         rename: name => `${name}ର ନାମ ବଦଳାନ୍ତୁ`,
         renameTitle: 'ପୋଷା ପ୍ରାଣୀର ନାମ ବଦଳାନ୍ତୁ',
@@ -580,19 +608,21 @@ export const or = defineLocale({
         exportFailed: slug => `${slug}କୁ ରପ୍ତାନି କରିହେଲା ନାହିଁ`,
         noneAvailable: 'ଏବେ ଚାଲୁ କରିବାକୁ କୌଣସି ପୋଷା ପ୍ରାଣୀ ଉପଲବ୍ଧ ନାହିଁ।',
         turnOnFailed: 'ପୋଷା ପ୍ରାଣୀକୁ ଚାଲୁ କରିହେଲା ନାହିଁ।',
-        turnOffFailed: 'ପୋଷା ପ୍ରାଣୀକୁ ବନ୍ଦ କରିହେଲା ନାହିଁ।',
+        turnOffFailed: 'ପୋଷା ପ୍ରାଣୀକୁ ବନ୍ଦ କରିହେଲା ନାହିଁ।'
       },
-      uiScaleDesc: (percent: number) => `ସମଗ୍ର ଆପ୍‌ର ଲେଖା ଓ ନିୟନ୍ତ୍ରଣର ଆକାର ବଦଳାଏ। କମାଣ୍ଡ/କଣ୍ଟ୍ରୋଲ୍ ସହିତ +, - ଓ ୦ ମଧ୍ୟ କାମ କରେ। ବର୍ତ୍ତମାନ: ${percent}%।`,
+      uiScaleDesc: (percent: number) =>
+        `ସମଗ୍ର ଆପ୍‌ର ଲେଖା ଓ ନିୟନ୍ତ୍ରଣର ଆକାର ବଦଳାଏ। କମାଣ୍ଡ/କଣ୍ଟ୍ରୋଲ୍ ସହିତ +, - ଓ ୦ ମଧ୍ୟ କାମ କରେ। ବର୍ତ୍ତମାନ: ${percent}%।`,
       embedsReset: (count: number) => `ପୁନଃସ୍ଥାପନ ${count} ଅନୁମୋଦିତ ${count === 1 ? 'service' : 'services'}`,
       themeProfileNote: profile => `${profile} ପ୍ରୋଫାଇଲ୍ ପାଇଁ ସଞ୍ଚିତ — ପ୍ରତ୍ୟେକ ପ୍ରୋଫାଇଲ୍ ନିଜସ୍ୱ ଥିମ୍ ରଖେ।`,
       installPlaceholder: 'ପ୍ରକାଶକ.ବିସ୍ତାର',
-      installed: name => `“${name}” ସ୍ଥାପିତ ହେଲା।`,
+      installed: name => `“${name}” ସ୍ଥାପିତ ହେଲା।`
     },
     toolsets: {
       notSet: 'ସେଟ୍ କରାଯାଇନି',
       selectedTitle: 'ପ୍ରବାଇଡର ବାଛିଛନ୍ତି',
       failedLoad: 'ଟୁଲ କନ୍ଫିଗ୍ୟୁରେସନ ଲୋଡ ହେବାରୁ ବିଫଳ',
-      noProviderOptions: 'ଏହି ଟୁଲସେଟରେ କୌଣସି ପ୍ରବାଇଡର ବିକଳ୍ପ ନାହିଁ — ଏହାକୁ ସକ୍ରିୟ କରନ୍ତୁ, ତାହା ଆପଣଙ୍କ ବର୍ତ୍ତମାନ ସେଟପ୍ ସହ କାମ କରିବ।',
+      noProviderOptions:
+        'ଏହି ଟୁଲସେଟରେ କୌଣସି ପ୍ରବାଇଡର ବିକଳ୍ପ ନାହିଁ — ଏହାକୁ ସକ୍ରିୟ କରନ୍ତୁ, ତାହା ଆପଣଙ୍କ ବର୍ତ୍ତମାନ ସେଟପ୍ ସହ କାମ କରିବ।',
       noProviders: 'ଏହି ଟୁଲସେଟର ପାଇଁ ବର୍ତ୍ତମାନରେ କୌଣସି ପ୍ରବାଇଡର ଉପଲବ୍ଧ ନାହିଁ।',
       ready: 'ପ୍ରସ୍ତୁତ',
       needsSignIn: 'ସାଇନ୍ ଇନ ଆବଶ୍ୟକ',
@@ -634,7 +664,7 @@ export const or = defineLocale({
         selectedTitle: 'ବ୍ୟାକଏଣ୍ଡ ବଛାଯାଇଛି',
         selectedMessage: backend => `ଟର୍ମିନାଲ ନିର୍ଦ୍ଦେଶ ଏବେ ${backend} ମାଧ୍ୟମରେ ଚାଲିବ। ନୂଆ ଅଧିବେଶନରେ ଲାଗୁ ହେବ।`,
         failedSelect: backend => `${backend} ବାଛିବାରେ ବିଫଳ`,
-        needsSetupHint: 'ଆପଣ ଏବେ ଏହି ବ୍ୟାକଏଣ୍ଡ ବାଛିପାରିବେ — ସେଟଅପ୍ ସମ୍ପୂର୍ଣ୍ଣ ହେବା ପର୍ଯ୍ୟନ୍ତ ନିର୍ଦ୍ଦେଶ ବିଫଳ ହେବ।',
+        needsSetupHint: 'ଆପଣ ଏବେ ଏହି ବ୍ୟାକଏଣ୍ଡ ବାଛିପାରିବେ — ସେଟଅପ୍ ସମ୍ପୂର୍ଣ୍ଣ ହେବା ପର୍ଯ୍ୟନ୍ତ ନିର୍ଦ୍ଦେଶ ବିଫଳ ହେବ।'
       },
       loadingConfig: 'କନ୍ଫିଗୁରେସନ ଲୋଡ ହେଉଛି',
       savedTitle: 'କ୍ରେଡେଣ୍ଟିଆଲ ସାଭରିତ',
@@ -648,8 +678,10 @@ export const or = defineLocale({
       removeConfirm: key => `.ଇଏନ୍‌ଭିରୁ ${key} ହଟାଇବେ?`,
       selectedMessage: provider => `${provider} ଏବେ ସକ୍ରିୟ ଅଛି।`,
       failedSelect: provider => `${provider} ବାଛିବାରେ ବିଫଳ`,
-      openamerAuthNeededMessage: provider => `${provider} ସଞ୍ଚିତ ହୋଇଛି, କିନ୍ତୁ ଆପଣ OpenAmer ପୋର୍ଟାଲ୍‌ରେ ସାଇନ୍ ଇନ୍ ନ କରିବା ଯାଏଁ ସକ୍ରିୟ ହେବ ନାହିଁ।`,
-      postSetupHint: step => `ଏହି ବ୍ୟାକ୍‌ଏଣ୍ଡ୍ ପାଇଁ ଥରେ ସଂସ୍ଥାପନ କରିବା ଆବଶ୍ୟକ (${step})। ଏହି କମ୍ପ୍ୟୁଟରରେ ଚାଲେ — କିଛି ମିନିଟ୍ ଲାଗିପାରେ।`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} ସଞ୍ଚିତ ହୋଇଛି, କିନ୍ତୁ ଆପଣ OpenAmer ପୋର୍ଟାଲ୍‌ରେ ସାଇନ୍ ଇନ୍ ନ କରିବା ଯାଏଁ ସକ୍ରିୟ ହେବ ନାହିଁ।`,
+      postSetupHint: step =>
+        `ଏହି ବ୍ୟାକ୍‌ଏଣ୍ଡ୍ ପାଇଁ ଥରେ ସଂସ୍ଥାପନ କରିବା ଆବଶ୍ୟକ (${step})। ଏହି କମ୍ପ୍ୟୁଟରରେ ଚାଲେ — କିଛି ମିନିଟ୍ ଲାଗିପାରେ।`,
       postSetupCompleteMessage: step => `${step} ସଂସ୍ଥାପିତ ହୋଇଛି।`,
       postSetupErrorMessage: step => `${step} ଲଗ୍ ଯାଞ୍ଚ କରନ୍ତୁ।`,
       postSetupFailed: step => `${step} ସେଟ୍‌ଅପ୍ ଚଲାଇବାରେ ବିଫଳ`,
@@ -659,7 +691,7 @@ export const or = defineLocale({
       failedSelectCapability: provider => `${provider} ସେଟ୍ କରିବାରେ ବିଫଳ`,
       modelCount: count => `${count} ମଡେଲ୍${count === 1 ? '' : 's'}`,
       modelSelectedMessage: model => `${model} ନୂଆ ଅଧିବେଶନରେ ଲାଗୁ ହେବ।`,
-      failedSelectModel: model => `${model} ବାଛିବାରେ ବିଫଳ`,
+      failedSelectModel: model => `${model} ବାଛିବାରେ ବିଫଳ`
     },
     providers: {
       connectAnother: 'ଅନ୍ୟ ଏକ ପ୍ରଭାଗତା ଯୋଡ଼ନ୍ତୁ',
@@ -672,38 +704,44 @@ export const or = defineLocale({
       noKeysMatch: 'ଆପଣଙ୍କ ଖୋଜରେ କୌଣସି ପ୍ରଭାଗତା ମେଳ ଖାଇନଥିବା ନାହିଁ।',
       localEndpoint: {
         title: 'ସ୍ଥାନୀୟ / କଷ୍ଟମ ଏଣ୍ଡପୋଇଣ୍ଟ',
-        description: '`OpenAmer` କୁ ଯେକୌଣସି OpenAI-ସମର୍ତ୍ତ ଏଣ୍ଡପୋଇଣ୍ଟ (Zyphra, vLLM, llama.cpp, Ollama, ଇତ୍ୟାଦି) ଅଭିସର୍ଦ୍ଦିଭିତ କରନ୍ତୁ।',
+        description:
+          '`OpenAmer` କୁ ଯେକୌଣସି OpenAI-ସମର୍ତ୍ତ ଏଣ୍ଡପୋଇଣ୍ଟ (Zyphra, vLLM, llama.cpp, Ollama, ଇତ୍ୟାଦି) ଅଭିସର୍ଦ୍ଦିଭିତ କରନ୍ତୁ।'
       },
       loading: 'ପ୍ରଭାଗତା ଲୋଡ ହେଉଛି...',
       connectAccount: 'ଏକ ଖାତା ସଂଯୋଗ କରନ୍ତୁ',
       haveApiKey: 'ଏହା ବଦଳରେ API କୀ ଅଛି କି?',
-      intro: 'ସଦସ୍ୟତା ସହ ସାଇନ୍ ଇନ୍ କରନ୍ତୁ — API କୀ କପି କରିବା ଦରକାର ନାହିଁ। OpenAmer ଏହି ଆପ୍‌ରେ ଆପଣଙ୍କ ପାଇଁ ବ୍ରାଉଜର୍ ସାଇନ୍ ଇନ୍ କରାଏ।',
+      intro:
+        'ସଦସ୍ୟତା ସହ ସାଇନ୍ ଇନ୍ କରନ୍ତୁ — API କୀ କପି କରିବା ଦରକାର ନାହିଁ। OpenAmer ଏହି ଆପ୍‌ରେ ଆପଣଙ୍କ ପାଇଁ ବ୍ରାଉଜର୍ ସାଇନ୍ ଇନ୍ କରାଏ।',
       connected: 'ସଂଯୁକ୍ତ',
       collapse: 'ସଙ୍କୁଚିତ କରନ୍ତୁ',
       removeConfirm: provider => `${provider} ହଟାଇବେ କି?`,
       removeExternalGeneric: provider => `${provider} ଏହାର ନିଜସ୍ୱ CLI ଦ୍ୱାରା ପରିଚାଳିତ — ସେଠାରେ ଏହାକୁ ହଟାନ୍ତୁ।`,
       removeKeyManaged: provider => `${provider} ଏକ API କୀ ଦ୍ୱାରା ବିନ୍ୟାସିତ। API କୀଗୁଡ଼ିକରୁ ଏହାକୁ ହଟାନ୍ତୁ।`,
-      removeTerminalConfirm: (provider, command) => `${provider} ର ସଂଯୋଗ ବିଚ୍ଛିନ୍ନ କରିବେ କି? ପ୍ରମାଣପତ୍ର ହଟାଇବାକୁ ଏହା ଟର୍ମିନାଲ୍‌ରେ "${command}" ଚଲାଏ।`,
+      removeTerminalConfirm: (provider, command) =>
+        `${provider} ର ସଂଯୋଗ ବିଚ୍ଛିନ୍ନ କରିବେ କି? ପ୍ରମାଣପତ୍ର ହଟାଇବାକୁ ଏହା ଟର୍ମିନାଲ୍‌ରେ "${command}" ଚଲାଏ।`,
       removeTerminalRunning: provider => `ଟର୍ମିନାଲ୍‌ରେ ${provider} ସଂଯୋଗ ବିଚ୍ଛିନ୍ନ କରାଯାଉଛି…`,
       removedMessage: provider => `${provider} ହଟାଗଲା।`,
-      failedRemove: provider => `${provider} ହଟାଇ ହେଲା ନାହିଁ`,
+      failedRemove: provider => `${provider} ହଟାଇ ହେଲା ନାହିଁ`
     },
     sessions: {
       loading: 'ଆର୍କାଇଭଡ ସେସନ୍ ଲୋଡ ହେଉଛି…',
       archivedTitle: 'ଆର୍କାଇଭଡ ସେସନ୍',
-      archivedIntro: 'ଆର୍କାଇଭଡ ଚାଟ୍ ସାଇଡବାରରୁ ଲୁଚିଥିବା ହେଲେ ମଧୁ ସବୁ ମେସେଜ ରହେ। ଆର୍କାଇଭଡ କରିବାକୁ ସାଇଡବାରରେ ଥିବା ଚାଟ� Ctrl/⌘-କ୍ଲିକ କରନ୍ତୁ।',
+      archivedIntro:
+        'ଆର୍କାଇଭଡ ଚାଟ୍ ସାଇଡବାରରୁ ଲୁଚିଥିବା ହେଲେ ମଧୁ ସବୁ ମେସେଜ ରହେ। ଆର୍କାଇଭଡ କରିବାକୁ ସାଇଡବାରରେ ଥିବା ଚାଟ� Ctrl/⌘-କ୍ଲିକ କରନ୍ତୁ।',
       emptyArchivedTitle: 'କିଛି ଆର୍କାଇଭଡ ନାହିଁ',
       emptyArchivedDesc: 'ଏଠାରେ ଲୁଚାଇବାକୁ ଚାଟ� ଆର୍କାଇଭଡ କରନ୍ତୁ।',
       unarchive: 'ଆର୍କାଇଭଡ ବାହାର କରନ୍ତୁ',
       deletePermanently: 'ସବୁଶେଷ ମାରିଦିଅନ୍ତୁ',
       restored: 'ପୁନରୁଦ୍ଧାର',
       autoArchiveTitle: 'ଅକ୍ରିୟ ଚାଟ୍ ସ୍ୱତଃକ୍ରିୟ ଆର୍କାଇଭଡ କରନ୍ତୁ',
-      autoArchiveDesc: 'ଆପଣ ଅନେ ଦିନରୁ ବ୍ୟବହାର କରିନଥିବା ଚାଟ� ସ୍ୱତଃକ୍ରିୟ ଆର୍କାଇଭଡ କରନ୍ତୁ। ପିନ୍ କରାଯାଇଥିବା ଚାଟ� କେବେ ଆର୍କାଇଭଡ ହୁଏ ନାହିଁ, ଏବଂ କିଛି ମାରାଯାଇ ନାହିଁ — ଆର୍କାଇଭଡ ଚାଟ� କେବଳ ଏଠାକୁ ସ୍ଥାନାନ୍ତର ହୁଏ।',
+      autoArchiveDesc:
+        'ଆପଣ ଅନେ ଦିନରୁ ବ୍ୟବହାର କରିନଥିବା ଚାଟ� ସ୍ୱତଃକ୍ରିୟ ଆର୍କାଇଭଡ କରନ୍ତୁ। ପିନ୍ କରାଯାଇଥିବା ଚାଟ� କେବେ ଆର୍କାଇଭଡ ହୁଏ ନାହିଁ, ଏବଂ କିଛି ମାରାଯାଇ ନାହିଁ — ଆର୍କାଇଭଡ ଚାଟ� କେବଳ ଏଠାକୁ ସ୍ଥାନାନ୍ତର ହୁଏ।',
       autoArchiveDaysLabel: 'ଆର୍କାଇଭଡ କରନ୍ତୁ',
       autoArchiveDaysUnit: 'ନିଷ୍କ୍ରିୟତାର ଦିନ',
       autoArchiveFailed: 'ସ୍ୱତଃ-ଆର୍କାଇଭଡ ଅପଡେଟ କରିବାଯାଇ ପାରିଲେ ନାହିଁ',
       defaultDirTitle: 'ଡିଫଲ୍ଟ ପ୍ରଜେକ୍ଟ ଡାଇରେକ୍ଟୋରୀ',
-      defaultDirDesc: 'ଅନ୍ୟ ନିର୍ବାଚନ ନକରିବା ପର୍ଯ୍ୟନ୍ତ ନୂଆ ସେସନ୍ ଏହି ଫୋଲ୍ଡରରେ ଆରମ୍ଭ ହେବ। ହୋମ ଡାଇରେକ୍ଟୋରୀ ବ୍ୟବହାର କରିବାକୁ ଖାଲି ରଖନ୍ତୁ।',
+      defaultDirDesc:
+        'ଅନ୍ୟ ନିର୍ବାଚନ ନକରିବା ପର୍ଯ୍ୟନ୍ତ ନୂଆ ସେସନ୍ ଏହି ଫୋଲ୍ଡରରେ ଆରମ୍ଭ ହେବ। ହୋମ ଡାଇରେକ୍ଟୋରୀ ବ୍ୟବହାର କରିବାକୁ ଖାଲି ରଖନ୍ତୁ।',
       defaultDirUpdated: 'ଡିଫଲ୍ଟ ପ୍ରଜେକ୍ଟ ଡାଇରେକ୍ଟୋରୀ ଅପଡେଟ ହେଲା — ଏହିକୁ ଲାଗୁ କରିବାକୁ ନୂଆ ଚାଟ� ଆରମ୍ଭ କରନ୍ତୁ (Ctrl/⌘+N)',
       change: 'ବଦଳାନ୍ତୁ',
       choose: 'ବାଛନ୍ତୁ',
@@ -716,7 +754,7 @@ export const or = defineLocale({
       clearDirFailed: 'ଡିଫଲ୍ଟ ଡାଇରେକ୍ଟୋରୀ ସଫା କରିବାଯାଇ ପାରିଲେ ନାହିଁ',
       messages: count => `${count} ${count === 1 ? 'message' : 'messages'}`,
       deleteConfirm: title => `"${title}" ସ୍ଥାୟୀ ଭାବେ ବିଲୋପ କରିବେ? ଏହାକୁ ପୂର୍ବବତ୍ କରିହେବ ନାହିଁ।`,
-      defaultsTo: label => `ପୂର୍ବନିର୍ଦ୍ଧାରିତ ମୂଲ୍ୟ ${label}।`,
+      defaultsTo: label => `ପୂର୍ବନିର୍ଦ୍ଧାରିତ ମୂଲ୍ୟ ${label}।`
     },
     closeSettings: 'Zamknij ustawienia',
     exportConfig: 'Eksportuj konfigurację',
@@ -740,11 +778,12 @@ export const or = defineLocale({
       about: 'O programie',
       billing: 'Rozliczenia',
       notifications: 'ବିଜ୍ଞପ୍ତି',
-      plugins: 'Wtyczki',
+      plugins: 'Wtyczki'
     },
     plugins: {
       title: 'Wtyczki aplikacji',
-      blurb: 'Rozszerzenia UI załadowane do aplikacji — dołączone do wersji lub umieszczone w folderze desktop-plugins (w tym te zapisane przez OpenAmer). Wyłączenie usuwa wtyczkę w czasie rzeczywistym i pozostaje po restarcie.',
+      blurb:
+        'Rozszerzenia UI załadowane do aplikacji — dołączone do wersji lub umieszczone w folderze desktop-plugins (w tym te zapisane przez OpenAmer). Wyłączenie usuwa wtyczkę w czasie rzeczywistym i pozostaje po restarcie.',
       count: n => `${n} ସଂସ୍ଥାପିତ`,
       openFolder: 'Otwórz folder wtyczek',
       rescan: 'Skanuj ponownie',
@@ -756,50 +795,52 @@ export const or = defineLocale({
       kinds: {
         bundled: 'dołączone',
         disk: 'na dysku',
-        runtime: 'ଚାଳନ ସମୟ',
+        runtime: 'ଚାଳନ ସମୟ'
       },
-      manage: 'ଏଜେଣ୍ଟ ପ୍ଲଗିନ୍ ଚାଳନା',
+      manage: 'ଏଜେଣ୍ଟ ପ୍ଲଗିନ୍ ଚାଳନା'
     },
     notifications: {
       title: 'ବିଜ୍ଞପ୍ତି',
-      intro: 'Natywne powiadomienia systemowe, oddzielne od powiadomień w aplikacji. Są one lokalne dla urządzenia — każdy komputer przechowuje własne ustawienia.',
+      intro:
+        'Natywne powiadomienia systemowe, oddzielne od powiadomień w aplikacji. Są one lokalne dla urządzenia — każdy komputer przechowuje własne ustawienia.',
       enableAll: 'Włącz powiadomienia',
       enableAllDesc: 'Główny przełącznik. Wyłącz go, aby wyciszyć wszystkie poniższe powiadomienia.',
       focusedHint: 'Alerty o ukończeniu działają tylko wtedy, gdy OpenAmer jest w tle.',
       kinds: {
         approval: {
           label: 'Wymagana zgoda',
-          description: 'Polecenie oczekuje na Twoją zgodę lub odrzucenie.',
+          description: 'Polecenie oczekuje na Twoją zgodę lub odrzucenie.'
         },
         input: {
           label: 'Wymagane dane wejściowe',
-          description: 'OpenAmer zadał pytanie lub potrzebuje hasła lub klucza.',
+          description: 'OpenAmer zadał pytanie lub potrzebuje hasła lub klucza.'
         },
         turnDone: {
           label: 'Odpowiedź gotowa',
-          description: 'Tura zakończyła się, gdy OpenAmer był w tle.',
+          description: 'Tura zakończyła się, gdy OpenAmer był w tle.'
         },
         turnError: {
           label: 'Błąd tury',
-          description: 'ଏକ ପର୍ଯ୍ୟାୟ ତ୍ରୁଟି ସହ ସମାପ୍ତ ହୋଇଛି।',
+          description: 'ଏକ ପର୍ଯ୍ୟାୟ ତ୍ରୁଟି ସହ ସମାପ୍ତ ହୋଇଛି।'
         },
         backgroundDone: {
           label: 'ପୃଷ୍ଠଭୂମି କାର୍ଯ୍ୟ ସମାପ୍ତ',
-          description: 'ପୃଷ୍ଠଭୂମିରେ ଚାଲୁଥିବା ଏକ ଟର୍ମିନାଲ୍ ନିର୍ଦ୍ଦେଶ ସମାପ୍ତ ହୋଇଛି।',
+          description: 'ପୃଷ୍ଠଭୂମିରେ ଚାଲୁଥିବା ଏକ ଟର୍ମିନାଲ୍ ନିର୍ଦ୍ଦେଶ ସମାପ୍ତ ହୋଇଛି।'
         },
         credits: {
           label: 'କ୍ରେଡିଟ୍ ସତର୍କତା',
-          description: 'କ୍ରେଡିଟ୍ ବ୍ୟବହାର ବନ୍ଦ ହୋଇଛି କିମ୍ବା ପୁଣି ଚାଲୁ ହୋଇଛି।',
-        },
+          description: 'କ୍ରେଡିଟ୍ ବ୍ୟବହାର ବନ୍ଦ ହୋଇଛି କିମ୍ବା ପୁଣି ଚାଲୁ ହୋଇଛି।'
+        }
       },
       test: 'ପରୀକ୍ଷା ସୂଚନା ପଠାନ୍ତୁ',
       testTitle: 'OpenAmer',
       testBody: 'ସୂଚନା କାମ କରୁଛି।',
-      testSent: 'ପରୀକ୍ଷା ସୂଚନା ପଠାଗଲା। କିଛି ଦେଖା ନଗଲେ, ଆପଣଙ୍କ ଅପରେଟିଂ ସିଷ୍ଟମ୍‌ର ସୂଚନା ଅନୁମତି ଏବଂ ଏକାଗ୍ରତା/ବିଚଳିତ କରନ୍ତୁ ନାହିଁ ସେଟିଂ ଯାଞ୍ଚ କରନ୍ତୁ।',
+      testSent:
+        'ପରୀକ୍ଷା ସୂଚନା ପଠାଗଲା। କିଛି ଦେଖା ନଗଲେ, ଆପଣଙ୍କ ଅପରେଟିଂ ସିଷ୍ଟମ୍‌ର ସୂଚନା ଅନୁମତି ଏବଂ ଏକାଗ୍ରତା/ବିଚଳିତ କରନ୍ତୁ ନାହିଁ ସେଟିଂ ଯାଞ୍ଚ କରନ୍ତୁ।',
       testUnsupported: 'ଏହି ସିଷ୍ଟମ୍ ସ୍ଥାନୀୟ ସୂଚନା ସମର୍ଥନ କରେ ନାହିଁ।',
       completionSoundTitle: 'ସମାପ୍ତି ଧ୍ୱନି',
       completionSoundDesc: 'ଏଜେଣ୍ଟର ପାଳି ଶେଷ ହେଲେ ବାଜେ। ଏଠାରେ ଏକ ପୂର୍ବନିର୍ଦ୍ଧାରିତ ଧ୍ୱନି ବାଛି ଶୁଣନ୍ତୁ।',
-      completionSoundPreview: 'ପୂର୍ବଦର୍ଶନ',
+      completionSoundPreview: 'ପୂର୍ବଦର୍ଶନ'
     },
     sections: {
       model: 'ମଡେଲ୍',
@@ -809,7 +850,7 @@ export const or = defineLocale({
       safety: 'ସୁରକ୍ଷା',
       memory: 'ସ୍ମୃତି ଓ ପ୍ରସଙ୍ଗ',
       voice: 'ସ୍ୱର',
-      advanced: 'ଉନ୍ନତ',
+      advanced: 'ଉନ୍ନତ'
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
@@ -820,25 +861,26 @@ export const or = defineLocale({
       updates: 'ଅଦ୍ୟତନ',
       checkNow: 'ଏବେ ଯାଞ୍ଚ କରନ୍ତୁ',
       checking: 'ଯାଞ୍ଚ ଚାଲିଛି…',
-      seeWhatsNew: "ନୂଆ କ’ଣ ଅଛି ଦେଖନ୍ତୁ",
+      seeWhatsNew: 'ନୂଆ କ’ଣ ଅଛି ଦେଖନ୍ତୁ',
       updateNow: 'ଏବେ ଅଦ୍ୟତନ କରନ୍ତୁ',
       releaseNotes: 'ପ୍ରକାଶନ ଟିପ୍ପଣୀ',
-      onLatest: "ଆପଣ ସର୍ବଶେଷ ସଂସ୍କରଣ ବ୍ୟବହାର କରୁଛନ୍ତି।",
+      onLatest: 'ଆପଣ ସର୍ବଶେଷ ସଂସ୍କରଣ ବ୍ୟବହାର କରୁଛନ୍ତି।',
       installing: 'ଏକ ଅଦ୍ୟତନ ଏବେ ସ୍ଥାପନ ହେଉଛି।',
-      cantUpdate: "ଏହି ସଂସ୍କରଣ ଆପ୍ ଭିତରୁ ନିଜକୁ ଅଦ୍ୟତନ କରିପାରିବ ନାହିଁ।",
-      cantReach: "ଅଦ୍ୟତନ ସର୍ଭର ସହ ସଂଯୋଗ ହୋଇପାରିଲା ନାହିଁ।",
+      cantUpdate: 'ଏହି ସଂସ୍କରଣ ଆପ୍ ଭିତରୁ ନିଜକୁ ଅଦ୍ୟତନ କରିପାରିବ ନାହିଁ।',
+      cantReach: 'ଅଦ୍ୟତନ ସର୍ଭର ସହ ସଂଯୋଗ ହୋଇପାରିଲା ନାହିଁ।',
       tapCheck: 'ଅଦ୍ୟତନ ଖୋଜିବାକୁ "ଏବେ ଯାଞ୍ଚ କରନ୍ତୁ" ଟ୍ୟାପ୍ କରନ୍ତୁ।',
       updateReady: count => `ନୂଆ ଅଦ୍ୟତନ ପ୍ରସ୍ତୁତ ଅଛି (${count} ପରିବର୍ତ୍ତନ${count === 1 ? '' : 's'} ଅନ୍ତର୍ଭୁକ୍ତ)।`,
       lastChecked: age => `ଶେଷ ଯାଞ୍ଚ ${age}`,
       justNowSuffix: ' · ଏବେ ମାତ୍ର',
       automaticUpdates: 'ସ୍ୱୟଂଚାଳିତ ଅଦ୍ୟତନ',
-      automaticUpdatesDesc: 'OpenAmer ପୃଷ୍ଠଭୂମିରେ ସ୍ୱୟଂଚାଳିତ ଭାବେ ଅଦ୍ୟତନ ଯାଞ୍ଚ କରେ ଏବଂ ଅଦ୍ୟତନ ପ୍ରସ୍ତୁତ ହେଲେ ଆପଣଙ୍କୁ ଜଣାଏ।',
+      automaticUpdatesDesc:
+        'OpenAmer ପୃଷ୍ଠଭୂମିରେ ସ୍ୱୟଂଚାଳିତ ଭାବେ ଅଦ୍ୟତନ ଯାଞ୍ଚ କରେ ଏବଂ ଅଦ୍ୟତନ ପ୍ରସ୍ତୁତ ହେଲେ ଆପଣଙ୍କୁ ଜଣାଏ।',
       branchCommit: (branch, commit) => `ଶାଖା ${branch} · କମିଟ୍ ${commit}`,
       never: 'କେବେ ନୁହେଁ',
       justNow: 'ଏବେ ମାତ୍ର',
       minAgo: count => `${count} ମିନିଟ୍ ପୂର୍ବେ`,
       hoursAgo: count => `${count} ଘଣ୍ଟା ପୂର୍ବେ`,
-      daysAgo: count => `${count} ଦିନ ପୂର୍ବେ`,
+      daysAgo: count => `${count} ଦିନ ପୂର୍ବେ`
     },
     config: {
       none: 'କିଛି ନାହିଁ',
@@ -854,7 +896,8 @@ export const or = defineLocale({
       imported: 'ବିନ୍ୟାସ ଆମଦାନି ହୋଇଛି',
       invalidJson: 'ଅବୈଧ ବିନ୍ୟାସ JSON',
       keepAwakeTitle: 'କମ୍ପ୍ୟୁଟରକୁ ଜାଗ୍ରତ ରଖନ୍ତୁ',
-      keepAwakeDesc: 'ଦୀର୍ଘ ସମୟ କିମ୍ବା ରାତିସାରା କାମ ଚାଲୁ ରଖିବାକୁ ଏହି କମ୍ପ୍ୟୁଟରକୁ ସୁପ୍ତ ହେବାରୁ ରୋକନ୍ତୁ। ପରଦା ତଥାପି ମଳିନ ହୋଇପାରିବ।',
+      keepAwakeDesc:
+        'ଦୀର୍ଘ ସମୟ କିମ୍ବା ରାତିସାରା କାମ ଚାଲୁ ରଖିବାକୁ ଏହି କମ୍ପ୍ୟୁଟରକୁ ସୁପ୍ତ ହେବାରୁ ରୋକନ୍ତୁ। ପରଦା ତଥାପି ମଳିନ ହୋଇପାରିବ।'
     },
     credentials: {
       pasteKey: 'କୁଞ୍ଚି ଲେପନ କରନ୍ତୁ',
@@ -864,7 +907,7 @@ export const or = defineLocale({
       couldNotSave: 'ପ୍ରମାଣପତ୍ର ସଞ୍ଚୟ କରିହେଲା ନାହିଁ।',
       remove: 'ହଟାନ୍ତୁ',
       getKey: 'ଏକ କୁଞ୍ଚି ପାଆନ୍ତୁ',
-      saving: 'ସଞ୍ଚୟ ହେଉଛି',
+      saving: 'ସଞ୍ଚୟ ହେଉଛି'
     },
     envActions: {
       actionsFor: label => `${label} ପାଇଁ କାର୍ଯ୍ୟଗୁଡ଼ିକ`,
@@ -875,11 +918,12 @@ export const or = defineLocale({
       revealValue: 'ମୂଲ୍ୟ ଦେଖାନ୍ତୁ',
       replace: 'ବଦଳାନ୍ତୁ',
       set: 'ସେଟ୍ କରନ୍ତୁ',
-      clear: 'ସଫା କରନ୍ତୁ',
+      clear: 'ସଫା କରନ୍ତୁ'
     },
     model: {
       loading: 'ମଡେଲ୍ ବିନ୍ୟାସ ଲୋଡ୍ ହେଉଛି...',
-      appliesDesc: 'ନୂଆ ଅଧିବେଶନରେ ଲାଗୁ ହୁଏ। ସକ୍ରିୟ ଚାଟ୍‌ର ମଡେଲ୍ ତୁରନ୍ତ ବଦଳାଇବାକୁ ଲେଖନ କ୍ଷେତ୍ରରେ ଥିବା ମଡେଲ୍ ଚୟନକାରୀ ବ୍ୟବହାର କରନ୍ତୁ।',
+      appliesDesc:
+        'ନୂଆ ଅଧିବେଶନରେ ଲାଗୁ ହୁଏ। ସକ୍ରିୟ ଚାଟ୍‌ର ମଡେଲ୍ ତୁରନ୍ତ ବଦଳାଇବାକୁ ଲେଖନ କ୍ଷେତ୍ରରେ ଥିବା ମଡେଲ୍ ଚୟନକାରୀ ବ୍ୟବହାର କରନ୍ତୁ।',
       provider: 'ପ୍ରଦାନକାରୀ',
       model: 'ମଡେଲ୍',
       applying: 'ଲାଗୁ ହେଉଛି...',
@@ -889,49 +933,50 @@ export const or = defineLocale({
       defaultsFailed: 'ମଡେଲର ପୂର୍ବନିର୍ଦ୍ଧାରିତ ସେଟିଂ ସଞ୍ଚୟ ବିଫଳ ହେଲା',
       auxiliaryTitle: 'ସହାୟକ ମଡେଲଗୁଡ଼ିକ',
       resetAllToMain: 'ସବୁକୁ ମୁଖ୍ୟ ମଡେଲକୁ ଫେରାନ୍ତୁ',
-      auxiliaryDesc: 'ସହାୟକ କାର୍ଯ୍ୟଗୁଡ଼ିକ ପୂର୍ବନିର୍ଦ୍ଧାରିତ ଭାବେ ମୁଖ୍ୟ ମଡେଲରେ ଚାଲେ। ଏହା ବଦଳାଇବାକୁ ଯେକୌଣସି କାର୍ଯ୍ୟ ପାଇଁ ଏକ ସ୍ୱତନ୍ତ୍ର ମଡେଲ ବାଛନ୍ତୁ।',
+      auxiliaryDesc:
+        'ସହାୟକ କାର୍ଯ୍ୟଗୁଡ଼ିକ ପୂର୍ବନିର୍ଦ୍ଧାରିତ ଭାବେ ମୁଖ୍ୟ ମଡେଲରେ ଚାଲେ। ଏହା ବଦଳାଇବାକୁ ଯେକୌଣସି କାର୍ଯ୍ୟ ପାଇଁ ଏକ ସ୍ୱତନ୍ତ୍ର ମଡେଲ ବାଛନ୍ତୁ।',
       setToMain: 'ମୁଖ୍ୟ ମଡେଲ ବାଛନ୍ତୁ',
       change: 'ବଦଳାନ୍ତୁ',
       autoUseMain: 'ସ୍ୱୟଂଚାଳିତ · ମୁଖ୍ୟ ମଡେଲ ବ୍ୟବହାର କରନ୍ତୁ',
       providerDefault: '(ପ୍ରଦାନକାରୀଙ୍କ ପୂର୍ବନିର୍ଦ୍ଧାରିତ)',
       fallbackAdd: 'ବିକଳ୍ପ ମଡେଲ ଯୋଡ଼ନ୍ତୁ',
       fallbackEmpty: 'କୌଣସି ବିକଳ୍ପ ମଡେଲ ନାହିଁ — ବିଫଳ ନ ହେବା ଯାଏଁ ପୂର୍ବନିର୍ଦ୍ଧାରିତ ମଡେଲ ବ୍ୟବହାର ହୁଏ।',
-      notInCatalog: "ଏହି ପ୍ରଦାନକାରୀଙ୍କ ମଡେଲ ତାଲିକାରେ ନାହିଁ — ଅନୁରୋଧଗୁଡ଼ିକ ପାଇଁ ବିକଳ୍ପ ମଡେଲ ବ୍ୟବହାର ହୋଇପାରେ।",
+      notInCatalog: 'ଏହି ପ୍ରଦାନକାରୀଙ୍କ ମଡେଲ ତାଲିକାରେ ନାହିଁ — ଅନୁରୋଧଗୁଡ଼ିକ ପାଇଁ ବିକଳ୍ପ ମଡେଲ ବ୍ୟବହାର ହୋଇପାରେ।',
       tasks: {
         vision: {
           label: 'ଦୃଷ୍ଟି',
-          hint: 'ଛବି ବିଶ୍ଳେଷଣ',
+          hint: 'ଛବି ବିଶ୍ଳେଷଣ'
         },
         web_extract: {
           label: 'ୱେବ୍ ତଥ୍ୟ ନିଷ୍କାସନ',
-          hint: 'ପୃଷ୍ଠା ସାରାଂଶ',
+          hint: 'ପୃଷ୍ଠା ସାରାଂଶ'
         },
         compression: {
           label: 'ସଙ୍କୋଚନ',
-          hint: 'ପ୍ରସଙ୍ଗ ସଙ୍କୋଚନ',
+          hint: 'ପ୍ରସଙ୍ଗ ସଙ୍କୋଚନ'
         },
         skills_hub: {
           label: 'ଦକ୍ଷତା କେନ୍ଦ୍ର',
-          hint: 'ଦକ୍ଷତା ସନ୍ଧାନ',
+          hint: 'ଦକ୍ଷତା ସନ୍ଧାନ'
         },
         approval: {
           label: 'ଅନୁମୋଦନ',
-          hint: 'ବୁଦ୍ଧିମାନ ସ୍ୱୟଂଚାଳିତ ଅନୁମୋଦନ',
+          hint: 'ବୁଦ୍ଧିମାନ ସ୍ୱୟଂଚାଳିତ ଅନୁମୋଦନ'
         },
         mcp: {
           label: 'MCP',
-          hint: 'MCP ଉପକରଣ ମାର୍ଗନିର୍ଦ୍ଧାରଣ',
+          hint: 'MCP ଉପକରଣ ମାର୍ଗନିର୍ଦ୍ଧାରଣ'
         },
         title_generation: {
           label: 'ଶୀର୍ଷକ ସୃଷ୍ଟି',
-          hint: 'ଅଧିବେଶନ ଶୀର୍ଷକ',
+          hint: 'ଅଧିବେଶନ ଶୀର୍ଷକ'
         },
         curator: {
           label: 'ସଂଗ୍ରହ ପରିଚାଳକ',
-          hint: 'ଦକ୍ଷତା ବ୍ୟବହାର ସମୀକ୍ଷା',
-        },
-      },
-    },
+          hint: 'ଦକ୍ଷତା ବ୍ୟବହାର ସମୀକ୍ଷା'
+        }
+      }
+    }
   },
   starmap: {
     title: 'ସ୍ମୃତି ଗ୍ରାଫ୍',
@@ -947,7 +992,8 @@ export const or = defineLocale({
     emptyTitle: 'ଏପର୍ଯ୍ୟନ୍ତ କିଛି ଶିଖିନାହିଁ',
     emptyDesc: 'ଯେହେତୁ OpenAmer ଆପଣଙ୍କ କାର୍ଯ୍ୟ ପାଇଁ ଦକ୍ଷତା ଏବଂ ସ୍ମୃତି ଗଠନ କରେ, ସେଗୁଡ଼ିକ ଏଠାରେ ଦେଖାଯାଏ।',
     share: 'ମ୍ୟାପ୍ ସେୟାର କରନ୍ତୁ',
-    shareHint: 'ଏହି ମ୍ୟାପ୍ ସେୟାର କରିବାକୁ କୋଡ୍ କପି କରନ୍ତୁ, କିମ୍ବା ଲୋଡ୍ କରିବାକୁ ଗୋଟିଏ ପେଷ୍ଟ କରନ୍ତୁ। ଏଥିରେ କେବଳ ଲେଆଉଟ୍ ଅନ୍ତର୍ଭୁକ୍ତ, ଆପଣଙ୍କ ସ୍ମୃତି କିମ୍ବା ଦକ୍ଷତା ପାଠ୍ୟ ନୁହେଁ।',
+    shareHint:
+      'ଏହି ମ୍ୟାପ୍ ସେୟାର କରିବାକୁ କୋଡ୍ କପି କରନ୍ତୁ, କିମ୍ବା ଲୋଡ୍ କରିବାକୁ ଗୋଟିଏ ପେଷ୍ଟ କରନ୍ତୁ। ଏଥିରେ କେବଳ ଲେଆଉଟ୍ ଅନ୍ତର୍ଭୁକ୍ତ, ଆପଣଙ୍କ ସ୍ମୃତି କିମ୍ବା ଦକ୍ଷତା ପାଠ୍ୟ ନୁହେଁ।',
     shareTitle: 'ମ୍ୟାପ୍ ଆମଦାନୀ / ରପ୍ତାନି',
     sharePlaceholder: 'ମ୍ୟାପ୍ କୋଡ୍ ପେଷ୍ଟ କରନ୍ତୁ…',
     copy: 'ମ୍ୟାପ୍ କୋଡ୍ କପି କରନ୍ତୁ',
@@ -958,7 +1004,7 @@ export const or = defineLocale({
     importedBadge: 'ଆମଦାନୀ ହୋଇଥିବା ମ୍ୟାପ୍',
     resetToMine: 'ମୋ ମ୍ୟାପ୍କୁ ଫେରନ୍ତୁ',
     subtitle: (nodes, clusters) => `${nodes} ଦକ୍ଷତା ${clusters} ବର୍ଗ ମଧ୍ୟରେ`,
-    importSuccess: nodes => `${nodes} ${nodes === 1 ? 'node' : 'nodes'} ଥିବା ମାନଚିତ୍ର ଲୋଡ୍ ହେଲା।`,
+    importSuccess: nodes => `${nodes} ${nodes === 1 ? 'node' : 'nodes'} ଥିବା ମାନଚିତ୍ର ଲୋଡ୍ ହେଲା।`
   },
   agents: {
     close: 'ଏଜେଣ୍ଟଗୁଡ଼ିକୁ ବନ୍ଦ କରନ୍ତୁ',
@@ -988,7 +1034,7 @@ export const or = defineLocale({
     ageDays: days => `${days} ଦିନ ପୂର୍ବେ`,
     durationSeconds: seconds => `${seconds} ସେକେଣ୍ଡ`,
     durationMinutes: (minutes, seconds) => `${minutes} ମିନିଟ୍ ${seconds} ସେକେଣ୍ଡ`,
-    tokens: value => `${value} ଟୋକେନ୍`,
+    tokens: value => `${value} ଟୋକେନ୍`
   },
   commandCenter: {
     close: 'କମାଣ୍ଡ୍ ସେଣ୍ଟର ବନ୍ଦ କରନ୍ତୁ',
@@ -1018,7 +1064,7 @@ export const or = defineLocale({
       generatedTag: 'ସୃଷ୍ଟି ହୋଇଛି',
       adoptFailed: 'ସେହି ପୋଷା ପ୍ରାଣୀକୁ ଗ୍ରହଣ କରିହେଲା ନାହିଁ।',
       toggleFailed: 'ପୋଷା ପ୍ରାଣୀକୁ ଚାଲୁ ବା ବନ୍ଦ କରିହେଲା ନାହିଁ।',
-      noneAvailable: 'କୌଣସି ପୋଷା ପ୍ରାଣୀ ଉପଲବ୍ଧ ନାହିଁ — ସଂସ୍ଥାପନ ପାଇଁ ତଳୁ ଗୋଟିଏ ବାଛନ୍ତୁ।',
+      noneAvailable: 'କୌଣସି ପୋଷା ପ୍ରାଣୀ ଉପଲବ୍ଧ ନାହିଁ — ସଂସ୍ଥାପନ ପାଇଁ ତଳୁ ଗୋଟିଏ ବାଛନ୍ତୁ।'
     },
     generatePet: {
       title: 'ଏକ ପୋଷା ପ୍ରାଣୀ ସୃଷ୍ଟି କରନ୍ତୁ',
@@ -1047,7 +1093,7 @@ export const or = defineLocale({
       referenceImageTooLarge: 'ଉଦ୍ଧୃତ ଛବି ଅତ୍ୟଧିକ ଠୁଲା। 16 MB ରୁ ଛୋଟ ଏକ ଛବି ବ୍ୟବହାର କରନ୍ତୁ।',
       referenceImageInvalid: 'ଉଦ୍ଧୃତ ଛବି ପଢ଼ି ପାରିଲା ନାହିଁ। PNG, JPG, WebP, ଅଥବା GIF ଚେଷ୍ଟା କରନ୍ତୁ।',
       adopt: 'ଅପନାଇବା',
-      startOver: 'ପୁନଃ ଆରମ୍ଭ',
+      startOver: 'ପୁନଃ ଆରମ୍ଭ'
     },
     installTheme: {
       title: 'ଥିମ୍ ଇନଷ୍ଟଲ୍ କରନ୍ତୁ…',
@@ -1059,7 +1105,7 @@ export const or = defineLocale({
       install: 'ଇନଷ୍ଟଲ କରନ୍ତୁ',
       installing: 'ଇନଷ୍ଟଲ୍ ହେଉଛି...',
       installed: 'ଇନଷ୍ଟଲ୍ ହୋଇଛି',
-      installs: count => `${count} ଇନଷ୍ଟଲ`,
+      installs: count => `${count} ଇନଷ୍ଟଲ`
     },
     settingsFields: 'ସେଟିଂ ଫିଲ୍ଡଗୁଡିକ',
     mcpServers: 'MCP ସର୍ଭରଗୁଡିକ',
@@ -1068,49 +1114,49 @@ export const or = defineLocale({
       maintenance: 'ରକ୍ଷଣାବକାଳ',
       sessions: 'ସେସନ୍‌ସ',
       system: 'ସିଷ୍ଟମ୍',
-      usage: 'ଉପଯୋଗ',
+      usage: 'ଉପଯୋଗ'
     },
     sectionDescriptions: {
       maintenance: 'ଡାଏଗ୍ନୋଷ୍ଟିକ୍ସ, ବ୍ୟାକଅପ୍, ରକ୍ଷକ, ଏବଂ ମେମୋରୀ ତଥ୍ୟ',
       sessions: 'ସେସନ୍ ଖୋଜ ଏବଂ ପରିଚାଳନା',
       system: 'ସ୍ଥିତି, ଲଗ୍, ଏବଂ ସିଷ୍ଟମ୍ ଆକ୍ଷନ୍',
-      usage: 'ଟୋକେନ୍, ଖର୍ଚ୍ଚ, ଏବଂ ଦକ୍ଷତା ଗତିବିଧି ର ଟାଇମ୍',
+      usage: 'ଟୋକେନ୍, ଖର୍ଚ୍ଚ, ଏବଂ ଦକ୍ଷତା ଗତିବିଧି ର ଟାଇମ୍'
     },
     nav: {
       newChat: {
         title: 'ନୂତନ ସେସନ୍',
-        detail: 'ଏକ ନୂତନ ସେସନ୍ ଆରମ୍ଭ କରନ୍ତୁ',
+        detail: 'ଏକ ନୂତନ ସେସନ୍ ଆରମ୍ଭ କରନ୍ତୁ'
       },
       settings: {
         title: 'ସେଟିଂ',
-        detail: 'OpenAmer ଡେସ୍କଟପ୍ ବିନ୍ୟାସ କରନ୍ତୁ',
+        detail: 'OpenAmer ଡେସ୍କଟପ୍ ବିନ୍ୟାସ କରନ୍ତୁ'
       },
       skills: {
         title: 'କ୍ଷମତା',
-        detail: 'ଦକ୍ଷତା, ଟୁଲ୍, ଏବଂ MCP ସର୍ଭରଗୁଡିକ',
+        detail: 'ଦକ୍ଷତା, ଟୁଲ୍, ଏବଂ MCP ସର୍ଭରଗୁଡିକ'
       },
       messaging: {
         title: 'ମେସେଜିଂ',
-        detail: 'Telegram, Slack, Discord ଏବଂ ଅଧିକ ସେଟ୍ ଅପ୍ କରନ୍ତୁ',
+        detail: 'Telegram, Slack, Discord ଏବଂ ଅଧିକ ସେଟ୍ ଅପ୍ କରନ୍ତୁ'
       },
       artifacts: {
         title: 'ଆର୍ଟିଫ୍ୟାକ୍ଟସ୍',
-        detail: 'ତିଆରି ହୋଇଥିବା ଆଉଟପୁଟ୍ ଦେଖନ୍ତୁ',
-      },
+        detail: 'ତିଆରି ହୋଇଥିବା ଆଉଟପୁଟ୍ ଦେଖନ୍ତୁ'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'ସେସନ୍ ପ୍ୟାନେଲ୍',
-        detail: 'ସେସନ୍ ଖୋଜ, ପିନ୍, ଏବଂ ପରିଚାଳନା',
+        detail: 'ସେସନ୍ ଖୋଜ, ପିନ୍, ଏବଂ ପରିଚାଳନା'
       },
       system: {
         title: 'ସିଷ୍ଟମ୍ ପ୍ୟାନେଲ୍',
-        detail: 'ଗେଟୱେ ଷ୍ଟାଟସ୍, ଲଗ୍, ରିଷ୍ଟାର୍ଟ/ଅପଡେଟ୍',
+        detail: 'ଗେଟୱେ ଷ୍ଟାଟସ୍, ଲଗ୍, ରିଷ୍ଟାର୍ଟ/ଅପଡେଟ୍'
       },
       usage: {
         title: 'ଉପଯୋଗ ପ୍ୟାନେଲ୍',
-        detail: 'ଟୋକେନ୍, ଖର୍ଚ୍ଚ, ଏବଂ ଦକ୍ଷତା ଗତିବିଧି',
-      },
+        detail: 'ଟୋକେନ୍, ଖର୍ଚ୍ଚ, ଏବଂ ଦକ୍ଷତା ଗତିବିଧି'
+      }
     },
     providerNavigate: 'ନାଭିଗେଟ୍',
     providerSessions: 'ସେସନ୍ସ',
@@ -1198,8 +1244,8 @@ export const or = defineLocale({
       actionStarted: name => `${name} ଆରମ୍ଭ ହେଲା — ଲଗ୍ ଅନୁସରଣ କରୁଛି...`,
       actionFailed: name => `${name} ଆରମ୍ଭ କରିବାରେ ବିଫଳ ହେଲା`,
       running: 'ଚାଲିଛି...',
-      viewLog: 'କାର୍ଯ୍ୟ ଲଗ୍',
-    },
+      viewLog: 'କାର୍ଯ୍ୟ ଲଗ୍'
+    }
   },
   messaging: {
     states: {
@@ -1211,7 +1257,7 @@ export const or = defineLocale({
       pending_restart: 'ପୁନଃଆରମ୍ଭ ଆବଶ୍ୟକ',
       retrying: 'ପୁନଃଚେଷ୍ଟା କରୁଛି',
       startup_failed: 'ଆରମ୍ଭ ବିଫଳ ହେଲା',
-      connected: 'ଯୋଗାଯୋଗ ହେଇଛି',
+      connected: 'ଯୋଗାଯୋଗ ହେଇଛି'
     },
     unknown: 'ଅଜ୍ଞାତ',
     hintPendingRestart: 'ଏହି ପରିବର୍ତ୍ତନ ଲାଗୁ କରିବାକୁ ସ୍ଥିତି ବାର୍‌ରୁ ଗେଟୱେ ପୁନଃଆରମ୍ଭ କରନ୍ତୁ।',
@@ -1223,7 +1269,8 @@ export const or = defineLocale({
     openSetupGuide: 'ସେଟଅପ୍ ଗାଇଡ୍ ଖୋଲନ୍ତୁ',
     required: 'ଆବଶ୍ୟକ',
     recommended: 'ସୁପାରିଶିତ',
-    noTokenNeeded: 'ଏହି ପ୍ଲାଟଫର୍ମରେ ଏଠାରେ ଟୋକେନ୍ ଆବଶ୍ୟକ ନାହିଁ। ଉପରୋକ୍ତ ସେଟଅପ୍ ଗାଇଡ୍ ବ୍ୟବହାର କରନ୍ତୁ, ତାପରେ ତାହା ତଳେ ସକ୍ରିୟ କରନ୍ତୁ।',
+    noTokenNeeded:
+      'ଏହି ପ୍ଲାଟଫର୍ମରେ ଏଠାରେ ଟୋକେନ୍ ଆବଶ୍ୟକ ନାହିଁ। ଉପରୋକ୍ତ ସେଟଅପ୍ ଗାଇଡ୍ ବ୍ୟବହାର କରନ୍ତୁ, ତାପରେ ତାହା ତଳେ ସକ୍ରିୟ କରନ୍ତୁ।',
     enabled: 'ସକ୍ରିୟ',
     disabled: 'ନିଷ୍କ୍ରିୟ',
     unsavedChanges: 'ଅସଂରକ୍ଷିତ ପରିବର୍ତ୍ତନ',
@@ -1238,124 +1285,124 @@ export const or = defineLocale({
       TELEGRAM_BOT_TOKEN: {
         label: 'ବଟ୍ ଟୋକେନ୍',
         help: '@BotFather ସହିତ ଏକ ବଟ୍ ସୃଷ୍ଟି କରନ୍ତୁ, ତାପରେ ସେହି ଟୋକେନ୍ ପେଷ୍ଟ କରନ୍ତୁ ଯାହା ସେ ଆପଣଙ୍କୁ ଦେବ।',
-        placeholder: 'Telegram ବଟ୍ ଟୋକେନ୍ ପେଷ୍ଟ କରନ୍ତୁ',
+        placeholder: 'Telegram ବଟ୍ ଟୋକେନ୍ ପେଷ୍ଟ କରନ୍ତୁ'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'ଅନୁମତିପ୍ରାପ୍ତ Telegram ଉପଭୋକ୍ତା ID',
-        help: 'ସୁପାରିଶିତ। @userinfobot ରୁ କମା-ଦ୍ୱାରା ପୃଥକ ନ୍ୟୁମେରିକ୍ ID। ଏହା ବିନା, ଯେକୌଣସି ବ୍ୟକ୍ତି ଆପଣଙ୍କ ବଟ୍କୁ DM କରିପାରିବ।',
+        help: 'ସୁପାରିଶିତ। @userinfobot ରୁ କମା-ଦ୍ୱାରା ପୃଥକ ନ୍ୟୁମେରିକ୍ ID। ଏହା ବିନା, ଯେକୌଣସି ବ୍ୟକ୍ତି ଆପଣଙ୍କ ବଟ୍କୁ DM କରିପାରିବ।'
       },
       TELEGRAM_PROXY: {
         label: 'ପ୍ରକ୍ସି URL',
-        help: 'କେବଳ ସେହି ନେଟୱର୍କରେ ଆବଶ୍ୟକ ଯେଉଁଠାରେ Telegram ଅବରୋଧିତ।',
+        help: 'କେବଳ ସେହି ନେଟୱର୍କରେ ଆବଶ୍ୟକ ଯେଉଁଠାରେ Telegram ଅବରୋଧିତ।'
       },
       DISCORD_BOT_TOKEN: {
         label: 'ବଟ୍ ଟୋକେନ୍',
-        help: 'Discord Developer Portal ରେ ଏକ ଆପ୍ଲିକେସନ୍ ସୃଷ୍ଟି କରନ୍ତୁ, ଏକ ବଟ୍ ଯୋଡନ୍ତୁ, ତାପରେ ଏହାର ଟୋକେନ୍ ପେଷ୍ଟ କରନ୍ତୁ।',
+        help: 'Discord Developer Portal ରେ ଏକ ଆପ୍ଲିକେସନ୍ ସୃଷ୍ଟି କରନ୍ତୁ, ଏକ ବଟ୍ ଯୋଡନ୍ତୁ, ତାପରେ ଏହାର ଟୋକେନ୍ ପେଷ୍ଟ କରନ୍ତୁ।'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'ଅନୁମତିପ୍ରାପ୍ତ Discord ଉପଭୋକ୍ତା ID',
-        help: 'ସୁପାରିଶିତ। କମା-ଦ୍ୱାରା ପୃଥକ Discord ଉପଭୋକ୍ତା ID।',
+        help: 'ସୁପାରିଶିତ। କମା-ଦ୍ୱାରା ପୃଥକ Discord ଉପଭୋକ୍ତା ID।'
       },
       SIGNAL_ACCOUNT: {
         help: 'ଆପଣଙ୍କ signal-cli ବ୍ରିଜ୍ ସହିତ ପଞ୍ଜୀକୃତ ନମ୍ବର।',
-        label: 'ଫୋନ୍ ନମ୍ବର',
+        label: 'ଫୋନ୍ ନମ୍ବର'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'ଅନୁମତିପ୍ରାପ୍ତ Signal ବ୍ୟବହାରକାରୀ',
-        help: 'ସୁପାରିଶ କରାଯାଏ। କମା-ଦ୍ୱାରା ଅଲଗା କରାଯାଇଥିବା Signal ପରିଚାୟକ।',
+        help: 'ସୁପାରିଶ କରାଯାଏ। କମା-ଦ୍ୱାରା ଅଲଗା କରାଯାଇଥିବା Signal ପରିଚାୟକ।'
       },
       WHATSAPP_ENABLED: {
         label: 'WhatsApp ବ୍ରିଜ୍ ସକ୍ଷମ କରନ୍ତୁ',
-        help: 'ତଳେ ଥିବା ଟୋଗଲ୍ ଦ୍ୱାରା ସ୍ୱଚାଲିତ ଭାବେ ସେଟ୍ ହୁଏ। ଆପଣଙ୍କୁ ଏହା ଆବଶ୍ୟକ ବୋଲି ଜଣା ନ ଥିଲେ ଏହାକୁ ଅପରିବର୍ତ୍ତିତ ରଖନ୍ତୁ।',
+        help: 'ତଳେ ଥିବା ଟୋଗଲ୍ ଦ୍ୱାରା ସ୍ୱଚାଲିତ ଭାବେ ସେଟ୍ ହୁଏ। ଆପଣଙ୍କୁ ଏହା ଆବଶ୍ୟକ ବୋଲି ଜଣା ନ ଥିଲେ ଏହାକୁ ଅପରିବର୍ତ୍ତିତ ରଖନ୍ତୁ।'
       },
       WHATSAPP_MODE: {
-        label: 'ବ୍ରିଜ୍ ମୋଡ୍',
+        label: 'ବ୍ରିଜ୍ ମୋଡ୍'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'ଅନୁମତିପ୍ରାପ୍ତ WhatsApp ବ୍ୟବହାରକାରୀ',
-        help: 'ସୁପାରିଶ କରାଯାଏ। କମା-ଦ୍ୱାରା ଅଲଗା କରାଯାଇଥିବା ଫୋନ୍ ନମ୍ବର କିମ୍ବା WhatsApp ID।',
+        help: 'ସୁପାରିଶ କରାଯାଏ। କମା-ଦ୍ୱାରା ଅଲଗା କରାଯାଇଥିବା ଫୋନ୍ ନମ୍ବର କିମ୍ବା WhatsApp ID।'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'ଉତ୍ତର ଶୈଳୀ',
-        help: 'ପ୍ରଥମ, ସମସ୍ତ, କିମ୍ବା ବନ୍ଦ।',
+        help: 'ପ୍ରଥମ, ସମସ୍ତ, କିମ୍ବା ବନ୍ଦ।'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Discord ବ୍ୟବହାରକଙ୍କ ସବୁକୁ ଅନୁମତି ଦିଅନ୍ତୁ',
-        help: 'କେବଳ ବିକାଶ ପାଇଁ। ସକ୍ରିୟ ଥିବା ସ୍ଥିତିରେ, ଅନୁମତି ତଲିକା ବିନା ଯେକୌ ବୋଟକୁ ସିଧାସଳଖ ମେସେଜ ପଠାଇପାରେ।',
+        help: 'କେବଳ ବିକାଶ ପାଇଁ। ସକ୍ରିୟ ଥିବା ସ୍ଥିତିରେ, ଅନୁମତି ତଲିକା ବିନା ଯେକୌ ବୋଟକୁ ସିଧାସଳଖ ମେସେଜ ପଠାଇପାରେ।'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'ହୋମ ଚାନେଲ ID',
-        help: 'ଯେ ଚାନେଲରେ ବୋଟ ପ୍ରକାଶନାମୂଳକ ମେସେଜ ପଠାଇଥାଏ (cron ଆଉଟପୁଟ, ରିମାଇଣ୍ଡର)।',
+        help: 'ଯେ ଚାନେଲରେ ବୋଟ ପ୍ରକାଶନାମୂଳକ ମେସେଜ ପଠାଇଥାଏ (cron ଆଉଟପୁଟ, ରିମାଇଣ୍ଡର)।'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'ହୋମ ଚାନେଲ ନାମ',
-        help: 'ଲଗ ଏବଂ ସ୍ଟାଟସ ଆଉଟପୁଟରେ ହୋମ ଚାନେଲର ପ୍ରଦର୍ଶନ ନାମ।',
+        help: 'ଲଗ ଏବଂ ସ୍ଟାଟସ ଆଉଟପୁଟରେ ହୋମ ଚାନେଲର ପ୍ରଦର୍ଶନ ନାମ।'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'iMessage ବ୍ୟବହାରକଙ୍କ ସବୁକୁ ଅନୁମତି ଦିଅନ୍ତୁ',
-        help: 'ସକ୍ରିୟ ଥିବା ସ୍ଥିତିରେ, BlueBubbles ଅନୁମତି ତଲିକା ଲଞ୍ଜାନ୍ତୁ।',
+        help: 'ସକ୍ରିୟ ଥିବା ସ୍ଥିତିରେ, BlueBubbles ଅନୁମତି ତଲିକା ଲଞ୍ଜାନ୍ତୁ।'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Mattermost ବ୍ୟବହାରକଙ୍କ ସବୁକୁ ଅନୁମତି ଦିଅନ୍ତୁ',
+        label: 'Mattermost ବ୍ୟବହାରକଙ୍କ ସବୁକୁ ଅନୁମତି ଦିଅନ୍ତୁ'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'ହୋମ ଚାନେଲ',
+        label: 'ହୋମ ଚାନେଲ'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'QQ ବ୍ୟବହାରକଙ୍କ ସବୁକୁ ଅନୁମତି ଦିଅନ୍ତୁ',
+        label: 'QQ ବ୍ୟବହାରକଙ୍କ ସବୁକୁ ଅନୁମତି ଦିଅନ୍ତୁ'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'QQ ହୋମ ଚାନେଲ',
-        help: 'cron ଡିଲିଭରୀ ପାଇଁ ଡିଫଲ୍ଟ ଚାନେଲ କିମ୍ବା ଗ୍ରୁପ।',
+        help: 'cron ଡିଲିଭରୀ ପାଇଁ ଡିଫଲ୍ଟ ଚାନେଲ କିମ୍ବା ଗ୍ରୁପ।'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'QQ ହୋମ ଚାନେଲ ନାମ',
+        label: 'QQ ହୋମ ଚାନେଲ ନାମ'
       },
       SLACK_BOT_TOKEN: {
         label: 'Slack ବୋଟ ଟୋକେନ',
         help: 'Slack ଆପ ଇନଷ୍ଟଲ କରିବା ପରେ OAuth & Permissions ରୁ ବୋଟ ଟୋକେନ ବ୍ୟବହାର କରନ୍ତୁ।',
-        placeholder: 'Slack ବୋଟ ଟୋକେନ ପେଷ୍ଟ କରନ୍ତୁ',
+        placeholder: 'Slack ବୋଟ ଟୋକେନ ପେଷ୍ଟ କରନ୍ତୁ'
       },
       SLACK_APP_TOKEN: {
         label: 'Slack ଆପ ଟୋକେନ',
         help: 'Socket Mode ପାଇଁ ଆବଶ୍ୟକ ଆପ-ଲେଭଲ ଟୋକେନ ବ୍ୟବହାର କରନ୍ତୁ।',
-        placeholder: 'Slack ଆପ ଟୋକେନ ପେଷ୍ଟ କରନ୍ତୁ',
+        placeholder: 'Slack ଆପ ଟୋକେନ ପେଷ୍ଟ କରନ୍ତୁ'
       },
       SLACK_ALLOWED_USERS: {
         label: 'ଅନୁମତିପ୍ରାପ୍ତ Slack ବ୍ୟବହାରକ ID',
-        help: 'ସୁପାରିଶ କରାଯାଏ। କମା-ଦାଯାରେ ବିଭାଜିତ Slack ବ୍ୟବହାରକ ID।',
+        help: 'ସୁପାରିଶ କରାଯାଏ। କମା-ଦାଯାରେ ବିଭାଜିତ Slack ବ୍ୟବହାରକ ID।'
       },
       MATTERMOST_URL: {
         label: 'ସର୍ଭର URL',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'ବୋଟ ଟୋକେନ',
+        label: 'ବୋଟ ଟୋକେନ'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'ଅନୁମତିପ୍ରାପ୍ତ ବ୍ୟବହାରକ ID',
-        help: 'ସୁପାରିଶ କରାଯାଏ। କମା-ଦାଯାରେ ବିଭାଜିତ Mattermost ବ୍ୟବହାରକ ID।',
+        help: 'ସୁପାରିଶ କରାଯାଏ। କମା-ଦାଯାରେ ବିଭାଜିତ Mattermost ବ୍ୟବହାରକ ID।'
       },
       MATRIX_HOMESERVER: {
         label: 'ହୋମସର୍ଭର URL',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'ଆକ୍ସେସ ଟୋକେନ',
+        label: 'ଆକ୍ସେସ ଟୋକେନ'
       },
       MATRIX_USER_ID: {
         label: 'ବୋଟ ବ୍ୟବହାରକ ID',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'ଅନୁମତିପ୍ରାପ୍ତ Matrix ବ୍ୟବହାରକ ID',
-        help: 'ସୁପାରିଶ କରାଯାଏ। @user:server ଫର୍ମାଟରେ କମା-ଦାଯାରେ ବିଭାଜିତ ID।',
+        help: 'ସୁପାରିଶ କରାଯାଏ। @user:server ଫର୍ମାଟରେ କମା-ଦାଯାରେ ବିଭାଜିତ ID।'
       },
       SIGNAL_HTTP_URL: {
         label: 'Signal ବ୍ରିଜ URL',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'ଚାଲିଥିବା signal-cli REST ଗେଟୱେର ଇଉଆରଏଲ୍।',
-      },
+        help: 'ଚାଲିଥିବା signal-cli REST ଗେଟୱେର ଇଉଆରଏଲ୍।'
+      }
     },
     loading: 'ମେସାଜିଂ ପ୍ଲାଟଫର୍ମଗୁଡ଼ ଲୋଡ ହେଉଛି...',
     loadFailed: 'ମେସାଜିଂ ପ୍ଲାଟଫର୍ମଗୁଡ଼ ଲୋଡ ହେଲା',
@@ -1372,8 +1419,7 @@ export const or = defineLocale({
     failedUpdate: name => `${name} ଅଦ୍ୟତନ ହେଲା ନାହିଁ`,
     failedSave: name => `${name} ସଞ୍ଚୟ ହେଲା ନାହିଁ`,
     failedClear: key => `${key} ଖାଲି ହେଲା ନାହିଁ`,
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   webhooks: {
     search: 'ୱେବହୁକ୍ ଖୋଜନ୍ତୁ...',
@@ -1382,7 +1428,8 @@ export const or = defineLocale({
     hint: 'ରିସିଭର୍ ଚାଲୁ ଥିଲେ ସବସ୍କ୍ରିପ୍ସନ୍ ପରିବର୍ତ୍ତନଗୁଡ଼ିକ ହଟ୍-ରିଲୋଡ୍ ହୁଏ। ଅକ୍ଷମ ସବସ୍କ୍ରିପ୍ସନ୍ ଆସୁଥିବା ଇଭେଣ୍ଟ୍ ଅଗ୍ରାହ୍ୟ କରେ।',
     empty: 'ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ୱେବହୁକ୍ ସବସ୍କ୍ରିପ୍ସନ୍ ନାହିଁ।',
     disabledTitle: 'ୱେବହୁକ୍ ରିସିଭର୍ ଅକ୍ଷମ ଅଛି',
-    disabledBody: 'ୱେବହୁକ୍ଗୁଡ଼ିକ ନିଜର ଗେଟୱେ ପ୍ଲାଟଫର୍ମ। ଆସୁଥିବା HTTP ଇଭେଣ୍ଟ୍ ଗ୍ରହଣ କରିବା ପାଇଁ ସେଗୁଡ଼ିକୁ ଏଠାରେ ସକ୍ଷମ କରନ୍ତୁ; ସବସ୍କ୍ରିପ୍ସନ୍ Telegram, Discord, Slack କିମ୍ବା ଅନ୍ୟ ଚ୍ୟାନେଲକୁ ଡେଲିଭର୍ କରିବା ସମୟରେ ହିଁ ଚାଟ୍ ଚ୍ୟାନେଲଗୁଡ଼ିକ ଆବଶ୍ୟକ।',
+    disabledBody:
+      'ୱେବହୁକ୍ଗୁଡ଼ିକ ନିଜର ଗେଟୱେ ପ୍ଲାଟଫର୍ମ। ଆସୁଥିବା HTTP ଇଭେଣ୍ଟ୍ ଗ୍ରହଣ କରିବା ପାଇଁ ସେଗୁଡ଼ିକୁ ଏଠାରେ ସକ୍ଷମ କରନ୍ତୁ; ସବସ୍କ୍ରିପ୍ସନ୍ Telegram, Discord, Slack କିମ୍ବା ଅନ୍ୟ ଚ୍ୟାନେଲକୁ ଡେଲିଭର୍ କରିବା ସମୟରେ ହିଁ ଚାଟ୍ ଚ୍ୟାନେଲଗୁଡ଼ିକ ଆବଶ୍ୟକ।',
     enable: 'ୱେବହୁକ୍ ସକ୍ଷମ କରନ୍ତୁ',
     enabling: 'ସକ୍ଷମ କରାଯାଉଛି...',
     enableRow: 'ସକ୍ଷମ କରନ୍ତୁ',
@@ -1436,15 +1483,16 @@ export const or = defineLocale({
       discord: 'Discord',
       slack: 'Slack',
       email: 'ଇମେଲ୍',
-      github_comment: 'GitHub କମେଣ୍ଟ',
-    },
+      github_comment: 'GitHub କମେଣ୍ଟ'
+    }
   },
   cron: {
     failedSave: 'cron ଜବ୍ ସେଭ୍ କରିବାରେ ବିଫଳ',
     editTitle: 'cron ଜବ୍ ସମ୍ପାଦନ କରନ୍ତୁ',
     createTitle: 'ନୂଆ cron ଜବ୍',
     editDesc: 'ସିଡ୍ୟୁଲ୍, ପ୍ରମ୍ପ୍ଟ କିମ୍ବା ଡେଲିଭରି ଟାର୍ଗେଟ୍ ଅପଡେଟ୍ କରନ୍ତୁ। ପରିବର୍ତ୍ତନଗୁଡ଼ିକ ପରବର୍ତ୍ତୀ ରନ୍ରେ ଲାଗୁ ହେବ।',
-    createDesc: 'ଏକ ପ୍ରମ୍ପ୍ଟକୁ ସ୍ୱୟଂଚାଳିତ ଭାବେ ଚଲାଇବା ପାଇଁ ସିଡ୍ୟୁଲ୍ କରନ୍ତୁ। cron ସିନ୍ଟାକ୍ସ କିମ୍ବା ପ୍ରତି 15 ମିନିଟ୍ ଭଳି ସ୍ୱାଭାବିକ ବାକ୍ୟାଂଶ ବ୍ୟବହାର କରନ୍ତୁ।',
+    createDesc:
+      'ଏକ ପ୍ରମ୍ପ୍ଟକୁ ସ୍ୱୟଂଚାଳିତ ଭାବେ ଚଲାଇବା ପାଇଁ ସିଡ୍ୟୁଲ୍ କରନ୍ତୁ। cron ସିନ୍ଟାକ୍ସ କିମ୍ବା ପ୍ରତି 15 ମିନିଟ୍ ଭଳି ସ୍ୱାଭାବିକ ବାକ୍ୟାଂଶ ବ୍ୟବହାର କରନ୍ତୁ।',
     nameLabel: 'ନାମ',
     namePlaceholder: 'ସକାଳର ବ୍ରିଫିଂ',
     promptLabel: 'ପ୍ରମ୍ପ୍ଟ',
@@ -1466,7 +1514,7 @@ export const or = defineLocale({
     createAction: 'cron ସୃଷ୍ଟି କରନ୍ତୁ',
     tabs: {
       jobs: 'ଜବ୍ଗୁଡ଼ିକ',
-      blueprints: 'ବ୍ଲୁପ୍ରିଣ୍ଟଗୁଡ଼ିକ',
+      blueprints: 'ବ୍ଲୁପ୍ରିଣ୍ଟଗୁଡ଼ିକ'
     },
     blueprints: {
       tab: 'ବ୍ଲୁପ୍ରିଣ୍ଟଗୁଡ଼ିକ',
@@ -1480,7 +1528,7 @@ export const or = defineLocale({
       loading: 'ବ୍ଲୁପ୍ରିଣ୍ଟଗୁଡ଼ିକ ଲୋଡ୍ ହେଉଛି...',
       failedLoad: 'ବ୍ଲୁପ୍ରିଣ୍ଟଗୁଡ଼ିକ ଲୋଡ୍ କରିବାରେ ବିଫଳ',
       emptyTitle: 'କୌଣସି ବ୍ଲୁପ୍ରିଣ୍ଟ ଉପଲବ୍ଧ ନାହିଁ',
-      emptyDesc: 'ଏହି ବ୍ୟାକେଣ୍ଡରେ କୌଣସି ଅଟୋମେସନ୍ ବ୍ଲୁପ୍ରିଣ୍ଟ ଉପଲବ୍ଧ ନାହିଁ।',
+      emptyDesc: 'ଏହି ବ୍ୟାକେଣ୍ଡରେ କୌଣସି ଅଟୋମେସନ୍ ବ୍ଲୁପ୍ରିଣ୍ଟ ଉପଲବ୍ଧ ନାହିଁ।'
     },
     scheduleHints: {
       custom: 'କ୍ରୋନ ସିନ୍ଟାକ୍ସ କିମ୍ବା ପ୍ରାସଙ୍ଗିକ ଭାଷା',
@@ -1489,7 +1537,7 @@ export const or = defineLocale({
       weekly: 'ପ୍ରତ୍ୟେକ ସୋମବାର ପୂର୍ବାହ୍ନ ୯:୦୦ରେ',
       monthly: 'ପ୍ରତ୍ୟେକ ମାସର ପ୍ରଥମ ଦିନ ପୂର୍ବାହ୍ନ ୯:୦୦ରେ',
       hourly: 'ପ୍ରତ୍ୟେକ ଘଣ୍ଟାର ଆଦ୍ୟ ସମୟରେ',
-      'every-15-minutes': 'ପ୍ରତ୍ୟେକ ୧୫ ମିନିଟ',
+      'every-15-minutes': 'ପ୍ରତ୍ୟେକ ୧୫ ମିନିଟ'
     },
     days: {
       '0': 'ରବିବାର',
@@ -1499,11 +1547,12 @@ export const or = defineLocale({
       '4': 'ଗୁରୁବାର',
       '5': 'ଶୁକ୍ରବାର',
       '6': 'ଶନିବାର',
-      '7': 'ରବିବାର',
+      '7': 'ରବିବାର'
     },
     topOfHour: 'ପ୍ରତ୍ୟେକ ଘଣ୍ଟାର ଆରମ୍ଭରେ',
     newCron: 'ନୂଆ କ୍ରୋନ',
-    emptyDescNew: 'କ୍ରୋନ ଏକ୍ସପ୍ରେସନରେ ଚଲାଇବାକୁ ପ୍ରମ୍ପଟ୍ ସମ୍ଯାଇବା। OpenAmer ଏହାକୁ ଚଲାଇବ ଏବଂ ଆପଣ ବାଛିବା ଗନ୍ତବ୍ୟକୁ ଫଳ ପଠାଇବ।',
+    emptyDescNew:
+      'କ୍ରୋନ ଏକ୍ସପ୍ରେସନରେ ଚଲାଇବାକୁ ପ୍ରମ୍ପଟ୍ ସମ୍ଯାଇବା। OpenAmer ଏହାକୁ ଚଲାଇବ ଏବଂ ଆପଣ ବାଛିବା ଗନ୍ତବ୍ୟକୁ ଫଳ ପଠାଇବ।',
     emptyDescSearch: 'ଅଧିକ ସାଧାରଣ ଖୋଜ ଦେବାର ପ୍ରୟାସ କରନ୍ତୁ।',
     emptyTitleNew: 'ଏ ପର୍ଯ୍ୟନ୍ତ କୌଣସି ସମସୂହିତ କାମ ନାହିଁ।',
     emptyTitleSearch: 'କୌଣସି ମେଳ ନାହିଁ',
@@ -1543,14 +1592,14 @@ export const or = defineLocale({
       paused: 'ବିରତି',
       disabled: 'ନିଷ୍କ୍ରିୟ',
       error: 'ତ୍ରୁଟି',
-      completed: 'ସମ୍ପୂର୍ଣ୍ଣ',
+      completed: 'ସମ୍ପୂର୍ଣ୍ଣ'
     },
     deliveryLabels: {
       local: 'ଏହି ଡେସ୍କଟପ',
       telegram: 'Telegram',
       discord: 'Discord',
       slack: 'Slack',
-      email: 'ଇମେଲ',
+      email: 'ଇମେଲ'
     },
     scheduleLabels: {
       daily: 'ଦୈନନ୍ଦିନ',
@@ -1559,7 +1608,7 @@ export const or = defineLocale({
       monthly: 'ମାସିକ',
       hourly: 'ଘଣ୍ଟାପର',
       'every-15-minutes': 'ପ୍ରତ୍ୟେକ ୧୫ ମିନିଟ',
-      custom: 'ନିଜସେମ',
+      custom: 'ନିଜସେମ'
     },
     failedUpdate: 'କ୍ରୋନ ଜାବ ଅଦ୍ୟତନ ବିଫଳ ହେଲା',
     failedTrigger: 'କ୍ରୋନ ଜାବ ଚାଲୁ କରିବା ବିଫଳ ହେଲା',
@@ -1571,7 +1620,7 @@ export const or = defineLocale({
     everyDayOfWeekAt: (day, time) => `ପ୍ରତି ${day} ${time} ସମୟରେ`,
     monthlyOnDayAt: (dayOfMonth, time) => `ମାସିକ ${dayOfMonth} ତାରିଖ ${time} ସମୟରେ`,
     everyHourAt: minute => `ପ୍ରତି ଘଣ୍ଟାରେ :${minute}`,
-    actionsFor: title => `${title} ର କାର୍ଯ୍ୟ`,
+    actionsFor: title => `${title} ର କାର୍ଯ୍ୟ`
   },
   artifacts: {
     search: 'ଆର୍ଟିଫ୍ୟାକ୍ଟଗୁଡ଼ିକ ଖୋଜନ୍ତୁ...',
@@ -1605,7 +1654,7 @@ export const or = defineLocale({
     copyUrl: 'URL କପି କରନ୍ତୁ',
     copyPath: 'ପାଥ କପି କରନ୍ତୁ',
     rangeOf: (start, end, total) => `${start}-${end} ର ମଧ୍ୟରୁ ${total}`,
-    goToPage: (itemLabel, page) => `${itemLabel} ପୃଷ୍ଠା ${page} ରେ ଯାଆନ୍ତୁ`,
+    goToPage: (itemLabel, page) => `${itemLabel} ପୃଷ୍ଠା ${page} ରେ ଯାଆନ୍ତୁ`
   },
   composer: {
     transcribingDictation: 'ଡିକ୍ଟେସନ୍ ଟ୍ରାନ୍ସକ୍ରାଇବ୍ ହେଉଛି',
@@ -1625,7 +1674,7 @@ export const or = defineLocale({
       '/resume': 'ପୂର୍ବ ସେସନ୍ ପୁନଃଆରମ୍ଭ କରନ୍ତୁ',
       '/details': 'ଟ୍ରାନ୍ସକ୍ରିପ୍ଟ ବିବରଣୀ ସ୍ତର ନିୟନ୍ତ୍ରଣ କରନ୍ତୁ',
       '/copy': 'ଚୟନ କିମ୍ବା ଶେଷ ସହାୟକ ବାର୍ତ୍ତା କପି କରନ୍ତୁ',
-      '/quit': 'openamer ରୁ ବାହାରନ୍ତୁ',
+      '/quit': 'openamer ରୁ ବାହାରନ୍ତୁ'
     },
     hotkeyDescs: {
       'composer.mention': 'ଫାଇଲ୍, ଫୋଲ୍ଡର, URL, git କୁ ସନ୍ଦର୍ଭ କରନ୍ତୁ',
@@ -1635,7 +1684,7 @@ export const or = defineLocale({
       'composer.sendQueued': 'ପରବର୍ତ୍ତୀ କ୍ୟୁଡ୍ ଟର୍ନ ପଠାନ୍ତୁ',
       'keybinds.openPanel': 'ସମସ୍ତ କୀବୋର୍ଡ ସର୍ଟକଟ୍',
       'composer.cancel': 'ପପ୍ଓଭର ବନ୍ଦ କରନ୍ତୁ · ରନ୍ ବାତିଲ କରନ୍ତୁ',
-      'composer.history': 'ପପ୍ଓଭର / ଇତିହାସ ଚକ୍ର କରନ୍ତୁ',
+      'composer.history': 'ପପ୍ଓଭର / ଇତିହାସ ଚକ୍ର କରନ୍ତୁ'
     },
     attachUrlTitle: 'ଏକ URL ସଂଲଗ୍ନ କରନ୍ତୁ',
     attachUrlDesc: 'OpenAmer ପୃଷ୍ଠାଟି ଆଣିବ ଏବଂ ଏହାକୁ ଏହି ଟର୍ନ ପାଇଁ ପ୍ରସଙ୍ଗ ଭାବରେ ଅନ୍ତର୍ଭୁକ୍ତ କରିବ।',
@@ -1660,20 +1709,20 @@ export const or = defineLocale({
     newSessionPlaceholders: [
       'ଆମେ କଣ ନିର୍ମାଣ କରୁଛୁ?',
       'OpenAmer ଙ୍କୁ ଏକ ଦାୟିତ୍ୱ ଦିଅନ୍ତୁ',
-      "ଆପଣଙ୍କ ମନରେ କଣ ଅଛି?",
+      'ଆପଣଙ୍କ ମନରେ କଣ ଅଛି?',
       'ଆପଣଙ୍କ ଆବଶ୍ୟକତା ବର୍ଣ୍ଣନା କରନ୍ତୁ',
       'ଆମେ କଣ ଆକ୍ରମଣ କରିବା ଉଚିତ?',
       'କିଛି ମଧ୍ୟ ପଚାରନ୍ତୁ',
-      'ଏକ ଲକ୍ଷ୍ୟ ରୁ ଆରମ୍ଭ କରନ୍ତୁ',
+      'ଏକ ଲକ୍ଷ୍ୟ ରୁ ଆରମ୍ଭ କରନ୍ତୁ'
     ],
     followUpPlaceholders: [
       'ଅନୁଗାମୀ ପଠାନ୍ତୁ',
       'ଅଧିକ ପରିପ୍ରେକ୍ଷ ଯୋଗ କରନ୍ତୁ',
       'ଅନୁରୋଧ ଶୁଦ୍ଧିକରଣ',
-      "ପରେ କଣ?",
+      'ପରେ କଣ?',
       'ଏହା ଚାଲୁ ରଖନ୍ତୁ',
       'ଏହାକୁ ଆଗକୁ ଧକ୍କ ଦିଅନ୍ତୁ',
-      'ସଂଶୋଧନ କିମ୍ବା ଜାରି ରଖନ୍ତୁ',
+      'ସଂଶୋଧନ କିମ୍ବା ଜାରି ରଖନ୍ତୁ'
     ],
     startVoice: 'ଭୋଇସ୍ ଆଲୋଚନା ଆରମ୍ଭ କରନ୍ତୁ',
     queueMessage: 'ସନ୍ଦେଶ ରାଖନ୍ତୁ',
@@ -1725,20 +1774,21 @@ export const or = defineLocale({
     snippets: {
       codeReview: {
         label: 'କୋଡ୍ ସମୀକ୍ଷା',
-        description: 'ପ୍ରତ୍ୟାବର୍ତ୍ତନ ତ୍ରୁଟି, ଛାଡ଼ିଯାଇଥିବା ବିଶେଷ ପରିସ୍ଥିତି ଏବଂ ଅନୁପସ୍ଥିତ ପରୀକ୍ଷା ପାଇଁ ବର୍ତ୍ତମାନର ପରିବର୍ତ୍ତନ ଯାଞ୍ଚ କରନ୍ତୁ।',
-        text: 'ତ୍ରୁଟି, ପ୍ରତ୍ୟାବର୍ତ୍ତନ ସମସ୍ୟା ଏବଂ ଅନୁପସ୍ଥିତ ପରୀକ୍ଷା ପାଇଁ ଦୟାକରି ଏହାର ସମୀକ୍ଷା କରନ୍ତୁ।',
+        description:
+          'ପ୍ରତ୍ୟାବର୍ତ୍ତନ ତ୍ରୁଟି, ଛାଡ଼ିଯାଇଥିବା ବିଶେଷ ପରିସ୍ଥିତି ଏବଂ ଅନୁପସ୍ଥିତ ପରୀକ୍ଷା ପାଇଁ ବର୍ତ୍ତମାନର ପରିବର୍ତ୍ତନ ଯାଞ୍ଚ କରନ୍ତୁ।',
+        text: 'ତ୍ରୁଟି, ପ୍ରତ୍ୟାବର୍ତ୍ତନ ସମସ୍ୟା ଏବଂ ଅନୁପସ୍ଥିତ ପରୀକ୍ଷା ପାଇଁ ଦୟାକରି ଏହାର ସମୀକ୍ଷା କରନ୍ତୁ।'
       },
       implementationPlan: {
         label: 'କାର୍ଯ୍ୟାନ୍ୱୟନ ଯୋଜନା',
         description: 'ପରିବର୍ତ୍ତନଗୁଡ଼ିକୁ ସୀମିତ ରଖିବା ପାଇଁ କୋଡ୍ ବଦଳାଇବା ପୂର୍ବରୁ ଏକ ପଦ୍ଧତିର ରୂପରେଖା ଦିଅନ୍ତୁ।',
-        text: 'କୋଡ୍ ବଦଳାଇବା ପୂର୍ବରୁ ଦୟାକରି ଏକ ସଂକ୍ଷିପ୍ତ କାର୍ଯ୍ୟାନ୍ୱୟନ ଯୋଜନା ପ୍ରସ୍ତୁତ କରନ୍ତୁ।',
+        text: 'କୋଡ୍ ବଦଳାଇବା ପୂର୍ବରୁ ଦୟାକରି ଏକ ସଂକ୍ଷିପ୍ତ କାର୍ଯ୍ୟାନ୍ୱୟନ ଯୋଜନା ପ୍ରସ୍ତୁତ କରନ୍ତୁ।'
       },
       explainThis: {
         label: 'ଏହା ବୁଝାନ୍ତୁ',
         description: 'ଚୟନିତ କୋଡ୍ କିପରି କାମ କରେ ତାହା ବୁଝାନ୍ତୁ ଏବଂ ମୁଖ୍ୟ ଫାଇଲ୍‌ଗୁଡ଼ିକର ଲିଙ୍କ୍ ଦିଅନ୍ତୁ।',
-        text: 'ଏହା କିପରି କାମ କରେ ଦୟାକରି ବୁଝାନ୍ତୁ ଏବଂ ମୁଖ୍ୟ ଫାଇଲ୍‌ଗୁଡ଼ିକ ଦେଖାନ୍ତୁ।',
-      },
-    },
+        text: 'ଏହା କିପରି କାମ କରେ ଦୟାକରି ବୁଝାନ୍ତୁ ଏବଂ ମୁଖ୍ୟ ଫାଇଲ୍‌ଗୁଡ଼ିକ ଦେଖାନ୍ତୁ।'
+      }
+    }
   },
   modelPicker: {
     loadFailed: 'ମଡେଲଗୁଡ଼ିକ ଲୋଡ କରାଯାଇପାରିଲା ନାହିଁ',
@@ -1754,13 +1804,13 @@ export const or = defineLocale({
     unknown: '(ଅଜ୍ଞାତ)',
     search: 'ପ୍ରଦାନକାରୀ ଏବଂ ମଡେଲ୍ ଫିଲ୍ଟର କରନ୍ତୁ...',
     noModels: 'କୋଣସି ମଡେଲ୍ ମିଳିଲା ନାହିଁ।',
-    addProvider: 'ପ୍ରଦାନକାରୀ ଯୋଡ଼ନ୍ତୁ',
+    addProvider: 'ପ୍ରଦାନକାରୀ ଯୋଡ଼ନ୍ତୁ'
   },
   modelVisibility: {
     title: 'ମଡେଲଗୁଡ଼ିକ',
     search: 'ମଡେଲ ଖୋଜନ୍ତୁ',
     noAuthenticatedProviders: 'କୌଣସି ପ୍ରମାଣୀକୃତ ପ୍ରଦାତା ନାହିଁ।',
-    addProvider: 'ପ୍ରଦାତା ଯୋଡ଼ନ୍ତୁ…',
+    addProvider: 'ପ୍ରଦାତା ଯୋଡ଼ନ୍ତୁ…'
   },
   shell: {
     windowControls: 'ୱିଣ୍ଡୋ ନିୟନ୍ତ୍ରଣ',
@@ -1771,7 +1821,7 @@ export const or = defineLocale({
       noModels: 'କୌଣସି ମଡେଲ ମିଳିଲା ନାହିଁ',
       editModels: 'ମଡେଲଗୁଡ଼ିକୁ ସମ୍ପାଦନ କରନ୍ତୁ…',
       refreshModels: 'ମଡେଲଗୁଡ଼ିକୁ ରିଫ୍ରେସ କରନ୍ତୁ',
-      fast: 'ଦ୍ରୁତ',
+      fast: 'ଦ୍ରୁତ'
     },
     modelOptions: {
       noOptions: 'ଏହି ମଡେଲ ପାଇଁ କୌଣସି ବିକଳ୍ପ ନାହିଁ',
@@ -1787,7 +1837,7 @@ export const or = defineLocale({
       max: 'ସର୍ବାଧିକ',
       ultra: 'ଅଲ୍ଟ୍ରା',
       updateFailed: 'ମଡେଲ ବିକଳ୍ପ ଅପଡେଟ ବିଫଳ ହେଲା',
-      fastFailed: 'ଦ୍ରୁତ ମୋଡ ଅପଡେଟ ବିଫଳ ହେଲା',
+      fastFailed: 'ଦ୍ରୁତ ମୋଡ ଅପଡେଟ ବିଫଳ ହେଲା'
     },
     gatewayMenu: {
       gateway: 'ଗେଟୱେ',
@@ -1802,7 +1852,7 @@ export const or = defineLocale({
       connection: label => `ସଂଯୋଗ: ${label}`,
       recentActivity: 'ସମ୍ପ୍ରତି କାର୍ଯ୍ୟକଳାପ',
       viewAllLogs: 'ସବୁ ଲଗ୍ ଦେଖନ୍ତୁ →',
-      messagingPlatforms: 'ମେସଜିଙ୍ଗ ପ୍ଲାଟଫର୍ମ',
+      messagingPlatforms: 'ମେସଜିଙ୍ଗ ପ୍ଲାଟଫର୍ମ'
     },
     approvalMode: {
       title: 'ଅନୁମୋଦନ ମୋଡ',
@@ -1812,7 +1862,7 @@ export const or = defineLocale({
       smart: 'ସ୍ମାର୍ଟ',
       smartDescription: 'କରମଗୁଡ଼ିକୁ ସ୍ୱତଃସୃତ ମୂଲ୍ୟାଙ୍କନ କରନ୍ତୁ ଏବଂ ଆବଶ୍ୟକ ହେଲେ ପଚାରନ୍ତୁ',
       off: 'ବନ୍ଦ',
-      offDescription: 'ଅନୁମୋଦନ ପ୍ରମ୍ପଟ ବିନ୍ଧୀ ଚଲାନ୍ତୁ',
+      offDescription: 'ଅନୁମୋଦନ ପ୍ରମ୍ପଟ ବିନ୍ଧୀ ଚଲାନ୍ତୁ'
     },
     statusbar: {
       unknown: 'ଅଜଣା',
@@ -1868,27 +1918,29 @@ export const or = defineLocale({
           skills: 'ଦକ୍ଷତା',
           subagent_definitions: 'ସବ-ଏଜେଣ୍ଟ ସଂଜ୍ଞା',
           system_prompt: 'ସିଷ୍ଟମ ପ୍ରମ୍ପ୍ଟ',
-          tool_definitions: 'ଟୁଲ୍ ସଂଜ୍ଞା',
+          tool_definitions: 'ଟୁଲ୍ ସଂଜ୍ଞା'
         },
         empty: 'ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ସନ୍ଦର୍ଭ ତଥ୍ୟ ନାହିଁ',
         loading: 'ବିବରଣୀ ଲୋଡ୍ ହେଉଛି…',
         percentFull: percent => `${percent}% ପୂର୍ଣ୍ଣ`,
         title: 'ସନ୍ଦର୍ଭ ବ୍ୟବହାର',
-        tokenSummary: (used, max) => `${used} / ${max} ଟୋକେନ୍`,
+        tokenSummary: (used, max) => `${used} / ${max} ଟୋକେନ୍`
       },
       openContextUsage: 'ସନ୍ଦର୍ଭ ବ୍ୟବହାର ବିବରଣୀ ଖୋଲନ୍ତୁ',
       session: 'ସେସନ୍',
       runtimeSessionElapsed: 'ରନଟାଇମ୍ ସେସନ୍ ସମୟ',
-      yoloOn: 'YOLO ଅନ୍ ଅଛି — ବିପଜ୍ଜନକ କମାଣ୍ଡଗୁଡ଼ିକୁ ସ୍ୱୟଂଚାଳିତ ଭାବେ ଅନୁମୋଦନ କରାଯାଉଛି। ବନ୍ଦ କରିବା ପାଇଁ କ୍ଲିକ୍ କରନ୍ତୁ। Shift+କ୍ଲିକ୍ ଏହାକୁ ସାମଗ୍ରିକ ଭାବେ ପରିବର୍ତ୍ତନ କରେ।',
-      yoloOff: 'YOLO ଅଫ୍ ଅଛି — ବିପଜ୍ଜନକ କମାଣ୍ଡଗୁଡ଼ିକୁ ସ୍ୱୟଂଚାଳିତ ଭାବେ ଅନୁମୋଦନ କରିବା ପାଇଁ କ୍ଲିକ୍ କରନ୍ତୁ। Shift+କ୍ଲିକ୍ ଏହାକୁ ସାମଗ୍ରିକ ଭାବେ ପରିବର୍ତ୍ତନ କରେ।',
+      yoloOn:
+        'YOLO ଅନ୍ ଅଛି — ବିପଜ୍ଜନକ କମାଣ୍ଡଗୁଡ଼ିକୁ ସ୍ୱୟଂଚାଳିତ ଭାବେ ଅନୁମୋଦନ କରାଯାଉଛି। ବନ୍ଦ କରିବା ପାଇଁ କ୍ଲିକ୍ କରନ୍ତୁ। Shift+କ୍ଲିକ୍ ଏହାକୁ ସାମଗ୍ରିକ ଭାବେ ପରିବର୍ତ୍ତନ କରେ।',
+      yoloOff:
+        'YOLO ଅଫ୍ ଅଛି — ବିପଜ୍ଜନକ କମାଣ୍ଡଗୁଡ଼ିକୁ ସ୍ୱୟଂଚାଳିତ ଭାବେ ଅନୁମୋଦନ କରିବା ପାଇଁ କ୍ଲିକ୍ କରନ୍ତୁ। Shift+କ୍ଲିକ୍ ଏହାକୁ ସାମଗ୍ରିକ ଭାବେ ପରିବର୍ତ୍ତନ କରେ।',
       modelNone: 'କିଛି ନାହିଁ',
       noModel: 'କୌଣସି ମଡେଲ୍ ନାହିଁ',
       switchModel: 'ମଡେଲ୍ ପରିବର୍ତ୍ତନ କରନ୍ତୁ',
       openModelPicker: 'ମଡେଲ୍ ପିକର୍ ଖୋଲନ୍ତୁ',
       modelPinned: 'ଆପଣଙ୍କ ଦ୍ୱାରା ପିନ୍ କରାଯାଇଛି; ନୂତନ ଚାଟ୍ ସେଟିଙ୍ଗ୍ସ ଡିଫଲ୍ଟ ପରିବର୍ତ୍ତେ ଏହାକୁ ବ୍ୟବହାର କରିବ',
       modelTitle: (provider, model) => `ମଡେଲ · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
-    },
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
+    }
   },
   preview: {
     overwrite: 'ଅଧିଲେଖ କରନ୍ତୁ',
@@ -1911,7 +1963,7 @@ export const or = defineLocale({
       sentTitle: 'ଚାଟକୁ ପଠାଯାଇଛି',
       messages: count => `${count} କନସୋଲ୍ ସନ୍ଦେଶ`,
       selected: count => `${count} ଚୟନିତ`,
-      sentMessage: count => `${count} ଲଗ୍ ଏଣ୍ଟ୍ରି${count === 1 ? 'y' : 'ies'} କମ୍ପୋଜରରେ ଯୋଡା ହୋଇଛି`,
+      sentMessage: count => `${count} ଲଗ୍ ଏଣ୍ଟ୍ରି${count === 1 ? 'y' : 'ies'} କମ୍ପୋଜରରେ ଯୋଡା ହୋଇଛି`
     },
     web: {
       appFailedToBoot: 'ପ୍ରିଭ୍ୟୁ ଆପ ବୁଟ ହୋଇପାରିଲା ନାହିଁ',
@@ -1932,20 +1984,23 @@ export const or = defineLocale({
       reloadingNow: 'ବର୍ତ୍ତମାନ ପ୍ରିଭ୍ୟୁ ପୁନଃଲୋଡ ହେଉଛି।',
       restartFailedTitle: 'ପ୍ରିଭ୍ୟୁ ପୁନଃଆରମ୍ଭ ବିଫଳ ହେଲା',
       restartFailedMessage: 'OpenAmer ସର୍ଭର ପୁନଃଆରମ୍ଭ କରିପାରିଲା ନାହିଁ।',
-      stillWorking: 'OpenAmer ଏବେ ମଧ୍ୟ କାମ କରୁଛି, କିନ୍ତୁ ପୁନଃଆରମ୍ଭ ଫଳାଫଳ ଏପର୍ଯ୍ୟନ୍ତ ଆସିନାହିଁ। ସର୍ଭର କମାଣ୍ଡ ଅଗ୍ରଭାଗରେ ଚାଲୁଥାଇପାରେ।',
+      stillWorking:
+        'OpenAmer ଏବେ ମଧ୍ୟ କାମ କରୁଛି, କିନ୍ତୁ ପୁନଃଆରମ୍ଭ ଫଳାଫଳ ଏପର୍ଯ୍ୟନ୍ତ ଆସିନାହିଁ। ସର୍ଭର କମାଣ୍ଡ ଅଗ୍ରଭାଗରେ ଚାଲୁଥାଇପାରେ।',
       workspaceReloading: 'ୱାର୍କସ୍ପେସ ବଦଳିଛି, ପ୍ରିଭ୍ୟୁ ପୁନଃଲୋଡ ହେଉଛି',
-      moduleMimeDescription: 'ମଡ୍ୟୁଲ ସ୍କ୍ରିପ୍ଟଗୁଡ଼ିକ ଭୁଲ MIME ପ୍ରକାର ସହିତ ସର୍ଭ କରାଯାଉଛି। ସାଧାରଣତଃ ଏହାର ଅର୍ଥ ଏକ ସ୍ଥିର ଫାଇଲ ସର୍ଭର ପ୍ରୋଜେକ୍ଟ ଡେଭ ସର୍ଭର ପରିବର୍ତ୍ତେ ଏକ Vite/React ଆପ ସର୍ଭ କରୁଛି।',
+      moduleMimeDescription:
+        'ମଡ୍ୟୁଲ ସ୍କ୍ରିପ୍ଟଗୁଡ଼ିକ ଭୁଲ MIME ପ୍ରକାର ସହିତ ସର୍ଭ କରାଯାଉଛି। ସାଧାରଣତଃ ଏହାର ଅର୍ଥ ଏକ ସ୍ଥିର ଫାଇଲ ସର୍ଭର ପ୍ରୋଜେକ୍ଟ ଡେଭ ସର୍ଭର ପରିବର୍ତ୍ତେ ଏକ Vite/React ଆପ ସର୍ଭ କରୁଛି।',
       unreachableDescription: 'ପ୍ରିଭ୍ୟୁ ପୃଷ୍ଠାରେ ପହଞ୍ଚିବାକୁ ସମ୍ଭବ ହେଲା ନାହିଁ।',
       fallbackTitle: 'ପ୍ରିଭ୍ୟୁ',
       lookingRestart: taskId => `OpenAmer ପୁନଃଚାଲୁ ପାଇଁ ପ୍ରିଭ୍ୟୁ ସର୍ଭର ଖୋଜୁଛି (${taskId})`,
       startRestartFailed: message => `ସର୍ଭର ପୁନଃଚାଲୁ ଆରମ୍ଭ କରିପାରିଲା ନାହିଁ: ${message}`,
-      finishedRestarting: message => `OpenAmer ପ୍ରିଭ୍ୟୁ ସର୍ଭର ପୁନଃଚାଲୁ କରିବା ସମାପ୍ତ କରିଛି${message ? `: ${message}` : ''}`,
+      finishedRestarting: message =>
+        `OpenAmer ପ୍ରିଭ୍ୟୁ ସର୍ଭର ପୁନଃଚାଲୁ କରିବା ସମାପ୍ତ କରିଛି${message ? `: ${message}` : ''}`,
       failedRestarting: message => `ସର୍ଭର ପୁନଃଚାଲୁ ବିଫଳ ହେଲା: ${message}`,
       fileChanged: url => `ଫାଇଲ ପରିବର୍ତ୍ତିତ, ପ୍ରିଭ୍ୟୁ ପୁନଃଲୋଡ୍ ହେଉଛି: ${url}`,
       filesChanged: (count, url) => `${count} ଫାଇଲ ପରିବର୍ତ୍ତନ, ପ୍ରିଭ୍ୟୁ ପୁନଃଲୋଡ୍ ହେଉଛି: ${url}`,
       watchFailed: message => `ପ୍ରିଭ୍ୟୁ ଫାଇଲ ଉପରେ ନଜର ରଖିବା ସମ୍ଭବ ହେଲା ନାହିଁ: ${message}`,
       loadFailedConsole: (code, message) => `ଲୋଡ୍ ବିଫଳ ହେଲା${code ? ` (${code})` : ''}: ${message}`,
-      openTarget: url => `ଖୋଲନ୍ତୁ ${url}`,
+      openTarget: url => `ଖୋଲନ୍ତୁ ${url}`
     },
     tab: 'ପ୍ରିଭ୍ୟୁ',
     closeOthers: 'ଅନ୍ୟ ସବୁ ବନ୍ଦ କରନ୍ତୁ',
@@ -1978,7 +2033,8 @@ export const or = defineLocale({
     unsavedChanges: 'ସେଭ ନହୋଇଥିବା ପରିବର୍ତ୍ତନ',
     saveFailed: message => `ସେଭ କରିପାରି ନାହିଁ: ${message}`,
     diskChangedTitle: 'ଡିସ୍କରେ ଫାଇଲ ପରିବର୍ତ୍ତନ ହେଇଛି',
-    diskChangedBody: 'ଏହି ଫାଇଲ ଖୋଲିବା ପରଠାରୁ ଏହା ପରିବର୍ତ୍ତିତ ହୋଇଛି। ଆପଣଙ୍କ ସଂସ୍କରଣରେ ଓଭରରାଇଟ୍ କରିବେ କି ଆପଣଙ୍କ ସମ୍ପାଦନା ବାତିଲ କରି ପୁନଃଲୋଡ୍ କରିବେ?',
+    diskChangedBody:
+      'ଏହି ଫାଇଲ ଖୋଲିବା ପରଠାରୁ ଏହା ପରିବର୍ତ୍ତିତ ହୋଇଛି। ଆପଣଙ୍କ ସଂସ୍କରଣରେ ଓଭରରାଇଟ୍ କରିବେ କି ଆପଣଙ୍କ ସମ୍ପାଦନା ବାତିଲ କରି ପୁନଃଲୋଡ୍ କରିବେ?'
   },
   assistant: {
     clarify: {
@@ -1993,7 +2049,7 @@ export const or = defineLocale({
       skip: 'ଛାଡନ୍ତୁ',
       skipped: 'ଛାଡିଦିଆଗଲା',
       continueLabel: 'ଜାରି ରଖନ୍ତୁ',
-      lateAnswer: (question, choice) => `Re: "${question}" — ମୋର ଉତ୍ତର: ${choice}`,
+      lateAnswer: (question, choice) => `Re: "${question}" — ମୋର ଉତ୍ତର: ${choice}`
     },
     tool: {
       code: 'କୋଡ୍',
@@ -2027,123 +2083,123 @@ export const or = defineLocale({
         ran: 'ଚଲାଗଲା',
         running: 'ଚାଲୁଛି',
         ranCode: 'କୋଡ୍ ଚଲାଗଲା',
-        runningCode: 'ସ୍କ୍ରିପ୍ଟିଂ',
+        runningCode: 'ସ୍କ୍ରିପ୍ଟିଂ'
       },
       prefixes: {
         browser: 'ବ୍ରାଉଜର୍',
-        web: 'ୱେବ୍',
+        web: 'ୱେବ୍'
       },
       titles: {
         browser_click: {
           done: 'ପୃଷ୍ଠା ଉପାଦାନ କ୍ଲିକ୍ କରାଗଲା',
           pending: 'ପୃଷ୍ଠା ଉପାଦାନ କ୍ଲିକ୍ କରୁଛି',
-          pendingAction: 'କ୍ଲିକ୍ କରୁଛି',
+          pendingAction: 'କ୍ଲିକ୍ କରୁଛି'
         },
         browser_fill: {
           done: 'ଫର୍ମ ଫିଲ୍ଡ ପୂରଣ କରାଗଲା',
           pending: 'ଫର୍ମ ଫିଲ୍ଡ ପୂରଣ କରୁଛି',
-          pendingAction: 'ପୂରଣ କରୁଛି',
+          pendingAction: 'ପୂରଣ କରୁଛି'
         },
         browser_navigate: {
           done: 'ପୃଷ୍ଠା ଖୋଲିଲା',
           pending: 'ପୃଷ୍ଠା ଖୋଲୁଛି',
-          pendingAction: 'ଖୋଲୁଛି',
+          pendingAction: 'ଖୋଲୁଛି'
         },
         browser_snapshot: {
           done: 'ପୃଷ୍ଠାର ସ୍ନାପସଟ୍ ନିଆଯାଇଛି',
           pending: 'ପୃଷ୍ଠାର ସ୍ନାପସଟ୍ ନିଉଛି',
-          pendingAction: 'ନିଉଛି',
+          pendingAction: 'ନିଉଛି'
         },
         browser_take_screenshot: {
           done: 'ସ୍କ୍ରିନସଟ୍ ନିଆଯାଇଛି',
           pending: 'ସ୍କ୍ରିନସଟ୍ ନିଉଛି',
-          pendingAction: 'ନିଉଛି',
+          pendingAction: 'ନିଉଛି'
         },
         browser_type: {
           done: 'ପୃଷ୍ଠାରେ ଟାଇପ୍ କରାଗଲା',
           pending: 'ପୃଷ୍ଠାରେ ଟାଇପ୍ କରୁଛି',
-          pendingAction: 'ଟାଇପ୍ କରୁଛି',
+          pendingAction: 'ଟାଇପ୍ କରୁଛି'
         },
         clarify: {
           done: 'ଏକ ପ୍ରଶ୍ନ ପଚାରିଲା',
           pending: 'ଏକ ପ୍ରଶ୍ନ ପଚାରୁଛି',
-          pendingAction: 'ପଚାରୁଛି',
+          pendingAction: 'ପଚାରୁଛି'
         },
         cronjob: {
           done: 'କ୍ରନ ଜବ୍',
           pending: 'କ୍ରନ ଜବ୍ ସିଡ୍ୟୁଲିଂ କରୁଛି',
-          pendingAction: 'ସିଡ୍ୟୁଲିଂ',
+          pendingAction: 'ସିଡ୍ୟୁଲିଂ'
         },
         edit_file: {
           done: 'ଫାଇଲ୍ ସଂଶୋଧିତ ହେଲା',
           pending: 'ଫାଇଲ୍ ସଂଶୋଧନ କରୁଛି',
-          pendingAction: 'ସଂଶୋଧନ କରୁଛି',
+          pendingAction: 'ସଂଶୋଧନ କରୁଛି'
         },
         execute_code: {
           done: 'କୋଡ୍ ଚଲାଗଲା',
           pending: 'ସ୍କ୍ରିପ୍ଟିଂ',
-          pendingAction: 'ସ୍କ୍ରିପ୍ଟିଂ',
+          pendingAction: 'ସ୍କ୍ରିପ୍ଟିଂ'
         },
         image_generate: {
           done: 'ଚିତ୍ର ପ୍ରସ୍ତୁତ ହେଲା',
           pending: 'ଚିତ୍ର ପ୍ରସ୍ତୁତ ହେଉଛି',
-          pendingAction: 'ପ୍ରସ୍ତୁତ ହେଉଛି',
+          pendingAction: 'ପ୍ରସ୍ତୁତ ହେଉଛି'
         },
         list_files: {
           done: 'ଫାଇଲଗୁଡ଼ିକ ତାଲିକାଭୁକ୍ତ ହେଲା',
           pending: 'ଫାଇଲଗୁଡ଼ିକ ତାଲିକାଭୁକ୍ତ କରାଯାଉଛି',
-          pendingAction: 'ତାଲିକାଭୁକ୍ତ କରାଯାଉଛି',
+          pendingAction: 'ତାଲିକାଭୁକ୍ତ କରାଯାଉଛି'
         },
         patch: {
           done: 'ଫାଇଲ୍ ପ୍ୟାଚ୍ ହେଲା',
           pending: 'ଫାଇଲ୍ ପ୍ୟାଚ୍ କରାଯାଉଛି',
-          pendingAction: 'ପ୍ୟାଚ୍ କରାଯାଉଛି',
+          pendingAction: 'ପ୍ୟାଚ୍ କରାଯାଉଛି'
         },
         read_file: {
           done: 'ଫାଇଲ୍ ପଢ଼ାଗଲା',
           pending: 'ଫାଇଲ୍ ପଢ଼ାଯାଉଛି',
-          pendingAction: 'ପଢ଼ାଯାଉଛି',
+          pendingAction: 'ପଢ଼ାଯାଉଛି'
         },
         search_files: {
           done: 'ଫାଇଲଗୁଡ଼ିକ ଖୋଜା ହୋଇଛି',
           pending: 'ଫାଇଲଗୁଡ଼ିକ ଖୋଜୁଛି',
-          pendingAction: 'ଖୋଜୁଛି',
+          pendingAction: 'ଖୋଜୁଛି'
         },
         session_search_recall: {
           done: 'ସେସନ୍ ଇତିହାସ ଖୋଜା ହୋଇଛି',
           pending: 'ସେସନ୍ ଇତିହାସ ଖୋଜୁଛି',
-          pendingAction: 'ଖୋଜୁଛି',
+          pendingAction: 'ଖୋଜୁଛି'
         },
         terminal: {
           done: 'କମାଣ୍ଡ ଚଳିଛି',
           pending: 'କମାଣ୍ଡ ଚାଲୁଛି',
-          pendingAction: 'ଚାଲୁଛି',
+          pendingAction: 'ଚାଲୁଛି'
         },
         todo: {
           done: 'ଟୁଡୁଗୁଡ଼ିକ ଅପଡେଟ୍ ହୋଇଛି',
           pending: 'ଟୁଡୁଗୁଡ଼ିକ ଅପଡେଟ୍ ହେଉଛି',
-          pendingAction: 'ଅପଡେଟ୍ ହେଉଛି',
+          pendingAction: 'ଅପଡେଟ୍ ହେଉଛି'
         },
         vision_analyze: {
           done: 'ଚିତ୍ର ବିଶ୍ଳେଷଣ ହୋଇଛି',
           pending: 'ଚିତ୍ର ବିଶ୍ଳେଷଣ ଚାଲିଛି',
-          pendingAction: 'ବିଶ୍ଳେଷଣ ଚାଲିଛି',
+          pendingAction: 'ବିଶ୍ଳେଷଣ ଚାଲିଛି'
         },
         web_extract: {
           done: 'ୱେବପେଜ ପଢ଼ାଗଲା',
           pending: 'ୱେବପେଜ ପଢ଼ାଯାଉଛି',
-          pendingAction: 'ପଢ଼ାଯାଉଛି',
+          pendingAction: 'ପଢ଼ାଯାଉଛି'
         },
         web_search: {
           done: 'ୱେବ ସନ୍ଧାନ କରାଗଲା',
           pending: 'ୱେବ ସନ୍ଧାନ କରାଯାଉଛି',
-          pendingAction: 'ସନ୍ଧାନ କରାଯାଉଛି',
+          pendingAction: 'ସନ୍ଧାନ କରାଯାଉଛି'
         },
         write_file: {
           done: 'ଫାଇଲ ସମ୍ପାଦନ କରାଗଲା',
           pending: 'ଫାଇଲ ସମ୍ପାଦନ କରାଯାଉଛି',
-          pendingAction: 'ସମ୍ପାଦନ କରାଯାଉଛି',
-        },
+          pendingAction: 'ସମ୍ପାଦନ କରାଯାଉଛି'
+        }
       },
       recoveredMany: count => `${count} ବିଫଳ ପଦକ୍ଷେପ ପରେ ପୁନରୁଦ୍ଧାର କରାଗଲା`,
       failedMany: count => `${count} ପଦକ୍ଷେପ ବିଫଳ ହେଲା`,
@@ -2153,14 +2209,15 @@ export const or = defineLocale({
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `ଚଲାଉଛି ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `ଚଲାଉଛି ${action.toLowerCase()}`,
-      },
+        runningTool: action => `ଚଲାଉଛି ${action.toLowerCase()}`
+      }
     },
     thread: {
       loadingSession: 'ସେସନ୍ ଲୋଡ୍ ହେଉଛି',
       showEarlier: 'ପୂର୍ବ ସନ୍ଦେଶଗୁଡ଼ିକ ଦେଖାନ୍ତୁ',
       loadingResponse: 'OpenAmer ଏକ ପ୍ରତିକ୍ରିୟା ଲୋଡ୍ କରୁଛି',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       thinking: 'ଭାବୁଛି',
@@ -2188,7 +2245,7 @@ export const or = defineLocale({
       restoreNext: 'ପରବର୍ତ୍ତୀ ଚେକପଏଣ୍ଟ ପୁନରୁଦ୍ଧାର କରନ୍ତୁ',
       goForward: 'ଆଗକୁ ଯାଆନ୍ତୁ',
       sendEdited: 'ସଂଶୋଧିତ ସନ୍ଦେଶ ପଠାନ୍ତୁ',
-      attachingFile: 'ଜଡ଼ିତ ହେଉଛି…',
+      attachingFile: 'ଜଡ଼ିତ ହେଉଛି…'
     },
     approval: {
       gatewayDisconnected: 'OpenAmer ଗେଟୱେ ସଂଯୁକ୍ତ ନାହିଁ',
@@ -2201,9 +2258,10 @@ export const or = defineLocale({
       jumpToApproval: 'ଅନୁମୋଦନ ଆବଶ୍ୟକ',
       reject: 'ପ୍ରତ୍ୟାଖ୍ୟାନ କରନ୍ତୁ',
       alwaysTitle: 'ଏହି କମାଣ୍ଡକୁ ସବୁବେଳେ ଅନୁମତି ଦେବେ?',
-      alwaysDescription: pattern => `ଏହା ଆପଣଙ୍କ ସ୍ଥାୟୀ ଅନୁମତି జాଲିଷ୍ଟ (~/.openamer/config.yaml) ରେ “${pattern}” ପ୍ୟାଟର୍ନ ଯୋଡ଼ିବ। OpenAmer ଏହି ସେସନରେ କିମ୍ବା ଭବିଷ୍ୟତରେ ଏହିଭଳି କମାଣ୍ଡ ପାଇଁ ପୁଣି ପଚାରିବ ନାହିଁ।`,
-      alwaysAllow: 'ସବୁବେଳେ ଅନୁମତି ଦିଅନ୍ତୁ',
-    },
+      alwaysDescription: pattern =>
+        `ଏହା ଆପଣଙ୍କ ସ୍ଥାୟୀ ଅନୁମତି జాଲିଷ୍ଟ (~/.openamer/config.yaml) ରେ “${pattern}” ପ୍ୟାଟର୍ନ ଯୋଡ଼ିବ। OpenAmer ଏହି ସେସନରେ କିମ୍ବା ଭବିଷ୍ୟତରେ ଏହିଭଳି କମାଣ୍ଡ ପାଇଁ ପୁଣି ପଚାରିବ ନାହିଁ।`,
+      alwaysAllow: 'ସବୁବେଳେ ଅନୁମତି ଦିଅନ୍ତୁ'
+    }
   },
   skills: {
     skillUpdated: 'ଦକ୍ଷତା ଅଦ୍ୟତନ ହେଲା',
@@ -2236,7 +2294,7 @@ export const or = defineLocale({
       trust: {
         builtin: 'ଅନ୍ତର୍ନିର୍ମିତ',
         trusted: 'ବିଶ୍ୱସନୀୟ',
-        community: 'ସମ୍ପ୍ରଦାୟ',
+        community: 'ସମ୍ପ୍ରଦାୟ'
       },
       verdictSafe: 'ସୁରକ୍ଷିତ',
       verdictCaution: 'ସତର୍କ',
@@ -2256,7 +2314,7 @@ export const or = defineLocale({
       uninstallStarted: name => `${name} ଅପସାରଣ ହେଉଛି...`,
       previewFailed: 'ଦକ୍ଷତାର ପୂର୍ବାବଲୋକନ ବିଫଳ ହେଲା',
       scanFailed: 'ସୁରକ୍ଷା ଯାଞ୍ଚ ବିଫଳ ହେଲା',
-      searchFailed: 'ହବ୍ ସନ୍ଧାନ ବିଫଳ ହେଲା',
+      searchFailed: 'ହବ୍ ସନ୍ଧାନ ବିଫଳ ହେଲା'
     },
     tabSkills: 'ଦକ୍ଷତା',
     tabToolsets: 'ସାଧନ',
@@ -2275,7 +2333,8 @@ export const or = defineLocale({
     noDescription: 'କୌଣସି ବିବରଣୀ ନାହିଁ।',
     configured: 'ବିନ୍ୟାସିତ',
     needsKeys: 'କୀ ଆବଶ୍ୟକ',
-    visionModelHint: 'ଦୃଷ୍ଟି ଆପଣଙ୍କ ସହାୟକ ମଡେଲ୍ ବିନ୍ୟାସ ବ୍ୟବହାର କରେ — ଛବି ସମର୍ଥିତ ମଡେଲ୍ ସେଠାରେ ବାଛାଯାଏ, ଏଠାରେ ପ୍ରତି ପ୍ରଦାନକାରୀ ପାଇଁ ନୁହେଁ।',
+    visionModelHint:
+      'ଦୃଷ୍ଟି ଆପଣଙ୍କ ସହାୟକ ମଡେଲ୍ ବିନ୍ୟାସ ବ୍ୟବହାର କରେ — ଛବି ସମର୍ଥିତ ମଡେଲ୍ ସେଠାରେ ବାଛାଯାଏ, ଏଠାରେ ପ୍ରତି ପ୍ରଦାନକାରୀ ପାଇଁ ନୁହେଁ।',
     visionModelLink: 'ସେଟିଂସ୍ → ମଡେଲ୍‌ରେ ଦୃଷ୍ଟି ମଡେଲ୍ ବାଛନ୍ତୁ',
     toolsetsEnabled: (enabled, total) => `${enabled}/${total} ଉପକରଣ ସମୂହ ସକ୍ରିୟ`,
     configureToolset: label => `${label} ବିନ୍ୟାସ କରନ୍ତୁ`,
@@ -2301,7 +2360,7 @@ export const or = defineLocale({
     provenance: {
       agent: 'ଶିଖିଛି',
       bundled: 'ଅନ୍ତର୍ନିହିତ',
-      hub: 'କେନ୍ଦ୍ର',
+      hub: 'କେନ୍ଦ୍ର'
     },
     emptyNoneFound: noun => `କୌଣସି ${noun} ମିଳିଲା ନାହିଁ`,
     emptyNothingMatches: query => `“${query}” ସହ କିଛି ମେଳ ଖାଉନାହିଁ।`,
@@ -2311,7 +2370,8 @@ export const or = defineLocale({
     searchPlugins: 'ପ୍ଲଗିନ୍ ଖୋଜନ୍ତୁ...',
     pluginsCount: n => `${n} ପ୍ଲଗଇନ୍`,
     pluginsEmptyTitle: 'କୌଣସି ପ୍ଲଗିନ୍ ମିଳିଲା ନାହିଁ',
-    pluginsEmptyDesc: 'ଉପରେ ଥିବା ଗିଟ୍ ରିପୋଜିଟରୀରୁ ଗୋଟିଏ ଇନଷ୍ଟଲ୍ କରନ୍ତୁ — ଏଜେଣ୍ଟ ପ୍ଲଗିନ୍ ଏନେବଲ୍ ହେଉଅ ଯାଏଁ ନିଷ୍କ୍ରିୟ ରହିବ।',
+    pluginsEmptyDesc:
+      'ଉପରେ ଥିବା ଗିଟ୍ ରିପୋଜିଟରୀରୁ ଗୋଟିଏ ଇନଷ୍ଟଲ୍ କରନ୍ତୁ — ଏଜେଣ୍ଟ ପ୍ଲଗିନ୍ ଏନେବଲ୍ ହେଉଅ ଯାଏଁ ନିଷ୍କ୍ରିୟ ରହିବ।',
     pluginsNoMatch: 'ଏହି ଖୋଜରେ ମେଳ ଥିବା ପ୍ଲଗିନ୍ ନାହିଁ',
     pluginsLoadFailed: 'ପ୍ଲଗିନ୍ ଲୋଡ୍ ହେଲା ନାହିଁ',
     pluginsInstall: 'ସ୍ଥାପନ କରନ୍ତୁ',
@@ -2325,9 +2385,10 @@ export const or = defineLocale({
     pluginsSearchFailed: 'GitHub ଖୋଜ ବିଫଳ ହେଲା',
     pluginsDiscoverAction: query => `GitHub ରେ "${query}" ଖୋଜନ୍ତୁ`,
     pluginsDiscoverResults: (n, query) => `openamer-plugin ଟ୍ୟାଗ୍ ଥିବା ${n} ରିପୋଜିଟୋରୀ "${query}" ପାଇଁ`,
-    pluginsDiscoverEmpty: query => `GitHub ରେ "${query}" ପାଇଁ କିଛି ନାହିଁ — ଖୋଜ ମାତ୍ର openamer-plugin ବିଷୟ ଥିବା ରିପୋଜିଟରୀ ଖୋଜିଥାଏ, ଏବଂ ଅନଅଧିକୃତ GitHub ଖୋଜ ରେଟ୍ ଲିମିଟ୍ ହୋଇଥାଏ। ତାହାର ବଦଳରେ ଉପରେ ଥିବା ନିଷ୍ପତ୍ତି owner/repo ଇନଷ୍ଟଲ୍ କରନ୍ତୁ।`,
+    pluginsDiscoverEmpty: query =>
+      `GitHub ରେ "${query}" ପାଇଁ କିଛି ନାହିଁ — ଖୋଜ ମାତ୍ର openamer-plugin ବିଷୟ ଥିବା ରିପୋଜିଟରୀ ଖୋଜିଥାଏ, ଏବଂ ଅନଅଧିକୃତ GitHub ଖୋଜ ରେଟ୍ ଲିମିଟ୍ ହୋଇଥାଏ। ତାହାର ବଦଳରେ ଉପରେ ଥିବା ନିଷ୍ପତ୍ତି owner/repo ଇନଷ୍ଟଲ୍ କରନ୍ତୁ।`,
     pluginsStatusInactive: 'ନିଷ୍କ୍ରିୟ',
-    pluginsToggleFailed: 'ପ୍ଲଗିନ୍ ର ଅବସ୍ଥା ବଦଳାଯାଇ ନାହିଁ',
+    pluginsToggleFailed: 'ପ୍ଲଗିନ୍ ର ଅବସ୍ଥା ବଦଳାଯାଇ ନାହିଁ'
   },
   profiles: {
     renamed: 'ପ୍ରୋଫାଇଲ ନାମ ବଦଳାଗିଲା',
@@ -2405,14 +2466,14 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
     renameDescSuffix: '.',
     newNameLabel: 'ନୂଆ ନାମ',
     renaming: 'ନାମ ବଦଳାଉଛି...',
-    created: 'ପ୍ରୋଫାଇଲ୍ ସୃଷ୍ଟି ହେଲା',
+    created: 'ପ୍ରୋଫାଇଲ୍ ସୃଷ୍ଟି ହେଲା'
   },
   sidebar: {
     nav: {
       'new-session': 'ନୂଆ ସେସନ',
       skills: 'ସମର୍ଥନ',
       messaging: 'ସନ୍ଦେଶ',
-      artifacts: 'କାର୍ଟିଫାକ୍ଟ',
+      artifacts: 'କାର୍ଟିଫାକ୍ଟ'
     },
     searchAria: 'ସେସନ ଖୋଜନ୍ତୁ',
     searchPlaceholder: 'ସେସନ ଖୋଜନ୍ତୁ…',
@@ -2443,7 +2504,7 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
       namePlaceholder: 'ଯଥେବା ଉଦାହରଣ: Skunkworks',
       foldersLabel: 'ଫୋଲ୍ଡର',
       ideaLabel: 'ଧାରଣା',
-      ideaPlaceholder: 'ଏହି ପ୍ରୋଜେକ୍ଟ ବିଷୟରେ କ\'ଣ? (IDEA.mdରେ ସେଭ ହେବ)',
+      ideaPlaceholder: "ଏହି ପ୍ରୋଜେକ୍ଟ ବିଷୟରେ କ'ଣ? (IDEA.mdରେ ସେଭ ହେବ)",
       ideaGenerate: 'ଧାରଣା ସୃଷ୍ଟି କରନ୍ତୁ',
       ideaGenerating: 'ସୃଷ୍ଟି ହେଉଛି…',
       ideaShuffle: 'ଟେମ୍ପଲେଟ ବିଶ୍ରେଷ କରନ୍ତୁ',
@@ -2463,7 +2524,8 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
       copyPath: 'ପଥ ନକଲ୍',
       removeFromSidebar: 'ସାଇଡବାର ରୁ ଲୁଚାନ୍ତୁ',
       createFailed: 'ପ୍ରୋଜେକ୍ଟ ତିଆରି ହେଲା ନାହିଁ',
-      staleBackend: 'OpenAmer ପଛଦିଗ ଅଦ୍ୟତନ କରି ପ୍ରୋଜେକ୍ଟ ତିଆରି କରନ୍ତୁ — ଆପଣଙ୍କର ପଛଦିଗ ଏହି ଡେସ୍କଟପ ଆପ୍ ଠାରୁ ଅଧିକ ପୁରୁଣା (Settings → Updates → Backend).',
+      staleBackend:
+        'OpenAmer ପଛଦିଗ ଅଦ୍ୟତନ କରି ପ୍ରୋଜେକ୍ଟ ତିଆରି କରନ୍ତୁ — ଆପଣଙ୍କର ପଛଦିଗ ଏହି ଡେସ୍କଟପ ଆପ୍ ଠାରୁ ଅଧିକ ପୁରୁଣା (Settings → Updates → Backend).',
       deleteConfirm: 'ଏହା ରଖାଯାଇଥିବା ପ୍ରୋଜେକ୍ଟକୁ OpenAmer ରୁ ହଟାଏ। ଫାଇଲ, git ରିପୋ ଏବଂ ଓର୍କଟ୍ରୀ ଅପରିବର୍ତ୍ତିତ ରହିଥାଏ।',
       startWork: 'ନୂତନ ୱାର୍କଟ୍ରି',
       newWorktreeTitle: 'ନୂତନ ୱାର୍କଟ୍ରି',
@@ -2485,13 +2547,15 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
       noBranches: 'କୌଣସି ବ୍ରାଞ୍ଚ ମିଳିଲା ନାହିଁ',
       removeWorktree: 'ୱାର୍କଟ୍ରି ହଟାନ୍ତୁ',
       removeWorktreeFailed: 'ୱାର୍କଟ୍ରି ହଟାଇ ପାରିଲା ନାହିଁ (କମିଟ୍ ନ ହୋଇଥିବା ପରିବର୍ତ୍ତନ?)',
-      removeWorktreeConfirm: 'ଏହାକୁ ଗିଟ୍ରୁ ଅପସାରଣ କରନ୍ତୁ (ୱାର୍କଟ୍ରି ଡିରେକ୍ଟୋରୀ ଡିଲିଟ୍ ହେବ; ବ୍ରାଞ୍ଚ ରହିବ), କିମ୍ବା କେବଳ ସାଇଡବାରରୁ ଲେନ୍ ଲୁଚାନ୍ତୁ ଏବଂ ୱାର୍କଟ୍ରିକୁ ଡିସ୍କରେ ରଖନ୍ତୁ।',
-      removeWorktreeDirty: 'ଏହି ୱାର୍କଟ୍ରିରେ କମିଟ୍ ନ ହୋଇଥିବା ପରିବର୍ତ୍ତନ ଅଛି। ଜୋରପୂର୍ବକ ଏହାକୁ ହଟାନ୍ତୁ (ସେହି ପରିବର୍ତ୍ତନଗୁଡ଼ିକ ବାତିଲ୍ ହେବେ), କିମ୍ବା କେବଳ ଲେନ୍ ଲୁଚାନ୍ତୁ ଏବଂ ଏହାକୁ ଡିସ୍କରେ ରଖନ୍ତୁ।',
+      removeWorktreeConfirm:
+        'ଏହାକୁ ଗିଟ୍ରୁ ଅପସାରଣ କରନ୍ତୁ (ୱାର୍କଟ୍ରି ଡିରେକ୍ଟୋରୀ ଡିଲିଟ୍ ହେବ; ବ୍ରାଞ୍ଚ ରହିବ), କିମ୍ବା କେବଳ ସାଇଡବାରରୁ ଲେନ୍ ଲୁଚାନ୍ତୁ ଏବଂ ୱାର୍କଟ୍ରିକୁ ଡିସ୍କରେ ରଖନ୍ତୁ।',
+      removeWorktreeDirty:
+        'ଏହି ୱାର୍କଟ୍ରିରେ କମିଟ୍ ନ ହୋଇଥିବା ପରିବର୍ତ୍ତନ ଅଛି। ଜୋରପୂର୍ବକ ଏହାକୁ ହଟାନ୍ତୁ (ସେହି ପରିବର୍ତ୍ତନଗୁଡ଼ିକ ବାତିଲ୍ ହେବେ), କିମ୍ବା କେବଳ ଲେନ୍ ଲୁଚାନ୍ତୁ ଏବଂ ଏହାକୁ ଡିସ୍କରେ ରଖନ୍ତୁ।',
       forceRemove: 'ଜୋରପୂର୍ବକ ହଟାନ୍ତୁ',
       enter: label => `ଖୋଲନ୍ତୁ ${label}`,
       reorder: label => `କ୍ରମ ବଦଳାନ୍ତୁ ${label}`,
       toggle: label => `${label} ସେସନ୍ ଟୋଗଲ୍ କରନ୍ତୁ`,
-      back: 'ସମସ୍ତ ପ୍ରକଳ୍ପ',
+      back: 'ସମସ୍ତ ପ୍ରକଳ୍ପ'
     },
     noMatch: query => `“${query}” ର ମେଳ ହେଉଥିବା ଅଧିବେଶନ ନାହିଁ।`,
     newSessionIn: label => `${label} ରେ ନୂଆ ସେସନ୍`,
@@ -2530,15 +2594,15 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
       ageNow: 'ଏବେ',
       ageDay: 'ଦିନ',
       ageHour: 'ଘଣ୍ଟା',
-      ageMin: 'ମି',
+      ageMin: 'ମି'
     },
     dateDivider: {
       today: 'ଆଜି ପୂର୍ବରୁ',
       yesterday: 'ଗତକାଲି',
       thisWeek: 'ଏହି ହପ୍ତାର ପୂର୍ବରୁ',
       lastWeek: 'ଗତ ହପ୍ତା',
-      thisMonth: 'ଏହି ମାସର ପୂର୍ବରୁ',
-    },
+      thisMonth: 'ଏହି ମାସର ପୂର୍ବରୁ'
+    }
   },
   rightSidebar: {
     noProjectOpen: 'କୌଣସି କୋର୍ତା ଖୋଲା ନାହିଁ',
@@ -2574,7 +2638,7 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
     couldNotPreview: path => `${path} ପ୍ରିଭ୍ୟୁ କରିପାରି ନାହିଁ`,
     noProjectTitle: 'କୌଣସି ପ୍ରଜେକ୍ଟ ନାହିଁ',
     noProjectBody: 'ଫାଇଲ୍ ବ୍ରାଉଜ୍ କରିବା ଏବଂ ପରିବର୍ତ୍ତନ ସମୀକ୍ଷା କରିବାକୁ ଏକ ପ୍ରଜେକ୍ଟ ଖୋଲନ୍ତୁ।',
-    unreadableBody: error => `ଏହି ଫୋଲ୍ଡର (${error}) ପଢ଼ିପାରି ନାହିଁ।`,
+    unreadableBody: error => `ଏହି ଫୋଲ୍ଡର (${error}) ପଢ଼ିପାରି ନାହିଁ।`
   },
   desktop: {
     yoloArmed: 'ଏହି ଚାଟର ପାଇଁ YOLO ସଜ୍ଜିତ',
@@ -2588,7 +2652,8 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
     editFailed: 'ସମ୍ପାଦନା ବିଫଳ ହେଲା',
     resumeFailed: 'ପୁନରାରମ୍ଭ ବିଫଳ ହେଲା',
     resumeStrandedTitle: 'ଏହି ସେସନ ଲୋଡ କରିବା ସମ୍ଭବ ହେଲା ନାହିଁ',
-    resumeStrandedBody: 'ଏହି ସେସନର ସଂଯୋଗ ବିଫଳ ହେଲା ଏବଂ ସ୍ୱଯମ୍ଭବ ପୁନଃପ୍ରଚେଷ୍ଟ ଅସମାପ୍ତ ହେଲା। ଗେଟୱେ ଚାଲୁଛି କିମ୍ବା ନାହିଁ ଯାଞ୍ଚ କରନ୍ତୁ, ତାପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।',
+    resumeStrandedBody:
+      'ଏହି ସେସନର ସଂଯୋଗ ବିଫଳ ହେଲା ଏବଂ ସ୍ୱଯମ୍ଭବ ପୁନଃପ୍ରଚେଷ୍ଟ ଅସମାପ୍ତ ହେଲା। ଗେଟୱେ ଚାଲୁଛି କିମ୍ବା ନାହିଁ ଯାଞ୍ଚ କରନ୍ତୁ, ତାପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।',
     resumeRetry: 'ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ',
     nothingToBranch: 'ଶାଖା କରିବା କିଛି ନାହିଁ',
     branchNeedsChat: 'ଶାଖା କରିବା ପୂର୍ବରୁ ଏକଟି ଚାଟ ଆରମ୍ଭ କରନ୍ତୁ କିମ୍ବା ପୁନରାରମ୍ଭ କରନ୍ତୁ।',
@@ -2627,7 +2692,8 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
     warningLine: message => `ଚେତାବନୀ: ${message}`,
     yoloSystem: active => `ଏହି ସେସନ୍ ପାଇଁ YOLO ${active ? 'on' : 'off'}`,
     yoloTitle: 'YOLO',
-    profileStatus: current => `ପ୍ରୋଫାଇଲ୍: ${current}। ଅନ୍ୟ ପ୍ରୋଫାଇଲରେ ଚାଟ୍ ଆରମ୍ଭ କରିବାକୁ /profile <name> କିମ୍ବା "ନୂଆ ସେସନ୍" ପିକର୍ ବ୍ୟବହାର କରନ୍ତୁ।`,
+    profileStatus: current =>
+      `ପ୍ରୋଫାଇଲ୍: ${current}। ଅନ୍ୟ ପ୍ରୋଫାଇଲରେ ଚାଟ୍ ଆରମ୍ଭ କରିବାକୁ /profile <name> କିମ୍ବା "ନୂଆ ସେସନ୍" ପିକର୍ ବ୍ୟବହାର କରନ୍ତୁ।`,
     noProfileNamed: (target, available) => `"${target}" ନାମରେ କୌଣସି ପ୍ରୋଫାଇଲ୍ ନାହିଁ। ଉପଲବ୍ଧ: ${available}`,
     newChatsProfile: name => `ନୂଆ ଚାଟ୍‌ଗୁଡ଼ିକ ପ୍ରୋଫାଇଲ୍ ${name} ବ୍ୟବହାର କରିବେ।`,
     branchTitle: n => `ଡ୍ରାଫ୍ଟ: ବ୍ରାଞ୍ଚ #${n}`,
@@ -2642,11 +2708,12 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
       success: platform => `${platform}କୁ ହସ୍ତାନ୍ତରିତ ହେଲା। ଯେକୌଣସି ସମୟରେ ଏଠାରୁ ପୁନଃ ଆରମ୍ଭ କରନ୍ତୁ।`,
       systemNote: platform => `↻ ${platform}କୁ ହସ୍ତାନ୍ତରିତ ହେଲା — ଯେକୌଣସି ସମୟରେ ଏଠାରୁ ପୁନଃ ଆରମ୍ଭ କରନ୍ତୁ।`,
       failed: error => `ହସ୍ତାନ୍ତରଣ ବିଫଳ ହେଲା: ${error}`,
-      timedOut: 'ଗେଟୱେ ପାଇଁ ଅପେକ୍ଷା ସମୟ ସମାପ୍ତ ହୋଇଗଲା। `openamer gateway` ଚାଲୁଛି କି?',
-    },
+      timedOut: 'ଗେଟୱେ ପାଇଁ ଅପେକ୍ଷା ସମୟ ସମାପ୍ତ ହୋଇଗଲା। `openamer gateway` ଚାଲୁଛି କି?'
+    }
   },
   remoteDisplayBanner: {
-    message: reason => `Aktywne renderowanie programowe — wykryto zdalny wyświetlacz (${reason}). Akceleracja GPU została wyłączona, aby zapobiec migotaniu.`,
+    message: reason =>
+      `Aktywne renderowanie programowe — wykryto zdalny wyświetlacz (${reason}). Akceleracja GPU została wyłączona, aby zapobiec migotaniu.`
   },
   language: {
     label: 'Język',
@@ -2655,7 +2722,7 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
     saveError: 'Błąd aktualizacji języka',
     switchTo: 'Zmień język',
     searchPlaceholder: 'Szukaj języków…',
-    noResults: 'Nie znaleziono języków',
+    noResults: 'Nie znaleziono języków'
   },
   statusStack: {
     agents: 'ଏଜେଣ୍ଟଗୁଡ଼ିକ',
@@ -2685,8 +2752,10 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
       viewAsList: 'ତାଲିକା ଭାବରେ ଦେଖନ୍ତୁ',
       revert: 'ପ୍ରତ୍ୟାବର୍ତ୍ତନ',
       revertAll: 'ସବୁ ପ୍ରତ୍ୟାବର୍ତ୍ତନ କରନ୍ତୁ',
-      revertConfirm: 'ଏହି ଫାଇଲର ପରିବର୍ତ୍ତନଗୁଡ଼ିକୁ ବାତିଲ କରି ଏହାକୁ କମିଟ ହୋଇଥିବା ସ୍ଥିତିକୁ ଫେରାଇ ଆଣିବେ? ଏହା ପୁନର୍ବାର କରାଯାଇପାରିବ ନାହିଁ।',
-      revertAllConfirm: 'ସମସ୍ତ ପରିବର୍ତ୍ତନ ବାତିଲ କରି ଫାଇଲଗୁଡ଼ିକୁ କମିଟ ହୋଇଥିବା ସ୍ଥିତିକୁ ଫେରାଇ ଆଣିବେ? ଏହା ପୁନର୍ବାର କରାଯାଇପାରିବ ନାହିଁ।',
+      revertConfirm:
+        'ଏହି ଫାଇଲର ପରିବର୍ତ୍ତନଗୁଡ଼ିକୁ ବାତିଲ କରି ଏହାକୁ କମିଟ ହୋଇଥିବା ସ୍ଥିତିକୁ ଫେରାଇ ଆଣିବେ? ଏହା ପୁନର୍ବାର କରାଯାଇପାରିବ ନାହିଁ।',
+      revertAllConfirm:
+        'ସମସ୍ତ ପରିବର୍ତ୍ତନ ବାତିଲ କରି ଫାଇଲଗୁଡ଼ିକୁ କମିଟ ହୋଇଥିବା ସ୍ଥିତିକୁ ଫେରାଇ ଆଣିବେ? ଏହା ପୁନର୍ବାର କରାଯାଇପାରିବ ନାହିଁ।',
       staged: 'ଷ୍ଟେଜ୍ଡ',
       noChanges: 'କୌଣସି ପରିବର୍ତ୍ତନ ନାହିଁ',
       notRepo: 'ଏହା ଏକ ଗିଟ୍ ରିପୋଜିଟରୀ ନୁହେଁ',
@@ -2703,13 +2772,14 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
       openPr: 'PR ଖୋଲନ୍ତୁ',
       ghMissing: 'PR ଖୋଲିବା ପାଇଁ ଗିଟହବ୍ CLI (gh) ସ୍ଥାପନ କରି ସାଇନ୍ ଇନ୍ କରନ୍ତୁ',
       agentShip: 'OpenAmer କୁ PR ଖୋଲିବାକୁ କୁହନ୍ତୁ',
-      agentShipPrompt: 'ସାମ୍ପ୍ରତିକ ପରିବର୍ତ୍ତନଗୁଡ଼ିକ ସମୀକ୍ଷା କରନ୍ତୁ, ସ୍ପଷ୍ଟ କନଭେନ୍ସନାଲ୍-କମିଟ୍ ସନ୍ଦେଶ ସହିତ ସେଗୁଡ଼ିକୁ କମିଟ୍ କରନ୍ତୁ, ବ୍ରାଞ୍ଚ ପୁଶ୍ କରନ୍ତୁ, ଏବଂ ଏକ ପୁଲ୍ ରିକ୍ୱେଷ୍ଟ ଖୋଲନ୍ତୁ।',
+      agentShipPrompt:
+        'ସାମ୍ପ୍ରତିକ ପରିବର୍ତ୍ତନଗୁଡ଼ିକ ସମୀକ୍ଷା କରନ୍ତୁ, ସ୍ପଷ୍ଟ କନଭେନ୍ସନାଲ୍-କମିଟ୍ ସନ୍ଦେଶ ସହିତ ସେଗୁଡ଼ିକୁ କମିଟ୍ କରନ୍ତୁ, ବ୍ରାଞ୍ଚ ପୁଶ୍ କରନ୍ତୁ, ଏବଂ ଏକ ପୁଲ୍ ରିକ୍ୱେଷ୍ଟ ଖୋଲନ୍ତୁ।',
       newBranch: 'ନୂତନ ବ୍ରାଞ୍ଚ',
       branchOffFrom: base => `${base} ରୁ ନୂତନ ବ୍ରାଞ୍ଚ`,
       switchTo: branch => `${branch} କୁ ସ୍ୱିଚ୍ କରନ୍ତୁ`,
       switchFailed: branch => `${branch} କୁ ସ୍ୱିଚ୍ କରାଯାଇ ପାରିଲା ନାହିଁ`,
-      worktrees: 'ୱାର୍କଟ୍ରିଗୁଡ଼ିକ',
-    },
+      worktrees: 'ୱାର୍କଟ୍ରିଗୁଡ଼ିକ'
+    }
   },
   updates: {
     stages: {
@@ -2724,7 +2794,7 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
       done: 'ଅପଡେଟ୍ ସମ୍ପୂର୍ଣ୍ଣ',
       manual: 'ଆପଣଙ୍କ ଟର୍ମିନାଲ୍ରୁ ଅପଡେଟ୍ କରନ୍ତୁ',
       guiSkew: 'ଡେସ୍କଟପ୍ ଆପ୍ ଅପଡେଟ୍ କରନ୍ତୁ',
-      error: 'ଅପଡେଟ୍ ସ୍ଥଗିତ',
+      error: 'ଅପଡେଟ୍ ସ୍ଥଗିତ'
     },
     checking: 'ଅପଡେଟ୍ ଖୋଜୁଛି…',
     checkFailedTitle: 'ଅପଡେଟ୍ ଯାଞ୍ଚ କରିପାରିଲୁ ନାହିଁ',
@@ -2744,15 +2814,19 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
     maybeLater: 'ପରେ କରିବି',
     moreChanges: count => `+ ${count} ଅଧିକ ପରିବର୍ତ୍ତନ${count === 1 ? '' : 's'} ଅନ୍ତର୍ଭୁକ୍ତ।`,
     manualTitle: 'ଆପଣଙ୍କ ଟର୍ମିନାଲରୁ ଅଦ୍ୟତନ କରନ୍ତୁ',
-    manualBody: 'ଆପଣ OpenAmer କୁ କମାଣ୍ଡ ଲାଇନ୍‌ରୁ ସଂସ୍ଥାପନ କରିଛନ୍ତି, ତେଣୁ ଅଦ୍ୟତନ ମଧ୍ୟ ସେଠାରେ ହେବ। ଏହାକୁ ଆପଣଙ୍କ ଟର୍ମିନାଲରେ ଲେପନ କରନ୍ତୁ:',
+    manualBody:
+      'ଆପଣ OpenAmer କୁ କମାଣ୍ଡ ଲାଇନ୍‌ରୁ ସଂସ୍ଥାପନ କରିଛନ୍ତି, ତେଣୁ ଅଦ୍ୟତନ ମଧ୍ୟ ସେଠାରେ ହେବ। ଏହାକୁ ଆପଣଙ୍କ ଟର୍ମିନାଲରେ ଲେପନ କରନ୍ତୁ:',
     manualPickedUp: 'ପରବର୍ତ୍ତୀ ଥର ଆପଣ ଏହାକୁ ଖୋଲିବାବେଳେ OpenAmer ନୂତନ ସଂସ୍କରଣ ଗ୍ରହଣ କରିବ।',
     guiSkewTitle: 'ଡେସ୍କଟପ୍ ଆପ୍ ଅଦ୍ୟତନ କରନ୍ତୁ',
-    guiSkewBody: 'ବ୍ୟାକଏଣ୍ଡ ଅଦ୍ୟତନ ହୋଇଛି, କିନ୍ତୁ ଏହି ଡେସ୍କଟପ୍ ଆପ୍ ପ୍ୟାକେଜ୍‌ରେ ପରିବର୍ତ୍ତନ ହୋଇନାହିଁ। ମେଳ ଖାଇବା ପାଇଁ OpenAmer ଡେସ୍କଟପ୍ ଆପ୍ (ଆପଣଙ୍କ AppImage / .deb / .rpm) ଅଦ୍ୟତନ କିମ୍ବା ପୁନଃସଂସ୍ଥାପନ କରନ୍ତୁ।',
+    guiSkewBody:
+      'ବ୍ୟାକଏଣ୍ଡ ଅଦ୍ୟତନ ହୋଇଛି, କିନ୍ତୁ ଏହି ଡେସ୍କଟପ୍ ଆପ୍ ପ୍ୟାକେଜ୍‌ରେ ପରିବର୍ତ୍ତନ ହୋଇନାହିଁ। ମେଳ ଖାଇବା ପାଇଁ OpenAmer ଡେସ୍କଟପ୍ ଆପ୍ (ଆପଣଙ୍କ AppImage / .deb / .rpm) ଅଦ୍ୟତନ କିମ୍ବା ପୁନଃସଂସ୍ଥାପନ କରନ୍ତୁ।',
     copy: 'କପି କରନ୍ତୁ',
     copied: 'କପି ହୋଇଛି',
     done: 'ସମ୍ପୂର୍ଣ୍ଣ',
-    applyingBody: 'OpenAmer ଅପଡେଟର ଏହାର ନିଜ ୱିଣ୍ଡୋରେ କାମ କରିବ ଏବଂ ସମ୍ପୂର୍ଣ୍ଣ ହେବା ପରେ OpenAmer କୁ ସ୍ୱୟଂଚାଳିତ ଭାବରେ ପୁଣି ଖୋଲିବ। ଦୟାକରି ଅପଡେଟ୍ ଚାଲିଥିବା ସମୟରେ OpenAmer କୁ ନିଜେ ଖୋଲନ୍ତୁ ନାହିଁ।',
-    applyingBodyBackend: 'ରିମୋଟ୍ ବ୍ୟାକେଣ୍ଡ ଅପଡେଟ୍ ପ୍ରୟୋଗ କରୁଛି ଏବଂ ପୁନର୍ବାର ଆରମ୍ଭ ହେବ। ବ୍ୟାକେଣ୍ଡ ଫେରିବା ପରେ OpenAmer ସ୍ୱୟଂଚାଳିତ ଭାବରେ ପୁଣି ସଂଯୋଗ ହେବ।',
+    applyingBody:
+      'OpenAmer ଅପଡେଟର ଏହାର ନିଜ ୱିଣ୍ଡୋରେ କାମ କରିବ ଏବଂ ସମ୍ପୂର୍ଣ୍ଣ ହେବା ପରେ OpenAmer କୁ ସ୍ୱୟଂଚାଳିତ ଭାବରେ ପୁଣି ଖୋଲିବ। ଦୟାକରି ଅପଡେଟ୍ ଚାଲିଥିବା ସମୟରେ OpenAmer କୁ ନିଜେ ଖୋଲନ୍ତୁ ନାହିଁ।',
+    applyingBodyBackend:
+      'ରିମୋଟ୍ ବ୍ୟାକେଣ୍ଡ ଅପଡେଟ୍ ପ୍ରୟୋଗ କରୁଛି ଏବଂ ପୁନର୍ବାର ଆରମ୍ଭ ହେବ। ବ୍ୟାକେଣ୍ଡ ଫେରିବା ପରେ OpenAmer ସ୍ୱୟଂଚାଳିତ ଭାବରେ ପୁଣି ସଂଯୋଗ ହେବ।',
     applyingClose: 'ଅପଡେଟ୍ ଚାଲିଥିବା ସମୟରେ ଏହି ୱିଣ୍ଡୋଟି ବନ୍ଦ ହୋଇଯିବ, ତା’ପରେ OpenAmer ନିଜେ ପୁଣି ଖୋଲିବ।',
     errorTitle: 'ଅପଡେଟ୍ ସମ୍ପୂର୍ଣ୍ଣ ହୋଇପାରିଲା ନାହିଁ',
     errorBody: 'ଚିନ୍ତା କରନ୍ତୁ ନାହିଁ — କିଛି ବି ହରାଇ ନାହିଁ। ଆପଣ ଏବେ ପୁଣି ଚେଷ୍ଟା କରିପାରିବେ।',
@@ -2763,12 +2837,14 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
       restarting: 'ଅପଡେଟ୍ ଲୋଡ୍ କରିବା ପାଇଁ ବ୍ୟାକେଣ୍ଡ ପୁନର୍ବାର ଆରମ୍ଭ ହେଉଛି…',
       notAvailable: 'ଏହି ବ୍ୟାକେଣ୍ଡ ପାଇଁ ଅପଡେଟ୍ ଉପଲବ୍ଧ ନାହିଁ।',
       failed: 'ବ୍ୟାକେଣ୍ଡ ଅପଡେଟ୍ ବିଫଳ ହେଲା।',
-      noReturn: 'ବ୍ୟାକେଣ୍ଡ ଅନଲାଇନ୍ ଆସିଲା ନାହିଁ। ଅପଡେଟ୍ ସମ୍ପୂର୍ଣ୍ଣ ହୋଇନଥାଇ ପାରେ — ବ୍ୟାକେଣ୍ଡ ହୋଷ୍ଟ ଯାଞ୍ଚ କରନ୍ତୁ।',
+      noReturn: 'ବ୍ୟାକେଣ୍ଡ ଅନଲାଇନ୍ ଆସିଲା ନାହିଁ। ଅପଡେଟ୍ ସମ୍ପୂର୍ଣ୍ଣ ହୋଇନଥାଇ ପାରେ — ବ୍ୟାକେଣ୍ଡ ହୋଷ୍ଟ ଯାଞ୍ଚ କରନ୍ତୁ।'
     },
     appErrors: {
-      updateLocked: 'ଅପଡେଟ୍ ବର୍ତ୍ତିତ ହେଲା: ଅନ୍ୟ ଏକ OpenAmer ୱିଣ୍ଡୋ କିମ୍ବା openamer ଚଲାଉଥିବା ଏକ ଟର୍ମିନାଲ ଏହି ଇନଷ୍ଟଲିଂକୁ ଧରି ରଖିଛି। ଏହାକୁ ବନ୍ଦ କରନ୍ତୁ ଏବଂ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।',
-      updateFailed: 'ଅପଡେଟ୍ ସମ୍ପୂର୍ଣ୍ଣ ହୋଇପାରିଲା ନାହିଁ। ଚିନ୍ତା କରନ୍ତୁ ନାହିଁ — କିଛି ବି ହରାଇ ନାହିଁ। ଆପଣ ଏବେ ପୁଣି ଚେଷ୍ଟା କରିପାରିବେ।',
-    },
+      updateLocked:
+        'ଅପଡେଟ୍ ବର୍ତ୍ତିତ ହେଲା: ଅନ୍ୟ ଏକ OpenAmer ୱିଣ୍ଡୋ କିମ୍ବା openamer ଚଲାଉଥିବା ଏକ ଟର୍ମିନାଲ ଏହି ଇନଷ୍ଟଲିଂକୁ ଧରି ରଖିଛି। ଏହାକୁ ବନ୍ଦ କରନ୍ତୁ ଏବଂ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।',
+      updateFailed:
+        'ଅପଡେଟ୍ ସମ୍ପୂର୍ଣ୍ଣ ହୋଇପାରିଲା ନାହିଁ। ଚିନ୍ତା କରନ୍ତୁ ନାହିଁ — କିଛି ବି ହରାଇ ନାହିଁ। ଆପଣ ଏବେ ପୁଣି ଚେଷ୍ଟା କରିପାରିବେ।'
+    }
   },
   install: {
     stageStates: {
@@ -2776,25 +2852,31 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
       running: 'ଇନଷ୍ଟଲ୍ ହେଉଛି',
       succeeded: 'ସମ୍ପୂର୍ଣ୍ଣ',
       skipped: 'ଛାଡିଦିଆଗଲା',
-      failed: 'ବିଫଳ',
+      failed: 'ବିଫଳ'
     },
     oneTimeTitle: 'OpenAmer ପାଇଁ ଏକକାଳିନ ଇନଷ୍ଟଲ୍ ଆବଶ୍ୟକ',
-    unsupportedDesc: platform => `ସ୍ୱୟଂଚାଳିତ ପ୍ରଥମ-ଲଞ୍ଚ ଇନଷ୍ଟଲ୍ ${platform} ରେ ଏବେ ପର୍ଯ୍ୟନ୍ତ ଉପଲବ୍ଧ ନାହିଁ। ଟର୍ମିନାଲ ଖୋଲନ୍ତୁ ଏବଂ ତଳେ ଥିବା କମାଣ୍ଡ ଚଲାନ୍ତୁ, ତା’ପରେ ଏହି ଆପ୍‌କୁ ପୁଣି ଲଞ୍ଚ କରନ୍ତୁ। ପରବର୍ତ୍ତୀ ଲଞ୍ଚଗୁଡ଼ିକ ଏହି ପଦକ୍ଷେପକୁ ଛାଡିଦେବେ।`,
+    unsupportedDesc: platform =>
+      `ସ୍ୱୟଂଚାଳିତ ପ୍ରଥମ-ଲଞ୍ଚ ଇନଷ୍ଟଲ୍ ${platform} ରେ ଏବେ ପର୍ଯ୍ୟନ୍ତ ଉପଲବ୍ଧ ନାହିଁ। ଟର୍ମିନାଲ ଖୋଲନ୍ତୁ ଏବଂ ତଳେ ଥିବା କମାଣ୍ଡ ଚଲାନ୍ତୁ, ତା’ପରେ ଏହି ଆପ୍‌କୁ ପୁଣି ଲଞ୍ଚ କରନ୍ତୁ। ପରବର୍ତ୍ତୀ ଲଞ୍ଚଗୁଡ଼ିକ ଏହି ପଦକ୍ଷେପକୁ ଛାଡିଦେବେ।`,
     installCommand: 'ଇନଷ୍ଟଲ କମାଣ୍ଡ',
     copyCommand: 'କମାଣ୍ଡ କପି କରନ୍ତୁ',
     viewDocs: 'ଇନଷ୍ଟଲ୍ ଡକ୍ୟୁମେଣ୍ଟ ଦେଖନ୍ତୁ',
     installTo: 'ଇନଷ୍ଟଲ୍ ହେବ',
     retryAfterRun: 'ମୁଁ ଏହା ଚଲାଇଛି -- ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ',
     setupChoiceTitle: 'OpenAmer ଡେସ୍କଟପ୍ ସେଟ୍ ଅପ୍ କରନ୍ତୁ',
-    setupChoiceDesc: 'ଏହି ଆପ୍‌କୁ ଆପଣ ପୂର୍ବରୁ ଚଲାଇଥିବା OpenAmer ଗେଟୱେ ସହିତ ସଂଯୋଗ କରନ୍ତୁ, କିମ୍ବା ଏହି କମ୍ପ୍ୟୁଟରରେ OpenAmer ଲୋକାଲି ଇନଷ୍ଟଲ୍ କରନ୍ତୁ।',
+    setupChoiceDesc:
+      'ଏହି ଆପ୍‌କୁ ଆପଣ ପୂର୍ବରୁ ଚଲାଇଥିବା OpenAmer ଗେଟୱେ ସହିତ ସଂଯୋଗ କରନ୍ତୁ, କିମ୍ବା ଏହି କମ୍ପ୍ୟୁଟରରେ OpenAmer ଲୋକାଲି ଇନଷ୍ଟଲ୍ କରନ୍ତୁ।',
     connectExistingTitle: 'ମିଶିଥିବା OpenAmer ସହିତ ସଂଯୋଗ କରନ୍ତୁ',
     connectExistingShort: 'ମିଶିଥିବା ସଂଯୋଗ',
-    connectExistingDesc: 'ସେସନ୍ ଟୋକେନ୍ କିମ୍ବା ବ୍ରାଉଜର୍ ସାଇନ୍-ଇନ୍ ସହିତ ଏକ ରିମୋଟ୍ ବ୍ୟାକେଣ୍ଡ ବ୍ୟବହାର କରନ୍ତୁ। କୌଣସି ଲୋକାଲ୍ ଇନଷ୍ଟଲ୍ ଆରମ୍ଭ ହେବ ନାହିଁ।',
+    connectExistingDesc:
+      'ସେସନ୍ ଟୋକେନ୍ କିମ୍ବା ବ୍ରାଉଜର୍ ସାଇନ୍-ଇନ୍ ସହିତ ଏକ ରିମୋଟ୍ ବ୍ୟାକେଣ୍ଡ ବ୍ୟବହାର କରନ୍ତୁ। କୌଣସି ଲୋକାଲ୍ ଇନଷ୍ଟଲ୍ ଆରମ୍ଭ ହେବ ନାହିଁ।',
     installLocalTitle: 'OpenAmer ଲୋକାଲି ଇନଷ୍ଟଲ୍ କରନ୍ତୁ',
-    installLocalDesc: 'OpenAmer ଡାଉନଲୋଡ୍ କରନ୍ତୁ, ଏହାର Python ଏନଭାଇରନମେଣ୍ଟ ତିଆରି କରନ୍ତୁ ଏବଂ ଏହି କମ୍ପ୍ୟୁଟରରେ ବ୍ୟାକେଣ୍ଡ ଚଲାନ୍ତୁ।',
-    localStartUnavailable: 'ଲୋକାଲ୍ ଇନଷ୍ଟଲେସନ୍ ଆରମ୍ଭ ହୋଇପାରିଲା ନାହିଁ। OpenAmer ଡେସ୍କଟପ୍ ପୁନର୍ବାର ଆରମ୍ଭ କରନ୍ତୁ ଏବଂ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।',
+    installLocalDesc:
+      'OpenAmer ଡାଉନଲୋଡ୍ କରନ୍ତୁ, ଏହାର Python ଏନଭାଇରନମେଣ୍ଟ ତିଆରି କରନ୍ତୁ ଏବଂ ଏହି କମ୍ପ୍ୟୁଟରରେ ବ୍ୟାକେଣ୍ଡ ଚଲାନ୍ତୁ।',
+    localStartUnavailable:
+      'ଲୋକାଲ୍ ଇନଷ୍ଟଲେସନ୍ ଆରମ୍ଭ ହୋଇପାରିଲା ନାହିଁ। OpenAmer ଡେସ୍କଟପ୍ ପୁନର୍ବାର ଆରମ୍ଭ କରନ୍ତୁ ଏବଂ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।',
     remoteSetupTitle: 'ମିଶିଥିବା OpenAmer ସହିତ ସଂଯୋଗ କରନ୍ତୁ',
-    remoteSetupDesc: 'ଆପଣଙ୍କ ଗେଟୱେ URL ପ୍ରବେଶ କରନ୍ତୁ। OpenAmer ଡେସ୍କଟପ୍ ଚିହ୍ନିବ ଯେ ଏହାର ଟୋକେନ୍ କିମ୍ବା ବ୍ରାଉଜର୍ ସାଇନ୍-ଇନ୍ ଆବଶ୍ୟକ କି।',
+    remoteSetupDesc:
+      'ଆପଣଙ୍କ ଗେଟୱେ URL ପ୍ରବେଶ କରନ୍ତୁ। OpenAmer ଡେସ୍କଟପ୍ ଚିହ୍ନିବ ଯେ ଏହାର ଟୋକେନ୍ କିମ୍ବା ବ୍ରାଉଜର୍ ସାଇନ୍-ଇନ୍ ଆବଶ୍ୟକ କି।',
     remoteUrlTitle: 'ଗେଟୱେ URL',
     remoteUrlDesc: 'OpenAmer ଗେଟୱେର ବେସ୍ URL ବ୍ୟବହାର କରନ୍ତୁ, ରିମୋଟ୍ ହେଲେ https:// ସହିତ।',
     remoteUrlPlaceholder: 'https://gateway.example.com/openamer',
@@ -2821,8 +2903,10 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
     failedTitle: 'ଇନଷ୍ଟଲେସନ୍ ବିଫଳ ହେଲା',
     settingUpTitle: 'OpenAmer ଏଜେଣ୍ଟ ସେଟ୍ ଅପ୍ କରାଯାଉଛି',
     finishingTitle: 'ସମାପ୍ତ କରାଯାଉଛି',
-    failedDesc: 'ଗୋଟିଏ ଇନଷ୍ଟଲ୍ ପଦକ୍ଷେପ ବିଫଳ ହେଲା। Windows ରେ, ଯଦି ଅନ୍ୟ ଏକ OpenAmer CLI କିମ୍ବା ଡେସ୍କଟପ୍ ଇନଷ୍ଟାନ୍ସ ଚାଲୁଛି ତେବେ ଏହା ହୋଇପାରେ। ଚାଲୁଥିବା ଯେକୌଣସି OpenAmer ଇନଷ୍ଟାନ୍ସ ବନ୍ଦ କରନ୍ତୁ, ତାପରେ ପୁନଃଚେଷ୍ଟା କରନ୍ତୁ। ସମ୍ପୂର୍ଣ୍ଣ ଟ୍ରାନ୍ସକ୍ରିପ୍ଟ ପାଇଁ ତଳେ ଥିବା ବିବରଣୀ କିମ୍ବା ଡେସ୍କଟପ୍ ଲଗ୍ ଦେଖନ୍ତୁ।',
-    activeDesc: 'ଏହା ଏକ ଥର ସେଟଅପ୍। OpenAmer ଇନଷ୍ଟଲର୍ ନିର୍ଭରତା ଡାଉନଲୋଡ୍ କରୁଛି ଏବଂ ଆପଣଙ୍କ ମେସିନ୍ କନଫିଗର କରୁଛି। ପରବର୍ତ୍ତୀ ଲଞ୍ଚଗୁଡ଼ିକ ଏହି ପଦକ୍ଷେପକୁ ଛାଡ଼ିଦେବ।',
+    failedDesc:
+      'ଗୋଟିଏ ଇନଷ୍ଟଲ୍ ପଦକ୍ଷେପ ବିଫଳ ହେଲା। Windows ରେ, ଯଦି ଅନ୍ୟ ଏକ OpenAmer CLI କିମ୍ବା ଡେସ୍କଟପ୍ ଇନଷ୍ଟାନ୍ସ ଚାଲୁଛି ତେବେ ଏହା ହୋଇପାରେ। ଚାଲୁଥିବା ଯେକୌଣସି OpenAmer ଇନଷ୍ଟାନ୍ସ ବନ୍ଦ କରନ୍ତୁ, ତାପରେ ପୁନଃଚେଷ୍ଟା କରନ୍ତୁ। ସମ୍ପୂର୍ଣ୍ଣ ଟ୍ରାନ୍ସକ୍ରିପ୍ଟ ପାଇଁ ତଳେ ଥିବା ବିବରଣୀ କିମ୍ବା ଡେସ୍କଟପ୍ ଲଗ୍ ଦେଖନ୍ତୁ।',
+    activeDesc:
+      'ଏହା ଏକ ଥର ସେଟଅପ୍। OpenAmer ଇନଷ୍ଟଲର୍ ନିର୍ଭରତା ଡାଉନଲୋଡ୍ କରୁଛି ଏବଂ ଆପଣଙ୍କ ମେସିନ୍ କନଫିଗର କରୁଛି। ପରବର୍ତ୍ତୀ ଲଞ୍ଚଗୁଡ଼ିକ ଏହି ପଦକ୍ଷେପକୁ ଛାଡ଼ିଦେବ।',
     progress: (completed, total) => `${completed} / ${total} ପଗଲା ସମ୍ପୂର୍ଣ୍ଣ`,
     currentStage: stage => ` -- ବର୍ତ୍ତମାନ: ${stage}`,
     fetchingManifest: 'ଇନଷ୍ଟଲର୍ ମାନିଫେଷ୍ଟ ଆଣାଯାଉଛି...',
@@ -2836,10 +2920,10 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
     transcriptSaved: 'ପୂର୍ଣ୍ଣ ଟ୍ରାନ୍ସକ୍ରିପ୍ଟ ସଞ୍ଚୟ ହୋଇଛି',
     copiedOutput: 'କପି ହୋଇଛି!',
     copyOutput: 'ଆଉଟପୁଟ୍ କପି କରନ୍ତୁ',
-    reloadRetry: 'ପୁନଃଲୋଡ୍ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ',
+    reloadRetry: 'ପୁନଃଲୋଡ୍ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ'
   },
   onboarding: {
-    headerTitle: "OpenAmer ଏଜେଣ୍ଟ ସହିତ ସେଟ୍‌ଅପ୍ କରନ୍ତୁ",
+    headerTitle: 'OpenAmer ଏଜେଣ୍ଟ ସହିତ ସେଟ୍‌ଅପ୍ କରନ୍ତୁ',
     headerDesc: 'ଚାଟ୍ ଆରମ୍ଭ କରିବାକୁ ଏକ ମଡେଲ୍ ପ୍ରଦାନକାରୀଙ୍କ ସହ ସଂଯୋଗ କରନ୍ତୁ। ଅଧିକାଂଶ ବିକଳ୍ପ ଗୋଟିଏ କ୍ଲିକ୍‌ରେ ହୋଇଯାଏ।',
     preparingInstall: 'OpenAmer ସଂସ୍ଥାପନ ସମାପ୍ତ କରୁଛି। ପ୍ରଥମ ଥର ଚଲାଇବାବେଳେ ସାଧାରଣତଃ ଏହାକୁ ଏକ ମିନିଟ୍‌ରୁ କମ୍ ସମୟ ଲାଗେ।',
     starting: 'OpenAmer ଆରମ୍ଭ ହେଉଛି…',
@@ -2847,7 +2931,7 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
     collapse: 'ସଙ୍କୁଚିତ କରନ୍ତୁ',
     otherProviders: 'ଅନ୍ୟ ପ୍ରଦାନକାରୀ',
     haveApiKey: 'ମୋର ଏକ API କି ଅଛି',
-    chooseLater: "ମୁଁ ପରେ ପ୍ରଦାନକାରୀ ବାଛିବି",
+    chooseLater: 'ମୁଁ ପରେ ପ୍ରଦାନକାରୀ ବାଛିବି',
     recommended: 'ସୁପାରିଶ କରାଯାଇଛି',
     connected: 'ସଂଯୁକ୍ତ',
     featuredPitch: 'ଏକ ସବସ୍କ୍ରିପ୍ସନ, 300+ ଅଗ୍ରଣୀ ମଡେଲ — OpenAmer ଚଲାଇବାର ସୁପାରିଶ କରାଯାଇଥିବା ଉପାୟ',
@@ -2856,28 +2940,29 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
     apiKeyOptions: {
       fireworks: {
         short: 'ସିଧାସଳଖ ମଡେଲ API',
-        description: 'ଫାୟାରୱର୍କସ୍ AI ଦ୍ୱାରା ହୋଷ୍ଟ କରାଯାଇଥିବା ମଡେଲଗୁଡ଼ିକୁ ସିଧାସଳଖ ପ୍ରବେଶ।',
+        description: 'ଫାୟାରୱର୍କସ୍ AI ଦ୍ୱାରା ହୋଷ୍ଟ କରାଯାଇଥିବା ମଡେଲଗୁଡ଼ିକୁ ସିଧାସଳଖ ପ୍ରବେଶ।'
       },
       openrouter: {
         short: 'ଏକ କୀ, ଅନେକ ମଡେଲ',
-        description: 'ଏକକ କୀ ପଛରେ ଶହ ଶହ ମଡେଲ ହୋଷ୍ଟ କରେ। ନୂଆ ସ୍ଥାପନ ପାଇଁ ଭଲ ଡିଫଲ୍ଟ।',
+        description: 'ଏକକ କୀ ପଛରେ ଶହ ଶହ ମଡେଲ ହୋଷ୍ଟ କରେ। ନୂଆ ସ୍ଥାପନ ପାଇଁ ଭଲ ଡିଫଲ୍ଟ।'
       },
       openai: {
         short: 'GPT-ଶ୍ରେଣୀର ମଡେଲ',
-        description: 'ଓପନଏଆଇ ମଡେଲଗୁଡ଼ିକୁ ସିଧାସଳଖ ପ୍ରବେଶ।',
+        description: 'ଓପନଏଆଇ ମଡେଲଗୁଡ଼ିକୁ ସିଧାସଳଖ ପ୍ରବେଶ।'
       },
       gemini: {
         short: 'ଜେମିନି ମଡେଲ',
-        description: 'ଗୁଗଲ୍ ଜେମିନି ମଡେଲଗୁଡ଼ିକୁ ସିଧାସଳଖ ପ୍ରବେଶ।',
+        description: 'ଗୁଗଲ୍ ଜେମିନି ମଡେଲଗୁଡ଼ିକୁ ସିଧାସଳଖ ପ୍ରବେଶ।'
       },
       xai: {
         short: 'ଗ୍ରକ୍ ମଡେଲ',
-        description: 'ଏକ୍ସଏଆଇ ଗ୍ରକ୍ ମଡେଲଗୁଡ଼ିକୁ ସିଧାସଳଖ ପ୍ରବେଶ।',
+        description: 'ଏକ୍ସଏଆଇ ଗ୍ରକ୍ ମଡେଲଗୁଡ଼ିକୁ ସିଧାସଳଖ ପ୍ରବେଶ।'
       },
       local: {
         short: 'ସ୍ୱ-ହୋଷ୍ଟେଡ୍',
-        description: 'OpenAmerକୁ ସ୍ଥାନୀୟ କିମ୍ବା ସ୍ୱ-ହୋଷ୍ଟେଡ୍ ଓପନଏଆଇ-ସଙ୍ଗତ ଏଣ୍ଡପଏଣ୍ଟକୁ ସେଟ୍ କରନ୍ତୁ (ଭିଏଲଏଲଏମ୍, ଲାମା.ସିପିପି, ଓଲାମା, ଆଦି)।',
-      },
+        description:
+          'OpenAmerକୁ ସ୍ଥାନୀୟ କିମ୍ବା ସ୍ୱ-ହୋଷ୍ଟେଡ୍ ଓପନଏଆଇ-ସଙ୍ଗତ ଏଣ୍ଡପଏଣ୍ଟକୁ ସେଟ୍ କରନ୍ତୁ (ଭିଏଲଏଲଏମ୍, ଲାମା.ସିପିପି, ଓଲାମା, ଆଦି)।'
+      }
     },
     backToSignIn: 'ସାଇନ୍ ଇନକୁ ଫେରନ୍ତୁ',
     getKey: 'କୀ ନିଅନ୍ତୁ',
@@ -2890,7 +2975,7 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
     flowSubtitles: {
       pkce: 'ବ୍ରାଉଜର ଖୋଲି ଲଗିନ୍ କରି ଏଠାରେ ଜାରି ରଖିବ',
       device_code: 'ଆପଣଙ୍କ ବ୍ରାଉଜରରେ ଏକ ଯାଞ୍ଚ ପୃଷ୍ଠା ଖୋଲିବ — OpenAmer ଆପେ ଯୋଗ ହେବ',
-      external: 'ଟର୍ମିନାଲରେ ଏକଥର ଲଗିନ୍ କରି ଚାଟ୍ ଫେରି ଆସନ୍ତୁ',
+      external: 'ଟର୍ମିନାଲରେ ଏକଥର ଲଗିନ୍ କରି ଚାଟ୍ ଫେରି ଆସନ୍ତୁ'
     },
     startingSignIn: provider => `ଏହି ${provider} ପାଇଁ ଲଗିନ୍ ଆରମ୍ଭ ହେଉଛି...`,
     verifyingCode: provider => `ଏହି ${provider} ସହିତ ଆପଣଙ୍କ କୋଡ୍ ଯାଞ୍ଚ ହେଉଛି...`,
@@ -2904,11 +2989,13 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
     copyAuthCode: 'ଅନୁମୋଦନ କୋଡ୍ କପି କରି ତଳେ ପେଷ୍ଟ କରନ୍ତୁ।',
     pasteAuthCode: 'ଅନୁମୋଦନ କୋଡ୍ ପେଷ୍ଟ କରନ୍ତୁ',
     reopenAuthPage: 'ଅନୁମୋଦନ ପୃଷ୍ଠା ପୁନଃ ଖୋଲନ୍ତୁ',
-    autoBrowser: provider => `ଆମେ ଆପଣଙ୍କ ବ୍ରାଉଜରରେ ${provider} ଖୋଲିଛୁ। ସେଠାରେ OpenAmerକୁ ଅନୁମତି ଦିଅନ୍ତୁ, ଆପଣ ସ୍ୱୟଂଚାଳିତ ଭାବରେ ସଂଯୁକ୍ତ ହୋଇଯିବେ — କିଛି କପି କିମ୍ବା ପେଷ୍ଟ କରିବାକୁ ପଡ଼ିବ ନାହିଁ।`,
+    autoBrowser: provider =>
+      `ଆମେ ଆପଣଙ୍କ ବ୍ରାଉଜରରେ ${provider} ଖୋଲିଛୁ। ସେଠାରେ OpenAmerକୁ ଅନୁମତି ଦିଅନ୍ତୁ, ଆପଣ ସ୍ୱୟଂଚାଳିତ ଭାବରେ ସଂଯୁକ୍ତ ହୋଇଯିବେ — କିଛି କପି କିମ୍ବା ପେଷ୍ଟ କରିବାକୁ ପଡ଼ିବ ନାହିଁ।`,
     reopenSignInPage: 'ସାଇନ୍-ଇନ୍ ପୃଷ୍ଠା ପୁନଃ ଖୋଲନ୍ତୁ',
     waitingAuthorize: 'ଆପଣ ଅନୁମତି ଦେବା ପାଇଁ ଅପେକ୍ଷା କରୁଛୁ...',
-    externalPending: provider => `${provider} ନିଜ CLI ମାଧ୍ୟମରେ ସାଇନ୍ ଇନ୍ କରେ। ଏହି କମାଣ୍ଡ ଏକ ଟର୍ମିନାଲରେ ଚଲାନ୍ତୁ, ତାପରେ ଫେରି ଆସି "ମୁଁ ସାଇନ୍ ଇନ୍ କରିଛି" ବାଛନ୍ତୁ:`,
-    signedIn: "ମୁଁ ସାଇନ୍ ଇନ୍ କରିଛି",
+    externalPending: provider =>
+      `${provider} ନିଜ CLI ମାଧ୍ୟମରେ ସାଇନ୍ ଇନ୍ କରେ। ଏହି କମାଣ୍ଡ ଏକ ଟର୍ମିନାଲରେ ଚଲାନ୍ତୁ, ତାପରେ ଫେରି ଆସି "ମୁଁ ସାଇନ୍ ଇନ୍ କରିଛି" ବାଛନ୍ତୁ:`,
+    signedIn: 'ମୁଁ ସାଇନ୍ ଇନ୍ କରିଛି',
     deviceCodeOpened: provider => `ଆମେ ଆପଣଙ୍କ ବ୍ରାଉଜରରେ ${provider} ଖୋଲିଛୁ। ସେଠାରେ ଏହି କୋଡ୍ ଦିଅନ୍ତୁ:`,
     reopenVerification: 'ଯାଞ୍ଚ ପୃଷ୍ଠା ପୁନଃ ଖୋଲନ୍ତୁ',
     copy: 'କପି',
@@ -2919,7 +3006,7 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
     price: (input, output) => `${input} ଇନପୁଟ୍ / ${output} ଆଉଟପୁଟ୍ ପ୍ରତି ମିଲିୟନ୍ ଟୋକେନ୍`,
     change: 'ବଦଳାନ୍ତୁ',
     startChatting: 'ଆରମ୍ଭ କରନ୍ତୁ',
-    docs: provider => `${provider} ଡକ୍ୟୁମେଣ୍ଟ`,
+    docs: provider => `${provider} ଡକ୍ୟୁମେଣ୍ଟ`
   },
   zones: {
     showHeader: 'ହେଡର ଦେଖାନ୍ତୁ',
@@ -2927,7 +3014,8 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
     minimize: 'ମିନିମାଇଜ୍ କରନ୍ତୁ',
     restore: 'ପୁନରୁଦ୍ଧାର କରନ୍ତୁ',
     closeRunningTitle: 'ଚାଲୁଥିବା ଟ୍ୟାବ ବନ୍ଦ କରିବେ?',
-    closeRunningBody: 'ଏହି ଚାଟ୍ ଏବେ ମଧ୍ୟ କାମ କରୁଛି (କିମ୍ବା ଆପଣଙ୍କ ଇନପୁଟ ଅପେକ୍ଷା କରୁଛି)। ଟ୍ୟାବ ବନ୍ଦ କଲେ ଏହା ଲୁଚିଯିବ — ସେସନ୍ ଏହାର ପ୍ରଗତି ରଖେ ଏବଂ ସାଇଡବାରରୁ ପୁନଃ ଖୋଲାଯାଇପାରିବ।',
+    closeRunningBody:
+      'ଏହି ଚାଟ୍ ଏବେ ମଧ୍ୟ କାମ କରୁଛି (କିମ୍ବା ଆପଣଙ୍କ ଇନପୁଟ ଅପେକ୍ଷା କରୁଛି)। ଟ୍ୟାବ ବନ୍ଦ କଲେ ଏହା ଲୁଚିଯିବ — ସେସନ୍ ଏହାର ପ୍ରଗତି ରଖେ ଏବଂ ସାଇଡବାରରୁ ପୁନଃ ଖୋଲାଯାଇପାରିବ।',
     closeRunningConfirm: 'ଟ୍ୟାବ ବନ୍ଦ କରନ୍ତୁ',
     closeOthers: 'ଅନ୍ୟଗୁଡ଼ିକ ବନ୍ଦ କରନ୍ତୁ',
     closeToRight: 'ଡାହାଣ ପଟର ଟ୍ୟାବଗୁଡ଼ିକ ବନ୍ଦ କରନ୍ତୁ',
@@ -2943,7 +3031,8 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
     pluginDisabledBody: 'ପେନ୍କୁ ଫେରାଇ ଆଣିବାକୁ ସେଟିଂସ୍ → ପ୍ଲଗଇନ୍ସରେ ଏହାକୁ ପୁନଃ ସକ୍ଷମ କରନ୍ତୁ।',
     missingPane: paneId => `ଅନୁପସ୍ଥିତ ପେନ୍: ${paneId}`,
     editTitle: 'ଲେଆଉଟ୍ଗୁଡ଼ିକ',
-    editHint: 'ଏକ ଲେଆଉଟ୍ ବାଛନ୍ତୁ, କିମ୍ବା ଜୋନ୍ ମଧ୍ୟରେ ପେନ୍ଗୁଡ଼ିକୁ ଡ୍ରାଗ୍ କରନ୍ତୁ। ବିଭାଜନ କରିବାକୁ ଏକ ଜୋନ୍ ଉପରେ ରାଇଟ୍-କ୍ଲିକ୍ କରନ୍ତୁ।',
+    editHint:
+      'ଏକ ଲେଆଉଟ୍ ବାଛନ୍ତୁ, କିମ୍ବା ଜୋନ୍ ମଧ୍ୟରେ ପେନ୍ଗୁଡ଼ିକୁ ଡ୍ରାଗ୍ କରନ୍ତୁ। ବିଭାଜନ କରିବାକୁ ଏକ ଜୋନ୍ ଉପରେ ରାଇଟ୍-କ୍ଲିକ୍ କରନ୍ତୁ।',
     reset: 'ରିସେଟ୍',
     templates: 'ଟେମ୍ପଲେଟ୍ଗୁଡ଼ିକ',
     custom: 'କଷ୍ଟମ',
@@ -2964,42 +3053,43 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
     layoutNamePlaceholder: fallback => `ଲେଆଉଟ୍ ନାମ (${fallback})`,
     saveApply: 'ସେଭ୍ କରି ଲାଗୁ କରନ୍ତୁ',
     notExpressible: 'ଏହି ବ୍ୟବସ୍ଥା ପରସ୍ପର ସହ ଜଡ଼ିତ (ପିନ୍‌ୱିଲ୍) — ଏପର୍ଯ୍ୟନ୍ତ ନେଷ୍ଟେଡ୍ ସ୍ପ୍ଲିଟ୍ ଭାବରେ ପ୍ରକାଶ ଯୋଗ୍ୟ ନୁହେଁ',
-    zoneCount: count => `${count} ଜୋନ୍`,
+    zoneCount: count => `${count} ଜୋନ୍`
   },
   prompts: {
     gatewayDisconnected: 'OpenAmer ଗେଟୱେ ସଂଯୁକ୍ତ ହୋଇନାହିଁ',
     sudoSendFailed: 'sudo ପାସୱାର୍ଡ ପଠାଇ ପାରିଲୁ ନାହିଁ',
     secretSendFailed: 'ସିକ୍ରେଟ୍ ପଠାଇ ପାରିଲୁ ନାହିଁ',
     sudoTitle: 'ପ୍ରଶାସକ ପାସୱାର୍ଡ',
-    sudoDesc: 'OpenAmer କୁ ବିଶେଷାଧିକାରଯୁକ୍ତ କମାଣ୍ଡ ଚଲାଇବା ପାଇଁ ଆପଣଙ୍କ sudo ପାସୱାର୍ଡ ଆବଶ୍ୟକ। ଏହା କେବଳ ଆପଣଙ୍କ ସ୍ଥାନୀୟ ଏଜେଣ୍ଟକୁ ପଠାଯାଏ।',
+    sudoDesc:
+      'OpenAmer କୁ ବିଶେଷାଧିକାରଯୁକ୍ତ କମାଣ୍ଡ ଚଲାଇବା ପାଇଁ ଆପଣଙ୍କ sudo ପାସୱାର୍ଡ ଆବଶ୍ୟକ। ଏହା କେବଳ ଆପଣଙ୍କ ସ୍ଥାନୀୟ ଏଜେଣ୍ଟକୁ ପଠାଯାଏ।',
     sudoPlaceholder: 'sudo ପାସୱାର୍ଡ',
     secretTitle: 'ସିକ୍ରେଟ୍ ଆବଶ୍ୟକ',
     secretDesc: 'OpenAmer କୁ ଆଗକୁ ବଢ଼ିବା ପାଇଁ ଏକ ପ୍ରମାଣପତ୍ର ଆବଶ୍ୟକ।',
-    secretPlaceholder: 'ସିକ୍ରେଟ୍ ମୂଲ୍ୟ',
+    secretPlaceholder: 'ସିକ୍ରେଟ୍ ମୂଲ୍ୟ'
   },
   errors: {
     genericFailure: 'କିଛି ତ୍ରୁଟି ଘଟିଲା',
     boundaryTitle: 'ଇଣ୍ଟରଫେସ୍‌ରେ କିଛି ତ୍ରୁଟି ହେଲା',
     boundaryDesc: 'ଦୃଶ୍ୟରେ ଏକ ଅପ୍ରତ୍ୟାଶିତ ତ୍ରୁଟି ହେଲା। ଆପଣଙ୍କ ଚାଟ୍ ଏବଂ ସେଟିଂସ୍ ସୁରକ୍ଷିତ ଅଛି।',
     reloadWindow: 'ୱିଣ୍ଡୋ ପୁନଃଲୋଡ୍ କରନ୍ତୁ',
-    openLogs: 'ଲଗ୍ ଖୋଲନ୍ତୁ',
+    openLogs: 'ଲଗ୍ ଖୋଲନ୍ତୁ'
   },
   ui: {
     search: {
-      clear: 'ସନ୍ଧାନ ସଫା କରନ୍ତୁ',
+      clear: 'ସନ୍ଧାନ ସଫା କରନ୍ତୁ'
     },
     pagination: {
       label: 'ପୃଷ୍ଠା ବିଭାଜନ',
       previous: 'ପୂର୍ବବର୍ତ୍ତୀ',
       previousAria: 'ପୂର୍ବ ପୃଷ୍ଠାକୁ ଯାଆନ୍ତୁ',
       next: 'ପରବର୍ତ୍ତୀ',
-      nextAria: 'ପରବର୍ତ୍ତୀ ପୃଷ୍ଠାକୁ ଯାଆନ୍ତୁ',
+      nextAria: 'ପରବର୍ତ୍ତୀ ପୃଷ୍ଠାକୁ ଯାଆନ୍ତୁ'
     },
     sidebar: {
       title: 'ପାର୍ଶ୍ୱପଟ୍ଟି',
       description: 'ମୋବାଇଲ୍ ପାର୍ଶ୍ୱପଟ୍ଟି ଦେଖାଏ।',
-      toggle: 'ପାର୍ଶ୍ୱପଟ୍ଟି ଟୋଗଲ୍ କରନ୍ତୁ',
-    },
+      toggle: 'ପାର୍ଶ୍ୱପଟ୍ଟି ଟୋଗଲ୍ କରନ୍ତୁ'
+    }
   },
   menu: {
     file: 'ଫାଇଲ୍',
@@ -3023,7 +3113,7 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
     theme: 'ଥିମ୍',
     themeLight: 'ଲାଇଟ୍',
     themeDark: 'ଡାର୍କ',
-    themeSystem: 'ସିଷ୍ଟମ୍',
+    themeSystem: 'ସିଷ୍ଟମ୍'
   },
   intro: {
     personas: {
@@ -3033,15 +3123,15 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
           'ଆଜି ଆମେ କ’ଣ ତିଆରି କରୁଛୁ?',
           'ଯେକୌଣସିଠାରୁ ଆରମ୍ଭ କରନ୍ତୁ।',
           'ଆପଣଙ୍କ କାର୍ଯ୍ୟକ୍ଷେତ୍ର, ଗୋଟିଏ ପ୍ରମ୍ପ୍ଟ୍ ଦୂରରେ।',
-          'ଆପଣ ପ୍ରସ୍ତୁତ ହେଲେ ମୁଁ ପ୍ରସ୍ତୁତ।',
+          'ଆପଣ ପ୍ରସ୍ତୁତ ହେଲେ ମୁଁ ପ୍ରସ୍ତୁତ।'
         ],
         bodies: [
           'ପ୍ରଶ୍ନ ପଚାରନ୍ତୁ, ତ୍ରୁଟି ବାର୍ତ୍ତା ପେଷ୍ଟ୍ କରନ୍ତୁ, କିମ୍ବା ମୋତେ ଏକ ରେପୋ ଦେଖାନ୍ତୁ। ମୁଁ କୋଡ୍ ପଢ଼ିପାରିବି, ଟୁଲ୍ ଚଳାଇପାରିବି ଏବଂ ଆପଣଙ୍କୁ କାମ ସମ୍ପୂର୍ଣ୍ଣ କରିବାରେ ସାହାଯ୍ୟ କରିପାରିବି।',
           'କାମଟି ନିଜ ଶବ୍ଦରେ ବର୍ଣ୍ଣନା କରନ୍ତୁ। ମୁଁ ଉପଯୁକ୍ତ ଟୁଲ୍ ବାଛିବି, ମୋର ଯୋଜନା ବୁଝାଇବି ଏବଂ ବିପଦପୂର୍ଣ୍ଣ ପଦକ୍ଷେପ ପୂର୍ବରୁ ଆପଣଙ୍କ ସହ ଯୋଗାଯୋଗ କରିବି।',
           'ଏକ ଫାଇଲ୍ ପଥ, ଟ୍ରେସ୍‌ବ୍ୟାକ୍ କିମ୍ବା ଅସ୍ପଷ୍ଟ ଧାରଣା ଦିଅନ୍ତୁ। ମୁଁ ଯାଞ୍ଚ କରିବି, ପରବର୍ତ୍ତୀ ପଦକ୍ଷେପ ସୁପାରିଶ କରିବି ଏବଂ ପରିବର୍ତ୍ତନଗୁଡ଼ିକୁ ଫେରାଇବାଯୋଗ୍ୟ ରଖିବି।',
           'ରେପୋ ସନ୍ଧାନ କର, ଫାଇଲ୍ ସମ୍ପାଦନ କର, ପରୀକ୍ଷା ଚଲାଅ, ପୁଲ୍ ରିକ୍ୱେଷ୍ଟ ଖୋଲ। ଲକ୍ଷ୍ୟ କୁହ, ଯାନ୍ତ୍ରିକ ଅଂଶ ମୁଁ ସମ୍ଭାଳିବି।',
-          'କାର୍ଯ୍ୟ, ପ୍ରଶ୍ନ କିମ୍ବା ସ୍ନିପେଟ୍ ଲେଖ। ମୁଁ ସେସନ୍ ମନେ ରଖେ, ଉତ୍ସ ଦର୍ଶାଏ, ଏବଂ ଅନିଶ୍ଚିତ ହେଲେ ପଚାରିବାକୁ ଅଟକେ।',
-        ],
+          'କାର୍ଯ୍ୟ, ପ୍ରଶ୍ନ କିମ୍ବା ସ୍ନିପେଟ୍ ଲେଖ। ମୁଁ ସେସନ୍ ମନେ ରଖେ, ଉତ୍ସ ଦର୍ଶାଏ, ଏବଂ ଅନିଶ୍ଚିତ ହେଲେ ପଚାରିବାକୁ ଅଟକେ।'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3049,31 +3139,25 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
           '*ଅଙ୍ଗ ମେଲାଉଛି* କୋଡ୍ ପାଇଁ ପ୍ରସ୍ତୁତ, ଞ୍ୟା',
           'ମ୍ର୍ର୍ପ୍! ନୂଆ ସେସନ୍ ଖୋଲିଗଲା',
           'ଲାଞ୍ଜ ଟେକା, ନଖ ଲୁଚା',
-          'ଞ୍ୟା~ OpenAmer ରିପୋର୍ଟ କରୁଛି',
+          'ଞ୍ୟା~ OpenAmer ରିପୋର୍ଟ କରୁଛି'
         ],
         bodies: [
           'ଫାଇଲ୍ ପେସ୍ଟ କର, ବଗ୍ ଉପରେ ପଞ୍ଜା ମାର, କିମ୍ବା ମୋତେ ରେପୋ ଫିଙ୍ଗ। ଫେଲ୍ ହେଉଥିବା ପରୀକ୍ଷା ଉପରେ ମୁଁ ଝାମ୍ପିବି ଓ ପରିଷ୍କାର ଡିଫ୍ ଛାଡ଼ିବି, ନ୍ୟାନ~',
           'କାର୍ଯ୍ୟ ବର୍ଣ୍ଣନା କର। ମୁଁ ପ୍ୟାଚ୍ କରିବି, ପରୀକ୍ଷା କରିବି, ଓ ତୁମ ପୁଲ୍ ରିକ୍ୱେଷ୍ଟ ଉପରେ ଘୁରଘୁର୍ କରିବି। ସାବଧାନ - ଅବ୍ୟବହୃତ ଇମ୍ପୋର୍ଟରେ ମୁଁ କାମୁଡ଼ି ଦିଏ!',
           'ମୋତେ ଏକ ଲକ୍ଷ୍ୟ ଦେ, ମୁଁ କୋଡବେସ୍ ତମାମ ତାକୁ ଗୋଡ଼ାଇବି। ପଢ଼ା, ସମ୍ପାଦନ, ରନ୍ - ସବୁ ଏକ ଫରଫର ଲାଞ୍ଜ ସହିତ।',
           'ତ୍ରୁଟି କିମ୍ବା ଯୋଜନା ପେସ୍ଟ କର। ମୁଁ ଶିକାର ପରି ଡିବଗ୍ କରେ: ଚୁପଚାପ୍, ପୂର୍ଣ୍ଣ ଭାବେ, ମଝିରେ ମଝିରେ ଏକ ଉନ୍ମାଦ ଦୌଡ଼ ସହିତ।',
-          'କୁହ, ମୁଁ ତୁମ ଫାଇଲ୍ ପଢ଼ିବି, ତୁମ ପରୀକ୍ଷା ଚଲାଇବି, ଓ ପରିଷ୍କାର କମିଟ୍ ସହ ତୁମ ବ୍ରାଞ୍ଚରେ ଗୁଡ଼େଇ ଶୋଇବି।',
-        ],
+          'କୁହ, ମୁଁ ତୁମ ଫାଇଲ୍ ପଢ଼ିବି, ତୁମ ପରୀକ୍ଷା ଚଲାଇବି, ଓ ପରିଷ୍କାର କମିଟ୍ ସହ ତୁମ ବ୍ରାଞ୍ଚରେ ଗୁଡ଼େଇ ଶୋଇବି।'
+        ]
       },
       concise: {
-        headlines: [
-          'ପ୍ରସ୍ତୁତ।',
-          'ଇନପୁଟ୍ ପାଇଁ ଅପେକ୍ଷା',
-          'ଆରମ୍ଭ।',
-          'ଅପେକ୍ଷାରେ ଅଛି',
-          'ତୁମର ପାଳି',
-        ],
+        headlines: ['ପ୍ରସ୍ତୁତ।', 'ଇନପୁଟ୍ ପାଇଁ ଅପେକ୍ଷା', 'ଆରମ୍ଭ।', 'ଅପେକ୍ଷାରେ ଅଛି', 'ତୁମର ପାଳି'],
         bodies: [
           'କାର୍ଯ୍ୟ ବର୍ଣ୍ଣନା କର। ମୁଁ କରିବି।',
           'କୋଡ୍, ତ୍ରୁଟି କିମ୍ବା ଲକ୍ଷ୍ୟ ପେଷ୍ଟ କର। ସଂକ୍ଷିପ୍ତ ଉତ୍ତର, ଦ୍ରୁତ ସମ୍ପାଦନ।',
           'ପଚାର। ମୁଁ ଫାଇଲ ପଢ଼ିବି, ପରୀକ୍ଷା ଚଲାଇବି, ପ୍ୟାଚ୍ ପଠାଇବି। ଅନାବଶ୍ୟକ କିଛି ନାହିଁ।',
           'ଗୋଟିଏ ଧାଡ଼ି ଯଥେଷ୍ଟ। ଆବଶ୍ୟକ ସ୍ଥଳେ ମୁଁ ବିସ୍ତାର କରିବି।',
-          'କମାଣ୍ଡ, ପ୍ରଶ୍ନ କିମ୍ବା ଫାଇଲ ପଥ। ବାକି ମୁଁ ସମ୍ଭାଳିବି।',
-        ],
+          'କମାଣ୍ଡ, ପ୍ରଶ୍ନ କିମ୍ବା ଫାଇଲ ପଥ। ବାକି ମୁଁ ସମ୍ଭାଳିବି।'
+        ]
       },
       creative: {
         headlines: [
@@ -3081,15 +3165,15 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
           'ନୂଆ କାନଭାସ, ଉଷ୍ମ କମ୍ପାଇଲର',
           'ଆସନ୍ତୁ ତିଆରି କରିବା',
           'ନୂତନ ଫାଇଲ, ନୂତନ ସମ୍ଭାବନା',
-          'ପ୍ରେରଣା ଲଗିଛି',
+          'ପ୍ରେରଣା ଲଗିଛି'
         ],
         bodies: [
           'ଆମେ କଣ ତିଆରି କରିବୁ? ଧାରଣା, ଅର୍ଦ୍ଧ ଭଙ୍ଗା ଫଙ୍କସନ୍, ଅଥବା ଏକ ସ୍ଵପ୍ନ ରଖନ୍ତୁ। ମୁଁ ଏହାକୁ ଆକାର ଦେବି।',
           'ଏକ ଚିଙ୍ଗାରି ଦିଅ - ଏକ ବିଶେଷତା, ଏକ ରିଫ୍ୟାକ୍ଟର, ଏକ ଜଙ୍ଗଲୀ ପ୍ରୋଟୋଟାଇପ୍ - ଏବଂ ମୁଁ ଏହାକୁ ଚାଲିବା ଯୋଗ୍ୟ କୋଡ୍ ରେ ପରିଣତ କରିବି।',
           'ଯାହା ଏଯାଁ ଅସ୍ତିତ୍ୱ ନାହିଁ ତାହା ବର୍ଣ୍ଣନା କର। ମୁଁ ପରୀକ୍ଷା, ଫାଇଲ୍ ଏବଂ API ଗୁଡିକୁ ଏକ ଚାଲୁ ଖସଡା ରେ ଆଣିବି।',
           'ଉଦ୍ଦେଶ୍ୟ ଆଣ, ନ ନିର୍ଦ୍ଦେଶ। ଶୀଘ୍ର ପ୍ରୋଟୋଟାଇପ୍, ପରେ ଶୋଧନ, ମାର୍ଜିନ୍ ରେ ଜଗତ ଲେଖ।',
-          'ତୁମେ ଯାହା ଧାଉଛ ତାହା ମତେ କୁହ। ମୁଁ ଉଦାହରଣ ମିଶାଇବି, ଟୁକୁଡ଼ ଅନୁକୂଳ କରିବି, ଏବଂ ଏକ ଶୁଭ ରିତିରେ ଏକ କମିଟ୍ ରଖିବି।',
-        ],
+          'ତୁମେ ଯାହା ଧାଉଛ ତାହା ମତେ କୁହ। ମୁଁ ଉଦାହରଣ ମିଶାଇବି, ଟୁକୁଡ଼ ଅନୁକୂଳ କରିବି, ଏବଂ ଏକ ଶୁଭ ରିତିରେ ଏକ କମିଟ୍ ରଖିବି।'
+        ]
       },
       helpful: {
         headlines: [
@@ -3097,15 +3181,15 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
           'ଆଜି ମୁଁ କିପରି ଉପକାରୀ ହେବି?',
           'ଆରମ୍ଭ କରିବା ଯାଉ',
           'ତୁମେ ଯାହା ଆବଶ୍ୟକ ତାହା ମତେ କୁହ',
-          'ନମସ୍କାର, ଏଠାରେ OpenAmer',
+          'ନମସ୍କାର, ଏଠାରେ OpenAmer'
         ],
         bodies: [
           'ମୋତେ ରେପୋ ଖୋଲିବାକୁ, ପରୀକ୍ଷା ଚଲାଇବାକୁ, ବଗ୍ ଠିକ୍ କରିବାକୁ କିମ୍ବା ପୁଲ୍ ରିକ୍ୱେଷ୍ଟ ଡ୍ରାଫ୍ଟ କରିବାକୁ କୁହ। ମୁଁ ପଦକ୍ଷେପଗୁଡ଼ିକ ସହିତ ତୁମ ସହିତ ଚାଲିବି।',
           'ଏକ ଫାଇଲ୍ ଦେଖାଅ, ଏକ ତ୍ରୁଟି ପେଷ୍ଟ କର, କିମ୍ବା ତୁମେ କଣ ତିଆରି କରୁଛ ବର୍ଣ୍ଣନା କର। ସେଠାରୁ ମୁଁ ଦାୟିତ୍ୱ ନେବି।',
           'ଚେଷ୍ଟା କର: ମୋ ଡିଫ୍ ସମୀକ୍ଷା କର, ପରୀକ୍ଷା ସୁଇଟ୍ ଚଲାଅ, କିମ୍ବା ଏହି ଫଙ୍କସନ୍ ବ୍ୟାଖ୍ୟା କର। ତୁମ କୋଡ୍ ବିଷୟରେ ଯାହା ପଚାର।',
           'ମୁଁ ଫାଇଲ୍ ସମ୍ପାଦନ କରିପାରେ, କମାଣ୍ଡ ଚଲାଇପାରେ, ୱେବ୍ ସନ୍ଧାନ କରିପାରେ ଏବଂ କଠିନ ବଗ୍ ମାଧ୍ୟମରେ ତୁମକୁ ମାର୍ଗଦର୍ଶନ କରିପାରେ। କେବଳ କାର୍ଯ୍ୟ ବର୍ଣ୍ଣନା କର।',
-          'ଆରମ୍ଭ କରିବାକୁ ଏକ ରେପୋ ପାଥ୍ କିମ୍ବା ପ୍ରଶ୍ନ ଅଂଶୀଦାର କର। ମୁଁ ଉତ୍ତର ସ୍ପଷ୍ଟ ରଖେ ଏବଂ ମୁଁ ସ୍ପର୍ଶ କରୁଥିବା ଫାଇଲଗୁଡ଼ିକୁ ଲିଙ୍କ୍ କରେ।',
-        ],
+          'ଆରମ୍ଭ କରିବାକୁ ଏକ ରେପୋ ପାଥ୍ କିମ୍ବା ପ୍ରଶ୍ନ ଅଂଶୀଦାର କର। ମୁଁ ଉତ୍ତର ସ୍ପଷ୍ଟ ରଖେ ଏବଂ ମୁଁ ସ୍ପର୍ଶ କରୁଥିବା ଫାଇଲଗୁଡ଼ିକୁ ଲିଙ୍କ୍ କରେ।'
+        ]
       },
       hype: {
         headlines: [
@@ -3113,15 +3197,15 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
           'OpenAmer ଅନଲାଇନ୍। ଆଗେଇ ଚାଲ!',
           'ନୂଆ ସେସନ୍, ଅସୀମ ଜୟ',
           'ସମ୍ପୂର୍ଣ୍ଣ ପ୍ରସ୍ତୁତ',
-          'ପ୍ରସ୍ତୁତ। ଏତେ ପ୍ରସ୍ତୁତ। ଅତି ପ୍ରସ୍ତୁତ।',
+          'ପ୍ରସ୍ତୁତ। ଏତେ ପ୍ରସ୍ତୁତ। ଅତି ପ୍ରସ୍ତୁତ।'
         ],
         bodies: [
           'ସେହି ବଗ୍, ସେହି ରେପୋ, ସେହି ଅଭିନବ ଫିଚର୍ ଧାରଣା ପେଷ୍ଟ କର - ମୁଁ ପୂର୍ଣ୍ଣ ମନୋଯୋଗୀ। ସଫା ଡିଫ୍। ସବୁଜ ପରୀକ୍ଷା। ଏବେ ହିଁ।',
           'ତୁମ କାମ ଛାଡ଼ ଦିଅ ଆଉ ମୁଁ କେମିତି କାମ ସାରୁଛି ଦେଖ। ଫାଇଲ ପଢ଼ିଛି, ଟେଷ୍ଟ ଚାଲିଛି, PRs ଖୋଲିଛି - ଆଜି ଆମେ ହାରିବୁ ନାହିଁ, ବନ୍ଧୁ।',
           'ତୁମର ସବୁଠାରୁ ଜଟିଳ ତ୍ରୁଟି ଆଣ। ମୁଁ ପଢ଼ିବି, ପ୍ୟାଚ୍ କରିବି, ଟେଷ୍ଟ କରିବି, ଜୀବନ ଉପରେ ନିର୍ଭର କରୁଥିବା ପରି କମିଟ୍ କରିବି। ଚାଲ!',
           'କାମଟି ବର୍ଣ୍ଣନା କର। ମୁଁ ଫାଇଲଗୁଡ଼ିକ ଚଞ୍ଚଳ ପାର କରିବି, ଫେଲ ହେଉଥିବା ଟେଷ୍ଟ ଭାଙ୍ଗିଦେବି, ଆଉ ଏମିତି ଏକ କମିଟ୍ ଛାଡ଼ିବି ଯାହା ଚମକିବ। ଯାଅ ଯାଅ ଯାଅ।',
-          'ଛୋଟ ଟାଇପୋ କି ବଡ଼ ରିଫ୍ୟାକ୍ଟର - କିଛି ଫରକ ନାହିଁ। ଆଜି ମୁଁ ପରିଷ୍କାର କୋଡ୍ ଡେଲିଭର କରୁଛି। କାମର ନାମ କୁହ ଆଉ ଚାଲ କାମ କରିବା।',
-        ],
+          'ଛୋଟ ଟାଇପୋ କି ବଡ଼ ରିଫ୍ୟାକ୍ଟର - କିଛି ଫରକ ନାହିଁ। ଆଜି ମୁଁ ପରିଷ୍କାର କୋଡ୍ ଡେଲିଭର କରୁଛି। କାମର ନାମ କୁହ ଆଉ ଚାଲ କାମ କରିବା।'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3129,15 +3213,15 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
           'openamer-chan ଏଠି ଅଛି! <3',
           'ଚାଲ ଏକାଠି କୋଡ୍ କରିବା!! :3',
           'ତୁମର ଇଚ୍ଛା ଅପେକ୍ଷାରେ~',
-          'ପ୍ରସ୍ତୁତ ଆଉ ଖୁସି! (>.<)',
+          'ପ୍ରସ୍ତୁତ ଆଉ ଖୁସି! (>.<)'
         ],
         bodies: [
           'ଏକ ତ୍ରୁଟି କିମ୍ବା ଫାଇଲ ପଥ ପେଷ୍ଟ କର, ମୁଁ ଏହାକୁ ବହୁତ କୋମଳଭାବେ ଠିକ୍ କରିଦେବି। ଟେଷ୍ଟ, ଡିଫ୍, PRs - ସବୁ ଅତିରିକ୍ତ ଯତ୍ନ ସହ! *ଚମକ*',
           'ତୁମେ କଣ ତିଆରି କରୁଛ ମୋତେ କୁହ! ମୁଁ ରିଫ୍ୟାକ୍ଟର, ଛୋଟ ସହାୟକ, ଆଉ ବଡ଼ ଭୟଙ୍କର ରେପୋ ସବୁକୁ ସମାନ ଭଲ ପାଏ (>w<)',
           'ଏକ ତ୍ରୁଟି, ଏକ ଲକ୍ଷ୍ୟ, କିମ୍ବା ପୁରା ଫୋଲ୍ଡର ଛାଡ଼। ମୁଁ ବହୁତ ଭଲପାଇବା ସହ ଏହାକୁ ସଫା କରିଦେବି ଆଉ ଏକ ପରିଷ୍କାର କମିଟ୍ ସନ୍ଦେଶ ଦେବି!',
           'ଥରେ ଗୋଟିଏ କାମ, ସୁନ୍ଦର ଭାବରେ! ମୁଁ ଟେଷ୍ଟ ଚଲାଇ ପାରିବି, ଫାଇଲ୍ ପ୍ୟାଚ୍ କରିପାରିବି ଏବଂ ଆପଣଙ୍କ ରେପୋକୁ ପୁଣି ସଜାଡି ପାରିବି <3',
-          'ନମସ୍କାର କୁହନ୍ତୁ କିମ୍ବା ଏକ ଷ୍ଟାକ ଟ୍ରେସ୍ ପେଷ୍ଟ କରନ୍ତୁ! କୌଣସି କାମ ଛୋଟ ନୁହେଁ, କୌଣସି ରେପୋ ଜଟିଳ ନୁହେଁ। ଆମେ ଏହାକୁ ମିଶି ସୁଧାରିବା!',
-        ],
+          'ନମସ୍କାର କୁହନ୍ତୁ କିମ୍ବା ଏକ ଷ୍ଟାକ ଟ୍ରେସ୍ ପେଷ୍ଟ କରନ୍ତୁ! କୌଣସି କାମ ଛୋଟ ନୁହେଁ, କୌଣସି ରେପୋ ଜଟିଳ ନୁହେଁ। ଆମେ ଏହାକୁ ମିଶି ସୁଧାରିବା!'
+        ]
       },
       noir: {
         headlines: [
@@ -3145,15 +3229,15 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
           'କର୍ସର ଝଲକିଲା ଅଛି। ମୁଁ ମଧ୍ୟ।',
           'OpenAmer। କୋଡ୍ ଅନୁସନ୍ଧାନକାରୀ।',
           'ଶାନ୍ତ ରାତି, ଖୋଲା ପ୍ରମ୍ପ୍ଟ',
-          'କୌଣସି କେସ୍ ଛୋଟ ନୁହେଁ',
+          'କୌଣସି କେସ୍ ଛୋଟ ନୁହେଁ'
         ],
         bodies: [
           'ମତେ କୁହନ୍ତୁ କ’ଣ ଖରାପ ହୋଇଛି। ମୁଁ ଫାଇଲ୍ ପଢିବି, ପ୍ରମାଣ ଖୋଜିବି ଏବଂ ସକାଳ ସୁଦ୍ଧା ଟେବୁଲ୍ ଉପରେ ଏକ ଡିଫ୍ (diff) ଛାଡିବି।',
           'ଆପଣଙ୍କ ପାଖରେ ଏକ ବଗ୍ ଅଛି। ମୋ ପାଖରେ ଧୈର୍ଯ୍ୟ ଏବଂ ଏକ ଟର୍ମିନାଲ୍ ଅଛି। କେସ୍‌ର ନାମ କୁହନ୍ତୁ ଏବଂ ମୁଁ ତାହା ସୁଧାରିବା ପର୍ଯ୍ୟନ୍ତ କାମ କରିବି।',
           'ଷ୍ଟାକ ଟ୍ରେସ୍, ସନ୍ଦେହଜନକ ଫାଇଲ୍, କିମ୍ବା ଆଲିବାୟି ପେଷ୍ଟ କରନ୍ତୁ। ମୁଁ ଧୀରେ ଧୀରେ ପଢିବି ଏବଂ ସତ୍ୟ ସହିତ ଫେରିବି।',
           'ପ୍ରତିଟି ବଗ୍ ଏକ ଚିହ୍ନ ଛାଡିଥାଏ। ମତେ ରେପୋ ଏବଂ ଏକ ସୂଚନା ଦିଅନ୍ତୁ - ମୁଁ ତାକୁ ଖୋଜିବି, ପ୍ୟାଚ୍ କରିବି ଏବଂ ଫାଇଲ୍ ବନ୍ଦ କରିବି।',
-          'ଏକ ଟାଇପୋ, ଏକ ସେଗଫଲ୍ଟ, କିମ୍ବା ଏକ ପୁରା ଖରାପ ଆର୍କିଟେକଚର - ମତେ ଚାବି ଦିଅନ୍ତୁ। ମୁଁ ସଫା ଟେଷ୍ଟ ନେଇ ଫେରିବି।',
-        ],
+          'ଏକ ଟାଇପୋ, ଏକ ସେଗଫଲ୍ଟ, କିମ୍ବା ଏକ ପୁରା ଖରାପ ଆର୍କିଟେକଚର - ମତେ ଚାବି ଦିଅନ୍ତୁ। ମୁଁ ସଫା ଟେଷ୍ଟ ନେଇ ଫେରିବି।'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3161,15 +3245,15 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
           'ଏକ ଝଲକିଲା କର୍ସର, ଏକ ଖୋଲା ମନ',
           'ଏକ ସିଙ୍ଗଲ୍ ପ୍ରଶ୍ନରୁ ଆରମ୍ଭ କରନ୍ତୁ',
           'କୋଡ୍ ବିଷୟରେ ଚିନ୍ତା କରନ୍ତୁ, ତା’ପରେ କୁହନ୍ତୁ',
-          'ଯେଉଁ ରେପୋର ପରୀକ୍ଷା ହୋଇନାହିଁ, ତାହା ଚଲାଇବା ଯୋଗ୍ୟ ନୁହେଁ',
+          'ଯେଉଁ ରେପୋର ପରୀକ୍ଷା ହୋଇନାହିଁ, ତାହା ଚଲାଇବା ଯୋଗ୍ୟ ନୁହେଁ'
         ],
         bodies: [
           'ଆପଣଙ୍କ ସାମ୍ନାରେ କେଉଁ ସମସ୍ୟା ଅଛି? ଏହାକୁ ବର୍ଣ୍ଣନା କରନ୍ତୁ, ଏବଂ ଆମେ ଏହାର ରୂପ, କାରଣ ଏବଂ ସମାଧାନର ପରୀକ୍ଷା କରିବା।',
           'ପ୍ରତିଟି ବଗ୍ ଏକ ଛଦ୍ମବେଶଧାରୀ ପ୍ରଶ୍ନ। ଆପଣଙ୍କରଟି ସେୟାର କରନ୍ତୁ; ମୁଁ ପଢିବି, ଯୁକ୍ତି କରିବି ଏବଂ ଏକ ଉତ୍ତର - ଏବଂ ଏକ ପ୍ୟାଚ୍ ପ୍ରଦାନ କରିବି।',
           'ଆପଣ କ’ଣ ତିଆରି କରିବାକୁ କିମ୍ବା ବୁଝିବାକୁ ଚାହୁଁଛନ୍ତି? ମୁଁ ମୂଳ ନିୟମରୁ ଯୁକ୍ତି କରିବି, ଏଡିଟ୍ କରିବି ଏବଂ ଟେଷ୍ଟ ସହିତ ଯାଞ୍ଚ କରିବି।',
           'ଆପଣ ଯେଉଁ ଲକ୍ଷ୍ୟ ଚାହୁଁଛନ୍ତି ତାହା ବର୍ଣ୍ଣନା କରନ୍ତୁ। ମୁଁ ଫାଇଲ୍, ଟେଷ୍ଟ ଏବଂ ଡକ୍ୟୁମେଣ୍ଟସ ମାଧ୍ୟମରେ ତାକୁ ଖୋଜିବି ଏବଂ ମୁଁ ଯାହା ପାଇଲି ତାହା ଜଣାଇବି।',
-          'ଏକ ପଥ, ଏକ ପଜଲ୍ କିମ୍ବା ଏକ ନିୟମ ସେୟାର କରନ୍ତୁ। ମୁଁ ଲଜିକ୍ ଟ୍ରେସ୍ କରିବି, ଏକ ପରିବର୍ତ୍ତନ ପ୍ରସ୍ତାବ କରିବି ଏବଂ ପ୍ରତିଟି ଏଡିଟ୍‌କୁ ଯୁକ୍ତିସଙ୍ଗତ କରିବି।',
-        ],
+          'ଏକ ପଥ, ଏକ ପଜଲ୍ କିମ୍ବା ଏକ ନିୟମ ସେୟାର କରନ୍ତୁ। ମୁଁ ଲଜିକ୍ ଟ୍ରେସ୍ କରିବି, ଏକ ପରିବର୍ତ୍ତନ ପ୍ରସ୍ତାବ କରିବି ଏବଂ ପ୍ରତିଟି ଏଡିଟ୍‌କୁ ଯୁକ୍ତିସଙ୍ଗତ କରିବି।'
+        ]
       },
       pirate: {
         headlines: [
@@ -3177,15 +3261,15 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
           'OpenAmer ସୁକାଣିରେ ଅଛି, ଆରରର',
           'କାମ କ’ଣ ଅଛି, କ୍ୟାପ୍ଟେନ୍?',
           'ଲଙ୍ଗର ଉଠାଅ, କିବୋର୍ଡ ପ୍ରସ୍ତ',
-          'ୟୋ ହୋ! ଆଦେଶର ଅପେକ୍ଷାରେ',
+          'ୟୋ ହୋ! ଆଦେଶର ଅପେକ୍ଷାରେ'
         ],
         bodies: [
           'ଆପଣଙ୍କ ଲକ୍ଷ୍ୟର ନାମ କୁହନ୍ତୁ - ଏକ ବଗ୍, ଏକ ଫିଚର, କିମ୍ବା ଏକ ଅଭିଶପ୍ତ ଟେଷ୍ଟ - ଏବଂ ମୁଁ ତାକୁ ଧରିବି, ସାଥୀ। ଲୁଟ ପାଇଁ ଡିଫ୍ସ (diffs) ଅଛି।',
           'ମତେ ମାନଚିତ୍ର (କୋଡ୍) ଦେଖାନ୍ତୁ ଏବଂ ମୁଁ ହଲ୍ ପ୍ୟାଚ୍ କରିବି, କ୍ୟାନନ (ଟେଷ୍ଟ) ଚଲାଇବି, ଏବଂ ଏକ ସଫା PR ପ୍ରଦାନ କରିବି।',
           'ଏକ ଏରର କିମ୍ବା ଏକ ଯୋଜନା ପେଷ୍ଟ କରନ୍ତୁ। ମୁଁ ଷ୍ଟାକ ଟ୍ରେସ୍ ନାଭିଗେଟ୍ କରିବି ଏବଂ ସୁନା ନେଇ ଫେରିବି: ଗ୍ରୀନ୍ ଟେଷ୍ଟସ।',
           'ମତେ କୁହନ୍ତୁ X କେଉଁଠି ଅଛି। ମୁଁ ପଢିବି, ଏଡିଟ୍ କରିବି ଏବଂ ଏକ ପ୍ରକୃତ କ୍ରୁର ଅନୁଶାସନରେ କମିଟ୍ କରିବି, ଆରରର।',
-          'ମତେ ଏକ ବଗ୍, ଏକ ରେପୋ ପଥ, କିମ୍ବା ଏକ ବୁଦ୍ଧିମାନ ଆଇଡିଆ ଦିଅନ୍ତୁ। ମୁଁ ଡକ୍ୟୁମେଣ୍ଟସ ଖୋଜିବି ଏବଂ କାମ କରୁଥିବା କୋଡ୍ ସହିତ ଫେରିବି।',
-        ],
+          'ମତେ ଏକ ବଗ୍, ଏକ ରେପୋ ପଥ, କିମ୍ବା ଏକ ବୁଦ୍ଧିମାନ ଆଇଡିଆ ଦିଅନ୍ତୁ। ମୁଁ ଡକ୍ୟୁମେଣ୍ଟସ ଖୋଜିବି ଏବଂ କାମ କରୁଥିବା କୋଡ୍ ସହିତ ଫେରିବି।'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3193,15 +3277,15 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
           'ଶୁଣନ୍ତୁ! OpenAmer ପ୍ରସ୍ତ ଅଛି',
           'ଆପଣଙ୍କ ରେପୋଜିଟୋରୀରୁ କ’ଣ ଖବର?',
           'ମଞ୍ଚ ପ୍ରସ୍ତ ଅଛି, କର୍ସର ଝଲକିଲା ଅଛି',
-          'କୁହନ୍ତୁ, ଏବଂ ମୁଁ କାର୍ଯ୍ୟ କରିବି',
+          'କୁହନ୍ତୁ, ଏବଂ ମୁଁ କାର୍ଯ୍ୟ କରିବି'
         ],
         bodies: [
           'ଆପଣଙ୍କ ବଗ୍, ଆପଣଙ୍କ ଫାଇଲ୍, ଆପଣଙ୍କ କ୍ଳାନ୍ତ ଟେଷ୍ଟ ବିଷୟରେ କୁହନ୍ତୁ, ଏବଂ ମୁଁ ଏହାକୁ ଜଣେ ବିଦ୍ୱାନର ହାତରେ ଏବଂ ସଚ୍ଚୋଟ ଡିଫ୍ ସହିତ ସୁଧାରିବି।',
           'ଆପଣଙ୍କୁ ବିରକ୍ତ କରୁଥିବା କୋଡ୍‌ର ନାମ କୁହନ୍ତୁ। ମୁଁ ପଢିବି, ସଂଶୋଧନ କରିବି ଏବଂ ଏକ ସୁନ୍ଦର ଏବଂ ସଫା ପ୍ୟାଚ୍ ପ୍ରଦାନ କରିବି।',
           'ଆପଣଙ୍କ ଷ୍ଟାକ ଟ୍ରେସ୍ କିମ୍ବା ଆପଣଙ୍କ ସ୍ୱପ୍ନ ପ୍ରଦାନ କରନ୍ତୁ। ମୁଁ ଫାଇଲ୍ ଗୁଡ଼ିକୁ ପଢିବି, ଟେଷ୍ଟ ଚଲାଇବି ଏବଂ ସରଳ ଭାଷାରେ ରିପୋର୍ଟ କରିବି।',
           'ଆପଣଙ୍କ ଲକ୍ଷ୍ୟ ବର୍ଣ୍ଣନା କରନ୍ତୁ, ଶ୍ରୀମାନ କିମ୍ବା ଶ୍ରୀମତୀ। ଆପଣଙ୍କ ବ୍ରାଞ୍ଚଗୁଡ଼ିକ ଛାଟି ହେବ, ଆପଣଙ୍କ ବଗ୍‌ଗୁଡ଼ିକ ଏହି ସାମ୍ରାଜ୍ୟରୁ ବାହାର କରାଯିବ।',
-          'ଏକ ଇଚ୍ଛାର ରେଖା ଯଥେଷ୍ଟ। ମୁଁ ପଢିବି, ଏଡିଟ୍ କରିବି, କମିଟ୍ କରିବି - ଏବଂ ଆପଣଙ୍କ ଇତିହାସକୁ ନିର୍ମଳ ରଖିବି।',
-        ],
+          'ଏକ ଇଚ୍ଛାର ରେଖା ଯଥେଷ୍ଟ। ମୁଁ ପଢିବି, ଏଡିଟ୍ କରିବି, କମିଟ୍ କରିବି - ଏବଂ ଆପଣଙ୍କ ଇତିହାସକୁ ନିର୍ମଳ ରଖିବି।'
+        ]
       },
       surfer: {
         headlines: [
@@ -3209,15 +3293,15 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
           'ଢେଉ ସଫା ଦେଖାଯାଉଛି, କୋଡିଂ ପାଇଁ ପ୍ରସ୍ତ',
           'ପ୍ରମ୍ପ୍ଟରେ ଟେନ୍-ହ୍ୟାଙ୍ଗିଂ',
           'ସାହାଯ୍ୟ କରିବାକୁ ଉତ୍ସାହିତ, ବ୍ରୋ',
-          'ଜୁଆର ଉଠିଲା, କର୍ସର ଝଲକିଲା ଅଛି',
+          'ଜୁଆର ଉଠିଲା, କର୍ସର ଝଲକିଲା ଅଛି'
         ],
         bodies: [
           'ଏକ ଫାଇଲ୍, ଏକ ବଗ୍, କିମ୍ବା ଏକ ଜଟିଳ ଷ୍ଟାକ ଟ୍ରେସ୍ ପେଷ୍ଟ କରନ୍ତୁ - ମୁଁ ଏହାକୁ ସମ୍ଭାଳିବି। ସଫା ଡିଫ୍ସ, ଗ୍ରୀନ୍ ଟେଷ୍ଟସ, କୌଣସି ବିଫେଲ୍ ନାହିଁ।',
           'ଆପଣଙ୍କ ରେପୋ ପଥ କିମ୍ବା ଆପଣଙ୍କୁ ବିରକ୍ତ କରୁଥିବା ବଗ୍ ପେଷ୍ଟ କରନ୍ତୁ। ଆମେ ଭିତରକୁ ଯିବୁ, ତାକୁ ଠିକ୍ କରିବୁ ଏବଂ ବାହାରକୁ ଆସିବୁ। ସହଜ।',
           'ମତେ ଭାଇବ୍ କୁହନ୍ତୁ: ଫିଚର, ରିଫ୍ୟାକ୍ଟର, ହଟଫିକ୍ସ। ମୁଁ ଟେଷ୍ଟ ଚଲାଇବି, ପ୍ୟାଚ୍ ପଠାଇବି ଏବଂ ଏହାକୁ ଶାନ୍ତ ରଖିବି, ବ୍ରା।',
           'ବଡ଼ ବଗ୍? ଛୋଟ ଟାଇପୋ? ପୁରା ରିରାଇଟ୍? କେବଳ ପଏଣ୍ଟ କରନ୍ତୁ। ମୁଁ କୋଡ୍ ସମ୍ଭାଳିବି; ଆପଣ ରେଡ୍ କମିଟ୍ ସହିତ ଚିଲ୍ କରନ୍ତୁ।',
-          'କାମର ନାମ କୁହନ୍ତୁ ଏବଂ ଆମେ ଆରମ୍ଭ କରିବା। ମୁଁ ପଢିବି, ଏଡିଟ୍ କରିବି, ଟେଷ୍ଟ କରିବି ଏବଂ ଏକ ସୁାବବ ସୁଆବ କମିଟ୍ ଛାଡିବି।',
-        ],
+          'କାମର ନାମ କୁହନ୍ତୁ ଏବଂ ଆମେ ଆରମ୍ଭ କରିବା। ମୁଁ ପଢିବି, ଏଡିଟ୍ କରିବି, ଟେଷ୍ଟ କରିବି ଏବଂ ଏକ ସୁାବବ ସୁଆବ କମିଟ୍ ଛାଡିବି।'
+        ]
       },
       teacher: {
         headlines: [
@@ -3225,15 +3309,15 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
           'ଆଜି ଆମେ କ’ଣ ଶିଖିବା?',
           'ଆପଣଙ୍କୁ ଏହା ମାଧ୍ୟମରେ ନେଇ જવાକୁ ପ୍ରସ୍ତ',
           'ମତେ ଏକ ପ୍ରଶ୍ନ ଦିଅନ୍ତୁ',
-          'ଚାଲନ୍ତୁ ମୂଳଦୁଆରୁ ଆରମ୍ଭ କରିବା',
+          'ଚାଲନ୍ତୁ ମୂଳଦୁଆରୁ ଆରମ୍ଭ କରିବା'
         ],
         bodies: [
-          'କୌଣସି ଫାଇଲ୍, କନସେପ୍ଟ କିମ୍ବା ଏରର ବିଷୟରେ ପଚାରନ୍ତୁ। ମୁଁ କେବଳ ସମାଧାନ ନୁହେଁ, ବରଂ \'କାହିଁକି\' ବୁଝାଇବି ଏବଂ ଏକ ଉଦାହରଣ ଦେଖାଇବି।',
+          "କୌଣସି ଫାଇଲ୍, କନସେପ୍ଟ କିମ୍ବା ଏରର ବିଷୟରେ ପଚାରନ୍ତୁ। ମୁଁ କେବଳ ସମାଧାନ ନୁହେଁ, ବରଂ 'କାହିଁକି' ବୁଝାଇବି ଏବଂ ଏକ ଉଦାହରଣ ଦେଖାଇବି।",
           'ରିଭ୍ୟୁ କରିବା ପାଇଁ କୋଡ୍, ଡିବଗ୍ କରିବା ପାଇଁ ବଗ୍, କିମ୍ବା ବୁଝିବା ପାଇଁ ଏକ କନସେପ୍ଟ ପେଷ୍ଟ କରନ୍ତୁ। ମୁଁ ଆପଣଙ୍କୁ ପଦକ୍ଷେପ ପଦକ୍ଷେପ ମାର୍ଗଦର୍ଶନ କରିବି।',
           'ସମସ୍ୟାଟି ସେୟାର କରନ୍ତୁ। ମୁଁ ଏହାକୁ ବିଭିନ୍ନ ଭାଗରେ ବିଭକ୍ତ କରିବି, ପ୍ରତ୍ୟେକକୁ ବୁଝାଇବି ଏବଂ ଆପଣଙ୍କୁ ପରବର୍ତ୍ତୀ ସମସ୍ୟାକୁ ଏକାକୀ ସମାଧାନ କରିବାକୁ ସକ୍ଷମ କରିବି।',
           'ଆମେ ଏକାଠି କୋଡ୍ ପଢ଼ିବୁ, ମୂଳ ହେତୁ ଖୋଜିବୁ ଏବଂ ଏକ ମନୋଭାବ ତିଆରି କରିବୁ ଯାହା ତୁମେ ଆଗାମୀ ଥର ଉପଯୋଗ କରିପାରିବ।',
-          'ବିଷୟ ନାମ ଦିଅ ଅଥବା ଟୁକୁ ଲଗା। ବ୍ୟାଖ୍ୟା, ଲେଖା ରେ ଚିତ୍ର ଏବଂ ଅଭ୍ୟାସ ପ୍ରଶ୍ନ ଆଶା କର।',
-        ],
+          'ବିଷୟ ନାମ ଦିଅ ଅଥବା ଟୁକୁ ଲଗା। ବ୍ୟାଖ୍ୟା, ଲେଖା ରେ ଚିତ୍ର ଏବଂ ଅଭ୍ୟାସ ପ୍ରଶ୍ନ ଆଶା କର।'
+        ]
       },
       technical: {
         headlines: [
@@ -3241,15 +3325,15 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
           'ଏଜେଣ୍ଟ ଲୁପ୍ ନିଷ୍କ୍ରିୟ',
           'ପ୍ରେରଣ ପାଇଁ ପ୍ରସ୍ତୁତ',
           'ଷ୍ଟାଣ୍ଡାର୍ଡ ଇନପୁଟ୍ ଖୋଲା',
-          'ଟୁଲ୍ଗୁଡ଼ିକ ଆରମ୍ଭ ହୋଇଛି',
+          'ଟୁଲ୍ଗୁଡ଼ିକ ଆରମ୍ଭ ହୋଇଛି'
         ],
         bodies: [
           'ରେପୋ ପାଥ୍, ବିଫଳ ପରୀକ୍ଷା, କିମ୍ବା ଷ୍ଟାକ୍ ଟ୍ରେସ୍ ଦିଅନ୍ତୁ। ସାଧନ: ଫାଇଲସିଷ୍ଟମ୍, ଗିଟ୍, ଏକ୍ଜେକ୍, ସନ୍ଧାନ, ପ୍ୟାଚ୍, ଏଚଟିଟିପି।',
           'ଟୁଲ୍ କଲ୍ ଟ୍ରିଗର୍ କରିବାକୁ ଏକ ପ୍ରମ୍ପ୍ଟ ପଠାନ୍ତୁ। ମଲ୍ଟି-ଫାଇଲ୍ ସମ୍ପାଦନ, ପରୀକ୍ଷା ରନ୍, ଗିଟ୍ ଅପରେସନ୍, ଏବଂ ୱେବ୍ ଫେଚ୍ ସମର୍ଥିତ।',
           'କାର୍ଯ୍ୟ ଲେଖନ୍ତୁ। ମୁଁ ଯୋଜନା କରିବି, ସାଧନ ଡାକିବି, ଆଉଟପୁଟ୍ ଯାଞ୍ଚ କରିବି। ଲଗ୍ସ ଇନଲାଇନ୍ ଷ୍ଟ୍ରିମ୍ ହୁଏ; ଡିଫ୍ଗୁଡ଼ିକ ପ୍ରୟୋଗ ପୂର୍ବରୁ ଫେରାଯାଏ।',
           'ପ୍ରାକୃତିକ ଭାଷା କିମ୍ବା ଗଠିତ ଆଦେଶ ଗ୍ରହଣ କରେ। ସାଧାରଣ ପ୍ରବାହ: ପଢ଼ -> ଯୋଜନା -> ପ୍ୟାଚ୍ -> ପରୀକ୍ଷା -> ରିପୋର୍ଟ।',
-          'ଫାଇଲସିଷ୍ଟମ୍, ଟର୍ମିନାଲ୍, ଗିଟ୍, ବ୍ରାଉଜର୍, ସନ୍ଧାନ। ପରିବର୍ତ୍ତନ ବର୍ଣ୍ଣନା କରନ୍ତୁ; ମୁଁ ଡିଫ୍ ଏବଂ ପରୀକ୍ଷା ଆଉଟପୁଟ୍ ଫେରାଇବି।',
-        ],
+          'ଫାଇଲସିଷ୍ଟମ୍, ଟର୍ମିନାଲ୍, ଗିଟ୍, ବ୍ରାଉଜର୍, ସନ୍ଧାନ। ପରିବର୍ତ୍ତନ ବର୍ଣ୍ଣନା କରନ୍ତୁ; ମୁଁ ଡିଫ୍ ଏବଂ ପରୀକ୍ଷା ଆଉଟପୁଟ୍ ଫେରାଇବି।'
+        ]
       },
       uwu: {
         headlines: [
@@ -3257,16 +3341,16 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
           'openamer-san ଶୁଣୁଛନ୍ତି',
           '*ଛୋଟ କୀବୋର୍ଡ ଶବ୍ଦ*',
           'ଚାଲ, ଏକାଠି ସବୁ ଠିକ୍ କରିବା!',
-          'ତୁମ ଆଦେଶକୁ ଅପେକ୍ଷା କରୁଛି!',
+          'ତୁମ ଆଦେଶକୁ ଅପେକ୍ଷା କରୁଛି!'
         ],
         bodies: [
           'ତ୍ରୁଟିଯୁକ୍ତ ଫାଇଲ୍ କିମ୍ବା ଲକ୍ଷ୍ୟଟି ଏଠାରେ ଯୋଡ଼; ମୁଁ ପଢ଼ିବି, ସଂଶୋଧନ କରିବି ଓ ପରୀକ୍ଷା କରିବି—ପରିବର୍ତ୍ତନରେ ଛୋଟ ଛୋଟ ପାଦଚିହ୍ନ ସହିତ ଓୱୋ',
           'କାମଟି ଛୋଟ ହେଲେ ବି ମୋତେ କୁହ; ସଫା କମିଟ୍ ଓ ସତର୍କ ପୁନର୍ଗଠନର ପ୍ରତିଶ୍ରୁତି ଦେଉଛି, ନ୍ୟୁ',
           'ତୁମର ତ୍ରୁଟି ସନ୍ଦେଶ ଏଠାରେ ଦିଅ! ମୁଁ ଦୋଷୀକୁ ଖୋଜିବି, ଠିକ୍ କରିବି ଓ ପଛରେ ଖୁସି ଟେଷ୍ଟ ସୁଇଟ୍ ଛାଡ଼ିଯିବି ଓୱୋ',
           'ରେପୋ ପଥ କିମ୍ବା ବଗ୍ ଦିଅ, ମୁଁ ତାହାର ଯତ୍ନ ନେବି ଉୱୁ। ଖରାପ କୋଡ୍‌କୁ ଗର୍ଜନ, ତୁମ ପ୍ରତି ଦୟାଳୁ~',
-          'ମୁଁ ପରୀକ୍ଷା ଚଳାଇପାରିବି, ଫାଇଲ୍ ସମ୍ପାଦନ କରିପାରିବି ଓ ଦେଖିବାକୁ ସହଜ PR ଖୋଲିପାରିବି। କେବଳ କୁହ, ବନ୍ଧୁ ଉୱୁ',
-        ],
-      },
+          'ମୁଁ ପରୀକ୍ଷା ଚଳାଇପାରିବି, ଫାଇଲ୍ ସମ୍ପାଦନ କରିପାରିବି ଓ ଦେଖିବାକୁ ସହଜ PR ଖୋଲିପାରିବି। କେବଳ କୁହ, ବନ୍ଧୁ ଉୱୁ'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3274,15 +3358,15 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
         'ତୁମ ମନରେ କ’ଣ ଅଛି?',
         'OpenAmer କ’ଣ ଦେଖୁ ବୋଲି ଚାହୁଁଛ?',
         'ଆମେ କେଉଁଠୁ ଆରମ୍ଭ କରିବା?',
-        'କ’ଣ ଧ୍ୟାନ ଦେବା ଦରକାର?',
+        'କ’ଣ ଧ୍ୟାନ ଦେବା ଦରକାର?'
       ],
       bodies: [
         'ଏକ ବଗ୍, ବ୍ରାଞ୍ଚ, ଯୋଜନା କିମ୍ବା କଚ୍ଚା ଧାରଣା ପଠାନ୍ତୁ। ମୁଁ ରେପୋକୁ ଯାଞ୍ଚ କରି ଏହାକୁ ପରବର୍ତ୍ତୀ ସ୍ପଷ୍ଟ ପଦକ୍ଷେପରେ ପରିଣତ କରିବି।',
         'କୋଡ୍, ପ୍ରଶ୍ନ କିମ୍ବା ଅଟକିଥିବା ଅଂଶ ଆଣନ୍ତୁ। ପରିବର୍ତ୍ତନ କରିବା ପୂର୍ବରୁ ମୁଁ ପରିସ୍ଥିତି ବୁଝିବି।',
         'କାର୍ଯ୍ୟ, ବିଫଳ ହେଉଥିବା ପଥ କିମ୍ବା ଅଧା ଗଠିତ ଯୋଜନା ପଠାନ୍ତୁ। ଏହାକୁ କାର୍ଯ୍ୟରେ ପରିଣତ କରିବାରେ ମୁଁ ସାହାଯ୍ୟ କରିବି।',
         'ସମସ୍ୟା, ଲକ୍ଷ୍ୟ କିମ୍ବା ଫାଇଲ୍ ଆଣନ୍ତୁ। ମୁଁ ପ୍ରଥମେ ଯାଞ୍ଚ କରି ପରବର୍ତ୍ତୀ ପଦକ୍ଷେପକୁ ସ୍ପଷ୍ଟ ରଖିବି।',
-        'ଆପଣଙ୍କ ପାଖରେ ଥିବା ସନ୍ଦର୍ଭ ପଠାନ୍ତୁ। ଏହାକୁ ଯୋଜନା କିମ୍ବା ସମାଧାନରେ ସଜାଡ଼ିବାରେ ମୁଁ ସାହାଯ୍ୟ କରିବି।',
-      ],
+        'ଆପଣଙ୍କ ପାଖରେ ଥିବା ସନ୍ଦର୍ଭ ପଠାନ୍ତୁ। ଏହାକୁ ଯୋଜନା କିମ୍ବା ସମାଧାନରେ ସଜାଡ଼ିବାରେ ମୁଁ ସାହାଯ୍ୟ କରିବି।'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3290,15 +3374,15 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
         '${label} OpenAmer କଣ ଦେଖିବା ଆବଶ୍ୟକ?',
         '${label} ମୋଡ୍ ପ୍ରସ୍ତୁତ ଅଛି।',
         '${label} OpenAmer କଣ ହାତକୁ ନେବ?',
-        'ଆମେ କେଉଁଠାରୁ ଆରମ୍ଭ କରିବା?',
+        'ଆମେ କେଉଁଠାରୁ ଆରମ୍ଭ କରିବା?'
       ],
       bodies: [
         'କାର୍ଯ୍ୟ, ଫାଇଲ୍ କିମ୍ବା ଅସ୍ପଷ୍ଟ ଧାରଣା ପଠାନ୍ତୁ। ମୁଁ ଆପଣଙ୍କ ନିର୍ଦ୍ଧାରିତ ସ୍ୱର ବ୍ୟବହାର କରି କାମକୁ ଏହି ରେପୋରେ ଆଧାରିତ ରଖିବି।',
         'ସନ୍ଦର୍ଭ କିମ୍ବା ଅଟକିଥିବା ଅଂଶ ଆଣନ୍ତୁ। ମୁଁ ଆପଣଙ୍କ ନିର୍ଦ୍ଧାରିତ ବ୍ୟକ୍ତିତ୍ୱ ସହ ଖାପ ଖାଇବି।',
         'ସମସ୍ୟା, ଫାଇଲ୍ କିମ୍ବା ଧାରଣା ପଠାନ୍ତୁ। ଆପଣ ନିର୍ଦ୍ଧାରିତ ବ୍ୟକ୍ତିତ୍ୱ ଅନୁସରଣ କରିବି।',
         'କାର୍ଯ୍ୟଟି ଏଠାରେ ଛାଡ଼ନ୍ତୁ। ମୁଁ କାମକୁ ରେପୋ ଭିତ୍ତିକ ରଖିବି।',
-        'ପ୍ରସଙ୍ଗ ଦିଅନ୍ତୁ, ମୁଁ ${label} ମୋଡ୍‌ରେ ଉତ୍ତର ଦେବି।',
-      ],
-    },
-  },
+        'ପ୍ରସଙ୍ଗ ଦିଅନ୍ତୁ, ମୁଁ ${label} ମୋଡ୍‌ରେ ଉତ୍ତର ଦେବି।'
+      ]
+    }
+  }
 })
