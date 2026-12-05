@@ -14,17 +14,16 @@ export const ae = defineLocale({
         disk: '𐬧𐬁𐬣𐬃 𐬉𐬁𐬰𐬗𐬥',
         runtime: '𐬭𐬲𐬧𐬁𐬣𐬃'
       },
-      title: 'Dēskitop pluγinēž',
-      blurb:
-        'UI ēxtēnsiōnēž hā tā aplikaciē kē ārxēžand — hā build-ā hā bundle-ā, hā desktop-pluγinēž kārēž kē ārxēžand (aṅc hā ke OpenAmer kērēž). Anā vāravā-ā plugin-ē žiivē žiivē ārxēžand hā restart-ēž tāvān.',
+      title: '⸱⸱⸱ ⸱⸱⸱',
+      blurb: '⸱⸱⸱ ⸱⸱⸱ ⸱⸱⸱ ⸱⸱⸱ ⸱⸱⸱ OpenAmer ⸱⸱⸱ ⸱⸱⸱ ⸱⸱⸱ ⸱⸱⸱',
       count: n => `${n} nidātā`,
-      openFolder: 'Pluγinēž kārēž āžēn',
+      openFolder: '⸱⸱⸱ ⸱⸱⸱',
       rescan: 'Puna fravāḱara',
       reveal: 'Dīdāra auuaṱ̰ nibišta fravāḱare',
-      enable: 'Kārxān',
+      enable: '⸱⸱⸱',
       disable: 'Apakṛta',
       failed: 'vāǰa',
-      manage: 'Agent pluγinēž vāravā'
+      manage: '⸱⸱⸱ ⸱⸱⸱ ⸱⸱⸱'
     },
     notifications: {
       title: '𐬢𐬰𐬢𐬸𐬧𐬭𐬵𐬃',
@@ -61,10 +60,10 @@ export const ae = defineLocale({
       test: 'Frayašta vīčaya xvaētu.',
       testTitle: 'OpenAmer',
       testBody: 'Āzātiš kārǝnti.',
-      testSent: 'Tēst ērēžand. Ēkē čērāžē, OS xabarhā vēzišnā vāravā hā Focus/Do Not Disturb vāravā.',
+      testSent: '⸱⸱⸱ ⸱⸱⸱ ⸱⸱⸱ ⸱⸱⸱ ⸱⸱⸱ ⸱⸱⸱ ⸱⸱⸱',
       testUnsupported: 'Im yāntra nā dārayati hvaṇta āzātiš.',
       completionSoundTitle: 'Apa.gaēta sraota',
-      completionSoundDesc: 'Agent kārēž tāmañg hā kārēž tāmañg. Preset ēkē ērēž hā tāyā vēžēn.',
+      completionSoundDesc: '⸱⸱⸱ ⸱⸱⸱ ⸱⸱⸱ ⸱⸱⸱ ⸱⸱⸱',
       completionSoundPreview: 'Paiti.vīša'
     },
     sections: {
@@ -190,7 +189,7 @@ export const ae = defineLocale({
       tapCheck: "Tapa 'Nū vīcaya' nauuā vīcayōi.",
       justNowSuffix: '· nū',
       automaticUpdates: 'Xwacta nauuā',
-      automaticUpdatesDesc: 'OpenAmer pas-ē vāžanē vāravā hā background-ē hā tōžēžē vāravā kē hā ārxēžand.',
+      automaticUpdatesDesc: 'OpenAmer ⸱⸱⸱ ⸱⸱⸱ ⸱⸱⸱ ⸱⸱⸱',
       never: 'nōit ciθa',
       justNow: 'nū',
       version: value => `Dāmi ${value}`,
@@ -199,7 +198,7 @@ export const ae = defineLocale({
       branchCommit: (branch, commit) => `𐬀𐬀𐬀 ${branch} · 𐬀𐬀𐬀 ${commit}`,
       minAgo: count => `${count} minūt parā`,
       hoursAgo: count => `${count} zruuānō para`,
-      daysAgo: count => `${count} rōzēž ača`
+      daysAgo: count => `${count} ⸱⸱⸱ ⸱⸱⸱`
     },
     config: {
       none: 'naēciš',
@@ -291,12 +290,12 @@ export const ae = defineLocale({
       probing: '𐬀𐬀𐬀 𐬀𐬀𐬀…',
       probeError: '𐬀𐬀𐬀 𐬀𐬀𐬀. 𐬀𐬀𐬀 𐬀𐬀𐬀 — 𐬀𐬀𐬀 𐬀𐬀𐬀.',
       signedIn: '𐬀𐬀𐬀',
-      signIn: 'Vuzēn',
+      signIn: '⸱⸱⸱',
       enterUrlFirst: 'Paoiriia dūra URL nišā.',
-      restartingTitle: 'Dēstān gateway pāband du-āvēzēd',
+      restartingTitle: 'Darzāḵi hamaēzāḵ nō zīwēsāḵ',
       savedTitle: 'Gateway dāta nidāta',
-      restartingMessage: 'OpenAmer Desktop bē dēstānē hāft settings istāda kē pāband du-kāzēd — shell bāz mēdē.',
-      savedMessage: 'Āēn tā na-āvēzēd hāft.',
+      restartingMessage: 'OpenAmer Desktop hamaēzāḵ kēḵ niβēsāḵi setting hama — shell na pāk kēḵ.',
+      savedMessage: 'Niβēsāḵ tā nēxti zīwēsāḵ.',
       reachableTitle: 'Aθa remote gateway vaŋhāiti',
       signedOutTitle: 'Uzgūta',
       signedOutMessage: 'Dūra gateway session frāǰa.',
@@ -308,7 +307,7 @@ export const ae = defineLocale({
       saveFailed: 'Gateway dāta nōit nidāta',
       sshTitle: 'SSH rāδa band',
       sshDesc:
-        "OpenAmer ba' mānōdē host SSH īrānag vōždēd u tō īrānag app īrānag tunnel kērēd — na-či tā vōždēdan na-či tō vōždēdan. Host kē key-based SSH rāzēd hāftē zāyēr ast.",
+        'OpenAmer dūrēzā hosti SSH hama rāēḵ kēḵ u tunelēḵ tā īmā app — na kēḵ rēḵ, na kō awaēḵ. SSH kīli hamaēzāḵ laḵlāḵ hosti laḵlāḵāḵi.',
       sshTrustHint: 'Paoiriia host key trusted vā pinned; pasāca changes fail closed.',
       sshHostDesc: 'user@host, vā Host alias ~/.ssh/config.',
       sshHostPick: 'Host nišā…',
@@ -366,9 +365,8 @@ export const ae = defineLocale({
       cloudOrgRole: role => `Rol: ${role}`,
       cloudConnectedTo: name => `𐬀𐬀𐬀 ${name}.`,
       cloudStatusLabel: status => `Stāna: ${status}`,
-      signInWith: provider => `Be ${provider} vōždēd`,
-      authNeedsOauth: provider =>
-        `Āēn gateway OAuth istāda mēkuyā. Be ${provider} vōždēd kē šā dēsktop app ērānag vōždēd.`,
+      signInWith: provider => `Be ${provider} hama wudmān`,
+      authNeedsOauth: provider => `Āē darzāḵ OAuth istuma. Be ${provider} hama wudmān tā īmā desktop app daēšāḵ kēḵ.`,
       existingToken: value => `Aθa token ${value}`,
       connectedTo: (baseUrl, version) => `${baseUrl}${version ? ` · OpenAmer ${version}` : ''} ilə bağlıdır`,
       sshHostTitle: 'Nmāna-paitiš',
@@ -430,7 +428,7 @@ export const ae = defineLocale({
       unsavedConnect: '𐬀𐬀𐬌𐬀𐬌 — save mcp.json',
       noOutput: 'Nōit asti uzdāta.',
       savedMessage: name => `${name} MCP reload-ai pāyāndā.`,
-      testOk: count => `Vōždēd — ${count} tool${count === 1 ? '' : 's'} dēstān ast`,
+      testOk: count => `Hamaēz — ${count} kār${count === 1 ? '' : 's'} āyōḵa`,
       enableServer: name => `𐬀𐬀𐬌𐬀𐬌 ${name}`,
       disableServer: name => `𐬀𐬀𐬌𐬀𐬌 ${name}`,
       serverEnabled: name => `${name} 𐬀𐬌𐬀𐬌𐬀𐬌 — 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌`,
@@ -495,15 +493,15 @@ export const ae = defineLocale({
           hint: 'hąmąmāna nāmąn'
         },
         curator: {
-          label: 'Nigar-bān',
+          label: 'Paḵanḵ',
           hint: 'hunara-brūk dīd'
         }
       }
     },
     providers: {
-      connectAccount: 'Yēk account vōždēd',
+      connectAccount: 'Hamaēz ka kār',
       haveApiKey: 'API kīl dārąm?',
-      intro: 'Be subscription vōždēd — na-či API key kōpēdan. OpenAmer browser sign-in tō rā kērēd, hāmiš hā app.',
+      intro: 'Be subscription hama wudmān — API kīlā na kopyēḵ. OpenAmer browseri wudmān tā kō kēḵ, hama īmā appi.',
       connected: '𐬀𐬀𐬌𐬀𐬌',
       collapse: 'hąm-graβa',
       connectAnother: 'aniia dātar hąm-χšā',
@@ -591,7 +589,7 @@ export const ae = defineLocale({
       webUseForExtract: 'uzbara rāi bara',
       webUsedForSearch: 'paiθiia pasō',
       webUsedForExtract: 'uzbara pasō',
-      loadingModels: 'Loading model catalog...',
+      loadingModels: 'Baraēti mōdēl katalōg...',
       modelSectionTitle: 'Mān',
       modelInUse: 'brūta',
       modelDefault: 'paoiriia',
@@ -654,7 +652,7 @@ export const ae = defineLocale({
       about: 'Barǝ',
       billing: 'Hesablama',
       notifications: '𐬯𐬭𐬁𐬎𐬀𐬥𐬀',
-      plugins: 'Pluγinēž'
+      plugins: '⸱⸱⸱'
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS
@@ -712,9 +710,9 @@ export const ae = defineLocale({
       verdictSafe: 'Ašāta',
       verdictCaution: 'Pāiti',
       verdictDangerous: 'Drūjō',
-      policyAllow: 'Install allowed',
+      policyAllow: 'Nīšādaya xšnūtō',
       policyAsk: 'Pēš niθāta dīd',
-      policyBlock: 'Install blocked by policy',
+      policyBlock: 'Nīšādaya nīdāta rāyō',
       noFindings: 'Nōit pāta dīd.',
       updateStarted: 'Nūtāta niθāta hūnara...',
       actionFailed: 'Hūnara kār nōit aš',
@@ -742,10 +740,10 @@ export const ae = defineLocale({
       scan: 'Wēža',
       scanning: 'Wēžān...',
       resultCount: (count, ms) => `${count} frā${count === 1 ? '' : 's'}${ms !== null ? ` in ${ms}ms` : ''}`,
-      timedOut: sources => `𐬀𐬀𐬌𐬀𐬌𐬀: ${sources}`,
+      timedOut: sources => `Apaētō: ${sources}`,
       findings: count => `${count} tapma${count === 1 ? '' : 's'}`,
-      installStarted: name => `𐬀𐬀𐬌𐬀𐬌𐬀 ${name}...`,
-      uninstallStarted: name => `𐬀𐬀𐬌𐬀𐬌𐬀 ${name}...`
+      installStarted: name => `Nīšādayeiti ${name}...`,
+      uninstallStarted: name => `Apa-nīšādayeiti ${name}...`
     },
     skillArchivedTitle: 'Zānā sārd šud',
     skillArchivedMessage: 'Sārd šudēk ast `openamer curator restore`.',
@@ -756,9 +754,9 @@ export const ae = defineLocale({
     appliesToNewSessions: name => `${name} naye session-an-ao apply-ae.`,
     failedToUpdate: name => `Nao-updaiti ${name}`,
     sortAlpha: '𐬀–𐬰',
-    bulkUpdated: count => `𐬀𐬀𐬌𐬀𐬌𐬀 ${count} ${count === 1 ? '𐬀𐬀𐬌𐬀𐬌𐬀' : '𐬀𐬀𐬌𐬀𐬌𐬀𐬀'} 𐬀𐬀𐬌𐬀𐬌𐬀.`,
+    bulkUpdated: count => `Nawaiiō ${count} ${count === 1 ? 'item' : 'items'} nāvīm sesiōn.`,
     usageCount: count => `yaoždō ${count}×`,
-    emptyNoneFound: noun => `𐬀𐬀𐬌𐬀𐬌𐬀 ${noun} 𐬀𐬀𐬌𐬀𐬌𐬀`,
+    emptyNoneFound: noun => `Nōit ${noun} vīdō`,
     emptyNothingMatches: query => `Kōičit nai hamāišt “${query}”.`,
     emptyNoneAvailable: noun => `Nāi ${noun} fravaxš yāva nū.`,
     tabPlugins: 'Vaxš-na-paiti',
@@ -793,10 +791,10 @@ export const ae = defineLocale({
     filterUsed: 'Upāpta',
     filterLearned: 'Vidva',
     viewGraph: 'Nipišt',
-    loadFailed: 'Could not load memory graph',
-    loading: 'Loading…',
+    loadFailed: 'Na-šud āx̌āy kārxēr yēžd',
+    loading: 'Bānāy…',
     emptyTitle: 'Nōit vidva',
-    emptyDesc: 'As OpenAmer builds skills and memories for your work, they appear here.',
+    emptyDesc: 'Čaxā OpenAmer hazār u yēždān parast kār tō kārīn, tāi draišt aṅā.',
     share: 'Dāitī nipišt',
     shareHint: 'Kōd dāitī vā niθāta ābar; tāxšta bavaiti, nōit cisti.',
     shareTitle: 'Ābar / Fradāitī nipišt',
@@ -806,10 +804,10 @@ export const ae = defineLocale({
     importMap: 'Ābar nipišt',
     importBtn: 'Ābar',
     importEmpty: 'Map kōd nišādaya tąm bara.',
-    importedBadge: 'imported map',
+    importedBadge: 'importēd kārxēr',
     resetToMine: 'apā mana map',
     subtitle: (nodes, clusters) => `${nodes} habilidades en ${clusters} categorías`,
-    importSuccess: nodes => `𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 ${nodes} ${nodes === 1 ? '𐬀𐬀𐬌𐬀𐬌𐬀' : '𐬀𐬀𐬌𐬀𐬌𐬀𐬀'}.`
+    importSuccess: nodes => `Loaded a map with ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`
   },
   agents: {
     close: 'agents nidā',
@@ -824,7 +822,7 @@ export const ae = defineLocale({
     files: 'files',
     ageNow: 'nū',
     moreFiles: count => `+${count} para dāityā`,
-    delegation: index => `𐬀𐬀𐬌𐬀𐬌𐬀 ${index}`,
+    delegation: index => `Delegation ${index}`,
     workers: count => `${count} trabajadores`,
     workersActive: count => `${count} activos`,
     agentsCount: count => `${count} ${count === 1 ? 'agent' : 'agents'}`,
@@ -845,7 +843,7 @@ export const ae = defineLocale({
     close: 'command center nidā',
     paletteTitle: 'command palette',
     back: 'apā',
-    searchPlaceholder: 'Search sessions, views, and actions',
+    searchPlaceholder: 'Draēsā, draišt u kārān vērēz',
     goTo: 'aya paiti',
     goToSession: 'aya paiti session',
     branches: 'šāxå',
@@ -860,7 +858,7 @@ export const ae = defineLocale({
       placeholder: 'Hus pasavō…',
       loading: 'petdex dītī barā…',
       error: 'petdex dītī nōit ašta.',
-      staleBackend: 'Restart OpenAmer to use pets — the backend predates this feature.',
+      staleBackend: 'OpenAmer didmar-āx̌āy žīwēnā pets xōžāy — backend na-šud īšān aṅā.',
       empty: 'Nāi hamāišt pasavō.',
       turnOff: 'nī vāra',
       turnOn: 'upa vāra',
@@ -868,13 +866,13 @@ export const ae = defineLocale({
       generatedTag: 'zāta',
       adoptFailed: 'Nao-šakti hao pasu upayāi.',
       toggleFailed: 'Nao-šakti pasu vāxš.',
-      noneAvailable: 'No pets available — pick one below to install.'
+      noneAvailable: 'Pets na-drayšt — aṅā yēži vērēz žīwēnā.'
     },
     generatePet: {
       title: 'Pasu frabara',
       placeholder: 'Pasu frabarōi frasāxa…',
-      promptHint: 'Type a description, then press Enter to draft four looks.',
-      readyHint: '𐬀𐬢𐬌𐬭 𐬀𐬌𐬵𐬌𐬌𐬌 𐬯𐬙𐬀𐬮𐬀𐬌 𐬰𐬌𐬰𐬌𐬌𐬌 𐬰𐬀𐬌𐬰𐬀 𐬰𐬌𐬰𐬌𐬌𐬌 𐬀𐬵𐬌𐬌𐬌.',
+      promptHint: 'Wāžm vāk, pasēž Enter tāi čār draišt banāy.',
+      readyHint: 'Dēp āpēn kēž cand dēž āyōnd ērāyōn.',
       generate: 'Frabara',
       generating: 'Janayaiti…',
       retry: 'Paiti frabara',
@@ -887,14 +885,14 @@ export const ae = defineLocale({
       hatchSaving: 'Hamāišt atra…',
       namePlaceholder: 'Pasu θwā nāma',
       staleBackend: 'OpenAmer paiti.nava pasu frabarāi.',
-      backgroundHint: '𐬌𐬙 𐬀𐬌𐬌𐬌𐬌 — OpenAmer 𐬀𐬌𐬵𐬌𐬌𐬌 𐬯𐬀𐬌𐬌𐬌 𐬌𐬙 𐬀𐬌𐬌𐬌.',
+      backgroundHint: 'Tōž tēž wēžand — OpenAmer hērēz tō dēž kēž wēžāyōn.',
       slowProviderHint: 'Aēm čand minuta bara.',
       remix: 'Paiti.čina',
       remixConfirmTitle: 'Puna misra hao daršān?',
-      remixConfirmBody: '𐬌𐬙 𐬀𐬌𐬌𐬌 𐬰𐬌𐬰𐬌𐬌𐬌 𐬀𐬌𐬌𐬌 𐬀𐬌𐬌𐬌 𐬀𐬵𐬌𐬌𐬌. 𐬌𐬙 𐬀𐬌𐬌𐬌 𐬀𐬌𐬌𐬌 𐬀𐬵𐬌𐬌𐬌.',
-      genericError: '𐬀𐬌𐬌𐬌 𐬰𐬌𐬰𐬌𐬌𐬌 — 𐬀𐬌𐬌𐬌 𐬰𐬌𐬰𐬌𐬌𐬌 𐬀𐬌𐬌𐬌.',
+      remixConfirmBody: 'Nēm srūta cand dēž āyōnd ērāyōn, hērēž nēm ērāyōn kēž bun. Ērēž cand dēpēyōn mērūmēž.',
+      genericError: 'Srūtāyōn nēk — hāl dēpēyōn yaēž ērāyōn.',
       referenceImageTooLarge: 'Daršān citra mazantō. Hao 16 MB apa yaoždāi.',
-      referenceImageInvalid: '𐬌𐬙 𐬀𐬌𐬌𐬌 𐬀𐬌𐬌𐬌 𐬰𐬌𐬰𐬌𐬌𐬌. 𐬀𐬌𐬌𐬌 PNG, JPG, WebP, 𐬀𐬌𐬌 GIF.',
+      referenceImageInvalid: 'Nēm zīndāyōn tēž nē dēž. Hāl PNG, JPG, WebP yaēž GIF.',
       adopt: 'Upayāi',
       startOver: 'Hacā būnāt hakat',
       hatchRow: (_state, done, total) => `Xšnāsti frame ${done} hacā ${total}…`
@@ -918,13 +916,13 @@ export const ae = defineLocale({
       maintenance: 'Parivāra',
       sessions: 'Sesiōnā',
       system: 'Dāta',
-      usage: '𐬀𐬌𐬌𐬌𐬌'
+      usage: 'Kārš'
     },
     sectionDescriptions: {
       maintenance: 'Vīdātiš, nipātīš, paitipātar, uta hazah dāta',
       sessions: 'Paiti.iiā uta dāštā sēšanā',
-      system: '𐬰𐬌𐬰𐬌𐬌𐬌, 𐬀𐬌𐬌𐬌 𐬀𐬌𐬌𐬌 𐬀𐬵𐬌𐬌𐬌',
-      usage: '𐬀𐬌𐬌𐬌, 𐬀𐬌𐬌𐬌 𐬀𐬌𐬌𐬌 𐬀𐬌𐬌𐬌𐬌'
+      system: 'Wēžāyōn, wēžēn, yaēž framōš kērāyōn',
+      usage: 'Token, mērūm, yaēž kārš kērāyōn zamānē'
     },
     nav: {
       newChat: {
@@ -1010,7 +1008,7 @@ export const ae = defineLocale({
       backup: 'Dā pāta',
       backupDesc: 'zip-config, mēmoira, dāman, airya-session',
       debugShare: 'Vīdaēta baxša',
-      debugShareDesc: '𐬀𐬌𐬌𐬌 𐬀𐬌𐬌𐬌𐬌 + 𐬀𐬌𐬌𐬌, 𐬀𐬌𐬌𐬌 𐬀𐬌𐬌𐬌 𐬀𐬌𐬌𐬌 (𐬀𐬌𐬌𐬌 𐬀𐬌 6h)',
+      debugShareDesc: 'Framōš āpēn āyōnd wēžēn + wēžēn, dēž āyōnd lēžēn (6 hēmēšē pōnē žērēyōn)',
       debugShareRunning: 'Frāvāza vīdaēta paθi...',
       debugShareLinks: 'Baxša band',
       debugShareFailed: 'Vīdaēta baxša nōit',
@@ -1045,7 +1043,7 @@ export const ae = defineLocale({
       actionStarted: name => `${name} āzā-paiti — log-vīra...`,
       actionFailed: name => `${name} āzā-paiti na-ast`
     },
-    startInBranch: branch => `𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 ${branch}`,
+    startInBranch: branch => `New conversation in ${branch}`,
     openamerActiveSessions: (version, count) => `OpenAmer ${version} · 𐬀𐬀𐬀 𐬀𐬀𐬀 ${count}`,
     days: count => `${count}𐬀`,
     actualCost: cost => `𐬀𐬀𐬀 ${cost}`,
@@ -1062,8 +1060,8 @@ export const ae = defineLocale({
       disabled: 'Apa.dāta',
       fatal: 'Aēnah',
       gateway_stopped: 'Vaca-duvara stā-ast',
-      not_configured: '𐬀𐬌𐬌𐬌 𐬀𐬌𐬌𐬌',
-      pending_restart: '𐬀𐬌𐬌𐬌 𐬀𐬌𐬌𐬌',
+      not_configured: 'Pāyōn kērāyōn bāyōn',
+      pending_restart: 'Tāžēn kērāyōn bāyōn',
       retrying: 'Paiti.xšnūta',
       startup_failed: 'Fra.būt nōit'
     },
@@ -1071,11 +1069,11 @@ export const ae = defineLocale({
     hintPendingRestart: 'Duvara-āzā-paiti status-bar-ra krtu.',
     hintGatewayStopped: 'Duvara-āzā-paiti status-bar-ra krtu.',
     credentialsSet: 'Vīδa dāta',
-    needsSetup: '𐬀𐬌𐬌𐬌 𐬀𐬌𐬌𐬌',
+    needsSetup: 'Pāyōn kērāyōn bāyōn',
     gatewayStopped: 'Vaca-duvara stā-ast',
     getCredentials: 'Tē vīδa bara',
-    openSetupGuide: 'Vīrāya paiti-činąm rāδąm',
-    required: 'Required',
+    openSetupGuide: 'Vīāpaya dātiš paitiāxšta',
+    required: 'Būxta',
     recommended: 'Vohu.xratu',
     noTokenNeeded: 'Vaca-manthra token-na-ast. Setup-guide-ra vīra, pāshat-ra enable-krtu.',
     enabled: 'Vīδa',
@@ -1092,7 +1090,7 @@ export const ae = defineLocale({
       TELEGRAM_BOT_TOKEN: {
         label: 'Bōt tōkan',
         help: '𐬓𐬀𐬌𐬙𐬌𐬭 𐬨𐬀𐬭𐬀 @BotFather, 𐬀𐬙𐬀 𐬯𐬀𐬌𐬯𐬙 𐬀𐬯𐬀 𐬙𐬀𐬭𐬀𐬌𐬯 𐬀𐬙𐬀 𐬨𐬀𐬭𐬀.',
-        placeholder: 'Paste Telegram bot token'
+        placeholder: 'Nipāraya Tēlēgrām bot token'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: '𐬌𐬙𐬀 𐬙𐬌𐬫𐬀𐬙𐬀 𐬙𐬌𐬫𐬀𐬙𐬀 𐬙𐬀 Telegram',
@@ -1108,7 +1106,7 @@ export const ae = defineLocale({
       },
       DISCORD_ALLOWED_USERS: {
         label: '𐬌𐬙𐬀 𐬙𐬌𐬫𐬀𐬙𐬀 𐬙𐬌𐬫𐬀𐬙𐬀 𐬙𐬀 Discord',
-        help: 'Fravāta. Kōma-aiwis Discord martya ID.'
+        help: 'Recommended. Comma-separated Discord user IDs.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Paitivāxš dāta',
@@ -1170,7 +1168,7 @@ export const ae = defineLocale({
       },
       MATRIX_HOMESERVER: {
         placeholder: 'https://matrix.org',
-        label: 'Homeserver URL'
+        label: 'Nmana dāitiš URL'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'Matrix user ID frāxšnūta',
@@ -1182,19 +1180,19 @@ export const ae = defineLocale({
         label: 'Signal bridge URL'
       },
       SIGNAL_ACCOUNT: {
-        help: 'numar-i signal-cli bridge-i tway.',
-        label: 'phone-numar'
+        help: 'The number registered with your signal-cli bridge.',
+        label: 'Tēlefōn nambar'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Signal nara pa-ā̌.',
         help: 'Fra-ā̌. Signal IDs comma-pa.'
       },
       WHATSAPP_ENABLED: {
-        label: 'WhatsApp bridge-ra paiti-vairya',
+        label: 'Enable WhatsApp bridge',
         help: 'Varta haxa set. Ni-gar aēta.'
       },
       WHATSAPP_MODE: {
-        label: 'bridge-i vaira'
+        label: 'Bridge mode'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'WhatsApp nara pa-ā̌.',
@@ -1207,7 +1205,7 @@ export const ae = defineLocale({
         label: 'paiti.dāta dāta'
       },
       MATRIX_USER_ID: {
-        label: 'Bot martya ID',
+        label: 'Bot nāmanō ID',
         placeholder: '@openamer:example.org'
       }
     },
@@ -1243,9 +1241,9 @@ export const ae = defineLocale({
     deleted: 'Vēbhuk nāštō',
     deleteTitle: 'Vēbhuk nāšaya',
     deleteDescPrefix: 'Aēta yawaētā nāšayāt',
-    deleteDescSuffix: '. in-ra paiti-kardana n-ast.',
+    deleteDescSuffix: '. This cannot be undone.',
     newSubscription: 'Nava patipursā',
-    restarting: 'gateway paiti-astana...',
+    restarting: 'Darvāza paiti-bavaiti...',
     restartNeeded: 'Webhooks 𐬀𐬀𐬀𐬀𐬀, 𐬀𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀𐬀.',
     restartGateway: '𐬀𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀𐬀',
     restartingGateway: 'Paiti-stārayāt...',
@@ -1284,8 +1282,8 @@ export const ae = defineLocale({
     },
     subscriptions: (count: number) => `Paiti-āxštāh (${count})`,
     enabled: (name: string) => `Aktiv: "${name}"`,
-    disabled: (name: string) => `paiti-vairya: "${name}"`,
-    deleteFailed: (name: string) => `delete-i "${name}" n-ast`,
+    disabled: (name: string) => `Disabled: "${name}"`,
+    deleteFailed: (name: string) => `Nōit nijānāta "${name}"`,
     toggleFailed: (name: string) => `Paitī-vaēθa nō ašāta: "${name}"`,
     restartFailed: (detail: string) => `𐬀𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀𐬀${detail}`,
     createFailed: (detail: string) => `𐬀𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀𐬀: ${detail}`
@@ -1320,7 +1318,7 @@ export const ae = defineLocale({
     soulOptional: 'Kāma',
     soulPlaceholderCloned: 'Paiti-δāta',
     soulPlaceholderEmpty: 'Tūša',
-    unsavedChanges: 'Unsaved changes',
+    unsavedChanges: 'Nechalāšā vīrāk',
     loadingSoul: 'SOUL.md ābar...',
     emptySoul: 'Tūša SOUL.md — persona nipištą pāδa...',
     saving: 'Niδāt...',
@@ -1330,7 +1328,7 @@ export const ae = defineLocale({
     deleteDescMid: 'uta ahmāi frāǰa',
     deleteDescSuffix: ' aṣ̌a. Imam nōit šakya ava.dārayitum.',
     deleting: 'Viš.dārayant...',
-    createDesc: 'Profiles are independent OpenAmer environments: separate config, skills, and SOUL.md.',
+    createDesc: 'Pārōkhyāno nērēzēna OpenAmer sraonō: nērēzēna vīrākhyāno, kšahrāno, kē SOUL.md.',
     nameLabel: 'Nāma',
     cloneFrom: 'Clone hača',
     cloneFromNone: 'Nōit (tūšna)',
@@ -1350,10 +1348,10 @@ export const ae = defineLocale({
     deleted: 'Fravaxšaya viš.dārita',
     setupCopied: 'Setup command paitikopīta',
     soulSaved: 'SOUL.md astaŋhō',
-    failedLoad: 'Failed to load profiles',
+    failedLoad: 'Pārōkhyāno frākhyā barēzad',
     failedDelete: 'Profil nijam nōit bavait',
     failedCopy: 'Handāta framān kopī nōit bavait',
-    failedLoadSoul: 'Failed to load SOUL.md',
+    failedLoadSoul: 'SOUL.md frākhyā barēzad',
     failedSaveSoul: 'SOUL.md. nōit astaŋhō',
     failedCreate: 'Pōrōθąm. nōit dāta',
     failedRename: 'Pōrōθąm nāma. nōit dāta',
@@ -1364,15 +1362,15 @@ export const ae = defineLocale({
     setColor: color => `𐬔𐬆𐬋 𐬎𐬇𐬗𐬇𐬖 ${color}`,
     skills: count => `${count} ${count === 1 ? 'skill' : 'skills'}`,
     env: '𐬆𐬙𐬊',
-    soulPlaceholder: mode => `𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀.
-𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 ${mode} 𐬀𐬀𐬌𐬀𐬌𐬀.`,
-    invalidName: hint => `𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀. ${hint}`
+    soulPlaceholder: mode => `The system prompt / persona for this profile.
+Leave blank to keep the ${mode} default.`,
+    invalidName: hint => `Invalid name. ${hint}`
   },
   cron: {
     close: 'Cron. nijam',
     title: 'Fradam kāryą',
     search: 'Cron kāryą. frasā',
-    loading: 'Loading cron jobs...',
+    loading: 'Cron jobāno lāžad...',
     states: {
       enabled: 'astavant',
       scheduled: 'framāyō',
@@ -1402,8 +1400,8 @@ export const ae = defineLocale({
       daily: 'Hama aiiar 9:00 AM',
       weekdays: 'Monday tā Friday 9:00 AM',
       weekly: 'Hama Monday 9:00 AM',
-      monthly: 'Māh-gān rūz-e aštāda be 9:00 AM',
-      hourly: "Sā'at-gān sar",
+      monthly: 'Royin yēza māhēsp mānyēsp 9:00 AM',
+      hourly: 'Sāyēsp sāyē',
       'every-15-minutes': 'Hama 15 minūt',
       custom: 'Cron nivišt vā zīvan hizvā'
     },
@@ -1630,7 +1628,7 @@ export const ae = defineLocale({
       needsInput: 'tava dāta',
       waitingForAnswer: 'paitī tava pasāxva',
       finishedUnread: 'hamāta — anō.xvāta',
-      backgroundRunning: 'Kār-e zēnārxāwand dar kār ast',
+      backgroundRunning: 'Pālman kār dravit ēstēd',
       renamed: 'paiti.nāmata',
       renameFailed: 'nāma paiti nōi',
       renameTitle: 'hanjamana nāma paiti',
@@ -1770,17 +1768,17 @@ export const ae = defineLocale({
       implementationPlan: {
         label: 'Framāna frašna',
         description: 'Frašna paitiš',
-        text: 'Lūžan yek barnā-ye kūtāh-e pižāndākārī banāvēd, pīš az dādan-e kōd.'
+        text: 'Zax̌ānēm kōd ōrēn p̄ēr kōža kāri kēnēm p̄ērēk kērēm.'
       },
       explainThis: {
         label: 'Paiti-āxš aētąm',
         description: 'Fravaxš čithą yąm fravaxš yąsča band key files',
-        text: 'Lūžan bēžānēd čē ī kār mīkōnad u mā be kōdā-ye kīsī īšā dēhēd.'
+        text: 'Zax̌ānēm frāzi kērēm ča ēstēd ōrēnēm, mā mānyēna kārēnēm rēvēnēm.'
       }
     },
     wakingProfile: profile => `Upa.būti ${profile}…`,
     newSessionPlaceholders: [
-      'Čī mā dāraym?',
+      'Ča mā kānēm?',
       'OpenAmer kāram dā.',
       'Čē tē manəŋhi?',
       'Vāča yat tē kāma.',
@@ -1806,7 +1804,7 @@ export const ae = defineLocale({
     url: 'URL…'
   },
   statusStack: {
-    agents: 'Kārān',
+    agents: 'Kārīyē',
     running: 'Fravaxš',
     stop: 'Ni-štā',
     dismiss: 'Nīθa',
@@ -1847,16 +1845,16 @@ export const ae = defineLocale({
         'Nūna vīra-čāyāni paitī-vīra, conventional-commit vāca-vīra, branch-ra push-vīra, pull request-ra vīra.',
       newBranch: 'Nava branch',
       worktrees: '𐬀𐬀𐬌𐬀𐬌𐬀𐬌𐬀𐬌',
-      changed: count => `${count} ajīniia`,
+      changed: count => `${count} 𐬀𐬀𐬀𐬀𐬀`,
       ahead: count => `${count} Frā`,
       behind: count => `${count} paitī`,
       commitPlaceholder: 'vacah (⌘↵ frā-stąm)',
-      branchOffFrom: base => `𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 ${base}`,
+      branchOffFrom: base => `𐬀𐬀𐬀𐬀𐬀 ${base}`,
       switchTo: branch => `${branch} paitī-vīra`,
       switchFailed: branch => `${branch} paitī-vīra nē-šakā`
     },
     background: count => `${count} Aiwi.stā̊`,
-    subagents: count => `${count} Subagent${count === 1 ? '' : 's'}`,
+    subagents: count => `${count} 𐬀𐬀𐬀𐬀𐬀${count === 1 ? '' : 's'}`,
     todos: (done, total) => `Yazuš ${done}/${total}`,
     exit: code => `Nišā̊ ${code}`
   },
@@ -1881,8 +1879,8 @@ export const ae = defineLocale({
     notAvailableTitle: 'Nauuōdāta nōit asti',
     unsupportedMessage: 'Aēta nāman OpenAmer nōit nauuōdāta hva haca aŋha app.',
     connectionRetry: 'Connection-ra paitī-vīra, paitī-vīra.',
-    latestBody: 'Tu nēwēst vērziya rēžā.',
-    latestBodyBackend: 'Pāčiya nēwēst vērziya rēžā.',
+    latestBody: '𐬀𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀𐬀',
+    latestBodyBackend: '𐬀𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀𐬀',
     allSetTitle: 'Tū hama dāta',
     availableTitle: 'Nauuōdāta asti',
     availableBody: 'Nauua nāman OpenAmer hāxšta ni-vāzaya.',
@@ -1913,11 +1911,10 @@ export const ae = defineLocale({
       restarting: 'backend 𐬀𐬥𐬀𐬞𐬀𐬭𐬁𐬌𐬙𐬌 𐬥𐬏𐬙𐬌…',
       notAvailable: '𐬥𐬏𐬙𐬌 𐬥𐬀 𐬀𐬥𐬙𐬀𐬭 backend 𐬀𐬯𐬙𐬌.',
       failed: 'backend 𐬥𐬏𐬙𐬌 𐬥𐬀 𐬀𐬞𐬀𐬭𐬀.',
-      noReturn: 'Pāčiya na online āγa. Spāda na-iz kārā — pāčiya host vēča.'
+      noReturn: '𐬀𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀𐬀'
     },
     appErrors: {
-      updateLocked:
-        'Spāda vačirā: yek OpenAmer pāža yē ya terminal openamer rēžā, ayaṃ install nē dārayi. Aža pāža va yek kār.',
+      updateLocked: '𐬀𐬀𐬀𐬀𐬀 OpenAmer 𐬀𐬀𐬀𐬀𐬀',
       updateFailed: 'Tanu vīspāna nē frāδa. Nē bāzā — hīc nē vīna. Abar try kun'
     },
     moreChanges: count => `+ ${count} mazda vīspāna ciθra ${count === 1 ? '' : 's'} andarzīni`
@@ -1979,8 +1976,7 @@ export const ae = defineLocale({
     copiedOutput: 'Pati-niδāta!',
     copyOutput: 'Output pati-niδāta',
     reloadRetry: 'Pati-vīdāi ut pati-cōšt',
-    unsupportedDesc: platform =>
-      `𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 ${platform} 𐬀𐬀𐬌𐬀𐬌𐬀. 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀, 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀.`,
+    unsupportedDesc: platform => `𐬀𐬀𐬀𐬀𐬀 ${platform} 𐬀𐬀𐬀𐬀𐬀`,
     remoteUrlTitle: 'dvāra URL',
     authTitle: 'frā-aojana',
     authNeedsOauth: provider => `${provider} 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀.`,
@@ -2043,7 +2039,7 @@ export const ae = defineLocale({
     connecting: 'Hąm-paiti-bǝrǝntī',
     update: 'Nawākǝrǝti',
     flowSubtitles: {
-      pkce: 'Tu browser pāža sign in kām, pas ayaṃ rēža.',
+      pkce: '𐬀𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀𐬀',
       device_code: 'Pāδa vērīfikātiōn in brāuzar tū — OpenAmer xwǝ̄d hąm-paiti.',
       external: 'Sain-in ainīm in tǝrmināl tū, paiti čat hēr.'
     },
@@ -2088,7 +2084,7 @@ export const ae = defineLocale({
     proNeedsSubscription: 'Pro modelan paid OpenAmer subscription-ē vāzara-',
     free: 'Āzāta',
     freeTier: 'Āzāta raθa',
-    priceTitle: 'Input / Output bahĀ milion token-ē',
+    priceTitle: '𐬀𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀𐬀',
     wasPrice: 'būt',
     pro: 'huθra'
   },
@@ -2099,7 +2095,7 @@ export const ae = defineLocale({
     addProvider: 'Dātāram nīvēšaya…'
   },
   shell: {
-    windowControls: 'Pāža kārān',
+    windowControls: '𐬀𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀𐬀',
     paneControls: 'Pāna xšnūt',
     appControls: 'Kār xšnūt',
     modelMenu: {
@@ -2114,7 +2110,7 @@ export const ae = defineLocale({
       options: 'Vāra-',
       thinking: 'manahi',
       fast: 'āsu',
-      effort: 'Kūh',
+      effort: 'Zīvīr',
       minimal: 'Kamna',
       low: 'Daman',
       medium: '𐬎𐬀𐬌𐬀𐬌',
@@ -2160,7 +2156,7 @@ export const ae = defineLocale({
       showTerminal: '𐬛𐬍𐬛 𐬞𐬀𐬌𐬙𐬌',
       hideTerminal: 'Apagū terminal',
       gateway: 'Darvāz',
-      gatewayReady: 'hāzāf',
+      gatewayReady: 'tāžā',
       gatewayNeedsSetup: 'Setup vāstē',
       gatewayChecking: 'Vīcayaiti',
       gatewayConnecting: '𐬨𐬀𐬙𐬌𐬭𐬀𐬵𐬌',
@@ -2208,16 +2204,16 @@ export const ae = defineLocale({
       commitsBehind: (count, branch) => `${count} 𐬀𐬌𐬀𐬌 ${count === 1 ? '' : 's'} ${branch}`,
       desktopVersion: version => `OpenAmer Paiti.stāna v${version}`,
       backendVersion: version => `Back-end v${version}`,
-      clientLabel: version => `𐬀𐬀𐬌𐬀𐬌𐬀 v${version}`,
+      clientLabel: version => `klient v${version}`,
       connectionSsh: host => `SSH: ${host}`,
       connectionRemote: host => `Dūra: ${host}`,
       connectionCloud: host => `Abaxš: ${host}`,
-      connectionCloudTooltip: host => `𐬀𐬀𐬌𐬀𐬌𐬀 OpenAmer Cloud ${host} · 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀`,
-      connectionSshTooltip: host => `𐬀𐬀𐬌𐬀𐬌𐬀 SSH ${host} · 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀`,
-      connectionRemoteTooltip: host => `𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 ${host} · 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀`,
+      connectionCloudTooltip: host => `Connected to OpenAmer Cloud at ${host} · click to manage`,
+      connectionSshTooltip: host => `Connected over SSH to ${host} · click to manage`,
+      connectionRemoteTooltip: host => `Connected to remote backend ${host} · click to manage`,
       backendLabel: version => `back-end v${version}`,
-      commit: sha => `𐬀𐬀𐬌𐬀𐬌𐬀 ${sha}`,
-      branch: branch => `𐬀𐬀𐬌𐬀𐬌𐬀 ${branch}`,
+      commit: sha => `commit ${sha}`,
+      branch: branch => `sāxā ${branch}`,
       subagents: count => `${count} 𐬰𐬀𐬌𐬙𐬀𐬛𐬀𐬭${count === 1 ? '' : 's'}`,
       failed: count => `${count} 𐬀𐬱𐬀𐬢𐬙𐬀`,
       running: count => `${count} 𐬀𐬢𐬌𐬙𐬀`,
@@ -2243,7 +2239,7 @@ export const ae = defineLocale({
     noProjectTitle: 'nōit kār',
     noProjectBody: 'Project-pāyā-vīzā files-pāyā-vīzā.',
     noProjectOpen: 'nōit kār frā',
-    noDiffs: 'Dif nē',
+    noDiffs: 'pālāk nē',
     unreadableTitle: 'nōit vīd',
     emptyTitle: 'tūša',
     emptyBody: 'aēša foldar tūša asti.',
@@ -2309,7 +2305,7 @@ export const ae = defineLocale({
       sentTitle: 'Frašta hąm-vāc',
       messages: count => `${count} konsōl pāšmānā`,
       selected: count => `${count} vairya`,
-      sentMessage: count => `${count} log entr${count === 1 ? 'y' : 'ies'} added to composer`
+      sentMessage: count => `${count} logaṇa${count === 1 ? 'y' : 'ies'} composerā aṣ̌a`
     },
     web: {
       appFailedToBoot: 'Pašta nōit bavaiti',
@@ -2335,21 +2331,21 @@ export const ae = defineLocale({
       moduleMimeDescription: 'Scripts MIME 𐬥𐬋𐬌𐬙. Static server Vite/React 𐬛𐬁.',
       unreachableDescription: '𐬛𐬍𐬛𐬁𐬭𐬀 page 𐬥𐬋𐬌𐬙 𐬬𐬍𐬛𐬁',
       fallbackTitle: '𐬛𐬍𐬛𐬁𐬭𐬀',
-      lookingRestart: taskId => `OpenAmer vīcinaiti paouruua.daētar paiti.stāna (${taskId}).`,
-      startRestartFailed: message => `nōit frā daētar paiti.stāna: ${message}`,
-      finishedRestarting: message => `OpenAmer paiti.stāna paouruua.daētar frāδa${message ? `: ${message}` : ''}`,
-      failedRestarting: message => `daētar paiti.stāna nōit frāδa: ${message}`,
+      lookingRestart: taskId => `OpenAmer aēta preview server restart (${taskId})`,
+      startRestartFailed: message => `Nōit āra server restart: ${message}`,
+      finishedRestarting: message => `OpenAmer frāzā restart preview server${message ? `: ${message}` : ''}`,
+      failedRestarting: message => `Server restart nōit: ${message}`,
       fileChanged: url => `File vīšā, preview vīrōi: ${url}`,
       filesChanged: (count, url) => `${count} file vīšā, preview vīrōi: ${url}`,
-      watchFailed: message => `nōit vīcinaiti paouruua nipišt: ${message}`,
-      loadFailedConsole: (code, message) => `Ādāta nōit bavaiti${code ? ` (${code})` : ''}: ${message}`,
+      watchFailed: message => `Nōit watch preview file: ${message}`,
+      loadFailedConsole: (code, message) => `Load nōit${code ? ` (${code})` : ''}: ${message}`,
       openTarget: url => `${url} paitī`
     },
     closeTab: label => `Druj ${label}`,
-    linkHint: '⌘/Ctrl-klik kūn pane-e pāyvag',
+    linkHint: '⌘/Ctrl-click for preview pane',
     binaryBody: label => `Vīšāyā ${label} may show unreadable text.`,
     largeBody: (label, size) => `${label} aθa ${size}. OpenAmer only first 512 KB dāyā.`,
-    noInlineBody: mimeType => `${mimeType || 'This file type'} can still be attached as context.`,
+    noInlineBody: mimeType => `${mimeType || 'This file type'} aēta hamāniš`,
     saveFailed: message => `Nā̊ save: ${message}`
   },
   zones: {
@@ -2359,7 +2355,7 @@ export const ae = defineLocale({
     nameLayoutPlaceholder: 'Nāma aētam rāz…',
     zoneEditorTitle: 'vīθa pairištātar',
     editorHintPre: 'upā.hištānai vīcīθa ·',
-    editorHintPost: ' flips the line · drag across zones to merge · drag shared edges to resize',
+    editorHintPost: ' vārayaiti line · drag across zones to merge · drag shared edges to resize',
     templateColumns: 'stūnā',
     templateRows: 'Rāzā',
     templateGrid: 'gaṇḍa',
@@ -2389,7 +2385,7 @@ export const ae = defineLocale({
     templates: '𐬞𐬀𐬭𐬆𐬯𐬙𐬀𐬌𐬥𐬌 𐬛𐬁𐬙𐬀',
     split: dir => `${dir} dūž`,
     move: dir => `Vīvaza ${dir}`,
-    pluginDisabled: pluginId => `Plugin "${pluginId}" disabled`,
+    pluginDisabled: pluginId => `Plugin "${pluginId}" nōit`,
     missingPane: paneId => `pāna nōit asti: ${paneId}`,
     deletePreset: name => `Nāša ${name}`,
     zoneTag: index => `zōna ${index}`,
@@ -2439,15 +2435,15 @@ export const ae = defineLocale({
       sendFailed: 'nōit frāstā vīdāta paθyā',
       run: 'kar',
       command: 'fravāk',
-      moreOptions: 'vēšyā paiti.ciθra dāta',
+      moreOptions: 'Aēta approval options',
       allowSession: 'aiwi-dā ahe haxā',
       alwaysAllowMenu: 'hamē aiwi-dā…',
-      jumpToApproval: 'paiti.ciθra bavaiti',
+      jumpToApproval: 'Approval aēta',
       reject: 'nōit aiwi-dā',
       alwaysTitle: 'hamē aiwi-dā ahe fravāk?',
       alwaysAllow: 'hamē aiwi-dā',
       alwaysDescription: pattern =>
-        `𐬀𐬌𐬀 𐬀𐬌𐬀𐬌 ${pattern} 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 (~/.openamer/config.yaml). OpenAmer 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 — 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.`
+        `𐬀𐬌𐬀 𐬀𐬌𐬀𐬌 ${pattern} 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 (~/.openamer/config.yaml). OpenAmer 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 — 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.`
     },
     clarify: {
       notReady: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌',
@@ -2490,7 +2486,7 @@ export const ae = defineLocale({
           pendingAction: 'tāti'
         },
         browser_fill: {
-          done: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌',
+          done: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌',
           pending: '𐬯𐬀𐬥𐬀𐬵𐬌 𐬀𐬯𐬥𐬀𐬀𐬌𐬙𐬌𐬌',
           pendingAction: '𐬯𐬀𐬥𐬀𐬵𐬌'
         },
@@ -2749,7 +2745,7 @@ export const ae = defineLocale({
     update: 'nava-kṛ',
     on: 'ā',
     off: 'apa',
-    apply: 'Kār',
+    apply: 'Apply',
     back: 'apagā',
     save: 'pāhi',
     saving: 'pāyamāna…',
@@ -2782,7 +2778,7 @@ export const ae = defineLocale({
     delete: 'apa-dā',
     renameTitle: 'nava nāma dā',
     renameLabel: 'nava nāma',
-    deleteBody: 'Āuša zālāwā-ē rāwēd — tū tazā andar parastēd.',
+    deleteBody: 'It will be moved to the Trash — you can restore it from there.',
     pathCopied: 'Path paθi.nibišta',
     deleteTitle: name => `${name} silinsinmi?`
   },
@@ -2815,7 +2811,7 @@ export const ae = defineLocale({
       gatewaySettings: 'darana niyāya',
       back: 'apa',
       openLogs: 'vidā srāva',
-      repairHint: 'Sāzāw installār-ē duš-āwēd, u-šā māhi-čand tā awēžān tāža māšin-ē.',
+      repairHint: 'Repair re-runs the installer and can take a few minutes on a fresh machine.',
       signOutAndSignIn: 'nišā apā & nišā',
       remoteFailureHint: 'darana URL nišā darana niyāya apaco yāt, vā hva darana vā.',
       hideRecentLogs: 'apāchad navya srāva',
@@ -2828,8 +2824,8 @@ export const ae = defineLocale({
       signInToRemoteGateway: 'Hąm-aiwi aiwi dūrǝm darǝm',
       identityProvider: 'xʷaētu dātār',
       remoteSignInHint: signInLabel =>
-        `𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 ${signInLabel}. 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀.`,
-      signInWithProvider: provider => `𐬀𐬀𐬌𐬀𐬌𐬀 ${provider}`
+        `Signs out of the saved remote browser session, then opens ${signInLabel}. Use local gateway to switch to the bundled backend instead.`,
+      signInWithProvider: provider => `Sign in with ${provider}`
     },
     desktopBootFailedWithMessage: message => `Dēza ārǝǰaṱ̰ vāǰa: ${message}`
   },
@@ -2917,7 +2913,7 @@ export const ae = defineLocale({
     openStarmap: 'vīra manah graph',
     openKeybinds: 'dastā čikātā',
     layoutEditor: 'bandha karap',
-    layoutEditorTitle: 'Layout-ē viyāvēr — ⌘-click layout-ē duš-kārēd',
+    layoutEditorTitle: 'Layoutē editorē — ⌘-click layoutē āftā parāvārižā.',
     minimize: 'Apo-dah',
     maximize: 'Vī-dah',
     closeWindow: 'Varǝta'
@@ -3016,7 +3012,7 @@ export const ae = defineLocale({
       'composer.mention': 'fra.mrao nibista, pankti, URL',
       'composer.slash': 'kərəta ājñā pankti'
     },
-    subtitle: open => `𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 · ${open} 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀.`,
+    subtitle: open => `Click a shortcut to rebind it · ${open} reopens this panel.`,
     conflictWith: label => `Hamā bandhita “${label}”`
   },
   language: {
@@ -3029,23 +3025,24 @@ export const ae = defineLocale({
     noResults: 'Vacah aŋh avastā'
   },
   remoteDisplayBanner: {
-    message: reason => `𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 — 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 (${reason}). 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀.`
+    message: reason =>
+      `Software rendering active — remote display detected (${reason}). GPU acceleration is disabled to prevent flickering.`
   },
   menu: {
     file: 'Nibišta',
     view: 'Dīd',
-    agent: 'Karsmān',
+    agent: 'Agent',
     help: 'Yārī',
     newSession: 'Nava yāma',
     settings: 'Niθā',
     sidebar: 'Pārśva-paṭi',
     fileBrowser: 'Nibišta fravāḱara',
     layoutEditor: 'Rūpa saṱāra',
-    skills: 'Zanāni',
+    skills: 'Kavišā',
     cron: 'Niθita kārǝ',
     profiles: 'pāurvyā',
     agents: 'dūtā',
-    artifacts: 'Bāzārgāh',
+    artifacts: 'Bāγān',
     keybinds: 'Tasta yāta',
     about: 'OpenAmer barǝ',
     search: 'vīcaya',
@@ -3191,7 +3188,7 @@ export const ae = defineLocale({
       },
       pirate: {
         headlines: [
-          'Ahoy! Ready to sail the repo',
+          'Ahōy! Rēpōm nāvayīš hąm.',
           'OpenAmer paθištō, arrr',
           'Ką θβā kərəta, nāu-paiti?',
           'Aŋkərə uxtā, dāitya-gərəδą',
