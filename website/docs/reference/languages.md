@@ -53,7 +53,7 @@ A new language is done when its catalog differs from English, the desktop
 
 ## The full list
 
-Generated 2026-12-04 from the repository. RTL = right-to-left script.
+Generated 2026-12-05 from the repository. RTL = right-to-left script.
 
 | Code | Language | English | CLI | Desktop | Dir |
 |---|---|---|---|---|---|
@@ -145,7 +145,7 @@ Generated 2026-12-04 from the repository. RTL = right-to-left script.
 | `kg` | Kikongo | Kongo | 95% | 76% | LTR |
 | `ko` | 한국어 | Korean | 94% | 99% | LTR |
 | `kj` | Kuanyama | Kuanyama | 93% | 97% | LTR |
-| `ku` | Kurdî | Kurdish | 94% | 96% | RTL |
+| `ku` | Kurdî | Kurdish | 94% | 97% | RTL |
 | `ky` | Кыргызча | Kyrgyz | 95% | 97% | LTR |
 | `lo` | ລາວ | Lao | 94% | 97% | LTR |
 | `la` | Latina | Latin | 95% | 97% | LTR |
@@ -196,7 +196,7 @@ Generated 2026-12-04 from the repository. RTL = right-to-left script.
 | `gd` | Gàidhlig | Scottish Gaelic | 92% | 97% | LTR |
 | `sr` | Српски | Serbian | 95% | 97% | LTR |
 | `sn` | chiShona | Shona | 92% | 97% | LTR |
-| `ii` | Sichuan Yi | Sichuan Yi | 94% | 95% | LTR |
+| `ii` | Sichuan Yi | Sichuan Yi | 94% | 97% | LTR |
 | `zh` | 简体中文 | Simplified Chinese | 96% | 99% | LTR |
 | `sd` | سنڌي | Sindhi | 91% | 97% | RTL |
 | `si` | සිංහල | Sinhala | 95% | 97% | LTR |
