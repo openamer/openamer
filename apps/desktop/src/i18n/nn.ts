@@ -3110,7 +3110,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       hype: {
         headlines: [
           'LA OSS KØYRE! KLAR FOR UTGIVING!',
-          'OPENAMER ONLINE. LFG.',
+          'OPENAMER PÅ NETT. NO KØYRER VI.',
           'Ny sesjon, uendelege W-ar',
           'HELT FOKUSERT',
           'Klar. Så klar. For klar.',
@@ -3240,7 +3240,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
           'Skallet er montert. Ventar på inndata.',
           'Agentløkke inaktiv',
           'Klar for utsending',
-          'Stdin open',
+          'Stdin opna',
           'Verktøy initialisert',
         ],
         bodies: [
