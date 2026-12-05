@@ -665,7 +665,7 @@ export const ae = defineLocale({
     toolsetDisabled: 'Hunargōhar nōit frāθaxta',
     sortMostUsed: 'Masišta pairištam',
     sortMostUsedDesc: '↓ Masišta pairištam',
-    sortLeastUsedAsc: '↑ Least used',
+    sortLeastUsedAsc: '↑ 𐬀𐬀𐬀𐬀',
     enableAll: 'Frāθaxta vispa',
     disableAll: 'Nōit frāθaxta vispa',
     disableUnused: 'Nōit frāθaxta nōit pairištam',
@@ -675,7 +675,7 @@ export const ae = defineLocale({
       bundled: 'Aŋhakaēna',
       hub: 'Maiδya'
     },
-    changesApplyNewSessions: 'Changes apply to new sessions.',
+    changesApplyNewSessions: '𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀.',
     skillUpdated: 'Hunara updaiti',
     edit: 'Vōizdūm',
     archive: 'Nipāta',
@@ -703,7 +703,7 @@ export const ae = defineLocale({
       files: 'Nipištā',
       noReadme: 'Aēta hūnara SKILL.md pēšdīd nōit asti.',
       trust: {
-        builtin: 'builtin',
+        builtin: '𐬀𐬀𐬀𐬀',
         trusted: 'Ašāvan',
         community: 'Gaēθā'
       },
@@ -807,7 +807,7 @@ export const ae = defineLocale({
     importedBadge: 'importēd kārxēr',
     resetToMine: 'apā mana map',
     subtitle: (nodes, clusters) => `${nodes} habilidades en ${clusters} categorías`,
-    importSuccess: nodes => `Loaded a map with ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`
+    importSuccess: nodes => `𐬀𐬀𐬀𐬀 ${nodes} ${nodes === 1 ? '𐬀𐬀𐬀𐬀' : '𐬀𐬀𐬀𐬀'}.`
   },
   agents: {
     close: 'agents nidā',
@@ -822,7 +822,7 @@ export const ae = defineLocale({
     files: 'files',
     ageNow: 'nū',
     moreFiles: count => `+${count} para dāityā`,
-    delegation: index => `Delegation ${index}`,
+    delegation: index => `𐬀𐬀𐬀𐬀 ${index}`,
     workers: count => `${count} trabajadores`,
     workersActive: count => `${count} activos`,
     agentsCount: count => `${count} ${count === 1 ? 'agent' : 'agents'}`,
@@ -1043,7 +1043,7 @@ export const ae = defineLocale({
       actionStarted: name => `${name} āzā-paiti — log-vīra...`,
       actionFailed: name => `${name} āzā-paiti na-ast`
     },
-    startInBranch: branch => `New conversation in ${branch}`,
+    startInBranch: branch => `𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 ${branch}`,
     openamerActiveSessions: (version, count) => `OpenAmer ${version} · 𐬀𐬀𐬀 𐬀𐬀𐬀 ${count}`,
     days: count => `${count}𐬀`,
     actualCost: cost => `𐬀𐬀𐬀 ${cost}`,
@@ -1084,8 +1084,8 @@ export const ae = defineLocale({
     saved: 'Niiuuāxštā',
     replaceValue: 'hamafraθra maini',
     openDocs: 'vīdā fravaxš',
-    restartToApply: 'This change takes effect after a gateway restart.',
-    restartToReconnect: 'New credentials take effect after a gateway restart.',
+    restartToApply: '𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀.',
+    restartToReconnect: '𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀.',
     fieldCopy: {
       TELEGRAM_BOT_TOKEN: {
         label: 'Bōt tōkan',
@@ -1106,7 +1106,7 @@ export const ae = defineLocale({
       },
       DISCORD_ALLOWED_USERS: {
         label: '𐬌𐬙𐬀 𐬙𐬌𐬫𐬀𐬙𐬀 𐬙𐬌𐬫𐬀𐬙𐬀 𐬙𐬀 Discord',
-        help: 'Recommended. Comma-separated Discord user IDs.'
+        help: '𐬀𐬀𐬀𐬀. 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Paitivāxš dāta',
@@ -1177,10 +1177,10 @@ export const ae = defineLocale({
       SIGNAL_HTTP_URL: {
         placeholder: 'http://127.0.0.1:8080',
         help: 'signal-cli REST bridge vazāta URL',
-        label: 'Signal bridge URL'
+        label: '𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀'
       },
       SIGNAL_ACCOUNT: {
-        help: 'The number registered with your signal-cli bridge.',
+        help: '𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀.',
         label: 'Tēlefōn nambar'
       },
       SIGNAL_ALLOWED_USERS: {
@@ -1188,11 +1188,11 @@ export const ae = defineLocale({
         help: 'Fra-ā̌. Signal IDs comma-pa.'
       },
       WHATSAPP_ENABLED: {
-        label: 'Enable WhatsApp bridge',
+        label: '𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀',
         help: 'Varta haxa set. Ni-gar aēta.'
       },
       WHATSAPP_MODE: {
-        label: 'Bridge mode'
+        label: '𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀.'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'WhatsApp nara pa-ā̌.',
@@ -1241,7 +1241,7 @@ export const ae = defineLocale({
     deleted: 'Vēbhuk nāštō',
     deleteTitle: 'Vēbhuk nāšaya',
     deleteDescPrefix: 'Aēta yawaētā nāšayāt',
-    deleteDescSuffix: '. This cannot be undone.',
+    deleteDescSuffix: '𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀.',
     newSubscription: 'Nava patipursā',
     restarting: 'Darvāza paiti-bavaiti...',
     restartNeeded: 'Webhooks 𐬀𐬀𐬀𐬀𐬀, 𐬀𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀𐬀.',
@@ -1282,7 +1282,7 @@ export const ae = defineLocale({
     },
     subscriptions: (count: number) => `Paiti-āxštāh (${count})`,
     enabled: (name: string) => `Aktiv: "${name}"`,
-    disabled: (name: string) => `Disabled: "${name}"`,
+    disabled: (name: string) => `Nōit frādāta: "${name}"`,
     deleteFailed: (name: string) => `Nōit nijānāta "${name}"`,
     toggleFailed: (name: string) => `Paitī-vaēθa nō ašāta: "${name}"`,
     restartFailed: (detail: string) => `𐬀𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀𐬀${detail}`,
@@ -1362,9 +1362,9 @@ export const ae = defineLocale({
     setColor: color => `𐬔𐬆𐬋 𐬎𐬇𐬗𐬇𐬖 ${color}`,
     skills: count => `${count} ${count === 1 ? 'skill' : 'skills'}`,
     env: '𐬆𐬙𐬊',
-    soulPlaceholder: mode => `The system prompt / persona for this profile.
-Leave blank to keep the ${mode} default.`,
-    invalidName: hint => `Invalid name. ${hint}`
+    soulPlaceholder: mode => `𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 / 𐬀𐬀𐬀𐬀.
+𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 ${mode}.`,
+    invalidName: hint => `𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀. ${hint}`
   },
   cron: {
     close: 'Cron. nijam',
@@ -2208,11 +2208,11 @@ Leave blank to keep the ${mode} default.`,
       connectionSsh: host => `SSH: ${host}`,
       connectionRemote: host => `Dūra: ${host}`,
       connectionCloud: host => `Abaxš: ${host}`,
-      connectionCloudTooltip: host => `Connected to OpenAmer Cloud at ${host} · click to manage`,
-      connectionSshTooltip: host => `Connected over SSH to ${host} · click to manage`,
-      connectionRemoteTooltip: host => `Connected to remote backend ${host} · click to manage`,
+      connectionCloudTooltip: host => `𐬀𐬀𐬀𐬀 OpenAmer Cloud ${host} · 𐬀𐬀𐬀𐬀`,
+      connectionSshTooltip: host => `𐬀𐬀𐬀𐬀 SSH ${host} · 𐬀𐬀𐬀𐬀`,
+      connectionRemoteTooltip: host => `𐬀𐬀𐬀𐬀 ${host} · 𐬀𐬀𐬀𐬀`,
       backendLabel: version => `back-end v${version}`,
-      commit: sha => `commit ${sha}`,
+      commit: sha => `𐬀𐬀𐬀𐬀 ${sha}`,
       branch: branch => `sāxā ${branch}`,
       subagents: count => `${count} 𐬰𐬀𐬌𐬙𐬀𐬛𐬀𐬭${count === 1 ? '' : 's'}`,
       failed: count => `${count} 𐬀𐬱𐬀𐬢𐬙𐬀`,
@@ -2342,7 +2342,7 @@ Leave blank to keep the ${mode} default.`,
       openTarget: url => `${url} paitī`
     },
     closeTab: label => `Druj ${label}`,
-    linkHint: '⌘/Ctrl-click for preview pane',
+    linkHint: '⌘/Ctrl-𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀',
     binaryBody: label => `Vīšāyā ${label} may show unreadable text.`,
     largeBody: (label, size) => `${label} aθa ${size}. OpenAmer only first 512 KB dāyā.`,
     noInlineBody: mimeType => `${mimeType || 'This file type'} aēta hamāniš`,
@@ -2745,7 +2745,7 @@ Leave blank to keep the ${mode} default.`,
     update: 'nava-kṛ',
     on: 'ā',
     off: 'apa',
-    apply: 'Apply',
+    apply: '𐬀𐬀𐬀𐬀',
     back: 'apagā',
     save: 'pāhi',
     saving: 'pāyamāna…',
@@ -2778,7 +2778,7 @@ Leave blank to keep the ${mode} default.`,
     delete: 'apa-dā',
     renameTitle: 'nava nāma dā',
     renameLabel: 'nava nāma',
-    deleteBody: 'It will be moved to the Trash — you can restore it from there.',
+    deleteBody: '𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 — 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀.',
     pathCopied: 'Path paθi.nibišta',
     deleteTitle: name => `${name} silinsinmi?`
   },
@@ -2811,7 +2811,7 @@ Leave blank to keep the ${mode} default.`,
       gatewaySettings: 'darana niyāya',
       back: 'apa',
       openLogs: 'vidā srāva',
-      repairHint: 'Repair re-runs the installer and can take a few minutes on a fresh machine.',
+      repairHint: '𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀.',
       signOutAndSignIn: 'nišā apā & nišā',
       remoteFailureHint: 'darana URL nišā darana niyāya apaco yāt, vā hva darana vā.',
       hideRecentLogs: 'apāchad navya srāva',
@@ -2823,9 +2823,8 @@ Leave blank to keep the ${mode} default.`,
       signInFailed: 'Hąm-aiwi nōit spāyta',
       signInToRemoteGateway: 'Hąm-aiwi aiwi dūrǝm darǝm',
       identityProvider: 'xʷaētu dātār',
-      remoteSignInHint: signInLabel =>
-        `Signs out of the saved remote browser session, then opens ${signInLabel}. Use local gateway to switch to the bundled backend instead.`,
-      signInWithProvider: provider => `Sign in with ${provider}`
+      remoteSignInHint: signInLabel => `𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 ${signInLabel}. 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀.`,
+      signInWithProvider: provider => `𐬀𐬀𐬀𐬀 ${provider}`
     },
     desktopBootFailedWithMessage: message => `Dēza ārǝǰaṱ̰ vāǰa: ${message}`
   },
@@ -3012,7 +3011,7 @@ Leave blank to keep the ${mode} default.`,
       'composer.mention': 'fra.mrao nibista, pankti, URL',
       'composer.slash': 'kərəta ājñā pankti'
     },
-    subtitle: open => `Click a shortcut to rebind it · ${open} reopens this panel.`,
+    subtitle: open => `𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 · ${open} 𐬀𐬀𐬀𐬀.`,
     conflictWith: label => `Hamā bandhita “${label}”`
   },
   language: {
@@ -3025,13 +3024,12 @@ Leave blank to keep the ${mode} default.`,
     noResults: 'Vacah aŋh avastā'
   },
   remoteDisplayBanner: {
-    message: reason =>
-      `Software rendering active — remote display detected (${reason}). GPU acceleration is disabled to prevent flickering.`
+    message: reason => `𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 — 𐬀𐬀𐬀𐬀 (${reason}). 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀.`
   },
   menu: {
     file: 'Nibišta',
     view: 'Dīd',
-    agent: 'Agent',
+    agent: 'Kārī',
     help: 'Yārī',
     newSession: 'Nava yāma',
     settings: 'Niθā',
@@ -3063,7 +3061,7 @@ Leave blank to keep the ${mode} default.`,
           'Hamaēšta yadā tū.'
         ],
         bodies: [
-          'Ask a question, paste an error, or point me at a repo. I can read code, run tools, and help you ship.',
+          '𐬀𐬀𐬀𐬀, 𐬀𐬀𐬀𐬀, 𐬀𐬀𐬀𐬀. 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀.',
           'Niranghaya kərəta sva vācā. Azəm hama karana fraxšnāmi, manō yaoždā niranghayāmi, paiti.parəna riski pāda fraxšnāmi.',
           'Nibiśa file path, traceback, vā stūla idē. Azəm upa.gṛhnāmi, para karana frawardāmi, vasta paiti.āvartaniya dārayāmi.',
           'Husaya repo, uxtā fravaxšaya, test frawardaya, PR uuaēdaya. Mām māṇaya fravaxšaya azəm yānti kāraka frawardāmi.',
@@ -3079,7 +3077,7 @@ Leave blank to keep the ${mode} default.`,
           'nyaaa~ openamer report karənō'
         ],
         bodies: [
-          'paste a file, paw at a bug, or toss me a repo. i\'ll pounce on failing tests and leave clean diffs, nyan~',
+          '𐬀𐬀𐬀𐬀, 𐬀𐬀𐬀𐬀, 𐬀𐬀𐬀𐬀. 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀.',
           'niranghaya kərəta. azəm patch, test, θwōra PR pərəna frawardāmi. jāgṛvi - azəm unused imports frajanāmi!',
           'mām fravaxšaya dā, azəm codebase fravaxšaya hūšyāmi. fraxšnāmi, fravaxšāmi, frawardāmi - vispə twitchy pucča saha.',
           'nibiśa dōṣəm vā yaoždā. azəm debug karəmi yathā azəm hūšyāmi: uparata, hamaēšta, kadāci zoomie saha.',
@@ -3105,7 +3103,7 @@ Leave blank to keep the ${mode} default.`,
           'dāēnā aiwi.basta asti'
         ],
         bodies: [
-          'What shall we build? Paste an idea, a half-broken function, or a dream. I\'ll sketch it into shape.',
+          '𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀? 𐬀𐬀𐬀𐬀, 𐬀𐬀𐬀𐬀, 𐬀𐬀𐬀𐬀. 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀.',
           'dāθa mōi ātarəm, azəm təm vācim kərənaomi',
           'səngha təm či nōit asti; azəm təm frašəm kərənaomi',
           'bara manaŋhəm, nōit nāmanəm; kərənaomā hakat, pasča frašəm',
@@ -3195,7 +3193,7 @@ Leave blank to keep the ${mode} default.`,
           'Yō hō! Fravaxšāiti ājñā'
         ],
         bodies: [
-          'Name yer quarry - a bug, a feature, a cursed test - and I\'ll chase it down, matey. Diffs for plunder.',
+          '𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 — 𐬀𐬀𐬀𐬀, 𐬀𐬀𐬀𐬀, 𐬀𐬀𐬀𐬀 — 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀.',
           'Dāθra mąθrą (daēnā) azəm fravərətaēca, tanu fravərətaēca, tašta fravərətaēca, PR aṣ̌ą fravərətaēca.',
           'Hazdā druj yaθā fravarəna, θβā aŋgra-spəṇta. Azəm stāta fravaxšāmi yaθā vaŋhə̄m tašta āγāmi.',
           'Fravarəna ką X stāya. Azəm fraxšāmi, fravərətaēca, fravarənaimi aṣ̌āciθą hamvərəθra, arrr.',
@@ -3204,14 +3202,14 @@ Leave blank to keep the ${mode} default.`,
       },
       shakespeare: {
         headlines: [
-          'Pray, what task dost thou bring?',
+          '𐬀𐬀𐬀𐬀, 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀?',
           'Avā! OpenAmer parā asti',
           'Kaθa srūta tava nibištāstāna?',
           'Yaoθra parā asti, fraθβərəraθa miθra',
           'Vacahi, azəm yaoθra θβərəṣi'
         ],
         bodies: [
-          'Speak thy bug, thy file, thy weary test, and I shall mend it with a scholar\'s hand and honest diff.',
+          '𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀, 𐬀𐬀𐬀𐬀, 𐬀𐬀𐬀𐬀, 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀.',
           'Nāma daēnā yōi vaxšayeiti. Azəm fra-miθra, fra-varəsa, fra-dāsa pātaṇəm vahištaṇəm aṣ̌aṇəm.',
           'Fra-dā θβa zrazdō fraθβa θβa drəgu. Azəm fra-gaṇta dāityā, fra-yāsa taṇtā, fra-vacā hāvayā aṣ̌aṇā.',
           'Fra-vacā θβa xᵛarənō, vahu manō ahurō fraθβa nāirikā. θβa zrazdā fra-varəsaṇti, θβa drujō fra-darəsaṇti aṇhuš.',
@@ -3262,7 +3260,7 @@ Leave blank to keep the ${mode} default.`,
       },
       uwu: {
         headlines: [
-          'uwu ready to hewp!',
+          '𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀!',
           'OpenAmer fra-miθraiti',
           '*θβəṣ̌a nibištāstāna sraoṣa*',
           '𐬵𐬀𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌!',
@@ -3286,7 +3284,7 @@ Leave blank to keep the ${mode} default.`,
         'Kaθa avaxš aṣ̌hā?'
       ],
       bodies: [
-        'Send a bug, branch, plan, or rough idea. I\'ll inspect the repo and turn it into the next concrete step.',
+        '𐬀𐬀𐬀𐬀, 𐬀𐬀𐬀𐬀, 𐬀𐬀𐬀𐬀, 𐬀𐬀𐬀𐬀. 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀.',
         'Ābara kaoδa, pṛcchā, vā fraθβərəta. Azəm pərəθβərəmi āθraite fraθβərəraθa.',
         'Fraθβərə yaoθra, fraθβərəta panthā, vā aθaṣ̌a yaoθra. Azəm yaoθra θβərəṣi.',
         'Ābara vərəθra, arəma, vā nibišta. Azəm paoiri fravaxšayāmi yaθā para yaoθra dṛḍha.',
@@ -3302,7 +3300,7 @@ Leave blank to keep the ${mode} default.`,
         'Kūθa āθraitemahi?'
       ],
       bodies: [
-        'Send the task, file, or rough idea. I\'ll use your configured voice and keep the work grounded in this repo.',
+        '𐬀𐬀𐬀𐬀, 𐬀𐬀𐬀𐬀, 𐬀𐬀𐬀𐬀. 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀.',
         'Ābara yaθā vā fraθβərəta. Azəm tava parā fraθβərəraθa anupaθya.',
         'Fraθβərə vərəθra, nibišta, vā maθra. Azəm tava parā fraθβərəraθa anupaθya.',
         'Vərəza yaoθra atra. Azəm yaoθra imā nibištāstānā sthita yaoθrayāmi.',
