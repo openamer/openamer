@@ -722,7 +722,7 @@ export const eo = defineLocale({
       saveServer: 'Savi servilokon',
       test: 'Testi konekton',
       testing: 'Testante...',
-      testOk: count => `Konektita — ${count} ilo${count === 1 ? 'ilo' : 'iloj'} disponeblas`,
+      testOk: count => `Konektita — ${count} ${count === 1 ? 'ilo' : 'iloj'} disponeblas`,
       testFailed: 'Konekto malsukcesis',
       enableServer: name => `Ŝalti ${name}`,
       disableServer: name => `Malŝalti ${name}`,
