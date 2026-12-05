@@ -422,7 +422,12 @@ def _store_lock():
     because it looks like data.
     """
     BENCH_FILE.parent.mkdir(parents=True, exist_ok=True)
-    fh = open(BENCH_FILE.with_name(BENCH_FILE.name + ".lock"), "a+b")
+    # Hoisted out of open() on purpose: with the nested call inline, the repo's
+    # Windows-footgun checker could not see the "a+b" mode (its mode group stops
+    # at the inner parenthesis) and flagged this binary lock file as a text open
+    # missing encoding=. A named path keeps the checker's parse honest.
+    lock_path = BENCH_FILE.with_name(BENCH_FILE.name + ".lock")
+    fh = open(lock_path, "a+b")
     try:
         if os.name == "nt":
             import msvcrt

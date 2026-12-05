@@ -337,3 +337,39 @@ class TestReadTextWriteTextEncoding:
             '                pred_md.write_text(pred_md.read_text("utf-8", errors="replace")',
             READ_WRITE_RULE,
         )
+
+
+# --- the open() rule must see a mode behind a nested call -------------------
+#
+# Measured 2026-12-05: `scripts/benchmark.py` opened its lock file as
+#   fh = open(BENCH_FILE.with_name(BENCH_FILE.name + ".lock"), "a+b")
+# and the rule reported "open() without encoding= on text mode". The first
+# argument's own ')' ended the `[^,)]+` first-arg match, so the mode group was
+# never reached and the post_filter saw mode=None instead of "a+b". A binary
+# open was therefore indistinguishable from an unencoded text open, and the
+# honest fix in the file was a workaround instead of a checker fix.
+OPEN_RULE = "open() without encoding= on text mode"
+
+
+@pytest.mark.parametrize(
+    ("line", "expected"),
+    [
+        # binary mode behind a nested call: NOT a footgun
+        ('fh = open(BENCH_FILE.with_name(BENCH_FILE.name + ".lock"), "a+b")', False),
+        # plain binary: already covered, must stay silent
+        ('with open(WM, "rb") as f:', False),
+        ('fh = open(path, "a+b")', False),
+        # text open with an explicit encoding
+        ('f = open(p, encoding="utf-8")', False),
+        # text open, no encoding: the actual footgun
+        ("f = open(p)", True),
+        ('f = open(p, "r")', True),
+        # nested call in a TEXT open is still a footgun (inner comma must not
+        # hide the missing encoding)
+        ("f = open(os.path.join(a, b))", True),
+    ],
+)
+def test_open_rule_sees_the_mode_behind_a_nested_first_argument(linter, line, expected):
+    assert _scan_line(linter, line, OPEN_RULE) is expected, (
+        f"{line!r}: expected footgun={expected}"
+    )
