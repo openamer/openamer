@@ -147,8 +147,14 @@ FOOTGUNS: list[Footgun] = [
         # rather than flagging all `.open(` (huge noise), we require an
         # explicit builtins-style open() call.  Path.open() is rare in the
         # codebase compared to open() and can be audited separately.
+        # The first argument may itself contain a call, e.g.
+        #   open(BENCH_FILE.with_name(BENCH_FILE.name + ".lock"), "a+b")
+        # A strict [^,)]+ stops at the inner ')' and then sees no mode at all,
+        # so a binary open was reported as a text open missing encoding=
+        # (measured 2026-12-05 on scripts/benchmark.py). Allow one level of
+        # balanced parentheses inside the first argument.
         pattern=re.compile(
-            r"""(?:^|[\s\(,;=])(?<![.\w])open\s*\(\s*[^,)]+\s*(?:,\s*['"](?P<mode>[^'"]*)['"])?"""
+            r"""(?:^|[\s\(,;=])(?<![.\w])open\s*\(\s*(?:[^,()]|\([^()]*\))+(?:,\s*['"](?P<mode>[^'"]*)['"])?"""
         ),
         message=(
             "open() without an explicit encoding= uses the platform default "
