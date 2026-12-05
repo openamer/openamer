@@ -53,7 +53,7 @@ A new language is done when its catalog differs from English, the desktop
 
 ## The full list
 
-Generated 2026-12-04 from the repository. RTL = right-to-left script.
+Generated 2026-12-05 from the repository. RTL = right-to-left script.
 
 | Code | Language | English | CLI | Desktop | Dir |
 |---|---|---|---|---|---|
@@ -68,7 +68,7 @@ Generated 2026-12-04 from the repository. RTL = right-to-left script.
 | `hy` | Հայերեն | Armenian | 95% | 97% | LTR |
 | `as` | অসমীয়া | Assamese | 95% | 97% | LTR |
 | `av` | Авар | Avaric | 94% | 92% | LTR |
-| `ae` | Avesta | Avestan | 94% | 97% | LTR |
+| `ae` | Avesta | Avestan | 94% | 94% | LTR |
 | `ay` | Aymar aru | Aymara | 93% | 96% | LTR |
 | `az` | Azərbaycan | Azerbaijani | 93% | 97% | LTR |
 | `bm` | Bamanankan | Bambara | 95% | 82% | LTR |
@@ -94,7 +94,7 @@ Generated 2026-12-04 from the repository. RTL = right-to-left script.
 | `hr` | Hrvatski | Croatian | 93% | 98% | LTR |
 | `cs` | Čeština | Czech | 93% | 98% | LTR |
 | `da` | Dansk | Danish | 92% | 98% | LTR |
-| `dv` | ދިވެހި | Divehi | 94% | 97% | RTL |
+| `dv` | ދިވެހި | Divehi | 94% | 96% | RTL |
 | `nl` | Nederlands | Dutch | 91% | 98% | LTR |
 | `dz` | རྫོང་ཁ | Dzongkha | 95% | 97% | LTR |
 | `en` | English | English | 0% | 0% | LTR |
