@@ -680,28 +680,37 @@ if (check.parseDiagnostics && check.parseDiagnostics.length) {
   process.exit(2)
 }
 
-// Preserve the line endings of the file we are replacing. The repository
-// stores most locale files with CRLF; writing LF would rewrite every line
-// of every file and bury the real change in the diff.
+// The repository stores locale files with LF and `.prettierrc` pins
+// `endOfLine: "lf"`, so the output is LF whatever the working tree happens to
+// hold. Inferring the EOL from the file being replaced looked harmless and was
+// not: on a Windows checkout (`core.autocrlf=true`) every file reads back as
+// CRLF, so the generator rewrote the whole file as CRLF, and a repository that
+// stores LF got a full-file line-ending diff on every regeneration.
 //
-// The conversion must be IDEMPOTENT. `out` can carry CRLF of its own: the
+// Normalising to LF is also IDEMPOTENT. `out` can carry CRLF of its own: the
 // renderer copies raw source text (an arrow function with a multi-line body)
-// verbatim from the file it read, and that text still has the file's CRLF
-// line endings. A plain `out.replace(/\n/g, '\r\n')` turns every existing
-// "\r\n" into "\r\r\n" — and because the next run reads the file back and
-// does it again, the carriage returns multiply on every rewrite until the
-// file is unparsable. Normalising to LF first makes the conversion
-// idempotent, so a rewrite never changes the line endings of the source
-// text it carries over.
-let eol = '\n'
-try {
-  const existing = readFileSync(abs, 'utf8')
-  if (existing.includes('\r\n')) eol = '\r\n'
-} catch {
-  // new file — keep LF
-}
+// verbatim from the file it read, and that text still has the file's CRLF line
+// endings. A plain `out.replace(/\n/g, '\r\n')` turns every existing "\r\n"
+// into "\r\r\n", and because the next run reads the file back and repeats
+// it, the carriage returns multiply until the file is unparsable.
 const normalized = out.replace(/\r\n/g, '\n').replace(/\r/g, '\n')
-const finalText = eol === '\r\n' ? normalized.replace(/\n/g, '\r\n') : normalized
+
+// Format with the repository's own Prettier config before writing. Without
+// this the generated file does not match `npm run fmt` output — Prettier drops
+// trailing commas (`trailingComma: "none"`) and reflows long lines
+// (`printWidth: 120`) — so every `npm run fix` run "fixed" all ~190 locale
+// files again, and the auto-format bot opened a ~290-file PR that could never
+// converge. Prettier is a devDependency of the desktop workspace; in a bare
+// checkout without node_modules the generation still succeeds, unformatted,
+// with a warning.
+let finalText = normalized
+try {
+  const prettier = require('prettier')
+  const config = (await prettier.resolveConfig(abs)) ?? {}
+  finalText = await prettier.format(normalized, { ...config, filepath: abs, endOfLine: 'lf' })
+} catch (err) {
+  console.error(`WARN: prettier unavailable (${err.message}); wrote unformatted output`)
+}
 
 writeFileSync(abs, finalText, 'utf8')
-console.error(`wrote ${abs}: ${body.length} lines (parse OK, eol=${eol === '\r\n' ? 'CRLF' : 'LF'})`)
+console.error(`wrote ${abs}: ${body.length} lines (parse OK, eol=LF)`)
