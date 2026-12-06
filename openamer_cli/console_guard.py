@@ -190,6 +190,7 @@ def ensure_sitecustomize() -> list[str]:
 _INTERVAL_S = 1.0
 _MAX_CHAIN = 8
 _CONSOLE_CLASSES = ("ConsoleWindowClass", "CASCADIA_HOSTING_WINDOW_CLASS")
+_SW_HIDE = 0
 
 
 def _log_path() -> Path:
@@ -290,6 +291,63 @@ def ensure_all() -> dict[str, object]:
     }
 
 
+def owned_by_openamer(pid: int, procs: dict[int, tuple[int, str]], image_path) -> bool:
+    """True when the process, or any ancestor within ``_MAX_CHAIN``, is ours.
+
+    The chain is what makes this safe: the console window belongs to the
+    conhost/python child, but the ancestry carries the venv path. A terminal
+    the user opened descends from explorer.exe and is therefore never matched.
+    """
+    cur, depth = pid, 0
+    while cur and depth < _MAX_CHAIN:
+        parent, exe = procs.get(cur, (0, ""))
+        if "openamer" in exe.lower():
+            return True
+        path = image_path(cur)
+        if path and "openamer" in path.lower():
+            return True
+        cur, depth = parent, depth + 1
+    return False
+
+
+def hide_console_windows(hidden: set[int], *, user32, owned, enum, log=None):
+    """Hide every visible console window whose owner ``owned(pid)`` accepts.
+
+    ``user32``, ``enum`` and ``log`` are injected so the decision logic can be
+    exercised without a live desktop. Returns (pid, class, title) per window
+    hidden this pass. Hiding is not killing: the job keeps running and its
+    output still lands in the cron log.
+    """
+    import ctypes
+    from ctypes import wintypes as wt
+
+    hid: list[tuple[int, str, str]] = []
+
+    def cb(hwnd, _lparam):
+        if not user32.IsWindowVisible(hwnd):
+            return True
+        cls = ctypes.create_unicode_buffer(256)
+        user32.GetClassNameW(hwnd, cls, 256)
+        if cls.value not in _CONSOLE_CLASSES:
+            return True
+        owner = wt.DWORD(0)
+        user32.GetWindowThreadProcessId(hwnd, ctypes.byref(owner))
+        pid = int(owner.value)
+        if pid in hidden or not owned(pid):
+            return True
+        title = ctypes.create_unicode_buffer(512)
+        user32.GetWindowTextW(hwnd, title, 512)
+        user32.ShowWindow(hwnd, _SW_HIDE)
+        hidden.add(pid)
+        hid.append((pid, cls.value, title.value))
+        if log is not None:
+            log(f"hid console window pid={pid} class={cls.value} title={title.value[:120]!r}")
+        return True
+
+    user32.EnumWindows(enum(cb), 0)
+    return hid
+
+
 def run() -> int:
     """The guard loop: hide console windows whose ancestry is ours."""
     if not IS_WINDOWS:
@@ -304,7 +362,6 @@ def run() -> int:
     th32cs_snapprocess = 0x00000002
     process_query_limited = 0x1000
     invalid_handle = ctypes.c_void_p(-1).value
-    sw_hide = 0
 
     class PROCESSENTRY32W(ctypes.Structure):
         _fields_ = [
@@ -351,45 +408,16 @@ def run() -> int:
         finally:
             kernel32.CloseHandle(handle)
 
-    def owned_by_openamer(pid: int, procs: dict[int, tuple[int, str]]) -> bool:
-        cur, depth = pid, 0
-        while cur and depth < _MAX_CHAIN:
-            parent, exe = procs.get(cur, (0, ""))
-            if "openamer" in exe.lower():
-                return True
-            path = image_path(cur)
-            if path and "openamer" in path.lower():
-                return True
-            cur, depth = parent, depth + 1
-        return False
-
     def hide_once(hidden: set[int]) -> int:
         procs = snapshot()
-        count = 0
 
-        def cb(hwnd, _lparam):
-            nonlocal count
-            if not user32.IsWindowVisible(hwnd):
-                return True
-            cls = ctypes.create_unicode_buffer(256)
-            user32.GetClassNameW(hwnd, cls, 256)
-            if cls.value not in _CONSOLE_CLASSES:
-                return True
-            owner = wt.DWORD(0)
-            user32.GetWindowThreadProcessId(hwnd, ctypes.byref(owner))
-            pid = int(owner.value)
-            if pid in hidden or not owned_by_openamer(pid, procs):
-                return True
-            title = ctypes.create_unicode_buffer(512)
-            user32.GetWindowTextW(hwnd, title, 512)
-            user32.ShowWindow(hwnd, sw_hide)
-            hidden.add(pid)
-            _log(f"hid console window pid={pid} class={cls.value} title={title.value[:120]!r}")
-            count += 1
-            return True
+        def owned(pid: int) -> bool:
+            return owned_by_openamer(pid, procs, image_path)
 
-        user32.EnumWindows(wndenumproc(cb), 0)
-        return count
+        hid = hide_console_windows(
+            hidden, user32=user32, owned=owned, enum=wndenumproc, log=_log
+        )
+        return len(hid)
 
     try:
         if _pid_path().exists():
