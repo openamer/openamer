@@ -1,0 +1,188 @@
+{
+  "updated": "2026-11-21T00:30:05+00:00",
+  "population": 764,
+  "avg_score": 39.6,
+  "fittest": [
+    {
+      "name": "cdp-social-posting",
+      "score": 77
+    },
+    {
+      "name": "discord-server-management",
+      "score": 77
+    },
+    {
+      "name": "openamer-desktop-dev",
+      "score": 76
+    },
+    {
+      "name": "windows-computer-use",
+      "score": 73
+    },
+    {
+      "name": "windows-compatibility",
+      "score": 73
+    },
+    {
+      "name": "python-debugpy",
+      "score": 73
+    },
+    {
+      "name": "train-from-usage",
+      "score": 73
+    },
+    {
+      "name": "windows-subprocess-robustness",
+      "score": 72
+    },
+    {
+      "name": "claude-design",
+      "score": 71
+    },
+    {
+      "name": "system-performance-monitoring",
+      "score": 71
+    }
+  ],
+  "autopatch": {
+    "timestamp": "2026-11-21T00:00:06",
+    "kept": [
+      {
+        "skill": "dsh-doc-writing",
+        "before": 0,
+        "after": 45,
+        "delta": 45,
+        "fixes": [
+          "\u2705 Frontmatter hinzugef\u00fcgt f\u00fcr 'dsh-doc-writing'"
+        ]
+      },
+      {
+        "skill": "dsh-error-handling",
+        "before": 0,
+        "after": 51,
+        "delta": 51,
+        "fixes": [
+          "\u2705 Frontmatter hinzugef\u00fcgt f\u00fcr 'dsh-error-handling'"
+        ]
+      },
+      {
+        "skill": "dsh-find-simplifications",
+        "before": 0,
+        "after": 42,
+        "delta": 42,
+        "fixes": [
+          "\u2705 Frontmatter hinzugef\u00fcgt f\u00fcr 'dsh-find-simplifications'"
+        ]
+      },
+      {
+        "skill": "dsh-merging-stacked-prs",
+        "before": 0,
+        "after": 50,
+        "delta": 50,
+        "fixes": [
+          "\u2705 Frontmatter hinzugef\u00fcgt f\u00fcr 'dsh-merging-stacked-prs'"
+        ]
+      },
+      {
+        "skill": "dsh-official-plugin-artwork",
+        "before": 0,
+        "after": 42,
+        "delta": 42,
+        "fixes": [
+          "\u2705 Frontmatter hinzugef\u00fcgt f\u00fcr 'dsh-official-plugin-artwork'"
+        ]
+      },
+      {
+        "skill": "dsh-pr-description",
+        "before": 0,
+        "after": 50,
+        "delta": 50,
+        "fixes": [
+          "\u2705 Frontmatter hinzugef\u00fcgt f\u00fcr 'dsh-pr-description'"
+        ]
+      },
+      {
+        "skill": "dsh-pre-push-checks",
+        "before": 0,
+        "after": 50,
+        "delta": 50,
+        "fixes": [
+          "\u2705 Frontmatter hinzugef\u00fcgt f\u00fcr 'dsh-pre-push-checks'"
+        ]
+      },
+      {
+        "skill": "dsh-prose-standard",
+        "before": 0,
+        "after": 42,
+        "delta": 42,
+        "fixes": [
+          "\u2705 Frontmatter hinzugef\u00fcgt f\u00fcr 'dsh-prose-standard'"
+        ]
+      },
+      {
+        "skill": "dsh-responsive-ui",
+        "before": 0,
+        "after": 42,
+        "delta": 42,
+        "fixes": [
+          "\u2705 Frontmatter hinzugef\u00fcgt f\u00fcr 'dsh-responsive-ui'"
+        ]
+      },
+      {
+        "skill": "dsh-session-projection",
+        "before": 0,
+        "after": 45,
+        "delta": 45,
+        "fixes": [
+          "\u2705 Frontmatter hinzugef\u00fcgt f\u00fcr 'dsh-session-projection'"
+        ]
+      }
+    ]
+  },
+  "trends": [
+    {
+      "source": "arXiv",
+      "title": "AI Agents: Evolution, Architecture, and Real-World Applications",
+      "url": "http://arxiv.org/abs/2510.27051v1"
+    },
+    {
+      "source": "arXiv",
+      "title": "AegisUI: Behavioral Anomaly Detection for Structured User Interface Protocols in AI Agent Systems",
+      "url": "http://arxiv.org/abs/2608.05201v1"
+    },
+    {
+      "source": "arXiv",
+      "title": "PROV-AGENT: Unified Provenance for Tracking AI Agent Interactions in Agentic Workflows",
+      "url": "http://arxiv.org/abs/2604.04820v1"
+    },
+    {
+      "source": "arXiv",
+      "title": "CACA Agent: Capability Collaboration based AI Agent",
+      "url": "http://arxiv.org/abs/2508.19800v1"
+    },
+    {
+      "source": "News",
+      "title": "Apple is hiring engineers to build its own AI agent - The Verge",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11WFRUMzlQZGxwaVNlYzlJdndFR3pDNURIeEM4Q1RpNUdkUzhBaFpOVHgxOHg4Y1BmazJhdUhLRjdMOERCUUlwT3loSDhPb0gyM1FCdkJQRC1tTl83MGRWRHFpTDh2UTVyUHpsYUc4ZFh5VzUzaTlQSmhpZUQ2UQ?oc=5"
+    },
+    {
+      "source": "News",
+      "title": "What I Learned From Kaggle + Google\u2019s Free Agentic AI Course - KDnuggets",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdzdqcGJmRGlSMENrb21fSU1QVmZUek9CWkVUclZTRGJSZ1h1ZkRBOFVad016OXBwQ09qMjUwUWkwVE9kc0pNbTZER3dLaHktaVVPQzJyZmJ0ZXM1ejd4V2E3YWlCaTk2UE1kSmc0OWduRWptZVhfbExYMEdTOWpXR1MzMi03b3g5bkFn?oc=5"
+    },
+    {
+      "source": "News",
+      "title": "Apple job listing gives away proactive agentic AI project (Update: Pulled) - Macworld",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdXpocHlUYklDNU40UGJfNEhkQy1rTG5fRWdKMkExbzdIazhlYy1FQzYyUkJHVzNUSTlPV0dWV2Q2Tmpnd3k2bU9hWVpZV2tfVi1mYkxKc0FwTFZhMTF4dS1IaXZWcUtVS0xFYWJwUHVJXzNTZmtqVHdwbjk2SDJ1LTU4bDMybklubHF0UmhOVHFKZXAtVTREblhaVDFfc1RzQ2xGUHFR?oc=5"
+    },
+    {
+      "source": "News",
+      "title": "Google brings agentic AI to Gemini, starting with businesses - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVmlZXzdMc1F5aTdGUFlIaUVtZmlZSWNyejQ4ejY3R1h2QUI0UU56QVpXUXB6a25ja3I5OHlDSm5TamVTbk5XZHJwdjFoSHpKa3VheURjQWgtQUtEalJCek90M0JjSjcycWJVSXUyc2wwS2ViMXE1OVN5bFJFUmhiY253OU5DNHMxbmJRZW5IWmtGWHVRdXZ1NDFR?oc=5"
+    }
+  ],
+  "population_engine": 741,
+  "species": 3,
+  "trials": 0,
+  "harvested": 3
+}

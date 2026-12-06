@@ -1,0 +1,287 @@
+/*
+ * OpenAmer Setup — defer entirely to the desktop's styles.css.
+ *
+ * Rather than re-implement the OpenAmer design system (and inevitably drift
+ * from it), we import apps/desktop/src/styles.css wholesale. The desktop
+ * is the canonical source of truth for fonts, color tokens, button chrome,
+ * scrollbars, layout utilities, and animations. Any change to the
+ * OpenAmer look propagates here automatically with no copy-paste maintenance.
+ *
+ * Path resolution caveats:
+ *   - Tailwind v4's `@import` resolves relative to this file. The desktop's
+ *     `@source '../../../node_modules/...'` declarations therefore re-resolve
+ *     against apps/bootstrap-installer/src/. Since both apps live two levels
+ *     deep under the same repo root, `../../../node_modules` lands in the
+ *     same place. (Verify if either app ever moves.)
+ *   - The desktop's `@font-face url('../../../node_modules/...')` references
+ *     are baked into the *imported* stylesheet; CSS resolves url()s relative
+ *     to the file that contains them, so they continue to point at the
+ *     correct node_modules path even from here.
+ *
+ * Follows the OS appearance: the installer has no in-app theme switcher, so
+ * src/theme.ts tracks the Tauri window theme and toggles `.dark` on
+ * <html>. The desktop's runtime applyTheme() normally PAINTS the dark seed
+ * colors inline (its imported :root.dark below only flips the per-mode mix
+ * knobs + neutral chrome), so we supply the OpenAmer *dark* seeds ourselves in the
+ * :root.dark block at the end of this file.
+ */
+@import '../../desktop/src/styles.css';
+
+/* Installer-only additions: a fade-in animation and a warm radial glow
+   for the welcome screen. Everything else inherits from the desktop. */
+@keyframes openamer-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.openamer-fade-in {
+  animation: openamer-fade-in 0.45s ease-out both;
+}
+
+.openamer-glow {
+  background: radial-gradient(
+    ellipse at center,
+    color-mix(in srgb, var(--ui-warm) 18%, transparent) 0%,
+    transparent 60%
+  );
+}
+
+/*
+ * Dark appearance — OpenAmer dark seeds.
+ *
+ * The imported desktop :root.dark only flips the per-mode mix knobs + neutral
+ * chrome; the seed COLORS are normally painted at runtime by the desktop's
+ * applyTheme(). The installer has no theme runtime, so we mirror them here from
+ * apps/desktop/src/themes/presets.ts (openamerTheme.darkColors). The whole
+ * --ui-* / --dt-* chain in the imported stylesheet derives from these seeds, so
+ * flipping them is enough — we only additionally override the few tokens
+ * applyTheme() sets inline that DON'T derive from a seed (primary-foreground on
+ * the cream accent, destructive). Unlayered on purpose so it wins over the
+ * imported @layer base :root light seeds. Keep in sync with openamerTheme.darkColors
+ * if that palette is retuned.
+ */
+:root.dark {
+  color-scheme: dark;
+
+  --theme-foreground: #ffe6cb;
+  --theme-primary: #ffe6cb;
+  --theme-secondary: #1b45a4;
+  --theme-accent-soft: #1540b1;
+  --theme-midground: #0053fd;
+  --theme-warm: #ffe6cb;
+  --theme-background-seed: #0d2f86;
+  --theme-sidebar-seed: #09286f;
+  --theme-card-seed: #12378f;
+  --theme-elevated-seed: #123a96;
+  --theme-bubble-seed: #143b91;
+
+  /* Non-derived shadcn tokens applyTheme() paints inline (OpenAmer dark values). */
+  --dt-primary-foreground: #0d2f86;
+  --dt-destructive: #c0473a;
+  --dt-destructive-foreground: #fef2f2;
+}
+
+/* ---------------------------------------------------------------------------
+ * Setup-window canvas and drawings.
+ *
+ * Everything below is installer-only: the desktop has its own motion budget and
+ * does not need a dot grid. Two rules govern it — the animation must be slow
+ * enough to read as "alive" rather than "busy" (3–5 s cycles), and all of it is
+ * disabled wholesale under prefers-reduced-motion, because a setup window that
+ * makes someone queasy is a defect, not a flourish.
+ * ------------------------------------------------------------------------- */
+
+.installer-dots {
+  background-image: radial-gradient(
+    color-mix(in srgb, var(--ui-text-primary) 22%, transparent) 0.5px,
+    transparent 0.5px
+  );
+  background-size: 22px 22px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 45%, black 20%, transparent 78%);
+}
+
+.installer-glow-cool {
+  background: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--theme-midground, #0053fd) 26%, transparent) 0%,
+    transparent 62%
+  );
+  filter: blur(8px);
+}
+
+.installer-glow-warm {
+  background: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--theme-warm, #ffe6cb) 14%, transparent) 0%,
+    transparent 64%
+  );
+  filter: blur(10px);
+}
+
+/* Capability card: a hairline panel that lifts a hair off the canvas. */
+.installer-card {
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--ui-text-primary) 5%, transparent) 0%,
+    color-mix(in srgb, var(--ui-text-primary) 1.5%, transparent) 100%
+  );
+  backdrop-filter: blur(2px);
+}
+
+.installer-halo {
+  background: radial-gradient(
+    ellipse 60% 55% at 50% 45%,
+    color-mix(in srgb, currentColor 16%, transparent) 0%,
+    transparent 70%
+  );
+}
+
+/* Card swap: the illustration fades and settles instead of hard-cutting. */
+@keyframes installer-swap {
+  from {
+    opacity: 0;
+    transform: scale(0.985) translateY(3px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.installer-swap {
+  animation: installer-swap 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Helix base pairs: a slow travelling brightening, like a read head. */
+@keyframes installer-rung {
+  0%,
+  100% {
+    stroke-opacity: 0.16;
+  }
+  50% {
+    stroke-opacity: 0.5;
+  }
+}
+
+.installer-rung {
+  animation: installer-rung 4.2s ease-in-out infinite;
+}
+
+/* Compute die: two rings expanding outward from the core. */
+@keyframes installer-pulse {
+  0% {
+    opacity: 0.5;
+    transform: scale(0.82);
+  }
+  70% {
+    opacity: 0;
+    transform: scale(1.22);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.22);
+  }
+}
+
+.installer-pulse {
+  animation: installer-pulse 3.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+  transform-origin: 120px 90px;
+}
+
+.installer-pulse-late {
+  animation-delay: 1.8s;
+}
+
+/* Terminal caret. */
+@keyframes installer-caret {
+  0%,
+  45% {
+    opacity: 1;
+  }
+  50%,
+  95% {
+    opacity: 0.1;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.installer-caret {
+  animation: installer-caret 1.15s steps(1, end) infinite;
+}
+
+/* Skill graph: nodes breathe in a staggered order, one of them lit. */
+@keyframes installer-node {
+  0%,
+  100% {
+    opacity: 0.28;
+  }
+  50% {
+    opacity: 0.62;
+  }
+}
+
+.installer-node {
+  animation: installer-node 5s ease-in-out infinite;
+}
+
+.installer-node-lit {
+  animation-duration: 2.6s;
+}
+
+/* Ready: the ring draws itself once, then holds. */
+@keyframes installer-ring {
+  from {
+    stroke-dasharray: 0 400;
+  }
+  to {
+    stroke-dasharray: 400 400;
+  }
+}
+
+.installer-ring {
+  animation: installer-ring 1.1s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes installer-ray {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  40% {
+    opacity: 0.55;
+  }
+}
+
+.installer-ray {
+  animation: installer-ray 1.8s ease-out infinite;
+}
+
+.installer-log::-webkit-scrollbar {
+  width: 6px;
+}
+
+.installer-log::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--ui-text-primary) 18%, transparent);
+  border-radius: 999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .installer-rung,
+  .installer-pulse,
+  .installer-caret,
+  .installer-node,
+  .installer-ray,
+  .installer-ring,
+  .installer-swap,
+  .openamer-fade-in {
+    animation: none !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+ "common.send": "Send",
+ "composer.queueSend": "Send",
+ "composer.send": "Send",
+ "settings.gateway.sshTestConnection": "Test SSH"
+}

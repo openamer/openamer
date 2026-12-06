@@ -1,0 +1,3194 @@
+{
+  "summary": {
+    "locales_total": 186,
+    "iso_639_1_two_letter": 184,
+    "non_iso_locales": [
+      "torbeski",
+      "zh-hant"
+    ],
+    "rtl_locales": [
+      "ar",
+      "dv",
+      "fa",
+      "he",
+      "ku",
+      "ps",
+      "sd",
+      "ug",
+      "ur",
+      "yi"
+    ],
+    "desktop_registered": 186,
+    "desktop_catalogs": 186,
+    "cli_catalogs": 186,
+    "cli_keys": 330,
+    "cli_at_least_90pct": 174,
+    "cli_at_least_50pct": 185,
+    "desktop_at_least_50pct": 185,
+    "fully_english_locales": []
+  },
+  "languages": [
+    {
+      "code": "ab",
+      "english_name": "Abkhazian",
+      "native_name": "Аҧсуа",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9364
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2604,
+        "translated_share": 0.97
+      }
+    },
+    {
+      "code": "aa",
+      "english_name": "Afar",
+      "native_name": "Afaraf",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9515
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2605,
+        "translated_share": 0.9693
+      }
+    },
+    {
+      "code": "af",
+      "english_name": "Afrikaans",
+      "native_name": "Afrikaans",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9455
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2615,
+        "translated_share": 0.9484
+      }
+    },
+    {
+      "code": "ak",
+      "english_name": "Akan",
+      "native_name": "Akan",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9273
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2608,
+        "translated_share": 0.9674
+      }
+    },
+    {
+      "code": "sq",
+      "english_name": "Albanian",
+      "native_name": "Shqip",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9273
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2589,
+        "translated_share": 0.971
+      }
+    },
+    {
+      "code": "am",
+      "english_name": "Amharic",
+      "native_name": "አማርኛ",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9394
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2606,
+        "translated_share": 0.9701
+      }
+    },
+    {
+      "code": "ar",
+      "english_name": "Arabic",
+      "native_name": "العربية",
+      "rtl": true,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9576
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9869
+      }
+    },
+    {
+      "code": "an",
+      "english_name": "Aragonese",
+      "native_name": "Aragonés",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9061
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2622,
+        "translated_share": 0.9592
+      }
+    },
+    {
+      "code": "hy",
+      "english_name": "Armenian",
+      "native_name": "Հայերեն",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9545
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2590,
+        "translated_share": 0.9699
+      }
+    },
+    {
+      "code": "as",
+      "english_name": "Assamese",
+      "native_name": "অসমীয়া",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9545
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2614,
+        "translated_share": 0.9721
+      }
+    },
+    {
+      "code": "av",
+      "english_name": "Avaric",
+      "native_name": "Авар",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9364
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2622,
+        "translated_share": 0.9169
+      }
+    },
+    {
+      "code": "ae",
+      "english_name": "Avestan",
+      "native_name": "Avesta",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9394
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2607,
+        "translated_share": 0.9708
+      }
+    },
+    {
+      "code": "ay",
+      "english_name": "Aymara",
+      "native_name": "Aymar aru",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9333
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2646,
+        "translated_share": 0.9622
+      }
+    },
+    {
+      "code": "az",
+      "english_name": "Azerbaijani",
+      "native_name": "Azərbaycan",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9273
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2605,
+        "translated_share": 0.9674
+      }
+    },
+    {
+      "code": "bm",
+      "english_name": "Bambara",
+      "native_name": "Bamanankan",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9515
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2616,
+        "translated_share": 0.8203
+      }
+    },
+    {
+      "code": "ba",
+      "english_name": "Bashkir",
+      "native_name": "Башҡортса",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9706
+      }
+    },
+    {
+      "code": "eu",
+      "english_name": "Basque",
+      "native_name": "Euskara",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9303
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2605,
+        "translated_share": 0.9689
+      }
+    },
+    {
+      "code": "be",
+      "english_name": "Belarusian",
+      "native_name": "Беларуская",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9364
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2589,
+        "translated_share": 0.8965
+      }
+    },
+    {
+      "code": "bn",
+      "english_name": "Bengali",
+      "native_name": "বাংলা",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9364
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2606,
+        "translated_share": 0.9708
+      }
+    },
+    {
+      "code": "bh",
+      "english_name": "Bihari",
+      "native_name": "भोजपुरी",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2606,
+        "translated_share": 0.9705
+      }
+    },
+    {
+      "code": "bi",
+      "english_name": "Bislama",
+      "native_name": "Bislama",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9061
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2600,
+        "translated_share": 0.9688
+      }
+    },
+    {
+      "code": "bs",
+      "english_name": "Bosnian",
+      "native_name": "Bosanski",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9333
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9815
+      }
+    },
+    {
+      "code": "br",
+      "english_name": "Breton",
+      "native_name": "Brezhoneg",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9364
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2636,
+        "translated_share": 0.967
+      }
+    },
+    {
+      "code": "bg",
+      "english_name": "Bulgarian",
+      "native_name": "Български",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9861
+      }
+    },
+    {
+      "code": "my",
+      "english_name": "Burmese",
+      "native_name": "မြန်မာ",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9545
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2599,
+        "translated_share": 0.9696
+      }
+    },
+    {
+      "code": "ca",
+      "english_name": "Catalan",
+      "native_name": "Català",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.8909
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2646,
+        "translated_share": 0.9463
+      }
+    },
+    {
+      "code": "ch",
+      "english_name": "Chamorro",
+      "native_name": "Chamoru",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9273
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2673,
+        "translated_share": 0.9338
+      }
+    },
+    {
+      "code": "ce",
+      "english_name": "Chechen",
+      "native_name": "Нохчийн",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9691
+      }
+    },
+    {
+      "code": "ny",
+      "english_name": "Chichewa",
+      "native_name": "Chichewa",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9545
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2627,
+        "translated_share": 0.9075
+      }
+    },
+    {
+      "code": "cu",
+      "english_name": "Church Slavic",
+      "native_name": "Словѣньскъ",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2601,
+        "translated_share": 0.9692
+      }
+    },
+    {
+      "code": "cv",
+      "english_name": "Chuvash",
+      "native_name": "Чӑвашла",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2605,
+        "translated_share": 0.9628
+      }
+    },
+    {
+      "code": "kw",
+      "english_name": "Cornish",
+      "native_name": "Cornish",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9212
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2617,
+        "translated_share": 0.961
+      }
+    },
+    {
+      "code": "co",
+      "english_name": "Corsican",
+      "native_name": "Corsu",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2617,
+        "translated_share": 0.9534
+      }
+    },
+    {
+      "code": "cr",
+      "english_name": "Cree",
+      "native_name": "Cree",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.903
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2605,
+        "translated_share": 0.9697
+      }
+    },
+    {
+      "code": "hr",
+      "english_name": "Croatian",
+      "native_name": "Hrvatski",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9333
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9811
+      }
+    },
+    {
+      "code": "cs",
+      "english_name": "Czech",
+      "native_name": "Čeština",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9303
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9807
+      }
+    },
+    {
+      "code": "da",
+      "english_name": "Danish",
+      "native_name": "Dansk",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9212
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9784
+      }
+    },
+    {
+      "code": "dv",
+      "english_name": "Divehi",
+      "native_name": "ދިވެހި",
+      "rtl": true,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2607,
+        "translated_share": 0.9701
+      }
+    },
+    {
+      "code": "nl",
+      "english_name": "Dutch",
+      "native_name": "Nederlands",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9121
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9768
+      }
+    },
+    {
+      "code": "dz",
+      "english_name": "Dzongkha",
+      "native_name": "རྫོང་ཁ",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9545
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9702
+      }
+    },
+    {
+      "code": "en",
+      "english_name": "English",
+      "native_name": "English",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.0
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2600,
+        "translated_share": 0.0
+      }
+    },
+    {
+      "code": "eo",
+      "english_name": "Esperanto",
+      "native_name": "Esperanto",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9545
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9853
+      }
+    },
+    {
+      "code": "et",
+      "english_name": "Estonian",
+      "native_name": "Eesti",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9394
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.983
+      }
+    },
+    {
+      "code": "ee",
+      "english_name": "Ewe",
+      "native_name": "Eʋegbe",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9455
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2606,
+        "translated_share": 0.9685
+      }
+    },
+    {
+      "code": "fo",
+      "english_name": "Faroese",
+      "native_name": "Føroyskt",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2604,
+        "translated_share": 0.9693
+      }
+    },
+    {
+      "code": "fj",
+      "english_name": "Fijian",
+      "native_name": "Na Vosa Vakaviti",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9485
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2605,
+        "translated_share": 0.9693
+      }
+    },
+    {
+      "code": "fi",
+      "english_name": "Finnish",
+      "native_name": "Suomi",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9545
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9857
+      }
+    },
+    {
+      "code": "fr",
+      "english_name": "French",
+      "native_name": "Français",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9576
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2600,
+        "translated_share": 0.92
+      }
+    },
+    {
+      "code": "ff",
+      "english_name": "Fulah",
+      "native_name": "Fulfulde",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9364
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2602,
+        "translated_share": 0.9689
+      }
+    },
+    {
+      "code": "gl",
+      "english_name": "Galician",
+      "native_name": "Galego",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9333
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2606,
+        "translated_share": 0.9678
+      }
+    },
+    {
+      "code": "lg",
+      "english_name": "Ganda",
+      "native_name": "Luganda",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.7394
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2612,
+        "translated_share": 0.9387
+      }
+    },
+    {
+      "code": "ka",
+      "english_name": "Georgian",
+      "native_name": "ქართული",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9545
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2591,
+        "translated_share": 0.9691
+      }
+    },
+    {
+      "code": "de",
+      "english_name": "German",
+      "native_name": "Deutsch",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9485
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2606,
+        "translated_share": 0.9682
+      }
+    },
+    {
+      "code": "el",
+      "english_name": "Greek",
+      "native_name": "Ελληνικά",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9545
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9872
+      }
+    },
+    {
+      "code": "gn",
+      "english_name": "Guarani",
+      "native_name": "Avañe\\'ẽ",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2627,
+        "translated_share": 0.9418
+      }
+    },
+    {
+      "code": "gu",
+      "english_name": "Gujarati",
+      "native_name": "ગુજરાતી",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9545
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2602,
+        "translated_share": 0.9693
+      }
+    },
+    {
+      "code": "ht",
+      "english_name": "Haitian Creole",
+      "native_name": "Kreyòl ayisyen",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9333
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2600,
+        "translated_share": 0.9685
+      }
+    },
+    {
+      "code": "ha",
+      "english_name": "Hausa",
+      "native_name": "Hausa",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9333
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2607,
+        "translated_share": 0.9394
+      }
+    },
+    {
+      "code": "he",
+      "english_name": "Hebrew",
+      "native_name": "עברית",
+      "rtl": true,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2603,
+        "translated_share": 0.9612
+      }
+    },
+    {
+      "code": "hz",
+      "english_name": "Herero",
+      "native_name": "Otjiherero",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9333
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2592,
+        "translated_share": 0.9684
+      }
+    },
+    {
+      "code": "hi",
+      "english_name": "Hindi",
+      "native_name": "हिन्दी",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9485
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9872
+      }
+    },
+    {
+      "code": "ho",
+      "english_name": "Hiri Motu",
+      "native_name": "Hiri Motu",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9061
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2599,
+        "translated_share": 0.9661
+      }
+    },
+    {
+      "code": "hu",
+      "english_name": "Hungarian",
+      "native_name": "Magyar",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9545
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9845
+      }
+    },
+    {
+      "code": "is",
+      "english_name": "Icelandic",
+      "native_name": "Íslenska",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2596,
+        "translated_share": 0.9684
+      }
+    },
+    {
+      "code": "io",
+      "english_name": "Ido",
+      "native_name": "Ido",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9485
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2595,
+        "translated_share": 0.9676
+      }
+    },
+    {
+      "code": "ig",
+      "english_name": "Igbo",
+      "native_name": "Igbo",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9485
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2621,
+        "translated_share": 0.9367
+      }
+    },
+    {
+      "code": "id",
+      "english_name": "Indonesian",
+      "native_name": "Bahasa Indonesia",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9182
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9776
+      }
+    },
+    {
+      "code": "ia",
+      "english_name": "Interlingua",
+      "native_name": "Interlingua",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9333
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2598,
+        "translated_share": 0.878
+      }
+    },
+    {
+      "code": "ie",
+      "english_name": "Interlingue",
+      "native_name": "Interlingue",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9182
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2589,
+        "translated_share": 0.7493
+      }
+    },
+    {
+      "code": "iu",
+      "english_name": "Inuktitut",
+      "native_name": "ᐃᓄᒃᑎᑐᑦ",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.903
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2605,
+        "translated_share": 0.9693
+      }
+    },
+    {
+      "code": "ik",
+      "english_name": "Inupiaq",
+      "native_name": "Inupiaq",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9182
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2594,
+        "translated_share": 0.9614
+      }
+    },
+    {
+      "code": "ga",
+      "english_name": "Irish",
+      "native_name": "Gaeilge",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9545
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2590,
+        "translated_share": 0.978
+      }
+    },
+    {
+      "code": "it",
+      "english_name": "Italian",
+      "native_name": "Italiano",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9242
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2601,
+        "translated_share": 0.8777
+      }
+    },
+    {
+      "code": "ja",
+      "english_name": "Japanese",
+      "native_name": "日本語",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9576
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9865
+      }
+    },
+    {
+      "code": "jv",
+      "english_name": "Javanese",
+      "native_name": "Basa Jawa",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9212
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2596,
+        "translated_share": 0.9653
+      }
+    },
+    {
+      "code": "kl",
+      "english_name": "Kalaallisut",
+      "native_name": "Kalaallisut",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2604,
+        "translated_share": 0.9685
+      }
+    },
+    {
+      "code": "kn",
+      "english_name": "Kannada",
+      "native_name": "ಕನ್ನಡ",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9485
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2589,
+        "translated_share": 0.9703
+      }
+    },
+    {
+      "code": "kr",
+      "english_name": "Kanuri",
+      "native_name": "Kanuri",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9152
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2600,
+        "translated_share": 0.9546
+      }
+    },
+    {
+      "code": "ks",
+      "english_name": "Kashmiri",
+      "native_name": "کٲشُر",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9545
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2595,
+        "translated_share": 0.9696
+      }
+    },
+    {
+      "code": "kk",
+      "english_name": "Kazakh",
+      "native_name": "Қазақша",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2598,
+        "translated_share": 0.9692
+      }
+    },
+    {
+      "code": "km",
+      "english_name": "Khmer",
+      "native_name": "ខ្មែរ",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9091
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2605,
+        "translated_share": 0.9704
+      }
+    },
+    {
+      "code": "ki",
+      "english_name": "Kikuyu",
+      "native_name": "Gĩkũyũ",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9333
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2589,
+        "translated_share": 0.9691
+      }
+    },
+    {
+      "code": "rw",
+      "english_name": "Kinyarwanda",
+      "native_name": "Ikinyarwanda",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9545
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2629,
+        "translated_share": 0.9612
+      }
+    },
+    {
+      "code": "rn",
+      "english_name": "Kirundi",
+      "native_name": "Ikirundi",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9394
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2614,
+        "translated_share": 0.9629
+      }
+    },
+    {
+      "code": "kv",
+      "english_name": "Komi",
+      "native_name": "Komi",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9152
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2603,
+        "translated_share": 0.9693
+      }
+    },
+    {
+      "code": "kg",
+      "english_name": "Kongo",
+      "native_name": "Kikongo",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9455
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2595,
+        "translated_share": 0.7607
+      }
+    },
+    {
+      "code": "ko",
+      "english_name": "Korean",
+      "native_name": "한국어",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9857
+      }
+    },
+    {
+      "code": "kj",
+      "english_name": "Kuanyama",
+      "native_name": "Kuanyama",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9333
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2604,
+        "translated_share": 0.9693
+      }
+    },
+    {
+      "code": "ku",
+      "english_name": "Kurdish",
+      "native_name": "Kurdî",
+      "rtl": true,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2589,
+        "translated_share": 0.9687
+      }
+    },
+    {
+      "code": "ky",
+      "english_name": "Kyrgyz",
+      "native_name": "Кыргызча",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9545
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2608,
+        "translated_share": 0.9693
+      }
+    },
+    {
+      "code": "lo",
+      "english_name": "Lao",
+      "native_name": "ລາວ",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2605,
+        "translated_share": 0.9712
+      }
+    },
+    {
+      "code": "la",
+      "english_name": "Latin",
+      "native_name": "Latina",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9545
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2605,
+        "translated_share": 0.9678
+      }
+    },
+    {
+      "code": "lv",
+      "english_name": "Latvian",
+      "native_name": "Latviešu",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9364
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9845
+      }
+    },
+    {
+      "code": "li",
+      "english_name": "Limburgish",
+      "native_name": "Limburgish",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9152
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2618,
+        "translated_share": 0.9389
+      }
+    },
+    {
+      "code": "ln",
+      "english_name": "Lingala",
+      "native_name": "Lingála",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.8879
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2602,
+        "translated_share": 0.9689
+      }
+    },
+    {
+      "code": "lt",
+      "english_name": "Lithuanian",
+      "native_name": "Lietuvių",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9842
+      }
+    },
+    {
+      "code": "lu",
+      "english_name": "Luba-Katanga",
+      "native_name": "Tshiluba",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.797
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2589,
+        "translated_share": 0.9699
+      }
+    },
+    {
+      "code": "lb",
+      "english_name": "Luxembourgish",
+      "native_name": "Lëtzebuergesch",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9273
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2598,
+        "translated_share": 0.9269
+      }
+    },
+    {
+      "code": "mk",
+      "english_name": "Macedonian",
+      "native_name": "Македонски",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.7394
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2601,
+        "translated_share": 0.9692
+      }
+    },
+    {
+      "code": "mg",
+      "english_name": "Malagasy",
+      "native_name": "Malagasy",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9394
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2666,
+        "translated_share": 0.9441
+      }
+    },
+    {
+      "code": "ms",
+      "english_name": "Malay",
+      "native_name": "Bahasa Melayu",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9182
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9633
+      }
+    },
+    {
+      "code": "ml",
+      "english_name": "Malayalam",
+      "native_name": "മലയാളം",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.7485
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2595,
+        "translated_share": 0.9692
+      }
+    },
+    {
+      "code": "mt",
+      "english_name": "Maltese",
+      "native_name": "Malti",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9515
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2635,
+        "translated_share": 0.956
+      }
+    },
+    {
+      "code": "gv",
+      "english_name": "Manx",
+      "native_name": "Manx",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9273
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2616,
+        "translated_share": 0.8872
+      }
+    },
+    {
+      "code": "mi",
+      "english_name": "Maori",
+      "native_name": "Te Reo Māori",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.8606
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2604,
+        "translated_share": 0.9693
+      }
+    },
+    {
+      "code": "mr",
+      "english_name": "Marathi",
+      "native_name": "मराठी",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2594,
+        "translated_share": 0.9699
+      }
+    },
+    {
+      "code": "mh",
+      "english_name": "Marshallese",
+      "native_name": "Kajin M̧ajeļ",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.7909
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2601,
+        "translated_share": 0.9689
+      }
+    },
+    {
+      "code": "mn",
+      "english_name": "Mongolian",
+      "native_name": "Монгол",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9545
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2600,
+        "translated_share": 0.9685
+      }
+    },
+    {
+      "code": "na",
+      "english_name": "Nauru",
+      "native_name": "Dorerin Naoero",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.8515
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2600,
+        "translated_share": 0.9669
+      }
+    },
+    {
+      "code": "nv",
+      "english_name": "Navajo",
+      "native_name": "Diné bizaad",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.6424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2633,
+        "translated_share": 0.948
+      }
+    },
+    {
+      "code": "ng",
+      "english_name": "Ndonga",
+      "native_name": "Ndonga",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9364
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2605,
+        "translated_share": 0.9693
+      }
+    },
+    {
+      "code": "ne",
+      "english_name": "Nepali",
+      "native_name": "नेपाली",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2605,
+        "translated_share": 0.9701
+      }
+    },
+    {
+      "code": "nd",
+      "english_name": "North Ndebele",
+      "native_name": "isiNdebele",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.703
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2589,
+        "translated_share": 0.9687
+      }
+    },
+    {
+      "code": "se",
+      "english_name": "Northern Sami",
+      "native_name": "Davvisámegiella",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2590,
+        "translated_share": 0.9691
+      }
+    },
+    {
+      "code": "no",
+      "english_name": "Norwegian",
+      "native_name": "Norsk",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9485
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9787
+      }
+    },
+    {
+      "code": "nb",
+      "english_name": "Norwegian Bokmal",
+      "native_name": "Norwegian Bokmal",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9364
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2591,
+        "translated_share": 0.9629
+      }
+    },
+    {
+      "code": "nn",
+      "english_name": "Norwegian Nynorsk",
+      "native_name": "Norwegian Nynorsk",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9333
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2595,
+        "translated_share": 0.9634
+      }
+    },
+    {
+      "code": "oc",
+      "english_name": "Occitan",
+      "native_name": "Occitan",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9364
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2618,
+        "translated_share": 0.945
+      }
+    },
+    {
+      "code": "oj",
+      "english_name": "Ojibwa",
+      "native_name": "Anishinaabemowin",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9061
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2662,
+        "translated_share": 0.9485
+      }
+    },
+    {
+      "code": "or",
+      "english_name": "Oriya",
+      "native_name": "ଓଡ଼ିଆ",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2595,
+        "translated_share": 0.9699
+      }
+    },
+    {
+      "code": "om",
+      "english_name": "Oromo",
+      "native_name": "Afaan Oromoo",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9364
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2640,
+        "translated_share": 0.9447
+      }
+    },
+    {
+      "code": "os",
+      "english_name": "Ossetian",
+      "native_name": "Ирон",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9545
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2604,
+        "translated_share": 0.9693
+      }
+    },
+    {
+      "code": "pi",
+      "english_name": "Pali",
+      "native_name": "पालि",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9394
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2598,
+        "translated_share": 0.97
+      }
+    },
+    {
+      "code": "ps",
+      "english_name": "Pashto",
+      "native_name": "پښتو",
+      "rtl": true,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2598,
+        "translated_share": 0.97
+      }
+    },
+    {
+      "code": "fa",
+      "english_name": "Persian",
+      "native_name": "فارسی",
+      "rtl": true,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9545
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9857
+      }
+    },
+    {
+      "code": "pl",
+      "english_name": "Polish",
+      "native_name": "Polski",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9333
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9784
+      }
+    },
+    {
+      "code": "pt",
+      "english_name": "Portuguese",
+      "native_name": "Português",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9455
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9822
+      }
+    },
+    {
+      "code": "pa",
+      "english_name": "Punjabi",
+      "native_name": "ਪੰਜਾਬੀ",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9091
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2618,
+        "translated_share": 0.8938
+      }
+    },
+    {
+      "code": "qu",
+      "english_name": "Quechua",
+      "native_name": "Runa Simi",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9485
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2639,
+        "translated_share": 0.9591
+      }
+    },
+    {
+      "code": "ro",
+      "english_name": "Romanian",
+      "native_name": "Română",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9242
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9784
+      }
+    },
+    {
+      "code": "rm",
+      "english_name": "Romansh",
+      "native_name": "Rumantsch",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9182
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2634,
+        "translated_share": 0.951
+      }
+    },
+    {
+      "code": "ru",
+      "english_name": "Russian",
+      "native_name": "Русский",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9545
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9857
+      }
+    },
+    {
+      "code": "sm",
+      "english_name": "Samoan",
+      "native_name": "Gagana Samoa",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2693,
+        "translated_share": 0.9655
+      }
+    },
+    {
+      "code": "sg",
+      "english_name": "Sango",
+      "native_name": "Sängö",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9455
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2597,
+        "translated_share": 0.9688
+      }
+    },
+    {
+      "code": "sa",
+      "english_name": "Sanskrit",
+      "native_name": "संस्कृतम्",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9545
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2606,
+        "translated_share": 0.9705
+      }
+    },
+    {
+      "code": "sc",
+      "english_name": "Sardinian",
+      "native_name": "Sardu",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9545
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2611,
+        "translated_share": 0.9196
+      }
+    },
+    {
+      "code": "gd",
+      "english_name": "Scottish Gaelic",
+      "native_name": "Gàidhlig",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9182
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2619,
+        "translated_share": 0.9679
+      }
+    },
+    {
+      "code": "sr",
+      "english_name": "Serbian",
+      "native_name": "Српски",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9455
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2596,
+        "translated_share": 0.9696
+      }
+    },
+    {
+      "code": "sn",
+      "english_name": "Shona",
+      "native_name": "chiShona",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9152
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2597,
+        "translated_share": 0.9688
+      }
+    },
+    {
+      "code": "ii",
+      "english_name": "Sichuan Yi",
+      "native_name": "Sichuan Yi",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9364
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2605,
+        "translated_share": 0.9739
+      }
+    },
+    {
+      "code": "zh",
+      "english_name": "Simplified Chinese",
+      "native_name": "简体中文",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9636
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2729,
+        "translated_share": 0.9879
+      }
+    },
+    {
+      "code": "sd",
+      "english_name": "Sindhi",
+      "native_name": "سنڌي",
+      "rtl": true,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9091
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2589,
+        "translated_share": 0.9691
+      }
+    },
+    {
+      "code": "si",
+      "english_name": "Sinhala",
+      "native_name": "සිංහල",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9485
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2605,
+        "translated_share": 0.9693
+      }
+    },
+    {
+      "code": "sk",
+      "english_name": "Slovak",
+      "native_name": "Slovenčina",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9333
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9815
+      }
+    },
+    {
+      "code": "sl",
+      "english_name": "Slovenian",
+      "native_name": "Slovenščina",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9455
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9818
+      }
+    },
+    {
+      "code": "so",
+      "english_name": "Somali",
+      "native_name": "Soomaali",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9212
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2601,
+        "translated_share": 0.9689
+      }
+    },
+    {
+      "code": "nr",
+      "english_name": "South Ndebele",
+      "native_name": "isiNdebele",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2602,
+        "translated_share": 0.9689
+      }
+    },
+    {
+      "code": "st",
+      "english_name": "Southern Sotho",
+      "native_name": "Sesotho",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2609,
+        "translated_share": 0.8513
+      }
+    },
+    {
+      "code": "es",
+      "english_name": "Spanish",
+      "native_name": "Español",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9394
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9795
+      }
+    },
+    {
+      "code": "su",
+      "english_name": "Sundanese",
+      "native_name": "Basa Sunda",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9273
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2602,
+        "translated_share": 0.965
+      }
+    },
+    {
+      "code": "sw",
+      "english_name": "Swahili",
+      "native_name": "Kiswahili",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9394
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9687
+      }
+    },
+    {
+      "code": "ss",
+      "english_name": "Swati",
+      "native_name": "siSwati",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9364
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9687
+      }
+    },
+    {
+      "code": "sv",
+      "english_name": "Swedish",
+      "native_name": "Svenska",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9791
+      }
+    },
+    {
+      "code": "tl",
+      "english_name": "Tagalog",
+      "native_name": "Tagalog",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9121
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2589,
+        "translated_share": 0.9664
+      }
+    },
+    {
+      "code": "ty",
+      "english_name": "Tahitian",
+      "native_name": "Reo Tahiti",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9606
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2722,
+        "translated_share": 0.9695
+      }
+    },
+    {
+      "code": "tg",
+      "english_name": "Tajik",
+      "native_name": "Тоҷикӣ",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2592,
+        "translated_share": 0.9691
+      }
+    },
+    {
+      "code": "ta",
+      "english_name": "Tamil",
+      "native_name": "தமிழ்",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9394
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2601,
+        "translated_share": 0.97
+      }
+    },
+    {
+      "code": "tt",
+      "english_name": "Tatar",
+      "native_name": "Татарча",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9545
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2605,
+        "translated_share": 0.9693
+      }
+    },
+    {
+      "code": "te",
+      "english_name": "Telugu",
+      "native_name": "తెలుగు",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9545
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2603,
+        "translated_share": 0.9697
+      }
+    },
+    {
+      "code": "th",
+      "english_name": "Thai",
+      "native_name": "ไทย",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9545
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9865
+      }
+    },
+    {
+      "code": "bo",
+      "english_name": "Tibetan",
+      "native_name": "བོད་སྐད",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9364
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2605,
+        "translated_share": 0.9704
+      }
+    },
+    {
+      "code": "ti",
+      "english_name": "Tigrinya",
+      "native_name": "ትግርኛ",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9545
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2606,
+        "translated_share": 0.9705
+      }
+    },
+    {
+      "code": "to",
+      "english_name": "Tonga",
+      "native_name": "Lea faka-Tonga",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2649,
+        "translated_share": 0.9573
+      }
+    },
+    {
+      "code": "torbeski",
+      "english_name": "Torbeški",
+      "native_name": "Torbeški",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9485
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2593,
+        "translated_share": 0.9691
+      }
+    },
+    {
+      "code": "zh-hant",
+      "english_name": "Traditional Chinese",
+      "native_name": "繁體中文",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9606
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9869
+      }
+    },
+    {
+      "code": "ts",
+      "english_name": "Tsonga",
+      "native_name": "Xitsonga",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9333
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2613,
+        "translated_share": 0.9407
+      }
+    },
+    {
+      "code": "tn",
+      "english_name": "Tswana",
+      "native_name": "Setswana",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9182
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2592,
+        "translated_share": 0.9691
+      }
+    },
+    {
+      "code": "tr",
+      "english_name": "Turkish",
+      "native_name": "Türkçe",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9333
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2595,
+        "translated_share": 0.9711
+      }
+    },
+    {
+      "code": "tk",
+      "english_name": "Turkmen",
+      "native_name": "Türkmençe",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2606,
+        "translated_share": 0.7855
+      }
+    },
+    {
+      "code": "tw",
+      "english_name": "Twi",
+      "native_name": "Twi",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9606
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2608,
+        "translated_share": 0.8367
+      }
+    },
+    {
+      "code": "uk",
+      "english_name": "Ukrainian",
+      "native_name": "Українська",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9545
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2589,
+        "translated_share": 0.9857
+      }
+    },
+    {
+      "code": "ur",
+      "english_name": "Urdu",
+      "native_name": "اردو",
+      "rtl": true,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9424
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2601,
+        "translated_share": 0.9708
+      }
+    },
+    {
+      "code": "ug",
+      "english_name": "Uyghur",
+      "native_name": "ئۇيغۇرچە",
+      "rtl": true,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9606
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2605,
+        "translated_share": 0.9697
+      }
+    },
+    {
+      "code": "uz",
+      "english_name": "Uzbek",
+      "native_name": "Oʻzbekcha",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9515
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2642,
+        "translated_share": 0.9569
+      }
+    },
+    {
+      "code": "ve",
+      "english_name": "Venda",
+      "native_name": "Tshivenḓa",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9606
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2594,
+        "translated_share": 0.9692
+      }
+    },
+    {
+      "code": "vi",
+      "english_name": "Vietnamese",
+      "native_name": "Tiếng Việt",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9545
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9853
+      }
+    },
+    {
+      "code": "vo",
+      "english_name": "Volapuk",
+      "native_name": "Volapük",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9606
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2589,
+        "translated_share": 0.9687
+      }
+    },
+    {
+      "code": "wa",
+      "english_name": "Walloon",
+      "native_name": "Walon",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9606
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2677,
+        "translated_share": 0.9671
+      }
+    },
+    {
+      "code": "cy",
+      "english_name": "Welsh",
+      "native_name": "Cymraeg",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9273
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2634,
+        "translated_share": 0.9457
+      }
+    },
+    {
+      "code": "fy",
+      "english_name": "Western Frisian",
+      "native_name": "Frysk",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9303
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2603,
+        "translated_share": 0.9581
+      }
+    },
+    {
+      "code": "wo",
+      "english_name": "Wolof",
+      "native_name": "Wolof",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9576
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2600,
+        "translated_share": 0.9677
+      }
+    },
+    {
+      "code": "xh",
+      "english_name": "Xhosa",
+      "native_name": "isiXhosa",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9485
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2589,
+        "translated_share": 0.9687
+      }
+    },
+    {
+      "code": "yi",
+      "english_name": "Yiddish",
+      "native_name": "ייִדיש",
+      "rtl": true,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9606
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2588,
+        "translated_share": 0.9691
+      }
+    },
+    {
+      "code": "yo",
+      "english_name": "Yoruba",
+      "native_name": "Yorùbá",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9606
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2601,
+        "translated_share": 0.9692
+      }
+    },
+    {
+      "code": "za",
+      "english_name": "Zhuang",
+      "native_name": "Vahcuengh",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9606
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2600,
+        "translated_share": 0.9685
+      }
+    },
+    {
+      "code": "zu",
+      "english_name": "Zulu",
+      "native_name": "isiZulu",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.9545
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2605,
+        "translated_share": 0.9689
+      }
+    }
+  ]
+}
