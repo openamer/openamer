@@ -29,6 +29,14 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+# Every console child this script starts (git, gh, python) allocates a console.
+# On Windows 11 that allocation goes to the *default terminal application*, and
+# while that is Windows Terminal each one opens a new tab and raises the window,
+# stealing the user's focus mid-keystroke. Measured 2026-12-06: this publish path
+# alone produced ~11 focus-stealing terminal tabs per minute. CREATE_NO_WINDOW
+# keeps every child on a hidden console. No-op off Windows.
+_NOWIN = {"creationflags": subprocess.CREATE_NO_WINDOW} if os.name == "nt" else {}
+
 REPO = Path(os.environ.get("OPENAMER_REPO") or Path(__file__).resolve().parent.parent)
 I18N_REL = Path("apps") / "desktop" / "src" / "i18n"
 BRANCH = "i18n/rolling"
@@ -49,7 +57,8 @@ def log(msg: str) -> None:
 
 def git(*args: str, timeout: int = 120, cwd: Path | None = None) -> subprocess.CompletedProcess:
     return subprocess.run(["git", *args], cwd=str(cwd or REPO), capture_output=True,
-                          text=True, encoding="utf-8", errors="replace", timeout=timeout)
+                          text=True, encoding="utf-8", errors="replace", timeout=timeout,
+                          **_NOWIN)
 
 
 def dirty_locales() -> list[str]:
@@ -124,7 +133,8 @@ def verify_rows(locales: list[str]) -> tuple[list[dict] | None, str]:
     """Run the verifier once and hand back its per-locale rows."""
     r = subprocess.run([sys.executable, str(REPO / "scripts" / "i18n_verify_locales.py"),
                         *locales, "--json"], cwd=str(REPO), capture_output=True,
-                       text=True, encoding="utf-8", errors="replace", timeout=1800)
+                       text=True, encoding="utf-8", errors="replace", timeout=1800,
+                       **_NOWIN)
     if r.returncode != 0 and not r.stdout.strip():
         return None, f"verifier failed: {(r.stderr or '')[-200:]}"
     try:
@@ -160,7 +170,8 @@ def open_pr() -> tuple[str, str]:
                         "--search", ROLLING_SEARCH, "--limit", "10",
                         "--json", "number,url,headRefName"],
                        cwd=str(REPO), capture_output=True,
-                       text=True, encoding="utf-8", errors="replace", timeout=120)
+                       text=True, encoding="utf-8", errors="replace", timeout=120,
+                       **_NOWIN)
     try:
         rows = json.loads(r.stdout or "[]")
     except json.JSONDecodeError:
@@ -190,7 +201,7 @@ def foreign_script_codes() -> set[str] | None:
         [sys.executable, str(REPO / "scripts" / "i18n_language_guard.py"),
          "check", "--all"],
         cwd=str(REPO), capture_output=True, text=True,
-        encoding="utf-8", errors="replace", timeout=900)
+        encoding="utf-8", errors="replace", timeout=900, **_NOWIN)
     codes: set[str] = set()
     for line in (r.stdout or "").splitlines():
         # The "NEW violations" section: "  ae: 6.39% foreign"
@@ -302,7 +313,8 @@ def publish(locales: list[str], dry: bool) -> int:
         idx_script = WORKTREE / "scripts" / "build_language_index.py"
         if idx_script.is_file():
             built = subprocess.run([sys.executable, str(idx_script)],
-                                   cwd=str(WORKTREE), capture_output=True, text=True, timeout=600)
+                                   cwd=str(WORKTREE), capture_output=True, text=True,
+                                   timeout=600, **_NOWIN)
             if built.returncode == 0:
                 idx_paths = [p for p in ("website/static/api/languages.json",
                                          "website/docs/reference/languages.md")
@@ -337,7 +349,7 @@ def publish(locales: list[str], dry: bool) -> int:
                            "`scripts/i18n_verify_locales.py` (placeholder variables,\n"
                            "leaf set, brand names, parse). Nothing here is hand-edited."],
                 cwd=str(REPO), capture_output=True, text=True, encoding="utf-8",
-                errors="replace", timeout=300)
+                errors="replace", timeout=300, **_NOWIN)
             url = (created.stdout or "").strip().splitlines()[-1] if created.stdout else ""
             log(f"opened PR {url or '? ' + (created.stderr or '')[-200:]}")
         else:

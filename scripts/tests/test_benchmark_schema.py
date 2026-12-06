@@ -78,11 +78,19 @@ def _mock_model(mod, monkeypatch, content):
 
 def test_score_gpt_handles_null_content(tmp_path, monkeypatch):
     """A reasoning model can return content=None; `.strip()` on it used to raise
-    'NoneType' object has no attribute 'strip' and silently count the task wrong."""
+    'NoneType' object has no attribute 'strip'.
+
+    An empty answer is a *harness* failure, not a wrong answer: the function
+    reports ``correct=None`` plus ``harness_error`` so a truncated call can never
+    be scored as a capability regression. Measured 2026-12-05: scoring it as
+    wrong read as a -0.209 RSI regression while the model was unchanged.
+    """
     mod = _load(tmp_path, monkeypatch)
     _mock_model(mod, monkeypatch, None)
     r = mod.score_answer_gpt("q", "42")
-    assert r["correct"] is False and r["answer"] == ""
+    assert r["correct"] is None
+    assert r["answer"] == ""
+    assert "harness_error" in r
 
 
 def test_score_gpt_scores_normal_content(tmp_path, monkeypatch):

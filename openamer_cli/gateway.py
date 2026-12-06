@@ -4833,6 +4833,19 @@ def run_gateway(verbose: int = 0, quiet: bool = False, replace: bool = False, fo
     _guard_existing_gateway_process_conflict(replace=replace)
     sys.path.insert(0, str(PROJECT_ROOT))
 
+    # Windows: keep the user's screen free of OpenAmer's own console windows.
+    # Idempotent and cheap (two registry reads, one pid-file stat), and the only
+    # line every install and every profile passes through - so this is where the
+    # three-layer guard is armed: conhost as default terminal, CREATE_NO_WINDOW
+    # in every site-packages, and the hiding loop itself. Never fatal: a
+    # cosmetic guard must not stop the gateway from starting.
+    try:
+        from openamer_cli import console_guard
+
+        console_guard.ensure_all()
+    except Exception:
+        pass
+
     # Detached Windows gateway runs must ignore console-control broadcasts
     # from sibling CLI processes, but foreground `openamer gateway run` still
     # needs to obey the banner's "Press Ctrl+C to stop" contract.
