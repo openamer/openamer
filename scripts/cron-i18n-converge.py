@@ -22,6 +22,14 @@ import pathlib
 import subprocess
 import sys
 
+# Console children of a cron script allocate a console. On Windows 11 that
+# allocation is handed to the default terminal application, and while that is
+# Windows Terminal every one of them opens a new tab and raises the window,
+# stealing the user's keyboard focus mid-keystroke. Measured 2026-12-06:
+# ~11 focus-stealing terminal tabs per minute from the cron fleet.
+# CREATE_NO_WINDOW keeps every child on a hidden console. No-op off Windows.
+_NOWIN = {"creationflags": subprocess.CREATE_NO_WINDOW} if os.name == "nt" else {}
+
 REPO_CANDIDATES = [
     # canonical checkout — this is the git repo the catalog PRs are opened from
     pathlib.Path.home() / "AppData" / "Local" / "openamer-laptop" / "openamer-agent",
@@ -106,7 +114,8 @@ delivered_before = _delivered(LEDGER)
 # child's progress log.
 try:
     rc = subprocess.run(
-        [sys.executable, str(TARGET), *args], cwd=str(REPO), env=env, timeout=CAP_S, check=False
+        [sys.executable, str(TARGET), *args], cwd=str(REPO), env=env, timeout=CAP_S,
+        check=False, **_NOWIN,
     ).returncode
 except subprocess.TimeoutExpired:
     # Do NOT bail out here. Bailing skipped the publish and index steps below,
@@ -125,7 +134,7 @@ except subprocess.TimeoutExpired:
 if PUBLISH.is_file():
     p = subprocess.run([sys.executable, str(PUBLISH)], cwd=str(REPO), env=env,
                        capture_output=True, text=True, encoding="utf-8",
-                       errors="replace", timeout=1800)
+                       errors="replace", timeout=1800, **_NOWIN)
     if p.stdout:
         print(p.stdout)
     if p.returncode not in (0, 3):
@@ -162,7 +171,7 @@ INDEX = REPO / "scripts" / "build_language_index.py"
 if INDEX.is_file():
     idx = subprocess.run([sys.executable, str(INDEX)], cwd=str(REPO), env=env,
                          capture_output=True, text=True, encoding="utf-8",
-                         errors="replace", timeout=600)
+                         errors="replace", timeout=600, **_NOWIN)
     if idx.returncode != 0:
         print("language index regeneration failed:", (idx.stderr or "")[-400:], file=sys.stderr)
     elif idx.stdout:
