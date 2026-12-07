@@ -266,8 +266,16 @@ def main() -> int:
     args = ap.parse_args()
 
     en = extract("en")
+    # `*.test.ts` files sit in this directory and export no object, so the
+    # extractor refuses them -- but their stem (`catalog`, `languages`,
+    # `runtime`) is also a plausible locale code, so they surfaced as three
+    # phantom FATAL rows. In a bare `python scripts/i18n_verify_locales.py`
+    # run they outnumbered the real defect they hid, which is how the one
+    # genuinely broken catalogue (`lu`) stayed invisible in the audit output.
+    # The publish gate was unaffected: it passes explicit locale codes.
     codes = args.locales or [
-        p.stem for p in sorted(I18N.glob("*.ts")) if p.name not in SKIP
+        p.stem for p in sorted(I18N.glob("*.ts"))
+        if p.name not in SKIP and not p.name.endswith(".test.ts")
     ]
 
     results = []
