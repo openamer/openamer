@@ -45,7 +45,7 @@ export const wo = defineLocale({
     delete: 'Sëf',
     docs: 'Dokiman',
     done: 'Fini',
-    tryHint: term => `Sétit “${term}”`,
+    tryHint: term => `Sétit “${term}”`
   },
   fileMenu: {
     revealFinder: 'Soxal Finder',
@@ -60,7 +60,7 @@ export const wo = defineLocale({
     renameLabel: 'Ndox bu néew',
     deleteBody: 'Di naŋseen Trash — fii lay amr a jàm nga kóotay.',
     pathCopied: 'Chemin kópi',
-    deleteTitle: name => `Faj ${name}?`,
+    deleteTitle: name => `Faj ${name}?`
   },
   boot: {
     ready: 'OpenAmer Desktop prëgg',
@@ -69,7 +69,7 @@ export const wo = defineLocale({
       loadingSettings: 'Ka charge paramètres OpenAmer',
       loadingSessions: 'Ka charge sessions bu gaaw',
       startingDesktopConnection: 'Ka tambali koneksyon desktop',
-      startingOpenAmerDesktop: 'Ka tambali OpenAmer Desktop…',
+      startingOpenAmerDesktop: 'Ka tambali OpenAmer Desktop…'
     },
     errors: {
       backgroundExited: 'Proses OpenAmer bu stops.',
@@ -78,7 +78,7 @@ export const wo = defineLocale({
       desktopBootFailed: 'Demarrage desktop di fails',
       gatewayConnectionLost: 'Koneksion ak passerelle bi tog bu yóbbu',
       gatewaySignInRequired: 'Koneksion ak passerelle bi sàg ci biŋoy',
-      ipcBridgeUnavailable: 'Pond IPC desktop bi am dison.',
+      ipcBridgeUnavailable: 'Pond IPC desktop bi am dison.'
     },
     failure: {
       signInIncompleteTitle: 'Sa konesa n’a soxla',
@@ -87,9 +87,11 @@ export const wo = defineLocale({
       signInToRemoteGateway: 'Konesa lii baatgateway',
       identityProvider: 'mooy nyiafa bu yours',
       title: 'OpenAmer man dem',
-      description: 'Passerelle d\'arrière-plan bi man dugg. Jéemle tur de restauration yi ci asamaan. Lool bi mooy effacer sunu conversations wallu paramètres.',
+      description:
+        "Passerelle d'arrière-plan bi man dugg. Jéemle tur de restauration yi ci asamaan. Lool bi mooy effacer sunu conversations wallu paramètres.",
       remoteTitle: 'Koneksion ak passerelle à distance bi sàg ci biŋoy',
-      remoteDescription: 'Session passerelle à distance bi a fini son temps. Konektë lag bu kenn reconnecter. Lool bi mooy effacer sunu conversations wallu paramètres.',
+      remoteDescription:
+        'Session passerelle à distance bi a fini son temps. Konektë lag bu kenn reconnecter. Lool bi mooy effacer sunu conversations wallu paramètres.',
       retry: 'Yóbbu',
       repairInstall: 'Mbarete installation',
       useLocalGateway: 'Jëmnal passerelle locale bi',
@@ -98,15 +100,17 @@ export const wo = defineLocale({
       openLogs: 'Ubri logs yi',
       repairHint: 'Réparation bi relance installateur bi, te di waxtu yóbbu benn dakku yi ci benn machine bu bees.',
       signOutAndSignIn: 'Déguer & konektë',
-      remoteFailureHint: 'Jéem URL passerelle bi, konektë ci Paramètres passerelle bi, wala jëmnal passerelle locale bi.',
+      remoteFailureHint:
+        'Jéem URL passerelle bi, konektë ci Paramètres passerelle bi, wala jëmnal passerelle locale bi.',
       hideRecentLogs: 'Masqué logs récents yi',
       showRecentLogs: 'Ninna logs récents yi',
       signedInTitle: 'Konektë',
       signedInMessage: 'Rekonection à passerelle à distance…',
-      remoteSignInHint: signInLabel => `Genna ci session remote browser bi, soga foti ${signInLabel}. Jëfandiku local gateway ngir soppi backend bi.`,
-      signInWithProvider: provider => `Entré ak ${provider}`,
+      remoteSignInHint: signInLabel =>
+        `Genna ci session remote browser bi, soga foti ${signInLabel}. Jëfandiku local gateway ngir soppi backend bi.`,
+      signInWithProvider: provider => `Entré ak ${provider}`
     },
-    desktopBootFailedWithMessage: message => `Boot desktop bi gëna: ${message}`,
+    desktopBootFailedWithMessage: message => `Boot desktop bi gëna: ${message}`
   },
   notifications: {
     region: 'Baatisms',
@@ -118,7 +122,8 @@ export const wo = defineLocale({
     copyDetail: 'Kopiy kàt bu fine',
     copyDetailFailed: 'Mén àk kopiy kàt baatism',
     backendOutOfDateTitle: 'Backend bi lépp',
-    backendOutOfDateMessage: 'Backend bu OpenAmer bi dial build desktop bi, te di toromtu teg wallid. Soppi ka soxla wóot teg.',
+    backendOutOfDateMessage:
+      'Backend bu OpenAmer bi dial build desktop bi, te di toromtu teg wallid. Soppi ka soxla wóot teg.',
     installMethodUnsupportedTitle: 'Méthode installation bi ma dëm',
     updateOpenAmer: 'OpenAmer soppi',
     updateReadyTitle: 'Soppi di waxt',
@@ -127,11 +132,12 @@ export const wo = defineLocale({
       elevenLabsNeedsKey: 'ElevenLabs STT di nekk `ELEVENLABS_API_KEY`.',
       elevenLabsRejectedKey: 'OpenAmer bi rejete code API bi (401).',
       gatewayAuthFailed: 'Baakl passerelle bi a ràkk — sopp API_SERVER_KEY.',
-      methodNotAllowed: 'Serveur OpenAmer Desktop bi rejete demande bi (405 méthode non autorisée). Hazard demm OpenAmer Desktop.',
+      methodNotAllowed:
+        'Serveur OpenAmer Desktop bi rejete demande bi (405 méthode non autorisée). Hazard demm OpenAmer Desktop.',
       microphonePermission: 'Awdaris mikrofon bi deneen.',
       openaiRejectedApiKey: 'OpenAI bi rejete code API bi.',
       openaiTtsNeedsKey: 'OpenAI TTS-il doit VOICE_TOOLS_OPENAI_KEY walla OPENAI_API_KEY.',
-      openaiRejectedApiKeyWithStatus: status => `OpenAI dafa refé API key bi (${status} invalid_api_key).`,
+      openaiRejectedApiKeyWithStatus: status => `OpenAI dafa refé API key bi (${status} invalid_api_key).`
     },
     voice: {
       configureSpeechToText: 'Karamben reconaisans vocal bi ngay def mode vocal.',
@@ -150,7 +156,7 @@ export const wo = defineLocale({
       transcriptionFailed: 'Transcription vocale bi a ràkk.',
       transcriptionUnavailable: 'Bind bu kuy mi nëg yeccati.',
       tryRecordingAgain: 'Ɗal recording bu yóbbu na.',
-      unavailable: 'Kuy bu nu bees.',
+      unavailable: 'Kuy bu nu bees.'
     },
     native: {
       approvalTitle: 'Apprwobasi na yeccati.',
@@ -163,10 +169,10 @@ export const wo = defineLocale({
       turnErrorTitle: 'Fas bi a dëpp.',
       backgroundDoneTitle: 'Travay gu bëccëg a togg.',
       backgroundFailedTitle: 'Travay gu bëccëg a dëpp.',
-      creditsTitle: 'Kredits',
+      creditsTitle: 'Kredits'
     },
     more: count => `${count} yeneen ${count === 1 ? 'notification' : 'notifications'}`,
-    updateReadyMessage: count => `${count} coppite bu bees${count === 1 ? '' : 's'} jàppandi na.`,
+    updateReadyMessage: count => `${count} coppite bu bees${count === 1 ? '' : 's'} jàppandi na.`
   },
   billingBlock: {
     titleOpenamer: 'OpenAmer nëg kredits.',
@@ -174,7 +180,7 @@ export const wo = defineLocale({
     openBilling: 'Làkk billanti bi.',
     addCredits: 'Bëss kredits',
     dismiss: 'Tëmmbite',
-    titleProvider: provider => `Crédit yi jéex nañu — ${provider}`,
+    titleProvider: provider => `Crédit yi jéex nañu — ${provider}`
   },
   titlebar: {
     hideSidebar: 'Narb baat bi.',
@@ -194,7 +200,7 @@ export const wo = defineLocale({
     layoutEditorTitle: 'Modil layout — klik ⌘- remett layout la',
     minimize: 'Wàññi',
     maximize: 'Yékketi',
-    closeWindow: 'Tudd',
+    closeWindow: 'Tudd'
   },
   keybinds: {
     title: 'Raccourcis touche',
@@ -209,7 +215,7 @@ export const wo = defineLocale({
       profiles: 'Profil',
       session: 'Sesyon',
       navigation: 'Navigasiyon',
-      view: 'Wiew',
+      view: 'Wiew'
     },
     actions: {
       'keybinds.openPanel': 'Lii raccourcis clavier',
@@ -288,10 +294,10 @@ export const wo = defineLocale({
       'composer.slash': 'Men bu nyuup slash',
       'composer.help': 'Dembës bu gaaw',
       'composer.history': 'Togg popover / istorik',
-      'composer.cancel': 'Ferm popover · Generated tekti',
+      'composer.cancel': 'Ferm popover · Generated tekti'
     },
     subtitle: open => `Klicki shortcut ngir soppi ko · ${open} day foti panel bi`,
-    conflictWith: label => `Bound itam ci “${label}”`,
+    conflictWith: label => `Bound itam ci “${label}”`
   },
   language: {
     label: 'Làkk',
@@ -300,7 +306,7 @@ export const wo = defineLocale({
     saveError: 'Nàkk làkk bi daraas tekti',
     switchTo: 'Bëcc làkk',
     searchPlaceholder: 'Secc làkku…',
-    noResults: 'Làkk ci gëm dëgg bu def',
+    noResults: 'Làkk ci gëm dëgg bu def'
   },
   settings: {
     closeSettings: 'Ferm tektin',
@@ -325,11 +331,12 @@ export const wo = defineLocale({
       billing: 'Dëgg dëgg',
       notifications: 'Awaat bu gaar',
       plugins: 'Li plugin',
-      mcp: 'MCP',
+      mcp: 'MCP'
     },
     plugins: {
       title: 'Li plugin desktop',
-      blurb: 'Li extension UI nga laaj ci barrage bi — i nb packaged bu build bi, walla i dugg ci fii desktop-plugins (ci mi 包括 OpenAmer yi xiwrites). Nël bi unloads plugin diay te di teg tekk to Ingl, te di dëmb gal bu tambali.',
+      blurb:
+        'Li extension UI nga laaj ci barrage bi — i nb packaged bu build bi, walla i dugg ci fii desktop-plugins (ci mi 包括 OpenAmer yi xiwrites). Nël bi unloads plugin diay te di teg tekk to Ingl, te di dëmb gal bu tambali.',
       openFolder: 'Sàgg li fii plugins',
       rescan: 'Sëkanaat',
       reveal: 'Dugg ci manajë fii',
@@ -340,37 +347,37 @@ export const wo = defineLocale({
       kinds: {
         bundled: 'buud',
         disk: 'ci disku',
-        runtime: 'lépp aji',
+        runtime: 'lépp aji'
       },
       count: n => `${n} sampu na`,
-      manage: 'Gérer plugin agent yi',
+      manage: 'Gérer plugin agent yi'
     },
     notifications: {
       kinds: {
         credits: {
           description: 'Ngor credit bi wara ndox wala di téyi.',
-          label: 'Araf kredii',
+          label: 'Araf kredii'
         },
         approval: {
           label: 'La baara kan',
-          description: 'Am command lay dox tok nga dabo wala dusa.',
+          description: 'Am command lay dox tok nga dabo wala dusa.'
         },
         input: {
           label: 'Tidjité kan',
-          description: 'OpenAmer soxla question bi wala kàd密码 wala secret.',
+          description: 'OpenAmer soxla question bi wala kàd密码 wala secret.'
         },
         turnDone: {
           label: 'Jaawale raxas',
-          description: 'Am tourFinished ci àdd baakh OpenAmer ci àdd baakh.',
+          description: 'Am tourFinished ci àdd baakh OpenAmer ci àdd baakh.'
         },
         turnError: {
           label: 'Tour soss',
-          description: 'Am tour soss ak error.',
+          description: 'Am tour soss ak error.'
         },
         backgroundDone: {
           label: 'K fearing defisiku ci àdd baakh',
-          description: 'Am commande terminal ci àdd baakh soss.',
-        },
+          description: 'Am commande terminal ci àdd baakh soss.'
+        }
       },
       test: 'Yool test dal',
       testTitle: 'OpenAmer',
@@ -381,10 +388,11 @@ export const wo = defineLocale({
       completionSoundDesc: 'D play ci tur waat agent bi tambali. Tannou preset ci kër benn kër it here.',
       completionSoundPreview: 'Kité',
       title: 'Araf buñ',
-      intro: 'Araf buñ desktop buñ gëm na, aparti toast buñ nekk app ci. Gii di ciordinatör kan — ordinatör nu ggala ay paramètres ci yi rooftop.',
+      intro:
+        'Araf buñ desktop buñ gëm na, aparti toast buñ nekk app ci. Gii di ciordinatör kan — ordinatör nu ggala ay paramètres ci yi rooftop.',
       enableAll: 'Karbu raf buñ',
       enableAllDesc: 'Bouton maître. Lisi ci benn ngam Cutu raf buñ toh ci.',
-      focusedHint: 'Alert completion yi dañuy sotti rek su OpenAmer nekké ci background',
+      focusedHint: 'Alert completion yi dañuy sotti rek su OpenAmer nekké ci background'
     },
     sections: {
       model: 'Modèl',
@@ -394,7 +402,7 @@ export const wo = defineLocale({
       safety: 'Sécurité',
       memory: 'Mémoire & Kontext',
       voice: 'Vwa',
-      advanced: 'Avanse',
+      advanced: 'Avanse'
     },
     searchPlaceholder: {
       about: 'Ci OpenAmer Desktop',
@@ -402,36 +410,39 @@ export const wo = defineLocale({
       gateway: 'Koneksyon gateway...',
       keys: 'Rechercher clés API...',
       mcp: 'Rechercher serveurs MCP...',
-      sessions: 'Rechercher sessions archivées...',
+      sessions: 'Rechercher sessions archivées...'
     },
     modeOptions: {
       light: {
         label: 'Clair',
-        description: 'Surfaces de bureau lumineuses',
+        description: 'Surfaces de bureau lumineuses'
       },
       dark: {
         label: 'Sombre',
-        description: 'Espace de travail à faible éblouissement',
+        description: 'Espace de travail à faible éblouissement'
       },
       system: {
         label: 'Système',
-        description: 'Suivre l’apparence du système',
-      },
+        description: 'Suivre l’apparence du système'
+      }
     },
     appearance: {
       title: 'Apparence',
-      intro: 'Ce sont des préférences d’affichage réservées au bureau. Le mode contrôle la luminosité ; le thème contrôle la palette d’accentuation et le style du chat.',
+      intro:
+        'Ce sont des préférences d’affichage réservées au bureau. Le mode contrôle la luminosité ; le thème contrôle la palette d’accentuation et le style du chat.',
       colorMode: 'Mode de couleur',
       colorModeDesc: 'Choisissez un mode fixe ou laissez OpenAmer suivre le réglage de votre système.',
       toolViewTitle: 'Affichage des appels d’outils',
-      toolViewDesc: 'Produit masque les charges utiles brutes des outils ; Technique affiche toutes les entrées et sorties.',
+      toolViewDesc:
+        'Produit masque les charges utiles brutes des outils ; Technique affiche toutes les entrées et sorties.',
       uiScaleTitle: 'Échelle de l’interface',
       translucencyTitle: 'Translucidité des fenêtres',
       translucencyDesc: 'Voyez votre bureau à travers toute la fenêtre. macOS et Windows uniquement.',
       backdropTitle: 'Arrière-plan du chat',
       backdropDesc: 'L’image pâle de la statue derrière la conversation.',
       embedsTitle: 'Enrobage en ligne',
-      embedsDesc: 'Aperçus riches se chargent depuis des sites tiers (YouTube, X, …). Soow affiche un espace réservé jusqu\'à ce que vous autorisiez chacun ; Dal les charge automatiquement ; Ñu off conserve les liens simples.',
+      embedsDesc:
+        "Aperçus riches se chargent depuis des sites tiers (YouTube, X, …). Soow affiche un espace réservé jusqu'à ce que vous autorisiez chacun ; Dal les charge automatiquement ; Ñu off conserve les liens simples.",
       embedsAsk: 'Soow',
       embedsAlways: 'Dal',
       embedsOff: 'Ñu off',
@@ -442,7 +453,8 @@ export const wo = defineLocale({
       themeTitle: 'Li témé',
       themeDesc: 'Kolorama desktop yi soley. Mod ou sala di soxla.',
       installTitle: 'Install bu VS Code',
-      installDesc: 'Paste l\'IDextension Marketplace (eg `dracula-theme.theme-dracula`) konu dakone li témé a ngi tradi na palette desktop.',
+      installDesc:
+        "Paste l'IDextension Marketplace (eg `dracula-theme.theme-dracula`) konu dakone li témé a ngi tradi na palette desktop.",
       installPlaceholder: 'ank.cloneur.extension',
       installing: 'Installation…',
       installError: 'Wallu nga install téma bi.',
@@ -450,7 +462,8 @@ export const wo = defineLocale({
       importedBadge: 'Importé',
       pet: {
         title: 'Ndox',
-        intro: 'Adopte yi masc manim petdex mi lay dugg ci kanam OpenAmer, di bu bëccëgg — ndox lay nga xala, di bëccëgg ci nus, di dôl nga xam xam te erros.',
+        intro:
+          'Adopte yi masc manim petdex mi lay dugg ci kanam OpenAmer, di bu bëccëgg — ndox lay nga xala, di bëccëgg ci nus, di dôl nga xam xam te erros.',
         restartHint: 'Pet bi dawul wañ ci gaaw yi lew di feature bi nuddoŋ. Tur OpenAmer, lii k IIS dial ba fii benn.',
         on: 'Lale',
         off: 'Kàk',
@@ -483,13 +496,14 @@ export const wo = defineLocale({
         adoptFailed: slug => `Mënul ñu adopt ${slug}`,
         uninstallFailed: slug => `Mënul ñu uninstall ${slug}`,
         renameFailed: slug => `Mënul ñu soppi turu ${slug}`,
-        exportFailed: slug => `Mënul ñu export ${slug}`,
+        exportFailed: slug => `Mënul ñu export ${slug}`
       },
-      uiScaleDesc: (percent: number) => `Yékketi walla wàññi mbind mi ak control yi ci app bi yépp. Cmd/Ctrl ak +, - ak 0 itam day liggéey. Légui: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `Yékketi walla wàññi mbind mi ak control yi ci app bi yépp. Cmd/Ctrl ak +, - ak 0 itam day liggéey. Légui: ${percent}%.`,
       embedsReset: (count: number) => `Delloosi ${count} yi ñu may ${count === 1 ? 'service' : 'services'}`,
       themeProfileNote: profile => `Soxla nañu ko ci profil ${profile} — profil bu nekk am na temaam`,
       installButton: 'Samp',
-      installed: name => `Install nañu “${name}”.`,
+      installed: name => `Install nañu “${name}”.`
     },
     about: {
       versionUnavailable: 'WiiSun bu baale',
@@ -516,7 +530,7 @@ export const wo = defineLocale({
       branchCommit: (branch, commit) => `Penc ${branch} · Commit ${commit}`,
       minAgo: count => `${count} simili ci ginnaaw`,
       hoursAgo: count => `${count} waxtu ci ginnaaw`,
-      daysAgo: count => `${count} fan ci ginnaaw`,
+      daysAgo: count => `${count} fan ci ginnaaw`
     },
     config: {
       none: 'Wone',
@@ -532,7 +546,8 @@ export const wo = defineLocale({
       imported: 'Configuration bi entre.',
       invalidJson: 'Configuration JSON bi di valide.',
       keepAwakeTitle: 'Hay kompi bi waxtu',
-      keepAwakeDesc: 'Balki machine bi soxla, don travaux bu yóbban wala travaux bu ndox di yeem ci kow. Écran bi waral di gloom.',
+      keepAwakeDesc:
+        'Balki machine bi soxla, don travaux bu yóbban wala travaux bu ndox di yeem ci kow. Écran bi waral di gloom.'
     },
     credentials: {
       pasteKey: 'Coller clef',
@@ -542,13 +557,13 @@ export const wo = defineLocale({
       remove: 'Jéem',
       getKey: 'Jot clef',
       saving: 'Ŋale...',
-      pasteLabelKey: label => `Dugal caabi ${label}`,
+      pasteLabelKey: label => `Dugal caabi ${label}`
     },
     gateway: {
       cloudNoAgents: {
         before: 'Doomi ngi def ci kont bi. Sos benn doomi ci',
         linkText: 'portal OpenAmer',
-        after: ', buug ci refresh.',
+        after: ', buug ci refresh.'
       },
       cloudRefresh: 'Buug',
       cloudConnect: 'Konee',
@@ -574,8 +589,9 @@ export const wo = defineLocale({
       inheritDesc: 'Jay wann override bi ci profil bi, duga i s ist hil koneksyon default bi.',
       remoteTitle: 'Pasey doole',
       remoteDesc: 'Konekso shell desktop bi ci backend OpenAmer doole bi.',
-      remoteAuthHint: 'Pasey ki dund lor sirwiis bi i sthil OAuth wala ndoximeelog konti ak mot de passe; pasey ki dund lor rasin sama bi dëmë nëkk session token.',
-      cloudDesc: 'Konekso ba bene OpenAmer Cloud waas, duga tay agent yi teyec koy compte bi — URL bi n\'i yeel paste.',
+      remoteAuthHint:
+        'Pasey ki dund lor sirwiis bi i sthil OAuth wala ndoximeelog konti ak mot de passe; pasey ki dund lor rasin sama bi dëmë nëkk session token.',
+      cloudDesc: "Konekso ba bene OpenAmer Cloud waas, duga tay agent yi teyec koy compte bi — URL bi n'i yeel paste.",
       cloudSignIn: 'Konekso fi OpenAmer Cloud',
       cloudSignedIn: 'Konekso na fi OpenAmer Cloud',
       cloudNeedsSignIn: 'Konekso fi OpenAmer Cloud waas ngi man saba agent yi teyec koy compte bi.',
@@ -590,12 +606,14 @@ export const wo = defineLocale({
       unavailableDesc: 'Pont IPC desktop mi lay wone paramètre yi gateway.',
       title: 'Liaison gateway',
       envOverride: 'Rëpp env',
-      intro: 'Par defaut, OpenAmer Desktop di demm gateway local bu bees. Sës koy gateway remote nga bës app bi kontrola backend OpenAmer bi lay MRC koy machine bu bees wala koy proxy bu doy but la. Tey profil ci suuf tey di fay hôte remote bu bees.',
+      intro:
+        'Par defaut, OpenAmer Desktop di demm gateway local bu bees. Sës koy gateway remote nga bës app bi kontrola backend OpenAmer bi lay MRC koy machine bu bees wala koy proxy bu doy but la. Tey profil ci suuf tey di fay hôte remote bu bees.',
       appliesTo: 'Sërlu',
       allProfiles: 'Profil bu bees',
       defaultConnection: 'Connexion default bi ngir profil yépp yu amul override',
       envOverrideTitle: 'Variables d’environnement di kontrol session desktop bi.',
-      envOverrideDesc: 'Tomm OPENAMER_DESKTOP_REMOTE_URL wala OPENAMER_DESKTOP_REMOTE_TOKEN nga koy sërli paramètre bi énk ci suuf.',
+      envOverrideDesc:
+        'Tomm OPENAMER_DESKTOP_REMOTE_URL wala OPENAMER_DESKTOP_REMOTE_TOKEN nga koy sërli paramètre bi énk ci suuf.',
       signOut: 'Denu',
       authTitle: 'Jàmm',
       authSignedInPassword: 'Gateway bi diul nopp ak bala. Nga kɔn; ses bi teg ci tere yagal.',
@@ -609,7 +627,8 @@ export const wo = defineLocale({
       saveForRestart: 'Di saves ban teg boot bi.',
       saveAndReconnect: 'Di saves kɔn aŋ benn.',
       diagnostics: 'Andiagnostic',
-      diagnosticsDesc: 'Fii `desktop.log` ci manager fichier bu — naka nga yecc useful ci kasaar gateway bi defi to start.',
+      diagnosticsDesc:
+        'Fii `desktop.log` ci manager fichier bu — naka nga yecc useful ci kasaar gateway bi defi to start.',
       openLogs: 'Sos journal bi',
       incompleteTitle: 'Remote gateway bi man jaali',
       incompleteSignIn: 'Tudd URL remote kɔn sa yoñ nga passe ci remote.',
@@ -631,13 +650,16 @@ export const wo = defineLocale({
       applyFailed: 'Nii amul apply paramètres bu gateway.',
       saveFailed: 'Nii amul saves paramètres bu gateway.',
       sshTitle: 'Koneksyon par SSH',
-      sshDesc: '`OpenAmer` bi demara ci machine lays par SSH, di danger teul le tunnel bu app bi ci bi — làmara nkong laye t nia expose. Dugg SSH par clé du host bi doit marcher.',
+      sshDesc:
+        '`OpenAmer` bi demara ci machine lays par SSH, di danger teul le tunnel bu app bi ci bi — làmara nkong laye t nia expose. Dugg SSH par clé du host bi doit marcher.',
       sshTrustHint: 'Clé bu host bi premier topp o di confiance, di épinglé; tout modification bu yi la stopper.',
       sshHostTitle: 'Hôte',
       sshHostDesc: '`user@host`, wala alias Host ci `~/.ssh/config`.',
       sshHostPick: 'Choisir un hôte…',
-      sshErrNotInstalled: 'OpenAmer nggen tey ñi ñëw. Install lii tey (`curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh`) wala tekki path OpenAmer.',
-      sshErrPlatform: 'Plateforme distante nëgg bu bees. Mode SSH OpenAmer Desktop supporting Linux, macOS, Windows tey ñi ñëw.',
+      sshErrNotInstalled:
+        'OpenAmer nggen tey ñi ñëw. Install lii tey (`curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh`) wala tekki path OpenAmer.',
+      sshErrPlatform:
+        'Plateforme distante nëgg bu bees. Mode SSH OpenAmer Desktop supporting Linux, macOS, Windows tey ñi ñëw.',
       sshErrTimeout: 'Kaa SSH konngala. Hôte bi diay tey walla ndox.',
       sshErrUpdateRequired: 'Actualise OpenAmer tey ñi ñëw bala ngë Connecting Desktop SSH.',
       sshErrUnknown: 'Kaa SSH konngala.',
@@ -659,9 +681,12 @@ export const wo = defineLocale({
       sshButtonsHint: 'Waxtaan di mbolot ci nex topp bi. Konekt di topp-ci di leach.',
       sshIncompleteHost: 'Dugg ñaaf SSH bala kì konekt.',
       sshErrUnreachable: 'Mëgg nga dëgg ñaaf bi ci SSH. Kontol ñaaf, poort, ak rezo.',
-      sshErrAuth: 'Authentication SSH bi dikk naka. Rëkk sa kle ci ssh-agent (ssh-add), wallu defar IdentityFile ci ~/.ssh/config — OpenAmer di lii ssh ci nekk bu musale.',
-      sshErrHostKey: 'Kle ñaaf bi mooy mbir buud bu ngone yóbbu. Dop bu bis bu kër nga soxla, demm ba tir ssh-keygen -R <host> wallu topp konekt.',
-      profileConnection: profile => `Connexion bi jëfandiku nañu ko rek su “${profile}” nekké profil bi active. Tànnal Use default gateway ngir dindi override bi.`,
+      sshErrAuth:
+        'Authentication SSH bi dikk naka. Rëkk sa kle ci ssh-agent (ssh-add), wallu defar IdentityFile ci ~/.ssh/config — OpenAmer di lii ssh ci nekk bu musale.',
+      sshErrHostKey:
+        'Kle ñaaf bi mooy mbir buud bu ngone yóbbu. Dop bu bis bu kër nga soxla, demm ba tir ssh-keygen -R <host> wallu topp konekt.',
+      profileConnection: profile =>
+        `Connexion bi jëfandiku nañu ko rek su “${profile}” nekké profil bi active. Tànnal Use default gateway ngir dindi override bi.`,
       cloudTitle: 'Niiru OpenAmer',
       cloudSignInTitle: 'Niiru OpenAmer',
       cloudOrgRole: role => `Rôle: ${role}`,
@@ -671,7 +696,7 @@ export const wo = defineLocale({
       authNeedsOauth: provider => `Gateway bi jëfandiku OAuth. Entré ak ${provider} ngir autoriser app desktop bi.`,
       existingToken: value => `Token bi am na ${value}`,
       connectedTo: (baseUrl, version) => `Connecté ak ${baseUrl}${version ? ` · OpenAmer ${version}` : ''}`,
-      sshReachable: (host, platform) => `Am na: ${host} (${platform}) — OpenAmer gise na ko`,
+      sshReachable: (host, platform) => `Am na: ${host} (${platform}) — OpenAmer gise na ko`
     },
     envActions: {
       credentialActions: 'Ayyati identification',
@@ -682,7 +707,7 @@ export const wo = defineLocale({
       replace: 'Rëpp',
       set: 'Ɗef',
       clear: 'Tomm',
-      actionsFor: label => `Action yi ngir ${label}`,
+      actionsFor: label => `Action yi ngir ${label}`
     },
     mcp: {
       reloadFailed: 'Changement MCP tees la',
@@ -716,22 +741,23 @@ export const wo = defineLocale({
       gatewayUnavailableTitle: 'Gateway nëgg bu bees',
       gatewayUnavailableMessage: 'Reconnecte gateway bi bala nakaat MCP.',
       reloadedTitle: 'Outils MCP ñiiw rechargé',
-      reloadedMessage: 'SchémasPresenter les chaînes de l’interface en wolof, en conservant les termes techniques et les chemins de fichiers tels quels.',
+      reloadedMessage:
+        'SchémasPresenter les chaînes de l’interface en wolof, en conservant les termes techniques et les chemins de fichiers tels quels.',
       catalogEmpty: 'Budin katalog bi di nu seen.',
-      catalogInstalled: 'L\'installer',
-      catalogEnabled: 'L\'active',
+      catalogInstalled: "L'installer",
+      catalogEnabled: "L'active",
       catalogNeedsInstall: 'Sos build',
       catalogInstall: 'Installer',
       catalogInstalling: 'Installation...',
       catalogEnvRequired: 'Fii valeurs obligatoires raxas ci installation.',
       statusConnecting: 'Connexion…',
-      statusNeedsAuth: 'Sos s\'authentifier',
+      statusNeedsAuth: "Sos s'authentifier",
       statusError: 'Erreur',
       statusOff: 'Éteint',
       allServers: 'Serveurs yi',
       authenticatedTitle: 'Authentifié',
       waitingForBrowser: 'Ndoy browser…',
-      authenticate: 'S\'authentifier',
+      authenticate: "S'authentifier",
       unsavedConnect: 'Non enregistré — katale `mcp.json` ngay connexion.',
       noOutput: 'Sortie bi di topp.',
       savedMessage: name => `${name} dina jëfe gannaaw yebaatug MCP.`,
@@ -744,19 +770,21 @@ export const wo = defineLocale({
       catalogInstallStarted: name => `Instale ${name}... su jeexee dafay jëf ci sesiyoŋ yu bees.`,
       catalogInstallFailed: name => `Mënul instale ${name}`,
       catalogEnvPrompt: name => `${name} soxla na ay xibaar yu wóoral sa dugg`,
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} suqali nañu ko`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} suqali nañu ko`,
       authenticatedMessage: (server, count) => `${server}: ${count} jumtukaay`,
       enableTool: tool => `Aktive ${tool}`,
-      disableTool: tool => `Dëkk ${tool}`,
+      disableTool: tool => `Dëkk ${tool}`
     },
     keys: {
       loading: 'Nakaat les clés API ak les credentials...',
       failedLoad: 'Les clés API a nakaat ci seen',
-      empty: 'Bëccëg tey categoria bi nggen.',
+      empty: 'Bëccëg tey categoria bi nggen.'
     },
     model: {
       loading: 'Chargement configuration modèle...',
-      appliesDesc: 'Li di s\'appliquer sessions yi nu. Use modèle picker bi ci composer bi changer chat actif bi rapidement.',
+      appliesDesc:
+        "Li di s'appliquer sessions yi nu. Use modèle picker bi ci composer bi changer chat actif bi rapidement.",
       provider: 'Fournisseur',
       model: 'Modèl',
       applying: 'Ŋu bë...',
@@ -777,43 +805,45 @@ export const wo = defineLocale({
       tasks: {
         vision: {
           label: 'Yaram',
-          hint: 'Analyse d\'image',
+          hint: "Analyse d'image"
         },
         web_extract: {
           label: 'Extraction web',
-          hint: 'Résumé de page',
+          hint: 'Résumé de page'
         },
         compression: {
           label: 'Kompansi',
-          hint: 'Kondensasi kontekstu',
+          hint: 'Kondensasi kontekstu'
         },
         skills_hub: {
           label: 'Manjew kompètans',
-          hint: 'Rëccëg kompètans',
+          hint: 'Rëccëg kompètans'
         },
         approval: {
           label: 'Apwobasyon',
-          hint: 'Apwobasyon otomatik intelligent',
+          hint: 'Apwobasyon otomatik intelligent'
         },
         mcp: {
           hint: 'Acheminement zory MCP',
-          label: 'MCP',
+          label: 'MCP'
         },
         title_generation: {
           label: 'Jenr tit',
-          hint: 'Titru sesyon',
+          hint: 'Titru sesyon'
         },
         curator: {
           label: 'Ëmfeel',
-          hint: 'Samsul itilizasyon kompètans',
-        },
-      },
+          hint: 'Samsul itilizasyon kompètans'
+        }
+      }
     },
     sessions: {
       autoArchiveFailed: 'Impossible de mettre à jour l’archivage automatique',
       defaultDirTitle: 'Répertoire par défaut du projet',
-      defaultDirDesc: 'Les nouvelles sessions démarrent dans ce dossier sauf si vous en choisissez un autre. Laissez-le vide pour utiliser votre répertoire personnel.',
-      defaultDirUpdated: 'Répertoire par défaut du projet mis à jour — commencez une nouvelle discussion (Ctrl/⌘+N) pour l’appliquer',
+      defaultDirDesc:
+        'Les nouvelles sessions démarrent dans ce dossier sauf si vous en choisissez un autre. Laissez-le vide pour utiliser votre répertoire personnel.',
+      defaultDirUpdated:
+        'Répertoire par défaut du projet mis à jour — commencez une nouvelle discussion (Ctrl/⌘+N) pour l’appliquer',
       change: 'Modifier',
       choose: 'Choisir',
       clear: 'Effacer',
@@ -825,19 +855,21 @@ export const wo = defineLocale({
       clearDirFailed: 'Impossible d’effacer le répertoire par défaut',
       loading: 'Dembar seans archivé…',
       archivedTitle: 'Seans archivé',
-      archivedIntro: 'Seans archivé biq hidden ngi ci sidebar, waaw messagesou gëm gis. Ctrl/⌘-click bi chat ci sidebar ba kàngne ko archivé.',
+      archivedIntro:
+        'Seans archivé biq hidden ngi ci sidebar, waaw messagesou gëm gis. Ctrl/⌘-click bi chat ci sidebar ba kàngne ko archivé.',
       emptyArchivedTitle: 'Naka benn seans archivé',
       emptyArchivedDesc: 'Archivé chat ba tambali ko ci kàt.',
       unarchive: 'Désarchivé',
       deletePermanently: 'Supprimé defini',
       restored: 'Restauré',
       autoArchiveTitle: 'Archivé automatique chats inveter',
-      autoArchiveDesc: 'Archivé automatiquement chats ou ngi touchi te yore waas. Chats épinglés档案k denna archivé, nothing bi deleté — seans archivé dëgg dóbbi ci kàt.',
+      autoArchiveDesc:
+        'Archivé automatiquement chats ou ngi touchi te yore waas. Chats épinglés档案k denna archivé, nothing bi deleté — seans archivé dëgg dóbbi ci kàt.',
       autoArchiveDaysLabel: 'Archivé après',
       autoArchiveDaysUnit: 'Bës bu lexer',
       messages: count => `${count} ${count === 1 ? 'message' : 'messages'}`,
       deleteConfirm: title => `Dindi "${title}" ba fàww? Lii mënul ñu sàkkal ko`,
-      defaultsTo: label => `Lii mooy ${label} ci default.`,
+      defaultsTo: label => `Lii mooy ${label} ci default.`
     },
     toolsets: {
       loadingConfig: 'Chargement de la configuration',
@@ -888,8 +920,9 @@ export const wo = defineLocale({
         inUse: 'Bu utilisation',
         selectedTitle: 'Backend bi selleckoo',
         needsSetupHint: 'Yoo nekk-s chooser backend bi tamà — commandes yi thaw dëgg konfigur bi completed.',
-        selectedMessage: backend => `Ndigali palanteeru ndigal yi dañuy dox léegi jaar ci ${backend}. Dafay jëfe ci sesiyoŋ yu bees.`,
-        failedSelect: backend => `Tànn ${backend} antuwul`,
+        selectedMessage: backend =>
+          `Ndigali palanteeru ndigal yi dañuy dox léegi jaar ci ${backend}. Dafay jëfe ci sesiyoŋ yu bees.`,
+        failedSelect: backend => `Tànn ${backend} antuwul`
       },
       savedMessage: key => `Yeesal nañu ${key}.`,
       removedMessage: key => `Dindinañu ${key}.`,
@@ -900,7 +933,8 @@ export const wo = defineLocale({
       selectedMessage: provider => `${provider} dox na léegi.`,
       failedSelect: provider => `Amul woon beneen ngir tànn ${provider}`,
       openamerAuthNeededMessage: provider => `${provider} aar nañu ko, waaye du dox ba nga dugg ci dalu OpenAmer.`,
-      postSetupHint: step => `Backend bi soxla install bu benn yoon (${step}). Day dox ci machine bi — mën na jël ay minute`,
+      postSetupHint: step =>
+        `Backend bi soxla install bu benn yoon (${step}). Day dox ci machine bi — mën na jël ay minute`,
       postSetupCompleteMessage: step => `Samp nañu ${step}.`,
       postSetupErrorMessage: step => `Xool log ${step} bi.`,
       postSetupFailed: step => `Amul woon beneen ngir doxal setup ${step}`,
@@ -910,7 +944,7 @@ export const wo = defineLocale({
       failedSelectCapability: provider => `Tëral ${provider} antuwul`,
       modelCount: count => `Royukaayu ${count}${count === 1 ? '' : 's'}`,
       modelSelectedMessage: model => `${model} dafay jëfe ci sesiyoŋ yu bees.`,
-      failedSelectModel: model => `Tànn ${model} antuwul`,
+      failedSelectModel: model => `Tànn ${model} antuwul`
     },
     providers: {
       disconnectInTerminal: 'Bés kàtak (lance la commande de suppression dans le terminal)',
@@ -920,12 +954,13 @@ export const wo = defineLocale({
       noKeysMatch: 'Naka benn provider match bu search bu yi.',
       localEndpoint: {
         title: 'Endo local / endpoint personnalisé',
-        description: 'Bokk OpenAmer ci endpoint OpenAI-compatible rekk (Zyphra, vLLM, llama.cpp, Ollama, etc).',
+        description: 'Bokk OpenAmer ci endpoint OpenAI-compatible rekk (Zyphra, vLLM, llama.cpp, Ollama, etc).'
       },
       loading: 'Dembar providers...',
       connectAccount: 'Konek yi konto',
       haveApiKey: 'Doy mo klu API?',
-      intro: 'Konek-ni ak abònman — n shouldn klu API kene ko kopye. OpenAmer di k\'Or batel konèksyon pou ndox, hapa nan aplikasyon.',
+      intro:
+        "Konek-ni ak abònman — n shouldn klu API kene ko kopye. OpenAmer di k'Or batel konèksyon pou ndox, hapa nan aplikasyon.",
       connected: 'Konek',
       collapse: 'Fanne',
       connectAnother: 'Konek yi lòm fournissè',
@@ -934,13 +969,14 @@ export const wo = defineLocale({
       removeConfirm: provider => `Dindi ${provider}?`,
       removeExternalGeneric: provider => `${provider}, CLI bu boppam moo koy saytu — fa nga koy dindee.`,
       removeKeyManaged: provider => `${provider} dañu ko jekkale ak caabi API. Dindil ko ci Caabi API yi.`,
-      removeTerminalConfirm: (provider, command) => `Dindi ${provider}? Lii day doxal "${command}" ci terminal bi ngir dindi credential bi.`,
+      removeTerminalConfirm: (provider, command) =>
+        `Dindi ${provider}? Lii day doxal "${command}" ci terminal bi ngir dindi credential bi.`,
       removeTerminalRunning: provider => `Day doxal ${provider} disconnect ci terminal bi…`,
       removedMessage: provider => `Dindinañu ${provider}.`,
-      failedRemove: provider => `Amul woon beneen ngir dindi ${provider}`,
+      failedRemove: provider => `Amul woon beneen ngir dindi ${provider}`
     },
     fieldLabels: FIELD_LABELS,
-    fieldDescriptions: FIELD_DESCRIPTIONS,
+    fieldDescriptions: FIELD_DESCRIPTIONS
   },
   skills: {
     tabSkills: 'Kompétans',
@@ -959,7 +995,8 @@ export const wo = defineLocale({
     noDescription: 'Diloo mbir yeem.',
     configured: '脙gañ',
     needsKeys: 'Dul keys',
-    visionModelHint: 'Vision lay lay konfigirasiyon auxiliary model bu ngay — model bu fay image di picked ci seen bi, mbir per provider.',
+    visionModelHint:
+      'Vision lay lay konfigirasiyon auxiliary model bu ngay — model bu fay image di picked ci seen bi, mbir per provider.',
     visionModelLink: 'Choose model Vision ci Paramètres → Modèles',
     skillsLoadFailed: 'Kompétansu def tog guAtomic',
     toolsetsRefreshFailed: 'Ndox toolset bi ndoxul teɓ.',
@@ -977,7 +1014,7 @@ export const wo = defineLocale({
     provenance: {
       agent: 'Jàng',
       bundled: 'Mbir def',
-      hub: 'Liased',
+      hub: 'Liased'
     },
     changesApplyNewSessions: 'Soxla di teg session bu mag.',
     skillUpdated: 'Kourjale bi woy.',
@@ -1010,7 +1047,7 @@ export const wo = defineLocale({
       trust: {
         builtin: 'built-in',
         trusted: 'ñu ndim',
-        community: 'keb-keb',
+        community: 'keb-keb'
       },
       verdictSafe: 'Teey saf',
       verdictCaution: 'Tiis',
@@ -1030,7 +1067,7 @@ export const wo = defineLocale({
       timedOut: sources => `Diir bi jeex na: ${sources}`,
       findings: count => `${count} giseef${count === 1 ? '' : 's'}`,
       installStarted: name => `Mi ngi samp ${name}...`,
-      uninstallStarted: name => `Mi ngi dindi ${name}...`,
+      uninstallStarted: name => `Mi ngi dindi ${name}...`
     },
     tabMcp: 'MCP',
     toolsetsEnabled: (enabled, total) => `${enabled}/${total} mbooloom jumtukaay yu suqalikoo`,
@@ -1062,9 +1099,10 @@ export const wo = defineLocale({
     pluginsSearchFailed: 'Sëttal GitHub bi amul woon beneen',
     pluginsDiscoverAction: query => `Sëttal "${query}" ci GitHub`,
     pluginsDiscoverResults: (n, query) => `${n} repo yi ñu tëral openamer-plugin ngir "${query}"`,
-    pluginsDiscoverEmpty: query => `Amul lu nekk ci GitHub ngir "${query}" — sëttal bi day jël rek repository yi am openamer-plugin topic, te sëttal GitHub bu amul authentication am na limit. Installal owner/repo bu dëggu ci kaw`,
+    pluginsDiscoverEmpty: query =>
+      `Amul lu nekk ci GitHub ngir "${query}" — sëttal bi day jël rek repository yi am openamer-plugin topic, te sëttal GitHub bu amul authentication am na limit. Installal owner/repo bu dëggu ci kaw`,
     pluginsStatusInactive: 'amul action',
-    pluginsToggleFailed: 'Amul woon beneen ngir soppi état plugin bi',
+    pluginsToggleFailed: 'Amul woon beneen ngir soppi état plugin bi'
   },
   starmap: {
     title: 'Kàrte ya mbir',
@@ -1080,7 +1118,8 @@ export const wo = defineLocale({
     emptyTitle: 'Dara fàgg ko si jàng',
     emptyDesc: 'Wxt OpenAmer lay dox skills ak mbir buNd yërës, di seen appeared ci kàrte bi.',
     share: 'Jàmm kàrte',
-    shareHint: 'Kopi kood bi lay jàmm kàrte bi, wala koll kood mbaat wóot karg kàrte. Li man doy xool bu xërës, amaala mbir walla skill buNd.',
+    shareHint:
+      'Kopi kood bi lay jàmm kàrte bi, wala koll kood mbaat wóot karg kàrte. Li man doy xool bu xërës, amaala mbir walla skill buNd.',
     shareTitle: 'Import / export kàrte',
     sharePlaceholder: 'Koll kood ya kàrte…',
     copy: 'Kopi kood ya kàrte',
@@ -1091,7 +1130,7 @@ export const wo = defineLocale({
     importedBadge: 'Kaarta woy importé',
     resetToMine: 'Dugg ci kaarta sama',
     subtitle: (nodes, clusters) => `${nodes} mën-mën ci ${clusters} xeet`,
-    importSuccess: nodes => `Yeb na kàrt bu am ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`,
+    importSuccess: nodes => `Yeb na kàrt bu am ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`
   },
   agents: {
     close: 'Tagar agent yi',
@@ -1121,7 +1160,7 @@ export const wo = defineLocale({
     ageDays: days => `${days} fan ci ginnaaw`,
     durationSeconds: seconds => `${seconds} saa`,
     durationMinutes: (minutes, seconds) => `${minutes} simili ${seconds} saa`,
-    tokens: value => `${value} xaaji kàddu`,
+    tokens: value => `${value} xaaji kàddu`
   },
   commandCenter: {
     close: 'Tagar foon balaf',
@@ -1150,7 +1189,7 @@ export const wo = defineLocale({
       generatedTag: 'Dafa jënd',
       adoptFailed: 'Mbindu dooy ragal bi.',
       toggleFailed: 'Mbindu ub toggler ragal bi.',
-      noneAvailable: 'Rabal mbir ndox — tub nal ci biir koni di installer.',
+      noneAvailable: 'Rabal mbir ndox — tub nal ci biir koni di installer.'
     },
     generatePet: {
       title: 'Genere yi mbir',
@@ -1179,7 +1218,7 @@ export const wo = defineLocale({
       referenceImageInvalid: 'Mene dun read ndiim references bi. Jéem PNG, JPG, WebP wala GIF.',
       adopt: 'Mbool',
       startOver: 'Tambali',
-      hatchRow: (_state, done, total) => `Di rëdd kaadar ${done} ci ${total}…`,
+      hatchRow: (_state, done, total) => `Di rëdd kaadar ${done} ci ${total}…`
     },
     installTheme: {
       title: 'Daal thème…',
@@ -1191,7 +1230,7 @@ export const wo = defineLocale({
       install: 'Daal',
       installing: 'Daa...',
       installed: 'Daa na',
-      installs: count => `${count} yooni samp`,
+      installs: count => `${count} yooni samp`
     },
     settingsFields: 'Mayo settings bi',
     mcpServers: 'Serveurs MCP',
@@ -1200,49 +1239,49 @@ export const wo = defineLocale({
       maintenance: 'Entretien',
       sessions: 'Ndox sessions',
       system: 'Sistèm',
-      usage: 'Itilizasyon',
+      usage: 'Itilizasyon'
     },
     sectionDescriptions: {
       maintenance: 'Diagnostik, kopye sekou, kuratè, ak done memwar',
       sessions: 'Chèche epi jere sesyon yo',
       system: 'Estati, journal, ak aksyon sistèm',
-      usage: 'Aktivite token, pri, ak konpetans nan tan',
+      usage: 'Aktivite token, pri, ak konpetans nan tan'
     },
     nav: {
       newChat: {
         title: 'Sesyon buub',
-        detail: 'Kòmanse yon sesyon tout fre',
+        detail: 'Kòmanse yon sesyon tout fre'
       },
       settings: {
         title: 'Paramèt',
-        detail: 'Konfigire OpenAmer Desktop',
+        detail: 'Konfigire OpenAmer Desktop'
       },
       skills: {
         title: 'Kapabilite',
-        detail: 'Konpetans, zouti, ak sèvè MCP',
+        detail: 'Konpetans, zouti, ak sèvè MCP'
       },
       messaging: {
         title: 'Mesaj',
-        detail: 'Konfigire Telegram, Slack, Discord, ak plis',
+        detail: 'Konfigire Telegram, Slack, Discord, ak plis'
       },
       artifacts: {
         title: 'Artefak',
-        detail: 'Gade pwodiksyon ki fèt',
-      },
+        detail: 'Gade pwodiksyon ki fèt'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'Pann sesyon',
-        detail: 'Chèche, fikse, epi jere sesyon yo',
+        detail: 'Chèche, fikse, epi jere sesyon yo'
       },
       system: {
         title: 'Pann sistèm',
-        detail: 'Estati pasaj, journal, redrayane/mizajou',
+        detail: 'Estati pasaj, journal, redrayane/mizajou'
       },
       usage: {
         title: 'Pañeis d’Uso',
-        detail: 'Token, prij, aktivité skil',
-      },
+        detail: 'Token, prij, aktivité skil'
+      }
     },
     providerNavigate: 'Navigue',
     providerSessions: 'Sesion',
@@ -1325,14 +1364,14 @@ export const wo = defineLocale({
       resetConfirm: target => `Màbb ${target}? Mënuloo delloo ginnaaw jëf jii.`,
       resetDone: files => `Màbb nañu ${files}.`,
       actionStarted: name => `${name} tàmbali na — di topp bindu xew-xew yi...`,
-      actionFailed: name => `${name} mënuñu koo tàmbali`,
+      actionFailed: name => `${name} mënuñu koo tàmbali`
     },
     startInBranch: branch => `Waxtaan wu bees ci ${branch}`,
     openamerActiveSessions: (version, count) => `OpenAmer ${version} · Sesiyoŋ yu dox ${count}`,
     days: count => `${count} fan`,
     actualCost: cost => `ci dëgg ${cost}`,
     noUsage: period => `Amul jëfandikoo ci ${period} fan yi weesu.`,
-    actions: count => `${count} jëf`,
+    actions: count => `${count} jëf`
   },
   messaging: {
     search: 'Rëpp mesaanji...',
@@ -1347,7 +1386,7 @@ export const wo = defineLocale({
       not_configured: 'Soxla na jekk-jekkal',
       pending_restart: 'Soxla na tàmbaliwaat',
       retrying: 'Mi ngi jéemaat',
-      startup_failed: 'Tàmbali bi antuwul',
+      startup_failed: 'Tàmbali bi antuwul'
     },
     unknown: 'Xameesuko',
     hintPendingRestart: 'Tàmbaliwaatal buntub jokkoo bi ci banqaasu nekkin bi ngir jëfandikoo coppite bii.',
@@ -1360,7 +1399,8 @@ export const wo = defineLocale({
     required: 'War na am',
     recommended: 'Ñu digle',
     advanced: count => `Yu xóot (${count})`,
-    noTokenNeeded: 'Dëkkukaay bii soxlawul benn jeton fii. Jëfandikool gindikaayu samp bi ci kaw, ba noppi suqali ko ci suuf.',
+    noTokenNeeded:
+      'Dëkkukaay bii soxlawul benn jeton fii. Jëfandikool gindikaayu samp bi ci kaw, ba noppi suqali ko ci suuf.',
     enabled: 'Suqali nañu ko',
     disabled: 'Suuxal nañu ko',
     unsavedChanges: 'Soppi yu ñu dencagul',
@@ -1386,127 +1426,126 @@ export const wo = defineLocale({
       TELEGRAM_BOT_TOKEN: {
         label: 'Jetonu bot',
         help: 'Sos ab bot ak @BotFather, te nga taf jeton bi mu la jox.',
-        placeholder: 'Taf jetonu botu Telegram',
+        placeholder: 'Taf jetonu botu Telegram'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'Dantaliy doxandéefu Telegram yi ñu may',
-        help: 'Li ñu digle. Dantali lim yi jóge ci @userinfobot, te xaajale leen ak wirgül. Su fekkee ne amul loolu, ku nekk mën na yónnee sa bot bataaxal bu ñuul.',
+        help: 'Li ñu digle. Dantali lim yi jóge ci @userinfobot, te xaajale leen ak wirgül. Su fekkee ne amul loolu, ku nekk mën na yónnee sa bot bataaxal bu ñuul.'
       },
       TELEGRAM_PROXY: {
         label: 'URL bu proxy',
-        help: 'Soxla nañu ko rekk ci lëkkale yi ñu tëye Telegram.',
+        help: 'Soxla nañu ko rekk ci lëkkale yi ñu tëye Telegram.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Jetonu bot',
-        help: 'Sos ab jëfekaay ci buntu defarkati Discord, yokk ci ab bot, te nga taf jetonam.',
+        help: 'Sos ab jëfekaay ci buntu defarkati Discord, yokk ci ab bot, te nga taf jetonam.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'Dantaliy doxandéefu Discord yi ñu may',
-        help: 'Li ñu digle. Dantaliy doxandéefu Discord yi ñu xaajale ak wirgül.',
+        help: 'Li ñu digle. Dantaliy doxandéefu Discord yi ñu xaajale ak wirgül.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Melo tontu',
-        help: 'bu jëkk bi, yépp, walla suux.',
+        help: 'bu jëkk bi, yépp, walla suux.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Nangul jëfandikookat yu Discord yépp',
-        help: 'Ngir tabax rekk. Bu dëgg la, ku nekk man na yónnee bot bi bataaxal bu sutura te du soxla limu ñi ñu nangul.',
+        help: 'Ngir tabax rekk. Bu dëgg la, ku nekk man na yónnee bot bi bataaxal bu sutura te du soxla limu ñi ñu nangul.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'ID bu kanaalu kër gi',
-        help: 'Kanaal bi bot bi di yónnee bataaxal ci boppam (njureefu cron, fàttali).',
+        help: 'Kanaal bi bot bi di yónnee bataaxal ci boppam (njureefu cron, fàttali).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Turu kanaalu kër gi',
-        help: 'Tur wi ñuy wone ngir kanaalu kër gi ci dencukaayi xew-xew ak njureefi nekkin.',
+        help: 'Tur wi ñuy wone ngir kanaalu kër gi ci dencukaayi xew-xew ak njureefi nekkin.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Nangul jëfandikookat yu iMessage yépp',
-        help: 'Bu dëgg la, bul jëfandikoo limu ñi ñu nangul ci BlueBubbles.',
+        help: 'Bu dëgg la, bul jëfandikoo limu ñi ñu nangul ci BlueBubbles.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Nangul jëfandikookat yu Mattermost yépp',
+        label: 'Nangul jëfandikookat yu Mattermost yépp'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Kanaalu kër gi',
+        label: 'Kanaalu kër gi'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Nangul jëfandikookat yu QQ yépp',
+        label: 'Nangul jëfandikookat yu QQ yépp'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'Kanaalu kër ga ci QQ',
-        help: 'Kanaal walla mbooloo bi ñuy yónnee liggéey yiñ tëral.',
+        help: 'Kanaal walla mbooloo bi ñuy yónnee liggéey yiñ tëral.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'Tur wi kanaalu kër ga ci QQ',
+        label: 'Tur wi kanaalu kër ga ci QQ'
       },
       SLACK_BOT_TOKEN: {
         label: 'Caabi robob Slack',
         help: 'Jëfandikool caabi robot bi nekk ci OAuth ak Ndigal yi gannaaw boo sampée sa jëfekaayu Slack.',
-        placeholder: 'Tafal caabi robob Slack',
+        placeholder: 'Tafal caabi robob Slack'
       },
       SLACK_APP_TOKEN: {
         label: 'Caabi jëfekaayu Slack',
         help: 'Jëfandikool caabi jëfekaay bi laaj anamu jokkoo bi.',
-        placeholder: 'Tafal caabi jëfekaayu Slack',
+        placeholder: 'Tafal caabi jëfekaayu Slack'
       },
       SLACK_ALLOWED_USERS: {
         label: 'Ràññeekaayi jëfandikukat yuñ nangu ci Slack',
-        help: 'Ñu ngi ko digle. Ràññeekaayi jëfandikukati Slack yuñ tàqñale ak wirgil.',
+        help: 'Ñu ngi ko digle. Ràññeekaayi jëfandikukati Slack yuñ tàqñale ak wirgil.'
       },
       MATTERMOST_URL: {
         label: 'Màkkaanu URL bu serwëër bi',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Caabi robot bi',
+        label: 'Caabi robot bi'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'Dantaliy jëfandikukat yi ñu nangu',
-        help: 'Ñu ngi ko digle. Dantaliy jëfandikukat yu Mattermost, yu wirgil séddale.',
+        help: 'Ñu ngi ko digle. Dantaliy jëfandikukat yu Mattermost, yu wirgil séddale.'
       },
       MATRIX_HOMESERVER: {
         label: 'URL bu serwëru kër gi',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Caabi dugg',
+        label: 'Caabi dugg'
       },
       MATRIX_USER_ID: {
         label: 'Dantali jëfandikukatu robot bi',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'Dantaliy jëfandikukat yu Matrix yi ñu nangu',
-        help: 'Ñu ngi ko digle. Dantaliy jëfandikukat yu wirgil séddale, ci melokaanu @user:server.',
+        help: 'Ñu ngi ko digle. Dantaliy jëfandikukat yu wirgil séddale, ci melokaanu @user:server.'
       },
       SIGNAL_HTTP_URL: {
         label: 'URL bu jokkalekaayu Signal',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'URL signal-cli REST bridge bu doxé.',
+        help: 'URL signal-cli REST bridge bu doxé.'
       },
       SIGNAL_ACCOUNT: {
         label: 'Numéro téléphone',
-        help: 'Numéro bi nga register ci sa signal-cli bridge.',
+        help: 'Numéro bi nga register ci sa signal-cli bridge.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Signal users yi am permission',
-        help: 'Ñu ngi ko digle. Xàjjale xàmmikaayi Signal yi ak virgule.',
+        help: 'Ñu ngi ko digle. Xàjjale xàmmikaayi Signal yi ak virgule.'
       },
       WHATSAPP_ENABLED: {
         label: 'Suqali pont WhatsApp',
-        help: 'Butoŋu suuf bi moo koy regleel boppam. Bul ko laal su fekkee xamoo ne soxla nga ko.',
+        help: 'Butoŋu suuf bi moo koy regleel boppam. Bul ko laal su fekkee xamoo ne soxla nga ko.'
       },
       WHATSAPP_MODE: {
-        label: 'Anamu jokkalekaay',
+        label: 'Anamu jokkalekaay'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Jëfandikookati WhatsApp yi ñu may',
-        help: 'Ñu ngi koy digle. Nimero telefoni walla ID yu WhatsApp, yu wirgil tàqale.',
-      },
+        help: 'Ñu ngi koy digle. Nimero telefoni walla ID yu WhatsApp, yu wirgil tàqale.'
+      }
     },
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   composer: {
     muted: 'Nëbbu',
@@ -1535,7 +1574,7 @@ export const wo = defineLocale({
       '/resume': 'Dellu ci session bu jiitu',
       '/details': 'Contrôle tolluwaay detay transcript',
       '/copy': 'Kopye tànn walla bataaxal bu mujj bu jàppale',
-      '/quit': 'Génn openamer',
+      '/quit': 'Génn openamer'
     },
     hotkeyDescs: {
       'composer.mention': 'Refere fichiye, dossier, url, git',
@@ -1545,7 +1584,7 @@ export const wo = defineLocale({
       'composer.sendQueued': 'Yónnee tour bi ci topp',
       'keybinds.openPanel': 'Raccourci klavie yépp',
       'composer.cancel': 'Tëj popover · neenal dox',
-      'composer.history': 'Wër popover / istwaar',
+      'composer.history': 'Wër popover / istwaar'
     },
     attachUrlTitle: 'Tënk URL',
     attachUrlDesc: 'OpenAmer dina jël xët wi te boole ko ci contexte bu tour bii.',
@@ -1561,20 +1600,20 @@ export const wo = defineLocale({
     newSessionPlaceholders: [
       'Lan lañuy tabax?',
       'Joxal OpenAmer liggéey',
-      "Lan lañuy xalaat?",
+      'Lan lañuy xalaat?',
       'Waxal li nga soxla',
       'Lan lañuy tàmbale?',
       'Laajal lu ne',
-      'Tàmbale ak goal',
+      'Tàmbale ak goal'
     ],
     followUpPlaceholders: [
       'Yoneel benn tontu',
       'Yékkil xibaar yi',
       'Yékkil li nga laaj',
-      "Lan lañuy def léegi?",
+      'Lan lañuy def léegi?',
       'Continue',
       'Yékkil ko',
-      'Soppi walla continue',
+      'Soppi walla continue'
     ],
     startVoice: 'Tàmbale waxtu ci kaw',
     queueMessage: 'Denc message',
@@ -1627,25 +1666,25 @@ export const wo = defineLocale({
       codeReview: {
         label: 'Saytu code',
         description: 'Saytu soppi bii ngir regresyon, xew-xew yu tollu yu ñu far, ak test yu neen.',
-        text: 'Xoolal bii ngir bug, regresyon, ak test yu neen.',
+        text: 'Xoolal bii ngir bug, regresyon, ak test yu neen.'
       },
       implementationPlan: {
         label: 'Plan sos',
         description: 'Sos koom ci seen yi lay def te suñu ngir git yi tekk di ci seen bi.',
-        text: 'Please bu bëccëg plan d\'implementassion ci suñu ngir sopp kood.',
+        text: "Please bu bëccëg plan d'implementassion ci suñu ngir sopp kood."
       },
       explainThis: {
         label: 'Explainte ci bi.',
         description: 'Parcourir kood bu bees bi di tegne ay fichier yi ndaw yi.',
-        text: 'Please explainte ci bi di tambali mooy ci ay fichier yi ndaw yi.',
-      },
-    },
+        text: 'Please explainte ci bi di tambali mooy ci ay fichier yi ndaw yi.'
+      }
+    }
   },
   onboarding: {
     free: 'Mbooloo',
     change: 'Soppi',
     startChatting: 'Tàmbali',
-    headerTitle: "Nañu la waajal ak OpenAmer Agent",
+    headerTitle: 'Nañu la waajal ak OpenAmer Agent',
     headerDesc: 'Boole ab joxekat model ngir tàmbali waxtaan. Ña ëpp ci tànneef yi ab klik rekk.',
     preparingInstall: 'OpenAmer di matal instale bi. Lii ëpp lu gàtt ci ab minit ci dox bu njëkk.',
     starting: 'Di tàmbali OpenAmer…',
@@ -1653,7 +1692,7 @@ export const wo = defineLocale({
     collapse: 'Wañal',
     otherProviders: 'Yeneen joxeekat',
     haveApiKey: 'Am naa API key',
-    chooseLater: "Dinaa tann joxeekat ba léegi",
+    chooseLater: 'Dinaa tann joxeekat ba léegi',
     recommended: 'Ñu koy digal',
     connected: 'Jokkook na',
     featuredPitch: 'Abonma bu benn, 300+ model yu dox — yooyu ñu koy digal ngir OpenAmer',
@@ -1662,28 +1701,29 @@ export const wo = defineLocale({
     apiKeyOptions: {
       fireworks: {
         short: 'API model bu jëm kanam',
-        description: 'Jokk bu jëm kanam ak model yu Fireworks AI di wàll.',
+        description: 'Jokk bu jëm kanam ak model yu Fireworks AI di wàll.'
       },
       openrouter: {
         short: 'benn key, ay model yu bare',
-        description: 'Dafay wàll téeméer yu model ci guddiq bu benn key. Default bu baax ngir install yu bees.',
+        description: 'Dafay wàll téeméer yu model ci guddiq bu benn key. Default bu baax ngir install yu bees.'
       },
       openai: {
         short: 'Modɛl yu mel ni GPT',
-        description: 'Jot bu jekk ci modɛl yu OpenAI.',
+        description: 'Jot bu jekk ci modɛl yu OpenAI.'
       },
       gemini: {
         short: 'Modɛl yu Gemini',
-        description: 'Jot bu jekk ci modɛl yu Google Gemini.',
+        description: 'Jot bu jekk ci modɛl yu Google Gemini.'
       },
       xai: {
         short: 'Modɛl yu Grok',
-        description: 'Jot bu jekk ci modɛl yu xAI Grok.',
+        description: 'Jot bu jekk ci modɛl yu xAI Grok.'
       },
       local: {
         short: 'bu ñu bopp di tënk',
-        description: 'Tëraal OpenAmer ci ab bënnu jokkoo bu lokal walla bu ñu bopp di tënk, bu méngoo ak OpenAI (vLLM, llama.cpp, Ollama, ak yeneen).',
-      },
+        description:
+          'Tëraal OpenAmer ci ab bënnu jokkoo bu lokal walla bu ñu bopp di tënk, bu méngoo ak OpenAI (vLLM, llama.cpp, Ollama, ak yeneen).'
+      }
     },
     backToSignIn: 'Dellu ci duggu',
     getKey: 'Jot ab caabi',
@@ -1696,7 +1736,7 @@ export const wo = defineLocale({
     flowSubtitles: {
       pkce: 'Ubbi sa browser ngir dugg, ginnaaw bii di wéy fii',
       device_code: 'Ubbi xët bu seet ci sa browser — OpenAmer di jokkoo boppam',
-      external: 'Dugg benn yoon ci sa terminale, ginnaaw bii dellu ci waxtaan',
+      external: 'Dugg benn yoon ci sa terminale, ginnaaw bii dellu ci waxtaan'
     },
     startingSignIn: provider => `Di tàmbali dugg ci ${provider}...`,
     verifyingCode: provider => `Di seet sa kóod ak ${provider}...`,
@@ -1710,11 +1750,13 @@ export const wo = defineLocale({
     copyAuthCode: 'Kopiy code dund bu ci tees bi.',
     pasteAuthCode: 'Tees code dund bu',
     reopenAuthPage: 'Sakass page dund bu',
-    autoBrowser: provider => `Dañu ubbi ${provider} ci sa browser. May OpenAmer permission fa, dinga connecté automaticment — amul lu ñuy copy walla collé.`,
+    autoBrowser: provider =>
+      `Dañu ubbi ${provider} ci sa browser. May OpenAmer permission fa, dinga connecté automaticment — amul lu ñuy copy walla collé.`,
     reopenSignInPage: 'Sakass page dugg bu',
     waitingAuthorize: 'Ndi tann dund bu...',
-    externalPending: provider => `${provider} dugg ci CLI boppam. Defal kómand bii ci terminal, soo dellusee tann "Duggu naa":`,
-    signedIn: "Nga dugg",
+    externalPending: provider =>
+      `${provider} dugg ci CLI boppam. Defal kómand bii ci terminal, soo dellusee tann "Duggu naa":`,
+    signedIn: 'Nga dugg',
     deviceCodeOpened: provider => `Dañu ubbi ${provider} ci sa browser. Bind kood bi fa:`,
     reopenVerification: 'Sakass page verification bi',
     copy: 'Kopi',
@@ -1722,7 +1764,7 @@ export const wo = defineLocale({
     freeTier: 'Palier gratis',
     pro: 'Profesionel',
     price: (input, output) => `${input} dugg / ${output} génn ci Mtok`,
-    docs: provider => `${provider} dokimaa`,
+    docs: provider => `${provider} dokimaa`
   },
   modelPicker: {
     title: 'Soppi modɛl',
@@ -1738,13 +1780,13 @@ export const wo = defineLocale({
     freeTier: 'Taxawu mbooloo',
     priceTitle: 'Njëg dugg / génn ci million token',
     wasPrice: 'nekkoon',
-    pro: 'Xam-xam',
+    pro: 'Xam-xam'
   },
   modelVisibility: {
     title: 'Modɛl yi',
     search: 'Seet modɛl yi',
     noAuthenticatedProviders: 'Amul joxkat yu ñu dëggal.',
-    addProvider: 'Yokk joxkat…',
+    addProvider: 'Yokk joxkat…'
   },
   shell: {
     windowControls: 'Kontrool fenet yi',
@@ -1755,7 +1797,7 @@ export const wo = defineLocale({
       noModels: 'Amul modɛl bu ñu gis',
       editModels: 'Soppi Modɛl yi…',
       refreshModels: 'Yeesal Modɛl yi',
-      fast: 'Gaaw',
+      fast: 'Gaaw'
     },
     modelOptions: {
       noOptions: 'Amul tànn ci modɛl bii',
@@ -1771,7 +1813,7 @@ export const wo = defineLocale({
       max: 'Maks',
       ultra: 'Ku ëpp',
       updateFailed: 'Mise à jour option modèle bi a rëcc',
-      fastFailed: 'Mise à jour mode rapide bi a rëcc',
+      fastFailed: 'Mise à jour mode rapide bi a rëcc'
     },
     gatewayMenu: {
       gateway: 'Bàjje',
@@ -1786,7 +1828,7 @@ export const wo = defineLocale({
       connection: label => `Connexion: ${label}`,
       recentActivity: 'Activité récente',
       viewAllLogs: 'Gis tout logs →',
-      messagingPlatforms: 'Plateformes de messagerie',
+      messagingPlatforms: 'Plateformes de messagerie'
     },
     approvalMode: {
       title: 'Mode approbation',
@@ -1796,7 +1838,7 @@ export const wo = defineLocale({
       smart: 'Xelmu',
       smartDescription: 'Évalue actions automatiquement di teug dund bu si nécessaire',
       off: 'Éteint',
-      offDescription: 'Exécute sans invite approbation',
+      offDescription: 'Exécute sans invite approbation'
     },
     statusbar: {
       unknown: 'Inconnu',
@@ -1852,18 +1894,19 @@ export const wo = defineLocale({
           skills: 'Xam-xam yi',
           subagent_definitions: 'Tënki subagent yi',
           system_prompt: 'Ndigëlu sistema',
-          tool_definitions: 'Tënki jumtukaay yi',
+          tool_definitions: 'Tënki jumtukaay yi'
         },
         empty: 'Kontëks amul ba léegi',
         loading: 'Tëraali bi ngi yeb…',
         percentFull: percent => `${percent}% Mucc`,
         title: 'Jëfandikoo kontëks',
-        tokenSummary: (used, max) => `${used} / ${max} Token yi`,
+        tokenSummary: (used, max) => `${used} / ${max} Token yi`
       },
       openContextUsage: 'Ubbi tëraali jëfandikoo kontëks',
       session: 'Sesioŋ',
       runtimeSessionElapsed: 'Session runtime bi diay waxtaan',
-      yoloOn: 'YOLO bi dal — command danger yi di auto-approve. Click bu kenn mo off. Shift+click toggles mo yi global.',
+      yoloOn:
+        'YOLO bi dal — command danger yi di auto-approve. Click bu kenn mo off. Shift+click toggles mo yi global.',
       yoloOff: 'YOLO bi ndox — click bu auto-approve command danger yi. Shift+click toggles mo yi global.',
       modelNone: 'kenn',
       noModel: 'modèl kenn',
@@ -1871,8 +1914,8 @@ export const wo = defineLocale({
       openModelPicker: 'Open picker modèl bi',
       modelPinned: 'pinne bi nga bëccëg ; chats yi lay yër it mi lay modèl default bi',
       modelTitle: (provider, model) => `Modèl · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
-    },
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
+    }
   },
   assistant: {
     clarify: {
@@ -1887,7 +1930,7 @@ export const wo = defineLocale({
       continueLabel: 'Wéy',
       lateAnswerTip: 'Tërale tontu bi niki bataaxal bu topp',
       lateAnswerHint: 'Laaj bi xaarul. Tànn benn xalaat ngir tërale ko niki bataaxal bu topp.',
-      lateAnswer: (question, choice) => `Ci: “${question}” — sama tontu: ${choice}`,
+      lateAnswer: (question, choice) => `Ci: “${question}” — sama tontu: ${choice}`
     },
     tool: {
       code: 'Kod',
@@ -1921,13 +1964,13 @@ export const wo = defineLocale({
         ran: 'Doxal na',
         running: 'Ci dox',
         ranCode: 'Doxal na code',
-        runningCode: 'Doxal script',
+        runningCode: 'Doxal script'
       },
       recoveredMany: count => `Dellu na ginnaaw ${count} étape yu amul ndam`,
       failedMany: count => `${count} étape amul ndam`,
       prefixes: {
         browser: 'Jumtukaayu web',
-        web: 'Web',
+        web: 'Web'
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,
@@ -1935,126 +1978,127 @@ export const wo = defineLocale({
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Muy dox ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Muy dox ${action.toLowerCase()}`,
+        runningTool: action => `Muy dox ${action.toLowerCase()}`
       },
       titles: {
         browser_click: {
           done: 'Bësal na mbir bu xët',
           pending: 'Muy bësal mbir bu xët',
-          pendingAction: 'Muy bësal',
+          pendingAction: 'Muy bësal'
         },
         browser_fill: {
           done: 'Fars na tool bu form',
           pending: 'Muy fars tool bu form',
-          pendingAction: 'Dëbb',
+          pendingAction: 'Dëbb'
         },
         browser_navigate: {
           done: 'Xët bi ubbiku',
           pending: 'Ubbi xët bi',
-          pendingAction: 'Ubbi',
+          pendingAction: 'Ubbi'
         },
         browser_snapshot: {
           done: 'Nataal xët bi ñu jël',
           pending: 'Di jël nataal xët bi',
-          pendingAction: 'Di jël',
+          pendingAction: 'Di jël'
         },
         browser_take_screenshot: {
           done: 'Nataal ekraan bi ñu jël',
           pending: 'Di jël nataal ekraan bi',
-          pendingAction: 'Di jël',
+          pendingAction: 'Di jël'
         },
         browser_type: {
           done: 'Ñu bind ci xët bi',
           pending: 'Di bind ci xët bi',
-          pendingAction: 'Bind',
+          pendingAction: 'Bind'
         },
         clarify: {
           done: 'Laaj na laaj',
           pending: 'Mu ngi laaj laaj',
-          pendingAction: 'Laaj',
+          pendingAction: 'Laaj'
         },
         cronjob: {
           done: 'Liggéey Cron',
           pending: 'Tëral liggéey Cron',
-          pendingAction: 'Tëral',
+          pendingAction: 'Tëral'
         },
         edit_file: {
           done: 'Soppi na fichier',
           pending: 'Mu ngi soppi fichier',
-          pendingAction: 'Soppi',
+          pendingAction: 'Soppi'
         },
         execute_code: {
           done: 'Dawal na code',
           pending: 'Bind script',
-          pendingAction: 'Defar script',
+          pendingAction: 'Defar script'
         },
         image_generate: {
           done: 'Nataal bu ñu sos',
           pending: 'Mungi sos nataal',
-          pendingAction: 'Mungi sos',
+          pendingAction: 'Mungi sos'
         },
         list_files: {
           done: 'Fichier yi ñu lim',
           pending: 'Mungi lim fichier yi',
-          pendingAction: 'Mungi lim',
+          pendingAction: 'Mungi lim'
         },
         patch: {
           done: 'Fichier bu ñu patch',
           pending: 'Mungi patch fichier bi',
-          pendingAction: 'Mungi patch',
+          pendingAction: 'Mungi patch'
         },
         read_file: {
           done: 'Fichier bu ñu jàng',
           pending: 'Mungi jàng fichier bi',
-          pendingAction: 'Jàng',
+          pendingAction: 'Jàng'
         },
         search_files: {
           done: 'Wut na fichye yi',
           pending: 'Wut fichye yi',
-          pendingAction: 'Wut',
+          pendingAction: 'Wut'
         },
         session_search_recall: {
           done: 'Wut na taarix sësion yi',
           pending: 'Wut taarix sësion yi',
-          pendingAction: 'Wut',
+          pendingAction: 'Wut'
         },
         terminal: {
           done: 'Def na komaand',
           pending: 'Def komaand',
-          pendingAction: 'Dox',
+          pendingAction: 'Dox'
         },
         todo: {
           done: 'Yeesal na todo yi',
           pending: 'Yeesal todo yi',
-          pendingAction: 'Yeesal',
+          pendingAction: 'Yeesal'
         },
         vision_analyze: {
           done: 'Xemmel nataal',
           pending: 'Di xemmel nataal',
-          pendingAction: 'Di xemmel',
+          pendingAction: 'Di xemmel'
         },
         web_extract: {
           done: 'Jàng xët web',
           pending: 'Di jàng xët web',
-          pendingAction: 'Di jàng',
+          pendingAction: 'Di jàng'
         },
         web_search: {
           done: 'Wut ci web',
           pending: 'Di wut ci web',
-          pendingAction: 'Di wut',
+          pendingAction: 'Di wut'
         },
         write_file: {
           done: 'Soppi fiye',
           pending: 'Di soppi fiye',
-          pendingAction: 'Ñaɗte',
-        },
-      },
+          pendingAction: 'Ñaɗte'
+        }
+      }
     },
     thread: {
       loadingSession: 'Di yebbi seans',
       showEarlier: 'Wone bataaxal yu jiitu',
       loadingResponse: 'OpenAmer di yebbi tontu',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       thinking: 'Di xalaat',
@@ -2082,7 +2126,7 @@ export const wo = defineLocale({
       restoreNext: 'Delloo checkpoint bi ci topp',
       goForward: 'Jëm ci kanam',
       sendEdited: 'Yónnee bataaxal bi ñu soppi',
-      attachingFile: 'Dokke…',
+      attachingFile: 'Dokke…'
     },
     approval: {
       gatewayDisconnected: 'Portail OpenAmer bii jokkoowul',
@@ -2095,9 +2139,10 @@ export const wo = defineLocale({
       jumpToApproval: 'Ndigal la soxla',
       reject: 'Bañ',
       alwaysTitle: 'Jox sa ndigal komand bii saa su fekkee?',
-      alwaysDescription: pattern => `Bii dafay yokk màndarga “${pattern}” ci sa limu ndigal bu sax (~/.openamer/config.yaml). OpenAmer du la laajaat ci komand yu mel noonu — ci bii jollof walla ci yeneen yu ñëw.`,
-      alwaysAllow: 'Jox ndigal saa su fekkee',
-    },
+      alwaysDescription: pattern =>
+        `Bii dafay yokk màndarga “${pattern}” ci sa limu ndigal bu sax (~/.openamer/config.yaml). OpenAmer du la laajaat ci komand yu mel noonu — ci bii jollof walla ci yeneen yu ñëw.`,
+      alwaysAllow: 'Jox ndigal saa su fekkee'
+    }
   },
   desktop: {
     openImage: 'Ubbi nataal',
@@ -2117,7 +2162,7 @@ export const wo = defineLocale({
       timedOut: 'Waxtu xaar gateway bi jeex na. Ndax `openamer gateway` bi dox na?',
       success: platform => `Transféré ci ${platform}. Resume ci kesa waxtu.`,
       systemNote: platform => `↻ Transféré ci ${platform} — resume ci kesa waxtu.`,
-      failed: error => `Joxe bi jàll na: ${error}`,
+      failed: error => `Joxe bi jàll na: ${error}`
     },
     audioReadFailed: 'Mbaal a ngi ko read audio teg bi',
     sessionUnavailable: 'Session bi nyoone',
@@ -2133,7 +2178,8 @@ export const wo = defineLocale({
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} ci saas bii`,
     yoloTitle: 'YOLO',
     yoloToggleFailed: 'Mbaal a ngi ko toggle YOLO bi',
-    profileStatus: current => `Profile: ${current}. Ñëpp /profile <name> wala picker "Session bu bees" nga start chat ci profile bu bees.`,
+    profileStatus: current =>
+      `Profile: ${current}. Ñëpp /profile <name> wala picker "Session bu bees" nga start chat ci profile bu bees.`,
     unknownProfile: 'Profile bu mak',
     noProfileNamed: (target, available) => `Naka profile bu mak "${target}". Di soxla: ${available}`,
     newChatsProfile: name => `Chat bu bees di gëst profile ${name}.`,
@@ -2143,8 +2189,9 @@ export const wo = defineLocale({
     regenerateFailed: 'Regenerate bi fails',
     editFailed: 'Edit bi fails',
     resumeFailed: 'Resume bi fails',
-    resumeStrandedTitle: "Mbaal a ngi ko charger session bi",
-    resumeStrandedBody: 'Koneksion bi ci session bi fails, baautomatic retries di ddu. Sees gateway bi nga dugg, nga try mbay.',
+    resumeStrandedTitle: 'Mbaal a ngi ko charger session bi',
+    resumeStrandedBody:
+      'Koneksion bi ci session bi fails, baautomatic retries di ddu. Sees gateway bi nga dugg, nga try mbay.',
     resumeRetry: 'Try mbay',
     nothingToBranch: 'Naka fi branch',
     branchNeedsChat: 'Start wala resume chat kàr nga branch chat bi.',
@@ -2166,34 +2213,35 @@ export const wo = defineLocale({
     downloadStarted: 'Download bi begun',
     restartToUseSaveImage: 'Redémarre OpenAmer Desktop nga gëst Enregistrer image.',
     restartToSaveImages: 'Redémarre OpenAmer Desktop nga save images',
-    imageDownloadFailed: 'Download image bi fails',
+    imageDownloadFailed: 'Download image bi fails'
   },
   errors: {
     genericFailure: 'Am na jëf ju bon',
     boundaryTitle: 'Am na jéex ci interfaas bi',
     boundaryDesc: 'Xool bi jot na njumte bu ñu koy xaaralul. Waxtaan yi ak setti yi am na ñu.',
     reloadWindow: 'Yeesal window bi',
-    openLogs: 'Ubbi log yi',
+    openLogs: 'Ubbi log yi'
   },
   ui: {
     search: {
-      clear: 'Far seet bi',
+      clear: 'Far seet bi'
     },
     pagination: {
       label: 'Pajinasion',
       previous: 'Jiitu',
       previousAria: 'Dem ci xët bi jiitu',
       next: 'Topp',
-      nextAria: 'Dem ci xët bi topp',
+      nextAria: 'Dem ci xët bi topp'
     },
     sidebar: {
       title: 'Barab këmba',
       description: 'Wone barab këmba bu mobil bi.',
-      toggle: 'Soppi barab këmba',
-    },
+      toggle: 'Soppi barab këmba'
+    }
   },
   remoteDisplayBanner: {
-    message: reason => `Software rendering active — remote display gise nañu ko (${reason}). GPU acceleration dëkk na ngir féexe ba mu bañ a xuloo.`,
+    message: reason =>
+      `Software rendering active — remote display gise nañu ko (${reason}). GPU acceleration dëkk na ngir féexe ba mu bañ a xuloo.`
   },
   webhooks: {
     search: 'Seet yégle yu web...',
@@ -2203,7 +2251,8 @@ export const wo = defineLocale({
     hint: 'Soppi yi ci bindu yi dañuy daldi jëfe bu jotukaay bi di dox. Bindu yi ñu suuxal dañuy bañ xew-xew yiy ñëw.',
     empty: 'Amagul benn bindu ci yégle yu web.',
     disabledTitle: 'Jotukaayu yégle yu web suux na',
-    disabledBody: 'Yégle yu web am nañu seen boppu taxawaayu jokkalekaay. Suqali leen fii ngir nangu xew-xew yu HTTP yiy ñëw; yooni waxtaan dañuy soxla rekk bu bindu di yónnee ci Telegram, Discord, Slack walla beneen yoon.',
+    disabledBody:
+      'Yégle yu web am nañu seen boppu taxawaayu jokkalekaay. Suqali leen fii ngir nangu xew-xew yu HTTP yiy ñëw; yooni waxtaan dañuy soxla rekk bu bindu di yónnee ci Telegram, Discord, Slack walla beneen yoon.',
     enable: 'Sàjj webhooks',
     enabling: 'Mi ngi sàjj...',
     enabled: (name: string) => `Sàjj na: "${name}"`,
@@ -2256,8 +2305,8 @@ export const wo = defineLocale({
       discord: 'Discord',
       slack: 'Slack',
       email: 'Bataaxalu elektoronik',
-      github_comment: 'Kàddu ci GitHub',
-    },
+      github_comment: 'Kàddu ci GitHub'
+    }
   },
   profiles: {
     close: 'Tëj porofil yi',
@@ -2335,7 +2384,7 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
     failedLoadSoul: 'Mëneesul yeb SOUL.md',
     failedSaveSoul: 'Mëneesul aar SOUL.md',
     failedCreate: 'Mëneesul sos porofil',
-    failedRename: 'Mëneesul soppi turu porofil bi',
+    failedRename: 'Mëneesul soppi turu porofil bi'
   },
   cron: {
     close: 'Tëj waxtali liggéey',
@@ -2350,14 +2399,14 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
       paused: 'Taxawlu na',
       disabled: 'Dakkal na',
       error: 'Njuumte',
-      completed: 'Jeex na',
+      completed: 'Jeex na'
     },
     deliveryLabels: {
       local: 'Ordinatëër bii',
       telegram: 'Telegram',
       discord: 'Discord',
       slack: 'Slack',
-      email: 'Bataaxalu elektaroniig',
+      email: 'Bataaxalu elektaroniig'
     },
     scheduleLabels: {
       daily: 'Bés bu nekk',
@@ -2366,7 +2415,7 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
       monthly: 'Weer wu nekk',
       hourly: 'Waxtu wu nekk',
       'every-15-minutes': 'Simili 15 yu nekk',
-      custom: 'Bu ñu solal',
+      custom: 'Bu ñu solal'
     },
     scheduleHints: {
       daily: 'Bés bu nekk ci 9:00 suba',
@@ -2375,7 +2424,7 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
       monthly: 'Bés bu jëkk ci weer wu nekk ci 9:00 suba',
       hourly: 'Ci tàmbalug waxtu wu nekk',
       'every-15-minutes': 'Lugeen 15 minutes',
-      custom: 'Cron syntax walla waxu nit',
+      custom: 'Cron syntax walla waxu nit'
     },
     days: {
       '0': 'Dimanche',
@@ -2385,7 +2434,7 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
       '4': 'Alxamis',
       '5': 'Àjuma',
       '6': 'Sabat',
-      '7': 'Dimanche',
+      '7': 'Dimanche'
     },
     dayFallback: value => `bes ${value}`,
     everyDayAt: time => `Bés bu nekk ci ${time}`,
@@ -2395,7 +2444,8 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
     topOfHour: 'Ci tëppu hour bu nekk',
     everyHourAt: minute => `Hour bu nekk ci :${minute}`,
     newCron: 'Cron bu bees',
-    emptyDescNew: 'Programmal prompt bu dox ci cron expression. OpenAmer dina ko doxal te yone résultat yi foofu nga tànn',
+    emptyDescNew:
+      'Programmal prompt bu dox ci cron expression. OpenAmer dina ko doxal te yone résultat yi foofu nga tànn',
     emptyDescSearch: 'Sëttalal lu gën a rëy',
     emptyTitleNew: 'Amul liggéey yu tëral ba léegi.',
     emptyTitleSearch: 'Amul méngoo',
@@ -2454,7 +2504,7 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
     createAction: 'Créer cron',
     tabs: {
       jobs: 'Liggéey yi',
-      blueprints: 'Plan-yu-jàpp',
+      blueprints: 'Plan-yu-jàpp'
     },
     blueprints: {
       tab: 'Plan-yu-jàpp',
@@ -2468,8 +2518,8 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
       loading: 'Nu charger blueprints yi...',
       failedLoad: 'Lu mënul charger blueprints yi',
       emptyTitle: 'Amul blueprint',
-      emptyDesc: 'Amul automation blueprints ci backend bi.',
-    },
+      emptyDesc: 'Amul automation blueprints ci backend bi.'
+    }
   },
   artifacts: {
     search: 'Sëttal artifacts...',
@@ -2503,14 +2553,14 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
     kindLink: 'lien',
     chat: 'Waxtu',
     copyUrl: 'Copier URL',
-    copyPath: 'Copier yoon bi',
+    copyPath: 'Copier yoon bi'
   },
   sidebar: {
     nav: {
       'new-session': 'Session bu bees',
       skills: 'Capacités',
       messaging: 'Xam-xam',
-      artifacts: 'Xeeti liggéey',
+      artifacts: 'Xeeti liggéey'
     },
     searchAria: 'Sëttal sessions yi',
     searchPlaceholder: 'Sëttal sessions yi…',
@@ -2542,7 +2592,7 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
       namePlaceholder: 'n.ex. Skunkworks',
       foldersLabel: 'Folder yi',
       ideaLabel: 'Xalaat',
-      ideaPlaceholder: "Lan la projet bi di jëf? (dafay sàkkal IDEA.md)",
+      ideaPlaceholder: 'Lan la projet bi di jëf? (dafay sàkkal IDEA.md)',
       ideaGenerate: 'Génne xalaat',
       ideaGenerating: 'Di génne...',
       ideaShuffle: 'Soppi template yi',
@@ -2562,7 +2612,8 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
       copyPath: 'Copi chemin',
       removeFromSidebar: 'Fexe ci sidebar',
       createFailed: 'Mënul sàkk projet bi',
-      staleBackend: 'Update OpenAmer backend ngir sàkk projet yi — sa backend dafa yàgg lu ëpp desktop app bi (Settings → Updates → Backend).',
+      staleBackend:
+        'Update OpenAmer backend ngir sàkk projet yi — sa backend dafa yàgg lu ëpp desktop app bi (Settings → Updates → Backend).',
       deleteConfirm: 'Lii day dindi projet bi ci OpenAmer. File yi, git repos yi, ak worktrees yi, dunu ko jëf.',
       startWork: 'Worktree bu bees',
       newWorktreeTitle: 'Worktree bu bees',
@@ -2584,13 +2635,15 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
       noBranches: 'Gisuñu baat',
       removeWorktree: 'Dindi barab liggéey',
       removeWorktreeFailed: 'Mënul dindi barab liggéey (coppite yu ñu commitewul?)',
-      removeWorktreeConfirm: 'Dindi ko ci git (dindi dossier bu barab liggéey; branche bi dees koo denc), walla rekk nëbb liñ bi ci barabu këng te wàññi barab liggéey bi ci disk.',
-      removeWorktreeDirty: 'Barab liggéey bii am na coppite yu ñu commitewul. Dindi ko ci doole (dindi coppite yépp), walla rekk nëbb liñ bi te denc ko ci disk.',
+      removeWorktreeConfirm:
+        'Dindi ko ci git (dindi dossier bu barab liggéey; branche bi dees koo denc), walla rekk nëbb liñ bi ci barabu këng te wàññi barab liggéey bi ci disk.',
+      removeWorktreeDirty:
+        'Barab liggéey bii am na coppite yu ñu commitewul. Dindi ko ci doole (dindi coppite yépp), walla rekk nëbb liñ bi te denc ko ci disk.',
       forceRemove: 'Dindi ci doole',
       enter: label => `Ubbi ${label}`,
       reorder: label => `Tëralaat ${label}`,
       toggle: label => `Ubbi/tëj ${label} sessions`,
-      back: 'Proje yépp',
+      back: 'Proje yépp'
     },
     newSessionIn: label => `Session bu bees ci ${label}`,
     showMoreIn: (count, label) => `Wone ${count} yu ëpp ci ${label}`,
@@ -2628,15 +2681,15 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
       ageNow: 'léegi',
       ageDay: 'b',
       ageHour: 'w',
-      ageMin: 'min',
+      ageMin: 'min'
     },
     dateDivider: {
       today: 'Bés bii ci kanam',
       yesterday: 'Démb',
       thisWeek: 'Ayubés bii ci kanam',
       lastWeek: 'Sunu ayu jamono',
-      thisMonth: 'Ci tënk bi',
-    },
+      thisMonth: 'Ci tënk bi'
+    }
   },
   statusStack: {
     agents: 'Ajanti',
@@ -2684,13 +2737,14 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
       openPr: 'Ubbi PR',
       ghMissing: 'Samp GitHub CLI (gh) te dugg ngir ubbi PR yi',
       agentShip: 'Bëccëg OpenAmer buñny PR',
-      agentShipPrompt: 'Joxal changes bi, commit ci message conventional-commit bu bees, push branch bi, dëgg buñny pull request.',
+      agentShipPrompt:
+        'Joxal changes bi, commit ci message conventional-commit bu bees, push branch bi, dëgg buñny pull request.',
       newBranch: 'Branch bu bees',
       branchOffFrom: base => `Branch bu bees bi jóge ci ${base}`,
       switchTo: branch => `Dem ci ${branch}`,
       switchFailed: branch => `Mënul dem ci ${branch}`,
-      worktrees: 'Garab yu liggéey',
-    },
+      worktrees: 'Garab yu liggéey'
+    }
   },
   updates: {
     stages: {
@@ -2705,7 +2759,7 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
       done: 'Ndianga bi sak',
       manual: 'Ndianga ci terminal bi',
       guiSkew: 'Ndianga app desktop bi',
-      error: 'Ndianga bi dëgg bu tog',
+      error: 'Ndianga bi dëgg bu tog'
     },
     checking: 'Dëmb ndianga…',
     checkFailedTitle: 'Dëgg naka dëmb ndianga',
@@ -2720,7 +2774,7 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
     availableBody: 'Version bu bees OpenAmer rëgg nga install.',
     availableTitleBackend: 'Ndianga backend am nëbës',
     availableBodyBackend: 'Version bu bees backend OpenAmer bu connects bi rëgg nga install.',
-    availableBodyNoChangelog: 'Version bu bees rëgg. Notes de release am nëbës fii type d\'install bi.',
+    availableBodyNoChangelog: "Version bu bees rëgg. Notes de release am nëbës fii type d'install bi.",
     updateNow: 'Ndianga lëkkë',
     maybeLater: 'Kàrlama',
     moreChanges: count => `+ ${count} yeneen soppi${count === 1 ? '' : 's'} ci biir.`,
@@ -2728,12 +2782,15 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
     manualBody: 'Install OpenAmer ci ligne de commande bi, di ndianga bi di run ci kër bi. Copie this ci terminal bi:',
     manualPickedUp: 'OpenAmer bi mooy version bu bees, soxla nga launch nga so.',
     guiSkewTitle: 'Ndianga app desktop bi',
-    guiSkewBody: 'Backend bi ndianga, ama package app desktop bi, Dëgg naka sop. Ndianga wala reinstall app desktop OpenAmer bi (AppImage / .deb / .rpm bi) bu match.',
+    guiSkewBody:
+      'Backend bi ndianga, ama package app desktop bi, Dëgg naka sop. Ndianga wala reinstall app desktop OpenAmer bi (AppImage / .deb / .rpm bi) bu match.',
     copy: 'Kopiy',
     copied: 'Copié',
     done: 'Sak',
-    applyingBody: 'Updater OpenAmer bi mooy fenêtre bi, reopens OpenAmer automatique ci soxla nga so. Dëgg naka reopens OpenAmer bi tey nga so nga soxla ndianga bi di run.',
-    applyingBodyBackend: 'Backend remote bi di apply ndianga bi, di restart. OpenAmer bi reconnect automatique soxla nga so.',
+    applyingBody:
+      'Updater OpenAmer bi mooy fenêtre bi, reopens OpenAmer automatique ci soxla nga so. Dëgg naka reopens OpenAmer bi tey nga so nga soxla ndianga bi di run.',
+    applyingBodyBackend:
+      'Backend remote bi di apply ndianga bi, di restart. OpenAmer bi reconnect automatique soxla nga so.',
     applyingClose: 'Fenêtre bi di tog ci ndianga bi di run, di|OpenAmer bi reopens ci bopp bi.',
     errorTitle: 'Ndianga bi Dëgg naka sak',
     errorBody: 'Tëm naka di worry — buññëk naka loss. Yóbbu kër lëkkë.',
@@ -2744,12 +2801,13 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
       restarting: 'Backend di restart bu charge ndianga…',
       notAvailable: 'Ndianga bi am nëbës fii backend bi.',
       failed: 'Ndianga backend bi fails.',
-      noReturn: 'Backend bi Dëgg naka so online. Ndianga bi, Dëgg naka sak — jëf host backend bi.',
+      noReturn: 'Backend bi Dëgg naka so online. Ndianga bi, Dëgg naka sak — jëf host backend bi.'
     },
     appErrors: {
-      updateLocked: 'Ndianga bi abort: fenêtre OpenAmer bu bees wala terminal bu run openamer, di hold install bi. Tog li, yóbbu kër.',
-      updateFailed: 'Ndianga bi Dëgg naka sak. Tëm naka di worry — buññëk naka loss. Yóbbu kër lëkkë.',
-    },
+      updateLocked:
+        'Ndianga bi abort: fenêtre OpenAmer bu bees wala terminal bu run openamer, di hold install bi. Tog li, yóbbu kër.',
+      updateFailed: 'Ndianga bi Dëgg naka sak. Tëm naka di worry — buññëk naka loss. Yóbbu kër lëkkë.'
+    }
   },
   install: {
     stageStates: {
@@ -2757,20 +2815,23 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
       running: 'Install…',
       succeeded: 'Jeex na',
       skipped: 'Bàyyi nañu ko',
-      failed: 'Jéexul',
+      failed: 'Jéexul'
     },
     oneTimeTitle: 'OpenAmer soxla na insatalasion bu ñu def benn yoon.',
-    unsupportedDesc: platform => `Insatalasion otomatik bu ubbi bu njëkk amul ci ${platform} ba léegi. Ubbi Tërminal te doxal komannd bi ci suuf, te ubbi ap bii waat. Ubbi yu ñëw dañuy bàyyi tëxel bii.`,
+    unsupportedDesc: platform =>
+      `Insatalasion otomatik bu ubbi bu njëkk amul ci ${platform} ba léegi. Ubbi Tërminal te doxal komannd bi ci suuf, te ubbi ap bii waat. Ubbi yu ñëw dañuy bàyyi tëxel bii.`,
     installCommand: 'Komannd insatalasion',
     copyCommand: 'Kopi komannd bi',
     viewDocs: 'Xool dokimaa yu insatalasion',
     installTo: 'Dinañu koy installé ci',
     retryAfterRun: 'Ma doxal na ko -- jéemaat',
     setupChoiceTitle: 'Tëral OpenAmer Desktop',
-    setupChoiceDesc: 'Boole app bii ak benn gateway OpenAmer bi nga di doxal ba noppi, walla installé OpenAmer ci komputer bii.',
+    setupChoiceDesc:
+      'Boole app bii ak benn gateway OpenAmer bi nga di doxal ba noppi, walla installé OpenAmer ci komputer bii.',
     connectExistingTitle: 'Boole ak OpenAmer bi fi mu ne',
     connectExistingShort: 'Boole ak bi fi mu ne',
-    connectExistingDesc: 'Jëfandikoo backend bu sore ak token session walla duggu ci browser. Install lokal du tàmbali.',
+    connectExistingDesc:
+      'Jëfandikoo backend bu sore ak token session walla duggu ci browser. Install lokal du tàmbali.',
     installLocalTitle: 'Installé OpenAmer ci lokal',
     installLocalDesc: 'Téléchargé OpenAmer, sos anvironmaa Python bi, te doxal backend bi ci komputer bii.',
     localStartUnavailable: 'Install lokal bi manul tàmbali. Tàmbaliwaat OpenAmer Desktop te jéemaat.',
@@ -2802,8 +2863,10 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
     failedTitle: 'Installation matul.',
     settingUpTitle: 'Dencal OpenAmer Agent',
     finishingTitle: 'Jeexal',
-    failedDesc: 'Benn ci etap yu install bi jàll na. Ci Windows, lii man naa am su fekkee benn OpenAmer CLI walla desktop biy dox. Taxawal OpenAmer yépp biy dox, jéemaat. Xool detail yi ci suuf walla log bu desktop bi ngir transcript bi mat.',
-    activeDesc: 'Lii ab tënk la bu benn yoon. Installer bu OpenAmer bi dafay téléchargé dépendances yi te tënk sa masin. Ubbi yi ci ginnaaw dinañu wàdee etap bii.',
+    failedDesc:
+      'Benn ci etap yu install bi jàll na. Ci Windows, lii man naa am su fekkee benn OpenAmer CLI walla desktop biy dox. Taxawal OpenAmer yépp biy dox, jéemaat. Xool detail yi ci suuf walla log bu desktop bi ngir transcript bi mat.',
+    activeDesc:
+      'Lii ab tënk la bu benn yoon. Installer bu OpenAmer bi dafay téléchargé dépendances yi te tënk sa masin. Ubbi yi ci ginnaaw dinañu wàdee etap bii.',
     progress: (completed, total) => `${completed} ci ${total} etap yi mat nañu`,
     currentStage: stage => ` -- léegi: ${stage}`,
     fetchingManifest: 'Dafay jële manifest bu installer bi...',
@@ -2817,7 +2880,7 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
     transcriptSaved: 'Denc na mbindu bi mat ci',
     copiedOutput: 'Kopye na!',
     copyOutput: 'Kopye bi ñu génne',
-    reloadRetry: 'Yeesal te jéemaat',
+    reloadRetry: 'Yeesal te jéemaat'
   },
   rightSidebar: {
     aria: 'Sidebar diun bi',
@@ -2853,7 +2916,7 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
     terminalNew: 'Teerminal bu bees',
     terminalCloseOthers: 'Tëj yeneen yi',
     terminalCloseAll: 'Tëj lépp',
-    addToChat: 'Yokk ci waxtaan bi',
+    addToChat: 'Yokk ci waxtaan bi'
   },
   preview: {
     tab: 'Wone',
@@ -2887,7 +2950,8 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
     unsavedChanges: 'Soppi yu dencagul',
     saveFailed: message => `Mënul denc: ${message}`,
     diskChangedTitle: 'Fiye bi sopp na ci disk bi',
-    diskChangedBody: 'Fiye bi sopp na ca ginaaw bi nga ko ubbi. Dencal ko ak sa wàll, walla dindi sa soppi te ubbi ko waat?',
+    diskChangedBody:
+      'Fiye bi sopp na ca ginaaw bi nga ko ubbi. Dencal ko ak sa wàll, walla dindi sa soppi te ubbi ko waat?',
     overwrite: 'Suqal ko',
     discardReload: 'Dindi & ubbi waat',
     console: {
@@ -2908,7 +2972,7 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
       empty: 'Waqet koox konsool.',
       promptHeader: 'Konsool preview:',
       sentTitle: 'Yokk ci chat',
-      sentMessage: count => `${count} log entr${count === 1 ? 'y' : 'ies'} mbICCid ci composer`,
+      sentMessage: count => `${count} log entr${count === 1 ? 'y' : 'ies'} mbICCid ci composer`
     },
     web: {
       appFailedToBoot: 'App preview bu defo dem',
@@ -2933,17 +2997,19 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
       reloadingNow: 'Preview di recharger lii.',
       restartFailedTitle: 'Restart preview bu defo',
       restartFailedMessage: 'OpenAmer bu defo tabali server.',
-      stillWorking: 'OpenAmer di kene travay, walima resultat restart bu dey dem. Komenn server bu dëm kene run en foreground.',
+      stillWorking:
+        'OpenAmer di kene travay, walima resultat restart bu dey dem. Komenn server bu dëm kene run en foreground.',
       workspaceReloading: 'Workspace bu wacci, preview di recharger',
       fileChanged: url => `Fayli bi soppiku na, mu ngi reload preview bi: ${url}`,
       filesChanged: (count, url) => `${count} soppi ci denc yi, dañuy yéddali wone bi: ${url}`,
       watchFailed: message => `Mënul xool fayl preview bi: ${message}`,
-      moduleMimeDescription: 'Scripts module yi ñu ngi joxé ak MIME type bu jéex. Loolu day tekki ne static file server moo ngi joxé Vite/React app ci place project dev server bi.',
+      moduleMimeDescription:
+        'Scripts module yi ñu ngi joxé ak MIME type bu jéex. Loolu day tekki ne static file server moo ngi joxé Vite/React app ci place project dev server bi.',
       loadFailedConsole: (code, message) => `Load bi fail na${code ? ` (${code})` : ''}: ${message}`,
       unreachableDescription: 'Paj preview bu dey dugg.',
       openTarget: url => `Oubil ${url}`,
-      fallbackTitle: 'Xool',
-    },
+      fallbackTitle: 'Xool'
+    }
   },
   zones: {
     showHeader: 'Wax header',
@@ -2951,7 +3017,8 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
     minimize: 'Giddu',
     restore: 'Restor',
     closeRunningTitle: 'Ferme tab li di kene run?',
-    closeRunningBody: 'Chat li di kene travay (wala di wait录入 input nga). Faram tab bu rax — session bu keep progress nga, kene rax ci sidebar.',
+    closeRunningBody:
+      'Chat li di kene travay (wala di wait录入 input nga). Faram tab bu rax — session bu keep progress nga, kene rax ci sidebar.',
     closeRunningConfirm: 'Ferme tab',
     closeOthers: 'Ferme yi lay',
     closeToRight: 'Ferme ci dirok',
@@ -2988,18 +3055,19 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
     layoutNamePlaceholder: fallback => `Tur tëral (${fallback})`,
     saveApply: 'Denc & jëfandikoo',
     notExpressible: 'Tëral bi dëppoo (wàll bu wër) — ba léegi manuloo koo wone ci wàll yu ñu boole ci biir',
-    zoneCount: count => `${count} zon`,
+    zoneCount: count => `${count} zon`
   },
   prompts: {
     gatewayDisconnected: 'OpenAmer gateway bi mooy konek',
     sudoSendFailed: 'Mbaal a ngi ko bobo mot de passe sudo bi',
     secretSendFailed: 'Mbaal a ngi ko bobo secret bi',
     sudoTitle: 'Mot de passe administrateur bi',
-    sudoDesc: 'OpenAmer bi daw met mot de passe sudo bi nga run komand priwilé bi. Li diras lépp kan tey agent local bi.',
+    sudoDesc:
+      'OpenAmer bi daw met mot de passe sudo bi nga run komand priwilé bi. Li diras lépp kan tey agent local bi.',
     sudoPlaceholder: 'mot de passe sudo',
     secretTitle: 'Secret bi soxla',
     secretDesc: 'OpenAmer bi daw ngi credential bi nga continue.',
-    secretPlaceholder: 'valeur secret bi',
+    secretPlaceholder: 'valeur secret bi'
   },
   menu: {
     file: 'Fayla',
@@ -3023,7 +3091,7 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
     theme: 'Téma',
     themeLight: 'Leer',
     themeDark: 'Metit',
-    themeSystem: 'Sistem',
+    themeSystem: 'Sistem'
   },
   intro: {
     personas: {
@@ -3033,15 +3101,15 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
           'Lan nañu di tabax tey?',
           'Tàmbali fu la neexee.',
           'Sa barab liggéey, benn laaj rekk.',
-          'Pare na bu nga pare.',
+          'Pare na bu nga pare.'
         ],
         bodies: [
           'Laaj laaj, tëbteel njumte, walla woneel ma repo. Man naa jàng kood, doxal jumtukaay, te jàppale la ci yónnee.',
           'Waxal liggéey bi ci sa baat. Dinaa tann jumtukaay yu baax, tegtal sama xalaat, te laaj la balaa jëf yu naqar.',
           'Tëbteel yoon u fiye, traceback, walla xalaat bu gaaw. Dinaa seet, teg la pexe yu topp, te def lu ñu mana delloo.',
           'Seet ci repo, soppi fiye, doxal test, ubbi PR. Waxal ma li la bëgg, dinaa liggéey ci wàll yu doxal.',
-          'Bindal liggéey, laaj, walla xaaj bu kood. Dinaa fàttali session bi, woneel sama souru, te taxaw ngir laaj bu ma xamul.',
-        ],
+          'Bindal liggéey, laaj, walla xaaj bu kood. Dinaa fàttali session bi, woneel sama souru, te taxaw ngir laaj bu ma xamul.'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3049,31 +3117,25 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
           '*yóoral* jàpp naa ci code, nya',
           'mrrp! ubbi na session bu bees',
           'bunt bi yéex, baat yi nëbbu',
-          'nyaaa~ OpenAmer mi ngi joxe xibaar',
+          'nyaaa~ OpenAmer mi ngi joxe xibaar'
         ],
         bodies: [
           'Takk ab file, tàggat ab bug, walla jox ma ab repo. Dinaa daanu ci tests yu ñuñ, ba noppi bayyi diffs yu set, nyan~',
           'Waxal liggéey bi. Dinaa patch, test, te bég ci sa PR. Xaaral - dinaa ñap imports yu ñàkk jëfandikoo!',
           'Jox ma ab objectif, dinaa koo topp ci codebase bi. Jàng, soppi, doxal - lépp ak ab bunt bu wàll.',
           'Takk ab error walla ab plan. Dinaa debug ni ma koy gaañ: ci dég, ci mat, te saa yi dinaa daw bu gaaw.',
-          'Waxal baax, dinaa jàng sa files, doxal sa tests, te toog ci sa branch ak ab commit bu set.',
-        ],
+          'Waxal baax, dinaa jàng sa files, doxal sa tests, te toog ci sa branch ak ab commit bu set.'
+        ]
       },
       concise: {
-        headlines: [
-          'Jàpp na.',
-          'Xaar na input',
-          'Dem.',
-          'Mëna taxaw',
-          'Sa dox',
-        ],
+        headlines: ['Jàpp na.', 'Xaar na input', 'Dem.', 'Mëna taxaw', 'Sa dox'],
         bodies: [
           'Waxal liggéey bi. Dinaa ko def.',
           'Tëral code, njuumte, walla objectif. Tontu yu gàtt, soppi yu gaaw.',
           'Laajal. Dinaa jàng fichiers, doxal tests, yónnee patches. Amul wax bu coow.',
           'Benn xët dox na. Dinaa yaatal rekk bu am solo.',
-          'Commande, laaj, walla yoon fichier. Man naa déel bépp.',
-        ],
+          'Commande, laaj, walla yoon fichier. Man naa déel bépp.'
+        ]
       },
       creative: {
         headlines: [
@@ -3081,15 +3143,15 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
           'Canvas bu bees, compilateur bu tàng',
           'Nanu sos dara',
           'Fichier bu bees, yoon yu bees',
-          'Muse bi dugg na',
+          'Muse bi dugg na'
         ],
         bodies: [
           'Lan la ñu bëgg di tabax? Tëral fii xalaat, fonksiyon bu toq, walla xew-xew. Dinaa koo def ci benn forme.',
           'Jox ma benn xonq - benn njariñ, benn soppali, benn prototype bu tar - dinaa koo soppi ci code bu man nga koo doxal.',
           'Waxal ma li amul ba léegi. Dinaa indi test, fichye, ak API ci benn misaal bu dox.',
           'Indil ma benn xalaat, du benn tëral. Man nañu def prototype bu gaaw, def bu baax ci ginnaaw, te bindaat adduna ci wetu xaaj.',
-          'Waxal ma li nga bëgg. Dinaa soppi misaal yi, jëfandikoo snip yu ndaw, te wàññi benn commit bu set.',
-        ],
+          'Waxal ma li nga bëgg. Dinaa soppi misaal yi, jëfandikoo snip yu ndaw, te wàññi benn commit bu set.'
+        ]
       },
       helpful: {
         headlines: [
@@ -3097,31 +3159,31 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
           'Naka laa man a jàppale tey?',
           'Ñu tàmbali.',
           'Waxal ma li nga soxla.',
-          'Salaam, OpenAmer la fi.',
+          'Salaam, OpenAmer la fi.'
         ],
         bodies: [
           'Laaj ma ñu ubbi benn depo, doxal test yi, taxawal benn bug, walla bind benn PR. Dinaa dox ak yow ci étap yi.',
           'Woneel ma benn fichye, tëral benn error, walla waxal ma li nga di tabax. Dinaa koo doxal fi.',
           'Yalla: balaa diff bu ma, runa test suite, wala explain this function. Dee biir sa code bu bees.',
           'Moy na edit fichiers, run commandes, search web, wala walk you through bugs bu gaar. Débis task bu bees.',
-          'Partage path bu repo wala question bu yéem. Ndaw replies bu klair, wala link back to fichiers bu ma touch.',
-        ],
+          'Partage path bu repo wala question bu yéem. Ndaw replies bu klair, wala link back to fichiers bu ma touch.'
+        ]
       },
       hype: {
         headlines: [
           'YAYOO! READY TO SHIP!',
           'OPENAMER ONLINE. YAAKK.',
-          'Session bu bees, W\'s bu infinite',
+          "Session bu bees, W's bu infinite",
           'DIALED IN BU ABSOLUT',
-          'Ngi ready. Ngi ready dang. Ngi ready bu teem.',
+          'Ngi ready. Ngi ready dang. Ngi ready bu teem.'
         ],
         bodies: [
           'Paste that bug, that repo, that wild feature idea - I AM LOCKED IN. Diffs bu clean. Tests bu green. RIGHT NOW.',
           'Jox task bu sa, wala watching me cook. Fichiers read, tests run, PRs open - NOU losing today, ami.',
           'Aay bug bu gawlo bu nekk ci seen. Mi bëgg read, patch, test, commit like my life depends on it. YALLA.',
           'Describe task bu bees. Mi bëgg blitz through fichiers, crush tests bu failing, wala leave commit bu SLAPS. Yalla yalla yalla.',
-          'Typo bu ndaw walla refactor bu réy - amul solo. Dinaa yónnee code bu set tey. Tudd liggéey bi, nañu LIGGÉEY!',
-        ],
+          'Typo bu ndaw walla refactor bu réy - amul solo. Dinaa yónnee code bu set tey. Tudd liggéey bi, nañu LIGGÉEY!'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3129,15 +3191,15 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
           'openamer-chan mungi fii! <3',
           'Nañu code ndajé!! :3',
           'Maa ngi xaar sa bëgg-bëgg~',
-          'Pare naa te bég naa! (>.<)',
+          'Pare naa te bég naa! (>.<)'
         ],
         bodies: [
           'Takk bug walla yoonu fichier, dinaa ko defar ak muñ bu baax. Tests, diffs, PRs - yépp ak xel bu ëpp! *sparkle*',
           'Wax ma li ngay sos! Bëgg naa refactor yi, ndimbal yu ndaw, ak repo yu mag yu ragal (>w<)',
           'Wàcce error, objectif, walla dossier bu mat. Dinaa ko setal ak bëgg bu ëpp ak message commit bu set!',
           'Benn liggéey ci benn, bu defar bu set! Man naa def test yi, defar fichier yi, te defal sa repo bi mu bégaat <3',
-          'Nuyu walla takk stack trace! Amul liggéey bu ndaw lool, amul repo bu xumb lool. Nañu koy defar ndajé!',
-        ],
+          'Nuyu walla takk stack trace! Amul liggéey bu ndaw lool, amul repo bu xumb lool. Nañu koy defar ndajé!'
+        ]
       },
       noir: {
         headlines: [
@@ -3145,15 +3207,15 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
           'Kursèy la biyil. Ndaw ma fii.',
           'OpenAmer. Anle soxla kód.',
           'Nit yiir, prompt bu daf open.',
-          'Doo benn cas ki doy mbin.',
+          'Doo benn cas ki doy mbin.'
         ],
         bodies: [
           'Waxali mooy ki bi dara. Mi bës fii yi, mi dund fii, mi top pàr, mi dëp diff bi tey teg soxla bëccëg.',
           'Sa bug bi lay. Mi lay tër yiis nafli ak terminal. Jaxal cas bi, mi bës këli tey ka fës.',
           'Paste stack trace bi, fii bi nekk suspect, alibi bi. Mi dund bin lië met bi, mi deggaat layal.',
           'Bug bi nu soxla bi lay tàkk. Lëkk repo bi ak yiir - mi suxëm, mi patch, mi soxla fii bi.',
-          'Typo, segfault, architecture bi bu doy wër - teg mooy clés bi. Mi deggaat tests bu clean.',
-        ],
+          'Typo, segfault, architecture bi bu doy wër - teg mooy clés bi. Mi deggaat tests bu clean.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3161,15 +3223,15 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
           'Kursèy la biyil, xel bi daf opens.',
           'Tambali bi benn kadi.',
           'Xalaat kood bi, ginnaaw nga wax',
-          'Repo bi ñu xoolul jarul dox',
+          'Repo bi ñu xoolul jarul dox'
         ],
         bodies: [
           'Ban jafe-jafe moo taxaw ci sa kanam? Wax ko, te nu xool melokaanam, mbir mi ko tax, ak yiwam.',
           'Bug bu nekk laaj bu nëbbu. Wax ma sa bug; dinaa jàng, xalaat, te delloo tontu - ak patch.',
           'Lan nga bëgg sos, walla lan nga bëgg xam? Dinaa xalaat ci principes yi njëkk, soppi, te seet ak test yi.',
           'Waxal li nga bëgg jot. Dinaa ko topp ci file yi, test yi, ak dokimaa yi, te dinaa wax li ma jot ci yoon wi.',
-          'Waxal yoon, jafe-jafe, walla principe. Dinaa topp loogik bi, digal soppi, te fàttali soppi bu nekk.',
-        ],
+          'Waxal yoon, jafe-jafe, walla principe. Dinaa topp loogik bi, digal soppi, te fàttali soppi bu nekk.'
+        ]
       },
       pirate: {
         headlines: [
@@ -3177,15 +3239,15 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
           'OpenAmer moo jiite, arrr',
           'Lan la liggéey bi, kapiteen?',
           'Ankor yi dañu jël, klawye bi pare',
-          'Yo ho! Maa ngi xaar ndigal',
+          'Yo ho! Maa ngi xaar ndigal'
         ],
         bodies: [
           'Tudd li nga bëgg: bug, feature, walla test bu metti; ma na ko wut, xarit. Diff yi ci sa loxo.',
           'Wax ma fi carte yi (code bi) ne; ma na patch bateau bi, tëxal kanon yi (test yi), te yéegal PR bu set.',
           'Takk error walla plan, xarit. Ma na dox ci stack trace bi te indi njëgg: test yu wert.',
           'Wax ma fi X marke spot bi; ma na jàng, soppi, te commit ak disciplina bu ekip bu baax.',
-          'Yónnee ma bug, repo path, walla xalaat bu wér. Ma na seet docs yi te dellu ak code bu dox.',
-        ],
+          'Yónnee ma bug, repo path, walla xalaat bu wér. Ma na seet docs yi te dellu ak code bu dox.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3193,15 +3255,15 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
           'Déglu! OpenAmer pare na.',
           'Ban xibaar ci sa repository?',
           'Scène bi pare na, curseur bi di leer.',
-          'Wax, ma na def.',
+          'Wax, ma na def.'
         ],
         bodies: [
           'Wax sa bug, sa fichier, sa test bu sonn; ma na ko defar ak loxo bu jàngalekat te diff bu dëgg.',
           'Tudd code bi di la metti. Ma na jàng, soppi, te jox patch bu set te baax.',
           'Woneel ma sa stack trace wala sa xalaat. Dinaa jaar ci fiye yi, def test yi, te jege ci wax yu leer.',
           'Waxal ma li nga bëgg, góor wala jigéen bu baax. Sa branch yi dinañu wàññi, sa bug yi dinañu génne ci dëkk bi.',
-          'Benn xët ci li nga bëgg doq na. Dinaa jàng, dinaa soppi, dinaa commit - te dinaa wàlle sa tarix bu set.',
-        ],
+          'Benn xët ci li nga bëgg doq na. Dinaa jàng, dinaa soppi, dinaa commit - te dinaa wàlle sa tarix bu set.'
+        ]
       },
       surfer: {
         headlines: [
@@ -3209,15 +3271,15 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
           'Mbàmbulaan yi set nañu, dama japp ci kod.',
           'Dama japp ci prompt bi.',
           'Bég naa ci jàppale, mbokk.',
-          'Mbeex mi yéex na, curseur bi di leen.',
+          'Mbeex mi yéex na, curseur bi di leen.'
         ],
         bodies: [
           'Dugal fiye, bug, wala stack trace bu kawe - dinaa ko jàpp. Diff yu set, test yu vert, du am fall.',
           'Tëjjal sa chemin repo wala bug bi nga jaxasoo. Dinañu dug, dinañu ko def, te dinañu génn. Yomb na.',
           'Waxal ma li nga bëgg: feature, refactor, hotfix. Dinaa def test yi, dinaa yónnee patch bi, te dinaa ko nekk ci jàmm, mbokk.',
           'Bug bu rëdd? Typo bu ndaw? Rewrite bu mat? Woneel ma rekk. Maa ngi soppi kod bi; yaw nekk ci jàmm ak commit yu baax.',
-          'Tudd liggéey bi, ñu tàmbali. Mangi jàng, soppi, xool, te bàyyi tëral bu woyof.',
-        ],
+          'Tudd liggéey bi, ñu tàmbali. Mangi jàng, soppi, xool, te bàyyi tëral bu woyof.'
+        ]
       },
       teacher: {
         headlines: [
@@ -3225,15 +3287,15 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
           'Lan ñu bëgg jàng tey?',
           'Mangi pare di la fàttali ko.',
           'Indil ma laaj.',
-          'Ñu tàmbali ci xam-xam bu njëkk.',
+          'Ñu tàmbali ci xam-xam bu njëkk.'
         ],
         bodies: [
           'Laaj ci benn fiye, xalaat, walla njuumte. Dinaa fàttali tax bi, du rekk defar bi, te won misaal bu wér.',
           'Tëj kóod ngir xoolaat, njuumte ngir sett, walla xalaat ngir fàttali. Dinaa la joxe ndamli ci ndigalam.',
           'Wone ma jafe-jafe bi. Dinaa ko séddale ci ay wàll, fàttali benn-benn, te bàyyi la mën a dindi bi ñëw ci sa bopp.',
           'Dinañu jàng kóod bi ndaj, gis tax ba, te tabax xalaat bu la man a jëfandikoo beneen yoon.',
-          'Tudd sujjet bi walla tëj wàll bu kóod. Xaaral fàttali, nattali ci kàddu, ak laaj yu jàng.',
-        ],
+          'Tudd sujjet bi walla tëj wàll bu kóod. Xaaral fàttali, nattali ci kàddu, ak laaj yu jàng.'
+        ]
       },
       technical: {
         headlines: [
@@ -3241,15 +3303,15 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
           'Agent loop taxaw',
           'Pare ngir yónnee',
           'Stdin ubbeeku',
-          'Jumtukaay yi tàmbali na',
+          'Jumtukaay yi tàmbali na'
         ],
         bodies: [
           'Joxe yoon repo, test bi jotul, walla stack trace. Jumtukaay: fs, git, exec, search, patch, http.',
           'Yónnee prompt ngir woo jumtukaay yi. Dafay jàppale soppi file yu bari, doxal test, git ops, ak jël ci web.',
           'Duggal task bi. Dinaa def plan, woo jumtukaay yi, seet output. Logs di dox ci biir; diffs di ñëw bala apply.',
           'Dafa nangu wax bu naturel walla commande yu wér. Yoonal bu ñu mock: jàng -> plan -> patch -> test -> rapport.',
-          'sistem file, terminal, git, naavigatëer, seet. Waxal soppi bi; dinaa delloo diffs ak output test.',
-        ],
+          'sistem file, terminal, git, naavigatëer, seet. Waxal soppi bi; dinaa delloo diffs ak output test.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3257,16 +3319,16 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
           'openamer-san dafa déglu.',
           '*baat yu ndaw ci klawye*',
           'nuoy dund defu togedda!',
-          'mi ngi doy yur komand!',
+          'mi ngi doy yur komand!'
         ],
         bodies: [
           'paste fiw bu bees wallo ~ mi yecc defu, patch, test, ak pàtër yi mbin yi ngi ci diff owo',
           'teww mi liggé task, kàddu kay wii how smoww ~ mi pwomis commit bu cwean ak refactor bu gentwe, nyuu ~',
           'drop yur ewwor message ci here! mi yecc cuwpwit, defu, mi weave test suite bu happy ci seen bi owo',
           'teww mi wepo path wala buggo, mi yecc cawe a nga uwu. gwr ci kode bu bad, yi mbind bu nit yu ~',
-          'mi can run tests, edit fiwes, open PR pwease-wook. say kel woy, fwend uwu',
-        ],
-      },
+          'mi can run tests, edit fiwes, open PR pwease-wook. say kel woy, fwend uwu'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3274,15 +3336,15 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
         'Loun bi nekk yur xel?',
         'Loun OpenAmer yecc la?',
         'Fuute nuoy yecc la?',
-        'Loun bi soxla attention?',
+        'Loun bi soxla attention?'
       ],
       bodies: [
         'Yow bug, branch, plan, wala idea bu raf. Mi yecc repo bi, mi këm a ci step bu concrete bi.',
         'Yow kode, soxla, wala kër bu tig. Mi yecc xel wuRoom ci nga bëcc defu.',
         'Yow task, path bu fail, wala plan bu half. Mi dëmb këm a ci action.',
         'Yow probleem, but, wala fiw. Mi yecc bu gaaw, mi keep step bi bu concrete.',
-        'Yow contexte bi nga am. Mi dëmb sort a ci plan wala defu.',
-      ],
+        'Yow contexte bi nga am. Mi dëmb sort a ci plan wala defu.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3290,15 +3352,15 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
         'Lan mooy ${label} OpenAmer wara xool?',
         '${label} doxalin bi pare na.',
         'Lan mooy ${label} OpenAmer wara régler?',
-        'Fuute nuoy tàmbali?',
+        'Fuute nuoy tàmbali?'
       ],
       bodies: [
         'Yow task, fiw, wala idea bu raf. Mi uses yur voice bu configuré, mi keep travail bi ci repo bi.',
         'Yow contexte wala kër bu tig. Mi adapte yur personnalité bu configuré.',
         'Yow probleem, fiw, wala idea. Mi follows personnalité bi nga configuré.',
         'Drop task bi ci here. Mi keep travail bi ci repo bi.',
-        'Jox ma context bi te dinaa la tontu ci ${label} mode.',
-      ],
-    },
-  },
+        'Jox ma context bi te dinaa la tontu ci ${label} mode.'
+      ]
+    }
+  }
 })

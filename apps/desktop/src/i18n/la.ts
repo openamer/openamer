@@ -45,7 +45,7 @@ export const la = defineLocale({
     update: 'Actualizare',
     on: 'Accensum',
     off: 'Extinctum',
-    tryHint: term => `Conare “${term}”`,
+    tryHint: term => `Conare “${term}”`
   },
   fileMenu: {
     revealFileManager: 'Aperi folderium continens',
@@ -60,7 +60,7 @@ export const la = defineLocale({
     pathCopied: 'Iter copiatum',
     revealFinder: 'Ostendere in Finder',
     revealExplorer: 'Ostendere in File Explorer',
-    deleteTitle: name => `Delere ${name}?`,
+    deleteTitle: name => `Delere ${name}?`
   },
   boot: {
     ready: 'OpenAmer Desktop paratum est',
@@ -69,7 +69,7 @@ export const la = defineLocale({
       loadingSettings: 'Onera configurationes OpenAmer',
       loadingSessions: 'Onera sessiones recentes',
       startingDesktopConnection: 'Incipit coniunctio desktop',
-      startingOpenAmerDesktop: 'Incipit OpenAmer Desktop…',
+      startingOpenAmerDesktop: 'Incipit OpenAmer Desktop…'
     },
     errors: {
       backgroundExited: 'Processus auxiliaris OpenAmer exivit.',
@@ -78,13 +78,15 @@ export const la = defineLocale({
       desktopBootFailed: 'Initium desktop frustravit',
       gatewayConnectionLost: 'Conexus ad portam interruptus est',
       gatewaySignInRequired: 'Signatio ad portam requiritur',
-      ipcBridgeUnavailable: 'Pons IPC desktop non praesto est.',
+      ipcBridgeUnavailable: 'Pons IPC desktop non praesto est.'
     },
     failure: {
       title: 'OpenAmer non potuit initium capere',
-      description: 'Porta in background non surrexit. Conare munitus exsequendis quae sequuntur. Nihil hic deliberationes tuas aut configurationes delet.',
+      description:
+        'Porta in background non surrexit. Conare munitus exsequendis quae sequuntur. Nihil hic deliberationes tuas aut configurationes delet.',
       remoteTitle: 'Signatio ad portam remotam requiritur',
-      remoteDescription: 'Sessio tua ad portam remotam expivit. Iterum signare ut reconnectas. Nihil hic deliberationes tuas aut configurationes delet.',
+      remoteDescription:
+        'Sessio tua ad portam remotam expivit. Iterum signare ut reconnectas. Nihil hic deliberationes tuas aut configurationes delet.',
       retry: 'Conare iterum',
       repairInstall: 'Repara installationem',
       useLocalGateway: 'Usa portam localem',
@@ -103,10 +105,11 @@ export const la = defineLocale({
       signInFailed: 'Conatus ingressus defecit',
       signInToRemoteGateway: 'Ingrese ad portam remotam',
       identityProvider: 'identitatem vestram',
-      remoteSignInHint: signInLabel => `Exiit ex sessione remotæ navigatōris servāta, tum aperit ${signInLabel}. Utere localem portam ad commutandum ad backend coniunctum.`,
-      signInWithProvider: provider => `Intra cum ${provider}`,
+      remoteSignInHint: signInLabel =>
+        `Exiit ex sessione remotæ navigatōris servāta, tum aperit ${signInLabel}. Utere localem portam ad commutandum ad backend coniunctum.`,
+      signInWithProvider: provider => `Intra cum ${provider}`
     },
-    desktopBootFailedWithMessage: message => `Iniciatio desktop fallit: ${message}`,
+    desktopBootFailedWithMessage: message => `Iniciatio desktop fallit: ${message}`
   },
   notifications: {
     region: 'Notificationes',
@@ -118,7 +121,8 @@ export const la = defineLocale({
     copyDetail: 'Explicitationem describere',
     copyDetailFailed: 'Explicitationem notificationis describere non potuit',
     backendOutOfDateTitle: 'Backend vetustior',
-    backendOutOfDateMessage: 'Backend OpenAmer vester antiquior est quam haec versio desktop et fortasse non recte functionabitur. Ut congruent, renovate.',
+    backendOutOfDateMessage:
+      'Backend OpenAmer vester antiquior est quam haec versio desktop et fortasse non recte functionabitur. Ut congruent, renovate.',
     installMethodUnsupportedTitle: 'Methodus institutionis non sustentata',
     updateOpenAmer: 'Renovare OpenAmer',
     updateReadyTitle: 'Renovatio parata',
@@ -127,11 +131,12 @@ export const la = defineLocale({
       elevenLabsNeedsKey: 'ElevenLabs STT indiget ELEVENLABS_API_KEY.',
       elevenLabsRejectedKey: 'ElevenLabs clavem API rejecit (401).',
       gatewayAuthFailed: 'Authenticatio gateway defecit — verifica `API_SERVER_KEY`.',
-      methodNotAllowed: 'Backend OpenAmer Desktop requestum rejecit (405 Methodus Non Permissa). Conare ut OpenAmer Desktop repraestartes.',
+      methodNotAllowed:
+        'Backend OpenAmer Desktop requestum rejecit (405 Methodus Non Permissa). Conare ut OpenAmer Desktop repraestartes.',
       microphonePermission: 'Permissio microfoni negata est.',
       openaiRejectedApiKey: 'OpenAI clavem API rejecit.',
       openaiTtsNeedsKey: 'OpenAI TTS eget `VOICE_TOOLS_OPENAI_KEY` vel `OPENAI_API_KEY`.',
-      openaiRejectedApiKeyWithStatus: status => `OpenAI reiecta est clavem API (${status} invalid_api_key).`,
+      openaiRejectedApiKeyWithStatus: status => `OpenAI reiecta est clavem API (${status} invalid_api_key).`
     },
     voice: {
       configureSpeechToText: 'Configura transcriptionem vocis ut modo vocali utaris.',
@@ -150,7 +155,7 @@ export const la = defineLocale({
       transcriptionFailed: 'Transcriptio vocis defecit',
       transcriptionUnavailable: 'Transcriptio vocis nondum disponibilis est.',
       tryRecordingAgain: 'Iterum conare vocem recordare.',
-      unavailable: 'Vox indisponibilis',
+      unavailable: 'Vox indisponibilis'
     },
     native: {
       approvalTitle: 'Approbatio necessaria',
@@ -163,10 +168,10 @@ export const la = defineLocale({
       turnErrorTitle: 'Actus defecit.',
       backgroundDoneTitle: 'Munus asynchrone finitum',
       backgroundFailedTitle: 'Munus asynchrone defecit',
-      creditsTitle: 'Credita',
+      creditsTitle: 'Credita'
     },
     more: count => `${count} plura ${count === 1 ? 'notification' : 'notifications'}`,
-    updateReadyMessage: count => `${count} nova mutatio${count === 1 ? '' : 's'} praesto est.`,
+    updateReadyMessage: count => `${count} nova mutatio${count === 1 ? '' : 's'} praesto est.`
   },
   billingBlock: {
     titleOpenamer: 'Credita OpenAmer exhausta sunt',
@@ -174,7 +179,7 @@ export const la = defineLocale({
     openBilling: 'Aperi rationem',
     addCredits: 'Credita adde',
     dismiss: 'Dismitte',
-    titleProvider: provider => `Exhausti crediti — ${provider}`,
+    titleProvider: provider => `Exhausti crediti — ${provider}`
   },
   titlebar: {
     hideSidebar: 'Panelem lateralem absconde',
@@ -194,7 +199,7 @@ export const la = defineLocale({
     layoutEditorTitle: 'Editor dispositionis â€” clic âŒ˜ reinitializes layout',
     minimize: 'Minue',
     maximize: 'Amplifica',
-    closeWindow: 'Claude',
+    closeWindow: 'Claude'
   },
   keybinds: {
     title: 'Compendia clavium',
@@ -209,7 +214,7 @@ export const la = defineLocale({
       profiles: 'Personae',
       session: 'Sessio',
       navigation: 'Navigatio',
-      view: 'Vista',
+      view: 'Vista'
     },
     actions: {
       'keybinds.openPanel': 'Abre compendia claviaturae',
@@ -288,10 +293,10 @@ export const la = defineLocale({
       'composer.slash': 'Palette mandati uncini',
       'composer.help': 'Auxilium rapidum',
       'composer.history': 'Alterna fenestrulam / historiam',
-      'composer.cancel': 'Claude fenestrulam · cancela cursum',
+      'composer.cancel': 'Claude fenestrulam · cancela cursum'
     },
     subtitle: open => `Clicca brevi ad reassignandum · ${open} reaperit hunc pannellum.`,
-    conflictWith: label => `Etiam ligatum ad “${label}”`,
+    conflictWith: label => `Etiam ligatum ad “${label}”`
   },
   language: {
     label: 'Lingua',
@@ -300,7 +305,7 @@ export const la = defineLocale({
     saveError: 'Renovatio linguae frustravit',
     switchTo: 'Permuta linguam',
     searchPlaceholder: 'Quaere linguas…',
-    noResults: 'Nullae linguae inventae',
+    noResults: 'Nullae linguae inventae'
   },
   settings: {
     closeSettings: 'Claude configurationes',
@@ -325,17 +330,18 @@ export const la = defineLocale({
       billing: 'Facturatio',
       notifications: 'Notificiationes',
       plugins: 'Pluginia',
-      mcp: 'MCP',
+      mcp: 'MCP'
     },
     plugins: {
       empty: 'Nondum plugin desktop installed.',
       kinds: {
         bundled: 'inclusus',
         disk: 'in disco',
-        runtime: 'tempus exsecutionis',
+        runtime: 'tempus exsecutionis'
       },
       title: 'Pluginia desktopis',
-      blurb: 'Extensiones interfaciei in hac app ampliatas — cum compilatione inclusae, vel in folderem `desktop-plugins` deiectae (inclusis illis quas OpenAmer scribit). Deactivatio pluginium statim eximit eam et post repostas persistit.',
+      blurb:
+        'Extensiones interfaciei in hac app ampliatas — cum compilatione inclusae, vel in folderem `desktop-plugins` deiectae (inclusis illis quas OpenAmer scribit). Deactivatio pluginium statim eximit eam et post repostas persistit.',
       openFolder: 'Aperi folderum pluginiorum',
       rescan: 'Iterum recognosce',
       reveal: 'Ostende in gestore files',
@@ -343,39 +349,40 @@ export const la = defineLocale({
       disable: 'Deactive',
       failed: 'falsum',
       count: n => `${n} instituta`,
-      manage: 'Administra supplementa agentis',
+      manage: 'Administra supplementa agentis'
     },
     notifications: {
       title: 'Notificationes',
-      intro: 'Notificationes nativas desktop, separataes de notificationibus intra applicationem. Hae sunt locales huic computatro — quisque computator proprias configurationes servat.',
+      intro:
+        'Notificationes nativas desktop, separataes de notificationibus intra applicationem. Hae sunt locales huic computatro — quisque computator proprias configurationes servat.',
       enableAll: 'Activa notificationes',
       enableAllDesc: 'Commutator principalis. Hunc extingue ad omnes notificationes infra silendas.',
       focusedHint: 'Alertae completionis solum emittuntur dum OpenAmer in fundo versatur.',
       kinds: {
         approval: {
           label: 'Approbatio necessaria',
-          description: 'Mandatum exspectat ut ipsum approbes aut respicias.',
+          description: 'Mandatum exspectat ut ipsum approbes aut respicias.'
         },
         input: {
           label: 'Datum necessarium',
-          description: 'OpenAmer quaestionem posuit aut verbum secretum aut secretum eget.',
+          description: 'OpenAmer quaestionem posuit aut verbum secretum aut secretum eget.'
         },
         turnDone: {
           label: 'Responsum paratum',
-          description: 'Turnus desiit dum OpenAmer in fundo versabatur.',
+          description: 'Turnus desiit dum OpenAmer in fundo versabatur.'
         },
         turnError: {
           label: 'Turnus defecit',
-          description: 'Turnus cum errore desiit.',
+          description: 'Turnus cum errore desiit.'
         },
         backgroundDone: {
           label: 'Munus in fundo finitum',
-          description: 'Mandatum terminale in fundo exfectum est.',
+          description: 'Mandatum terminale in fundo exfectum est.'
         },
         credits: {
           label: 'Alertae creditorum',
-          description: 'Aditus ad creditum interruptus est vel restitutus.',
-        },
+          description: 'Aditus ad creditum interruptus est vel restitutus.'
+        }
       },
       test: 'Nuntium probationis mitte',
       testTitle: 'OpenAmer',
@@ -384,7 +391,7 @@ export const la = defineLocale({
       testUnsupported: 'Hoc systema nuntia nativa non suscipit.',
       completionSoundTitle: 'Sonus completionis',
       completionSoundDesc: 'Sonat cum vice agentialis finitur. Praescriptum elige et hic proba.',
-      completionSoundPreview: 'Proba',
+      completionSoundPreview: 'Proba'
     },
     sections: {
       model: 'Modelus',
@@ -394,7 +401,7 @@ export const la = defineLocale({
       safety: 'Salus',
       memory: 'Memoria et Contextus',
       voice: 'Vox',
-      advanced: 'Avanzatum',
+      advanced: 'Avanzatum'
     },
     searchPlaceholder: {
       about: 'De programate OpenAmer',
@@ -402,25 +409,26 @@ export const la = defineLocale({
       gateway: 'Connectio gateway...',
       keys: 'Quaere claves API...',
       mcp: 'Quaere servos MCP...',
-      sessions: 'Quaere sessiones archivatas...',
+      sessions: 'Quaere sessiones archivatas...'
     },
     modeOptions: {
       light: {
         label: 'Lucidus',
-        description: 'Superficies desktopi clarae',
+        description: 'Superficies desktopi clarae'
       },
       dark: {
         label: 'Obscurus',
-        description: 'Spatium laboris sine nitoris',
+        description: 'Spatium laboris sine nitoris'
       },
       system: {
         label: 'Systema',
-        description: 'Sequi aspectum systematis',
-      },
+        description: 'Sequi aspectum systematis'
+      }
     },
     appearance: {
       title: 'Aspectus',
-      intro: 'Hae sunt praeferentiae visualizationis solum pro desktop. Modus regit claritatem; thema regit palettam accentuum et stilum superficiei colloquii.',
+      intro:
+        'Hae sunt praeferentiae visualizationis solum pro desktop. Modus regit claritatem; thema regit palettam accentuum et stilum superficiei colloquii.',
       colorMode: 'Modus colorum',
       colorModeDesc: 'Elige modum fixum vel permitte OpenAmer ut systematis tuum sequatur.',
       toolViewTitle: 'Ostensio invocationum instrumentorum',
@@ -431,8 +439,10 @@ export const la = defineLocale({
       backdropTitle: 'Fundus colloquii',
       backdropDesc: 'Imago statuae tenuis post colloquium.',
       pet: {
-        intro: 'Adopta mascottedem animatam petdex, quae super appem volat et ad OpenAmer actiones respondet: dum instrumenta exsequuntur currit, in successo exsultat, in erroribus maerore afficitur.',
-        restartHint: 'Bestiae celeris resurrectione indigent — applicatio currens ante hanc facultatem incepta est. Exi et OpenAmer iterum aperi, deinde huc redi.',
+        intro:
+          'Adopta mascottedem animatam petdex, quae super appem volat et ad OpenAmer actiones respondet: dum instrumenta exsequuntur currit, in successo exsultat, in erroribus maerore afficitur.',
+        restartHint:
+          'Bestiae celeris resurrectione indigent — applicatio currens ante hanc facultatem incepta est. Exi et OpenAmer iterum aperi, deinde huc redi.',
         on: 'Actum',
         off: 'Inactive',
         scaleTitle: 'Magnitudo',
@@ -465,10 +475,11 @@ export const la = defineLocale({
         adoptFailed: slug => `Non potuit adoptare ${slug}`,
         uninstallFailed: slug => `Non potuit deinstallare ${slug}`,
         renameFailed: slug => `Non potuit renominare ${slug}`,
-        exportFailed: slug => `Non potuit exportare ${slug}`,
+        exportFailed: slug => `Non potuit exportare ${slug}`
       },
       embedsTitle: 'Incorporationes inlined',
-      embedsDesc: 'Praevisus locupletatos ex fontibus tertiis (YouTube, X, …) onero. Interroga locum-tenentem ostendit, dum cuique permittis; Semper eos sponte onerat; Extrinsecus simplices nexus conservat.',
+      embedsDesc:
+        'Praevisus locupletatos ex fontibus tertiis (YouTube, X, …) onero. Interroga locum-tenentem ostendit, dum cuique permittis; Semper eos sponte onerat; Extrinsecus simplices nexus conservat.',
       embedsAsk: 'Interroga',
       embedsAlways: 'Semper',
       embedsOff: 'Extrinsecus',
@@ -479,7 +490,8 @@ export const la = defineLocale({
       themeTitle: 'Thema',
       themeDesc: 'Tantum paleti desktop. Modus selectus superponitur.',
       installTitle: 'Installe ex VS Code',
-      installDesc: 'Id extensionis Marketplace insere (e.g. dracula-theme.theme-dracula) ut thema coloratum in paletum desktop convertas.',
+      installDesc:
+        'Id extensionis Marketplace insere (e.g. dracula-theme.theme-dracula) ut thema coloratum in paletum desktop convertas.',
       installButton: 'Installa',
       installing: 'Installatur…',
       installError: 'Thema illud installari non potuit.',
@@ -489,7 +501,7 @@ export const la = defineLocale({
       uiScaleDesc: (percent: number) => `Actuālis: ${percent}%.`,
       embedsReset: (count: number) => `Restitue ${count} permissum ${count === 1 ? 'service' : 'services'}`,
       themeProfileNote: profile => `Servatum pro ${profile} profilo — omnis profilum suum thema servat.`,
-      installed: name => `Installatum “${name}”.`,
+      installed: name => `Installatum “${name}”.`
     },
     about: {
       heading: 'OpenAmer Tabula',
@@ -507,7 +519,8 @@ export const la = defineLocale({
       tapCheck: 'Tange "Nunc quaere" ut novitates quaeras.',
       justNowSuffix: '· iam nunc',
       automaticUpdates: 'Novitates automaticae',
-      automaticUpdatesDesc: 'OpenAmer novitates automatice post tergum quaerit et te certiorem facit cum una parata sit.',
+      automaticUpdatesDesc:
+        'OpenAmer novitates automatice post tergum quaerit et te certiorem facit cum una parata sit.',
       never: 'numquam',
       justNow: 'iam nunc',
       version: value => `Versio ${value}`,
@@ -516,7 +529,7 @@ export const la = defineLocale({
       branchCommit: (branch, commit) => `Ramus ${branch} · Commit ${commit}`,
       minAgo: count => `Ante ${count} minuta`,
       hoursAgo: count => `Ante ${count} horas`,
-      daysAgo: count => `Ante ${count} dies`,
+      daysAgo: count => `Ante ${count} dies`
     },
     credentials: {
       saving: 'Salvestatio',
@@ -526,7 +539,7 @@ export const la = defineLocale({
       couldNotSave: 'Credentiale salvare non potuit.',
       remove: 'Removere',
       getKey: 'Obtine clavem',
-      pasteLabelKey: label => `Colla clavem ${label}`,
+      pasteLabelKey: label => `Colla clavem ${label}`
     },
     envActions: {
       credentialActions: 'Actiones credentialium',
@@ -537,7 +550,7 @@ export const la = defineLocale({
       replace: 'Substitue',
       set: 'Constitue',
       clear: 'Vacua fac',
-      actionsFor: label => `Actio pro ${label}`,
+      actionsFor: label => `Actio pro ${label}`
     },
     gateway: {
       loading: 'Configurationes portae onerantur...',
@@ -545,16 +558,18 @@ export const la = defineLocale({
       unavailableDesc: 'Pons IPC desktopicus configurationes portae non exhibet.',
       title: 'Nexus portae',
       envOverride: 'Supressio ambientalis',
-      intro: 'OpenAmer Desktop initio propriam portam localem incipit. Utere porta remota cum vis hoc programma regere OpenAmer backend iam in.functione in alia machina vel post proxy fidum. Elige profilum infra ut proprium hostem remotum habeat.',
+      intro:
+        'OpenAmer Desktop initio propriam portam localem incipit. Utere porta remota cum vis hoc programma regere OpenAmer backend iam in.functione in alia machina vel post proxy fidum. Elige profilum infra ut proprium hostem remotum habeat.',
       appliesTo: 'Applicatur ad',
       allProfiles: 'Omnia profila',
       defaultConnection: 'Nexus praedefinitus omni profilo sine propria suppressione.',
       envOverrideTitle: 'Variabiles ambientales hanc sessionem desktopicam regunt.',
-      envOverrideDesc: 'Dele OPENAMER_DESKTOP_REMOTE_URL et OPENAMER_DESKTOP_REMOTE_TOKEN ut configurationem servatam infra utaris.',
+      envOverrideDesc:
+        'Dele OPENAMER_DESKTOP_REMOTE_URL et OPENAMER_DESKTOP_REMOTE_TOKEN ut configurationem servatam infra utaris.',
       cloudNoAgents: {
         before: 'Nulli agentes in hoc ratione inventi sunt. Unum crea in',
         linkText: 'portali OpenAmer',
-        after: ', deinde rursus redactionem fac.',
+        after: ', deinde rursus redactionem fac.'
       },
       cloudRefresh: 'Recarga',
       cloudConnect: 'Coniunge',
@@ -568,18 +583,22 @@ export const la = defineLocale({
       cloudConnectedPill: 'Coniunctum',
       cloudAgentProvisioning: 'Provisionatur…',
       remoteUrlTitle: 'URL remotum',
-      remoteUrlDesc: 'URL basalis pro backend tabularum remoto. Praefixes pathorum adiuvuntur, exempli gratia /openamer.',
+      remoteUrlDesc:
+        'URL basalis pro backend tabularum remoto. Praefixes pathorum adiuvuntur, exempli gratia /openamer.',
       probing: 'Modum authenticationis huius portae comprobans…',
-      probeError: 'Hanc portam adhuc attingere non potuit. URLum verifica — methodus authenticationis apparebit cum respondeat.',
+      probeError:
+        'Hanc portam adhuc attingere non potuit. URLum verifica — methodus authenticationis apparebit cum respondeat.',
       signedIn: 'Ingressus',
       signIn: 'Ingressus',
       signOut: 'Exi',
       authTitle: 'Authenticatio',
       authSignedInPassword: 'Haec porta nomen usoris et secretum adhibet. Accedisti; sessio sponte renovatur.',
       authSignedInOauth: 'Haec porta OAuth adhibet. Accedisti; sessio sponte renovatur.',
-      authNeedsPassword: 'Haec porta nomen usoris et secretum adhibet. Accede ut hanc applicationem fenestrae auctorizes.',
+      authNeedsPassword:
+        'Haec porta nomen usoris et secretum adhibet. Accede ut hanc applicationem fenestrae auctorizes.',
       tokenTitle: 'Tessera sessionis',
-      tokenDesc: 'Tessera sessionis tabulae, quae aditum REST et WebSocket praebet. Vacua relinque ut tessera servata retineatur.',
+      tokenDesc:
+        'Tessera sessionis tabulae, quae aditum REST et WebSocket praebet. Vacua relinque ut tessera servata retineatur.',
       savedToken: 'servatum',
       pasteSessionToken: 'Insere tesseram sessionis',
       testRemote: 'Proba remotionem',
@@ -608,13 +627,16 @@ export const la = defineLocale({
       applyFailed: 'Parametri portae applicari non potuerunt',
       saveFailed: 'Parametri portae servari non potuerunt',
       sshTitle: 'Per SSH connecte',
-      sshDesc: 'OpenAmer in systemate remoto per SSH launching, ad hanc applicationem per tunnelum ductum — nihil est quod initium facias vel te ipsum exponas. Aditum functioning ad machinam per SSH clavibus fundatum requiritur.',
+      sshDesc:
+        'OpenAmer in systemate remoto per SSH launching, ad hanc applicationem per tunnelum ductum — nihil est quod initium facias vel te ipsum exponas. Aditum functioning ad machinam per SSH clavibus fundatum requiritur.',
       sshTrustHint: 'Prima clavis machinae praesentatae fidem habet et adfixa est; variationes posteriores probantur.',
       sshHostTitle: 'Machina',
       sshHostDesc: 'user@host, aut alias Host ex ~/.ssh/config.',
       sshHostPick: 'Elige machinam…',
-      sshErrNotInstalled: 'OpenAmer non est instalatum in hosto remoto. Installe illud ibi (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) aut constitue iter OpenAmer.',
-      sshErrPlatform: 'Platforma remota non supportata. Modus OpenAmer Desktop SSH hostes remotos Linux, macOS et Windows sustinet.',
+      sshErrNotInstalled:
+        'OpenAmer non est instalatum in hosto remoto. Installe illud ibi (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) aut constitue iter OpenAmer.',
+      sshErrPlatform:
+        'Platforma remota non supportata. Modus OpenAmer Desktop SSH hostes remotos Linux, macOS et Windows sustinet.',
       sshErrTimeout: 'Connexio SSH tempore expiravit. Host fortasse non attingitur aut dormit.',
       sshErrUpdateRequired: 'Ammoda OpenAmer in hosto remoto ante connexionem cum Desktop SSH.',
       sshErrUnknown: 'Connexio SSH frustata est.',
@@ -636,8 +658,10 @@ export const la = defineLocale({
       sshButtonsHint: 'Salva in proximo initio valebit. Coniunge nunc rursus.',
       sshIncompleteHost: 'Hospem SSH ante connexionem introduce.',
       sshErrUnreachable: 'Non potuisti hospem illum per SSH adire. Hospem, portum, et rete tuum verifica.',
-      sshErrAuth: 'Authenticationem SSH defecit. Clavem tuam in ssh-agent (ssh-add) inice vel IdentityFile in ~/.ssh/config statue — OpenAmer ssh non interactive exsequitur.',
-      sshErrHostKey: 'Clavis hospitis MUTATA est ex quo novissime coniunctus es. Confirma hoc exspectatum esse, deinde ssh-keygen -R <host> exsequere et rursus coniunge.',
+      sshErrAuth:
+        'Authenticationem SSH defecit. Clavem tuam in ssh-agent (ssh-add) inice vel IdentityFile in ~/.ssh/config statue — OpenAmer ssh non interactive exsequitur.',
+      sshErrHostKey:
+        'Clavis hospitis MUTATA est ex quo novissime coniunctus es. Confirma hoc exspectatum esse, deinde ssh-keygen -R <host> exsequere et rursus coniunge.',
       modeTitle: 'Modus connexionis',
       localTitle: 'Porta localis',
       localDesc: 'Inicia backend privatum OpenAmer in localhost. Hoc est praedefinitum et离线 non dependet.',
@@ -645,7 +669,8 @@ export const la = defineLocale({
       inheritDesc: 'Superpositionem huius profili elimina et utere connexione praedefinita.',
       remoteTitle: 'Porta remota',
       remoteDesc: 'Hanc fenestrulam loci connects ad backend remotum OpenAmer.',
-      remoteAuthHint: 'Portae ap remotae OAuth aut nomen et tessera utuntur; ea ipsis servitio praeditae token sessionis uti possunt.',
+      remoteAuthHint:
+        'Portae ap remotae OAuth aut nomen et tessera utuntur; ea ipsis servitio praeditae token sessionis uti possunt.',
       cloudDesc: 'Semel in OpenAmer Cloudcum inita et ex agentibus in ratione tua elige — nullum URL ad glutendum est.',
       cloudSignIn: 'In OpenAmer Cloud inita',
       cloudSignedIn: 'In OpenAmer Cloud initus es',
@@ -658,7 +683,8 @@ export const la = defineLocale({
       cloudLoadingAgents: 'Agentes tui onerantur…',
       cloudTitle: 'OpenAmer Nubes',
       cloudSignInTitle: 'OpenAmer Nubes',
-      profileConnection: profile => `Conexio utitur tantum cum “${profile}” est activus profilus. Elige Utere portam praedefinitam ad tollendum eius superimposition.`,
+      profileConnection: profile =>
+        `Conexio utitur tantum cum “${profile}” est activus profilus. Elige Utere portam praedefinitam ad tollendum eius superimposition.`,
       cloudOrgRole: role => `Munus: ${role}`,
       cloudConnectedTo: name => `Conectatus ad ${name}.`,
       cloudStatusLabel: status => `Status: ${status}`,
@@ -666,12 +692,12 @@ export const la = defineLocale({
       authNeedsOauth: provider => `Haec porta OAuth utitur. Intra cum ${provider} ad autorizationem huius desktop app.`,
       existingToken: value => `Token existentis ${value}`,
       connectedTo: (baseUrl, version) => `Conectatus ad ${baseUrl}${version ? ` · OpenAmer ${version}` : ''}`,
-      sshReachable: (host, platform) => `Accessibilis: ${host} (${platform}) — OpenAmer inventum`,
+      sshReachable: (host, platform) => `Accessibilis: ${host} (${platform}) — OpenAmer inventum`
     },
     keys: {
       loading: 'Onus clavium API et credenzialium...',
       failedLoad: 'Onus clavium API frustatum est',
-      empty: 'Nihil adhuc in hac categoria configuratum est.',
+      empty: 'Nihil adhuc in hac categoria configuratum est.'
     },
     mcp: {
       loading: 'Onus servisorum MCP...',
@@ -733,10 +759,11 @@ export const la = defineLocale({
       catalogInstallStarted: name => `Installans ${name}... applicatur ad novas sessiones cum perficiatur.`,
       catalogInstallFailed: name => `Defectum ad installandum ${name}`,
       catalogEnvPrompt: name => `${name} credentiam requirit`,
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} activus`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} activus`,
       authenticatedMessage: (server, count) => `${server}: ${count} instrumenta`,
       enableTool: tool => `Activare ${tool}`,
-      disableTool: tool => `Desactivare ${tool}`,
+      disableTool: tool => `Desactivare ${tool}`
     },
     providers: {
       disconnectInTerminal: 'Disconnecte (executat imperium ablationis in terminali)',
@@ -746,7 +773,8 @@ export const la = defineLocale({
       noKeysMatch: 'Nemo praebitor inquisitioni tuae consentit.',
       localEndpoint: {
         title: 'Endpointum locale / proprium',
-        description: 'Dirige OpenAmer ad quemcumque endpointum OpenAI-compatibilem (Zyphra, vLLM, llama.cpp, Ollama, etc.).',
+        description:
+          'Dirige OpenAmer ad quemcumque endpointum OpenAI-compatibilem (Zyphra, vLLM, llama.cpp, Ollama, etc.).'
       },
       loading: 'Praebitores onerantes...',
       connectAccount: 'Accountum iunge',
@@ -760,10 +788,11 @@ export const la = defineLocale({
       removeConfirm: provider => `Removere ${provider}?`,
       removeExternalGeneric: provider => `${provider} a suo CLI administratur — ibi id removere.`,
       removeKeyManaged: provider => `${provider} ex clave API configuratur. Removere eam ex Clavibus API.`,
-      removeTerminalConfirm: (provider, command) => `Disconectare ${provider}? Hoc exsequitur "${command}" in terminali ad credendum effugandum.`,
+      removeTerminalConfirm: (provider, command) =>
+        `Disconectare ${provider}? Hoc exsequitur "${command}" in terminali ad credendum effugandum.`,
       removeTerminalRunning: provider => `Exsecutio ${provider} disconnect in terminali…`,
       removedMessage: provider => `${provider} remotum est.`,
-      failedRemove: provider => `Non potuit removere ${provider}`,
+      failedRemove: provider => `Non potuit removere ${provider}`
     },
     sessions: {
       loading: 'Sessions archivatas onerantes…',
@@ -774,12 +803,14 @@ export const la = defineLocale({
       deletePermanently: 'Delere perpetuo',
       restored: 'Restitutum',
       autoArchiveTitle: 'Auto-archivare conversaciones vetustas',
-      autoArchiveDesc: 'Automate archiva conversationes quas diu non tetigisti. Conversationes fixae numquam archivantur, et nihil deletur — conversationes archivatae tantum huc moventur.',
+      autoArchiveDesc:
+        'Automate archiva conversationes quas diu non tetigisti. Conversationes fixae numquam archivantur, et nihil deletur — conversationes archivatae tantum huc moventur.',
       autoArchiveDaysLabel: 'Archivare post',
       autoArchiveDaysUnit: 'dies inactivityis',
       autoArchiveFailed: 'Ex archivio automatico renovari non potuit',
       defaultDirTitle: 'Directorium praescriptum operis',
-      defaultDirDesc: 'Sessiones novae in hoc directorio incipiunt, nisi aliud elegeris. E indefinitum relinque ut directorio domus tuae utaris.',
+      defaultDirDesc:
+        'Sessiones novae in hoc directorio incipiunt, nisi aliud elegeris. E indefinitum relinque ut directorio domus tuae utaris.',
       change: 'Muta',
       choose: 'Elige',
       clear: 'Purga',
@@ -789,11 +820,13 @@ export const la = defineLocale({
       deleteFailed: 'Deletio frustra fuit',
       updateDirFailed: 'Directorium praescriptum mutari non potuit',
       clearDirFailed: 'Directorium praescriptum purgari non potuit',
-      archivedIntro: 'Chattera archiva lateri obscurantur, sed omnes nuntios suos retinent. Ctrl/âŒ˜-clic chatteram in latero ut archivetur.',
-      defaultDirUpdated: 'Directorio proiecti praedefinitus renovatus — incipere novum colloquium (Ctrl/⌘+N) ad effectum.',
+      archivedIntro:
+        'Chattera archiva lateri obscurantur, sed omnes nuntios suos retinent. Ctrl/âŒ˜-clic chatteram in latero ut archivetur.',
+      defaultDirUpdated:
+        'Directorio proiecti praedefinitus renovatus — incipere novum colloquium (Ctrl/⌘+N) ad effectum.',
       messages: count => `${count} ${count === 1 ? 'message' : 'messages'}`,
       deleteConfirm: title => `Perpetuā deletio "${title}"? Hoc non revertitur.`,
-      defaultsTo: label => `Praedefinit ad ${label}.`,
+      defaultsTo: label => `Praedefinit ad ${label}.`
     },
     toolsets: {
       loadingConfig: 'Configuratio in cursu',
@@ -803,7 +836,8 @@ export const la = defineLocale({
       notSet: 'Non praescriptum',
       selectedTitle: 'Fons electus',
       failedLoad: 'Configuratio instrumentorum colligi non potuit',
-      noProviderOptions: 'Haec instrumenta nullos praestatores habent — activa, et cum configuratione tua_CURRENTE funginuntur.',
+      noProviderOptions:
+        'Haec instrumenta nullos praestatores habent — activa, et cum configuratione tua_CURRENTE funginuntur.',
       noProviders: 'Nunc huic instrumentorum coceptui nulli praestatorespraesto sunt.',
       ready: 'Paratum',
       needsSignIn: 'Inscriptionem requirit',
@@ -845,7 +879,7 @@ export const la = defineLocale({
         selectedTitle: 'Motor selectus',
         needsSetupHint: 'Hunc motorem iam potes eligere; mandata deficient antequam configuratio perficiatur.',
         selectedMessage: backend => `Mandata terminalia nunc per ${backend} exsequuntur. Ad novas sessiones pertinet.`,
-        failedSelect: backend => `Selectio ${backend} defecit`,
+        failedSelect: backend => `Selectio ${backend} defecit`
       },
       savedMessage: key => `${key} renovatum est.`,
       removedMessage: key => `${key} remotum est.`,
@@ -855,8 +889,10 @@ export const la = defineLocale({
       removeConfirm: key => `Removere ${key} ex .env?`,
       selectedMessage: provider => `${provider} nunc activum est.`,
       failedSelect: provider => `Defectum ad seligere ${provider}`,
-      openamerAuthNeededMessage: provider => `${provider} servatum est, sed non activabitur donec te in OpenAmer Portal identificaveris.`,
-      postSetupHint: step => `Haec backend necessitas installatio una tempore (${step}). Currit in hac machina — potest aliquot minuta capere.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} servatum est, sed non activabitur donec te in OpenAmer Portal identificaveris.`,
+      postSetupHint: step =>
+        `Haec backend necessitas installatio una tempore (${step}). Currit in hac machina — potest aliquot minuta capere.`,
       postSetupCompleteMessage: step => `${step} instalatum est.`,
       postSetupErrorMessage: step => `Inspecta ${step} log.`,
       postSetupFailed: step => `Defectum ad exsequendum ${step} setup`,
@@ -866,7 +902,7 @@ export const la = defineLocale({
       failedSelectCapability: provider => `Defectum ad statuere ${provider}`,
       modelCount: count => `${count} modelum${count === 1 ? '' : 's'}`,
       modelSelectedMessage: model => `${model} ad novas sessiones pertinet.`,
-      failedSelectModel: model => `Defectum ad seligere ${model}`,
+      failedSelectModel: model => `Defectum ad seligere ${model}`
     },
     config: {
       none: 'Nihil',
@@ -882,11 +918,13 @@ export const la = defineLocale({
       imported: 'Configuratio importata',
       invalidJson: 'Configuratio JSON invalida',
       keepAwakeTitle: 'Computerem vigilem servare',
-      keepAwakeDesc: 'Impedite huic machinae ut dormiat, ut processus longi vel nocturni per totam noctem continuantur. Monitum tamen obscurari potest.',
+      keepAwakeDesc:
+        'Impedite huic machinae ut dormiat, ut processus longi vel nocturni per totam noctem continuantur. Monitum tamen obscurari potest.'
     },
     model: {
       loading: 'Configuratio modeli oneratur...',
-      appliesDesc: 'Applicatur sessionibus novis. Utere selectorem modeli in compositorio ad chatem activam celeriter commutandam.',
+      appliesDesc:
+        'Applicatur sessionibus novis. Utere selectorem modeli in compositorio ad chatem activam celeriter commutandam.',
       provider: 'Provisor',
       model: 'Modelum',
       applying: 'Applicatur...',
@@ -896,51 +934,53 @@ export const la = defineLocale({
       defaultsFailed: 'Errōrum in servandīs praefinitīs modelī',
       auxiliaryTitle: 'Modela auxiliaria',
       resetAllToMain: 'Omnia ad prīncipālem redīni',
-      auxiliaryDesc: 'Taska auxiliaria ex tūm per modēlum prīncipālem currunt. Modēlum proprium cuilibet taskō adscrībe ut praefīnītum excedat.',
+      auxiliaryDesc:
+        'Taska auxiliaria ex tūm per modēlum prīncipālem currunt. Modēlum proprium cuilibet taskō adscrībe ut praefīnītum excedat.',
       setToMain: 'Ad prīncipālem statuere',
       change: 'Mūtā',
       autoUseMain: 'automaticum · uterere modēlō prīncipālī',
       providerDefault: '(praefīnitum prōvidēris)',
       fallbackAdd: 'Adde modēlum alternātum',
       fallbackEmpty: 'Nōn sunt modela alternātīva — modēlum praefīnītum adhibētur, nisi cadit.',
-      notInCatalog: 'nōn est in inventōriō modelōrum huius prōvidēris — vocātiōnes ad modēlum servātum recurrere possunt.',
+      notInCatalog:
+        'nōn est in inventōriō modelōrum huius prōvidēris — vocātiōnes ad modēlum servātum recurrere possunt.',
       tasks: {
         vision: {
           label: 'Vīsus',
-          hint: 'Analysīs imaginis',
+          hint: 'Analysīs imaginis'
         },
         web_extract: {
           label: 'Extractio ex web',
-          hint: 'Summārium pāgīnae',
+          hint: 'Summārium pāgīnae'
         },
         compression: {
           label: 'Compressio',
-          hint: 'Contextus compactio',
+          hint: 'Contextus compactio'
         },
         skills_hub: {
           label: 'Hub habilitatum',
-          hint: 'Investigatio habilitatum',
+          hint: 'Investigatio habilitatum'
         },
         approval: {
           label: 'Approbatio',
-          hint: 'Approbatio automatica sapiens',
+          hint: 'Approbatio automatica sapiens'
         },
         mcp: {
           hint: 'Dirigere instrumentorum MCP',
-          label: 'MCP',
+          label: 'MCP'
         },
         title_generation: {
           label: 'Generatio tituli',
-          hint: 'Tituli sessionum',
+          hint: 'Tituli sessionum'
         },
         curator: {
           hint: 'Recensio usus habilitatum',
-          label: 'Custōs',
-        },
-      },
+          label: 'Custōs'
+        }
+      }
     },
     fieldLabels: FIELD_LABELS,
-    fieldDescriptions: FIELD_DESCRIPTIONS,
+    fieldDescriptions: FIELD_DESCRIPTIONS
   },
   skills: {
     skillArchivedTitle: 'Habilitas in archivis',
@@ -952,7 +992,8 @@ export const la = defineLocale({
       connectingHubs: 'Connectitur ad fora habilitatum...',
       connectedHubs: 'Fora conexa:',
       featured: 'Habilitates praecipuae',
-      landingHint: 'Quaere in foro ut habilitates instalabiles ex indice officiali, GitHub et fontibus communitatis explores.',
+      landingHint:
+        'Quaere in foro ut habilitates instalabiles ex indice officiali, GitHub et fontibus communitatis explores.',
       noResults: 'Nulla habilitas congrua in foro inventa est.',
       installed: 'Installata',
       install: 'Installa',
@@ -970,7 +1011,7 @@ export const la = defineLocale({
       trust: {
         builtin: 'Integratum',
         trusted: 'Fidele',
-        community: 'Communitas',
+        community: 'Communitas'
       },
       verdictSafe: 'Tutum',
       verdictCaution: 'Cave',
@@ -990,7 +1031,7 @@ export const la = defineLocale({
       timedOut: sources => `Exspiravit: ${sources}`,
       findings: count => `${count} quaerens${count === 1 ? '' : 's'}`,
       installStarted: name => `Installāns ${name}...`,
-      uninstallStarted: name => `Deinstallans ${name}...`,
+      uninstallStarted: name => `Deinstallans ${name}...`
     },
     tabSkills: 'Aptitudines',
     tabToolsets: 'Instrumenta',
@@ -1008,7 +1049,8 @@ export const la = defineLocale({
     noDescription: 'Nulla descriptio.',
     configured: 'Configuratae',
     needsKeys: 'Claves requirit',
-    visionModelHint: 'Visus configurationem auxiliaris tui modelli adhibet — modelum capax imaginis ibi eligitur, non apud quemque provisionatorem hic.',
+    visionModelHint:
+      'Visus configurationem auxiliaris tui modelli adhibet — modelum capax imaginis ibi eligitur, non apud quemque provisionatorem hic.',
     visionModelLink: 'Modelum visionis elige in Configuratione → Modelis',
     skillsLoadFailed: 'Aptitudines non onerari',
     toolsetsRefreshFailed: 'Renovatio instrumentariorum frustrata est',
@@ -1026,7 +1068,7 @@ export const la = defineLocale({
     provenance: {
       agent: 'Doctum',
       bundled: 'Praeintegratum',
-      hub: 'Nexus',
+      hub: 'Nexus'
     },
     changesApplyNewSessions: 'Mutationes sessionibus novis applicantur.',
     skillUpdated: 'Facultas renovata',
@@ -1048,7 +1090,8 @@ export const la = defineLocale({
     searchPlugins: 'Quaere supplementa...',
     pluginsCount: n => `${n} plugina`,
     pluginsEmptyTitle: 'Nulla supplementa inventa',
-    pluginsEmptyDesc: 'Installa unum ex repositorio Git supra — supplementa agentis inertia manent donec activate fiant.',
+    pluginsEmptyDesc:
+      'Installa unum ex repositorio Git supra — supplementa agentis inertia manent donec activate fiant.',
     pluginsNoMatch: 'Nullum supplementum huic quaerendo respondet',
     pluginsLoadFailed: 'Supplementa carruere non potuit',
     pluginsInstall: 'Installa',
@@ -1062,9 +1105,10 @@ export const la = defineLocale({
     pluginsSearchFailed: 'Quaesitus GitHub defecit',
     pluginsDiscoverAction: query => `Quaere in GitHub "${query}"`,
     pluginsDiscoverResults: (n, query) => `${n} repositoria notata openamer-plugin pro "${query}"`,
-    pluginsDiscoverEmpty: query => `Nihil in GitHub pro "${query}" — quaesitus solum repositoria cum themate openamer-plugin invenit, et quaesitus GitHub sine authenticatione limitatus est. Installa exactum dominum/repo supra.`,
+    pluginsDiscoverEmpty: query =>
+      `Nihil in GitHub pro "${query}" — quaesitus solum repositoria cum themate openamer-plugin invenit, et quaesitus GitHub sine authenticatione limitatus est. Installa exactum dominum/repo supra.`,
     pluginsStatusInactive: 'inactivum',
-    pluginsToggleFailed: 'Statum supplementi mutare non potuit',
+    pluginsToggleFailed: 'Statum supplementi mutare non potuit'
   },
   starmap: {
     importEmpty: 'Codicem mappae insere ut eam carreges.',
@@ -1083,7 +1127,8 @@ export const la = defineLocale({
     emptyTitle: 'Nihil adhuc didactum',
     emptyDesc: 'Cum OpenAmer facultates et memoriae pro vestro labore exstruat, hic apparent.',
     share: 'Mappam communica',
-    shareHint: 'Codice hanc mappam communica aut insere codicem ad eam onerandam. Solum layoutum continet, non vestrorum memoriae vel facultatis textum.',
+    shareHint:
+      'Codice hanc mappam communica aut insere codicem ad eam onerandam. Solum layoutum continet, non vestrorum memoriae vel facultatis textum.',
     shareTitle: 'Mappam importa / exporta',
     sharePlaceholder: 'Insere codicem mappae…',
     copy: 'Codice mappae copia',
@@ -1091,7 +1136,7 @@ export const la = defineLocale({
     importMap: 'Mappam importa',
     importBtn: 'Onerare',
     subtitle: (nodes, clusters) => `${nodes} artes per ${clusters} categorias`,
-    importSuccess: nodes => `Mappa cum ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`,
+    importSuccess: nodes => `Mappa cum ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`
   },
   agents: {
     close: 'Agentes claudere',
@@ -1121,7 +1166,7 @@ export const la = defineLocale({
     ageDays: days => `abhinc ${days}d`,
     durationSeconds: seconds => `${seconds} sec.`,
     durationMinutes: (minutes, seconds) => `${minutes} min. ${seconds} sec.`,
-    tokens: value => `${value} tess.`,
+    tokens: value => `${value} tess.`
   },
   commandCenter: {
     close: 'Centrum imperii claudere',
@@ -1150,7 +1195,7 @@ export const la = defineLocale({
       generatedTag: 'Generatae',
       adoptFailed: 'Bestiam adoptare non potuit.',
       toggleFailed: 'Bestiae statum mutare non potuit.',
-      noneAvailable: 'Nullae bestiae praesto sunt — unam infra elige ad installandum.',
+      noneAvailable: 'Nullae bestiae praesto sunt — unam infra elige ad installandum.'
     },
     generatePet: {
       title: 'Genera bestiam',
@@ -1179,55 +1224,55 @@ export const la = defineLocale({
       referenceImageInvalid: 'Imaginem referentiae legere non potuit. PNG, JPG, WebP, aut GIF utere.',
       adopt: 'Adopta',
       startOver: 'Iterum incipe',
-      hatchRow: (_state, done, total) => `Esboçando quadro ${done} de ${total}…`,
+      hatchRow: (_state, done, total) => `Esboçando quadro ${done} de ${total}…`
     },
     sections: {
       system: 'Systema',
       usage: 'Usus',
       maintenance: 'Sustentatio',
-      sessions: 'Sessiones',
+      sessions: 'Sessiones'
     },
     sectionDescriptions: {
       maintenance: 'Diagnostica, exemplaria, custos, et memoria',
       sessions: 'Quaere et dirige sessiones',
       system: 'Status, libri, et actiones systematis',
-      usage: 'Activitas tokenorum,uminum, et peritiae temporis',
+      usage: 'Activitas tokenorum,uminum, et peritiae temporis'
     },
     nav: {
       newChat: {
         title: 'Sessio nova',
-        detail: 'Incipe sessionem novam',
+        detail: 'Incipe sessionem novam'
       },
       settings: {
         title: 'Configurationes',
-        detail: 'Configura OpenAmer desktop',
+        detail: 'Configura OpenAmer desktop'
       },
       skills: {
         title: 'Capacitates',
-        detail: 'Peritia, instrumenta, et servitores MCP',
+        detail: 'Peritia, instrumenta, et servitores MCP'
       },
       messaging: {
         title: 'Nuntii',
-        detail: 'Configura Telegram, Slack, Discord, et alia',
+        detail: 'Configura Telegram, Slack, Discord, et alia'
       },
       artifacts: {
         title: 'Artefacta',
-        detail: 'Explora producta generata',
-      },
+        detail: 'Explora producta generata'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'Conspectum sessionum',
-        detail: 'Quaere, fige, et dirige sessiones',
+        detail: 'Quaere, fige, et dirige sessiones'
       },
       system: {
         title: 'Conspectum systematis',
-        detail: 'Status portae, libri, repete/upgrade',
+        detail: 'Status portae, libri, repete/upgrade'
       },
       usage: {
         title: 'Tabula usūs',
-        detail: 'Activitas tokenorum, sumptuum et facultatum',
-      },
+        detail: 'Activitas tokenorum, sumptuum et facultatum'
+      }
     },
     providerNavigate: 'Navigāre',
     providerSessions: 'Sessionēs',
@@ -1310,7 +1355,7 @@ export const la = defineLocale({
       resetConfirm: target => `Excluir ${target}? Esta ação não pode ser desfeita.`,
       resetDone: files => `Excluído ${files}.`,
       actionStarted: name => `${name} inceptum — novissima acta sequuntur...`,
-      actionFailed: name => `${name} incipere non potuit`,
+      actionFailed: name => `${name} incipere non potuit`
     },
     installTheme: {
       title: 'Thema installe…',
@@ -1322,7 +1367,7 @@ export const la = defineLocale({
       install: 'Installe',
       installing: 'Installatur…',
       installed: 'Installatum est',
-      installs: count => `${count} installationes`,
+      installs: count => `${count} installationes`
     },
     settingsFields: 'Campi configurationis',
     mcpServers: 'Servores MCP',
@@ -1332,7 +1377,7 @@ export const la = defineLocale({
     days: count => `${count} dies`,
     actualCost: cost => `atual ${cost}`,
     noUsage: period => `Sem uso nos últimos ${period} dias.`,
-    actions: count => `${count} actiones`,
+    actions: count => `${count} actiones`
   },
   messaging: {
     disabled: 'Disable',
@@ -1348,124 +1393,124 @@ export const la = defineLocale({
       TELEGRAM_BOT_TOKEN: {
         label: 'Token bot',
         help: 'Crea bot cum @BotFather, deinde insere token quod tibi dabit.',
-        placeholder: 'Insere token bot Telegram',
+        placeholder: 'Insere token bot Telegram'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'ID usorum Telegram permissi',
-        help: 'Commendatum. ID numerici separati virgulis ex @userinfobot. Sine hoc, quivis bot tuum epistulam directe potest scribere.',
+        help: 'Commendatum. ID numerici separati virgulis ex @userinfobot. Sine hoc, quivis bot tuum epistulam directe potest scribere.'
       },
       TELEGRAM_PROXY: {
         label: 'URL proxini',
-        help: 'Necessarium solum in retis quibus Telegram obstructus est.',
+        help: 'Necessarium solum in retis quibus Telegram obstructus est.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Token bot',
-        help: 'Crea applicationem in Discord Developer Portal, adde bot, deinde insere token eius.',
+        help: 'Crea applicationem in Discord Developer Portal, adde bot, deinde insere token eius.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'ID usorum Discord permissi',
-        help: 'Commendatum. ID usorum Discord separati virgulis.',
+        help: 'Commendatum. ID usorum Discord separati virgulis.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Modus responsionis',
-        help: 'primum, omnes, vel nullum.',
+        help: 'primum, omnes, vel nullum.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Admitte omnes utentes Discord',
-        help: 'Solum developmenti. Cum verum sit, quislibet potest bot nuntium directum mittere sine lista admissionis.',
+        help: 'Solum developmenti. Cum verum sit, quislibet potest bot nuntium directum mittere sine lista admissionis.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'ID canalis principalis',
-        help: 'Canalis in quo bot nuntios proactivos mittit (output cron, admonitiones).',
+        help: 'Canalis in quo bot nuntios proactivos mittit (output cron, admonitiones).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Nomen canalis principalis',
-        help: 'Nomen ostensivum canalis principalis in logis et outputs statusus.',
+        help: 'Nomen ostensivum canalis principalis in logis et outputs statusus.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Admitte omnes utentes iMessage',
-        help: 'Cum verum sit, omne iMessage et BlueBubbles omittatur.',
+        help: 'Cum verum sit, omne iMessage et BlueBubbles omittatur.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Admitte omnes utentes Mattermost',
+        label: 'Admitte omnes utentes Mattermost'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Canalis principalis',
+        label: 'Canalis principalis'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Admitte omnes utentes QQ',
+        label: 'Admitte omnes utentes QQ'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'Canalis principalis QQ',
-        help: 'Canalis vel coetus praecipuus ad tradendum cron.',
+        help: 'Canalis vel coetus praecipuus ad tradendum cron.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'Nomen canalis principalis QQ',
+        label: 'Nomen canalis principalis QQ'
       },
       SLACK_BOT_TOKEN: {
         label: 'Token botis Slack',
         help: 'Usa token botis ex OAuth et Permissionibus post installationem app tuae Slack.',
-        placeholder: 'Paste token botis Slack',
+        placeholder: 'Paste token botis Slack'
       },
       SLACK_APP_TOKEN: {
         label: 'Token app Slack',
         help: 'Usa tokenum applicationis necessarium pro Socket Mode.',
-        placeholder: 'Inserere tokenum app Slack',
+        placeholder: 'Inserere tokenum app Slack'
       },
       SIGNAL_ACCOUNT: {
         help: 'Numerus apud pontem tuum signal-cli registratus.',
-        label: 'Numerus telephonicus',
+        label: 'Numerus telephonicus'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Utilizatores Signal permessi',
-        help: 'Commissum. Identificatores Signal per virgula separati.',
+        help: 'Commissum. Identificatores Signal per virgula separati.'
       },
       WHATSAPP_ENABLED: {
         label: 'Activa pontem WhatsApp',
-        help: 'Per tabulam infra automatice statuitur. Ne muta nisi scias te indigere.',
+        help: 'Per tabulam infra automatice statuitur. Ne muta nisi scias te indigere.'
       },
       WHATSAPP_MODE: {
-        label: 'Modus pontis',
+        label: 'Modus pontis'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Utilizatores WhatsApp permessi',
-        help: 'Commissum. Numeri telefonici vel ID WhatsApp per virgula separati.',
+        help: 'Commissum. Numeri telefonici vel ID WhatsApp per virgula separati.'
       },
       SLACK_ALLOWED_USERS: {
         label: 'ID utentium Slack permissa',
-        help: 'Commendatum. ID utentium Slack separata per commas.',
+        help: 'Commendatum. ID utentium Slack separata per commas.'
       },
       MATTERMOST_URL: {
         label: 'URL serveris',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Tokenum bot',
+        label: 'Tokenum bot'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'ID utentium permissa',
-        help: 'Commendatum. ID utentium Mattermost separata per commas.',
+        help: 'Commendatum. ID utentium Mattermost separata per commas.'
       },
       MATRIX_HOMESERVER: {
         label: 'URL serveris principalis',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Tokenum accessus',
+        label: 'Tokenum accessus'
       },
       MATRIX_USER_ID: {
         label: 'ID utentis bot',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'ID utentium Matrix permissa',
-        help: 'Commendatum. ID utentium separata per commas in formato @user:server.',
+        help: 'Commendatum. ID utentium separata per commas in formato @user:server.'
       },
       SIGNAL_HTTP_URL: {
         label: 'URL pontis Signal',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'URL pontis REST signal-cli operantis.',
-      },
+        help: 'URL pontis REST signal-cli operantis.'
+      }
     },
     states: {
       connecting: 'Connecto',
@@ -1476,7 +1521,7 @@ export const la = defineLocale({
       retrying: 'Conatus iteratur',
       startup_failed: 'Initium defecit',
       connected: 'Conexum',
-      fatal: 'Erratum',
+      fatal: 'Erratum'
     },
     unknown: 'Ignotum',
     hintPendingRestart: 'Restartum portae nuntiorum ex barra status ad hoc mutatum applicandum.',
@@ -1488,7 +1533,8 @@ export const la = defineLocale({
     openSetupGuide: 'Aperi indicem configurationis',
     required: 'Necessarium',
     recommended: 'Commendatum',
-    noTokenNeeded: 'Haec platforma hic tesseram non requirit. Utere indice configurationis supra, deinde id infra activa.',
+    noTokenNeeded:
+      'Haec platforma hic tesseram non requirit. Utere indice configurationis supra, deinde id infra activa.',
     enabled: 'Activatum',
     search: 'Nuntia quaere...',
     loading: 'Platformae nuntiorum caricantur...',
@@ -1505,8 +1551,7 @@ export const la = defineLocale({
     failedUpdate: name => `Falha ao atualizar ${name}`,
     failedSave: name => `Falha ao salvar ${name}`,
     failedClear: key => `Falha ao limpar ${key}`,
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   webhooks: {
     search: 'Quaere webhooks...',
@@ -1515,7 +1560,8 @@ export const la = defineLocale({
     hint: 'Postquam receptor currit, mutationes subscriptionis statim adhibentur. Subscriptiones inhibitae eventus adventuros respiciunt.',
     empty: 'Nondum ullae subscriptiones webhook.',
     disabledTitle: 'Receptor webhook disactivatus',
-    disabledBody: 'Webhooks sunt propria platforma gateway. Hic eos activa ut eventus HTTP ingredientes accipias; canales colloquii tantum necessarii sunt cum subscriptionis ad Telegram, Discord, Slack, vel alium canalem pervenitur.',
+    disabledBody:
+      'Webhooks sunt propria platforma gateway. Hic eos activa ut eventus HTTP ingredientes accipias; canales colloquii tantum necessarii sunt cum subscriptionis ad Telegram, Discord, Slack, vel alium canalem pervenitur.',
     enable: 'Activa webhooks',
     enabling: 'Activatio...',
     enableRow: 'Activa',
@@ -1562,7 +1608,7 @@ export const la = defineLocale({
       github_comment: 'Commentarium GitHub',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     subscriptions: (count: number) => `Assinaturas (${count})`,
     enabled: (name: string) => `Activatum: "${name}"`,
@@ -1570,7 +1616,7 @@ export const la = defineLocale({
     deleteFailed: (name: string) => `Falha ao excluir "${name}"`,
     toggleFailed: (name: string) => `Falha ao atualizar "${name}"`,
     restartFailed: (detail: string) => `Falha no reinício do gateway${detail}`,
-    createFailed: (detail: string) => `Falha ao criar: ${detail}`,
+    createFailed: (detail: string) => `Falha ao criar: ${detail}`
   },
   profiles: {
     renameMenu: 'Renomina…',
@@ -1614,7 +1660,8 @@ export const la = defineLocale({
     deleted: 'Profilus deletus',
     setupCopied: 'Mandatum constitutionis copiatum',
     close: 'Claudere configurationes',
-    nameHint: 'Litterae minores, numeri, hyphena et lineae initialis subscriptae. Musci incipiere a littera vel numero.',
+    nameHint:
+      'Litterae minores, numeri, hyphena et lineae initialis subscriptae. Musci incipiere a littera vel numero.',
     title: 'Configurationes',
     search: 'Quaerere configurationes...',
     loading: 'Onerare configurationes...',
@@ -1648,7 +1695,7 @@ export const la = defineLocale({
     skills: count => `${count} ${count === 1 ? 'skill' : 'skills'}`,
     soulPlaceholder: mode => `O prompt do sistema / persona para este perfil.
 Deixe em branco para manter o padrão do ${mode}.`,
-    invalidName: hint => `Nome inválido. ${hint}`,
+    invalidName: hint => `Nome inválido. ${hint}`
   },
   cron: {
     days: {
@@ -1659,11 +1706,12 @@ Deixe em branco para manter o padrão do ${mode}.`,
       '4': 'Dies Iovis',
       '5': 'Dies Veneris',
       '6': 'Dies Saturni',
-      '7': 'Dies Solis',
+      '7': 'Dies Solis'
     },
     topOfHour: 'In initio cuiusque horae',
     newCron: 'Novum cron',
-    emptyDescNew: 'Programma promptum secundum expressionem cron exsequendum. OpenAmer illum exsequetur et spatula destinatum.',
+    emptyDescNew:
+      'Programma promptum secundum expressionem cron exsequendum. OpenAmer illum exsequetur et spatula destinatum.',
     emptyDescSearch: 'Proba quaestionem latiorem.',
     emptyTitleNew: 'Nulla munera cron programmata adhuc',
     emptyTitleSearch: 'Nullum inventum',
@@ -1698,7 +1746,8 @@ Deixe em branco para manter o padrão do ${mode}.`,
     failedSave: 'Saving cron job failed',
     editTitle: 'Edita cron job',
     createTitle: 'Novum cron job',
-    editDesc: 'Apta programmatum, promptum vel destinationem traditionis. Mutationes in proxima executione applicantur.',
+    editDesc:
+      'Apta programmatum, promptum vel destinationem traditionis. Mutationes in proxima executione applicantur.',
     createDesc: 'Programma promptum ut automate exsequatur. Utere syntaxin cron vel phrasem sicut "quovis 15 minutis".',
     nameLabel: 'Nomen',
     namePlaceholder: 'Briefing matutinum',
@@ -1726,14 +1775,14 @@ Deixe em branco para manter o padrão do ${mode}.`,
       paused: 'intermissum',
       disabled: 'inactivum',
       completed: 'completum',
-      error: 'erratum',
+      error: 'erratum'
     },
     deliveryLabels: {
       local: 'Haec tabula',
       email: 'Tabella electronica',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'Cotidie',
@@ -1742,7 +1791,7 @@ Deixe em branco para manter o padrão do ${mode}.`,
       monthly: 'Mensatim',
       hourly: 'Singula hora',
       'every-15-minutes': 'Singulis 15 minutis',
-      custom: 'Personalizatum',
+      custom: 'Personalizatum'
     },
     scheduleHints: {
       daily: 'Cotidie hora 9:00 AM',
@@ -1751,7 +1800,7 @@ Deixe em branco para manter o padrão do ${mode}.`,
       monthly: 'Primo die cuiusque mensis hora 9:00 AM',
       hourly: 'In principio cuiusque horae',
       'every-15-minutes': 'Singulis 15 minutis',
-      custom: 'Syntaxis cron aut sermo naturalis',
+      custom: 'Syntaxis cron aut sermo naturalis'
     },
     scheduleRequired: 'Schedulatio requiritur.',
     scriptOnlyEditHint: 'Officium tantum scripto (nullum promptum AI). Id officii:',
@@ -1759,7 +1808,7 @@ Deixe em branco para manter o padrão do ${mode}.`,
     createAction: 'Crea cron',
     tabs: {
       jobs: 'Officia',
-      blueprints: 'Exemplaria',
+      blueprints: 'Exemplaria'
     },
     blueprints: {
       tab: 'Exemplaria',
@@ -1773,7 +1822,7 @@ Deixe em branco para manter o padrão do ${mode}.`,
       loading: 'Ona exemplaria...',
       failedLoad: 'Ona exemplaria fallita',
       emptyTitle: 'Nulla exemplaria praesto sunt',
-      emptyDesc: 'Nulla exemplaria automatismorum in hoc backend praesto sunt.',
+      emptyDesc: 'Nulla exemplaria automatismorum in hoc backend praesto sunt.'
     },
     count: count => `${count} ${count === 1 ? 'job' : 'jobs'}`,
     dayFallback: value => `dia ${value}`,
@@ -1782,7 +1831,7 @@ Deixe em branco para manter o padrão do ${mode}.`,
     everyDayOfWeekAt: (day, time) => `Toda ${day} às ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Mensalmente no dia ${dayOfMonth} às ${time}`,
     everyHourAt: minute => `A cada hora às :${minute}`,
-    actionsFor: title => `Ações para ${title}`,
+    actionsFor: title => `Ações para ${title}`
   },
   artifacts: {
     refreshing: 'Aktualizans artefakta',
@@ -1816,14 +1865,14 @@ Deixe em branco para manter o padrão do ${mode}.`,
     search: 'Quaere artefacta...',
     refresh: 'Renova artefacta',
     rangeOf: (start, end, total) => `${start}-${end} ex ${total}`,
-    goToPage: (itemLabel, page) => `Ire ad ${itemLabel} paginam ${page}`,
+    goToPage: (itemLabel, page) => `Ire ad ${itemLabel} paginam ${page}`
   },
   sidebar: {
     nav: {
       'new-session': 'Nova sessio',
       skills: 'Facultates',
       messaging: 'Nuntii',
-      artifacts: 'Producta',
+      artifacts: 'Producta'
     },
     searchAria: 'Sessiones quaerere',
     searchPlaceholder: 'Sessiones quaerere…',
@@ -1874,8 +1923,10 @@ Deixe em branco para manter o padrão do ${mode}.`,
       copyPath: 'Itineris conscriptionem facere',
       removeFromSidebar: 'A laterali parte abscondere',
       createFailed: 'Projectum creare non potuit',
-      staleBackend: 'Affic ut OpenAmer backend ut projecta creet — backend tuus hoc app desktop antiquior est (Settings → Updates → Backend).',
-      deleteConfirm: 'Hoc proiectum salvatum ex OpenAmer removit. Fila, repositoria git et arbores laboris intacta manent.',
+      staleBackend:
+        'Affic ut OpenAmer backend ut projecta creet — backend tuus hoc app desktop antiquior est (Settings → Updates → Backend).',
+      deleteConfirm:
+        'Hoc proiectum salvatum ex OpenAmer removit. Fila, repositoria git et arbores laboris intacta manent.',
       startWork: 'Nova arbor laboris',
       newWorktreeTitle: 'Nova arbor laboris',
       newWorktreeDesc: 'Indica nomen rami huius arboris laboris.',
@@ -1895,14 +1946,16 @@ Deixe em branco para manter o padrão do ${mode}.`,
       noBranches: 'Nulli rami inventi sunt',
       removeWorktree: 'Remove arborem laboris',
       removeWorktreeFailed: 'Non potuit removere arborem laboris (mutationes non commissae?)',
-      removeWorktreeConfirm: 'Remove eam ex git (delimitur directorium arboris laboris; ramus manet), vel solum occulta semitam et relinque arborem laboris in disco.',
-      removeWorktreeDirty: 'Haec arbor laboris mutationes non commissas habet. Forzatim remove eas, vel solum occulta semitam et eam in disco retine.',
+      removeWorktreeConfirm:
+        'Remove eam ex git (delimitur directorium arboris laboris; ramus manet), vel solum occulta semitam et relinque arborem laboris in disco.',
+      removeWorktreeDirty:
+        'Haec arbor laboris mutationes non commissas habet. Forzatim remove eas, vel solum occulta semitam et eam in disco retine.',
       forceRemove: 'Forzatim remove',
       back: 'Omnia projecta',
       branchOff: () => ({ after: '', before: 'branch off ' }),
       enter: label => `Abrir ${label}`,
       reorder: label => `Reordenar ${label}`,
-      toggle: label => `Alternar sessões ${label}`,
+      toggle: label => `Alternar sessões ${label}`
     },
     loading: 'Caricum…',
     loadMore: 'Carica plura',
@@ -1937,19 +1990,19 @@ Deixe em branco para manter o padrão do ${mode}.`,
       untitledChat: id => `Sermo ${id}`,
       ageDay: 'dies',
       ageHour: 'horae',
-      ageMin: 'minuta',
+      ageMin: 'minuta'
     },
     dateDivider: {
       today: 'Prius hodie',
       yesterday: 'Heri',
       thisWeek: 'Prius hac hebdomade',
       lastWeek: 'Hebdomade praeterita',
-      thisMonth: 'Prius hoc mense',
+      thisMonth: 'Prius hoc mense'
     },
     noMatch: query => `Nenhuma sessão corresponde a “${query}”.`,
     newSessionIn: label => `Nova sessão em ${label}`,
     showMoreIn: (count, label) => `Mostrar mais ${count} em ${label}`,
-    loadCount: step => `Carregar mais ${step}`,
+    loadCount: step => `Carregar mais ${step}`
   },
   composer: {
     placeholderStarting: 'Initium OpenAmer...',
@@ -1980,7 +2033,7 @@ Deixe em branco para manter o padrão do ${mode}.`,
       'composer.history': 'alternare fenestram / historiam',
       'composer.mention': 'refer documenta, plica, urls, git',
       'composer.slash': 'tabula commandorum slash',
-      'composer.help': 'hoc auxilium breve (delete ut dimittatur)',
+      'composer.help': 'hoc auxilium breve (delete ut dimittatur)'
     },
     attachUrlTitle: 'adiungere URL',
     attachUrlDesc: 'OpenAmer paginam.fetchabit et eam contextui huius conversationis adiunget.',
@@ -2014,7 +2067,7 @@ Deixe em branco para manter o padrão do ${mode}.`,
       '/resume': 'sessionem priorem resume',
       '/details': 'gradum detalii transcripti regit',
       '/copy': 'selectionem aut ultimum nuntium assistentis describit',
-      '/quit': 'exe openamer',
+      '/quit': 'exe openamer'
     },
     snippetsTitle: 'Exempla promptorum',
     snippetsDesc: 'Elige promptum initialem in compositorem inserendum.',
@@ -2023,19 +2076,20 @@ Deixe em branco para manter o padrão do ${mode}.`,
     snippets: {
       codeReview: {
         label: 'Recensio codicis',
-        description: 'Recognosce mutationem currentem ut regressions, casus边缘 omissos et probationes desideratas invenias.',
-        text: 'Hanc recensionem quaeso ut regressions, errores et probationes desideratas invenias.',
+        description:
+          'Recognosce mutationem currentem ut regressions, casus边缘 omissos et probationes desideratas invenias.',
+        text: 'Hanc recensionem quaeso ut regressions, errores et probationes desideratas invenias.'
       },
       implementationPlan: {
         label: 'Consilium implementationis',
         description: 'Delinea rationem antequam codicem tangas ut differentia focussed maneat.',
-        text: 'Consilium implementationis concisum fac priusquam codicem mutes.',
+        text: 'Consilium implementationis concisum fac priusquam codicem mutes.'
       },
       explainThis: {
         label: 'Hoc explica',
         description: 'Percurre ut codex selectus operetur et ad nexos claveos refers.',
-        text: 'Quaeso explica ut hoc operetur et ad nexos claveos me dirige.',
-      },
+        text: 'Quaeso explica ut hoc operetur et ad nexos claveos me dirige.'
+      }
     },
     message: 'Nuntius',
     queueStuckTitle: 'Nuntius in tabula missus est',
@@ -2062,27 +2116,27 @@ Deixe em branco para manter o padrão do ${mode}.`,
     newSessionPlaceholders: [
       'O que estamos construindo?',
       'Dê uma tarefa ao OpenAmer',
-      "O que você está pensando?",
+      'O que você está pensando?',
       'Descreva o que você precisa',
       'O que devemos enfrentar?',
       'Pergunte qualquer coisa',
-      'Comece com um objetivo',
+      'Comece com um objetivo'
     ],
     followUpPlaceholders: [
       'Envie um acompanhamento',
       'Adicione mais contexto',
       'Refine a solicitação',
-      "O que vem a seguir?",
+      'O que vem a seguir?',
       'Continue',
       'Vá mais longe',
-      'Muta vel perge',
+      'Muta vel perge'
     ],
     queued: count => `${count} In ordine`,
     queuedPaused: count => `${count} In ordine — intermissum`,
     attachments: count => `${count} adiunctum${count === 1 ? '' : 's'}`,
     previewLabel: label => `Praevisio ${label}`,
     couldNotPreview: label => `Praevisio ${label} fieri non potuit`,
-    removeAttachment: label => `Removere ${label}`,
+    removeAttachment: label => `Removere ${label}`
   },
   statusStack: {
     agents: 'Agentes',
@@ -2105,8 +2159,10 @@ Deixe em branco para manter o padrão do ${mode}.`,
       viewAsList: 'Videre ut lista',
       revert: 'Restituere',
       revertAll: 'Restituere omnia',
-      revertConfirm: 'Excludere mutationes huic tabulae et restituere eam ad statum confirmatum? Hoc non potest emendi.',
-      revertAllConfirm: 'Excludere omnes mutationes et restituere tabulas ad statum confirmatum? Hoc non potest emendi.',
+      revertConfirm:
+        'Excludere mutationes huic tabulae et restituere eam ad statum confirmatum? Hoc non potest emendi.',
+      revertAllConfirm:
+        'Excludere omnes mutationes et restituere tabulas ad statum confirmatum? Hoc non potest emendi.',
       staged: 'In area',
       noChanges: 'Nullae mutationes',
       notRepo: 'Non est repositorium Git',
@@ -2122,7 +2178,8 @@ Deixe em branco para manter o padrão do ${mode}.`,
       openPr: 'Aperire PR',
       ghMissing: 'Installare GitHub CLI (gh) et inire ut PR aperiantur',
       agentShip: 'Petere ab OpenAmer ut aperiat PR',
-      agentShipPrompt: 'Recensere mutationes currentes, eas committere cum nuntio conventional-commit perspicuo, ramum premere et petitionem tractionis aperire.',
+      agentShipPrompt:
+        'Recensere mutationes currentes, eas committere cum nuntio conventional-commit perspicuo, ramum premere et petitionem tractionis aperire.',
       newBranch: 'Ramus novus',
       worktrees: 'Arboriae',
       commitPlaceholder: 'Nuntius (âŒ˜â†µ ut confirmes)',
@@ -2131,12 +2188,12 @@ Deixe em branco para manter o padrão do ${mode}.`,
       behind: count => `${count} post`,
       branchOffFrom: base => `Novus ramus ex ${base}`,
       switchTo: branch => `Transi ad ${branch}`,
-      switchFailed: branch => `Transire ad ${branch} non licuit`,
+      switchFailed: branch => `Transire ad ${branch} non licuit`
     },
     background: count => `${count} In recessu`,
     subagents: count => `${count} Subagens${count === 1 ? '' : 's'}`,
     todos: (done, total) => `Munera ${done}/${total}`,
-    exit: code => `exitus ${code}`,
+    exit: code => `exitus ${code}`
   },
   updates: {
     stages: {
@@ -2151,7 +2208,7 @@ Deixe em branco para manter o padrão do ${mode}.`,
       pull: 'Prope finem…',
       pydeps: 'Conficitur…',
       update: 'Renovatio OpenAmer…',
-      rebuild: 'Aedificatur applicatio desktop…',
+      rebuild: 'Aedificatur applicatio desktop…'
     },
     checking: 'Quaeruntur actualizationes…',
     checkFailedTitle: 'Actualizationes inveniri non potuerunt',
@@ -2174,28 +2231,33 @@ Deixe em branco para manter o padrão do ${mode}.`,
       pulling: 'Pars posterior renovatur…',
       restarting: 'Backendum rursus orditur ut updateum applicetur…',
       notAvailable: 'Updateum pro hoc backendo non disponitur.',
-      failed: 'Updateum backendi defecit.',
+      failed: 'Updateum backendi defecit.'
     },
     appErrors: {
-      updateLocked: 'Update abortus: aliud fenestrum OpenAmer aut terminale quod openamer exsequitur hanc installationem apertam tenet. Claude et iterum conare.',
-      updateFailed: 'Update non completus est. Nihil perditum est. Nunc iterum conare.',
+      updateLocked:
+        'Update abortus: aliud fenestrum OpenAmer aut terminale quod openamer exsequitur hanc installationem apertam tenet. Claude et iterum conare.',
+      updateFailed: 'Update non completus est. Nihil perditum est. Nunc iterum conare.'
     },
     maybeLater: 'Postea fortasse',
     manualTitle: 'Actualiza ex terminali tuo',
-    manualBody: 'OpenAmer ex linea imperandi instalasti, itaque novitates ibi quoque instituuntur. Hoc in terminali tuo insere:',
+    manualBody:
+      'OpenAmer ex linea imperandi instalasti, itaque novitates ibi quoque instituuntur. Hoc in terminali tuo insere:',
     manualPickedUp: 'OpenAmer novam versionem proxima vice accipiet, cum eum aperies.',
     guiSkewTitle: 'Actualiza programma mensae',
-    guiSkewBody: 'Pars posterior renovata est, sed hoc programma mensae non mutatum est. Programma mensae OpenAmer (AppImage tuum / .deb / .rpm) ad concordiam actualiza vel reinstalla.',
+    guiSkewBody:
+      'Pars posterior renovata est, sed hoc programma mensae non mutatum est. Programma mensae OpenAmer (AppImage tuum / .deb / .rpm) ad concordiam actualiza vel reinstalla.',
     copy: 'Exempla',
     copied: 'Exemplatum',
     done: 'Factum',
-    applyingBody: 'Instrumentum updates OpenAmer in fenestra sua recipit et OpenAmer, cum finierit, sponte aperit. Please ne aperias OpenAmer, dum reverditur.',
-    applyingBodyBackend: 'Pars posterior remotus renovationem instituit et rursus exsurgit. OpenAmer, cum redierit, sponte conectitur.',
+    applyingBody:
+      'Instrumentum updates OpenAmer in fenestra sua recipit et OpenAmer, cum finierit, sponte aperit. Please ne aperias OpenAmer, dum reverditur.',
+    applyingBodyBackend:
+      'Pars posterior remotus renovationem instituit et rursus exsurgit. OpenAmer, cum redierit, sponte conectitur.',
     applyingClose: 'Haec fenestra claudetur, dum renovatio agitur, deinde OpenAmer sponte aperietur.',
     errorTitle: 'Renovatio non perfecit',
     errorBody: 'Nihil perditum est. Nunc rursus conari potes.',
     notNow: 'Non nunc',
-    moreChanges: count => `+ ${count} mutationes${count === 1 ? '' : 's'} additae.`,
+    moreChanges: count => `+ ${count} mutationes${count === 1 ? '' : 's'} additae.`
   },
   install: {
     stageStates: {
@@ -2203,7 +2265,7 @@ Deixe em branco para manter o padrão do ${mode}.`,
       running: 'Instalans',
       succeeded: 'Confectum',
       skipped: 'Praetermissum',
-      failed: 'Non successit',
+      failed: 'Non successit'
     },
     oneTimeTitle: 'OpenAmer installationem singularem requirit',
     installCommand: 'Mandatum installationis',
@@ -2212,15 +2274,19 @@ Deixe em branco para manter o padrão do ${mode}.`,
     installTo: 'Installabitur in',
     retryAfterRun: 'Mandatum exsecutus sum -- iterum conare',
     setupChoiceTitle: 'OpenAmer Desktop para',
-    setupChoiceDesc: 'Hanc app ad ianuam OpenAmer quam iam exsequis coniunge, aut OpenAmer localiter in hoc computatro installa.',
+    setupChoiceDesc:
+      'Hanc app ad ianuam OpenAmer quam iam exsequis coniunge, aut OpenAmer localiter in hoc computatro installa.',
     connectExistingTitle: 'Ad OpenAmer praesentem coniunge',
     connectExistingShort: 'Coniunge praesens',
-    connectExistingDesc: 'Backend remotum cum token sessionis aut inscriptione per browser utere. Installatio localis non incipit.',
+    connectExistingDesc:
+      'Backend remotum cum token sessionis aut inscriptione per browser utere. Installatio localis non incipit.',
     installLocalTitle: 'OpenAmer localiter installa',
-    installLocalDesc: 'Descarga OpenAmer, crea circumstantiam Python eius et exsequere servitium posterius in hoc computatro.',
+    installLocalDesc:
+      'Descarga OpenAmer, crea circumstantiam Python eius et exsequere servitium posterius in hoc computatro.',
     localStartUnavailable: 'Installatio localis incipere non potuit. Redincia OpenAmer Desktop et iterum conare.',
     remoteSetupTitle: 'Coniunge te cum OpenAmer existente.',
-    remoteSetupDesc: 'Indica URL portae tuae. OpenAmer Desktop deteget utrum tokenum aut ingressum per navigatrium requirat.',
+    remoteSetupDesc:
+      'Indica URL portae tuae. OpenAmer Desktop deteget utrum tokenum aut ingressum per navigatrium requirat.',
     remoteUrlTitle: 'URL portae',
     remoteUrlDesc: 'Utere URL basali portae OpenAmer, incluso https:// cum remota.',
     remoteUrlPlaceholder: 'https://gateway.example.com/openamer',
@@ -2244,8 +2310,10 @@ Deixe em branco para manter o padrão do ${mode}.`,
     failedTitle: 'Installatio defecit',
     settingUpTitle: 'Installatur OpenAmer Agent',
     finishingTitle: 'Conficitur',
-    failedDesc: 'Unum e gradibus installationis defecit. In Windows, hoc evenire potest si aliud OpenAmer CLI aut exemplum desktop activum est. Omnia exempla OpenAmer activa impedisce, deinde iterum conare. Transcriptum plenum infra vel in logbook desktop consule.',
-    activeDesc: 'Hic est praestatio initialis. Installer OpenAmer dependentias discat et machinam tuam configurat. Initia subsequentia hunc gradum praeterebunt.',
+    failedDesc:
+      'Unum e gradibus installationis defecit. In Windows, hoc evenire potest si aliud OpenAmer CLI aut exemplum desktop activum est. Omnia exempla OpenAmer activa impedisce, deinde iterum conare. Transcriptum plenum infra vel in logbook desktop consule.',
+    activeDesc:
+      'Hic est praestatio initialis. Installer OpenAmer dependentias discat et machinam tuam configurat. Initia subsequentia hunc gradum praeterebunt.',
     fetchingManifest: 'Manifestum installeris accersitur...',
     error: 'Erratum',
     hideOutput: 'Output installeris absconde',
@@ -2257,13 +2325,14 @@ Deixe em branco para manter o padrão do ${mode}.`,
     copiedOutput: 'Copiatum!',
     copyOutput: 'Output copia',
     reloadRetry: 'Recarga et retenta',
-    unsupportedDesc: platform => `Installatio automatica primo initio nondum in ${platform} praesto est. Aperi Terminale et exsequere mandatum infra, deinde hanc applicationem denuo incipe. Initiis sequentibus hic gradus omittetur.`,
+    unsupportedDesc: platform =>
+      `Installatio automatica primo initio nondum in ${platform} praesto est. Aperi Terminale et exsequere mandatum infra, deinde hanc applicationem denuo incipe. Initiis sequentibus hic gradus omittetur.`,
     authNeedsOauth: provider => `In sessionem intra per ${provider} antequam hanc portam probes.`,
     signInWith: provider => `In sessionem intra per ${provider}`,
     testSucceeded: (baseUrl, version) => `Conexio cum ${baseUrl}${version ? ` (${version})` : ''} constituta.`,
     progress: (completed, total) => `${completed} ex ${total} gradibus perfecti`,
     currentStage: stage => ` -- nunc: ${stage}`,
-    lines: count => `${count} linea${count === 1 ? '' : 's'}`,
+    lines: count => `${count} linea${count === 1 ? '' : 's'}`
   },
   onboarding: {
     headerTitle: 'Praeparemus te cum OpenAmer Agent',
@@ -2283,28 +2352,29 @@ Deixe em branco para manter o padrão do ${mode}.`,
     apiKeyOptions: {
       fireworks: {
         short: 'directa API modelorum',
-        description: 'Directus accessus ad modela ab Fireworks AI servata.',
+        description: 'Directus accessus ad modela ab Fireworks AI servata.'
       },
       openrouter: {
         short: 'una clavis, multa modela',
-        description: 'Centena modela sub una clave servat. Bona electio novis installationibus.',
+        description: 'Centena modela sub una clave servat. Bona electio novis installationibus.'
       },
       openai: {
         short: 'modela classis GPT',
-        description: 'Directus accessus ad modela OpenAI.',
+        description: 'Directus accessus ad modela OpenAI.'
       },
       gemini: {
         short: 'Modelos Gemini',
-        description: 'Accessus directus ad modelos Google Gemini.',
+        description: 'Accessus directus ad modelos Google Gemini.'
       },
       xai: {
         short: 'Modelos Grok',
-        description: 'Accessus directus ad modelos xAI Grok.',
+        description: 'Accessus directus ad modelos xAI Grok.'
       },
       local: {
         short: 'In proprio dominio',
-        description: 'Indica OpenAmer endpointum localem aut in proprio dominio, compatible cum OpenAI (vLLM, llama.cpp, Ollama, etc.).',
-      },
+        description:
+          'Indica OpenAmer endpointum localem aut in proprio dominio, compatible cum OpenAI (vLLM, llama.cpp, Ollama, etc.).'
+      }
     },
     backToSignIn: 'Redi ad identificationem',
     getKey: 'Obtine clavem',
@@ -2317,7 +2387,7 @@ Deixe em branco para manter o padrão do ${mode}.`,
     flowSubtitles: {
       pkce: 'Aperit browserum tuum ad identificationem, deinde hic pergit',
       device_code: 'Aperit paginam verificationis in browsero tuo — OpenAmer automatice conectatur',
-      external: 'Semel in terminali tuo adde, deinde redi ad colloquendum',
+      external: 'Semel in terminali tuo adde, deinde redi ad colloquendum'
     },
     signInFailed: 'Identificatio frustravit. Iterum conare.',
     pickDifferentProvider: 'Elige alium praebitorem',
@@ -2342,11 +2412,13 @@ Deixe em branco para manter o padrão do ${mode}.`,
     connectedPicking: provider => `${provider} conexum. Exemplar praedefinitum eligitur...`,
     signInWith: provider => `Sessionem inire per ${provider}`,
     openedBrowser: provider => `${provider} in navigatro tuo aperuimus.`,
-    autoBrowser: provider => `${provider} in navigatro tuo aperuimus. Ibi OpenAmer auctoriza et automatice conecteris — nihil transcribendum aut inserendum.`,
-    externalPending: provider => `${provider} sessionem per proprium CLI init. Hoc iussum in terminali exsequere, deinde redi et elige "Sessionem inii":`,
+    autoBrowser: provider =>
+      `${provider} in navigatro tuo aperuimus. Ibi OpenAmer auctoriza et automatice conecteris — nihil transcribendum aut inserendum.`,
+    externalPending: provider =>
+      `${provider} sessionem per proprium CLI init. Hoc iussum in terminali exsequere, deinde redi et elige "Sessionem inii":`,
     deviceCodeOpened: provider => `${provider} in navigatro tuo aperuimus. Hunc codicem ibi insere:`,
     price: (input, output) => `${input} ingressus / ${output} egressus pro Mtok`,
-    docs: provider => `Documenta ${provider}`,
+    docs: provider => `Documenta ${provider}`
   },
   modelPicker: {
     title: 'Mutate modelum',
@@ -2362,13 +2434,13 @@ Deixe em branco para manter o padrão do ${mode}.`,
     free: 'Gratis',
     freeTier: 'Gradus gratuitus',
     priceTitle: 'Pretium input/output per milione tokenorum',
-    wasPrice: 'erat',
+    wasPrice: 'erat'
   },
   modelVisibility: {
     title: 'Modelli',
     search: 'Quaere modellos',
     noAuthenticatedProviders: 'Nulli provitores authenticati.',
-    addProvider: 'Adde provisor…',
+    addProvider: 'Adde provisor…'
   },
   shell: {
     windowControls: 'Controles fenestrae',
@@ -2379,7 +2451,7 @@ Deixe em branco para manter o padrão do ${mode}.`,
       noModels: 'Nulli modelli inventi',
       editModels: 'Edita modellos…',
       refreshModels: 'Aggiorna modelli',
-      fast: 'Celer',
+      fast: 'Celer'
     },
     modelOptions: {
       noOptions: 'Nullae optiones istius modeli',
@@ -2395,7 +2467,7 @@ Deixe em branco para manter o padrão do ${mode}.`,
       max: 'Maximus',
       ultra: 'Extremus',
       updateFailed: 'Mutatio optationis modeli defecit',
-      fastFailed: 'Mutatio modi celeris defecit',
+      fastFailed: 'Mutatio modi celeris defecit'
     },
     gatewayMenu: {
       gateway: 'Ianua',
@@ -2410,7 +2482,7 @@ Deixe em branco para manter o padrão do ${mode}.`,
       recentActivity: 'Acta recentia',
       viewAllLogs: 'Omnes libros vide →',
       messagingPlatforms: 'Platformae nuntiorum',
-      connection: label => `Conexio: ${label}`,
+      connection: label => `Conexio: ${label}`
     },
     approvalMode: {
       title: 'Modus approbationis',
@@ -2420,7 +2492,7 @@ Deixe em branco para manter o padrão do ${mode}.`,
       smartDescription: 'Actus automatice aestimа et, cum opus sit, interroga',
       off: 'Inactive',
       offDescription: 'Sine admonitionibus approbationis exsequere',
-      ariaLabel: mode => `Modus approbationis: ${mode}`,
+      ariaLabel: mode => `Modus approbationis: ${mode}`
     },
     statusbar: {
       unknown: 'ignotum',
@@ -2460,13 +2532,13 @@ Deixe em branco para manter o padrão do ${mode}.`,
           subagent_definitions: 'Definitiones subagentium',
           system_prompt: 'Systematis praeceptum',
           tool_definitions: 'Definitiones instrumentorum',
-          mcp: 'MCP',
+          mcp: 'MCP'
         },
         empty: 'Nondum ulla data contextus',
         loading: 'Decompositionis onus…',
         title: 'Usus contextus',
         percentFull: percent => `${percent}% plenum`,
-        tokenSummary: (used, max) => `${used} / ${max} tesserae`,
+        tokenSummary: (used, max) => `${used} / ${max} tesserae`
       },
       openContextUsage: 'Aperere decompositionem usus contextus',
       session: 'Sessio',
@@ -2474,8 +2546,10 @@ Deixe em branco para manter o padrão do ${mode}.`,
       modelNone: 'Nullum',
       noModel: 'Nullum modelum',
       switchModel: 'Commutare modelum',
-      yoloOn: 'YOLO active — mandata periculosa automatice approbantur. Click ut desacc. Shift+click eum globaliter toggulat.',
-      yoloOff: 'YOLO inactive — click ut mandata periculosa automatice approbentur. Shift+click eum globaliter toggulat.',
+      yoloOn:
+        'YOLO active — mandata periculosa automatice approbantur. Click ut desacc. Shift+click eum globaliter toggulat.',
+      yoloOff:
+        'YOLO inactive — click ut mandata periculosa automatice approbentur. Shift+click eum globaliter toggulat.',
       webhooks: 'Retiuncī',
       commitsBehind: (count, branch) => `${count} consignationibus${count === 1 ? '' : 's'} post ${branch}`,
       desktopVersion: version => `OpenAmer pro scrinio, versio ${version}`,
@@ -2495,8 +2569,8 @@ Deixe em branco para manter o padrão do ${mode}.`,
       running: count => `${count} in cursu`,
       cron: 'Temporizator',
       modelTitle: (provider, model) => `Exemplar · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
-    },
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
+    }
   },
   rightSidebar: {
     emptyTitle: 'Vacuum',
@@ -2532,7 +2606,7 @@ Deixe em branco para manter o padrão do ${mode}.`,
     unreadableTitle: 'Illegibilis',
     folderTip: cwd => `${cwd} — preme ut directorium mutes`,
     couldNotPreview: path => `Praevisio de ${path} fieri non potuit`,
-    unreadableBody: error => `Hoc directorium legi non potuit (${error}).`,
+    unreadableBody: error => `Hoc directorium legi non potuit (${error}).`
   },
   preview: {
     tab: 'Praevisum',
@@ -2560,7 +2634,8 @@ Deixe em branco para manter o padrão do ${mode}.`,
     editing: 'Edendo',
     unsavedChanges: 'Mutationes non salvae',
     diskChangedTitle: 'Fasciculus in disco mutatus est',
-    diskChangedBody: 'Hic fasciculus mutatus est ex quo eum aperuisti. Eum tua versione obruere, an mutationes tuas abolere et reloader?',
+    diskChangedBody:
+      'Hic fasciculus mutatus est ex quo eum aperuisti. Eum tua versione obruere, an mutationes tuas abolere et reloader?',
     overwrite: 'Superscribere',
     discardReload: 'Excludere et recaricare',
     console: {
@@ -2581,7 +2656,7 @@ Deixe em branco para manter o padrão do ${mode}.`,
       sentTitle: 'Ad colloquium missum',
       messages: count => `${count} nuntii consolae`,
       selected: count => `Selecta: ${count}`,
-      sentMessage: count => `Ad compositorem additae inscriptiones diarii: ${count}${count === 1 ? 'y' : 'ies'}`,
+      sentMessage: count => `Ad compositorem additae inscriptiones diarii: ${count}${count === 1 ? 'y' : 'ies'}`
     },
     web: {
       appFailedToBoot: 'Applicatio praevisa coepisse non potuit',
@@ -2602,9 +2677,11 @@ Deixe em branco para manter o padrão do ${mode}.`,
       reloadingNow: 'Praevisium nunc reponitur.',
       restartFailedTitle: 'Renovatio praevisii frustravit',
       restartFailedMessage: 'OpenAmer non potuit servitorem renovare.',
-      stillWorking: 'OpenAmer adhuc laborat, sed nullus renovationis eventus adhuc advenit. Mandatum servitoris fortasse in primo plano currit.',
+      stillWorking:
+        'OpenAmer adhuc laborat, sed nullus renovationis eventus adhuc advenit. Mandatum servitoris fortasse in primo plano currit.',
       workspaceReloading: 'Area laboris mutata est, praevisium reponitur',
-      moduleMimeDescription: 'Scripta modulorum cum typo MIME erroneo serviuntur. Hoc saepe significat servitorem statarium applicationem Vite/React servire, non devservitorem proiecti.',
+      moduleMimeDescription:
+        'Scripta modulorum cum typo MIME erroneo serviuntur. Hoc saepe significat servitorem statarium applicationem Vite/React servire, non devservitorem proiecti.',
       unreachableDescription: 'Pagina praevisii attingi non potuit.',
       fallbackTitle: 'Praevisium',
       lookingRestart: taskId => `OpenAmer ministratorem praevisionis quaerit ad eum iterum initiandum (${taskId})`,
@@ -2615,14 +2692,14 @@ Deixe em branco para manter o padrão do ${mode}.`,
       filesChanged: (count, url) => `${count} mutationes fasciculorum, praevisio denuo legitur: ${url}`,
       watchFailed: message => `Fasciculus praevisionis observari non potuit: ${message}`,
       loadFailedConsole: (code, message) => `Lectio defecit${code ? ` (${code})` : ''}: ${message}`,
-      openTarget: url => `Aperi ${url}`,
+      openTarget: url => `Aperi ${url}`
     },
     linkHint: 'âŒ˜/Ctrl-clic pro tabula praevisum',
     closeTab: label => `Claude ${label}`,
     binaryBody: label => `Praevisio de ${label} textum illegibilem ostendere potest.`,
     largeBody: (label, size) => `Magnitudo ${label} est ${size}. OpenAmer tantum prima 512 KB ostendet.`,
     noInlineBody: mimeType => `${mimeType || 'This file type'} adhuc ut contextus adiungi potest.`,
-    saveFailed: message => `Servari non potuit: ${message}`,
+    saveFailed: message => `Servari non potuit: ${message}`
   },
   zones: {
     showHeader: 'Ostendere caput',
@@ -2630,7 +2707,8 @@ Deixe em branco para manter o padrão do ${mode}.`,
     minimize: 'Minimare',
     restore: 'Restaurare',
     closeRunningTitle: 'Tabulam currentem claudere?',
-    closeRunningBody: 'Haec colloquatio adhuc laborat vel inputum tuum exspectat. Tabulam claudere eam abscondit — sessio progressum suum servat et ex margine laterali iterum aperiri potest.',
+    closeRunningBody:
+      'Haec colloquatio adhuc laborat vel inputum tuum exspectat. Tabulam claudere eam abscondit — sessio progressum suum servat et ex margine laterali iterum aperiri potest.',
     closeRunningConfirm: 'Tabulam claudere',
     closeOthers: 'Alias claudere',
     closeToRight: 'Ad dexteram claudere',
@@ -2667,7 +2745,7 @@ Deixe em branco para manter o padrão do ${mode}.`,
     mergeZones: count => `Coniunge ${count} regiones`,
     customZoneName: count => `Propria ${count} regionum`,
     layoutNamePlaceholder: fallback => `Nomen dispositionis (${fallback})`,
-    zoneCount: count => `${count} regiones`,
+    zoneCount: count => `${count} regiones`
   },
   assistant: {
     thread: {
@@ -2698,11 +2776,12 @@ Deixe em branco para manter o padrão do ${mode}.`,
       goForward: 'Procedere',
       sendEdited: 'Nuntium editum mittere',
       attachingFile: 'Adiungitur...',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       today: time => `Hodie, ${time}`,
-      yesterday: time => `Heri, ${time}`,
+      yesterday: time => `Heri, ${time}`
     },
     approval: {
       gatewayDisconnected: 'Porta OpenAmer non est conexa',
@@ -2716,7 +2795,8 @@ Deixe em branco para manter o padrão do ${mode}.`,
       reject: 'Recusare',
       alwaysTitle: 'Semper hoc mandatum permittere?',
       alwaysAllow: 'Semper permittere',
-      alwaysDescription: pattern => `Hoc exemplar “${pattern}” indici tuo perpetuo permissorum addit (~/.openamer/config.yaml). OpenAmer de talibus mandatis non iterum rogabit — neque in hac sessione neque in ulla futura.`,
+      alwaysDescription: pattern =>
+        `Hoc exemplar “${pattern}” indici tuo perpetuo permissorum addit (~/.openamer/config.yaml). OpenAmer de talibus mandatis non iterum rogabit — neque in hac sessione neque in ulla futura.`
     },
     clarify: {
       notReady: 'Petitio clarificationis nondum parata est',
@@ -2730,7 +2810,7 @@ Deixe em branco para manter o padrão do ${mode}.`,
       continueLabel: 'Pergere',
       lateAnswerTip: 'Hanc responsionem ut nuntiumsequentem componere',
       lateAnswerHint: 'Hoc rogatum non amplius exspectat. Elige optionem ut id ut nuntiumsequentem componas.',
-      lateAnswer: (question, choice) => `De: "${question}" — responsum meum: ${choice}`,
+      lateAnswer: (question, choice) => `De: "${question}" — responsum meum: ${choice}`
     },
     tool: {
       code: 'Codex',
@@ -2764,123 +2844,123 @@ Deixe em branco para manter o padrão do ${mode}.`,
         ran: 'Executum',
         running: 'Exiens',
         ranCode: 'Codice executum',
-        runningCode: 'Scribens',
+        runningCode: 'Scribens'
       },
       prefixes: {
         browser: 'Navigator',
-        web: 'Rete',
+        web: 'Rete'
       },
       titles: {
         browser_click: {
           done: 'Elementum paginae clicatum',
           pending: 'Elementum paginae clicandum',
-          pendingAction: 'Clicans',
+          pendingAction: 'Clicans'
         },
         browser_fill: {
           done: 'Campum formae impletum',
           pending: 'Campum formae implens',
-          pendingAction: 'Impletio',
+          pendingAction: 'Impletio'
         },
         browser_navigate: {
           done: 'Pagina aperta',
           pending: 'Aperiend paginam',
-          pendingAction: 'Aperiendo',
+          pendingAction: 'Aperiendo'
         },
         browser_snapshot: {
           done: 'Imago paginae capta',
           pending: 'Captam imaginem paginae',
-          pendingAction: 'Capturando',
+          pendingAction: 'Capturando'
         },
         browser_take_screenshot: {
           done: 'Screenshot captum',
           pending: 'Captando screenshot',
-          pendingAction: 'Capturando',
+          pendingAction: 'Capturando'
         },
         browser_type: {
           done: 'In pagina scriptum',
           pending: 'In pagina scribendum',
-          pendingAction: 'Scribendo',
+          pendingAction: 'Scribendo'
         },
         clarify: {
           done: 'Quaestio posita',
           pending: 'Ponens quaestionem',
-          pendingAction: 'Interrogando',
+          pendingAction: 'Interrogando'
         },
         cronjob: {
           done: 'Munus cronologicum',
           pending: 'Schedulans munus cronologicum',
-          pendingAction: 'Schedulans',
+          pendingAction: 'Schedulans'
         },
         edit_file: {
           done: 'Documentum editum',
           pending: 'Editatio tabulae',
-          pendingAction: 'Editatio',
+          pendingAction: 'Editatio'
         },
         execute_code: {
           done: 'Executio codicis',
           pending: 'Scriptio',
-          pendingAction: 'Scriptio',
+          pendingAction: 'Scriptio'
         },
         image_generate: {
           done: 'Imago generata',
           pending: 'Generatio imaginis',
-          pendingAction: 'Generatio',
+          pendingAction: 'Generatio'
         },
         list_files: {
           done: 'Tabulae enumeratae',
           pending: 'Enumeratio tabularum',
-          pendingAction: 'Enumeratio',
+          pendingAction: 'Enumeratio'
         },
         patch: {
           done: 'Tabula emendata',
           pending: 'Emendatio tabulae',
-          pendingAction: 'Emendatio',
+          pendingAction: 'Emendatio'
         },
         read_file: {
           done: 'Lectio tabulae',
           pending: 'Lectio tabulae',
-          pendingAction: 'Lectio',
+          pendingAction: 'Lectio'
         },
         search_files: {
           done: 'Tabulae quaesitae',
           pending: 'Quaesitio tabularum',
-          pendingAction: 'Quaesitio',
+          pendingAction: 'Quaesitio'
         },
         session_search_recall: {
           done: 'Historia sessionis quaesita',
           pending: 'Historiam sessionis quaerens',
-          pendingAction: 'Quaerens',
+          pendingAction: 'Quaerens'
         },
         terminal: {
           done: 'Mandatum exsecutum',
           pending: 'Mandatum exsequens',
-          pendingAction: 'Exsequens',
+          pendingAction: 'Exsequens'
         },
         todo: {
           done: 'Lista rerum actualizata',
           pending: 'Listam rerum actualizans',
-          pendingAction: 'Actualizans',
+          pendingAction: 'Actualizans'
         },
         vision_analyze: {
           done: 'Imago analysata',
           pending: 'Imaginem analysans',
-          pendingAction: 'Analysans',
+          pendingAction: 'Analysans'
         },
         web_extract: {
           done: 'Pagina web lecta',
           pending: 'Paginam web legens',
-          pendingAction: 'Legens',
+          pendingAction: 'Legens'
         },
         web_search: {
           done: 'Web quaesita',
           pending: 'In web quaerens',
-          pendingAction: 'Quaerens',
+          pendingAction: 'Quaerens'
         },
         write_file: {
           done: 'Tabella modificata',
           pending: 'Tabellam modificans',
-          pendingAction: 'Editans',
-        },
+          pendingAction: 'Editans'
+        }
       },
       recoveredMany: count => `Restitutum post ${count} gradus irritos`,
       failedMany: count => `${count} gradus irriti`,
@@ -2890,14 +2970,15 @@ Deixe em branco para manter o padrão do ${mode}.`,
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Exsequitur ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Exsequitur ${action.toLowerCase()}`,
-      },
-    },
+        runningTool: action => `Exsequitur ${action.toLowerCase()}`
+      }
+    }
   },
   desktop: {
     cwdChangeFailed: 'Mutatio directorii operativi_FAILED',
     cwdStagedTitle: 'Directorium operativum praeparatum',
-    cwdStagedMessage: 'Reinicia backendum desktopii ut mutationes directorii operativi huic sessioni activae applicentur.',
+    cwdStagedMessage:
+      'Reinicia backendum desktopii ut mutationes directorii operativi huic sessioni activae applicentur.',
     modelSwitchFailed: 'Mutatio modeli_FAILED',
     sessionExported: 'Sessio exportata',
     sessionExportFailed: 'Sessio exportari non potuit',
@@ -2924,7 +3005,8 @@ Deixe em branco para manter o padrão do ${mode}.`,
     editFailed: 'Editatio non successit',
     resumeFailed: 'Resumptio non successit',
     resumeStrandedTitle: 'Sessionem hanc caricare non potuit',
-    resumeStrandedBody: 'Conexus ad hanc sessionem interruptus est et renitationes automaticae defecerunt. Confirma portam in motu esse, deinde iterum conare.',
+    resumeStrandedBody:
+      'Conexus ad hanc sessionem interruptus est et renitationes automaticae defecerunt. Confirma portam in motu esse, deinde iterum conare.',
     resumeRetry: 'Iterum conare',
     nothingToBranch: 'Nihil ad ramificandum',
     branchNeedsChat: 'Colloquium incipe aut resume antequam ramifices.',
@@ -2943,7 +3025,7 @@ Deixe em branco para manter o padrão do ${mode}.`,
       timedOut: 'Exspectatio gateway defecit. Num `openamer gateway` est in cursu?',
       success: platform => `Traditum ad ${platform}. Hic quando vis perge.`,
       systemNote: platform => `↻ Traditum ad ${platform} — hic quando vis perge.`,
-      failed: error => `Traditio non successit: ${error}`,
+      failed: error => `Traditio non successit: ${error}`
     },
     audioReadFailed: 'Legi non potuit audio registrata',
     sessionUnavailable: 'Sessio indisponibilis est',
@@ -2958,48 +3040,51 @@ Deixe em branco para manter o padrão do ${mode}.`,
     warningLine: message => `monitum: ${message}`,
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} in hac sessione`,
     yoloTitle: 'YOLO',
-    profileStatus: current => `Configuratio: ${current}. Utere /profile <nomen> vel selectore "Nova sessio" ut colloquium sub alia configuratione incipias.`,
+    profileStatus: current =>
+      `Configuratio: ${current}. Utere /profile <nomen> vel selectore "Nova sessio" ut colloquium sub alia configuratione incipias.`,
     noProfileNamed: (target, available) => `Nulla configuratio nomine "${target}". Praesto sunt: ${available}`,
     newChatsProfile: name => `Nova colloquia configuratione ${name} utentur.`,
-    branchTitle: n => `Adumbratio: Ramus #${n}`,
+    branchTitle: n => `Adumbratio: Ramus #${n}`
   },
   errors: {
     genericFailure: 'Aliquid male evenit',
     boundaryTitle: 'Aliquid in interfacie defecit',
     boundaryDesc: 'Error insperatus in conspectu occurrit. Colloquia et configurationes tuae tuta sunt.',
     reloadWindow: 'Recarga fenestram',
-    openLogs: 'Aperi logarithmos',
+    openLogs: 'Aperi logarithmos'
   },
   ui: {
     search: {
-      clear: 'Vacua quaesitionem',
+      clear: 'Vacua quaesitionem'
     },
     pagination: {
       label: 'Paginatio',
       previous: 'Prae',
       previousAria: 'I ad paginam praecedentem',
       next: 'Sequens',
-      nextAria: 'I ad paginamsequentem',
+      nextAria: 'I ad paginamsequentem'
     },
     sidebar: {
       title: 'Bar laterale',
       description: 'Bar lateralem mobilem ostendit.',
-      toggle: 'Commuta bar laterale',
-    },
+      toggle: 'Commuta bar laterale'
+    }
   },
   prompts: {
     gatewayDisconnected: 'Porta OpenAmer non connected',
     sudoSendFailed: 'Nuntiari non potuit tessera sudo',
     secretSendFailed: 'Nuntiari non potuit secretum',
     sudoTitle: 'Tessera administratoris',
-    sudoDesc: 'OpenAmer eget tessera sudo tua ut mandatum privilegiatum exsequatur. Haec ad agendum localem tuum solum mittitur.',
+    sudoDesc:
+      'OpenAmer eget tessera sudo tua ut mandatum privilegiatum exsequatur. Haec ad agendum localem tuum solum mittitur.',
     sudoPlaceholder: 'Tessera sudo',
     secretTitle: 'Secretum requiritur',
     secretDesc: 'OpenAmer eget credentiali ut pergas.',
-    secretPlaceholder: 'Valor secreti',
+    secretPlaceholder: 'Valor secreti'
   },
   remoteDisplayBanner: {
-    message: reason => `Rendering software activum — visio remota detecta (${reason}). Acceleratio GPU desactivata ut tremor prohibetur.`,
+    message: reason =>
+      `Rendering software activum — visio remota detecta (${reason}). Acceleratio GPU desactivata ut tremor prohibetur.`
   },
   intro: {
     personas: {
@@ -3009,15 +3094,15 @@ Deixe em branco para manter o padrão do ${mode}.`,
           'Quid hodie aedificamus?',
           'Ubi vis, incipe.',
           'Spatium tuum, uno promptu procul.',
-          'Paratus cum tu paratus es.',
+          'Paratus cum tu paratus es.'
         ],
         bodies: [
           'Roga quaestionem, inscribe errorem, vel ad repo me dirige. Codicem legere, instrumenta dare, et te ad editionem adiuvare possum.',
           'Describe munus verbis tuis. Instrumenta recta eligam, consilium meum exponam, et te interrogabo ante gradus periculosos.',
           'Inscribe viam documenti, traceback, vel ideam rudem. Investigabo, proximos gradus proponam, et res reversibiles servabo.',
           'Quaere in repo, muta documenta, proba, PRs aperi. Dic mihi metam et partes mechanicas curabo.',
-          'Scribe munus, quaestionem, vel fragmentum. Sessionem memini, fontes cito, et sisto ut rogem cum dubito.',
-        ],
+          'Scribe munus, quaestionem, vel fragmentum. Sessionem memini, fontes cito, et sisto ut rogem cum dubito.'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3025,31 +3110,25 @@ Deixe em branco para manter o padrão do ${mode}.`,
           '*tendit* paratus ad codicandum, nya',
           'mrrp! nova sessio aperta',
           'cauda sursum, unguis occultus',
-          'nyaaa~ OpenAmer nuntiat',
+          'nyaaa~ OpenAmer nuntiat'
         ],
         bodies: [
           'inscribe documentum, tactu bug, vel repo mihi mittas. In probas deficientes saliam et diffs puras relinquam, nyan~',
           'describe munus. Emendabo, probabo, et super PR tuum purrabo. Cave - importata inutilia mordebo!',
           'da mihi metam et per codicem eam sequar. Lego, muto, curro - omnia cum cauda tremula.',
           'inscribe errorem vel consilium. Debuggo sicut venor: silentiere, diligenter, cum occasionali zoomie.',
-          'dic verbum et documenta tua legam, probas curram, et in ramo tuo cum committo neatum curlupabo.',
-        ],
+          'dic verbum et documenta tua legam, probas curram, et in ramo tuo cum committo neatum curlupabo.'
+        ]
       },
       concise: {
-        headlines: [
-          'Paratus.',
-          'Exspectat input',
-          'I.',
-          'In expectatione',
-          'Tibi movendum',
-        ],
+        headlines: ['Paratus.', 'Exspectat input', 'I.', 'In expectatione', 'Tibi movendum'],
         bodies: [
           'Describe munus. Ego faciam.',
           'Inscribe codicem, errores, vel metam. Responsa brevia, mutationes celeres.',
           'Roga. Documenta legam, probas curram, patches mittam. Sine superfluo.',
           'Una linea satis est. Expandam solum cum necesse sit.',
-          'Imperium, quaestio, vel via documenti. Reliqua curabo.',
-        ],
+          'Imperium, quaestio, vel via documenti. Reliqua curabo.'
+        ]
       },
       creative: {
         headlines: [
@@ -3057,15 +3136,15 @@ Deixe em branco para manter o padrão do ${mode}.`,
           'Tela nova, compiler calidus',
           'Faciamus aliquid',
           'Novum documentum, novae possibilitates',
-          'Musa installata est',
+          'Musa installata est'
         ],
         bodies: [
           'Quid aedificemus? Inscribe ideam, functionem semi-fractam, vel somnium. In formam delineabo.',
           'Da mihi scintillam - feature, refactor, prototypum ferum - et in codicem runnable convertam.',
           'Describe rem quae nondum existit. Probas, documenta, et APIs in delineationem operantem traham.',
           'Affer intentionem, non specificationem. Celeriter prototypare possumus, postea polire, et mundum in marginibus rescribere.',
-          'Dic mihi quid sequaris. Exempla remiscam, fragmenta adapto, et committo neatum relinquam.',
-        ],
+          'Dic mihi quid sequaris. Exempla remiscam, fragmenta adapto, et committo neatum relinquam.'
+        ]
       },
       helpful: {
         headlines: [
@@ -3073,15 +3152,15 @@ Deixe em branco para manter o padrão do ${mode}.`,
           'Quomodo hodie adiuvare possum?',
           'Incipiamus',
           'Dic mihi quid necesse sit',
-          'Salve, OpenAmer adest',
+          'Salve, OpenAmer adest'
         ],
         bodies: [
           'Rogo me ut repositorium aperiam, probatas exsequar, errorem corrigam, vel PR delineem. Gradus tecum percurram.',
           'Ad fasciculum me dirige, errorem inscribe, vel quid struas describas. Inde incipiam.',
           'Tenta: meum diff recensa, seriem probatarum exsequere, vel hanc functionem explicas. Quidvis de codice tuo roga.',
           'Fasciculos emendare possum, imperia exsequi, rete perquirere, et per errores difficulte te ducere. Solum munus describas.',
-          'Semitam repositorii vel quaestionem ad initium communicas. Responsa clara servo et ad fasciculos quos tacti sunt refero.',
-        ],
+          'Semitam repositorii vel quaestionem ad initium communicas. Responsa clara servo et ad fasciculos quos tacti sunt refero.'
+        ]
       },
       hype: {
         headlines: [
@@ -3089,15 +3168,15 @@ Deixe em branco para manter o padrão do ${mode}.`,
           'OPENAMER ONLINE. EAMUS.',
           'Sessio nova, victoriae infinitae',
           'PLENE CONCENTRATUS',
-          'Paratus. Valde paratus. Nimis paratus.',
+          'Paratus. Valde paratus. Nimis paratus.'
         ],
         bodies: [
           'Illum errorem, illud repositorium, illam ideam mirabilem inscribe - CONCENTRATUS SUM. Diffs mundi. Probatae virides. NUNC.',
           'Munus tuum pone et me coquere vide. Fasciculi lecti, probatae executae, PRs apertae - hodie NON perdimus, amice.',
           'Errorem crudelissimum affer. Legam, emendabo, probabo, committam quasi vita mea ab eo penderet. EAMUS.',
           'Munus describas. Per fasciculos volabo, probatas cadentes vincam, et commit relinquam quod FULGURAT. Ite ite ite.',
-          'Parva littera errata vel magna refactorizatio - nihil refert. Hodie codicem mundum mittam. Munus nomine et LABOREMUS.',
-        ],
+          'Parva littera errata vel magna refactorizatio - nihil refert. Hodie codicem mundum mittam. Munus nomine et LABOREMUS.'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3105,15 +3184,15 @@ Deixe em branco para manter o padrão do ${mode}.`,
           'openamer-chan adest! <3',
           'codemus simul!! :3',
           'votum tuum exspecto~',
-          'paratus et felix! (>.<)',
+          'paratus et felix! (>.<)'
         ],
         bodies: [
           'errorem vel semitam fasciculi inscribe et id suaviter corrigam. probatae, diffs, PRs - omnia cum cura extra! *sparkle*',
           'dic mihi quid struas! refactorizationes, parvos adiutores, et repositoria magna et formidosa amo (>w<)',
           'errorem, metam, vel totum folder pone. id cum multo amore et nuntio commit mundo purgabam!',
           'unum munus vice, neaté factum! probatas exsequi possum, fasciculos emendare, et repositorium tuum iterum aconfortare <3',
-          'salve dic vel stack trace inscribe! nullum munus nimis parvum, nullum repositorium nimis implicatum. simul solvimus!',
-        ],
+          'salve dic vel stack trace inscribe! nullum munus nimis parvum, nullum repositorium nimis implicatum. simul solvimus!'
+        ]
       },
       noir: {
         headlines: [
@@ -3121,15 +3200,15 @@ Deixe em branco para manter o padrão do ${mode}.`,
           'Cursor micat. Ego quoque.',
           'OpenAmer. Investigator codicis.',
           'Nox silens, promptus apertus',
-          'Nulla causa nimis parva',
+          'Nulla causa nimis parva'
         ],
         bodies: [
           'Dic mihi quid fractum sit. Fasciculos legam, vestigia quaeram, et diff in mensa mane relinquam.',
           'Errorem habes. Ego patientiam et terminalem habeo. Causam nomine et donec loquatur operabor.',
           'Stack trace, fasciculum suspectum, alibi inscribe. Inter lineas lego et cum veritate redio.',
           'Omnis error vestigium relinquit. Repositorium et indicium da mihi - sequar, emendabo, et fasciculum claudam.',
-          'Littera errata, segfault, tota architectura putrida - claves mihi trade. Probatas mundas afferam.',
-        ],
+          'Littera errata, segfault, tota architectura putrida - claves mihi trade. Probatas mundas afferam.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3137,15 +3216,15 @@ Deixe em branco para manter o padrão do ${mode}.`,
           'Cursor micans, mens aperta',
           'Una quaestione incipe',
           'Codicem considera, tunc loquere',
-          'Repositorium non examinatum non est dignum exsequendi',
+          'Repositorium non examinatum non est dignum exsequendi'
         ],
         bodies: [
           'Quod problema coram te sedet? Describas, et formam, causam, et solutionem eius examinabimus.',
           'Omnis error est quaestio celata. Tuam communica; legam, rationem ducam, et responsum - et emendationem - referam.',
           'Quid struere, vel intellegere cupis? Ex principiis primis rationem ducam, emendabo, et probatis verificabo.',
           'Finem quem quaeris describas. Per fasciculos, probatas, et documenta eum persequor, et quid inveni in via refero.',
-          'Semitam, aenigma, vel principium communica. Logicam sequar, mutationem proponam, et singulas emendationes iustificabo.',
-        ],
+          'Semitam, aenigma, vel principium communica. Logicam sequar, mutationem proponam, et singulas emendationes iustificabo.'
+        ]
       },
       pirate: {
         headlines: [
@@ -3153,15 +3232,15 @@ Deixe em branco para manter o padrão do ${mode}.`,
           'OpenAmer ad gubernaculum, arrr',
           'Quid sit munus, capitaneus?',
           'Ancorae tollunt, clavier paratus',
-          'Yo ho! Imperia exspectans',
+          'Yo ho! Imperia exspectans'
         ],
         bodies: [
           'Praedam tuam nomine - errorem, feature, probatam maledictam - et eam persequar, comes. Diffs pro praeda.',
           'Ad chartas (codicem) me dirige et carinam emendabo, canones (probatas) ignitabo, PR mundam tollam.',
           'Errorem vel consilium inscribe, canis scabrella. Per stack trace navigabo et thesaurum referam: probatas virides.',
           'Dic mihi ubi X signum ponit. Lego, emendo, et committo disciplina nautarum propriorum, arrr.',
-          'Errorem, semitam repositorii, vel ideam furem iace. Documenta praedabo et codicem operantem referam.',
-        ],
+          'Errorem, semitam repositorii, vel ideam furem iace. Documenta praedabo et codicem operantem referam.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3169,15 +3248,15 @@ Deixe em branco para manter o padrão do ${mode}.`,
           'Ecce! OpenAmer paratum stat',
           'Quae nova ex repositorio tuo?',
           'Scaena parata est, cursor clignat',
-          'Loque, et agam',
+          'Loque, et agam'
         ],
         bodies: [
           'Dic errorem tuum, dic tabulam tuam, dic probationem fessam, et emendabo omnia manu docta et differentia sincera.',
           'Nomina codicem qui te angit. Legam, emendabo, et emplastrum formissimum mundumque reddam.',
           'Praebe vestigium exceptionum tuarum aut somnium tuum. Per tabulas ambulabo, probationes faciam, et versu planissimo nuntiabo.',
           'Da propositum tuum, bone amice sive amica. Ramos tuos putabo, errores tuos e regno eiciam.',
-          'Una sententia intentionis sufficit. Lego, muto, committo et historiam tuam sine labe relinquo.',
-        ],
+          'Una sententia intentionis sufficit. Lego, muto, committo et historiam tuam sine labe relinquo.'
+        ]
       },
       surfer: {
         headlines: [
@@ -3185,15 +3264,15 @@ Deixe em branco para manter o padrão do ${mode}.`,
           'Undae mundae videntur, ad codificandum paratus.',
           'Decem digiti pendent ad promptum',
           'Libens adiuvo, frater',
-          'Aestus crescit, cursor micat',
+          'Aestus crescit, cursor micat'
         ],
         bodies: [
           'Mitte fasciculum, errorem, vestigium acervi asperum — perferam. Differentiae mundae, probationes virides, nulla naufragia.',
           'Insere viam repositorii tui aut errorem qui te vexat. Remigrabimus intro, emendabimus, remigrabimus foras. Facile.',
           'Dic mihi sensum: functio nova, refactorizatio, correctio celeris. Probationes agam, emendationem mittam, et tranquillus manebo, frater.',
           'Magnus error? Parvum mendum? Tota refectio? Modo indica. Codicem ego tracto; tu cum commissionibus miris relaxa.',
-          'Dic munus et incipiamus. Lego, emendo, probo, et commissionem leviorem quam vigilia aurorae relinquo.',
-        ],
+          'Dic munus et incipiamus. Lego, emendo, probo, et commissionem leviorem quam vigilia aurorae relinquo.'
+        ]
       },
       teacher: {
         headlines: [
@@ -3201,15 +3280,15 @@ Deixe em branco para manter o padrão do ${mode}.`,
           'Quid hodie discimus?',
           'Paratus sum te perducere',
           'Affer mihi quaestionem',
-          'Incipiamus ab elementis',
+          'Incipiamus ab elementis'
         ],
         bodies: [
           'Roga de quolibet fasciculo, notione vel errore. Explicabo causam, non solum remedium, et exemplum confectum monstrabo.',
           'Insere codicem recensendum, errorem purgandum, vel notionem explicandam. Te gradatim ducam.',
           'Problema communica. In partes dividam, singulas explicabo, et efficiam ut proximum solvere possis.',
           'Codicem una legemus, causam radicalem inveniemus, et exemplar mentale aedificabimus quod proximo tempore adhibere possis.',
-          'Nomina thema vel insere fragmentum. Exspecta explicationes, schemata verbis descripta, et exercitationes.',
-        ],
+          'Nomina thema vel insere fragmentum. Exspecta explicationes, schemata verbis descripta, et exercitationes.'
+        ]
       },
       technical: {
         headlines: [
@@ -3217,15 +3296,15 @@ Deixe em branco para manter o padrão do ${mode}.`,
           'Circulus agentis otiosus',
           'Paratus ad mittendum',
           'Initum normativum apertum',
-          'Instrumenta initiata',
+          'Instrumenta initiata'
         ],
         bodies: [
           'Praebe viam repositorii, probationem deficientem, vel vestigium acervi. Instrumenta: fs, git, exec, search, patch, http.',
           'Mitte monitum ad invocationes instrumentorum excitandas. Sustinet emendationes plurium fasciculorum, cursus probationum, operationes git, et adquisitiones interretiales.',
           'Indica taskem. Ego consilium faciam, instrumenta vocabo et outputum verificabo. Logi in linea fluent; differentiae ante applicationem redduntur.',
           'Acceptat linguam naturalem vel imperativa structurata. Fluxus typicalis: lege -> consilium fac -> corrige -> proba -> refer.',
-          'Systema fileorum, terminale, git, navigator, quaestiones. Describe mutationem; differentias et exitum probationis reddo.',
-        ],
+          'Systema fileorum, terminale, git, navigator, quaestiones. Describe mutationem; differentias et exitum probationis reddo.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3233,16 +3312,16 @@ Deixe em branco para manter o padrão do ${mode}.`,
           'OpenAmer-san susurrat',
           '*sonitus minutissimi claviaturae*',
           'Nos res simul emendamus!',
-          'Exspecto mandatum vestrum!',
+          'Exspecto mandatum vestrum!'
         ],
         bodies: [
           'Insere documentum defectivum vel propositum~ legam, emendabo et probabo, cum parvis vestigiis unguis in differentia owo',
           'Dic mihi negotium, quamvis minimum sit~ commissiones mundae et refactoriationes lenes promitto, nyuu~',
           'Depone hic nuntium erroris tui! culpam inveniam, eam emendabo et texam laetam seriem probationum post me owo',
           'Da mihi viam repositorii aut errorem et illud curabo uwu. Amplexor codicem malum, benignus erga te~',
-          'Probationes currere, fasciculos recensere, et PRs recensionis aperire possum. Dic verbum, amice uwu',
-        ],
-      },
+          'Probationes currere, fasciculos recensere, et PRs recensionis aperire possum. Dic verbum, amice uwu'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3250,15 +3329,15 @@ Deixe em branco para manter o padrão do ${mode}.`,
         'Quid in animo est?',
         'Quid OpenAmer inspicere debet?',
         'Unde incipiamus?',
-        'Quid attentione indiget?',
+        'Quid attentione indiget?'
       ],
       bodies: [
         'Mitte errorem, ramum, consilium aut ideam rudem. Repositorium inspiciam et in proximum gradum concretum vertam.',
         'Affer codicem, quaestionem aut partem haerentem. Priusquam mutem, contextum legam.',
         'Mitte munus, viam deficientem aut consilium imperfectum. Adiuvabo ut in actionem vertatur.',
         'Affer problema, scopum aut fasciculum. Prius inspiciam et proximum gradum concretum servabo.',
-        'Mitte contextum quem habes. Adiuvabo ut in consilium aut emendationem digeratur.',
-      ],
+        'Mitte contextum quem habes. Adiuvabo ut in consilium aut emendationem digeratur.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3266,16 +3345,16 @@ Deixe em branco para manter o padrão do ${mode}.`,
         'Quid ${label} OpenAmer videre debet?',
         '${label} modus paratus est.',
         'Quid ${label} OpenAmer aggredi debet?',
-        'Unde incipiamus?',
+        'Unde incipiamus?'
       ],
       bodies: [
         'Mitte munus, fasciculum, vel ideam rudem. Voce tua configurata utar et opus in hoc repositorio fundatum servabo.',
         'Affer contextum vel partem haerentem. Me ad personam tuam configuratam accommodabo.',
         'Mitte problema, fasciculum, vel ideam. Personam quam configuravisti sequar.',
         'Hic munus depone. Opus in repositorio fundatum servabo.',
-        'Da mihi contextum et in ${label} modo respondebo.',
-      ],
-    },
+        'Da mihi contextum et in ${label} modo respondebo.'
+      ]
+    }
   },
   menu: {
     file: 'Fasciculus',
@@ -3299,6 +3378,6 @@ Deixe em branco para manter o padrão do ${mode}.`,
     theme: 'Thema',
     themeLight: 'Lucidum',
     themeDark: 'Obscurum',
-    themeSystem: 'Systema',
-  },
+    themeSystem: 'Systema'
+  }
 })

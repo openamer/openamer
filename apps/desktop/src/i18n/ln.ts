@@ -25,10 +25,14 @@ export const ln = defineLocale({
       sshButtonsHint: 'Kokoya ekabolisho kokwecha lanshuiyo mosala. Koneksa reconnecte sikawa.',
       sshIncompleteHost: 'Banga hôte SSH oyo koyikola.',
       sshErrUnreachable: 'Ekotambwisa teyo hôte kati ya SSH. Checkiya hôte, porti, na réseau woyoko.',
-      sshErrAuth: 'Échec de l’authentification SSH. Charge kiyungi yo yo dans ssh-agent (ssh-add) au设置 IdentityFile na `~/.ssh/config` — OpenAmer exécute ssh sans interaction.',
-      sshErrHostKey: 'Clé ya hôte esala CHANGED since you last connected. Verifyiya que cela est attendu, paka就跑 ssh-keygen -R <host> woyoka reconnecte.',
-      sshErrNotInstalled: 'OpenAmer etali te na remote host. Tiela yango (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) to tiela yango nzela ya OpenAmer.',
-      sshErrPlatform: 'Plateforme distante non prise en charge. Le mode SSH de OpenAmer Desktop prend en charge les hôtes distants Linux, macOS et Windows.',
+      sshErrAuth:
+        'Échec de l’authentification SSH. Charge kiyungi yo yo dans ssh-agent (ssh-add) au设置 IdentityFile na `~/.ssh/config` — OpenAmer exécute ssh sans interaction.',
+      sshErrHostKey:
+        'Clé ya hôte esala CHANGED since you last connected. Verifyiya que cela est attendu, paka就跑 ssh-keygen -R <host> woyoka reconnecte.',
+      sshErrNotInstalled:
+        'OpenAmer etali te na remote host. Tiela yango (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) to tiela yango nzela ya OpenAmer.',
+      sshErrPlatform:
+        'Plateforme distante non prise en charge. Le mode SSH de OpenAmer Desktop prend en charge les hôtes distants Linux, macOS et Windows.',
       sshErrTimeout: 'Connexion SSH a expiré. Le hôte est peut-être inaccessible ou en veille.',
       sshErrUpdateRequired: 'Misa à jour OpenAmer na hôte ya remote avant de vous connecter avec Desktop SSH.',
       sshErrUnknown: 'Échec de la connexion SSH.',
@@ -37,12 +41,14 @@ export const ln = defineLocale({
       unavailableDesc: 'Pont IPC ya desktop te ezalangi paramɛtriz ya passerelle.',
       title: 'Kɔngɛla passerelle',
       envOverride: 'Koboya ya env',
-      intro: 'OpenAmer Desktop bandaka passerelle ya lokal na nzete mokuse. Use passerelle yaremote oyo elingi bɛsɛ eloko OpenAmer backend oyo ekalaka na mashine mosala na kɔngɛla ya proxy oyo teki mot trust. Ponɲoma profili ya lɛndɔ alɔkɛ ya kotyisa motɔmɔ oyo mos.',
+      intro:
+        'OpenAmer Desktop bandaka passerelle ya lokal na nzete mokuse. Use passerelle yaremote oyo elingi bɛsɛ eloko OpenAmer backend oyo ekalaka na mashine mosala na kɔngɛla ya proxy oyo teki mot trust. Ponɲoma profili ya lɛndɔ alɔkɛ ya kotyisa motɔmɔ oyo mos.',
       appliesTo: 'Ekelɛ na',
       allProfiles: 'Profili nyonso',
       defaultConnection: 'Kɔngɛla ya defɔlti na profili nyonso oyo ezalaki na koboya oyo ya es.',
       envOverrideTitle: 'Mitindo ya env esiti sesyon ya desktop oyo adi.',
-      envOverrideDesc: 'Bikisa OPENAMER_DESKTOP_REMOTE_URL na OPENAMER_DESKTOP_REMOTE_TOKEN mba kota paramɛtriz oyo ka te nsima.',
+      envOverrideDesc:
+        'Bikisa OPENAMER_DESKTOP_REMOTE_URL na OPENAMER_DESKTOP_REMOTE_TOKEN mba kota paramɛtriz oyo ka te nsima.',
       modeTitle: 'Mode ya kɔngɛla',
       localTitle: 'Passerelle ya lokal',
       localDesc: 'Bandanga backend ya OpenAmer ya prive na localhost. Oyo mosi mokuse na ekalaka offline.',
@@ -50,8 +56,10 @@ export const ln = defineLocale({
       inheritDesc: 'ƈopa koboya ya profili oyo na kɔngɛla ya defɔlti.',
       remoteTitle: 'Passerelle ya remote',
       remoteDesc: 'Kɔngɛla yoko ya desktop na backend ya OpenAmer ya remote.',
-      remoteAuthHint: 'Ba gateway ya hosted basalelaka OAuth to kombo mpe password; ba self-hosted bakoki kosalela session token.',
-      cloudDesc: 'Kɔngɛla na OpenAmer Cloud mbala ya moleka na ponɲoma agɛnti oyo kati na kɔnti na yo —无需 URL ya kopya.',
+      remoteAuthHint:
+        'Ba gateway ya hosted basalelaka OAuth to kombo mpe password; ba self-hosted bakoki kosalela session token.',
+      cloudDesc:
+        'Kɔngɛla na OpenAmer Cloud mbala ya moleka na ponɲoma agɛnti oyo kati na kɔnti na yo —无需 URL ya kopya.',
       cloudSignIn: 'Kɔngɛla na OpenAmer Cloud',
       cloudSignedIn: 'Oko kɔngɛlaki na OpenAmer Cloud',
       cloudNeedsSignIn: 'Kɔngɛla na OpenAmer Cloud mba komona agɛnti oyo kati na kɔnti na yo.',
@@ -76,8 +84,9 @@ export const ln = defineLocale({
       applyFailed: 'Kopekola paramètre ya gateway esaluki.',
       saveFailed: 'Kobimisa paramètre ya gateway esaluki.',
       sshTitle: 'Konekta via SSH',
-      sshDesc: 'OpenAmer ebongami na remote via SSH moko ya tunneliya na app oyo — solo ya koboma to bomoko to exponi moto. Ebandi SSH ya clé eshingi na hosti.',
-      sshTrustHint: 'Clé ya hosti ya liboso ezalingi moko ya kondisa; shin\'a eshingi ekobanza.',
+      sshDesc:
+        'OpenAmer ebongami na remote via SSH moko ya tunneliya na app oyo — solo ya koboma to bomoko to exponi moto. Ebandi SSH ya clé eshingi na hosti.',
+      sshTrustHint: "Clé ya hosti ya liboso ezalingi moko ya kondisa; shin'a eshingi ekobanza.",
       sshHostTitle: 'Hosti',
       sshHostDesc: 'user@host, to moko ya aliasi Host originate ~/.ssh/config.',
       sshHostPick: 'Epona hosti…',
@@ -87,7 +96,7 @@ export const ln = defineLocale({
       cloudNoAgents: {
         before: 'Awa nzete agente yo konti nionso. Sala moko ya agente na',
         linkText: 'OpenAmer pɔrtal',
-        after: ', nsima monanga bilei.',
+        after: ', nsima monanga bilei.'
       },
       cloudRefresh: 'Monanga bilei',
       cloudConnect: 'Kanga',
@@ -101,7 +110,8 @@ export const ln = defineLocale({
       cloudConnectedPill: 'Eyangisami',
       cloudAgentProvisioning: 'Kobongola…',
       remoteUrlTitle: 'URL ya mosusu',
-      remoteUrlDesc: 'URL fotowe ya serverye ya tableau de bord ya mosusu. Prefiks dalongi ekwelamawa, oyo naboni /openamer.',
+      remoteUrlDesc:
+        'URL fotowe ya serverye ya tableau de bord ya mosusu. Prefiks dalongi ekwelamawa, oyo naboni /openamer.',
       probing: 'Eketeke boniseli ya poso oyo…',
       probeError: 'Teki te yeba poso oyo yetu. Kontrola URL — metode ya boniseli eyakotambwisa ntanga poso ekopondo.',
       signedIn: 'Oyomi',
@@ -110,9 +120,11 @@ export const ln = defineLocale({
       authTitle: 'Boniseli',
       authSignedInPassword: 'Poso oyo ezwisi lolomɔti mokosi mot de passe. Oyomi; seyon mpiko oyo monanga autɔmatik.',
       authSignedInOauth: 'Poso oyo ezwisi OAuth. Oyomi; seyon mpiko oyo monanga autɔmatik.',
-      authNeedsPassword: 'Poso oyo ezwisi lolomɔti mokosi mot de passe. Yoma mba oyo polongo aplikasyon ya desktop oyo.',
+      authNeedsPassword:
+        'Poso oyo ezwisi lolomɔti mokosi mot de passe. Yoma mba oyo polongo aplikasyon ya desktop oyo.',
       tokenTitle: 'Tokɛn ya seyon',
-      tokenDesc: 'Tokɛn ya seyon ya tableau de bord oyo ekosalamisama na REST mpe WebSocket. Seya tupu mba ukambo tokɛn oyo ekabombwisi.',
+      tokenDesc:
+        'Tokɛn ya seyon ya tableau de bord oyo ekosalamisama na REST mpe WebSocket. Seya tupu mba ukambo tokɛn oyo ekabombwisi.',
       savedToken: 'Bamboyi',
       pasteSessionToken: 'Bimisa tokɛn ya seyon',
       testRemote: 'Yekesela poso ya mosusu',
@@ -124,22 +136,24 @@ export const ln = defineLocale({
       incompleteTitle: 'Poso ya mosusu ekotombwisa',
       incompleteSignIn: 'Banga URL ya mosusu mpe yoma ofu na kozongwisa na mosusu.',
       incompleteToken: 'Banga URL ya mosusu mpe tokɛn ya seyon ofu na kozongwisa na mosusu.',
-      profileConnection: profile => `Yhteyttä käytetään vain, kun ”${profile}” on aktiivinen profiili. Valitse 'Käytä oletusgatewayta' poistaaksesi tämän määrityksen.`,
+      profileConnection: profile =>
+        `Yhteyttä käytetään vain, kun ”${profile}” on aktiivinen profiili. Valitse 'Käytä oletusgatewayta' poistaaksesi tämän määrityksen.`,
       cloudTitle: 'Lipata ya OpenAmer',
       cloudSignInTitle: 'Lipata ya OpenAmer',
       cloudOrgRole: role => `Rooli: ${role}`,
       cloudConnectedTo: name => `Yhdistetty kohteeseen ${name}.`,
       cloudStatusLabel: status => `Ezalela: ${status}`,
       signInWith: provider => `Kirjaudu sisään tunnuksella ${provider}`,
-      authNeedsOauth: provider => `Tämä gateway käyttää OAuthia. Kirjaudu sisään tunnuksella ${provider} valtuuttaaksesi tämän työpöytäsovelluksen.`,
+      authNeedsOauth: provider =>
+        `Tämä gateway käyttää OAuthia. Kirjaudu sisään tunnuksella ${provider} valtuuttaaksesi tämän työpöytäsovelluksen.`,
       existingToken: value => `Nykyinen token ${value}`,
       connectedTo: (baseUrl, version) => `Yhdistetty kohteeseen ${baseUrl}${version ? ` · OpenAmer ${version}` : ''}`,
-      sshReachable: (host, platform) => `Tavoitettavissa: ${host} (${platform}) — OpenAmer löytyi`,
+      sshReachable: (host, platform) => `Tavoitettavissa: ${host} (${platform}) — OpenAmer löytyi`
     },
     keys: {
       loading: 'Chargement des clés API et des identifiants...',
       failedLoad: 'Échec du chargement des clés API',
-      empty: 'Rien n’est encore configuré dans cette catégorie.',
+      empty: 'Rien n’est encore configuré dans cette catégorie.'
     },
     mcp: {
       loading: 'Chargement des serveurs MCP...',
@@ -201,10 +215,11 @@ export const ln = defineLocale({
       catalogInstallStarted: name => `Asennetaan ${name}... vaikuttaa uusiin istuntoihin asennuksen jälkeen.`,
       catalogInstallFailed: name => `Asennus epäonnistui ${name}`,
       catalogEnvPrompt: name => `${name} esengi makambo ya kokɔta`,
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} epelisami`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} epelisami`,
       authenticatedMessage: (server, count) => `${server}: bisaleli ${count}`,
       enableTool: tool => `Ota käyttöön ${tool}`,
-      disableTool: tool => `Poista käytöstä ${tool}`,
+      disableTool: tool => `Poista käytöstä ${tool}`
     },
     closeSettings: 'Seka matendo',
     exportConfig: 'Tolinga config',
@@ -228,11 +243,12 @@ export const ln = defineLocale({
       billing: 'Lisolo la kweka',
       notifications: 'Awali',
       plugins: 'Mibale taba',
-      mcp: 'MCP',
+      mcp: 'MCP'
     },
     plugins: {
       title: 'Mibale taba ya Desktop',
-      blurb: 'Lisolo taba ya UI ebondi na build auwa liboso ya desktop-plugins (OpenAmer). Kukulila liboso lisaloki na moto na biso balingana.',
+      blurb:
+        'Lisolo taba ya UI ebondi na build auwa liboso ya desktop-plugins (OpenAmer). Kukulila liboso lisaloki na moto na biso balingana.',
       openFolder: 'Lisolo ya Mibale taba',
       rescan: 'Lisolo taba',
       reveal: 'Kwisa ya likambo mu manager',
@@ -243,51 +259,53 @@ export const ln = defineLocale({
       kinds: {
         bundled: 'Ebundled',
         disk: 'Pai disque',
-        runtime: 'Na runtime',
+        runtime: 'Na runtime'
       },
       count: n => `${n} etiami`,
-      manage: 'Kogela ba plugin ya agent',
+      manage: 'Kogela ba plugin ya agent'
     },
     notifications: {
       title: 'Bitangami',
-      intro: 'Bitangami asili ya bureau, mosusu na toast-app. Oyo ezali na kila ekoloma — kila ordinateur enso ezali na mikolo yake.',
+      intro:
+        'Bitangami asili ya bureau, mosusu na toast-app. Oyo ezali na kila ekoloma — kila ordinateur enso ezali na mikolo yake.',
       enableAll: 'Yoba bitangami',
       enableAllDesc: 'Bouton principal. Zongola oyo ntungo mokolo ya bitangami oyo nyonso.',
       focusedHint: 'Bitangami ya kamba bifongola kaka OpenAmer ezali na mboko.',
       kinds: {
         approval: {
           label: 'Mokana ya approve',
-          description: 'Baamusi ekoya mokana oyo approve wala reject.',
+          description: 'Baamusi ekoya mokana oyo approve wala reject.'
         },
         input: {
           label: 'Mokana ya kotanga',
-          description: 'OpenAmer atondiki moninga wala ekesela mot de passe wala secret.',
+          description: 'OpenAmer atondiki moninga wala ekesela mot de passe wala secret.'
         },
         turnDone: {
           label: 'Jibu lisusu',
-          description: 'Nzembo ekamelaki OpenAmer ezali na mboko.',
+          description: 'Nzembo ekamelaki OpenAmer ezali na mboko.'
         },
         turnError: {
           label: 'Nkeke',
-          description: 'Nzembo esimisaki na error.',
+          description: 'Nzembo esimisaki na error.'
         },
         backgroundDone: {
           label: 'Mekasa ya mboko esimisiki',
-          description: 'Komanda ya terminal ya background esekola.',
+          description: 'Komanda ya terminal ya background esekola.'
         },
         credits: {
           label: 'Alerte za krediti',
-          description: 'Access ya krediti esimbarisi pe esekola.',
-        },
+          description: 'Access ya krediti esimbarisi pe esekola.'
+        }
       },
       test: 'Tinda notification ya test',
       testTitle: 'OpenAmer',
       testBody: 'Notifications zuko.',
-      testSent: 'Test otindwa. Soko eloko echosalema, chima permissions za notifications za OS na Focus/Do Not Disturb.',
+      testSent:
+        'Test otindwa. Soko eloko echosalema, chima permissions za notifications za OS na Focus/Do Not Disturb.',
       testUnsupported: 'Sistema eyi te supporti notifications ya native.',
       completionSoundTitle: 'Sono ya kumala',
       completionSoundDesc: 'Ezimbaka mboso ya agent esala. Selecta preset pe previza yango hapa.',
-      completionSoundPreview: 'Previza',
+      completionSoundPreview: 'Previza'
     },
     sections: {
       model: 'Modèle',
@@ -297,7 +315,7 @@ export const ln = defineLocale({
       safety: 'Bobongisi',
       memory: 'Mbaso & Mokote',
       voice: 'Bombo',
-      advanced: 'Avansi',
+      advanced: 'Avansi'
     },
     searchPlaceholder: {
       about: 'Kota OpenAmer Desktop',
@@ -305,25 +323,26 @@ export const ln = defineLocale({
       gateway: 'Connexion ya Gateway...',
       keys: 'Pakisa tufa za API...',
       mcp: 'Pakisa serveurs MCP...',
-      sessions: 'Pakisa sesyons ya archive...',
+      sessions: 'Pakisa sesyons ya archive...'
     },
     modeOptions: {
       light: {
         label: 'Mwanga',
-        description: 'Surfaces za desktop za kongala',
+        description: 'Surfaces za desktop za kongala'
       },
       dark: {
         label: 'Nokanda',
-        description: 'Espace ya travail ya bonde ya mwanga komoya',
+        description: 'Espace ya travail ya bonde ya mwanga komoya'
       },
       system: {
         label: 'Système',
-        description: 'Kondza na apareyans ya OS.',
-      },
+        description: 'Kondza na apareyans ya OS.'
+      }
     },
     appearance: {
       title: 'Apareyans',
-      intro: 'Preference zalle zya kolesa za desktop. Mode eli kongala; ndenge eli paleti ya accent na style ya surface ya mbeli.',
+      intro:
+        'Preference zalle zya kolesa za desktop. Mode eli kongala; ndenge eli paleti ya accent na style ya surface ya mbeli.',
       colorMode: 'Mode ya mboko',
       colorModeDesc: 'Salula mode ya mboko ya fixe pe oyo OpenAmer akosala na paramètre ya système.',
       toolViewTitle: 'Kolesa ya Tool Call',
@@ -334,7 +353,8 @@ export const ln = defineLocale({
       backdropTitle: 'Mbande ya maloba',
       backdropDesc: 'Eloko ya statwè oyo ile eye mbande ya maloba.',
       embedsTitle: 'Embèdè li an lînda',
-      embedsDesc: 'Awambe d，过去 esoload tokei siti ya bitatu (YouTube, X, …). Kibali dikotisa placeholder kuntil oyo allowi kekasa; Mbala esoload yango automatiki; Bofunda esepoza bolingo.',
+      embedsDesc:
+        'Awambe d，过去 esoload tokei siti ya bitatu (YouTube, X, …). Kibali dikotisa placeholder kuntil oyo allowi kekasa; Mbala esoload yango automatiki; Bofunda esepoza bolingo.',
       embedsAsk: 'Kibali',
       embedsAlways: 'Mbala',
       embedsOff: 'Bofunda',
@@ -345,7 +365,8 @@ export const ln = defineLocale({
       themeTitle: 'Mokandé ya lokola',
       themeDesc: 'Mikandé ya bureau kaka. Mmode oyo esalami ezali likita.',
       installTitle: 'Kotenga tokei VS Code',
-      installDesc: 'Kopaste ID ya extension Marketplace (ex. dracula-theme.theme-dracula) mpo ya kongola mokandé ya lokola yanga na mikandé ya bureau.',
+      installDesc:
+        'Kopaste ID ya extension Marketplace (ex. dracula-theme.theme-dracula) mpo ya kongola mokandé ya lokola yanga na mikandé ya bureau.',
       installButton: 'Kotenga',
       installing: 'Kotenga…',
       installError: 'Tokotela kotenga mokandé oyo.',
@@ -353,8 +374,10 @@ export const ln = defineLocale({
       importedBadge: 'E importeri',
       pet: {
         title: 'Mbwawa',
-        intro: 'Zwa mwa moke ya animated petdex oyo ekotambola na OpenAmer — ekoluka soki tools ezali kosala, ekosepela soki esali malamu, mpe ekokitisa motema soki ezali na erreur.',
-        restartHint: 'Mbwawa esangi restart mw mopanga — aplika oyo ekoba maloba esalaki na libota oyo feature baddingaki. Funga OpenAmer, songa kofungu, mpe bo归来 kuna.',
+        intro:
+          'Zwa mwa moke ya animated petdex oyo ekotambola na OpenAmer — ekoluka soki tools ezali kosala, ekosepela soki esali malamu, mpe ekokitisa motema soki ezali na erreur.',
+        restartHint:
+          'Mbwawa esangi restart mw mopanga — aplika oyo ekoba maloba esalaki na libota oyo feature baddingaki. Funga OpenAmer, songa kofungu, mpe bo归来 kuna.',
         on: 'Bongo',
         off: 'Bofunda',
         scaleTitle: 'Bocale',
@@ -386,13 +409,14 @@ export const ln = defineLocale({
         adoptFailed: slug => `Ei voitu adoptoida ${slug}`,
         uninstallFailed: slug => `Asennuksen poisto epäonnistui ${slug}`,
         renameFailed: slug => `Nimeäminen epäonnistui ${slug}`,
-        exportFailed: slug => `Vienti epäonnistui ${slug}`,
+        exportFailed: slug => `Vienti epäonnistui ${slug}`
       },
-      uiScaleDesc: (percent: number) => `Skaalaa tekstiä ja ohjaimia koko sovelluksessa. Cmd/Ctrl sekä +, - ja 0 toimivat myös. Nykyinen: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `Skaalaa tekstiä ja ohjaimia koko sovelluksessa. Cmd/Ctrl sekä +, - ja 0 toimivat myös. Nykyinen: ${percent}%.`,
       embedsReset: (count: number) => `Zongisa ${count} oyo endimami ${count === 1 ? 'service' : 'services'}`,
       themeProfileNote: profile => `Tallennettu profiilille ${profile} — jokainen profiili säilyttää oman teemansa.`,
       installPlaceholder: 'mobimisi.bobakisi',
-      installed: name => `Asennettu ”${name}”.`,
+      installed: name => `Asennettu ”${name}”.`
     },
     about: {
       heading: 'OpenAmer Burea',
@@ -419,7 +443,7 @@ export const ln = defineLocale({
       branchCommit: (branch, commit) => `Haara ${branch} · Commit ${commit}`,
       minAgo: count => `Eleki miniti ${count}`,
       hoursAgo: count => `Eleki ngonga ${count}`,
-      daysAgo: count => `Eleki mikolo ${count}`,
+      daysAgo: count => `Eleki mikolo ${count}`
     },
     config: {
       none: 'Noki te',
@@ -435,7 +459,8 @@ export const ln = defineLocale({
       imported: 'Configuration ekotambwisa',
       invalidJson: 'JSON ya configuration invalide',
       keepAwakeTitle: 'Bongoya kompita to moninga',
-      keepAwakeDesc: 'Sala mosala oyo etalala koba to moninga oyo ekotambwisa na fulu, koba mise oyo ekotambwisa na kokima. Écran ekotambwisa komo koka te.',
+      keepAwakeDesc:
+        'Sala mosala oyo etalala koba to moninga oyo ekotambwisa na fulu, koba mise oyo ekotambwisa na kokima. Écran ekotambwisa komo koka te.'
     },
     credentials: {
       pasteKey: 'Kopola ki',
@@ -445,7 +470,7 @@ export const ln = defineLocale({
       remove: 'ƈopa',
       getKey: 'Bolanga miyɔkeyi',
       saving: 'Ko katoma',
-      pasteLabelKey: label => `Liitä ${label}-avain`,
+      pasteLabelKey: label => `Liitä ${label}-avain`
     },
     envActions: {
       credentialActions: 'Akɔsi ya kredensial',
@@ -456,7 +481,7 @@ export const ln = defineLocale({
       replace: 'Susa',
       set: 'Bongya',
       clear: 'Pɨsa',
-      actionsFor: label => `Toiminnot kohteelle ${label}`,
+      actionsFor: label => `Toiminnot kohteelle ${label}`
     },
     model: {
       loading: 'Configuration ya modeli ezali...',
@@ -481,42 +506,43 @@ export const ln = defineLocale({
       tasks: {
         vision: {
           label: 'Boniso',
-          hint: 'Analyse ya buli',
+          hint: 'Analyse ya buli'
         },
         web_extract: {
           label: 'Ekstraction ya web',
-          hint: 'Kusummary ezasi ya peji',
+          hint: 'Kusummary ezasi ya peji'
         },
         compression: {
           label: 'Kompreso',
-          hint: 'Kondense konteksti',
+          hint: 'Kondense konteksti'
         },
         skills_hub: {
           label: 'Hub ya skills',
-          hint: 'Lokutu ya skill',
+          hint: 'Lokutu ya skill'
         },
         approval: {
           label: 'Bokandali',
-          hint: 'Bokandali intelligent automatiki',
+          hint: 'Bokandali intelligent automatiki'
         },
         mcp: {
           hint: 'Envoyi ya boka ya MCP',
-          label: 'MCP',
+          label: 'MCP'
         },
         title_generation: {
           label: 'Kokota titré',
-          hint: 'Titré ya seso',
+          hint: 'Titré ya seso'
         },
         curator: {
           label: 'Mongeli',
-          hint: 'Revizyo ya usage ya skill',
-        },
-      },
+          hint: 'Revizyo ya usage ya skill'
+        }
+      }
     },
     providers: {
       connectAccount: 'Kokota kote ya mbongo',
       haveApiKey: 'Wana API key kende?',
-      intro: 'Kokota na subscription — API key nocombo. OpenAmer etandala proseso ya kokota na browser, hapa kati na aplikasyon.',
+      intro:
+        'Kokota na subscription — API key nocombo. OpenAmer etandala proseso ya kokota na browser, hapa kati na aplikasyon.',
       connected: 'Kokotami',
       collapse: 'Fungba',
       connectAnother: 'Kokota provider mosusu',
@@ -529,33 +555,38 @@ export const ln = defineLocale({
       noKeysMatch: 'Noki provider teyo loloko na moto.',
       localEndpoint: {
         title: 'Endpoint local / ya kizige',
-        description: 'Bondisa OpenAmer na endpoint nokosi oyo ekotambwisa na OpenAI (Zyphra, vLLM, llama.cpp, Ollama, nk.).',
+        description:
+          'Bondisa OpenAmer na endpoint nokosi oyo ekotambwisa na OpenAI (Zyphra, vLLM, llama.cpp, Ollama, nk.).'
       },
       loading: 'Boload providers...',
       removeConfirm: provider => `Poistetaanko ${provider}?`,
       removeExternalGeneric: provider => `${provider} etambwisami na CLI na yango moko — longola yango kuna.`,
       removeKeyManaged: provider => `${provider} ebongisami na fungola ya API. Longola yango na Bafungola ya API.`,
-      removeTerminalConfirm: (provider, command) => `Katkaistaanko yhteys ${provider}? Tämä suorittaa komennon "${command}" terminaalissa tunnisteiden tyhjentämiseksi.`,
+      removeTerminalConfirm: (provider, command) =>
+        `Katkaistaanko yhteys ${provider}? Tämä suorittaa komennon "${command}" terminaalissa tunnisteiden tyhjentämiseksi.`,
       removeTerminalRunning: provider => `Suoritetaan ${provider}-yhteyden katkaisua terminaalissa…`,
       removedMessage: provider => `${provider} elongolami.`,
-      failedRemove: provider => `Poistaminen epäonnistui ${provider}`,
+      failedRemove: provider => `Poistaminen epäonnistui ${provider}`
     },
     sessions: {
       loading: 'Boload seso oyo batimbi…',
       archivedTitle: 'Seso oyo batimbi',
-      archivedIntro: 'Ba chat ya archived efutami na sidebar kasi ba message nyonso ezali. Pesa Ctrl/⌘-click na chat moko na sidebar mpo okitisa yango na archive.',
+      archivedIntro:
+        'Ba chat ya archived efutami na sidebar kasi ba message nyonso ezali. Pesa Ctrl/⌘-click na chat moko na sidebar mpo okitisa yango na archive.',
       emptyArchivedTitle: 'Noki seso oyo batimbi',
       emptyArchivedDesc: 'Tinda seso oyo bompone kino.',
       unarchive: 'Sonta seso',
       deletePermanently: 'Fukuta permanant',
       restored: 'EsONGolami',
       autoArchiveTitle: 'Tinda automatiki bokatali oyo bayebana',
-      autoArchiveDesc: 'Kobombisa masolo oyo otalaki te pene na tango. Masolo ya kokangama ebombisamaka te, mpe eloko moko ebomisamaka te — masolo ya kobombama ekendaka kaka awa.',
+      autoArchiveDesc:
+        'Kobombisa masolo oyo otalaki te pene na tango. Masolo ya kokangama ebombisamaka te, mpe eloko moko ebomisamaka te — masolo ya kobombama ekendaka kaka awa.',
       autoArchiveDaysLabel: 'Bombisa sima ya',
       autoArchiveDaysUnit: 'mikolo ya kozala na mosala te',
       autoArchiveFailed: 'Kobongisa kobombisa otomatiki elungaki te',
       defaultDirTitle: 'Dosie ya proje ya ebandeli',
-      defaultDirDesc: 'Masesio ya sika ebandaka na dosie oyo soki oponi mosusu te. Tiká yango na pamba mpo na kosalela dosie ya ndako na yo.',
+      defaultDirDesc:
+        'Masesio ya sika ebandaka na dosie oyo soki oponi mosusu te. Tiká yango na pamba mpo na kosalela dosie ya ndako na yo.',
       defaultDirUpdated: 'Dosie ya proje ya ebandeli ebongisami — bandá lisolo ya sika (Ctrl/⌘+N) mpo esalela.',
       change: 'Bongola',
       choose: 'Pona',
@@ -568,7 +599,7 @@ export const ln = defineLocale({
       clearDirFailed: 'Kolimwisa dosie ya ebandeli elungaki te',
       messages: count => `${count} ${count === 1 ? 'message' : 'messages'}`,
       deleteConfirm: title => `Poistetaanko "${title}" pysyvästi? Tätä ei voi peruuttaa.`,
-      defaultsTo: label => `Oletusarvo ${label}.`,
+      defaultsTo: label => `Oletusarvo ${label}.`
     },
     toolsets: {
       openamerAuthFailed: 'Kokota na OpenAmer Portal esilaki te',
@@ -602,8 +633,9 @@ export const ln = defineLocale({
         inUse: 'Ezali kosalelama',
         selectedTitle: 'Backend eponami',
         needsSetupHint: 'Okoki kopona backend oyo sikoyo — ba commandes ekosala mabe kino setup esili.',
-        selectedMessage: backend => `Mitindo ya terminale ezali sikoyo kosalema na nzela ya ${backend}. Etali ba session ya sika.`,
-        failedSelect: backend => `Kopona ${backend} esimbi te`,
+        selectedMessage: backend =>
+          `Mitindo ya terminale ezali sikoyo kosalema na nzela ya ${backend}. Etali ba session ya sika.`,
+        failedSelect: backend => `Kopona ${backend} esimbi te`
       },
       loadingConfig: 'Kotinda libongiseli',
       savedTitle: 'Elembo ya bokɔki ebombamaki',
@@ -612,7 +644,8 @@ export const ln = defineLocale({
       notSet: 'Etyami te',
       selectedTitle: 'Mopesi aponami',
       failedLoad: 'Kotinda libongiseli ya bisaleli elungaki te',
-      noProviderOptions: 'Ebongiseli ya bisaleli oyo ezali na maponi ya mopesi te — fungolá yango mpe ekosalela na libongiseli na yo ya lelo.',
+      noProviderOptions:
+        'Ebongiseli ya bisaleli oyo ezali na maponi ya mopesi te — fungolá yango mpe ekosalela na libongiseli na yo ya lelo.',
       noProviders: 'Bapesi bazali te mpo na ebongiseli ya bisaleli oyo lelo.',
       ready: 'Ezali prêt',
       needsSignIn: 'Esengeli kokɔta',
@@ -631,20 +664,22 @@ export const ln = defineLocale({
       selectedMessage: provider => `${provider} ezali sikoyo kosala.`,
       failedSelect: provider => `Valinta epäonnistui ${provider}`,
       openamerAuthNeededMessage: provider => `${provider} ebombami, kasi ekosala kaka soki okoti na Ekuke ya OpenAmer.`,
-      postSetupHint: step => `Tämä taustajärjestelmä vaatii kertaluonteisen asennuksen (${step}). Suoritetaan tällä koneella — voi kestää muutaman minuutin.`,
+      postSetupHint: step =>
+        `Tämä taustajärjestelmä vaatii kertaluonteisen asennuksen (${step}). Suoritetaan tällä koneella — voi kestää muutaman minuutin.`,
       postSetupCompleteMessage: step => `${step} etyami.`,
       postSetupErrorMessage: step => `Tarkista ${step}-loki.`,
       postSetupFailed: step => `Asetuksen ${step} suorittaminen epäonnistui`,
       webSearchActive: backend => `Koluka: ${backend}`,
       webExtractActive: backend => `Puretaan: ${backend}`,
-      webCapabilitySelectedMessage: (provider, capability) => `${provider} etambwisaka sikoyo ${capability} ya Internet.`,
+      webCapabilitySelectedMessage: (provider, capability) =>
+        `${provider} etambwisaka sikoyo ${capability} ya Internet.`,
       failedSelectCapability: provider => `Kobongisa ${provider} elongi te`,
       modelCount: count => `Modele ${count}${count === 1 ? '' : 's'}`,
       modelSelectedMessage: model => `${model} esalelaka na biteni ya sika ya mosala.`,
-      failedSelectModel: model => `Kopona ${model} esimbi te`,
+      failedSelectModel: model => `Kopona ${model} esimbi te`
     },
     fieldLabels: FIELD_LABELS,
-    fieldDescriptions: FIELD_DESCRIPTIONS,
+    fieldDescriptions: FIELD_DESCRIPTIONS
   },
   common: {
     error: 'Lisukí',
@@ -685,7 +720,7 @@ export const ln = defineLocale({
     delete: 'Futa',
     docs: 'Mikanda',
     done: 'Oyo',
-    tryHint: term => `Kokeile ”${term}”`,
+    tryHint: term => `Kokeile ”${term}”`
   },
   fileMenu: {
     revealFinder: 'Kóna Finder',
@@ -700,7 +735,7 @@ export const ln = defineLocale({
     renameLabel: 'Bokono bia',
     deleteBody: 'Esopela kina ya tieux — boningi bokotabela yo kuna.',
     pathCopied: 'Nzela ekopola',
-    deleteTitle: name => `Poistetaanko ${name}?`,
+    deleteTitle: name => `Poistetaanko ${name}?`
   },
   boot: {
     errors: {
@@ -710,20 +745,22 @@ export const ln = defineLocale({
       backgroundExited: 'Masuku ya OpenAmer esilituki.',
       backgroundExitedDuringStartup: 'Masuku ya OpenAmer esilituki nkembo ya kobanda.',
       backendStopped: 'Serevisi esilituki.',
-      desktopBootFailed: 'Kobanda ya desktop eswangisaki.',
+      desktopBootFailed: 'Kobanda ya desktop eswangisaki.'
     },
     failure: {
       title: 'OpenAmer ála kóla',
-      description: 'Gateway ya bakwadi balisá okóna. Coba motóbá ya recovery ba bino. Yo kóna lisusu ya chats ése ya settings.',
+      description:
+        'Gateway ya bakwadi balisá okóna. Coba motóbá ya recovery ba bino. Yo kóna lisusu ya chats ése ya settings.',
       remoteTitle: 'Sign-in ya gateway remote keli',
-      remoteDescription: 'Session ya gateway remote yá kóla. Sign-in kóna kóla. Yo kóna lisusu ya chats ése ya settings.',
+      remoteDescription:
+        'Session ya gateway remote yá kóla. Sign-in kóna kóla. Yo kóna lisusu ya chats ése ya settings.',
       retry: 'Kóna',
       repairInstall: 'Installer ya réparation',
       useLocalGateway: 'Liya gateway local',
       gatewaySettings: 'Setting ya gateway',
       back: 'Dosá',
       openLogs: 'Lisá logs',
-      repairHint: 'Réparation ré-run l\'installer lisóna lisusu ya motóbá sur machine fraîche.',
+      repairHint: "Réparation ré-run l'installer lisóna lisusu ya motóbá sur machine fraîche.",
       signOutAndSignIn: 'Déconnexion & connexion',
       remoteFailureHint: 'Kóna URL ya gateway na sign-in sous setting ya gateway, ou liya gateway local.',
       hideRecentLogs: 'Cachá logs récents',
@@ -735,8 +772,9 @@ export const ln = defineLocale({
       signInFailed: 'Kokota esali',
       signInToRemoteGateway: 'Kokota na gateway ya koyoka',
       identityProvider: 'moponolo wako wa identite',
-      remoteSignInHint: signInLabel => `Kirjautuu ulos tallennetusta etäselainistunnosta ja avaa sitten ${signInLabel}. Käytä paikallista gatewayta vaihtaaksesi sisäänrakennettuun taustajärjestelmään.`,
-      signInWithProvider: provider => `Kirjaudu sisään tunnuksella ${provider}`,
+      remoteSignInHint: signInLabel =>
+        `Kirjautuu ulos tallennetusta etäselainistunnosta ja avaa sitten ${signInLabel}. Käytä paikallista gatewayta vaihtaaksesi sisäänrakennettuun taustajärjestelmään.`,
+      signInWithProvider: provider => `Kirjaudu sisään tunnuksella ${provider}`
     },
     ready: 'OpenAmer Desktop ebangi',
     steps: {
@@ -744,9 +782,9 @@ export const ln = defineLocale({
       loadingSettings: 'Kalamu mibongisi ya OpenAmer',
       loadingSessions: 'Kalamu mikolo ya mbale',
       startingDesktopConnection: 'Kobanda kokembana na desktop',
-      startingOpenAmerDesktop: 'OpenAmer Desktop ebanda…',
+      startingOpenAmerDesktop: 'OpenAmer Desktop ebanda…'
     },
-    desktopBootFailedWithMessage: message => `Työpöydän käynnistys epäonnistui: ${message}`,
+    desktopBootFailedWithMessage: message => `Työpöydän käynnistys epäonnistui: ${message}`
   },
   titlebar: {
     showSidebar: 'Lisá liboso',
@@ -766,7 +804,7 @@ export const ln = defineLocale({
     layoutEditorTitle: 'Mwandisi ya disposition — ⌘-click esekela lisusu.',
     minimize: 'Katakisa',
     maximize: 'Kotalisa',
-    closeWindow: 'Kofuta',
+    closeWindow: 'Kofuta'
   },
   keybinds: {
     title: 'Atalako ya clavier',
@@ -852,7 +890,7 @@ export const ln = defineLocale({
       'profile.switch.5': 'Sala profil 5',
       'profile.switch.6': 'Sala profil 6',
       'profile.switch.7': 'Sala profil 7',
-      'profile.switch.8': 'Sala profil 8',
+      'profile.switch.8': 'Sala profil 8'
     },
     set: 'lisilo',
     categories: {
@@ -860,10 +898,10 @@ export const ln = defineLocale({
       profiles: 'miprof',
       session: 'sessi',
       navigation: 'kaka',
-      view: 'lukole',
+      view: 'lukole'
     },
     subtitle: open => `Klikkaa pikanäppäintä määrittääksesi sen uudelleen · ${open} avaa tämän paneelin uudelleen.`,
-    conflictWith: label => `Määritetty myös näppäimelle ”${label}”`,
+    conflictWith: label => `Määritetty myös näppäimelle ”${label}”`
   },
   language: {
     label: 'Lingála',
@@ -872,7 +910,7 @@ export const ln = defineLocale({
     saveError: 'Lingála likayó lisá',
     switchTo: 'Kolinga lingála',
     searchPlaceholder: 'Liboka lingála…',
-    noResults: 'Lingála balisá',
+    noResults: 'Lingála balisá'
   },
   notifications: {
     region: 'Mbokani',
@@ -884,7 +922,8 @@ export const ln = defineLocale({
     copyDetail: 'Kokopola mbotama',
     copyDetailFailed: 'Nasekula kokopola mbotama ya mbokani',
     backendOutOfDateTitle: 'Backend esili',
-    backendOutOfDateMessage: 'Backend wako wa OpenAmer esili kulamba build ya desktop ye minala mpe ekosala ndeosala. Sorola OpenAmer mpe ekotana.',
+    backendOutOfDateMessage:
+      'Backend wako wa OpenAmer esili kulamba build ya desktop ye minala mpe ekosala ndeosala. Sorola OpenAmer mpe ekotana.',
     installMethodUnsupportedTitle: 'N soki installation ekotambwisa',
     updateOpenAmer: 'Sorola OpenAmer',
     updateReadyTitle: 'Sorola esala',
@@ -893,11 +932,12 @@ export const ln = defineLocale({
       elevenLabsNeedsKey: 'ElevenLabs STT elambai ELEVENLABS_API_KEY.',
       elevenLabsRejectedKey: 'ElevenLabs es rejecti key ya API (401).',
       gatewayAuthFailed: 'Kondimona ya gateway esali — tala API_SERVER_KEY wako.',
-      methodNotAllowed: 'Backend ya desktop es rejecti request yangi (405 Method Not Allowed ekotambwisa). Bobola OpenAmer Desktop.',
+      methodNotAllowed:
+        'Backend ya desktop es rejecti request yangi (405 Method Not Allowed ekotambwisa). Bobola OpenAmer Desktop.',
       microphonePermission: 'Permission ya microphone ekabanzaki.',
       openaiRejectedApiKey: 'OpenAI es rejecti key ya API.',
       openaiTtsNeedsKey: 'OpenAI TTS elambai VOICE_TOOLS_OPENAI_KEY na OPENAI_API_KEY.',
-      openaiRejectedApiKeyWithStatus: status => `OpenAI hylkäsi API-avaimen (${status} invalid_api_key).`,
+      openaiRejectedApiKeyWithStatus: status => `OpenAI hylkäsi API-avaimen (${status} invalid_api_key).`
     },
     voice: {
       configureSpeechToText: 'Yekola speech-to-text mpe esala na voice mode.',
@@ -916,7 +956,7 @@ export const ln = defineLocale({
       transcriptionFailed: 'Kandika transcription ya voix es faili',
       transcriptionUnavailable: 'Nyo transcription vocale mona te.',
       tryRecordingAgain: 'Bongisa recording yango.',
-      unavailable: 'Voice disponible te',
+      unavailable: 'Voice disponible te'
     },
     native: {
       approvalTitle: 'Esangi approval',
@@ -929,10 +969,10 @@ export const ln = defineLocale({
       backgroundFailedTitle: 'Travail ya fond esekwang',
       creditsTitle: 'Kredi',
       approveAction: 'Ndima',
-      rejectAction: 'Boya',
+      rejectAction: 'Boya'
     },
     more: count => `${count} mosusu ${count === 1 ? 'notification' : 'notifications'}`,
-    updateReadyMessage: count => `Mbongwana ya sika ${count}${count === 1 ? '' : 's'} ezali.`,
+    updateReadyMessage: count => `Mbongwana ya sika ${count}${count === 1 ? '' : 's'} ezali.`
   },
   billingBlock: {
     titleOpenamer: 'Kredi ya OpenAmer esili.',
@@ -940,7 +980,7 @@ export const ln = defineLocale({
     openBilling: 'Yekola facturation',
     addCredits: 'Bongisa kredi',
     dismiss: 'Bimisa',
-    titleProvider: provider => `Krediitit lopussa — ${provider}`,
+    titleProvider: provider => `Krediitit lopussa — ${provider}`
   },
   composer: {
     promptSnippets: 'Boole ya likita…',
@@ -953,19 +993,20 @@ export const ln = defineLocale({
     snippets: {
       codeReview: {
         label: 'Kengaya kode',
-        description: 'Kengaya kosala oyo ka bwoyoto oyo ekotambwisa, bope ekotambwisa mitilinga misinga, na kozambwisa teste.',
-        text: 'Mokula kengaya oyo etandambwisa mbuki, regressions, na teste misinga.',
+        description:
+          'Kengaya kosala oyo ka bwoyoto oyo ekotambwisa, bope ekotambwisa mitilinga misinga, na kozambwisa teste.',
+        text: 'Mokula kengaya oyo etandambwisa mbuki, regressions, na teste misinga.'
       },
       implementationPlan: {
         label: 'Plan ya bosaliso',
         description: 'Yota nzela ya kosala nyonso ya kode oyo mosala ekotanga.',
-        text: 'Mokula yota plan ya bosaliso oyo mokoteye ya kode ya boninga.',
+        text: 'Mokula yota plan ya bosaliso oyo mokoteye ya kode ya boninga.'
       },
       explainThis: {
         label: 'Explique oyo',
         description: 'Tantara nzela oyo kode oyo ekosala na tambisa mikanda ya nt important.',
-        text: 'Mokula explique oyo ekosala na pointa mime na mikanda ya nt important.',
-      },
+        text: 'Mokula explique oyo ekosala na pointa mime na mikanda ya nt important.'
+      }
     },
     helpFooter: 'kofungola paneli mobimba · backspace ekokanga',
     commandDescs: {
@@ -974,7 +1015,7 @@ export const ln = defineLocale({
       '/resume': 'kokoba session ya liboso',
       '/details': 'kokamba niveau ya detail ya transcript',
       '/copy': 'kopieda selection to message ya nsuka ya assistant',
-      '/quit': 'kobima na OpenAmer',
+      '/quit': 'kobima na OpenAmer'
     },
     hotkeyDescs: {
       'composer.mention': 'kosalela fichiers, dossiers, URL, git',
@@ -984,7 +1025,7 @@ export const ln = defineLocale({
       'composer.sendQueued': 'tinda tour oyo elandi na file',
       'keybinds.openPanel': 'ba raccourcis nionso ya clavier',
       'composer.cancel': 'kanga popover · kokata run',
-      'composer.history': 'kobalusa popover / historique',
+      'composer.history': 'kobalusa popover / historique'
     },
     attachUrlTitle: 'Kobakisa URL',
     attachUrlDesc: 'OpenAmer akoluka page mpe akobakisa yango lokola contexte ya tour oyo.',
@@ -1002,7 +1043,8 @@ export const ln = defineLocale({
     queueResume: 'Koba',
     queueResumeTip: 'Ekatami na Stop — koba kotinda ba tours ya file',
     queueStuckTitle: 'Message ya file etindami te',
-    queueStuckBody: 'Tour ya file ezalaki kokufa ntango na ntango na kotinda. Ezali naino na file — meka kotinda yango lisusu.',
+    queueStuckBody:
+      'Tour ya file ezalaki kokufa ntango na ntango na kotinda. Ezali naino na file — meka kotinda yango lisusu.',
     previewUnavailable: 'Preview ezali te',
     dictating: 'Kokoma na mongongo',
     preparingAudio: 'Kobongisa audio',
@@ -1019,20 +1061,20 @@ export const ln = defineLocale({
     newSessionPlaceholders: [
       'Tozali kotonga nini?',
       'Pesa OpenAmer mosala',
-      "Nini ezali na motema na yo?",
+      'Nini ezali na motema na yo?',
       'Limbisa mposa na yo',
       'Tokosala nini?',
       'Tuna eloko nyonso',
-      'Banda na mokano',
+      'Banda na mokano'
     ],
     followUpPlaceholders: [
       'Tinda nsango ya kolanda',
       'Bakisa ndimbola',
       'Bongisa kosenga',
-      "Nini ekoya?",
+      'Nini ekoya?',
       'Koba',
       'Pusa yango koleka',
-      'Bongisa to koba',
+      'Bongisa to koba'
     ],
     startVoice: 'Banda lisolo ya mongóngó',
     queueMessage: 'Tia nsango na molɔngɔ́',
@@ -1073,7 +1115,7 @@ export const ln = defineLocale({
     folder: 'Dosiye…',
     images: 'Bifoto…',
     pasteImage: 'Kobaka foto',
-    url: 'URL…',
+    url: 'URL…'
   },
   statusStack: {
     agents: 'Mote',
@@ -1113,7 +1155,8 @@ export const ln = defineLocale({
       openPr: 'Fungola PR',
       ghMissing: 'Instalɛ GitHub CLI (gh) oyo kota ndako mpe fungola PR',
       agentShip: 'Luka OpenAmer na fungola PR',
-      agentShipPrompt: 'Talala mbongolo ya posho, komita yango na meseji conventional-commit ya boye, push branshi, kyo fungola pull request.',
+      agentShipPrompt:
+        'Talala mbongolo ya posho, komita yango na meseji conventional-commit ya boye, push branshi, kyo fungola pull request.',
       newBranch: 'Branshi ya boye',
       worktrees: 'Mik misuka',
       changed: count => `${count} ebongwani`,
@@ -1122,12 +1165,12 @@ export const ln = defineLocale({
       close: 'Kofunga',
       branchOffFrom: base => `Tongo ya sika kobanda na ${base}`,
       switchTo: branch => `Kokende na ${branch}`,
-      switchFailed: branch => `Ekoki kokende na ${branch} te`,
+      switchFailed: branch => `Ekoki kokende na ${branch} te`
     },
     background: count => `${count} Sima`,
     subagents: count => `${count} Aagent moke${count === 1 ? '' : 's'}`,
     todos: (done, total) => `Misala ${done}/${total}`,
-    exit: code => `kobima ${code}`,
+    exit: code => `kobima ${code}`
   },
   onboarding: {
     signInFailed: 'Kondwisa ngalé esalée. Koba mboka lisusu.',
@@ -1146,7 +1189,7 @@ export const ln = defineLocale({
     free: 'Mboka',
     change: 'K赞助',
     startChatting: 'Bandá',
-    headerTitle: "Tóbandisa misala na yo na OpenAmer Agent",
+    headerTitle: 'Tóbandisa misala na yo na OpenAmer Agent',
     headerDesc: 'Connecta model provider mpo na kobanda kosolola. Option mingi ezali ya kokitisa mwa moke.',
     preparingInstall: 'OpenAmer ezali kosilisa installation. Yango ekutaka mwa moke na mbala ya liboso.',
     starting: 'Kobandisa OpenAmer…',
@@ -1154,7 +1197,7 @@ export const ln = defineLocale({
     collapse: 'Kofukama',
     otherProviders: 'Ba providers mosusu',
     haveApiKey: 'Nazali na API key',
-    chooseLater: "Nakokama kokama provider na nsima",
+    chooseLater: 'Nakokama kokama provider na nsima',
     recommended: 'Epesami',
     connected: 'Ekangami',
     featuredPitch: 'Subscription moko, model 300+ — nzela ya malamu mpo na kokendisa OpenAmer',
@@ -1163,28 +1206,29 @@ export const ln = defineLocale({
     apiKeyOptions: {
       fireworks: {
         short: 'API ya model ya moto',
-        description: 'Accès direct na ba models ekongama na Fireworks AI.',
+        description: 'Accès direct na ba models ekongama na Fireworks AI.'
       },
       openrouter: {
         short: 'key moko, model mingi',
-        description: 'Ekongisaka model nkama na key moko. Default ya malamu mpo na installation ya sika.',
+        description: 'Ekongisaka model nkama na key moko. Default ya malamu mpo na installation ya sika.'
       },
       openai: {
         short: 'Ba model ya classe GPT',
-        description: 'Accès direct na ba model ya OpenAI.',
+        description: 'Accès direct na ba model ya OpenAI.'
       },
       gemini: {
         short: 'Ba model ya Gemini',
-        description: 'Accès direct na ba model ya Google Gemini.',
+        description: 'Accès direct na ba model ya Google Gemini.'
       },
       xai: {
         short: 'Ba model ya Grok',
-        description: 'Accès direct na ba model ya xAI Grok.',
+        description: 'Accès direct na ba model ya xAI Grok.'
       },
       local: {
         short: 'azohostela moko',
-        description: 'Tindela OpenAmer na endpoint ya local to self-hosted oyo ekokisana na OpenAI (vLLM, llama.cpp, Ollama, etc).',
-      },
+        description:
+          'Tindela OpenAmer na endpoint ya local to self-hosted oyo ekokisana na OpenAI (vLLM, llama.cpp, Ollama, etc).'
+      }
     },
     backToSignIn: 'Zonga na sign in',
     getKey: 'Zwa key',
@@ -1197,7 +1241,7 @@ export const ln = defineLocale({
     flowSubtitles: {
       pkce: 'Ekofungola browser na yo mpo na kosign in, mpe ekokoba awa',
       device_code: 'Ekofungola page ya vérification na browser na yo — OpenAmer ekoconnecta automatically',
-      external: 'Sign in mbala moko na terminal na yo, mpe zonga mpo na kosolola',
+      external: 'Sign in mbala moko na terminal na yo, mpe zonga mpo na kosolola'
     },
     startingSignIn: provider => `Kobandisa sign-in mpo na ${provider}...`,
     verifyingCode: provider => `Kovérifier code na yo na ${provider}...`,
@@ -1205,12 +1249,14 @@ export const ln = defineLocale({
     connectedPicking: provider => `${provider} ekokangami. Ezali kopona modɛlɛ ya ebandeli...`,
     signInWith: provider => `Sign in na ${provider}`,
     openedBrowser: provider => `Tofungole ${provider} na browser na yo.`,
-    autoBrowser: provider => `Tofungole ${provider} na browser na yo. Autorisa OpenAmer kuna mpe okoconnecta automatically — eloko moko te ya kokopia to paste.`,
-    externalPending: provider => `${provider} ekɔtaka na CLI na yango moko. Salá komando oyo na esika ya komando, sima zonga mpe pona "Nakɔti":`,
+    autoBrowser: provider =>
+      `Tofungole ${provider} na browser na yo. Autorisa OpenAmer kuna mpe okoconnecta automatically — eloko moko te ya kokopia to paste.`,
+    externalPending: provider =>
+      `${provider} ekɔtaka na CLI na yango moko. Salá komando oyo na esika ya komando, sima zonga mpe pona "Nakɔti":`,
     deviceCodeOpened: provider => `Tofungole ${provider} na browser na yo. Tíaka code oyo kuna:`,
     pro: 'Ya Mosala',
     price: (input, output) => `${input} kokɔta / ${output} kobima na Mtok`,
-    docs: provider => `${provider} mikanda`,
+    docs: provider => `${provider} mikanda`
   },
   modelPicker: {
     title: 'Nyangisa modèle',
@@ -1226,13 +1272,13 @@ export const ln = defineLocale({
     freeTier: 'Niveau ya mboka',
     priceTitle: 'Prix ya entrada na sortie kwa kati ya milione ya token',
     wasPrice: 'eza',
-    pro: 'Ya Mosala',
+    pro: 'Ya Mosala'
   },
   modelVisibility: {
     title: 'Modèle',
     search: 'Search modèle',
     noAuthenticatedProviders: 'Motambwisi teyimbu moko ya kondwisa.',
-    addProvider: 'Yongeza motambwisi…',
+    addProvider: 'Yongeza motambwisi…'
   },
   shell: {
     windowControls: 'Kontroli ya monzindo',
@@ -1243,7 +1289,7 @@ export const ln = defineLocale({
       noModels: 'Modèle teyimbu',
       editModels: 'Bongola Models…',
       refreshModels: 'Yamba Model',
-      fast: 'Kasi',
+      fast: 'Kasi'
     },
     statusbar: {
       contextUsagePanel: {
@@ -1255,19 +1301,21 @@ export const ln = defineLocale({
           memory: 'Memori',
           rules: 'Makambo ya mibeko',
           skills: 'Mayele',
-          subagent_definitions: 'Boyekoli ya subagent',
+          subagent_definitions: 'Boyekoli ya subagent'
         },
         empty: 'Data ya contexte ezali nanu te',
         loading: 'Kofungola bokabwani…',
         title: 'Bosaleli ya contexte',
         percentFull: percent => `${percent}% Ekokí`,
-        tokenSummary: (used, max) => `${used} / ${max} Ba token`,
+        tokenSummary: (used, max) => `${used} / ${max} Ba token`
       },
       openContextUsage: 'Fungola bokabwani ya bosaleli ya contexte',
       session: 'Sesio',
       runtimeSessionElapsed: 'Ntango ya sesio eleki',
-      yoloOn: 'YOLO ezali — ezali kondimela noki bakomande ya likama. Finá mpo kozimisa yango. Shift+click ebongolaka yango na mokili mobimba.',
-      yoloOff: 'YOLO ezali kozimisami — finá mpo kondimela noki bakomande ya likama. Shift+click ebongolaka yango na mokili mobimba.',
+      yoloOn:
+        'YOLO ezali — ezali kondimela noki bakomande ya likama. Finá mpo kozimisa yango. Shift+click ebongolaka yango na mokili mobimba.',
+      yoloOff:
+        'YOLO ezali kozimisami — finá mpo kondimela noki bakomande ya likama. Shift+click ebongolaka yango na mokili mobimba.',
       modelNone: 'ezali te',
       noModel: 'modelo ezali te',
       switchModel: 'Bongola modelo',
@@ -1318,7 +1366,7 @@ export const ln = defineLocale({
       currentTurnElapsed: 'Mokolo ya sika esili',
       contextUsage: 'Botúmí ya context',
       modelTitle: (provider, model) => `Modɛlɛ · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
     },
     modelOptions: {
       noOptions: 'Ezali na option moko te mpo na model oyo',
@@ -1334,7 +1382,7 @@ export const ln = defineLocale({
       max: 'Maksimom',
       ultra: 'Ya Likoló',
       updateFailed: 'Kozongisa model ekwei',
-      fastFailed: 'Kozongisa fast mode ekwei',
+      fastFailed: 'Kozongisa fast mode ekwei'
     },
     gatewayMenu: {
       gateway: 'Nzelá ya kokɔta',
@@ -1349,7 +1397,7 @@ export const ln = defineLocale({
       connection: label => `Kokanisela: ${label}`,
       recentActivity: 'Misala ya sika',
       viewAllLogs: 'Tala logs nyonso →',
-      messagingPlatforms: 'Plateforme ya messaging',
+      messagingPlatforms: 'Plateforme ya messaging'
     },
     approvalMode: {
       title: 'Mode ya kopesa mibali',
@@ -1359,8 +1407,8 @@ export const ln = defineLocale({
       smart: 'Mayele',
       smartDescription: 'Tala misala mpe tuna soki esengeli',
       off: 'Te',
-      offDescription: 'Kosalisa kozongisa mibali te',
-    },
+      offDescription: 'Kosalisa kozongisa mibali te'
+    }
   },
   updates: {
     stages: {
@@ -1375,7 +1423,7 @@ export const ln = defineLocale({
       done: 'Kota ebetu',
       manual: 'Kota terminali',
       guiSkew: 'Kota app ya desktop',
-      error: 'Kota esimbi',
+      error: 'Kota esimbi'
     },
     checking: 'Talala kota…',
     checkFailedTitle: 'Ndal未能 komona kota',
@@ -1398,12 +1446,15 @@ export const ln = defineLocale({
     manualBody: 'Ofungoli OpenAmer na command line, mpo na yango updates esalema kuna. Baka oyo na terminal na yo:',
     manualPickedUp: 'OpenAmer ekozwa version ya sika mbala ekoyeba sika yo efungoli yango.',
     guiSkewTitle: 'Update app ya desktop',
-    guiSkewBody: 'Backend esalami, kasi app ya desktop ekongwana te. Update tolinga OpenAmer desktop app (AppImage / .deb / .rpm na yo) mpo ekongwana.',
+    guiSkewBody:
+      'Backend esalami, kasi app ya desktop ekongwana te. Update tolinga OpenAmer desktop app (AppImage / .deb / .rpm na yo) mpo ekongwana.',
     copy: 'Kopa',
     copied: 'Ekopié',
     done: 'Esili',
-    applyingBody: 'OpenAmer updater ekofungola window na yango mpe ekofungola OpenAmer mbala ekosila. S’il vous plaît, efungola OpenAmer yo moko ntango ezali kosala update.',
-    applyingBodyBackend: 'Backend ya mosika ezali kosala update mpe ekobanda lisusu. OpenAmer ekobongisa connection mbala ekozonga.',
+    applyingBody:
+      'OpenAmer updater ekofungola window na yango mpe ekofungola OpenAmer mbala ekosila. S’il vous plaît, efungola OpenAmer yo moko ntango ezali kosala update.',
+    applyingBodyBackend:
+      'Backend ya mosika ezali kosala update mpe ekobanda lisusu. OpenAmer ekobongisa connection mbala ekozonga.',
     applyingClose: 'Window oyo ekofungama ntango update ezali kosala, nsima OpenAmer ekofungama moko.',
     errorTitle: 'Update esili te',
     errorBody: 'Ezali mabe te — eloko moko te ekotelemi. Okoki kozela lisusu sikoyo.',
@@ -1414,12 +1465,13 @@ export const ln = defineLocale({
       restarting: 'Backend ezali kobanda lisusu mpo na update…',
       notAvailable: 'Update ezali te mpo na backend oyo.',
       failed: 'Update ya backend ekimi.',
-      noReturn: 'Backend ezongani te. Update ekoki kosila te — tala backend host.',
+      noReturn: 'Backend ezongani te. Update ekoki kosila te — tala backend host.'
     },
     appErrors: {
-      updateLocked: 'Update ekimi: window mosusu ya OpenAmer to terminal oyo ezali kosala openamer efungoli yango. Funga yango mpe sala lisusu.',
-      updateFailed: 'Update esili te. Ezali mabe te — eloko moko te ekotelemi. Okoki kozela lisusu sikoyo.',
-    },
+      updateLocked:
+        'Update ekimi: window mosusu ya OpenAmer to terminal oyo ezali kosala openamer efungoli yango. Funga yango mpe sala lisusu.',
+      updateFailed: 'Update esili te. Ezali mabe te — eloko moko te ekotelemi. Okoki kozela lisusu sikoyo.'
+    }
   },
   desktop: {
     deleteFailed: 'Longola lokotela',
@@ -1427,7 +1479,8 @@ export const ln = defineLocale({
     archiveFailed: 'Ezara lokotela',
     cwdChangeFailed: 'Kakombola eteyamboli mosala lokotela',
     cwdStagedTitle: 'Eteyamboli mosala lokotela ekomboli',
-    cwdStagedMessage: 'Sala ko restartiser backend ya desktop molakaka eteyamboli mosala lokotela na session oyo aktifi.',
+    cwdStagedMessage:
+      'Sala ko restartiser backend ya desktop molakaka eteyamboli mosala lokotela na session oyo aktifi.',
     modelSwitchFailed: 'Kakombolo modèle lokotela',
     sessionExported: 'Session exporti',
     sessionExportFailed: 'Kweza session ekotela',
@@ -1452,7 +1505,7 @@ export const ln = defineLocale({
       timedOut: 'Kozoteza gateway. `openamer gateway` ezali?',
       success: platform => `Atikaki na ${platform}. Zonga awa na ntango nyonso.`,
       systemNote: platform => `↻ Atikaki na ${platform} — zonga awa na ntango nyonso.`,
-      failed: error => `Handoff ekwei: ${error}`,
+      failed: error => `Handoff ekwei: ${error}`
     },
     audioReadFailed: 'Ekoki kotanga audio oyo ekatisami tɛ̂',
     sessionUnavailable: 'Session ezali te',
@@ -1468,7 +1521,8 @@ export const ln = defineLocale({
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} mpo na session oyo`,
     yoloTitle: 'YOLO',
     yoloToggleFailed: 'Ekoki te kobongola YOLO',
-    profileStatus: current => `Profil: ${current}. Salela /profile <name> to esaleli ya kopona "Session ya sika" mpo na kobanda lisolo na profil mosusu.`,
+    profileStatus: current =>
+      `Profil: ${current}. Salela /profile <name> to esaleli ya kopona "Session ya sika" mpo na kobanda lisolo na profil mosusu.`,
     unknownProfile: 'Profil eyebani te',
     noProfileNamed: (target, available) => `Profil oyo ebengami "${target}" ezali te. Oyo ezali: ${available}`,
     newChatsProfile: name => `Masolo ya sika ekosalela profil ${name}.`,
@@ -1478,8 +1532,9 @@ export const ln = defineLocale({
     regenerateFailed: 'Kobimisa lisusu ekoki te',
     editFailed: 'Kobongisa ekoki te',
     resumeFailed: 'Kozongela ekoki te',
-    resumeStrandedTitle: "Ekoki te kokotisa session oyo",
-    resumeStrandedBody: 'Likambo ya kokutana na session oyo ekwei mpe mibongiseli ya automatic esili. Tala soki gateway ezali kosala, mpe zonga lisusu.',
+    resumeStrandedTitle: 'Ekoki te kokotisa session oyo',
+    resumeStrandedBody:
+      'Likambo ya kokutana na session oyo ekwei mpe mibongiseli ya automatic esili. Tala soki gateway ezali kosala, mpe zonga lisusu.',
     resumeRetry: 'Zonga lisusu',
     nothingToBranch: 'Eloko moko te ya kokabola',
     branchNeedsChat: 'Banda to kokobisa lisusu lisolo liboso ya kokabola.',
@@ -1488,31 +1543,31 @@ export const ln = defineLocale({
     branchNoText: 'Message oyo eza na texte te ya kokabola.',
     branchTitle: n => `Draft: Kokabola #${n}`,
     branchFailed: 'Kokabola ekwei',
-    downloadImage: 'Telecharger image',
+    downloadImage: 'Telecharger image'
   },
   errors: {
     genericFailure: 'Kosa moninga',
     boundaryTitle: 'Koba moninga na interface',
     boundaryDesc: 'Vue moninga erreur inattendue. Discussions na paramètres na yo te 安全.',
     reloadWindow: 'Recharger fenêtre',
-    openLogs: 'Zamba ba journal',
+    openLogs: 'Zamba ba journal'
   },
   ui: {
     search: {
-      clear: 'Effacer recherche',
+      clear: 'Effacer recherche'
     },
     pagination: {
       label: 'Pagination',
       previous: 'Précédent',
       previousAria: 'Ye page précédente',
       next: 'Suivant',
-      nextAria: 'Ye page suivante',
+      nextAria: 'Ye page suivante'
     },
     sidebar: {
       title: 'Barre latérale',
       description: 'Emonisaka sidebar ya mobile.',
-      toggle: 'Emonisa to bomba Sidebar.',
-    },
+      toggle: 'Emonisa to bomba Sidebar.'
+    }
   },
   skills: {
     tabSkills: 'Mayele',
@@ -1541,7 +1596,7 @@ export const ln = defineLocale({
       trust: {
         builtin: 'ya kati',
         trusted: 'ya kolikya',
-        community: 'ya bato',
+        community: 'ya bato'
       },
       verdictSafe: 'Libaku te',
       verdictCaution: 'Keba',
@@ -1563,13 +1618,14 @@ export const ln = defineLocale({
       connectingHubs: 'Kosangana na ba Hub ya mayele...',
       connectedHubs: 'Ba Hub oyo esangani:',
       featured: 'Mayele eponami',
-      landingHint: 'Luka na Hub mpo na kotala mayele oyo ekoki kobakama uta na index officiel, GitHub, mpe ba source ya communauté.',
+      landingHint:
+        'Luka na Hub mpo na kotala mayele oyo ekoki kobakama uta na index officiel, GitHub, mpe ba source ya communauté.',
       noResults: 'Mayele oyo ekokani ekutani na Hub te.',
       resultCount: (count, ms) => `${count} mbano${count === 1 ? '' : 's'}${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `Ntango esili: ${sources}`,
       findings: count => `${count} eloko ezwami${count === 1 ? '' : 's'}`,
       installStarted: name => `Kotya ${name}...`,
-      uninstallStarted: name => `Kolongola ${name}...`,
+      uninstallStarted: name => `Kolongola ${name}...`
     },
     noSkillsTitle: 'Mayele ekutani te',
     noSkillsDesc: 'Meka koluka na ndenge ya monene to na kategori mosusu.',
@@ -1578,7 +1634,8 @@ export const ln = defineLocale({
     noDescription: 'Ndimbola te.',
     configured: 'Ebongisami',
     needsKeys: 'Esengi bafungola',
-    visionModelHint: 'Bomoni esalelaka bobongisi ya model ya lisalisi — model oyo ekoki kosala na bilili eponami kuna, kasi te na fournisseur moko awa.',
+    visionModelHint:
+      'Bomoni esalelaka bobongisi ya model ya lisalisi — model oyo ekoki kosala na bilili eponami kuna, kasi te na fournisseur moko awa.',
     visionModelLink: 'Pona model ya bomoni na Paramɛtrɛ → Ba model',
     skillsLoadFailed: 'Mayele ekokaki kofungwama te',
     toolsetsRefreshFailed: 'Bisaleli ekokaki kobongisama lisusu te',
@@ -1596,7 +1653,7 @@ export const ln = defineLocale({
     provenance: {
       agent: 'Eyekolami',
       bundled: 'Ya kati',
-      hub: 'Esika ya bokutani',
+      hub: 'Esika ya bokutani'
     },
     changesApplyNewSessions: 'Mbongwana esalaka na ba session ya sika.',
     skillUpdated: 'Mayele ebongisami',
@@ -1620,7 +1677,8 @@ export const ln = defineLocale({
     searchPlugins: 'Luka ba plugin...',
     pluginsCount: n => `${n} ba plugins`,
     pluginsEmptyTitle: 'Ya plugin moko te emonani',
-    pluginsEmptyDesc: 'Tia moko kobanda na Git repository na likolo — ba plugin ya agent ekotambola te soki eza te enabled.',
+    pluginsEmptyDesc:
+      'Tia moko kobanda na Git repository na likolo — ba plugin ya agent ekotambola te soki eza te enabled.',
     pluginsNoMatch: 'Ya plugin moko te ekutani na lolu oyo',
     pluginsLoadFailed: 'Ekoki te kotia ba plugin',
     pluginsInstall: 'Kɔtisa',
@@ -1634,9 +1692,10 @@ export const ln = defineLocale({
     pluginsSearchFailed: 'Lolu na GitHub ekokelaki te',
     pluginsDiscoverAction: query => `Luka na GitHub mpo na "${query}"`,
     pluginsDiscoverResults: (n, query) => `${n} ba-repo oyo ezali na etiketi openamer-plugin mpo na "${query}"`,
-    pluginsDiscoverEmpty: query => `Eloko moko te na GitHub mpo na "${query}" — lolu emonisi se ba repositories oyo ezali na topic openamer-plugin, mpe lolu ya GitHub oyo eza na authentication ezali na limite. Tia owner/repo ya solo na likolo.`,
+    pluginsDiscoverEmpty: query =>
+      `Eloko moko te na GitHub mpo na "${query}" — lolu emonisi se ba repositories oyo ezali na topic openamer-plugin, mpe lolu ya GitHub oyo eza na authentication ezali na limite. Tia owner/repo ya solo na likolo.`,
     pluginsStatusInactive: 'ekitisi',
-    pluginsToggleFailed: 'Ekoki te kobongola état ya plugin',
+    pluginsToggleFailed: 'Ekoki te kobongola état ya plugin'
   },
   starmap: {
     title: 'Graph ya memoire',
@@ -1651,7 +1710,8 @@ export const ln = defineLocale({
     emptyTitle: 'Eloko eyebi nanu te',
     emptyDesc: 'Ntango OpenAmer atongi mayele mpe makundoli mpo na mosala na yo, emonanaka awa.',
     share: 'Kabola karte',
-    shareHint: 'Kopi code mpo na kokabola karte oyo, to kotia moko mpo na kokɔtisa. Ezali kaka na bokati, te makundoli to mayele na yo.',
+    shareHint:
+      'Kopi code mpo na kokabola karte oyo, to kotia moko mpo na kokɔtisa. Ezali kaka na bokati, te makundoli to mayele na yo.',
     shareTitle: 'Kokɔtisa / kobimisa karte',
     sharePlaceholder: 'Kotia code ya karte…',
     copy: 'Kopi code ya karte',
@@ -1663,7 +1723,7 @@ export const ln = defineLocale({
     resetToMine: 'Zonga na karte na ngai',
     subtitle: (nodes, clusters) => `${nodes} makoki na biteni ${clusters}`,
     viewGraph: 'Elilingi ya boyokani',
-    importSuccess: nodes => `Karte etyami na ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`,
+    importSuccess: nodes => `Karte etyami na ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`
   },
   commandCenter: {
     pets: {
@@ -1679,7 +1739,7 @@ export const ln = defineLocale({
       noneAvailable: 'Nyama ezali te — pona moko na nse mpo na kotya.',
       title: 'Ba nyama ya ndako',
       placeholder: 'Luka ba nyama ya ndako…',
-      loading: 'Ezali kokɔtisa galeri ya petdex…',
+      loading: 'Ezali kokɔtisa galeri ya petdex…'
     },
     generatePet: {
       title: 'Salá nyama',
@@ -1708,7 +1768,7 @@ export const ln = defineLocale({
       referenceImageInvalid: 'Tokokaki kotanga elilingi ya ndakisa yango te. Meká PNG, JPG, WebP, to GIF.',
       adopt: 'Zwa',
       startOver: 'Bandá lisusu',
-      hatchRow: (_state, done, total) => `Koyema elilingi ${done} kati na ${total}…`,
+      hatchRow: (_state, done, total) => `Koyema elilingi ${done} kati na ${total}…`
     },
     installTheme: {
       title: 'Tyá motindo…',
@@ -1720,7 +1780,7 @@ export const ln = defineLocale({
       install: 'Tya',
       installing: 'Ezali kotya...',
       installed: 'Etyami',
-      installs: count => `${count} botyami`,
+      installs: count => `${count} botyami`
     },
     close: 'Kanga centre ya ba commandes',
     paletteTitle: 'Palette ya ba commandes',
@@ -1807,7 +1867,7 @@ export const ln = defineLocale({
       resetConfirm: target => `Kolongola ${target}? Okoki kozongisa yango te.`,
       resetDone: files => `${files} elongolami.`,
       actionStarted: name => `${name} ebandi — kolanda makambo ya sika na mokanda ya misala...`,
-      actionFailed: name => `${name} ekoki kobanda te`,
+      actionFailed: name => `${name} ekoki kobanda te`
     },
     startInBranch: branch => `Lisolo ya sika na ${branch}`,
     settingsFields: 'Bisika ya kobongisa',
@@ -1817,49 +1877,49 @@ export const ln = defineLocale({
       maintenance: 'Bobateli',
       sessions: 'Biteni ya mosala',
       system: 'Ebongiseli',
-      usage: 'Bosaleli',
+      usage: 'Bosaleli'
     },
     sectionDescriptions: {
       maintenance: 'Boluki mikakatano, bakopi ya bobateli, mobongisi mpe baoyo ebombami na bokundoli',
       sessions: 'Luka mpe tambwisa biteni ya mosala',
       system: 'Ezalela, mikanda ya misala mpe misala ya ebongiseli',
-      usage: 'Bosaleli biteni ya maloba, ntalo mpe mosala ya makoki na boumeli ya ntango',
+      usage: 'Bosaleli biteni ya maloba, ntalo mpe mosala ya makoki na boumeli ya ntango'
     },
     nav: {
       newChat: {
         title: 'Lisolo ya sika',
-        detail: 'Banda lisolo ya sika',
+        detail: 'Banda lisolo ya sika'
       },
       settings: {
         title: 'Mabongisi',
-        detail: 'Bongisa OpenAmer ya ordinatɛrɛ',
+        detail: 'Bongisa OpenAmer ya ordinatɛrɛ'
       },
       skills: {
         title: 'Makoki',
-        detail: 'Mayele, bisaleli mpe basɛrvɛrɛ MCP',
+        detail: 'Mayele, bisaleli mpe basɛrvɛrɛ MCP'
       },
       messaging: {
         title: 'Bansango',
-        detail: 'Bongisa Telegram, Slack, Discord mpe mosusu',
+        detail: 'Bongisa Telegram, Slack, Discord mpe mosusu'
       },
       artifacts: {
         title: 'Biloko ebimisami',
-        detail: 'Tala biloko ebimisami',
-      },
+        detail: 'Tala biloko ebimisami'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'Etando ya masolo',
-        detail: 'Luka, kangisa mpe tambwisa masolo',
+        detail: 'Luka, kangisa mpe tambwisa masolo'
       },
       system: {
         title: 'Etando ya sistɛmi',
-        detail: 'Ezaleli ya ekuke, bakundukumbu, kobandisa lisusu/kobongisa',
+        detail: 'Ezaleli ya ekuke, bakundukumbu, kobandisa lisusu/kobongisa'
       },
       usage: {
         title: 'Etando ya bosaleli',
-        detail: 'Jetɔ, ntalo mpe misala ya makoki',
-      },
+        detail: 'Jetɔ, ntalo mpe misala ya makoki'
+      }
     },
     providerNavigate: 'Kotambola',
     providerSessions: 'Bifandi',
@@ -1874,7 +1934,7 @@ export const ln = defineLocale({
     statSessions: 'Biteni ya mosala',
     actualCost: cost => `ya solo ${cost}`,
     noUsage: period => `Esalelamaki te na mikolo ${period} oyo eleki.`,
-    actions: count => `${count} misala`,
+    actions: count => `${count} misala`
   },
   agents: {
     close: 'Kanga ba agent',
@@ -1904,7 +1964,7 @@ export const ln = defineLocale({
     ageDays: days => `Eleki mikolo ${days}`,
     durationSeconds: seconds => `segonde ${seconds}`,
     durationMinutes: (minutes, seconds) => `miniti ${minutes} segonde ${seconds}`,
-    tokens: value => `biteni ${value}`,
+    tokens: value => `biteni ${value}`
   },
   messaging: {
     search: 'Koluka messaging...',
@@ -1919,132 +1979,132 @@ export const ln = defineLocale({
       not_configured: 'Esengeli kobongisa',
       pending_restart: 'Esengeli kobanda lisusu',
       retrying: 'Ezali komeka lisusu',
-      startup_failed: 'Kobanda ekweyi',
+      startup_failed: 'Kobanda ekweyi'
     },
     unknown: 'Eyebani te',
     hintPendingRestart: 'Banda lisusu gateway na barre ya statut mpo na kokɔtisa mbongwana oyo.',
     fieldCopy: {
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Pesa nzela na basaleli nyonso ya Mattermost',
+        label: 'Pesa nzela na basaleli nyonso ya Mattermost'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Cheneli ya ndako',
+        label: 'Cheneli ya ndako'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Pesa nzela na basaleli nyonso ya QQ',
+        label: 'Pesa nzela na basaleli nyonso ya QQ'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'Cheneli ya ndako ya QQ',
-        help: 'Cheneli to lingomba ya ebandeli mpo na kotinda na cron.',
+        help: 'Cheneli to lingomba ya ebandeli mpo na kotinda na cron.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'Nkombo ya cheneli ya ndako ya QQ',
+        label: 'Nkombo ya cheneli ya ndako ya QQ'
       },
       SLACK_BOT_TOKEN: {
         label: 'Token ya bot ya Slack',
         help: 'Salela token ya bot ewuti na OAuth & Permissions nsima ya kotia app na yo ya Slack.',
-        placeholder: 'Bakisa token ya bot ya Slack',
+        placeholder: 'Bakisa token ya bot ya Slack'
       },
       SLACK_APP_TOKEN: {
         label: 'Token ya app ya Slack',
         help: 'Salela token ya niveau ya app oyo esengeli mpo na Socket Mode.',
-        placeholder: 'Bakisa token ya app ya Slack',
+        placeholder: 'Bakisa token ya app ya Slack'
       },
       SLACK_ALLOWED_USERS: {
         label: 'Ba ID ya basaleli ya Slack oyo epesami nzela',
-        help: 'Epesami. Ba ID ya basaleli ya Slack ekabwani na virgule.',
+        help: 'Epesami. Ba ID ya basaleli ya Slack ekabwani na virgule.'
       },
       MATTERMOST_URL: {
         label: 'URL ya serveur',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Token ya bot',
+        label: 'Token ya bot'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'Ba ID ya basaleli oyo epesami nzela',
-        help: 'Epesami. Ba ID ya basaleli ya Mattermost ekabwani na virgule.',
+        help: 'Epesami. Ba ID ya basaleli ya Mattermost ekabwani na virgule.'
       },
       MATRIX_HOMESERVER: {
         label: 'URL ya homeserver',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Token ya kokɔta',
+        label: 'Token ya kokɔta'
       },
       MATRIX_USER_ID: {
         label: 'ID ya mosaleli bot',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'Ba ID ya basaleli ya Matrix oyo epesami nzela',
-        help: 'Epesami. Ba ID ya basaleli ekabwani na virgule na format @user:server.',
+        help: 'Epesami. Ba ID ya basaleli ekabwani na virgule na format @user:server.'
       },
       SIGNAL_HTTP_URL: {
         label: 'URL ya bridge ya Signal',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'URL ya bridge ya signal-cli REST oyo ezali kotambola.',
+        help: 'URL ya bridge ya signal-cli REST oyo ezali kotambola.'
       },
       SIGNAL_ACCOUNT: {
         label: 'Nimero ya telefone',
-        help: 'Nimero oyo ekomamaki na bridge na yo ya signal-cli.',
+        help: 'Nimero oyo ekomamaki na bridge na yo ya signal-cli.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Basaleli ya Signal oyo epesami nzela',
-        help: 'Epesami. Ba identifiant ya Signal ekabwani na virgule.',
+        help: 'Epesami. Ba identifiant ya Signal ekabwani na virgule.'
       },
       WHATSAPP_ENABLED: {
         label: 'Fungola bridge ya WhatsApp',
-        help: 'Esetami automatiquement na toggle ya nse. Tiká yango soki oyebi malamu te ete osengeli na yango.',
+        help: 'Esetami automatiquement na toggle ya nse. Tiká yango soki oyebi malamu te ete osengeli na yango.'
       },
       WHATSAPP_MODE: {
-        label: 'Mode ya bridge',
+        label: 'Mode ya bridge'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Basaleli ya WhatsApp oyo epesami nzela',
-        help: 'Epesami. Ba nimero ya telefone to ba ID ya WhatsApp ekabwani na virgule.',
+        help: 'Epesami. Ba nimero ya telefone to ba ID ya WhatsApp ekabwani na virgule.'
       },
       TELEGRAM_BOT_TOKEN: {
         label: 'Token ya bot',
         help: 'Kela bot na @BotFather, sima pakisá token oyo e pesi yo.',
-        placeholder: 'Pakisá token ya bot ya Telegram',
+        placeholder: 'Pakisá token ya bot ya Telegram'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'Ba ID ya basaleli ya Telegram epesameli nzela',
-        help: 'Ependami. Ba ID ya mituya bakabwani na virgule uta @userinfobot. Soki ezali te, moto nyonso akoki kotinda DM na bot na yo.',
+        help: 'Ependami. Ba ID ya mituya bakabwani na virgule uta @userinfobot. Soki ezali te, moto nyonso akoki kotinda DM na bot na yo.'
       },
       TELEGRAM_PROXY: {
         label: 'URL ya proxy',
-        help: 'Esengeli kaka na ba réseau oyo Telegram epekisami.',
+        help: 'Esengeli kaka na ba réseau oyo Telegram epekisami.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Token ya bot',
-        help: 'Kela application na Discord Developer Portal, bakisa bot, sima pakisá token na yango.',
+        help: 'Kela application na Discord Developer Portal, bakisa bot, sima pakisá token na yango.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'Ba ID ya basaleli ya Discord epesameli nzela',
-        help: 'Ependami. Ba ID ya basaleli ya Discord bakabwani na virgule.',
+        help: 'Ependami. Ba ID ya basaleli ya Discord bakabwani na virgule.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Style ya eyano',
-        help: 'liboso, nyonso, to ebimisami te.',
+        help: 'liboso, nyonso, to ebimisami te.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Pesa nzela na basaleli nyonso ya Discord',
-        help: 'Mpo na développement kaka. Soki true, moto nyonso akoki kotinda DM na bot na liste ya nzela te.',
+        help: 'Mpo na développement kaka. Soki true, moto nyonso akoki kotinda DM na bot na liste ya nzela te.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'ID ya canal ya ndako',
-        help: 'Canal oyo bot etindaka bansango ya liboso (mbimisano ya cron, bakundoli).',
+        help: 'Canal oyo bot etindaka bansango ya liboso (mbimisano ya cron, bakundoli).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Nkombo ya canal ya ndako',
-        help: 'Nkombo ya bozwi mpo na canal ya ndako na ba logs mpe na mbimisano ya statu.',
+        help: 'Nkombo ya bozwi mpo na canal ya ndako na ba logs mpe na mbimisano ya statu.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Pesa nzela na basaleli nyonso ya iMessage',
-        help: 'Soki true, tika liste ya nzela ya BlueBubbles.',
-      },
+        help: 'Soki true, tika liste ya nzela ya BlueBubbles.'
+      }
     },
     hintGatewayStopped: 'Bandisa gɛtwe uta na barre ya état mpo na kokangama.',
     credentialsSet: 'Ba identifiants ebongisami',
@@ -2054,7 +2114,8 @@ export const ln = defineLocale({
     openSetupGuide: 'Fungola guide ya kobongisa',
     required: 'Esengeli',
     recommended: 'Ependami',
-    noTokenNeeded: 'Plateforme oyo esengeli token te awa. Salá na guide ya kobongisa likoló, sima fungola yango na nse.',
+    noTokenNeeded:
+      'Plateforme oyo esengeli token te awa. Salá na guide ya kobongisa likoló, sima fungola yango na nse.',
     enabled: 'Efungolami',
     disabled: 'Ebakisami',
     unsavedChanges: 'Mbongwana ebikisami te',
@@ -2077,8 +2138,7 @@ export const ln = defineLocale({
     failedUpdate: name => `Ekoki kobongisa ${name} te`,
     failedSave: name => `Ekoki kobomba ${name} te`,
     failedClear: key => `Elongi te kopɛtola ${key}`,
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   webhooks: {
     search: 'Luka ba webhooks...',
@@ -2088,7 +2148,8 @@ export const ln = defineLocale({
     hint: 'Mbongwana ya baabonema esalelamaka mbala moko ntango moyambi azali kosala. Baabonema oyo ekangami eboyaka makambo oyo ezali kokɔta.',
     empty: 'Baabonema ya bakangisi ya web ezali naino te.',
     disabledTitle: 'Moyambi ya bakangisi ya web akangami',
-    disabledBody: 'Bakangisi ya web ezali na esika na yango moko ya boyokani. Fungolá yango awa mpo na koyamba makambo oyo ezali kokɔta na HTTP; banzela ya masolo esengeli kaka ntango abonema ezali kotinda na Telegram, Discord, Slack, to na nzela mosusu.',
+    disabledBody:
+      'Bakangisi ya web ezali na esika na yango moko ya boyokani. Fungolá yango awa mpo na koyamba makambo oyo ezali kokɔta na HTTP; banzela ya masolo esengeli kaka ntango abonema ezali kotinda na Telegram, Discord, Slack, to na nzela mosusu.',
     enable: 'Fungolá bakangisi ya web',
     enabling: 'Kofungola...',
     enabled: (name: string) => `Efungwami: "${name}"`,
@@ -2141,8 +2202,8 @@ export const ln = defineLocale({
       discord: 'Discord',
       slack: 'Slack',
       email: 'Imɛlɛ',
-      github_comment: 'GitHub komentar',
-    },
+      github_comment: 'GitHub komentar'
+    }
   },
   rightSidebar: {
     aria: 'Bar ya mobali',
@@ -2178,10 +2239,11 @@ export const ln = defineLocale({
     terminalNew: 'Terminal ya sika',
     terminalCloseOthers: 'Kofukama ya mosusu',
     terminalCloseAll: 'Kofukama ya nyonso',
-    addToChat: 'Yibisa na chat',
+    addToChat: 'Yibisa na chat'
   },
   remoteDisplayBanner: {
-    message: reason => `Ohjelmistorenderöinti käytössä — etänäyttö havaittu (${reason}). GPU-kiihdytys on poistettu käytöstä välkkeen estämiseksi.`,
+    message: reason =>
+      `Ohjelmistorenderöinti käytössä — etänäyttö havaittu (${reason}). GPU-kiihdytys on poistettu käytöstä välkkeen estämiseksi.`
   },
   profiles: {
     close: 'Zatvori profile',
@@ -2259,7 +2321,7 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
     failedLoadSoul: 'Kofungola SOUL.md esimbi te',
     failedSaveSoul: 'Kobomba SOUL.md esimbi te',
     failedCreate: 'Kosala profili esimbi te',
-    failedRename: 'Kobongola nkombo ya profili esimbi te',
+    failedRename: 'Kobongola nkombo ya profili esimbi te'
   },
   cron: {
     close: 'Kanga mobongisi ya misala',
@@ -2274,14 +2336,14 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
       paused: 'Etelemi mwa ntango',
       disabled: 'Ekangami',
       error: 'Libunga',
-      completed: 'Esili',
+      completed: 'Esili'
     },
     deliveryLabels: {
       local: 'Ordinatɛrɛ oyo',
       telegram: 'Telegram',
       discord: 'Discord',
       slack: 'Slack',
-      email: 'Mokanda ya elektroniki',
+      email: 'Mokanda ya elektroniki'
     },
     scheduleLabels: {
       daily: 'Mokolo na mokolo',
@@ -2290,7 +2352,7 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
       monthly: 'Sanza nyonso',
       hourly: 'Ngonga nyonso',
       'every-15-minutes': 'Nsima ya miniti 15 nyonso',
-      custom: 'Ya yo moko',
+      custom: 'Ya yo moko'
     },
     scheduleHints: {
       daily: 'Mokolo nyonso na 9:00 ya ntɔngɔ',
@@ -2299,7 +2361,7 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
       monthly: 'Mokolo ya liboso ya sanza nyonso na 9:00 ya ntɔngɔ',
       hourly: 'Na ebandeli ya ngonga nyonso',
       'every-15-minutes': 'Nsima ya miniti 15 nyonso',
-      custom: 'Bokomi ya cron to monɔkɔ ya mokolo na mokolo',
+      custom: 'Bokomi ya cron to monɔkɔ ya mokolo na mokolo'
     },
     days: {
       '0': 'Lomingo',
@@ -2309,7 +2371,7 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
       '4': 'Mokolo ya minei',
       '5': 'Mokolo ya mitano',
       '6': 'Mposo',
-      '7': 'Lomingo',
+      '7': 'Lomingo'
     },
     dayFallback: value => `mokolo ${value}`,
     everyDayAt: time => `Mokolo nyonso na ${time}`,
@@ -2319,7 +2381,8 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
     topOfHour: 'Na ebandeli ya ngonga nyonso',
     everyHourAt: minute => `Ngonga nyonso na :${minute}`,
     newCron: 'Mosala ya ntango ya sika',
-    emptyDescNew: 'Bongisa ntango ya kotinda motuna na nzela ya elakiseli ya ntango. OpenAmer ekosala yango mpe ekotinda matomba na esika oyo oponi.',
+    emptyDescNew:
+      'Bongisa ntango ya kotinda motuna na nzela ya elakiseli ya ntango. OpenAmer ekosala yango mpe ekotinda matomba na esika oyo oponi.',
     emptyDescSearch: 'Meka koluka na maloba ya monene koleka.',
     emptyTitleNew: 'Misala ebongisami naino te',
     emptyTitleSearch: 'Eloko moko te ekokani',
@@ -2356,11 +2419,13 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
     editTitle: 'Bongisa mosala ya cron',
     createTitle: 'Mosala ya sika ya cron',
     editDesc: 'Bongola manaka, mitindo to esika ya kotinda. Mbongwana ekosalelama na mbala ya nsima.',
-    createDesc: 'Tya manaka mpo mitindo esalema yango moko. Salelá ndenge ya kokoma cron to maloba lokola "nsima ya miniti 15 nyonso".',
+    createDesc:
+      'Tya manaka mpo mitindo esalema yango moko. Salelá ndenge ya kokoma cron to maloba lokola "nsima ya miniti 15 nyonso".',
     nameLabel: 'Nkombo',
     namePlaceholder: 'Nsango ya ntɔngɔ',
     promptLabel: 'Mitindo',
-    promptPlaceholder: 'Pesá mokuse ya masolo na ngai ya Slack oyo natángi naino te mpe tindelá ngai mitano ya ntina koleka na imele...',
+    promptPlaceholder:
+      'Pesá mokuse ya masolo na ngai ya Slack oyo natángi naino te mpe tindelá ngai mitano ya ntina koleka na imele...',
     frequencyLabel: 'Mbala boni',
     deliverLabel: 'Tindá na',
     deliverNeedsHomeChannel: 'Tyá liboso shene ya ebandeli',
@@ -2378,7 +2443,7 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
     createAction: 'Salá mosala ya ngonga',
     tabs: {
       jobs: 'Misala',
-      blueprints: 'Bamodeli',
+      blueprints: 'Bamodeli'
     },
     blueprints: {
       tab: 'Bamodeli',
@@ -2392,8 +2457,8 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
       loading: 'Kokɔtisa bamodeli...',
       failedLoad: 'Kokɔtisa maplani elongi te',
       emptyTitle: 'Maplani ezali te',
-      emptyDesc: 'Maplani ya misala ya yango moko ezali te na sistɛmi oyo ya nsima.',
-    },
+      emptyDesc: 'Maplani ya misala ya yango moko ezali te na sistɛmi oyo ya nsima.'
+    }
   },
   artifacts: {
     search: 'Luka biloko...',
@@ -2427,14 +2492,14 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
     kindLink: 'lien',
     chat: 'Losambo',
     copyUrl: 'Kopia URL',
-    copyPath: 'Kopia nzela',
+    copyPath: 'Kopia nzela'
   },
   sidebar: {
     nav: {
       'new-session': 'Sesyo ya sika',
       skills: 'Makoki',
       messaging: 'Lisano',
-      artifacts: 'Biloko',
+      artifacts: 'Biloko'
     },
     searchAria: 'Suka basession',
     searchPlaceholder: 'Suka basession…',
@@ -2466,7 +2531,7 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
       namePlaceholder: 'na ndakisa Skunkworks',
       foldersLabel: 'Bafolder',
       ideaLabel: 'Idée',
-      ideaPlaceholder: "Projé oyo ezali mpo na nini? (ekobandama na IDEA.md)",
+      ideaPlaceholder: 'Projé oyo ezali mpo na nini? (ekobandama na IDEA.md)',
       ideaGenerate: 'Kosala idée',
       ideaGenerating: 'Ezali kosalama…',
       ideaShuffle: 'Kobongola templates',
@@ -2486,8 +2551,10 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
       copyPath: 'Kokopa nzela',
       removeFromSidebar: 'Kofukama na sidebar',
       createFailed: 'Ekoki kosala projé te',
-      staleBackend: 'Update backend ya OpenAmer mpo na kosala baprojé — backend na yo ezali ya kala koleka app oyo (Settings → Updates → Backend).',
-      deleteConfirm: 'Yana ekofutula projé oyo ebatelami na OpenAmer. Bafichier, git repos, mpe worktrees ekotikala ndenge ezali.',
+      staleBackend:
+        'Update backend ya OpenAmer mpo na kosala baprojé — backend na yo ezali ya kala koleka app oyo (Settings → Updates → Backend).',
+      deleteConfirm:
+        'Yana ekofutula projé oyo ebatelami na OpenAmer. Bafichier, git repos, mpe worktrees ekotikala ndenge ezali.',
       startWork: 'Worktree ya sika',
       newWorktreeTitle: 'Worktree ya sika',
       newWorktreeDesc: 'Tiya kombo na branch mpo na worktree oyo.',
@@ -2508,13 +2575,15 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
       noBranches: 'Bisaka moko te emonani',
       removeWorktree: 'Lobola worktree',
       removeWorktreeFailed: 'Ekoki kobola worktree te (ezali na mbongwana oyo esalami te?)',
-      removeWorktreeConfirm: 'Lobola yango na git (ekobola dossier ya worktree; bisaka ekotikala), to fisaka kaka lane na sidebar mpe tika worktree na disque.',
-      removeWorktreeDirty: 'Worktree oyo ezali na mbongwana oyo esalami te. Lobola yango na makasi (ekobola mbongwana oyo), to fisaka kaka lane mpe tika yango na disque.',
+      removeWorktreeConfirm:
+        'Lobola yango na git (ekobola dossier ya worktree; bisaka ekotikala), to fisaka kaka lane na sidebar mpe tika worktree na disque.',
+      removeWorktreeDirty:
+        'Worktree oyo ezali na mbongwana oyo esalami te. Lobola yango na makasi (ekobola mbongwana oyo), to fisaka kaka lane mpe tika yango na disque.',
       forceRemove: 'Lobola na makasi',
       enter: label => `Fungola ${label}`,
       reorder: label => `Ongola ${label}`,
       toggle: label => `Kondola sessions ya ${label}`,
-      back: 'Projets nionso',
+      back: 'Projets nionso'
     },
     newSessionIn: label => `Session ya sika na ${label}`,
     showMoreIn: (count, label) => `Monisa ${count} mosusu na ${label}`,
@@ -2552,15 +2621,15 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
       ageNow: 'lelo',
       ageDay: 'mok',
       ageHour: 'ng',
-      ageMin: 'min',
+      ageMin: 'min'
     },
     dateDivider: {
       today: 'Lelo liboso',
       yesterday: 'Nkolo',
       thisWeek: 'Simo oyo liboso',
       lastWeek: 'Simo nakoko',
-      thisMonth: 'Suka ya sanza oyo',
-    },
+      thisMonth: 'Suka ya sanza oyo'
+    }
   },
   install: {
     stageStates: {
@@ -2568,10 +2637,11 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
       running: 'Kofungola',
       succeeded: 'Esili',
       skipped: 'Etikami',
-      failed: 'Ekwei',
+      failed: 'Ekwei'
     },
     oneTimeTitle: 'OpenAmer esengeli kotyelama mbala moko',
-    unsupportedDesc: platform => `Kotyela na otomatiki na ebandeli ya liboso ezali naino te na ${platform}. Fungola esika ya commande mpe sala commande oyo ezali na nse, sima fungola app oyo lisusu. Ba lancement oyo ekoya ekoleka etape oyo.`,
+    unsupportedDesc: platform =>
+      `Kotyela na otomatiki na ebandeli ya liboso ezali naino te na ${platform}. Fungola esika ya commande mpe sala commande oyo ezali na nse, sima fungola app oyo lisusu. Ba lancement oyo ekoya ekoleka etape oyo.`,
     installCommand: 'Commande ya installation',
     copyCommand: 'Kopia commande',
     viewDocs: 'Tala mikanda ya installation',
@@ -2581,12 +2651,15 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
     setupChoiceDesc: 'Kangisa app oyo na nzela ya OpenAmer oyo ozali kosalela, to tyela OpenAmer na ordinateur oyo.',
     connectExistingTitle: 'Kangisa na OpenAmer oyo ezali déjà',
     connectExistingShort: 'Kokangisa na oyo ezali',
-    connectExistingDesc: 'Salela backend ya mosika na token ya session to kokota na navigateur. Instalasyo ya lokal ekobanda te.',
+    connectExistingDesc:
+      'Salela backend ya mosika na token ya session to kokota na navigateur. Instalasyo ya lokal ekobanda te.',
     installLocalTitle: 'Kofunga OpenAmer na lokal',
-    installLocalDesc: 'Kokita OpenAmer, kokela environnement ya Python na yango, mpe kobanda backend na ordinateur oyo.',
+    installLocalDesc:
+      'Kokita OpenAmer, kokela environnement ya Python na yango, mpe kobanda backend na ordinateur oyo.',
     localStartUnavailable: 'Instalasyo ya lokal ekokaki kobanda te. Bandisa lisusu OpenAmer Desktop mpe meka lisusu.',
     remoteSetupTitle: 'Kokangisa na OpenAmer oyo ezali',
-    remoteSetupDesc: 'Kotisa URL ya gateway na yo. OpenAmer Desktop ekoyeba soki esengeli token to kokota na navigateur.',
+    remoteSetupDesc:
+      'Kotisa URL ya gateway na yo. OpenAmer Desktop ekoyeba soki esengeli token to kokota na navigateur.',
     remoteUrlTitle: 'URL ya gateway',
     remoteUrlDesc: 'Salela URL ya base ya gateway ya OpenAmer, elongo na https:// soki ezali mosika.',
     remoteUrlPlaceholder: 'https://gateway.example.com/openamer',
@@ -2613,8 +2686,10 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
     failedTitle: 'Kotya program elongi te',
     settingUpTitle: 'Kobongisa OpenAmer Agent',
     finishingTitle: 'Kosilisa',
-    failedDesc: 'Moko ya makambo ya kotya program elongi te. Na Windows, likambo oyo ekoki kosalema soki OpenAmer CLI mosusu to program ya ordinatɛrɛ ezali kosala. Zimisa OpenAmer nyonso oyo ezali kosala, mpe meka lisusu. Talá makambo oyo ezali awa na nse to mokanda ya makambo ya program ya ordinatɛrɛ mpo na komona makambo nyonso.',
-    activeDesc: 'Oyo ezali bobongisi ya mbala moko. Programɛ ya kotya OpenAmer ezali kozwa biloko oyo esengeli mpe kobongisa ordinatɛrɛ na yo. Soki ofungoli yango lisusu, ekoleka likambo oyo.',
+    failedDesc:
+      'Moko ya makambo ya kotya program elongi te. Na Windows, likambo oyo ekoki kosalema soki OpenAmer CLI mosusu to program ya ordinatɛrɛ ezali kosala. Zimisa OpenAmer nyonso oyo ezali kosala, mpe meka lisusu. Talá makambo oyo ezali awa na nse to mokanda ya makambo ya program ya ordinatɛrɛ mpo na komona makambo nyonso.',
+    activeDesc:
+      'Oyo ezali bobongisi ya mbala moko. Programɛ ya kotya OpenAmer ezali kozwa biloko oyo esengeli mpe kobongisa ordinatɛrɛ na yo. Soki ofungoli yango lisusu, ekoleka likambo oyo.',
     progress: (completed, total) => `Etape ${completed} kati na ${total} esili`,
     currentStage: stage => ` -- sikoyo: ${stage}`,
     fetchingManifest: 'Kozwa manifest ya installer...',
@@ -2628,7 +2703,7 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
     transcriptSaved: 'Transcript mobimba ekongama na',
     copiedOutput: 'Ekopié!',
     copyOutput: 'Kopia output',
-    reloadRetry: 'Reload mpe zela lisusu',
+    reloadRetry: 'Reload mpe zela lisusu'
   },
   preview: {
     tab: 'Kotala liboso',
@@ -2662,7 +2737,8 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
     unsavedChanges: 'Makambo oyo ekomi kokongela te',
     saveFailed: message => `Ekoki kokongela te: ${message}`,
     diskChangedTitle: 'Fichier ebongwanaki na disk',
-    diskChangedBody: 'Fichier oyo ebongwanaki wana ofungolaki yango. Kobongola yango na version na yo, to kolongola mbongwana na yo mpe ofungola lisusu?',
+    diskChangedBody:
+      'Fichier oyo ebongwanaki wana ofungolaki yango. Kobongola yango na version na yo, to kolongola mbongwana na yo mpe ofungola lisusu?',
     overwrite: 'Kobongola',
     discardReload: 'Kolongola mpe ofungola lisusu',
     console: {
@@ -2683,7 +2759,7 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
       empty: 'Ezali na message ya console te naino.',
       promptHeader: 'Console ya preview:',
       sentTitle: 'Etindami na chat',
-      sentMessage: count => `${count} entri ya log ${count === 1 ? 'y' : 'ies'} ebakisami na esika ya kokoma`,
+      sentMessage: count => `${count} entri ya log ${count === 1 ? 'y' : 'ies'} ebakisami na esika ya kokoma`
     },
     web: {
       appFailedToBoot: 'Preview app ekokaki kobanda te',
@@ -2708,17 +2784,19 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
       reloadingNow: 'Kozongisa preview sikoyo.',
       restartFailedTitle: 'Kozongisela preview ekwei',
       restartFailedMessage: 'OpenAmer ekoki kozongisela server te.',
-      stillWorking: 'OpenAmer ezali naino kosala, kasi eyano ya kozongisela ekomi te. Command ya server ekoki kozala ekotaka na liboso.',
+      stillWorking:
+        'OpenAmer ezali naino kosala, kasi eyano ya kozongisela ekomi te. Command ya server ekoki kozala ekotaka na liboso.',
       workspaceReloading: 'Workspace ebongwanaki, kozongisa preview',
       fileChanged: url => `Fichier ebongwani, bomoni liboso ezali kozongisama: ${url}`,
       filesChanged: (count, url) => `${count} mbongwana ya fichier, bomoni liboso ezali kozongisama: ${url}`,
       watchFailed: message => `Ekoki te kolanda fichier ya bomoni liboso: ${message}`,
-      moduleMimeDescription: 'Ba script ya module ezali kopesamaka na type MIME ya mabe. Mbala mingi yango elimboli ete serveur ya ba fichier statique ezali kopesa app Vite/React na esika ya serveur ya développement ya projet.',
+      moduleMimeDescription:
+        'Ba script ya module ezali kopesamaka na type MIME ya mabe. Mbala mingi yango elimboli ete serveur ya ba fichier statique ezali kopesa app Vite/React na esika ya serveur ya développement ya projet.',
       loadFailedConsole: (code, message) => `Kokɔta ekweyaki${code ? ` (${code})` : ''}: ${message}`,
       unreachableDescription: 'Ekoki te kokomaka na lokasa ya bomoni liboso.',
       openTarget: url => `Fungola ${url}`,
-      fallbackTitle: 'Bomoni liboso',
-    },
+      fallbackTitle: 'Bomoni liboso'
+    }
   },
   zones: {
     showHeader: 'Lakisa motó ya lokasa',
@@ -2726,7 +2804,8 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
     minimize: 'Kitisa',
     restore: 'Zongisa',
     closeRunningTitle: 'Kokanga onglet oyo ezali kosala?',
-    closeRunningBody: 'Lisolo oyo ezali kosala nanu (to ezali kozela eyano na yo). Kokanga onglet ekobomba yango — mbala ya mosala ekobatela etamboli na yango mpe ekoki kofungwama lisusu uta na etando ya ngambo.',
+    closeRunningBody:
+      'Lisolo oyo ezali kosala nanu (to ezali kozela eyano na yo). Kokanga onglet ekobomba yango — mbala ya mosala ekobatela etamboli na yango mpe ekoki kofungwama lisusu uta na etando ya ngambo.',
     closeRunningConfirm: 'Kokanga onglet',
     closeOthers: 'Kokanga misusu',
     closeToRight: 'Kokanga na ngambo ya mobali',
@@ -2752,7 +2831,8 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
     deletePreset: name => `Sukusa ${name}`,
     zoneEditorTitle: 'Editeur ya zone',
     editorHintPre: 'kanda mpo na kokabola · ',
-    editorHintPost: ' ekobongola ligala · kunda na kati ya ba zone mpo na kokutisa · kunda ba mboko mpo na kobongola kitoko',
+    editorHintPost:
+      ' ekobongola ligala · kunda na kati ya ba zone mpo na kokutisa · kunda ba mboko mpo na kobongola kitoko',
     templateColumns: 'Bakoloni',
     templateRows: 'Balingala',
     templateGrid: 'Gril',
@@ -2763,14 +2843,15 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
     layoutNamePlaceholder: fallback => `Kombo ya layout (${fallback})`,
     saveApply: 'Garder mpe kokitisa',
     notExpressible: 'bokaboli oyo ekutani (pinwheel) — ekoki kozala na ndenge ya kokabola mpo na sikoyo te',
-    zoneCount: count => `${count} biténi`,
+    zoneCount: count => `${count} biténi`
   },
   assistant: {
     thread: {
       loadingSession: 'Kokutisa session',
       showEarlier: 'Monisa ba message ya liboso',
       loadingResponse: 'OpenAmer ezali kokutisa eyano',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       thinking: 'Ozali kokanisa',
@@ -2793,12 +2874,13 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
       restoreCheckpoint: 'Zongisa checkpoint',
       restoreFromHere: 'Zongisa checkpoint — bandisa lisusu kobanda na prompt oyo',
       restoreTitle: 'Zongisa na checkpoint oyo?',
-      restoreBody: 'Nionso oyo ekoti nsima ya prompt oyo ekoboma na conversation, mpe prompt ekobanda lisusu kobanda awa.',
+      restoreBody:
+        'Nionso oyo ekoti nsima ya prompt oyo ekoboma na conversation, mpe prompt ekobanda lisusu kobanda awa.',
       restoreConfirm: 'Zongisa mpe bandisa',
       restoreNext: 'Zongisa checkpoint ya mikolo',
       goForward: 'Kende liboso',
       sendEdited: 'Tinda message ya bongisama',
-      attachingFile: 'Kokutisa…',
+      attachingFile: 'Kokutisa…'
     },
     approval: {
       gatewayDisconnected: 'Gateway ya OpenAmer ekutani te',
@@ -2811,8 +2893,9 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
       jumpToApproval: 'Kokabola ezali na necessity',
       reject: 'Kanda',
       alwaysTitle: 'Yebisa commande oyo ntango nionso?',
-      alwaysDescription: pattern => `Oyo ekobutisa pattern “${pattern}” na liste ya kokabola ya libela (~/.openamer/config.yaml). OpenAmer ekotuna lisusu te mpo na ba commande oyo — na session oyo to na ba session ya liboso.`,
-      alwaysAllow: 'Yebisa ntango nionso',
+      alwaysDescription: pattern =>
+        `Oyo ekobutisa pattern “${pattern}” na liste ya kokabola ya libela (~/.openamer/config.yaml). OpenAmer ekotuna lisusu te mpo na ba commande oyo — na session oyo to na ba session ya liboso.`,
+      alwaysAllow: 'Yebisa ntango nionso'
     },
     clarify: {
       notReady: 'Kopesa eyano ya malamu ezali ready te',
@@ -2826,7 +2909,7 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
       continueLabel: 'Kende liboso',
       lateAnswer: (question, choice) => `Re: "${question}" — mponi na ngai: ${choice}`,
       lateAnswerTip: 'Sengeli kopesa mponi oyo na moyekoli',
-      lateAnswerHint: 'Prompt oyo ekobanda te. Sili na mosala mpo na kopesa yango na moyekoli',
+      lateAnswerHint: 'Prompt oyo ekobanda te. Sili na mosala mpo na kopesa yango na moyekoli'
     },
     tool: {
       code: 'kode',
@@ -2862,11 +2945,11 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
         ran: 'Esalaki',
         running: 'Ezali kosala',
         ranCode: 'Esalaki kode',
-        runningCode: 'Kokoma script',
+        runningCode: 'Kokoma script'
       },
       prefixes: {
         browser: 'Navigatɛrɛ',
-        web: 'Wɛbɛ',
+        web: 'Wɛbɛ'
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,
@@ -2874,132 +2957,133 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Ezali kosala ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Ezali kosala ${action.toLowerCase()}`,
+        runningTool: action => `Ezali kosala ${action.toLowerCase()}`
       },
       titles: {
         browser_click: {
           done: 'Bɛtɛki elemɛ ya lokasa',
           pending: 'Ezali kobɛtɛ elemɛ ya lokasa',
-          pendingAction: 'Ezali kobɛtɛ',
+          pendingAction: 'Ezali kobɛtɛ'
         },
         browser_fill: {
           done: 'Etondisami elemɛ ya fɔmɛ',
           pending: 'Kotondisa esika ya fomilɛ',
-          pendingAction: 'Kotondisa',
+          pendingAction: 'Kotondisa'
         },
         browser_navigate: {
           done: 'Lokasa efungwami',
           pending: 'Kofungola lokasa',
-          pendingAction: 'Kofungola',
+          pendingAction: 'Kofungola'
         },
         browser_snapshot: {
           done: 'Foto ya lokasa ezwami',
           pending: 'Kozwa foto ya lokasa',
-          pendingAction: 'Kozwa',
+          pendingAction: 'Kozwa'
         },
         browser_take_screenshot: {
           done: 'Foto ya ekran ezwami',
           pending: 'Kozwa foto ya ekran',
-          pendingAction: 'Kozwa',
+          pendingAction: 'Kozwa'
         },
         browser_type: {
           done: 'Ekomami na lokasa',
           pending: 'Kokoma na lokasa',
-          pendingAction: 'Kokoma',
+          pendingAction: 'Kokoma'
         },
         clarify: {
           done: 'Atuni motuna',
           pending: 'Azali kotuna motuna',
-          pendingAction: 'Kotuna',
+          pendingAction: 'Kotuna'
         },
         cronjob: {
           done: 'Mosala ya cron',
           pending: 'Kobongisa ntango ya mosala ya cron',
-          pendingAction: 'Kobongisa ntango',
+          pendingAction: 'Kobongisa ntango'
         },
         edit_file: {
           done: 'Abongisi fisyé',
           pending: 'Kobongisa fisyé',
-          pendingAction: 'Kobongisa',
+          pendingAction: 'Kobongisa'
         },
         execute_code: {
           done: 'Asalaki kode',
           pending: 'Kokoma scripte',
-          pendingAction: 'Kokoma scripte',
+          pendingAction: 'Kokoma scripte'
         },
         image_generate: {
           done: 'Elilingi ebimisami',
           pending: 'Kobimisa elilingi',
-          pendingAction: 'Kobimisa',
+          pendingAction: 'Kobimisa'
         },
         list_files: {
           done: 'Fichie na liste',
           pending: 'Kotya fichie na liste',
-          pendingAction: 'Kotya na liste',
+          pendingAction: 'Kotya na liste'
         },
         patch: {
           done: 'Fichie ebongisami',
           pending: 'Kobongisa fichie',
-          pendingAction: 'Kobongisa',
+          pendingAction: 'Kobongisa'
         },
         read_file: {
           done: 'Kotanga fichie',
           pending: 'Kotánga fisyé',
-          pendingAction: 'Kotánga',
+          pendingAction: 'Kotánga'
         },
         search_files: {
           done: 'Bafisyé balukamaki',
           pending: 'Koluka bafisyé',
-          pendingAction: 'Koluka',
+          pendingAction: 'Koluka'
         },
         session_search_recall: {
           done: 'Historí ya session elukamaki',
           pending: 'Koluka historí ya session',
-          pendingAction: 'Koluka',
+          pendingAction: 'Koluka'
         },
         terminal: {
           done: 'Komándi esalemaki',
           pending: 'Komándi ezali kosalema',
-          pendingAction: 'Ezali kosalema',
+          pendingAction: 'Ezali kosalema'
         },
         todo: {
           done: 'Misala ebongisamaki',
           pending: 'Kobongisa misala',
-          pendingAction: 'Kobongisa',
+          pendingAction: 'Kobongisa'
         },
         vision_analyze: {
           done: 'Foto etalelamaki',
           pending: 'Kotalela foto',
-          pendingAction: 'Kotalela',
+          pendingAction: 'Kotalela'
         },
         web_extract: {
           done: 'Lokasa ya internet etangamaki',
           pending: 'Kotanga lokasa ya internet',
-          pendingAction: 'Kotanga',
+          pendingAction: 'Kotanga'
         },
         web_search: {
           done: 'Koluka na internet esalemaki',
           pending: 'Koluka na internet',
-          pendingAction: 'Koluka',
+          pendingAction: 'Koluka'
         },
         write_file: {
           done: 'Finiye ebongisamaki',
           pending: 'Kobongisa fisyé',
-          pendingAction: 'Kobongisa',
-        },
-      },
-    },
+          pendingAction: 'Kobongisa'
+        }
+      }
+    }
   },
   prompts: {
     gatewayDisconnected: 'Gateway ya OpenAmer ezali na boyokani tɛ̂',
     sudoSendFailed: 'Ekoki kotinda password ya sudo tɛ̂',
     secretSendFailed: 'Ekoki kotinda sekre tɛ̂',
     sudoTitle: 'Password ya mokambi',
-    sudoDesc: 'OpenAmer esengeli password ya sudo na yo mpo na kosala komande ya bokonzi. Etindamaka kaka na agent na yo ya lokal.',
+    sudoDesc:
+      'OpenAmer esengeli password ya sudo na yo mpo na kosala komande ya bokonzi. Etindamaka kaka na agent na yo ya lokal.',
     sudoPlaceholder: 'password ya sudo',
     secretTitle: 'Sekre esengami',
     secretDesc: 'OpenAmer esengeli elembo ya bokokani mpo na kokoba.',
-    secretPlaceholder: 'Motuya ya sekre',
+    secretPlaceholder: 'Motuya ya sekre'
   },
   menu: {
     file: 'Fayi',
@@ -3023,7 +3107,7 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
     theme: 'Téma',
     themeLight: 'Kiti',
     themeDark: 'Molili',
-    themeSystem: 'Sistɛmɛ',
+    themeSystem: 'Sistɛmɛ'
   },
   intro: {
     personas: {
@@ -3033,15 +3117,15 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
           'Tozali kokoka nini lelo?',
           'Banda na esika nyonso.',
           'Workspace na yo, prompt moko ekoki.',
-          'Ready soki oza ready.',
+          'Ready soki oza ready.'
         ],
         bodies: [
           'Tuna motuna, kopia erreur, to tindela ngai repo. Nakoki kokoma code, kosalisa tools, mpe kosalisa yo kotinda misala.',
           'Koma task na maloba na yo. Nakokama tools ya malamu, nakoyekolisa plan na ngai, mpe nakotuna yo liboso ya etape ya risk.',
           'Tinda file path, traceback, to idée moko. Nakokutuka, nakopesa toli ya etape ya liboso, mpe nakobongisa makambo soki ekoki.',
           'Suka repo, bongisa files, sala tests, fungola PRs. Yebisa ngai goal mpe nakosala makambo ya technique.',
-          'Koma task, motuna, to snippet. Namonisi session, napesi sources, mpe natika kosala soki nazali na mposa ya kotuna.',
-        ],
+          'Koma task, motuna, to snippet. Namonisi session, napesi sources, mpe natika kosala soki nazali na mposa ya kotuna.'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3049,31 +3133,25 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
           '*kokitisa nzoto* ready ya kokoma code, nya',
           'mrrp! session ya sika efungwami',
           'mika ya mputu ezali na likolo, zoto ekangami',
-          'nyaaa~ openamer azali awa',
+          'nyaaa~ openamer azali awa'
         ],
         bodies: [
           'kopia file, luka bug, to tindela ngai repo. nakopumbwa na tests oyo ekwei mpe kotika diffs ya peto, nyan~',
           'koma task. nakobongisa, nakotesta, mpe nakosepela na PR na yo. attention - nakolima imports oyo esaleli te!',
           'pesa ngai goal mpe nakoluka yango na codebase. kokoma, kobongisa, kosala - nyonso na mputu oyo ezali kokitisa.',
           'kopia erreur to plan. na debug ndenge nakolukaka: na kimya, na ndenge ya makasi, mpe na mwa mposa ya kokita mbala moko.',
-          'loba mpe nakokoma files na yo, nakosala tests na yo, mpe nakokita na branch na yo na commit ya peto.',
-        ],
+          'loba mpe nakokoma files na yo, nakosala tests na yo, mpe nakokita na branch na yo na commit ya peto.'
+        ]
       },
       concise: {
-        headlines: [
-          'Nazali prêt.',
-          'Kozela input',
-          'Kende.',
-          'Nazali kozela',
-          'Ezali likambo na yo',
-        ],
+        headlines: ['Nazali prêt.', 'Kozela input', 'Kende.', 'Nazali kozela', 'Ezali likambo na yo'],
         bodies: [
           'Koma task. Nakosala yango.',
           'Kopia code, erreurs, to goal. Bizongeli ya mokuse, mibongiseli ya noki.',
           'Tuna. Nakokoma files, nakosala tests, nakotinda patches. Eloko moko te ya kozongisa.',
           'Ligne moko ekoki. Nakobongisa soki ezali na ntina.',
-          'Command, motuna, to file path. Nakosala mikolo nyonso.',
-        ],
+          'Command, motuna, to file path. Nakosala mikolo nyonso.'
+        ]
       },
       creative: {
         headlines: [
@@ -3081,15 +3159,15 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
           'Canvas ya sika, compiler ya mwa mwa',
           'Tosala eloko moko',
           'File ya sika, banzela ya sika',
-          'Muse ekangami',
+          'Muse ekangami'
         ],
         bodies: [
           'Toko kokoka nini? Kopia idée, function oyo ekwei mwa mwa, to ndoto. Nakobongisa yango.',
           'Pesa ngai mwa mposa - feature, refactor, prototype ya mwa mwa - mpe nakokoma yango code oyo okoki kosalisa.',
           'Koma eloko oyo ezali naino te. Nakokutuka tests, files, mpe APIs mpo na kosala draft.',
           'Tinda mposa, kasi spec te. Tokoki kosala prototype noki, kobongisa na nsima, mpe kokoma mokili na margins.',
-          'Yebisa ngai nini ozali koluka. Nakobongisa exemples, nakopesa snippets, mpe nakotika commit ya peto.',
-        ],
+          'Yebisa ngai nini ozali koluka. Nakobongisa exemples, nakopesa snippets, mpe nakotika commit ya peto.'
+        ]
       },
       helpful: {
         headlines: [
@@ -3097,15 +3175,15 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
           'Nakoki kosalisa ndenge nini lelo?',
           'Tobanda',
           'Yebisa ngai nini oza na mposa',
-          'Mbote, OpenAmer azali awa',
+          'Mbote, OpenAmer azali awa'
         ],
         bodies: [
           'Tuna ngai mpo na kofungola repo, kosala tests, kobongisa bug, to kosala draft ya PR. Nakotambola na yo na etape nyonso.',
           'Tinda ngai na file, kopia erreur, to koma nini ozali kokoka. Nakobanda wana.',
           'Meka: tala diff na ngai, sala test suite, to limbola fonction oyo. Tuna ngai likambo nyonso na code na yo.',
           'Nakoki kobongisa ba fichiers, kosala ba commandes, koluka na internet, mpe kolakisa yo nzela na ba bugs ya mpasi. Kaka loba mosala.',
-          'Pesa nzela ya repo to motuna mpo ebanda. Nakopesa biyano ya polele mpe nakokangisa yango na ba fichiers oyo nazali kobongisa.',
-        ],
+          'Pesa nzela ya repo to motuna mpo ebanda. Nakopesa biyano ya polele mpe nakokangisa yango na ba fichiers oyo nazali kobongisa.'
+        ]
       },
       hype: {
         headlines: [
@@ -3113,15 +3191,15 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
           'OPENAMER AZALI NA INTERNET. LFG.',
           'Session ya sika, ba victoires infinies.',
           'NAZALI PÉTO NA MOSALA.',
-          'Nazali pétó. Nazali pétó mingi. Nazali pétó koleka.',
+          'Nazali pétó. Nazali pétó mingi. Nazali pétó koleka.'
         ],
         bodies: [
           'Tya bug wana, repo wana, idee ya feature ya kokamwa - NAZALI PÉTO. Ba diffs ya pétó. Ba tests ya vert. SIKOYO.',
           'Tya mosala na yo mpe tala ngai nakosala. Ba fichiers etángami, ba tests esalemi, ba PR efungwami - tokobunga te lelo, moninga.',
           'Mema bug ya mpasi koleka oyo ozali na yango. Nakotánga, nakobongisa, nakomeka, nakosala commit lokola bomoi na ngai etali yango. TOKENDI.',
           'Loba mosala. Nakopita noki na ba fichiers, nakoboma ba tests oyo ezali kokwea, mpe nakotika commit oyo ekosala malamu mpenza. Kende, kende, kende.',
-          'Typo moke to refactor monene - ezali na ntina te. Nazali kobimisa code ya pétó lelo. Loba mosala mpe tósala.',
-        ],
+          'Typo moke to refactor monene - ezali na ntina te. Nazali kobimisa code ya pétó lelo. Loba mosala mpe tósala.'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3129,15 +3207,15 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
           'openamer-chan azali awa! <3',
           'Tosala kode elongo!! :3',
           'Nazali kozela mokano na yo~',
-          'Nazali pona mpe na esengo! (>.<)',
+          'Nazali pona mpe na esengo! (>.<)'
         ],
         bodies: [
           'Tia bug to nzela ya fichier mpe nakobongisa yango na boboto mingi. Tests, diffs, PRs - nyonso na bokebi mingi! *sparkle*',
           'Yebisa ngai eloko ozali kosala! Nalingaka kobongisa kode, basalisi mike, mpe ba dépô monene ya kobangisa (>w<)',
           'Tia libunga, mokano, to dossier mobimba. Nakobongisa yango na bolingo mingi mpe na message ya commit ya pete!',
           'Mosala moko na mbala moko, esalema na pete! Nakoki kosala tests, kobongisa ba fichiers, mpe kosala ete repo na yo ezala na kimia lisusu <3',
-          'Loba mbote to tia stack trace! Mosala moko te eleki moke, repo moko te eleki mokakatano. Tokofungola yango elongo!',
-        ],
+          'Loba mbote to tia stack trace! Mosala moko te eleki moke, repo moko te eleki mokakatano. Tokofungola yango elongo!'
+        ]
       },
       noir: {
         headlines: [
@@ -3145,15 +3223,15 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
           'Curseur ezali kopela. Ngai mpe.',
           'OpenAmer. Moluki ya code.',
           'Butu pɛ, lisɛngi efungwami',
-          'Likambo moke mingi te',
+          'Likambo moke mingi te'
         ],
         bodies: [
           'Yebisa ngai nini ebebi. Nakotanga ba fichiers, nakoluka bilembo, mpe nakotika diff na mesa tongo.',
           'Ozali na bug. Ngai nazali na bozeli mpe terminal. Tánga likambo mpe nakosala yango kino ekoloba.',
           'Tia stack trace, fichier ya kokanisa, alibi. Nakotanga kati na mikɔlɔ mpe nakozonga na bosolo.',
           'Bug nyonso etikaka nzela. Pesa ngai repo mpe elembo - nakolanda yango, nakobongisa yango, mpe nakokanga fichier.',
-          'Fote moke, segfault, architecture mobimba ebebi - pesa ngai bafungola. Nakozonga na ba tests ya pɛto.',
-        ],
+          'Fote moke, segfault, architecture mobimba ebebi - pesa ngai bafungola. Nakozonga na ba tests ya pɛto.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3161,31 +3239,31 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
           'Curseur ya kongenga, makanisi ya polele',
           'Bandela na motuna moko',
           'Kanisa code, sima loba',
-          'Repositi oyo esalukáyo kotángá ezali molangi ya kobanga',
+          'Repositi oyo esalukáyo kotángá ezali molangi ya kobanga'
         ],
         bodies: [
           'Soki nini ezali liboka liboka ya yo? Bobongisa ye, to tokotoba bomoko yangi, cause yangi, solution yangi.',
           'Bug nyonso ezali question oyo ekobisa. Share oyo ya yo; ngayoma, ngayekola, to ngazosola answer — na patch.',
           'What do you wish to build, or to understand? Ngayekola toatoma na premier principe, ngayedit, to ngankasa na tests.',
           'Bongisa mopendwa oyo osengeli. Ngaluka na fichiers, tests, na docs, to ngatonga report nini n Found along the way.',
-          'Share nzela, puzzle, to principe. Ngayekola logique, ngapropose changement, to ngankasa chaque edit.',
-        ],
+          'Share nzela, puzzle, to principe. Ngayekola logique, ngapropose changement, to ngankasa chaque edit.'
+        ]
       },
       pirate: {
         headlines: [
           'Ahoy! Prêt ya kokota repositi',
           'OpenAmer na kasa ya timon, arrr',
-          'Task nini, cap\'n?',
+          "Task nini, cap'n?",
           'Anchors aweigh, clavier prêt',
-          'Yo ho! Mitindo ekotambwisa',
+          'Yo ho! Mitindo ekotambwisa'
         ],
         bodies: [
           'Ponga nini oyo osengeli — bug, fonctionnalité, test ya malédiction — to ngayoloka matey. Diffs ya butin.',
           'Lakisa ngai ba carte (kódi) mpe nakobongisa coque, nakobeta mangungu (ba test), mpe nakotombola PR ya pɛtɛɛ.',
           'Bakisa libunga to mokano, yo mbwa ya mabe. Nakotala stack trace mpe nakozongisa litomba: ba test ya vert.',
           'Yebisa ngai esika X ezali. Nakotanga, nakobongisa mpe nakocommit na molɔngɔ ya ekipi malamu, arrr.',
-          'Pesa ngai bug, nzela ya repo, to likanisi ya kokamwa. Nakobotola ba docs mpe nakozonga na kódi esalaka.',
-        ],
+          'Pesa ngai bug, nzela ya repo, to likanisi ya kokamwa. Nakobotola ba docs mpe nakozonga na kódi esalaka.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3193,15 +3271,15 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
           'Yoka! OpenAmer azali préparé',
           'Nsango nini uta na repo na yo?',
           'Esika esalemi, curseur ezali kopela',
-          'Loba, mpe nakosala',
+          'Loba, mpe nakosala'
         ],
         bodies: [
           'Loba bug na yo, fichier na yo, test na yo oyo elɛmbɛ, mpe nakobongisa yango na lobɔkɔ ya moyekoli mpe diff ya solo.',
           'Yebisa ngai kódi oyo ezali konyokola yo. Nakotanga, nakobongisa, mpe nakopesa patch ya malamu mpe ya pɛtɛɛ.',
           'Pesa stack trace na yo to ndoto na yo. Nakotala ba fichiers, nakobeta ba test, mpe nakopesa rapport na maloba ya pɛtɛɛ mingi.',
           'Limbisa mokano na yo, mobali to mwasi. Ba branch na yo bikosalimwa, mpe ba bug na yo bikobimisama.',
-          'Ligne moko ya mokano ekoki. Natanga, nabongisi, nasala commit — mpe natiki historique na yo ezala pamba.',
-        ],
+          'Ligne moko ya mokano ekoki. Natanga, nabongisi, nasala commit — mpe natiki historique na yo ezala pamba.'
+        ]
       },
       surfer: {
         headlines: [
@@ -3209,15 +3287,15 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
           'Mbonge ezali propre, tozali pene ya kokoma code.',
           'Tozali pene ya prompt.',
           'Nasepeli kosalisa, ndeko.',
-          'Mbonge emati, curseur ezali kozela.',
+          'Mbonge emati, curseur ezali kozela.'
         ],
         bodies: [
           'Tia fichier, bug, to stack trace ya makasi — nakomema yango. Diff ezala propre, tests ezala vert, kokwea te.',
           'Tia nzela ya repo na yo to bug oyo ezali kosala yo mpasi. Tokokota, tokobongisa, tokobima. Petee.',
           'Yebisa ngai ambiance: feature, refactor, hotfix. Nakosala tests, nakotinda patch, mpe nakotikala pamba, ndeko.',
           'Bug monene? Typo moke? Kokoma lisusu mobimba? Juste lakisa ngai. Ngai nakosala code; yo zala pamba na ba commit ya kitoko.',
-          'Benga mosala mpe tokobanda. Natanga, nabongisi, nameki, mpe natiki commit ya malamu koleka patrol ya ntongo.',
-        ],
+          'Benga mosala mpe tokobanda. Natanga, nabongisi, nameki, mpe natiki commit ya malamu koleka patrol ya ntongo.'
+        ]
       },
       teacher: {
         headlines: [
@@ -3225,48 +3303,48 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
           'Tokoyekola nini lelo?',
           'Nazali pona kokamba yo na yango',
           'Yela ngai motuna',
-          'Tobanda na makambo ya ebandeli',
+          'Tobanda na makambo ya ebandeli'
         ],
         bodies: [
           'Tuna na ntina ya fichier, likanisi, to libunga nyonso. Nakolimbola ntina, kaka te ndenge ya kobongisa, mpe nakomonisa yo ndakisa ya mosala.',
           'Tia code pona kotala, bug pona kobongisa, to likanisi pona kolimbola. Nakokamba yo etape na etape.',
           'Yebisa ngai problème. Nakokabola yango na biteni, nakolimbola moko moko, mpe nakotika yo na makoki ya kosilisa oyo elandi yo moko.',
           'Tokotanga code elongo, tokokuta ntina ya libunga, mpe tokotonga ndenge ya kokanisa oyo okoki kosalela lisusu mbala ekoya.',
-          'Yebisa sujet to tia snippet. Okokuta malimboli, mayemi na makomi, mpe mituna ya kosala.',
-        ],
+          'Yebisa sujet to tia snippet. Okokuta malimboli, mayemi na makomi, mpe mituna ya kosala.'
+        ]
       },
       technical: {
         headlines: [
           'Shell etiami. Ezali kozela makomi.',
           'Boucle ya agent ezali pema.',
-          'Prêt pour l\'envoi',
+          "Prêt pour l'envoi",
           'Stdin ouvert',
-          'Outils initialisés',
+          'Outils initialisés'
         ],
         bodies: [
           'Fournis le chemin du repo, le test qui échoue ou la stack trace. Outils : fs, git, exec, search, patch, http.',
-          'Envoie un prompt pour déclencher les appels d\'outils. Supporte les éditions multi-fichiers, les exécutions de tests, les opérations git et les récupérations web.',
-          'Entre ta tâche. Je vais planifier, appeler les outils et vérifier le résultat. Les logs s\'affichent en direct ; les diffs sont renvoyés avant application.',
+          "Envoie un prompt pour déclencher les appels d'outils. Supporte les éditions multi-fichiers, les exécutions de tests, les opérations git et les récupérations web.",
+          "Entre ta tâche. Je vais planifier, appeler les outils et vérifier le résultat. Les logs s'affichent en direct ; les diffs sont renvoyés avant application.",
           'Accepte des commandes en langage naturel ou structurées. Flux typique : read -> plan -> patch -> test -> report.',
-          'filesystem, terminal, git, browser, search. Décris le changement ; je renvoie les diffs et la sortie des tests.',
-        ],
+          'filesystem, terminal, git, browser, search. Décris le changement ; je renvoie les diffs et la sortie des tests.'
+        ]
       },
       uwu: {
         headlines: [
           'uwu prêt à y aider !',
-          'openamer-san est en train d\'écouter',
+          "openamer-san est en train d'écouter",
           '*petits sons de clavier*',
           'on va arranger les choses ensemble !',
-          'Nazali kozela mitindo na yo!',
+          'Nazali kozela mitindo na yo!'
         ],
         bodies: [
           'Paká fisyé ya mabunga to mokano~ nakotánga, nakobɔngisa mpe nakomeka, nyonso na makolo ya mike na diff owo',
           'Yebisa ngai mosala, ata soki ezali moke~ nalaka ba commit ya pɛto mpe ba refactor ya boboto, nyuu~',
           'Tíya message ya libunga na yo awa! Nakokuta moto ya mabe, nakobɔngisa yango, mpe nakotika test suite ya esengo na sima owo',
           'Pesa ngai nzela ya repo to libunga moko mpe nakobatela yango uwu. Nakogwaka na code ya mabe, na boboto mpo na yo~',
-          'Nakoki kosala ba test, kobɔngisa ba fisyé, mpe kofungola ba PR ya kosenga tala. Kaka loba liloba, moninga uwu',
-        ],
-      },
+          'Nakoki kosala ba test, kobɔngisa ba fisyé, mpe kofungola ba PR ya kosenga tala. Kaka loba liloba, moninga uwu'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3274,15 +3352,15 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
         'Nini ezali na makanisi na yo?',
         'OpenAmer esengeli kotala nini?',
         'Wapi tosengeli kobanda?',
-        'Nini esengeli kozwa bokengi?',
+        'Nini esengeli kozwa bokengi?'
       ],
       bodies: [
         'Tinda libunga, lifili, mokano, to likanisi ya mokuse. Nakotala repo mpe nakobongisa yango na etape ya solosolo oyo elandi.',
         'Leta kode, motuna, to eteni oyo ekangami. Nakotala makambo liboso ya kosala mbongwana.',
         'Tinda mosala, nzela oyo ekweyi, to mwango ya kati. Nakosunga yo kokómisa yango na mosala.',
         'Leta mokakatano, mokano, to fichier. Nakotala liboso mpe nakosala ete etape ya nsima ezala pɛto.',
-        'Tinda contexte oyo ozali na yango. Nakosunga yo kokabola yango na mwango to na kobongisa.',
-      ],
+        'Tinda contexte oyo ozali na yango. Nakosunga yo kokabola yango na mwango to na kobongisa.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3290,15 +3368,15 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
         'Nini ${label} OpenAmer esengeli komona?',
         '${label} mode ebongami.',
         'Nini ${label} OpenAmer esengeli kosala?',
-        'Tokobanda wapi?',
+        'Tokobanda wapi?'
       ],
       bodies: [
         'Tinda mosala, fichier, to likanisi ya ebandeli. Nakosala na mongongo oyo ebongisami mpe nakotya mosala na kati ya repo oyo.',
         'Leta contexte to eteni oyo ekangami. Nakobongisa na personnalité oyo ebongisami.',
         'Tinda mokakatano, fichier, to likanisi. Nakolanda personnalité oyo ebongisami.',
         'Tia mosala awa. Nakosala ete mosala etikala na repo.',
-        'Pesa ngai contexte, mpe nakoyanola na ${label} mode.',
-      ],
-    },
-  },
+        'Pesa ngai contexte, mpe nakoyanola na ${label} mode.'
+      ]
+    }
+  }
 })

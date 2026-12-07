@@ -45,7 +45,7 @@ export const ss = defineLocale({
     update: 'Buyekeza',
     tryHint: term => `Yetama “${term}”`,
     on: 'Vuliwe',
-    off: 'Valiwe',
+    off: 'Valiwe'
   },
   fileMenu: {
     revealFinder: 'Veza ku-Finder',
@@ -60,7 +60,7 @@ export const ss = defineLocale({
     renameLabel: 'Libito lelisha',
     deleteTitle: name => `Susa ${name}?`,
     deleteBody: 'Itawudluliselwa kuTrash — ungayibuyisa lapho.',
-    pathCopied: 'Indlela ikopishiwe',
+    pathCopied: 'Indlela ikopishiwe'
   },
   boot: {
     ready: 'OpenAmer Desktop isilungele',
@@ -70,7 +70,7 @@ export const ss = defineLocale({
       loadingSettings: 'Kulayisha zilungiselelo ze-OpenAmer',
       loadingSessions: 'Kulayisha amaseshini akamuva',
       startingDesktopConnection: 'Kucala ukuxhumana kwedesktop',
-      startingOpenAmerDesktop: 'Kucala OpenAmer Desktop…',
+      startingOpenAmerDesktop: 'Kucala OpenAmer Desktop…'
     },
     errors: {
       backgroundExited: 'Inqubo yangemuva ye-OpenAmer iphumile.',
@@ -79,13 +79,15 @@ export const ss = defineLocale({
       desktopBootFailed: 'Kuqalisa idesktop kwehlulekile',
       gatewayConnectionLost: 'Uxhumano nesango lulahlekile',
       gatewaySignInRequired: 'Kudingeka ukungena esangweni',
-      ipcBridgeUnavailable: 'Ibhubhuloho le-IPC yedesktop alitholakali.',
+      ipcBridgeUnavailable: 'Ibhubhuloho le-IPC yedesktop alitholakali.'
     },
     failure: {
-      title: "OpenAmer ayikwazanga kucala",
-      description: "Isango langemuva asiphakamanga. Zama elinye lamanyathelo okubuyisa ngezansi. Akukho lapha lokucisha tinkhulumo noma zilungiselelo takho.",
+      title: 'OpenAmer ayikwazanga kucala',
+      description:
+        'Isango langemuva asiphakamanga. Zama elinye lamanyathelo okubuyisa ngezansi. Akukho lapha lokucisha tinkhulumo noma zilungiselelo takho.',
       remoteTitle: 'Kudingeka ukungena esangweni lesikude',
-      remoteDescription: 'Iseshini yakho yesango lesikude iphelelwe sikhathi. Ngena futsi ukuze uxhume kabusha. Akukho lapha lokucisha tinkhulumo noma zilungiselelo takho.',
+      remoteDescription:
+        'Iseshini yakho yesango lesikude iphelelwe sikhathi. Ngena futsi ukuze uxhume kabusha. Akukho lapha lokucisha tinkhulumo noma zilungiselelo takho.',
       retry: 'Phindza',
       repairInstall: 'Lungisa ukufakwa',
       useLocalGateway: 'Sebentisa isango lasekhaya',
@@ -93,9 +95,11 @@ export const ss = defineLocale({
       back: 'Emuva',
       openLogs: 'Vula emalogi',
       repairHint: 'Ukulungisa kuphindza kusebentise isifaki futhi kungatsatsa imizuzu lembalwa kumshini lomusha.',
-      remoteSignInHint: signInLabel => `Kuphuma kuseshini yesiphequluli lesikhashane legciniwe, bese kuvula ${signInLabel}. Sebentisa lisango lendzawo kuze ushintshele kuseva lefakiwe.`,
+      remoteSignInHint: signInLabel =>
+        `Kuphuma kuseshini yesiphequluli lesikhashane legciniwe, bese kuvula ${signInLabel}. Sebentisa lisango lendzawo kuze ushintshele kuseva lefakiwe.`,
       signOutAndSignIn: 'Phuma & ngena',
-      remoteFailureHint: 'Hlola i-URL yesango nekungena ngaphansi kwezilungiselelo zesango, noma shintsha uye esangweni lasekhaya.',
+      remoteFailureHint:
+        'Hlola i-URL yesango nekungena ngaphansi kwezilungiselelo zesango, noma shintsha uye esangweni lasekhaya.',
       hideRecentLogs: 'Fihla emalogi akamuva',
       showRecentLogs: 'Khombisa emalogi akamuva',
       signedInTitle: 'Ungenile',
@@ -105,8 +109,8 @@ export const ss = defineLocale({
       signInFailed: 'Ukungena kwehlulekile',
       signInToRemoteGateway: 'Ngena esangweni lesikude',
       signInWithProvider: provider => `Ngena nge-${provider}`,
-      identityProvider: 'umhlinzeki wakho we-ID',
-    },
+      identityProvider: 'umhlinzeki wakho we-ID'
+    }
   },
   notifications: {
     region: 'Taziso',
@@ -119,21 +123,23 @@ export const ss = defineLocale({
     copyDetail: 'Kopisha imininingwane',
     copyDetailFailed: 'Akukwazekanga kukopisha imininingwane yesaziso',
     backendOutOfDateTitle: 'I-backend iphelelwe yisikhathi',
-    backendOutOfDateMessage: 'I-backend yakho ye-OpenAmer indzala kunele build ye-desktop, futhi ingahle ingasebenti kahle. Yibuyekeze ukuze zihambisane.',
+    backendOutOfDateMessage:
+      'I-backend yakho ye-OpenAmer indzala kunele build ye-desktop, futhi ingahle ingasebenti kahle. Yibuyekeze ukuze zihambisane.',
     installMethodUnsupportedTitle: 'Indlela yokufaka engasekelwe',
     updateOpenAmer: 'Buyekeza OpenAmer',
     updateReadyTitle: 'Ubuyekezo lulungile',
     updateReadyMessage: count => `${count} lushintjo lolusha${count === 1 ? '' : 's'} luyatfolakala.`,
-    seeWhatsNew: "Bona okusha",
+    seeWhatsNew: 'Bona okusha',
     errors: {
       elevenLabsNeedsKey: 'I-STT ye-ElevenLabs idinga ELEVENLABS_API_KEY.',
       elevenLabsRejectedKey: 'I-ElevenLabs yale ikhiye ye-API (401).',
       gatewayAuthFailed: 'Ukugunyazwa kwe-gateway kwehlulekile — hlola API_SERVER_KEY yakho.',
-      methodNotAllowed: 'I-backend ye-desktop yale leso sicelo (405 Indlela Ayivunyelwe). Zama kuqalisa kabusha OpenAmer Desktop.',
+      methodNotAllowed:
+        'I-backend ye-desktop yale leso sicelo (405 Indlela Ayivunyelwe). Zama kuqalisa kabusha OpenAmer Desktop.',
       microphonePermission: 'Imvume yemakrofoni yaliwe.',
       openaiRejectedApiKey: 'I-OpenAI yale ikhiye ye-API.',
       openaiRejectedApiKeyWithStatus: status => `OpenAI yale sikhiya se-API (${status} invalid_api_key).`,
-      openaiTtsNeedsKey: 'I-TTS ye-OpenAI idinga VOICE_TOOLS_OPENAI_KEY noma OPENAI_API_KEY.',
+      openaiTtsNeedsKey: 'I-TTS ye-OpenAI idinga VOICE_TOOLS_OPENAI_KEY noma OPENAI_API_KEY.'
     },
     voice: {
       configureSpeechToText: 'Hlela inkulumo-kuya-umbhalo ukuthi isebentise imodi yezwi.',
@@ -152,7 +158,7 @@ export const ss = defineLocale({
       transcriptionFailed: 'Ukubhala izwi kwehlulekile.',
       transcriptionUnavailable: 'Kubhalwa kwelizwi akukakabi khona.',
       tryRecordingAgain: 'Zama kuphinda urekhode.',
-      unavailable: 'Lizwi alitholakali',
+      unavailable: 'Lizwi alitholakali'
     },
     native: {
       approvalTitle: 'Kudingeka imvume',
@@ -165,11 +171,12 @@ export const ss = defineLocale({
       turnErrorTitle: 'Umjikelo wehlulekile',
       backgroundDoneTitle: 'Umsebenzi wangemuva usuphelile',
       backgroundFailedTitle: 'Umsebenzi wangemuva wehlulekile',
-      creditsTitle: 'Emakredithi',
-    },
+      creditsTitle: 'Emakredithi'
+    }
   },
   remoteDisplayBanner: {
-    message: reason => `Kudvweba ngesofthiwe kuyasebenta — kutfolakele sikrini lesikhashane (${reason}). Kusheshisa nge-GPU kuvaliwe kuvikela kubanita.`,
+    message: reason =>
+      `Kudvweba ngesofthiwe kuyasebenta — kutfolakele sikrini lesikhashane (${reason}). Kusheshisa nge-GPU kuvaliwe kuvikela kubanita.`
   },
   billingBlock: {
     titleOpenamer: 'Uphelelwe ngemakredithi e-OpenAmer',
@@ -177,7 +184,7 @@ export const ss = defineLocale({
     fallbackMessage: 'I-akhawunti yakho iphelelwe ngemakredithi. Engeza emakredithi kuze uqhubeke.',
     openBilling: 'Vula ukukhokhela',
     addCredits: 'Engeza emakredithi',
-    dismiss: 'Cisha',
+    dismiss: 'Cisha'
   },
   titlebar: {
     hideSidebar: 'Fihla ibha yaseceleni',
@@ -197,7 +204,7 @@ export const ss = defineLocale({
     layoutEditorTitle: 'Umhleli wesakhiwo — chofoza nge-⌘ kusetha kabusha isakhiwo',
     minimize: 'Nciphisa',
     maximize: 'Khulisa',
-    closeWindow: 'Vala',
+    closeWindow: 'Vala'
   },
   keybinds: {
     title: 'Tifinyeto tekhibhodi',
@@ -214,7 +221,7 @@ export const ss = defineLocale({
       profiles: 'Emaphrofayili',
       session: 'Iseshini',
       navigation: 'Kuhamba',
-      view: 'Buka',
+      view: 'Buka'
     },
     actions: {
       'keybinds.openPanel': 'Vula izinqamuleli zekhibhodi',
@@ -293,8 +300,8 @@ export const ss = defineLocale({
       'composer.slash': 'Ipalette yemiyalo ye-slash',
       'composer.help': 'Lusito lolushesha',
       'composer.history': 'Jikeleza i-popover / umlando',
-      'composer.cancel': 'Vala i-popover · khansela kugijima',
-    },
+      'composer.cancel': 'Vala i-popover · khansela kugijima'
+    }
   },
   language: {
     label: 'Lulwimi',
@@ -303,7 +310,7 @@ export const ss = defineLocale({
     saveError: 'Kuhlulekile kubuyekeza lulwimi',
     switchTo: 'Shintsha lulwimi',
     searchPlaceholder: 'Sesha tilwimi…',
-    noResults: 'Kute tilwimi letitfolakele',
+    noResults: 'Kute tilwimi letitfolakele'
   },
   settings: {
     closeSettings: 'Vala izilungiselelo',
@@ -328,11 +335,12 @@ export const ss = defineLocale({
       about: 'Mayelana',
       billing: 'Ukukhokha',
       notifications: 'Taziso',
-      plugins: 'Ama-plugin',
+      plugins: 'Ama-plugin'
     },
     plugins: {
       title: 'Ama-plugin edeskithophu',
-      blurb: 'Izandiso ze-UI ezilayishwe kule-app — zifakwe ekwakhiweni, noma zifakwe kufolda ye-desktop-plugins (kufaka netibhalwe yi-OpenAmer). Kukhubaza kukhipha i-plugin ngokuphila futhi kuqhubeka ngemva kokuqalisa kabusha.',
+      blurb:
+        'Izandiso ze-UI ezilayishwe kule-app — zifakwe ekwakhiweni, noma zifakwe kufolda ye-desktop-plugins (kufaka netibhalwe yi-OpenAmer). Kukhubaza kukhipha i-plugin ngokuphila futhi kuqhubeka ngemva kokuqalisa kabusha.',
       count: n => `${n} kufakiwe`,
       openFolder: 'Vula ifolda yama-plugin',
       rescan: 'Skena kabusha',
@@ -344,50 +352,52 @@ export const ss = defineLocale({
       kinds: {
         bundled: 'kuhambisana',
         disk: 'kudiski',
-        runtime: 'sikhathi sokusebenza',
+        runtime: 'sikhathi sokusebenza'
       },
-      manage: 'Phatha emaphulagi wejenti',
+      manage: 'Phatha emaphulagi wejenti'
     },
     notifications: {
       title: 'Taziso',
-      intro: 'Taziso tasedeskithophu temvelo, tihlukene netitoast tasekuhlelweni. Leti tisedivayisini — ikhompyutha ngayinye igcina kuhlelwa kwayo.',
+      intro:
+        'Taziso tasedeskithophu temvelo, tihlukene netitoast tasekuhlelweni. Leti tisedivayisini — ikhompyutha ngayinye igcina kuhlelwa kwayo.',
       enableAll: 'Vula taziso',
       enableAllDesc: 'Sishintsi lesikhulu. Sicime lesi kuthulisa tonkhe taziso letingezansi.',
       focusedHint: 'Taziso tekuphelela tikhala kuphela uma OpenAmer isemumva.',
       kinds: {
         approval: {
           label: 'Kudingeka imvume',
-          description: 'Umyalo ulindele kutsi uwuvume noma uwunqabe.',
+          description: 'Umyalo ulindele kutsi uwuvume noma uwunqabe.'
         },
         input: {
           label: 'Kudingeka imifaka',
-          description: 'OpenAmer ibute umbuzo noma idinga iphasiwedi noma imfihlo.',
+          description: 'OpenAmer ibute umbuzo noma idinga iphasiwedi noma imfihlo.'
         },
         turnDone: {
           label: 'Impendvulo ilungile',
-          description: 'Sikhathi sekusebenza siphelile ngesikhatsi OpenAmer isemumva.',
+          description: 'Sikhathi sekusebenza siphelile ngesikhatsi OpenAmer isemumva.'
         },
         turnError: {
           label: 'Sikhathi sehlulekile',
-          description: 'Sikhathi siphele ngephutha.',
+          description: 'Sikhathi siphele ngephutha.'
         },
         backgroundDone: {
           label: 'Umsebenti wemumva uphelile.',
-          description: 'Umyalo wetheminali losemumva uphelile.',
+          description: 'Umyalo wetheminali losemumva uphelile.'
         },
         credits: {
           label: 'Taziso tekhredithi',
-          description: 'Kufinyelela kukhredithi kumisiwe noma kubuyiselwe.',
-        },
+          description: 'Kufinyelela kukhredithi kumisiwe noma kubuyiselwe.'
+        }
       },
       test: 'Tfumela saziso sekuhlola',
       testTitle: 'OpenAmer',
       testBody: 'Taziso tiyasebenta.',
-      testSent: 'Kuhlola kutfunyelwe. Uma kute lokubonakalako, hlola timvume tetaziso te-OS yakho kanye neKugxila/Kungaphazamisi.',
+      testSent:
+        'Kuhlola kutfunyelwe. Uma kute lokubonakalako, hlola timvume tetaziso te-OS yakho kanye neKugxila/Kungaphazamisi.',
       testUnsupported: 'Lolu hlelo alusekeli taziso temvelo.',
       completionSoundTitle: 'Umsindvo wekuphelela',
       completionSoundDesc: 'Udlala uma sikhathi se-agent siphela. Khetsa isethi lehleliwe bese uyibuka lapha.',
-      completionSoundPreview: 'Buka',
+      completionSoundPreview: 'Buka'
     },
     sections: {
       model: 'Imodeli',
@@ -397,7 +407,7 @@ export const ss = defineLocale({
       safety: 'Kuphepha',
       memory: 'Imemori Nomongo',
       voice: 'Livi',
-      advanced: 'Kuchubekile',
+      advanced: 'Kuchubekile'
     },
     searchPlaceholder: {
       about: 'Mayelana ne-OpenAmer Yedeskithophu',
@@ -405,37 +415,41 @@ export const ss = defineLocale({
       gateway: 'Kuxhumana kwe-Gateway...',
       keys: 'Sesha emakhiya e-API...',
       mcp: 'Sesha emaseva e-MCP...',
-      sessions: 'Sesha amaseshini lagcinwe...',
+      sessions: 'Sesha amaseshini lagcinwe...'
     },
     modeOptions: {
       light: {
         label: 'Khanya',
-        description: 'Tindzawo tedesktop letikhanyako',
+        description: 'Tindzawo tedesktop letikhanyako'
       },
       dark: {
         label: 'Mnyama',
-        description: 'Indzawo yemsebenti lengakhanyi kakhulu',
+        description: 'Indzawo yemsebenti lengakhanyi kakhulu'
       },
       system: {
         label: 'Sistimu',
-        description: 'Landzela kubukeka kwe-OS',
-      },
+        description: 'Landzela kubukeka kwe-OS'
+      }
     },
     appearance: {
       title: 'Kubukeka',
-      intro: 'Leti tikhethelo tekubonisa tasedeskithophu kuphela. Imodi ilawula kukhanya; itimu ilawula iphalethi yekugcizelela kanye nekuhlotjiswa kwendzawo yengcoco.',
+      intro:
+        'Leti tikhethelo tekubonisa tasedeskithophu kuphela. Imodi ilawula kukhanya; itimu ilawula iphalethi yekugcizelela kanye nekuhlotjiswa kwendzawo yengcoco.',
       colorMode: 'Imodi yemibala',
       colorModeDesc: 'Khetsa imodi lengagucuki noma vumela OpenAmer ilandzele silungiselelo sesistimu yakho.',
       toolViewTitle: 'Kubonisa Kwethuluzi',
-      toolViewDesc: 'Umkhicito ufihla imilayezo yethuluzi lengacocwa; Ithekhinikali ikhombisa konkhe lokufakiwe/lokukhishwe.',
+      toolViewDesc:
+        'Umkhicito ufihla imilayezo yethuluzi lengacocwa; Ithekhinikali ikhombisa konkhe lokufakiwe/lokukhishwe.',
       uiScaleTitle: 'Isikali se-UI',
-      uiScaleDesc: (percent: number) => `Kukhulisa nobe kunciphise umbhalo netilawuli kulo lonkhe luhlelo. Cmd/Ctrl kanye na-+, - na-0 nako kuyasebenta. Kwanyalo: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `Kukhulisa nobe kunciphise umbhalo netilawuli kulo lonkhe luhlelo. Cmd/Ctrl kanye na-+, - na-0 nako kuyasebenta. Kwanyalo: ${percent}%.`,
       translucencyTitle: 'Kubonakala kwewindi',
       translucencyDesc: 'Bona ideskithophu yakho kulo lonkhe iwindi. macOS ne-Windows kuphela.',
       backdropTitle: 'Ingemuva yengcoco',
       backdropDesc: 'Isithombe sesifanekiso lesingacaci ngemuva kwengcoco.',
       embedsTitle: 'Okufakwe ngaphakathi',
-      embedsDesc: 'Kubuka lokunothile kulayishwa kumasayithi elabanye (YouTube, X, …). Buta ikhombisa indzawo yokubamba kuze uvumele ngakunye; Njalonjalo ikulayisha ngokuzenzakalela; Valiwe igcina linka letilula.',
+      embedsDesc:
+        'Kubuka lokunothile kulayishwa kumasayithi elabanye (YouTube, X, …). Buta ikhombisa indzawo yokubamba kuze uvumele ngakunye; Njalonjalo ikulayisha ngokuzenzakalela; Valiwe igcina linka letilula.',
       embedsAsk: 'Buta',
       embedsAlways: 'Njalonjalo',
       embedsOff: 'Valiwe',
@@ -446,9 +460,11 @@ export const ss = defineLocale({
       technicalDesc: 'Faka ematsambo netiphumo tethuluzi letingacocwa kanye nemininingwane yeleveli lephansi.',
       themeTitle: 'Itimu',
       themeDesc: 'Amaphalethi edeskithophu kuphela. Imodi lekhetsiwe isetjentiswa phezulu.',
-      themeProfileNote: profile => `Kugcinelwe iphrofayela ye-${profile} — iphrofayela ngayinye igcina ingcikitsi yayo.`,
+      themeProfileNote: profile =>
+        `Kugcinelwe iphrofayela ye-${profile} — iphrofayela ngayinye igcina ingcikitsi yayo.`,
       installTitle: 'Faka kusuka ku-VS Code',
-      installDesc: 'Namatsa i-id yesandiso se-Makethethi (sib. dracula-theme.theme-dracula) kute uguqule itimu yayo yemibala ibe liphalethi ledeskithophu.',
+      installDesc:
+        'Namatsa i-id yesandiso se-Makethethi (sib. dracula-theme.theme-dracula) kute uguqule itimu yayo yemibala ibe liphalethi ledeskithophu.',
       installPlaceholder: 'umshicileli.sandziso',
       installButton: 'Faka',
       installing: 'Kuyafakwa…',
@@ -458,8 +474,10 @@ export const ss = defineLocale({
       importedBadge: 'Kungenisiwe',
       pet: {
         title: 'Sifuywa',
-        intro: 'Yamukela i-mascot ye-petdex lenyakazako lentanta phezu kwe-app futsi iphendvula kuloko OpenAmer lokwentako — igijima ngesikhatsi emathulusi asebenta, ijabula uma kuphumelela, icunula uma kuba nemaphutsa.',
-        restartHint: 'Tifuyo tidzinga kucala kabusha ngekuphangisa — i-app lejikelelayo yacala ngaphambi kwekutsi lesici sengezwe. Phuma bese uvula OpenAmer kabusha, bese ubuyela lapha.',
+        intro:
+          'Yamukela i-mascot ye-petdex lenyakazako lentanta phezu kwe-app futsi iphendvula kuloko OpenAmer lokwentako — igijima ngesikhatsi emathulusi asebenta, ijabula uma kuphumelela, icunula uma kuba nemaphutsa.',
+        restartHint:
+          'Tifuyo tidzinga kucala kabusha ngekuphangisa — i-app lejikelelayo yacala ngaphambi kwekutsi lesici sengezwe. Phuma bese uvula OpenAmer kabusha, bese ubuyela lapha.',
         on: 'Kuvuliwe',
         off: 'Kuvaliwe',
         scaleTitle: 'Bukhulu',
@@ -469,7 +487,7 @@ export const ss = defineLocale({
         chooseTitle: 'Khetsa sifuyo',
         chooseDesc: 'Kukhetsa kufaka sifuyo (uma kudzingeka) bese kusenta sisebente.',
         searchPlaceholder: 'Sesha tifuyo…',
-        unreachable: "Asikwati kufinyelela kugalari ye-petdex. Hlola inethiwekhi yakho bese uvula lelikhasi kabusha.",
+        unreachable: 'Asikwati kufinyelela kugalari ye-petdex. Hlola inethiwekhi yakho bese uvula lelikhasi kabusha.',
         noMatch: query => `Kute tilwane tasekhaya letifana ne-"${query}".`,
         installedTag: 'kufakiwe',
         generatedTag: 'Kukhicitiwe',
@@ -478,7 +496,7 @@ export const ss = defineLocale({
         uninstall: name => `Susa ${name}`,
         delete: name => `Susa ${name}`,
         deleteTitle: name => `Susa ${name}?`,
-        deleteBody: "Loku kucisha sifuyo unomphela — ngeke siphindze sifakwe.",
+        deleteBody: 'Loku kucisha sifuyo unomphela — ngeke siphindze sifakwe.',
         deleteConfirm: 'Susa',
         rename: name => `Yetsa kabusha ${name}`,
         renameTitle: 'Shintsha ligama lesifuyo',
@@ -491,8 +509,8 @@ export const ss = defineLocale({
         exportFailed: slug => `Akukwazekanga kutfumela ngaphandle ${slug}`,
         noneAvailable: 'Kute tifuyo letikhona kutsi tivulwe nyalo.',
         turnOnFailed: 'Akukwatiwanga kuvula sifuyo.',
-        turnOffFailed: 'Akukwatiwanga kuvala sifuyo.',
-      },
+        turnOffFailed: 'Akukwatiwanga kuvala sifuyo.'
+      }
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
@@ -503,25 +521,27 @@ export const ss = defineLocale({
       updates: 'Tibuyeketo',
       checkNow: 'Hlola nyalo',
       checking: 'Kuyahlolwa…',
-      seeWhatsNew: "Bona lokusha",
+      seeWhatsNew: 'Bona lokusha',
       updateNow: 'Buyeketa nyalo',
       releaseNotes: 'Emanotsi ekukhululwa',
-      onLatest: "Usesenguqulweni yamuva.",
+      onLatest: 'Usesenguqulweni yamuva.',
       installing: 'Umbuyeketo uyafakwa nyalo.',
-      cantUpdate: "Lolwakhiwo alukwati kutibuyeketa ngaphakathi kwe-app.",
-      cantReach: "Asikwati kufinyelela kuseva yekubuyeketa.",
+      cantUpdate: 'Lolwakhiwo alukwati kutibuyeketa ngaphakathi kwe-app.',
+      cantReach: 'Asikwati kufinyelela kuseva yekubuyeketa.',
       tapCheck: 'Cindza "Hlola nyalo" kute ufune tibuyeketo.',
-      updateReady: count => `Sibuyeketo lesisha sesilungile (kufakwe tingucuko letingu-${count}${count === 1 ? '' : 's'}).`,
+      updateReady: count =>
+        `Sibuyeketo lesisha sesilungile (kufakwe tingucuko letingu-${count}${count === 1 ? '' : 's'}).`,
       lastChecked: age => `Kugcine kuhlolwe ${age}`,
       justNowSuffix: '· nyalo nje',
       automaticUpdates: 'Tibuyeketo letizenzakalelako',
-      automaticUpdatesDesc: 'OpenAmer ihlola tibuyeketo ngokuzenzakalela ngemuva bese ikwatsa ngesikhatsi umbuyeketo ulungele.',
+      automaticUpdatesDesc:
+        'OpenAmer ihlola tibuyeketo ngokuzenzakalela ngemuva bese ikwatsa ngesikhatsi umbuyeketo ulungele.',
       branchCommit: (branch, commit) => `Ligatja ${branch} · Sibopho ${commit}`,
       never: 'akukaze',
       justNow: 'nyalo nje',
       minAgo: count => `Emaminithi langu-${count} lendlulile`,
       hoursAgo: count => `Emahora langu-${count} lendlulile`,
-      daysAgo: count => `Emalanga langu-${count} lendlulile`,
+      daysAgo: count => `Emalanga langu-${count} lendlulile`
     },
     config: {
       none: 'Kute',
@@ -537,7 +557,8 @@ export const ss = defineLocale({
       imported: 'Tilungiselelo tingenisiwe',
       invalidJson: 'I-JSON yetilungiselelo ayivumelekile',
       keepAwakeTitle: 'Gcina ikhompuyutha iphapheme',
-      keepAwakeDesc: 'Vimbela lekhompuyutha kutsi ilale kuze imisebenti letsatsa sikhatsi lesidze noma yasebusuku ichubeke. Sibonisi sisengafiphala.',
+      keepAwakeDesc:
+        'Vimbela lekhompuyutha kutsi ilale kuze imisebenti letsatsa sikhatsi lesidze noma yasebusuku ichubeke. Sibonisi sisengafiphala.'
     },
     credentials: {
       pasteKey: 'Namatselisa sikhiya',
@@ -547,7 +568,7 @@ export const ss = defineLocale({
       couldNotSave: 'Akukwazekanga kugcina imininingwane yekungena.',
       remove: 'Susa',
       getKey: 'Tfola sikhiye',
-      saving: 'Kuyagcinwa',
+      saving: 'Kuyagcinwa'
     },
     envActions: {
       actionsFor: label => `Tento ta-${label}`,
@@ -558,7 +579,7 @@ export const ss = defineLocale({
       revealValue: 'Veta linani',
       replace: 'Faka lokunye',
       set: 'Setha',
-      clear: 'Sula',
+      clear: 'Sula'
     },
     gateway: {
       loading: 'Kulayishwa tilungiselelo telisango...',
@@ -566,23 +587,29 @@ export const ss = defineLocale({
       unavailableDesc: 'Libhuloho le-IPC ledeskithophu alinikezi tilungiselelo telisango.',
       title: 'Luchumano lwelisango',
       envOverride: 'Kweca kwemvelo',
-      intro: 'OpenAmer yedeskithophu icalisa lisango layo lasekhaya ngekutilungiselela. Sebentisa lisango lelikhashane nawufuna loluhlelo lulawule sisebenti sangemuva se-OpenAmer lesesivele sisebenta kulomunye umshini noma ngemuva kwemmeleli lowetsembekile. Khetsa iphrofayili ngentasi kuze uyinike umsingatsi wayo lokhashane.',
+      intro:
+        'OpenAmer yedeskithophu icalisa lisango layo lasekhaya ngekutilungiselela. Sebentisa lisango lelikhashane nawufuna loluhlelo lulawule sisebenti sangemuva se-OpenAmer lesesivele sisebenta kulomunye umshini noma ngemuva kwemmeleli lowetsembekile. Khetsa iphrofayili ngentasi kuze uyinike umsingatsi wayo lokhashane.',
       appliesTo: 'Kusebenta ku-',
       allProfiles: 'Onkhe emaphrofayili',
       defaultConnection: 'Luchumano lolutentakalelako lwayo yonkhe iphrofayili lengenalo luchumano lwayo lolwehlukile.',
-      profileConnection: profile => `Loluchumano lusetjentiswa kuphela nangabe “${profile}” kuyiphrofayili lesebentako. Khetsa Sebentisa lisango lelitentakalelako kuze ususe luchumano lwayo lolwehlukile.`,
+      profileConnection: profile =>
+        `Loluchumano lusetjentiswa kuphela nangabe “${profile}” kuyiphrofayili lesebentako. Khetsa Sebentisa lisango lelitentakalelako kuze ususe luchumano lwayo lolwehlukile.`,
       envOverrideTitle: 'Lokugucukako kwemvelo kulawula leseshini yedeskithophu.',
-      envOverrideDesc: 'Susa emanani e-OPENAMER_DESKTOP_REMOTE_URL ne-OPENAMER_DESKTOP_REMOTE_TOKEN kuze usebentise silungiselelo lesilondvolotiwe ngentasi.',
+      envOverrideDesc:
+        'Susa emanani e-OPENAMER_DESKTOP_REMOTE_URL ne-OPENAMER_DESKTOP_REMOTE_TOKEN kuze usebentise silungiselelo lesilondvolotiwe ngentasi.',
       modeTitle: 'Imodi yekuxhumana',
       localTitle: 'I-gateway yendawo',
-      localDesc: 'Cala i-backend leyimfihlo ye-OpenAmer ku-localhost. Loku kujwayelekile futsi kusebenta ngaphandle kwe-inthanethi.',
+      localDesc:
+        'Cala i-backend leyimfihlo ye-OpenAmer ku-localhost. Loku kujwayelekile futsi kusebenta ngaphandle kwe-inthanethi.',
       inheritTitle: 'Sebenzisa i-gateway lejwayelekile',
-      inheritDesc: "Susa kweqa kwephrofayili le bese usebenzisa kuxhumana lokujwayelekile.",
+      inheritDesc: 'Susa kweqa kwephrofayili le bese usebenzisa kuxhumana lokujwayelekile.',
       remoteTitle: 'I-gateway lekude',
       remoteDesc: 'Xhumanisa le-shell yedeskithophu ku-backend ye-OpenAmer lekude.',
-      remoteAuthHint: 'Ama-gateway laphetfwe asebenzisa i-OAuth nobe ligama lomsebenti nephasiwedi; laphetfwe ngekwawo angasebenzisa i-token yeseshini.',
+      remoteAuthHint:
+        'Ama-gateway laphetfwe asebenzisa i-OAuth nobe ligama lomsebenti nephasiwedi; laphetfwe ngekwawo angasebenzisa i-token yeseshini.',
       cloudTitle: 'OpenAmer Yelif u',
-      cloudDesc: 'Ngena kanye ku-OpenAmer Cloud bese ukhetsa ema-agent ku-akhawunti yakho — akukho URL lokumele uyinametele.',
+      cloudDesc:
+        'Ngena kanye ku-OpenAmer Cloud bese ukhetsa ema-agent ku-akhawunti yakho — akukho URL lokumele uyinametele.',
       cloudSignInTitle: 'Lifu le-OpenAmer',
       cloudSignIn: 'Ngena ku-OpenAmer Cloud',
       cloudSignedIn: 'Ungenile ku-OpenAmer Cloud',
@@ -597,7 +624,7 @@ export const ss = defineLocale({
       cloudNoAgents: {
         before: 'Akukho ema-agent latotfolakele ku-akhawunti le. Dala i-agent ku-',
         linkText: 'phothali ye-OpenAmer',
-        after: ', bese uvuselela.',
+        after: ', bese uvuselela.'
       },
       cloudRefresh: 'Vuselela',
       cloudConnect: 'Xhumanisa',
@@ -613,7 +640,8 @@ export const ss = defineLocale({
       cloudAgentProvisioning: 'Kulungiselelwa…',
       cloudStatusLabel: status => `Simo: ${status}`,
       remoteUrlTitle: 'I-URL lekude',
-      remoteUrlDesc: 'I-URL yesisekelo ye-backend yedashboard lekude. Emaprefix emikhondo ayasekelwa, isibonelo /openamer.',
+      remoteUrlDesc:
+        'I-URL yesisekelo ye-backend yedashboard lekude. Emaprefix emikhondo ayasekelwa, isibonelo /openamer.',
       probing: 'Kuhlolwa kutsi leli gateway lifakazisa kanjani…',
       probeError: 'Akukafinyelelwa kuleli gateway. Hlola i-URL — indlela yekufakazisa itawubonakala uma liphendula.',
       signedIn: 'Ungenile',
@@ -621,12 +649,16 @@ export const ss = defineLocale({
       signOut: 'Phuma',
       signInWith: provider => `Ngena nge-${provider}`,
       authTitle: 'Kucinisekisa',
-      authSignedInPassword: 'Lelisango lisebentisa ligama lemsebentisi neliphasiwedi. Ungenile; iseshini ivuselelwa ngekutentakalela.',
+      authSignedInPassword:
+        'Lelisango lisebentisa ligama lemsebentisi neliphasiwedi. Ungenile; iseshini ivuselelwa ngekutentakalela.',
       authSignedInOauth: 'Lelisango lisebentisa i-OAuth. Ungenile; iseshini ivuselelwa ngekutentakalela.',
-      authNeedsPassword: 'Lelisango lisebentisa ligama lemsebentisi neliphasiwedi. Ngena kuze ugunyate loluhlelo lwekhompuyutha.',
-      authNeedsOauth: provider => `Lelisango lisebentisa i-OAuth. Ngena nge-${provider} kuze ugunyate loluhlelo lwekhompuyutha.`,
+      authNeedsPassword:
+        'Lelisango lisebentisa ligama lemsebentisi neliphasiwedi. Ngena kuze ugunyate loluhlelo lwekhompuyutha.',
+      authNeedsOauth: provider =>
+        `Lelisango lisebentisa i-OAuth. Ngena nge-${provider} kuze ugunyate loluhlelo lwekhompuyutha.`,
       tokenTitle: 'Lithokheni leseshini',
-      tokenDesc: 'Lithokheni leseshini yelibhodi lekulawula lelisetjentiselwa kufinyelela nge-REST ne-WebSocket. Shiya kungenalutfo kuze ugcine lithokheni lelilondvolotiwe.',
+      tokenDesc:
+        'Lithokheni leseshini yelibhodi lekulawula lelisetjentiselwa kufinyelela nge-REST ne-WebSocket. Shiya kungenalutfo kuze ugcine lithokheni lelilondvolotiwe.',
       existingToken: value => `Lithokheni lelikhona ${value}`,
       savedToken: 'kulondvolotiwe',
       pasteSessionToken: 'Namatselisa lithokheni leseshini',
@@ -644,7 +676,8 @@ export const ss = defineLocale({
       enterUrlFirst: 'Faka i-URL lekudze kucala.',
       restartingTitle: 'Kuchumana nelisango kuyacala kabusha',
       savedTitle: 'Tilungiselelo telisango tilondvolotiwe',
-      restartingMessage: 'I-OpenAmer yasedeskithophu itawuphindze ichumane isebentisa tilungiselelo letilondvolotiwe — ligobolondvo lihlala livulekile.',
+      restartingMessage:
+        'I-OpenAmer yasedeskithophu itawuphindze ichumane isebentisa tilungiselelo letilondvolotiwe — ligobolondvo lihlala livulekile.',
       savedMessage: 'Kulondvolotelwe kucalisa kabusha lokutako.',
       connectedTo: (baseUrl, version) => `Kuchunywe ku-${baseUrl}${version ? ` · OpenAmer ${version}` : ''}`,
       reachableTitle: 'Lisango lelikudze liyafinyeleleka',
@@ -657,8 +690,10 @@ export const ss = defineLocale({
       applyFailed: 'Akukakhonakali kusebentisa tilungiselelo telisango lenethiwekhi',
       saveFailed: 'Akukakhonakali kulondvolota tilungiselelo telisango lenethiwekhi',
       sshTitle: 'Xhuma nge-SSH',
-      sshDesc: 'I-OpenAmer icaliswa kumsingatsi lokhashane nge-SSH bese ixhunywa kuloluhlelo ngemhubhe — kute lokufanele ukucalise noma ukuvulele kufinyelelwa nguwe. Kudzinga kufinyelela kumsingatsi nge-SSH lesebentisa sikhiya lesisebentako.',
-      sshTrustHint: 'Sikhiya sekucala lesetfulwa ngumsingatsi siyetsenjwa futsi sigcinwe; nangabe sishintja kamuva, kuxhumana kuyavinjwa.',
+      sshDesc:
+        'I-OpenAmer icaliswa kumsingatsi lokhashane nge-SSH bese ixhunywa kuloluhlelo ngemhubhe — kute lokufanele ukucalise noma ukuvulele kufinyelelwa nguwe. Kudzinga kufinyelela kumsingatsi nge-SSH lesebentisa sikhiya lesisebentako.',
+      sshTrustHint:
+        'Sikhiya sekucala lesetfulwa ngumsingatsi siyetsenjwa futsi sigcinwe; nangabe sishintja kamuva, kuxhumana kuyavinjwa.',
       sshHostTitle: 'Umsingatsi',
       sshHostDesc: 'umsebentisi@umsingatsi, noma lelinye ligama lemsingatsi leliku-~/.ssh/config.',
       sshHostPick: 'Khetsa umsingatsi…',
@@ -681,18 +716,22 @@ export const ss = defineLocale({
       sshReachable: (host, platform) => `Iyafinyeleleka: ${host} (${platform}) — i-OpenAmer itfolakele`,
       sshIncompleteHost: 'Faka ihosti ye-SSH ngaphambi kwekuxhumanisa.',
       sshErrUnreachable: 'Akukhonakalanga kufinyelela kuleyo hosti nge-SSH. Hlola ihosti, iphothi, netiwekhi yakho.',
-      sshErrAuth: 'Kwehluleka kucinisekisa nge-SSH. Layisha khii yakho ku-ssh-agent (ssh-add) noma setha i-IdentityFile ku ~/.ssh/config — OpenAmer isebentisa i-ssh ngaphandle kokubuta.',
-      sshErrHostKey: 'Khii yehosti ISHINTSHILE kusukela ekuxhumaniseni kwakho kwekugcina. Cinisekisa kutsi lokhu kulindelekile, bese usebentisa ssh-keygen -R <host> bese uxhumanisa kabusha.',
-      sshErrNotInstalled: 'OpenAmer ayifakiwe kuhosti lesekude. Yifake lapho (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) noma setha indlela ye-OpenAmer.',
-      sshErrPlatform: 'Ipulatifomu lesekude ayisekelwa. Imodi ye-SSH ye-OpenAmer Desktop isekela amahosti ekude e-Linux, macOS, ne-Windows.',
+      sshErrAuth:
+        'Kwehluleka kucinisekisa nge-SSH. Layisha khii yakho ku-ssh-agent (ssh-add) noma setha i-IdentityFile ku ~/.ssh/config — OpenAmer isebentisa i-ssh ngaphandle kokubuta.',
+      sshErrHostKey:
+        'Khii yehosti ISHINTSHILE kusukela ekuxhumaniseni kwakho kwekugcina. Cinisekisa kutsi lokhu kulindelekile, bese usebentisa ssh-keygen -R <host> bese uxhumanisa kabusha.',
+      sshErrNotInstalled:
+        'OpenAmer ayifakiwe kuhosti lesekude. Yifake lapho (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) noma setha indlela ye-OpenAmer.',
+      sshErrPlatform:
+        'Ipulatifomu lesekude ayisekelwa. Imodi ye-SSH ye-OpenAmer Desktop isekela amahosti ekude e-Linux, macOS, ne-Windows.',
       sshErrTimeout: 'Kuxhumana nge-SSH kuphelelwe sikhathi. Hosti kungenzeka ayifinyeleleki noma ilele.',
       sshErrUpdateRequired: 'Buyekeza OpenAmer kuhosti lesekude ngaphambi kwekuxhumanisa ne-Desktop SSH.',
-      sshErrUnknown: 'Kwehluleka kuxhumana nge-SSH.',
+      sshErrUnknown: 'Kwehluleka kuxhumana nge-SSH.'
     },
     keys: {
       loading: 'Kulayishwa tikhii te-API nemakhredenshali...',
       failedLoad: 'Tikhii te-API tehlulekile kulayishwa',
-      empty: 'Akukho lokusethiwe kule sigaba okwamanje.',
+      empty: 'Akukho lokusethiwe kule sigaba okwamanje.'
     },
     mcp: {
       loading: 'Kulayishwa emaseva e-MCP...',
@@ -744,7 +783,8 @@ export const ss = defineLocale({
       catalogInstallFailed: name => `Kwehlulekile kufaka ${name}`,
       catalogEnvPrompt: name => `${name} idzinga imininingwane yekungena`,
       catalogEnvRequired: 'Gcwalisa amanani adingekayo ngaphambi kokufaka.',
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} inikwe emandla`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} inikwe emandla`,
       statusConnecting: 'Kuxhunywa…',
       statusNeedsAuth: 'Idinga ukuqinisekiswa',
       statusError: 'Iphutha',
@@ -757,11 +797,12 @@ export const ss = defineLocale({
       unsavedConnect: 'Akugcinwanga — gcina mcp.json ukuze uxhume.',
       enableTool: tool => `Yenta ${tool} isebente`,
       disableTool: tool => `Yenta ${tool} ingasebenti`,
-      noOutput: 'Akukho okukhiphile okwamanje.',
+      noOutput: 'Akukho okukhiphile okwamanje.'
     },
     model: {
       loading: 'Kulayishwa ukuhlelwa kwemodeli...',
-      appliesDesc: 'Kusebenza kumaseshini amasha. Sebenzisa isikhethi semodeli ku-composer ukushintsha ngokushesha ingxoxo esebenzayo.',
+      appliesDesc:
+        'Kusebenza kumaseshini amasha. Sebenzisa isikhethi semodeli ku-composer ukushintsha ngokushesha ingxoxo esebenzayo.',
       provider: 'Umhlinzeki',
       model: 'Imodeli',
       applying: 'Kuyasetjentiswa...',
@@ -771,53 +812,55 @@ export const ss = defineLocale({
       defaultsFailed: 'Kwehlulekile kugcina okujwayelekile kwemodeli',
       auxiliaryTitle: 'Timodeli letisizako',
       resetAllToMain: 'Setha konkhe kumodeli leyinhloko',
-      auxiliaryDesc: 'Imisebenti yekusita isebenta kumodeli leyinhloko ngekujwayelekile. Yabela imodeli lehlukile kunoma yimuphi umsebenti kute kwehlule.',
+      auxiliaryDesc:
+        'Imisebenti yekusita isebenta kumodeli leyinhloko ngekujwayelekile. Yabela imodeli lehlukile kunoma yimuphi umsebenti kute kwehlule.',
       setToMain: 'Setha kuleyinhloko',
       change: 'Shintsha',
       autoUseMain: 'otomatiki · sebenzisa imodeli leyinhloko',
       providerDefault: '(okujwayelekile komhlinzeki)',
       fallbackAdd: 'Engeza lokusekela',
       fallbackEmpty: 'Awekho emamodeli ekusekela — kusetjentiswa imodeli lejwayelekile ngaphandle uma yehluleka.',
-      notInCatalog: "Ayikho eluhleni lwemamodeli alo mhlinzeki — ticelo tingasekela kusipele.",
+      notInCatalog: 'Ayikho eluhleni lwemamodeli alo mhlinzeki — ticelo tingasekela kusipele.',
       tasks: {
         vision: {
           label: 'Umbono',
-          hint: 'Kucwaningwa kwesifanekiso',
+          hint: 'Kucwaningwa kwesifanekiso'
         },
         web_extract: {
           label: 'Kukhipha kuwebhu',
-          hint: 'Kufingqa likhasi',
+          hint: 'Kufingqa likhasi'
         },
         compression: {
           label: 'Kufinyeta',
-          hint: 'Kufinyeta umongo',
+          hint: 'Kufinyeta umongo'
         },
         skills_hub: {
           label: 'Sikhungo semakhono',
-          hint: 'Kufuna likhono',
+          hint: 'Kufuna likhono'
         },
         approval: {
           label: 'Imvume',
-          hint: 'Kuvuma otomatiki ngobuhlakanipha',
+          hint: 'Kuvuma otomatiki ngobuhlakanipha'
         },
         mcp: {
           label: 'MCP',
-          hint: 'Kuhambisa mathulusi e-MCP',
+          hint: 'Kuhambisa mathulusi e-MCP'
         },
         title_generation: {
           label: 'Kukhicita sihloko',
-          hint: 'Tihloko tamaseshini',
+          hint: 'Tihloko tamaseshini'
         },
         curator: {
           label: 'Umgcini',
-          hint: 'Kubuyeketa kusetjentiswa kwemakhono',
-        },
-      },
+          hint: 'Kubuyeketa kusetjentiswa kwemakhono'
+        }
+      }
     },
     providers: {
       connectAccount: 'Xhumanisa i-akhawunti',
       haveApiKey: 'Unayo ikhi ye-API esikhundleni?',
-      intro: 'Ngena nge-subscription — akukho ikhi ye-API yekukopisha. OpenAmer iqhuba ukungena kwesiphequluli kuwe, lapha ku-app.',
+      intro:
+        'Ngena nge-subscription — akukho ikhi ye-API yekukopisha. OpenAmer iqhuba ukungena kwesiphequluli kuwe, lapha ku-app.',
       connected: 'Kuxhunyiwe',
       collapse: 'Finyeta',
       connectAnother: 'Xhumanisa omunye umhlinzeki',
@@ -827,7 +870,8 @@ export const ss = defineLocale({
       removeConfirm: provider => `Susa ${provider}?`,
       removeExternalGeneric: provider => `${provider} ilawulwa yi-CLI yayo — yisuse lapho.`,
       removeKeyManaged: provider => `${provider} ihlelwe ngekhiye ye-API. Yisuse kuTikhiye te-API.`,
-      removeTerminalConfirm: (provider, command) => `Nqamula ${provider}? Loku kusebentisa "${command}" kutheminali kususa imininingwane yekungena.`,
+      removeTerminalConfirm: (provider, command) =>
+        `Nqamula ${provider}? Loku kusebentisa "${command}" kutheminali kususa imininingwane yekungena.`,
       removeTerminalRunning: provider => `Kusetjentiswa umyalo wekunqamula ${provider} kutheminali…`,
       removedTitle: 'I-akhawunti isusiwe',
       removedMessage: provider => `${provider} isusiwe.`,
@@ -837,14 +881,16 @@ export const ss = defineLocale({
       noKeysMatch: 'Kute bahlinzeki labahambisana nalokuseshako.',
       localEndpoint: {
         title: 'Liphoyinti lekugcina lasekhaya / lelenziwe ngekwesifiso',
-        description: 'Condzisa OpenAmer kunobe nguliphi liphoyinti lekugcina lelihambisana ne-OpenAI (Zyphra, vLLM, llama.cpp, Ollama, nalokunye).',
+        description:
+          'Condzisa OpenAmer kunobe nguliphi liphoyinti lekugcina lelihambisana ne-OpenAI (Zyphra, vLLM, llama.cpp, Ollama, nalokunye).'
       },
-      loading: 'Kulayishwa bahlinzeki...',
+      loading: 'Kulayishwa bahlinzeki...'
     },
     sessions: {
       loading: 'Kulayishwa tinhlelo letigcinwe kungobo…',
       archivedTitle: 'Tinhlelo letigcinwe kungobo',
-      archivedIntro: 'Tincociswano letigcinwe kungobo tifihliwe kubha leseceleni kodvwa tigcina yonkhe imilayeto yato. Cindzetela Ctrl/⌘ bese uchafata incociswano kubha leseceleni kute uyigcine kungobo.',
+      archivedIntro:
+        'Tincociswano letigcinwe kungobo tifihliwe kubha leseceleni kodvwa tigcina yonkhe imilayeto yato. Cindzetela Ctrl/⌘ bese uchafata incociswano kubha leseceleni kute uyigcine kungobo.',
       emptyArchivedTitle: 'Kute lokugcinwe kungobo',
       emptyArchivedDesc: 'Gcina incociswano kungobo kute uyifihle lapha.',
       unarchive: 'Khipha kungobo',
@@ -853,13 +899,16 @@ export const ss = defineLocale({
       restored: 'Kubuyiselwe',
       deleteConfirm: title => `Susa "${title}" unomphela? Loku ngeke kuhlehliswe.`,
       autoArchiveTitle: 'Faka tingcoco letingasasetjentiswa kungobo ngokuzenzakalela',
-      autoArchiveDesc: "Faka kungobo ngokuzenzakalela tingcoco longakasebenti ngato sikhatsi lesitsite. Tingcoco letiphiniwe atifakwa kungobo, futsi kute lokususwako — tingcoco letifakwe kungobo titfutselwa lapha nje.",
+      autoArchiveDesc:
+        'Faka kungobo ngokuzenzakalela tingcoco longakasebenti ngato sikhatsi lesitsite. Tingcoco letiphiniwe atifakwa kungobo, futsi kute lokususwako — tingcoco letifakwe kungobo titfutselwa lapha nje.',
       autoArchiveDaysLabel: 'Faka kungobo ngemuva kwe',
       autoArchiveDaysUnit: 'emalanga ekungasetjentiswa',
       autoArchiveFailed: 'Akukhonakalanga kubuyeketa kufakwa kungobo ngokuzenzakalela',
       defaultDirTitle: 'Ifolda yephrojekthi lechazwe kusengaphambili',
-      defaultDirDesc: 'Emaseshini lamasha acala kulefolda ngaphandle nangabe ukhetsa lenye. Kushiye kungakahlelwa kuze kusetjentiswe ifolda yakho yasekhaya.',
-      defaultDirUpdated: 'Ifolda yephrojekthi yekucala ibuyeketiwe — cala incociswano lensha (Ctrl/⌘+N) kuze luntjintjo lusebente',
+      defaultDirDesc:
+        'Emaseshini lamasha acala kulefolda ngaphandle nangabe ukhetsa lenye. Kushiye kungakahlelwa kuze kusetjentiswe ifolda yakho yasekhaya.',
+      defaultDirUpdated:
+        'Ifolda yephrojekthi yekucala ibuyeketiwe — cala incociswano lensha (Ctrl/⌘+N) kuze luntjintjo lusebente',
       defaultsTo: label => `Ngekwakhona kusebentisa ${label}.`,
       change: 'Shintja',
       choose: 'Khetsa',
@@ -869,7 +918,7 @@ export const ss = defineLocale({
       unarchiveFailed: 'Kukhipha engobolweni kwehlulekile',
       deleteFailed: 'Kususa kwehlulekile',
       updateDirFailed: 'Akukwazekanga kubuyeketa ifolda yekucala',
-      clearDirFailed: 'Akukwazekanga kusula ifolda yekucala',
+      clearDirFailed: 'Akukwazekanga kusula ifolda yekucala'
     },
     toolsets: {
       loadingConfig: 'Kulayishwa tilungiselelo',
@@ -887,20 +936,23 @@ export const ss = defineLocale({
       selectedMessage: provider => `${provider} seyiyasebenta.`,
       failedSelect: provider => `Kwehlulekile kukhetsa ${provider}`,
       failedLoad: 'Tilungiselelo telithuluzi tehlulekile kulayisheka',
-      noProviderOptions: 'Lelicoqo lemathuluzi alinatinkhetfo tebaniketi — livule lisebente ngetilungiselelo takho tamanje.',
+      noProviderOptions:
+        'Lelicoqo lemathuluzi alinatinkhetfo tebaniketi — livule lisebente ngetilungiselelo takho tamanje.',
       noProviders: 'Abekho baniketi labatfolakalako balelicoqo lemathuluzi nyalo.',
       ready: 'Sekulungile',
       needsSignIn: 'Kudzinga kungena ngemvume',
       needsSetup: 'Kudzinga kusetfwa',
       openamerIncluded: 'Kufakwe ekubhaliseni kwe-OpenAmer — ngena ngemvume eLisangweni le-OpenAmer kuze ukusebentise.',
       openamerAuthNeededTitle: 'Ngena ngemvume eLisangweni le-OpenAmer',
-      openamerAuthNeededMessage: provider => `${provider} kulondvolotiwe kodvwa ngeke kusebente uze ungene ngemvume eLisangweni le-OpenAmer.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} kulondvolotiwe kodvwa ngeke kusebente uze ungene ngemvume eLisangweni le-OpenAmer.`,
       openamerAuthSignIn: 'Ngena ngemvume',
       openamerAuthDoneTitle: 'Lisango le-OpenAmer lixhunyiwe',
       openamerAuthDoneMessage: 'Tinhlelo tangemuva tekubhalisa kwakho setiyasebenta.',
       openamerAuthFailed: 'Kungena engosini ye-OpenAmer akukapheleli',
       noApiKeyRequired: 'Akudzingeki sikhiya se-API.',
-      postSetupHint: step => `Loluhlelo lwangemuva ludzinga kufakwa kanye kuphela (${step}). Lusebenta kulomshini — kungatsatsa emaminithi lambalwa.`,
+      postSetupHint: step =>
+        `Loluhlelo lwangemuva ludzinga kufakwa kanye kuphela (${step}). Lusebenta kulomshini — kungatsatsa emaminithi lambalwa.`,
       postSetupInstalledHint: 'Sekufakiwe. Phindza kusetha kuphela uma kukhona lokungasebenti.',
       postSetupRun: 'Calisa kusetha',
       postSetupRerun: 'Phindza kusetha',
@@ -941,9 +993,9 @@ export const ss = defineLocale({
         selectedTitle: 'I-backend ikhetsiwe',
         selectedMessage: backend => `Imiyalo ye-terminal isebenta nge-${backend}. Kusebenta kumaseshini lamasha.`,
         failedSelect: backend => `Kwehlulekile kukhetsa ${backend}`,
-        needsSetupHint: 'Ungakhetsa le backend manje — imiyalo itawuhluleka kwaze kuphele kuhlelelwa.',
-      },
-    },
+        needsSetupHint: 'Ungakhetsa le backend manje — imiyalo itawuhluleka kwaze kuphele kuhlelelwa.'
+      }
+    }
   },
   skills: {
     tabSkills: 'Emakhono',
@@ -963,7 +1015,8 @@ export const ss = defineLocale({
     noDescription: 'Akukho incazelo.',
     configured: 'Kulungisiwe',
     needsKeys: 'Idinga izikhi',
-    visionModelHint: 'Umbono usebentisa ilungiselelo lakho lemodele losizako — imodeli lekwati kusebenta netitfombe ikhetfwa lapho, hhayi ngumhlinzeki ngamunye lapha.',
+    visionModelHint:
+      'Umbono usebentisa ilungiselelo lakho lemodele losizako — imodeli lekwati kusebenta netitfombe ikhetfwa lapho, hhayi ngumhlinzeki ngamunye lapha.',
     visionModelLink: 'Khetha imodeli yombono ku-Izilungiselelo → Amamodeli',
     toolsetsEnabled: (enabled, total) => `${enabled}/${total} amasethi emathuluzi avuliwe`,
     configureToolset: label => `Hlela ${label}`,
@@ -989,7 +1042,7 @@ export const ss = defineLocale({
     provenance: {
       agent: 'Kufundziwe',
       bundled: 'Kwakhelwe ngaphakathi',
-      hub: 'Ihabhu',
+      hub: 'Ihabhu'
     },
     emptyNoneFound: noun => `Kute ${noun} latholakele`,
     emptyNothingMatches: query => `Kute lokuhambisana ne-“${query}”.`,
@@ -1007,7 +1060,8 @@ export const ss = defineLocale({
       connectingHubs: 'Kuxhumana ne-hubs yebuchwepheshe...',
       connectedHubs: 'I-hubs ezixhunyiwe:',
       featured: 'Izifundo ezikhethwe',
-      landingHint: 'Sesha i-hub ukuze ubheke izifundo ezingenziwa kusuka ku-index esemthethweni, GitHub, kanye nemithombo yomphakathi.',
+      landingHint:
+        'Sesha i-hub ukuze ubheke izifundo ezingenziwa kusuka ku-index esemthethweni, GitHub, kanye nemithombo yomphakathi.',
       noResults: 'Akukho isifundo esifana esitholakala ku-hub.',
       resultCount: (count, ms) => `${count} umphumela${count === 1 ? '' : 's'}${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `Isikhathi siphelile: ${sources}`,
@@ -1027,7 +1081,7 @@ export const ss = defineLocale({
       trust: {
         builtin: 'kusebenzayo',
         trusted: 'kugunyaziwe',
-        community: 'umphakathi',
+        community: 'umphakathi'
       },
       verdictSafe: 'Kuphephile',
       verdictCaution: 'Qaphela',
@@ -1045,7 +1099,7 @@ export const ss = defineLocale({
       loadFailed: 'I-hub yalesifundo ayikwazanga ukulayishwa',
       previewFailed: 'Umbukiso wesifundo awuphumelelanga',
       scanFailed: 'Ukuhlolwa kwezokuphepha akwaphumelelanga',
-      searchFailed: 'Ukusesha i-hub akwaphumelelanga',
+      searchFailed: 'Ukusesha i-hub akwaphumelelanga'
     },
     tabPlugins: 'Emaphulagi',
     searchPlugins: 'Sesha emaphulagi...',
@@ -1065,9 +1119,10 @@ export const ss = defineLocale({
     pluginsSearchFailed: 'Kusesha ku-GitHub kwehlulekile',
     pluginsDiscoverAction: query => `Sesha ku-GitHub "${query}"`,
     pluginsDiscoverResults: (n, query) => `${n} amarepository lamakwe nge-openamer-plugin a-"${query}"`,
-    pluginsDiscoverEmpty: query => `Kute lokutholakala ku-GitHub nge "${query}" — kusesha kuthola kuphela ema-repository lane-topic ye-openamer-plugin, futsi kusesha ku-GitHub ngaphandle kwekuqinisekisa kukhawulelwe. Faka i-owner/repo leyo ngenhla esikhundleni.`,
+    pluginsDiscoverEmpty: query =>
+      `Kute lokutholakala ku-GitHub nge "${query}" — kusesha kuthola kuphela ema-repository lane-topic ye-openamer-plugin, futsi kusesha ku-GitHub ngaphandle kwekuqinisekisa kukhawulelwe. Faka i-owner/repo leyo ngenhla esikhundleni.`,
     pluginsStatusInactive: 'akusebenti',
-    pluginsToggleFailed: 'Akukhonakalanga kushintja simo sephulagi',
+    pluginsToggleFailed: 'Akukhonakalanga kushintja simo sephulagi'
   },
   starmap: {
     title: 'I-Graph yengqondo',
@@ -1084,7 +1139,8 @@ export const ss = defineLocale({
     emptyTitle: 'Akukho okufundwe okwamanje',
     emptyDesc: 'Njengoba i-OpenAmer ikhiqiza izifundo nezinkumbulo zomsebenzi wakho, zibonakala lapha.',
     share: 'Yabelana ngekhasi',
-    shareHint: 'Kopisha ikhodi ukuze yabelane ngaleli khasi, noma faka eyodwa ukuze ilayishe. Ihlanganisa kuphela isakhiwo, hhayi inkumbulo yakho noma umbhalo wesifundo.',
+    shareHint:
+      'Kopisha ikhodi ukuze yabelane ngaleli khasi, noma faka eyodwa ukuze ilayishe. Ihlanganisa kuphela isakhiwo, hhayi inkumbulo yakho noma umbhalo wesifundo.',
     shareTitle: 'Faka / phuma ikhasi',
     sharePlaceholder: 'Faka ikhodi yekhasi…',
     copy: 'Kopisha ikhodi yekhasi',
@@ -1094,7 +1150,7 @@ export const ss = defineLocale({
     importEmpty: 'Namathisela ikhodi yemephu kute uyilayishe.',
     importSuccess: nodes => `Kulayishwe imephu ene-${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`,
     importedBadge: 'imephu lengenisiwe',
-    resetToMine: 'Buyela emephini yami',
+    resetToMine: 'Buyela emephini yami'
   },
   agents: {
     close: 'Vala ama-ejenti',
@@ -1124,7 +1180,7 @@ export const ss = defineLocale({
     ageDays: days => `${days}d edlule`,
     durationSeconds: seconds => `${seconds} imizuzwana`,
     durationMinutes: (minutes, seconds) => `${minutes} imizuzu ${seconds} imizuzwana`,
-    tokens: value => `${value} amathokheni`,
+    tokens: value => `${value} amathokheni`
   },
   commandCenter: {
     close: 'Vala isikhungo sekhomandi',
@@ -1154,7 +1210,7 @@ export const ss = defineLocale({
       generatedTag: 'Kukhicitiwe',
       adoptFailed: 'Akukhonanga kutfola leso silwane.',
       toggleFailed: 'Akukhonanga kushintja silwane.',
-      noneAvailable: 'Atikho tilwane letikhona — khetsa lesinye ngezansi kute usifake.',
+      noneAvailable: 'Atikho tilwane letikhona — khetsa lesinye ngezansi kute usifake.'
     },
     generatePet: {
       title: 'Khicita silwane',
@@ -1178,12 +1234,13 @@ export const ss = defineLocale({
       slowProviderHint: 'Loku kungatsatsa imizuzu leminyenti',
       remix: 'Hlanganisa kabusha',
       remixConfirmTitle: 'Hlanganisa kabusha lokhu kubukeka?',
-      remixConfirmBody: 'Lokhu kudala isethi entsha yezibhalo kusetshenziswa leyo njengendawo yokuqala. Kungathatha imizuzu eminingi.',
+      remixConfirmBody:
+        'Lokhu kudala isethi entsha yezibhalo kusetshenziswa leyo njengendawo yokuqala. Kungathatha imizuzu eminingi.',
       genericError: 'Ukukhiqiza kuholele ekwehlulekeni — zama futhi noma khetha isiphakamiso.',
       referenceImageTooLarge: 'Isithombe sokubhekisela sikhulu kakhulu. Sebenzisa esincane kune-16 MB.',
       referenceImageInvalid: 'Ayikwazanga ukufunda isithombe sokubhekisela. Zama i-PNG, JPG, WebP, noma GIF.',
       adopt: 'Thatha',
-      startOver: 'Qala kabusha',
+      startOver: 'Qala kabusha'
     },
     installTheme: {
       title: 'Faka itimu…',
@@ -1195,7 +1252,7 @@ export const ss = defineLocale({
       install: 'Faka',
       installing: 'Faka…',
       installed: 'Fakwe',
-      installs: count => `${count} kufakwa`,
+      installs: count => `${count} kufakwa`
     },
     settingsFields: 'Izinkambu zokuSetha',
     mcpServers: 'Ama-server eMCP',
@@ -1204,49 +1261,49 @@ export const ss = defineLocale({
       maintenance: 'Kugcinwa',
       sessions: 'Tikhatsi',
       system: 'Luhlelo',
-      usage: 'Ukusetshenziswa',
+      usage: 'Ukusetshenziswa'
     },
     sectionDescriptions: {
       maintenance: 'Izincazelo, izilondolozi, umphathi, kanye nedatha yengqondo',
       sessions: 'Sesha futhi ulawule izikhathi',
       system: 'Isimo, amarekhodi, kanye nezinyathelo zesistimu',
-      usage: 'I-Token, imali, kanye nokusebenza kwesiphiwo ngesikhathi',
+      usage: 'I-Token, imali, kanye nokusebenza kwesiphiwo ngesikhathi'
     },
     nav: {
       newChat: {
         title: 'Isikhathi esisha',
-        detail: 'Qala isikhathi esisha',
+        detail: 'Qala isikhathi esisha'
       },
       settings: {
         title: 'Izilungiselelo',
-        detail: 'Lungisa i-OpenAmer desktop',
+        detail: 'Lungisa i-OpenAmer desktop'
       },
       skills: {
         title: 'Amandla',
-        detail: 'Iziphiwo, amathuluzi, kanye nama-server eMCP',
+        detail: 'Iziphiwo, amathuluzi, kanye nama-server eMCP'
       },
       messaging: {
         title: 'Imilayezo',
-        detail: 'Lungisa i-Telegram, i-Slack, i-Discord, kanye nalokho okunye',
+        detail: 'Lungisa i-Telegram, i-Slack, i-Discord, kanye nalokho okunye'
       },
       artifacts: {
         title: 'Tintfo letentiwe',
-        detail: 'Bheka imiphumela ekhiqizwayo',
-      },
+        detail: 'Bheka imiphumela ekhiqizwayo'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'Iphaneli yezikhathi',
-        detail: 'Sesha, phaka, futhi ulawule izikhathi',
+        detail: 'Sesha, phaka, futhi ulawule izikhathi'
       },
       system: {
         title: 'Iphaneli yesistimu',
-        detail: 'Isimo se-Gateway, amarekhodi, qala kabusha/hlaziya',
+        detail: 'Isimo se-Gateway, amarekhodi, qala kabusha/hlaziya'
       },
       usage: {
         title: 'Iphaneli yokusetshenziswa',
-        detail: 'I-Token, imali, kanye nokusebenza kwesiphiwo',
-      },
+        detail: 'I-Token, imali, kanye nokusebenza kwesiphiwo'
+      }
     },
     providerNavigate: 'Hamba',
     providerSessions: 'Tikhatsi',
@@ -1334,8 +1391,8 @@ export const ss = defineLocale({
       actionStarted: name => `${name} kuqalile — ilogi iyalandelwa...`,
       actionFailed: name => `${name} kwehlulekile ukuqala`,
       running: 'Kuyasebenta...',
-      viewLog: 'Ilogi yetento',
-    },
+      viewLog: 'Ilogi yetento'
+    }
   },
   messaging: {
     search: 'Sesha ekuthumeleni imilayezo...',
@@ -1350,7 +1407,7 @@ export const ss = defineLocale({
       not_configured: 'Kudinga ukusetwa',
       pending_restart: 'Kudinga ukuqalisa kabusha',
       retrying: 'Kuzanywa kabusha',
-      startup_failed: 'Ukuqalisa kwehlulekile',
+      startup_failed: 'Ukuqalisa kwehlulekile'
     },
     unknown: 'Akukaziwa',
     hintPendingRestart: 'Qalisa kabusha isango lisuka kubha yesimo ukuze lolu shintsho lusebente.',
@@ -1363,7 +1420,8 @@ export const ss = defineLocale({
     required: 'Kudingekile',
     recommended: 'Kunconywa',
     advanced: count => `Kuthuthukile (${count})`,
-    noTokenNeeded: 'Leli pulatifomu alidingi ithokheni lapha. Sebenzisa umhlahlandlela wokusetwa ongenhla, bese uyivula ngezansi.',
+    noTokenNeeded:
+      'Leli pulatifomu alidingi ithokheni lapha. Sebenzisa umhlahlandlela wokusetwa ongenhla, bese uyivula ngezansi.',
     enabled: 'Kuvuliwe',
     disabled: 'Kuvinjiwe',
     unsavedChanges: 'Izinguquko ezingagciniwe',
@@ -1389,127 +1447,126 @@ export const ss = defineLocale({
       TELEGRAM_BOT_TOKEN: {
         label: 'Ithokheni yebhothi',
         help: 'Dala ibhothi nge-@BotFather, bese unamathisela ithokheni ekunika yona.',
-        placeholder: 'Namathisela ithokheni yebhothi ye-Telegram',
+        placeholder: 'Namathisela ithokheni yebhothi ye-Telegram'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'Ama-ID abasebenzisi be-Telegram avunyelwe',
-        help: 'Kunconywa. Ama-ID ezinombolo ahlukaniswe ngekoma asuka ku-@userinfobot. Ngaphandle kwalokhu, noma ngubani angathumela umlayezo oqondile ebhothini yakho.',
+        help: 'Kunconywa. Ama-ID ezinombolo ahlukaniswe ngekoma asuka ku-@userinfobot. Ngaphandle kwalokhu, noma ngubani angathumela umlayezo oqondile ebhothini yakho.'
       },
       TELEGRAM_PROXY: {
         label: 'I-URL ye-proxy',
-        help: 'Idingeka kuphela kumanethiwekhi lapho i-Telegram ivinjiwe khona.',
+        help: 'Idingeka kuphela kumanethiwekhi lapho i-Telegram ivinjiwe khona.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Ithokheni yebhothi',
-        help: 'Dala uhlelo ku-Discord Developer Portal, engeza ibhothi, bese unamathisela ithokheni yayo.',
+        help: 'Dala uhlelo ku-Discord Developer Portal, engeza ibhothi, bese unamathisela ithokheni yayo.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'Ama-ID abasebenzisi be-Discord avunyelwe',
-        help: 'Kunconywa. Ama-ID abasebenzisi be-Discord ahlukaniswe ngekoma.',
+        help: 'Kunconywa. Ama-ID abasebenzisi be-Discord ahlukaniswe ngekoma.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Sitayela sekuphendvula',
-        help: 'kucala, konke, noma kuvaliwe.',
+        help: 'kucala, konke, noma kuvaliwe.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Vumela bonkhe basebentisi be-Discord',
-        help: 'Kuthuthukiswa kuphela. Nase kuli liciniso, noma ngubani angabhalela ibhoti nge-DM ngaphandle kohlu lwabavunyelwe.',
+        help: 'Kuthuthukiswa kuphela. Nase kuli liciniso, noma ngubani angabhalela ibhoti nge-DM ngaphandle kohlu lwabavunyelwe.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'I-ID yesiteshi lekhaya',
-        help: 'Isiteshi lapho ibhoti ithumela khona imilayeto leqalayo (umphumela we-cron, tikhumbuto).',
+        help: 'Isiteshi lapho ibhoti ithumela khona imilayeto leqalayo (umphumela we-cron, tikhumbuto).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Ligama lesiteshi sasekhaya',
-        help: 'Ligama leliboniswako lesiteshi sasekhaya kumarekhodi nakumphumela wesimo.',
+        help: 'Ligama leliboniswako lesiteshi sasekhaya kumarekhodi nakumphumela wesimo.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Vumela bonkhe basebenzisi be-iMessage',
-        help: 'Nangabe kuliqiniso, yeqa uhlu lwabavunyelwe lwe-BlueBubbles.',
+        help: 'Nangabe kuliqiniso, yeqa uhlu lwabavunyelwe lwe-BlueBubbles.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Vumela bonkhe basebenzisi be-Mattermost',
+        label: 'Vumela bonkhe basebenzisi be-Mattermost'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Isiteshi sasekhaya',
+        label: 'Isiteshi sasekhaya'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Vumela bonkhe basebenzisi be-QQ',
+        label: 'Vumela bonkhe basebenzisi be-QQ'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'Isiteshi sasekhaya se-QQ',
-        help: 'Isiteshi noma iqembu lokujwayelekile lekuthumela nge-cron.',
+        help: 'Isiteshi noma iqembu lokujwayelekile lekuthumela nge-cron.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'Ligama lesiteshi sasekhaya se-QQ',
+        label: 'Ligama lesiteshi sasekhaya se-QQ'
       },
       SLACK_BOT_TOKEN: {
         label: 'Ithokheni yebhothi ye-Slack',
         help: 'Sebenzisa ithokheni yebhothi ku-OAuth & Imvume ngemuva kwekufaka uhlelo lwakho lwe-Slack.',
-        placeholder: 'Nametela ithokheni ye-bot ye-Slack',
+        placeholder: 'Nametela ithokheni ye-bot ye-Slack'
       },
       SLACK_APP_TOKEN: {
         label: 'Ithokheni ye-app ye-Slack',
         help: 'Sebenzisa ithokheni yezinga le-app ledzingekile ku-Socket Mode.',
-        placeholder: 'Nametela ithokheni ye-app ye-Slack',
+        placeholder: 'Nametela ithokheni ye-app ye-Slack'
       },
       SLACK_ALLOWED_USERS: {
         label: 'Ama-ID abasebenzisi be-Slack avunyelwe',
-        help: 'Kunconywa. Ama-ID abasebenzisi be-Slack ahlukaniswe ngekoma.',
+        help: 'Kunconywa. Ama-ID abasebenzisi be-Slack ahlukaniswe ngekoma.'
       },
       MATTERMOST_URL: {
         label: 'I-URL yeseva',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Ithokheni ye-bot',
+        label: 'Ithokheni ye-bot'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'Ama-ID abasebenzisi avunyelwe',
-        help: 'Kunconywa. Ama-ID abasebenzisi be-Mattermost ahlukaniswe ngekoma.',
+        help: 'Kunconywa. Ama-ID abasebenzisi be-Mattermost ahlukaniswe ngekoma.'
       },
       MATRIX_HOMESERVER: {
         label: 'I-URL yeseva yasekhaya',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Ithokheni yekufinyelela',
+        label: 'Ithokheni yekufinyelela'
       },
       MATRIX_USER_ID: {
         label: 'ID yomsebentisi we-bot',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'Ama-ID abasebentisi be-Matrix avunyelwe',
-        help: 'Kunconywa. Ama-ID abasebentisi ahlukaniswe ngekoma ngefomethi ye-@user:server.',
+        help: 'Kunconywa. Ama-ID abasebentisi ahlukaniswe ngekoma ngefomethi ye-@user:server.'
       },
       SIGNAL_HTTP_URL: {
         label: 'URL yebhuliji ye-Signal',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'URL yebhuliji lelisebenzako ye-signal-cli REST.',
+        help: 'URL yebhuliji lelisebenzako ye-signal-cli REST.'
       },
       SIGNAL_ACCOUNT: {
         label: 'Inombolo yefoni',
-        help: 'Inombolo ebhaliswe nebhuliji yakho ye-signal-cli.',
+        help: 'Inombolo ebhaliswe nebhuliji yakho ye-signal-cli.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Basebentisi be-Signal abavunyelwe',
-        help: 'Kunyeleliswa. Izihlaziyo ze-Signal lezehlukene ngemakhoma.',
+        help: 'Kunyeleliswa. Izihlaziyo ze-Signal lezehlukene ngemakhoma.'
       },
       WHATSAPP_ENABLED: {
         label: 'Vula i-WhatsApp bridge',
-        help: 'Setwa ngendlela yezitayela ngethogli lekuhla. Shiya njalo ngaphandle kwaleso sikhathi lapho uti uliyidinga khona.',
+        help: 'Setwa ngendlela yezitayela ngethogli lekuhla. Shiya njalo ngaphandle kwaleso sikhathi lapho uti uliyidinga khona.'
       },
       WHATSAPP_MODE: {
-        label: 'Imode ye-Bridge',
+        label: 'Imode ye-Bridge'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Basebenti be-WhatsApp labavumelekile',
-        help: 'Kunyeleliswa. Tinombolo teluphansi nobe i-WhatsApp IDs lezehlukene ngemakhoma.',
-      },
+        help: 'Kunyeleliswa. Tinombolo teluphansi nobe i-WhatsApp IDs lezehlukene ngemakhoma.'
+      }
     },
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   webhooks: {
     search: 'Funa ama-webhooks...',
@@ -1519,7 +1576,8 @@ export const ss = defineLocale({
     hint: 'Kushintsha kwekubhalisa kuhlaziywa masinyane lapho emukeli asebenta. Kubhaliswe lokuvaliwe kuyenqaba emicimbi leyeza.',
     empty: 'Akukho kubhaliswe kwe-webhook kute kuva manje.',
     disabledTitle: 'Emukeli we-webhook uvaliswe',
-    disabledBody: 'Ama-webhooks ayinkundla yabo yegateway. Vula lapha kute emukele emicimbi ye-HTTP; imishanelo yencazelo idingeka kuphela lapho kubhaliswe kuhambisa kuya ku-Telegram, Discord, Slack, nobe kushanelo lokunye.',
+    disabledBody:
+      'Ama-webhooks ayinkundla yabo yegateway. Vula lapha kute emukele emicimbi ye-HTTP; imishanelo yencazelo idingeka kuphela lapho kubhaliswe kuhambisa kuya ku-Telegram, Discord, Slack, nobe kushanelo lokunye.',
     enable: 'Vula ama-webhooks',
     enabling: 'Kuvulwa...',
     enabled: (name: string) => `Kuvuliwe: "${name}"`,
@@ -1572,8 +1630,8 @@ export const ss = defineLocale({
       discord: 'Discord',
       slack: 'Slack',
       email: 'I-imeyili',
-      github_comment: 'Kucinisela kwe-GitHub',
-    },
+      github_comment: 'Kucinisela kwe-GitHub'
+    }
   },
   profiles: {
     close: 'Vala ama-profiles',
@@ -1651,7 +1709,7 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
     failedLoadSoul: 'Kwehlulekile kulayisha SOUL.md',
     failedSaveSoul: 'Kwehlulekile kugcina SOUL.md',
     failedCreate: 'Kwehlulekile kwakha iphrofayili',
-    failedRename: 'Kwehlulekile kuqamba kabusha iphrofayili',
+    failedRename: 'Kwehlulekile kuqamba kabusha iphrofayili'
   },
   cron: {
     close: 'Vala cron',
@@ -1666,14 +1724,14 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
       paused: 'Kumisiwe',
       disabled: 'Kucishiwe',
       error: 'Iphutha',
-      completed: 'Kuqediwe',
+      completed: 'Kuqediwe'
     },
     deliveryLabels: {
       local: 'Le desikithophu',
       telegram: 'Telegram',
       discord: 'Discord',
       slack: 'Slack',
-      email: 'I-imeyili',
+      email: 'I-imeyili'
     },
     scheduleLabels: {
       daily: 'Nsuku zonkhe',
@@ -1682,7 +1740,7 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
       monthly: 'Ngenyanga',
       hourly: 'Ngehora',
       'every-15-minutes': 'Njalo ngemizuzu le-15',
-      custom: 'Ngokwezifiso',
+      custom: 'Ngokwezifiso'
     },
     scheduleHints: {
       daily: 'Ngalanga ngayinye ngo-9:00 ekuseni',
@@ -1691,7 +1749,7 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
       monthly: 'Lusuku lwekucala lwanyanga ngayinye ngo-9:00 ekuseni',
       hourly: 'Ekucaleni kwehora ngalinye',
       'every-15-minutes': 'Njalo ngemizuzu le-15',
-      custom: 'I-sintaksi ye-Cron noma ulwimi lwemvelo',
+      custom: 'I-sintaksi ye-Cron noma ulwimi lwemvelo'
     },
     days: {
       '0': 'liSontfo',
@@ -1701,7 +1759,7 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
       '4': 'uLwesine',
       '5': 'uLwesihlanu',
       '6': 'uMgcibelo',
-      '7': 'liSontfo',
+      '7': 'liSontfo'
     },
     dayFallback: value => `lusuku ${value}`,
     everyDayAt: time => `Onkhe malanga ngo-${time}`,
@@ -1711,7 +1769,8 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
     topOfHour: 'Ekucaleni kwelishawu lolinye lolinye',
     everyHourAt: minute => `Lishawu lolinye lolinye ku :${minute}`,
     newCron: 'Cron leyintsha',
-    emptyDescNew: 'Hlela prompt kutsi isebente ngelulwimi lwe-cron. OpenAmer itawuyisebentisa bese ihambisa imiphumela lapho ukhetsile.',
+    emptyDescNew:
+      'Hlela prompt kutsi isebente ngelulwimi lwe-cron. OpenAmer itawuyisebentisa bese ihambisa imiphumela lapho ukhetsile.',
     emptyDescSearch: 'Zama kufuna ngetifingqo letibanzi kakhulu.',
     emptyTitleNew: 'Akukho emisebenti lehlelwele kute',
     emptyTitleSearch: 'Akukho lokufanako',
@@ -1747,8 +1806,10 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
     failedSave: 'Kuhleleke kugcinwa kwumsebenti we-cron',
     editTitle: 'Lungisa umsebenti we-cron',
     createTitle: 'Umsebenti we-cron lomusha',
-    editDesc: 'Lungisa lihlelo, prompt, nobe lapho kuhambiswa khona. Lutfo lolushintshile lutawusebenta ekugijimeni lokulandzela.',
-    createDesc: 'Hlela prompt kutsi isebente ngokuzimela. Sebentisa indlela ye-cron nobe emagama lafulu njenge "every 15 minutes".',
+    editDesc:
+      'Lungisa lihlelo, prompt, nobe lapho kuhambiswa khona. Lutfo lolushintshile lutawusebenta ekugijimeni lokulandzela.',
+    createDesc:
+      'Hlela prompt kutsi isebente ngokuzimela. Sebentisa indlela ye-cron nobe emagama lafulu njenge "every 15 minutes".',
     nameLabel: 'Libito',
     namePlaceholder: 'Umbiko wasekuseni',
     promptLabel: 'Iphrompthi',
@@ -1770,7 +1831,7 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
     createAction: 'Dala i-cron',
     tabs: {
       jobs: 'Imisebenzi',
-      blueprints: 'Ibluprint',
+      blueprints: 'Ibluprint'
     },
     blueprints: {
       tab: 'Imigqa',
@@ -1784,8 +1845,8 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
       loading: 'Kukufaka tuhluhlwane...',
       failedLoad: 'Kungakufaki tuhluhlwane',
       emptyTitle: 'Akukhona tuhluhlwane loluya',
-      emptyDesc: 'Akukhona tuhluhlwane zezokusebenza ngani lapha kweli backend.',
-    },
+      emptyDesc: 'Akukhona tuhluhlwane zezokusebenza ngani lapha kweli backend.'
+    }
   },
   artifacts: {
     search: 'Hlola iartefacts...',
@@ -1819,14 +1880,14 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
     kindLink: 'lilink',
     chat: 'Ceba',
     copyUrl: 'Kopiya URL',
-    copyPath: 'Kopiya indlela',
+    copyPath: 'Kopiya indlela'
   },
   sidebar: {
     nav: {
       'new-session': 'Isesi entsha',
       skills: 'Tinhlangano',
       messaging: 'Kukutuma imibuzo',
-      artifacts: 'Iartefacts',
+      artifacts: 'Iartefacts'
     },
     searchAria: 'Qonda seshini',
     searchPlaceholder: 'Qonda seshini…',
@@ -1858,7 +1919,7 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
       namePlaceholder: 'njenge Skunkworks',
       foldersLabel: 'Tifolda',
       ideaLabel: 'Litfumo',
-      ideaPlaceholder: "Liprojekthi ligaba ngani? (savetiwe ku IDEA.md)",
+      ideaPlaceholder: 'Liprojekthi ligaba ngani? (savetiwe ku IDEA.md)',
       ideaGenerate: 'Genele litfumo',
       ideaGenerating: 'Kugenele…',
       ideaShuffle: 'Hlobisa timplate',
@@ -1878,8 +1939,10 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
       copyPath: 'Kopa indlela',
       removeFromSidebar: 'Fihla kubha yaseceleni',
       createFailed: 'Akukhonakalanga kwakha iphrojekthi',
-      staleBackend: 'Buyekeza i-backend ye-OpenAmer kute wakhe iphrojekthi — i-backend yakho indzala kune le-app yedeskithophu (Tilungiselelo → Tibuyekezo → I-backend).',
-      deleteConfirm: 'Loku kususa iphrojekthi lesindzisiwe ku-OpenAmer. Amafayela, ama-repo e-git, nama-worktree ahlala angashintshiwe.',
+      staleBackend:
+        'Buyekeza i-backend ye-OpenAmer kute wakhe iphrojekthi — i-backend yakho indzala kune le-app yedeskithophu (Tilungiselelo → Tibuyekezo → I-backend).',
+      deleteConfirm:
+        'Loku kususa iphrojekthi lesindzisiwe ku-OpenAmer. Amafayela, ama-repo e-git, nama-worktree ahlala angashintshiwe.',
       startWork: 'I-worktree lensha',
       newWorktreeTitle: 'I-worktree lensha',
       newWorktreeDesc: 'Nika igama legatsi lalesihlahla somsebenzi.',
@@ -1900,13 +1963,15 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
       noBranches: 'Akukho magatsha atfolakele',
       removeWorktree: 'Susa i-worktree',
       removeWorktreeFailed: 'Akukwazekanga kususa i-worktree (tintfo letingakagcinwa?)',
-      removeWorktreeConfirm: 'Yisuse ku-git (kucisha ifolda ye-worktree; igatsha lihlala), noma fihla nje umgca ku-bha yaseceleni bese ushiya i-worktree kudiski.',
-      removeWorktreeDirty: 'Le-worktree inetintfo letingakagcinwa. Yisuse ngenkani (kulahla leto tintfo), noma fihla nje umgca bese uyigcina kudiski.',
+      removeWorktreeConfirm:
+        'Yisuse ku-git (kucisha ifolda ye-worktree; igatsha lihlala), noma fihla nje umgca ku-bha yaseceleni bese ushiya i-worktree kudiski.',
+      removeWorktreeDirty:
+        'Le-worktree inetintfo letingakagcinwa. Yisuse ngenkani (kulahla leto tintfo), noma fihla nje umgca bese uyigcina kudiski.',
       forceRemove: 'Susa ngenkani',
       enter: label => `Vula ${label}`,
       reorder: label => `Hlela kabusha ${label}`,
       toggle: label => `Shintsha ${label} amaseshini`,
-      back: 'Tonkhe tiphrojekthi',
+      back: 'Tonkhe tiphrojekthi'
     },
     newSessionIn: label => `Iseshini entsha ku-${label}`,
     showMoreIn: (count, label) => `Khombisa ${count} okwengeziwe ku-${label}`,
@@ -1944,15 +2009,15 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
       ageNow: 'nyalo',
       ageDay: 'l',
       ageHour: 'lihora',
-      ageMin: 'm',
+      ageMin: 'm'
     },
     dateDivider: {
       today: 'Ekuqaleni kwalamuhla',
       yesterday: 'Izolo',
       thisWeek: 'Ekuqaleni kwaleliviki',
       lastWeek: 'Liviki leliphelile',
-      thisMonth: 'Ekuqaleni kwalenyanga',
-    },
+      thisMonth: 'Ekuqaleni kwalenyanga'
+    }
   },
   composer: {
     message: 'Umlayezo',
@@ -1963,20 +2028,20 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
     newSessionPlaceholders: [
       'Sakha ini?',
       'Nika OpenAmer umsebenzi',
-      "Ucabangani?",
+      'Ucabangani?',
       'Chaza lokho lokudzingako',
       'Sibhekane nani?',
       'Buza noma yini',
-      'Qala ngomgomo',
+      'Qala ngomgomo'
     ],
     followUpPlaceholders: [
       'Thumela umlayeto wokulandzela',
       'Engeza umxholo lowengeziwe',
       'Lungisa sicelo',
-      "Yini elandzelako?",
+      'Yini elandzelako?',
       'Chubeka',
       'Yicindzetela phambili',
-      'Lungisa noma chubeka',
+      'Lungisa noma chubeka'
     ],
     startVoice: 'Cala ingcoco yelivi',
     queueMessage: 'Hlela umlayezo',
@@ -2012,7 +2077,7 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
       '/resume': 'qhubeka neseshini yangaphambilini',
       '/details': 'lawula izinga lemininingwane yombhalo',
       '/copy': 'kopisha lokukhetsiwe noma umlayeto wekugcina womsiti',
-      '/quit': 'phuma ku-OpenAmer',
+      '/quit': 'phuma ku-OpenAmer'
     },
     hotkeyDescs: {
       'composer.mention': 'bhekisela kumafayela, kumafolda, kuma-URL, ku-git',
@@ -2022,7 +2087,7 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
       'composer.sendQueued': 'tfumela lokulandelako lokusemgceni',
       'keybinds.openPanel': 'tonkhe tifinyetelo tekhibhodi',
       'composer.cancel': 'vala i-popover · khansela kugijima',
-      'composer.history': 'jikisa i-popover / umlando',
+      'composer.history': 'jikisa i-popover / umlando'
     },
     attachUrlTitle: 'Namathisela i-URL',
     attachUrlDesc: 'OpenAmer itakulanda likhasi bese ilifaka njengomongo walesi sikhatsi.',
@@ -2073,19 +2138,19 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
       codeReview: {
         label: 'Hlola khodi',
         description: 'Hlola shukela lesikhona, tifakazi letihlekelile, tifakazi letifika, ne-test letingakufiki.',
-        text: 'Ngicela hlola lesi kuya kwetifundo, tifakazi letihlekelile, ne-test letingakufiki.',
+        text: 'Ngicela hlola lesi kuya kwetifundo, tifakazi letihlekelile, ne-test letingakufiki.'
       },
       implementationPlan: {
         label: 'Luhlolo lwekuphentsa',
         description: 'Tiya luhlolo lwekhono kuya kucela khodi kuya kube luhlelo lwakhe.',
-        text: 'Faka plan encincane yemisebenzi yakucode ngaphambi kokucwaninga.',
+        text: 'Faka plan encincane yemisebenzi yakucode ngaphambi kokucwaninga.'
       },
       explainThis: {
         label: 'Tisatise lesi',
         description: 'Hlola kungani lesililodze lululungekile, linyake lefile emiphakatsi.',
-        text: 'Tisatise kungani lolu lululungekile, tinele emiphakatsi emiphakati.',
-      },
-    },
+        text: 'Tisatise kungani lolu lululungekile, tinele emiphakatsi emiphakati.'
+      }
+    }
   },
   statusStack: {
     agents: 'Amajenti',
@@ -2133,13 +2198,14 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
       openPr: 'Hlola PR',
       ghMissing: 'Hlola GitHub CLI (gh) futsi landzela ku hlola PRs.',
       agentShip: 'Lichaza OpenAmer kuvalela PR',
-      agentShipPrompt: 'Gugcisa shiya lesikhona, kucetsa ngemiyalelo yemisebenti, phusha branch, kuvalela pull request.',
+      agentShipPrompt:
+        'Gugcisa shiya lesikhona, kucetsa ngemiyalelo yemisebenti, phusha branch, kuvalela pull request.',
       newBranch: 'Branch entsha',
       branchOffFrom: base => `Ligaba lelisha kusuka ku ${base}`,
       switchTo: branch => `Yshintshela ku ${branch}`,
       switchFailed: branch => `Kute kwashintshelwa ku ${branch}`,
-      worktrees: 'Litfwako',
-    },
+      worktrees: 'Litfwako'
+    }
   },
   updates: {
     stages: {
@@ -2154,7 +2220,7 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
       done: 'Kubuyeketa kuphelile',
       manual: 'Buyeketa kusuka ku-terminal yakho',
       guiSkew: 'Buyeketa i-app yedeskithophu',
-      error: 'Kubuyeketa kumisiwe',
+      error: 'Kubuyeketa kumisiwe'
     },
     checking: 'Kufuna kubuyeketa…',
     checkFailedTitle: 'Akukhonakalanga kuhlola kubuyeketa',
@@ -2174,15 +2240,19 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
     maybeLater: 'Mhlawumbe ngemuva',
     moreChanges: count => `+ ${count} vadh ferfar${count === 1 ? '' : 's'} samavesh che.`,
     manualTitle: 'Buyeketa kusuka ku-terminal yakho',
-    manualBody: 'Ufake i-OpenAmer kusuka ku-command line, ngako kubuyeketa kwenteka lapho futsi. Namathela lokhu ku-terminal yakho:',
+    manualBody:
+      'Ufake i-OpenAmer kusuka ku-command line, ngako kubuyeketa kwenteka lapho futsi. Namathela lokhu ku-terminal yakho:',
     manualPickedUp: 'I-OpenAmer itawuthola inguqulo lensha ngesikhathi uyivula kwesinye.',
     guiSkewTitle: 'Buyeketa i-app yedeskithophu',
-    guiSkewBody: 'I-backend ibuyeketiwe, kodwa leliphakethe le-app yedeskithophu alikashintji. Buyeketa noma fakela kabusha i-app yedeskithophu ye-OpenAmer (i-AppImage / .deb / .rpm yakho) kuze kuhambisane.',
+    guiSkewBody:
+      'I-backend ibuyeketiwe, kodwa leliphakethe le-app yedeskithophu alikashintji. Buyeketa noma fakela kabusha i-app yedeskithophu ye-OpenAmer (i-AppImage / .deb / .rpm yakho) kuze kuhambisane.',
     copy: 'Kopa',
     copied: 'Kukopiwe',
     done: 'Kuphelile',
-    applyingBody: 'I-updater ye-OpenAmer itsatsa indawo efasiteleni yayo bese ivula i-OpenAmer ngokwayo nangemva kwekuphela. Nceda ungavuli i-OpenAmer ngokwakho ngesikhathi kusabuyeketwa.',
-    applyingBodyBackend: 'I-backend lekude iyasebentisa kubuyeketa bese iyacala kabusha. I-OpenAmer ixhumana futsi ngokwayo nangemva kwekubuyela.',
+    applyingBody:
+      'I-updater ye-OpenAmer itsatsa indawo efasiteleni yayo bese ivula i-OpenAmer ngokwayo nangemva kwekuphela. Nceda ungavuli i-OpenAmer ngokwakho ngesikhathi kusabuyeketwa.',
+    applyingBodyBackend:
+      'I-backend lekude iyasebentisa kubuyeketa bese iyacala kabusha. I-OpenAmer ixhumana futsi ngokwayo nangemva kwekubuyela.',
     applyingClose: 'Leliwindi litawuvala ngesikhathi kubuyeketa kusenteka, bese i-OpenAmer ivula ngokwayo.',
     errorTitle: 'Kubuyeketa akukapheli',
     errorBody: 'Ungakhathazeki — akukho lokulahlekile. Ungazama futsi manje.',
@@ -2193,12 +2263,13 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
       restarting: 'I-backend iyacala kabusha kute ilayishe kubuyeketa…',
       notAvailable: 'Kubuyeketa akukatholakali kule-backend.',
       failed: 'Kubuyeketa kwe-backend kwehlulekile.',
-      noReturn: 'I-backend ayibuyelanga ku-inthanethi. Kungenzeka i-update ayikapheli — hlola i-host ye-backend.',
+      noReturn: 'I-backend ayibuyelanga ku-inthanethi. Kungenzeka i-update ayikapheli — hlola i-host ye-backend.'
     },
     appErrors: {
-      updateLocked: 'Kuhoxisiwe i-update: likhasi lelinye le-OpenAmer noma i-terminal lehamba nge-openamer ibambe lokufakwa kuvulekile. Vala bese uyazama futsi.',
-      updateFailed: 'I-update ayikapheli. Ungakhathazeki — akukho lokulahlekile. Ungazama futsi nyalo.',
-    },
+      updateLocked:
+        'Kuhoxisiwe i-update: likhasi lelinye le-OpenAmer noma i-terminal lehamba nge-openamer ibambe lokufakwa kuvulekile. Vala bese uyazama futsi.',
+      updateFailed: 'I-update ayikapheli. Ungakhathazeki — akukho lokulahlekile. Ungazama futsi nyalo.'
+    }
   },
   install: {
     stageStates: {
@@ -2206,25 +2277,29 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
       running: 'Kuyafakwa',
       succeeded: 'Kuphelile',
       skipped: 'Kweqiwe',
-      failed: 'Kwehlulekile',
+      failed: 'Kwehlulekile'
     },
     oneTimeTitle: 'OpenAmer idzinga kufakwa kube kanye.',
-    unsupportedDesc: platform => `Kufakelwa lokutimate kweluhlelo alukakwati ku ${platform}. Vula iTerminal bese ugijima lemandla lakuhabhala ngezansi, bese uvula loku hlelo futsi. Kulemitfombo lelilandzelako kuta kuta kule nyatelo.`,
+    unsupportedDesc: platform =>
+      `Kufakelwa lokutimate kweluhlelo alukakwati ku ${platform}. Vula iTerminal bese ugijima lemandla lakuhabhala ngezansi, bese uvula loku hlelo futsi. Kulemitfombo lelilandzelako kuta kuta kule nyatelo.`,
     installCommand: 'Umyalo wokufaka',
     copyCommand: 'Kopisha umyalo',
     viewDocs: 'Buka imibhalo yokufaka',
     installTo: 'Kuzafakwa ku',
     retryAfterRun: 'Ngikwente -- phinda uzame',
     setupChoiceTitle: 'Hlela OpenAmer Desktop',
-    setupChoiceDesc: 'Xhumanisa lolu hlelo ne-gateway ye-OpenAmer losewuyisebentisa, noma ufake OpenAmer lapha kuleli khompyutha.',
+    setupChoiceDesc:
+      'Xhumanisa lolu hlelo ne-gateway ye-OpenAmer losewuyisebentisa, noma ufake OpenAmer lapha kuleli khompyutha.',
     connectExistingTitle: 'Xhumanisa ne-OpenAmer lekhona',
     connectExistingShort: 'Xhumanisa lekhona',
-    connectExistingDesc: 'Sebentisa i-backend lesude nge-session token noma ngekungena nge-browser. Akukho kufakwa kwasekhaya lokuzakucala.',
+    connectExistingDesc:
+      'Sebentisa i-backend lesude nge-session token noma ngekungena nge-browser. Akukho kufakwa kwasekhaya lokuzakucala.',
     installLocalTitle: 'Faka OpenAmer lapha ekhaya',
     installLocalDesc: 'Landa OpenAmer, dala i-Python environment yayo, bese ugijimisa i-backend kuleli khompyutha.',
     localStartUnavailable: 'Kufakwa kwasekhaya akukacali. Vusa kabusha OpenAmer Desktop bese uyazama futsi.',
     remoteSetupTitle: 'Xhumanisa ne-OpenAmer lekhona',
-    remoteSetupDesc: 'Faka i-URL ye-gateway yakho. OpenAmer Desktop itakubona kutsi idzinga i-token noma kungena nge-browser.',
+    remoteSetupDesc:
+      'Faka i-URL ye-gateway yakho. OpenAmer Desktop itakubona kutsi idzinga i-token noma kungena nge-browser.',
     remoteUrlTitle: 'I-URL ye-gateway',
     remoteUrlDesc: 'Sebentisa i-base URL ye-gateway ye-OpenAmer, kufaka ne-https:// nawusebentisa lesude.',
     remoteUrlPlaceholder: 'https://gateway.example.com/openamer',
@@ -2251,8 +2326,10 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
     failedTitle: 'Kufaka kungena',
     settingUpTitle: 'Kutekha OpenAmer Agent',
     finishingTitle: 'Kufinyelela',
-    failedDesc: 'Kunye kwalokufaka kungena. eWindows, lokungena kungaba kungabe nalokhu OpenAmer CLI noma desktop likhona lisebenza. Cisha OpenAmer lona lisebenza, futsi uye buya. Gugcisa tinkhono talapha noma log ye-desktop kuphiile transcript yonke.',
-    activeDesc: 'Loku kufaka kukodwa nje. OpenAmer installer kudlulisela tinkhono futsi kutekha umkhompyutha wakho. Tikuya tiza sukela lokhu kugama.',
+    failedDesc:
+      'Kunye kwalokufaka kungena. eWindows, lokungena kungaba kungabe nalokhu OpenAmer CLI noma desktop likhona lisebenza. Cisha OpenAmer lona lisebenza, futsi uye buya. Gugcisa tinkhono talapha noma log ye-desktop kuphiile transcript yonke.',
+    activeDesc:
+      'Loku kufaka kukodwa nje. OpenAmer installer kudlulisela tinkhono futsi kutekha umkhompyutha wakho. Tikuya tiza sukela lokhu kugama.',
     progress: (completed, total) => `${completed} kumanyathelo ${total} aphelele`,
     currentStage: stage => ` -- nyalo: ${stage}`,
     fetchingManifest: 'Kudlulisela manifest yekufaka...',
@@ -2266,10 +2343,10 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
     transcriptSaved: 'Transcript yonke kusavekile ku',
     copiedOutput: 'Kucopiyile!',
     copyOutput: 'Hlola output',
-    reloadRetry: 'Tiketsa futsi buya',
+    reloadRetry: 'Tiketsa futsi buya'
   },
   onboarding: {
-    headerTitle: "Tinja kutekha nawe ne-OpenAmer Agent",
+    headerTitle: 'Tinja kutekha nawe ne-OpenAmer Agent',
     headerDesc: 'Konnekteya umcingeli we-model kuqala ku-lingana. Tinkhono letfu landza click ludvodvu.',
     preparingInstall: 'OpenAmer kufinyelela kufaka. Lokhu kutsi kungabe kune minute ludvodvu ngokuqala kugama.',
     starting: 'Kusebenzela OpenAmer…',
@@ -2277,7 +2354,7 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
     collapse: 'Busa',
     otherProviders: 'Tingcingeli letfu',
     haveApiKey: 'Nginakeki ikeyi yesi-API',
-    chooseLater: "Niza khetha umcingeli emuva",
+    chooseLater: 'Niza khetha umcingeli emuva',
     recommended: 'Kucetjiswe',
     connected: 'Kuhlekelwe',
     featuredPitch: 'Lifundza loluni, 300+ ti-modeli letifutsa — indlela yekucetjiswe yekusebenta OpenAmer',
@@ -2286,28 +2363,29 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
     apiKeyOptions: {
       fireworks: {
         short: 'API ye-modeli ye-langa',
-        description: 'Kufikela ngelangalanga ku-modeli letihlanganisiwe ngu-Fireworks AI.',
+        description: 'Kufikela ngelangalanga ku-modeli letihlanganisiwe ngu-Fireworks AI.'
       },
       openrouter: {
         short: 'likhiya loluni, ti-modeli tinkhulu',
-        description: 'Ihoste ti-modeli tinkhulu ngaphandle kwelikhiya loluni. Default lengcono ti-install letishiya.',
+        description: 'Ihoste ti-modeli tinkhulu ngaphandle kwelikhiya loluni. Default lengcono ti-install letishiya.'
       },
       openai: {
         short: 'ti-modeli letiGPT',
-        description: 'Kufikela ngelangalanga ku-modeli ye-OpenAI.',
+        description: 'Kufikela ngelangalanga ku-modeli ye-OpenAI.'
       },
       gemini: {
         short: 'ti-modeli letiGemini',
-        description: 'Kufikela ngelangalanga ku-modeli leti-Google Gemini.',
+        description: 'Kufikela ngelangalanga ku-modeli leti-Google Gemini.'
       },
       xai: {
         short: 'ti-modeli letiGrok',
-        description: 'Kufikela ngelangalanga ku-modeli leti-xAI Grok.',
+        description: 'Kufikela ngelangalanga ku-modeli leti-xAI Grok.'
       },
       local: {
         short: 'ihlanganisiwe ngemoya',
-        description: 'Sikelela OpenAmer ku-endpoint elihleli kulo mhlaba noma ihlanganisiwe ngemoya le-OpenAI-compatible (vLLM, llama.cpp, Ollama, etc).',
-      },
+        description:
+          'Sikelela OpenAmer ku-endpoint elihleli kulo mhlaba noma ihlanganisiwe ngemoya le-OpenAI-compatible (vLLM, llama.cpp, Ollama, etc).'
+      }
     },
     backToSignIn: 'Buyela ku-sign in',
     getKey: 'Hlola likhiya',
@@ -2320,7 +2398,7 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
     flowSubtitles: {
       pkce: 'Iyavula i-browser yakho ku-sign in, futsi iyendla lapha.',
       device_code: 'Iyavula iphepha lokucetjiswa i-browser yakho — OpenAmer ihlangana ngemoya.',
-      external: 'Sign in ngemva kokunye i-terminal yakho, futsi buyela ku-chat.',
+      external: 'Sign in ngemva kokunye i-terminal yakho, futsi buyela ku-chat.'
     },
     startingSignIn: provider => `Kucala kungena ku ${provider}...`,
     verifyingCode: provider => `Kuqinisekisa ikhodi yakho na ${provider}...`,
@@ -2334,11 +2412,13 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
     copyAuthCode: 'Kopiye i-code ye-awuliso futsi tseba phaya.',
     pasteAuthCode: 'Tseba i-code ye-awuliso',
     reopenAuthPage: 'Vula ngemva iphepha le-awuliso',
-    autoBrowser: provider => `Sivule ${provider} e-browser yakho. Nikelela imvume ku OpenAmer lapho bese uxhumana ngalokutimate — akukho lokufanele ukukhopha nobe ukunamatisa.`,
+    autoBrowser: provider =>
+      `Sivule ${provider} e-browser yakho. Nikelela imvume ku OpenAmer lapho bese uxhumana ngalokutimate — akukho lokufanele ukukhopha nobe ukunamatisa.`,
     reopenSignInPage: 'Vula ngemva iphepha le-sign in',
     waitingAuthorize: 'Siyakhona wena awulise...',
-    externalPending: provider => `${provider} ingena nge-CLI yayo. Gijima lomyalo ku-terminal, bese ubuya ukhethe "Sengingenile":`,
-    signedIn: "Ngi-sign in.",
+    externalPending: provider =>
+      `${provider} ingena nge-CLI yayo. Gijima lomyalo ku-terminal, bese ubuya ukhethe "Sengingenile":`,
+    signedIn: 'Ngi-sign in.',
     deviceCodeOpened: provider => `Sivule ${provider} e-browser yakho. Faka lekuhabhala lokhu lapho:`,
     reopenVerification: 'Vula ngemva iphepha lokucetjiswa',
     copy: 'Kopiya',
@@ -2349,7 +2429,7 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
     price: (input, output) => `${input} ngena / ${output} phuma nge-Mtok`,
     change: 'Hlambulula',
     startChatting: 'Qala',
-    docs: provider => `${provider} imibhalo`,
+    docs: provider => `${provider} imibhalo`
   },
   modelPicker: {
     title: 'Hlambulula umodel',
@@ -2365,13 +2445,13 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
     free: 'Luhlula',
     freeTier: 'Litfula loluhlula',
     priceTitle: 'Tinsimu letikuhla / letikhupha ngemuva kwemilioni yemitsimu',
-    wasPrice: 'behle',
+    wasPrice: 'behle'
   },
   modelVisibility: {
     title: 'Tinmodel',
     search: 'Hlola tinmodel',
     noAuthenticatedProviders: 'Akukhoni umphati labekhuthintelwa.',
-    addProvider: 'Hlela umphati…',
+    addProvider: 'Hlela umphati…'
   },
   shell: {
     windowControls: 'Tinhlobo letiwindow',
@@ -2382,7 +2462,7 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
       noModels: 'Akukhoni tinmodel',
       editModels: 'Hlambulula tinmodel…',
       refreshModels: 'Phakamisa tinmodel',
-      fast: 'Phephisa',
+      fast: 'Phephisa'
     },
     modelOptions: {
       noOptions: 'Akukhoni tinhlobo leli-umodel',
@@ -2398,7 +2478,7 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
       max: 'Kugcwele',
       ultra: 'Kwedlulele',
       updateFailed: 'Kuvuselelwa kwendlela yemodeli kuhleleke',
-      fastFailed: 'Kuvuselelwa kwendlela lekhesheko kuhleleke',
+      fastFailed: 'Kuvuselelwa kwendlela lekhesheko kuhleleke'
     },
     gatewayMenu: {
       gateway: 'Isango',
@@ -2413,7 +2493,7 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
       connection: label => `Kuxhumana: ${label}`,
       recentActivity: 'Imisebenti yamanje',
       viewAllLogs: 'Bona yonkhe imibhalo →',
-      messagingPlatforms: 'Tinkundla temilayezo',
+      messagingPlatforms: 'Tinkundla temilayezo'
     },
     approvalMode: {
       title: 'Indlela yekuvuma',
@@ -2423,7 +2503,7 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
       smart: 'Kuhlakaniphile',
       smartDescription: 'Hlola imisebenti ngalokutimate bese ubuza lapho kudzingeka',
       off: 'Kucimile',
-      offDescription: 'Gijima ngaphandle kwemibuto yekuvuma',
+      offDescription: 'Gijima ngaphandle kwemibuto yekuvuma'
     },
     statusbar: {
       unknown: 'akwati',
@@ -2479,27 +2559,29 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
           skills: 'Amakhono',
           subagent_definitions: 'Tincazelo tabasekeli laphansi',
           system_prompt: 'Umyalelo wesistimu',
-          tool_definitions: 'Tincazelo temathuluzi',
+          tool_definitions: 'Tincazelo temathuluzi'
         },
         empty: 'Akukho datha yemongo okwamanje',
         loading: 'Kulayishwa kwehlukaniswa…',
         percentFull: percent => `${percent}% Kugcwele`,
         title: 'Kusetjentiswa Kwemxholo',
-        tokenSummary: (used, max) => `${used} / ${max} Amathokheni`,
+        tokenSummary: (used, max) => `${used} / ${max} Amathokheni`
       },
       openContextUsage: 'Vula imininingwane yekusetjentiswa kwemxholo',
       session: 'Iseshini',
       runtimeSessionElapsed: 'Iseshini yokusebenta idlulile',
-      yoloOn: 'YOLO ivuliwe — ivuma ngokuzenzakalela imiyalo eyingozi. Chofoza ukuze uyicime. Shift+chofoza kuyishintsha jikelele.',
-      yoloOff: 'YOLO icimile — chofoza ukuze uvume ngokuzenzakalela imiyalo eyingozi. Shift+chofoza kuyishintsha jikelele.',
+      yoloOn:
+        'YOLO ivuliwe — ivuma ngokuzenzakalela imiyalo eyingozi. Chofoza ukuze uyicime. Shift+chofoza kuyishintsha jikelele.',
+      yoloOff:
+        'YOLO icimile — chofoza ukuze uvume ngokuzenzakalela imiyalo eyingozi. Shift+chofoza kuyishintsha jikelele.',
       modelNone: 'akukho',
       noModel: 'akukho modeli',
       switchModel: 'Shintsha imodeli',
       openModelPicker: 'Vula isikhethi semodeli',
       modelPinned: 'kubethelwe nguwe; tinkhulumo letisha tisebentisa loku esikhundleni sekujwayelekile kweSetingi',
       modelTitle: (provider, model) => `Imodeli · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
-    },
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
+    }
   },
   rightSidebar: {
     aria: 'Ibhawa lasekunene',
@@ -2535,7 +2617,7 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
     terminalNew: 'Itheminali lesha',
     terminalCloseOthers: 'Vala letinye',
     terminalCloseAll: 'Vala konkhe',
-    addToChat: 'Engeza kuchati',
+    addToChat: 'Engeza kuchati'
   },
   preview: {
     tab: 'Kubuka',
@@ -2569,7 +2651,8 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
     unsavedChanges: 'Tintfo letishintjiwe letingakagcinwa',
     saveFailed: message => `Akukwazanga kulondolozwa: ${message}`,
     diskChangedTitle: 'Ifayela lishintjile kudiski',
-    diskChangedBody: 'Leli fayela lishintjile kusukela walivula. Shitsa ngalokho lokukulolwakho, noma lahla tinhlelo takho bese ulayisha kabusha?',
+    diskChangedBody:
+      'Leli fayela lishintjile kusukela walivula. Shitsa ngalokho lokukulolwakho, noma lahla tinhlelo takho bese ulayisha kabusha?',
     overwrite: 'Bhala phezu',
     discardReload: 'Lahla & layisha kabusha',
     console: {
@@ -2590,7 +2673,7 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
       empty: 'Akukho imilaye yekhonsoli kuze kube manje.',
       promptHeader: 'Ikhonsoli yekubuka:',
       sentTitle: 'Kuthunyelwe ku-chat',
-      sentMessage: count => `Kungezwe okufakiwe kwelogi okungu-${count} ku-${count === 1 ? 'y' : 'ies'} kumqambi`,
+      sentMessage: count => `Kungezwe okufakiwe kwelogi okungu-${count} ku-${count === 1 ? 'y' : 'ies'} kumqambi`
     },
     web: {
       appFailedToBoot: 'I-app yekubuka yehlulekile kucala',
@@ -2608,24 +2691,27 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
       showConsole: 'Khombisa ikhonsoli yekubuka',
       hideDevTools: 'Fihla DevTools yekubuka',
       openDevTools: 'Vula DevTools yekubuka',
-      finishedRestarting: message => `I-OpenAmer iqede ukuqalisa kabusha iseva yokubuka kuqala${message ? `: ${message}` : ''}`,
+      finishedRestarting: message =>
+        `I-OpenAmer iqede ukuqalisa kabusha iseva yokubuka kuqala${message ? `: ${message}` : ''}`,
       failedRestarting: message => `Ukuqalisa kabusha iseva kuhlulekile: ${message}`,
       unknownError: 'Liphutsa lelingatiwa',
       restartedTitle: 'Iseva yekubuka icale kabusha',
       reloadingNow: 'Kubuka kulayishwa kabusha manje.',
       restartFailedTitle: 'Kucala kabusha kubuka kwehlulekile',
       restartFailedMessage: 'OpenAmer akukwazekanga kucala kabusha iseva.',
-      stillWorking: 'OpenAmer isasebenta, kodwa umphumela wekucala kabusha awukafiki. Umyalo weseva kungenzeka usasebenta phambili.',
+      stillWorking:
+        'OpenAmer isasebenta, kodwa umphumela wekucala kabusha awukafiki. Umyalo weseva kungenzeka usasebenta phambili.',
       workspaceReloading: 'Indzawo yekusebenta ishintjile, kubuka kulayishwa kabusha',
       fileChanged: url => `Ifayela lishintjile, kulayishwa kabusha umbono: ${url}`,
       filesChanged: (count, url) => `${count} tintjintjo temafayela, kulayishwa kabusha umbono: ${url}`,
       watchFailed: message => `Akukwazekanga kubuka ifayela lembono: ${message}`,
-      moduleMimeDescription: 'Imibhalo yemamojuli ihanjiswa ngaluhlobo lwe-MIME lolungalungile. Lokhu kuvamise kusho kutsi iseva yemafayela lemile ihanjisa i-app ye-Vite/React esikhundleni seseva yekuthuthukisa yaphrojekthi.',
+      moduleMimeDescription:
+        'Imibhalo yemamojuli ihanjiswa ngaluhlobo lwe-MIME lolungalungile. Lokhu kuvamise kusho kutsi iseva yemafayela lemile ihanjisa i-app ye-Vite/React esikhundleni seseva yekuthuthukisa yaphrojekthi.',
       loadFailedConsole: (code, message) => `Kulayisha kwehlulekile${code ? ` (${code})` : ''}: ${message}`,
       unreachableDescription: 'Likhasi lekubuka akukwazekanga kufinyelelwa kulo.',
       openTarget: url => `Vula ${url}`,
-      fallbackTitle: 'Kubuka',
-    },
+      fallbackTitle: 'Kubuka'
+    }
   },
   zones: {
     showHeader: 'Khombisa ikhanda',
@@ -2633,7 +2719,8 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
     minimize: 'Nciphisa',
     restore: 'Buyisela',
     closeRunningTitle: 'Vala ithebhu le seyisebenta?',
-    closeRunningBody: 'Lengxoxo isasebenta (noma ilindele lokufaka kuwe). Kuvala ithebhu kuyayifihla — iseshini igcina inqubekela phambili yayo futhi ingavulwa kabusha kusuka ku-sidebar.',
+    closeRunningBody:
+      'Lengxoxo isasebenta (noma ilindele lokufaka kuwe). Kuvala ithebhu kuyayifihla — iseshini igcina inqubekela phambili yayo futhi ingavulwa kabusha kusuka ku-sidebar.',
     closeRunningConfirm: 'Vala ithebhu',
     closeOthers: 'Vala letinye',
     closeToRight: 'Vala kwesokudla',
@@ -2649,7 +2736,8 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
     pluginDisabledBody: 'Yivuselele futhi kuTilungiselelo → Ama-Plugins ukuze ubuyise iphane.',
     missingPane: paneId => `iphane litekile: ${paneId}`,
     editTitle: 'Amalayout',
-    editHint: 'Khetha ilayout, noma hudula amaphane phakathi kwemikhakha. Chonga ngesokudla emkhakheni ukuze uhlukanise.',
+    editHint:
+      'Khetha ilayout, noma hudula amaphane phakathi kwemikhakha. Chonga ngesokudla emkhakheni ukuze uhlukanise.',
     reset: 'Setha kabusha',
     templates: 'Amathempulethi',
     custom: 'Ngokwakho',
@@ -2659,7 +2747,8 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
     deletePreset: name => `Susa ${name}`,
     zoneEditorTitle: 'Umhleli wemikhakha',
     editorHintPre: 'chofoza ukuze uhlukanise ·',
-    editorHintPost: 'iphendula umugca · hudula uwele emikhakheni ukuze uhlanganise · hudula imiphetho yabelwana ukuze ushintshe usayizi',
+    editorHintPost:
+      'iphendula umugca · hudula uwele emikhakheni ukuze uhlanganise · hudula imiphetho yabelwana ukuze ushintshe usayizi',
     templateColumns: 'Amakholomu',
     templateRows: 'Imigqa',
     templateGrid: 'Igridi',
@@ -2670,14 +2759,15 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
     layoutNamePlaceholder: fallback => `Ligama lekuhlelo (${fallback})`,
     saveApply: 'Gcina & sebenzisa',
     notExpressible: 'lolu hlelo luyahlangana (i-pinwheel) — alunakuchazwa njengezihlukaniso ezincikene okwamanje',
-    zoneCount: count => `${count} tifunda`,
+    zoneCount: count => `${count} tifunda`
   },
   assistant: {
     thread: {
       loadingSession: 'Kulayisha iseshini',
       showEarlier: 'Khombisa imilayeto yangaphambilili',
       loadingResponse: 'OpenAmer ilayisha impendulo',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       thinking: 'Kucabanga',
@@ -2705,7 +2795,7 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
       restoreNext: 'Buyisela ekhitshweni lelandzelako',
       goForward: 'Ya phambili',
       sendEdited: 'Tumela umlayeto lolungisiwe',
-      attachingFile: 'Kufakwa...',
+      attachingFile: 'Kufakwa...'
     },
     approval: {
       gatewayDisconnected: 'OpenAmer gateway ayikawuphatfwa',
@@ -2718,8 +2808,9 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
       jumpToApproval: 'Kufanele kuvunyelwe',
       reject: 'Alele',
       alwaysTitle: 'Vumela ikhomiyandi leso sonke?',
-      alwaysDescription: pattern => `Loku kwengeza sifanekiso sa “${pattern}” ohluhlistweni lwakho lwekuvumela loluhlalile (~/.openamer/config.yaml). OpenAmer ayitakabuza futsi ngemayelana nemiyalelo lenjalo — kulesession leyo nobe kuleyo yelikusasa.`,
-      alwaysAllow: 'Vumela sonke',
+      alwaysDescription: pattern =>
+        `Loku kwengeza sifanekiso sa “${pattern}” ohluhlistweni lwakho lwekuvumela loluhlalile (~/.openamer/config.yaml). OpenAmer ayitakabuza futsi ngemayelana nemiyalelo lenjalo — kulesession leyo nobe kuleyo yelikusasa.`,
+      alwaysAllow: 'Vumela sonke'
     },
     clarify: {
       notReady: 'Lolucwaningo alulungisiwe kahle',
@@ -2733,7 +2824,7 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
       continueLabel: 'Hamba',
       lateAnswer: (question, choice) => `Re: "${question}" — imphendvulo yami: ${choice}`,
       lateAnswerTip: 'Lungiselela lesi pendulo njengempendulo yemibuzo emandelana',
-      lateAnswerHint: 'Lolucwaningo alulandi. Khethiwe lohlobo lokulungiselela njengempendulo yemibuzo emandelana.',
+      lateAnswerHint: 'Lolucwaningo alulandi. Khethiwe lohlobo lokulungiselela njengempendulo yemibuzo emandelana.'
     },
     tool: {
       code: 'Kodi',
@@ -2769,11 +2860,11 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
         ran: 'Wakutsa',
         running: 'Uyakutsa',
         ranCode: 'Wakutsa ikhodi',
-        runningCode: 'Ukubhala sikrithi',
+        runningCode: 'Ukubhala sikrithi'
       },
       prefixes: {
         browser: 'Umvuli',
-        web: 'Ivhiki',
+        web: 'Ivhiki'
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,
@@ -2781,132 +2872,133 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Kugicita ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Kugicita ${action.toLowerCase()}`,
+        runningTool: action => `Kugicita ${action.toLowerCase()}`
       },
       titles: {
         browser_click: {
           done: 'Watsaba lingcondvo lesiphasi',
           pending: 'Uyatsaba lingcondvo lesiphasi',
-          pendingAction: 'Uyatsaba',
+          pendingAction: 'Uyatsaba'
         },
         browser_fill: {
           done: 'Waphinda umcimbi wefomu',
           pending: 'Uyaphinda umcimbi wefomu',
-          pendingAction: 'Uyaphinda',
+          pendingAction: 'Uyaphinda'
         },
         browser_navigate: {
           done: 'Wavula liphasi',
           pending: 'Uyavula liphasi',
-          pendingAction: 'Uyavula',
+          pendingAction: 'Uyavula'
         },
         browser_snapshot: {
           done: 'Wagcina sikhumbuzo lesiphasi',
           pending: 'Uyagcina sikhumbuzo lesiphasi',
-          pendingAction: 'Uyagcina',
+          pendingAction: 'Uyagcina'
         },
         browser_take_screenshot: {
           done: 'Wagcina sikhumbuzo',
           pending: 'Uyagcina sikhumbuzo',
-          pendingAction: 'Uyagcina',
+          pendingAction: 'Uyagcina'
         },
         browser_type: {
           done: 'Wabhala ngalesiphasi',
           pending: 'Uyabhala ngalesiphasi',
-          pendingAction: 'Uyabhala',
+          pendingAction: 'Uyabhala'
         },
         clarify: {
           done: 'Wabuza lichazi',
           pending: 'Uyabuza lichazi',
-          pendingAction: 'Uyabuza',
+          pendingAction: 'Uyabuza'
         },
         cronjob: {
           done: 'Umsebenti wecron',
           pending: 'Ukuhlanganyela wecron',
-          pendingAction: 'Ukuhlanganyela',
+          pendingAction: 'Ukuhlanganyela'
         },
         edit_file: {
           done: 'Watsalela ifayili',
           pending: 'Uyatsalela ifayili',
-          pendingAction: 'Uyatsalela',
+          pendingAction: 'Uyatsalela'
         },
         execute_code: {
           done: 'Wakutsa ikhodi',
           pending: 'Ukubhala sikrithi',
-          pendingAction: 'Ukubhala sikrithi',
+          pendingAction: 'Ukubhala sikrithi'
         },
         image_generate: {
           done: 'Waloyisa timfo',
           pending: 'Uyaloyisa timfo',
-          pendingAction: 'Uyaloyisa',
+          pendingAction: 'Uyaloyisa'
         },
         list_files: {
           done: 'Wahlanganyela tifayili',
           pending: 'Kutekela tichwefile',
-          pendingAction: 'Kutekela',
+          pendingAction: 'Kutekela'
         },
         patch: {
           done: 'Lichwefile lalipatshisiwe',
           pending: 'Kupatshisa lichwefile',
-          pendingAction: 'Kupatshisa',
+          pendingAction: 'Kupatshisa'
         },
         read_file: {
           done: 'Funda lichwefile',
           pending: 'Kukufunda lichwefile',
-          pendingAction: 'Kukufunda',
+          pendingAction: 'Kukufunda'
         },
         search_files: {
           done: 'Tichwefile talilungisiwe',
           pending: 'Kukulungisa tichwefile',
-          pendingAction: 'Kukulungisa',
+          pendingAction: 'Kukulungisa'
         },
         session_search_recall: {
           done: 'Intshayelo yasesikhatsi yalilungisiwe',
           pending: 'Kukulungisa intshayelo yasesikhatsi',
-          pendingAction: 'Kukulungisa',
+          pendingAction: 'Kukulungisa'
         },
         terminal: {
           done: 'Umqondo wamatsatse',
           pending: 'Umqondo wematsatse',
-          pendingAction: 'Ematsatse',
+          pendingAction: 'Ematsatse'
         },
         todo: {
           done: 'Tinkhono letijulisiwe',
           pending: 'Kutijulisa tinkhono',
-          pendingAction: 'Kutijulisa',
+          pendingAction: 'Kutijulisa'
         },
         vision_analyze: {
           done: 'Litsandvo lalilungisiwe',
           pending: 'Kukulungisa litsandvo',
-          pendingAction: 'Kukulungisa',
+          pendingAction: 'Kukulungisa'
         },
         web_extract: {
           done: 'Funda lekhophu',
           pending: 'Kukufunda lekhophu',
-          pendingAction: 'Kukufunda',
+          pendingAction: 'Kukufunda'
         },
         web_search: {
           done: 'Webu lalilungisiwe',
           pending: 'Kukulungisa webu',
-          pendingAction: 'Kukulungisa',
+          pendingAction: 'Kukulungisa'
         },
         write_file: {
           done: 'Lichwefile lalijulisiwe',
           pending: 'Kukujulisa lichwefile',
-          pendingAction: 'Kukujulisa',
-        },
-      },
-    },
+          pendingAction: 'Kukujulisa'
+        }
+      }
+    }
   },
   prompts: {
     gatewayDisconnected: 'OpenAmer gateway ayikakhulumi',
     sudoSendFailed: 'Kungakusaba lesikhundleni lase-sudo',
     secretSendFailed: 'Kungakusaba lingcwele',
     sudoTitle: 'Lesikhundleni lesikhulu',
-    sudoDesc: 'OpenAmer kufuna lesikhundleni lenu lase-sudo kutsi kumatse umqondo lofakwa. Kutsi kusaba kuphela ku agent yakho leyakhelwa.',
+    sudoDesc:
+      'OpenAmer kufuna lesikhundleni lenu lase-sudo kutsi kumatse umqondo lofakwa. Kutsi kusaba kuphela ku agent yakho leyakhelwa.',
     sudoPlaceholder: 'Lesikhundleni lase-sudo',
     secretTitle: 'Lingcwele libutfo',
     secretDesc: 'OpenAmer kufuna lingcwele kutsi kugcine.',
-    secretPlaceholder: 'inshumayelo leyimfihlo',
+    secretPlaceholder: 'inshumayelo leyimfihlo'
   },
   desktop: {
     audioReadFailed: 'Kwehluleka kufundza umsindvo lokhishwe',
@@ -2923,7 +3015,8 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} kwalomhlangano lo`,
     yoloTitle: 'YOLO',
     yoloToggleFailed: 'Kwehluleka kushintsha YOLO',
-    profileStatus: current => `Profile: ${current}. Sebentisa /profile <libito> nobe sikhetfo se "Session letsha" kucala chat e-profile leye.`,
+    profileStatus: current =>
+      `Profile: ${current}. Sebentisa /profile <libito> nobe sikhetfo se "Session letsha" kucala chat e-profile leye.`,
     unknownProfile: 'Profile ayitfolakali',
     noProfileNamed: (target, available) => `Ayikho profile lebitalwa "${target}". Letikhona: ${available}`,
     newChatsProfile: name => `Tichat letisha tatisebenzisa profile ${name}.`,
@@ -2933,8 +3026,9 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
     regenerateFailed: 'Kuphindza kwenteka kwehlulela',
     editFailed: 'Kulungisa kwehlulela',
     resumeFailed: 'Kuqhubeka kwehlulela',
-    resumeStrandedTitle: "Akukwazanga kulayishwa leseshini",
-    resumeStrandedBody: 'Kuxhumana nalenseshini kwehlulekile, nekuphindza kuzama ngekuzenzakalela kuyekisiwe. Hlola kutsi gateway iyasebenta, bese uyazama futsi.',
+    resumeStrandedTitle: 'Akukwazanga kulayishwa leseshini',
+    resumeStrandedBody:
+      'Kuxhumana nalenseshini kwehlulekile, nekuphindza kuzama ngekuzenzakalela kuyekisiwe. Hlola kutsi gateway iyasebenta, bese uyazama futsi.',
     resumeRetry: 'Phindza uzame',
     nothingToBranch: 'Kute lokungahlukaniswa',
     branchNeedsChat: 'Calisa noma uphindze ingcoco ngaphambi kwekwenta igatsha.',
@@ -2974,32 +3068,32 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
       success: platform => `Kudluliselwe ku-${platform}. Qhubeka lapha noma nini.`,
       systemNote: platform => `↻ Kudluliselwe ku-${platform} — qhubeka lapha noma nini.`,
       failed: error => `Kudluliselwa kwehlulekile: ${error}`,
-      timedOut: 'Kuphele isikhathi kulindwe i-gateway. Ingabe `openamer gateway` iyasebenta?',
-    },
+      timedOut: 'Kuphele isikhathi kulindwe i-gateway. Ingabe `openamer gateway` iyasebenta?'
+    }
   },
   errors: {
     genericFailure: 'Kwenteka iphutha',
     boundaryTitle: 'Kwephuka okuthile ku-interface',
     boundaryDesc: 'I-view ihlangabezane nephutha elingalindelekile. Izingxoxo zakho nezilungiselelo zakho ziphephile.',
     reloadWindow: 'Phinda ulayishe iwindi',
-    openLogs: 'Vula amalogi',
+    openLogs: 'Vula amalogi'
   },
   ui: {
     search: {
-      clear: 'Sula usesho',
+      clear: 'Sula usesho'
     },
     pagination: {
       label: 'Ukuhlelwa kwamakhasi',
       previous: 'Edlule',
       previousAria: 'Iya ekhasini lelidlule',
       next: 'Okulandzelako',
-      nextAria: 'Iya ekhasini lelilandelako',
+      nextAria: 'Iya ekhasini lelilandelako'
     },
     sidebar: {
       title: 'Ibhawa yaseceleni',
       description: 'Ibonisa ibhawa yaseceleni yeselula.',
-      toggle: 'Guqula ibhawa yaseceleni',
-    },
+      toggle: 'Guqula ibhawa yaseceleni'
+    }
   },
   menu: {
     file: 'Ifayela',
@@ -3023,7 +3117,7 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
     theme: 'Itimu',
     themeLight: 'Kukhanyako',
     themeDark: 'Kumnyama',
-    themeSystem: 'Sistimu',
+    themeSystem: 'Sistimu'
   },
   intro: {
     personas: {
@@ -3033,15 +3127,15 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
           'Sakha ini lamuhla?',
           'Cala noma kuphi.',
           'Indzawo yakho yekusebentela, kusele umbuzo munye.',
-          'Silungele noma kunini.',
+          'Silungele noma kunini.'
         ],
         bodies: [
           'Buza umbuzo, namatsela iphutha, noma ungikhombise i-repo. Ngiyakwati kufundza ikhodi, kusebentisa amathuluzi, nekukusita ukukhulula.',
           'Chaza umsebenti ngemagama akho. Ngitawukhetsa amathuluzi lafanele, ngichaze licebo lami, futsi ngibute ngaphambi kwetinyatfo letiyingoti.',
           'Faka indlela yefayela, i-traceback, noma umbono longacacile. Ngitawuphenya, ngiphakamise tinyatfo letilandelako, futsi ngigcine tintfo tingabuyiseka.',
           'Sesha ku-repo, hlela emafayela, sebenzisa tihlolo, vula ema-PR. Ngitshele umgomo, ngitawubhekana netingcenye temshini.',
-          'Bhala umsebenti, umbuzo, noma siphicaphicwano. Ngikhumbula iseshini, ngisho imitfombo yami, futsi ngiyama ngibute uma ngingaqiniseki.',
-        ],
+          'Bhala umsebenti, umbuzo, noma siphicaphicwano. Ngikhumbula iseshini, ngisho imitfombo yami, futsi ngiyama ngibute uma ngingaqiniseki.'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3049,31 +3143,25 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
           '*yelula* ngilungele kubhala ikhodi, nya',
           'mrrp! iseshini intsha ivulekile',
           'umsila uphakamile, tinzipho tifihliwe',
-          'nyaaa~ openamer iyabika',
+          'nyaaa~ openamer iyabika'
         ],
         bodies: [
           'Faka ifayela, phakamisa i-bug, noma ngifake i-repo. Ngizokhula emaceleni angaphumelela futhi ngiyeke izinguquko ezicacile, nyan~',
           'Chaza umsebenzi. Ngizophakela, ngizovivinya, futhi ngizokhula phezu kwe-PR yakho. Qaphela - ngizokhula emaphakathini angasetshenziswanga!',
           'Nginike umgomo bese ngiyolilandelela emkhakheni wekhodi. Funda, hlela, sebenzisa - konke ngekhono eliphakeme.',
           'Faka iphutha noma uhlelo. Ngiyalungisa njengokuhlola: ngathi, ngokuqinile, ngezinye izikhathi nge-zoomie.',
-          'Tshela igama bese ngifunda amafayela akho, ngisebenzise izivivinyo, futhi ngizogcwala ku-branch yakho ngenkomba ecacile.',
-        ],
+          'Tshela igama bese ngifunda amafayela akho, ngisebenzise izivivinyo, futhi ngizogcwala ku-branch yakho ngenkomba ecacile.'
+        ]
       },
       concise: {
-        headlines: [
-          'Lungele.',
-          'Kulindele ukungena.',
-          'Hamba.',
-          'Kuhlala phansi.',
-          'Umsebenzi wakho.',
-        ],
+        headlines: ['Lungele.', 'Kulindele ukungena.', 'Hamba.', 'Kuhlala phansi.', 'Umsebenzi wakho.'],
         bodies: [
           'Chaza umsebenzi. Ngiyawenza.',
           'Faka ikhodi, amaphutha, noma umgomo. Impendulo emfushane, ukuhlelwa okulula.',
           'Buza. Ngitawufunda emafayela, ngente tivivinyo, ngikhiphe amapheshi. Akukho msindvo.',
           'Umugca munye wanele. Ngitawwandzisa kuphela uma kubalulekile.',
-          'Umyalo, umbuto, noma indlela yefayela. Ngibhekana nalokunye.',
-        ],
+          'Umyalo, umbuto, noma indlela yefayela. Ngibhekana nalokunye.'
+        ]
       },
       creative: {
         headlines: [
@@ -3081,15 +3169,15 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
           'Indzawo yekudweba lensha, ikhomphayila lefudumele',
           'Asente okuthile',
           'Ifayela lisha, emathuba lamasha',
-          'I-muse ifakiwe',
+          'I-muse ifakiwe'
         ],
         bodies: [
           'Sitakhela ini? Namathela umbono, ifankshini lephukile, noma iphupho. Ngitawukudweba kube sendleleni.',
           'Ngipa inhlansi - isici, ukuhlela kabusha, iprototype letingalawuleki - bese ngikwenta ikhodi longayisebenzisa.',
           'Chaza into lengakabi khona. Ngitawutsa tivivinyo, emafayela, nama-API kube idrafti lelisebentako.',
           'Letha inhloso, hhayi i-spec. Singakwenta iprototype ngelulako, sihlenga kamuva, bese sibhala kabusha umhlaba emaceleni.',
-          'Ngitshele kutsi ulandelelani. Ngitawuhlela kabusha tifanekiso, ngilungise tincenye tekhicodi, bese ngishiye i-commit lehlelekile.',
-        ],
+          'Ngitshele kutsi ulandelelani. Ngitawuhlela kabusha tifanekiso, ngilungise tincenye tekhicodi, bese ngishiye i-commit lehlelekile.'
+        ]
       },
       helpful: {
         headlines: [
@@ -3097,15 +3185,15 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
           'Ngingasita njani namuhla?',
           'Asicale',
           'Ngitshele lokho lokudzingako',
-          'Sawubona, ngingu-OpenAmer lapha',
+          'Sawubona, ngingu-OpenAmer lapha'
         ],
         bodies: [
           'Ungangicela ngivule i-repo, ngigijimise tivivinyo, ngilungise i-bug, noma ngidwebe i-PR. Ngitawuhamba nawe ngetinyatelo.',
           'Ngikhombise lifayela, ufake iphutsa, noma uchaze lokho lokwakako. Ngitawuchubeka ngiko.',
           'Zama: buyekeza i-diff yami, gijimisa i-test suite, noma chaza le-function. Buza noma yini ngekhodi yakho.',
           'Ngikwati kuhlela emafayela, kugijimisa imiyalo, kusesha kuwebhu, nekukuhola emabugini lanzima. Chaza umsebenti nje.',
-          'Nika indlela ye-repo noma umbuzo kute ucale. Ngigcina timphendvulo ticacile futhi ngixhumanisa emafayela lengiwatsintako.',
-        ],
+          'Nika indlela ye-repo noma umbuzo kute ucale. Ngigcina timphendvulo ticacile futhi ngixhumanisa emafayela lengiwatsintako.'
+        ]
       },
       hype: {
         headlines: [
@@ -3113,15 +3201,15 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
           'OPENAMER IKU-ONLINE. LFG.',
           'Seshini lensha, ema-W lamanyenti',
           'NGINGENILE KAMPELE',
-          'Ngilungile. Ngilungile kakhulu. Ngikulungele kakhulu.',
+          'Ngilungile. Ngilungile kakhulu. Ngikulungele kakhulu.'
         ],
         bodies: [
           'Namatselisa leyo bug, leyo repo, lowo mbono wesici longakholweka - NGINGENILE. Tincenye temakhodi letihlantekile. Tivivinyo letiphumelele. NJE.',
           'Nika umsebenti wakho ungibuke ngiwenta kahle. Amafayela afundiwe, tivivinyo letentiwe, ema-PR avuliwe - ASILAHLEKELWA NAMUHLA, mngani.',
           'Letsa bug lelukhuni kakhulu lonayo. Ngitawufundza, ngilungise, ngivivinye, ngifake i-commit kube shengatsi kuphila kwami kuncike kuko. ASIHAMBE.',
           'Chaza umsebenti. Ngitawushesha kuwo onkhe emafayela, ngincobe tivivinyo letingaphumeleli, ngishiye i-commit LENEMANDLA. Hamba hamba hamba.',
-          'Iphutsa lelincane lekubhala noma kulungiswa kabusha lokukhulu - akusho lutfo. Ngitawukhipha ikhodi lehlantekile namuhla. Yisho umsebenti, sisebente.',
-        ],
+          'Iphutsa lelincane lekubhala noma kulungiswa kabusha lokukhulu - akusho lutfo. Ngitawukhipha ikhodi lehlantekile namuhla. Yisho umsebenti, sisebente.'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3129,15 +3217,15 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
           'openamer-chan ukhona! <3',
           'asibhale ikhodi ndzawonye!! :3',
           'ngilindze sifiso sakho~',
-          'ngilungele futsi ngijabule! (>.<)',
+          'ngilungele futsi ngijabule! (>.<)'
         ],
         bodies: [
           'namatisa bug nobe indlela yefayela bese ngiyilungisa ngelutfo loluphelile. tihlobo, diffs, PRs - konkhe ngenkhathalo lenkhulu! *sparkle*',
           'ngitshele kutsi wenta lutfo luni! ngiyatsandza refactors, lusito loluncane, kanye ne-repos letinkhulu letisabisa (>w<)',
           'faka iphutha, lihlolo, nobe ifolda yonkhe. ngitayihlela ngelutsandvo lolunyenti kanye nemlayeto we-commit lohlanzekile!',
           'umsebenti munye ngesikhatsi, wentwe kahle! ngingakwazi kugijima tihlobo, kulungisa mafayela, kwenta repo yakho ibukeke kahle phindze <3',
-          'sho sawubona nobe namatisa stack trace! akukho msebenti lomncane kakhulu, akukho repo lenyanyise kakhulu. sitayikhulula ndawonye!',
-        ],
+          'sho sawubona nobe namatisa stack trace! akukho msebenti lomncane kakhulu, akukho repo lenyanyise kakhulu. sitayikhulula ndawonye!'
+        ]
       },
       noir: {
         headlines: [
@@ -3145,15 +3233,15 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
           'Cursor uyakhanya. nami ngiyakhanya.',
           'OpenAmer. Umphatsi wekhodi.',
           'Busuku lobutulile, prompt levulekile',
-          'Akukho cala lomncane kakhulu',
+          'Akukho cala lomncane kakhulu'
         ],
         bodies: [
           'Ngitshele ukuthi yini ephukile. Ngizofunda emafayela, ngiphenye imikhondo, bese ngishiya umehluko etafuleni ekuseni.',
           'Unesiphazamisi. Nginesineke netheminali. Shano leli cala, ngizosebenza ngalo kuze likhulume.',
           'Faka umkhondo westaki, ifayela elisoliswayo, ne-alibi. Ngifunda phakathi kwemigqa bese ngibuya neqiniso.',
           'Siphazamisi ngasinye sishiya umkhondo. Nginike irepo nomkhondo - ngizowulandela, ngiwulungise, bese ngivala ifayela.',
-          'Iphutha lokubhala, i-segfault, nesakhiwo sonkhe lesibolile - nginike izikhiye. Ngizobuya netihlolo letihlanzekile.',
-        ],
+          'Iphutha lokubhala, i-segfault, nesakhiwo sonkhe lesibolile - nginike izikhiye. Ngizobuya netihlolo letihlanzekile.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3161,31 +3249,31 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
           'Ikhesa elicwayizayo, ingqondo evulekile',
           'Qala ngumbuto munye',
           'Cabanga ngekhodi, bese ukhuluma',
-          'Irepo lengakaphenywa ayifanele kusetshenziswa',
+          'Irepo lengakaphenywa ayifanele kusetshenziswa'
         ],
         bodies: [
           'Yini inkinga ephambi kwakho? Yichaze, bese sizohlola simo sayo, imbangela yayo, nesixazululo sayo.',
           'Sinye nesinye isiphazamisi siyimbuto ecashile. Yabelana ngeyakho; ngizofunda, ngicabange, bese ngibuya nempendulo - kanye nesichibiyelo.',
           'Ufunani kwakha, kumbe kuvisisa? Ngitawucabanga kusukela etimisweni letisisekelo, ngihlele, bese ngicinisekisa ngetivivinyo.',
           'Chaza umphumela lowufunako. Ngitawuwulandzela ngetincwadzi, tivivinyo kanye nemadokhumenti, ngikubikele lengikutfolile endleleni.',
-          'Yabelana ngendlela, indida noma simiso. Ngitawulandzelela umcondvo, ngiphakamise lushintjo, ngichaze sizatfu salokuhlela ngakunye.',
-        ],
+          'Yabelana ngendlela, indida noma simiso. Ngitawulandzelela umcondvo, ngiphakamise lushintjo, ngichaze sizatfu salokuhlela ngakunye.'
+        ]
       },
       pirate: {
         headlines: [
           'Yebo! Sengikulungele kuhamba kule repo',
           'OpenAmer usendzaweni yekushayela, arrr',
-          'Uyini umsebenti, cap\'n?',
+          "Uyini umsebenti, cap'n?",
           'Ematinkhomba etikhonkwane asehlile, ikhibhodi ilungile',
-          'Yo ho! Ngilindzele imiyalo',
+          'Yo ho! Ngilindzele imiyalo'
         ],
         bodies: [
           'Shano kutsi ufunani—iphutsa, sici, sivivinyo lesihluphako—ngitakusukumela, mngani. Ngiletse ema-diff ekuphanga.',
           'Ngikhombise emabalave (ikhodi), ngilungise umkhumbi, ngidubule emakhanoni (tivivinyo), ngiphakamise i-PR lehlobile.',
           'Namatsisela liphutsa noma lisu, nja yelwandle! Ngitawulandzela umugca weliphutsa, ngibuye nemcebo: tivivinyo letiphumelele.',
           'Ngitjele lapho X ikhomba khona. Ngiyafundza, ngihlele, ngente i-commit ngekutinikela kwelicembu lelifanele, arrr.',
-          'Ngiphe iphutha, indlela ye-repo, noma umbono lomangalisako. Ngizocwaninga emadokhumenti bese ngibuya nekhodi lesebentako.',
-        ],
+          'Ngiphe iphutha, indlela ye-repo, noma umbono lomangalisako. Ngizocwaninga emadokhumenti bese ngibuya nekhodi lesebentako.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3193,15 +3281,15 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
           'Lalela! OpenAmer ulungele.',
           'Yiziphi izindaba ezivela ku-repository yakho?',
           'Isiteji silungile, isikhombisi siyacwayiza.',
-          'Khuluma, ngizokwenta.',
+          'Khuluma, ngizokwenta.'
         ],
         bodies: [
           'Khuluma ngephutha lakho, ngefayela lakho, ngesivivinyo sakho lesidiniwe, bese ngisilungisa ngesandla semfundzi kanye ne-diff lethembekile.',
           'Shano ikhodi lekuhluphako. Ngizoyifunda, ngiyihlele kabusha, bese ngikhipha ipheshi lelihle nelihlanzekile.',
           'Veza i-stack trace yakho noma iphupho lakho. Ngizohamba emafayelini, ngigijimise izivivinyo, bese ngibika ngevesi lelicacile.',
           'Chaza inhloso yakho, mnumzane noma nkosikati. Amagatsha akho azonqunywa, emaphutha akho akhishwe embusweni.',
-          'Umugca wenhloso wanele. Ngiyafunda, ngiyahlela, ngiyabhala - bese ngiyitshiya umlandvo wakho ungenasici.',
-        ],
+          'Umugca wenhloso wanele. Ngiyafunda, ngiyahlela, ngiyabhala - bese ngiyitshiya umlandvo wakho ungenasici.'
+        ]
       },
       surfer: {
         headlines: [
@@ -3209,15 +3297,15 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
           'Emagagadze tibukeka tihlanzekile, kulungele kucodwa',
           'Ngigidza emandlalweni',
           'Ngijabule kakhulu kusita, bhuti',
-          'Lulwandle luyenyuka, cursor uyakhanya',
+          'Lulwandle luyenyuka, cursor uyakhanya'
         ],
         bodies: [
           'Faka ifayela, bug, no stack trace - ngitawuphatsa. Diffs letihlanzekile, tests letiluhlaza, no wipeouts.',
           'Namela indlela ye-repo yakho nobe bug lokukuhlupha. Sitawungena, sililungise, bese siphuma. Kulula.',
           'Ngitshele vibe: feature, refactor, hotfix. Ngitawugijisa tests, ngithumele patch, bese ngigcina konkhe kuhle, bhuti.',
           'Bug lenkhulu? Typo lenyenti? Rewrite yonkhe? Veza nje. Ngitawuphatsa code; wena uphumule ne-commits letinhle.',
-          'Yita task bese siyahamba. Ngifundza, ngihlela, ngitesta, bese ngishiya commit lephumula kakhulu.',
-        ],
+          'Yita task bese siyahamba. Ngifundza, ngihlela, ngitesta, bese ngishiya commit lephumula kakhulu.'
+        ]
       },
       teacher: {
         headlines: [
@@ -3225,15 +3313,15 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
           'Sitawufundza yini namuhla?',
           'Ngilungele kukuhamba kulo',
           'Ngiletse umbuto',
-          'Asicalise ngetintfo letisisekelo',
+          'Asicalise ngetintfo letisisekelo'
         ],
         bodies: [
           'Buta nganyalo ifayela, concept, nobe error. Ngitawuchaza kungani, hhayi nje kulungiswa, bese ngikhombisa sibonelo.',
           'Namela code yekubuyekezwa, bug yekulungiswa, nobe concept yekuchazwa. Ngitawukuhola nyisinyane.',
           'Yabelana ngenkinga. Ngitawuyihlukanisa etincwadzini, ngichaze yinye yinye, bese ngikushiya ukwazi kulungisa leyendlulayo wedwa.',
           'Sitawufundza code ndawonye, sifumane imbangela, bese sakha model yengcondvo longayisebentisa ngesikhatsi lesitako.',
-          'Yita topic nobe namela snippet. Lindela tichazelo, diagrams ngemagama, netimembo tekujatsisa.',
-        ],
+          'Yita topic nobe namela snippet. Lindela tichazelo, diagrams ngemagama, netimembo tekujatsisa.'
+        ]
       },
       technical: {
         headlines: [
@@ -3241,15 +3329,15 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
           'Umjikeleto we-ejenti ume.',
           'Kulungele kuthunyelwa',
           'Stdin ivuliwe',
-          'Tools setive',
+          'Tools setive'
         ],
         bodies: [
           'Nikela ngendlela ye-repo, test lehlulekile, nobe stack trace. Tools: fs, git, exec, search, patch, http.',
           'Thumela prompt kute uvuse tool calls. Isekela kuhlanganisa ama-file edits, test runs, git ops, kanye ne-web fetches.',
           'Faka task. Ngitawuhlela, ngibite tools, ngivume output. Logs zihamba inline; diffs buyela emuva ngaphambi kwe-apply.',
           'Yemukela lulwimi lwemvelo nobe imiyalo lehlelwe. Flow: fundza -> hlela -> patch -> testa -> report.',
-          'filesystem, terminal, git, browser, search. Chaza lushintsho; ngibuyisela diffs ne-test output.',
-        ],
+          'filesystem, terminal, git, browser, search. Chaza lushintsho; ngibuyisela diffs ne-test output.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3257,16 +3345,16 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
           'openamer-san uyalalela',
           '*emisindo lemincane ye-keyboard*',
           'asilungise tintfo ndawonye!',
-          'ngilindzele umyalo wakho!',
+          'ngilindzele umyalo wakho!'
         ],
         bodies: [
           'namela ifayela lebinabo bug nobe goal~ ngitawufundza, ngipatch-e, ngiteste, konkhe ngetinyatselo letincane e-diff owo',
           'ngitshele task, noma ngube incane kangakanani~ ngithembisa commits letihlanzekile ne-refactors letiphilile, nyuu~',
           'faka error message yakho lapha! ngitawufumana lowenze lokhu, ngililungise, bese ngishiya test suite lejabulile owo',
           'nikela ngendlela ye-repo nobe buggo bese ngiyinakekela uwu. gwr e-code lembi, ngimusa kuwe~',
-          'ngingagijisa tests, ngihlele ama-file, ngivule PRs leticela-lukubuka. sho nje ligama, mngani uwu',
-        ],
-      },
+          'ngingagijisa tests, ngihlele ama-file, ngivule PRs leticela-lukubuka. sho nje ligama, mngani uwu'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3274,15 +3362,15 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
         'Kukhatsi yini engcondvweni yakho?',
         'OpenAmer kufanele kubuke yini?',
         'Sicalisa kuphi?',
-        'Yini lefuna kunakekelwa?',
+        'Yini lefuna kunakekelwa?'
       ],
       bodies: [
         'Thumela bug, branch, plan, nobe idea letingacabo. Ngitawubuka repo bese ngiyishintsha sibe yinyatselo lelandzelako.',
         'Leta code, umbuto, nobe lapho ugcine khona. Ngitawubuka indzawo ngaphambi kwekwenta lushintsho.',
         'Thumela task, indlela lehlulekile, nobe plan letingacabo. Ngitawukusita kuyishintsha sibe sisebentisa.',
         'Leta inkinga, goal, nobe ifayela. Ngitawubuka kuqala bese ngigcina nyatselo lelandzelako lisebentisa.',
-        'Thumela context lonayo. Ngitawukusita kuyihlela sibe yiplan nobe kulungiswa.',
-      ],
+        'Thumela context lonayo. Ngitawukusita kuyihlela sibe yiplan nobe kulungiswa.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3290,15 +3378,15 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
         'Yini le ${label} OpenAmer kufanele ayibone?',
         '${label} imodi ilungile.',
         'Yini le ${label} OpenAmer kufanele ayibambe?',
-        'Sicalisa kuphi?',
+        'Sicalisa kuphi?'
       ],
       bodies: [
         'Thumela task, ifayela, nobe idea letingacabo. Ngitawusebentisa liviso lakho lelihlelwe ngibambe umsebenti kule repo.',
         'Leta context nobe lapho ugcine khona. Ngitawu-adapt-a ku-personality yakho lehlelwe.',
         'Thumela inkinga, ifayela, nobe idea. Ngitawulandzela personality loyihlelele.',
         'Faka task lapha. Ngitawugcina umsebenti usebentisa repo.',
-        'Nikela ngacontext bese ngiphendvula nge-mode ya ${label}.',
-      ],
-    },
-  },
+        'Nikela ngacontext bese ngiphendvula nge-mode ya ${label}.'
+      ]
+    }
+  }
 })

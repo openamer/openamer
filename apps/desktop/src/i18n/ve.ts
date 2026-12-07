@@ -24,7 +24,7 @@ export const ve = defineLocale({
       noSpeechDetected: 'A hu na u amba ho wanalaho',
       playbackFailed: 'U tamba ipfi ho kundelwa',
       recordingFailed: 'U rekhoda ipfi ho kundelwa',
-      transcriptionFailed: 'U shandula ipfi uri ḽi vhe maṅwalwa zwo kundelwa',
+      transcriptionFailed: 'U shandula ipfi uri ḽi vhe maṅwalwa zwo kundelwa'
     },
     native: {
       approvalTitle: 'Kuvhumela kwa swakudinga',
@@ -37,7 +37,7 @@ export const ve = defineLocale({
       turnErrorTitle: 'Moḓomi o fukile',
       backgroundDoneTitle: 'Tiro ya lokwaho e fikile',
       backgroundFailedTitle: 'Tiro ya lokwaho e fukile',
-      creditsTitle: 'Tikhodo',
+      creditsTitle: 'Tikhodo'
     },
     region: 'Nḓivhadzo',
     hide: 'Dzumba',
@@ -49,22 +49,24 @@ export const ve = defineLocale({
     copyDetail: 'Kopani zwidodombedzwa',
     copyDetailFailed: 'Zwo kundikana u kopa zwidodombedzwa zwa ndivhadzo',
     backendOutOfDateTitle: 'Tshipiḓa tsha murahu tsho fhelelwa nga tshifhinga',
-    backendOutOfDateMessage: 'Tshipiḓa tsha murahu tsha OpenAmer yaṋu ndi tsha kale u fhira iyi mbekanyamushumo ya khomphyutha nahone tshi nga si shume zwavhuḓi. Tshi khwinifhadzeni uri zwi tshimbidzane.',
+    backendOutOfDateMessage:
+      'Tshipiḓa tsha murahu tsha OpenAmer yaṋu ndi tsha kale u fhira iyi mbekanyamushumo ya khomphyutha nahone tshi nga si shume zwavhuḓi. Tshi khwinifhadzeni uri zwi tshimbidzane.',
     installMethodUnsupportedTitle: 'Nḓila ya u dzhenisa a i tikedzwi',
     updateOpenAmer: 'Khwinifhadzani OpenAmer',
     updateReadyTitle: 'Khwinifhadzo yo lugela u dzheniswa',
     updateReadyMessage: count => `${count} tshanduko ntswa${count === 1 ? '' : 's'} dzi hone.`,
-    seeWhatsNew: "Vhonani zwi re zwiswa",
+    seeWhatsNew: 'Vhonani zwi re zwiswa',
     errors: {
       elevenLabsNeedsKey: 'ElevenLabs STT i ṱoḓa ELEVENLABS_API_KEY.',
       elevenLabsRejectedKey: 'ElevenLabs yo hana khii ya API (401).',
       gatewayAuthFailed: 'U khwaṱhisedza vhuṋe kha gethwei zwo kundelwa — ṱolani API_SERVER_KEY yaṋu.',
-      methodNotAllowed: 'Sisṱeme ya murahu ya desikithopo yo hana khumbelo iyo (405 Maitele ha tendelwi). Lingedzani u thoma hafhu OpenAmer ya Desikithopo.',
+      methodNotAllowed:
+        'Sisṱeme ya murahu ya desikithopo yo hana khumbelo iyo (405 Maitele ha tendelwi). Lingedzani u thoma hafhu OpenAmer ya Desikithopo.',
       microphonePermission: 'Thendelo ya u shumisa maikhirofounu yo hanelwa.',
       openaiRejectedApiKey: 'OpenAI yo hana khii ya API.',
       openaiRejectedApiKeyWithStatus: status => `OpenAI yo hana khii ya API (${status} invalid_api_key).`,
-      openaiTtsNeedsKey: 'TTS ya OpenAI i ṱoḓa VOICE_TOOLS_OPENAI_KEY kana OPENAI_API_KEY.',
-    },
+      openaiTtsNeedsKey: 'TTS ya OpenAI i ṱoḓa VOICE_TOOLS_OPENAI_KEY kana OPENAI_API_KEY.'
+    }
   },
   billingBlock: {
     titleOpenamer: 'U tshite tikwodo tia OpenAmer',
@@ -72,7 +74,7 @@ export const ve = defineLocale({
     openBilling: 'Vula bilingi',
     addCredits: 'Ndisa tikwodo',
     dismiss: 'Kwayisa',
-    titleProvider: provider => `Khiredithi dzo fhela — ${provider}`,
+    titleProvider: provider => `Khiredithi dzo fhela — ${provider}`
   },
   titlebar: {
     hideSidebar: 'Bana sidebar',
@@ -92,7 +94,7 @@ export const ve = defineLocale({
     layoutEditorTitle: 'Mureditori wa leyaoutu — ⌘-click hu vhuyedza leyaoutu',
     minimize: 'Fhungudza',
     maximize: 'Gudulukanya',
-    closeWindow: 'Vala',
+    closeWindow: 'Vala'
   },
   keybinds: {
     title: 'Tinhwalo tia keyboard',
@@ -107,7 +109,7 @@ export const ve = defineLocale({
       profiles: 'Profayili',
       session: 'Seshoni',
       navigation: 'Ndidelezi',
-      view: 'Ndilawo',
+      view: 'Ndilawo'
     },
     actions: {
       'keybinds.openPanel': 'Vula izitshenziswa sekibondela',
@@ -186,10 +188,10 @@ export const ve = defineLocale({
       'composer.queue': 'Vhea mulaedza kha muduba',
       'composer.sendQueued': 'Rumela mulaedza u tevhelaho kha muduba',
       'composer.mention': 'Sumbedza faela, foluda na URLs',
-      'composer.slash': 'Phalete ya ndaela dza mutalo wo sendamaho',
+      'composer.slash': 'Phalete ya ndaela dza mutalo wo sendamaho'
     },
     subtitle: open => `Kilikani nḓila ya u ṱavhanya uri ni i vhofhe hafhu · ${open} i vula phanele iyi hafhu.`,
-    conflictWith: label => `Yo dovha ya vhofhiwa kha “${label}”`,
+    conflictWith: label => `Yo dovha ya vhofhiwa kha “${label}”`
   },
   settings: {
     plugins: {
@@ -197,10 +199,11 @@ export const ve = defineLocale({
       kinds: {
         bundled: 'ehangiswa',
         disk: 'kwama-disk',
-        runtime: 'nako yo tshila',
+        runtime: 'nako yo tshila'
       },
       title: 'Dziplugini dza desktop',
-      blurb: 'Zwowedzaho zwa UI zwo loadiwaho kha app iyi — zwo bundelwa na build, kana zwo tshimbiswa kha folder ya desktop-plugins (u katela na zwine OpenAmer ya ṅwala). U litsha u tshumisa hu unloada plugin nga u ṱavhanya nahone hu dzula hu tshee hone ngei murahu ha u restart.',
+      blurb:
+        'Zwowedzaho zwa UI zwo loadiwaho kha app iyi — zwo bundelwa na build, kana zwo tshimbiswa kha folder ya desktop-plugins (u katela na zwine OpenAmer ya ṅwala). U litsha u tshumisa hu unloada plugin nga u ṱavhanya nahone hu dzula hu tshee hone ngei murahu ha u restart.',
       openFolder: 'Vula folder ya dziplugini',
       rescan: 'Skena hafhu',
       reveal: 'Sumedza kha file manager',
@@ -208,39 +211,40 @@ export const ve = defineLocale({
       disable: 'Litsha',
       failed: 'ho kundwa',
       count: n => `${n} dzo dzheniswa`,
-      manage: 'Londa plagi ya ejenti',
+      manage: 'Londa plagi ya ejenti'
     },
     notifications: {
       title: 'Tizazisi',
-      intro: 'Tizazisi tdesktop-native, ezitsephezweni nemilayezo yenkambanbo. Zi funengwa mudivhengu la computer—computer yin\'we iyana iina seteishini yayo.',
+      intro:
+        "Tizazisi tdesktop-native, ezitsephezweni nemilayezo yenkambanbo. Zi funengwa mudivhengu la computer—computer yin'we iyana iina seteishini yayo.",
       enableAll: 'Vula tizazisi',
       enableAllDesc: 'Switsha nkulu. Yiwela ku tika hiyo wena ku funa tizazisi hinkwato tshiitivha.',
       focusedHint: 'Tizazisi tspamala tshi funa kusebenzisa ha OpenAmer etimela emnyama.',
       kinds: {
         approval: {
           label: 'Ku funiwa kwetendwa',
-          description: 'Command yin\'we ilinde ukwamalula kana kufuniwa kwayo.',
+          description: "Command yin'we ilinde ukwamalula kana kufuniwa kwayo."
         },
         input: {
           label: 'Tshimo to funwa',
-          description: 'OpenAmer o bonile nquestion kana o funa password kana secret.',
+          description: 'OpenAmer o bonile nquestion kana o funa password kana secret.'
         },
         turnDone: {
           label: 'Karabo yo tekanwa',
-          description: 'Tiro yopela ha OpenAmer etimela emnyama.',
+          description: 'Tiro yopela ha OpenAmer etimela emnyama.'
         },
         turnError: {
           label: 'Tiro yo hana',
-          description: 'Tiro opela ka errora.',
+          description: 'Tiro opela ka errora.'
         },
         backgroundDone: {
           label: 'Tiro yo emnyama yopela',
-          description: 'Command yo terminal eyo tshila ka nt背景 yopela.',
+          description: 'Command yo terminal eyo tshila ka nt背景 yopela.'
         },
         credits: {
           label: 'Tizazisi tsa khiredi',
-          description: 'Khiredi yotangwa kana yabuyiswa.',
-        },
+          description: 'Khiredi yotangwa kana yabuyiswa.'
+        }
       },
       test: 'Yisa tizazisi ya ndatshe',
       testTitle: 'OpenAmer',
@@ -249,7 +253,7 @@ export const ve = defineLocale({
       testUnsupported: 'Sistimu yino hai tsungi native notifications.',
       completionSoundTitle: 'Lwi la kupela',
       completionSoundDesc: 'Lodzwa ha tiro ya watsi ipela. Tsala preset u ndzi itale haha.',
-      completionSoundPreview: 'Ita',
+      completionSoundPreview: 'Ita'
     },
     sections: {
       model: 'Mododeli',
@@ -259,7 +263,7 @@ export const ve = defineLocale({
       safety: 'Mpilo',
       memory: 'Ngekhodo & Kwalalula',
       voice: 'Lwi',
-      advanced: 'Tshi tshibilaka',
+      advanced: 'Tshi tshibilaka'
     },
     searchPlaceholder: {
       about: 'Ka OpenAmer Desktop',
@@ -267,17 +271,19 @@ export const ve = defineLocale({
       gateway: 'Kopano ka Gateway...',
       keys: 'Ṱoḓa khii dza API...',
       mcp: 'Ṱoḓa seva dza MCP...',
-      sessions: 'Ṱoḓa zwifhinga zwa mushumo zwo vhulungwaho...',
+      sessions: 'Ṱoḓa zwifhinga zwa mushumo zwo vhulungwaho...'
     },
     gateway: {
       modeTitle: 'Nzila yotambula',
       localTitle: 'Mula ya gwale',
-      localDesc: 'Songula backend ya OpenAmer ya ndi private kha localhost. Enha iyi ndi khonwa na u shuma nga ho nga internet.',
+      localDesc:
+        'Songula backend ya OpenAmer ya ndi private kha localhost. Enha iyi ndi khonwa na u shuma nga ho nga internet.',
       inheritTitle: 'Shumisa mula ya khonwa',
       inheritDesc: 'Remove phokhothi ya profaili enu u shumise yotambula ya khonwa.',
       remoteTitle: 'Mula ya tshitemela',
       remoteDesc: 'Kana desktop shell enu kha backend ya OpenAmer ya tshitemela.',
-      remoteAuthHint: 'Mula dzi shelefwa dzi shumisa OAuth kana username na password; dzi shelefwa hi vhosted dzi nga shumisa token ya session.',
+      remoteAuthHint:
+        'Mula dzi shelefwa dzi shumisa OAuth kana username na password; dzi shelefwa hi vhosted dzi nga shumisa token ya session.',
       cloudDesc: 'Tshelela ka eonce kha OpenAmer Cloud u kha vho vushumisani vha akhaunti yenu — ho nga URL yo paste.',
       cloudSignIn: 'Tshelela kha OpenAmer Cloud',
       cloudSignedIn: 'U tshelelile kha OpenAmer Cloud',
@@ -291,7 +297,7 @@ export const ve = defineLocale({
       cloudNoAgents: {
         before: 'A ho na vho vushumisani vha ku found kha akhaunti enu. Yonga iya kha',
         linkText: 'poso ya OpenAmer',
-        after: ', u shulela kutani.',
+        after: ', u shulela kutani.'
       },
       cloudRefresh: 'Tshilaela',
       cloudConnect: 'Kana',
@@ -305,7 +311,8 @@ export const ve = defineLocale({
       cloudConnectedPill: 'Ho kana',
       cloudAgentProvisioning: 'E funengwa…',
       remoteUrlTitle: 'URL ya tshitemela',
-      remoteUrlDesc: 'URL ya khonwa ya backend ya dashboard ya tshitemela. Prefix dza path dzi tebulu, kha tshembiso /openamer.',
+      remoteUrlDesc:
+        'URL ya khonwa ya backend ya dashboard ya tshitemela. Prefix dza path dzi tebulu, kha tshembiso /openamer.',
       probing: 'E tshila te ndlela mula eno ya tshilela…',
       probeError: 'A nga swelelwa ku fikisa mula enu. Tsila URL — ndlela ya tshilela i do teba mutanga i respond.',
       signedIn: 'U tshelelile',
@@ -316,14 +323,16 @@ export const ve = defineLocale({
       authSignedInOauth: 'Gatedya iyi itshwatsa OAuth. U kangantile; sesheni yi funduka hi funduwa.',
       authNeedsPassword: 'Gatedya iyi itshwatsa username na password. Kangana u tshine app ya desktop.',
       tokenTitle: 'Token ya sesheni',
-      tokenDesc: 'Token ya sesheni ya dashboard ehi tirhisiwa ka REST na WebSocket. Tsala blank u tshambe u tshimbwile token yo tshi savewa.',
+      tokenDesc:
+        'Token ya sesheni ya dashboard ehi tirhisiwa ka REST na WebSocket. Tsala blank u tshambe u tshimbwile token yo tshi savewa.',
       savedToken: 'Yo tshi savewa',
       pasteSessionToken: 'Namela token ya sesheni',
       testRemote: 'Kangana remote',
       saveForRestart: 'Save u tshambe u tula',
       saveAndReconnect: 'Save u kandela',
       diagnostics: 'Tiko',
-      diagnosticsDesc: 'Tombelana desktop.log kumulayisi wa mafayila — yo nga nthusa ha gatedya hi nga pfumelela ku start.',
+      diagnosticsDesc:
+        'Tombelana desktop.log kumulayisi wa mafayila — yo nga nthusa ha gatedya hi nga pfumelela ku start.',
       openLogs: 'Tumbulana mafayila',
       incompleteTitle: 'Gatedya ya remote ha yi',
       incompleteSignIn: 'Namela URL ya remote u kangane pele u tshimbela ka remote.',
@@ -345,7 +354,8 @@ export const ve = defineLocale({
       applyFailed: 'A hi nga tshimbise setting ya gatedya',
       saveFailed: 'A hi nga save setting ya gatedya',
       sshTitle: 'Kangana nga SSH',
-      sshDesc: 'OpenAmer i launchwa e host ka SSH na i tunnelwa kwa app iyi — u nga na start na u nga na udavise. E funwa ku tshimbela nga SSH key ehi tirhisiwa ku fana.',
+      sshDesc:
+        'OpenAmer i launchwa e host ka SSH na i tunnelwa kwa app iyi — u nga na start na u nga na udavise. E funwa ku tshimbela nga SSH key ehi tirhisiwa ku fana.',
       sshTrustHint: 'Host key ya nga la e tsonga i trustwa na i pinwa; tshinetjho vha tshimbela ha nga pfumelela.',
       sshHostDesc: 'user@host, kana Host alias eha ~/.ssh/config.',
       sshHostPick: 'Keta host…',
@@ -367,10 +377,14 @@ export const ve = defineLocale({
       sshButtonsHint: 'Vhulunga zwi shuma kha u thoma luningine. Tanganya i tanganya hafhu zwino.',
       sshIncompleteHost: 'Dzhenisa muhali wa SSH ni sa athu tanganya.',
       sshErrUnreachable: 'A zwo ngo kona u swika kha muhali iyo nga SSH. Ṱola muhali, port, na netiweke yanu.',
-      sshErrAuth: 'U ḓivhulula ha SSH ho kundelwa. Dzhenisa kii yanu kha ssh-agent (ssh-add) kana ni vheele IdentityFile kha ~/.ssh/config — OpenAmer i shumisa ssh nga u sa dzhenelela.',
-      sshErrHostKey: 'Kii ya muhali yo SHANDUKA u bva tshifhinga tsha u fhedza u tanganya. Sedzulusa uri zwi tou teea, nga murahu shumisa ssh-keygen -R <host> ni tanganye hafhu.',
-      sshErrNotInstalled: 'OpenAmer a yo ngo dzheniswa kha muhali wa kule. I dzhenise afho (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) kana ni vheele phathi ya OpenAmer.',
-      sshErrPlatform: 'Platiformu ya kule a i tshegetshelwi. Modu ya OpenAmer Desktop SSH i tshegetshela mihali ya kule ya Linux, macOS, na Windows.',
+      sshErrAuth:
+        'U ḓivhulula ha SSH ho kundelwa. Dzhenisa kii yanu kha ssh-agent (ssh-add) kana ni vheele IdentityFile kha ~/.ssh/config — OpenAmer i shumisa ssh nga u sa dzhenelela.',
+      sshErrHostKey:
+        'Kii ya muhali yo SHANDUKA u bva tshifhinga tsha u fhedza u tanganya. Sedzulusa uri zwi tou teea, nga murahu shumisa ssh-keygen -R <host> ni tanganye hafhu.',
+      sshErrNotInstalled:
+        'OpenAmer a yo ngo dzheniswa kha muhali wa kule. I dzhenise afho (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) kana ni vheele phathi ya OpenAmer.',
+      sshErrPlatform:
+        'Platiformu ya kule a i tshegetshelwi. Modu ya OpenAmer Desktop SSH i tshegetshela mihali ya kule ya Linux, macOS, na Windows.',
       sshErrTimeout: 'U tanganya ha SSH ho fhela tshifhinga. Muhali u nga vha u sa swikeleli kana wo edela.',
       sshErrUpdateRequired: 'Vhuyedza OpenAmer kha muhali wa kule ni sa athu tanganya na Desktop SSH.',
       sshErrUnknown: 'U tanganya ha SSH ho kundelwa.',
@@ -379,27 +393,32 @@ export const ve = defineLocale({
       unavailableDesc: 'Cầu nối IPC trên máy tính để bàn không hiển thị cài đặt cổng.',
       title: 'Kết nối cổng',
       envOverride: 'điều chỉnh môi trường',
-      intro: 'OpenAmer Desktop mặc định khởi động cổng địa phương riêng. Sử dụng cổng từ xa khi bạn muốn ứng dụng này điều khiển một backend OpenAmer đã chạy trên máy khác hoặc qua một proxy tin cậy. Chọn một hồ sơ dưới đây để cấp cho nó máy chủ từ xa riêng.',
+      intro:
+        'OpenAmer Desktop mặc định khởi động cổng địa phương riêng. Sử dụng cổng từ xa khi bạn muốn ứng dụng này điều khiển một backend OpenAmer đã chạy trên máy khác hoặc qua một proxy tin cậy. Chọn một hồ sơ dưới đây để cấp cho nó máy chủ từ xa riêng.',
       appliesTo: 'Áp dụng cho',
       allProfiles: 'Tất cả hồ sơ',
       defaultConnection: 'Kết nối mặc định cho mọi hồ sơ không có điều chỉnh riêng.',
-      profileConnection: profile => `Kết nối chỉ được sử dụng khi “${profile}” là hồ sơ đang hoạt động. Chọn Sử dụng cổng mặc định để loại bỏ điều chỉnh của nó.`,
+      profileConnection: profile =>
+        `Kết nối chỉ được sử dụng khi “${profile}” là hồ sơ đang hoạt động. Chọn Sử dụng cổng mặc định để loại bỏ điều chỉnh của nó.`,
       envOverrideTitle: 'Biến môi trường đang điều khiển phiên làm việc trên máy tính này.',
-      envOverrideDesc: 'Bỏ đặt OPENAMER_DESKTOP_REMOTE_URL và OPENAMER_DESKTOP_REMOTE_TOKEN để sử dụng cài đặt đã lưu bên dưới.',
+      envOverrideDesc:
+        'Bỏ đặt OPENAMER_DESKTOP_REMOTE_URL và OPENAMER_DESKTOP_REMOTE_TOKEN để sử dụng cài đặt đã lưu bên dưới.',
       cloudTitle: 'Gole ḽa OpenAmer',
       cloudSignInTitle: 'Gole ḽa OpenAmer',
       cloudOrgRole: role => `Vai trò: ${role}`,
       cloudConnectedTo: name => `Đã kết nối với ${name}.`,
       cloudStatusLabel: status => `Tshiimo: ${status}`,
       signInWith: provider => `Đăng nhập bằng ${provider}`,
-      authNeedsOauth: provider => `Cổng này sử dụng OAuth. Đăng nhập bằng ${provider} để cấp quyền cho ứng dụng trên máy tính này.`,
+      authNeedsOauth: provider =>
+        `Cổng này sử dụng OAuth. Đăng nhập bằng ${provider} để cấp quyền cho ứng dụng trên máy tính này.`,
       existingToken: value => `Token hiện có ${value}`,
       connectedTo: (baseUrl, version) => `Đã kết nối với ${baseUrl}${version ? ` · OpenAmer ${version}` : ''}`,
       sshPortTitle: 'Photho',
-      sshReachable: (host, platform) => `Có thể truy cập: ${host} (${platform}) — OpenAmer được tìm thấy`,
+      sshReachable: (host, platform) => `Có thể truy cập: ${host} (${platform}) — OpenAmer được tìm thấy`
     },
     toolsets: {
-      noProviderOptions: 'Lunuseti leri ha lina mveledisi dzakho—u nga ri funula naswona u ta tirisa leswi u sivi na kona.',
+      noProviderOptions:
+        'Lunuseti leri ha lina mveledisi dzakho—u nga ri funula naswona u ta tirisa leswi u sivi na kona.',
       noProviders: 'A ku na mveledisi namuntlha.',
       ready: 'Ko lokota',
       needsSignIn: 'E funwa ku ngisa',
@@ -440,8 +459,9 @@ export const ve = defineLocale({
         inUse: 'Kusa shumiswa',
         selectedTitle: 'Backend yo endlelelwe',
         needsSetupHint: 'U nga kheta backend leyi namuntlha—swikimi swi ta tala ngafana gohla go hola.',
-        selectedMessage: backend => `Ndaela dza theminaḽa zwino dzi shuma nga ${backend}. Zwi shuma kha dzisesheni ntswa.`,
-        failedSelect: backend => `Zwo kundelwa u nanga ${backend}`,
+        selectedMessage: backend =>
+          `Ndaela dza theminaḽa zwino dzi shuma nga ${backend}. Zwi shuma kha dzisesheni ntswa.`,
+        failedSelect: backend => `Zwo kundelwa u nanga ${backend}`
       },
       loadingConfig: 'Hu khou laiswa nzudzanyo',
       savedTitle: 'Zwidodombedzwa zwa u dzhena zwo vhulungwa',
@@ -458,8 +478,10 @@ export const ve = defineLocale({
       selectedMessage: provider => `${provider} i khou shuma zwino.`,
       failedSelect: provider => `Zwo kundelwa u nanga ${provider}`,
       failedLoad: 'Nzudzanyo ya tshishumiswa yo kundelwa u dzheniswa',
-      openamerAuthNeededMessage: provider => `${provider} yo vhulungwa, fhedzi a i nga shumi u swika ni tshi dzhena kha Khoro ya OpenAmer.`,
-      postSetupHint: step => `Sisiteme iyi ya murahu i ṱoḓa u dzheniswa luthihi (${step}). I shuma kha uyu mutshini — zwi nga dzhia minetse i si gathi.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} yo vhulungwa, fhedzi a i nga shumi u swika ni tshi dzhena kha Khoro ya OpenAmer.`,
+      postSetupHint: step =>
+        `Sisiteme iyi ya murahu i ṱoḓa u dzheniswa luthihi (${step}). I shuma kha uyu mutshini — zwi nga dzhia minetse i si gathi.`,
       postSetupCompleteMessage: step => `${step} yo dzheniswa.`,
       postSetupErrorMessage: step => `Ṱolani rekhodo ya ${step}.`,
       postSetupFailed: step => `U dzudzanya ${step} zwo kundelwa`,
@@ -469,7 +491,7 @@ export const ve = defineLocale({
       failedSelectCapability: provider => `U vhea ${provider} zwo kundelwa`,
       modelCount: count => `${count} modele${count === 1 ? '' : 's'}`,
       modelSelectedMessage: model => `${model} i shuma kha dzisesheni ntswa.`,
-      failedSelectModel: model => `U nanga ${model} zwo kundelwa`,
+      failedSelectModel: model => `U nanga ${model} zwo kundelwa`
     },
     closeSettings: 'Vala zwiitea',
     exportConfig: 'Khumisela config',
@@ -493,12 +515,12 @@ export const ve = defineLocale({
       billing: 'Mbalelwa',
       notifications: 'Ndivhadzo',
       plugins: 'Dziplugini',
-      mcp: 'MCP',
+      mcp: 'MCP'
     },
     keys: {
       loading: 'U paka kii dza API na vhuṱanzi...',
       failedLoad: 'Kii dza API dzo kundelwa u pakiwa',
-      empty: 'A hu na tsho vheiwaho kha khethekanyo iyi.',
+      empty: 'A hu na tsho vheiwaho kha khethekanyo iyi.'
     },
     mcp: {
       loading: 'U paka maseva a MCP...',
@@ -550,7 +572,8 @@ export const ve = defineLocale({
       catalogInstallFailed: name => `Zwo kundelwa u dzhenisa ${name}`,
       catalogEnvPrompt: name => `${name} i ṱoḓa zwidodombedzwa zwa u dzhena`,
       catalogEnvRequired: 'Ḓadzani zwidodombedzwa zwi ṱoḓeaho ni sa athu dzhenisa.',
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} yo vulwa`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} yo vulwa`,
       statusConnecting: 'Hu khou ṱumanywa…',
       statusNeedsAuth: 'Hu ṱoḓea u khwaṱhisedza vhuṋe',
       statusError: 'Vhukhakhi',
@@ -563,37 +586,41 @@ export const ve = defineLocale({
       unsavedConnect: 'A zwo ngo vhulungwa — vhulungani mcp.json uri ni ṱumane.',
       enableTool: tool => `Tendelani ${tool}`,
       disableTool: tool => `Thivhelani ${tool}`,
-      noOutput: 'A hu na mvelelo zwino.',
+      noOutput: 'A hu na mvelelo zwino.'
     },
     modeOptions: {
       light: {
         label: 'Tshedza',
-        description: 'Zwipiḓa zwa desikithopo zwi penyaho',
+        description: 'Zwipiḓa zwa desikithopo zwi penyaho'
       },
       dark: {
         label: 'Swiswi',
-        description: 'Fhethu ha u shumela hu sa penyisesi',
+        description: 'Fhethu ha u shumela hu sa penyisesi'
       },
       system: {
         label: 'Sisiṱeme',
-        description: 'Tevhelani mbonalo ya OS',
-      },
+        description: 'Tevhelani mbonalo ya OS'
+      }
     },
     appearance: {
       title: 'Mbonalo',
-      intro: 'Hedzi ndi khetho dza mbonalo dza app ya khomphiyutha fhedzi. Moudi i langa u penya; thero i langa mivhala ya u khavhisa na tshitaela tsha fhethu ha nyambedzano.',
+      intro:
+        'Hedzi ndi khetho dza mbonalo dza app ya khomphiyutha fhedzi. Moudi i langa u penya; thero i langa mivhala ya u khavhisa na tshitaela tsha fhethu ha nyambedzano.',
       colorMode: 'Moudi wa Mivhala',
       colorModeDesc: 'Nangani moudi wo khwaṱhaho kana ni tendele OpenAmer i tshi tevhela nzudzanyo ya sisiṱeme yaṋu.',
       toolViewTitle: 'U Sumbedza u Vhidzwa ha Zwishumiswa',
-      toolViewDesc: 'Tshibveledzwa tshi dzumba datha yo livhaho ya zwishumiswa; Vhuthekiniki vhu sumbedza zwoṱhe zwo dzheniswaho na zwo bviswaho.',
+      toolViewDesc:
+        'Tshibveledzwa tshi dzumba datha yo livhaho ya zwishumiswa; Vhuthekiniki vhu sumbedza zwoṱhe zwo dzheniswaho na zwo bviswaho.',
       uiScaleTitle: 'Tshikalo tsha UI',
-      uiScaleDesc: (percent: number) => `I shandula vhuhulwane ha maṅwalwa na zwilangi kha app yoṱhe. Cmd/Ctrl na +, - na 0 na zwone zwi a shuma. Zwa zwino: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `I shandula vhuhulwane ha maṅwalwa na zwilangi kha app yoṱhe. Cmd/Ctrl na +, - na 0 na zwone zwi a shuma. Zwa zwino: ${percent}%.`,
       translucencyTitle: 'U vhonetshela ha fasiṱere',
       translucencyDesc: 'Vhonani desikithopo yaṋu nga kha fasiṱere ḽoṱhe. Kha macOS na Windows fhedzi.',
       backdropTitle: 'Siangane ya nyambedzano',
       backdropDesc: 'Tshifanyiso tsha tshivhumbeo tshi sa vhonalesiho murahu ha nyambedzano.',
       embedsTitle: 'Zwo dzheniswaho ngomu',
-      embedsDesc: 'Mbonelo dza u thoma dzo pfumaho dzi hwaliwa u bva kha saithi dza vhaṅwe (YouTube, X, …). Vhudzisani i sumbedza tshifaredzi u swika ni tshi tendela iṅwe na iṅwe; Tshifhinga tshoṱhe i dzi hwala nga yoṱhe; Zwo dzimiwa i sia ḽinki dzo ḓoweleaho.',
+      embedsDesc:
+        'Mbonelo dza u thoma dzo pfumaho dzi hwaliwa u bva kha saithi dza vhaṅwe (YouTube, X, …). Vhudzisani i sumbedza tshifaredzi u swika ni tshi tendela iṅwe na iṅwe; Tshifhinga tshoṱhe i dzi hwala nga yoṱhe; Zwo dzimiwa i sia ḽinki dzo ḓoweleaho.',
       embedsAsk: 'Vhudzisani',
       embedsAlways: 'Tshifhinga tshoṱhe',
       embedsOff: 'Zwo dzimiwa',
@@ -601,12 +628,15 @@ export const ve = defineLocale({
       product: 'Tshibveledzwa',
       productDesc: 'Mishumo ya zwishumiswa i leluwaho u pfesesa, i re na manweledzo mapfufhi.',
       technical: 'Zwa thekiniki',
-      technicalDesc: 'Katela pharamitha na mvelelo dza zwishumiswa zwi songo shandukiswaho na zwidodombedzwa zwa mutheo.',
+      technicalDesc:
+        'Katela pharamitha na mvelelo dza zwishumiswa zwi songo shandukiswaho na zwidodombedzwa zwa mutheo.',
       themeTitle: 'Tshitaela',
       themeDesc: 'Phalete dza mivhala dza desikithopo fhedzi. Maitele o nangiwaho a shumiswa nṱha hadzo.',
-      themeProfileNote: profile => `Yo vhulungelwa phurofaili ya ${profile} — phurofaili iṅwe na iṅwe i na tshitaela tshayo.`,
+      themeProfileNote: profile =>
+        `Yo vhulungelwa phurofaili ya ${profile} — phurofaili iṅwe na iṅwe i na tshitaela tshayo.`,
       installTitle: 'Dzhenisani u bva kha VS Code',
-      installDesc: 'Nambatedzani ID ya nyengedzedzo ya Marketplace (sa dracula-theme.theme-dracula) u shandukisa tshitaela tshayo tsha mivhala uri tshi vhe phalete ya desikithopo.',
+      installDesc:
+        'Nambatedzani ID ya nyengedzedzo ya Marketplace (sa dracula-theme.theme-dracula) u shandukisa tshitaela tshayo tsha mivhala uri tshi vhe phalete ya desikithopo.',
       installPlaceholder: 'muandadzi.nyengedzedzo',
       installButton: 'Dzhenisani',
       installing: 'I khou dzheniswa…',
@@ -616,8 +646,10 @@ export const ve = defineLocale({
       importedBadge: 'Zwo dzheniswa',
       pet: {
         title: 'Tshifuwo',
-        intro: 'Nangani tshifuwo tsha petdex tshine tsha tshimbila, tsha papamala nṱha ha app na u fhindula kha zwine OpenAmer ya khou ita — tshi gidima musi zwishumiswa zwi tshi khou shuma, tshi pembela musi zwo bvelela, tshi ṱungufhala musi hu na vhukhakhi.',
-        restartHint: 'Zwifuwo zwi ṱoḓa uri app i thomiwe hafhu — app i khou shumaho yo thoma musi tshumelo iyi i sa athu engedzwa. Valani ni dovhe ni vule OpenAmer, ni kone u vhuya hafha.',
+        intro:
+          'Nangani tshifuwo tsha petdex tshine tsha tshimbila, tsha papamala nṱha ha app na u fhindula kha zwine OpenAmer ya khou ita — tshi gidima musi zwishumiswa zwi tshi khou shuma, tshi pembela musi zwo bvelela, tshi ṱungufhala musi hu na vhukhakhi.',
+        restartHint:
+          'Zwifuwo zwi ṱoḓa uri app i thomiwe hafhu — app i khou shumaho yo thoma musi tshumelo iyi i sa athu engedzwa. Valani ni dovhe ni vule OpenAmer, ni kone u vhuya hafha.',
         on: 'Zwo vulwa',
         off: 'Zwo valwa',
         scaleTitle: 'Muelo',
@@ -627,7 +659,8 @@ export const ve = defineLocale({
         chooseTitle: 'Nangani tshifuwo',
         chooseDesc: 'U nanga tshithihi zwi a tshi dzhenisa (arali zwi tshi ṱoḓea) zwa ita uri tshi shume.',
         searchPlaceholder: 'Ṱoḓani zwifuwo…',
-        unreachable: "A zwo ngo konadzea u swikelela galari ya zwifuwo. Ṱolani vhukwamani haṋu ni vule siaṱari iḽi hafhu.",
+        unreachable:
+          'A zwo ngo konadzea u swikelela galari ya zwifuwo. Ṱolani vhukwamani haṋu ni vule siaṱari iḽi hafhu.',
         noMatch: query => `A hu na zwifuwo zwine zwa elana na "${query}".`,
         installedTag: 'zwo dzheniswaho',
         generatedTag: 'Zwo sikwaho',
@@ -636,7 +669,7 @@ export const ve = defineLocale({
         uninstall: name => `Bvisani ${name}`,
         delete: name => `Thuthani ${name}`,
         deleteTitle: name => `Thuthani ${name}?`,
-        deleteBody: "Hezwi zwi thutha tshifuwo lwa tshoṱhe — a tshi nga dzheniswi hafhu.",
+        deleteBody: 'Hezwi zwi thutha tshifuwo lwa tshoṱhe — a tshi nga dzheniswi hafhu.',
         deleteConfirm: 'Thuthani',
         rename: name => `Shandulani dzina ${name}`,
         renameTitle: 'Shandulani dzina ḽa tshipuka',
@@ -649,8 +682,8 @@ export const ve = defineLocale({
         exportFailed: slug => `A zwo ngo konadzea u rumela nnḓa ${slug}`,
         noneAvailable: 'A hu na zwifuwo zwa u vusa zwino.',
         turnOnFailed: 'Ho kundelwa u vusa tshifuwo.',
-        turnOffFailed: 'Ho kundelwa u dzima tshifuwo.',
-      },
+        turnOffFailed: 'Ho kundelwa u dzima tshifuwo.'
+      }
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
@@ -661,25 +694,27 @@ export const ve = defineLocale({
       updates: 'Khwinifhadzo',
       checkNow: 'Ṱolani zwino',
       checking: 'Hu khou ṱolwa…',
-      seeWhatsNew: "Vhonani zwi re zwiswa",
+      seeWhatsNew: 'Vhonani zwi re zwiswa',
       updateNow: 'Khwinifhadzani zwino',
       releaseNotes: 'Notsi dza u bviswa',
-      onLatest: "Ni kha nzudzanyo ya zwinozwino.",
+      onLatest: 'Ni kha nzudzanyo ya zwinozwino.',
       installing: 'Khwiniso i khou dzheniswa zwino.',
-      cantUpdate: "Iyi nzudzanyo a i koni u ḓikhwinisa i ngomu ha mbekanyamushumo.",
-      cantReach: "A ro ngo kona u swikelela seva ya khwiniso.",
+      cantUpdate: 'Iyi nzudzanyo a i koni u ḓikhwinisa i ngomu ha mbekanyamushumo.',
+      cantReach: 'A ro ngo kona u swikelela seva ya khwiniso.',
       tapCheck: 'Kandani "Ṱolani zwino" u ṱola khwiniso.',
-      updateReady: count => `Khwiniso ntswa yo lugela u dzheniswa (${count} tshanduko${count === 1 ? '' : 's'} dzo katelwa).`,
+      updateReady: count =>
+        `Khwiniso ntswa yo lugela u dzheniswa (${count} tshanduko${count === 1 ? '' : 's'} dzo katelwa).`,
       lastChecked: age => `Yo ṱolwa lwa u fhedzisela ${age}`,
       justNowSuffix: ' · zwino zwino',
       automaticUpdates: 'Khwinifhadzo dza nga dzoṱhe',
-      automaticUpdatesDesc: 'OpenAmer i ṱola khwinifhadzo nga yoṱhe i tshi khou shuma murahu, ya ni ḓivhadza musi khwinifhadzo yo no luga.',
+      automaticUpdatesDesc:
+        'OpenAmer i ṱola khwinifhadzo nga yoṱhe i tshi khou shuma murahu, ya ni ḓivhadza musi khwinifhadzo yo no luga.',
       branchCommit: (branch, commit) => `Davhi ${branch} · U vhulunga ${commit}`,
       never: 'na luthihi',
       justNow: 'vừa rồi',
       minAgo: count => `minetse ya ${count} yo fhiraho`,
       hoursAgo: count => `awara dza ${count} dzo fhiraho`,
-      daysAgo: count => `maḓuvha a ${count} o fhiraho`,
+      daysAgo: count => `maḓuvha a ${count} o fhiraho`
     },
     config: {
       none: 'Không có',
@@ -695,7 +730,7 @@ export const ve = defineLocale({
       imported: 'Cấu hình đã được nhập',
       invalidJson: 'JSON cấu hình không hợp lệ',
       keepAwakeTitle: 'Giữ máy tính tỉnh',
-      keepAwakeDesc: 'Ngăn máy tính ngủ để các chạy dài hoặc qua đêm tiếp tục. Màn hình vẫn có thể tắt sáng.',
+      keepAwakeDesc: 'Ngăn máy tính ngủ để các chạy dài hoặc qua đêm tiếp tục. Màn hình vẫn có thể tắt sáng.'
     },
     credentials: {
       pasteKey: 'Dán khóa',
@@ -705,7 +740,7 @@ export const ve = defineLocale({
       couldNotSave: 'Không thể lưu thông tin đăng nhập.',
       remove: 'Xóa',
       getKey: 'Lấy một khóa',
-      saving: 'Đang lưu',
+      saving: 'Đang lưu'
     },
     envActions: {
       actionsFor: label => `Hành động cho ${label}`,
@@ -716,11 +751,12 @@ export const ve = defineLocale({
       revealValue: 'Hiển thị giá trị',
       replace: 'Thay thế',
       set: 'Vheani',
-      clear: 'Xóa',
+      clear: 'Xóa'
     },
     model: {
       loading: 'Hu khou longelwa nzudzanyo ya modele...',
-      appliesDesc: 'Zwi shuma kha sesheni ntswa. Shumisani tshinangi tsha modele kha tshishumiswa tsha u ṅwala u shandula modele kha nyambedzano i re kushumoni.',
+      appliesDesc:
+        'Zwi shuma kha sesheni ntswa. Shumisani tshinangi tsha modele kha tshishumiswa tsha u ṅwala u shandula modele kha nyambedzano i re kushumoni.',
       provider: 'Muṋetshedzi',
       model: 'Modele',
       applying: 'Hu khou shumiswa...',
@@ -730,53 +766,57 @@ export const ve = defineLocale({
       defaultsFailed: 'Zwo kundikana u vhulunga nzudzanyo dza u thoma dza modele',
       auxiliaryTitle: 'Modele dza thuso',
       resetAllToMain: 'Vhuyedzedzani zwoṱhe kha ya ndeme',
-      auxiliaryDesc: 'Mishumo ya thuso i shumisa modele ya ndeme nga nzudzanyo dza u thoma. Nangani modele yo khetheaho ya mushumo muṅwe na muṅwe u shandula hezwi.',
+      auxiliaryDesc:
+        'Mishumo ya thuso i shumisa modele ya ndeme nga nzudzanyo dza u thoma. Nangani modele yo khetheaho ya mushumo muṅwe na muṅwe u shandula hezwi.',
       setToMain: 'Vheani kha ya ndeme',
       change: 'Shandulani',
       autoUseMain: 'nga yoṱhe · shumisani modele ya ndeme',
       providerDefault: '(nzudzanyo ya u thoma ya muṋetshedzi)',
       fallbackAdd: 'Engedzani ya u dzhiela vhudzulo',
-      fallbackEmpty: 'A hu na modele dza u dzhiela vhudzulo — hu shumiswa modele ya u thoma nga nnḓa ha musi yo kundelwa.',
-      notInCatalog: "a i ho kha mutevhe wa mimodele wa uyu muṋetshedzi — khumbelo dzi nga shumisa modele ya u ima tshikhalani.",
+      fallbackEmpty:
+        'A hu na modele dza u dzhiela vhudzulo — hu shumiswa modele ya u thoma nga nnḓa ha musi yo kundelwa.',
+      notInCatalog:
+        'a i ho kha mutevhe wa mimodele wa uyu muṋetshedzi — khumbelo dzi nga shumisa modele ya u ima tshikhalani.',
       tasks: {
         vision: {
           label: 'U vhona',
-          hint: 'U sengulusa tshifanyiso',
+          hint: 'U sengulusa tshifanyiso'
         },
         web_extract: {
           label: 'U bvisa mafhungo kha webe',
-          hint: 'U pfufhifhadza siaṱari',
+          hint: 'U pfufhifhadza siaṱari'
         },
         compression: {
           label: 'U tsikeledza',
-          hint: 'U pfufhifhadza mafhungo a nyimele',
+          hint: 'U pfufhifhadza mafhungo a nyimele'
         },
         skills_hub: {
           label: 'Tshisima tsha vhukoni',
-          hint: 'U ṱoḓa vhukoni',
+          hint: 'U ṱoḓa vhukoni'
         },
         approval: {
           label: 'U tendela',
-          hint: 'U tendela nga u ḓiita nga vhuṱali',
+          hint: 'U tendela nga u ḓiita nga vhuṱali'
         },
         mcp: {
           label: 'MCP',
-          hint: 'U livhisa zwishumiswa zwa MCP',
+          hint: 'U livhisa zwishumiswa zwa MCP'
         },
         title_generation: {
           label: 'U bveledza ṱhoho',
-          hint: 'Ṱhoho dza madzulo',
+          hint: 'Ṱhoho dza madzulo'
         },
         curator: {
           label: 'Mudzudzanyi',
-          hint: 'U sedzulusa kushumisele kwa vhukoni',
-        },
-      },
+          hint: 'U sedzulusa kushumisele kwa vhukoni'
+        }
+      }
     },
     providers: {
       connectAccount: 'Ṱumanyani akhaunthu',
       haveApiKey: 'Ni na khii ya API nṱhani hazwo?',
-      intro: 'Dzhenani nga vhuṅwalisi — a hu na khii ya API ine na tea u i kopa. OpenAmer i ni dzhenisa nga tshisevhi, henefha kha apḽikheishini.',
+      intro:
+        'Dzhenani nga vhuṅwalisi — a hu na khii ya API ine na tea u i kopa. OpenAmer i ni dzhenisa nga tshisevhi, henefha kha apḽikheishini.',
       connected: 'Yo ṱumanywa',
       collapse: 'Ṱukufhadzani',
       connectAnother: 'Ṱumanyani muṅwe muṋetshedzi',
@@ -786,7 +826,8 @@ export const ve = defineLocale({
       removeConfirm: provider => `Bvisa ${provider}?`,
       removeExternalGeneric: provider => `${provider} i langulwa nga CLI yayo — i bviseni henefho.`,
       removeKeyManaged: provider => `${provider} yo dzudzanywa nga khii ya API. I bviseni kha Khii dza API.`,
-      removeTerminalConfirm: (provider, command) => `Ṱumulula ${provider}? Izwi zwi shumisa "${command}" kha theminali u bvisa zwidodombedzwa zwa u dzhena.`,
+      removeTerminalConfirm: (provider, command) =>
+        `Ṱumulula ${provider}? Izwi zwi shumisa "${command}" kha theminali u bvisa zwidodombedzwa zwa u dzhena.`,
       removeTerminalRunning: provider => `Hu khou shumiswa ndaela ya u ṱumulula ${provider} kha theminali…`,
       removedTitle: 'Akhaunthu yo bviswa',
       removedMessage: provider => `${provider} yo bviswa.`,
@@ -796,14 +837,16 @@ export const ve = defineLocale({
       noKeysMatch: 'A hu na vhaṋetshedzi vhane vha fana na zwe na ṱoḓa.',
       localEndpoint: {
         title: 'Magumo a vhukwamani a henefha / o dzudzanywaho',
-        description: 'Livhisani OpenAmer kha magumo maṅwe na maṅwe a vhukwamani ane a shumisana na OpenAI (Zyphra, vLLM, llama.cpp, Ollama, na zwiṅwe).',
+        description:
+          'Livhisani OpenAmer kha magumo maṅwe na maṅwe a vhukwamani ane a shumisana na OpenAI (Zyphra, vLLM, llama.cpp, Ollama, na zwiṅwe).'
       },
-      loading: 'Hu khou dzheniswa vhaṋetshedzi...',
+      loading: 'Hu khou dzheniswa vhaṋetshedzi...'
     },
     sessions: {
       loading: 'Hu khou dzheniswa nyambedzano dzo vhulungwaho…',
       archivedTitle: 'Nyambedzano dzo vhulungwaho',
-      archivedIntro: 'Nyambedzano dzo vhulungwaho dzi a dzumbiwa kha bara ya thungo, fhedzi dzi vhulunga milaedza yadzo yoṱhe. Puṱedzani Ctrl/⌘ ni tshi khilikha nyambedzano kha bara ya thungo uri ni i vhulunge.',
+      archivedIntro:
+        'Nyambedzano dzo vhulungwaho dzi a dzumbiwa kha bara ya thungo, fhedzi dzi vhulunga milaedza yadzo yoṱhe. Puṱedzani Ctrl/⌘ ni tshi khilikha nyambedzano kha bara ya thungo uri ni i vhulunge.',
       emptyArchivedTitle: 'A hu na zwo vhulungwaho',
       emptyArchivedDesc: 'Vhulungani nyambedzano uri ni i dzumbe hafha.',
       unarchive: 'Bvisani kha zwo vhulungwaho',
@@ -812,13 +855,16 @@ export const ve = defineLocale({
       restored: 'Zwo vhuyedzedzwa',
       deleteConfirm: title => `Thutha "${title}" lwa tshoṱhe? Hezwi zwi nga si humiselwe murahu.`,
       autoArchiveTitle: 'Vhulunga nyambedzano dzi sa shumiswi nga othomathiki',
-      autoArchiveDesc: "Vhulunga nga othomathiki nyambedzano dze na fhedza tshifhinga ni sa dzi shumisi. Nyambedzano dzo ṱumiwaho a dzi vhulungwi, nahone a hu thuthiwi tshithu — nyambedzano dzo vhulungwaho dzi sokou pfuluselwa fhano.",
+      autoArchiveDesc:
+        'Vhulunga nga othomathiki nyambedzano dze na fhedza tshifhinga ni sa dzi shumisi. Nyambedzano dzo ṱumiwaho a dzi vhulungwi, nahone a hu thuthiwi tshithu — nyambedzano dzo vhulungwaho dzi sokou pfuluselwa fhano.',
       autoArchiveDaysLabel: 'Vhulunga nga murahu ha',
       autoArchiveDaysUnit: 'maḓuvha a u sa shumiswa',
       autoArchiveFailed: 'U khwinisa u vhulunga nga othomathiki zwo kundelwa',
       defaultDirTitle: 'Foḽuda ya thandela ya u thoma',
-      defaultDirDesc: 'Zwifhinga zwiswa zwa mushumo zwi thoma kha iyi foḽuda nga nnḓa ha musi ni tshi khetha iṅwe. Ni songo i vhea arali ni tshi ṱoḓa u shumisa foḽuda yaṋu ya hayani.',
-      defaultDirUpdated: 'Foḽuda ya thandela ya u thoma yo khwiniswa — thomani nyambedzano ntswa (Ctrl/⌘+N) uri tshanduko i thome u shuma',
+      defaultDirDesc:
+        'Zwifhinga zwiswa zwa mushumo zwi thoma kha iyi foḽuda nga nnḓa ha musi ni tshi khetha iṅwe. Ni songo i vhea arali ni tshi ṱoḓa u shumisa foḽuda yaṋu ya hayani.',
+      defaultDirUpdated:
+        'Foḽuda ya thandela ya u thoma yo khwiniswa — thomani nyambedzano ntswa (Ctrl/⌘+N) uri tshanduko i thome u shuma',
       defaultsTo: label => `I shumisa ${label} arali ni sa khethi tshiṅwe.`,
       change: 'Shandula',
       choose: 'Nangani',
@@ -828,8 +874,8 @@ export const ve = defineLocale({
       unarchiveFailed: 'U bvisa kha zwo vhulungwaho zwo kundelwa',
       deleteFailed: 'U thutha zwo kundelwa',
       updateDirFailed: 'A zwo konadzea u khwinifhadza foludara yo dzudzanywaho',
-      clearDirFailed: 'A zwo konadzea u thutha foludara yo dzudzanywaho',
-    },
+      clearDirFailed: 'A zwo konadzea u thutha foludara yo dzudzanywaho'
+    }
   },
   sidebar: {
     groupAriaUngrouped: 'Songulusa vhiki hiwa',
@@ -852,9 +898,9 @@ export const ve = defineLocale({
       addFolderTitle: 'Fambela dokotera',
       namePlaceholder: 'sa wu bona Skunkworks',
       foldersLabel: 'Dokotera',
-      ideaLabel: 'Lupfun\'wa',
+      ideaLabel: "Lupfun'wa",
       ideaPlaceholder: 'Muro uyi u vhulaka mulatu wa yona? (a ku savesha kwa `IDEA.md`)',
-      ideaGenerate: 'Tavha lupfun\'wa',
+      ideaGenerate: "Tavha lupfun'wa",
       ideaGenerating: 'Yo tavha…',
       ideaShuffle: 'Hundulukisa tshemulete',
       noFolders: 'A ku na dokotera e fambiwaho.',
@@ -873,8 +919,10 @@ export const ve = defineLocale({
       copyPath: 'Kopanya tsela',
       removeFromSidebar: 'Tika e sidebarini',
       createFailed: 'A ho kgone ku tenda muro',
-      staleBackend: 'Yelesela backend ya OpenAmer u bveledza phurojeke — backend yavho i khulwane kha app ya desikithopu ino (Maele → Vhupfumedzi → Backend).',
-      deleteConfirm: 'Zwi do sula phurojeke yo vhulungwaho kha OpenAmer. Fayela, repo dza git, na worktrees dzo sala dzo si vhikiwi.',
+      staleBackend:
+        'Yelesela backend ya OpenAmer u bveledza phurojeke — backend yavho i khulwane kha app ya desikithopu ino (Maele → Vhupfumedzi → Backend).',
+      deleteConfirm:
+        'Zwi do sula phurojeke yo vhulungwaho kha OpenAmer. Fayela, repo dza git, na worktrees dzo sala dzo si vhikiwi.',
       startWork: 'Worktree ṋwe',
       newWorktreeTitle: 'Worktree ṋwe',
       newWorktreeDesc: 'Ndi dzina muravha wa worktree ino.',
@@ -895,19 +943,21 @@ export const ve = defineLocale({
       noBranches: 'A hu na miravha yo fhatuwaho',
       removeWorktree: 'Sula worktree',
       removeWorktreeFailed: 'A si kone u sula worktree (tshindulo dzo sa komitiwaho?)',
-      removeWorktreeConfirm: 'Sula kha git (fhera derekithori ya worktree; muravha u sala), kana fhungudza lane kha sidebar u sa fhedzi worktree kha disk.',
-      removeWorktreeDirty: 'Worktree ino na tshindulo dzo sa komitiwaho. Sula nga tshigwada (sula tshindulo dzoṱhe), kana fhungudza lane u sa fhedzi kha disk.',
+      removeWorktreeConfirm:
+        'Sula kha git (fhera derekithori ya worktree; muravha u sala), kana fhungudza lane kha sidebar u sa fhedzi worktree kha disk.',
+      removeWorktreeDirty:
+        'Worktree ino na tshindulo dzo sa komitiwaho. Sula nga tshigwada (sula tshindulo dzoṱhe), kana fhungudza lane u sa fhedzi kha disk.',
       forceRemove: 'Sula nga tshigwada',
       enter: label => `Vhulisa ${label}`,
       reorder: label => `Dovha tshitandululo tsha ${label}`,
       toggle: label => `Dovha ${label} seshini`,
-      back: 'Phurojeke dzoṱhe',
+      back: 'Phurojeke dzoṱhe'
     },
     nav: {
       'new-session': 'Seshini ṋwe',
       skills: 'Mafhungo',
       messaging: 'U romela mitheto',
-      artifacts: 'Zwibveledzwa',
+      artifacts: 'Zwibveledzwa'
     },
     searchAria: 'Lola seshini',
     searchPlaceholder: 'Lola seshini…',
@@ -954,15 +1004,15 @@ export const ve = defineLocale({
       ageNow: 'zwino',
       ageDay: 'Duvha',
       ageHour: 'a',
-      ageMin: 'Nwedzi',
+      ageMin: 'Nwedzi'
     },
     dateDivider: {
       today: 'Mathomoni a namusi',
       yesterday: 'Mulovha',
       thisWeek: 'Mathomoni a vhege ino',
       lastWeek: 'Vhege yo fhelaho',
-      thisMonth: 'Mathomoni a ṅwedzi uno',
-    },
+      thisMonth: 'Mathomoni a ṅwedzi uno'
+    }
   },
   desktop: {
     yoloToggleFailed: 'Ha go swika YOLO',
@@ -974,7 +1024,8 @@ export const ve = defineLocale({
     editFailed: 'Ho loko fa ho phetoho',
     resumeFailed: 'Ho loko fa ho tsoha',
     resumeStrandedTitle: 'Ha go swika load seshini ena',
-    resumeStrandedBody: 'Khconnectishoni ya seshini ena e lokofile mme maqepho a khahlelwe a lahleheloa. Etsahisise fa gateway e sebetsa, e bile o le pheta.',
+    resumeStrandedBody:
+      'Khconnectishoni ya seshini ena e lokofile mme maqepho a khahlelwe a lahleheloa. Etsahisise fa gateway e sebetsa, e bile o le pheta.',
     resumeRetry: 'Pheta',
     nothingToBranch: 'Ha ho na seo ho branching',
     branchNeedsChat: 'Qala kana tsoha mmbiyo wa hau pele u branching.',
@@ -1015,7 +1066,7 @@ export const ve = defineLocale({
       timedOut: 'Tshifhinga tsho fhela ro lindela gateway. `openamer gateway` i khou shuma?',
       success: platform => `U vhiwaho kha ${platform}. U kona u bveledza ha-ha.`,
       systemNote: platform => `↻ Vhudziswaho kha ${platform} — vhuya hone nḓi nḓila.`,
-      failed: error => `U vhudziswa ha vhufhio: ${error}`,
+      failed: error => `U vhudziswa ha vhufhio: ${error}`
     },
     audioReadFailed: 'A si kone u vhala mivumo yo ralisiwaho',
     sessionUnavailable: 'Seshini a i na',
@@ -1028,10 +1079,11 @@ export const ve = defineLocale({
     warningLine: message => `Tshifhinga: ${message}`,
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} kha tshifhinga tsha u ṱhoma`,
     yoloTitle: 'YOLO',
-    profileStatus: current => `Mphatsheni: ${current}. Vhala /profile <name> kana u ṱhoma "Tshifhinga tsha u ṱhoma" picker u ṱhoma tshifhinga tsha u ṱhoma tsha u ṱhoma.`,
+    profileStatus: current =>
+      `Mphatsheni: ${current}. Vhala /profile <name> kana u ṱhoma "Tshifhinga tsha u ṱhoma" picker u ṱhoma tshifhinga tsha u ṱhoma tsha u ṱhoma.`,
     noProfileNamed: (target, available) => `U sa na Mphatsheni u ṱhoma "${target}". Vhumbela: ${available}`,
     newChatsProfile: name => `Mabvumbelo amasha a do shumisa phurofayili ${name}.`,
-    branchTitle: n => `Dirafuti: Tshitwa #${n}`,
+    branchTitle: n => `Dirafuti: Tshitwa #${n}`
   },
   language: {
     label: 'Luambo',
@@ -1040,7 +1092,7 @@ export const ve = defineLocale({
     saveError: 'U khwiniswa ha luambo ho kundwa',
     switchTo: 'Shandukisa luambo',
     searchPlaceholder: 'Sosa luambo…',
-    noResults: 'A hu na luambo lwo wanalaho',
+    noResults: 'A hu na luambo lwo wanalaho'
   },
   commandCenter: {
     searchPlaceholder: 'Ṱoḓa sesheni, mavone, na nyito',
@@ -1066,7 +1118,7 @@ export const ve = defineLocale({
       generatedTag: 'Yo bveledzwa',
       adoptFailed: 'A ro ngo kona u dzhia tshifuwo itsho.',
       toggleFailed: 'A ro ngo kona u shandula tshifuwo.',
-      noneAvailable: 'A hu na zwifuwo zwi re hone — nanga tshinwe kha zwi re fhasi u vhea.',
+      noneAvailable: 'A hu na zwifuwo zwi re hone — nanga tshinwe kha zwi re fhasi u vhea.'
     },
     generatePet: {
       title: 'Bveledza tshifuwo',
@@ -1090,12 +1142,14 @@ export const ve = defineLocale({
       slowProviderHint: 'Hezwi zwi nga vha zwi tshi dzhia minite dzo vha hone',
       remix: 'Vhumba hafhu',
       remixConfirmTitle: 'U remix-a vhuvelele vhuu?',
-      remixConfirmBody: 'Hezwi zwi bveledza zwidrafta zwa tshifha zwi tshi shumisa hezwi sa thomo. Zwi nga dzhia minite dzo vha hone.',
+      remixConfirmBody:
+        'Hezwi zwi bveledza zwidrafta zwa tshifha zwi tshi shumisa hezwi sa thomo. Zwi nga dzhia minite dzo vha hone.',
       genericError: 'Generation yo shuda — edza hafhu kana u khetha suggestion.',
-      referenceImageTooLarge: 'Tshifanyiso tsha reference tshi vha tshi tshi vha tshi khulu vhukuma. Shumisa tshine tsha vha tshi tshi khou vha khutshane u fhira 16 MB.',
+      referenceImageTooLarge:
+        'Tshifanyiso tsha reference tshi vha tshi tshi vha tshi khulu vhukuma. Shumisa tshine tsha vha tshi tshi khou vha khutshane u fhira 16 MB.',
       referenceImageInvalid: 'A lugu u vhala tshifanyiso tsha reference. Edza PNG, JPG, WebP, kana GIF.',
       adopt: 'Tshumisa',
-      startOver: 'Thoma hafhu',
+      startOver: 'Thoma hafhu'
     },
     close: 'Vala command center',
     paletteTitle: 'Palethe ya maano',
@@ -1111,7 +1165,7 @@ export const ve = defineLocale({
       install: 'Dzhenisa',
       installing: 'Lu khou install-a...',
       installed: 'Zwo install-wa',
-      installs: count => `${count} dzindzheniso`,
+      installs: count => `${count} dzindzheniso`
     },
     settingsFields: 'Mafhele a matsetelo',
     mcpServers: 'Seva dza MCP',
@@ -1120,49 +1174,49 @@ export const ve = defineLocale({
       maintenance: 'U lugisa',
       sessions: 'Zwifhinga',
       system: 'Sisteme',
-      usage: 'U shumisa',
+      usage: 'U shumisa'
     },
     sectionDescriptions: {
       maintenance: 'Diagnostics, backups, curator, na data ya memory',
       sessions: 'Serecha nahone u manadzhia session',
       system: 'Status, logs, na zwiitekanwa zwa system',
-      usage: 'Token, cost, na vhutsila ha activity u fhira tshifhinga',
+      usage: 'Token, cost, na vhutsila ha activity u fhira tshifhinga'
     },
     nav: {
       newChat: {
         title: 'Sesheni ntsha',
-        detail: 'Thomani sesheni ntsha',
+        detail: 'Thomani sesheni ntsha'
       },
       settings: {
         title: 'Zwidzudzanyo',
-        detail: 'Dzudzanyani desikithopo ya OpenAmer',
+        detail: 'Dzudzanyani desikithopo ya OpenAmer'
       },
       skills: {
         title: 'Zwikoni',
-        detail: 'Zwikili, zwishumiswa, na dziservere dza MCP',
+        detail: 'Zwikili, zwishumiswa, na dziservere dza MCP'
       },
       messaging: {
         title: 'Meseji',
-        detail: 'Vhea Telegram, Slack, Discord na zwinwe',
+        detail: 'Vhea Telegram, Slack, Discord na zwinwe'
       },
       artifacts: {
         title: 'Zwibveledzwa',
-        detail: 'Toliula zwibveledzwa',
-      },
+        detail: 'Toliula zwibveledzwa'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'Phanele ya dziseshini',
-        detail: 'Senga, vhea phini, na u langa dziseshini',
+        detail: 'Senga, vhea phini, na u langa dziseshini'
       },
       system: {
         title: 'Phanele ya sisiteme',
-        detail: 'Maimo a gateway, milog, u thoma hafhu/u khwinifhadza',
+        detail: 'Maimo a gateway, milog, u thoma hafhu/u khwinifhadza'
       },
       usage: {
         title: 'Phanele ya tshumiso',
-        detail: 'Token, mutengo, na nyito ya zwikili',
-      },
+        detail: 'Token, mutengo, na nyito ya zwikili'
+      }
     },
     providerNavigate: 'Tshimbila',
     providerSessions: 'Dziseshini',
@@ -1250,8 +1304,8 @@ export const ve = defineLocale({
       actionStarted: name => `${name} yo thoma — u tevhela log...`,
       actionFailed: name => `${name} yo kundelwa u thoma`,
       running: 'Hu khou shuma...',
-      viewLog: 'Log ya u shuma',
-    },
+      viewLog: 'Log ya u shuma'
+    }
   },
   profiles: {
     env: 'mupfure',
@@ -1329,7 +1383,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     failedLoadSoul: 'U bvisa SOUL.md ha vhulelwe',
     failedSaveSoul: 'U vhulunga SOUL.md ha vhulelwe',
     failedCreate: 'U vhumba phurofayil ha vhulelwe',
-    failedRename: 'U vhudza maina a phurofayil ha vhulelwe',
+    failedRename: 'U vhudza maina a phurofayil ha vhulelwe'
   },
   statusStack: {
     coding: {
@@ -1366,7 +1420,8 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       openPr: 'Vula PR',
       ghMissing: 'Dzhenisa GitHub CLI (gh) na u rina uri u vule ma-PR',
       agentShip: 'Humbela OpenAmer u vula PR',
-      agentShipPrompt: 'Sedzulusa tshanduko dza zwino, dzi khomekhedze na mulaedza wo pfalaho wa conventional-commit, sunduzela davhu, na u vula khumbelo ya u dzhia.',
+      agentShipPrompt:
+        'Sedzulusa tshanduko dza zwino, dzi khomekhedze na mulaedza wo pfalaho wa conventional-commit, sunduzela davhu, na u vula khumbelo ya u dzhia.',
       newBranch: 'Davhu ḽiswa',
       worktrees: 'Miri ya mushumo',
       changed: count => `${count} zwo shanduka`,
@@ -1374,7 +1429,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       behind: count => `${count} murahu`,
       branchOffFrom: base => `Branch ntswa u bva kha ${base}`,
       switchTo: branch => `Shintela kha ${branch}`,
-      switchFailed: branch => `A no kona u shintela kha ${branch}`,
+      switchFailed: branch => `A no kona u shintela kha ${branch}`
     },
     agents: 'Vhareli',
     background: count => `${count} Murahu`,
@@ -1383,7 +1438,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     running: 'Khuu vha khou shuma',
     stop: 'Ima',
     dismiss: 'Bvisa',
-    exit: code => `bvisa ${code}`,
+    exit: code => `bvisa ${code}`
   },
   updates: {
     stages: {
@@ -1398,7 +1453,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       done: 'Update yo phetha',
       manual: 'Update-a u bva kha terminal yau',
       guiSkew: 'Update-a app ya desktop',
-      error: 'Update yo vhaidziwa',
+      error: 'Update yo vhaidziwa'
     },
     errorBody: 'Sa khou humbela — a si na nthu yo lahilelwaho. Vha nga tendela u itela ha-no tshifhinga tshivhili.',
     notNow: 'A zwino',
@@ -1408,11 +1463,14 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       restarting: 'Backend ya u thoma ha murahu u vhola vhupdethi…',
       notAvailable: 'Vhupdethi a i na ha backend ino.',
       failed: 'Vhupdethi ha backend ya vhifhaile.',
-      noReturn: 'Backend a i bvelela online ha murahu. Vhupdethi vhathu vha vha si vhe vha fhedzile — linga host ya backend.',
+      noReturn:
+        'Backend a i bvelela online ha murahu. Vhupdethi vhathu vha vha si vhe vha fhedzile — linga host ya backend.'
     },
     appErrors: {
-      updateLocked: 'Vhupdethi yo bviselwaho: fhestere ya OpenAmer inwe kana thimunali yo shumisaho openamer i bveledza instolo ino. Vhulela yo itela ha murahu.',
-      updateFailed: 'Vhupdethi a i fhedzi. Sa khou humbela — a si na nthu yo lahilelwaho. Vha nga tendela u itela ha-no tshifhinga tshivhili.',
+      updateLocked:
+        'Vhupdethi yo bviselwaho: fhestere ya OpenAmer inwe kana thimunali yo shumisaho openamer i bveledza instolo ino. Vhulela yo itela ha murahu.',
+      updateFailed:
+        'Vhupdethi a i fhedzi. Sa khou humbela — a si na nthu yo lahilelwaho. Vha nga tendela u itela ha-no tshifhinga tshivhili.'
     },
     checking: 'Khuu vha khou vhala update…',
     checkFailedTitle: 'A no kona u vhala update',
@@ -1427,22 +1485,27 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     availableBody: 'Vhezheni ntswa ya OpenAmer yo lugela u vhewa.',
     availableTitleBackend: 'Atshanduko ya backend i hone',
     availableBodyBackend: 'Vhezheni ntswa ya backend ya OpenAmer yo ṱumanywaho yo lugela u vhewa.',
-    availableBodyNoChangelog: 'Hu na vhezheni ntswa. Mafhungo a u bveledza ha vhezheni a nga si wanale kha nḓila iyi ya u vhewa.',
+    availableBodyNoChangelog:
+      'Hu na vhezheni ntswa. Mafhungo a u bveledza ha vhezheni a nga si wanale kha nḓila iyi ya u vhewa.',
     updateNow: 'Atshanduko zwino',
     maybeLater: 'Khamusi nga murahu',
     moreChanges: count => `+ ${count} tshanduko${count === 1 ? '' : 's'} yo katelwa.`,
     manualTitle: 'Atshanduko u bva kha terminal yau',
-    manualBody: 'Wo vhea OpenAmer u bva kha laina ya ndaela, ngauralo na atshanduko dzi itwa henefho. Nambatedza izwi kha terminal yau:',
+    manualBody:
+      'Wo vhea OpenAmer u bva kha laina ya ndaela, ngauralo na atshanduko dzi itwa henefho. Nambatedza izwi kha terminal yau:',
     manualPickedUp: 'OpenAmer vha dzhia vhesheni ntswa nga ntha ya u vula hafhu.',
     guiSkewTitle: 'Vhathutshise app ya desktop',
-    guiSkewBody: 'Backend yo thutshiswa, fhedzi phaketi ya app ya desktop iyi a yo shanduka. Thutshisa kana vhuyedze u vhala OpenAmer app ya desktop (AppImage / .deb / .rpm yau) uri i vhambane.',
+    guiSkewBody:
+      'Backend yo thutshiswa, fhedzi phaketi ya app ya desktop iyi a yo shanduka. Thutshisa kana vhuyedze u vhala OpenAmer app ya desktop (AppImage / .deb / .rpm yau) uri i vhambane.',
     copy: 'Kopi',
     copied: 'Yo kopiwa',
     done: 'Kwo fhela',
-    applyingBody: 'Updater ya OpenAmer i shuma kha windo yayo vhukuma nahone i vhula OpenAmer zwa vhuone khi yo fhela. Nga vhukuma u vhula OpenAmer uine vha khou thutshisa.',
-    applyingBodyBackend: 'Backend ya remote i khou thutshisa nahone i do vhuya. OpenAmer i do vhuyedza u vha na u vhambana zwa vhuone khi yo vhuya.',
+    applyingBody:
+      'Updater ya OpenAmer i shuma kha windo yayo vhukuma nahone i vhula OpenAmer zwa vhuone khi yo fhela. Nga vhukuma u vhula OpenAmer uine vha khou thutshisa.',
+    applyingBodyBackend:
+      'Backend ya remote i khou thutshisa nahone i do vhuya. OpenAmer i do vhuyedza u vha na u vhambana zwa vhuone khi yo vhuya.',
     applyingClose: 'Windo iyi i do vhala musi thutshiso i tshi shuma, nahone OpenAmer i do vhula zwa vhuone.',
-    errorTitle: 'Thutshiso a i a fhela',
+    errorTitle: 'Thutshiso a i a fhela'
   },
   modelPicker: {
     search: 'Sefa vhafhaṋi na mifanyiso...',
@@ -1458,13 +1521,13 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     title: 'Dzhienisa modeli',
     current: 'zwino:',
     unknown: '(tshi si zwone)',
-    pro: 'Phuro',
+    pro: 'Phuro'
   },
   modelVisibility: {
     title: 'Mifanyiso',
     search: 'Todisisa mifanyiso',
     noAuthenticatedProviders: 'A hu na vhafhaṋi vho netefaliswaho.',
-    addProvider: 'Engedza mufhaṋi…',
+    addProvider: 'Engedza mufhaṋi…'
   },
   shell: {
     windowControls: 'Nḓila dza windo',
@@ -1475,7 +1538,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       noModels: 'A hu na mifanyiso yo wanalaho',
       editModels: 'Lulamisa Mifanyiso…',
       refreshModels: 'Vusuludza Mifanyiso',
-      fast: 'Ṱavhanya',
+      fast: 'Ṱavhanya'
     },
     modelOptions: {
       noOptions: 'A hu na zwikhethwa kha mufanyiso uyu',
@@ -1491,7 +1554,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       max: 'Maksimamu',
       updateFailed: 'U khwinisa zwikhethwa zwa mufanyiso ho kundwa',
       fastFailed: 'U khwinisa modi ya ṱavhanya ho kundwa',
-      ultra: 'Ulutra',
+      ultra: 'Ulutra'
     },
     gatewayMenu: {
       gateway: 'Gedi',
@@ -1506,7 +1569,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       recentActivity: 'Mishumo ya zwino',
       viewAllLogs: 'Vhona logs dzoṱhe →',
       messagingPlatforms: 'Pulatifomo dza meseji',
-      connection: label => `Vhukonnedzo: ${label}`,
+      connection: label => `Vhukonnedzo: ${label}`
     },
     approvalMode: {
       title: 'Modo ya thendelo',
@@ -1516,7 +1579,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       smartDescription: 'Sedzulusa nyito nga u tou ita na u vhudzisa musi zwi tshi ṱoḍea',
       off: 'Zwo dzima',
       offDescription: 'Shuma hu si na mivhudziso ya thendelo',
-      ariaLabel: mode => `Muvhuso wa u tendedza: ${mode}`,
+      ariaLabel: mode => `Muvhuso wa u tendedza: ${mode}`
     },
     statusbar: {
       unknown: 'A zwi divhei',
@@ -1555,24 +1618,27 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
           subagent_definitions: 'Thavhanyiso dza vhaofisiri vha tshitlha',
           system_prompt: 'Khumbudzo ya sisiteme',
           tool_definitions: 'Thavhanyiso dza zwishumiswa',
-          mcp: 'MCP',
+          mcp: 'MCP'
         },
         empty: 'A hu na dza matshenzhembo fhasi',
         loading: 'Ri khou vhula tshikatshikelelo…',
         title: 'Tshumiso ya Matshenzhembo',
         percentFull: percent => `${percent}% yo ḓala`,
-        tokenSummary: (used, max) => `${used} / ${max} Dithokhene`,
+        tokenSummary: (used, max) => `${used} / ${max} Dithokhene`
       },
       openContextUsage: 'Vhula tshikatshikelelo tsha tshumiso ya matshenzhembo',
       session: 'Seshini',
       runtimeSessionElapsed: 'Tshifhinga tsha seshini tsha u sebetsela tshi fhele',
-      yoloOn: 'YOLO yo vhulaho — u tendela maano a vhutshili u tothea. Dzhiela u ya fhisa. Shift+click i do dzhienisa ifhio na ifhio.',
-      yoloOff: 'YOLO yo fhisaho — dzhiela u tendela maano a vhutshili u tothea. Shift+click i do dzhienisa ifhio na ifhio.',
+      yoloOn:
+        'YOLO yo vhulaho — u tendela maano a vhutshili u tothea. Dzhiela u ya fhisa. Shift+click i do dzhienisa ifhio na ifhio.',
+      yoloOff:
+        'YOLO yo fhisaho — dzhiela u tendela maano a vhutshili u tothea. Shift+click i do dzhienisa ifhio na ifhio.',
       modelNone: 'tshilaho',
       noModel: 'a hu na modeli',
       switchModel: 'Dzhienisa modeli',
       openModelPicker: 'Vhula mutholi wa modeli',
-      modelPinned: 'i bveledzwaho nga wena; vhudavhidzani vha tsha vhutshilo vha shumisa iyi si tshifhinga tsha Settings',
+      modelPinned:
+        'i bveledzwaho nga wena; vhudavhidzani vha tsha vhutshilo vha shumisa iyi si tshifhinga tsha Settings',
       commitsBehind: (count, branch) => `${count} commit${count === 1 ? '' : 's'} ya vha fhasi ha ${branch}`,
       desktopVersion: version => `OpenAmer Desikhithomu v${version}`,
       backendVersion: version => `mushumo wa khou v${version}`,
@@ -1591,13 +1657,14 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       running: count => `${count} zwi khou shuma`,
       cron: 'Tshikhathi',
       modelTitle: (provider, model) => `Modela · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
-    },
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
+    }
   },
   preview: {
     unsavedChanges: 'Tshanduko dzo sa vhulungwaho',
     diskChangedTitle: 'Faela yo shanduka kha disiki',
-    diskChangedBody: 'Faela iyi yo shanduka u bva tshe no i vula. I vhuedzele nga vhezheni yanu, kana litsha dzanduko dzanu ni dovhe ni i lode?',
+    diskChangedBody:
+      'Faela iyi yo shanduka u bva tshe no i vula. I vhuedzele nga vhezheni yanu, kana litsha dzanduko dzanu ni dovhe ni i lode?',
     overwrite: 'Vhuedzela',
     discardReload: 'Litsha & loda hafhu',
     console: {
@@ -1618,7 +1685,8 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       sentTitle: 'Zwo rumelwa kha tshata',
       messages: count => `Mulaedza wa khonsolo wa ${count}`,
       selected: count => `Ho nangiwa ${count}`,
-      sentMessage: count => `${count} tshivhilo tsha log ${count === 1 ? 'y' : 'ies'} tsho engedzwa kha ndawo ya u ṅwala`,
+      sentMessage: count =>
+        `${count} tshivhilo tsha log ${count === 1 ? 'y' : 'ies'} tsho engedzwa kha ndawo ya u ṅwala`
     },
     web: {
       appFailedToBoot: 'App ya mbonelo yo kundelwa u thoma',
@@ -1639,20 +1707,24 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       reloadingNow: 'I khou loda mbonelo zwino.',
       restartFailedTitle: 'U thoma hafhu ha mbonelo ho kundelwa',
       restartFailedMessage: 'OpenAmer a yo kona u thoma server hafhu.',
-      stillWorking: 'OpenAmer i kha shanda, fhedzi mvelelo ya u thoma hafhu a yo swiki. Ndaela ya server i nga vha i khou shanda phanda.',
+      stillWorking:
+        'OpenAmer i kha shanda, fhedzi mvelelo ya u thoma hafhu a yo swiki. Ndaela ya server i nga vha i khou shanda phanda.',
       workspaceReloading: 'Fhethu ha mushumo ho shanduka, hu khou lodiwa mbonelo hafhu',
-      moduleMimeDescription: 'Skripte dza mudiyulu dzi tshi vhonelwa nga taipu ya MIME isi siyo. Zwi o tshivha zwa uri seva ya fayela ya statiki i tshi vhonela apha ya Vite/React vhukuma i sa fhati seva ya tshumelo ya phurojeke.',
+      moduleMimeDescription:
+        'Skripte dza mudiyulu dzi tshi vhonelwa nga taipu ya MIME isi siyo. Zwi o tshivha zwa uri seva ya fayela ya statiki i tshi vhonela apha ya Vite/React vhukuma i sa fhati seva ya tshumelo ya phurojeke.',
       unreachableDescription: 'Phesha ya vhuvhoni a i swikeleli.',
       fallbackTitle: 'Vhuvhoni',
-      lookingRestart: taskId => `OpenAmer i khou ṱoḓa sevhara ya u sumbedza nga phanḓa ine ya ḓo thoma hafhu (${taskId})`,
+      lookingRestart: taskId =>
+        `OpenAmer i khou ṱoḓa sevhara ya u sumbedza nga phanḓa ine ya ḓo thoma hafhu (${taskId})`,
       startRestartFailed: message => `A yo ngo kona u thoma hafhu sevhara: ${message}`,
-      finishedRestarting: message => `OpenAmer yo fhedza u thoma hafhu sevhara ya u sumbedza nga phanḓa${message ? `: ${message}` : ''}`,
+      finishedRestarting: message =>
+        `OpenAmer yo fhedza u thoma hafhu sevhara ya u sumbedza nga phanḓa${message ? `: ${message}` : ''}`,
       failedRestarting: message => `U thoma hafhu ha sevhara ho kundelwa: ${message}`,
       fileChanged: url => `Faela yo shanduka, i khou reload-a u sumbedza nga phanḓa: ${url}`,
       filesChanged: (count, url) => `${count} zvifambanwa zwa faila, u vhuyela vhulani: ${url}`,
       watchFailed: message => `U nga fhira vhulani faila: ${message}`,
       loadFailedConsole: (code, message) => `U vhuyela u fhira${code ? ` (${code})` : ''}: ${message}`,
-      openTarget: url => `Vhula ${url}`,
+      openTarget: url => `Vhula ${url}`
     },
     tab: 'U vhonelela',
     closeOthers: 'Vala vhunzhi',
@@ -1682,31 +1754,31 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     binaryBody: label => `U sumbedza nga phanḓa ha ${label} hu nga sumbedza maṅwalwa a sa vhalei.`,
     largeBody: (label, size) => `${label} ndi ${size}. OpenAmer i ḓo sumbedza fhedzi 512 KB ya u thoma.`,
     noInlineBody: mimeType => `${mimeType || 'This file type'} i nga kha ḓi ṱumanywa sa mafhungo a kontexti.`,
-    saveFailed: message => `A yo ngo kona u vhulunga: ${message}`,
+    saveFailed: message => `A yo ngo kona u vhulunga: ${message}`
   },
   errors: {
     genericFailure: 'Ho khakhea',
     boundaryTitle: 'Ho khakhea kha interface',
     boundaryDesc: 'Tshivhonwa tsho wana vhukhakhi vhu sa lavhelelwaho. Tshivhidzo na setingi zwo tsireledzea.',
     reloadWindow: 'Louda windo',
-    openLogs: 'Vula logs',
+    openLogs: 'Vula logs'
   },
   ui: {
     search: {
-      clear: 'Sula tshunguluso',
+      clear: 'Sula tshunguluso'
     },
     pagination: {
       label: 'phaginesheni',
       previous: 'Murahu',
       previousAria: 'Ya kha sia la murahu',
       next: 'Phanda',
-      nextAria: 'Ya kha sia la phanda',
+      nextAria: 'Ya kha sia la phanda'
     },
     sidebar: {
       title: 'Bara ya thavha',
       description: 'I sumbedza bara ya thavha ya mobile.',
-      toggle: 'Shandukisa bara ya thavha',
-    },
+      toggle: 'Shandukisa bara ya thavha'
+    }
   },
   rightSidebar: {
     remotePickerSelect: 'Tevha fholoda',
@@ -1742,35 +1814,37 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     remotePickerDescription: 'Linganisa mafolda a backend yo tanganedzwaho.',
     folderTip: cwd => `${cwd} — tinya u shandula foluda`,
     couldNotPreview: path => `A zwo ngo kona u vhona ${path}`,
-    unreadableBody: error => `A zwo ngo kona u vhala foluda iyi (${error}).`,
+    unreadableBody: error => `A zwo ngo kona u vhala foluda iyi (${error}).`
   },
   onboarding: {
     openRouterPitch: 'Thivhi ḓou, zwidzhenzwaho zwi khulwane — thivhi ḓo vhona',
     apiKeyOptions: {
       fireworks: {
         short: 'API ya modeli ya u bva ha vhukati',
-        description: 'U kona u bva ha vhukati kha zwidzhenzwaho zwa Fireworks AI.',
+        description: 'U kona u bva ha vhukati kha zwidzhenzwaho zwa Fireworks AI.'
       },
       openrouter: {
         short: 'Thivhi ḓou, zwidzhenzwaho zwa vhugai',
-        description: 'Vha vha na zwidzhenzwaho zwi khulwane kha thivhi ḓou. Thivhi ḓo vhona zwavhuḓi kha vhunwe ha vhutshilo.',
+        description:
+          'Vha vha na zwidzhenzwaho zwi khulwane kha thivhi ḓou. Thivhi ḓo vhona zwavhuḓi kha vhunwe ha vhutshilo.'
       },
       openai: {
         short: 'Zwidzhenzwaho zwa GPT',
-        description: 'U kona u bva ha vhukati kha zwidzhenzwaho zwa OpenAI.',
+        description: 'U kona u bva ha vhukati kha zwidzhenzwaho zwa OpenAI.'
       },
       gemini: {
         short: 'Zwidzhenzwaho zwa Gemini',
-        description: 'U kona u bva ha vhukati kha zwidzhenzwaho zwa Google Gemini.',
+        description: 'U kona u bva ha vhukati kha zwidzhenzwaho zwa Google Gemini.'
       },
       xai: {
         short: 'Zwidzhenzwaho zwa Grok',
-        description: 'U kona u bva ha vhukati kha zwidzhenzwaho zwa xAI Grok.',
+        description: 'U kona u bva ha vhukati kha zwidzhenzwaho zwa xAI Grok.'
       },
       local: {
         short: 'Self-hosted',
-        description: 'Siedza OpenAmer kha endpoint ya OpenAI-compatible ya local kana ya self-hosted (vLLM, llama.cpp, Ollama, zwithu zwa vhugai).',
-      },
+        description:
+          'Siedza OpenAmer kha endpoint ya OpenAI-compatible ya local kana ya self-hosted (vLLM, llama.cpp, Ollama, zwithu zwa vhugai).'
+      }
     },
     backToSignIn: 'Nḓila ya u ya u nguda',
     getKey: 'Thola thivhi',
@@ -1783,7 +1857,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     flowSubtitles: {
       pkce: 'Vhula browser yavho u nguda, ipfi ra qhubeka kha',
       device_code: 'Vhula pheji ya u netshisa kha browser yavho — OpenAmer i konekta u bva ha vhukati',
-      external: 'Nguda ṋwe kha terminal yavho, ipfi vhuya u amba',
+      external: 'Nguda ṋwe kha terminal yavho, ipfi vhuya u amba'
     },
     signInFailed: 'U nguda a hu na mpfumelelo. Ṅwedzisa haṋwe.',
     pickDifferentProvider: 'Tshikhethe munei wa vhugai',
@@ -1820,12 +1894,14 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     connectedPicking: provider => `${provider} yo tanganyedzwa. U nanga modela ya u thoma...`,
     signInWith: provider => `Dzhena nga ${provider}`,
     openedBrowser: provider => `Ro vhula ${provider} kha burauza yau.`,
-    autoBrowser: provider => `Ro vhulula ${provider} kha browser yau. Netifha OpenAmer hone nahone u do vha u khou vha vhutsila — a hu na tshipi ya u kopia kana u paste.`,
-    externalPending: provider => `${provider} i ngena nga CLI yayo. Tshimbidza muñwe uyu kha terminal, nahone u vhuwelele u khetha "Ndo ngena":`,
+    autoBrowser: provider =>
+      `Ro vhulula ${provider} kha browser yau. Netifha OpenAmer hone nahone u do vha u khou vha vhutsila — a hu na tshipi ya u kopia kana u paste.`,
+    externalPending: provider =>
+      `${provider} i ngena nga CLI yayo. Tshimbidza muñwe uyu kha terminal, nahone u vhuwelele u khetha "Ndo ngena":`,
     deviceCodeOpened: provider => `Ro vhulula ${provider} kha browser yau. Ngudza khodo iyi hone:`,
     pro: 'Phuro',
     price: (input, output) => `${input} ya ngena / ${output} ya bva nga Mtok`,
-    docs: provider => `ndivho dza ${provider}`,
+    docs: provider => `ndivho dza ${provider}`
   },
   zones: {
     showHeader: 'Vhonisa mutwe',
@@ -1833,7 +1909,8 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     minimize: 'Tshinyanyisa',
     restore: 'Bvisa',
     closeRunningTitle: 'Vala thabe yo shumaho?',
-    closeRunningBody: 'Ndaedzo iyi i sa shuma (kha u tendela maitele a vhone). U vala thabe hu siela — seshini i bva na tshifhinga tshayo na u vhonala hape kha saidibara.',
+    closeRunningBody:
+      'Ndaedzo iyi i sa shuma (kha u tendela maitele a vhone). U vala thabe hu siela — seshini i bva na tshifhinga tshayo na u vhonala hape kha saidibara.',
     closeRunningConfirm: 'Vala thabe',
     closeOthers: 'Vala zwinwe',
     closeToRight: 'Vala vhunzhi ha vhudzieli',
@@ -1870,7 +1947,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     mergeZones: count => `Vhumbula ${count} zoni`,
     customZoneName: count => `Mushumo ${count}-zoni`,
     layoutNamePlaceholder: fallback => `Dzina ḽa nzudzanyo (${fallback})`,
-    zoneCount: count => `Zwipiḓa zwa ${count}`,
+    zoneCount: count => `Zwipiḓa zwa ${count}`
   },
   assistant: {
     thread: {
@@ -1895,17 +1972,19 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       restoreCheckpoint: 'Bvisa tshipida',
       restoreFromHere: 'Bvisa tshipida — shumisa ha tshifhinga tsha kha ndivho iyi',
       restoreTitle: 'Bvisa kha tshipida tshili?',
-      restoreBody: 'Zwithu zwoṱhe zwa u bva kha ndivho iyi zwo bviswaho kha ndambo, ndivho i shumisa ha tshifhinga tsha kha ndivho iyi.',
+      restoreBody:
+        'Zwithu zwoṱhe zwa u bva kha ndivho iyi zwo bviswaho kha ndambo, ndivho i shumisa ha tshifhinga tsha kha ndivho iyi.',
       restoreConfirm: 'Bvisa & shumisa ha tshifhinga tsha',
       restoreNext: 'Bvisa tshipida tsha u landela',
       goForward: 'Ya phambili',
       sendEdited: 'Ruma mbuelo yo hulisiwaho',
       attachingFile: 'U vhambadza…',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       today: time => `Ṋamusi, ${time}`,
-      yesterday: time => `Mulovha, ${time}`,
+      yesterday: time => `Mulovha, ${time}`
     },
     approval: {
       gatewayDisconnected: 'Muvhuso wa OpenAmer a si na vhudavhidzani',
@@ -1919,7 +1998,8 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       reject: 'Kana',
       alwaysTitle: 'Ndi hufhano u vhula mulaedza uyo?',
       alwaysAllow: 'Vhulunga vhathu',
-      alwaysDescription: pattern => `Hezwi zwi engedza phetheni ya “${pattern}” kha mutevhe wa thendelo wa tshoṱhe (~/.openamer/config.yaml). OpenAmer a nga tsha dovha a vhudzisa nga ha ndaela dzi fanaho na iyi — kha sesheni iyi kana dziṅwe dza matshelo.`,
+      alwaysDescription: pattern =>
+        `Hezwi zwi engedza phetheni ya “${pattern}” kha mutevhe wa thendelo wa tshoṱhe (~/.openamer/config.yaml). OpenAmer a nga tsha dovha a vhudzisa nga ha ndaela dzi fanaho na iyi — kha sesheni iyi kana dziṅwe dza matshelo.`
     },
     clarify: {
       notReady: 'Mbuelo ya u khwinisa a i sa koni',
@@ -1933,7 +2013,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       continueLabel: 'Qhubeka',
       lateAnswerTip: 'Bhalela mbuelo iyi nga murenzhe wa muṅwe',
       lateAnswerHint: 'Mudzudzisi iyi a i sa linde. Teḓa zwithu u i bhalela nga murenzhe wa muṅwe.',
-      lateAnswer: (question, choice) => `Phindulo ya: "${question}" — phindulo yanga: ${choice}`,
+      lateAnswer: (question, choice) => `Phindulo ya: "${question}" — phindulo yanga: ${choice}`
     },
     tool: {
       code: 'Khoutu',
@@ -1967,123 +2047,123 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
         running: 'Rula',
         ranCode: 'Rulile khoveri',
         runningCode: 'Khoveri',
-        ran: 'Yo shumiswa',
+        ran: 'Yo shumiswa'
       },
       titles: {
         list_files: {
           pendingAction: 'U vhala',
           done: 'Faila dzi listwaho',
-          pending: 'U lista faila',
+          pending: 'U lista faila'
         },
         patch: {
           done: 'Faili yo vhumbululwaho',
           pending: 'U vhumbulula faili',
-          pendingAction: 'U vhumbulula',
+          pendingAction: 'U vhumbulula'
         },
         read_file: {
           done: 'U vhala faili',
           pending: 'U vhala faili',
-          pendingAction: 'U vhala',
+          pendingAction: 'U vhala'
         },
         search_files: {
           done: 'Faili dzo tewaho',
           pending: 'U tewa faili',
-          pendingAction: 'U tewa',
+          pendingAction: 'U tewa'
         },
         session_search_recall: {
           done: 'Historia ya sesheni yo tewaho',
           pending: 'U tewa historia ya sesheni',
-          pendingAction: 'U tewa',
+          pendingAction: 'U tewa'
         },
         terminal: {
           done: 'Khamende yo shumiswaho',
           pending: 'U shumisa khamende',
-          pendingAction: 'U shumisa',
+          pendingAction: 'U shumisa'
         },
         todo: {
           done: 'Zwidzimisa zwo vhumbululwaho',
           pending: 'U vhumbulula zwidzimisa',
-          pendingAction: 'U vhumbulula',
+          pendingAction: 'U vhumbulula'
         },
         vision_analyze: {
           done: 'Muvhigo wo vhaliwaho',
           pending: 'U vhala muvhigo',
-          pendingAction: 'U vhala',
+          pendingAction: 'U vhala'
         },
         web_extract: {
           done: 'U vhala pheji ya webhu',
           pending: 'U vhala pheji ya webhu',
-          pendingAction: 'U vhala',
+          pendingAction: 'U vhala'
         },
         web_search: {
           done: 'Webhu yo tewaho',
           pending: 'U tewa webhu',
-          pendingAction: 'U tewa',
+          pendingAction: 'U tewa'
         },
         write_file: {
           done: 'Faili yo vhumbululwaho',
           pending: 'U vhumbulula faili',
-          pendingAction: 'U vhumbulula',
+          pendingAction: 'U vhumbulula'
         },
         browser_click: {
           done: 'Thivhele ya peji',
           pending: 'U thivha thivhele',
-          pendingAction: 'U thivha',
+          pendingAction: 'U thivha'
         },
         browser_fill: {
           done: 'Fomu i fhisiwaho',
           pending: 'U fhisa fomu',
-          pendingAction: 'U fhisa',
+          pendingAction: 'U fhisa'
         },
         browser_navigate: {
           done: 'Peji i vhulungaho',
           pending: 'U vhulunga peji',
-          pendingAction: 'U vhulunga',
+          pendingAction: 'U vhulunga'
         },
         browser_snapshot: {
           done: 'Sinetse ya peji',
           pending: 'U tewa sinetse',
-          pendingAction: 'U tewa',
+          pendingAction: 'U tewa'
         },
         browser_take_screenshot: {
           done: 'Skrinshothu i tewaho',
           pending: 'U tewa skrinshothu',
-          pendingAction: 'U tewa',
+          pendingAction: 'U tewa'
         },
         browser_type: {
           done: 'I raliwaho peji',
           pending: 'U rala peji',
-          pendingAction: 'U rala',
+          pendingAction: 'U rala'
         },
         clarify: {
           done: 'Ndivho i vhudzwa',
           pending: 'U vhudza ndivho',
-          pendingAction: 'U vhudza',
+          pendingAction: 'U vhudza'
         },
         cronjob: {
           done: 'Mushumo wa Cron',
           pending: 'U bea Cron',
-          pendingAction: 'U bea',
+          pendingAction: 'U bea'
         },
         edit_file: {
           done: 'Faila i sedzuluswaho',
           pending: 'U sedzulusa faila',
-          pendingAction: 'U sedzulusa',
+          pendingAction: 'U sedzulusa'
         },
         execute_code: {
           done: 'Rulile khoveri',
           pending: 'Khoveri',
-          pendingAction: 'Khoveri',
+          pendingAction: 'Khoveri'
         },
         image_generate: {
           done: 'Zwifaniso zwa vhumbwa',
           pending: 'U vhumba zwifaniso',
-          pendingAction: 'U vhumba',
-        },
+          pendingAction: 'U vhumba'
+        }
       },
       prefixes: {
         browser: 'Brawuza',
-        web: 'Webu',
+        web: 'Webu'
       },
       recoveredMany: count => `Zwo vusuludzwa nga murahu ha maga a ${count} o kundelwaho`,
       failedMany: count => `Maga a ${count} o kundelwa`,
@@ -2093,9 +2173,9 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `U ṱhoma ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `U ṱhoma ${action.toLowerCase()}`,
-      },
-    },
+        runningTool: action => `U ṱhoma ${action.toLowerCase()}`
+      }
+    }
   },
   install: {
     signIn: 'Ngia',
@@ -2112,8 +2192,10 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     failedTitle: 'U bviswa ha vhupo ha vhunzhi',
     settingUpTitle: 'U vhona OpenAmer Agent',
     finishingTitle: 'U fhedza',
-    failedDesc: 'Nḓila ya u bviswa ha vhupo ha vhunzhi i shaiswa. Kha Windows, zwi nga itea uri OpenAmer CLI na instance ya desktop i vhona i shaya. Thoma zwothe zwine zwa shaya OpenAmer, u bva u lingisa ha tshifhinga tsha vhunzhi. Lingisa zwiṱukiso zwa fhasi na log ya desktop u bva kha transikripiti ya u fhedza.',
-    activeDesc: 'Zwi tshifhinga tsha u bviswa ha vhupo tsha u tevha u tshiṱu tshinwe. Mubvisi wa OpenAmer u bvisa zwine zwa vhuye na u vhona mashini ya wone. U bviswa ha vhunzhi ha u landela ha u tshiṱu tsha u landela ha u bva u shumisa zwiṱukiso zwa u bviswa ha vhupo.',
+    failedDesc:
+      'Nḓila ya u bviswa ha vhupo ha vhunzhi i shaiswa. Kha Windows, zwi nga itea uri OpenAmer CLI na instance ya desktop i vhona i shaya. Thoma zwothe zwine zwa shaya OpenAmer, u bva u lingisa ha tshifhinga tsha vhunzhi. Lingisa zwiṱukiso zwa fhasi na log ya desktop u bva kha transikripiti ya u fhedza.',
+    activeDesc:
+      'Zwi tshifhinga tsha u bviswa ha vhupo tsha u tevha u tshiṱu tshinwe. Mubvisi wa OpenAmer u bvisa zwine zwa vhuye na u vhona mashini ya wone. U bviswa ha vhunzhi ha u landela ha u tshiṱu tsha u landela ha u bva u shumisa zwiṱukiso zwa u bviswa ha vhupo.',
     fetchingManifest: 'U bvisa manifest ya mubvisi...',
     error: 'Mphephu',
     hideOutput: 'Siela mvelelo ya mubvisi',
@@ -2130,7 +2212,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       running: 'Vho instola',
       succeeded: 'Fhedziwe',
       skipped: 'Yo kipisiwaho',
-      failed: 'Vhifhaile',
+      failed: 'Vhifhaile'
     },
     oneTimeTitle: 'OpenAmer i nga vhoni instolo ya tshifhinga tshinwe',
     installCommand: 'Mulaedzo ya u instola',
@@ -2139,15 +2221,18 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     installTo: 'I do instolwa ku',
     retryAfterRun: 'Ndi a yi shumisa -- tendela ha murahu',
     setupChoiceTitle: 'Vhulunga OpenAmer Desktop',
-    setupChoiceDesc: 'Kongeseta app ino na geyithi ya OpenAmer vha yo shumisa, kana instola OpenAmer local kha khomphyutha ino.',
+    setupChoiceDesc:
+      'Kongeseta app ino na geyithi ya OpenAmer vha yo shumisa, kana instola OpenAmer local kha khomphyutha ino.',
     connectExistingTitle: 'Kongeseta na OpenAmer yo tou kona',
     connectExistingShort: 'Kongeseta yo tou kona',
-    connectExistingDesc: 'Shumisa backend ya vhukati na thokheni ya seshini kana u nguda kha brouzara. Instolo ya local a i thomi.',
+    connectExistingDesc:
+      'Shumisa backend ya vhukati na thokheni ya seshini kana u nguda kha brouzara. Instolo ya local a i thomi.',
     installLocalTitle: 'Instola OpenAmer local',
     installLocalDesc: 'Dauniloda OpenAmer, vhumba vhupo ha Python ha yone, a u shuma backend kha khomphyutha ino.',
     localStartUnavailable: 'Instolo ya local a i thomi. Thoma ha murahu OpenAmer Desktop a u tendela ha murahu.',
     remoteSetupTitle: 'Kongeseta na OpenAmer yo tou kona',
-    remoteSetupDesc: 'Dzhia URL ya geyithi yavho. OpenAmer Desktop i do linga uri i nga vhoni thokheni kana u nguda kha brouzara.',
+    remoteSetupDesc:
+      'Dzhia URL ya geyithi yavho. OpenAmer Desktop i do linga uri i nga vhoni thokheni kana u nguda kha brouzara.',
     remoteUrlTitle: 'URL ya Geyithi',
     remoteUrlDesc: 'Shumisa URL ya mushumo wa OpenAmer gateway, vhudzulo na https:// ha vha vhukati.',
     remoteUrlPlaceholder: 'https://gateway.example.com/openamer',
@@ -2157,24 +2242,26 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     authTitle: 'U vhonwa',
     authSignedIn: 'U nguda kha brouzara fhedziwe.',
     connected: 'Kongesetelwaho',
-    unsupportedDesc: platform => `U vhala zwa vhuone ha u thoma ha u vhala a hu athu vha hone kha ${platform}. Vhula Terminal nahone u shumisise command i tevhelaho, u thou vhula hafhu app iyi. U vhula zwa vhuone zwa vhuone zwi do tshipha tshiphila tshi`,
+    unsupportedDesc: platform =>
+      `U vhala zwa vhuone ha u thoma ha u vhala a hu athu vha hone kha ${platform}. Vhula Terminal nahone u shumisise command i tevhelaho, u thou vhula hafhu app iyi. U vhula zwa vhuone zwa vhuone zwi do tshipha tshiphila tshi`,
     authNeedsOauth: provider => `Dzhena nga ${provider} u sa athu linga geteweyi iyi.`,
     signInWith: provider => `Dzhena nga ${provider}`,
     testSucceeded: (baseUrl, version) => `Yo tanganyedzwa na ${baseUrl}${version ? ` (${version})` : ''}.`,
     progress: (completed, total) => `${completed} kha ${total} maga o fhela`,
     currentStage: stage => ` -- zwino: ${stage}`,
-    lines: count => `${count} mutevhe${count === 1 ? '' : 's'}`,
+    lines: count => `${count} mutevhe${count === 1 ? '' : 's'}`
   },
   prompts: {
     gatewayDisconnected: 'Geithi ya OpenAmer a i konektedzi',
     sudoSendFailed: 'A si kwane u romela phasivhode ya sudo',
     secretSendFailed: 'A si kwane u romela tshilungu',
     sudoTitle: 'Phasivhode ya muvhuseli',
-    sudoDesc: 'OpenAmer inea phasivhode yavho ya sudo u itela u shumisa khamende ya vhukoni. I romelwaho fhedzi kha muhumbuli wavho wa local.',
+    sudoDesc:
+      'OpenAmer inea phasivhode yavho ya sudo u itela u shumisa khamende ya vhukoni. I romelwaho fhedzi kha muhumbuli wavho wa local.',
     sudoPlaceholder: 'phasivhode ya sudo',
     secretTitle: 'Tshilungu tshoneaho',
     secretDesc: 'OpenAmer inea tshivhumbelo u ya phambili.',
-    secretPlaceholder: 'tshilungu tsha vhaliu',
+    secretPlaceholder: 'tshilungu tsha vhaliu'
   },
   common: {
     apply: 'Tətbiq et',
@@ -2215,7 +2302,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     update: 'Khwinifhadza',
     tryHint: term => `“${term}” yoxla`,
     on: 'Açıq',
-    off: 'Qapalı',
+    off: 'Qapalı'
   },
   fileMenu: {
     revealFinder: 'Finder-də göstər',
@@ -2230,7 +2317,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     renameLabel: 'Yeni ad',
     deleteTitle: name => `${name} silinsin?`,
     deleteBody: 'O, Zibil qutusuna köçürüləcək — oradan bərpa edə bilərsiniz.',
-    pathCopied: 'Yol kopyalandı',
+    pathCopied: 'Yol kopyalandı'
   },
   boot: {
     ready: 'OpenAmer Desktop hazırdır',
@@ -2240,7 +2327,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       loadingSettings: 'OpenAmer parametrləri yüklənir',
       loadingSessions: 'Son sessiyalar yüklənir',
       startingDesktopConnection: 'Masaüstü bağlantısı qurulur',
-      startingOpenAmerDesktop: 'OpenAmer Desktop başladılır…',
+      startingOpenAmerDesktop: 'OpenAmer Desktop başladılır…'
     },
     errors: {
       backgroundExited: 'OpenAmer fon prosesi dayandı.',
@@ -2249,23 +2336,28 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       desktopBootFailed: 'Masaüstü yüklənməsi uğursuz oldu',
       gatewayConnectionLost: 'Şlüzlə bağlantı kəsildi',
       gatewaySignInRequired: 'Şlüzə giriş tələb olunur',
-      ipcBridgeUnavailable: 'Masaüstü IPC körpüsü əlçatmazdır.',
+      ipcBridgeUnavailable: 'Masaüstü IPC körpüsü əlçatmazdır.'
     },
     failure: {
-      title: "OpenAmer yo kundelwa u thoma",
-      description: "Khoro ya murahu a yo ngo thoma. Lingedzani iṅwe ya nḓila dza u vusulusa dzi re afho fhasi. A hu na tshithu afha tshine tsha thutha nyambedzano kana nzudzanyo dzaṋu.",
+      title: 'OpenAmer yo kundelwa u thoma',
+      description:
+        'Khoro ya murahu a yo ngo thoma. Lingedzani iṅwe ya nḓila dza u vusulusa dzi re afho fhasi. A hu na tshithu afha tshine tsha thutha nyambedzano kana nzudzanyo dzaṋu.',
       remoteTitle: 'U tea u dzhena kha khoro ya kule',
-      remoteDescription: 'Tshifhinga tshaṋu tsha u shumisa khoro ya kule tsho fhela. Dzhenani hafhu uri ni ṱumane hafhu. A hu na tshithu afha tshine tsha thutha nyambedzano kana nzudzanyo dzaṋu.',
+      remoteDescription:
+        'Tshifhinga tshaṋu tsha u shumisa khoro ya kule tsho fhela. Dzhenani hafhu uri ni ṱumane hafhu. A hu na tshithu afha tshine tsha thutha nyambedzano kana nzudzanyo dzaṋu.',
       retry: 'Lingedzani hafhu',
       repairInstall: 'Lugisani u dzhenya',
       useLocalGateway: 'Shumisani khoro ya henefhano',
       gatewaySettings: 'Nzudzanyo dza khoro',
       back: 'Murahu',
       openLogs: 'Vhulani rekhodo',
-      repairHint: 'U lugisa zwi dovha zwa tshimbidza mbekanyamushumo ya u dzhenisa nahone zwi nga dzhia minetse i si gathi kha khomphyutha ntswa.',
-      remoteSignInHint: signInLabel => `Zwi bvisa kha dzulo ḽo vhulungwaho ḽa tshiswaswari tsha kule, zwa kona u vula ${signInLabel}. Shumisani khoro ya henefhano uri ni shandukele kha sisiteme ya murahu yo katelwaho.`,
+      repairHint:
+        'U lugisa zwi dovha zwa tshimbidza mbekanyamushumo ya u dzhenisa nahone zwi nga dzhia minetse i si gathi kha khomphyutha ntswa.',
+      remoteSignInHint: signInLabel =>
+        `Zwi bvisa kha dzulo ḽo vhulungwaho ḽa tshiswaswari tsha kule, zwa kona u vula ${signInLabel}. Shumisani khoro ya henefhano uri ni shandukele kha sisiteme ya murahu yo katelwaho.`,
       signOutAndSignIn: 'Bvani ni dovhe ni dzhene',
-      remoteFailureHint: 'Ṱolani URL ya khoro na u dzhena kha Nzudzanyo dza khoro, kana ni shandukele kha khoro ya henefhano.',
+      remoteFailureHint:
+        'Ṱolani URL ya khoro na u dzhena kha Nzudzanyo dza khoro, kana ni shandukele kha khoro ya henefhano.',
       hideRecentLogs: 'Dzumbani rekhodo dza zwino',
       showRecentLogs: 'Sumbedzani rekhodo dza zwino',
       signedInTitle: 'No dzhena',
@@ -2275,11 +2367,12 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       signInFailed: 'U dzhena ho kundelwa',
       signInToRemoteGateway: 'Dzhena kha khoro ya kule',
       signInWithProvider: provider => `Dzhena nga ${provider}`,
-      identityProvider: 'muṋetshedzi wa vhuṋe haṋu',
-    },
+      identityProvider: 'muṋetshedzi wa vhuṋe haṋu'
+    }
   },
   remoteDisplayBanner: {
-    message: reason => `U sumbedza nga sofuthiwee hu khou shuma — ho wanala tshikirini tsha kule (${reason}). U ṱavhanyisa nga GPU ho dzimiwa u thivhela u penya-penya.`,
+    message: reason =>
+      `U sumbedza nga sofuthiwee hu khou shuma — ho wanala tshikirini tsha kule (${reason}). U ṱavhanyisa nga GPU ho dzimiwa u thivhela u penya-penya.`
   },
   skills: {
     tabSkills: 'Vhukoni',
@@ -2299,7 +2392,8 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     noDescription: 'Huna tshiphambulo.',
     configured: 'Yo londiwa',
     needsKeys: 'Zwi tshi khou lwela khii',
-    visionModelHint: 'Vision i shumisa luvhali lwa model ya u thusa — model yo kona u vhona i nwaywa hone, hu ne vha hu tshi vha hu tshi vhuwanala provider.',
+    visionModelHint:
+      'Vision i shumisa luvhali lwa model ya u thusa — model yo kona u vhona i nwaywa hone, hu ne vha hu tshi vha hu tshi vhuwanala provider.',
     visionModelLink: 'Khangela vision model kha Settings → Models',
     toolsetsEnabled: (enabled, total) => `${enabled}/${total} sete dza zwishumiswa dzo tendelwa`,
     configureToolset: label => `Londa ${label}`,
@@ -2325,7 +2419,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     provenance: {
       agent: 'Zwo gudiwa',
       bundled: 'Zwa nga mivhuso',
-      hub: 'Tshimiswa',
+      hub: 'Tshimiswa'
     },
     emptyNoneFound: noun => `Ha hu vhuwane ${noun}`,
     emptyNothingMatches: query => `Hutsho ha hone ha vhuwane “${query}”.`,
@@ -2343,7 +2437,8 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       connectingHubs: 'Hu khou vhambanyiswa na hub dza vhuṱali...',
       connectedHubs: 'Hub dzwo vhambanyiswa:',
       featured: 'Vhuṱali vhu vha vhu tshiphise',
-      landingHint: 'Sefa kha hub u vhala vhuṱali vhu nga vha vhu vhalelwaho u vha kha index ya official, GitHub, na zwithu zwa tshipida tsha vhathu.',
+      landingHint:
+        'Sefa kha hub u vhala vhuṱali vhu nga vha vhu vhalelwaho u vha kha index ya official, GitHub, na zwithu zwa tshipida tsha vhathu.',
       noResults: 'Ha hu vhuwane vhuṱali vhu fanaho kha hub.',
       resultCount: (count, ms) => `${count} mvelelo${count === 1 ? '' : 's'}${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `Tshifhinga tsho fhela: ${sources}`,
@@ -2363,7 +2458,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       trust: {
         builtin: 'zwa nga mivhuso',
         trusted: 'zwo tshembeka',
-        community: 'zwa tshipida tsha vhathu',
+        community: 'zwa tshipida tsha vhathu'
       },
       verdictSafe: 'Zwo aluga',
       verdictCaution: 'Kamba',
@@ -2381,7 +2476,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       loadFailed: 'Hub ya vhuṱali yo shuda u loda',
       previewFailed: 'Preview ya vhuṱali yo shuda',
       scanFailed: 'Skeno ya u aluga yo shuda',
-      searchFailed: 'Sefo la hub lo shuda',
+      searchFailed: 'Sefo la hub lo shuda'
     },
     tabPlugins: 'Plagi',
     searchPlugins: 'Bvumisa plagi...',
@@ -2401,9 +2496,10 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     pluginsSearchFailed: 'U bvisisa kha GitHub yo shuda',
     pluginsDiscoverAction: query => `Bvisisa kha GitHub "${query}"`,
     pluginsDiscoverResults: (n, query) => `${n} ndaka dzo nangiwaho openamer-plugin ya "${query}"`,
-    pluginsDiscoverEmpty: query => `Huna tshithu kha GitHub nga ha "${query}" — u bvisisa hu vhuwana fhedzi repository dzine dza vha na topic ya openamer-plugin, nahone u bvisisa kha GitHub hu na zwivhambanyana. Install owner/repo yo teaho lethe.`,
+    pluginsDiscoverEmpty: query =>
+      `Huna tshithu kha GitHub nga ha "${query}" — u bvisisa hu vhuwana fhedzi repository dzine dza vha na topic ya openamer-plugin, nahone u bvisisa kha GitHub hu na zwivhambanyana. Install owner/repo yo teaho lethe.`,
     pluginsStatusInactive: 'yo vha i sa shume',
-    pluginsToggleFailed: 'A zwi athu kona u shintsha vhuimo ha plagi',
+    pluginsToggleFailed: 'A zwi athu kona u shintsha vhuimo ha plagi'
   },
   starmap: {
     title: 'Graph ya Memory',
@@ -2420,7 +2516,8 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     emptyTitle: 'Ha hu na tshinwe tsho gudiwa',
     emptyDesc: 'OpenAmer i tshi vhala vhutsila na zwikumbulo zwa mushumo wau, zwi vha zwi tshi vhona hafha.',
     share: 'Kanyisa map',
-    shareHint: 'Kopiya khodo u itela u kanyisa map iyi, kana u paste i itela u i load. I vha na layout fhedzi, hu si zwikumbulo kana vhutsila hwau.',
+    shareHint:
+      'Kopiya khodo u itela u kanyisa map iyi, kana u paste i itela u i load. I vha na layout fhedzi, hu si zwikumbulo kana vhutsila hwau.',
     shareTitle: 'Tshumisela / isa muvhigo',
     sharePlaceholder: 'Paste khodo ya map…',
     copy: 'Kopiya khodo ya map',
@@ -2430,14 +2527,15 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     importEmpty: 'Paste khodo ya map u itela u i load.',
     importSuccess: nodes => `Ho load-wa map ine ya vha na ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`,
     importedBadge: 'map yo import-waho',
-    resetToMine: 'Huvuyela kha map yanga',
+    resetToMine: 'Huvuyela kha map yanga'
   },
   agents: {
     close: 'Vala agents',
     title: 'Bveledza muri',
     subtitle: 'Tshivhumbeo tsha live subagent tsha turn iyi.',
     emptyTitle: 'Ha hu na live subagents',
-    emptyDesc: 'Hu tshi vha na turn ine ya vha i tshi delegation mushumo, child agents zwi sumbedza vhudzhia hazwo hafha.',
+    emptyDesc:
+      'Hu tshi vha na turn ine ya vha i tshi delegation mushumo, child agents zwi sumbedza vhudzhia hazwo hafha.',
     running: 'Lu khou shuma',
     failed: 'Zwo shuda',
     done: 'Zwo fhela',
@@ -2460,7 +2558,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     ageDays: days => `${days} duvha murahu`,
     durationSeconds: seconds => `${seconds} sekondo`,
     durationMinutes: (minutes, seconds) => `${minutes} miniti ${seconds} sekondo`,
-    tokens: value => `${value} ditokheni`,
+    tokens: value => `${value} ditokheni`
   },
   messaging: {
     search: 'Serecha mitshelo...',
@@ -2475,7 +2573,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       not_configured: 'Hu tea u set-up-wa',
       pending_restart: 'Hu tea u restart-wa',
       retrying: 'Hu khou vhuya',
-      startup_failed: 'Startup yo shuda',
+      startup_failed: 'Startup yo shuda'
     },
     unknown: 'Hai vhuikwi',
     hintPendingRestart: 'Restart-a gateway u bva kha status bar u itela u vha na tshivhutshelwa tshi retshe.',
@@ -2488,7 +2586,8 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     required: 'Zwi tea',
     recommended: 'Zwi khomendedwa',
     advanced: count => `Zwa vhuya (${count})`,
-    noTokenNeeded: 'Platifomu iyi ai kopi token hafhu. Shuma nga ndila ya u set-up i re nga luhala, nahone u i vhumbadza fhasi.',
+    noTokenNeeded:
+      'Platifomu iyi ai kopi token hafhu. Shuma nga ndila ya u set-up i re nga luhala, nahone u i vhumbadza fhasi.',
     enabled: 'Yo tendelwa',
     disabled: 'Zwo thivhelwa',
     unsavedChanges: 'Zwithu zwi vha zwi songo hifhiwa',
@@ -2514,127 +2613,126 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       TELEGRAM_BOT_TOKEN: {
         label: 'Token ya bot',
         help: 'Sika bot nga @BotFather, nahone u paste-a token ye ya u nika.',
-        placeholder: 'Paste-a Telegram bot token',
+        placeholder: 'Paste-a Telegram bot token'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'User ID-zhi dza Telegram dze vha dzi tshi vhovhelwa',
-        help: 'Zwi khou khonvhiswa. ID-zhi dza nomboro dzi vhumbadzwaho nga koma u bva kha @userinfobot. Musi zwi tshi vha zwo shuda, muthu vhukati na vhukati a nga DM-a bot yau.',
+        help: 'Zwi khou khonvhiswa. ID-zhi dza nomboro dzi vhumbadzwaho nga koma u bva kha @userinfobot. Musi zwi tshi vha zwo shuda, muthu vhukati na vhukati a nga DM-a bot yau.'
       },
       TELEGRAM_PROXY: {
         label: 'URL ya phuroksi',
-        help: 'Zwi tshi khou thivhelwa Telegram kha nethivhukhu.',
+        help: 'Zwi tshi khou thivhelwa Telegram kha nethivhukhu.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Tokeni ya bot',
-        help: 'Sika application kha Discord Developer Portal, u vha na bot, nahone u paste-a token yayo.',
+        help: 'Sika application kha Discord Developer Portal, u vha na bot, nahone u paste-a token yayo.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'User ID-zhi dza Discord dze vha dzi tshi vhovhelwa',
-        help: 'Zwi khou khonvhiswa. User ID-zhi dza Discord dzi vhumbadzwaho nga koma.',
+        help: 'Zwi khou khonvhiswa. User ID-zhi dza Discord dzi vhumbadzwaho nga koma.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Tshifanyiso tsha u pfulusa',
-        help: 'u thoma, zwoṱhe, kana u kunda.',
+        help: 'u thoma, zwoṱhe, kana u kunda.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Vhovhela vha Discord vhoṱhe',
-        help: 'Zwa u thoma fhedzi. Musi zwi tshi vha zwavhudi, muthu vhukati na vhukati a nga DM-a bot u songo vha na allowlist.',
+        help: 'Zwa u thoma fhedzi. Musi zwi tshi vha zwavhudi, muthu vhukati na vhukati a nga DM-a bot u songo vha na allowlist.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'ID ya chaneli ya hayo',
-        help: 'Tshanneli he bot i tumela kha yone melaudzo (cron output, reminders).',
+        help: 'Tshanneli he bot i tumela kha yone melaudzo (cron output, reminders).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Dzina la home channel',
-        help: 'Dzina la u vhonala la home channel kha logz na status output.',
+        help: 'Dzina la u vhonala la home channel kha logz na status output.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Vhovhela vha iMessage vhoṱhe',
-        help: 'Musi zwi tshi vha zwavhudi, siela BlueBubbles allowlist.',
+        help: 'Musi zwi tshi vha zwavhudi, siela BlueBubbles allowlist.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Vhovhela vha Mattermost vhoṱhe',
+        label: 'Vhovhela vha Mattermost vhoṱhe'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Tshanela ya hayani',
+        label: 'Tshanela ya hayani'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Vhovhela vha QQ vhoṱhe',
+        label: 'Vhovhela vha QQ vhoṱhe'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'Tshanela ya hayani ya QQ',
-        help: 'Tshanneli ya u thoma kana group ya u tumela cron.',
+        help: 'Tshanneli ya u thoma kana group ya u tumela cron.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'Dzina la QQ home channel',
+        label: 'Dzina la QQ home channel'
       },
       SLACK_BOT_TOKEN: {
         label: 'Tokeni ya bot ya Slack',
         help: 'Shuma nga bot token u bva kha OAuth & Permissions musi u tshi vha u installa Slack app yau.',
-        placeholder: 'Paste-a Slack bot token',
+        placeholder: 'Paste-a Slack bot token'
       },
       SLACK_APP_TOKEN: {
         label: 'Token ya app ya Slack',
         help: 'Shuma nga app-level token ye ya vha i tshi khou thivhelwa Socket Mode.',
-        placeholder: 'Paste-a Slack app token',
+        placeholder: 'Paste-a Slack app token'
       },
       SLACK_ALLOWED_USERS: {
         label: 'User ID-zhi dza Slack dze vha dzi tshi vhovhelwa',
-        help: 'Zwi khou khonvhiswa. User ID-zhi dza Slack dzi vhumbadzwaho nga koma.',
+        help: 'Zwi khou khonvhiswa. User ID-zhi dza Slack dzi vhumbadzwaho nga koma.'
       },
       MATTERMOST_URL: {
         label: 'URL ya server',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Token ya bot',
+        label: 'Token ya bot'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'User ID-zhi dze vha dzi tshi vhovhelwa',
-        help: 'Zwi khou khonvhiswa. User ID-zhi dza Mattermost dzi vhumbadzwaho nga koma.',
+        help: 'Zwi khou khonvhiswa. User ID-zhi dza Mattermost dzi vhumbadzwaho nga koma.'
       },
       MATRIX_HOMESERVER: {
         label: 'URL ya server ya hayani',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Token ya u swikelela',
+        label: 'Token ya u swikelela'
       },
       MATRIX_USER_ID: {
         label: 'ID ya mushumisi wa bot',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'User ID-zhi dza Matrix dze vha dzi tshi vhovhelwa',
-        help: 'Zwi khou khonvhiswa. User ID-zhi dzi vhumbadzwaho nga koma kha fomu ya @user:server.',
+        help: 'Zwi khou khonvhiswa. User ID-zhi dzi vhumbadzwaho nga koma kha fomu ya @user:server.'
       },
       SIGNAL_HTTP_URL: {
         label: 'URL ya bridge ya Signal',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'URL ya bridge ya signal-cli ya REST i shumaho.',
+        help: 'URL ya bridge ya signal-cli ya REST i shumaho.'
       },
       SIGNAL_ACCOUNT: {
         label: 'Nomboro ya luṱingo',
-        help: 'Nomboro yo ṅwaliswaho kha bridge ya signal-cli yavho.',
+        help: 'Nomboro yo ṅwaliswaho kha bridge ya signal-cli yavho.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Vhashumisi vha Signal vho tendelwaho',
-        help: 'Zwo themendelwaho. Zwidodombedzwa zwa Signal zwo khethululwaho nga khoma.',
+        help: 'Zwo themendelwaho. Zwidodombedzwa zwa Signal zwo khethululwaho nga khoma.'
       },
       WHATSAPP_ENABLED: {
         label: 'Tendelani bhiriji ya WhatsApp',
-        help: 'Zwo vhewaho nga u ita zwiṋe nga tshivhuledzisi tshiri fhasi. Tshiyani tsho ralo u sa ita tshithu, ngauri a ni tshi ḓivha arali ni tshi tshi ṱoḓa.',
+        help: 'Zwo vhewaho nga u ita zwiṋe nga tshivhuledzisi tshiri fhasi. Tshiyani tsho ralo u sa ita tshithu, ngauri a ni tshi ḓivha arali ni tshi tshi ṱoḓa.'
       },
       WHATSAPP_MODE: {
-        label: 'Modo ya bhiriji',
+        label: 'Modo ya bhiriji'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Vhashumisi vha WhatsApp vho tendelwaho',
-        help: 'Zwo themendelwaho. Nomboro dza foni kana ma-ID a WhatsApp o khethululwaho nga khoma.',
-      },
+        help: 'Zwo themendelwaho. Nomboro dza foni kana ma-ID a WhatsApp o khethululwaho nga khoma.'
+      }
     },
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   webhooks: {
     search: 'Ṱoḓani mawebhook...',
@@ -2644,7 +2742,8 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     hint: 'Tshanduko dza zwidzheniswa dzi khou vhuyedzwa nga u ṱavhanya musi mutshimbili wa u ṱanganedza wo no shuma. Zwidzheniswa zwo sa tendelwaho zwi hanedza zwiitwa zwi dzaho.',
     empty: 'A hu athu vha na maṅwalisele a webhook.',
     disabledTitle: 'Mugamuchisi wa webhook o thivhelwa',
-    disabledBody: 'Ma webhook ndi phulatifomo yawo ya gateway. Tendelani afha u ṱanganedza zwiitwa zwa HTTP zwi dzaho; ma channel a chat a ṱoḍea fhedzi musi maṅwalisele a tshi isa kha Telegram, Discord, Slack, kana muṅwe channel.',
+    disabledBody:
+      'Ma webhook ndi phulatifomo yawo ya gateway. Tendelani afha u ṱanganedza zwiitwa zwa HTTP zwi dzaho; ma channel a chat a ṱoḍea fhedzi musi maṅwalisele a tshi isa kha Telegram, Discord, Slack, kana muṅwe channel.',
     enable: 'Tendela webhooks',
     enabling: 'U tendela...',
     enabled: (name: string) => `Zwo tendelwa: "${name}"`,
@@ -2697,8 +2796,8 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       discord: 'Discord',
       slack: 'Slack',
       email: 'Imeyili',
-      github_comment: 'Mbuelo ya GitHub',
-    },
+      github_comment: 'Mbuelo ya GitHub'
+    }
   },
   cron: {
     close: 'Vala cron',
@@ -2713,14 +2812,14 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       paused: 'yo khomisiwaho',
       disabled: 'yo imisiwaho',
       error: 'vhuṱshai',
-      completed: 'yo fhedziswaho',
+      completed: 'yo fhedziswaho'
     },
     deliveryLabels: {
       local: 'Desikhitopu iyi',
       telegram: 'Telegram',
       discord: 'Discord',
       slack: 'Slack',
-      email: 'Imeyili',
+      email: 'Imeyili'
     },
     scheduleLabels: {
       daily: 'Duvha nga duvha',
@@ -2729,7 +2828,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       monthly: 'Nwedzi nga nwedzi',
       hourly: 'Ura nga ura',
       'every-15-minutes': 'Nga mimunithi ya 15',
-      custom: 'Nga ndila yo fhambanaho',
+      custom: 'Nga ndila yo fhambanaho'
     },
     scheduleHints: {
       daily: 'Nga ḓuvha ḽiṅwe na ḽiṅwe nga 9:00 matshelo',
@@ -2738,7 +2837,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       monthly: 'Ḓuvha ḽa u thoma ḽa ṅwedzi muṅwe na muṅwe nga 9:00 matshelo',
       hourly: 'Nga u thoma ha awara iṅwe na iṅwe',
       'every-15-minutes': 'Nga miniti dza 15 dzoṅwe na dzoṅwe',
-      custom: 'Cron syntax kana luambo lwa mvelo',
+      custom: 'Cron syntax kana luambo lwa mvelo'
     },
     days: {
       '0': 'Sonto',
@@ -2748,7 +2847,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       '4': 'Ḽavhuṋa',
       '5': 'Ḽavhuṱanu',
       '6': 'Mugivhela',
-      '7': 'Sonto',
+      '7': 'Sonto'
     },
     dayFallback: value => `duvha ${value}`,
     everyDayAt: time => `Duvha ḽiṅwe na ḽiṅwe nga ${time}`,
@@ -2758,7 +2857,8 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     topOfHour: 'Nga u thoma ha awara inwe na inwe',
     everyHourAt: minute => `Awara inwe na inwe nga :${minute}`,
     newCron: 'Cron ntsha',
-    emptyDescNew: 'Rulanya phrompthi uri i shume nga muvhango wa cron. OpenAmer i do i shuma nahone i ise mvelelo kha fhethu hune wa khetha.',
+    emptyDescNew:
+      'Rulanya phrompthi uri i shume nga muvhango wa cron. OpenAmer i do i shuma nahone i ise mvelelo kha fhethu hune wa khetha.',
     emptyDescSearch: 'Linga nyakisiso yo pharalalanaho.',
     emptyTitleNew: 'A hu athu vha na mishumo yo rulanyiswaho.',
     emptyTitleSearch: 'A hu na zwi fanaho.',
@@ -2794,8 +2894,10 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     failedSave: 'Ho kundelwa u vhulunga mushumo wa cron',
     editTitle: 'U shandula mushumo wa cron',
     createTitle: 'Mushumo mutsva wa cron',
-    editDesc: 'Khwinifhadzani tshifhinga, milayo, kana tshilitshi tsha u isa. Tshanduko dzi shuma kha u tshimbidza ku tevhelaho.',
-    createDesc: 'Rulani milayo uri i tshimbile nga u iṱa. Shumisani syntax ya cron kana maipfi a mveledziso a nga u ralo "minithi dzoṱhe dza 15".',
+    editDesc:
+      'Khwinifhadzani tshifhinga, milayo, kana tshilitshi tsha u isa. Tshanduko dzi shuma kha u tshimbidza ku tevhelaho.',
+    createDesc:
+      'Rulani milayo uri i tshimbile nga u iṱa. Shumisani syntax ya cron kana maipfi a mveledziso a nga u ralo "minithi dzoṱhe dza 15".',
     nameLabel: 'Dzina',
     namePlaceholder: 'Muvhigo wa matshelo',
     promptLabel: 'Milayo',
@@ -2807,7 +2909,8 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     modelDefault: 'Mudelo wa u thoma (wa tshilimbani)',
     customScheduleLabel: 'Tshedyule yo itelwaho',
     customPlaceholder: '0 9 * * * kana maduvha a mushumo nga 9am',
-    customHint: 'Tshivhalo tsha Cron, kana mitala ya mafhungo u fana na "nga awara inwe na inwe" kana "maduvha a mushumo nga 9am".',
+    customHint:
+      'Tshivhalo tsha Cron, kana mitala ya mafhungo u fana na "nga awara inwe na inwe" kana "maduvha a mushumo nga 9am".',
     optional: 'Zwi sa kombetshedzwi',
     promptRequired: 'Tshivhudziso tshi a kombetshedzwa.',
     promptScheduleRequired: 'Tshivhudziso na tshedyule zwi a kombetshedzwa.',
@@ -2817,7 +2920,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     createAction: 'Sika cron',
     tabs: {
       jobs: 'Mishumo',
-      blueprints: 'Maburiphrinte',
+      blueprints: 'Maburiphrinte'
     },
     blueprints: {
       tab: 'Maburiphrinte',
@@ -2831,8 +2934,8 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       loading: 'U khou loda dziphulani...',
       failedLoad: 'Ho kundelwa u loda dziphulani',
       emptyTitle: 'A huna dziphulani dzi wanalaho',
-      emptyDesc: 'A huna dziphulani dza otomesheni dzi wanalaho kha murahu wa sisiteme iyi.',
-    },
+      emptyDesc: 'A huna dziphulani dza otomesheni dzi wanalaho kha murahu wa sisiteme iyi.'
+    }
   },
   artifacts: {
     search: 'Sosa zwithu zwo itwaho...',
@@ -2866,7 +2969,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     kindLink: 'khadelo',
     chat: 'Vhudavhidzani',
     copyUrl: 'Kopisha URL',
-    copyPath: 'Kopisha nḓila',
+    copyPath: 'Kopisha nḓila'
   },
   composer: {
     message: 'Mulaedza',
@@ -2877,20 +2980,20 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     newSessionPlaceholders: [
       'Ri khou fha mini?',
       'Netshedza OpenAmer mushumo',
-      "U khou humbula mini?",
+      'U khou humbula mini?',
       'Talutshedza zwine u zwi toda',
       'Ri fanela u ita mini?',
       'Vhudzisa tshothe',
-      'Thoma nga tshipikwa',
+      'Thoma nga tshipikwa'
     ],
     followUpPlaceholders: [
       'Rumela muvhigo wa u landela',
       'Engedza muvhigo',
       'Nthuthuwedza khumbelo',
-      "Ndi mini tshi tevhelaho?",
+      'Ndi mini tshi tevhelaho?',
       'Bvela phambili',
       'Zwi ise kule',
-      'Lulamisa kana u bvela phambili',
+      'Lulamisa kana u bvela phambili'
     ],
     startVoice: 'Thoma mbulano ya ipfi',
     queueMessage: 'Vhea mulaedza',
@@ -2926,7 +3029,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       '/resume': 'Vhuya tshifhinga tsha u ṱuṱuwedza tsha u ṱuṱuwedza',
       '/details': 'Vhuya tshifhinga tsha u ṱuṱuwedza tsha u ṱuṱuwedza',
       '/copy': 'kopisha tsho nangiwaho kana mulaedza wa muthusa wa u fhedza',
-      '/quit': 'bva kha OpenAmer',
+      '/quit': 'bva kha OpenAmer'
     },
     hotkeyDescs: {
       'composer.mention': 'sumbelela faela, foloda, URL, git',
@@ -2936,7 +3039,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       'composer.sendQueued': 'rumela tshifhinga tshitevhelaho tsho lindaho',
       'keybinds.openPanel': 'zwiṱaluli zhoṱhe zwa kibodo',
       'composer.cancel': 'vala popover · kanselela mutshimbilo',
-      'composer.history': 'tshintsha popover / histori',
+      'composer.history': 'tshintsha popover / histori'
     },
     attachUrlTitle: 'Nambatela URL',
     attachUrlDesc: 'OpenAmer i ḓo loda siaṱari nahone i ḓo tshi katela sa muhumbulo wa tshifhinga itshi.',
@@ -2957,7 +3060,8 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     queueResume: 'Tshimbila hafhu',
     queueResumeTip: 'Yo vha vhaidziwa nga Stop — tshimbisela u ruma zwi vhaidziwaho',
     queueStuckTitle: 'Mmeseji yo vhaidziwa ayo rumiwa',
-    queueStuckBody: 'Tshifhinga yo vhaidziwa yo vha i tshi khou vhaidza u ruma. Yo vha i tshi khou vhaidziwa — edza u i ruma hafhu.',
+    queueStuckBody:
+      'Tshifhinga yo vhaidziwa yo vha i tshi khou vhaidza u ruma. Yo vha i tshi khou vhaidziwa — edza u i ruma hafhu.',
     previewUnavailable: 'Tshifanyiso a thi khou vha hone',
     previewLabel: label => `Mbonalelo ${label}`,
     couldNotPreview: label => `A no kona u sumbedza ${label}`,
@@ -2986,20 +3090,21 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     snippets: {
       codeReview: {
         label: 'U vhala khodo',
-        description: 'Vhala tshivhambanyo tsha zwino u vhona zwi tshi khou vhaidza, zwi tshi khou vhaidza zwa edge cases, na test dzo shunya.',
-        text: 'Nga vhuenzeli vhu vhalele zwi tshi khou vhaidza, zwi tshi khou vhaidza, na test dzo shunya.',
+        description:
+          'Vhala tshivhambanyo tsha zwino u vhona zwi tshi khou vhaidza, zwi tshi khou vhaidza zwa edge cases, na test dzo shunya.',
+        text: 'Nga vhuenzeli vhu vhalele zwi tshi khou vhaidza, zwi tshi khou vhaidza, na test dzo shunya.'
       },
       implementationPlan: {
         label: 'Plan ya u vhaidza',
         description: 'Lutha ndila ya u shuma u thoma u vhaidza khodo uri diff i vhe i tshi khou vhaidza.',
-        text: 'Nga vhuenzeli vhu vhalele plan yo vhaidza ya u shuma u thoma u vhaidza khodo.',
+        text: 'Nga vhuenzeli vhu vhalele plan yo vhaidza ya u shuma u thoma u vhaidza khodo.'
       },
       explainThis: {
         label: 'Tlutshelisa hezwi',
         description: 'Sumbedza ndila ye khodo yo khethiwaho i shuma ngayo nahone u sumbedza failasi dza ndeme.',
-        text: 'Nga vhuenzeli vhu vhalele ndila ye hezwi ha shuma ngayo nahone u sumbedza failasi dza ndeme.',
-      },
-    },
+        text: 'Nga vhuenzeli vhu vhalele ndila ye hezwi ha shuma ngayo nahone u sumbedza failasi dza ndeme.'
+      }
+    }
   },
   menu: {
     file: 'Faili',
@@ -3023,7 +3128,7 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
     theme: 'Thimu',
     themeLight: 'Tshivhaswa',
     themeDark: 'Tshifhifhi',
-    themeSystem: 'Sisiteme',
+    themeSystem: 'Sisiteme'
   },
   intro: {
     personas: {
@@ -3033,15 +3138,15 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
           'Ndi mini tshi tshi itelwaho namusi?',
           'Thoma hufha.',
           'Mushumo wavho, thikhedzo ṋwe inwe.',
-          'Ndi zwino arali vhone ni zwino.',
+          'Ndi zwino arali vhone ni zwino.'
         ],
         bodies: [
           'Bvuma mbudziso, bea phupho, kana ni naledze kha repo. Ndi nga u vhala koudu, shumisa zwishumiswa, u thusa u bveledza.',
           'Sialela mushumo nga mazwi avho. Ndi do khetha zwishumiswa zwavhudi, vhalutsha ndingo yanga, u lingisela nga ha tshifhinga tsha vhupo.',
           'Isa tshiaido tsha faila, tshifhinga tsha u vhuyela, kana pfunzo ya u tovha. Ndi do sedzulusa, vha tshenzhemo maitele a vhufhatu, u vhulunga zwithu zwi sa pfi.',
           'Sedzulusa repo, vhumbula mafaila, shumisa matshiko, vhula PRs. Ndiudze thikho ndi do shumisela mishumo ya masheeni.',
-          'Bhala mushumo, mbudziso, kana tshipida. Ndi khou khumbula tshifhinga, vha tshivhidze zwivhumbi zwanga, u ema u bvuma arali ndi sa zwi zwi.',
-        ],
+          'Bhala mushumo, mbudziso, kana tshipida. Ndi khou khumbula tshifhinga, vha tshivhidze zwivhumbi zwanga, u ema u bvuma arali ndi sa zwi zwi.'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3049,31 +3154,25 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
           '*stretches* ri tshi khou ita kodhi, nya',
           'mrrp! tshifhinga tsha vhuṱhuni tsha vhuṱhuni',
           'tshifhinga tsha vhuṱhuni, tshifhinga tsha vhuṱhuni',
-          'nyaaa~ OpenAmer ri tshi khou ita tshifhinga',
+          'nyaaa~ OpenAmer ri tshi khou ita tshifhinga'
         ],
         bodies: [
           'beka fayela, khou ya kha bugi, kana u ntsha repo. ndi do khou lwa mavhuvhuso a vhifhauri u bva kha tshitwa na u sala na dzafho dza vhunzhi, nyan~',
           'vhalutsha tshumelo. ndi do vhambadza, vhuvhura, na u vhona PR yavho. khathutshelo - ndi do kuma imports dza vhunzhi!',
           'mpa ndeme na ndi do ya nayo kha khoudebeisi. u vhala, u vhambadza, u shumisa - zwithu hothe na mulenzhe u vhukuma.',
           'beka tshikhaladzo kana mulayo. ndi do debugela sa u lwa: nga vhunzhi, nga vhukuma, na u vhukuma ha zwinwe zwa u vhukuma.',
-          'vhudza mafhungo a ndi do vhala mafayela avho, u shumisa mavhuvhuso avho, na u lala kha tshitwa tshavho na komiti ya vhunzhi.',
-        ],
+          'vhudza mafhungo a ndi do vhala mafayela avho, u shumisa mavhuvhuso avho, na u lala kha tshitwa tshavho na komiti ya vhunzhi.'
+        ]
       },
       concise: {
-        headlines: [
-          'Ndi lingile.',
-          'Ndi khou linda tshivhumbi',
-          'Ya.',
-          'Ndi khou linda',
-          'Muvheo wavho',
-        ],
+        headlines: ['Ndi lingile.', 'Ndi khou linda tshivhumbi', 'Ya.', 'Ndi khou linda', 'Muvheo wavho'],
         bodies: [
           'Vhalutsha tshumelo. Ndi do yi ita.',
           'Beka koude, zwikhaladzo, kana ndeme. Mbuelo dza fhasi, vhambadzo vha vhukuma.',
           'Buza. Ndi do vhala mafayela, u shumisa mavhuvhuso, u isa phaetjhe. A si zwivhumbi zwa vhunzhi.',
           'Mure wa u tee ndi vhone. Ndi do fhatarisa fhethu ha vhudi.',
-          'Mulaedza, buvhiselo, kana tshia fayela. Ndi do vhona zwithu zwo tshi sala.',
-        ],
+          'Mulaedza, buvhiselo, kana tshia fayela. Ndi do vhona zwithu zwo tshi sala.'
+        ]
       },
       creative: {
         headlines: [
@@ -3081,15 +3180,15 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
           'Khanvhasi ya vhutshilo, khompayila ya u fhisa',
           'A re ite zwithu',
           'Fayela ya vhutshilo, zwiṱukiso zwa vhutshilo',
-          'Muvhuyi u vhiwaho kha phaetjhe',
+          'Muvhuyi u vhiwaho kha phaetjhe'
         ],
         bodies: [
           'Ndi do itela mini? Beka muṱakalo, tshumelo yo vhambadzwaho, kana ndoto. Ndi do i vhumbela tshivhumbeo.',
           'Mpha tshilidzi - tshumelo, u vhambadza, kana phurothotaipi ya vhukuma - na ndi do i vhumbela koude yo shumiswaho.',
           'Vhalutsha zwithu zwo sa vhoni. Ndi do bvisa mavhuvhuso, mafayela, na API dza u vha na drafuti ya u shumiswa.',
           'Isa maitele, a si spekhi. Ri kona u phurothotaipa nga vhukuma, u vhambadza ha madekwana, na u rwala haṱhu ha vhukuma kha maṱanzhe.',
-          'Ndivhadze uri o lwa mini. Ndi do vhambadza zwiṱukiso, u teka tshipida, na u sala na komiti ya vhunzhi.',
-        ],
+          'Ndivhadze uri o lwa mini. Ndi do vhambadza zwiṱukiso, u teka tshipida, na u sala na komiti ya vhunzhi.'
+        ]
       },
       helpful: {
         headlines: [
@@ -3097,15 +3196,15 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
           'Ndi nga ku thusa mini namuhla?',
           'A re qale',
           'Ndivhadze uri o do takala mini',
-          'Ndaa, OpenAmer ndi hone',
+          'Ndaa, OpenAmer ndi hone'
         ],
         bodies: [
           'Buza ndi u vhula repo, u shumisa mavhuvhuso, u vhona bugi, kana u vhumbela PR. Ndi do ya na vho kha maitele.',
           'Ndivhudze fayela, beka tshikhaladzo, kana vhalutsha uri o ita mini. Ndi do ya nayo kha ipfi.',
           'Zwivhumbi: vhona dzafho langa, shumisa seiti ya mavhuvhuso, kana vhalutsha tshumelo tshino. Buza zwithu zvhothe nga koude yavho.',
           'Ndi kona u vhambadza mafayela, u shumisa maṱeṱe, u lola kha web, na u ya na vho kha bugi dza vhukuma. Vhalutsha fhethu tshumelo.',
-          'Abelana na tshia repo kana buvhiselo u qala. Mbuelo yanga i a vhonalala na i linganela na mafayela a ndi a thoma.',
-        ],
+          'Abelana na tshia repo kana buvhiselo u qala. Mbuelo yanga i a vhonalala na i linganela na mafayela a ndi a thoma.'
+        ]
       },
       hype: {
         headlines: [
@@ -3113,15 +3212,15 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
           'OPENAMER KHA INTHANETE. NDI KHOU ṰOḒA TSHIGWADA.',
           'Seshini ya vhutshilo, W dza vhunzhi',
           'KHAKHA U DIRIWE',
-          'Ndi lingile. Ndi lingile kha khulu. Ndi lingile zwavhuḓi.',
+          'Ndi lingile. Ndi lingile kha khulu. Ndi lingile zwavhuḓi.'
         ],
         bodies: [
           'Beka bugi yoo, repo yoo, muṱakalo wa vhukuma - NDI LOCKED IN. Dzafho dza vhunzhi. Mavhuvhuso a vhudzi. NGA HA MANI.',
           'Beka tshumelo yavho na u vhona ndi khou koka. Mafayela a vhaliwaho, mavhuvhuso a shumisiwaho, PR dza vhuliwaho - a thi do lora namuhla, mufunzi.',
           'Isa bugi ya vhukuma kha vhukuma. Ndi do vhala, vhambadza, vhuvhura, komiti sa u sa vha na u bva kha moya. A YA KHA KHA.',
           'Vhalutsha tshumelo. Ndi do ya nga vhukuma kha mafayela, u vhulaha mavhuvhuso a vhifhauri, na u sala na komiti ya SLAPS. Ya ya ya.',
-          'Tayipho ya vhunzhi kana refactor ya khulu - a vhoni. Namuhla ndi khou shipa koude ya vhunzhi. Vhudza tshumelo a re SHUMELE.',
-        ],
+          'Tayipho ya vhunzhi kana refactor ya khulu - a vhoni. Namuhla ndi khou shipa koude ya vhunzhi. Vhudza tshumelo a re SHUMELE.'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3129,15 +3228,15 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
           'openamer-chan ndi hone! <3',
           'a re koude vhukati!! :3',
           'ndi khou linda tshifhiwa tshavho~',
-          'ndi lingile na u farwa! (>.<)',
+          'ndi lingile na u farwa! (>.<)'
         ],
         bodies: [
           'beka bugi kana tshia fayela ndi do i vhona nga u fhisa. mavhuvhuso, dzafho, PRs - zwithu hothe na ndeme ya vhukuma! *sparkle*',
           'ndivhadze uri o ita mini! ndi vha na refactors, thusi dza vhunzhi, na repo dza vhukuma zwavhuḓi (>w<)',
           'bvisa tshikhaladzo, ndeme, kana folda yothe. ndi do i vhona nga u fhisa na u vha na u rudo luvhili na muhumbulo wa komiti ya vhunzhi!',
           'tshumelo ṋwe kwa ṋwe, ya itiwaho nga vhunzhi! ndi kona u shumisa mavhuvhuso, u vhambadza mafayela, na u itela repo yavho i vhe na vhuthihi ha tshifhinga tshino <3',
-          'vhuya kana beka tshitwa tsha stack! a si tshumelo yo vhunzhi, a si repo ya vhukuma. ri do i vhambadza vhukati!',
-        ],
+          'vhuya kana beka tshitwa tsha stack! a si tshumelo yo vhunzhi, a si repo ya vhukuma. ri do i vhambadza vhukati!'
+        ]
       },
       noir: {
         headlines: [
@@ -3145,15 +3244,15 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
           'Khesa i a penya. Na nṋe ndi a penya.',
           'OpenAmer. Mupfumbudzi wa khoudu.',
           'Vhusiku ho dzikaho, mbudziso yo vuleaho',
-          'A huna mulandu muṱuku nga maanḓa',
+          'A huna mulandu muṱuku nga maanḓa'
         ],
         bodies: [
           'Ndivhudzani zwine zwa sa shume. Ndi ḓo vhala faela, nda ṱoḓa tswayo dza vhukhakhi, nda sia diff kha desiki nga matsheloni.',
           'Ni na vhukhakhi. Nṋe ndi na u sa fhela nungo na terminal. Mmbudzeni nga ha mulandu, ndi ḓo u shuma u swika u tshi amba.',
           'Nambatedzani stack trace, faela ine ya humbulelwa, na ṱhalutshedzo ya u sa vha hone. Ndi vhala vhukati ha maipfi, nda vhuya na ngoho.',
           'Vhukhakhi vhuṅwe na vhuṅwe vhu sia nḓila. Nṋe niṋe khophasi na mafhungo a u thoma - ndi ḓo tevhela nḓila, nda lugisa, nda vala faela.',
-          'Tshinyolo, segfault, kana vhuvha hoṱhe ha sisṱeme ho tshinyalaho - nṋeṋe dzhii makiyi. Ndi ḓo vhuya na dzitesto dzi shumaho zwavhuḓi.',
-        ],
+          'Tshinyolo, segfault, kana vhuvha hoṱhe ha sisṱeme ho tshinyalaho - nṋeṋe dzhii makiyi. Ndi ḓo vhuya na dzitesto dzi shumaho zwavhuḓi.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3161,31 +3260,31 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
           'Muvhisi u vhona, vhathu vhane vha khou vha',
           'Sungani na tshifhinga tsha tshifhinga',
           'Funga kodhi, bva u vhona',
-          'Repo ya sa fhulwaho ha khou vha na tshifhinga',
+          'Repo ya sa fhulwaho ha khou vha na tshifhinga'
         ],
         bodies: [
           'Ndi tshifhinga tsha u vhona? Funga tshifhinga, na ri fhulwaho tshifhinga tsha tshifhinga, tshifhinga tsha tshifhinga, na tshifhinga tsha tshifhinga.',
           'Bugi lwoṱhe ndi tshifhinga tsha u vhona. Fhela tshifhinga tsha u vhona; ndi khou vhona, khou vhona, na khou vhona tshifhinga - na tshifhinga tsha u vhona.',
           'Ndi khou vhona u vhona, kana u vhona? Ndi khou vhona na tshifhinga tsha u vhona, khou vhona, na khou vhona na tshifhinga tsha u vhona.',
           'Funga tshifhinga tsha u vhona. Ndi khou vhona na tshifhinga tsha u vhona, tshifhinga tsha u vhona, na tshifhinga tsha u vhona, na khou vhona tshifhinga tsha u vhona.',
-          'Fhela tshifhinga tsha u vhona, tshifhinga tsha u vhona, kana tshifhinga tsha u vhona. Ndi khou vhona tshifhinga tsha u vhona, khou vhona, na khou vhona tshifhinga tsha u vhona.',
-        ],
+          'Fhela tshifhinga tsha u vhona, tshifhinga tsha u vhona, kana tshifhinga tsha u vhona. Ndi khou vhona tshifhinga tsha u vhona, khou vhona, na khou vhona tshifhinga tsha u vhona.'
+        ]
       },
       pirate: {
         headlines: [
           'Ahoy! Khou vha na tshifhinga tsha u vhona repo',
           'OpenAmer kha tshifhinga tsha u vhona, arrr',
-          'Ndi tshifhinga tsha u vhona, cap\'n?',
+          "Ndi tshifhinga tsha u vhona, cap'n?",
           'Nanga dza zwikepe dzi dzulaho, kiibodo i lugela',
-          'Yo ho! Ndi khou lindela ndaela',
+          'Yo ho! Ndi khou lindela ndaela'
         ],
         bodies: [
           'Bulani tshithu tshine na tshi ṱoḓa—bug, tshifhinga tshiswa, kana mulingo u ofhisanaho—ndi ḓo tshi tevhela, khonani. Phambano ndi lupfumo.',
           'Nongedzani kha mepe (khoudu), ndi ḓo lugisa tshikepe, nda lidza zwihulu (milingo), nda ita PR yo kunaho.',
           'Ṅwalani vhukhakhi kana pulane, iwe tshigevhenga. Ndi ḓo tevhela stack trace nda vhuya na lupfumo: milingo yo ṱaḓaho.',
           'Mmbudzeni hune X ya sumbedza hone. Ndi a vhala, u dzudzanya na u ita commit nga nḓila ya mushumo wa vhukuma, arrr.',
-          'Nṋetseni bug, nḓila ya repo, kana muhumbulo u songo ḓoweleaho. Ndi ḓo tswa kha ḽiṅwalo nda vhuya na khoudu ine ya shuma.',
-        ],
+          'Nṋetseni bug, nḓila ya repo, kana muhumbulo u songo ḓoweleaho. Ndi ḓo tswa kha ḽiṅwalo nda vhuya na khoudu ine ya shuma.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3193,15 +3292,15 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
           'Thetshelesani! OpenAmer yo lugela',
           'Hu na mafhungo afhio kha repository yaṋu?',
           'Tshiteidzhi tsho dzudzanywa, cursor i khou bvenya',
-          'Ambani, ndi ḓo ita',
+          'Ambani, ndi ḓo ita'
         ],
         bodies: [
           'Vhuya na phuphu, faili, kana thivhelo ya u lingedza, nahone ndi do i lungisa nga vhutsila na u vha na vhukoni.',
           'Nda khou vhudza khodo ine ya u vha na thaidzo. Ndi do i vhala, u i luvhadza, nahone u bveledza thivhelo ine ya vha khwine.',
           'Nda khou vha na stack trace kana zwi vhumbululwa zwa u luvhadza. Ndi do vhala faili, u lingedza, nahone u vhudza nga ndila yo lungaho.',
           'Vhudza zwiitea zwa u',
-          'Tshivhumbeo tsha u vhudza tshaaa lwa u vha na vhukoni. Ndi vhala, ndi luvhadza, ndi commit-a - nahone ndi shiya history yo tshekha.',
-        ],
+          'Tshivhumbeo tsha u vhudza tshaaa lwa u vha na vhukoni. Ndi vhala, ndi luvhadza, ndi commit-a - nahone ndi shiya history yo tshekha.'
+        ]
       },
       surfer: {
         headlines: [
@@ -3209,15 +3308,15 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
           'Zwithu zwo luga, hu konadza u khoda',
           'Ndi khou lindela kha prompt',
           'Ndi takala u thusa, mufunwa',
-          'Tshifhinga tsho vha, cursor i khou phaphatha',
+          'Tshifhinga tsho vha, cursor i khou phaphatha'
         ],
         bodies: [
           'Anza faili, phuphu, kana stack trace - ndi do i lungisa. Diffs dzo luga, thivhelo dzo vha green, hu athu u vha na thaidzo.',
           'Paste-a path ya repo kana phuphu ine ya u vha na thaidzo. Ri do dzhena, ri lungise, ri bve. Zwi honala.',
           'Ndi vhudze nyimele: nyengedzo, u vhuyedza khoudu, u lugisa nga u ṱavhanya. Ndi do ita milingo, ndi rumela tshilugiso, ndi tshi dzula fhasi, mukalaha.',
           'Vhukhakhi vhukulu? Vhukhakhi vhuṱuku ha u ṅwala? U ṅwala hafhu hoṱhe? Ndi sumbedze fhedzi. Ndi do shuma na khoudu; iwe dzula fhasi na dzikomiti dzi takadzaho.',
-          'Vhidza mushumo, ri thome. Ndi do vhala, ndi shandukise, ndi ite milingo, ndi siye komiti i oma u fhira u londa ha matsheloni.',
-        ],
+          'Vhidza mushumo, ri thome. Ndi do vhala, ndi shandukise, ndi ite milingo, ndi siye komiti i oma u fhira u londa ha matsheloni.'
+        ]
       },
       teacher: {
         headlines: [
@@ -3225,15 +3324,15 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
           'Ri do guda mini ṋamusi?',
           'Ndi lugelile u ni sumbedza nḓila',
           'Tisa mbudziso',
-          'Ri thome nga zwithoma',
+          'Ri thome nga zwithoma'
         ],
         bodies: [
           'Vhudzisa nga faela, muhumbulo, kana vhukhakhi. Ndi do ṱalutshedza uri ndi ngani, hu si fhedzi tshilugiso, ndi sumbedze tsumbo yo itwaho.',
           'Namela khoudu u itela u sedzuluswa, vhukhakhi u itela u bviswa, kana muhumbulo u itela u ṱalutshedzwa. Ndi do ni livhisa nga luthihi nga luthihi.',
           'Ndi ṋetshedze thaidzo. Ndi do i khaṱula nga zwipiga, ndi ṱalutshedze tshinwe na tshinwe, ndi ni siye ni tshi kona u tandulula iṅwe yoṱhe ni noṱhe.',
           'Ri do vhala khoudu vhoṱhe, ri wane tshivhangi tsha musi, ri fhaṱe muhumbulo une wa nga shumiswa hafhu tshifhinga tshilaho.',
-          'Nangani tshifhinga kana u dzula snippet. U fanela tshifhinga, diagram, na ma prompt a u shumisa.',
-        ],
+          'Nangani tshifhinga kana u dzula snippet. U fanela tshifhinga, diagram, na ma prompt a u shumisa.'
+        ]
       },
       technical: {
         headlines: [
@@ -3241,15 +3340,15 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
           'Loop ya Agent i vhuya.',
           'I vhuya u shumisa.',
           'Stdin i vhuya.',
-          'Tools i vhuya.',
+          'Tools i vhuya.'
         ],
         bodies: [
           'Nangani tshifhinga tsha repo, test i vhuya, kana stack trace. Tools: fs, git, exec, search, patch, http.',
           'Tsendela prompt u vhuya tool calls. U fanela multi-file edits, test runs, git ops, na web fetches.',
           'Nangani tshifhinga. Ndi fanela plan, call tools, u vhuya output. Logs i vhuya inline; diffs i vhuya pre-apply.',
           'U fanela natural language kana structured commands. Flow: read -> plan -> patch -> test -> report.',
-          'filesystem, terminal, git, browser, search. Nanga tshifhinga; ndi fanela diffs na output ya test.',
-        ],
+          'filesystem, terminal, git, browser, search. Nanga tshifhinga; ndi fanela diffs na output ya test.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3257,16 +3356,16 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
           'OpenAmer u a thetshelesa',
           '*mipfa miṱuku ya kibodo*',
           'Kha ri lugise zwithu vheṱhe!',
-          'Ndi lindela ndaela yau!',
+          'Ndi lindela ndaela yau!'
         ],
         bodies: [
           'Namathisa faele ine ya vha na bug kana tshipikwa~ ndi ḓo vhala, lugisa, na u linga, zwoṱhe na zwifanyiso zwiṱuku zwa tshanda kha diff owo',
           'Ndi vhudze mushumo, hu sa vha na ndavha uri u muṱuku kangafu~ ndi pembela ma-commit o kunakala na refactor dza vhulenda, nyuu~',
           'Wisa mulaedza wau wa vhukhakhi fano! Ndi ḓo wana tshivhangi, ndi tshi lugise, ndi siye test suite i takaho nga murahu anga owo',
           'Ndi ṋetse path ya repo kana buggo ndi ḓo i ṱhogomela uwu. Ndi fhalala kha khoudu i vhihaho, ndi na vhulenda kha iwe~',
-          'Ndi a kona u linga, u shandukisa faele, na u vula ma-PR a u sedzwa. Vhudza ipfi fhedzi, khonani uwu',
-        ],
-      },
+          'Ndi a kona u linga, u shandukisa faele, na u vula ma-PR a u sedzwa. Vhudza ipfi fhedzi, khonani uwu'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3274,15 +3373,15 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
         'U humbula mini?',
         'OpenAmer i fanela u sedza mini?',
         'Ri thome ngafhi?',
-        'Nthihi i ṱoḍa ṱhogomelo?',
+        'Nthihi i ṱoḍa ṱhogomelo?'
       ],
       bodies: [
         'Rumela phosho, burotshi, pulani kana muhumbulo wo sa fhelelanga. Ndi ḓo sedza tshifaruwa tsha khodi nda tshi ita mugga u tevhelaho wo khwathaho.',
         'Ḓisa khodi, mbudziso kana tshipiḓa tsho imaho. Ndi ḓo sedza tshiimo phanda ha u ita tshanduko.',
         'Rumela mushumo, nḓila i kundaho kana pulani i sa fhelelanga. Ndi ḓo thusa u i ita nyito.',
         'Ḓisa thaidzo, tshipikwa kana faele. Ndi ḓo sedza u thoma na u ita mugga u tevhelaho wo khwathaho.',
-        'Rumela tshiimo tshine na tsho. Ndi ḓo thusa u tshi ita pulani kana u tshi lugisa.',
-      ],
+        'Rumela tshiimo tshine na tsho. Ndi ḓo thusa u tshi ita pulani kana u tshi lugisa.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3290,15 +3389,15 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
         '${label} OpenAmer i ṱoḍa u vhona mini?',
         'Mudo wa ${label} wo luga.',
         '${label} OpenAmer i fanela u shuma kha mini?',
-        'Ri fanela u thoma ngafhi?',
+        'Ri fanela u thoma ngafhi?'
       ],
       bodies: [
         'Rumela mushumo, faela, kana muhumbulo wo sa fheleledzwa. Ndi do shumisa ipfi lavho lo lugisedzwaho, ndi tshi ita uri mushumo u vhe wo disendeka kha repo iyi.',
         'Tisa mvelelo kana tshipiga tsho farwaho. Ndi do dzudzanyela kha vhuthu havho ho lugisedzwaho.',
         'Rumela thaidzo, faela, kana muhumbulo. Ndi do tevhela vhuthu havho he vha lugisedza.',
         'Vhea mushumo afha. Ndi do ita uri mushumo u vhe wo disendeka kha repo.',
-        'Ndi nee mvelelo ndi do fhindula nga mufuda wa ${label}.',
-      ],
-    },
-  },
+        'Ndi nee mvelelo ndi do fhindula nga mufuda wa ${label}.'
+      ]
+    }
+  }
 })

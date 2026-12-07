@@ -13,7 +13,7 @@ export const ku = defineLocale({
       profiles: 'Profîl',
       session: 'Danişîn',
       navigation: 'Navîgasyon',
-      view: 'Dîtin',
+      view: 'Dîtin'
     },
     actions: {
       'keybinds.openPanel': 'Kurtbirrên klavyeyê veke',
@@ -88,11 +88,11 @@ export const ku = defineLocale({
       'composer.steer': 'Guhertina gava xebatê rêxistin',
       'composer.queue': 'Peyamê li ser rêzê bike',
       'composer.sendQueued': 'Gava din ya li ser rêzê bişîne',
-      'composer.mention': 'Pelên, peldankên, URL\'ên referansê',
+      'composer.mention': "Pelên, peldankên, URL'ên referansê",
       'composer.slash': 'Paletê fermanên slash',
       'composer.help': 'Alîkarîya kurt',
       'composer.history': 'Popover / dîroka bi cîhê xwe biguherîne',
-      'composer.cancel': 'Popoverê bigire · xebatê betalkirin',
+      'composer.cancel': 'Popoverê bigire · xebatê betalkirin'
     },
     title: 'Kurtkên klavye',
     subtitle: open => `Klik kurtek bike da ku wê nû ve bike · ${open} vê panelê nû ve dike.`,
@@ -101,7 +101,7 @@ export const ku = defineLocale({
     reset: 'Reset bo sereke',
     resetAll: 'Reset hemû',
     pressKey: 'Tikîne keyek…',
-    conflictWith: label => `Hêjî girêdayî ye bi “${label}”`,
+    conflictWith: label => `Hêjî girêdayî ye bi “${label}”`
   },
   settings: {
     gateway: {
@@ -109,9 +109,11 @@ export const ku = defineLocale({
       authTitle: 'Nasname',
       authSignedInPassword: 'Vê girêdanê navê bikarhêner û şîfre tê bikar anîn. Têketî yî; seansê bi xwe nûve dibe.',
       authSignedInOauth: 'Vê girêdanê OAuth tê bikar anîn. Têketî yî; seansê bi xwe nûve dibe.',
-      authNeedsPassword: 'Vê girêdanê navê bikarhêner û şîfre tê bikar anîn. Têketin bo destûrê danê vê sepanê desktop.',
+      authNeedsPassword:
+        'Vê girêdanê navê bikarhêner û şîfre tê bikar anîn. Têketin bo destûrê danê vê sepanê desktop.',
       tokenTitle: 'Tokena seansê',
-      tokenDesc: 'Tokena seansê dashboardê ku ji bo REST û WebSocket tê bikar anîn. Vê vala bixe da ku tokena tomarkirî bimîne.',
+      tokenDesc:
+        'Tokena seansê dashboardê ku ji bo REST û WebSocket tê bikar anîn. Vê vala bixe da ku tokena tomarkirî bimîne.',
       savedToken: 'tomarkirî',
       pasteSessionToken: 'Tokena seansê binivîse',
       testRemote: 'Dûr test bike',
@@ -140,8 +142,10 @@ export const ku = defineLocale({
       applyFailed: 'Mîhengên dergehê nehatin sepandin.',
       saveFailed: 'Mîhengên dergehê nehatin tomarkirin',
       sshTitle: 'Bi SSH girêbide',
-      sshDesc: 'OpenAmer li ser dûr bi SSH tê destpêkirin û ber bi vê sepanê ve tê tunelkirin — ne hewce ye hûn tiştekî bidin destpêkirin an eşkere bikin. Pêdivî bi gihîştina SSH ya bi kilît a xebatkar a bo mêvandar heye.',
-      sshTrustHint: 'Kilîta mêvandar a yekem ku tê pêşkêşkirin tê pêbawer kirin û tê qefaltin; guhertinên paşê bi awayekî ewle têk diçin.',
+      sshDesc:
+        'OpenAmer li ser dûr bi SSH tê destpêkirin û ber bi vê sepanê ve tê tunelkirin — ne hewce ye hûn tiştekî bidin destpêkirin an eşkere bikin. Pêdivî bi gihîştina SSH ya bi kilît a xebatkar a bo mêvandar heye.',
+      sshTrustHint:
+        'Kilîta mêvandar a yekem ku tê pêşkêşkirin tê pêbawer kirin û tê qefaltin; guhertinên paşê bi awayekî ewle têk diçin.',
       sshHostTitle: 'Mêvandar',
       sshHostDesc: 'user@host, an jî aliasek Mêvandar ji ~/.ssh/config.',
       sshHostPick: 'Mêvandarek hilbijêre…',
@@ -163,10 +167,14 @@ export const ku = defineLocale({
       sshButtonsHint: 'Tomarkirin di destpêka din de tê sepandin. Girêdan niha ji nû ve girêdide.',
       sshIncompleteHost: 'Berî girêdanê mêvandarek SSH binivîse.',
       sshErrUnreachable: 'Nikarî bi SSH bigihîjî wê hostê. Host, port û tora xwe kontrol bike.',
-      sshErrAuth: 'Rastandina SSH têk çû. Kilîda xwe têxe ssh-agent (ssh-add) an IdentityFile di ~/.ssh/config de destnîşan bike — OpenAmer ssh bi awayek ne-interaktîf dimeşîne.',
-      sshErrHostKey: 'Kilîda hostê ji girêdana dawî ve GUHERÎYE. Piştrast bike ku ev li bendê ye, paşê ssh-keygen -R <host> bimeşîne û dîsa girêbide.',
-      sshErrNotInstalled: 'OpenAmer li ser hosta dûr nehatiye sazkirin. Li wir saz bike (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) an rêça OpenAmer destnîşan bike.',
-      sshErrPlatform: 'Platforma dûr nayê piştgirîkirin. Moda SSH ya OpenAmer Desktop hostên dûr ên Linux, macOS û Windows piştgirî dike.',
+      sshErrAuth:
+        'Rastandina SSH têk çû. Kilîda xwe têxe ssh-agent (ssh-add) an IdentityFile di ~/.ssh/config de destnîşan bike — OpenAmer ssh bi awayek ne-interaktîf dimeşîne.',
+      sshErrHostKey:
+        'Kilîda hostê ji girêdana dawî ve GUHERÎYE. Piştrast bike ku ev li bendê ye, paşê ssh-keygen -R <host> bimeşîne û dîsa girêbide.',
+      sshErrNotInstalled:
+        'OpenAmer li ser hosta dûr nehatiye sazkirin. Li wir saz bike (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) an rêça OpenAmer destnîşan bike.',
+      sshErrPlatform:
+        'Platforma dûr nayê piştgirîkirin. Moda SSH ya OpenAmer Desktop hostên dûr ên Linux, macOS û Windows piştgirî dike.',
       sshErrTimeout: 'Girêdana SSH bi demê re qediya. Dibe ku host negihîştbar be an di xewê de be.',
       sshErrUpdateRequired: 'Berî ku bi Desktop SSH girêbidî, OpenAmer li ser hosta dûr nûve bike.',
       sshErrUnknown: 'Girêdana SSH têk çû.',
@@ -175,21 +183,25 @@ export const ku = defineLocale({
       unavailableDesc: 'Pira IPC ya sermaseyê mîhenên dergehê eşkere nake.',
       title: 'Girêdana Dergehê',
       envOverride: 'serdestiya env',
-      intro: 'OpenAmer Desktop bi xwerû dergehê xwe yê herêmî dest pê dike. Dema ku tu bixwazî ev sepan paşperdeya OpenAmer ya berê dimeşe li ser makîneyek din an li paş proxyeke ewledar kontrol bike, dergehê dûr bikar bîne. Profîlekê li jêr hilbijêre da ku mêvandarê wê yê dûr ê xwe bistîne.',
+      intro:
+        'OpenAmer Desktop bi xwerû dergehê xwe yê herêmî dest pê dike. Dema ku tu bixwazî ev sepan paşperdeya OpenAmer ya berê dimeşe li ser makîneyek din an li paş proxyeke ewledar kontrol bike, dergehê dûr bikar bîne. Profîlekê li jêr hilbijêre da ku mêvandarê wê yê dûr ê xwe bistîne.',
       appliesTo: 'Ji bo',
       allProfiles: 'Hemû profîl',
       defaultConnection: 'Girêdana xwerû ji bo her profîlê ku serdestiya wê ya xwe tune.',
       envOverrideTitle: 'Guherbarên jîngehê vê danişîna sermaseyê kontrol dikin.',
-      envOverrideDesc: 'OPENAMER_DESKTOP_REMOTE_URL û OPENAMER_DESKTOP_REMOTE_TOKEN nehêle sazkirî da ku mîhenga tomarkirî ya li jêr bikar bîne.',
-      profileConnection: profile => `Pêwendî tenê di demekê de hatiye bikaranîn ka “${profile}” profilî aktif be. Hêlbîjêre Bikarî anî geytê sereke ji bo jêbirina wê yê zêdekirî.`,
+      envOverrideDesc:
+        'OPENAMER_DESKTOP_REMOTE_URL û OPENAMER_DESKTOP_REMOTE_TOKEN nehêle sazkirî da ku mîhenga tomarkirî ya li jêr bikar bîne.',
+      profileConnection: profile =>
+        `Pêwendî tenê di demekê de hatiye bikaranîn ka “${profile}” profilî aktif be. Hêlbîjêre Bikarî anî geytê sereke ji bo jêbirina wê yê zêdekirî.`,
       modeTitle: 'Moda girêdanê',
       localTitle: 'Dergehê herêmî',
       localDesc: 'Backendek taybet a OpenAmer li localhost dest pê bike. Ev ya standard e û bê înternetê dixebite.',
       inheritTitle: 'Dergehê standard bikar bîne',
-      inheritDesc: "Destwerdana vê profîlê rake û girêdana standard bikar bîne.",
+      inheritDesc: 'Destwerdana vê profîlê rake û girêdana standard bikar bîne.',
       remoteTitle: 'Dergehê dûr',
       remoteDesc: 'Vê qalikê sermaseyê bi backendeke dûr a OpenAmer ve girêde.',
-      remoteAuthHint: 'Dergehên mêvandar OAuth an navê bikarhêner û şîfreyê bikar tînin; yên xwe-mêvandar dikarin tokena danişînê bikar bînin.',
+      remoteAuthHint:
+        'Dergehên mêvandar OAuth an navê bikarhêner û şîfreyê bikar tînin; yên xwe-mêvandar dikarin tokena danişînê bikar bînin.',
       cloudTitle: 'Ewra OpenAmer',
       cloudDesc: 'Carekê bikeve OpenAmer Cloud û ji ajanên hesabê xwe hilbijêre — hewce nake URLê bizeliqîne.',
       cloudSignInTitle: 'Ewra OpenAmer',
@@ -206,7 +218,7 @@ export const ku = defineLocale({
       cloudNoAgents: {
         before: 'Agent tune li hesabê te. Yek çêke di ',
         linkText: 'Portalê OpenAmer',
-        after: ' , paşê nûve bike.',
+        after: ' , paşê nûve bike.'
       },
       cloudRefresh: 'Nûve bike',
       cloudConnect: 'Girêdayî',
@@ -224,19 +236,21 @@ export const ku = defineLocale({
       remoteUrlTitle: 'URL ya dûr',
       remoteUrlDesc: 'URL ya bingehîn bo backendê dashboardê dûr. Prefîxên rêjeya piştgirî dikin, mînak /openamer.',
       probing: 'Çawa girêdana vê girêdanê tê nas kirinê kontrol dike…',
-      probeError: 'Nekaribû vê girêdanê bigere. URL kontrol bike — rêbaza nasnameyê dê diyar bibe dema ku bersivê dide.',
+      probeError:
+        'Nekaribû vê girêdanê bigere. URL kontrol bike — rêbaza nasnameyê dê diyar bibe dema ku bersivê dide.',
       signedIn: 'Têketî',
       signIn: 'Têketin',
       signInWith: provider => `Têketin bi ${provider}`,
-      authNeedsOauth: provider => `Vê girêdanê OAuth tê bikar anîn. Têketin bi ${provider} bo destûrê danê vê sepanê desktop.`,
+      authNeedsOauth: provider =>
+        `Vê girêdanê OAuth tê bikar anîn. Têketin bi ${provider} bo destûrê danê vê sepanê desktop.`,
       existingToken: value => `Tokena heyî ${value}`,
       connectedTo: (baseUrl, version) => `Têkildarî bi ${baseUrl}${version ? ` · OpenAmer ${version}` : ''}`,
-      sshReachable: (host, platform) => `Gihîştî: ${host} (${platform}) — OpenAmer hat dîtin`,
+      sshReachable: (host, platform) => `Gihîştî: ${host} (${platform}) — OpenAmer hat dîtin`
     },
     keys: {
       loading: 'Kilîdên API û agahiyên têketinê têne barkirin...',
       failedLoad: 'Kilîdên API nehatin barkirin.',
-      empty: 'Di vê kategoriyê de hîn tiştek nehatiye mîhengkirin.',
+      empty: 'Di vê kategoriyê de hîn tiştek nehatiye mîhengkirin.'
     },
     mcp: {
       loading: 'Serverên MCP têne barkirin...',
@@ -262,7 +276,7 @@ export const ku = defineLocale({
       disabled: 'neçalak',
       editServer: 'Serverê biguherîne',
       name: 'Nav',
-      serverJson: 'JSON\'a serverê',
+      serverJson: "JSON'a serverê",
       remove: 'Rake',
       saveServer: 'Serverê tomar bike',
       test: 'Girêdanê biceribîne',
@@ -288,7 +302,8 @@ export const ku = defineLocale({
       catalogInstallFailed: name => `Sazkirina ${name} bi ser neket`,
       catalogEnvPrompt: name => `${name} agahiyên têketinê dixwaze`,
       catalogEnvRequired: 'Berî sazkirinê nirxên pêwîst dagirin.',
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} çalak e`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} çalak e`,
       statusConnecting: 'Tê girêdan…',
       statusNeedsAuth: 'Piştrastkirina nasnameyê pêwîst e',
       statusError: 'Çewtî',
@@ -301,7 +316,7 @@ export const ku = defineLocale({
       unsavedConnect: 'Nehatiye tomarkirin — ji bo girêdanê mcp.json tomar bike.',
       enableTool: tool => `${tool} çalak bike`,
       disableTool: tool => `${tool} neçalak bike`,
-      noOutput: 'Hê derketin tune ye.',
+      noOutput: 'Hê derketin tune ye.'
     },
     config: {
       none: 'Tiştek nîne',
@@ -317,7 +332,8 @@ export const ku = defineLocale({
       imported: 'Veavakirin hat îtxal kirin',
       invalidJson: 'JSON ya veavakirinê nederbasdar e',
       keepAwakeTitle: 'Komputerê hişyar bihêle',
-      keepAwakeDesc: 'Vê makînê nehêle bikeve xewê da ku xebitên dirêj an şevê berdewam bikin. Dîmend dîsa jî dikare tarî bibe.',
+      keepAwakeDesc:
+        'Vê makînê nehêle bikeve xewê da ku xebitên dirêj an şevê berdewam bikin. Dîmend dîsa jî dikare tarî bibe.'
     },
     credentials: {
       pasteKey: 'Mifteyê bizeliqîne',
@@ -327,7 +343,7 @@ export const ku = defineLocale({
       remove: 'Rake',
       getKey: 'Mifteyekê bistîne',
       saving: 'Tê tomarkirin',
-      pasteLabelKey: label => `Lêzêde kirin ${label} kilîd`,
+      pasteLabelKey: label => `Lêzêde kirin ${label} kilîd`
     },
     envActions: {
       credentialActions: 'Kiryarên nasnameyê',
@@ -338,7 +354,7 @@ export const ku = defineLocale({
       replace: 'Biguherîne',
       set: 'Saz bike',
       clear: 'Paqij bike',
-      actionsFor: label => `Aksiyonan ji bo ${label}`,
+      actionsFor: label => `Aksiyonan ji bo ${label}`
     },
     providers: {
       disconnectInTerminal: 'Qutkirin (fermana rakirinê di terminalê de dimeşîne)',
@@ -348,12 +364,13 @@ export const ku = defineLocale({
       noKeysMatch: 'Çu pêşkêşker li gor lêgerîna te nîne.',
       localEndpoint: {
         title: 'Xala sepanê ya herêmî / taybet',
-        description: 'OpenAmer berê xwe bide her xala sepanê ya li gor OpenAI (Zyphra, vLLM, llama.cpp, Ollama, hwd).',
+        description: 'OpenAmer berê xwe bide her xala sepanê ya li gor OpenAI (Zyphra, vLLM, llama.cpp, Ollama, hwd).'
       },
       loading: 'Pêşkêşker têne barkirin...',
       connectAccount: 'Hesabekê girêbide',
       haveApiKey: 'Li şûna wê mifteyeke API heye?',
-      intro: 'Bi abonetiya xwe têkeve — ne hewce ye ku mifteyeke API kopî bikî. OpenAmer têketina bi gerokê ji bo te, li vir di sepanê de pêk tîne.',
+      intro:
+        'Bi abonetiya xwe têkeve — ne hewce ye ku mifteyeke API kopî bikî. OpenAmer têketina bi gerokê ji bo te, li vir di sepanê de pêk tîne.',
       connected: 'Girêdayî',
       collapse: 'Biçûk bike',
       connectAnother: 'Pêşkêşkarekî din girêbide',
@@ -362,10 +379,11 @@ export const ku = defineLocale({
       removeConfirm: provider => `${provider} jê bibe?`,
       removeExternalGeneric: provider => `${provider} bi CLI ya xwe tê birêvebirin — wê li wir jê bibe.`,
       removeKeyManaged: provider => `${provider} bi mifteya API hatiye mîhengkirin. Wê ji Mifteyên API jê bibe.`,
-      removeTerminalConfirm: (provider, command) => `Girêdana ${provider} qut bike? Ev "${command}" di termînalê de dimeşîne da ku agahiya nasnameyê paqij bike.`,
+      removeTerminalConfirm: (provider, command) =>
+        `Girêdana ${provider} qut bike? Ev "${command}" di termînalê de dimeşîne da ku agahiya nasnameyê paqij bike.`,
       removeTerminalRunning: provider => `Qutkirina girêdana ${provider} di termînalê de tê meşandin…`,
       removedMessage: provider => `${provider} hat jêbirin.`,
-      failedRemove: provider => `${provider} nehat jêbirin`,
+      failedRemove: provider => `${provider} nehat jêbirin`
     },
     sessions: {
       loading: 'Seansên arşîvkirî têne barkirin…',
@@ -376,12 +394,14 @@ export const ku = defineLocale({
       deletePermanently: 'Bi temamî jê bibe',
       restored: 'Hat vegerandin',
       autoArchiveTitle: 'Sohbetên kevn bixweber arşîv bike',
-      autoArchiveDesc: 'Sohbetên ku demeke dirêj dest pê nekirine bixweber arşîv bike. Sohbetên hatine sabitkirin qet nayên arşîvkirin, û tiştek nayê jêbirin — sohbetên arşîvkirî tenê têne vir.',
+      autoArchiveDesc:
+        'Sohbetên ku demeke dirêj dest pê nekirine bixweber arşîv bike. Sohbetên hatine sabitkirin qet nayên arşîvkirin, û tiştek nayê jêbirin — sohbetên arşîvkirî tenê têne vir.',
       autoArchiveDaysLabel: 'Arşîv bike piştî',
       autoArchiveDaysUnit: 'rojên bêçalakiyê',
       autoArchiveFailed: 'Arşîva xweber nehat nûvekirin',
       defaultDirTitle: 'Peldanka projeyê ya standard',
-      defaultDirDesc: 'Seansên nû di vê peldankê de dest pê dikin heya ku tu yekî din hilbijêrî. Ji bo bikaranîna peldanka malê wê vala bihêle.',
+      defaultDirDesc:
+        'Seansên nû di vê peldankê de dest pê dikin heya ku tu yekî din hilbijêrî. Ji bo bikaranîna peldanka malê wê vala bihêle.',
       change: 'Biguhêre',
       choose: 'Hilbijêre',
       clear: 'Paqij bike',
@@ -391,11 +411,13 @@ export const ku = defineLocale({
       deleteFailed: 'Jêbirin bi ser neket',
       updateDirFailed: 'Peldanka standard nehat nûvekirin',
       clearDirFailed: 'Peldanka standard nehat paqijkirin',
-      archivedIntro: 'Sohbetên arşîvkirî ji kêleka aliyê têne veşartin lê hemû peyamên xwe diparêzin. Ji bo arşîvkirinê Ctrl/⌘-click li sohbetekê di kêleka aliyê de bike.',
-      defaultDirUpdated: 'Peldanka projeyê ya standard hat nûvekirin — ji bo bandor bike sohbeteke nû dest pê bike (Ctrl/⌘+N)',
+      archivedIntro:
+        'Sohbetên arşîvkirî ji kêleka aliyê têne veşartin lê hemû peyamên xwe diparêzin. Ji bo arşîvkirinê Ctrl/⌘-click li sohbetekê di kêleka aliyê de bike.',
+      defaultDirUpdated:
+        'Peldanka projeyê ya standard hat nûvekirin — ji bo bandor bike sohbeteke nû dest pê bike (Ctrl/⌘+N)',
       messages: count => `${count} ${count === 1 ? 'message' : 'messages'}`,
       deleteConfirm: title => `"${title}" bi awayekî mayînde jê bibe? Ev nayê vegerandin.`,
-      defaultsTo: label => `Nirxa berdest ${label} e.`,
+      defaultsTo: label => `Nirxa berdest ${label} e.`
     },
     toolsets: {
       loadingConfig: 'Sazkarî tê barkirin',
@@ -413,20 +435,23 @@ export const ku = defineLocale({
       removeConfirm: key => `${key} ji .env were rakirin?`,
       selectedMessage: provider => `${provider} niha çalak e.`,
       failedSelect: provider => `Hilbijartina ${provider} bi ser neket`,
-      noProviderOptions: 'Ev koma amûran vebijarkên dabînkeran tune ye — wê çalak bike û ew bi sazkirina te ya heyî re dixebite.',
+      noProviderOptions:
+        'Ev koma amûran vebijarkên dabînkeran tune ye — wê çalak bike û ew bi sazkirina te ya heyî re dixebite.',
       noProviders: 'Niha ji bo vê koma amûran tu dabînker tune ne.',
       ready: 'Amade',
       needsSignIn: 'Têketin pêwîst e',
       needsSetup: 'Sazkirin pêwîst e',
       openamerIncluded: 'Bi abonetiyeke OpenAmer re tê — ji bo çalakkirinê têkevin Portala OpenAmer.',
       openamerAuthNeededTitle: 'Têkevin Portala OpenAmer',
-      openamerAuthNeededMessage: provider => `${provider} hat tomarkirin, lê heta ku hûn nekevin Portala OpenAmer dê çalak nebe.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} hat tomarkirin, lê heta ku hûn nekevin Portala OpenAmer dê çalak nebe.`,
       openamerAuthSignIn: 'Têkevin',
       openamerAuthDoneTitle: 'Portala OpenAmer girêdayî ye',
       openamerAuthDoneMessage: 'Xizmetên paşperdeyê yên abonetiya we niha çalak in.',
       openamerAuthFailed: 'Têketina Portala OpenAmer temam nebû',
       noApiKeyRequired: 'Mifteya API ne hewce ye.',
-      postSetupHint: step => `Ev xizmeta paşperdeyê sazkirineke yekcarî dixwaze (${step}). Li ser vê makîneyê dixebite — dibe ku çend deqîqe bidome.`,
+      postSetupHint: step =>
+        `Ev xizmeta paşperdeyê sazkirineke yekcarî dixwaze (${step}). Li ser vê makîneyê dixebite — dibe ku çend deqîqe bidome.`,
       postSetupInstalledHint: 'Hat sazkirin. Tenê heke tiştek nexebite sazkirinê dîsa bimeşînin.',
       postSetupRun: 'Sazkirinê bimeşînin',
       postSetupRerun: 'Sazkirinê dîsa bimeşînin',
@@ -465,10 +490,11 @@ export const ku = defineLocale({
         unavailable: 'Ne berdest e',
         inUse: 'Di kar de',
         selectedTitle: 'Motor hat hilbijartin',
-        selectedMessage: backend => `Fermanên termînalê êdî bi ${backend} tên darvekirin. Ji bo danişînên nû derbasdar e.`,
+        selectedMessage: backend =>
+          `Fermanên termînalê êdî bi ${backend} tên darvekirin. Ji bo danişînên nû derbasdar e.`,
         failedSelect: backend => `Hilbijartina ${backend} bi ser neket`,
-        needsSetupHint: 'Tu dikarî niha vê paşendê hilbijêrî — heta sazkirin temam nebe, ferman dê têk biçin.',
-      },
+        needsSetupHint: 'Tu dikarî niha vê paşendê hilbijêrî — heta sazkirin temam nebe, ferman dê têk biçin.'
+      }
     },
     closeSettings: 'Mîhengên bigire',
     exportConfig: 'Konfigûrasyona export bike',
@@ -492,66 +518,69 @@ export const ku = defineLocale({
       about: 'Derbarê',
       billing: 'Bîlîng',
       notifications: 'Agahdarî',
-      plugins: 'Plugin\'ên',
+      plugins: "Plugin'ên"
     },
     plugins: {
-      title: 'Plugin\'ên desktop',
-      blurb: 'Extensiyên UI yên ku di vê sepanê de hatine barkirin — bi tevahî bi buildê re têne girtin, an jî di pelê desktop-plugins de hatine danîn (di nav de yên ku OpenAmer nivîs dike). Çalakî kirina wan pluginê di serdema xwe de dibe û di destpêkên nû de jî tê xilas kirin.',
+      title: "Plugin'ên desktop",
+      blurb:
+        'Extensiyên UI yên ku di vê sepanê de hatine barkirin — bi tevahî bi buildê re têne girtin, an jî di pelê desktop-plugins de hatine danîn (di nav de yên ku OpenAmer nivîs dike). Çalakî kirina wan pluginê di serdema xwe de dibe û di destpêkên nû de jî tê xilas kirin.',
       count: n => `${n} sazkirî`,
-      openFolder: 'Pelê plugin\'ên vekin',
+      openFolder: "Pelê plugin'ên vekin",
       rescan: 'Dîsa scan bike',
       reveal: 'Di rêveberê pelan de nîşan bidin',
       enable: 'Çalak bike',
       disable: 'Çalak nebe',
       failed: 'serneket',
-      empty: 'Plugin\'ên desktop hîn têne saz kirin.',
+      empty: "Plugin'ên desktop hîn têne saz kirin.",
       kinds: {
         bundled: 'bi tevahî',
         disk: 'li ser dîskê',
-        runtime: 'demê xebitandinê',
+        runtime: 'demê xebitandinê'
       },
-      manage: 'Plugin\'ên agentê rêvebirin',
+      manage: "Plugin'ên agentê rêvebirin"
     },
     notifications: {
       title: 'Agahdarî',
-      intro: 'Agahdariyên xwecî yên sermaseyê, ji agahdariyên nav-sepanê cuda ne. Ev li ser cîhazê ne — her komputer mîhengên xwe diparêze.',
+      intro:
+        'Agahdariyên xwecî yên sermaseyê, ji agahdariyên nav-sepanê cuda ne. Ev li ser cîhazê ne — her komputer mîhengên xwe diparêze.',
       enableAll: 'Agahdariyan çalak bike',
       enableAllDesc: 'Guhêrbarê sereke. Vê bigire da ku hemû agahdariyên jêrîn bêdeng bibin.',
       focusedHint: 'Hişyariyên qedandinê tenê gava OpenAmer li paşmayê ye tên xebitandin.',
       kinds: {
         approval: {
           label: 'Pejirandin pêwîst e',
-          description: 'Fermanek li benda pejirandin an redkirina we ye.',
+          description: 'Fermanek li benda pejirandin an redkirina we ye.'
         },
         input: {
           label: 'Têketin pêwîst e',
-          description: 'OpenAmer pirsek kir an jî pêdivî bi şîfreyek an nihêniyek heye.',
+          description: 'OpenAmer pirsek kir an jî pêdivî bi şîfreyek an nihêniyek heye.'
         },
         turnDone: {
           label: 'Bersiv amade ye',
-          description: 'Doranek qediya dema OpenAmer li paşmayê bû.',
+          description: 'Doranek qediya dema OpenAmer li paşmayê bû.'
         },
         turnError: {
           label: 'Doran bi ser neket',
-          description: 'Doran bi xeletiyek qediya.',
+          description: 'Doran bi xeletiyek qediya.'
         },
         backgroundDone: {
           label: 'Karê paşmayê qediya',
-          description: 'Fermanek termînalê ya paşmayê qediya.',
+          description: 'Fermanek termînalê ya paşmayê qediya.'
         },
         credits: {
           label: 'Hişyariyên krediyê',
-          description: 'Gihîştina krediyê hate sekinandin an jî hate vegerandin.',
-        },
+          description: 'Gihîştina krediyê hate sekinandin an jî hate vegerandin.'
+        }
       },
       test: 'Agahdariya testê bişîne',
       testTitle: 'OpenAmer',
       testBody: 'Agahdarî dixebitin.',
-      testSent: 'Test hate şandin. Ger tiştek xuya nebe, destûrên agahdariya pergala xwe û Focus/Do Not Disturb kontrol bike.',
+      testSent:
+        'Test hate şandin. Ger tiştek xuya nebe, destûrên agahdariya pergala xwe û Focus/Do Not Disturb kontrol bike.',
       testUnsupported: 'Ev pergal agahdariyên xwecihî piştgirî nake.',
       completionSoundTitle: 'Dengê Qedandinê',
       completionSoundDesc: 'Dema dora ajanê bi dawî dibe tê lêdan. Pêşdanekê hilbijêre û li vir pêşdîtin bike.',
-      completionSoundPreview: 'Pêşdîtin',
+      completionSoundPreview: 'Pêşdîtin'
     },
     sections: {
       model: 'Model',
@@ -561,7 +590,7 @@ export const ku = defineLocale({
       safety: 'Ewlehî',
       memory: 'Bîr & Çarçove',
       voice: 'Deng',
-      advanced: 'Pêşkeftî',
+      advanced: 'Pêşkeftî'
     },
     searchPlaceholder: {
       about: 'Derbarê OpenAmer Desktop',
@@ -569,37 +598,40 @@ export const ku = defineLocale({
       gateway: 'Girêdana gateway...',
       keys: 'Lêgerîna kilîdên API...',
       mcp: 'Lêgerîna serverên MCP...',
-      sessions: 'Lêgerîna danişînên arşîvkirî...',
+      sessions: 'Lêgerîna danişînên arşîvkirî...'
     },
     modeOptions: {
       light: {
         label: 'Ronî',
-        description: 'Rûberên ronî yên sermaseyê',
+        description: 'Rûberên ronî yên sermaseyê'
       },
       dark: {
         label: 'Tarî',
-        description: 'Qada xebatê ya kêm-birq',
+        description: 'Qada xebatê ya kêm-birq'
       },
       system: {
         label: 'Pergal',
-        description: 'Xuyabûna pergalê bişopîne',
-      },
+        description: 'Xuyabûna pergalê bişopîne'
+      }
     },
     appearance: {
       title: 'Xuyabûn',
-      intro: 'Ev tercîhên xuyabûnê tenê ji bo sermaseyê ne. Mod ronahiyê kontrol dike; tema paleta rengan û stîla rûberê sohbetê kontrol dike.',
+      intro:
+        'Ev tercîhên xuyabûnê tenê ji bo sermaseyê ne. Mod ronahiyê kontrol dike; tema paleta rengan û stîla rûberê sohbetê kontrol dike.',
       colorMode: 'Moda Rengan',
       colorModeDesc: 'Modeyek sabît hilbijêre an bihêle OpenAmer mîhenga pergalê te bişopîne.',
       toolViewTitle: 'Nîşandana Banga Amûran',
       toolViewDesc: 'Berhem daneyên xam ên amûrê vedişêre; Teknîkî têketin/derketina tevahî nîşan dide.',
       uiScaleTitle: 'Pîvana UI',
-      uiScaleDesc: (percent: number) => `Mezinahiya nivîs û kontrolan li ser tevahiya sepanê diguherîne. Cmd/Ctrl bi +, - û 0 jî dixebite. Niha: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `Mezinahiya nivîs û kontrolan li ser tevahiya sepanê diguherîne. Cmd/Ctrl bi +, - û 0 jî dixebite. Niha: ${percent}%.`,
       translucencyTitle: 'Nîvzelaliya Pacemê',
       translucencyDesc: 'Desktopa xwe di tevahiya pacemê de bibîne. Tenê macOS û Windows.',
       backdropTitle: 'Paşrûya Gotûbêjê',
       backdropDesc: 'Wêneya peykerê ya lawaz li paş gotûbêjê.',
       embedsTitle: 'Pêvekên Navrêzê',
-      embedsDesc: 'Pêşdîtinên dewlemend ji malperên aliyê sêyem têne barkirin (YouTube, X, …). Bipirse heta tu destûrê bidî her yekê cîhgirekê nîşan dide; Her dem bi xweber bar dike; Girtî girêdanên sade dihêle.',
+      embedsDesc:
+        'Pêşdîtinên dewlemend ji malperên aliyê sêyem têne barkirin (YouTube, X, …). Bipirse heta tu destûrê bidî her yekê cîhgirekê nîşan dide; Her dem bi xweber bar dike; Girtî girêdanên sade dihêle.',
       embedsAsk: 'Bipirse',
       embedsAlways: 'Her dem',
       embedsOff: 'Girtî',
@@ -612,7 +644,8 @@ export const ku = defineLocale({
       themeDesc: 'Tenê paletên sermaseyê. Moda hilbijartî li ser tê sepandin.',
       themeProfileNote: profile => `Ji bo profîla ${profile} hat tomarkirin — her profîl temaya xwe diparêze.`,
       installTitle: 'Ji VS Code saz bike',
-      installDesc: 'Nasnameya pêveka Marketplace (mînak dracula-theme.theme-dracula) biavêje da ku temaya wê ya rengan bibe paleta sermaseyê.',
+      installDesc:
+        'Nasnameya pêveka Marketplace (mînak dracula-theme.theme-dracula) biavêje da ku temaya wê ya rengan bibe paleta sermaseyê.',
       installPlaceholder: 'weşanger.pêvek',
       installButton: 'Saz bike',
       installing: 'Tê sazkirin…',
@@ -622,8 +655,10 @@ export const ku = defineLocale({
       importedBadge: 'Hat împortkirin',
       pet: {
         title: 'Heywan',
-        intro: 'Maskoteka anîmasyon a petdex bipejirîne ku li ser sepanê dilewite û bertek nîşanî tiştê ku OpenAmer dike dide — dema amûr têne xebitandin dimeşe, bi serkeftinê şahiyê dike, û di xeletiyan de mirûz dibe.',
-        restartHint: 'Heywan hewceyê ji nû ve destpêkirineke bilez in — sepana dimeşe berî ku ev taybetmendî were zêdekirin dest pê kiriye. OpenAmer bigire û ji nû ve veke, paşê vegere vir.',
+        intro:
+          'Maskoteka anîmasyon a petdex bipejirîne ku li ser sepanê dilewite û bertek nîşanî tiştê ku OpenAmer dike dide — dema amûr têne xebitandin dimeşe, bi serkeftinê şahiyê dike, û di xeletiyan de mirûz dibe.',
+        restartHint:
+          'Heywan hewceyê ji nû ve destpêkirineke bilez in — sepana dimeşe berî ku ev taybetmendî were zêdekirin dest pê kiriye. OpenAmer bigire û ji nû ve veke, paşê vegere vir.',
         on: 'Vekirî',
         off: 'Girtî',
         scaleTitle: 'Mezinahî',
@@ -633,7 +668,7 @@ export const ku = defineLocale({
         chooseTitle: 'Heywanek hilbijêre',
         chooseDesc: 'Hilbijartina yekê wê saz bike (heke pêwîst be) û wê çalak bike.',
         searchPlaceholder: 'Heywanan bigere…',
-        unreachable: "Nikarî bigihîje galeriya petdex. Têkiliya xwe kontrol bike û vê rûpelê dîsa veke.",
+        unreachable: 'Nikarî bigihîje galeriya petdex. Têkiliya xwe kontrol bike û vê rûpelê dîsa veke.',
         noMatch: query => `Ti heywan bi "${query}" re li hev nayên.`,
         installedTag: 'sazkirî',
         generatedTag: 'Çêkirî',
@@ -642,7 +677,7 @@ export const ku = defineLocale({
         uninstall: name => `Rakirina ${name}`,
         delete: name => `${name} jê bibe`,
         deleteTitle: name => `${name} jê bibe?`,
-        deleteBody: "Ev heywan bi temamî tê jêbirin — nikare dîsa were sazkirin.",
+        deleteBody: 'Ev heywan bi temamî tê jêbirin — nikare dîsa were sazkirin.',
         deleteConfirm: 'Jêbibe',
         rename: name => `Nawê nû kirin ${name}`,
         renameTitle: 'Nawê pît guhertin',
@@ -655,8 +690,8 @@ export const ku = defineLocale({
         exportFailed: slug => `Nehatî ${slug} vegerin`,
         noneAvailable: 'Pîtîyek tune ye ku niha bikeve kar.',
         turnOnFailed: 'Nehatî pîta bikeve kar.',
-        turnOffFailed: 'Nehatî pîta raweste.',
-      },
+        turnOffFailed: 'Nehatî pîta raweste.'
+      }
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
@@ -667,13 +702,13 @@ export const ku = defineLocale({
       updates: 'Nûveşan',
       checkNow: 'Niha kontrol bikin',
       checking: 'Kontrol dikim…',
-      seeWhatsNew: "Bibîne çi nû ye",
+      seeWhatsNew: 'Bibîne çi nû ye',
       updateNow: 'Niha nû bike',
       releaseNotes: 'Notên ragihandinê',
-      onLatest: "Tu li veşana nûvehatî ye.",
+      onLatest: 'Tu li veşana nûvehatî ye.',
       installing: 'Yek nûveşan niha diyar dikare.',
-      cantUpdate: "Ev avakirin nekarî xwe berve nû bike ji nav app de.",
-      cantReach: "Em nehatî serwera nûveşan bigerin.",
+      cantUpdate: 'Ev avakirin nekarî xwe berve nû bike ji nav app de.',
+      cantReach: 'Em nehatî serwera nûveşan bigerin.',
       tapCheck: 'Li "Kontrol niha" dikûşî ku nûveşan bibînî.',
       updateReady: count => `Yek nûveşan amade ye (guhertin ${count} ${count === 1 ? '' : 's'} hate kuştin).`,
       lastChecked: age => `Dawî kontrol ${age}`,
@@ -685,11 +720,12 @@ export const ku = defineLocale({
       justNow: 'lê niha',
       minAgo: count => `${count} xulêk berê`,
       hoursAgo: count => `${count} saat berê`,
-      daysAgo: count => `${count} roj berê`,
+      daysAgo: count => `${count} roj berê`
     },
     model: {
       loading: 'Mîhengên modelê tên barkirin...',
-      appliesDesc: 'Ji bo danişînên nû derbasdar e. Ji bo guhartina modela axaftina çalak, hilbijêrê modelê yê di qutiya nivîsandinê de bi kar bîne.',
+      appliesDesc:
+        'Ji bo danişînên nû derbasdar e. Ji bo guhartina modela axaftina çalak, hilbijêrê modelê yê di qutiya nivîsandinê de bi kar bîne.',
       provider: 'Pêşkêşker',
       model: 'Cure',
       applying: 'Tê sepandin...',
@@ -699,49 +735,50 @@ export const ku = defineLocale({
       defaultsFailed: 'Tomarkirina mîhengên standard ên modelê bi ser neket',
       auxiliaryTitle: 'Modelên alîkar',
       resetAllToMain: 'Hemûyan vegerîne modela sereke',
-      auxiliaryDesc: 'Karên alîkar wekî standard bi modela sereke tên meşandin. Ji bo guherandinê, modelek taybet ji karekî re destnîşan bike.',
+      auxiliaryDesc:
+        'Karên alîkar wekî standard bi modela sereke tên meşandin. Ji bo guherandinê, modelek taybet ji karekî re destnîşan bike.',
       setToMain: 'Wekî modela sereke saz bike',
       change: 'Biguherîne',
       autoUseMain: 'bixweber · modela sereke bi kar bîne',
       providerDefault: '(standarda dabînkerê)',
       fallbackAdd: 'Modelek cîgir zêde bike',
       fallbackEmpty: 'Modelên cîgir tune ne — modela standard tê bikaranîn, heta ku bi ser nekeve.',
-      notInCatalog: "di lîsteya modelên vê dabînkerê de tune ye — dibe ku bang li modelekî cîgir werin şandin.",
+      notInCatalog: 'di lîsteya modelên vê dabînkerê de tune ye — dibe ku bang li modelekî cîgir werin şandin.',
       tasks: {
         vision: {
           label: 'Dîtin',
-          hint: 'Analîza wêneyan',
+          hint: 'Analîza wêneyan'
         },
         web_extract: {
           label: 'Derxistina ji malperê',
-          hint: 'Kurteya rûpelê',
+          hint: 'Kurteya rûpelê'
         },
         compression: {
           label: 'Pêçandin',
-          hint: 'Kurtkirina kontekstê',
+          hint: 'Kurtkirina kontekstê'
         },
         skills_hub: {
           label: 'Navenda jêhatiyan',
-          hint: 'Lêgerîna jêhatiyan',
+          hint: 'Lêgerîna jêhatiyan'
         },
         approval: {
           label: 'Pejirandin',
-          hint: 'Pejirandina xweber a jîr',
+          hint: 'Pejirandina xweber a jîr'
         },
         mcp: {
           label: 'MCP',
-          hint: 'Rêvekirina amûrên MCP',
+          hint: 'Rêvekirina amûrên MCP'
         },
         title_generation: {
           label: 'Çêkirina sernavê',
-          hint: 'Sernavên danişînan',
+          hint: 'Sernavên danişînan'
         },
         curator: {
           label: 'Birêvebirê naverokê',
-          hint: 'Nirxandina bikaranîna jêhatîbûnan',
-        },
-      },
-    },
+          hint: 'Nirxandina bikaranîna jêhatîbûnan'
+        }
+      }
+    }
   },
   commandCenter: {
     branches: 'Branchlar',
@@ -756,15 +793,15 @@ export const ku = defineLocale({
       placeholder: 'Petleri ara…',
       loading: 'Petdex galerisi yükleniyor…',
       error: 'Petdex galerisine ulaşılamadı.',
-      staleBackend: 'OpenAmer\'i yeniden başlatarak pet kullanabilirsiniz - arka plan bu özelliği öncesindendir.',
+      staleBackend: "OpenAmer'i yeniden başlatarak pet kullanabilirsiniz - arka plan bu özelliği öncesindendir.",
       empty: 'Eşleşen pet yok.',
       turnOff: 'Kapat',
       turnOn: 'Aç',
       installed: 'Kuruldu',
       generatedTag: 'Oluşturuldu',
-      adoptFailed: 'Bu pet\'i edinemediniz.',
-      toggleFailed: 'Bu pet\'i çevirmeniz mümkün değil.',
-      noneAvailable: 'Mevcut pet yok - aşağıdan birini seçerek kurun.',
+      adoptFailed: "Bu pet'i edinemediniz.",
+      toggleFailed: "Bu pet'i çevirmeniz mümkün değil.",
+      noneAvailable: 'Mevcut pet yok - aşağıdan birini seçerek kurun.'
     },
     generatePet: {
       title: 'Pet oluştur',
@@ -776,13 +813,13 @@ export const ku = defineLocale({
       retry: 'Tekrar deneyin',
       hatch: 'Yumurta',
       spawning: 'Yavru doğuyor…',
-      hatching: 'Pet\'iniz yumurtuyor…',
+      hatching: "Pet'iniz yumurtuyor…",
       hatchingSub: 'Canlandırılıyor…',
       hatched: 'Yumurta çatladı!',
       hatchComposing: 'Birleştiriliyor…',
       hatchSaving: 'Neredeyse hazır…',
-      namePlaceholder: 'Pet\'inizi çağırın',
-      staleBackend: 'Pets oluşturmak için OpenAmer\'i güncelleyin.',
+      namePlaceholder: "Pet'inizi çağırın",
+      staleBackend: "Pets oluşturmak için OpenAmer'i güncelleyin.",
       backgroundHint: 'Bu pencereyi kapatabilirsiniz - OpenAmer tamamlandığında sizi haber verecektir.',
       slowProviderHint: 'Bu birkaç dakika alabilir',
       remixConfirmTitle: 'Bu görünümü remix edilsin mi?',
@@ -793,21 +830,21 @@ export const ku = defineLocale({
       referenceImageTooLarge: 'Wêneya referansê pir mezin e. Wêneyekê di bin 16 MB de bi kar bîne.',
       referenceImageInvalid: 'Ev wêneya referansê nehat xwendin. PNG, JPG, WebP an GIF biceribîne.',
       adopt: 'Bipejirîne',
-      startOver: 'Ji nû ve dest pê bike',
+      startOver: 'Ji nû ve dest pê bike'
     },
     sectionEntries: {
       usage: {
         title: 'Panela bikaranînê',
-        detail: 'Token, lêçûn û çalakiya jêhatîbûnê',
+        detail: 'Token, lêçûn û çalakiya jêhatîbûnê'
       },
       sessions: {
         title: 'Panela danişînan',
-        detail: 'Danişînan bigere, sabît bike û birêve bibe',
+        detail: 'Danişînan bigere, sabît bike û birêve bibe'
       },
       system: {
         title: 'Panela pergalê',
-        detail: 'Rewşa dergehê, tomar, ji nû ve destpêkirin/rojane kirin',
-      },
+        detail: 'Rewşa dergehê, tomar, ji nû ve destpêkirin/rojane kirin'
+      }
     },
     providerNavigate: 'Navîgasyon',
     providerSessions: 'Danîştin',
@@ -864,7 +901,7 @@ export const ku = defineLocale({
       install: 'Saz bike',
       installing: 'Tê sazkirin...',
       installed: 'Hatiye sazkirin',
-      installs: count => `${count} sazkirin`,
+      installs: count => `${count} sazkirin`
     },
     settingsFields: 'Qadên mîhengan',
     mcpServers: 'Rajekarên MCP',
@@ -873,35 +910,35 @@ export const ku = defineLocale({
       maintenance: 'Lênêrîn',
       sessions: 'Danişîn',
       system: 'Pergal',
-      usage: 'Bikaranîn',
+      usage: 'Bikaranîn'
     },
     sectionDescriptions: {
       maintenance: 'Dane yên teşxîsê, kopiyên ewlehiyê, rêveberê naverokê û bîrê',
       sessions: 'Danişînan bigere û birêve bibe',
       system: 'Rewş, tomar û kiryarên pergalê',
-      usage: 'Çalakiya token, lêçûn û jêhatîbûnan bi demê re',
+      usage: 'Çalakiya token, lêçûn û jêhatîbûnan bi demê re'
     },
     nav: {
       newChat: {
         title: 'Danişîna nû',
-        detail: 'Danişîneke nû dest pê bike',
+        detail: 'Danişîneke nû dest pê bike'
       },
       settings: {
         title: 'Mîheng',
-        detail: 'Sermaseya OpenAmer mîheng bike',
+        detail: 'Sermaseya OpenAmer mîheng bike'
       },
       skills: {
         title: 'Şiyan',
-        detail: 'Jêhatîbûn, amûr û rajekarên MCP',
+        detail: 'Jêhatîbûn, amûr û rajekarên MCP'
       },
       messaging: {
         title: 'Peyamdan',
-        detail: 'Telegram, Slack, Discord û yên din saz bike',
+        detail: 'Telegram, Slack, Discord û yên din saz bike'
       },
       artifacts: {
         title: 'Berhem',
-        detail: 'Berhemên çêkirî bibîne',
-      },
+        detail: 'Berhemên çêkirî bibîne'
+      }
     },
     openamerActiveSessions: (version, count) => `OpenAmer ${version} · Danişînên çalak ${count}`,
     days: count => `${count}r`,
@@ -918,7 +955,8 @@ export const ku = defineLocale({
       backup: 'Yedeçek çêke',
       backupDesc: 'Veavakirin, bîranîn, jêhatîbûn û danişînan di ZIP de kom bike',
       debugShare: 'Parvekirina çewtiyangeriyê',
-      debugShareDesc: 'Raporek bi daneyên hestiyar ên jêbirî + tomaran bar bike, lînkên parvekirinê bistîne (piştî 6 saetan bixweber têne jêbirin)',
+      debugShareDesc:
+        'Raporek bi daneyên hestiyar ên jêbirî + tomaran bar bike, lînkên parvekirinê bistîne (piştî 6 saetan bixweber têne jêbirin)',
       debugShareRunning: 'Rapora çewtiyangeriyê tê barkirin...',
       debugShareLinks: 'Lînkên parvekirinê',
       debugShareFailed: 'Parvekirina çewtiyangeriyê bi ser neket',
@@ -951,8 +989,8 @@ export const ku = defineLocale({
       actionStarted: name => `${name} dest pê kir — tomar tê şopandin...`,
       actionFailed: name => `${name} dest pê nekir`,
       running: 'Dixebite...',
-      viewLog: 'Tomara çalakiyan',
-    },
+      viewLog: 'Tomara çalakiyan'
+    }
   },
   skills: {
     skillArchivedTitle: 'Huner hat arşîvkirin',
@@ -964,7 +1002,8 @@ export const ku = defineLocale({
       connectingHubs: 'Tê girêdan bi hûbên huneran re...',
       connectedHubs: 'Hub-ên hatî girêdan:',
       featured: 'Maharetên hilatîn',
-      landingHint: 'Li navendê bigere da ku jêhatîbûnên sazkirinbar ji îndeksa fermî, GitHub û çavkaniyên civakê bibînî.',
+      landingHint:
+        'Li navendê bigere da ku jêhatîbûnên sazkirinbar ji îndeksa fermî, GitHub û çavkaniyên civakê bibînî.',
       noResults: 'Di navendê de tu jêhatîbûnên lihevhatî nehatin dîtin.',
       installed: 'Sazkirî',
       install: 'Saz bike',
@@ -982,7 +1021,7 @@ export const ku = defineLocale({
       trust: {
         builtin: 'navxweyî',
         trusted: 'pêbawer',
-        community: 'civak',
+        community: 'civak'
       },
       verdictSafe: 'Ewle',
       verdictCaution: 'Hişyarî',
@@ -1002,7 +1041,7 @@ export const ku = defineLocale({
       timedOut: sources => `Dem qediya: ${sources}`,
       findings: count => `${count} dîtin${count === 1 ? '' : 's'}`,
       installStarted: name => `${name} tê sazkirin...`,
-      uninstallStarted: name => `${name} tê rakirin...`,
+      uninstallStarted: name => `${name} tê rakirin...`
     },
     tabSkills: 'Şiyan',
     tabToolsets: 'Amûr',
@@ -1020,7 +1059,8 @@ export const ku = defineLocale({
     noDescription: 'Ti ravekirin tune.',
     configured: 'Mîhengkirî',
     needsKeys: 'Pêdivî bi kilîtan heye',
-    visionModelHint: 'Dîtin vesazkirina modela alîkar a te bikar tîne — modela ku wêneyan bi kar tîne li wir tê hilbijartin, ne li vir ji bo her dabînker.',
+    visionModelHint:
+      'Dîtin vesazkirina modela alîkar a te bikar tîne — modela ku wêneyan bi kar tîne li wir tê hilbijartin, ne li vir ji bo her dabînker.',
     visionModelLink: 'Modela dîtinê di Mîhengan → Modelan de hilbijêre',
     skillsLoadFailed: 'Barkirina şiyanan serneket',
     toolsetsRefreshFailed: 'Nûkirina komên amûran serneket',
@@ -1038,7 +1078,7 @@ export const ku = defineLocale({
     provenance: {
       agent: 'Fêrbûyî',
       bundled: 'Navxweyî',
-      hub: 'Navend',
+      hub: 'Navend'
     },
     changesApplyNewSessions: 'Guhertin ji danişînên nû re têne sepandin.',
     skillUpdated: 'Şiyan hate nûkirin',
@@ -1074,9 +1114,10 @@ export const ku = defineLocale({
     pluginsSearchFailed: 'Lêgerîna GitHub serneket',
     pluginsDiscoverAction: query => `Li GitHub bigere ji bo "${query}"`,
     pluginsDiscoverResults: (n, query) => `${n} depoyên bi etîketa openamer-plugin ji bo "${query}"`,
-    pluginsDiscoverEmpty: query => `Li GitHub tiştek ji bo "${query}" tune — gerîn tenê depoyên ku mijara openamer-plugin hilgirin dibîne, û gerîna GitHub a bê nasname bi rêjeyê sînorkirî ye. Li şûna wê li jor xwedî/depoyek tam saz bike.`,
+    pluginsDiscoverEmpty: query =>
+      `Li GitHub tiştek ji bo "${query}" tune — gerîn tenê depoyên ku mijara openamer-plugin hilgirin dibîne, û gerîna GitHub a bê nasname bi rêjeyê sînorkirî ye. Li şûna wê li jor xwedî/depoyek tam saz bike.`,
     pluginsStatusInactive: 'neçalak',
-    pluginsToggleFailed: 'Rewşa pêvekê nehat guhertin',
+    pluginsToggleFailed: 'Rewşa pêvekê nehat guhertin'
   },
   messaging: {
     states: {
@@ -1088,7 +1129,7 @@ export const ku = defineLocale({
       pending_restart: 'Destpêkirina nû pêwist e',
       retrying: 'Dîsa tê ceribandin',
       startup_failed: 'Destpêkirin bi ser neket',
-      connected: 'Girêdayî',
+      connected: 'Girêdayî'
     },
     unknown: 'Nenas',
     hintPendingRestart: 'Ji bo sepandina vê guhertinê, dergeh ji barê rewşê nûdestpê bike.',
@@ -1100,7 +1141,8 @@ export const ku = defineLocale({
     openSetupGuide: 'Rêbernameya sazkirinê veke',
     required: 'Pêwîst',
     recommended: 'Pêşniyarkirî',
-    noTokenNeeded: 'Ev platform li vir hewceyî tokenê nîne. Rêbernameya sazkirinê ya jorîn bikar bîne, paşê li jêr wê çalak bike.',
+    noTokenNeeded:
+      'Ev platform li vir hewceyî tokenê nîne. Rêbernameya sazkirinê ya jorîn bikar bîne, paşê li jêr wê çalak bike.',
     enabled: 'Çalakkirî',
     disabled: 'Neçalak',
     unsavedChanges: 'Guhertinên nehatine tomarkirin',
@@ -1115,124 +1157,124 @@ export const ku = defineLocale({
       TELEGRAM_BOT_TOKEN: {
         label: 'Tokena botê',
         help: 'Bi @BotFather botek çêke, paşê tokena ku dide te pêve bike.',
-        placeholder: 'Tokena botê ya Telegram pêve bike',
+        placeholder: 'Tokena botê ya Telegram pêve bike'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'IDyên bikarhênerên Telegram ên destûrdar',
-        help: 'Tê pêşniyar kirin. IDyên hejmarî yên ji @userinfobot bi komayê veqetandî. Bê vê, her kes dikare ji botê te re peyama taybet bişîne.',
+        help: 'Tê pêşniyar kirin. IDyên hejmarî yên ji @userinfobot bi komayê veqetandî. Bê vê, her kes dikare ji botê te re peyama taybet bişîne.'
       },
       TELEGRAM_PROXY: {
         label: 'URLya proxê',
-        help: 'Tenê li ser torên ku Telegram lê asteng e pêwîst e.',
+        help: 'Tenê li ser torên ku Telegram lê asteng e pêwîst e.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Tokena botê',
-        help: 'Di Portala Pêşvebiran a Discord de sepanek çêbike, botekê zêde bike, paşê tokena wê têxe.',
+        help: 'Di Portala Pêşvebiran a Discord de sepanek çêbike, botekê zêde bike, paşê tokena wê têxe.'
       },
       DISCORD_ALLOWED_USERS: {
-        label: 'ID\'yên bikarhênerên Discord ên destûrdayî',
-        help: 'Tê pêşniyar kirin. ID\'yên bikarhênerên Discord ên bi komayê veqetandî.',
+        label: "ID'yên bikarhênerên Discord ên destûrdayî",
+        help: "Tê pêşniyar kirin. ID'yên bikarhênerên Discord ên bi komayê veqetandî."
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Şêwaza bersivê',
-        help: 'yekem, hemû, an girtî.',
+        help: 'yekem, hemû, an girtî.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Destûrê bide hemû bikarhênerên Discord',
-        help: 'Tenê ji bo pêşkeftinê. Dema rast be, her kes dikare bêyî navnîşa destûrdayî peyama rasterast ji bot re bişîne.',
+        help: 'Tenê ji bo pêşkeftinê. Dema rast be, her kes dikare bêyî navnîşa destûrdayî peyama rasterast ji bot re bişîne.'
       },
       DISCORD_HOME_CHANNEL: {
-        label: 'ID\'ya kanala sereke',
-        help: 'Kanala ku bot tê de peyamên xweber dişîne (encama cron, bîranîn).',
+        label: "ID'ya kanala sereke",
+        help: 'Kanala ku bot tê de peyamên xweber dişîne (encama cron, bîranîn).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Navê kanala sereke',
-        help: 'Navê xuyangê yê kanala malê di tomar û derketina rewşê de.',
+        help: 'Navê xuyangê yê kanala malê di tomar û derketina rewşê de.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Destûr bide hemû bikarhênerên iMessage',
-        help: 'Dema rast be, lîsteya destûr a BlueBubbles derbas bike.',
+        help: 'Dema rast be, lîsteya destûr a BlueBubbles derbas bike.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Destûr bide hemû bikarhênerên Mattermost',
+        label: 'Destûr bide hemû bikarhênerên Mattermost'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Kanala malê',
+        label: 'Kanala malê'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Destûr bide hemû bikarhênerên QQ',
+        label: 'Destûr bide hemû bikarhênerên QQ'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'Kanala malê ya QQ',
-        help: 'Kanala an koma standard ji bo şandina cron.',
+        help: 'Kanala an koma standard ji bo şandina cron.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'Navê kanala malê ya QQ',
+        label: 'Navê kanala malê ya QQ'
       },
       SLACK_BOT_TOKEN: {
         label: 'Tokena botê ya Slack',
         help: 'Piştî sazkirina sepana Slack, tokena botê ji OAuth & Destûran bi kar bîne.',
-        placeholder: 'Tokena botê ya Slack têxe',
+        placeholder: 'Tokena botê ya Slack têxe'
       },
       SLACK_APP_TOKEN: {
         label: 'Tokena sepanê ya Slack',
         help: 'Tokena asta sepanê ya ku ji bo Socket Mode hewce ye bikar bîne.',
-        placeholder: 'Tokena sepanê ya Slack pêve bike',
+        placeholder: 'Tokena sepanê ya Slack pêve bike'
       },
       SLACK_ALLOWED_USERS: {
         label: 'IDên bikarhênerên Slack ên destûrdayî',
-        help: 'Tê pêşniyar kirin. IDên bikarhênerên Slack bi bêhnokê veqetînin.',
+        help: 'Tê pêşniyar kirin. IDên bikarhênerên Slack bi bêhnokê veqetînin.'
       },
       MATTERMOST_URL: {
         label: 'URLya serverê',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Tokena botê',
+        label: 'Tokena botê'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'IDên bikarhênerên destûrdayî',
-        help: 'Tê pêşniyar kirin. IDên bikarhênerên Mattermost bi bêhnokê veqetînin.',
+        help: 'Tê pêşniyar kirin. IDên bikarhênerên Mattermost bi bêhnokê veqetînin.'
       },
       MATRIX_HOMESERVER: {
         label: 'URLya homeserverê',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Tokena gihîştinê',
+        label: 'Tokena gihîştinê'
       },
       MATRIX_USER_ID: {
         label: 'ID ya bikarhênerê botê',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'IDyên bikarhênerên Matrix ên destûrdar',
-        help: 'Tê pêşniyar kirin. IDyên bikarhêner bi komayê veqetandî, di formata @user:server de.',
+        help: 'Tê pêşniyar kirin. IDyên bikarhêner bi komayê veqetandî, di formata @user:server de.'
       },
       SIGNAL_HTTP_URL: {
         label: 'URL ya pira Signalê',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'URL ya pira REST a signal-cli ya dixebite.',
+        help: 'URL ya pira REST a signal-cli ya dixebite.'
       },
       SIGNAL_ACCOUNT: {
         label: 'Hejmara telefonê',
-        help: 'Hejmara ku bi pira te ya signal-cli hatiye tomarkirin.',
+        help: 'Hejmara ku bi pira te ya signal-cli hatiye tomarkirin.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Bikarhênerên Signal ên destûrdayî',
-        help: 'Tê pêşniyarkirin. Nasnameyên Signal bi bêhnokan ji hev veqetîne.',
+        help: 'Tê pêşniyarkirin. Nasnameyên Signal bi bêhnokan ji hev veqetîne.'
       },
       WHATSAPP_ENABLED: {
         label: 'Pira WhatsApp çalak bike',
-        help: 'Bi guhêrkera jêrîn bixweber tê eyarkirin. Dest lê nede, heya ku tu zanibî pêdiviya te pê heye.',
+        help: 'Bi guhêrkera jêrîn bixweber tê eyarkirin. Dest lê nede, heya ku tu zanibî pêdiviya te pê heye.'
       },
       WHATSAPP_MODE: {
-        label: 'Moda pira',
+        label: 'Moda pira'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Bikarhênerên WhatsApp ên destûrdar',
-        help: 'Tê pêşniyar kirin. Hejmarên telefonê an ID-yên WhatsApp bi komayê veqetînin.',
-      },
+        help: 'Tê pêşniyar kirin. Hejmarên telefonê an ID-yên WhatsApp bi komayê veqetînin.'
+      }
     },
     search: 'Di peyaman de bigere...',
     loading: 'Platformên peyamdanê tên barkirin...',
@@ -1249,8 +1291,7 @@ export const ku = defineLocale({
     failedUpdate: name => `Rojanekirina ${name} bi ser neket`,
     failedSave: name => `Tomarkirina ${name} bi ser neket`,
     failedClear: key => `Paqijkirina ${key} bi ser neket`,
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   webhooks: {
     fieldDescription: 'Danasîn',
@@ -1274,7 +1315,7 @@ export const ku = defineLocale({
       discord: 'Discord',
       slack: 'Slack',
       email: 'E-name',
-      github_comment: 'Şîroveya GitHub',
+      github_comment: 'Şîroveya GitHub'
     },
     search: 'Li webhookan bigere...',
     loading: 'Webhook têne barkirin...',
@@ -1283,7 +1324,8 @@ export const ku = defineLocale({
     hint: 'Guhertinên abonetiyê gava wergir dixebite tavilê têne nûkirin. Abonetiyên neçalak bûyerên têketî red dikin.',
     empty: 'Hîn abonetiyên webhookê tune ne.',
     disabledTitle: 'Wergirê webhookê neçalak e',
-    disabledBody: 'Webhook platformeke dergehê ya serbixwe ne. Ji bo qebûlkirina bûyerên HTTP yên têketî, wan li vir çalak bikin; kanalên sohbetê tenê dema abonetiyek radestî Telegram, Discord, Slack an kanaleke din dike hewce ne.',
+    disabledBody:
+      'Webhook platformeke dergehê ya serbixwe ne. Ji bo qebûlkirina bûyerên HTTP yên têketî, wan li vir çalak bikin; kanalên sohbetê tenê dema abonetiyek radestî Telegram, Discord, Slack an kanaleke din dike hewce ne.',
     enable: 'Webhookan çalak bike',
     enabling: 'Tê çalak kirin...',
     enabled: (name: string) => `Çalak: "${name}"`,
@@ -1314,7 +1356,7 @@ export const ku = defineLocale({
     done: 'Temam',
     fieldName: 'Nav',
     fieldNamePlaceholder: 'mînak: github-push',
-    createFailed: (detail: string) => `Çêkirin têk çû: ${detail}`,
+    createFailed: (detail: string) => `Çêkirin têk çû: ${detail}`
   },
   profiles: {
     close: 'Profîlan bigire',
@@ -1392,7 +1434,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     failedLoadSoul: 'Barkirina SOUL.md serneket',
     failedSaveSoul: 'Tomarkirina SOUL.md serneket',
     failedCreate: 'Çêkirina profîlê serneket',
-    failedRename: 'Guherandina navê profîlê serneket',
+    failedRename: 'Guherandina navê profîlê serneket'
   },
   cron: {
     days: {
@@ -1403,11 +1445,12 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       '4': 'Pêncşem',
       '5': 'În',
       '6': 'Şemî',
-      '7': 'Yekşem',
+      '7': 'Yekşem'
     },
     topOfHour: 'Destpêka her saetê',
     newCron: 'Crona nû',
-    emptyDescNew: 'Daxwazekê li ser îfadeya cronê bername bike. OpenAmer wê bixebitîne û encaman bigihîne cihê ku tu hilbijêrî.',
+    emptyDescNew:
+      'Daxwazekê li ser îfadeya cronê bername bike. OpenAmer wê bixebitîne û encaman bigihîne cihê ku tu hilbijêrî.',
     emptyDescSearch: 'Lêgerînek berfirehtir biceribîne.',
     emptyTitleNew: 'Hîn karên bernamekirî tune',
     emptyTitleSearch: 'Tu encam tune',
@@ -1443,7 +1486,8 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     editTitle: 'Karê cronê biguherîne',
     createTitle: 'Karê cronê yê nû',
     editDesc: 'Bername, daxwaz, an jî armanca radestkirinê nûve bike. Guhertin di xebata pêş de tên sepandin.',
-    createDesc: 'Daxwazekê bername bike da ku bixweber bixebite. Sentaksa cronê an jî hevokeke xwezayî wek "her 15 deqeyan" bikar bîne.',
+    createDesc:
+      'Daxwazekê bername bike da ku bixweber bixebite. Sentaksa cronê an jî hevokeke xwezayî wek "her 15 deqeyan" bikar bîne.',
     nameLabel: 'Nav',
     namePlaceholder: 'Kurteya sibehê',
     promptLabel: 'Daxwaz',
@@ -1465,7 +1509,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     createAction: 'Cron çêke',
     tabs: {
       jobs: 'Kar',
-      blueprints: 'Şablon',
+      blueprints: 'Şablon'
     },
     blueprints: {
       tab: 'Şablon',
@@ -1479,7 +1523,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       loading: 'Şablon têne barkirin...',
       failedLoad: 'Barkirina şablonan serneket',
       emptyTitle: 'Tu şablon berdest nîne',
-      emptyDesc: 'Li vê backendê şablonên otomasyonê tune ne.',
+      emptyDesc: 'Li vê backendê şablonên otomasyonê tune ne.'
     },
     close: 'Cron bigire',
     title: 'Karên plankirî',
@@ -1493,14 +1537,14 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       paused: 'rawestandî',
       disabled: 'neçalak',
       error: 'xeletî',
-      completed: 'temamkirî',
+      completed: 'temamkirî'
     },
     deliveryLabels: {
       local: 'Ev sermase',
       telegram: 'Telegram',
       discord: 'Discord',
       slack: 'Slack',
-      email: 'E-name',
+      email: 'E-name'
     },
     scheduleLabels: {
       daily: 'Rojane',
@@ -1509,7 +1553,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       monthly: 'Mehane',
       hourly: 'Her saetê',
       'every-15-minutes': 'Her 15 deqîqe',
-      custom: 'Taybet',
+      custom: 'Taybet'
     },
     scheduleHints: {
       daily: 'Her roj saet 9:00',
@@ -1518,7 +1562,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       monthly: 'Roja yekem a her mehê saet 9:00',
       hourly: 'Di destpêka her saetê de',
       'every-15-minutes': 'Her 15 deqîqe',
-      custom: 'Sintaksa Cron an zimanê xwezayî',
+      custom: 'Sintaksa Cron an zimanê xwezayî'
     },
     dayFallback: value => `roj ${value}`,
     everyDayAt: time => `Her roj li ${time}`,
@@ -1526,7 +1570,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     everyDayOfWeekAt: (day, time) => `Her ${day} li ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Her mehê roja ${dayOfMonth} li ${time}`,
     everyHourAt: minute => `Her saet di :${minute} de`,
-    actionsFor: title => `Kiryarên ji bo ${title}`,
+    actionsFor: title => `Kiryarên ji bo ${title}`
   },
   artifacts: {
     search: 'Li berheman bigere...',
@@ -1560,14 +1604,14 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     copyUrl: 'URL kopî bike',
     copyPath: 'Rê kopî bike',
     rangeOf: (start, end, total) => `${start}-${end} ji ${total}`,
-    goToPage: (itemLabel, page) => `Biçe ${itemLabel} rûpela ${page}`,
+    goToPage: (itemLabel, page) => `Biçe ${itemLabel} rûpela ${page}`
   },
   sidebar: {
     nav: {
       'new-session': 'Sesyona nû',
       skills: 'Şiyanîn',
       messaging: 'Peyamdan',
-      artifacts: 'Berhem',
+      artifacts: 'Berhem'
     },
     searchAria: 'Sesyonan bigere',
     searchPlaceholder: 'Li daniştanan bigere…',
@@ -1599,7 +1643,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       namePlaceholder: 'mînak Skunkworks',
       foldersLabel: 'Peldank',
       ideaLabel: 'Fikir',
-      ideaPlaceholder: "Ev proje li ser çi ye? (di IDEA.md de tê tomarkirin)",
+      ideaPlaceholder: 'Ev proje li ser çi ye? (di IDEA.md de tê tomarkirin)',
       ideaGenerate: 'Fikir çêke',
       ideaGenerating: 'Tê çêkirin…',
       ideaShuffle: 'Şablonan tevlihev bike',
@@ -1619,7 +1663,8 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       copyPath: 'Rêyê kopî bike',
       removeFromSidebar: 'Ji kêleka alî veşêre',
       createFailed: 'Proje nehat afirandin',
-      staleBackend: 'Backenda OpenAmer nûve bike da ku proje çêbike — backenda te ji vê sepanê sermaseyê kevintir e (Mîheng → Nûvekirin → Backend).',
+      staleBackend:
+        'Backenda OpenAmer nûve bike da ku proje çêbike — backenda te ji vê sepanê sermaseyê kevintir e (Mîheng → Nûvekirin → Backend).',
       deleteConfirm: 'Ev projeya tomarkirî ji OpenAmer radike. Pel, repoyên git, û worktree destlênedayî dimînin.',
       startWork: 'Worktreeya nû',
       newWorktreeTitle: 'Worktreeya nû',
@@ -1641,13 +1686,15 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       noBranches: 'Ti şax nehatin dîtin',
       removeWorktree: 'Dara xebatê rake',
       removeWorktreeFailed: 'Dara xebatê nehat rakirin (guhertinên nehatine tomarkirin?)',
-      removeWorktreeConfirm: 'Ji git rake (pelrêça dara xebatê radike; şax dimîne), an jî tenê rêzê ji kêleka alî veşêre û dara xebatê li ser dîskê bihêle.',
-      removeWorktreeDirty: 'Di vê dara xebatê de guhertinên nehatine tomarkirin hene. Bi zorê rake (ew guhertinan diavêje), an jî tenê rêzê veşêre û li ser dîskê bihêle.',
+      removeWorktreeConfirm:
+        'Ji git rake (pelrêça dara xebatê radike; şax dimîne), an jî tenê rêzê ji kêleka alî veşêre û dara xebatê li ser dîskê bihêle.',
+      removeWorktreeDirty:
+        'Di vê dara xebatê de guhertinên nehatine tomarkirin hene. Bi zorê rake (ew guhertinan diavêje), an jî tenê rêzê veşêre û li ser dîskê bihêle.',
       forceRemove: 'Bi zorê rake',
       enter: label => `Veke ${label}`,
       reorder: label => `Dîsa rêz bike ${label}`,
       toggle: label => `Danişînên ${label} biguherîne`,
-      back: 'Hemû proje',
+      back: 'Hemû proje'
     },
     newSessionIn: label => `Danişîna nû di ${label} de`,
     showMoreIn: (count, label) => `Zêdetir ${count} di ${label} de nîşan bide`,
@@ -1685,15 +1732,15 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       ageNow: 'niha',
       ageDay: 'r',
       ageHour: 's',
-      ageMin: 'x',
+      ageMin: 'x'
     },
     dateDivider: {
       today: 'Berê îro',
       yesterday: 'Duh',
       thisWeek: 'Berê vê hefteyê',
       lastWeek: 'Hefteya borî',
-      thisMonth: 'Berê vê mehê',
-    },
+      thisMonth: 'Berê vê mehê'
+    }
   },
   updates: {
     applyStatus: {
@@ -1702,11 +1749,12 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       noReturn: 'Backend venegeriya ser online. Dibe ku nûvekirin temam nebûbe — hosta backendê kontrol bike.',
       preparing: 'Backend tê nûkirin…',
       pulling: 'Backend nû dibe…',
-      restarting: 'Backend ji nû ve dest pê dike da ku nûkirinê bar bike…',
+      restarting: 'Backend ji nû ve dest pê dike da ku nûkirinê bar bike…'
     },
     appErrors: {
-      updateLocked: 'Nûvekirin hate betal kirin: paceyeke din a OpenAmer an termînaleke ku openamer dimeşîne vê sazkirinê girtî digire. Wê bigire û dîsa biceribîne.',
-      updateFailed: 'Nûvekirin temam nebû. Xem neke — tiştek winda nebû. Tu dikarî niha dîsa biceribînî.',
+      updateLocked:
+        'Nûvekirin hate betal kirin: paceyeke din a OpenAmer an termînaleke ku openamer dimeşîne vê sazkirinê girtî digire. Wê bigire û dîsa biceribîne.',
+      updateFailed: 'Nûvekirin temam nebû. Xem neke — tiştek winda nebû. Tu dikarî niha dîsa biceribînî.'
     },
     stages: {
       idle: 'Amade dibe…',
@@ -1720,7 +1768,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       done: 'Nûkirin qediya',
       manual: 'Ji termînala xwe nû bike',
       guiSkew: 'Sepana sermaseyê nû bike',
-      error: 'Nûkirin sekinî',
+      error: 'Nûkirin sekinî'
     },
     checking: 'Li nûkirinan tê gerîn…',
     checkFailedTitle: 'Kontrola nûkirinan pêk nehat',
@@ -1740,19 +1788,23 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     maybeLater: 'Dibe ku paşê.',
     moreChanges: count => `+ ${count} guhertinên din ${count === 1 ? '' : 's'} hene.`,
     manualTitle: 'Ji termînala xwe nûve bike',
-    manualBody: 'Te OpenAmer ji rêzika fermanê saz kir, ji ber vê yekê nûvekirin jî li wir dimeşin. Vê li termînala xwe bizeliqîne:',
+    manualBody:
+      'Te OpenAmer ji rêzika fermanê saz kir, ji ber vê yekê nûvekirin jî li wir dimeşin. Vê li termînala xwe bizeliqîne:',
     manualPickedUp: 'OpenAmer cara din ku tu wê vedikî, guhertoya nû werdigire.',
     guiSkewTitle: 'Sepana sermaseyê nûve bike',
-    guiSkewBody: 'Backend hat nûvekirin, lê pakêta vê sepana sermaseyê nehat guhertin. Sepana sermaseyê ya OpenAmer (AppImage / .deb / .rpm ya te) nûve bike an ji nû ve saz bike da ku li hev bîne.',
+    guiSkewBody:
+      'Backend hat nûvekirin, lê pakêta vê sepana sermaseyê nehat guhertin. Sepana sermaseyê ya OpenAmer (AppImage / .deb / .rpm ya te) nûve bike an ji nû ve saz bike da ku li hev bîne.',
     copy: 'Kopî bike',
     copied: 'Hat kopîkirin',
     done: 'Qediya',
-    applyingBody: 'Nûvekerê OpenAmer di pencereya xwe ya cuda de dimeşe û gava qediya OpenAmer bixweber ji nû ve vedike. Ji kerema xwe heta nûvekirinê bi xwe OpenAmer ji nû ve veneke.',
-    applyingBodyBackend: 'Backenda dûr nûvekirinê pêk tîne û dê ji nû ve dest pê bike. Dema ku vegeriya, OpenAmer bixweber ji nû ve tê girêdan.',
+    applyingBody:
+      'Nûvekerê OpenAmer di pencereya xwe ya cuda de dimeşe û gava qediya OpenAmer bixweber ji nû ve vedike. Ji kerema xwe heta nûvekirinê bi xwe OpenAmer ji nû ve veneke.',
+    applyingBodyBackend:
+      'Backenda dûr nûvekirinê pêk tîne û dê ji nû ve dest pê bike. Dema ku vegeriya, OpenAmer bixweber ji nû ve tê girêdan.',
     applyingClose: 'Ev pencere dê di dema nûvekirinê de bigire, paşê OpenAmer bi xwe ji nû ve vedibe.',
     errorTitle: 'Nûvekirin bi dawî nebû',
     errorBody: 'Xem nake — tiştek winda nebû. Tu dikarî niha dîsa biceribînî.',
-    notNow: 'Ne niha',
+    notNow: 'Ne niha'
   },
   install: {
     stageStates: {
@@ -1760,7 +1812,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       running: 'Tê sazkirin',
       succeeded: 'Temam',
       skipped: 'Hat derbaskirin',
-      failed: 'Biserneket',
+      failed: 'Biserneket'
     },
     oneTimeTitle: 'OpenAmer pêdivî bi sazkirineke yekcar heye',
     installCommand: 'Fermana sazkirinê',
@@ -1769,15 +1821,18 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     installTo: 'Dê were sazkirin li:',
     retryAfterRun: 'Min ew xebitand -- dîsa biceribîne',
     setupChoiceTitle: 'OpenAmer Desktop saz bike',
-    setupChoiceDesc: 'Vê sepanê bi gatewayeke OpenAmer a ku te berê dimeşîne ve girêde, an OpenAmer li ser vê kompîturê bi cihî saz bike.',
+    setupChoiceDesc:
+      'Vê sepanê bi gatewayeke OpenAmer a ku te berê dimeşîne ve girêde, an OpenAmer li ser vê kompîturê bi cihî saz bike.',
     connectExistingTitle: 'Bi OpenAmer a heyî ve girêde',
     connectExistingShort: 'Ya heyî girêde',
-    connectExistingDesc: 'Backendeke dûr bi tokena danişînê an têketina gerokê bikar bîne. Sazkirina herêmî dest pê nake.',
+    connectExistingDesc:
+      'Backendeke dûr bi tokena danişînê an têketina gerokê bikar bîne. Sazkirina herêmî dest pê nake.',
     installLocalTitle: 'OpenAmer bi cihî saz bike',
     installLocalDesc: 'OpenAmer dakêşe, jîngeha wê ya Python çêke, û backendê li ser vê kompîturê bixebitîne.',
     localStartUnavailable: 'Sazkirina herêmî dest pê nekir. OpenAmer Desktop ji nû ve dest pê bike û dîsa biceribîne.',
     remoteSetupTitle: 'Bi OpenAmer a heyî ve girêde',
-    remoteSetupDesc: 'URLya gatewayê ya xwe binivîse. OpenAmer Desktop dê tespît bike ka token an têketina gerokê hewce ye.',
+    remoteSetupDesc:
+      'URLya gatewayê ya xwe binivîse. OpenAmer Desktop dê tespît bike ka token an têketina gerokê hewce ye.',
     remoteUrlTitle: 'URLya gatewayê',
     remoteUrlDesc: 'URLya bingehîn a gatewaya OpenAmer bikar bîne, dema dûr be https:// jî tê de.',
     remoteUrlPlaceholder: 'https://gateway.example.com/openamer',
@@ -1792,7 +1847,8 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     signInIncomplete: 'Paceya têketinê berî temambûna nasnamekirinê hate girtin.',
     tokenTitle: 'Tokena danişînê',
     tokenDesc: 'Tokena danişînê ji pelê .env a gatewaya dûr pêve bike.',
-    unsupportedDesc: platform => `Sazkirina otomatîk a destpêka yekem hîn li ser ${platform} tune. Terminalê veke û fermana jêrîn bimeşîne, paşê vê sepanê dîsa veke. Destpêkên paşê vê gavê derbas dikin.`,
+    unsupportedDesc: platform =>
+      `Sazkirina otomatîk a destpêka yekem hîn li ser ${platform} tune. Terminalê veke û fermana jêrîn bimeşîne, paşê vê sepanê dîsa veke. Destpêkên paşê vê gavê derbas dikin.`,
     authNeedsOauth: provider => `Berî ceribandina vê dergahê bi ${provider} têkeve.`,
     signInWith: provider => `Bi ${provider} têkeve`,
     pasteSessionToken: 'Tokena danişînê têxe',
@@ -1805,8 +1861,10 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     failedTitle: 'Sazkirin têk çû',
     settingUpTitle: 'Amadekirina OpenAmer Agent',
     finishingTitle: 'Temamkirin',
-    failedDesc: 'Yek ji gavên sazkirinê têk çû. Li Windowsê, ev dibe ku çêbe heke OpenAmer CLI an jî yekîneyeke din a desktopê dimeşe. Hemû yekîneyên OpenAmer ên dimeşin rawestîne, paşê dîsa biceribîne. Ji bo tomara tevahî agahiyên jêrîn an jî logê desktopê kontrol bike.',
-    activeDesc: 'Ev sazkirineke yek-car e. Sazkerê OpenAmer pêkhateyên pêwîst dadigire û makîneya te rêk dixe. Destpêkên paşerojê vê gavê derbas dikin.',
+    failedDesc:
+      'Yek ji gavên sazkirinê têk çû. Li Windowsê, ev dibe ku çêbe heke OpenAmer CLI an jî yekîneyeke din a desktopê dimeşe. Hemû yekîneyên OpenAmer ên dimeşin rawestîne, paşê dîsa biceribîne. Ji bo tomara tevahî agahiyên jêrîn an jî logê desktopê kontrol bike.',
+    activeDesc:
+      'Ev sazkirineke yek-car e. Sazkerê OpenAmer pêkhateyên pêwîst dadigire û makîneya te rêk dixe. Destpêkên paşerojê vê gavê derbas dikin.',
     progress: (completed, total) => `${completed} ji ${total} gavan temam bûne`,
     currentStage: stage => ` -- niha: ${stage}`,
     fetchingManifest: 'Manîfesta sazkerê tê stendin...',
@@ -1820,7 +1878,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     transcriptSaved: 'Tomara tevahî hate tomarkirin li',
     copiedOutput: 'Hate kopîkirin!',
     copyOutput: 'Encamê kopî bike',
-    reloadRetry: 'Ji nû ve bar bike û dîsa biceribîne',
+    reloadRetry: 'Ji nû ve bar bike û dîsa biceribîne'
   },
   desktop: {
     attachImages: 'Wêneyan pêve bike',
@@ -1833,7 +1891,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       timedOut: 'Li benda gateway ma û dem derbas bû. Ma `openamer gateway` dixebite?',
       success: platform => `Radestî ${platform} hat kirin. Her dem li vir berdewam bike.`,
       systemNote: platform => `↻ Radestî ${platform} hat kirin — her dem li vir berdewam bike.`,
-      failed: error => `Radestkirin têk çû: ${error}`,
+      failed: error => `Radestkirin têk çû: ${error}`
     },
     audioReadFailed: 'Dengê tomarkirî nehat xwendin',
     sessionUnavailable: 'Sessîyon berdest nîne',
@@ -1849,7 +1907,8 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} ji bo vê danişînê`,
     yoloTitle: 'YOLO',
     yoloToggleFailed: 'YOLO nehat guhertin',
-    profileStatus: current => `Profil: ${current}. Ji bo destpêkirina sohbetê di profîlek din de, /profile <name> an jî hilbijêra "Danişîna Nû" bikar bîne.`,
+    profileStatus: current =>
+      `Profil: ${current}. Ji bo destpêkirina sohbetê di profîlek din de, /profile <name> an jî hilbijêra "Danişîna Nû" bikar bîne.`,
     unknownProfile: 'Profîla nenas',
     noProfileNamed: (target, available) => `Profîlek bi navê "${target}" tune. Berdest: ${available}`,
     newChatsProfile: name => `Sohbetên nû dê profîla ${name} bikar bînin.`,
@@ -1859,8 +1918,9 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     regenerateFailed: 'Ji nû ve çêkirin biserneket',
     editFailed: 'Guherandin biserneket',
     resumeFailed: 'Berdewamkirin bi ser neket',
-    resumeStrandedTitle: "Ev danişîn nehat barkirin",
-    resumeStrandedBody: 'Pêwendiya bi vê danişînê re bi ser neket û hewldanên otomatîk dev jê berdan. Kontrol bike ku dergeh dixebite, paşê dîsa biceribîne.',
+    resumeStrandedTitle: 'Ev danişîn nehat barkirin',
+    resumeStrandedBody:
+      'Pêwendiya bi vê danişînê re bi ser neket û hewldanên otomatîk dev jê berdan. Kontrol bike ku dergeh dixebite, paşê dîsa biceribîne.',
     resumeRetry: 'Dîsa biceribîne',
     nothingToBranch: 'Tiştek ji bo şaxkirinê tune',
     branchNeedsChat: 'Berî şaxkirinê sohbetekê dest pê bike an berdewam bike.',
@@ -1889,31 +1949,31 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     imagePreviewFailed: 'Pêşdîtina wêneyê serneket',
     imageAttach: 'Wêne pêve bike',
     imageWriteFailed: 'Nivîsandina wêneyê li dîskê serneket.',
-    imageAttachFailed: 'Pêvek kirina wêneyê serneket',
+    imageAttachFailed: 'Pêvek kirina wêneyê serneket'
   },
   errors: {
     genericFailure: 'Xeletiyek çêbû',
     boundaryTitle: 'Di navrûyê de tiştek xera bû',
     boundaryDesc: 'Dîmen rastî xeletiyeke nediyar hat. Sohbet û mîhengên te ewle ne.',
     reloadWindow: 'Pencereyê dîsa bar bike',
-    openLogs: 'Tomaran veke',
+    openLogs: 'Tomaran veke'
   },
   ui: {
     search: {
-      clear: 'Lêgerînê paqij bike',
+      clear: 'Lêgerînê paqij bike'
     },
     pagination: {
       label: 'rûpelkirin',
       previous: 'Berê',
       previousAria: 'Biçe rûpela berê',
       next: 'Pêş',
-      nextAria: 'Here rûpela pêş',
+      nextAria: 'Here rûpela pêş'
     },
     sidebar: {
       title: 'Kêleka alî',
       description: 'Kêleka alî ya mobîl nîşan dide.',
-      toggle: 'Kêleka alî vekirin/girtin',
-    },
+      toggle: 'Kêleka alî vekirin/girtin'
+    }
   },
   composer: {
     stopDictation: 'Dengnivîsê rawestîne',
@@ -1934,7 +1994,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       '/resume': 'Danişîneke berê bidomîne',
       '/details': 'Asta hûrgiliya transkrîptê kontrol bike',
       '/copy': 'Hilbijartin an peyama dawî ya alîkar kopî bike',
-      '/quit': 'Ji OpenAmer derkeve',
+      '/quit': 'Ji OpenAmer derkeve'
     },
     hotkeyDescs: {
       'composer.mention': 'Referansa pelan, peldankan, URL û git',
@@ -1944,7 +2004,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       'composer.sendQueued': 'Dora din a li bendê bişîne',
       'keybinds.openPanel': 'Hemû kurtebirên klavyeyê',
       'composer.cancel': 'Popover bigire · xebatê betal bike',
-      'composer.history': 'Popover / dîrokê biguhezîne',
+      'composer.history': 'Popover / dîrokê biguhezîne'
     },
     attachUrlTitle: 'URLekê pêve bike',
     attachUrlDesc: 'OpenAmer rûpelê tîne û wek çarçove ji bo vê dorê tê de dixe.',
@@ -1967,20 +2027,20 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     newSessionPlaceholders: [
       'Em çi ava dikin?',
       'Erkekî bide OpenAmer',
-      "Di hişê te de çi heye?",
+      'Di hişê te de çi heye?',
       'Ya ku pêwîstiya te pê heye rave bike',
       'Em li ser çi bixebitin?',
       'Her tiştî bipirse',
-      'Bi armancekê dest pê bike',
+      'Bi armancekê dest pê bike'
     ],
     followUpPlaceholders: [
       'Şopandinekê bişîne',
       'Zêdetir agahî zêde bike',
       'Daxwazê serrast bike',
-      "Paşê çi?",
+      'Paşê çi?',
       'Berdewam bike',
       'Bêtir pêş bixe',
-      'Sererast bike an berdewam bike',
+      'Sererast bike an berdewam bike'
     ],
     startVoice: 'Hevpeyvîna dengî dest pê bike',
     queueMessage: 'Peyam bixe rêzê',
@@ -2034,23 +2094,24 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       codeReview: {
         label: 'Nirxandina kodê',
         description: 'Guhertina heyî ji bo paşveçûn, rewşên sînor ên winda û testên kêm çavdêrî bike.',
-        text: 'Ji kerema xwe vê ji bo xeletî, paşveçûn û testên winda binirxîne.',
+        text: 'Ji kerema xwe vê ji bo xeletî, paşveçûn û testên winda binirxîne.'
       },
       implementationPlan: {
         label: 'Plana bicihanînê',
         description: 'Berî dest lê danê kodê rêbazekê nexşe bike da ku diff li ser armancê bimîne.',
-        text: 'Ji kerema xwe berî guhertina kodê planeke kurt a pêkanînê amade bike.',
+        text: 'Ji kerema xwe berî guhertina kodê planeke kurt a pêkanînê amade bike.'
       },
       explainThis: {
         label: 'Vê rave bike',
         description: 'Bi hûrgilî rave bike ka koda hilbijartî çawa dixebite û girêdanê bide dosyeyên sereke.',
-        text: 'Ji kerema xwe rave bike ka ev çawa dixebite û nîşanî min bide dosyeyên sereke.',
-      },
-    },
+        text: 'Ji kerema xwe rave bike ka ev çawa dixebite û nîşanî min bide dosyeyên sereke.'
+      }
+    }
   },
   preview: {
     diskChangedTitle: 'Pel li ser dîskê guherî',
-    diskChangedBody: 'Ev pel ji dema ku te vekir guheriye. Bi guhertoya xwe binivîse serê, an jî guhertinên xwe bavêje û dîsa bar bike?',
+    diskChangedBody:
+      'Ev pel ji dema ku te vekir guheriye. Bi guhertoya xwe binivîse serê, an jî guhertinên xwe bavêje û dîsa bar bike?',
     overwrite: 'Binivîse serê',
     discardReload: 'Bavêje & dîsa bar bike',
     console: {
@@ -2071,7 +2132,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       sentTitle: 'Bo sohbetê hat şandin',
       messages: count => `${count} peyamên konsolê`,
       selected: count => `${count} hilbijartî`,
-      sentMessage: count => `${count} têketina tomarê ${count === 1 ? 'y' : 'ies'} li qutiya nivîsê hat zêdekirin`,
+      sentMessage: count => `${count} têketina tomarê ${count === 1 ? 'y' : 'ies'} li qutiya nivîsê hat zêdekirin`
     },
     web: {
       appFailedToBoot: 'Sepana pêşdîtinê nekarî dest pê bike',
@@ -2092,12 +2153,15 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       reloadingNow: 'Pêşdîtin niha ji nû ve tê barkirin.',
       restartFailedTitle: 'Ji nû ve destpêkirina pêşdîtinê têk çû',
       restartFailedMessage: 'OpenAmer nikaribû serverê ji nû ve dest pê bike.',
-      stillWorking: 'OpenAmer hîn dixebite, lê hîn encama destpêkirina nû nehatiye. Dibe ku fermana serverê di pêşiyê de bixebite.',
+      stillWorking:
+        'OpenAmer hîn dixebite, lê hîn encama destpêkirina nû nehatiye. Dibe ku fermana serverê di pêşiyê de bixebite.',
       workspaceReloading: 'Qada xebatê guherî, pêşdîtin tê nûkirin',
-      moduleMimeDescription: 'Skrîptên modulan bi cureya MIME ya çewt tên pêşkêşkirin. Ev bi gelemperî tê wê wateyê ku servereke pelan a statîk li şûna servera pêşvebirinê ya projeyê sepaneke Vite/React pêşkêş dike.',
+      moduleMimeDescription:
+        'Skrîptên modulan bi cureya MIME ya çewt tên pêşkêşkirin. Ev bi gelemperî tê wê wateyê ku servereke pelan a statîk li şûna servera pêşvebirinê ya projeyê sepaneke Vite/React pêşkêş dike.',
       lookingRestart: taskId => `OpenAmer li serverek pêşdîtinê digere ku ji nû ve were destpêkirin (${taskId})`,
       startRestartFailed: message => `Dest bi ji nû ve destpêkirina serverê nehat kirin: ${message}`,
-      finishedRestarting: message => `OpenAmer ji nû ve destpêkirina serverê pêşdîtinê qedand${message ? `: ${message}` : ''}`,
+      finishedRestarting: message =>
+        `OpenAmer ji nû ve destpêkirina serverê pêşdîtinê qedand${message ? `: ${message}` : ''}`,
       failedRestarting: message => `Ji nû ve destpêkirina serverê têk çû: ${message}`,
       fileChanged: url => `Pel guherî, pêşdîtin tê nûkirin: ${url}`,
       filesChanged: (count, url) => `${count} guhertinên pelan, pêşdîtin tê nûkirin: ${url}`,
@@ -2105,7 +2169,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       loadFailedConsole: (code, message) => `Barkirin têk çû${code ? ` (${code})` : ''}: ${message}`,
       unreachableDescription: 'Nikaribû bigihîje rûpela pêşdîtinê.',
       openTarget: url => `Veke ${url}`,
-      fallbackTitle: 'Pêşdîtin',
+      fallbackTitle: 'Pêşdîtin'
     },
     tab: 'Pêşdîtin',
     closeTab: label => `Bigre ${label}`,
@@ -2136,7 +2200,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     edit: 'Biguherîne',
     editing: 'Guherandin',
     unsavedChanges: 'Guhertinên netomarkirî',
-    saveFailed: message => `Tomar nehat kirin: ${message}`,
+    saveFailed: message => `Tomar nehat kirin: ${message}`
   },
   assistant: {
     clarify: {
@@ -2151,7 +2215,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       other: 'Ya din (bersiva xwe binivîse)',
       placeholder: 'Bersiva xwe binivîse…',
       skip: 'Derbas bike',
-      lateAnswer: (question, choice) => `Derbarê: "${question}" — bersiva min: ${choice}`,
+      lateAnswer: (question, choice) => `Derbarê: "${question}" — bersiva min: ${choice}`
     },
     tool: {
       code: 'Kod',
@@ -2160,7 +2224,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       copyOutput: 'Encamê kopî bike',
       copyCommand: 'Fermanê kopî bike',
       copyContent: 'Naverokê kopî bike',
-      copyUrl: 'URL\'yê kopî bike',
+      copyUrl: "URL'yê kopî bike",
       copyResults: 'Encamên kopî bike',
       copyQuery: 'Pirsê kopî bike',
       copyFile: 'Pelê kopî bike',
@@ -2185,123 +2249,123 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
         ran: 'Hat xebitandin',
         running: 'Tê xebitandin',
         ranCode: 'Kod hat xebitandin',
-        runningCode: 'Skrîptkirin',
+        runningCode: 'Skrîptkirin'
       },
       prefixes: {
         browser: 'Gerok',
-        web: 'Malper',
+        web: 'Malper'
       },
       titles: {
         browser_click: {
           done: 'Hêmana rûpelê hat tikandin',
           pending: 'Hêmana rûpelê tê tikandin',
-          pendingAction: 'Tê tikandin',
+          pendingAction: 'Tê tikandin'
         },
         browser_fill: {
           done: 'Qada formê dagirt',
           pending: 'Qada formê tê dagirtin',
-          pendingAction: 'Dagirtin',
+          pendingAction: 'Dagirtin'
         },
         browser_navigate: {
           done: 'Rûpel vebû',
           pending: 'Rûpel tê vekirin',
-          pendingAction: 'Vekirin',
+          pendingAction: 'Vekirin'
         },
         browser_snapshot: {
           done: 'Wêneya rûpelê hat girtin',
           pending: 'Wêneya rûpelê tê girtin',
-          pendingAction: 'Tê girtin',
+          pendingAction: 'Tê girtin'
         },
         browser_take_screenshot: {
           done: 'Dîmena ekranê hat girtin',
           pending: 'Dîmena ekranê tê girtin',
-          pendingAction: 'Tê girtin',
+          pendingAction: 'Tê girtin'
         },
         browser_type: {
           done: 'Li ser rûpelê hat nivîsandin',
           pending: 'Li ser rûpelê tê nivîsandin',
-          pendingAction: 'Tê nivîsandin',
+          pendingAction: 'Tê nivîsandin'
         },
         clarify: {
           done: 'Pirs hat kirin',
           pending: 'Pirs tê kirin',
-          pendingAction: 'Pirs kirin',
+          pendingAction: 'Pirs kirin'
         },
         cronjob: {
           done: 'Karê cron',
           pending: 'Karê cron tê plankirin',
-          pendingAction: 'Plankirin',
+          pendingAction: 'Plankirin'
         },
         edit_file: {
           done: 'Pel hat sererastkirin',
           pending: 'Pel tê sererastkirin',
-          pendingAction: 'Sererastkirin',
+          pendingAction: 'Sererastkirin'
         },
         execute_code: {
           done: 'Kod hat xebitandin',
           pending: 'Skrîptkirin',
-          pendingAction: 'Skrîptkirin',
+          pendingAction: 'Skrîptkirin'
         },
         image_generate: {
           done: 'Wêne çêkir',
           pending: 'Wêne tê çêkirin',
-          pendingAction: 'Tê çêkirin',
+          pendingAction: 'Tê çêkirin'
         },
         list_files: {
           done: 'Pel rêz kirin',
           pending: 'Pel têne rêzkirin',
-          pendingAction: 'Rêzkirin',
+          pendingAction: 'Rêzkirin'
         },
         patch: {
           done: 'Pel patch kir',
           pending: 'Pel tê patchkirin',
-          pendingAction: 'Patchkirin',
+          pendingAction: 'Patchkirin'
         },
         read_file: {
           done: 'Pelê bixwîne',
           pending: 'Pel tê xwendin',
-          pendingAction: 'Xwendin',
+          pendingAction: 'Xwendin'
         },
         search_files: {
           done: 'Li pelan hate gerîn',
           pending: 'Li pelan tê gerîn',
-          pendingAction: 'Lêgerîn',
+          pendingAction: 'Lêgerîn'
         },
         session_search_recall: {
           done: 'Li dîroka danişînê hate gerîn',
           pending: 'Li dîroka danişînê tê gerîn',
-          pendingAction: 'Lêgerîn',
+          pendingAction: 'Lêgerîn'
         },
         terminal: {
           done: 'Ferman hate xebitandin',
           pending: 'Ferman tê xebitandin',
-          pendingAction: 'Dimeşe',
+          pendingAction: 'Dimeşe'
         },
         todo: {
           done: 'Erkên nûkirî',
           pending: 'Erk tên nûkirin',
-          pendingAction: 'Tê nûkirin',
+          pendingAction: 'Tê nûkirin'
         },
         vision_analyze: {
           done: 'Wêne hate analîzkirin',
           pending: 'Wêne tê analîzkirin',
-          pendingAction: 'Tê analîzkirin',
+          pendingAction: 'Tê analîzkirin'
         },
         web_extract: {
           done: 'Malper hate xwendin',
           pending: 'Malper tê xwendin',
-          pendingAction: 'Tê xwendin',
+          pendingAction: 'Tê xwendin'
         },
         web_search: {
           done: 'Li webê hate lêgerîn',
           pending: 'Li webê tê lêgerîn',
-          pendingAction: 'Lêgerîn',
+          pendingAction: 'Lêgerîn'
         },
         write_file: {
           done: 'Pel hate guherandin',
           pending: 'Pel tê guherandin',
-          pendingAction: 'Guherandin',
-        },
+          pendingAction: 'Guherandin'
+        }
       },
       recoveredMany: count => `Piştî ${count} gavên têkçûyî sererast bû`,
       failedMany: count => `${count} gav têkçûn`,
@@ -2311,14 +2375,15 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Dixebitîne ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Dixebitîne ${action.toLowerCase()}`,
-      },
+        runningTool: action => `Dixebitîne ${action.toLowerCase()}`
+      }
     },
     thread: {
       loadingSession: 'Danişîn tê barkirin',
       showEarlier: 'Peyamên berê nîşan bide',
       loadingResponse: 'OpenAmer bersivekê bar dike',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       thinking: 'Difikire',
@@ -2346,7 +2411,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       restoreNext: 'Vegerîne xala kontrolê ya paşê',
       goForward: 'Pêş ve here',
       sendEdited: 'Peyama sererastkirî bişîne',
-      attachingFile: 'Tê pêvekirin…',
+      attachingFile: 'Tê pêvekirin…'
     },
     approval: {
       gatewayDisconnected: 'Dergehê OpenAmer nehatiye girêdan',
@@ -2359,9 +2424,10 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       jumpToApproval: 'Pejirandin pêwîst e',
       reject: 'Red bike',
       alwaysTitle: 'Her dem destûrê bide vê fermanê?',
-      alwaysDescription: pattern => `Ev şêwaza “${pattern}” li lîsteya destûrê ya daîmî zêde dike (~/.openamer/config.yaml). OpenAmer dîsa ji bo fermanên wek vê napirse — ne di vê danişînê de û ne jî di danişîneke pêşerojê de.`,
-      alwaysAllow: 'Her dem destûr bide',
-    },
+      alwaysDescription: pattern =>
+        `Ev şêwaza “${pattern}” li lîsteya destûrê ya daîmî zêde dike (~/.openamer/config.yaml). OpenAmer dîsa ji bo fermanên wek vê napirse — ne di vê danişînê de û ne jî di danişîneke pêşerojê de.`,
+      alwaysAllow: 'Her dem destûr bide'
+    }
   },
   common: {
     apply: 'Bisepîne',
@@ -2402,7 +2468,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     update: 'Nûjen bike',
     tryHint: term => `Biceribîne “${term}”`,
     on: 'Çalak',
-    off: 'Neçalak',
+    off: 'Neçalak'
   },
   fileMenu: {
     revealFinder: 'Di Finder de nîşan bide',
@@ -2417,7 +2483,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     renameLabel: 'Navê nû',
     deleteTitle: name => `Jêbirin ${name}?`,
     deleteBody: 'Ew ê were avêtin Çopê — tu dikarî ji wir vejînî.',
-    pathCopied: 'Rêç hat kopîkirin',
+    pathCopied: 'Rêç hat kopîkirin'
   },
   boot: {
     ready: 'OpenAmer Desktop amade ye',
@@ -2427,7 +2493,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       loadingSettings: 'Mîhengên OpenAmer bar dike',
       loadingSessions: 'Bar kirina sesyonên dawî',
       startingDesktopConnection: 'Destpêkirina girêdana desktopê',
-      startingOpenAmerDesktop: 'Destpêkirina OpenAmer Desktop…',
+      startingOpenAmerDesktop: 'Destpêkirina OpenAmer Desktop…'
     },
     errors: {
       backgroundExited: 'Proceya paşîn a OpenAmer derket.',
@@ -2436,13 +2502,15 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       desktopBootFailed: 'Çalakîya desktopê serneket',
       gatewayConnectionLost: 'Girêdana gatewayê winda bû',
       gatewaySignInRequired: 'Pêdivî ye ku gatewayê têkevin',
-      ipcBridgeUnavailable: 'Brîdgera IPC ya desktopê ne heye.',
+      ipcBridgeUnavailable: 'Brîdgera IPC ya desktopê ne heye.'
     },
     failure: {
-      title: "OpenAmer nikaribû dest pê bike",
-      description: "Gatewayê paşîn nehatiye çêkirin. Ji bo çarenûsê yên jêrîn yên yekê biceribîne. Tu tişt li vir ne ku sohbetên an mîhengên te jêbirin.",
+      title: 'OpenAmer nikaribû dest pê bike',
+      description:
+        'Gatewayê paşîn nehatiye çêkirin. Ji bo çarenûsê yên jêrîn yên yekê biceribîne. Tu tişt li vir ne ku sohbetên an mîhengên te jêbirin.',
       remoteTitle: 'Pêdivî ye ku gatewayê dûr têkevin',
-      remoteDescription: 'Xebata gatewayê dûrê te derket. Ji nû ve têkevin da ku vegere. Tu tişt li vir ne ku sohbetên an mîhengên te jêbirin.',
+      remoteDescription:
+        'Xebata gatewayê dûrê te derket. Ji nû ve têkevin da ku vegere. Tu tişt li vir ne ku sohbetên an mîhengên te jêbirin.',
       retry: 'Dîsa biceribîne',
       repairInstall: 'Sazkirina çêkirinê',
       useLocalGateway: 'Bikaranîn gatewayê herêmî',
@@ -2450,9 +2518,11 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       back: 'Paş',
       openLogs: 'Vekirina rojnameyên',
       repairHint: 'Sazkirina çêkirinê installerê dide dest pê dikin û dikare çend deqeyan li ser komputera nû were.',
-      remoteSignInHint: signInLabel => `Ji xebata ku têkevinê browserê dûrê têkeve, paşê ${signInLabel} veke. Bikarhêner gatewayê herêmî bikar bîne da ku backendê têkildarê veguherîne.`,
+      remoteSignInHint: signInLabel =>
+        `Ji xebata ku têkevinê browserê dûrê têkeve, paşê ${signInLabel} veke. Bikarhêner gatewayê herêmî bikar bîne da ku backendê têkildarê veguherîne.`,
       signOutAndSignIn: 'Têkeve & têkeve',
-      remoteFailureHint: 'URL-ya gatewayê kontrol bike û têkeve di mîhengên gatewayê de, an jî bi gatewayê herêmî veguherîne.',
+      remoteFailureHint:
+        'URL-ya gatewayê kontrol bike û têkeve di mîhengên gatewayê de, an jî bi gatewayê herêmî veguherîne.',
       hideRecentLogs: 'Rojnameyên dawî veşêre',
       showRecentLogs: 'Rojnameyên dawî nîşan bide',
       signedInTitle: 'Têkeve',
@@ -2462,8 +2532,8 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       signInFailed: 'Têkeve serneket',
       signInToRemoteGateway: 'Têkeve gatewayê dûrê',
       signInWithProvider: provider => `Têkeve bi ${provider}`,
-      identityProvider: 'pêşkêşkerê nasnameya te',
-    },
+      identityProvider: 'pêşkêşkerê nasnameya te'
+    }
   },
   notifications: {
     region: 'Agahdarî',
@@ -2476,21 +2546,23 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     copyDetail: 'Kopîya detayê',
     copyDetailFailed: 'Nikare detailê ragihandinê kopî bike',
     backendOutOfDateTitle: 'Backendê paşîn kevneşop e',
-    backendOutOfDateMessage: 'Backendê OpenAmerê te kevneşop e ji bo vê çêkirina desktopê û dikare ne bi rastî bixebite. Nûve bike da ku wan bi hev re were.',
+    backendOutOfDateMessage:
+      'Backendê OpenAmerê te kevneşop e ji bo vê çêkirina desktopê û dikare ne bi rastî bixebite. Nûve bike da ku wan bi hev re were.',
     installMethodUnsupportedTitle: 'Metoda sazkirinê nayê destekirin',
     updateOpenAmer: 'Nûve bike OpenAmer',
     updateReadyTitle: 'Nûveya amade',
     updateReadyMessage: count => `${count} guherîna nû ${count === 1 ? '' : 's'} berdest e.`,
-    seeWhatsNew: "Bibîne çi nû ye",
+    seeWhatsNew: 'Bibîne çi nû ye',
     errors: {
       elevenLabsNeedsKey: 'ElevenLabs STT pêdivî ye ELEVENLABS_API_KEY.',
       elevenLabsRejectedKey: 'ElevenLabs API key-ê red kir (401).',
       gatewayAuthFailed: 'Nasnameya gatewayê serneket — API_SERVER_KEY-ê xwe kontrol bike.',
-      methodNotAllowed: 'Backendê desktopê daxwaza te red kir (405 Method Not Allowed). Ji bo çêkirina OpenAmer Desktopê dîsa dest pê bike.',
+      methodNotAllowed:
+        'Backendê desktopê daxwaza te red kir (405 Method Not Allowed). Ji bo çêkirina OpenAmer Desktopê dîsa dest pê bike.',
       microphonePermission: 'Destûra mikrofonê red kir.',
       openaiRejectedApiKey: 'OpenAI API key-ê red kir.',
       openaiRejectedApiKeyWithStatus: status => `OpenAI API key-ê red kir (${status} invalid_api_key).`,
-      openaiTtsNeedsKey: 'OpenAI TTS pêdivî ye VOICE_TOOLS_OPENAI_KEY an OPENAI_API_KEY.',
+      openaiTtsNeedsKey: 'OpenAI TTS pêdivî ye VOICE_TOOLS_OPENAI_KEY an OPENAI_API_KEY.'
     },
     voice: {
       configureSpeechToText: 'Speech-to-text-ê saz bike da ku moda dengê bikar bîne.',
@@ -2509,7 +2581,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       transcriptionFailed: 'Transkripsiyona ses şîşt',
       transcriptionUnavailable: 'Transkripsiyona ses hînû nehatîye.',
       tryRecordingAgain: 'Dûbare tomarkirin.',
-      unavailable: 'Ses nehatîye',
+      unavailable: 'Ses nehatîye'
     },
     native: {
       approvalTitle: 'Razîname pêwîst e',
@@ -2522,11 +2594,12 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       turnErrorTitle: 'Sêranî şîşt',
       backgroundDoneTitle: 'Karê paşve kochî',
       backgroundFailedTitle: 'Karê paşve şikestî',
-      creditsTitle: 'Kredî',
-    },
+      creditsTitle: 'Kredî'
+    }
   },
   remoteDisplayBanner: {
-    message: reason => `Rendêringa softwerê çalak e — monitora dûrxane tune kiriye (${reason}). Zûbûna GPU vekirîye ji bo parastina şîranî.`,
+    message: reason =>
+      `Rendêringa softwerê çalak e — monitora dûrxane tune kiriye (${reason}). Zûbûna GPU vekirîye ji bo parastina şîranî.`
   },
   billingBlock: {
     titleOpenamer: 'Kredîyên OpenAmer dawî bûne',
@@ -2534,7 +2607,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     fallbackMessage: 'Hesab kredî nayê. Zêde bike kredî.',
     openBilling: 'Vekirina fature',
     addCredits: 'Zêde bike kredî',
-    dismiss: 'Rêz bike',
+    dismiss: 'Rêz bike'
   },
   titlebar: {
     hideSidebar: 'Şûna lave şardine',
@@ -2554,7 +2627,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     layoutEditorTitle: 'Dewirkerê layout — ⌘-klik layoutî reset dike',
     minimize: 'Biçûk bike',
     maximize: 'Mezin bike',
-    closeWindow: 'Bigire',
+    closeWindow: 'Bigire'
   },
   language: {
     label: 'Ziman',
@@ -2563,7 +2636,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     saveError: 'Nûvekirina zimanê serneket',
     switchTo: 'Zimanê guherîn',
     searchPlaceholder: 'Zimanên bigere…',
-    noResults: 'Zimanek hatin dîtin',
+    noResults: 'Zimanek hatin dîtin'
   },
   starmap: {
     title: 'Grafa bîrê',
@@ -2580,7 +2653,8 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     emptyTitle: 'Hêj tiştek nehatiye fêrbûn',
     emptyDesc: 'Dema OpenAmer ji bo karê te jêhatîbûn û bîranînan ava dike, ew li vir xuya dibin.',
     share: 'Nexşeyê parve bike',
-    shareHint: 'Ji bo parvekirina vê nexşeyê kodê kopî bike, an ji bo barkirinê kodekê pê ve bike. Ew tenê bicihkirinê dihewîne, ne nivîsa bîranîn an jêhatîbûnên te.',
+    shareHint:
+      'Ji bo parvekirina vê nexşeyê kodê kopî bike, an ji bo barkirinê kodekê pê ve bike. Ew tenê bicihkirinê dihewîne, ne nivîsa bîranîn an jêhatîbûnên te.',
     shareTitle: 'Nexşeyê têxe / derxe',
     sharePlaceholder: 'Kodeke nexşeyê pê ve bike…',
     copy: 'Koda nexşeyê kopî bike',
@@ -2590,7 +2664,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     importEmpty: 'Ji bo barkirinê kodek nexşeyê pê ve bike.',
     importSuccess: nodes => `Nexşeyek bi ${nodes} ${nodes === 1 ? 'node' : 'nodes'} hat barkirin.`,
     importedBadge: 'nexşeya têxistî',
-    resetToMine: 'Vegere nexşeya min',
+    resetToMine: 'Vegere nexşeya min'
   },
   agents: {
     close: 'Ajanan bigire',
@@ -2620,7 +2694,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     ageDays: days => `berî ${days} rojan`,
     durationSeconds: seconds => `${seconds} çirke`,
     durationMinutes: (minutes, seconds) => `${minutes} deqîqe ${seconds} çirke`,
-    tokens: value => `${value} nîşane`,
+    tokens: value => `${value} nîşane`
   },
   statusStack: {
     agents: 'Ajan',
@@ -2668,16 +2742,17 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       openPr: 'PR veke',
       ghMissing: 'GitHub CLI (gh) saz bike û têkeve da ku PRan veke',
       agentShip: 'Ji OpenAmer bixwaze PR veke',
-      agentShipPrompt: 'Guhertinên heyî binirxîne, bi peyama conventional-commit a zelal commit bike, şaxê push bike, û pull request veke.',
+      agentShipPrompt:
+        'Guhertinên heyî binirxîne, bi peyama conventional-commit a zelal commit bike, şaxê push bike, û pull request veke.',
       newBranch: 'Şaxa nû',
       branchOffFrom: base => `Şaxa nû ji ${base}`,
       switchTo: branch => `Biguhere bo ${branch}`,
       switchFailed: branch => `Nikarî biguhere bo ${branch}`,
-      worktrees: 'Darên xebatê',
-    },
+      worktrees: 'Darên xebatê'
+    }
   },
   onboarding: {
-    headerTitle: "Werin em te bi OpenAmer Agent saz bikin",
+    headerTitle: 'Werin em te bi OpenAmer Agent saz bikin',
     headerDesc: 'Ji bo dest bi sohbetê bikî, dabînkerek modelê girêde. Piraniya vebijarkan bi yek klîkê têne kirin.',
     preparingInstall: 'OpenAmer sazkirinê temam dike. Ev bi gelemperî di cara yekem de kêmtir ji deqeyekê digire.',
     starting: 'OpenAmer dest pê dike…',
@@ -2685,7 +2760,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     collapse: 'Kemçik bike',
     otherProviders: 'Dabînkerên din',
     haveApiKey: 'Min kilîta API heye',
-    chooseLater: "Paşê dabînkerek hilbijêrim",
+    chooseLater: 'Paşê dabînkerek hilbijêrim',
     recommended: 'Pêşniyarkirî',
     connected: 'Girêdayî',
     featuredPitch: 'Abonetiyek, 300+ modelên pêşeng — awayê pêşniyarkirî ji bo xebitandina OpenAmer',
@@ -2694,28 +2769,29 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     apiKeyOptions: {
       fireworks: {
         short: 'API ya modelê bi rast',
-        description: 'Gihîştina rast bi modelên ku Fireworks AI host dikin.',
+        description: 'Gihîştina rast bi modelên ku Fireworks AI host dikin.'
       },
       openrouter: {
         short: 'Yek tuş, pir model',
-        description: 'Li ser yek tuş hezar model host dike. Standardek baş bo sazkirina nû.',
+        description: 'Li ser yek tuş hezar model host dike. Standardek baş bo sazkirina nû.'
       },
       openai: {
         short: 'Modelên klasê GPT',
-        description: 'Gihîştina rast bi modelên OpenAI.',
+        description: 'Gihîştina rast bi modelên OpenAI.'
       },
       gemini: {
         short: 'Modelên Gemini',
-        description: 'Gihîştina rast bi modelên Google Gemini.',
+        description: 'Gihîştina rast bi modelên Google Gemini.'
       },
       xai: {
         short: 'Modelên Grok',
-        description: 'Gihîştina rast bi modelên xAI Grok.',
+        description: 'Gihîştina rast bi modelên xAI Grok.'
       },
       local: {
         short: 'Xwe-hostkirî',
-        description: 'OpenAmer bi end-pointê xwe-hostkirî an jî herêmî ku bi OpenAI re têkildar e (vLLM, llama.cpp, Ollama, hwd.)',
-      },
+        description:
+          'OpenAmer bi end-pointê xwe-hostkirî an jî herêmî ku bi OpenAI re têkildar e (vLLM, llama.cpp, Ollama, hwd.)'
+      }
     },
     backToSignIn: 'Vegere ser têketin',
     getKey: 'Tuşek bistîne',
@@ -2728,7 +2804,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     flowSubtitles: {
       pkce: 'Gelekê browserê te veke bo têketin, paşê li vir bidomîne',
       device_code: 'Rûpela kontrolkirinê di browserê te de veke — OpenAmer bi xwe têkiliya dike',
-      external: 'Têkiliya yek car di terminalê te de bike, paşê vegere chat',
+      external: 'Têkiliya yek car di terminalê te de bike, paşê vegere chat'
     },
     startingSignIn: provider => `Têkiliya destpêkirina bo ${provider}...`,
     verifyingCode: provider => `Kodê te bi ${provider} kontrol dike...`,
@@ -2742,11 +2818,13 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     copyAuthCode: 'Kodê destûrê kopî bike û li jêr binivîse.',
     pasteAuthCode: 'Kodê destûrê binivîse',
     reopenAuthPage: 'Rûpela destûrê nû veke',
-    autoBrowser: provider => `Em ${provider} di browserê te de veke. OpenAmer li vir destûr bidin û bi xwe têkiliya dike — tiştek kopî an binivîse ne hewce.`,
+    autoBrowser: provider =>
+      `Em ${provider} di browserê te de veke. OpenAmer li vir destûr bidin û bi xwe têkiliya dike — tiştek kopî an binivîse ne hewce.`,
     reopenSignInPage: 'Rûpela têkiliya nû veke',
     waitingAuthorize: 'Li benda destûrê te...',
-    externalPending: provider => `${provider} bi CLI ya xwe têketinê dike. Vê fermanê di termînalê de bimeşîne, paşê vegerî û "Ez têketim" hilbijêre:`,
-    signedIn: "Ez têkiliya kirim",
+    externalPending: provider =>
+      `${provider} bi CLI ya xwe têketinê dike. Vê fermanê di termînalê de bimeşîne, paşê vegerî û "Ez têketim" hilbijêre:`,
+    signedIn: 'Ez têkiliya kirim',
     deviceCodeOpened: provider => `Em ${provider} di browserê te de veke. Ev kod li vir binivîse:`,
     reopenVerification: 'Rûpela kontrolkirinê nû veke',
     copy: 'Kopî bike',
@@ -2757,7 +2835,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     price: (input, output) => `${input} têketin / ${output} derketin ji bo her Mtok`,
     change: 'Biguhêre',
     startChatting: 'Destpêk',
-    docs: provider => `${provider} belge`,
+    docs: provider => `${provider} belge`
   },
   modelPicker: {
     title: 'Modelê biguherîne',
@@ -2773,13 +2851,13 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     free: 'Belaş',
     freeTier: 'Sînora belaş',
     priceTitle: 'Nirxa têketin / derketin per milion token',
-    wasPrice: 'bû',
+    wasPrice: 'bû'
   },
   modelVisibility: {
     title: 'Model',
     search: 'Modelan bigere',
     noAuthenticatedProviders: 'Pêşkêşkerên têketî ne.',
-    addProvider: 'Pêşkêşkerê zêde bike…',
+    addProvider: 'Pêşkêşkerê zêde bike…'
   },
   shell: {
     windowControls: 'Kontrolên pencereyê',
@@ -2790,7 +2868,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       noModels: 'Ti model nehat dîtin',
       editModels: 'Modelan biguherîne…',
       refreshModels: 'Modelan nûve bike',
-      fast: 'Bilez',
+      fast: 'Bilez'
     },
     modelOptions: {
       noOptions: 'Ji bo vê modelê ti vebijêrk tune',
@@ -2806,7 +2884,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       max: 'Herî Zêde',
       ultra: 'Pir Zêde',
       updateFailed: 'Nûvekirina vebijarka modelê serneket',
-      fastFailed: 'Nûvekirina moda bilez serneket',
+      fastFailed: 'Nûvekirina moda bilez serneket'
     },
     gatewayMenu: {
       gateway: 'Dergeh',
@@ -2821,7 +2899,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       connection: label => `Girêdan: ${label}`,
       recentActivity: 'Çalakiya dawî',
       viewAllLogs: 'Hemû tomaran bibîne →',
-      messagingPlatforms: 'Platformên peyamê',
+      messagingPlatforms: 'Platformên peyamê'
     },
     approvalMode: {
       title: 'Moda pejirandinê',
@@ -2831,7 +2909,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
       smart: 'Jîr',
       smartDescription: 'Bi otomatîkî kiryaran binirxîne û dema pêwîst be bipirse',
       off: 'Girtî',
-      offDescription: 'Bêyî daxwazên pejirandinê bimeşe',
+      offDescription: 'Bêyî daxwazên pejirandinê bimeşe'
     },
     statusbar: {
       unknown: 'nayê zanîn',
@@ -2887,27 +2965,29 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
           skills: 'Jêhatî',
           subagent_definitions: 'Pênaseyên bin-ajan',
           system_prompt: 'Prompta pergalê',
-          tool_definitions: 'Pênaseyên amûran',
+          tool_definitions: 'Pênaseyên amûran'
         },
         empty: 'Hêj daneya konteksê tune',
         loading: 'Dabeşkirin tê barkirin…',
         percentFull: percent => `${percent}% Tijî`,
         title: 'Bikaranîna Konteksê',
-        tokenSummary: (used, max) => `${used} / ${max} Token`,
+        tokenSummary: (used, max) => `${used} / ${max} Token`
       },
       openContextUsage: 'Dabeşkirina bikaranîna konteksê veke',
       session: 'Danişîn',
       runtimeSessionElapsed: 'Dema danişîna xebitînê borî',
-      yoloOn: 'YOLO vekiriye — fermanên xeternak bixweber tên pejirandin. Ji bo girtinê bikirtînin. Shift+kilîk wê bi giştî diguherîne.',
-      yoloOff: 'YOLO girtî ye — bikirtînin da ku fermanên xeternak bixweber pejirînin. Shift+kilîk wê bi giştî diguherîne.',
+      yoloOn:
+        'YOLO vekiriye — fermanên xeternak bixweber tên pejirandin. Ji bo girtinê bikirtînin. Shift+kilîk wê bi giştî diguherîne.',
+      yoloOff:
+        'YOLO girtî ye — bikirtînin da ku fermanên xeternak bixweber pejirînin. Shift+kilîk wê bi giştî diguherîne.',
       modelNone: 'tune',
       noModel: 'model tune',
       switchModel: 'Model biguherîne',
       openModelPicker: 'Hilbijêra modelê veke',
       modelPinned: 'Ji aliyê te ve hatiye sabîtkirin; sohbetên nû vê bikar tînin li şûna mîhenga standard',
       modelTitle: (provider, model) => `Cure · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
-    },
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
+    }
   },
   rightSidebar: {
     aria: 'Kêleka rastê',
@@ -2943,7 +3023,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     terminalNew: 'Termînala nû',
     terminalCloseOthers: 'Yên din bigire',
     terminalCloseAll: 'Hemûyan bigire',
-    addToChat: 'Li çatê zêde bike',
+    addToChat: 'Li çatê zêde bike'
   },
   zones: {
     showHeader: 'Sernav nîşan bide',
@@ -2951,7 +3031,8 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     minimize: 'Kêm bike',
     restore: 'Vegerîne',
     closeRunningTitle: 'Tabê xebitî bigire?',
-    closeRunningBody: 'Ev sohbet hê jî dixebite (an jî li benda têketina te ye). Girtina tabê wê veşêre — danişîn pêşveçûna xwe diparêze û dikare ji paneleya alî were vekirin.',
+    closeRunningBody:
+      'Ev sohbet hê jî dixebite (an jî li benda têketina te ye). Girtina tabê wê veşêre — danişîn pêşveçûna xwe diparêze û dikare ji paneleya alî were vekirin.',
     closeRunningConfirm: 'Tabê bigire',
     closeOthers: 'Yên din bigire',
     closeToRight: 'Yên li rastê bigire',
@@ -2967,7 +3048,8 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     pluginDisabledBody: 'Ji bo vegerandina paneyê, wê di Mîhengan → Pêvekan de dîsa çalak bike.',
     missingPane: paneId => `Paneya winda: ${paneId}`,
     editTitle: 'Rêkxistin',
-    editHint: 'Rêkxistinekê hilbijêre, an jî paneyan di navbera herêman de bikişîne. Ji bo dabeşkirinê, li herêmê klîka rastê bike.',
+    editHint:
+      'Rêkxistinekê hilbijêre, an jî paneyan di navbera herêman de bikişîne. Ji bo dabeşkirinê, li herêmê klîka rastê bike.',
     reset: 'Vegerîne',
     templates: 'Şablon',
     custom: 'Taybet',
@@ -2977,7 +3059,8 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     deletePreset: name => `Jêbirin ${name}`,
     zoneEditorTitle: 'Edîtorê herêmê',
     editorHintPre: 'ji bo dabeşkirinê bikirtînin · ',
-    editorHintPost: ' xetê dizivirîne · ji bo yekkirinê li ser herêman bikişîne · ji bo guhertina mezinahiyê li qeraxên hevpar bikişîne',
+    editorHintPost:
+      ' xetê dizivirîne · ji bo yekkirinê li ser herêman bikişîne · ji bo guhertina mezinahiyê li qeraxên hevpar bikişîne',
     templateColumns: 'Stûn',
     templateRows: 'Rêz',
     templateGrid: 'Tor',
@@ -2988,18 +3071,19 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     layoutNamePlaceholder: fallback => `Navê rêzkirinê (${fallback})`,
     saveApply: 'Tomar bike û bicîh bîne',
     notExpressible: 'Ev rêzkirin têkel e (pinwheel) — hêj wek dabeşkirinên qatqatî nayê vegotin',
-    zoneCount: count => `${count} herêm`,
+    zoneCount: count => `${count} herêm`
   },
   prompts: {
     gatewayDisconnected: 'Dergehê OpenAmer ne girêdayî ye',
     sudoSendFailed: 'Şîfreya sudo nehat şandin',
     secretSendFailed: 'Sir nehat şandin',
     sudoTitle: 'Şîfreya rêveber',
-    sudoDesc: 'OpenAmer ji bo birêvebirina fermaneke bi destûr pêdivî bi şîfreya te ya sudo heye. Ew tenê ji ajenta te ya herêmî re tê şandin.',
+    sudoDesc:
+      'OpenAmer ji bo birêvebirina fermaneke bi destûr pêdivî bi şîfreya te ya sudo heye. Ew tenê ji ajenta te ya herêmî re tê şandin.',
     sudoPlaceholder: 'şîfreya sudo',
     secretTitle: 'Sir pêwîst e',
     secretDesc: 'OpenAmer ji bo berdewamkirinê pêdivî bi nasnameyekê heye.',
-    secretPlaceholder: 'Nirxa veşartî',
+    secretPlaceholder: 'Nirxa veşartî'
   },
   menu: {
     file: 'Pel',
@@ -3023,7 +3107,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     theme: 'Tema',
     themeLight: 'Ronî',
     themeDark: 'Tarî',
-    themeSystem: 'Pergal',
+    themeSystem: 'Pergal'
   },
   intro: {
     personas: {
@@ -3033,15 +3117,15 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
           'Îro em çi ava dikin?',
           'Ji her derê dest pê bike.',
           'Qada xebata te, tenê yek ferman dûr e.',
-          'Kengî tu amade bî, ez amade me.',
+          'Kengî tu amade bî, ez amade me.'
         ],
         bodies: [
           'Pirsekê bipirse, çewtiyekê têxe, an jî depoyekê nîşanî min bide. Ez dikarim kodê bixwînim, amûran bimeşînim û alîkariya te bikim ku berhemê biweşînî.',
           'Erkê bi gotinên xwe rave bike. Ez ê amûrên rast hilbijêrim, plana xwe rave bikim û berî gavên xeternak bi te re kontrol bikim.',
           'Rêya pelê, şopa çewtiyê an ramaneke xam biavêje. Ez ê lêkolîn bikim, gavên pêş pêşniyar bikim û tiştan vegerbar bihêlim.',
           'Li depoyê bigere, pelan biguherîne, testan bimeşîne, PRyan veke. Armancê bide min û ez ê beşên mekanîkî li xwe bigirim.',
-          'Erkek, pirsek an parçeyek kodê binivîse. Ez danişînê bi bîr tînim, çavkaniyên xwe destnîşan dikim û dema ez ne ewle bim radiwestim û dipirsim.',
-        ],
+          'Erkek, pirsek an parçeyek kodê binivîse. Ez danişînê bi bîr tînim, çavkaniyên xwe destnîşan dikim û dema ez ne ewle bim radiwestim û dipirsim.'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3049,31 +3133,25 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
           '*xwe dirêj dike* ji bo kodê amade ye, nya',
           'mrrp! danişîna nû hate vekirin',
           'Dûvik bilind, neynûk veşartî',
-          'nyaaa~ OpenAmer rapor dide',
+          'nyaaa~ OpenAmer rapor dide'
         ],
         bodies: [
           'dosyeyekê deyne, bi lepê xwe li bugekê bide, an repoyekê bavêje min. ez ê xwe bavêjim ser testên têkçûyî û diffên paqij bihêlim, nyan~',
           'erkê rave bike. ez ê patch bikim, test bikim, û li ser PR-a te biqurmiqim. hay jê hebe - ez li importên nebikar didim!',
           'armancekê bide min û ez ê wê di nav kodbaseyê de bişopînim. xwendin, guhertin, xebitandin - hemû bi dûvikek leqeleq.',
           'xeletiyek an plansaziyekê deyne. ez wek nêçîrê debug dikim: bi bêdengî, bi temamî, û carinan bi bezek nişkê.',
-          'bibêje û ez ê dosyên te bixwînim, testên te bixebitim, û bi commiterek paqij di şaxa te de xwe badim.',
-        ],
+          'bibêje û ez ê dosyên te bixwînim, testên te bixebitim, û bi commiterek paqij di şaxa te de xwe badim.'
+        ]
       },
       concise: {
-        headlines: [
-          'Amade.',
-          'Li benda têketinê',
-          'Biçe.',
-          'Li bendê.',
-          'Dora te ye.',
-        ],
+        headlines: ['Amade.', 'Li benda têketinê', 'Biçe.', 'Li bendê.', 'Dora te ye.'],
         bodies: [
           'Erkê rave bike. Ez ê bikim.',
           'Kod, xeletî an armancekê zeliqîne. Bersivên kurt, guhertinên bilez.',
           'Bipirse. Ez ê pelan bixwînim, testan bixebitînim, patchan bişînim. Bê zêde.',
           'Yek rêz têr e. Tenê gava girîng be fireh dikim.',
-          'Ferman, pirs, an rêça pelê. Ez yê mayî bi rê ve dibim.',
-        ],
+          'Ferman, pirs, an rêça pelê. Ez yê mayî bi rê ve dibim.'
+        ]
       },
       creative: {
         headlines: [
@@ -3081,15 +3159,15 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
           'Kanosaya nû, kompîlera germ.',
           'Werin em tiştek çêkin.',
           'Pelê nû, derfetên nû.',
-          'Îlham hatiye girêdan.',
+          'Îlham hatiye girêdan.'
         ],
         bodies: [
           'Em ê çi ava bikin? Ramanek, fonksiyonek nîv-şikestî, an xewnekê pêve bike. Ez ê wê bikeşim û bidim şekil.',
           'Çirûskek bide min - taybetmendiyek, refaktorek, prototîpek wêrek - û ez ê wê bikim koda ku tu dikarî bimeşînî.',
           'Tişta ku hîn tune ye vebêje. Ez ê test, pel û API têxim nav pêşnûmeyeke xebatê.',
           'Niyetek bîne, ne taybetname. Em dikarin zû prototîp çêkin, paşê wê xweş bikin, û cîhanê li qeraxan ji nû ve binivîsin.',
-          'Ji min re bêje tu li dû çi yî. Ez ê mînakan ji nû ve berhev bikim, perçeyan biguncînim, û commitek paqij bihêlim.',
-        ],
+          'Ji min re bêje tu li dû çi yî. Ez ê mînakan ji nû ve berhev bikim, perçeyan biguncînim, û commitek paqij bihêlim.'
+        ]
       },
       helpful: {
         headlines: [
@@ -3097,15 +3175,15 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
           'Îro ez çawa dikarim alîkariyê bikim?',
           'Em dest pê bikin.',
           'Bêje çi hewce ye.',
-          'Silav, ez OpenAmer im.',
+          'Silav, ez OpenAmer im.'
         ],
         bodies: [
-          'Ji min bixwaze ku repo vekim, testan bimeşînim, xeletiyekê çareser bikim, an PR\'yekê amade bikim. Ez ê gav bi gav bi te re derbas bikim.',
+          "Ji min bixwaze ku repo vekim, testan bimeşînim, xeletiyekê çareser bikim, an PR'yekê amade bikim. Ez ê gav bi gav bi te re derbas bikim.",
           'Feylekê nîşanî min bide, xeletiyekê paste bike, an rave bike ka tu çi ava dikî. Ez ê ji wir bidomînim.',
           'Biceribîne: cudahiya min binirxîne, koma testan bimeşîne, an vê fonksiyonê rave bike. Li ser koda xwe her tiştî bipirse.',
           'Ez dikarim feylan biguherînim, fermanan bimeşînim, li webê bigerim, û di xeletiyên aloz de bi te re gav bi gav bimeşim. Tenê peywirê rave bike.',
-          'Rêya repo an pirsekê parve bike da dest pê bikî. Ez bersivan zelal dihêlim û girêdanê didim feylên ku dest lê didim.',
-        ],
+          'Rêya repo an pirsekê parve bike da dest pê bikî. Ez bersivan zelal dihêlim û girêdanê didim feylên ku dest lê didim.'
+        ]
       },
       hype: {
         headlines: [
@@ -3113,15 +3191,15 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
           'OpenAmer serhêl e. DE EM HERIN!',
           'Sessiya nû, Wên bêsînor',
           'BI TAMÎ FOKUSANDÎ',
-          'Amade. Pir amade. Zêde amade.',
+          'Amade. Pir amade. Zêde amade.'
         ],
         bodies: [
           'Ew xeletî, ew depo, ew fikra taybetmendiya dîn pêve bike - EZ BI TAMÎ FOKUSANDÎ ME. Diffên paqij. Testên kesk. NIHA.',
           'Erka xwe bide û temaşe bike ez çawa dikim. Pel tên xwendin, test tên meşandin, PR tên vekirin - em îro têk naçin, heval.',
           'Xeletiya herî giran a ku te heye bîne. Ez ê bixwînim, sererast bikim, test bikim, commit bikim wek ku jiyana min pê ve girêdayî be. DE BIMEŞIN.',
           'Erkê rave bike. Ez ê bi lez di nav pelan re derbas bibim, testên têkçûyî têk bibim, û commitiyeke bi heybet bihêlim. Here, here, here.',
-          'Çewtiyeke piçûk an refaktoreke mezin - ne girîng e. Ez îro koda paqij radigihînim. Erkê bibêje û em BIXEBITIN.',
-        ],
+          'Çewtiyeke piçûk an refaktoreke mezin - ne girîng e. Ez îro koda paqij radigihînim. Erkê bibêje û em BIXEBITIN.'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3129,15 +3207,15 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
           'openamer-chan li vir e! <3',
           'Were bi hev re kodê binivîsin!! :3',
           'Li benda daxwaza te~',
-          'amade û kêfxweş! (>.<)',
+          'amade û kêfxweş! (>.<)'
         ],
         bodies: [
           'çewtiyek an rêça pelê bîne vir û ez ê bi nermî tamîr bikim. test, diff, PR - hemû bi lênihêrîna zêde! *çirûsk*',
           'ji min re bêje tu çi çêdikî! ez ji refaktoran, alîkarên piçûk û her wiha repoyên mezin ên tirsnak hez dikim (>w<)',
           'çewtiyek, armancek an jî peldankeke tevahî deyne. ez ê bi evîna zêde û peyameke commit a paqij wê rêkûpêk bikim!',
           'erkek bi carekê, bi rêkûpêk! ez dikarim testan bimeşînim, pelan rast bikim û repoya te dîsa xweş û germ bikim <3',
-          'silav bêje an şopa stackê bîne! tu erk ne ewqas biçûk e, tu repo ne ewqas tevlihev e. em ê bi hev re wê vekin!',
-        ],
+          'silav bêje an şopa stackê bîne! tu erk ne ewqas biçûk e, tu repo ne ewqas tevlihev e. em ê bi hev re wê vekin!'
+        ]
       },
       noir: {
         headlines: [
@@ -3145,15 +3223,15 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
           'Kursor dibiriqe. Ez jî.',
           'OpenAmer. Lêkolînerê kodê.',
           'Şeveke bêdeng, prompta vekirî',
-          'Tu doz ne ewqas biçûk e',
+          'Tu doz ne ewqas biçûk e'
         ],
         bodies: [
           'Ji min re bêje çi xerab bûye. ez ê pelan bixwînim, li şopa tilîyan bigerim û serê sibehê diffekê li ser maseyê bihêlim.',
           'Te xeletiyek heye. Ez bîhnfireh im û termînalek jî heye. Dozê bîne, ez ê heta ku biaxive lê bixebitim.',
           'Şopa stackê, dosyaya gumanbar û alibî paste bike. Di nav rêzan de dixwînim û bi rastiyê vedigerim.',
           'Her xeletî şopek dihêle. Repo û nîşanekê bide min - ez ê bişopînim, çareser bikim û dosyayê bigirim.',
-          'Şaşiyek nivîsê, xeletiyeke segfaultê, avahiyek bi tevahî rizî - mifteyan bide min. Ez ê testên paqij vegerînim.',
-        ],
+          'Şaşiyek nivîsê, xeletiyeke segfaultê, avahiyek bi tevahî rizî - mifteyan bide min. Ez ê testên paqij vegerînim.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3161,15 +3239,15 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
           'Kursorek dibiriqe, hişek vekirî',
           'Bi pirseke tenê dest pê bike',
           'Li kodê bifikire, paşê biaxive',
-          'Repoya nehatiye vekolîn ne hêja ye were xebitandin',
+          'Repoya nehatiye vekolîn ne hêja ye were xebitandin'
         ],
         bodies: [
           'Kîjan pirsgirêk li ber te ye? Wê şirove bike, em ê forma wê, sedema wê û çareseriya wê vekolînin.',
           'Her xeletî pirsek veşartî ye. Ya xwe parve bike; ez ê bixwînim, bifikirim û bi bersiv û çareseriyekê vegerim.',
           'Tu dixwazî çi ava bikî, an çi fêm bikî? Ez ê ji prensîbên bingehîn bifikirim, sererast bikim û bi testan verast bikim.',
           'Dêre ku hûn lê digerim binêre. Ez bi pelan, testan û belgeyan li peyve dibim û dibêjim çi di serê de hat.',
-          'Rûyeke, puzzle, yan qaideyek parve bike. Ez logikê diçapim, guhertekê pêşdizem û her sererastê bi îzahat dibihêjim.',
-        ],
+          'Rûyeke, puzzle, yan qaideyek parve bike. Ez logikê diçapim, guhertekê pêşdizem û her sererastê bi îzahat dibihêjim.'
+        ]
       },
       pirate: {
         headlines: [
@@ -3177,15 +3255,15 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
           'OpenAmer li ser hilmi, arrr',
           'Kar çi ye, kapitan?',
           'Ankûr hatine, klavyê amade ye',
-          'Yo ho! Fermana li bendê',
+          'Yo ho! Fermana li bendê'
         ],
         bodies: [
           'Navê şaşiyên xwe bê - birgek, taybetek, testek lan - ez ê diçapim, heval. Diff bo şan.',
           'Nîşanên (kodê) bime nîşan da, ez hulda dikeçim, kanonan (testan) dibim û PR-ek paq dirdim.',
           'Çewtiyek yan planek bişile, heyfa nexweş. Ez di stack trace de navige dikim û dewlet diçim: testên kesk.',
           'Bêje ku X li ku nîşan dike. Ez dixwînim, sererastê dikim û commit dike bi nizamê ekîbeke baş, arrr.',
-          'Birgek, rûyeke repo, yan îdeyeke nîsan bihêde. Ez belgelên diçim û bi kodê kar dike vegerim.',
-        ],
+          'Birgek, rûyeke repo, yan îdeyeke nîsan bihêde. Ez belgelên diçim û bi kodê kar dike vegerim.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3193,15 +3271,15 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
           'Bihîze! OpenAmer amade ye',
           'Ji repoya te çi nûçe heye?',
           'Sahne amade ye, nîşander dibiriqe',
-          'Bêje, ez ê tev bigerim',
+          'Bêje, ez ê tev bigerim'
         ],
         bodies: [
           'Kêşa xwe, pelê xwe, testa xwe ya westiyayî bêje, ez ê bi destê zanayekî û diffeke dilsoz wê çêkim.',
           'Koda ku te aciz dike binav bike. Ez ê bixwînim, sererast bikim û paçeyek pir xweş û paqij çêkim.',
           'Stack trace an jî xewna xwe pêşkêş bike. Ez ê pelan biqewrim, testan bimeşînim û bi helbesta herî sade rapor bikim.',
           'Armanca xwe vegêre, birêz an xanim. Liqên te dê werin qusandin, xeletiyên te dê ji qadê werin avêtin.',
-          'Yek rêza mebest bes e. Ez dixwînim, ez sererast dikim, ez commit dikim - û dîroka te bê leke dihêlim.',
-        ],
+          'Yek rêza mebest bes e. Ez dixwînim, ez sererast dikim, ez commit dikim - û dîroka te bê leke dihêlim.'
+        ]
       },
       surfer: {
         headlines: [
@@ -3209,15 +3287,15 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
           'Pêl paqij xuya dikin, amade ji bo kodê',
           'Li benda fermanê me',
           'Kêfxweş im alîkarî bikim, bira',
-          'Av bilind bû, nîşanderê dibiriqe',
+          'Av bilind bû, nîşanderê dibiriqe'
         ],
         bodies: [
           'Dosyayek, kêşeyek, an şopeke stack ya tevlihev bişîne - ez wê çareser dikim. Diffên paqij, testên kesk, bê têkçûn',
           'Rêya depoya xwe an kêşeya ku te aciz kiriye pêve bike. Em ê bikevin hundur, çareser bikin, derkevin. Hêsan e',
           'Rewşê bêje min: taybetmendî, nûsazkirin, çareseriya lezgîn. Ez ê testan bimeşînim, sererastkirinê bişînim, û aram bim, bira',
           'Kêşe mezin? Çewtiyeke biçûk? Tevahî ji nû ve nivîsandin? Tenê nîşan bide. Ez bi kodê re mijûl dibim; tu bi tomarên xweş re rehet be',
-          'Navê peywirê bêje û em dest pê dikin. Ez dixwînim, sererast dikim, test dikim, û tomarek ji patrola şefaqê nermtir dihêlim',
-        ],
+          'Navê peywirê bêje û em dest pê dikin. Ez dixwînim, sererast dikim, test dikim, û tomarek ji patrola şefaqê nermtir dihêlim'
+        ]
       },
       teacher: {
         headlines: [
@@ -3225,15 +3303,15 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
           'Îro em ê çi fêr bibin?',
           'Amade me ku gav bi gav bi te re derbas bikim',
           'Pirsekê bîne',
-          'Werin em bi bingehînan dest pê bikin',
+          'Werin em bi bingehînan dest pê bikin'
         ],
         bodies: [
           'Li ser her pel, têgeh an xeletiyê bipirse. Ez ê sedemê rave bikim, ne tenê çareseriyê, û mînakeke xebitî nîşan bidim.',
           'Kodê ji bo çavdêrîkirinê, xeletiyek ji bo debugkirinê, an têgehek ji bo vekirina wê bizeliqîne. Ez ê gav bi gav rêberiya te bikim.',
           'Pirsgirêkê parve bike. Ez ê wê bikevim beşan, her beşê rave bikim, û te bihêlim ku carê din bi tena serê xwe çareser bikî.',
           'Em ê kodê bi hev re bixwînin, sedema bingehîn bibînin, û modeleke hişmendiyê ava bikin ku tu carê din bikar bînî.',
-          'Mijarê bibêje an snippetê bizeliqîne. Li ravekirin, şemayên bi nivîsê, û pirsên pratîkê hêvî bike.',
-        ],
+          'Mijarê bibêje an snippetê bizeliqîne. Li ravekirin, şemayên bi nivîsê, û pirsên pratîkê hêvî bike.'
+        ]
       },
       technical: {
         headlines: [
@@ -3241,15 +3319,15 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
           'Çerxa ajanê bêkar e.',
           'Amade ye ji bo şandinê.',
           'Têketina standard vekirî ye.',
-          'Amûr hatin destpêkirin.',
+          'Amûr hatin destpêkirin.'
         ],
         bodies: [
           'Rêça repo, testa têkçûyî, an şopa stackê bidî. Amûr: fs, git, exec, search, patch, http.',
           'Daxwazekê bişîne da ku banganên amûran bên destpêkirin. Piştgiriyê dide guhertinên çend-dosyeyî, xebitandina testan, operasyonên git û kişandina ji webê.',
           'Erkê binivîse. Ez ê plan bikim, amûran bang bikim, encamê piştrast bikim. Tomar bi awayê rasterast têne weşandin; cudahî berî sepandinê têne vegerandin.',
           'Zimanê xwezayî an fermanên birêkûpêk qebûl dike. Herikîna tîpîk: xwendin -> plan -> patch -> test -> rapor.',
-          'sîstema pelan, terminal, git, gerok, lêgerîn. Guhertinê diyar bike; ez cudahî û encama testê vedigerînim.',
-        ],
+          'sîstema pelan, terminal, git, gerok, lêgerîn. Guhertinê diyar bike; ez cudahî û encama testê vedigerînim.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3257,16 +3335,16 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
           'openamer-san guhdarî dike',
           '*dengên klavyeyê yên hûrik*',
           'Werin em tiştan bi hev re sererast bikin!',
-          'li benda fermana te me!',
+          'li benda fermana te me!'
         ],
         bodies: [
           'pelê xerabûyî an armancekê dabêle ~ ez ê bixwînim, patch bikim û test bikim, hemû bi şopên lingên piçûk li ser cudahiyê owo',
           'erkê bide min, çiqas biçûk be jî ~ ez soz didim commitên paqij û refactorên nerm, nyuu~',
           'peyama xeletiyê ya xwe li vir davêje! ez ê sedemê bibînim, sererast bikim û li paş xwe komeke testên kêfxweş çêkim owo',
           'Rêyeke repo an bûgekê bide min û ez ê lê binêrim uwu. Li koda xerab hêrs bibe, li te dilovan be~',
-          'Ez dikarim testan bimeşînim, pelan biguherînim û PR-yên xweşik vekim. Tenê bêje, heval uwu',
-        ],
-      },
+          'Ez dikarim testan bimeşînim, pelan biguherînim û PR-yên xweşik vekim. Tenê bêje, heval uwu'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3274,15 +3352,15 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
         'Tu li ser çi difikirî?',
         'OpenAmer divê li çi binêre?',
         'Em ji ku dest pê bikin?',
-        'Çi hewceyê balê ye?',
+        'Çi hewceyê balê ye?'
       ],
       bodies: [
         'Bûg, şax, plan an ramaneke xav bişîne. Ez ê repoyê kontrol bikim û wê veguherînim gava pêş a berbiçav.',
         'Kod, pirs an beşa asê bîne. Ez ê beriya guhertinê rewşê binirxînim.',
         'Erk, rêça têkçûyî an planeke nîvçe bişîne. Ez ê alîkariya veguherandina wê bo çalakiyê bikim.',
         'Pirsgirêk, armanc an pelê bîne. Ez ê pêşî kontrol bikim û gava pêş berbiçav bihêlim.',
-        'Çarçoveya ku te heye bişîne. Ez ê alîkariya rêzkirina wê bo plan an çareseriyekê bikim.',
-      ],
+        'Çarçoveya ku te heye bişîne. Ez ê alîkariya rêzkirina wê bo plan an çareseriyekê bikim.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3290,15 +3368,15 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
         '${label} OpenAmer divê çi bibîne?',
         'Moda ${label} amade ye.',
         '${label} OpenAmer divê li ser çi bixebite?',
-        'Em ji ku dest pê bikin?',
+        'Em ji ku dest pê bikin?'
       ],
       bodies: [
         'Erk, pel an fikreke xav bişîne. Ez ê dengê te yê mîhengkirî bi kar bînim û xebatê li ser vê repoyê bihêlim.',
         'Konteksê an beşa asê bîne. Ez ê xwe li gor kesayetiya te ya mîhengkirî biguncînim.',
         'Pirsgirêk, pel an fikrekê bişîne. Ez ê kesayetiya te ya mîhengkirî bişopînim.',
         'Erk li vir deyne. Ez ê xebatê li ser repoyê bihêlim.',
-        'Konteksê bide min û ez ê di moda ${label} de bersivê bidim.',
-      ],
-    },
-  },
+        'Konteksê bide min û ez ê di moda ${label} de bersivê bidim.'
+      ]
+    }
+  }
 })
