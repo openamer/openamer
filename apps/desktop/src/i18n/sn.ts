@@ -84,7 +84,7 @@ export const sn = defineLocale({
       'composer.slash': 'Paleti yecommand yekuslashera',
       'composer.help': 'Rubatsiro rwakakurumidza',
       'composer.history': 'Saikira popover / history',
-      'composer.cancel': 'Vala popover · kanisa run',
+      'composer.cancel': 'Vala popover · kanisa run'
     },
     title: 'Kuchinja keyboard',
     subtitle: open => `Kliki shortcut kuti uichinja · ${open} inobudirira panel iyi.`,
@@ -100,13 +100,14 @@ export const sn = defineLocale({
       profiles: 'Mipiro',
       session: 'Nguva',
       navigation: 'Kushandira',
-      view: 'Tarisai',
-    },
+      view: 'Tarisai'
+    }
   },
   settings: {
     appearance: {
       embedsTitle: 'Zvakaiswa Mukati',
-      embedsDesc: 'Maonero akapfuma anouya kubva kumasaiti evamwe (YouTube, X, …). Bvunza inoratidza nzvimbo yekumirira kusvikira wabvumira imwe neimwe; Nguva dzose inoaisa otomatiki; Kudzima inochengeta zvinongedzo zvisina kuwedzerwa.',
+      embedsDesc:
+        'Maonero akapfuma anouya kubva kumasaiti evamwe (YouTube, X, …). Bvunza inoratidza nzvimbo yekumirira kusvikira wabvumira imwe neimwe; Nguva dzose inoaisa otomatiki; Kudzima inochengeta zvinongedzo zvisina kuwedzerwa.',
       embedsAsk: 'Bvunza',
       embedsAlways: 'Nguva dzose',
       embedsOff: 'Kudzima',
@@ -117,7 +118,8 @@ export const sn = defineLocale({
       themeTitle: 'Mavara',
       themeDesc: 'Mapaleti edesktop chete. Modhi yakasarudzwa inoiswa pamusoro.',
       installTitle: 'Isa kubva kuVS Code',
-      installDesc: 'Namira ID yekuwedzera yeMarketplace (semuenzaniso dracula-theme.theme-dracula) kuti ushandure theme yemavara kuita palette yedesktop.',
+      installDesc:
+        'Namira ID yekuwedzera yeMarketplace (semuenzaniso dracula-theme.theme-dracula) kuti ushandure theme yemavara kuita palette yedesktop.',
       installButton: 'Isa',
       installing: 'Kuriisa…',
       installError: 'Hazvina kukwanisa kuisa theme iyoyo.',
@@ -125,8 +127,10 @@ export const sn = defineLocale({
       importedBadge: 'Yakaunzwa',
       pet: {
         title: 'Chipfuyo',
-        intro: 'Tora mascot ye petdex inofamba-famba inoyangarara pamusoro peapp uye inopindura kune zvinoitwa naOpenAmer — ichimhanya kana zvishandiso zvichiitwa, ichipembera pakubudirira, ichinyunyuta pakukanganisa.',
-        restartHint: 'Zvipfuyo zvinoda kutangisazve nokukasira — app iri kushanda yakatanga chiitiko ichi chisati chawedzerwa. Buda wovhura OpenAmer zvekare, wozodzoka pano.',
+        intro:
+          'Tora mascot ye petdex inofamba-famba inoyangarara pamusoro peapp uye inopindura kune zvinoitwa naOpenAmer — ichimhanya kana zvishandiso zvichiitwa, ichipembera pakubudirira, ichinyunyuta pakukanganisa.',
+        restartHint:
+          'Zvipfuyo zvinoda kutangisazve nokukasira — app iri kushanda yakatanga chiitiko ichi chisati chawedzerwa. Buda wovhura OpenAmer zvekare, wozodzoka pano.',
         on: 'Kubatidza',
         off: 'Kudzima',
         scaleTitle: 'Hukuru',
@@ -158,62 +162,66 @@ export const sn = defineLocale({
         adoptFailed: slug => `Haifanirwe kugadzirisa ${slug}`,
         uninstallFailed: slug => `Haifanirwe kubvisa ${slug}`,
         renameFailed: slug => `Haifanirwe kumuisa zita ${slug}`,
-        exportFailed: slug => `Haifanirwe kubuditsa ${slug}`,
+        exportFailed: slug => `Haifanirwe kubuditsa ${slug}`
       },
       installPlaceholder: 'Mushambisi wekuwedzerwa',
       title: 'Zvinoonekwa',
-      intro: 'Izi ndizvo zvinoenderana ne desktop chete. Mode inochengeta kukwenya; theme inochengeta accent palette uye chat surface styling.',
+      intro:
+        'Izi ndizvo zvinoenderana ne desktop chete. Mode inochengeta kukwenya; theme inochengeta accent palette uye chat surface styling.',
       colorMode: 'Mode yeRangi',
       colorModeDesc: 'Sarudza mode yakasimba kana uvaite OpenAmer itevera setting yako ye system.',
       toolViewTitle: 'Kuratidza Kutaura Tool',
       toolViewDesc: 'Product inochengeta raw tool payloads; Technical inoratidza yose input/output.',
       uiScaleTitle: 'Kwedzera UI',
-      uiScaleDesc: (percent: number) => `Inowedzera text uye controls kumapp yose. Cmd/Ctrl ne +, - uye 0 inoita. Current: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `Inowedzera text uye controls kumapp yose. Cmd/Ctrl ne +, - uye 0 inoita. Current: ${percent}%.`,
       translucencyTitle: 'Window Kuponesha',
       translucencyDesc: 'Ona desktop yako kupinda window yose. macOS uye Windows chete.',
       backdropTitle: 'Chat Nzvimbo yeKumira',
       backdropDesc: 'Mutsvairo womutsvairo wokuposa kumapfuura kutaurirana.',
       embedsReset: (count: number) => `Reset ${count} zvinoenderana ${count === 1 ? 'service' : 'services'}`,
-      themeProfileNote: profile => `Rakachengetedzwa ${profile} profile — rimwe ne rimwe profile rinochengeta theme rake.`,
-      installed: name => `Yakagadzirwa “${name}”.`,
+      themeProfileNote: profile =>
+        `Rakachengetedzwa ${profile} profile — rimwe ne rimwe profile rinochengeta theme rake.`,
+      installed: name => `Yakagadzirwa “${name}”.`
     },
     model: {
       tasks: {
         compression: {
           label: 'Kudzvanya',
-          hint: 'Kupfupisa mamiriro',
+          hint: 'Kupfupisa mamiriro'
         },
         skills_hub: {
           label: 'Hub yehunyanzvi',
-          hint: 'Kutsvaga hunyanzvi',
+          hint: 'Kutsvaga hunyanzvi'
         },
         approval: {
           label: 'Mvumo',
-          hint: 'Kubvumira otomatiki kwakangwara',
+          hint: 'Kubvumira otomatiki kwakangwara'
         },
         mcp: {
           hint: 'Kufambisa zvishandiso zveMCP',
-          label: 'MCP',
+          label: 'MCP'
         },
         title_generation: {
           label: 'Kugadzira musoro',
-          hint: 'Misoro yesesonzi',
+          hint: 'Misoro yesesonzi'
         },
         curator: {
           label: 'Muchengeti',
-          hint: 'Ongorora kushandiswa kwehunyanzvi',
+          hint: 'Ongorora kushandiswa kwehunyanzvi'
         },
         vision: {
           label: 'Kutona',
-          hint: 'Kugadzira mifananidzo',
+          hint: 'Kugadzira mifananidzo'
         },
         web_extract: {
           label: 'Kubudisa paWebhu',
-          hint: 'Tsananguro yepaji',
-        },
+          hint: 'Tsananguro yepaji'
+        }
       },
       loading: 'Kuchinja chigadziso chemodeli...',
-      appliesDesc: 'Inobatika kuna seshoni dzitsva. Shandisa chisanganzwa chemodeli mucomposer kuti uhindure chata chichishandisa.',
+      appliesDesc:
+        'Inobatika kuna seshoni dzitsva. Shandisa chisanganzwa chemodeli mucomposer kuti uhindure chata chichishandisa.',
       provider: 'Munopa',
       model: 'Modeli',
       applying: 'Kuchinja...',
@@ -223,14 +231,15 @@ export const sn = defineLocale({
       defaultsFailed: 'Kushaiwa kuchengeta zvinoreva zvemodeli',
       auxiliaryTitle: 'Modeli dzekubatsira',
       resetAllToMain: 'Dzosa zvose kumutemo',
-      auxiliaryDesc: 'Mabasa ekubatsira anoshanda pamodeli mutemo nezvinoreva. Pa modeli yakavanzirwa kune chibasa chipi nechipi kuti uhindure.',
+      auxiliaryDesc:
+        'Mabasa ekubatsira anoshanda pamodeli mutemo nezvinoreva. Pa modeli yakavanzirwa kune chibasa chipi nechipi kuti uhindure.',
       setToMain: 'Seta kumutemo',
       change: 'Hindura',
       autoUseMain: 'auto · shandisa modeli mutemo',
       providerDefault: '(munopa zvinoreva)',
       fallbackAdd: 'Wedzera chigadziriro',
       fallbackEmpty: 'Hakuna modeli dzechigadziriro — modeli yezvinoreva inoshandiswa isati ishaya.',
-      notInCatalog: "haipo murutondwe rwemodeli rwemunopa uyu — mabvunzo anga achibva kuna chigadziriro.",
+      notInCatalog: 'haipo murutondwe rwemodeli rwemunopa uyu — mabvunzo anga achibva kuna chigadziriro.'
     },
     providers: {
       connectAccount: 'Batanidza akaunti',
@@ -248,36 +257,42 @@ export const sn = defineLocale({
       noKeysMatch: 'Hapana vapi vanowirirana nekutsvaga kwako.',
       localEndpoint: {
         title: 'Endpoint yemuno / yakasarudzwa',
-        description: 'Nongedzera OpenAmer kune endpoint ipi neipi inoenderana neOpenAI (Zyphra, vLLM, llama.cpp, Ollama, nezvimwe).',
+        description:
+          'Nongedzera OpenAmer kune endpoint ipi neipi inoenderana neOpenAI (Zyphra, vLLM, llama.cpp, Ollama, nezvimwe).'
       },
       loading: 'Kurodha vapi...',
       removeConfirm: provider => `Futa ${provider}?`,
       removeExternalGeneric: provider => `${provider} inochengetedzwa neCLI yake — futa apo.`,
       removeKeyManaged: provider => `${provider} inosetenzwa neAPI key. Ibudisa muAPI Keys.`,
-      removeTerminalConfirm: (provider, command) => `Disconnect ${provider}? Izvi inoita "${command}" mumterminal kuti ifute chiremerkedzo.`,
+      removeTerminalConfirm: (provider, command) =>
+        `Disconnect ${provider}? Izvi inoita "${command}" mumterminal kuti ifute chiremerkedzo.`,
       removeTerminalRunning: provider => `Kuitira ${provider} disconnect mumterminal…`,
       removedMessage: provider => `${provider} yafutwa.`,
-      failedRemove: provider => `Haifutwi ${provider}`,
+      failedRemove: provider => `Haifutwi ${provider}`
     },
     sessions: {
       loading: 'Kurodha masession akachengetwa…',
       archivedTitle: 'Masession akachengetwa',
-      archivedIntro: 'Kurukurirano dzakachengetwa dzakavanzwa kubva pasidebar asi dzinochengeta mameseji adzo ese. Ctrl/⌘-click kurukurirano iri pasidebar kuti uichengete.',
+      archivedIntro:
+        'Kurukurirano dzakachengetwa dzakavanzwa kubva pasidebar asi dzinochengeta mameseji adzo ese. Ctrl/⌘-click kurukurirano iri pasidebar kuti uichengete.',
       emptyArchivedTitle: 'Hapana chakachengetwa',
       emptyArchivedDesc: 'Chengetedza kurukurirano kuti uivanza pano.',
       unarchive: 'Bvisa kuchengetwa',
       deletePermanently: 'Dzima zvachose',
       restored: 'Zvadzoserwa',
       autoArchiveTitle: 'Chengetedza otomatiki kurukurirano dzakasakara',
-      autoArchiveDesc: 'Chengetedza otomatiki kurukurirano dzausina kubata kwenguva. Kurukurirano dzakasungirirwa hadzichengetedzwi, uye hapana chinodzimwa — kurukurirano dzakachengetwa dzinongouya pano.',
+      autoArchiveDesc:
+        'Chengetedza otomatiki kurukurirano dzausina kubata kwenguva. Kurukurirano dzakasungirirwa hadzichengetedzwi, uye hapana chinodzimwa — kurukurirano dzakachengetwa dzinongouya pano.',
       autoArchiveDaysLabel: 'Chengetedza mushure me',
       autoArchiveDaysUnit: 'mazuva ekusaita chinhu',
       messages: count => `${count} ${count === 1 ? 'message' : 'messages'}`,
       deleteConfirm: title => `Futa kwazvo "${title}"? Hazvina kugadzirwa.`,
       autoArchiveFailed: 'Haikwanisi kuwedzera auto-archive',
       defaultDirTitle: 'Dhairekitori yeprojekiti yechokwadi',
-      defaultDirDesc: 'Seshoni dzitsva dzitanga mudhairekitori iri usati waisa mumwe. Siya isina kusetenzwa kuti uite dhairekitori yako yekumusha.',
-      defaultDirUpdated: 'Dhairekitori yeprojekiti yechokwadi yakawedzerwa — tanga chata chitsva (Ctrl/⌘+N) kuti chibatsire',
+      defaultDirDesc:
+        'Seshoni dzitsva dzitanga mudhairekitori iri usati waisa mumwe. Siya isina kusetenzwa kuti uite dhairekitori yako yekumusha.',
+      defaultDirUpdated:
+        'Dhairekitori yeprojekiti yechokwadi yakawedzerwa — tanga chata chitsva (Ctrl/⌘+N) kuti chibatsire',
       defaultsTo: label => `Inodefaulta ku ${label}.`,
       change: 'Shandura',
       choose: 'Sarudza',
@@ -287,7 +302,7 @@ export const sn = defineLocale({
       unarchiveFailed: 'Kubuda pakuchengetedzwa kwakwira',
       deleteFailed: 'Kusvisa kwakwira',
       updateDirFailed: 'Haikwane kugadzira derekitori yechokwadi',
-      clearDirFailed: 'Haikwane kufuta derekitori yechokwadi',
+      clearDirFailed: 'Haikwane kufuta derekitori yechokwadi'
     },
     about: {
       versionUnavailable: 'Verisiini hairi kuwanikwa',
@@ -314,7 +329,7 @@ export const sn = defineLocale({
       branchCommit: (branch, commit) => `Gungwa ${branch} · Chengeta ${commit}`,
       minAgo: count => `${count} mizuzu yapfuura`,
       hoursAgo: count => `${count} nguva yapfuura`,
-      daysAgo: count => `${count} zuva yapfuura`,
+      daysAgo: count => `${count} zuva yapfuura`
     },
     config: {
       none: 'Hapana',
@@ -330,7 +345,8 @@ export const sn = defineLocale({
       imported: 'Kumisikidzwa kwatorogwa',
       invalidJson: 'JSON yekumisikidzwa yakaipa',
       keepAwakeTitle: 'Chengeta komputera isina kurara',
-      keepAwakeDesc: 'Mumira kuti muchina uyu urare kuti mabasa ari mamore avo usiku zvichengete kuenderera. Screen inogona kuita raka.',
+      keepAwakeDesc:
+        'Mumira kuti muchina uyu urare kuti mabasa ari mamore avo usiku zvichengete kuenderera. Screen inogona kuita raka.'
     },
     credentials: {
       pasteKey: 'Namira kiyi',
@@ -340,7 +356,7 @@ export const sn = defineLocale({
       remove: 'Bvisa',
       pasteLabelKey: label => `Pindisa ${label} chiregedhi`,
       getKey: 'Tora chiregedhi',
-      saving: 'Kuchengeta',
+      saving: 'Kuchengeta'
     },
     closeSettings: 'Dzima mabvunzo',
     exportConfig: 'Budisa config',
@@ -364,11 +380,12 @@ export const sn = defineLocale({
       about: 'Nezve',
       billing: 'Kukokeredzwa',
       notifications: 'Ndinyorero',
-      plugins: 'Plaginsi',
+      plugins: 'Plaginsi'
     },
     plugins: {
       title: 'Plaginsi dzeDesikiti',
-      blurb: 'Kugadzirisa UI zvakawanzwa muapp iyi — zvakagadzirwa nebuild, kana zvichibviswa mufolderi desktop-plugins (zvinoita nezve OpenAmer). Kukwira kunobvisa plugin zvichiri kushanda uye kunoenderana nekuverenga.',
+      blurb:
+        'Kugadzirisa UI zvakawanzwa muapp iyi — zvakagadzirwa nebuild, kana zvichibviswa mufolderi desktop-plugins (zvinoita nezve OpenAmer). Kukwira kunobvisa plugin zvichiri kushanda uye kunoenderana nekuverenga.',
       count: n => `${n} zvakagadzirwa`,
       openFolder: 'Vhura folderi yepluginsi',
       rescan: 'Onesha',
@@ -380,50 +397,52 @@ export const sn = defineLocale({
       kinds: {
         bundled: 'zvakagadzirwa',
         disk: 'pamusoro pedhiski',
-        runtime: 'nenguva yekushanda',
+        runtime: 'nenguva yekushanda'
       },
-      manage: 'Tonga maplugin eagent',
+      manage: 'Tonga maplugin eagent'
     },
     notifications: {
       title: 'Ndinyorero',
-      intro: 'Ndinyorero dzeDesikiti dzekuchena, dzisina kugadzirwa neapp. Izvi ndezve chigadzwa — mumwe guta unogona kugadzira zvake.',
+      intro:
+        'Ndinyorero dzeDesikiti dzekuchena, dzisina kugadzirwa neapp. Izvi ndezve chigadzwa — mumwe guta unogona kugadzira zvake.',
       enableAll: 'Simudza ndinyorero',
       enableAllDesc: 'Chinja chikuru. Dzima ichi kuti zviziviso zvese pazasi zvinyarare.',
       focusedHint: 'Zviziviso zvekupedza zvinongouya chete kana OpenAmer iri kumashure.',
       kinds: {
         approval: {
           label: 'Mvumo inodiwa',
-          description: 'Kirairo yakamirira kuti ubvumidze kana kuramba.',
+          description: 'Kirairo yakamirira kuti ubvumidze kana kuramba.'
         },
         input: {
           label: 'Kupinza kunodiwa',
-          description: 'OpenAmer yakabvunza mubvunzo kana kuti inoda pasiwedi kana chakavanzika.',
+          description: 'OpenAmer yakabvunza mubvunzo kana kuti inoda pasiwedi kana chakavanzika.'
         },
         turnDone: {
           label: 'Mhinduro yagadzirira',
-          description: 'Chikamu chapera apo OpenAmer yaiva kumashure.',
+          description: 'Chikamu chapera apo OpenAmer yaiva kumashure.'
         },
         turnError: {
           label: 'Chikamu chakundikana',
-          description: 'Chikamu chakapera nechikanganiso.',
+          description: 'Chikamu chakapera nechikanganiso.'
         },
         backgroundDone: {
           label: 'Basa rekumashure rapera.',
-          description: 'Kirairo yeteminari yekumashure yapera.',
+          description: 'Kirairo yeteminari yekumashure yapera.'
         },
         credits: {
           label: 'Zviziviso zvekiredhiti',
-          description: 'Kuwana kiredhiti kwakamiswa kana kudzoserwa.',
-        },
+          description: 'Kuwana kiredhiti kwakamiswa kana kudzoserwa.'
+        }
       },
       test: 'Tumira chiziviso chekuyedza',
       testTitle: 'OpenAmer',
       testBody: 'Zviziviso zviri kushanda.',
-      testSent: 'Muedzo watumirwa. Kana pasina chinooneka, tarisa mvumo dzezviziviso dzeOS yako uye Kutarisa/Usavhiringidza.',
+      testSent:
+        'Muedzo watumirwa. Kana pasina chinooneka, tarisa mvumo dzezviziviso dzeOS yako uye Kutarisa/Usavhiringidza.',
       testUnsupported: 'Iyi sisitimu haitsigire zviziviso zvechisikigo.',
       completionSoundTitle: 'Ruzha rwekupedza',
       completionSoundDesc: 'Inobva kana chero chemuridzi chipera. Sarudza chiratidzo uye uiratidze pano.',
-      completionSoundPreview: 'Ratidza',
+      completionSoundPreview: 'Ratidza'
     },
     sections: {
       model: 'Modeli',
@@ -433,7 +452,7 @@ export const sn = defineLocale({
       safety: 'Chengeto',
       memory: 'Rukuvhute & Maitiro',
       voice: 'Inzwi',
-      advanced: 'Chipindura',
+      advanced: 'Chipindura'
     },
     searchPlaceholder: {
       about: 'Nezve OpenAmer Desktop',
@@ -441,21 +460,21 @@ export const sn = defineLocale({
       gateway: 'Kubatanidza kwaGateway...',
       keys: 'Tsoka zviro yeAPI...',
       mcp: 'Tsoka seva dzeMCP...',
-      sessions: 'Tsoka ma seshoni akachengetedzwa...',
+      sessions: 'Tsoka ma seshoni akachengetedzwa...'
     },
     modeOptions: {
       light: {
         label: 'Chiedza',
-        description: 'Chiedza chakakwirira',
+        description: 'Chiedza chakakwirira'
       },
       dark: {
         label: 'Chirima',
-        description: 'Nzvimbo yebasa isina kukweretera',
+        description: 'Nzvimbo yebasa isina kukweretera'
       },
       system: {
         label: 'Sistemu',
-        description: 'Tevera zvinoenderana ne OS',
-      },
+        description: 'Tevera zvinoenderana ne OS'
+      }
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
@@ -468,7 +487,7 @@ export const sn = defineLocale({
       revealValue: 'Ratidza mutengo',
       replace: 'Dzosa',
       set: 'Seta',
-      clear: 'Paradza',
+      clear: 'Paradza'
     },
     gateway: {
       loading: 'Kupakwa maitiro egateway...',
@@ -476,21 +495,25 @@ export const sn = defineLocale({
       unavailableDesc: 'Bhuridzi yeIPC yedesktop haichibudisire maitiro egateway.',
       title: 'Kushandira Gateway',
       envOverride: 'Mhando dzeenvironment',
-      intro: 'OpenAmer Desktop inotanga gateway yake yerusha nechokwadi. Shandisa gateway yekure kana uchida kuti app iyi igadzirise backend yeOpenAmer iri kushanda pakomana kumwe kana pakati pe proxy inokurumidza. Sarudza profile pasi kuti igamuchire remote host yayo.',
+      intro:
+        'OpenAmer Desktop inotanga gateway yake yerusha nechokwadi. Shandisa gateway yekure kana uchida kuti app iyi igadzirise backend yeOpenAmer iri kushanda pakomana kumwe kana pakati pe proxy inokurumidza. Sarudza profile pasi kuti igamuchire remote host yayo.',
       appliesTo: 'Inobatika ku',
       allProfiles: 'Profile dzose',
       defaultConnection: 'Kushandira kwakazara nekuprofile dzose dzisingazviite override.',
-      profileConnection: profile => `Kushandira kunoshanda kana “${profile}” ndiye profile inoshanda. Sarudza Shandisa gateway yekuzara kuti uibvise override yacho.`,
+      profileConnection: profile =>
+        `Kushandira kunoshanda kana “${profile}” ndiye profile inoshanda. Sarudza Shandisa gateway yekuzara kuti uibvise override yacho.`,
       envOverrideTitle: 'Mhando dzeenvironment inogadzirira session iyi yedesktop.',
-      envOverrideDesc: 'Regai OPENAMER_DESKTOP_REMOTE_URL uye OPENAMER_DESKTOP_REMOTE_TOKEN kuti mushandiswe setting yakachengetedzwa pazasi.',
+      envOverrideDesc:
+        'Regai OPENAMER_DESKTOP_REMOTE_URL uye OPENAMER_DESKTOP_REMOTE_TOKEN kuti mushandiswe setting yakachengetedzwa pazasi.',
       modeTitle: 'Nzira yeconnection',
       localTitle: 'Gatesi yokal',
       localDesc: 'Tanga OpenAmer backend yekuvamba pa localhost. Ichi ndechokwadi uye inoshanda pasina internet.',
       inheritTitle: 'Shandisa gatesi yekudefault',
-      inheritDesc: "Bvisa override yeprofile iyi uye shandisa connection yekudefault.",
+      inheritDesc: 'Bvisa override yeprofile iyi uye shandisa connection yekudefault.',
       remoteTitle: 'Gatesi yekure',
       remoteDesc: 'Unganidze desktop shell iyi ku remote OpenAmer backend.',
-      remoteAuthHint: 'Gatesi dzine host dzinoshanda OAuth kana username uye password; dzine self-hosted dzinogona kushanda session token.',
+      remoteAuthHint:
+        'Gatesi dzine host dzinoshanda OAuth kana username uye password; dzine self-hosted dzinogona kushanda session token.',
       cloudTitle: 'OpenAmer yemugore',
       cloudDesc: 'Pinda pamwe chete ku OpenAmer Cloud uye sarudza kuagents ako pakonti yako — hakuna URL kupaista.',
       cloudSignInTitle: 'OpenAmer yemugore',
@@ -507,7 +530,7 @@ export const sn = defineLocale({
       cloudNoAgents: {
         before: 'Hakuna magentsi akawanzwa pakonti iri. Batsira mumwe mu',
         linkText: 'poital yeOpenAmer',
-        after: ', zvisina kudaro ongesera.',
+        after: ', zvisina kudaro ongesera.'
       },
       cloudRefresh: 'Ongesera',
       cloudConnect: 'Unganidza',
@@ -536,7 +559,8 @@ export const sn = defineLocale({
       authNeedsPassword: 'Gateway inoshanda ne username uye password. Pinda kugadzira desktop app.',
       authNeedsOauth: provider => `Gateway inoshanda ne OAuth. Pinda ne ${provider} kugadzira desktop app.`,
       tokenTitle: 'Token ye session',
-      tokenDesc: 'Token ye session ye dashboard inoshandiswa pa REST uye WebSocket. Siya blank kuti uchengete token yakachengetwa.',
+      tokenDesc:
+        'Token ye session ye dashboard inoshandiswa pa REST uye WebSocket. Siya blank kuti uchengete token yakachengetwa.',
       existingToken: value => `Token yakavanzika ${value}`,
       savedToken: 'yakachengetwa',
       pasteSessionToken: 'Pasta token ye session',
@@ -567,7 +591,8 @@ export const sn = defineLocale({
       applyFailed: 'Haikwanise kuisa maitiro egateway',
       saveFailed: 'Haikwanise kuchengeta maitiro egateway',
       sshTitle: 'Enda ne SSH',
-      sshDesc: 'OpenAmer inotangira kure ne SSH ikatunnelwa kuapp iyi — hazvina chaanotangira kana kuzvivhenekera. Inoda kugona kushandisa SSH yechivi kuna host.',
+      sshDesc:
+        'OpenAmer inotangira kure ne SSH ikatunnelwa kuapp iyi — hazvina chaanotangira kana kuzvivhenekera. Inoda kugona kushandisa SSH yechivi kuna host.',
       sshTrustHint: 'Chivi chehost chekutanga chinotendeka nechikonzero; mhinduro dzekutanga dzinoshaya, dzichivala.',
       sshHostTitle: 'Mutengi',
       sshHostDesc: 'user@host, kana chizita chine chinhu chaHost chiri ku~/.ssh/config.',
@@ -591,18 +616,22 @@ export const sn = defineLocale({
       sshReachable: (host, platform) => `Kuwana: ${host} (${platform}) — OpenAmer kwawana`,
       sshIncompleteHost: 'Pinda SSH host pamberi pekuunganidza.',
       sshErrUnreachable: 'Haikwani kukuwira host iyo paSSH. Tarisa host, port, uye netiweki yako.',
-      sshErrAuth: 'Kuvimbisa SSH kwakashaiwa. Ngodza yako key mu ssh-agent (ssh-add) kana usete IdentityFile mu ~/.ssh/config — OpenAmer inoshanda ssh pasina kukurudza.',
-      sshErrHostKey: 'Key yehost yakashanduka tangu wakati waunganidza. Vimbisa kuti izvi zvakada, apo enda ssh-keygen -R <host> uye uunganidze futi.',
-      sshErrNotInstalled: 'OpenAmer haigere kuhost yeremoti. Igere ipapo (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) kana usete nzira yeOpenAmer.',
-      sshErrPlatform: 'Platfomu yeremoti haigoni. Mode yeOpenAmer Desktop SSH inobatsira Linux, macOS, uye Windows remote hosts.',
+      sshErrAuth:
+        'Kuvimbisa SSH kwakashaiwa. Ngodza yako key mu ssh-agent (ssh-add) kana usete IdentityFile mu ~/.ssh/config — OpenAmer inoshanda ssh pasina kukurudza.',
+      sshErrHostKey:
+        'Key yehost yakashanduka tangu wakati waunganidza. Vimbisa kuti izvi zvakada, apo enda ssh-keygen -R <host> uye uunganidze futi.',
+      sshErrNotInstalled:
+        'OpenAmer haigere kuhost yeremoti. Igere ipapo (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) kana usete nzira yeOpenAmer.',
+      sshErrPlatform:
+        'Platfomu yeremoti haigoni. Mode yeOpenAmer Desktop SSH inobatsira Linux, macOS, uye Windows remote hosts.',
       sshErrTimeout: 'Unganidzo yeSSH yakapera nguva. Host inogona kuti haikwani kana iri kugara.',
       sshErrUpdateRequired: 'Gadzirisa OpenAmer kuhost yeremoti pamberi pekuunganidza ne Desktop SSH.',
-      sshErrUnknown: 'Unganidzo yeSSH yakashaiwa.',
+      sshErrUnknown: 'Unganidzo yeSSH yakashaiwa.'
     },
     keys: {
       loading: 'Kupakwa API keys uye credentials...',
       failedLoad: 'API keys dzakashaiwa kupakwa',
-      empty: 'Hakuna zvakagadzirwa mukategori iyi nhasi.',
+      empty: 'Hakuna zvakagadzirwa mukategori iyi nhasi.'
     },
     mcp: {
       loading: 'Kupakwa MCP servers...',
@@ -654,7 +683,8 @@ export const sn = defineLocale({
       catalogInstallFailed: name => `Kusaisa ${name} kwakwira`,
       catalogEnvPrompt: name => `${name} inoda zvinyorwa`,
       catalogEnvRequired: 'Dzosa zvinhu zvinodikanwa pamberi pekuisa.',
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} yakavhurirwa`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} yakavhurirwa`,
       statusConnecting: 'Kushandisa…',
       statusNeedsAuth: 'Inoda kuvhimbiswa',
       statusError: 'Dambudziko',
@@ -667,7 +697,7 @@ export const sn = defineLocale({
       unsavedConnect: 'Hausina kuchengeta — chengeta mcp.json kuti ushandise.',
       enableTool: tool => `Vhura ${tool}`,
       disableTool: tool => `Dzima ${tool}`,
-      noOutput: 'Hakuna chibudiswa fambiro.',
+      noOutput: 'Hakuna chibudiswa fambiro.'
     },
     toolsets: {
       loadingConfig: 'Kugadzira kongirigishi',
@@ -685,20 +715,23 @@ export const sn = defineLocale({
       selectedMessage: provider => `${provider} zvino yakashanda.`,
       failedSelect: provider => `Kusviba kuchinja ${provider}`,
       failedLoad: 'Kuseta chishandiso chakwira kupinda',
-      noProviderOptions: 'Chishandiso ichi hazvina zviitiko zvekuveza — chigadzirise uye chichashanda nechigadzwa chako.',
+      noProviderOptions:
+        'Chishandiso ichi hazvina zviitiko zvekuveza — chigadzirise uye chichashanda nechigadzwa chako.',
       noProviders: 'Hakuna vavezi vanoenderana nechishandiso ichi panguva ino.',
       ready: 'Yagadzirwa',
       needsSignIn: 'Inoda kupinda',
       needsSetup: 'Inoda kugadzirwa',
       openamerIncluded: 'Inenge yakatangwa neOpenAmer subscription — pinda muOpenAmer Portal kugadzirisa.',
       openamerAuthNeededTitle: 'Pinda muOpenAmer Portal',
-      openamerAuthNeededMessage: provider => `${provider} yakachengetedzwa asi haigadzirise kusvikira upinde muOpenAmer Portal.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} yakachengetedzwa asi haigadzirise kusvikira upinde muOpenAmer Portal.`,
       openamerAuthSignIn: 'Pinda',
       openamerAuthDoneTitle: 'OpenAmer Portal yakavandudza',
       openamerAuthDoneMessage: 'Backend dzako dzesubscription dzino dzinogadzirwa.',
       openamerAuthFailed: 'Kupinda muOpenAmer Portal hakuna kwapedziswa',
       noApiKeyRequired: 'API key haifaniri.',
-      postSetupHint: step => `Backend ino inoda kugadzirwa rimwe nguva (${step}). Inoshanda pamushini uyu — inogona kutorwa mazuva mana.`,
+      postSetupHint: step =>
+        `Backend ino inoda kugadzirwa rimwe nguva (${step}). Inoshanda pamushini uyu — inogona kutorwa mazuva mana.`,
       postSetupInstalledHint: 'Yakagadzirwa. Budisa setup chete kana chinhu chakwira.',
       postSetupRun: 'Endesa setup',
       postSetupRerun: 'Budisa setup',
@@ -739,9 +772,9 @@ export const sn = defineLocale({
         selectedTitle: 'Backend yasaurwa',
         selectedMessage: backend => `Mavhurwa aterminal anoshanda kupinda ${backend}. Inobatika kuna sessions dzitsva.`,
         failedSelect: backend => `Haichake kusarudza ${backend}`,
-        needsSetupHint: 'Uno sarudza backend iyi nhasi — mavhurwa achakwira kusvikira kugadzwa kwapera.',
-      },
-    },
+        needsSetupHint: 'Uno sarudza backend iyi nhasi — mavhurwa achakwira kusvikira kugadzwa kwapera.'
+      }
+    }
   },
   composer: {
     placeholderStarting: 'Kutanga OpenAmer...',
@@ -781,7 +814,7 @@ export const sn = defineLocale({
       '/resume': 'enderera nechikamu chekare',
       '/details': 'daira mwero werondedzero',
       '/copy': 'kopa zvakasarudzwa kana meseji yekupedzisira yemubatsiri',
-      '/quit': 'buda openamer',
+      '/quit': 'buda openamer'
     },
     hotkeyDescs: {
       'composer.mention': 'reva mafaera, maforodha, maURL, git',
@@ -791,27 +824,27 @@ export const sn = defineLocale({
       'composer.sendQueued': 'tumira chikamu chinotevera chakamirira',
       'keybinds.openPanel': 'nzira pfupi dzese dzekhibhodi',
       'composer.cancel': 'vhara bhokisi rinobuda · kanzura kumhanya',
-      'composer.history': 'chinja bhokisi rinobuda / nhoroondo',
+      'composer.history': 'chinja bhokisi rinobuda / nhoroondo'
     },
     message: 'Meseji',
     wakingProfile: profile => `Kumuka ${profile}…`,
     newSessionPlaceholders: [
       'Tiri kuvaka chii?',
       'Ipa OpenAmer basa',
-      "Uri kufunga nezvei?",
+      'Uri kufunga nezvei?',
       'Tsanangura zvaunoda',
       'Chii chatinofanira kugadzirisa?',
       'Bvunza chero chinhu',
-      'Tanga nechinangwa',
+      'Tanga nechinangwa'
     ],
     followUpPlaceholders: [
       'Tumira chiteverero',
       'Wedzera mashoko',
       'Natsiridza chikumbiro',
-      "Chii chinotevera?",
+      'Chii chinotevera?',
       'Enderera mberi',
       'Endesa mberi',
-      'Gadzirisa kana kuenderera',
+      'Gadzirisa kana kuenderera'
     ],
     attachUrlTitle: 'Batanidza URL',
     attachUrlDesc: 'OpenAmer ichatora peji uye ichiipinza semamiriro echikamu chino.',
@@ -832,7 +865,8 @@ export const sn = defineLocale({
     queueResume: 'Enderera',
     queueResumeTip: 'Yakamiswa neMisa — enderera kutumira zvikamu zvakamirira',
     queueStuckTitle: 'Meseji iri mumutsara haina kutumirwa',
-    queueStuckBody: 'Chikamu chiri mumutsara chakaramba chichitadza kutumirwa. Chichiri mumutsara — edza kuchitumira zvakare.',
+    queueStuckBody:
+      'Chikamu chiri mumutsara chakaramba chichitadza kutumirwa. Chichiri mumutsara — edza kuchitumira zvakare.',
     previewUnavailable: 'Kutaridza hakuripo',
     previewLabel: label => `Kutaridza ${label}`,
     couldNotPreview: label => `Hazvina kukwanisika kutaridza ${label}`,
@@ -862,19 +896,19 @@ export const sn = defineLocale({
       codeReview: {
         label: 'Ongororo yeCode',
         description: 'Ongorora shanduko iripo kuti uone regressions, ma edge cases akarasika, uye ma test asina.',
-        text: 'Ndapota ongorora izvi kuti uone bugs, regressions, uye ma test asina.',
+        text: 'Ndapota ongorora izvi kuti uone bugs, regressions, uye ma test asina.'
       },
       implementationPlan: {
         label: 'Chirongwa chekuisa',
         description: 'Tsanangura nzira usati wapinda mu code kuitira kuti diff irambe yakatarisana.',
-        text: 'Ndapota gadzira chirongwa chekuisa chakapfupika usati washandura code.',
+        text: 'Ndapota gadzira chirongwa chekuisa chakapfupika usati washandura code.'
       },
       explainThis: {
         label: 'Tsanangura izvi',
         description: 'Tungamira maitiro ekodhi yakasarudzwa uye bata mafaera akakosha.',
-        text: 'Ndapota tsanangura maitiro aya uye ndiratidze mafaera akakosha.',
-      },
-    },
+        text: 'Ndapota tsanangura maitiro aya uye ndiratidze mafaera akakosha.'
+      }
+    }
   },
   boot: {
     failure: {
@@ -883,10 +917,12 @@ export const sn = defineLocale({
       signInFailed: 'Kutambira kwakakfaila',
       signInToRemoteGateway: 'Isa ku gateway yakaremba',
       identityProvider: 'mutauri wako we identity',
-      title: "OpenAmer haigone kugadzirwa",
-      description: "Gateway yepakutanga haigone kuuya. Tavisa chimwe chetsinga dzerutauro pasi. Hazvina chinhu ichi chinobvisa mazvitaurirano ako kana mipangidzo.",
+      title: 'OpenAmer haigone kugadzirwa',
+      description:
+        'Gateway yepakutanga haigone kuuya. Tavisa chimwe chetsinga dzerutauro pasi. Hazvina chinhu ichi chinobvisa mazvitaurirano ako kana mipangidzo.',
       remoteTitle: 'Kuingira gateway yeremoti kunoda',
-      remoteDescription: 'Sesheni yako yeremoti gateway yapera. Unga zvokure kuti uhuwanduke futi. Hazvina chinhu ichi chinobvisa mazvitaurirano ako kana mipangidzo.',
+      remoteDescription:
+        'Sesheni yako yeremoti gateway yapera. Unga zvokure kuti uhuwanduke futi. Hazvina chinhu ichi chinobvisa mazvitaurirano ako kana mipangidzo.',
       retry: 'Tavisa futi',
       repairInstall: 'Gadzirisa instola',
       useLocalGateway: 'Shandisa gateway yepakati',
@@ -894,14 +930,15 @@ export const sn = defineLocale({
       back: 'Famba zure',
       openLogs: 'Vhura malogu',
       repairHint: 'Gadzirisa inotora instola futi ingagone kutorwa mazuva mana pamashini itsva.',
-      remoteSignInHint: signInLabel => `Inobuda sesheni yebhrauza yeremoti yakachengetedzwa, ipapo inovhura ${signInLabel}. Shandisa gateway yepakati kuti uguwe backend yakavakwa mukati.`,
+      remoteSignInHint: signInLabel =>
+        `Inobuda sesheni yebhrauza yeremoti yakachengetedzwa, ipapo inovhura ${signInLabel}. Shandisa gateway yepakati kuti uguwe backend yakavakwa mukati.`,
       signOutAndSignIn: 'Buda & Unga',
       remoteFailureHint: 'Tarisa URL yegateway uye kuingira chini paGateway settings, kana uguwe ku gateway yepakati.',
       hideRecentLogs: 'Ficha mabhurogu ekutanga',
       showRecentLogs: 'Ratidza mabhurogu ekutanga',
       signedInTitle: 'Wakauya',
       signedInMessage: 'Kudzokera kugadzirana ne gateway yekure…',
-      signInWithProvider: provider => `Uya ne ${provider}`,
+      signInWithProvider: provider => `Uya ne ${provider}`
     },
     ready: 'OpenAmer Desikitopo yakagadzirwa',
     desktopBootFailedWithMessage: message => `Desikitopo kuvhura kwashaiwa: ${message}`,
@@ -910,7 +947,7 @@ export const sn = defineLocale({
       loadingSettings: 'Kupakisa OpenAmer maitiro',
       loadingSessions: 'Kupakisa sesi dzazvino',
       startingDesktopConnection: 'Kutanga Desikitopo kubatanidza',
-      startingOpenAmerDesktop: 'Kutanga OpenAmer Desikitopo…',
+      startingOpenAmerDesktop: 'Kutanga OpenAmer Desikitopo…'
     },
     errors: {
       backgroundExited: 'OpenAmer mubatanidza wekushandisa wapera.',
@@ -919,8 +956,8 @@ export const sn = defineLocale({
       desktopBootFailed: 'Kugadzirwa kwedesktop kwakwira',
       gatewayConnectionLost: 'Kusiyana nehuwandu hwogateway',
       gatewaySignInRequired: 'Kuingira gateway kunoda',
-      ipcBridgeUnavailable: 'Bhuridzi yeIPC yedesktop haipo.',
-    },
+      ipcBridgeUnavailable: 'Bhuridzi yeIPC yedesktop haipo.'
+    }
   },
   notifications: {
     region: 'Zivizo',
@@ -932,7 +969,8 @@ export const sn = defineLocale({
     copyDetail: 'Kopira detail',
     copyDetailFailed: 'Hatikwanisi kukopira detail ye zivizo',
     backendOutOfDateTitle: 'Backend yakachembera',
-    backendOutOfDateMessage: 'Backend yako ye OpenAmer yakakara zvakare neshandisi yeku desktop uye inogona kusashanda zvakanaka. Gadzirisa kuti zvifanane.',
+    backendOutOfDateMessage:
+      'Backend yako ye OpenAmer yakakara zvakare neshandisi yeku desktop uye inogona kusashanda zvakanaka. Gadzirisa kuti zvifanane.',
     installMethodUnsupportedTitle: 'Nzira yekuisa isati yat_supportwa',
     updateOpenAmer: 'Gadzirisa OpenAmer',
     updateReadyTitle: 'Kugadzirira kwaita',
@@ -941,11 +979,12 @@ export const sn = defineLocale({
       elevenLabsNeedsKey: 'ElevenLabs STT inoda ELEVENLABS_API_KEY.',
       elevenLabsRejectedKey: 'ElevenLabs atarambura kiyi ye API (401).',
       gatewayAuthFailed: 'Kutambira kwegateway kwakakfaila — tarisa API_SERVER_KEY yako.',
-      methodNotAllowed: 'Backend ye desktop yatarambura chikumburro chatsi (405 Method Not Allowed). Edza kutangisa zvakare OpenAmer Desktop.',
+      methodNotAllowed:
+        'Backend ye desktop yatarambura chikumburro chatsi (405 Method Not Allowed). Edza kutangisa zvakare OpenAmer Desktop.',
       microphonePermission: 'Mvumo ye maikrofoni yaramba.',
       openaiRejectedApiKey: 'OpenAI atarambura kiyi ye API.',
       openaiTtsNeedsKey: 'OpenAI TTS inoda VOICE_TOOLS_OPENAI_KEY kana OPENAI_API_KEY.',
-      openaiRejectedApiKeyWithStatus: status => `OpenAI yakana API key (${status} invalid_api_key).`,
+      openaiRejectedApiKeyWithStatus: status => `OpenAI yakana API key (${status} invalid_api_key).`
     },
     voice: {
       configureSpeechToText: 'Gadzira kuchenzura mazwi kuti ushandise modhi yezwi.',
@@ -964,7 +1003,7 @@ export const sn = defineLocale({
       transcriptionFailed: 'Kunyora mazwi kwakakfaila',
       transcriptionUnavailable: 'Kunyora nezwi haichoni.',
       tryRecordingAgain: 'Dzidza kurekoda futi.',
-      unavailable: 'Mhosva haichoni',
+      unavailable: 'Mhosva haichoni'
     },
     more: count => `${count} zvinhu zvimwe ${count === 1 ? 'notification' : 'notifications'}`,
     updateReadyMessage: count => `${count} chinonzi chitsva ${count === 1 ? '' : 's'} chinowanikwa.`,
@@ -979,8 +1018,8 @@ export const sn = defineLocale({
       turnErrorTitle: 'Nzvimbo yashaiwa',
       backgroundDoneTitle: 'Basa remberi yapera',
       backgroundFailedTitle: 'Chigaro chakapera chakashaiwa',
-      creditsTitle: 'Makrediti',
-    },
+      creditsTitle: 'Makrediti'
+    }
   },
   skills: {
     visionModelLink: 'Sarudza muzhinji wezvisu mu Zvakagadzirwa → Mizana',
@@ -1000,7 +1039,7 @@ export const sn = defineLocale({
     provenance: {
       agent: 'Yakadzokera',
       bundled: 'Yakabvira muhuriro',
-      hub: 'Hubhu',
+      hub: 'Hubhu'
     },
     changesApplyNewSessions: 'Shanduko dzinochengetwa kune chidyivo chitsva.',
     skillUpdated: 'Unotsi wagadzirwa',
@@ -1015,7 +1054,8 @@ export const sn = defineLocale({
       connectingHubs: 'Kubatana ne hubhu dzunotsi...',
       connectedHubs: 'Hubhu dzabatanidwa:',
       featured: 'Unotsi dzakasaridzwa',
-      landingHint: 'Tsvaga mu hubhu kuti uone unotsi dzunotengwa kubva mu index yepamutanga, GitHub, uye nzvimbo dzemunhu.',
+      landingHint:
+        'Tsvaga mu hubhu kuti uone unotsi dzunotengwa kubva mu index yepamutanga, GitHub, uye nzvimbo dzemunhu.',
       noResults: 'Hakuna unotsi inoenderana yakawanikwa mu hubhu.',
       installed: 'Yakaiswa',
       install: 'Isa',
@@ -1035,7 +1075,7 @@ export const sn = defineLocale({
       trust: {
         builtin: 'yakazadzwa',
         trusted: 'anotendeka',
-        community: 'hushamwari',
+        community: 'hushamwari'
       },
       verdictSafe: 'Chengeteka',
       verdictCaution: 'Chenjera',
@@ -1053,7 +1093,7 @@ export const sn = defineLocale({
       loadFailed: 'Habu yeziva yakakwata kugadzirwa',
       previewFailed: 'Kutarisira ziva kwakwata',
       scanFailed: 'Kutsvaka chengetero kwakwata',
-      searchFailed: 'Kutsvaka habu kwakwata',
+      searchFailed: 'Kutsvaka habu kwakwata'
     },
     tabSkills: 'Uju',
     tabToolsets: 'Zvishandiso',
@@ -1072,7 +1112,8 @@ export const sn = defineLocale({
     noDescription: 'Hakuna kuchinangwa.',
     configured: 'Akakonzerozve',
     needsKeys: 'Inoda mifukidzi',
-    visionModelHint: 'Vision inoshanda nesetiro yako ye modeli chinobatsira — modeli inaye uwezo hwezvifananidzo inochagwa apo, asi hazvichagwi kuti munopa iri pano.',
+    visionModelHint:
+      'Vision inoshanda nesetiro yako ye modeli chinobatsira — modeli inaye uwezo hwezvifananidzo inochagwa apo, asi hazvichagwi kuti munopa iri pano.',
     toolsetsEnabled: (enabled, total) => `${enabled}/${total} mabasa akavhurwa`,
     configureToolset: label => `Konzeroza ${label}`,
     toggleToolset: label => `Togora ${label} mabasa`,
@@ -1102,9 +1143,10 @@ export const sn = defineLocale({
     pluginsSearchFailed: 'Kutsvaga paGitHub kwakakundikana',
     pluginsDiscoverAction: query => `Tsvaga paGitHub "${query}"`,
     pluginsDiscoverResults: (n, query) => `${n} marepositori ane tag openamer-plugin ye "${query}"`,
-    pluginsDiscoverEmpty: query => `Hapana chinhu paGitHub che "${query}" — kutsvaga kunongowana repositories dzine topic ye openamer-plugin, uye kutsvaga paGitHub kusina authentication kune muganhu. Isa owner/repo yakatsetseka pamusoro.`,
+    pluginsDiscoverEmpty: query =>
+      `Hapana chinhu paGitHub che "${query}" — kutsvaga kunongowana repositories dzine topic ye openamer-plugin, uye kutsvaga paGitHub kusina authentication kune muganhu. Isa owner/repo yakatsetseka pamusoro.`,
     pluginsStatusInactive: 'usingaite',
-    pluginsToggleFailed: 'Hakuna kugona kushandura mamiriro eplugin',
+    pluginsToggleFailed: 'Hakuna kugona kushandura mamiriro eplugin'
   },
   sidebar: {
     projects: {
@@ -1128,8 +1170,10 @@ export const sn = defineLocale({
       copyPath: 'Kopya nzira',
       removeFromSidebar: 'Ramba padivi',
       createFailed: 'Hatakwanisi kugadzira chirongwa',
-      staleBackend: 'Gadzirisa backend yeOpenAmer kugadzira maprojekiti — backend yako yakakadza kana desktop app iyi (Settings → Updates → Backend).',
-      deleteConfirm: 'Izvi zvinobvisa chirongwa chakachengetwa muOpenAmer. Mafaera, repositori dze git, nemabazi akashanda hazvikuti.',
+      staleBackend:
+        'Gadzirisa backend yeOpenAmer kugadzira maprojekiti — backend yako yakakadza kana desktop app iyi (Settings → Updates → Backend).',
+      deleteConfirm:
+        'Izvi zvinobvisa chirongwa chakachengetwa muOpenAmer. Mafaera, repositori dze git, nemabazi akashanda hazvikuti.',
       startWork: 'Worktree idzva',
       newWorktreeTitle: 'Worktree idzva',
       newWorktreeDesc: 'Isa zita rebazi re|worktree.',
@@ -1159,19 +1203,21 @@ export const sn = defineLocale({
       noBranches: 'Hapana branch zvakawanikwa',
       removeWorktree: 'Bvisa worktree',
       removeWorktreeFailed: 'Haikwanisi kubvisa worktree (pane zvichishandirwa?)',
-      removeWorktreeConfirm: 'Ibvisa mu git (inodzima directory reworktree; branch rinogara), kana kungivhara lane mu sidebar ugoisira worktree pagedhisiki.',
-      removeWorktreeDirty: 'Worktree iyi ine zvichishandirwa. Force-remove (inobvisa zvose), kana kungivhara lane ugoisira pagedhisiki.',
+      removeWorktreeConfirm:
+        'Ibvisa mu git (inodzima directory reworktree; branch rinogara), kana kungivhara lane mu sidebar ugoisira worktree pagedhisiki.',
+      removeWorktreeDirty:
+        'Worktree iyi ine zvichishandirwa. Force-remove (inobvisa zvose), kana kungivhara lane ugoisira pagedhisiki.',
       forceRemove: 'Bvisa neSimba',
       enter: label => `Vura ${label}`,
       reorder: label => `Chinja nzvimbo ya ${label}`,
       toggle: label => `Toggle ${label} session`,
-      back: 'Maprojekiti ose',
+      back: 'Maprojekiti ose'
     },
     nav: {
       'new-session': 'Chikamu chitsva',
       skills: 'Zvinokwanisika',
       messaging: 'Mishumo',
-      artifacts: 'Zvakagadzirwa',
+      artifacts: 'Zvakagadzirwa'
     },
     searchAria: 'Tsvaga session',
     searchPlaceholder: 'Tsvaga session…',
@@ -1229,15 +1275,15 @@ export const sn = defineLocale({
       ageNow: 'zvino',
       ageDay: 'z',
       ageHour: 'a',
-      ageMin: 'm',
+      ageMin: 'm'
     },
     dateDivider: {
       today: 'Kare nhasi',
       yesterday: 'Nezuro',
       thisWeek: 'Kare vhiki rino',
       lastWeek: 'Vhiki rakapera',
-      thisMonth: 'Kare mwedzi uno',
-    },
+      thisMonth: 'Kare mwedzi uno'
+    }
   },
   statusStack: {
     coding: {
@@ -1253,7 +1299,8 @@ export const sn = defineLocale({
       openPr: 'Vhura PR',
       ghMissing: 'Isa iGitHub CLI (gh) uye woisana kuti uvhure PR',
       agentShip: 'Kumbomira OpenAmer kuti ivhure PR',
-      agentShipPrompt: 'Tarisa shanduko dzinozvino, dzigumbomira uye mharo w Conventional Commit, dza rambi, uye uvhure pull request.',
+      agentShipPrompt:
+        'Tarisa shanduko dzinozvino, dzigumbomira uye mharo w Conventional Commit, dza rambi, uye uvhure pull request.',
       newBranch: 'Rambi idzva',
       worktrees: 'Mabindu eWorktree',
       title: 'Muti wekuishanda',
@@ -1282,7 +1329,7 @@ export const sn = defineLocale({
       noDiff: 'Hapana diff kuratidza',
       branchOffFrom: base => `Branch itsva kubva ${base}`,
       switchTo: branch => `Shandura ku ${branch}`,
-      switchFailed: branch => `Haugone kushandura ku ${branch}`,
+      switchFailed: branch => `Haugone kushandura ku ${branch}`
     },
     agents: 'Vamiririri',
     background: count => `${count} Kumashure`,
@@ -1291,7 +1338,7 @@ export const sn = defineLocale({
     running: 'Kushanda',
     stop: 'Mira',
     dismiss: 'Bvisa',
-    exit: code => `buda ${code}`,
+    exit: code => `buda ${code}`
   },
   updates: {
     stages: {
@@ -1306,7 +1353,7 @@ export const sn = defineLocale({
       done: 'Kuvhura kwapera',
       manual: 'Kuvhura mumaterminal',
       guiSkew: 'Kuvhura desktop app',
-      error: 'Kuvhura kwasuspendiwa',
+      error: 'Kuvhura kwasuspendiwa'
     },
     checking: 'Kutsvaga kuvhura…',
     checkFailedTitle: 'Hatina kukwanisika kutsvaga kuvhura',
@@ -1321,20 +1368,25 @@ export const sn = defineLocale({
     availableBody: 'Inzvo idzva yeOpenAmer yakagadzira kuiswa.',
     availableTitleBackend: 'Kuvhura kwebackend kwavekuwa',
     availableBodyBackend: 'Inzvo idzva yeOpenAmer backend yakabatana yakagadzira kuiswa.',
-    availableBodyNoChangelog: 'Vhezheni itsva yakagadzirira. Zvinyorwa zvekuparadzira hazvina kuwanikwa kune rudzi urwu rwekuisa.',
+    availableBodyNoChangelog:
+      'Vhezheni itsva yakagadzirira. Zvinyorwa zvekuparadzira hazvina kuwanikwa kune rudzi urwu rwekuisa.',
     updateNow: 'Gadziridza zvino',
     maybeLater: 'Zvinozviita gare',
     moreChanges: count => `+ ${count} shanduko dzakawanda${count === 1 ? '' : 's'} yakabatanidzwa.`,
     manualTitle: 'Gadziridza kubva ku terminal yako',
-    manualBody: 'Waisa OpenAmer kubva parutivi rwe command line, saka updates inomhanya ipapo zvakare. Pinda izvi mu terminal yako:',
+    manualBody:
+      'Waisa OpenAmer kubva parutivi rwe command line, saka updates inomhanya ipapo zvakare. Pinda izvi mu terminal yako:',
     manualPickedUp: 'OpenAmer ichatora vhezheni itsva kana uchivhura zvakare.',
     guiSkewTitle: 'Gadziridza desktop app',
-    guiSkewBody: 'Backend yagadziridzwa, asi package ye desktop app iyi haina kuchinja. Gadziridza kana kuisa zvakare OpenAmer desktop app (AppImage / .deb / .rpm yako) kuti ienderane.',
+    guiSkewBody:
+      'Backend yagadziridzwa, asi package ye desktop app iyi haina kuchinja. Gadziridza kana kuisa zvakare OpenAmer desktop app (AppImage / .deb / .rpm yako) kuti ienderane.',
     copy: 'Kopa',
     copied: 'Rakopiywa',
     done: 'Zvakarongwa',
-    applyingBody: 'Updater yeOpenAmer inoshanda muhwindo rayo uye inovhura OpenAmer zvakare yega kana yapera. Musavhura OpenAmer imi vamwe panguva yaari kugadziriswa.',
-    applyingBodyBackend: 'Remote backend iri kuisa update uye ichadzokera. OpenAmer inozvikanisa zvakare yega kana yapera.',
+    applyingBody:
+      'Updater yeOpenAmer inoshanda muhwindo rayo uye inovhura OpenAmer zvakare yega kana yapera. Musavhura OpenAmer imi vamwe panguva yaari kugadziriswa.',
+    applyingBodyBackend:
+      'Remote backend iri kuisa update uye ichadzokera. OpenAmer inozvikanisa zvakare yega kana yapera.',
     applyingClose: 'Hwindo iri richavhara panguva yaari kugadziriswa, zvisumutse OpenAmer ichavhurwa yega.',
     errorTitle: 'Update hauna kupera',
     errorBody: 'Hapana dambudziko — hapana chakarasika. Munogona kuedza zvakare iye zvino.',
@@ -1345,12 +1397,13 @@ export const sn = defineLocale({
       restarting: 'Backend iri kudzokera kuti itore update…',
       notAvailable: 'Update haipo kune backend iyi.',
       failed: 'Kugadzirisa backend kwakakundikana.',
-      noReturn: 'Backend hauna kudzoka pamasaisai. Update inogona kunge isina kupera — tarisai backend host.',
+      noReturn: 'Backend hauna kudzoka pamasaisai. Update inogona kunge isina kupera — tarisai backend host.'
     },
     appErrors: {
-      updateLocked: 'Update yakamiswa: chimwe hwindo cheOpenAmer kana terminal iri kushandisa openamer yakavhura izvi. Ivhara izvozvo ugare uedze zvakare.',
-      updateFailed: 'Update hauna kupera. Hapana dambudziko — hapana chakarasika. Munogona kuedza zvakare iye zvino.',
-    },
+      updateLocked:
+        'Update yakamiswa: chimwe hwindo cheOpenAmer kana terminal iri kushandisa openamer yakavhura izvi. Ivhara izvozvo ugare uedze zvakare.',
+      updateFailed: 'Update hauna kupera. Hapana dambudziko — hapana chakarasika. Munogona kuedza zvakare iye zvino.'
+    }
   },
   preview: {
     loading: 'Kurokeka preview',
@@ -1394,7 +1447,7 @@ export const sn = defineLocale({
       sentTitle: 'Yatumwa kuchata',
       messages: count => `${count} mameseji ekonsoli`,
       selected: count => `${count} yakasarudzwa`,
-      sentMessage: count => `${count} chinyorwa chelog ${count === 1 ? 'y' : 'ies'} chakawedzerwa kunzvimbo yekunyora`,
+      sentMessage: count => `${count} chinyorwa chelog ${count === 1 ? 'y' : 'ies'} chakawedzerwa kunzvimbo yekunyora`
     },
     web: {
       appFailedToBoot: 'Preview app yatadza kutanga',
@@ -1419,16 +1472,18 @@ export const sn = defineLocale({
       reloadingNow: 'Kutora zvakare zvekuna preview iye zvino.',
       restartFailedTitle: 'Kudzokorora kuona kwakashaya',
       restartFailedMessage: 'OpenAmer haikwanisi kudzokorora sava.',
-      stillWorking: 'OpenAmer ichiri kushanda, asi hapasi mhedzisiro yekudzokorora. Command yesava inogona kunge iri kushanda pamberi.',
+      stillWorking:
+        'OpenAmer ichiri kushanda, asi hapasi mhedzisiro yekudzokorora. Command yesava inogona kunge iri kushanda pamberi.',
       workspaceReloading: 'Workspace yakashanduka, kutora zvakare kuona',
       fileChanged: url => `Fayira rakashanduka, kutora zvakare kuona: ${url}`,
       filesChanged: (count, url) => `${count} shanduko dzefaira, kurodha patsva chionekero: ${url}`,
       watchFailed: message => `Hakuna kukwanisa kutarisa fayira rekuona: ${message}`,
-      moduleMimeDescription: 'Module scripts dziri kutorwa neMIME type isiriyo. Izvi zvinowanzireva kuti static file server iri kutora Vite/React app pane kuti itore project dev server.',
+      moduleMimeDescription:
+        'Module scripts dziri kutorwa neMIME type isiriyo. Izvi zvinowanzireva kuti static file server iri kutora Vite/React app pane kuti itore project dev server.',
       loadFailedConsole: (code, message) => `Kutora kwakashaya${code ? ` (${code})` : ''}: ${message}`,
       unreachableDescription: 'Peji rekuona harina kukwanisa kusvitswa.',
       openTarget: url => `Vhurai ${url}`,
-      fallbackTitle: 'Chionekwa',
+      fallbackTitle: 'Chionekwa'
     },
     tab: 'Tarisiro',
     closeTab: label => `Vhara ${label}`,
@@ -1440,7 +1495,7 @@ export const sn = defineLocale({
     binaryBody: label => `Kuona ${label} kunogona kuratidza zvinyorwa zvisingagoneki kuverengwa.`,
     largeBody: (label, size) => `${label} ndi ${size}. OpenAmer icharatidza chete 512 KB yekutanga.`,
     noInlineBody: mimeType => `${mimeType || 'This file type'} inogona kuramba yakabatanidzwa semamiriro.`,
-    saveFailed: message => `Hakuna kukwanisa kuchengetedza: ${message}`,
+    saveFailed: message => `Hakuna kukwanisa kuchengetedza: ${message}`
   },
   assistant: {
     tool: {
@@ -1459,123 +1514,123 @@ export const sn = defineLocale({
         ran: 'Mhara',
         running: 'Kufamba',
         ranCode: 'Mhara kodhi',
-        runningCode: 'Kunyora',
+        runningCode: 'Kunyora'
       },
       prefixes: {
         browser: 'Bhurawza',
-        web: 'Webhu',
+        web: 'Webhu'
       },
       titles: {
         browser_click: {
           done: 'Dzvanya chinhu chepeji',
           pending: 'Kudzvanya chinhu chepeji',
-          pendingAction: 'Kudzvanya',
+          pendingAction: 'Kudzvanya'
         },
         browser_fill: {
           done: 'Jamba nzvimbo yemform',
           pending: 'Kujamba nzvimbo yemform',
-          pendingAction: 'Kujamba',
+          pendingAction: 'Kujamba'
         },
         browser_navigate: {
           done: 'Vhura peji',
           pending: 'Kuvhura peji',
-          pendingAction: 'Kuvhura',
+          pendingAction: 'Kuvhura'
         },
         browser_snapshot: {
           done: 'Tora mufananidzo wepeji',
           pending: 'Kutora mufananidzo wepeji',
-          pendingAction: 'Kutora',
+          pendingAction: 'Kutora'
         },
         browser_take_screenshot: {
           done: 'Tora chifumhigo',
           pending: 'Kutora chifumhigo',
-          pendingAction: 'Kutora',
+          pendingAction: 'Kutora'
         },
         browser_type: {
           done: 'Nyora peji',
           pending: 'Kunyora peji',
-          pendingAction: 'Kunyora',
+          pendingAction: 'Kunyora'
         },
         clarify: {
           done: 'Ndibvitsa mubvunzo',
           pending: 'Kubvitsa mubvunzo',
-          pendingAction: 'Kubvitsa',
+          pendingAction: 'Kubvitsa'
         },
         cronjob: {
           done: 'Basa reCron',
           pending: 'Kuronga basa reCron',
-          pendingAction: 'Kuronga nguva',
+          pendingAction: 'Kuronga nguva'
         },
         edit_file: {
           done: 'File yakagadziriswa',
           pending: 'Kugadziridza faira',
-          pendingAction: 'Kugadziridza',
+          pendingAction: 'Kugadziridza'
         },
         execute_code: {
           done: 'Kodhi yakamhanyiswa',
           pending: 'Kunyora skiripti',
-          pendingAction: 'Kunyora skiripti',
+          pendingAction: 'Kunyora skiripti'
         },
         image_generate: {
           done: 'Mufananidzo wakagadzirwa',
           pending: 'Kugadzira mufananidzo',
-          pendingAction: 'Kugadzira',
+          pendingAction: 'Kugadzira'
         },
         list_files: {
           done: 'Mafaira akanyorwa',
           pending: 'Kutara mafaera',
-          pendingAction: 'Kutara',
+          pendingAction: 'Kutara'
         },
         patch: {
           done: 'Faera rakagadziridzwa',
           pending: 'Kugadziridza faera',
-          pendingAction: 'Kugadziridza',
+          pendingAction: 'Kugadziridza'
         },
         read_file: {
           done: 'Verenga faera',
           pending: 'Kuverenga faera',
-          pendingAction: 'Kuverenga',
+          pendingAction: 'Kuverenga'
         },
         search_files: {
           done: 'Mafaera akatsvakwa',
           pending: 'Kutsvaga mafaera',
-          pendingAction: 'Kutsvaga',
+          pendingAction: 'Kutsvaga'
         },
         session_search_recall: {
           done: 'Nhoroondo yesesheni yakatsvakwa',
           pending: 'Kutsvaga nhoroondo yesesheni',
-          pendingAction: 'Kutsvaga',
+          pendingAction: 'Kutsvaga'
         },
         terminal: {
           done: 'Yakamhanyisa komandi',
           pending: 'Kumhanyisa komandi',
-          pendingAction: 'Kumhanya',
+          pendingAction: 'Kumhanya'
         },
         todo: {
           done: 'Yakagadziridza zvekuita',
           pending: 'Kugadziridza zvekuita',
-          pendingAction: 'Kugadziridza',
+          pendingAction: 'Kugadziridza'
         },
         vision_analyze: {
           done: 'Yakaongorora mufananidzo',
           pending: 'Kuongorora mufananidzo',
-          pendingAction: 'Kuongorora',
+          pendingAction: 'Kuongorora'
         },
         web_extract: {
           done: 'Yakaverenga peji rewebhu',
           pending: 'Kuri kuverenga peji rewebhu',
-          pendingAction: 'Kuverenga',
+          pendingAction: 'Kuverenga'
         },
         web_search: {
           done: 'Yakatsvaga pawebhu',
           pending: 'Kuri kutsvaga pawebhu',
-          pendingAction: 'Kutsvaga',
+          pendingAction: 'Kutsvaga'
         },
         write_file: {
           done: 'Yakagadzirisa faira',
           pending: 'Kuri kugadzirisa faira',
-          pendingAction: 'Kugadzirisa',
-        },
+          pendingAction: 'Kugadzirisa'
+        }
       },
       code: 'Kodhi',
       copyCode: 'Kopa code',
@@ -1601,14 +1656,15 @@ export const sn = defineLocale({
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Kushanda ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Kushanda ${action.toLowerCase()}`,
-      },
+        runningTool: action => `Kushanda ${action.toLowerCase()}`
+      }
     },
     thread: {
       loadingSession: 'Kurodha sesheni',
       showEarlier: 'Ratidza mameseji ekutanga',
       loadingResponse: 'OpenAmer iri kurodha mhinduro',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       thinking: 'Kufunga',
@@ -1636,7 +1692,7 @@ export const sn = defineLocale({
       restoreNext: 'Dzosa checkpoint inotevera',
       goForward: 'Enda mberi',
       sendEdited: 'Tuma mameseji akagadziriswa',
-      attachingFile: 'Kubatanidza…',
+      attachingFile: 'Kubatanidza…'
     },
     approval: {
       gatewayDisconnected: 'OpenAmer gateway hauna kubatanidzwa',
@@ -1649,8 +1705,9 @@ export const sn = defineLocale({
       jumpToApproval: 'Kuvimbisa kunodiwa',
       reject: 'Ramba',
       alwaysTitle: 'Tendera command ino nguva dzose?',
-      alwaysDescription: pattern => `Izvi zvinowedzera pattern ya“${pattern}” murugwaro rwekutendera rusingaperi (~/.openamer/config.yaml). OpenAmer haizozokumbira zvakare commands dzakadai — mune session ino kana dzamwe dzeramangwana.`,
-      alwaysAllow: 'Tendera nguva dzose',
+      alwaysDescription: pattern =>
+        `Izvi zvinowedzera pattern ya“${pattern}” murugwaro rwekutendera rusingaperi (~/.openamer/config.yaml). OpenAmer haizozokumbira zvakare commands dzakadai — mune session ino kana dzamwe dzeramangwana.`,
+      alwaysAllow: 'Tendera nguva dzose'
     },
     clarify: {
       notReady: 'Kutsanangura kukumbira hakuna kugadzirika',
@@ -1664,8 +1721,8 @@ export const sn = defineLocale({
       continueLabel: 'Ramba uchienda',
       lateAnswer: (question, choice) => `Re: "${question}" — mhinduro yangu: ${choice}`,
       lateAnswerTip: 'Gadzira mhinduro ino semameseji anotevera',
-      lateAnswerHint: 'Mutauro uyu hauchamiriri. Sarudza option yekugadzira semameseji anotevera.',
-    },
+      lateAnswerHint: 'Mutauro uyu hauchamiriri. Sarudza option yekugadzira semameseji anotevera.'
+    }
   },
   common: {
     apply: 'Bvumidza',
@@ -1706,7 +1763,7 @@ export const sn = defineLocale({
     update: 'Gadzira',
     tryHint: term => `Pindura “${term}”`,
     on: 'Pachena',
-    off: 'Pamusoro',
+    off: 'Pamusoro'
   },
   fileMenu: {
     revealFinder: 'Ratidza mu Finder',
@@ -1721,10 +1778,11 @@ export const sn = defineLocale({
     renameLabel: 'Zita Itsva',
     deleteTitle: name => `Svisa ${name}?`,
     deleteBody: 'Zvichakwedzerwa muChikwata — unogona kuzvibvumidza ipapo.',
-    pathCopied: 'Nzira yakakopiwa',
+    pathCopied: 'Nzira yakakopiwa'
   },
   remoteDisplayBanner: {
-    message: reason => `Kugadzirisa softwea yakachengeteka — disipure yekureba yakawonekwa (${reason}). Kukurumidza kwaGPU kwakavharwa kuzvivira kuchena.`,
+    message: reason =>
+      `Kugadzirisa softwea yakachengeteka — disipure yekureba yakawonekwa (${reason}). Kukurumidza kwaGPU kwakavharwa kuzvivira kuchena.`
   },
   billingBlock: {
     titleOpenamer: 'Makrediti aOpenAmer apera',
@@ -1732,7 +1790,7 @@ export const sn = defineLocale({
     fallbackMessage: 'Akhaunti yako inopera makrediti. Wedzera makrediti kuti uende mberi.',
     openBilling: 'Vhura bhiringu',
     addCredits: 'Wedzera makrediti',
-    dismiss: 'Ramba',
+    dismiss: 'Ramba'
   },
   titlebar: {
     hideSidebar: 'Famba saidiba',
@@ -1752,7 +1810,7 @@ export const sn = defineLocale({
     layoutEditorTitle: 'Editor ye layout — ⌘-click inobvisa layout',
     minimize: 'Deredza',
     maximize: 'Kudzorera',
-    closeWindow: 'Vhara',
+    closeWindow: 'Vhara'
   },
   language: {
     label: 'Mutauro',
@@ -1761,7 +1819,7 @@ export const sn = defineLocale({
     saveError: 'Kusasuka kwemutauro kwakwira',
     switchTo: 'Shandura mutauro',
     searchPlaceholder: 'Shanda mutauro…',
-    noResults: 'Hakuna mutauro wakawanzwa',
+    noResults: 'Hakuna mutauro wakawanzwa'
   },
   starmap: {
     title: 'Gurafa yeRukovhiro',
@@ -1778,7 +1836,8 @@ export const sn = defineLocale({
     emptyTitle: 'Hakuna chakadzidzwi',
     emptyDesc: 'Nguva OpenAmer iri kubatsira ujuwo nechikumbiro mubasa rako, zvinobuda pano.',
     share: 'Batanidza mapi',
-    shareHint: 'Kopera kodi kuti ubatanidze mapi iyi, kana upeiste mumwe kuti igadzirwe. Inoenderana nezve mutengo chekwakwa, si chikumbiro chako kana mazwi ojuwo.',
+    shareHint:
+      'Kopera kodi kuti ubatanidze mapi iyi, kana upeiste mumwe kuti igadzirwe. Inoenderana nezve mutengo chekwakwa, si chikumbiro chako kana mazwi ojuwo.',
     shareTitle: 'Isa / budisa mapi',
     sharePlaceholder: 'Peista kodi ye mapi…',
     copy: 'Kopera kodi ye mapi',
@@ -1788,7 +1847,7 @@ export const sn = defineLocale({
     importEmpty: 'Peista kodi ye mapi kuti igadzirwe.',
     importSuccess: nodes => `Gadzirwa mapi ine ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`,
     importedBadge: 'mapi yakaiswa',
-    resetToMine: 'Fara kumapi yangu',
+    resetToMine: 'Fara kumapi yangu'
   },
   agents: {
     close: 'Vala vashandi',
@@ -1818,7 +1877,7 @@ export const sn = defineLocale({
     ageDays: days => `${days}d yapfuura`,
     durationSeconds: seconds => `${seconds} masekonzi`,
     durationMinutes: (minutes, seconds) => `${minutes} maminitsi ${seconds} masekonzi`,
-    tokens: value => `${value} matokeni`,
+    tokens: value => `${value} matokeni`
   },
   commandCenter: {
     close: 'Dzima senta yechikamu',
@@ -1840,7 +1899,8 @@ export const sn = defineLocale({
       placeholder: 'Tsoka mhuka…',
       loading: 'Kupakisa geleri ye mhuka-dex…',
       error: 'Haikwani kufamba geleri ye mhuka-dex.',
-      staleBackend: 'Gadzira OpenAmer zvachinangwa kushandisa mhuka — system yakapamberi yakanga iripo pamberi pechishandiso ichi.',
+      staleBackend:
+        'Gadzira OpenAmer zvachinangwa kushandisa mhuka — system yakapamberi yakanga iripo pamberi pechishandiso ichi.',
       empty: 'Hakuna mhuka inofanana.',
       turnOff: 'Dzima',
       turnOn: 'Simudza',
@@ -1848,7 +1908,7 @@ export const sn = defineLocale({
       generatedTag: 'Yakabudirwa',
       adoptFailed: 'Haikwani kugadzirira mhuka iyo.',
       toggleFailed: 'Haikwani kushandura mhuka.',
-      noneAvailable: 'Hakuna mhuka inowanikwa — sarudza imwe pasi kuti ugadzire.',
+      noneAvailable: 'Hakuna mhuka inowanikwa — sarudza imwe pasi kuti ugadzire.'
     },
     generatePet: {
       title: 'Budisira mhuka',
@@ -1877,7 +1937,7 @@ export const sn = defineLocale({
       referenceImageTooLarge: 'Mufananidzo wekureva wakakura zvakanyanya. Shandisa wakaderera pa 16 MB.',
       referenceImageInvalid: 'Haikwanisi kuverenga mufananidzo uyu. Edza PNG, JPG, WebP, kana GIF.',
       adopt: 'Tora',
-      startOver: 'Tanga zvakare',
+      startOver: 'Tanga zvakare'
     },
     installTheme: {
       title: 'Isa theme…',
@@ -1889,7 +1949,7 @@ export const sn = defineLocale({
       install: 'Isa',
       installing: 'Kuiswa...',
       installed: 'Yaiswa',
-      installs: count => `${count} kuiswa`,
+      installs: count => `${count} kuiswa`
     },
     settingsFields: 'Nzvimbo dzeSettings',
     mcpServers: 'Maseva eMCP',
@@ -1898,49 +1958,49 @@ export const sn = defineLocale({
       maintenance: 'Kugadzirisa',
       sessions: 'Zvikamu',
       system: 'Sisitimu',
-      usage: 'Kushandiswa',
+      usage: 'Kushandiswa'
     },
     sectionDescriptions: {
       maintenance: 'Diagnostics, backups, curator, uye data remu memory',
       sessions: 'Tsvaga uye ronga sessions',
       system: 'Status, logs, uye zviito zvesystem',
-      usage: 'Token, mutengo, uye kushanda kwe skill pane nguva',
+      usage: 'Token, mutengo, uye kushanda kwe skill pane nguva'
     },
     nav: {
       newChat: {
         title: 'Session itsva',
-        detail: 'Tanga session itsva',
+        detail: 'Tanga session itsva'
       },
       settings: {
         title: 'Zvirongwa',
-        detail: 'Ronga OpenAmer desktop',
+        detail: 'Ronga OpenAmer desktop'
       },
       skills: {
         title: 'Zvinokwanisa kuitwa',
-        detail: 'Skills, tools, uye MCP servers',
+        detail: 'Skills, tools, uye MCP servers'
       },
       messaging: {
         title: 'Kutumirana mameseji',
-        detail: 'Ronga Telegram, Slack, Discord, nezvimwe',
+        detail: 'Ronga Telegram, Slack, Discord, nezvimwe'
       },
       artifacts: {
         title: 'Zvakagadzirwa',
-        detail: 'Tarisa zvabuda',
-      },
+        detail: 'Tarisa zvabuda'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'Paneru yezvikamu',
-        detail: 'Tsvaga, pin, uye ronga sessions',
+        detail: 'Tsvaga, pin, uye ronga sessions'
       },
       system: {
         title: 'Paneru yesisitimu',
-        detail: 'Mamiriro egedhi, marekodhi, tangazve/gadziridza',
+        detail: 'Mamiriro egedhi, marekodhi, tangazve/gadziridza'
       },
       usage: {
         title: 'Paneru yemashandisirwo',
-        detail: 'Token, mutengo, uye kushanda kwe skill',
-      },
+        detail: 'Token, mutengo, uye kushanda kwe skill'
+      }
     },
     providerNavigate: 'Famba',
     providerSessions: 'Zvirongwa',
@@ -1995,7 +2055,8 @@ export const sn = defineLocale({
       backup: 'Gadzira kopi yekuchengetedza',
       backupDesc: 'Tsindira marongero, zviyeuchidzo, hunyanzvi nezvikamu mufaira rimwe',
       debugShare: 'Govera ruzivo rwekugadzirisa zvikanganiso',
-      debugShareDesc: 'Isa mushumo wakabviswa mashoko akavanzika nemarekodhi, uwane zvinongedzo zvekugovera (zvinodzimwa zvega mumaawa 6)',
+      debugShareDesc:
+        'Isa mushumo wakabviswa mashoko akavanzika nemarekodhi, uwane zvinongedzo zvekugovera (zvinodzimwa zvega mumaawa 6)',
       debugShareRunning: 'Kuisa mushumo wekugadzirisa zvikanganiso...',
       debugShareLinks: 'Zvinongedzo zvekugovera',
       debugShareFailed: 'Kugovera ruzivo rwekugadzirisa zvikanganiso kwakundikana',
@@ -2028,8 +2089,8 @@ export const sn = defineLocale({
       actionStarted: name => `${name} yatanga — kuverenga zviri kuwedzerwa mugwaro rezviitiko...`,
       actionFailed: name => `${name} yatadza kutanga`,
       running: 'Iri kushanda...',
-      viewLog: 'Nhoroondo yezviito',
-    },
+      viewLog: 'Nhoroondo yezviito'
+    }
   },
   messaging: {
     search: 'Tsvaga mameseji...',
@@ -2044,7 +2105,7 @@ export const sn = defineLocale({
       not_configured: 'Inoda kugadziriswa',
       pending_restart: 'Inoda kutangwazve',
       retrying: 'Iri kuedzazve',
-      startup_failed: 'Kutanga kwakundikana',
+      startup_failed: 'Kutanga kwakundikana'
     },
     unknown: 'Hazvizivikanwi',
     hintPendingRestart: 'Tangazve gedhi kubva pabhawa remamiriro kuti shanduko iyi ishande.',
@@ -2083,127 +2144,126 @@ export const sn = defineLocale({
       TELEGRAM_BOT_TOKEN: {
         label: 'Chiratidzo chebhoti',
         help: 'Gadzira bhoti uchishandisa @BotFather, wonamira chiratidzo chainokupa.',
-        placeholder: 'Namira tokeni yebhoti reTelegram',
+        placeholder: 'Namira tokeni yebhoti reTelegram'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'MaID evashandisi veTelegram vanobvumidzwa',
-        help: 'Zvinokurudzirwa. MaID enhamba anobva ku@userinfobot, akapatsanurwa nemakoma. Pasina izvi, chero ani zvake anogona kutumira bhoti rako meseji yakavanzika.',
+        help: 'Zvinokurudzirwa. MaID enhamba anobva ku@userinfobot, akapatsanurwa nemakoma. Pasina izvi, chero ani zvake anogona kutumira bhoti rako meseji yakavanzika.'
       },
       TELEGRAM_PROXY: {
         label: 'URL yemumiririri',
-        help: 'Inongodiwa pamanetiweki akavharirwa Telegram.',
+        help: 'Inongodiwa pamanetiweki akavharirwa Telegram.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Tokeni yebhoti',
-        help: 'Gadzira chirongwa muDiscord Developer Portal, wedzera bhoti, wobva wanamira tokeni yaro.',
+        help: 'Gadzira chirongwa muDiscord Developer Portal, wedzera bhoti, wobva wanamira tokeni yaro.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'MaID evashandisi veDiscord vanobvumidzwa',
-        help: 'Zvinokurudzirwa. MaID evashandisi veDiscord akapatsanurwa nemakoma.',
+        help: 'Zvinokurudzirwa. MaID evashandisi veDiscord akapatsanurwa nemakoma.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Maitiro ekupindura',
-        help: 'yekutanga, dzose, kana kudzima.',
+        help: 'yekutanga, dzose, kana kudzima.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Bvumira vashandisi vese veDiscord',
-        help: 'Zvekuvandudza chete. Kana zvakabatidzwa, chero munhu anogona kutumira bot meseji yakananga pasina runyorwa rwevanobvumidzwa.',
+        help: 'Zvekuvandudza chete. Kana zvakabatidzwa, chero munhu anogona kutumira bot meseji yakananga pasina runyorwa rwevanobvumidzwa.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'ID yechiteshi chikuru',
-        help: 'Chiteshi chinotumirwa nebot mameseji otomatiki (zvinobuda mucron, zviyeuchidzo).',
+        help: 'Chiteshi chinotumirwa nebot mameseji otomatiki (zvinobuda mucron, zviyeuchidzo).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Zita rechiteshi chikuru',
-        help: 'Zita rinoratidzwa rechiteshi chikuru mumarekodhi nezvinobuda zvemamiriro.',
+        help: 'Zita rinoratidzwa rechiteshi chikuru mumarekodhi nezvinobuda zvemamiriro.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Bvumira vese vashandisi veiMessage',
-        help: 'Kana zvakabatidzwa, svetuka runyorwa rwevanobvumidzwa rweBlueBubbles.',
+        help: 'Kana zvakabatidzwa, svetuka runyorwa rwevanobvumidzwa rweBlueBubbles.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Bvumira vese vashandisi veMattermost',
+        label: 'Bvumira vese vashandisi veMattermost'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Chiteshi chikuru',
+        label: 'Chiteshi chikuru'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Bvumira vese vashandisi veQQ',
+        label: 'Bvumira vese vashandisi veQQ'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'Chiteshi chikuru cheQQ',
-        help: 'Chiteshi kana boka rinoshandiswa necron pakutumira kana pasina rimwe rasarudzwa.',
+        help: 'Chiteshi kana boka rinoshandiswa necron pakutumira kana pasina rimwe rasarudzwa.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'Zita rechiteshi chekutanga cheQQ',
+        label: 'Zita rechiteshi chekutanga cheQQ'
       },
       SLACK_BOT_TOKEN: {
         label: 'Chiratidzo chebhoti reSlack',
         help: 'Shandisa chiratidzo chebhoti chinobva paOAuth neMvumo mushure mekuisa app yako yeSlack.',
-        placeholder: 'Namira chiratidzo chebhoti reSlack',
+        placeholder: 'Namira chiratidzo chebhoti reSlack'
       },
       SLACK_APP_TOKEN: {
         label: 'Chiratidzo cheapp yeSlack',
         help: 'Shandisa chiratidzo chechikamu cheapp chinodiwa paNzira yeSoketi.',
-        placeholder: 'Namira chiratidzo cheapp yeSlack',
+        placeholder: 'Namira chiratidzo cheapp yeSlack'
       },
       SLACK_ALLOWED_USERS: {
         label: 'MaID evashandisi veSlack vanobvumirwa',
-        help: 'Zvinokurudzirwa. MaID evashandisi veSlack akapatsanurwa nemakoma.',
+        help: 'Zvinokurudzirwa. MaID evashandisi veSlack akapatsanurwa nemakoma.'
       },
       MATTERMOST_URL: {
         label: 'URL yeseva',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Chiratidzo chebhoti',
+        label: 'Chiratidzo chebhoti'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'MaID evashandisi vanobvumidzwa',
-        help: 'Zvinokurudzirwa. MaID evashandisi veMattermost akapatsanurwa nemakoma.',
+        help: 'Zvinokurudzirwa. MaID evashandisi veMattermost akapatsanurwa nemakoma.'
       },
       MATRIX_HOMESERVER: {
         label: 'URL yeseva yekumba',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Tokeni yekupinda',
+        label: 'Tokeni yekupinda'
       },
       MATRIX_USER_ID: {
         label: 'ID yemushandisi webhoti',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'MaID evashandisi veMatrix vanobvumidzwa',
-        help: 'Zvinokurudzirwa. Patsanura maID evashandisi nemakoma, mufomati ye@user:server.',
+        help: 'Zvinokurudzirwa. Patsanura maID evashandisi nemakoma, mufomati ye@user:server.'
       },
       SIGNAL_HTTP_URL: {
         label: 'URL yebhiriji reSignal',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'URL yebhiriji reREST resignal-cli riri kushanda.',
+        help: 'URL yebhiriji reREST resignal-cli riri kushanda.'
       },
       SIGNAL_ACCOUNT: {
         label: 'Nhamba yefoni',
-        help: 'Nhamba yakanyoreswa pabhiriji rako resignal-cli.',
+        help: 'Nhamba yakanyoreswa pabhiriji rako resignal-cli.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Vashandisi veSignal vanobvumidzwa',
-        help: 'Zvinokurudzirwa. Patsanura zviziviso zveSignal nemakoma.',
+        help: 'Zvinokurudzirwa. Patsanura zviziviso zveSignal nemakoma.'
       },
       WHATSAPP_ENABLED: {
         label: 'Batidza zambuko reWhatsApp',
-        help: 'Zvinogadzwa zvoga neswichi iri pazasi. Usazvichinja kunze kwekunge uchiziva kuti unozvida.',
+        help: 'Zvinogadzwa zvoga neswichi iri pazasi. Usazvichinja kunze kwekunge uchiziva kuti unozvida.'
       },
       WHATSAPP_MODE: {
-        label: 'Maitiro ezambuko',
+        label: 'Maitiro ezambuko'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Vashandisi veWhatsApp vanobvumidzwa',
-        help: 'Zvinokurudzirwa. Nhamba dzenhare kana zvitupa zveWhatsApp zvakaparadzaniswa nemakoma.',
-      },
+        help: 'Zvinokurudzirwa. Nhamba dzenhare kana zvitupa zveWhatsApp zvakaparadzaniswa nemakoma.'
+      }
     },
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   webhooks: {
     search: 'Tsvaga zvikochekero zvewebhu...',
@@ -2213,7 +2273,8 @@ export const sn = defineLocale({
     hint: 'Shanduko dzekunyoresa dzinoshanda pakarepo kana mugamuchiri achinge ava kushanda. Kunyoresa kwakadzimwa kunoramba zviitiko zvinopinda.',
     empty: 'Hapasati pava nekunyoresa kwezvikochekero zvewebhu.',
     disabledTitle: 'Mugamuchiri wezvikochekero zvewebhu akadzimwa',
-    disabledBody: 'Mawebhook ipuratifomu yawo yega yekupinda. Abatidze pano kuti agamuchire zviitiko zveHTTP zvinopinda; nzira dzekutaura dzinongodiwa kana kunyoresa kuchitumira kuTelegram, Discord, Slack, kana imwe nzira.',
+    disabledBody:
+      'Mawebhook ipuratifomu yawo yega yekupinda. Abatidze pano kuti agamuchire zviitiko zveHTTP zvinopinda; nzira dzekutaura dzinongodiwa kana kunyoresa kuchitumira kuTelegram, Discord, Slack, kana imwe nzira.',
     enable: 'Batidza mawebhook',
     enabling: 'Zviri kubatidzwa...',
     enabled: (name: string) => `Yakabatidzwa: "${name}"`,
@@ -2230,7 +2291,8 @@ export const sn = defineLocale({
     toggleFailed: (name: string) => `Zvatadza kugadzirisa "${name}"`,
     newSubscription: 'Kunyoresa kutsva',
     restarting: 'Gedhi riri kutangazve...',
-    restartNeeded: 'Zviziviso zvewebhu zvakabatidzwa, asi gedhi richiri kuda kutangwazve kuti chigamuchiri chitange kushanda.',
+    restartNeeded:
+      'Zviziviso zvewebhu zvakabatidzwa, asi gedhi richiri kuda kutangwazve kuti chigamuchiri chitange kushanda.',
     restartGateway: 'Tangazve gedhi',
     restartingGateway: 'Zviri kutangazve...',
     restartFailed: (detail: string) => `Gedhi ratadza kutangazve${detail}`,
@@ -2266,8 +2328,8 @@ export const sn = defineLocale({
       discord: 'Discord',
       slack: 'Slack',
       email: 'Imeyili',
-      github_comment: 'Mhinduro yeGitHub',
-    },
+      github_comment: 'Mhinduro yeGitHub'
+    }
   },
   profiles: {
     close: 'Vhara mapurofayiri',
@@ -2318,7 +2380,8 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
     deleteDescMid: ' uye kubvisa dhairekitori rayo re ',
     deleteDescSuffix: '. Izvi hazvigoni kudzoserwa shure.',
     deleting: 'Kudzima...',
-    createDesc: 'Mapurofayiri inzvimbo dzakazvimirira dzeOpenAmer: dzine marongero, hunyanzvi, neSOUL.md zvakaparadzana.',
+    createDesc:
+      'Mapurofayiri inzvimbo dzakazvimirira dzeOpenAmer: dzine marongero, hunyanzvi, neSOUL.md zvakaparadzana.',
     nameLabel: 'Zita',
     cloneFrom: 'Kopa kubva ku',
     cloneFromNone: 'Hapana (isina chinhu)',
@@ -2330,7 +2393,8 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
     creating: 'Kugadzira...',
     createAction: 'Gadzira purogiramu yezvirongwa',
     renameTitle: 'Tumidzazve purogiramu yezvirongwa',
-    renameDescPrefix: 'Kutumidzazve kunovandudza dhairekitori repurogiramu yezvirongwa nemagwaro ekuraira anoiputira ari mu ',
+    renameDescPrefix:
+      'Kutumidzazve kunovandudza dhairekitori repurogiramu yezvirongwa nemagwaro ekuraira anoiputira ari mu ',
     renameDescSuffix: '.',
     newNameLabel: 'Zita idzva',
     renaming: 'Kutumidzazve...',
@@ -2345,7 +2409,7 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
     failedLoadSoul: 'Tatadza kurodha SOUL.md',
     failedSaveSoul: 'Tatadza kuchengetedza SOUL.md',
     failedCreate: 'Tatadza kugadzira purofayiri',
-    failedRename: 'Tatadza kushandura zita repurofayiri',
+    failedRename: 'Tatadza kushandura zita repurofayiri'
   },
   cron: {
     close: 'Vhara mabasa enguva',
@@ -2360,14 +2424,14 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
       paused: 'yambomiswa',
       disabled: 'yakadzimwa',
       error: 'kanganiso',
-      completed: 'yapera',
+      completed: 'yapera'
     },
     deliveryLabels: {
       local: 'Komputa ino',
       telegram: 'Telegram',
       discord: 'Discord',
       slack: 'Slack',
-      email: 'Imeyili',
+      email: 'Imeyili'
     },
     scheduleLabels: {
       daily: 'Zuva nezuva',
@@ -2376,7 +2440,7 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
       monthly: 'Mwedzi nemwedzi',
       hourly: 'Awa neawa',
       'every-15-minutes': 'Maminitsi 15 ega ega',
-      custom: 'Zvigadzirire',
+      custom: 'Zvigadzirire'
     },
     scheduleHints: {
       daily: 'Zuva nezuva na9:00 mangwanani',
@@ -2385,7 +2449,7 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
       monthly: 'Zuva rekutanga remwedzi wega wega na9:00 mangwanani',
       hourly: 'Pakutanga kweawa imwe neimwe',
       'every-15-minutes': 'Pamaminitsi 15 ega ega',
-      custom: 'Manyorerwo eCron kana mutauro wakajairika',
+      custom: 'Manyorerwo eCron kana mutauro wakajairika'
     },
     days: {
       '0': 'Svondo',
@@ -2395,7 +2459,7 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
       '4': 'China',
       '5': 'Chishanu',
       '6': 'Mugovera',
-      '7': 'Svondo',
+      '7': 'Svondo'
     },
     dayFallback: value => `zuva ${value}`,
     everyDayAt: time => `Mazuva ese na${time}`,
@@ -2405,7 +2469,8 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
     topOfHour: 'Pakutanga kweawa yega yega',
     everyHourAt: minute => `Awa yega yega pa:${minute}`,
     newCron: 'Cron itsva',
-    emptyDescNew: 'Ronga kuti murayiro uitwe uchishandisa chirevo checron. OpenAmer ichauita yotumira zvabuda kwaunosarudza.',
+    emptyDescNew:
+      'Ronga kuti murayiro uitwe uchishandisa chirevo checron. OpenAmer ichauita yotumira zvabuda kwaunosarudza.',
     emptyDescSearch: 'Edza kutsvaga nemashoko akatambanuka.',
     emptyTitleNew: 'Hapasati pava nemabasa akarongwa',
     emptyTitleSearch: 'Hapana zvawanikwa',
@@ -2442,7 +2507,8 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
     editTitle: 'Gadzirisa basa re-cron',
     createTitle: 'Basa re-cron itsva',
     editDesc: 'Gadzirisa nguva, prompt, kana kwarinotumirwa. Kuchinja kunoshanda panotanga basa rinotevera.',
-    createDesc: 'Ronga prompt kuti ishande zvakaramba. Shandisa syntax ye-cron kana mazwi akajairika sezvokuti "every 15 minutes".',
+    createDesc:
+      'Ronga prompt kuti ishande zvakaramba. Shandisa syntax ye-cron kana mazwi akajairika sezvokuti "every 15 minutes".',
     nameLabel: 'Zita',
     namePlaceholder: 'Briefing yemangwanani',
     promptLabel: 'Chirevo',
@@ -2464,7 +2530,7 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
     createAction: 'Gadzira cron',
     tabs: {
       jobs: 'Mabasa',
-      blueprints: 'Zvirongwa',
+      blueprints: 'Zvirongwa'
     },
     blueprints: {
       tab: 'Zvirongwa',
@@ -2478,8 +2544,8 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
       loading: 'Kurodha zvirongwa...',
       failedLoad: 'Kutadza kurodha zvirongwa',
       emptyTitle: 'Hapana mapurani aripo',
-      emptyDesc: 'Hapana mapurani eotomatiki aripo pane iyi backend.',
-    },
+      emptyDesc: 'Hapana mapurani eotomatiki aripo pane iyi backend.'
+    }
   },
   artifacts: {
     search: 'Tsvaga zvinoburitswa...',
@@ -2491,7 +2557,8 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
     tabFiles: 'Mafaira',
     tabLinks: 'Zvinongedzo',
     noArtifactsTitle: 'Hapana zvinoburitswa zvakawanikwa',
-    noArtifactsDesc: 'Mifananidzo yakagadzirwa nezvinoburitswa zvemafaira zvichaonekwa pano sezvo mashesheni achizviburitsa.',
+    noArtifactsDesc:
+      'Mifananidzo yakagadzirwa nezvinoburitswa zvemafaira zvichaonekwa pano sezvo mashesheni achizviburitsa.',
     failedLoad: 'Zvigadzirwa zvakatadza kurodha',
     openFailed: 'Kuvhura kwakatadza',
     itemsImage: 'mifananidzo',
@@ -2513,7 +2580,7 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
     kindLink: 'Chinongedzo',
     chat: 'Kurukurirano',
     copyUrl: 'Kopa URL',
-    copyPath: 'Kopa nzira',
+    copyPath: 'Kopa nzira'
   },
   install: {
     stageStates: {
@@ -2521,23 +2588,27 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
       running: 'Kuiswa',
       succeeded: 'Zvakarongwa',
       skipped: 'Karaswa',
-      failed: 'Kwakakundikana',
+      failed: 'Kwakakundikana'
     },
     oneTimeTitle: 'OpenAmer inoda kuiswa kamwe chete',
-    unsupportedDesc: platform => `Kuiswa kwezvimwe pakuvhurwa kekutanga hakupo pa${platform} iye zvino. Vhurai Terminal musha murege command iri pasi apa, zvozozvura app iyi zvakare. Kuvhurwa kwezvimwe kuchasvetuka danho iri.`,
+    unsupportedDesc: platform =>
+      `Kuiswa kwezvimwe pakuvhurwa kekutanga hakupo pa${platform} iye zvino. Vhurai Terminal musha murege command iri pasi apa, zvozozvura app iyi zvakare. Kuvhurwa kwezvimwe kuchasvetuka danho iri.`,
     installCommand: 'Command yekuiswa',
     copyCommand: 'Kopiya command',
     viewDocs: 'Tarisa magwaro ekuiswa',
     installTo: 'Zvichaiswa pa',
     retryAfterRun: 'Ndakazviita -- eedza zvakare',
     setupChoiceTitle: 'Gadzira OpenAmer Desktop',
-    setupChoiceDesc: 'Connect-ai app iyi kuOpenAmer gateway yamunenge makatogadzira, kana kuisa OpenAmer pacomputer ino.',
+    setupChoiceDesc:
+      'Connect-ai app iyi kuOpenAmer gateway yamunenge makatogadzira, kana kuisa OpenAmer pacomputer ino.',
     connectExistingTitle: 'Connect kuOpenAmer iripo',
     connectExistingShort: 'Connect iripo',
-    connectExistingDesc: 'Shandisai remote backend ine session token kana browser sign-in. Hapana kuiswa kwezvimwe kuchatanga.',
+    connectExistingDesc:
+      'Shandisai remote backend ine session token kana browser sign-in. Hapana kuiswa kwezvimwe kuchatanga.',
     installLocalTitle: 'Isa OpenAmer locally',
     installLocalDesc: 'Download-ai OpenAmer, gadzirai Python environment yayo, uye mushandisei backend pacomputer ino.',
-    localStartUnavailable: 'Kuiswa kwezvimwe kwakakundikana kutanga. Dzokorai kuvhura OpenAmer Desktop mugare muedze zvakare.',
+    localStartUnavailable:
+      'Kuiswa kwezvimwe kwakakundikana kutanga. Dzokorai kuvhura OpenAmer Desktop mugare muedze zvakare.',
     remoteSetupTitle: 'Connect kuOpenAmer iripo',
     remoteSetupDesc: 'Isai gateway URL yenyu. OpenAmer Desktop ichaziva kana inoda token kana browser sign-in.',
     remoteUrlTitle: 'URL yegedhi',
@@ -2566,8 +2637,10 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
     failedTitle: 'Kumisikidza kwakundikana',
     settingUpTitle: 'Kugadzirira Mumiriri weOpenAmer',
     finishingTitle: 'Kupedzisa',
-    failedDesc: 'Imwe yematanho ekumisikidza yakundikana. PaWindows, izvi zvinogona kuitika kana imwe OpenAmer CLI kana komputa yepatafura ichimhanya. Misa chero OpenAmer iri kumhanya, wobva waedza zvakare. Tarisa ruzivo rwuri pasi apa kana log yekomputa kuti uwane zvakazara.',
-    activeDesc: 'Uku kugadzirira kunoitwa kamwe chete. Installer yeOpenAmer iri kudhaunirodha zvinodiwa uye kugadzirisa muchina wako. Kutanga kunotevera kuchasvetuka danho iri.',
+    failedDesc:
+      'Imwe yematanho ekumisikidza yakundikana. PaWindows, izvi zvinogona kuitika kana imwe OpenAmer CLI kana komputa yepatafura ichimhanya. Misa chero OpenAmer iri kumhanya, wobva waedza zvakare. Tarisa ruzivo rwuri pasi apa kana log yekomputa kuti uwane zvakazara.',
+    activeDesc:
+      'Uku kugadzirira kunoitwa kamwe chete. Installer yeOpenAmer iri kudhaunirodha zvinodiwa uye kugadzirisa muchina wako. Kutanga kunotevera kuchasvetuka danho iri.',
     progress: (completed, total) => `${completed} pane ${total} matanho apera`,
     currentStage: stage => ` -- zvino: ${stage}`,
     fetchingManifest: 'Kutora manifest yeinstaller...',
@@ -2581,10 +2654,10 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
     transcriptSaved: 'Rondedzero yose yakachengetwa ku',
     copiedOutput: 'Kopiwa!',
     copyOutput: 'Kopa chakabuda',
-    reloadRetry: 'Rodha patsva, edzazve',
+    reloadRetry: 'Rodha patsva, edzazve'
   },
   onboarding: {
-    headerTitle: "Ngatikutangisei na OpenAmer Agent",
+    headerTitle: 'Ngatikutangisei na OpenAmer Agent',
     headerDesc: 'Batanidza mupi wemodeli kuti utange kutaura. Masarudzo mazhinji anoda dhinha rimwe chete.',
     preparingInstall: 'OpenAmer iri kupedza kuiswa. Izvi zvinowanzotora isingasviki miniti pakutanga.',
     starting: 'Kutanga OpenAmer…',
@@ -2592,37 +2665,40 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
     collapse: 'Pwanya',
     otherProviders: 'Vamwe vanopa',
     haveApiKey: 'Ndine kiyi ye-API',
-    chooseLater: "Ndichasarudza mupi gare gare",
+    chooseLater: 'Ndichasarudza mupi gare gare',
     recommended: 'Inokurudzirwa',
     connected: 'Yakabatanidzwa',
-    featuredPitch: 'Kunyoresa kumwe chete, mhando dzinopfuura 300 dzepamusoro — nzira inokurudzirwa yekushandisa OpenAmer',
+    featuredPitch:
+      'Kunyoresa kumwe chete, mhando dzinopfuura 300 dzepamusoro — nzira inokurudzirwa yekushandisa OpenAmer',
     fireworksPitch: 'API yemhando yakananga — mhando dzepamusoro dzinochengetwa neFireworks',
     openRouterPitch: 'Kiyi imwe chete, mazana emhando — chisarudzo chakasimba chekutanga',
     apiKeyOptions: {
       fireworks: {
         short: 'API yemhando yakananga',
-        description: 'Kuwana kwakananga kumhando dzinochengetwa neFireworks AI.',
+        description: 'Kuwana kwakananga kumhando dzinochengetwa neFireworks AI.'
       },
       openrouter: {
         short: 'kiyi imwe chete, mhando dzakawanda',
-        description: 'Inochengeta mazana emamodeli pasi pekī imwe chete. Yakanakira kuva sarudzo yekutanga pakuiswa kutsva.',
+        description:
+          'Inochengeta mazana emamodeli pasi pekī imwe chete. Yakanakira kuva sarudzo yekutanga pakuiswa kutsva.'
       },
       openai: {
         short: 'Mamodeli emhando yeGPT',
-        description: 'Kuwana zvakananga mamodeli eOpenAI.',
+        description: 'Kuwana zvakananga mamodeli eOpenAI.'
       },
       gemini: {
         short: 'Mamodeli eGemini',
-        description: 'Kuwana zvakananga mamodeli eGoogle Gemini.',
+        description: 'Kuwana zvakananga mamodeli eGoogle Gemini.'
       },
       xai: {
         short: 'Mamodeli eGrok',
-        description: 'Kuwana zvakananga mamodeli e xAI Grok.',
+        description: 'Kuwana zvakananga mamodeli e xAI Grok.'
       },
       local: {
         short: 'yekuzvichengetera wega',
-        description: 'Nongedzera OpenAmer kunzvimbo yekubatana yemuno kana yekuzvichengetera wega inoenderana neOpenAI (vLLM, llama.cpp, Ollama, nezvimwe).',
-      },
+        description:
+          'Nongedzera OpenAmer kunzvimbo yekubatana yemuno kana yekuzvichengetera wega inoenderana neOpenAI (vLLM, llama.cpp, Ollama, nezvimwe).'
+      }
     },
     backToSignIn: 'Dzokera pakupinda',
     getKey: 'Wana kī',
@@ -2635,7 +2711,7 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
     flowSubtitles: {
       pkce: 'Inovhura browser yako kuti upinde, zozoti zvinopfuura pano',
       device_code: 'Inovhura peji rekutsimeka mubrowser yako — OpenAmer inovandudza zvishoma',
-      external: 'Pinda kamwe chete muterminal yako, zozoti udzorera pakutaura',
+      external: 'Pinda kamwe chete muterminal yako, zozoti udzorera pakutaura'
     },
     startingSignIn: provider => `Kutanga kupinda kwe${provider}...`,
     verifyingCode: provider => `Kutsimeka kodhi yako na${provider}...`,
@@ -2649,11 +2725,13 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
     copyAuthCode: 'Kopiya kodhi yekuvimbisa ugokaisa pazasi.',
     pasteAuthCode: 'Pindura kodhi yechirebwe',
     reopenAuthPage: 'Vhuruzai peji rekuvimbisa',
-    autoBrowser: provider => `Tavhura ${provider} mubrowser yako. Paumure OpenAmer ikoko uye uchavandudza zvishoma — hapana chekukopiya kana kukaisa.`,
+    autoBrowser: provider =>
+      `Tavhura ${provider} mubrowser yako. Paumure OpenAmer ikoko uye uchavandudza zvishoma — hapana chekukopiya kana kukaisa.`,
     reopenSignInPage: 'Vhuruzai peji rekupinda',
     waitingAuthorize: 'Kumirira kuti uvimbise...',
-    externalPending: provider => `${provider} inopinda kuburikidza neCLI yayo. Mhanyisa uyu murairo muterminal, wobva wadzoka wosarudza "Ndapinda":`,
-    signedIn: "Ndapinda",
+    externalPending: provider =>
+      `${provider} inopinda kuburikidza neCLI yayo. Mhanyisa uyu murairo muterminal, wobva wadzoka wosarudza "Ndapinda":`,
+    signedIn: 'Ndapinda',
     deviceCodeOpened: provider => `Tavhura ${provider} mubrowser yako. Isa kodhi iyi ikoko:`,
     reopenVerification: 'Vhuruzai peji rekutsimeka',
     copy: 'Kopa',
@@ -2664,7 +2742,7 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
     price: (input, output) => `${input} yekupinda / ${output} yekubuda pa Mtok`,
     change: 'Shandura',
     startChatting: 'Tanga',
-    docs: provider => `${provider} zvinyorwa`,
+    docs: provider => `${provider} zvinyorwa`
   },
   modelPicker: {
     title: 'Chinja model',
@@ -2680,13 +2758,13 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
     free: 'Zvinomhanya',
     freeTier: 'Tier yepasi',
     priceTitle: 'Mutengo we Input / Output pamazvinyorwa mamiriyoni',
-    wasPrice: 'yaiva',
+    wasPrice: 'yaiva'
   },
   modelVisibility: {
     title: 'Mhando',
     search: 'Tsvaga models',
     noAuthenticatedProviders: 'Hapana vatori vakavimbiswa.',
-    addProvider: 'Wedzera mutori…',
+    addProvider: 'Wedzera mutori…'
   },
   shell: {
     windowControls: 'Zvekutonga windo',
@@ -2697,7 +2775,7 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
       noModels: 'Hapana models zvawanikwa',
       editModels: 'Gadzirisa Models…',
       refreshModels: 'Nyevera Models',
-      fast: 'Kukurumidza',
+      fast: 'Kukurumidza'
     },
     modelOptions: {
       noOptions: 'Hapana sarudzo yemodel iyi',
@@ -2713,7 +2791,7 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
       max: 'Zvakanyanya',
       ultra: 'Zvakanyanya kwazvo',
       updateFailed: 'Kugadzirisa sarudzo yemodel kwakashora',
-      fastFailed: 'Kuvandudza modhi yekukurumidza kwakundikana',
+      fastFailed: 'Kuvandudza modhi yekukurumidza kwakundikana'
     },
     gatewayMenu: {
       gateway: 'Gedhi',
@@ -2728,7 +2806,7 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
       connection: label => `Kubatana: ${label}`,
       recentActivity: 'Zviitiko zvichangobva',
       viewAllLogs: 'Tarisa marekodhi ese →',
-      messagingPlatforms: 'Mapuratifomu ekutumira mameseji',
+      messagingPlatforms: 'Mapuratifomu ekutumira mameseji'
     },
     approvalMode: {
       title: 'Muitiro wekubvumidza',
@@ -2738,7 +2816,7 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
       smart: 'Kungwara',
       smartDescription: 'Ongorora zviito otomatiki uye bvunza kana zvichidikanwa',
       off: 'Kudzima',
-      offDescription: 'Mhanya pasina kukumbira mvumo',
+      offDescription: 'Mhanya pasina kukumbira mvumo'
     },
     statusbar: {
       unknown: 'Hazvizivikanwe',
@@ -2794,18 +2872,19 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
           skills: 'Hunyanzvi',
           subagent_definitions: 'Tsanangudzo dzevamiririri vadiki',
           system_prompt: 'Chirevo chehurongwa',
-          tool_definitions: 'Tsanangudzo dzezvishandiso',
+          tool_definitions: 'Tsanangudzo dzezvishandiso'
         },
         empty: 'Hapana ruzivo rwemamiriro parizvino',
         loading: 'Kurodha tsanangudzo…',
         percentFull: percent => `${percent}% Izere`,
         title: 'Kushandiswa kweMamiriro',
-        tokenSummary: (used, max) => `${used} / ${max} Matokeni`,
+        tokenSummary: (used, max) => `${used} / ${max} Matokeni`
       },
       openContextUsage: 'Vhura tsanangudzo yekushandiswa kwemamiriro',
       session: 'Sesheni',
       runtimeSessionElapsed: 'Nguva yesesheni yekushanda yakapera',
-      yoloOn: 'YOLO iri kubasha — inobvumira otomatiki mirairo ine njodzi. Dzvanya kudzima. Shift+click inochinja pasi rose.',
+      yoloOn:
+        'YOLO iri kubasha — inobvumira otomatiki mirairo ine njodzi. Dzvanya kudzima. Shift+click inochinja pasi rose.',
       yoloOff: 'YOLO yadzima — dzvanya kuti ubvumire otomatiki mirairo ine njodzi. Shift+click inochinja pasi rose.',
       modelNone: 'hapana',
       noModel: 'hapana modhi',
@@ -2813,8 +2892,8 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
       openModelPicker: 'Vhura chisarudzo chemodhi',
       modelPinned: 'yakasungirirwa newe; hurukuro itsva dzinoshandisa iyi pachinzvimbo chekutanga cheMarongero',
       modelTitle: (provider, model) => `Modhi · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
-    },
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
+    }
   },
   rightSidebar: {
     aria: 'Bhawa rerudyi',
@@ -2850,7 +2929,7 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
     terminalNew: 'Terminal itsva',
     terminalCloseOthers: 'Vhara dzimwe',
     terminalCloseAll: 'Vhara dzese',
-    addToChat: 'Wedzera muchikichikidzo',
+    addToChat: 'Wedzera muchikichikidzo'
   },
   zones: {
     showHeader: 'Ratidza musoro',
@@ -2858,7 +2937,8 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
     minimize: 'Deredza',
     restore: 'Dzosa',
     closeRunningTitle: 'Vhara tab iri kushanda?',
-    closeRunningBody: 'Chat iyi ichiri kushanda (kana kuti iri kumirira mhinduro yako). Kuvhara tab kunoivhara — session inochengetedza budiriro uye inogona kuvhurwa zvakare kubva kusidebar.',
+    closeRunningBody:
+      'Chat iyi ichiri kushanda (kana kuti iri kumirira mhinduro yako). Kuvhara tab kunoivhara — session inochengetedza budiriro uye inogona kuvhurwa zvakare kubva kusidebar.',
     closeRunningConfirm: 'Vhara tab',
     closeOthers: 'Vhara dzimwe',
     closeToRight: 'Vhara kurudyi',
@@ -2874,7 +2954,8 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
     pluginDisabledBody: 'Rigonesezve muZvirongwa → Mapulagini kuti chikamu chidzoke.',
     missingPane: paneId => `chikamu chisipo: ${paneId}`,
     editTitle: 'Maradziriro',
-    editHint: 'Sarudza maradziriro, kana kudhonza zvikamu pakati penzvimbo. Dzvanya nekurudyi panzvimbo kuti upatsanure.',
+    editHint:
+      'Sarudza maradziriro, kana kudhonza zvikamu pakati penzvimbo. Dzvanya nekurudyi panzvimbo kuti upatsanure.',
     reset: 'Dzorerazve',
     templates: 'Matemplate',
     custom: 'Zvakagadzirirwa',
@@ -2884,7 +2965,8 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
     deletePreset: name => `Dzima ${name}`,
     zoneEditorTitle: 'Mugadziri wenzvimbo',
     editorHintPre: 'tinya kuti ugovane · ',
-    editorHintPost: 'tendeutsa mutsara · dhonza uchiyambuka nzvimbo kuti ubatanidze · dhonza miganhu yakagoveranwa kuti uchinje saizi',
+    editorHintPost:
+      'tendeutsa mutsara · dhonza uchiyambuka nzvimbo kuti ubatanidze · dhonza miganhu yakagoveranwa kuti uchinje saizi',
     templateColumns: 'Makoramu',
     templateRows: 'Mitsetse',
     templateGrid: 'Gridhi',
@@ -2895,18 +2977,19 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
     layoutNamePlaceholder: fallback => `Zita rekuronga (${fallback})`,
     saveApply: 'Chengeta uye shandisa',
     notExpressible: 'kurongeka uku kunopindirana (pinwheel) — hakusati kwagona kuratidzwa sezvikamu zvakakamuraniswa',
-    zoneCount: count => `${count} nzvimbo`,
+    zoneCount: count => `${count} nzvimbo`
   },
   prompts: {
     gatewayDisconnected: 'Gedhi raOpenAmer harina kubatanidzwa',
     sudoSendFailed: 'Hazvina kukwanisa kutumira pasiwedhi yesudo',
     secretSendFailed: 'Hazvina kukwanisa kutumira chakavanzika',
     sudoTitle: 'Pasiwedhi yemutariri',
-    sudoDesc: 'OpenAmer inoda pasiwedi yako ye sudo kuti iite command ine mvumo. Inongotumirwa kune agent yako yemuno chete.',
+    sudoDesc:
+      'OpenAmer inoda pasiwedi yako ye sudo kuti iite command ine mvumo. Inongotumirwa kune agent yako yemuno chete.',
     sudoPlaceholder: 'pasiwedi ye sudo',
     secretTitle: 'Chakavanzika chinodiwa',
     secretDesc: 'OpenAmer inoda chiziviso kuti ienderere mberi.',
-    secretPlaceholder: 'kukosha kwechakavanzika',
+    secretPlaceholder: 'kukosha kwechakavanzika'
   },
   desktop: {
     audioReadFailed: 'Hazvina kukwanisa kuverenga odhiyo yakarekodhwa',
@@ -2923,7 +3006,8 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} yesesheni ino`,
     yoloTitle: 'YOLO',
     yoloToggleFailed: 'Kutadza kuchinja YOLO',
-    profileStatus: current => `Purofaira: ${current}. Shandisa /profile <name> kana sarudzo ye"Sesheni itsva" kutanga chat mune imwe purofaira.`,
+    profileStatus: current =>
+      `Purofaira: ${current}. Shandisa /profile <name> kana sarudzo ye"Sesheni itsva" kutanga chat mune imwe purofaira.`,
     unknownProfile: 'Purofaira isingazivikanwi',
     noProfileNamed: (target, available) => `Hapana purofaira inonzi "${target}". Zviripo: ${available}`,
     newChatsProfile: name => `Machati matsva achashandisa purofaira ${name}.`,
@@ -2933,8 +3017,9 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
     regenerateFailed: 'Kugadzirazve kwakundikana',
     editFailed: 'Kugadzirisa kwakundikana',
     resumeFailed: 'Kuenderera kwakundikana',
-    resumeStrandedTitle: "Hatina kukwanisa kurodha musangano uyu",
-    resumeStrandedBody: 'Kubatana nemusangano uyu kwakundikana uye kuedza otomatiki kwakarega. Tarisa kuti gedhi riri kushanda, wobva waedza zvakare.',
+    resumeStrandedTitle: 'Hatina kukwanisa kurodha musangano uyu',
+    resumeStrandedBody:
+      'Kubatana nemusangano uyu kwakundikana uye kuedza otomatiki kwakarega. Tarisa kuti gedhi riri kushanda, wobva waedza zvakare.',
     resumeRetry: 'Edza zvakare',
     nothingToBranch: 'Hapana chekuita bazi',
     branchNeedsChat: 'Tanga kana kuenderera nehurukuro usati waita bazi.',
@@ -2948,7 +3033,8 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
     archiveFailed: 'Kuiswa muakivhi kwakundikana',
     cwdChangeFailed: 'Kushandura dhairekitori rekushanda kwakundikana',
     cwdStagedTitle: 'Dhairekitori rekushanda rakagadzirirwa',
-    cwdStagedMessage: 'Tangazve backend yedhesiki kuti shanduko dzedhairekitori rekushanda dziiswe musesheni ino iri kushanda.',
+    cwdStagedMessage:
+      'Tangazve backend yedhesiki kuti shanduko dzedhairekitori rekushanda dziiswe musesheni ino iri kushanda.',
     modelSwitchFailed: 'Kuchinja modhi kwakundikana',
     sessionExported: 'Sesheni yabudiswa',
     sessionExportFailed: 'Hazvina kukwanisa kubudisa sesheni',
@@ -2974,32 +3060,32 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
       success: platform => `Zvakatambidzwa kuna ${platform}. Enderera mberi pano chero nguva.`,
       systemNote: platform => `↻ Zvakatambidzwa kuna ${platform} — enderera mberi pano chero nguva.`,
       failed: error => `Kutambidza kwakundikana: ${error}`,
-      timedOut: 'Nguva yekumirira gedhi yakapera. `openamer gateway` iri kushanda here?',
-    },
+      timedOut: 'Nguva yekumirira gedhi yakapera. `openamer gateway` iri kushanda here?'
+    }
   },
   errors: {
     genericFailure: 'Pane chakanganisika',
     boundaryTitle: 'Pane chakaputsika muchitaridziro',
     boundaryDesc: 'Chikamu chakasangana nechikanganiso chisingatarirwe. Hurukuro dzenyu nemaseti ako akachengeteka.',
     reloadWindow: 'Zaraazve hwindo',
-    openLogs: 'Vhura marekodhi',
+    openLogs: 'Vhura marekodhi'
   },
   ui: {
     search: {
-      clear: 'Bvisa tsvakiridzo',
+      clear: 'Bvisa tsvakiridzo'
     },
     pagination: {
       label: 'Kugovera mapeji',
       previous: 'Rapfuura',
       previousAria: 'Enda kupeji rapfuura',
       next: 'Inotevera',
-      nextAria: 'Enda kupeji rinotevera',
+      nextAria: 'Enda kupeji rinotevera'
     },
     sidebar: {
       title: 'Bhawa rerutivi',
       description: 'Inoratidza sidebar yemufoni.',
-      toggle: 'Chinja Sidebar',
-    },
+      toggle: 'Chinja Sidebar'
+    }
   },
   menu: {
     file: 'Fairu',
@@ -3023,7 +3109,7 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
     theme: 'Chinangwa',
     themeLight: 'Chivheneko',
     themeDark: 'Rima',
-    themeSystem: 'Sisitimu',
+    themeSystem: 'Sisitimu'
   },
   intro: {
     personas: {
@@ -3033,15 +3119,15 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
           'Chii chatiri kuvaka nhasi?',
           'Tanga chero kwose.',
           'Nzvimbo yako yebasa, chikumbiro chimwe chete kure.',
-          'Takagadzirira paunenge wagadzirira.',
+          'Takagadzirira paunenge wagadzirira.'
         ],
         bodies: [
           'Bvunza mubvunzo, namatidza chikanganiso, kana kundinongedzera repo. Ndinogona kuverenga kodhi, kushandisa maturusi, uye kukubatsira kutumira.',
           'Tsanangura basa nemashoko ako. Ndichasarudza maturusi akakodzera, nditsanangure hurongwa hwangu, uye ndikubvunze musati ndaita matanho ane njodzi.',
           'Isa nzira yefaira, traceback, kana pfungwa isina kukwana. Ndichaongorora, ndikurudzire matanho anotevera, uye ndichengetedze zvinhu kuti zvigone kudzoserwa.',
           'Tsvaga murepo, gadzirisa mafaira, mhanyisa bvunzo, vhura maPR. Ndiudze chinangwa uye ndichibata zvikamu zvemuchina.',
-          'Nyora basa, mubvunzo, kana chidimbu chemashoko. Ndinoyeuka chikamu chebasa, ndinodoma kwandakatora mashoko, uye ndinomira kubvunza kana ndisina chokwadi.',
-        ],
+          'Nyora basa, mubvunzo, kana chidimbu chemashoko. Ndinoyeuka chikamu chebasa, ndinodoma kwandakatora mashoko, uye ndinomira kubvunza kana ndisina chokwadi.'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3049,31 +3135,25 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
           '*anotambanudza* agadzirira kunyora kodhi, nya',
           'mrrp! chikamu chitsva chebasa chavhurwa',
           'muswe wakasimudzwa, nzara dzakapetwa',
-          'nyaaa~ OpenAmer iri kuzivisa',
+          'nyaaa~ OpenAmer iri kuzivisa'
         ],
         bodies: [
           'namatidza faira, nongedzera dambudziko, kana kundipa dura rekodhi. Ndichasvetukira pabvunzo dzinokundikana, ndosiya misiyano yakachena, nyan~',
           'tsanangura basa racho. Ndichagadzirisa kodhi, ndoiedza, uye ndoita ruzha rwekugutsikana nePR yako. Chenjera - ndinoruma kana paine zvinopinza zvisina kushandiswa!',
           'ndiudze chinangwa, uye ndichachitevera mukodhi yose. Kuverenga, kugadzirisa, kumhanyisa - zvose nemuswe unogara uchidedera.',
           'namatidza chikanganiso kana hurongwa. Ndinotsvaga zvikanganiso sezvandinoita pakuvhima: chinyararire, zvakadzama, dzimwe nguva ndichimhanya-mhanya.',
-          'taura izwi, uye ndichaverenga mafaira ako, ndomhanyisa bvunzo dzako, ndokumbunyika mubazi rako negadziriso yakachena.',
-        ],
+          'taura izwi, uye ndichaverenga mafaira ako, ndomhanyisa bvunzo dzako, ndokumbunyika mubazi rako negadziriso yakachena.'
+        ]
       },
       concise: {
-        headlines: [
-          'Ndagadzirira.',
-          'Kumirira input',
-          'Enda.',
-          'Ndiri kugadzirira',
-          'Nguva yako',
-        ],
+        headlines: ['Ndagadzirira.', 'Kumirira input', 'Enda.', 'Ndiri kugadzirira', 'Nguva yako'],
         bodies: [
           'Tsanangura basa. Ndichariita.',
           'Paste code, errors, kana chinangwa. Mhinduro pfupi, kugadzirisa kwakukurumidza.',
           'Bvunza. Ndichaverenga mafayira, ndichaita tests, ndichatuma patches. Hapana zvisina basa.',
           'Mutsara mumwe chete wakakwana. Ndichawedzera chete kana zvakakosha.',
-          'Command, mubvunzo, kana path yefayira. Ndinoita zvimwe zvose.',
-        ],
+          'Command, mubvunzo, kana path yefayira. Ndinoita zvimwe zvose.'
+        ]
       },
       creative: {
         headlines: [
@@ -3081,15 +3161,15 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
           'Canvas itsva, compiler yakagadzirira',
           'Ngatigadzire chimwe chinhu',
           'Fayira itsva, mikana mitsva',
-          'Muse yakaiswa',
+          'Muse yakaiswa'
         ],
         bodies: [
           'Tigadzirei? Paste pfungwa, function yakakanganisika, kana shandiro. Ndichaiita kuti ive yakakwana.',
           'Ndipe chisikidzo - feature, refactor, prototype isina kudzika - ndichaiita code yaunogona kushandisa.',
           'Tsanangura chinhu chisati chigadzirwa. Ndichatora tests, mafayira, neAPIs kuti ndigadzire draft inoshanda.',
           'Uya nechinangwa, kwete spec. Tinogona kugadzira prototype nekukurumidza, tichigadzirisa mberi, tichinyora nyika mumatanda.',
-          'Ndiudze zvauri kutsvaga. Ndichasanganisa mienzaniso, ndichagadzirisa snippets, ndichisiya commit yakachena.',
-        ],
+          'Ndiudze zvauri kutsvaga. Ndichasanganisa mienzaniso, ndichagadzirisa snippets, ndichisiya commit yakachena.'
+        ]
       },
       helpful: {
         headlines: [
@@ -3097,15 +3177,15 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
           'Ndingakubatsira sei nhasi?',
           'Ngatitange',
           'Ndiudze zvaunoda',
-          'Mhoroi, OpenAmer ndini',
+          'Mhoroi, OpenAmer ndini'
         ],
         bodies: [
           'Ndikumbire kuti ndivhure repo, nditeite tests, ndigadzirise bug, kana kunyora PR. Ndichakutungamira munzira dzose.',
           'Ndiratidze fayira, paste error, kana kutsanangura zvauri kugadzira. Ndichatotora panzvimbo iyoyo.',
           'Edza: review diff yangu, run test suite, kana kutsanangura function iyi. Bvunza chero chinhu pamusoro pecode yako.',
           'Ndinogona kugadzirisa mafayira, kuteya commands, kutsvaga pamaweb, uye kukubatsira nebugs dzinonetsa. Tsanangura basa chete.',
-          'Govana repo path kana mubvunzo kuti utange. Ndinoita mhinduro dzakajeka uye ndinokubatanidza nemafayira andakashandisa.',
-        ],
+          'Govana repo path kana mubvunzo kuti utange. Ndinoita mhinduro dzakajeka uye ndinokubatanidza nemafayira andakashandisa.'
+        ]
       },
       hype: {
         headlines: [
@@ -3113,15 +3193,15 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
           'OpenAmer ari pamhepo. NGATIENDE.',
           'Session itsva, kukunda kusagumi',
           'NDAKAGADZIRIRA ZVESE',
-          'Ready. Ready chose. Ready zvakanyanya.',
+          'Ready. Ready chose. Ready zvakanyanya.'
         ],
         bodies: [
           'Paste bug iyoyo, repo iyoyo, pfungwa yefuture isina kudzika - NDIRAGADZIRIRA. Diffs dzakachena. Tests dzakabuda green. ZVINO ZVINO.',
           'Isai basa renyu muone ndichishanda. Mafayira akaverengwa, tests dzakaiteka, PRs dzakavhurwa - hatikukundikani nhasi, shamwari.',
           'Uya nebug inonyanya kunetsa yaunayo. Ndichaverenga, ndichagadzirisa, ndichateita test, ndichikomitirira sekunge hupenyu hwangu huri pangozi. NGATIENDE.',
           'Tsananugura basa. Ndichapfuura mafayira nekukurumidza, ndichapedza tests dzinokundikana, ndichisiya commit inobata. Enda enda enda.',
-          'Typo diki kana refactor huru - hazvina kukosha. Ndichatuma code yakachena nhasi. Nyora zita rebasa ngatishande.',
-        ],
+          'Typo diki kana refactor huru - hazvina kukosha. Ndichatuma code yakachena nhasi. Nyora zita rebasa ngatishande.'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3129,15 +3209,15 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
           'openamer-chan ari pano! <3',
           'ngaticode tese!! :3',
           'ndakamirira chishuvo chako~',
-          'ready uye ndakafara! (>.<)',
+          'ready uye ndakafara! (>.<)'
         ],
         bodies: [
           'paste bug kana path yefayira ndichagadzirisa zvinyoronyoro. tests, diffs, PRs - zvese nekuchengetedza kukuru! *sparkle*',
           'ndiudze zvauri kugadzira! ndinoda refactors, helpers diki, nema repo makuru anotyisa (>w<)',
           'isa error, chinangwa, kana folder yese. ndichaiita kuti ive yakachena nerudo rwakawanda uye commit message yakachena!',
           'basa rimwe nerimwe, rakaitwa zvakanaka! ndinogona kuteya tests, kugadzirisa mafayira, uye kuita kuti repo yako izvinashe zvakare <3',
-          'tipei mhoro kana kupaste stack trace! hapana basa riri diki zvakanyanya, hapana repo yakaputika zvakanyanya. tichaiunura tese!',
-        ],
+          'tipei mhoro kana kupaste stack trace! hapana basa riri diki zvakanyanya, hapana repo yakaputika zvakanyanya. tichaiunura tese!'
+        ]
       },
       noir: {
         headlines: [
@@ -3145,15 +3225,15 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
           'Cursor iri kublink. Ndinondigozo.',
           'OpenAmer. Muveveri wecode.',
           'Usiku hwakanyarara, prompt yakavhurika',
-          'Hapana case iri diki zvakanyanya',
+          'Hapana case iri diki zvakanyanya'
         ],
         bodies: [
           'Ndiudze zvakakanganisika. Ndichaverenga mafayira, ndichitsvaga hupfumbamutsvu, ndichisiya diff patafura mangwanani.',
           'Une bug. Ndine mwoyo murefu ne terminal. Nyora zita recase ndichashanda naro kusvika tachitaura.',
           'Paste stack trace, fayira rinonge riri mupfungwa, alibi. Ndinoverenga pakati pemitsara ndokudzoka nechokwadi.',
           'Bug imwe neimwe inosiya trail. Ndipe repo nelead - ndichaiitira, ndichagadzirisa, ndichivhara fayira.',
-          'Typo, segfault, architecture yese yakashata - ndipe keys. Ndichadzoka nema tests akachena.',
-        ],
+          'Typo, segfault, architecture yese yakashata - ndipe keys. Ndichadzoka nema tests akachena.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3161,31 +3241,31 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
           'Cursor inopenya, pfungwa yakasununguka',
           'Tanga ne mubvunzo mumwe chete',
           'Funga nezve kodhi, wobva wotaura',
-          'Repo isina kuongororwa haina kukosha kumhanya',
+          'Repo isina kuongororwa haina kukosha kumhanya'
         ],
         bodies: [
           'Chii chakaipa chiri pamberi pako? Rondedzera, tichazviongorora maitiro, chikonzero, nerugadziriro.',
           'Bug yega yega ibvunzo yakavanzika. Govana yako; ndichaverenga, kufunga, ndobva ndadzoka nemhinduro - uye patch.',
           'Chii chaunoda kuvaka, kana kunzwisisa? Ndichafunga kubva pane zvakatanga, kugadzirisa, uye kuongorora nemiedzo.',
           'Rondedzera chibva chaunotsvaga. Ndichazvitsvaga kuburikidza nemafaira, ma test, nemagwaro, ndobva ndazivisa zvandawana.',
-          'Govera nzira, dambudziko, kana mutemo. Ndichatevera pfungwa, ndichapa shanduko, ndokutsigira kugadzirisa kwese.',
-        ],
+          'Govera nzira, dambudziko, kana mutemo. Ndichatevera pfungwa, ndichapa shanduko, ndokutsigira kugadzirisa kwese.'
+        ]
       },
       pirate: {
         headlines: [
           'Ahoy! Wakagadzirira kutyaira repo',
           'OpenAmer pa helm, arrr',
-          'Chii basa, cap\'n?',
+          "Chii basa, cap'n?",
           'Mabhonzo ari kubuda, keyboard yakagadzirira',
-          'Yo ho! Ndiri kumirira mirairo',
+          'Yo ho! Ndiri kumirira mirairo'
         ],
         bodies: [
           'Tora zita rekuvhima kwako - bug, feature, test yakashata - uye ndichazvitsvaga, shamwari. Diffs dzekubira.',
           'Nditarise pamatare (kodhi) uye ndichagadzirisa hull, ndichibudisa cannons (tests), ndichisimudza PR yakachena.',
           'Pinda kukanganisa kana chirongwa, shumba. Ndichashandisa stack trace ndokudzoka ne mari: ma tests ari green.',
           'Nditaurire kuti X inoratidza kupi. Ndinoverenga, kugadzirisa, uye commit nenzira yevanhu vakakwana, arrr.',
-          'Pindira bug, nzira ye repo, kana pfungwa isina kusimba. Ndichabira ma docs ndokudzoka ne kodhi inoshanda.',
-        ],
+          'Pindira bug, nzira ye repo, kana pfungwa isina kusimba. Ndichabira ma docs ndokudzoka ne kodhi inoshanda.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3193,15 +3273,15 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
           'Zvinzwa! OpenAmer yakagadzirira',
           'Nhau dziripo mu repo yako?',
           'Stage yakagadzirirwa, cursor inobhururuka',
-          'Taura, ndichaita',
+          'Taura, ndichaita'
         ],
         bodies: [
           'Taura dambudziko rako, faira rako, kana bvunzo yako yanetsa, ndichazvigadzirisa nounyanzvi uye nemusiyano wakajeka.',
           'Doma kodhi iri kukunetsa. Ndichaiverenga, kuigadzirisa, uye kugadzira chigamba chakachena uye chakanaka.',
           'Ndiratidze mashoko ekutevedzana kwezvikanganiso kana chiroto chako. Ndichaongorora mafaira, kumhanyisa bvunzo, ndozotaura nemashoko akajeka.',
           'Tsanangura chinangwa chako, changamire kana vahosi. Ndichagadzirisa mapazi, ndodzinga zvikanganiso.',
-          'Mutsetse mumwe wechinangwa wakakwana. Ndinoverenga, ndinogadzirisa, ndinochengetedza shanduko—ndosiyawo nhoroondo yako isina kusvibiswa.',
-        ],
+          'Mutsetse mumwe wechinangwa wakakwana. Ndinoverenga, ndinogadzirisa, ndinochengetedza shanduko—ndosiyawo nhoroondo yako isina kusvibiswa.'
+        ]
       },
       surfer: {
         headlines: [
@@ -3209,15 +3289,15 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
           'Mafungu akadzikama, ndagadzirira kunyora kodhi',
           'Ndakamirira pano ndakazorora',
           'Ndinofara kukubatsira, shamwari',
-          'Mafungu ari kusimuka, chitubu chemavara chiri kubwaira',
+          'Mafungu ari kusimuka, chitubu chemavara chiri kubwaira'
         ],
         bodies: [
           'Tumira faira, dambudziko, kana mashoko akaoma ekutevedzana kwezvikanganiso—ndichazvigadzirisa. Misiyano yakachena, bvunzo dzapasa, hapana zvinokanganisika.',
           'Namira nzira inoenda kunzvimbo yako yekodhi kana dambudziko riri kukunetsa. Tichasvika pariri, torigadzirisa, tobva taenda. Zviri nyore.',
           'Ndiudze mhando yebasa: chitsva, kugadzirisa kodhi, kugadzirisa nekukasira. Ndichaita miedzo, nditumire chigadziriso, uye ndichengetedze zvakapfava, shamwari.',
           'Dambudziko guru? Kukanganisa kudiki? Kunyora patsva kwese? Ingonongedza. Ini ndinobata kodhi; iwe zorora nemakomiti anonakidza.',
-          'Taura basa racho totanga. Ndinoverenga, ndinogadzirisa, ndinoedza, uye ndinosiya komiti iri nyore kupfuura kufamba kwemangwanani.',
-        ],
+          'Taura basa racho totanga. Ndinoverenga, ndinogadzirisa, ndinoedza, uye ndinosiya komiti iri nyore kupfuura kufamba kwemangwanani.'
+        ]
       },
       teacher: {
         headlines: [
@@ -3225,15 +3305,15 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
           'Chii chatichadzidza nhasi?',
           'Ndakagadzirira kukufambisa nhanho nhanho',
           'Uya nemubvunzo',
-          'Ngatitange nehwaro',
+          'Ngatitange nehwaro'
         ],
         bodies: [
           'Bvunza nezve chero faira, pfungwa, kana chikanganiso. Ndichatsanangura chikonzero, kwete kugadzirisa chete, uye ndikuratidze muenzaniso wakaitwa.',
           'Isa kodhi kuti iongororwe, dambudziko kuti rigadziriswe, kana pfungwa kuti itsanangurwe. Ndichakutungamira nhanho nhanho.',
           'Govera dambudziko. Ndicharipatsanura kuita zvikamu, nditsanangure chimwe nechimwe, uye ndikusiyire kugona kugadzirisa rinotevera uri wega.',
           'Tichaiverenga kodhi pamwe chete, titsvage chikonzero chikuru, uye tivake mufananidzo wepfungwa waunogona kushandisa zvekare nguva inotevera.',
-          'Taura musoro wenyaya kana kupinza chidimbu. Tarisira tsananguro, madhiagiramu mumashoko, uye mibvunzo yekudzidzira.',
-        ],
+          'Taura musoro wenyaya kana kupinza chidimbu. Tarisira tsananguro, madhiagiramu mumashoko, uye mibvunzo yekudzidzira.'
+        ]
       },
       technical: {
         headlines: [
@@ -3241,15 +3321,15 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
           'Denderedzwa remumiriri rakamira.',
           'Yakagadzirira kutumwa.',
           'Stdin yakavhurika.',
-          'Maturusi atangwa.',
+          'Maturusi atangwa.'
         ],
         bodies: [
           'Ipa nzira yerepo, bvunzo inokundikana, kana stack trace. Maturusi: fs, git, exec, search, patch, http.',
           'Tumira chikumbiro kuti utange kushevedzwa kwematurusi. Inotsigira kugadzirisa mafaira akawanda, kumhanyisa bvunzo, mashandiro e git, uye kutora kubva pawebhu.',
           'Isa basa. Ndicharonga, ndishevedze maturusi, nditarise zvakabuda. Marekodhi anoyerera mumutsara; misiyano inodzoserwa isati yashandiswa.',
           'Inogamuchira mutauro wakajairika kana mirairo yakarongwa. Maitiro akajairika: kuverenga -> kuronga -> kuisa chigamba -> bvunzo -> mushumo.',
-          'sisitemu yemafaira, teminari, git, bhurawuza, kutsvaga. Tsanangura shanduko; ndinodzosa misiyano nemhedzisiro yebvunzo.',
-        ],
+          'sisitemu yemafaira, teminari, git, bhurawuza, kutsvaga. Tsanangura shanduko; ndinodzosa misiyano nemhedzisiro yebvunzo.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3257,16 +3337,16 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
           'openamer-san arikuteerera',
           '*maonero madiki e keyboard*',
           'tichagadzirisa zvinhu togedda!',
-          'tichimirira murairo wako!',
+          'tichimirira murairo wako!'
         ],
         bodies: [
           'pinda faira rine bug kana goaw~ Ndichaverenga, kugadzirisa, uye kuyedza, ne mapfundo madiki pa diff owo',
           'taura basa, zvisinei nezvazvo smoww~ ndinovimbisa ma commits akarurama uye refactors anogadzirwa, nyuu~',
           'bvisa meseji yebug hewe! Ndichawana cuwpwit, ndichagadzirisa, uye ndichagadzira test suite inofara shure kwandiri owo',
           'ipa nzira ye wepo kana buggo uye ndichatora care yacho uwu. gwr pa code isina kunaka, rudo kwauri~',
-          'ndinogona kuita ma tests, kuvhura faira, uye kuvhura pwease-wook PRs. zvinyorere shoko, shamwari uwu',
-        ],
-      },
+          'ndinogona kuita ma tests, kuvhura faira, uye kuvhura pwease-wook PRs. zvinyorere shoko, shamwari uwu'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3274,15 +3354,15 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
         'Chii chiri mupfungwa dzako?',
         'OpenAmer inofanira kutarisa chii?',
         'Titange kupi?',
-        'Chii chinoda kutariswa?',
+        'Chii chinoda kutariswa?'
       ],
       bodies: [
         'Tumira chikanganiso, bazi, chirongwa, kana pfungwa isina kukwana. Ndichaongorora repo ndoishandura kuita danho rinotevera rakajeka.',
         'Uya nekodhi, mubvunzo, kana chikamu chakamira. Ndichaongorora mamiriro ndisati ndaita shanduko.',
         'Tumira basa, nzira iri kukundikana, kana chirongwa chisina kukwana. Ndichabatsira kuchishandura kuita chiito.',
         'Uya nedambudziko, chinangwa, kana faira. Ndichatanga ndiongorora uye ndoita kuti danho rinotevera rive rakajeka.',
-        'Tumira mamiriro aunayo. Ndichabatsira kuaronga kuita chirongwa kana kugadzirisa.',
-      ],
+        'Tumira mamiriro aunayo. Ndichabatsira kuaronga kuita chirongwa kana kugadzirisa.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3290,15 +3370,15 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
         '${label} OpenAmer inoda kuona chii?',
         '${label} modhi yagadzirira.',
         '${label} OpenAmer inofanira kubata chii?',
-        'Titange kupi?',
+        'Titange kupi?'
       ],
       bodies: [
         'Tumira basa, faira, kana pfungwa isina kurongeka. Ndichashandisa izwi rako rakagadzirirwa uye ndichachengeta basa racho rakavakirwa pa repo ino.',
         'Uya nemamiriro ezvinhu kana chikamu chakamira. Ndichajairana neunhu hwako hwakagadzirirwa.',
         'Tumira dambudziko, faira, kana pfungwa. Ndichatevera hunhu hwawakagadzirira.',
         'Isa basa pano. Ndichachengeta basa racho rakavakirwa mu repo.',
-        'Ndipe mamiriro ezvinhu uye ndichapindura mu ${label} modhi.',
-      ],
-    },
-  },
+        'Ndipe mamiriro ezvinhu uye ndichapindura mu ${label} modhi.'
+      ]
+    }
+  }
 })

@@ -13,7 +13,7 @@ export const mh = defineLocale({
       profiles: 'Pūrofil',
       session: 'Kio',
       navigation: 'Bwīl',
-      view: 'Rab',
+      view: 'Rab'
     },
     actions: {
       'keybinds.openPanel': 'Bōr ki ko eñap ke kajik',
@@ -92,7 +92,7 @@ export const mh = defineLocale({
       'composer.slash': 'Palette slash command',
       'composer.help': 'M̧ajeļ ñan',
       'composer.history': 'Popover / m̃i je ko',
-      'composer.cancel': 'Popover close · run cancel',
+      'composer.cancel': 'Popover close · run cancel'
     },
     title: 'Kiitō ʻa Ctrl',
     search: 'Ebwōl kiitō…',
@@ -101,7 +101,7 @@ export const mh = defineLocale({
     reset: 'Reset n̄an default',
     resetAll: 'Reset ālikin',
     pressKey: 'Dāde key…',
-    conflictWith: label => `Eḷap pād ilo “${label}”`,
+    conflictWith: label => `Eḷap pād ilo “${label}”`
   },
   fileMenu: {
     revealFileManager: 'Ñepejbo em folder',
@@ -116,7 +116,7 @@ export const mh = defineLocale({
     pathCopied: 'E ākope path',
     revealFinder: 'Ilen Finder',
     revealExplorer: 'Ilen File Explorer',
-    deleteTitle: name => `Kakōle ${name}?`,
+    deleteTitle: name => `Kakōle ${name}?`
   },
   boot: {
     ready: 'OpenAmer desktop rejepot',
@@ -125,7 +125,7 @@ export const mh = defineLocale({
       loadingSettings: 'Emwi loading OpenAmer settings',
       loadingSessions: 'Emwi loading sessions tōkaj',
       startingDesktopConnection: 'Emwi start desktop connection',
-      startingOpenAmerDesktop: 'Emwi start OpenAmer Desktop…',
+      startingOpenAmerDesktop: 'Emwi start OpenAmer Desktop…'
     },
     errors: {
       backgroundExited: 'OpenAmer background process ārij.',
@@ -134,13 +134,14 @@ export const mh = defineLocale({
       desktopBootFailed: 'Desktop boot āfail',
       gatewayConnectionLost: 'Connection ālōk eo gātewe',
       gatewaySignInRequired: 'Gātewe sign-in kio',
-      ipcBridgeUnavailable: 'Desktop IPC bridge tōre mōt.',
+      ipcBridgeUnavailable: 'Desktop IPC bridge tōre mōt.'
     },
     failure: {
       title: 'OpenAmer ākaje kaj start',
       description: 'Background gātewe āutok. Kojprogramming recovery steps tōbu. Kono am tōt del chats mō settings.',
       remoteTitle: 'Remote gātewe sign-in kio',
-      remoteDescription: 'Remote gātewe session eo expire. Sign in mōlōk kaj reconnect. Kono am tōt del chats mō settings.',
+      remoteDescription:
+        'Remote gātewe session eo expire. Sign in mōlōk kaj reconnect. Kono am tōt del chats mō settings.',
       retry: 'Try mōlōk',
       useLocalGateway: 'Uno gātewe',
       gatewaySettings: 'Gātewe settings',
@@ -158,11 +159,12 @@ export const mh = defineLocale({
       signInToRemoteGateway: 'Kōlōk nōn remote gateway',
       identityProvider: 'ID provider (ey yours)',
       repairInstall: 'Jino install',
-      remoteSignInHint: signInLabel => `Jab kōnke ilo session browser remote ej jino, e kōnke ${signInLabel}. Kōnke local gateway n̄an kōnke ilo bundled backend.`,
+      remoteSignInHint: signInLabel =>
+        `Jab kōnke ilo session browser remote ej jino, e kōnke ${signInLabel}. Kōnke local gateway n̄an kōnke ilo bundled backend.`,
       signedInTitle: 'Jino',
-      signInWithProvider: provider => `Jino ilo ${provider}`,
+      signInWithProvider: provider => `Jino ilo ${provider}`
     },
-    desktopBootFailedWithMessage: message => `Desktop boot ej jab: ${message}`,
+    desktopBootFailedWithMessage: message => `Desktop boot ej jab: ${message}`
   },
   notifications: {
     region: 'Notifikēsion',
@@ -173,7 +175,8 @@ export const mh = defineLocale({
     copyDetail: 'Kopi detāil',
     copyDetailFailed: 'Ẽmō kopi notifikēsion detāil.',
     backendOutOfDateTitle: 'Backend version jen outdated',
-    backendOutOfDateMessage: 'I OpenAmer backend version jen haijā to desktop build yi nīm, ko penā kōt works properly. Update i kōt make matching.',
+    backendOutOfDateMessage:
+      'I OpenAmer backend version jen haijā to desktop build yi nīm, ko penā kōt works properly. Update i kōt make matching.',
     installMethodUnsupportedTitle: 'Install method kōt ñib',
     updateReadyTitle: 'Update reni',
     seeWhatsNew: 'Mōn jen mar',
@@ -185,7 +188,7 @@ export const mh = defineLocale({
       microphonePermission: 'Mikirofon permission kōt grant.',
       openaiRejectedApiKey: 'OpenAI kweri API key.',
       openaiTtsNeedsKey: 'OpenAI TTS kwalọn VOICE_TOOLS_OPENAI_KEY wallā OPENAI_API_KEY.',
-      openaiRejectedApiKeyWithStatus: status => `OpenAI ej jab API key (${status} invalid_api_key).`,
+      openaiRejectedApiKeyWithStatus: status => `OpenAI ej jab API key (${status} invalid_api_key).`
     },
     voice: {
       configureSpeechToText: 'Kōtik speech-to-text i dōl mode.',
@@ -204,7 +207,7 @@ export const mh = defineLocale({
       transcriptionFailed: 'Dōl transcription kōt succeed',
       transcriptionUnavailable: 'Akōn jōj e nokan.',
       tryRecordingAgain: 'Kapwōl ʻōn akōn.',
-      unavailable: 'E nokan akōn',
+      unavailable: 'E nokan akōn'
     },
     native: {
       approvalTitle: 'E kōt ʻōn',
@@ -217,12 +220,12 @@ export const mh = defineLocale({
       turnErrorTitle: 'E fail ʻo nō.',
       backgroundDoneTitle: 'E kōtūk ʻo kajō',
       backgroundFailedTitle: 'E fail ʻo kajō',
-      creditsTitle: 'Tok',
+      creditsTitle: 'Tok'
     },
     show: 'Kāäl',
     more: count => `${count} jeḷā ${count === 1 ? 'notification' : 'notifications'}`,
     updateOpenAmer: 'Jino OpenAmer',
-    updateReadyMessage: count => `${count} change ri-jidik ${count === 1 ? '' : 's'} ej pād.`,
+    updateReadyMessage: count => `${count} change ri-jidik ${count === 1 ? '' : 's'} ej pād.`
   },
   billingBlock: {
     titleOpenamer: 'E rōk ʻa OpenAmer tok',
@@ -230,7 +233,7 @@ export const mh = defineLocale({
     openBilling: 'Open kōt tok',
     addCredits: 'Fōl tok',
     dismiss: 'Emā',
-    titleProvider: provider => `Jab credits — ${provider}`,
+    titleProvider: provider => `Jab credits — ${provider}`
   },
   titlebar: {
     hideSidebar: 'Hidin ʻa ʻe ʻa',
@@ -250,7 +253,7 @@ export const mh = defineLocale({
     openStarmap: 'Kōnke memory graph',
     minimize: 'Jino',
     maximize: 'Jino lōn',
-    closeWindow: 'Kab',
+    closeWindow: 'Kab'
   },
   common: {
     apply: 'Aplai',
@@ -291,7 +294,7 @@ export const mh = defineLocale({
     update: 'Nō al',
     on: 'Wōn',
     off: 'Ael',
-    tryHint: term => `Kōnāne “${term}”`,
+    tryHint: term => `Kōnāne “${term}”`
   },
   language: {
     label: 'Kajelle',
@@ -300,7 +303,7 @@ export const mh = defineLocale({
     saveError: 'Kajelle update eñjañ',
     switchTo: 'Kajelle swa',
     searchPlaceholder: 'Kajelle Search…',
-    noResults: 'Kajelle men koj',
+    noResults: 'Kajelle men koj'
   },
   settings: {
     closeSettings: 'Settings close',
@@ -316,17 +319,18 @@ export const mh = defineLocale({
       kinds: {
         bundled: 'ekpakt',
         disk: 'ala disk',
-        runtime: 'ala runtime',
+        runtime: 'ala runtime'
       },
       title: 'Desktob pulakin',
-      blurb: 'UI ekstenshin load ilo app in — bundled ilo build, ak dropped ilo desktop-plugins folder (includin eo OpenAmer ej jeḷā). Jaban unload pulakin live ak survives restarts.',
+      blurb:
+        'UI ekstenshin load ilo app in — bundled ilo build, ak dropped ilo desktop-plugins folder (includin eo OpenAmer ej jeḷā). Jaban unload pulakin live ak survives restarts.',
       count: n => `${n} insṭol`,
       openFolder: 'Buk pulakin folder',
       rescan: 'Ri-sken',
       reveal: 'Kōnane ilo māneja file',
       enable: 'Mōnōn',
       disable: 'Jab mōnōn',
-      manage: 'Manager plugin in agent',
+      manage: 'Manager plugin in agent'
     },
     notifications: {
       title: 'Na-tok',
@@ -337,28 +341,28 @@ export const mh = defineLocale({
       kinds: {
         approval: {
           label: 'Mẽna approval',
-          description: 'Command eũ nan tokad ke em ke approve ke reject.',
+          description: 'Command eũ nan tokad ke em ke approve ke reject.'
         },
         input: {
           label: 'Mẽna input',
-          description: 'OpenAmer ewi question, password, ke secret mẽna.',
+          description: 'OpenAmer ewi question, password, ke secret mẽna.'
         },
         turnDone: {
           label: 'Answer ḿm ready',
-          description: 'Turn opun OpenAmer background ke.',
+          description: 'Turn opun OpenAmer background ke.'
         },
         turnError: {
           label: 'Turn fail',
-          description: 'Turn opun error ke.',
+          description: 'Turn opun error ke.'
         },
         backgroundDone: {
           label: 'Task background opun',
-          description: 'Terminal command background complete.',
+          description: 'Terminal command background complete.'
         },
         credits: {
           label: 'Na-tok credit',
-          description: 'Credit access suspend na restore.',
-        },
+          description: 'Credit access suspend na restore.'
+        }
       },
       test: 'Na-tok test kak',
       testTitle: 'OpenAmer',
@@ -367,7 +371,7 @@ export const mh = defineLocale({
       testUnsupported: 'System hanahan native notifications ke support.',
       completionSoundTitle: 'Sũr completion',
       completionSoundDesc: 'Eũ kaj agent turn lop. Preset jãi ke preview kei.',
-      completionSoundPreview: 'Lōk wōt',
+      completionSoundPreview: 'Lōk wōt'
     },
     sections: {
       appearance: 'Wõp',
@@ -377,7 +381,7 @@ export const mh = defineLocale({
       safety: 'Sefeti',
       memory: 'Mēmōri & Kontekst',
       voice: 'Vōs',
-      advanced: 'Advens',
+      advanced: 'Advens'
     },
     config: {
       none: 'Kein',
@@ -393,7 +397,7 @@ export const mh = defineLocale({
       imported: 'Konfigarasi import',
       invalidJson: 'JSON konfigarasi E til',
       keepAwakeTitle: 'Computer ekōr',
-      keepAwakeDesc: 'Ikalōk computer ānepe no bōk ar pēp. E display ij dim kōn.',
+      keepAwakeDesc: 'Ikalōk computer ānepe no bōk ar pēp. E display ij dim kōn.'
     },
     credentials: {
       pasteKey: 'Key paste',
@@ -403,7 +407,7 @@ export const mh = defineLocale({
       saving: 'E save',
       pasteLabelKey: label => `Likūt ki eo ${label}`,
       optional: 'Ej jab jidik',
-      remove: 'Kōṃṃool',
+      remove: 'Kōṃṃool'
     },
     envActions: {
       credentialActions: 'Credential akōn',
@@ -414,13 +418,14 @@ export const mh = defineLocale({
       docs: 'Pepa in kōmeļeļe ko',
       replace: 'Ukōt',
       set: 'Kōmman',
-      clear: 'Karreo',
+      clear: 'Karreo'
     },
     gateway: {
       loading: 'Gateway settings E--...',
       unavailableTitle: 'Gateway settings E ōt',
       unavailableDesc: 'Desktop IPC bridge E presented gateway settings.',
-      intro: 'OpenAmer Desktop e aōr make local gateway. Ij aōr remote gateway wek app nan ij control OpenAmer backend e kōt kōjer jen machine wōn akōn wej trusted proxy kōnan. Ij choose profile folo wōn remote host folo kij.',
+      intro:
+        'OpenAmer Desktop e aōr make local gateway. Ij aōr remote gateway wek app nan ij control OpenAmer backend e kōt kōjer jen machine wōn akōn wej trusted proxy kōnan. Ij choose profile folo wōn remote host folo kij.',
       allProfiles: 'Profile tōre',
       defaultConnection: 'Default connection kōr profile tōre e toaaj override folo.',
       envOverrideTitle: 'Environment variables e control desktop session nan.',
@@ -446,7 +451,7 @@ export const mh = defineLocale({
       cloudNoAgents: {
         before: 'Agent nōlōn ri account en. Kālā nā kō',
         after: ', ka refresh.',
-        linkText: 'Kōjem eo an OpenAmer',
+        linkText: 'Kōjem eo an OpenAmer'
       },
       cloudConnect: 'Connection',
       cloudDiscoverFailed: 'Agent ri OpenAmer Cloud e nōtōlō loading',
@@ -496,7 +501,8 @@ export const mh = defineLocale({
       applyFailed: 'Gateway settings ma apply',
       saveFailed: 'Gateway settings ma save',
       sshTitle: 'SSH ka connect',
-      sshDesc: 'OpenAmer a launch-ā remote host ke SSH ko ka tunneled app desktop ni — ij ena start mokw akai wa. E angke SSH key-based access ke working host ni.',
+      sshDesc:
+        'OpenAmer a launch-ā remote host ke SSH ko ka tunneled app desktop ni — ij ena start mokw akai wa. E angke SSH key-based access ke working host ni.',
       sshTrustHint: 'Host key a presented mokw e trust ke pin; kōtia ḿ changes fail closed.',
       sshHostDesc: '`user@host`, mokw Host alias ~/.ssh/config ke.',
       sshHostPick: 'Host yiirr…',
@@ -517,17 +523,22 @@ export const mh = defineLocale({
       sshButtonsHint: 'Ebwōl aji ilo launch kachap. Konekt aji ilo konekt kachap.',
       sshIncompleteHost: 'Enter ke ej SSH hōst mōmōaj mōn.',
       sshErrUnreachable: 'Emwi SSH eli reach hōst. Ecc hōst, port, ke network.',
-      sshErrAuth: 'SSH authentication emwi. Load key ke ssh-agent (ssh-add) eli IdentityFile ke ~/.ssh/config — OpenAmer aji run ssh non-interactively.',
-      sshErrHostKey: 'Host key CHANGED ko kachap āl kajjo konekt. Ecc aikōm ke ej预期, ke āl run ssh-keygen -R <host> ke āl konekt kachap.',
-      sshErrNotInstalled: 'OpenAmer emwi install remote host. Install ke remote (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) eli set OpenAmer path.',
-      sshErrPlatform: 'Remote platform emwi support. OpenAmer Desktop SSH mode aji support Linux, macOS, ke Windows remote hosts.',
+      sshErrAuth:
+        'SSH authentication emwi. Load key ke ssh-agent (ssh-add) eli IdentityFile ke ~/.ssh/config — OpenAmer aji run ssh non-interactively.',
+      sshErrHostKey:
+        'Host key CHANGED ko kachap āl kajjo konekt. Ecc aikōm ke ej预期, ke āl run ssh-keygen -R <host> ke āl konekt kachap.',
+      sshErrNotInstalled:
+        'OpenAmer emwi install remote host. Install ke remote (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) eli set OpenAmer path.',
+      sshErrPlatform:
+        'Remote platform emwi support. OpenAmer Desktop SSH mode aji support Linux, macOS, ke Windows remote hosts.',
       sshErrTimeout: 'SSH connection timeout. Hōst emwi reach ke āl emwi kelo.',
       sshErrUpdateRequired: 'Update OpenAmer remote host mōmōaj konekt Desktop SSH.',
       sshErrUnknown: 'SSH connection emwi.',
       title: 'Kobaļo̧k ñan kōjem eo',
       envOverride: 'Ukōt pepe ko an pelaak',
       appliesTo: 'Applies n̄e',
-      profileConnection: profile => `Connection ej jino used ñe “${profile}” ej active profile. Kwōj Use default gateway n̄e remove override in.`,
+      profileConnection: profile =>
+        `Connection ej jino used ñe “${profile}” ej active profile. Kwōj Use default gateway n̄e remove override in.`,
       cloudTitle: 'Kōdo eo an OpenAmer',
       cloudSignInTitle: 'Kōdo eo an OpenAmer',
       cloudOrgRole: role => `Jerbal: ${role}`,
@@ -537,18 +548,21 @@ export const mh = defineLocale({
       cloudAgentProvisioning: 'Kōmmane…',
       cloudStatusLabel: status => `Jikin: ${status}`,
       signInWith: provider => `Kōnōn eok ${provider}`,
-      authNeedsOauth: provider => `Kōjām in ej kōjerbal OAuth. Deloñ kōn ${provider} ñan kōmālim app in ilo kombūta in.`,
+      authNeedsOauth: provider =>
+        `Kōjām in ej kōjerbal OAuth. Deloñ kōn ${provider} ñan kōmālim app in ilo kombūta in.`,
       tokenTitle: 'Token in session',
       existingToken: value => `Token ejjelok ${value}`,
       connectedTo: (baseUrl, version) => `Jab ${baseUrl}${version ? ` · OpenAmer ${version}` : ''}`,
       sshHostTitle: 'Jea',
       sshOpenAmerPathTitle: 'Kōnān in OpenAmer (ejab lōk)',
-      sshReachable: (host, platform) => `Lōk: ${host} (${platform}) — OpenAmer lo`,
+      sshReachable: (host, platform) => `Lōk: ${host} (${platform}) — OpenAmer lo`
     },
     appearance: {
       pet: {
-        intro: 'Aja māsitōk pēt āne eo karo āi dodo kōrā OpenAmer, āi ṭibode karo OpenAmer — eo dodo āi ṭoōl e kārij, eo mōrō āi kōnono, eo kūlā āi kōrōk.',
-        restartHint: 'Pēt mangū restart tōk — OpenAmer āi dodo āi loo nōn āi kūp āi lōñ karo. Ṭōk OpenAmer āi kō ʻō OpenAmer, āi kō kōrā.',
+        intro:
+          'Aja māsitōk pēt āne eo karo āi dodo kōrā OpenAmer, āi ṭibode karo OpenAmer — eo dodo āi ṭoōl e kārij, eo mōrō āi kōnono, eo kūlā āi kōrōk.',
+        restartHint:
+          'Pēt mangū restart tōk — OpenAmer āi dodo āi loo nōn āi kūp āi lōñ karo. Ṭōk OpenAmer āi kō ʻō OpenAmer, āi kō kōrā.',
         on: 'Eñ',
         off: 'Āp',
         scaleTitle: 'Elō',
@@ -581,22 +595,25 @@ export const mh = defineLocale({
         adoptFailed: slug => `Ej jab adopt ${slug}`,
         uninstallFailed: slug => `Ej jab uninstall ${slug}`,
         renameFailed: slug => `Ej jab rename ${slug}`,
-        exportFailed: slug => `Ej jab export ${slug}`,
+        exportFailed: slug => `Ej jab export ${slug}`
       },
       title: 'Kōnono',
-      intro: 'Einwōt display preferences desktop-only. Mode kōntrōl brightness; theme kōntrōl accent palette im chat surface styling.',
+      intro:
+        'Einwōt display preferences desktop-only. Mode kōntrōl brightness; theme kōntrōl accent palette im chat surface styling.',
       colorMode: 'Mode Color',
       colorModeDesc: 'Kōnne mode fixed ak kōn OpenAmer kōnono system setting am.',
       toolViewTitle: 'Display Tool Call',
       toolViewDesc: 'Product ej jab raw tool payloads; Technical ej show full input/output.',
       uiScaleTitle: 'Scale UI',
-      uiScaleDesc: (percent: number) => `Ej scale text im controls ilo app āl. Cmd/Ctrl ilo +, - im 0 ekkar wōr. Current: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `Ej scale text im controls ilo app āl. Cmd/Ctrl ilo +, - im 0 ekkar wōr. Current: ${percent}%.`,
       translucencyTitle: 'Translucency Window',
       translucencyDesc: 'Lōk desktop am ilo window āl. macOS im Windows only.',
       backdropTitle: 'Backdrop Chat',
       backdropDesc: 'Image statue ej jab kōnna ilo conversation.',
       embedsTitle: 'Embeds Inline',
-      embedsDesc: 'Rich previews ej load ilo third-party sites (YouTube, X, …). Ask ej show placeholder ak kōn am allow juon; Always ej load automatic; Off ej jab links plain.',
+      embedsDesc:
+        'Rich previews ej load ilo third-party sites (YouTube, X, …). Ask ej show placeholder ak kōn am allow juon; Always ej load automatic; Off ej jab links plain.',
       embedsAsk: 'Kōn',
       embedsAlways: 'Naan in',
       embedsOff: 'Jab',
@@ -609,14 +626,15 @@ export const mh = defineLocale({
       themeDesc: 'Desktop palettes n̄an. Mode ej kōnke ej applied ilo jino.',
       themeProfileNote: profile => `Jino n̄an ${profile} profile — profile juon kōnke theme in.`,
       installTitle: 'Install ilo VS Code',
-      installDesc: 'Paste Marketplace extension id (e.g. dracula-theme.theme-dracula) n̄an convert color theme in n̄an desktop palette.',
+      installDesc:
+        'Paste Marketplace extension id (e.g. dracula-theme.theme-dracula) n̄an convert color theme in n̄an desktop palette.',
       installPlaceholder: 'rikōjeļļā.kakobaba',
       installButton: 'Likūt',
       installing: 'Ej likūt…',
       installError: 'Jab maroṇ install theme in.',
       installed: name => `Install “${name}”.`,
       removeTheme: 'Kakōle theme',
-      importedBadge: 'Impoot',
+      importedBadge: 'Impoot'
     },
     about: {
       heading: 'OpenAmer Deskitōp',
@@ -634,7 +652,8 @@ export const mh = defineLocale({
       tapCheck: 'Ṭōk "Ṭitiro lē" āi ṭitiro update.',
       justNowSuffix: '· nekaj',
       automaticUpdates: 'Update pāp',
-      automaticUpdatesDesc: 'OpenAmer eo ṭitiro update pāp āi lok āi background, āi kōnono ʻōk kwe lē āi karo kūtōn e ready.',
+      automaticUpdatesDesc:
+        'OpenAmer eo ṭitiro update pāp āi lok āi background, āi kōnono ʻōk kwe lē āi karo kūtōn e ready.',
       never: 'Ekar',
       justNow: 'Nekaj',
       version: value => `Jikin ${value}`,
@@ -643,12 +662,12 @@ export const mh = defineLocale({
       branchCommit: (branch, commit) => `Ra ${branch} · Kōmool ${commit}`,
       minAgo: count => `${count} minit mokta`,
       hoursAgo: count => `${count} awa mokta`,
-      daysAgo: count => `${count} raan ko remootļo̧k`,
+      daysAgo: count => `${count} raan ko remootļo̧k`
     },
     keys: {
       loading: 'Loading API keys ke credentials...',
       failedLoad: 'API keys emwi load',
-      empty: 'Ecc category kachap ej configured.',
+      empty: 'Ecc category kachap ej configured.'
     },
     mcp: {
       failedLoad: 'MCP config emwi load',
@@ -706,14 +725,15 @@ export const mh = defineLocale({
       catalogInstallStarted: name => `Install ${name}… ekkā session ro ruar ñe fin.`,
       catalogInstallFailed: name => `Jab install ${name}`,
       catalogEnvPrompt: name => `${name} eṃṃan bwebwenato`,
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} lōk`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} lōk`,
       statusError: 'Kōjab',
       statusOff: 'Jab',
       authenticatedTitle: 'Kōnōn',
       authenticatedMessage: (server, count) => `${server}: ${count} tool ro`,
       authenticate: 'Kōnōn',
       enableTool: tool => `Lōk ${tool}`,
-      disableTool: tool => `Jab lōk ${tool}`,
+      disableTool: tool => `Jab lōk ${tool}`
     },
     model: {
       loading: 'Ailok model configuration...',
@@ -734,57 +754,60 @@ export const mh = defineLocale({
       providerDefault: '(provider ijo)',
       fallbackAdd: 'Kobaik kein bōbrae',
       fallbackEmpty: 'Jab fallback model — model ijo kwōj jerbal iloñ jab kōnane.',
-      notInCatalog: "Ej jab ilo list model provider in — call ro maroṇ fallback nōn backup.",
+      notInCatalog: 'Ej jab ilo list model provider in — call ro maroṇ fallback nōn backup.',
       tasks: {
         vision: {
           label: 'Māļap',
-          hint: 'Analyze image',
+          hint: 'Analyze image'
         },
         web_extract: {
           label: 'Extract web',
-          hint: 'Summarize page',
+          hint: 'Summarize page'
         },
         compression: {
           label: 'Kōkadik',
-          hint: 'Compaction context',
+          hint: 'Compaction context'
         },
         skills_hub: {
           label: 'Hub skills',
-          hint: 'Search skill',
+          hint: 'Search skill'
         },
         approval: {
           label: 'Kōmālim',
-          hint: 'Kōmālim make ilo māletlet',
+          hint: 'Kōmālim make ilo māletlet'
         },
         mcp: {
           label: 'MCP',
-          hint: 'Routing tool MCP',
+          hint: 'Routing tool MCP'
         },
         title_generation: {
           label: 'Gen title',
-          hint: 'Title session',
+          hint: 'Title session'
         },
         curator: {
           label: 'Rikōjparok',
-          hint: 'Review usage skill',
-        },
-      },
+          hint: 'Review usage skill'
+        }
+      }
     },
     sessions: {
       archivedTitle: 'Iien ko kar kūrāāk',
-      archivedIntro: 'Kōnono ko kar kūrāāk rej kōjab jen ba in peļak ak rej kōjparok aolep ennaan ko aer. Ctrl/⌘-click kōnono eo ilo ba in peļak n̄an kūrāāk.',
+      archivedIntro:
+        'Kōnono ko kar kūrāāk rej kōjab jen ba in peļak ak rej kōjparok aolep ennaan ko aer. Ctrl/⌘-click kōnono eo ilo ba in peļak n̄an kūrāāk.',
       emptyArchivedTitle: 'Jejjo kūrāāk',
       emptyArchivedDesc: 'Kūrāāk kōnono n̄an kōjab e ilo ijin.',
       unarchive: 'Kōtlọk kūrāāk',
       deletePermanently: 'Kōjm̧ļo̧k indeo',
       restored: 'Kar kōbar',
       autoArchiveTitle: 'Otomatik-kūrāāk kōnono ko rūtto',
-      autoArchiveDesc: 'Kūrāāk otomatik kōnono ko kwo jab kar jibwe ilo iien. Kōnono ko kar pin rej jab kūrāāk indeo, ānd ejjeļo̧k men eo ej kōjm̧ļo̧k — kōnono ko kar kūrāāk rej tōlọk n̄an ijin wōt.',
+      autoArchiveDesc:
+        'Kūrāāk otomatik kōnono ko kwo jab kar jibwe ilo iien. Kōnono ko kar pin rej jab kūrāāk indeo, ānd ejjeļo̧k men eo ej kōjm̧ļo̧k — kōnono ko kar kūrāāk rej tōlọk n̄an ijin wōt.',
       autoArchiveDaysLabel: 'Kūrāāk ālkin',
       autoArchiveDaysUnit: 'rāān in jab kōm̧m̧an',
       autoArchiveFailed: 'Jab maron̄ ukōt otomatik-kūrāāk',
       defaultDirTitle: 'Directory in project m̧okta',
-      defaultDirDesc: 'Iien ko rej kab jino ilo folder in āinwōt ijjeļo̧k kwo kadiwōj juon. Kōm̧m̧an jab set n̄an jerbal kōn directory in m̧weo.',
+      defaultDirDesc:
+        'Iien ko rej kab jino ilo folder in āinwōt ijjeļo̧k kwo kadiwōj juon. Kōm̧m̧an jab set n̄an jerbal kōn directory in m̧weo.',
       defaultDirUpdated: 'Kar ukōt directory in project m̧okta — jino kōnono eo kāāl (Ctrl/⌘+N) n̄an jerbal',
       change: 'Ukōt',
       choose: 'Kadiwōj',
@@ -798,7 +821,7 @@ export const mh = defineLocale({
       loading: 'Ej bōk ien jerbal ko emōj kōjparok…',
       messages: count => `${count} ${count === 1 ? 'message' : 'messages'}`,
       deleteConfirm: title => `Jab permanently "${title}"? Ej maron jab kōn.`,
-      defaultsTo: label => `Defaults ilo ${label}.`,
+      defaultsTo: label => `Defaults ilo ${label}.`
     },
     toolsets: {
       loadingConfig: 'Ej lōōk configuration',
@@ -825,11 +848,13 @@ export const mh = defineLocale({
       removeConfirm: key => `Jab ${key} ilo .env?`,
       selectedMessage: provider => `${provider} active kio.`,
       failedSelect: provider => `Ej jab select ${provider}`,
-      openamerAuthNeededMessage: provider => `${provider} saved ak ej jab activate jino kwe sign in ilo OpenAmer Portal.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} saved ak ej jab activate jino kwe sign in ilo OpenAmer Portal.`,
       openamerAuthDoneMessage: 'Subscription backends eo am active kio.',
       openamerAuthFailed: 'OpenAmer Portal sign-in ej jab complete',
       noApiKeyRequired: 'Ej jab API key required.',
-      postSetupHint: step => `Backend in ej aikuij one-time install (${step}). Jino ilo machine in — maron jino juon kattil minute.`,
+      postSetupHint: step =>
+        `Backend in ej aikuij one-time install (${step}). Jino ilo machine in — maron jino juon kattil minute.`,
       postSetupInstalledHint: 'Installed. Re-run setup nane something ej broken.',
       postSetupRun: 'Jino karōk',
       postSetupRerun: 'Bar jino karōk',
@@ -870,8 +895,8 @@ export const mh = defineLocale({
         selectedTitle: 'Backend kōnne',
         selectedMessage: backend => `Terminal command ro kōnke lōk ${backend}. Lōk nōn session ro ruar.`,
         failedSelect: backend => `Jab lōk kōnne ${backend}`,
-        needsSetupHint: 'Kwōmaroṇ kōnne backend in ijo — command ro jab lōk nōn setup e lōk.',
-      },
+        needsSetupHint: 'Kwōmaroṇ kōnne backend in ijo — command ro jab lōk nōn setup e lōk.'
+      }
     },
     nav: {
       providers: 'Ripāde',
@@ -888,7 +913,7 @@ export const mh = defineLocale({
       about: 'Jidik',
       billing: 'Biliŋ',
       notifications: 'Nōtifikeiśin',
-      plugins: 'Pulakin',
+      plugins: 'Pulakin'
     },
     searchPlaceholder: {
       about: 'Jān OpenAmer Desktop',
@@ -896,28 +921,29 @@ export const mh = defineLocale({
       gateway: 'Geitwei kōnnekšon...',
       keys: 'Kāālok API kī...',
       mcp: 'Kāālok MCP sēva...',
-      sessions: 'Kāālok ākaib seson...',
+      sessions: 'Kāālok ākaib seson...'
     },
     modeOptions: {
       light: {
         label: 'Lait',
-        description: 'Jikin desktop melele',
+        description: 'Jikin desktop melele'
       },
       dark: {
         label: 'Pōd',
-        description: 'Wōrkspēs ej jab kōnna',
+        description: 'Wōrkspēs ej jab kōnna'
       },
       system: {
         label: 'Sistem',
-        description: 'Kōnono OS appearance',
-      },
+        description: 'Kōnono OS appearance'
+      }
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
     providers: {
       connectAccount: 'Connect account',
       haveApiKey: 'Kwōj API key ilo?',
-      intro: 'Sign in with subscription — jab API key nōn copy. OpenAmer kwōj jerbal browser sign-in nōn kwō, ilo app in.',
+      intro:
+        'Sign in with subscription — jab API key nōn copy. OpenAmer kwōj jerbal browser sign-in nōn kwō, ilo app in.',
       connected: 'Emōj koba',
       collapse: 'Kadik',
       connectAnother: 'Connect provider nar',
@@ -927,7 +953,8 @@ export const mh = defineLocale({
       removeConfirm: provider => `Jolok ${provider}?`,
       removeExternalGeneric: provider => `${provider} kwōj managed by CLI ra — remove ilo.`,
       removeKeyManaged: provider => `${provider} kwōj configured from API key. Remove ilo API Keys.`,
-      removeTerminalConfirm: (provider, command) => `Disconnect ${provider}? In runs "${command}" ilo terminal nōn clear credential.`,
+      removeTerminalConfirm: (provider, command) =>
+        `Disconnect ${provider}? In runs "${command}" ilo terminal nōn clear credential.`,
       removeTerminalRunning: provider => `Jino ${provider} disconnect ilo terminal…`,
       removedTitle: 'Account ej jab',
       removedMessage: provider => `${provider} ej jab.`,
@@ -937,10 +964,10 @@ export const mh = defineLocale({
       noKeysMatch: 'Ej jab providers im match kutok eo am.',
       localEndpoint: {
         title: 'Ijin / jikin jemlok eo emōj karōk',
-        description: 'Kakōn OpenAmer ilo juon OpenAI-compatible endpoint (Zyphra, vLLM, llama.cpp, Ollama, etc).',
+        description: 'Kakōn OpenAmer ilo juon OpenAI-compatible endpoint (Zyphra, vLLM, llama.cpp, Ollama, etc).'
       },
-      loading: 'Ej bōk ri letok ko...',
-    },
+      loading: 'Ej bōk ri letok ko...'
+    }
   },
   skills: {
     tabSkills: 'Kakwōn',
@@ -977,7 +1004,7 @@ export const mh = defineLocale({
     provenance: {
       agent: 'Wōt',
       bundled: 'Eman',
-      hub: 'Kopol',
+      hub: 'Kopol'
     },
     changesApplyNewSessions: 'Mōt āpplies e nī sessions.',
     skillUpdated: 'Kakwōn kōt',
@@ -1024,7 +1051,7 @@ export const mh = defineLocale({
       trust: {
         builtin: 'jikin',
         trusted: 'kautiej',
-        community: 'komman',
+        community: 'komman'
       },
       verdictSafe: 'Kōmman',
       verdictCaution: 'Kautiej',
@@ -1042,7 +1069,7 @@ export const mh = defineLocale({
       loadFailed: 'Jikin jikuul ej jab lōd',
       previewFailed: 'Prebyū in jikuul ej jab lōk',
       scanFailed: 'Skēn in pād ilo jab lōk',
-      searchFailed: 'Serch in hub ej jab lōk',
+      searchFailed: 'Serch in hub ej jab lōk'
     },
     tabPlugins: 'Plugin ko',
     searchPlugins: 'Kōnne plugins...',
@@ -1062,9 +1089,10 @@ export const mh = defineLocale({
     pluginsSearchFailed: 'GitHub search ej jab lōk',
     pluginsDiscoverAction: query => `Kōnne GitHub nōn "${query}"`,
     pluginsDiscoverResults: (n, query) => `${n} repositori ko rej tag openamer-plugin ñan "${query}"`,
-    pluginsDiscoverEmpty: query => `Ej jab jikin ilo GitHub nōn "${query}" — search ej kōnne repository ro ilo openamer-plugin topic, ak unauthenticated GitHub search ej rate limited. Install owner/repo exact ilo ijo.`,
+    pluginsDiscoverEmpty: query =>
+      `Ej jab jikin ilo GitHub nōn "${query}" — search ej kōnne repository ro ilo openamer-plugin topic, ak unauthenticated GitHub search ej rate limited. Install owner/repo exact ilo ijo.`,
     pluginsStatusInactive: 'jab active',
-    pluginsToggleFailed: 'Ej maroṇ jino state in plugin',
+    pluginsToggleFailed: 'Ej maroṇ jino state in plugin'
   },
   profiles: {
     renameMenu: 'Kabweben…',
@@ -1142,7 +1170,7 @@ export const mh = defineLocale({
     rename: 'Jino jina',
     soulPlaceholder: mode => `Prompt / persona in system non profile in.
 Jab jino juon bar juon non jolok ${mode} jeḷā.`,
-    invalidName: hint => `Jina ejjelok. ${hint}`,
+    invalidName: hint => `Jina ejjelok. ${hint}`
   },
   composer: {
     transcribingDictation: 'Wajil kūjen',
@@ -1162,7 +1190,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       '/resume': 'Kajek kūl mōtt',
       '/details': 'Tōk pe kāp',
       '/copy': 'Kōp ñib ri wōn lok kōr i kajeded',
-      '/quit': 'Kōm OpenAmer',
+      '/quit': 'Kōm OpenAmer'
     },
     hotkeyDescs: {
       'composer.mention': 'Kaai fail, fojer, URL, git',
@@ -1172,7 +1200,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       'composer.sendQueued': 'Pañ mōn eo tōk',
       'keybinds.openPanel': 'Buñ kei kūp marok',
       'composer.cancel': 'Kōm kūp ālle · kōm kōp',
-      'composer.history': 'Pōp kūp ālle / kajeded',
+      'composer.history': 'Pōp kūp ālle / kajeded'
     },
     attachUrlTitle: 'Kabat URL',
     attachUrlDesc: 'OpenAmer e pōd loki e kōpke ñib mōn nan.',
@@ -1197,20 +1225,20 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
     newSessionPlaceholders: [
       'Ta kōj kōm̧m̧an?',
       'Letok juon jerbal ñan OpenAmer',
-      "Ta eo kwoj ļōmņak ie?",
+      'Ta eo kwoj ļōmņak ie?',
       'Kōmeļeļe ta eo kwoj aikuj',
       'Ta eo kōj aikuj kōm̧m̧an?',
       'Kajjitōk kōn men otemjej',
-      'Kajim̧we kōn juon m̧wila',
+      'Kajim̧we kōn juon m̧wila'
     ],
     followUpPlaceholders: [
       'Lọkjet juon bar kōnono',
       'Kōpiliļo̧k joļo̧k kōmeļeļe',
       'Kōm̧m̧anļo̧k kajjitōk',
-      "Ta eo ej itok?",
+      'Ta eo ej itok?',
       'Kōpooḷ wōt',
       'Kōmālim ḷọk',
-      'Kajimwe ak kōpooḷ',
+      'Kajimwe ak kōpooḷ'
     ],
     startVoice: 'Kāāḷḷiḷọk kōn̄a kōn ainikien',
     queueMessage: 'Kōm̧m̧an peej ilo lain',
@@ -1263,19 +1291,19 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       codeReview: {
         label: 'Review ej code',
         description: 'Audit change current nike regressions, dropped edge cases, kōmāne tests.',
-        text: 'Please review bug, regressions, kōmāne tests.',
+        text: 'Please review bug, regressions, kōmāne tests.'
       },
       implementationPlan: {
         label: 'Plan ej implementation',
         description: 'Outline approach kōmāne code nike diff ej kōmāne focused.',
-        text: 'Please kōmāne concise implementation plan kōmāne code.',
+        text: 'Please kōmāne concise implementation plan kōmāne code.'
       },
       explainThis: {
         label: 'Kakōṃṃaan in',
         description: 'Walk through code ej kōmāne kōmāne link key files.',
-        text: 'Please explain kōmāne ej kōmāne kōmāne point key files.',
-      },
-    },
+        text: 'Please explain kōmāne ej kōmāne kōmāne point key files.'
+      }
+    }
   },
   cron: {
     close: 'Ṭoḷ cron',
@@ -1289,14 +1317,14 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       paused: 'wōr',
       disabled: 'e pōp',
       error: 'jik',
-      completed: 'aōl',
+      completed: 'aōl'
     },
     deliveryLabels: {
       local: 'Desktop akka',
       email: 'Kēl',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'Rii kāto',
@@ -1305,7 +1333,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       monthly: 'Rii month',
       hourly: 'Rii hour',
       'every-15-minutes': 'Rii 15 minutes',
-      custom: 'Nok',
+      custom: 'Nok'
     },
     scheduleHints: {
       daily: 'Rii kāto 9:00 AM ka',
@@ -1314,7 +1342,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       monthly: 'Rii month wōrō kāto 9:00 AM ka',
       hourly: 'Rii hour wōrō',
       'every-15-minutes': 'Rii 15 minutes',
-      custom: 'Cron syntax ke kāto kāto',
+      custom: 'Cron syntax ke kāto kāto'
     },
     days: {
       '0': 'Sande',
@@ -1324,7 +1352,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       '4': 'Taije',
       '5': 'Bōraide',
       '6': 'Jalōde',
-      '7': 'Jāde',
+      '7': 'Jāde'
     },
     count: count => `${count} ${count === 1 ? 'job' : 'jobs'}`,
     dayFallback: value => `raan ${value}`,
@@ -1335,7 +1363,8 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
     topOfHour: 'Ilo jikin juon kōnnaan',
     everyHourAt: minute => `Juon kōnnaan ilo :${minute}`,
     newCron: 'Cron ri jidik',
-    emptyDescNew: 'Kōmmane juon buromōj n̄an kōnnaan ilo juon cron kōnnaan. OpenAmer e kōnnaan e ar tokāin result ko ilo ia eo kwōj kōṃṃane.',
+    emptyDescNew:
+      'Kōmmane juon buromōj n̄an kōnnaan ilo juon cron kōnnaan. OpenAmer e kōnnaan e ar tokāin result ko ilo ia eo kwōj kōṃṃane.',
     emptyDescSearch: 'Kāālōt juon search query eo ekkā.',
     emptyTitleNew: 'Ej jab job ko kōmmane ak jidik',
     emptyTitleSearch: 'Ej jab matches',
@@ -1371,8 +1400,10 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
     failedSave: 'Ej jab jolok cron job',
     editTitle: 'Jino cron job',
     createTitle: 'Cron job ri jidik',
-    editDesc: 'Kāālōk laajrak eo, kajjitōk eo, ak jikin jilkinļọk eo. Oktak ko renaaj jerbal ilo iien jerbal eo tok juon.',
-    createDesc: 'Kōlaajrak juon kajjitōk bwe en jerbal make. Kōjerbal kien jeje in cron ak juon naan einwōt "aolep 15 minit".',
+    editDesc:
+      'Kāālōk laajrak eo, kajjitōk eo, ak jikin jilkinļọk eo. Oktak ko renaaj jerbal ilo iien jerbal eo tok juon.',
+    createDesc:
+      'Kōlaajrak juon kajjitōk bwe en jerbal make. Kōjerbal kien jeje in cron ak juon naan einwōt "aolep 15 minit".',
     nameLabel: 'Etan',
     namePlaceholder: 'Kōmeļeļe in jibboñ',
     promptLabel: 'Kajjitōk',
@@ -1394,7 +1425,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
     createAction: 'Kōmman jerbal eo ej bar kōmman ilo iien ko emōj karōki',
     tabs: {
       jobs: 'Jerbal ko',
-      blueprints: 'Būlaan ko',
+      blueprints: 'Būlaan ko'
     },
     blueprints: {
       tab: 'Būlaan ko',
@@ -1408,8 +1439,8 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       loading: 'Bōk pilaen ko...',
       failedLoad: 'Kar jab maroñ bōk pilaen ko',
       emptyTitle: 'Ejjeḷọk pilaen',
-      emptyDesc: 'Ejjeḷọk pilaen in jerbal make ilo jikin jerbal in itulik in.',
-    },
+      emptyDesc: 'Ejjeḷọk pilaen in jerbal make ilo jikin jerbal in itulik in.'
+    }
   },
   install: {
     incompleteTokenTest: 'Ijirim session token ri mokaj test gateway.',
@@ -1419,8 +1450,10 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
     failedTitle: 'Installation kōt',
     settingUpTitle: 'Bu setup OpenAmer Agent',
     finishingTitle: 'Bu finiš',
-    failedDesc: 'Iñ step installation emi kōt. Ma Windows, kadi a kwanij OpenAmer CLI wala desktop instance. Bōñ OpenAmer instance emi i ōman, mwe idi retry. Ri details alla wala desktop log ri transcript complete.',
-    activeDesc: 'Kadi a setup ein omwin. OpenAmer installer emi download dependencies, konfigur machine. Launch ri ma rankin emi bōñ kadi step.',
+    failedDesc:
+      'Iñ step installation emi kōt. Ma Windows, kadi a kwanij OpenAmer CLI wala desktop instance. Bōñ OpenAmer instance emi i ōman, mwe idi retry. Ri details alla wala desktop log ri transcript complete.',
+    activeDesc:
+      'Kadi a setup ein omwin. OpenAmer installer emi download dependencies, konfigur machine. Launch ri ma rankin emi bōñ kadi step.',
     fetchingManifest: 'Eñaro installer manifest...',
     hideOutput: 'Ijō installer output',
     noOutput: 'Output api.',
@@ -1435,25 +1468,29 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       running: 'Install ej komman',
       succeeded: 'Emōj',
       skipped: 'Ejjab kōjerbal',
-      failed: 'Ekar jab dedelok',
+      failed: 'Ekar jab dedelok'
     },
     oneTimeTitle: 'OpenAmer aikuj install juon alen wōt',
-    unsupportedDesc: platform => `Install eo an alen jinoin ej jab bellok ilo ${platform} kiiō. Bellok Terminal im run command eo ijin ilal, innem bar jino app in. Jino ko tokālik renaj jab aikuj kōmman men in.`,
+    unsupportedDesc: platform =>
+      `Install eo an alen jinoin ej jab bellok ilo ${platform} kiiō. Bellok Terminal im run command eo ijin ilal, innem bar jino app in. Jino ko tokālik renaj jab aikuj kōmman men in.`,
     installCommand: 'Command in install',
     copyCommand: 'Kopi komand',
     viewDocs: 'Lale dokument in install',
     installTo: 'Enāj install ñan',
     retryAfterRun: 'Iaar kōmmane -- bar kajjioñ',
     setupChoiceTitle: 'Kōmman OpenAmer Desktop',
-    setupChoiceDesc: 'Kōkajjoñe app in ñan juon OpenAmer gateway eo kwōj kōmmane kiiō, ak install OpenAmer ilo computer in.',
+    setupChoiceDesc:
+      'Kōkajjoñe app in ñan juon OpenAmer gateway eo kwōj kōmmane kiiō, ak install OpenAmer ilo computer in.',
     connectExistingTitle: 'Kōkajjoñe ñan OpenAmer eo epād',
     connectExistingShort: 'Kōkajjoñe eo epād',
-    connectExistingDesc: 'Kōjerbal juon backend remote kōn juon session token ak sign-in ilo browser. Ejjeḷọk local install enāj jino.',
+    connectExistingDesc:
+      'Kōjerbal juon backend remote kōn juon session token ak sign-in ilo browser. Ejjeḷọk local install enāj jino.',
     installLocalTitle: 'Install OpenAmer ilo computer in',
     installLocalDesc: 'Download OpenAmer, kōmman Python environment eo an, im kōmmane backend eo ilo computer in.',
     localStartUnavailable: 'Local installation eo eñak jino. Bar jino OpenAmer Desktop im bar kajjioñ.',
     remoteSetupTitle: 'Kōkajjoñe ñan OpenAmer eo epād',
-    remoteSetupDesc: 'Kōketak URL eo aṃ an gateway. OpenAmer Desktop enaaj etale eḷañe eaikuj token ak browser sign-in.',
+    remoteSetupDesc:
+      'Kōketak URL eo aṃ an gateway. OpenAmer Desktop enaaj etale eḷañe eaikuj token ak browser sign-in.',
     remoteUrlTitle: 'URL eo an Gateway',
     remoteUrlDesc: 'Kōjerbal base URL eo an gateway eo an OpenAmer, kōmļoñ https:// ñe remote.',
     remoteUrlPlaceholder: 'https://gateway.example.com/openamer',
@@ -1477,7 +1514,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
     currentStage: stage => ` -- ijo: ${stage}`,
     error: 'Bōb',
     showOutput: 'Kāālō output in installer',
-    lines: count => `${count} lin${count === 1 ? '' : 's'}`,
+    lines: count => `${count} lin${count === 1 ? '' : 's'}`
   },
   onboarding: {
     headerTitle: 'Ka OpenAmer Agent setup',
@@ -1492,28 +1529,28 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
     apiKeyOptions: {
       fireworks: {
         description: 'Direct access ri model emi Fireworks AI host.',
-        short: 'kak model API',
+        short: 'kak model API'
       },
       openrouter: {
         short: 'key tok, model kōtō',
-        description: 'Host model hundreds ri key tok. Default mōm ri installation tuta.',
+        description: 'Host model hundreds ri key tok. Default mōm ri installation tuta.'
       },
       openai: {
         description: 'Direct access ri OpenAI model.',
-        short: 'Model GPT-class',
+        short: 'Model GPT-class'
       },
       gemini: {
         short: 'Model Gemini',
-        description: 'kak access to Google Gemini models.',
+        description: 'kak access to Google Gemini models.'
       },
       xai: {
         short: 'Model Grok',
-        description: 'kak access to xAI Grok models.',
+        description: 'kak access to xAI Grok models.'
       },
       local: {
         short: 'kōnān-eo',
-        description: 'Kōmāne OpenAmer ilo local endpoint OpenAI-compatible (vLLM, llama.cpp, Ollama, etc).',
-      },
+        description: 'Kōmāne OpenAmer ilo local endpoint OpenAI-compatible (vLLM, llama.cpp, Ollama, etc).'
+      }
     },
     starting: 'Jap OpenAmer…',
     collapse: 'kak',
@@ -1531,7 +1568,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
     flowSubtitles: {
       pkce: 'Kōmāne browser nōn sign in, nōn kōmāne ijo',
       device_code: 'Kōmāne verification page ilo browser — OpenAmer ej connect automatically',
-      external: 'Kwejbarok juon alen ilo terminal eo am, innem jilkintok wot bwe kwon jab dewōt juon am',
+      external: 'Kwejbarok juon alen ilo terminal eo am, innem jilkintok wot bwe kwon jab dewōt juon am'
     },
     startingSignIn: provider => `Jino kōnono ilo ${provider}...`,
     verifyingCode: provider => `Etale code eo am ibben ${provider}...`,
@@ -1545,11 +1582,13 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
     copyAuthCode: 'Copy code eo ñan kōmālim im paste ijin ilo laaj.',
     pasteAuthCode: 'Paste code eo ñan kōmālim',
     reopenAuthPage: 'Re-open pāj authorization',
-    autoBrowser: provider => `Kwon kōmāne ${provider} ilo browser nne. Authorize OpenAmer ijo im̧m̧an konekt automatically — kwōj̧̧ jān kōpi atau paste.`,
+    autoBrowser: provider =>
+      `Kwon kōmāne ${provider} ilo browser nne. Authorize OpenAmer ijo im̧m̧an konekt automatically — kwōj̧̧ jān kōpi atau paste.`,
     reopenSignInPage: 'Re-open pāj sign-in',
     waitingAuthorize: 'Kōmāne authorization...',
-    externalPending: provider => `${provider} ej login ilo CLI eo an make. Kommane command in ilo terminal, innem bar eok im jilian "Ij login":`,
-    signedIn: "Kwon sign in",
+    externalPending: provider =>
+      `${provider} ej login ilo CLI eo an make. Kommane command in ilo terminal, innem bar eok im jilian "Ij login":`,
+    signedIn: 'Kwon sign in',
     deviceCodeOpened: provider => `Kwon kōmāne ${provider} ilo browser nne. Enter kod nne ijo:`,
     reopenVerification: 'Re-open pāj verification',
     copy: 'Kopije',
@@ -1560,7 +1599,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
     price: (input, output) => `${input} ilo / ${output} jako ñan kajjojo Mtok`,
     change: 'Ukōt',
     startChatting: 'Jino',
-    docs: provider => `${provider} dokument`,
+    docs: provider => `${provider} dokument`
   },
   preview: {
     overwrite: 'Kojales',
@@ -1583,7 +1622,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       sentTitle: 'Sendeseng ne chat',
       messages: count => `${count} kōnono ko ilo console`,
       selected: count => `Em̧ōj kelet ${count}`,
-      sentMessage: count => `${count} log entr${count === 1 ? 'y' : 'ies'} eokaj kōmāne ijo composer`,
+      sentMessage: count => `${count} log entr${count === 1 ? 'y' : 'ies'} eokaj kōmāne ijo composer`
     },
     web: {
       appFailedToBoot: 'Ejej la app',
@@ -1604,9 +1643,11 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       reloadingNow: 'Emi reload preview dok.',
       restartFailedTitle: 'Ejej la preview restart',
       restartFailedMessage: 'OpenAmer eweinelaij restart server.',
-      stillWorking: 'OpenAmer emi kajiki tok, aban emi result restart emi men arrived. Server command emi men run wape.',
+      stillWorking:
+        'OpenAmer emi kajiki tok, aban emi result restart emi men arrived. Server command emi men run wape.',
       workspaceReloading: 'Workspace emi换了，em i reload preview',
-      moduleMimeDescription: 'Module scripts emi served wrong MIME type. Weti emi static file server emi serve Vite/React app, tababwe emi project dev server.',
+      moduleMimeDescription:
+        'Module scripts emi served wrong MIME type. Weti emi static file server emi serve Vite/React app, tababwe emi project dev server.',
       unreachableDescription: 'Emi lap page.',
       lookingRestart: taskId => `OpenAmer ej kōm̧m̧an search preview server nnan restart (${taskId})`,
       startRestartFailed: message => `Ejjabro start server restart: ${message}`,
@@ -1617,7 +1658,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       watchFailed: message => `Ejjabro watch preview file: ${message}`,
       loadFailedConsole: (code, message) => `Load emeto ${code ? ` (${code})` : ''}: ${message}`,
       openTarget: url => `Bukōt ${url}`,
-      fallbackTitle: 'Lale',
+      fallbackTitle: 'Lale'
     },
     tab: 'Lale ṃokta',
     closeTab: label => `Kōttōm ${label}`,
@@ -1650,7 +1691,8 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
     unsavedChanges: 'Ukōt ko rejjab kōjparok',
     saveFailed: message => `Ejjabro save: ${message}`,
     diskChangedTitle: 'File eo em̧ōj ukōt ilo disk',
-    diskChangedBody: 'File inin ej change sossok an kōm̧m̧an open. Overwrite it with your version, or discard your edits and reload?',
+    diskChangedBody:
+      'File inin ej change sossok an kōm̧m̧an open. Overwrite it with your version, or discard your edits and reload?'
   },
   shell: {
     statusbar: {
@@ -1664,13 +1706,13 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
           subagent_definitions: 'Kõlle',
           system_prompt: 'Kaajit m|pprompt',
           tool_definitions: 'Kaajit jer',
-          mcp: 'MCP',
+          mcp: 'MCP'
         },
         empty: 'Eñ uhumu detta',
         loading: 'Kabilib,...',
         title: 'Uhumu uhum',
         percentFull: percent => `${percent}% Eōr`,
-        tokenSummary: (used, max) => `${used} / ${max} Token`,
+        tokenSummary: (used, max) => `${used} / ${max} Token`
       },
       openContextUsage: 'Ūm uhumu',
       session: 'Kajeded',
@@ -1726,7 +1768,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       currentTurnElapsed: 'Iien in kiin eļļā',
       yoloOff: 'YOLO off — klik eo nnan auto-approve dangerous commands. Shift+klik toggles it globally.',
       modelTitle: (provider, model) => `Mōdāl · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
     },
     windowControls: 'Controls eo window',
     paneControls: 'Controls eo pane',
@@ -1736,7 +1778,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       noModels: 'Ej jab model ear lōk',
       editModels: 'Kōm̧m̧an m̧ōdel…',
       refreshModels: 'Kōm̧m̧an mōdel',
-      fast: 'Kōm̧m̧an',
+      fast: 'Kōm̧m̧an'
     },
     modelOptions: {
       noOptions: 'Ej jab options nōn model in',
@@ -1752,7 +1794,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       max: 'Joñan tata',
       ultra: 'Aetoktata',
       updateFailed: 'Model option update ej jab lōk',
-      fastFailed: 'Fast mode update ej jab lōk',
+      fastFailed: 'Fast mode update ej jab lōk'
     },
     gatewayMenu: {
       gateway: 'Kietwei',
@@ -1767,7 +1809,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       connection: label => `Konek: ${label}`,
       recentActivity: 'Activity recent',
       viewAllLogs: 'Lale aolep log ko →',
-      messagingPlatforms: 'Platform ko an kōnnaan',
+      messagingPlatforms: 'Platform ko an kōnnaan'
     },
     approvalMode: {
       title: 'Mood in kōjepḷaak',
@@ -1777,8 +1819,8 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       smart: 'Melet',
       smartDescription: 'Kōn make lale kōm̧m̧an ko im kajitōk ñe aikuj',
       off: 'Jōōk',
-      offDescription: 'Kōm̧m̧an ejjelok kajitōk ñan kōtōpar',
-    },
+      offDescription: 'Kōm̧m̧an ejjelok kajitōk ñan kōtōpar'
+    }
   },
   rightSidebar: {
     aria: 'Pãlõm',
@@ -1814,7 +1856,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
     terminalNew: 'Tāmināl kāāl',
     terminalCloseOthers: 'Kōdọọk ko jet',
     terminalCloseAll: 'Kōdọọk aolep',
-    addToChat: 'Kōaikujḷọk ñan kōnnaan',
+    addToChat: 'Kōaikujḷọk ñan kōnnaan'
   },
   commandCenter: {
     pinSession: 'Kōpein jejin',
@@ -1892,7 +1934,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       actionStarted: name => `${name} start — tailing log...`,
       actionFailed: name => `${name} jab start`,
       running: 'Lomnak...',
-      viewLog: 'Laajrak in kōmman',
+      viewLog: 'Laajrak in kōmman'
     },
     close: 'Kab sentā kōmman',
     paletteTitle: 'Palette kōmman',
@@ -1921,7 +1963,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       generatedTag: 'Jino',
       adoptFailed: 'Ej jab kōnnaan adopt pet in.',
       toggleFailed: 'Ej jab kōnnaan toggle pet in.',
-      noneAvailable: 'Ej jab pets available — kōṃṃool juon ijin eo ijin kọnaan.',
+      noneAvailable: 'Ej jab pets available — kōṃṃool juon ijin eo ijin kọnaan.'
     },
     generatePet: {
       title: 'Jino pet',
@@ -1950,7 +1992,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       referenceImageTooLarge: 'Reference image e laplap. Kōnnaan juon ijin 16 MB.',
       referenceImageInvalid: 'Ej jab kōnnaan read reference image in. Kwaar PNG, JPG, WebP, ŋaan GIF.',
       adopt: 'Kak',
-      startOver: 'Start wōt',
+      startOver: 'Start wōt'
     },
     installTheme: {
       title: 'Kọnaan theme…',
@@ -1962,7 +2004,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       install: 'Kōmman',
       installing: 'Iakwe…',
       installed: 'Iakwe',
-      installs: count => `${count} install`,
+      installs: count => `${count} install`
     },
     settingsFields: 'Fīld in jikuul',
     mcpServers: 'MCP server',
@@ -1971,49 +2013,49 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       maintenance: 'Kōmmane',
       sessions: 'Sesin',
       system: 'Sistem',
-      usage: 'Jino',
+      usage: 'Jino'
     },
     sectionDescriptions: {
       maintenance: 'Daiagnōstik, baekap, kurētōr, im dēta in melele',
       sessions: 'Kāālok im jikuul sesin',
       system: 'Status, lōk, im kōnān sistem',
-      usage: 'Tōken, kōt, im kōnān skill ilo jikin',
+      usage: 'Tōken, kōt, im kōnān skill ilo jikin'
     },
     nav: {
       newChat: {
         title: 'Sesin ri jidik',
-        detail: 'Kamōl sesin ri jidik',
+        detail: 'Kamōl sesin ri jidik'
       },
       settings: {
         title: 'Jikuul',
-        detail: 'Jikuul OpenAmer desktop',
+        detail: 'Jikuul OpenAmer desktop'
       },
       skills: {
         title: 'Kabōl',
-        detail: 'Skill, tūl, im MCP server',
+        detail: 'Skill, tūl, im MCP server'
       },
       messaging: {
         title: 'Mejes',
-        detail: 'Jino Telegram, Slack, Discord, im jet',
+        detail: 'Jino Telegram, Slack, Discord, im jet'
       },
       artifacts: {
         title: 'Atifak',
-        detail: 'Lōk output ro ru jino',
-      },
+        detail: 'Lōk output ro ru jino'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'Pael sesin',
-        detail: 'Kāālok, pin, im jikuul sesin',
+        detail: 'Kāālok, pin, im jikuul sesin'
       },
       system: {
         title: 'Pael sistem',
-        detail: 'Status jēt, lōk, restart/update',
+        detail: 'Status jēt, lōk, restart/update'
       },
       usage: {
         title: 'Pael jino',
-        detail: 'Tōken, kōt, im kōnān skill',
-      },
+        detail: 'Tōken, kōt, im kōnān skill'
+      }
     },
     providerNavigate: 'Kōnān',
     providerSessions: 'Sesin',
@@ -2025,10 +2067,11 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
     actualCost: cost => `jet ${cost}`,
     noUsage: period => `Ej jab jino ilo ${period} raan ko relel.`,
     actions: count => `${count} kōnān`,
-    logLevel: 'Lebel',
+    logLevel: 'Lebel'
   },
   remoteDisplayBanner: {
-    message: reason => `Software rendering ej active — remote display ej lōkāt (${reason}). GPU acceleration ej jab n̄an jab flickering.`,
+    message: reason =>
+      `Software rendering ej active — remote display ej lōkāt (${reason}). GPU acceleration ej jab n̄an jab flickering.`
   },
   starmap: {
     title: 'Grāf in mejemōj',
@@ -2055,7 +2098,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
     importEmpty: 'Paste kōd in māp non lōd.',
     importSuccess: nodes => `Lōd juon māp ilo ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`,
     importedBadge: 'māp imported',
-    resetToMine: 'Bōk ilo māp in',
+    resetToMine: 'Bōk ilo māp in'
   },
   agents: {
     close: 'Kōj agents',
@@ -2085,7 +2128,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
     ageDays: days => `${days}d ijin`,
     durationSeconds: seconds => `${seconds} jekon`,
     durationMinutes: (minutes, seconds) => `${minutes} minit ${seconds} jekon`,
-    tokens: value => `${value} tōken`,
+    tokens: value => `${value} tōken`
   },
   messaging: {
     search: 'Kabbōk ennaan...',
@@ -2100,7 +2143,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       not_configured: 'Aikuj kōpooj',
       pending_restart: 'Aikuj bar jino',
       retrying: 'Ej bar kajjioñ',
-      startup_failed: 'Ejjab tōprak an jino',
+      startup_failed: 'Ejjab tōprak an jino'
     },
     unknown: 'Ejjab jeļā',
     hintPendingRestart: 'Bar jinoe kōjām eo jān ra in jekjek ñan kōjerbal oktak in.',
@@ -2113,7 +2156,8 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
     required: 'Aikuj',
     recommended: 'Rej rōjañ',
     advanced: count => `Eļapļọk (${count})`,
-    noTokenNeeded: 'Jikin jerbal in ejjab aikuj juon tōken ijin. Kōjerbal bok in tōl ñan kōpooje itulōñ, innem kōtlọke itulal.',
+    noTokenNeeded:
+      'Jikin jerbal in ejjab aikuj juon tōken ijin. Kōjerbal bok in tōl ñan kōpooje itulōñ, innem kōtlọke itulal.',
     enabled: 'Emōj kōtlọke',
     disabled: 'Emōj bōbrae',
     unsavedChanges: 'Ukoktak ko rejañin kōjparok',
@@ -2139,127 +2183,126 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       TELEGRAM_BOT_TOKEN: {
         label: 'Kōt in ri-jerbal make',
         help: 'Iakwe bot e @BotFather, im jek token i jek.',
-        placeholder: 'Jek Telegram bot token',
+        placeholder: 'Jek Telegram bot token'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'Iakwe Telegram user IDs',
-        help: 'Iakwe. Komma-ik tok tok tok. Iakwe, i jek DM bot.',
+        help: 'Iakwe. Komma-ik tok tok tok. Iakwe, i jek DM bot.'
       },
       TELEGRAM_PROXY: {
         label: 'URL eo an proxy.',
-        help: 'Iakwe e jek network e Telegram i jek.',
+        help: 'Iakwe e jek network e Telegram i jek.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Token eo an bot.',
-        help: 'Iakwe application e Discord Developer Portal, add bot, im jek token.',
+        help: 'Iakwe application e Discord Developer Portal, add bot, im jek token.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'Iakwe Discord user IDs',
-        help: 'Iakwe. Komma-ik Discord user IDs.',
+        help: 'Iakwe. Komma-ik Discord user IDs.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Style eo an jino',
-        help: 'first, all, 또는 off.',
+        help: 'first, all, 또는 off.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Iakwe all Discord users',
-        help: 'Development only. When true, i jek DM bot.',
+        help: 'Development only. When true, i jek DM bot.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'ID an channel eo im̧ōn',
-        help: 'Channel e bot i jek proactive messages.',
+        help: 'Channel e bot i jek proactive messages.'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Etan channel eo im̧ōn',
-        help: 'Display name e home channel e logs e status output.',
+        help: 'Display name e home channel e logs e status output.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Iakwe all iMessage users',
-        help: 'When true, skip BlueBubbles allowlist.',
+        help: 'When true, skip BlueBubbles allowlist.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Iakwe all Mattermost users',
+        label: 'Iakwe all Mattermost users'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Channel im̧ōn',
+        label: 'Channel im̧ōn'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Iakwe all QQ users',
+        label: 'Iakwe all QQ users'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'Channel im̧ōn an QQ',
-        help: 'Default channel or group e cron delivery.',
+        help: 'Default channel or group e cron delivery.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'Etan in kōnāl imōn QQ',
+        label: 'Etan in kōnāl imōn QQ'
       },
       SLACK_BOT_TOKEN: {
         label: 'Tōken in bōt Slack',
         help: 'Use bot token from OAuth & Permissions after installing Slack app.',
-        placeholder: 'Jek Slack bot token',
+        placeholder: 'Jek Slack bot token'
       },
       SLACK_APP_TOKEN: {
         label: 'Tōken in ap Slack',
         help: 'Use app-level token required for Socket Mode.',
-        placeholder: 'Jek Slack app token',
+        placeholder: 'Jek Slack app token'
       },
       SLACK_ALLOWED_USERS: {
         label: 'Iakwe Slack user IDs',
-        help: 'Iakwe. Komma-ik Slack user IDs.',
+        help: 'Iakwe. Komma-ik Slack user IDs.'
       },
       MATTERMOST_URL: {
         label: '서버 URL',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Tōken in bōt',
+        label: 'Tōken in bōt'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'Iakwe user IDs',
-        help: 'Iakwe. Komma-ik Mattermost user IDs.',
+        help: 'Iakwe. Komma-ik Mattermost user IDs.'
       },
       MATRIX_HOMESERVER: {
         label: 'URL an homeserver',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Tokin ilo',
+        label: 'Tokin ilo'
       },
       MATRIX_USER_ID: {
         label: 'ID in bot',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'ID in ri-Matrix im maron',
-        help: 'Kommol. ID in ri komma-ijjino ilo format @user:server.',
+        help: 'Kommol. ID in ri komma-ijjino ilo format @user:server.'
       },
       SIGNAL_HTTP_URL: {
         label: 'URL in bridge in Signal',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'URL in bridge in signal-cli REST im jerbal.',
+        help: 'URL in bridge in signal-cli REST im jerbal.'
       },
       SIGNAL_ACCOUNT: {
         label: 'Nanba in telepon',
-        help: 'Nanba im register lok bridge in signal-cli eo am.',
+        help: 'Nanba im register lok bridge in signal-cli eo am.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Ri-Signal im maron',
-        help: 'Kommol. Identifiers in Signal komma-ijjino.',
+        help: 'Kommol. Identifiers in Signal komma-ijjino.'
       },
       WHATSAPP_ENABLED: {
         label: 'Kakkolok bridge in WhatsApp',
-        help: 'Jino automatically by toggle in ioin. Jab kommane ak jabdewot kwonke kwor ke kwaj aikuj.',
+        help: 'Jino automatically by toggle in ioin. Jab kommane ak jabdewot kwonke kwor ke kwaj aikuj.'
       },
       WHATSAPP_MODE: {
-        label: 'Mode in bridge',
+        label: 'Mode in bridge'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Ri-WhatsApp im maron',
-        help: 'Kommol. Nanba in telepon ak ID in WhatsApp komma-ijjino.',
-      },
+        help: 'Kommol. Nanba in telepon ak ID in WhatsApp komma-ijjino.'
+      }
     },
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   webhooks: {
     search: 'Kalu webhooks...',
@@ -2269,7 +2312,8 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
     hint: 'Jikin changes hot-reload juon kwaj receiver e jerbal. Jikin im jab maron reject events im kowa.',
     empty: 'Jab webhook subscriptions ak.',
     disabledTitle: 'Receiver in webhook ej jab maron',
-    disabledBody: 'Webhooks ear platform in gateway in ear. Kakkolok ia eo an accept HTTP events im kowa; chat channels ej maron nana kwaj subscription e deliver lok Telegram, Discord, Slack, ak channel in ri-ru.',
+    disabledBody:
+      'Webhooks ear platform in gateway in ear. Kakkolok ia eo an accept HTTP events im kowa; chat channels ej maron nana kwaj subscription e deliver lok Telegram, Discord, Slack, ak channel in ri-ru.',
     enable: 'Kakkolok webhooks',
     enabling: 'Kakkolok...',
     enabled: (name: string) => `Maron: "${name}"`,
@@ -2322,8 +2366,8 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       discord: 'Discord',
       slack: 'Slack',
       email: 'Imeel',
-      github_comment: 'Kōmeļeļe ilo GitHub',
-    },
+      github_comment: 'Kōmeļeļe ilo GitHub'
+    }
   },
   artifacts: {
     search: 'Kabōk men ko emōj kōmmani...',
@@ -2357,14 +2401,14 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
     kindLink: 'liñk',
     chat: 'Bwebwenato',
     copyUrl: 'Kape URL',
-    copyPath: 'Kape ial eo',
+    copyPath: 'Kape ial eo'
   },
   sidebar: {
     nav: {
       'new-session': 'Iien jerbal ekāāl',
       skills: 'Marōñ ko',
       messaging: 'Jilkinļo̧k ennaan',
-      artifacts: 'Men ko emōj kōmmani',
+      artifacts: 'Men ko emōj kōmmani'
     },
     searchAria: 'Kabōk iien jerbal ko',
     searchPlaceholder: 'Kabōk iien jerbal ko…',
@@ -2396,7 +2440,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       namePlaceholder: 'Wanjoñak: Skunkworks',
       foldersLabel: 'Bōlta ko',
       ideaLabel: 'Ļōmņak',
-      ideaPlaceholder: "Ta unin jerbal in? (Kōjparok ilo IDEA.md)",
+      ideaPlaceholder: 'Ta unin jerbal in? (Kōjparok ilo IDEA.md)',
       ideaGenerate: 'Kōmmane idea',
       ideaGenerating: 'Kōmmane…',
       ideaShuffle: 'Kōjjoj templat',
@@ -2416,8 +2460,10 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       copyPath: 'Kōpe path',
       removeFromSidebar: 'Kōjje ilo sidebar',
       createFailed: 'Eban kōm̧m̧an pijek',
-      staleBackend: 'Kajjinōk backend eo an OpenAmer bwe en kōm̧m̧an projek ko — backend eo aṃ rūttoļo̧k jān desktop app in (Setin → Kajjinōk → Backend).',
-      deleteConfirm: 'In ej kōjjeļo̧k projek eo me kar kōtōpar jān OpenAmer. Fael ko, git repo ko, im worktree ko rōj pād wōt āinwōt kar.',
+      staleBackend:
+        'Kajjinōk backend eo an OpenAmer bwe en kōm̧m̧an projek ko — backend eo aṃ rūttoļo̧k jān desktop app in (Setin → Kajjinōk → Backend).',
+      deleteConfirm:
+        'In ej kōjjeļo̧k projek eo me kar kōtōpar jān OpenAmer. Fael ko, git repo ko, im worktree ko rōj pād wōt āinwōt kar.',
       startWork: 'Worktree kabou',
       newWorktreeTitle: 'Worktree kabou',
       newWorktreeDesc: 'Kōm̧m̧an āt in branch eo an worktree in.',
@@ -2438,13 +2484,15 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       noBranches: 'Ejjeḷọk branch eo kar loe',
       removeWorktree: 'Kōmōj worktree',
       removeWorktreeFailed: 'Eban kōmōj worktree (changes eo ej jab commit?)',
-      removeWorktreeConfirm: 'Kōmōj jen git (ej kōmōj worktree directory eo; branch eo ej pād), ak kōttōḷọk wōt lane eo jen sidebar im lōḷọk worktree eo ioon disk.',
-      removeWorktreeDirty: 'Worktree in erūk changes eo ej jab commit. Kōmōj eḷḷañin (ej kōmōj changes ko), ak kōttōḷọk wōt lane eo im lōḷọk ioon disk.',
+      removeWorktreeConfirm:
+        'Kōmōj jen git (ej kōmōj worktree directory eo; branch eo ej pād), ak kōttōḷọk wōt lane eo jen sidebar im lōḷọk worktree eo ioon disk.',
+      removeWorktreeDirty:
+        'Worktree in erūk changes eo ej jab commit. Kōmōj eḷḷañin (ej kōmōj changes ko), ak kōttōḷọk wōt lane eo im lōḷọk ioon disk.',
       forceRemove: 'Kōmōj eḷḷañin',
       enter: label => `Kōpeļļo̧k ${label}`,
       reorder: label => `Kōppaḷa ${label}`,
       toggle: label => `Kōjek ${label} iien`,
-      back: 'Aolep pōjek',
+      back: 'Aolep pōjek'
     },
     newSessionIn: label => `Iien kāāl in ${label}`,
     showMoreIn: (count, label) => `Kwaļo̧k ${count} bar in ${label}`,
@@ -2482,15 +2530,15 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       ageNow: 'kiiō',
       ageDay: 'r',
       ageHour: 'a',
-      ageMin: 'minit',
+      ageMin: 'minit'
     },
     dateDivider: {
       today: 'M̧okta in raan in',
       yesterday: 'Iio',
       thisWeek: 'M̧okta in wiik in',
       lastWeek: 'Wiik eo lok',
-      thisMonth: 'M̧okta in allōn in',
-    },
+      thisMonth: 'M̧okta in allōn in'
+    }
   },
   statusStack: {
     agents: 'Ri-kōjerbal',
@@ -2538,13 +2586,14 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       openPr: 'Būkak PR',
       ghMissing: 'Kōmman GitHub CLI (gh) im sign in ñan kōmman PR ko',
       agentShip: 'Kajitok OpenAmer bwe en kōmman PR',
-      agentShipPrompt: 'Kajjitōk kōjerbal oktak ko ilo kiiṃ, komit kaki ilo juon melaan conventional-commit eo eṃṃan, push branch eo, im kōmman juon pull request.',
+      agentShipPrompt:
+        'Kajjitōk kōjerbal oktak ko ilo kiiṃ, komit kaki ilo juon melaan conventional-commit eo eṃṃan, push branch eo, im kōmman juon pull request.',
       newBranch: 'Branch kapeel',
       branchOffFrom: base => `Branch nōkōk ${base}`,
       switchTo: branch => `Kōm̧m̧an ${branch}`,
       switchFailed: branch => `Ejjab kōm̧m̧an ${branch}`,
-      worktrees: 'Rak jerbal',
-    },
+      worktrees: 'Rak jerbal'
+    }
   },
   updates: {
     stages: {
@@ -2559,7 +2608,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       done: 'Eṃōj an ukōt',
       manual: 'Ukōt jen aṃ jikin kōmeḷeḷe',
       guiSkew: 'Ukōt app eo an desktop',
-      error: 'Ear bōjrak ukōt',
+      error: 'Ear bōjrak ukōt'
     },
     checking: 'Ej kappukot ukōt…',
     checkFailedTitle: 'Ekar jab maron̄ lale ukōt',
@@ -2574,20 +2623,25 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
     availableBody: 'Juon paak eo ekāāl an OpenAmer ej būkiñ ñan install.',
     availableTitleBackend: 'Paak eo ekāāl an backend ej bellok',
     availableBodyBackend: 'Juon paak eo ekāāl an backend eo ej kālet ñan OpenAmer ej būkiñ ñan install.',
-    availableBodyNoChangelog: 'Juon paak eo ekāāl ej bellok. Wōn̄maanlok ko an paak rejjab bellok ñan wāween install in.',
+    availableBodyNoChangelog:
+      'Juon paak eo ekāāl ej bellok. Wōn̄maanlok ko an paak rejjab bellok ñan wāween install in.',
     updateNow: 'Update kiiō',
     maybeLater: 'M̧ōkaj tok',
     moreChanges: count => `+ ${count} oktak ko jet ${count === 1 ? '' : 's'} rebar im̧aan.`,
     manualTitle: 'Update jen am terminal',
-    manualBody: 'Kwōn install OpenAmer jen am command line, kōnono ko an paak rej kōm̧m̧an ilo ijo bar. Paste ijin ilo am terminal:',
+    manualBody:
+      'Kwōn install OpenAmer jen am command line, kōnono ko an paak rej kōm̧m̧an ilo ijo bar. Paste ijin ilo am terminal:',
     manualPickedUp: 'OpenAmer enaaj bōk paak eo ekāāl ālikin am kwalok im̧aan lok.',
     guiSkewTitle: 'Apdeit app eo an desktop',
-    guiSkewBody: 'Backend ej update, but desktop app package nej. Update or reinstall the OpenAmer desktop app (your AppImage / .deb / .rpm) to match.',
+    guiSkewBody:
+      'Backend ej update, but desktop app package nej. Update or reinstall the OpenAmer desktop app (your AppImage / .deb / .rpm) to match.',
     copy: 'Kōpi',
     copied: 'Ear kōpi',
     done: 'Eṃōj',
-    applyingBody: 'Updater eo an OpenAmer ej bōk jikin ilo window eo an make, im ālkin an eṃōj ej reopen OpenAmer automatic. Kwōn jab reopen OpenAmer make ilo iien an update.',
-    applyingBodyBackend: 'Remote backend eo ej apply update eo im ej naaj restart. OpenAmer ej reconnect automatic ke ej bar jerbal.',
+    applyingBody:
+      'Updater eo an OpenAmer ej bōk jikin ilo window eo an make, im ālkin an eṃōj ej reopen OpenAmer automatic. Kwōn jab reopen OpenAmer make ilo iien an update.',
+    applyingBodyBackend:
+      'Remote backend eo ej apply update eo im ej naaj restart. OpenAmer ej reconnect automatic ke ej bar jerbal.',
     applyingClose: 'Window in ej naaj close ilo iien update eo ej run, ālkin ej reopen OpenAmer make.',
     errorTitle: 'Update eo ejjab eṃōj',
     errorBody: 'Jab inepata — ejjelok men eo eṃōj jolok. Kwōn bar try kiiō.',
@@ -2598,12 +2652,13 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       restarting: 'Backend ej restart bwe en load update eo…',
       notAvailable: 'Ejjelok update ñan backend in.',
       failed: 'Update eo an backend ejjab jerbal.',
-      noReturn: 'Eoar an backend bwe ilo online. Emaroñ kar jab dedelok an update — lale host eo an backend.',
+      noReturn: 'Eoar an backend bwe ilo online. Emaroñ kar jab dedelok an update — lale host eo an backend.'
     },
     appErrors: {
-      updateLocked: 'Kallimjek update: juon window an OpenAmer ak terminal eo eij run openamer ear kajeoñ install eo. Kadej eo im bar kōjatdikdik.',
-      updateFailed: 'Ekar jab dedelok update eo. Jab inebata — ejelok men eo ear jako. Kwōmaroñ bar kōjatdikdik kiiō.',
-    },
+      updateLocked:
+        'Kallimjek update: juon window an OpenAmer ak terminal eo eij run openamer ear kajeoñ install eo. Kadej eo im bar kōjatdikdik.',
+      updateFailed: 'Ekar jab dedelok update eo. Jab inebata — ejelok men eo ear jako. Kwōmaroñ bar kōjatdikdik kiiō.'
+    }
   },
   modelPicker: {
     title: 'Jela model',
@@ -2619,13 +2674,13 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
     free: 'Joļo',
     freeTier: 'Tier free',
     priceTitle: 'Price eo input / output per million tokens',
-    wasPrice: 'ear',
+    wasPrice: 'ear'
   },
   modelVisibility: {
     title: 'Model ko',
     search: 'Serch models',
     noAuthenticatedProviders: 'Ej jab providers authenticated.',
-    addProvider: 'Kōpāpād provider…',
+    addProvider: 'Kōpāpād provider…'
   },
   zones: {
     showHeader: 'Kadrik header',
@@ -2633,7 +2688,8 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
     minimize: 'Jidik',
     restore: 'Kōjparok',
     closeRunningTitle: 'Kōjparok tab eo ej jerbal?',
-    closeRunningBody: 'Chat in ej pād wōt jerbal (ak emōj an jabōk am uwaak). Kōjparok tab eo enaaj kōnaan e — session eo enaaj kōjparok an kōmman im kwōn maron̄ kajitok bar ilo sidebar eo.',
+    closeRunningBody:
+      'Chat in ej pād wōt jerbal (ak emōj an jabōk am uwaak). Kōjparok tab eo enaaj kōnaan e — session eo enaaj kōjparok an kōmman im kwōn maron̄ kajitok bar ilo sidebar eo.',
     closeRunningConfirm: 'Kōjparok tab',
     closeOthers: 'Kōjparok tab ko jet',
     closeToRight: 'Kōjparok tab ko ilo kajjojo',
@@ -2670,14 +2726,15 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
     layoutNamePlaceholder: fallback => `Et in layout (${fallback})`,
     saveApply: 'Kōjparok & kōm̗m̗an',
     notExpressible: 'Bōkā in ej jepjep (wilwil) — ejjeļo̗k an maron̄ kwaļo̗k āinwōt split ko ippān doon.',
-    zoneCount: count => `${count} iej ko`,
+    zoneCount: count => `${count} iej ko`
   },
   assistant: {
     thread: {
       loadingSession: 'Ej kōļļā session',
       showEarlier: 'Kwaļo̗k message ko m̗ok',
       loadingResponse: 'OpenAmer ej kōļļā juon jañ',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       thinking: 'Ej ļōmņak',
@@ -2705,7 +2762,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       restoreNext: 'Bōktok checkpoint ilikin',
       goForward: 'Etal ñan iōñ',
       sendEdited: 'Jilkin message ekaālet',
-      attachingFile: 'Ej kōdda…',
+      attachingFile: 'Ej kōdda…'
     },
     approval: {
       gatewayDisconnected: 'OpenAmer gateway ej jab kōdda',
@@ -2718,8 +2775,9 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       jumpToApproval: 'Kōtōn aorōk',
       reject: 'Jab kōtōn',
       alwaysTitle: 'Kōtōn aolep iien kōmman in?',
-      alwaysDescription: pattern => `Ej kōaḷe pattern eo “${pattern}” ñan lōñ in kōtōn eo aṃ ej indeo (~/.openamer/config.yaml). OpenAmer ejjab bar kajitok ñan kōmman ko āinwōt in — iien in ak iien ko tok.`,
-      alwaysAllow: 'Kōtōn aolep iien',
+      alwaysDescription: pattern =>
+        `Ej kōaḷe pattern eo “${pattern}” ñan lōñ in kōtōn eo aṃ ej indeo (~/.openamer/config.yaml). OpenAmer ejjab bar kajitok ñan kōmman ko āinwōt in — iien in ak iien ko tok.`,
+      alwaysAllow: 'Kōtōn aolep iien'
     },
     clarify: {
       notReady: 'Kajitok in kōmmeḷeḷe ej jab pojak',
@@ -2733,7 +2791,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       continueLabel: 'Kōm̧m̧an wōt',
       lateAnswer: (question, choice) => `Kōn: "${question}" — aō ukok: ${choice}`,
       lateAnswerTip: 'Kōm̧m̧an ukok in bwe en m̧akūtkūt ālkil',
-      lateAnswerHint: 'Kapoor in ej jab bar kōttōpar. Kādikdik juon kōtōp bwe en m̧akūtkūt ālkil.',
+      lateAnswerHint: 'Kapoor in ej jab bar kōttōpar. Kādikdik juon kōtōp bwe en m̧akūtkūt ālkil.'
     },
     tool: {
       code: 'Kood',
@@ -2769,11 +2827,11 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
         ran: 'Kar kōm̧m̧an',
         running: 'Ej kōm̧m̧an',
         ranCode: 'Kar kōm̧m̧an kood',
-        runningCode: 'Ej kōm̧m̧an jikrip',
+        runningCode: 'Ej kōm̧m̧an jikrip'
       },
       prefixes: {
         browser: 'Brawja',
-        web: 'Wep',
+        web: 'Wep'
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,
@@ -2781,132 +2839,133 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Jino ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Jino ${action.toLowerCase()}`,
+        runningTool: action => `Jino ${action.toLowerCase()}`
       },
       titles: {
         browser_click: {
           done: 'Kilik page element',
           pending: 'Kilik page element',
-          pendingAction: 'Kilik',
+          pendingAction: 'Kilik'
         },
         browser_fill: {
           done: 'Kōmļe form field',
           pending: 'Kōmļe form field',
-          pendingAction: 'Kōmļe',
+          pendingAction: 'Kōmļe'
         },
         browser_navigate: {
           done: 'Bukōt page',
           pending: 'Bukōt page',
-          pendingAction: 'Bukōt',
+          pendingAction: 'Bukōt'
         },
         browser_snapshot: {
           done: 'Kōp page snapshot',
           pending: 'Kōp page snapshot',
-          pendingAction: 'Kōp',
+          pendingAction: 'Kōp'
         },
         browser_take_screenshot: {
           done: 'Kōp screenshot',
           pending: 'Kōp screenshot',
-          pendingAction: 'Kōp',
+          pendingAction: 'Kōp'
         },
         browser_type: {
           done: 'Tāip ilo page',
           pending: 'Tāip ilo page',
-          pendingAction: 'Tāip',
+          pendingAction: 'Tāip'
         },
         clarify: {
           done: 'Kōnān ke',
           pending: 'Kōnān ke',
-          pendingAction: 'Kōnān',
+          pendingAction: 'Kōnān'
         },
         cronjob: {
           done: 'Jerbal cron',
           pending: 'Jino cron job',
-          pendingAction: 'Jino',
+          pendingAction: 'Jino'
         },
         edit_file: {
           done: 'Jino file',
           pending: 'Jino file',
-          pendingAction: 'Jino',
+          pendingAction: 'Jino'
         },
         execute_code: {
           done: 'Jino code',
           pending: 'Ej jeje skrip',
-          pendingAction: 'Ej jeje skrip',
+          pendingAction: 'Ej jeje skrip'
         },
         image_generate: {
           done: 'Jino image',
           pending: 'Jino image',
-          pendingAction: 'Jino',
+          pendingAction: 'Jino'
         },
         list_files: {
           done: 'Lōk files',
           pending: 'Lōk files',
-          pendingAction: 'Lōk',
+          pendingAction: 'Lōk'
         },
         patch: {
           done: 'Jino file',
           pending: 'Jino file',
-          pendingAction: 'Pātch',
+          pendingAction: 'Pātch'
         },
         read_file: {
           done: 'Kōmāne file',
           pending: 'Kōmāne file',
-          pendingAction: 'Kōmāne',
+          pendingAction: 'Kōmāne'
         },
         search_files: {
           done: 'Ear puk peij ko',
           pending: 'Ej puk peij ko',
-          pendingAction: 'Ej puk',
+          pendingAction: 'Ej puk'
         },
         session_search_recall: {
           done: 'Ear puk bwebwenato in iien',
           pending: 'Ej puk bwebwenato in iien',
-          pendingAction: 'Ej puk',
+          pendingAction: 'Ej puk'
         },
         terminal: {
           done: 'Ear kōm̧m̧an naan',
           pending: 'Ej kōm̧m̧an naan',
-          pendingAction: 'Ej kōm̧m̧an',
+          pendingAction: 'Ej kōm̧m̧an'
         },
         todo: {
           done: 'Ear ukōt men in kōm̧m̧an ko',
           pending: 'Ej ukōt men in kōm̧m̧an ko',
-          pendingAction: 'Ej ukōt',
+          pendingAction: 'Ej ukōt'
         },
         vision_analyze: {
           done: 'Kar lale aik',
           pending: 'Ej lale aik',
-          pendingAction: 'Ej lale',
+          pendingAction: 'Ej lale'
         },
         web_extract: {
           done: 'Kar riiti peij in wep',
           pending: 'Ej riiti peij in wep',
-          pendingAction: 'Ej riiti',
+          pendingAction: 'Ej riiti'
         },
         web_search: {
           done: 'Kar pukot ioon wep',
           pending: 'Ej pukot ioon wep',
-          pendingAction: 'Ej pukot',
+          pendingAction: 'Ej pukot'
         },
         write_file: {
           done: 'Kar kakemem fail',
           pending: 'Ej kakemem fail',
-          pendingAction: 'Ej kakemem',
-        },
-      },
-    },
+          pendingAction: 'Ej kakemem'
+        }
+      }
+    }
   },
   prompts: {
     gatewayDisconnected: 'Gateway OpenAmer ejjel tōbrak',
     sudoSendFailed: 'Jab maron jilkinlak password in sudo',
     secretSendFailed: 'Jab maron jilkinlak secret',
     sudoTitle: 'Password an administrator',
-    sudoDesc: 'OpenAmer aikuj password in sudo eo am ñan kōmman juon command eo ej aikuj maroñ ko reutiej. Ej jilkinlak wōt ñan agent eo am ilo jukjukin pād eo am.',
+    sudoDesc:
+      'OpenAmer aikuj password in sudo eo am ñan kōmman juon command eo ej aikuj maroñ ko reutiej. Ej jilkinlak wōt ñan agent eo am ilo jukjukin pād eo am.',
     sudoPlaceholder: 'Password in sudo',
     secretTitle: 'Aikuj secret',
     secretDesc: 'OpenAmer aikuj credential ñan kōmman wōt.',
-    secretPlaceholder: 'value in secret',
+    secretPlaceholder: 'value in secret'
   },
   desktop: {
     audioReadFailed: 'Jab maron read audio eo rekoḷḷe',
@@ -2923,7 +2982,8 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} ñan session in`,
     yoloTitle: 'YOLO',
     yoloToggleFailed: 'Ear jab maroñ ukōt YOLO',
-    profileStatus: current => `Profaīl: ${current}. Kōjerbal /profile <name> ak picker in "Session Kāāl" ñan jino juon chat ilo bar juon profile.`,
+    profileStatus: current =>
+      `Profaīl: ${current}. Kōjerbal /profile <name> ak picker in "Session Kāāl" ñan jino juon chat ilo bar juon profile.`,
     unknownProfile: 'Profile ejjā',
     noProfileNamed: (target, available) => `Profile "${target}" ejjā. Iakwe: ${available}`,
     newChatsProfile: name => `New chat ejāro kōjāro profile ${name}.`,
@@ -2933,7 +2993,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
     regenerateFailed: 'Regenerate ejjā',
     editFailed: 'Edit ejjā',
     resumeFailed: 'Resume ejjā',
-    resumeStrandedTitle: "Session ejjā kōmāne",
+    resumeStrandedTitle: 'Session ejjā kōmāne',
     resumeStrandedBody: 'Connection i session nī ejjā. Kōjāro gateway ejjāro, n̄aan kōmāne.',
     resumeRetry: 'Kōmāne',
     nothingToBranch: 'Ejjeļo̧k n̄an kōttōpar',
@@ -2974,32 +3034,32 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       success: platform => `Kijerbal ñan ${platform}. Kwōmaron bar wōt jino ijin jabdewōt ien.`,
       systemNote: platform => `↻ Kijerbal ñan ${platform} — bar jino ijin jabdewōt ien.`,
       failed: error => `Handoff iokwe: ${error}`,
-      timedOut: 'Kajen kōmāne gateway. Eļ̄ōk `openamer gateway`?',
-    },
+      timedOut: 'Kajen kōmāne gateway. Eļ̄ōk `openamer gateway`?'
+    }
   },
   errors: {
     genericFailure: 'Eļ̄ōk kōmāne',
     boundaryTitle: 'Eļ̄ōk kōmāne iakwe',
     boundaryDesc: 'Eļ̄ōk kōmāne iakwe. Chat n̄an̄ kōmāne eļ̄ōk.',
     reloadWindow: 'Kōmāne window',
-    openLogs: 'Kōmāne logs',
+    openLogs: 'Kōmāne logs'
   },
   ui: {
     search: {
-      clear: 'Kōjāp search',
+      clear: 'Kōjāp search'
     },
     pagination: {
       label: 'Kōm̧m̧an peij',
       previous: 'Kōmāne',
       previousAria: 'Kōmāne page kōjāp',
       next: 'Kōmāne',
-      nextAria: 'Etal n̄an peej in ļo̧k',
+      nextAria: 'Etal n̄an peej in ļo̧k'
     },
     sidebar: {
       title: 'Baa in pein',
       description: 'Ej kwalok baa in pein in mobile.',
-      toggle: 'Ukōt baa in pein',
-    },
+      toggle: 'Ukōt baa in pein'
+    }
   },
   menu: {
     file: 'Fail',
@@ -3023,7 +3083,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
     theme: 'Tema',
     themeLight: 'Mōn̄ōn',
     themeDark: 'Pōd',
-    themeSystem: 'Kōm̧m̧an',
+    themeSystem: 'Kōm̧m̧an'
   },
   intro: {
     personas: {
@@ -3033,15 +3093,15 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
           'Ekōkōk kōmāne iakwe?',
           'Kōmāne iakwe.',
           'Workspace n̄an̄ kōmāne.',
-          'Eļ̄ōk n̄an̄ kōmāne.',
+          'Eļ̄ōk n̄an̄ kōmāne.'
         ],
         bodies: [
           'Kōmāne eōk, kōmāne eōk eōk, o kōmāne eōk eōk. I kan mān code, run tools, iakwe kōmāne eōk.',
           'Kōmāne eōk eōk. I kōmāne eōk, kōmāne eōk, iakwe kōmāne eōk.',
           'Kōmāne eōk eōk. I kōmāne eōk, kōmāne eōk, iakwe kōmāne eōk.',
           'Search repo, edit files, run tests, open PRs. Kōmāne eōk iakwe kōmāne eōk.',
-          'Kōmāne eōk eōk. I kōmāne eōk, kōmāne eōk, iakwe kōmāne eōk.',
-        ],
+          'Kōmāne eōk eōk. I kōmāne eōk, kōmāne eōk, iakwe kōmāne eōk.'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3049,31 +3109,25 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
           '*stretches* ready iakwe code, nya',
           'mrrp! new session ejā open',
           'tāle up, klāw sheathed',
-          'nyaaa~ OpenAmer ejā reporting',
+          'nyaaa~ OpenAmer ejā reporting'
         ],
         bodies: [
-          'paste file, paw bug, o toss repo. i\'ll pounce failing tests iakwe clean diffs, nyan~',
-          'describe task. i\'ll patch, test, iakwe purr PR. careful - i nip unused imports!',
+          "paste file, paw bug, o toss repo. i'll pounce failing tests iakwe clean diffs, nyan~",
+          "describe task. i'll patch, test, iakwe purr PR. careful - i nip unused imports!",
           'Letok juon kōttōpar im in kajjōjō e ilo kodbeis. Riit, ukōt, kōmman — aolep ikijjeen juon di ej niknik.',
           'Peij juon erro ak juon kōttōpar. In dibag āinwōt aō kōbbōk: jibwi, aolep, im juon zoomie iien iien.',
-          'Ba juon naan im in riit am file ko, kōmman am test ko, im jijet ilo am branch ikijjeen juon komit ej kapen.',
-        ],
+          'Ba juon naan im in riit am file ko, kōmman am test ko, im jijet ilo am branch ikijjeen juon komit ej kapen.'
+        ]
       },
       concise: {
-        headlines: [
-          'Epoñ.',
-          'Ij kōttar input',
-          'Etal.',
-          'Ij kōttar.',
-          'Am iien.',
-        ],
+        headlines: ['Epoñ.', 'Ij kōttar input', 'Etal.', 'Ij kōttar.', 'Am iien.'],
         bodies: [
           'Kōnono kōn jerbal eo. In kōmmane.',
           'Peij kod, erro ko, ak juon kōttōpar. Uak jidik, ukōt kabōnōk.',
           'Kajit. In riit file ko, kōmman test ko, im jilkin patch ko. Ejjeḷọk filler.',
           'Juon lain ej emōj. In kōḷapḷọk ñe ej jelōk wōt.',
-          'Kommand, kwanok, o file path. Iakwo jipen kōmmanen.',
-        ],
+          'Kommand, kwanok, o file path. Iakwo jipen kōmmanen.'
+        ]
       },
       creative: {
         headlines: [
@@ -3081,15 +3135,15 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
           'Canvas m̧ajen, compiler m̧ajen',
           'Kōmmanen m̧ajen',
           'File m̧ajen, kōmmanen m̧ajen',
-          'Muse eok jipen',
+          'Muse eok jipen'
         ],
         bodies: [
           'Eok kōmman? Paste an idea, function eok m̧ajen, o dream. Iakwo kōmmanen.',
           'Give me a spark - feature, refactor, o prototype - iakwo kōmmanen code eok eok kōmman.',
           'Kōmmanen eok m̧ajen. Iakwo kōmmanen tests, files, an APIs.',
           'Bring an intent, not a spec. Kōmmanen prototype fast, refine later, an rewrite the world.',
-          'Kōmmanen eok eok kōmman. Iakwo remix examples, adapt snippets, an leave a tidy commit.',
-        ],
+          'Kōmmanen eok eok kōmman. Iakwo remix examples, adapt snippets, an leave a tidy commit.'
+        ]
       },
       helpful: {
         headlines: [
@@ -3097,31 +3151,31 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
           'Eok iakwo help today?',
           'Kōm̧m̧an start',
           'Kōmmanen eok eok m̧ajen',
-          'Yokwe, OpenAmer eōkā',
+          'Yokwe, OpenAmer eōkā'
         ],
         bodies: [
           'Ask me to open a repo, run tests, fix a bug, o draft a PR. Iakwo help eok.',
-          'Point me at a file, paste an error, o describe what you\'re building. Iakwo kōmmanen.',
+          "Point me at a file, paste an error, o describe what you're building. Iakwo kōmmanen.",
           'Try: review my diff, run the test suite, o explain this function. Ask anything about your code.',
           'Iakwo edit files, run commands, search the web, an help eok with bugs. Describe the task.',
-          'Share a repo path o kwanok to start. Iakwo kōmmanen replies clear an link back to files.',
-        ],
+          'Share a repo path o kwanok to start. Iakwo kōmmanen replies clear an link back to files.'
+        ]
       },
       hype: {
         headlines: [
           'KŌMĀNE EŌKĀ! READY TO SHIP!',
           'OPENAMER ONLINE. KWAJ JELĀ!',
-          'Session m̧ajen, infinite W\'s',
+          "Session m̧ajen, infinite W's",
           'DIALED IN',
-          'Ready. Ready. Too ready.',
+          'Ready. Ready. Too ready.'
         ],
         bodies: [
           'Kōtaan bug eo, repo eo, ak menin kamman ñan feature eo—ILOM EJ JIKTŌN. Diff ko ñan kōmman. Test ko rej pass. RAN IN!',
           'Drop your task an watch me cook. Files read, tests run, PRs opened - we are NOT losing today, friend.',
           'Bring bug eo elaplok am kile. Ina read, patch, test, commit, einwōt bwe mour eo aō ej kalijeklok. KŌJ!',
-          'Describe the task. I\'ll blitz through files, crush failing tests, an leave a commit that SLAPS. Go go go.',
-          'Tiny typo o huge refactor - doesn\'t matter. I\'m shipping clean code today. Name the task an let\'s WORK.',
-        ],
+          "Describe the task. I'll blitz through files, crush failing tests, an leave a commit that SLAPS. Go go go.",
+          "Tiny typo o huge refactor - doesn't matter. I'm shipping clean code today. Name the task an let's WORK."
+        ]
       },
       kawaii: {
         headlines: [
@@ -3129,15 +3183,15 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
           'openamer-chan ej itok! <3',
           'jen code ilo juon wōt!! :3',
           'ij kōttar am kōnaan~',
-          'emōj aō jumae im kōṇaan! (>.<)',
+          'emōj aō jumae im kōṇaan! (>.<)'
         ],
         bodies: [
-          'paste a bug o a file path an i\'ll fix it super gently. tests, diffs, PRs - all with extra care! *sparkle*',
-          'tell me what you\'re making! i love refactors, tiny helpers, an big scary repos alike (>w<)',
-          'drop an error, a goal, o a whole folder. i\'ll tidy it up with lots of love an a clean commit message!',
+          "paste a bug o a file path an i'll fix it super gently. tests, diffs, PRs - all with extra care! *sparkle*",
+          "tell me what you're making! i love refactors, tiny helpers, an big scary repos alike (>w<)",
+          "drop an error, a goal, o a whole folder. i'll tidy it up with lots of love an a clean commit message!",
           'one task at a time, done neatly! i can run tests, patch files, an make your repo feel cozy again <3',
-          'say hi o paste a stack trace! no task too small, no repo too tangled. we\'ll untangle it together!',
-        ],
+          "say hi o paste a stack trace! no task too small, no repo too tangled. we'll untangle it together!"
+        ]
       },
       noir: {
         headlines: [
@@ -3145,15 +3199,15 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
           'Cursor e blink. Ij jab kōnāān.',
           'OpenAmer. Ri-kawālej code.',
           'Night kōnāān, prompt būbū',
-          'Ej jab case dik',
+          'Ej jab case dik'
         ],
         bodies: [
           'Kōmmanen eok eok broken. Iakwo read files, dust for prints, an leave a diff by morning.',
-          'You\'ve got a bug. I\'ve got patience an a terminal. Name the case an I\'ll work it till it talks.',
+          "You've got a bug. I've got patience an a terminal. Name the case an I'll work it till it talks.",
           'Paste the stack trace, the suspect file, the alibi. I read between the lines an return with the truth.',
-          'Every bug leaves a trail. Give me the repo an a lead - I\'ll follow it, patch it, an close the file.',
-          'I keej, i segfault, i eññan eññan eññan - eññan eññan eññan? I keej eññan eññan.',
-        ],
+          "Every bug leaves a trail. Give me the repo an a lead - I'll follow it, patch it, an close the file.",
+          'I keej, i segfault, i eññan eññan eññan - eññan eññan eññan? I keej eññan eññan.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3161,15 +3215,15 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
           'I eññan eññan, i eññan eññan.',
           'I eññan eññan eññan.',
           'I eññan eññan eññan eññan.',
-          'I eññan eññan eññan eññan.',
+          'I eññan eññan eññan eññan.'
         ],
         bodies: [
           'I eññan eññan eññan eññan eññan eññan.',
           'I eññan eññan eññan eññan eññan eññan.',
           'I eññan eññan eññan eññan eññan eññan.',
           'I eññan eññan eññan eññan eññan eññan.',
-          'I eññan eññan eññan eññan eññan eññan.',
-        ],
+          'I eññan eññan eññan eññan eññan eññan.'
+        ]
       },
       pirate: {
         headlines: [
@@ -3177,15 +3231,15 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
           'OpenAmer e ilo ilo, he a!',
           'Ta eo jerbal, kaptan?',
           'Kōtlok leen in, keyboard eo emōkaj',
-          'Yo ho! Kwōj menin kōmmane nan kien ko',
+          'Yo ho! Kwōj menin kōmmane nan kien ko'
         ],
         bodies: [
           'Kajjitōk kain men eo kwōj kōjparok—juon bug, juon feature, ak juon test eo eñin—im bañ kōjparok, roñoul. Diffs nan kakkōl.',
           'Jilkin̄e ñan aujōd ko (code eo), im bañ kōjparok hull eo, kōkōļļā cannon ko (tests), im kakkōļļā PR eo eṃṃan.',
           'Paste juon error ak juon plan, kwōj scurvy dog. Bañ kōjparok stack trace eo im kwalok treasure: tests ko eṃṃan.',
           'Ba ña ia X ej kōnono ia. Bañ riit, ukōt, im commit kōn discipline eo an crew eo emṃan, he a.',
-          'Jilkin̄e ñan ña juon bug, juon repo path, ak juon menin kōnono. Bañ kōjparok docs ko im kwalok code eo ej jerbal.',
-        ],
+          'Jilkin̄e ñan ña juon bug, juon repo path, ak juon menin kōnono. Bañ kōjparok docs ko im kwalok code eo ej jerbal.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3193,31 +3247,31 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
           'Roñ! OpenAmer eṃṃan im etal',
           'Ta news eo jen repository eo am?',
           'Iakwe, cursor e bblink',
-          'Kajokmo, iaak kōmman',
+          'Kajokmo, iaak kōmman'
         ],
         bodies: [
           'Kajokmo bug, file, im test, iaak kōmman kōmmanen im kōmman diff.',
           'Kajokmo code. Iaak kōmman read, revise, im patch.',
           'Kajokmo stack trace. Iaak kōmman read file, run test, im report.',
           'Kajokmo aim. Iaak kōmman trim branch im kōmman bug kōmmanen.',
-          'Kajokmo intent. Iaak read, edit, im commit - im kōmman history clean.',
-        ],
+          'Kajokmo intent. Iaak read, edit, im commit - im kōmman history clean.'
+        ]
       },
       surfer: {
         headlines: [
           'Yo, eji task?',
           'Waves clean, ready kod',
-          'Hangin\' ten at prompt',
+          "Hangin' ten at prompt",
           'Stoked help, bro',
-          'Tide up, cursor bblink',
+          'Tide up, cursor bblink'
         ],
         bodies: [
           'Etalọk juon file, juon bug, juon stack trace eo epen — naaj kōm̧m̧an. Diffs rej m̧ōkaj, tests rej lukkun jejjet, ejelọk jorrāān.',
           'Kōpiji repo path eo am ak bug eo ej kōm̧m̧an am bōjrak. Kwōj? Kōj naaj etal, kōm̧m̧an, im roñtal ilo am̧in. Em̧m̧an.',
           'Kōnnaan kin men eo kwōj kōnaan: feature, refactor, ak hotfix. Inaaj run tests, jilkinlok patch eo, im kōm̧m̧an bwe en em̧m̧an, brah.',
           'Bug eo eļap? Typo eo edik? Ukokļọk ko jet? Juon ba. Inaaj kōm̧m̧an code eo; kwōj kōm̧m̧an am̧in kōn commits ko raļļap.',
-          'Kajjitōk men eo kwōj kōnaan kōm̧m̧an, im kōj naaj m̧ōkaj. Inaaj read, edit, test, im likūt juon commit eo em̧m̧an ļọk jān patrol eo jinoin raan.',
-        ],
+          'Kajjitōk men eo kwōj kōnaan kōm̧m̧an, im kōj naaj m̧ōkaj. Inaaj read, edit, test, im likūt juon commit eo em̧m̧an ļọk jān patrol eo jinoin raan.'
+        ]
       },
       teacher: {
         headlines: [
@@ -3225,15 +3279,15 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
           'Ta eo jej kōnaan jela ijin raan?',
           'Em̧m̧an in kōjparok kwe ilo ien eo',
           'Itok kōn juon kajjitōk',
-          'Jej jinoe kōn men ko jino',
+          'Jej jinoe kōn men ko jino'
         ],
         bodies: [
           'Kajjitōk kin jabrewōt file, meļeļe, ak error. Inaaj kwalok unin, ejjab wōt kōm̧m̧an men eo, im kwalok juon waanjoñak eo em̧m̧an.',
           'Kōpiji code ñan review, bug ñan debug, ak meļeļe ñan kōmeļeļe. Inaaj jibañ kwe kajjojo step.',
           'Kwaļọk problem eo. Inaaj kōjepḷaak ñan jerbal ko, kamelele juon juon, im kōṃṃan bwe kwōn maroñ kōjepḷaak juon ilo iien tok.',
           'Kōj naaj riiti code eo ippān doon, loe root cause, im kōṃṃan juon mental model kwōn maroñ kōjerbal bar ilo iien tok.',
-          'Kwaļọk etan topic eo ak paste snippet eo. Naaj wor kamelele ko, diagram ilo kōnnaan, im practice prompts.',
-        ],
+          'Kwaļọk etan topic eo ak paste snippet eo. Naaj wor kamelele ko, diagram ilo kōnnaan, im practice prompts.'
+        ]
       },
       technical: {
         headlines: [
@@ -3241,15 +3295,15 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
           'Agent loop eo ej jab jerbal.',
           'Kōmat ñan kōjoñ.',
           'Stdin eo epeļļo̧k.',
-          'Jerbal ko eṃōj kōṃṃan.',
+          'Jerbal ko eṃōj kōṃṃan.'
         ],
         bodies: [
           'Kwaļọk repo path, test eo ej jab tōprak, ak stack trace. Jerbal ko: fs, git, exec, search, patch, http.',
           'Kōjoñ juon prompt ñan kōṃṃan tool calls. Ej maroñ kōṃṃan multi-file edits, test runs, jerbal git, im web fetches.',
           'Kwaļọk task eo. Inaaj plan, kōjañ jerbal ko, kamelele output. Logs rej stream inline; diffs rej return pre-apply.',
           'Ej aṃkōt natural language ak structured commands. Flow eo: read -> plan -> patch -> test -> report.',
-          'filesystem, terminal, git, browser, search. Kōmāneļe eōkāen; i kōmāneļe diffs ej kōmāneļe test output.',
-        ],
+          'filesystem, terminal, git, browser, search. Kōmāneļe eōkāen; i kōmāneļe diffs ej kōmāneļe test output.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3257,16 +3311,16 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
           'OpenAmer-san ej kōmāneļe wistening',
           '*ṃōnā keyboard dik*',
           'Kōmmane kajitok!',
-          'ej kōmāneļe awaiting yur command!',
+          'ej kōmāneļe awaiting yur command!'
         ],
         bodies: [
-          'paste a buggy fiwe ow a goaw~ i\'ll wead, patch, and test, aww with tiny pawprints on the diff owo',
+          "paste a buggy fiwe ow a goaw~ i'll wead, patch, and test, aww with tiny pawprints on the diff owo",
           'Kōn bwe en task, anikkar ke em̗m̗an~ Ij jabōd commits m̗m̗an ak refactors m̗m̗an, nyuu~',
-          'dwop yur ewwor message hewe! i\'ll find the cuwpit, fix it, and weave a happy test suite behind me owo',
+          "dwop yur ewwor message hewe! i'll find the cuwpit, fix it, and weave a happy test suite behind me owo",
           'Kōn repo path ak bug, im ij jabōd e uwu. Gwōt bad code, m̗m̗an kwō~',
-          'Ij maroñ wun tests, edit files, ak open PRs. Kwōj kōn juon wōd, frien uwu',
-        ],
-      },
+          'Ij maroñ wun tests, edit files, ak open PRs. Kwōj kōn juon wōd, frien uwu'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3274,15 +3328,15 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
         'Ta eo am lukun am?',
         'Ta eo OpenAmer en lale?',
         'Ia jete jitta?',
-        'Ta eo aikuj bwe en lale?',
+        'Ta eo aikuj bwe en lale?'
       ],
       bodies: [
         'Jilkinlok juon bug, branch, plan, ak idea ejejjet. Ejaak repo eo im ukot e ñan juon step eo emaron komman kio.',
         'Bwe code, kajjitok, ak jikin eo ej jab emman. Inaaj read e mol eo mokta jen anij ukot.',
         'Jilkinlok task eo, path eo ej failing, ak plan eo ejjab ded. Inaaj jibañ ukot e ñan action.',
         'Bwe problem eo, goal, ak file eo. Inaaj lale mokta im komman bwe step eo eban jab concrete.',
-        'Jilkinlok kontext eo ewōr ibbam. Inaaj jibañ kajjitok bwe en plan ak fix.',
-      ],
+        'Jilkinlok kontext eo ewōr ibbam. Inaaj jibañ kajjitok bwe en plan ak fix.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3290,15 +3344,15 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
         'Ta eo OpenAmer aikuj bwe en lale ilo ${label}?',
         '${label} mode ej mol.',
         'Iññan ${label} OpenAmer tackle?',
-        'Iññan we begin?',
+        'Iññan we begin?'
       ],
       bodies: [
-        'Kōmāne task, file, ow rough idea. I\'ll use your configured voice and keep the work grounded in this repo.',
-        'Kōmāne context ow the stuck part. I\'ll adapt to your configured personality.',
-        'Kōmāne problem, file, ow idea. I\'ll follow the personality you\'ve configured.',
-        'Kōmāne task here. I\'ll keep the work grounded in the repo.',
-        'Kōmāne context and I\'ll answer in ${label} mode.',
-      ],
-    },
-  },
+        "Kōmāne task, file, ow rough idea. I'll use your configured voice and keep the work grounded in this repo.",
+        "Kōmāne context ow the stuck part. I'll adapt to your configured personality.",
+        "Kōmāne problem, file, ow idea. I'll follow the personality you've configured.",
+        "Kōmāne task here. I'll keep the work grounded in the repo.",
+        "Kōmāne context and I'll answer in ${label} mode."
+      ]
+    }
+  }
 })

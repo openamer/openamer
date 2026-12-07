@@ -12,10 +12,11 @@ export const so = defineLocale({
       kinds: {
         bundled: 'la qaybiyey',
         disk: 'disk ahaan',
-        runtime: 'wakhtiga',
+        runtime: 'wakhtiga'
       },
       title: 'Farsamooyinka Desktop',
-      blurb: 'Farsamooyinka UI ee lagu shubay app-kan — la xidho laabta dhismaha, ama la tuuro folder-ka desktop-plugins (oo ay ku jiraan kuwa OpenAmer qoray). Markaad joojiso, farsamadu waxay si toos ah u soo baxdaa, waana ku sii socotaa dib u boodhitaanka.',
+      blurb:
+        'Farsamooyinka UI ee lagu shubay app-kan — la xidho laabta dhismaha, ama la tuuro folder-ka desktop-plugins (oo ay ku jiraan kuwa OpenAmer qoray). Markaad joojiso, farsamadu waxay si toos ah u soo baxdaa, waana ku sii socotaa dib u boodhitaanka.',
       openFolder: 'Fur farsamooyinka',
       rescan: 'Eeg mar kale',
       reveal: 'Muuj faylka maamulka',
@@ -23,48 +24,50 @@ export const so = defineLocale({
       disable: 'Jooji',
       failed: 'Guuldarro',
       count: n => `${n} la rakibay`,
-      manage: 'Maamul pluginnada agentka',
+      manage: 'Maamul pluginnada agentka'
     },
     notifications: {
       title: 'Ogeysiis',
-      intro: 'Ogeysiisyada asaasiga ah ee deegaanka, kala go\'a in-app toasts. Kuwani waa kuwa qalabka gaarka ah — mid kastaa wuxuu haystaa isbeddelo kii.',
+      intro:
+        "Ogeysiisyada asaasiga ah ee deegaanka, kala go'a in-app toasts. Kuwani waa kuwa qalabka gaarka ah — mid kastaa wuxuu haystaa isbeddelo kii.",
       enableAll: 'Rori ogeysiis',
       enableAllDesc: 'Badbaadiye. Jooji tan si aad uga xayuusato ogeysiis kasta ee hoose.',
       focusedHint: 'Ogeysiisaha dhammaystirka waxay u dhacaan oo kaliya marka OpenAmer background ah tahay.',
       kinds: {
         approval: {
           label: 'Waa la raadinayaa oggolaansho',
-          description: 'Amar waa sugaya inaad oggolaato ama diidato.',
+          description: 'Amar waa sugaya inaad oggolaato ama diidato.'
         },
         input: {
           label: 'Waa la baahan yahay gelin',
-          description: 'OpenAmer wuxuu weydiiyay su\'aal ama wuxuu u baahan yahay erejjaan ama sir.',
+          description: "OpenAmer wuxuu weydiiyay su'aal ama wuxuu u baahan yahay erejjaan ama sir."
         },
         turnDone: {
           label: 'Jawaabta diyaar',
-          description: 'Wakhtigii dhamaaday marka OpenAmer background ahaa.',
+          description: 'Wakhtigii dhamaaday marka OpenAmer background ahaa.'
         },
         turnError: {
           label: 'Turn-ku wuu khaladay.',
-          description: 'Wakhtigii wuu ku dhamaaday qalad.',
+          description: 'Wakhtigii wuu ku dhamaaday qalad.'
         },
         backgroundDone: {
           label: 'Hawlgalka background-ku wuu dhammaystay.',
-          description: 'Amar badhtarka background ah wuxuu dhammaystay.',
+          description: 'Amar badhtarka background ah wuxuu dhammaystay.'
         },
         credits: {
           label: 'Ogeysiisaha deymaha',
-          description: 'Gelitaanka deymaha waa joojiyey ama la soo celiyey.',
-        },
+          description: 'Gelitaanka deymaha waa joojiyey ama la soo celiyey.'
+        }
       },
       test: 'Dir ogeysiis tijaabiye',
       testTitle: 'OpenAmer',
       testBody: 'Ogeysiisyadu waa shaqaynaysaa.',
-      testSent: 'Test waa diray. Haddii wax uusan soo muuqin, hubi permissions-ka ogeysiiska ee OS-ka iyo Focus/Do Not Disturb.',
+      testSent:
+        'Test waa diray. Haddii wax uusan soo muuqin, hubi permissions-ka ogeysiiska ee OS-ka iyo Focus/Do Not Disturb.',
       testUnsupported: 'Nidaamkani ma taageero ogeysiisaha asaasiga ah.',
       completionSoundTitle: 'Codka Dhammaystirka',
       completionSoundDesc: 'Wuxuu ciyaaraa marka turn-ka agent dhammaystirto. Dooro preset iyo preview halkan.',
-      completionSoundPreview: 'Tixgeli',
+      completionSoundPreview: 'Tixgeli'
     },
     sections: {
       model: 'Nooc',
@@ -74,7 +77,7 @@ export const so = defineLocale({
       safety: 'Badbaado',
       memory: 'Xusuus & Macnaha',
       voice: 'Cod',
-      advanced: 'Horumar Dheeri ah',
+      advanced: 'Horumar Dheeri ah'
     },
     searchPlaceholder: {
       about: 'Ku Saabsan OpenAmer Desktop',
@@ -82,12 +85,14 @@ export const so = defineLocale({
       gateway: 'Xiriirka Gateway...',
       keys: 'API furaal raadso...',
       mcp: 'MCP servers raadso...',
-      sessions: 'Session-ka la kaydiyay raadso...',
+      sessions: 'Session-ka la kaydiyay raadso...'
     },
     appearance: {
       pet: {
-        intro: 'Qaado mascot animated ah oo uu daba tago app-ka oo uu falceliyaa waxa OpenAmer qabanaya — is socdo marka tools-ku shaqeeyaan, is farxad geliyo marka guul dhacdo, is dembaabay marka khalad dhacdo.',
-        restartHint: 'Pets waxay u baahan yihiin dib u bilaab cusub — app-ka running-ka wuxuu bilaabmay ka hor intaas feature-kan la addeyn. Joog oo fur OpenAmer, markaas ka noqo halkan.',
+        intro:
+          'Qaado mascot animated ah oo uu daba tago app-ka oo uu falceliyaa waxa OpenAmer qabanaya — is socdo marka tools-ku shaqeeyaan, is farxad geliyo marka guul dhacdo, is dembaabay marka khalad dhacdo.',
+        restartHint:
+          'Pets waxay u baahan yihiin dib u bilaab cusub — app-ka running-ka wuxuu bilaabmay ka hor intaas feature-kan la addeyn. Joog oo fur OpenAmer, markaas ka noqo halkan.',
         on: 'Wax qab',
         off: 'Wax aan qab',
         scaleTitle: 'Cabbir',
@@ -120,21 +125,24 @@ export const so = defineLocale({
         adoptFailed: slug => `Lama korsan karin ${slug}`,
         uninstallFailed: slug => `Lama ka saari karin ${slug}`,
         renameFailed: slug => `Lama magac beddeli karin ${slug}`,
-        exportFailed: slug => `Lama dhoofin karin ${slug}`,
+        exportFailed: slug => `Lama dhoofin karin ${slug}`
       },
       title: 'Muuqaalka',
-      intro: 'Kuwani waa doorashada muuqaalka ee desktop-ka. Qaabka wuxuu xakameeyaa iftiinka; mawduuca wuxuu xakameeyaa midabada accent-ka iyo qaabka dhinaca hadalka.',
+      intro:
+        'Kuwani waa doorashada muuqaalka ee desktop-ka. Qaabka wuxuu xakameeyaa iftiinka; mawduuca wuxuu xakameeyaa midabada accent-ka iyo qaabka dhinaca hadalka.',
       colorMode: 'Qaabka midabka',
-      colorModeDesc: 'Dooro qaab go\'an ama u ogolow OpenAmer inuu raaco dabaaldeggaaga nidaamka.',
+      colorModeDesc: "Dooro qaab go'an ama u ogolow OpenAmer inuu raaco dabaaldeggaaga nidaamka.",
       toolViewTitle: 'Qaabka qalabka ee la soo bandhigo',
-      toolViewDesc: 'Badeecada wuxuu qariyaa qalabka qarsoon; Farsamada wuxuu muujiyaa dhammaan gelinta iyo berrithaada.',
+      toolViewDesc:
+        'Badeecada wuxuu qariyaa qalabka qarsoon; Farsamada wuxuu muujiyaa dhammaan gelinta iyo berrithaada.',
       uiScaleTitle: 'Qaabka UI',
       translucencyTitle: 'Qaabka faylka ee qarsoon',
       translucencyDesc: 'Arag desktop-ka adigoo dhan faylka ku arkaya. Kaliya macOS iyo Windows.',
       backdropTitle: 'Meesha hadalka',
       backdropDesc: 'Sawirka dhuuban ee dhinaca wicitaanka.',
       embedsTitle: 'Qurxinta gudaha',
-      embedsDesc: 'Qurxinta faanta waxay ka soo qayb qaataan boosaska saddexaad (YouTube, X, …). Weydii wuxuu muujiyaa meel dhufasho ilaa aad u oggolaato mid kasta; Had iyo jeer wuxuu iyaga ku qasbaa si otomaatig ah; La wuxuu ilaaliyaa link-ka fudud.',
+      embedsDesc:
+        'Qurxinta faanta waxay ka soo qayb qaataan boosaska saddexaad (YouTube, X, …). Weydii wuxuu muujiyaa meel dhufasho ilaa aad u oggolaato mid kasta; Had iyo jeer wuxuu iyaga ku qasbaa si otomaatig ah; La wuxuu ilaaliyaa link-ka fudud.',
       embedsAsk: 'Weydii',
       embedsAlways: 'Had iyo jeer',
       embedsOff: 'La',
@@ -145,17 +153,20 @@ export const so = defineLocale({
       themeTitle: 'Mawduuc',
       themeDesc: 'Palateyda desktop-ka oo kaliya. Qaabka la doortay waa lagu dhawaaqaa.',
       installTitle: 'Soo daj from VS Code',
-      installDesc: 'Ku dur duragga extension-ka Marketplace (tusaale. dracula-theme.theme-dracula) si aad u beddesho mawduuca midabka desktop-ka.',
+      installDesc:
+        'Ku dur duragga extension-ka Marketplace (tusaale. dracula-theme.theme-dracula) si aad u beddesho mawduuca midabka desktop-ka.',
       installButton: 'Soo daj',
       installing: 'Soo dajaya…',
       installError: 'Ma awoodin in la soo dajiyo mawduucaas.',
       removeTheme: 'Tirtir mawduuca',
       importedBadge: 'La soo dajiyay',
-      uiScaleDesc: (percent: number) => `Waxay cabbirka qoraalka iyo kontaroolada u beddelaa appka oo dhan. Cmd/Ctrl +, - iyo 0 sidoo kale wuu shaqeeyaa. Hadda: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `Waxay cabbirka qoraalka iyo kontaroolada u beddelaa appka oo dhan. Cmd/Ctrl +, - iyo 0 sidoo kale wuu shaqeeyaa. Hadda: ${percent}%.`,
       embedsReset: (count: number) => `Dib u deji ${count} la oggol yahay ${count === 1 ? 'service' : 'services'}`,
-      themeProfileNote: profile => `Waxaa loo kaydiyay profile-ka ${profile} — profile kastaa wuxuu hayaa mawduuqiisa u gaar ah.`,
+      themeProfileNote: profile =>
+        `Waxaa loo kaydiyay profile-ka ${profile} — profile kastaa wuxuu hayaa mawduuqiisa u gaar ah.`,
       installPlaceholder: 'daabacaha.kordhinta',
-      installed: name => `La rakibay “${name}”.`,
+      installed: name => `La rakibay “${name}”.`
     },
     about: {
       versionUnavailable: 'Nooca ma heli karo',
@@ -167,36 +178,38 @@ export const so = defineLocale({
       releaseNotes: 'Qoraalka sida cusub',
       onLatest: 'Waxaad ku jirtaa nooca ugu dambaysa.',
       installing: 'Cusboonaysi waa la rakibayay hadda.',
-      cantUpdate: 'Bini\'adan waxay ku dari kartaa cusboonaysi ka soo horay u dhexdeeda app-ka.',
+      cantUpdate: "Bini'adan waxay ku dari kartaa cusboonaysi ka soo horay u dhexdeeda app-ka.",
       cantReach: 'Waxaan ku guuldarreystay inaan gaadho server-ka cusboonaysiga.',
       tapCheck: 'Taab "Hubi hadda" si aad u raadiso cusboonaysiin.',
       justNowSuffix: '· hadda dhaw',
       automaticUpdates: 'Cusboonaysiin automatic ah',
-      automaticUpdatesDesc: 'OpenAmer waxay hubisaa cusboonaysiin si automatic ah background-ka oo waxay kuu sheegtaa marka mid diyaar ay tahay.',
+      automaticUpdatesDesc:
+        'OpenAmer waxay hubisaa cusboonaysiin si automatic ah background-ka oo waxay kuu sheegtaa marka mid diyaar ay tahay.',
       never: 'Iyo midna',
       justNow: 'hadda dhaw',
       heading: 'OpenAmer Desktop',
       version: value => `Nooca ${value}`,
-      updateReady: count => `Cusboonaysiin cusub ayaa diyaar ah (wax-ka-beddelka ${count} ee ${count === 1 ? '' : 's'} ayaa ku jira).`,
+      updateReady: count =>
+        `Cusboonaysiin cusub ayaa diyaar ah (wax-ka-beddelka ${count} ee ${count === 1 ? '' : 's'} ayaa ku jira).`,
       lastChecked: age => `Markii ugu dambaysay ee la hubiyay ${age}`,
       branchCommit: (branch, commit) => `Laanta ${branch} · Commit-ka ${commit}`,
       minAgo: count => `${count} daqiiqo ka hor`,
       hoursAgo: count => `${count} saacadood ka hor`,
-      daysAgo: count => `${count} maalmood ka hor`,
+      daysAgo: count => `${count} maalmood ka hor`
     },
     modeOptions: {
       light: {
         label: 'Ifiin',
-        description: 'Ifiin dhisaasaha',
+        description: 'Ifiin dhisaasaha'
       },
       dark: {
         label: 'Madow',
-        description: 'Qaabka shaqo ee aan qorraxdu iftiin',
+        description: 'Qaabka shaqo ee aan qorraxdu iftiin'
       },
       system: {
         label: 'Nidaam',
-        description: 'Raac muuqaalka nidaamka',
-      },
+        description: 'Raac muuqaalka nidaamka'
+      }
     },
     closeSettings: 'Xir beddelka',
     exportConfig: 'Soo saar dhexdhexaadka',
@@ -220,13 +233,13 @@ export const so = defineLocale({
       billing: 'Xisaabinta',
       notifications: 'Ogeysiisyo',
       plugins: 'Farsamooyinka',
-      mcp: 'MCP',
+      mcp: 'MCP'
     },
     config: {
       none: 'Xumaan',
       noneParen: '(Xumaan)',
       builtinOnly: 'Gudaha keliya',
-      notSet: 'Ma go\'aansan',
+      notSet: "Ma go'aansan",
       commaSeparated: 'Qiyaasaha kala qaybsan',
       loading: 'Wada qalay config-ka OpenAmer...',
       emptyTitle: 'Ma waxba qaban',
@@ -236,7 +249,7 @@ export const so = defineLocale({
       imported: 'Config soo gudbay',
       invalidJson: 'JSON config aan ahayn mid sax ah',
       keepAwakeTitle: 'Hagaaji kombiyuutarka',
-      keepAwakeDesc: 'Jooji mashquulkan si uu muddo dheer ama habeenkii u sii socdo. Display-ku wali wuu dhimi karaa.',
+      keepAwakeDesc: 'Jooji mashquulkan si uu muddo dheer ama habeenkii u sii socdo. Display-ku wali wuu dhimi karaa.'
     },
     credentials: {
       pasteKey: 'Dib u dhiib key',
@@ -246,7 +259,7 @@ export const so = defineLocale({
       remove: 'Tirtir',
       getKey: 'Soo qaad key',
       saving: 'Waa kaydinaya',
-      pasteLabelKey: label => `Ku dheji furaha ${label}`,
+      pasteLabelKey: label => `Ku dheji furaha ${label}`
     },
     envActions: {
       credentialActions: 'Falcelinta xogta',
@@ -257,7 +270,7 @@ export const so = defineLocale({
       replace: 'Badal',
       set: 'Deji',
       clear: 'Nadiif',
-      actionsFor: label => `Falalka ${label}`,
+      actionsFor: label => `Falalka ${label}`
     },
     gateway: {
       loading: 'Wada qalay settings-ka gateway...',
@@ -265,19 +278,25 @@ export const so = defineLocale({
       unavailableDesc: 'Bridge-ka desktop IPC gateway settings-ka ma muuqan.',
       title: 'Gateway Xiriir',
       envOverride: 'Ku celcelinta env',
-      intro: 'OpenAmer Desktop waxay bilaabataa gateway-ka deegaanka ee caadiga ah. Isticmaal gateway dheer marka aad rabto in app-ku xakameeyo backend-ka OpenAmer ee hadda running ah ee machine kale ama u dhexeeya trusted proxy. Dooro profile hoos si uu u helo host-ka dheer ee u gaar ah.',
+      intro:
+        'OpenAmer Desktop waxay bilaabataa gateway-ka deegaanka ee caadiga ah. Isticmaal gateway dheer marka aad rabto in app-ku xakameeyo backend-ka OpenAmer ee hadda running ah ee machine kale ama u dhexeeya trusted proxy. Dooro profile hoos si uu u helo host-ka dheer ee u gaar ah.',
       appliesTo: 'Waxaa la xidhiidha',
       allProfiles: 'Dhamaan profiles',
       defaultConnection: 'Xiriir caadi ah oo loogu talagalay dhammaan profiles-ka aan override u lahayn.',
       envOverrideTitle: 'Variable-ka deegaanka waxay xakameeyaan session-kan desktop.',
-      envOverrideDesc: 'Aan dejin OPENAMER_DESKTOP_REMOTE_URL iyo OPENAMER_DESKTOP_REMOTE_TOKEN si aad u isticmaasho setting-ka kaydka ah ee hoos.',
+      envOverrideDesc:
+        'Aan dejin OPENAMER_DESKTOP_REMOTE_URL iyo OPENAMER_DESKTOP_REMOTE_TOKEN si aad u isticmaasho setting-ka kaydka ah ee hoos.',
       signOut: 'Baxo',
       authTitle: 'Xaqiijin',
-      authSignedInPassword: 'Gateway-ku wuxuu isticmaalaa isticmaal-xeeb iyo erej-siriye. Waxaad isku xidhan tahay; isku xirka wuu cusboonaysiiyaa isla markiiba.',
-      authSignedInOauth: 'Gateway-ku wuxuu isticmaalaa OAuth. Waxaad isku xidhan tahay; isku xirka wuu cusboonaysiiyaa isla markiiba.',
-      authNeedsPassword: 'Gateway-ku wuxuu isticmaalaa isticmaal-xeeb iyo erej-siriye. Geli magaca isticmaal-xeeb iyo erej-siriye si app-kan desktop loo oggolaado.',
+      authSignedInPassword:
+        'Gateway-ku wuxuu isticmaalaa isticmaal-xeeb iyo erej-siriye. Waxaad isku xidhan tahay; isku xirka wuu cusboonaysiiyaa isla markiiba.',
+      authSignedInOauth:
+        'Gateway-ku wuxuu isticmaalaa OAuth. Waxaad isku xidhan tahay; isku xirka wuu cusboonaysiiyaa isla markiiba.',
+      authNeedsPassword:
+        'Gateway-ku wuxuu isticmaalaa isticmaal-xeeb iyo erej-siriye. Geli magaca isticmaal-xeeb iyo erej-siriye si app-kan desktop loo oggolaado.',
       tokenTitle: 'Token-ka isku xirka',
-      tokenDesc: 'Token-ka isku xirka ee dashboard-ka loo isticmaalayay REST iyo WebSocket. Hidde bannaan si aad token-ka keydi keydiso.',
+      tokenDesc:
+        'Token-ka isku xirka ee dashboard-ka loo isticmaalayay REST iyo WebSocket. Hidde bannaan si aad token-ka keydi keydiso.',
       savedToken: 'keydi',
       pasteSessionToken: 'Colle token-ka isku xirka',
       testRemote: 'Test dhow',
@@ -306,7 +325,8 @@ export const so = defineLocale({
       applyFailed: 'Ma awoodin in gateway settings la apply.',
       saveFailed: 'Ma awoodin in gateway settings keydi.',
       sshTitle: 'Ku xir SSH',
-      sshDesc: 'OpenAmer waxaa la bilaabay remote SSH oo tunneled ah ilaa app-kan — waxba aynaan bilaabin ama aynaan u furfurnin. Wajib in SSH key-based shaqeyso host-ka.',
+      sshDesc:
+        'OpenAmer waxaa la bilaabay remote SSH oo tunneled ah ilaa app-kan — waxba aynaan bilaabin ama aynaan u furfurnin. Wajib in SSH key-based shaqeyso host-ka.',
       sshTrustHint: 'Host key-ka ugu horreeya waa la aaminayaa oo la xafiday; isbeddelada dambe waa la diidi doonaa.',
       sshHostTitle: 'Saldhig',
       sshHostDesc: 'user@host, ama Host alias from ~/.ssh/config.',
@@ -318,7 +338,8 @@ export const so = defineLocale({
       inheritDesc: 'Waxtar dhimpeyda profile-kan oo tirtir, isticmaal xiriirka default.',
       remoteTitle: 'Gateway dhowaan',
       remoteDesc: 'Xir desktop shell-kan si remote OpenAmer backend.',
-      remoteAuthHint: 'Hosted gateways waxay isticmaalaan OAuth ama username iyo password; self-hosted qaar waxay isticmaalaan session token.',
+      remoteAuthHint:
+        'Hosted gateways waxay isticmaalaan OAuth ama username iyo password; self-hosted qaar waxay isticmaalaan session token.',
       cloudDesc: 'Gal hal mar si OpenAmer Cloud oo dooro agents account-kaaga — ma jiro URL lagu qasbi karo.',
       cloudSignIn: 'Gal si OpenAmer Cloud',
       cloudSignedIn: 'Waxaad galay si OpenAmer Cloud',
@@ -332,7 +353,7 @@ export const so = defineLocale({
       cloudNoAgents: {
         before: 'Ma helin agabbarada account-kan. Samee mid in the \nOpenAmer portal\n, markaas cusboonaysi.',
         linkText: 'OpenAmer bogga',
-        after: ', markaas cusboonaysi.',
+        after: ', markaas cusboonaysi.'
       },
       cloudRefresh: 'Cusboonaysi',
       cloudConnect: 'Xir',
@@ -345,9 +366,11 @@ export const so = defineLocale({
       cloudConnectedTitle: 'Xidhan',
       cloudConnectedPill: 'Xidhan',
       remoteUrlTitle: 'URL dhowaan',
-      remoteUrlDesc: 'Base URL for the remote dashboard backend. Path prefixes waa la taageeraa, for example /openamer.',
+      remoteUrlDesc:
+        'Base URL for the remote dashboard backend. Path prefixes waa la taageeraa, for example /openamer.',
       probing: 'Hubin sida gateway-kan u hubinayo…',
-      probeError: 'Ma awoodin in la gaaro gateway-kan yet. Hubi URL — habka hubinta wuxuu soo bixi doonaa marka uu jawaabo.',
+      probeError:
+        'Ma awoodin in la gaaro gateway-kan yet. Hubi URL — habka hubinta wuxuu soo bixi doonaa marka uu jawaabo.',
       signedIn: 'Waxaad galay tahay',
       signIn: 'Gal',
       sshHostPickTitle: 'Jiro',
@@ -367,14 +390,19 @@ export const so = defineLocale({
       sshButtonsHint: 'Kaydku waxay ku shaqeysaa markii ugu xiga la fureeyo. Isku xirku wuxuu isku xiraa hadda.',
       sshIncompleteHost: 'Geli SSH jiro ka hor intaadan isku xirin.',
       sshErrUnreachable: 'Ma awoodin inaad ku gaadho SSH. Hubi jiro, port, iyo shabakadaada.',
-      sshErrAuth: 'SSH isku xirna ayaa ka fashilantay. Fur faylkaaga ssh-agent (ssh-add) ama set IdentityFile in ~/.ssh/config — OpenAmer wuxuu ssh ku shaqeeyaa aan is-dhafanayn.',
-      sshErrHostKey: 'Furaha ssh-key wuu isbeddelay sitten markaad ugu dambeysay isku xir. Xaqiiji in tan la filayo, markaas ssh-keygen -R <host> oo isku xir.',
-      sshErrNotInstalled: 'OpenAmer lama aamininayo gadaasha. Install there (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) ama set waddada OpenAmer.',
-      sshErrPlatform: 'Platform gadaashii lama taageeray. OpenAmer Desktop SSH mode wuxuu taageeraa Linux, macOS, iyo Windows.',
+      sshErrAuth:
+        'SSH isku xirna ayaa ka fashilantay. Fur faylkaaga ssh-agent (ssh-add) ama set IdentityFile in ~/.ssh/config — OpenAmer wuxuu ssh ku shaqeeyaa aan is-dhafanayn.',
+      sshErrHostKey:
+        'Furaha ssh-key wuu isbeddelay sitten markaad ugu dambeysay isku xir. Xaqiiji in tan la filayo, markaas ssh-keygen -R <host> oo isku xir.',
+      sshErrNotInstalled:
+        'OpenAmer lama aamininayo gadaasha. Install there (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) ama set waddada OpenAmer.',
+      sshErrPlatform:
+        'Platform gadaashii lama taageeray. OpenAmer Desktop SSH mode wuxuu taageeraa Linux, macOS, iyo Windows.',
       sshErrTimeout: 'Waqtiga SSH wuu dhamaaday. Jiro wuxuu noqon karaa aan la gaadhi karin ama hurdada.',
       sshErrUpdateRequired: 'Cusboonaysi OpenAmer ee gadaasha ka hor isku xirka Desktop SSH.',
       sshErrUnknown: 'Isku xirka SSH waa iska dhacay.',
-      profileConnection: profile => `Xidhiidhka waxa la isticmaalaa oo keliya marka “${profile}” yahay astaanta firfircoon. Dooro Isticmaal albaabka hore ee caadiga ah si aad uga saarto beddelkiisa.`,
+      profileConnection: profile =>
+        `Xidhiidhka waxa la isticmaalaa oo keliya marka “${profile}” yahay astaanta firfircoon. Dooro Isticmaal albaabka hore ee caadiga ah si aad uga saarto beddelkiisa.`,
       cloudTitle: 'OpenAmer Daruur',
       cloudSignInTitle: 'OpenAmer Daruur',
       cloudOrgRole: role => `Doorka: ${role}`,
@@ -382,11 +410,12 @@ export const so = defineLocale({
       cloudAgentProvisioning: 'Diyaarinta…',
       cloudStatusLabel: status => `Xaaladda: ${status}`,
       signInWith: provider => `Ku gal ${provider}`,
-      authNeedsOauth: provider => `Albaabkani wuxuu isticmaalaa OAuth. Ku gal ${provider} si aad u oggolaato barnaamijkan desktop-ka.`,
+      authNeedsOauth: provider =>
+        `Albaabkani wuxuu isticmaalaa OAuth. Ku gal ${provider} si aad u oggolaato barnaamijkan desktop-ka.`,
       existingToken: value => `Token-ka jira ${value}`,
       connectedTo: (baseUrl, version) => `Ku xiran ${baseUrl}${version ? ` · OpenAmer ${version}` : ''}`,
       sshPortTitle: 'Dekedda',
-      sshReachable: (host, platform) => `La gaari karo: ${host} (${platform}) — OpenAmer la helay`,
+      sshReachable: (host, platform) => `La gaari karo: ${host} (${platform}) — OpenAmer la helay`
     },
     mcp: {
       reloadFailed: 'MCP reload-ku wuu guuldareystay',
@@ -448,24 +477,27 @@ export const so = defineLocale({
       catalogInstallStarted: name => `${name} waa la rakibayaa... marka dhammaado wuxuu khuseeyaa fadhiyada cusub.`,
       catalogInstallFailed: name => `Rakibidda ${name} waa fashilantay.`,
       catalogEnvPrompt: name => `${name} waxaa loo baahan yahay aqoonsi.`,
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} waa la daarey`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} waa la daarey`,
       authenticatedMessage: (server, count) => `${server}: ${count} qalab`,
       enableTool: tool => `Daar ${tool}`,
-      disableTool: tool => `Dami ${tool}`,
+      disableTool: tool => `Dami ${tool}`
     },
     model: {
       loading: 'Qaaday model configuration...',
-      appliesDesc: 'Waxay ku xidhan tahay sessions-ka cusub. Isticmaal model picker-ka ee composer-ka si aad chat-ka firfircoon u beddesho.',
+      appliesDesc:
+        'Waxay ku xidhan tahay sessions-ka cusub. Isticmaal model picker-ka ee composer-ka si aad chat-ka firfircoon u beddesho.',
       provider: 'Siiya',
       model: 'Nooc',
       applying: 'Wax la xaqiijinayo...',
       defaultsLabel: 'Astaamo',
       reasoning: 'Fikir',
       reasoningOff: 'Bax',
-      defaultsFailed: 'Wax kaydinta astaamaha noocdu way baabi\'iyay',
+      defaultsFailed: "Wax kaydinta astaamaha noocdu way baabi'iyay",
       auxiliaryTitle: 'Noocyada dheeraadka ah',
       resetAllToMain: 'Dib u dhig dhammaan nooca',
-      auxiliaryDesc: 'Hawlahooda caawinaya waxay ku shaqeeyaan nooca ugu weyn marka hore. U qoondee haw gaar ah si aad u beddesho.',
+      auxiliaryDesc:
+        'Hawlahooda caawinaya waxay ku shaqeeyaan nooca ugu weyn marka hore. U qoondee haw gaar ah si aad u beddesho.',
       setToMain: 'Nooca ugu weyn',
       change: 'Beddel',
       autoUseMain: 'auto · isticmaal nooca ugu weyn',
@@ -476,37 +508,37 @@ export const so = defineLocale({
       tasks: {
         vision: {
           label: 'Arag',
-          hint: 'Falanqaynta sawirka',
+          hint: 'Falanqaynta sawirka'
         },
         web_extract: {
           label: 'Web soo saar',
-          hint: 'Soo koobid bog',
+          hint: 'Soo koobid bog'
         },
         compression: {
           label: 'Kule',
-          hint: 'Ururinta goobta',
+          hint: 'Ururinta goobta'
         },
         skills_hub: {
           label: 'Xarunta xirfadaha',
-          hint: 'Raadinta xirfadaha',
+          hint: 'Raadinta xirfadaha'
         },
         approval: {
           label: 'Oggolaansho',
-          hint: 'Oggolaansho caqli-gal ah',
+          hint: 'Oggolaansho caqli-gal ah'
         },
         mcp: {
           hint: 'MCP waddada agabka',
-          label: 'MCP',
+          label: 'MCP'
         },
         title_generation: {
           label: 'Cinwaan abuur',
-          hint: 'Cinwaannada dhexda',
+          hint: 'Cinwaannada dhexda'
         },
         curator: {
           label: 'Doorasho',
-          hint: 'Dib-u-eegis isticmaalka xirfadaha',
-        },
-      },
+          hint: 'Dib-u-eegis isticmaalka xirfadaha'
+        }
+      }
     },
     providers: {
       disconnectInTerminal: 'Kala xiriir (amarka saaraya terminal-ka)',
@@ -516,12 +548,13 @@ export const so = defineLocale({
       noKeysMatch: 'Ma jiro provider ku habboon raadintaada.',
       localEndpoint: {
         title: 'Deegaan / custom endpoint',
-        description: 'OpenAmer ku eeg endpoint OpenAI-compatible kasta (Zyphra, vLLM, llama.cpp, Ollama, etc).',
+        description: 'OpenAmer ku eeg endpoint OpenAI-compatible kasta (Zyphra, vLLM, llama.cpp, Ollama, etc).'
       },
       loading: 'Gaarayo providerada...',
       connectAccount: 'Isku xir account',
       haveApiKey: 'Haye API furaha halkii?',
-      intro: 'Gasho diiwaangelinta — API furaha aan koobi karin. OpenAmer wuxuu ku dhisay sign-in-ka browser-ka adiga, halkan meesha ay ku taallo app-ka.',
+      intro:
+        'Gasho diiwaangelinta — API furaha aan koobi karin. OpenAmer wuxuu ku dhisay sign-in-ka browser-ka adiga, halkan meesha ay ku taallo app-ka.',
       connected: 'Isku xirantay',
       collapse: 'Kulle',
       connectAnother: 'Isku xir provider kale',
@@ -530,28 +563,33 @@ export const so = defineLocale({
       removeConfirm: provider => `Ka saar ${provider}?`,
       removeExternalGeneric: provider => `${provider} waxaa maamula CLI u gaar ah — halkaas ka saar.`,
       removeKeyManaged: provider => `${provider} waxaa lagu habeeyaa fure API. Ka saar Furayaasha API.`,
-      removeTerminalConfirm: (provider, command) => `Ma goynaa ${provider}? Tani waxay terminal-ka ku fulinaysaa "${command}" si loo tirtiro aqoonsiga.`,
+      removeTerminalConfirm: (provider, command) =>
+        `Ma goynaa ${provider}? Tani waxay terminal-ka ku fulinaysaa "${command}" si loo tirtiro aqoonsiga.`,
       removeTerminalRunning: provider => `Waxaa terminal-ka lagu fulinayaa goynta ${provider}…`,
       removedMessage: provider => `${provider} waa la saaray.`,
-      failedRemove: provider => `Lama saari karin ${provider}`,
+      failedRemove: provider => `Lama saari karin ${provider}`
     },
     sessions: {
       loading: 'Gaarayo sessionshii la keydiyay…',
       archivedTitle: 'Sessionshii la keydiyay',
-      archivedIntro: 'Chatshii la keydiyay waa qarin doona sidebar-ka, laakiin waxay keydisaa dhammaan fariimaha. Ctrl/⌘-click chat sidebar-ka si ay u archive.',
+      archivedIntro:
+        'Chatshii la keydiyay waa qarin doona sidebar-ka, laakiin waxay keydisaa dhammaan fariimaha. Ctrl/⌘-click chat sidebar-ka si ay u archive.',
       emptyArchivedTitle: 'Ma waxba la keydiyay',
       emptyArchivedDesc: 'Archive chat si aad u qariso halkan.',
       unarchive: 'Soo celi archive',
       deletePermanently: 'Tirtir si joogta ah',
       restored: 'La soo celiyay',
       autoArchiveTitle: 'Auto-archive chats stale ah',
-      autoArchiveDesc: 'Si otomaatig ah archive chats aadan taabanin waqti. Pinned chats lama archive, waxba lama tirtiro — chats archived kaliya waxay halkan u guuriyaan.',
+      autoArchiveDesc:
+        'Si otomaatig ah archive chats aadan taabanin waqti. Pinned chats lama archive, waxba lama tirtiro — chats archived kaliya waxay halkan u guuriyaan.',
       autoArchiveDaysLabel: 'Archive dabadeed',
       autoArchiveDaysUnit: 'Maalmood daciifnimo ah',
       autoArchiveFailed: 'Ma awoodin in la cusboonaysiiyo auto-archive',
       defaultDirTitle: 'Sida caadiga ah folder-ka mashruuca',
-      defaultDirDesc: 'New sessions bilaabmaan folder-kan ilaa aad doorto mid kale. Hathi jarso inay adiga home directory adeegsan.',
-      defaultDirUpdated: 'Sida caadiga ah folder-ka mashruuca waa la cusboonaysiiyay — start new chat (Ctrl/⌘+N) si ay u dhacdo.',
+      defaultDirDesc:
+        'New sessions bilaabmaan folder-kan ilaa aad doorto mid kale. Hathi jarso inay adiga home directory adeegsan.',
+      defaultDirUpdated:
+        'Sida caadiga ah folder-ka mashruuca waa la cusboonaysiiyay — start new chat (Ctrl/⌘+N) si ay u dhacdo.',
       change: 'Beddel',
       choose: 'Dooro',
       clear: 'Nadiif',
@@ -563,7 +601,7 @@ export const so = defineLocale({
       clearDirFailed: 'Ma awoodin in la nadiifiyo default directory',
       messages: count => `${count} ${count === 1 ? 'message' : 'messages'}`,
       deleteConfirm: title => `Ma si joogto ah u tirtiraa "${title}"? Tan dib looma noqon karo.`,
-      defaultsTo: label => `Caadi ahaan waa ${label}.`,
+      defaultsTo: label => `Caadi ahaan waa ${label}.`
     },
     toolsets: {
       loadingConfig: 'Gaarayo configuration',
@@ -573,7 +611,8 @@ export const so = defineLocale({
       notSet: 'Ma aysan dhigin',
       selectedTitle: 'Provider la doortay',
       failedLoad: 'Tool configuration waa la dhacay',
-      noProviderOptions: 'Qalabkan ma laha options-ka provider — waxaad ku shideyso oo wuxuu shaqeeyaa isla sida aad hore u qortay.',
+      noProviderOptions:
+        'Qalabkan ma laha options-ka provider — waxaad ku shideyso oo wuxuu shaqeeyaa isla sida aad hore u qortay.',
       noProviders: 'Ma jiraan providers aan la helin qalabkan hadda.',
       ready: 'Diyaar',
       needsSignIn: 'Waa in la xiriiro',
@@ -613,9 +652,11 @@ export const so = defineLocale({
         unavailable: 'Ma heli karin',
         inUse: 'Waa isticmaal',
         selectedTitle: 'Backend la doortay',
-        needsSetupHint: 'Waxaad dooran kartaa backend-kan hadda — commands-ka waa ku fili doona ilaa setup dhammaystiray.',
-        selectedMessage: backend => `Amarrada tarminalka hadda waxaa lagu socodsiiyaa ${backend}. Waxay khusaysaa fadhiyada cusub.`,
-        failedSelect: backend => `Waa lagu guuldareystay doorashada ${backend}`,
+        needsSetupHint:
+          'Waxaad dooran kartaa backend-kan hadda — commands-ka waa ku fili doona ilaa setup dhammaystiray.',
+        selectedMessage: backend =>
+          `Amarrada tarminalka hadda waxaa lagu socodsiiyaa ${backend}. Waxay khusaysaa fadhiyada cusub.`,
+        failedSelect: backend => `Waa lagu guuldareystay doorashada ${backend}`
       },
       savedMessage: key => `${key} waa la cusboonaysiiyay.`,
       removedMessage: key => `${key} waa la saaray.`,
@@ -625,8 +666,10 @@ export const so = defineLocale({
       removeConfirm: key => `Ma ka saaraa ${key} .env?`,
       selectedMessage: provider => `${provider} hadda waa firfircoon.`,
       failedSelect: provider => `Doorashada ${provider} waa fashilantay.`,
-      openamerAuthNeededMessage: provider => `${provider} waa la kaydiyay, laakiin ma noqon doono mid firfircoon ilaa aad gasho OpenAmer Portal.`,
-      postSetupHint: step => `Nidaamkan dambe wuxuu u baahan yahay rakid hal mar ah (${step}). Wuxuu ku shaqeeyaa mishiinkan — waxaa laga yaabaa inuu qaato dhowr daqiiqo.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} waa la kaydiyay, laakiin ma noqon doono mid firfircoon ilaa aad gasho OpenAmer Portal.`,
+      postSetupHint: step =>
+        `Nidaamkan dambe wuxuu u baahan yahay rakid hal mar ah (${step}). Wuxuu ku shaqeeyaa mishiinkan — waxaa laga yaabaa inuu qaato dhowr daqiiqo.`,
       postSetupCompleteMessage: step => `${step} waa la rakibay.`,
       postSetupErrorMessage: step => `Hubi diiwaanka ${step}.`,
       postSetupFailed: step => `Waa lagu guuldareystay socodsiinta dejinta ${step}`,
@@ -636,15 +679,15 @@ export const so = defineLocale({
       failedSelectCapability: provider => `Waa lagu guuldareystay dejinta ${provider}`,
       modelCount: count => `${count} moodel${count === 1 ? '' : 's'}`,
       modelSelectedMessage: model => `${model} waxay khusaysaa fadhiyada cusub.`,
-      failedSelectModel: model => `Waa lagu guuldareystay doorashada ${model}`,
+      failedSelectModel: model => `Waa lagu guuldareystay doorashada ${model}`
     },
     keys: {
       loading: 'Furayaasha API iyo xaqiiqooyinka...',
       failedLoad: 'Furayaasha API way soo dejin waayay.',
-      empty: 'Wali waxba darafkan looma qeexin.',
+      empty: 'Wali waxba darafkan looma qeexin.'
     },
     fieldLabels: FIELD_LABELS,
-    fieldDescriptions: FIELD_DESCRIPTIONS,
+    fieldDescriptions: FIELD_DESCRIPTIONS
   },
   keybinds: {
     actions: {
@@ -724,7 +767,7 @@ export const so = defineLocale({
       'composer.queue': 'Geli fariinta safka',
       'composer.sendQueued': 'Dir wareegga xiga ee safka',
       'composer.mention': 'Tixraac faylal, khaanado, URL-yo',
-      'composer.slash': 'Paletka amarraha slash',
+      'composer.slash': 'Paletka amarraha slash'
     },
     title: 'Gaagaabinta keyboard-ka',
     subtitle: open => `Guji gaabiye si aad dib ugu xirto · ${open} waxay dib u furaysaa panel-kan.`,
@@ -740,8 +783,8 @@ export const so = defineLocale({
       profiles: 'Profaylal',
       session: 'Kulan',
       navigation: 'Socdaal',
-      view: 'Aragti',
-    },
+      view: 'Aragti'
+    }
   },
   language: {
     label: 'Luqad',
@@ -750,7 +793,7 @@ export const so = defineLocale({
     saveError: 'Guuldarro ayaa ka dhacday luqadda',
     switchTo: 'Beddel luqadda',
     searchPlaceholder: 'Raadi luqadaha…',
-    noResults: 'Luqado lama helin',
+    noResults: 'Luqado lama helin'
   },
   skills: {
     skillArchivedTitle: 'Xirfad la kayday',
@@ -762,7 +805,8 @@ export const so = defineLocale({
       connectingHubs: 'Isku xiraya xirfadda hubada...',
       connectedHubs: 'Hubada isku xiran:',
       featured: 'Xirfadaha muhiimka ah',
-      landingHint: 'Ka raadi hubka si aad u eegto xirfadaha la qaban karo oo laga helo index-ka rasmiga ah, GitHub, iyo ilo bulsho.',
+      landingHint:
+        'Ka raadi hubka si aad u eegto xirfadaha la qaban karo oo laga helo index-ka rasmiga ah, GitHub, iyo ilo bulsho.',
       noResults: 'Ma helin xirfad ku habboon hubka.',
       installed: 'La qalay',
       install: 'Rakib',
@@ -780,7 +824,7 @@ export const so = defineLocale({
       trust: {
         builtin: 'Asal',
         trusted: 'Aamusan',
-        community: 'Bulsho',
+        community: 'Bulsho'
       },
       verdictSafe: 'Ammaan',
       verdictCaution: 'Dheeraad',
@@ -800,7 +844,7 @@ export const so = defineLocale({
       timedOut: sources => `Waqti xadidan: ${sources}`,
       findings: count => `${count} helitaan${count === 1 ? '' : 's'}`,
       installStarted: name => `Ku rakibaya ${name}…`,
-      uninstallStarted: name => `Ka saaraya ${name}…`,
+      uninstallStarted: name => `Ka saaraya ${name}…`
     },
     tabSkills: 'Xirfadaha',
     tabToolsets: 'Aalado',
@@ -818,7 +862,8 @@ export const so = defineLocale({
     noDescription: 'Sharaxaad lama helin',
     configured: 'Safi',
     needsKeys: 'Furayaal loo baahan yahay',
-    visionModelHint: 'Maqaaca waxay isticmaashaa isbeddelka mashaariicdaada ee dhexe — mashaariicda sawirka waa la doortaa halkaas, ma aha siiya adeegyada kasta halkan.',
+    visionModelHint:
+      'Maqaaca waxay isticmaashaa isbeddelka mashaariicdaada ee dhexe — mashaariicda sawirka waa la doortaa halkaas, ma aha siiya adeegyada kasta halkan.',
     visionModelLink: 'Dooro mashaariicda sawirka ee Mashaariyada → Mashaariicda',
     skillsLoadFailed: 'Xirfadaha ayaa ka guulaystay in la wadaago',
     toolsetsRefreshFailed: 'Aaladaha ayaa ka guulaystay in la cusboonaysiiyo',
@@ -836,7 +881,7 @@ export const so = defineLocale({
     provenance: {
       agent: 'La bartay',
       bundled: 'Dabadeed',
-      hub: 'Xarun',
+      hub: 'Xarun'
     },
     changesApplyNewSessions: 'Isbeddellada waxay ku shaqeeyaan sessionyada cusub',
     skillUpdated: 'Xirfad cusboonaysiiyey',
@@ -849,7 +894,8 @@ export const so = defineLocale({
     appliesToNewSessions: name => `${name} waxay khusaysaa fadhiyada cusub.`,
     failedToUpdate: name => `Kama cusbooneysiiyay ${name}`,
     sortAlpha: 'A–Z',
-    bulkUpdated: count => `La cusboonaysiiyay ${count} ${count === 1 ? 'item' : 'items'} loogu talagalay fadhiyada cusub.`,
+    bulkUpdated: count =>
+      `La cusboonaysiiyay ${count} ${count === 1 ? 'item' : 'items'} loogu talagalay fadhiyada cusub.`,
     usageCount: count => `Isticmaalay ${count}×`,
     emptyNoneFound: noun => `${noun} lama helin`,
     emptyNothingMatches: query => `Waxba ma aha “${query}”.`,
@@ -858,7 +904,8 @@ export const so = defineLocale({
     searchPlugins: 'Raadi plugins…',
     pluginsCount: n => `${n} kordhinta`,
     pluginsEmptyTitle: 'Plugin-yo lama helin',
-    pluginsEmptyDesc: 'Ku rakib mid ka mid ah kaydka Git ee kore — plugins-ka wakiilka waxay ahaadaan mid aan firfircoonayn ilaa la hawlgeliyo.',
+    pluginsEmptyDesc:
+      'Ku rakib mid ka mid ah kaydka Git ee kore — plugins-ka wakiilka waxay ahaadaan mid aan firfircoonayn ilaa la hawlgeliyo.',
     pluginsNoMatch: 'Plugin-yo ma jiraan oo la jaanqaadaya raadinta',
     pluginsLoadFailed: 'Kama soo dejin plugins',
     pluginsInstall: 'Rakib',
@@ -871,10 +918,12 @@ export const so = defineLocale({
     pluginsStatusEnabled: 'shaqayn',
     pluginsSearchFailed: 'Raadinta GitHub waa fashil',
     pluginsDiscoverAction: query => `Raadi GitHub "${query}"`,
-    pluginsDiscoverResults: (n, query) => `${n} repo oo lagu calaamadeeyay openamer-plugin oo loogu talagalay "${query}"`,
-    pluginsDiscoverEmpty: query => `Waxba ma jiro GitHub "${query}" — raadinta kaliya waxay ka helaysaa kaydka leh mowduuca openamer-plugin, raadinta aan la xaqiijin GitHub waa xadidan. Ku rakib owner/repo sax ah kore halkii.`,
+    pluginsDiscoverResults: (n, query) =>
+      `${n} repo oo lagu calaamadeeyay openamer-plugin oo loogu talagalay "${query}"`,
+    pluginsDiscoverEmpty: query =>
+      `Waxba ma jiro GitHub "${query}" — raadinta kaliya waxay ka helaysaa kaydka leh mowduuca openamer-plugin, raadinta aan la xaqiijin GitHub waa xadidan. Ku rakib owner/repo sax ah kore halkii.`,
     pluginsStatusInactive: 'mid aan firfircoonayn',
-    pluginsToggleFailed: 'Kama beddeli karo xaaladda plugin',
+    pluginsToggleFailed: 'Kama beddeli karo xaaladda plugin'
   },
   starmap: {
     title: 'Xusuuska Sawirka',
@@ -890,7 +939,8 @@ export const so = defineLocale({
     emptyTitle: 'Wali waxba lama baran',
     emptyDesc: 'Marka OpenAmer dhisa xirfadaha iyo xusuuska shaqadaada, waxay ku soo muuqdaan halkan.',
     share: 'Wadaag sawirka',
-    shareHint: 'Kopiyeer lambar si aad u wadaagto, ama ku duub si aad u soo daabto. Waxay ka kooban tahay qaabka, ma aha xusuuska ama qoraalka xirfadaha.',
+    shareHint:
+      'Kopiyeer lambar si aad u wadaagto, ama ku duub si aad u soo daabto. Waxay ka kooban tahay qaabka, ma aha xusuuska ama qoraalka xirfadaha.',
     shareTitle: 'Soo dars / soo saar sawirka',
     sharePlaceholder: 'Ku duub lambar sawirka…',
     copy: 'Kopiyeer lambar sawirka',
@@ -901,7 +951,7 @@ export const so = defineLocale({
     importedBadge: 'Sawir soo darsan',
     resetToMine: 'Ku noqo sawirkayga',
     subtitle: (nodes, clusters) => `${nodes} xirfadood oo ku jira ${clusters} qaybood`,
-    importSuccess: nodes => `Kartaa la soo dejiyey ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`,
+    importSuccess: nodes => `Kartaa la soo dejiyey ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`
   },
   agents: {
     close: 'Xir wakhtiyayaasha',
@@ -931,7 +981,7 @@ export const so = defineLocale({
     ageDays: days => `${days} maalmood ka hor`,
     durationSeconds: seconds => `${seconds} ilbiriqsi`,
     durationMinutes: (minutes, seconds) => `${minutes} daqiiqo ${seconds} ilbiriqsi`,
-    tokens: value => `${value} calaamado`,
+    tokens: value => `${value} calaamado`
   },
   commandCenter: {
     close: 'Xir xarunta amar',
@@ -943,16 +993,16 @@ export const so = defineLocale({
     sectionEntries: {
       usage: {
         title: 'Qaybta faaiido',
-        detail: 'Token, qiimo, iyo xirfad dhaqdhaqaaq',
+        detail: 'Token, qiimo, iyo xirfad dhaqdhaqaaq'
       },
       sessions: {
         title: 'Qaabka Jawaalada',
-        detail: 'Ka raadi, xidh, oo maamul Jawaalada',
+        detail: 'Ka raadi, xidh, oo maamul Jawaalada'
       },
       system: {
         title: 'Panel-ka nidaamka',
-        detail: 'Xaaladda geyateynta, tirakoobka, dib u bilaabid/cusboonaysiin',
-      },
+        detail: 'Xaaladda geyateynta, tirakoobka, dib u bilaabid/cusboonaysiin'
+      }
     },
     providerNavigate: 'Geesi',
     providerSessions: 'Dukumeentiyad',
@@ -1012,7 +1062,7 @@ export const so = defineLocale({
       generatedTag: 'La abuuray',
       adoptFailed: 'Ma awoodin inaad qaaddo xoolo kan.',
       toggleFailed: 'Ma awoodin inaad beddesho xoolo kan.',
-      noneAvailable: 'Ma jiro xoolo la heli karo — dooro mid hoos kuugu qoran inaad ku rakibto.',
+      noneAvailable: 'Ma jiro xoolo la heli karo — dooro mid hoos kuugu qoran inaad ku rakibto.'
     },
     generatePet: {
       title: 'Abuuri xoolo',
@@ -1035,13 +1085,14 @@ export const so = defineLocale({
       slowProviderHint: 'Tani waxay dardargeli kartaa dhowr daqiiqo',
       remix: 'Qaab kale',
       remixConfirmTitle: 'Ma qaab kale sameyneysaa tan?',
-      remixConfirmBody: 'Tani waxay abuurtaa qayb cusub oo qoraallo ah oo isticmahsata sidan bilow ah. Waxay qaadan kartaa dhowr daqiiqo.',
+      remixConfirmBody:
+        'Tani waxay abuurtaa qayb cusub oo qoraallo ah oo isticmahsata sidan bilow ah. Waxay qaadan kartaa dhowr daqiiqo.',
       genericError: 'Guul-dhismeed waa ka failtay — isku day oo mar kale ama dooro talo.',
       referenceImageTooLarge: 'Sawirka tixraaca waa mid weyn. Isticmaal mid ka yar 16 MB.',
       referenceImageInvalid: 'Ma awoodin inaan tixraaca sawirka akhriyo. Isku day sawir PNG, JPG, WebP, ama GIF.',
       adopt: 'Qaado',
       startOver: 'Bilaab',
-      hatchRow: (_state, done, total) => `Sawir qaadista qaabka ${done} ee ${total}…`,
+      hatchRow: (_state, done, total) => `Sawir qaadista qaabka ${done} ee ${total}…`
     },
     installTheme: {
       title: 'Mowduuc soo saar…',
@@ -1053,7 +1104,7 @@ export const so = defineLocale({
       install: 'Sax',
       installing: 'Saxsanayaa...',
       installed: 'La soo roqay',
-      installs: count => `${count} rakibaad`,
+      installs: count => `${count} rakibaad`
     },
     settingsFields: 'Istaellada xubnaha',
     mcpServers: 'MCP-ka',
@@ -1062,35 +1113,35 @@ export const so = defineLocale({
       maintenance: 'Maareyn',
       sessions: 'Jawaal',
       system: 'Nidaam',
-      usage: 'Isticmaalka',
+      usage: 'Isticmaalka'
     },
     sectionDescriptions: {
       maintenance: 'Baaritaan, dabar-goysyada, xirfadlayaasha, iyo xogta xusuusta',
       sessions: 'Ka raadi iyo maamul Jawaalada',
       system: 'Xaalad, tirakoobka, iyo ficilada nidaamka',
-      usage: 'Token, qiimaha, iyo waxqabadka xirfaddu ayay ku taagnaatay waqtiga',
+      usage: 'Token, qiimaha, iyo waxqabadka xirfaddu ayay ku taagnaatay waqtiga'
     },
     nav: {
       newChat: {
         title: 'Jawal cusub',
-        detail: 'Bilaab jawal cusub',
+        detail: 'Bilaab jawal cusub'
       },
       settings: {
         title: 'Istaellada',
-        detail: 'Habayn OpenAmer desktop',
+        detail: 'Habayn OpenAmer desktop'
       },
       skills: {
         title: 'Awoodda',
-        detail: 'Xirfadaha, qalabka, iyo MCP-ka',
+        detail: 'Xirfadaha, qalabka, iyo MCP-ka'
       },
       messaging: {
         title: 'Olole',
-        detail: 'Samee Telegram, Slack, Discord, iyo waxyaabo kale',
+        detail: 'Samee Telegram, Slack, Discord, iyo waxyaabo kale'
       },
       artifacts: {
         title: 'Alaabooyin',
-        detail: 'Ka eego wax soo saaray',
-      },
+        detail: 'Ka eego wax soo saaray'
+      }
     },
     logSearchPlaceholder: 'Bogsi tixraacyada log...',
     maintenance: {
@@ -1135,14 +1186,14 @@ export const so = defineLocale({
       actionStarted: name => `${name} waa bilaabay — raadraacaya diiwaanka...`,
       actionFailed: name => `${name} ku guuldareystay bilaabista`,
       running: 'Socda…',
-      viewLog: 'Diiwaanka ficilka',
+      viewLog: 'Diiwaanka ficilka'
     },
     startInBranch: branch => `Wadahadal cusub ${branch}`,
     openamerActiveSessions: (version, count) => `OpenAmer ${version} · Fadhiyada firfircoon ${count}`,
     days: count => `${count} maalmood`,
     actualCost: cost => `dhabta ${cost}`,
     noUsage: period => `Ma jiraan isticmaalo ${period} maalmohadii ugu dambeeyay.`,
-    actions: count => `${count} falal`,
+    actions: count => `${count} falal`
   },
   messaging: {
     states: {
@@ -1154,7 +1205,7 @@ export const so = defineLocale({
       pending_restart: 'Waa loo baahan yahay in la bilaabo',
       retrying: 'Isku dayo',
       startup_failed: 'Bilowga wuu ku guuldaraystay',
-      connected: 'Ku xidhay',
+      connected: 'Ku xidhay'
     },
     unknown: 'Ma oga',
     hintPendingRestart: 'Bili ilaali gateway-ka baraha xaaladda si tanu u dhacdo.',
@@ -1166,7 +1217,8 @@ export const so = defineLocale({
     openSetupGuide: 'Fur tilmaamaha qorista',
     required: 'Waa lagama maarmaan',
     recommended: 'Waa lagu talinayaa',
-    noTokenNeeded: 'Platform-kan ma u baahna token meeshaan. Isticmaal tilmaamaha qorista ee kore, markaas ku shidee hoose.',
+    noTokenNeeded:
+      'Platform-kan ma u baahna token meeshaan. Isticmaal tilmaamaha qorista ee kore, markaas ku shidee hoose.',
     enabled: 'Waa la shideeyay',
     disabled: 'Mamnuuc',
     unsavedChanges: 'Isbeddelyo aan kaydin',
@@ -1181,124 +1233,124 @@ export const so = defineLocale({
       TELEGRAM_BOT_TOKEN: {
         label: 'Token-ka bot-ka',
         help: 'Abuur bot @BotFather, markaas ku dur dur token-ka uu kuu siinayo.',
-        placeholder: 'Ku dur dur token-ka Telegram bot-ka',
+        placeholder: 'Ku dur dur token-ka Telegram bot-ka'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'IDs-ka Telegram ee loo ogolaaday',
-        help: 'Waa lagu talinayaa. IDs-ka tirooyinka ee kala soocan ee @userinfobot. Haddii kale, qof kasta wuu kula xiri karaa bot-kaaga.',
+        help: 'Waa lagu talinayaa. IDs-ka tirooyinka ee kala soocan ee @userinfobot. Haddii kale, qof kasta wuu kula xiri karaa bot-kaaga.'
       },
       TELEGRAM_PROXY: {
         label: 'URL-ka proxy-ka',
-        help: 'Waa lagama maarmaan kaliya shabakadaha Telegram loo xiray.',
+        help: 'Waa lagama maarmaan kaliya shabakadaha Telegram loo xiray.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Token-ka bot-ka',
-        help: 'Abuur application-ka Discord Developer Portal, ku dar bot, markaas ku dur dur token-kiisa.',
+        help: 'Abuur application-ka Discord Developer Portal, ku dar bot, markaas ku dur dur token-kiisa.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'IDs-ka Discord ee loo ogolaaday',
-        help: 'Waa lagu talinayaa. IDs-ka Discord ee kala soocan.',
+        help: 'Waa lagu talinayaa. IDs-ka Discord ee kala soocan.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Qaabka jawaabta',
-        help: 'Kowaad, dhammaan, ama baaf.',
+        help: 'Kowaad, dhammaan, ama baaf.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Ogolow dhammaan isticmaalka Discord',
-        help: 'Wax lagu hor tago. Marka run, qof kasta wuu bot-ka u diri karaa fariin toos ah iyada oo aan liiska ogolaanshaha lahayn.',
+        help: 'Wax lagu hor tago. Marka run, qof kasta wuu bot-ka u diri karaa fariin toos ah iyada oo aan liiska ogolaanshaha lahayn.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'ID-ka kanalka guriga',
-        help: 'Kanal kan bot-ku diroogayo fariimo hore (cron output, xusuus)',
+        help: 'Kanal kan bot-ku diroogayo fariimo hore (cron output, xusuus)'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Magaca kanalka guriga',
-        help: 'Magaca kanalka guriga ee logs iyo status',
+        help: 'Magaca kanalka guriga ee logs iyo status'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Ogolow dhammaan isticmaalka iMessage',
-        help: 'Marka run, kaalay liiska BlueBubbles ee ogolaanshaha',
+        help: 'Marka run, kaalay liiska BlueBubbles ee ogolaanshaha'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Ogolow dhammaan isticmaalka Mattermost',
+        label: 'Ogolow dhammaan isticmaalka Mattermost'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Kanal guri',
+        label: 'Kanal guri'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Ogolow dhammaan isticmaalka QQ',
+        label: 'Ogolow dhammaan isticmaalka QQ'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'Kanal guri ee QQ',
-        help: 'Kanal ama kooxdii default ee soo dirta cron-ka',
+        help: 'Kanal ama kooxdii default ee soo dirta cron-ka'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'Magaca kanalka guriga ee QQ',
+        label: 'Magaca kanalka guriga ee QQ'
       },
       SLACK_BOT_TOKEN: {
         label: 'Token-ka Slack ee bot-ka',
         help: 'Isticmaal token-ka bot-ka ee OAuth & Permissions ka dib markay ku rakibto app-ka Slack.',
-        placeholder: 'Ku dheji token-ka Slack ee bot-ka',
+        placeholder: 'Ku dheji token-ka Slack ee bot-ka'
       },
       SLACK_APP_TOKEN: {
         label: 'Token-ka Slack ee app-ka',
         help: 'Isticmaal token-ka app-level ee lagama maarmaanka u ah Socket Mode.',
-        placeholder: 'Ku dheji token-ka Slack ee app-ka',
+        placeholder: 'Ku dheji token-ka Slack ee app-ka'
       },
       SLACK_ALLOWED_USERS: {
         label: 'Slack user IDs-ka ogolaya',
-        help: 'La taliyay. Slack user IDs-ka ay ku xiran tahay comma.',
+        help: 'La taliyay. Slack user IDs-ka ay ku xiran tahay comma.'
       },
       MATTERMOST_URL: {
         label: 'URL-ka server-ka',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Token-ka bot-ka',
+        label: 'Token-ka bot-ka'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'User IDs-ka ogolaya',
-        help: 'La taliyay. Mattermost user IDs-ka ay ku xiran tahay comma.',
+        help: 'La taliyay. Mattermost user IDs-ka ay ku xiran tahay comma.'
       },
       MATRIX_HOMESERVER: {
         label: 'URL-ka homeserver-ka',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Token-ka gelitaanka',
+        label: 'Token-ka gelitaanka'
       },
       MATRIX_USER_ID: {
         label: 'ID-ka bot-ka',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'Matrix user IDs-ka ogolaya',
-        help: 'La taliyay. User IDs-ka @user:server format-ka.',
+        help: 'La taliyay. User IDs-ka @user:server format-ka.'
       },
       SIGNAL_HTTP_URL: {
         label: 'URL-ka Signal bridge-ka',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'URL-ka signal-cli REST bridge-ka ee firfircoon',
+        help: 'URL-ka signal-cli REST bridge-ka ee firfircoon'
       },
       SIGNAL_ACCOUNT: {
         label: 'Lambarka taleefanka',
-        help: 'Lambarka la diiwaangeliyay ee silsiladaada signal-cli.',
+        help: 'Lambarka la diiwaangeliyay ee silsiladaada signal-cli.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Isticmaalayaasha Signal ee ogolaaday',
-        help: 'La taliyay. Signal identifiers kala go\'a leh.',
+        help: "La taliyay. Signal identifiers kala go'a leh."
       },
       WHATSAPP_ENABLED: {
         label: 'Kor WhatsApp bridge',
-        help: 'Si otomaatig ah ayay u dhaxaysaa toggle-ka hoose. U dul qaadan ilaa aad taqaanid inaad u baahan tahay.',
+        help: 'Si otomaatig ah ayay u dhaxaysaa toggle-ka hoose. U dul qaadan ilaa aad taqaanid inaad u baahan tahay.'
       },
       WHATSAPP_MODE: {
-        label: 'Habka bridge',
+        label: 'Habka bridge'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Isticmaalayaasha WhatsApp ee ogolaaday',
-        help: 'La taliyay. Lambarka taleefanka ama WhatsApp IDs ee kala go\'a leh.',
-      },
+        help: "La taliyay. Lambarka taleefanka ama WhatsApp IDs ee kala go'a leh."
+      }
     },
     search: 'Raadi farriimaha…',
     loading: 'Ku soo dejinaya barnaamijyada farriimaha…',
@@ -1315,8 +1367,7 @@ export const so = defineLocale({
     failedUpdate: name => `Kama cusbooneysiiyay ${name}`,
     failedSave: name => `Kama keydiyay ${name}`,
     failedClear: key => `Kama nadiifin ${key}`,
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   webhooks: {
     search: 'Baar webhooks...',
@@ -1325,7 +1376,8 @@ export const so = defineLocale({
     hint: 'Isbeddelada subscription-ka hot-reload marka receiver-ku uu shaqeeyo. Subscription-ka aan firfircoonayn wuu diidi doonaa dhacdooyinka soo gasha.',
     empty: 'Wali ma jiro subscription-ka webhook.',
     disabledTitle: 'Webhook receiver-ka waa la joojiyay',
-    disabledBody: 'Webhooks waa platform-oodhigood u gaar ah. Awoodi halkan si aad u aqbalato HTTP events soo gasha; chat channels waa kaliya loo baahan yahay marka subscription uu u gudbo Telegram, Discord, Slack, ama channel kale.',
+    disabledBody:
+      'Webhooks waa platform-oodhigood u gaar ah. Awoodi halkan si aad u aqbalato HTTP events soo gasha; chat channels waa kaliya loo baahan yahay marka subscription uu u gudbo Telegram, Discord, Slack, ama channel kale.',
     enable: 'Kor webhooks',
     enabling: 'Koraysaa...',
     enableRow: 'Kor',
@@ -1338,7 +1390,8 @@ export const so = defineLocale({
     deleteDescSuffix: '. Tani lama soo celin karin.',
     newSubscription: 'Subscription cusub',
     restarting: 'Gateway-ka waa la dib u bilaabay...',
-    restartNeeded: 'Webhooks waa la awooday, laakiin gateway-ku wali wuxuu u baahan yahay dib u bilaabasho ka hor receiver-ku uu soo galo.',
+    restartNeeded:
+      'Webhooks waa la awooday, laakiin gateway-ku wali wuxuu u baahan yahay dib u bilaabasho ka hor receiver-ku uu soo galo.',
     restartGateway: 'Dib u bilaab gateway',
     restartingGateway: 'Dib u bilaabayaa...',
     enabledRestarting: 'Webhooks waa la awooday; gateway-ka waa la dib u bilaabayaa...',
@@ -1372,7 +1425,7 @@ export const so = defineLocale({
       github_comment: 'Falada GitHub',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     subscriptions: (count: number) => `Isdiiwaangelinta (${count})`,
     enabled: (name: string) => `La hawlgeliyay: "${name}"`,
@@ -1380,7 +1433,7 @@ export const so = defineLocale({
     deleteFailed: (name: string) => `Kama tirtiray "${name}"`,
     toggleFailed: (name: string) => `Kama cusbooneysiiyay "${name}"`,
     restartFailed: (detail: string) => `Dib u bilaabista Gateway-ga way fashilantay${detail}`,
-    createFailed: (detail: string) => `Kama abuuri ${detail}`,
+    createFailed: (detail: string) => `Kama abuuri ${detail}`
   },
   profiles: {
     renameMenu: 'Magaca beddel…',
@@ -1458,7 +1511,7 @@ export const so = defineLocale({
     skills: count => `${count} ${count === 1 ? 'skill' : 'skills'}`,
     soulPlaceholder: mode => `Tilmaanta nidaamka / shakhsiyadda profile-kan.
 Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
-    invalidName: hint => `Magac khaldan. ${hint}`,
+    invalidName: hint => `Magac khaldan. ${hint}`
   },
   cron: {
     close: 'Xir cron',
@@ -1472,14 +1525,14 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       paused: 'joogteeyay',
       disabled: 'la joojiyay',
       error: 'khalad',
-      completed: 'waxaa la dhammeeyay',
+      completed: 'waxaa la dhammeeyay'
     },
     deliveryLabels: {
       local: 'Kan desktop',
       email: 'Iimayl',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'Maalin kasta',
@@ -1488,7 +1541,7 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       monthly: 'Bisha kasta',
       hourly: 'Saacad kasta',
       'every-15-minutes': 'Dib ugu 15 daqiiqo',
-      custom: 'Heshiis',
+      custom: 'Heshiis'
     },
     scheduleHints: {
       daily: 'Maalin kasta ee 9:00 AM',
@@ -1497,7 +1550,7 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       monthly: 'Maalinta koowaad ee bisha kasta ee 9:00 AM',
       hourly: 'Dhinaca sare ee saacad kasta',
       'every-15-minutes': 'Dib ugu 15 daqiiqo',
-      custom: 'Cron syntax ama luqol dabiici ah',
+      custom: 'Cron syntax ama luqol dabiici ah'
     },
     days: {
       '0': 'Itu',
@@ -1507,13 +1560,14 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       '4': 'Khamiis',
       '5': 'Jimco',
       '6': 'Sabti',
-      '7': 'Axad',
+      '7': 'Axad'
     },
     failedSave: 'Guul darroon in la kaydiyo cron job',
     editTitle: 'Tafatir cron job',
     createTitle: 'Cron job cusub',
     editDesc: 'Cusbooneeji jadwalka, prompt-ka, ama gaadhsiinta. Isbeddelada waxay ku dhacdaa wakhtiga xiga.',
-    createDesc: 'Jadwal prompt si otomaatig ah u dhaqaaq. Isticmaal cron syntax ama weedh dabiici ah sida \'saacad kasta\' ama \'mar kasta 15 daqiiqo\'.',
+    createDesc:
+      "Jadwal prompt si otomaatig ah u dhaqaaq. Isticmaal cron syntax ama weedh dabiici ah sida 'saacad kasta' ama 'mar kasta 15 daqiiqo'.",
     nameLabel: 'Magac',
     namePlaceholder: 'Warbixinta subax',
     promptLabel: 'Dhiirigelinta',
@@ -1525,7 +1579,7 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     modelDefault: 'Habayn (modelka guud)',
     customScheduleLabel: 'Jadwal gaar ah',
     customPlaceholder: '0 9 * * * ama maalmaha xoreyo 9am',
-    customHint: 'Cron expression, ama weedho sida \'saacad kasta\' ama \'maalmaha xoreyo 9am\'.',
+    customHint: "Cron expression, ama weedho sida 'saacad kasta' ama 'maalmaha xoreyo 9am'.",
     optional: 'Ikhtiyaar ah',
     promptRequired: 'Dhiirigelinta waa lagama maarmaan.',
     promptScheduleRequired: 'Dhiirigelinta iyo jadwalka waa lagama maarmaan.',
@@ -1535,7 +1589,7 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     createAction: 'Samee cron',
     tabs: {
       jobs: 'Shaqooyin',
-      blueprints: 'Qorsheyo',
+      blueprints: 'Qorsheyo'
     },
     blueprints: {
       tab: 'Qorsheyo',
@@ -1549,11 +1603,12 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       loading: 'Wada qaad qorsheyo...',
       failedLoad: 'La guul darroon wada qaadista qorsheyo',
       emptyTitle: 'Qorsheyo ma haysto',
-      emptyDesc: 'Qorsheyo automation ma haysto backend-kan.',
+      emptyDesc: 'Qorsheyo automation ma haysto backend-kan.'
     },
     topOfHour: 'Dhawaqa ugu sarreeya saacad kasta',
     newCron: 'Cron cusub',
-    emptyDescNew: 'Heshi la qorsheeyo in la dhageysto cron. OpenAmer wuxuu ku dhamaystir doonaa natiijada meesha aad doortay.',
+    emptyDescNew:
+      'Heshi la qorsheeyo in la dhageysto cron. OpenAmer wuxuu ku dhamaystir doonaa natiijada meesha aad doortay.',
     emptyDescSearch: 'Isku day weysoogel oo raad raadin.',
     emptyTitleNew: 'Wali ma jiro shaqooyin la qorsheeyay',
     emptyTitleSearch: 'Maar gelin',
@@ -1592,7 +1647,7 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     everyDayOfWeekAt: (day, time) => `${day} kasta ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Bil kasta maalinta ${dayOfMonth} ${time}`,
     everyHourAt: minute => `Saacad kasta :${minute}`,
-    actionsFor: title => `Ficilada ${title}`,
+    actionsFor: title => `Ficilada ${title}`
   },
   artifacts: {
     refreshing: 'Cusboonaysiinta',
@@ -1602,7 +1657,8 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     tabFiles: 'Fayilada',
     tabLinks: 'Xiriirada',
     noArtifactsTitle: 'Ma wax soo saarayn',
-    noArtifactsDesc: 'Sawirada iyo faayilada la soo saaray ayaa halkan ku soo bixi doonaan marka seshooyinka soo saaraan.',
+    noArtifactsDesc:
+      'Sawirada iyo faayilada la soo saaray ayaa halkan ku soo bixi doonaan marka seshooyinka soo saaraan.',
     failedLoad: 'Wax soo saarku wuu ku guuldareysay wada qaladin',
     openFailed: 'Furashada waa ku guuldareysay',
     itemsImage: 'sawirada',
@@ -1626,14 +1682,14 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     search: 'Raadi alaab...',
     refresh: 'Cusbooneeji alaabta',
     rangeOf: (start, end, total) => `${start}-${end} ee ${total}`,
-    goToPage: (itemLabel, page) => `Tag bogga ${itemLabel} ${page}`,
+    goToPage: (itemLabel, page) => `Tag bogga ${itemLabel} ${page}`
   },
   sidebar: {
     nav: {
       'new-session': 'Sesho cusub',
       skills: 'Awoodo',
       messaging: 'Olole',
-      artifacts: 'Wax soo saar',
+      artifacts: 'Wax soo saar'
     },
     searchAria: 'Raadi seshooyinka',
     searchPlaceholder: 'Raadi seshooyinka…',
@@ -1684,8 +1740,10 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       copyPath: 'Nuqul meesha',
       removeFromSidebar: 'Pari bidix',
       createFailed: 'Ma awoodin in mashaarijada la abuuro',
-      staleBackend: 'Cusboonaysiin backend OpenAmer si uu u abuuro mashaarijo — backendkeeda waa da\' weyn in ka badan app-kan desktop (Settings → Updates → Backend).',
-      deleteConfirm: 'Tani waxay tuurtaa mashaarijka la keydiyay OpenAmer. Filaadyada, git repos, iyo worktrees ma badalaan.',
+      staleBackend:
+        "Cusboonaysiin backend OpenAmer si uu u abuuro mashaarijo — backendkeeda waa da' weyn in ka badan app-kan desktop (Settings → Updates → Backend).",
+      deleteConfirm:
+        'Tani waxay tuurtaa mashaarijka la keydiyay OpenAmer. Filaadyada, git repos, iyo worktrees ma badalaan.',
       startWork: 'Worktree cusub',
       newWorktreeTitle: 'Worktree cusub',
       newWorktreeDesc: 'Magaca u qor branch-ka ee shaygan.',
@@ -1705,14 +1763,16 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       noBranches: 'Lama helin shabakado',
       removeWorktree: 'Tuur worktree',
       removeWorktreeFailed: 'Ma awoodin in la tuuro worktree (isbeddel yaray?).',
-      removeWorktreeConfirm: 'Tuur oo ka saar git (waxay tuuraysaa folder-ka worktree; branch-ku wuu joogaa), ama u dhowi sidebar oo u dhaqaaq worktree disk-ka.',
-      removeWorktreeDirty: 'Shaygan worktree wuxuu leeyahay isbeddel yaray. Tuur si adag (tuur iyadoo waxay tuuraysaa?), ama u dhowi lane oo u dhaqaaq disk-ka.',
+      removeWorktreeConfirm:
+        'Tuur oo ka saar git (waxay tuuraysaa folder-ka worktree; branch-ku wuu joogaa), ama u dhowi sidebar oo u dhaqaaq worktree disk-ka.',
+      removeWorktreeDirty:
+        'Shaygan worktree wuxuu leeyahay isbeddel yaray. Tuur si adag (tuur iyadoo waxay tuuraysaa?), ama u dhowi lane oo u dhaqaaq disk-ka.',
       forceRemove: 'Tuur si adag',
       back: 'Mashaarijada oo dhan',
       branchOff: () => ({ after: '', before: 'branch off ' }),
       enter: label => `Fur ${label}`,
       reorder: label => `Dib u habee ${label}`,
-      toggle: label => `Daar/dami ${label} fadhiyada`,
+      toggle: label => `Daar/dami ${label} fadhiyada`
     },
     row: {
       sessionRunning: 'Saxiq socota',
@@ -1745,21 +1805,21 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       untitledChat: id => `Wadahadal ${id}`,
       ageDay: 'maalin',
       ageHour: 'saacad',
-      ageMin: 'daqiiqad',
+      ageMin: 'daqiiqad'
     },
     dateDivider: {
       today: 'Maalinta hore',
       yesterday: 'Beryahan',
       thisWeek: 'Wax yar oo usbuuca',
       lastWeek: 'Usbuuc hore',
-      thisMonth: 'Bisha hore',
+      thisMonth: 'Bisha hore'
     },
     loading: 'Waa la soo gelinayaa…',
     loadMore: 'Shub in ka badan',
     noMatch: query => `Fadhiyo lama helin oo u dhigma “${query}”.`,
     newSessionIn: label => `Fadhi cusub gudaha ${label}`,
     showMoreIn: (count, label) => `Muuji ${count} dheeraad ah gudaha ${label}`,
-    loadCount: step => `Soo rar ${step} dheeraad ah`,
+    loadCount: step => `Soo rar ${step} dheeraad ah`
   },
   composer: {
     message: 'Fariin',
@@ -1800,7 +1860,7 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       '/resume': 'Sii wad wada hadal hore',
       '/details': 'Xakamee heerka faahfaahinta',
       '/copy': 'Nuqul xulasho ama dhiibta ugu dambeysay',
-      '/quit': 'Ka bax OpenAmer',
+      '/quit': 'Ka bax OpenAmer'
     },
     hotkeyDescs: {
       'composer.mention': 'Tixraac fayl, kalaad, urls, git',
@@ -1810,7 +1870,7 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       'composer.sendQueued': 'Dirso qaybta xiga ee hoggansan',
       'keybinds.openPanel': 'Dhammaan fadhigaadaha jadwalka',
       'composer.cancel': 'Xir popover · jooji run',
-      'composer.history': 'Waree popover / taariikh',
+      'composer.history': 'Waree popover / taariikh'
     },
     attachUrlTitle: 'Ku lifaaq URL',
     attachUrlDesc: 'OpenAmer waxay soo qaadan doontaa bogga oo ku daraysa macnaha turn-kan.',
@@ -1828,7 +1888,8 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     queueResume: 'Sii wad',
     queueResumeTip: 'Joogteeyay Stop — sii wad dirinta turn-ka hoggansan',
     queueStuckTitle: 'Fariin la hogaaminayay ma soo dirin',
-    queueStuckBody: 'Wakhtigii la hogaaminayay wuxuu mar kale diiday inuu soo diro. Wali waa kala saarinta — isku day inaad mar soo dirto.',
+    queueStuckBody:
+      'Wakhtigii la hogaaminayay wuxuu mar kale diiday inuu soo diro. Wali waa kala saarinta — isku day inaad mar soo dirto.',
     previewUnavailable: 'Muuqal ma heli karo',
     dictating: 'Qaacid',
     preparingAudio: 'Diyaarinta codka',
@@ -1854,37 +1915,37 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       codeReview: {
         label: 'Dib-u-eegis',
         description: 'Hubi isbeddelka hadda jirta si loo helo dhicis, xataa aan la hadlin, iyo imtixaan maqan.',
-        text: 'Fadlan dib u eegis iskani si loo helo burooyin, dhicis, iyo imtixaan maqan.',
+        text: 'Fadlan dib u eegis iskani si loo helo burooyin, dhicis, iyo imtixaan maqan.'
       },
       implementationPlan: {
         label: 'Qorshe hirgelin',
         description: 'Qor habka ka hor intaadan code taabanin si diffagu u hadho.',
-        text: 'Fadlan samee qorshe hirgelin kooban ka hor intaadan code beddelin.',
+        text: 'Fadlan samee qorshe hirgelin kooban ka hor intaadan code beddelin.'
       },
       explainThis: {
         label: 'Sharax tan',
         description: 'Maraaruj code xulashan sida ay u shaqaynayso oo ku xir faylaha muhiimka ah.',
-        text: 'Fadlan sharax sida tan u shaqaynayso oo ii caddee faylaha muhiimka ah.',
-      },
+        text: 'Fadlan sharax sida tan u shaqaynayso oo ii caddee faylaha muhiimka ah.'
+      }
     },
     wakingProfile: profile => `Soo toosasho ${profile}…`,
     newSessionPlaceholders: [
       'Maxaan dhisaynaa?',
       'OpenAmer sii hawl',
-      "Maxaa maskaxdaada ku jira?",
+      'Maxaa maskaxdaada ku jira?',
       'Qeex waxa aad u baahan tahay',
       'Maxaan wax ka qabannaa?',
       'Wax kasta weydii',
-      'Ku bilow yool',
+      'Ku bilow yool'
     ],
     followUpPlaceholders: [
       'Dir fariin dabagal',
       'Ku dar xog dheeraad ah',
       'Sifee codsiga',
-      "Maxaa xiga?",
+      'Maxaa xiga?',
       'Sii wad',
       'Sii fogee',
-      'Hagaaji ama sii wad',
+      'Hagaaji ama sii wad'
     ],
     queued: count => `${count} Safka ku jira`,
     queuedPaused: count => `${count} Safka ku jira — la hakiyay`,
@@ -1892,7 +1953,7 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     previewLabel: label => `Horudhac ${label}`,
     couldNotPreview: label => `Lama horudhaci karin ${label}`,
     removeAttachment: label => `Ka saar ${label}`,
-    url: 'URL…',
+    url: 'URL…'
   },
   updates: {
     applyStatus: {
@@ -1901,11 +1962,12 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       pulling: 'Backend waa la cusboonaysiinayaa…',
       restarting: 'Backend-ku waa la dib u baxayaa in uu cusboonaysiinka uu soo darto…',
       notAvailable: 'Cusboonaysi ma dhawaaqin midkan backend-ka.',
-      failed: 'Cusboonaysi backend-ka wuu khaladay.',
+      failed: 'Cusboonaysi backend-ka wuu khaladay.'
     },
     appErrors: {
-      updateLocked: 'Update waa la joojiyay: OpenAmer window kale ama terminal running openamer ayaa hayin install-kan furan. Close oo celi.',
-      updateFailed: 'Update ma dhammaan. Aan walwal ahayn — waxba lama lumin. Adi ma soo celi kartaa hadda.',
+      updateLocked:
+        'Update waa la joojiyay: OpenAmer window kale ama terminal running openamer ayaa hayin install-kan furan. Close oo celi.',
+      updateFailed: 'Update ma dhammaan. Aan walwal ahayn — waxba lama lumin. Adi ma soo celi kartaa hadda.'
     },
     stages: {
       restart: 'OpenAmer waa la soo baxayaa…',
@@ -1919,7 +1981,7 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       pull: 'Si dhow…',
       pydeps: 'Dhammaystiray…',
       update: 'La cusboonaysiiyey OpenAmer…',
-      rebuild: 'La dhisayaa desktop app…',
+      rebuild: 'La dhisayaa desktop app…'
     },
     checking: 'Waxaan raadinayaa cusboonaysiin…',
     checkFailedTitle: 'Ma awoodin in aan cusboonaysiin hubin',
@@ -1938,20 +2000,24 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     updateNow: 'Cusboonaysi hadda',
     maybeLater: 'Mar kale',
     manualTitle: 'Cusboonaysi ka timi terminal-kaaga',
-    manualBody: 'Waxaad OpenAmer ka installaysay command line-ka, sidaas darteed cusboonaysiintu waxay ku shaqeeyaan halkaas. Ku darto tani terminal-kaaga:',
+    manualBody:
+      'Waxaad OpenAmer ka installaysay command line-ka, sidaas darteed cusboonaysiintu waxay ku shaqeeyaan halkaas. Ku darto tani terminal-kaaga:',
     manualPickedUp: 'OpenAmer wuxuu qaadi doonaa version-ka cusub marka aad ku bilaabato',
     guiSkewTitle: 'Cusboonaysi app-ka desktop-ka',
-    guiSkewBody: 'Backend-ku waa la cusboonaysiiyay, laakiin pakan kan desktop app-ka lama beddelay. Cusboonaysi ama cusboonaysi cusub samee OpenAmer desktop app-ka (your AppImage / .deb / .rpm) si ay u wada sax.',
+    guiSkewBody:
+      'Backend-ku waa la cusboonaysiiyay, laakiin pakan kan desktop app-ka lama beddelay. Cusboonaysi ama cusboonaysi cusub samee OpenAmer desktop app-ka (your AppImage / .deb / .rpm) si ay u wada sax.',
     copy: 'Nuqul',
     copied: 'Waa la nuqulay',
     done: 'Dhammaystir',
-    applyingBody: 'OpenAmer updater-ku wuxuu qabsadaa daaqadiisa oo u qaadaysa OpenAmer marka uu dhammaysto. Fadlan ha cusboonaysiin OpenAmer adiga oo kale inta uu cusboonaysiinayay.',
-    applyingBodyBackend: 'Backend-ka fog wuxuu ku shaqeeyaa cusboonaysiinka oo wuxuu dib u bixin doonaa. OpenAmer wuxuu isku xiri doonaa markuu soo laabto.',
+    applyingBody:
+      'OpenAmer updater-ku wuxuu qabsadaa daaqadiisa oo u qaadaysa OpenAmer marka uu dhammaysto. Fadlan ha cusboonaysiin OpenAmer adiga oo kale inta uu cusboonaysiinayay.',
+    applyingBodyBackend:
+      'Backend-ka fog wuxuu ku shaqeeyaa cusboonaysiinka oo wuxuu dib u bixin doonaa. OpenAmer wuxuu isku xiri doonaa markuu soo laabto.',
     applyingClose: 'Daaqadan waxay isku xirtaa inta cusboonaysiinku socdo, markaas OpenAmer wuxuu isaga u furayaa.',
     errorTitle: 'Cusboonaysi ma dhammaystay',
     errorBody: 'Walaac ma jiro — waxba lama lumiyay. Waa adiga oo isku day karaa hadda.',
     notNow: 'Ma hadda',
-    moreChanges: count => `+ ${count} isbeddelo dheeraad ah${count === 1 ? '' : 's'} ayaa lagu daray.`,
+    moreChanges: count => `+ ${count} isbeddelo dheeraad ah${count === 1 ? '' : 's'} ayaa lagu daray.`
   },
   install: {
     stageStates: {
@@ -1959,7 +2025,7 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       running: 'Gudagnaa',
       succeeded: 'Dhammaystir',
       skipped: 'Digtoonaaday',
-      failed: 'Fashil',
+      failed: 'Fashil'
     },
     oneTimeTitle: 'OpenAmer waxay u baahan tahay hal mar oo lagu rakibay',
     installCommand: 'Amarka Install',
@@ -1971,12 +2037,14 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     setupChoiceDesc: 'Xir app-kan OpenAmer gateway aad hore u running tahay, ama OpenAmer u locally hadda computer-ka.',
     connectExistingTitle: 'Xir OpenAmer hore',
     connectExistingShort: 'Xir hore',
-    connectExistingDesc: 'Isticmaal backend remote ah oo session token ama browser sign-in leh. Local install ma bilaaban doono.',
+    connectExistingDesc:
+      'Isticmaal backend remote ah oo session token ama browser sign-in leh. Local install ma bilaaban doono.',
     installLocalTitle: 'OpenAmer u locally hadda install',
     installLocalDesc: 'Download OpenAmer, samee Python environment-kiisa, oo backend u running hadda computer-ka.',
     localStartUnavailable: 'Local installation ma bilaaban karin. Restart OpenAmer Desktop oo celi.',
     remoteSetupTitle: 'Xir OpenAmer hore',
-    remoteSetupDesc: 'Gali gateway URL-kaaga. OpenAmer Desktop waxay ogaan doontaa in uu u baahan yahay token ama browser sign-in.',
+    remoteSetupDesc:
+      'Gali gateway URL-kaaga. OpenAmer Desktop waxay ogaan doontaa in uu u baahan yahay token ama browser sign-in.',
     remoteUrlTitle: 'URL-ga Gateway',
     remoteUrlDesc: 'Isticmaal base URL-ga OpenAmer gateway, oo ay ku jirto https:// marka remote.',
     remoteUrlPlaceholder: 'https://gateway.example.com/openamer',
@@ -2000,8 +2068,10 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     failedTitle: 'Furitaanku wuu kala qaatay',
     settingUpTitle: 'OpenAmer Agent waa la dhisayaa',
     finishingTitle: 'Waa dhammaystirayaa',
-    failedDesc: 'Mid ka mid ah tallaabooyinka furitaanka wuu kala qaatay. Windows-ka, tani waxay dhici kartaa haddii OpenAmer CLI ama instance-ka desktop-ka kale ay isla socdaan. Joji tallaabooyinka OpenAmer ee isla socda, markaas dib u tijaabi. Tixgeli faahfaahinaha hoose ama desktop log-ka si aad u hesho dhammaystirka oo dhan.',
-    activeDesc: 'Tani waa hagitaan kaliya. OpenAmer installer-ku wuxuu soo dajinayaa dependencies iyo wuxuu qeexayaa machine-kaaga. Hagitaannada soo socda wuxuu ka gudbi doonaa tani.',
+    failedDesc:
+      'Mid ka mid ah tallaabooyinka furitaanka wuu kala qaatay. Windows-ka, tani waxay dhici kartaa haddii OpenAmer CLI ama instance-ka desktop-ka kale ay isla socdaan. Joji tallaabooyinka OpenAmer ee isla socda, markaas dib u tijaabi. Tixgeli faahfaahinaha hoose ama desktop log-ka si aad u hesho dhammaystirka oo dhan.',
+    activeDesc:
+      'Tani waa hagitaan kaliya. OpenAmer installer-ku wuxuu soo dajinayaa dependencies iyo wuxuu qeexayaa machine-kaaga. Hagitaannada soo socda wuxuu ka gudbi doonaa tani.',
     fetchingManifest: 'Soo qaade manifest-ka installer...',
     error: 'Khalad',
     hideOutput: 'Pridi soo bandhigga installer-ka',
@@ -2013,13 +2083,14 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     copiedOutput: 'Waa la koobay!',
     copyOutput: 'Koob soo bandhig',
     reloadRetry: 'Xirso oo dib u tijaabi',
-    unsupportedDesc: platform => `Rakibinta otomaatiga ah ee furitaanka koowaad weli kama jirto ${platform}. Fur Terminaalka oo socodsii amarka hoose, ka dibna dib u bilow barnaamijkan. Furitaannada xiga ayaa tallaabadan ka boodi doona.`,
+    unsupportedDesc: platform =>
+      `Rakibinta otomaatiga ah ee furitaanka koowaad weli kama jirto ${platform}. Fur Terminaalka oo socodsii amarka hoose, ka dibna dib u bilow barnaamijkan. Furitaannada xiga ayaa tallaabadan ka boodi doona.`,
     authNeedsOauth: provider => `Ku gal ${provider} ka hor intaadan tijaabin albaabkan.`,
     signInWith: provider => `Ku gal ${provider}`,
     testSucceeded: (baseUrl, version) => `Ku xiran ${baseUrl}${version ? ` (${version})` : ''}.`,
     progress: (completed, total) => `${completed} ka mid ah ${total} tallaabooyin waa dhammaaday`,
     currentStage: stage => ` -- hadda: ${stage}`,
-    lines: count => `${count} sadar${count === 1 ? '' : 's'}`,
+    lines: count => `${count} sadar${count === 1 ? '' : 's'}`
   },
   statusStack: {
     coding: {
@@ -2035,8 +2106,10 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       viewAsList: 'Liis u eeg',
       revert: 'Noqo',
       revertAll: 'Dhamaan Noqo',
-      revertConfirm: 'Iska dhaaf isbeddelka failkan oo dib u soo celi xaaladda la gacanta? Tani ma noqon karo in la yiraahdo.',
-      revertAllConfirm: 'Iska dhaaf dhammaan isbeddelada oo dib u soo celi failaadhka xaaladda la gacanta? Tani ma noqon karo in la yiraahdo.',
+      revertConfirm:
+        'Iska dhaaf isbeddelka failkan oo dib u soo celi xaaladda la gacanta? Tani ma noqon karo in la yiraahdo.',
+      revertAllConfirm:
+        'Iska dhaaf dhammaan isbeddelada oo dib u soo celi failaadhka xaaladda la gacanta? Tani ma noqon karo in la yiraahdo.',
       staged: 'Sokow',
       noChanges: 'Ma jiro isbeddel',
       notRepo: 'Ma aha kayd Git',
@@ -2053,18 +2126,19 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       openPr: 'Fur PR',
       ghMissing: 'Rii soo dhig GitHub CLI (gh) oo gasho inaad PR kasta furto',
       agentShip: 'Weydii OpenAmer inuu furto PR',
-      agentShipPrompt: 'Dib-u-eeg isbeddelka hadda jira, xaqiiji iyaga oo farriin conventional-commit cad, gudbi laanta, oo fur pull request.',
+      agentShipPrompt:
+        'Dib-u-eeg isbeddelka hadda jira, xaqiiji iyaga oo farriin conventional-commit cad, gudbi laanta, oo fur pull request.',
       newBranch: 'Laan cusub',
       title: 'La shaqeeyay',
       noBranch: 'Laamo ma jiro',
-      detached: 'Go\'doomiyay',
+      detached: "Go'doomiyay",
       changed: count => `${count} la beddelay`,
       ahead: count => `${count} ka hor`,
       behind: count => `${count} ka dambe`,
       branchOffFrom: base => `Laan cusub oo ka soo jeedda ${base}`,
       switchTo: branch => `Ku beddel ${branch}`,
       switchFailed: branch => `Lama beddeli karin ${branch}`,
-      worktrees: 'Geedaha shaqada',
+      worktrees: 'Geedaha shaqada'
     },
     agents: 'Wakilayaal',
     running: 'Wax qabanaya',
@@ -2073,12 +2147,13 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     background: count => `${count} Asalka`,
     subagents: count => `${count} Wakiil-hoosaad${count === 1 ? '' : 's'}`,
     todos: (done, total) => `Hawlo ${done}/${total}`,
-    exit: code => `ka bax ${code}`,
+    exit: code => `ka bax ${code}`
   },
   onboarding: {
     headerTitle: 'Aynu ku hagayo OpenAmer Agent',
     headerDesc: 'Xir provider-ka model si aad u billowdo. Badan oo xeelado hal click ayaa qaadan kara.',
-    preparingInstall: 'OpenAmer wuu dhammaystirayaa furitaanka. Tani badanaa waxay qaadataa ilbiriqsi yar oo kaliya marka ugu horreysa la rurayo.',
+    preparingInstall:
+      'OpenAmer wuu dhammaystirayaa furitaanka. Tani badanaa waxay qaadataa ilbiriqsi yar oo kaliya marka ugu horreysa la rurayo.',
     starting: 'OpenAmer waa la bilaabayaa...',
     lookingUpProviders: 'Baaraya providers...',
     collapse: 'Kule',
@@ -2093,28 +2168,29 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     apiKeyOptions: {
       fireworks: {
         short: 'Model API toos ah',
-        description: 'Access toos ah oo models ee Fireworks AI lagu dhisay.',
+        description: 'Access toos ah oo models ee Fireworks AI lagu dhisay.'
       },
       openrouter: {
         short: 'Mid key ah, models badan',
-        description: 'Wuxuu dhisay sadex boqol oo models oo hal key ah. Default wanaagsan oo cusub.',
+        description: 'Wuxuu dhisay sadex boqol oo models oo hal key ah. Default wanaagsan oo cusub.'
       },
       openai: {
         short: 'Models GPT-class ah',
-        description: 'Access toos ah oo OpenAI models.',
+        description: 'Access toos ah oo OpenAI models.'
       },
       gemini: {
         short: 'Moodooyinka Gemini',
-        description: 'Helitaan toos ah oo laga helo moodooyinka Google Gemini.',
+        description: 'Helitaan toos ah oo laga helo moodooyinka Google Gemini.'
       },
       xai: {
         short: 'Moodooyinka Grok',
-        description: 'Helitaan toos ah oo laga helo moodooyinka xAI Grok.',
+        description: 'Helitaan toos ah oo laga helo moodooyinka xAI Grok.'
       },
       local: {
         short: 'isku-martigeliyay',
-        description: 'U jeedi OpenAmer barta dhamaadka ee maxalli ah ama isku-martigeliyay ee la jaanqaadka OpenAI (vLLM, llama.cpp, Ollama, iwm).',
-      },
+        description:
+          'U jeedi OpenAmer barta dhamaadka ee maxalli ah ama isku-martigeliyay ee la jaanqaadka OpenAI (vLLM, llama.cpp, Ollama, iwm).'
+      }
     },
     backToSignIn: 'Ku noqo galitaanka',
     getKey: 'Hel fure',
@@ -2127,7 +2203,7 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     flowSubtitles: {
       pkce: 'Wuxuu furayaa browserkaaga si aad u gasho, ka dibna halkan ayuu sii socdaa.',
       device_code: 'Wuxuu browserkaaga ka furayaa bog xaqiijin — OpenAmer si otomaatig ah ayuu isku xidhaa.',
-      external: 'Hal mar ka gal terminalkaaga, ka dibna ku soo noqo sheekaysiga.',
+      external: 'Hal mar ka gal terminalkaaga, ka dibna ku soo noqo sheekaysiga.'
     },
     startingSignIn: provider => `Galitaanka ${provider} waa bilaabmaya...`,
     verifyingCode: provider => `Koodkaaga ${provider} waa la xaqiijinayaa...`,
@@ -2141,11 +2217,13 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     copyAuthCode: 'Koobi koodhka oggolaanshaha oo hoos ku dheji.',
     pasteAuthCode: 'Dheji koodhka oggolaanshaha',
     reopenAuthPage: 'Dib u fur bogga oggolaanshaha',
-    autoBrowser: provider => `Waxaan ${provider} kaga furnay browser-kaaga. Halkaas ku ogolow OpenAmer oo si toos ah ayaa lagugu xiri doonaa — waxba ma koobiyeysid ama ma dhejinaysid.`,
+    autoBrowser: provider =>
+      `Waxaan ${provider} kaga furnay browser-kaaga. Halkaas ku ogolow OpenAmer oo si toos ah ayaa lagugu xiri doonaa — waxba ma koobiyeysid ama ma dhejinaysid.`,
     reopenSignInPage: 'Dib u fur bogga gelitaanka',
     waitingAuthorize: 'Waxaan sugaynaa oggolaanshahaaga...',
-    externalPending: provider => `${provider} waxay ku gashaa CLI u gaar ah. Amarradan ku socodsii terminal, ka dibna soo noqo oo dooro "Waan galay":`,
-    signedIn: "Waan galay",
+    externalPending: provider =>
+      `${provider} waxay ku gashaa CLI u gaar ah. Amarradan ku socodsii terminal, ka dibna soo noqo oo dooro "Waan galay":`,
+    signedIn: 'Waan galay',
     deviceCodeOpened: provider => `Waxaan ${provider} kaga furnay browser-kaaga. Koodhkan halkaas ku geli:`,
     reopenVerification: 'Dib u fur bogga xaqiijinta',
     copy: 'Koobi',
@@ -2156,7 +2234,7 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     price: (input, output) => `${input} gudaha / ${output} baxa Mtok kasta`,
     change: 'Beddel',
     startChatting: 'Bilow',
-    docs: provider => `${provider} dukumeenti`,
+    docs: provider => `${provider} dukumeenti`
   },
   modelPicker: {
     loadFailed: 'Modelada lama soo xiri karin',
@@ -2172,13 +2250,13 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     search: 'Sifee bixiyeyaasha iyo moodallada...',
     noModels: 'Ma jiraan moodallo la helay.',
     addProvider: 'Ku dar bixiye',
-    pro: 'Xirfadle',
+    pro: 'Xirfadle'
   },
   modelVisibility: {
     title: 'Modelada',
     search: 'Baar modelada',
     noAuthenticatedProviders: 'Ma jiro isku xiriyeyaal',
-    addProvider: 'Ku dar isku xiriyeyaal…',
+    addProvider: 'Ku dar isku xiriyeyaal…'
   },
   shell: {
     windowControls: 'Xakamada daaftada',
@@ -2189,7 +2267,7 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       noModels: 'Modelada lama helin',
       editModels: 'Tafatir Modelada…',
       refreshModels: 'Cusboonaysiin Modelada',
-      fast: 'Dhaqso',
+      fast: 'Dhaqso'
     },
     modelOptions: {
       noOptions: 'Ma jiro doorashooyin tan model',
@@ -2205,7 +2283,7 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       max: 'Ugu sarreeya',
       updateFailed: 'Cusboonaysiin doorashada model waa la fashilmay',
       fastFailed: 'Dhaqso cusboonaysiin waa la fashilmay',
-      ultra: 'Aad u sarreeya',
+      ultra: 'Aad u sarreeya'
     },
     gatewayMenu: {
       gateway: 'Gacmeed',
@@ -2220,7 +2298,7 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       recentActivity: 'Dhaqdhaqaaqa ugu dambeeyay',
       viewAllLogs: 'Arag dhammaan logada →',
       messagingPlatforms: 'Platformyada isgaarsiinta',
-      connection: label => `Xiriirka: ${label}`,
+      connection: label => `Xiriirka: ${label}`
     },
     approvalMode: {
       title: 'Heerka oggolaanshaha',
@@ -2230,7 +2308,7 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       smartDescription: 'Otomaatig u qiimee ficilada',
       off: 'Iska jir',
       offDescription: 'Fic iyada oo aan oggolaansho lahayn',
-      ariaLabel: mode => `Habka ansixinta: ${mode}`,
+      ariaLabel: mode => `Habka ansixinta: ${mode}`
     },
     statusbar: {
       unknown: 'Aan la ogyahay',
@@ -2268,18 +2346,19 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
           subagent_definitions: 'Qeexitaanka Hoose-qaade',
           system_prompt: 'Prompt-ka Nidaamka',
           tool_definitions: 'Qeexitaanka Aaladaha',
-          mcp: 'MCP',
+          mcp: 'MCP'
         },
         empty: 'Xog macne ah ma jirto',
         loading: 'Qaybinta Gaaray…',
         title: 'Isticmaalka Macnaha',
         percentFull: percent => `${percent}% Buuxa`,
-        tokenSummary: (used, max) => `${used} / ${max} Tokenyo`,
+        tokenSummary: (used, max) => `${used} / ${max} Tokenyo`
       },
       openContextUsage: 'Fur Qaybinta Isticmaalka Macnaha',
       session: 'Wakhtiga',
       runtimeSessionElapsed: 'Wakhtiga Runta Dhacay',
-      yoloOn: 'YOLO on — isla markiiba waxaad ansixinaysaa amarrada khatar. Dabar si aad u joojiso. Shift+click beddela guud ahaan.',
+      yoloOn:
+        'YOLO on — isla markiiba waxaad ansixinaysaa amarrada khatar. Dabar si aad u joojiso. Shift+click beddela guud ahaan.',
       yoloOff: 'YOLO off — dabar si isla markiiba loo ansixin lahaa amarrada khatar. Shift+click beddela guud ahaan.',
       modelNone: 'midna',
       noModel: 'Model ma jirto',
@@ -2305,8 +2384,8 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       cron: 'Jadwal',
       webhooks: 'Xiriiriyayaal Web',
       modelTitle: (provider, model) => `Moodel · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
-    },
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
+    }
   },
   rightSidebar: {
     aria: 'Laabta Midig',
@@ -2342,7 +2421,7 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     addToChat: 'Ku dar chatiga',
     folderTip: cwd => `${cwd} — guji si aad u beddesho galka`,
     couldNotPreview: path => `Lama hordhigi karo ${path}`,
-    unreadableBody: error => `Lama akhrin karo galka kan (${error}).`,
+    unreadableBody: error => `Lama akhrin karo galka kan (${error}).`
   },
   preview: {
     tab: 'Hordhac',
@@ -2371,7 +2450,8 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     editing: 'Tafatir',
     unsavedChanges: 'Isbeddel aan la badbaadin',
     diskChangedTitle: 'Faylka wuu isku beddelay',
-    diskChangedBody: 'Kani fayl wuu isku beddelay markii aad furtay. Beddel isaga version-kaaga, ama diid tafatirkaaga oo soo celi?',
+    diskChangedBody:
+      'Kani fayl wuu isku beddelay markii aad furtay. Beddel isaga version-kaaga, ama diid tafatirkaaga oo soo celi?',
     overwrite: 'Ku celin',
     discardReload: 'Tuuro & soo celi',
     console: {
@@ -2392,7 +2472,7 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       sentTitle: 'La diray chat-ka',
       messages: count => `${count} fariimaha konsolka`,
       selected: count => `${count} la doortay`,
-      sentMessage: count => `${count} gelitaan log ah ${count === 1 ? 'y' : 'ies'} lagu daray sanduuqa qoraalka`,
+      sentMessage: count => `${count} gelitaan log ah ${count === 1 ? 'y' : 'ies'} lagu daray sanduuqa qoraalka`
     },
     web: {
       appFailedToBoot: 'Preview app-ka wuu kamaillay inuu boot-ku qaato',
@@ -2413,26 +2493,29 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       reloadingNow: 'Waxaan dib u bilaabayaa preview-ka hadda.',
       restartFailedTitle: 'Preview dib u bilaabinta waa ku guuldarreysay',
       restartFailedMessage: 'OpenAmer ma awoodin inuu server-ka dib u bilaabo.',
-      stillWorking: 'OpenAmer wali waa shaqeeya, laakiin weli ma arag natiijada dib u bilaabinta. Server-ka command-ka wuxuu laga yaabaa inuu foreground-ka shaqeeyo.',
+      stillWorking:
+        'OpenAmer wali waa shaqeeya, laakiin weli ma arag natiijada dib u bilaabinta. Server-ka command-ka wuxuu laga yaabaa inuu foreground-ka shaqeeyo.',
       workspaceReloading: 'Workspace-ka waa isbeddelay, dib u bilaanaya preview-ka',
-      moduleMimeDescription: 'Module scripts waxaa la soo dejinayaa MIME type khalad ah. Tani badanaa waxay la macno tahay in server-ka file-ka static ah uu soo dejiyo Vite/React app halkii server-ka dev ee project-ka ah.',
+      moduleMimeDescription:
+        'Module scripts waxaa la soo dejinayaa MIME type khalad ah. Tani badanaa waxay la macno tahay in server-ka file-ka static ah uu soo dejiyo Vite/React app halkii server-ka dev ee project-ka ah.',
       unreachableDescription: 'Page-ka preview-ka lama gaari karin.',
       fallbackTitle: 'Hordhac',
       lookingRestart: taskId => `OpenAmer waxay raadinaysaa server hordhig ah si ay dib u bilowdo (${taskId})`,
       startRestartFailed: message => `Lama bilaabin dib u bilowga server-ka: ${message}`,
-      finishedRestarting: message => `OpenAmer waxay dhammaystirtay dib u bilowga server-ka hordhigga${message ? `: ${message}` : ''}`,
+      finishedRestarting: message =>
+        `OpenAmer waxay dhammaystirtay dib u bilowga server-ka hordhigga${message ? `: ${message}` : ''}`,
       failedRestarting: message => `Dib u bilowga server-ku waa fashilmay: ${message}`,
       fileChanged: url => `Faylka waa la beddelay, dib ayaa loo soo raryayaa hordhigga: ${url}`,
       filesChanged: (count, url) => `${count} isbeddelo fayl ah, horfiirinta dib ayaa loo rarayaa: ${url}`,
       watchFailed: message => `Lama daawasho karo faylka hordhigga: ${message}`,
       loadFailedConsole: (code, message) => `Raryiddu waa fashilantay${code ? ` (${code})` : ''}: ${message}`,
-      openTarget: url => `Fur ${url}`,
+      openTarget: url => `Fur ${url}`
     },
     closeTab: label => `Xir ${label}`,
     binaryBody: label => `Hordhigga ${label} waxaa laga yaabaa inay muujiso qoraal aan la akhrin karin.`,
     largeBody: (label, size) => `${label} waa ${size}. OpenAmer wuxuu kaliya muujin doonaa 512 KB ee ugu horreeya.`,
     noInlineBody: mimeType => `${mimeType || 'This file type'} wali waxaa lagu lifaaqi karaa xaalad ahaan.`,
-    saveFailed: message => `Lama kaydin karo: ${message}`,
+    saveFailed: message => `Lama kaydin karo: ${message}`
   },
   assistant: {
     thread: {
@@ -2463,11 +2546,12 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       copy: 'Nuqul',
       refresh: 'Cusboonaysi',
       moreActions: 'Wax badan oo ficil ah',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       today: time => `Maanta, ${time}`,
-      yesterday: time => `Shalay, ${time}`,
+      yesterday: time => `Shalay, ${time}`
     },
     approval: {
       gatewayDisconnected: 'Gateway-ka OpenAmer ma xiri karin',
@@ -2481,13 +2565,14 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       reject: 'Diid',
       alwaysTitle: 'Mar walba ogol amarka?',
       alwaysAllow: 'Mar walba u ogol',
-      alwaysDescription: pattern => `Tani waxay ku daraysaa qaabka “${pattern}” liiskaaga oggolaanshaha joogtada ah (~/.openamer/config.yaml). OpenAmer dib uguma weydiin doonto awaamiirta noocan oo kale ah — kalfadhkan ama kuwa mustaqbalka.`,
+      alwaysDescription: pattern =>
+        `Tani waxay ku daraysaa qaabka “${pattern}” liiskaaga oggolaanshaha joogtada ah (~/.openamer/config.yaml). OpenAmer dib uguma weydiin doonto awaamiirta noocan oo kale ah — kalfadhkan ama kuwa mustaqbalka.`
     },
     clarify: {
       notReady: 'Codsashada wali ma diyaar ahayn',
       gatewayDisconnected: 'Gateway-ka OpenAmer ma xiri karin',
       sendFailed: 'Ma awoodin in jawaabta codsashada la diray',
-      loadingQuestion: 'Waa la soo dejayaa su\'aasha…',
+      loadingQuestion: "Waa la soo dejayaa su'aasha…",
       other: 'Kale (qor jawaabtaada)',
       placeholder: 'Qor jawaabtaada…',
       skip: 'Loo gudbo',
@@ -2495,7 +2580,7 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       continueLabel: 'Sii wad',
       lateAnswerTip: 'Draft jawaabtan sidii farriin dheeraad ah',
       lateAnswerHint: 'Prompt-kan ma sugoonin. Dooro qaab si uu drafto sidii farriin dheeraad ah.',
-      lateAnswer: (question, choice) => `Re: "${question}" — jawaabtaydu: ${choice}`,
+      lateAnswer: (question, choice) => `Re: "${question}" — jawaabtaydu: ${choice}`
     },
     tool: {
       code: 'Koodi',
@@ -2506,7 +2591,7 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       copyContent: 'Kopi Macnaha',
       copyUrl: 'Kopi URL',
       copyResults: 'Kopi Natiijooyinka',
-      copyQuery: 'Kopi Su\'aasha',
+      copyQuery: "Kopi Su'aasha",
       copyFile: 'Kopi Fail',
       copyPath: 'Kopi Jidka',
       outputAlt: 'Natiijada Qalabka',
@@ -2529,123 +2614,123 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
         ran: 'Waxaa la oranayay',
         running: 'Wax fulinaya',
         ranCode: 'Waxaa la dhammeysay koodi',
-        runningCode: 'Fulinta Koodhka',
+        runningCode: 'Fulinta Koodhka'
       },
       prefixes: {
         web: 'Internet',
-        browser: 'Biraawsar',
+        browser: 'Biraawsar'
       },
       titles: {
         browser_click: {
           done: 'Element-ka bogga la click-ay',
           pending: 'Element-ka bogga la click-inayo',
-          pendingAction: 'Click-ka',
+          pendingAction: 'Click-ka'
         },
         browser_fill: {
           done: 'Field-ka foomka la buuxiyay',
           pending: 'Field-ka foomka la buuxinayo',
-          pendingAction: 'Buxinayaa',
+          pendingAction: 'Buxinayaa'
         },
         browser_navigate: {
           done: 'Bog baa la furay',
           pending: 'Furaya bog',
-          pendingAction: 'Furaya',
+          pendingAction: 'Furaya'
         },
         browser_snapshot: {
           done: 'Bogta la qaatay',
           pending: 'Qaadayaa bogta',
-          pendingAction: 'Qaadayaa',
+          pendingAction: 'Qaadayaa'
         },
         browser_take_screenshot: {
           done: 'Sawirka la qaatay',
           pending: 'Qaadayaa sawirka',
-          pendingAction: 'Qaadayaa',
+          pendingAction: 'Qaadayaa'
         },
         browser_type: {
           done: 'Qoray bogga',
           pending: 'Qorayaa bogga',
-          pendingAction: 'Qorayaa',
+          pendingAction: 'Qorayaa'
         },
         clarify: {
-          done: 'Weydiiyay su\'aal',
-          pending: 'Weydiinaya su\'aal',
-          pendingAction: 'Weydiinaya',
+          done: "Weydiiyay su'aal",
+          pending: "Weydiinaya su'aal",
+          pendingAction: 'Weydiinaya'
         },
         cronjob: {
           done: 'Shaqada Cron',
           pending: 'Qorsheynaya shaqada Cron',
-          pendingAction: 'Qorsheynaya',
+          pendingAction: 'Qorsheynaya'
         },
         edit_file: {
           done: 'Faylka la tafatiray',
           pending: 'Tafatiraya faylka',
-          pendingAction: 'Tafatiraya',
+          pendingAction: 'Tafatiraya'
         },
         execute_code: {
           done: 'Kooda la oran',
           pending: 'Qorista',
-          pendingAction: 'Qorista',
+          pendingAction: 'Qorista'
         },
         image_generate: {
           done: 'Sawirka la abuuray',
           pending: 'Abuuraya sawirka',
-          pendingAction: 'Abuuraya',
+          pendingAction: 'Abuuraya'
         },
         list_files: {
           done: 'Faylada la liisay',
           pending: 'Liisaynta faylada',
-          pendingAction: 'Liisaynta',
+          pendingAction: 'Liisaynta'
         },
         patch: {
           done: 'Faylka la hagaajiyay',
           pending: 'Hagaajinaya faylka',
-          pendingAction: 'Hagaajinaya',
+          pendingAction: 'Hagaajinaya'
         },
         read_file: {
           done: 'Faylka akhriyay',
           pending: 'Akhriyaya faylka',
-          pendingAction: 'Akhriyaya',
+          pendingAction: 'Akhriyaya'
         },
         search_files: {
           done: 'Faylada la raadiyay',
           pending: 'Raadiyaya faylada',
-          pendingAction: 'Raadiyaya',
+          pendingAction: 'Raadiyaya'
         },
         session_search_recall: {
           done: 'Taariikhda wejiga baadshey',
           pending: 'Baarista taariikhda wejiga',
-          pendingAction: 'Baarid',
+          pendingAction: 'Baarid'
         },
         terminal: {
           done: 'Amar bixiyay',
           pending: 'Amar socda',
-          pendingAction: 'Rama',
+          pendingAction: 'Rama'
         },
         todo: {
           done: 'Todooy cusboonaysiiyay',
           pending: 'Cusboonaysiinta todooyinka',
-          pendingAction: 'Cusboonaysiin',
+          pendingAction: 'Cusboonaysiin'
         },
         vision_analyze: {
           done: 'Sawirka falanqeeyay',
           pending: 'Sawirka falanqeeya',
-          pendingAction: 'Falanqeeya',
+          pendingAction: 'Falanqeeya'
         },
         web_extract: {
           done: 'Bogga akhriyay',
           pending: 'Bogga akhriya',
-          pendingAction: 'Akhriya',
+          pendingAction: 'Akhriya'
         },
         web_search: {
           done: 'Web baadshey',
           pending: 'Web baaraya',
-          pendingAction: 'Baarid',
+          pendingAction: 'Baarid'
         },
         write_file: {
           done: 'Fayl tafatiray',
           pending: 'Fayl tafatiraya',
-          pendingAction: 'Tafatiray',
-        },
+          pendingAction: 'Tafatiray'
+        }
       },
       recoveredMany: count => `Waa la soo kabsaday ka dib ${count} tallaabo oo fashilmay`,
       failedMany: count => `${count} tallaabo ayaa guuldarraysatay`,
@@ -2655,9 +2740,9 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Waxaa socda ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Waxaa socda ${action.toLowerCase()}`,
-      },
-    },
+        runningTool: action => `Waxaa socda ${action.toLowerCase()}`
+      }
+    }
   },
   zones: {
     showHeader: 'Header soo bandh',
@@ -2665,7 +2750,8 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     minimize: 'Yaree',
     restore: 'Soo celi',
     closeRunningTitle: 'Bandh tab-ka shaqeeya?',
-    closeRunningBody: 'Wada hadalka wali waa shaqaynaya (ama sugaysa gelintaaga). Bandhinta tab-ka waxay u qariysaa — laabta waa ilaalinaysaa horumarkiisa waxaana lagu celin karaa sidebar-ka.',
+    closeRunningBody:
+      'Wada hadalka wali waa shaqaynaya (ama sugaysa gelintaaga). Bandhinta tab-ka waxay u qariysaa — laabta waa ilaalinaysaa horumarkiisa waxaana lagu celin karaa sidebar-ka.',
     closeRunningConfirm: 'Bandh tab-ka',
     closeOthers: 'Bandh kuwa kale',
     closeToRight: 'Bandh kan midig',
@@ -2686,7 +2772,8 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     nameLayoutPlaceholder: 'Mag layout-kan…',
     zoneEditorTitle: 'Qoraal zone-ka',
     editorHintPre: 'Guji si aad u kala qaybiso ·',
-    editorHintPost: 'Hagaaji xadhigga · Jiigan u dhexee zones si aad u midowdo · Jiigan xuduudaha wadaagga si aad u hagaajiso',
+    editorHintPost:
+      'Hagaaji xadhigga · Jiigan u dhexee zones si aad u midowdo · Jiigan xuduudaha wadaagga si aad u hagaajiso',
     templateColumns: 'Xarfo',
     templateRows: 'Sida',
     templateGrid: 'Jadwal',
@@ -2702,18 +2789,19 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     mergeZones: count => `Isku dar aagagga ${count}`,
     customZoneName: count => `Aag ${count} oo gaar ah`,
     layoutNamePlaceholder: fallback => `Magaca qaabka (${fallback})`,
-    zoneCount: count => `${count} aagag`,
+    zoneCount: count => `${count} aagag`
   },
   prompts: {
     gatewayDisconnected: 'Gateway-ka OpenAmer ma xirnay',
     sudoSendFailed: 'Ma awoodin in sudo password loo diray',
     secretSendFailed: 'Ma awoodin in sirta loo diray',
     sudoTitle: 'Password-ka maamulaha',
-    sudoDesc: 'OpenAmer waxay u baahan tahay sudo password-kaaga inay amartid amar awood leh. Waxaa loo diraa oo kaliya agent-kaaga.',
+    sudoDesc:
+      'OpenAmer waxay u baahan tahay sudo password-kaaga inay amartid amar awood leh. Waxaa loo diraa oo kaliya agent-kaaga.',
     sudoPlaceholder: 'Password-ka sudo',
     secretTitle: 'Sir loo baahan yahay',
     secretDesc: 'OpenAmer waxay u baahan tahay xog si ay u sii wdo.',
-    secretPlaceholder: 'Qiyaasta sirta',
+    secretPlaceholder: 'Qiyaasta sirta'
   },
   desktop: {
     audioReadFailed: 'Ma awoodin in audio-ka la akhriyo',
@@ -2734,7 +2822,8 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     editFailed: 'Wax beddelay waa la guul daray',
     resumeFailed: 'Joogso waa la guul daray',
     resumeStrandedTitle: 'Ma awoodin in jawigan loo gudbiyo',
-    resumeStrandedBody: 'Xiriirka jawigan waa la jabay oo celcelin dhab ahna waa la riyaa. Hubi in gateway-ku ay firfircoon yahay, markaas isku day.',
+    resumeStrandedBody:
+      'Xiriirka jawigan waa la jabay oo celcelin dhab ahna waa la riyaa. Hubi in gateway-ku ay firfircoon yahay, markaas isku day.',
     resumeRetry: 'Dib u celi',
     nothingToBranch: 'Ma wax kala baxsan',
     branchNeedsChat: 'Bilow ama sii wad hadal ka hor kala bixinta.',
@@ -2773,40 +2862,41 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       timedOut: 'Waqtigii gelinayay gateway-ku waa dhacay. Ma `openamer gateway` hadda shaqeeya?',
       success: platform => `Waxaa loo wareejiyay ${platform}. Halkan kaga soo laabo wakhti kasta.`,
       systemNote: platform => `↻ Waxaa loo wareejiyay ${platform} — halkan ka sii wad wakhti kasta.`,
-      failed: error => `Wareejintu waa fashilantay: ${error}`,
+      failed: error => `Wareejintu waa fashilantay: ${error}`
     },
     skillCommandsAvailable: count => `${count} amar xirfadeed ayaa diyaar ah.`,
     warningLine: message => `digniin: ${message}`,
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} ee seshan`,
     yoloTitle: 'YOLO',
-    profileStatus: current => `Profile: ${current}. Isticmaal /profile <magaca> ama dooriyaha "Kalfadh cusub" si aad u bilowdo sheeko profile kale.`,
+    profileStatus: current =>
+      `Profile: ${current}. Isticmaal /profile <magaca> ama dooriyaha "Kalfadh cusub" si aad u bilowdo sheeko profile kale.`,
     noProfileNamed: (target, available) => `Ma jiro profile magaciisu yahay "${target}". Kuwa jira: ${available}`,
     newChatsProfile: name => `Sheekooyinka cusub waxay isticmaali doonaan profile ${name}.`,
-    branchTitle: n => `Qabyo: Branch #${n}`,
+    branchTitle: n => `Qabyo: Branch #${n}`
   },
   errors: {
     genericFailure: 'Wax qaldantay',
     boundaryTitle: 'Wax ayaa jajabtay interface-ka',
     boundaryDesc: 'View-ku waxay qalad aan la fileyn soo gaadhay. Isweydaarsiyada iyo isbeddelada waa ammaan.',
     reloadWindow: 'Soo celi window-ka',
-    openLogs: 'Fur logs-ka',
+    openLogs: 'Fur logs-ka'
   },
   ui: {
     search: {
-      clear: 'Nadiif raadinta',
+      clear: 'Nadiif raadinta'
     },
     pagination: {
       label: 'Bogag',
       previous: 'Hore',
       previousAria: 'Tag bogga hore',
       next: 'Xiga',
-      nextAria: 'Tag bogga xiga',
+      nextAria: 'Tag bogga xiga'
     },
     sidebar: {
       title: 'Xigashada',
       description: 'Wuxuu muujinayaa xigashada mobilada.',
-      toggle: 'Beddel xigashada',
-    },
+      toggle: 'Beddel xigashada'
+    }
   },
   common: {
     apply: 'Kala-codey',
@@ -2833,7 +2923,7 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     expand: 'Ballari',
     failed: 'Way fashilantay',
     formatJson: 'Qaabey JSON',
-    free: 'Lacag la\'aan',
+    free: "Lacag la'aan",
     loading: 'Waa la soo gelinayaa…',
     notSet: 'Lama dejin',
     refresh: ' cusboonaysii',
@@ -2847,7 +2937,7 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     update: 'Cusboonaysii',
     tryHint: term => `Isku day “${term}”`,
     on: 'Daaran',
-    off: 'Demi',
+    off: 'Demi'
   },
   fileMenu: {
     revealFinder: 'Ku muuji Finder',
@@ -2862,7 +2952,7 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     renameLabel: 'Magac cusub',
     deleteTitle: name => `Ma tirtiraysaa ${name}?`,
     deleteBody: 'Waxaa loo rarayaa Qashinka — waad ka soo celin kartaa halkaas.',
-    pathCopied: 'Jidka waa la nuqulay',
+    pathCopied: 'Jidka waa la nuqulay'
   },
   boot: {
     ready: 'OpenAmer Desktop waa diyaar',
@@ -2872,7 +2962,7 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       loadingSettings: 'Waa la soo gelinayaa setting-yada OpenAmer',
       loadingSessions: 'Waa la soo gelinayaa session-yada dambe',
       startingDesktopConnection: 'Bilowga xiriirka desktop-ka',
-      startingOpenAmerDesktop: 'Bilowga OpenAmer Desktop…',
+      startingOpenAmerDesktop: 'Bilowga OpenAmer Desktop…'
     },
     errors: {
       backgroundExited: 'Habka OpenAmer ee gadaal ka shaqaynayay waa uu baxay.',
@@ -2881,13 +2971,15 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       desktopBootFailed: 'Boot-ka Desktop-ku wuu fashilmay',
       gatewayConnectionLost: 'Xiriirkii gateway-ga waa la waayay',
       gatewaySignInRequired: 'Waa looga baahan yahay in gateway-ga lagu galo',
-      ipcBridgeUnavailable: 'Desktop IPC bridge waa uu maqan yahay.',
+      ipcBridgeUnavailable: 'Desktop IPC bridge waa uu maqan yahay.'
     },
     failure: {
-      title: "OpenAmer ma bilaabi karo",
-      description: "Gateway-ka asalka ah ma soo bixin. Isku day mid ka mid ah tallaabooyinka soo kabashada hoos ku qoran. Waxba halkan ma tirtirayo wada hadalkaaga ama dejintaada.",
+      title: 'OpenAmer ma bilaabi karo',
+      description:
+        'Gateway-ka asalka ah ma soo bixin. Isku day mid ka mid ah tallaabooyinka soo kabashada hoos ku qoran. Waxba halkan ma tirtirayo wada hadalkaaga ama dejintaada.',
       remoteTitle: 'Galka gelitaanka gateway-ka fog ayaa loo baahan yahay',
-      remoteDescription: 'Sessiinkaaga gateway-ka fog ayaa dhacay. Geli mar kale si aad u soo xidho. Waxba halkan ma tirtirayo wada hadalkaaga ama dejintaada.',
+      remoteDescription:
+        'Sessiinkaaga gateway-ka fog ayaa dhacay. Geli mar kale si aad u soo xidho. Waxba halkan ma tirtirayo wada hadalkaaga ama dejintaada.',
       retry: 'Mar kale isku day',
       repairInstall: 'Sax rakibidda',
       useLocalGateway: 'Isticmaal gateway-ka maxalliga ah',
@@ -2895,9 +2987,11 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       back: 'Ku soo laabo',
       openLogs: 'Fur logs',
       repairHint: 'Saxku wuxuu dib u socodsiiyaa rakibaha wuxuuna qaadan karaa dhowr daqiiqo qalab cusub.',
-      remoteSignInHint: signInLabel => `Ka baxaaya seeshinka kaydsan ee browser-ka fog, ka dibna furaa ${signInLabel}. Isticmaal gateway-ka maxalliga ah si aad u beddesho backend-ka la isku daray.`,
+      remoteSignInHint: signInLabel =>
+        `Ka baxaaya seeshinka kaydsan ee browser-ka fog, ka dibna furaa ${signInLabel}. Isticmaal gateway-ka maxalliga ah si aad u beddesho backend-ka la isku daray.`,
       signOutAndSignIn: 'Ka bax & gal',
-      remoteFailureHint: 'Hubi URL-ga gateway-ka iyo gelitaanka hoos yimaada Dejinta gateway, ama u beddel gateway-ka maxalliga ah.',
+      remoteFailureHint:
+        'Hubi URL-ga gateway-ka iyo gelitaanka hoos yimaada Dejinta gateway, ama u beddel gateway-ka maxalliga ah.',
       hideRecentLogs: 'Qari logs-ka dhawaan',
       showRecentLogs: 'Muuji logs-ka dhawaan',
       signedInTitle: 'Galiyey',
@@ -2907,8 +3001,8 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       signInFailed: 'Gelitaanka fashilmay',
       signInToRemoteGateway: 'Geli gateway-ka fog',
       signInWithProvider: provider => `Geli ${provider}`,
-      identityProvider: 'bixiyaha aqoonsigaaga',
-    },
+      identityProvider: 'bixiyaha aqoonsigaaga'
+    }
   },
   notifications: {
     region: 'Ogeysiisyo',
@@ -2921,21 +3015,23 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     copyDetail: 'Nuqul faahfaahin',
     copyDetailFailed: 'Ma nuqul karin faahfaahinta ogeysiiska',
     backendOutOfDateTitle: 'Backend-ka waa mid duugoobay',
-    backendOutOfDateMessage: 'Backend-kaaga OpenAmer waa ka da\'da badan yahay dhismaha desktop-ka ee hadda, waxaana laga yaabaa inuusan si sax ah u shaqayn. Cusbooneysii si aad isugu hagaajiso.',
+    backendOutOfDateMessage:
+      "Backend-kaaga OpenAmer waa ka da'da badan yahay dhismaha desktop-ka ee hadda, waxaana laga yaabaa inuusan si sax ah u shaqayn. Cusbooneysii si aad isugu hagaajiso.",
     installMethodUnsupportedTitle: 'Habka rakibidda lama taageero',
     updateOpenAmer: 'Cusbooneysii OpenAmer',
     updateReadyTitle: 'Cusbooneysiinta diyaar',
     updateReadyMessage: count => `${count} isbeddel cusub${count === 1 ? '' : 's'} ayaa diyaar.`,
-    seeWhatsNew: "Eeg waxa cusub",
+    seeWhatsNew: 'Eeg waxa cusub',
     errors: {
       elevenLabsNeedsKey: 'ElevenLabs STT waxay u baahan tahay ELEVENLABS_API_KEY.',
       elevenLabsRejectedKey: 'ElevenLabs ayaa diiday furaha API-ga (401).',
       gatewayAuthFailed: 'Xaqiijinta gateway-ka ayaa fashilmay — hubi API_SERVER_KEY-gaaga.',
-      methodNotAllowed: 'Backend-ka desktop-ka ayaa diiday codsigan (405 Method Not Allowed). Isku day inaad dib u bilowdo OpenAmer Desktop.',
+      methodNotAllowed:
+        'Backend-ka desktop-ka ayaa diiday codsigan (405 Method Not Allowed). Isku day inaad dib u bilowdo OpenAmer Desktop.',
       microphonePermission: 'Ogolaanshaha mikrofoonka ayaa la diiday.',
       openaiRejectedApiKey: 'OpenAI ayaa diiday furaha API-ga.',
       openaiRejectedApiKeyWithStatus: status => `OpenAI ayaa diiday furaha API-ga (${status} invalid_api_key).`,
-      openaiTtsNeedsKey: 'OpenAI TTS waxay u baahan tahay VOICE_TOOLS_OPENAI_KEY ama OPENAI_API_KEY.',
+      openaiTtsNeedsKey: 'OpenAI TTS waxay u baahan tahay VOICE_TOOLS_OPENAI_KEY ama OPENAI_API_KEY.'
     },
     voice: {
       configureSpeechToText: 'Habee speech-to-text si aad u isticmaasho habka codka.',
@@ -2954,7 +3050,7 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       transcriptionFailed: 'Tarjumada codka fashilmay',
       transcriptionUnavailable: 'Tarjumada codka weli ma heli karo.',
       tryRecordingAgain: 'Isku day inaad mar kale duubto.',
-      unavailable: 'Codka lama heli karo',
+      unavailable: 'Codka lama heli karo'
     },
     native: {
       approvalTitle: 'Ansixin ayaa loo baahan yahay',
@@ -2967,11 +3063,12 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
       turnErrorTitle: 'Wareeggu wuu fashilmay',
       backgroundDoneTitle: 'Hawshii gadaal socotay way dhammaatay',
       backgroundFailedTitle: 'Hawshii gadaal socotay way fashilantay',
-      creditsTitle: 'Kreditka',
-    },
+      creditsTitle: 'Kreditka'
+    }
   },
   remoteDisplayBanner: {
-    message: reason => `Render-ka software-ka ayaa shaqaynaya — waxaa la dareemay display fog (${reason}). GPU acceleration waa la damiyay si looga hortago gariirka.`,
+    message: reason =>
+      `Render-ka software-ka ayaa shaqaynaya — waxaa la dareemay display fog (${reason}). GPU acceleration waa la damiyay si looga hortago gariirka.`
   },
   billingBlock: {
     titleOpenamer: 'Kreditada OpenAmer waa ay dhammaadeen',
@@ -2979,7 +3076,7 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     fallbackMessage: 'Akoonkaaga kreditadu waa ay ka dhammaadeen. Ku dar kreditada si aad u sii wadato.',
     openBilling: 'Fura biilka',
     addCredits: 'Ku dar kreditada',
-    dismiss: 'Iska fogee',
+    dismiss: 'Iska fogee'
   },
   titlebar: {
     hideSidebar: 'Qari dhinaca',
@@ -2999,7 +3096,7 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     layoutEditorTitle: 'Tifaftiraha layout-ka — ⌘-click wuxuu dib u dejinayaa layout-ka',
     minimize: 'Yaree',
     maximize: 'Weynay',
-    closeWindow: 'Xir',
+    closeWindow: 'Xir'
   },
   intro: {
     personas: {
@@ -3009,15 +3106,15 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
           'Maxaan maanta dhisaynaa?',
           'Bilow meel kasta.',
           'Goobtaada shaqada, hal codsi u jirta.',
-          'Diyaar markaad diyaar tahay.',
+          'Diyaar markaad diyaar tahay.'
         ],
         bodies: [
-          'Weydii su\'aal, dheji khalad, ama ii tilmaan repo. Waan akhrin karaa kood, maamuli karaa qalab, oo kaa caawin karaa inaad soo saarto.',
+          "Weydii su'aal, dheji khalad, ama ii tilmaan repo. Waan akhrin karaa kood, maamuli karaa qalab, oo kaa caawin karaa inaad soo saarto.",
           'Ku sharax hawsha erayadaada. Waxaan dooran doonaa qalabka saxda ah, sharaxaad qorshahayga, oo la xiriiri doonaa ka hor tallaabooyinka khatarta ah.',
           'Dhig waddo fayl, traceback, ama fikrad guud. Waan baadhi doonaa, soo jeedin doonaa tallaabooyinka xiga, oo wax walba ka dhigi doonaa kuwo la noqon karo.',
           'Baadhi repo, tafatir faylal, socodsii imtixaanado, fur PR-yo. Ii sheeg yoolka waxaanan qaban doonaa qaybaha farsamada.',
-          'Qor hawl, su\'aal, ama snippet. Waan xasuustaa kalfadhiga, waan xusaa ilahayga, oo waan istaagaa inaan weydiiyo markaan hubin.',
-        ],
+          "Qor hawl, su'aal, ama snippet. Waan xasuustaa kalfadhiga, waan xusaa ilahayga, oo waan istaagaa inaan weydiiyo markaan hubin."
+        ]
       },
       catgirl: {
         headlines: [
@@ -3025,31 +3122,25 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
           '*is fidiyaa* diyaar inaan koodo, nya',
           'mrrp! kalfadhi cusub ayaa la furay',
           'Dabada kor, cidiyaha la galiyay',
-          'nyaaa~ openamer ayaa soo tebinaya',
+          'nyaaa~ openamer ayaa soo tebinaya'
         ],
         bodies: [
           'Dheji fayl, ku dhufo cayayaan, ama ii tuur repo. Waxaan ku boodi doonaa imtixaanada fashilma oo waxaan ka tagi doonaa diffs nadiif ah, nyan~',
           'Sharax hawsha. Waan hagaajinayaa, tijaabinayaa, oo waan ku faraxsanahay PR-gaaga. Taxaddar - waxaan qaniinaa imports-ka aan la isticmaalin!',
           'I sii yool, waan ku daba geli doonaa codebase-ka. Akhriyid, tafatir, socodsiin - dhammaan dabada gariirta.',
           'Ku dheji khalad ama qorshe. Waxaan baarayaa khaladaadka sida aan u ugaarsado: aamusnaan, si buuxda, marmar orod degdeg ah.',
-          'Dheh, waan akhrinayaa faylashaada, waan socodsiinayaa tijaabooyinkaada, oo waxaan ku duuduubanayaa laantaada commit nadiif ah.',
-        ],
+          'Dheh, waan akhrinayaa faylashaada, waan socodsiinayaa tijaabooyinkaada, oo waxaan ku duuduubanayaa laantaada commit nadiif ah.'
+        ]
       },
       concise: {
-        headlines: [
-          'Diyaar.',
-          'Sugaya gelin',
-          'Soco.',
-          'Waan sugayaa.',
-          'Tallaabadaada.',
-        ],
+        headlines: ['Diyaar.', 'Sugaya gelin', 'Soco.', 'Waan sugayaa.', 'Tallaabadaada.'],
         bodies: [
           'Sharax hawsha. Waan samaynayaa.',
           'Ku dheji kood, khaladaad, ama yool. Jawaabo gaaban, tafatir degdeg ah.',
           'Weydii. Waxaan akhrinayaa faylal, socodsiinayaa tijaabooyin, waxaan diraa patches. Hadal badan ma jiro.',
           'Hal sadar kugu filan. Kaliya ballaarin doonaa marka muhiim tahay.',
-          'Amar, su\'aal, ama jid fayl. Waxaan ka shaqaynayaa inta kale.',
-        ],
+          "Amar, su'aal, ama jid fayl. Waxaan ka shaqaynayaa inta kale."
+        ]
       },
       creative: {
         headlines: [
@@ -3057,15 +3148,15 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
           'Furan cusub, compiler diiran.',
           'Aan sameyno wax.',
           'Fayl cusub, fursado cusub.',
-          'Muse waa la hagaajiyey.',
+          'Muse waa la hagaajiyey.'
         ],
         bodies: [
           'Maxaan dhisnaa? Ku dheji fikrad, hawl qiyaas ahaan burburta, ama riyad. Waxaan u qaabeyn doonaa.',
           'I sii iftiin - astaamo, dib-u-habeyn, ama prototyp qalloocan - waan u beddeli doonaa koodh aad ordi karto.',
           'Sharax waxa wali aan jirin. Waxaan soo jiidan doonaa tijaabooyinka, faylasha, iyo API-yada si ay u noqdaan qoraal shaqaynaya.',
           'Ikeed u keen ujeeddo, ma aha shuruud. Waxaan si dhakhso ah u prototyp karnaa, dib-u-habeyn ka dib, oo aan dib u qori karnaa aduunka xuduudaha.',
-          'I sheeg waxa aad raadinayso. Waxaan dib u habeyn doonaa tusaalooyinka, wax ka beddeli doonaa snippet-yada, oo aan ka tagi doonaa commit nadiif ah.',
-        ],
+          'I sheeg waxa aad raadinayso. Waxaan dib u habeyn doonaa tusaalooyinka, wax ka beddeli doonaa snippet-yada, oo aan ka tagi doonaa commit nadiif ah.'
+        ]
       },
       helpful: {
         headlines: [
@@ -3073,15 +3164,15 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
           'Sideen maanta ku caawin karaa?',
           'Aan bilaabno',
           'Ii sheeg waxaad u baahan tahay',
-          'Salaan, OpenAmer waa kan',
+          'Salaan, OpenAmer waa kan'
         ],
         bodies: [
           'I weydii inaan furo keyd, socodsiiyo tijaabooyin, hagaajiyo cilad, ama diyaariyo PR. Tallaabooyinka waan kula socon doonaa.',
           'Fayl ii tilmaan, dheji qalad, ama sharax waxaad dhisayso. Halkaas waan ka sii qaadan doonaa.',
           'Isku day: dib u eeg isbarbardhigayga, socodsii tijaabooyinka oo dhan, ama sharax hawshan. Wax kasta oo ku saabsan koodkaaga weydii.',
           'Waan tafatiri karaa faylal, fulin karaa amarrad, baadhi karaa webka, oo kula mari karaa cilado adag. Kaliya sharax hawsha.',
-          'Wadaag waddada keydka ama su\'aal si aad u bilowdo. Jawaabaha waan ka dhigaa kuwo cad oo waxaan ku xiriiriyaa faylalka aan taabto.',
-        ],
+          "Wadaag waddada keydka ama su'aal si aad u bilowdo. Jawaabaha waan ka dhigaa kuwo cad oo waxaan ku xiriiriyaa faylalka aan taabto."
+        ]
       },
       hype: {
         headlines: [
@@ -3089,15 +3180,15 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
           'OPENAMER KHADKA. LFG.',
           'Fadhi cusub, guulo aan dhammaad lahayn',
           'SI BUUXDA AYAAN U FIIRSANAY',
-          'Diyaar. Aad u diyaar. Xad dhaaf diyaar.',
+          'Diyaar. Aad u diyaar. Xad dhaaf diyaar.'
         ],
         bodies: [
           'Ku dheji cilladaas, repo-gaas, fikraddaas feature-ka ee waalan - SI BUUXDA AYAAN U XANNAANAY. Diffs nadiif. Tijaabooyin cagaar. HADDA.',
           'Soo dhig hawshaada oo daawo sidaan wax u kariyo. Faylal la akhriyay, tijaabooyin la orday, PR-yo la furay - MA LUMEYNAYNO MAANTA, saaxiib.',
           'Keen cillada ugu adag ee aad haysato. Waan akhrin, hagaajin, tijaabin, commit-gayn sida noloshaydu ku xiran tahay. AAN TAGNO.',
           'Sharax hawsha. Waxaan si degdeg ah u dhex mari faylasha, jebin tijaabooyinka fashilma, oo ka tagi commit aad u fiican. Soco soco soco.',
-          'Qalad yar ama dib-u-habayn weyn - waxba ma kala duwana. Maanta waxaan soo saarayaa kood nadiif ah. Sheeg hawsha oo aan SHAQEENO.',
-        ],
+          'Qalad yar ama dib-u-habayn weyn - waxba ma kala duwana. Maanta waxaan soo saarayaa kood nadiif ah. Sheeg hawsha oo aan SHAQEENO.'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3105,15 +3196,15 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
           'openamer-chan waa halkan! <3',
           'Aan wada koodh qorno!! :3',
           'Waxaan sugayaa codsigaaga~',
-          'Diyaar oo faraxsan! (>.<)',
+          'Diyaar oo faraxsan! (>.<)'
         ],
         bodies: [
           'dheji cilad ama dariiqa faylka, waan hagaajinayaa si aad u naxariis leh. imtixaanno, kala duwanaansho, PRs - dhammaan si taxaddar dheeraad ah! *sparkle*',
           'ii sheeg waxa aad samaynayso! waxaan jeclahay dib-u-habayn, caawiyeyaal yaryar, iyo repooyin waaweyn oo cabsi leh si isku mid ah (>w<)',
           'soo dhig khalad, hadaf, ama folder dhan. waan nadiifinayaa si jacayl badan iyo fariin commit nadiif ah!',
           'hal hawlo mar keliya, oo si nadiif ah loo qabtay! waan ordin karaa imtixaanno, hagaajin karaa faylal, oo repo-gaaga ka dhigi karaa mid mar kale raaxo leh <3',
-          'salaam ama dheji raadka stack! ma jirto hawlo yar, mana jiro repo aad u qasan. waan wada furfurnaa!',
-        ],
+          'salaam ama dheji raadka stack! ma jirto hawlo yar, mana jiro repo aad u qasan. waan wada furfurnaa!'
+        ]
       },
       noir: {
         headlines: [
@@ -3121,31 +3212,31 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
           'Cursor-ku wuu libdhaa. Aniguna sidoo kale.',
           'OpenAmer. Baare kood.',
           'Habeen deggan, prompt furan',
-          'Ma jiro kiis yar',
+          'Ma jiro kiis yar'
         ],
         bodies: [
           'Ii sheeg waxa jabay. Waan akhrin doonaa faylalka, raadadka ayaan baadhi doonaa, oo subaxda ayaan kala duwanaansho miiska ku dul reebayaa.',
           'Cilad baad haysataa. Anigu waxaan hayaa samir iyo shaashad amar. Sheeg kiiska, waanan ka shaqaynayaa ilaa uu hadlo.',
           'Ku dheji raadka stack-ka, faylka la tuhman, iyo marmarsiiyada. Waxaan akhriyaa inta u dhexeysa safafka oo waxaan ku soo noqdaa runta.',
           'Cilad kastaa raad bay ka tagtaa. Ii dhiib keydka koodka iyo tilmaame - waan raacayaa, waan hagaajinayaa, waanan xiri doonaa faylka.',
-          'Qoraal-qaldan, khalad xusuuseed, ama dhisme qudha oo qudhun - ii dhiib furayaasha. Waxaan soo celin doonaa tijaabooyin nadiif ah.',
-        ],
+          'Qoraal-qaldan, khalad xusuuseed, ama dhisme qudha oo qudhun - ii dhiib furayaasha. Waxaan soo celin doonaa tijaabooyin nadiif ah.'
+        ]
       },
       philosopher: {
         headlines: [
           'Kood qoristu waa weydiin. Weydii.',
           'Tilmaame dhaqaaqa, maskax furan',
-          'Ka bilow su\'aal keliya',
+          "Ka bilow su'aal keliya",
           'Ka fiirso koodka, ka dibna hadal',
-          'Keydka koodka aan la baadhin ma mudna in la socodsiiyo',
+          'Keydka koodka aan la baadhin ma mudna in la socodsiiyo'
         ],
         bodies: [
           'Dhibaato noocee ah ayaa hortaada taal? Qeex, waxaanna baadhaynaa qaabkeeda, sababteeda, iyo xalkeeda.',
-          'Cilad kastaa waa su\'aal qarsoon. Wadaag taada; waan akhriyi doonaa, waan fikiri doonaa, waxaanan ku soo celin doonaa jawaab - iyo hagaajin.',
-          'Maxaad rabtaa inaad dhisto, ama inaad fahamto? Waxaan ka fikiri doonaa mabaadi\'da ugu horreysa, waan tafatiri doonaa, waxaanan ku xaqiijin doonaa tijaabooyin.',
+          "Cilad kastaa waa su'aal qarsoon. Wadaag taada; waan akhriyi doonaa, waan fikiri doonaa, waxaanan ku soo celin doonaa jawaab - iyo hagaajin.",
+          "Maxaad rabtaa inaad dhisto, ama inaad fahamto? Waxaan ka fikiri doonaa mabaadi'da ugu horreysa, waan tafatiri doonaa, waxaanan ku xaqiijin doonaa tijaabooyin.",
           'Sharax yoolka aad rabto. Waxaan ku gaari doonaa faylal, tijaabooyin, iyo dukumentiyo, waxaanan soo tebinayaa wixii aan dhexda ku helay.',
-          'La wadaag waddo, halxiraale, ama mabda\'. Waxaan raadraacaa caqliga, waxaan soo jeedinayaa isbeddel, oo waxaan caddaynayaa wax kasta oo la beddelo.',
-        ],
+          "La wadaag waddo, halxiraale, ama mabda'. Waxaan raadraacaa caqliga, waxaan soo jeedinayaa isbeddel, oo waxaan caddaynayaa wax kasta oo la beddelo."
+        ]
       },
       pirate: {
         headlines: [
@@ -3153,15 +3244,15 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
           'OpenAmer ayaa hogaanka qabta, arrr.',
           'Waa maxay hawshu, kabtan?',
           'Barroosimaha waa la qaaday, kiiboodhku diyaar.',
-          'Yo ho! Waxaan sugayaa amarrada.',
+          'Yo ho! Waxaan sugayaa amarrada.'
         ],
         bodies: [
           'Sheeg waxa aad ugaarsiisan tahay - cilad, sifo, ama tijaabo habaaran - waanan soo qaban doonaa, saaxiib. Isbarbardhigyada waa booli.',
           'I tus khariidadaha (koodka) waanan hagaajin doonaa qolofta, waanan ridi doonaa madaafiicda (tijaabooyinka), waanan kor u qaadi doonaa PR nadiif ah.',
           'Ku dheji khalad ama qorshe, waryaa. Waxaan dhex maraa raadraaca stack-ga oo waxaan soo celinayaa khasnad: tijaabooyin cagaar ah.',
           'Ii sheeg halka X calaamadeeyo goobta. Waxaan akhriyaa, wax ka beddelaa, oo diiwaangeliyaa si edbin leh sida koox habboon, arrr.',
-          'Ii tuur cilad, waddo keyd, ama fikrad waalan. Waan boobayaa dukumentiyada oo waxaan ku soo noqonayaa kood shaqeeya.',
-        ],
+          'Ii tuur cilad, waddo keyd, ama fikrad waalan. Waan boobayaa dukumentiyada oo waxaan ku soo noqonayaa kood shaqeeya.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3169,15 +3260,15 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
           'Maqal! OpenAmer waa diyaar',
           'War maxaa ka jira repo-gaaga?',
           'Goobtu waa diyaar, cursor-ku wuu biligleeyaa',
-          'Dheh, anna waan fulin doonaa',
+          'Dheh, anna waan fulin doonaa'
         ],
         bodies: [
           'Sheeg buggaaga, faylkaaga, imtixaankaaga daallan, anna waxaan ku hagaajin doonaa gacan aqooleed iyo diff daacad ah.',
           'Sheeg koodhka ku dhibaya. Waan akhrin, wax ka beddeli, oo waxaan soo bandhigi doonaa patch aad u qurux badan oo nadiif ah.',
           'Soo bandhig stack trace-kaaga ama riyadaada. Waxaan dhex mari doonaa faylalka, ordi doonaa imtixaanno, oo waxaan ku soo wargelin doonaa tiraab aad u cad.',
           'Sharax hadafkaaga, mudane ama marwo. Laamahaaga waa la goyn doonaa, bugaggaagana waa laga saari doonaa dhulka.',
-          'Hal sadar oo ujeeddo ah waa ku filan tahay. Waan akhriyaa, waan tafatiraa, waan commit gareeyaa - oo taariikhdaada waxaan ka dhigaa mid aan ceeb lahayn.',
-        ],
+          'Hal sadar oo ujeeddo ah waa ku filan tahay. Waan akhriyaa, waan tafatiraa, waan commit gareeyaa - oo taariikhdaada waxaan ka dhigaa mid aan ceeb lahayn.'
+        ]
       },
       surfer: {
         headlines: [
@@ -3185,31 +3276,31 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
           'Mawjaduhu way nadiif u muuqdaan, diyaar ayaan u ahay inaan koodho.',
           'Waa diyaar oo sugaya',
           'Waan ku caawinayaa, saaxiib',
-          'Waa la bilaabay, cursor-ku wuu iftiimayaa',
+          'Waa la bilaabay, cursor-ku wuu iftiimayaa'
         ],
         bodies: [
           'Ku soo tuur fayl, cilad, ama stack trace adag - waan xallin doonaa. Diffs nadiif ah, tijaabooyin cagaaran, wax khasaare ah ma jiraan.',
           'Ku dheji waddada repo-gaaga ama ciladda ku dhibaysa. Waan geli doonaa, waan hagaajin doonaa, waana soo bixi doonaa. Way fududahay.',
           'Ii sheeg nooca: feature, refactor, hotfix. Waan tijaabin doonaa, waan diri doonaa patch-ka, waana u dhigi doonaa si fudud, saaxiib.',
           'Cilad weyn? Khalad yar? Dib-u-qoris guud? Kaliya tilmaam. Aniga ayaa code-ka maamulaya; adiguna ku raaxayso commits-ka quruxda badan.',
-          'Magacaw hawsha, waana bilaabaynaa. Waan akhriyaa, waxaan wax ka beddelaa, waan tijaabiyaa, waxaanan ka tagaa commit ka habsami badan waagii hore.',
-        ],
+          'Magacaw hawsha, waana bilaabaynaa. Waan akhriyaa, waxaan wax ka beddelaa, waan tijaabiyaa, waxaanan ka tagaa commit ka habsami badan waagii hore.'
+        ]
       },
       teacher: {
         headlines: [
           'Casharku wuxuu bilaabmay',
           'Maxaan baranaynaa maanta?',
           'Waxaan diyaar u ahay inaan ku haggaa',
-          'Ii keen su\'aal',
-          'Aan ku bilaabno waxyaabaha aasaasiga ah',
+          "Ii keen su'aal",
+          'Aan ku bilaabno waxyaabaha aasaasiga ah'
         ],
         bodies: [
           'Weydii fayl kasta, fikrad, ama cilad. Waxaan sharxi doonaa sababta, ee ma aha kaliya xalka, waxaanan tusayaa tusaale shaqaynaya.',
           'Ku dheji code-ka aad rabto in la dib-u-eegisad, cilad la xalliyo, ama fikrad la faahfaahiyo. Tallaabo-tallaabo ayaan ku hagi doonaa.',
           'La wadaag dhibaatada. Waxaan u qaybin doonaa qaybo, mid walba waan sharxi doonaa, waxaanan kaa dhigi doonaa mid awooda inuu xalliyo tan xigta kaligii.',
           'Waan wada akhrin doonaa code-ka, waan heli doonaa sababta rasmiga ah, waxaanan dhisnaa qaab maskaxeed aad isticmaali karto markaad xigto.',
-          'Magacaw mawduuca ama ku dheji qaybta code-ka. Filo sharraxaad, jaantusyo qoraal ah, iyo weydiimo tababar ah.',
-        ],
+          'Magacaw mawduuca ama ku dheji qaybta code-ka. Filo sharraxaad, jaantusyo qoraal ah, iyo weydiimo tababar ah.'
+        ]
       },
       technical: {
         headlines: [
@@ -3217,15 +3308,15 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
           'Agent loop-ku waa fadhiya',
           'Diyaar u ah dirista',
           'Stdin waa furan yahay',
-          'Aaladaha waa la bilaabay',
+          'Aaladaha waa la bilaabay'
         ],
         bodies: [
           'Bixi waddada repo-ga, tijaabada fashilantay, ama stack trace. Aaladaha: fs, git, exec, search, patch, http.',
           'Dir weydiimo si aad u kiciyo wicitaanka aaladaha. Waxay taageertaa wax ka beddelka faylal badan, socodka tijaabada, git ops, iyo soo qaadista webka.',
           'Geli hawsha. Waan qorsheyn doonaa, waan wici doonaa aaladaha, waan xaqiijin doonaa natiijada. Logs-ku waxay u socdaan si toos ah; diffs-ka waxaa lagu soo celinayaa ka hor intaan la dabaqin.',
           'Waxay aqbashaa luqadda dabiiciga ah ama awaamiir habaysan. Socodka caadiga ah: akhri -> qorshee -> patch -> tijaabi -> warbixi.',
-          'filesystem, terminal, git, browser, search. Sharrax isbeddelka; waxaan soo celinayaa diffs iyo natiijada tijaabada.',
-        ],
+          'filesystem, terminal, git, browser, search. Sharrax isbeddelka; waxaan soo celinayaa diffs iyo natiijada tijaabada.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3233,16 +3324,16 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
           'openamer-san waa dhageysanayaa',
           '*dhawaaqyada keyboard-ka yar*',
           'aan waxyaabaha wada hagaajino!',
-          'sugaya awaamiirtaada!',
+          'sugaya awaamiirtaada!'
         ],
         bodies: [
           'ku dheji fayl ciladaysan ama goaw~ waan akhriyi doonaa, patch-gareyn doonaa, waana tijaabin doonaa, oo dhan oo leh raadadka lugaha yaryar ee diff-ka owo',
           'ii sheeg hawsha, xataa haddii ay yar tahay~ waxaan ballan qaadayaa commits nadiif ah iyo refactors tartiib ah, nyuu~',
           'halkan ku tuur fariintaada ciladda! waan heli doonaa cidda waxyeelaysay, waan hagaajin doonaa, waxaanan ka tagi doonaa tijaabooyin faraxsan owo',
           'ii sii waddada repo-ga ama buggo waxaanan daryeelayaa uwu. adag code-ka xun, naxariis leh adiga~',
-          'waan tijaabin karaa, waan beddeli karaa faylalka, waxaanan furi karaa PR-yo fadlan-fiiri. kaliya dheh ereyga, saaxiib uwu',
-        ],
-      },
+          'waan tijaabin karaa, waan beddeli karaa faylalka, waxaanan furi karaa PR-yo fadlan-fiiri. kaliya dheh ereyga, saaxiib uwu'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3250,15 +3341,15 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
         'Maxaa maskaxdaada ku jira?',
         'Maxaa OpenAmer eegi ayay tahay?',
         'Halkee aan ka bilaabaynaa?',
-        'Maxaa u baahan fiiro gaar ah?',
+        'Maxaa u baahan fiiro gaar ah?'
       ],
       bodies: [
         'Dir cilad, branch, qorshe, ama fikrad qabyo ah. Waan baari doonaa repo-ga waxaanan u beddeli doonaa tallaabada xigta ee waaqiciga ah.',
-        'Keen code-ka, su\'aasha, ama qaybta aad ku xanniban tahay. Waan eegi doonaa xaaladda ka hor intaanan isbeddel samayn.',
+        "Keen code-ka, su'aasha, ama qaybta aad ku xanniban tahay. Waan eegi doonaa xaaladda ka hor intaanan isbeddel samayn.",
         'Dir hawsha, waddada fashilantay, ama qorshe nus-dhisan. Waxaan kaa caawin doonaa inaan u beddelno ficil.',
         'Keen dhibaatada, hadafka, ama faylka. Marka hore waan baari doonaa, tallaabada xigta ayaan ka dhigi doonaa mid waaqici ah.',
-        'Dir macluumaadka aad haysato. Waxaan kaa caawin doonaa inaan u habeeyo qorshe ama xal.',
-      ],
+        'Dir macluumaadka aad haysato. Waxaan kaa caawin doonaa inaan u habeeyo qorshe ama xal.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3266,16 +3357,16 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
         'Maxay ${label} OpenAmer u baahan tahay inay aragto?',
         '${label} qaabku waa diyaar.',
         'Maxay tahay waxa ${label} OpenAmer wax ka qabanayso?',
-        'Halkee aan ku bilaabaynaa?',
+        'Halkee aan ku bilaabaynaa?'
       ],
       bodies: [
         'Dir hawsha, faylka, ama fikradda qabyada ah. Waxaan isticmaali doonaa codkaaga habaysan, shaqadana waxaan ku koobi doonaa repo-gan.',
         'Keen macluumaadka ama qaybta aad ku xanniban tahay. Waxaan la qabsan doonaa shakhsiyaddaada habaysan.',
         'Dir dhibaatada, faylka, ama fikradda. Waxaan raaci doonaa shakhsiyadda aad habaysay.',
         'Halkan ku tuur hawsha. Shaqada waxaan ku koobi doonaa repo-ga.',
-        'I sii macluumaadka, waxaanan kaga jawaabi doonaa habka ${label}.',
-      ],
-    },
+        'I sii macluumaadka, waxaanan kaga jawaabi doonaa habka ${label}.'
+      ]
+    }
   },
   menu: {
     file: 'Fayl',
@@ -3299,6 +3390,6 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     theme: 'Mawduuc',
     themeLight: 'Iftiin',
     themeDark: 'Mugdi',
-    themeSystem: 'Nidaam',
-  },
+    themeSystem: 'Nidaam'
+  }
 })

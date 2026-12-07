@@ -8,14 +8,15 @@ import { defineLocale } from './define-locale'
 export const kr = defineLocale({
   settings: {
     providers: {
-      disconnectInTerminal: 'Bude (yana gudu umarnin bayan da a na\'ura)',
+      disconnectInTerminal: "Bude (yana gudu umarnin bayan da a na'ura)",
       removedTitle: 'Akaunt an bude',
       noProviderKeys: 'Babu key na API na mai ba.',
       searchKeys: 'Nemi mai…',
       noKeysMatch: 'Babun mai da ya bi nemaninka.',
       localEndpoint: {
-        title: 'Gari / endpoint na al\'ada',
-        description: 'Sanya OpenAmer a kan wani endpoint da ya dace da OpenAI (Zyphra, vLLM, llama.cpp, Ollama, da sauransu).',
+        title: "Gari / endpoint na al'ada",
+        description:
+          'Sanya OpenAmer a kan wani endpoint da ya dace da OpenAI (Zyphra, vLLM, llama.cpp, Ollama, da sauransu).'
       },
       loading: 'Ana dauke mai...',
       connectAccount: 'Account birni',
@@ -29,10 +30,11 @@ export const kr = defineLocale({
       removeConfirm: provider => `${provider}eul( reul) jegeohalkkayo?`,
       removeExternalGeneric: provider => `${provider}eun(neun) jache CLIeseo gwallidoemnida. Geugoseseo jegeohaseyo.`,
       removeKeyManaged: provider => `${provider}eun(neun) API kiro seoljeongdoeeotseumnida. API kieseo jegeohaseyo.`,
-      removeTerminalConfirm: (provider, command) => `${provider} yeongyeoreul haejehalkkayo? Teomineoreseo "${command}"eul(reul) silhaenghae injeong jeongboreul jiumnida.`,
+      removeTerminalConfirm: (provider, command) =>
+        `${provider} yeongyeoreul haejehalkkayo? Teomineoreseo "${command}"eul(reul) silhaenghae injeong jeongboreul jiumnida.`,
       removeTerminalRunning: provider => `Teomineoreseo ${provider} yeongyeol haeje silhaeng jung…`,
       removedMessage: provider => `${provider} jegeo wallyo.`,
-      failedRemove: provider => `${provider}eul(reul) jegeohal su eopseumnida.`,
+      failedRemove: provider => `${provider}eul(reul) jegeohal su eopseumnida.`
     },
     sessions: {
       loading: 'Ana dauke zamani an tara…',
@@ -43,12 +45,14 @@ export const kr = defineLocale({
       deletePermanently: 'Soke dawwaqi',
       restored: 'An koma da shi',
       autoArchiveTitle: 'Tara tsoayay chats da kowane',
-      autoArchiveDesc: 'Ka tara chats da ba ka taɓa da shi na dogon lokaci. Chat da aka manne ba a tara ba, kuma babu abin da ake delete — chat an tara kawai yana cewa nan.',
+      autoArchiveDesc:
+        'Ka tara chats da ba ka taɓa da shi na dogon lokaci. Chat da aka manne ba a tara ba, kuma babu abin da ake delete — chat an tara kawai yana cewa nan.',
       autoArchiveDaysLabel: 'Tara bayan',
       autoArchiveDaysUnit: 'days na jimawa ba a yi amfani',
       autoArchiveFailed: 'Ba a iya sabunta tara tsoayay chats ba',
       defaultDirTitle: 'Directory na aikin gari',
-      defaultDirDesc: 'Zamani sabo yana farawa a wannan folda sai idan ka zaɓi wata. Ka bar shi babu kowane don amfani da directory na gida.',
+      defaultDirDesc:
+        'Zamani sabo yana farawa a wannan folda sai idan ka zaɓi wata. Ka bar shi babu kowane don amfani da directory na gida.',
       change: 'Canza',
       choose: 'Zaɓi',
       clear: 'Tanta',
@@ -58,11 +62,12 @@ export const kr = defineLocale({
       deleteFailed: 'Delete ya gaza',
       updateDirFailed: 'Ba a iya sabunta directory na gari ba',
       clearDirFailed: 'Ba a iya tanta directory na gari ba',
-      archivedIntro: 'Chat an tara ba a gani ba a gefen ba, amma duk sauyayin suke. Ctrl/⌘-click a kan chat a gefen ba don tara shi.',
+      archivedIntro:
+        'Chat an tara ba a gani ba a gefen ba, amma duk sauyayin suke. Ctrl/⌘-click a kan chat a gefen ba don tara shi.',
       defaultDirUpdated: 'Directory na aikin gari an sabunta — fara sabo chat (Ctrl/⌘+N) don ya fita',
       messages: count => `${count} ${count === 1 ? 'message' : 'messages'}`,
       deleteConfirm: title => `"${title}"eul(reul) yeongguh i sakjehalkkayo? I jag eobeun doedollil su eopseumnida.`,
-      defaultsTo: label => `Gibon-gapseun ${label}imnida.`,
+      defaultsTo: label => `Gibon-gapseun ${label}imnida.`
     },
     toolsets: {
       loadingConfig: 'Ana lade saiti',
@@ -82,8 +87,9 @@ export const kr = defineLocale({
         unavailable: 'Bàlàwù',
         inUse: 'À kàrà',
         selectedTitle: 'Bàkèndò yàwà',
-        selectedMessage: backend => `Teomineol myeongnyeong silhaeng bangsik: ${backend}. Sae sesyeone jeogyongdoemnida.`,
-        failedSelect: backend => `${backend} seontaek silpae`,
+        selectedMessage: backend =>
+          `Teomineol myeongnyeong silhaeng bangsik: ${backend}. Sae sesyeone jeogyongdoemnida.`,
+        failedSelect: backend => `${backend} seontaek silpae`
       },
       savedMessage: key => `${key} eopdeiteu doem.`,
       removedMessage: key => `${key} sakje doem.`,
@@ -100,13 +106,15 @@ export const kr = defineLocale({
       needsSetup: 'Kàrà kàlà',
       openamerIncluded: 'Kallà na OpenAmer kàlàmà — kòyì zuwa OpenAmer Babbar à yìyà.',
       openamerAuthNeededTitle: 'Kòyì zuwa OpenAmer Babbar',
-      openamerAuthNeededMessage: provider => `${provider} jeojang doem. OpenAmer Portal-e rogeuinhaeya hwalseonghwadoemnida.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} jeojang doem. OpenAmer Portal-e rogeuinhaeya hwalseonghwadoemnida.`,
       openamerAuthSignIn: 'Kòyì',
       openamerAuthDoneTitle: 'OpenAmer Babbar tárà',
       openamerAuthDoneMessage: 'Kàlàmà ùmà gàna yìyà.',
       openamerAuthFailed: 'OpenAmer Babbar kòyì bà kàlà.',
       noApiKeyRequired: 'API mùtù mahala kàlà.',
-      postSetupHint: step => `I baegendeuraneun han beonui seolchiga piryohamnida (${step}). I keompyuteoeseo silhaengdoemyeo, myeot bun geollil su itseumnida.`,
+      postSetupHint: step =>
+        `I baegendeuraneun han beonui seolchiga piryohamnida (${step}). I keompyuteoeseo silhaengdoemyeo, myeot bun geollil su itseumnida.`,
       postSetupInstalledHint: 'Kàrà kàlà. Kàrà tárà kura kù bàlà kùrù.',
       postSetupRun: 'Tárà kàrà',
       postSetupRerun: 'Kàrà tárà kàrà',
@@ -135,7 +143,7 @@ export const kr = defineLocale({
       modelInactiveHint: 'Kura kura na a kura kura, kura modelu na.',
       modelSelectedTitle: 'Modelu kura',
       modelSelectedMessage: model => `${model}: sae sesyeone jeogyongdoemnida.`,
-      failedSelectModel: model => `${model} seontaek silpae`,
+      failedSelectModel: model => `${model} seontaek silpae`
     },
     closeSettings: 'Rufe saɗa',
     exportConfig: 'Fasarmaji daɗa',
@@ -148,7 +156,7 @@ export const kr = defineLocale({
       providers: 'Mai bayanawa',
       providerAccounts: 'Konto',
       providerApiKeys: 'Maɗuɗa API',
-      providerCustomEndpoints: 'Ɗaɗa al\'aɗa',
+      providerCustomEndpoints: "Ɗaɗa al'aɗa",
       gateway: 'Kofa',
       apiKeys: 'Maɗuɗa & maɗuɗa',
       keybinds: 'Gudawa tilo',
@@ -159,11 +167,12 @@ export const kr = defineLocale({
       billing: 'Biyan kuɗi',
       notifications: 'Sanar kowane',
       plugins: 'Maɗuɗa',
-      mcp: 'MCP',
+      mcp: 'MCP'
     },
     plugins: {
       title: 'Maɗuɗa tebe',
-      blurb: 'Ƙar Extensions shigar wannan app — tare da build, ko a ƙawo su zuwa babban maɗuɗa tebe (including ones OpenAmer writes). Ɗaɗawa yana saɓo unload plugin kuma yana tsaye bayan restart.',
+      blurb:
+        'Ƙar Extensions shigar wannan app — tare da build, ko a ƙawo su zuwa babban maɗuɗa tebe (including ones OpenAmer writes). Ɗaɗawa yana saɓo unload plugin kuma yana tsaye bayan restart.',
       openFolder: 'Kai babban maɗuɗa',
       rescan: 'Sake duba',
       reveal: 'Nuna a cikin mai sar kai',
@@ -175,9 +184,9 @@ export const kr = defineLocale({
       kinds: {
         bundled: 'yide',
         disk: 'disk na',
-        runtime: 'waktin aiki',
+        runtime: 'waktin aiki'
       },
-      manage: 'Saiting agent plugins',
+      manage: 'Saiting agent plugins'
     },
     gateway: {
       signIn: 'Shiga',
@@ -187,7 +196,8 @@ export const kr = defineLocale({
       authSignedInOauth: 'Gateway a yi amfani da OAuth. An shiga; zaman na sabunta kai tsaye.',
       authNeedsPassword: 'Gateway a yi amfani da sunna mai amfani da sirri. Shiga don ba da izini ga OpenAmer Desktop.',
       tokenTitle: 'Token zaman',
-      tokenDesc: 'Token zaman dashboard da ake amfani da shi don shiga REST da WebSocket. Bar fanko don a riƙe token da aka sebe.',
+      tokenDesc:
+        'Token zaman dashboard da ake amfani da shi don shiga REST da WebSocket. Bar fanko don a riƙe token da aka sebe.',
       savedToken: 'An sebe',
       pasteSessionToken: 'Manna token zaman',
       testRemote: 'Gwada remote',
@@ -216,8 +226,10 @@ export const kr = defineLocale({
       applyFailed: 'Ba a iya amfani da saitunan gateway ba',
       saveFailed: 'Ba a iya sebe saitunan gateway ba',
       sshTitle: 'Haɗa ta SSH',
-      sshDesc: 'Ana ƙaddamar da OpenAmer a remote ta SSH kuma ana tunnel zuwa wannan app — babu abin da za ka fara ko fallasa kanka. Yana buƙatar shiga SSH da maɓalli mai aiki zuwa host.',
-      sshTrustHint: 'An amince da kuma pin maɓallin host na farko da aka gabatar; canje-canje na gaba suna kasa a rufe.',
+      sshDesc:
+        'Ana ƙaddamar da OpenAmer a remote ta SSH kuma ana tunnel zuwa wannan app — babu abin da za ka fara ko fallasa kanka. Yana buƙatar shiga SSH da maɓalli mai aiki zuwa host.',
+      sshTrustHint:
+        'An amince da kuma pin maɓallin host na farko da aka gabatar; canje-canje na gaba suna kasa a rufe.',
       sshHostTitle: 'Mai masauki',
       sshHostDesc: 'user@host, ko laƙabin Host daga ~/.ssh/config.',
       envOverrideDesc: 'Kǝltǝ OPENAMER_DESKTOP_REMOTE_URL nǝ OPENAMER_DESKTOP_REMOTE_TOKEN amurtǝ tanzim sǝwoye kǝla.',
@@ -226,8 +238,8 @@ export const kr = defineLocale({
       localDesc: 'Cǝktǝ sirri OpenAmer khalfi localhost ro. Nda asali ndǝ, ba intanet sa.',
       inheritTitle: 'Amurtǝ asali bawaba',
       inheritDesc: 'Kǝltǝ badal profil ndǝre, amurtǝ asali ittisal.',
-      remoteTitle: 'Ba\'id bawaba',
-      remoteDesc: 'Dǝptǝ tebur kwal ndǝ ba\'id OpenAmer khalfi ro.',
+      remoteTitle: "Ba'id bawaba",
+      remoteDesc: "Dǝptǝ tebur kwal ndǝ ba'id OpenAmer khalfi ro.",
       remoteAuthHint: 'Mustadif bawaba amurtǝ OAuth walla ism shiga da sirri; mustadif nafsihi amurtǝ alamar jalsa.',
       cloudDesc: 'Dukhul OpenAmer Cloud fǝl, ikhtiyar wakilai hisab wu ro — URL kǝlǝ.',
       cloudSignIn: 'Dukhul OpenAmer Cloud',
@@ -242,7 +254,7 @@ export const kr = defineLocale({
       cloudNoAgents: {
         before: 'Ba wakilai hisab ndǝ ro. Insha fǝl',
         linkText: 'OpenAmer bawaba',
-        after: ', nǝ tajdid.',
+        after: ', nǝ tajdid.'
       },
       cloudRefresh: 'Tajdid',
       cloudConnect: 'Ittisal',
@@ -255,29 +267,32 @@ export const kr = defineLocale({
       cloudConnectedTitle: 'Muttasil',
       cloudConnectedPill: 'Muttasil',
       cloudAgentProvisioning: 'Tajhiz…',
-      remoteUrlTitle: 'Ba\'id URL',
-      remoteUrlDesc: 'Asas URL ba\'id lawha khalfi. Badail masar mad\'um, misal /openamer.',
+      remoteUrlTitle: "Ba'id URL",
+      remoteUrlDesc: "Asas URL ba'id lawha khalfi. Badail masar mad'um, misal /openamer.",
       probing: 'Fahs hanyar tahqiq bawaba ndǝ…',
       probeError: 'Ba wusul bawaba ndǝ ro. Fahs URL — tariqat tahqiq zuhur siro sa.',
       signedIn: 'Dukhul',
-      loading: 'Gateway kurna shari\'a yi...',
-      unavailableTitle: 'Gateway kurna shari\'a man a yi',
-      unavailableDesc: 'Desktop IPC bridge kurna shari\'a man a yi.',
+      loading: "Gateway kurna shari'a yi...",
+      unavailableTitle: "Gateway kurna shari'a man a yi",
+      unavailableDesc: "Desktop IPC bridge kurna shari'a man a yi.",
       title: 'Gateway kurna',
       envOverride: 'env kura',
-      intro: 'OpenAmer Desktop kurna kurna local gateway yi kurna default. Remote gateway yi wa a yi app kurna zuwa kurna OpenAmer backend kurna zuwa machine kurna oda kurna trusted proxy kurna. Kura profile kurna kurna zuwa yi kurna kurna remote host.',
+      intro:
+        'OpenAmer Desktop kurna kurna local gateway yi kurna default. Remote gateway yi wa a yi app kurna zuwa kurna OpenAmer backend kurna zuwa machine kurna oda kurna trusted proxy kurna. Kura profile kurna kurna zuwa yi kurna kurna remote host.',
       appliesTo: 'A yi zuwa',
       allProfiles: 'Profile kurna',
       defaultConnection: 'Kurna kurna profile kurna man a kura env kurna kurna.',
-      profileConnection: profile => `Haɗin da ake amfani da shi kawai idan “${profile}” shine profilin na aiki. Zaɓi Amfani da gefen asali don cire wata.`,
-      envOverrideTitle: 'Kurna shari\'a desktop session kurna yi.',
+      profileConnection: profile =>
+        `Haɗin da ake amfani da shi kawai idan “${profile}” shine profilin na aiki. Zaɓi Amfani da gefen asali don cire wata.`,
+      envOverrideTitle: "Kurna shari'a desktop session kurna yi.",
       cloudTitle: 'OpenAmer Kallo',
       cloudSignInTitle: 'OpenAmer Kallo',
       cloudOrgRole: role => `역할: ${role}`,
       cloudConnectedTo: name => `An haɗa da ${name}.`,
       cloudStatusLabel: status => `Sangtae: ${status}`,
       signInWith: provider => `Saba na ${provider}`,
-      authNeedsOauth: provider => `Wannan gefen yana amfani da OAuth. Shiga da ${provider} don ba wannan bangaren tebur izini.`,
+      authNeedsOauth: provider =>
+        `Wannan gefen yana amfani da OAuth. Shiga da ${provider} don ba wannan bangaren tebur izini.`,
       existingToken: value => `Tokin da yake ${value}`,
       connectedTo: (baseUrl, version) => `An haɗa da ${baseUrl}${version ? ` · OpenAmer ${version}` : ''}`,
       sshHostPick: 'Host a wuni…',
@@ -300,13 +315,15 @@ export const kr = defineLocale({
       sshReachable: (host, platform) => `A iya isa: ${host} (${platform}) — an samu OpenAmer`,
       sshIncompleteHost: 'A yin host SSH a yawan tsare.',
       sshErrUnreachable: 'Ba a yi tsare zuwa host wannan a SSH. Kare host, port, kuma network ka.',
-      sshErrAuth: 'Halshi SSH ba a yi. Yi key ka a ssh-agent (ssh-add) ko yi IdentityFile a ~/.ssh/config — OpenAmer a yi ssh ba a yi interactively.',
+      sshErrAuth:
+        'Halshi SSH ba a yi. Yi key ka a ssh-agent (ssh-add) ko yi IdentityFile a ~/.ssh/config — OpenAmer a yi ssh ba a yi interactively.',
       sshErrHostKey: 'Host key bàrrá kàlàwà. Ínà háwkà kàlàwà, kàlà tàr ssh-keygen -R <host> kàlàwà kàlàwà.',
-      sshErrNotInstalled: 'OpenAmer kàlàwà mání kàlàwà. Kàlàwà ínà (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) bàrrá kàlàwà OpenAmer bàrrá.',
+      sshErrNotInstalled:
+        'OpenAmer kàlàwà mání kàlàwà. Kàlàwà ínà (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) bàrrá kàlàwà OpenAmer bàrrá.',
       sshErrPlatform: 'Kàlàwà mání kàlàwà. OpenAmer Desktop SSH kàlàwà Linux, macOS, kàlàwà Windows kàlàwà.',
       sshErrTimeout: 'SSH kàlàwà kàlàwà. Host kàlàwà mání kàlàwà kàlàwà kàlàwà.',
       sshErrUpdateRequired: 'OpenAmer bàrrá kàlàwà kàlàwà kàlàwà kàlàwà Desktop SSH.',
-      sshErrUnknown: 'SSH kàlàwà kàlàwà.',
+      sshErrUnknown: 'SSH kàlàwà kàlàwà.'
     },
     mcp: {
       reloadedMessage: 'Sabo kayan aiki tsari su yi aiki a sabo fara.',
@@ -368,10 +385,11 @@ export const kr = defineLocale({
       catalogInstallStarted: name => `Anka shigar da ${name}... zai aiki a sabon zaure idan an gama.`,
       catalogInstallFailed: name => `An kasa shigar da ${name}`,
       catalogEnvPrompt: name => `${name}: injeung jeongbo pilyo`,
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} hwalseonghwadoem`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} hwalseonghwadoem`,
       authenticatedMessage: (server, count) => `${server}: dogu ${count}gae`,
       enableTool: tool => `${tool} hwalseonghwa`,
-      disableTool: tool => `${tool} bihwalseonghwa`,
+      disableTool: tool => `${tool} bihwalseonghwa`
     },
     model: {
       loading: 'Ana lodin tsarin model...',
@@ -392,46 +410,47 @@ export const kr = defineLocale({
       providerDefault: '(mai amba kiyar)',
       fallbackAdd: 'Yi falla',
       fallbackEmpty: 'Ala kiyar falla — main kiyar kiyar yi kuma yaɗa.',
-      notInCatalog: "Ala kan mai amba kiyar list — karya yi fallback zuwa backup.",
+      notInCatalog: 'Ala kan mai amba kiyar list — karya yi fallback zuwa backup.',
       tasks: {
         vision: {
           label: 'Rani',
-          hint: 'Littafi halkar',
+          hint: 'Littafi halkar'
         },
         web_extract: {
           label: 'Web kura',
-          hint: 'Page kura',
+          hint: 'Page kura'
         },
         compression: {
           label: 'Dumbura',
-          hint: 'Context dumbura',
+          hint: 'Context dumbura'
         },
         skills_hub: {
           label: 'Skills birni',
-          hint: 'Skill tulum',
+          hint: 'Skill tulum'
         },
         approval: {
           label: 'Rave',
-          hint: 'Smart auto-rave',
+          hint: 'Smart auto-rave'
         },
         mcp: {
           label: 'MCP',
-          hint: 'MCP tool wayu',
+          hint: 'MCP tool wayu'
         },
         title_generation: {
           label: 'Title yinwa',
-          hint: 'Session shemma',
+          hint: 'Session shemma'
         },
         curator: {
           label: 'Kura',
-          hint: 'Skill-usage kura',
-        },
-      },
+          hint: 'Skill-usage kura'
+        }
+      }
     },
     appearance: {
       pet: {
         title: 'Nyi',
-        intro: 'Nyi petdex tǝlin kǝntǝgǝn fǝlǝn, OpenAmer ta amalna manzǝna — kǝlǝmǝn gǝna tǝlin, kǝndǝn gǝna farǝtin, bǝlǝn gǝna bǝlin.',
+        intro:
+          'Nyi petdex tǝlin kǝntǝgǝn fǝlǝn, OpenAmer ta amalna manzǝna — kǝlǝmǝn gǝna tǝlin, kǝndǝn gǝna farǝtin, bǝlǝn gǝna bǝlin.',
         restartHint: 'Nyi shi kǝlǝtin kǝra — kǝntǝgǝ tǝlin sǝrǝ dǝ falǝn. OpenAmer furǝtin kǝlǝtin, adǝn kǝnza wali.',
         on: 'Kǝlǝ',
         off: 'Furu',
@@ -464,22 +483,25 @@ export const kr = defineLocale({
         adoptFailed: slug => `A-na-futa adopt ${slug}`,
         uninstallFailed: slug => `A-na-futa uninstall ${slug}`,
         renameFailed: slug => `A-na-futa rename ${slug}`,
-        exportFailed: slug => `A-na-futa export ${slug}`,
+        exportFailed: slug => `A-na-futa export ${slug}`
       },
       title: 'Yawun',
-      intro: 'Awu desktop birni display preferences no. Mode kure-ge kura; theme accent palette and chat surface styling-ge kura.',
+      intro:
+        'Awu desktop birni display preferences no. Mode kure-ge kura; theme accent palette and chat surface styling-ge kura.',
       colorMode: 'Rangi Mode',
       colorModeDesc: 'Mode fixed-ge yiwa, ba OpenAmer system setting-ge kura.',
       toolViewTitle: 'Tool call-ge yawa',
       toolViewDesc: 'Product raw tool payloads-ge kuna; Technical input/output full-ge yawa.',
       uiScaleTitle: 'UI dingi',
-      uiScaleDesc: (percent: number) => `Saiting-fari text na controls. Cmd/Ctrl with +, - and 0 also works. Current: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `Saiting-fari text na controls. Cmd/Ctrl with +, - and 0 also works. Current: ${percent}%.`,
       translucencyTitle: 'Window kurekure',
       translucencyDesc: 'Window birni-ge desktop-ge yawa. macOS and Windows birni.',
       backdropTitle: 'Chat kure',
       backdropDesc: 'Conversation birni-ge statue image kurekure no.',
       embedsTitle: 'Kallamɗin karkashin',
-      embedsDesc: 'Kallamɗin karkashin kallamɗi (YouTube, X, …). Bulama kallamɗi kallamɗi; Kallamɗi kallamɗi; Man kallamɗi.',
+      embedsDesc:
+        'Kallamɗin karkashin kallamɗi (YouTube, X, …). Bulama kallamɗi kallamɗi; Kallamɗi kallamɗi; Man kallamɗi.',
       embedsAsk: 'Bulama',
       embedsAlways: 'Kallamɗi',
       embedsOff: 'Man',
@@ -499,7 +521,7 @@ export const kr = defineLocale({
       installError: 'Kallamɗe kallamɗi kallamɗi.',
       installed: name => `A-na-sait “${name}”.`,
       removeTheme: 'Kallamɗe kallamɗi',
-      importedBadge: 'Kallamɗi',
+      importedBadge: 'Kallamɗi'
     },
     about: {
       heading: 'OpenAmer Kǝntǝgǝ',
@@ -520,13 +542,14 @@ export const kr = defineLocale({
       automaticUpdatesDesc: 'OpenAmer sabtǝ cǝktǝn kǝnza kǝntǝgǝn, sabtǝn falǝnǝn shi yikǝna.',
       never: 'Abada',
       version: value => `Beojeon ${value}`,
-      updateReady: count => `Sae eopdeiteu junbi wanryo (byeongyeong sahan ${count}gae${count === 1 ? '' : 's'} poham).`,
+      updateReady: count =>
+        `Sae eopdeiteu junbi wanryo (byeongyeong sahan ${count}gae${count === 1 ? '' : 's'} poham).`,
       lastChecked: age => `Mafi karshe an duba ${age}`,
       branchCommit: (branch, commit) => `Kasa ${branch} · Halitta ${commit}`,
       justNow: 'Kallamɗi',
       minAgo: count => `${count}bun jeon`,
       hoursAgo: count => `${count}sigan jeon`,
-      daysAgo: count => `${count}il jeon`,
+      daysAgo: count => `${count}il jeon`
     },
     notifications: {
       title: 'Kurkum',
@@ -537,28 +560,28 @@ export const kr = defineLocale({
       kinds: {
         approval: {
           label: 'Approval kan',
-          description: 'Command waiting for you approve or reject it.',
+          description: 'Command waiting for you approve or reject it.'
         },
         input: {
           label: 'Input kan',
-          description: 'OpenAmer question asked or password or secret kan.',
+          description: 'OpenAmer question asked or password or secret kan.'
         },
         turnDone: {
           label: 'Response yi',
-          description: 'Turn finished while OpenAmer background na.',
+          description: 'Turn finished while OpenAmer background na.'
         },
         turnError: {
           label: 'Turn ba yi',
-          description: 'Turn error na yi.',
+          description: 'Turn error na yi.'
         },
         backgroundDone: {
           label: 'Background task yi.',
-          description: 'Backgrounded terminal command yi.',
+          description: 'Backgrounded terminal command yi.'
         },
         credits: {
           label: 'Alartun kudi',
-          description: 'Kudi yiwa taji ma kura.',
-        },
+          description: 'Kudi yiwa taji ma kura.'
+        }
       },
       test: 'Test wuni yi.',
       testTitle: 'OpenAmer',
@@ -567,7 +590,7 @@ export const kr = defineLocale({
       testUnsupported: 'System kan wunin asli yiwa ka.',
       completionSoundTitle: 'Wuni kura.',
       completionSoundDesc: 'Mutum yiwa kura, wuni yi. Kallon yi ma a kan ahi.',
-      completionSoundPreview: 'Kan',
+      completionSoundPreview: 'Kan'
     },
     sections: {
       model: 'mutum',
@@ -577,7 +600,7 @@ export const kr = defineLocale({
       safety: 'Kurku',
       memory: 'Nukun & Babagari',
       voice: 'Wuni',
-      advanced: 'Bulugari',
+      advanced: 'Bulugari'
     },
     searchPlaceholder: {
       about: 'Babagari OpenAmer Desktop',
@@ -585,21 +608,21 @@ export const kr = defineLocale({
       gateway: 'Babbagari tsawwa...',
       keys: 'API keys-ge yawa...',
       mcp: 'MCP servers-ge yawa...',
-      sessions: 'archived sessions-ge yawa...',
+      sessions: 'archived sessions-ge yawa...'
     },
     modeOptions: {
       light: {
         label: 'Kure',
-        description: 'Desktop surfaces kurekure',
+        description: 'Desktop surfaces kurekure'
       },
       dark: {
         label: 'Gulum',
-        description: 'Workspace gulum',
+        description: 'Workspace gulum'
       },
       system: {
         label: 'Siseutem',
-        description: 'OS appearance-ge kura',
-      },
+        description: 'OS appearance-ge kura'
+      }
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
@@ -617,7 +640,7 @@ export const kr = defineLocale({
       imported: 'Àlààmà bàlà.',
       invalidJson: 'Àlààmà JSON bà.',
       keepAwakeTitle: 'Kùmà bàlà kúrrùmà.',
-      keepAwakeDesc: 'Kùmà bàlà kúrrùmà làwù bàlà yàwù. Sàkà bàlà kúrrùmà.',
+      keepAwakeDesc: 'Kùmà bàlà kúrrùmà làwù bàlà yàwù. Sàkà bàlà kúrrùmà.'
     },
     credentials: {
       pasteKey: 'Kùrùmà bàlà.',
@@ -627,24 +650,24 @@ export const kr = defineLocale({
       couldNotSave: 'Àlààmà bàlà bà.',
       remove: 'Kúrrùmà.',
       getKey: 'Kùrùmà bàlà.',
-      saving: 'Bàlà.',
+      saving: 'Bàlà.'
     },
     envActions: {
       actionsFor: label => `${label} 작업`,
-      credentialActions: 'Shari\'a kwalam',
+      credentialActions: "Shari'a kwalam",
       manageInKeys: 'API Keys à kurna',
-      docs: 'Shari\'a',
+      docs: "Shari'a",
       hideValue: 'Kura kurna',
       revealValue: 'Fura kurna',
       replace: 'Kura',
       set: 'Yi',
-      clear: 'Fura',
+      clear: 'Fura'
     },
     keys: {
       loading: 'API kàlàmà kàlàwà kàlàwà kàlàwà...',
       failedLoad: 'API kàlàmà kàlàwà kàlàwà kàlàwà',
-      empty: 'Mání kàlàwà kàlàwà kàlàwà kàlàwà kàlàwà.',
-    },
+      empty: 'Mání kàlàwà kàlàwà kàlàwà kàlàwà kàlàwà.'
+    }
   },
   updates: {
     applyStatus: {
@@ -653,11 +676,11 @@ export const kr = defineLocale({
       pulling: 'Backend sogodir ye…',
       restarting: 'Ye sogodir nimondo backend yeroy…',
       notAvailable: 'Ngawo backend ga ye sogodir ye.',
-      failed: 'Backend sogodir ye ba ngawo.',
+      failed: 'Backend sogodir ye ba ngawo.'
     },
     appErrors: {
       updateLocked: 'Ɲɗa durɗi: OpenAmer windi wala openamer terminal ɗi, install ɗi ləƙət. Ɖəɗa fənzəmə roɗi.',
-      updateFailed: 'Ɲɗa kəməsə. Kəɗə mbaɗə—wəndi bə zəɗə. Ndikwa ka kənəri ɗina.',
+      updateFailed: 'Ɲɗa kəməsə. Kəɗə mbaɗə—wəndi bə zəɗə. Ndikwa ka kənəri ɗina.'
     },
     stages: {
       idle: 'A gərəmtə…',
@@ -671,7 +694,7 @@ export const kr = defineLocale({
       done: 'Sabuntǝ kǝndǝ',
       manual: 'Sabuntǝ dǝ tǝrminal nìm',
       guiSkew: 'Sabuntǝ app tebur',
-      error: 'Sabuntǝ tsayǝ',
+      error: 'Sabuntǝ tsayǝ'
     },
     checking: 'Sabuntǝ cǝrtǝna…',
     checkFailedTitle: 'Ba a iya duba sabuntǝ ba',
@@ -686,24 +709,27 @@ export const kr = defineLocale({
     availableBody: 'Sabon sigar OpenAmer yana shirye don shigarwa.',
     availableTitleBackend: 'Sabon sabuntawa na baya akwai',
     availableBodyBackend: 'Sigar da ta fi na baya na OpenAmer da aka haɗa yana shirye don shigarwa.',
-    availableBodyNoChangelog: 'Sigar da ta fi tana shirye. Bayanan sakin layi ba su samuwa don wannan nau\'in shigarwa.',
+    availableBodyNoChangelog: "Sigar da ta fi tana shirye. Bayanan sakin layi ba su samuwa don wannan nau'in shigarwa.",
     updateNow: 'Sabunta yanzu',
     maybeLater: 'Babu yanzu',
     moreChanges: count => `+ ${count} canji da yawa${count === 1 ? '' : 's'} an haɗa.`,
     manualTitle: 'Sabunta daga terminal ɗinka',
-    manualBody: 'Kun shigar da OpenAmer daga layin umarni, sabuntawa suna gudana a nan ma. Kwafi wannan zuwa terminal ɗinka:',
+    manualBody:
+      'Kun shigar da OpenAmer daga layin umarni, sabuntawa suna gudana a nan ma. Kwafi wannan zuwa terminal ɗinka:',
     manualPickedUp: 'OpenAmer zai ɗauki sabon sigar gabaɗaya lokacin da ka kaddamar da shi.',
     guiSkewTitle: 'Desktop app-a update-a',
-    guiSkewBody: 'Backend-a update-a, amma desktop app package-a kǝrǝnyi. OpenAmer desktop app (AppImage / .deb / .rpm) update-a walla reinstall-a, adǝ match-a.',
+    guiSkewBody:
+      'Backend-a update-a, amma desktop app package-a kǝrǝnyi. OpenAmer desktop app (AppImage / .deb / .rpm) update-a walla reinstall-a, adǝ match-a.',
     copy: 'Kopi',
     copied: 'Kopitǝ',
     done: 'Kǝrǝ',
-    applyingBody: 'OpenAmer updater-a kǝla window-a cidǝ, kǝrǝgǝ OpenAmer automatic-a reopen-a. Updating-a kǝnǝn awo OpenAmer reopen-a.',
+    applyingBody:
+      'OpenAmer updater-a kǝla window-a cidǝ, kǝrǝgǝ OpenAmer automatic-a reopen-a. Updating-a kǝnǝn awo OpenAmer reopen-a.',
     applyingBodyBackend: 'Remote backend-a update-a cidǝ, kǝla restart-a. OpenAmer automatic-a reconnect-a kǝrǝgǝ.',
     applyingClose: 'Window-a update-a kǝnǝn close-a, kǝla OpenAmer awo reopen-a.',
     errorTitle: 'Update-a kǝrǝnyi',
     errorBody: 'Bǝla damdam — kǝla bǝlin lost. Kǝnǝn try again-a.',
-    notNow: 'Kǝnǝn bǝlin',
+    notNow: 'Kǝnǝn bǝlin'
   },
   install: {
     stageStates: {
@@ -711,7 +737,7 @@ export const kr = defineLocale({
       running: 'Ɲɗa',
       succeeded: 'Kəmə',
       skipped: 'Ɖəɗa',
-      failed: 'Kəsə',
+      failed: 'Kəsə'
     },
     oneTimeTitle: 'OpenAmer ka install kərəɗə ɗin',
     viewDocs: 'Install docs ləƙət',
@@ -739,7 +765,8 @@ export const kr = defineLocale({
     tokenDesc: 'Session token remote gateway .env file ɗi paste.',
     pasteSessionToken: 'Session token paste',
     incompleteSignInTest: 'OAuth-gated gateway test nə kərəɗə ndə sign-in.',
-    unsupportedDesc: platform => `Daranze shiw doro zindaro nder ${platform} ga ma ye. Terminal fende, ga ye command lawu faro, ta app gade fende. Zindarji nder ne faro, shima ga la ye.`,
+    unsupportedDesc: platform =>
+      `Daranze shiw doro zindaro nder ${platform} ga ma ye. Terminal fende, ga ye command lawu faro, ta app gade fende. Zindarji nder ne faro, shima ga la ye.`,
     installCommand: 'Shiw command',
     copyCommand: 'Command koɗi',
     remoteUrlTitle: 'URL Gateway',
@@ -756,8 +783,10 @@ export const kr = defineLocale({
     failedTitle: 'Installation kani kaye',
     settingUpTitle: 'Sabu OpenAmer Agent',
     finishingTitle: 'Kani kaye',
-    failedDesc: 'Kani kaye installation. A kani kaye Windows, a kani kaye OpenAmer CLI ko desktop instance kani kaye. Stop OpenAmer instances, kaye retry. Gidat details ko desktop log.',
-    activeDesc: 'Sabu kani kaye. OpenAmer installer kani kaye dependencies kaye configuring machine. Subsequent launches kani kaye step nini.',
+    failedDesc:
+      'Kani kaye installation. A kani kaye Windows, a kani kaye OpenAmer CLI ko desktop instance kani kaye. Stop OpenAmer instances, kaye retry. Gidat details ko desktop log.',
+    activeDesc:
+      'Sabu kani kaye. OpenAmer installer kani kaye dependencies kaye configuring machine. Subsequent launches kani kaye step nini.',
     progress: (completed, total) => `${completed} daga cikin ${total} matakai sun kammala`,
     currentStage: stage => ` -- yanzu: ${stage}`,
     fetchingManifest: 'Koya manifest na sakewa...',
@@ -771,7 +800,7 @@ export const kr = defineLocale({
     transcriptSaved: 'Transcript kammale an ajiye zuwa',
     copiedOutput: 'An rubuta!',
     copyOutput: 'Rubuta output',
-    reloadRetry: 'Sake load kuma sake gwada',
+    reloadRetry: 'Sake load kuma sake gwada'
   },
   artifacts: {
     refreshing: 'Sarrafa kayan',
@@ -805,20 +834,20 @@ export const kr = defineLocale({
     search: 'Nemo artifacts...',
     refresh: 'Sabo artifacts',
     rangeOf: (start, end, total) => `${start}-${end} na ${total}`,
-    goToPage: (itemLabel, page) => `Zo zuwa ${itemLabel} shafi ${page}`,
+    goToPage: (itemLabel, page) => `Zo zuwa ${itemLabel} shafi ${page}`
   },
   sidebar: {
     nav: {
       'new-session': 'Zaman sabo',
       skills: 'Kwarewa',
       messaging: 'Sadarwa',
-      artifacts: 'Kayan',
+      artifacts: 'Kayan'
     },
     searchAria: 'Bincika zaman',
     searchPlaceholder: 'Bincika zaman…',
     clearSearch: 'Share bincike',
     results: 'Sakamako',
-    pinned: 'Da\'ira',
+    pinned: "Da'ira",
     sessions: 'Zaman',
     cronJobs: 'Ayyuka na cron',
     groupAriaGrouped: 'Nuna zaman a matsayin jerin guda',
@@ -863,8 +892,10 @@ export const kr = defineLocale({
       copyPath: 'Ƙaƙeƙeci harka',
       removeFromSidebar: 'ɓoye daga gef',
       createFailed: 'Ƙa nə ƙirna mum',
-      staleBackend: 'Sabunta OpenAmer backend don halitta ayyuka — backend ɗinka tsohuwa kuma da wannan desktop app (Settings → Updates → Backend).',
-      deleteConfirm: 'Wannan yana cire ayyukan da ake kiyaye daga OpenAmer. Files, git repos, da worktrees suna cikin damuwa.',
+      staleBackend:
+        'Sabunta OpenAmer backend don halitta ayyuka — backend ɗinka tsohuwa kuma da wannan desktop app (Settings → Updates → Backend).',
+      deleteConfirm:
+        'Wannan yana cire ayyukan da ake kiyaye daga OpenAmer. Files, git repos, da worktrees suna cikin damuwa.',
       startWork: 'Worktree jidun',
       newWorktreeTitle: 'Worktree jidun',
       newWorktreeDesc: 'Suna branch don wannan worktree.',
@@ -885,13 +916,15 @@ export const kr = defineLocale({
       noBranches: 'Ba a samu branches ba',
       removeWorktree: 'Cire worktree',
       removeWorktreeFailed: 'Ba a iya cire worktree (canje-canje da ba a koma ba?)',
-      removeWorktreeConfirm: 'Cire shi daga git (yi nasara worktree directory; branch zai rage), ko kuma kasa lane daga sidebar kuma bara worktree a disk.',
-      removeWorktreeDirty: 'Gidan Aiki na wannan yana da canje-canje da ba a ajiye ba. Ka tilasta cire shi (yana cire canje-canjen), ko kawai ɓoye layin kuma ka bar shi a kan diski.',
+      removeWorktreeConfirm:
+        'Cire shi daga git (yi nasara worktree directory; branch zai rage), ko kuma kasa lane daga sidebar kuma bara worktree a disk.',
+      removeWorktreeDirty:
+        'Gidan Aiki na wannan yana da canje-canje da ba a ajiye ba. Ka tilasta cire shi (yana cire canje-canjen), ko kawai ɓoye layin kuma ka bar shi a kan diski.',
       forceRemove: 'Tilasta cire',
       enter: label => `Bude ${label}`,
       reorder: label => `Sake tsara ${label}`,
       toggle: label => `Canza ${label} zamanai`,
-      back: 'Dukkan ayyuka',
+      back: 'Dukkan ayyuka'
     },
     row: {
       hideTabBar: 'Tab kǝla nzǝmtǝ',
@@ -924,21 +957,21 @@ export const kr = defineLocale({
       handoffOrigin: platform => `Kǝltǝ dǝ ${platform}`,
       ownedByProfile: profile => `Bayanin: ${profile}`,
       untitledChat: id => `Tattaunawa ${id}`,
-      ageMin: 'sako',
+      ageMin: 'sako'
     },
     dateDivider: {
       today: 'Wul dǝ kǝrǝgǝ',
       yesterday: 'Wulji',
       thisWeek: 'Loku dǝ kǝrǝgǝ',
       lastWeek: 'Loku kǝla',
-      thisMonth: 'Kǝnu dǝ kǝrǝgǝ',
+      thisMonth: 'Kǝnu dǝ kǝrǝgǝ'
     },
     noMatch: query => `Ba a session da ya dace da “${query}” ba.`,
     newSessionIn: label => `Sabon zama a cikin ${label}`,
     showMoreIn: (count, label) => `Nuna ${count} ƙari a cikin ${label}`,
     loading: 'Ana lodawa…',
     loadMore: 'Loda sǝmǝn',
-    loadCount: step => `Loda ${step} sǝmǝn`,
+    loadCount: step => `Loda ${step} sǝmǝn`
   },
   boot: {
     failure: {
@@ -947,8 +980,8 @@ export const kr = defineLocale({
       signInFailed: 'Tabbatuwa bai yi nasara',
       signInToRemoteGateway: 'Dwall zuwa ƙofar nasauri',
       identityProvider: 'mai tabbatuwa naƙamashin ka',
-      title: "OpenAmer yi fara.",
-      description: "Kura geetewa a yi fara. Yide aduɗun auna a kura. Akan a yi buru kalaam ma auna.",
+      title: 'OpenAmer yi fara.',
+      description: 'Kura geetewa a yi fara. Yide aduɗun auna a kura. Akan a yi buru kalaam ma auna.',
       remoteTitle: 'Kura geetewa yin zama yarda.',
       remoteDescription: 'Kura geetewa auna ka yi taji. Yin zama yide a zama zama. Akan a yi buru kalaam ma auna.',
       retry: 'Yide',
@@ -958,14 +991,15 @@ export const kr = defineLocale({
       back: 'Kura',
       openLogs: 'Fari auna',
       repairHint: 'Fixi yi yide yi fara auna ma yi wadu wata a auna kura.',
-      remoteSignInHint: signInLabel => `A-na-futa na seshun remote browser, saba ${signInLabel}. Use local gateway to switch to the bundled backend instead.`,
+      remoteSignInHint: signInLabel =>
+        `A-na-futa na seshun remote browser, saba ${signInLabel}. Use local gateway to switch to the bundled backend instead.`,
       signOutAndSignIn: 'Yi kura & yin zama',
       remoteFailureHint: 'Kaɗe geetewa URL ma yin zama a Geetewa auna, ma yide a ashe geetewa.',
       hideRecentLogs: 'Fito kura auna',
       showRecentLogs: 'Fari kura auna',
       signedInTitle: 'Yin zama',
       signedInMessage: 'Zama zama a kura geetewa…',
-      signInWithProvider: provider => `Saba na ${provider}`,
+      signInWithProvider: provider => `Saba na ${provider}`
     },
     ready: 'OpenAmer Desktop yi',
     desktopBootFailedWithMessage: message => `Desktop boot fadi: ${message}`,
@@ -974,7 +1008,7 @@ export const kr = defineLocale({
       loadingSettings: 'OpenAmer kura yi',
       loadingSessions: 'Kura kura yi',
       startingDesktopConnection: 'Desktop kan yi',
-      startingOpenAmerDesktop: 'OpenAmer Desktop yi…',
+      startingOpenAmerDesktop: 'OpenAmer Desktop yi…'
     },
     errors: {
       backgroundExited: 'OpenAmer kura kura yi.',
@@ -983,8 +1017,8 @@ export const kr = defineLocale({
       desktopBootFailed: 'Desktop kura yi.',
       gatewayConnectionLost: 'Geetewa kuluma a taji',
       gatewaySignInRequired: 'Geetewa yin zama yarda',
-      ipcBridgeUnavailable: 'Auna IPC kuluma bama.',
-    },
+      ipcBridgeUnavailable: 'Auna IPC kuluma bama.'
+    }
   },
   notifications: {
     region: 'Sanarwa',
@@ -996,7 +1030,8 @@ export const kr = defineLocale({
     copyDetail: 'Kwafi bayanan',
     copyDetailFailed: 'Ba a iya kwafin bayanin sanarwa',
     backendOutOfDateTitle: 'Bayan ƙarshara yana buƙatar sabuntawa',
-    backendOutOfDateMessage: 'Bayan `OpenAmer` na ƙarshe ya fi wannan kayan aikin ƙasa da gaba, kuma ba za iya yi aiki daidai ba. Sabunta su tare.',
+    backendOutOfDateMessage:
+      'Bayan `OpenAmer` na ƙarshe ya fi wannan kayan aikin ƙasa da gaba, kuma ba za iya yi aiki daidai ba. Sabunta su tare.',
     installMethodUnsupportedTitle: 'Hanya mai gafara ba a goyi bayan',
     updateOpenAmer: 'Sabunta `OpenAmer`',
     updateReadyTitle: 'Sabunta ta jimara',
@@ -1005,11 +1040,12 @@ export const kr = defineLocale({
       elevenLabsNeedsKey: '`ElevenLabs` STT yana buƙatar `ELEVENLABS_API_KEY`.',
       elevenLabsRejectedKey: '`ElevenLabs` ya yi ƙi ga maɗin API (401).',
       gatewayAuthFailed: 'Tabbatuwar ƙofa bai yi nasara — duba `API_SERVER_KEY`.',
-      methodNotAllowed: 'Bayarka na `OpenAmer` Desktop ya yi ƙi ga buƙarin (405 Ba a barin hanya). Ka gwada sake farawa `OpenAmer` Desktop.',
+      methodNotAllowed:
+        'Bayarka na `OpenAmer` Desktop ya yi ƙi ga buƙarin (405 Ba a barin hanya). Ka gwada sake farawa `OpenAmer` Desktop.',
       microphonePermission: 'An yi hatsi da izinin makfo.',
       openaiRejectedApiKey: '`OpenAI` ya yi ƙi ga maɗin API.',
       openaiTtsNeedsKey: '`OpenAI` TTS yana buƙatar `VOICE_TOOLS_OPENAI_KEY` ko `OPENAI_API_KEY`.',
-      openaiRejectedApiKeyWithStatus: status => `OpenAI a-na-futa API key (${status} invalid_api_key).`,
+      openaiRejectedApiKeyWithStatus: status => `OpenAI a-na-futa API key (${status} invalid_api_key).`
     },
     voice: {
       configureSpeechToText: 'Sanya tantanin zubi zuwa magana don amfani da muryar.',
@@ -1028,7 +1064,7 @@ export const kr = defineLocale({
       transcriptionFailed: 'Rubuwar muryar ya gaza',
       transcriptionUnavailable: 'Sauti transcription cida bawo.',
       tryRecordingAgain: 'Rikodin sǝlǝ jaribi.',
-      unavailable: 'Sauti bawo',
+      unavailable: 'Sauti bawo'
     },
     native: {
       approvalTitle: 'Yarda aŋga',
@@ -1041,10 +1077,10 @@ export const kr = defineLocale({
       turnErrorTitle: 'Turn fail',
       backgroundDoneTitle: 'Background task kǝla',
       backgroundFailedTitle: 'Background task fail',
-      creditsTitle: 'Credit',
+      creditsTitle: 'Credit'
     },
     more: count => `${count}gae deo ${count === 1 ? 'notification' : 'notifications'}`,
-    updateReadyMessage: count => `sae byeongyeong ${count}gae${count === 1 ? '' : 's'} sayong ganeung.`,
+    updateReadyMessage: count => `sae byeongyeong ${count}gae${count === 1 ? '' : 's'} sayong ganeung.`
   },
   keybinds: {
     actions: {
@@ -1124,7 +1160,7 @@ export const kr = defineLocale({
       'composer.queue': 'Message kura',
       'composer.sendQueued': 'Next queued turn wudi',
       'composer.mention': 'Kurkum kure, kure, URLs',
-      'composer.slash': 'Kumurum command palette',
+      'composer.slash': 'Kumurum command palette'
     },
     title: 'Keyboard shortcut',
     search: 'Shortcut cǝktǝ…',
@@ -1140,8 +1176,8 @@ export const kr = defineLocale({
       profiles: 'Profails',
       session: 'Seshon',
       navigation: 'Navigeson',
-      view: 'Miri',
-    },
+      view: 'Miri'
+    }
   },
   language: {
     label: 'Ɗaɗa',
@@ -1150,7 +1186,7 @@ export const kr = defineLocale({
     saveError: 'Sabunta Ɗaɗa bai yi nasara',
     switchTo: 'Bedde Ɗaɗa',
     searchPlaceholder: 'Tafawa Ɗaɗa…',
-    noResults: 'Babban Ɗaɗa ba a same',
+    noResults: 'Babban Ɗaɗa ba a same'
   },
   skills: {
     tabSkills: 'Ǝgairin',
@@ -1187,7 +1223,7 @@ export const kr = defineLocale({
     provenance: {
       agent: 'A Ɲɛn',
       bundled: 'A Ɲa tɔ',
-      hub: 'Hàbù',
+      hub: 'Hàbù'
     },
     changesApplyNewSessions: 'Ɗauɓai ta zama dɔɗa.',
     skillUpdated: 'Ǝgairin a update',
@@ -1220,8 +1256,8 @@ export const kr = defineLocale({
       noReadme: 'Hunar adə SKILL.md preview bawo.',
       trust: {
         trusted: 'amantəna',
-        community: 'jamā\'a',
-        builtin: 'À gàr',
+        community: "jamā'a",
+        builtin: 'À gàr'
       },
       verdictSafe: 'Lafiya',
       verdictCaution: 'Hələ',
@@ -1238,7 +1274,7 @@ export const kr = defineLocale({
       scan: 'Sànkà',
       findings: count => `${count}ge balgyeon${count === 1 ? '' : 's'}`,
       installStarted: name => `${name} seolchi jung...`,
-      uninstallStarted: name => `${name} jegeo jung...`,
+      uninstallStarted: name => `${name} jegeo jung...`
     },
     skillArchivedTitle: 'Hunar aɗəna',
     skillArchivedMessage: 'Awo openamer curator restore ye restorəgin.',
@@ -1258,7 +1294,8 @@ export const kr = defineLocale({
     searchPlugins: 'Nemo plaginai...',
     pluginsCount: n => `${n} coktǝbe`,
     pluginsEmptyTitle: 'Ba a samu plaginai ba',
-    pluginsEmptyDesc: 'Shigar da wani daga repository na Git a kan haka — plaginai na agent za su zama dukkani har sa an su shirya.',
+    pluginsEmptyDesc:
+      'Shigar da wani daga repository na Git a kan haka — plaginai na agent za su zama dukkani har sa an su shirya.',
     pluginsNoMatch: 'Ba wani plugin ya dace da wannan nemo ba',
     pluginsLoadFailed: 'Ba a iya lodar plaginai ba',
     pluginsInstall: 'Instal',
@@ -1272,133 +1309,134 @@ export const kr = defineLocale({
     pluginsSearchFailed: 'Neman GitHub ya kasa',
     pluginsDiscoverAction: query => `Nemo a GitHub saboda "${query}"`,
     pluginsDiscoverResults: (n, query) => `${n} koy tag openamer-plugin na "${query}"`,
-    pluginsDiscoverEmpty: query => `Ba wani abu ba a GitHub saboda "${query}" — nemo kawai yana samun repositories da ke da nau'in openamer-plugin, kuma nemo na GitHub ba da asali ba yana da kiyastan kwata. Shigar da maigida/repo da ya dace a kan haka.`,
+    pluginsDiscoverEmpty: query =>
+      `Ba wani abu ba a GitHub saboda "${query}" — nemo kawai yana samun repositories da ke da nau'in openamer-plugin, kuma nemo na GitHub ba da asali ba yana da kiyastan kwata. Shigar da maigida/repo da ya dace a kan haka.`,
     pluginsStatusInactive: 'bai aiki ba',
-    pluginsToggleFailed: 'Ba a iya canza yanayin plugin ba',
+    pluginsToggleFailed: 'Ba a iya canza yanayin plugin ba'
   },
   messaging: {
     fieldCopy: {
       SIGNAL_ACCOUNT: {
         help: 'Lamba da aka register da signal-cli bridge.',
-        label: 'Lambar waya',
+        label: 'Lambar waya'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Signal maraji da za a bar',
-        help: 'Za a ba da shawara. Signal identifiers da za a separated da koma.',
+        help: 'Za a ba da shawara. Signal identifiers da za a separated da koma.'
       },
       WHATSAPP_ENABLED: {
         label: 'Kholoma WhatsApp bridge',
-        help: 'Za a seta shi da kansa ta toggle kasan kai. Ka bar shi sai ka san kana buƙatar sa.',
+        help: 'Za a seta shi da kansa ta toggle kasan kai. Ka bar shi sai ka san kana buƙatar sa.'
       },
       WHATSAPP_MODE: {
-        label: 'Yanayin bridge',
+        label: 'Yanayin bridge'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'WhatsApp maraji da za a bar',
-        help: 'Za a ba da shawara. Lamba waya ko WhatsApp IDs da za a separated da koma.',
+        help: 'Za a ba da shawara. Lamba waya ko WhatsApp IDs da za a separated da koma.'
       },
       TELEGRAM_BOT_TOKEN: {
         label: 'Bot tokàn',
         help: 'Kàshé bot @BotFather, kàshé token.',
-        placeholder: 'Kàshé Telegram bot token',
+        placeholder: 'Kàshé Telegram bot token'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'Telegram user IDs',
-        help: 'Kàshé. IDs @userinfobot. Kàshé-nà.',
+        help: 'Kàshé. IDs @userinfobot. Kàshé-nà.'
       },
       TELEGRAM_PROXY: {
         label: 'URL na Proxy',
-        help: 'Kàshé-nà Telegram.',
+        help: 'Kàshé-nà Telegram.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Bot tokàn',
-        help: 'Kàshé Discord Developer Portal, kàshé bot, kàshé token.',
+        help: 'Kàshé Discord Developer Portal, kàshé bot, kàshé token.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'Discord user IDs',
-        help: 'Kàshé. Discord user IDs.',
+        help: 'Kàshé. Discord user IDs.'
       },
       DISCORD_REPLY_TO_MODE: {
-        label: 'Nau\'in amsa',
-        help: 'na farko, duka, ko off.',
+        label: "Nau'in amsa",
+        help: 'na farko, duka, ko off.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Kàshé Discord users',
-        help: 'Kàshé-nà. Kàshé-nà.',
+        help: 'Kàshé-nà. Kàshé-nà.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'ID-n channel gida',
-        help: 'Channel bot kàshé messages.',
+        help: 'Channel bot kàshé messages.'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Sunan channel gida',
-        help: 'Kàshé home channel.',
+        help: 'Kàshé home channel.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Kàshé iMessage users',
-        help: 'Kàshé BlueBubbles.',
+        help: 'Kàshé BlueBubbles.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Kàshé Mattermost users',
+        label: 'Kàshé Mattermost users'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Channel gida',
+        label: 'Channel gida'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Kàshé QQ users',
+        label: 'Kàshé QQ users'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'QQ channel gida',
-        help: 'Channel cron delivery.',
+        help: 'Channel cron delivery.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'Sunan QQ channel gida',
+        label: 'Sunan QQ channel gida'
       },
       SLACK_BOT_TOKEN: {
         label: 'Slack bot tokàn',
         help: 'Kàshé Slack app OAuth & Permissions.',
-        placeholder: 'Kàshé Slack bot token',
+        placeholder: 'Kàshé Slack bot token'
       },
       SLACK_APP_TOKEN: {
         label: 'Slack app tokàn',
         help: 'Kàshé Socket Mode.',
-        placeholder: 'Kàshé Slack app token',
+        placeholder: 'Kàshé Slack app token'
       },
       SLACK_ALLOWED_USERS: {
         label: 'Slack user IDs',
-        help: 'Kàshé. Slack user IDs.',
+        help: 'Kàshé. Slack user IDs.'
       },
       MATTERMOST_URL: {
         label: 'URL na sabar',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Bot tokàn',
+        label: 'Bot tokàn'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'User IDs',
-        help: 'Ana shawarci. Id na masu amfani na Mattermost da aka rarraba da koma.',
+        help: 'Ana shawarci. Id na masu amfani na Mattermost da aka rarraba da koma.'
       },
       MATRIX_HOMESERVER: {
         label: 'URL na gida sabar',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Token na samun dama',
+        label: 'Token na samun dama'
       },
       MATRIX_USER_ID: {
         label: 'Id na bot',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'Id na masu amfani na Matrix da aka yarda',
-        help: 'Ana shawarci. Id na masu amfani da aka rarraba da koma a cikin tsarin @user:server.',
+        help: 'Ana shawarci. Id na masu amfani da aka rarraba da koma a cikin tsarin @user:server.'
       },
       SIGNAL_HTTP_URL: {
         label: 'URL na Signal bridge',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'URL na gada signal-cli REST da ke gudana.',
-      },
+        help: 'URL na gada signal-cli REST da ke gudana.'
+      }
     },
     search: 'Nemo magana...',
     loading: 'Ana lodar jerin magana...',
@@ -1412,7 +1450,7 @@ export const kr = defineLocale({
       not_configured: 'Bukatar shirya',
       pending_restart: 'Bukatar sake fara',
       retrying: 'Ana sake gwadawa',
-      startup_failed: 'Farawa ta kasa',
+      startup_failed: 'Farawa ta kasa'
     },
     unknown: 'Ba a sani ba',
     hintPendingRestart: 'Sake fara gefen daga status bar don biya wannan canje.',
@@ -1447,8 +1485,7 @@ export const kr = defineLocale({
     failedUpdate: name => `Kàshé ${name}`,
     failedSave: name => `Kàshé ${name}`,
     failedClear: key => `Kàshé ${key}`,
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   webhooks: {
     search: 'Ɗabo webhooks...',
@@ -1457,7 +1494,8 @@ export const kr = defineLocale({
     hint: 'Subscription canza yana hot-reload daidai da receiver ya fashi. Subscription da aka kama ba sa karɓi abin da ke zuwa.',
     empty: 'Bai tsaya da webhook subscription ba.',
     disabledTitle: 'Webhook receiver aka kama',
-    disabledBody: 'Webhooks gina muhimman gateway platform ne. Kholoma su anan don karɓi abokin HTTP da ke zuwa; kanal tashin hulɗe kawai ana buƙatar su idan subscription ya deliver zuwa Telegram, Discord, Slack ko wata kanal.',
+    disabledBody:
+      'Webhooks gina muhimman gateway platform ne. Kholoma su anan don karɓi abokin HTTP da ke zuwa; kanal tashin hulɗe kawai ana buƙatar su idan subscription ya deliver zuwa Telegram, Discord, Slack ko wata kanal.',
     enable: 'Kholoma webhooks',
     enabling: 'Ana kholoma...',
     enableRow: 'Kholoma',
@@ -1511,8 +1549,8 @@ export const kr = defineLocale({
       discord: 'Discord',
       slack: 'Slack',
       email: 'Imel',
-      github_comment: 'Sharhi na GitHub',
-    },
+      github_comment: 'Sharhi na GitHub'
+    }
   },
   composer: {
     transcribingDictation: 'Rubutamun saƙa',
@@ -1532,7 +1570,7 @@ export const kr = defineLocale({
       '/resume': 'koma da zaman da aka yi',
       '/details': 'sarrafa matakin bayanai',
       '/copy': 'kopyo abin da aka zaɓi ko sashi na ƙarshe na mai ba da amsa',
-      '/quit': 'fita daga OpenAmer',
+      '/quit': 'fita daga OpenAmer'
     },
     hotkeyDescs: {
       'composer.mention': 'files, folders, urls, git',
@@ -1542,7 +1580,7 @@ export const kr = defineLocale({
       'composer.sendQueued': 'aika wanda ke jiran bayan',
       'keybinds.openPanel': 'dukan gafaran keyboard',
       'composer.cancel': 'rufe popover · sanya run ya tsaya',
-      'composer.history': 'zaƙo popover / tarihi',
+      'composer.history': 'zaƙo popover / tarihi'
     },
     attachUrlTitle: 'Haɗa URL',
     attachUrlDesc: 'OpenAmer zai ɗauke shafi ya kuma ya shi amma shafi a cikin bayanan wannan zance.',
@@ -1578,20 +1616,20 @@ export const kr = defineLocale({
     newSessionPlaceholders: [
       'Mene ne muke gina?',
       'Bada OpenAmer aiki',
-      "Me ke cikin zuciyarka?",
+      'Me ke cikin zuciyarka?',
       'Bayanin abin da kake bukata',
       'Me ya kamata mu magance?',
       'Tambayi komai',
-      'Fara da burin',
+      'Fara da burin'
     ],
     followUpPlaceholders: [
       'Aika ci gaba',
       'Labar dəga tsa',
       'Ro gyara',
-      "Mənəm səro?",
+      'Mənəm səro?',
       'Ciɗa',
       'Awo səro tu',
-      'Gyara wala ciɗa',
+      'Gyara wala ciɗa'
     ],
     stopListening: 'Nəmɗe basə ka sələm',
     stopShort: 'Basə',
@@ -1633,19 +1671,19 @@ export const kr = defineLocale({
       codeReview: {
         label: 'Karuwa code',
         description: 'Karuwa kani change kani don regressions, edge cases, kani tests.',
-        text: 'Karuwa kani don bugs, regressions, kani tests.',
+        text: 'Karuwa kani don bugs, regressions, kani tests.'
       },
       implementationPlan: {
         label: 'Plan implementation',
         description: 'Kura plan kani don kani code don diff kani stay focused.',
-        text: 'Kura concise implementation plan kani don kani change code.',
+        text: 'Kura concise implementation plan kani don kani change code.'
       },
       explainThis: {
         label: 'Karuwa kani',
         description: 'Karuwa kani code kani work kani link kani fayiluni.',
-        text: 'Karuwa kani work kani kura kani fayiluni.',
-      },
-    },
+        text: 'Karuwa kani work kani kura kani fayiluni.'
+      }
+    }
   },
   shell: {
     gatewayMenu: {
@@ -1661,7 +1699,7 @@ export const kr = defineLocale({
       recentActivity: 'Aiki da aka yi kwanan nan',
       viewAllLogs: 'Duba duk rajista →',
       messagingPlatforms: 'Manzawa dandalin',
-      connection: label => `Haɗi: ${label}`,
+      connection: label => `Haɗi: ${label}`
     },
     approvalMode: {
       title: 'Yanayin tabbaci',
@@ -1671,7 +1709,7 @@ export const kr = defineLocale({
       smartDescription: 'Ƙararfi aiki da tambaya idan an buƙata',
       off: 'Aƙe',
       offDescription: 'Gudawa tare da babu faɗaɗin tabbaci',
-      ariaLabel: mode => `Yanayin yarda: ${mode}`,
+      ariaLabel: mode => `Yanayin yarda: ${mode}`
     },
     statusbar: {
       unknown: 'Ba san ba',
@@ -1710,13 +1748,13 @@ export const kr = defineLocale({
           subagent_definitions: 'Ɓərɗa subagent',
           system_prompt: 'Ɓənɗa prompt',
           tool_definitions: 'Ɓərɗa kwan',
-          mcp: 'MCP',
+          mcp: 'MCP'
         },
         empty: 'Fɗa Ɓənɗa',
         loading: 'Ɖiɓe Ɓərɗa…',
         title: 'Ɓənɗa ɗikwa',
         percentFull: percent => `${percent}% cikǝ`,
-        tokenSummary: (used, max) => `${used} / ${max} Tokǝn`,
+        tokenSummary: (used, max) => `${used} / ${max} Tokǝn`
       },
       openContextUsage: 'ƴini Ɓənɗa ɗikwa',
       session: 'Kən',
@@ -1746,7 +1784,7 @@ export const kr = defineLocale({
       running: count => `${count} tǝlǝn`,
       cron: 'Lokaci',
       modelTitle: (provider, model) => `Misali · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
     },
     modelOptions: {
       high: 'Dǝga',
@@ -1762,7 +1800,7 @@ export const kr = defineLocale({
       effort: 'Kokari',
       minimal: 'Karami',
       low: 'Kasa',
-      medium: 'Matsakaici',
+      medium: 'Matsakaici'
     },
     windowControls: 'Winda kontrolwa',
     paneControls: 'Pane kontrolwa',
@@ -1772,8 +1810,8 @@ export const kr = defineLocale({
       noModels: 'Modelwa tǝmǝndi ba',
       editModels: 'Modelwa gyara…',
       refreshModels: 'Modelwa sabuntǝ',
-      fast: 'Hǝr',
-    },
+      fast: 'Hǝr'
+    }
   },
   rightSidebar: {
     files: 'Fayil system',
@@ -1809,7 +1847,7 @@ export const kr = defineLocale({
     terminal: 'Kǝla',
     folderTip: cwd => `${cwd} — dǝba ngǝn sǝmta fayil`,
     couldNotPreview: path => `Ba ru ${path}`,
-    unreadableBody: error => `Ba karanta fayil adǝ (${error}).`,
+    unreadableBody: error => `Ba karanta fayil adǝ (${error}).`
   },
   billingBlock: {
     titleOpenamer: 'OpenAmer credit bawo',
@@ -1817,7 +1855,7 @@ export const kr = defineLocale({
     openBilling: 'Billing budu',
     addCredits: 'Credit sǝwa',
     dismiss: 'Kǝla',
-    titleProvider: provider => `Kreditin a-na-futa — ${provider}`,
+    titleProvider: provider => `Kreditin a-na-futa — ${provider}`
   },
   titlebar: {
     hideSidebar: 'Sidebar tǝm',
@@ -1837,7 +1875,7 @@ export const kr = defineLocale({
     layoutEditor: 'Layout karshe',
     minimize: 'Yini',
     maximize: 'Fari',
-    closeWindow: 'Futa',
+    closeWindow: 'Futa'
   },
   starmap: {
     title: 'Hankali zəllə',
@@ -1864,7 +1902,7 @@ export const kr = defineLocale({
     importedBadge: 'hərə kəntəna',
     resetToMine: 'Səkin hərənyi',
     subtitle: (nodes, clusters) => `${nodes} kwarewa a cikin ${clusters} rukuni`,
-    importSuccess: nodes => `${nodes} ${nodes === 1 ? 'node' : 'nodes'}i inneun jidoreul bulleowatseumnida.`,
+    importSuccess: nodes => `${nodes} ${nodes === 1 ? 'node' : 'nodes'}i inneun jidoreul bulleowatseumnida.`
   },
   agents: {
     close: 'Wakilwa təgə',
@@ -1894,7 +1932,7 @@ export const kr = defineLocale({
     ageDays: days => `${days}il jeon`,
     durationSeconds: seconds => `${seconds}cho`,
     durationMinutes: (minutes, seconds) => `${minutes}bun ${seconds}cho`,
-    tokens: value => `${value} tokeun`,
+    tokens: value => `${value} tokeun`
   },
   commandCenter: {
     close: 'Ummal cəŋ təgə',
@@ -1923,7 +1961,7 @@ export const kr = defineLocale({
       generatedTag: 'Kirkira',
       adoptFailed: 'Dabba adə ba za a iya ɗauka ba.',
       toggleFailed: 'Dabba ba za a iya juya ba.',
-      noneAvailable: 'Dabbawa awo — səlla tilo kəla kuru shiga.',
+      noneAvailable: 'Dabbawa awo — səlla tilo kəla kuru shiga.'
     },
     generatePet: {
       title: 'Kirkira dabba',
@@ -1952,7 +1990,7 @@ export const kr = defineLocale({
       referenceImageTooLarge: 'Kàrà kà wùnà kàrà kà wùnà. Kà wùnà kàrà kà wùnà 16 MB.',
       referenceImageInvalid: 'Kà wùnà kàrà kà wùnà kàrà kà wùnà. Kà wùnà kàrà kà wùnà PNG, JPG, WebP, kà GIF.',
       adopt: 'À wùnà',
-      startOver: 'Kà wùnà kàrà',
+      startOver: 'Kà wùnà kàrà'
     },
     startInBranch: branch => `${branch}eseo sae daehwa`,
     installTheme: {
@@ -1965,7 +2003,7 @@ export const kr = defineLocale({
       install: 'Seolchi',
       installing: 'Seolchi jung...',
       installed: 'Seolchi wanryo',
-      installs: count => `${count}hoe seolchi`,
+      installs: count => `${count}hoe seolchi`
     },
     settingsFields: 'Seoljeong hangmok',
     mcpServers: 'MCP seobeo',
@@ -1974,49 +2012,49 @@ export const kr = defineLocale({
       maintenance: 'Yujibosu',
       sessions: 'Sesyeon',
       system: 'Siseutem',
-      usage: 'Sayongnyang',
+      usage: 'Sayongnyang'
     },
     sectionDescriptions: {
       maintenance: 'Jindan, baekeop, kyureiteo, memori deiteo',
       sessions: 'Sesyeon geomsaek mit gwalli',
       system: 'Sangtae, rogeu, siseutem jak-eop',
-      usage: 'Siganbyeol tokeun, biyong, seukil hwaldong',
+      usage: 'Siganbyeol tokeun, biyong, seukil hwaldong'
     },
     nav: {
       newChat: {
         title: 'Sae sesyeon',
-        detail: 'Sae sesyeon sijak',
+        detail: 'Sae sesyeon sijak'
       },
       settings: {
         title: 'Seoljeong',
-        detail: 'OpenAmer dèsktòp-ɗe kàrná',
+        detail: 'OpenAmer dèsktòp-ɗe kàrná'
       },
       skills: {
         title: 'kàlàmàwù',
-        detail: 'Màlàmàwù, àlàmàwù, ànà MCP sàbàrùwù',
+        detail: 'Màlàmàwù, àlàmàwù, ànà MCP sàbàrùwù'
       },
       messaging: {
         title: 'tàlàkàwù',
-        detail: 'bàlà Telegram, Slack, Discord, ànà kùlùmà',
+        detail: 'bàlà Telegram, Slack, Discord, ànà kùlùmà'
       },
       artifacts: {
         title: 'àbàbàràwù',
-        detail: 'kàlà kàlàmà àbàbàràwù',
-      },
+        detail: 'kàlà kàlàmà àbàbàràwù'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'àlàlàwù pànèlù',
-        detail: 'kàlàmà, tùbù, ànà kàlà àlàlàwù',
+        detail: 'kàlàmà, tùbù, ànà kàlà àlàlàwù'
       },
       system: {
         title: 'sìstìmù pànèlù',
-        detail: 'gèètèwè àbàbàr, lògùwù, kàlà kàlà/kàlà kàlà',
+        detail: 'gèètèwè àbàbàr, lògùwù, kàlà kàlà/kàlà kàlà'
       },
       usage: {
         title: 'kàlà pànèlù',
-        detail: 'tòkènù, kàlà, ànà màlàmà kàlà',
-      },
+        detail: 'tòkènù, kàlà, ànà màlàmà kàlà'
+      }
     },
     providerNavigate: 'kàlà',
     providerSessions: 'àlàlàwù',
@@ -2071,7 +2109,8 @@ export const kr = defineLocale({
       backup: 'Baekeop mandeulgi',
       backupDesc: 'Seoljeong, gieok, seukil, sesyeon apchuk',
       debugShare: 'Dibeogeu gongyu',
-      debugShareDesc: 'Mingam jeongboreul jegeohan bogoseowa rogeureul eopodeuhago gongyu lingkeu batgi (6sigan hu jadong sakje)',
+      debugShareDesc:
+        'Mingam jeongboreul jegeohan bogoseowa rogeureul eopodeuhago gongyu lingkeu batgi (6sigan hu jadong sakje)',
       debugShareRunning: 'Dibeogeu bogoseo eopodeu jung...',
       debugShareLinks: 'Gongyu lingkeu',
       debugShareFailed: 'Dibeogeu gongyu silpae',
@@ -2104,8 +2143,8 @@ export const kr = defineLocale({
       actionStarted: name => `${name} Sǝmminna — lafzǝ tartǝn...`,
       actionFailed: name => `${name} Sǝmminǝm kǝlasǝ`,
       running: 'Ana aiki...',
-      viewLog: 'Bayanan aiki',
-    },
+      viewLog: 'Bayanan aiki'
+    }
   },
   profiles: {
     refreshing: 'Profailwa refresh aŋgǝn',
@@ -2137,7 +2176,7 @@ export const kr = defineLocale({
     createDesc: 'Profailwa OpenAmer muhitwa ba sǝdǝ: config, goniwa da SOUL.md ba sǝdǝ.',
     nameLabel: 'Su',
     cloneFrom: 'Clone kǝn',
-    cloneFromNone: 'Ba\'a (kalkal)',
+    cloneFromNone: "Ba'a (kalkal)",
     cloneFromDesc: 'Config, goniwa da SOUL.md kǝn asili profail aŋga select-a-a copy.',
     cloneFromDefault: 'Clone kǝn asali',
     cloneFromDefaultDesc: 'Config, goniwa da SOUL.md kǝn profail asali cǝbe copy.',
@@ -2183,7 +2222,7 @@ Barshi a fili don adana ${mode} na asali.`,
     failedLoadSoul: 'Ba a iya loda SOUL.md',
     failedSaveSoul: 'Ba a iya adana SOUL.md',
     failedCreate: 'Ba a iya ƙirƙira bayanai',
-    failedRename: 'Ba a iya canza suna bayanai',
+    failedRename: 'Ba a iya canza suna bayanai'
   },
   preview: {
     tab: 'Nzǝma',
@@ -2231,7 +2270,7 @@ Barshi a fili don adana ${mode} na asali.`,
       sentTitle: 'Chat-n sǝndǝn',
       messages: count => `${count} konsol labar`,
       selected: count => `${count} suɓa-a`,
-      sentMessage: count => `${count} log entri ${count === 1 ? 'y' : 'ies'} composer-ǝn nyiǝna`,
+      sentMessage: count => `${count} log entri ${count === 1 ? 'y' : 'ies'} composer-ǝn nyiǝna`
     },
     web: {
       appFailedToBoot: 'Priwiyu app boot nyi',
@@ -2261,11 +2300,12 @@ Barshi a fili don adana ${mode} na asali.`,
       fileChanged: url => `File nji koro, nji preview: ${url}`,
       filesChanged: (count, url) => `${count} file canza, reload preview: ${url}`,
       watchFailed: message => `Kani koro preview file: ${message}`,
-      moduleMimeDescription: 'Module scripts nji koro MIME type kani koro. Koro static file server nji Vite/React app koro project dev server.',
+      moduleMimeDescription:
+        'Module scripts nji koro MIME type kani koro. Koro static file server nji Vite/React app koro project dev server.',
       loadFailedConsole: (code, message) => `Load kani koro${code ? ` (${code})` : ''}: ${message}`,
       unreachableDescription: 'Preview page kani koro.',
       openTarget: url => `Nji ${url}`,
-      fallbackTitle: 'Nzǝm',
+      fallbackTitle: 'Nzǝm'
     },
     linkHint: '⌘/Ctrl-click preview pane-n',
     closeTab: label => `Kǝlǝ ${label}`,
@@ -2273,7 +2313,7 @@ Barshi a fili don adana ${mode} na asali.`,
     largeBody: (label, size) => `${label} ${size}. OpenAmer 512 KB-gəla lawanji feyawro.`,
     noInlineBody: mimeType => `${mimeType || 'This file type'} ko context-ro attachro beji.`,
     saveFailed: message => `Kani koro: ${message}`,
-    overwrite: 'Soro',
+    overwrite: 'Soro'
   },
   assistant: {
     approval: {
@@ -2288,7 +2328,8 @@ Barshi a fili don adana ${mode} na asali.`,
       gatewayDisconnected: 'OpenAmer gateway ba a haɗa ba',
       sendFailed: 'Ba a iya aika amsa amincewa',
       run: 'Gudana',
-      alwaysDescription: pattern => `Wannan yana ƙara tsarin “${pattern}” zuwa jerin izini na dindindin (~/.openamer/config.yaml). OpenAmer ba zai sake tambaya ba game da umarni irin wannan — a wannan zaman ko wani na gaba.`,
+      alwaysDescription: pattern =>
+        `Wannan yana ƙara tsarin “${pattern}” zuwa jerin izini na dindindin (~/.openamer/config.yaml). OpenAmer ba zai sake tambaya ba game da umarni irin wannan — a wannan zaman ko wani na gaba.`
     },
     clarify: {
       notReady: 'Bukata bayani ba shiri ba har yanzu',
@@ -2302,7 +2343,7 @@ Barshi a fili don adana ${mode} na asali.`,
       continueLabel: 'Ci gaba',
       lateAnswerTip: 'Rubuta wannan amsa a matsayin saƙon biyo',
       lateAnswerHint: 'Wannan tambaya ba ta jira ba kuma. Zaɓi ɗaya don rubuta ta a matsayin saƙon biyo.',
-      lateAnswer: (question, choice) => `Re: "${question}" — amsar ta: ${choice}`,
+      lateAnswer: (question, choice) => `Re: "${question}" — amsar ta: ${choice}`
     },
     tool: {
       code: 'Koodi',
@@ -2336,13 +2377,13 @@ Barshi a fili don adana ${mode} na asali.`,
         ran: 'Gəla',
         running: 'Gəla',
         ranCode: 'Kod gəla',
-        runningCode: 'Skripting',
+        runningCode: 'Skripting'
       },
       recoveredMany: count => `An dawo bayan matakan “${count}” da suka kasa`,
       failedMany: count => `Matakan “${count}” sun kasa`,
       prefixes: {
         browser: 'Burauza',
-        web: 'Intanet',
+        web: 'Intanet'
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,
@@ -2350,126 +2391,127 @@ Barshi a fili don adana ${mode} na asali.`,
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Yikǝna ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Yikǝna ${action.toLowerCase()}`,
+        runningTool: action => `Yikǝna ${action.toLowerCase()}`
       },
       titles: {
         browser_click: {
           done: 'Takarda abu dǝbǝ',
           pending: 'Takarda abu dǝbǝn',
-          pendingAction: 'Dǝbǝn',
+          pendingAction: 'Dǝbǝn'
         },
         browser_fill: {
           done: 'Fom fil cǝwǝ',
           pending: 'Fom fil cǝwǝn',
-          pendingAction: 'Cǝwǝn',
+          pendingAction: 'Cǝwǝn'
         },
         browser_navigate: {
           done: 'Shafi faltǝna',
           pending: 'Shafi faltǝ',
-          pendingAction: 'Faltǝ',
+          pendingAction: 'Faltǝ'
         },
         browser_snapshot: {
           done: 'Shafi hoto sǝdǝna',
           pending: 'Shafi hoto sǝdǝ',
-          pendingAction: 'Sǝdǝ',
+          pendingAction: 'Sǝdǝ'
         },
         browser_take_screenshot: {
           done: 'Allo hoto sǝdǝna',
           pending: 'Allo hoto sǝdǝ',
-          pendingAction: 'Sǝdǝ',
+          pendingAction: 'Sǝdǝ'
         },
         browser_type: {
           done: 'Shafi kǝn rubutǝna',
           pending: 'Shafi kǝn rubutǝ',
-          pendingAction: 'Rubutǝ',
+          pendingAction: 'Rubutǝ'
         },
         clarify: {
           done: 'Savar tǝna',
           pending: 'Savar tǝnǝ',
-          pendingAction: 'Tǝnǝ',
+          pendingAction: 'Tǝnǝ'
         },
         cronjob: {
           done: 'Cron aiki',
           pending: 'Cron aiki tsarawa',
-          pendingAction: 'Tsarawa',
+          pendingAction: 'Tsarawa'
         },
         edit_file: {
           done: 'Fayil gyara',
           pending: 'Fayil gyarawa',
-          pendingAction: 'Gyarawa',
+          pendingAction: 'Gyarawa'
         },
         execute_code: {
           done: 'Kod aŋga',
           pending: 'Rubutun kod',
-          pendingAction: 'Rubutun kod',
+          pendingAction: 'Rubutun kod'
         },
         image_generate: {
           done: 'Foto səwəna',
           pending: 'Foto səwəbe',
-          pendingAction: 'Səwəbe',
+          pendingAction: 'Səwəbe'
         },
         list_files: {
           done: 'Fayilwa jəlina',
           pending: 'Fayilwa jəlibe',
-          pendingAction: 'Jəlibe',
+          pendingAction: 'Jəlibe'
         },
         patch: {
           done: 'Fayil gyarana',
           pending: 'Fayil gyarabe',
-          pendingAction: 'Gyarabe',
+          pendingAction: 'Gyarabe'
         },
         read_file: {
           done: 'Fayil karanta',
           pending: 'Fayil karantabe',
-          pendingAction: 'Karantabe',
+          pendingAction: 'Karantabe'
         },
         search_files: {
           done: 'Fayilwa cəwəna',
           pending: 'Fayilwa cəwəgə',
-          pendingAction: 'Cəwəgə',
+          pendingAction: 'Cəwəgə'
         },
         session_search_recall: {
           done: 'Seshon tarihi cəwəna',
           pending: 'Seshon tarihi cəwəgə',
-          pendingAction: 'Cəwəgə',
+          pendingAction: 'Cəwəgə'
         },
         terminal: {
           done: 'Komand ganəna',
           pending: 'Komand ganəgə',
-          pendingAction: 'Ganəgə',
+          pendingAction: 'Ganəgə'
         },
         todo: {
           done: 'Aikiwa sabtəna',
           pending: 'Aikiwa sabtəgə',
-          pendingAction: 'Sabtəgə',
+          pendingAction: 'Sabtəgə'
         },
         vision_analyze: {
           done: 'Tǝlǝm foto',
           pending: 'Tǝlǝmgǝ foto',
-          pendingAction: 'Tǝlǝmgǝ',
+          pendingAction: 'Tǝlǝmgǝ'
         },
         web_extract: {
           done: 'Karǝ web shafi',
           pending: 'Karǝgǝ web shafi',
-          pendingAction: 'Karǝgǝ',
+          pendingAction: 'Karǝgǝ'
         },
         web_search: {
           done: 'Cǝrǝ web',
           pending: 'Cǝrǝgǝ web',
-          pendingAction: 'Cǝrǝgǝ',
+          pendingAction: 'Cǝrǝgǝ'
         },
         write_file: {
           done: 'Gyara fayil',
           pending: 'Gyaragǝ fayil',
-          pendingAction: 'Gyaragǝ',
-        },
-      },
+          pendingAction: 'Gyaragǝ'
+        }
+      }
     },
     thread: {
       loadingSession: 'Sesyon yaro',
       showEarlier: 'Mesajiye cimmadiye kallar',
       loadingResponse: 'OpenAmer zaɓa ce yanayi',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       thinking: 'Tunuma',
@@ -2480,7 +2522,7 @@ Barshi a fili don adana ${mode} na asali.`,
       moreActions: 'Ayyuka kallu',
       branchNewChat: 'Chat kuro kura',
       dismissError: 'Falla sa kamsa',
-      readAloudFailed: 'Kalla al\'ada ba raƙa',
+      readAloudFailed: "Kalla al'ada ba raƙa",
       preparingAudio: 'Sawta shiliya...',
       stopReading: 'Karaŋgə səbə',
       readAloud: 'Karaŋgə kəlaŋ',
@@ -2497,8 +2539,8 @@ Barshi a fili don adana ${mode} na asali.`,
       restoreNext: 'Sake dawo mataki na gaba',
       goForward: 'Tafiya gaba',
       sendEdited: 'Aika saƙon da aka gyara',
-      attachingFile: 'Ana haɗawa…',
-    },
+      attachingFile: 'Ana haɗawa…'
+    }
   },
   common: {
     apply: 'Yi',
@@ -2539,7 +2581,7 @@ Barshi a fili don adana ${mode} na asali.`,
     update: 'Eopdeiteu',
     tryHint: term => `“${term}” 시도`,
     on: '켜짐',
-    off: '꺼짐',
+    off: '꺼짐'
   },
   fileMenu: {
     revealFinder: 'Yanda na Finder',
@@ -2554,10 +2596,11 @@ Barshi a fili don adana ${mode} na asali.`,
     renameLabel: 'Shemar kura',
     deleteTitle: name => `${name} 삭제?`,
     deleteBody: 'Kuma kura yi, ana yi kuma.',
-    pathCopied: 'Michi yi',
+    pathCopied: 'Michi yi'
   },
   remoteDisplayBanner: {
-    message: reason => `Software rendering yana aiki — an gano remote display (${reason}). GPU acceleration an kashe don hana flickering.`,
+    message: reason =>
+      `Software rendering yana aiki — an gano remote display (${reason}). GPU acceleration an kashe don hana flickering.`
   },
   cron: {
     close: 'Cron kɨɗɨ',
@@ -2572,32 +2615,32 @@ Barshi a fili don adana ${mode} na asali.`,
       paused: 'kɨɗɨ',
       disabled: 'sɨɓɨ kura',
       error: 'kuskus',
-      completed: 'malama',
+      completed: 'malama'
     },
     deliveryLabels: {
       local: 'Wuni kwomputar',
       telegram: 'Telegram',
       discord: 'Discord',
       slack: 'Slack',
-      email: 'Imel',
+      email: 'Imel'
     },
     scheduleLabels: {
       daily: 'Kullum kulla',
-      weekdays: 'Litinin zuwa Jumma\'a',
+      weekdays: "Litinin zuwa Jumma'a",
       weekly: 'Makarna kulla',
       monthly: 'Wura kulla',
       hourly: 'Saa kulla',
       'every-15-minutes': 'Dakika 15 kulla',
-      custom: 'Al\'ada',
+      custom: "Al'ada"
     },
     scheduleHints: {
       daily: 'Kullum kulla saa 9:00 subahi',
-      weekdays: 'Litinin zuwa Jumma\'a saa 9:00 subahi',
+      weekdays: "Litinin zuwa Jumma'a saa 9:00 subahi",
       weekly: 'Kullum Litinin saa 9:00 subahi',
       monthly: 'Wura kulla kɗamna kɗamna saa 9:00 subahi',
       hourly: 'Saa kulla kɗamna',
       'every-15-minutes': 'Dakika 15 kulla',
-      custom: 'Cron hanyar rubutu ko harshen zamani',
+      custom: 'Cron hanyar rubutu ko harshen zamani'
     },
     days: {
       '0': 'Lahadi',
@@ -2605,9 +2648,9 @@ Barshi a fili don adana ${mode} na asali.`,
       '2': 'Talata',
       '3': 'Laraba',
       '4': 'Alhamis',
-      '5': 'Jumma\'a',
+      '5': "Jumma'a",
       '6': 'Asabar',
-      '7': 'Lahadi',
+      '7': 'Lahadi'
     },
     dayFallback: value => `kullum ${value}`,
     everyDayAt: time => `Kullum kulla saa ${time}`,
@@ -2617,7 +2660,8 @@ Barshi a fili don adana ${mode} na asali.`,
     topOfHour: 'Saa kulla kɗamna',
     everyHourAt: minute => `Saa kulla :${minute}`,
     newCron: 'Cron sabuwa',
-    emptyDescNew: 'Kura kura wannan aji a cikin hanyar Cron. OpenAmer zai ciya shi kuma zai sake waɗannan sakamako zuwa wurin da kake so.',
+    emptyDescNew:
+      'Kura kura wannan aji a cikin hanyar Cron. OpenAmer zai ciya shi kuma zai sake waɗannan sakamako zuwa wurin da kake so.',
     emptyDescSearch: 'Gwada tɨbɨ mai girma.',
     emptyTitleNew: 'Ba aji kura kura ba haka',
     emptyTitleSearch: 'Ba da yadda',
@@ -2676,7 +2720,7 @@ Barshi a fili don adana ${mode} na asali.`,
     createAction: 'Halitta cron',
     tabs: {
       jobs: 'Tǝmǝgǝ',
-      blueprints: 'Rubutun gida',
+      blueprints: 'Rubutun gida'
     },
     blueprints: {
       tab: 'Rubutun gida',
@@ -2690,8 +2734,8 @@ Barshi a fili don adana ${mode} na asali.`,
       loading: 'An karanta blueprints...',
       failedLoad: 'Kuskuren karanta blueprints',
       emptyTitle: 'Ba a blueprints ba',
-      emptyDesc: 'Ba a automation blueprints ba a wannan backend.',
-    },
+      emptyDesc: 'Ba a automation blueprints ba a wannan backend.'
+    }
   },
   statusStack: {
     agents: 'Ajintay',
@@ -2739,16 +2783,17 @@ Barshi a fili don adana ${mode} na asali.`,
       openPr: 'Fito PR',
       ghMissing: 'Install GitHub CLI (gh) kani sign in kani open PRs',
       agentShip: 'Nemi OpenAmer ya bude PR',
-      agentShipPrompt: 'Bincika canje-canje, ajiye su da sako mai tsabta na conventional-commit, tura rassa, da bude pull request.',
+      agentShipPrompt:
+        'Bincika canje-canje, ajiye su da sako mai tsabta na conventional-commit, tura rassa, da bude pull request.',
       newBranch: 'Sabon rassa',
       branchOffFrom: base => `Sabu reshe ${base} ro`,
       switchTo: branch => `Canza ${branch} ro`,
       switchFailed: branch => `Ba canza ${branch} ro ba`,
-      worktrees: 'Awo kəlaw',
-    },
+      worktrees: 'Awo kəlaw'
+    }
   },
   onboarding: {
-    headerTitle: "Sabu OpenAmer Agent",
+    headerTitle: 'Sabu OpenAmer Agent',
     headerDesc: 'Connect model provider kaye start chatting. Most options kani kaye click.',
     preparingInstall: 'OpenAmer kani kaye install. A kani kaye under a minute on first run.',
     starting: 'Fara OpenAmer…',
@@ -2756,37 +2801,38 @@ Barshi a fili don adana ${mode} na asali.`,
     collapse: 'Rufe',
     otherProviders: 'Providers masu',
     haveApiKey: 'Ina da API key',
-    chooseLater: "Zan zaɓi provider bayan",
-    recommended: 'Masu sha\'awa',
+    chooseLater: 'Zan zaɓi provider bayan',
+    recommended: "Masu sha'awa",
     connected: 'An haɗa',
-    featuredPitch: 'Subscription daya, models 300+ frontier — hanyar masu sha\'awa don ci OpenAmer',
+    featuredPitch: "Subscription daya, models 300+ frontier — hanyar masu sha'awa don ci OpenAmer",
     fireworksPitch: 'API na samfur kai tsaye — samfuran gaba da aka yi hosting na Fireworks',
     openRouterPitch: 'Key daya, models dari — default mai tsawon',
     apiKeyOptions: {
       fireworks: {
         short: 'API na samfur kai tsaye',
-        description: 'Samuwa gabaɗaya zuwa models da Fireworks AI ke ajiye.',
+        description: 'Samuwa gabaɗaya zuwa models da Fireworks AI ke ajiye.'
       },
       openrouter: {
         short: 'key daya, models yawa',
-        description: 'Yana da models dari cikin key daya. Default mai kyau don sabon sakewa.',
+        description: 'Yana da models dari cikin key daya. Default mai kyau don sabon sakewa.'
       },
       openai: {
         short: 'Samfura na GPT',
-        description: 'Samuwa gabaɗaya zuwa OpenAI models.',
+        description: 'Samuwa gabaɗaya zuwa OpenAI models.'
       },
       gemini: {
         short: 'Gemini modellube',
-        description: 'Samuwa gabaɗaya zuwa Google Gemini models.',
+        description: 'Samuwa gabaɗaya zuwa Google Gemini models.'
       },
       xai: {
         short: 'Grok modellube',
-        description: 'Samuwa gabaɗaya zuwa xAI Grok models.',
+        description: 'Samuwa gabaɗaya zuwa xAI Grok models.'
       },
       local: {
         short: 'Nda-ndolbeŋ',
-        description: 'Nuna OpenAmer zuwa local ko self-hosted OpenAI-compatible endpoint (vLLM, llama.cpp, Ollama, etc).',
-      },
+        description:
+          'Nuna OpenAmer zuwa local ko self-hosted OpenAI-compatible endpoint (vLLM, llama.cpp, Ollama, etc).'
+      }
     },
     backToSignIn: 'Koma zuwa shiga',
     getKey: 'Samu key',
@@ -2799,7 +2845,7 @@ Barshi a fili don adana ${mode} na asali.`,
     flowSubtitles: {
       pkce: 'Yana fita browser ɗinka don shiga, sai yi rayuwa nan',
       device_code: 'Yana fita shafin tabbatar a browser ɗinka — OpenAmer yana haɗa automatik',
-      external: 'Shiga sau daya a terminal ɗinka, sai zo koma don yi magana',
+      external: 'Shiga sau daya a terminal ɗinka, sai zo koma don yi magana'
     },
     startingSignIn: provider => `Fara shiga don ${provider}...`,
     verifyingCode: provider => `Tabbatar da lambar ka tare da ${provider}...`,
@@ -2813,11 +2859,13 @@ Barshi a fili don adana ${mode} na asali.`,
     copyAuthCode: 'Kwafi lambar izini kuma shafa ta a ƙasa.',
     pasteAuthCode: 'Shafa lambar izini.',
     reopenAuthPage: 'Bude shafin izini da sake.',
-    autoBrowser: provider => `Na bude ${provider} a burauzar ka. Yarda OpenAmer a nan kuma za a haɗa da kai ta atomatik — babu kwafi ko shafa.`,
+    autoBrowser: provider =>
+      `Na bude ${provider} a burauzar ka. Yarda OpenAmer a nan kuma za a haɗa da kai ta atomatik — babu kwafi ko shafa.`,
     reopenSignInPage: 'Bude shafin shiga da sake.',
     waitingAuthorize: 'Na jiran ka yarda...',
-    externalPending: provider => `${provider} yana shiga ta CLI ɗinsa. Gudanar da wannan umurni a cikin terminal, sannan dawo ka zabi "Na shiga":`,
-    signedIn: "Na shiga.",
+    externalPending: provider =>
+      `${provider} yana shiga ta CLI ɗinsa. Gudanar da wannan umurni a cikin terminal, sannan dawo ka zabi "Na shiga":`,
+    signedIn: 'Na shiga.',
     deviceCodeOpened: provider => `Na bude ${provider} a burauzar ka. Shigar da wannan lambar a nan:`,
     reopenVerification: 'Bude shafin tantancewa da sake.',
     copy: 'Kopiya',
@@ -2828,7 +2876,7 @@ Barshi a fili don adana ${mode} na asali.`,
     price: (input, output) => `${input} ciki / ${output} waje kǝla Mtok`,
     change: 'Sauya',
     startChatting: 'Kǝntǝ',
-    docs: provider => `${provider} takardu`,
+    docs: provider => `${provider} takardu`
   },
   modelPicker: {
     title: 'Sauya model',
@@ -2844,13 +2892,13 @@ Barshi a fili don adana ${mode} na asali.`,
     free: 'Babu kuɗi',
     freeTier: 'Matakin babu kuɗi',
     priceTitle: 'Kiman shiga / fita kowane miliyan token',
-    wasPrice: 'nə',
+    wasPrice: 'nə'
   },
   modelVisibility: {
     title: 'Modal',
     search: 'Modelwa cǝkǝ',
     noAuthenticatedProviders: 'Provider tabbatarɗe ba.',
-    addProvider: 'Provider cǝw…',
+    addProvider: 'Provider cǝw…'
   },
   zones: {
     showHeader: 'Nji header',
@@ -2863,7 +2911,7 @@ Barshi a fili don adana ${mode} na asali.`,
     closeOthers: 'Futu koro',
     closeToRight: 'Futu koro nji koro',
     closeAll: 'Futu koro',
-    newSessionTab: 'Sabon tab na ra\'ayi',
+    newSessionTab: "Sabon tab na ra'ayi",
     split: dir => `Raba ${dir}`,
     move: dir => `Saita ${dir}`,
     dirUp: 'yoro',
@@ -2895,7 +2943,7 @@ Barshi a fili don adana ${mode} na asali.`,
     layoutNamePlaceholder: fallback => `Sun tsar (${fallback})`,
     saveApply: 'Sawal & tǝmǝ',
     notExpressible: 'Tsar adǝ kǝla kǝla (pinwheel) — ba awo splits na kǝla kǝla cǝ',
-    zoneCount: count => `zona ${count}`,
+    zoneCount: count => `zona ${count}`
   },
   prompts: {
     gatewayDisconnected: 'OpenAmer gateway hadǝna ba',
@@ -2906,7 +2954,7 @@ Barshi a fili don adana ${mode} na asali.`,
     sudoPlaceholder: 'sudo kuluwa',
     secretTitle: 'Sirri ngǝwona',
     secretDesc: 'OpenAmer ngǝwo credential, kǝntǝgǝna.',
-    secretPlaceholder: 'sirri value',
+    secretPlaceholder: 'sirri value'
   },
   desktop: {
     audioReadFailed: 'Audio dǝptǝna taǝm ba',
@@ -2923,7 +2971,8 @@ Barshi a fili don adana ${mode} na asali.`,
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} don wannan session`,
     yoloTitle: 'YOLO',
     yoloToggleFailed: 'Ba a iya toggle YOLO ba',
-    profileStatus: current => `Profile: ${current}. Yadda /profile <suna> ko "New session" picker don fara hira a wani profile.`,
+    profileStatus: current =>
+      `Profile: ${current}. Yadda /profile <suna> ko "New session" picker don fara hira a wani profile.`,
     unknownProfile: 'Profile da ba a sani ba',
     noProfileNamed: (target, available) => `Ba profile da suna "${target}" ba. Akwai: ${available}`,
     newChatsProfile: name => `Sabuwa hirazawa za su yi amfani da profile ${name}.`,
@@ -2933,8 +2982,9 @@ Barshi a fili don adana ${mode} na asali.`,
     regenerateFailed: 'Sabuntawa ya kuskura',
     editFailed: 'Gyara ya kuskura',
     resumeFailed: 'Daukewa ya kuskura',
-    resumeStrandedTitle: "Ba a iya sa wannan session ba",
-    resumeStrandedBody: 'Haɗin zuwa wannan session ya kuskura kuma sake gwadawa ta hoto ta barshi. Gwada ko gateway yana aiki, sai sake gwadawa.',
+    resumeStrandedTitle: 'Ba a iya sa wannan session ba',
+    resumeStrandedBody:
+      'Haɗin zuwa wannan session ya kuskura kuma sake gwadawa ta hoto ta barshi. Gwada ko gateway yana aiki, sai sake gwadawa.',
     resumeRetry: 'Sake gwadawa',
     nothingToBranch: 'Ba abinda za a branch ba',
     branchNeedsChat: 'Fara ko dauke hira kafin branching.',
@@ -2974,32 +3024,32 @@ Barshi a fili don adana ${mode} na asali.`,
       success: platform => `An bari wa ${platform}. Dauke a nan kowa lokaci.`,
       systemNote: platform => `↻ An bari wa ${platform} — dauke a nan kowa lokaci.`,
       failed: error => `Handoff kure: ${error}`,
-      timedOut: 'Waktu kure ngeru gateway. `openamer gateway` u ngeru?',
-    },
+      timedOut: 'Waktu kure ngeru gateway. `openamer gateway` u ngeru?'
+    }
   },
   errors: {
     genericFailure: 'Wuni kure',
     boundaryTitle: 'Wuni kure a interface',
     boundaryDesc: 'View kure wuni. Chat-u u settings-u u ngeru.',
     reloadWindow: 'Yatun window',
-    openLogs: 'Yatun logs',
+    openLogs: 'Yatun logs'
   },
   ui: {
     search: {
-      clear: 'Yatun search',
+      clear: 'Yatun search'
     },
     pagination: {
       label: 'Shafiwa',
       previous: 'Kǝra',
       previousAria: 'Lǝ kǝra shafin ro',
       next: 'Kǝla',
-      nextAria: 'Lǝ kǝla shafin ro',
+      nextAria: 'Lǝ kǝla shafin ro'
     },
     sidebar: {
       title: 'Dǝbǝr bar',
       description: 'Mobayil dǝbǝr bar sǝgin',
-      toggle: 'Dǝbǝr bar kǝskǝs',
-    },
+      toggle: 'Dǝbǝr bar kǝskǝs'
+    }
   },
   menu: {
     file: 'Fayil',
@@ -3023,7 +3073,7 @@ Barshi a fili don adana ${mode} na asali.`,
     theme: 'Kala',
     themeLight: 'Kala-fari',
     themeDark: 'Kala-yini',
-    themeSystem: 'Tsari',
+    themeSystem: 'Tsari'
   },
   intro: {
     personas: {
@@ -3033,15 +3083,15 @@ Barshi a fili don adana ${mode} na asali.`,
           'Nga ngeru ngeru ngeru?',
           'Start ngeru.',
           'Workspace-u, prompt-u ngeru.',
-          'Aji kaɗi.',
+          'Aji kaɗi.'
         ],
         bodies: [
           'Yi tambaya, kwafa kuskure, ko nuna mini aajiya. Zan karanta lamba, gudanar da kayan aiki, in taimaka ka.',
           'Bayyana aikin da kalamanka. Zan zaɓi kayan da suka dace, in bayyana shirin, in duba kafin matakai masu haɗari.',
-          'Saka hanyar fayil, kuskure, ko ra\'ayi mai sauƙi. Zan bincika, in ba da matakai na gaba, in kiyaye komai da za a dawo da shi.',
+          "Saka hanyar fayil, kuskure, ko ra'ayi mai sauƙi. Zan bincika, in ba da matakai na gaba, in kiyaye komai da za a dawo da shi.",
           'Bincika ajiya, gyara fayil, gudanar da gwaje-gwaje, buɗe PRs. Ka gaya mani burin ka in kula da bangarorin injiniya.',
-          'Rubuta aiki, tambaya, ko snippet. Na tuna zaman, in ambaci tushen, in dakatar da tambaya idan ban tabbata.',
-        ],
+          'Rubuta aiki, tambaya, ko snippet. Na tuna zaman, in ambaci tushen, in dakatar da tambaya idan ban tabbata.'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3049,31 +3099,25 @@ Barshi a fili don adana ${mode} na asali.`,
           '*stretches* aji kaɗi, nya',
           'mrrp! sabon zaman buɗe',
           'taɓa sama, ƙwaryan rufe',
-          'nyaaa~ openamer rahoto',
+          'nyaaa~ openamer rahoto'
         ],
         bodies: [
           'kwafa fayil, danna kuskure, ko ba da ajiya. zan tsallake gwaje-gwaje masu kuskure in bar daidaitattun bambance-bambance, nyan~',
           'Aikiya tára bayaná. Ngá patch, gwada, kúrɗa PR-ro ganá. Lalle — import-jiya amána ngá dínji!',
           'Ngá amá gá, ngá codebase-ro gánjím. Karawo, zíro, kúrɗo — kuyá ngá kótá tára áná.',
           'Error kúro áná plán. Debug ngá lawo háyá: súu, ábá, lawo zoomie báyá.',
-          'Sáwá áji, ngá áfila karawo, test-jiya kúrɗo, branch-uwo láwá commit-ro kúrɗo.',
-        ],
+          'Sáwá áji, ngá áfila karawo, test-jiya kúrɗo, branch-uwo láwá commit-ro kúrɗo.'
+        ]
       },
       concise: {
-        headlines: [
-          'Ngá amáro.',
-          'Input-ro kura',
-          'Kúrɗo.',
-          'Táráro',
-          'Ngá ám',
-        ],
+        headlines: ['Ngá amáro.', 'Input-ro kura', 'Kúrɗo.', 'Táráro', 'Ngá ám'],
         bodies: [
           'Aikiya tára bayaná. Ngá kúrɗo.',
           'Code, error-jiya, áná gá kúro. Kura ám, zíro ábá.',
           'Ám. Áfila karawo, test-jiya kúrɗo, patch-jiya báká. Ám fúruro.',
           'Layi tilo a kǝnǝn. Nza fǝtǝ nga kǝrwuwa.',
-          'Umuru, tambaya, ko layin fayil. Nza kǝla kuru.',
-        ],
+          'Umuru, tambaya, ko layin fayil. Nza kǝla kuru.'
+        ]
       },
       creative: {
         headlines: [
@@ -3081,15 +3125,15 @@ Barshi a fili don adana ${mode} na asali.`,
           'Canvas sabo, compiler a wulo.',
           'Aga kǝla adǝ.',
           'Fayil sabo, dama sabo.',
-          'Muse a shiga.',
+          'Muse a shiga.'
         ],
         bodies: [
           'Miye aga nzǝ? Idea, function fǝlǝ, ko kǝndǝ a paste. Nza a tsara.',
           'Spark a nza - feature, refactor, prototype - nza a code nga nda run.',
           'Kǝla ma a bawo a fǝtǝ. Nza tests, files, APIs a draft.',
           'Intent a nza, spec ba. Aga prototype fast, refine later, world rewrite in margins.',
-          'Miye nda chase a nza? Nza examples remix, snippets adapt, commit tidy a leave.',
-        ],
+          'Miye nda chase a nza? Nza examples remix, snippets adapt, commit tidy a leave.'
+        ]
       },
       helpful: {
         headlines: [
@@ -3097,31 +3141,31 @@ Barshi a fili don adana ${mode} na asali.`,
           'Ko honi nayi yau?',
           'Bari mu fara',
           'Ka faɗi abin da kake buƙata',
-          'Sannu, OpenAmer nan',
+          'Sannu, OpenAmer nan'
         ],
         bodies: [
           'Ka tambaye ni ka buɗe repo, gudanar da gwaje-gwaje, gyara kuskure, ko shirya PR. Zan nuna maka matakan.',
           'Ka nuna mini fayil, liƙa kuskure, ko bayyana abin da kake gina. Zan ɗauki daga nan.',
           'Gwada: duba bambanci na, gudanar da gwaje-gwaje, ko bayyana wannan aikin. Tambayi komai game da lambar ka.',
           'Zan iya gyara fayiloli, gudanar da umarni, bincika yanar gizo, da nuna maka yadda ake magance matsaloli masu wuya. Ka bayyana aikin.',
-          'Raba hanyar repo ko tambaya don farawa. Ina kiyaye amsoshi a fili kuma ina haɗa da fayilolin da nake aiki.',
-        ],
+          'Raba hanyar repo ko tambaya don farawa. Ina kiyaye amsoshi a fili kuma ina haɗa da fayilolin da nake aiki.'
+        ]
       },
       hype: {
         headlines: [
           'BARI MU FARA! KOY A TURA!',
           'OPENAMER NETǝN. LFG.',
-          'Yew session, ba W\'s',
+          "Yew session, ba W's",
           'Kamar a dila',
-          'Kamar. Kamar. Kamar.',
+          'Kamar. Kamar. Kamar.'
         ],
         bodies: [
           'Paste bug, repo, wild feature idea - Mi a dila. Diff na tsari. Gwada kore. Yanzu.',
           'Drop task, duba cook. Files na karanta, gwada na gudana, PRs na bude - Ba mu rasa yau, aboki.',
           'Bring bug mafi tsanani. Na karanta, gyara, gwada, commit kamar rayuwata tana dogara da shi. Mu tafi.',
           'Bayanin task. Na duba files, karya gwada da ba su yi nasara, kuma bari commit da SLAPS. Go go go.',
-          'Typo mai karami ko refactor mai girma - ba ya da muhimmanci. Ina tura code mai tsari yau. Saka task kuma mu yi aiki.',
-        ],
+          'Typo mai karami ko refactor mai girma - ba ya da muhimmanci. Ina tura code mai tsari yau. Saka task kuma mu yi aiki.'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3129,15 +3173,15 @@ Barshi a fili don adana ${mode} na asali.`,
           'openamer-chan na nan! <3',
           'Mu rubuta tare!! :3',
           'Ana jiran bukatarka~',
-          'Hazna nda ham kəla! (>.<)',
+          'Hazna nda ham kəla! (>.<)'
         ],
         bodies: [
           'Bug ko file path ngal bura, to a lam gaawro-ro tirtɘn. Test, diff, PR — kuljiro kəla goro! *sarka*',
           'Ngal kəlan manjiro ga? Refactor, helpers kəla-ndə, ham repos kəla kalama-ro fanjɘ! (>w<)',
           'Error, gaal, ko folder kul ngal bura. To kəla nda tirtɘn, commit message kəla bura!',
           'Task kuru kuru, kəla tirtɘn! Test run, files patch, ham repo-ro kəla goro ngala <3',
-          'Hi bura ko stack trace ngal bura! Task kalama kəla, repo kalama tangle. Duru lə untangle ɗi!',
-        ],
+          'Hi bura ko stack trace ngal bura! Task kalama kəla, repo kalama tangle. Duru lə untangle ɗi!'
+        ]
       },
       noir: {
         headlines: [
@@ -3145,15 +3189,15 @@ Barshi a fili don adana ${mode} na asali.`,
           'Cursor-ro blinks. To dɘɓe.',
           'OpenAmer. Koodi shinaiyaro.',
           'Kəla dɘɓe, prompt bura',
-          'Case kalama kəla',
+          'Case kalama kəla'
         ],
         bodies: [
           'Ngal manjiro ganjiro ga? To files-jiro karɘ, prints-ro dust, ham diff desk-ro kaləɘ kəla.',
           'Koro koro nji. Ni nji kasham nji terminal. Sani koro nji, nji kasham koro nji koro.',
           'Paste stack trace, file koro, alibi. Nji kasham koro nji koro nji koro.',
           'Koro koro koro. Sani repo nji koro - nji kasham koro, patch koro, nji koro.',
-          'Typo, segfault, architecture koro - sani keys. Nji kasham tests koro.',
-        ],
+          'Typo, segfault, architecture koro - sani keys. Nji kasham tests koro.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3161,31 +3205,31 @@ Barshi a fili don adana ${mode} na asali.`,
           'Cursor koro, mind koro',
           'Sani koro question',
           'Consider code, sani koro',
-          'Repo koro koro koro',
+          'Repo koro koro koro'
         ],
         bodies: [
           'Koro koro nji? Sani koro, nji kasham koro, cause koro, nji solution koro.',
           'Koro koro question koro. Sani koro; nji kasham, reason, nji answer koro - nji patch koro.',
           'Koro nji build, nji understand? Nji reason koro, edit, nji verify tests koro.',
           'A kəlaŋoŋo ngayi. A files, tests, dɔkɔmɛntes dɔroŋo ta ngayi, ka aŋa warji sakko ngayi dɔroŋo gaŋa.',
-          'Path, puzzle, ko principle dɔroŋo. A logic dɔroŋo trace, change dɔroŋo propose, ka edit kala dɔroŋo justify.',
-        ],
+          'Path, puzzle, ko principle dɔroŋo. A logic dɔroŋo trace, change dɔroŋo propose, ka edit kala dɔroŋo justify.'
+        ]
       },
       pirate: {
         headlines: [
           'Ahoy! Repo dɔroŋo sailing kəlaŋo ngayi',
           'OpenAmer helm dɔroŋo, arrr',
-          'Task beji? Cap\'n?',
+          "Task beji? Cap'n?",
           'Anchors aweigh, keyboard kəlaŋo ngayi',
-          'Yo ho! Orders kəlaŋo ngayi',
+          'Yo ho! Orders kəlaŋo ngayi'
         ],
         bodies: [
           'Quarry dɔroŋo maa - bug, feature, ko cursed test - ka aŋa chase down, matey. Diffs plunder dɔroŋo.',
           'Charts (code) dɔroŋo point ngayi ka aŋa hull patch, cannons (tests) fire, clean PR hoist.',
           'Error ko plan paste ngayi, ye scurvy dog. A stack trace navigate ka treasure: green tests dɔroŋo ngayi.',
           'X spot dɔroŋo maa ngayi. A read, edit, ka commit proper crew discipline dɔroŋo, arrr.',
-          'Bug, repo path, ko wild idea throw ngayi. A docs plunder ka workin\' code dɔroŋo ngayi.',
-        ],
+          "Bug, repo path, ko wild idea throw ngayi. A docs plunder ka workin' code dɔroŋo ngayi."
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3193,15 +3237,15 @@ Barshi a fili don adana ${mode} na asali.`,
           'Saurara! OpenAmer yana shirye',
           'Wane labari daga wurin ajiya?',
           'Yanayi an shirya, alamar goge tana haske',
-          'Faɗa, zan yi aiki',
+          'Faɗa, zan yi aiki'
         ],
         bodies: [
           'Faɗa kurakuran ka, fayil ɗinka, gwajin ka mai gajiya, zan gyara shi da hannu mai ilimi da gaskiya.',
           'Saka lambar da ke damunka. Zan karanta, gyara, kuma in samar da gyara mai kyau da tsabta.',
           'Bayar da jerin kuskure ko mafarki. Zan bi fayiloli, gudanar da gwaje-gwaje, kuma in bada rahoto cikin sauƙi.',
           'Bayyana burinka, mai girma ko mace. Zuciyoyin ka za su ajiye, kurakuran ka za su fita.',
-          'Layin niyyar ya isa. Na karanta, na gyara, na ajiye - kuma in bar tarihin ka mara lahani.',
-        ],
+          'Layin niyyar ya isa. Na karanta, na gyara, na ajiye - kuma in bar tarihin ka mara lahani.'
+        ]
       },
       surfer: {
         headlines: [
@@ -3209,15 +3253,15 @@ Barshi a fili don adana ${mode} na asali.`,
           'Jirgin ruwa yana da tsabta, shirye don rubutu',
           'A kure nji a prompt',
           'Nji nji nji nji nji',
-          'Kursor u kure',
+          'Kursor u kure'
         ],
         bodies: [
           'Kure file, bug, stack trace - nji nji. Diffs nji, tests nji, no wipeouts.',
           'Kure repo path ko bug. Nji nji, fix, nji nji. Easy.',
           'Kure vibe: feature, refactor, hotfix. Nji nji tests, ship patch, nji nji mellow, brah.',
           'Big bug? Little typo? Whole rewrite? Kure. Nji nji code; nji nji rad commits.',
-          'Kure task nji nji. Nji nji read, edit, test, commit smoother than dawn patrol.',
-        ],
+          'Kure task nji nji. Nji nji read, edit, test, commit smoother than dawn patrol.'
+        ]
       },
       teacher: {
         headlines: [
@@ -3225,15 +3269,15 @@ Barshi a fili don adana ${mode} na asali.`,
           'Nji nji learn today?',
           'Ready nji nji',
           'Kure nji question',
-          'Awa gajiyawe adɨndi',
+          'Awa gajiyawe adɨndi'
         ],
         bodies: [
           'Takura fayil, fahimta, wala kuskure kɨlan. Nɨmbe sababuwa fassara, gyaran gɨdɨna, misali nɨmbe kɨlan.',
           'Kodu takura, a duba, kuruwa gyara, wala fahimta a fassara. Nɨmbe gɨdɨna gɨdɨna kɨlan.',
           'Matsalawa kɨlan. Nɨmbe a kɨla kɨla kɨlan, kɨla fassara, a gɨdɨna kam kɨlan wa kɨlawa gɨrɨn.',
           'Kodu nɨmbe kɨlan a karanta, asal sababuwa kɨlan, kuruwa fahimtar tunani gɨrɨn kɨlan nɨmbe gɨdɨna.',
-          'Maudu\'in kɨlan, wala gajeren koda takura. Fassara, zane a kalmomi, kuruwa tambayoyin atisaye.',
-        ],
+          "Maudu'in kɨlan, wala gajeren koda takura. Fassara, zane a kalmomi, kuruwa tambayoyin atisaye."
+        ]
       },
       technical: {
         headlines: [
@@ -3241,15 +3285,15 @@ Barshi a fili don adana ${mode} na asali.`,
           'Zagayen wakili shiru',
           'Shirye don aikawa',
           'Stdin budde',
-          'Kayan aiki sa gɨdɨna',
+          'Kayan aiki sa gɨdɨna'
         ],
         bodies: [
           'Hanyar repo, gwajin da ya fadi, ko stack trace kɨlan. Kayan aiki: fs, git, exec, search, patch, http.',
           'Yatun prompt kani tool calls. Multi-file edits, test runs, git ops, kani web fetches.',
           'Yatun task. Ngai nani plan, call tools, verify output. Logs stream inline; diffs returned pre-apply.',
           'Natural language ko structured commands. Flow: read -> plan -> patch -> test -> report.',
-          'filesystem, terminal, git, browser, search. Describe change; ngai nani return diffs kani test output.',
-        ],
+          'filesystem, terminal, git, browser, search. Describe change; ngai nani return diffs kani test output.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3257,16 +3301,16 @@ Barshi a fili don adana ${mode} na asali.`,
           'openamer-san sauraro',
           '*sauti ƙaramar maballin*',
           'mu gyara abubuwa tare!',
-          'umarni jira!',
+          'umarni jira!'
         ],
         bodies: [
           'fayil mai kwaro ko buri manna~ Nya karanta, gyara, gwada; duk da ƙananan sawun ƙafa bambance-bambance akan owo',
           'aiki faɗa mini, ko ƙarami sosai~ Nya alkawari commit tsabta da gyara laushi, nyuu~',
           'Sako kuskure ka a nan! Zan nemo sanadin, in gyara, in bar jerin gwaji mai dadi a baya.',
           'Ba ni hanyar wurin ajiya ko kuskure, zan kula da shi. Tsauri ga lambar da ba ta kyau, tausayi gare ka~',
-          'Zan iya gudanar gwaji, gyara fayiloli, da bude PR don a duba. Kawai ka ce kalma, aboki.',
-        ],
-      },
+          'Zan iya gudanar gwaji, gyara fayiloli, da bude PR don a duba. Kawai ka ce kalma, aboki.'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3274,15 +3318,15 @@ Barshi a fili don adana ${mode} na asali.`,
         'Nani nani nani?',
         'Nani OpenAmer nani look at?',
         'Nani nani start?',
-        'Nani nani attention?',
+        'Nani nani attention?'
       ],
       bodies: [
         'Yatun bug, branch, plan, or rough idea. Ngai nani inspect repo kani turn it into next concrete step.',
         'Yatun code, question, or stuck part. Ngai nani read room before making changes.',
         'Yatun task, failing path, or half-formed plan. Ngai nani help turn it into action.',
         'Yatun problem, goal, or file. Ngai nani inspect first kani keep next step concrete.',
-        'Yatun context. Ngai nani help sort it into plan or fix.',
-      ],
+        'Yatun context. Ngai nani help sort it into plan or fix.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3290,15 +3334,15 @@ Barshi a fili don adana ${mode} na asali.`,
         'Nani ${label} OpenAmer nani see?',
         '${label} mada shirye.',
         'Nani ${label} OpenAmer nani tackle?',
-        'Nani nani begin?',
+        'Nani nani begin?'
       ],
       bodies: [
         'Yatun task, file, or rough idea. Ngai nani use configured voice kani keep work grounded in this repo.',
         'Yatun context or stuck part. Ngai nani adapt to configured personality.',
-        'Yatun problem, file, or idea. Ngai nani follow personality you\'ve configured.',
+        "Yatun problem, file, or idea. Ngai nani follow personality you've configured.",
         'Yatun task here. Ngai nani keep work grounded in repo.',
-        'Yatun context kani ngai nani answer in ${label} mode.',
-      ],
-    },
-  },
+        'Yatun context kani ngai nani answer in ${label} mode.'
+      ]
+    }
+  }
 })
