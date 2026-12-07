@@ -61,9 +61,66 @@ def _proc_fields(path: str, wanted: Dict[str, str]) -> Dict[str, int]:
     return found
 
 
+def _kib(value: Any) -> Optional[int]:
+    """Byte counter → KiB, or ``None`` when the value is absent/unusable.
+
+    ``None`` — never ``0`` — is the only answer for "not measured": a fabricated
+    zero would read as a real, healthy zero-byte footprint to every consumer
+    (``classify_pressure`` would call an unreadable host ``critical``).
+    """
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        return None
+    if value < 0:
+        return None
+    return int(value) // 1024
+
+
+def _psutil_sample() -> Dict[str, int]:
+    """KiB snapshot from ``psutil`` byte counters — the fallback where ``/proc`` is absent.
+
+    Windows has no ``/proc``, so :func:`sample_memory` returned ``{}`` there: the
+    heartbeat carried no memory evidence and the dispatch guard could not see the
+    host's total/available memory at all.  The system pair and this process's RSS
+    degrade independently — each field is omitted, never zero-filled, when it
+    cannot be measured (missing dependency, denied access, stub API, bad value).
+    """
+    try:
+        import psutil
+    except Exception:  # ImportError, or a broken install shadowing the module
+        return {}
+    sample: Dict[str, int] = {}
+    try:
+        vm = psutil.virtual_memory()
+    except Exception:  # AccessDenied / OSError / platform stub / partial API
+        vm = None
+    if vm is not None:
+        total = _kib(getattr(vm, "total", None))
+        available = _kib(getattr(vm, "available", None))
+        # A zero or absent total is no measurement at all; a genuine zero AVAILABLE
+        # is one (a fully exhausted host must stay classifiable as ``critical``).
+        if total:
+            sample["mem_total_kib"] = total
+            if available is not None and available <= total:
+                sample["mem_available_kib"] = available
+    try:
+        rss = _kib(psutil.Process().memory_info().rss)
+    except Exception:
+        rss = None
+    if rss:
+        sample["rss_kib"] = rss
+    return sample
+
+
 def sample_memory() -> Dict[str, Any]:
-    """Cheap /proc snapshot (KiB): own RSS + MemTotal/MemAvailable + swap used.  Linux-only
-    (``{}`` elsewhere), never raises; the 30s heartbeat embeds it so OOM cycles are classifiable."""
+    """Cheap memory snapshot (KiB): own RSS + MemTotal/MemAvailable + swap used.
+
+    ``/proc`` is the primary source and stays byte-identical on Linux; when it
+    yields no ``MemTotal`` — Windows, or any host without ``/proc`` — the same
+    fields come from :func:`_psutil_sample` (byte counters ÷ 1024).  Never raises,
+    and an unmeasurable field is absent rather than ``0``, so "could not read it"
+    never reads as "fine".  The 30s heartbeat embeds this so OOM cycles are
+    classifiable.
+    """
     sample = _proc_fields("/proc/self/status", {"VmRSS": "rss_kib"})
     mem = _proc_fields("/proc/meminfo", {"MemTotal": "mem_total_kib", "MemAvailable": "mem_available_kib",
                                          "SwapTotal": "SwapTotal", "SwapFree": "SwapFree"})
@@ -71,6 +128,10 @@ def sample_memory() -> Dict[str, Any]:
     sample.update(mem)
     if swap_total is not None and swap_free is not None:
         sample["swap_used_kib"] = swap_total - swap_free
+    if "mem_total_kib" not in sample:
+        # /proc had nothing to say (non-Linux host, or it could not be read): take
+        # the fallback only for fields /proc did not already measure.
+        sample.update({key: val for key, val in _psutil_sample().items() if key not in sample})
     return sample
 
 
