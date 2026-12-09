@@ -74,6 +74,12 @@ except urllib.error.HTTPError as e:
         # so report the state on stdout and exit 0.
         print("  => free allowance exhausted (rolling 7x24h) — expected; fallback covers.")
         sys.exit(0)
+    if e.code == 403 and "free_models_disabled" in detail:
+        # The provider refuses the free model until data sharing is confirmed in
+        # THEIR dashboard: an account policy decision, not a broken route. A
+        # permanently red job hides real outages, so state it and exit 0.
+        print("  => free model disabled by provider policy (dashboard opt-in needed).")
+        sys.exit(0)
     sys.exit(1)
 except Exception as e:
     print(f"tokenharbor-watchdog: free route unreachable — {type(e).__name__}: {e}")

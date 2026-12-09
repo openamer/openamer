@@ -300,7 +300,7 @@ def sense_integrity():
     for p in tools:
         try:
             r = subprocess.run([sys.executable, str(p)], capture_output=True,
-                           timeout=60, check=False)
+                           stdin=subprocess.DEVNULL, timeout=60, check=False)
             if r.returncode == 0:
                 ok += 1
         except Exception:
