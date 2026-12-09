@@ -32,10 +32,10 @@ describe('skinToDesktopTheme', () => {
 
     // shadcn pairing: `colors` is the light set, `darkColors` the dark set.
     expect(luminance(theme.colors.background)).toBeGreaterThan(0.5)
-    expect(luminance(theme.darkColors.background)).toBeLessThan(0.2)
+    expect(luminance(theme.darkColors!.background)).toBeLessThan(0.2)
     expect(theme.colors).not.toBe(theme.darkColors)
     // Both poles are converted, not copied: each keeps its own foreground.
-    expect(theme.colors.foreground).not.toBe(theme.darkColors.foreground)
+    expect(theme.colors.foreground).not.toBe(theme.darkColors!.foreground)
   })
 
   it('mirrors a light-authored skin into the dark slot', () => {
@@ -46,7 +46,7 @@ describe('skinToDesktopTheme', () => {
     })!
 
     expect(luminance(theme.colors.background)).toBeGreaterThan(0.5)
-    expect(luminance(theme.darkColors.background)).toBeLessThan(0.2)
+    expect(luminance(theme.darkColors!.background)).toBeLessThan(0.2)
   })
 
   it('seeds the background from status_bar_bg when none is explicit', () => {
