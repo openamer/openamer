@@ -48,6 +48,7 @@ from pathlib import Path
 STATE_DIR = Path(r"C:\Users\damir\AppData\Local\openamer-laptop\workflow-immune")
 WORKFLOWS = STATE_DIR / "workflows.json"
 REPORTS = STATE_DIR / "reports"
+TARGET_FILE = STATE_DIR / "target_id.txt"
 CDP = "http://localhost:9222"
 
 PRED_LOG = STATE_DIR / "prediction_log.jsonl"
@@ -86,19 +87,71 @@ def list_pages():
     return json.loads(urllib.request.urlopen(f"{CDP}/json/list", timeout=5).read())
 
 
-def connect(target_url_hint=None):
-    """Open a FRESH WebSocket to a page target (renderer swaps kill old sockets)."""
-    pages = [t for t in list_pages() if t.get("type") == "page"]
-    t = None
-    if target_url_hint:
+def _page_targets():
+    return [t for t in list_pages()
+            if t.get("type") == "page" and t.get("webSocketDebuggerUrl")]
+
+
+def _read_target_id():
+    try:
+        tid = TARGET_FILE.read_text(encoding="utf-8").strip()
+        return tid or None
+    except FileNotFoundError:
+        return None
+    except OSError:
+        return None
+
+
+def _write_target_id(tid):
+    STATE_DIR.mkdir(parents=True, exist_ok=True)
+    TARGET_FILE.write_text(tid or "", encoding="utf-8")
+
+
+def _create_target(url="about:blank"):
+    """Open a page target that belongs to WIS and remember its id."""
+    req = urllib.request.Request(f"{CDP}/json/new?{url}", method="PUT")
+    t = json.loads(urllib.request.urlopen(req, timeout=10).read())
+    _write_target_id(t["id"])
+    return t
+
+
+def own_target(url=None):
+    """Return WIS' OWN page target, creating one when the remembered target is gone.
+
+    Isolation is the point: every other page target on this browser belongs to
+    the human. The old code fell back to ``pages[0]``, which meant a check could
+    attach to - and then navigate - whatever tab happened to sort first (an open
+    search tab, a half-filled form). A remembered target id makes the check
+    addressable and reproducible instead of luck-of-the-index.
+    """
+    tid = _read_target_id()
+    pages = _page_targets()
+    if tid:
         for p in pages:
-            if target_url_hint in p.get("url", ""):
-                t = p
-                break
-    if not t:
-        t = pages[0] if pages else None
-    if not t:
-        raise RuntimeError("no page target on :9222")
+            if p.get("id") == tid:
+                return p
+    return _create_target(url or "about:blank")
+
+
+def release_target():
+    """Close the WIS-owned target, if any. Never touches other tabs."""
+    tid = _read_target_id()
+    if not tid:
+        return
+    try:
+        urllib.request.urlopen(f"{CDP}/json/close/{tid}", timeout=5).read()
+    except Exception:
+        pass
+    _write_target_id(None)
+
+
+def connect(target_url_hint=None):
+    """Open a FRESH WebSocket to the WIS target (renderer swaps kill old sockets).
+
+    ``target_url_hint`` is kept for callers; the target itself is resolved by id,
+    so the socket always lands on the tab WIS owns.
+    """
+    t = own_target(target_url_hint)
     import websocket
     return websocket.create_connection(t["webSocketDebuggerUrl"], suppress_origin=True, timeout=12)
 
@@ -119,16 +172,26 @@ def ev(ws, expr, timeout_s=20):
 
 
 def navigate(url, wait=4):
-    """Navigate and return a FRESH connection (renderer process swaps)."""
+    """Navigate the WIS target and return a FRESH connection (renderer process swaps)."""
+    t = own_target(url)
     try:
-        ws = connect()
-        ws.send(json.dumps({"id": _next_id(), "method": "Page.navigate", "params": {"url": url}}))
-        time.sleep(0.5)
+        import websocket
+        ws = websocket.create_connection(t["webSocketDebuggerUrl"],
+                                         suppress_origin=True, timeout=12)
+        mid = _next_id()
+        ws.send(json.dumps({"id": mid, "method": "Page.navigate", "params": {"url": url}}))
+        # Wait for the reply to THIS navigate before dropping the socket, so the
+        # load cannot race the reconnect below.
+        deadline = time.time() + 10
+        while time.time() < deadline:
+            msg = json.loads(ws.recv())
+            if msg.get("id") == mid:
+                break
         ws.close()
     except Exception:
         pass
     time.sleep(wait)
-    return connect()
+    return connect(url)
 
 
 def screenshot(ws, name):
@@ -280,9 +343,35 @@ def run_action(ws, step):
 
     if action == "type":
         text = step.get("text", "")
+        # A field can exist, be visible and still refuse input (disabled until the
+        # app resolves an account, readOnly, or simply not focusable). Focus is the
+        # only proof that Input.insertText will land where we intend - without it
+        # the text goes to whatever was focused BEFORE, silently corrupting another
+        # field. So: wait for the field to accept focus, and refuse to type if it
+        # never does.
+        probe = ("(function(){const el=document.querySelector(" + json.dumps(sel) + ");"
+                 "if(!el)return{found:false};"
+                 "const st={found:true,disabled:!!el.disabled,readOnly:!!el.readOnly};"
+                 "if(st.disabled||st.readOnly){st.focusable=false;return st;}"
+                 "el.scrollIntoView({block:'center'});el.focus();"
+                 "st.focusable=(document.activeElement===el);return st})()")
+        ready_deadline = time.time() + float(step.get("wait_ready_s", 3))
+        st = ev(ws, probe)
+        while (isinstance(st, dict) and st.get("found") and not st.get("focusable")
+               and time.time() < ready_deadline):
+            time.sleep(0.25)
+            st = ev(ws, probe)
+        if not (isinstance(st, dict) and st.get("found")):
+            return False, {"error": "element not found"}
+        if not st.get("focusable"):
+            why = ("disabled" if st.get("disabled")
+                   else "readOnly" if st.get("readOnly")
+                   else "focus did not land")
+            return False, {"error": f"not focusable ({why})", "disabled": st.get("disabled"),
+                           "readOnly": st.get("readOnly"),
+                           "note": "text not inserted - refuses to type into the previously focused element"}
         js = ("(function(){const el=document.querySelector(" + json.dumps(sel) + ");"
-              "if(!el)return{ok:false};el.scrollIntoView({block:'center'});"
-              "el.focus();el.value='';el.dispatchEvent(new Event('input',{bubbles:true}));"
+              "el.value='';el.dispatchEvent(new Event('input',{bubbles:true}));"
               "return{ok:true}})()")
         r = ev(ws, js)
         if not (isinstance(r, dict) and r.get("ok")):
@@ -290,11 +379,18 @@ def run_action(ws, step):
         mid = _next_id()
         ws.send(json.dumps({"id": mid, "method": "Input.insertText",
                             "params": {"text": text}}))
-        time.sleep(0.4)
-        try:
-            ws.recv()
-        except Exception:
-            pass
+        # Wait for THIS command's reply instead of consuming one arbitrary
+        # message: a swallowed event or a stale reply made the read below race
+        # the insertion and report 0 typed characters.
+        deadline = time.time() + 10
+        while time.time() < deadline:
+            try:
+                msg = json.loads(ws.recv())
+            except Exception:
+                break
+            if msg.get("id") == mid:
+                break
+        time.sleep(0.2)
         v = ev(ws, "(function(){const el=document.querySelector(" + json.dumps(sel) + ");return el?el.value:null})()")
         ok = isinstance(v, str) and text in v
         return ok, {"value": (v or "")[:40]}
@@ -480,6 +576,7 @@ def cmd_register(name, url, steps):
     }
     save_workflows(data)
     print(f"[OK] Workflow '{name}' registered ({len(steps)} steps, baseline saved)")
+    release_target()
     return 0
 
 
@@ -523,7 +620,10 @@ def cmd_check(name=None, heal=True):
                 # manager) - healing would be spurious and could poison the baseline.
                 fp_now = fingerprint(ws, sel) if sel else None
                 if fp_now and fp_now.get("found"):
-                    status = f"FAIL ({action}) - selector alive, no heal attempted"
+                    reason = (detail or {}).get("error") if isinstance(detail, dict) else None
+                    status = (f"FAIL ({action}) - selector alive, app-level"
+                              + (f": {reason}" if reason else "")
+                              + " (no heal attempted)")
                     drifted_entry = {"step": i + 1, "selector": sel,
                                      "problem": f"{action} failed (selector alive - app-level)",
                                      "detail": detail}
@@ -590,6 +690,7 @@ def cmd_check(name=None, heal=True):
     print(f"IMMUNE REPORT: {healthy_n}/{len(report_lines)} healthy | "
           f"heals: {sum(len(r['healed']) for r in report_lines)} | "
           f"open drifts: {sum(len(r['drifted']) for r in report_lines)}")
+    release_target()
     return overall_rc
 
 
