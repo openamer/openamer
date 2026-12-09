@@ -362,7 +362,43 @@ def main() -> int:
         return 1
     print(f"bump on {branch}{' (merged to main)' if merged else ' (PR open)'}")
 
-    gt = git("tag", "-a", tag, "-m", f"OpenAmer daily release v{vernum}")
+    # Which commit the tag names matters, not just which content it holds.
+    #
+    # A squash merge creates a NEW commit on main. The branch commit stays on
+    # the release branch and is no longer the tip of anything: GitHub starts a
+    # pull_request CI run for it, then supersedes that run when the PR merges,
+    # so it can sit `queued` forever and never produce a conclusion. Tagging it
+    # made verify-release-source wait out its whole 45-minute deadline and then
+    # fail with "CI never ran on the tagged commit" -- measured 2026-12-09,
+    # which is why v261209 (and v261206/v261208 before it) shipped empty.
+    #
+    # So: when the bump actually merged, tag the commit main now holds.
+    tag_target = head
+    if merged:
+        mc = subprocess.run(
+            ["gh", "pr", "view", branch, "--json", "mergeCommit",
+             "--jq", ".mergeCommit.oid"],
+            cwd=REPO_ROOT, capture_output=True, text=True,
+        )
+        merge_sha = (mc.stdout or "").strip()
+        if mc.returncode != 0 or not merge_sha:
+            print(f"could not resolve the merge commit for {branch} "
+                  f"({(mc.stderr or '').strip()[:200]}); tagging the branch commit, "
+                  "which may not carry CI")
+        else:
+            git("fetch", "origin", "main")
+            on_main = subprocess.run(
+                ["git", "merge-base", "--is-ancestor", merge_sha, "origin/main"],
+                cwd=REPO_ROOT, capture_output=True, text=True,
+            )
+            if on_main.returncode != 0:
+                print(f"merge commit {merge_sha[:9]} is not on origin/main yet "
+                      f"(raced the fetch); tagging the branch commit")
+            else:
+                tag_target = merge_sha
+                print(f"tagging the merged commit {merge_sha[:9]} on main")
+
+    gt = git("tag", "-a", tag, "-m", f"OpenAmer daily release v{vernum}", tag_target)
     if gt.returncode != 0:
         print(f"tag failed: {gt.stderr.strip()[:400]}")
         return 1
