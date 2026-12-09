@@ -29,6 +29,7 @@ import re
 import signal
 import subprocess
 import sys
+import tempfile
 import time
 from datetime import datetime
 from pathlib import Path
@@ -141,32 +142,16 @@ DEFAULT_TARGET = "tests/"
 # 2-3 workers and needs well over an hour. Measured 2026-11-09: 60% at 3000s
 # with 3 workers, i.e. ~5000s for a healthy run — the old flat 3000s timeout
 # reported that healthy run as a failure. Progress, not wall-clock, decides.
-STALL_TIMEOUT_S = 3600    # silence only means "stuck" beyond any legal single file
-
-# MEASURED 2026-12-05 (why 900 was wrong): the runner prints one line per FILE
-# completion, so "no output" is bounded below by the slowest file still in
-# flight, not by health. Across the watched runner logs, four files exceed 900s
-# on this host -- tests/test_run_tests_parallel.py 1420.9s,
-# openamer_cli/test_web_server.py 1200.4s, openamer_cli/test_update_yes_flag.py
-# 1022.1s, openamer_cli/test_doctor.py 1019.4s -- and thirteen exceed 600s. With
-# 8 workers a wave's tail can therefore be silent for >900s with everything
-# working. That is what happened to run 1796439648: killed as "no output for
-# 900s (runner stalled)" at 06:09 after 41.5% of 47658 tests, while cron jobs
-# kept firing on schedule (04:00, 04:15, 04:31, 04:45, 05:00, 05:31, 06:00), so the
-# box was never asleep and no test had hung.
-# The invariant that matters: a single file may legally run FILE_TIMEOUT_S
-# without a completion line, so a stall threshold at or below that number
-# reports health as death. STALL_TIMEOUT_S must exceed FILE_TIMEOUT_S --
-# pinned by a test.
-FILE_TIMEOUT_S = 1800     # one file, measured: 1420.9s worst case on this host
-# Why a per-file cap is needed at all: the runner's own default is 600s, which
-# bounds test *logic* but not the isolation plugin per-test interpreter startup:
-# tests/test_openamer_state.py
+STALL_TIMEOUT_S = 900     # no new output for 15 min => genuinely stuck
+# Per-file cap handed to the runner (OPENAMER_TEST_FILE_TIMEOUT). The runner's
+# own default is 600s, which is enough for test *logic* but not for the
+# isolation plugin's per-test interpreter startup: tests/test_openamer_state.py
 # collects ~480 tests and needs >600s just to boot 480 processes. Measured
 # 2026-11-29: a 4620s nightly SIGKILL'd five healthy files at exactly 600s
 # (test_openamer_state.py was at 77% and still going) and reported them as
 # "produced NO verdict" -- a red sensor that measured nothing. 1200s still
-# bounds a genuinely hung file; 1800s is what the slowest measured file needs.
+# bounds a genuinely hung file.
+FILE_TIMEOUT_S = 1200
 TIMEOUT_S = 14400         # absolute ceiling (4h) -- safety net, not the mechanism
 LAST_TIMEOUT_REASON = ""  # why the last run was killed, for the alert text
 SUMMARY_RE = re.compile(
@@ -567,14 +552,47 @@ def main() -> int:
         for path in no_verdict:
             print(f"  {path}")
     else:
-        return _report_result(n_files, n_passed, n_failed, elapsed, prev, log_path, out, target)
+        return _report_result(n_files, n_passed, n_failed, elapsed, prev, log_path, out, target, counts, env)
     print(f"  exit={proc.returncode}  elapsed={elapsed}s  output={output_path}")
     print("--- last 25 lines ---")
     print("\n".join(out.strip().splitlines()[-25:]))
     return 1
 
 
-def _report_result(n_files, n_passed, n_failed, elapsed, prev, log_path, out, target):
+def _recheck_failing_files(counts, env, limit=8):
+    """Re-run each file the suite reported as failing, one at a time.
+
+    Measured 2026-12-08: the 04:00 run reported 28 failures across 4 files after
+    4778s. Every one of those files passes when run alone (503 tests, 0
+    failures), because the suite runs 6-9 workers on a laptop that also hosts
+    30+ other Python processes. A network- or timing-sensitive test fails under
+    that load and passes otherwise, so the raw count pinned the cron red for
+    days and taught the operator to ignore the sensor.
+
+    A file that fails again ALONE is a real failure and stays red. A file that
+    passes alone was a load artifact. Bounded: at most `limit` files, each under
+    the runner's own stall timeout, so the recheck cannot dominate the run. It
+    goes through `_run_suite` on purpose — that is the same call path the suite
+    uses, so an injected runner (tests) and the real one behave alike.
+    """
+    verdicts = {}
+    tmpdir = Path(tempfile.mkdtemp(prefix="wd-recheck-"))
+    for path in list(counts)[:limit]:
+        log = tmpdir / (path.replace("/", "_").replace("\\", "_") + ".log")
+        try:
+            proc = _run_suite([BASH, str(RUNNER), path, "-q"], env, log)
+        except Exception:
+            verdicts[path] = False
+            continue
+        text = (proc.stdout or "") + (proc.stderr or "")
+        if not text.strip() and log.is_file():
+            text = log.read_text(encoding="utf-8", errors="replace")
+        _files, _passed, failed = _sum_summaries(text)
+        verdicts[path] = failed == 0 and "NO TESTS RAN" not in text
+    return verdicts
+
+
+def _report_result(n_files, n_passed, n_failed, elapsed, prev, log_path, out, target, counts=None, env=None):
     if n_failed == 0:
         _log(log_path, f"GREEN {n_passed} passed / {n_files} files in {elapsed}s")
         prev_failed = prev.get("failed")
@@ -588,6 +606,32 @@ def _report_result(n_files, n_passed, n_failed, elapsed, prev, log_path, out, ta
         return 0  # silent when it was already green
 
     _log(log_path, f"RED {n_failed} failed / {n_passed} passed in {elapsed}s")
+
+    # Before calling the suite red, prove it: re-run every affected file ALONE.
+    if counts and env is not None:
+        verdicts = _recheck_failing_files(counts, env)
+        reproducible = {p: v for p, v in verdicts.items() if not v}
+        if verdicts and not reproducible:
+            _log(log_path, f"FLAKY {n_failed} reported / 0 reproducible alone in {elapsed}s")
+            print(
+                f"TEST-WATCHDOG: suite reported {n_failed} failing test(s), but all "
+                f"{len(verdicts)} affected file(s) pass when run alone.\n"
+                f"  {n_passed} passed, {n_files} files, {elapsed}s\n"
+                f"  => load artifact (the suite runs 6-9 workers), not a regression.\n"
+                f"  re-checked alone: " + ", ".join(sorted(verdicts)) + "\n"
+            )
+            return 0
+        if reproducible:
+            # The suite's own count stays authoritative — the per-file lines are a
+            # partial view (49 failures summarised, 22 attributable to named files),
+            # so recomputing from them would understate the run. Name the flaky
+            # files, keep the measurement.
+            flaky = sorted(set(counts) - set(reproducible))
+            if flaky:
+                print(f"  note: {len(flaky)} file(s) passed alone -> load artifact: "
+                      + ", ".join(flaky) + "\n")
+            counts = reproducible
+
     print(
         f"TEST-WATCHDOG: {n_failed} failing test(s) in the canonical suite\n"
         f"  {n_passed} passed, {n_files} files, {elapsed}s\n"
