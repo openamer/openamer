@@ -213,7 +213,7 @@ THEMES: dict[str, dict] = {
         desc="Sandstone — warm daylight stock, ochre signal, matte finish"),
     "highcontrast": dict(
         label="High Contrast", light=True, bg="#FFFFFF", fg="#000000", title="#000000",
-        accent="#0043CE", secondary="#3C3C3C", tertiary="#7A1FA2",
+        accent="#0043CE", secondary="#3C3C3C", tertiary="#7A1FA2", tint=0.0,
         ok="#0E6027", warn="#7A4A00", error="#A2191F",
         prompt_symbol="❯", tool_prefix="▎",
         desc="Maximum legibility — pure black on white, single blue signal, AAA"),
@@ -223,17 +223,22 @@ THEMES: dict[str, dict] = {
         ok="#2E5E3A", warn="#6A5320", error="#7A2A2A",
         prompt_symbol="▪", tool_prefix="│",
         desc="Pure greyscale — no chroma at all, only weight and value"),
-    # The signature theme in daylight: same signal, inverted ground. It ships as
-    # its own skin because the desktop app is deliberately single-mode (a skin's
-    # light/dark toggle must not invert it), and it is mirrored into oa27's
-    # `light_colors` overlay (see attach_light_overlay.py) so the TUI can follow
-    # a light terminal.
-    "oa27-light": dict(
-        label="OpenAmer 2027 Light", light=True, bg="#F4F7F4", fg="#16211C", title="#080F0C",
-        accent="#0B8F5F", secondary="#5A6E63", tertiary="#6D4FD1",
-        ok="#12805A", warn="#8A5A00", error="#B3261E",
+    # The signature theme. It lives here like every other identity so its light
+    # pole is derived and repaired by the same code path — a hand-maintained
+    # signature is the one that quietly loses the fixes.
+    "oa27": dict(
+        label="OpenAmer 2027", light=False, bg="#070B0A", fg="#DCEAE3", title="#F2FBF6",
+        accent="#5BE7A9", secondary="#6E8579", tertiary="#A78BFA",
+        ok="#46D68F", warn="#FFB86B", error="#FF6B6B",
         prompt_symbol="❯", tool_prefix="▏",
-        desc="Signal Ink in daylight — the same acid-mint signal, printed on paper"),
+        desc="Signal Ink — acid mint on deep ink, the OpenAmer 2027 signature",
+        branding={
+            "agent_name": "OpenAmer 2027",
+            "response_label": " ✦ OpenAmer 2027 ",
+            "welcome": "Willkommen bei OpenAmer 2027 — Signal Ink",
+            "goodbye": "Bis zum nächsten Mal",
+            "help_header": "❯ OpenAmer 2027 — Commands",
+        }),
 }
 
 
@@ -261,7 +266,7 @@ def build(t: dict) -> dict[str, str]:
     p = {
         "background": bg,
         "ui_accent": toward_pole(accent, pole, STRONG_MIN),
-        "banner_accent": accent,
+        "banner_accent": toward_pole(accent, pole, STRONG_MIN),
         "ui_tool": toward_pole(mix(accent, away, 0.18), pole, STRONG_MIN),
         "banner_title": toward_pole(title, pole, STRONG_MIN),
         "banner_text": toward_pole(fg, pole, STRONG_MIN),
@@ -306,10 +311,17 @@ def build(t: dict) -> dict[str, str]:
         "voice_status_bg": bar_bg,
     }
 
-    # status-bar trio renders on bar_bg, so repair against that surface.
+    # status-bar keys render on bar_bg, so repair against that surface.
     p["status_bar_text"] = toward_pole(fg, bar_bg, SOFT_MIN)
     p["status_bar_strong"] = toward_pole(accent, bar_bg, STRONG_MIN)
     p["status_bar_dim"] = toward_pole(dim, bar_bg, dim_floor)
+    # The semantic trio carries the same colours as ui_ok/warn/error but sits on
+    # the bar, which is its own surface — un-repaired seeds only looked fine on
+    # the dark originals and collapse on a mirrored palette.
+    p["status_bar_good"] = toward_pole(t["ok"], bar_bg, STRONG_MIN)
+    p["status_bar_warn"] = toward_pole(t["warn"], bar_bg, SOFT_MIN)
+    p["status_bar_bad"] = toward_pole(t["error"], bar_bg, STRONG_MIN)
+    p["status_bar_critical"] = toward_pole(t["error"], bar_bg, STRONG_MIN)
 
     # Fills must stay on the palette's side of the polarity.
     if not light:
@@ -321,10 +333,11 @@ def build(t: dict) -> dict[str, str]:
             if lum(p[k]) < 0.40:
                 p[k] = mix(p[k], bg, 0.5)
 
-    # Selection chip must be distinguishable from the menu surface.
+    # Selection chip must be distinguishable from the menu surface it sits on —
+    # measured against that surface, not the pole.
     if contrast(p["completion_menu_current_bg"], p["completion_menu_bg"]) < CHIP_MIN:
         p["completion_menu_current_bg"] = toward_pole(
-            mix(menu_bg, accent, 0.45), pole, CHIP_MIN)
+            mix(menu_bg, accent, 0.45), p["completion_menu_bg"], CHIP_MIN)
 
     return p
 
@@ -374,9 +387,43 @@ def audit(p: dict[str, str], light: bool) -> list[str]:
     return problems
 
 
-def yaml_for(name: str, t: dict, p: dict[str, str]) -> str:
+def mirror(t: dict) -> dict:
+    """The same identity on the opposite pole.
+
+    The hue is what makes a theme recognisable, so it is carried over rather
+    than replaced: a dark ground becomes the ink of the light variant, and vice
+    versa. Accents are left untouched — `build` re-repairs their contrast
+    against the new pole, which is the one thing that must not be mirrored
+    blindly (a mint that reads on black usually fails on paper).
+    """
+    m = dict(t)
+    # The ground of the mirrored pole is tinted with the theme's ACCENT, not with
+    # its old background: a near-black background has almost no hue to carry over,
+    # which is how a mirrored "Signal Ink" ended up as anonymous #EEEEEE. Themes
+    # that must stay pure (AAA white) set tint=0.
+    tint = t.get("tint", 0.05)
+    if t["light"]:  # light -> dark: bright ground becomes the foreground
+        m["light"] = False
+        m["bg"] = mix("#080A0B", t["accent"], tint)
+        m["fg"] = mix(t["bg"], "#FFFFFF", 0.12)
+        m["title"] = mix(t["bg"], "#FFFFFF", 0.34)
+    else:  # dark -> light: the dark ground is the ink, the paper takes the hue
+        m["light"] = True
+        m["bg"] = mix("#FFFFFF", t["accent"], tint)
+        m["fg"] = mix(t["bg"], "#000000", 0.25)
+        m["title"] = mix(t["bg"], "#000000", 0.55)
+    return m
+
+
+def yaml_for(name: str, t: dict, p: dict[str, str], alt: dict[str, str]) -> str:
     light = t["light"]
     polarity = "light" if light else "dark"
+    # One skin file carries BOTH poles: the desktop app pairs colors/darkColors
+    # for its light-dark-system toggle, and the TUI reads the same overlay for a
+    # light terminal. `background` rides along because it is what tells a
+    # consumer which pole the block is.
+    overlay_key = "dark_colors" if light else "light_colors"
+    overlay = ["background"] + sorted(REQUIRED_KEYS)
     out = [
         f"# OpenAmer {t['label']} — {polarity} theme",
         f"# {t['desc']}",
@@ -388,14 +435,23 @@ def yaml_for(name: str, t: dict, p: dict[str, str]) -> str:
         "colors:",
     ]
     out += [f'  {k}: "{v}"' for k, v in p.items()]
+    out += ["", f"{overlay_key}:"]
+    out += [f'  {k}: "{alt[k]}"' for k in overlay]
+    # A theme may carry its own voice (the signature skin does); everything else
+    # gets the label-derived default.
+    b = t.get("branding") or {}
+    lbl = t["label"]
+    agent_name = b.get("agent_name", f"OpenAmer {lbl}")
+    welcome = b.get("welcome", f"OpenAmer {lbl}")
     out += [
         "",
         "branding:",
-        f'  agent_name: "OpenAmer {t["label"]}"',
+        f'  agent_name: "{agent_name}"',
         f'  prompt_symbol: "{t["prompt_symbol"]}"',
-        f'  welcome: "OpenAmer {t["label"]}"',
-        '  goodbye: "Bis zum nächsten Mal"',
-        '  help_header: "OpenAmer Commands"',
+        f'  response_label: "{b.get("response_label", "")}"',
+        f'  welcome: "{welcome}"',
+        f'  goodbye: "{b.get("goodbye", "Bis zum nächsten Mal")}"',
+        f'  help_header: "{b.get("help_header", "OpenAmer Commands")}"',
         "",
         f'tool_prefix: "{t["tool_prefix"]}"',
         "",
@@ -415,7 +471,10 @@ def main() -> int:
 
     for name, t in THEMES.items():
         p = build(t)
-        problems = audit(p, t["light"])
+        alt = build(mirror(t))
+        # Both poles are shippable or the theme is not: a skin that fails on
+        # paper is exactly the half-finished thing this catalog must not ship.
+        problems = audit(p, t["light"]) + audit(alt, not t["light"])
         report[name] = {
             "label": t["label"], "light": t["light"], "keys": len(p),
             "background": p["background"], "accent": p["ui_accent"],
@@ -428,7 +487,7 @@ def main() -> int:
         if args.write and not problems:
             d = out_dir / f"{name}.yaml"
             d.parent.mkdir(parents=True, exist_ok=True)
-            d.write_text(yaml_for(name, t, p), encoding="utf-8", newline="\n")
+            d.write_text(yaml_for(name, t, p, alt), encoding="utf-8", newline="\n")
 
     if args.report:
         for name, r in report.items():

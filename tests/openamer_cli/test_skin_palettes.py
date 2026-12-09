@@ -125,6 +125,11 @@ def contrast(a: str, b: str) -> float:
 # explicitly NOT wanted; only ship one when a human tuned it.
 LIGHT_AUTHORED = frozenset({"daylight", "warm-lightmode"})
 
+# An overlay carries the opposite pole, so it must be able to declare the one key
+# that says WHICH pole it is: `background`. Without it a consumer (desktop theme
+# converter, TUI) can only guess the polarity from foreground luminance.
+OVERLAY_EXTRA_KEYS = frozenset({"background"})
+
 
 # A `light_colors`/`dark_colors` block is an OVERLAY on `colors`, not a full
 # replacement — a skin may ship a fills-only light overlay (flip the dark navy
@@ -205,7 +210,7 @@ def test_base_palette_contrast_and_polarity(skin, palette, is_light):
 
 @pytest.mark.parametrize(("skin", "block", "palette", "is_light"), OVERLAYS, ids=OVERLAY_IDS)
 def test_overlay_keys_and_fill_polarity(skin, block, palette, is_light):
-    unknown = palette.keys() - REQUIRED_KEYS
+    unknown = palette.keys() - (REQUIRED_KEYS | OVERLAY_EXTRA_KEYS)
     assert not unknown, f"{skin}.{block} has unknown keys: {sorted(unknown)}"
 
     problems = []

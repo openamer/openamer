@@ -48,19 +48,25 @@ def check(path: Path) -> None:
 
     name, colors = str(data.get("name") or ""), data.get("colors") or {}
     light = data.get("light_colors") or {}
+    dark = data.get("dark_colors") or {}
     if not name or len(colors) < 28:
         problems.append(f"{path.name}: name={name!r} keys={len(colors)} (<28)")
         return
 
-    for key, val in list(colors.items()) + list(light.items()):
+    for key, val in list(colors.items()) + list(light.items()) + list(dark.items()):
         if not (isinstance(val, str) and len(val) == 7 and val[0] == "#"
                 and set(val[1:].lower()) <= HEX):
             problems.append(f"{path.name}: {key}={val!r} is not #rrggbb")
 
-    if light:
-        missing, extra = TUI_KEYS - set(light), set(light) - TUI_KEYS
+    # Either pole may ship as the overlay; `background` is allowed on top of the
+    # TUI set because it is what declares which pole the block is.
+    for block_name, block in (("light_colors", light), ("dark_colors", dark)):
+        if not block:
+            continue
+        missing = TUI_KEYS - set(block)
+        extra = set(block) - (TUI_KEYS | {"background"})
         if missing or extra:
-            problems.append(f"{path.name}: light_colors missing={sorted(missing)} extra={sorted(extra)}")
+            problems.append(f"{path.name}: {block_name} missing={sorted(missing)} extra={sorted(extra)}")
 
     # Contrast floors, measured against the surface each role sits on.
     pole = G.LIGHT_POLE if G.lum(colors["background"]) > 0.5 else G.DARK_POLE

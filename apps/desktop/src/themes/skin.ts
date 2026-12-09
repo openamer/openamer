@@ -10,9 +10,13 @@
  * Skins carry terminal-oriented keys (banner/status/completion). We seed the
  * desktop model from the load-bearing few (background, foreground, accent, error)
  * and derive every glass/shadcn surface by mixing toward bg/fg — the same "naive
- * token converter" strategy as the VS Code importer. A skin is single-mode, so
- * both `colors` and `darkColors` get the converted palette; `renderedModeFor`
- * still picks `.dark` from the real background luminance.
+ * token converter" strategy as the VS Code importer.
+ *
+ * A skin can ship BOTH poles: `colors` plus a `light_colors`/`dark_colors`
+ * overlay. When it does, each pole is converted separately and handed over as
+ * the shadcn light/dark pair, so the desktop's light / dark / system toggle
+ * repaints the skin. A skin without an overlay stays single-mode (one palette
+ * in both slots) and `renderedModeFor` still picks `.dark` from luminance.
  */
 
 import type { OpenAmerSkin, SkinColors } from '@openamer/shared/skin'
@@ -40,17 +44,13 @@ const pick = (colors: SkinColors, keys: string[], backdrop: string): string | nu
 const titleCase = (name: string): string => name.charAt(0).toUpperCase() + name.slice(1)
 
 /**
- * Convert a resolved skin into a `DesktopTheme`, or null when it carries no
- * usable colors (so a broken/empty skin never registers junk).
+ * Derive one shadcn palette from a single flat token set (one pole).
+ *
+ * Called once per pole: `colors` is the pole the skin was authored on, the
+ * overlay is the opposite one. Deriving both through the same function is what
+ * keeps a light variant as carefully contrasted as the dark original.
  */
-export function skinToDesktopTheme(skin: OpenAmerSkin): DesktopTheme | null {
-  const name = (skin.name ?? '').trim()
-  const colors = skin.colors
-
-  if (!name || !colors || typeof colors !== 'object') {
-    return null
-  }
-
+function paletteFrom(colors: SkinColors): DesktopThemeColors {
   // Background is the backdrop every other token flattens alpha over. Skins are
   // terminal-first so most only tint chrome — `status_bar_bg` is the closest
   // thing to an app surface; `background` is the explicit opt-in for GUI authors.
@@ -105,13 +105,38 @@ export function skinToDesktopTheme(skin: OpenAmerSkin): DesktopTheme | null {
     userBubbleBorder: border
   }
 
+  return palette
+}
+
+/**
+ * Convert a resolved skin into a `DesktopTheme`, or null when it carries no
+ * usable colors (so a broken/empty skin never registers junk).
+ *
+ * A skin carries BOTH poles: `colors` is the pole it was authored on, and
+ * `light_colors` / `dark_colors` hold the opposite one. They are handed to
+ * shadcn as `colors` (light set) and `darkColors` (dark set) — that pairing is
+ * what makes the light / dark / system toggle actually repaint a skin instead
+ * of no-op'ing. A skin with no overlay keeps the old single-mode behavior: one
+ * palette in both slots.
+ */
+export function skinToDesktopTheme(skin: OpenAmerSkin): DesktopTheme | null {
+  const name = (skin.name ?? '').trim()
+  const colors = skin.colors
+
+  if (!name || !colors || typeof colors !== 'object') {
+    return null
+  }
+
+  const base = paletteFrom(colors)
+  const baseIsDark = luminance(base.background) < 0.4
+  const overlay = (baseIsDark ? skin.light_colors : skin.dark_colors) ?? {}
+  const other = Object.keys(overlay).length > 0 ? paletteFrom({ ...colors, ...overlay }) : null
+
   return {
     name,
     label: titleCase(name),
     description: 'OpenAmer skin',
-    // Single palette in both slots: a skin is one-mode, so the light/dark toggle
-    // shouldn't invert it. renderedModeFor still paints `.dark` from luminance.
-    colors: palette,
-    darkColors: palette
+    colors: baseIsDark ? (other ?? base) : base,
+    darkColors: baseIsDark ? base : (other ?? base)
   }
 }

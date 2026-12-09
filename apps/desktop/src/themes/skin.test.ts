@@ -18,8 +18,35 @@ describe('skinToDesktopTheme', () => {
     expect(theme.name).toBe('neon')
     expect(theme.colors.ring).toBe(theme.colors.primary)
     expect(theme.colors.midground).toBe(theme.colors.primary)
-    // A skin is single-mode: the light/dark toggle must not invert it.
+    // No overlay ⇒ single-mode: the light/dark toggle must not invert it.
     expect(theme.colors).toBe(theme.darkColors)
+  })
+
+  it('pairs both poles when the skin carries an overlay', () => {
+    // A dark-authored skin with a hand-tuned light pole.
+    const theme = skinToDesktopTheme({
+      name: 'both',
+      colors: { background: '#0a0a0c', banner_text: '#e8e8ee', ui_accent: '#5be7a9', banner_dim: '#6e8579' },
+      light_colors: { background: '#f7fefb', banner_text: '#16211c', ui_accent: '#0b8f5f', banner_dim: '#5a6e63' }
+    })!
+
+    // shadcn pairing: `colors` is the light set, `darkColors` the dark set.
+    expect(luminance(theme.colors.background)).toBeGreaterThan(0.5)
+    expect(luminance(theme.darkColors.background)).toBeLessThan(0.2)
+    expect(theme.colors).not.toBe(theme.darkColors)
+    // Both poles are converted, not copied: each keeps its own foreground.
+    expect(theme.colors.foreground).not.toBe(theme.darkColors.foreground)
+  })
+
+  it('mirrors a light-authored skin into the dark slot', () => {
+    const theme = skinToDesktopTheme({
+      name: 'lightFirst',
+      colors: { background: '#fbf8f2', banner_text: '#2e2619', ui_accent: '#3546d6' },
+      dark_colors: { background: '#0a0d15', banner_text: '#e6e8ef', ui_accent: '#8ea2ff' }
+    })!
+
+    expect(luminance(theme.colors.background)).toBeGreaterThan(0.5)
+    expect(luminance(theme.darkColors.background)).toBeLessThan(0.2)
   })
 
   it('seeds the background from status_bar_bg when none is explicit', () => {
