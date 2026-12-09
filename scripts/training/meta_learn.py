@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Meta-Learning — the system learns HOW IT LEARNS (Stage 4).
+"""Meta-Learning - the system learns HOW IT LEARNS (Stage 4).
 
 Measures after every training cycle which strategy worked best and adapts:
   A. Dynamic learning rate: tracks loss-drop per rate, adjusts
@@ -8,7 +8,7 @@ Measures after every training cycle which strategy worked best and adapts:
      and led to solutions; prioritizes them in replay
   D. Error-pattern learning: which error types recur, weight training
 
-State file: meta_state.json — everything measured, nothing guessed.
+State file: meta_state.json - everything measured, nothing guessed.
 Feeds lessons into: meta_lessons.jsonl (the system's self-knowledge).
 """
 import os
@@ -71,15 +71,15 @@ def measure_and_adjust_lr(loss_before, loss_after):
     s["lr_history"] = s["lr_history"][-20:]
 
     # adaptation rule (simple bandit):
-    #   drop < 0.01 → too slow, increase lr by 20%
-    #   drop > 1.0  → too fast/unstable, decrease lr by 20%
+    #   drop < 0.01 -> too slow, increase lr by 20%
+    #   drop > 1.0  -> too fast/unstable, decrease lr by 20%
     #   else keep
     if drop < 0.01 and lr < 1e-3:
         s["current_lr"] = round(lr * 1.2, 6)
-        log_lesson(f"Learning rate too slow (drop {drop:.4f}) → increased to {s['current_lr']}")
+        log_lesson(f"Learning rate too slow (drop {drop:.4f}) -> increased to {s['current_lr']}")
     elif drop > 1.0 and lr > 5e-5:
         s["current_lr"] = round(lr * 0.8, 6)
-        log_lesson(f"Learning rate too fast/unstable (drop {drop:.4f}) → decreased to {s['current_lr']}")
+        log_lesson(f"Learning rate too fast/unstable (drop {drop:.4f}) -> decreased to {s['current_lr']}")
     else:
         log_lesson(f"Learning rate {lr} is in the sweet spot (drop {drop:.4f})")
 
@@ -106,13 +106,13 @@ def choose_strategy():
         s["exploration_bias"] = 0.0
         save_state(s)
         forced = "fresh" if fresh["uses"] <= replay["uses"] else "replay"
-        return forced, (f"exploration_bias honoured — forcing underused '{forced}' "
+        return forced, (f"exploration_bias honoured - forcing underused '{forced}' "
                         f"(replay={replay['uses']}, fresh={fresh['uses']}); bias cleared")
 
     # need at least 3 measurements each; default to balanced random
     if replay["uses"] < 3 or fresh["uses"] < 3:
         choice = random.choice(["replay", "fresh"])
-        return choice, "not enough data yet — exploring"
+        return choice, "not enough data yet - exploring"
 
     # choose the strategy with higher avg drop (= more effective learning)
     if replay["avg_drop"] > fresh["avg_drop"] * 1.1:
@@ -121,7 +121,7 @@ def choose_strategy():
         return "fresh", f"fresh measured better ({fresh['avg_drop']:.3f} vs {replay['avg_drop']:.3f})"
     else:
         choice = random.choice(["replay", "fresh"])
-        return choice, "both similar — exploring"
+        return choice, "both similar - exploring"
 
 def record_strategy_result(strategy, drop):
     s = load_state()
@@ -174,19 +174,34 @@ def track_error_pattern(error_type, trained_against=False):
     ratio = ep["trained_against"] / max(ep["count"], 1)
     if ep["count"] >= 5 and ratio < 0.3:
         log_lesson(f"Error pattern '{error_type}' recurs ({ep['count']}x) "
-                   f"but only {ratio:.0%} trained against — prioritize in next replay")
+                   f"but only {ratio:.0%} trained against - prioritize in next replay")
     save_state(s)
 
 # ---- Main cycle: called after each online-learning cycle ----
 
-def meta_cycle(loss_before=None, loss_after=None):
-    """Run one meta-learning cycle. Called by online_learning after mini-steps."""
+def meta_cycle(loss_before=None, loss_after=None, strategy_used=None):
+    """Run one meta-learning cycle. Called by online_learning after mini-steps.
+
+    ``strategy_used`` is the strategy that actually ran for the measurement
+    being reported ("replay" = trained on re-injected old episodes, "fresh" =
+    trained on newly collected examples). When it is given, the measured drop is
+    recorded against it - the only honest writer of strategy_stats. Without it,
+    record_strategy_result had zero callers: the use counts froze,
+    choose_strategy() never left its "not enough data yet" branch, and
+    knowledge_to_action's meta-RL experiment re-wrote the same lesson on every
+    cycle. The caller knows the strategy; meta_learn only measures. Passing
+    nothing records nothing (no invented attribution).
+    """
     actions = []
+    drop = None
 
     # A: adjust LR if we have measurements
     if loss_before is not None and loss_after is not None:
         new_lr, drop = measure_and_adjust_lr(loss_before, loss_after)
         actions.append(f"lr adjusted to {new_lr} (drop {drop:.4f})")
+        if strategy_used:
+            record_strategy_result(strategy_used, round(drop, 4))
+            actions.append(f"recorded '{strategy_used}' result (drop {drop:.4f})")
 
     # B: choose strategy for next cycle
     strategy, why = choose_strategy()

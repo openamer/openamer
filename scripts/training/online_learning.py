@@ -35,6 +35,17 @@ LIVE_SWAP_TIMEOUT = 120
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import buffer_store  # single source of truth for buffer writes + cap
 
+# A meta-learning lesson containing a non-ASCII arrow (U+2192) killed the
+# whole meta path on 09.12.2026: this daemon's stdout is a redirected file in
+# the ANSI code page, the UnicodeEncodeError propagated out of meta_learn, and
+# the try/except below logged "meta-learn skip" while strategy_stats stayed
+# frozen for months. Console encoding must never decide whether it learns.
+try:
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 MINI_STEP_SCRIPT = T / "mini_step.py"          # trains 1-2 steps on a few examples
 STEPS_PER_CYCLE = 3                             # examples per mini-step
 CYCLE_SECONDS = 300  # every 5 min
@@ -127,6 +138,8 @@ def loop():
           f"replay-mode=on", flush=True)
     steps_since_swap = 0
     while True:
+        cycle_losses = []
+        used_replay = False
         try:
             new = collect_new()
             if new:
@@ -162,6 +175,7 @@ def loop():
                         for rec in picks:
                             buffer_store.append(rec.get("u", ""), rec.get("a", ""),
                                                 buffer=str(BUFFER))
+                        used_replay = bool(picks)
                         print(f"[online-learning] replay: +{len(picks)} old episodes re-injected "
                               f"(buffer={buffer_store.count(str(BUFFER))})", flush=True)
                 except Exception as e:
@@ -170,10 +184,21 @@ def loop():
                 res = mini_step()
                 steps_since_swap += 1
                 print(f"[online-learning] mini-step {i+1}/{STEPS_PER_CYCLE}: {res}", flush=True)
+                if isinstance(res, dict) and isinstance(res.get("avg_loss"), (int, float)):
+                    cycle_losses.append(float(res["avg_loss"]))
             # META-LEARNING: measure and adapt how we learn (Stage 4)
+            # The measurement has to be handed over, otherwise meta_learn can
+            # only report "not enough data yet" forever: this call used to pass
+            # nothing, so no LR was ever measured and no strategy result was ever
+            # recorded (half of meta_state's counters were dead).
             try:
                 import meta_learn
-                meta_learn.meta_cycle()
+                if len(cycle_losses) >= 2:
+                    meta_learn.meta_cycle(
+                        cycle_losses[0], cycle_losses[-1],
+                        strategy_used="replay" if used_replay else "fresh")
+                else:
+                    meta_learn.meta_cycle()
             except Exception as me:
                 print(f"[online-learning] meta-learn skip: {me}", flush=True)
             # cross-domain transfer: skeletonize 1 episode per cycle (best-effort)

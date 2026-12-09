@@ -544,6 +544,33 @@ def experiment_meta_insight():
     strategies = s.get("strategy_stats", {})
     replay_uses = strategies.get("replay", {}).get("uses", 0)
     fresh_uses = strategies.get("fresh", {}).get("uses", 0)
+
+    # STALL GUARD (09.12.2026): strategy_stats.uses is written only by
+    # meta_learn.record_strategy_result, which had zero callers - so the counts
+    # were frozen, the condition below was permanently true, and this branch
+    # re-wrote the identical "wrote exploration_bias" lesson every cycle (62 of
+    # 71 rows in meta_lessons.jsonl were that one string). The bias was consumed
+    # and cleared by choose_strategy() while the forced strategy was never
+    # recorded, so the loop could not converge: a heartbeat reported as learning.
+    # Refuse to repeat a claim already made and name the cause instead.
+    _sig = f"replay={replay_uses} vs fresh={fresh_uses} uses"
+    _seen = 0
+    try:
+        with open(os.path.join(T, "meta_lessons.jsonl"), encoding="utf-8") as _fh:
+            for _ln in _fh:
+                if _sig in _ln:
+                    _seen += 1
+    except OSError:
+        pass
+    if _seen >= 3:
+        return {"action": "meta-RL: stalled - no bias written",
+                "result": (f"STALLED: '{_sig}' unchanged across {_seen} identical "
+                           f"lessons; strategy_stats has no live writer, so forcing "
+                           f"the underused strategy can never add uses - root cause "
+                           f"sits in meta_learn.record_strategy_result, not a new "
+                           f"insight"),
+                "measurable": False}
+
     if replay_uses < 5 or fresh_uses < 5:
         underused = "fresh" if fresh_uses < replay_uses else "replay"
         s["exploration_bias"] = 1.0
