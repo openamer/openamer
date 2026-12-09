@@ -40,9 +40,13 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
-          # Keep the ambient GITHUB_TOKEN so daily-release.py's `git push`
-          # (version bump commit + release tag) is authenticated.
-          token: ${{ secrets.GITHUB_TOKEN }}
+          # A token-authored push does NOT trigger workflows: GitHub parks the
+          # resulting CI run in `action_required`, so the release gate can never
+          # see a passing run and the installer jobs are skipped. That is how
+          # v261206 and v261208 shipped with zero assets. Use a PAT when the
+          # secret exists so the push is authored by a real user; fall back to
+          # the built-in token so the job still runs without it.
+          token: ${{ secrets.RELEASE_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Configure git identity
         run: |
@@ -55,7 +59,7 @@ jobs:
       - name: Run daily release
         id: release
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.RELEASE_TOKEN || secrets.GITHUB_TOKEN }}
         run: |
           python scripts/daily-release.py --publish
           # Emit the tag for the downstream installer job. daily-release.py
@@ -106,7 +110,10 @@ jobs:
 
       - name: Require CI to have verified the tagged commit
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Must be a PAT: this step dispatches ci.yml, and a dispatch made with
+          # GITHUB_TOKEN is itself parked in `action_required`, so the gate would
+          # give up while holding a run that can never pass.
+          GH_TOKEN: ${{ secrets.RELEASE_TOKEN || secrets.GITHUB_TOKEN }}
         run: |
           python scripts/verify-release-source.py \
             --repo "${{ github.repository }}" \
