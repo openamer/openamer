@@ -165,7 +165,7 @@ fal = ["fal-client==0.13.1"]
 # `openamer update` re-broke the whole 186-language media pipeline silently,
 # because the media scheduler runs from venv_video while PYTHONPATH points that
 # interpreter at this venv's site-packages. Do not pin below 7.4.2.
-edge-tts = ["edge-tts>=7.4.2"]
+edge-tts = ["edge-tts>=7.4.2,<8"]
 modal = ["modal==1.3.4"]
 daytona = ["daytona==0.155.0"]
 hindsight = ["hindsight-client==0.6.1"]
