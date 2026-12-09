@@ -405,6 +405,12 @@ _LABEL_OVERRIDES: Dict[str, str] = {
     "bedrock": "AWS Bedrock",
     "vertex": "Google Vertex AI",
     "ollama-cloud": "Ollama Cloud",
+    # Pinned, not left to the models.dev catalogue: that catalogue is an
+    # external input we do not control, and it renamed this provider to
+    # "SpaceXSI" overnight, which turned a display-label test red on main.
+    # A display name is a product decision, so it belongs here next to
+    # every other override.
+    "xai": "xAI",
     "xai-oauth": "xAI Grok OAuth (SuperGrok / Premium+)",
 }
 
