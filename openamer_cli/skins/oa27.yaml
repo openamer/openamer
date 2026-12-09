@@ -1,0 +1,100 @@
+# OpenAmer 2027 — "Signal Ink"
+# Quiet futurism: an ink base with a green undertone instead of pure black,
+# ONE high-chroma signal accent (acid mint), plasma violet reserved for
+# reasoning, solar amber as the only warm light. No neon, no gradients.
+# Authored 2026-12 for the 2027 look.
+
+name: oa27
+description: OpenAmer 2027 - Signal Ink, acid mint on deep ink
+
+colors:
+  # Base surface: ink with a green undertone. Pure black ages badly on OLED
+  # and kills depth; this keeps the surface feeling lit from inside.
+  background: "#070B0A"
+
+  # The single signal accent. Everything interactive reads in this color.
+  ui_accent: "#5BE7A9"
+  banner_accent: "#5BE7A9"
+  ui_tool: "#00E5A0"
+  spinner: "#5BE7A9"
+  input_rule: "#5BE7A9"
+
+  # Text hierarchy — warm-neutral, never pure white (glare at night).
+  banner_title: "#F2FBF6"
+  banner_text: "#DCEAE3"
+  ui_text: "#DCEAE3"
+  ui_label: "#7DF0BE"
+  ui_primary: "#F2FBF6"
+  banner_dim: "#6E8579"
+
+  # Structure: hairlines, not frames.
+  banner_border: "#3F6659"
+  ui_border: "#3F6659"
+  session_border: "#3F6659"
+  response_border: "#3F6659"
+
+  # Reasoning reads in a different temperature than output — plasma violet.
+  ui_thinking: "#A78BFA"
+
+  # Semantic status.
+  ui_ok: "#46D68F"
+  ui_warn: "#FFB86B"
+  ui_error: "#FF6B6B"
+
+  # CLI / TUI chrome.
+  prompt: "#DCEAE3"
+  shell_dollar: "#6FE3B0"
+  status_bar_bg: "#0D1512"
+  status_bar_text: "#DCEAE3"
+  status_bar_strong: "#5BE7A9"
+  status_bar_dim: "#4E6357"
+  status_bar_good: "#46D68F"
+  status_bar_warn: "#FFB86B"
+  status_bar_bad: "#FF8A5B"
+  status_bar_critical: "#FF6B6B"
+  voice_status_bg: "#0D1512"
+  session_label: "#7DF0BE"
+  selection_bg: "#14261F"
+
+  # Completion menu.
+  completion_menu_bg: "#0D1512"
+  completion_menu_current_bg: "#17352A"
+  completion_menu_meta_bg: "#070B0A"
+  completion_menu_meta_current_bg: "#17352A"
+
+  # Diffs.
+  diff_added: "#0E2A1C"
+  diff_removed: "#2A1517"
+  diff_added_word: "#3FD68A"
+  diff_removed_word: "#FF6B6B"
+
+  # Code syntax.
+  syntax_string: "#9BEFC4"
+  syntax_number: "#FFCF8B"
+  syntax_keyword: "#A78BFA"
+  syntax_comment: "#5E7367"
+
+branding:
+  agent_name: "OpenAmer 2027"
+  prompt_symbol: "❯"
+  response_label: " ✦ OpenAmer 2027 "
+  welcome: "OpenAmer 2027 — Signal Ink"
+  goodbye: "Bis zum nächsten Mal"
+  help_header: "❯ OpenAmer 2027 — Commands"
+
+spinner:
+  waiting_faces:
+    - "(◌)"
+    - "(◍)"
+    - "(◉)"
+  thinking_faces:
+    - "(∴)"
+    - "(∵)"
+    - "(⌁)"
+  thinking_verbs:
+    - "prueft"
+    - "verknuepft"
+    - "baut"
+    - "denkt"
+
+tool_prefix: "▏"

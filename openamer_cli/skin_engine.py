@@ -813,6 +813,46 @@ def _mapping_or_empty(value: Any, *, section: str, skin_name: str) -> Dict[str, 
     return {}
 
 
+# ---------------------------------------------------------------------------
+# Packaged built-in skins: YAML shipped beside this module.
+#
+# Built-ins used to exist only in the dict above, so a curated theme reached
+# exactly one machine — the one that authored it. Themes shipped as data land
+# in ``openamer_cli/skins/*.yaml`` instead: every install resolves them, and
+# adding one is a file rather than a patch to this module.
+# ---------------------------------------------------------------------------
+_BUILTIN_SKIN_YAML_DIR = Path(__file__).resolve().parent / "skins"
+
+
+def _load_packaged_builtin_skins() -> Dict[str, Dict[str, Any]]:
+    """Read ``openamer_cli/skins/*.yaml`` into the built-in registry.
+
+    A file whose ``name`` collides with a dict-defined built-in is skipped, so
+    the hand-tuned core palettes stay authoritative. Unreadable files are
+    ignored rather than fatal — a bad theme must never break startup.
+    """
+    found: Dict[str, Dict[str, Any]] = {}
+    if not _BUILTIN_SKIN_YAML_DIR.is_dir():
+        return found
+
+    for path in sorted(_BUILTIN_SKIN_YAML_DIR.glob("*.yaml")):
+        try:
+            data = _load_skin_from_yaml(path)
+        except Exception:  # noqa: BLE001 - never let a theme break import
+            logger.warning("Skipping unreadable packaged skin: %s", path.name)
+            continue
+        if not data:
+            continue
+        name = str(data.get("name") or path.stem).strip()
+        if name and name not in _BUILTIN_SKINS and name not in found:
+            found[name] = data
+
+    return found
+
+
+_BUILTIN_SKINS.update(_load_packaged_builtin_skins())
+
+
 def _build_skin_config(data: Dict[str, Any]) -> SkinConfig:
     """Build a SkinConfig from a raw dict (built-in or loaded from YAML)."""
     # Start with default values as base for missing keys
