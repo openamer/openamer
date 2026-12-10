@@ -241,7 +241,8 @@ def test_tick_records_the_stand_and_flags_dead_processes(led, tmp_path):
     if state["processes"][pattern] < 0:
         pytest.skip("process probe returned unknown; dead/alive is not determined")
     assert state["dead_processes"] == [pattern]
-    assert json.loads((tmp_path / "lifecycle" / "last_tick.json").read_text())["tick_utc"]
+    tick = tmp_path / "lifecycle" / "last_tick.json"
+    assert json.loads(tick.read_text(encoding="utf-8"))["tick_utc"]
 
 
 def test_cli_reports_the_plan(tmp_path):

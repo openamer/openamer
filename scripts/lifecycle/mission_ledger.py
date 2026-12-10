@@ -439,7 +439,7 @@ def _count_processes(pattern: str) -> int:
                 data = [data]
             return sum(1 for d in data if not _is_observer(d.get("CommandLine")))
         out = subprocess.run(["pgrep", "-fc", pattern], capture_output=True, text=True,
-                             timeout=10)
+                             encoding="utf-8", errors="replace", timeout=10)
         return int((out.stdout or "0").strip() or 0)
     except Exception:
         return -1  # unknown, never "0" by accident
