@@ -16,7 +16,7 @@ When a task needs deeper analysis, memory of past experiences, internet research
 | Capability | Command | When to use |
 |---|---|---|
 | Recursive reasoning | `python $OPENAMER_HOME/scripts/training/reasoning_loop.py ask "<q>"` | Complex analysis |
-| Episodic memory | `python $OPENAMER_HOME/scripts/training/longterm_memory.py query "<q>"` | Recall past solutions |
+| Episodic memory | `python $OPENAMER_HOME/scripts/longterm_memory.py query "<q>"` | Recall past solutions |
 | Internet learning | `python $OPENAMER_HOME/scripts/training/internet_learner.py --once` | Learn something new |
 | World-model prediction | read `$OPENAMER_HOME/memory/world_model.jsonl` | Anticipate outcomes |
 | Self-improvement | `python $OPENAMER_HOME/scripts/training/self_improve.py` | Improve your own code |

@@ -105,7 +105,33 @@ def insight_is_substantial(title: str, body: str) -> bool:
         return False
     if b.casefold() == (title or "").strip().casefold():
         return False
+    if title_looks_clipped(title):
+        return False
     return True
+
+
+def title_looks_clipped(title: str) -> bool:
+    """True when a title ends inside a word.
+
+    A legacy writer cut titles at exactly 60 chars with no word boundary, so
+    "Research self-improvement and self-reflection loops in AI agents" shipped
+    as "...in AI ag". Asking "Share a lesson you learned: ...in AI ag" teaches
+    the student to answer a broken question. Such rows are skipped and counted
+    rather than trained on. Measured 2026-12-09: 103 of 344 mesh titles.
+    """
+    t = (title or "").strip()
+    if not t:
+        return False
+    # a title ending on a bare separator was cut there, whatever its length
+    if t.endswith(("-", "\u2014", "\u2013")):
+        return True
+    if len(t) < 50:
+        return False
+    if t.endswith((".", "?", "!", ":", ";", ")", "]", "}", "`", "\u2026", "'", '"')):
+        return False
+    # a fragment: the legacy cut left a stub like "ag", "mo", "th".
+    # 4 is deliberate -- 6 caught real words ("agents") and rejected good rows.
+    return len(t.split()[-1]) <= 4
 
 
 def insight_records(memory_path: Path, stats: dict | None = None) -> Iterator[Record]:
@@ -117,7 +143,7 @@ def insight_records(memory_path: Path, stats: dict | None = None) -> Iterator[Re
     """
     if not memory_path.exists():
         return
-    pat = re.compile(r"^#mesh:([^:]+):\s*(.+?)\s*(?:[—–-]{1,2})\s*(.*)$")
+    pat = re.compile(r"^#mesh:([^:]+):\s*(.+?)\s*[\u2014\u2013]\s*(.*)$")
     for line in memory_path.read_text(encoding="utf-8", errors="replace").splitlines():
         m = pat.match(line.strip())
         if not m:

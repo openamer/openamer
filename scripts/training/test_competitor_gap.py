@@ -445,6 +445,61 @@ def test_capability_row_mentioning_a_phase_timeline_still_maps():
         kta.T = old
 
 
+def test_code_snippet_is_named_a_snippet_not_a_lexicon_gap():
+    """The 09.12.26 case: a DOCS CODE SAMPLE reported as a lexicon gap.
+
+    The row is a constructor call with its arguments inside braces -- it names
+    no capability, so growing the lexicon for it would map source code onto a
+    capability. Measured over the 27 competitor rows the function reads (scoring
+    `a` only): the constructor-call predicate trips 1/27 and that row IS this
+    signal -> 0 mis-maps. The signal is still quoted verbatim.
+    """
+    old = kta.T
+    try:
+        kta.T = _tmp_env([
+            ("What new agent architectures are trending on GitHub?",
+             "Agent = new Agent({  name: \"Translator Agent\",  instructions: "
+             "\"Translate English text to German\",  model: "
+             "\"openai/gpt-6-luna\",});const result = await supervisorAgent."),
+        ], tool_server_src=FAKE_TOOL_SERVER)
+        r = kta.experiment_competitor_gap()
+        assert r["measurable"] is True, r
+        assert "code snippet" in r["identified_gap"], r["identified_gap"]
+        assert "NOT mappable" in r["result"], r["result"]
+        assert "not a lexicon gap" in r["result"], r["result"]
+        assert "extraction-side gap" in r["result"], r["result"]
+        assert "grow the capability lexicon" not in r["proposed_fix"], r["proposed_fix"]
+        assert "Translator Agent" in r["insight_analyzed"], r["insight_analyzed"]
+        assert r["signal_candidates"] == 1, r
+    finally:
+        kta.T = old
+
+
+def test_capability_row_containing_a_code_call_still_maps():
+    """Guard the ORDERING: the lexicon runs BEFORE the code-snippet predicate.
+
+    A genuine capability sentence that ALSO shows a constructor call must keep
+    mapping -- otherwise the predicate would swallow content. This row trips
+    the snippet predicate (`new Agent({`) AND carries a lexicon token
+    (`sandbox`), so it fails if the predicate is checked first. Same invariant
+    the cost-, status- and incident-ordering tests pin, for the same reason.
+    """
+    old = kta.T
+    try:
+        kta.T = _tmp_env([
+            ("Competitor intelligence: new agent SDK features",
+             "Sandboxed execution via const a = new Agent({ sandbox: true }); "
+             "runs every tool call in an isolated container."),
+        ], tool_server_src=FAKE_TOOL_SERVER)
+        r = kta.experiment_competitor_gap()
+        assert r["measurable"] is True, r
+        assert "code snippet" not in r["identified_gap"], r["identified_gap"]
+        assert "NOT mappable" not in r["result"], r["result"]
+        assert "sandboxed execution" in r["identified_gap"], r["identified_gap"]
+    finally:
+        kta.T = old
+
+
 if __name__ == "__main__":
     fails = 0
     for name, fn in sorted(globals().items()):

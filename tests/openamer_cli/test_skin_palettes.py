@@ -125,6 +125,11 @@ def contrast(a: str, b: str) -> float:
 # explicitly NOT wanted; only ship one when a human tuned it.
 LIGHT_AUTHORED = frozenset({"daylight", "warm-lightmode"})
 
+# An overlay carries the opposite pole, so it must be able to declare the one key
+# that says WHICH pole it is: `background`. Without it a consumer (desktop theme
+# converter, TUI) can only guess the polarity from foreground luminance.
+OVERLAY_EXTRA_KEYS = frozenset({"background"})
+
 
 # A `light_colors`/`dark_colors` block is an OVERLAY on `colors`, not a full
 # replacement — a skin may ship a fills-only light overlay (flip the dark navy
@@ -133,9 +138,21 @@ LIGHT_AUTHORED = frozenset({"daylight", "warm-lightmode"})
 # completeness + full foreground-contrast contract; overlays are audited for
 # valid keys and fill polarity only.
 def _base_palettes():
-    """Yield (skin, palette, is_light) for every built-in's base `colors`."""
+    """Yield (skin, palette, is_light) for every built-in's base `colors`.
+
+    Polarity is read off the palette's own `background` brightness instead of a
+    hand-maintained name frozenset: a light-authored theme that arrives as data
+    (``openamer_cli/skins/*.yaml``) must be audited as light without anyone
+    remembering to extend a list. LIGHT_AUTHORED stays as an explicit override
+    for palettes that render light without declaring a background.
+    """
     for name, skin in _BUILTIN_SKINS.items():
-        yield name, skin.get("colors", {}), name in LIGHT_AUTHORED
+        palette = skin.get("colors") or {}
+        is_light = name in LIGHT_AUTHORED
+        background = str(palette.get("background") or "")
+        if not is_light and len(background) == 7 and background.startswith("#"):
+            is_light = luminance(background) > 0.5
+        yield name, palette, is_light
 
 
 def _overlays():
@@ -193,7 +210,7 @@ def test_base_palette_contrast_and_polarity(skin, palette, is_light):
 
 @pytest.mark.parametrize(("skin", "block", "palette", "is_light"), OVERLAYS, ids=OVERLAY_IDS)
 def test_overlay_keys_and_fill_polarity(skin, block, palette, is_light):
-    unknown = palette.keys() - REQUIRED_KEYS
+    unknown = palette.keys() - (REQUIRED_KEYS | OVERLAY_EXTRA_KEYS)
     assert not unknown, f"{skin}.{block} has unknown keys: {sorted(unknown)}"
 
     problems = []

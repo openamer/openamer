@@ -120,6 +120,23 @@ def yaml_load(content: str):
 # ── Frontmatter parsing ──────────────────────────────────────────────────
 
 
+def _skip_leading_comments(content: str) -> str:
+    """Return ``content`` with leading blank lines and HTML comments removed.
+
+    Imported skills record provenance as ``<!-- ... -->`` blocks above the
+    YAML fence. Only a run of comments and whitespace at the very start is
+    skipped -- text after the first non-comment, non-blank line stops the scan,
+    so a document that merely mentions ``---`` in its prose is unaffected.
+    """
+    rest = content.lstrip("\r\n \t")
+    while rest.startswith("<!--"):
+        close = rest.find("-->")
+        if close == -1:
+            return content  # unterminated comment: leave the file alone
+        rest = rest[close + 3:].lstrip("\r\n \t")
+    return rest
+
+
 def parse_frontmatter(content: str) -> Tuple[Dict[str, Any], str]:
     """Parse YAML frontmatter from a markdown string.
 
@@ -145,7 +162,14 @@ def parse_frontmatter(content: str) -> Tuple[Dict[str, Any], str]:
     body = content
 
     if not content.startswith("---"):
-        return frontmatter, body
+        # Imported skills carry provenance as HTML comments above the fence.
+        # The importer writes them (see scripts/skill_import.py), so a fence
+        # that is not at byte 0 is a normal shape, not a corrupt file. Skip
+        # leading blank lines and HTML comments; if a fence follows, parse it.
+        stripped = _skip_leading_comments(content)
+        if not stripped.startswith("---"):
+            return frontmatter, body
+        content = stripped
 
     end_match = re.search(r"\n---\s*\n", content[3:])
     if not end_match:

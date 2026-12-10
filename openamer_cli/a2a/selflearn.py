@@ -21,6 +21,24 @@ from typing import Callable, Optional
 from openamer_cli.a2a.meshlearn import Insight, publish, adopt
 
 
+def _clip_title(text: str, width: int = 60) -> str:
+    """Shorten a title at a word boundary, never mid-word.
+
+    Measured 2026-12-09: 233 of 237 mesh titles ended mid-word ("...in AI ag",
+    "...and openamer computer-") because this used a hard `title[:60]`. The
+    training set then asked "Share a lesson you learned: Research self" and
+    pushed "...improvement and self-reflection..." into the answer turn.
+    """
+    t = " ".join((text or "").split())
+    if len(t) <= width:
+        return t
+    cut = t[:width]
+    sp = cut.rfind(" ")
+    if sp >= width // 3:
+        cut = cut[:sp]
+    return cut.rstrip(" ,;:-\u2014\u2013") + "\u2026"
+
+
 def auto_learn(
     *,
     identity_store,
@@ -50,7 +68,7 @@ def auto_learn(
         # Deterministic fallback so `auto` works offline in tests.
         title = title or "Learned from task"
         body = learn_from.strip()[:300] or "(no text)"
-        title = title[:60]
+        title = _clip_title(title, 60)
     if not body:
         return {"ok": False, "error": "empty distillation"}
 

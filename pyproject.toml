@@ -350,6 +350,12 @@ include = ["agent", "agent.*", "tools", "tools.*", "openamer_cli", "openamer_cli
 # in gateway/status_phrases.py and gateway/run.py.
 gateway = ["assets/**/*"]
 
+# The curated theme catalog ships as data: openamer_cli/skins/*.yaml is read by
+# _load_packaged_builtin_skins() in skin_engine.py. Without this entry a packaged
+# install silently loses those themes and falls back to the 9 palettes hardcoded
+# in the module, so the catalog would only exist on the authoring machine.
+openamer_cli = ["skins/*.yaml"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 markers = [

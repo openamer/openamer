@@ -461,6 +461,31 @@ def experiment_competitor_gap():
         r"\bphase\s*\d+\b[^()]{0,40}\(\s*\d{4}\s*[-\u2013\u2014]\s*(?:\d{4}|now)\s*\)",
         re.I)
     is_project_status = bool(_PHASE.search(signal))
+    # --- the latest row may be a CODE SNIPPET, not a capability --------------
+    # Grown from a REAL signal (09.12.26): the competitor pipeline landed
+    #   "Agent = new Agent({  name: "Translator Agent",  instructions:
+    #    "Translate English text to German",  model: "openai/gpt-6-luna",});
+    #    const result = await supervisorAgent."
+    # That is a DOCS CODE SAMPLE -- a constructor call with prose inside string
+    # literals -- so the lexicon having no token for it is CORRECT. It is not a
+    # headline (echo 0.00 against its own question, so the discriminator above
+    # leaves it alone), not a cost datapoint (no currency amounts), not a status
+    # log (no dated phases) and not an incident (no destructive outcome).
+    # Measured over the 27 competitor rows this function reads (scoring `a` only,
+    # which is all `signal` ever is): the constructor-call predicate trips 1/27
+    # and that row IS this signal -> 0 mis-maps onto capability rows. Broader
+    # candidates rejected, all measured: bare code keywords
+    # (const/let/var/function/return/await/async/class) 1/27 but it is the same
+    # row via `await`, i.e. no extra reach and a much wider mis-map surface once
+    # prose says "return" or "class"; `import_stmt` 0/27, `any_arrow_fn` 0/27,
+    # `js_assign_new` 0/27 (the row assigns `Agent` directly, without const/let).
+    # Requiring the BRACE after the call paren is what makes it a snippet rather
+    # than prose that merely names a constructor.
+    # Checked AFTER the lexicon, exactly like the cost/status/incident
+    # predicates: a capability sentence that also shows a call still reaches the
+    # lexicon first (pinned by the ordering test).
+    _CODE = re.compile(r"\bnew\s+[A-Z]\w*\s*\(\s*\{")
+    is_code_snippet = bool(_CODE.search(signal))
     if hint:
         gap = (f"{hint}: competitor signals it; {measured} — monolithic, "
                f"no per-tool module boundary")
@@ -500,6 +525,17 @@ def experiment_competitor_gap():
         result = (f"signal NOT mappable: '{signal[:60]}' | {measured} — "
                   f"headline signal (echo {_echo:.0%} of its own question), no "
                   f"capability sentence to map; extraction-side gap, not a "
+                  f"lexicon gap")
+    elif is_code_snippet:
+        gap = (f"no mappable capability in latest signal ({measured}) — "
+               f"signal is a code snippet (a constructor call with its arguments "
+               f"inside braces), not a product capability description")
+        fix = ("carry a capability sentence alongside the code sample in the "
+               "competitor pipeline; a docs snippet is not a lexicon gap and no "
+               "token should be invented to map it onto one")
+        result = (f"signal NOT mappable: '{signal[:60]}' | {measured} — "
+                  f"code snippet (constructor call, no capability sentence), no "
+                  f"capability description to map; extraction-side gap, not a "
                   f"lexicon gap")
     else:
         gap = (f"no mappable capability in latest signal ({measured}) — "

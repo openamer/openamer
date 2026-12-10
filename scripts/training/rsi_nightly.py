@@ -46,8 +46,18 @@ def run(script, *args, want=None):
 def main():
     legacy = run("predict_validate.py", want="predictions checked")
     cycle = run("rsi_cycle.py", "once", want="predictions:")
-    print(f"RSI: {cycle}")
+    print(cycle)
     print(f"legacy: {legacy}")
+    # A missing or broken half must not look like a healthy run. Exit non-zero
+    # so the cron turns to last_status=error instead of "ok" while one half of
+    # the loop is silently absent. (Observed 2026-12-09: rsi_cycle.py did not
+    # exist and the job still reported "ok" for weeks.)
+    broken = [name for name, out in (("rsi_cycle.py", cycle),
+                                     ("predict_validate.py", legacy))
+              if "MISSING" in out or "TIMEOUT" in out or "crashed" in out.lower()]
+    if broken:
+        print(f"RSI: BROKEN HALF -> {', '.join(broken)}")
+        return 1
     return 0
 
 

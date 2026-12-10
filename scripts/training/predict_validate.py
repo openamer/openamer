@@ -228,12 +228,16 @@ def validate_predictions():
             conf["wrong"] = conf.get("wrong", 0) + 1
         scored[key] = outcome
 
-        # adjust future confidence based on track record
-        if conf["validated"] >= 5:
-            accuracy = conf["correct"] / conf["validated"]
-            conf["adjustment"] = round(max(0.3, min(0.9, accuracy)), 2)
-
         results.append({"predicted": predicted_text[:80], "outcome": outcome})
+
+    # Recompute from the stored counters every run. Inside the loop it was only
+    # touched when a new prediction was scored, so an idle run reported the
+    # initial 0.000 next to a stale "adjustment 0.3".
+    if conf["validated"] >= 5:
+        accuracy = conf["correct"] / conf["validated"]
+        conf["accuracy"] = round(accuracy, 4)
+        conf["adjustment"] = round(max(0.3, min(0.9, accuracy)), 2)
+        conf["floored"] = accuracy < 0.3
 
     save_json(CONFIDENCE_FILE, conf)
     save_json(SCORED_FILE, scored)
@@ -252,7 +256,8 @@ def validate_predictions():
 
     print(f"[predict-validate] {len(predictions)} predictions checked, "
           f"track record: {conf['correct']}/{conf['validated']} correct "
-          f"(adjustment: {conf['adjustment']})", flush=True)
+          f"(accuracy {conf.get('accuracy', 0):.3f}, adjustment {conf['adjustment']}"
+          f"{', BELOW FLOOR' if conf.get('floored') else ''})", flush=True)
     return summary
 
 def apply_confidence_to_new_predictions():

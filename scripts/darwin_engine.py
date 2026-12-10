@@ -2686,13 +2686,21 @@ def predate(prey_list: list[dict], dry_run: bool = True) -> list[dict]:
                 shutil.copytree(str(src), str(target))
                 shutil.rmtree(str(src))
             # trigger inheritance: prey's trigger appended to predator
+            #
+            # Idempotent on purpose. Measured 2026-12-09: the append had no
+            # dedup, so every cycle that re-absorbed the same prey added another
+            # identical block. skills/longterm-memory carried 539 copies of one
+            # 156-byte block (asi-core 376, autonomous-learning-architecture
+            # 426) -- pure padding that pushed the files over the size limit,
+            # after which the splitter truncated them. One block per prey.
             pred_md = SKILLS_DIR / predator / "SKILL.md"
             if pred_md.exists():
-                inherited = (f"\n## Inherited Trigger (from `{prey}`)\n"
-                             f"Also handles topics previously covered by "
-                             f"the absorbed skill `{prey}`.\n")
-                pred_md.write_text(pred_md.read_text("utf-8", errors="replace")
-                                   + inherited, "utf-8")
+                existing = pred_md.read_text("utf-8", errors="replace")
+                if f"Inherited Trigger (from `{prey}`)" not in existing:
+                    inherited = (f"\n## Inherited Trigger (from `{prey}`)\n"
+                                 f"Also handles topics previously covered by "
+                                 f"the absorbed skill `{prey}`.\n")
+                    pred_md.write_text(existing + inherited, "utf-8")
             # genome: predator gains a win
             population = _load_json(POPULATION_FILE, {})
             g = population.setdefault(predator, {"wins": 0, "losses": 0})

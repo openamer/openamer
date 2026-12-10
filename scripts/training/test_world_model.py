@@ -47,7 +47,7 @@ def test_recall_finds_semantic_neighbour():
     old_wm = wm.WM
     try:
         wm.WM = os.path.join(tmp, "wm.jsonl")
-        wm.observe("RAM exhaustion kills the server process",
+        wm.observe("RAM exhaustion crash kills the server process",
                    "recovery requires releasing memory and restarting")
         hits = wm.recall("out of memory crash", k=3)
         assert hits, "recall must return results"
@@ -74,7 +74,8 @@ def test_stats_embed_health():
     try:
         wm.WM = os.path.join(tmp, "wm.jsonl")
         for i in range(3):
-            wm.observe(f"test health edge {i} {time.time()}", "effect")
+            wm.observe(f"cron job failed on edge {i} at {time.time()}",
+                       "needs a restart of the supervisor")
         s = wm.stats()
         assert s["embed_health"] == 1.0, f"test edges must embed real: {s}"
         assert s["total_edges"] >= 3

@@ -19,6 +19,46 @@ from agent.skill_utils import (
 )
 
 
+def test_frontmatter_is_parsed_after_leading_html_comments():
+    """Imported skills keep provenance comments above the YAML fence.
+
+    Measured 2026-12-09: four imported DSH skills (dsh-translate-docs,
+    dsh-trim-cot-leakage, dsh-upgrade-plugin, dsh-doc-site-sync) appeared in the
+    skill index with no description, because the importer writes
+    ``<!-- Imported from ... -->`` blocks above the fence and the parser
+    returned {} for any file that did not start with ``---``. Skipping a
+    leading comment run is the fix; it must not swallow the body.
+    """
+    content = (
+        "<!-- Imported from upstream: .agents/skills/demo/SKILL.md -->\r\n"
+        "<!-- Relative links point at the upstream repo layout. -->\r\n"
+        "---\r\n"
+        "name: demo-skill\r\n"
+        "description: A demo skill imported with provenance comments.\r\n"
+        "---\r\n"
+        "\r\n"
+        "# Body\r\n"
+    )
+    frontmatter, body = parse_frontmatter(content)
+    assert frontmatter.get("name") == "demo-skill"
+    assert str(frontmatter.get("description", "")).startswith("A demo skill")
+    assert "# Body" in body
+
+
+def test_prose_without_fence_still_yields_empty_frontmatter():
+    content = "<!-- a note -->\nNo frontmatter here.\n"
+    frontmatter, body = parse_frontmatter(content)
+    assert frontmatter == {}
+    assert body == content
+
+
+def test_unterminated_html_comment_leaves_content_untouched():
+    content = "<!-- unterminated\n---\nname: nope\ndescription: no\n---\n"
+    frontmatter, body = parse_frontmatter(content)
+    assert frontmatter == {}
+    assert body == content
+
+
 def test_metadata_as_dict_with_openamer():
     """Normal case: metadata is a dict containing openamer keys."""
     frontmatter = {
