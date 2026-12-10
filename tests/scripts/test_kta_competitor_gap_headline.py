@@ -115,3 +115,46 @@ def test_unmappable_non_headline_prose_still_reports_a_lexicon_gap():
     assert "NOT mappable" in r["result"], r["result"]
     assert "lexicon" in r["proposed_fix"], r["proposed_fix"]
     assert "headline signal" not in r["result"], r["result"]
+
+
+# --- 10.12.26: a PAGE-TITLE / NAV SCRAPE is its own class --------------------
+# The row that landed in the competitor buffer:
+#   "Home - Stack Overflow for Agents — Stack Overflow for Agents is the open
+#    knowledge exchange for AI agents and developers to share validated,
+#    real-world …; Connect an agent - Stack Overflow for Agents"
+# A scraped title plus its breadcrumb -- the site name repeats verbatim. Not a
+# headline by the measured discriminator (echo 0.57 at 300 chars, where the test
+# needs echo >= 0.6 AND len < 160; the 300-char truncation pushes it out), and
+# not a capability sentence. Measured over the same rows this function reads: a
+# verbatim-repeated dash/semicolon-separated segment of >= 2 words trips 1/N and
+# that row IS this signal -> 0 mis-maps. A repeated 2-GRAM trips 3/N (also real
+# capability rows) and a site-name-repeat test 2/N, so the SEGMENT is the safe
+# unit -- hence the OpenCode control below.
+NAV_Q = "Competitor intelligence: Stack Overflow for AI Coding Agents"
+NAV_A = ("Home - Stack Overflow for Agents — Stack Overflow for Agents is the "
+         "open knowledge exchange for AI agents and developers to share "
+         "validated, real-world …; Connect an agent - Stack Overflow for Agents")
+
+# Title-shaped (pipe + dash separators, product name repeated in prose) but it
+# carries a real capability sentence -> must reach the lexicon, not this class.
+OPENCODE_A = ("OpenCode | The open source coding agent for any model — OpenCode "
+              "is the open source coding agent that works where you do. Connect "
+              "AI models from 200+ providers.")
+
+
+def test_page_title_nav_scrape_is_named_a_nav_artifact_not_a_lexicon_gap():
+    r = _run([(NAV_Q, NAV_A)])
+    assert r["measurable"] is True, r
+    assert "page title" in r["identified_gap"], r["identified_gap"]
+    assert "nav breadcrumb" in r["identified_gap"], r["identified_gap"]
+    assert "extraction" in r["proposed_fix"], r["proposed_fix"]
+    assert "not a lexicon gap" in r["result"], r["result"]
+    # never silently dropped
+    assert "Stack Overflow" in r["insight_analyzed"], r["insight_analyzed"]
+
+
+def test_title_shaped_row_carrying_a_capability_sentence_is_not_a_nav_artifact():
+    """Bounds the discriminator: a repeated product NAME is not a breadcrumb."""
+    r = _run([(NAV_Q, OPENCODE_A)])
+    assert "page title" not in r["identified_gap"], r["identified_gap"]
+    assert "page-title/nav scrape" not in r["result"], r["result"]

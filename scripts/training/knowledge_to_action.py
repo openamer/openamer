@@ -351,6 +351,37 @@ def experiment_competitor_gap():
         # mentions a decision or a character), `architecture` 3/39 -> REAL
         # mis-maps. The chosen two-word phrase states the capability.
         ("simulation agent", "LLM-driven simulation-agent framework"),
+        # Grown from a REAL signal (09.12.26): the competitor pipeline landed
+        #   "Latest In AI / OpenAI suggests asking your Dot to review an emailed
+        #    contract or CCing the AI agent on a thread to help schedule a meeting."
+        # The "Latest In AI" prefix is newsletter chrome around a REAL capability
+        # sentence: an agent living inside email threads that reviews documents
+        # and books meetings. So this is a lexicon gap (class 1), NOT a digest to
+        # be discarded -- classifying it as a newsletter blob would throw away the
+        # only capability the row carries.
+        # Not a headline by the measured discriminator: echo 0.12 at 137 chars,
+        # where the headline test needs echo >= 0.6 (which is why the row fell
+        # through to the fallback branch). Not a cost datapoint (0 currency
+        # amounts), not a status log (no dated phase), not an incident (no
+        # destructive outcome) and not a code snippet (no `new X({`).
+        # Measured precision over the 21 competitor rows this function reads
+        # (scoring `a` only, which is all that `signal` ever is):
+        #   `emailed contract`   1/21 -> that row IS this signal, 0 mis-maps
+        #   `schedule a meeting` 1/21 -> that row IS this signal, 0 mis-maps
+        # Two tokens because the row states two clauses (document review, meeting
+        # booking) and neither phrase occurs in the other clause.
+        # Rejected, all measured: `email` / `emailed` / `meeting` / `contract`
+        # each 1/21 (same row, but generic nouns that mis-map the moment another
+        # row merely mentions an email or a contract), `email thread` 0/21,
+        # `calendar` 0/21, `newsletter` 0/21, `digest` 0/21, and `latest in ai`
+        # 1/21 (the corpus does not support the first four, and the last is the
+        # heading chrome, not the capability).
+        # NOTE for the next reader: this row's `u` is about Amazon while its `a`
+        # is an OpenAI newsletter item -- the pair is mis-joined upstream. That is
+        # learner hygiene (same family as the 11-row duplicate cluster above), not
+        # a reason to leave the capability sentence unmapped.
+        ("emailed contract", "email/calendar agent integration (inbox + scheduling)"),
+        ("schedule a meeting", "email/calendar agent integration (inbox + scheduling)"),
     )
     # --- the latest row may be an ARTICLE TITLE, not a capability description ---
     # Grown from a REAL signal (23.09.26): the consumer kept reporting
@@ -461,6 +492,67 @@ def experiment_competitor_gap():
         r"\bphase\s*\d+\b[^()]{0,40}\(\s*\d{4}\s*[-\u2013\u2014]\s*(?:\d{4}|now)\s*\)",
         re.I)
     is_project_status = bool(_PHASE.search(signal))
+    # --- the latest row may be an INCIDENT REPORT, not a capability -----------
+    # Grown from a REAL signal (23.09.26): the competitor pipeline landed
+    #   "PocketOS was left scrambling after a rogue AI agent deleted swaths of
+    #    code underpinning its business"
+    # That is an incident report -- a rogue-agent OUTCOME with no product feature
+    # in it -- so the lexicon having no token for it is CORRECT. It is not a
+    # headline: its echo against its own source question is 0.17 at 100 chars, so
+    # the headline discriminator (echo >= 0.6 AND len(a) < 160) leaves it alone.
+    # The chosen predicate is the measured one: an outcome word (rogue / runaway /
+    # destructive) THAT IS ALSO followed by a destructive verb. Measured 1/37 over
+    # the corpus and that row IS this signal -> 0 mis-maps. A bare incident NOUN
+    # (post-mortem / outage / breach) was measured 0/37 -- unsupported, so it is
+    # deliberately NOT written into the predicate; such a row stays an honest
+    # lexicon gap. Checked AFTER the lexicon, exactly like the cost and status
+    # predicates: a capability sentence that merely mentions a deletion still
+    # reaches the lexicon first.
+    _INCIDENT = re.compile(
+        r"\b(?:rogue|runaway|destructive)\b[^.]{0,60}"
+        r"\b(?:deleted|deletes|wiped|destroy\w*|sabotag\w*)\b",
+        re.I)
+    is_incident_report = bool(_INCIDENT.search(signal))
+    # --- the latest row may be a CODE SNIPPET, not a capability --------------
+    # Grown from a REAL signal (09.12.26): the competitor pipeline landed
+    #   "Agent = new Agent({  name: "Translator Agent",  instructions:
+    #    "Translate English text to German",  model: "openai/gpt-6-luna",});
+    #    const result = await supervisorAgent."
+    # That is a DOCS CODE SAMPLE -- a constructor call with prose inside string
+    # literals -- so the lexicon having no token for it is CORRECT. Requiring the
+    # BRACE after the call paren is what makes it a snippet rather than prose
+    # that merely names a constructor. Measured 1/27 and that row IS this signal
+    # -> 0 mis-maps onto capability rows. Checked AFTER the lexicon, exactly like
+    # the cost/status/incident predicates.
+    _CODE = re.compile(r"\bnew\s+[A-Z]\w*\s*\(\s*\{")
+    is_code_snippet = bool(_CODE.search(signal))
+    # --- the latest row may be a PAGE-TITLE / NAV SCRAPE, not a capability ---
+    # Grown from a REAL signal (10.12.26): the competitor pipeline landed
+    #   "Home - Stack Overflow for Agents — Stack Overflow for Agents is the open
+    #    knowledge exchange for AI agents and developers to share validated,
+    #    real-world …; Connect an agent - Stack Overflow for Agents"
+    # That is a scraped web page TITLE plus its nav/breadcrumb ("Home - ...;
+    # Connect an agent - ..."), not a capability description -- the site name is
+    # repeated verbatim by the scrape. So the lexicon having no token for it is
+    # CORRECT. It is not a headline by the measured discriminator: echo 0.57 at
+    # 300 chars, where the headline test needs echo >= 0.6 AND len(a) < 160, and
+    # the 300-char truncation is exactly what pushes it out.
+    # Measured over the 26 competitor rows this function reads (scoring `a` only,
+    # which is all `signal` ever is): a verbatim-repeated dash/semicolon-separated
+    # segment of >= 2 words trips 1/26 and that row IS this signal -> 0 mis-maps.
+    # Rejected, all measured over the same 26: a repeated 2-GRAM trips 3/26 (also
+    # the cost-table row and the OpenCode row, both of which DO carry a capability
+    # sentence -> mis-maps); a nav-prefix test (^(Home|Docs|Blog|...)) trips 1/26
+    # but depends on the scrape starting with the nav word, so "OpenCode | The
+    # open source coding agent ..." escapes it; a site-name-repeat test trips 2/26
+    # (the ANUS/Manus row, a real capability sentence). The verbatim repeated
+    # SEGMENT is what separates a breadcrumb from prose that merely repeats a
+    # product name. Checked AFTER the lexicon, like every other class predicate.
+    _NAV_SEP = re.compile(r"\s+[-\u2013\u2014|;]\s+")
+    _nav_segs = [re.sub(r"[^a-z0-9 ]", "", s.lower()).strip()
+                 for s in _NAV_SEP.split(signal)]
+    _nav_segs = [s for s in _nav_segs if len(s.split()) >= 2]
+    is_nav_artifact = len(_nav_segs) != len(set(_nav_segs))
     if hint:
         gap = (f"{hint}: competitor signals it; {measured} — monolithic, "
                f"no per-tool module boundary")
@@ -501,6 +593,39 @@ def experiment_competitor_gap():
                   f"headline signal (echo {_echo:.0%} of its own question), no "
                   f"capability sentence to map; extraction-side gap, not a "
                   f"lexicon gap")
+    elif is_incident_report:
+        gap = (f"no mappable capability in latest signal ({measured}) — "
+               f"signal is an incident report (a rogue/destructive agent OUTCOME "
+               f"with a destructive verb), not a product capability description")
+        fix = ("carry a capability sentence alongside the incident in the "
+               "competitor pipeline; an incident outcome is not a lexicon gap and "
+               "no token should be invented to map it onto one")
+        result = (f"signal NOT mappable: '{signal[:60]}' | {measured} — incident "
+                  f"report (rogue/destructive agent outcome), no capability "
+                  f"sentence to map; extraction-side gap, not a lexicon gap")
+    elif is_code_snippet:
+        gap = (f"no mappable capability in latest signal ({measured}) — "
+               f"signal is a code snippet (a constructor call with its arguments "
+               f"inside braces), not a product capability description")
+        fix = ("carry a capability sentence alongside the code sample in the "
+               "competitor pipeline; a docs snippet is not a lexicon gap and no "
+               "token should be invented to map it onto one")
+        result = (f"signal NOT mappable: '{signal[:60]}' | {measured} — "
+                  f"code snippet (constructor call, no capability sentence), no "
+                  f"capability description to map; extraction-side gap, not a "
+                  f"lexicon gap")
+    elif is_nav_artifact:
+        gap = (f"no mappable capability in latest signal ({measured}) — "
+               f"signal is a scraped page title / nav breadcrumb (a segment "
+               f"repeats verbatim), not a product capability description")
+        fix = ("carry a capability sentence instead of the page title + nav in "
+               "the competitor pipeline; a title scrape is not a lexicon gap -- "
+               "the extraction side is where this belongs, and no token "
+               "should be invented to map it onto one")
+        result = (f"signal NOT mappable: '{signal[:60]}' | {measured} — "
+                  f"page-title/nav scrape (repeated breadcrumb segment, no "
+                  f"capability sentence), nothing to map; extraction-side gap, "
+                  f"not a lexicon gap")
     else:
         gap = (f"no mappable capability in latest signal ({measured}) — "
                f"signal contains no token our lexicon knows")
