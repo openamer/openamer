@@ -45,11 +45,27 @@ else:
 BACKUP_SOURCES = [
     ("skills",            HOME / "skills"),
     ("scripts",           HOME / "scripts"),
+    # `tests/` was the ONE area with no backup. A bad cleanup deleted
+    # <HOME>/tests and nothing carried it -- it is not in git (the live tree is
+    # not a repo) and it is not in this checkout, so three hand-maintained
+    # contract files had to be rebuilt from scratch.
+    ("tests",             HOME / "tests"),
     ("cron-jobs",         HOME / "cron" / "jobs.json"),
     ("config",            HOME / "config.yaml"),
     ("env",               HOME / ".env"),
     ("security-cve",      HOME / ".security-cve"),
     ("logs",              HOME / "logs"),
+    # Durable cognitive state had no DAILY backup: only the weekly
+    # scripts/backup_core.py carried memory/lifecycle, so up to seven days of
+    # mission progress, confirmed evidence and the self-model could be lost
+    # while the daily job reported success. Deliberately the SMALL irreplaceable
+    # dirs only -- memory/ as a whole holds model weights and archives that the
+    # extension filter and the weekly core backup already cover, while these
+    # three total a few MB. Missing sources are skipped with a warning, so an
+    # install that never wrote them is unaffected.
+    ("memory-lifecycle",  HOME / "memory" / "lifecycle"),
+    ("memory-self-model", HOME / "memory" / "self_model"),
+    ("memory-conscience", HOME / "memory" / "conscience"),
 ]
 
 DEFAULT_TARGET  = Path.home() / "openamer-backups"
