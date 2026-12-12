@@ -22,21 +22,25 @@ const ALL_LOCALES = [
 /**
  * Which locales a build covers.
  *
- * Measured 2026-11-24: the full 14-locale build does not fit the 20-minute
- * budget of the `docs-site-checks` PR gate (the job ran 21:28:37 -> 21:48:53 and
- * was cancelled inside "Build Docusaurus"). On `main` that gate is red, so
- * "All required checks pass" fails for every PR and nothing can merge through
- * the normal path. The all-locale build belongs to the deploy: deploy-site runs
- * it on main with a 180-minute budget.
+ * The CI gate builds the source locale only, whatever the event. The full
+ * 14-locale build does not fit its 20-minute budget: measured 2026-11-24 on a
+ * pull_request (21:28:37 -> 21:48:53, cancelled inside "Build Docusaurus") and
+ * again 2026-12-12 on a `push` to main (14:58:57 -> 15:18:09, cancelled in
+ * `[webpackbar] Compiling Client`).
  *
- * So a pull_request build covers the source locale only. That still compiles
- * every generated skill page, which is the class of error this gate exists to
- * catch (an MDX fault in the English source); translated overlays are copies of
- * those pages and stay covered by the deploy build and by
- * `scripts/i18n_verify_locales.py`.
+ * The previous version special-cased only `pull_request`, so every push to main
+ * ran the full set, was cancelled, and a cancelled job cancels the WHOLE CI run.
+ * The release guard (`verify-release-source`) reads that as "CI did not pass on
+ * the tagged commit" and refuses to publish artifacts: v261211 and v261212
+ * shipped with no assets at all.
  *
- * Override with DOCUSAURUS_LOCALES=all (or a comma list) for a deliberate full
- * build outside CI.
+ * The source locale still compiles every generated skill page, which is the
+ * class of error this gate exists to catch (an MDX fault in the English source);
+ * translated overlays are copies of those pages and stay covered by the deploy
+ * build and by `scripts/i18n_verify_locales.py`.
+ *
+ * A deliberate full build is unaffected: DOCUSAURUS_LOCALES overrides everything
+ * below, and deploy-site pins its own list (en,zh-Hans) with a 180-minute budget.
  */
 function buildLocales(): string[] {
   const override = (process.env.DOCUSAURUS_LOCALES || '').trim();
@@ -55,9 +59,10 @@ function buildLocales(): string[] {
     }
     return wanted.length ? wanted : ['en'];
   }
-  // GitHub sets GITHUB_EVENT_NAME in every Actions job.
-  if (process.env.GITHUB_EVENT_NAME === 'pull_request') return ['en'];
-  return ALL_LOCALES;
+  // No override: this is a CI gate run. Source locale only, on every event.
+  // A 14-locale build here exceeds the gate's timeout and cancels the whole CI
+  // run, which blocks releases (see above).
+  return ['en'];
 }
 
 const config: Config = {
