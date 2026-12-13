@@ -1,4 +1,4 @@
----
+~/.openamer/.env---
 sidebar_position: 1
 title: "Quickstart"
 description: "Your first conversation with OpenAmer Agent — from install to chatting in under 5 minutes"
