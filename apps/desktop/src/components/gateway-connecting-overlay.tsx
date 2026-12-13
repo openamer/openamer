@@ -271,6 +271,7 @@ function SovereignCore({ progress, reduce }: { progress: number; reduce: boolean
 
           if (pulse.t > 1) {
             pulses.splice(i, 1)
+
             continue
           }
 
@@ -528,7 +529,7 @@ export function GatewayConnectingOverlay() {
   const [phase, setPhase] = useState<Phase>('live')
   const [elapsed, setElapsed] = useState(0)
   const coldBootDoneRef = useRef(false)
-  const startedAtRef = useRef(Date.now())
+  const [startedAt, setStartedAt] = useState(() => Date.now())
 
   if (!boot.running && boot.progress >= 100 && !boot.error) {
     coldBootDoneRef.current = true
@@ -568,7 +569,7 @@ export function GatewayConnectingOverlay() {
 
     if (phase === 'gone' && previewing) {
       const id = window.setTimeout(() => {
-        startedAtRef.current = Date.now()
+        setStartedAt(Date.now())
         setPhase('live')
       }, PREVIEW_REPLAY_MS)
 
@@ -581,10 +582,10 @@ export function GatewayConnectingOverlay() {
       return
     }
 
-    const id = window.setInterval(() => setElapsed(Date.now() - startedAtRef.current), 250)
+    const id = window.setInterval(() => setElapsed(Date.now() - startedAt), 250)
 
     return () => window.clearInterval(id)
-  }, [phase])
+  }, [phase, startedAt])
 
   if (boot.error && !previewing) {return null}
 
