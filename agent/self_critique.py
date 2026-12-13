@@ -77,6 +77,63 @@ def finding(severity: str, kind: str, subject: str, detail: str, evidence: str) 
 # 1. Dead organs: nothing runs this file any more
 # ---------------------------------------------------------------------------
 
+RETIRED_REGISTER = ("memory", "self_model", "retired_organs.json")
+
+# A disposition has to say WHAT happened to the function, not that someone
+# looked at it. "reviewed" on its own would be a label, and labels are exactly
+# what this module exists to distrust. The set is closed on purpose: a new kind
+# of retirement has to be added here, deliberately.
+DISPOSITIONS = {
+    "obsolete": "the function is not wanted any more",
+    "superseded": "an active job or heartbeat subsystem does the same work",
+    "parked-cost": "only an AGENT job could run it and every run spends tokens",
+    "parked-no-demand": "no consumer today; re-enable when the need is measured",
+    "broken": "the payload cannot run as configured",
+}
+
+
+def _retired_register(home: Path) -> tuple[dict[str, dict], str | None]:
+    """The reviewed retirements, keyed by script basename.
+
+    Keyed by basename because a cron job's ``script`` may carry arguments or an
+    absolute path, so two spellings of one organ have to land on one entry.
+    """
+    path = home.joinpath(*RETIRED_REGISTER)
+    try:
+        raw = json.loads(path.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return {}, None
+    except Exception as exc:
+        return {}, f"{path.name} unreadable: {exc}"
+    organs = raw.get("organs") if isinstance(raw, dict) else None
+    if not isinstance(organs, dict):
+        return {}, f"{path.name} has no organs block"
+    out: dict[str, dict] = {}
+    for script, entry in organs.items():
+        out[Path(str(script)).name] = entry if isinstance(entry, dict) else {}
+    return out, None
+
+
+def _review_defect(entry: dict) -> str | None:
+    """Why this register entry does NOT count as a review (None = it does).
+
+    Measured 2026-12-13: 33 disabled jobs each carried a curator-written
+    ``paused_reason``, and 16 of them were the same boilerplate sentence ("no
+    active gap — an active job already covers this area, or there is no current
+    demand"). A template is not a review, and a review that cannot name its
+    evidence cannot be checked by anyone later. So an entry is honoured only
+    with a known disposition plus a non-empty reason, evidence and timestamp.
+    """
+    disposition = str(entry.get("disposition") or "").strip()
+    if disposition not in DISPOSITIONS:
+        return (f"disposition {disposition!r} is not one of "
+                f"{sorted(DISPOSITIONS)}")
+    for key in ("reason", "evidence", "reviewed_at"):
+        if not str(entry.get(key) or "").strip():
+            return f"{key} is empty — a review without {key} is a label, not a review"
+    return None
+
+
 def check_dead_organs(home: Path) -> tuple[list[dict], str | None]:
     """A retired cron job whose script no subsystem picked up is a dead organ.
 
@@ -84,6 +141,13 @@ def check_dead_organs(home: Path) -> tuple[list[dict], str | None]:
     method. Retirement is supposed to hand a loop over to the heartbeat (see
     `_reconcile_scripts`); if the handoff was never wired, the organ simply stops
     and every other surface still reports healthy.
+
+    Two ways out, as the message has always promised: hand it to a subsystem, or
+    write down why it is obsolete. Before 2026-12-13 the second way existed only
+    as prose — every reviewed retirement re-fired on every run forever, which
+    teaches the reader to ignore the report. Now the review lives in
+    ``memory/self_model/retired_organs.json`` and an entry is honoured only when
+    it names a disposition, a reason, its evidence and a date.
     """
     jobs = _read_json(home / "cron" / "jobs.json", None)
     state = _read_json(home / "memory" / "asi_heartbeat.json", None)
@@ -93,6 +157,13 @@ def check_dead_organs(home: Path) -> tuple[list[dict], str | None]:
     if not isinstance(state, dict) or not isinstance(state.get("subsystems"), dict):
         return [], "asi_heartbeat.json has no subsystems block"
 
+    # Without the register this check cannot tell a reviewed retirement from an
+    # unreviewed one, so it would either cry wolf on all of them or stay silent
+    # on all of them. Neither is a measurement: report the check as not run.
+    register, register_note = _retired_register(home)
+    if register_note:
+        return [], register_note
+
     owned = set()
     for sub in state["subsystems"].values():
         if isinstance(sub, dict):
@@ -100,6 +171,7 @@ def check_dead_organs(home: Path) -> tuple[list[dict], str | None]:
                 owned.add(Path(str(script)).name)
 
     out = []
+    seen: set[str] = set()
     for job in jobs:
         if not isinstance(job, dict):
             continue
@@ -107,14 +179,47 @@ def check_dead_organs(home: Path) -> tuple[list[dict], str | None]:
         if not script or job.get("enabled", True):
             continue
         name = Path(script.split()[0]).name
+        seen.add(name)
         if name in owned:
             continue
+        subject = str(job.get("name") or name)
+        if name in register:
+            defect = _review_defect(register[name])
+            if defect is None:
+                # Retired AND reviewed: the register is the record. Silent here
+                # is honest — the reason is on disk, machine-checkable.
+                continue
+            out.append(finding(
+                WARNING, "dead-organ", subject,
+                f"retirement entry for {name} does not count as a review "
+                f"({defect}) — nothing runs it and the review is not written down",
+                f"{'/'.join(RETIRED_REGISTER)}: organs[{name}]",
+            ))
+            continue
+        recorded = str(job.get("paused_reason") or "").strip()
+        evidence = f"cron/jobs.json: enabled=false, script={script}"
+        if recorded:
+            evidence += f"; paused_reason={recorded!r} (not a reviewed entry)"
         out.append(finding(
-            WARNING, "dead-organ", str(job.get("name") or name),
-            f"cron job is disabled and no heartbeat subsystem owns {name} â€” "
-            f"nothing runs it (retired-and-unreviewed: either hand it over to a "
-            f"subsystem or record why it is obsolete)",
-            f"cron/jobs.json: enabled=false, script={script}",
+            WARNING, "dead-organ", subject,
+            f"cron job is disabled and no heartbeat subsystem owns {name} — "
+            f"nothing runs it (either hand it over to a subsystem or record why "
+            f"it is obsolete in {'/'.join(RETIRED_REGISTER)})",
+            evidence,
+        ))
+
+    # The register must not rot in the other direction: an entry that names no
+    # disabled, unowned job is a stale record, and a stale record is how a
+    # "reviewed" list quietly becomes fiction.
+    for name in sorted(register):
+        if name in seen or name in owned:
+            continue
+        out.append(finding(
+            WARNING, "register-stale", name,
+            f"retirement register entry names {name}, but no disabled cron job "
+            f"uses it any more — delete the entry or the register stops meaning "
+            f"anything",
+            f"{'/'.join(RETIRED_REGISTER)}: organs[{name}]",
         ))
     return out, None
 

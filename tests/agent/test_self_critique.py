@@ -238,3 +238,106 @@ def test_audit_verdict_is_critical_when_a_critical_stands(tmp_path):
 def test_render_always_prints_the_skips(tmp_path):
     report = sc.audit(_home(tmp_path))
     assert "SKIPPED" in sc.render(report)
+
+
+# ---------------------------------------------------------------------------
+# The reviewed-retirement register: the second way out has to be machine-checkable
+# ---------------------------------------------------------------------------
+# Measured 2026-12-13: every disabled job carried a curator-written
+# paused_reason, 16 of them the same boilerplate sentence, and the check ignored
+# all of it because "record why it is obsolete" existed only as prose. A review
+# nobody can verify later is a label; these tests pin the four things that make
+# an entry a review (disposition, reason, evidence, date) and the two ways an
+# entry stops being one (malformed entry, entry that names no live retirement).
+
+def _register(home: Path, organs: dict) -> None:
+    _write(home / "memory" / "self_model" / "retired_organs.json",
+           {"organs": organs})
+
+
+def _reviewed(**over) -> dict:
+    entry = {
+        "disposition": "superseded",
+        "reason": "an active job does the same work",
+        "evidence": "cron/jobs.json: enabled job 'Session-Retention'",
+        "reviewed_at": "2026-12-13T22:40:00+01:00",
+    }
+    entry.update(over)
+    return entry
+
+
+class TestRetirementRegister:
+    def test_full_review_silences_the_finding(self, tmp_path):
+        home = _home(tmp_path)
+        _write(home / "cron" / "jobs.json", [
+            {"name": "old-organ", "script": "old_organ.py", "enabled": False},
+        ])
+        _write(home / "memory" / "asi_heartbeat.json", {"subsystems": {}})
+        _register(home, {"old_organ.py": _reviewed()})
+        findings, note = sc.check_dead_organs(home)
+        assert note is None
+        assert findings == []
+
+    def test_missing_evidence_is_not_a_review(self, tmp_path):
+        home = _home(tmp_path)
+        _write(home / "cron" / "jobs.json", [
+            {"name": "old-organ", "script": "old_organ.py", "enabled": False},
+        ])
+        _write(home / "memory" / "asi_heartbeat.json", {"subsystems": {}})
+        _register(home, {"old_organ.py": _reviewed(evidence="")})
+        findings, _ = sc.check_dead_organs(home)
+        assert [f["kind"] for f in findings] == ["dead-organ"]
+        assert "evidence is empty" in findings[0]["detail"]
+
+    def test_unknown_disposition_is_not_a_review(self, tmp_path):
+        home = _home(tmp_path)
+        _write(home / "cron" / "jobs.json", [
+            {"name": "old-organ", "script": "old_organ.py", "enabled": False},
+        ])
+        _write(home / "memory" / "asi_heartbeat.json", {"subsystems": {}})
+        _register(home, {"old_organ.py": _reviewed(disposition="reviewed")})
+        findings, _ = sc.check_dead_organs(home)
+        assert findings and findings[0]["kind"] == "dead-organ"
+        assert "disposition" in findings[0]["detail"]
+
+    def test_entry_without_a_job_is_stale(self, tmp_path):
+        home = _home(tmp_path)
+        _write(home / "cron" / "jobs.json", [])
+        _write(home / "memory" / "asi_heartbeat.json", {"subsystems": {}})
+        _register(home, {"ghost.py": _reviewed()})
+        findings, _ = sc.check_dead_organs(home)
+        assert [f["kind"] for f in findings] == ["register-stale"]
+        assert findings[0]["subject"] == "ghost.py"
+
+    def test_reenabled_job_makes_its_entry_stale(self, tmp_path):
+        home = _home(tmp_path)
+        _write(home / "cron" / "jobs.json", [
+            {"name": "back-again", "script": "back.py", "enabled": True},
+        ])
+        _write(home / "memory" / "asi_heartbeat.json", {"subsystems": {}})
+        _register(home, {"back.py": _reviewed(disposition="obsolete")})
+        findings, _ = sc.check_dead_organs(home)
+        assert [f["kind"] for f in findings] == ["register-stale"]
+
+    def test_unreadable_register_skips_instead_of_guessing(self, tmp_path):
+        home = _home(tmp_path)
+        _write(home / "cron" / "jobs.json", [
+            {"name": "old-organ", "script": "old_organ.py", "enabled": False},
+        ])
+        _write(home / "memory" / "asi_heartbeat.json", {"subsystems": {}})
+        path = home / "memory" / "self_model" / "retired_organs.json"
+        path.write_text("{not json", encoding="utf-8")
+        findings, note = sc.check_dead_organs(home)
+        assert findings == []
+        assert note and "unreadable" in note
+
+    def test_paused_reason_alone_is_reported_as_unreviewed(self, tmp_path):
+        home = _home(tmp_path)
+        _write(home / "cron" / "jobs.json", [
+            {"name": "templated", "script": "templated.py", "enabled": False,
+             "paused_reason": "no active gap — an active job already covers this area"},
+        ])
+        _write(home / "memory" / "asi_heartbeat.json", {"subsystems": {}})
+        findings, _ = sc.check_dead_organs(home)
+        assert len(findings) == 1
+        assert "not a reviewed entry" in findings[0]["evidence"]
