@@ -53,7 +53,6 @@ colors:
   voice_status_bg: "#111226"
 
 light_colors:
-  background: "#F6F5FF"
   banner_accent: "#7F6EE3"
   banner_border: "#9898A0"
   banner_dim: "#70707C"
