@@ -445,6 +445,58 @@ def test_capability_row_mentioning_a_phase_timeline_still_maps():
         kta.T = old
 
 
+def test_email_calendar_agent_row_maps_instead_of_being_called_junk():
+    """Regression (live 09.12.26): newsletter chrome around a real capability.
+
+    The competitor pipeline landed a newsletter item with a "Latest In AI"
+    heading followed by a genuine capability sentence (an agent inside email
+    threads that reviews documents and books meetings). The consumer reported
+    it as "signal NOT mappable ... lexicon gap". Measured: len(a) 137 (inside
+    the headline bound) but echo 0.12, so the headline discriminator (needs
+    echo >= 0.6) left it on the lexicon path and the lexicon had no token.
+    """
+    old = kta.T
+    try:
+        kta.T = _tmp_env([
+            ("Competitor intelligence: Amazon blames human employees for an AI "
+             "coding agent's mistake",
+             "Latest In AI\n\nOpenAI suggests asking your Dot to review an "
+             "emailed contract or CCing the AI agent on a thread to help "
+             "schedule a meeting."),
+        ], tool_server_src=FAKE_TOOL_SERVER)
+        r = kta.experiment_competitor_gap()
+        assert r["measurable"] is True, r
+        assert "NOT mappable" not in r["result"], r["result"]
+        # MEASURED on the live corpus: `schedule a meeting` 18 > `emailed
+        # contract` 16, both 1/21 rows with 0 mis-maps. Longest-match makes the
+        # label deterministic even though both tokens carry the same one.
+        assert "email/calendar agent integration" in r["identified_gap"], r["identified_gap"]
+    finally:
+        kta.T = old
+
+
+def test_generic_email_or_meeting_word_does_not_map_a_capability():
+    """Anti-overfit guard: the generic nouns were REJECTED, not silently used.
+
+    `email`, `emailed`, `meeting` and `contract` each matched 1/21 rows on the
+    live corpus, but as bare nouns they would mis-map the first future row that
+    merely mentions an email or a meeting. Only the two-word phrases were
+    accepted, so a row that mentions the nouns generically must still be
+    reported as unmappable rather than mapped onto the email/calendar label.
+    """
+    old = kta.T
+    try:
+        kta.T = _tmp_env([
+            ("Competitor intelligence: what is a good support workflow?",
+             "Support teams answer email and join a meeting every morning."),
+        ], tool_server_src=FAKE_TOOL_SERVER)
+        r = kta.experiment_competitor_gap()
+        assert "email/calendar agent integration" not in r["identified_gap"], r["identified_gap"]
+        assert "NOT mappable" in r["result"], r["result"]
+    finally:
+        kta.T = old
+
+
 if __name__ == "__main__":
     fails = 0
     for name, fn in sorted(globals().items()):

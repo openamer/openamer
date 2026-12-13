@@ -351,6 +351,37 @@ def experiment_competitor_gap():
         # mentions a decision or a character), `architecture` 3/39 -> REAL
         # mis-maps. The chosen two-word phrase states the capability.
         ("simulation agent", "LLM-driven simulation-agent framework"),
+        # Grown from a REAL signal (09.12.26): the competitor pipeline landed
+        #   "Latest In AI / OpenAI suggests asking your Dot to review an emailed
+        #    contract or CCing the AI agent on a thread to help schedule a meeting."
+        # The "Latest In AI" prefix is newsletter chrome around a REAL capability
+        # sentence: an agent living inside email threads that reviews documents
+        # and books meetings. So this is a lexicon gap (class 1), NOT a digest to
+        # be discarded -- classifying it as a newsletter blob would throw away the
+        # only capability the row carries.
+        # Not a headline by the measured discriminator: echo 0.12 at 137 chars,
+        # where the headline test needs echo >= 0.6 (which is why the row fell
+        # through to the fallback branch). Not a cost datapoint (0 currency
+        # amounts), not a status log (no dated phase), not an incident (no
+        # destructive outcome) and not a code snippet (no `new X({`).
+        # Measured precision over the 21 competitor rows this function reads
+        # (scoring `a` only, which is all that `signal` ever is):
+        #   `emailed contract`   1/21 -> that row IS this signal, 0 mis-maps
+        #   `schedule a meeting` 1/21 -> that row IS this signal, 0 mis-maps
+        # Two tokens because the row states two clauses (document review, meeting
+        # booking) and neither phrase occurs in the other clause.
+        # Rejected, all measured: `email` / `emailed` / `meeting` / `contract`
+        # each 1/21 (same row, but generic nouns that mis-map the moment another
+        # row merely mentions an email or a contract), `email thread` 0/21,
+        # `calendar` 0/21, `newsletter` 0/21, `digest` 0/21, and `latest in ai`
+        # 1/21 (the corpus does not support the first four, and the last is the
+        # heading chrome, not the capability).
+        # NOTE for the next reader: this row's `u` is about Amazon while its `a`
+        # is an OpenAI newsletter item -- the pair is mis-joined upstream. That is
+        # learner hygiene (same family as the 11-row duplicate cluster above), not
+        # a reason to leave the capability sentence unmapped.
+        ("emailed contract", "email/calendar agent integration (inbox + scheduling)"),
+        ("schedule a meeting", "email/calendar agent integration (inbox + scheduling)"),
     )
     # --- the latest row may be an ARTICLE TITLE, not a capability description ---
     # Grown from a REAL signal (23.09.26): the consumer kept reporting
