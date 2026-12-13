@@ -441,3 +441,84 @@ def test_explicit_k_wins_over_node_id_inference(tmp_path: Path) -> None:
     # -k test_beta wins: one test ran, and it wasn't filtered to nothing.
     assert proc.returncode == 0, proc.stdout
     assert "1 tests passed" in proc.stdout
+
+
+# ---------------------------------------------------------------------------
+# Two behaviours the nightly watchdog depends on. Both were live failures on
+# 2026-12-13: the suite was killed at 1174 s as "no output for 900s (runner
+# stalled)" although every file was healthy, and the duration cache had grown
+# to 3723 entries for 879 real files.
+# ---------------------------------------------------------------------------
+
+
+def test_duration_cache_drops_paths_outside_the_checkout(
+    tmp_path: Path,
+) -> None:
+    """A nested run must not merge its tmp_path probes into the repo cache.
+
+    ``tests/test_run_tests_parallel.py`` launches the runner against a
+    ``tmp_path`` probe dir, and ``_format_file`` falls back to the absolute path
+    for files outside the repo root. Those keys used to be written back into
+    ``test_durations.json`` and accumulated forever (1044 foreign keys, 12.5 h
+    of phantom duration), which then poisoned LPT slice planning.
+    """
+    import importlib.util
+
+    repo_root = Path(__file__).resolve().parent.parent
+    spec = importlib.util.spec_from_file_location(
+        "run_tests_parallel_under_test",
+        repo_root / "scripts" / "run_tests_parallel.py",
+    )
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+
+    probe = tmp_path / "pytest-of-x" / "test_probe.py"
+    probe.parent.mkdir(parents=True)
+    probe.write_text("def test_ok():\n    assert True\n", encoding="utf-8")
+
+    real = repo_root / "tests" / "test_run_tests_parallel.py"
+    real_key = mod._format_file(real, repo_root)  # repo-relative, as the runner writes it
+    assert not Path(real_key).is_absolute(), real_key
+    cache = {
+        str(probe): 500.0,                       # absolute, outside repo
+        real_key: 300.0,                         # relative, exists
+        "tests/does_not_exist_anymore.py": 99.0,  # stale relative key
+    }
+
+    kept = {
+        k: v for k, v in cache.items()
+        if mod._cache_key_is_local(k, repo_root)
+    }
+    assert real_key in kept, "the live test file must survive"
+    assert str(probe) not in kept, "an absolute temp path must be rejected"
+    assert "tests/does_not_exist_anymore.py" not in kept, "stale keys dropped"
+
+
+def test_long_file_emits_heartbeat_lines(tmp_path: Path) -> None:
+    """A file that runs for minutes must still produce output.
+
+    The nightly watchdog kills the suite when its log file stops growing for
+    900 s. Before the heartbeat, a slow file printed nothing between its start
+    marker and its finish line, so LPT scheduling (four longest files on four
+    workers at once) could silence the log for the whole stall window and get a
+    healthy suite killed. Heartbeat lines reset the watchdog's liveness clock.
+    """
+    probe = tmp_path / "test_slow.py"
+    probe.write_text(
+        "import time\n\n\ndef test_slow():\n    time.sleep(3)\n", encoding="utf-8",
+    )
+    repo_root = Path(__file__).resolve().parent.parent
+    env = dict(os.environ)
+    env["OPENAMER_TEST_HEARTBEAT_S"] = "1"
+    proc = subprocess.run(
+        [sys.executable, str(repo_root / "scripts" / "run_tests_parallel.py"),
+         "--paths", str(tmp_path), "-j", "1", "--file-timeout", "120"],
+        cwd=repo_root, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+        text=True, encoding="utf-8", errors="replace", timeout=180, env=env,
+    )
+    assert proc.returncode == 0, proc.stdout
+    heartbeats = [
+        line for line in proc.stdout.splitlines() if "— running" in line
+    ]
+    assert len(heartbeats) >= 2, proc.stdout
+    assert "1 tests passed" in proc.stdout
