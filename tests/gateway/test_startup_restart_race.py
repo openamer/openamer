@@ -12,6 +12,18 @@ from gateway.restart import (
 )
 
 
+# Wall-clock bound for the startup/shutdown coroutines under test. The logic is
+# pure in-process (adapters are fakes, no real platform I/O), so a genuine
+# deadlock would never finish; the bound only exists to stop a hang from
+# wedging the run. It is deliberately NOT 2s: the measured call takes ~0.5s
+# alone, and the nightly suite runs 4-11 files in parallel on one laptop, so 2s
+# of event-loop time was not always scheduled. That is how the nightly reported
+# `test_startup_aborts_when_restart_begins_during_platform_connect` as
+# TimeoutError (1 of 12 local runs failed the same way) while the test passes
+# when it gets a quiet event loop.
+STARTUP_TEST_TIMEOUT_S = 15
+
+
 class StartupRaceAdapter(BasePlatformAdapter):
     def __init__(
         self,
@@ -136,7 +148,7 @@ async def test_startup_aborts_when_restart_requested_before_start(tmp_path, monk
     runner.request_restart(detached=False, via_service=True)
     runner._create_adapter = MagicMock()
 
-    result = await asyncio.wait_for(runner.start(), timeout=2)
+    result = await asyncio.wait_for(runner.start(), STARTUP_TEST_TIMEOUT_S)
 
     assert result is True
     runner._create_adapter.assert_not_called()
@@ -167,7 +179,7 @@ async def test_startup_aborts_when_restart_begins_during_platform_connect(tmp_pa
     telegram.disconnect = disconnect_and_release
     runner._create_adapter = MagicMock(side_effect=[telegram, slack])
 
-    result = await asyncio.wait_for(runner.start(), timeout=2)
+    result = await asyncio.wait_for(runner.start(), STARTUP_TEST_TIMEOUT_S)
 
     assert result is True
     assert telegram.disconnected is True
@@ -202,7 +214,7 @@ async def test_startup_abort_waits_for_existing_stop_task(tmp_path):
 
     result = await asyncio.wait_for(
         runner._abort_startup_if_shutdown_requested(adapter, Platform.TELEGRAM),
-        timeout=2,
+        timeout=STARTUP_TEST_TIMEOUT_S,
     )
 
     assert result is True
@@ -227,7 +239,7 @@ async def test_startup_aborts_after_registered_adapter_restart(tmp_path, monkeyp
 
     runner._update_platform_runtime_status = MagicMock(side_effect=update_platform_runtime_status)
 
-    result = await asyncio.wait_for(runner.start(), timeout=2)
+    result = await asyncio.wait_for(runner.start(), STARTUP_TEST_TIMEOUT_S)
 
     assert result is True
     assert telegram.connected is True
