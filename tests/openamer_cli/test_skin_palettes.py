@@ -133,9 +133,21 @@ LIGHT_AUTHORED = frozenset({"daylight", "warm-lightmode"})
 # completeness + full foreground-contrast contract; overlays are audited for
 # valid keys and fill polarity only.
 def _base_palettes():
-    """Yield (skin, palette, is_light) for every built-in's base `colors`."""
+    """Yield (skin, palette, is_light) for every built-in's base `colors`.
+
+    Polarity is read off the palette's own `background` brightness instead of a
+    hand-maintained name frozenset: a light-authored theme that arrives as data
+    (``openamer_cli/skins/*.yaml``) must be audited as light without anyone
+    remembering to extend a list. LIGHT_AUTHORED stays as an explicit override
+    for palettes that render light without declaring a background.
+    """
     for name, skin in _BUILTIN_SKINS.items():
-        yield name, skin.get("colors", {}), name in LIGHT_AUTHORED
+        palette = skin.get("colors") or {}
+        is_light = name in LIGHT_AUTHORED
+        background = str(palette.get("background") or "")
+        if not is_light and len(background) == 7 and background.startswith("#"):
+            is_light = luminance(background) > 0.5
+        yield name, palette, is_light
 
 
 def _overlays():

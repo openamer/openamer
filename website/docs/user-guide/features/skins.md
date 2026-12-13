@@ -21,6 +21,14 @@ Conversational style and visual style are separate concepts:
 /skin mytheme        # switch to a custom skin from ~/.openamer/skins/mytheme.yaml
 ```
 
+The same three things work from a shell, outside a session:
+
+```bash
+openamer skin list                      # every skin resolved on this install
+openamer skin use sakura                # switch the active skin (also: /skin sakura)
+openamer skin set ui_tool '#00FFFF'     # tweak one color role of the active skin in place
+```
+
 Or set the default skin in `~/.openamer/config.yaml`:
 
 ```yaml
@@ -41,6 +49,45 @@ display:
 | `poseidon` | Ocean-god theme — deep blue and seafoam | `Poseidon Agent` | Deep blue to seafoam gradient. Ocean-themed spinners ("charting currents", "sounding the depth"). Trident ASCII art banner. |
 | `sisyphus` | Sisyphean theme — austere grayscale with persistence | `Sisyphus Agent` | Light grays with stark contrast. Boulder-themed spinners ("pushing uphill", "resetting the boulder", "enduring the loop"). Boulder-and-hill ASCII art banner. |
 | `charizard` | Volcanic theme — burnt orange and ember | `Charizard Agent` | Warm burnt orange to ember gradient. Fire-themed spinners ("banking into the draft", "measuring burn"). Dragon-silhouette ASCII art banner. |
+
+### Curated catalog (packaged)
+
+A second tier ships as **data, not code**: 22 palettes live in `openamer_cli/skins/*.yaml` and are folded into the registry at import time, so every packaged install resolves them. Adding a theme is a file; you no longer have to patch `skin_engine.py`.
+
+Each palette is a design identity — a background structure, one signal hue, one deliberate secondary — with everything else (hairlines, fills, tints, syntax roles) derived and pushed through the same contrast floors the tests enforce, so no skin ships an invisible border or an unreadable muted label.
+
+| Skin | Character | Ground |
+|------|-----------|--------|
+| `arctic` | Frost-blue signal on cool paper white | light |
+| `highcontrast` | Pure black on white, single blue signal | light |
+| `mint` | Clinical mint, bright and undecorated | light |
+| `monochrom` | Pure greyscale — only weight and value | light |
+| `oa27-light` | The acid-mint signal of OpenAmer 2027, printed on paper | light |
+| `paper` | Editorial paper, warm stock, ultramarine signal | light |
+| `sandstein` | Sandstone and ochre, matte daylight stock | light |
+| `oa27` | Signal ink — acid mint on deep ink, with a light pole | dark |
+| `burgund` | Library wine — burgundy and brass | dark |
+| `cobalt` | Cobalt signal on midnight navy | dark |
+| `graphite` | Brutalist monochrome, one saffron accent | dark |
+| `halide` | Darkroom — warm black, silver paper, cold cyan safelight | dark |
+| `kupfer` | Industrial copper and petrol, patina accents | dark |
+| `meridian` | Swiss editorial — signal red on neutral graphite | dark |
+| `nebula` | Holographic magenta/iris on deep indigo | dark |
+| `obsidian` | Platinum on true black, ice-blue signal | dark |
+| `polarlicht` | Aurora — arctic green and violet over polar night | dark |
+| `sakura` | Blossom pink with matcha secondary, quiet and precise | dark |
+| `terra` | Terracotta signal on burnt earth | dark |
+| `tinte` | Ink and sepia — writing-room blue, letterpress restraint | dark |
+| `verdant` | Chartreuse signal on deep forest ink | dark |
+| `vesper` | Amber lamplight on aubergine | dark |
+
+Run `openamer skin list` for the authoritative list on your install — it includes the legacy dictionary skins above plus anything you have in `~/.openamer/skins/`.
+
+### Light and dark poles
+
+A skin can carry both poles. `colors` is the pole the skin was authored on; a `light_colors` or `dark_colors` block is the opposite one, merged per key on top of it. In the desktop app this is what makes the light / dark / system toggle repaint the window instead of doing nothing — `skinToDesktopTheme()` hands the renderer `colors` as the light set and `darkColors` as the dark set. A skin with no overlay keeps the old single-mode behaviour: one palette in both slots.
+
+Body text is seeded from `banner_text` (a role the palette contract floors) and passed through the same contrast guard as the accent, so a pole-flipping overlay cannot pair a light ground with the dark pole's near-white ink.
 
 ## Complete list of configurable keys
 
@@ -263,7 +310,8 @@ OpenAmer Mod respects the `OPENAMER_HOME` environment variable, so it works with
 
 ## Operational notes
 
-- Built-in skins load from `openamer_cli/skin_engine.py`.
+- Built-in skins load from two places: the legacy dictionary in `openamer_cli/skin_engine.py` and the packaged YAML palettes in `openamer_cli/skins/*.yaml`, folded in by `_load_packaged_builtin_skins()`.
+- Adding a palette to the catalog is a new YAML file in `openamer_cli/skins/` — `scripts/skins/build_theme_catalog.py` generates audit-clean ones.
 - Unknown skins automatically fall back to `default`.
 - `/skin` updates the active CLI theme immediately for the current session.
 - User skins in `~/.openamer/skins/` take precedence over built-in skins with the same name.
