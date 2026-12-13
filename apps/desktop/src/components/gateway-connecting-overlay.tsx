@@ -397,8 +397,8 @@ function drawMonogram(
   // O
   ctx.beginPath()
   ctx.arc(cx, cy, ring, 0, Math.PI * 2)
-  ctx.lineWidth = 2.6
-  ctx.strokeStyle = alpha(bright, 0.6 + 0.38 * pulse)
+  ctx.lineWidth = 3.6
+  ctx.strokeStyle = alpha(bright, 0.72 + 0.28 * pulse)
   ctx.stroke()
 
   // The ring IS the meter: boot progress wraps the mark instead of sitting in a
@@ -446,7 +446,7 @@ function drawMonogram(
   ctx.lineCap = 'butt'
 
   // A
-  const a = ring * 0.56
+  const a = ring * 0.44
 
   ctx.beginPath()
   ctx.moveTo(cx - a * 0.68, cy + a * 0.62)
@@ -487,17 +487,17 @@ function BootMeter({ progress, message, reduce }: { progress: number; message: s
   return (
     <div className="w-[min(64vw,26rem)]">
       <div className="mb-2 flex items-baseline justify-between gap-4">
-        <span className="truncate font-mono text-[10px] tracking-[0.18em] text-(--theme-primary) uppercase opacity-70">
+        <span className="truncate font-mono text-[10px] tracking-[0.18em] text-(--boot-ink) uppercase opacity-70">
           {message}
         </span>
-        <span className="shrink-0 font-mono text-[10px] tracking-[0.1em] text-(--theme-primary) opacity-90 tabular-nums">
+        <span className="shrink-0 font-mono text-[10px] tracking-[0.1em] text-(--boot-ink) opacity-90 tabular-nums">
           {String(clamped).padStart(3, '0')}%
         </span>
       </div>
 
-      <div className="relative h-px w-full overflow-visible bg-(--theme-primary)/20">
+      <div className="relative h-px w-full overflow-visible bg-(--boot-ink)/20">
         <div
-          className="absolute inset-y-0 left-0 bg-(--theme-primary)"
+          className="absolute inset-y-0 left-0 bg-(--boot-ink)"
           style={{
             boxShadow: '0 0 12px color-mix(in srgb, var(--theme-primary) 70%, transparent)',
             transition: reduce ? 'none' : 'width 600ms cubic-bezier(0.22, 1, 0.36, 1)',
@@ -506,7 +506,7 @@ function BootMeter({ progress, message, reduce }: { progress: number; message: s
         />
 
         <div
-          className="absolute top-1/2 h-[3px] w-[3px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-(--theme-primary)"
+          className="absolute top-1/2 h-[3px] w-[3px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-(--boot-ink)"
           style={{
             animation: reduce ? 'none' : 'oa-core-beacon 1.8s ease-in-out infinite',
             boxShadow: '0 0 14px 2px color-mix(in srgb, var(--theme-primary) 65%, transparent)',
@@ -602,7 +602,12 @@ export function GatewayConnectingOverlay() {
         'fixed inset-0 z-[1200] overflow-hidden transition-opacity duration-500 ease-out',
         overlayHidden ? 'pointer-events-none opacity-0' : 'opacity-100'
       )}
-      style={{ backgroundColor: 'color-mix(in srgb, var(--theme-primary) 7%, #04060b)' }}
+      style={{
+        backgroundColor: 'color-mix(in srgb, var(--theme-primary) 7%, #04060b)',
+        // HUD ink: a dark theme primary would disappear on this stage, so every
+        // label leans on white instead of the raw theme colour.
+        ['--boot-ink' as string]: 'color-mix(in srgb, var(--theme-primary) 40%, #ffffff)'
+      }}
     >
       {/* Depth field: the camera flies through it on the way out. */}
       <div
@@ -641,7 +646,7 @@ export function GatewayConnectingOverlay() {
         <header className="flex items-start justify-between gap-4">
           <div className="flex items-center gap-3">
             <span
-              className="grid h-8 w-8 place-items-center rounded-full border font-mono text-[10px] font-bold tracking-[0.02em] text-(--theme-primary)"
+              className="grid h-8 w-8 place-items-center rounded-full border font-mono text-[10px] font-bold tracking-[0.02em] text-(--boot-ink)"
               style={{
                 animation: reduce ? 'none' : 'oa-core-beacon 3.2s ease-in-out infinite',
                 borderColor: 'color-mix(in srgb, var(--theme-primary) 55%, transparent)'
@@ -650,20 +655,20 @@ export function GatewayConnectingOverlay() {
               OA
             </span>
             <div className="flex flex-col leading-tight">
-              <span className="font-mono text-[10px] tracking-[0.34em] text-(--theme-primary) uppercase">
+              <span className="font-mono text-[10px] tracking-[0.34em] text-(--boot-ink) uppercase">
                 Sovereign Core
               </span>
-              <span className="font-mono text-[9px] tracking-[0.24em] text-(--theme-primary) uppercase opacity-45">
+              <span className="font-mono text-[9px] tracking-[0.24em] text-(--boot-ink) uppercase opacity-45">
                 Boot Sequence
               </span>
             </div>
           </div>
 
           <div className="flex flex-col items-end gap-1 leading-tight">
-            <span className="font-mono text-[9px] tracking-[0.22em] text-(--theme-primary) uppercase opacity-60">
+            <span className="font-mono text-[9px] tracking-[0.22em] text-(--boot-ink) uppercase opacity-60">
               {stage}
             </span>
-            <span className="font-mono text-[9px] tracking-[0.18em] text-(--theme-primary) opacity-40 tabular-nums">
+            <span className="font-mono text-[9px] tracking-[0.18em] text-(--boot-ink) opacity-40 tabular-nums">
               {(elapsed / 1000).toFixed(1)}s
             </span>
           </div>
@@ -676,10 +681,10 @@ export function GatewayConnectingOverlay() {
             className="flex flex-col items-center gap-2"
             style={{ animation: reduce ? 'none' : 'oa-boot-rise 900ms cubic-bezier(0.22, 1, 0.36, 1) both' }}
           >
-            <span className="font-mono text-[9px] tracking-[0.62em] text-(--theme-primary) uppercase opacity-60">
+            <span className="font-mono text-[9px] tracking-[0.62em] text-(--boot-ink) uppercase opacity-60">
               Ignition
             </span>
-            <h1 className="text-[22px] font-semibold tracking-[0.44em] text-(--theme-primary) uppercase sm:text-[26px]">
+            <h1 className="text-[22px] font-semibold tracking-[0.44em] text-(--boot-ink) uppercase sm:text-[26px]">
               Openamer
             </h1>
           </div>
@@ -688,7 +693,7 @@ export function GatewayConnectingOverlay() {
 
           <div
             aria-live="polite"
-            className="font-mono text-[9px] tracking-[0.3em] text-(--theme-primary) uppercase opacity-35"
+            className="font-mono text-[9px] tracking-[0.3em] text-(--boot-ink) uppercase opacity-35"
             role="status"
           >
             {overlayHidden ? '' : 'Establishing link'}
