@@ -382,6 +382,23 @@ def experiment_competitor_gap():
         # a reason to leave the capability sentence unmapped.
         ("emailed contract", "email/calendar agent integration (inbox + scheduling)"),
         ("schedule a meeting", "email/calendar agent integration (inbox + scheduling)"),
+        # Grown from a REAL signal (10.12.26): the competitor pipeline landed
+        #   "Deciding what an authenticated user may do - enforcing at the data
+        #    layer, preventing IDOR, and modelling roles without permission sprawl."
+        # That IS a capability description (an authorization / access-policy
+        # layer), so the lexicon having no token for it is a lexicon gap, not a
+        # broken upstream. Predicates all measured clean on that row: echo 0.33 at
+        # 122 chars (headline needs >= 0.6 AND < 160), no currency amounts, no
+        # dated phase, no rogue/destructive outcome, no `new X({` constructor.
+        # Measured over the 26 competitor rows this function reads (scoring `a`
+        # only, which is all that `signal` ever is):
+        #   `authenticated user` 1/26 -> that row IS this signal, 0 mis-maps
+        # Rejected, all measured over the same 26: `permission` / `enforcing` /
+        # `authenticated` each 1/26 (same row, but generic words that mis-map the
+        # moment another row merely mentions a permission), `authorization` /
+        # `access control` / `rbac` / `policy` / `authz` 0/26 (the corpus does
+        # not support them). The two-word phrase states the capability itself.
+        ("authenticated user", "authorization / access-policy layer"),
     )
     # --- the latest row may be an ARTICLE TITLE, not a capability description ---
     # Grown from a REAL signal (23.09.26): the consumer kept reporting

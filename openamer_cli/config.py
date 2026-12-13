@@ -4019,6 +4019,22 @@ OPTIONAL_ENV_VARS = {
         "category": "provider",
         "advanced": True,
     },
+    "DEMONROUTE_API_KEY": {
+        "description": "DemonRoute API key",
+        "prompt": "DemonRoute API key",
+        "url": "https://demonroute.com/",
+        "password": True,
+        "category": "provider",
+        "advanced": True,
+    },
+    "DEMONROUTE_BASE_URL": {
+        "description": "DemonRoute base URL override",
+        "prompt": "DemonRoute base URL (leave empty for default)",
+        "url": None,
+        "password": False,
+        "category": "provider",
+        "advanced": True,
+    },
     "FIREWORKS_API_KEY": {
         "description": "Fireworks AI API key",
         "prompt": "Fireworks AI API key",

@@ -47,12 +47,13 @@ def test_recall_finds_semantic_neighbour():
     old_wm = wm.WM
     try:
         wm.WM = os.path.join(tmp, "wm.jsonl")
-        wm.observe("RAM exhaustion kills the server process",
-                   "recovery requires releasing memory and restarting")
+        edge = wm.observe("server killed by OOM killer, exit code 137",
+                          "process dies with SIGKILL, restart frees memory")
+        assert edge is not None, "admission guard refused the fixture edge"
         hits = wm.recall("out of memory crash", k=3)
         assert hits, "recall must return results"
         assert hits[0]["score"] > 0.3, "top hit must be semantically close"
-        assert "RAM" in hits[0]["cause"] or "memory" in hits[0]["cause"].lower()
+        assert "oom" in hits[0]["cause"].lower() or "memory" in hits[0]["cause"].lower()
     finally:
         wm.WM = old_wm
         import shutil
@@ -74,7 +75,9 @@ def test_stats_embed_health():
     try:
         wm.WM = os.path.join(tmp, "wm.jsonl")
         for i in range(3):
-            wm.observe(f"test health edge {i} {time.time()}", "effect")
+            e = wm.observe(f"step {i}: server exits with OOM killer code 137",
+                           f"total_edges increases to {i + 1} after the run")
+            assert e is not None, "admission guard refused a fixture edge"
         s = wm.stats()
         assert s["embed_health"] == 1.0, f"test edges must embed real: {s}"
         assert s["total_edges"] >= 3
