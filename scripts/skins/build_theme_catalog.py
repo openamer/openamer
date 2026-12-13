@@ -153,7 +153,7 @@ THEMES: dict[str, dict] = {
     "prisma": dict(
         label="Prisma", light=False, bg="#04061B", fg="#E7EAFC", title="#FFFFFF",
         accent="#8F7CFF", secondary="#5FE3F5", tertiary="#FF6BD6",
-        ok="#4BE39B", warn="#FFC46B", error="#FF5F8A",
+        ok="#4BE39B", warn="#FFC46B", error="#FF5F8A", tint=0.08,
         prompt_symbol="◈", tool_prefix="▐",
         desc="Prismatic depth — refracted violet, cyan and magenta over vacuum indigo"),
     "arctic": dict(
