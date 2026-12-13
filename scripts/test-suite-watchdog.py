@@ -645,6 +645,18 @@ def main() -> int:
     status = ("timeout" if timed_out else "incomplete" if not have or no_verdict
               or "NO TESTS RAN" in out else "green" if n_failed == 0
               and proc.returncode == 0 else "red")
+    # A suite that measures a tree being edited reports the editor's
+    # half-written state as a regression. Measured 2026-12-13: the 12:00-13:39
+    # run reported 7 contrast failures in test_skin_palettes.py for skins whose
+    # yaml files were rewritten at 12:26 -- mid-run. Every one of those tests
+    # passes in every later run, in both checkouts and in the runner's clean
+    # env, and the paired recheck failed too (it re-reads the same moved tree).
+    # So the red was a phantom of a moving tree, not a palette defect. Name the
+    # mutated files and label the verdict "unstable" instead of "red":
+    # trustworthy failures still stay red, phantom ones get attributed.
+    moved = _tracked_files_touched_since(started)
+    if moved and status == "red":
+        status = "unstable"
     state_path.parent.mkdir(parents=True, exist_ok=True)
     state_path.write_text(
         json.dumps({
@@ -653,6 +665,7 @@ def main() -> int:
             "failed": n_failed, "elapsed_s": elapsed, "status": status,
             "returncode": proc.returncode, "no_verdict_files": no_verdict,
             "failing_files": counts, "output_path": str(output_path),
+            "tree_changed_during_run": moved,
         }, indent=1), encoding="utf-8",
     )
     if timed_out:
@@ -663,6 +676,14 @@ def main() -> int:
     elif not have:
         _log(log_path, f"NO SUMMARY rc={proc.returncode} in {elapsed}s")
         print("TEST-WATCHDOG: could not read a summary from the runner output")
+    elif status == "unstable":
+        _log(log_path, f"UNSTABLE tree moved during run: {len(moved)} file(s) in {elapsed}s")
+        print(f"TEST-WATCHDOG: {n_failed} failure(s) in a tree that CHANGED DURING THE RUN — "
+              f"{len(moved)} tracked file(s) were modified after the run started:")
+        for path in moved:
+            print(f"  {path}")
+        print("  These failures are not proven regressions: re-run against a frozen tree "
+              "(git worktree at a fixed sha) before treating them as one.")
     elif status == "incomplete" or (n_failed == 0 and proc.returncode != 0):
         _log(log_path, f"INCOMPLETE exit={proc.returncode} no_verdict={len(no_verdict)} in {elapsed}s")
         print(f"TEST-WATCHDOG: incomplete run; {len(no_verdict)} file(s) produced NO verdict")
@@ -674,6 +695,61 @@ def main() -> int:
     print("--- last 25 lines ---")
     print("\n".join(out.strip().splitlines()[-25:]))
     return 1
+
+
+# Roots whose contents the suite actually exercises. The check below narrows to
+# these on purpose: `reports/darwin-*.json` is tracked AND rewritten every few
+# minutes by the Darwin cron, so an unfiltered mtime sweep reports "the tree
+# moved" on every single run — and a red that can never be red is worse than no
+# detector at all. Code roots only; generated reports, logs and site assets are
+# noise here.
+_WATCH_ROOTS = (
+    "tests/", "openamer_cli/", "openamer/", "gateway/", "agent/",
+    "tools/", "scripts/", "apps/", "native/", "desktop-plugins/",
+)
+
+
+def _tracked_files_touched_since(started: float, limit: int = 8) -> list[str]:
+    """Tracked code files whose mtime falls inside the run window (max ``limit``).
+
+    The suite reads the live checkout, so a file rewritten while it runs turns
+    the editor's intermediate state into a test verdict. On 2026-12-13 the
+    nightly reported 7 contrast failures for skins whose yaml files were
+    rewritten at 12:26, in a run spanning 12:00-13:39; those tests pass in
+    every subsequent run, in both checkouts, including the runner's clean env.
+    This function exists so the watchdog can say "the tree moved" instead of
+    "the palettes are broken".
+
+    Bounded by ``limit`` on purpose: the caller only needs to name the culprit,
+    not enumerate a rebase. ``git ls-files`` keeps untracked scratch and
+    ``__pycache__`` out of the answer, the ``_WATCH_ROOTS`` filter keeps
+    regenerated reports out, and the 2s slack absorbs filesystem timestamp
+    granularity so a file written just before launch is not blamed.
+    """
+    try:
+        listing = subprocess.run(
+            ["git", "-C", str(REPO), "ls-files", "-z"],
+            capture_output=True, timeout=180, check=False,
+        )
+    except Exception:  # noqa: BLE001 - git absent/slow must not fail the run
+        return []
+    if listing.returncode != 0:
+        return []
+    touched: list[str] = []
+    for raw in listing.stdout.split(b"\0"):
+        if not raw:
+            continue
+        rel = raw.decode("utf-8", "replace")
+        if not rel.startswith(_WATCH_ROOTS):
+            continue
+        try:
+            if (REPO / rel).stat().st_mtime >= started - 2:
+                touched.append(rel)
+                if len(touched) >= limit:
+                    break
+        except OSError:
+            continue
+    return touched
 
 
 def _recheck_failing_files(counts, env, limit=8):

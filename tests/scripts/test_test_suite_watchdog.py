@@ -732,3 +732,80 @@ def _global_cron_budget(config_path: Path):
             if key.strip() == "script_timeout_seconds" and value.strip():
                 return int(value.strip())
     return None
+
+
+# --- tree-mutation detector --------------------------------------------------
+# The suite runs against the live checkout, so a file rewritten mid-run turns the
+# editor's intermediate state into a verdict. Measured 2026-12-13: a 12:00-13:39
+# run reported 7 contrast failures in test_skin_palettes.py for skins whose yaml
+# files were rewritten at 12:26; every one of those tests passes afterwards, in
+# both checkouts, so the red was a phantom of a moving tree. The watchdog now
+# names the mutated files and labels the verdict "unstable" instead of "red".
+
+
+def _git_repo(tmp_path: Path) -> Path:
+    """A throwaway git repo with one tracked file in a code root and one in reports/."""
+    import shutil
+    import subprocess
+
+    if shutil.which("git") is None:
+        pytest.skip("git is not available")
+    repo = tmp_path / "repo"
+    (repo / "tests").mkdir(parents=True)
+    (repo / "reports").mkdir()
+    (repo / "tests" / "test_x.py").write_text("def test_x():\n    assert True\n", encoding="utf-8")
+    (repo / "reports" / "darwin-fitness.json").write_text("{}\n", encoding="utf-8")
+    run = lambda *a: subprocess.run(["git", "-C", str(repo), *a], capture_output=True,  # noqa: E731
+                                    timeout=120, check=False)
+    run("init", "-q")
+    run("add", "-A")
+    run("-c", "user.email=t@example.com", "-c", "user.name=t", "commit", "-qm", "init")
+    return repo
+
+
+def test_mutation_detector_names_code_files_touched_during_the_run(wd, tmp_path, monkeypatch):
+    import time
+
+    repo = _git_repo(tmp_path)
+    monkeypatch.setattr(wd, "REPO", repo)
+    started = time.time() - 1.0
+
+    touched = wd._tracked_files_touched_since(started, limit=8)
+
+    assert touched == ["tests/test_x.py"], touched
+
+
+def test_mutation_detector_ignores_regenerated_reports(wd, tmp_path, monkeypatch):
+    """A tracked file the cron rewrites constantly must not fake a moving tree.
+
+    `reports/darwin-*.json` is tracked and regenerated every few minutes, so an
+    unfiltered mtime sweep would report "the tree moved" on every run and the
+    verdict could never be red again — a sensor that always speaks.
+    """
+    import time
+
+    repo = _git_repo(tmp_path)
+    monkeypatch.setattr(wd, "REPO", repo)
+    reports = repo / "reports" / "darwin-fitness.json"
+    reports.write_text('{"fitness": 1}\n', encoding="utf-8")   # rewritten mid-run
+
+    touched = wd._tracked_files_touched_since(time.time() - 3600, limit=8)
+
+    assert touched == ["tests/test_x.py"], touched
+
+
+def test_mutation_detector_says_nothing_when_the_tree_did_not_move(wd, tmp_path, monkeypatch):
+    import time
+
+    repo = _git_repo(tmp_path)
+    monkeypatch.setattr(wd, "REPO", repo)
+
+    assert wd._tracked_files_touched_since(time.time() + 3600) == []
+
+
+def test_mutation_detector_survives_a_missing_checkout(wd, tmp_path, monkeypatch):
+    """No git / no checkout must degrade to "no evidence", never to a crash."""
+    monkeypatch.setattr(wd, "REPO", tmp_path / "does-not-exist")
+
+    assert wd._tracked_files_touched_since(0) == []
+
