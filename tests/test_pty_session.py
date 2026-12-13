@@ -68,13 +68,35 @@ class FakeWS:
         self.close_code = code
 
 
+async def _wait_until(predicate, *, timeout=5.0, interval=0.01) -> bool:
+    """Poll observable state until ``predicate()`` holds (or the bound expires).
+
+    The drain loop needs several ``read_timeout`` (10ms) ticks to consume the
+    fake bridge's chunks. Waiting with a fixed ``asyncio.sleep(0.05)`` made that
+    a wall-clock race: the nightly suite runs 4-11 files in parallel on one box,
+    so 50ms of event-loop time was not always available and these tests reported
+    truncated replays (``b'hello ' == b'hello world'``, ``b'one' == b'onetwo'``)
+    and a session that was still alive -- a failure of the *wait*, not of the
+    session. Polling keeps the assertions exact and makes the wait load-proof.
+    """
+    loop = asyncio.get_running_loop()
+    deadline = loop.time() + timeout
+    while loop.time() < deadline:
+        if predicate():
+            return True
+        await asyncio.sleep(interval)
+    return predicate()
+
+
 @pytest.mark.asyncio
 async def test_attach_replays_buffer_then_streams_live():
     from openamer_cli.pty_session import PtySession
     bridge = FakeBridge([b"hello ", b"world", None])
     s = PtySession("k", bridge, buffer_cap=1024, read_timeout=0.01)
     await s.start()
-    await asyncio.sleep(0.05)                      # drain consumes "hello world"
+    assert await _wait_until(lambda: s.buffer.snapshot() == b"hello world"), (
+        f"drain never consumed the full payload: {s.buffer.snapshot()!r}"
+    )
     ws = FakeWS()
     await s.attach(ws)
     replay = b"".join(p for kind, p in ws.sent if kind == "bytes")
@@ -93,7 +115,9 @@ async def test_detach_keeps_draining_into_buffer():
     s.detach(ws)
     assert s.attached is False
     assert s.last_detached_at is not None
-    await asyncio.sleep(0.05)                      # "two" drains while detached
+    assert await _wait_until(lambda: s.buffer.snapshot() == b"onetwo"), (
+        f"drain while detached stalled: {s.buffer.snapshot()!r}"
+    )
     ws2 = FakeWS()
     await s.attach(ws2)
     replay = b"".join(p for kind, p in ws2.sent if kind == "bytes")
@@ -109,8 +133,9 @@ async def test_eof_marks_dead_and_closes_socket_4410():
     await s.start()
     ws = FakeWS()
     await s.attach(ws)
-    await asyncio.sleep(0.05)                      # drain hits None (EOF)
-    assert s.alive is False
+    assert await _wait_until(lambda: s.alive is False), (
+        "EOF never marked the session dead"
+    )
     assert ws.close_code == 4410
     await s.close()
 
