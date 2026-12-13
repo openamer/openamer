@@ -27,6 +27,7 @@ You need at least one way to connect to an LLM. Use `openamer model` to switch p
 | **Kimi / Moonshot (China)** | `KIMI_CN_API_KEY` in `~/.openamer/.env` (provider: `kimi-coding-cn`; aliases: `kimi-cn`, `moonshot-cn`) |
 | **Arcee AI** | `ARCEEAI_API_KEY` in `~/.openamer/.env` (provider: `arcee`; aliases: `arcee-ai`, `arceeai`) |
 | **GMI Cloud** | `GMI_API_KEY` in `~/.openamer/.env` (provider: `gmi`; aliases: `gmi-cloud`, `gmicloud`) |
+| **DemonRoute** | `DEMONROUTE_API_KEY` in `~/.openamer/.env` (provider: `demonroute`; alias: `demon-route`) |
 | **MiniMax** | `MINIMAX_API_KEY` in `~/.openamer/.env` (provider: `minimax`) |
 | **MiniMax China** | `MINIMAX_CN_API_KEY` in `~/.openamer/.env` (provider: `minimax-cn`) |
 | **xAI (Grok) — Responses API** | `XAI_API_KEY` in `~/.openamer/.env` (provider: `xai`) |
@@ -520,6 +521,27 @@ model:
 ```
 
 The base URL can be overridden with `GMI_BASE_URL` (default: `https://api.gmi-serving.com/v1`).
+
+### DemonRoute
+
+Anonymous OpenAI-compatible API for uncensored open-weight models via [DemonRoute](https://demonroute.com/) — API key authentication. Prompts are not used for training.
+
+```bash
+# DemonRoute
+openamer chat --provider demonroute --model deepseek-v4.1-flash-abliterated-fast
+# Requires: DEMONROUTE_API_KEY in ~/.openamer/.env
+```
+
+Or set it permanently in `config.yaml`:
+```yaml
+model:
+  provider: "demonroute"
+  default: "deepseek-v4.1-flash-abliterated-fast"
+```
+
+The base URL can be overridden with `DEMONROUTE_BASE_URL` (default: `https://api.demonroute.com/v1`).
+
+The default model clears the agent's 64,000-token minimum context with a 1,000,000-token window.
 
 ### StepFun
 

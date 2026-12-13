@@ -445,6 +445,159 @@ def test_capability_row_mentioning_a_phase_timeline_still_maps():
         kta.T = old
 
 
+def test_code_snippet_is_named_a_snippet_not_a_lexicon_gap():
+    """The 09.12.26 case: a DOCS CODE SAMPLE reported as a lexicon gap.
+
+    The row is a constructor call with its arguments inside braces -- it names
+    no capability, so growing the lexicon for it would map source code onto a
+    capability. Measured over the 27 competitor rows the function reads (scoring
+    `a` only): the constructor-call predicate trips 1/27 and that row IS this
+    signal -> 0 mis-maps. The signal is still quoted verbatim.
+    """
+    old = kta.T
+    try:
+        kta.T = _tmp_env([
+            ("What new agent architectures are trending on GitHub?",
+             "Agent = new Agent({  name: \"Translator Agent\",  instructions: "
+             "\"Translate English text to German\",  model: "
+             "\"openai/gpt-6-luna\",});const result = await supervisorAgent."),
+        ], tool_server_src=FAKE_TOOL_SERVER)
+        r = kta.experiment_competitor_gap()
+        assert r["measurable"] is True, r
+        assert "code snippet" in r["identified_gap"], r["identified_gap"]
+        assert "NOT mappable" in r["result"], r["result"]
+        assert "not a lexicon gap" in r["result"], r["result"]
+        assert "extraction-side gap" in r["result"], r["result"]
+        assert "grow the capability lexicon" not in r["proposed_fix"], r["proposed_fix"]
+        assert "Translator Agent" in r["insight_analyzed"], r["insight_analyzed"]
+        assert r["signal_candidates"] == 1, r
+    finally:
+        kta.T = old
+
+
+def test_capability_row_containing_a_code_call_still_maps():
+    """Guard the ORDERING: the lexicon runs BEFORE the code-snippet predicate.
+
+    A genuine capability sentence that ALSO shows a constructor call must keep
+    mapping -- otherwise the predicate would swallow content. This row trips
+    the snippet predicate (`new Agent({`) AND carries a lexicon token
+    (`sandbox`), so it fails if the predicate is checked first. Same invariant
+    the cost-, status- and incident-ordering tests pin, for the same reason.
+    """
+    old = kta.T
+    try:
+        kta.T = _tmp_env([
+            ("Competitor intelligence: new agent SDK features",
+             "Sandboxed execution via const a = new Agent({ sandbox: true }); "
+             "runs every tool call in an isolated container."),
+        ], tool_server_src=FAKE_TOOL_SERVER)
+        r = kta.experiment_competitor_gap()
+        assert r["measurable"] is True, r
+        assert "code snippet" not in r["identified_gap"], r["identified_gap"]
+        assert "NOT mappable" not in r["result"], r["result"]
+        assert "sandboxed execution" in r["identified_gap"], r["identified_gap"]
+    finally:
+        kta.T = old
+
+
+def test_email_calendar_agent_row_maps_instead_of_being_called_junk():
+    """Regression (live 09.12.26): newsletter chrome around a real capability.
+
+    The competitor pipeline landed a newsletter item with a "Latest In AI"
+    heading followed by a genuine capability sentence (an agent inside email
+    threads that reviews documents and books meetings). The consumer reported
+    it as "signal NOT mappable ... lexicon gap". Measured: len(a) 137 (inside
+    the headline bound) but echo 0.12, so the headline discriminator (needs
+    echo >= 0.6) left it on the lexicon path and the lexicon had no token.
+    """
+    old = kta.T
+    try:
+        kta.T = _tmp_env([
+            ("Competitor intelligence: Amazon blames human employees for an AI "
+             "coding agent's mistake",
+             "Latest In AI\n\nOpenAI suggests asking your Dot to review an "
+             "emailed contract or CCing the AI agent on a thread to help "
+             "schedule a meeting."),
+        ], tool_server_src=FAKE_TOOL_SERVER)
+        r = kta.experiment_competitor_gap()
+        assert r["measurable"] is True, r
+        assert "NOT mappable" not in r["result"], r["result"]
+        # MEASURED on the live corpus: `schedule a meeting` 18 > `emailed
+        # contract` 16, both 1/21 rows with 0 mis-maps. Longest-match makes the
+        # label deterministic even though both tokens carry the same one.
+        assert "email/calendar agent integration" in r["identified_gap"], r["identified_gap"]
+    finally:
+        kta.T = old
+
+
+def test_generic_email_or_meeting_word_does_not_map_a_capability():
+    """Anti-overfit guard: the generic nouns were REJECTED, not silently used.
+
+    `email`, `emailed`, `meeting` and `contract` each matched 1/21 rows on the
+    live corpus, but as bare nouns they would mis-map the first future row that
+    merely mentions an email or a meeting. Only the two-word phrases were
+    accepted, so a row that mentions the nouns generically must still be
+    reported as unmappable rather than mapped onto the email/calendar label.
+    """
+    old = kta.T
+    try:
+        kta.T = _tmp_env([
+            ("Competitor intelligence: what is a good support workflow?",
+             "Support teams answer email and join a meeting every morning."),
+        ], tool_server_src=FAKE_TOOL_SERVER)
+        r = kta.experiment_competitor_gap()
+        assert "email/calendar agent integration" not in r["identified_gap"], r["identified_gap"]
+        assert "NOT mappable" in r["result"], r["result"]
+    finally:
+        kta.T = old
+
+
+def test_authz_capability_row_maps_to_its_own_layer():
+    """Regression (live 10.12.26): a data-layer authorization sentence.
+
+    The competitor pipeline landed "Deciding what an authenticated user may do -
+    enforcing at the data layer, preventing IDOR, and modelling roles without
+    permission sprawl." Every discriminator measured clean on that row (echo
+    0.33, len 122, no currency amounts, no dated phase, no incident, no
+    constructor call), so it reached the lexicon, which had no token and
+    reported "signal NOT mappable". MEASURED over the 26 competitor rows:
+    `authenticated user` 1/26 and that row IS this signal -- 0 mis-maps.
+    """
+    old = kta.T
+    try:
+        kta.T = _tmp_env([
+            ("Competitor intelligence: authorization patterns that scale",
+             "Deciding what an authenticated user may do - enforcing at the data "
+             "layer, preventing IDOR, and modelling roles without permission sprawl."),
+        ], tool_server_src=FAKE_TOOL_SERVER)
+        r = kta.experiment_competitor_gap()
+        assert r["measurable"] is True, r
+        assert "NOT mappable" not in r["result"], r["result"]
+        assert "authorization / access-policy layer" in r["identified_gap"], r["identified_gap"]
+    finally:
+        kta.T = old
+
+
+def test_bare_permission_word_does_not_hijack_an_unrelated_row():
+    """The other half of the contract: the new token must not over-reach.
+
+    A row that mentions a permission and a roles legend in passing describes no
+    capability that `authenticated user` names, so it must stay honestly
+    unmappable instead of inheriting the access-policy gap.
+    """
+    old = kta.T
+    try:
+        kta.T = _tmp_env([
+            ("Competitor intelligence: what is a good support workflow?",
+             "The dashboard shows a permission badge and a roles legend."),
+        ], tool_server_src=FAKE_TOOL_SERVER)
+        r = kta.experiment_competitor_gap()
+        assert "authorization / access-policy layer" not in r["identified_gap"], r["identified_gap"]
+        assert "NOT mappable" in r["result"], r["result"]
+    finally:
+        kta.T = old
+
+
 if __name__ == "__main__":
     fails = 0
     for name, fn in sorted(globals().items()):

@@ -132,3 +132,46 @@ def test_prune_decision_matches_per_pair_cosine(monkeypatch, tmp_path):
 
     got = wm.prune(dry_run=True)
     assert got["removed"] == removed and got["kept"] == len(kept)
+
+
+def test_prune_never_drops_a_prediction_as_duplicate_of_its_source_fact(monkeypatch, tmp_path):
+    """Cross-kind near-duplicates are NOT duplicates (bug measured 2026-12-13).
+
+    knowledge_to_action projects a stored fact into a prediction whose text is
+    the same cause plus an "expect: " prefixed effect. Measured cosine against
+    the source fact on the live store: 0.9917 and 0.9943 -- well above 0.97.
+    Because prune() compared across kinds, every prediction was deleted as a
+    duplicate of the fact it came from: 26 predictions logged in one day, 2
+    survived. The eviction also defeated the re-projection guard (`already`
+    reads the store), so the same 3 facts were projected again and again and
+    20 of 30 cycles collapsed onto the predict-world arm.
+    """
+    edges = []
+    for i in range(8):                      # orthogonal filler -> no pruning
+        v = [0.0] * wm.DIM
+        v[i] = 1.0
+        edges.append({"ts": f"2026-01-0{i+1}T00:00:00", "schema_version": 2,
+                      "kind": "fact", "cause": f"c{i}", "effect": f"e{i}",
+                      "embedding": v, "embed_ok": True})
+    fact_emb = [0.1] * wm.DIM
+    pred_emb = [0.1] * wm.DIM
+    pred_emb[0] += 1e-7                     # cosine > 0.97, i.e. would be pruned
+    edges.append({"ts": "2026-02-01T00:00:00", "schema_version": 2, "kind": "fact",
+                  "cause": "a cron call raises TimeoutError after 600s",
+                  "effect": "TimeoutError kills the job mid-work",
+                  "embedding": fact_emb, "embed_ok": True})
+    edges.append({"ts": "2026-02-02T00:00:00", "schema_version": 2, "kind": "prediction",
+                  "cause": "a cron call raises TimeoutError after 600s",
+                  "effect": "expect: TimeoutError kills the job mid-work",
+                  "embedding": pred_emb, "embed_ok": True})
+    store = pathlib.Path(tmp_path) / "world_model.jsonl"
+    store.write_text("\n".join(json.dumps(e) for e in edges) + "\n", encoding="utf-8")
+    monkeypatch.setattr(wm, "WM", str(store))
+
+    got = wm.prune(dry_run=False)
+
+    assert got["removed"] == 0, (
+        f"prune() deleted a prediction as a duplicate of its source fact: {got}"
+    )
+    kinds = [e.get("kind") for e in wm._load()]
+    assert kinds.count("prediction") == 1, "the prediction did not survive prune()"
