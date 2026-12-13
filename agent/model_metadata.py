@@ -329,6 +329,16 @@ DEFAULT_CONTEXT_LENGTHS = {
     # still hit the generic 256K fallback.
     "kimi-k3": 1_048_576,
     "kimi": 262144,
+    # DemonRoute — featured 1M-context models, verified on the live
+    # demonroute.com model detail pages (2026-12-12). Keys use substring
+    # matching (longest-first), so e.g. "deepseek-v4.1-flash-abliterated-fast"
+    # resolves to 1M while other DeepSeek slugs still hit their own entries.
+    "deepseek-v4.1-flash-abliterated-fast": 1_000_000,
+    "qwen4-35b-a3b-abliterated": 1_048_576,
+    "glm-5.3-flash-abliterated": 1_048_576,
+    "kimi-k3.1-pro-uncensored": 1_000_000,
+    "qwen3.8-max-uncensored": 1_000_000,
+    "deepseek-v4-pro-uncensored": 1_000_000,
     # Upstage Solar — api.upstage.ai/v1/models does not return context_length,
     # so these fallbacks keep token budgeting / compression from probing down
     # to the 128k default. Ids are matched longest-first, so dated variants

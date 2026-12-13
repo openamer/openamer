@@ -432,6 +432,17 @@ _PROVIDER_MODELS: dict[str, list[str]] = {
         "anthropic/claude-sonnet-4.6",
         "openai/gpt-5.4",
     ],
+    "demonroute": [
+        # Mirrors plugins/model-providers/demonroute fallback_models.
+        # First entry is the default: 1M context, above the agent's
+        # 64,000-token startup minimum.
+        "deepseek-v4.1-flash-abliterated-fast",
+        "qwen4-35b-a3b-abliterated",
+        "glm-5.3-flash-abliterated",
+        "kimi-k3.1-pro-uncensored",
+        "qwen3.8-max-uncensored",
+        "deepseek-v4-pro-uncensored",
+    ],
     "opencode-zen": [
         "kimi-k2.5",
         "kimi-k2.6",
@@ -1288,6 +1299,7 @@ _PROVIDER_ALIASES = {
     "arceeai": "arcee",
     "gmi-cloud": "gmi",
     "gmicloud": "gmi",
+    "demon-route": "demonroute",
     "fireworks-ai": "fireworks",
     "fw": "fireworks",
     "minimax-china": "minimax-cn",
