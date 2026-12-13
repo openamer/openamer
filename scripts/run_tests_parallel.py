@@ -232,6 +232,22 @@ def _lower_own_priority() -> str:
         return f"normal (could not lower priority: {exc})"
 
 
+def _expand_path_args(raw: str | list[str]) -> list[str]:
+    """Flatten ``--paths`` values from either CLI shape into a root list.
+
+    ``--paths`` takes ``nargs="+"``, so ``--paths a b`` arrives as a list while
+    the colon-separated form and the env default arrive as one string. Both go
+    through ``_split_path_list``. Measured 2026-12-13: ``--paths f1 f2`` ran ONE
+    file, because argparse took ``f1`` as the single value and ``f2`` became a
+    positional root that then replaced ``--paths`` wholesale — a green gate that
+    had silently skipped half of what the caller named.
+    """
+    items = [raw] if isinstance(raw, str) else list(raw)
+    out: list[str] = []
+    for item in items:
+        out.extend(_split_path_list(item))
+    return out
+
 
 def _split_path_list(raw: str) -> list[str]:
     """Split a colon-separated path list without breaking Windows drive letters.
@@ -1105,8 +1121,13 @@ def main() -> int:
     )
     parser.add_argument(
         "--paths",
-        default=os.environ.get("OPENAMER_TEST_PATHS", ":".join(_DEFAULT_ROOTS)),
-        help="Colon-separated discovery roots (default: 'tests')",
+        nargs="+",
+        metavar="PATH",
+        default=[os.environ.get("OPENAMER_TEST_PATHS", ":".join(_DEFAULT_ROOTS))],
+        help=(
+            "Discovery roots: one or more, space-separated or as a single "
+            "colon-separated string (default: 'tests')"
+        ),
     )
     parser.add_argument(
         "--include-integration",
@@ -1318,7 +1339,7 @@ def main() -> int:
         if args.paths_positional:
             roots = [repo_root / p for p in args.paths_positional]
         else:
-            roots = [repo_root / p for p in _split_path_list(args.paths)]
+            roots = [repo_root / p for p in _expand_path_args(args.paths)]
 
         if args.include_integration:
             # Caller takes responsibility — typically used via explicit -k filter.
@@ -1534,7 +1555,7 @@ def main() -> int:
         # conservatively targeted, even when they happen to select every test.
         _scope = "targeted" if (
             args.paths_positional or args.files or slice_count > 1
-            or _split_path_list(args.paths) != _DEFAULT_ROOTS
+            or _expand_path_args(args.paths) != _DEFAULT_ROOTS
             or pytest_passthrough
         ) else "full"
         _revision = None

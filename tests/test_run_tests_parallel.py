@@ -522,3 +522,32 @@ def test_long_file_emits_heartbeat_lines(tmp_path: Path) -> None:
     ]
     assert len(heartbeats) >= 2, proc.stdout
     assert "1 tests passed" in proc.stdout
+
+
+def test_paths_accepts_several_roots(tmp_path: Path) -> None:
+    """``--paths a b`` runs BOTH roots, not just the last one.
+
+    Measured 2026-12-13: ``--paths tests/f1.py tests/f2.py`` ran one file and
+    reported green. argparse took ``f1`` as the single ``--paths`` value and
+    ``f2`` became a positional root, which replaces ``--paths`` wholesale — so
+    the gate silently skipped half of what the caller named.
+    """
+    roots = []
+    for name in ("probe_a", "probe_b"):
+        d = tmp_path / name
+        d.mkdir()
+        (d / f"test_{name}.py").write_text(
+            f"def test_{name}():\n    assert True\n", encoding="utf-8",
+        )
+        roots.append(str(d))
+
+    repo_root = Path(__file__).resolve().parent.parent
+    proc = subprocess.run(
+        [sys.executable, str(repo_root / "scripts" / "run_tests_parallel.py"),
+         "--paths", *roots, "-j", "1", "--file-timeout", "120"],
+        cwd=repo_root, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+        text=True, encoding="utf-8", errors="replace", timeout=180,
+    )
+    assert proc.returncode == 0, proc.stdout
+    assert "probe_a" in proc.stdout and "probe_b" in proc.stdout, proc.stdout
+    assert "2 tests passed" in proc.stdout, proc.stdout
