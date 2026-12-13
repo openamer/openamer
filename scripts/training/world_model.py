@@ -471,7 +471,17 @@ def _load_unlocked():
 
 
 def prune(max_dupes=2, dry_run=False):
-    """Remove near-duplicate edges (cosine > 0.97 on same kind).
+    """Remove near-duplicate edges (cosine > 0.97, same kind only).
+
+    KIND IS PART OF THE IDENTITY (measured 2026-12-13). The loop compared every
+    edge against every kept one, so a prediction was matched against the FACT it
+    was projected from -- same cause, effect differing only by an "expect: "
+    prefix, measured cosine 0.9917/0.9943, far above the 0.97 cut. On the live
+    store knowledge_to_action logged 26 successful predictions in one day and 2
+    survived the next prune; the eviction also defeated the re-projection guard
+    (it reads the store), so the same 3 facts were projected again and again and
+    20 of 30 cycles collapsed onto the predict-world arm. Cross-kind pairs are
+    never duplicates; within one kind the original rule stands.
 
     Forgetting is part of learning: the internet-learner observes similar
     pages every night; without pruning the store grows with repetition,
@@ -492,25 +502,28 @@ def prune(max_dupes=2, dry_run=False):
     # pairwise comparison (3 sums over 768 dims per call), so a 466-edge store
     # cost 250M function calls / 43 s per nightly run. Normalising up front keeps
     # the identical >0.97 decision while making each comparison a single dot.
-    seen_norm = []  # normalised embeddings of kept clusters
+    seen_norm = []  # (normalised embedding, kind) of kept clusters
     for e in edges:
         emb = e.get("embedding") or []
         if not emb or not e.get("embed_ok"):
-            kept.append(e)  # never drop un-embedded edges — they carry info
+            kept.append(e)  # never drop un-embedded edges - they carry info
             continue
         n = _normalise(emb)
         if n is None:
             kept.append(e)
             continue
+        kind = e.get("kind", "fact")
         dup_found = False
         for prev in seen_norm:
-            if _dot(n, prev) > 0.97:
+            if prev[1] != kind:
+                continue          # 'same kind' - cross-kind is not a duplicate
+            if _dot(n, prev[0]) > 0.97:
                 dup_found = True
                 break
         if dup_found:
             removed += 1
         else:
-            seen_norm.append(n)
+            seen_norm.append((n, kind))
             kept.append(e)
     # SAFETY: if pruning would remove >30% something is wrong (embeddings
     # collapsed?) — abort instead of destroying the store
