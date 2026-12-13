@@ -398,7 +398,29 @@ def experiment_competitor_gap():
         # moment another row merely mentions a permission), `authorization` /
         # `access control` / `rbac` / `policy` / `authz` 0/26 (the corpus does
         # not support them). The two-word phrase states the capability itself.
-        ("authenticated user", "authorization / access-policy layer"),
+        ("authenticated user", "authorization / access-policy layer"),        # Grown from a REAL signal (13.12.26): the competitor pipeline landed
+        #   "Jun 18, 2026 63% Token Reduction, /ask-matt, /writing-great-skills
+        #    Skills v1.0 update: 63% token reduction, new routing skills,
+        #    domain modeling & codebase design."
+        # The date + slug list is scrape chrome around a REAL capability
+        # sentence: a skills pack that cuts prompt tokens by routing a prompt
+        # to the one skill it needs instead of loading the whole index. So this
+        # is a lexicon gap (class 1), not a changelog blob to discard.
+        # Every predicate measured clean on that row: echo 0.12 at 162 chars
+        # (headline needs >= 0.6 AND < 160), no verbatim-repeated nav segment,
+        # 0 currency amounts, no dated phase, no rogue/destructive outcome, no
+        # `new X({` constructor.
+        # Measured over the 21 competitor rows the running cycle reads (scoring
+        # `a` only, which is all that `signal` ever is):
+        #   `routing skills` 1/21 -> that row IS this signal, 0 mis-maps
+        # Rejected, all measured on the same 21: `skill routing` 0 (word
+        # order), `routing layer` 0, `prompt routing` 0, `skills v1.0` 1 (the
+        # release label, not a capability), `token reduction` 1, `domain
+        # modeling` 1 and `codebase design` 1 (a claimed metric and two topic
+        # packs -- none of them names the dispatch mechanism behind the cut).
+        # The two-word phrase states the mechanism itself.
+        ("routing skills", "skill-routing layer (dispatch to one skill, not the whole index)"),
+
     )
     # --- the latest row may be an ARTICLE TITLE, not a capability description ---
     # Grown from a REAL signal (23.09.26): the consumer kept reporting
