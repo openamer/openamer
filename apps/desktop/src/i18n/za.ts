@@ -14,9 +14,11 @@ export const za = defineLocale({
       signInToRemoteGateway: 'Dengjlu haeuj gvanjgwz gyae',
       identityProvider: 'cangh hawj sienfaenh mwngz',
       title: 'OpenAmer mbouj ndaej hwnj.',
-      description: 'Ganghguei laeng mbouj hwnj. Sawq ndeu ndaw buh gouq laj neix. Giz neix mbouj cawz vah mwngz roxnaeuz sezdingh mwngz.',
+      description:
+        'Ganghguei laeng mbouj hwnj. Sawq ndeu ndaw buh gouq laj neix. Giz neix mbouj cawz vah mwngz roxnaeuz sezdingh mwngz.',
       remoteTitle: 'Aek dengjluz ganghguei gyae.',
-      remoteDescription: 'Hoiqva ganghguei gyae mwngz gvaq lo. Dengjluz lij daeuj lienz dauq. Giz neix mbouj cawz vah mwngz roxnaeuz sezdingh mwngz.',
+      remoteDescription:
+        'Hoiqva ganghguei gyae mwngz gvaq lo. Dengjluz lij daeuj lienz dauq. Giz neix mbouj cawz vah mwngz roxnaeuz sezdingh mwngz.',
       retry: 'Sawq lij',
       repairInstall: 'Saeu onjang',
       useLocalGateway: 'Yungh ganghguei deihfongh',
@@ -25,13 +27,15 @@ export const za = defineLocale({
       openLogs: 'Hai geiq',
       repairHint: 'Saeu lij hwnj onjang, ndaej aeu geij faen youq gwnz cih moq.',
       signOutAndSignIn: 'Ok bae & dengjluz',
-      remoteFailureHint: 'Cazyawj URL ganghguei caeuq dengjluz youq ndaw Sezdingh ganghguei, roxnaeuz vuenh bae ganghguei deihfongh.',
+      remoteFailureHint:
+        'Cazyawj URL ganghguei caeuq dengjluz youq ndaw Sezdingh ganghguei, roxnaeuz vuenh bae ganghguei deihfongh.',
       hideRecentLogs: 'Aemq geiq gyawj',
       showRecentLogs: 'Hansij geiq gyawj',
       signedInTitle: 'Dengjluz le',
       signedInMessage: 'Lienz dauq daengz ganghguei gyae…',
-      remoteSignInHint: signInLabel => `Uphuma kuseshoni yobrawuza olungezantsi olugcinwe, bese uvula ${signInLabel}. Sebenzisa umnyango wasekhaya ukuze uguqule ku-backend obambisene.`,
-      signInWithProvider: provider => `Fika nge-${provider}`,
+      remoteSignInHint: signInLabel =>
+        `Uphuma kuseshoni yobrawuza olungezantsi olugcinwe, bese uvula ${signInLabel}. Sebenzisa umnyango wasekhaya ukuze uguqule ku-backend obambisene.`,
+      signInWithProvider: provider => `Fika nge-${provider}`
     },
     ready: 'OpenAmer Desktop ndei lo',
     steps: {
@@ -39,7 +43,7 @@ export const za = defineLocale({
       loadingSettings: 'Cang sezdingh OpenAmer',
       loadingSessions: 'Cang hoiqva gyawj',
       startingDesktopConnection: 'Hwnj lienz ciep desktop',
-      startingOpenAmerDesktop: 'Hwnj OpenAmer Desktop…',
+      startingOpenAmerDesktop: 'Hwnj OpenAmer Desktop…'
     },
     errors: {
       backgroundExited: 'Gohcwngz laeng OpenAmer ok bae lo.',
@@ -48,9 +52,9 @@ export const za = defineLocale({
       desktopBootFailed: 'Desktop hwnj baih lo.',
       gatewayConnectionLost: 'Deng duenh lienz ciep daengz ganghguei.',
       gatewaySignInRequired: 'Aek dengjluz ganghguei.',
-      ipcBridgeUnavailable: 'IPC giuz desktop mbouj ndaej yungh.',
+      ipcBridgeUnavailable: 'IPC giuz desktop mbouj ndaej yungh.'
     },
-    desktopBootFailedWithMessage: message => `Ukubhuta kwe-desktop kushonile: ${message}`,
+    desktopBootFailedWithMessage: message => `Ukubhuta kwe-desktop kushonile: ${message}`
   },
   notifications: {
     region: 'Tunghzih',
@@ -62,7 +66,8 @@ export const za = defineLocale({
     copyDetail: 'Fuk siengqmingz',
     copyDetailFailed: 'Mbouj ndaej fuk siengqmingz tunghzih',
     backendOutOfDateTitle: 'Baihndaw gvaqseiz',
-    backendOutOfDateMessage: 'OpenAmer baihndaw mwngz laux gvaq aen desktop neix, mbouj hix ndaej yungh ndei. Haeujmwh hawj doengz.',
+    backendOutOfDateMessage:
+      'OpenAmer baihndaw mwngz laux gvaq aen desktop neix, mbouj hix ndaej yungh ndei. Haeujmwh hawj doengz.',
     installMethodUnsupportedTitle: 'Fuengsik an cang mbouj cizciz',
     updateOpenAmer: 'Haeujmwh OpenAmer',
     updateReadyTitle: 'Haeujmwh baenz le',
@@ -71,11 +76,12 @@ export const za = defineLocale({
       elevenLabsNeedsKey: 'ElevenLabs STT aeu ELEVENLABS_API_KEY.',
       elevenLabsRejectedKey: 'ElevenLabs gik yaozsiz API (401).',
       gatewayAuthFailed: 'Gvanjgwz yiemzcingq satbai — yawj API_SERVER_KEY mwngz.',
-      methodNotAllowed: 'Baihndaw desktop gik gij cingqciengz de (405 Method Not Allowed). Lij laengz hwnj OpenAmer Desktop.',
+      methodNotAllowed:
+        'Baihndaw desktop gik gij cingqciengz de (405 Method Not Allowed). Lij laengz hwnj OpenAmer Desktop.',
       microphonePermission: 'Cwngci microphone mbouj hawj.',
       openaiRejectedApiKey: 'OpenAI gik yaozsiz API.',
       openaiTtsNeedsKey: 'OpenAI TTS aeu VOICE_TOOLS_OPENAI_KEY roxnaeuz OPENAI_API_KEY.',
-      openaiRejectedApiKeyWithStatus: status => `I-OpenAI yaphika i-API key (${status} invalid_api_key).`,
+      openaiRejectedApiKeyWithStatus: status => `I-OpenAI yaphika i-API key (${status} invalid_api_key).`
     },
     voice: {
       configureSpeechToText: 'Swhcunh speech-to-text bae yungh fuzsieng mode.',
@@ -94,7 +100,7 @@ export const za = defineLocale({
       transcriptionFailed: 'Fuzsieng bienq vah satbai',
       transcriptionUnavailable: 'Saw sing caengz miz.',
       tryRecordingAgain: 'Lwg gyaemq dem.',
-      unavailable: 'Vah mbouj miz.',
+      unavailable: 'Vah mbouj miz.'
     },
     native: {
       approvalTitle: 'Aeu doengj.',
@@ -107,10 +113,10 @@ export const za = defineLocale({
       turnErrorTitle: 'Baez bai.',
       backgroundDoneTitle: 'Hong laeng sat leux.',
       backgroundFailedTitle: 'Hong laeng bai leux.',
-      creditsTitle: 'Ngaenz.',
+      creditsTitle: 'Ngaenz.'
     },
     more: count => `${count} ezinye ${count === 1 ? 'notification' : 'notifications'}`,
-    updateReadyMessage: count => `Ushintsho olusha lwe-${count} ${count === 1 ? '' : 's'} luyakwazi.`,
+    updateReadyMessage: count => `Ushintsho olusha lwe-${count} ${count === 1 ? '' : 's'} luyakwazi.`
   },
   common: {
     apply: 'Yingqyung',
@@ -151,7 +157,7 @@ export const za = defineLocale({
     update: 'Gengjsaen',
     on: 'Hai',
     off: 'Gven',
-    tryHint: term => `Zama “${term}”`,
+    tryHint: term => `Zama “${term}”`
   },
   fileMenu: {
     revealFinder: 'Hai youq Finder',
@@ -166,7 +172,7 @@ export const za = defineLocale({
     renameLabel: 'Mingz moq',
     deleteBody: 'De aek deng sienq daengz lajbin — mwngz ndaej fuk dauq de youq giz haenx.',
     pathCopied: 'Loh fuk bae lo',
-    deleteTitle: name => `Susa ${name}?`,
+    deleteTitle: name => `Susa ${name}?`
   },
   keybinds: {
     set: 'Sij',
@@ -175,7 +181,7 @@ export const za = defineLocale({
       profiles: 'Bauqmingz',
       session: 'Baez',
       navigation: 'Daih loh',
-      view: 'Yawj',
+      view: 'Yawj'
     },
     actions: {
       'keybinds.openPanel': 'Hai loh dinj gienqbonj',
@@ -183,7 +189,7 @@ export const za = defineLocale({
       'nav.commandCenter': 'Hai cunghsinh mingzlingh',
       'nav.settings': 'Hai sijcangh',
       'nav.profiles': 'Hai bauqmingz',
-      'nav.skills': 'Hai gi\'naengz',
+      'nav.skills': "Hai gi'naengz",
       'nav.messaging': 'Hai doxgauq',
       'nav.artifacts': 'Hai gij doxgaiq',
       'nav.cron': 'Hai hong anbaiz',
@@ -254,7 +260,7 @@ export const za = defineLocale({
       'composer.slash': 'Bienq mingzlingz slash',
       'composer.help': 'Bang vaiq',
       'composer.history': 'Ciep popover / lizsij',
-      'composer.cancel': 'Dup popover · biq run',
+      'composer.cancel': 'Dup popover · biq run'
     },
     title: 'Banj genj loh gaenj.',
     search: 'Ra loh gaenj…',
@@ -263,7 +269,7 @@ export const za = defineLocale({
     resetAll: 'Dingh gwnq cungj.',
     pressKey: 'Nem aen genj…',
     subtitle: open => `Bosha isiqqi ukuze ulibophe kabusha · ${open} livula kabusha le phanele.`,
-    conflictWith: label => `Kunye nobopho lwe-“${label}”`,
+    conflictWith: label => `Kunye nobopho lwe-“${label}”`
   },
   billingBlock: {
     titleOpenamer: 'OpenAmer ngaenz noix leux.',
@@ -271,7 +277,7 @@ export const za = defineLocale({
     openBilling: 'Hai zhangj.',
     addCredits: 'Gyangj ngaenz.',
     dismiss: 'Gven.',
-    titleProvider: provider => `Amakredithi aphelile — ${provider}`,
+    titleProvider: provider => `Amakredithi aphelile — ${provider}`
   },
   titlebar: {
     hideSidebar: 'Bik bai houx.',
@@ -291,7 +297,7 @@ export const za = defineLocale({
     layoutEditorTitle: 'Bienj baij — ⌘-diemj dingh baij gwnq.',
     minimize: 'Zouxzoux',
     maximize: 'Daekdaek',
-    closeWindow: '关闭',
+    closeWindow: '关闭'
   },
   settings: {
     plugins: {
@@ -299,10 +305,11 @@ export const za = defineLocale({
       kinds: {
         bundled: 'bausangz',
         disk: 'youq cizbanj',
-        runtime: 'yunzsingz',
+        runtime: 'yunzsingz'
       },
       title: 'Pluginh desktop',
-      blurb: 'Cungj gienhminz UI daeuj ndaej app neix — cangq gwnz build, roxnaeuz coq ndaej desktop-plugins folder (aen OpenAmer sij). Mbouj hoiqdaeuj aen plugin youq ndaej, daeuj bae gvaq restart.',
+      blurb:
+        'Cungj gienhminz UI daeuj ndaej app neix — cangq gwnz build, roxnaeuz coq ndaej desktop-plugins folder (aen OpenAmer sij). Mbouj hoiqdaeuj aen plugin youq ndaej, daeuj bae gvaq restart.',
       openFolder: 'Hai folder plugins',
       rescan: 'Saenq',
       reveal: 'Yawj ndaej file manager',
@@ -310,48 +317,50 @@ export const za = defineLocale({
       disable: 'Hoiqok',
       failed: 'Mbouj baenz',
       count: n => `${n} ifakiwe`,
-      manage: 'Quanhly agent plugins',
+      manage: 'Quanhly agent plugins'
     },
     notifications: {
       title: 'Dizsingj',
-      intro: 'Dizsingj cauqmienz cingsaenz, mbouj doengz caeuq tojsiz ndaw yingqyungq. Bouhgi neix youq ndaw dianhnauj — dianhnauj cungj miz swhgi bonj de.',
+      intro:
+        'Dizsingj cauqmienz cingsaenz, mbouj doengz caeuq tojsiz ndaw yingqyungq. Bouhgi neix youq ndaw dianhnauj — dianhnauj cungj miz swhgi bonj de.',
       enableAll: 'Hai dizsingj',
       enableAllDesc: 'Cungj gvanj. Gvanj deuz bouxneix couh mbouj miz sing cungj dizsingj baez laj.',
       focusedHint: 'Gingjbauj sat cij fat seiz OpenAmer youq gwnz laeng.',
       kinds: {
         approval: {
           label: 'Aeu bingjcingz',
-          description: 'Miz aen mingqlingh daengj mwngz bingjcingz roxnaeuz mbouj bingjcingz.',
+          description: 'Miz aen mingqlingh daengj mwngz bingjcingz roxnaeuz mbouj bingjcingz.'
         },
         input: {
           label: 'Aeu yizsu',
-          description: 'OpenAmer cam roxnaeuz aeu mizmax roxnaeuz bimiz.',
+          description: 'OpenAmer cam roxnaeuz aeu mizmax roxnaeuz bimiz.'
         },
         turnDone: {
           label: 'Dap ndei lo',
-          description: 'Miz baez lunz sat seiz OpenAmer youq gwnz laeng.',
+          description: 'Miz baez lunz sat seiz OpenAmer youq gwnz laeng.'
         },
         turnError: {
           label: 'Lunz loek',
-          description: 'Baez lunz sat loek.',
+          description: 'Baez lunz sat loek.'
         },
         backgroundDone: {
           label: 'Hong laeng sat lo',
-          description: 'Mingqlingh duenzdung laeng sat lo.',
+          description: 'Mingqlingh duenzdung laeng sat lo.'
         },
         credits: {
           label: 'Gingjbauj sinhyungq',
-          description: 'Sawjyungh sinhyungq deng dingz roxnaeuz deng fuk.',
-        },
+          description: 'Sawjyungh sinhyungq deng dingz roxnaeuz deng fuk.'
+        }
       },
       test: 'Fat dizsingj sawq',
       testTitle: 'OpenAmer',
       testBody: 'Dizsingj yungh ndaej lo.',
-      testSent: 'Sawq fat lo. Beijvangh mbouj miz saekyiengh okdaeuj, cingj cazyawj genzhanh dizsingj OS mwngz caeuq Cungzsim/Mbouj yawjnaeuz.',
+      testSent:
+        'Sawq fat lo. Beijvangh mbouj miz saekyiengh okdaeuj, cingj cazyawj genzhanh dizsingj OS mwngz caeuq Cungzsim/Mbouj yawjnaeuz.',
       testUnsupported: 'Cihdungj neix mbouj aeu dizsingj cingsaenz.',
       completionSoundTitle: 'Sing sat',
       completionSoundDesc: 'Fat sing seiz baez lunz daijleix sat. Geuj aen yuzsez daeuj yeg youq neix.',
-      completionSoundPreview: 'Yeg',
+      completionSoundPreview: 'Yeg'
     },
     sections: {
       model: 'Mozingz',
@@ -361,7 +370,7 @@ export const za = defineLocale({
       safety: 'Anhcienz',
       memory: 'Gigeiq & Yangzloengz',
       voice: 'Yijyinz',
-      advanced: 'Gauhgiz',
+      advanced: 'Gauhgiz'
     },
     searchPlaceholder: {
       about: 'Gvanhyiz OpenAmer Cauqmienz',
@@ -369,21 +378,21 @@ export const za = defineLocale({
       gateway: 'Liengzciep vangjguanj...',
       keys: 'Ra yaem API...',
       mcp: 'Ra server MCP...',
-      sessions: 'Ra session cangh...',
+      sessions: 'Ra session cangh...'
     },
     modeOptions: {
       light: {
         label: 'Bongq',
-        description: 'Baih desktop bongq',
+        description: 'Baih desktop bongq'
       },
       dark: {
         label: 'Laep',
-        description: 'Dieg guh hong dangq noix',
+        description: 'Dieg guh hong dangq noix'
       },
       system: {
         label: 'Hid',
-        description: 'Daej yiengh OS',
-      },
+        description: 'Daej yiengh OS'
+      }
     },
     appearance: {
       title: 'Yiengh',
@@ -398,7 +407,8 @@ export const za = defineLocale({
       backdropTitle: 'Baih Chat',
       backdropDesc: 'Image statue bongq baih laeng conversation.',
       embedsTitle: 'Embeds inline',
-      embedsDesc: 'Preview rich lai daej sites daih sam (YouTube, X, …). Cam yawj placeholder daengz mwngz hawj baez; Cungj lai yiengh; Gvej daej links plain.',
+      embedsDesc:
+        'Preview rich lai daej sites daih sam (YouTube, X, …). Cam yawj placeholder daengz mwngz hawj baez; Cungj lai yiengh; Gvej daej links plain.',
       embedsAsk: 'Cam',
       embedsAlways: 'Cungj',
       embedsOff: 'Gvej',
@@ -406,15 +416,18 @@ export const za = defineLocale({
       technicalDesc: 'Caux raw tool args/results caeuq details low-level.',
       themeDesc: 'Palettes desktop caengz. Mode ndaej xaiv beng laj.',
       installTitle: 'Install daej VS Code',
-      installDesc: 'Paste aen id extension Marketplace (e.g. dracula-theme.theme-dracula) daeuj bienq color theme de baenz palette desktop.',
+      installDesc:
+        'Paste aen id extension Marketplace (e.g. dracula-theme.theme-dracula) daeuj bienq color theme de baenz palette desktop.',
       installButton: 'Cang',
       installing: 'Cang…',
       installError: 'Mbouj ndaej cang theme nwngz.',
       removeTheme: 'Cawz theme',
       importedBadge: 'Ndaej daej',
       pet: {
-        intro: 'Aeu duz daihbiuj petdex miz dongciz mbu youq gwnz aen chengx, wngdak gij OpenAmer guh — byaij deuh gij hong baenz, angqyangz deuh baenz, mbouj angq deuh loek.',
-        restartHint: 'Duzcungj aeu dauq hwnj vaiq — aen chengx dangj yungh hai youq gonq caengz miz gij gungneng neix. Daez OpenAmer, hai dauq, caiq dauq giz neix.',
+        intro:
+          'Aeu duz daihbiuj petdex miz dongciz mbu youq gwnz aen chengx, wngdak gij OpenAmer guh — byaij deuh gij hong baenz, angqyangz deuh baenz, mbouj angq deuh loek.',
+        restartHint:
+          'Duzcungj aeu dauq hwnj vaiq — aen chengx dangj yungh hai youq gonq caengz miz gij gungneng neix. Daez OpenAmer, hai dauq, caiq dauq giz neix.',
         on: 'Hwnj',
         off: 'Gvenq',
         scaleTitle: 'Hung iq',
@@ -447,16 +460,18 @@ export const za = defineLocale({
         adoptFailed: slug => `Akunako ukuthola ${slug}`,
         uninstallFailed: slug => `Akunako ukususa ufakelo lwe-${slug}`,
         renameFailed: slug => `Akunako ukuguqula igama lwe-${slug}`,
-        exportFailed: slug => `Akunako ukuhambisa ${slug}`,
+        exportFailed: slug => `Akunako ukuhambisa ${slug}`
       },
-      uiScaleDesc: (percent: number) => `Imeyila umbhalo namalungiselelo kule app yonke. I-Cmd/Ctrl ne-+, - no-0 iyasebenza. Okwamanje: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `Imeyila umbhalo namalungiselelo kule app yonke. I-Cmd/Ctrl ne-+, - no-0 iyasebenza. Okwamanje: ${percent}%.`,
       embedsReset: (count: number) => `Buyisela ${count} kuyavunyelwa ${count === 1 ? 'service' : 'services'}`,
       product: 'Iphrothi',
       technical: 'Theknikhali',
       themeTitle: 'Isihloko',
-      themeProfileNote: profile => `Kugciniwe kuphrofayili lwe-${profile} — ngalinye iphrofayili ligcina isihloko esako.`,
+      themeProfileNote: profile =>
+        `Kugciniwe kuphrofayili lwe-${profile} — ngalinye iphrofayili ligcina isihloko esako.`,
       installPlaceholder: 'vunz fatsingz.gojcwng',
-      installed: name => `Ifakiwe “${name}”.`,
+      installed: name => `Ifakiwe “${name}”.`
     },
     closeSettings: 'Dup cunghcawq',
     exportConfig: 'Ok config',
@@ -480,7 +495,7 @@ export const za = defineLocale({
       billing: 'Siuq',
       notifications: 'Cabbau',
       plugins: 'Pluginh',
-      mcp: 'MCP',
+      mcp: 'MCP'
     },
     about: {
       heading: 'OpenAmer Daisangj',
@@ -507,18 +522,21 @@ export const za = defineLocale({
       branchCommit: (branch, commit) => `Umkhakha ${branch} · Isivumelwano ${commit}`,
       minAgo: count => `${count} imizuzu edlule`,
       hoursAgo: count => `${count} amawawa edlule`,
-      daysAgo: count => `${count} izinsuku edlule`,
+      daysAgo: count => `${count} izinsuku edlule`
     },
     gateway: {
       modeTitle: 'Fungsik lienzciep',
       localTitle: 'Gvanjgwz bendi',
-      localDesc: 'Youq localhost hwnj aen OpenAmer houqdaih cang\'yungz ndeu. Neix dwg yizyingz, mbouj miz wangj hix yungh ndaej.',
+      localDesc:
+        "Youq localhost hwnj aen OpenAmer houqdaih cang'yungz ndeu. Neix dwg yizyingz, mbouj miz wangj hix yungh ndaej.",
       inheritTitle: 'Yungh gvanjgwz yizyingz',
       inheritDesc: 'Baez aen ciuzcangz neix dih gizdaiq, yungh lienzciep yizyingz.',
       remoteTitle: 'Gvanjgwz gyae',
       remoteDesc: 'Baez aen shell desktop neix lienzciep daengz aen OpenAmer houqdaih gyae ndeu.',
-      remoteAuthHint: 'Gvanjgwz youq baihrog yungh OAuth roxnaeuz mingzcaet caeuq mima; gvanjgwz gaghwnj ndaej yungh session token.',
-      cloudDesc: 'Dengqninh baez ndeu haeuj OpenAmer Cloud, caiq vienz aen agent youq ndaw zhangh mwngz — mbouj yungh nienz URL.',
+      remoteAuthHint:
+        'Gvanjgwz youq baihrog yungh OAuth roxnaeuz mingzcaet caeuq mima; gvanjgwz gaghwnj ndaej yungh session token.',
+      cloudDesc:
+        'Dengqninh baez ndeu haeuj OpenAmer Cloud, caiq vienz aen agent youq ndaw zhangh mwngz — mbouj yungh nienz URL.',
       cloudSignIn: 'Dengqninh haeuj OpenAmer Cloud',
       cloudSignedIn: 'Dengqninh haeuj OpenAmer Cloud cingqlaeng',
       cloudNeedsSignIn: 'Dengqninh haeuj OpenAmer Cloud daeuj ra aen agent youq ndaw zhangh mwngz.',
@@ -531,7 +549,7 @@ export const za = defineLocale({
       cloudNoAgents: {
         before: 'Mbouj raen aen agent youq zhangh neix. Hwnj aen ndeu youq ndaw',
         linkText: 'OpenAmer huj',
-        after: ', caiq moq.',
+        after: ', caiq moq.'
       },
       cloudRefresh: 'Moq',
       cloudConnect: 'Lienzciep',
@@ -547,7 +565,8 @@ export const za = defineLocale({
       remoteUrlTitle: 'URL gyae',
       remoteUrlDesc: 'URL gjichuj daeuj aen dashboard houqdaih gyae. Ndaej yungh path prefix, lumjbaengh /openamer.',
       probing: 'Cingq geiq aen gvanjgwz neix yungh cihfap nyinhcing lawz…',
-      probeError: 'Ngoenzneix lij mbouj ndaej daengz gvanjgwz neix. Geiq URL — cihfap nyinhcing (auth) cix hingz daeuj buenq.',
+      probeError:
+        'Ngoenzneix lij mbouj ndaej daengz gvanjgwz neix. Geiq URL — cihfap nyinhcing (auth) cix hingz daeuj buenq.',
       signedIn: 'Dengqninh cingqlaeng',
       signIn: 'Dengqninh',
       loading: 'Dangq hwnj cangqcig gouhgen...',
@@ -555,19 +574,22 @@ export const za = defineLocale({
       unavailableDesc: 'Giuz IPC diannauj neix mbouj hawj cangqcig gouhgen ok.',
       title: 'Gvanjgenz gouhgen',
       envOverride: 'env gvaq gij',
-      intro: 'OpenAmer Desktop hwnj gouhgen deihfueng bonjde daengz by default. Yungh gouhgen gyae daeuj hawj yinghyung neix guenj OpenAmer backend dangq hwnj youq aen gi wnq rox naeuz youq baihlaeng proxy ndaej yungh. Raemx aen profile youq laj hawj de miz remote host bonjde.',
+      intro:
+        'OpenAmer Desktop hwnj gouhgen deihfueng bonjde daengz by default. Yungh gouhgen gyae daeuj hawj yinghyung neix guenj OpenAmer backend dangq hwnj youq aen gi wnq rox naeuz youq baihlaeng proxy ndaej yungh. Raemx aen profile youq laj hawj de miz remote host bonjde.',
       appliesTo: 'Yingj daengz',
       allProfiles: 'Cungj gij profile',
       defaultConnection: 'Gvanjgenz mwngzdingh hawj cungj profile mbouj miz gvaq gij bonjde.',
       envOverrideTitle: 'Bienliengz huanjing dangq guenj boux ciep diannauj neix.',
-      envOverrideDesc: 'Cawz OPENAMER_DESKTOP_REMOTE_URL caeuq OPENAMER_DESKTOP_REMOTE_TOKEN couh yungh cangqcig baujcwnz youq laj.',
+      envOverrideDesc:
+        'Cawz OPENAMER_DESKTOP_REMOTE_URL caeuq OPENAMER_DESKTOP_REMOTE_TOKEN couh yungh cangqcig baujcwnz youq laj.',
       signOut: 'Dengjok',
       authTitle: 'Yiemzcingq',
       authSignedInPassword: 'Gvanjdau neix yungh mingzcoh caeuq mima. Mwngz dengjlu le; session cungj swhgeij moq.',
       authSignedInOauth: 'Gvanjdau neix yungh OAuth. Mwngz dengjlu le; session cungj swhgeij moq.',
       authNeedsPassword: 'Gvanjdau neix yungh mingzcoh caeuq mima. Dengjlu daeuj soujgen app desktop neix.',
       tokenTitle: 'Daihbiu session',
-      tokenDesc: 'Daihbiu session dashboard yungh daeuj haeuj REST caeuq WebSocket. Laez hawz daeuj caengz daihbiu bauswj.',
+      tokenDesc:
+        'Daihbiu session dashboard yungh daeuj haeuj REST caeuq WebSocket. Laez hawz daeuj caengz daihbiu bauswj.',
       savedToken: 'bauswj le',
       pasteSessionToken: 'Bied daihbiu session',
       testRemote: 'Sawq gyae',
@@ -596,18 +618,21 @@ export const za = defineLocale({
       applyFailed: 'Yungh gozci gvanjdau mbouj ndaej',
       saveFailed: 'Bauswj gozci gvanjdau mbouj ndaej',
       sshTitle: 'Lienzciq SSH',
-      sshDesc: 'OpenAmer hai youq gyae dengq SSH le tunnel daeuj app neix — mbouj miz gijmaz aeu mwngz hai rox hawj ok. Aeu miz SSH key yungh ndaej bae daengz host.',
-      sshTrustHint: 'Aen host key baez daih\'it daeuj dengq saenq caeuq dingh le; laenglaeng bienq cungj mbouj ndaej.',
+      sshDesc:
+        'OpenAmer hai youq gyae dengq SSH le tunnel daeuj app neix — mbouj miz gijmaz aeu mwngz hai rox hawj ok. Aeu miz SSH key yungh ndaej bae daengz host.',
+      sshTrustHint: "Aen host key baez daih'it daeuj dengq saenq caeuq dingh le; laenglaeng bienq cungj mbouj ndaej.",
       sshHostDesc: 'user@host, roxnaeuz aen alias Host youq ~/.ssh/config.',
       sshHostPick: 'Ganh aen host…',
-      profileConnection: profile => `Uxhumano lusetshenziswa nxa kuphela “${profile}” yiprofaayili eyasebenza. Khetha Use default gateway ukuze ususe ukwehlisa kwalo.`,
+      profileConnection: profile =>
+        `Uxhumano lusetshenziswa nxa kuphela “${profile}” yiprofaayili eyasebenza. Khetha Use default gateway ukuze ususe ukwehlisa kwalo.`,
       cloudTitle: 'Fwj OpenAmer',
       cloudSignInTitle: 'Fwj OpenAmer',
       cloudOrgRole: role => `Indima: ${role}`,
       cloudConnectedTo: name => `Kuxhunywe ku-${name}.`,
       cloudStatusLabel: status => `Imephu: ${status}`,
       signInWith: provider => `Fika nge-${provider}`,
-      authNeedsOauth: provider => `Le gayithi isebenzisa u-OAuth. Fika nge-${provider} ukuze uvumele le app ye-desktop.`,
+      authNeedsOauth: provider =>
+        `Le gayithi isebenzisa u-OAuth. Fika nge-${provider} ukuze uvumele le app ye-desktop.`,
       existingToken: value => `Ithokhene esekhona ${value}`,
       connectedTo: (baseUrl, version) => `Kuxhunywe ku-${baseUrl}${version ? ` · OpenAmer ${version}` : ''}`,
       sshHostTitle: 'Umphathi',
@@ -630,13 +655,17 @@ export const za = defineLocale({
       sshReachable: (host, platform) => `Kufinyelelwe: ${host} (${platform}) — OpenAmer kutholakele`,
       sshIncompleteHost: 'Faka umphathi we-SSH ngaphambi kokuxhumana.',
       sshErrUnreachable: 'Akunafinyeleli kumaphathi lawo nge-SSH. Hlola umphathi, iphothi, nenethiweki yakho.',
-      sshErrAuth: 'Ukuqinisekisa kwe-SSH kushona. Hlwayela ikheyi yakho ku-ssh-agent (ssh-add) noma beka i-IdentityFile ku-~/.ssh/config — OpenAmer ishaya ssh ngaphandle kokuxhumana.',
-      sshErrHostKey: 'Ikeyi yeumphathi IYASHINTSHA sukuba uxhumene kokugcina. Qinisekisa ukuthi lokhu kuzokwenzeka, qhubeka ubeke ssh-keygen -R <host> bese uxhumana kabusha.',
-      sshErrNotInstalled: 'OpenAmer ayifakiwe kumaphathi eqhakazayo. Ifaka khona (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) noma beka indlela ye-OpenAmer.',
-      sshErrPlatform: 'Iphlatifomu eqhakazayo ayinamukeli. Imodi ye-OpenAmer Desktop SSH inamukela ama-host e-Linux, e-macOS, ne-Windows eqhakazayo.',
+      sshErrAuth:
+        'Ukuqinisekisa kwe-SSH kushona. Hlwayela ikheyi yakho ku-ssh-agent (ssh-add) noma beka i-IdentityFile ku-~/.ssh/config — OpenAmer ishaya ssh ngaphandle kokuxhumana.',
+      sshErrHostKey:
+        'Ikeyi yeumphathi IYASHINTSHA sukuba uxhumene kokugcina. Qinisekisa ukuthi lokhu kuzokwenzeka, qhubeka ubeke ssh-keygen -R <host> bese uxhumana kabusha.',
+      sshErrNotInstalled:
+        'OpenAmer ayifakiwe kumaphathi eqhakazayo. Ifaka khona (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) noma beka indlela ye-OpenAmer.',
+      sshErrPlatform:
+        'Iphlatifomu eqhakazayo ayinamukeli. Imodi ye-OpenAmer Desktop SSH inamukela ama-host e-Linux, e-macOS, ne-Windows eqhakazayo.',
       sshErrTimeout: 'Isikhathi se-xhumano lwe-SSH siphele. Umphathi angase afikelele noma ulale.',
       sshErrUpdateRequired: 'Yakha OpenAmer esihostu eside ngaphambi kokuxhumana ne-Desktop SSH.',
-      sshErrUnknown: 'Uxhumano lwe-SSH lushonile.',
+      sshErrUnknown: 'Uxhumano lwe-SSH lushonile.'
     },
     config: {
       none: 'Mbouj miz',
@@ -652,7 +681,7 @@ export const za = defineLocale({
       imported: 'Cangqcig ndaej haeuj',
       invalidJson: 'Cangqcig JSON mbouj hab',
       keepAwakeTitle: 'Hawj diannauj mbouj ninz',
-      keepAwakeDesc: 'Gaej hawj aen gi neix ninz, hawj banh nanz caeuq banh haemh gvaq. Bingzmuenj lij ndaej laep.',
+      keepAwakeDesc: 'Gaej hawj aen gi neix ninz, hawj banh nanz caeuq banh haemh gvaq. Bingzmuenj lij ndaej laep.'
     },
     credentials: {
       pasteKey: 'Daej yaek',
@@ -662,7 +691,7 @@ export const za = defineLocale({
       remove: 'Cawz',
       getKey: 'Aeu aen yaek',
       saving: 'Dangq baujcwnz',
-      pasteLabelKey: label => `Phethisha ${label} ikheyi`,
+      pasteLabelKey: label => `Phethisha ${label} ikheyi`
     },
     envActions: {
       credentialActions: 'Hozdung cingqsaw',
@@ -673,10 +702,11 @@ export const za = defineLocale({
       replace: 'Vuenh',
       set: 'Cah',
       clear: 'Cingj',
-      actionsFor: label => `Imisebenzi ye-${label}`,
+      actionsFor: label => `Imisebenzi ye-${label}`
     },
     toolsets: {
-      noProviderOptions: 'Gij gunghcangh neix mbouj miz genjswz cungj hawj — hai bae couh yungh ndaej youq ndaw canghswz seizneix.',
+      noProviderOptions:
+        'Gij gunghcangh neix mbouj miz genjswz cungj hawj — hai bae couh yungh ndaej youq ndaw canghswz seizneix.',
       noProviders: 'Seizneix gij gunghcangh neix mbouj miz cungj hawj yungh ndaej.',
       ready: 'Ndaej yungh',
       needsSignIn: 'Aeu dengqinz',
@@ -717,8 +747,9 @@ export const za = defineLocale({
         inUse: 'Dangq yungh',
         selectedTitle: 'Genj laengmbaek le',
         needsSetupHint: 'Seizneix mwngz ndaej genj laengmbaek neix — daengz canghswz sat, minglingh cungj baih.',
-        selectedMessage: backend => `Iminyango yethaminali manje iyasebenza nge-${backend}. Iyamukela izishini ezintsha.`,
-        failedSelect: backend => `Kushonile ukukhetha ${backend}`,
+        selectedMessage: backend =>
+          `Iminyango yethaminali manje iyasebenza nge-${backend}. Iyamukela izishini ezintsha.`,
+        failedSelect: backend => `Kushonile ukukhetha ${backend}`
       },
       loadingConfig: 'Iyalayisha isethingo',
       savedTitle: 'Ikredenshiyali igciniwe',
@@ -735,8 +766,10 @@ export const za = defineLocale({
       selectedMessage: provider => `${provider} manje iyasebenza.`,
       failedSelect: provider => `Kushonile ukukhetha ${provider}`,
       failedLoad: 'Ukuqala kwezinhlelo zethuluzi kushonile',
-      openamerAuthNeededMessage: provider => `${provider} igcinile kodwa ayizakuthoma ngaphambi kokungena kwe-Portal lase-OpenAmer.`,
-      postSetupHint: step => `Leli backend kudinga ukufakwa kanye (${step}). Lisebenza kule mashini — kungathatha imizuzu emihlanu.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} igcinile kodwa ayizakuthoma ngaphambi kokungena kwe-Portal lase-OpenAmer.`,
+      postSetupHint: step =>
+        `Leli backend kudinga ukufakwa kanye (${step}). Lisebenza kule mashini — kungathatha imizuzu emihlanu.`,
       postSetupCompleteMessage: step => `${step} ifakiwe.`,
       postSetupErrorMessage: step => `Hlola iloghu lika-${step}.`,
       postSetupFailed: step => `Kushonile ukuqala isethaphu ka-${step}`,
@@ -746,14 +779,14 @@ export const za = defineLocale({
       failedSelectCapability: provider => `Kushonile ukumisa ${provider}`,
       modelCount: count => `Imodeli ka-${count}${count === 1 ? '' : 's'}`,
       modelSelectedMessage: model => `${model} iyamukela izishini ezintsha.`,
-      failedSelectModel: model => `Kushonile ukukhetha ${model}`,
+      failedSelectModel: model => `Kushonile ukukhetha ${model}`
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
     keys: {
       loading: 'Iyalayisha izinqobo ze-API namathala...',
       failedLoad: 'Izinqobo ze-API zingalayishwa',
-      empty: 'Akukho okukonfigyurwe kule khethomthandayo njengamanje.',
+      empty: 'Akukho okukonfigyurwe kule khethomthandayo njengamanje.'
     },
     mcp: {
       loading: 'Iyalayisha ama-seva e-MCP...',
@@ -805,7 +838,8 @@ export const za = defineLocale({
       catalogInstallFailed: name => `Ayiphumelelanga ukufaka ${name}`,
       catalogEnvPrompt: name => `${name} kudingeka amaphasiwedi`,
       catalogEnvRequired: 'Gcwalisa izingxenye ezidingekayo ngaphambi kokufaka.',
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} iyavumelwa`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} iyavumelwa`,
       statusConnecting: 'Iyaxhumana…',
       statusNeedsAuth: 'Kudingeka ukwaziswa',
       statusError: 'Iphutha',
@@ -818,11 +852,12 @@ export const za = defineLocale({
       unsavedConnect: 'Akugciniwe — gcina i-mcp.json ukuze uxhumane.',
       enableTool: tool => `Vumela ${tool}`,
       disableTool: tool => `Phula ${tool}`,
-      noOutput: 'Akukho umphumela naphakade.',
+      noOutput: 'Akukho umphumela naphakade.'
     },
     model: {
       loading: 'Iyapakisha isethingo somodeli...',
-      appliesDesc: 'Iyasebenza kwizishini ezisha. Sebenzisa ukhethi lomodeli ekhombisweni ukuze uguqule ukuxoxa okuqhutshwa.',
+      appliesDesc:
+        'Iyasebenza kwizishini ezisha. Sebenzisa ukhethi lomodeli ekhombisweni ukuze uguqule ukuxoxa okuqhutshwa.',
       provider: 'Umnikezi',
       model: 'Imodeli',
       applying: 'Iyasebenzisa...',
@@ -832,53 +867,55 @@ export const za = defineLocale({
       defaultsFailed: 'Ayiphumelelanga ukugcina okwamava komodeli',
       auxiliaryTitle: 'Imodeli yesekelweni',
       resetAllToMain: 'Buyisa zonke ekhona',
-      auxiliaryDesc: 'Imisebenzi yesekelweni iyasebenza komodeli ongumqoka ngokwamava. Nikela imodeli eyodwa nomsebenzi othile ukuze uguqule.',
+      auxiliaryDesc:
+        'Imisebenzi yesekelweni iyasebenza komodeli ongumqoka ngokwamava. Nikela imodeli eyodwa nomsebenzi othile ukuze uguqule.',
       setToMain: 'Seta njengomkhulu',
       change: 'Shintsha',
       autoUseMain: 'awuto · sebenzisa umodelo omkhulu',
       providerDefault: '(isethi yomnikazi)',
       fallbackAdd: 'Engeza isiqophamthetho',
       fallbackEmpty: 'Akukho imodelo yokuqophamthetha — imodelo yomnikazi isetshenziswa ngaphandle kwesona siphayo.',
-      notInCatalog: "akukho kule nhlobo yomnikazi — izinkambo zingaqophamthetha kuqiniso.",
+      notInCatalog: 'akukho kule nhlobo yomnikazi — izinkambo zingaqophamthetha kuqiniso.',
       tasks: {
         vision: {
           label: 'Ubonakalo',
-          hint: 'Uhlaziyo lwezithombe',
+          hint: 'Uhlaziyo lwezithombe'
         },
         web_extract: {
           label: 'Ukuphuma kweWebhu',
-          hint: 'Ukuchazwa kwekhasi',
+          hint: 'Ukuchazwa kwekhasi'
         },
         compression: {
           label: 'Ukunciphisa',
-          hint: 'Ukunciphisa kobunjalo',
+          hint: 'Ukunciphisa kobunjalo'
         },
         skills_hub: {
           label: 'Ihaba lezakhono',
-          hint: 'Ukuphola izakhono',
+          hint: 'Ukuphola izakhono'
         },
         approval: {
           label: 'Imvume',
-          hint: 'Ukuvumela kahle awuto',
+          hint: 'Ukuvumela kahle awuto'
         },
         mcp: {
           label: 'MCP',
-          hint: 'Ukubeka indlela yeMCP',
+          hint: 'Ukubeka indlela yeMCP'
         },
         title_generation: {
           label: 'Ukudala ikhasi',
-          hint: 'Amakhasi eseshini',
+          hint: 'Amakhasi eseshini'
         },
         curator: {
           label: 'Umhloli',
-          hint: 'Ukuhlolwa kokusetshenziswa kwazakhono',
-        },
-      },
+          hint: 'Ukuhlolwa kokusetshenziswa kwazakhono'
+        }
+      }
     },
     providers: {
       connectAccount: 'Xhumana ne-akhawunti',
       haveApiKey: 'Unayo i-API key ngaphandle kwale?',
-      intro: 'Faka ngesibhalo — akukho i-API key yokucopisha. OpenAmer ibeka ukufaka nge-browser yakho, lapha khona e-app.',
+      intro:
+        'Faka ngesibhalo — akukho i-API key yokucopisha. OpenAmer ibeka ukufaka nge-browser yakho, lapha khona e-app.',
       connected: 'Kuxhunywe',
       collapse: 'Cwila',
       connectAnother: 'Xhumana nomunye umnikazi',
@@ -888,7 +925,8 @@ export const za = defineLocale({
       removeConfirm: provider => `Susa ${provider}?`,
       removeExternalGeneric: provider => `${provider} ilawulwa nge-CLI yayo — susa khona.`,
       removeKeyManaged: provider => `${provider} ikhethiwe nge-API key. Susa kwe-API Keys.`,
-      removeTerminalConfirm: (provider, command) => `Yeka uxhumano ${provider}? Lokhu kubeka "${command}" e-terminal ukucima imvume.`,
+      removeTerminalConfirm: (provider, command) =>
+        `Yeka uxhumano ${provider}? Lokhu kubeka "${command}" e-terminal ukucima imvume.`,
       removeTerminalRunning: provider => `Kubeka ukuyeka uxhumano lwe-${provider} e-terminal…`,
       removedTitle: 'I-akhawunti isusiwe',
       removedMessage: provider => `${provider} isusiwe.`,
@@ -898,14 +936,15 @@ export const za = defineLocale({
       noKeysMatch: 'Akukho abanikezeli abalingana neseshu lakho.',
       localEndpoint: {
         title: 'Enda-yindawo yasekhaya / eyenziwe ngokwakho',
-        description: 'Jika OpenAmer kuphi na enda-yindawo efanayo ne-OpenAI (Zyphra, vLLM, llama.cpp, Ollama, njll).',
+        description: 'Jika OpenAmer kuphi na enda-yindawo efanayo ne-OpenAI (Zyphra, vLLM, llama.cpp, Ollama, njll).'
       },
-      loading: 'Iyalayisha abanikezeli...',
+      loading: 'Iyalayisha abanikezeli...'
     },
     sessions: {
       loading: 'Iyalayisha izishini ezigciniwe…',
       archivedTitle: 'Izishini ezigciniwe',
-      archivedIntro: 'Izinkulumo ezigciniwe ziyimfihlo esayidibani kodwa zigcina yonke imiyalezo yazo. Ctrl/⌘-klika inkulumo esayidibani ukuze ugcine.',
+      archivedIntro:
+        'Izinkulumo ezigciniwe ziyimfihlo esayidibani kodwa zigcina yonke imiyalezo yazo. Ctrl/⌘-klika inkulumo esayidibani ukuze ugcine.',
       emptyArchivedTitle: 'Akukho okugciniwe',
       emptyArchivedDesc: 'Gcina inkulumo ukuze uifihle lapha.',
       unarchive: 'Khulula egciniwe',
@@ -914,13 +953,16 @@ export const za = defineLocale({
       restored: 'Buyiselwe',
       deleteConfirm: title => `Susa ngokugqibelele "${title}"? Akusayenziwa.`,
       autoArchiveTitle: 'Gcina ngokuzimile izinkulumo ezidala',
-      autoArchiveDesc: "Gcina ngokuzimile izinkulumo ungazithintanga isikhathi. Izinkulumo ezibekwe phambili azigciniwe, futhi akukho okusushiwe — izinkulumo ezigciniwe ziyahamba lapha.",
+      autoArchiveDesc:
+        'Gcina ngokuzimile izinkulumo ungazithintanga isikhathi. Izinkulumo ezibekwe phambili azigciniwe, futhi akukho okusushiwe — izinkulumo ezigciniwe ziyahamba lapha.',
       autoArchiveDaysLabel: 'Gcina emva kwa',
       autoArchiveDaysUnit: 'izinsuku zokungasebenzi',
       autoArchiveFailed: 'Akunakuphatshwa ugcino lwokuzimile',
       defaultDirTitle: 'Idirekhithori yephrojekthi yomolayizo',
-      defaultDirDesc: 'Izishini ezisha ziqala kule folda ngaphandle kwakho ukukhetha enye. Shiya ingasetiwe ukuze usebenzise idirekhithori yakho yekhaya.',
-      defaultDirUpdated: 'Idirekhithori yephrojekthi yomolayizo yaphatshwe — qala inkulumo entsha (Ctrl/⌘+N) ukuze isebenze',
+      defaultDirDesc:
+        'Izishini ezisha ziqala kule folda ngaphandle kwakho ukukhetha enye. Shiya ingasetiwe ukuze usebenzise idirekhithori yakho yekhaya.',
+      defaultDirUpdated:
+        'Idirekhithori yephrojekthi yomolayizo yaphatshwe — qala inkulumo entsha (Ctrl/⌘+N) ukuze isebenze',
       defaultsTo: label => `Iyomolayizo ku-${label}.`,
       change: 'Shintsha',
       choose: 'Khetha',
@@ -930,8 +972,8 @@ export const za = defineLocale({
       unarchiveFailed: 'Ukhululo egciniwe lufeyzile',
       deleteFailed: 'Ukususwa kufeyzile',
       updateDirFailed: 'Akunakuphatshwa idirekhithori yomolayizo',
-      clearDirFailed: 'Akunakukhipha idirekhithori yomolayizo',
-    },
+      clearDirFailed: 'Akunakukhipha idirekhithori yomolayizo'
+    }
   },
   language: {
     label: 'Vah',
@@ -940,7 +982,7 @@ export const za = defineLocale({
     saveError: 'Gaenj vah mbouj baenz',
     switchTo: 'Bienq vah',
     searchPlaceholder: 'Ra vah…',
-    noResults: 'Mbouj raen vah',
+    noResults: 'Mbouj raen vah'
   },
   skills: {
     skillArchivedTitle: 'Ginengz cangq',
@@ -952,7 +994,8 @@ export const za = defineLocale({
       connectingHubs: 'Dangq ciep gij ginengz cungzsim...',
       connectedHubs: 'Cungzsim ciep le:',
       featured: 'Ginengz daegbied',
-      landingHint: 'Cimh cungzsim daeuj yawj gij ginengz ndaej cang, daeuj guenfueng suijinj, GitHub caeuq sevei gij daeuj.',
+      landingHint:
+        'Cimh cungzsim daeuj yawj gij ginengz ndaej cang, daeuj guenfueng suijinj, GitHub caeuq sevei gij daeuj.',
       noResults: 'Cungzsim mbouj raen ginengz doxdaengh.',
       installed: 'Cang le',
       install: 'Cang',
@@ -970,27 +1013,27 @@ export const za = defineLocale({
       trust: {
         builtin: 'ndawcang',
         trusted: 'sinsim',
-        community: 'sevei',
+        community: 'sevei'
       },
-      verdictSafe: 'An\'cenz',
+      verdictSafe: "An'cenz",
       verdictCaution: 'Siujsim',
       verdictDangerous: 'Yungyiemj',
       policyAllow: 'Cang ndaej',
       policyAsk: 'Yawjgonq cang',
       policyBlock: 'Cang deng cwngcwz gaz',
-      noFindings: 'Mbouj miz an\'cenz fatcauh.',
+      noFindings: "Mbouj miz an'cenz fatcauh.",
       updateStarted: 'Dangq gengq gij ginengz cang le...',
       actionFailed: 'Ginengz guh saeh baih',
       actionLog: 'Rizciq saeh',
       loadFailed: 'Ginengz cungzsim daih baih',
       previewFailed: 'Ginengz yawjgonq baih',
-      scanFailed: 'An\'cenz canj baih',
+      scanFailed: "An'cenz canj baih",
       searchFailed: 'Cungzsim cimh baih',
       resultCount: (count, ms) => `${count} umphumela${count === 1 ? '' : 's'}${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `Isikhathi siphelile: ${sources}`,
       findings: count => `${count} kutholwa${count === 1 ? '' : 's'}`,
       installStarted: name => `Kufakwa ${name}...`,
-      uninstallStarted: name => `Kususwa ${name}...`,
+      uninstallStarted: name => `Kususwa ${name}...`
     },
     tabSkills: 'Amakhono',
     tabToolsets: 'Izixhobo',
@@ -1009,7 +1052,8 @@ export const za = defineLocale({
     noDescription: 'Akunencazelo.',
     configured: 'Kusethiwe',
     needsKeys: 'Kudinga amakhiye',
-    visionModelHint: 'UbuBoni busebenzisa ukuhlela kwakho komodeli wesisusa — umodeli onamandla wezithombe kuthathwa khona, hhayi ngokwe-umphakathi lapha.',
+    visionModelHint:
+      'UbuBoni busebenzisa ukuhlela kwakho komodeli wesisusa — umodeli onamandla wezithombe kuthathwa khona, hhayi ngokwe-umphakathi lapha.',
     visionModelLink: 'Khetha umodeli wobuboni kuSettings → Models',
     toolsetsEnabled: (enabled, total) => `${enabled}/${total} izixhobo zivulekile`,
     configureToolset: label => `Hlela ${label}`,
@@ -1035,7 +1079,7 @@ export const za = defineLocale({
     provenance: {
       agent: 'Kufundisiwe',
       bundled: 'Kwakhiwe ngaphakathi',
-      hub: 'I-Hub',
+      hub: 'I-Hub'
     },
     emptyNoneFound: noun => `Akukho ${noun} olutholakele`,
     emptyNothingMatches: query => `Akukho okufanayo ne-“${query}”.`,
@@ -1062,24 +1106,25 @@ export const za = defineLocale({
     pluginsSearchFailed: 'GitHub caek bouxloek',
     pluginsDiscoverAction: query => `Caek GitHub gyaj "${query}"`,
     pluginsDiscoverResults: (n, query) => `${n} canggo miz byau openamer-plugin vih "${query}"`,
-    pluginsDiscoverEmpty: query => `GitHub gouj mouj "${query}" — caek ndaej caek repository cwj openamer-plugin topic, GitHub caek miz dwk yinzxingz gouj goujloek. Gyak caek owner/repo cwzcwz goeng gyaj.`,
+    pluginsDiscoverEmpty: query =>
+      `GitHub gouj mouj "${query}" — caek ndaej caek repository cwj openamer-plugin topic, GitHub caek miz dwk yinzxingz gouj goujloek. Gyak caek owner/repo cwzcwz goeng gyaj.`,
     pluginsStatusInactive: 'Miz gvangz',
-    pluginsToggleFailed: 'Mouj dwk mbouj plugin daengzcaz',
+    pluginsToggleFailed: 'Mouj dwk mbouj plugin daengzcaz'
   },
   commandCenter: {
     sectionEntries: {
       usage: {
         title: 'Mienbanj yungh',
-        detail: 'Token, cij, caeuq hozdung gihnwngz',
+        detail: 'Token, cij, caeuq hozdung gihnwngz'
       },
       sessions: {
         title: 'Benj doihvah',
-        detail: 'Caz, dingj caeuq gvanjleix doihvah',
+        detail: 'Caz, dingj caeuq gvanjleix doihvah'
       },
       system: {
         title: 'Mienhbanj hihdungj',
-        detail: 'Cinghgaengj dou vangj, ginhloeg, hwnj moq/genghmoq',
-      },
+        detail: 'Cinghgaengj dou vangj, ginhloeg, hwnj moq/genghmoq'
+      }
     },
     providerNavigate: 'Byaij',
     providerSessions: 'Sesion',
@@ -1133,7 +1178,8 @@ export const za = defineLocale({
       backup: 'Hawj bak份',
       backupDesc: 'Yungh Zip dam boizci、geiqwnh、ginwngz caeuq vaqvah',
       debugShare: 'Faenhyiengj baugau diuzsiz',
-      debugShareDesc: 'Cenz baugau aeuz ok sinsik mij caeuq rizceh, ndaej lienzciep faenhyiengj (6 si mwhlaeng swiauh eng)',
+      debugShareDesc:
+        'Cenz baugau aeuz ok sinsik mij caeuq rizceh, ndaej lienzciep faenhyiengj (6 si mwhlaeng swiauh eng)',
       debugShareRunning: 'Cingq cenz baugau diuzsiz...',
       debugShareLinks: 'Lienzciep faenhyiengj',
       debugShareFailed: 'Faenhyiengj baugau diuzsiz mbouj baenz',
@@ -1161,7 +1207,7 @@ export const za = defineLocale({
       resetConfirm: target => `Laux ${target} ma? Mbuengq laux liux couh mbouj ndaej dauq.`,
       resetDone: files => `Laux ${files} liux.`,
       actionStarted: name => `${name} hai liux — cawq doeg nyiedciq...`,
-      actionFailed: name => `${name} hai mbouj ndaej`,
+      actionFailed: name => `${name} hai mbouj ndaej`
     },
     close: 'Gvaij cungh lwnh',
     paletteTitle: 'Cungh lwnh',
@@ -1189,7 +1235,7 @@ export const za = defineLocale({
       generatedTag: 'Bouj',
       adoptFailed: 'Mbod mbouj ci gvei.',
       toggleFailed: 'Mbod mbouj dangj gvei.',
-      noneAvailable: 'Mbouj yungh gvei — cienj yungh gvei raeuj.',
+      noneAvailable: 'Mbouj yungh gvei — cienj yungh gvei raeuj.'
     },
     generatePet: {
       title: 'Bouj gvei',
@@ -1207,18 +1253,19 @@ export const za = defineLocale({
       hatchRow: (_state, done, total) => `Skets raam ${done} van ${total}…`,
       hatchComposing: 'Sit dit aanmekaar…',
       hatchSaving: 'Byna daar…',
-      namePlaceholder: 'Gee jou troeteldier \'n naam',
+      namePlaceholder: "Gee jou troeteldier 'n naam",
       staleBackend: 'Dateer OpenAmer op om troeteldiere te genereer.',
       backgroundHint: 'Jy kan dit sluit — OpenAmer sal jou kennis gee wanneer dit klaar is.',
-      slowProviderHint: 'Dit kan \'n paar minute neem',
+      slowProviderHint: "Dit kan 'n paar minute neem",
       remix: 'Cauh youh',
       remixConfirmTitle: 'Remix hierdie voorkoms?',
-      remixConfirmBody: 'Dit genereer \'n vars stel konsepte deur써 hierdie een as beginpunt te gebruik. Dit kan \'n paar minute neem.',
-      genericError: 'Generasie het misluk — probeer weer of kies \'n voorstel.',
+      remixConfirmBody:
+        "Dit genereer 'n vars stel konsepte deur써 hierdie een as beginpunt te gebruik. Dit kan 'n paar minute neem.",
+      genericError: "Generasie het misluk — probeer weer of kies 'n voorstel.",
       referenceImageTooLarge: 'Verwysingsbeeld is te groot. Gebruik een onder 16 MB.',
-      referenceImageInvalid: 'Kon nie daardie verwysingsbeeld lees nie. Probeer \'n PNG, JPG, WebP, of GIF.',
+      referenceImageInvalid: "Kon nie daardie verwysingsbeeld lees nie. Probeer 'n PNG, JPG, WebP, of GIF.",
       adopt: 'Adopteer',
-      startOver: 'Begin oor',
+      startOver: 'Begin oor'
     },
     startInBranch: branch => `Nuwe gesprek in ${branch}`,
     installTheme: {
@@ -1231,7 +1278,7 @@ export const za = defineLocale({
       install: 'Cuengq haeuj',
       installing: 'Installeer...',
       installed: 'Geïnstalleer',
-      installs: count => `Anhcang ${count} baez`,
+      installs: count => `Anhcang ${count} baez`
     },
     settingsFields: 'Instellingsvelde',
     mcpServers: 'Gij fuzvuq MCP',
@@ -1240,42 +1287,42 @@ export const za = defineLocale({
       maintenance: 'Veizhoh',
       sessions: 'Gij daez vah',
       system: 'Hihdungj',
-      usage: 'Caeuq yungh',
+      usage: 'Caeuq yungh'
     },
     sectionDescriptions: {
       maintenance: 'Cinzduenh, beiyungh, gvanjleix caeuq soqgiu ndaej geiq',
       sessions: 'Souz caeuq gvanjleix gij daez vah',
       system: 'Canghdai, nizceq caeuq gij cungj hihdungj',
-      usage: 'Gij token, feiyungh caeuq gij hozdung ginwngz ciuq seizgan',
+      usage: 'Gij token, feiyungh caeuq gij hozdung ginwngz ciuq seizgan'
     },
     nav: {
       newChat: {
         title: 'Doihvah moq',
-        detail: 'Hai doihvah moq',
+        detail: 'Hai doihvah moq'
       },
       settings: {
         title: 'Sietdingh',
-        detail: 'Boihci OpenAmer banj cohdaiz',
+        detail: 'Boihci OpenAmer banj cohdaiz'
       },
       skills: {
         title: 'Nengzlig',
-        detail: 'Ginengz, gunghgu caeuq MCP fuzvugi',
+        detail: 'Ginengz, gunghgu caeuq MCP fuzvugi'
       },
       messaging: {
         title: 'Siujsik',
-        detail: 'Sietdingh Telegram, Slack, Discord caeuq gwnzde',
+        detail: 'Sietdingh Telegram, Slack, Discord caeuq gwnzde'
       },
       artifacts: {
         title: 'Gozsanh',
-        detail: 'Lanz neiyungz genjcawh',
-      },
+        detail: 'Lanz neiyungz genjcawh'
+      }
     },
     openamerActiveSessions: (version, count) => `OpenAmer ${version} · Vah daengz doengh ${count}`,
     days: count => `${count} ngoenz`,
     actualCost: cost => `caen ${cost}`,
     noUsage: period => `Mbouj miz yunghliangh youq ${period} ngoenz doengh gvaq.`,
     actions: count => `${count} hanhdung`,
-    logSearchPlaceholder: 'Lig hangz ginhloeg...',
+    logSearchPlaceholder: 'Lig hangz ginhloeg...'
   },
   cron: {
     days: {
@@ -1286,11 +1333,12 @@ export const za = defineLocale({
       '4': 'Singhgiz seiq',
       '5': 'Singhgiz haj',
       '6': 'Singhgiz loeg',
-      '7': 'Singhgiz ngoenz',
+      '7': 'Singhgiz ngoenz'
     },
     topOfHour: 'Youq gak aen cung hwnj',
     newCron: 'Cron moq',
-    emptyDescNew: 'Anbaih aen prompt hawj guh hong youq gwnz cron expression. OpenAmer yaek guh hong de, caeuq sungsinh gietsig daengz baih mwngz genj.',
+    emptyDescNew:
+      'Anbaih aen prompt hawj guh hong youq gwnz cron expression. OpenAmer yaek guh hong de, caeuq sungsinh gietsig daengz baih mwngz genj.',
     emptyDescSearch: 'Lij yungh aen loeg ra gvangq lai.',
     emptyTitleNew: 'Vanz lij mbouj miz hong anbaih',
     emptyTitleSearch: 'Mbouj miz doxngamj',
@@ -1334,14 +1382,14 @@ export const za = defineLocale({
       paused: 'Dingz',
       disabled: 'Gvangq',
       error: 'loek',
-      completed: 'sat',
+      completed: 'sat'
     },
     deliveryLabels: {
       local: 'Daizmienh neix',
       telegram: 'Telegram',
       discord: 'Discord',
       slack: 'Slack',
-      email: 'Youjden',
+      email: 'Youjden'
     },
     scheduleLabels: {
       daily: 'Ngoenz ngoenz',
@@ -1350,7 +1398,7 @@ export const za = defineLocale({
       monthly: 'Ndwen ndwen',
       hourly: 'Dienj dienj',
       'every-15-minutes': 'Miz 15 funz',
-      custom: 'Zingzeng',
+      custom: 'Zingzeng'
     },
     scheduleHints: {
       daily: 'Miz ngyiz 9:00 AM',
@@ -1359,7 +1407,7 @@ export const za = defineLocale({
       monthly: 'Miz ngyiz gae ngyiz gae ngyiz 9:00 AM',
       hourly: 'Miz ngyiz gae ngyiz',
       'every-15-minutes': 'Miz 15 funz',
-      custom: 'Cron syntax huen gae ngyiz',
+      custom: 'Cron syntax huen gae ngyiz'
     },
     dayFallback: value => `ngyiz ${value}`,
     everyDayAt: time => `Maix ndei dwg ${time}`,
@@ -1394,7 +1442,7 @@ export const za = defineLocale({
     createAction: 'Daeuj cron',
     tabs: {
       jobs: 'Gungjuz',
-      blueprints: 'Mold',
+      blueprints: 'Mold'
     },
     blueprints: {
       tab: 'Mold',
@@ -1408,8 +1456,8 @@ export const za = defineLocale({
       loading: 'Dangz loading blueprints...',
       failedLoad: 'Load blueprints failed',
       emptyTitle: 'Miz blueprints available',
-      emptyDesc: 'Backend nih miz automation blueprints available',
-    },
+      emptyDesc: 'Backend nih miz automation blueprints available'
+    }
   },
   sidebar: {
     groupAriaUngrouped: 'Ciuq dieghong faen cuz hoihvah',
@@ -1453,8 +1501,10 @@ export const za = defineLocale({
       copyPath: 'Copi loh',
       removeFromSidebar: 'Yied youq gaiqbian',
       createFailed: 'Caux hongsaeh mbouj ndaej',
-      staleBackend: 'Gaijmoq backend OpenAmer de cauh gij hobwz — backend mwngz lau gvaq app desktop neix (Gvihding → Gaijmoq → Backend).',
-      deleteConfirm: 'Neix dwij gij hobwz caengz caeu youq OpenAmer. Gij faenj, git repos, caeuq worktrees mbouj bienq.',
+      staleBackend:
+        'Gaijmoq backend OpenAmer de cauh gij hobwz — backend mwngz lau gvaq app desktop neix (Gvihding → Gaijmoq → Backend).',
+      deleteConfirm:
+        'Neix dwij gij hobwz caengz caeu youq OpenAmer. Gij faenj, git repos, caeuq worktrees mbouj bienq.',
       startWork: 'Worktree moq',
       newWorktreeTitle: 'Worktree moq',
       newWorktreeDesc: 'Sij mingz ngaz hawj worktree neix.',
@@ -1474,14 +1524,16 @@ export const za = defineLocale({
       noBranches: 'Mbouj raen ngaz',
       removeWorktree: 'Dwij worktree',
       removeWorktreeFailed: 'Mbouj ndaej dwij worktree (miz gij bienq mbouj caeu?)',
-      removeWorktreeConfirm: 'Dwij de youq git (dwij aen mugluz worktree; ngaz caengz youq), roxnaeuz cij biep aen lane youq sidebar caeuq dwk worktree youq disk.',
-      removeWorktreeDirty: 'Worktree neix miz gij bienq mbouj caeu. Aenq dwij de (vut gij bienq haenx), roxnaeuz cij biep lane caeuq dwk de youq disk.',
+      removeWorktreeConfirm:
+        'Dwij de youq git (dwij aen mugluz worktree; ngaz caengz youq), roxnaeuz cij biep aen lane youq sidebar caeuq dwk worktree youq disk.',
+      removeWorktreeDirty:
+        'Worktree neix miz gij bienq mbouj caeu. Aenq dwij de (vut gij bienq haenx), roxnaeuz cij biep lane caeuq dwk de youq disk.',
       forceRemove: 'Aenq dwij',
       back: 'Gij hobwz cungj',
       branchOff: () => ({ after: '', before: 'branch off ' }),
       enter: label => `Hai ${label}`,
       reorder: label => `Baij ${label}`,
-      toggle: label => `Cienq ${label} doxgangj`,
+      toggle: label => `Cienq ${label} doxgangj`
     },
     loading: 'Yaeuj…',
     loadMore: 'Yaeuj lai',
@@ -1516,13 +1568,13 @@ export const za = defineLocale({
       ageNow: 'seizneix',
       ageDay: 'ngoenz',
       ageHour: 'cung',
-      ageMin: 'faen',
+      ageMin: 'faen'
     },
     nav: {
       'new-session': 'Session xin',
       skills: 'Nengzlig',
       messaging: 'Saenq',
-      artifacts: 'Cwngzgoj',
+      artifacts: 'Cwngzgoj'
     },
     searchAria: 'Caek sessions',
     searchPlaceholder: 'Caek sessions…',
@@ -1541,8 +1593,8 @@ export const za = defineLocale({
       yesterday: 'Ngoenzlwenz',
       thisWeek: 'Singhgiz neix gonq',
       lastWeek: 'Singhgiz gonq',
-      thisMonth: 'Ndwen neix gonq',
-    },
+      thisMonth: 'Ndwen neix gonq'
+    }
   },
   composer: {
     transcribingDictation: 'Geiq dingqsij',
@@ -1562,7 +1614,7 @@ export const za = defineLocale({
       '/resume': 'Lienz aen doengx gonq',
       '/details': 'Gvanj ceng saeq geiqsing',
       '/copy': 'Cok gaiq genj roxnaeuz saeq bouxbang laeng',
-      '/quit': 'Ok openamer',
+      '/quit': 'Ok openamer'
     },
     hotkeyDescs: {
       'composer.mention': 'Canjgauj vwnzgen, maeg, url, git',
@@ -1572,7 +1624,7 @@ export const za = defineLocale({
       'composer.sendQueued': 'Soengq baez laeh',
       'keybinds.openPanel': 'Genz banj genj daengx bouh',
       'composer.cancel': 'Gven popover · hoiq run',
-      'composer.history': 'Lunh popover / lizsij',
+      'composer.history': 'Lunh popover / lizsij'
     },
     attachUrlTitle: 'Bak aen URL',
     attachUrlDesc: 'OpenAmer bae aeu yiep neix, bauq de daeuj guh yijenq baez neix.',
@@ -1597,20 +1649,20 @@ export const za = defineLocale({
     newSessionPlaceholders: [
       'Raeuz caux gijmaz?',
       'Hawj OpenAmer guh aen hong',
-      "Mwngz siengj gijmaz?",
+      'Mwngz siengj gijmaz?',
       'Gangj ok gij mwngz aeu',
       'Raeuz gaijgiet gijmaz?',
       'Cam gijmaz cungj ndaej',
-      'Haih youq aen muzbyau',
+      'Haih youq aen muzbyau'
     ],
     followUpPlaceholders: [
       'Soengq vah dauqlaeng',
       'Biangj vah gangjmingz',
       'Gaijndei gij yienzgeq',
-      "Baezlaeng guh gijmaz?",
+      'Baezlaeng guh gijmaz?',
       'Cix guh bae',
       'Cix bae naj',
-      'Diuzcingj roxnaeuz cix guh',
+      'Diuzcingj roxnaeuz cix guh'
     ],
     startVoice: 'Hai doxgangj sing',
     queueMessage: 'Bauq youq baiz',
@@ -1663,19 +1715,19 @@ export const za = defineLocale({
       codeReview: {
         label: 'Daim caih',
         description: 'Caih cizci gouhcingz rai caizgai, doakdoak maz youq, doak caih maz youq.',
-        text: 'Mbouh caih neix rai caizgai, caizgai, doak caih maz youq.',
+        text: 'Mbouh caih neix rai caizgai, caizgai, doak caih maz youq.'
       },
       implementationPlan: {
         label: 'Sizbingz bouh',
         description: 'Dauh yitiu bouhfa caiz gouh daim, rai diff dawz jingjying.',
-        text: 'Mbouh bouh yitiu sizbingz bouh gaizsim caiz gouh daim.',
+        text: 'Mbouh bouh yitiu sizbingz bouh gaizsim caiz gouh daim.'
       },
       explainThis: {
         label: 'Baek neix',
         description: 'Baek daim gouhcingz bouh rai lienz wenjjian yiujyao.',
-        text: 'Mbouh baek neix gouhcingz bouh rai gouz wenjjian yiujyao.',
-      },
-    },
+        text: 'Mbouh baek neix gouhcingz bouh rai gouz wenjjian yiujyao.'
+      }
+    }
   },
   modelPicker: {
     loadFailed: 'Mbouj ndaej cang mozhingz',
@@ -1691,13 +1743,13 @@ export const za = defineLocale({
     unknown: '(mbouj rox)',
     search: 'Sai vunz hawj caeuq mozing...',
     noModels: 'Mbouj raen mozing.',
-    addProvider: 'Gya vunz hawj',
+    addProvider: 'Gya vunz hawj'
   },
   modelVisibility: {
     title: 'Mozhingz',
     search: 'Cimh mozhingz',
     noAuthenticatedProviders: 'Mbouj miz boux hawj cingqmingz.',
-    addProvider: 'Gyah boux hawj…',
+    addProvider: 'Gyah boux hawj…'
   },
   shell: {
     windowControls: 'Guenj cangq',
@@ -1708,7 +1760,7 @@ export const za = defineLocale({
       noModels: 'Cimh mbouj raen mozhingz',
       editModels: 'Gaiq mozhingz…',
       refreshModels: 'Swenq moq mozhingz',
-      fast: 'Vaij',
+      fast: 'Vaij'
     },
     modelOptions: {
       noOptions: 'Mbouj miz gij genj hawj mozhingz neix',
@@ -1724,7 +1776,7 @@ export const za = defineLocale({
       max: 'Daih',
       ultra: 'Daihsang',
       updateFailed: 'Gaiq moq genj mozhingz mbouj baenz',
-      fastFailed: 'Gaiq moq hongz vaij mbouj baenz',
+      fastFailed: 'Gaiq moq hongz vaij mbouj baenz'
     },
     gatewayMenu: {
       gateway: 'Gvanhkouj',
@@ -1739,7 +1791,7 @@ export const za = defineLocale({
       connection: label => `Lienzciep: ${label}`,
       recentActivity: 'Hozdung gyawjneix',
       viewAllLogs: 'Yawj cungj geiqloeg →',
-      messagingPlatforms: 'Bingzdaiz sin\'giz',
+      messagingPlatforms: "Bingzdaiz sin'giz"
     },
     approvalMode: {
       title: 'Mozsiz bingjcinj',
@@ -1749,7 +1801,7 @@ export const za = defineLocale({
       smart: 'Conghmingz',
       smartDescription: 'Cihdungq bingjdingh hozdung caeuq cam mwh aeu',
       off: 'Gven',
-      offDescription: 'Guh mbouj miz doengjjeiz daezsingj',
+      offDescription: 'Guh mbouj miz doengjjeiz daezsingj'
     },
     statusbar: {
       unknown: 'mbouj rox',
@@ -1805,13 +1857,13 @@ export const za = defineLocale({
           skills: 'Gvaz-gong',
           subagent_definitions: 'Subagent gvaz-ding',
           system_prompt: 'Dingh heiqvan',
-          tool_definitions: 'Tool gvaz-ding',
+          tool_definitions: 'Tool gvaz-ding'
         },
         empty: 'Gvaz-daan mien gvaz',
         loading: 'Dangz caih faenh',
         percentFull: percent => `${percent}% Man`,
         title: 'Context gvaz-daan',
-        tokenSummary: (used, max) => `${used} / ${max} Duz`,
+        tokenSummary: (used, max) => `${used} / ${max} Duz`
       },
       openContextUsage: 'Open context gvaz-daan breakdown',
       session: 'Cihva',
@@ -1824,8 +1876,8 @@ export const za = defineLocale({
       openModelPicker: 'Hai genj mozhingz',
       modelPinned: 'Mwngz dingh gveng; doxgang moq yungh neix, mbouj yungh Cezdingh cizdingz.',
       modelTitle: (provider, model) => `Mozhingz · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
-    },
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
+    }
   },
   messaging: {
     search: 'Sou doz...',
@@ -1840,7 +1892,7 @@ export const za = defineLocale({
       not_configured: 'Daj boz lienz',
       pending_restart: 'Daj hauj gvangj',
       retrying: 'Haej try',
-      startup_failed: 'Hauj cungh faij',
+      startup_failed: 'Hauj cungh faij'
     },
     unknown: 'Miz',
     hintPendingRestart: 'Hauj doz cungh hauj gvangj, vunz yiengh vunz.',
@@ -1867,124 +1919,124 @@ export const za = defineLocale({
       TELEGRAM_BOT_TOKEN: {
         help: 'Haej `@BotFather` ciu bot, vunz vunz token ndei.',
         label: 'Linghbaiz vunz gih',
-        placeholder: 'Ndaep linghbaiz vunz gih Telegram',
+        placeholder: 'Ndaep linghbaiz vunz gih Telegram'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'ID bouxyungh Telegram aeu ndaej',
-        help: 'Genyi yungh. Yungh ID soq daeuj gvaq @userinfobot, yungh dauh ndaek faen raix. Mbouj miz neix, bouxlawz cungj ndaej fat saenq riengz hawj vunz gih mwngz.',
+        help: 'Genyi yungh. Yungh ID soq daeuj gvaq @userinfobot, yungh dauh ndaek faen raix. Mbouj miz neix, bouxlawz cungj ndaej fat saenq riengz hawj vunz gih mwngz.'
       },
       TELEGRAM_PROXY: {
         label: 'URL daihleix',
-        help: 'Cij aeu yungh youq ndaw vangj Telegram ngaiz gvan.',
+        help: 'Cij aeu yungh youq ndaw vangj Telegram ngaiz gvan.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Biauqciq gihsizwng',
-        help: 'Youq ndaw Discord Developer Portal caux aen yingyung, dem aen gihsizwng, caemh neix daep biauqciq de.',
+        help: 'Youq ndaw Discord Developer Portal caux aen yingyung, dem aen gihsizwng, caemh neix daep biauqciq de.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'ID bouxyungh Discord ndaej yinyinx',
-        help: 'Dozgi. Yungh dauh byauq faen ID bouxyungh Discord.',
+        help: 'Dozgi. Yungh dauh byauq faen ID bouxyungh Discord.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Yiengh dauqloiz',
-        help: 'daih\'it, sojmiz, roxnaeuz gvan.',
+        help: "daih'it, sojmiz, roxnaeuz gvan."
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Yinyinx sojmiz bouxyungh Discord',
-        help: 'Cij yungh neix fazhanj. Dangq dwg caen, bouxlawz cungj ndaej hawj gihsizwng fasong siusik riengz, mbouj aeu youq ndaw danhmingz yinyinx.',
+        help: 'Cij yungh neix fazhanj. Dangq dwg caen, bouxlawz cungj ndaej hawj gihsizwng fasong siusik riengz, mbouj aeu youq ndaw danhmingz yinyinx.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'ID binzdau roengz',
-        help: 'Binzdau gihsizwng yungh fa siusik roengzdoengh (geizgaj dingzseiz okduz, dingzsingj).',
+        help: 'Binzdau gihsizwng yungh fa siusik roengzdoengh (geizgaj dingzseiz okduz, dingzsingj).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Mingz dauq cawj',
-        help: 'Mingz dauq cawj aenqneix aeu naeuz roengz giloeg caeuq soh ok cingzangh.',
+        help: 'Mingz dauq cawj aenqneix aeu naeuz roengz giloeg caeuq soh ok cingzangh.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Hawj bouh yungh iMessage daengxboh yungh',
-        help: 'Dangh aenqneix dwg caen, mboq ra bouh yungh youq danh hawj yungh BlueBubbles.',
+        help: 'Dangh aenqneix dwg caen, mboq ra bouh yungh youq danh hawj yungh BlueBubbles.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Hawj bouh yungh Mattermost daengxboh yungh',
+        label: 'Hawj bouh yungh Mattermost daengxboh yungh'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Dauq cawj',
+        label: 'Dauq cawj'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Hawj bouh yungh QQ daengxboh yungh',
+        label: 'Hawj bouh yungh QQ daengxboh yungh'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'Dauq cawj QQ',
-        help: 'Dauq roxnaeuz coemx moegdingh aeu soengq cron.',
+        help: 'Dauq roxnaeuz coemx moegdingh aeu soengq cron.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'Mingz dauq cawj QQ',
+        label: 'Mingz dauq cawj QQ'
       },
       SLACK_BOT_TOKEN: {
         label: 'Mamiz gihsaeuh Slack',
         help: 'Cang haeuj aen app Slack mwngz le, aeu mamiz gihsaeuh daeuj OAuth & Gienzhanh.',
-        placeholder: 'Dap linghbaiz gihvunz Slack',
+        placeholder: 'Dap linghbaiz gihvunz Slack'
       },
       SLACK_APP_TOKEN: {
         label: 'Linghbaiz wngqyungh Slack',
         help: 'Yungh linghbaiz gwnz caengz wngqyungh aeu doiq Socket Mode.',
-        placeholder: 'Dap linghbaiz wngqyungh Slack',
+        placeholder: 'Dap linghbaiz wngqyungh Slack'
       },
       SLACK_ALLOWED_USERS: {
         label: 'ID boux yungh Slack aeu hawj yungh',
-        help: 'Daeznyienh. Yungh dauh fwenjh ID boux yungh Slack.',
+        help: 'Daeznyienh. Yungh dauh fwenjh ID boux yungh Slack.'
       },
       MATTERMOST_URL: {
         label: 'URL gih fugsaeh',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Linghbaiz gihvunz',
+        label: 'Linghbaiz gihvunz'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'ID boux yungh aeu hawj yungh',
-        help: 'Daeznyienh. Yungh dauh fwenjh ID boux yungh Mattermost.',
+        help: 'Daeznyienh. Yungh dauh fwenjh ID boux yungh Mattermost.'
       },
       MATRIX_HOMESERVER: {
         label: 'URL gih fugsaeh cawj',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Biuji fangzvaen',
+        label: 'Biuji fangzvaen'
       },
       MATRIX_USER_ID: {
         label: 'ID boux yungh giekai',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'ID boux yungh Matrix hawj yungh',
-        help: 'Cienyi yungh. Yungh dauh douh faen ID boux yungh, ciuq yiengh @user:server.',
+        help: 'Cienyi yungh. Yungh dauh douh faen ID boux yungh, ciuq yiengh @user:server.'
       },
       SIGNAL_HTTP_URL: {
         label: 'URL giuz Signal',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'URL giuz REST signal-cli dangq guh hong.',
+        help: 'URL giuz REST signal-cli dangq guh hong.'
       },
       SIGNAL_ACCOUNT: {
         label: 'Hauh denva',
-        help: 'Hauh denva caezgin youq giuz signal-cli mwngz.',
+        help: 'Hauh denva caezgin youq giuz signal-cli mwngz.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Boux yungh Signal hawj yungh',
-        help: 'Daeznaeuz yungh. Yungh dauh fwenjgek gij ma daengq Signal.',
+        help: 'Daeznaeuz yungh. Yungh dauh fwenjgek gij ma daengq Signal.'
       },
       WHATSAPP_ENABLED: {
         label: 'Hai gij gyaeujlienz WhatsApp',
-        help: 'Gij nút ndwn neix caeuq dingh eng. Yaek gaij 除非 mwngz rox aeu yungh.',
+        help: 'Gij nút ndwn neix caeuq dingh eng. Yaek gaij 除非 mwngz rox aeu yungh.'
       },
       WHATSAPP_MODE: {
-        label: 'Yiengh gyaeujlienz',
+        label: 'Yiengh gyaeujlienz'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Gij vunz yungh WhatsApp aeu ndaej',
-        help: 'Daeznaeuz yungh. Yungh dauh fwenjgek soux dienhva roxnaeuz ID WhatsApp.',
-      },
+        help: 'Daeznaeuz yungh. Yungh dauh fwenjgek soux dienhva roxnaeuz ID WhatsApp.'
+      }
     },
     advanced: count => `Gaujgip (${count})`,
     clearField: key => `Laux hung ${key}`,
@@ -1998,8 +2050,7 @@ export const za = defineLocale({
     failedUpdate: name => `Mbouj ndaej gaijyiengh ${name}`,
     failedSave: name => `Mbouj ndaej baujcun ${name}`,
     failedClear: key => `Mbouj ndaej cingq ${key}`,
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   agents: {
     streaming: 'Liw lai',
@@ -2009,7 +2060,7 @@ export const za = defineLocale({
     title: 'Spawn-boom',
     subtitle: 'Regstreekse subagent-aktiwiteit vir die huidige beurt.',
     emptyTitle: 'Geen regstreekse subagente nie',
-    emptyDesc: 'Wanneer \'n beurt werk delegeer, stroom kind-agente hul vordering hier.',
+    emptyDesc: "Wanneer 'n beurt werk delegeer, stroom kind-agente hul vordering hier.",
     running: 'Loop',
     failed: 'Het misluk',
     done: 'Klaar',
@@ -2029,7 +2080,7 @@ export const za = defineLocale({
     ageDays: days => `${days} ngoenz gonq`,
     durationSeconds: seconds => `${seconds} miuz`,
     durationMinutes: (minutes, seconds) => `${minutes} fun ${seconds} miuz`,
-    tokens: value => `${value} cwsuz`,
+    tokens: value => `${value} cwsuz`
   },
   webhooks: {
     all: '(gya)',
@@ -2061,7 +2112,7 @@ export const za = defineLocale({
       discord: 'Discord',
       slack: 'Slack',
       email: 'Yinli',
-      github_comment: 'GitHub 评论',
+      github_comment: 'GitHub 评论'
     },
     search: 'Saeu gij gou lienjvangj...',
     loading: 'Cingq doeg gij gou lienjvangj...',
@@ -2070,7 +2121,8 @@ export const za = defineLocale({
     hint: 'Gaij dingqyied le, mwh gij aen sou dwg cingq hong, couh gaij daengz eng. Gij dingqyied aeu dingz mbouj sou gij saeh aeu haeuj.',
     empty: 'Vij caengz miz dingqyied gou lienjvangj.',
     disabledTitle: 'Gij sou gouj vangj gvan lo',
-    disabledBody: 'Gouj vangj miz bingzdaiz conghgyan bonjfaenh. Hai de youq dineix, couh ndaej sou gij saehgen HTTP haeujdaeuj; cij miz dingqyuez faet boux dauq Telegram, Discord, Slack roxnaeuz rongz gadaengh, cij aeu rongz daengqvaq.',
+    disabledBody:
+      'Gouj vangj miz bingzdaiz conghgyan bonjfaenh. Hai de youq dineix, couh ndaej sou gij saehgen HTTP haeujdaeuj; cij miz dingqyuez faet boux dauq Telegram, Discord, Slack roxnaeuz rongz gadaengh, cij aeu rongz daengqvaq.',
     enable: 'Hai gouj vangj',
     enabling: 'Cingq hai...',
     enabled: (name: string) => `Hai lo: "${name}"`,
@@ -2093,7 +2145,7 @@ export const za = defineLocale({
     restartFailed: (detail: string) => `Gateway hwjkaeuj bouxloek${detail}`,
     enabledRestarting: 'Webhooks gvangz; gateway hwjkaeuj...',
     webhookUrl: 'Vebhuk URL',
-    createFailed: (detail: string) => `Daeuj ${detail} bouxloek`,
+    createFailed: (detail: string) => `Daeuj ${detail} bouxloek`
   },
   profiles: {
     close: 'Gwnj profiles',
@@ -2171,10 +2223,11 @@ Liu kongh baez ${mode} moengzcingz.`,
     failedLoadSoul: 'Loak SOUL.md bouxloek',
     failedSaveSoul: 'Save SOUL.md mienzau',
     failedCreate: 'Create profile mienzau',
-    failedRename: 'Rename profile mienzau',
+    failedRename: 'Rename profile mienzau'
   },
   remoteDisplayBanner: {
-    message: reason => `Ukwenziwa kwe-software kusebenza — isiboniso esingenazantsi sitholakele (${reason}). Ukukhazimula kwe-GPU kucinwe ukuze kuthintelwe ukutshabalalisa.`,
+    message: reason =>
+      `Ukwenziwa kwe-software kusebenza — isiboniso esingenazantsi sitholakele (${reason}). Ukukhazimula kwe-GPU kucinwe ukuze kuthintelwe ukutshabalalisa.`
   },
   starmap: {
     title: 'Umgrafu Wokukhumbula',
@@ -2191,17 +2244,18 @@ Liu kongh baez ${mode} moengzcingz.`,
     emptyTitle: 'Nog niks geleer nie',
     emptyDesc: 'Soos OpenAmer vaardighede en herinneringe vir jou werk bou, verskyn hulle hier.',
     share: 'Deel kaart',
-    shareHint: 'Kopieer die kode om hierdie kaart te deel, of plak een om dit te laai. Dit sluit slegs die uitleg in, nie jou geheue- of vaardigheidsteks nie.',
+    shareHint:
+      'Kopieer die kode om hierdie kaart te deel, of plak een om dit te laai. Dit sluit slegs die uitleg in, nie jou geheue- of vaardigheidsteks nie.',
     shareTitle: 'Importeer / eksporteer kaart',
-    sharePlaceholder: 'Plak \'n kaartkode…',
+    sharePlaceholder: "Plak 'n kaartkode…",
     copy: 'Kopieer kaartkode',
     copied: 'Gekopieer!',
-    importMap: 'Importeer \'n kaart',
+    importMap: "Importeer 'n kaart",
     importBtn: 'Laai',
-    importEmpty: 'Plak \'n kaartkode om dit te laai.',
+    importEmpty: "Plak 'n kaartkode om dit te laai.",
     importSuccess: nodes => `Kaart gelaai met ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`,
     importedBadge: 'geïmporteerde kaart',
-    resetToMine: 'Terug na my kaart',
+    resetToMine: 'Terug na my kaart'
   },
   artifacts: {
     search: 'Caek artifacts...',
@@ -2235,7 +2289,7 @@ Liu kongh baez ${mode} moengzcingz.`,
     kindLink: 'Lienzgez',
     chat: 'Doxgaiq',
     copyUrl: 'Dauq URL',
-    copyPath: 'Dauq loh',
+    copyPath: 'Dauq loh'
   },
   statusStack: {
     agents: 'Doi',
@@ -2283,13 +2337,14 @@ Liu kongh baez ${mode} moengzcingz.`,
       openPr: 'Hai PR',
       ghMissing: 'Anh GitHub CLI (gh) caeuq dengjlu bae hai PR',
       agentShip: 'Cam OpenAmer hai PR',
-      agentShipPrompt: 'Yawj gij bienq seizneix, geiq gij neix caeuq saenq geiq biucinj cingcuj, doi nga, caeuq hai PR.',
+      agentShipPrompt:
+        'Yawj gij bienq seizneix, geiq gij neix caeuq saenq geiq biucinj cingcuj, doi nga, caeuq hai PR.',
       newBranch: 'Nga moq',
       branchOffFrom: base => `Nga moq daj ${base}`,
       switchTo: branch => `Cienq bae ${branch}`,
       switchFailed: branch => `Mbouj ndaej cienq bae ${branch}`,
-      worktrees: 'Gongzuo-shuzhu',
-    },
+      worktrees: 'Gongzuo-shuzhu'
+    }
   },
   updates: {
     stages: {
@@ -2304,7 +2359,7 @@ Liu kongh baez ${mode} moengzcingz.`,
       done: 'Gajing wanzheng',
       manual: 'Zai terminal gajing',
       guiSkew: 'Gajing desktop app',
-      error: 'Gajing ting-zhi',
+      error: 'Gajing ting-zhi'
     },
     checking: 'Zai chao-zhao gajing...',
     checkFailedTitle: 'Mien-gao chao-zhao gajing',
@@ -2327,11 +2382,13 @@ Liu kongh baez ${mode} moengzcingz.`,
     manualBody: 'Nei zai command line install OpenAmer, so gajing zai neng-li. Paste gez zai terminal:',
     manualPickedUp: 'OpenAmer zai neiz chong-kai shiz gajing xin ban.',
     guiSkewTitle: 'Gajing desktop app',
-    guiSkewBody: 'Backend yau gajing, but desktop app package mien-gao gajing. Gajing hoen chong-install OpenAmer desktop app (AppImage / .deb / .rpm) zai match.',
+    guiSkewBody:
+      'Backend yau gajing, but desktop app package mien-gao gajing. Gajing hoen chong-install OpenAmer desktop app (AppImage / .deb / .rpm) zai match.',
     copy: 'Fukceq',
     copied: 'Daet cwz',
     done: 'Wanzheng',
-    applyingBody: 'OpenAmer updater zai gajing, hoen chong-kai OpenAmer. Qiong mien-gao chong-kai OpenAmer zai gajing shiz.',
+    applyingBody:
+      'OpenAmer updater zai gajing, hoen chong-kai OpenAmer. Qiong mien-gao chong-kai OpenAmer zai gajing shiz.',
     applyingBodyBackend: 'Remote backend zai gajing hoen chong-kai. OpenAmer zai chong-lian.',
     applyingClose: 'Gez window zai gajing shiz gao-zau, hoen OpenAmer chong-kai.',
     errorTitle: 'Gajing mien-gao wanzheng',
@@ -2343,12 +2400,13 @@ Liu kongh baez ${mode} moengzcingz.`,
       restarting: 'Backend zai chong-kai gajing...',
       notAvailable: 'Gez backend mien-gao gajing.',
       failed: 'Backend gajing shibai.',
-      noReturn: 'Backend mien-gao chong-lian. Gajing mien-gao wanzheng — chao-zhao backend host.',
+      noReturn: 'Backend mien-gao chong-lian. Gajing mien-gao wanzheng — chao-zhao backend host.'
     },
     appErrors: {
-      updateLocked: 'Gajing ting-zhi: gajing OpenAmer window hoen terminal zai run openamer. Gao-zau gao hoen chong-shuo.',
-      updateFailed: 'Gajing mien-gao wanzheng. Mien-gao gao-zau — mien-gao shiz. Neiz chong-shuo.',
-    },
+      updateLocked:
+        'Gajing ting-zhi: gajing OpenAmer window hoen terminal zai run openamer. Gao-zau gao hoen chong-shuo.',
+      updateFailed: 'Gajing mien-gao wanzheng. Mien-gao gao-zau — mien-gao shiz. Neiz chong-shuo.'
+    }
   },
   install: {
     stageStates: {
@@ -2356,10 +2414,11 @@ Liu kongh baez ${mode} moengzcingz.`,
       running: 'Zai install',
       succeeded: 'Wanzheng',
       skipped: 'Ting-guo',
-      failed: 'Shibai',
+      failed: 'Shibai'
     },
     oneTimeTitle: 'OpenAmer yao install mied-ci',
-    unsupportedDesc: platform => `Automated first-launch install mien-gao zai ${platform}. Kai Terminal run command lix, hoen chong-kai app. Hou-dian kai mien-gao gez step.`,
+    unsupportedDesc: platform =>
+      `Automated first-launch install mien-gao zai ${platform}. Kai Terminal run command lix, hoen chong-kai app. Hou-dian kai mien-gao gez step.`,
     installCommand: 'Anz mingzcouh',
     copyCommand: 'Daet mingzcouh',
     viewDocs: 'Vien docs install',
@@ -2372,7 +2431,8 @@ Liu kongh baez ${mode} moengzcingz.`,
     connectExistingDesc: 'Use remote backend gaez session token houx browser sign-in. Local install mienzang.',
     installLocalTitle: 'Sai OpenAmer youq bonjdeih',
     installLocalDesc: 'Doiq OpenAmer, baez gijzinh Python ne, caux cingh backend gwnz deihneix ne.',
-    localStartUnavailable: 'Caez ciengq dihcaiz aeu haemq rox ndaej deihcaiz. Haeujh OpenAmer Desktop loih, baez yienh deihcaiz.',
+    localStartUnavailable:
+      'Caez ciengq dihcaiz aeu haemq rox ndaej deihcaiz. Haeujh OpenAmer Desktop loih, baez yienh deihcaiz.',
     remoteSetupTitle: 'Cangh ndaw OpenAmer gijyinx',
     remoteSetupDesc: 'Caq URL gateway ndei. OpenAmer Desktop mbouj ndaej raeuj aeu token aeuq singj cingq boux haeuj.',
     remoteUrlTitle: 'URL gateway',
@@ -2401,7 +2461,8 @@ Liu kongh baez ${mode} moengzcingz.`,
     failedTitle: 'Gauz gvng mbeiz',
     settingUpTitle: 'Gauz gvng OpenAmer Agent',
     finishingTitle: 'Gauz gvng gvng',
-    failedDesc: 'Gauz gvng mbeiz. Windows, gvng mbeiz gvng OpenAmer CLI hveiz gvng. Gvng gvng OpenAmer, gvng gvng. Gvng gvng gvng gvng.',
+    failedDesc:
+      'Gauz gvng mbeiz. Windows, gvng mbeiz gvng OpenAmer CLI hveiz gvng. Gvng gvng OpenAmer, gvng gvng. Gvng gvng gvng gvng.',
     activeDesc: 'Gauz gvng gvng. OpenAmer gvng gvng gvng gvng. Gvng gvng gvng gvng.',
     progress: (completed, total) => `${completed} / ${total} gvng`,
     currentStage: stage => ` -- gvng: ${stage}`,
@@ -2416,18 +2477,20 @@ Liu kongh baez ${mode} moengzcingz.`,
     transcriptSaved: 'Saw vah caez cunq daengz',
     copiedOutput: 'Dauqgep!',
     copyOutput: 'Dauqgep gij ok',
-    reloadRetry: 'Caiq hai caeuq caiq guh',
+    reloadRetry: 'Caiq hai caeuq caiq guh'
   },
   onboarding: {
-    headerTitle: "Raeuz caux mwngz caeuq OpenAmer Agent",
-    headerDesc: 'Doxgiet aen canghgungh mozhingz ndeu, couh ndaej hainduj gangjgoj. Daihbug gij xanyienj cungj aeu bungz mbat ndeu.',
-    preparingInstall: 'OpenAmer dang guh rox caeuq. Diuz ndei neix cungj ndaej doiq daeuj haenx doengh baenz boux ndwen.',
+    headerTitle: 'Raeuz caux mwngz caeuq OpenAmer Agent',
+    headerDesc:
+      'Doxgiet aen canghgungh mozhingz ndeu, couh ndaej hainduj gangjgoj. Daihbug gij xanyienj cungj aeu bungz mbat ndeu.',
+    preparingInstall:
+      'OpenAmer dang guh rox caeuq. Diuz ndei neix cungj ndaej doiq daeuj haenx doengh baenz boux ndwen.',
     starting: 'Guhne OpenAmer…',
     lookingUpProviders: 'Gawq cungj cungj ndei...',
     collapse: 'Daeuj doengz',
     otherProviders: 'Cungj ndei doengz',
     haveApiKey: 'Gou miz maeij API',
-    chooseLater: "Gou caeuq ndei cungj ndei hauh",
+    chooseLater: 'Gou caeuq ndei cungj ndei hauh',
     recommended: 'Guhne',
     connected: 'Gyaeuj',
     featuredPitch: 'Miz caeuq ndei doengz, 300+ moengx deih — goj soengq ndei deih guh OpenAmer',
@@ -2436,28 +2499,29 @@ Liu kongh baez ${mode} moengzcingz.`,
     apiKeyOptions: {
       fireworks: {
         short: 'API mozing cizciep',
-        description: 'Cizciep daengz mozing youq Fireworks AI.',
+        description: 'Cizciep daengz mozing youq Fireworks AI.'
       },
       openrouter: {
         short: 'it aen yaek, lai aen mozing',
-        description: 'Daih bak aen mozing youq laeng it aen yaek. Ndei guh yiengh caez cang moq.',
+        description: 'Daih bak aen mozing youq laeng it aen yaek. Ndei guh yiengh caez cang moq.'
       },
       openai: {
         short: 'mozing cungj GPT',
-        description: 'Cizciep daengz mozing OpenAI.',
+        description: 'Cizciep daengz mozing OpenAI.'
       },
       gemini: {
         short: 'mozing Gemini',
-        description: 'Cizciep daengz mozing Google Gemini.',
+        description: 'Cizciep daengz mozing Google Gemini.'
       },
       xai: {
         short: 'mozing Grok',
-        description: 'Cizciep daengz mozing xAI Grok.',
+        description: 'Cizciep daengz mozing xAI Grok.'
       },
       local: {
         short: 'swhgeij daih',
-        description: 'Cij OpenAmer bae diem ciep bonjdeih roxnaeuz swhgeij daih hab OpenAI (vLLM, llama.cpp, Ollama, daengz lai).',
-      },
+        description:
+          'Cij OpenAmer bae diem ciep bonjdeih roxnaeuz swhgeij daih hab OpenAI (vLLM, llama.cpp, Ollama, daengz lai).'
+      }
     },
     backToSignIn: 'Dauq bae dengj haeuj',
     getKey: 'Aeu aen yauzsi',
@@ -2470,7 +2534,7 @@ Liu kongh baez ${mode} moengzcingz.`,
     flowSubtitles: {
       pkce: 'Haiq boujlanj mwngz bae dengj haeuj, caiq daengz gizneix',
       device_code: 'Haiq aen yienh cwngqmingz youq boujlanj mwngz — OpenAmer cihdoeng lienzciep',
-      external: 'Dengj haeuj baez ndeu youq duenzdung mwngz, caiq dauq ma doxgaiq',
+      external: 'Dengj haeuj baez ndeu youq duenzdung mwngz, caiq dauq ma doxgaiq'
     },
     startingSignIn: provider => `Hainduj dengj haeuj vih ${provider}...`,
     verifyingCode: provider => `Cingq yungh ${provider} genjniemh daima mwngz...`,
@@ -2484,11 +2548,13 @@ Liu kongh baez ${mode} moengzcingz.`,
     copyAuthCode: 'Fuk daima hawknyinh, nyap bae youq laj.',
     pasteAuthCode: 'Nyap daima hawknyinh',
     reopenAuthPage: 'Hai dem yieb hawknyinh',
-    autoBrowser: provider => `Raeuz hai ${provider} youq ndaw liujlanj mwngz. Hawknyinh OpenAmer youq de, mwngz couh ndaej ciep cihdungq — mbouj yungh fuk, hix mbouj yungh nyap.`,
+    autoBrowser: provider =>
+      `Raeuz hai ${provider} youq ndaw liujlanj mwngz. Hawknyinh OpenAmer youq de, mwngz couh ndaej ciep cihdungq — mbouj yungh fuk, hix mbouj yungh nyap.`,
     reopenSignInPage: 'Hai lwnh mienh dengbwz',
     waitingAuthorize: 'Daengz mwngz cinjswz...',
-    externalPending: provider => `${provider} dengbwz doenggvaq CLI bonj de. Youq aen gizmingzlingh bae guh mingzlingh neix, yenq cij dauq daeuj cienj "Gou dengbwz lo":`,
-    signedIn: "Gou dengbwz lo",
+    externalPending: provider =>
+      `${provider} dengbwz doenggvaq CLI bonj de. Youq aen gizmingzlingh bae guh mingzlingh neix, yenq cij dauq daeuj cienj "Gou dengbwz lo":`,
+    signedIn: 'Gou dengbwz lo',
     deviceCodeOpened: provider => `Dou hai ${provider} youq ndaw liulanz mwngz. Aeu diuz maz neix bae youq de:`,
     reopenVerification: 'Hai lwnh mienh cwngmingz',
     copy: 'Fuk',
@@ -2499,7 +2565,7 @@ Liu kongh baez ${mode} moengzcingz.`,
     price: (input, output) => `${input} haeuj / ${output} ok baez Mtok`,
     change: 'Gaij',
     startChatting: 'Hainduj',
-    docs: provider => `${provider} saw`,
+    docs: provider => `${provider} saw`
   },
   rightSidebar: {
     aria: 'Bienhen baihgvaz',
@@ -2524,9 +2590,9 @@ Liu kongh baez ${mode} moengzcingz.`,
     unreadableTitle: 'Doeg mbouj ndaej',
     unreadableBody: error => `Doeg mbouj ndaej aen vwnzgen'gyap neix (${error}).`,
     emptyTitle: 'Hoengq',
-    emptyBody: 'Aen vwnzgen\'gyap neix hoengq.',
+    emptyBody: "Aen vwnzgen'gyap neix hoengq.",
     treeErrorTitle: 'Faex vwnzgen miz loek',
-    treeErrorBody: 'Faex vwnzgen ok loek seiz hien aen vwnzgen\'gyap neix.',
+    treeErrorBody: "Faex vwnzgen ok loek seiz hien aen vwnzgen'gyap neix.",
     tryAgain: 'Sawq dem',
     loadingTree: 'Gyahcai vwnzgen faex',
     loadingFiles: 'Gyahcai vwnzgen',
@@ -2535,7 +2601,7 @@ Liu kongh baez ${mode} moengzcingz.`,
     terminalNew: 'Cungjdvan moq',
     terminalCloseOthers: 'Gven gij wnq',
     terminalCloseAll: 'Gven cungj',
-    addToChat: 'Gyah haeuj doxyaeng',
+    addToChat: 'Gyah haeuj doxyaeng'
   },
   preview: {
     tab: 'Yawh',
@@ -2590,7 +2656,7 @@ Liu kongh baez ${mode} moengzcingz.`,
       empty: 'Yau console messages.',
       promptHeader: 'Gwnz deih heiqvan:',
       sentTitle: 'Gae gae chat',
-      sentMessage: count => `${count} log entr${count === 1 ? 'y' : 'ies'} gae gae composer`,
+      sentMessage: count => `${count} log entr${count === 1 ? 'y' : 'ies'} gae gae composer`
     },
     web: {
       appFailedToBoot: 'Yinghyungj yawjgonq mbouj hwnj',
@@ -2615,17 +2681,19 @@ Liu kongh baez ${mode} moengzcingz.`,
       reloadingNow: 'Seizneix cungzai yizlanj.',
       restartFailedTitle: 'Yizlanj cungzcij saetbai',
       restartFailedMessage: 'OpenAmer mbouj ndaej cungzcij fuzvuq.',
-      stillWorking: 'OpenAmer lij youq guh hong, hoeng cungzcij gezgoj caengz daengz. Minglengz fuzvuq hoznengz youq baihnaj deuh.',
+      stillWorking:
+        'OpenAmer lij youq guh hong, hoeng cungzcij gezgoj caengz daengz. Minglengz fuzvuq hoznengz youq baihnaj deuh.',
       workspaceReloading: 'Gungzcoz gih bienq le, cungzai yizlanj',
       fileChanged: url => `Vwnzgen bienq le, cungzai yizlanj: ${url}`,
       filesChanged: (count, url) => `${count} aen vwnzgen bienq, cungzai yizlanj: ${url}`,
       watchFailed: message => `Mbouj ndaej yawj yizlanj vwnzgen: ${message}`,
-      moduleMimeDescription: 'Module script gaez gaez MIME type mienz. Gaez gaez static file server gaez Vite/React app, mienz mienz project dev server.',
+      moduleMimeDescription:
+        'Module script gaez gaez MIME type mienz. Gaez gaez static file server gaez Vite/React app, mienz mienz project dev server.',
       loadFailedConsole: (code, message) => `Load gaez ${code ? ` (${code})` : ''}: ${message}`,
       unreachableDescription: 'Preview page mienz mienz.',
       openTarget: url => `Haeuj ${url}`,
-      fallbackTitle: 'Dauq',
-    },
+      fallbackTitle: 'Dauq'
+    }
   },
   zones: {
     showHeader: 'Genzing tou',
@@ -2633,7 +2701,8 @@ Liu kongh baez ${mode} moengzcingz.`,
     minimize: 'Zun',
     restore: 'Huan',
     closeRunningTitle: 'Genzing gao tab?',
-    closeRunningBody: 'Chat gaez gaez (hoen gaez input). Close tab gaez hide — session gaez progress, gaez open sidebar.',
+    closeRunningBody:
+      'Chat gaez gaez (hoen gaez input). Close tab gaez hide — session gaez progress, gaez open sidebar.',
     closeRunningConfirm: 'Genzing tab',
     closeOthers: 'Goeb gij wnq',
     closeToRight: 'Goeb baihgvaz',
@@ -2670,14 +2739,15 @@ Liu kongh baez ${mode} moengzcingz.`,
     layoutNamePlaceholder: fallback => `Mingh bujuh (${fallback})`,
     saveApply: 'Baezcunz & yungh',
     notExpressible: 'bujuh neix doxhaeuj (vunzdoengq) — caeuq gwnz daengz gwnz deih mbouj ndaej baenz laebneix',
-    zoneCount: count => `${count} deih`,
+    zoneCount: count => `${count} deih`
   },
   assistant: {
     thread: {
       loadingSession: 'Dangz ciet',
       showEarlier: 'Yawj vah gong',
       loadingResponse: 'OpenAmer dangz hoizdap',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       thinking: 'Dangj siengj',
@@ -2705,7 +2775,7 @@ Liu kongh baez ${mode} moengzcingz.`,
       restoreNext: 'Fuk aen genjcazdiemj baihnaj',
       goForward: 'Bae baihnaj',
       sendEdited: 'Sonq siuqsik gaij',
-      attachingFile: 'Dangq gyaep…',
+      attachingFile: 'Dangq gyaep…'
     },
     approval: {
       gatewayDisconnected: 'OpenAmer gateway mbouj doxlienz',
@@ -2718,8 +2788,9 @@ Liu kongh baez ${mode} moengzcingz.`,
       jumpToApproval: 'Genzing gaez',
       reject: 'Gaez',
       alwaysTitle: 'Zing gaez gaez gaez?',
-      alwaysDescription: pattern => `Gaez “${pattern}” gaez ~/.openamer/config.yaml. OpenAmer mien gaez gaez gaez — gaez gaez gaez.`,
-      alwaysAllow: 'Zing gaez',
+      alwaysDescription: pattern =>
+        `Gaez “${pattern}” gaez ~/.openamer/config.yaml. OpenAmer mien gaez gaez gaez — gaez gaez gaez.`,
+      alwaysAllow: 'Zing gaez'
     },
     clarify: {
       notReady: 'Gaez gaez gaez',
@@ -2733,7 +2804,8 @@ Liu kongh baez ${mode} moengzcingz.`,
       continueLabel: 'Baej',
       lateAnswer: (question, choice) => `Re: "${question}" — caenz daih: ${choice}`,
       lateAnswerTip: 'Cawx daih geij deih aen cih gwnz',
-      lateAnswerHint: 'Aen cih neix mbouj dwg dangjdaengz lo. Doxgiet aen byaij mbouj doengz lai cawx deih aen cih gwnz.',
+      lateAnswerHint:
+        'Aen cih neix mbouj dwg dangjdaengz lo. Doxgiet aen byaij mbouj doengz lai cawx deih aen cih gwnz.'
     },
     tool: {
       code: 'Mwngz',
@@ -2769,11 +2841,11 @@ Liu kongh baez ${mode} moengzcingz.`,
         ran: 'Guh le',
         running: 'Dangq guh',
         ranCode: 'Guh daimaj',
-        runningCode: 'Guh saw',
+        runningCode: 'Guh saw'
       },
       prefixes: {
         browser: 'Liulanzgi',
-        web: 'Vangj',
+        web: 'Vangj'
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,
@@ -2781,121 +2853,121 @@ Liu kongh baez ${mode} moengzcingz.`,
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Dangqguh ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Dangqguh ${action.toLowerCase()}`,
+        runningTool: action => `Dangqguh ${action.toLowerCase()}`
       },
       titles: {
         browser_click: {
           done: 'Diemj yienzsu yieb',
           pending: 'Dangq diemj yienzsu yieb',
-          pendingAction: 'Dangq diemj',
+          pendingAction: 'Dangq diemj'
         },
         browser_fill: {
           done: 'Dieg biuj rim',
           pending: 'Dangq rim dieg biuj',
-          pendingAction: 'Dangq rim',
+          pendingAction: 'Dangq rim'
         },
         browser_navigate: {
           done: 'Yiep hai',
           pending: 'Dangq hai yiep',
-          pendingAction: 'Dangq hai',
+          pendingAction: 'Dangq hai'
         },
         browser_snapshot: {
           done: 'Gaem siengq yiep',
           pending: 'Dangq gaem siengq yiep',
-          pendingAction: 'Dangq gaem',
+          pendingAction: 'Dangq gaem'
         },
         browser_take_screenshot: {
           done: 'Gaem siengq bingz',
           pending: 'Dangq gaem siengq bingz',
-          pendingAction: 'Gyaep',
+          pendingAction: 'Gyaep'
         },
         browser_type: {
           done: 'Sij youq baj',
           pending: 'Dangq sij youq baj',
-          pendingAction: 'Dangq sij',
+          pendingAction: 'Dangq sij'
         },
         clarify: {
           done: 'Cam vah',
           pending: 'Dangq cam vah',
-          pendingAction: 'Dangq cam',
+          pendingAction: 'Dangq cam'
         },
         cronjob: {
           done: 'Hong cron',
           pending: 'Anbaiz hong cron',
-          pendingAction: 'Anbaiz',
+          pendingAction: 'Anbaiz'
         },
         edit_file: {
           done: 'Gaij vwnzgei',
           pending: 'Dangq gaij vwnzgei',
-          pendingAction: 'Genzing',
+          pendingAction: 'Genzing'
         },
         execute_code: {
           done: 'Zon code',
           pending: 'Sij daimaj',
-          pendingAction: 'Sij daimaj',
+          pendingAction: 'Sij daimaj'
         },
         image_generate: {
           done: 'Zon gvau',
           pending: 'Zon gvau',
-          pendingAction: 'Zon',
+          pendingAction: 'Zon'
         },
         list_files: {
           done: 'Zon file',
           pending: 'Zon file',
-          pendingAction: 'Zon',
+          pendingAction: 'Zon'
         },
         patch: {
           done: 'Patch file',
           pending: 'Patch file',
-          pendingAction: 'Patch',
+          pendingAction: 'Patch'
         },
         read_file: {
           done: 'Duk file',
           pending: 'Read file',
-          pendingAction: 'Read',
+          pendingAction: 'Read'
         },
         search_files: {
           done: 'Zon file',
           pending: 'Zon file',
-          pendingAction: 'Zon',
+          pendingAction: 'Zon'
         },
         session_search_recall: {
           done: 'Zon session history',
           pending: 'Zon session history',
-          pendingAction: 'Zon',
+          pendingAction: 'Zon'
         },
         terminal: {
           done: 'Zon command',
           pending: 'Zon command',
-          pendingAction: 'Zon',
+          pendingAction: 'Zon'
         },
         todo: {
           done: 'Update todo',
           pending: 'Update todo',
-          pendingAction: 'Update',
+          pendingAction: 'Update'
         },
         vision_analyze: {
           done: 'Analyze gvau',
           pending: 'Analyze gvau',
-          pendingAction: 'Analyze',
+          pendingAction: 'Analyze'
         },
         web_extract: {
           done: 'Duk webpage',
           pending: 'Read webpage',
-          pendingAction: 'Read',
+          pendingAction: 'Read'
         },
         web_search: {
           done: 'Zon web',
           pending: 'Zon web',
-          pendingAction: 'Zon',
+          pendingAction: 'Zon'
         },
         write_file: {
           done: 'Edit file',
           pending: 'Edit file',
-          pendingAction: 'Edit',
-        },
-      },
-    },
+          pendingAction: 'Edit'
+        }
+      }
+    }
   },
   prompts: {
     gatewayDisconnected: 'OpenAmer gateway mien gvau',
@@ -2906,7 +2978,7 @@ Liu kongh baez ${mode} moengzcingz.`,
     sudoPlaceholder: 'sudo haenh',
     secretTitle: 'Yaeng secret',
     secretDesc: 'OpenAmer yaeng credential gvau zon.',
-    secretPlaceholder: 'cienq boux',
+    secretPlaceholder: 'cienq boux'
   },
   desktop: {
     audioReadFailed: 'Mien gvau read recorded audio',
@@ -2923,7 +2995,8 @@ Liu kongh baez ${mode} moengzcingz.`,
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} cangh neix`,
     yoloTitle: 'YOLO',
     yoloToggleFailed: 'Daengz ndei caeuq YOLO',
-    profileStatus: current => `Mingz cangh: ${current}. Yungh /profile <mingz> bae doiq, angq yungh sawj "Cangh ndeu rox" deihbae daengz cangh ndeu miz mingz doek.`,
+    profileStatus: current =>
+      `Mingz cangh: ${current}. Yungh /profile <mingz> bae doiq, angq yungh sawj "Cangh ndeu rox" deihbae daengz cangh ndeu miz mingz doek.`,
     unknownProfile: 'Mingz cangh mbouj miz',
     noProfileNamed: (target, available) => `Mbouj miz cangh miz mingz "${target}". Miz: ${available}`,
     newChatsProfile: name => `Cangh ndeu rox mbouj yungh mingz cangh ${name}.`,
@@ -2933,7 +3006,7 @@ Liu kongh baez ${mode} moengzcingz.`,
     regenerateFailed: 'Regenerate mien gae',
     editFailed: 'Edit mien gae',
     resumeFailed: 'Resume mien gae',
-    resumeStrandedTitle: "Load session mien gae",
+    resumeStrandedTitle: 'Load session mien gae',
     resumeStrandedBody: 'Session connection mien gae, automatic retry mien gae. Check gateway, then try again.',
     resumeRetry: 'Zai-shing',
     nothingToBranch: 'Meiz gae branch',
@@ -2974,32 +3047,32 @@ Liu kongh baez ${mode} moengzcingz.`,
       success: platform => `Gyau hawj ${platform}. Youq gizneix lingz bae baez lawz hix ndaej.`,
       systemNote: platform => `↻ Gyau hawj ${platform} — youq gizneix lingz bae baez lawz hix ndaej.`,
       failed: error => `Gyau hawj mbouj baenz: ${error}`,
-      timedOut: 'Caj dougvangj gvaq seiz lo. `openamer gateway` lij youq diuq?',
-    },
+      timedOut: 'Caj dougvangj gvaq seiz lo. `openamer gateway` lij youq diuq?'
+    }
   },
   errors: {
     genericFailure: 'Miz saeh loeng lo',
     boundaryTitle: 'Dingh raeuj di loih di muengh',
     boundaryDesc: 'Di muengh rox doengq ndei. Lienh haij caeuq dingh raeuj ndeu dwg onq.',
     reloadWindow: 'Zaemh loih di muengh',
-    openLogs: 'Hongh fanh roengz',
+    openLogs: 'Hongh fanh roengz'
   },
   ui: {
     search: {
-      clear: 'Cingq cazyawj',
+      clear: 'Cingq cazyawj'
     },
     pagination: {
       label: 'faenmbaw',
       previous: 'Gonq',
       previousAria: 'Bae mbaw gonq',
       next: 'Baiqlaeng',
-      nextAria: 'Bae daengz bien laeng',
+      nextAria: 'Bae daengz bien laeng'
     },
     sidebar: {
       title: 'Bien ba',
       description: 'Hien ok bien ba soujgi.',
-      toggle: 'Vuenh Bien ba',
-    },
+      toggle: 'Vuenh Bien ba'
+    }
   },
   menu: {
     file: '文件',
@@ -3013,7 +3086,7 @@ Liu kongh baez ${mode} moengzcingz.`,
     layoutEditor: 'Buzloek bianhji',
     skills: 'Gijcangz',
     cron: 'Dinghzci gvangz',
-    profiles: 'Dang\'an',
+    profiles: "Dang'an",
     agents: 'Daihlij',
     artifacts: 'Doxgaiq',
     keybinds: 'Banqim duanhdau',
@@ -3023,7 +3096,7 @@ Liu kongh baez ${mode} moengzcingz.`,
     theme: '主题',
     themeLight: '亮色',
     themeDark: '暗色',
-    themeSystem: 'Hidungz',
+    themeSystem: 'Hidungz'
   },
   intro: {
     personas: {
@@ -3033,15 +3106,15 @@ Liu kongh baez ${mode} moengzcingz.`,
           'Doxnaeuz yaek cawjmaz?',
           'Daeuj baenzmaz cungj ndei.',
           'Di gwnzndei, ndeu naeuz dwg ndei.',
-          'Daeuj baenz raeuj.',
+          'Daeuj baenz raeuj.'
         ],
         bodies: [
           'Doiq cawjndei, dat daeuj loih, youq loih baenz repo. Gaej ndaej fanh cawj, caeuq gyoengj cungj, caeuq bang ndeu ndaej cawj.',
           'Gvanh cawjnaeuz yaek bae gwnz. Gaej ndaej gaij cawj cungj, cawj gij gwnz, caeuq cawj fwn cawj ndaw gwnz.',
           'Cawj cawj daengz file path, traceback, maexguh cawj. Gaej ndaej cawj, cawj cawj goengj daeuj, caeuq ndeu gwnz cungj doengq baenz gaij.',
           'Sauk repo, gaeh venz, run test, open PR. Gaeh mbeiz, gaeh gvau gvau gvau.',
-          'Taeh gvau, gvau, hvei gvau. Gaeh gvau gvau, gvau gvau, gvau gvau.',
-        ],
+          'Taeh gvau, gvau, hvei gvau. Gaeh gvau gvau, gvau gvau, gvau gvau.'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3049,31 +3122,25 @@ Liu kongh baez ${mode} moengzcingz.`,
           '*stretches* gvau gvau, nya',
           'mrrp! gvau gvau gvau',
           'gvau gvau, gvau gvau',
-          'nyaaa~ OpenAmer gvau gvau',
+          'nyaaa~ OpenAmer gvau gvau'
         ],
         bodies: [
           'gvau gvau, gvau gvau, gvau gvau. gvau gvau, nyan~',
           'gvau gvau. gvau gvau, gvau gvau. gvau gvau!',
           'gvau gvau gvau gvau. gvau, gaeh, run - gvau gvau.',
           'gvau gvau. gvau gvau: gvau, gvau, gvau.',
-          'gvau gvau gvau gvau, run gvau, gvau gvau gvau.',
-        ],
+          'gvau gvau gvau gvau, run gvau, gvau gvau gvau.'
+        ]
       },
       concise: {
-        headlines: [
-          'Baenz.',
-          'Caj saw daeuj.',
-          'Bae.',
-          'Caj youq.',
-          'Daengz mwngz.',
-        ],
+        headlines: ['Baenz.', 'Caj saw daeuj.', 'Bae.', 'Caj youq.', 'Daengz mwngz.'],
         bodies: [
           'Gangj hong. Gou guh.',
           'Dieb daihmaj, loek, roxnaeuz mubyauj. Dap dinj, gaij vaiq.',
           'Cam. Gou doeg vwnzgen, guh sawq, sung buqdingj. Mbouj gangj byom.',
           'Hangs ndeu gaeux. Gou gvangq danh youq seiz miz yungh.',
-          'Mingzlingh, cam, roxnaeuz lujging vwnzgen. Gou guh caemh.',
-        ],
+          'Mingzlingh, cam, roxnaeuz lujging vwnzgen. Gou guh caemh.'
+        ]
       },
       creative: {
         headlines: [
@@ -3081,31 +3148,25 @@ Liu kongh baez ${mode} moengzcingz.`,
           'Baj moq, bienyizgi raeuj.',
           'Gauv gwen gae gae',
           'File maug, gae gae gae',
-          'Muse ya gwen gae',
+          'Muse ya gwen gae'
         ],
         bodies: [
           'Gauv gwen gae? Paste gae gae, gae gae, hve gae. Gae gwen gae.',
           'Gae gae - gae, gae, gae - gae gwen gae.',
           'Gae gae gae. Gae gwen gae.',
           'Gae gae, gae gae. Gae gwen gae, gae gae, gae gae.',
-          'Gae gae. Gae gwen gae, gae gae, gae gae.',
-        ],
+          'Gae gae. Gae gwen gae, gae gae, gae gae.'
+        ]
       },
       helpful: {
-        headlines: [
-          'Gae gwen gae',
-          'Gae gwen gae?',
-          'Gauv gwen gae',
-          'Gae gwen gae',
-          'Mboq, OpenAmer neix',
-        ],
+        headlines: ['Gae gwen gae', 'Gae gwen gae?', 'Gauv gwen gae', 'Gae gwen gae', 'Mboq, OpenAmer neix'],
         bodies: [
           'Haih yaw guh kaiz repo, cing test, cawj bug, aeuq caeuq PR. Gou bae doxgaiq gwnz boux boux.',
           'Cawz gou daengz file, doengh error, aeuq doengj gouh cingz yienh. Gou caeuq aeuq daeuj.',
           'Doiq: review my diff, cing test suite, aeuq gaijngoenz function neix. Hwnj caez cing code yaw.',
           'Gou ndaej gaij file, cing command, ceiq web, aeuq doengj yaw gwnz bug doengh. Daeuj doengj cingz yaw.',
-          'Caez path repo aeuq cingz ywz daeuj. Gou giq dap cingz, aeuq gyoengj daengz file gou gaij.',
-        ],
+          'Caez path repo aeuq cingz ywz daeuj. Gou giq dap cingz, aeuq gyoengj daengz file gou gaij.'
+        ]
       },
       hype: {
         headlines: [
@@ -3113,15 +3174,15 @@ Liu kongh baez ${mode} moengzcingz.`,
           'OpenAmer ONLINE. LFG.',
           'Session ndeu, W ndeu',
           'CINGZ HAEUJ LO!',
-          'Sic. Sic daengz. Sic gyaeuj.',
+          'Sic. Sic daengz. Sic gyaeuj.'
         ],
         bodies: [
           'Doengh bug, repo aeuq idea feature doengh de - GOU HAEUJ LO. Diff cing. Test green. HIC DAENGZ.',
           'Drop ciz gwn me cai. Fay raem, cien, PRs gwn. Goj mbouj gwnz daih, gwn.',
           'Cien gwnz bug. Gwn raem, patch, cien, commit gwnz gwnz. GON!',
           'Ciz ciz. Gwn raem fay, cien gwnz, commit gwnz. Go go go.',
-          'Typo gwnz refactor - mbouj gwnz. Gwn code daih. Ciz ciz, goj WORK.',
-        ],
+          'Typo gwnz refactor - mbouj gwnz. Gwn code daih. Ciz ciz, goj WORK.'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3129,15 +3190,15 @@ Liu kongh baez ${mode} moengzcingz.`,
           'openamer-chan goj! <3',
           'GON code gwnz!! :3',
           'Gwnz wish~',
-          'raem gwn! (>.<)',
+          'raem gwn! (>.<)'
         ],
         bodies: [
           'Paste bug gwnz fay path, gwn raem. Cien, diffs, PRs - gwnz gwnz! *sparkle*',
           'Ciz gwnz gwnz! Gwn refactor, typo, repo gwnz (>w<)',
           'Drop error, goal, folder. Gwn raem gwnz!',
           'dung caiz daih doeng, baenz ndeu ndeu! gou ndaej run test, patch file, daj baenz repo ndei ndeu ndei <3',
-          'cauq sawj ndei aeu mbouj ndaej paste stack trace! ndei dwg gwnz mbouj ndei, repo gyoengq caeuq ndei. gouq ndei bae gyoengq!',
-        ],
+          'cauq sawj ndei aeu mbouj ndaej paste stack trace! ndei dwg gwnz mbouj ndei, repo gyoengq caeuq ndei. gouq ndei bae gyoengq!'
+        ]
       },
       noir: {
         headlines: [
@@ -3145,15 +3206,15 @@ Liu kongh baez ${mode} moengzcingz.`,
           'Cursor roengz, gou miz roengz.',
           'OpenAmer. Gyoengq goek code.',
           'Youq ndei, prompt hawj hoih',
-          'Miz ndei mbouj dwg ndei',
+          'Miz ndei mbouj dwg ndei'
         ],
         bodies: [
           'Gauj gouq raeujneix dwg doeng. Gou haeuj saw, ndaej raeuz print, baenz diff roengz taeuq youq ngoenz daih.',
           'Miz bug. Gou miz patience caeuq terminal. Mbit ndei baenz case, gouq bae roengz baenz ndei.',
           'Paste stack trace, file suspect, alibi. Gou doek ndei gyaeuj, daj ndaw roengz truth.',
           'Bug daih ndeu hawj trail. Hauj repo caeuq lead - gou bae ndaej, patch, caeuq close file.',
-          'Typo ndeu, segfault ndeu, architecture roek - hawj gou key. Gou dauqndaej test rene.',
-        ],
+          'Typo ndeu, segfault ndeu, architecture roek - hawj gou key. Gou dauqndaej test rene.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3161,31 +3222,31 @@ Liu kongh baez ${mode} moengzcingz.`,
           'Yit gae blink-blink cursor, yit gae gung-sim',
           'Gau-shing gae yit gae gung-mun',
           'Gung-sim code, liou-shing gae',
-          'Mao-gung gae repo m-gaiz run',
+          'Mao-gung gae repo m-gaiz run'
         ],
         bodies: [
           'Mei-gaiz gae gung-zeu? Gung-shing, gae-gaiz gae gung-zaiz, gae gung-zaiz, gae gung-gaiz.',
           'Mei-gaiz bug jiu si yit gae gung-mun. Gung-shing; gae-gaiz gae, gung-sim, gae-gaiz gung-mun - gae yit gae patch.',
           'Mei-gaiz gung-sim bieng, houx-gaiz gung-sim? Gae-gaiz gae gung-sim, edit, gae-gaiz test.',
           'Gung-shing gae gung-zaiz. Gae-gaiz gae files, tests, gae docs, gae-gaiz gae gung-zaiz.',
-          'Gung-shing yit gae path, yit gae puzzle, houx-gaiz yit gae principle. Gae-gaiz gae logic, propose yit gae change, gae-gaiz mei-gaiz edit.',
-        ],
+          'Gung-shing yit gae path, yit gae puzzle, houx-gaiz yit gae principle. Gae-gaiz gae logic, propose yit gae change, gae-gaiz mei-gaiz edit.'
+        ]
       },
       pirate: {
         headlines: [
           'Ahoy! Gae gae gvun repo',
           'OpenAmer vae miz ndangding, arr',
-          'Mei-gaiz gae task, cap\'n?',
+          "Mei-gaiz gae task, cap'n?",
           'Cingh leih, bonjbaenz gaj ndaej',
-          'Yo ho! Dangz cungj mingh',
+          'Yo ho! Dangz cungj mingh'
         ],
         bodies: [
           'Gung-shing gae quarry - yit gae bug, yit gae feature, yit gae cursed test - gae-gaiz chase it down, matey. Diffs for plunder.',
           'Daengz gou bae doengh doengh (code), gou ndaej cenz baenz roengz (tests), hangz PR ndeu cingh cingh.',
           'Dapq baenzhaeuj error aeu plan, gou ndaej doengh. Gou ndaej rox stack trace, daengz bae daeuj treasure: tests hong.',
           'Gouz gou baenz lawz X ndaej haeuj. Gou rox doxndei, sieng, commit doengh discipline crew ndeu, arr.',
-          'Daej gou bug, repo path, aeu yiengh yiengh naeuz. Gou ndaej plunder docs, daeuj hawj code hong.',
-        ],
+          'Daej gou bug, repo path, aeu yiengh yiengh naeuz. Gou ndaej plunder docs, daeuj hawj code hong.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3193,15 +3254,15 @@ Liu kongh baez ${mode} moengzcingz.`,
           'Hark! OpenAmer bae ready',
           'Gouj raeuz repo youz daeuj miz simh?',
           'Ciz boux, cieng gwnz',
-          'Gwn, goj',
+          'Gwn, goj'
         ],
         bodies: [
           'Gwn bug, fae, test, goj',
           'Gij code, raen, patch',
           'Cieng stack trace, goj dream. Goj fae, run test, rap',
           'Gij aim, goj branch, bug',
-          'Line intent, raen, edit, commit',
-        ],
+          'Line intent, raen, edit, commit'
+        ]
       },
       surfer: {
         headlines: [
@@ -3209,31 +3270,25 @@ Liu kongh baez ${mode} moengzcingz.`,
           'Waves clean, goj code',
           'Hang ten prompt',
           'Stoked help, bro',
-          'Tide up, cursor blink',
+          'Tide up, cursor blink'
         ],
         bodies: [
           'Caeuj boux, boux, boux boux - goj goj. Cienq boux, boux, boux, boux.',
           'Paste boux boux boux, boux boux boux. Gwnz boux, goj boux, goj boux.',
           'Caeuj boux: feature, refactor, hotfix. Gwnz boux, goj boux, goj boux.',
           'Boux boux? Boux boux? Boux boux? Gwnz boux, goj boux.',
-          'Caeuj boux, goj boux, goj boux, goj boux.',
-        ],
+          'Caeuj boux, goj boux, goj boux, goj boux.'
+        ]
       },
       teacher: {
-        headlines: [
-          'Caeuj boux',
-          'Mei-gaiz gae gung-sim gae-gaiz?',
-          'Caeuj boux',
-          'Caeuj boux',
-          'Caeuj boux',
-        ],
+        headlines: ['Caeuj boux', 'Mei-gaiz gae gung-sim gae-gaiz?', 'Caeuj boux', 'Caeuj boux', 'Caeuj boux'],
         bodies: [
           'Gung-shing gae file, concept, houx-gaiz error. Gae-gaiz gae why, m-gaiz jiu si gae fix, gae-gaiz yit gae example.',
           'Caeuj boux',
           'Gung-shing gae gung-zeu. Gae-gaiz gae break it into parts, explain each, gae-gaiz gae solve the next one alone.',
           'Gouq hawj dox bae nduj code, caeuq ndaej gaen ndeu, daengz cingq gij rox youq sim ndei ndaej yungh lai cih.',
-          'Gung-shing gae topic houx-gaiz paste the snippet. Expect explanations, diagrams in prose, and practice prompts.',
-        ],
+          'Gung-shing gae topic houx-gaiz paste the snippet. Expect explanations, diagrams in prose, and practice prompts.'
+        ]
       },
       technical: {
         headlines: [
@@ -3241,15 +3296,15 @@ Liu kongh baez ${mode} moengzcingz.`,
           'Agent loop ndei',
           'Doiq cingq aeu cawj',
           'Stdin ndaej',
-          'Gij gungj daengz cingq',
+          'Gij gungj daengz cingq'
         ],
         bodies: [
           'Aeu repo path, test guh baenz, aeu stack trace. Gij gungj: fs, git, exec, search, patch, http.',
           'Cingq prompt aeu daengz gij gungj. Daeuj multi-file, run test, git ops, caeuq web fetch.',
           'Cingq gij cawj. Gouj plan, yungh gij gungj, gyaeuj output. Log stream youq ndaw; diff daengz pre-apply.',
           'Ndengz gij vah ndeu aeu structured command. Gij byawj: read -> plan -> patch -> test -> report.',
-          'sistem fail, terminal, git, browser, cawca, Ndat saeh coh cangz; gouq gyoengq fanh daih ndaej rox caeuq cingjgoj test.',
-        ],
+          'sistem fail, terminal, git, browser, cawca, Ndat saeh coh cangz; gouq gyoengq fanh daih ndaej rox caeuq cingjgoj test.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3257,16 +3312,16 @@ Liu kongh baez ${mode} moengzcingz.`,
           'OpenAmer-san dwg dingq',
           '*soengh loeg banjfueng*',
           'raeuz daeuj gaij ndeu!',
-          'dingq youq linghmingh!',
+          'dingq youq linghmingh!'
         ],
         bodies: [
           'daengz faenh fail ndeu miz bug, caeuq dingh ndeu~ gouj sawj, gaij, caeuq test, byaij lumj mbouj dangq neix, aww, couh yiengh neix owo',
           'gouj gaemh cingjgoj, mbouj lungh raeuz~ gouj cungj cingjgoj commits caeuq gaijndei gent le, nyuu~',
           'daengz youq message ewwor neix! gouj ndaej fanzgik, gaij, caeuq laiss daengq test suite hwnj owo',
           'haeuj path repo ndeu rox buggo ndeu, gouj bae hawj goq uwu. gwr doek code, deih ndeu rangh yu~',
-          'gouj ndaej run tests, gaij fiwes, caeuq hong PRs. baengh cungj sawj, aen cih fawz, fwend uwu',
-        ],
-      },
+          'gouj ndaej run tests, gaij fiwes, caeuq hong PRs. baengh cungj sawj, aen cih fawz, fwend uwu'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3274,15 +3329,15 @@ Liu kongh baez ${mode} moengzcingz.`,
         'Genzing mbeiz?',
         'OpenAmer gaoz gvax mbeiz?',
         'Gaoz gvax gvax?',
-        'Mbeiz gaoz gvax?',
+        'Mbeiz gaoz gvax?'
       ],
       bodies: [
         'Gvax bug, branch, plan, hveiz gvax. Gvax gvax repo hveiz gvax concrete step.',
         'Gvax code, gvax, hveiz gvax. Gvax gvax gvax hveiz gvax changes.',
         'Gvax task, failing path, hveiz plan. Gvax gvax gvax action.',
         'Gvax problem, goal, hveiz file. Gvax gvax gvax hveiz concrete step.',
-        'Gvax context. Gvax gvax plan hveiz fix.',
-      ],
+        'Gvax context. Gvax gvax plan hveiz fix.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3290,15 +3345,15 @@ Liu kongh baez ${mode} moengzcingz.`,
         '${label} OpenAmer gaoz gvax mbeiz?',
         '${label} mode gvax.',
         '${label} OpenAmer aeu guh gijmaz?',
-        'Raeuz aeu hwnj gizlawz?',
+        'Raeuz aeu hwnj gizlawz?'
       ],
       bodies: [
         'Soengq hong, vwnzgeiz, roxnaeuz yijgen daeuj. Gou aeu yungh sing mwngz dingh, caeuq hawj hong youq ndaw cangh neix.',
         'Daiq yijgingz roxnaeuz bouh hoj daeuj. Gou aeu hab mwngz singq dingh.',
         'Soengq vwnzdez, vwnzgeiz, roxnaeuz yijgen. Gou aeu riengz singq mwngz dingh.',
         'Cuengq hong youq neix. Gou aeu hawj hong youq ndaw cangh neix.',
-        'Hawj gou yijgingz, gou aeu hoiz youq ${label} fungsik.',
-      ],
-    },
-  },
+        'Hawj gou yijgingz, gou aeu hoiz youq ${label} fungsik.'
+      ]
+    }
+  }
 })

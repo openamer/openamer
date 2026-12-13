@@ -129,9 +129,11 @@ export function TitlebarControls({ leftTools = [], tools = [], onOpenSettings }:
 
   const { mode: themeMode, setMode } = useTheme()
   const nextThemeMode = themeMode === 'light' ? 'dark' : themeMode === 'dark' ? 'system' : 'light'
-  const themeIcon = themeMode === 'dark' ? 'circle-filled' : themeMode === 'system' ? 'device-desktop' : 'circle-outline'
+  const themeIcon =
+    themeMode === 'dark' ? 'circle-filled' : themeMode === 'system' ? 'device-desktop' : 'circle-outline'
 
-  const leftToolbarTools: TitlebarTool[] = [    {
+  const leftToolbarTools: TitlebarTool[] = [
+    {
       actionId: 'view.cycleTheme',
       icon: <Codicon name={themeIcon} />,
       id: 'theme',
@@ -181,8 +183,6 @@ export function TitlebarControls({ leftTools = [], tools = [], onOpenSettings }:
     (window as unknown as { openamerDesktop?: { windowAction?: (a: string) => void } }).openamerDesktop?.windowAction?.(
       action
     )
-
-
 
   // Static system tools — always pinned to the screen's right edge.
   const systemTools: TitlebarTool[] = [
@@ -367,4 +367,3 @@ function TitlebarToolButton({ navigate, tool }: { navigate: ReturnType<typeof us
     </Tip>
   )
 }
-
