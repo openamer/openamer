@@ -150,6 +150,12 @@ THEMES: dict[str, dict] = {
         ok="#5AD6B0", warn="#F2B05E", error="#FF5F8A",
         prompt_symbol="◆", tool_prefix="┊",
         desc="Holographic — magenta/iris split on deep indigo, spectral not neon"),
+    "prisma": dict(
+        label="Prisma", light=False, bg="#04061B", fg="#E7EAFC", title="#FFFFFF",
+        accent="#8F7CFF", secondary="#5FE3F5", tertiary="#FF6BD6",
+        ok="#4BE39B", warn="#FFC46B", error="#FF5F8A",
+        prompt_symbol="◈", tool_prefix="▐",
+        desc="Prismatic depth — refracted violet, cyan and magenta over vacuum indigo"),
     "arctic": dict(
         label="Arctic", light=True, bg="#F7FAFC", fg="#26313F", title="#0E1723",
         accent="#1F6FEB", secondary="#5A6C82", tertiary="#0FA3B1",
