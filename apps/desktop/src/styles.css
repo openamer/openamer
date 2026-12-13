@@ -528,6 +528,18 @@
     50% { opacity: 1; transform: scale(1.2); }
   }
 
+  /* Boot overlay: identity rises into place, the core beacon breathes. */
+  @keyframes oa-boot-rise {
+    from { opacity: 0; filter: blur(6px); transform: translateY(10px) scale(0.98); }
+    to { opacity: 1; filter: blur(0); transform: translateY(0) scale(1); }
+  }
+
+  @keyframes oa-core-beacon {
+    0%, 100% { opacity: 0.45; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.35); }
+  }
+
+
   * {
     box-sizing: border-box;
     border-color: var(--dt-border);
