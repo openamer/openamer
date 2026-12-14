@@ -12,16 +12,14 @@ from gateway.restart import (
 )
 
 
-# Wall-clock bound for the startup/shutdown coroutines under test. The logic is
-# pure in-process (adapters are fakes, no real platform I/O), so a genuine
-# deadlock would never finish; the bound only exists to stop a hang from
-# wedging the run. It is deliberately NOT 2s: the measured call takes ~0.5s
-# alone, and the nightly suite runs 4-11 files in parallel on one laptop, so 2s
-# of event-loop time was not always scheduled. That is how the nightly reported
-# `test_startup_aborts_when_restart_begins_during_platform_connect` as
-# TimeoutError (1 of 12 local runs failed the same way) while the test passes
-# when it gets a quiet event loop.
-STARTUP_TEST_TIMEOUT_S = 15
+# Hang detector, not a stopwatch. The logic under test is pure in-process
+# (adapters are fakes, no real platform I/O), so a genuine deadlock never
+# finishes at any bound -- the constant only stops a hang from wedging the run.
+# Every tighter number we tried became a race: 2s lost to event-loop starvation
+# in the parallel nightly, and 15s was measured 2026-12-14 on an 8C/16T laptop
+# finishing this same call at 15.05s on one run and raising TimeoutError on the
+# next. 120s keeps the guard and drops the timing claim.
+STARTUP_TEST_TIMEOUT_S = 120
 
 
 class StartupRaceAdapter(BasePlatformAdapter):
