@@ -2,9 +2,9 @@
   "name": "openamer",
   "productName": "OpenAmer",
   "private": true,
-  "version": "2026.12.13",
+  "version": "2026.12.14",
   "description": "Native desktop shell for OpenAmer Agent.",
-  "author": "OpenAmer",
+  "author": "Damir Šaćirović",
   "type": "module",
   "main": "dist/electron-main.mjs",
   "engines": {
@@ -169,6 +169,7 @@
   "build": {
     "electronVersion": "40.10.2",
     "appId": "com.openamer.openamer",
+    "copyright": "Copyright © 2026 Damir Šaćirović",
     "productName": "OpenAmer",
     "executableName": "OpenAmer",
     "protocols": [

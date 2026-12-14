@@ -640,3 +640,172 @@ def test_load_artifact_is_not_a_regression(wd, monkeypatch, tmp_path, capsys):
     assert len(calls) > 1, "the affected files were never re-checked"
     assert rc == 0
     assert "pass when run alone" in out
+
+
+def test_budget_hierarchy_is_ordered(wd):
+    """Three budgets decide whether a healthy run survives. Order them.
+
+    2026-12-12: cron killed the job blind at 7200s, before the watchdog could
+    write a verdict. 2026-12-13: the stall window (900s) sat *below* the
+    per-file cap (1200s) the watchdog itself hands the runner, so three workers
+    each silently inside one legal file looked exactly like a hang and the
+    suite was killed at 1174s. Both are ordering bugs, not test bugs.
+    """
+    assert wd.FILE_TIMEOUT_S >= wd.SLOWEST_MEASURED_FILE_S, (
+        f"per-file cap {wd.FILE_TIMEOUT_S}s is under the slowest healthy file "
+        f"{wd.SLOWEST_MEASURED_FILE_S}s: a passing file would be reported as "
+        "'produced NO verdict'"
+    )
+    assert wd.STALL_TIMEOUT_S > wd.FILE_TIMEOUT_S, (
+        f"stall window {wd.STALL_TIMEOUT_S}s must clear the per-file cap "
+        f"{wd.FILE_TIMEOUT_S}s, or legal silence reads as a stall"
+    )
+    assert wd.STALL_TIMEOUT_S < wd.TIMEOUT_S, (
+        f"stall window {wd.STALL_TIMEOUT_S}s must fire before the hard ceiling "
+        f"{wd.TIMEOUT_S}s, or the specific reason is lost"
+    )
+
+
+def test_cron_budget_outlives_the_watchdog_ceiling(wd):
+    """The scheduler's kill must come last, or the run dies with no verdict.
+
+    Reads the install's cron jobs when present; skips on a bare checkout and
+    inside the hermetic suite (tests/conftest.py redirects OPENAMER_HOME to a
+    tempdir, so point OPENAMER_WATCHDOG_CRON_JOBS at the live file to check the
+    real chain: OPENAMER_WATCHDOG_CRON_JOBS=~/AppData/Local/openamer-laptop/cron/jobs.json).
+    """
+    override = os.environ.get("OPENAMER_WATCHDOG_CRON_JOBS", "").strip()
+    if override:
+        jobs = Path(override)
+        config = jobs.parent.parent / "config.yaml"
+    else:
+        home = os.environ.get("OPENAMER_HOME", "").strip()
+        jobs = Path(home) / "cron" / "jobs.json" if home else None
+        config = Path(home) / "config.yaml" if home else None
+    if jobs is None or not jobs.is_file():
+        import pytest
+
+        pytest.skip(
+            "no install cron/jobs.json here (set OPENAMER_WATCHDOG_CRON_JOBS to check the live one)"
+        )
+    data = json.loads(jobs.read_text(encoding="utf-8"))
+    entries = data if isinstance(data, list) else data.get("jobs", [])
+    found = [
+        j
+        for j in entries
+        if "test-suite-watchdog" in str(j.get("script", ""))
+        and str(j.get("script", "")).endswith(".py")
+    ]
+    assert found, "no cron entry runs test-suite-watchdog.py"
+    fallback = _global_cron_budget(config) if config else None
+    for entry in found:
+        budget = entry.get("script_timeout_seconds")
+        if budget is None:
+            budget = fallback
+        if budget is None:
+            import pytest
+
+            pytest.skip("no per-job and no global script_timeout_seconds")
+        assert int(budget) > wd.TIMEOUT_S, (
+            f"cron budget {budget}s for {entry.get('name')} does not outlive the "
+            f"watchdog ceiling {wd.TIMEOUT_S}s: the job would be killed blind"
+        )
+
+
+def _global_cron_budget(config_path: Path):
+    """`cron.script_timeout_seconds` from the install's config.yaml, if any."""
+    if not config_path.is_file():
+        return None
+    text = config_path.read_text(encoding="utf-8", errors="replace")
+    # Read the one scalar directly: config.yaml is huge and this must not pull
+    # in a YAML dependency the watchdog itself does not have.
+    in_cron = False
+    for line in text.splitlines():
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        indent = len(line) - len(line.lstrip())
+        if indent == 0:
+            in_cron = line.split(":")[0].strip() == "cron"
+            continue
+        if in_cron:
+            key, _, value = line.strip().partition(":")
+            if key.strip() == "script_timeout_seconds" and value.strip():
+                return int(value.strip())
+    return None
+
+
+# --- tree-mutation detector --------------------------------------------------
+# The suite runs against the live checkout, so a file rewritten mid-run turns the
+# editor's intermediate state into a verdict. Measured 2026-12-13: a 12:00-13:39
+# run reported 7 contrast failures in test_skin_palettes.py for skins whose yaml
+# files were rewritten at 12:26; every one of those tests passes afterwards, in
+# both checkouts, so the red was a phantom of a moving tree. The watchdog now
+# names the mutated files and labels the verdict "unstable" instead of "red".
+
+
+def _git_repo(tmp_path: Path) -> Path:
+    """A throwaway git repo with one tracked file in a code root and one in reports/."""
+    import shutil
+    import subprocess
+
+    if shutil.which("git") is None:
+        pytest.skip("git is not available")
+    repo = tmp_path / "repo"
+    (repo / "tests").mkdir(parents=True)
+    (repo / "reports").mkdir()
+    (repo / "tests" / "test_x.py").write_text("def test_x():\n    assert True\n", encoding="utf-8")
+    (repo / "reports" / "darwin-fitness.json").write_text("{}\n", encoding="utf-8")
+    run = lambda *a: subprocess.run(["git", "-C", str(repo), *a], capture_output=True,  # noqa: E731
+                                    timeout=120, check=False)
+    run("init", "-q")
+    run("add", "-A")
+    run("-c", "user.email=t@example.com", "-c", "user.name=t", "commit", "-qm", "init")
+    return repo
+
+
+def test_mutation_detector_names_code_files_touched_during_the_run(wd, tmp_path, monkeypatch):
+    import time
+
+    repo = _git_repo(tmp_path)
+    monkeypatch.setattr(wd, "REPO", repo)
+    started = time.time() - 1.0
+
+    touched = wd._tracked_files_touched_since(started, limit=8)
+
+    assert touched == ["tests/test_x.py"], touched
+
+
+def test_mutation_detector_ignores_regenerated_reports(wd, tmp_path, monkeypatch):
+    """A tracked file the cron rewrites constantly must not fake a moving tree.
+
+    `reports/darwin-*.json` is tracked and regenerated every few minutes, so an
+    unfiltered mtime sweep would report "the tree moved" on every run and the
+    verdict could never be red again — a sensor that always speaks.
+    """
+    import time
+
+    repo = _git_repo(tmp_path)
+    monkeypatch.setattr(wd, "REPO", repo)
+    reports = repo / "reports" / "darwin-fitness.json"
+    reports.write_text('{"fitness": 1}\n', encoding="utf-8")   # rewritten mid-run
+
+    touched = wd._tracked_files_touched_since(time.time() - 3600, limit=8)
+
+    assert touched == ["tests/test_x.py"], touched
+
+
+def test_mutation_detector_says_nothing_when_the_tree_did_not_move(wd, tmp_path, monkeypatch):
+    import time
+
+    repo = _git_repo(tmp_path)
+    monkeypatch.setattr(wd, "REPO", repo)
+
+    assert wd._tracked_files_touched_since(time.time() + 3600) == []
+
+
+def test_mutation_detector_survives_a_missing_checkout(wd, tmp_path, monkeypatch):
+    """No git / no checkout must degrade to "no evidence", never to a crash."""
+    monkeypatch.setattr(wd, "REPO", tmp_path / "does-not-exist")
+
+    assert wd._tracked_files_touched_since(0) == []
+

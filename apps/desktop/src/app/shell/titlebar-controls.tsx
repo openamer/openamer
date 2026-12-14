@@ -144,7 +144,12 @@ export function TitlebarControls({ leftTools = [], tools = [], onOpenSettings }:
 
     {
       actionId: 'view.toggleSidebar',
-      icon: <Codicon name="layout-sidebar-left" />,
+      // The glyph carries the state, like the sidebar toggle in ChatGPT: the
+      // panel is drawn WITH its filled rail when open and as an empty outline
+      // when closed. Rendered one step larger (18 vs 16) because measured
+      // 2026-12-13: at 16 px the filled-vs-outline difference is a single pixel
+      // and the user reads it as "unchanged" rather than "closed".
+      icon: <Codicon name={leftEdge.open ? 'layout-sidebar-left' : 'layout-sidebar-left-off'} size={18} />,
       id: 'sidebar',
       label: leftEdge.open ? t.titlebar.hideSidebar : t.titlebar.showSidebar,
       onSelect: () => {
@@ -168,7 +173,9 @@ export function TitlebarControls({ leftTools = [], tools = [], onOpenSettings }:
 
   const rightSidebarTool: TitlebarTool = {
     actionId: 'view.toggleRightSidebar',
-    icon: <Codicon name="layout-sidebar-right" />,
+    // Same contract as the left toggle: the glyph shows the rail when the pane
+    // is open and an empty outline when it is closed.
+    icon: <Codicon name={rightEdge.open ? 'layout-sidebar-right' : 'layout-sidebar-right-off'} size={18} />,
     id: 'right-sidebar',
     label: rightEdge.open ? t.titlebar.hideRightSidebar : t.titlebar.showRightSidebar,
     onSelect: () => {

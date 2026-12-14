@@ -177,6 +177,11 @@ export function AboutSettings() {
           title={a.automaticUpdates}
         />
 
+        <ListRow
+          description="Created and maintained by the OpenAmer author. © 2026"
+          title="Damir Šaćirović"
+        />
+
         <UninstallSection />
       </div>
     </SettingsContent>

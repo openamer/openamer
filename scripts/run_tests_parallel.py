@@ -232,6 +232,22 @@ def _lower_own_priority() -> str:
         return f"normal (could not lower priority: {exc})"
 
 
+def _expand_path_args(raw: str | list[str]) -> list[str]:
+    """Flatten ``--paths`` values from either CLI shape into a root list.
+
+    ``--paths`` takes ``nargs="+"``, so ``--paths a b`` arrives as a list while
+    the colon-separated form and the env default arrive as one string. Both go
+    through ``_split_path_list``. Measured 2026-12-13: ``--paths f1 f2`` ran ONE
+    file, because argparse took ``f1`` as the single value and ``f2`` became a
+    positional root that then replaced ``--paths`` wholesale — a green gate that
+    had silently skipped half of what the caller named.
+    """
+    items = [raw] if isinstance(raw, str) else list(raw)
+    out: list[str] = []
+    for item in items:
+        out.extend(_split_path_list(item))
+    return out
+
 
 def _split_path_list(raw: str) -> list[str]:
     """Split a colon-separated path list without breaking Windows drive letters.
@@ -573,6 +589,20 @@ def _worker_index() -> int:
     return int(match.group(1)) if match else -1
 
 
+def _heartbeat_interval() -> float:
+    """Seconds between "still running" lines while a file is in flight.
+
+    Must stay well below the nightly watchdog's stall window (900 s, see
+    ``test-suite-watchdog.py``) so a merely slow file can never look like a dead
+    runner. 60 s yields 15 heartbeats inside that window.
+    """
+    try:
+        val = float(os.environ.get("OPENAMER_TEST_HEARTBEAT_S", "") or 60)
+    except ValueError:
+        return 60.0
+    return val if val > 0 else 60.0
+
+
 def _note_file_started(display: str) -> None:
     with _in_flight_lock:
         _IN_FLIGHT[display] = time.monotonic()
@@ -673,30 +703,56 @@ def _run_one_file_once(
             pgid = None
 
     try:
-        output, _ = proc.communicate(timeout=file_timeout)
-        rc = proc.returncode
-    except subprocess.TimeoutExpired:
-        _kill_tree(proc, pgid=pgid)
-        try:
-            output, _ = proc.communicate(timeout=10)
-        except subprocess.TimeoutExpired:
-            output = "(file timeout exceeded; output unavailable)"
-        rc = 124  # de facto convention for "killed by timeout".
-        output = (
-            f"({file_timeout:.0f}s exceeded; "
-            f"process tree SIGKILL'd)\n{output}"
-        )
+        # Heartbeat while the file runs. communicate() blocks until the child
+        # exits, so a file that takes many minutes prints NOTHING between its
+        # start marker and its finish line. The nightly watchdog treats "no new
+        # output for 900 s" as a hang, and LPT scheduling puts the four
+        # longest-cached files on all four workers at once -- measured
+        # 2026-12-13: the log went silent for exactly the stall window and the
+        # watchdog killed a healthy suite at 1174 s (exit 124). A periodic line
+        # lets the watchdog tell a slow file from a dead runner.
+        display = _format_file(file, repo_root)
+        heartbeat_s = _heartbeat_interval()
+        deadline = subproc_start + file_timeout
+        timed_out = False
+        while True:
+            remaining = deadline - time.monotonic()
+            if remaining <= 0:
+                timed_out = True
+                break
+            try:
+                output, _ = proc.communicate(timeout=min(heartbeat_s, remaining))
+                rc = proc.returncode
+                break
+            except subprocess.TimeoutExpired:
+                print(
+                    f"  · w{_worker_index()} {display} — running "
+                    f"{time.monotonic() - subproc_start:.0f}s",
+                    flush=True,
+                )
+                continue
+        if timed_out:
+            _kill_tree(proc, pgid=pgid)
+            try:
+                output, _ = proc.communicate(timeout=10)
+            except subprocess.TimeoutExpired:
+                output = "(file timeout exceeded; output unavailable)"
+            rc = 124  # de facto convention for "killed by timeout".
+            output = (
+                f"({file_timeout:.0f}s exceeded; "
+                f"process tree SIGKILL'd)\n{output}"
+            )
+        else:
+            # Happy path: pytest exited on its own. Kill the group anyway in
+            # case it left grandchildren behind; already-dead is a no-op.
+            _kill_tree(proc, pgid=pgid)
+
+            output +=  "\n"
     except BaseException:
         # KeyboardInterrupt / runner crash — make sure no zombie
         # grandchildren outlive us.
         _kill_tree(proc, pgid=pgid)
         raise
-    else:
-        # Happy path: pytest exited on its own. Kill the group anyway in
-        # case it left grandchildren behind; already-dead is a no-op.
-        _kill_tree(proc, pgid=pgid)
-
-        output +=  "\n"
 
     if rc == 5:
         # No tests collected in THIS file — legitimate per-file: a
@@ -881,10 +937,41 @@ def _load_durations(repo_root: Path) -> dict[str, float]:
     if not path.is_file():
         return {}
     try:
-        return json.loads(path.read_text(encoding="utf-8"))
+        raw = json.loads(path.read_text(encoding="utf-8"))
     except (json.JSONDecodeError, OSError) as e:
         print("[ERROR] Failed to load json durations file! {e}")
         return {}
+    if not isinstance(raw, dict):
+        return {}
+    return {
+        k: float(v)
+        for k, v in raw.items()
+        if isinstance(k, str) and isinstance(v, (int, float)) and v >= 0
+        and _cache_key_is_local(k, repo_root)
+    }
+
+
+def _cache_key_is_local(key: str, repo_root: Path) -> bool:
+    """True when a duration-cache key names a real file inside this checkout.
+
+    Nested runs pollute the cache: ``tests/test_run_tests_parallel.py`` launches
+    this runner against a ``tmp_path`` probe, and ``_format_file`` falls back to
+    the absolute path for anything outside the repo root, so those temp paths
+    were merged straight into ``test_durations.json``. Measured 2026-12-13:
+    3723 entries for 879 real files, 1044 of them foreign, worth 12.5 h of
+    phantom duration -- which drove the LPT slice estimate to 16 h and the
+    nightly watchdog into a stall kill. A key is kept only when it is relative
+    and resolves to an existing file under the repo root.
+    """
+    if not key or Path(key).is_absolute():
+        return False
+    if key[0] in ("/", "\\") or re.match(r"^[A-Za-z]:", key):
+        return False
+    try:
+        (repo_root / key).resolve().relative_to(repo_root.resolve())
+    except ValueError:
+        return False
+    return (repo_root / key).is_file()
 
 
 def _save_durations(
@@ -901,6 +988,11 @@ def _save_durations(
     data: dict[str, float] = _load_durations(repo_root)
     for f, t in file_times:
         key = _format_file(f, repo_root)
+        # Never merge a path from outside this checkout: a nested run reports
+        # its tmp_path probes here and those keys are worthless (and, before
+        # this guard, unbounded -- see _cache_key_is_local).
+        if not _cache_key_is_local(key, repo_root):
+            continue
         data[key] = round(t, 3)
     path = repo_root / _DURATIONS_FILE
     path.write_text(json.dumps(data, indent=2, sort_keys=True) + "\n", encoding="utf-8")
@@ -1029,8 +1121,13 @@ def main() -> int:
     )
     parser.add_argument(
         "--paths",
-        default=os.environ.get("OPENAMER_TEST_PATHS", ":".join(_DEFAULT_ROOTS)),
-        help="Colon-separated discovery roots (default: 'tests')",
+        nargs="+",
+        metavar="PATH",
+        default=[os.environ.get("OPENAMER_TEST_PATHS", ":".join(_DEFAULT_ROOTS))],
+        help=(
+            "Discovery roots: one or more, space-separated or as a single "
+            "colon-separated string (default: 'tests')"
+        ),
     )
     parser.add_argument(
         "--include-integration",
@@ -1242,7 +1339,7 @@ def main() -> int:
         if args.paths_positional:
             roots = [repo_root / p for p in args.paths_positional]
         else:
-            roots = [repo_root / p for p in _split_path_list(args.paths)]
+            roots = [repo_root / p for p in _expand_path_args(args.paths)]
 
         if args.include_integration:
             # Caller takes responsibility — typically used via explicit -k filter.
@@ -1458,7 +1555,7 @@ def main() -> int:
         # conservatively targeted, even when they happen to select every test.
         _scope = "targeted" if (
             args.paths_positional or args.files or slice_count > 1
-            or _split_path_list(args.paths) != _DEFAULT_ROOTS
+            or _expand_path_args(args.paths) != _DEFAULT_ROOTS
             or pytest_passthrough
         ) else "full"
         _revision = None

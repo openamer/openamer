@@ -528,6 +528,18 @@
     50% { opacity: 1; transform: scale(1.2); }
   }
 
+  /* Boot overlay: identity rises into place, the core beacon breathes. */
+  @keyframes oa-boot-rise {
+    from { opacity: 0; filter: blur(6px); transform: translateY(10px) scale(0.98); }
+    to { opacity: 1; filter: blur(0); transform: translateY(0) scale(1); }
+  }
+
+  @keyframes oa-core-beacon {
+    0%, 100% { opacity: 0.45; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.35); }
+  }
+
+
   * {
     box-sizing: border-box;
     border-color: var(--dt-border);
@@ -2017,4 +2029,171 @@ text-* variant utilities. */ .btn-arc {
     opacity: 0;
     stroke-dashoffset: 100;
   }
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   Prisma 3D — the depth language for the `prisma` skin.
+
+   Scoped by `[data-openamer-theme='prisma']`, which applyTheme() already writes
+   on <html> next to `.dark`. Every other skin keeps the flat defaults.
+
+   The model is a lit room: one light source high and left, a prism floor, and
+   glass slabs that stand IN the room rather than being painted on it. Each
+   slab carries, in this order:
+
+     lit top edge        inset 0 1px 0 <highlight>   — the edge facing the light
+     prism rim           a 1px gradient border        — refraction at the cut
+     contact shadow      short, near-black            — grounds the slab
+     ambient glow        long, tinted with the prism  — light pooling below
+
+   Drop the lit edge and it reads as a rectangle; drop the tinted ambient and it
+   reads as a sticker. Depth needs both, which is why they are a single unit
+   here rather than three independent knobs.
+   ──────────────────────────────────────────────────────────────────────────── */
+
+html[data-openamer-theme='prisma'] {
+  --radius-scalar: 1.05;
+  --pr-pane-top: rgba(18, 20, 44, 0.90);
+  --pr-pane-bottom: rgba(9, 10, 28, 0.95);
+  --pr-rim: linear-gradient(145deg, rgba(143, 124, 255, 0.95), rgba(95, 227, 245, 0.55) 52%, rgba(255, 107, 214, 0.85));
+  --pr-edge: rgba(255, 255, 255, 0.20);
+  --pr-contact: rgba(3, 2, 20, 0.80);
+  --pr-ambient: rgba(3, 2, 20, 1);
+  --pr-glow: rgba(143, 124, 255, 0.95);
+}
+
+html.dark[data-openamer-theme='prisma'] {
+  --ui-bg-editor: color-mix(in srgb, #0B0D20 72%, transparent);
+  --ui-blue: #8F7CFF;
+  --ui-cyan: #5FE3F5;
+  --ui-purple: #FF6BD6;
+  /* The prism floor: three seeds refracted into the room behind the glass. */
+  --ui-chat-surface-background:
+    radial-gradient(900px 620px at 12% -8%, rgba(143, 124, 255, 0.42), transparent 60%),
+    radial-gradient(760px 560px at 96% 2%, rgba(95, 227, 245, 0.28), transparent 62%),
+    radial-gradient(900px 700px at 58% 122%, rgba(255, 107, 214, 0.24), transparent 60%),
+    linear-gradient(180deg, #070A24 0%, #04061B 50%, #0A0520 100%);
+}
+
+html:not(.dark)[data-openamer-theme='prisma'] {
+  --pr-pane-top: rgba(255, 255, 255, 0.92);
+  --pr-pane-bottom: rgba(246, 245, 255, 0.96);
+  --pr-rim: linear-gradient(145deg, rgba(127, 110, 227, 0.85), rgba(58, 138, 149, 0.55) 52%, rgba(176, 42, 174, 0.70));
+  --pr-edge: rgba(255, 255, 255, 0.95);
+  --pr-contact: rgba(58, 42, 120, 0.18);
+  --pr-ambient: rgba(58, 42, 120, 0.26);
+  --pr-glow: rgba(127, 110, 227, 0.55);
+  --ui-bg-editor: color-mix(in srgb, #F1EFFC 80%, transparent);
+  --ui-blue: #7F6EE3;
+  --ui-cyan: #3A8A95;
+  --ui-purple: #B02AAE;
+  --ui-chat-surface-background:
+    radial-gradient(900px 620px at 12% -8%, rgba(143, 124, 255, 0.26), transparent 60%),
+    radial-gradient(760px 560px at 96% 2%, rgba(58, 138, 149, 0.16), transparent 62%),
+    radial-gradient(900px 700px at 58% 122%, rgba(176, 42, 174, 0.12), transparent 60%),
+    linear-gradient(180deg, #FBFAFF 0%, #F6F5FF 50%, #F2EFFD 100%);
+}
+
+/* Ceiling: a glass bar hovering over the whole room, lit along its bottom edge. */
+html[data-openamer-theme='prisma'] div[class*='h-[34px]'] {
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.11), rgba(255, 255, 255, 0.02));
+  backdrop-filter: blur(16px) saturate(1.35);
+  -webkit-backdrop-filter: blur(16px) saturate(1.35);
+  box-shadow:
+    inset 0 1px 0 var(--pr-edge),
+    0 1px 0 color-mix(in srgb, var(--dt-primary) 45%, transparent),
+    0 14px 34px -20px var(--pr-ambient),
+    0 26px 60px -40px var(--pr-glow);
+}
+
+/* Left slab: stands in the room, light bleeding off its inner edge. */
+html[data-openamer-theme='prisma'] [data-slot='sidebar'] {
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.10) 0%, rgba(255, 255, 255, 0.01) 34%),
+    linear-gradient(90deg, color-mix(in srgb, var(--dt-primary) 22%, transparent) 0%, transparent 100%);
+  box-shadow:
+    inset -1px 0 0 color-mix(in srgb, var(--dt-primary) 55%, transparent),
+    inset -2px 0 18px -10px color-mix(in srgb, var(--dt-primary) 70%, transparent),
+    26px 0 60px -34px var(--pr-ambient),
+    36px 0 90px -60px var(--pr-glow);
+}
+
+/* The conversation pane: a glass slab with a prismatic rim. */
+html[data-openamer-theme='prisma'] [data-slot='aui_thread-content'] {
+  border: 1px solid transparent;
+  border-radius: 22px;
+  background-image:
+    linear-gradient(180deg, var(--pr-pane-top), var(--pr-pane-bottom)) padding-box,
+    var(--pr-rim) border-box;
+  box-shadow:
+    inset 0 1px 0 var(--pr-edge),
+    0 2px 4px -1px var(--pr-contact),
+    0 22px 50px -26px var(--pr-ambient),
+    0 54px 110px -60px var(--pr-glow);
+}
+
+html[data-openamer-theme='prisma'] [data-slot='aui_intro'] {
+  filter: drop-shadow(0 12px 28px var(--pr-contact));
+}
+
+/* Controls answer the light: they lift toward it and their shadow lengthens. */
+html[data-openamer-theme='prisma'] button:not(:disabled),
+html[data-openamer-theme='prisma'] [role='button']:not([aria-disabled='true']) {
+  transition:
+    transform 140ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 140ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+html[data-openamer-theme='prisma'] button:not(:disabled):hover,
+html[data-openamer-theme='prisma'] [role='button']:not([aria-disabled='true']):hover {
+  transform: translateY(-1px);
+}
+
+html[data-openamer-theme='prisma'] button:not(:disabled):active,
+html[data-openamer-theme='prisma'] [role='button']:not([aria-disabled='true']):active {
+  transform: translateY(0.5px);
+}
+
+html[data-openamer-theme='prisma'] [data-slot='context-menu-trigger'] {
+  border-radius: 10px;
+}
+
+html[data-openamer-theme='prisma'] [data-slot='context-menu-trigger']:hover {
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.13), rgba(255, 255, 255, 0.03));
+  box-shadow:
+    inset 0 1px 0 var(--pr-edge),
+    0 2px 6px -2px var(--pr-contact),
+    0 10px 24px -14px var(--pr-glow);
+}
+
+/* The composer is the object you touch, so it sits highest: lit edge, pooled
+   shadow, and a prism glow that only appears while you are typing in it. */
+html[data-openamer-theme='prisma'] .desktop-input-chrome {
+  box-shadow:
+    inset 0 1px 0 var(--pr-edge),
+    0 4px 10px -4px var(--pr-contact),
+    0 18px 42px -22px var(--pr-glow);
+}
+
+html[data-openamer-theme='prisma'] .desktop-input-chrome:focus-within,
+html[data-openamer-theme='prisma'] .desktop-input-chrome[data-state='open'] {
+  box-shadow:
+    inset 0 1px 0 var(--pr-edge),
+    0 0 0 1px color-mix(in srgb, var(--dt-composer-ring) 55%, transparent),
+    0 6px 14px -6px var(--pr-contact),
+    0 24px 54px -26px color-mix(in srgb, var(--dt-composer-ring) 85%, transparent);
+}
+
+/* Scrollbars become a thin lit spine rather than a grey bar. */
+html.dark[data-openamer-theme='prisma'] .dt-portal-scrollbar::-webkit-scrollbar-thumb {
+  background-image: linear-gradient(180deg, rgba(143, 124, 255, 0.65), rgba(95, 227, 245, 0.45));
+  box-shadow: 0 0 12px rgba(143, 124, 255, 0.45);
+}
+
+html:not(.dark)[data-openamer-theme='prisma'] .dt-portal-scrollbar::-webkit-scrollbar-thumb {
+  background-image: linear-gradient(180deg, rgba(127, 110, 227, 0.5), rgba(58, 138, 149, 0.4));
+}
+
+html[data-openamer-theme='prisma'] ::selection {
+  background: color-mix(in srgb, var(--dt-ring) 34%, transparent);
 }

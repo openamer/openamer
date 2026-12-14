@@ -142,27 +142,137 @@ DEFAULT_TARGET = "tests/"
 # 2-3 workers and needs well over an hour. Measured 2026-11-09: 60% at 3000s
 # with 3 workers, i.e. ~5000s for a healthy run — the old flat 3000s timeout
 # reported that healthy run as a failure. Progress, not wall-clock, decides.
-STALL_TIMEOUT_S = 900     # no new output for 15 min => genuinely stuck
+# Silence is bounded below by the slowest file still in flight, so this window
+# MUST clear FILE_TIMEOUT_S below. Measured 2026-12-13, nightly run 1797130944:
+# three of four workers were each inside one legal file
+# (test_run_tests_parallel.py, test_cmd_update.py, test_run_agent.py); the only
+# worker that finished did so at 126s and the suite was then killed at 1174s
+# with "no output for 900s (runner stalled)". The threshold was 300s SHORTER
+# than the cap the watchdog itself hands the runner, so the silence was
+# guaranteed by construction. Slowest file measured on this host: 1420.9s.
+# 2400 sits above both the cap and that maximum, and under TIMEOUT_S.
+STALL_TIMEOUT_S = 2400    # no new output for 40 min => genuinely stuck
 # Per-file cap handed to the runner (OPENAMER_TEST_FILE_TIMEOUT). The runner's
 # own default is 600s, which is enough for test *logic* but not for the
 # isolation plugin's per-test interpreter startup: tests/test_openamer_state.py
 # collects ~480 tests and needs >600s just to boot 480 processes. Measured
 # 2026-11-29: a 4620s nightly SIGKILL'd five healthy files at exactly 600s
 # (test_openamer_state.py was at 77% and still going) and reported them as
-# "produced NO verdict" -- a red sensor that measured nothing. 1200s still
-# bounds a genuinely hung file.
-FILE_TIMEOUT_S = 1200
-TIMEOUT_S = 14400         # absolute ceiling (4h) -- safety net, not the mechanism
+# "produced NO verdict" -- a red sensor that measured nothing. 1800s still
+# bounds a genuinely hung file, and clears the 1420.9s slowest healthy file
+# that 1200s would have killed (asserted below).
+FILE_TIMEOUT_S = 1800
+# Ceiling must sit BELOW the scheduler's own kill (the cron entry times out at
+# 7200s), otherwise the job is killed blind and records "Script timed out after
+# 7200s" with no verdict, no failing-file names and no log to read -- which is
+# exactly what the nightly did on 2026-12-12. Measured healthy run: ~5000s at
+# 3 workers. 6600s leaves room for that plus the summary write, and still fires
+# 600s before the scheduler would.
+TIMEOUT_S = 6600          # absolute ceiling (1h50) -- safety net, under the cron's 7200s
+# Slowest healthy file on this host. Two independent measurements:
+#   1232.0s  -- max per-worker file duration over the 150 runner logs in
+#               %LOCALAPPDATA%/openamer-laptop/logs (re-measured 2026-12-13)
+#   1420.9s  -- recorded 2026-12-05 in the ci-test-hang-triage skill, §19
+# The larger value is used as the bound. Note 1232.0 > the old 1200s cap: that
+# cap was killing a healthy file and reporting "produced NO verdict".
+SLOWEST_MEASURED_FILE_S = 1420.9
+# The three budgets live in three files (cron's script_timeout_seconds, this
+# script, the runner) and every past outage was one of them inverted:
+#   2026-12-12  cron 7200 < watchdog work  -> killed blind, no verdict
+#   2026-12-13  stall 900 < file cap 1200  -> healthy run killed
+# Written as assertions so the inversion cannot come back silently.
+assert STALL_TIMEOUT_S > FILE_TIMEOUT_S, (
+    f"stall window {STALL_TIMEOUT_S}s must exceed the per-file cap {FILE_TIMEOUT_S}s, "
+    "otherwise one legal file looks like a stall"
+)
+assert STALL_TIMEOUT_S >= SLOWEST_MEASURED_FILE_S, (
+    f"stall window {STALL_TIMEOUT_S}s is below the slowest measured file "
+    f"{SLOWEST_MEASURED_FILE_S}s"
+)
+assert FILE_TIMEOUT_S >= SLOWEST_MEASURED_FILE_S, (
+    f"per-file cap {FILE_TIMEOUT_S}s would kill a healthy {SLOWEST_MEASURED_FILE_S}s file"
+)
+assert STALL_TIMEOUT_S < TIMEOUT_S, (
+    f"stall window {STALL_TIMEOUT_S}s must fire before the {TIMEOUT_S}s hard ceiling"
+)
 LAST_TIMEOUT_REASON = ""  # why the last run was killed, for the alert text
+
+
+def _config_cron_budget() -> int | None:
+    """`cron.script_timeout_seconds` from the install's config.yaml, if present.
+
+    Read line-wise on purpose: the watchdog has no YAML dependency and config.yaml
+    is large enough that a stray import would be the heaviest thing it loads.
+    """
+    cfg = HOME / "config.yaml"
+    if not cfg.is_file():
+        return None
+    in_cron = False
+    try:
+        for line in cfg.read_text(encoding="utf-8", errors="replace").splitlines():
+            if not line.strip() or line.lstrip().startswith("#"):
+                continue
+            if not line[:1].isspace():
+                in_cron = line.split(":")[0].strip() == "cron"
+                continue
+            if in_cron:
+                key, _, value = line.strip().partition(":")
+                if key.strip() == "script_timeout_seconds" and value.strip():
+                    return int(value.strip())
+    except (OSError, ValueError):
+        return None
+    return None
+
+
+def _cron_budget_warning() -> str | None:
+    """Name the inversion when the scheduler would kill us before our verdict.
+
+    Measured 2026-12-12: the cron entry timed out at 7200s while a healthy run
+    needs ~5000s at 3 workers plus the summary write, so the job died blind --
+    "Script timed out after 7200s", no failing-file names, no log to read. The
+    chain that must hold is cron budget > TIMEOUT_S > STALL > FILE cap. This
+    notices the top of that chain being lowered after the fact; the asserts
+    above cover the bottom three, which live in this file.
+    """
+    jobs = HOME / "cron" / "jobs.json"
+    if not jobs.is_file():
+        return None
+    try:
+        data = json.loads(jobs.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as exc:
+        return f"could not read {jobs}: {exc}"
+    entries = data if isinstance(data, list) else data.get("jobs", [])
+    for entry in entries:
+        if "test-suite-watchdog" not in str(entry.get("script", "")):
+            continue
+        budget = entry.get("script_timeout_seconds")
+        if budget is None:
+            budget = _config_cron_budget()
+        if budget is None:
+            continue
+        if int(budget) <= TIMEOUT_S:
+            return (
+                f"cron budget {int(budget)}s for '{entry.get('name')}' does not outlive "
+                f"this watchdog's {TIMEOUT_S}s ceiling -- a healthy run would be killed "
+                f"blind (no verdict, no failing-file names)"
+            )
+    return None
+
 SUMMARY_RE = re.compile(
     r"Summary:\s*(\d+)\s*files,\s*(\d+)\s*tests passed,\s*(\d+)\s*failed"
 )
 
 
 def _slice_count() -> int:
-    """How many slices the run is split into (1 disables slicing)."""
+    """How many slices the run is split into (1 disables slicing).
+
+    Default lowered 12 -> 3 (2026-12-13): 12 slices of a ~85-minute suite means
+    every worker restart, module reload and interpreter boot is paid 12 times,
+    and it pushed the healthy nightly past the cron's 7200s kill. Fewer, longer
+    slices finish sooner and lose less work on a restart.
+    """
     try:
-        n = int(os.environ.get("OPENAMER_WATCHDOG_SLICES", "12"))
+        n = int(os.environ.get("OPENAMER_WATCHDOG_SLICES", "3"))
     except ValueError:
         return 1
     return max(1, min(n, 40))
@@ -446,6 +556,13 @@ def main() -> int:
     # "all green", so an informational line on stdout would look like an alert.
     _log(log_path, f"SCHEDULING CLASS -> {_lower_own_priority()}")
 
+    # Logged, never printed: same contract as above. If the scheduler's own kill
+    # fires before this script's ceiling, the run dies with no verdict and the
+    # cron row says only "timed out" -- that happened on 2026-12-12.
+    _budget_warning = _cron_budget_warning()
+    if _budget_warning:
+        _log(log_path, f"BUDGET CHAIN BROKEN -> {_budget_warning}")
+
     if not RUNNER.exists() or not PYTHON.exists():
         print("TEST-WATCHDOG: runner or venv python missing")
         print(f"  runner: {RUNNER} exists={RUNNER.exists()}")
@@ -528,6 +645,18 @@ def main() -> int:
     status = ("timeout" if timed_out else "incomplete" if not have or no_verdict
               or "NO TESTS RAN" in out else "green" if n_failed == 0
               and proc.returncode == 0 else "red")
+    # A suite that measures a tree being edited reports the editor's
+    # half-written state as a regression. Measured 2026-12-13: the 12:00-13:39
+    # run reported 7 contrast failures in test_skin_palettes.py for skins whose
+    # yaml files were rewritten at 12:26 -- mid-run. Every one of those tests
+    # passes in every later run, in both checkouts and in the runner's clean
+    # env, and the paired recheck failed too (it re-reads the same moved tree).
+    # So the red was a phantom of a moving tree, not a palette defect. Name the
+    # mutated files and label the verdict "unstable" instead of "red":
+    # trustworthy failures still stay red, phantom ones get attributed.
+    moved = _tracked_files_touched_since(started)
+    if moved and status == "red":
+        status = "unstable"
     state_path.parent.mkdir(parents=True, exist_ok=True)
     state_path.write_text(
         json.dumps({
@@ -536,6 +665,7 @@ def main() -> int:
             "failed": n_failed, "elapsed_s": elapsed, "status": status,
             "returncode": proc.returncode, "no_verdict_files": no_verdict,
             "failing_files": counts, "output_path": str(output_path),
+            "tree_changed_during_run": moved,
         }, indent=1), encoding="utf-8",
     )
     if timed_out:
@@ -546,6 +676,14 @@ def main() -> int:
     elif not have:
         _log(log_path, f"NO SUMMARY rc={proc.returncode} in {elapsed}s")
         print("TEST-WATCHDOG: could not read a summary from the runner output")
+    elif status == "unstable":
+        _log(log_path, f"UNSTABLE tree moved during run: {len(moved)} file(s) in {elapsed}s")
+        print(f"TEST-WATCHDOG: {n_failed} failure(s) in a tree that CHANGED DURING THE RUN — "
+              f"{len(moved)} tracked file(s) were modified after the run started:")
+        for path in moved:
+            print(f"  {path}")
+        print("  These failures are not proven regressions: re-run against a frozen tree "
+              "(git worktree at a fixed sha) before treating them as one.")
     elif status == "incomplete" or (n_failed == 0 and proc.returncode != 0):
         _log(log_path, f"INCOMPLETE exit={proc.returncode} no_verdict={len(no_verdict)} in {elapsed}s")
         print(f"TEST-WATCHDOG: incomplete run; {len(no_verdict)} file(s) produced NO verdict")
@@ -557,6 +695,61 @@ def main() -> int:
     print("--- last 25 lines ---")
     print("\n".join(out.strip().splitlines()[-25:]))
     return 1
+
+
+# Roots whose contents the suite actually exercises. The check below narrows to
+# these on purpose: `reports/darwin-*.json` is tracked AND rewritten every few
+# minutes by the Darwin cron, so an unfiltered mtime sweep reports "the tree
+# moved" on every single run — and a red that can never be red is worse than no
+# detector at all. Code roots only; generated reports, logs and site assets are
+# noise here.
+_WATCH_ROOTS = (
+    "tests/", "openamer_cli/", "openamer/", "gateway/", "agent/",
+    "tools/", "scripts/", "apps/", "native/", "desktop-plugins/",
+)
+
+
+def _tracked_files_touched_since(started: float, limit: int = 8) -> list[str]:
+    """Tracked code files whose mtime falls inside the run window (max ``limit``).
+
+    The suite reads the live checkout, so a file rewritten while it runs turns
+    the editor's intermediate state into a test verdict. On 2026-12-13 the
+    nightly reported 7 contrast failures for skins whose yaml files were
+    rewritten at 12:26, in a run spanning 12:00-13:39; those tests pass in
+    every subsequent run, in both checkouts, including the runner's clean env.
+    This function exists so the watchdog can say "the tree moved" instead of
+    "the palettes are broken".
+
+    Bounded by ``limit`` on purpose: the caller only needs to name the culprit,
+    not enumerate a rebase. ``git ls-files`` keeps untracked scratch and
+    ``__pycache__`` out of the answer, the ``_WATCH_ROOTS`` filter keeps
+    regenerated reports out, and the 2s slack absorbs filesystem timestamp
+    granularity so a file written just before launch is not blamed.
+    """
+    try:
+        listing = subprocess.run(
+            ["git", "-C", str(REPO), "ls-files", "-z"],
+            capture_output=True, timeout=180, check=False,
+        )
+    except Exception:  # noqa: BLE001 - git absent/slow must not fail the run
+        return []
+    if listing.returncode != 0:
+        return []
+    touched: list[str] = []
+    for raw in listing.stdout.split(b"\0"):
+        if not raw:
+            continue
+        rel = raw.decode("utf-8", "replace")
+        if not rel.startswith(_WATCH_ROOTS):
+            continue
+        try:
+            if (REPO / rel).stat().st_mtime >= started - 2:
+                touched.append(rel)
+                if len(touched) >= limit:
+                    break
+        except OSError:
+            continue
+    return touched
 
 
 def _recheck_failing_files(counts, env, limit=8):

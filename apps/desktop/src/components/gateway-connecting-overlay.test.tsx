@@ -196,4 +196,28 @@ describe('connecting overlay vs recovery surface', () => {
     expect(screen.getByRole('button', { name: /gateway settings/i })).toBeTruthy()
     expect(isConnectingShown()).toBe(false)
   })
+
+  it('surfaces the real boot progress and boot message, not a decorative spinner', async () => {
+    setGatewayState('idle')
+    $desktopBoot.set({
+      error: null,
+      fakeMode: false,
+      message: 'Loading cognition core',
+      phase: 'renderer.init',
+      progress: 64,
+      running: true,
+      timestamp: Date.now(),
+      visible: true
+    })
+
+    await act(async () => {
+      render(<GatewayConnectingOverlay />)
+    })
+
+    // The meter reads the actual store value (zero-padded, as rendered).
+    expect(screen.getByText(/0?64\s*%/)).toBeTruthy()
+    // The live boot stage is the label, so a stalled boot says where it stalled.
+    expect(screen.getByText('Loading cognition core')).toBeTruthy()
+    expect(screen.getByRole('status')).toBeTruthy()
+  })
 })
