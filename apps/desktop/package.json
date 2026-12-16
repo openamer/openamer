@@ -2,7 +2,7 @@
   "name": "openamer",
   "productName": "OpenAmer",
   "private": true,
-  "version": "2026.12.15",
+  "version": "2026.12.16",
   "description": "Native desktop shell for OpenAmer Agent.",
   "author": "Damir Šaćirović",
   "type": "module",
