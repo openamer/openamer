@@ -1,10 +1,13 @@
-// Upstream-Derived: apps/desktop/src/components/ui/empty-state.tsx @ e0325cf76 (MIT)
 import { cn } from '@/lib/utils'
 
-// Canonical centered empty state (title + description). The default for "no
-// results / nothing here yet" page bodies. For richer master-detail lists that
-// want an icon + action, use PanelEmpty (overlays/panel); the file-tree's
-// inline uppercase error state is its own deliberately-distinct treatment.
+/**
+ * The standard "there is nothing here" body: a centred title with an optional
+ * one-line explanation.
+ *
+ * This is the default for page bodies with no results. Lists that need an icon
+ * and an action use `PanelEmpty` instead, and the file tree keeps its own
+ * uppercase treatment on purpose — the three are deliberately different.
+ */
 export function EmptyState({
   title,
   description,
