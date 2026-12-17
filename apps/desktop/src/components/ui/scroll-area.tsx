@@ -1,9 +1,15 @@
-// Upstream-Derived: apps/desktop/src/components/ui/scroll-area.tsx @ 51c68d4ab (MIT)
 import { ScrollArea as ScrollAreaPrimitive } from 'radix-ui'
 import * as React from 'react'
 
 import { cn } from '@/lib/utils'
 
+/**
+ * A scrolling region with one consistent scrollbar.
+ *
+ * Native scrollbars are drawn by the OS and change shape between platforms, so
+ * every scrollable surface uses Radix's viewport and draws its own thumb. A
+ * `ScrollBar` is rendered by default; pass `orientation` for the horizontal one.
+ */
 function ScrollArea({ className, children, ...props }: React.ComponentProps<typeof ScrollAreaPrimitive.Root>) {
   return (
     <ScrollAreaPrimitive.Root className={cn('relative overflow-hidden', className)} data-slot="scroll-area" {...props}>
