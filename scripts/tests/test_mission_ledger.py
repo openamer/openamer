@@ -307,3 +307,63 @@ def test_a_finished_mission_is_never_stale(led):
     p.write_text(json.dumps(data), encoding="utf-8")
     state = led.tick(proc_patterns=(), stale_after_days=3.0)
     assert state["stale_missions"] == []
+
+
+# --- retired organs -------------------------------------------------------
+# 2026-12-14: the tick cried "background process not running" every 15 minutes
+# for npu_server and tool_server, which the operator had switched off on purpose
+# to free the RAM Qwen4 needs. A deliberate absence must not read as a death --
+# but it must stay visible, and an unreadable retirement file must never
+# suppress a real one.
+
+GHOST = "definitely-not-a-real-process-xyz"
+
+
+def _retirement(led, organs):
+    led.base.mkdir(parents=True, exist_ok=True)
+    (led.base / "retired_organs.json").write_text(json.dumps(organs), encoding="utf-8")
+
+
+def _state_or_skip(led):
+    state = led.tick(proc_patterns=(GHOST,))
+    if state["processes"][GHOST] < 0:
+        pytest.skip("process probe returned unknown; dead/alive is not determined")
+    return state
+
+
+def test_a_retired_organ_is_not_reported_as_dead(led):
+    led.start("m1", goal="g", steps=["a"])
+    _retirement(led, {GHOST: "switched off to free RAM"})
+    state = _state_or_skip(led)
+    assert state["dead_processes"] == []
+    assert state["retired_processes"] == [GHOST]
+
+
+def test_a_retired_organ_is_still_measured(led):
+    """Retiring hides the alarm, never the measurement."""
+    led.start("m1", goal="g", steps=["a"])
+    _retirement(led, {GHOST: "why not"})
+    state = _state_or_skip(led)
+    assert state["processes"][GHOST] == 0
+
+
+def test_an_unlisted_organ_is_still_dead(led):
+    led.start("m1", goal="g", steps=["a"])
+    _retirement(led, {"some-other-organ": "not this one"})
+    state = _state_or_skip(led)
+    assert state["dead_processes"] == [GHOST]
+    assert state["retired_processes"] == []
+
+
+def test_a_missing_retirement_file_keeps_the_strict_behaviour(led):
+    led.start("m1", goal="g", steps=["a"])
+    state = _state_or_skip(led)
+    assert state["dead_processes"] == [GHOST]
+
+
+def test_garbage_in_the_retirement_file_never_suppresses_a_death(led):
+    led.start("m1", goal="g", steps=["a"])
+    led.base.mkdir(parents=True, exist_ok=True)
+    (led.base / "retired_organs.json").write_text("{not json", encoding="utf-8")
+    state = _state_or_skip(led)
+    assert state["dead_processes"] == [GHOST]
