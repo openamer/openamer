@@ -12,11 +12,14 @@ See https://github.com/openamer/openamer for more information.
 Third-party notices
 
 OpenAmer is an independently developed agent project, built and maintained by
-OpenAmer. OpenAmer does not hide its lineage. Portions of this product are
-derived from upstream open-source work by Nous Research
-(https://github.com/NousResearch/hermes-agent), which is distributed under the
-MIT License reproduced below. The derived portions are bounded and individually
-attributed in place:
+OpenAmer. Two bodies of code carry an MIT attribution: the Python modules listed
+below, and the desktop component layer described further down. Each derived file
+names the upstream commit it derives from. Nothing outside those files is
+taken from another project.
+
+The upstream work is by Nous Research
+(https://github.com/NousResearch/hermes-agent), MIT-licensed, and reproduced
+in full at the end of this file.
 
   - openamer_cli/_early_recovery.py
       dependency-recovery and runtime-diagnosis patterns
