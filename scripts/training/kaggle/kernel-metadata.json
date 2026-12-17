@@ -1,0 +1,13 @@
+{
+  "id": "damirsacirovic/openamer-lora-train",
+  "title": "OpenAmer LoRA train",
+  "code_file": "kernel.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": ["damirsacirovic/openamer-sft"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

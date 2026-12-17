@@ -517,7 +517,7 @@ def test_each_slice_gets_its_own_log_and_index(wd, monkeypatch, tmp_path):
 
     calls = []
 
-    def fake_run_suite(cmd, env, output_path):
+    def fake_run_suite(cmd, env, output_path, budget_s=None):
         calls.append((list(cmd), output_path))
         output_path.write_text(LIVE_GREEN, encoding="utf-8")
         return _Proc(LIVE_GREEN, 0)
@@ -549,7 +549,7 @@ def test_summaries_from_every_slice_are_added(wd, monkeypatch, tmp_path, capsys)
         "=== Summary: 1 files, 10 tests passed, 0 failed (100% complete) in 1.0s ==="
     )
 
-    def fake_run_suite(cmd, env, output_path):
+    def fake_run_suite(cmd, env, output_path, budget_s=None):
         output_path.write_text(slice_out, encoding="utf-8")
         return _Proc(slice_out, 0)
 
@@ -572,7 +572,7 @@ def test_a_stalled_slice_does_not_lose_the_slices_before_it(wd, monkeypatch, tmp
 
     seen = []
 
-    def fake_run_suite(cmd, env, output_path):
+    def fake_run_suite(cmd, env, output_path, budget_s=None):
         idx = cmd[cmd.index("--slice") + 1]
         seen.append(idx)
         if idx == "2/3":
