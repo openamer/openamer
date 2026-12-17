@@ -85,6 +85,11 @@ ATTRIBUTION_FILES = frozenset(
         "openamer_cli/kanban_db_graph.py",
         "openamer_cli/kanban_swarm.py",
         "openamer_state.py",
+        # The competitor radar watches what every agent project ships, so it
+        # names the upstream repo inside a list of URLs it reads. It imports
+        # nothing from it and sends it no request: the name is the subject of a
+        # query, not a dependency.
+        "scripts/competitor_radar.py",
         "tools/desktop_ui.py",
         "tools/drive_preview_tool.py",
     }
