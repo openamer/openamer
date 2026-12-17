@@ -363,6 +363,15 @@ class MissionLedger:
         for pattern in proc_patterns:
             procs[pattern] = _count_processes(pattern)
 
+        # An organ the operator switched off on purpose is MEASURED, not hidden:
+        # its count still appears in the state, but a zero is not reported as a
+        # death. Measured 2026-12-14: the tick cried "background process not
+        # running" every 15 minutes for npu_server and tool_server, which were
+        # retired hours earlier to free the 21.8 GiB that Qwen4 needs. An alarm
+        # nobody can act on trains everyone to ignore the one that matters.
+        retired = retired_organs(self.base)
+        retired_gone = sorted(k for k in procs if k in retired and procs[k] == 0)
+
         state = {
             "tick_utc": started,
             "host": platform.node(),
@@ -371,7 +380,9 @@ class MissionLedger:
                  "next_step": m["next_step"]} for m in open_now
             ],
             "processes": procs,
-            "dead_processes": [k for k, v in procs.items() if v == 0],
+            "retired_processes": retired_gone,
+            "dead_processes": [k for k, v in procs.items()
+                               if v == 0 and k not in retired],
             "stale_missions": [
                 {"mission": m["mission"], "progress": m["progress"],
                  "idle_days": m["idle_days"], "next_step": m["next_step"]}
@@ -409,6 +420,27 @@ def _is_observer(cmdline: str | None) -> bool:
     if "Get-CimInstance" in cmdline or "Where-Object" in cmdline:
         return True  # this very counter's own pipeline
     return bool(_OBSERVER_RE.search(cmdline))
+
+
+def retired_organs(base: Path | None = None) -> dict[str, str]:
+    """Organs the operator switched off on purpose, with the reason.
+
+    Read from ``<base>/retired_organs.json`` (``base`` defaults to this install's
+    ``memory/lifecycle``): a mapping of process pattern to a human reason. Absent
+    or unreadable means "nothing is retired", which keeps the strict behaviour --
+    a silently unreadable file must never suppress a real death.
+    """
+    path = (base or BASE) / "retired_organs.json"
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    if not isinstance(data, dict):
+        return {}
+    organs = data.get("retired", data)
+    if not isinstance(organs, dict):
+        return {}
+    return {str(k): str(v) for k, v in organs.items()}
 
 
 def _count_processes(pattern: str) -> int:

@@ -197,6 +197,14 @@ def experiment_competitor_gap():
     signal_keys = ("openhands", "devin", "autogpt", "competitor", "sdk",
                    "agent architecture")
     competitors = []
+    competitors = []
+    # Our OWN output is not competitor intelligence (24.12.26): the arm read a
+    # row that was its own previous audit summary ("only local capability gap
+    # audit for competitor adoption ..."), 0 capability, off-subject verdict,
+    # one cycle short of a 6h stall. Measured 1/13 competitor rows (the signal
+    # itself) -> 0 mis-maps; see buffer_store._SELF_OUTPUT_MARKERS.
+    _SELF_ECHO_MARKERS = ("capability gap audit",)
+    self_echo_skipped = 0
     buf_file = os.path.join(T, "online_buffer.jsonl")
     if os.path.exists(buf_file):
         with open(buf_file, encoding="utf-8") as _fh:
@@ -209,13 +217,47 @@ def experiment_competitor_gap():
                 except Exception:
                     continue
                 text = (d.get("u", "") + " " + d.get("a", "")).lower()
+                if any(m in text for m in _SELF_ECHO_MARKERS):
+                    self_echo_skipped += 1
+                    continue
                 if any(k in text for k in signal_keys):
                     competitors.append(d)
     if not competitors:
         return {"action": "competitor gap analysis",
                 "result": "no competitor data yet", "measurable": False}
 
+    # --- advance to a row that has NOT already been reported (14.12.26) ------
+    # Live evidence: the newest competitor row ("Die besten PC-Maeuse im Test")
+    # sat at the end of the buffer and this function re-emitted the identical
+    # verdict every cycle -- one row was analysed 25x in kta_log while the
+    # buffer held 22 other rows never looked at, so a cycle that is supposed to
+    # run an experiment reported the same non-result forever. Pick the newest
+    # competitor row with no entry in kta_log yet, within the last 12 rows;
+    # fall back to the newest row only when that whole window is already
+    # reported (then the repeat is honest: there IS no new signal).
+    # Fallback detail (measured 23:22): compare a 60-char PREFIX, not the exact
+    # [:100] the log stores -- the logged insight_analyzed can come out at 99
+    # chars for the same row (the answer text is not byte-identical between
+    # reads), and exact equality let the EU row be re-analysed twice in a row.
+    _seen = set()
+    try:
+        with open(os.path.join(T, "kta_log.jsonl"), encoding="utf-8") as _fh:
+            for _ln in _fh:
+                if "experiment_competitor_gap" not in _ln:
+                    continue
+                try:
+                    _ik = (json.loads(_ln).get("insight_analyzed") or "").strip()
+                except ValueError:
+                    continue
+                if len(_ik) >= 20:
+                    _seen.add(_ik[:60])
+    except OSError:
+        pass
     latest = competitors[-1]
+    for _cand in reversed(competitors[-12:]):
+        if (_cand.get("a") or "").strip()[:60] not in _seen:
+            latest = _cand
+            break
     signal = (latest.get("a") or "").strip()
     signal_q = (latest.get("u") or "").strip()
 
@@ -618,6 +660,30 @@ def experiment_competitor_gap():
                  for s in _NAV_SEP.split(signal)]
     _nav_segs = [s for s in _nav_segs if len(s.split()) >= 2]
     is_nav_artifact = len(_nav_segs) != len(set(_nav_segs))
+    # --- the latest row may be ABOUT A DIFFERENT SUBJECT than its question ---
+    # Grown from a REAL signal (14.12.26): the competitor pipeline landed
+    #   u = "Competitor intelligence: Mouse: Precision Editing Tools for AI
+    #        Coding Agents"
+    #   a = "Die besten PC-Maeuse im Test (Auswahl aus 17 getesteten Produkten)
+    #        Zuletzt aktualisiert am 14.12.2026 | Testsieger | Preistipp | ..."
+    # The learner searched the agent NAME "Mouse" and got a German PC-mouse
+    # review: the pair is a WRONG-SUBJECT JOIN, so no lexicon token can map it
+    # and the else-branch below -- which reports a lexicon gap -- misdirects.
+    # Measured over the 24 competitor rows this function reads (scoring `a`
+    # only, which is all `signal` ever is): zero content words shared with `u`
+    # AND zero agent-domain vocabulary AND no lexicon token trips 3/24 -- rows
+    # 0, 18 and 23 -- and all three are off-subject (OpenID Connect vs "new
+    # agent architectures", an EU regulation paragraph, the mouse review) -> 0
+    # mis-maps onto capability rows. The second clause is what makes this a
+    # SUBJECT test rather than a bare overlap test: the rows that also echo 0
+    # but do name agent vocabulary ("Model: ... Prompt Context ... tokens", and
+    # "LangGraph ... code") stay on the lexicon path.
+    _AGENT_VOCAB = re.compile(
+        r"\b(?:agent\w*|llm\w*|model\w*|tool\w*|prompt\w*|context\w*|token\w*|"
+        r"api|sdk|framework\w*|runtime\w*|workflow\w*|pipeline\w*|code\w*|"
+        r"inference|memory|orchestrat\w*|sandbox\w*|ide|editor\w*)\b", re.I)
+    is_off_topic = (bool(_q_words) and _echo == 0.0
+                    and not _AGENT_VOCAB.search(signal))
     if hint:
         gap = (f"{hint}: competitor signals it; {measured} — monolithic, "
                f"no per-tool module boundary")
@@ -691,6 +757,20 @@ def experiment_competitor_gap():
                   f"page-title/nav scrape (repeated breadcrumb segment, no "
                   f"capability sentence), nothing to map; extraction-side gap, "
                   f"not a lexicon gap")
+    elif is_off_topic:
+        gap = (f"no mappable capability in latest signal ({measured}) — "
+               f"signal is about a DIFFERENT SUBJECT than its own question "
+               f"(0 of the question's content words appear in it and it carries "
+               f"no agent-domain vocabulary), not a product capability "
+               f"description")
+        fix = ("fix the learner's query/source selection: question and answer "
+               "are a wrong-subject join (e.g. an agent named 'Mouse' matched a "
+               "PC-mouse review), so no lexicon token can map it and none "
+               "should be invented")
+        result = (f"signal NOT mappable: '{signal[:60]}' | {measured} — "
+                  f"off-subject row (0 shared content words with its question, "
+                  f"no agent vocabulary): wrong-subject join, extraction-side "
+                  f"gap, not a lexicon gap")
     else:
         gap = (f"no mappable capability in latest signal ({measured}) — "
                f"signal contains no token our lexicon knows")
@@ -704,6 +784,7 @@ def experiment_competitor_gap():
         "insight_analyzed": signal[:100],
         "signal_source_question": signal_q[:100],
         "signal_candidates": len(competitors),
+        "self_echo_skipped": self_echo_skipped,
         "measured_tool_surface": stats,
         "identified_gap": gap,
         "proposed_fix": fix,
