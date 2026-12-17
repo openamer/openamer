@@ -142,9 +142,11 @@ def test_desktop_audit_report_agrees_with_the_tree():
 
 
 def test_notice_lists_every_derived_python_file():
-    notice = (REPO / "NOTICE").read_text(encoding="utf-8")
+    # The attribution lives in its own file so NOTICE can describe this project
+    # alone; the MIT obligation is unchanged and checked here.
+    notice = (REPO / "THIRD_PARTY_NOTICES.md").read_text(encoding="utf-8")
     for rel in DERIVED_PY_FILES:
-        assert rel in notice, f"NOTICE does not mention derived file {rel}"
+        assert rel in notice, f"THIRD_PARTY_NOTICES.md does not mention derived file {rel}"
 
 
 def test_marker_regex_matches_render_helper():
