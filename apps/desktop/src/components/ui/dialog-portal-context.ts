@@ -1,28 +1,23 @@
-// Upstream-Derived: apps/desktop/src/components/ui/dialog-portal-context.ts @ 0600ac2f7 (MIT)
 import * as React from 'react'
 
-// Layering system for portalled popovers (Select / Popover / DropdownMenu) that
-// open INSIDE a Dialog.
-//
-// By default every Radix popover portals to `document.body`, i.e. as a sibling
-// of the Dialog — OUTSIDE the dialog's DOM subtree. That breaks two things:
-//   1. Dismissing the popover (clicking elsewhere in the dialog) moves focus and
-//      fires pointer/focus events the Dialog's DismissableLayer reads as
-//      "outside", so the whole dialog closes.
-//   2. z-index across separate body-level portals is fragile — the popover and
-//      dialog live in different stacking siblings.
-//
-// The fix: a Dialog publishes its own content node here; any popover rendered
-// inside that Dialog portals into that node instead of `document.body`. Now the
-// popover is a real DOM descendant of the dialog — focus never leaves, the
-// DismissableLayer sees it as inside, and it shares the dialog's stacking
-// context so z-index is deterministic. Outside a dialog the value is null and
-// popovers fall back to the default body portal.
+/**
+ * The node a popover should portal into when it lives inside a dialog.
+ *
+ * Radix portals popovers to `document.body` by default, which puts them outside
+ * the dialog's subtree. Two things break when that happens: clicking elsewhere
+ * in the dialog counts as an outside interaction and closes the whole dialog,
+ * and z-index stops being predictable because the popover and the dialog sit in
+ * different stacking contexts.
+ *
+ * A dialog therefore publishes its content node through this context, and any
+ * popover inside it portals there instead of to the body: it stays a real
+ * descendant, focus never leaves, and the stacking order is deterministic.
+ * Outside a dialog the value is null and popovers use the usual body portal.
+ */
 export const DialogPortalContainerContext = React.createContext<HTMLElement | null>(null)
 
-// The container a popover should portal into: an explicit `container` prop wins,
-// then the enclosing dialog's content node, then undefined (Radix default:
-// document.body).
+/** Resolve the portal target: an explicit container wins over the dialog, and
+ * undefined lets Radix fall back to `document.body`. */
 export function usePopoverPortalContainer(explicit?: HTMLElement | null): HTMLElement | undefined {
   const fromDialog = React.useContext(DialogPortalContainerContext)
 
