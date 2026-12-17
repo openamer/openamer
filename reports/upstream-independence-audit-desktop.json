@@ -5,15 +5,15 @@
   "upstream_only_dropped": 2780,
   "classes": {
     "IDENTICAL": 0,
-    "COSMETIC": 160,
+    "COSMETIC": 159,
     "MINOR": 143,
-    "SUBSTANTIVE": 631
+    "SUBSTANTIVE": 632
   },
   "lines": {
     "IDENTICAL": 0,
-    "COSMETIC": 12017,
+    "COSMETIC": 11991,
     "MINOR": 27395,
-    "SUBSTANTIVE": 306282
+    "SUBSTANTIVE": 306308
   },
   "identical_files": [],
   "files_with_marker": [
@@ -111,7 +111,6 @@
     "components/ui/alert.tsx",
     "components/ui/color-swatches.tsx",
     "components/ui/dialog-dismiss-repro.test.tsx",
-    "components/ui/dialog-portal-context.ts",
     "components/ui/error-state.tsx",
     "components/ui/fade-text.tsx",
     "components/ui/generate-button.tsx",
@@ -121,7 +120,6 @@
     "components/ui/pagination.tsx",
     "components/ui/progress.tsx",
     "components/ui/scroll-area.tsx",
-    "components/ui/separator.tsx",
     "components/ui/sheet.tsx",
     "components/ui/split-button.tsx",
     "components/ui/title-menu-trigger.tsx",
@@ -667,6 +665,7 @@
     "components/ui/control.ts",
     "components/ui/copy-button.tsx",
     "components/ui/decode-text.tsx",
+    "components/ui/dialog-portal-context.ts",
     "components/ui/dialog.test.tsx",
     "components/ui/dialog.tsx",
     "components/ui/diff-count.tsx",
@@ -688,6 +687,7 @@
     "components/ui/search-field.tsx",
     "components/ui/segmented-control.tsx",
     "components/ui/select.tsx",
+    "components/ui/separator.tsx",
     "components/ui/sidebar.tsx",
     "components/ui/skeleton.tsx",
     "components/ui/switch.tsx",
