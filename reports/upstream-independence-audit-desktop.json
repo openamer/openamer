@@ -5,15 +5,15 @@
   "upstream_only_dropped": 2780,
   "classes": {
     "IDENTICAL": 0,
-    "COSMETIC": 162,
+    "COSMETIC": 161,
     "MINOR": 142,
-    "SUBSTANTIVE": 630
+    "SUBSTANTIVE": 631
   },
   "lines": {
     "IDENTICAL": 0,
-    "COSMETIC": 12056,
+    "COSMETIC": 12039,
     "MINOR": 27373,
-    "SUBSTANTIVE": 306265
+    "SUBSTANTIVE": 306282
   },
   "identical_files": [],
   "files_with_marker": [
@@ -114,7 +114,6 @@
     "components/ui/control.ts",
     "components/ui/dialog-dismiss-repro.test.tsx",
     "components/ui/dialog-portal-context.ts",
-    "components/ui/drop-affordance.tsx",
     "components/ui/empty-state.tsx",
     "components/ui/error-state.tsx",
     "components/ui/fade-text.tsx",
@@ -125,12 +124,9 @@
     "components/ui/loader.tsx",
     "components/ui/pagination.tsx",
     "components/ui/progress.tsx",
-    "components/ui/row-button.tsx",
-    "components/ui/sanitized-input.tsx",
     "components/ui/scroll-area.tsx",
     "components/ui/separator.tsx",
     "components/ui/sheet.tsx",
-    "components/ui/skeleton.tsx",
     "components/ui/split-button.tsx",
     "components/ui/textarea.tsx",
     "components/ui/title-menu-trigger.tsx",
@@ -678,6 +674,7 @@
     "components/ui/dialog.tsx",
     "components/ui/diff-count.tsx",
     "components/ui/disclosure-caret.tsx",
+    "components/ui/drop-affordance.tsx",
     "components/ui/dropdown-menu.tsx",
     "components/ui/field.tsx",
     "components/ui/glyph-spinner.tsx",
@@ -687,10 +684,13 @@
     "components/ui/pane-tab.tsx",
     "components/ui/popover.tsx",
     "components/ui/row-button.test.tsx",
+    "components/ui/row-button.tsx",
+    "components/ui/sanitized-input.tsx",
     "components/ui/search-field.tsx",
     "components/ui/segmented-control.tsx",
     "components/ui/select.tsx",
     "components/ui/sidebar.tsx",
+    "components/ui/skeleton.tsx",
     "components/ui/switch.tsx",
     "components/ui/tab-dropdown.tsx",
     "components/ui/tabs.tsx",
