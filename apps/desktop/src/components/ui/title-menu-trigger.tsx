@@ -1,4 +1,3 @@
-// Upstream-Derived: apps/desktop/src/components/ui/title-menu-trigger.tsx @ aae35c5ee (MIT)
 import type * as React from 'react'
 
 import { Button } from '@/components/ui/button'
@@ -6,9 +5,11 @@ import { Codicon } from '@/components/ui/codicon'
 import { cn } from '@/lib/utils'
 
 /**
- * Compact "Label ▾" chrome trigger. Domain-agnostic — drop in as the child of
- * `DropdownMenuTrigger asChild` (or any asChild menu trigger). Sessions,
- * projects, filters, etc. own their menus; this only owns the trigger look.
+ * A small "Label with a chevron" that opens a menu.
+ *
+ * It knows nothing about what the menu contains: render it as the child of an
+ * `asChild` menu trigger and the owning surface (sessions, projects, filters)
+ * supplies the items. Only the look and the truncation live here.
  */
 export function TitleMenuTrigger({
   children,
