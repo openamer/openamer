@@ -168,7 +168,20 @@ FILE_TIMEOUT_S = 1800
 # exactly what the nightly did on 2026-12-12. Measured healthy run: ~5000s at
 # 3 workers. 6600s leaves room for that plus the summary write, and still fires
 # 600s before the scheduler would.
-TIMEOUT_S = 6600          # absolute ceiling (1h50) -- safety net, under the cron's 7200s
+TIMEOUT_S = 6600          # PER-SLICE ceiling (1h50) -- each slice is one subprocess
+# Measured 2026-12-17 (run 1797476559): the suite holds ~17.6k tests and one
+# slice of the 3-way duration split needed ~100 min, i.e. ~5h for all three.
+# TIMEOUT_S bound a SLICE, not the run -- and the thing that actually killed
+# every night since 2026-12-15 was the cron's 7200s budget, which fired while
+# slice 2 was still running. The watchdog then recorded "did not finish" and the
+# next night restarted at slice 1, so no night could ever finish and each
+# night's work was discarded. Two mechanisms below fix that:
+#   * TOTAL_BUDGET_S (_total_budget) -- how long one run may spend, derived from
+#     the cron budget, so the watchdog reports its own truth instead of dying
+#     blind under the scheduler's kill;
+#   * a slice checkpoint -- a slice that already produced a verdict is read back
+#     instead of re-run, so consecutive nights accumulate into one verdict.
+MEASURED_FULL_SUITE_S = 18000   # ~5h, from the 2026-12-17 slice measurement
 # Slowest healthy file on this host. Two independent measurements:
 #   1232.0s  -- max per-worker file duration over the 150 runner logs in
 #               %LOCALAPPDATA%/openamer-laptop/logs (re-measured 2026-12-13)
@@ -263,6 +276,25 @@ SUMMARY_RE = re.compile(
 )
 
 
+def _total_budget() -> int:
+    """How long ONE run may spend before it must stop and report.
+
+    The cron scheduler kills the whole process at ``cron.script_timeout_seconds``
+    (7200s here). A run killed from outside leaves no verdict -- that was the
+    nightly loop before this function: killed blind, "did not finish", next night
+    starts over. So the watchdog hands itself a slightly smaller budget and stops
+    *itself* first, which lets it write the verdict, name the finished slices and
+    leave the checkpoint for the next run.
+
+    Never below one slice: a single slice has to be allowed to complete, even
+    when the scheduler is configured too tightly.
+    """
+    budget = _config_cron_budget()
+    if budget:
+        return max(TIMEOUT_S, int(budget) - 600)
+    return TIMEOUT_S * max(1, _slice_count())
+
+
 def _slice_count() -> int:
     """How many slices the run is split into (1 disables slicing).
 
@@ -333,7 +365,8 @@ def _no_verdict_files(out: str) -> list[str]:
             if line.strip().split() and line.strip().split()[0].endswith(".py")]
 
 
-def _run_suite(command: list[str], env: dict, output_path: Path):
+def _run_suite(command: list[str], env: dict, output_path: Path,
+               budget_s: int | None = None):
     """Stream diagnostics to disk; kill only this run's process tree when stuck.
 
     Killing only bash (subprocess.run's default timeout handling) leaves pytest
@@ -368,7 +401,8 @@ def _run_suite(command: list[str], env: dict, output_path: Path):
         proc = subprocess.Popen(command, cwd=str(REPO), env=env, stdout=output,
                                 stderr=subprocess.STDOUT, start_new_session=True,
                                 stdin=subprocess.DEVNULL)
-        hard_deadline = time.time() + TIMEOUT_S
+        ceiling = int(budget_s) if budget_s else TIMEOUT_S
+        hard_deadline = time.time() + ceiling
         last_size = -1
         last_progress = time.time()
         try:
@@ -391,8 +425,8 @@ def _run_suite(command: list[str], env: dict, output_path: Path):
                         output=LAST_TIMEOUT_REASON)
                 if now > hard_deadline:
                     _kill_tree(proc)
-                    LAST_TIMEOUT_REASON = f"hard ceiling of {TIMEOUT_S}s reached"
-                    raise subprocess.TimeoutExpired(command, TIMEOUT_S,
+                    LAST_TIMEOUT_REASON = f"hard ceiling of {ceiling}s reached"
+                    raise subprocess.TimeoutExpired(command, ceiling,
                                                     output=LAST_TIMEOUT_REASON)
                 time.sleep(5)
         except BaseException:
@@ -403,22 +437,113 @@ def _run_suite(command: list[str], env: dict, output_path: Path):
                                        output_path.read_text(encoding="utf-8"), "")
 
 
-def _run_sliced(target, env, log_dir, stem, slices):
-    """Run the suite as N duration-balanced slices, one log each."""
-    chunks, worst = [], 0
+def _tree_fingerprint() -> str:
+    """Identity of the code under test: HEAD sha, '-dirty' when tracked files differ.
+
+    A checkpoint may only be resumed against the same code -- slices from two
+    different commits would add up to a verdict that describes neither. An empty
+    string (no git, or git failing) disables resuming on purpose: a verdict beats
+    a fast verdict.
+    """
+    try:
+        head = subprocess.run(["git", "-C", str(REPO), "rev-parse", "HEAD"],
+                              capture_output=True, text=True, timeout=60,
+                              stdin=subprocess.DEVNULL)
+        sha = (head.stdout or "").strip() if head.returncode == 0 else ""
+        if not sha:
+            return ""
+        dirty = subprocess.run(
+            ["git", "-C", str(REPO), "status", "--porcelain", "--untracked-files=no"],
+            capture_output=True, text=True, timeout=120, stdin=subprocess.DEVNULL)
+        return sha + ("-dirty" if (dirty.stdout or "").strip() else "")
+    except (OSError, subprocess.SubprocessError):
+        return ""
+
+
+def _load_slice_state(log_dir: Path, target: str, slices: int, fingerprint: str) -> dict:
+    """Finished slices from an earlier run, if they describe the same work.
+
+    Returning {} on any mismatch is the point: a checkpoint is reusable only when
+    target, split size and code identity all agree.
+    """
+    try:
+        state = json.loads(_slice_state_path(log_dir).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    if (not fingerprint or state.get("target") != target
+            or int(state.get("slices") or 0) != int(slices)
+            or state.get("fingerprint") != fingerprint):
+        return {}
+    return state
+
+
+def _slice_state_path(log_dir: Path) -> Path:
+    return Path(log_dir) / "test-suite-watchdog.slices.json"
+
+
+def _save_slice_state(log_dir: Path, state: dict) -> None:
+    """Atomically record which slices already have a verdict."""
+    p = _slice_state_path(log_dir)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    tmp = p.with_name(p.name + ".tmp")
+    tmp.write_text(json.dumps(state, indent=1), encoding="utf-8")
+    tmp.replace(p)
+
+
+def _run_sliced(target, env, log_dir, stem, slices, total_budget=None):
+    """Run the suite as N duration-balanced slices, one log each; resumable.
+
+    A slice that produced a verdict in an earlier run is read back from its own
+    log instead of being re-run. Measured 2026-12-17: one slice needs ~100 min and
+    three of them ~5h, while the cron kills the whole process at 7200s. Without a
+    checkpoint every night re-ran slice 1, so no run ever reached a verdict and
+    each night's work was discarded. With one, consecutive nights add up.
+    """
+    global LAST_TIMEOUT_REASON
+    budget = int(total_budget or TIMEOUT_S * slices)
+    deadline = time.time() + budget
+    fingerprint = _tree_fingerprint()
+    state = _load_slice_state(log_dir, target, slices, fingerprint)
+    done = state.setdefault("done", {})
+    state.update({"target": target, "slices": slices, "fingerprint": fingerprint})
+    chunks, worst, resumed = [], 0, 0
     for i in range(1, slices + 1):
-        p = log_dir / f"{stem}.slice{i:02d}of{slices:02d}.log"
+        prev_log = Path(str((done.get(str(i)) or {}).get("log") or ""))
+        if prev_log.is_file():
+            chunks.append(prev_log.read_text(encoding="utf-8"))
+            worst = worst or int((done.get(str(i)) or {}).get("returncode") or 0)
+            resumed += 1
+            continue
+        p = Path(log_dir) / f"{stem}.slice{i:02d}of{slices:02d}.log"
         cmd = [BASH, str(RUNNER), target, "-q", "--slice", f"{i}/{slices}"]
+        # Stop *ourselves* before the scheduler kills us blind: whatever is
+        # finished is checkpointed, and the verdict still gets written.
+        remaining = int(deadline - time.time())
+        if remaining < STALL_TIMEOUT_S + 60:
+            LAST_TIMEOUT_REASON = (
+                f"run budget of {budget}s spent with {len(done)}/{slices} slice(s) "
+                f"finished ({resumed} carried over from an earlier run)")
+            return (subprocess.CompletedProcess([], 124, "".join(chunks), ""),
+                    True, resumed)
         try:
-            proc = _run_suite(cmd, env, p)
+            proc = _run_suite(cmd, env, p, budget_s=min(TIMEOUT_S, remaining))
         except subprocess.TimeoutExpired:
             part = p.read_text(encoding="utf-8") if p.is_file() else ""
             chunks.append(part)
-            return subprocess.CompletedProcess(cmd, 124, "".join(chunks), ""), True
+            _save_slice_state(log_dir, state)
+            return (subprocess.CompletedProcess(cmd, 124, "".join(chunks), ""),
+                    True, resumed)
         chunks.append(proc.stdout or "")
         if proc.returncode != 0:
             worst = proc.returncode
-    return subprocess.CompletedProcess([], worst, "".join(chunks), ""), False
+        done[str(i)] = {
+            "log": str(p), "returncode": proc.returncode,
+            "ts": datetime.now().astimezone().isoformat(timespec="seconds"),
+        }
+        _save_slice_state(log_dir, state)
+    _slice_state_path(log_dir).unlink(missing_ok=True)
+    return (subprocess.CompletedProcess([], worst, "".join(chunks), ""),
+            False, resumed)
 
 
 def _announce_run(state_path: Path, target: str, output_path: Path) -> None:
@@ -621,9 +746,12 @@ def main() -> int:
     _announce_run(state_path, target, output_path)
     _install_kill_handlers(state_path, log_path, target, started)
     slices = _slice_count()
+    resumed = 0
+    total_budget = _total_budget()
     if slices > 1:
-        proc, timed_out = _run_sliced(target, env, output_path.parent,
-                                      output_path.stem, slices)
+        proc, timed_out, resumed = _run_sliced(target, env, output_path.parent,
+                                               output_path.stem, slices,
+                                               total_budget=total_budget)
     else:
         try:
             proc = _run_suite([BASH, str(RUNNER), target, "-q"], env, output_path)
@@ -666,6 +794,7 @@ def main() -> int:
             "returncode": proc.returncode, "no_verdict_files": no_verdict,
             "failing_files": counts, "output_path": str(output_path),
             "tree_changed_during_run": moved,
+            "slices": slices, "slices_resumed": resumed, "budget_s": total_budget,
         }, indent=1), encoding="utf-8",
     )
     if timed_out:
@@ -673,6 +802,9 @@ def main() -> int:
         _log(log_path, f"TIMEOUT: {reason} (target={target}, elapsed={elapsed}s)")
         print(f"TEST-WATCHDOG: suite aborted — {reason} "
               f"(after {elapsed}s; partial output in {output_path})")
+        if slices > 1:
+            print(f"  {resumed} slice(s) were carried over from an earlier run and "
+                  f"stay checkpointed — the next run continues instead of restarting.")
     elif not have:
         _log(log_path, f"NO SUMMARY rc={proc.returncode} in {elapsed}s")
         print("TEST-WATCHDOG: could not read a summary from the runner output")
