@@ -5044,6 +5044,17 @@ def is_gh_repo_header_chrome(text):
         return True
     return bool(_GH_SOCIAL_COUNT_RUN_RE.search(t))
 
+_SELF_OUTPUT_MARKERS = (
+    "capability gap audit",
+)
+
+
+def is_own_output(text):
+    """True when the text is this agent's own audit/experiment output."""
+    low = (text or "").lower()
+    return any(m in low for m in _SELF_OUTPUT_MARKERS)
+
+
 def is_junk(text):
     """True when a completion is not trainable signal.
 
@@ -5063,6 +5074,11 @@ def is_junk(text):
     if is_ordinal_stub(s):
         return True
     if any(m in low for m in _JUNK_MARKERS):
+        return True
+    if any(m in low for m in _JUNK_MARKERS):
+        return True
+    # our own audit/experiment text is not learnable signal (24.12.26)
+    if is_own_output(s):
         return True
     if _TRACE_OPENER.match(s):
         return True
