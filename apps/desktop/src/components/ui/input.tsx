@@ -1,12 +1,19 @@
-// Upstream-Derived: apps/desktop/src/components/ui/input.tsx @ 7d96e602a (MIT)
 import * as React from 'react'
 
 import { cn } from '@/lib/utils'
 
 import { type ControlVariantProps, controlVariants } from './control'
 
-// `prefix`/`suffix` are DOM string attributes on the native element; we shadow
-// them with ReactNode adornments, so they're omitted from the base props.
+/**
+ * A text field, optionally with an adornment on either side.
+ *
+ * With no adornment the `<input>` carries the chrome and is the whole control.
+ * With one, the wrapper takes the chrome and the input turns transparent, so a
+ * `$` or a unit label sits inside the same visual box instead of beside it. That
+ * switch is why the wrapper only exists in the adorned case.
+ */
+
+// `prefix`/`suffix` are native string attributes; we shadow them with nodes.
 type InputProps = Omit<React.ComponentProps<'input'>, 'size' | 'prefix' | 'suffix'> &
   ControlVariantProps & {
     /** Leading adornment rendered inside the field (e.g. a `$` for money). */
@@ -17,26 +24,25 @@ type InputProps = Omit<React.ComponentProps<'input'>, 'size' | 'prefix' | 'suffi
     containerClassName?: string
   }
 
+const FIELD_RESET =
+  'min-w-0 flex-1 border-0 bg-transparent p-0 text-xs leading-4 text-foreground outline-none placeholder:text-muted-foreground'
+
+const FILE_BITS =
+  'selection:bg-primary selection:text-primary-foreground file:inline-flex file:h-7 file:border-0 file:bg-transparent file:text-xs file:font-medium file:text-foreground'
+
+function Adornment({ children }: { children: React.ReactNode }) {
+  return <span className="pointer-events-none shrink-0 select-none text-muted-foreground">{children}</span>
+}
+
 function Input({ className, containerClassName, prefix, suffix, size, type, ...props }: InputProps) {
-  const grouped = prefix != null || suffix != null
+  const adorned = prefix != null || suffix != null
 
   const field = (
     <input
-      // Off by default for every consumer — these are code/config/search fields,
-      // not prose. Callers can re-enable per-instance by passing the prop.
       autoCapitalize="off"
       autoComplete="off"
       autoCorrect="off"
-      className={cn(
-        // When adorned, the wrapper owns the chrome (border/background/focus
-        // glow) and the input goes transparent so the whole thing reads as one
-        // box; otherwise the input carries the chrome itself.
-        grouped
-          ? 'min-w-0 flex-1 border-0 bg-transparent p-0 text-xs leading-4 text-foreground outline-none placeholder:text-muted-foreground'
-          : controlVariants({ size }),
-        'selection:bg-primary selection:text-primary-foreground file:inline-flex file:h-7 file:border-0 file:bg-transparent file:text-xs file:font-medium file:text-foreground',
-        className
-      )}
+      className={cn(adorned ? FIELD_RESET : controlVariants({ size }), FILE_BITS, className)}
       data-slot="input"
       spellCheck={false}
       type={type}
@@ -44,15 +50,13 @@ function Input({ className, containerClassName, prefix, suffix, size, type, ...p
     />
   )
 
-  if (!grouped) {
+  if (!adorned) {
     return field
   }
 
   return (
     <div
       className={cn(
-        // Same control chrome/sizing as a bare input; `.desktop-input-chrome`
-        // lights on `:focus-within` (styles.css) since the div never focuses.
         controlVariants({ size }),
         'inline-flex items-center gap-1',
         props.disabled && 'cursor-not-allowed opacity-50',
@@ -60,13 +64,9 @@ function Input({ className, containerClassName, prefix, suffix, size, type, ...p
       )}
       data-slot="input-group"
     >
-      {prefix != null && (
-        <span className="pointer-events-none shrink-0 select-none text-muted-foreground">{prefix}</span>
-      )}
+      {prefix != null && <Adornment>{prefix}</Adornment>}
       {field}
-      {suffix != null && (
-        <span className="pointer-events-none shrink-0 select-none text-muted-foreground">{suffix}</span>
-      )}
+      {suffix != null && <Adornment>{suffix}</Adornment>}
     </div>
   )
 }

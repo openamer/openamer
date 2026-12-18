@@ -5,15 +5,15 @@
   "upstream_only_dropped": 2780,
   "classes": {
     "IDENTICAL": 0,
-    "COSMETIC": 155,
-    "MINOR": 143,
-    "SUBSTANTIVE": 636
+    "COSMETIC": 151,
+    "MINOR": 144,
+    "SUBSTANTIVE": 639
   },
   "lines": {
     "IDENTICAL": 0,
-    "COSMETIC": 11758,
-    "MINOR": 27395,
-    "SUBSTANTIVE": 306541
+    "COSMETIC": 11397,
+    "MINOR": 27503,
+    "SUBSTANTIVE": 306794
   },
   "identical_files": [],
   "files_with_marker": [
@@ -110,13 +110,9 @@
     "components/remote-display-banner.tsx",
     "components/ui/dialog-dismiss-repro.test.tsx",
     "components/ui/fade-text.tsx",
-    "components/ui/input.tsx",
-    "components/ui/kbd.tsx",
     "components/ui/loader.tsx",
     "components/ui/pagination.tsx",
-    "components/ui/progress.tsx",
     "components/ui/sheet.tsx",
-    "components/ui/split-button.tsx",
     "contrib/react/contribute.tsx",
     "contrib/react/use-contributions.ts",
     "contrib/registry.ts",
@@ -675,10 +671,13 @@
     "components/ui/generate-button.tsx",
     "components/ui/glyph-spinner.tsx",
     "components/ui/input.test.tsx",
+    "components/ui/input.tsx",
+    "components/ui/kbd.tsx",
     "components/ui/log-view.tsx",
     "components/ui/pane-tab.test.tsx",
     "components/ui/pane-tab.tsx",
     "components/ui/popover.tsx",
+    "components/ui/progress.tsx",
     "components/ui/row-button.test.tsx",
     "components/ui/row-button.tsx",
     "components/ui/sanitized-input.tsx",
@@ -689,6 +688,7 @@
     "components/ui/separator.tsx",
     "components/ui/sidebar.tsx",
     "components/ui/skeleton.tsx",
+    "components/ui/split-button.tsx",
     "components/ui/switch.tsx",
     "components/ui/tab-dropdown.tsx",
     "components/ui/tabs.tsx",
