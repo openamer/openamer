@@ -976,6 +976,26 @@ EXPERIMENTS = [
     (["group", "group-state", "symmetry", "rotor", "lattice"], experiment_group_state),
 ]
 
+# Our OWN output is not an insight (class 7 "self-echo"). The buffer tail is
+# written by the chat-side lesson writer too, so a bare task order or a previous
+# experiment's verdict becomes the newest row and the cycle runs "on" it.
+# Measured 18.12.26 over the live 300-row buffer: '[kta]' 1/300,
+# '[self-improve]' 1/300, 'aufgabe, keine analyse' 2/300 -- every hit IS an echo
+# row (the same two orders), 0 capability rows. 'run without a user present',
+# 'openamer_tools', 'our tool surface', 'capability gap audit' measured 0/300 and
+# are kept as forward protection only.
+_SELF_OUTPUT_MARKERS = (
+    "[kta]", "[self-improve]", "aufgabe, keine analyse",
+    "run without a user present", "openamer_tools",
+    "our tool surface", "capability gap audit",
+)
+
+
+def _is_self_echo(question, answer):
+    blob = f"{question} {answer}".lower()
+    return any(m in blob for m in _SELF_OUTPUT_MARKERS)
+
+
 def find_latest_insight():
     """Find the most recent useful insight from the buffer.
 
@@ -987,7 +1007,9 @@ def find_latest_insight():
     one damaged row must not stop the loop.
     """
     latest = None
+    fallback = None
     skipped = 0
+    echoed = 0
     path = os.path.join(T, "online_buffer.jsonl")
     with open(path, encoding="utf-8") as fh:
         for line in fh:
@@ -1001,10 +1023,20 @@ def find_latest_insight():
             u, a = d.get("u", ""), d.get("a", "")
             # skip template junk and short answers
             if len(a) > 50 and "sentence" not in a and "thinking process" not in a:
-                latest = {"question": u, "answer": a}
+                cand = {"question": u, "answer": a}
+                fallback = cand          # newest ACCEPTABLE row, echo or not
+                if _is_self_echo(u, a):
+                    echoed += 1
+                    continue
+                latest = cand
     if skipped:
         print(f"[kta] skipped {skipped} unparsable buffer rows", flush=True)
-    return latest
+    if echoed:
+        print(f"[kta] skipped {echoed} self-echo rows (our own output, not insight)",
+              flush=True)
+    # Never return None when the buffer holds only echoes: an echo is a bad
+    # insight, no insight at all is a dead loop.
+    return latest or fallback
 
 def kta_cycle():
     """One knowledge-to-action cycle."""
