@@ -577,6 +577,32 @@ def strip_project_namespace(name: str) -> Tuple[bool, str]:
     return False, name
 
 
+def _global_skills_locations() -> Set[Path]:
+    """Paths that are a *global* skill library and may never become a project root.
+
+    Two of them exist, and the second one is the trap: the active profile's
+    ``OPENAMER_HOME/skills``, and the default per-user location
+    ``~/.openamer/skills``.  They differ whenever OPENAMER_HOME points at a
+    profile directory — and on CI, where OPENAMER_HOME is a temp dir while the
+    runner's real home still holds ``~/.openamer/skills``.  Walking up from a
+    checkout under the home directory therefore lands on the global library; the
+    walk would register 1,900 skills as "shipped by this repository" and the
+    index would list the library twice.
+    """
+    candidates = [get_skills_dir()]
+    try:
+        candidates.append(Path.home() / ".openamer" / "skills")
+    except (RuntimeError, OSError):
+        pass
+    resolved: Set[Path] = set()
+    for candidate in candidates:
+        try:
+            resolved.add(candidate.resolve())
+        except (OSError, RuntimeError):
+            continue
+    return resolved
+
+
 def get_project_skills_dirs(start_dir: "str | Path | None" = None) -> List[Path]:
     """Return ``<project>/.openamer/skills`` dirs found walking up from *start_dir*.
 
@@ -626,10 +652,11 @@ def get_project_skills_dirs(start_dir: "str | Path | None" = None) -> List[Path]
         if cached is not None:
             return list(cached)
 
+    excluded = _global_skills_locations()
     try:
-        global_skills = get_skills_dir().resolve()
-    except Exception:
-        global_skills = None
+        home_dir = Path.home().resolve()
+    except (RuntimeError, OSError):
+        home_dir = None
 
     result: List[Path] = []
     seen: Set[Path] = set()
@@ -641,11 +668,12 @@ def get_project_skills_dirs(start_dir: "str | Path | None" = None) -> List[Path]
                 resolved = candidate.resolve()
             except OSError:
                 resolved = candidate
-            if resolved != global_skills and resolved not in seen:
+            if resolved not in excluded and resolved not in seen:
                 seen.add(resolved)
                 result.append(candidate)
+        # Nothing above the home directory is a project of this user.
         parent = current.parent
-        if parent == current:
+        if parent == current or current == home_dir:
             break
         current = parent
 

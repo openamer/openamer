@@ -178,6 +178,57 @@ def _index(home: Path, project: Path) -> str:
         return build_skills_system_prompt()
 
 
+    def test_default_home_skills_dir_is_never_a_project_root(
+        self, tmp_path, monkeypatch
+    ):
+        """The CI trap: OPENAMER_HOME is a temp profile, but ~/.openamer/skills exists.
+
+        Walking up from a checkout under the home directory lands on the *default*
+        per-user skill library. Registering it as a project root would list the
+        whole global library twice and call 1,900 global skills "shipped by this
+        repository".
+        """
+        fake_home = tmp_path / "user"
+        (fake_home / ".openamer" / "skills").mkdir(parents=True)
+        project = fake_home / "work" / "repo"
+        (project / "src").mkdir(parents=True)
+
+        active_home = tmp_path / "profile" / ".openamer"
+        (active_home / "skills").mkdir(parents=True)
+        (active_home / "config.yaml").write_text("skills:\n  external_dirs: []\n")
+
+        monkeypatch.setattr(Path, "home", classmethod(lambda cls: fake_home))
+
+        from agent.skill_utils import get_project_skills_dirs
+
+        with patch.dict(os.environ, {"OPENAMER_HOME": str(active_home)}):
+            dirs = get_project_skills_dirs(start_dir=project / "src")
+
+        assert dirs == []
+
+    def test_walk_stops_at_the_home_directory(self, tmp_path, monkeypatch):
+        """A directory above $HOME is not this user's project."""
+        fake_home = tmp_path / "user"
+        fake_home.mkdir()
+        # A stray .openamer/skills one level ABOVE home must not be picked up.
+        (tmp_path / ".openamer" / "skills").mkdir(parents=True)
+        project = fake_home / "work" / "repo"
+        project.mkdir(parents=True)
+
+        active_home = tmp_path / "profile" / ".openamer"
+        (active_home / "skills").mkdir(parents=True)
+        (active_home / "config.yaml").write_text("skills:\n  external_dirs: []\n")
+
+        monkeypatch.setattr(Path, "home", classmethod(lambda cls: fake_home))
+
+        from agent.skill_utils import get_project_skills_dirs
+
+        with patch.dict(os.environ, {"OPENAMER_HOME": str(active_home)}):
+            dirs = get_project_skills_dirs(start_dir=project)
+
+        assert dirs == []
+
+
 class TestPromptIndex:
     def test_project_skill_reaches_the_index(self, home, project):
         project_skills = project / ".openamer" / "skills"
