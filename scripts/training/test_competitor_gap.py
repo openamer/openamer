@@ -445,6 +445,59 @@ def test_capability_row_mentioning_a_phase_timeline_still_maps():
         kta.T = old
 
 
+def test_incident_consequence_commentary_is_named_not_a_lexicon_gap():
+    """The 18.12.26 case: an incident FOLLOW-ON, reported as a lexicon gap.
+
+    The row frames an incident as liability/policy consequence and names no
+    product feature, so no lexicon token can honestly map it. Measured over the
+    12 competitor rows the function read that day (scoring `a` only): incident +
+    a policy/liability/regulation word within 160 chars is 1/12 and is this row.
+    """
+    old = kta.T
+    try:
+        kta.T = _tmp_env([
+            ("Competitor intelligence: Amazon blames human employees for an AI "
+             "coding agent's mistake",
+             "This incident could influence policy discussions about liability "
+             "when AI systems cause operational failures, potentially leading to "
+             "stricter requirements for AI agent deployment in critical "
+             "infrastructure."),
+        ], tool_server_src=FAKE_TOOL_SERVER)
+        r = kta.experiment_competitor_gap()
+        assert r["measurable"] is True, r
+        assert "NOT mappable" in r["result"], r["result"]
+        assert "incident consequence" in r["identified_gap"], r["identified_gap"]
+        assert "not a lexicon gap" in r["result"], r["result"]
+        assert "extraction-side gap" in r["result"], r["result"]
+        assert "grow the capability lexicon" not in r["proposed_fix"], r["proposed_fix"]
+        assert "This incident" in r["insight_analyzed"], r["insight_analyzed"]
+    finally:
+        kta.T = old
+
+
+def test_capability_row_mentioning_liability_still_maps():
+    """Guard the ORDERING for the incident-consequence predicate.
+
+    A capability sentence that also talks about an incident and liability must
+    keep mapping through the lexicon -- same invariant the incident, cost and
+    status ordering tests pin.
+    """
+    old = kta.T
+    try:
+        kta.T = _tmp_env([
+            ("Competitor intelligence: policy pressure after an agent incident",
+             "A sandboxed execution layer contains the blast radius, which caps "
+             "liability when an incident happens in production."),
+        ], tool_server_src=FAKE_TOOL_SERVER)
+        r = kta.experiment_competitor_gap()
+        assert r["measurable"] is True, r
+        assert "NOT mappable" not in r["result"], r["result"]
+        assert "incident consequence" not in r["identified_gap"], r["identified_gap"]
+        assert "sandboxed execution" in r["identified_gap"], r["identified_gap"]
+    finally:
+        kta.T = old
+
+
 def test_code_snippet_is_named_a_snippet_not_a_lexicon_gap():
     """The 09.12.26 case: a DOCS CODE SAMPLE reported as a lexicon gap.
 
