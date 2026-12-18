@@ -1,24 +1,31 @@
-// Upstream-Derived: apps/desktop/src/components/assistant-ui/embeds/providers/spotify.ts @ 81ac562bf (MIT)
 import { bareHost, type EmbedMatcher } from './types'
 
-// Spotify's embed has only two layouts: compact (≤152) and full (352). Any
-// in-between height renders the compact player and pads the rest with grey, so
-// we snap to the compact size for every type — tight, no dead space.
+/**
+ * Spotify's embed has exactly two layouts: compact (<= 152) and full (352). An
+ * in-between height renders the compact player and pads the rest with grey, so every
+ * type snaps to the compact height -- tight, no dead space.
+ */
 const COMPACT_HEIGHT = 152
+
+/** The content types that have their own embed route. */
 const EMBED_TYPES = new Set(['album', 'artist', 'episode', 'playlist', 'show', 'track'])
+
+/** A Spotify id is alphanumeric. */
+const isSpotifyId = (value: string) => /^[A-Za-z0-9]+$/.test(value)
+
+/** `/intl-de/track/...` carries a locale prefix that the embed route does not take. */
+function withoutLocalePrefix(segments: string[]): string[] {
+  return segments[0]?.startsWith('intl-') ? segments.slice(1) : segments
+}
 
 export const spotify: EmbedMatcher = url => {
   if (bareHost(url.hostname) !== 'open.spotify.com') {
     return null
   }
 
-  // Drop an optional locale prefix (`/intl-de/track/...`).
-  const segments = url.pathname.split('/').filter(Boolean)
-  const start = segments[0]?.startsWith('intl-') ? 1 : 0
-  const type = segments[start] || ''
-  const id = segments[start + 1] || ''
+  const [type = '', id = ''] = withoutLocalePrefix(url.pathname.split('/').filter(Boolean))
 
-  if (!EMBED_TYPES.has(type) || !/^[A-Za-z0-9]+$/.test(id)) {
+  if (!EMBED_TYPES.has(type) || !isSpotifyId(id)) {
     return null
   }
 
