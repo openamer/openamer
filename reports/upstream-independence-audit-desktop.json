@@ -5,15 +5,15 @@
   "upstream_only_dropped": 2780,
   "classes": {
     "IDENTICAL": 0,
-    "COSMETIC": 142,
+    "COSMETIC": 138,
     "MINOR": 144,
-    "SUBSTANTIVE": 648
+    "SUBSTANTIVE": 652
   },
   "lines": {
     "IDENTICAL": 0,
-    "COSMETIC": 11127,
+    "COSMETIC": 11074,
     "MINOR": 27503,
-    "SUBSTANTIVE": 307064
+    "SUBSTANTIVE": 307117
   },
   "identical_files": [],
   "files_with_marker": [
@@ -30,7 +30,6 @@
     "app/cron/blueprints.test.ts",
     "app/cron/blueprints.tsx",
     "app/gateway/hooks/gateway-hmr-survivor.ts",
-    "app/hooks/use-debounced.ts",
     "app/hooks/use-refresh-hotkey.ts",
     "app/overlays/overlay-chrome.tsx",
     "app/pet-generate/components/draft-grid.tsx",
@@ -45,7 +44,6 @@
     "app/right-sidebar/terminal/chrome.tsx",
     "app/right-sidebar/terminal/workspace.tsx",
     "app/session/hooks/use-context-suggestions.ts",
-    "app/settings/billing/open-external.ts",
     "app/settings/billing/use-subscription-change.ts",
     "app/settings/field-copy.ts",
     "app/settings/memory/field-control.tsx",
@@ -104,7 +102,6 @@
     "components/ui/loader.tsx",
     "components/ui/sheet.tsx",
     "contrib/react/contribute.tsx",
-    "contrib/react/use-contributions.ts",
     "contrib/registry.ts",
     "hooks/use-delayed-true.ts",
     "lib/composer-input-sanitize.ts",
@@ -114,7 +111,6 @@
     "lib/escape-layers.ts",
     "lib/haptics.ts",
     "lib/json-format.test.ts",
-    "lib/json-format.ts",
     "lib/loadout.ts",
     "lib/pool.test.ts",
     "lib/pool.ts",
@@ -307,6 +303,7 @@
     "app/gateway/hooks/use-gateway-request.test.ts",
     "app/gateway/hooks/use-gateway-request.ts",
     "app/hooks/use-config-record.ts",
+    "app/hooks/use-debounced.ts",
     "app/hooks/use-keybinds.ts",
     "app/hooks/use-on-profile-switch.ts",
     "app/hooks/use-route-enum-param.ts",
@@ -426,6 +423,7 @@
     "app/settings/billing/index.test.tsx",
     "app/settings/billing/index.tsx",
     "app/settings/billing/inline-feedback.tsx",
+    "app/settings/billing/open-external.ts",
     "app/settings/billing/plans-view.tsx",
     "app/settings/billing/simulated-api.test.ts",
     "app/settings/billing/simulated-api.ts",
@@ -706,6 +704,7 @@
     "contrib/plugins.ts",
     "contrib/react/boundary.tsx",
     "contrib/react/slot.tsx",
+    "contrib/react/use-contributions.ts",
     "contrib/runtime-loader.ts",
     "contrib/types.ts",
     "global.d.ts",
@@ -769,6 +768,7 @@
     "lib/incremental-external-store-runtime.ts",
     "lib/inflight-turn-journal.test.ts",
     "lib/inflight-turn-journal.ts",
+    "lib/json-format.ts",
     "lib/json-rpc-gateway-url-guard.test.ts",
     "lib/katex-memo.ts",
     "lib/keybinds/actions.ts",
