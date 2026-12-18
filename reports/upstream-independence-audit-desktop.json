@@ -5,15 +5,15 @@
   "upstream_only_dropped": 2780,
   "classes": {
     "IDENTICAL": 0,
-    "COSMETIC": 124,
+    "COSMETIC": 121,
     "MINOR": 147,
-    "SUBSTANTIVE": 663
+    "SUBSTANTIVE": 666
   },
   "lines": {
     "IDENTICAL": 0,
-    "COSMETIC": 10743,
+    "COSMETIC": 10665,
     "MINOR": 27577,
-    "SUBSTANTIVE": 307374
+    "SUBSTANTIVE": 307452
   },
   "identical_files": [],
   "files_with_marker": [
@@ -32,7 +32,6 @@
     "app/gateway/hooks/gateway-hmr-survivor.ts",
     "app/hooks/use-refresh-hotkey.ts",
     "app/pet-generate/components/draft-grid.tsx",
-    "app/pet-generate/components/empty-hint.tsx",
     "app/pet-generate/lib/frame-count.ts",
     "app/pet-generate/lib/read-reference-image.ts",
     "app/pet-overlay/overlay-root.tsx",
@@ -98,7 +97,6 @@
     "contrib/react/contribute.tsx",
     "contrib/registry.ts",
     "lib/composer-input-sanitize.ts",
-    "lib/desktop-remote-auth.ts",
     "lib/drag-ghost.ts",
     "lib/escape-layers.test.ts",
     "lib/escape-layers.ts",
@@ -123,7 +121,6 @@
     "store/preview-edit.ts",
     "store/provider-collapse.ts",
     "store/session-switcher.test.ts",
-    "store/session-sync.ts",
     "store/tool-dismiss.ts",
     "store/workspace-events.ts",
     "themes/install.ts",
@@ -307,6 +304,7 @@
     "app/overlays/panel.test.tsx",
     "app/overlays/panel.tsx",
     "app/page-search-shell.tsx",
+    "app/pet-generate/components/empty-hint.tsx",
     "app/pet-generate/components/generate-unavailable.tsx",
     "app/pet-generate/components/hatch-preview.tsx",
     "app/pet-generate/components/hatching-view.tsx",
@@ -740,6 +738,7 @@
     "lib/desktop-git.test.ts",
     "lib/desktop-git.ts",
     "lib/desktop-remote-auth.test.ts",
+    "lib/desktop-remote-auth.ts",
     "lib/desktop-slash-commands.test.ts",
     "lib/desktop-slash-commands.ts",
     "lib/desktop-toolsets.ts",
@@ -915,6 +914,7 @@
     "store/session-states.test.ts",
     "store/session-states.ts",
     "store/session-switcher.ts",
+    "store/session-sync.ts",
     "store/session-watchdog.test.ts",
     "store/session.test.ts",
     "store/session.ts",
