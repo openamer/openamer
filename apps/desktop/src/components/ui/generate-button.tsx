@@ -1,4 +1,3 @@
-// Upstream-Derived: apps/desktop/src/components/ui/generate-button.tsx @ 743985bf1 (MIT)
 import type * as React from 'react'
 
 import { Button } from '@/components/ui/button'
@@ -22,10 +21,14 @@ interface GenerateButtonProps extends Omit<React.ComponentProps<typeof Button>, 
   iconSize?: number | string
 }
 
-/** The sparkle "generate with AI" affordance — icon + tooltip, shared by the
- *  commit-message box and the new-project idea field so they stay one pattern.
- *  Sparkle → click generates; with `onCancel`, a Stop square appears mid-run;
- *  without it, the sparkle spins until the one-shot resolves. */
+/**
+ * The small "let the model write this" control: a sparkle icon with a tooltip.
+ *
+ * Three states decide what it looks like and what a click does. At rest it
+ * generates. While running it either shows a stop square (when the caller passed
+ * `onCancel`, i.e. the work is cancellable) or a spinning sparkle (when it is
+ * not, so clicking could only queue a second run).
+ */
 export function GenerateButton({
   generating,
   onGenerate,
@@ -37,8 +40,14 @@ export function GenerateButton({
   className,
   ...rest
 }: GenerateButtonProps) {
+  const canCancel = generating && Boolean(onCancel)
   const tip = generating ? (generatingLabel ?? label) : label
-  const cancellable = generating && !!onCancel
+
+  const glyph = canCancel ? (
+    <Square className="fill-current" size={11} />
+  ) : (
+    <Codicon name="sparkle" size={iconSize} spinning={generating} />
+  )
 
   return (
     <Tip label={tip}>
@@ -46,17 +55,13 @@ export function GenerateButton({
         aria-label={tip}
         className={cn('text-muted-foreground/80 hover:text-foreground', className)}
         disabled={generating ? !onCancel : disabled}
-        onClick={cancellable ? onCancel : onGenerate}
+        onClick={canCancel ? onCancel : onGenerate}
         size="icon-xs"
         type="button"
         variant="ghost"
         {...rest}
       >
-        {cancellable ? (
-          <Square className="fill-current" size={11} />
-        ) : (
-          <Codicon name="sparkle" size={iconSize} spinning={generating} />
-        )}
+        {glyph}
       </Button>
     </Tip>
   )

@@ -1,4 +1,3 @@
-// Upstream-Derived: apps/desktop/src/components/ui/split-button.tsx @ 62fe9fd10 (MIT)
 import type { VariantProps } from 'class-variance-authority'
 import type { ReactNode } from 'react'
 
@@ -25,18 +24,43 @@ interface SplitButtonProps {
   onTrigger: (id: string) => void
   disabled?: boolean
   className?: string
-  /** Icon shown on the primary button only (e.g. a ✓ for Commit). */
+  /** Icon shown on the primary button only (e.g. a check for Commit). */
   primaryIcon?: ReactNode
   variant?: VariantProps<typeof buttonVariants>['variant']
   size?: VariantProps<typeof buttonVariants>['size']
 }
 
 /**
- * A primary action fused to a caret that opens alternates — VS Code's
- * Commit / Commit & Push pattern. The primary button runs `value`; picking a
- * menu item runs it AND makes it the new default, so the control adapts to how
- * the user works without a separate settings toggle.
+ * One action fused to a caret that opens its alternates.
+ *
+ * The primary half runs whatever is currently the default; the menu runs a
+ * different variant and promotes it to the default in the same gesture. That is
+ * the whole point: the control learns the user's habit instead of asking them to
+ * set a preference.
+ *
+ * With an empty `actions` list it renders nothing - a split button with no
+ * halves has no meaning, and returning null keeps callers from having to guard.
  */
+
+/** One row in the alternates menu: icon, label, and a check on the current default. */
+function ActionItem({
+  action,
+  current,
+  onPick
+}: {
+  action: SplitButtonAction
+  current: boolean
+  onPick: (id: string) => void
+}) {
+  return (
+    <DropdownMenuItem onSelect={() => onPick(action.id)}>
+      {action.icon}
+      <span className="flex-1 truncate">{action.label}</span>
+      {current && <Codicon className="text-(--ui-text-tertiary)" name="check" size="0.75rem" />}
+    </DropdownMenuItem>
+  )
+}
+
 export function SplitButton({
   actions,
   value,
@@ -48,10 +72,16 @@ export function SplitButton({
   variant = 'secondary',
   size = 'sm'
 }: SplitButtonProps) {
-  const active = actions.find(action => action.id === value) ?? actions[0]
+  const [fallback] = actions
+  const active = actions.find(action => action.id === value) ?? fallback
 
   if (!active) {
     return null
+  }
+
+  const pick = (id: string) => {
+    onValueChange(id)
+    onTrigger(id)
   }
 
   return (
@@ -80,17 +110,7 @@ export function SplitButton({
         </DropdownMenuTrigger>
         <DropdownMenuContent align="end" className="min-w-44">
           {actions.map(action => (
-            <DropdownMenuItem
-              key={action.id}
-              onSelect={() => {
-                onValueChange(action.id)
-                onTrigger(action.id)
-              }}
-            >
-              {action.icon}
-              <span className="flex-1 truncate">{action.label}</span>
-              {action.id === value && <Codicon className="text-(--ui-text-tertiary)" name="check" size="0.75rem" />}
-            </DropdownMenuItem>
+            <ActionItem action={action} current={action.id === value} key={action.id} onPick={pick} />
           ))}
         </DropdownMenuContent>
       </DropdownMenu>

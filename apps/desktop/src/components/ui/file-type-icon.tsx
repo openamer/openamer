@@ -1,23 +1,22 @@
-// Upstream-Derived: apps/desktop/src/components/ui/file-type-icon.tsx @ a61baa961 (MIT)
 import { ToolIcon, type ToolIconProps } from '@/components/ui/tool-icon'
 import { codiconForFilename, codiconForLanguage } from '@/lib/markdown-code'
 
 export interface FileTypeIconProps extends Omit<ToolIconProps, 'name'> {
-  /** A code-fence language tag (e.g. `ts`, `json`). Used when no `path`. */
+  /** Code-fence language tag such as `ts` or `json`; ignored when `path` is set. */
   language?: string
-  /** A file path or bare name; its extension selects the icon. Wins over `language`. */
+  /** File path or bare name. Its extension wins over `language`. */
   path?: string
 }
 
 /**
- * Icon for a file or code language, resolved through the one mapping shared
- * with code blocks (`codiconForFilename` / `codiconForLanguage`). Renders via
- * `ToolIcon`, so it uses a filled glyph when one exists and falls back to the
- * outline codicon font otherwise. Pass a `path` for file rows or a `language`
- * for fenced code.
+ * The icon for a file or a code language.
+ *
+ * Both lookups go through the same mapping the code blocks use, so a `.ts` row
+ * and a ```ts fence show the same glyph. `path` takes precedence: a file row
+ * knows its extension, a fenced block only knows its language tag.
  */
 export function FileTypeIcon({ language, path, ...props }: FileTypeIconProps) {
-  const name = path ? codiconForFilename(path) : codiconForLanguage(language)
+  const glyph = path ? codiconForFilename(path) : codiconForLanguage(language)
 
-  return <ToolIcon name={name} {...props} />
+  return <ToolIcon name={glyph} {...props} />
 }

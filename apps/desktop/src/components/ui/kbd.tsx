@@ -1,10 +1,10 @@
-// Upstream-Derived: apps/desktop/src/components/ui/kbd.tsx @ d62979a6f (MIT)
 import { cva, type VariantProps } from 'class-variance-authority'
 import * as React from 'react'
 
 import { comboTokens } from '@/lib/keybinds/combo'
 import { cn } from '@/lib/utils'
 
+/** A key that is one glyph wide - letters, digits, arrows, modifiers. */
 const COMPACT_KEY = /^[\p{L}\p{N}⌘⌥⇧⌃↵⇥⌫↑↓←→@/?]$/u
 
 const kbdSurface = [
@@ -51,14 +51,17 @@ const kbdVariants = cva(
   }
 )
 
+/** Box dimensions per size, in the two shapes a key can take. */
+const SHAPE = {
+  sm: { compact: 'size-[1.125rem] px-0', wide: 'h-[1.125rem] min-w-[1.125rem] px-1' },
+  md: { compact: 'size-[1.375rem] px-0', wide: 'h-[1.375rem] min-w-[1.375rem] px-1.5' }
+} as const
+
+/** A one-glyph key is square; a word key ("Ctrl") needs horizontal room. */
 function kbdShapeClass(label: string, size: 'sm' | 'md' | null | undefined): string {
-  const compact = COMPACT_KEY.test(label)
+  const box = SHAPE[size === 'sm' ? 'sm' : 'md']
 
-  if (size === 'sm') {
-    return compact ? 'size-[1.125rem] px-0' : 'h-[1.125rem] min-w-[1.125rem] px-1'
-  }
-
-  return compact ? 'size-[1.375rem] px-0' : 'h-[1.375rem] min-w-[1.375rem] px-1.5'
+  return COMPACT_KEY.test(label) ? box.compact : box.wide
 }
 
 interface KbdProps extends React.ComponentProps<'kbd'>, VariantProps<typeof kbdVariants> {}

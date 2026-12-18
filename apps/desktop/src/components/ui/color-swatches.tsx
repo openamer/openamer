@@ -1,4 +1,3 @@
-// Upstream-Derived: apps/desktop/src/components/ui/color-swatches.tsx @ 84ac69e88 (MIT)
 import { Codicon } from './codicon'
 
 interface ColorSwatchesProps {
@@ -10,8 +9,36 @@ interface ColorSwatchesProps {
   swatchLabel?: (color: string) => string
 }
 
-// Shared swatch grid + clear row used by the profile rail and the project
-// dialog, so color picking looks and behaves identically everywhere.
+/**
+ * A grid of colour dots with a "clear" row underneath.
+ *
+ * The selected dot is marked with a ring rather than a tick so the colour itself
+ * stays fully visible. Both the profile rail and the project dialog render this,
+ * which is why the picking behaviour lives here and not in either of them.
+ */
+
+interface SwatchProps {
+  color: string
+  selected: boolean
+  onPick: (color: string) => void
+  label?: string
+}
+
+function Swatch({ color, selected, onPick, label }: SwatchProps) {
+  const ring = selected ? '0 0 0 2px var(--ui-bg-elevated), 0 0 0 3.5px currentColor' : undefined
+
+  return (
+    <button
+      aria-label={label ?? color}
+      aria-pressed={selected}
+      className="size-5 rounded-full transition-transform hover:scale-110"
+      onClick={() => onPick(color)}
+      style={{ backgroundColor: color, boxShadow: ring, color }}
+      type="button"
+    />
+  )
+}
+
 export function ColorSwatches({
   swatches,
   value,
@@ -23,18 +50,13 @@ export function ColorSwatches({
   return (
     <div>
       <div className="grid grid-cols-6 gap-1.5">
-        {swatches.map(swatch => (
-          <button
-            aria-label={swatchLabel?.(swatch) ?? swatch}
-            className="size-5 rounded-full transition-transform hover:scale-110"
-            key={swatch}
-            onClick={() => onChange(swatch)}
-            style={{
-              backgroundColor: swatch,
-              boxShadow: swatch === value ? '0 0 0 2px var(--ui-bg-elevated), 0 0 0 3.5px currentColor' : undefined,
-              color: swatch
-            }}
-            type="button"
+        {swatches.map(color => (
+          <Swatch
+            color={color}
+            key={color}
+            label={swatchLabel?.(color)}
+            onPick={onChange}
+            selected={color === value}
           />
         ))}
       </div>

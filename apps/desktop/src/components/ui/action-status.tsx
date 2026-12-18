@@ -1,10 +1,16 @@
-// Upstream-Derived: apps/desktop/src/components/ui/action-status.tsx @ f033b7dbf (MIT)
 import type { ReactNode } from 'react'
 
 import { BrandLoader } from '@/components/ui/brand-loader'
 import { Check } from '@/lib/icons'
 
-// idle → saving → done label+icon for action buttons (create / rename / delete…).
+/**
+ * The label-plus-icon pair an action button wears while it runs.
+ *
+ * One component instead of three booleans at every call site: the button says
+ * "Create" at rest, "Creating…" while the request is out, "Created" once it
+ * lands. `idleIcon` lets a caller keep its own leading glyph for the resting
+ * state without duplicating the other two.
+ */
 export function ActionStatus({
   state,
   idle,
@@ -18,10 +24,28 @@ export function ActionStatus({
   done: string
   idleIcon?: ReactNode
 }) {
+  if (state === 'saving') {
+    return (
+      <>
+        <BrandLoader decorative />
+        {busy}
+      </>
+    )
+  }
+
+  if (state === 'done') {
+    return (
+      <>
+        <Check />
+        {done}
+      </>
+    )
+  }
+
   return (
     <>
-      {state === 'saving' ? <BrandLoader decorative /> : state === 'done' ? <Check /> : idleIcon}
-      {state === 'saving' ? busy : state === 'done' ? done : idle}
+      {idleIcon}
+      {idle}
     </>
   )
 }

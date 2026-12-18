@@ -1,4 +1,3 @@
-// Upstream-Derived: apps/desktop/src/components/ui/progress.tsx @ e4b2b7785 (MIT)
 import * as React from 'react'
 
 import { cn } from '@/lib/utils'
@@ -10,9 +9,9 @@ const TRACK_HEIGHT = {
 } as const
 
 export interface ProgressProps extends Omit<React.ComponentProps<'div'>, 'children'> {
-  /** Completion as a 0–1 fraction; clamped. Ignored when `indeterminate`. */
+  /** Completion as a 0-1 fraction; clamped. Ignored when `indeterminate`. */
   value?: number
-  /** No known endpoint — animate instead of showing a fixed width. */
+  /** No known endpoint - animate instead of showing a fixed width. */
   indeterminate?: boolean
   /**
    * Use the continuous sliding animation for the indeterminate state (the pet
@@ -30,13 +29,19 @@ export interface ProgressProps extends Omit<React.ComponentProps<'div'>, 'childr
 }
 
 /**
- * The app's one progress/meter bar: a rounded track with an animated fill. The
- * track owns `role="progressbar"` and its aria values; the fill is width-driven
- * (determinate) or animated (indeterminate). Consumers needing a bespoke look —
- * billing's hatched empty state, tone-mapped or accent fills — override
- * `className` (track) and `fillClassName` while inheriting the structure,
- * sizing, and accessibility.
+ * The one progress bar in the app: a rounded track plus a fill.
+ *
+ * The track is the accessible element - it owns `role="progressbar"` and the aria
+ * values - while the fill only expresses them visually. Two indeterminate looks
+ * exist because one consumer wanted a sliding block rather than a pulse; both
+ * respect reduced motion through CSS.
  */
+
+/** Fraction to whole percent, never outside 0..100. */
+function toPercent(value: number): number {
+  return Math.round(Math.min(1, Math.max(0, value)) * 100)
+}
+
 export function Progress({
   value = 0,
   indeterminate = false,
@@ -49,8 +54,23 @@ export function Progress({
   children,
   ...props
 }: ProgressProps) {
-  const pct = Math.round(Math.min(1, Math.max(0, value)) * 100)
+  const pct = toPercent(value)
   const fillColor = destructive ? 'bg-destructive' : 'bg-primary'
+  const sliding = indeterminate && animated
+
+  const fill = sliding ? (
+    <div className={cn('progress-slide absolute inset-y-0 rounded-full', fillColor, fillClassName)} />
+  ) : (
+    <div
+      className={cn(
+        'relative h-full rounded-full transition-[width] duration-300 ease-out',
+        fillColor,
+        indeterminate && 'w-1/3 animate-pulse',
+        fillClassName
+      )}
+      style={indeterminate ? fillStyle : { width: `${pct}%`, ...fillStyle }}
+    />
+  )
 
   return (
     <div
@@ -63,21 +83,7 @@ export function Progress({
       {...props}
     >
       {children}
-      {indeterminate && animated ? (
-        // Sliding block — width/animation come from `.progress-slide` (styles.css),
-        // which also honors prefers-reduced-motion.
-        <div className={cn('progress-slide absolute inset-y-0 rounded-full', fillColor, fillClassName)} />
-      ) : (
-        <div
-          className={cn(
-            'relative h-full rounded-full transition-[width] duration-300 ease-out',
-            fillColor,
-            indeterminate && 'w-1/3 animate-pulse',
-            fillClassName
-          )}
-          style={indeterminate ? fillStyle : { width: `${pct}%`, ...fillStyle }}
-        />
-      )}
+      {fill}
     </div>
   )
 }
