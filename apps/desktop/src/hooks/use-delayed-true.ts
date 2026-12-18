@@ -1,14 +1,19 @@
-// Upstream-Derived: apps/desktop/src/hooks/use-delayed-true.ts @ 344415892 (MIT)
 import { useEffect, useState } from 'react'
 
+/** Long enough to skip a fast operation, short enough to feel immediate. */
+const DEFAULT_DELAY_MS = 180
+
 /**
- * Returns true only after `active` has stayed true continuously for `delayMs`.
- * Flips back to false the instant `active` goes false. Use it to gate loading
- * skeletons so a fast operation doesn't flash one — the UI just stays blank for
- * the (sub-perceptible) delay window, and the skeleton appears only when a load
- * is genuinely slow.
+ * True only once `active` has stayed true continuously for `delayMs`, and false
+ * again the instant it goes false -- so a gated skeleton disappears with the work
+ * instead of outliving it.
+ *
+ * The delay exists to prevent a one-frame flash: a fast operation leaves the area
+ * blank for a window too short to perceive, and the skeleton shows only when the
+ * load is genuinely slow. Restarting the timer on every change is what
+ * "continuously" means here.
  */
-export function useDelayedTrue(active: boolean, delayMs = 180): boolean {
+export function useDelayedTrue(active: boolean, delayMs = DEFAULT_DELAY_MS): boolean {
   const [shown, setShown] = useState(false)
 
   useEffect(() => {
@@ -18,9 +23,9 @@ export function useDelayedTrue(active: boolean, delayMs = 180): boolean {
       return
     }
 
-    const id = window.setTimeout(() => setShown(true), delayMs)
+    const handle = window.setTimeout(() => setShown(true), delayMs)
 
-    return () => window.clearTimeout(id)
+    return () => window.clearTimeout(handle)
   }, [active, delayMs])
 
   return shown
