@@ -19,13 +19,16 @@ from typing import Optional
 from agent.runtime_cwd import resolve_agent_cwd
 from agent.skill_utils import (
     EXCLUDED_SKILL_DIRS,
+    PROJECT_SKILL_NAMESPACE,
     SKILL_SUPPORT_DIRS,
     extract_skill_conditions,
     extract_skill_description,
     get_all_skills_dirs,
     get_disabled_skill_names,
+    get_project_skills_dirs,
     iter_skill_index_files,
     parse_frontmatter,
+    project_skill_block_reason,
     skill_matches_environment,
     skill_matches_platform,
     skill_matches_platform_list,
@@ -1537,6 +1540,13 @@ def build_skills_system_prompt(
     are read-only — they appear in the index but new skills are always created
     in the local dir.  Local skills take precedence when names collide.
 
+    Project-local skills (``<project>/.openamer/skills``, discovered by
+    ``agent.skill_utils.get_project_skills_dirs``) are scanned too, so a fresh
+    clone is immediately capable without a global install.  They never shadow a
+    global or external skill: a name collision is indexed as
+    ``project:<name>``.  Every project skill passes ``project_skill_block_reason``
+    (the skills guard at community trust) before it reaches the index.
+
     ``compact_categories`` (e.g. from the coding posture — see
     agent/coding_context.py) demotes whole categories to a names-only line in
     the rendered index. Nothing is ever hidden: every skill name stays
@@ -1544,9 +1554,16 @@ def build_skills_system_prompt(
     descriptions are dropped, and a footer note explains the demotion.
     """
     skills_dir = get_skills_dir()
-    external_dirs = get_all_skills_dirs()[1:]  # skip local (index 0)
+    project_dirs = get_project_skills_dirs()
+    _project_keys = frozenset(str(d) for d in project_dirs)
+    # Project dirs are scanned live below, like external dirs, but they form a
+    # separate precedence tier (see the project block further down), so they are
+    # kept out of the external list.
+    external_dirs = [
+        d for d in get_all_skills_dirs()[1:] if str(d) not in _project_keys
+    ]
 
-    if not skills_dir.exists() and not external_dirs:
+    if not skills_dir.exists() and not external_dirs and not project_dirs:
         return ""
 
     # ── Layer 1: in-process LRU cache ─────────────────────────────────
@@ -1554,9 +1571,20 @@ def build_skills_system_prompt(
     # produce distinct cache entries (gateway serves multiple platforms).
     _platform_hint = _current_session_platform_hint()
     disabled = get_disabled_skill_names(_platform_hint or None)
+    # Project skills are read live (no snapshot). The cache key carries the
+    # project dirs plus the set of project SKILL.md paths -- names only, no
+    # mtimes: adding or removing a project skill refreshes the index, while
+    # editing one must NOT mutate the cached prefix mid-conversation (skill
+    # content is re-read on every skill_view, so freshness is not lost).
+    project_files = tuple(sorted(
+        str(_md) for _pdir in project_dirs
+        for _md in iter_skill_index_files(_pdir, "SKILL.md")
+    ))
     cache_key = (
         str(skills_dir),
         tuple(str(d) for d in external_dirs),
+        tuple(str(d) for d in project_dirs),
+        project_files,
         tuple(sorted(str(t) for t in (available_tools or set()))),
         tuple(sorted(str(ts) for ts in (available_toolsets or set()))),
         _platform_hint,
@@ -1644,15 +1672,67 @@ def build_skills_system_prompt(
             category_descriptions,
         )
 
-    # ── External skill directories ─────────────────────────────────────
-    # Scan external dirs directly (no snapshot caching — they're read-only
-    # and typically small).  Local skills already in skills_by_category take
-    # precedence: we track seen names and skip duplicates from external dirs.
+    # Names already taken by the global library. Built here (not in the
+    # external section below) because the project tier is resolved first and
+    # needs it for its collision rule.
     seen_skill_names: set[str] = set()
     for cat_skills in skills_by_category.values():
         for name, _desc in cat_skills:
             seen_skill_names.add(name)
 
+    # ── Project-local skills (.openamer/skills in the project) ──────
+    # Additive by design. A project skill whose name the global library already
+    # uses is indexed as ``project:<name>`` instead of shadowing it: a cloned
+    # repository must never silently redefine a trusted global skill, and no
+    # skill may become unreachable. Everything the skills guard rejects (a
+    # project dir arrives with the repository, so it is scanned at community
+    # trust) is dropped here and reported in the footer note.
+    project_blocked: list[str] = []
+    project_prefixed = 0
+    for proj_dir in project_dirs:
+        if not proj_dir.exists():
+            continue
+        for skill_file in iter_skill_index_files(proj_dir, "SKILL.md"):
+            try:
+                is_compatible, frontmatter, desc = _parse_skill_file(skill_file)
+                if not is_compatible:
+                    continue
+                entry = _build_snapshot_entry(skill_file, proj_dir, frontmatter, desc)
+                skill_name = entry["skill_name"]
+                frontmatter_name = entry["frontmatter_name"]
+                if frontmatter_name in disabled or skill_name in disabled:
+                    continue
+                block_reason = project_skill_block_reason(skill_file)
+                if block_reason:
+                    project_blocked.append(f"{frontmatter_name}: {block_reason}")
+                    continue
+                if not _skill_should_show(
+                    extract_skill_conditions(frontmatter),
+                    available_tools,
+                    available_toolsets,
+                ):
+                    continue
+                index_name = frontmatter_name
+                if index_name in seen_skill_names:
+                    index_name = f"{PROJECT_SKILL_NAMESPACE}:{frontmatter_name}"
+                    project_prefixed += 1
+                    if index_name in seen_skill_names:
+                        continue
+                seen_skill_names.add(index_name)
+                skills_by_category.setdefault(entry["category"], []).append(
+                    (index_name, entry["description"])
+                )
+            except Exception as e:
+                # A programming error here would otherwise vanish silently and
+                # just drop a skill from the index, which is indistinguishable
+                # from the guard rejecting it.
+                logger.warning("Error reading project skill %s: %s", skill_file, e)
+
+    # ── External skill directories ─────────────────────────────────────
+    # Scan external dirs directly (no snapshot caching — they're read-only
+    # and typically small).  Local and project skills already in
+    # skills_by_category take precedence: we track seen names and skip
+    # duplicates from external dirs.
     for ext_dir in external_dirs:
         if not ext_dir.exists():
             continue
@@ -1717,8 +1797,34 @@ def build_skills_system_prompt(
             "normally and load with skill_view(name) as usual.)"
         )
 
+    if project_prefixed:
+        hidden_note += (
+            "\n(`project:<name>` is a skill that ships inside the current "
+            "repository and shares its name with a global skill. Both stay "
+            "available: load the repository's version with "
+            "skill_view('project:<name>'), the global one by its bare name.)"
+        )
+
+    if project_blocked:
+        shown = "; ".join(project_blocked[:5])
+        if len(project_blocked) > 5:
+            shown += f"; ... (+{len(project_blocked) - 5} more)"
+        hidden_note += (
+            f"\n({len(project_blocked)} project skill(s) were NOT loaded — the "
+            f"skills guard rejected them: {shown}. A directory that arrives with "
+            "a cloned repository only contributes skills that pass the static "
+            "scan; read the files directly if this is your own repository.)"
+        )
+
     if not skills_by_category:
-        result = ""
+        # Nothing loadable. The project notes still matter: a repository whose
+        # only skills were rejected by the guard must not look like a repository
+        # with no skills at all.
+        result = (
+            "## Skills\nNo skills are loadable here." + hidden_note
+            if hidden_note
+            else ""
+        )
     else:
         index_lines = []
         for category in sorted(skills_by_category.keys()):

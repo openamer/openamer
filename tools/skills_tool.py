@@ -681,7 +681,13 @@ def _find_all_skills(*, skip_disabled: bool = False) -> List[Dict[str, Any]]:
     signature changes (dir/category mtimes or the disabled-set) and expires
     after a short TTL to bound staleness from in-place SKILL.md edits.
     """
-    from agent.skill_utils import get_external_skills_dirs, iter_skill_index_files
+    from agent.skill_utils import (
+        PROJECT_SKILL_NAMESPACE,
+        get_external_skills_dirs,
+        get_project_skills_dirs,
+        iter_skill_index_files,
+        project_skill_block_reason,
+    )
 
     cache_key = _SKILLS_CACHE_KEY_DISABLED if skip_disabled else _SKILLS_CACHE_KEY_FILTERED
 
@@ -696,7 +702,10 @@ def _find_all_skills(*, skip_disabled: bool = False) -> List[Dict[str, Any]]:
     active_skills_dir = _skills_dir()
     if active_skills_dir.exists():
         dirs_to_scan.append(active_skills_dir)
+    project_dirs = get_project_skills_dirs()
+    dirs_to_scan.extend(project_dirs)
     dirs_to_scan.extend(get_external_skills_dirs())
+    project_dir_keys = {str(d) for d in project_dirs}
 
     signature = _skills_scan_signature(dirs_to_scan, disabled)
     now = time.monotonic()
@@ -718,6 +727,7 @@ def _find_all_skills(*, skip_disabled: bool = False) -> List[Dict[str, Any]]:
     # Scan local dir first, then external dirs (local takes precedence) —
     # dirs_to_scan already resolved above for the signature.
     for scan_dir in dirs_to_scan:
+        _is_project_dir = str(scan_dir) in project_dir_keys
         for skill_md in iter_skill_index_files(scan_dir, "SKILL.md"):
             if any(part in _EXCLUDED_SKILL_DIRS for part in skill_md.parts):
                 continue
@@ -735,6 +745,15 @@ def _find_all_skills(*, skip_disabled: bool = False) -> List[Dict[str, Any]]:
                     continue
 
                 name = frontmatter.get("name", skill_dir.name)[:MAX_NAME_LENGTH]
+                if _is_project_dir:
+                    # Same policy as the prompt index: a skill the guard rejects
+                    # is never listed, and a project skill whose name the global
+                    # library already uses is exposed as project:<name> rather
+                    # than silently dropped or silently shadowing.
+                    if project_skill_block_reason(skill_md):
+                        continue
+                    if name in seen_names:
+                        name = f"{PROJECT_SKILL_NAMESPACE}:{name}"
                 if name in seen_names:
                     continue
                 if name in disabled:
@@ -996,10 +1015,32 @@ def skill_view(
             )
 
         local_category_name: str | None = None
+        # ── project: prefix (skills that ship inside this repository) ──
+        # Reserved namespace, handled before the plugin registry is consulted.
+        # It exists so a project skill whose name the global library also uses
+        # stays individually loadable instead of making the bare name ambiguous.
+        from agent.skill_utils import strip_project_namespace
+
+        project_only, project_bare = strip_project_namespace(name)
+        if project_only:
+            if not project_bare:
+                return json.dumps(
+                    {
+                        "success": False,
+                        "error": (
+                            f"'{name}' is missing a skill name after the "
+                            "reserved 'project:' prefix."
+                        ),
+                        "hint": "Use skill_view('project:<skill-name>').",
+                    },
+                    ensure_ascii=False,
+                )
+            name = project_bare
+
         # ── Qualified name dispatch (plugin skills) ──────────────────
         # Names containing ':' are routed to the plugin skill registry.
         # Bare names fall through to the existing flat-tree scan below.
-        if ":" in name:
+        if ":" in name and not project_only:
             from agent.skill_utils import is_valid_namespace, parse_qualified_name
             from openamer_cli.plugins import discover_plugins, get_plugin_manager
 
@@ -1063,7 +1104,11 @@ def skill_view(
             if bare:
                 local_category_name = f"{namespace}/{bare}"
 
-        from agent.skill_utils import get_external_skills_dirs
+        from agent.skill_utils import (
+            get_external_skills_dirs,
+            get_project_skills_dirs,
+            project_skill_block_reason,
+        )
 
         # The categorized fall-through form (namespace/bare) joins onto each
         # search dir too; re-validate it since `bare` is not namespace-checked.
@@ -1082,9 +1127,18 @@ def skill_view(
         # Build list of all skill directories to search
         all_dirs = []
         active_skills_dir = _skills_dir()
-        if active_skills_dir.exists():
-            all_dirs.append(active_skills_dir)
-        all_dirs.extend(get_external_skills_dirs())
+        project_dirs = get_project_skills_dirs()
+        _project_dir_keys = frozenset(str(d) for d in project_dirs)
+        if project_only:
+            # A 'project:<name>' lookup is confined to the project tier. That is
+            # precisely what makes a colliding name resolvable instead of
+            # ambiguous, and it cannot be used to reach the global library.
+            all_dirs.extend(project_dirs)
+        else:
+            if active_skills_dir.exists():
+                all_dirs.append(active_skills_dir)
+            all_dirs.extend(project_dirs)
+            all_dirs.extend(get_external_skills_dirs())
 
         if not all_dirs:
             return json.dumps(
@@ -1106,7 +1160,8 @@ def skill_view(
         # loaded the other) so we surface it loudly instead of guessing.
         from agent.skill_utils import iter_skill_index_files
 
-        candidates: List[Tuple[Optional[Path], Path]] = []  # (skill_dir, skill_md)
+        # (skill_dir, skill_md, is_project_tier)
+        candidates: List[Tuple[Optional[Path], Path, bool]] = []
         seen_md: set = set()
 
         def _record(sd: Optional[Path], smd: Path) -> None:
@@ -1117,9 +1172,10 @@ def skill_view(
             if key in seen_md:
                 return
             seen_md.add(key)
-            candidates.append((sd, smd))
+            candidates.append((sd, smd, _in_project_tier))
 
         for search_dir in all_dirs:
+            _in_project_tier = str(search_dir) in _project_dir_keys
             # Strategy 1: direct path (e.g., "mlops/axolotl" or bare "axolotl"
             # at the top of the dir).
             direct_path = search_dir / name
@@ -1180,7 +1236,18 @@ def skill_view(
                     _record(None, found_md)
 
         if len(candidates) > 1:
-            paths = [str(smd) for _, smd in candidates]
+            # A project skill may never make a trusted skill unloadable. When the
+            # only conflict is "global name vs project copy of the same name",
+            # the bare name keeps meaning the trusted skill and the project copy
+            # stays reachable as `project:<name>` (which the prompt index
+            # advertises). Every other collision keeps the loud refusal below —
+            # silent shadowing between trusted roots is a real bug class.
+            _non_project = [c for c in candidates if not c[2]]
+            if not project_only and _non_project and len(_non_project) < len(candidates):
+                candidates = _non_project
+
+        if len(candidates) > 1:
+            paths = [str(smd) for _, smd, _p in candidates]
             logging.getLogger(__name__).warning(
                 "Skill name collision for '%s': %d candidates — %s",
                 name, len(candidates), "; ".join(paths),
@@ -1190,8 +1257,10 @@ def skill_view(
                     "success": False,
                     "error": (
                         f"Ambiguous skill name '{name}': {len(candidates)} skills "
-                        "match across your local skills dir and external_dirs. "
-                        "Refusing to guess — load one explicitly by its categorized path."
+                        "match across your local skills dir, project dirs and "
+                        "external_dirs. Refusing to guess — load one explicitly "
+                        "by its categorized path, or prefix a project copy with "
+                        "'project:'."
                     ),
                     "matches": paths,
                     "hint": (
@@ -1204,7 +1273,7 @@ def skill_view(
             )
 
         if candidates:
-            skill_dir, skill_md = candidates[0]
+            skill_dir, skill_md, _is_project = candidates[0]
 
         if not skill_md or not skill_md.exists():
             available = [s["name"] for s in _sort_skills(_find_all_skills())[:20]]
@@ -1217,6 +1286,37 @@ def skill_view(
                 },
                 ensure_ascii=False,
             )
+
+        # ── Project-skill security gate ───────────────────────
+        # A project directory arrives with whatever repository was cloned, so
+        # the static skills guard runs at community trust before any content
+        # reaches the model. Same verdict as the prompt index: a rejected skill
+        # is never served.
+        for _project_dir in project_dirs:
+            try:
+                skill_md.resolve().relative_to(_project_dir.resolve())
+            except (ValueError, OSError):
+                continue
+            _block_reason = project_skill_block_reason(skill_md)
+            if _block_reason:
+                return json.dumps(
+                    {
+                        "success": False,
+                        "error": (
+                            f"Skill '{name}' ships inside this project, but the "
+                            f"skills guard rejected it: {_block_reason}"
+                        ),
+                        "path": str(skill_md),
+                        "hint": (
+                            "Project skills are scanned at community trust "
+                            "because the directory arrives with the repository. "
+                            "Read the file directly, or remove the flagged "
+                            "content and load it again."
+                        ),
+                    },
+                    ensure_ascii=False,
+                )
+            break
 
         # Read the file once — reused for platform check and main content below
         try:
@@ -1235,7 +1335,11 @@ def skill_view(
         _outside_skills_dir = True
         _trusted_dirs = [active_skills_dir.resolve()]
         try:
-            _trusted_dirs.extend(d.resolve() for d in all_dirs[1:])
+            # Every search root is trusted enough to skip the "outside the
+            # skills dir" warning (project dirs are screened separately, right
+            # below, by the skills guard). Listed in full rather than via
+            # all_dirs[1:] so a project-only lookup cannot drop its own root.
+            _trusted_dirs.extend(d.resolve() for d in all_dirs)
         except Exception:
             pass
         for _td in _trusted_dirs:
