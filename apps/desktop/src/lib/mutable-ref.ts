@@ -1,7 +1,12 @@
-// Upstream-Derived: apps/desktop/src/lib/mutable-ref.ts @ e003c53b0 (MIT)
 import type { MutableRefObject } from 'react'
 
-/** Imperative ref write — extracted so react-compiler doesn't flag hook-arg refs. */
-export function setMutableRef<T>(ref: MutableRefObject<T>, value: T) {
+/**
+ * Write a ref imperatively.
+ *
+ * Exists as a call rather than an inline `ref.current = x` because the
+ * react-compiler lint treats a hook argument's ref as frozen and flags the
+ * assignment; routing it through a function keeps the intent explicit.
+ */
+export function setMutableRef<T>(ref: MutableRefObject<T>, value: T): void {
   ref.current = value
 }

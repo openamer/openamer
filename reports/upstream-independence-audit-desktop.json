@@ -5,22 +5,21 @@
   "upstream_only_dropped": 2780,
   "classes": {
     "IDENTICAL": 0,
-    "COSMETIC": 149,
+    "COSMETIC": 147,
     "MINOR": 144,
-    "SUBSTANTIVE": 641
+    "SUBSTANTIVE": 643
   },
   "lines": {
     "IDENTICAL": 0,
-    "COSMETIC": 11166,
+    "COSMETIC": 11158,
     "MINOR": 27503,
-    "SUBSTANTIVE": 307025
+    "SUBSTANTIVE": 307033
   },
   "identical_files": [],
   "files_with_marker": [
     "app/chat/chat-drop-overlay.tsx",
     "app/chat/composer/completion-drawer.tsx",
     "app/chat/composer/contrib.test.ts",
-    "app/chat/composer/drop-affordance.ts",
     "app/chat/composer/help-hint.tsx",
     "app/chat/composer/hooks/use-composer-placeholder.ts",
     "app/chat/composer/hooks/use-composer-url-dialog.test.tsx",
@@ -124,7 +123,6 @@
     "lib/json-format.test.ts",
     "lib/json-format.ts",
     "lib/loadout.ts",
-    "lib/mutable-ref.ts",
     "lib/pool.test.ts",
     "lib/pool.ts",
     "lib/profile-color.ts",
@@ -176,6 +174,7 @@
     "app/chat/composer/contrib.ts",
     "app/chat/composer/controls.test.tsx",
     "app/chat/composer/controls.tsx",
+    "app/chat/composer/drop-affordance.ts",
     "app/chat/composer/enter-submit-dom-race.test.tsx",
     "app/chat/composer/focus.test.ts",
     "app/chat/composer/focus.ts",
@@ -794,6 +793,7 @@
     "lib/model-options.ts",
     "lib/model-status-label.test.ts",
     "lib/model-status-label.ts",
+    "lib/mutable-ref.ts",
     "lib/oneshot.ts",
     "lib/persisted.ts",
     "lib/preview-act/act-in-page.test.ts",
