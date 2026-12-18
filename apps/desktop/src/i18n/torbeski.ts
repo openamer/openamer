@@ -45,7 +45,7 @@ export const torbeski = defineLocale({
     update: 'Ažuriraj',
     on: 'Uključeno',
     off: 'Isključeno',
-    tryHint: term => `Обиди се „${term}”`,
+    tryHint: term => `Обиди се „${term}”`
   },
   fileMenu: {
     revealFinder: 'Prikaži u Finderu',
@@ -60,7 +60,7 @@ export const torbeski = defineLocale({
     renameLabel: 'Ново име',
     deleteTitle: name => `Избриши ${name}?`,
     deleteBody: 'Ќе се премести во Кошчето — можеш да го вратиш од таму.',
-    pathCopied: 'Патеката е копирана',
+    pathCopied: 'Патеката е копирана'
   },
   keybinds: {
     actions: {
@@ -140,7 +140,7 @@ export const torbeski = defineLocale({
       'profile.switch.6': 'Kthehu në profilin 6',
       'profile.switch.7': 'Kthehu në profilin 7',
       'profile.switch.8': 'Kthehu në profilin 8',
-      'profile.switch.9': 'Kthehu në profilin 9',
+      'profile.switch.9': 'Kthehu në profilin 9'
     },
     title: 'Кратенки на тастатура',
     search: 'Пребарај кратенки…',
@@ -156,8 +156,8 @@ export const torbeski = defineLocale({
       profiles: 'Profili',
       session: 'Seja',
       navigation: 'Navigacija',
-      view: 'Pogled',
-    },
+      view: 'Pogled'
+    }
   },
   language: {
     label: 'Jezik',
@@ -166,7 +166,7 @@ export const torbeski = defineLocale({
     saveError: 'Ažuriranje jezika nije uspelo',
     switchTo: 'Promeni jezik',
     searchPlaceholder: 'Pretraži jezike…',
-    noResults: 'Nema pronađenih jezika',
+    noResults: 'Nema pronađenih jezika'
   },
   settings: {
     closeSettings: 'Zatvori podešavanja',
@@ -191,11 +191,12 @@ export const torbeski = defineLocale({
       notifications: 'Obaveštenja',
       plugins: 'Dodaci',
       gateway: 'Порта',
-      mcp: 'MCP',
+      mcp: 'MCP'
     },
     plugins: {
       title: 'Desktop dodaci',
-      blurb: 'UI ekstenzije učitane u ovu aplikaciju — uključene u build ili smestene u folder desktop-plugins (uključujući one koje OpenAmer piše). Onemogućavanje odmah uklanja dodatak i ostaje aktivan nakon restartova.',
+      blurb:
+        'UI ekstenzije učitane u ovu aplikaciju — uključene u build ili smestene u folder desktop-plugins (uključujući one koje OpenAmer piše). Onemogućavanje odmah uklanja dodatak i ostaje aktivan nakon restartova.',
       openFolder: 'Otvori folder dodataka',
       rescan: 'Ponovo skeniraj',
       reveal: 'Prikaži u menadžeru fajlova',
@@ -206,51 +207,53 @@ export const torbeski = defineLocale({
       kinds: {
         bundled: 'во пакет',
         disk: 'на диск',
-        runtime: 'извршување',
+        runtime: 'извршување'
       },
       count: n => `${n} instaluar`,
-      manage: 'Управувај со додатоци за агент',
+      manage: 'Управувај со додатоци за агент'
     },
     notifications: {
       title: 'Известувања',
-      intro: 'Нативни десктоп известувања, одделни од известувањата во апликацијата. Овие се локални за уредот — секој компјутер ги чува своите поставки.',
+      intro:
+        'Нативни десктоп известувања, одделни од известувањата во апликацијата. Овие се локални за уредот — секој компјутер ги чува своите поставки.',
       enableAll: 'Овозможи известувања',
       enableAllDesc: 'Главен прекинувач. Исклучете го за да ги замолчите сите известувања подолу.',
       focusedHint: 'Известувањата за завршување се активираат само додека OpenAmer е во позадина.',
       kinds: {
         approval: {
           label: 'Потребно одобрување',
-          description: 'Една команда чека да ја одобрите или одбиете.',
+          description: 'Една команда чека да ја одобрите или одбиете.'
         },
         input: {
           label: 'Потребен внес',
-          description: 'OpenAmer постави прашање или му треба лозинка или тајна.',
+          description: 'OpenAmer постави прашање или му треба лозинка или тајна.'
         },
         turnDone: {
           label: 'Одговорот е готов',
-          description: 'Еден круг заврши додека OpenAmer беше во позадина.',
+          description: 'Еден круг заврши додека OpenAmer беше во позадина.'
         },
         turnError: {
           label: 'Кругот не успеа',
-          description: 'Еден круг заврши со грешка.',
+          description: 'Еден круг заврши со грешка.'
         },
         backgroundDone: {
           label: 'Задачата во позадина заврши',
-          description: 'Një komandë terminali në sfond u përfundua.',
+          description: 'Një komandë terminali në sfond u përfundua.'
         },
         credits: {
           label: 'Alerta kredish',
-          description: 'Qasja kredish është pauzuar ose ripërtëruar.',
-        },
+          description: 'Qasja kredish është pauzuar ose ripërtëruar.'
+        }
       },
       test: 'Dërgo njoftim testimi',
       testTitle: 'OpenAmer',
       testBody: 'Njoftimet funksionojnë.',
-      testSent: 'Testi u dërgua. Nëse nuk shfaqet asgjë, kontrolloni lejet e njoftimeve të OS-së dhe Fokusin/Jo Nderprerë.',
+      testSent:
+        'Testi u dërgua. Nëse nuk shfaqet asgjë, kontrolloni lejet e njoftimeve të OS-së dhe Fokusin/Jo Nderprerë.',
       testUnsupported: 'Ky sistem nuk mbështet njoftime native.',
       completionSoundTitle: 'Tingulli i Përfundimit',
       completionSoundDesc: 'Luaj kur rruga e agentit përfundon. Zgjidhni një parazgjedhje dhe parashikoni këtu.',
-      completionSoundPreview: 'Parashiko',
+      completionSoundPreview: 'Parashiko'
     },
     searchPlaceholder: {
       config: 'Пребарај поставки...',
@@ -258,25 +261,26 @@ export const torbeski = defineLocale({
       keys: 'Пребарај API клучеви...',
       mcp: 'Пребарај MCP сервери...',
       sessions: 'Пребарај архивирани сесии...',
-      about: 'Rreth OpenAmer Desktop',
+      about: 'Rreth OpenAmer Desktop'
     },
     modeOptions: {
       light: {
         label: 'Светло',
-        description: 'Светли површини на работниот сто',
+        description: 'Светли површини на работниот сто'
       },
       dark: {
         label: 'Тамно',
-        description: 'Работен простор со слаб отсјај',
+        description: 'Работен простор со слаб отсјај'
       },
       system: {
         label: 'Систем',
-        description: 'Следи изглед на ОС',
-      },
+        description: 'Следи изглед на ОС'
+      }
     },
     appearance: {
       title: 'Изглед',
-      intro: 'Овие се само десктоп поставки за приказ. Режимот ја контролира осветленоста; темата ја контролира палетата на акценти и стилот на површината за разговор.',
+      intro:
+        'Овие се само десктоп поставки за приказ. Режимот ја контролира осветленоста; темата ја контролира палетата на акценти и стилот на површината за разговор.',
       colorMode: 'Режим на боја',
       colorModeDesc: 'Избери фиксен режим или остави OpenAmer да го следи подесувањето на системот.',
       toolViewTitle: 'Приказ на повикување алатки',
@@ -287,8 +291,10 @@ export const torbeski = defineLocale({
       importedBadge: 'Увезено',
       pet: {
         title: 'Миленик',
-        intro: 'Усини анимирана petdex маскота што лебди над апликацијата и реагира на тоа што го прави OpenAmer — трча додека се извршуваат алатките, слави при успех, се лути при грешки.',
-        restartHint: 'Милениците бараат брзо рестартирање — апликацијата што работи е стартувана пред да се додаде оваа функција. Излези и отвори OpenAmer повторно, па врати се тука.',
+        intro:
+          'Усини анимирана petdex маскота што лебди над апликацијата и реагира на тоа што го прави OpenAmer — трча додека се извршуваат алатките, слави при успех, се лути при грешки.',
+        restartHint:
+          'Милениците бараат брзо рестартирање — апликацијата што работи е стартувана пред да се додаде оваа функција. Излези и отвори OpenAmer повторно, па врати се тука.',
         on: 'Вклучено',
         off: 'Исклучено',
         scaleTitle: 'Големина',
@@ -320,13 +326,15 @@ export const torbeski = defineLocale({
         exportFailed: slug => `Не можеше да се извезе ${slug}`,
         noneAvailable: 'Нема достапни миленичиња за вклучување во моментов.',
         turnOnFailed: 'Не можеше да се вклучи миленичето.',
-        turnOffFailed: 'Не можеше да се исклучи миленичето.',
+        turnOffFailed: 'Не можеше да се исклучи миленичето.'
       },
-      uiScaleDesc: (percent: number) => `Shkallon tekstin dhe kontrollët në të gjithë aplikacionin. Cmd/Ctrl me +, - dhe 0 funksionon gjithashtu. Aktuale: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `Shkallon tekstin dhe kontrollët në të gjithë aplikacionin. Cmd/Ctrl me +, - dhe 0 funksionon gjithashtu. Aktuale: ${percent}%.`,
       backdropTitle: 'Prapavija e Chat',
       backdropDesc: 'Imazhi i statujës të hollë mbrapa bisedës.',
       embedsTitle: 'Inkorporimet Brendës',
-      embedsDesc: 'Parashikimet e pasura ngrohen nga faqet e tretta (YouTube, X, …). Pyet tregon një vendndodhës deri sa ti lejo secilën; Gjithmonë i ngarkon automatikisht; Çaktivizo ruan lidhjet e thjeshta.',
+      embedsDesc:
+        'Parashikimet e pasura ngrohen nga faqet e tretta (YouTube, X, …). Pyet tregon një vendndodhës deri sa ti lejo secilën; Gjithmonë i ngarkon automatikisht; Çaktivizo ruan lidhjet e thjeshta.',
       embedsAsk: 'Pyet',
       embedsAlways: 'Секогаш',
       embedsOff: 'Исклучено',
@@ -339,13 +347,14 @@ export const torbeski = defineLocale({
       themeDesc: 'Само десктоп палети. Избраниот режим се применува одозгора.',
       themeProfileNote: profile => `Зачувано за профилот ${profile} — секој профил ја чува својата тема.`,
       installTitle: 'Инсталирај од VS Code',
-      installDesc: 'Залепи ID на екстензија од Marketplace (на пр. dracula-theme.theme-dracula) за да ја конвертираш нејзината тема во десктоп палета.',
+      installDesc:
+        'Залепи ID на екстензија од Marketplace (на пр. dracula-theme.theme-dracula) за да ја конвертираш нејзината тема во десктоп палета.',
       installPlaceholder: 'издавач.додаток',
       installButton: 'Инсталирај',
       installing: 'Инсталирање…',
       installError: 'Не можеше да се инсталира таа тема.',
       installed: name => `Инсталирано „${name}“.`,
-      removeTheme: 'Отстрани тема',
+      removeTheme: 'Отстрани тема'
     },
     credentials: {
       remove: 'Отстрани',
@@ -355,7 +364,7 @@ export const torbeski = defineLocale({
       optional: 'Опционално',
       enterValueFirst: 'Внеси вредност прво.',
       couldNotSave: 'Не можеше да се зачува акредитивот.',
-      pasteLabelKey: label => `Залепи ${label} клуч`,
+      pasteLabelKey: label => `Залепи ${label} клуч`
     },
     envActions: {
       credentialActions: 'Дејства со акредитиви',
@@ -366,7 +375,7 @@ export const torbeski = defineLocale({
       replace: 'Замени',
       set: 'Постави',
       clear: 'Исчисти',
-      actionsFor: label => `Активности за ${label}`,
+      actionsFor: label => `Активности за ${label}`
     },
     gateway: {
       loading: 'Се вчитуваат поставките за гејтвеј...',
@@ -374,7 +383,8 @@ export const torbeski = defineLocale({
       unavailableDesc: 'Десктопскиот IPC мост не ги изложува поставките за гејтвеј.',
       title: 'Поврзување со гејтвеј',
       envOverride: 'надјавување од env',
-      intro: 'OpenAmer Desktop по стандард стартува свој локален гејтвеј. Користи далечински гејтвеј кога сакаш оваа апликација да управува со веќе активен OpenAmer бекенд на друга машина или зад доверлив прокси. Избери профил подолу за да му дадеш свој далечински хост.',
+      intro:
+        'OpenAmer Desktop по стандард стартува свој локален гејтвеј. Користи далечински гејтвеј кога сакаш оваа апликација да управува со веќе активен OpenAmer бекенд на друга машина или зад доверлив прокси. Избери профил подолу за да му дадеш свој далечински хост.',
       appliesTo: 'Се однесува на',
       allProfiles: 'Сите профили',
       defaultConnection: 'Стандардна врска за секој профил што нема сопствено надјавување.',
@@ -398,24 +408,31 @@ export const torbeski = defineLocale({
       sshButtonsHint: 'Зачувај важи за следното стартување. Поврзи се поврзува повторно сега.',
       sshIncompleteHost: 'Внеси SSH хост пред да се поврзеш.',
       sshErrUnreachable: 'Не можев да стигнам до тој хост преку SSH. Провери го хостот, портата и мрежата.',
-      sshErrAuth: 'SSH автентикацијата не успеа. Вчитај го твојот клуч во ssh-agent (ssh-add) или постави IdentityFile во ~/.ssh/config — OpenAmer го извршува ssh неинтерактивно.',
-      sshErrHostKey: 'Клучот на домаќинот се ПРОМЕНИ од последното поврзување. Провери дали ова е очекувано, потоа изврши ssh-keygen -R <host> и поврзи се повторно.',
-      sshErrNotInstalled: 'OpenAmer не е инсталиран на оддалечениот домаќин. Инсталирај го таму (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) или постави ја патеката до OpenAmer.',
-      sshErrPlatform: 'Неподдржана оддалечена платформа. Режимот OpenAmer Desktop SSH поддржува Linux, macOS и Windows оддалечени домаќини.',
+      sshErrAuth:
+        'SSH автентикацијата не успеа. Вчитај го твојот клуч во ssh-agent (ssh-add) или постави IdentityFile во ~/.ssh/config — OpenAmer го извршува ssh неинтерактивно.',
+      sshErrHostKey:
+        'Клучот на домаќинот се ПРОМЕНИ од последното поврзување. Провери дали ова е очекувано, потоа изврши ssh-keygen -R <host> и поврзи се повторно.',
+      sshErrNotInstalled:
+        'OpenAmer не е инсталиран на оддалечениот домаќин. Инсталирај го таму (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) или постави ја патеката до OpenAmer.',
+      sshErrPlatform:
+        'Неподдржана оддалечена платформа. Режимот OpenAmer Desktop SSH поддржува Linux, macOS и Windows оддалечени домаќини.',
       sshErrTimeout: 'SSH врската истече. Домаќинот можеби е недостапен или спие.',
       sshErrUpdateRequired: 'Ажурирај го OpenAmer на оддалечениот домаќин пред да се поврзеш со Desktop SSH.',
       sshErrUnknown: 'SSH врската не успеа.',
-      profileConnection: profile => `Поврзувањето се користи само кога „${profile}“ е активен профил. Избери 'Користи стандарден гејтвеј' за да го отстраниш пребришувањето.`,
+      profileConnection: profile =>
+        `Поврзувањето се користи само кога „${profile}“ е активен профил. Избери 'Користи стандарден гејтвеј' за да го отстраниш пребришувањето.`,
       envOverrideTitle: 'Променливите на околината ја контролираат оваа десктоп сесија.',
-      envOverrideDesc: 'Исчисти ги OPENAMER_DESKTOP_REMOTE_URL и OPENAMER_DESKTOP_REMOTE_TOKEN за да ги користиш зачуваните поставки подолу.',
+      envOverrideDesc:
+        'Исчисти ги OPENAMER_DESKTOP_REMOTE_URL и OPENAMER_DESKTOP_REMOTE_TOKEN за да ги користиш зачуваните поставки подолу.',
       modeTitle: 'Режим на поврзување',
       localTitle: 'Локален гејтвеј',
       localDesc: 'Започни приватен OpenAmer бекенд на localhost. Ова е стандардното и работи офлајн.',
       inheritTitle: 'Користи стандарден гејтвеј',
-      inheritDesc: "Отстрани го пребришувањето на овој профил и користи го стандардното поврзување.",
+      inheritDesc: 'Отстрани го пребришувањето на овој профил и користи го стандардното поврзување.',
       remoteTitle: 'Ремотен гејтвеј',
       remoteDesc: 'Поврзи ја оваа десктоп лупка со ремотен OpenAmer бекенд.',
-      remoteAuthHint: 'Хостираните премини користат OAuth или корисничко име и лозинка; самостојно хостираните можат да користат сесиски токен.',
+      remoteAuthHint:
+        'Хостираните премини користат OAuth или корисничко име и лозинка; самостојно хостираните можат да користат сесиски токен.',
       cloudTitle: 'OpenAmer Облак',
       cloudDesc: 'Најави се еднаш на OpenAmer Облак и избери од агентите на твојата сметка — без лепење URL.',
       cloudSignInTitle: 'OpenAmer Облак',
@@ -432,7 +449,7 @@ export const torbeski = defineLocale({
       cloudNoAgents: {
         before: 'Не се најдени агенти на оваа сметка. Создај еден во ',
         linkText: 'порталот OpenAmer',
-        after: ', па освежи.',
+        after: ', па освежи.'
       },
       cloudRefresh: 'Освежи',
       cloudConnect: 'Поврзи',
@@ -448,20 +465,26 @@ export const torbeski = defineLocale({
       cloudAgentProvisioning: 'Се подготвува…',
       cloudStatusLabel: status => `Состојба: ${status}`,
       remoteUrlTitle: 'Оддалечена URL',
-      remoteUrlDesc: 'Основна URL за заднинскиот сервис на оддалечената контролна табла. Поддржани се префикси на патеката, на пример /openamer.',
+      remoteUrlDesc:
+        'Основна URL за заднинскиот сервис на оддалечената контролна табла. Поддржани се префикси на патеката, на пример /openamer.',
       probing: 'Се проверува како овој премин го потврдува идентитетот…',
-      probeError: 'Сѐ уште не може да се пристапи до овој премин. Проверете ја URL — начинот на потврдување идентитет ќе се појави штом одговори.',
+      probeError:
+        'Сѐ уште не може да се пристапи до овој премин. Проверете ја URL — начинот на потврдување идентитет ќе се појави штом одговори.',
       signedIn: 'Најавени сте',
       signIn: 'Најави се',
       signOut: 'Одјави се',
       signInWith: provider => `Најави се со ${provider}`,
       authTitle: 'Потврда на идентитет',
-      authSignedInPassword: 'Овој пристапен јазол користи корисничко име и лозинка. Најавени сте; сесијата се обновува автоматски.',
+      authSignedInPassword:
+        'Овој пристапен јазол користи корисничко име и лозинка. Најавени сте; сесијата се обновува автоматски.',
       authSignedInOauth: 'Овој пристапен јазол користи OAuth. Најавени сте; сесијата се обновува автоматски.',
-      authNeedsPassword: 'Овој пристапен јазол користи корисничко име и лозинка. Најавете се за да ја овластите оваа десктоп-апликација.',
-      authNeedsOauth: provider => `Овој пристапен јазол користи OAuth. Најавете се со ${provider} за да ја овластите оваа десктоп-апликација.`,
+      authNeedsPassword:
+        'Овој пристапен јазол користи корисничко име и лозинка. Најавете се за да ја овластите оваа десктоп-апликација.',
+      authNeedsOauth: provider =>
+        `Овој пристапен јазол користи OAuth. Најавете се со ${provider} за да ја овластите оваа десктоп-апликација.`,
       tokenTitle: 'Токен за сесија',
-      tokenDesc: 'Токенот за сесија на контролната табла што се користи за пристап преку REST и веб-сокет. Оставете празно за да го задржите зачуваниот токен.',
+      tokenDesc:
+        'Токенот за сесија на контролната табла што се користи за пристап преку REST и веб-сокет. Оставете празно за да го задржите зачуваниот токен.',
       existingToken: value => `Постоечки токен ${value}`,
       savedToken: 'зачуван',
       pasteSessionToken: 'Залепи токен за сесија',
@@ -469,7 +492,8 @@ export const torbeski = defineLocale({
       saveForRestart: 'Зачувај за следното рестартирање',
       saveAndReconnect: 'Зачувај и поврзи се пак',
       diagnostics: 'Дијагностика',
-      diagnosticsDesc: 'Прикажи го десктоп.лог во управувачот со датотеки — корисно кога мрежната порта не се стартува.',
+      diagnosticsDesc:
+        'Прикажи го десктоп.лог во управувачот со датотеки — корисно кога мрежната порта не се стартува.',
       openLogs: 'Отвори дневници',
       incompleteTitle: 'Оддалечената мрежна порта не е целосно поставена',
       incompleteSignIn: 'Внеси оддалечена URL-адреса и најави се пред да префрлиш на оддалечено.',
@@ -479,7 +503,8 @@ export const torbeski = defineLocale({
       enterUrlFirst: 'Прво внеси оддалечена URL-адреса.',
       restartingTitle: 'Поврзувањето со мрежниот премин се рестартира',
       savedTitle: 'Поставките за мрежниот премин се зачувани',
-      restartingMessage: 'OpenAmer за компјутер ќе се поврзе повторно со зачуваните поставки — командната обвивка останува отворена.',
+      restartingMessage:
+        'OpenAmer за компјутер ќе се поврзе повторно со зачуваните поставки — командната обвивка останува отворена.',
       savedMessage: 'Зачувано за следното рестартирање.',
       connectedTo: (baseUrl, version) => `Поврзано со ${baseUrl}${version ? ` · OpenAmer ${version}` : ''}`,
       reachableTitle: 'Далечниот мрежен премин е достапен',
@@ -492,10 +517,12 @@ export const torbeski = defineLocale({
       applyFailed: 'Не може да се применат поставките за мрежниот премин',
       saveFailed: 'Не може да се зачуваат поставките за мрежниот премин',
       sshTitle: 'Поврзи се преку SSH',
-      sshDesc: 'OpenAmer се стартува на оддалечениот сервер преку SSH и се поврзува со оваа апликација преку тунел — не треба ништо сами да стартувате или јавно да изложувате. Потребен е исправен SSH пристап до серверот со клуч.',
-      sshTrustHint: 'Првиот добиен клуч на серверот се прифаќа и се зачувува; при подоцнежна промена, поврзувањето се блокира.',
+      sshDesc:
+        'OpenAmer се стартува на оддалечениот сервер преку SSH и се поврзува со оваа апликација преку тунел — не треба ништо сами да стартувате или јавно да изложувате. Потребен е исправен SSH пристап до серверот со клуч.',
+      sshTrustHint:
+        'Првиот добиен клуч на серверот се прифаќа и се зачувува; при подоцнежна промена, поврзувањето се блокира.',
       sshHostTitle: 'Сервер',
-      sshReachable: (host, platform) => `Достапен: ${host} (${platform}) — пронајден е OpenAmer`,
+      sshReachable: (host, platform) => `Достапен: ${host} (${platform}) — пронајден е OpenAmer`
     },
     about: {
       never: 'никогаш',
@@ -506,23 +533,24 @@ export const torbeski = defineLocale({
       updates: 'Ажурирања',
       checkNow: 'Провери сега',
       checking: 'Проверување…',
-      seeWhatsNew: "Види што е ново",
+      seeWhatsNew: 'Види што е ново',
       updateNow: 'Ажурирај сега',
       releaseNotes: 'Белешки за изданието',
-      onLatest: "Ја користите најновата верзија.",
+      onLatest: 'Ја користите најновата верзија.',
       installing: 'Моментум се инсталира ажурирање.',
-      cantUpdate: "Оваа верзија не може да се ажурира сама од внатре во апликацијата.",
-      cantReach: "Не можевме да се поврземе со серверот за ажурирање.",
+      cantUpdate: 'Оваа верзија не може да се ажурира сама од внатре во апликацијата.',
+      cantReach: 'Не можевме да се поврземе со серверот за ажурирање.',
       tapCheck: 'Притисни "Провери сега" за да бараш ажурирања.',
       updateReady: count => `Ново ажурирање е спремно (вклучени се ${count} измен${count === 1 ? '' : 's'}).`,
       lastChecked: age => `Последно проверено ${age}`,
       justNowSuffix: ' · пред мало',
       automaticUpdates: 'Автоматски ажурирања',
-      automaticUpdatesDesc: 'OpenAmer автоматски проверува за ажурирања во позадина и те известува кога едното е подготвено.',
+      automaticUpdatesDesc:
+        'OpenAmer автоматски проверува за ажурирања во позадина и те известува кога едното е подготвено.',
       branchCommit: (branch, commit) => `Гранка ${branch} · Комит ${commit}`,
       minAgo: count => `пред ${count} минути`,
       hoursAgo: count => `пред ${count} часа`,
-      daysAgo: count => `пред ${count} дена`,
+      daysAgo: count => `пред ${count} дена`
     },
     config: {
       none: 'Нема',
@@ -538,12 +566,13 @@ export const torbeski = defineLocale({
       imported: 'Конфигурацијата е увезена',
       invalidJson: 'Невалиден JSON на конфигурацијата',
       keepAwakeTitle: 'Држи го компјутерот буден',
-      keepAwakeDesc: 'Спречи го овој компјутер да заспие за да продолжат долгите или ноќните извршувања. Екранот сепак може да се затемни.',
+      keepAwakeDesc:
+        'Спречи го овој компјутер да заспие за да продолжат долгите или ноќните извршувања. Екранот сепак може да се затемни.'
     },
     keys: {
       loading: 'Се вчитуваат API клучеви и акредитиви...',
       failedLoad: 'API клучевите не успеаја да се вчитаат',
-      empty: 'Сè уште ништо не е конфигурирано во оваа категорија.',
+      empty: 'Сè уште ништо не е конфигурирано во оваа категорија.'
     },
     mcp: {
       loading: 'Се вчитуваат MCP сервери...',
@@ -595,7 +624,8 @@ export const torbeski = defineLocale({
       catalogInstallFailed: name => `Не успеа инсталирањето на ${name}`,
       catalogEnvPrompt: name => `${name} бара податоци за најава`,
       catalogEnvRequired: 'Пополни ги задолжителните вредности пред инсталирањето.',
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} е овозможено`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} е овозможено`,
       statusConnecting: 'Се поврзува…',
       statusNeedsAuth: 'Треба потврда на идентитетот',
       statusError: 'Грешка',
@@ -608,12 +638,13 @@ export const torbeski = defineLocale({
       unsavedConnect: 'Незачувано — зачувај ја конфигурацијата на MCP за поврзување.',
       enableTool: tool => `Вклучи ${tool}`,
       disableTool: tool => `Исклучи ${tool}`,
-      noOutput: 'Сè уште нема излез.',
+      noOutput: 'Сè уште нема излез.'
     },
     toolsets: {
       selectedTitle: 'Избран провајдер',
       failedLoad: 'Не успеа вчитувањето на конфигурацијата на алатката',
-      noProviderOptions: 'Овој сет алатки нема опции за провајдер — овозможи го и ќе работи со твоето сегашно поставување.',
+      noProviderOptions:
+        'Овој сет алатки нема опции за провајдер — овозможи го и ќе работи со твоето сегашно поставување.',
       noProviders: 'Во моментов нема достапни провајдери за овој сет алатки.',
       ready: 'Спремно',
       needsSignIn: 'Потребна е најава',
@@ -655,7 +686,7 @@ export const torbeski = defineLocale({
         selectedTitle: 'Odabran backend',
         needsSetupHint: 'Možeš da izbereš ovaj backend sada — komande će ne raditi dok se podešavanjeto ne završi.',
         selectedMessage: backend => `Командите во терминалот сега се извршуваат преку ${backend}. Важи за нови сесии.`,
-        failedSelect: backend => `Не успеа да се избере ${backend}`,
+        failedSelect: backend => `Не успеа да се избере ${backend}`
       },
       loadingConfig: 'Se včituva konfiguracijata',
       savedTitle: 'Poverenieto e začuvano',
@@ -670,8 +701,10 @@ export const torbeski = defineLocale({
       removeConfirm: key => `Да се отстрани ${key} од .env?`,
       selectedMessage: provider => `${provider} сега е активно.`,
       failedSelect: provider => `Не успеа да се избере ${provider}`,
-      openamerAuthNeededMessage: provider => `${provider} е зачувано, ама нема да се активира додека не се најавите на порталот на OpenAmer.`,
-      postSetupHint: step => `Овој бекенд бара еднократна инсталација (${step}). Се извршува на оваа машина — може да потрае неколку минути.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} е зачувано, ама нема да се активира додека не се најавите на порталот на OpenAmer.`,
+      postSetupHint: step =>
+        `Овој бекенд бара еднократна инсталација (${step}). Се извршува на оваа машина — може да потрае неколку минути.`,
       postSetupCompleteMessage: step => `${step} е инсталирано.`,
       postSetupErrorMessage: step => `Проверете го ${step} дневникот.`,
       postSetupFailed: step => `Не успеа да се изврши поставувањето на ${step}`,
@@ -681,15 +714,17 @@ export const torbeski = defineLocale({
       failedSelectCapability: provider => `Не успеа да се постави ${provider}`,
       modelCount: count => `${count} модел${count === 1 ? '' : 's'}`,
       modelSelectedMessage: model => `${model} важи за нови сесии.`,
-      failedSelectModel: model => `Не успеа да се избере ${model}`,
+      failedSelectModel: model => `Не успеа да се избере ${model}`
     },
     sessions: {
-      autoArchiveDesc: 'Avtomatski arhiviraj razgovori što ne si gi čepnal nekoe vreme. Zakačeni razgovori nikad ne se arhiviraat, i ništo ne se briše — arhivirani razgovori samo se premestuvaat tuka.',
+      autoArchiveDesc:
+        'Avtomatski arhiviraj razgovori što ne si gi čepnal nekoe vreme. Zakačeni razgovori nikad ne se arhiviraat, i ništo ne se briše — arhivirani razgovori samo se premestuvaat tuka.',
       autoArchiveDaysLabel: 'Arhiviraj posle',
       autoArchiveDaysUnit: 'dena bez aktivnost',
       autoArchiveFailed: 'Ne može da se ažurira auto-arhivata',
       defaultDirTitle: 'Osnovna projektna papka',
-      defaultDirDesc: 'Novite sesii počnuvaat vo ovaa papka osven ako izbereš druga. Ostavi nepostaveno za da se koristi domašnata papka.',
+      defaultDirDesc:
+        'Novite sesii počnuvaat vo ovaa papka osven ako izbereš druga. Ostavi nepostaveno za da se koristi domašnata papka.',
       defaultDirUpdated: 'Osnovnata projektna papka e ažurirana — započni nov razgovor (Ctrl/⌘+N) za da se primeni',
       change: 'Promeni',
       choose: 'Izberi',
@@ -702,7 +737,8 @@ export const torbeski = defineLocale({
       clearDirFailed: 'Ne može da se očisti osnovnata papka',
       loading: 'Се вчитуваат архивирани сесии…',
       archivedTitle: 'Архивирани сесии',
-      archivedIntro: 'Архивираните разговори се скриени од страничната лента, но ги задржуваат сите пораки. Кликнете Ctrl/⌘ на разговор во страничната лента за да го архивирате.',
+      archivedIntro:
+        'Архивираните разговори се скриени од страничната лента, но ги задржуваат сите пораки. Кликнете Ctrl/⌘ на разговор во страничната лента за да го архивирате.',
       emptyArchivedTitle: 'Ништо не е архивирано',
       emptyArchivedDesc: 'Архивирајте разговор за да го скриете овде.',
       unarchive: 'Врати од архива',
@@ -711,7 +747,7 @@ export const torbeski = defineLocale({
       restored: 'Вратено',
       deleteConfirm: title => `Да се избрише трајно "${title}"? Ова не може да се поништи.`,
       autoArchiveTitle: 'Автоматски архивирај застарени разговори',
-      defaultsTo: label => `Стандардно е ${label}.`,
+      defaultsTo: label => `Стандардно е ${label}.`
     },
     sections: {
       model: 'Modeli',
@@ -721,13 +757,14 @@ export const torbeski = defineLocale({
       safety: 'Siguria',
       memory: 'Memoria & Konteksti',
       voice: 'Zëri',
-      advanced: 'Të Avancuara',
+      advanced: 'Të Avancuara'
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
     model: {
       loading: 'Се вчитуваат поставките за моделот...',
-      appliesDesc: 'Важи за нови сесии. Користи го избирачот на модели во полето за пишување за да го смениш моделот во активниот разговор.',
+      appliesDesc:
+        'Важи за нови сесии. Користи го избирачот на модели во полето за пишување за да го смениш моделот во активниот разговор.',
       provider: 'Давател',
       model: 'Модел',
       applying: 'Се применува...',
@@ -737,53 +774,55 @@ export const torbeski = defineLocale({
       defaultsFailed: 'Не успеа зачувувањето на основните поставки за моделот',
       auxiliaryTitle: 'Помошни модели',
       resetAllToMain: 'Врати ги сите на главниот',
-      auxiliaryDesc: 'Помошните задачи по правило се извршуваат со главниот модел. Додели посебен модел на која било задача за да го смениш тоа.',
+      auxiliaryDesc:
+        'Помошните задачи по правило се извршуваат со главниот модел. Додели посебен модел на која било задача за да го смениш тоа.',
       setToMain: 'Постави како главен',
       change: 'Промени',
       autoUseMain: 'автоматски · користи го главниот модел',
       providerDefault: '(стандардно од давателот)',
       fallbackAdd: 'Додај резервен модел',
       fallbackEmpty: 'Нема резервни модели — се користи стандардниот модел, освен ако откаже.',
-      notInCatalog: "не е во списокот на модели на овој давател — повиците може да се пренасочат кон резервен модел.",
+      notInCatalog: 'не е во списокот на модели на овој давател — повиците може да се пренасочат кон резервен модел.',
       tasks: {
         vision: {
           label: 'Вид',
-          hint: 'Анализа на слики',
+          hint: 'Анализа на слики'
         },
         web_extract: {
           label: 'Извлекување од веб',
-          hint: 'Сумирање на страница',
+          hint: 'Сумирање на страница'
         },
         compression: {
           label: 'Компресија',
-          hint: 'Збивање на контекстот',
+          hint: 'Збивање на контекстот'
         },
         skills_hub: {
           label: 'Центар за вештини',
-          hint: 'Пребарување вештини',
+          hint: 'Пребарување вештини'
         },
         approval: {
           label: 'Одобрување',
-          hint: 'Паметно автоматско одобрување',
+          hint: 'Паметно автоматско одобрување'
         },
         mcp: {
           label: 'MCP',
-          hint: 'Насочување на MCP алатки',
+          hint: 'Насочување на MCP алатки'
         },
         title_generation: {
           label: 'Создавање наслов',
-          hint: 'Наслови на сесиите',
+          hint: 'Наслови на сесиите'
         },
         curator: {
           label: 'Куратор',
-          hint: 'Преглед на користењето вештини',
-        },
-      },
+          hint: 'Преглед на користењето вештини'
+        }
+      }
     },
     providers: {
       connectAccount: 'Поврзи сметка',
       haveApiKey: 'Имате API клуч наместо тоа?',
-      intro: 'Најавете се со претплата — нема потреба од копирање на API клуч. OpenAmer ќе го изврши најавувањето во прелистувачот за вас, токму овде во апликацијата.',
+      intro:
+        'Најавете се со претплата — нема потреба од копирање на API клуч. OpenAmer ќе го изврши најавувањето во прелистувачот за вас, токму овде во апликацијата.',
       connected: 'Поврзано',
       collapse: 'Склопи',
       connectAnother: 'Поврзи друг провајдер',
@@ -793,7 +832,8 @@ export const torbeski = defineLocale({
       removeConfirm: provider => `Да се отстрани ${provider}?`,
       removeExternalGeneric: provider => `${provider} се управува преку свој CLI — отстрани го таму.`,
       removeKeyManaged: provider => `${provider} е поставен преку API клуч. Отстрани го од API клучеви.`,
-      removeTerminalConfirm: (provider, command) => `Да се одпој ${provider}? Ова ќе ја изврши командата "${command}" во терминалот за да ги избрише податоците за автентикација.`,
+      removeTerminalConfirm: (provider, command) =>
+        `Да се одпој ${provider}? Ова ќе ја изврши командата "${command}" во терминалот за да ги избрише податоците за автентикација.`,
       removeTerminalRunning: provider => `Се извршува ${provider} одпојување во терминалот…`,
       removedTitle: 'Сметката е отстранета',
       removedMessage: provider => `${provider} е отстранет.`,
@@ -803,10 +843,11 @@ export const torbeski = defineLocale({
       noKeysMatch: 'Нема провајдери што одговараат на вашето пребарување.',
       localEndpoint: {
         title: 'Локален / прилагоден ендпоинт',
-        description: 'Поврзете го OpenAmer со било кој OpenAI-компатибилен ендпоинт (Zyphra, vLLM, llama.cpp, Ollama, итн).',
+        description:
+          'Поврзете го OpenAmer со било кој OpenAI-компатибилен ендпоинт (Zyphra, vLLM, llama.cpp, Ollama, итн).'
       },
-      loading: 'Се вчитуваат провајдерите...',
-    },
+      loading: 'Се вчитуваат провајдерите...'
+    }
   },
   starmap: {
     title: 'Graf memorije',
@@ -822,7 +863,8 @@ export const torbeski = defineLocale({
     emptyTitle: 'Još ništa naučeno',
     emptyDesc: 'Kako OpenAmer gradi vještine i uspomene za vaš rad, one se pojavljuju ovdje.',
     share: 'Podijeli kartu',
-    shareHint: 'Kopiraj kod da podijeliš ovu kartu, ili zalijepi jedan da učitaš. Sadrži samo raspored, ne memoriju ni tekst vještina.',
+    shareHint:
+      'Kopiraj kod da podijeliš ovu kartu, ili zalijepi jedan da učitaš. Sadrži samo raspored, ne memoriju ni tekst vještina.',
     shareTitle: 'Uvezi / izvezi kartu',
     sharePlaceholder: 'Zalijepi kod karte…',
     copy: 'Kopiraj kod karte',
@@ -833,7 +875,7 @@ export const torbeski = defineLocale({
     importedBadge: 'Uvezena karta',
     resetToMine: 'Nazad na moju kartu',
     subtitle: (nodes, clusters) => `${nodes} вештини во ${clusters} категории`,
-    importSuccess: nodes => `Вчитана е мапа со ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`,
+    importSuccess: nodes => `Вчитана е мапа со ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`
   },
   agents: {
     close: 'Zatvori agente',
@@ -863,7 +905,7 @@ export const torbeski = defineLocale({
     ageDays: days => `пред ${days} д`,
     durationSeconds: seconds => `${seconds} с`,
     durationMinutes: (minutes, seconds) => `${minutes} мин ${seconds} с`,
-    tokens: value => `${value} ток`,
+    tokens: value => `${value} ток`
   },
   commandCenter: {
     close: 'Zatvori komandni centar',
@@ -892,21 +934,21 @@ export const torbeski = defineLocale({
       generatedTag: 'Генерирано',
       adoptFailed: 'Ne može da se posvoi toa milenče.',
       toggleFailed: 'Ne može da se preklopi milenčeto.',
-      noneAvailable: 'Nema dostapni milenčinja — izberi edno podolu za instalacija.',
+      noneAvailable: 'Nema dostapni milenčinja — izberi edno podolu za instalacija.'
     },
     sectionEntries: {
       sessions: {
         detail: 'Пребарај, закачи и управувај со сесии',
-        title: 'Панел за сесии',
+        title: 'Панел за сесии'
       },
       system: {
         title: 'Системски панел',
-        detail: 'Статус, логови, рестарт/ажурирање на гејтвеј',
+        detail: 'Статус, логови, рестарт/ажурирање на гејтвеј'
       },
       usage: {
         title: 'Панел за користење',
-        detail: 'Активност на токени, трошоци и вештини',
-      },
+        detail: 'Активност на токени, трошоци и вештини'
+      }
     },
     providerNavigate: 'Навигирај',
     providerSessions: 'Сесии',
@@ -927,7 +969,8 @@ export const torbeski = defineLocale({
       slowProviderHint: 'Ова може да трае неколку минути',
       remix: 'Ремикс',
       remixConfirmTitle: 'Ремикс на овој изглед?',
-      remixConfirmBody: 'Ова прави нов сет на нацрти користејќи го ова како почетна точка. Може да трае неколку минути.',
+      remixConfirmBody:
+        'Ова прави нов сет на нацрти користејќи го ова како почетна точка. Може да трае неколку минути.',
       genericError: 'Генерирањето не успеа — обиди се пак или избери предлог.',
       referenceImageTooLarge: 'Референтната слика е преголема. Користи една помала од 16 MB.',
       referenceImageInvalid: 'Не можеше да се прочита таа референтна слика. Пробај PNG, JPG, WebP или GIF.',
@@ -950,7 +993,7 @@ export const torbeski = defineLocale({
       hatchRow: (_state, done, total) => `Се црта рамка ${done} од ${total}…`,
       namePlaceholder: 'Дај му име на миленичето',
       staleBackend: 'Ажурирај го OpenAmer за да создаваш миленичиња.',
-      backgroundHint: 'Можеш да го затвориш ова — OpenAmer ќе те извести кога ќе заврши.',
+      backgroundHint: 'Можеш да го затвориш ова — OpenAmer ќе те извести кога ќе заврши.'
     },
     installTheme: {
       title: 'Инсталирај тема…',
@@ -962,7 +1005,7 @@ export const torbeski = defineLocale({
       install: 'Инсталирај',
       installing: 'Се инсталира...',
       installed: 'Инсталирано',
-      installs: count => `${count} инсталации`,
+      installs: count => `${count} инсталации`
     },
     settingsFields: 'Полиња за поставки',
     mcpServers: 'MCP сервери',
@@ -994,7 +1037,8 @@ export const torbeski = defineLocale({
       backup: 'Направи резервна копија',
       backupDesc: 'Компресирај ги поставките, мемориите, вештините и сесиите',
       debugShare: 'Сподели податоци за грешки',
-      debugShareDesc: 'Прикачи извештај со скриени лични податоци и дневници, добиј врски за споделување (се бришат по 6 часа)',
+      debugShareDesc:
+        'Прикачи извештај со скриени лични податоци и дневници, добиј врски за споделување (се бришат по 6 часа)',
       debugShareRunning: 'Се прикачува извештајот за грешки...',
       debugShareLinks: 'Врски за споделување',
       debugShareFailed: 'Споделувањето податоци за грешки не успеа',
@@ -1008,7 +1052,7 @@ export const torbeski = defineLocale({
       resetConfirm: target => `Да се избрише ${target}? Ова не може да се врати.`,
       resetDone: files => `Избришано е ${files}.`,
       actionStarted: name => `${name} е стартувано — се следи дневникот...`,
-      actionFailed: name => `${name} не успеа да се стартува`,
+      actionFailed: name => `${name} не успеа да се стартува`
     },
     startInBranch: branch => `Нов разговор во ${branch}`,
     archivedChats: 'Архивирани разговори',
@@ -1016,35 +1060,35 @@ export const torbeski = defineLocale({
       maintenance: 'Одржување',
       sessions: 'Сесии',
       system: 'Систем',
-      usage: 'Користење',
+      usage: 'Користење'
     },
     sectionDescriptions: {
       maintenance: 'Дијагностика, резервни копии, куратор и мемориски податоци',
       sessions: 'Пребарувај и управувај со сесии',
       system: 'Состојба, дневници и системски дејства',
-      usage: 'Токени, трошоци и активност на вештините низ времето',
+      usage: 'Токени, трошоци и активност на вештините низ времето'
     },
     nav: {
       newChat: {
         title: 'Нова сесија',
-        detail: 'Почни нова сесија',
+        detail: 'Почни нова сесија'
       },
       settings: {
         title: 'Поставки',
-        detail: 'Подеси ја десктоп-апликацијата OpenAmer',
+        detail: 'Подеси ја десктоп-апликацијата OpenAmer'
       },
       skills: {
         title: 'Можности',
-        detail: 'Вештини, алатки и MCP сервери',
+        detail: 'Вештини, алатки и MCP сервери'
       },
       messaging: {
         title: 'Пораки',
-        detail: 'Подеси Телеграм, Слек, Дискорд и други',
+        detail: 'Подеси Телеграм, Слек, Дискорд и други'
       },
       artifacts: {
         title: 'Артефакти',
-        detail: 'Прегледај ги создадените резултати',
-      },
+        detail: 'Прегледај ги создадените резултати'
+      }
     },
     openamerActiveSessions: (version, count) => `OpenAmer ${version} · Активни сесии ${count}`,
     actionRunning: 'во тек',
@@ -1074,7 +1118,7 @@ export const torbeski = defineLocale({
     actions: count => `${count} дејства`,
     logFile: 'Датотека со записи',
     logLevel: 'Ниво',
-    logSearchPlaceholder: 'Филтрирај записи...',
+    logSearchPlaceholder: 'Филтрирај записи...'
   },
   skills: {
     skillArchivedTitle: 'Skill arhiviran',
@@ -1086,7 +1130,8 @@ export const torbeski = defineLocale({
       connectingHubs: 'Povezujem se na skill hubove...',
       connectedHubs: 'Povezani hubovi:',
       featured: 'Istaknuti skillovi',
-      landingHint: 'Pretraži hub da pregledaš instalabilne skillove iz službenog indeksa, GitHub-a i zajedničkih izvora.',
+      landingHint:
+        'Pretraži hub da pregledaš instalabilne skillove iz službenog indeksa, GitHub-a i zajedničkih izvora.',
       noResults: 'Nema podudaranja skillova u hubu.',
       installed: 'Instalirano',
       install: 'Instaliraj',
@@ -1104,7 +1149,7 @@ export const torbeski = defineLocale({
       trust: {
         builtin: 'ugrađen',
         trusted: 'pouzdan',
-        community: 'zajednica',
+        community: 'zajednica'
       },
       verdictSafe: 'Siguran',
       verdictCaution: 'Pažnja',
@@ -1124,7 +1169,7 @@ export const torbeski = defineLocale({
       timedOut: sources => `Времето истече: ${sources}`,
       findings: count => `${count} наод${count === 1 ? '' : 's'}`,
       installStarted: name => `Се инсталира ${name}...`,
-      uninstallStarted: name => `Се деинсталира ${name}...`,
+      uninstallStarted: name => `Се деинсталира ${name}...`
     },
     tabSkills: 'Veštini',
     tabToolsets: 'Alati',
@@ -1142,7 +1187,8 @@ export const torbeski = defineLocale({
     noDescription: 'Nema opis.',
     configured: 'Konfigurisano',
     needsKeys: 'Potrebni ključevi',
-    visionModelHint: 'Vizija koristi tvoju pomoćnu konfiguraciju modela — modelot što može sliki se bira tamo, ne po provajder ovde.',
+    visionModelHint:
+      'Vizija koristi tvoju pomoćnu konfiguraciju modela — modelot što može sliki se bira tamo, ne po provajder ovde.',
     visionModelLink: 'Изабери визион модел во Подесувања → Модели',
     skillsLoadFailed: 'Вештините не се вчитаа',
     toolsetsRefreshFailed: 'Сетовите алати не се освежија',
@@ -1160,7 +1206,7 @@ export const torbeski = defineLocale({
     provenance: {
       agent: 'Научено',
       bundled: 'Вградено',
-      hub: 'Хаб',
+      hub: 'Хаб'
     },
     changesApplyNewSessions: 'Промените важат за нови сесии.',
     skillUpdated: 'Вештината е ажурирана',
@@ -1182,7 +1228,8 @@ export const torbeski = defineLocale({
     searchPlugins: 'Пребарај додатоци...',
     pluginsCount: n => `${n} приклучоци`,
     pluginsEmptyTitle: 'Не се најдоа додатоци',
-    pluginsEmptyDesc: 'Инсталирај еден од Git репозиториумот погоре — додатоците за агент остануваат неактивни додека не се овозможат.',
+    pluginsEmptyDesc:
+      'Инсталирај еден од Git репозиториумот погоре — додатоците за агент остануваат неактивни додека не се овозможат.',
     pluginsNoMatch: 'Ниту еден додаток не одговара на ова пребарување',
     pluginsLoadFailed: 'Не можеа да се вчитаат додатоците',
     pluginsInstall: 'Инсталирај',
@@ -1196,9 +1243,10 @@ export const torbeski = defineLocale({
     pluginsSearchFailed: 'Пребарувањето на GitHub не успеа',
     pluginsDiscoverAction: query => `Пребарај на GitHub за "${query}"`,
     pluginsDiscoverResults: (n, query) => `${n} репозитории означени со openamer-plugin за "${query}"`,
-    pluginsDiscoverEmpty: query => `Ништо на GitHub за "${query}" — пребарувањето наоѓа само репозиториуми со темата openamer-plugin, а неавторизираното пребарување на GitHub е ограничено. Наместо тоа, инсталирај точен сопственик/репо погоре.`,
+    pluginsDiscoverEmpty: query =>
+      `Ништо на GitHub за "${query}" — пребарувањето наоѓа само репозиториуми со темата openamer-plugin, а неавторизираното пребарување на GitHub е ограничено. Наместо тоа, инсталирај точен сопственик/репо погоре.`,
     pluginsStatusInactive: 'неактивно',
-    pluginsToggleFailed: 'Не може да се промени состојбата на додатокот',
+    pluginsToggleFailed: 'Не може да се промени состојбата на додатокот'
   },
   sidebar: {
     sessions: 'Сесии',
@@ -1245,8 +1293,10 @@ export const torbeski = defineLocale({
       copyPath: 'Копирај патека',
       removeFromSidebar: 'Скриј од страничната лента',
       createFailed: 'Не може да се создаде проектот',
-      staleBackend: 'Ажурирајте го OpenAmer бекендот за да создавате проекти — вашиот бекенд е постар од оваа десктоп апликација (Поставки → Ажурирања → Бекенд).',
-      deleteConfirm: 'Ова го отстранува зачуваниот проект од OpenAmer. Фајловите, git репозиториумите и работните дрва остануваат недопрени.',
+      staleBackend:
+        'Ажурирајте го OpenAmer бекендот за да создавате проекти — вашиот бекенд е постар од оваа десктоп апликација (Поставки → Ажурирања → Бекенд).',
+      deleteConfirm:
+        'Ова го отстранува зачуваниот проект од OpenAmer. Фајловите, git репозиториумите и работните дрва остануваат недопрени.',
       startWork: 'Ново работно дрво',
       newWorktreeTitle: 'Ново работно дрво',
       newWorktreeDesc: 'Именувајте ја гранката за ова работно дрво.',
@@ -1267,19 +1317,21 @@ export const torbeski = defineLocale({
       noBranches: 'Не се најдени гранки',
       removeWorktree: 'Отстрани работно дрво',
       removeWorktreeFailed: 'Не може да се отстрани работното дрво (непотврдени промени?)',
-      removeWorktreeConfirm: 'Отстрани го од git (го брише директориумот на работното дрво; гранката останува), или едноставно скриј ја лентата од страничната лента и остави го работното дрво на дискот.',
-      removeWorktreeDirty: 'Ова работно дрво има непотврдени промени. Присилно отстрани го (ги брише тие промени), или едноставно скриј ја лентата и чувај го на дискот.',
+      removeWorktreeConfirm:
+        'Отстрани го од git (го брише директориумот на работното дрво; гранката останува), или едноставно скриј ја лентата од страничната лента и остави го работното дрво на дискот.',
+      removeWorktreeDirty:
+        'Ова работно дрво има непотврдени промени. Присилно отстрани го (ги брише тие промени), или едноставно скриј ја лентата и чувај го на дискот.',
       forceRemove: 'Присилно отстрани',
       enter: label => `Отвори ${label}`,
       reorder: label => `Пререди ${label}`,
       toggle: label => `Префрли ${label} сесии`,
-      back: 'Сите проекти',
+      back: 'Сите проекти'
     },
     nav: {
       'new-session': 'Нова сесија',
       skills: 'Капацитети',
       messaging: 'Пораки',
-      artifacts: 'Артефакти',
+      artifacts: 'Артефакти'
     },
     searchAria: 'Пребарај сесии',
     searchPlaceholder: 'Пребарај сесии…',
@@ -1323,26 +1375,27 @@ export const torbeski = defineLocale({
       ageNow: 'сега',
       ageDay: 'д',
       ageHour: 'ч',
-      ageMin: 'м',
+      ageMin: 'м'
     },
     dateDivider: {
       today: 'Порано денес',
       yesterday: 'Вчера',
       thisWeek: 'Порано оваа недела',
       lastWeek: 'Минатата недела',
-      thisMonth: 'Порано овој месец',
-    },
+      thisMonth: 'Порано овој месец'
+    }
   },
   notifications: {
     errors: {
       elevenLabsRejectedKey: 'ElevenLabs go odbi API klučot (401).',
       gatewayAuthFailed: 'Avtentikacijata na gejtvejot ne uspea — proveri go API_SERVER_KEY.',
-      methodNotAllowed: 'Desktop backendot go odbi toa baranje (405 Method Not Allowed). Probaj da go restartiraš OpenAmer Desktop.',
+      methodNotAllowed:
+        'Desktop backendot go odbi toa baranje (405 Method Not Allowed). Probaj da go restartiraš OpenAmer Desktop.',
       microphonePermission: 'Dozvolata za mikrofon e odbiena.',
       openaiRejectedApiKey: 'OpenAI go odbi API klučot.',
       openaiTtsNeedsKey: 'OpenAI TTS potrebuva VOICE_TOOLS_OPENAI_KEY ili OPENAI_API_KEY.',
       elevenLabsNeedsKey: 'ElevenLabs STT zahteva ELEVENLABS_API_KEY.',
-      openaiRejectedApiKeyWithStatus: status => `OpenAI je zavrnil API ključ (${status} invalid_api_key).`,
+      openaiRejectedApiKeyWithStatus: status => `OpenAI je zavrnil API ključ (${status} invalid_api_key).`
     },
     voice: {
       configureSpeechToText: 'Konfiguriraj go prepoznavanjeto govor vo tekst da koristi glasoven režim.',
@@ -1361,7 +1414,7 @@ export const torbeski = defineLocale({
       transcriptionFailed: 'Ne uspea transkripcijata na glas',
       transcriptionUnavailable: 'Гласовното препишување уште не е достапно.',
       tryRecordingAgain: 'Пробај пак да снимаш.',
-      unavailable: 'Гласот не е достапен.',
+      unavailable: 'Гласот не е достапен.'
     },
     native: {
       approvalTitle: 'Потребно е одобрување.',
@@ -1374,7 +1427,7 @@ export const torbeski = defineLocale({
       turnErrorTitle: 'Редот не успеа.',
       backgroundDoneTitle: 'Позадинската задача заврши.',
       backgroundFailedTitle: 'Позадинската задача не успеа.',
-      creditsTitle: 'Кредити',
+      creditsTitle: 'Кредити'
     },
     region: 'Obvestila',
     hide: 'Skrij',
@@ -1386,12 +1439,13 @@ export const torbeski = defineLocale({
     copyDetail: 'Kopiraj podrobnost',
     copyDetailFailed: 'Ne morem kopirati podrobnosti obvestila',
     backendOutOfDateTitle: 'Zaledje zastarelo',
-    backendOutOfDateMessage: 'Vaše OpenAmer zaledje je starejše od te namizne gradnje in morda ne bo delovalo pravilno. Posodobite, da jih uskladite.',
+    backendOutOfDateMessage:
+      'Vaše OpenAmer zaledje je starejše od te namizne gradnje in morda ne bo delovalo pravilno. Posodobite, da jih uskladite.',
     installMethodUnsupportedTitle: 'Nepodprta namestitvena metoda',
     updateOpenAmer: 'Posodobi OpenAmer',
     updateReadyTitle: 'Posodobitev pripravljena',
     updateReadyMessage: count => `${count} nova sprememba${count === 1 ? '' : 's'} na voljo.`,
-    seeWhatsNew: "Glej kaj je novega",
+    seeWhatsNew: 'Glej kaj je novega'
   },
   titlebar: {
     showSidebar: 'Прикажи странична лента',
@@ -1411,7 +1465,7 @@ export const torbeski = defineLocale({
     hideSidebar: 'Скриј страничната лента.',
     minimize: 'Смали',
     maximize: 'Зголеми',
-    closeWindow: 'Затвори',
+    closeWindow: 'Затвори'
   },
   billingBlock: {
     titleOpenamer: 'Нема OpenAmer кредити.',
@@ -1419,7 +1473,7 @@ export const torbeski = defineLocale({
     openBilling: 'Отвори наплата.',
     addCredits: 'Додај кредити',
     dismiss: 'Отфрли',
-    titleProvider: provider => `Zmanjkalo kreditov — ${provider}`,
+    titleProvider: provider => `Zmanjkalo kreditov — ${provider}`
   },
   messaging: {
     search: 'Пребарај пораки...',
@@ -1427,124 +1481,124 @@ export const torbeski = defineLocale({
       SIGNAL_HTTP_URL: {
         placeholder: 'http://127.0.0.1:8080',
         help: 'URL na aktivna signal-cli REST bridge.',
-        label: 'Signal мост URL',
+        label: 'Signal мост URL'
       },
       SIGNAL_ACCOUNT: {
         label: 'Telefonski broj',
-        help: 'Brojot registriran so tvojot signal-cli bridge.',
+        help: 'Brojot registriran so tvojot signal-cli bridge.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Dozvoleni Signal korisnici',
-        help: 'Preporučeno. Signal identifikatori odvojeni so zapirka.',
+        help: 'Preporučeno. Signal identifikatori odvojeni so zapirka.'
       },
       WHATSAPP_ENABLED: {
         label: 'Vključi WhatsApp bridge',
-        help: 'Postaveno avtomatski od prekidačot dolu. Ne menuvaj go osven ako znaeš deka ti treba.',
+        help: 'Postaveno avtomatski od prekidačot dolu. Ne menuvaj go osven ako znaeš deka ti treba.'
       },
       WHATSAPP_MODE: {
-        label: 'Režim na bridge',
+        label: 'Režim na bridge'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Dozvoleni WhatsApp korisnici',
-        help: 'Preporučeno. Telefonski broevi ili WhatsApp ID-ovi odvojeni so zapirka.',
+        help: 'Preporučeno. Telefonski broevi ili WhatsApp ID-ovi odvojeni so zapirka.'
       },
       TELEGRAM_BOT_TOKEN: {
         label: 'Токен за бот',
         help: 'Направи бот со @BotFather, потоа стави го токенот што ќе ти го даде.',
-        placeholder: 'Вметни токен за Telegram бот',
+        placeholder: 'Вметни токен за Telegram бот'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'Дозволени Telegram кориснички ID-а',
-        help: 'Препорачано. Нумерички ID-а одделени со запирка од @userinfobot. Без ова, секој може да пише на ботот.',
+        help: 'Препорачано. Нумерички ID-а одделени со запирка од @userinfobot. Без ова, секој може да пише на ботот.'
       },
       TELEGRAM_PROXY: {
         label: 'Прокси URL',
-        help: 'Потребно само на мрежи каде Telegram е блокиран.',
+        help: 'Потребно само на мрежи каде Telegram е блокиран.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Токен за бот',
-        help: 'Направи апликација во порталот за развивачи на Дискорд, додај бот, па залепи го неговиот токен.',
+        help: 'Направи апликација во порталот за развивачи на Дискорд, додај бот, па залепи го неговиот токен.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'Дозволени ИД на корисници на Дискорд',
-        help: 'Препорачано. ИД на корисници на Дискорд, одделени со запирки.',
+        help: 'Препорачано. ИД на корисници на Дискорд, одделени со запирки.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Начин на одговарање',
-        help: 'прво, сите или исклучено.',
+        help: 'прво, сите или исклучено.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Дозволи ги сите корисници на Дискорд',
-        help: 'Само за развој. Кога е вклучено, секој може да му праќа лични пораки на ботот без список на дозволени корисници.',
+        help: 'Само за развој. Кога е вклучено, секој може да му праќа лични пораки на ботот без список на дозволени корисници.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'ИД на главниот канал',
-        help: 'Канал кај што ботот сам праќа пораки (излез од крон, потсетници).',
+        help: 'Канал кај што ботот сам праќа пораки (излез од крон, потсетници).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Име на главниот канал',
-        help: 'Име на главниот канал што се прикажува во дневниците и во приказот на состојбата.',
+        help: 'Име на главниот канал што се прикажува во дневниците и во приказот на состојбата.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Дозволи ги сите корисници на ајМесиџ',
-        help: 'Кога е вклучено, прескокни ја листата на дозволени во БлуБаблс.',
+        help: 'Кога е вклучено, прескокни ја листата на дозволени во БлуБаблс.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Дозволи ги сите корисници на Матермост',
+        label: 'Дозволи ги сите корисници на Матермост'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Главен канал',
+        label: 'Главен канал'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Дозволи ги сите корисници на QQ',
+        label: 'Дозволи ги сите корисници на QQ'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'Главен канал на QQ',
-        help: 'Стандарден канал или група за испраќање преку крон.',
+        help: 'Стандарден канал или група за испраќање преку крон.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'Име на главниот канал на QQ',
+        label: 'Име на главниот канал на QQ'
       },
       SLACK_BOT_TOKEN: {
         label: 'Токен за ботот на Слак',
         help: 'Користи го токенот за ботот од OAuth и дозволи откако ќе ја инсталираш апликацијата за Слак.',
-        placeholder: 'Залепи токен за ботот на Слак',
+        placeholder: 'Залепи токен за ботот на Слак'
       },
       SLACK_APP_TOKEN: {
         label: 'Токен за апликацијата на Слак',
         help: 'Користи го токенот на ниво на апликација што е потребен за сокет-режим.',
-        placeholder: 'Вметни токен за апликацијата Слек',
+        placeholder: 'Вметни токен за апликацијата Слек'
       },
       SLACK_ALLOWED_USERS: {
         label: 'Дозволени кориснички идентификатори на Слек',
-        help: 'Препорачано. Кориснички идентификатори на Слек, одделени со запирки.',
+        help: 'Препорачано. Кориснички идентификатори на Слек, одделени со запирки.'
       },
       MATTERMOST_URL: {
         label: 'Адреса на серверот',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Токен за ботот',
+        label: 'Токен за ботот'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'Дозволени кориснички идентификатори',
-        help: 'Препорачано. Кориснички идентификатори на Матермост, одделени со запирки.',
+        help: 'Препорачано. Кориснички идентификатори на Матермост, одделени со запирки.'
       },
       MATRIX_HOMESERVER: {
         label: 'Адреса на домашниот сервер',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Токен за пристап',
+        label: 'Токен за пристап'
       },
       MATRIX_USER_ID: {
         label: 'Кориснички идентификатор на ботот',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'Дозволени Matrix кориснички ИД-а',
-        help: 'Препорачано. Кориснички ИД-а одделени со запирка во формат @корисник:сервер.',
-      },
+        help: 'Препорачано. Кориснички ИД-а одделени со запирка во формат @корисник:сервер.'
+      }
     },
     recommended: 'Препорачано',
     noTokenNeeded: 'Оваа платформа не бара токен тука. Користи го водичот за поставување горе, потоа овозможи го долу.',
@@ -1569,7 +1623,7 @@ export const torbeski = defineLocale({
       not_configured: 'Потребно е подесување',
       pending_restart: 'Потребно е рестартирање',
       retrying: 'Се обидува повторно',
-      startup_failed: 'Стартувањето не успеа',
+      startup_failed: 'Стартувањето не успеа'
     },
     unknown: 'Непознато',
     hintPendingRestart: 'Рестартирај го мрежниот премин од статусната лента за да се примени измената.',
@@ -1592,8 +1646,7 @@ export const torbeski = defineLocale({
     failedUpdate: name => `Не успеа ажурирањето на ${name}`,
     failedSave: name => `Не успеа зачувувањето на ${name}`,
     failedClear: key => `Не успеа чистењето на ${key}`,
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   webhooks: {
     search: 'Pretraži webhooks...',
@@ -1602,7 +1655,8 @@ export const torbeski = defineLocale({
     hint: 'Promenite na pretplati se včituvaat vednaš otkako priemnikot e aktiven. Isključenite pretplati gi odbivaat nastanite što pristignuvaat.',
     empty: 'Še nema webhook pretplati.',
     disabledTitle: 'Webhook priemnikot e isključen',
-    disabledBody: 'Webhooks se svoja gateway platforma. Vključi gi ovde da priimaš HTTP nastani što pristignuvaat; chat kanalite trebaat samo koga pretplata isporučuje do Telegram, Discord, Slack ili drug kanal.',
+    disabledBody:
+      'Webhooks se svoja gateway platforma. Vključi gi ovde da priimaš HTTP nastani što pristignuvaat; chat kanalite trebaat samo koga pretplata isporučuje do Telegram, Discord, Slack ili drug kanal.',
     enable: 'Vključi webhooks',
     enabling: 'Se vključuva...',
     subscriptions: (count: number) => `Претплати (${count})`,
@@ -1620,7 +1674,8 @@ export const torbeski = defineLocale({
     toggleFailed: (name: string) => `Не успеа ажурирањето на "${name}"`,
     newSubscription: 'Нова претплата',
     restarting: 'Примокот се рестартира...',
-    restartNeeded: 'Вебхуковите се овозможени, но примокот сè уште треба да се рестартира пред приемникот да стане достапен.',
+    restartNeeded:
+      'Вебхуковите се овозможени, но примокот сè уште треба да се рестартира пред приемникот да стане достапен.',
     restartGateway: 'Рестартирај примор',
     restartingGateway: 'Рестартирање...',
     restartFailed: (detail: string) => `Рестартирањето на примокот не успеа${detail}`,
@@ -1656,8 +1711,8 @@ export const torbeski = defineLocale({
       discord: 'Discord',
       slack: 'Slack',
       email: 'Е-пошта',
-      github_comment: 'GitHub коментар',
-    },
+      github_comment: 'GitHub коментар'
+    }
   },
   profiles: {
     env: 'окружење',
@@ -1735,7 +1790,7 @@ export const torbeski = defineLocale({
     renameDescSuffix: '.',
     newNameLabel: 'Ново име',
     renaming: 'Преименување...',
-    created: 'Профилот е создаден',
+    created: 'Профилот е создаден'
   },
   cron: {
     close: 'Затвори cron',
@@ -1749,14 +1804,14 @@ export const torbeski = defineLocale({
       paused: 'паузирано',
       disabled: 'исклучено',
       error: 'Грешка',
-      completed: 'Завршено',
+      completed: 'Завршено'
     },
     deliveryLabels: {
       local: 'Овој десктоп',
       email: 'Е-пошта',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'Секој ден',
@@ -1765,7 +1820,7 @@ export const torbeski = defineLocale({
       monthly: 'Секој месец',
       hourly: 'Секој час',
       'every-15-minutes': 'На секои 15 минути',
-      custom: 'Прилагодено',
+      custom: 'Прилагодено'
     },
     scheduleHints: {
       daily: 'Секој ден во 9:00 наутро',
@@ -1774,7 +1829,7 @@ export const torbeski = defineLocale({
       monthly: 'Првиот ден од секој месец во 9:00 наутро',
       hourly: 'На почетокот на секој час',
       'every-15-minutes': 'На секои 15 минути',
-      custom: 'Cron синтакса или природен јазик',
+      custom: 'Cron синтакса или природен јазик'
     },
     hideRuns: 'Скриј извршувања',
     runHistory: 'Историја на извршувања',
@@ -1805,7 +1860,7 @@ export const torbeski = defineLocale({
       '4': 'Четврток',
       '5': 'Петок',
       '6': 'Сабота',
-      '7': 'Недела',
+      '7': 'Недела'
     },
     dayFallback: value => `ден ${value}`,
     everyDayAt: time => `Секој ден во ${time}`,
@@ -1815,7 +1870,8 @@ export const torbeski = defineLocale({
     topOfHour: 'На почетокот на секој час',
     everyHourAt: minute => `Секој час во :${minute}`,
     newCron: 'Нов cron',
-    emptyDescNew: 'Закажете prompt да се изврши според cron израз. OpenAmer ќе го изврши и ќе ги испорачи резултатите до избраната дестинација.',
+    emptyDescNew:
+      'Закажете prompt да се изврши според cron израз. OpenAmer ќе го изврши и ќе ги испорачи резултатите до избраната дестинација.',
     emptyDescSearch: 'Обидете се со поширок прашални збор.',
     emptyTitleNew: 'Уште нема закажани задачи',
     emptyTitleSearch: 'Нема совпаѓања',
@@ -1831,8 +1887,10 @@ export const torbeski = defineLocale({
     failedSave: 'Неуспешно зачувување на cron задачата',
     editTitle: 'Уреди cron задача',
     createTitle: 'Нова cron задача',
-    editDesc: 'Ажурирајте го распоредот, prompt-от или целта за испорака. Промените ќе се применат при следното извршување.',
-    createDesc: 'Закажете prompt да се извршува автоматски. Користете cron синтакса или природна фраза како "на секои 15 минути".',
+    editDesc:
+      'Ажурирајте го распоредот, prompt-от или целта за испорака. Промените ќе се применат при следното извршување.',
+    createDesc:
+      'Закажете prompt да се извршува автоматски. Користете cron синтакса или природна фраза како "на секои 15 минути".',
     nameLabel: 'Име',
     namePlaceholder: 'Утрински извештај',
     promptLabel: 'Промпт',
@@ -1854,7 +1912,7 @@ export const torbeski = defineLocale({
     createAction: 'Креирај cron',
     tabs: {
       jobs: 'Задачи',
-      blueprints: 'Нацрти',
+      blueprints: 'Нацрти'
     },
     blueprints: {
       tab: 'Нацрти',
@@ -1868,15 +1926,16 @@ export const torbeski = defineLocale({
       loading: 'Се вчитуваат планови...',
       failedLoad: 'Не успеа вчитувањето на плановите',
       emptyTitle: 'Нема достапни планови',
-      emptyDesc: 'На овој бекенд нема достапни планови за автоматизација.',
-    },
+      emptyDesc: 'На овој бекенд нема достапни планови за автоматизација.'
+    }
   },
   composer: {
     queueDelete: 'Избриши',
     queueResume: 'Продолжи',
     queueResumeTip: 'Паузирано од Stop — продолжи да ги праќаш редените обраќања',
     queueStuckTitle: 'Порака во редот не е пратена',
-    queueStuckBody: 'Едно редено обраќање постојано не успеваше да се прати. Сè уште е во редот — пробај пак да го пратиш.',
+    queueStuckBody:
+      'Едно редено обраќање постојано не успеваше да се прати. Сè уште е во редот — пробај пак да го пратиш.',
     previewUnavailable: 'Прегледот не е достапен',
     dictating: 'Диктирање',
     preparingAudio: 'Подготвување аудио',
@@ -1899,7 +1958,7 @@ export const torbeski = defineLocale({
       'composer.sendQueued': 'прати го следниот закажан ред',
       'keybinds.openPanel': 'сите кратенки на тастатурата',
       'composer.cancel': 'затвори го прозорчето · откажи го извршувањето',
-      'composer.history': 'менувај прозорче / историја',
+      'composer.history': 'менувај прозорче / историја'
     },
     attachUrlTitle: 'Прикачи URL',
     attachUrlDesc: 'OpenAmer ќе ја преземе страницата и ќе ја вклучи како контекст за овој ред.',
@@ -1923,19 +1982,20 @@ export const torbeski = defineLocale({
     snippets: {
       codeReview: {
         label: 'Преглед на код',
-        description: 'Провери ја тековната промена за регресии, пропуштени гранични случаи и тестови што недостасуваат.',
-        text: 'Прегледај го ова за грешки, регресии и тестови што недостасуваат.',
+        description:
+          'Провери ја тековната промена за регресии, пропуштени гранични случаи и тестови што недостасуваат.',
+        text: 'Прегледај го ова за грешки, регресии и тестови што недостасуваат.'
       },
       implementationPlan: {
         label: 'План за имплементација',
         description: 'Опиши пристап пред да го допреш кодот за да остане дифот фокусиран.',
-        text: 'Направи краток план за имплементација пред да го менуваш кодот.',
+        text: 'Направи краток план за имплементација пред да го менуваш кодот.'
       },
       explainThis: {
         label: 'Објасни го ова',
         description: 'Помини низ тоа како работи избраниот код и поврзи со клучните фајлови.',
-        text: 'Објасни како работи ова и покажи ми ги клучните фајлови.',
-      },
+        text: 'Објасни како работи ова и покажи ми ги клучните фајлови.'
+      }
     },
     message: 'Порака',
     wakingProfile: profile => `Се будам ${profile}…`,
@@ -1945,20 +2005,20 @@ export const torbeski = defineLocale({
     newSessionPlaceholders: [
       'Што градиме?',
       'Дај задача на OpenAmer',
-      "Шо ти е на ум?",
+      'Шо ти е на ум?',
       'Опиши шо ти треба',
       'Шо да решиме?',
       'Прашај било шо',
-      'Почни со цел',
+      'Почни со цел'
     ],
     followUpPlaceholders: [
       'Прати продолжение',
       'Додај повеќе контекст',
       'Прецизирај го барањето',
-      "Шо е следно?",
+      'Шо е следно?',
       'Продолжи',
       'Развиј понатаму',
-      'Прилагоди или продолжи',
+      'Прилагоди или продолжи'
     ],
     startVoice: 'Започни гласовен разговор',
     queueMessage: 'Стави порака во ред',
@@ -1994,7 +2054,7 @@ export const torbeski = defineLocale({
       '/resume': 'продолжи претходна сесија',
       '/details': 'контролирај го нивото на детали на транскриптот',
       '/copy': 'копирај го изборот или последната порака од асистентот',
-      '/quit': 'излези од OpenAmer',
+      '/quit': 'излези од OpenAmer'
     },
     queued: count => `${count} Во ред`,
     queuedPaused: count => `${count} Во ред — паузирано`,
@@ -2002,7 +2062,7 @@ export const torbeski = defineLocale({
     previewLabel: label => `Преглед ${label}`,
     couldNotPreview: label => `Не може да се прегледа ${label}`,
     removeAttachment: label => `Отстрани ${label}`,
-    url: 'URL…',
+    url: 'URL…'
   },
   statusStack: {
     agents: 'Агенти',
@@ -2032,8 +2092,10 @@ export const torbeski = defineLocale({
       viewAsList: 'Прикажи како список',
       revert: 'Врати',
       revertAll: 'Врати сѐ',
-      revertConfirm: 'Да се отфрлат промените на оваа датотека и да се врати во зачуваната состојба? Ова не може да се врати.',
-      revertAllConfirm: 'Да се отфрлат сите промени и датотеките да се вратат во зачуваната состојба? Ова не може да се врати.',
+      revertConfirm:
+        'Да се отфрлат промените на оваа датотека и да се врати во зачуваната состојба? Ова не може да се врати.',
+      revertAllConfirm:
+        'Да се отфрлат сите промени и датотеките да се вратат во зачуваната состојба? Ова не може да се врати.',
       staged: 'Подготвени',
       noChanges: 'Нема промени',
       notRepo: 'Не е гит складиште',
@@ -2050,13 +2112,14 @@ export const torbeski = defineLocale({
       openPr: 'Отвори PR',
       ghMissing: 'Инсталирај ГитХаб CLI (gh) и најави се за да отвораш PR',
       agentShip: 'Побарај од OpenAmer да отвори PR',
-      agentShipPrompt: 'Прегледајте ги тековните промени, коммитувајте ги со јасна conventional-commit порака, пушнувајте ја гранката и отворете pull request.',
+      agentShipPrompt:
+        'Прегледајте ги тековните промени, коммитувајте ги со јасна conventional-commit порака, пушнувајте ја гранката и отворете pull request.',
       newBranch: 'Нова гранка',
       branchOffFrom: base => `Нова гранка од ${base}`,
       switchTo: branch => `Префрли се на ${branch}`,
       switchFailed: branch => `Не можевме да се префрлиме на ${branch}`,
-      worktrees: 'Работни дрва',
-    },
+      worktrees: 'Работни дрва'
+    }
   },
   shell: {
     statusbar: {
@@ -2080,18 +2143,19 @@ export const torbeski = defineLocale({
           subagent_definitions: 'Дефиниции за субагенти',
           system_prompt: 'Системски промпт',
           tool_definitions: 'Дефиниции за алатки',
-          mcp: 'MCP',
+          mcp: 'MCP'
         },
         empty: 'Нема податоци за контекст',
         loading: 'Вчитување на разбивка…',
         title: 'Искористеност на контекст',
         percentFull: percent => `${percent}% полно`,
-        tokenSummary: (used, max) => `${used} / ${max} токени`,
+        tokenSummary: (used, max) => `${used} / ${max} токени`
       },
       openContextUsage: 'Отвори разбивка на искористеност на контекст',
       session: 'Сесија',
       runtimeSessionElapsed: 'Изминато од сесијата',
-      yoloOn: 'YOLO вклучено — автоматски одобрува опасни команди. Кликни за исклучување. Shift+click го префрла глобално.',
+      yoloOn:
+        'YOLO вклучено — автоматски одобрува опасни команди. Кликни за исклучување. Shift+click го префрла глобално.',
       yoloOff: 'YOLO исклучено — кликни за автоматско одобрување опасни команди. Shift+click го префрла глобално.',
       modelNone: 'нема',
       noModel: 'нема модел',
@@ -2132,7 +2196,7 @@ export const torbeski = defineLocale({
       failed: count => `${count} неуспешни`,
       running: count => `${count} активни`,
       modelTitle: (provider, model) => `Модел · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
     },
     windowControls: 'Контроли на прозорецот',
     paneControls: 'Контроли на панелот',
@@ -2142,7 +2206,7 @@ export const torbeski = defineLocale({
       noModels: 'Не се најдоа модели',
       editModels: 'Уреди модели…',
       refreshModels: 'Освежи модели',
-      fast: 'Брзо',
+      fast: 'Брзо'
     },
     modelOptions: {
       noOptions: 'Нема опции за овој модел',
@@ -2158,7 +2222,7 @@ export const torbeski = defineLocale({
       max: 'Максимум',
       ultra: 'Ултра',
       updateFailed: 'Ажурирањето на опцијата на моделот не успеа',
-      fastFailed: 'Ажурирањето на брзиот режим не успеа',
+      fastFailed: 'Ажурирањето на брзиот режим не успеа'
     },
     gatewayMenu: {
       gateway: 'Гејтвеј',
@@ -2173,7 +2237,7 @@ export const torbeski = defineLocale({
       connection: label => `Поврзување: ${label}`,
       recentActivity: 'Неодамнешна активност',
       viewAllLogs: 'Види ги сите дневници →',
-      messagingPlatforms: 'Платформи за пораки',
+      messagingPlatforms: 'Платформи за пораки'
     },
     approvalMode: {
       title: 'Режим на одобрување',
@@ -2183,8 +2247,8 @@ export const torbeski = defineLocale({
       smart: 'Паметно',
       smartDescription: 'Автоматски процени ги акциите и прашај кога е потребно',
       off: 'Исклучено',
-      offDescription: 'Изврши без барања за одобрување',
-    },
+      offDescription: 'Изврши без барања за одобрување'
+    }
   },
   rightSidebar: {
     aria: 'Десна странична лента',
@@ -2220,7 +2284,7 @@ export const torbeski = defineLocale({
     terminalNew: 'Нов терминал',
     terminalCloseOthers: 'Затвори други',
     terminalCloseAll: 'Затвори сите',
-    addToChat: 'Додај во разговор',
+    addToChat: 'Додај во разговор'
   },
   preview: {
     binaryTitle: 'Ova liči na binarna datoteka',
@@ -2232,7 +2296,8 @@ export const torbeski = defineLocale({
     editing: 'Ureduvanje',
     unsavedChanges: 'Nesohraneti promeni',
     diskChangedTitle: 'Datotekata e smeneta na diskot',
-    diskChangedBody: 'Ova datoteka e smeneta otkako ja otvori. Da ja prepišeš so tvojava verzija, ili da gi otfrliš izmenite i da ja včitaš povtorno?',
+    diskChangedBody:
+      'Ova datoteka e smeneta otkako ja otvori. Da ja prepišeš so tvojava verzija, ili da gi otfrliš izmenite i da ja včitaš povtorno?',
     overwrite: 'Prepiši',
     discardReload: 'Odbij & včitaj',
     console: {
@@ -2253,7 +2318,7 @@ export const torbeski = defineLocale({
       sentTitle: 'Prateno vo čet',
       messages: count => `${count} пораки од конзолата`,
       selected: count => `${count} избрани`,
-      sentMessage: count => `${count} запис во дневникот${count === 1 ? 'y' : 'ies'} додаден во композерот`,
+      sentMessage: count => `${count} запис во дневникот${count === 1 ? 'y' : 'ies'} додаден во композерот`
     },
     web: {
       appFailedToBoot: 'Aplikacijata za pregled ne se startuva',
@@ -2274,20 +2339,23 @@ export const torbeski = defineLocale({
       reloadingNow: 'Pregledot se včituva povtorno sega.',
       restartFailedTitle: 'Restartuvanjeto na pregledot ne uspea.',
       restartFailedMessage: 'OpenAmer ne može da go restartuva serverot.',
-      stillWorking: 'OpenAmer ušte raboti, no rezultatot za restart ušte ne stigna. Server-komandata može da e vo preden plan.',
+      stillWorking:
+        'OpenAmer ušte raboti, no rezultatot za restart ušte ne stigna. Server-komandata može da e vo preden plan.',
       workspaceReloading: 'Rabotniot prostor se smeni, pregledot se včituva povtorno.',
-      moduleMimeDescription: 'Modul-skriptite se serviraat so pogrešen MIME tip. Ova obično znači deka statičen fajl-server servira Vite/React aplikacija namesto dev-serverot na projektot.',
+      moduleMimeDescription:
+        'Modul-skriptite se serviraat so pogrešen MIME tip. Ova obično znači deka statičen fajl-server servira Vite/React aplikacija namesto dev-serverot na projektot.',
       unreachableDescription: 'Stranicata za pregled ne e dostapna.',
       fallbackTitle: 'Pregled',
       lookingRestart: taskId => `OpenAmer бара сервер за преглед за рестартирање (${taskId})`,
       startRestartFailed: message => `Не можеше да се започне рестартирањето на серверот: ${message}`,
-      finishedRestarting: message => `OpenAmer го заврши рестартирањето на серверот за преглед${message ? `: ${message}` : ''}`,
+      finishedRestarting: message =>
+        `OpenAmer го заврши рестартирањето на серверот за преглед${message ? `: ${message}` : ''}`,
       failedRestarting: message => `Рестартирањето на серверот не успеа: ${message}`,
       fileChanged: url => `Датотеката е променета, повторно се вчитува прегледот: ${url}`,
       filesChanged: (count, url) => `${count} промени во датотеки, повторно се вчитува прегледот: ${url}`,
       watchFailed: message => `Не можеше да се следи датотеката за преглед: ${message}`,
       loadFailedConsole: (code, message) => `Вчитувањето не успеа${code ? ` (${code})` : ''}: ${message}`,
-      openTarget: url => `Отвори ${url}`,
+      openTarget: url => `Отвори ${url}`
     },
     unknownSize: 'nepoznata golemina',
     tab: 'Преглед',
@@ -2310,7 +2378,7 @@ export const torbeski = defineLocale({
     binaryBody: label => `Прегледот на ${label} може да прикаже нечитлив текст.`,
     largeBody: (label, size) => `${label} е ${size}. OpenAmer ќе прикаже само првите 512 КБ.`,
     noInlineBody: mimeType => `${mimeType || 'This file type'} може да се прикачи како контекст.`,
-    saveFailed: message => `Не можеше да се зачува: ${message}`,
+    saveFailed: message => `Не можеше да се зачува: ${message}`
   },
   zones: {
     showHeader: 'Pokaži zaglavje',
@@ -2318,7 +2386,8 @@ export const torbeski = defineLocale({
     minimize: 'Minimiziraj',
     restore: 'Vrati',
     closeRunningTitle: 'Zatvori ja tabata što raboti?',
-    closeRunningBody: 'Ovoj razgovor ušte raboti (ili čeka na tvoj vnos). Zatvoranjeto na tabata go skriva — sesijata go čuva napredokot i može da se otvori povtorno od straničnata traka.',
+    closeRunningBody:
+      'Ovoj razgovor ušte raboti (ili čeka na tvoj vnos). Zatvoranjeto na tabata go skriva — sesijata go čuva napredokot i može da se otvori povtorno od straničnata traka.',
     closeRunningConfirm: 'Zatvori tab',
     closeOthers: 'Zatvori drugite',
     closeToRight: 'Zatvori desno',
@@ -2354,8 +2423,9 @@ export const torbeski = defineLocale({
     customZoneName: count => `Прилагодена ${count}-зона`,
     layoutNamePlaceholder: fallback => `Име на распоред (${fallback})`,
     saveApply: 'Зачувај и примени',
-    notExpressible: 'овој распоред е меѓусебно поврзан (pinwheel) — сè уште не може да се изрази како вгнездени поделби',
-    zoneCount: count => `${count} зоны`,
+    notExpressible:
+      'овој распоред е меѓусебно поврзан (pinwheel) — сè уште не може да се изрази како вгнездени поделби',
+    zoneCount: count => `${count} зоны`
   },
   assistant: {
     approval: {
@@ -2370,7 +2440,8 @@ export const torbeski = defineLocale({
       alwaysAllowMenu: 'Секогаш дозволи…',
       jumpToApproval: 'Потребно е одобрување',
       reject: 'Одбиј',
-      alwaysDescription: pattern => `Ова го додава шаблонот „${pattern}“ во вашата постојана листа за дозволи (~/.openamer/config.yaml). OpenAmer нема повторно да праша за команди како оваа — во оваа сесија или во која било идна.`,
+      alwaysDescription: pattern =>
+        `Ова го додава шаблонот „${pattern}“ во вашата постојана листа за дозволи (~/.openamer/config.yaml). OpenAmer нема повторно да праша за команди како оваа — во оваа сесија или во која било идна.`
     },
     clarify: {
       notReady: 'Барањето за појаснување сè уште не е готово',
@@ -2384,7 +2455,7 @@ export const torbeski = defineLocale({
       continueLabel: 'Продолжи',
       lateAnswerTip: 'Подготви го овој одговор како следна порака',
       lateAnswerHint: 'Овој промпт повеќе не чека. Избери опција за да го подготвиш како следна порака.',
-      lateAnswer: (question, choice) => `Re: "${question}" — мојот одговор: ${choice}`,
+      lateAnswer: (question, choice) => `Re: "${question}" — мојот одговор: ${choice}`
     },
     tool: {
       code: 'Код',
@@ -2418,13 +2489,13 @@ export const torbeski = defineLocale({
         ran: 'Извршено',
         running: 'Извршува',
         ranCode: 'Изврши код',
-        runningCode: 'Скриптирање',
+        runningCode: 'Скриптирање'
       },
       recoveredMany: count => `Започна по ${count} неуспешни чекори`,
       failedMany: count => `${count} чекори не успеаја`,
       prefixes: {
         browser: 'Прелистувач',
-        web: 'Веб',
+        web: 'Веб'
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,
@@ -2432,126 +2503,127 @@ export const torbeski = defineLocale({
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Извршува ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Извршува ${action.toLowerCase()}`,
+        runningTool: action => `Извршува ${action.toLowerCase()}`
       },
       titles: {
         browser_click: {
           done: 'Кликна на елемент од страницата',
           pending: 'Клика на елемент од страницата',
-          pendingAction: 'Клика',
+          pendingAction: 'Клика'
         },
         browser_fill: {
           done: 'Пополнето поле во формулар',
           pending: 'Пополнување поле во формулар',
-          pendingAction: 'Пополнување',
+          pendingAction: 'Пополнување'
         },
         browser_navigate: {
           done: 'Отворена страница',
           pending: 'Отворање страница',
-          pendingAction: 'Отворање',
+          pendingAction: 'Отворање'
         },
         browser_snapshot: {
           done: 'Направена снимка на страница',
           pending: 'Снимање слика од страница',
-          pendingAction: 'Снимање',
+          pendingAction: 'Снимање'
         },
         browser_take_screenshot: {
           done: 'Снимена екранска слика',
           pending: 'Снимање екранска слика',
-          pendingAction: 'Снимање',
+          pendingAction: 'Снимање'
         },
         browser_type: {
           done: 'Напишано на страница',
           pending: 'Пишување на страница',
-          pendingAction: 'Пишување',
+          pendingAction: 'Пишување'
         },
         clarify: {
           done: 'Поставено прашање',
           pending: 'Поставување прашање',
-          pendingAction: 'Прашување',
+          pendingAction: 'Прашување'
         },
         cronjob: {
           done: 'Крон задача',
           pending: 'Закажување крон задача',
-          pendingAction: 'Закажување',
+          pendingAction: 'Закажување'
         },
         edit_file: {
           done: 'Уреден фајл',
           pending: 'Уредување фајл',
-          pendingAction: 'Уредување',
+          pendingAction: 'Уредување'
         },
         execute_code: {
           done: 'Извршен код',
           pending: 'Скриптирање',
-          pendingAction: 'Скриптирање',
+          pendingAction: 'Скриптирање'
         },
         image_generate: {
           done: 'Генерирана слика',
           pending: 'Генерирање слика',
-          pendingAction: 'Генерирање',
+          pendingAction: 'Генерирање'
         },
         list_files: {
           done: 'Излистани фајлови',
           pending: 'Излистување датотеки',
-          pendingAction: 'Излистување',
+          pendingAction: 'Излистување'
         },
         patch: {
           done: 'Закрпена датотека',
           pending: 'Закрпување датотека',
-          pendingAction: 'Закрпување',
+          pendingAction: 'Закрпување'
         },
         read_file: {
           done: 'Прочитана датотека',
           pending: 'Читање датотека',
-          pendingAction: 'Читање',
+          pendingAction: 'Читање'
         },
         search_files: {
           done: 'Пребарани датотеки',
           pending: 'Пребарување датотеки',
-          pendingAction: 'Пребарување',
+          pendingAction: 'Пребарување'
         },
         session_search_recall: {
           done: 'Пребарана историја на сесијата',
           pending: 'Пребарување историја на сесија',
-          pendingAction: 'Пребарување',
+          pendingAction: 'Пребарување'
         },
         terminal: {
           done: 'Извршена команда',
           pending: 'Извршување команда',
-          pendingAction: 'Извршување',
+          pendingAction: 'Извршување'
         },
         todo: {
           done: 'Ажурирани задачи',
           pending: 'Ажурирање задачи',
-          pendingAction: 'Ажурирање',
+          pendingAction: 'Ажурирање'
         },
         vision_analyze: {
           done: 'Анализирана слика',
           pending: 'Анализирање слика',
-          pendingAction: 'Анализирање',
+          pendingAction: 'Анализирање'
         },
         web_extract: {
           done: 'Прочитана веб-страница',
           pending: 'Читање веб-страница',
-          pendingAction: 'Читање',
+          pendingAction: 'Читање'
         },
         web_search: {
           done: 'Пребарано на веб',
           pending: 'Пребарување на веб',
-          pendingAction: 'Пребарување',
+          pendingAction: 'Пребарување'
         },
         write_file: {
           done: 'Изменет фајл',
           pending: 'Изменување на фајл',
-          pendingAction: 'Изменување',
-        },
-      },
+          pendingAction: 'Изменување'
+        }
+      }
     },
     thread: {
       loadingSession: 'Вчитување сесија',
       showEarlier: 'Прикажи пораки од претходно',
       loadingResponse: 'OpenAmer вчитува одговор',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       thinking: 'Размислува',
@@ -2579,8 +2651,8 @@ export const torbeski = defineLocale({
       restoreNext: 'Врати следна контролна точка',
       goForward: 'Оди напред',
       sendEdited: 'Испрати уредена порака',
-      attachingFile: 'Прикачување…',
-    },
+      attachingFile: 'Прикачување…'
+    }
   },
   boot: {
     ready: 'OpenAmer Desktop е подготвен',
@@ -2590,7 +2662,7 @@ export const torbeski = defineLocale({
       loadingSettings: 'Вчитување на OpenAmer поставки',
       loadingSessions: 'Вчитување на неодамнешни сесии',
       startingDesktopConnection: 'Започнување на desktop конекција',
-      startingOpenAmerDesktop: 'Започнување на OpenAmer Desktop…',
+      startingOpenAmerDesktop: 'Започнување на OpenAmer Desktop…'
     },
     errors: {
       backgroundExited: 'OpenAmer процес во позадина заврши.',
@@ -2599,13 +2671,15 @@ export const torbeski = defineLocale({
       desktopBootFailed: 'Стартувањето на Desktop не успеа',
       gatewayConnectionLost: 'Загубена конекција до gateway',
       gatewaySignInRequired: 'Потребна најава на gateway',
-      ipcBridgeUnavailable: 'Desktop IPC мост е недозволен.',
+      ipcBridgeUnavailable: 'Desktop IPC мост е недозволен.'
     },
     failure: {
-      title: "OpenAmer не можеше да стартува",
-      description: "Gateway во позадина не се стартува. Обиди се еден од чекорите за опоравак подолу. Ништо тука не ги брише твоите чатови или поставки.",
+      title: 'OpenAmer не можеше да стартува',
+      description:
+        'Gateway во позадина не се стартува. Обиди се еден од чекорите за опоравак подолу. Ништо тука не ги брише твоите чатови или поставки.',
       remoteTitle: 'Потребна најава на remote gateway',
-      remoteDescription: 'Твојата remote gateway сесија истече. Најави се повторно за да се поврзеш. Ништо тука не ги брише твоите чатови или поставки.',
+      remoteDescription:
+        'Твојата remote gateway сесија истече. Најави се повторно за да се поврзеш. Ништо тука не ги брише твоите чатови или поставки.',
       retry: 'Обиди се повторно',
       repairInstall: 'Поправка на инсталација',
       useLocalGateway: 'Користи локален gateway',
@@ -2613,9 +2687,11 @@ export const torbeski = defineLocale({
       back: 'Назад',
       openLogs: 'Отвори логови',
       repairHint: 'Поправката повторно го стартува инсталаторот и може да трае неколку минути на нова машина.',
-      remoteSignInHint: signInLabel => `Одјавува од зачуваната remote browser сесија, потоа отвора ${signInLabel}. Користи локален gateway за да превключиш на вграден backend.`,
+      remoteSignInHint: signInLabel =>
+        `Одјавува од зачуваната remote browser сесија, потоа отвора ${signInLabel}. Користи локален gateway за да превключиш на вграден backend.`,
       signOutAndSignIn: 'Одјави се & најави се',
-      remoteFailureHint: 'Проверете го gateway URL и најавата под Gateway поставки, или превключете на локален gateway.',
+      remoteFailureHint:
+        'Проверете го gateway URL и најавата под Gateway поставки, или превключете на локален gateway.',
       hideRecentLogs: 'Skrij nedavne dnevnike',
       showRecentLogs: 'Pokaži nedavne dnevnike',
       signedInTitle: 'Prijavljen',
@@ -2625,11 +2701,12 @@ export const torbeski = defineLocale({
       signInFailed: 'Prijava neuspešna',
       signInToRemoteGateway: 'Prijavi se v oddaljeni vratnik',
       signInWithProvider: provider => `Prijavi se z ${provider}`,
-      identityProvider: 'tvoj ponudnik identitete',
-    },
+      identityProvider: 'tvoj ponudnik identitete'
+    }
   },
   remoteDisplayBanner: {
-    message: reason => `Programska risba aktivna — zaznan oddaljeni prikaz (${reason}). GPU pospešek onemogočen, da se prepreči treperenje.`,
+    message: reason =>
+      `Programska risba aktivna — zaznan oddaljeni prikaz (${reason}). GPU pospešek onemogočen, da se prepreči treperenje.`
   },
   artifacts: {
     search: 'Пребарај артефакти...',
@@ -2663,7 +2740,7 @@ export const torbeski = defineLocale({
     kindLink: 'линк',
     chat: 'Чет',
     copyUrl: 'Копирај URL',
-    copyPath: 'Копирај патека',
+    copyPath: 'Копирај патека'
   },
   updates: {
     stages: {
@@ -2678,7 +2755,7 @@ export const torbeski = defineLocale({
       done: 'Ажурирањето е завршено',
       manual: 'Ажурирајте од вашиот терминал',
       guiSkew: 'Ажурирајте ја десктоп апликацијата',
-      error: 'Ажурирањето е паузирано',
+      error: 'Ажурирањето е паузирано'
     },
     checking: 'Барање ажурирања…',
     checkFailedTitle: 'Не можевме да провериме за ажурирања',
@@ -2693,20 +2770,25 @@ export const torbeski = defineLocale({
     availableBody: 'Подготвена е нова верзија на OpenAmer за инсталирање.',
     availableTitleBackend: 'Достапно е ажурирање на backend-от',
     availableBodyBackend: 'Подготвена е понова верзија на поврзаниот OpenAmer backend за инсталирање.',
-    availableBodyNoChangelog: 'Подготвена е понова верзија. Белешките за изданието не се достапни за овој тип на инсталација.',
+    availableBodyNoChangelog:
+      'Подготвена е понова верзија. Белешките за изданието не се достапни за овој тип на инсталација.',
     updateNow: 'Ажурирај сега',
     maybeLater: 'Можеби подоцна',
     moreChanges: count => `+ ${count} уште промени ${count === 1 ? '' : 's'} вклучени.`,
     manualTitle: 'Ажурирајте од вашиот терминал',
-    manualBody: 'Го инсталиравте OpenAmer од командната линија, па затоа и ажурирањата се извршуваат таму. Залепете го ова во вашиот терминал:',
+    manualBody:
+      'Го инсталиравте OpenAmer од командната линија, па затоа и ажурирањата се извршуваат таму. Залепете го ова во вашиот терминал:',
     manualPickedUp: 'OpenAmer ќе ја препознае новата верзија следниот пат кога ќе го стартувате.',
     guiSkewTitle: 'Ажурирајте ја десктоп апликацијата',
-    guiSkewBody: 'Backend-от беше ажуриран, но овој пакет на десктоп апликацијата не беше променет. Ажурирајте го или реинсталирајте го OpenAmer десктоп апликацијата (вашиот AppImage / .deb / .rpm) за да се совпаднат.',
+    guiSkewBody:
+      'Backend-от беше ажуриран, но овој пакет на десктоп апликацијата не беше променет. Ажурирајте го или реинсталирајте го OpenAmer десктоп апликацијата (вашиот AppImage / .deb / .rpm) за да се совпаднат.',
     copy: 'Копирај',
     copied: 'Копирано',
     done: 'Готово',
-    applyingBody: 'Ажурирачот на OpenAmer презема контрола во сопствен прозорец и автоматски го повторно отвора OpenAmer кога ќе заврши. Ве молиме не го отворајте OpenAmer рачно додека се ажурира.',
-    applyingBodyBackend: 'Далечниот backend го применува ажурирањето и ќе се рестартира. OpenAmer автоматски се поврзува повторно кога ќе биде достапен.',
+    applyingBody:
+      'Ажурирачот на OpenAmer презема контрола во сопствен прозорец и автоматски го повторно отвора OpenAmer кога ќе заврши. Ве молиме не го отворајте OpenAmer рачно додека се ажурира.',
+    applyingBodyBackend:
+      'Далечниот backend го применува ажурирањето и ќе се рестартира. OpenAmer автоматски се поврзува повторно кога ќе биде достапен.',
     applyingClose: 'Овој прозорец ќе се затвори додека трае ажурирањето, потоа OpenAmer ќе се отвори сам.',
     errorTitle: 'Ажурирањето не заврши',
     errorBody: 'Нема грижи — ништо не е изгубено. Можете да се обидете повторно сега.',
@@ -2717,12 +2799,13 @@ export const torbeski = defineLocale({
       restarting: 'Backend-от се рестартира за да го вчита ажурирањето…',
       notAvailable: 'Ажурирањето не е достапно за овој backend.',
       failed: 'Ажурирањето на backend-от не успеа.',
-      noReturn: 'Backend-от не се врати онлајн. Ажурирањето можеби не е завршено — проверете го хостот на backend-от.',
+      noReturn: 'Backend-от не се врати онлајн. Ажурирањето можеби не е завршено — проверете го хостот на backend-от.'
     },
     appErrors: {
-      updateLocked: 'Ажурирањето е прекинато: друг прозорец на OpenAmer или терминал што го извршува openamer ја држи оваа инсталација отворена. Затворете го и обидете се повторно.',
-      updateFailed: 'Ажурирањето не заврши. Нема грижи — ништо не е изгубено. Можете да се обидете повторно сега.',
-    },
+      updateLocked:
+        'Ажурирањето е прекинато: друг прозорец на OpenAmer или терминал што го извршува openamer ја држи оваа инсталација отворена. Затворете го и обидете се повторно.',
+      updateFailed: 'Ажурирањето не заврши. Нема грижи — ништо не е изгубено. Можете да се обидете повторно сега.'
+    }
   },
   install: {
     stageStates: {
@@ -2730,25 +2813,29 @@ export const torbeski = defineLocale({
       running: 'Инсталирање',
       succeeded: 'Готово',
       skipped: 'Прескокнато',
-      failed: 'Не успеа',
+      failed: 'Не успеа'
     },
     oneTimeTitle: 'OpenAmer бара еднократна инсталација',
-    unsupportedDesc: platform => `Автоматската инсталација при првото стартување се уште не е достапна на ${platform}. Отвори Терминал и изврши ја командата подолу, потоа повторно стартувај ја оваа апликација. Следните стартувања ќе го прескокнат овој чекор.`,
+    unsupportedDesc: platform =>
+      `Автоматската инсталација при првото стартување се уште не е достапна на ${platform}. Отвори Терминал и изврши ја командата подолу, потоа повторно стартувај ја оваа апликација. Следните стартувања ќе го прескокнат овој чекор.`,
     installCommand: 'Команда за инсталација',
     copyCommand: 'Копирај команда',
     viewDocs: 'Види документација за инсталација',
     installTo: 'Ќе се инсталира во',
     retryAfterRun: 'Го извршив -- обиди се повторно',
     setupChoiceTitle: 'Постави OpenAmer за десктоп',
-    setupChoiceDesc: 'Поврзи ја оваа апликација со OpenAmer портал што веќе го користиш, или инсталирај OpenAmer локално на овој компјутер.',
+    setupChoiceDesc:
+      'Поврзи ја оваа апликација со OpenAmer портал што веќе го користиш, или инсталирај OpenAmer локално на овој компјутер.',
     connectExistingTitle: 'Поврзи се со постоечки OpenAmer',
     connectExistingShort: 'Поврзи постоечки',
-    connectExistingDesc: 'Користи далечински заднински дел со токен за сесија или најава преку прелистувач. Нема да започне локална инсталација.',
+    connectExistingDesc:
+      'Користи далечински заднински дел со токен за сесија или најава преку прелистувач. Нема да започне локална инсталација.',
     installLocalTitle: 'Инсталирај OpenAmer локално',
     installLocalDesc: 'Спушти OpenAmer, создај му Python окружување и стартувај го заднинскиот дел на овој компјутер.',
     localStartUnavailable: 'Локалната инсталација не можеше да започне. Рестартирај го OpenAmer десктоп и пробај пак.',
     remoteSetupTitle: 'Поврзи се со постоечки OpenAmer',
-    remoteSetupDesc: 'Внеси ја URL-адресата на порталот. OpenAmer десктоп ќе препознае дали му треба токен или најава преку прелистувач.',
+    remoteSetupDesc:
+      'Внеси ја URL-адресата на порталот. OpenAmer десктоп ќе препознае дали му треба токен или најава преку прелистувач.',
     remoteUrlTitle: 'URL на порталот',
     remoteUrlDesc: 'Користи ја основната URL на OpenAmer порталот, вклучувајќи https:// кога е далечински.',
     remoteUrlPlaceholder: 'https://gateway.example.com/openamer',
@@ -2775,8 +2862,10 @@ export const torbeski = defineLocale({
     failedTitle: 'Установка не удалась',
     settingUpTitle: 'Настройка агента OpenAmer',
     finishingTitle: 'Завершение',
-    failedDesc: 'Один из этапов установки не выполнен. В Windows это может произойти, если запущен другой экземпляр OpenAmer CLI или настольного приложения. Остановите все запущенные экземпляры OpenAmer и повторите попытку. Полный журнал доступен в подробностях ниже или в журнале настольного приложения.',
-    activeDesc: 'Ова е еднократно поставување. Инсталаторот на OpenAmer ги презема зависностите и ја подесува вашата машина. Следните стартувања ќе го прескокнат овој чекор.',
+    failedDesc:
+      'Один из этапов установки не выполнен. В Windows это может произойти, если запущен другой экземпляр OpenAmer CLI или настольного приложения. Остановите все запущенные экземпляры OpenAmer и повторите попытку. Полный журнал доступен в подробностях ниже или в журнале настольного приложения.',
+    activeDesc:
+      'Ова е еднократно поставување. Инсталаторот на OpenAmer ги презема зависностите и ја подесува вашата машина. Следните стартувања ќе го прескокнат овој чекор.',
     progress: (completed, total) => `${completed} од ${total} чекори завршени`,
     currentStage: stage => ` -- сега: ${stage}`,
     fetchingManifest: 'Се презема манифестот на инсталаторот...',
@@ -2790,10 +2879,10 @@ export const torbeski = defineLocale({
     transcriptSaved: 'Целосниот транскрипт е зачуван во',
     copiedOutput: 'Копирано!',
     copyOutput: 'Копирај излез',
-    reloadRetry: 'Вчитај повторно и обиди се пак',
+    reloadRetry: 'Вчитај повторно и обиди се пак'
   },
   onboarding: {
-    headerTitle: "Ајде да те поставиме со OpenAmer агент",
+    headerTitle: 'Ајде да те поставиме со OpenAmer агент',
     headerDesc: 'Поврзи давател на модел за да почнеш разговор. Повеќето опции се со еден клик.',
     preparingInstall: 'OpenAmer го завршува инсталирањето. Ова обично трае под минута при првото стартување.',
     starting: 'Се стартува OpenAmer…',
@@ -2801,7 +2890,7 @@ export const torbeski = defineLocale({
     collapse: 'Собери',
     otherProviders: 'Други даватели',
     haveApiKey: 'Имам API клуч',
-    chooseLater: "Ќе изберам давател подоцна",
+    chooseLater: 'Ќе изберам давател подоцна',
     recommended: 'Препорачано',
     connected: 'Поврзано',
     featuredPitch: 'Една претплата, над 300 напредни модели — препорачаниот начин за користење на OpenAmer',
@@ -2810,28 +2899,29 @@ export const torbeski = defineLocale({
     apiKeyOptions: {
       fireworks: {
         short: 'директен API за модели',
-        description: 'Директен пристап до модели хостирани на Fireworks AI.',
+        description: 'Директен пристап до модели хостирани на Fireworks AI.'
       },
       openrouter: {
         short: 'еден клуч, многу модели',
-        description: 'Хостира стотици модели зад еден клуч. Добар стандарден избор за нови инсталации.',
+        description: 'Хостира стотици модели зад еден клуч. Добар стандарден избор за нови инсталации.'
       },
       openai: {
         short: 'модели од класата GPT',
-        description: 'Директен пристап до модели на OpenAI.',
+        description: 'Директен пристап до модели на OpenAI.'
       },
       gemini: {
         short: 'модели Gemini',
-        description: 'Прямой доступ к моделям Google Gemini.',
+        description: 'Прямой доступ к моделям Google Gemini.'
       },
       xai: {
         short: 'Модели Grok',
-        description: 'Прямой доступ к моделям xAI Grok.',
+        description: 'Прямой доступ к моделям xAI Grok.'
       },
       local: {
         short: 'самостоятельный',
-        description: 'Укажите OpenAmer на локальный или самостоятельный OpenAI‑совместимый эндпоинт (vLLM, llama.cpp, Ollama и т.д.).',
-      },
+        description:
+          'Укажите OpenAmer на локальный или самостоятельный OpenAI‑совместимый эндпоинт (vLLM, llama.cpp, Ollama и т.д.).'
+      }
     },
     backToSignIn: 'Назад к входу',
     getKey: 'Получить ключ',
@@ -2844,7 +2934,7 @@ export const torbeski = defineLocale({
     flowSubtitles: {
       pkce: 'Го отвора твојот прелистувач за најава, потоа продолжува тука',
       device_code: 'Отвора страница за проверка во твојот прелистувач — OpenAmer се поврзува автоматски',
-      external: 'Најави се еднаш во терминалот, потоа врати се во разговорот',
+      external: 'Најави се еднаш во терминалот, потоа врати се во разговорот'
     },
     startingSignIn: provider => `Започнува најава за ${provider}...`,
     verifyingCode: provider => `Го проверуваме твојот код со ${provider}...`,
@@ -2858,11 +2948,13 @@ export const torbeski = defineLocale({
     copyAuthCode: 'Копирај го кодот за овластување и залепи го долу.',
     pasteAuthCode: 'Залепи го кодот за овластување',
     reopenAuthPage: 'Отвори ја повторно страницата за овластување',
-    autoBrowser: provider => `Отворивме ${provider} во твојот прелистувач. Овласти го OpenAmer таму и ќе се поврзеш автоматски — нема што да копираш или залепуваш.`,
+    autoBrowser: provider =>
+      `Отворивме ${provider} во твојот прелистувач. Овласти го OpenAmer таму и ќе се поврзеш автоматски — нема што да копираш или залепуваш.`,
     reopenSignInPage: 'Отвори ја повторно страницата за најавување',
     waitingAuthorize: 'Чекаме да овластиш...',
-    externalPending: provider => `${provider} се најавува преку своето CLI. Изврши ја оваа команда во терминал, потоа врати се и избери „Се најавив“:`,
-    signedIn: "Се најавив",
+    externalPending: provider =>
+      `${provider} се најавува преку своето CLI. Изврши ја оваа команда во терминал, потоа врати се и избери „Се најавив“:`,
+    signedIn: 'Се најавив',
     deviceCodeOpened: provider => `Отворивме ${provider} во твојот прелистувач. Внеси го овој код таму:`,
     reopenVerification: 'Отвори ја повторно страницата за проверка',
     copy: 'Копирај',
@@ -2873,7 +2965,7 @@ export const torbeski = defineLocale({
     price: (input, output) => `${input} влез / ${output} излез за милион токени`,
     change: 'Промени',
     startChatting: 'Започни',
-    docs: provider => `${provider} документи`,
+    docs: provider => `${provider} документи`
   },
   modelPicker: {
     title: 'Смени модел',
@@ -2889,24 +2981,25 @@ export const torbeski = defineLocale({
     free: 'Бесплатно',
     freeTier: 'Бесплатен ниво',
     priceTitle: 'Влезна / Излезна цена по милион токени',
-    wasPrice: 'беше',
+    wasPrice: 'беше'
   },
   modelVisibility: {
     title: 'Модели',
     search: 'Пребарај модели',
     noAuthenticatedProviders: 'Нема автентицирани провајдери.',
-    addProvider: 'Додај провајдер…',
+    addProvider: 'Додај провајдер…'
   },
   prompts: {
     gatewayDisconnected: 'OpenAmer гејтвејот не е поврзан',
     sudoSendFailed: 'Не можеше да се испрати лозинката за судо',
     secretSendFailed: 'Не можеше да се испрати тајната',
     sudoTitle: 'Администраторска лозинка',
-    sudoDesc: 'На OpenAmer му е потребна твојата sudo лозинка за да изврши привилегирана команда. Таа се праќа само до твојот локален агент.',
+    sudoDesc:
+      'На OpenAmer му е потребна твојата sudo лозинка за да изврши привилегирана команда. Таа се праќа само до твојот локален агент.',
     sudoPlaceholder: 'sudo лозинка',
     secretTitle: 'Потребна е тајна',
     secretDesc: 'На OpenAmer му е потребен акредитив за да продолжи.',
-    secretPlaceholder: 'тајна вредност',
+    secretPlaceholder: 'тајна вредност'
   },
   desktop: {
     audioReadFailed: 'Не можеше да се прочита снимениот звук',
@@ -2923,7 +3016,8 @@ export const torbeski = defineLocale({
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} за оваа сесија`,
     yoloTitle: 'YOLO',
     yoloToggleFailed: 'Не можеше да се смени YOLO',
-    profileStatus: current => `Профил: ${current}. Користи /profile <name> или избирачот „Нова сесија“ за да започнеш разговор во друг профил.`,
+    profileStatus: current =>
+      `Профил: ${current}. Користи /profile <name> или избирачот „Нова сесија“ за да започнеш разговор во друг профил.`,
     unknownProfile: 'Непознат профил',
     noProfileNamed: (target, available) => `Нема профил со име „${target}“. Достапни: ${available}`,
     newChatsProfile: name => `Новите разговори ќе го користат профилот ${name}.`,
@@ -2933,8 +3027,9 @@ export const torbeski = defineLocale({
     regenerateFailed: 'Повторното создавање не успеа',
     editFailed: 'Уредувањето не успеа',
     resumeFailed: 'Продолжувањето не успеа',
-    resumeStrandedTitle: "Не можеше да се вчита оваа сесија",
-    resumeStrandedBody: 'Врската со оваа сесија не успеа и автоматските обиди се откажаа. Провери дали портата работи, па обиди се повторно.',
+    resumeStrandedTitle: 'Не можеше да се вчита оваа сесија',
+    resumeStrandedBody:
+      'Врската со оваа сесија не успеа и автоматските обиди се откажаа. Провери дали портата работи, па обиди се повторно.',
     resumeRetry: 'Повтори',
     nothingToBranch: 'Нема за разгранување',
     branchNeedsChat: 'Започни или продолжи разговор пред да направиш разгранување.',
@@ -2948,7 +3043,8 @@ export const torbeski = defineLocale({
     archiveFailed: 'Не успеа архивирањето',
     cwdChangeFailed: 'Не успеа промената на работната папка',
     cwdStagedTitle: 'Работната папка е подготвена',
-    cwdStagedMessage: 'Рестартирај го десктоп бекендот за да се применат промените во тековната работна папка во оваа активна сесија.',
+    cwdStagedMessage:
+      'Рестартирај го десктоп бекендот за да се применат промените во тековната работна папка во оваа активна сесија.',
     modelSwitchFailed: 'Не успеа префрлањето на моделот',
     sessionExported: 'Сесијата е извезена',
     sessionExportFailed: 'Не можеше да се извезе сесијата',
@@ -2974,32 +3070,32 @@ export const torbeski = defineLocale({
       success: platform => `Предадено на ${platform}. Продолжи тука во секое време.`,
       systemNote: platform => `↻ Предадено на ${platform} — продолжи тука во секое време.`,
       failed: error => `Предавањето не успеа: ${error}`,
-      timedOut: 'Истече времето за чекање на гејтвејот. Дали `openamer gateway` работи?',
-    },
+      timedOut: 'Истече времето за чекање на гејтвејот. Дали `openamer gateway` работи?'
+    }
   },
   errors: {
     genericFailure: 'Нешто тргна наопаку',
     boundaryTitle: 'Нешто се расипа во интерфејсот',
     boundaryDesc: 'Приказот сретна неочекувана грешка. Вашите разговори и поставки се безбедни.',
     reloadWindow: 'Презареди прозорец',
-    openLogs: 'Отвори логови',
+    openLogs: 'Отвори логови'
   },
   ui: {
     search: {
-      clear: 'Исчисти пребарување',
+      clear: 'Исчисти пребарување'
     },
     pagination: {
       label: 'страничење',
       previous: 'Прет',
       previousAria: 'Оди на претходна страна',
       next: 'След',
-      nextAria: 'Оди на следна страна',
+      nextAria: 'Оди на следна страна'
     },
     sidebar: {
       title: 'Странична лента',
       description: 'Ја прикажува мобилната странична лента.',
-      toggle: 'Вклучи/исклучи странична лента',
-    },
+      toggle: 'Вклучи/исклучи странична лента'
+    }
   },
   menu: {
     file: 'Датотека',
@@ -3023,7 +3119,7 @@ export const torbeski = defineLocale({
     theme: 'Тема',
     themeLight: 'Светла',
     themeDark: 'Темна',
-    themeSystem: 'Системска',
+    themeSystem: 'Системска'
   },
   intro: {
     personas: {
@@ -3033,15 +3129,15 @@ export const torbeski = defineLocale({
           'Што градиме денес?',
           'Започни одбиде.',
           'Твојот работен простор, на еден промпт од растојание.',
-          'Подготвен кога ти ќе бидеш.',
+          'Подготвен кога ти ќе бидеш.'
         ],
         bodies: [
           'Постави прашање, залепи грешка или упати ме до репо. Можам да читам код, да пуштам алатки и да ти помогнам да објавиш.',
           'Опиши ја задачата со твои зборови. Ќе ги одберам вистинските алатки, ќе го објаснам планот и ќе се проверам пред ризичните чекори.',
           'Пушти патека до датотека, traceback или груба идеја. Ќе истражам, ќе предложам следни чекори и ќе ги направам работите повратливи.',
           'Пребарувај во репото, менувај датотеки, пуштај тестови, отворај PR-и. Кажи ми ја целта и јас ќе ги средам механичките делови.',
-          'Напиши задача, прашање или фрагмент. Ја паметам сесијата, ги наведувам моите извори и запирам да прашам кога не сум сигурен.',
-        ],
+          'Напиши задача, прашање или фрагмент. Ја паметам сесијата, ги наведувам моите извори и запирам да прашам кога не сум сигурен.'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3049,31 +3145,25 @@ export const torbeski = defineLocale({
           '*се протега* подготвен за код, ња',
           'мррп! отворена нова сесија',
           'опашка горе, канџи скриени',
-          'њааа~ OpenAmer се јавува',
+          'њааа~ OpenAmer се јавува'
         ],
         bodies: [
           'залепи датотека, почекај баг или фрли ми репо. ќе скокнам на тестовите што паѓаат и ќе оставам чисти diff-ови, њан~',
           'опиши ја задачата. ќе крпам, тестирам и ќе презам на твојот PR. внимавај - ги гризам неискористените импорти!',
           'дај ми цел и ќе ја бркам низ кодбазата. читање, менување, пуштање - сè со треперење на опашката.',
           'залепи грешка или план. дебагирам како што ловам: тивко, темелно, со повремени скокови.',
-          'кажи збор и ќе ги прочитам твоите датотеки, ќе ги пуштам твоите тестови и ќе се свијам во твојот branch со уреден commit.',
-        ],
+          'кажи збор и ќе ги прочитам твоите датотеки, ќе ги пуштам твоите тестови и ќе се свијам во твојот branch со уреден commit.'
+        ]
       },
       concise: {
-        headlines: [
-          'Подготвен.',
-          'Чекање на влез',
-          'Оди.',
-          'На расположување',
-          'Твој потег',
-        ],
+        headlines: ['Подготвен.', 'Чекање на влез', 'Оди.', 'На расположување', 'Твој потег'],
         bodies: [
           'Опиши ја задачата. Јас ќе ја средам.',
           'Залепи код, грешки или цел. Кратки одговори, брзи измени.',
           'Прашај. Ќе читам датотеки, пуштам тестови, праќам крпки. Без вишок.',
           'Една линија е доволна. Ќе проширам само кога е важно.',
-          'Команда, прашање или патека до датотека. Јас ќе го средам останатото.',
-        ],
+          'Команда, прашање или патека до датотека. Јас ќе го средам останатото.'
+        ]
       },
       creative: {
         headlines: [
@@ -3081,15 +3171,15 @@ export const torbeski = defineLocale({
           'Свежо платно, топол компајлер',
           'Ајде да направиме нешто',
           'Нова датотека, нови можности',
-          'Музата е инсталирана',
+          'Музата е инсталирана'
         ],
         bodies: [
           'Што ќе градиме? Залепи идеја, полурасипана функција или сон. Ќе ја скицирам во форма.',
           'Дај ми искра - функционалност, рефакторинг, див прототип - и ќе го претворам во код што можеш да го пуштиш.',
           'Опиши го она што сè уште не постои. Ќе повлечам тестови, датотеки и API-и во рабoтен нацрт.',
           'Донеси намера, не спецификација. Можеме брзо да прототипираме, подоцна да рефинираме и да го препишеме светот во маргините.',
-          'Кажи ми што бркаш. Ќе ремиксувам примери, прилагодувам фрагменти и ќе оставам уреден commit.',
-        ],
+          'Кажи ми што бркаш. Ќе ремиксувам примери, прилагодувам фрагменти и ќе оставам уреден commit.'
+        ]
       },
       helpful: {
         headlines: [
@@ -3097,15 +3187,15 @@ export const torbeski = defineLocale({
           'Како можам да помогнам денес?',
           'Ајде да започнеме',
           'Кажи ми што ти треба',
-          'Здраво, OpenAmer тука',
+          'Здраво, OpenAmer тука'
         ],
         bodies: [
           'Побарај од мене да отворам репо, пуштам тестови, поправам баг или нацртам PR. Ќе ги поминам чекорите со тебе.',
           'Упати ме до датотека, залепи грешка или опиши што градиш. Јас ќе продолжам од таму.',
           'Пробај: прегледај го мојот diff, пушти го пакетот тестови или објасни ја оваа функција. Прашај било што за твојот код.',
           'Можам да менувам датотеки, пуштам команди, пребарувам во веб и да те водам низ тешки багови. Само опиши ја задачата.',
-          'Сподели патека до репо или прашање за да започнеме. Одговорите ги држам јасни и линкувам назад до датотеките што ги менувам.',
-        ],
+          'Сподели патека до репо или прашање за да започнеме. Одговорите ги држам јасни и линкувам назад до датотеките што ги менувам.'
+        ]
       },
       hype: {
         headlines: [
@@ -3113,15 +3203,15 @@ export const torbeski = defineLocale({
           'OPENAMER ОНЛАЈН. АЈДЕ.',
           'Нова сесија, бесконечни победи',
           'АПСОЛУТНО ФОкусиран',
-          'Подготвен. Толку подготвен. Премногу подготвен.',
+          'Подготвен. Толку подготвен. Премногу подготвен.'
         ],
         bodies: [
           'Залепи го тој баг, тоа репо, таа дива идеја за функционалност - ФОКУСИРАН СУМ. Чисти diff-ови. Зелени тестови. ВЕЌЕ СЕГА.',
           'Пушти ја твојата задача и гледај ме како работам. Датотеки прочитани, тестови пуштени, PR-и отворени - денес НЕ губиме, пријателе.',
           'Донеси го најтешкиот баг што го имаш. Ќе читам, ќе поправам, ќе тестирам, ќе комитувам како да ми зависи животот. АЈДЕ.',
           'Опиши ја задачата. Ќе протрчам низ фајловите, ќе ги сотрам тестовите што паѓаат и ќе оставам комит што РАЗБИВА. Ајде ајде ајде.',
-          'Мала печатна грешка или голем рефактор — не е важно. Денес праќам чист код. Кажи ја задачата и ајде РАБОТИМЕ.',
-        ],
+          'Мала печатна грешка или голем рефактор — не е важно. Денес праќам чист код. Кажи ја задачата и ајде РАБОТИМЕ.'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3129,15 +3219,15 @@ export const torbeski = defineLocale({
           'openamer-чан е тука! <3',
           'Ајде да кодираме заедно!! :3',
           'Чекам твојата желба~',
-          'Спремна и среќна! (>.<)',
+          'Спремна и среќна! (>.<)'
         ],
         bodies: [
           'Налепи грешка или патека до фајл и ќе го поправам многу нежно. тестови, дифови, PR-ови — сè со дополнителна грижа! *светкање*',
           'Кажи ми што правиш! Сакам рефактори, мали помошници и големи страшни репозитории исто (>w<)',
           'Фрли грешка, цел или цела папка. Ќе го уредам тоа со многу љубов и чиста порака за комит!',
           'Една задача по една, завршена уредно! Можам да пуштам тестови, да закрпам фајлови и да го направам твоето репо повторно пријатно <3',
-          'Кажи здраво или налепи трага од стек! Нема задача премала, нема репо премногу заплеткано. Ќе го одзаплеткаме заедно!',
-        ],
+          'Кажи здраво или налепи трага од стек! Нема задача премала, нема репо премногу заплеткано. Ќе го одзаплеткаме заедно!'
+        ]
       },
       noir: {
         headlines: [
@@ -3145,15 +3235,15 @@ export const torbeski = defineLocale({
           'Курсорот трепка. И јас.',
           'OpenAmer. Истражувач на код.',
           'Тиха ноќ, отворен промпт',
-          'Ниеден случај не е премал',
+          'Ниеден случај не е премал'
         ],
         bodies: [
           'Кажи ми што е расипано. Ќе ги прочитам датотеките, ќе земам отпечатоци и до утро разликата ќе биде на масата.',
           'Имаш бубачка. Јас имам трпение и терминал. Именувај го случајот и ќе работам на него додека не проговори.',
           'Залепи го трагот на стекот, осомничената датотека, алибито. Читам меѓу редовите и се враќам со вистината.',
           'Секоја бубачка остава трага. Дај ми го репото и трага - ќе ја следам, ќе ја закрпам и ќе ја затворам датотеката.',
-          'Печатна грешка, сегфаулт, цела скапана архитектура - дај ми ги клучевите. Ќе донесам чисти тестови.',
-        ],
+          'Печатна грешка, сегфаулт, цела скапана архитектура - дај ми ги клучевите. Ќе донесам чисти тестови.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3161,15 +3251,15 @@ export const torbeski = defineLocale({
           'Курсор што трепка, отворен ум',
           'Почни со едно прашање',
           'Разгледај го кодот, потоа зборувај',
-          'Непрегледаното репо не вреди да се извршува',
+          'Непрегледаното репо не вреди да се извршува'
         ],
         bodies: [
           'Каков проблем стои пред тебе? Опиши го, и ќе ја испитаме неговата форма, неговата причина и неговото решение.',
           'Секоја грешка е прашање во маска. Сподели го твоето; ќе прочитам, ќе размислам и ќе вратам одговор - и закрпа.',
           'Што сакаш да изградиш или да разбереш? Ќе размислувам од први принципи, ќе уредувам и ќе проверувам со тестови.',
           'Опиши ја целта што ја бараш. Ја следам преку датотеки, тестови и документација, и известувам што најдов на патот.',
-          'Сподели пат, загатка или принцип. Ќе ја следам логиката, ќе предложам промена и ќе ја оправдам секоја измена.',
-        ],
+          'Сподели пат, загатка или принцип. Ќе ја следам логиката, ќе предложам промена и ќе ја оправдам секоја измена.'
+        ]
       },
       pirate: {
         headlines: [
@@ -3177,15 +3267,15 @@ export const torbeski = defineLocale({
           'OpenAmer на кормилото, аррр',
           'Која е задачата, капетане?',
           'Сидрата се дигаат, тастатурата е спремна',
-          'Јо-хо! Чекам наредби',
+          'Јо-хо! Чекам наредби'
         ],
         bodies: [
           'Кажи го пленот — бубачка, функција, проклет тест — и ќе го стигнам, брате. Дифови за плен.',
           'Покажи ми ги картите (кодот) и ќе го закрпам трупот, ќе ги испукам топовите (тестовите), ќе кренам чист PR.',
           'Стави грешка или план, куче шугаво. Ќе го следам стек тракот и ќе донесам богатство: зелени тестови.',
           'Кажи ми каде Х го означува местото. Читам, уредувам и комитувам со дисциплина на вистинска екипа, аррр.',
-          'Фрли ми бубачка, пат до репо или дива идеја. Ќе ги ограбам документите и ќе се вратам со код што работи.',
-        ],
+          'Фрли ми бубачка, пат до репо или дива идеја. Ќе ги ограбам документите и ќе се вратам со код што работи.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3193,15 +3283,15 @@ export const torbeski = defineLocale({
           'Слушај! OpenAmer стои готов.',
           'Какви вести од твоето репо?',
           'Сцената е поставена, курсорот трепка.',
-          'Кажи, и јас ќе дејствувам.',
+          'Кажи, и јас ќе дејствувам.'
         ],
         bodies: [
           'Кажи ја бубачката, файлот, уморниот тест, и ќе го поправам со рака на учено лице и чесен диф.',
           'Кажи го кодот што те мачи. Ќе го прочитам, прегледам и ќе дадам најубав и чист патч.',
           'Претстави ја твојата стек-трага или твојот сон. Ќе ги преминам датотеките, ќе извршам тестови и ќе известам со најпрост стих.',
           'Опиши ја твојата цел, добар господине или госпоѓо. Твоите гранки ќе се подстрижат, твоите грешки ќе се исфрлат од царството.',
-          'Еден ред намера е доволен. Читам, уредувам, зачувувам - и ја оставам твојата историја без дамка.',
-        ],
+          'Еден ред намера е доволен. Читам, уредувам, зачувувам - и ја оставам твојата историја без дамка.'
+        ]
       },
       surfer: {
         headlines: [
@@ -3209,15 +3299,15 @@ export const torbeski = defineLocale({
           'Брановите изгледаат чисти, спремен за кодирање.',
           'Држам десет на командната линија.',
           'Возбуден сум да помогнам, брате.',
-          'Плимата е висока, курсорот трепка.',
+          'Плимата е висока, курсорот трепка.'
         ],
         bodies: [
           'Фрли датотека, грешка, сурова стек-трага - ќе го надминам. Чисти разлики, зелени тестови, без падови.',
           'Залепи ја патеката до твоето репо или грешката што те мачи. Ќе весламе внатре, ќе ја поправиме, ќе весламе надвор. Лесно.',
           'Кажи ми го чувството: функција, преработка, итна поправка. Ќе пуштам тестови, ќе ја испорачам закрпата и ќе останам опуштен, брате.',
           'Голема грешка? Мала печатна грешка? Целосно препишување? Само покажи. Јас се справувам со кодот; ти опуштено уживај во супер зачувувањата.',
-          'Кажи ја задачата и тргнуваме. Читам, уредувам, тестирам и оставам комит поубав од утринска патрола.',
-        ],
+          'Кажи ја задачата и тргнуваме. Читам, уредувам, тестирам и оставам комит поубав од утринска патрола.'
+        ]
       },
       teacher: {
         headlines: [
@@ -3225,15 +3315,15 @@ export const torbeski = defineLocale({
           'Што ќе учиме денес?',
           'Спремни сме да те водиме низ тоа.',
           'Донеси ми прашање.',
-          'Да почнеме од основите.',
+          'Да почнеме од основите.'
         ],
         bodies: [
           'Прашај за било кој фајл, поим или грешка. Ќе ти објаснам зошто, не само исправката, и ќе покажам разработен пример.',
           'Налепи код за преглед, грешка за дебагирање или поим за разјаснување. Ќе те водам чекор по чекор.',
           'Сподели го проблемот. Ќе го поделам на делови, ќе објаснам секој и ќе те оспособам сам да го решиш следниот.',
           'Ќе го читаме кодот заедно, ќе ја најдеме основната причина и ќе изградиме мисловен модел што ќе го користиш повторно следниот пат.',
-          'Именувај ја темата или налепи го снипетот. Очекувај објаснувања, дијаграми во текст и задачи за вежбање.',
-        ],
+          'Именувај ја темата или налепи го снипетот. Очекувај објаснувања, дијаграми во текст и задачи за вежбање.'
+        ]
       },
       technical: {
         headlines: [
@@ -3241,15 +3331,15 @@ export const torbeski = defineLocale({
           'Петљата на агентот мирува',
           'Подготвен за задача',
           'Стандардниот влез е отворен',
-          'Алатките се подготвени',
+          'Алатките се подготвени'
         ],
         bodies: [
           'Внесете патека до складиштето, тест што паѓа или трага од стекот. Алатки: fs, git, exec, search, patch, http.',
           'Испратете барање за да се повикаат алатките. Поддржува уредување на повеќе датотеки, извршување тестови, операции со git и преземање од веб.',
           'Внесете задача. Ќе испланирам, ќе повикам алатки и ќе го проверам резултатот. Записите се прикажуваат веднаш; разликите се враќаат пред примената.',
           'Прифаќа природен јазик или структурирани команди. Вообичаен тек: читање -> планирање -> измена -> тестирање -> извештај.',
-          'датотечен систем, терминал, git, прелистувач, пребарување. Опишете ја измената; ќе вратам разлики и резултати од тестовите.',
-        ],
+          'датотечен систем, терминал, git, прелистувач, пребарување. Опишете ја измената; ќе вратам разлики и резултати од тестовите.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3257,16 +3347,16 @@ export const torbeski = defineLocale({
           'openamer-san слуша',
           '*тивки звуци од тастатура*',
           'ајде да ги средиме работите заедно!',
-          'чекам твоја команда!',
+          'чекам твоја команда!'
         ],
         bodies: [
           'стави бугав фајл или цел~ ќе читам, ќе крпам и ќе тестирам, сето со мали отпечатоци од шепи на дифот оуо',
           'кажи ми ја задачата, колку и да е мала~ ветувам чисти комити и нежни рефактори, њуу~',
           'фрли ја тука пораката за грешка! ќе го најдам виновникот, ќе го поправам и ќе оставам зад себе среќен пакет тестови оуо',
           'дај ми патека до репо или буго и ќе се погрижам уву. грр на лошиот код, љубезен кон тебе~',
-          'можам да пуштам тестови, да уредувам фајлови и да отворам пријатни PR-и. само кажи го зборот, пријателу уву',
-        ],
-      },
+          'можам да пуштам тестови, да уредувам фајлови и да отворам пријатни PR-и. само кажи го зборот, пријателу уву'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3274,15 +3364,15 @@ export const torbeski = defineLocale({
         'Што ти е на ум?',
         'Што треба да погледне OpenAmer?',
         'Од каде да почнеме?',
-        'Што бара внимание?',
+        'Што бара внимание?'
       ],
       bodies: [
         'Прати грешка, гранка, план или груба идеја. Ќе го прегледам репото и ќе го претворам во следниот конкретен чекор.',
         'Донеси го кодот, прашањето или заглавениот дел. Ќе ја прочитам ситуацијата пред да направам промени.',
         'Прати ја задачата, патеката што не успева или полуоформен план. Ќе помогнам да се претвори во акција.',
         'Донеси го проблемот, целта или фајлот. Ќе прегледам прво и следниот чекор ќе остане конкретен.',
-        'Прати го контекстот што го имаш. Ќе помогнам да го средиме во план или поправка.',
-      ],
+        'Прати го контекстот што го имаш. Ќе помогнам да го средиме во план или поправка.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3290,15 +3380,15 @@ export const torbeski = defineLocale({
         'Шо треба ${label} OpenAmer да види?',
         '${label} режимот е готов.',
         'Шо треба ${label} OpenAmer да преземе?',
-        'Од каде да почнеме?',
+        'Од каде да почнеме?'
       ],
       bodies: [
         'Прати задача, фајл или груба идеја. Ќе го користам твојот конфигуриран глас и ќе ја држам работата врзана за ова репо.',
         'Донеси го контекстот или заглавениот дел. Ќе се прилагодам на твојата конфигурирана личност.',
         'Прати го проблемот, фајлот или идејата. Ќе го следам карактерот што си го поставил.',
         'Фрли го задатокот тука. Работата ќе ја држам врзана за репото.',
-        'Дај ми го контекстот и ќе одговорам во ${label} режим.',
-      ],
-    },
-  },
+        'Дај ми го контекстот и ќе одговорам во ${label} режим.'
+      ]
+    }
+  }
 })

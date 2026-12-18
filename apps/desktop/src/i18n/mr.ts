@@ -84,7 +84,7 @@ export const mr = defineLocale({
       'view.toggleSidebar': 'सत्र साइडबार टॉगल करा',
       'view.toggleRightSidebar': 'फाइल ब्राउझर टॉगल करा',
       'view.toggleReview': 'समीक्षा फलक टॉगल करा',
-      'view.showFiles': 'फाइल ब्राउझर दाखवा',
+      'view.showFiles': 'फाइल ब्राउझर दाखवा'
     },
     title: 'कीबोर्ड शॉर्टकट',
     search: 'शॉर्टकट शोधा…',
@@ -100,8 +100,8 @@ export const mr = defineLocale({
       profiles: 'प्रोफाइल्स',
       session: 'सत्र',
       navigation: 'नेव्हिगेशन',
-      view: 'दृश्य',
-    },
+      view: 'दृश्य'
+    }
   },
   notifications: {
     voice: {
@@ -121,7 +121,7 @@ export const mr = defineLocale({
       noSpeechDetected: 'कोणतीही बोली आढळली नाही',
       playbackFailed: 'व्हॉइस प्लेबॅक अयशस्वी',
       recordingFailed: 'व्हॉइस रेकॉर्डिंग अयशस्वी',
-      transcriptionFailed: 'व्हॉइस ट्रॅन्सक्रिप्शन अयशस्वी',
+      transcriptionFailed: 'व्हॉइस ट्रॅन्सक्रिप्शन अयशस्वी'
     },
     native: {
       approvalTitle: 'मंजुरी आवश्यक',
@@ -134,7 +134,7 @@ export const mr = defineLocale({
       turnErrorTitle: 'चाल अयशस्वी',
       backgroundDoneTitle: 'पार्श्वभूमी कार्य पूर्ण झाले',
       backgroundFailedTitle: 'पार्श्वभूमी कार्य अयशस्वी',
-      creditsTitle: 'क्रेडिट्स',
+      creditsTitle: 'क्रेडिट्स'
     },
     region: 'सूचना',
     hide: 'लपवा',
@@ -146,22 +146,24 @@ export const mr = defineLocale({
     copyDetail: 'तपशील कॉपी करा',
     copyDetailFailed: 'सूचना तपशील कॉपी करू शकले नाही',
     backendOutOfDateTitle: 'बॅकएंड जुना आहे',
-    backendOutOfDateMessage: 'तुमचा OpenAmer बैकएंड हा या डेस्कटॉप बिल्डपेक्षा जुना आहे आणि तो योग्यरित्या कार्य करू शकत नाही. त्यांना संरेखित करण्यासाठी अद्ययावत करा.',
+    backendOutOfDateMessage:
+      'तुमचा OpenAmer बैकएंड हा या डेस्कटॉप बिल्डपेक्षा जुना आहे आणि तो योग्यरित्या कार्य करू शकत नाही. त्यांना संरेखित करण्यासाठी अद्ययावत करा.',
     installMethodUnsupportedTitle: 'असमर्थित इंस्टॉल पद्धत',
     updateOpenAmer: 'OpenAmer अद्ययावत करा',
     updateReadyTitle: 'अद्ययावत तयार आहे',
     updateReadyMessage: count => `${count} नवीन बदल ${count === 1 ? '' : 's'} उपलब्ध आहे.`,
-    seeWhatsNew: "नवीन काय आहे ते पहा",
+    seeWhatsNew: 'नवीन काय आहे ते पहा',
     errors: {
       elevenLabsNeedsKey: 'ElevenLabs STT ला ELEVENLABS_API_KEY आवश्यक आहे.',
       elevenLabsRejectedKey: 'ElevenLabs ने API की नाकारली (401).',
       gatewayAuthFailed: 'गेटवे प्रमाणीकरण अयशस्वी — तुमचा API_SERVER_KEY तपासा.',
-      methodNotAllowed: 'डेस्कटॉप बैकएंडने त्या विनंतीला नाकारले (405 पद्धत परवानगीशिवाय). OpenAmer Desktop पुन्हा सुरू करून पहा.',
+      methodNotAllowed:
+        'डेस्कटॉप बैकएंडने त्या विनंतीला नाकारले (405 पद्धत परवानगीशिवाय). OpenAmer Desktop पुन्हा सुरू करून पहा.',
       microphonePermission: 'मायक्रोफोन परवानगी नाकारली गेली.',
       openaiRejectedApiKey: 'OpenAI ने API की नाकारली.',
       openaiRejectedApiKeyWithStatus: status => `OpenAI ने API की नाकारली (${status} invalid_api_key).`,
-      openaiTtsNeedsKey: 'OpenAI TTS ला VOICE_TOOLS_OPENAI_KEY किंवा OPENAI_API_KEY आवश्यक आहे.',
-    },
+      openaiTtsNeedsKey: 'OpenAI TTS ला VOICE_TOOLS_OPENAI_KEY किंवा OPENAI_API_KEY आवश्यक आहे.'
+    }
   },
   billingBlock: {
     titleOpenamer: 'OpenAmer क्रेडिट्स संपल्यात',
@@ -169,7 +171,7 @@ export const mr = defineLocale({
     openBilling: 'बिलिंग उघडा',
     addCredits: 'क्रेडिट्स जोडा',
     dismiss: 'रद्द करा',
-    titleProvider: provider => `क्रेडिट संपले — ${provider}`,
+    titleProvider: provider => `क्रेडिट संपले — ${provider}`
   },
   titlebar: {
     hideSidebar: 'साइडबार लपवा',
@@ -189,7 +191,7 @@ export const mr = defineLocale({
     layoutEditorTitle: 'लेआउट एडिटर — ⌘-click लेआउट रीसेट करते',
     minimize: 'कमी करा',
     maximize: 'जास्तीत जास्त करा',
-    closeWindow: 'बंद करा',
+    closeWindow: 'बंद करा'
   },
   settings: {
     plugins: {
@@ -197,10 +199,11 @@ export const mr = defineLocale({
       kinds: {
         bundled: 'समाविष्ट',
         disk: 'डिस्कवर',
-        runtime: 'रनटाइम',
+        runtime: 'रनटाइम'
       },
       title: 'डेस्कटप प्लगइन्स',
-      blurb: 'या अ‍ॅपमध्ये लोड केलेली UI एक्स्टेंशन्स — बिल्डसोबत असलेली किंवा डेस्कटप-प्लगइन्स फोल्डरमध्ये टाकलेली (OpenAmer लिहिते त्यांच्यासह). बंद केल्यास प्लगइन तातडीने अनलोड होते आणि पुन्हा सुरू केल्यावरही तसेच राहते.',
+      blurb:
+        'या अ‍ॅपमध्ये लोड केलेली UI एक्स्टेंशन्स — बिल्डसोबत असलेली किंवा डेस्कटप-प्लगइन्स फोल्डरमध्ये टाकलेली (OpenAmer लिहिते त्यांच्यासह). बंद केल्यास प्लगइन तातडीने अनलोड होते आणि पुन्हा सुरू केल्यावरही तसेच राहते.',
       openFolder: 'प्लगइन्स फोल्डर उघडा',
       rescan: 'पुन्हा तपासा',
       reveal: 'फाइल मॅनेजरमध्ये दाखवा',
@@ -208,39 +211,40 @@ export const mr = defineLocale({
       disable: 'बंद करा',
       failed: 'अपयशी झाले',
       count: n => `${n} स्थापित`,
-      manage: 'एजंट प्लगिन्स व्यवस्थापित करा',
+      manage: 'एजंट प्लगिन्स व्यवस्थापित करा'
     },
     notifications: {
       title: 'सूचना',
-      intro: 'अॅपमधील टोस्टपासून स्वतंत्र, नेटिव्ह डेस्कटॉप सूचना. या डिव्हाइस-लोकल आहेत — प्रत्येक संगणकाचे स्वतःचे सेटिंग्ज असतात.',
+      intro:
+        'अॅपमधील टोस्टपासून स्वतंत्र, नेटिव्ह डेस्कटॉप सूचना. या डिव्हाइस-लोकल आहेत — प्रत्येक संगणकाचे स्वतःचे सेटिंग्ज असतात.',
       enableAll: 'सूचना सक्षम करा',
       enableAllDesc: 'मुख्य स्विच. सर्व सूचना बंद करण्यासाठी हा बंद करा.',
       focusedHint: 'पूर्णता सूचना फक्त OpenAmer पार्श्वभूमी असतानाच दिल्या जातात.',
       kinds: {
         approval: {
           label: 'मंजुरी आवश्यक',
-          description: 'एकादेश मंजुरी देण्यासाठी किंवा नाकारण्यासाठी प्रलंबित आहे.',
+          description: 'एकादेश मंजुरी देण्यासाठी किंवा नाकारण्यासाठी प्रलंबित आहे.'
         },
         input: {
           label: 'इनपुट आवश्यक',
-          description: 'OpenAmer ने प्रश्न विचारला आहे किंवा पासवर्ड किंवा सीक्रेटची आवश्यकता आहे.',
+          description: 'OpenAmer ने प्रश्न विचारला आहे किंवा पासवर्ड किंवा सीक्रेटची आवश्यकता आहे.'
         },
         turnDone: {
           label: 'प्रतिसाद तयार आहे',
-          description: 'OpenAmer पार्श्वभूमी असतानाच एक टर्न पूर्ण झाला.',
+          description: 'OpenAmer पार्श्वभूमी असतानाच एक टर्न पूर्ण झाला.'
         },
         turnError: {
           label: 'टर्न अयशस्वी',
-          description: 'एक टर्न एररसह समाप्त झाला.',
+          description: 'एक टर्न एररसह समाप्त झाला.'
         },
         backgroundDone: {
           label: 'पार्श्वभूमी कार्य पूर्ण झाले',
-          description: 'पार्श्वभूमीत चालवलेले टर्मिनल कमांड पूर्ण झाले.',
+          description: 'पार्श्वभूमीत चालवलेले टर्मिनल कमांड पूर्ण झाले.'
         },
         credits: {
           label: 'क्रेडिट सूचना',
-          description: 'क्रेडिट प्रवेश थांबवला आहे किंवा पुन्हा सुरू केला आहे.',
-        },
+          description: 'क्रेडिट प्रवेश थांबवला आहे किंवा पुन्हा सुरू केला आहे.'
+        }
       },
       test: 'चाचणी सूचना पाठवा',
       testTitle: 'OpenAmer',
@@ -249,7 +253,7 @@ export const mr = defineLocale({
       testUnsupported: 'या सिस्टमला नेटिव्ह सूचना समर्थित नाहीत.',
       completionSoundTitle: 'पूर्णता ध्वनी',
       completionSoundDesc: 'एजंट टर्न पूर्ण झाल्यावर हा वाजतो. प्रीसेट निवडा आणि येथे ऐका.',
-      completionSoundPreview: 'पूर्वदृश्य',
+      completionSoundPreview: 'पूर्वदृश्य'
     },
     sections: {
       model: 'मॉडेल',
@@ -259,7 +263,7 @@ export const mr = defineLocale({
       safety: 'सुरक्षा',
       memory: 'मेमोरी आणि कॉन्टेक्स्ट',
       voice: 'आवाज',
-      advanced: 'प्रगत',
+      advanced: 'प्रगत'
     },
     searchPlaceholder: {
       about: 'OpenAmer डेस्कटॉपबद्दल',
@@ -267,7 +271,7 @@ export const mr = defineLocale({
       gateway: 'गेटवे कनेक्शन...',
       keys: 'API कीज शोधा...',
       mcp: 'MCP सर्व्हर शोधा...',
-      sessions: 'आर्काइव केलेल्या सत्रांचा शोध करा...',
+      sessions: 'आर्काइव केलेल्या सत्रांचा शोध करा...'
     },
     closeSettings: 'सेटिं्ज बंद करा',
     exportConfig: 'कॉन्फिग निर्यात करा',
@@ -291,16 +295,19 @@ export const mr = defineLocale({
       billing: 'बिलिंग',
       notifications: 'सूचना',
       plugins: 'प्लगइन्स',
-      mcp: 'MCP',
+      mcp: 'MCP'
     },
     gateway: {
       signOut: 'साइन आउट',
       authTitle: 'प्रमाणीकरण',
-      authSignedInPassword: 'या गेटवेममध्ये वापरकर्तानाव आणि पासवर्ड वापरले जातात. तुम्ही साइन इन आहात; सत्र आपोआप ताजे होते.',
+      authSignedInPassword:
+        'या गेटवेममध्ये वापरकर्तानाव आणि पासवर्ड वापरले जातात. तुम्ही साइन इन आहात; सत्र आपोआप ताजे होते.',
       authSignedInOauth: 'या गेटवेममध्ये OAuth वापरला जातो. तुम्ही साइन इन आहात; सत्र आपोआप ताजे होते.',
-      authNeedsPassword: 'या गेटवेममध्ये वापरकर्तानाव आणि पासवर्ड वापरले जातात. हे डेस्कटॉप अ‍ॅप अधिकृत करण्यासाठी साइन इन करा.',
+      authNeedsPassword:
+        'या गेटवेममध्ये वापरकर्तानाव आणि पासवर्ड वापरले जातात. हे डेस्कटॉप अ‍ॅप अधिकृत करण्यासाठी साइन इन करा.',
       tokenTitle: 'सत्र टोकन',
-      tokenDesc: 'REST आणि WebSocket प्रवेशासाठी वापरले जाणारे डॅशबोर्ड सत्र टोकन. जतन केलेले टोकन राखण्यासाठी रिक्त सोडा.',
+      tokenDesc:
+        'REST आणि WebSocket प्रवेशासाठी वापरले जाणारे डॅशबोर्ड सत्र टोकन. जतन केलेले टोकन राखण्यासाठी रिक्त सोडा.',
       savedToken: 'जतन',
       pasteSessionToken: 'सत्र टोकन पेस्ट करा',
       testRemote: 'रिमोट तपासा',
@@ -329,8 +336,10 @@ export const mr = defineLocale({
       applyFailed: 'गेटवेम सेटिंग्ज लागू करता आल्या नाहीत',
       saveFailed: 'गेटवेम सेटिंग्ज जतन करता आल्या नाहीत',
       sshTitle: 'SSH द्वारे कनेक्ट करा',
-      sshDesc: '`OpenAmer` SSH द्वारे रिमोटवर सुरू करून ट्यूनिंग करून या अ‍ॅपमध्ये पाठवले जाते — सुरू करण्यासाठी काहीही नाही किंवा स्वतः उघडे करण्याची गरज नाही. होस्टसाठी की-आधारित SSH प्रवेश कार्यरत असणे आवश्यक.',
-      sshTrustHint: 'पहिल्यांदा दाखवलेली होस्ट की विश्वासू ठरवून पिन केली जाते; नंतरचे बदल सुरक्षितपणे स्वीकारले जात नाहीत.',
+      sshDesc:
+        '`OpenAmer` SSH द्वारे रिमोटवर सुरू करून ट्यूनिंग करून या अ‍ॅपमध्ये पाठवले जाते — सुरू करण्यासाठी काहीही नाही किंवा स्वतः उघडे करण्याची गरज नाही. होस्टसाठी की-आधारित SSH प्रवेश कार्यरत असणे आवश्यक.',
+      sshTrustHint:
+        'पहिल्यांदा दाखवलेली होस्ट की विश्वासू ठरवून पिन केली जाते; नंतरचे बदल सुरक्षितपणे स्वीकारले जात नाहीत.',
       sshHostTitle: 'होस्ट',
       sshHostDesc: '`user@host`, किंवा `~/.ssh/config` मधील होस्ट उपनाव.',
       sshHostPick: 'होस्ट निवडा…',
@@ -339,23 +348,28 @@ export const mr = defineLocale({
       unavailableDesc: 'डेस्कटॉप IPC ब्रिज गेटवे सेटिंग्ज एक्सपोज करत नाही.',
       title: 'गेटवे कनेक्शन',
       envOverride: 'env ओव्हरराइड',
-      intro: 'OpenAmer डेस्कटॉप डिफॉल्टने स्वतःचा लोकल गेटवे सुरू करतो. रिमोट गेटवे वापरा जेव्हा तुम्हाला हा अॅप दुसऱ्या मशीनवर किंवा विश्वस्त प्रॉक्सीमागे चालू असलेले OpenAmer बैकएंड नियंत्रित करायचे असेल. खालील प्रोफाइल निवडा ज्यामुळे त्याला स्वतःचा रिमोट होस्ट मिळेल.',
+      intro:
+        'OpenAmer डेस्कटॉप डिफॉल्टने स्वतःचा लोकल गेटवे सुरू करतो. रिमोट गेटवे वापरा जेव्हा तुम्हाला हा अॅप दुसऱ्या मशीनवर किंवा विश्वस्त प्रॉक्सीमागे चालू असलेले OpenAmer बैकएंड नियंत्रित करायचे असेल. खालील प्रोफाइल निवडा ज्यामुळे त्याला स्वतःचा रिमोट होस्ट मिळेल.',
       appliesTo: 'लागू होते',
       allProfiles: 'सर्व प्रोफाइल',
       defaultConnection: 'प्रत्येक प्रोफाइलसाठी डिफॉल्ट कनेक्शन ज्याचे स्वतःचे ओव्हरराइड नाही.',
-      profileConnection: profile => `कनेक्शन फक्त तेव्हा वापरला जातो जेव्हा “${profile}” हे सक्रिय प्रोफाइल असते. त्याचे ओव्हरराइड काढण्यासाठी डिफॉल्ट गेटवे वापरा निवडा.`,
+      profileConnection: profile =>
+        `कनेक्शन फक्त तेव्हा वापरला जातो जेव्हा “${profile}” हे सक्रिय प्रोफाइल असते. त्याचे ओव्हरराइड काढण्यासाठी डिफॉल्ट गेटवे वापरा निवडा.`,
       envOverrideTitle: 'पर्यावरण चर हा डेस्कटॉप सत्र नियंत्रित करत आहे.',
-      envOverrideDesc: 'OPENAMER_DESKTOP_REMOTE_URL आणि OPENAMER_DESKTOP_REMOTE_TOKEN अनसेट करा खालील सेटिंग वापरण्यासाठी.',
+      envOverrideDesc:
+        'OPENAMER_DESKTOP_REMOTE_URL आणि OPENAMER_DESKTOP_REMOTE_TOKEN अनसेट करा खालील सेटिंग वापरण्यासाठी.',
       modeTitle: 'कनेक्शन मोड',
       localTitle: 'स्थानीय गेटवे',
       localDesc: 'localhost वर खाजगी OpenAmer बैकएंड सुरू करा. हा डिफॉल्ट आहे आणि ऑफलाइन कार्य करते.',
       inheritTitle: 'डिफॉल्ट गेटवे वापरा',
-      inheritDesc: "या प्रोफाइलचे ओवरराइड काढून टाका आणि डिफॉल्ट कनेक्शन वापरा.",
+      inheritDesc: 'या प्रोफाइलचे ओवरराइड काढून टाका आणि डिफॉल्ट कनेक्शन वापरा.',
       remoteTitle: 'रिमोट गेटवे',
       remoteDesc: 'या डेस्कटॉप शेलला रिमोट OpenAmer बैकएंडशी जोडा.',
-      remoteAuthHint: 'होस्ट केलेले गेटवे OAuth किंवा वापरकर्तानाव आणि पासवर्ड वापरतात; सेल्फ-होस्ट केलेले सेशन टोकन वापरू शकतात.',
+      remoteAuthHint:
+        'होस्ट केलेले गेटवे OAuth किंवा वापरकर्तानाव आणि पासवर्ड वापरतात; सेल्फ-होस्ट केलेले सेशन टोकन वापरू शकतात.',
       cloudTitle: 'OpenAmer क्लाउड',
-      cloudDesc: 'OpenAmer Cloud मधे एकदा साइन इन करा आणि तुमच्या खात्यावरील एजंटमधून निवडा — URL पेस्ट करण्याची गरज नाही.',
+      cloudDesc:
+        'OpenAmer Cloud मधे एकदा साइन इन करा आणि तुमच्या खात्यावरील एजंटमधून निवडा — URL पेस्ट करण्याची गरज नाही.',
       cloudSignInTitle: 'OpenAmer क्लाउड',
       cloudSignIn: 'OpenAmer Cloud मधे साइन इन करा',
       cloudSignedIn: 'OpenAmer Cloud मधे साइन इन केले',
@@ -370,7 +384,7 @@ export const mr = defineLocale({
       cloudNoAgents: {
         before: 'या खात्यावर कोणतेही एजंट सापडले नाहीत. तयार करा ',
         linkText: 'OpenAmer पोर्टल',
-        after: ', मग रिफ्रेश करा.',
+        after: ', मग रिफ्रेश करा.'
       },
       cloudRefresh: 'रिफ्रेश',
       cloudConnect: 'कनेक्ट',
@@ -392,7 +406,8 @@ export const mr = defineLocale({
       signedIn: 'साइन इन झाले',
       signIn: 'साइन इन करा',
       signInWith: provider => `${provider} सह साइन इन करा`,
-      authNeedsOauth: provider => `या गेटवेअने OAuth वापरते. या डेस्कटॉप अॅपला अधिकृत करण्यासाठी ${provider} सह साइन इन करा.`,
+      authNeedsOauth: provider =>
+        `या गेटवेअने OAuth वापरते. या डेस्कटॉप अॅपला अधिकृत करण्यासाठी ${provider} सह साइन इन करा.`,
       existingToken: value => `मौजूदा टोकन ${value}`,
       connectedTo: (baseUrl, version) => `${baseUrl}${version ? ` · OpenAmer ${version}` : ''} शी जोडले`,
       sshHostPickTitle: 'होस्ट',
@@ -414,31 +429,36 @@ export const mr = defineLocale({
       sshReachable: (host, platform) => `पोहोच: ${host} (${platform}) — OpenAmer सापडले`,
       sshIncompleteHost: 'कनेक्ट करण्यापूर्वी SSH होस्ट टाका.',
       sshErrUnreachable: 'SSH द्वारे तो होस्ट पोहोचू शकला नाही. होस्ट, पोर्ट आणि नेटवर्क तपासा.',
-      sshErrAuth: 'SSH प्रमाणीकरण अयशस्वी. तुमची की ssh-agent मध्ये (ssh-add) टाका किंवा ~/.ssh/config मध्ये IdentityFile सेट करा — OpenAmer ssh नॉन-इंटरॅक्टिव्ह चालवते.',
-      sshErrHostKey: 'तुम्ही शेवटचा कनेक्ट केल्यापासून होस्ट की बदललेली आहे. हे अपेक्षित आहे याची खात्री करा, तर ssh-keygen -R <host> चालवा आणि पुन्हा कनेक्ट करा.',
-      sshErrNotInstalled: 'OpenAmer रिमोट होस्टवर इंस्टॉल केलेले नाही. ते तिथे इंस्टॉल करा (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) किंवा OpenAmer पथ सेट करा.',
-      sshErrPlatform: 'असमर्थित रिमोट प्लॅटफॉर्म. OpenAmer डेस्कटॉप SSH मोड Linux, macOS, आणि Windows रिमोट होस्ट्स समर्थन करते.',
+      sshErrAuth:
+        'SSH प्रमाणीकरण अयशस्वी. तुमची की ssh-agent मध्ये (ssh-add) टाका किंवा ~/.ssh/config मध्ये IdentityFile सेट करा — OpenAmer ssh नॉन-इंटरॅक्टिव्ह चालवते.',
+      sshErrHostKey:
+        'तुम्ही शेवटचा कनेक्ट केल्यापासून होस्ट की बदललेली आहे. हे अपेक्षित आहे याची खात्री करा, तर ssh-keygen -R <host> चालवा आणि पुन्हा कनेक्ट करा.',
+      sshErrNotInstalled:
+        'OpenAmer रिमोट होस्टवर इंस्टॉल केलेले नाही. ते तिथे इंस्टॉल करा (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) किंवा OpenAmer पथ सेट करा.',
+      sshErrPlatform:
+        'असमर्थित रिमोट प्लॅटफॉर्म. OpenAmer डेस्कटॉप SSH मोड Linux, macOS, आणि Windows रिमोट होस्ट्स समर्थन करते.',
       sshErrTimeout: 'SSH कनेक्शन टाइमआउट झाले. होस्ट पोहोचात येऊ शकत नाही किंवा सुप्त असू शकते.',
       sshErrUpdateRequired: 'डेस्कटॉप SSH सह कनेक्ट करण्यापूर्वी रिमोट होस्टवर OpenAmer अपडेट करा.',
-      sshErrUnknown: 'SSH कनेक्शन अयशस्वी.',
+      sshErrUnknown: 'SSH कनेक्शन अयशस्वी.'
     },
     modeOptions: {
       light: {
         label: 'लाईट',
-        description: 'उजळलेल्या डेस्कटॉप पृष्ठभूमी',
+        description: 'उजळलेल्या डेस्कटॉप पृष्ठभूमी'
       },
       dark: {
         label: 'गडद',
-        description: 'कमी चमकाचे कार्यक्षेत्र',
+        description: 'कमी चमकाचे कार्यक्षेत्र'
       },
       system: {
         label: 'सिस्टम',
-        description: 'OSचा दिसर अनुसरा',
-      },
+        description: 'OSचा दिसर अनुसरा'
+      }
     },
     appearance: {
       title: 'स्वरूप',
-      intro: 'हे केवळ डेस्कटॉपसाठीचे प्रदर्शन偏好 आहेत. मोड brightness नियंत्रित करतो; थीम accent palette आणि चॅट पृष्ठभूमीचे styling नियंत्रित करते.',
+      intro:
+        'हे केवळ डेस्कटॉपसाठीचे प्रदर्शन偏好 आहेत. मोड brightness नियंत्रित करतो; थीम accent palette आणि चॅट पृष्ठभूमीचे styling नियंत्रित करते.',
       colorMode: 'रंग मोड',
       colorModeDesc: 'स्थिर मोड निवडा किंवा OpenAmer ला तुमच्या सिस्टमच्या सेटिंगचे अनुसरण करू द्या.',
       toolViewTitle: 'टूल कॉल प्रदर्शन',
@@ -449,7 +469,8 @@ export const mr = defineLocale({
       backdropTitle: 'चॅट बॅकड्रॉप',
       backdropDesc: 'संवादामागील मूर्तीचे हलके प्रतिमेमागील दृश्य.',
       embedsTitle: 'इनलाइन एम्बेड',
-      embedsDesc: 'Rich previews तृतीय-पक्ष साइट्सवरून लोड होतात (YouTube, X, …). Ask प्रत्येक परवानगी देईपर्यंत placeholder दाखवतो; Always आपोआप लोड करतो; Off साधे लिंक तसेच ठेवतो.',
+      embedsDesc:
+        'Rich previews तृतीय-पक्ष साइट्सवरून लोड होतात (YouTube, X, …). Ask प्रत्येक परवानगी देईपर्यंत placeholder दाखवतो; Always आपोआप लोड करतो; Off साधे लिंक तसेच ठेवतो.',
       embedsAsk: 'विचारा',
       embedsAlways: 'नेहमी',
       embedsOff: 'बंद',
@@ -460,7 +481,8 @@ export const mr = defineLocale({
       themeTitle: 'थीम',
       themeDesc: 'केवळ डेस्कटॉप palettes. निवडलेला मोड यावर लागू केला जातो.',
       installTitle: 'VS Code मधून इंस्टॉल करा',
-      installDesc: 'Marketplace extension id paste करा (उदा. dracula-theme.theme-dracula) आणि त्याच्या color themeला डेस्कटॉप paletteमध्ये रूपांतरित करा.',
+      installDesc:
+        'Marketplace extension id paste करा (उदा. dracula-theme.theme-dracula) आणि त्याच्या color themeला डेस्कटॉप paletteमध्ये रूपांतरित करा.',
       installButton: 'इंस्टॉल करा',
       installing: 'इंस्टॉल करत आहे…',
       installError: 'ही थीम इंस्टॉल करता आली नाही.',
@@ -468,8 +490,10 @@ export const mr = defineLocale({
       importedBadge: 'आयात केले',
       pet: {
         title: 'पाळीव प्राणी',
-        intro: 'एक अ‍ॅनिमेटेड पेटडेक्स मॅस्कॉट अ‍ॅडॉप्ट करा जे अ‍ॅपवर तरंतते आणि OpenAmer काय करत आहे यावरून प्रतिक्रिया देते — टूल्स चालू असताना धावते, यश मिळाल्यावर उत्साह करते आणि चुका आल्यावर काळजी करते.',
-        restartHint: 'पेट्सला लवकर पुन्हा सुरुवात करणे आवश्यक आहे — चालू अ‍ॅप या वैशिष्ट्याच्या जोडणीपूर्वी सुरू झाले होते. OpenAmer बंद करा आणि पुन्हा उघडा, नंतर येथे परत या.',
+        intro:
+          'एक अ‍ॅनिमेटेड पेटडेक्स मॅस्कॉट अ‍ॅडॉप्ट करा जे अ‍ॅपवर तरंतते आणि OpenAmer काय करत आहे यावरून प्रतिक्रिया देते — टूल्स चालू असताना धावते, यश मिळाल्यावर उत्साह करते आणि चुका आल्यावर काळजी करते.',
+        restartHint:
+          'पेट्सला लवकर पुन्हा सुरुवात करणे आवश्यक आहे — चालू अ‍ॅप या वैशिष्ट्याच्या जोडणीपूर्वी सुरू झाले होते. OpenAmer बंद करा आणि पुन्हा उघडा, नंतर येथे परत या.',
         on: 'चालू',
         off: 'बंद',
         scaleTitle: 'आकार',
@@ -501,13 +525,14 @@ export const mr = defineLocale({
         adoptFailed: slug => `${slug} स्वीकार करू शकले नाही`,
         uninstallFailed: slug => `${slug} स्थापना रद्द करू शकले नाही`,
         renameFailed: slug => `${slug} पुन्हा नाव देऊ शकले नाही`,
-        exportFailed: slug => `${slug} निर्यात करू शकले नाही`,
+        exportFailed: slug => `${slug} निर्यात करू शकले नाही`
       },
-      uiScaleDesc: (percent: number) => `संपूर्ण अॅपमध्ये मजकूर आणि नियंत्रणांचे आकार बदलते. Cmd/Ctrl +, - आणि 0ही कार्य करते. वर्तमान: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `संपूर्ण अॅपमध्ये मजकूर आणि नियंत्रणांचे आकार बदलते. Cmd/Ctrl +, - आणि 0ही कार्य करते. वर्तमान: ${percent}%.`,
       embedsReset: (count: number) => `रीसेट ${count} परवानगी ${count === 1 ? 'service' : 'services'}`,
       themeProfileNote: profile => `${profile} प्रोफाइलसाठी जतन केले — प्रत्येक प्रोफाइलचा स्वत:चा थीम असतो.`,
       installPlaceholder: 'प्रकाशक.एक्सटेंशन',
-      installed: name => `स्थापित “${name}”.`,
+      installed: name => `स्थापित “${name}”.`
     },
     about: {
       heading: 'OpenAmer डेस्कटॉप',
@@ -534,7 +559,7 @@ export const mr = defineLocale({
       branchCommit: (branch, commit) => `शाखा ${branch} · कमिट ${commit}`,
       minAgo: count => `${count} मि.पूर्वी`,
       hoursAgo: count => `${count} तासपूर्वी`,
-      daysAgo: count => `${count} दिवसपूर्वी`,
+      daysAgo: count => `${count} दिवसपूर्वी`
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
@@ -552,7 +577,8 @@ export const mr = defineLocale({
       imported: 'कॉन्फिग आयात केले',
       invalidJson: 'अवैध कॉन्फिग JSON',
       keepAwakeTitle: 'कंप्युटर जागृत ठेवा',
-      keepAwakeDesc: 'या मशीनला झोपण्यापासून थांबवा जेणेकरून लांब किंवा रात्रभर चालणारे रन्स चालू राहतील. डिस्प्ले अजूनही मंद होऊ शकते.',
+      keepAwakeDesc:
+        'या मशीनला झोपण्यापासून थांबवा जेणेकरून लांब किंवा रात्रभर चालणारे रन्स चालू राहतील. डिस्प्ले अजूनही मंद होऊ शकते.'
     },
     credentials: {
       pasteKey: 'की पेस्ट करा',
@@ -562,7 +588,7 @@ export const mr = defineLocale({
       couldNotSave: 'क्रेडेंशियल सेव्ह करू शकले नाही.',
       remove: 'काढा',
       getKey: 'की मिळवा',
-      saving: 'साठवत आहे',
+      saving: 'साठवत आहे'
     },
     envActions: {
       actionsFor: label => `${label} साठी क्रिया`,
@@ -573,12 +599,12 @@ export const mr = defineLocale({
       revealValue: 'मूल्य दर्शवा',
       replace: 'बदला',
       set: 'सेट करा',
-      clear: 'साफ करा',
+      clear: 'साफ करा'
     },
     keys: {
       loading: 'API की आणि क्रेडेन्शियल्स लोड होत आहेत...',
       failedLoad: 'API की लोड होऊ शकलेली नाहीत',
-      empty: 'या श्रेणीत अजून काहीच कॉन्फिगर केलेले नाही.',
+      empty: 'या श्रेणीत अजून काहीच कॉन्फिगर केलेले नाही.'
     },
     mcp: {
       loading: 'MCP सर्व्हर्स लोड होत आहेत...',
@@ -630,7 +656,8 @@ export const mr = defineLocale({
       catalogInstallFailed: name => `${name} इंस्टॉल करण्यात अयशस्वी`,
       catalogEnvPrompt: name => `${name} ला क्रेडेंशियल्स आवश्यक आहेत`,
       catalogEnvRequired: 'इंस्टॉल करण्यापूर्वी आवश्यक मूल्य भरा.',
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} सक्षम`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} सक्षम`,
       statusConnecting: 'कनेक्ट करत आहे…',
       statusNeedsAuth: 'प्रमाणीकरण आवश्यक आहे',
       statusError: 'त्रुटी',
@@ -643,7 +670,7 @@ export const mr = defineLocale({
       unsavedConnect: 'सेव्ह केलेले नाही — कनेक्ट करण्यासाठी mcp.json सेव्ह करा.',
       enableTool: tool => `${tool} सक्षम करा`,
       disableTool: tool => `${tool} अक्षम करा`,
-      noOutput: 'अजून आउटपुट नाही.',
+      noOutput: 'अजून आउटपुट नाही.'
     },
     model: {
       loading: 'मॉडेल कॉन्फिगरेशन लोड होत आहे...',
@@ -664,41 +691,41 @@ export const mr = defineLocale({
       providerDefault: '(प्रदाता डिफॉल्ट)',
       fallbackAdd: 'फॉलबॅक जोडा',
       fallbackEmpty: 'फॉलबॅक मॉडेल्स नाहीत — डिफॉल्ट मॉडेल वापरला जातो, जर तो अयशस्वी झाला तर.',
-      notInCatalog: "या प्रदाताच्या मॉडेल यादीमध्ये नाही — कॉल्स बॅकअपमध्ये फॉलबॅक करू शकतात.",
+      notInCatalog: 'या प्रदाताच्या मॉडेल यादीमध्ये नाही — कॉल्स बॅकअपमध्ये फॉलबॅक करू शकतात.',
       tasks: {
         vision: {
           label: 'दृष्टी',
-          hint: 'प्रतिबिंब विश्लेषण',
+          hint: 'प्रतिबिंब विश्लेषण'
         },
         web_extract: {
           label: 'वेब निष्कर्षण',
-          hint: 'पृष्ठ सारांश',
+          hint: 'पृष्ठ सारांश'
         },
         compression: {
           label: 'संपीडन',
-          hint: 'संदर्भ संक्षेपीकरण',
+          hint: 'संदर्भ संक्षेपीकरण'
         },
         skills_hub: {
           label: 'कौशल्य हब',
-          hint: 'कौशल्य शोध',
+          hint: 'कौशल्य शोध'
         },
         approval: {
           label: 'मान्यता',
-          hint: 'स्मार्ट ऑटो-मान्यता',
+          hint: 'स्मार्ट ऑटो-मान्यता'
         },
         mcp: {
           label: 'MCP',
-          hint: 'MCP साधन मार्गनिर्देशन',
+          hint: 'MCP साधन मार्गनिर्देशन'
         },
         title_generation: {
           label: 'शीर्षक जनरेटर',
-          hint: 'सत्र शीर्षके',
+          hint: 'सत्र शीर्षके'
         },
         curator: {
           label: 'संग्राहक',
-          hint: 'कौशल्य-उपयोग पुनरावलोकन',
-        },
-      },
+          hint: 'कौशल्य-उपयोग पुनरावलोकन'
+        }
+      }
     },
     providers: {
       connectAccount: 'खाते जोडा',
@@ -713,7 +740,8 @@ export const mr = defineLocale({
       removeConfirm: provider => `${provider} काढून टाकावा?`,
       removeExternalGeneric: provider => `${provider} याचे व्यवस्थापन त्याच CLI ने होते — तिथे काढून टाका.`,
       removeKeyManaged: provider => `${provider} API कीमधून कॉन्फिगर केले आहे. API Keysमधून काढून टाका.`,
-      removeTerminalConfirm: (provider, command) => `${provider} डिस्कनेक्ट करावा? हे टर्मिनलमध्ये "${command}" चालवते क्रेडेंशियल साफ करण्यासाठी.`,
+      removeTerminalConfirm: (provider, command) =>
+        `${provider} डिस्कनेक्ट करावा? हे टर्मिनलमध्ये "${command}" चालवते क्रेडेंशियल साफ करण्यासाठी.`,
       removeTerminalRunning: provider => `टर्मिनलमध्ये ${provider} डिस्कनेक्ट चालवत आहे…`,
       removedTitle: 'खाते काढून टाकले',
       removedMessage: provider => `${provider} काढून टाकले.`,
@@ -723,14 +751,15 @@ export const mr = defineLocale({
       noKeysMatch: 'तुमच्या शोधाशी जुळणारे कोणतेही प्रदाता नाहीत.',
       localEndpoint: {
         title: 'स्थानिक / सानुकूल एंडपॉइंट',
-        description: 'OpenAmer ला कोणतेही OpenAI-संगत एंडपॉइंट (Zyphra, vLLM, llama.cpp, Ollama, इ.) कडे दिशा द्या.',
+        description: 'OpenAmer ला कोणतेही OpenAI-संगत एंडपॉइंट (Zyphra, vLLM, llama.cpp, Ollama, इ.) कडे दिशा द्या.'
       },
-      loading: 'प्रदाता लोड करत आहे...',
+      loading: 'प्रदाता लोड करत आहे...'
     },
     sessions: {
       loading: 'आर्काइव्ह केलेले सत्र लोड करत आहे…',
       archivedTitle: 'आर्काइव केलेले सत्र',
-      archivedIntro: 'आर्काइव केलेले चॅट्स साइडबारमधून लपवले जातात पण त्यांचे सर्व संदेश राखले जातात. साइडबारमधील चॅटवर Ctrl/⌘-क्लिक करून ते आर्काइव करा.',
+      archivedIntro:
+        'आर्काइव केलेले चॅट्स साइडबारमधून लपवले जातात पण त्यांचे सर्व संदेश राखले जातात. साइडबारमधील चॅटवर Ctrl/⌘-क्लिक करून ते आर्काइव करा.',
       emptyArchivedTitle: 'काहीच आर्काइव केलेले नाही',
       emptyArchivedDesc: 'यथे लपवण्यासाठी एक चॅट आर्काइव करा.',
       unarchive: 'आर्काइव काढा',
@@ -739,13 +768,16 @@ export const mr = defineLocale({
       restored: 'पुनर्स्थापित',
       deleteConfirm: title => `"${title}" ला स्थायीपणे हटवायचे? हे पूर्ववत करता येणार नाही.`,
       autoArchiveTitle: 'निष्क्रिय चॅट्स स्वयंचलितपणे आर्काइव करा',
-      autoArchiveDesc: "जे चॅट्स तुम्ही काही काळ स्पर्शलेले नाहीत ते स्वयंचलितपणे आर्काइव करा. पिन केलेले चॅट्स कधीच आर्काइव होत नाहीत, आणि काहीच हटवले जत नाही — आर्काइव केलेले चॅट्स फक्त यथे हलवले जातात.",
+      autoArchiveDesc:
+        'जे चॅट्स तुम्ही काही काळ स्पर्शलेले नाहीत ते स्वयंचलितपणे आर्काइव करा. पिन केलेले चॅट्स कधीच आर्काइव होत नाहीत, आणि काहीच हटवले जत नाही — आर्काइव केलेले चॅट्स फक्त यथे हलवले जातात.',
       autoArchiveDaysLabel: 'नंतर आर्काइव करा',
       autoArchiveDaysUnit: 'निष्क्रियतेचे दिवस',
       autoArchiveFailed: 'स्वयंचलित आर्काइव अद्यतनित करू शकलो नाही',
       defaultDirTitle: 'मूळ प्रकल्प डायरेक्टरी',
-      defaultDirDesc: 'नवीन सत्र या फोल्डरमध्ये सुरू होतात, जर तुम्ही दुसरे निवडले नाही तर. हे अनिश्चित सोडा तुमचे होम डायरेक्टरी वापरण्यासाठी.',
-      defaultDirUpdated: 'मूळ प्रकल्प डायरेक्टरी अद्यतनित झाली — नवीन चॅट सुरू करा (Ctrl/⌘+N) यासाठी प्रभावी होण्यासाठी',
+      defaultDirDesc:
+        'नवीन सत्र या फोल्डरमध्ये सुरू होतात, जर तुम्ही दुसरे निवडले नाही तर. हे अनिश्चित सोडा तुमचे होम डायरेक्टरी वापरण्यासाठी.',
+      defaultDirUpdated:
+        'मूळ प्रकल्प डायरेक्टरी अद्यतनित झाली — नवीन चॅट सुरू करा (Ctrl/⌘+N) यासाठी प्रभावी होण्यासाठी',
       defaultsTo: label => `मूळ ${label} आहे.`,
       change: 'बदला',
       choose: 'निवडा',
@@ -755,7 +787,7 @@ export const mr = defineLocale({
       unarchiveFailed: 'अनआर्काइव्ह अयशस्वी',
       deleteFailed: 'हटवणे अयशस्वी',
       updateDirFailed: 'मूळ डायरेक्टरी अद्यतन करू शकले नाही',
-      clearDirFailed: 'मूळ डायरेक्टरी साफ करू शकले नाही',
+      clearDirFailed: 'मूळ डायरेक्टरी साफ करू शकले नाही'
     },
     toolsets: {
       loadingConfig: 'कॉन्फिगरेशन लोड करत आहे',
@@ -773,20 +805,23 @@ export const mr = defineLocale({
       selectedMessage: provider => `${provider} आता सक्रिय आहे.`,
       failedSelect: provider => `${provider} निवडण्यात अयशस्वी`,
       failedLoad: 'टूल कॉन्फिगरेशन लोड करण्यात अयशस्वी',
-      noProviderOptions: 'या टूलसेटमध्ये प्रोव्हायडर पर्याय नाहीत — याचे सक्षम करा आणि हे तुमच्या सध्याच्या सेटअपसह कार्येल.',
+      noProviderOptions:
+        'या टूलसेटमध्ये प्रोव्हायडर पर्याय नाहीत — याचे सक्षम करा आणि हे तुमच्या सध्याच्या सेटअपसह कार्येल.',
       noProviders: 'या टूलसेटसाठी सध्या कोणतेही प्रोव्हायडर उपलब्ध नाहीत.',
       ready: 'तयार',
       needsSignIn: 'साइन-इन आवश्यक',
       needsSetup: 'सेटअप आवश्यक',
       openamerIncluded: 'OpenAmer सब्सक्रिप्शनसह समाविष्ट — सक्रिय करण्यासाठी OpenAmer Portalमध्ये साइन-इन करा.',
       openamerAuthNeededTitle: 'OpenAmer Portalमध्ये साइन-इन करा',
-      openamerAuthNeededMessage: provider => `${provider} सेव्ह केले आहे पण OpenAmer Portalमध्ये साइन-इन करताच सक्रिय होईल.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} सेव्ह केले आहे पण OpenAmer Portalमध्ये साइन-इन करताच सक्रिय होईल.`,
       openamerAuthSignIn: 'साइन-इन करा',
       openamerAuthDoneTitle: 'OpenAmer Portal कनेक्टेड',
       openamerAuthDoneMessage: 'तुमचे सब्सक्रिप्शन बैकएंड्स आता सक्रिय आहेत.',
       openamerAuthFailed: 'OpenAmer Portal साइन-इन पूर्ण झाले नाही',
       noApiKeyRequired: 'API की आवश्यक नाही.',
-      postSetupHint: step => `या बैकएंडला एकदा इंस्टॉल करणे आवश्यक आहे (${step}). हे या मशीनवर चालते — काही मिनिटे घेऊ शकते.`,
+      postSetupHint: step =>
+        `या बैकएंडला एकदा इंस्टॉल करणे आवश्यक आहे (${step}). हे या मशीनवर चालते — काही मिनिटे घेऊ शकते.`,
       postSetupInstalledHint: 'इंस्टॉल झाले. फक्त काहीतरी ब्रोकन असेल तर सेटअप पुन्हा चालवा.',
       postSetupRun: 'सेटअप चालवा',
       postSetupRerun: 'सेटअप पुन्हा चालवा',
@@ -827,9 +862,9 @@ export const mr = defineLocale({
         selectedTitle: 'बैकएंड निवडले',
         selectedMessage: backend => `टर्मिनल कमांड्स आता ${backend} द्वारे चालतात. नवीन सत्रांवर लागू.`,
         failedSelect: backend => `${backend} निवडण्यात अयशस्वी`,
-        needsSetupHint: 'आता तुम्ही हा बैकएंड निवडू शकता — सेटअप पूर्ण होपर्यंत कमांड्स अयशस्वी राहतील.',
-      },
-    },
+        needsSetupHint: 'आता तुम्ही हा बैकएंड निवडू शकता — सेटअप पूर्ण होपर्यंत कमांड्स अयशस्वी राहतील.'
+      }
+    }
   },
   language: {
     label: 'भाषा',
@@ -838,7 +873,7 @@ export const mr = defineLocale({
     saveError: 'भाषा अद्ययावत करण्यात अपयशी आले',
     switchTo: 'भाषा बदला',
     searchPlaceholder: 'भाषा शोधा…',
-    noResults: 'कोणतीही भाषा आढळली नाही',
+    noResults: 'कोणतीही भाषा आढळली नाही'
   },
   commandCenter: {
     goTo: 'इथे जा',
@@ -863,7 +898,7 @@ export const mr = defineLocale({
       generatedTag: 'उत्पन्न झाले',
       adoptFailed: 'तो पाळीव प्राणी स्वीकारू शकला नाही.',
       toggleFailed: 'पाळीव प्राणी टॉगल करू शकला नाही.',
-      noneAvailable: 'कोणतेही पाळीव प्राणी उपलब्ध नाहीत — खालीलपैकी एक निवडा आणि स्थापित करा.',
+      noneAvailable: 'कोणतेही पाळीव प्राणी उपलब्ध नाहीत — खालीलपैकी एक निवडा आणि स्थापित करा.'
     },
     generatePet: {
       title: 'पाळीव प्राणी तयार करा',
@@ -887,26 +922,27 @@ export const mr = defineLocale({
       hatchRow: (_state, done, total) => `फ्रेम ${done} पैकी ${total} स्केच करत आहे…`,
       remix: 'रीमिक्स',
       remixConfirmTitle: 'हा लूक रीमिक्स करायचा?',
-      remixConfirmBody: 'हे या एकाला प्रारंभ बिंदू म्हणून वापरून नवीन ड्राफ्ट्सची मालिका तयार करते. यास काही मिनिटे लागू शकतात.',
+      remixConfirmBody:
+        'हे या एकाला प्रारंभ बिंदू म्हणून वापरून नवीन ड्राफ्ट्सची मालिका तयार करते. यास काही मिनिटे लागू शकतात.',
       genericError: 'उत्पादन अयशस्वी — पुन्हा प्रयत्न करा किंवा एक सुचवणूक निवडा.',
       referenceImageTooLarge: 'संदर्भ प्रतिमा खूप मोठी आहे. 16 MB पेक्षा कमी असलेली वापरा.',
       referenceImageInvalid: 'त्या संदर्भ प्रतिमेचे वाचन करू शकलो नाही. PNG, JPG, WebP, किंवा GIF प्रयत्न करा.',
       adopt: 'स्वीकारा',
-      startOver: 'पुन्हा सुरू करा',
+      startOver: 'पुन्हा सुरू करा'
     },
     sectionEntries: {
       system: {
         title: 'सिस्टम पॅनेल',
-        detail: 'गेटवे स्थिती, लॉग, रीस्टार्ट/अपडेट',
+        detail: 'गेटवे स्थिती, लॉग, रीस्टार्ट/अपडेट'
       },
       usage: {
         title: 'वापर पॅनेल',
-        detail: 'टोकन, खर्च, आणि कौशल्य क्रिया',
+        detail: 'टोकन, खर्च, आणि कौशल्य क्रिया'
       },
       sessions: {
         title: 'सत्र फलक',
-        detail: 'सत्रे शोधा, पिन करा आणि व्यवस्थापित करा',
-      },
+        detail: 'सत्रे शोधा, पिन करा आणि व्यवस्थापित करा'
+      }
     },
     providerNavigate: 'नेव्हिगेट',
     providerSessions: 'सत्रे',
@@ -959,7 +995,7 @@ export const mr = defineLocale({
       install: 'स्थापित करा',
       installing: 'स्थापित करत आहे...',
       installed: 'स्थापित केले',
-      installs: count => `${count} स्थापना`,
+      installs: count => `${count} स्थापना`
     },
     settingsFields: 'सेटिंग फील्ड्स',
     mcpServers: 'MCP सर्व्हर्स',
@@ -968,35 +1004,35 @@ export const mr = defineLocale({
       maintenance: 'देखभाल',
       sessions: 'सत्रे',
       system: 'प्रणाली',
-      usage: 'वापर',
+      usage: 'वापर'
     },
     sectionDescriptions: {
       maintenance: 'डायग्नॉस्टिक्स, बॅकअप्स, क्युरेटर, आणि मेमरी डेटा',
       sessions: 'सत्रे शोधा आणि व्यवस्थापित करा',
       system: 'स्थिती, लॉग्स, आणि सिस्टम क्रिया',
-      usage: 'कालांतराने टोकन, खर्च आणि कौशल्य वापर',
+      usage: 'कालांतराने टोकन, खर्च आणि कौशल्य वापर'
     },
     nav: {
       newChat: {
         title: 'नवीन सत्र',
-        detail: 'नवीन सत्र सुरू करा',
+        detail: 'नवीन सत्र सुरू करा'
       },
       settings: {
         title: 'सेटिंग्ज',
-        detail: 'OpenAmer डेस्कटॉप कॉन्फिगर करा',
+        detail: 'OpenAmer डेस्कटॉप कॉन्फिगर करा'
       },
       skills: {
         title: 'क्षमता',
-        detail: 'कौशल्ये, साधने आणि MCP सर्व्हर',
+        detail: 'कौशल्ये, साधने आणि MCP सर्व्हर'
       },
       messaging: {
         title: 'संदेशवहन',
-        detail: 'टेलिग्राम, स्लॅक, डिस्कॉर्ड आणि इतर सेवा सेट करा',
+        detail: 'टेलिग्राम, स्लॅक, डिस्कॉर्ड आणि इतर सेवा सेट करा'
       },
       artifacts: {
         title: 'निर्मित सामग्री',
-        detail: 'तयार केलेले आउटपुट पाहा',
-      },
+        detail: 'तयार केलेले आउटपुट पाहा'
+      }
     },
     openamerActiveSessions: (version, count) => `OpenAmer ${version} · सक्रिय सत्रे ${count}`,
     days: count => `${count}दि`,
@@ -1015,7 +1051,8 @@ export const mr = defineLocale({
       backup: 'बॅकअप तयार करा',
       backupDesc: 'संरचना, स्मृती, कौशल्ये आणि सत्रांची झिप तयार करा',
       debugShare: 'दोषनिवारण अहवाल सामायिक करा',
-      debugShareDesc: 'संवेदनशील माहिती काढलेला अहवाल आणि नोंदी अपलोड करा, सामायिक करण्यायोग्य दुवे मिळवा (६ तासांत आपोआप हटवले जातात)',
+      debugShareDesc:
+        'संवेदनशील माहिती काढलेला अहवाल आणि नोंदी अपलोड करा, सामायिक करण्यायोग्य दुवे मिळवा (६ तासांत आपोआप हटवले जातात)',
       debugShareRunning: 'दोषनिवारण अहवाल अपलोड होत आहे...',
       debugShareLinks: 'दुवे सामायिक करा',
       debugShareFailed: 'दोषनिवारण अहवाल सामायिक करता आला नाही',
@@ -1048,8 +1085,8 @@ export const mr = defineLocale({
       actionStarted: name => `${name} सुरू झाले — नोंदींचा मागोवा घेत आहे...`,
       actionFailed: name => `${name} सुरू करण्यात अयशस्वी`,
       running: 'चालू आहे...',
-      viewLog: 'कृती नोंद',
-    },
+      viewLog: 'कृती नोंद'
+    }
   },
   sidebar: {
     row: {
@@ -1083,20 +1120,20 @@ export const mr = defineLocale({
       actionsFor: title => `${title} साठी क्रिया`,
       handoffOrigin: platform => `${platform} कडून हस्तांतरित`,
       ownedByProfile: profile => `प्रोफाइल: ${profile}`,
-      untitledChat: id => `चॅट ${id}`,
+      untitledChat: id => `चॅट ${id}`
     },
     dateDivider: {
       today: 'आज पूर्वी',
       yesterday: 'काल',
       thisWeek: 'या आठवड्यात पूर्वी',
       lastWeek: 'मागील आठवडा',
-      thisMonth: 'या महिन्यात पूर्वी',
+      thisMonth: 'या महिन्यात पूर्वी'
     },
     nav: {
       'new-session': 'नवीन सत्र',
       skills: 'क्षमताएं',
       messaging: 'संदेशवहन',
-      artifacts: 'आर्टिफॅक्ट्स',
+      artifacts: 'आर्टिफॅक्ट्स'
     },
     searchAria: 'सत्र शोधा',
     searchPlaceholder: 'सत्र शोधा…',
@@ -1128,7 +1165,7 @@ export const mr = defineLocale({
       namePlaceholder: 'उदा. Skunkworks',
       foldersLabel: 'फोल्डर',
       ideaLabel: 'कल्पना',
-      ideaPlaceholder: "हा प्रकल्प कायाबद्दल आहे? (IDEA.md मध्ये जतन केलेले)",
+      ideaPlaceholder: 'हा प्रकल्प कायाबद्दल आहे? (IDEA.md मध्ये जतन केलेले)',
       ideaGenerate: 'कल्पना तयार करा',
       ideaGenerating: 'तयार करत आहे…',
       ideaShuffle: 'टेम्पलेट्स शफल करा',
@@ -1148,8 +1185,10 @@ export const mr = defineLocale({
       copyPath: 'पथ कॉपी करा',
       removeFromSidebar: 'साइडबारमधून लपवा',
       createFailed: 'प्रकल्प तयार करू शकलो नाही',
-      staleBackend: 'प्रकल्प तयार करण्यासाठी OpenAmer बॅकएंड अद्यतनित करा — तुमचा बॅकएंड या डेस्कटॉप अॅपपेक्षा जुना आहे (सेटिंग्ज → अपडेट्स → बॅकएंड).',
-      deleteConfirm: 'हे OpenAmer मधून जतन केलेला प्रकल्प काढून टाकते. फाइल्स, git रेपोज आणि वर्कट्रीज अपरिवर्तित राहतात.',
+      staleBackend:
+        'प्रकल्प तयार करण्यासाठी OpenAmer बॅकएंड अद्यतनित करा — तुमचा बॅकएंड या डेस्कटॉप अॅपपेक्षा जुना आहे (सेटिंग्ज → अपडेट्स → बॅकएंड).',
+      deleteConfirm:
+        'हे OpenAmer मधून जतन केलेला प्रकल्प काढून टाकते. फाइल्स, git रेपोज आणि वर्कट्रीज अपरिवर्तित राहतात.',
       startWork: 'नवीन वर्कट्री',
       newWorktreeTitle: 'नवीन वर्कट्री',
       newWorktreeDesc: 'या वर्कट्रीसाठी शाखेचे नाव द्या.',
@@ -1170,19 +1209,21 @@ export const mr = defineLocale({
       noBranches: 'कोणतीही शाखा सापडली नाही',
       removeWorktree: 'वर्कट्री काढा',
       removeWorktreeFailed: 'वर्कट्री काढता आली नाही (असमर्पित बदल?)',
-      removeWorktreeConfirm: 'git मधून ते काढा (वर्कट्री डिरेक्टरी हटवते; शाखा राहते), किंवा फक्त साइडबारमधून लेन लपवा आणि वर्कट्री डिस्कवर ठेवा.',
-      removeWorktreeDirty: 'या वर्कट्रीमध्ये असमर्पित बदल आहेत. ते जबरदस्तीने काढा (बदल वगळते), किंवा फक्त लेन लपवा आणि डिस्कवर ठेवा.',
+      removeWorktreeConfirm:
+        'git मधून ते काढा (वर्कट्री डिरेक्टरी हटवते; शाखा राहते), किंवा फक्त साइडबारमधून लेन लपवा आणि वर्कट्री डिस्कवर ठेवा.',
+      removeWorktreeDirty:
+        'या वर्कट्रीमध्ये असमर्पित बदल आहेत. ते जबरदस्तीने काढा (बदल वगळते), किंवा फक्त लेन लपवा आणि डिस्कवर ठेवा.',
       forceRemove: 'जबरदस्तीने काढा',
       enter: label => `उघडा ${label}`,
       reorder: label => `${label} पुनःक्रमित करा`,
       toggle: label => `${label} सत्रे टॉगल करा`,
-      back: 'सर्व प्रकल्प',
+      back: 'सर्व प्रकल्प'
     },
     newSessionIn: label => `${label} मध्ये नवीन सत्र`,
     showMoreIn: (count, label) => `${count} अधिक ${label} मध्ये दाखवा`,
     loading: 'लोड होत आहे…',
     loadMore: 'अधिक लोड करा',
-    loadCount: step => `${step} अधिक लोड करा`,
+    loadCount: step => `${step} अधिक लोड करा`
   },
   composer: {
     message: 'संदेश',
@@ -1208,20 +1249,20 @@ export const mr = defineLocale({
     newSessionPlaceholders: [
       'आपण काय तयार करत आहोत?',
       'OpenAmer ला एक कार्य द्या',
-      "तुमच्या मनात काय आहे?",
+      'तुमच्या मनात काय आहे?',
       'तुम्हाला काय हवे आहे ते वर्णन करा',
       'आपण काय हाताळावे?',
       'काहीही विचारा',
-      'लक्ष्याने सुरुवात करा',
+      'लक्ष्याने सुरुवात करा'
     ],
     followUpPlaceholders: [
       'पुढील पाठवा',
       'अधिक संदर्भ जोडा',
       'विनंती सुधारित करा',
-      "पुढे काय?",
+      'पुढे काय?',
       'ते चालू ठेवा',
       'ते पुढे ढकला',
-      'सुधारणा करा किंवा चालू ठेवा',
+      'सुधारणा करा किंवा चालू ठेवा'
     ],
     endShort: 'समाप्त',
     stopDictation: 'डिक्टेशन थांबवा',
@@ -1242,7 +1283,7 @@ export const mr = defineLocale({
       '/resume': 'मागील सत्र पुन्हा सुरू करा',
       '/details': 'ट्रान्स्क्रिप्ट तपशील पातळी नियंत्रित करा',
       '/copy': 'निवडलेले किंवा शेवटचा सहाय्यक संदेश कॉपी करा',
-      '/quit': 'OpenAmer मधून बाहेर पडा',
+      '/quit': 'OpenAmer मधून बाहेर पडा'
     },
     hotkeyDescs: {
       'composer.mention': 'फाइल्स, फोल्डर्स, URL, git यांचा संदर्भ द्या',
@@ -1252,7 +1293,7 @@ export const mr = defineLocale({
       'composer.sendQueued': 'पुढील रांगेतील टर्न पाठवा',
       'keybinds.openPanel': 'सर्व कीबोर्ड शॉर्टकट्स',
       'composer.cancel': 'पॉपओव्हर बंद करा · चालू रद्द करा',
-      'composer.history': 'सायकल पॉपओव्हर / इतिहास',
+      'composer.history': 'सायकल पॉपओव्हर / इतिहास'
     },
     attachUrlTitle: 'URL संलग्न करा',
     attachUrlDesc: 'OpenAmer पृष्ठ आणेल आणि हे संदर्भ म्हणून समाविष्ट करेल.',
@@ -1273,7 +1314,8 @@ export const mr = defineLocale({
     queueResume: 'पुन्हा सुरू करा',
     queueResumeTip: 'स्टॉपने थांबवले — क्यू केलेले टर्न पाठवणे पुन्हा सुरू करा',
     queueStuckTitle: 'क्यू केलेला संदेश पाठवला नाही',
-    queueStuckBody: 'क्यू केलेला टर्न सतत पाठवण्यात अयशस्वी झाला. तो अजूनही क्यूमध्ये आहे — पुन्हा पाठवण्याचा प्रयत्न करा.',
+    queueStuckBody:
+      'क्यू केलेला टर्न सतत पाठवण्यात अयशस्वी झाला. तो अजूनही क्यूमध्ये आहे — पुन्हा पाठवण्याचा प्रयत्न करा.',
     previewUnavailable: 'पूर्वावलोकन उपलब्ध नाही',
     previewLabel: label => `पूर्वावलोकन ${label}`,
     couldNotPreview: label => `पूर्वावलोकन करू शकलो नाही ${label}`,
@@ -1303,19 +1345,19 @@ export const mr = defineLocale({
       codeReview: {
         label: 'कोड पुनरावलोकन',
         description: 'रिग्रेशन, गहाळ कडा प्रकरणे आणि चाचण्या तपासण्यासाठी सध्याच्या बदलाचे ऑडिट करा.',
-        text: 'कृपया बग, रिग्रेशन आणि गहाळ चाचण्या यासाठी हे पुनरावलोकन करा.',
+        text: 'कृपया बग, रिग्रेशन आणि गहाळ चाचण्या यासाठी हे पुनरावलोकन करा.'
       },
       implementationPlan: {
         label: 'अमलबजावणी योजना',
         description: 'कोड स्पर्श करण्यापूर्वी एक दृष्टिकोन रेखाटून घ्या, ज्यामुळे फरक लक्ष केंद्रीत राहील.',
-        text: 'कृपया कोड बदलण्यापूर्वी संक्षिप्त अमलबजावणी योजना तयार करा.',
+        text: 'कृपया कोड बदलण्यापूर्वी संक्षिप्त अमलबजावणी योजना तयार करा.'
       },
       explainThis: {
         label: 'हे स्पष्ट करा',
         description: 'निवडलेल्या कोडचे कार्य कसे चालते ते समजावून सांगा आणि मुख्य फाइल्सशी लिंक करा.',
-        text: 'कृपया हे कसे कार्य करते ते स्पष्ट करा आणि मला मुख्य फाइल्सकडे निर्देशित करा.',
-      },
-    },
+        text: 'कृपया हे कसे कार्य करते ते स्पष्ट करा आणि मला मुख्य फाइल्सकडे निर्देशित करा.'
+      }
+    }
   },
   assistant: {
     clarify: {
@@ -1330,7 +1372,7 @@ export const mr = defineLocale({
       other: 'इतर (तुमचे उत्तर टाइप करा)',
       placeholder: 'तुमचे उत्तर टाइप करा…',
       skip: 'वगळा',
-      lateAnswer: (question, choice) => `प्रति: "${question}" — माझे उत्तर: ${choice}`,
+      lateAnswer: (question, choice) => `प्रति: "${question}" — माझे उत्तर: ${choice}`
     },
     tool: {
       code: 'कोड',
@@ -1364,123 +1406,123 @@ export const mr = defineLocale({
         ran: 'चालवले',
         running: 'चालू आहे',
         ranCode: 'कोड चालवला',
-        runningCode: 'स्क्रिप्टिंग',
+        runningCode: 'स्क्रिप्टिंग'
       },
       prefixes: {
         browser: 'ब्राउझर',
-        web: 'वेब',
+        web: 'वेब'
       },
       titles: {
         browser_click: {
           done: 'पृष्ठ घटकावर क्लिक केले',
           pending: 'पृष्ठ घटकावर क्लिक करत आहे',
-          pendingAction: 'क्लिक करत आहे',
+          pendingAction: 'क्लिक करत आहे'
         },
         browser_fill: {
           done: 'फॉर्म फील्ड भरले',
           pending: 'फॉर्म फील्ड भरत आहे',
-          pendingAction: 'भरत आहे',
+          pendingAction: 'भरत आहे'
         },
         browser_navigate: {
           done: 'पृष्ठ उघडले',
           pending: 'पृष्ठ उघडत आहे',
-          pendingAction: 'उघडत आहे',
+          pendingAction: 'उघडत आहे'
         },
         browser_snapshot: {
           done: 'पृष्ठ स्नॅपशॉट घेतला',
           pending: 'पृष्ठ स्नॅपशॉट घेत आहे',
-          pendingAction: 'कॅप्चर करत आहे',
+          pendingAction: 'कॅप्चर करत आहे'
         },
         browser_take_screenshot: {
           done: 'स्क्रीनशॉट घेतला',
           pending: 'स्क्रीनशॉट घेत आहे',
-          pendingAction: 'कॅप्चर करत आहे',
+          pendingAction: 'कॅप्चर करत आहे'
         },
         browser_type: {
           done: 'पृष्ठावर टाइप केले',
           pending: 'पृष्ठावर टाइप करत आहे',
-          pendingAction: 'टाइप करत आहे',
+          pendingAction: 'टाइप करत आहे'
         },
         clarify: {
           done: 'प्रश्न विचारला',
           pending: 'प्रश्न विचारत आहे',
-          pendingAction: 'विचारत आहे',
+          pendingAction: 'विचारत आहे'
         },
         cronjob: {
           done: 'क्रॉन जॉब',
           pending: 'क्रॉन जॉब नियोजित करत आहे',
-          pendingAction: 'नियोजित करत आहे',
+          pendingAction: 'नियोजित करत आहे'
         },
         edit_file: {
           done: 'फाइल संपादित केली',
           pending: 'फाइल संपादित करत आहे',
-          pendingAction: 'संपादित करत आहे',
+          pendingAction: 'संपादित करत आहे'
         },
         execute_code: {
           done: 'कोड चालवला',
           pending: 'स्क्रिप्ट चालवत आहे',
-          pendingAction: 'स्क्रिप्ट चालवत आहे',
+          pendingAction: 'स्क्रिप्ट चालवत आहे'
         },
         image_generate: {
           done: 'प्रतिमा तयार केली',
           pending: 'प्रतिमा तयार करत आहे',
-          pendingAction: 'तयार करत आहे',
+          pendingAction: 'तयार करत आहे'
         },
         list_files: {
           done: 'फाइल्सची यादी केली',
           pending: 'फाइल्सची यादी करत आहे',
-          pendingAction: 'यादी करत आहे',
+          pendingAction: 'यादी करत आहे'
         },
         patch: {
           done: 'फाइल पॅच केली',
           pending: 'फाइल पॅच करत आहे',
-          pendingAction: 'पॅच करत आहे',
+          pendingAction: 'पॅच करत आहे'
         },
         read_file: {
           done: 'फाइल वाचली',
           pending: 'फाइल वाचत आहे',
-          pendingAction: 'वाचत आहे',
+          pendingAction: 'वाचत आहे'
         },
         search_files: {
           done: 'फाइल्स शोधल्या',
           pending: 'फाइल्स शोधत आहे',
-          pendingAction: 'शोधत आहे',
+          pendingAction: 'शोधत आहे'
         },
         session_search_recall: {
           done: 'सत्र इतिहास शोधला',
           pending: 'सत्र इतिहास शोधत आहे',
-          pendingAction: 'शोधत आहे',
+          pendingAction: 'शोधत आहे'
         },
         terminal: {
           done: 'कमांड चालवली',
           pending: 'कमांड चालवत आहे',
-          pendingAction: 'चालवत आहे',
+          pendingAction: 'चालवत आहे'
         },
         todo: {
           done: 'टूडोज अद्यतनित केले',
           pending: 'टूडोज अद्यतनित करत आहे',
-          pendingAction: 'अद्यतनित करत आहे',
+          pendingAction: 'अद्यतनित करत आहे'
         },
         vision_analyze: {
           done: 'विश्लेषित प्रतिमा',
           pending: 'प्रतिमेचे विश्लेषण करत आहे',
-          pendingAction: 'विश्लेषण करत आहे',
+          pendingAction: 'विश्लेषण करत आहे'
         },
         web_extract: {
           done: 'वेबपेज वाचले',
           pending: 'वेबपेज वाचत आहे',
-          pendingAction: 'वाचत आहे',
+          pendingAction: 'वाचत आहे'
         },
         web_search: {
           done: 'वेब शोधले',
           pending: 'वेब शोधत आहे',
-          pendingAction: 'शोधत आहे',
+          pendingAction: 'शोधत आहे'
         },
         write_file: {
           done: 'फाईल संपादित केली',
           pending: 'फाईल संपादित करत आहे',
-          pendingAction: 'संपादित करत आहे',
-        },
+          pendingAction: 'संपादित करत आहे'
+        }
       },
       recoveredMany: count => `${count} अयशस्वी पायऱ्यांनंतर पुनर्प्राप्त`,
       failedMany: count => `${count} पायऱ्या अयशस्वी झाल्या`,
@@ -1490,14 +1532,15 @@ export const mr = defineLocale({
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `${prefix.toLowerCase()} ${action.toLowerCase()} चालू आहे`,
-        runningTool: action => `${action.toLowerCase()} चालू आहे`,
-      },
+        runningTool: action => `${action.toLowerCase()} चालू आहे`
+      }
     },
     thread: {
       loadingSession: 'सत्र लोड होत आहे',
       showEarlier: 'पूर्वीचे संदेश दाखवा',
       loadingResponse: 'OpenAmer प्रतिसाद लोड करत आहे',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       thinking: 'विचार करत आहे',
@@ -1525,7 +1568,7 @@ export const mr = defineLocale({
       restoreNext: 'पुढील चेकपॉइंट पुनर्संचयित करा',
       goForward: 'पुढे जा',
       sendEdited: 'संपादित संदेश पाठवा',
-      attachingFile: 'जोडत आहे…',
+      attachingFile: 'जोडत आहे…'
     },
     approval: {
       gatewayDisconnected: 'OpenAmer गेटवे जोडलेला नाही',
@@ -1538,9 +1581,10 @@ export const mr = defineLocale({
       jumpToApproval: 'मंजुरी आवश्यक',
       reject: 'नाकारा',
       alwaysTitle: 'हा आदेश नेहमी अनुमत करायचा?',
-      alwaysDescription: pattern => `हे “${pattern}” नमुना तुमच्या कायमस्वरूपी अनुमत यादीत (~/.openamer/config.yaml) जोडते. अशा आदेशांसाठी OpenAmer पुन्हा विचारणार नाही — या सत्रात किंवा पुढील कोणत्याही सत्रात.`,
-      alwaysAllow: 'नेहमी अनुमत करा',
-    },
+      alwaysDescription: pattern =>
+        `हे “${pattern}” नमुना तुमच्या कायमस्वरूपी अनुमत यादीत (~/.openamer/config.yaml) जोडते. अशा आदेशांसाठी OpenAmer पुन्हा विचारणार नाही — या सत्रात किंवा पुढील कोणत्याही सत्रात.`,
+      alwaysAllow: 'नेहमी अनुमत करा'
+    }
   },
   desktop: {
     attachImages: 'प्रतिमा संलग्न करा',
@@ -1553,7 +1597,7 @@ export const mr = defineLocale({
       timedOut: 'गेटवेची प्रतीक्षा करताना वेळ संपला. `openamer gateway` चालू आहे का?',
       success: platform => `${platform} कडे हस्तांतरित केले. इथून केव्हाही पुन्हा सुरू करा.`,
       systemNote: platform => `↻ ${platform} कडे हस्तांतरित केले — इथून केव्हाही पुन्हा सुरू करा.`,
-      failed: error => `हस्तांतरण अयशस्वी: ${error}`,
+      failed: error => `हस्तांतरण अयशस्वी: ${error}`
     },
     audioReadFailed: 'रेकॉर्ड केलेले ऑडिओ वाचता आले नाही',
     sessionUnavailable: 'सेशन अनुपलब्ध आहे',
@@ -1569,7 +1613,8 @@ export const mr = defineLocale({
     yoloSystem: active => `या सत्रासाठी YOLO ${active ? 'on' : 'off'}`,
     yoloTitle: 'YOLO',
     yoloToggleFailed: 'YOLO टॉगल करता आले नाही',
-    profileStatus: current => `प्रोफाईल: ${current}. दुसऱ्या प्रोफाईलमध्ये चॅट सुरू करण्यासाठी /profile <name> किंवा "New session" पिकर वापरा.`,
+    profileStatus: current =>
+      `प्रोफाईल: ${current}. दुसऱ्या प्रोफाईलमध्ये चॅट सुरू करण्यासाठी /profile <name> किंवा "New session" पिकर वापरा.`,
     unknownProfile: 'अज्ञात प्रोफाईल',
     noProfileNamed: (target, available) => `"${target}" नावाचे कोणतेही प्रोफाईल नाही. उपलब्ध: ${available}`,
     newChatsProfile: name => `नवीन चॅट्ससाठी ${name} प्रोफाईल वापरले जाईल.`,
@@ -1579,8 +1624,9 @@ export const mr = defineLocale({
     regenerateFailed: 'पुनरुत्पादन अयशस्वी',
     editFailed: 'संपादन अयशस्वी',
     resumeFailed: 'पुनरारंभ अयशस्वी',
-    resumeStrandedTitle: "हे सेशन लोड करता आले नाही",
-    resumeStrandedBody: 'या सेशनचे कनेक्शन अयशस्वी झाले आणि स्वयंचलित प्रयत्न थांबले. गेटवे चालू आहे याची खात्री करा, त्यानंतर पुन्हा प्रयत्न करा.',
+    resumeStrandedTitle: 'हे सेशन लोड करता आले नाही',
+    resumeStrandedBody:
+      'या सेशनचे कनेक्शन अयशस्वी झाले आणि स्वयंचलित प्रयत्न थांबले. गेटवे चालू आहे याची खात्री करा, त्यानंतर पुन्हा प्रयत्न करा.',
     resumeRetry: 'पुन्हा प्रयत्न करा',
     nothingToBranch: 'ब्रांच करण्यासाठी काहीही नाही',
     branchNeedsChat: 'ब्रांचिंग करण्यापूर्वी चॅट सुरू करा किंवा पुन्हा सुरू करा.',
@@ -1609,31 +1655,31 @@ export const mr = defineLocale({
     imagePreviewFailed: 'प्रतिमा पूर्वावलोकन अयशस्वी',
     imageAttach: 'प्रतिमा जोडा',
     imageWriteFailed: 'प्रतिमा डिस्कवर लिहिण्यात अयशस्वी.',
-    imageAttachFailed: 'प्रतिमा जोडणे अयशस्वी',
+    imageAttachFailed: 'प्रतिमा जोडणे अयशस्वी'
   },
   errors: {
     genericFailure: 'काहीतरी चुकले',
     boundaryTitle: 'इंटरफेसमध्ये काहीतरी तुटले',
     boundaryDesc: 'दृश्यात अनपेक्षित त्रुटी आली. तुमचे चॅट आणि सेटिंग्ज सुरक्षित आहेत.',
     reloadWindow: 'विंडो रीफ्रेश करा',
-    openLogs: 'लॉग्स उघडा',
+    openLogs: 'लॉग्स उघडा'
   },
   ui: {
     search: {
-      clear: 'शोध साफ करा',
+      clear: 'शोध साफ करा'
     },
     pagination: {
       label: 'पृष्ठक्रम',
       previous: 'मागील',
       previousAria: 'मागील पृष्ठावर जा',
       next: 'पुढील',
-      nextAria: 'पुढील पृष्ठावर जा',
+      nextAria: 'पुढील पृष्ठावर जा'
     },
     sidebar: {
       title: 'साइडबार',
       description: 'मोबाइल साइडबार दर्शविते.',
-      toggle: 'साइडबार टॉगल करा',
-    },
+      toggle: 'साइडबार टॉगल करा'
+    }
   },
   shell: {
     statusbar: {
@@ -1649,18 +1695,19 @@ export const mr = defineLocale({
           subagent_definitions: 'उपएजंट परिभाषा',
           system_prompt: 'सिस्टम प्रॉम्प्ट',
           tool_definitions: 'साधन परिभाषा',
-          mcp: 'MCP',
+          mcp: 'MCP'
         },
         empty: 'अजून संदर्भ डेटा नाही',
         loading: 'लोडिंग विघटन…',
         title: 'संदर्भ वापर',
         percentFull: percent => `${percent}% भरलेले`,
-        tokenSummary: (used, max) => `${used} / ${max} टोकन`,
+        tokenSummary: (used, max) => `${used} / ${max} टोकन`
       },
       openContextUsage: 'उघडा संदर्भ वापर विघटन',
       session: 'सत्र',
       runtimeSessionElapsed: 'रनटाइम सत्र',
-      yoloOn: 'YOLO चालू — धोकादायक आदेश स्वयंचलितपणे मान्य. बंद करण्यासाठी क्लिक करा. Shift+click जागतिकरित्या टॉगल करते.',
+      yoloOn:
+        'YOLO चालू — धोकादायक आदेश स्वयंचलितपणे मान्य. बंद करण्यासाठी क्लिक करा. Shift+click जागतिकरित्या टॉगल करते.',
       yoloOff: 'YOLO बंद — धोकादायक आदेश स्वयंचलितपणे मान्य करण्यासाठी क्लिक करा. Shift+click जागतिकरित्या टॉगल करते.',
       modelNone: 'काहीही नाही',
       noModel: 'मॉडेल नाही',
@@ -1709,7 +1756,7 @@ export const mr = defineLocale({
       starmap: 'मेमरी आलेख',
       openStarmap: 'मेमरी आलेख उघडा',
       modelTitle: (provider, model) => `मॉडेल · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
     },
     windowControls: 'विंडो नियंत्रणे',
     paneControls: 'पॅन नियंत्रणे',
@@ -1719,7 +1766,7 @@ export const mr = defineLocale({
       noModels: 'कोणतेही मॉडेल सापडले नाहीत',
       editModels: 'मॉडेल संपादित करा…',
       refreshModels: 'मॉडेल रिफ्रेश करा',
-      fast: 'जलद',
+      fast: 'जलद'
     },
     modelOptions: {
       noOptions: 'या मॉडेलसाठी कोणतेही पर्याय नाहीत',
@@ -1735,7 +1782,7 @@ export const mr = defineLocale({
       max: 'कमाल',
       ultra: 'अल्ट्रा',
       updateFailed: 'मॉडेल पर्याय अपडेट अयशस्वी',
-      fastFailed: 'वेगवान मोड अपडेट अयशस्वी',
+      fastFailed: 'वेगवान मोड अपडेट अयशस्वी'
     },
     gatewayMenu: {
       gateway: 'गेटवे',
@@ -1750,7 +1797,7 @@ export const mr = defineLocale({
       connection: label => `जोडणी: ${label}`,
       recentActivity: 'अलीकडील क्रियाकलाप',
       viewAllLogs: 'सर्व लॉग पहा →',
-      messagingPlatforms: 'मेसेजिंग प्लॅटफॉर्म',
+      messagingPlatforms: 'मेसेजिंग प्लॅटफॉर्म'
     },
     approvalMode: {
       title: 'मंजुरी मोड',
@@ -1760,8 +1807,8 @@ export const mr = defineLocale({
       smart: 'स्मार्ट',
       smartDescription: 'कृतींचे स्वयंचलित मूल्यांकन करा आणि आवश्यक तेव्हा विचारा',
       off: 'बंद',
-      offDescription: 'मंजुरी प्रॉम्प्टशिवाय चालवा',
-    },
+      offDescription: 'मंजुरी प्रॉम्प्टशिवाय चालवा'
+    }
   },
   rightSidebar: {
     aria: 'उजवीकडील साइडबार',
@@ -1797,7 +1844,7 @@ export const mr = defineLocale({
     terminalNew: 'नवीन टर्मिनल',
     terminalCloseOthers: 'इतर बंद करा',
     terminalCloseAll: 'सर्व बंद करा',
-    addToChat: 'चॅटमध्ये जोडा',
+    addToChat: 'चॅटमध्ये जोडा'
   },
   messaging: {
     loadFailed: 'संदेश प्लॅटफॉर्म लोड करण्यात अयशस्वी',
@@ -1810,7 +1857,7 @@ export const mr = defineLocale({
       not_configured: 'सेटअप आवश्यक',
       pending_restart: 'पुन्हा सुरू करणे आवश्यक',
       retrying: 'पुन्हा प्रयत्न करत आहे',
-      startup_failed: 'स्टार्टअप अयशस्वी',
+      startup_failed: 'स्टार्टअप अयशस्वी'
     },
     unknown: 'अज्ञात',
     hintPendingRestart: 'बदल लागू करण्यासाठी स्थिती पट्टीतून गेटवे रीस्टार्ट करा.',
@@ -1837,124 +1884,124 @@ export const mr = defineLocale({
       TELEGRAM_BOT_TOKEN: {
         label: 'बॉट टोकन',
         help: '@BotFather सह बॉट तयार करा, नंतर दिलेले टोकन पेस्ट करा.',
-        placeholder: 'Telegram बॉट टोकन पेस्ट करा',
+        placeholder: 'Telegram बॉट टोकन पेस्ट करा'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'परवानगी दिलेले Telegram वापरकर्ता आयडी',
-        help: 'शिफारस केलेले. @userinfobot कडून कॉमा-वेगळे केलेले संख्यात्मक आयडी. याशिवाय, कोणीही तुमच्या बॉटला DM करू शकतो.',
+        help: 'शिफारस केलेले. @userinfobot कडून कॉमा-वेगळे केलेले संख्यात्मक आयडी. याशिवाय, कोणीही तुमच्या बॉटला DM करू शकतो.'
       },
       TELEGRAM_PROXY: {
         label: 'प्रॉक्सी URL',
-        help: 'Telegram ब्लॉक केलेल्या नेटवर्कवर फक्त आवश्यक.',
+        help: 'Telegram ब्लॉक केलेल्या नेटवर्कवर फक्त आवश्यक.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'बॉट टोकन',
-        help: 'Discord Developer Portal मध्ये अनुप्रयोग तयार करा, बॉट जोडा, नंतर त्याचे टोकन पेस्ट करा.',
+        help: 'Discord Developer Portal मध्ये अनुप्रयोग तयार करा, बॉट जोडा, नंतर त्याचे टोकन पेस्ट करा.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'परवानगी असलेल्या डिस्कॉर्ड वापरकर्त्यांचे आयडी',
-        help: 'शिफारस केलेले. स्वल्पविरामाने वेगळे केलेले डिस्कॉर्ड वापरकर्ता आयडी.',
+        help: 'शिफारस केलेले. स्वल्पविरामाने वेगळे केलेले डिस्कॉर्ड वापरकर्ता आयडी.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'उत्तर देण्याची शैली',
-        help: 'पहिले, सर्व किंवा बंद.',
+        help: 'पहिले, सर्व किंवा बंद.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'सर्व डिस्कॉर्ड वापरकर्त्यांना परवानगी द्या',
-        help: 'फक्त विकासासाठी. सक्षम असल्यास, परवानगी यादीत नसतानाही कोणीही बॉटला थेट संदेश पाठवू शकते.',
+        help: 'फक्त विकासासाठी. सक्षम असल्यास, परवानगी यादीत नसतानाही कोणीही बॉटला थेट संदेश पाठवू शकते.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'मुख्य चॅनेलचा ID',
-        help: 'बॉट स्वतःहून संदेश पाठवतो ते चॅनेल (क्रॉन आउटपुट, स्मरणपत्रे).',
+        help: 'बॉट स्वतःहून संदेश पाठवतो ते चॅनेल (क्रॉन आउटपुट, स्मरणपत्रे).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'मुख्य चॅनेलचे नाव',
-        help: 'नोंदी आणि स्थिती आउटपुटमध्ये मुख्य चॅनेलसाठी दाखवायचे नाव.',
+        help: 'नोंदी आणि स्थिती आउटपुटमध्ये मुख्य चॅनेलसाठी दाखवायचे नाव.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'सर्व आयमेसेज वापरकर्त्यांना परवानगी द्या',
-        help: 'सक्षम असल्यास, ब्लूबबल्सची अनुमती यादी वगळा.',
+        help: 'सक्षम असल्यास, ब्लूबबल्सची अनुमती यादी वगळा.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'सर्व मॅटरमोस्ट वापरकर्त्यांना परवानगी द्या',
+        label: 'सर्व मॅटरमोस्ट वापरकर्त्यांना परवानगी द्या'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'मुख्य चॅनेल',
+        label: 'मुख्य चॅनेल'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'सर्व QQ वापरकर्त्यांना परवानगी द्या',
+        label: 'सर्व QQ वापरकर्त्यांना परवानगी द्या'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'QQ मुख्य चॅनेल',
-        help: 'क्रॉन संदेश पाठवण्यासाठी पूर्वनिर्धारित चॅनेल किंवा गट.',
+        help: 'क्रॉन संदेश पाठवण्यासाठी पूर्वनिर्धारित चॅनेल किंवा गट.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'QQ मुख्य चॅनेलचे नाव',
+        label: 'QQ मुख्य चॅनेलचे नाव'
       },
       SLACK_BOT_TOKEN: {
         label: 'स्लॅक बॉट टोकन',
         help: 'तुमचे स्लॅक ॲप स्थापित केल्यानंतर OAuth आणि परवानग्या विभागातील बॉट टोकन वापरा.',
-        placeholder: 'स्लॅक बॉट टोकन पेस्ट करा',
+        placeholder: 'स्लॅक बॉट टोकन पेस्ट करा'
       },
       SLACK_APP_TOKEN: {
         label: 'स्लॅक ॲप टोकन',
         help: 'सॉकेट मोडसाठी आवश्यक असलेले ॲप-स्तरीय टोकन वापरा.',
-        placeholder: 'स्लॅक ॲप टोकन पेस्ट करा',
+        placeholder: 'स्लॅक ॲप टोकन पेस्ट करा'
       },
       SLACK_ALLOWED_USERS: {
         label: 'परवानगी असलेले स्लॅक वापरकर्ता आयडी',
-        help: 'शिफारस केलेले. स्वल्पविरामाने विभक्त केलेले स्लॅक वापरकर्ता आयडी.',
+        help: 'शिफारस केलेले. स्वल्पविरामाने विभक्त केलेले स्लॅक वापरकर्ता आयडी.'
       },
       MATTERMOST_URL: {
         label: 'सर्व्हर URL',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'बॉट टोकन',
+        label: 'बॉट टोकन'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'परवानगी असलेले वापरकर्ता आयडी',
-        help: 'शिफारस केलेले. स्वल्पविरामाने विभक्त केलेले मॅटरमोस्ट वापरकर्ता आयडी.',
+        help: 'शिफारस केलेले. स्वल्पविरामाने विभक्त केलेले मॅटरमोस्ट वापरकर्ता आयडी.'
       },
       MATRIX_HOMESERVER: {
         label: 'होमसर्व्हर URL',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'प्रवेश टोकन',
+        label: 'प्रवेश टोकन'
       },
       MATRIX_USER_ID: {
         label: 'बॉट वापरकर्ता आयडी',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'परवानगी असलेले मॅट्रिक्स वापरकर्ता आयडी',
-        help: 'शिफारस केलेले. @वापरकर्ता:सर्व्हर स्वरूपातील, स्वल्पविरामाने विभक्त केलेले वापरकर्ता आयडी.',
+        help: 'शिफारस केलेले. @वापरकर्ता:सर्व्हर स्वरूपातील, स्वल्पविरामाने विभक्त केलेले वापरकर्ता आयडी.'
       },
       SIGNAL_HTTP_URL: {
         label: 'सिग्नल ब्रिज URL',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'चालू असलेल्या सिग्नल-सीएलआय REST ब्रिजचा URL.',
+        help: 'चालू असलेल्या सिग्नल-सीएलआय REST ब्रिजचा URL.'
       },
       SIGNAL_ACCOUNT: {
         label: 'फोन नंबर',
-        help: 'तुमच्या सिग्नल-सीएलआय ब्रिजवर नोंदणीकृत क्रमांक.',
+        help: 'तुमच्या सिग्नल-सीएलआय ब्रिजवर नोंदणीकृत क्रमांक.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'परवानगी असलेले सिग्नल वापरकर्ते',
-        help: 'शिफारस केलेले. स्वल्पविरामाने विभक्त केलेले सिग्नल ओळख क्रमांक.',
+        help: 'शिफारस केलेले. स्वल्पविरामाने विभक्त केलेले सिग्नल ओळख क्रमांक.'
       },
       WHATSAPP_ENABLED: {
         label: 'व्हॉट्सॲप ब्रिज सक्षम करा',
-        help: 'खालील टॉगलद्वारे आपोआप सेट केले जाते. गरज असल्याची खात्री नसेल तर बदलू नका.',
+        help: 'खालील टॉगलद्वारे आपोआप सेट केले जाते. गरज असल्याची खात्री नसेल तर बदलू नका.'
       },
       WHATSAPP_MODE: {
-        label: 'ब्रिज मोड',
+        label: 'ब्रिज मोड'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'परवानगी असलेले व्हॉट्सॲप वापरकर्ते',
-        help: 'शिफारस केलेले. स्वल्पविरामाने विभक्त केलेले फोन क्रमांक किंवा व्हॉट्सॲप ओळख क्रमांक.',
-      },
+        help: 'शिफारस केलेले. स्वल्पविरामाने विभक्त केलेले फोन क्रमांक किंवा व्हॉट्सॲप ओळख क्रमांक.'
+      }
     },
     search: 'संदेशन शोधा...',
     loading: 'संदेशन प्लॅटफॉर्म लोड होत आहेत...',
@@ -1970,8 +2017,7 @@ export const mr = defineLocale({
     failedUpdate: name => `${name} अद्ययावत करता आले नाही`,
     failedSave: name => `${name} जतन करता आले नाही`,
     failedClear: key => `${key} साफ करता आले नाही`,
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   common: {
     apply: 'लागू करा',
@@ -2012,7 +2058,7 @@ export const mr = defineLocale({
     update: 'अपडेट',
     tryHint: term => `प्रयत्न करा “${term}”`,
     on: 'चालू',
-    off: 'बंद',
+    off: 'बंद'
   },
   fileMenu: {
     revealFinder: 'फाइंडरमध्ये दाखवा',
@@ -2027,7 +2073,7 @@ export const mr = defineLocale({
     renameLabel: 'नवीन नाव',
     deleteTitle: name => `हटवा ${name}?`,
     deleteBody: 'ते कचरा पेटीमध्ये जाईल — तुम्ही तिथून तो पुनर्स्थापित करू शकता.',
-    pathCopied: 'पथ कॉपी झाला',
+    pathCopied: 'पथ कॉपी झाला'
   },
   boot: {
     ready: 'OpenAmer डेस्कटॉप तयार आहे',
@@ -2037,7 +2083,7 @@ export const mr = defineLocale({
       loadingSettings: 'OpenAmer सेटिंग्ज लोड करत आहे',
       loadingSessions: 'अलीकडील सत्र लोड करत आहे',
       startingDesktopConnection: 'डेस्कटॉप कनेक्शन सुरू करत आहे',
-      startingOpenAmerDesktop: 'OpenAmer डेस्कटॉप सुरू करत आहे…',
+      startingOpenAmerDesktop: 'OpenAmer डेस्कटॉप सुरू करत आहे…'
     },
     errors: {
       backgroundExited: 'OpenAmer पार्श्वभूमी प्रक्रिया संपली.',
@@ -2046,13 +2092,15 @@ export const mr = defineLocale({
       desktopBootFailed: 'डेस्कटॉप बूट अयशस्वी',
       gatewayConnectionLost: 'गेटवेवशी कनेक्शन गमावले',
       gatewaySignInRequired: 'गेटवे साइन-इन आवश्यक',
-      ipcBridgeUnavailable: 'डेस्कटॉप IPC ब्रिज उपलब्ध नाही.',
+      ipcBridgeUnavailable: 'डेस्कटॉप IPC ब्रिज उपलब्ध नाही.'
     },
     failure: {
-      title: "OpenAmer सुरू होऊ शकले नाही",
-      description: "पार्श्वभूमी गेटवे सुरू झाले नाही. खालील पुनर्प्राप्ती पावलांपैकी एक प्रयत्न करा. यथे काहीच तुमचे चॅट किंवा सेटिंग्ज डिलीट करत नाही.",
+      title: 'OpenAmer सुरू होऊ शकले नाही',
+      description:
+        'पार्श्वभूमी गेटवे सुरू झाले नाही. खालील पुनर्प्राप्ती पावलांपैकी एक प्रयत्न करा. यथे काहीच तुमचे चॅट किंवा सेटिंग्ज डिलीट करत नाही.',
       remoteTitle: 'रिमोट गेटवे साइन-इन आवश्यक',
-      remoteDescription: 'तुमचे रिमोट गेटवे सत्र संपले आहे. पुन्हा साइन इन करा आणि पुन्हा कनेक्ट करा. यथे काहीच तुमचे चॅट किंवा सेटिंग्ज डिलीट करत नाही.',
+      remoteDescription:
+        'तुमचे रिमोट गेटवे सत्र संपले आहे. पुन्हा साइन इन करा आणि पुन्हा कनेक्ट करा. यथे काहीच तुमचे चॅट किंवा सेटिंग्ज डिलीट करत नाही.',
       retry: 'पुन्हा प्रयत्न करा',
       repairInstall: 'दुरुस्ती इंस्टॉल',
       useLocalGateway: 'स्थानिक गेटवे वापरा',
@@ -2060,7 +2108,8 @@ export const mr = defineLocale({
       back: 'मागे',
       openLogs: 'लॉग्स उघडा',
       repairHint: 'दुरुस्ती इंस्टॉलर पुन्हा चालवते आणि नवीन मशीनवर काही मिनिटे घेऊ शकते.',
-      remoteSignInHint: signInLabel => `जतन केलेले रिमोट ब्राउझर सत्र बाहेर पडते, नंतर ${signInLabel} उघडते. बंडल केलेले बॅकएंडमध्ये स्विच करण्यासाठी स्थानिक गेटवे वापरा.`,
+      remoteSignInHint: signInLabel =>
+        `जतन केलेले रिमोट ब्राउझर सत्र बाहेर पडते, नंतर ${signInLabel} उघडते. बंडल केलेले बॅकएंडमध्ये स्विच करण्यासाठी स्थानिक गेटवे वापरा.`,
       signOutAndSignIn: 'साइन आउट आणि साइन इन',
       remoteFailureHint: 'गेटवे सेटिंग्जखाली गेटवे URL आणि साइन-इन तपासा, किंवा स्थानिक गेटवेमध्ये स्विच करा.',
       hideRecentLogs: 'हालचालील लॉग्स लपवा',
@@ -2072,11 +2121,12 @@ export const mr = defineLocale({
       signInFailed: 'साइन-इन अयशस्वी',
       signInToRemoteGateway: 'रिमोट गेटवेर साइन इन करा',
       signInWithProvider: provider => `${provider} सह साइन इन करा`,
-      identityProvider: 'तुमचा ओळख प्रदाता',
-    },
+      identityProvider: 'तुमचा ओळख प्रदाता'
+    }
   },
   remoteDisplayBanner: {
-    message: reason => `सॉफ्टवेअर रेंडरिंग सक्रिय — रिमोट डिस्प्ले आढळले (${reason}). GPU त्वरण फ्लिकर टाळण्यासाठी अक्षम केले आहे.`,
+    message: reason =>
+      `सॉफ्टवेअर रेंडरिंग सक्रिय — रिमोट डिस्प्ले आढळले (${reason}). GPU त्वरण फ्लिकर टाळण्यासाठी अक्षम केले आहे.`
   },
   skills: {
     tabSkills: 'कौशल्ये',
@@ -2096,7 +2146,8 @@ export const mr = defineLocale({
     noDescription: 'वर्णन नाही.',
     configured: 'कॉन्फिगर केले',
     needsKeys: 'की आवश्यक आहे',
-    visionModelHint: 'व्हिजन तुमच्या सहायक मॉडेल कॉन्फिगरेशनचा वापर करतो — प्रतिबिंब-सक्षम मॉडेल तिथे निवडला जातो, यथेथे प्रति-प्रदाता नाही.',
+    visionModelHint:
+      'व्हिजन तुमच्या सहायक मॉडेल कॉन्फिगरेशनचा वापर करतो — प्रतिबिंब-सक्षम मॉडेल तिथे निवडला जातो, यथेथे प्रति-प्रदाता नाही.',
     visionModelLink: 'सेटिंग्ज → मॉडेल्समध्ये व्हिजन मॉडेल निवडा',
     toolsetsEnabled: (enabled, total) => `${enabled}/${total} टूलसेट सक्षम`,
     configureToolset: label => `${label} कॉन्फिगर करा`,
@@ -2122,7 +2173,7 @@ export const mr = defineLocale({
     provenance: {
       agent: 'शिकलेले',
       bundled: 'अंतर्निर्मित',
-      hub: 'केंद्र',
+      hub: 'केंद्र'
     },
     emptyNoneFound: noun => `${noun} आढळले नाही`,
     emptyNothingMatches: query => `“${query}” याचे काहीच जुळत नाही.`,
@@ -2160,7 +2211,7 @@ export const mr = defineLocale({
       trust: {
         builtin: 'बिल्ट-इन',
         trusted: 'विश्वस्त',
-        community: 'समुदाय',
+        community: 'समुदाय'
       },
       verdictSafe: 'सुरक्षित',
       verdictCaution: 'सावध',
@@ -2178,7 +2229,7 @@ export const mr = defineLocale({
       loadFailed: 'कौशल्य हब लोड अयशस्वी',
       previewFailed: 'कौशल्य पूर्वावलोकन अयशस्वी',
       scanFailed: 'सुरक्षा स्कॅन अयशस्वी',
-      searchFailed: 'हब शोध अयशस्वी',
+      searchFailed: 'हब शोध अयशस्वी'
     },
     tabPlugins: 'प्लगिन्स',
     searchPlugins: 'प्लगिन्स शोधा...',
@@ -2198,9 +2249,10 @@ export const mr = defineLocale({
     pluginsSearchFailed: 'GitHub शोध अयशस्वी',
     pluginsDiscoverAction: query => `GitHub वर "${query}" शोधा`,
     pluginsDiscoverResults: (n, query) => `${n} रेपॉझिटरीज "${query}" साठी openamer-plugin टॅग केलेल्या`,
-    pluginsDiscoverEmpty: query => `GitHub वर "${query}" साठी काहीही नाही — शोध फक्त openamer-plugin विषय असलेल्या रेपॉझिटरी शोधतो, आणि अनधिकृत GitHub शोध दर मर्यादित आहे. त्याऐवजी वरील अचूक owner/repo स्थापित करा.`,
+    pluginsDiscoverEmpty: query =>
+      `GitHub वर "${query}" साठी काहीही नाही — शोध फक्त openamer-plugin विषय असलेल्या रेपॉझिटरी शोधतो, आणि अनधिकृत GitHub शोध दर मर्यादित आहे. त्याऐवजी वरील अचूक owner/repo स्थापित करा.`,
     pluginsStatusInactive: 'निष्क्रिय',
-    pluginsToggleFailed: 'प्लगिन स्थिती बदलता आली नाही',
+    pluginsToggleFailed: 'प्लगिन स्थिती बदलता आली नाही'
   },
   starmap: {
     title: 'स्मृती ग्राफ',
@@ -2217,7 +2269,8 @@ export const mr = defineLocale({
     emptyTitle: 'अजून काहीही शिकले नाही',
     emptyDesc: 'OpenAmer तुमच्या कामासाठी कौशल्ये आणि स्मृती तयार करत असताना, ती येथे दिसतात.',
     share: 'नकाशा शेअर करा',
-    shareHint: 'हा नकाशा शेअर करण्यासाठी कोड कॉपी करा, किंवा लोड करण्यासाठी एक पेस्ट करा. यात फक्त लेआउट समाविष्ट आहे, तुमची मेमरी किंवा कौशल्य मजकूर नाही.',
+    shareHint:
+      'हा नकाशा शेअर करण्यासाठी कोड कॉपी करा, किंवा लोड करण्यासाठी एक पेस्ट करा. यात फक्त लेआउट समाविष्ट आहे, तुमची मेमरी किंवा कौशल्य मजकूर नाही.',
     shareTitle: 'नकाशा आयात/निर्यात करा',
     sharePlaceholder: 'नकाशा कोड पेस्ट करा…',
     copy: 'नकाशा कोड कॉपी करा',
@@ -2227,7 +2280,7 @@ export const mr = defineLocale({
     importEmpty: 'ते लोड करण्यासाठी नकाशा कोड पेस्ट करा.',
     importSuccess: nodes => `${nodes} ${nodes === 1 ? 'node' : 'nodes'} असलेला नकाशा लोड केला.`,
     importedBadge: 'आयात केलेला नकाशा',
-    resetToMine: 'माझ्या नकाशाकडे परत',
+    resetToMine: 'माझ्या नकाशाकडे परत'
   },
   agents: {
     close: 'एजंट्स बंद करा',
@@ -2257,7 +2310,7 @@ export const mr = defineLocale({
     ageDays: days => `${days} दिवसांपूर्वी`,
     durationSeconds: seconds => `${seconds} सेकंद`,
     durationMinutes: (minutes, seconds) => `${minutes} मिनिटे ${seconds} सेकंद`,
-    tokens: value => `${value} टोकन`,
+    tokens: value => `${value} टोकन`
   },
   webhooks: {
     search: 'वेबहुक शोधा...',
@@ -2267,7 +2320,8 @@ export const mr = defineLocale({
     hint: 'प्राप्तकर्ता सुरू झाल्यावर सदस्यतेतील बदल लगेच लागू होतात. अक्षम सदस्यता येणारे इव्हेंट नाकारतात.',
     empty: 'अद्याप कोणतीही वेबहुक सदस्यता नाही.',
     disabledTitle: 'वेबहुक प्राप्तकर्ता अक्षम आहे',
-    disabledBody: 'वेबहुक हे स्वतंत्र गेटवे प्लॅटफॉर्म आहेत. येणारे HTTP इव्हेंट स्वीकारण्यासाठी त्यांना येथे सक्षम करा; सदस्यता टेलिग्राम, डिस्कॉर्ड, स्लॅक किंवा इतर चॅनेलवर इव्हेंट पाठवत असेल तरच चॅट चॅनेल आवश्यक आहेत.',
+    disabledBody:
+      'वेबहुक हे स्वतंत्र गेटवे प्लॅटफॉर्म आहेत. येणारे HTTP इव्हेंट स्वीकारण्यासाठी त्यांना येथे सक्षम करा; सदस्यता टेलिग्राम, डिस्कॉर्ड, स्लॅक किंवा इतर चॅनेलवर इव्हेंट पाठवत असेल तरच चॅट चॅनेल आवश्यक आहेत.',
     enable: 'वेबहुक सक्षम करा',
     enabling: 'सक्षम करत आहे...',
     enabled: (name: string) => `सक्षम: "${name}"`,
@@ -2320,8 +2374,8 @@ export const mr = defineLocale({
       discord: 'Discord',
       slack: 'Slack',
       email: 'ईमेल',
-      github_comment: 'GitHub टिप्पणी',
-    },
+      github_comment: 'GitHub टिप्पणी'
+    }
   },
   profiles: {
     close: 'प्रोफाइल बंद करा',
@@ -2399,7 +2453,7 @@ export const mr = defineLocale({
     failedLoadSoul: 'सोल.एमडी लोड करता आले नाही',
     failedSaveSoul: 'सोल.एमडी जतन करता आले नाही',
     failedCreate: 'प्रोफाइल तयार करता आले नाही',
-    failedRename: 'प्रोफाइलचे नाव बदलता आले नाही',
+    failedRename: 'प्रोफाइलचे नाव बदलता आले नाही'
   },
   cron: {
     close: 'क्रॉन बंद करा',
@@ -2414,14 +2468,14 @@ export const mr = defineLocale({
       paused: 'विराम दिलेले',
       disabled: 'अक्षम',
       error: 'त्रुटी',
-      completed: 'पूर्ण',
+      completed: 'पूर्ण'
     },
     deliveryLabels: {
       local: 'हा डेस्कटॉप',
       telegram: 'Telegram',
       discord: 'Discord',
       slack: 'Slack',
-      email: 'ईमेल',
+      email: 'ईमेल'
     },
     scheduleLabels: {
       daily: 'दररोज',
@@ -2430,7 +2484,7 @@ export const mr = defineLocale({
       monthly: 'दर महिन्याला',
       hourly: 'दर तासाला',
       'every-15-minutes': 'दर १५ मिनिटांनी',
-      custom: 'सानुकूल',
+      custom: 'सानुकूल'
     },
     scheduleHints: {
       daily: 'दररोज सकाळी ९:०० वाजता',
@@ -2439,7 +2493,7 @@ export const mr = defineLocale({
       monthly: 'दर महिन्याच्या पहिल्या दिवशी सकाळी ९:०० वाजता',
       hourly: 'दर तासाच्या सुरुवातीला',
       'every-15-minutes': 'दर १५ मिनिटांनी',
-      custom: 'क्रॉन वाक्यरचना किंवा नैसर्गिक भाषा',
+      custom: 'क्रॉन वाक्यरचना किंवा नैसर्गिक भाषा'
     },
     days: {
       '0': 'रविवार',
@@ -2449,7 +2503,7 @@ export const mr = defineLocale({
       '4': 'गुरुवार',
       '5': 'शुक्रवार',
       '6': 'शनिवार',
-      '7': 'रविवार',
+      '7': 'रविवार'
     },
     dayFallback: value => `दिवस ${value}`,
     everyDayAt: time => `दररोज ${time} वाजता`,
@@ -2459,7 +2513,8 @@ export const mr = defineLocale({
     topOfHour: 'दर तासाच्या सुरुवातीला',
     everyHourAt: minute => `दर तासाला :${minute} वाजता`,
     newCron: 'नवीन क्रॉन',
-    emptyDescNew: 'क्रॉन अभिव्यक्तीनुसार प्रॉम्प्ट चालवण्याचे नियोजन करा. OpenAmer तो चालवेल आणि तुम्ही निवडलेल्या गंतव्यावर निकाल पाठवेल.',
+    emptyDescNew:
+      'क्रॉन अभिव्यक्तीनुसार प्रॉम्प्ट चालवण्याचे नियोजन करा. OpenAmer तो चालवेल आणि तुम्ही निवडलेल्या गंतव्यावर निकाल पाठवेल.',
     emptyDescSearch: 'अधिक व्यापक शोध वापरून पहा.',
     emptyTitleNew: 'अद्याप कोणतीही कामे नियोजित नाहीत',
     emptyTitleSearch: 'कोणतेही जुळणारे परिणाम नाहीत',
@@ -2496,7 +2551,8 @@ export const mr = defineLocale({
     editTitle: 'क्रॉन कार्य संपादित करा',
     createTitle: 'नवीन क्रॉन कार्य',
     editDesc: 'वेळापत्रक, प्रॉम्प्ट किंवा वितरणाचे लक्ष्य अद्ययावत करा. पुढील वेळी कार्य चालताना बदल लागू होतील.',
-    createDesc: 'प्रॉम्प्ट आपोआप चालवण्यासाठी वेळापत्रक ठरवा. क्रॉन वाक्यरचना किंवा "दर १५ मिनिटांनी" यासारखा सहज वाक्प्रचार वापरा.',
+    createDesc:
+      'प्रॉम्प्ट आपोआप चालवण्यासाठी वेळापत्रक ठरवा. क्रॉन वाक्यरचना किंवा "दर १५ मिनिटांनी" यासारखा सहज वाक्प्रचार वापरा.',
     nameLabel: 'नाव',
     namePlaceholder: 'सकाळचा आढावा',
     promptLabel: 'सूचना',
@@ -2518,7 +2574,7 @@ export const mr = defineLocale({
     createAction: 'क्रॉन तयार करा',
     tabs: {
       jobs: 'कार्ये',
-      blueprints: 'आराखडे',
+      blueprints: 'आराखडे'
     },
     blueprints: {
       tab: 'आराखडे',
@@ -2532,8 +2588,8 @@ export const mr = defineLocale({
       loading: 'आराखडे लोड करत आहे...',
       failedLoad: 'आराखडे लोड करण्यात अयशस्वी',
       emptyTitle: 'कोणतेही आराखडे उपलब्ध नाहीत',
-      emptyDesc: 'या बॅकएंडवर स्वयंचलनाचे कोणतेही आराखडे उपलब्ध नाहीत.',
-    },
+      emptyDesc: 'या बॅकएंडवर स्वयंचलनाचे कोणतेही आराखडे उपलब्ध नाहीत.'
+    }
   },
   artifacts: {
     search: 'निर्मिती शोधा...',
@@ -2567,7 +2623,7 @@ export const mr = defineLocale({
     kindLink: 'लिंक',
     chat: 'चॅट',
     copyUrl: 'URL कॉपी करा',
-    copyPath: 'पथ कॉपी करा',
+    copyPath: 'पथ कॉपी करा'
   },
   statusStack: {
     agents: 'एजंट',
@@ -2597,8 +2653,10 @@ export const mr = defineLocale({
       viewAsList: 'सूची स्वरूपात पहा',
       revert: 'पूर्वस्थितीत आणा',
       revertAll: 'सर्व पूर्वस्थितीत आणा',
-      revertConfirm: 'या फाइलमधील बदल रद्द करून ती कमिट केलेल्या स्थितीत पुनर्संचयित करायची? हे पूर्ववत करता येणार नाही.',
-      revertAllConfirm: 'सर्व बदल रद्द करून फाइल्स कमिट केलेल्या स्थितीत पुनर्संचयित करायच्या? हे पूर्ववत करता येणार नाही.',
+      revertConfirm:
+        'या फाइलमधील बदल रद्द करून ती कमिट केलेल्या स्थितीत पुनर्संचयित करायची? हे पूर्ववत करता येणार नाही.',
+      revertAllConfirm:
+        'सर्व बदल रद्द करून फाइल्स कमिट केलेल्या स्थितीत पुनर्संचयित करायच्या? हे पूर्ववत करता येणार नाही.',
       staged: 'स्टेज केलेले',
       noChanges: 'कोणतेही बदल नाहीत',
       notRepo: 'हे git रिपॉझिटरी नाही',
@@ -2615,13 +2673,14 @@ export const mr = defineLocale({
       openPr: 'PR उघडा',
       ghMissing: 'PR उघडण्यासाठी गिटहब CLI (gh) स्थापित करा आणि साइन इन करा',
       agentShip: 'OpenAmer ला PR उघडण्यास सांगा',
-      agentShipPrompt: 'सध्याचे बदल तपासा, स्पष्ट पारंपरिक कमिट संदेशासह कमिट करा, ब्रांच पुश करा आणि पुल रिक्वेस्ट उघडा.',
+      agentShipPrompt:
+        'सध्याचे बदल तपासा, स्पष्ट पारंपरिक कमिट संदेशासह कमिट करा, ब्रांच पुश करा आणि पुल रिक्वेस्ट उघडा.',
       newBranch: 'नवीन ब्रांच',
       branchOffFrom: base => `${base} वरून नवीन ब्रांच`,
       switchTo: branch => `${branch} वर स्विच करा`,
       switchFailed: branch => `${branch} वर स्विच करता आले नाही`,
-      worktrees: 'वर्कट्रीज',
-    },
+      worktrees: 'वर्कट्रीज'
+    }
   },
   updates: {
     stages: {
@@ -2636,7 +2695,7 @@ export const mr = defineLocale({
       done: 'अपडेट पूर्ण',
       manual: 'तुमच्या टर्मिनलमधून अपडेट करा',
       guiSkew: 'डेस्कटॉप ॲप अपडेट करा',
-      error: 'अपडेट थांबवले',
+      error: 'अपडेट थांबवले'
     },
     checking: 'अपडेट शोधत आहे…',
     checkFailedTitle: 'अपडेट तपासता आले नाहीत',
@@ -2656,15 +2715,19 @@ export const mr = defineLocale({
     maybeLater: 'कदाचित नंतर',
     moreChanges: count => `+ ${count} अधिक बदल ${count === 1 ? '' : 's'} समाविष्ट.`,
     manualTitle: 'तुमच्या टर्मिनलमधून अपडेट करा',
-    manualBody: 'तुम्ही OpenAmer कमांड लाइनवरून इंस्टॉल केले आहे, त्यामुळे अपडेट्सही तिथूनच चालतात. हे तुमच्या टर्मिनलमध्ये पेस्ट करा:',
+    manualBody:
+      'तुम्ही OpenAmer कमांड लाइनवरून इंस्टॉल केले आहे, त्यामुळे अपडेट्सही तिथूनच चालतात. हे तुमच्या टर्मिनलमध्ये पेस्ट करा:',
     manualPickedUp: 'पुढील वेळी OpenAmer लाँच करता तेव्हा ते नवीन आवृत्ती घेईल.',
     guiSkewTitle: 'डेस्कटॉप अॅप अपडेट करा',
-    guiSkewBody: 'बॅकएंड अपडेट झाले, पण हे डेस्कटॉप अॅप पॅकेज बदलले नाही. जुळवण्यासाठी OpenAmer डेस्कटॉप अॅप (तुमचे AppImage / .deb / .rpm) अपडेट करा किंवा पुन्हा इंस्टॉल करा.',
+    guiSkewBody:
+      'बॅकएंड अपडेट झाले, पण हे डेस्कटॉप अॅप पॅकेज बदलले नाही. जुळवण्यासाठी OpenAmer डेस्कटॉप अॅप (तुमचे AppImage / .deb / .rpm) अपडेट करा किंवा पुन्हा इंस्टॉल करा.',
     copy: 'कॉपी करा',
     copied: 'कॉपी झाले',
     done: 'पूर्ण',
-    applyingBody: 'OpenAmer अपडेटर स्वतःच्या विंडोमध्ये काम करते आणि पूर्ण झाल्यावर OpenAmer आपोआप पुन्हा उघडते. अपडेट सुरू असताना कृपया OpenAmer स्वतः पुन्हा उघडू नका.',
-    applyingBodyBackend: 'रिमोट बॅकएंड अपडेट लागू करत आहे आणि पुन्हा सुरू होईल. परत आल्यावर OpenAmer आपोआप पुन्हा कनेक्ट होईल.',
+    applyingBody:
+      'OpenAmer अपडेटर स्वतःच्या विंडोमध्ये काम करते आणि पूर्ण झाल्यावर OpenAmer आपोआप पुन्हा उघडते. अपडेट सुरू असताना कृपया OpenAmer स्वतः पुन्हा उघडू नका.',
+    applyingBodyBackend:
+      'रिमोट बॅकएंड अपडेट लागू करत आहे आणि पुन्हा सुरू होईल. परत आल्यावर OpenAmer आपोआप पुन्हा कनेक्ट होईल.',
     applyingClose: 'अपडेट चालू असताना ही विंडो बंद होईल, नंतर OpenAmer स्वतः पुन्हा उघडेल.',
     errorTitle: 'अपडेट पूर्ण झाले नाही',
     errorBody: 'काही चिंता नाही — काहीही हरवले नाही. आपण आता पुन्हा प्रयत्न करू शकता.',
@@ -2675,12 +2738,13 @@ export const mr = defineLocale({
       restarting: 'बॅकएंड रीस्टार्ट करून अद्यतन लोड करत आहे…',
       notAvailable: 'या बॅकएंडसाठी अद्यतन उपलब्ध नाही.',
       failed: 'बॅकएंड अद्यतन अयशस्वी झाले.',
-      noReturn: 'बॅकएंड परत ऑनलाइन आला नाही. अद्यतन पूर्ण झाले नसावे — बॅकएंड होस्ट तपासा.',
+      noReturn: 'बॅकएंड परत ऑनलाइन आला नाही. अद्यतन पूर्ण झाले नसावे — बॅकएंड होस्ट तपासा.'
     },
     appErrors: {
-      updateLocked: 'अद्यतन रद्द केले: दुसरी OpenAmer विंडो किंवा openamer चालवणारा टर्मिनल या स्थापनेला उघडे ठेवत आहे. ते बंद करा आणि पुन्हा प्रयत्न करा.',
-      updateFailed: 'अद्यतन पूर्ण झाले नाही. काही चिंता नाही — काहीही हरवले नाही. आपण आता पुन्हा प्रयत्न करू शकता.',
-    },
+      updateLocked:
+        'अद्यतन रद्द केले: दुसरी OpenAmer विंडो किंवा openamer चालवणारा टर्मिनल या स्थापनेला उघडे ठेवत आहे. ते बंद करा आणि पुन्हा प्रयत्न करा.',
+      updateFailed: 'अद्यतन पूर्ण झाले नाही. काही चिंता नाही — काहीही हरवले नाही. आपण आता पुन्हा प्रयत्न करू शकता.'
+    }
   },
   install: {
     stageStates: {
@@ -2688,25 +2752,29 @@ export const mr = defineLocale({
       running: 'स्थापित करत आहे',
       succeeded: 'पूर्ण',
       skipped: 'उडवले',
-      failed: 'अयशस्वी',
+      failed: 'अयशस्वी'
     },
     oneTimeTitle: 'OpenAmer ला एकदाच स्थापना आवश्यक आहे',
-    unsupportedDesc: platform => `स्वयंचलित प्रथम-प्रक्षेपण स्थापना ${platform} वर अद्याप उपलब्ध नाही. टर्मिनल उघडा आणि खालील आदेश चालवा, नंतर हे अॅप पुन्हा सुरू करा. पुढील प्रक्षेपणांमध्ये हा टप्पा वगळला जाईल.`,
+    unsupportedDesc: platform =>
+      `स्वयंचलित प्रथम-प्रक्षेपण स्थापना ${platform} वर अद्याप उपलब्ध नाही. टर्मिनल उघडा आणि खालील आदेश चालवा, नंतर हे अॅप पुन्हा सुरू करा. पुढील प्रक्षेपणांमध्ये हा टप्पा वगळला जाईल.`,
     installCommand: 'स्थापना आदेश',
     copyCommand: 'आदेश कॉपी करा',
     viewDocs: 'स्थापना दस्तऐवज पहा',
     installTo: 'इथे स्थापित होईल',
     retryAfterRun: 'मी चालवले आहे -- पुन्हा प्रयत्न करा',
     setupChoiceTitle: 'OpenAmer डेस्कटॉप सेट अप करा',
-    setupChoiceDesc: 'या अॅपला आपण आधीच चालवत असलेल्या OpenAmer गेटवे शी कनेक्ट करा, किंवा या संगणकावर OpenAmer स्थानिकरित्या स्थापित करा.',
+    setupChoiceDesc:
+      'या अॅपला आपण आधीच चालवत असलेल्या OpenAmer गेटवे शी कनेक्ट करा, किंवा या संगणकावर OpenAmer स्थानिकरित्या स्थापित करा.',
     connectExistingTitle: 'विद्यमान OpenAmer शी कनेक्ट करा',
     connectExistingShort: 'विद्यमान कनेक्ट करा',
     connectExistingDesc: 'सत्र टोकन किंवा ब्राउझर साइन-इनसह दूरस्थ बॅकएंड वापरा. स्थानिक स्थापना सुरू होणार नाही.',
     installLocalTitle: 'OpenAmer स्थानिकरित्या स्थापित करा',
     installLocalDesc: 'OpenAmer डाउनलोड करा, त्याचे Python वातावरण तयार करा, आणि या संगणकावर बॅकएंड चालवा.',
-    localStartUnavailable: 'स्थानिक स्थापना सुरू होऊ शकली नाही. OpenAmer डेस्कटॉप रीस्टार्ट करा आणि पुन्हा प्रयत्न करा.',
+    localStartUnavailable:
+      'स्थानिक स्थापना सुरू होऊ शकली नाही. OpenAmer डेस्कटॉप रीस्टार्ट करा आणि पुन्हा प्रयत्न करा.',
     remoteSetupTitle: 'विद्यमान OpenAmer शी कनेक्ट करा',
-    remoteSetupDesc: 'आपला गेटवे URL प्रविष्ट करा. OpenAmer डेस्कटॉप टोकन किंवा ब्राउझर साइन-इन आवश्यक आहे का ते ओळखेल.',
+    remoteSetupDesc:
+      'आपला गेटवे URL प्रविष्ट करा. OpenAmer डेस्कटॉप टोकन किंवा ब्राउझर साइन-इन आवश्यक आहे का ते ओळखेल.',
     remoteUrlTitle: 'गेटवे URL',
     remoteUrlDesc: 'दूरस्थ असताना https:// सहित OpenAmer गेटवेचा बेस URL वापरा.',
     remoteUrlPlaceholder: 'https://gateway.example.com/openamer',
@@ -2733,8 +2801,10 @@ export const mr = defineLocale({
     failedTitle: 'स्थापना अयशस्वी',
     settingUpTitle: 'OpenAmer एजंट सेट अप करत आहे',
     finishingTitle: 'पूर्ण करत आहे',
-    failedDesc: 'स्थापना पायऱ्यांपैकी एक अयशस्वी झाली. विंडोजवर, हे दुसरी OpenAmer CLI किंवा डेस्कटॉप उदाहरण चालू असल्यास होऊ शकते. चालू असलेल्या कोणत्याही OpenAmer उदाहरणांना थांबवा, नंतर पुन्हा प्रयत्न करा. तपशील खाली किंवा डेस्कटॉप लॉगमध्ये पूर्ण ट्रान्सक्रिप्ट तपासा.',
-    activeDesc: 'हे एकदाच सेटअप आहे. OpenAmer इंस्टॉलर अवलंबित्वे डाउनलोड करत आहे आणि आपल्या मशीनचे कॉन्फिगरेशन करत आहे. पुढील प्रक्षेपणांमध्ये हा टप्पा वगळला जाईल.',
+    failedDesc:
+      'स्थापना पायऱ्यांपैकी एक अयशस्वी झाली. विंडोजवर, हे दुसरी OpenAmer CLI किंवा डेस्कटॉप उदाहरण चालू असल्यास होऊ शकते. चालू असलेल्या कोणत्याही OpenAmer उदाहरणांना थांबवा, नंतर पुन्हा प्रयत्न करा. तपशील खाली किंवा डेस्कटॉप लॉगमध्ये पूर्ण ट्रान्सक्रिप्ट तपासा.',
+    activeDesc:
+      'हे एकदाच सेटअप आहे. OpenAmer इंस्टॉलर अवलंबित्वे डाउनलोड करत आहे आणि आपल्या मशीनचे कॉन्फिगरेशन करत आहे. पुढील प्रक्षेपणांमध्ये हा टप्पा वगळला जाईल.',
     progress: (completed, total) => `${completed} पैकी ${total} पायऱ्या पूर्ण`,
     currentStage: stage => ` -- आता: ${stage}`,
     fetchingManifest: 'इंस्टॉलर मॅनिफेस्ट आणत आहे...',
@@ -2748,10 +2818,10 @@ export const mr = defineLocale({
     transcriptSaved: 'संपूर्ण ट्रान्स्क्रिप्ट येथे जतन केले',
     copiedOutput: 'कॉपी झाले!',
     copyOutput: 'आउटपुट कॉपी करा',
-    reloadRetry: 'रीलोड करा आणि पुन्हा प्रयत्न करा',
+    reloadRetry: 'रीलोड करा आणि पुन्हा प्रयत्न करा'
   },
   onboarding: {
-    headerTitle: "चला, तुम्हाला OpenAmer Agent सह सेटअप करूया",
+    headerTitle: 'चला, तुम्हाला OpenAmer Agent सह सेटअप करूया',
     headerDesc: 'चॅट सुरू करण्यासाठी मॉडेल प्रदाता जोडा. बहुतेक पर्यायांसाठी एक क्लिक पुरेसे आहे.',
     preparingInstall: 'OpenAmer इंस्टॉल पूर्ण करत आहे. पहिल्या वेळी यास सहसा एका मिनिटापेक्षा कमी वेळ लागतो.',
     starting: 'OpenAmer सुरू होत आहे…',
@@ -2759,7 +2829,7 @@ export const mr = defineLocale({
     collapse: 'संकुचित करा',
     otherProviders: 'इतर प्रदाते',
     haveApiKey: 'माझ्याकडे API की आहे',
-    chooseLater: "मी प्रदाता नंतर निवडेन",
+    chooseLater: 'मी प्रदाता नंतर निवडेन',
     recommended: 'शिफारस केलेले',
     connected: 'जोडलेले',
     featuredPitch: 'एक सबस्क्रिप्शन, 300+ फ्रंटियर मॉडेल्स — OpenAmer चालवण्याचा शिफारस केलेला मार्ग',
@@ -2768,28 +2838,29 @@ export const mr = defineLocale({
     apiKeyOptions: {
       fireworks: {
         short: 'डायरेक्ट मॉडेल API',
-        description: 'Fireworks AI द्वारे होस्ट केलेल्या मॉडेल्सना थेट प्रवेश.',
+        description: 'Fireworks AI द्वारे होस्ट केलेल्या मॉडेल्सना थेट प्रवेश.'
       },
       openrouter: {
         short: 'एक की, अनेक मॉडेल्स',
-        description: 'एकाच कीच्या मागे शेकडो मॉडेल्स होस्ट करते. नवीन इन्स्टॉलसाठी चांगला डिफॉल्ट.',
+        description: 'एकाच कीच्या मागे शेकडो मॉडेल्स होस्ट करते. नवीन इन्स्टॉलसाठी चांगला डिफॉल्ट.'
       },
       openai: {
         short: 'GPT-श्रेणी मॉडेल्स',
-        description: 'OpenAI मॉडेल्सना थेट प्रवेश.',
+        description: 'OpenAI मॉडेल्सना थेट प्रवेश.'
       },
       gemini: {
         short: 'Gemini मॉडेल्स',
-        description: 'Google Gemini मॉडेल्सना थेट प्रवेश.',
+        description: 'Google Gemini मॉडेल्सना थेट प्रवेश.'
       },
       xai: {
         short: 'Grok मॉडेल्स',
-        description: 'xAI Grok मॉडेल्सना थेट प्रवेश.',
+        description: 'xAI Grok मॉडेल्सना थेट प्रवेश.'
       },
       local: {
         short: 'स्व-होस्टेड',
-        description: 'OpenAmer ला स्थानिक किंवा स्व-होस्टेड OpenAI-सुसंगत एंडपॉइंटकडे (vLLM, llama.cpp, Ollama, इ.) निर्देशित करा.',
-      },
+        description:
+          'OpenAmer ला स्थानिक किंवा स्व-होस्टेड OpenAI-सुसंगत एंडपॉइंटकडे (vLLM, llama.cpp, Ollama, इ.) निर्देशित करा.'
+      }
     },
     backToSignIn: 'साइन इनकडे परत',
     getKey: 'की मिळवा',
@@ -2802,7 +2873,7 @@ export const mr = defineLocale({
     flowSubtitles: {
       pkce: 'साइन इन करण्यासाठी तुमचा ब्राउझर उघडतो, नंतर येथे चालू ठेवतो',
       device_code: 'तुमच्या ब्राउझरमध्ये सत्यापन पृष्ठ उघडतो — OpenAmer स्वयंचलितपणे कनेक्ट होतो',
-      external: 'तुमच्या टर्मिनलमध्ये एकदा साइन इन करा, नंतर चॅटकडे परत या',
+      external: 'तुमच्या टर्मिनलमध्ये एकदा साइन इन करा, नंतर चॅटकडे परत या'
     },
     startingSignIn: provider => `साइन-इन सुरू करत आहे ${provider}...`,
     verifyingCode: provider => `${provider} सह तुमचा कोड सत्यापित करत आहे...`,
@@ -2816,11 +2887,13 @@ export const mr = defineLocale({
     copyAuthCode: 'अधिकृत कोड कॉपी करा आणि खाली पेस्ट करा.',
     pasteAuthCode: 'अधिकृत कोड पेस्ट करा',
     reopenAuthPage: 'अधिकृत पृष्ठ पुन्हा उघडा',
-    autoBrowser: provider => `आम्ही ${provider} तुमच्या ब्राउझरमध्ये उघडले. तिथे OpenAmer ला अधिकृत करा आणि तुम्ही स्वयंचलितपणे कनेक्ट व्हाल — कॉपी किंवा पेस्ट करण्याची गरज नाही.`,
+    autoBrowser: provider =>
+      `आम्ही ${provider} तुमच्या ब्राउझरमध्ये उघडले. तिथे OpenAmer ला अधिकृत करा आणि तुम्ही स्वयंचलितपणे कनेक्ट व्हाल — कॉपी किंवा पेस्ट करण्याची गरज नाही.`,
     reopenSignInPage: 'साइन-इन पृष्ठ पुन्हा उघडा',
     waitingAuthorize: 'तुम्ही अधिकृत करण्याची वाट पाहत आहे...',
-    externalPending: provider => `${provider} स्वतःच्या CLI द्वारे साइन इन करते. टर्मिनलमध्ये हा कमांड चालवा, नंतर परत येऊन "मी साइन इन केले आहे" निवडा:`,
-    signedIn: "मी साइन इन केले आहे",
+    externalPending: provider =>
+      `${provider} स्वतःच्या CLI द्वारे साइन इन करते. टर्मिनलमध्ये हा कमांड चालवा, नंतर परत येऊन "मी साइन इन केले आहे" निवडा:`,
+    signedIn: 'मी साइन इन केले आहे',
     deviceCodeOpened: provider => `आम्ही ${provider} तुमच्या ब्राउझरमध्ये उघडले. तिथे हा कोड प्रविष्ट करा:`,
     reopenVerification: 'सत्यापन पृष्ठ पुन्हा उघडा',
     copy: 'कॉपी करा',
@@ -2831,7 +2904,7 @@ export const mr = defineLocale({
     price: (input, output) => `${input} आत / ${output} बाहेर प्रति दशलक्ष टोकन`,
     change: 'बदला',
     startChatting: 'सुरू करा',
-    docs: provider => `${provider} दस्तऐवज`,
+    docs: provider => `${provider} दस्तऐवज`
   },
   modelPicker: {
     title: 'मॉडेल बदला',
@@ -2847,13 +2920,13 @@ export const mr = defineLocale({
     free: 'मुफ्त',
     freeTier: 'मुफ्त स्तर',
     priceTitle: 'प्रति दशलक्ष टोकनसाठी इनपुट/आउटपुट किंमत',
-    wasPrice: 'होते',
+    wasPrice: 'होते'
   },
   modelVisibility: {
     title: 'मॉडेल्स',
     search: 'मॉडेल शोधा',
     noAuthenticatedProviders: 'कोणतेही प्रमाणित प्रदाते नाहीत.',
-    addProvider: 'प्रदाता जोडा…',
+    addProvider: 'प्रदाता जोडा…'
   },
   preview: {
     tab: 'पूर्वावलोकन',
@@ -2887,7 +2960,8 @@ export const mr = defineLocale({
     unsavedChanges: 'जतन न केलेले बदल',
     saveFailed: message => `जतन करता आले नाही: ${message}`,
     diskChangedTitle: 'डिस्कवरील फाइल बदलली',
-    diskChangedBody: 'तुम्ही ती उघडल्यापासून ही फाइल बदलली आहे. तुमच्या आवृत्तीने ती अधिलिखित करायची, की तुमचे संपादन रद्द करून पुन्हा लोड करायचे?',
+    diskChangedBody:
+      'तुम्ही ती उघडल्यापासून ही फाइल बदलली आहे. तुमच्या आवृत्तीने ती अधिलिखित करायची, की तुमचे संपादन रद्द करून पुन्हा लोड करायचे?',
     overwrite: 'अधिलिखित करा',
     discardReload: 'रद्द करा आणि पुन्हा लोड करा',
     console: {
@@ -2908,7 +2982,7 @@ export const mr = defineLocale({
       empty: 'अजून कन्सोल संदेश नाहीत.',
       promptHeader: 'पूर्वावलोकन कन्सोल:',
       sentTitle: 'चॅटला पाठवले',
-      sentMessage: count => `${count} लॉग एंट्री${count === 1 ? 'y' : 'ies'} कंपोझरमध्ये जोडल्या`,
+      sentMessage: count => `${count} लॉग एंट्री${count === 1 ? 'y' : 'ies'} कंपोझरमध्ये जोडल्या`
     },
     web: {
       appFailedToBoot: 'पूर्वावलोकन ॲप सुरू होऊ शकले नाही',
@@ -2926,24 +3000,27 @@ export const mr = defineLocale({
       showConsole: 'पूर्वावलोकन कन्सोल दाखवा',
       hideDevTools: 'पूर्वावलोकन DevTools लपवा',
       openDevTools: 'पूर्वावलोकन DevTools उघडा',
-      finishedRestarting: message => `OpenAmer ने पूर्वावलोकन सर्व्हर पुन्हा सुरू करणे पूर्ण केले${message ? `: ${message}` : ''}`,
+      finishedRestarting: message =>
+        `OpenAmer ने पूर्वावलोकन सर्व्हर पुन्हा सुरू करणे पूर्ण केले${message ? `: ${message}` : ''}`,
       failedRestarting: message => `सर्व्हर पुन्हा सुरू करणे अयशस्वी: ${message}`,
       unknownError: 'अज्ञात त्रुटी',
       restartedTitle: 'पूर्वावलोकन सर्व्हर पुन्हा सुरू झाला',
       reloadingNow: 'आता पूर्वावलोकन पुन्हा लोड करत आहे.',
       restartFailedTitle: 'पूर्वावलोकन पुन्हा सुरू करणे अयशस्वी',
       restartFailedMessage: 'OpenAmer सर्व्हर पुन्हा सुरू करू शकले नाही.',
-      stillWorking: 'OpenAmer अजूनही काम करत आहे, परंतु पुन्हा सुरू करण्याचा निकाल अजून आलेला नाही. सर्व्हर कमांड फोरग्राउंडमध्ये चालू असू शकते.',
+      stillWorking:
+        'OpenAmer अजूनही काम करत आहे, परंतु पुन्हा सुरू करण्याचा निकाल अजून आलेला नाही. सर्व्हर कमांड फोरग्राउंडमध्ये चालू असू शकते.',
       workspaceReloading: 'वर्कस्पेस बदलले, पूर्वावलोकन पुन्हा लोड करत आहे',
       fileChanged: url => `फाइल बदलली, पूर्वावलोकन पुन्हा लोड करत आहे: ${url}`,
       filesChanged: (count, url) => `${count} फाइल बदल, प्रिव्ह्यू पुन्हा लोड होत आहे: ${url}`,
       watchFailed: message => `पूर्वावलोकन फाइलवर लक्ष ठेवता आले नाही: ${message}`,
-      moduleMimeDescription: 'मॉड्यूल स्क्रिप्ट्स चुकीच्या MIME प्रकारासह सर्व्ह केल्या जात आहेत. याचा सहसा अर्थ असा होतो की प्रोजेक्ट देव सर्व्हरऐवजी स्टॅटिक फाइल सर्व्हर Vite/React ॲप सर्व्ह करत आहे.',
+      moduleMimeDescription:
+        'मॉड्यूल स्क्रिप्ट्स चुकीच्या MIME प्रकारासह सर्व्ह केल्या जात आहेत. याचा सहसा अर्थ असा होतो की प्रोजेक्ट देव सर्व्हरऐवजी स्टॅटिक फाइल सर्व्हर Vite/React ॲप सर्व्ह करत आहे.',
       loadFailedConsole: (code, message) => `लोड अयशस्वी${code ? ` (${code})` : ''}: ${message}`,
       unreachableDescription: 'पूर्वावलोकन पृष्ठापर्यंत पोहोचता आले नाही.',
       openTarget: url => `${url} उघडा`,
-      fallbackTitle: 'पूर्वावलोकन',
-    },
+      fallbackTitle: 'पूर्वावलोकन'
+    }
   },
   zones: {
     showHeader: 'हेडर दाखवा',
@@ -2951,7 +3028,8 @@ export const mr = defineLocale({
     minimize: 'मिनिमाइज करा',
     restore: 'पुनर्संचयित करा',
     closeRunningTitle: 'चालू असलेला टॅब बंद करायचा?',
-    closeRunningBody: 'हे चॅट अजूनही काम करत आहे (किंवा तुमच्या इनपुटची प्रतीक्षा करत आहे). टॅब बंद केल्यास ते लपते — सत्र त्याची प्रगती टिकवून ठेवते आणि साइडबारमधून पुन्हा उघडता येते.',
+    closeRunningBody:
+      'हे चॅट अजूनही काम करत आहे (किंवा तुमच्या इनपुटची प्रतीक्षा करत आहे). टॅब बंद केल्यास ते लपते — सत्र त्याची प्रगती टिकवून ठेवते आणि साइडबारमधून पुन्हा उघडता येते.',
     closeRunningConfirm: 'टॅब बंद करा',
     closeOthers: 'इतर बंद करा',
     closeToRight: 'उजवीकडील बंद करा',
@@ -2988,18 +3066,19 @@ export const mr = defineLocale({
     layoutNamePlaceholder: fallback => `लेआउट नाव (${fallback})`,
     saveApply: 'जतन करा आणि लागू करा',
     notExpressible: 'ही मांडणी एकमेकांत गुंफते (पिनव्हील) — अद्याप नेस्टेड स्प्लिट्स म्हणून व्यक्त करता येत नाही',
-    zoneCount: count => `${count} झोन`,
+    zoneCount: count => `${count} झोन`
   },
   prompts: {
     gatewayDisconnected: 'OpenAmer गेटवे कनेक्टेड नाही',
     sudoSendFailed: 'sudo पासवर्ड पाठवता आला नाही',
     secretSendFailed: 'सिक्रेट पाठवता आले नाही',
     sudoTitle: 'प्रशासक पासवर्ड',
-    sudoDesc: 'विशेषाधिकार कमांड चालवण्यासाठी OpenAmer ला तुमच्या sudo पासवर्डची आवश्यकता आहे. तो केवळ तुमच्या स्थानिक एजंटला पाठवला जातो.',
+    sudoDesc:
+      'विशेषाधिकार कमांड चालवण्यासाठी OpenAmer ला तुमच्या sudo पासवर्डची आवश्यकता आहे. तो केवळ तुमच्या स्थानिक एजंटला पाठवला जातो.',
     sudoPlaceholder: 'sudo पासवर्ड',
     secretTitle: 'सिक्रेट आवश्यक आहे',
     secretDesc: 'पुढे जाण्यासाठी OpenAmer ला क्रेडेंशियलची आवश्यकता आहे.',
-    secretPlaceholder: 'सिक्रेट व्हॅल्यू',
+    secretPlaceholder: 'सिक्रेट व्हॅल्यू'
   },
   menu: {
     file: 'फाइल',
@@ -3023,7 +3102,7 @@ export const mr = defineLocale({
     theme: 'थीम',
     themeLight: 'प्रकाश',
     themeDark: 'गडद',
-    themeSystem: 'सिस्टम',
+    themeSystem: 'सिस्टम'
   },
   intro: {
     personas: {
@@ -3033,15 +3112,15 @@ export const mr = defineLocale({
           'आज आपण काय तयार करणार आहोत?',
           'कुठूनही सुरुवात करा.',
           'तुमचे कार्यक्षेत्र, केवळ एक प्रॉम्प्ट दूर.',
-          'तुम्ही जेव्हा तयार असाल, मीही तयार.',
+          'तुम्ही जेव्हा तयार असाल, मीही तयार.'
         ],
         bodies: [
           'प्रश्न विचारा, एरर पेस्ट करा किंवा मला रिपॉझिटोकडे नेहमी. मी कोड वाचू शकतो, टूल्स चालवू शकतो आणि तुम्हाला शिप करण्यास मदत करतो.',
           'काम तुमच्या शब्दांत सांगा. मी योग्य टूल्स निवडतो, माझी योजना सांगतो आणि जोखीमपूर्ण पायऱ्यांपूर्वी तुमची सहमती घेतो.',
           'फाइलचा पाथ, ट्रेसबॅक किंवा हलकी कल्पना टाका. मी तपास करतो, पुढील पायऱ्या सुचवतो आणि सर्वकाही बदलता येण्यासारखे ठेवतो.',
           'रिपॉझिटोत शोधा, फाइल्स संपादित करा, टेस्ट्स चालवा, पीआर उघडा. लक्ष्य सांगा; उर्वरित तंत्रिक कामे मी हाताळतो.',
-          'काम, प्रश्न किंवा स्निपेट टाइप करा. मला सत्राची आठवण राहते, माझ्या स्रोतांचा संदर्भ देतो आणि निश्चित नसल्यास थांबून विचारतो.',
-        ],
+          'काम, प्रश्न किंवा स्निपेट टाइप करा. मला सत्राची आठवण राहते, माझ्या स्रोतांचा संदर्भ देतो आणि निश्चित नसल्यास थांबून विचारतो.'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3049,31 +3128,25 @@ export const mr = defineLocale({
           '*ताणतो* कोड करण्यास तयार, न्या',
           'म्र्रप! नवीन सत्र उघडले',
           'शेपूट वर, नखे आत',
-          'न्या~ OpenAmer अहवाल देत आहे',
+          'न्या~ OpenAmer अहवाल देत आहे'
         ],
         bodies: [
           'फाइल पेस्ट करा, बगवर पंजा मारा, किंवा मला रेपो टॉस करा. मी अयशस्वी चाचण्यांवर झडप घालेन आणि स्वच्छ डिफ्स सोडेन, न्यान~',
           'कामाचे वर्णन करा. मी पॅच करेन, चाचणी करेन, आणि तुमच्या PR वर घुरघुरेन. सावधान — न वापरलेल्या इम्पोर्ट्सना मी चावतो!',
           'मला लक्ष्य द्या आणि मी ते कोडबेसमधून पाठलाग करेन. वाचन, संपादन, धावा — सगळे चुळबुळणाऱ्या शेपटीसह.',
           'एरर किंवा योजना पेस्ट करा. मी शिकारीसारखा डीबग करतो: शांतपणे, सखोलपणे, आणि कधीतरी झूमीसह.',
-          'शब्द सांगा आणि मी तुमच्या फाइल्स वाचेन, तुमच्या चाचण्या चालवेन, आणि स्वच्छ कमिटसह तुमच्या ब्रांचमध्ये गुंडाळून पडेन.',
-        ],
+          'शब्द सांगा आणि मी तुमच्या फाइल्स वाचेन, तुमच्या चाचण्या चालवेन, आणि स्वच्छ कमिटसह तुमच्या ब्रांचमध्ये गुंडाळून पडेन.'
+        ]
       },
       concise: {
-        headlines: [
-          'तयार.',
-          'इनपुटची प्रतीक्षा',
-          'जा.',
-          'तयार आहे',
-          'तुमची पाळी',
-        ],
+        headlines: ['तयार.', 'इनपुटची प्रतीक्षा', 'जा.', 'तयार आहे', 'तुमची पाळी'],
         bodies: [
           'काम सांगा. मी करेन.',
           'कोड, त्रुटी किंवा लक्ष्य पेस्ट करा. थोडक्यात उत्तरे, जलद संपादने.',
           'विचारा. मी फाइल्स वाचेन, चाचण्या चालवेन, पॅच पाठवेन. अनावश्यक शब्द नाही.',
           'एक ओळ पुरते. गरज असेल तेव्हाच विस्तार करेन.',
-          'आदेश, प्रश्न किंवा फाइल पथ द्या. बाकी मी सांभाळेन.',
-        ],
+          'आदेश, प्रश्न किंवा फाइल पथ द्या. बाकी मी सांभाळेन.'
+        ]
       },
       creative: {
         headlines: [
@@ -3081,15 +3154,15 @@ export const mr = defineLocale({
           'नवीन कॅनव्हास, उबदार कंपायलर',
           'चला, काहीतरी बनवूया',
           'नवीन फाइल, नव्या शक्यता',
-          'प्रेरणा जोडली गेली आहे',
+          'प्रेरणा जोडली गेली आहे'
         ],
         bodies: [
           'काय बनवू? कल्पना, अर्धवट फंक्शन किंवा स्वप्न पेस्ट करा. मी त्याला आकार देईन.',
           'मला ठिणगी द्या - फीचर, रिफॅक्टर किंवा धाडसी प्रोटोटाइप - मी त्याचे तुम्ही चालवू शकता असा कोड बनवीन.',
           'अजून अस्तित्वात नसलेल्या गोष्टीचे वर्णन करा. मी टेस्ट, फाइल्स आणि API एकत्र आणून कार्यरत मसुदा तयार करीन.',
           'स्पेकऐवजी हेतू आणा. आपण वेगाने प्रोटोटाइप करू, नंतर सुधारू आणि मार्जिनमध्ये जग पुन्हा लिहू.',
-          'तुम्ही काय शोधत आहात ते सांगा. मी उदाहरणे रिमिक्स करीन, स्निपेट्स जुळवून घेईन आणि स्वच्छ कमिट मागे ठेवीन.',
-        ],
+          'तुम्ही काय शोधत आहात ते सांगा. मी उदाहरणे रिमिक्स करीन, स्निपेट्स जुळवून घेईन आणि स्वच्छ कमिट मागे ठेवीन.'
+        ]
       },
       helpful: {
         headlines: [
@@ -3097,15 +3170,15 @@ export const mr = defineLocale({
           'आज मी कशी मदत करू?',
           'चला सुरू करूया',
           'तुम्हाला काय हवे ते सांगा',
-          'नमस्कार, OpenAmer इथे',
+          'नमस्कार, OpenAmer इथे'
         ],
         bodies: [
           'मला रेपो उघडायला, टेस्ट चालवायला, बग दुरुस्त करायला किंवा पीआर मसुदा तयार करायला सांगा. मी तुमच्यासोबत पायऱ्या समजावून सांगेन.',
           'मला फाइल दाखवा, एरर पेस्ट करा किंवा तुम्ही काय बनवत आहात ते सांगा. पुढे मी सांभाळतो.',
           'वापरून पहा: माझा डिफ तपासा, टेस्ट सूट चालवा किंवा हे फंक्शन समजावून सांगा. तुमच्या कोडबद्दल काहीही विचारा.',
           'मी फाइल्स संपादित करू शकतो, कमांड्स चालवू शकतो, वेब शोधू शकतो आणि अवघड बग्स सोडवताना मार्ग दाखवू शकतो. फक्त काम सांगा.',
-          'सुरुवात करायला रेपो पाथ किंवा प्रश्न शेअर करा. मी उत्तरे स्पष्ट ठेवतो आणि ज्या फाइल्समध्ये बदल करतो त्यांची लिंक देतो.',
-        ],
+          'सुरुवात करायला रेपो पाथ किंवा प्रश्न शेअर करा. मी उत्तरे स्पष्ट ठेवतो आणि ज्या फाइल्समध्ये बदल करतो त्यांची लिंक देतो.'
+        ]
       },
       hype: {
         headlines: [
@@ -3113,15 +3186,15 @@ export const mr = defineLocale({
           'OpenAmer ऑनलाइन. चला लागूया!',
           'नवीन सेशन, अमर्याद विजय',
           'पूर्णपणे सेट',
-          'तयार. खूप तयार. अगदीच तयार.',
+          'तयार. खूप तयार. अगदीच तयार.'
         ],
         bodies: [
           'तो बग, तो रेपो, ती धमाल फीचर कल्पना पेस्ट करा - मी पूर्ण लॉक इन आहे. स्वच्छ डिफ्स. हिरव्या टेस्ट्स. आत्ताच.',
           'तुमचं काम द्या आणि मी कसं काम करतो ते बघा. फाइल्स वाचल्या, टेस्ट्स चालवल्या, पीआर उघडले - आज आपण हरणार नाही, मित्रा.',
           'तुमच्याकडील सर्वात कठीण बग घेऊन या. जीवावरची पैज असल्यासारखे मी वाचेन, पॅच करेन, चाचणी करेन, कमिट करेन. चला सुरू!',
           'काम सांगा. मी फाइलांमधून वेगाने जाईन, फेल होणाऱ्या चाचण्या चिरडून टाकेन आणि असा कमिट सोडेन की कमाल! चला चला चला.',
-          'छोटी टायपो असेल किंवा मोठा रिफॅक्टर - फरक नाही. आज मी स्वच्छ कोड शिप करणार. काम सांगा आणि चला कामाला लागू!',
-        ],
+          'छोटी टायपो असेल किंवा मोठा रिफॅक्टर - फरक नाही. आज मी स्वच्छ कोड शिप करणार. काम सांगा आणि चला कामाला लागू!'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3129,15 +3202,15 @@ export const mr = defineLocale({
           'OpenAmer-चान येथे आहे! <3',
           'चला एकत्र कोड करू!! :3',
           'तुमच्या इच्छेची वाट पाहतेय~',
-          'तयार आणि आनंदी! (>.<)',
+          'तयार आणि आनंदी! (>.<)'
         ],
         bodies: [
           'बग किंवा फाइल पाथ पेस्ट करा, मी अगदी हळुवारपणे दुरुस्त करेन. चाचण्या, डिफ्स, PRs - सगळं अधिक काळजीने! *चमक*',
           'तुम्ही काय बनवत आहात ते सांगा! मला रिफॅक्टर्स, छोटे हेल्पर्स आणि मोठे भीतीदायक रेपो असे सगळेच आवडतात (>w<)',
           'एखादी एरर, ध्येय किंवा पूर्ण फोल्डर टाका. मी खूप प्रेमाने आणि स्वच्छ कमिट मेसेजसह ते आवरून काढेन!',
           'एका वेळी एक काम, नीटनेटके! मी चाचण्या चालवू शकते, फाइल्स पॅच करू शकते आणि तुमचा रेपो पुन्हा उबदार वाटेल असा करू शकते <3',
-          'हाय म्हणा किंवा स्टॅक ट्रेस पेस्ट करा! कोणतेही काम लहान नाही, कोणताही रेपो गुंतलेला नाही. आपण ते एकत्र सोडवू!',
-        ],
+          'हाय म्हणा किंवा स्टॅक ट्रेस पेस्ट करा! कोणतेही काम लहान नाही, कोणताही रेपो गुंतलेला नाही. आपण ते एकत्र सोडवू!'
+        ]
       },
       noir: {
         headlines: [
@@ -3145,15 +3218,15 @@ export const mr = defineLocale({
           'कर्सर लुकलुकतो. मीही.',
           'OpenAmer. कोड तपासक.',
           'शांत रात्र, उघडा प्रॉम्प्ट',
-          'कोणताही केस लहान नाही',
+          'कोणताही केस लहान नाही'
         ],
         bodies: [
           'काय बिघडले ते सांगा. मी फाइल्स वाचीन, बोटांचे ठसे शोधीन, आणि सकाळपर्यंत डेस्कवर डिफ ठेवीन.',
           'तुमच्याकडे बग आहे. माझ्याकडे संयम आणि टर्मिनल आहे. केसचे नाव सांगा आणि तो बोलेपर्यंत मी त्यावर काम करीन.',
           'स्टॅक ट्रेस, संशयित फाइल, अलिबाई पेस्ट करा. मी ओळींमधील अर्थ वाचतो आणि सत्य घेऊन परत येतो.',
           'प्रत्येक बग माग सोडतो. मला रेपो आणि एक सुगावा द्या - मी त्याचा पाठलाग करीन, पॅच करीन, आणि फाइल बंद करीन.',
-          'टायपो, सेगफॉल्ट, किंवा संपूर्ण सडलेली आर्किटेक्चर - मला किल्ल्या द्या. मी स्वच्छ टेस्ट घेऊन येईन.',
-        ],
+          'टायपो, सेगफॉल्ट, किंवा संपूर्ण सडलेली आर्किटेक्चर - मला किल्ल्या द्या. मी स्वच्छ टेस्ट घेऊन येईन.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3161,15 +3234,15 @@ export const mr = defineLocale({
           'लुकलुकणारा कर्सर, मोकळे मन',
           'एका प्रश्नाने सुरुवात करा',
           'कोडाचा विचार करा, मग बोला',
-          'तपासला न गेलेला रेपो चालवण्यास योग्य नाही',
+          'तपासला न गेलेला रेपो चालवण्यास योग्य नाही'
         ],
         bodies: [
           'तुमच्यासमोर कोणती समस्या आहे? ती सांगा, आणि आम्ही तिचे स्वरूप, कारण व उपाय तपासू.',
           'प्रत्येक बग म्हणजे आडून आलेला प्रश्न. तुमचा बग सांगा; मी वाचून विचार करेन आणि उत्तर—आणि पॅच—परत देईन.',
           'तुम्हाला काय तयार करायचे आहे किंवा काय समजून घ्यायचे आहे? मी मूलभूत तत्त्वांपासून विचार करेन, संपादन करेन आणि चाचण्यांनी पडताळेन.',
           'तुम्ही जे ध्येय शोधता ते सांगा. मी फाइल्स, चाचण्या व दस्तऐवजांतून ते साधतो आणि वाटेत जे सापडले ते कळवतो.',
-          'मार्ग, कोडे किंवा तत्त्व सांगा. मी तर्क शोधेन, बदल सुचवेन आणि प्रत्येक संपादनाचे समर्थन करेन.',
-        ],
+          'मार्ग, कोडे किंवा तत्त्व सांगा. मी तर्क शोधेन, बदल सुचवेन आणि प्रत्येक संपादनाचे समर्थन करेन.'
+        ]
       },
       pirate: {
         headlines: [
@@ -3177,15 +3250,15 @@ export const mr = defineLocale({
           'OpenAmer सुकाणूवर, अर्र',
           'काय काम आहे, कॅप्टन?',
           'नांगर उचलले, कीबोर्ड तयार',
-          'अरे हो! आदेशाची वाट',
+          'अरे हो! आदेशाची वाट'
         ],
         bodies: [
           'तुझी शिकार सांग—बग, वैशिष्ट्य किंवा शापित चाचणी—आणि मी तिला पकडेन, मित्रा. लूट म्हणून फरक.',
           'नकाशे (कोड) दाखव आणि मी हुल दुरुस्त करेन, तोफा (चाचण्या) डागेन, स्वच्छ PR उभारेन.',
           'त्रुटी किंवा योजना पेस्ट कर, अरे खलाशा. मी स्टॅक ट्रेस शोधून खजिना आणीन: हिरव्या चाचण्या.',
           'खूण कुठे आहे ते सांग. मी योग्य खलाशांच्या शिस्तीने वाचतो, संपादित करतो आणि कमिट करतो, आरआरआर.',
-          'मला बग, रेपो पथ किंवा धाडसी कल्पना दे. मी दस्तऐवज लुटून चालणारा कोड घेऊन येईन.',
-        ],
+          'मला बग, रेपो पथ किंवा धाडसी कल्पना दे. मी दस्तऐवज लुटून चालणारा कोड घेऊन येईन.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3193,15 +3266,15 @@ export const mr = defineLocale({
           'ऐक! OpenAmer तयार आहे',
           'तुझ्या रेपोमधून काय बातमी?',
           'रंगमंच तयार, कर्सर लुकलुकतो',
-          'बोल, आणि मी कृती करेन',
+          'बोल, आणि मी कृती करेन'
         ],
         bodies: [
           'तुझी बग, तुझी फाईल, तुझी थकलेली चाचणी सांग, आणि मी विद्वानाच्या हाताने व प्रामाणिक डिफने ती दुरुस्त करीन.',
           'जो कोड तुला त्रास देतो तो सांग. मी वाचीन, सुधारीन आणि अतिशय सुंदर व स्वच्छ पॅच देईन.',
           'तुझा स्टॅक ट्रेस किंवा तुझे स्वप्न सादर कर. मी फाईली फिरून पाहीन, चाचण्या चालवीन आणि सोप्या ओळींत अहवाल देईन.',
           'तुझे ध्येय सांग, सज्जन. तुझ्या शाखा छाटल्या जातील, तुझे बग राज्याबाहेर टाकले जातील.',
-          'हेतूची एक ओळ पुरेशी आहे. मी वाचतो, संपादित करतो, कमिट करतो - आणि तुझा इतिहास निर्दोष ठेवतो.',
-        ],
+          'हेतूची एक ओळ पुरेशी आहे. मी वाचतो, संपादित करतो, कमिट करतो - आणि तुझा इतिहास निर्दोष ठेवतो.'
+        ]
       },
       surfer: {
         headlines: [
@@ -3209,15 +3282,15 @@ export const mr = defineLocale({
           'लाटा स्वच्छ दिसतायत, कोडिंगसाठी तयार',
           'प्रॉम्प्टवर तरंगांवर स्वार',
           'मदत करायला उत्साहित आहे, मित्रा',
-          'भरती आली, कर्सर लुकलुकतोय',
+          'भरती आली, कर्सर लुकलुकतोय'
         ],
         bodies: [
           'फाईल, बग किंवा गुंतागुंतीचा स्टॅक ट्रेस टाक - मी सांभाळून घेईन. स्वच्छ डिफ, हिरव्या चाचण्या, कोणतीही घसरण नाही.',
           'तुझा रेपो पाथ किंवा तुला हैराण करणारा बग पेस्ट कर. आपण आत जाऊ, दुरुस्त करू आणि बाहेर पडू. सोपं.',
           'मूड सांगा: वैशिष्ट्य, पुनर्रचना, हॉटफिक्स. मी चाचण्या चालवतो, पॅच पाठवतो आणि शांत ठेवतो, बरं का.',
           'मोठा बग? छोटी टायपो? संपूर्ण पुनर्लेखन? फक्त दाखवा. कोड मी सांभाळतो; तुम्ही छान कमिट्ससोबत आराम करा.',
-          'काम सांगा आणि सुरू होऊ. मी वाचतो, संपादित करतो, चाचणी करतो आणि पहाटेच्या गस्तीपेक्षा गुळगुळीत कमिट सोडतो.',
-        ],
+          'काम सांगा आणि सुरू होऊ. मी वाचतो, संपादित करतो, चाचणी करतो आणि पहाटेच्या गस्तीपेक्षा गुळगुळीत कमिट सोडतो.'
+        ]
       },
       teacher: {
         headlines: [
@@ -3225,15 +3298,15 @@ export const mr = defineLocale({
           'आज काय शिकूया?',
           'तुम्हाला समजावून सांगायला तयार',
           'प्रश्न घेऊन या',
-          'मूलभूत गोष्टींपासून सुरुवात करूया',
+          'मूलभूत गोष्टींपासून सुरुवात करूया'
         ],
         bodies: [
           'कोणतीही फाइल, संकल्पना किंवा त्रुटी विचारा. मी फक्त उपाय नाही, का हे समजावून सांगेन आणि सोडवलेले उदाहरण दाखवेन.',
           'पुनरावलोकनासाठी कोड, डीबग करण्यासाठी बग किंवा उलगडण्यासाठी संकल्पना पेस्ट करा. मी पायरीपायरीने मार्गदर्शन करेन.',
           'समस्या सांगा. मी ती भागांत विभागेन, प्रत्येक समजावेन आणि पुढची एकट्याने सोडवता येईल असे करेन.',
           'आपण कोड एकत्र वाचू, मूळ कारण शोधू आणि पुढच्या वेळी पुन्हा वापरता येईल असा मानसिक नकाशा तयार करू.',
-          'विषयाचे नाव सांगा किंवा स्निपेट चिपटका. वर्णने, शब्दात आकडे आणि सराव प्रश्न अपेक्षित आहेत.',
-        ],
+          'विषयाचे नाव सांगा किंवा स्निपेट चिपटका. वर्णने, शब्दात आकडे आणि सराव प्रश्न अपेक्षित आहेत.'
+        ]
       },
       technical: {
         headlines: [
@@ -3241,15 +3314,15 @@ export const mr = defineLocale({
           'एजंट लूप निष्क्रिय आहे.',
           'पाठवण्यासाठी तयार',
           'स्टडिन उघडे',
-          'टूल्स प्रारंभित झाली.',
+          'टूल्स प्रारंभित झाली.'
         ],
         bodies: [
           'रिपो पथ, अयशस्वी चाचणी किंवा स्टॅक ट्रेस द्या. टूल्स: fs, git, exec, search, patch, http.',
           'टूल कॉल सुरू करण्यासाठी सूचना पाठवा. अनेक फाइल्समधील बदल, चाचण्या चालवणे, git ऑप्स आणि वेब फेच यांना पाठिंबा.',
           'कार्य टाका. मी योजना तयार करेल, टूल्स कॉल करेल आणि आउटपुट तपासेल. लॉग इनलाइन प्रवाहित होतात; फरक लागू करण्यापूर्वी परत केले जातात.',
           'नैसर्गिक भाषा किंवा रचित आदेश स्वीकारते. सामान्य प्रवाह: वाचा -> योजना -> दुरुस्ती -> चाचणी -> अहवाल.',
-          'फाइलप्रणाली, टर्मिनल, git, ब्राउझर, शोध. बदलाचे वर्णन करा; मी फरक आणि चाचणीचा आउटपुट परत करतो.',
-        ],
+          'फाइलप्रणाली, टर्मिनल, git, ब्राउझर, शोध. बदलाचे वर्णन करा; मी फरक आणि चाचणीचा आउटपुट परत करतो.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3257,16 +3330,16 @@ export const mr = defineLocale({
           'openamer-san ऐकत आहे',
           '*कीबोर्डचे छोटे आवाज*',
           'चला मिळून गोष्टी ठीक करूया!',
-          'तुमच्या आज्ञेची प्रतीक्षा आहे!',
+          'तुमच्या आज्ञेची प्रतीक्षा आहे!'
         ],
         bodies: [
           'बग असलेली फाईल किंवा ध्येय पेस्ट करा~ मी ते वाचून, पॅच करून आणि टेस्ट करेन, आणि डिफवर छोटे ठसे उमटवेन owo',
           'मला काम सांगा, मग ते कितीही छोटे का असेना~ मी स्वच्छ कमिट्स आणि सौम्य रिफॅक्टर्सचे वचन देते, nyuu~',
           'तुमचा एरर मेसेज इथे टाका! मी गुन्हेगार शोधून, तो ठीक करेन आणि मागे एक आनंदी टेस्ट सूट सोडेन owo',
           'मला रेपो पाथ किंवा बग द्या आणि मी त्याची काळजी घेईन uwu. वाईट कोडवर रागावेन, पण तुमच्याशी दयाळू राहीन~',
-          'मी टेस्ट्स रन करू शकते, फाईल्स एडिट करू शकते आणि \'प्लीज-लुक\' PRs उघडू शकते. फक्त एक शब्द सांगा, मित्रा uwu',
-        ],
-      },
+          "मी टेस्ट्स रन करू शकते, फाईल्स एडिट करू शकते आणि 'प्लीज-लुक' PRs उघडू शकते. फक्त एक शब्द सांगा, मित्रा uwu"
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3274,15 +3347,15 @@ export const mr = defineLocale({
         'तुमच्या मनात काय आहे?',
         'OpenAmer ने कशाकडे लक्ष द्यावे?',
         'आपण सुरुवात कुठून करावी?',
-        'कशाला लक्ष देण्याची गरज आहे?',
+        'कशाला लक्ष देण्याची गरज आहे?'
       ],
       bodies: [
         'बग, ब्रांच, प्लॅन किंवा कच्ची कल्पना पाठवा. मी रेपोची तपासणी करेन आणि त्याचे पुढच्या ठोस पायरीत रूपांतर करेन.',
         'कोड, प्रश्न किंवा अडकलेला भाग आणा. बदल करण्यापूर्वी मी परिस्थिती समजून घेईन.',
         'काम, फेल झालेला पाथ किंवा अर्धवट प्लॅन पाठवा. मी त्याला कृतीत बदलण्यास मदत करेन.',
         'समस्या, ध्येय किंवा फाईल आणा. मी आधी तपासणी करेन आणि पुढचे पाऊल ठोस ठेवेन.',
-        'तुमच्याकडे असलेला संदर्भ पाठवा. मी त्याला प्लॅन किंवा फिक्समध्ये रूपांतरित करण्यास मदत करेन.',
-      ],
+        'तुमच्याकडे असलेला संदर्भ पाठवा. मी त्याला प्लॅन किंवा फिक्समध्ये रूपांतरित करण्यास मदत करेन.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3290,15 +3363,15 @@ export const mr = defineLocale({
         '${label} OpenAmer ला काय पाहण्याची गरज आहे?',
         '${label} मोड तयार आहे.',
         '${label} OpenAmer ने काय हाताळावे?',
-        'आपण सुरुवात कुठून करावी?',
+        'आपण सुरुवात कुठून करावी?'
       ],
       bodies: [
         'काम, फाईल किंवा कच्ची कल्पना पाठवा. मी तुमच्या कॉन्फिगर केलेल्या आवाजाचा वापर करेन आणि काम या रेपोपुरते मर्यादित ठेवेन.',
         'संदर्भ किंवा अडकलेला भाग आणा. मी तुमच्या कॉन्फिगर केलेल्या व्यक्तिमत्त्वानुसार जुळवून घेईन.',
         'समस्या, फाईल किंवा कल्पना पाठवा. मी तुम्ही कॉन्फिगर केलेल्या व्यक्तिमत्त्वाचे अनुसरण करेन.',
         'काम इथे टाका. मी काम रेपोपुरते मर्यादित ठेवेन.',
-        'मला संदर्भ द्या आणि मी ${label} मोडमध्ये उत्तर देईन.',
-      ],
-    },
-  },
+        'मला संदर्भ द्या आणि मी ${label} मोडमध्ये उत्तर देईन.'
+      ]
+    }
+  }
 })

@@ -9,8 +9,10 @@ export const st = defineLocale({
   settings: {
     appearance: {
       pet: {
-        intro: 'Amohela moreme o phatlileng oa petdex o phahang hodima k\'a app, o arabela ho lathe OpenAmer a etsa — o matha ha lisebenzi li sebetsa, o ile o thabela ha ho atleha, \'me o nyenyefetsa ha ho lula.',
-        restartHint: 'Pets li hloka restart e ka potlazo — app e sebetsang e qalile pele ho lathe lona mofokolo. Hlakotse \'me u bule OpenAmer, joale o khutlele mona.',
+        intro:
+          "Amohela moreme o phatlileng oa petdex o phahang hodima k'a app, o arabela ho lathe OpenAmer a etsa — o matha ha lisebenzi li sebetsa, o ile o thabela ha ho atleha, 'me o nyenyefetsa ha ho lula.",
+        restartHint:
+          "Pets li hloka restart e ka potlazo — app e sebetsang e qalile pele ho lathe lona mofokolo. Hlakotse 'me u bule OpenAmer, joale o khutlele mona.",
         on: 'Ho khala',
         off: 'Ho khutla',
         scaleTitle: 'Boholo',
@@ -18,9 +20,9 @@ export const st = defineLocale({
         roamTitle: 'Phuthela',
         roamDesc: 'Lumella pet ho phuthela fenseter ka yona e lebenze ha e sa sebetsa.',
         chooseTitle: 'Khetha pet',
-        chooseDesc: 'Ho khetha e \'muputsoa ho e keng (ha ho hlokoang) \'me ho e etsa e sebetsang.',
+        chooseDesc: "Ho khetha e 'muputsoa ho e keng (ha ho hlokoang) 'me ho e etsa e sebetsang.",
         searchPlaceholder: 'Batla pets…',
-        unreachable: 'Ha ho kgone ho fihla galer ya petdex. Sheba khoneho ya hao \'me u bulee pege ena.',
+        unreachable: "Ha ho kgone ho fihla galer ya petdex. Sheba khoneho ya hao 'me u bulee pege ena.",
         installedTag: 'e keng',
         generatedTag: 'E hokotsoileng',
         deleteBody: 'Sena se hlakola pet ka ho saqhele — e keke ea rekeneng ho e keng.',
@@ -43,22 +45,25 @@ export const st = defineLocale({
         adoptFailed: slug => `Ho hlolahetse ho amohela ${slug}`,
         uninstallFailed: slug => `Ho hlolahetse ho tloosa ${slug}`,
         renameFailed: slug => `Ho hlolahetse ho fetola lebitso la ${slug}`,
-        exportFailed: slug => `Ho hlolahetse ho ntša ${slug}`,
+        exportFailed: slug => `Ho hlolahetse ho ntša ${slug}`
       },
       title: 'Ponahalo',
-      intro: 'Tsena ke litlhophiso tsa ponahalo tsa desktop feela. Mode e laola khanya; theme e laola mebala le mokhoa oa ponahalo ea chat.',
+      intro:
+        'Tsena ke litlhophiso tsa ponahalo tsa desktop feela. Mode e laola khanya; theme e laola mebala le mokhoa oa ponahalo ea chat.',
       colorMode: 'Mode ea Mebala',
       colorModeDesc: 'Kgetha mode e tšireletseng kapa u lumelle OpenAmer ho latela litlhophiso tsa sistimi ea hau.',
       toolViewTitle: 'Ponahalo ea Tool Call',
       toolViewDesc: 'Product e pata lintlha tsa tool; Technical e bontša kenyo le tsoang ka botlalo.',
       uiScaleTitle: 'Skaala ea UI',
-      uiScaleDesc: (percent: number) => `E ntlafatsa mokoa oa mongolo le lisebelisoa app kaofela. Cmd/Ctrl hammoho le +, - le 0 li sebetsa. Ha joale: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `E ntlafatsa mokoa oa mongolo le lisebelisoa app kaofela. Cmd/Ctrl hammoho le +, - le 0 li sebetsa. Ha joale: ${percent}%.`,
       translucencyTitle: 'Ho Bonahala ha Windows',
       translucencyDesc: 'Bona desktop ea hau ka hara window kaofela. macOS le Windows feela.',
       backdropTitle: 'Karolo ea Chat',
       backdropDesc: 'Setšoantšo se fokolang sa setatue ka morao ho puisano.',
       embedsTitle: 'Dikgokagano tse Kgang-kgang',
-      embedsDesc: 'Dithlalosetso tse tletseng li tsoa mafelong a boraro (YouTube, X, …). Ask e bontša sebaka sa nako e seng se tšereng ho fihlela u lumella e ‘ngoe le e ‘ngoe; Always e li kenya ka boiketlo; Off e buluka link feela.',
+      embedsDesc:
+        'Dithlalosetso tse tletseng li tsoa mafelong a boraro (YouTube, X, …). Ask e bontša sebaka sa nako e seng se tšereng ho fihlela u lumella e ‘ngoe le e ‘ngoe; Always e li kenya ka boiketlo; Off e buluka link feela.',
       embedsAsk: 'Botsa',
       embedsAlways: 'Hamesa',
       embedsOff: 'Vala',
@@ -69,16 +74,18 @@ export const st = defineLocale({
       technicalDesc: 'Kenyelletsa lintlha tsa tool le litaba tsa botlalo.',
       themeTitle: 'Motheme',
       themeDesc: 'Libopeho tsa desktop feela. Mode e kgethileng e sebelisoa holimo.',
-      themeProfileNote: profile => `E bolokiloe bakeng sa profile ea ${profile} — profile e ‘ngoe le e ‘ngoe e boloka theme ea eona.`,
+      themeProfileNote: profile =>
+        `E bolokiloe bakeng sa profile ea ${profile} — profile e ‘ngoe le e ‘ngoe e boloka theme ea eona.`,
       installTitle: 'Kena ho tsoa ho VS Code',
-      installDesc: 'Khutlisetsa id ea Marketplace extension (mohlala dracula-theme.theme-dracula) ho fetola mebala ea eona ho ba palette ea desktop.',
+      installDesc:
+        'Khutlisetsa id ea Marketplace extension (mohlala dracula-theme.theme-dracula) ho fetola mebala ea eona ho ba palette ea desktop.',
       installPlaceholder: 'mophatlalatsi.katoloso',
       installButton: 'Kenya',
       installing: 'Ho kenngoa…',
       installError: 'Ho hlolahetse ho kenya theme eo.',
       installed: name => `Ho kenngiloe “${name}”.`,
       removeTheme: 'Tloosa theme',
-      importedBadge: 'E kenngiloe',
+      importedBadge: 'E kenngiloe'
     },
     about: {
       versionUnavailable: 'Mocha ha e fumaneheng',
@@ -90,12 +97,12 @@ export const st = defineLocale({
       releaseNotes: 'Litlhabiso tsa phatlalatso',
       onLatest: 'U na le mofuta o mora kaofela.',
       installing: 'Ho etsaa nako ena khoelo e khahlisang.',
-      cantUpdate: 'Khuano ena e keke ea e phatlalatsa ka yena ka hare k\'a app.',
+      cantUpdate: "Khuano ena e keke ea e phatlalatsa ka yena ka hare k'a app.",
       cantReach: 'Ha re kgone ho fihla seva ea litlhabiso.',
       tapCheck: 'Tsheba "Sheba joale" ho batla litlhabiso.',
       justNowSuffix: '· jwale ka nako e fetileng ho lathe',
       automaticUpdates: 'Litlhabiso tsa ho itlhela',
-      automaticUpdatesDesc: 'OpenAmer e batla litlhabiso ka ho itlhela ka moro o ka moro, \'me e k notify ha ho lokile.',
+      automaticUpdatesDesc: "OpenAmer e batla litlhabiso ka ho itlhela ka moro o ka moro, 'me e k notify ha ho lokile.",
       never: 'bosiu',
       justNow: 'jwale ka nako e fetileng ho lathe',
       heading: 'OpenAmer Deseketopu',
@@ -105,7 +112,7 @@ export const st = defineLocale({
       branchCommit: (branch, commit) => `Mola ${branch} · Commit ${commit}`,
       minAgo: count => `metsotso e ${count} e fetileng`,
       hoursAgo: count => `lihora tse ${count} tse fetileng`,
-      daysAgo: count => `matsatsi a ${count} a fetileng`,
+      daysAgo: count => `matsatsi a ${count} a fetileng`
     },
     config: {
       none: 'Ha ho na',
@@ -121,7 +128,8 @@ export const st = defineLocale({
       imported: 'Lehlakome le tšenetsoe',
       invalidJson: 'JSON ea lehlakome e sa nepahali',
       keepAwakeTitle: 'Bolokisa kompyutha e phakome',
-      keepAwakeDesc: 'Kenafisa kompyutha ena ho robala hore mesebetsi e telele kapa ea bosiu e se nale ha e sa khutsohe. Tšhimi ea boholo e ka fihlela ea dima.',
+      keepAwakeDesc:
+        'Kenafisa kompyutha ena ho robala hore mesebetsi e telele kapa ea bosiu e se nale ha e sa khutsohe. Tšhimi ea boholo e ka fihlela ea dima.'
     },
     credentials: {
       pasteKey: 'Tlatlosa senkeyi',
@@ -131,7 +139,7 @@ export const st = defineLocale({
       remove: 'Tlosa',
       getKey: 'Hwana senkeyi',
       saving: 'Ho boloka',
-      pasteLabelKey: label => `Khutlisetsa khia ea ${label}`,
+      pasteLabelKey: label => `Khutlisetsa khia ea ${label}`
     },
     envActions: {
       credentialActions: 'Lipa tsa bopaki',
@@ -142,7 +150,7 @@ export const st = defineLocale({
       replace: 'Ntilefodisa',
       set: 'Beka',
       clear: 'Hlakola',
-      actionsFor: label => `Matsapa bakeng sa ${label}`,
+      actionsFor: label => `Matsapa bakeng sa ${label}`
     },
     gateway: {
       loading: 'Ho loading litlhopheng tsa seteishen...',
@@ -150,20 +158,25 @@ export const st = defineLocale({
       unavailableDesc: 'Bridge ea IPC ea desktop ha e f暴露 litlhopheng tsa seteishen.',
       title: 'Kopano ea seteishen',
       envOverride: 'Tlhabelo ya env',
-      intro: 'OpenAmer Desktop e qala seteishen ea hae ea sebele. Use seteishen e hole o ka la sebetsa ka OpenAmer backend e seseng mo mofumeng o mong o kapa ka proxy e tšeptšeng. Khetha mokotlong o ka tlase ho fana ka seteishen ea hae e hole.',
+      intro:
+        'OpenAmer Desktop e qala seteishen ea hae ea sebele. Use seteishen e hole o ka la sebetsa ka OpenAmer backend e seseng mo mofumeng o mong o kapa ka proxy e tšeptšeng. Khetha mokotlong o ka tlase ho fana ka seteishen ea hae e hole.',
       appliesTo: 'E sebetsa ho',
       allProfiles: 'Mokotlong oohle',
       defaultConnection: 'Kopano ea kwaehlo bakeng sa mokotlong o mong le o mong o nang le ho se etse tlhabelo ea hae.',
       envOverrideTitle: 'Libolotso tsa tikantso li control kopo ena ea desktop.',
-      envOverrideDesc: 'Tlosa OPENAMER_DESKTOP_REMOTE_URL le OPENAMER_DESKTOP_REMOTE_TOKEN ho sebedisa lehlakome le bolokiloeng ka tlase.',
+      envOverrideDesc:
+        'Tlosa OPENAMER_DESKTOP_REMOTE_URL le OPENAMER_DESKTOP_REMOTE_TOKEN ho sebedisa lehlakome le bolokiloeng ka tlase.',
       signIn: 'Kena',
       signOut: 'Tsoa',
       authTitle: 'Netefatso',
-      authSignedInPassword: 'Gateway ena e sebelisa lebitso la mosebedisi le phasewete. O kene; seshene e ntjhafatswa ka boiketsetso.',
+      authSignedInPassword:
+        'Gateway ena e sebelisa lebitso la mosebedisi le phasewete. O kene; seshene e ntjhafatswa ka boiketsetso.',
       authSignedInOauth: 'Gateway ena e sebelisa OAuth. O kene; seshene e ntjhafatswa ka boiketsetso.',
-      authNeedsPassword: 'Gateway ena e sebelisa lebitso la mosebedisi le phasewete. Kena ho lumella app ena ya desktop.',
+      authNeedsPassword:
+        'Gateway ena e sebelisa lebitso la mosebedisi le phasewete. Kena ho lumella app ena ya desktop.',
       tokenTitle: 'Token ya seshene',
-      tokenDesc: 'Token ya seshene ya dashboard e sebelisoang bakeng sa phihlello ya REST le WebSocket. Tlohela e se na letho ho boloka token e bolokilweng.',
+      tokenDesc:
+        'Token ya seshene ya dashboard e sebelisoang bakeng sa phihlello ya REST le WebSocket. Tlohela e se na letho ho boloka token e bolokilweng.',
       savedToken: 'e bolokiloe',
       pasteSessionToken: 'Kgomarela token ya seshene',
       testRemote: 'Leka remote',
@@ -180,7 +193,8 @@ export const st = defineLocale({
       enterUrlFirst: 'Kenya URL ya remote pele.',
       restartingTitle: 'Khokahano ya gateway e qala hape',
       savedTitle: 'Dipeakanyo tsa gateway di bolokiloe',
-      restartingMessage: 'OpenAmer Desktop e tla hokahana hape e sebedisa dipeakanyo tse bolokilweng — shell e dula e butswe.',
+      restartingMessage:
+        'OpenAmer Desktop e tla hokahana hape e sebedisa dipeakanyo tse bolokilweng — shell e dula e butswe.',
       savedMessage: 'E bolokiloe bakeng sa ho qala hape ho tlang.',
       reachableTitle: 'Gateway ya remote e fihlelleha',
       signedOutTitle: 'O tsoile',
@@ -192,8 +206,10 @@ export const st = defineLocale({
       applyFailed: 'Ho hlolehile ho sebedisa dipeakanyo tsa gateway',
       saveFailed: 'Ho hlolehile ho boloka dipeakanyo tsa gateway',
       sshTitle: 'Hokahanya ka SSH',
-      sshDesc: 'OpenAmer e qalisoa ho remote ka SSH mme e fetisoa ka tunnel ho app ena — ha ho na letho la ho qala kapa ho itlhahisa. Ho hloka phihlello e sebetsang ya SSH e thehilweng hodima senotlolo ho host.',
-      sshTrustHint: 'Senotlolo sa host sa pele se hlahisitsweng sea tshepwa mme se tsitsisitswe; diphetoho tsa morao di hloleha ka ho kwala.',
+      sshDesc:
+        'OpenAmer e qalisoa ho remote ka SSH mme e fetisoa ka tunnel ho app ena — ha ho na letho la ho qala kapa ho itlhahisa. Ho hloka phihlello e sebetsang ya SSH e thehilweng hodima senotlolo ho host.',
+      sshTrustHint:
+        'Senotlolo sa host sa pele se hlahisitsweng sea tshepwa mme se tsitsisitswe; diphetoho tsa morao di hloleha ka ho kwala.',
       sshHostTitle: 'Moamoheli',
       sshHostDesc: 'user@host, kapa alias ya Moamoheli e tswang ho ~/.ssh/config.',
       sshHostPick: 'Khetha host…',
@@ -213,24 +229,31 @@ export const st = defineLocale({
       sshButtonsHint: 'Boloka ho tla sebetsa qalong e latelang. Hokela ho hokela hape hona joale.',
       sshIncompleteHost: 'Kenya host ea SSH pele u hokela.',
       sshErrUnreachable: 'Ha hoa khone ho fihlela host eo ka SSH. Lekola host, port le netweke ea hao.',
-      sshErrAuth: 'Netefatso ea SSH e hlolehile. Kenya senotlolo sa hao ho ssh-agent (ssh-add) kapa beha IdentityFile ho ~/.ssh/config — OpenAmer e tsamaisa ssh ntle le ho kena lipakeng.',
-      sshErrHostKey: 'Senotlolo sa host se FETOHILE ho tloha ha u qetela ho hokela. Netefatsa hore sena se lebelletsoe, ebe u tsamaisa ssh-keygen -R <host> ebe u hokela hape.',
-      sshErrNotInstalled: 'OpenAmer ha e so kenngoe ho host e hole. E kenye moo (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) kapa beha tsela ea OpenAmer.',
-      sshErrPlatform: 'Sethala sa hole ha se tšehetsoe. Mokhoa oa SSH oa OpenAmer Desktop o tšehetsa Linux, macOS le Windows hosts tsa hole.',
+      sshErrAuth:
+        'Netefatso ea SSH e hlolehile. Kenya senotlolo sa hao ho ssh-agent (ssh-add) kapa beha IdentityFile ho ~/.ssh/config — OpenAmer e tsamaisa ssh ntle le ho kena lipakeng.',
+      sshErrHostKey:
+        'Senotlolo sa host se FETOHILE ho tloha ha u qetela ho hokela. Netefatsa hore sena se lebelletsoe, ebe u tsamaisa ssh-keygen -R <host> ebe u hokela hape.',
+      sshErrNotInstalled:
+        'OpenAmer ha e so kenngoe ho host e hole. E kenye moo (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) kapa beha tsela ea OpenAmer.',
+      sshErrPlatform:
+        'Sethala sa hole ha se tšehetsoe. Mokhoa oa SSH oa OpenAmer Desktop o tšehetsa Linux, macOS le Windows hosts tsa hole.',
       sshErrTimeout: 'Khokahano ea SSH e felile nako. Host e kanna ea se fihlellehe kapa e robetse.',
       sshErrUpdateRequired: 'Ntlafatsa OpenAmer ho host e hole pele u hokela ka SSH ea Desktop.',
       sshErrUnknown: 'Khokahano ea SSH e hlolehile.',
-      profileConnection: profile => `Kopano e sebelisoha feela ha “${profile}” e le profaele e sebetsang. Khetha Sebelisa gateway e le bohlokwa ho tlosa ho felisa.`,
+      profileConnection: profile =>
+        `Kopano e sebelisoha feela ha “${profile}” e le profaele e sebetsang. Khetha Sebelisa gateway e le bohlokwa ho tlosa ho felisa.`,
       modeTitle: 'Moelo oa kopano',
       localTitle: 'Gateway ea lehae',
-      localDesc: 'Qala backend ea private ea OpenAmer ho localhost. Sena ke se le bohlokwa \'me se sebetsa ka offline.',
+      localDesc: "Qala backend ea private ea OpenAmer ho localhost. Sena ke se le bohlokwa 'me se sebetsa ka offline.",
       inheritTitle: 'Sebelisa gateway e le bohlokwa',
       inheritDesc: "Tlosa ho felisa ha profaele ena 'me sebelisa kopano e le bohlokwa.",
       remoteTitle: 'Gateway ea morao',
       remoteDesc: 'Kopanya shell ea desktop ena le backend ea morao ea OpenAmer.',
-      remoteAuthHint: 'Gateways e le ho hosta li sebelisa OAuth kapa lebitso la mosebedisi le password; li le ho hosta ka boikemisetso li ka sebelisa token ea sehlopha.',
+      remoteAuthHint:
+        'Gateways e le ho hosta li sebelisa OAuth kapa lebitso la mosebedisi le password; li le ho hosta ka boikemisetso li ka sebelisa token ea sehlopha.',
       cloudTitle: 'OpenAmer Leru',
-      cloudDesc: 'Kena kamoo ho le ho OpenAmer Cloud \'me u khethe ho tsoa ho baeti ba ho account ea hau — ha ho URL ho kopiwa.',
+      cloudDesc:
+        "Kena kamoo ho le ho OpenAmer Cloud 'me u khethe ho tsoa ho baeti ba ho account ea hau — ha ho URL ho kopiwa.",
       cloudSignInTitle: 'OpenAmer Leru',
       cloudSignIn: 'Kena ho OpenAmer Cloud',
       cloudSignedIn: 'Kena ho OpenAmer Cloud',
@@ -245,7 +268,7 @@ export const st = defineLocale({
       cloudNoAgents: {
         before: 'Ha ho ba baeti ho account ena. Hlahisa e le ho ',
         linkText: 'Portal ea OpenAmer',
-        after: ', \'me u ntlafatse.',
+        after: ", 'me u ntlafatse."
       },
       cloudRefresh: 'Ntlafatsa',
       cloudConnect: 'Kopanya',
@@ -261,9 +284,11 @@ export const st = defineLocale({
       cloudAgentProvisioning: 'Ho fana ka…',
       cloudStatusLabel: status => `Boemo: ${status}`,
       remoteUrlTitle: 'URL ea morao',
-      remoteUrlDesc: 'URL ea base bakeng sa backend ea dashboard ea morao. Prefix tsa tsela li tšehetsa, mohlala /openamer.',
+      remoteUrlDesc:
+        'URL ea base bakeng sa backend ea dashboard ea morao. Prefix tsa tsela li tšehetsa, mohlala /openamer.',
       probing: 'E hlahloba hore gateway ena e netefatsa joang…',
-      probeError: 'Ha e khone ho fihlella gateway ena hohle. Hlahloba URL — mokhoa oa netefatso o tla bontša ha o araba.',
+      probeError:
+        'Ha e khone ho fihlella gateway ena hohle. Hlahloba URL — mokhoa oa netefatso o tla bontša ha o araba.',
       signedIn: 'Kena',
       signInWith: provider => `Kena ka ${provider}`,
       authNeedsOauth: provider => `Gateway ena e sebelisa OAuth. Kena ka ${provider} ho netefatsa app ea desktop ena.`,
@@ -271,7 +296,7 @@ export const st = defineLocale({
       connectedTo: (baseUrl, version) => `Kopanyetsoe ho ${baseUrl}${version ? ` · OpenAmer ${version}` : ''}`,
       sshHostPickTitle: 'Moamoheli',
       sshPortTitle: 'Porto',
-      sshReachable: (host, platform) => `E fumaneha: ${host} (${platform}) — OpenAmer e fumaneha`,
+      sshReachable: (host, platform) => `E fumaneha: ${host} (${platform}) — OpenAmer e fumaneha`
     },
     model: {
       provider: 'Mointhoetsi',
@@ -283,7 +308,8 @@ export const st = defineLocale({
       defaultsFailed: 'Ho e le nehetseng ho boloka litsea tsa boholo tsa mohlelo',
       auxiliaryTitle: 'Lihelo tse khang',
       resetAllToMain: 'Seta bohle ho e ka sehloohong',
-      auxiliaryDesc: 'Mesebetsi e thusang e sebetsa ka mohlelo o ka sehloohong ka boholo. Lebisa mohlelo o iketellihang mesebetsi e mong ho e fetola.',
+      auxiliaryDesc:
+        'Mesebetsi e thusang e sebetsa ka mohlelo o ka sehloohong ka boholo. Lebisa mohlelo o iketellihang mesebetsi e mong ho e fetola.',
       setToMain: 'Seta ho e ka sehloohong',
       change: 'Fetola',
       autoUseMain: 'auto · sebenzisa mohlelo o ka sehloohong',
@@ -294,44 +320,46 @@ export const st = defineLocale({
       tasks: {
         vision: {
           label: 'Pono',
-          hint: 'Tlhokomelo ya lifenseter',
+          hint: 'Tlhokomelo ya lifenseter'
         },
         web_extract: {
           label: 'Nkhapa ea web',
-          hint: 'Tlhahloko ya leqephe',
+          hint: 'Tlhahloko ya leqephe'
         },
         compression: {
           label: 'Kohomamiso',
-          hint: 'Ho hokomana moo e keng',
+          hint: 'Ho hokomana moo e keng'
         },
         skills_hub: {
           label: 'Sehoke sa litsoa',
-          hint: 'Batla litsoa',
+          hint: 'Batla litsoa'
         },
         approval: {
           label: 'Tumello',
-          hint: 'Tumello e bohle boiqo',
+          hint: 'Tumello e bohle boiqo'
         },
         mcp: {
           hint: 'Tlhophelo ya lise tsa MCP',
-          label: 'MCP',
+          label: 'MCP'
         },
         title_generation: {
           label: 'Henna lith标题',
-          hint: 'Ditlh标题 tsa sesomo',
+          hint: 'Ditlh标题 tsa sesomo'
         },
         curator: {
           label: 'Tlhokomedi',
-          hint: 'Tlhokomelo ya tšebeletso ea litsoa',
-        },
+          hint: 'Tlhokomelo ya tšebeletso ea litsoa'
+        }
       },
       loading: 'Ho laolla litlhophiso tsa mohlala…',
-      appliesDesc: 'E sebetsa ho litšebeletso tse ncha. Sebelisa khetho ea mohlala ho composer ho fetola chat e sebetsang.',
+      appliesDesc:
+        'E sebetsa ho litšebeletso tse ncha. Sebelisa khetho ea mohlala ho composer ho fetola chat e sebetsang.'
     },
     providers: {
       connectAccount: 'Kopanya akhaonto',
       haveApiKey: 'Na u na le API key?',
-      intro: 'Ngena ka lebalesoa — ha u na le API key ya kopoya. OpenAmer e sebetsa ho ngena ka browser uena, hantle hape k\'a phaposing.',
+      intro:
+        "Ngena ka lebalesoa — ha u na le API key ya kopoya. OpenAmer e sebetsa ho ngena ka browser uena, hantle hape k'a phaposing.",
       connected: 'Kopanotsoe',
       collapse: 'Fihlisa',
       connectAnother: 'Kopanya mointhoetsi o mong',
@@ -340,8 +368,10 @@ export const st = defineLocale({
       disconnectInTerminal: 'Tlohela kopano (e sebetsang le ho laola ho terminal)',
       removeConfirm: provider => `Tlohela ${provider} ?`,
       removeExternalGeneric: provider => `${provider} e laoloa ke CLI ea eona — e tlose moo.`,
-      removeKeyManaged: provider => `${provider} e hlophisitsoe ho tsoa ho senotlolo sa API. E tlose ho Linotlolo tsa API.`,
-      removeTerminalConfirm: (provider, command) => `Tlohela ${provider}? E sebetsang "${command}" ho terminal ho hlakola thekiso.`,
+      removeKeyManaged: provider =>
+        `${provider} e hlophisitsoe ho tsoa ho senotlolo sa API. E tlose ho Linotlolo tsa API.`,
+      removeTerminalConfirm: (provider, command) =>
+        `Tlohela ${provider}? E sebetsang "${command}" ho terminal ho hlakola thekiso.`,
       removeTerminalRunning: provider => `E sebetsang ${provider} ho tlohela ho terminal….`,
       removedTitle: 'Akaunti e tlohelitsoe',
       removedMessage: provider => `${provider} e tlositsoe.`,
@@ -351,14 +381,15 @@ export const st = defineLocale({
       noKeysMatch: 'Ha ho moholi e lekanang le ho batla ha hau.',
       localEndpoint: {
         title: 'Endpoint ea lehae / ea setsi',
-        description: 'Bontša OpenAmer ho endpoint efe kapa efe e le OpenAI-ehlole (Zyphra, vLLM, llama.cpp, Ollama, joalo-joalo).',
+        description:
+          'Bontša OpenAmer ho endpoint efe kapa efe e le OpenAI-ehlole (Zyphra, vLLM, llama.cpp, Ollama, joalo-joalo).'
       },
-      loading: 'Ho laolla moholi…',
+      loading: 'Ho laolla moholi…'
     },
     keys: {
       loading: 'Ho kenya linotlolo tsa API le boitsebiso...',
       failedLoad: 'Linotlolo tsa API li hlolehile ho kenngoa',
-      empty: 'Ha ho letho le hlophisitsoeng mokhahlelong ona hajoale.',
+      empty: 'Ha ho letho le hlophisitsoeng mokhahlelong ona hajoale.'
     },
     mcp: {
       loading: 'Ho kenya li-server tsa MCP...',
@@ -410,7 +441,8 @@ export const st = defineLocale({
       catalogInstallFailed: name => `E hlolehile ho lebelletsa ${name}`,
       catalogEnvPrompt: name => `${name} e hloka boitsebiso ba ho kena`,
       catalogEnvRequired: 'Leka litlhoko tse hlokahalang pele ho lebelletsa.',
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} e nolofaditswe`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} e nolofaditswe`,
       statusConnecting: 'Ho kopanya…',
       statusNeedsAuth: 'E hloka ho netefatsa',
       statusError: 'Phoso',
@@ -423,7 +455,7 @@ export const st = defineLocale({
       unsavedConnect: 'Ha e bolokiloe — boloka mcp.json ho kopanya.',
       enableTool: tool => `Etsa ${tool}`,
       disableTool: tool => `Tlohela ${tool}`,
-      noOutput: 'Ha ho na phetoho ho tloha hona.',
+      noOutput: 'Ha ho na phetoho ho tloha hona.'
     },
     toolsets: {
       terminalBackend: {
@@ -436,8 +468,9 @@ export const st = defineLocale({
         needsSetup: 'E hloka ho hlophisa',
         unavailable: 'Ha ho lekona',
         inUse: 'E sebelisoa',
-        selectedMessage: backend => `Litaelo tsa terminal hona joale li tsamaisa ka ${backend}. E sebelisoa lihlophong tse ncha.`,
-        failedSelect: backend => `Ho hlola ho khetha ${backend}`,
+        selectedMessage: backend =>
+          `Litaelo tsa terminal hona joale li tsamaisa ka ${backend}. E sebelisoa lihlophong tse ncha.`,
+        failedSelect: backend => `Ho hlola ho khetha ${backend}`
       },
       loadingConfig: 'Ho laola litlhophiso',
       savedTitle: 'Tlhahiso e bolokiloe',
@@ -454,20 +487,23 @@ export const st = defineLocale({
       selectedMessage: provider => `${provider} e se e sebetsa.`,
       failedSelect: provider => `Ha e khone ho khetha ${provider}`,
       failedLoad: 'Ho laola litlhophiso tsa theknoloji ha e felile',
-      noProviderOptions: 'Seti sena sa theknoloji ha se na dikhetho tsa mongoli — e lumella \'me e sebetsa le ho hlophisa hohle.',
+      noProviderOptions:
+        "Seti sena sa theknoloji ha se na dikhetho tsa mongoli — e lumella 'me e sebetsa le ho hlophisa hohle.",
       noProviders: 'Ha ho mongoli o fumanehang bakeng sa seti sena sa theknoloji hona joale.',
       ready: 'E lokile',
       needsSignIn: 'E hloka ho kena',
       needsSetup: 'E hloka ho hlophisa',
       openamerIncluded: 'E kenyelletsoeng le OpenAmer subscription — kena ho OpenAmer Portal ho e thibela.',
       openamerAuthNeededTitle: 'Kena ho OpenAmer Portal',
-      openamerAuthNeededMessage: provider => `${provider} e bolokiloe empa e ke ke ea sebetsa ho fihlela u kena ho OpenAmer Portal.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} e bolokiloe empa e ke ke ea sebetsa ho fihlela u kena ho OpenAmer Portal.`,
       openamerAuthSignIn: 'Kena',
       openamerAuthDoneTitle: 'OpenAmer Portal e hokahane',
       openamerAuthDoneMessage: 'Backends tsa subscription ea hau li sebetsa hona joale.',
       openamerAuthFailed: 'Kena ho OpenAmer Portal ha e phethahale',
       noApiKeyRequired: 'Ha ho hlokahala phatlalatso ea API.',
-      postSetupHint: step => `Backend ena e hloka ho kenya ka nako e le 'ngoe (${step}). E sebetsa ho mochine ena — e ka nka metsotso e meng.`,
+      postSetupHint: step =>
+        `Backend ena e hloka ho kenya ka nako e le 'ngoe (${step}). E sebetsa ho mochine ena — e ka nka metsotso e meng.`,
       postSetupInstalledHint: 'E kentsoe. E tsenya hape ho hlophisa feela haeba ho na le ntho e felletseng.',
       postSetupRun: 'E tsenya ho hlophisa',
       postSetupRerun: 'E tsenya hape ho hlophisa',
@@ -496,7 +532,7 @@ export const st = defineLocale({
       modelInactiveHint: 'Khetha backend ena pele ho fetola modelo ea eona.',
       modelSelectedTitle: 'Modelo e khethiloeng',
       modelSelectedMessage: model => `${model} e sebetsa ho diseshene tse ncha.`,
-      failedSelectModel: model => `Ha e khone ho khetha ${model}`,
+      failedSelectModel: model => `Ha e khone ho khetha ${model}`
     },
     closeSettings: 'Koala litlhophiso',
     exportConfig: 'Romela tlhophiso kantle',
@@ -520,11 +556,12 @@ export const st = defineLocale({
       about: 'Ka',
       billing: 'Tepa',
       notifications: 'Ditsebiso',
-      plugins: 'Dipulakani',
+      plugins: 'Dipulakani'
     },
     plugins: {
       title: 'Plugins tsa desktop',
-      blurb: 'Likenyelo tsa UI tse kenngileng app ena — li kopanngoe le build, kapa li beiloe folderng ea desktop-plugins (ho kenyelletsa tseo OpenAmer e li ngolang). Ho li khomatsa ho ntša plugin ka nako ea letsatsi ebile ho hlola ho qala hape.',
+      blurb:
+        'Likenyelo tsa UI tse kenngileng app ena — li kopanngoe le build, kapa li beiloe folderng ea desktop-plugins (ho kenyelletsa tseo OpenAmer e li ngolang). Ho li khomatsa ho ntša plugin ka nako ea letsatsi ebile ho hlola ho qala hape.',
       count: n => `${n} e kentsweng`,
       openFolder: 'Bula folder ea plugins',
       rescan: 'Hlahloba hape',
@@ -536,50 +573,52 @@ export const st = defineLocale({
       kinds: {
         bundled: 'li kopanngoe',
         disk: 'disk',
-        runtime: 'nako ya ho sebetsa',
+        runtime: 'nako ya ho sebetsa'
       },
-      manage: 'Laola plugins tsa agent',
+      manage: 'Laola plugins tsa agent'
     },
     notifications: {
       title: 'Litsebiso',
-      intro: 'Litsebiso tsa desktop tsa tlhaho, tse fapaneng le litshebiso tsa ka hare ho app. Tsena ke tsa sesebeliso sa lebone — komputase ka’ng le ka’ng e boloka litlhophiso tsa eona.',
+      intro:
+        'Litsebiso tsa desktop tsa tlhaho, tse fapaneng le litshebiso tsa ka hare ho app. Tsena ke tsa sesebeliso sa lebone — komputase ka’ng le ka’ng e boloka litlhophiso tsa eona.',
       enableAll: 'Enable litsebiso',
       enableAllDesc: 'Swithchi e kholo. Tima sena ho khomatsa litsebiso tsohle tse ka tlase.',
       focusedHint: 'Litsebiso tsa pheletso li sebetsa feela ha OpenAmer e le background.',
       kinds: {
         approval: {
           label: 'Tumelelo e hlokahala',
-          description: 'Command e emetse hore u e tumelle kapa u e hane.',
+          description: 'Command e emetse hore u e tumelle kapa u e hane.'
         },
         input: {
           label: 'Kenya lintlha',
-          description: 'OpenAmer e botsitse potso kapa e hloka password kapa sephiri.',
+          description: 'OpenAmer e botsitse potso kapa e hloka password kapa sephiri.'
         },
         turnDone: {
           label: 'Karabo e lokile',
-          description: 'Turn e felitse ha OpenAmer e ne e le background.',
+          description: 'Turn e felitse ha OpenAmer e ne e le background.'
         },
         turnError: {
           label: 'Turn e hlotse',
-          description: 'Turn e felitse ka phoso.',
+          description: 'Turn e felitse ka phoso.'
         },
         backgroundDone: {
           label: 'Mosebetsi oa background o felitse',
-          description: 'Command ea terminal ea background e pheletse.',
+          description: 'Command ea terminal ea background e pheletse.'
         },
         credits: {
           label: 'Litsebiso tsa credit',
-          description: 'Tšebeliso ea credit e khomatsoe kapa e khutlile.',
-        },
+          description: 'Tšebeliso ea credit e khomatsoe kapa e khutlile.'
+        }
       },
       test: 'Romela tsebiso ea teko',
       testTitle: 'OpenAmer',
       testBody: 'Litsebiso li sebetsa.',
-      testSent: 'Teko e romelletse. Ha ho se na se hlahang, hlahloba litlhomo tsa tsebiso tsa OS ea hau le Focus/Do Not Disturb.',
+      testSent:
+        'Teko e romelletse. Ha ho se na se hlahang, hlahloba litlhomo tsa tsebiso tsa OS ea hau le Focus/Do Not Disturb.',
       testUnsupported: 'Sistimi ena ha e tšebehe litsebiso tsa tlhaho.',
       completionSoundTitle: 'Molumo oa Pheletso',
       completionSoundDesc: 'O betla ha turn ea agent e fela. Khetha ebe u e shebe here.',
-      completionSoundPreview: 'Pono pele',
+      completionSoundPreview: 'Pono pele'
     },
     sections: {
       model: 'Modela',
@@ -589,7 +628,7 @@ export const st = defineLocale({
       safety: 'Tšireletso',
       memory: 'Memori & Context',
       voice: 'Lentswe',
-      advanced: 'Tse tletseng',
+      advanced: 'Tse tletseng'
     },
     searchPlaceholder: {
       about: 'Ka OpenAmer Desktop',
@@ -597,28 +636,29 @@ export const st = defineLocale({
       gateway: 'Kopano ea Gateway...',
       keys: 'Batla likhi ea Search API...',
       mcp: 'Batla liserba tsa Search MCP...',
-      sessions: 'Batla litsela tsa bo-archive...',
+      sessions: 'Batla litsela tsa bo-archive...'
     },
     modeOptions: {
       light: {
         label: 'Leseli',
-        description: 'Libopeho tsa desktop tse khanyang',
+        description: 'Libopeho tsa desktop tse khanyang'
       },
       dark: {
         label: ' Lefifi',
-        description: 'Sebaka sa mosebetsi se sa khanyang',
+        description: 'Sebaka sa mosebetsi se sa khanyang'
       },
       system: {
         label: 'Sisteme',
-        description: 'Latela ponahalo ea OS',
-      },
+        description: 'Latela ponahalo ea OS'
+      }
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
     sessions: {
       loading: 'Ho laolla litšebeletso tse lebelletsoeng…',
       archivedTitle: 'Litšebeletso tse lebelletsoeng',
-      archivedIntro: 'Litšebeletso tse lebelletsoeng li lephale ho sidebar empa li boloka melao eohle ea tsona. Ctrl/⌘-click chat ho sidebar ho lebelletsa.',
+      archivedIntro:
+        'Litšebeletso tse lebelletsoeng li lephale ho sidebar empa li boloka melao eohle ea tsona. Ctrl/⌘-click chat ho sidebar ho lebelletsa.',
       emptyArchivedTitle: 'Ha ho lebelletsoeng',
       emptyArchivedDesc: 'Lebelletsa chat ho lephale hona.',
       unarchive: 'Tlohela lebelletso',
@@ -627,13 +667,16 @@ export const st = defineLocale({
       restored: 'E khutlisitswe',
       deleteConfirm: title => `Hlakola ka ho feletseng "${title}"? E ka se khutlisiswe.`,
       autoArchiveTitle: 'Lebelletsa boemo bo secha bo lebelletsoeng bo lefe',
-      autoArchiveDesc: "Lebelletsa boemo bo secha bo lebelletsoeng bo lefe bo e le bo se ke bo fetoheng. Litšebeletso tse lebelletsoeng ha li lebelletsoeng, 'me ha ho hlakoloa — litšebeletso tse lebelletsoeng li lefe feela.",
+      autoArchiveDesc:
+        "Lebelletsa boemo bo secha bo lebelletsoeng bo lefe bo e le bo se ke bo fetoheng. Litšebeletso tse lebelletsoeng ha li lebelletsoeng, 'me ha ho hlakoloa — litšebeletso tse lebelletsoeng li lefe feela.",
       autoArchiveDaysLabel: 'Lebelletsa ka morago',
       autoArchiveDaysUnit: 'litsone tsa ho se sebedisa',
       autoArchiveFailed: 'Ha e khone ho ntlafatsa lebelletso e lefe',
       defaultDirTitle: 'Direkthara ea prohekete ea ho lekana',
-      defaultDirDesc: 'Litšebeletso tse ncha li qala ho folder ena ha u khetha e nngwe. Hlahela ho se khetho ho sebelisa direkthara ea hau ea lehae.',
-      defaultDirUpdated: 'Tlaleho ea projeke ea default e ntlafalitsoe — qala lipotso tse ncha (Ctrl/⌘+N) ho e etsa hore e sebetsa',
+      defaultDirDesc:
+        'Litšebeletso tse ncha li qala ho folder ena ha u khetha e nngwe. Hlahela ho se khetho ho sebelisa direkthara ea hau ea lehae.',
+      defaultDirUpdated:
+        'Tlaleho ea projeke ea default e ntlafalitsoe — qala lipotso tse ncha (Ctrl/⌘+N) ho e etsa hore e sebetsa',
       defaultsTo: label => `E ikhethoa ho ${label}.`,
       change: 'Fetola',
       choose: 'Khetha',
@@ -643,8 +686,8 @@ export const st = defineLocale({
       unarchiveFailed: 'Ho khupha ha e felile',
       deleteFailed: 'Ho hlakola ha e felile',
       updateDirFailed: 'Ha e khone ho ntlafatsa tlaleho ea default',
-      clearDirFailed: 'Ha e khone ho hlakola tlaleho ea default',
-    },
+      clearDirFailed: 'Ha e khone ho hlakola tlaleho ea default'
+    }
   },
   starmap: {
     title: 'Lerata ea khopamo',
@@ -660,7 +703,8 @@ export const st = defineLocale({
     emptyTitle: 'Ha ho letho se ithutileng',
     emptyDesc: 'Ha OpenAmer a etsa mesebetsi le lithuto tsa hao, li tla hape fa kae.',
     share: 'Arolela mapa',
-    shareHint: 'Kopana khodo ho arolela mapa kapa namela e ea ho lata. E na le sebope feela, eseng mongolo oa khopamo kapa lithuto.',
+    shareHint:
+      'Kopana khodo ho arolela mapa kapa namela e ea ho lata. E na le sebope feela, eseng mongolo oa khopamo kapa lithuto.',
     shareTitle: 'Fana / ntlha mapa',
     sharePlaceholder: 'Namela khodo ea mapa…',
     copy: 'Kopana khodo ea mapa',
@@ -671,7 +715,7 @@ export const st = defineLocale({
     importedBadge: 'mapa e fano',
     resetToMine: 'Khutlela mapeng ea ka',
     subtitle: (nodes, clusters) => `${nodes} lithuto ka ${clusters} makategori`,
-    importSuccess: nodes => `Ho load-iloe map e nang le ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`,
+    importSuccess: nodes => `Ho load-iloe map e nang le ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`
   },
   agents: {
     close: 'Hlohisa li-agent',
@@ -701,7 +745,7 @@ export const st = defineLocale({
     ageDays: days => `${days} matsatsi a fetileng`,
     durationSeconds: seconds => `${seconds} metsotsoana`,
     durationMinutes: (minutes, seconds) => `${minutes} metsotso ${seconds} metsotsoana`,
-    tokens: value => `${value} ditokene`,
+    tokens: value => `${value} ditokene`
   },
   commandCenter: {
     close: 'Hlohisa seteishen sa taolo',
@@ -730,7 +774,7 @@ export const st = defineLocale({
       generatedTag: 'Hetsi',
       adoptFailed: 'Ha ho kgone ho nka pet eo.',
       toggleFailed: 'Ha ho kgone ho fetola pet.',
-      noneAvailable: 'Ha ho na le dipet — kha ea e le tlase ho e kenya.',
+      noneAvailable: 'Ha ho na le dipet — kha ea e le tlase ho e kenya.'
     },
     generatePet: {
       title: 'Hetsa pet',
@@ -754,12 +798,13 @@ export const st = defineLocale({
       remix: 'Ntsohisa',
       remixConfirmTitle: 'U ka ntsohisa bokhato bo?',
       hatchRow: (_state, done, total) => `Ho thala frame ${done} ho ${total}…`,
-      remixConfirmBody: 'Sena se hlahisa setse se secha sa drafts se sebelisa sena e le tshimoloho. Ho nka metsotso e seng kaofela.',
+      remixConfirmBody:
+        'Sena se hlahisa setse se secha sa drafts se sebelisa sena e le tshimoloho. Ho nka metsotso e seng kaofela.',
       genericError: 'Generation e hlola — leka hape kapa khetha tlhahiso.',
       referenceImageTooLarge: 'Setšoantšo sa reference se kholo haholo. Sebelisa se ka tlase ho 16 MB.',
       referenceImageInvalid: 'Ho hlola ho bala setšoantšo seo sa reference. Leka PNG, JPG, WebP, kapa GIF.',
       adopt: 'Ama',
-      startOver: 'Qala hape',
+      startOver: 'Qala hape'
     },
     startInBranch: branch => `Puisano e ncha ho ${branch}`,
     installTheme: {
@@ -772,7 +817,7 @@ export const st = defineLocale({
       install: 'Kenya',
       installing: 'Ho install-a...',
       installed: 'E install-iloe',
-      installs: count => `${count} dikenyetso`,
+      installs: count => `${count} dikenyetso`
     },
     settingsFields: 'Mafang a Settings',
     mcpServers: 'Diseribara tsa MCP',
@@ -781,49 +826,49 @@ export const st = defineLocale({
       maintenance: 'Tlhokomelo',
       sessions: 'Diseshene',
       system: 'Sistimi',
-      usage: 'Tšebeliso',
+      usage: 'Tšebeliso'
     },
     sectionDescriptions: {
       maintenance: 'Diteko tsa boemo, likopi tsa polokelo, mohlokomeli le data ya memori',
       sessions: 'Batla le ho laola diseshene',
       system: 'Boemo, dilaogo le diketso tsa sistimi',
-      usage: 'Tokene, ditjeho le tšebetso ya bokgoni ka nako',
+      usage: 'Tokene, ditjeho le tšebetso ya bokgoni ka nako'
     },
     nav: {
       newChat: {
         title: 'Seshene e ncha',
-        detail: 'Qala seshene e ncha',
+        detail: 'Qala seshene e ncha'
       },
       settings: {
         title: 'Dipeakanyo',
-        detail: 'Hlophisa OpenAmer desktopo',
+        detail: 'Hlophisa OpenAmer desktopo'
       },
       skills: {
         title: 'Bokgoni',
-        detail: 'Bokgoni, didirisiwa le disebara tsa MCP',
+        detail: 'Bokgoni, didirisiwa le disebara tsa MCP'
       },
       messaging: {
         title: 'Melaetsa',
-        detail: 'Hlophisa Telegram, Slack, Discord, le tse ding',
+        detail: 'Hlophisa Telegram, Slack, Discord, le tse ding'
       },
       artifacts: {
         title: 'Dihlahiswa',
-        detail: 'Hlahloba dihlahiswa tse hlahisitsweng',
-      },
+        detail: 'Hlahloba dihlahiswa tse hlahisitsweng'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'Phanele ya Disheshini',
-        detail: 'Batla, khomaretsa, le ho laola disheshini',
+        detail: 'Batla, khomaretsa, le ho laola disheshini'
       },
       system: {
         title: 'Phanele ya Sistimi',
-        detail: 'Boemo ba Gateway, dilogu, qala bocha/ntlafatsa',
+        detail: 'Boemo ba Gateway, dilogu, qala bocha/ntlafatsa'
       },
       usage: {
         title: 'Phanele ya Tshebediso',
-        detail: 'Token, ditjeho, le mosebetsi wa bokgoni',
-      },
+        detail: 'Token, ditjeho, le mosebetsi wa bokgoni'
+      }
     },
     providerNavigate: 'Tsamaisa',
     providerSessions: 'Disheshini',
@@ -864,7 +909,7 @@ export const st = defineLocale({
     topModels: 'Mehlala e holimo',
     noModelUsage: 'Ha ho tšebeliso ea mohlala hajoale.',
     topSkills: 'Litsebo tse holimo',
-    noSkillActivity: 'Ha ho ts\'ebetso ea bokhoni hajoale.',
+    noSkillActivity: "Ha ho ts'ebetso ea bokhoni hajoale.",
     actions: count => `${count} liketso`,
     logFile: 'Faele ea logi',
     logLevel: 'Boemo',
@@ -878,7 +923,8 @@ export const st = defineLocale({
       backup: 'Theha polokelo',
       backupDesc: 'Kopanya tlhophiso, mehopolo, bokhoni le lishene',
       debugShare: 'Arolelana debug',
-      debugShareDesc: 'Kenya tlaleho e hloekisitsweng + di-log, fumana dikgokahano tse ka arolelanoang (e itlosa ka mor\'a lihora tse 6)',
+      debugShareDesc:
+        "Kenya tlaleho e hloekisitsweng + di-log, fumana dikgokahano tse ka arolelanoang (e itlosa ka mor'a lihora tse 6)",
       debugShareRunning: 'Ho kenya tlaleho ya debug...',
       debugShareLinks: 'Arolelana dikgokahano',
       debugShareFailed: 'Ho arolelana debug ho hlolehile',
@@ -911,8 +957,8 @@ export const st = defineLocale({
       actionStarted: name => `${name} e qalile — e latela rekoto...`,
       actionFailed: name => `${name} e hlolehile ho qala`,
       running: 'E sebetsa...',
-      viewLog: 'Lena la ketelo',
-    },
+      viewLog: 'Lena la ketelo'
+    }
   },
   skills: {
     skillArchivedTitle: 'Bohebo bo bolokilwe',
@@ -924,7 +970,8 @@ export const st = defineLocale({
       connectingHubs: 'Ho hokumana le hub ya dithero...',
       connectedHubs: 'Hub tse hokumane:',
       featured: 'Dithero tse tsebangang',
-      landingHint: 'Batla hub ho lehula dithero tse neng li ka installwa ho lethatholo la semmuso, GitHub le mitheng ya sechaba.',
+      landingHint:
+        'Batla hub ho lehula dithero tse neng li ka installwa ho lethatholo la semmuso, GitHub le mitheng ya sechaba.',
       noResults: 'Ha ho na dithero tse o batlang tse fumanoeng hub.',
       installed: 'Ho installeditse',
       install: 'Installa',
@@ -941,7 +988,7 @@ export const st = defineLocale({
       trust: {
         builtin: 'moqolo o ka hare ho',
         trusted: 'o lumelletsweng',
-        community: 'sechaba',
+        community: 'sechaba'
       },
       verdictSafe: 'Sireletse',
       verdictCaution: 'Hlokomela',
@@ -952,7 +999,7 @@ export const st = defineLocale({
       noFindings: 'Ha ho na lintlha tsa polokelo.',
       updateStarted: 'Ho ntsefatsa dithero tse di installeditse...',
       actionFailed: 'Ho etsa bohebo ho ka hokotlo',
-      actionLog: 'Log ea ts\'ebetso',
+      actionLog: "Log ea ts'ebetso",
       loadFailed: 'Hub e hlophohileng ho kgutlisa',
       previewFailed: 'Ponatsha ya bohebo e hlophohileng',
       scanFailed: 'Ho scan ea polokelo ho ka hokotlo',
@@ -962,7 +1009,7 @@ export const st = defineLocale({
       scan: 'Hlahloba',
       findings: count => `${count} phumano${count === 1 ? '' : 's'}`,
       installStarted: name => `Ho install-a ${name}...`,
-      uninstallStarted: name => `Ho uninstall-a ${name}...`,
+      uninstallStarted: name => `Ho uninstall-a ${name}...`
     },
     tabSkills: 'Bokhoni',
     tabToolsets: 'Lisebelisoa',
@@ -980,7 +1027,8 @@ export const st = defineLocale({
     noDescription: 'Ha ho tlhaloso.',
     configured: 'E hlophisitsoe',
     needsKeys: 'E hloka linotlolo',
-    visionModelHint: 'Vision e sebelisa tlhophiso ea model ea thuso — model e khonang ho sebelisa litšoantšo e khethoa moo, eseng ho mofani ka mong mona.',
+    visionModelHint:
+      'Vision e sebelisa tlhophiso ea model ea thuso — model e khonang ho sebelisa litšoantšo e khethoa moo, eseng ho mofani ka mong mona.',
     visionModelLink: 'Khetha model ea pono ho Litlhophiso → Mehlala',
     skillsLoadFailed: 'Ho loda bokhoni ho hlolehile',
     toolsetsRefreshFailed: 'Ho nchafatsa li-toolset ho hlolehile',
@@ -998,7 +1046,7 @@ export const st = defineLocale({
     provenance: {
       agent: 'E ithutiloe',
       bundled: 'E hahelitsoe',
-      hub: 'Setsi',
+      hub: 'Setsi'
     },
     changesApplyNewSessions: 'Liphetoho li sebetsa ho disishini tse ncha.',
     skillUpdated: 'Bokhoni bo nchafalitsoe',
@@ -1020,7 +1068,8 @@ export const st = defineLocale({
     searchPlugins: 'Batla plugins...',
     pluginsCount: n => `${n} li-plugin`,
     pluginsEmptyTitle: 'Ha ho na plugins tse fumanehang',
-    pluginsEmptyDesc: 'Kena e le nngwe ho tsoa ho Git repository holimo — plugin tsa agent li lula li sa sebetse ho fihlela li enable-oa.',
+    pluginsEmptyDesc:
+      'Kena e le nngwe ho tsoa ho Git repository holimo — plugin tsa agent li lula li sa sebetse ho fihlela li enable-oa.',
     pluginsNoMatch: 'Ha ho na plugin e lumellanang le tlhapuo ena',
     pluginsLoadFailed: 'Ho hlola ho load-a plugins',
     pluginsInstall: 'Kenya',
@@ -1034,9 +1083,10 @@ export const st = defineLocale({
     pluginsSearchFailed: 'Tlhapuo ea GitHub e hlola',
     pluginsDiscoverAction: query => `Batla GitHub bakeng sa "${query}"`,
     pluginsDiscoverResults: (n, query) => `${n} repositore e le 'openamer-plugin' bakeng sa "${query}"`,
-    pluginsDiscoverEmpty: query => `Ha ho na letho GitHub bakeng sa "${query}" — tlhapuo e fumana feela repositories tse nang le topic ea openamer-plugin, 'me tlhapuo ea GitHub e sa netefatsoeng e na le moo e fellang. Install-a mong/repo e nepahetseng holimo.`,
+    pluginsDiscoverEmpty: query =>
+      `Ha ho na letho GitHub bakeng sa "${query}" — tlhapuo e fumana feela repositories tse nang le topic ea openamer-plugin, 'me tlhapuo ea GitHub e sa netefatsoeng e na le moo e fellang. Install-a mong/repo e nepahetseng holimo.`,
     pluginsStatusInactive: 'ha e sebetse',
-    pluginsToggleFailed: 'Ho hlola ho fetola boemo ba plugin',
+    pluginsToggleFailed: 'Ho hlola ho fetola boemo ba plugin'
   },
   webhooks: {
     fieldDescription: 'Kopo',
@@ -1060,7 +1110,7 @@ export const st = defineLocale({
       email: 'Imeile',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     done: 'Ho felile',
     fieldName: 'Lebitso',
@@ -1072,7 +1122,8 @@ export const st = defineLocale({
     hint: 'Likabelo li fetoha hang-hang ha receiver e sebetsa. Likabelo tse koatlileng li amana liketelo tse tlang.',
     empty: 'Ha ho na le likabelo tsa webhook ho sa keng.',
     disabledTitle: 'Receiver ea webhook koatliloe',
-    disabledBody: 'Webhooks ke platforma ea gateway ea tsona. Ena tsebong ho amana liketelo tse tlang tsa HTTP; likana tsa chat li hlokomela feela ha likabelo li isa Telegram, Discord, Slack, kana kana ea bang.',
+    disabledBody:
+      'Webhooks ke platforma ea gateway ea tsona. Ena tsebong ho amana liketelo tse tlang tsa HTTP; likana tsa chat li hlokomela feela ha likabelo li isa Telegram, Discord, Slack, kana kana ea bang.',
     enable: 'Ena webhooks',
     enabling: 'Ho ena...',
     enabled: (name: string) => `E lumelletsoe: "${name}"`,
@@ -1100,7 +1151,7 @@ export const st = defineLocale({
     createdSecretHint: 'Kopitsa lekunutu hona joale — le bontšoa hang feela.',
     webhookUrl: 'URL ea hokelo ya webe',
     secretOnce: 'Sephiri (se bontšoa hanngoe)',
-    createFailed: (detail: string) => `Ho hlotsoe ho theha: ${detail}`,
+    createFailed: (detail: string) => `Ho hlotsoe ho theha: ${detail}`
   },
   profiles: {
     close: 'Bitsa m profiles',
@@ -1178,7 +1229,7 @@ export const st = defineLocale({
     skills: count => `${count} ${count === 1 ? 'skill' : 'skills'}`,
     soulPlaceholder: mode => `Taelo ya sistimi / botho ba profaele ena.
 Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
-    invalidName: hint => `Lebitso le fosahetseng. ${hint}`,
+    invalidName: hint => `Lebitso le fosahetseng. ${hint}`
   },
   cron: {
     days: {
@@ -1189,11 +1240,12 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       '4': 'Labone',
       '5': 'Tlhatshe',
       '6': 'Mochao',
-      '7': 'Sònyay',
+      '7': 'Sònyay'
     },
     topOfHour: 'Ho qala hora ka nako e mong le e e hodimeng',
     newCron: 'Cron e ncha',
-    emptyDescNew: 'Rela prompt ho tsama le tefiso ea cron. OpenAmer e tla e sebetsa mme a kape liphetho koping e o khethang.',
+    emptyDescNew:
+      'Rela prompt ho tsama le tefiso ea cron. OpenAmer e tla e sebetsa mme a kape liphetho koping e o khethang.',
     emptyDescSearch: 'Leka ho batla ka kopo e phatlalalitsoeng.',
     emptyTitleNew: 'Ha ho na mesebatsi e rerilweng kahoo',
     emptyTitleSearch: 'Ha ho na khoneho',
@@ -1213,7 +1265,7 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     edit: 'Fetola cron',
     deleteTitle: 'Moma mosebatsi oa cron?',
     deleteDescPrefix: 'Sena tla tlosa',
-    deleteDescSuffix: 'ka mor\'a pele. O tla ema ho luma hang kaofela.',
+    deleteDescSuffix: "ka mor'a pele. O tla ema ho luma hang kaofela.",
     deleting: 'Ho tlakala...',
     resumed: 'Cron e tsotsoe',
     paused: 'Cron e emisitsoe',
@@ -1237,7 +1289,7 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       tab: 'Meralo',
       startFrom: 'Qala ho tloha',
       custom: 'E ikhethileng',
-      subtitle: 'Diautomation tse lokiselitsoeng',
+      subtitle: 'Diautomation tse lokiselitsoeng'
     },
     scheduleLabels: {
       'every-15-minutes': 'Metsotso e 15 e meng le e meng',
@@ -1246,26 +1298,28 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       weekdays: 'Matsatsi a beke',
       weekly: 'Ka beke',
       monthly: 'Ka khoeli',
-      hourly: 'Ka hora',
+      hourly: 'Ka hora'
     },
     scheduleHints: {
       daily: 'Letsatsi le leng le le leng ka 9:00 hoseng',
       weekdays: 'Mantaha ho fihla Labohlano ka 9:00 hoseng',
       weekly: 'Mantaha o mong le o mong ka 9:00 hoseng',
-      monthly: 'Letsatsi la pele la khoeli e \'ngoe le e \'ngoe ka 9:00 hoseng',
-      hourly: 'Qalong ea hora e \'ngoe le e \'ngoe',
+      monthly: "Letsatsi la pele la khoeli e 'ngoe le e 'ngoe ka 9:00 hoseng",
+      hourly: "Qalong ea hora e 'ngoe le e 'ngoe",
       'every-15-minutes': 'Metsotso e 15 e meng le e meng',
-      custom: 'Mokhoa oa Cron kapa puo e tlhaho',
+      custom: 'Mokhoa oa Cron kapa puo e tlhaho'
     },
     failedSave: 'Ho hlolehile ho boloka mosebetsi oa cron',
     editTitle: 'Fetola mosebetsi oa cron',
     createTitle: 'Mosebetsi o mocha oa cron',
     editDesc: 'Ntlafatsa kemiso, taelo, kapa sepheo sa ho romela. Liphetoho li tla sebetsa tsamaisong e latelang.',
-    createDesc: 'Bea kemiso ea taelo hore e tsamaee e le ka bo eona. Sebelisa mokhoa oa Cron kapa polelo e tlhaho e kang "metsotso e 15 e meng le e meng".',
+    createDesc:
+      'Bea kemiso ea taelo hore e tsamaee e le ka bo eona. Sebelisa mokhoa oa Cron kapa polelo e tlhaho e kang "metsotso e 15 e meng le e meng".',
     nameLabel: 'Lebitso',
     namePlaceholder: 'Tlhahisoleseding ea hoseng',
     promptLabel: 'Taelo',
-    promptPlaceholder: 'Etsa kakaretso ea likhoele tsa Slack tseo ke sa li balang ebe o nthomella tse 5 tse holimo ka imeile...',
+    promptPlaceholder:
+      'Etsa kakaretso ea likhoele tsa Slack tseo ke sa li balang ebe o nthomella tse 5 tse holimo ka imeile...',
     frequencyLabel: 'Makhetlo',
     deliverLabel: 'Romela ho',
     deliverNeedsHomeChannel: 'beha kanale ea lapeng pele',
@@ -1273,7 +1327,8 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     modelDefault: 'Kamehla (mohlala oa lefatše)',
     customScheduleLabel: 'Kemiso e ikhethileng',
     customPlaceholder: '0 9 * * * kapa matsatsi a beke ka 9 hoseng',
-    customHint: 'Polelo ea Cron, kapa lipoleloana tse kang "hora e \'ngoe le e \'ngoe" kapa "matsatsi a beke ka 9 hoseng".',
+    customHint:
+      'Polelo ea Cron, kapa lipoleloana tse kang "hora e \'ngoe le e \'ngoe" kapa "matsatsi a beke ka 9 hoseng".',
     optional: 'Ka boikhethelo',
     promptRequired: 'Taelo ea hlokahala.',
     promptScheduleRequired: 'Taelo le kemiso lia hlokahala.',
@@ -1283,7 +1338,7 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     createAction: 'Theha cron',
     tabs: {
       jobs: 'Mesebetsi',
-      blueprints: 'Meralo',
+      blueprints: 'Meralo'
     },
     close: 'Koala cron',
     title: 'Mesebetsi e reriloeng',
@@ -1296,14 +1351,14 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       paused: 'e emisitsoe',
       disabled: 'e koetsoe',
       error: 'phoso',
-      completed: 'e phethiloe',
+      completed: 'e phethiloe'
     },
     deliveryLabels: {
       local: 'Desktophu ena',
       email: 'Imeile',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     count: count => `${count} ${count === 1 ? 'job' : 'jobs'}`,
     dayFallback: value => `letsatsi ${value}`,
@@ -1312,7 +1367,7 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     everyDayOfWeekAt: (day, time) => `Nako e ngoe le e ngoe ea ${day} ka ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Khoeli e ngoe le e ngoe ka letsatsi ${dayOfMonth} ka ${time}`,
     everyHourAt: minute => `Hora e ngoe le e ngoe ka :${minute}`,
-    actionsFor: title => `Ditso tsa ${title}`,
+    actionsFor: title => `Ditso tsa ${title}`
   },
   artifacts: {
     refreshing: 'Ho khahlisa lihlahlela',
@@ -1346,14 +1401,14 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     refresh: 'Nchafatsa dihlahisoa',
     kindFile: 'Fayile',
     rangeOf: (start, end, total) => `${start}-${end} ea ${total}`,
-    goToPage: (itemLabel, page) => `Yiya kwa leqhe ${itemLabel} ${page}`,
+    goToPage: (itemLabel, page) => `Yiya kwa leqhe ${itemLabel} ${page}`
   },
   sidebar: {
     nav: {
       'new-session': 'Phetoho ncha',
       skills: 'Mebello',
       messaging: 'Ho isa',
-      artifacts: 'Lihlahlela',
+      artifacts: 'Lihlahlela'
     },
     searchAria: 'Ebatla litheme',
     searchPlaceholder: 'Ebatla litheme…',
@@ -1362,7 +1417,7 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     pinned: 'Etsieng',
     sessions: 'Litheme',
     cronJobs: 'Mosebatsi oa cron',
-    groupAriaGrouped: 'Bonts\'a letheme',
+    groupAriaGrouped: "Bonts'a letheme",
     row: {
       copyId: 'Kopi ID',
       export: 'Eksporta',
@@ -1394,14 +1449,14 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       actionsFor: title => `Diketso tsa ${title}`,
       handoffOrigin: platform => `Ho fetisitsoe ho tsoa ho ${platform}`,
       ownedByProfile: profile => `Profaele: ${profile}`,
-      untitledChat: id => `Puisano ${id}`,
+      untitledChat: id => `Puisano ${id}`
     },
     dateDivider: {
       today: 'Kajelo lehono',
       yesterday: 'Kajelo',
       thisWeek: 'Kajelo beke ena',
       lastWeek: 'Beke e fetile',
-      thisMonth: 'Kajelo kgwedi ena',
+      thisMonth: 'Kajelo kgwedi ena'
     },
     groupAriaUngrouped: 'Hlophisa sessions ka workspace',
     showProjects: 'Bontsha projects',
@@ -1441,8 +1496,10 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       copyPath: 'Kopela tsela',
       removeFromSidebar: 'Fihla sidebar',
       createFailed: 'Sa kgone ho tlhophisa projeke',
-      staleBackend: 'Nolofatsa OpenAmer backend ho tlhophisa projeke — backend ea hao e khutlile ho feta app ena ea desktop (Lakatse → Ntlafatso → Backend).',
-      deleteConfirm: 'Lenyana ena e felisa projeke e bolokileng ho OpenAmer. Lifaele, git repos, le worktrees li tla Sala le tsona.',
+      staleBackend:
+        'Nolofatsa OpenAmer backend ho tlhophisa projeke — backend ea hao e khutlile ho feta app ena ea desktop (Lakatse → Ntlafatso → Backend).',
+      deleteConfirm:
+        'Lenyana ena e felisa projeke e bolokileng ho OpenAmer. Lifaele, git repos, le worktrees li tla Sala le tsona.',
       startWork: 'Worktree e ncha',
       newWorktreeTitle: 'Worktree e ncha',
       newWorktreeDesc: 'Lakela lebitsa la branch ya worktree ena.',
@@ -1462,8 +1519,10 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       noBranches: 'Fela branch',
       removeWorktree: 'Tlosa worktree',
       removeWorktreeFailed: 'Sa kgone ho tlosa worktree (liphetoho tse sa bolokang?)',
-      removeWorktreeConfirm: 'Tlosa e ka git (e felisa directory ya worktree; branch e tla Sala), kapa fela fihla lane ho sidebar e sa tlosa worktree.',
-      removeWorktreeDirty: 'Worktree ena e na le liphetoho tse sa bolokang. Tlosa ka matla (e felisa liphetoho tseo), kapa fela fihla lane e sa tlosa worktree.',
+      removeWorktreeConfirm:
+        'Tlosa e ka git (e felisa directory ya worktree; branch e tla Sala), kapa fela fihla lane ho sidebar e sa tlosa worktree.',
+      removeWorktreeDirty:
+        'Worktree ena e na le liphetoho tse sa bolokang. Tlosa ka matla (e felisa liphetoho tseo), kapa fela fihla lane e sa tlosa worktree.',
       forceRemove: 'Tlosa ka matla',
       back: 'Projeke kaofela',
       namePlaceholder: 'mohl.: Skunkworks',
@@ -1472,14 +1531,14 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       branchOff: () => ({ after: '', before: 'branch off ' }),
       enter: label => `Bula ${label}`,
       reorder: label => `Hloha ${label}`,
-      toggle: label => `Togola sesione tsa ${label}`,
+      toggle: label => `Togola sesione tsa ${label}`
     },
     loading: 'Lala…',
     loadMore: 'Lakela more',
     noMatch: query => `Ha ho na sesione e hlophang “${query}”.`,
     newSessionIn: label => `Sesione ncha ka ${label}`,
     showMoreIn: (count, label) => `Bontsha ${count} e nngwe ka ${label}`,
-    loadCount: step => `Kopanya ${step} e nngwe`,
+    loadCount: step => `Kopanya ${step} e nngwe`
   },
   composer: {
     queueStuckTitle: 'Otheka o neng a ema ha o romalwe',
@@ -1509,18 +1568,18 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       codeReview: {
         label: 'Tlhophlo ea kodo',
         description: 'Hlola phetoho ea haale ka lintho tse phetolotse, maqolo a hlokotse, le lite tse neng tsa bola.',
-        text: 'Ka kopo hloa ena ka lintho tse ngangisang, tse phetolotse, le tse neng tsa bola.',
+        text: 'Ka kopo hloa ena ka lintho tse ngangisang, tse phetolotse, le tse neng tsa bola.'
       },
       implementationPlan: {
         label: 'Plan ya ntlha',
         description: 'Tlhama mokhoa pele u ka amang kobo hore phetoho e lula e focused.',
-        text: 'Ka kopo etsa plan ya ntlha ya ntlha pele u ka fetola kobo.',
+        text: 'Ka kopo etsa plan ya ntlha ya ntlha pele u ka fetola kobo.'
       },
       explainThis: {
         label: 'Hlalosa ena',
-        description: 'Fata ka botlalo kobo e khethileng e sebetsa \'me u link lifaile tsa bohlokoa.',
-        text: 'Ka kopo hlalosa kahoo ena e sebetsa \'me u nto lifaile tsa bohlokoa.',
-      },
+        description: "Fata ka botlalo kobo e khethileng e sebetsa 'me u link lifaile tsa bohlokoa.",
+        text: "Ka kopo hlalosa kahoo ena e sebetsa 'me u nto lifaile tsa bohlokoa."
+      }
     },
     message: 'Molaetsa',
     placeholderStarting: 'O qala OpenAmer...',
@@ -1538,7 +1597,7 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     listening: 'E tloaelo',
     muteMic: 'Koala moikopotso',
     unmuteMic: 'Ntsha moikopotso',
-    stopListening: 'Ema ho tloaela \'me o romelle',
+    stopListening: "Ema ho tloaela 'me o romelle",
     stopShort: 'Ema',
     endConversation: 'Fella kakareng ya mophato',
     endShort: 'Qetella',
@@ -1560,7 +1619,7 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       '/resume': 'tsoela kereke e fetileng',
       '/details': 'laola boikarabelo ba transcript',
       '/copy': 'kopi e khethileng kapa mola oa moradi oa hoqetela',
-      '/quit': 'Fihla OpenAmer',
+      '/quit': 'Fihla OpenAmer'
     },
     hotkeyDescs: {
       'composer.mention': 'bonya lifaele, liphoofolo, li-URL, git',
@@ -1570,10 +1629,10 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       'composer.sendQueued': 'romella turn e latelang e oelang',
       'keybinds.openPanel': 'likhetho tsohle tsa khutlo',
       'composer.cancel': 'koala popover · cancel run',
-      'composer.history': 'pota popover / history',
+      'composer.history': 'pota popover / history'
     },
     attachUrlTitle: 'Kopanya URL',
-    attachUrlDesc: 'OpenAmer o tla e fumana leqephe \'me o le kenyeng sebaka sa lehlo la hao.',
+    attachUrlDesc: "OpenAmer o tla e fumana leqephe 'me o le kenyeng sebaka sa lehlo la hao.",
     urlPlaceholder: 'https://example.com/post',
     urlHintPre: 'Kenyetsa URL e felletseng, mohl.',
     attach: 'Lakanya',
@@ -1592,27 +1651,27 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     newSessionPlaceholders: [
       'Re haha eng?',
       'Fa OpenAmer mosebetsi',
-      "U nahana ka eng?",
+      'U nahana ka eng?',
       'Hlalosa seo u se hlokang',
       'Re sebetsa eng?',
       'Botsa eng kapa eng',
-      'Qala ka sepheo',
+      'Qala ka sepheo'
     ],
     followUpPlaceholders: [
       'Romela molaetsa o latelang',
       'Eketsa tlhaloso e eketsehileng',
       'Ntlafatsa kopo',
-      "Ke eng e latelang?",
+      'Ke eng e latelang?',
       'Tsoela pele',
       'E sutumelle pele',
-      'Lokisa kapa tsoela pele',
+      'Lokisa kapa tsoela pele'
     ],
     queued: count => `${count} E emetse`,
     queuedPaused: count => `${count} E emetse — e emisitsoe`,
     attachments: count => `${count} sephutheloana${count === 1 ? '' : 's'}`,
     previewLabel: label => `Ponelopele ${label}`,
     couldNotPreview: label => `Ha ho khonehe ho sheba pele ${label}`,
-    removeAttachment: label => `Tlosa ${label}`,
+    removeAttachment: label => `Tlosa ${label}`
   },
   statusStack: {
     agents: 'Linto',
@@ -1635,8 +1694,8 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       viewAsList: 'Bona ka list',
       revert: 'Hlakola',
       revertAll: 'Hlakola kaofela',
-      revertConfirm: 'Tlosa dipheto tsa file ena \'me u e napele khoutong e kileng e akhiloeng? Ke sa kgonehe.',
-      revertAllConfirm: 'Tlosa dipheto kaofela \'me u napele ditfile khoutong e kileng e akhiloeng? Ke sa kgonehe.',
+      revertConfirm: "Tlosa dipheto tsa file ena 'me u e napele khoutong e kileng e akhiloeng? Ke sa kgonehe.",
+      revertAllConfirm: "Tlosa dipheto kaofela 'me u napele ditfile khoutong e kileng e akhiloeng? Ke sa kgonehe.",
       staged: 'E lakileng',
       noChanges: 'Ha na dipheto',
       notRepo: 'Haese ke git repository',
@@ -1645,15 +1704,16 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       scopeBranch: 'Lethaga',
       scopeLastTurn: 'Turn ya bofelo',
       commit: 'Komitisa',
-      commitAndPush: 'Komitisa \'me u romela',
+      commitAndPush: "Komitisa 'me u romela",
       commitPlaceholder: 'Molaetsa (⌘↵ ho komita)',
       generateCommitMessage: 'Hlahisa molaetsa wa komita',
       stopGenerating: 'Yekela ho hlahisa',
       createPr: 'Etsa PR',
       openPr: 'Bula PR',
-      ghMissing: 'Kenya GitHub CLI (gh) \'me u kene ho bula li-PR',
+      ghMissing: "Kenya GitHub CLI (gh) 'me u kene ho bula li-PR",
       agentShip: 'Kopa OpenAmer ho bula PR',
-      agentShipPrompt: 'Hlahloba liphetoho tsa hajoale, li commit ka molaetsa o hlakileng oa conventional-commit, sututsa lekala, ebe u bula pull request.',
+      agentShipPrompt:
+        'Hlahloba liphetoho tsa hajoale, li commit ka molaetsa o hlakileng oa conventional-commit, sututsa lekala, ebe u bula pull request.',
       newBranch: 'Lekala le lecha',
       worktrees: 'Li-worktree',
       changed: count => `${count} e fetohile`,
@@ -1661,12 +1721,12 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       behind: count => `${count} morao`,
       branchOffFrom: base => `Lekala le lecha ho tloha ${base}`,
       switchTo: branch => `Fetela ho ${branch}`,
-      switchFailed: branch => `Akakwazi ho fetolela ho ${branch}`,
+      switchFailed: branch => `Akakwazi ho fetolela ho ${branch}`
     },
     background: count => `${count} Semelo`,
     subagents: count => `${count} Moemeli wa tlase${count === 1 ? '' : 's'}`,
     todos: (done, total) => `Mesebetsi ${done}/${total}`,
-    exit: code => `tsoa ${code}`,
+    exit: code => `tsoa ${code}`
   },
   zones: {
     showHeader: 'Bontša kholo',
@@ -1674,7 +1734,8 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     minimize: 'Nyenyefatsa',
     restore: 'Khahlisa',
     closeRunningTitle: 'Koala tafole e sebetsang?',
-    closeRunningBody: 'Thotelo ena e ntse e sebetsa (kapa e emetse ka haeo hao). Koala tafole e ka fihla — thotelo e boloka tsobotso ya hae \'me e ka qalisoa hape ho bohloko.',
+    closeRunningBody:
+      "Thotelo ena e ntse e sebetsa (kapa e emetse ka haeo hao). Koala tafole e ka fihla — thotelo e boloka tsobotso ya hae 'me e ka qalisoa hape ho bohloko.",
     closeRunningConfirm: 'Koala tafole',
     closeOthers: 'Koala tse ding',
     closeToRight: 'Koala ho ea ka ho ja ka moro',
@@ -1686,7 +1747,7 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     dirRight: 'ho ea ka moro',
     pluginDisabledBody: 'E-enable boe ba e etsa ka Seting → Plugin ho lula pane e ka hape.',
     editTitle: 'Mothwalemoho',
-    editHint: 'Khetha mothwalemoho, kapa uhula lipane lipakeng tse ling. Klikha ka ho e letsoa ka ntl\'a ho arolahano.',
+    editHint: "Khetha mothwalemoho, kapa uhula lipane lipakeng tse ling. Klikha ka ho e letsoa ka ntl'a ho arolahano.",
     reset: 'Khahlisa',
     templates: 'Lipotokelo',
     custom: 'Tla tlhabo',
@@ -1701,7 +1762,8 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     templateGrid: 'Gridi',
     templatePriority: 'Bophelo',
     saveApply: 'Boloka & seba',
-    notExpressible: 'mokotulo oo o entlhang (pinwheel) — ha o sa ka sepelwaka ka ho arolahano tse tse khahlolaneng kwa ntle sa ho ja',
+    notExpressible:
+      'mokotulo oo o entlhang (pinwheel) — ha o sa ka sepelwaka ka ho arolahano tse tse khahlolaneng kwa ntle sa ho ja',
     split: dir => `Arola ${dir}`,
     move: dir => `Kutisa ${dir}`,
     pluginDisabled: pluginId => `Plugin "${pluginId}" e khutlile`,
@@ -1711,7 +1773,7 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     mergeZones: count => `Kopanya libaka tse ${count}`,
     customZoneName: count => `Sebaka se ikhethileng sa ${count}`,
     layoutNamePlaceholder: fallback => `Lebitso la moralo (${fallback})`,
-    zoneCount: count => `Libaka tse ${count}`,
+    zoneCount: count => `Libaka tse ${count}`
   },
   assistant: {
     thread: {
@@ -1742,11 +1804,12 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       goForward: 'Eala hodima',
       sendEdited: 'Romela mesehleng e fetolotsoeng',
       attachingFile: 'Ho khomishana...',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       today: time => `Kajeno, ${time}`,
-      yesterday: time => `Maobane, ${time}`,
+      yesterday: time => `Maobane, ${time}`
     },
     approval: {
       gatewayDisconnected: 'OpenAmer gateway ha e se a ngangisana',
@@ -1760,7 +1823,8 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       reject: 'Hana',
       alwaysTitle: 'Lumello kamehla taelo ena?',
       alwaysAllow: 'Lumello ka metloha',
-      alwaysDescription: pattern => `Sena se eketsa paterone ea “${pattern}” lenaneng la hau la tumello la ka ho sa feleng (~/.openamer/config.yaml). OpenAmer e ke ke ea hlola e botsa bakeng sa litaelo tse kang tsena — sesheneng sena kapa ho se seng se tlang.`,
+      alwaysDescription: pattern =>
+        `Sena se eketsa paterone ea “${pattern}” lenaneng la hau la tumello la ka ho sa feleng (~/.openamer/config.yaml). OpenAmer e ke ke ea hlola e botsa bakeng sa litaelo tse kang tsena — sesheneng sena kapa ho se seng se tlang.`
     },
     clarify: {
       notReady: 'Kopo ea ho hlopholetsa ha e itse e lokile',
@@ -1774,7 +1838,7 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       continueLabel: 'Tsoela',
       lateAnswerTip: 'Lala answer ka follow-up',
       lateAnswerHint: 'Prompt ha e sa letle, khetha option ya lala',
-      lateAnswer: (question, choice) => `Mabapi le: "${question}" — karabo ea ka: ${choice}`,
+      lateAnswer: (question, choice) => `Mabapi le: "${question}" — karabo ea ka: ${choice}`
     },
     tool: {
       actions: {
@@ -1788,123 +1852,123 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
         opened: 'E bula',
         opening: 'E bula',
         failedToOpen: 'E ka sa bula',
-        searched: 'E batla',
+        searched: 'E batla'
       },
       prefixes: {
         browser: 'Sebetsi sa leboko',
-        web: 'Inthanete',
+        web: 'Inthanete'
       },
       titles: {
         browser_click: {
           done: 'E khile wa phatla',
           pending: 'O phatla',
-          pendingAction: 'E phatlheng',
+          pendingAction: 'E phatlheng'
         },
         browser_fill: {
           done: 'E tlatsile leqepha',
           pending: 'E tlatsang leqepha',
-          pendingAction: 'E tlatsang',
+          pendingAction: 'E tlatsang'
         },
         browser_navigate: {
           done: 'E buleile',
           pending: 'E buleheng',
-          pendingAction: 'E buleheng',
+          pendingAction: 'E buleheng'
         },
         browser_snapshot: {
           done: 'E tsamaisile snapshot',
           pending: 'E tsamaisang snapshot',
-          pendingAction: 'E tsamaisang',
+          pendingAction: 'E tsamaisang'
         },
         browser_take_screenshot: {
           done: 'E tsamaisile screenshot',
           pending: 'E tsamaisang screenshot',
-          pendingAction: 'E tsamaisang',
+          pendingAction: 'E tsamaisang'
         },
         browser_type: {
           done: 'E ngile ka page',
           pending: 'E ngolang ka page',
-          pendingAction: 'E ngolang',
+          pendingAction: 'E ngolang'
         },
         clarify: {
           done: 'E botsile potlako',
           pending: 'E botsang potlako',
-          pendingAction: 'E botsang',
+          pendingAction: 'E botsang'
         },
         cronjob: {
           done: 'Mosebetsi wa cron',
           pending: 'E rerelang cron job',
-          pendingAction: 'E rerelang',
+          pendingAction: 'E rerelang'
         },
         edit_file: {
           done: 'E lokile file',
           pending: 'E lokolang file',
-          pendingAction: 'E lokolang',
+          pendingAction: 'E lokolang'
         },
         execute_code: {
           done: 'E khile moralo',
           pending: 'Ho ngola',
-          pendingAction: 'Ho ngola',
+          pendingAction: 'Ho ngola'
         },
         image_generate: {
           done: 'E hlahisile setshwantshwa',
           pending: 'E hlahisang setshwantshwa',
-          pendingAction: 'E hlahisang',
+          pendingAction: 'E hlahisang'
         },
         list_files: {
           done: 'Lifae tse lihloletseng',
           pending: 'Koahla lifae',
-          pendingAction: 'Koahla',
+          pendingAction: 'Koahla'
         },
         patch: {
           done: 'Faele e phetotsweng',
           pending: 'Koahla phetotso ya faele',
-          pendingAction: 'Phetotso',
+          pendingAction: 'Phetotso'
         },
         read_file: {
           done: 'Bala faele',
           pending: 'Koahla bala faele',
-          pendingAction: 'Koahla',
+          pendingAction: 'Koahla'
         },
         search_files: {
           done: 'Lifae tse batlileng',
           pending: 'Koahla lifae tse batlileng',
-          pendingAction: 'Koahla',
+          pendingAction: 'Koahla'
         },
         session_search_recall: {
           done: 'Batsa history ya session',
           pending: 'Koahla batsa history ya session',
-          pendingAction: 'Koahla',
+          pendingAction: 'Koahla'
         },
         terminal: {
           done: 'O eketseng command',
           pending: 'Koahla eketsa command',
-          pendingAction: 'Koahla',
+          pendingAction: 'Koahla'
         },
         todo: {
           done: 'Ditodo tse phetotsweng',
           pending: 'Koahla phetotso ya ditodo',
-          pendingAction: 'Koahla phetotso',
+          pendingAction: 'Koahla phetotso'
         },
         vision_analyze: {
           done: 'Seswantsho se analisitse',
           pending: 'Koahla analisi ya seswantsho',
-          pendingAction: 'Koahla analisi',
+          pendingAction: 'Koahla analisi'
         },
         web_extract: {
           done: 'Bala wepeji',
           pending: 'Koahla bala wepeji',
-          pendingAction: 'Koahla',
+          pendingAction: 'Koahla'
         },
         web_search: {
           done: 'Batsa web',
           pending: 'Koahla batsa web',
-          pendingAction: 'Koahla',
+          pendingAction: 'Koahla'
         },
         write_file: {
           done: 'Faele e phetotsweng',
           pending: 'Koahla phetotso ya faele',
-          pendingAction: 'Koahla phetotso',
-        },
+          pendingAction: 'Koahla phetotso'
+        }
       },
       code: 'Khode',
       copyCode: 'Kopio khode',
@@ -1934,9 +1998,9 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `E sebetsa ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `E sebetsa ${action.toLowerCase()}`,
-      },
-    },
+        runningTool: action => `E sebetsa ${action.toLowerCase()}`
+      }
+    }
   },
   rightSidebar: {
     emptyTitle: 'Fula',
@@ -1972,7 +2036,7 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     changeCwdTitle: 'Fetola directory ea mosebetsi',
     folderTip: cwd => `${cwd} — Tlanya ho fetola foldara`,
     couldNotPreview: path => `Ha ho khoneha ho sheba ${path}`,
-    unreadableBody: error => `Ha ho khoneha ho bala foldara ena (${error}).`,
+    unreadableBody: error => `Ha ho khoneha ho bala foldara ena (${error}).`
   },
   preview: {
     tab: 'Tlhokomelo',
@@ -2001,7 +2065,8 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     editing: 'Ho fola',
     unsavedChanges: 'Litsobo tse sa bolokang',
     diskChangedTitle: 'Lifaile e fetohotse ka disk',
-    diskChangedBody: 'Lifaile ena e fetohile mantsiboea a se ka ua e bula. U e qaule ka mofuta wa hao, kapa u latlhele litsobo tsa hao mme u e khutlisetse?',
+    diskChangedBody:
+      'Lifaile ena e fetohile mantsiboea a se ka ua e bula. U e qaule ka mofuta wa hao, kapa u latlhele litsobo tsa hao mme u e khutlisetse?',
     overwrite: 'Hlakola',
     discardReload: 'Hlaola le reload',
     console: {
@@ -2022,7 +2087,7 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       sentTitle: 'Romelitse ho chat',
       messages: count => `${count} mesebetsi ya console`,
       selected: count => `${count} e khethiloe`,
-      sentMessage: count => `${count} log entr${count === 1 ? 'y' : 'ies'} e ile ea eketsoa mo composer`,
+      sentMessage: count => `${count} log entr${count === 1 ? 'y' : 'ies'} e ile ea eketsoa mo composer`
     },
     web: {
       appFailedToBoot: 'App ya preview e kgone ho boot',
@@ -2049,20 +2114,21 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       unreachableDescription: 'Preview page e ka sa fihlewe',
       lookingRestart: taskId => `OpenAmer e batla server ea ho sheba ho qala hape (${taskId})`,
       startRestartFailed: message => `Ha ho khoneha ho qala ho qala hape ha server: ${message}`,
-      finishedRestarting: message => `OpenAmer e qetile ho qala hape server ea ho sheba${message ? `: ${message}` : ''}`,
+      finishedRestarting: message =>
+        `OpenAmer e qetile ho qala hape server ea ho sheba${message ? `: ${message}` : ''}`,
       failedRestarting: message => `Ho qala hape ha server ho hlolehile: ${message}`,
       fileChanged: url => `Faele e fetohile, ho load-a hape ho sheba: ${url}`,
       filesChanged: (count, url) => `${count} lintse tsa faele, preview e reloadwa: ${url}`,
       watchFailed: message => `Ha ho khoneha ho beha leihlo faeleng ea ho sheba: ${message}`,
       loadFailedConsole: (code, message) => `Load e hlolehile${code ? ` (${code})` : ''}: ${message}`,
       openTarget: url => `Bula ${url}`,
-      fallbackTitle: 'Pono pele',
+      fallbackTitle: 'Pono pele'
     },
     closeTab: label => `Koala ${label}`,
     binaryBody: label => `Ho sheba ${label} ho ka bontša taba e ke keng ea baloa.`,
     largeBody: (label, size) => `${label} ke ${size}. OpenAmer e tla bontša feela 512 KB ea pele.`,
     noInlineBody: mimeType => `${mimeType || 'This file type'} e ntse e ka hokeloa e le moelelo.`,
-    saveFailed: message => `Ha ho khoneha ho boloka: ${message}`,
+    saveFailed: message => `Ha ho khoneha ho boloka: ${message}`
   },
   desktop: {
     yoloToggleFailed: 'Ha ho kgone ho fetola YOLO',
@@ -2074,7 +2140,8 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     editFailed: 'Ho edita ho lokane',
     resumeFailed: 'Ho tsoela ho lokane',
     resumeStrandedTitle: 'Ha ho kgone ho loading seshene ena',
-    resumeStrandedBody: 'Khoneko e sebetsaneng le seshene ena e lokane, mme liteko tsa ho itsoela lia tlohela. Etsahetsa hore gateway e sebetsa, e phele o le phehe.',
+    resumeStrandedBody:
+      'Khoneko e sebetsaneng le seshene ena e lokane, mme liteko tsa ho itsoela lia tlohela. Etsahetsa hore gateway e sebetsa, e phele o le phehe.',
     resumeRetry: 'Leka',
     nothingToBranch: 'Ha ho letho le ho arola',
     branchNeedsChat: 'Qala kapa o tsoele chatbot pele o arola.',
@@ -2112,7 +2179,7 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       timedOut: 'Ho le bile nako ho ema gateway. E se o ntse e matha `openamer gateway`?',
       success: platform => `E fetiselitswe ho ${platform}. Tswela pele mona neng kapa neng.`,
       systemNote: platform => `↻ E fetiselitswe ho ${platform} — tswela pele mona neng kapa neng.`,
-      failed: error => `Ho fetisetsa ho hlolehile: ${error}`,
+      failed: error => `Ho fetisetsa ho hlolehile: ${error}`
     },
     audioReadFailed: 'Ha a kgone ho bala audio e bolokilweng',
     sessionUnavailable: 'Session e haile',
@@ -2127,35 +2194,36 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     skillCommandsAvailable: count => ` ${count} litaelo tsa tsebo li teng.`,
     warningLine: message => `temoso: ${message}`,
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} bakeng sa seshene ena`,
-    profileStatus: current => `Profaele: ${current}. Sebelisa /profile <name> kapa khetho ea "Seshene e ncha" ho qala puisano profaeleng e 'ngoe.`,
+    profileStatus: current =>
+      `Profaele: ${current}. Sebelisa /profile <name> kapa khetho ea "Seshene e ncha" ho qala puisano profaeleng e 'ngoe.`,
     noProfileNamed: (target, available) => `Ha ho profaele e bitsoang "${target}". E teng: ${available}`,
     newChatsProfile: name => `Meqoqo e mecha e tla sebelisa profaele ${name}.`,
     branchTitle: n => `Mokwalo wa pele: Lekala #${n}`,
-    clipboard: 'Boto ya ho kopitsa',
+    clipboard: 'Boto ya ho kopitsa'
   },
   errors: {
     genericFailure: 'Ha ho na le ntho e sa lokeng',
     boundaryTitle: 'Ho senyeha haholo tsebang',
     boundaryDesc: 'Ponong ho ka hlaha hore e sa loka. Dipalekano tsa hao le litso tsa hao li sireletse.',
     reloadWindow: 'Khetha window',
-    openLogs: 'Bula lipeelo',
+    openLogs: 'Bula lipeelo'
   },
   ui: {
     search: {
-      clear: 'Hlakola batlo',
+      clear: 'Hlakola batlo'
     },
     pagination: {
       label: 'Lifaele tse ngata',
       previous: 'Pele',
       previousAria: 'Eya faele e fetileng',
       next: 'E latelang',
-      nextAria: 'Eya faele e latelang',
+      nextAria: 'Eya faele e latelang'
     },
     sidebar: {
       title: 'Mohlakare',
       description: 'E bontša mohlakare wa selefouna.',
-      toggle: 'Lula mohlakare',
-    },
+      toggle: 'Lula mohlakare'
+    }
   },
   install: {
     probeError: 'Ile ya khonehla ho fihla gate ya OpenAmer.',
@@ -2177,8 +2245,10 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     failedTitle: 'Installation e kile ya kgaotsa.',
     settingUpTitle: 'Ho rala OpenAmer Agent',
     finishingTitle: 'E qetella',
-    failedDesc: 'Ke e mong ea mehla ea install e ile ya kgaotsa. Ka Windows, seno ke ka etsahala ha OpenAmer CLI kapa desktop instance e mong e sebetse. Ema OpenAmer instance e ngeng, ebe o leke. Hlokomela lintlha tlasa kapa desktop log bakeng sa khalefihlo e felile.',
-    activeDesc: 'Ke kakaretso ya nako e le nngwe. OpenAmer installer e tla tsamaisa dependencies e la hao mophato. Ho qala ho tlang, ke tla skip step ena.',
+    failedDesc:
+      'Ke e mong ea mehla ea install e ile ya kgaotsa. Ka Windows, seno ke ka etsahala ha OpenAmer CLI kapa desktop instance e mong e sebetse. Ema OpenAmer instance e ngeng, ebe o leke. Hlokomela lintlha tlasa kapa desktop log bakeng sa khalefihlo e felile.',
+    activeDesc:
+      'Ke kakaretso ya nako e le nngwe. OpenAmer installer e tla tsamaisa dependencies e la hao mophato. Ho qala ho tlang, ke tla skip step ena.',
     fetchingManifest: 'E ntshetsa manifest ea installer...',
     error: 'Phoso',
     hideOutput: 'Fihla phello ea installer',
@@ -2195,7 +2265,7 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       running: 'E ikatisa',
       succeeded: 'Fetotse',
       skipped: 'E skipile',
-      failed: 'E ile',
+      failed: 'E ile'
     },
     oneTimeTitle: 'OpenAmer e hloka install ya once',
     installCommand: 'Command ya install',
@@ -2204,7 +2274,8 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     installTo: 'E install ho',
     retryAfterRun: 'Ke runile yona -- retry',
     setupChoiceTitle: 'Tlisa OpenAmer Desktop',
-    setupChoiceDesc: 'Hokela app ena ho OpenAmer gateway eo u e runang, kapa install OpenAmer ka local ho computer ena.',
+    setupChoiceDesc:
+      'Hokela app ena ho OpenAmer gateway eo u e runang, kapa install OpenAmer ka local ho computer ena.',
     connectExistingTitle: 'Hokela OpenAmer e existing',
     connectExistingShort: 'Hokela eo e existing',
     connectExistingDesc: 'Use remote backend le token ya session kapa browser sign-in. Local install e ka e start.',
@@ -2216,14 +2287,15 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     remoteUrlDesc: 'Use base URL ya OpenAmer gateway, including https:// ha e remote.',
     remoteUrlPlaceholder: 'https://gateway.example.com/openamer',
     probing: 'E detecta gateway authentication...',
-    unsupportedDesc: platform => `Ho kenyaetsoa ea ho qala ea pele ha ho fumaneha ho ${platform}. Bula Terminal mme o runise command e ka tlase, ebe o qala kopo ena hape. Ho qalelo tse latelang tse tla tleta ntle le kopo ena.`,
+    unsupportedDesc: platform =>
+      `Ho kenyaetsoa ea ho qala ea pele ha ho fumaneha ho ${platform}. Bula Terminal mme o runise command e ka tlase, ebe o qala kopo ena hape. Ho qalelo tse latelang tse tla tleta ntle le kopo ena.`,
     remoteUrlTitle: 'URL ea Gateway',
     authNeedsOauth: provider => `Ngena ka ${provider} pele o leka gateway ena.`,
     signInWith: provider => `Ngena ka ${provider}`,
     testSucceeded: (baseUrl, version) => `E hlomotsoe ho ${baseUrl}${version ? ` (${version})` : ''}.`,
     progress: (completed, total) => `${completed} ho ${total} mehato e phethiloe`,
     currentStage: stage => ` -- hajoale: ${stage}`,
-    lines: count => `${count} mola${count === 1 ? '' : 's'}`,
+    lines: count => `${count} mola${count === 1 ? '' : 's'}`
   },
   onboarding: {
     headerTitle: 'Ha re u rale OpenAmer Agent',
@@ -2243,28 +2315,29 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     apiKeyOptions: {
       fireworks: {
         short: 'API ya modela e tobane',
-        description: 'Kgokelo ea modela tse Fireworks AI',
+        description: 'Kgokelo ea modela tse Fireworks AI'
       },
       openrouter: {
         short: 'Kgolo e le nngwe, modela le bang',
-        description: 'E amang modela makholokho ka kgolo e le nngwe. Khetho e kgwele',
+        description: 'E amang modela makholokho ka kgolo e le nngwe. Khetho e kgwele'
       },
       openai: {
         short: 'Modela tsa GPT-class',
-        description: 'Kgokelo ea modela tse OpenAI',
+        description: 'Kgokelo ea modela tse OpenAI'
       },
       gemini: {
         short: 'Modela tsa Gemini',
-        description: 'Kgokelo ea modela tse Google Gemini',
+        description: 'Kgokelo ea modela tse Google Gemini'
       },
       xai: {
         short: 'Modela tsa Grok',
-        description: 'Kgokelo ea modela tse xAI Grok',
+        description: 'Kgokelo ea modela tse xAI Grok'
       },
       local: {
         short: 'I-hostile ka nna',
-        description: 'Ntsho OpenAmer ho endpoint ea local kapa self-hosted OpenAI-compatible (vLLM, llama.cpp, Ollama, etc).',
-      },
+        description:
+          'Ntsho OpenAmer ho endpoint ea local kapa self-hosted OpenAI-compatible (vLLM, llama.cpp, Ollama, etc).'
+      }
     },
     backToSignIn: 'Boela ho tsena',
     getKey: 'Fumana kgolo',
@@ -2277,7 +2350,7 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     flowSubtitles: {
       pkce: 'E bula browser ea hao ho tsena, ebe e tsoela here',
       device_code: 'E bula page ea verification browser ea hao — OpenAmer e kopile ka bonolo',
-      external: 'Tsena once terminal ea hao, ebe u boe chat',
+      external: 'Tsena once terminal ea hao, ebe u boe chat'
     },
     signInFailed: 'Tsena e sa kgone. Leka hape.',
     pickDifferentProvider: 'Khetha mofani o mong',
@@ -2296,8 +2369,10 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     connectedPicking: provider => `${provider} e hokahane. Ho khetha modela oa kamehla...`,
     signInWith: provider => `Kena ka ${provider}`,
     openedBrowser: provider => `Re butse ${provider} sebatling sa hau.`,
-    autoBrowser: provider => `Re butse ${provider} sebatling sa hau. Lumella OpenAmer moo 'me u tla hokahanngoa ka boiketsetso — ha ho letho le lokelang ho kopitsoa kapa ho khomareloa.`,
-    externalPending: provider => `${provider} e kena ka CLI ea eona. Matha taelo ena terminaleng, ebe u khutla u khetha "Ke kene":`,
+    autoBrowser: provider =>
+      `Re butse ${provider} sebatling sa hau. Lumella OpenAmer moo 'me u tla hokahanngoa ka boiketsetso — ha ho letho le lokelang ho kopitsoa kapa ho khomareloa.`,
+    externalPending: provider =>
+      `${provider} e kena ka CLI ea eona. Matha taelo ena terminaleng, ebe u khutla u khetha "Ke kene":`,
     deviceCodeOpened: provider => `Re butse ${provider} sebatling sa hau. Kenya khoutu ena moo:`,
     defaultModel: 'Modela ea kamehla',
     freeTier: 'Boemo ba mahala',
@@ -2306,12 +2381,14 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     price: (input, output) => `${input} ho kena / ${output} ho tsoa ka Mtok`,
     change: 'Fetola',
     startChatting: 'Qala',
-    docs: provider => `${provider} litokomane`,
+    docs: provider => `${provider} litokomane`
   },
   updates: {
     done: 'Fetotse',
-    applyingBody: 'OpenAmer fetotse e nka sebaka sa lone fensetere ebe e qala OpenAmer ka ikhethelo ha e fetotse. Ka khotso, osa qale OpenAmer uena ha u e ntse u e fetotse.',
-    applyingBodyBackend: 'Morero o ka khotso o be o fetotse, o qala ka ikhethelo. OpenAmer e qala ka ikhethelo ha e fetotse.',
+    applyingBody:
+      'OpenAmer fetotse e nka sebaka sa lone fensetere ebe e qala OpenAmer ka ikhethelo ha e fetotse. Ka khotso, osa qale OpenAmer uena ha u e ntse u e fetotse.',
+    applyingBodyBackend:
+      'Morero o ka khotso o be o fetotse, o qala ka ikhethelo. OpenAmer e qala ka ikhethelo ha e fetotse.',
     applyingClose: 'Fensetere ena e tla koalo ha e fetotse, ebe OpenAmer e qala ka ikhethelo.',
     errorTitle: 'Fetotse e sa fetotse',
     errorBody: 'Ha ho tshwanelo — letho le sa lebile. O ka leka hano.',
@@ -2322,11 +2399,12 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       restarting: 'Morero o qala ka ikhethelo ho loada fetotse…',
       notAvailable: 'Fetotse e ha e available bakeng sa morero ona.',
       failed: 'Fetotse ya morero e ile.',
-      noReturn: 'Morero o sa ka khotso online. Fetotse e kanna e sa fetotse — nka morero host.',
+      noReturn: 'Morero o sa ka khotso online. Fetotse e kanna e sa fetotse — nka morero host.'
     },
     appErrors: {
-      updateLocked: 'Fetotse e kanyetso: OpenAmer fensetere e mang kapa terminal e running openamer e hola install. E koalo ebe u leke.',
-      updateFailed: 'Fetotse e sa fetotse. Ha ho tshwanelo — letho le sa lebile. O ka leka hano.',
+      updateLocked:
+        'Fetotse e kanyetso: OpenAmer fensetere e mang kapa terminal e running openamer e hola install. E koalo ebe u leke.',
+      updateFailed: 'Fetotse e sa fetotse. Ha ho tshwanelo — letho le sa lebile. O ka leka hano.'
     },
     stages: {
       idle: 'Ho itokisetsa…',
@@ -2340,14 +2418,14 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       done: 'Nchafatso e felile',
       manual: 'Nchafatsa ho tsoa terminal ea hau',
       guiSkew: 'Nchafatsa sesebelisoa sa desktop',
-      error: 'Nchafatso e emisitsoe',
+      error: 'Nchafatso e emisitsoe'
     },
     checking: 'Ho batla linchafatso…',
     checkFailedTitle: 'Ha hoa khonahala ho hlahloba linchafatso',
     tryAgain: 'Leka hape',
     notAvailableTitle: 'Nchafatso ha e fumanehe',
     unsupportedMessage: 'Mofuta ona oa OpenAmer ha o khone ho itlhafatsa ka hare ho sesebelisoa.',
-    connectionRetry: 'Hlahloba khokahano ea hau \'me u leke hape.',
+    connectionRetry: "Hlahloba khokahano ea hau 'me u leke hape.",
     latestBody: 'U sebelisa mofuta oa morao-rao.',
     latestBodyBackend: 'Backend e sebelisa mofuta oa morao-rao.',
     allSetTitle: 'U lokile',
@@ -2355,17 +2433,20 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     availableBody: 'Mofuta o mocha oa OpenAmer o loketse ho kenngoa.',
     availableTitleBackend: 'Nchafatso ea backend e fumaneha',
     availableBodyBackend: 'Mofuta o mocha oa backend ea OpenAmer e hokahileng o loketse ho kenngoa.',
-    availableBodyNoChangelog: 'Mofuta o mocha o lokile. Lintlha tsa tokollo ha li fumanehe bakeng sa mofuta ona oa ho kenya.',
+    availableBodyNoChangelog:
+      'Mofuta o mocha o lokile. Lintlha tsa tokollo ha li fumanehe bakeng sa mofuta ona oa ho kenya.',
     updateNow: 'Nchafatsa hona joale',
     maybeLater: 'Mohlomong hamorao',
     manualTitle: 'Nchafatsa ho tsoa terminal ea hau',
-    manualBody: 'U kentse OpenAmer ho tsoa mola oa taelo, kahoo linchafatso li sebetsa moo hape. Khomaretsa sena terminal ea hau:',
+    manualBody:
+      'U kentse OpenAmer ho tsoa mola oa taelo, kahoo linchafatso li sebetsa moo hape. Khomaretsa sena terminal ea hau:',
     manualPickedUp: 'OpenAmer e tla fumana mofuta o mocha ha u e qala hape.',
     moreChanges: count => `+ ${count} phetoho e nngwe e${count === 1 ? '' : 's'} e kaholositsoe.`,
     guiSkewTitle: 'Ntlafatsa kopo ea desktop',
-    guiSkewBody: 'Backend e ntlafatsitsoe, empa kopo ena ea desktop ha e chane. Ntlafatsa kapa u khole kopo ea OpenAmer ea desktop (AppImage / .deb / .rpm ea hao) ho e lumelana.',
+    guiSkewBody:
+      'Backend e ntlafatsitsoe, empa kopo ena ea desktop ha e chane. Ntlafatsa kapa u khole kopo ea OpenAmer ea desktop (AppImage / .deb / .rpm ea hao) ho e lumelana.',
     copy: 'Kopisha',
-    copied: 'E kopisitsoe',
+    copied: 'E kopisitsoe'
   },
   shell: {
     statusbar: {
@@ -2389,13 +2470,13 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
           subagent_definitions: 'Tlhaloso ea litho tse nnyane',
           system_prompt: 'Kopo ea system',
           tool_definitions: 'Tlhaloso ea lisebelisoa',
-          mcp: 'MCP',
+          mcp: 'MCP'
         },
         empty: 'Gao na data ea kontekst',
         loading: 'E loadeloe tlhahlobo...',
         title: 'Tšebeliso ea Kontekst',
         percentFull: percent => `${percent}% e tletse`,
-        tokenSummary: (used, max) => `${used} / ${max} ditokene`,
+        tokenSummary: (used, max) => `${used} / ${max} ditokene`
       },
       openContextUsage: 'Bula tlhahlobo ea tšebeliso ea kontekst',
       session: 'Kopano',
@@ -2441,7 +2522,7 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       cron: 'Lenaneo la nako',
       webhooks: 'Dihokelo tsa inthanete',
       modelTitle: (provider, model) => `Mofuta · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
     },
     windowControls: 'Litaolo tsa fensetere',
     paneControls: 'Litaolo tsa phane',
@@ -2451,7 +2532,7 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       noModels: 'Ha ho mefuta e fumanoeng',
       editModels: 'Fetola Mefuta…',
       refreshModels: 'Nchafatsa Mefuta',
-      fast: 'Potlako',
+      fast: 'Potlako'
     },
     modelOptions: {
       noOptions: 'Ha ho likhetho bakeng sa mofuta ona',
@@ -2467,7 +2548,7 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       max: 'Ho fetisisa',
       ultra: 'Ho feta tsohle',
       updateFailed: 'Ntlafatso ea khetho ea mofuta e hlolehile',
-      fastFailed: 'Ntlafatso ea mokhoa o potlakileng e hlolehile',
+      fastFailed: 'Ntlafatso ea mokhoa o potlakileng e hlolehile'
     },
     gatewayMenu: {
       gateway: 'Kgoro',
@@ -2482,7 +2563,7 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       connection: label => `Khutlisano: ${label}`,
       recentActivity: 'Mesebetsi e mecha',
       viewAllLogs: 'Bona loge tsohle →',
-      messagingPlatforms: 'Mafokeng a mesebetsi',
+      messagingPlatforms: 'Mafokeng a mesebetsi'
     },
     approvalMode: {
       title: 'Mokhoa wa tumello',
@@ -2490,21 +2571,22 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       manual: 'Ka letsoho',
       manualDescription: 'Botsa pele ho etsaetse tse hlokomang tumello',
       smart: 'Bohlale',
-      smartDescription: 'Hlahlojoa litso tse ka boholo \'me botsa ha ho hlokomang',
+      smartDescription: "Hlahlojoa litso tse ka boholo 'me botsa ha ho hlokomang",
       off: 'Tsoha',
-      offDescription: 'Sebetsa ntle le lipotso tsa tumello',
-    },
+      offDescription: 'Sebetsa ntle le lipotso tsa tumello'
+    }
   },
   prompts: {
     gatewayDisconnected: 'OpenAmer gateway e sa khone ho hokela',
     sudoSendFailed: 'Sa khotsoa password ea sudo',
     secretSendFailed: 'Sa khotsoa siri',
     sudoTitle: 'Password ea Administrator',
-    sudoDesc: 'OpenAmer o hloka password ea hao ea sudo ho etsa command ea tokelo. E sentsoa feela ho agent ea hao ea lebaka.',
+    sudoDesc:
+      'OpenAmer o hloka password ea hao ea sudo ho etsa command ea tokelo. E sentsoa feela ho agent ea hao ea lebaka.',
     sudoPlaceholder: 'password ea sudo',
     secretTitle: 'Siri e hlokahala',
     secretDesc: 'OpenAmer o hloka bohloko ba ho tsoela.',
-    secretPlaceholder: 'Bohloko ba lekana',
+    secretPlaceholder: 'Bohloko ba lekana'
   },
   fileMenu: {
     revealFileManager: 'Bula foldara e nang le eona',
@@ -2519,7 +2601,7 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     pathCopied: 'Tsela e kopisitsoe',
     revealFinder: 'Hlaletsa ha Finder',
     revealExplorer: 'Hlaletsa ha File Explorer',
-    deleteTitle: name => `Tlala ${name}?`,
+    deleteTitle: name => `Tlala ${name}?`
   },
   boot: {
     ready: 'OpenAmer Desktop e se e loketse',
@@ -2528,168 +2610,172 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       loadingSettings: 'Ho latha litlhophiso tsa OpenAmer',
       loadingSessions: 'Ho latha diseshene tsa morao tjena',
       startingDesktopConnection: 'Ho qala khokahano ea desktop',
-      startingOpenAmerDesktop: 'Ho qala OpenAmer Desktop…',
+      startingOpenAmerDesktop: 'Ho qala OpenAmer Desktop…'
     },
     errors: {
-      backgroundExited: 'Ts\'ebetso ea morao ea OpenAmer e tsoile.',
-      backgroundExitedDuringStartup: 'Ts\'ebetso ea morao ea OpenAmer e tsoile nakong ea ho qala.',
+      backgroundExited: "Ts'ebetso ea morao ea OpenAmer e tsoile.",
+      backgroundExitedDuringStartup: "Ts'ebetso ea morao ea OpenAmer e tsoile nakong ea ho qala.",
       backendStopped: 'Backend e emisitsoe',
       desktopBootFailed: 'Ho qala desktop ho hlotsoe',
       gatewayConnectionLost: 'Khokahano le gateway e lahlehile',
       gatewaySignInRequired: 'Ho hlokahala ho kena ho gateway',
-      ipcBridgeUnavailable: 'Borokho ba IPC ba desktop ha bo fumanehe.',
+      ipcBridgeUnavailable: 'Borokho ba IPC ba desktop ha bo fumanehe.'
     },
     failure: {
       title: 'OpenAmer e hlotsoe ho qala',
-      description: 'Gateway ea morao ha e ka ea hlaha. Leka e \'ngoe ea mehato ea ho hlaphoheloa e ka tlase. Ha ho letho mona le hlakolang lipuisano kapa litlhophiso tsa hau.',
+      description:
+        "Gateway ea morao ha e ka ea hlaha. Leka e 'ngoe ea mehato ea ho hlaphoheloa e ka tlase. Ha ho letho mona le hlakolang lipuisano kapa litlhophiso tsa hau.",
       remoteTitle: 'Ho hlokahala ho kena ho gateway e hole',
-      remoteDescription: 'Seshene sa hau sa gateway e hole se felile. Kena hape ho hokela. Ha ho letho mona le hlakolang lipuisano kapa litlhophiso tsa hau.',
+      remoteDescription:
+        'Seshene sa hau sa gateway e hole se felile. Kena hape ho hokela. Ha ho letho mona le hlakolang lipuisano kapa litlhophiso tsa hau.',
       retry: 'Leka hape',
       repairInstall: 'Lokisa ho instola',
       useLocalGateway: 'Sebelisa gateway ea lehae',
       gatewaySettings: 'Litlhophiso tsa gateway',
       back: 'Morao',
       openLogs: 'Bula lirekoto',
-      repairHint: 'Ho lokisa ho boela ho tsamaisa installer mme ho ka nka metsotso e \'maloa mochining o mocha.',
+      repairHint: "Ho lokisa ho boela ho tsamaisa installer mme ho ka nka metsotso e 'maloa mochining o mocha.",
       signOutAndSignIn: 'Tsoa & kena',
-      remoteFailureHint: 'Hlahloba URL ea gateway le ho kena tlas\'a Litlhophiso tsa gateway, kapa fetolela ho gateway ea lehae.',
+      remoteFailureHint:
+        "Hlahloba URL ea gateway le ho kena tlas'a Litlhophiso tsa gateway, kapa fetolela ho gateway ea lehae.",
       hideRecentLogs: 'Pata lirekoto tsa morao tjena',
       showRecentLogs: 'Bontsha lirekoto tsa morao tjena',
       signedInTitle: 'U kene',
       signedInMessage: 'Ho hokela hape ho gateway e hole…',
-      remoteSignInHint: signInLabel => `Ho tsoa seso ea browser ea remote e bolokileng, e lateloe e bula ${signInLabel}. Sebenzisa gateway ea hae ho fetola backend e tleng paketseng.`,
+      remoteSignInHint: signInLabel =>
+        `Ho tsoa seso ea browser ea remote e bolokileng, e lateloe e bula ${signInLabel}. Sebenzisa gateway ea hae ho fetola backend e tleng paketseng.`,
       signInIncompleteTitle: 'Ho tsena ho sa fihlile',
       signInIncompleteMessage: 'Fenseter ea ho tsena e koetse pele ho netefatsa ho qetile.',
       signInFailed: 'Ho tsena ho lokile',
       signInToRemoteGateway: 'Tsena gateway ea remote',
       signInWithProvider: provider => `Tsena ${provider}`,
-      identityProvider: 'mofutsi wa hao wa khalekane',
+      identityProvider: 'mofutsi wa hao wa khalekane'
     },
-    desktopBootFailedWithMessage: message => `Ho qala desktop ho lokile: ${message}`,
+    desktopBootFailedWithMessage: message => `Ho qala desktop ho lokile: ${message}`
   },
   messaging: {
     fieldCopy: {
       DISCORD_BOT_TOKEN: {
         help: 'Theha sesebelisoa ho Discord Developer Portal, kenya bot, ebe u khomaretsa token ea eona.',
-        label: 'Tokene ea bot',
+        label: 'Tokene ea bot'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'Li-ID tsa basebelisi ba Discord tse lumelletsoeng',
-        help: 'E khothalletsoa. Li-ID tsa basebelisi ba Discord tse arotsoeng ka khoma.',
+        help: 'E khothalletsoa. Li-ID tsa basebelisi ba Discord tse arotsoeng ka khoma.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Setaele sa karabo',
-        help: 'ea pele, tsohle, kapa tima.',
+        help: 'ea pele, tsohle, kapa tima.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Lumella basebelisi bohle ba Discord',
-        help: 'Ntlafatso feela. Ha e le true, mang kapa mang a ka DM bot ntle le lenane la tumello.',
+        help: 'Ntlafatso feela. Ha e le true, mang kapa mang a ka DM bot ntle le lenane la tumello.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'ID ea kanale ea lehae',
-        help: 'Kanale eo bot e romelang melaetsa e ikemetseng ho eona (tlhahiso ea cron, likhopotso).',
+        help: 'Kanale eo bot e romelang melaetsa e ikemetseng ho eona (tlhahiso ea cron, likhopotso).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Lebitso la kanale ea lehae',
-        help: 'Lebitso la pontšo la kanale ea lehae ho logs le tlhahisong ea boemo.',
+        help: 'Lebitso la pontšo la kanale ea lehae ho logs le tlhahisong ea boemo.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Lumella basebelisi bohle ba iMessage',
-        help: 'Ha e le true, tlola lenane la tumello la BlueBubbles.',
+        help: 'Ha e le true, tlola lenane la tumello la BlueBubbles.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Lumella basebelisi bohle ba Mattermost',
+        label: 'Lumella basebelisi bohle ba Mattermost'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Kanale ea lehae',
+        label: 'Kanale ea lehae'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Lumella basebelisi bohle ba QQ',
+        label: 'Lumella basebelisi bohle ba QQ'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'Kanale ea lehae ea QQ',
-        help: 'Kanale kapa sehlopha sa kamehla bakeng sa phano ea cron.',
+        help: 'Kanale kapa sehlopha sa kamehla bakeng sa phano ea cron.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'Lebitso la kanale ea lehae ea QQ',
+        label: 'Lebitso la kanale ea lehae ea QQ'
       },
       SLACK_BOT_TOKEN: {
         label: 'Token ea bot ea Slack',
         help: 'Sebelisa token ea bot ho tsoa ho OAuth & Permissions kamora ho kenya app ea hau ea Slack.',
-        placeholder: 'Khomaretsa token ea bot ea Slack',
+        placeholder: 'Khomaretsa token ea bot ea Slack'
       },
       SLACK_APP_TOKEN: {
         label: 'Token ea app ea Slack',
         help: 'Sebelisa token ea boemo la app e hlokahalang bakeng sa Socket Mode.',
-        placeholder: 'Khomaretsa token ea app ea Slack',
+        placeholder: 'Khomaretsa token ea app ea Slack'
       },
       SLACK_ALLOWED_USERS: {
         label: 'Li-ID tsa basebelisi ba Slack tse lumelletsoeng',
-        help: 'E khothalletsoa. Li-ID tsa basebelisi ba Slack tse arotsoeng ka khoma.',
+        help: 'E khothalletsoa. Li-ID tsa basebelisi ba Slack tse arotsoeng ka khoma.'
       },
       MATTERMOST_URL: {
         label: 'URL ea seva',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Token ea bot',
+        label: 'Token ea bot'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'Li-ID tsa basebelisi tse lumelletsoeng',
-        help: 'E khothalletsoa. Li-ID tsa basebelisi ba Mattermost tse arotsoeng ka khoma.',
+        help: 'E khothalletsoa. Li-ID tsa basebelisi ba Mattermost tse arotsoeng ka khoma.'
       },
       MATRIX_HOMESERVER: {
         label: 'URL ea seva ea lehae',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Token ea phihlello',
+        label: 'Token ea phihlello'
       },
       MATRIX_USER_ID: {
         label: 'ID ea mosebelisi oa bot',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'Li-ID tsa basebelisi ba Matrix tse lumelletsoeng',
-        help: 'E khothalletsoa. Li-ID tsa basebelisi tse arotsoeng ka khoma ka sebopeho sa @user:server.',
+        help: 'E khothalletsoa. Li-ID tsa basebelisi tse arotsoeng ka khoma ka sebopeho sa @user:server.'
       },
       SIGNAL_HTTP_URL: {
         label: 'URL ea borokho ba Signal',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'URL ya bridge ea signal-cli REST e sebetsang.',
+        help: 'URL ya bridge ea signal-cli REST e sebetsang.'
       },
       TELEGRAM_BOT_TOKEN: {
         label: 'Tokene ea bot',
         help: 'Theha bot le @BotFather, ebe u beha tokene eo e u fang eona.',
-        placeholder: 'Beha tokene ea bot ea Telegram',
+        placeholder: 'Beha tokene ea bot ea Telegram'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'Li-ID tsa basebelisi ba Telegram tse lumelletsoeng',
-        help: 'E khothalletsoa. Li-ID tsa linomoro tse arohanngoe ka dikoma tse tsoang ho @userinfobot. Ntle le sena, mang kapa mang a ka romela bot ea hau molaetsa o tobileng.',
+        help: 'E khothalletsoa. Li-ID tsa linomoro tse arohanngoe ka dikoma tse tsoang ho @userinfobot. Ntle le sena, mang kapa mang a ka romela bot ea hau molaetsa o tobileng.'
       },
       TELEGRAM_PROXY: {
         label: 'URL ea proxy',
-        help: 'E hlokahala feela ho marang-rang ao Telegram e thibetsoeng ho \'ona.',
+        help: "E hlokahala feela ho marang-rang ao Telegram e thibetsoeng ho 'ona."
       },
       SIGNAL_ACCOUNT: {
         label: 'Nomoro ea telefono',
-        help: 'Nomoro e ngolisitseng le bridge ea signal-cli ea hao.',
+        help: 'Nomoro e ngolisitseng le bridge ea signal-cli ea hao.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Babeli ba Signal ba lumelletsoeng',
-        help: 'Keletsoa. Linotlolo tsa Signal tse arohetseng ka comma.',
+        help: 'Keletsoa. Linotlolo tsa Signal tse arohetseng ka comma.'
       },
       WHATSAPP_ENABLED: {
         label: 'Ena bridge ea WhatsApp',
-        help: 'E bewa ka kotlo e tlase. E tlohe feela haeba u tseba hore o e hlokomela.',
+        help: 'E bewa ka kotlo e tlase. E tlohe feela haeba u tseba hore o e hlokomela.'
       },
       WHATSAPP_MODE: {
-        label: 'Mokhoa wa bridge',
+        label: 'Mokhoa wa bridge'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Babeli ba WhatsApp ba lumelletsoeng',
-        help: 'Keletsoa. Linomoro tsa telefono kapa linotlolo tsa WhatsApp tse arohetseng ka comma.',
-      },
+        help: 'Keletsoa. Linomoro tsa telefono kapa linotlolo tsa WhatsApp tse arohetseng ka comma.'
+      }
     },
     loading: 'E ntse e jara lithala tsa melaetsa...',
     loadFailed: 'Lithala tsa melaetsa li hlotsoe ho jara',
@@ -2702,7 +2788,7 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       not_configured: 'E hloka ho setoa',
       pending_restart: 'Ho hlokahala ho qala bocha',
       retrying: 'E ntse e leka hape',
-      startup_failed: 'Ho qala ho hlotsoe',
+      startup_failed: 'Ho qala ho hlotsoe'
     },
     unknown: 'Ha e tsejoe',
     hintPendingRestart: 'Qala heke bocha ho tloha bareng ea boemo ho sebelisa phetoho ena.',
@@ -2714,7 +2800,8 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     openSetupGuide: 'Bula tataiso ea ho seta',
     required: 'Ea hlokahala',
     recommended: 'E khothalletsoa',
-    noTokenNeeded: 'Sethala sena ha se hloke tokene mona. Sebelisa tataiso ea ho seta e ka holimo, ebe u e bulela ka tlase.',
+    noTokenNeeded:
+      'Sethala sena ha se hloke tokene mona. Sebelisa tataiso ea ho seta e ka holimo, ebe u e bulela ka tlase.',
     enabled: 'E bulehile',
     disabled: 'E koetsoe',
     unsavedChanges: 'Liphetoho tse sa bolokiloeng',
@@ -2723,8 +2810,8 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     saved: 'E bolokiloe',
     replaceValue: 'Nkela boleng ba hajoale sebaka',
     openDocs: 'Bula litokomane',
-    restartToApply: 'Phetoho ena e tla sebetsa ka mor\'a ho qala heke bocha.',
-    restartToReconnect: 'Boitsebiso bo bocha bo tla sebetsa ka mor\'a ho qala heke bocha.',
+    restartToApply: "Phetoho ena e tla sebetsa ka mor'a ho qala heke bocha.",
+    restartToReconnect: "Boitsebiso bo bocha bo tla sebetsa ka mor'a ho qala heke bocha.",
     search: 'Batla mesebetsi...',
     advanced: count => `E phahameng (${count})`,
     clearField: key => `Hlohloletsa ${key}`,
@@ -2738,8 +2825,7 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     failedUpdate: name => `Ho hlotse ho ntlafatsa ${name}`,
     failedSave: name => `Ho hlotse ho boloka ${name}`,
     failedClear: key => `Ho hlotse ho hlohloletsa ${key}`,
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   common: {
     apply: 'Sebenzisa',
@@ -2780,7 +2866,7 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     update: 'Nchafatsa',
     tryHint: term => `Leka “${term}”`,
     on: 'Ho vula',
-    off: 'Ho koala',
+    off: 'Ho koala'
   },
   notifications: {
     region: 'Litsebiso',
@@ -2793,21 +2879,23 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     copyDetail: 'Kopeta litlotso',
     copyDetailFailed: 'Ha ho khone ho kopeta litlotso ea notification',
     backendOutOfDateTitle: 'Backend e ka ea khale',
-    backendOutOfDateMessage: 'Backend ea OpenAmer ea hao e ka ea khale ho feta mofolo wa desktop oo mme e ka \'me ntle ha ho sebetsa hantle. Ntlatsa ho ba lehloko.',
+    backendOutOfDateMessage:
+      "Backend ea OpenAmer ea hao e ka ea khale ho feta mofolo wa desktop oo mme e ka 'me ntle ha ho sebetsa hantle. Ntlatsa ho ba lehloko.",
     installMethodUnsupportedTitle: 'Mokhoa o tshehetsed oa ho instaloa',
     updateOpenAmer: 'Ntlatsa OpenAmer',
     updateReadyTitle: 'Ntlatsa e loketse',
     updateReadyMessage: count => `Phetoho e ntjha e ${count}${count === 1 ? '' : 's'} e teng.`,
-    seeWhatsNew: "Bona tse ncha",
+    seeWhatsNew: 'Bona tse ncha',
     errors: {
       elevenLabsNeedsKey: 'ElevenLabs STT e hloka ELEVENLABS_API_KEY.',
       elevenLabsRejectedKey: 'ElevenLabs e latile sena ya API (401).',
       gatewayAuthFailed: 'Ho netefatsa gateway ho lokile — hloola API_SERVER_KEY ea hao.',
-      methodNotAllowed: 'Sistimi ya morao ya khomphutha e hanne kopo eo (405 Mokgwa ha o Dumellwe). Leka ho qala OpenAmer ya khomphutha hape.',
+      methodNotAllowed:
+        'Sistimi ya morao ya khomphutha e hanne kopo eo (405 Mokgwa ha o Dumellwe). Leka ho qala OpenAmer ya khomphutha hape.',
       microphonePermission: 'Tumello ya maekrofono e hannwe.',
       openaiRejectedApiKey: 'OpenAI e hanne senotlolo sa API.',
       openaiRejectedApiKeyWithStatus: status => `OpenAI e hanne senotlolo sa API (${status} invalid_api_key).`,
-      openaiTtsNeedsKey: 'TTS ea OpenAI e hloka VOICE_TOOLS_OPENAI_KEY kapa OPENAI_API_KEY.',
+      openaiTtsNeedsKey: 'TTS ea OpenAI e hloka VOICE_TOOLS_OPENAI_KEY kapa OPENAI_API_KEY.'
     },
     voice: {
       configureSpeechToText: 'Hlophisa phetolelo ea puo ho mongolo ho sebelisa mokhoa oa lentsoe.',
@@ -2818,7 +2906,7 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       microphoneInUse: 'Maekerofounu e se e sebelisoa ke sesebelisoa se seng.',
       microphonePermissionDenied: 'Tumello ea maekerofounu e hanetsoe.',
       microphoneStartFailed: 'Ha ho khonehe ho qala ho rekota ka maekerofounu.',
-      microphoneUnsupported: 'Tikoloho ena ea ts\'ebetso ha e tšehetse ho rekota ka maekerofounu.',
+      microphoneUnsupported: "Tikoloho ena ea ts'ebetso ha e tšehetse ho rekota ka maekerofounu.",
       noMicrophone: 'Ha ho maekerofounu e fumanoeng.',
       noSpeechDetected: 'Ha ho puo e fumanoeng',
       playbackFailed: 'Ho bapala lentsoe ho hlolehile',
@@ -2826,7 +2914,7 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       transcriptionFailed: 'Ho fetolela lentsoe ho mongolo ho hlolehile',
       transcriptionUnavailable: 'Ho fetolela lentsoe ho mongolo ha ho so fumanehe.',
       tryRecordingAgain: 'Leka ho rekota hape.',
-      unavailable: 'Lentsoe ha le fumanehe',
+      unavailable: 'Lentsoe ha le fumanehe'
     },
     native: {
       approvalTitle: 'Ho hlokahala tumello',
@@ -2839,19 +2927,20 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       turnErrorTitle: 'Potoloho e hlolehile',
       backgroundDoneTitle: 'Mosebetsi oa ka morao o phethiloe',
       backgroundFailedTitle: 'Mosebetsi oa ka morao o hlolehile',
-      creditsTitle: 'Mekitlane',
-    },
+      creditsTitle: 'Mekitlane'
+    }
   },
   remoteDisplayBanner: {
-    message: reason => `Ho hlahisa litšoantšo ka lenaneo ho sebetsa — ho fumanoe skrine se hole (${reason}). Potlakiso ea GPU e koetsoe ho thibela ho panya ha skrine.`,
+    message: reason =>
+      `Ho hlahisa litšoantšo ka lenaneo ho sebetsa — ho fumanoe skrine se hole (${reason}). Potlakiso ea GPU e koetsoe ho thibela ho panya ha skrine.`
   },
   billingBlock: {
     titleOpenamer: 'Mekitlane ea OpenAmer e felile',
     titleProvider: provider => `Mekitlane e felile — ${provider}`,
-    fallbackMessage: 'Mekitlane ea ak\'haonte ea hau e felile. Kenya mekitlane ho tsoela pele.',
+    fallbackMessage: "Mekitlane ea ak'haonte ea hau e felile. Kenya mekitlane ho tsoela pele.",
     openBilling: 'Bula litefiso',
     addCredits: 'Kenya mekitlane',
-    dismiss: 'Koala',
+    dismiss: 'Koala'
   },
   titlebar: {
     hideSidebar: 'Pata phanele e ka thoko',
@@ -2871,7 +2960,7 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     layoutEditorTitle: 'Mohlophisi oa moralo — tobetsa ka ⌘ ho seta moralo bocha',
     minimize: 'Nyenyetsa',
     maximize: 'Hololetsa',
-    closeWindow: 'Koala',
+    closeWindow: 'Koala'
   },
   keybinds: {
     title: 'Likhutšoane tsa khiboto',
@@ -2888,7 +2977,7 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       profiles: 'Diprofaele',
       session: 'Seboka',
       navigation: 'Ho tsamaya',
-      view: 'Ponahalo',
+      view: 'Ponahalo'
     },
     actions: {
       'keybinds.openPanel': 'Bula dikgaoletso tsa khiboto',
@@ -2967,8 +3056,8 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
       'composer.slash': 'Lenane la litaelo tsa slash',
       'composer.help': 'Thuso e potlakileng',
       'composer.history': 'Potoloha fensetere e hlahellang / nalane',
-      'composer.cancel': 'Koala fensetere e hlahellang · hlakola tšebetso',
-    },
+      'composer.cancel': 'Koala fensetere e hlahellang · hlakola tšebetso'
+    }
   },
   language: {
     label: 'Puo',
@@ -2977,7 +3066,7 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     saveError: 'Ho ntlafatsa puo ho hlolehile',
     switchTo: 'Fetola puo',
     searchPlaceholder: 'Batla lipuo…',
-    noResults: 'Ha ho lipuo tse fumanoeng',
+    noResults: 'Ha ho lipuo tse fumanoeng'
   },
   modelPicker: {
     title: 'Fetola modela',
@@ -2993,13 +3082,13 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     free: 'Mahala',
     freeTier: 'Boemo ba mahala',
     priceTitle: 'Theko ea ho kena / ho tsoa ka milione ea litokeni',
-    wasPrice: 'e ne e le',
+    wasPrice: 'e ne e le'
   },
   modelVisibility: {
     title: 'Mehlala',
     search: 'Batla mehlala',
     noAuthenticatedProviders: 'Ha ho bafani ba netefalitsoeng.',
-    addProvider: 'Eketsa mofani…',
+    addProvider: 'Eketsa mofani…'
   },
   menu: {
     file: 'Faele',
@@ -3023,7 +3112,7 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     theme: 'Themo',
     themeLight: 'Leseli',
     themeDark: ' Lefifi',
-    themeSystem: 'Sistimi',
+    themeSystem: 'Sistimi'
   },
   intro: {
     personas: {
@@ -3033,15 +3122,15 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
           'Re aha eng kajeno?',
           'Qala kae kapa kae.',
           'Sebaka sa hao sa mosebetsi, taelo e le nngwe feela.',
-          'Re lokile ha o lokile.',
+          'Re lokile ha o lokile.'
         ],
         bodies: [
           'Buaa kamehlo, kopea phoso, kapa mmehlise ka polankeng. Nka bala khode, sebetsa lisebeliso, mme u thusa ho isa pele.',
           'Hlosa mosebetsi ka mantlhao a hao. Nka lisebeliso tse nepileng, hlosa morato oa ka, mme ntlhanye pele ho lintho tse kotsing.',
           'Behisa tsela ya faele, traceback, kapa maqolo a mang. Nka tloha, ke rata mehato e latelang, mme ntlhame hore lintho li khutšetseha.',
           'Ebatlha polankeng, fetola lifaele, tsena liteko, bula PRs. Mpolella sepheo mme nka hlama likarolo tse hlokomela.',
-          'Ngola mosebetsi, potso, kapa khae. Nka hopola seshene, ngaka lihokahoko tsa ka, mme ema ho botsa ha ho sa tshepileng.',
-        ],
+          'Ngola mosebetsi, potso, kapa khae. Nka hopola seshene, ngaka lihokahoko tsa ka, mme ema ho botsa ha ho sa tshepileng.'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3049,31 +3138,25 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
           '*hela* loketeng ho bala khode, nya',
           'mrrp! seshene e ncha e butsoe',
           'mosebetsi o phahametseng, mofana o khutšetsehileng',
-          'nyaaa~ openamer e beha',
+          'nyaaa~ openamer e beha'
         ],
         bodies: [
           'kopea faele, tshame bug, kapa nka polankeng. Nka tlola teko tse horehohang mme tleave diffs tse hantle, nyan~',
           'hlosa mosebetsi. Nka lokisa, tsena, mme nka phuromela PR ea hao. Tlhama kelello - nka tlaola li-import tse sa sebetseng!',
-          'Mphe pakane \'me ke e latele setsing sa khoutu. Ke bala, ke fetola, ke tsamaisa - kaofela ka mohatla o sisinyang.',
+          "Mphe pakane 'me ke e latele setsing sa khoutu. Ke bala, ke fetola, ke tsamaisa - kaofela ka mohatla o sisinyang.",
           'Kenya phoso kapa leano. Ke lokisa diphoso joalo ka ha ke tsoma: ka khutso, ka botlalo, ka ho taboha ka nako e nngwe.',
-          'Bolela feela, \'me ke tla bala lifaele tsa hao, ke tsamaisa liteko tsa hao, \'me ke phuthehe lekaleng la hao ka khomiti e hloekileng.',
-        ],
+          "Bolela feela, 'me ke tla bala lifaele tsa hao, ke tsamaisa liteko tsa hao, 'me ke phuthehe lekaleng la hao ka khomiti e hloekileng."
+        ]
       },
       concise: {
-        headlines: [
-          'Ke lokile.',
-          'Ke emetse ho kenya.',
-          'Eya.',
-          'Ke emetse.',
-          'Mohato wa hao.',
-        ],
+        headlines: ['Ke lokile.', 'Ke emetse ho kenya.', 'Eya.', 'Ke emetse.', 'Mohato wa hao.'],
         bodies: [
           'Hlalosa mosebetsi. Ke tla o etsa.',
           'Kenya khoutu, diphoso, kapa pakane. Dikarabo tse kgutshwane, dipheto tse potlakileng.',
           'Botsa. Ke tla bala lifaele, ke tsamaisa liteko, ke romela dipatjhe. Ntle le dithako.',
           'Mola o le mong o lekane. Ke tla atolosa ha ho hlokahala feela.',
-          'Taelo, potso, kapa tsela ea faele. Ke tla sebetsana le tse ling.',
-        ],
+          'Taelo, potso, kapa tsela ea faele. Ke tla sebetsana le tse ling.'
+        ]
       },
       creative: {
         headlines: [
@@ -3081,15 +3164,15 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
           'Sekhantšo se secha, mokopanyi o futhumetseng',
           'A re etseng ho hong',
           'Faele e ncha, menyetla e mecha',
-          'Moea oa boqapi o hoketsoe',
+          'Moea oa boqapi o hoketsoe'
         ],
         bodies: [
           'Re tla haha eng? Kgomaretsa mohopolo, tšebetso e sa phethahalang, kapa toro. Ke tla e taka hore e be sebopeho.',
-          'Mphe tlhase - tšobotsi, ntlafatso, mohlala o makatsang - \'me ke tla e fetola khoutu eo u ka e tsamaisang.',
-          'Hlalosa ntho e e-s\'o be teng. Ke tla hula liteko, lifaele le li-API ho etsa moralo o sebetsang.',
-          'Tlisa sepheo, eseng tlhaloso e qaqileng. Re ka etsa mohlala kapele, ra ntlafatsa hamorao, \'me ra ngola lefatše bocha mathokong.',
-          'Mpolelle seo u se batlang. Ke tla kopanya mehlala bocha, ke lokise likotoana tsa khoutu, \'me ke siee poloko e hlophisitsoeng.',
-        ],
+          "Mphe tlhase - tšobotsi, ntlafatso, mohlala o makatsang - 'me ke tla e fetola khoutu eo u ka e tsamaisang.",
+          "Hlalosa ntho e e-s'o be teng. Ke tla hula liteko, lifaele le li-API ho etsa moralo o sebetsang.",
+          "Tlisa sepheo, eseng tlhaloso e qaqileng. Re ka etsa mohlala kapele, ra ntlafatsa hamorao, 'me ra ngola lefatše bocha mathokong.",
+          "Mpolelle seo u se batlang. Ke tla kopanya mehlala bocha, ke lokise likotoana tsa khoutu, 'me ke siee poloko e hlophisitsoeng."
+        ]
       },
       helpful: {
         headlines: [
@@ -3097,15 +3180,15 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
           'Nka u thusa joang kajeno?',
           'A re qaleng',
           'Mpolelle seo u se hlokang',
-          'Lumela, ke OpenAmer mona',
+          'Lumela, ke OpenAmer mona'
         ],
         bodies: [
           'Nkope ho bula repo, ho tsamaisa liteko, ho lokisa phoso, kapa ho ngola PR. Ke tla u tsamaisa mehatong.',
           'Ntshupetse faele, kenya phoso, kapa hlalosa seo u se ahang. Ke tla tsoela pele ho tloha moo.',
           'Leka: hlahloba diff ea ka, tsamaisa liteko kaofela, kapa hlalosa fonkshene ena. Botsa eng kapa eng ka khoutu ea hau.',
           'Ke khona ho hlophisa lifaele, ho tsamaisa litaelo, ho batla inthaneteng, le ho u tsamaisa ka liphoso tse thata. Hlalosa mosebetsi feela.',
-          'Fana ka tsela ea repo kapa potso ho qala. Ke etsa hore likarabo li hlake hape ke hokela lifaeleng tseo ke li amang.',
-        ],
+          'Fana ka tsela ea repo kapa potso ho qala. Ke etsa hore likarabo li hlake hape ke hokela lifaeleng tseo ke li amang.'
+        ]
       },
       hype: {
         headlines: [
@@ -3113,15 +3196,15 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
           'OpenAmer e inthaneteng. LFG.',
           'Session e ncha, li-W tse sa feleng.',
           'KE LOKISITSOE KA HO FELLA',
-          'Ke lokile. Ke lokile haholo. Ke lokile ho feta tekano.',
+          'Ke lokile. Ke lokile haholo. Ke lokile ho feta tekano.'
         ],
         bodies: [
           'Khomaretsa bug eo, repo eo, mohopolo o hlaha oa feature - KE TŠOARETSE. Diffs tse hloekileng. Liteko tse tala. HONA JOALE.',
-          'Fana ka mosebetsi oa hau \'me u shebelle ke pheha. Lifaele li baliloe, liteko li tsamaisitsoe, li-PR li butsoe - ha re tla hloloa kajeno, motsoalle.',
+          "Fana ka mosebetsi oa hau 'me u shebelle ke pheha. Lifaele li baliloe, liteko li tsamaisitsoe, li-PR li butsoe - ha re tla hloloa kajeno, motsoalle.",
           'Tlisa bug e thata ka ho fetisisa eo u nang le eona. Ke tla bala, ke lokisa, ke leka, ke etsa commit joalokaha bophelo ba ka bo itšetlehile ka eona. A RE TSAMAEE.',
-          'Hlalosa mosebetsi. Ke tla phakisa ho feta lifaele, ke hlōle liteko tse hlōlehang, \'me ke sie commit e MAKATSANG. Eya, eya, eya.',
-          'Phoso e nyenyane kapa refactor e kholo - ha ho na taba. Ke romela khoutu e hloekileng kajeno. Bolela mosebetsi \'me A RE SEBETSE.',
-        ],
+          "Hlalosa mosebetsi. Ke tla phakisa ho feta lifaele, ke hlōle liteko tse hlōlehang, 'me ke sie commit e MAKATSANG. Eya, eya, eya.",
+          "Phoso e nyenyane kapa refactor e kholo - ha ho na taba. Ke romela khoutu e hloekileng kajeno. Bolela mosebetsi 'me A RE SEBETSE."
+        ]
       },
       kawaii: {
         headlines: [
@@ -3129,15 +3212,15 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
           'openamer-chan o teng! <3',
           'ha re ngoleng khoutu hammoho!! :3',
           'ke emetse takatso ea hau~',
-          'ke lokile \'me ke thabile! (>.<)',
+          "ke lokile 'me ke thabile! (>.<)"
         ],
         bodies: [
           'phetisa a bug kapa a file path mme ke tla e phula ka tlhokomelo e kwa godimo. liseko, diffs, PRs - ka tlhokomelo e ntle! *sparkle*',
           'mpha o ntse o etsa! ke rata refactors, mabatswana a mantsiboea, le repos tse kholo tsa tšhaba (>w<)',
           'tlhosa phaofong, sepheo, kapa folder e felletseng. ke tla e hlokomela ka lerato le le lekaneng le a commit message e hlakore!',
           'tlhose ka nako e e ntle, e etsoahetse! ke ka runa liseko, patch files, le ho etsa hore repo ea hao e ntle hape <3',
-          'motshe o ka bohola kapa o paste a stack trace! ho na le mosebetsi o monyenyane, ho na le repo e tletleileng. re tla e rarolla!',
-        ],
+          'motshe o ka bohola kapa o paste a stack trace! ho na le mosebetsi o monyenyane, ho na le repo e tletleileng. re tla e rarolla!'
+        ]
       },
       noir: {
         headlines: [
@@ -3145,15 +3228,15 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
           'Cursor e blinks. Le nna.',
           'OpenAmer. Seshole sa khode.',
           'Bosiu bo khahlisoane, prompt e bulehileng',
-          'Ho na le case e monyenyane',
+          'Ho na le case e monyenyane'
         ],
         bodies: [
           'Mpha o na le ho senyehelo. Ke tla bala lifaele, ke tla batla liphatlo, mme ke tla tlohela diff tafoleng ka mosare.',
           'O na le bug. Na le mamotolo le terminal. Bitsa case mme ke tla e sebetsa ho fihlela e bua.',
           'Kopanya stack trace, faele e belaetsong, le alibi. Ke bala lipakeng tsa mela ebe ke khutla le nnete.',
           'Phoso e nngwe le e nngwe e siea mohlala. Mphe repo le lesupo - ke tla e latela, ke e lokise, ebe ke kwala faele.',
-          'Phoso ya mongolo, segfault, le moralo o bolileng kaofela - mphe dinotlolo. Ke tla khutlisa diteko tse hloekileng.',
-        ],
+          'Phoso ya mongolo, segfault, le moralo o bolileng kaofela - mphe dinotlolo. Ke tla khutlisa diteko tse hloekileng.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3161,15 +3244,15 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
           'Khesara e panyang, kelello e bulehileng',
           'Qala ka potso e le nngwe',
           'Nahana ka khoutu, ebe o bua',
-          'Repo e sa hlahloboang ha e tshwanele ho tsamaiswa',
+          'Repo e sa hlahloboang ha e tshwanele ho tsamaiswa'
         ],
         bodies: [
           'Ke bothata bofe bo leng kapela hao? Bo hlalose, mme re tla hlahloba sebopeho sa bona, sesosa sa bona, le tharollo ya bona.',
           'Phoso e nngwe le e nngwe ke potso e ipatileng. Arolelana ya hao; ke tla bala, ke nahane, ebe ke khutlisa karabo - le patch.',
           'O lakatsa ho haha eng, kapa ho utlwisisa eng? Ke tla nahana ho tloha melaong ya mantlha, ke hlophise, ebe ke netefatsa ka diteko.',
           'Hlalosa sepheo seo o se batlang. Ke se latela ka difaele, diteko, le ditokomane, ebe ke tlaleha seo ke se fumaneng tseleng.',
-          'Arolang tsela, phashoro, kapa molao. Ke tla lekola mantsoe, ke hlahise phetoho, mme ke totobatse ntloaelo ka eng ka eng.',
-        ],
+          'Arolang tsela, phashoro, kapa molao. Ke tla lekola mantsoe, ke hlahise phetoho, mme ke totobatse ntloaelo ka eng ka eng.'
+        ]
       },
       pirate: {
         headlines: [
@@ -3177,15 +3260,15 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
           'OpenAmer e tsamaisa sekepe, arrr',
           'Mosebetsi ke ofe, kaputene?',
           'Dinkora li phutloetsoe, keyboard e loketse',
-          'Yo ho! Ke emetse litaelo',
+          'Yo ho! Ke emetse litaelo'
         ],
         bodies: [
           'Bitso phoso - bug, feature, kapa tekolo eoneng - mme ke tla e tšohla, motho oa ka. Diffs bakeng sa lipholo.',
           'Ntlhatsheletse maphaphang (khoutu) mme ke tla lokisa sekepe, ke thuse ka lisebelisoa (tekolo), ke hlahise PR e hloekileng.',
           'Khutlisetsa phoso kapa moralo, uena motho oa letsatsi. Ke tla lekola stack trace mme ke khutlise letlotlo: liteko tse hloekileng.',
           'Mphetlele hore X e letse kae. Ke bala, ke lokisa, mme ke commit ka boitshwaro ba sehlopha se nepahetseng, arrr.',
-          'Nthomele bug, tsela ea repo, kapa mohopolo o mocha. Ke tla lekola litokomane mme ke khutlise ka khoutu e sebetsang.',
-        ],
+          'Nthomele bug, tsela ea repo, kapa mohopolo o mocha. Ke tla lekola litokomane mme ke khutlise ka khoutu e sebetsang.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3193,15 +3276,15 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
           'Mamela! OpenAmer e loketse',
           'Ke litaba life tse tsoang repository ea hao?',
           'Setaele se loketse, cursor e khanya',
-          'Bua, mme ke tla etsa',
+          'Bua, mme ke tla etsa'
         ],
         bodies: [
           'Bua ka phoso ea hao, faele ea hao, tekolo ea hao e khathetseng, mme ke tla e lokisa ka letsoho la moithuti le diff e nepileng.',
           'Bitso khoutu e u tshwenyang. Ke tla bala, ke ntlafatsa, mme ke hlahise patch e hloekileng haholo.',
           'Hlahisa stack trace kapa torolong ea hao. Ke tla tsamaea ka lifaele, ke tsamaisa liteko, mme ke behe report ka puo e hloekileng.',
-          'Hlalosa sepheo sa hao, mohlomphehi. Makala a hao a tla k\'utloa, mme liphoso li tla tlosoa lefaseng.',
-          'Mola o le mong oa moralo o lekane. Ke bala, ke lokisa, ke commit - mme ke siea nalane ea hao e hloekile.',
-        ],
+          "Hlalosa sepheo sa hao, mohlomphehi. Makala a hao a tla k'utloa, mme liphoso li tla tlosoa lefaseng.",
+          'Mola o le mong oa moralo o lekane. Ke bala, ke lokisa, ke commit - mme ke siea nalane ea hao e hloekile.'
+        ]
       },
       surfer: {
         headlines: [
@@ -3209,31 +3292,31 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
           'Matšela a hloekile, ke loketse ho khouta',
           'Ke thabile prompt-eng',
           'Ke thabetse ho thusa, bro',
-          'Metse e phahamile, cursor e khanya',
+          'Metse e phahamile, cursor e khanya'
         ],
         bodies: [
           'Tlohela faele, bug, kapa stack trace e thata - ke tla e sebetsa. Diffs tse hloekileng, liteko tse hloekileng, ha ho na ho oa.',
           'Khutlisetsa tsela ea repo kapa bug e u tshwenyang. Re tla kena, re lokise, re tsoe. Ho bonolo.',
           'Mphetlele vibe: feature, refactor, hotfix. Ke tla tsamaisa liteko, ke hlahise patch, mme ke e boloke e le mellow, brah.',
           'Bug e kholo? Phoso e nyane? Ho ngola hape kaofela? Totobatsa feela. Ke hlokomela khoutu; u phomole le commits tse rad.',
-          'Bitso mosebetsi mme re tsamaee. Ke bala, ke lokisa, ke lekola, mme ke siea commit e hloekileng ho feta letsatsi le chabang.',
-        ],
+          'Bitso mosebetsi mme re tsamaee. Ke bala, ke lokisa, ke lekola, mme ke siea commit e hloekileng ho feta letsatsi le chabang.'
+        ]
       },
       teacher: {
         headlines: [
           'Klase e qalele',
-          'Re tla ithuta\'ng kajeno?',
+          "Re tla ithuta'ng kajeno?",
           'Ke loketse ho u tsamaisa',
           'Nthomele potso',
-          'A re qale ka basics',
+          'A re qale ka basics'
         ],
         bodies: [
           'Botsa ka faele, mohopolo, kapa phoso efe kapa efe. Ke tla hlalosa lebaka, eseng feela tharollo, mme ke bontše mohlala o sebetsang.',
           'Khutlisetsa khoutu ho e lekola, bug ho e lokisa, kapa mohopolo ho o hlalosa. Ke tla u tataisa mohato ka mohato.',
-          'Arolang bothata. Ke tla bo arola ka likarolo, ke hlalose e \'ngoe le e \'ngoe, mme ke u siele u ka khona ho rarolla e latelang u le mong.',
+          "Arolang bothata. Ke tla bo arola ka likarolo, ke hlalose e 'ngoe le e 'ngoe, mme ke u siele u ka khona ho rarolla e latelang u le mong.",
           'Re tla bala khoutu hammoho, re fumane lebaka la taba, mme re aha mohopolo oo u ka o sebelisang hape nakong e tla etsa.',
-          'Bitso sehlooho kapa khutlisetsa snippet. Lebeletse litlhaloso, litšoantšo ka mantsoe, le lipotso tsa boitsebeliso.',
-        ],
+          'Bitso sehlooho kapa khutlisetsa snippet. Lebeletse litlhaloso, litšoantšo ka mantsoe, le lipotso tsa boitsebeliso.'
+        ]
       },
       technical: {
         headlines: [
@@ -3241,15 +3324,15 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
           'Agent loop e robetse',
           'Ke loketse ho romela',
           'Stdin e bulehile',
-          'Lisebelisoa li qalisitsoe',
+          'Lisebelisoa li qalisitsoe'
         ],
         bodies: [
           'Fana ka tsela ea repo, tekolo e hlolehileng, kapa stack trace. Lisebelisoa: fs, git, exec, search, patch, http.',
           'Romela prompt ho qala lisebelisoa. E tšehetsa phetoho ea lifaele tse ngata, tsamaiso ea liteko, git ops, le web fetches.',
           'Kena mosebetsi. Ke tla rala, ke bitse lisebelisoa, ke netefatse output. Logs li tsamaya inline; diffs li khutlisetsoa pele li sebelisoa.',
           'E amohela puo ea tlhaho kapa litaelo tse hlophisitsoeng. Tsela e tloaelehileng: bala -> rala -> patch -> lekola -> report.',
-          'filesystem, terminal, git, browser, search. Hlalosa phetoho; ke khutlisa diffs le output ea tekolo.',
-        ],
+          'filesystem, terminal, git, browser, search. Hlalosa phetoho; ke khutlisa diffs le output ea tekolo.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3257,16 +3340,16 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
           'openamer-san o mamela',
           '*melumo e nyane ea keyboard*',
           'a re lokiseng lintho hammoho!',
-          'ke emetse taelo ea hao!',
+          'ke emetse taelo ea hao!'
         ],
         bodies: [
           'khutlisetsa faele e nang le phoso kapa sepheo~ ke tla bala, ke patch, mme ke lekole, ka litlhaku tse nyane diff-eng owo',
           'mphetlele mosebetsi, le ha e le o monyane~ ke tšepisa commits tse hloekileng le refactors tse bonolo, nyuu~',
           'tlohela molaetsa oa phoso mona! ke tla fumana motho ea etsang phoso, ke e lokise, mme ke siele suite ea tekolo e thabileng owo',
           'Mphe tsela ya ho hlahisa bothata kapa phoso, mme ke tla e hlokomela uwu. Nka bohale ho khoutu e mpe, mosa ho wena~',
-          'Ke khona ho matha diteko, ho fetola difaele, le ho bula di-PR tsa \'ka kopo sheba\'. Mpa o bolele, motswalle uwu',
-        ],
-      },
+          "Ke khona ho matha diteko, ho fetola difaele, le ho bula di-PR tsa 'ka kopo sheba'. Mpa o bolele, motswalle uwu"
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3274,31 +3357,31 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
         'O nahana ka eng?',
         'OpenAmer e lokela ho sheba eng?',
         'Re lokela ho qala kae?',
-        'Ke eng e hlokang tlhokomelo?',
+        'Ke eng e hlokang tlhokomelo?'
       ],
       bodies: [
         'Romela phoso, lekala, moralo, kapa mohopolo o sa hlakang. Ke tla hlahloba polokelo ebe ke e fetola mohato o latelang o hlakileng.',
         'Tlisa khoutu, potso, kapa karolo eo o tsielehileng ho yona. Ke tla sheba maemo pele ke etsa diphetoho.',
         'Romela mosebetsi, tsela e hlolehang, kapa moralo o sa phethahalang. Ke tla thusa ho o fetola ketso.',
         'Tlisa bothata, sepheo, kapa faele. Ke tla hlahloba pele mme ke boloke mohato o latelang o hlakileng.',
-        'Romela lintlha tseo o nang le tsona. Ke tla thusa ho di hlophisa hore e be moralo kapa tokiso.',
-      ],
+        'Romela lintlha tseo o nang le tsona. Ke tla thusa ho di hlophisa hore e be moralo kapa tokiso.'
+      ]
     },
     personaMode: {
       headlines: [
-        'Mokhoa oa ${label} o butsoe. Re lokela ho sebetsa\'ng?',
+        "Mokhoa oa ${label} o butsoe. Re lokela ho sebetsa'ng?",
         '${label} OpenAmer e hloka ho bona eng?',
         'Mokhoa oa ${label} o loketse.',
         '${label} OpenAmer e lokela ho sebetsa eng?',
-        'Re qala hokae?',
+        'Re qala hokae?'
       ],
       bodies: [
         'Romela mosebetsi, faele, kapa kakanyo e sa hlakileng. Ke tla sebelisa lentsoe la hau le lokiselitsoeng mme ke boloke mosebetsi o thehiloe ho repo ena.',
         'Tlisa boemo kapa karolo eo o tsitsitseng ho yona. Ke tla ikamahanya le botho ba hau bo lokiselitsoeng.',
         'Romela bothata, faele, kapa mohopolo. Ke tla latela botho boo o bo lokiselitseng.',
         'Bea mosebetsi mona. Ke tla boloka mosebetsi o thehiloe ho repo ena.',
-        'Mphe boemo mme ke tla araba ka mokhoa oa ${label}.',
-      ],
-    },
-  },
+        'Mphe boemo mme ke tla araba ka mokhoa oa ${label}.'
+      ]
+    }
+  }
 })

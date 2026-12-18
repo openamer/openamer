@@ -11,14 +11,7 @@ interface EmptyHintProps {
  * than a category word, which is the advice the generator itself gives. Six short
  * chips wrap into two tight rows inside the capped width.
  */
-const EXAMPLE_PROMPTS = [
-  'bubble-tea otter',
-  'sock elf',
-  'pixel dragon',
-  'office cat',
-  'neon axolotl',
-  'moss golem'
-]
+const EXAMPLE_PROMPTS = ['bubble-tea otter', 'sock elf', 'pixel dragon', 'office cat', 'neon axolotl', 'moss golem']
 
 /** The chip row's container: capped so the chips form one centred cluster. */
 const CLUSTER = 'flex max-w-[300px] flex-wrap place-content-center place-items-center gap-2'
@@ -30,13 +23,7 @@ export function EmptyHint({ onExample }: EmptyHintProps) {
   return (
     <div className={CLUSTER}>
       {EXAMPLE_PROMPTS.map(example => (
-        <Button
-          className={CHIP}
-          key={example}
-          onClick={() => onExample(`a ${example}`)}
-          size="xs"
-          variant="outline"
-        >
+        <Button className={CHIP} key={example} onClick={() => onExample(`a ${example}`)} size="xs" variant="outline">
           {example}
         </Button>
       ))}
