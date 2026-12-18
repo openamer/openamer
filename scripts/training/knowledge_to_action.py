@@ -197,12 +197,15 @@ def experiment_competitor_gap():
     signal_keys = ("openhands", "devin", "autogpt", "competitor", "sdk",
                    "agent architecture")
     competitors = []
-    competitors = []
-    # Our OWN output is not competitor intelligence (24.12.26): the arm read a
-    # row that was its own previous audit summary ("only local capability gap
-    # audit for competitor adoption ..."), 0 capability, off-subject verdict,
-    # one cycle short of a 6h stall. Measured 1/13 competitor rows (the signal
-    # itself) -> 0 mis-maps; see buffer_store._SELF_OUTPUT_MARKERS.
+    # Our OWN output is not competitor intelligence (24.12.26). Live: this
+    # function's signal row was "only local capability gap audit for competitor
+    # adoption — ## Ergebnis: <German audit text>", a previous knowledge-to-
+    # action verdict that a writer put back into the buffer. It carried no
+    # capability, classified as off-subject, and consumed the arm's slot one
+    # cycle short of arming a 6h stall (repeats was already 2). Measured over
+    # the 13 competitor rows read that day: 1 hit and that hit IS the signal
+    # -> 0 mis-maps; see buffer_store._SELF_OUTPUT_MARKERS for the 59,804-row
+    # precision measurement, which also refuses it at write time.
     _SELF_ECHO_MARKERS = ("capability gap audit",)
     self_echo_skipped = 0
     buf_file = os.path.join(T, "online_buffer.jsonl")
@@ -594,6 +597,33 @@ def experiment_competitor_gap():
         r"\b(?:deleted|deletes|wiped|destroy\w*|sabotag\w*)\b",
         re.I)
     is_incident_report = bool(_INCIDENT.search(signal))
+    # --- the latest row may be an incident CONSEQUENCE / liability commentary ---
+    # Grown from a REAL signal (18.12.26): the competitor pipeline landed
+    #   "This incident could influence policy discussions about liability when AI
+    #    systems cause operational failures, potentially leading to stricter
+    #    requirements for AI agent deployment in critical infrastructure."
+    # That is an incident FOLLOW-ON -- liability/policy commentary with no product
+    # feature in it -- so the lexicon having no token for it is CORRECT and the
+    # else-branch verdict ("lexicon gap") misdirects. It dodges every existing
+    # predicate: echo 0.125 at 205 chars (headline needs >= 0.6 AND < 160), no
+    # currency amounts, no dated phases, no constructor call, no repeated nav
+    # segment, and no rogue/destructive verb -- the original _INCIDENT requires
+    # one -- so is_incident_report stayed False although the row is plainly
+    # incident-class.
+    # Measured over the 12 competitor rows this function read that day (scoring
+    # `a` only, which is all `signal` ever is): incident + a policy/liability/
+    # regulation word within 160 chars trips 1/12 and that row IS this signal ->
+    # 0 mis-maps, 0 rows the lexicon already maps swallowed. Rejected on the same
+    # 12: `incident` alone 1/12 (same row, but the bare incident noun is the wide
+    # net the 23.09.26 measurement already refused), `liability` alone 1/12 and
+    # `policy discussion` 1/12 (same row each -- single-word nets whose precision
+    # on future rows is unmeasured), `blame` 0/12 (unsupported).
+    # Checked AFTER the lexicon, exactly like the cost/status/incident/code/nav
+    # predicates: a capability sentence that also mentions liability still reaches
+    # the lexicon first (pinned by the ordering test).
+    _INCIDENT_CONSEQ = re.compile(
+        r"\bincident\b[^.]{0,160}\b(?:polic\w*|liabilit\w*|regulat\w*)\b", re.I)
+    is_incident_consequence = bool(_INCIDENT_CONSEQ.search(signal))
     # --- the latest row may be a CODE SNIPPET, not a capability --------------
     # Grown from a REAL signal (09.12.26): the competitor pipeline landed
     #   "Agent = new Agent({  name: "Translator Agent",  instructions:
@@ -708,6 +738,18 @@ def experiment_competitor_gap():
         result = (f"signal NOT mappable: '{signal[:60]}' | {measured} — incident "
                   f"report (rogue/destructive agent outcome), no capability "
                   f"sentence to map; extraction-side gap, not a lexicon gap")
+    elif is_incident_consequence:
+        gap = (f"no mappable capability in latest signal ({measured}) — "
+               f"signal is incident consequence (FOLLOW-ON) commentary -- "
+               f"liability / policy / regulation framing of an incident, not a "
+               f"product capability description")
+        fix = ("carry a capability sentence alongside the incident consequence "
+               "in the competitor pipeline; policy/liability commentary is not a "
+               "lexicon gap and no token should be invented to map it onto one")
+        result = (f"signal NOT mappable: '{signal[:60]}' | {measured} — "
+                  f"incident consequence commentary (liability/policy framing, "
+                  f"no feature named), no capability sentence to map; "
+                  f"extraction-side gap, not a lexicon gap")
     elif is_code_snippet:
         gap = (f"no mappable capability in latest signal ({measured}) — "
                f"signal is a code snippet (a constructor call with its arguments "
@@ -976,26 +1018,6 @@ EXPERIMENTS = [
     (["group", "group-state", "symmetry", "rotor", "lattice"], experiment_group_state),
 ]
 
-# Our OWN output is not an insight (class 7 "self-echo"). The buffer tail is
-# written by the chat-side lesson writer too, so a bare task order or a previous
-# experiment's verdict becomes the newest row and the cycle runs "on" it.
-# Measured 18.12.26 over the live 300-row buffer: '[kta]' 1/300,
-# '[self-improve]' 1/300, 'aufgabe, keine analyse' 2/300 -- every hit IS an echo
-# row (the same two orders), 0 capability rows. 'run without a user present',
-# 'openamer_tools', 'our tool surface', 'capability gap audit' measured 0/300 and
-# are kept as forward protection only.
-_SELF_OUTPUT_MARKERS = (
-    "[kta]", "[self-improve]", "aufgabe, keine analyse",
-    "run without a user present", "openamer_tools",
-    "our tool surface", "capability gap audit",
-)
-
-
-def _is_self_echo(question, answer):
-    blob = f"{question} {answer}".lower()
-    return any(m in blob for m in _SELF_OUTPUT_MARKERS)
-
-
 def find_latest_insight():
     """Find the most recent useful insight from the buffer.
 
@@ -1007,9 +1029,7 @@ def find_latest_insight():
     one damaged row must not stop the loop.
     """
     latest = None
-    fallback = None
     skipped = 0
-    echoed = 0
     path = os.path.join(T, "online_buffer.jsonl")
     with open(path, encoding="utf-8") as fh:
         for line in fh:
@@ -1023,20 +1043,10 @@ def find_latest_insight():
             u, a = d.get("u", ""), d.get("a", "")
             # skip template junk and short answers
             if len(a) > 50 and "sentence" not in a and "thinking process" not in a:
-                cand = {"question": u, "answer": a}
-                fallback = cand          # newest ACCEPTABLE row, echo or not
-                if _is_self_echo(u, a):
-                    echoed += 1
-                    continue
-                latest = cand
+                latest = {"question": u, "answer": a}
     if skipped:
         print(f"[kta] skipped {skipped} unparsable buffer rows", flush=True)
-    if echoed:
-        print(f"[kta] skipped {echoed} self-echo rows (our own output, not insight)",
-              flush=True)
-    # Never return None when the buffer holds only echoes: an echo is a bad
-    # insight, no insight at all is a dead loop.
-    return latest or fallback
+    return latest
 
 def kta_cycle():
     """One knowledge-to-action cycle."""
