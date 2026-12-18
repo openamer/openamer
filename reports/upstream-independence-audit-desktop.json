@@ -5,15 +5,15 @@
   "upstream_only_dropped": 2780,
   "classes": {
     "IDENTICAL": 0,
-    "COSMETIC": 130,
+    "COSMETIC": 126,
     "MINOR": 146,
-    "SUBSTANTIVE": 658
+    "SUBSTANTIVE": 662
   },
   "lines": {
     "IDENTICAL": 0,
-    "COSMETIC": 10914,
+    "COSMETIC": 10816,
     "MINOR": 27551,
-    "SUBSTANTIVE": 307229
+    "SUBSTANTIVE": 307327
   },
   "identical_files": [],
   "files_with_marker": [
@@ -33,7 +33,6 @@
     "app/hooks/use-refresh-hotkey.ts",
     "app/pet-generate/components/draft-grid.tsx",
     "app/pet-generate/components/empty-hint.tsx",
-    "app/pet-generate/components/hatching-view.tsx",
     "app/pet-generate/lib/frame-count.ts",
     "app/pet-generate/lib/read-reference-image.ts",
     "app/pet-overlay/overlay-root.tsx",
@@ -52,7 +51,6 @@
     "app/starmap/constants.ts",
     "app/starmap/geometry.ts",
     "app/starmap/render.ts",
-    "app/starmap/share-controls.test.tsx",
     "app/starmap/share-controls.tsx",
     "app/starmap/simulation.ts",
     "app/starmap/time-axis.ts",
@@ -94,7 +92,6 @@
     "components/pet/roam-behavior.ts",
     "components/pet/roam-geometry.ts",
     "components/pet/use-pet-zoom-gesture.ts",
-    "components/remote-display-banner.tsx",
     "components/ui/dialog-dismiss-repro.test.tsx",
     "components/ui/loader.tsx",
     "components/ui/sheet.tsx",
@@ -121,7 +118,6 @@
     "lib/session-refs.test.ts",
     "lib/session-refs.ts",
     "lib/session-search.test.ts",
-    "lib/storage.test.ts",
     "lib/summarize-command.ts",
     "lib/trackpad-gestures.ts",
     "store/activity.ts",
@@ -316,6 +312,7 @@
     "app/page-search-shell.tsx",
     "app/pet-generate/components/generate-unavailable.tsx",
     "app/pet-generate/components/hatch-preview.tsx",
+    "app/pet-generate/components/hatching-view.tsx",
     "app/pet-generate/components/provider-picker.tsx",
     "app/pet-generate/components/reference-chip.tsx",
     "app/pet-generate/pet-generate-content.tsx",
@@ -495,6 +492,7 @@
     "app/starmap/node-context-menu.tsx",
     "app/starmap/share-code.test.ts",
     "app/starmap/share-code.ts",
+    "app/starmap/share-controls.test.tsx",
     "app/starmap/star-map.tsx",
     "app/starmap/text.ts",
     "app/starmap/timeline.tsx",
@@ -630,6 +628,7 @@
     "components/pet/use-pet-roam.ts",
     "components/prompt-overlays.test.tsx",
     "components/prompt-overlays.tsx",
+    "components/remote-display-banner.tsx",
     "components/session-picker.tsx",
     "components/status-dot.tsx",
     "components/ui/__tests__/no-native-title.test.ts",
@@ -818,6 +817,7 @@
     "lib/speech-text.ts",
     "lib/stable-array.ts",
     "lib/statusbar.tsx",
+    "lib/storage.test.ts",
     "lib/storage.ts",
     "lib/summarize-command.test.ts",
     "lib/svg-image.ts",
