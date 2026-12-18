@@ -5,15 +5,15 @@
   "upstream_only_dropped": 2780,
   "classes": {
     "IDENTICAL": 0,
-    "COSMETIC": 121,
+    "COSMETIC": 119,
     "MINOR": 147,
-    "SUBSTANTIVE": 666
+    "SUBSTANTIVE": 668
   },
   "lines": {
     "IDENTICAL": 0,
-    "COSMETIC": 10665,
+    "COSMETIC": 10610,
     "MINOR": 27577,
-    "SUBSTANTIVE": 307452
+    "SUBSTANTIVE": 307507
   },
   "identical_files": [],
   "files_with_marker": [
@@ -59,10 +59,8 @@
     "components/assistant-ui/embeds/frame-embed.tsx",
     "components/assistant-ui/embeds/providers/index.ts",
     "components/assistant-ui/embeds/providers/maps.ts",
-    "components/assistant-ui/embeds/providers/pinterest.ts",
     "components/assistant-ui/embeds/providers/spotify.ts",
     "components/assistant-ui/embeds/providers/tiktok.ts",
-    "components/assistant-ui/embeds/providers/twitter.ts",
     "components/assistant-ui/embeds/providers/vimeo.ts",
     "components/assistant-ui/embeds/providers/youtube.ts",
     "components/assistant-ui/embeds/rich-boundary.tsx",
@@ -80,7 +78,6 @@
     "components/chat/skeletons.tsx",
     "components/idle-mount.test.tsx",
     "components/idle-mount.tsx",
-    "components/page-loader.tsx",
     "components/pane-shell/tree/focus-tab-hijack.test.ts",
     "components/pane-shell/tree/grid-to-tree.ts",
     "components/pane-shell/tree/zones-engine.ts",
@@ -504,6 +501,8 @@
     "components/assistant-ui/embeds/mermaid-embed.tsx",
     "components/assistant-ui/embeds/providers/detect.test.ts",
     "components/assistant-ui/embeds/providers/instagram.ts",
+    "components/assistant-ui/embeds/providers/pinterest.ts",
+    "components/assistant-ui/embeds/providers/twitter.ts",
     "components/assistant-ui/embeds/providers/types.ts",
     "components/assistant-ui/embeds/registry.tsx",
     "components/assistant-ui/embeds/social-embed.tsx",
@@ -594,6 +593,7 @@
     "components/onboarding/index.test.tsx",
     "components/onboarding/index.tsx",
     "components/onboarding/providers.tsx",
+    "components/page-loader.tsx",
     "components/pane-shell/edit-mode.tsx",
     "components/pane-shell/geometry.ts",
     "components/pane-shell/index.ts",
