@@ -1,8 +1,11 @@
-// Upstream-Derived: apps/desktop/src/components/assistant-ui/embeds/fail.tsx @ 81ac562bf (MIT)
+/** The one thing a failed embed says, kept here so every renderer fails alike. */
+const FRAME = 'grid min-h-32 w-full place-items-center p-4'
+const LABEL = 'text-xs font-medium text-(--ui-red)'
+
 export function EmbedFail({ label }: { label: string }) {
   return (
-    <span className="grid min-h-32 w-full place-items-center p-4">
-      <span className="text-xs font-medium text-(--ui-red)">Failed to load {label} embed</span>
+    <span className={FRAME}>
+      <span className={LABEL}>Failed to load {label} embed</span>
     </span>
   )
 }
