@@ -1,9 +1,15 @@
-// One window owns each cross-window ambient cue (turn-end sound, spoken reply)
-// so N open full windows don't all fire it for the same backend event. The main
-// process is the race-free owner (see electron/event-dedupe.ts). Off Electron —
-// or when the bridge/claim fails — every window emits, preserving the
-// single-window behavior rather than going silent.
-// Upstream-Derived: apps/desktop/src/store/ambient.ts @ fb0c6d9ee (MIT)
+/**
+ * Should THIS window play a cross-window ambient cue (turn-end sound, spoken
+ * reply)?
+ *
+ * With N full windows open, every one of them sees the same backend event, so the
+ * main process arbitrates the claim (electron/event-dedupe.ts) and exactly one
+ * window wins it.
+ *
+ * Off Electron there is no arbiter, so the answer is yes -- that is the
+ * single-window behaviour. A failing bridge gets the same answer on purpose:
+ * losing the cue is a lost feature, a rare duplicate is only noise.
+ */
 export async function ownsAmbientCue(key: string): Promise<boolean> {
   const claim = window.openamerDesktop?.claimAmbientCue
 
