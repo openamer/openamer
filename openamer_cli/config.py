@@ -2563,6 +2563,17 @@ DEFAULT_CONFIG = {
     # always goes to ~/.openamer/skills/.
     "skills": {
         "external_dirs": [],   # e.g. ["~/.agents/skills", "/shared/team-skills"]
+        # Load skills a repository ships in <project>/.openamer/skills, walking
+        # up from the agent's working directory (nearest project first).  This
+        # is what makes a fresh clone immediately capable without a global
+        # install.  Project skills are additive: a name the global library
+        # already uses stays reachable as `project:<name>` instead of
+        # shadowing it.  Every project skill passes the static skills guard at
+        # community trust before the model can see it, because the directory
+        # arrives with whatever repository was cloned.  Set false to disable
+        # project discovery entirely (e.g. on a machine that checks out
+        # untrusted repositories).
+        "project_local": True,
         # Substitute ${OPENAMER_SKILL_DIR} and ${OPENAMER_SESSION_ID} in SKILL.md
         # content with the absolute skill directory and the active session id
         # before the agent sees it.  Lets skill authors reference bundled
