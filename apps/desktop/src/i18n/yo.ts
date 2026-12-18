@@ -13,7 +13,7 @@ export const yo = defineLocale({
       profiles: 'Àwọn profáìlì',
       session: 'Ìpàdé',
       navigation: 'Ìtọ́nisọ́nà',
-      view: 'Ìwò',
+      view: 'Ìwò'
     },
     actions: {
       'keybinds.openPanel': 'Ṣí àwọn ọ̀nà kíkúrú kíbọ́ọ̀dù',
@@ -92,7 +92,7 @@ export const yo = defineLocale({
       'composer.slash': 'Pẹpẹ àṣẹ slash',
       'composer.help': 'Ìrànwọ́ kíákíá',
       'composer.history': 'Yí popover / ìtàn',
-      'composer.cancel': 'Tì popover · fagilé ìṣe',
+      'composer.cancel': 'Tì popover · fagilé ìṣe'
     },
     title: 'Àwọn ìró kíbọ́ọ̀dù',
     subtitle: open => `Tẹ ìró kan láti yí i padà · ${open} ṣí panel yìí padà.`,
@@ -101,7 +101,7 @@ export const yo = defineLocale({
     reset: 'Padà sí àkòtán',
     resetAll: 'Pa gbogbo rẹ̀ padà',
     pressKey: 'Tẹ kókó kan…',
-    conflictWith: label => `A tún so mọ́ “${label}”`,
+    conflictWith: label => `A tún so mọ́ “${label}”`
   },
   fileMenu: {
     revealFileManager: 'Ṣí folda tó ní í',
@@ -116,7 +116,7 @@ export const yo = defineLocale({
     pathCopied: 'A ti ṣe ẹ̀dà ọ̀nà',
     revealFinder: 'Fi hàn nínú Finder',
     revealExplorer: 'Fi hàn nínú File Explorer',
-    deleteTitle: name => `Siba ${name}?`,
+    deleteTitle: name => `Siba ${name}?`
   },
   boot: {
     ready: 'OpenAmer Desktop ti ṣetán',
@@ -125,7 +125,7 @@ export const yo = defineLocale({
       loadingSettings: 'Ń gbé ètò OpenAmer',
       loadingSessions: 'Ń gbé àwọn ìsọ̀rọ̀ aipẹ́',
       startingDesktopConnection: 'Ń bẹ̀rẹ̀ ìsopọ̀ desktop',
-      startingOpenAmerDesktop: 'Ń bẹ̀rẹ̀ OpenAmer Desktop…',
+      startingOpenAmerDesktop: 'Ń bẹ̀rẹ̀ OpenAmer Desktop…'
     },
     errors: {
       backgroundExited: 'Ìlànà abẹ́lẹ̀ OpenAmer ti jáde.',
@@ -134,13 +134,15 @@ export const yo = defineLocale({
       desktopBootFailed: 'Ìbẹ̀rẹ̀ desktop kùnà',
       gatewayConnectionLost: 'A ti pàdánù ìsopọ̀ sí gateway',
       gatewaySignInRequired: 'Ìwọlé gateway pọn dandan',
-      ipcBridgeUnavailable: 'Afárá IPC desktop kò wà.',
+      ipcBridgeUnavailable: 'Afárá IPC desktop kò wà.'
     },
     failure: {
       title: 'OpenAmer kò lè bẹ̀rẹ̀',
-      description: 'Gateway abẹ́lẹ̀ kò dìde. Gbìyànjú ọ̀kan lára àwọn ìgbésẹ̀ ìmúpadà ní ìsàlẹ̀. Kò sí nǹkan níbí tí yóò pa àwọn ìsọ̀rọ̀ tàbí ètò rẹ rẹ́.',
+      description:
+        'Gateway abẹ́lẹ̀ kò dìde. Gbìyànjú ọ̀kan lára àwọn ìgbésẹ̀ ìmúpadà ní ìsàlẹ̀. Kò sí nǹkan níbí tí yóò pa àwọn ìsọ̀rọ̀ tàbí ètò rẹ rẹ́.',
       remoteTitle: 'Ìwọlé gateway jíjìnnà pọn dandan',
-      remoteDescription: 'Àkókò ìsọ̀rọ̀ gateway jíjìnnà rẹ ti tán. Tún wọlé láti sopọ̀ mọ́. Kò sí nǹkan níbí tí yóò pa àwọn ìsọ̀rọ̀ tàbí ètò rẹ rẹ́.',
+      remoteDescription:
+        'Àkókò ìsọ̀rọ̀ gateway jíjìnnà rẹ ti tán. Tún wọlé láti sopọ̀ mọ́. Kò sí nǹkan níbí tí yóò pa àwọn ìsọ̀rọ̀ tàbí ètò rẹ rẹ́.',
       retry: 'Tún gbìyànjú',
       repairInstall: 'Ìmúpadà ìfiṣe',
       useLocalGateway: 'Lo gateway ìbílẹ̀',
@@ -159,10 +161,11 @@ export const yo = defineLocale({
       signInFailed: 'Ìwọlé kùnà',
       signInToRemoteGateway: 'Wọlé sí ẹnu-ọ̀nà jíjìn',
       identityProvider: 'Olùpèsè ìdánimọ̀ rẹ',
-      remoteSignInHint: signInLabel => `Okuggya mu kaseera ka browser eyasavudde, oluvanyuma okuggula ${signInLabel}. Kokolesa local gateway okukyusa ku bundled backend.`,
-      signInWithProvider: provider => `Yingira n' ${provider}`,
+      remoteSignInHint: signInLabel =>
+        `Okuggya mu kaseera ka browser eyasavudde, oluvanyuma okuggula ${signInLabel}. Kokolesa local gateway okukyusa ku bundled backend.`,
+      signInWithProvider: provider => `Yingira n' ${provider}`
     },
-    desktopBootFailedWithMessage: message => `Okutambula kw'eddesiki kulekese: ${message}`,
+    desktopBootFailedWithMessage: message => `Okutambula kw'eddesiki kulekese: ${message}`
   },
   notifications: {
     region: 'Àwọn ìfitónilétí',
@@ -174,7 +177,8 @@ export const yo = defineLocale({
     copyDetail: 'Dàkọ àlàyé',
     copyDetailFailed: 'Kò lè dàkọ àlàyé ìfitónilétí',
     backendOutOfDateTitle: 'Backend ti pẹ́',
-    backendOutOfDateMessage: 'Backend OpenAmer rẹ ti pẹ́ ju ẹ̀dá desktop yìí lọ, ó sì lè má ṣiṣẹ́ dáadáa. Ṣe ìmúdójúúrẹ̀ kí wọ́n dọ́gba.',
+    backendOutOfDateMessage:
+      'Backend OpenAmer rẹ ti pẹ́ ju ẹ̀dá desktop yìí lọ, ó sì lè má ṣiṣẹ́ dáadáa. Ṣe ìmúdójúúrẹ̀ kí wọ́n dọ́gba.',
     installMethodUnsupportedTitle: 'Ọ̀nà ìfiṣẹ́de kò ní àtìlẹ́yìn',
     updateOpenAmer: 'Ṣe ìmúdójúúrẹ̀ OpenAmer',
     updateReadyTitle: 'Ìmúdójúúrẹ̀ ti ṣetán',
@@ -183,11 +187,12 @@ export const yo = defineLocale({
       elevenLabsNeedsKey: 'ElevenLabs STT nílò ELEVENLABS_API_KEY.',
       elevenLabsRejectedKey: 'ElevenLabs kọ API key (401).',
       gatewayAuthFailed: 'Ìjẹ́rìí gateway kùnà — ṣàyẹ̀wò API_SERVER_KEY rẹ.',
-      methodNotAllowed: 'Backend desktop kọ ìbéèrè yẹn (405 Method Not Allowed). Gbìyànjú láti tún OpenAmer Desktop bẹ̀rẹ̀.',
+      methodNotAllowed:
+        'Backend desktop kọ ìbéèrè yẹn (405 Method Not Allowed). Gbìyànjú láti tún OpenAmer Desktop bẹ̀rẹ̀.',
       microphonePermission: 'A kọ ìyọ̀nda maikrofónù.',
       openaiRejectedApiKey: 'OpenAI kọ API key.',
       openaiTtsNeedsKey: 'OpenAI TTS nílò VOICE_TOOLS_OPENAI_KEY tàbí OPENAI_API_KEY.',
-      openaiRejectedApiKeyWithStatus: status => `OpenAI gakyise API key (${status} invalid_api_key).`,
+      openaiRejectedApiKeyWithStatus: status => `OpenAI gakyise API key (${status} invalid_api_key).`
     },
     voice: {
       configureSpeechToText: 'Ṣètò ìyí ọ̀rọ̀ sísọ sí ọ̀rọ̀ kíkọ láti lo ipò ohùn.',
@@ -206,7 +211,7 @@ export const yo = defineLocale({
       transcriptionFailed: 'Ìyí ohùn sí ọ̀rọ̀ kùnà',
       transcriptionUnavailable: 'Okukyusa eddoboozi mu maandiko tekikaliwo kati.',
       tryRecordingAgain: 'Geekola okureko nate.',
-      unavailable: 'Eddoboozi tekikaliwo',
+      unavailable: 'Eddoboozi tekikaliwo'
     },
     more: count => `${count} endirise ${count === 1 ? 'notification' : 'notifications'}`,
     updateReadyMessage: count => `${count} kyakyusa ${count === 1 ? '' : 's'} kiriko.`,
@@ -219,10 +224,10 @@ export const yo = defineLocale({
       turnDoneTitle: 'OpenAmer yakala',
       turnDoneBody: 'Eddoboozi lyaliyise.',
       turnErrorTitle: 'Okukyusa kulekese',
-      backgroundDoneTitle: 'Omulimu gw\'embuta gwakala',
-      backgroundFailedTitle: 'Omulimu gw\'embuta gulekese',
-      creditsTitle: 'Sente z\'okukozesa',
-    },
+      backgroundDoneTitle: "Omulimu gw'embuta gwakala",
+      backgroundFailedTitle: "Omulimu gw'embuta gulekese",
+      creditsTitle: "Sente z'okukozesa"
+    }
   },
   settings: {
     plugins: {
@@ -230,10 +235,11 @@ export const yo = defineLocale({
       kinds: {
         bundled: 'Tí ó wà pẹ̀lú',
         disk: 'Lórí diskì',
-        runtime: 'Àkókò ìṣiṣẹ́',
+        runtime: 'Àkókò ìṣiṣẹ́'
       },
       title: 'Àwọn plugin desktop',
-      blurb: 'Àwọn ìtẹ̀síwájú UI tí a gbé sínú app yìí — tí a so pọ̀ mọ́ build, tàbí tí a sọ sínú folda desktop-plugins (pẹ̀lú àwọn tí OpenAmer kọ). Dídìí máa ń yọ plugin kan lẹ́sẹ̀kẹsẹ̀, yóò sì dúró kọjá àwọn ìtúnbẹ̀rẹ̀.',
+      blurb:
+        'Àwọn ìtẹ̀síwájú UI tí a gbé sínú app yìí — tí a so pọ̀ mọ́ build, tàbí tí a sọ sínú folda desktop-plugins (pẹ̀lú àwọn tí OpenAmer kọ). Dídìí máa ń yọ plugin kan lẹ́sẹ̀kẹsẹ̀, yóò sì dúró kọjá àwọn ìtúnbẹ̀rẹ̀.',
       openFolder: 'Ṣí folda plugin',
       rescan: 'Tún ṣàyẹ̀wò',
       reveal: 'Fi hàn nínú olùṣàkóso fáìlì',
@@ -241,48 +247,50 @@ export const yo = defineLocale({
       disable: 'Dìí',
       failed: 'kùnà',
       count: n => `A ti fi ${n} sílẹ̀`,
-      manage: 'Ṣàkóso àwọn plúgíín ẹjọ́',
+      manage: 'Ṣàkóso àwọn plúgíín ẹjọ́'
     },
     notifications: {
       title: 'Àwọn ìfitónilétí',
-      intro: 'Àwọn ìfitónilétí desktop àbínibí, yàtọ̀ sí àwọn toast inú app. Wọ́n jẹ́ ti ẹrọ — kọ̀mpútà kọ̀ọ̀kan máa ń tọ́jú ètò rẹ̀.',
+      intro:
+        'Àwọn ìfitónilétí desktop àbínibí, yàtọ̀ sí àwọn toast inú app. Wọ́n jẹ́ ti ẹrọ — kọ̀mpútà kọ̀ọ̀kan máa ń tọ́jú ètò rẹ̀.',
       enableAll: 'Mú ìfitónilétí ṣiṣẹ́',
       enableAllDesc: 'Switi pátápátá. Pa eyi láti dákẹ́ gbogbo ìfitónilétí tí ó wà nísàlẹ̀.',
       focusedHint: 'Àwọn ìkìlọ̀ ìparí máa ń ṣiṣẹ́ nìkan nígbà tí OpenAmer wà ní abẹ́lẹ̀.',
       kinds: {
         approval: {
           label: 'Ìfọwọ́sí nílò',
-          description: 'Àṣẹ kan ń dúró fún ọ láti fọwọ́ sí i tàbí kọ̀ ọ́.',
+          description: 'Àṣẹ kan ń dúró fún ọ láti fọwọ́ sí i tàbí kọ̀ ọ́.'
         },
         input: {
           label: 'Ìtẹ̀wọ́lé nílò',
-          description: 'OpenAmer béèrè ìbéèrè tàbí nílò ọ̀rọ̀ìpamọ́ tàbí àṣírí.',
+          description: 'OpenAmer béèrè ìbéèrè tàbí nílò ọ̀rọ̀ìpamọ́ tàbí àṣírí.'
         },
         turnDone: {
           label: 'Ìdáhùn ti ṣetán',
-          description: 'Ìyí kan parí nígbà tí OpenAmer wà ní abẹ́lẹ̀.',
+          description: 'Ìyí kan parí nígbà tí OpenAmer wà ní abẹ́lẹ̀.'
         },
         turnError: {
           label: 'Ìyí kùnà',
-          description: 'Ìyí kan parí pẹ̀lú àṣìṣe.',
+          description: 'Ìyí kan parí pẹ̀lú àṣìṣe.'
         },
         backgroundDone: {
           label: 'Iṣẹ́ abẹ́lẹ̀ ti parí',
-          description: 'Àṣẹ terminal abẹ́lẹ̀ kan ti parí.',
+          description: 'Àṣẹ terminal abẹ́lẹ̀ kan ti parí.'
         },
         credits: {
           label: 'Àwọn ìkìlọ̀ kírẹ́dítì',
-          description: 'Àǹfààní kírẹ́dítì ti dúró tàbí ti padà.',
-        },
+          description: 'Àǹfààní kírẹ́dítì ti dúró tàbí ti padà.'
+        }
       },
       test: 'Fi ìfitónilétí ìdánwò ránṣẹ́',
       testTitle: 'OpenAmer',
       testBody: 'Àwọn ìfitónilétí ń ṣiṣẹ́.',
-      testSent: 'A ti rán ìdánwò. Bí kò bá sí ohun tí ó farahàn, ṣàyẹ̀wò àwọn ìyọ̀nda ìfitónilétí OS rẹ àti Focus/Do Not Disturb.',
+      testSent:
+        'A ti rán ìdánwò. Bí kò bá sí ohun tí ó farahàn, ṣàyẹ̀wò àwọn ìyọ̀nda ìfitónilétí OS rẹ àti Focus/Do Not Disturb.',
       testUnsupported: 'Ètò yìí kò ṣe àtìlẹ́yìn ìfitónilétí àbínibí.',
       completionSoundTitle: 'Ohùn Ìparí',
       completionSoundDesc: 'Á máa dún nígbà tí ìyí aṣojú kan bá parí. Yan ètò àdáṣe kí o sì wo ìgbéwò rẹ̀ níbí.',
-      completionSoundPreview: 'Ìgbéwò',
+      completionSoundPreview: 'Ìgbéwò'
     },
     sections: {
       model: 'Mọ́dẹ́lì',
@@ -292,7 +300,7 @@ export const yo = defineLocale({
       safety: 'Ààbò',
       memory: 'Ìrántí & Àyíká',
       voice: 'Ohùn',
-      advanced: 'Ìlọ́tẹ̀',
+      advanced: 'Ìlọ́tẹ̀'
     },
     searchPlaceholder: {
       about: 'Nípa OpenAmer Desktop',
@@ -300,7 +308,7 @@ export const yo = defineLocale({
       gateway: 'Ìsopọ̀ Gateway...',
       keys: 'Wá àwọn kọ́kọ́rọ́ API...',
       mcp: 'Wá àwọn sẹ́bà MCP...',
-      sessions: 'Wá àwọn ìsọ̀rọ̀ tí a fipamọ́...',
+      sessions: 'Wá àwọn ìsọ̀rọ̀ tí a fipamọ́...'
     },
     closeSettings: 'Tì ètò',
     exportConfig: 'Fi ìṣètò jáde',
@@ -324,25 +332,26 @@ export const yo = defineLocale({
       billing: 'Ìsanwó',
       notifications: 'Ìfitónilétí',
       plugins: 'Àwọn plugin',
-      mcp: 'MCP',
+      mcp: 'MCP'
     },
     modeOptions: {
       light: {
         label: 'Ìmọ́lẹ̀',
-        description: 'Àwọn ojú desktop tó mọ́lẹ̀',
+        description: 'Àwọn ojú desktop tó mọ́lẹ̀'
       },
       dark: {
         label: 'Òkùnkùn',
-        description: 'Àyè iṣẹ́ aláìdán',
+        description: 'Àyè iṣẹ́ aláìdán'
       },
       system: {
         label: 'Sístẹ́mù',
-        description: 'Tẹ̀lé ìrísí OS',
-      },
+        description: 'Tẹ̀lé ìrísí OS'
+      }
     },
     appearance: {
       title: 'Ìrísí',
-      intro: 'Àwọn ìfẹ́ ìfihàn orí desktop nìkan ni wọ́n. Ipò ń ṣàkóso ìmọ́lẹ̀; àwòrán ń ṣàkóso àwò àkànṣe àti ọ̀ṣọ́ ojú ìsọ̀rọ̀.',
+      intro:
+        'Àwọn ìfẹ́ ìfihàn orí desktop nìkan ni wọ́n. Ipò ń ṣàkóso ìmọ́lẹ̀; àwòrán ń ṣàkóso àwò àkànṣe àti ọ̀ṣọ́ ojú ìsọ̀rọ̀.',
       colorMode: 'Ipò Àwọ̀',
       colorModeDesc: 'Yan ipò tí ó dúró tàbí jẹ́ kí OpenAmer tẹ̀lé ètò sístẹ́mù rẹ.',
       toolViewTitle: 'Ìfihàn Ìpè Irinṣẹ́',
@@ -353,7 +362,8 @@ export const yo = defineLocale({
       backdropTitle: 'Ẹ̀yìn Ìsọ̀rọ̀',
       backdropDesc: 'Àwòrán ère tó kò hàn gbangba lẹ́yìn ìsọ̀rọ̀.',
       embedsTitle: 'Àwọn àkóónú tí a fi sínú ìlà',
-      embedsDesc: 'Àwọn àwòrán àkójọpọ̀ ń gbé wọlé láti àwọn ojú-ìwé ẹlẹ́ni-kẹta (YouTube, X, …). Bèèrè ń fi àpèrè hàn títí tí ìwọ yóò fi gbà ọ̀kọ̀ọ̀kan; Nígbà gbogbo ń gbé wọn wọlé fúnra rẹ̀; Pààrẹ́ ń jẹ́ kí àwọn ìjápọ̀ wà bíi tiwọn.',
+      embedsDesc:
+        'Àwọn àwòrán àkójọpọ̀ ń gbé wọlé láti àwọn ojú-ìwé ẹlẹ́ni-kẹta (YouTube, X, …). Bèèrè ń fi àpèrè hàn títí tí ìwọ yóò fi gbà ọ̀kọ̀ọ̀kan; Nígbà gbogbo ń gbé wọn wọlé fúnra rẹ̀; Pààrẹ́ ń jẹ́ kí àwọn ìjápọ̀ wà bíi tiwọn.',
       embedsAsk: 'Bèèrè',
       embedsAlways: 'Nígbà gbogbo',
       embedsOff: 'Pààrẹ́',
@@ -364,7 +374,8 @@ export const yo = defineLocale({
       themeTitle: 'Àwòrán',
       themeDesc: 'Àwọn àwòrán desktop nìkan. Ipò tí a yàn ni a ń fi sí orí.',
       installTitle: 'Fi sínú láti VS Code',
-      installDesc: 'Lẹ̀ ìdánimọ̀ àfikún Marketplace (àpẹẹrẹ: dracula-theme.theme-dracula) láti yí àwòrán àwọ̀ rẹ̀ padà sí àwòrán desktop.',
+      installDesc:
+        'Lẹ̀ ìdánimọ̀ àfikún Marketplace (àpẹẹrẹ: dracula-theme.theme-dracula) láti yí àwòrán àwọ̀ rẹ̀ padà sí àwòrán desktop.',
       installButton: 'Fi sínú',
       installing: 'Ń fi sínú…',
       installError: 'Kò lè fi àwòrán yẹn sínú.',
@@ -372,8 +383,10 @@ export const yo = defineLocale({
       importedBadge: 'Ti wọlé',
       pet: {
         title: 'Ẹran-ọ̀sìn',
-        intro: 'Gba mascot petdex aláwòrán kan ti o maa n fo lori app naa ti o si dahun si ohun ti OpenAmer n se — n sare nigba ti awon irinse n sise, n se ayeye nigba aseyori, n koro nigba awon asise.',
-        restartHint: 'Awon ohun osin nilo atunbere kiakia — app ti n sise bere siwaju ki a to fi ẹya yi kun. Pa OpenAmer ki o si tun un ṣii, lẹhinna pada si ibi.',
+        intro:
+          'Gba mascot petdex aláwòrán kan ti o maa n fo lori app naa ti o si dahun si ohun ti OpenAmer n se — n sare nigba ti awon irinse n sise, n se ayeye nigba aseyori, n koro nigba awon asise.',
+        restartHint:
+          'Awon ohun osin nilo atunbere kiakia — app ti n sise bere siwaju ki a to fi ẹya yi kun. Pa OpenAmer ki o si tun un ṣii, lẹhinna pada si ibi.',
         on: 'Tan',
         off: 'Pa',
         scaleTitle: 'Iwọn',
@@ -405,13 +418,14 @@ export const yo = defineLocale({
         adoptFailed: slug => `Kò ṣeé ṣe láti gba ${slug} tọ́jú`,
         uninstallFailed: slug => `Kò ṣeé ṣe láti yọ ${slug} kúrò`,
         renameFailed: slug => `Kò ṣeé ṣe láti yí orúkọ ${slug} padà`,
-        exportFailed: slug => `Kò ṣeé ṣe láti gbé ${slug} jáde`,
+        exportFailed: slug => `Kò ṣeé ṣe láti gbé ${slug} jáde`
       },
-      uiScaleDesc: (percent: number) => `Ó ń gbé ọ̀rọ̀ àti àwọn ohun ìṣàkóso tóbi sí i ní gbogbo app. Cmd/Ctrl pẹ̀lú +, - àti 0 tún ń ṣiṣẹ́. Èyí tí ó wà lọ́wọ́: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `Ó ń gbé ọ̀rọ̀ àti àwọn ohun ìṣàkóso tóbi sí i ní gbogbo app. Cmd/Ctrl pẹ̀lú +, - àti 0 tún ń ṣiṣẹ́. Èyí tí ó wà lọ́wọ́: ${percent}%.`,
       embedsReset: (count: number) => `Tún ${count} ààyè ${count === 1 ? 'service' : 'services'} ṣe`,
       themeProfileNote: profile => `A ti sọ́ fún profile ${profile} — profile kọọkan ní theme tirẹ̀.`,
       installPlaceholder: 'olùtẹ̀jáde.àfikún',
-      installed: name => `A ti fi “${name}” sínú rẹ̀.`,
+      installed: name => `A ti fi “${name}” sínú rẹ̀.`
     },
     about: {
       versionUnavailable: 'Ẹya ko si',
@@ -428,7 +442,8 @@ export const yo = defineLocale({
       tapCheck: 'Tẹ "Ṣayẹwo bayi" lati wa awon imudojuiwọn.',
       justNowSuffix: '· ni bayi',
       automaticUpdates: 'Awon imudojuiwọn alaifọwọyi',
-      automaticUpdatesDesc: 'OpenAmer n ṣayẹwo awon imudojuiwọn laifọwọyi ni abẹlẹ ki o si sọ fun ọ nigba ti ọkan ba ṣetan.',
+      automaticUpdatesDesc:
+        'OpenAmer n ṣayẹwo awon imudojuiwọn laifọwọyi ni abẹlẹ ki o si sọ fun ọ nigba ti ọkan ba ṣetan.',
       never: 'rara',
       justNow: 'ni bayi',
       heading: 'OpenAmer fún Kọ̀ǹpútà Orí Tábìlì',
@@ -438,7 +453,7 @@ export const yo = defineLocale({
       branchCommit: (branch, commit) => `Ẹ̀ka ${branch} · Ìgbésí ayé ${commit}`,
       minAgo: count => `Ìṣẹ́jú ${count} sẹ́yìn`,
       hoursAgo: count => `Wákàtí ${count} sẹ́yìn`,
-      daysAgo: count => `Ọjọ́ ${count} sẹ́yìn`,
+      daysAgo: count => `Ọjọ́ ${count} sẹ́yìn`
     },
     gateway: {
       probeError: 'A kò tíì le dé ẹnu-ọna yii. Ẹ wo URL — ọ̀nà ìfọwọ́sí yóò hàn ní kété tí ó bá dáhùn.',
@@ -479,28 +494,34 @@ export const yo = defineLocale({
       applyFailed: 'A kò le fi ètò ẹnu-ọna sílò',
       saveFailed: 'A kò le fipamọ́ ètò ẹnu-ọna',
       sshTitle: 'Sopọ̀ nípasẹ̀ SSH',
-      sshDesc: 'A ń bẹ̀rẹ̀ OpenAmer lórí ẹ̀rọ jijin nípasẹ̀ SSH, a sì ń gbé e wọ inú àpùpọ̀ yii — kò sí ohun tí ẹ gbọ́dọ̀ bẹ̀rẹ̀ tàbí fi ara yín hàn. Ó nílò àǹfààní SSH tó ń ṣiṣẹ́ tí ó dá lórí kọ́kọ́rọ́ sí host.',
+      sshDesc:
+        'A ń bẹ̀rẹ̀ OpenAmer lórí ẹ̀rọ jijin nípasẹ̀ SSH, a sì ń gbé e wọ inú àpùpọ̀ yii — kò sí ohun tí ẹ gbọ́dọ̀ bẹ̀rẹ̀ tàbí fi ara yín hàn. Ó nílò àǹfààní SSH tó ń ṣiṣẹ́ tí ó dá lórí kọ́kọ́rọ́ sí host.',
       sshTrustHint: 'A gbára lé kọ́kọ́rọ́ host àkọ́kọ́ tí ó hàn, a sì pinnu rẹ̀; àwọn ìyípadà tó tẹ̀le yóò kùnà tààrà.',
       loading: 'Ń gbé ẹ̀tọ́ àgbègbè sílẹ̀...',
       unavailableTitle: 'Ẹ̀tọ́ àgbègbè kò wà',
       unavailableDesc: 'Ìpinnu IPC dẹskítọ́p kò ṣàlàyé ẹ̀tọ́ àgbègbè.',
       title: 'Ìbànújẹ àgbègbè',
       envOverride: 'env yọ́sí',
-      intro: 'OpenAmer Desktop bẹ́rẹ̀ sí ìpinnu àgbègbè àtijọ́ ṣíi nípa àfikun. Lo ìpinnu àgbègbè àlàáfíà tí ó bá fẹ́ kí ìṣẹ́-ọ̀rọ̀ yì tó ẹ̀dá OpenAmer backend tí a ti bẹ́rẹ̀ lórí ẹ̀dá míràn tabi lórí àfikún tí a gbàgbọ́. Yàn àkọ́lé ní ìsàlẹ̀ láti fún ni ìpinnu àgbègbè àlàáfíà rẹ̀.',
+      intro:
+        'OpenAmer Desktop bẹ́rẹ̀ sí ìpinnu àgbègbè àtijọ́ ṣíi nípa àfikun. Lo ìpinnu àgbègbè àlàáfíà tí ó bá fẹ́ kí ìṣẹ́-ọ̀rọ̀ yì tó ẹ̀dá OpenAmer backend tí a ti bẹ́rẹ̀ lórí ẹ̀dá míràn tabi lórí àfikún tí a gbàgbọ́. Yàn àkọ́lé ní ìsàlẹ̀ láti fún ni ìpinnu àgbègbè àlàáfíà rẹ̀.',
       appliesTo: 'Ṣe fún',
       allProfiles: 'Gbogbo àkọ́lé',
       defaultConnection: 'Ìbànújẹ àfikun fún gbogbo àkọ́lé tí kò ní yọ́sí rẹ̀.',
-      profileConnection: profile => `Ìpinnu tí a ṣe afikun nígbà kan nígbà tí “${profile}” ni àpẹrẹ tí a ṣe ṣíṣẹ́. Yàn “Lo ìpinnu kókó” láti fi ìpinnu rẹ̀ sílẹ̀.`,
+      profileConnection: profile =>
+        `Ìpinnu tí a ṣe afikun nígbà kan nígbà tí “${profile}” ni àpẹrẹ tí a ṣe ṣíṣẹ́. Yàn “Lo ìpinnu kókó” láti fi ìpinnu rẹ̀ sílẹ̀.`,
       envOverrideTitle: 'Àwọn ẹ̀kọ́ àìlerí ṣe ṣàlàyé wíwá àkóso àpẹrẹ àtijọ́ra yìí.',
-      envOverrideDesc: 'Fi OPENAMER_DESKTOP_REMOTE_URL àti OPENAMER_DESKTOP_REMOTE_TOKEN sílẹ̀ láti lo ìpinnu tí a ti fi hàn ní ìsàlẹ̀.',
+      envOverrideDesc:
+        'Fi OPENAMER_DESKTOP_REMOTE_URL àti OPENAMER_DESKTOP_REMOTE_TOKEN sílẹ̀ láti lo ìpinnu tí a ti fi hàn ní ìsàlẹ̀.',
       modeTitle: 'Àkóso ìpinnu',
       localTitle: 'Ìpinnu àbíyí',
-      localDesc: 'Bẹ́rẹ̀ OpenAmer backend àgbàgbà lórí localhost. Ìyí ni àkóso kókó àti ó ṣe ṣíṣẹ́ láìka ìpinnu ìntánẹ́ẹ́tì.',
+      localDesc:
+        'Bẹ́rẹ̀ OpenAmer backend àgbàgbà lórí localhost. Ìyí ni àkóso kókó àti ó ṣe ṣíṣẹ́ láìka ìpinnu ìntánẹ́ẹ́tì.',
       inheritTitle: 'Lo ìpinnu kókó',
-      inheritDesc: "Fi ìtàn àpẹrẹ yìí sílẹ̀ àti lo ìpinnu kókó.",
+      inheritDesc: 'Fi ìtàn àpẹrẹ yìí sílẹ̀ àti lo ìpinnu kókó.',
       remoteTitle: 'Ìpinnu òde',
       remoteDesc: 'Pinnu àkóso àtijọ́ra yìí sí OpenAmer backend òde.',
-      remoteAuthHint: 'Àwọn ìpinnu tí a gbe lórí òkè lo OAuth tabi orúkọ olùṣakóso àti àwọn àkóso; tí a gbe lórí ẹ̀dá lẹ́wa lè lo àkóso ìsìnmi.',
+      remoteAuthHint:
+        'Àwọn ìpinnu tí a gbe lórí òkè lo OAuth tabi orúkọ olùṣakóso àti àwọn àkóso; tí a gbe lórí ẹ̀dá lẹ́wa lè lo àkóso ìsìnmi.',
       cloudTitle: 'Àwọsánmà OpenAmer',
       cloudDesc: 'Tẹ́lé sí OpenAmer Cloud kankan àti yàn nípa àwọn agbègbè lórí àkọ́lé rẹ — kò sí URL láti fi sí.',
       cloudSignInTitle: 'Àwọsánmà OpenAmer',
@@ -517,7 +538,7 @@ export const yo = defineLocale({
       cloudNoAgents: {
         before: 'Kò sí agbègbè tí a rí lórí àkọ́lé yìí. Dá ṣíi kan ní ',
         linkText: 'Portal OpenAmer',
-        after: ', ṣùgbọ́n tún ṣíi.',
+        after: ', ṣùgbọ́n tún ṣíi.'
       },
       cloudRefresh: 'Tún ṣíi',
       cloudConnect: 'Pinnu',
@@ -561,13 +582,17 @@ export const yo = defineLocale({
       sshReachable: (host, platform) => `Yóò rì: ${host} (${platform}) — OpenAmer ti rí`,
       sshIncompleteHost: 'Tẹ́ alábò SSH kankan ṣíi kọ́lé.',
       sshErrUnreachable: 'Kò sí i rì alábò yìí lórí SSH. Ṣàyéwo alábò, pọ́ọ́tì, àti nẹ́tẹ́wọ́kì rẹ.',
-      sshErrAuth: 'Ìṣàkóso SSH ti kúrò. Fí kíì rẹ̀ sí ssh-agent (ssh-add) tabi bẹ́ IdentityFile ní ~/.ssh/config — OpenAmer ṣe ssh ní àìṣe-ìbànújẹ.',
-      sshErrHostKey: 'Kíì alábò ti YÍ PADA láti ìgbà tí o kọ́lé kẹrinla. Ṣàyéwo pé yóò wà, ṣíi rùn ssh-keygen -R <host> àti kọ́lé síi.',
-      sshErrNotInstalled: 'OpenAmer kò wà ní àlàáfíà. Fipamọ́ síbẹ̀ (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) tabi bẹ́ ìtànka OpenAmer.',
-      sshErrPlatform: 'Àpẹrẹ àlàáfíà tí a kò ṣe àtìlẹ́yin. Ìpinnu SSH OpenAmer Desktop ṣe àtìlẹ́yin Linux, macOS, àti Windows àlàáfíà.',
+      sshErrAuth:
+        'Ìṣàkóso SSH ti kúrò. Fí kíì rẹ̀ sí ssh-agent (ssh-add) tabi bẹ́ IdentityFile ní ~/.ssh/config — OpenAmer ṣe ssh ní àìṣe-ìbànújẹ.',
+      sshErrHostKey:
+        'Kíì alábò ti YÍ PADA láti ìgbà tí o kọ́lé kẹrinla. Ṣàyéwo pé yóò wà, ṣíi rùn ssh-keygen -R <host> àti kọ́lé síi.',
+      sshErrNotInstalled:
+        'OpenAmer kò wà ní àlàáfíà. Fipamọ́ síbẹ̀ (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) tabi bẹ́ ìtànka OpenAmer.',
+      sshErrPlatform:
+        'Àpẹrẹ àlàáfíà tí a kò ṣe àtìlẹ́yin. Ìpinnu SSH OpenAmer Desktop ṣe àtìlẹ́yin Linux, macOS, àti Windows àlàáfíà.',
       sshErrTimeout: 'Ìbànújẹ SSH ti kúrò. Alábò lè kò sí wà tabi ń sun.',
       sshErrUpdateRequired: 'Yí OpenAmer padà ní àlàáfíà ṣíi kọ́lé pẹlu Desktop SSH.',
-      sshErrUnknown: 'Ìbànújẹ SSH ti kúrò.',
+      sshErrUnknown: 'Ìbànújẹ SSH ti kúrò.'
     },
     mcp: {
       gatewayUnavailableMessage: 'Tun ẹnu-ọ̀nà so pọ̀ kí o tó tún MCP gbé.',
@@ -629,10 +654,11 @@ export const yo = defineLocale({
       catalogInstallStarted: name => `Ń gbé ${name} lórí... ṣe àfikún fún ìpinnu tuntun nígbà tí a bá ti ṣẹ́dáa.`,
       catalogInstallFailed: name => `Kò ṣẹ́dáa láti gbé ${name} lórí`,
       catalogEnvPrompt: name => `${name} nílò àtúnṣe`,
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} ti gba`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} ti gba`,
       authenticatedMessage: (server, count) => `${server}: ${count} ohun-ṣiṣẹ́`,
       enableTool: tool => `Gba ${tool}`,
-      disableTool: tool => `Kí ${tool}`,
+      disableTool: tool => `Kí ${tool}`
     },
     toolsets: {
       notSet: 'Kò tíì ṣètò',
@@ -678,9 +704,10 @@ export const yo = defineLocale({
         unavailable: 'Kò wà',
         inUse: 'Ní ṣíṣẹ́',
         selectedTitle: 'Ìpínlẹ̀ ti yan',
-        selectedMessage: backend => `Àwọn àfíkun Ìpinnu àfikun ṣẹ̀dáà ṣíṣẹ́ nípa ${backend}. Ṣe àfikún fún àwọn ìpinnu tuntun.`,
+        selectedMessage: backend =>
+          `Àwọn àfíkun Ìpinnu àfikun ṣẹ̀dáà ṣíṣẹ́ nípa ${backend}. Ṣe àfikún fún àwọn ìpinnu tuntun.`,
         failedSelect: backend => `Kò ṣeé yan ${backend}`,
-        needsSetupHint: 'O lè yan ìpínlẹ̀ yìí báyìí — àwọn àfíkun yóò kúṣẹ́ kó ṣeé to ìpinnu.',
+        needsSetupHint: 'O lè yan ìpínlẹ̀ yìí báyìí — àwọn àfíkun yóò kúṣẹ́ kó ṣeé to ìpinnu.'
       },
       loadingConfig: 'Ń gbé ìṣètò wọlé',
       savedTitle: 'A fipamọ́ ẹ̀rí',
@@ -705,7 +732,7 @@ export const yo = defineLocale({
       failedSelectCapability: provider => `Kò ṣeé ṣe ${provider}`,
       modelCount: count => `Ẹ̀dá ${count}${count === 1 ? '' : 's'}`,
       modelSelectedMessage: model => `${model} ṣe àfikún fún àwọn ìpinnu tuntun.`,
-      failedSelectModel: model => `Kò ṣeé yan ${model}`,
+      failedSelectModel: model => `Kò ṣeé yan ${model}`
     },
     providers: {
       connectAnother: 'Sopọ́ olùpèsè mìíràn',
@@ -718,7 +745,8 @@ export const yo = defineLocale({
       noKeysMatch: 'Kò sí olùpèsè tó bá ìwádìí rẹ mu.',
       localEndpoint: {
         title: 'Ibi ìparí àdúgbò / àkànṣe',
-        description: 'Tọ́ OpenAmer sí ibi ìparí èyíkéyìí tó bá OpenAI mu (Zyphra, vLLM, llama.cpp, Ollama, àti bẹ́ẹ̀ bẹ́ẹ̀ lọ).',
+        description:
+          'Tọ́ OpenAmer sí ibi ìparí èyíkéyìí tó bá OpenAI mu (Zyphra, vLLM, llama.cpp, Ollama, àti bẹ́ẹ̀ bẹ́ẹ̀ lọ).'
       },
       loading: 'Ń gbé àwọn olùpèsè wọlé...',
       connectAccount: 'Pín àkọ́lé',
@@ -729,27 +757,31 @@ export const yo = defineLocale({
       removeConfirm: provider => `Fí ${provider} sílẹ?`,
       removeExternalGeneric: provider => `A ṣe àkóso ${provider} pẹ̀lú CLI rẹ̀ — fí sílẹ̀ níbí.`,
       removeKeyManaged: provider => `A ṣe àkúnya ${provider} láti kí API. Fí sílẹ̀ láti API Keys.`,
-      removeTerminalConfirm: (provider, command) => `Fagun ${provider}? Yìí ṣe "${command}" ní terminal láti farapa àǹfààní.`,
+      removeTerminalConfirm: (provider, command) =>
+        `Fagun ${provider}? Yìí ṣe "${command}" ní terminal láti farapa àǹfààní.`,
       removeTerminalRunning: provider => `Ń ṣe ${provider} fagun ní terminal…`,
       removedMessage: provider => `A ti fí ${provider} sílẹ̀.`,
-      failedRemove: provider => `Kò lè fí ${provider} sílẹ̀`,
+      failedRemove: provider => `Kò lè fí ${provider} sílẹ̀`
     },
     sessions: {
       loading: 'Ń gbé àwọn ìjíròrò tí a fipamọ́ wọlé…',
       archivedTitle: 'Àwọn ìjíròrò tí a fipamọ́',
-      archivedIntro: 'A fi àwọn ìjíròrò tí a fipamọ́ pamọ́ kúrò ní ọ̀wọ̀ ẹ̀gbẹ́ ṣùgbọ́n wọ́n ní gbogbo àwọn ìfiranṣẹ́ wọn. Tẹ Ctrl/⌘-click ìjíròrò kan ní ọ̀wọ̀ ẹ̀gbẹ́ láti fipamọ́ rẹ̀.',
+      archivedIntro:
+        'A fi àwọn ìjíròrò tí a fipamọ́ pamọ́ kúrò ní ọ̀wọ̀ ẹ̀gbẹ́ ṣùgbọ́n wọ́n ní gbogbo àwọn ìfiranṣẹ́ wọn. Tẹ Ctrl/⌘-click ìjíròrò kan ní ọ̀wọ̀ ẹ̀gbẹ́ láti fipamọ́ rẹ̀.',
       emptyArchivedTitle: 'Kò sí ohun tí a fipamọ́',
       emptyArchivedDesc: 'Fipamọ́ ìjíròrò kí o lè fi pamọ́ síbí.',
       unarchive: 'Yọ kúrò nínú ìfipamọ́',
       deletePermanently: 'Paarẹ́ pátápátá',
       restored: 'A mú padà',
       autoArchiveTitle: 'Àfipamọ́ aládàáṣe àwọn ìjíròrò àtijọ́',
-      autoArchiveDesc: 'Fipamọ́ àwọn ìjíròrò tí o kò fọwọ́ kàn fún ìgbà díẹ̀ lọ́nà aládàáṣe. A kì í fipamọ́ àwọn ìjíròrò tí a fín mọ́, a kò sì pa ohunkóhun rẹ́ — àwọn ìjíròrò tí a fipamọ́ kàn ń lọ síbí.',
+      autoArchiveDesc:
+        'Fipamọ́ àwọn ìjíròrò tí o kò fọwọ́ kàn fún ìgbà díẹ̀ lọ́nà aládàáṣe. A kì í fipamọ́ àwọn ìjíròrò tí a fín mọ́, a kò sì pa ohunkóhun rẹ́ — àwọn ìjíròrò tí a fipamọ́ kàn ń lọ síbí.',
       autoArchiveDaysLabel: 'Fipamọ́ lẹ́yìn',
       autoArchiveDaysUnit: 'ọjọ́ àìṣiṣẹ́',
       autoArchiveFailed: 'Kò lè ṣe àtúnṣe àfipamọ́ aládàáṣe',
       defaultDirTitle: 'Folda iṣẹ́ àdáṣe',
-      defaultDirDesc: 'Àwọn ìjíròrò tuntun máa ń bẹ̀rẹ̀ nínú folda yìí àyàfi tí o bá yan òmíràn. Fi sílẹ̀ láìṣètò láti lo folda ilé rẹ.',
+      defaultDirDesc:
+        'Àwọn ìjíròrò tuntun máa ń bẹ̀rẹ̀ nínú folda yìí àyàfi tí o bá yan òmíràn. Fi sílẹ̀ láìṣètò láti lo folda ilé rẹ.',
       defaultDirUpdated: 'A ti ṣe àtúnṣe folda iṣẹ́ àdáṣe — bẹ̀rẹ̀ ìjíròrò tuntun (Ctrl/⌘+N) kí ó lè wúlò',
       change: 'Yí padà',
       choose: 'Yan',
@@ -762,7 +794,7 @@ export const yo = defineLocale({
       clearDirFailed: 'Kò lè nu folda àdáṣe',
       messages: count => `${count} ${count === 1 ? 'message' : 'messages'}`,
       deleteConfirm: title => `Parí "${title}" ní gbogbo igba? Yìí kò lè padà.`,
-      defaultsTo: label => `Ṣíṣe fún ${label}.`,
+      defaultsTo: label => `Ṣíṣe fún ${label}.`
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
@@ -780,7 +812,7 @@ export const yo = defineLocale({
       imported: 'Ẹ̀tọ́ ti wá',
       invalidJson: 'JSON ẹ̀tọ́ kò ṣe',
       keepAwakeTitle: 'Jẹ́ kí kọ́mputa wá',
-      keepAwakeDesc: 'Fi ìpinnu yì sun nínú ìgbà gbogbo tabi lórí ọ̀rọ̀-álé. Ìtàn lè yọ́.',
+      keepAwakeDesc: 'Fi ìpinnu yì sun nínú ìgbà gbogbo tabi lórí ọ̀rọ̀-álé. Ìtàn lè yọ́.'
     },
     credentials: {
       pasteKey: 'Tẹ kí',
@@ -790,7 +822,7 @@ export const yo = defineLocale({
       couldNotSave: 'Kò lè kẹ́ ẹ̀kọ́.',
       remove: 'Fífi',
       getKey: 'Gba kí kan',
-      saving: 'Ń kẹ́',
+      saving: 'Ń kẹ́'
     },
     envActions: {
       actionsFor: label => `Ìṣẹ́ fún ${label}`,
@@ -801,12 +833,12 @@ export const yo = defineLocale({
       revealValue: 'Ṣàlàyé ẹ̀dá',
       replace: 'Yí padà',
       set: 'Ṣeto',
-      clear: 'Parí',
+      clear: 'Parí'
     },
     keys: {
       loading: 'Ń gbé API kíì àti àfihàn sílẹ̀...',
       failedLoad: 'API kíì kò gbé wá',
-      empty: 'Kò sí ìtọ́ka tí a ṣe ní àkọ́lé yìí.',
+      empty: 'Kò sí ìtọ́ka tí a ṣe ní àkọ́lé yìí.'
     },
     model: {
       loading: 'Ń gbé ṣeto àpẹrẹ lórí...',
@@ -827,42 +859,42 @@ export const yo = defineLocale({
       providerDefault: '(àkóso olùfẹ́)',
       fallbackAdd: 'Kun àfikún',
       fallbackEmpty: 'Kò sí àpẹrẹ àfikún — a lo àpẹrẹ àkóso tí a kò bá ṣẹ́dáa.',
-      notInCatalog: "kò wà ní orúkọ ẹ̀dá àwọn mọ́dèl tó wà ní àwọn olùfẹ́yìnmi yìí — ìpinnu lè wáyé sí àfikun tó dá lórí.",
+      notInCatalog: 'kò wà ní orúkọ ẹ̀dá àwọn mọ́dèl tó wà ní àwọn olùfẹ́yìnmi yìí — ìpinnu lè wáyé sí àfikun tó dá lórí.',
       tasks: {
         vision: {
           label: 'Ìmọ̀rá',
-          hint: 'Ìtúpalẹ̀ àwọn àwòrán',
+          hint: 'Ìtúpalẹ̀ àwọn àwòrán'
         },
         web_extract: {
           label: 'Gba lórí wẹ́b',
-          hint: 'Ìdákẹ́kọ àwọn ewé',
+          hint: 'Ìdákẹ́kọ àwọn ewé'
         },
         compression: {
           label: 'Ìfífi',
-          hint: 'Ìfífi àkọ́lé',
+          hint: 'Ìfífi àkọ́lé'
         },
         skills_hub: {
           label: 'Ọ̀dọ̀ àwọn ìmọ̀',
-          hint: 'Wá àwọn ìmọ̀',
+          hint: 'Wá àwọn ìmọ̀'
         },
         approval: {
           label: 'Ìgbàgbọ́',
-          hint: 'Ọlọ́fẹ́ auto-gbagbọ́',
+          hint: 'Ọlọ́fẹ́ auto-gbagbọ́'
         },
         mcp: {
           label: 'MCP',
-          hint: 'Ìpinnu ìṣẹ́ MCP',
+          hint: 'Ìpinnu ìṣẹ́ MCP'
         },
         title_generation: {
           label: 'Dá orúkọ',
-          hint: 'Àwọn orúkọ ìjọba',
+          hint: 'Àwọn orúkọ ìjọba'
         },
         curator: {
           label: 'Olùdájú',
-          hint: 'Ìwádìí lò ìmọ̀',
-        },
-      },
-    },
+          hint: 'Ìwádìí lò ìmọ̀'
+        }
+      }
+    }
   },
   language: {
     label: 'Èdè',
@@ -871,7 +903,7 @@ export const yo = defineLocale({
     saveError: 'Ìmúdójúìwọ̀n èdè kùnà',
     switchTo: 'Yí èdè',
     searchPlaceholder: 'Wá èdè…',
-    noResults: 'Kò rí èdè kankan',
+    noResults: 'Kò rí èdè kankan'
   },
   skills: {
     tabSkills: 'Àwọn ọgbọ́n',
@@ -890,7 +922,8 @@ export const yo = defineLocale({
     noDescription: 'Kò sí àpèjúwe.',
     configured: 'Ti ṣètò',
     needsKeys: 'Nílò àwọn kọ́kọ́rọ́',
-    visionModelHint: 'Ìrí ń lo ìṣètò àwòṣe olùrànlọ́wọ́ rẹ — àwòṣe tí ó lè ṣiṣẹ́ pẹ̀lú àwòrán ni a ń yàn níbẹ̀, kì í ṣe fún olùpèsè kọ̀ọ̀kan níbí.',
+    visionModelHint:
+      'Ìrí ń lo ìṣètò àwòṣe olùrànlọ́wọ́ rẹ — àwòṣe tí ó lè ṣiṣẹ́ pẹ̀lú àwòrán ni a ń yàn níbẹ̀, kì í ṣe fún olùpèsè kọ̀ọ̀kan níbí.',
     visionModelLink: 'Yan àwòṣe ìrí ní Ètò → Àwọn àwòṣe',
     skillsLoadFailed: 'Ó kùnà láti gbé àwọn ọgbọ́n wọlé',
     toolsetsRefreshFailed: 'Ó kùnà láti tún àwọn àpapọ̀ irinṣẹ́ ṣe',
@@ -908,7 +941,7 @@ export const yo = defineLocale({
     provenance: {
       agent: 'Tí a kọ́',
       bundled: 'Àdáni',
-      hub: 'Ibùdó',
+      hub: 'Ibùdó'
     },
     changesApplyNewSessions: 'Àwọn ìyípadà máa kan àwọn ìgbà tuntun.',
     skillUpdated: 'Ọgbọ́n ti ṣe àtúnṣe',
@@ -923,7 +956,8 @@ export const yo = defineLocale({
       connectingHubs: 'Ń sopọ̀ mọ́ àwọn ibudo ọgbọ́n...',
       connectedHubs: 'Àwọn ibudo tí ó sopọ̀:',
       featured: 'Àwọn ọgbọ́n àfihàn',
-      landingHint: 'Wá ibudo náà láti wo àwọn ọgbọ́n tí a lè fi sórí ẹ̀rọ láti àkójọpọ̀ osise, GitHub, àti àwọn orísun àwùjọ.',
+      landingHint:
+        'Wá ibudo náà láti wo àwọn ọgbọ́n tí a lè fi sórí ẹ̀rọ láti àkójọpọ̀ osise, GitHub, àti àwọn orísun àwùjọ.',
       noResults: 'A kò rí ọgbọ́n tí ó bá mu nínú ibudo náà.',
       installed: 'Ti fi sórí ẹ̀rọ',
       install: 'Fi sórí ẹ̀rọ',
@@ -941,7 +975,7 @@ export const yo = defineLocale({
       trust: {
         builtin: 'àdáni',
         trusted: 'Tí a gbẹ́kẹ̀lé',
-        community: 'àwùjọ',
+        community: 'àwùjọ'
       },
       verdictSafe: 'Láàbò',
       verdictCaution: 'Ṣọ́ra',
@@ -961,7 +995,7 @@ export const yo = defineLocale({
       timedOut: sources => `Ọjọ́ ti pari: ${sources}`,
       findings: count => `${count} n wá${count === 1 ? '' : 's'}`,
       installStarted: name => `Ń fi ${name} sori...`,
-      uninstallStarted: name => `Ń gba ${name} wá...`,
+      uninstallStarted: name => `Ń gba ${name} wá...`
     },
     tabMcp: 'MCP',
     toolsetsEnabled: (enabled, total) => `Àwọn ìgbésí ayé ${enabled}/${total} ti wulẹ̀`,
@@ -979,7 +1013,8 @@ export const yo = defineLocale({
     searchPlugins: 'Wá àwọn plúgíín...',
     pluginsCount: n => `${n} àfikún`,
     pluginsEmptyTitle: 'Kò sí plúgíín kankan tí a rí',
-    pluginsEmptyDesc: 'Fi ọkan kan sínú rẹ̀ láti inú repository Git ní òkè — àwọn plúgíín ẹjọ́ kò ní ṣiṣẹ́ títí tí a ó fi gbé wọn sise.',
+    pluginsEmptyDesc:
+      'Fi ọkan kan sínú rẹ̀ láti inú repository Git ní òkè — àwọn plúgíín ẹjọ́ kò ní ṣiṣẹ́ títí tí a ó fi gbé wọn sise.',
     pluginsNoMatch: 'Kò sí plúgíín kankan tí ó bá ìwádìí yìí mu',
     pluginsLoadFailed: 'Kò ṣeé ṣe láti gba àwọn plúgíín',
     pluginsInstall: 'Fi sori ẹrọ',
@@ -993,9 +1028,10 @@ export const yo = defineLocale({
     pluginsSearchFailed: 'Ìwádìí GitHub kùnà',
     pluginsDiscoverAction: query => `Wá "${query}" lórí GitHub`,
     pluginsDiscoverResults: (n, query) => `${n} àwọn ibi ipamọ́ tí a fi àmì openamer-plugin fún "${query}"`,
-    pluginsDiscoverEmpty: query => `Kò sí nǹkan kan lórí GitHub fún "${query}" — ìwádìí yìí ń wá àwọn repository tí ó ní topic openamer-plugin nìkan, bẹ́ẹ̀ ni ìwádìí GitHub tí kò ní authentication ní àwọn ìpín tí ó le ṣe. Fi onílé/repo tí ó ṣeéye sínú rẹ̀ ní òkè dípò rẹ̀.`,
+    pluginsDiscoverEmpty: query =>
+      `Kò sí nǹkan kan lórí GitHub fún "${query}" — ìwádìí yìí ń wá àwọn repository tí ó ní topic openamer-plugin nìkan, bẹ́ẹ̀ ni ìwádìí GitHub tí kò ní authentication ní àwọn ìpín tí ó le ṣe. Fi onílé/repo tí ó ṣeéye sínú rẹ̀ ní òkè dípò rẹ̀.`,
     pluginsStatusInactive: 'kò ṣiṣẹ́',
-    pluginsToggleFailed: 'Kò ṣeé ṣe láti yí ipò plúgíín náà padà',
+    pluginsToggleFailed: 'Kò ṣeé ṣe láti yí ipò plúgíín náà padà'
   },
   commandCenter: {
     logSearchPlaceholder: 'Ṣe àlẹmọ́ àwọn ìlà àkọsílẹ̀...',
@@ -1041,7 +1077,7 @@ export const yo = defineLocale({
       resetConfirm: target => `Pa ${target}? Kò lè padà.`,
       resetDone: files => `Ti pa ${files}.`,
       actionStarted: name => `${name} ti bẹ́rẹ̀ — ń tẹ́kà ìtàn...`,
-      actionFailed: name => `${name} kò gbọ́dọ̀ bẹ́rẹ̀`,
+      actionFailed: name => `${name} kò gbọ́dọ̀ bẹ́rẹ̀`
     },
     paletteTitle: 'Pẹlẹtì àṣẹ',
     back: 'Pada',
@@ -1068,7 +1104,7 @@ export const yo = defineLocale({
       generatedTag: 'Ti ṣẹ̀dá',
       adoptFailed: 'Kò lè gba ẹran ọ̀sìn yẹn.',
       toggleFailed: 'Kò lè yí ẹran ọ̀sìn padà.',
-      noneAvailable: 'Kò sí ẹran ọ̀sìn — yan ọ̀kan ní ìsàlẹ̀ láti fi sínú.',
+      noneAvailable: 'Kò sí ẹran ọ̀sìn — yan ọ̀kan ní ìsàlẹ̀ láti fi sínú.'
     },
     generatePet: {
       title: 'Ṣẹ̀dá ẹran ọ̀sìn',
@@ -1087,17 +1123,18 @@ export const yo = defineLocale({
       hatchSaving: 'Ó fẹ́rẹ̀ dé…',
       namePlaceholder: 'Sọ orúkọ ẹran ọ̀sìn rẹ',
       hatchRow: (_state, done, total) => `Okugoba ekifuba ${done} okuva mu ${total}…`,
-      staleBackend: 'Weza OpenAmer okuleeta ebintu eby\'okulabirako.',
+      staleBackend: "Weza OpenAmer okuleeta ebintu eby'okulabirako.",
       backgroundHint: 'Oyinza okifunga — OpenAmer ejikugamba nga wezize.',
-      slowProviderHint: 'Kino kiyinza okutwala edaki ez\'emu',
+      slowProviderHint: "Kino kiyinza okutwala edaki ez'emu",
       remix: 'Kukyusa',
       remixConfirmTitle: 'Okyusa enno?',
-      remixConfirmBody: 'Kino kireeta ebikwata ku nteekateeka empya okukozesa kino nga kitandikiro. Kiyinza okutwala edaki ez\'emu.',
+      remixConfirmBody:
+        "Kino kireeta ebikwata ku nteekateeka empya okukozesa kino nga kitandikiro. Kiyinza okutwala edaki ez'emu.",
       genericError: 'Okuleeta kyasalawo — geerako nate oba tereke ekigambo ekigukuyambako.',
-      referenceImageTooLarge: 'Ekifaananyi ky\'okulabirako kinene nnyo. Kozesa ekikoma ku 16 MB.',
+      referenceImageTooLarge: "Ekifaananyi ky'okulabirako kinene nnyo. Kozesa ekikoma ku 16 MB.",
       referenceImageInvalid: 'Tusobola okusoma ekifaananyi kino. Kozesa PNG, JPG, WebP, oba GIF.',
       adopt: 'Kuzza',
-      startOver: 'Tandika okusaasa',
+      startOver: 'Tandika okusaasa'
     },
     close: 'Funga ekiti kya kutegeka',
     startInBranch: branch => `Okwogamba okusaasa mu ${branch}`,
@@ -1111,7 +1148,7 @@ export const yo = defineLocale({
       install: 'Teeka',
       installing: 'Kiteekebwa...',
       installed: 'Kyateekebwa',
-      installs: count => `${count} bateekebwa`,
+      installs: count => `${count} bateekebwa`
     },
     settingsFields: 'Ebikwata ku nteekateeka',
     mcpServers: 'Àwọn sẹ́bà MCP',
@@ -1120,49 +1157,49 @@ export const yo = defineLocale({
       maintenance: 'Okulungula',
       sessions: 'Ebiseera',
       system: 'Sisitemu',
-      usage: 'Okukozesa',
+      usage: 'Okukozesa'
     },
     sectionDescriptions: {
-      maintenance: 'Okunoonya, okugumiza, omulabirizi, n\'ebikwata ku kutegeka',
+      maintenance: "Okunoonya, okugumiza, omulabirizi, n'ebikwata ku kutegeka",
       sessions: 'Noonya era olungula ebiseera',
       system: 'Ìpinnu, àwọn ìtàn, àti àwọn ìṣẹ́ ọ̀rọ̀',
-      usage: 'Tóókùn, ìbáṣe, àti ìṣẹ́ ọ̀rọ̀ nípa àkókò',
+      usage: 'Tóókùn, ìbáṣe, àti ìṣẹ́ ọ̀rọ̀ nípa àkókò'
     },
     nav: {
       newChat: {
         title: 'Ìpinnu tuntun',
-        detail: 'Bẹ́rẹ̀ ìpinnu tuntun',
+        detail: 'Bẹ́rẹ̀ ìpinnu tuntun'
       },
       settings: {
         title: 'Ẹ̀tọ́',
-        detail: 'Ṣètó OpenAmer dẹ́skítọ́p',
+        detail: 'Ṣètó OpenAmer dẹ́skítọ́p'
       },
       skills: {
         title: 'Àgbègbè',
-        detail: 'Ọ̀rọ̀, àwọn ọ̀rọ̀, àti àwọn MCP sẹ́vá',
+        detail: 'Ọ̀rọ̀, àwọn ọ̀rọ̀, àti àwọn MCP sẹ́vá'
       },
       messaging: {
         title: 'Ìfọkànsìn',
-        detail: 'Ṣètó Telegram, Slack, Discord, àti bẹ́ẹ̀lọ́',
+        detail: 'Ṣètó Telegram, Slack, Discord, àti bẹ́ẹ̀lọ́'
       },
       artifacts: {
         title: 'Àwọn ohun tí a dá',
-        detail: 'Wàwá àwọn ìdáyọ̀ tí a dá',
-      },
+        detail: 'Wàwá àwọn ìdáyọ̀ tí a dá'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'Pánẹ̀l ìpinnu',
-        detail: 'Wá, fífi pín, àti ṣíṣẹ́ ìpinnu',
+        detail: 'Wá, fífi pín, àti ṣíṣẹ́ ìpinnu'
       },
       system: {
         title: 'Pánẹ̀l ọ̀rọ̀',
-        detail: 'Ìpinnu gẹ́tìwé, àwọn ìtàn, tún ṣíṣẹ́ síi/ìmúdájú',
+        detail: 'Ìpinnu gẹ́tìwé, àwọn ìtàn, tún ṣíṣẹ́ síi/ìmúdájú'
       },
       usage: {
         title: 'Pánẹ̀l ìlo',
-        detail: 'Tóókùn, ìbáṣe, àti ìṣẹ́ ọ̀rọ̀',
-      },
+        detail: 'Tóókùn, ìbáṣe, àti ìṣẹ́ ọ̀rọ̀'
+      }
     },
     providerNavigate: 'Wá',
     providerSessions: 'Àwọn ìpinnu',
@@ -1206,7 +1243,7 @@ export const yo = defineLocale({
     noSkillActivity: 'Kò sí ìṣẹ́ ọgbọ́n tẹ́lẹ̀.',
     actions: count => `Ìṣẹ́ ${count}`,
     logFile: 'Fáìlì ìtàn',
-    logLevel: 'Ìpínlẹ̀',
+    logLevel: 'Ìpínlẹ̀'
   },
   messaging: {
     search: 'Wá ìfọ̀rọ̀wérọ̀...',
@@ -1221,7 +1258,7 @@ export const yo = defineLocale({
       not_configured: 'Fẹ́ Ẹ̀tọ́',
       pending_restart: 'Tún bẹ́rẹ̀ fẹ́',
       retrying: 'Ń ṣe tẹ́lẹ̀',
-      startup_failed: 'Ìbẹ́rẹ̀ ti kú',
+      startup_failed: 'Ìbẹ́rẹ̀ ti kú'
     },
     unknown: 'Kò mọ́',
     hintPendingRestart: 'Tún àfikún bẹ́rẹ̀ láti àwọn àpẹrẹ ìpinnu kí ó tó ṣe àyíká yìí.',
@@ -1260,127 +1297,126 @@ export const yo = defineLocale({
       TELEGRAM_BOT_TOKEN: {
         label: 'Token bọ́t',
         help: 'Dá bọ́t pẹ́lú @BotFather, ṣugbọn tẹ token tí ó fún ẹ.',
-        placeholder: 'Tẹ token bọ́t Telegram',
+        placeholder: 'Tẹ token bọ́t Telegram'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'Àwọn ID olùṣe Telegram tí a gba',
-        help: 'Àkíyèsí. Àwọn ID nọ́mbà tí a yọ́sí pẹ́lú kọ́ma láti @userinfobot. Láìsí yì, eníkan lè DM bọ́t rẹ.',
+        help: 'Àkíyèsí. Àwọn ID nọ́mbà tí a yọ́sí pẹ́lú kọ́ma láti @userinfobot. Láìsí yì, eníkan lè DM bọ́t rẹ.'
       },
       TELEGRAM_PROXY: {
         label: 'URL Proxy',
-        help: 'Nikan ní ìlòye ní àwọn nẹ́tìwọ̀kí tí a gba Telegram.',
+        help: 'Nikan ní ìlòye ní àwọn nẹ́tìwọ̀kí tí a gba Telegram.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Token bọ́t',
-        help: 'Dá ìṣẹ́ ní Pọ́ọ́tì Alábápẹ̀ Discord, fi bọ́t kún, ṣugbọn tẹ token rẹ.',
+        help: 'Dá ìṣẹ́ ní Pọ́ọ́tì Alábápẹ̀ Discord, fi bọ́t kún, ṣugbọn tẹ token rẹ.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'Àwọn ID olùṣe Discord tí a gba',
-        help: 'Àkíyèsí. Àwọn ID olùṣe Discord tí a yọ́sí pẹ́lú kọ́ma.',
+        help: 'Àkíyèsí. Àwọn ID olùṣe Discord tí a yọ́sí pẹ́lú kọ́ma.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Àkúnya àdájọ́',
-        help: 'akọ́kọ́, gbogbo, tabi kuro.',
+        help: 'akọ́kọ́, gbogbo, tabi kuro.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Gba gbogbo awọn olùṣe Discord',
-        help: 'Ìdájọ́ nípa àkọ́lé. Bí ó jẹ́ òótọ́, gbogbo ènìyàn lè DM bọ́tì kò sí lísìtì àlàáfíà.',
+        help: 'Ìdájọ́ nípa àkọ́lé. Bí ó jẹ́ òótọ́, gbogbo ènìyàn lè DM bọ́tì kò sí lísìtì àlàáfíà.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'ID àkọ́lé ilera',
-        help: 'Àkọ́lé tí bọ́tì ṣe fí ohun-ìtànṣe tó wà ní àfikun ṣí (ìdáṣí cron, ìtànṣe).',
+        help: 'Àkọ́lé tí bọ́tì ṣe fí ohun-ìtànṣe tó wà ní àfikun ṣí (ìdáṣí cron, ìtànṣe).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Orúkọ àkọ́lé ilera',
-        help: 'Orúkọ tí a ṣe fi hàn fún àkọ́lé ilera ní àkọ́lé àti ìdáṣí ìpinnu.',
+        help: 'Orúkọ tí a ṣe fi hàn fún àkọ́lé ilera ní àkọ́lé àti ìdáṣí ìpinnu.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Gba gbogbo awọn olùṣe iMessage',
-        help: 'Bí ó jẹ́ òótọ́, jẹ́wọ́ lísìtì àlàáfíà BlueBubbles.',
+        help: 'Bí ó jẹ́ òótọ́, jẹ́wọ́ lísìtì àlàáfíà BlueBubbles.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Gba gbogbo awọn olùṣe Mattermost',
+        label: 'Gba gbogbo awọn olùṣe Mattermost'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Àkọ́lé ilera',
+        label: 'Àkọ́lé ilera'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Gba gbogbo awọn olùṣe QQ',
+        label: 'Gba gbogbo awọn olùṣe QQ'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'Àkọ́lé ilera QQ',
-        help: 'Àkọ́lé tabi Ẹgbẹ́ àlàáfíà fún ìfọkùsìn cron.',
+        help: 'Àkọ́lé tabi Ẹgbẹ́ àlàáfíà fún ìfọkùsìn cron.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'Orúkọ àkọ́lé ilera QQ',
+        label: 'Orúkọ àkọ́lé ilera QQ'
       },
       SLACK_BOT_TOKEN: {
         label: 'Tóókùn bọ́tì Slack',
         help: 'Lò tóókùn bọ́tì láti OAuth & Ìlérí nípa bẹ́ẹ̀ kó ṣe fífi Slack app rẹ sílẹ̀.',
-        placeholder: 'Tẹ́lẹ̀ tóókùn bọ́tì Slack',
+        placeholder: 'Tẹ́lẹ̀ tóókùn bọ́tì Slack'
       },
       SLACK_APP_TOKEN: {
         label: 'Tóókùn apẹrẹ Slack',
         help: 'Lò tóókùn apẹ̀rẹ tí a nilo fún Ìpinnu Socket.',
-        placeholder: 'Tẹ́lẹ̀ tóókùn apẹrẹ Slack',
+        placeholder: 'Tẹ́lẹ̀ tóókùn apẹrẹ Slack'
       },
       SLACK_ALLOWED_USERS: {
         label: 'ID olùṣe Slack tí a gba',
-        help: 'Ìtàn. ID olùṣe Slack tí a yọ́ kí í jẹ́ kòmà.',
+        help: 'Ìtàn. ID olùṣe Slack tí a yọ́ kí í jẹ́ kòmà.'
       },
       MATTERMOST_URL: {
         label: 'URL Ìjọba',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Tóókùn bọ́tì',
+        label: 'Tóókùn bọ́tì'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'ID olùṣe tí a gba',
-        help: 'Ìtàn. ID olùṣe Mattermost tí a yọ́ kí í jẹ́ kòmà.',
+        help: 'Ìtàn. ID olùṣe Mattermost tí a yọ́ kí í jẹ́ kòmà.'
       },
       MATRIX_HOMESERVER: {
         label: 'URL Ìjọba Ilera',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Tóókùn Ìbànújẹ',
+        label: 'Tóókùn Ìbànújẹ'
       },
       MATRIX_USER_ID: {
         label: 'ID olùṣe bọ́tì',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'ID olùṣe Matrix tí a gba',
-        help: 'Ìtàn. ID olùṣe tí a yọ́ kí í jẹ́ kòmà ní fọ́matì @user:server.',
+        help: 'Ìtàn. ID olùṣe tí a yọ́ kí í jẹ́ kòmà ní fọ́matì @user:server.'
       },
       SIGNAL_HTTP_URL: {
         label: 'URL Ìpinnu Signal',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'URL tí a ṣe lò fún signal-cli REST bridge tí ó ṣe ṣíṣẹ́.',
+        help: 'URL tí a ṣe lò fún signal-cli REST bridge tí ó ṣe ṣíṣẹ́.'
       },
       SIGNAL_ACCOUNT: {
         label: 'Nọ́mbà fóònù',
-        help: 'Nọ́mbà tí a fòkànsìn pẹ́lú bridge signal-cli rẹ.',
+        help: 'Nọ́mbà tí a fòkànsìn pẹ́lú bridge signal-cli rẹ.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Awọn olùṣà Signal tí a gba',
-        help: 'Tó ṣeé ṣe. Awọn àpẹrẹ Signal tí a yọ́sí kóma.',
+        help: 'Tó ṣeé ṣe. Awọn àpẹrẹ Signal tí a yọ́sí kóma.'
       },
       WHATSAPP_ENABLED: {
         label: 'Ṣe WhatsApp bridge ṣeé ṣe',
-        help: 'Ṣeto lẹ́wa lórí ẹ̀rọ̀ ìpínlẹ̀ kẹ́rinlá. Fí sílẹ̀ bí a kò mọ̀ pé o ní fẹ́.',
+        help: 'Ṣeto lẹ́wa lórí ẹ̀rọ̀ ìpínlẹ̀ kẹ́rinlá. Fí sílẹ̀ bí a kò mọ̀ pé o ní fẹ́.'
       },
       WHATSAPP_MODE: {
-        label: 'Àkúnṣe bridge',
+        label: 'Àkúnṣe bridge'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Awọn olùṣà WhatsApp tí a gba',
-        help: 'Tó ṣeé ṣe. Nọ́mbà foonu tí a yọ́sí kóma tabi WhatsApp IDs.',
-      },
+        help: 'Tó ṣeé ṣe. Nọ́mbà foonu tí a yọ́sí kóma tabi WhatsApp IDs.'
+      }
     },
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   cron: {
     days: {
@@ -1391,11 +1427,12 @@ export const yo = defineLocale({
       '4': 'Ọjọ́bọ',
       '5': 'Ẹtì',
       '6': 'Àbámẹ́ta',
-      '7': 'Àìkú',
+      '7': 'Àìkú'
     },
     topOfHour: 'Ní ìbẹ̀rẹ̀ wákàtí kọ̀ọ̀kan',
     newCron: 'Cron tuntun',
-    emptyDescNew: 'Ṣètò ìtọ́ni láti ṣiṣẹ́ lórí ìfọ̀rọ̀ cron. OpenAmer yóò ṣiṣẹ́ rẹ̀ kí ó sì fi àwọn àbájáde ránṣẹ́ sí ibi tí o bá yàn.',
+    emptyDescNew:
+      'Ṣètò ìtọ́ni láti ṣiṣẹ́ lórí ìfọ̀rọ̀ cron. OpenAmer yóò ṣiṣẹ́ rẹ̀ kí ó sì fi àwọn àbájáde ránṣẹ́ sí ibi tí o bá yàn.',
     emptyDescSearch: 'Gbìyànjú ìwádìí tó gbòòrò.',
     emptyTitleNew: 'Kò sí iṣẹ́ ìṣètò kankan',
     emptyTitleSearch: 'Kò sí ìbámu',
@@ -1439,14 +1476,14 @@ export const yo = defineLocale({
       paused: 'ó dúró',
       disabled: 'tí a tì',
       error: 'àṣìṣe',
-      completed: 'tí ó pé',
+      completed: 'tí ó pé'
     },
     deliveryLabels: {
       local: 'Kọ̀mputà yìí',
       telegram: 'Telegram',
       discord: 'Discord',
       slack: 'Slack',
-      email: 'Ìmeèlì',
+      email: 'Ìmeèlì'
     },
     scheduleLabels: {
       daily: 'Ní gbogbo ọjọ́',
@@ -1455,7 +1492,7 @@ export const yo = defineLocale({
       monthly: 'Ní gbogbo ọṣù',
       hourly: 'Ní gbogbo wákàtí',
       'every-15-minutes': 'Ní gbogbo ìṣẹ́jú mẹ́fà',
-      custom: 'Àtọ́kànwá',
+      custom: 'Àtọ́kànwá'
     },
     scheduleHints: {
       daily: 'Ní gbogbo ọjọ́ ní 9:00 Ọ̀rọ̀',
@@ -1464,7 +1501,7 @@ export const yo = defineLocale({
       monthly: 'Ọjọ́ àkọ́kọ́ ní gbogbo ọṣù ní 9:00 Ọ̀rọ̀',
       hourly: 'Lórí gbogbo wákàtí',
       'every-15-minutes': 'Ní gbogbo ìṣẹ́jú mẹ́fà',
-      custom: 'Ìtọ́kasí Cron tabi èdè àṣeyọrí',
+      custom: 'Ìtọ́kasí Cron tabi èdè àṣeyọrí'
     },
     dayFallback: value => `ọjọ́ ${value}`,
     everyDayAt: time => `Ní gbogbo ọjọ́ ní ${time}`,
@@ -1499,7 +1536,7 @@ export const yo = defineLocale({
     createAction: 'Dá cron',
     tabs: {
       jobs: 'Ìṣẹ́',
-      blueprints: 'Àkúnṣe',
+      blueprints: 'Àkúnṣe'
     },
     blueprints: {
       tab: 'Àkúnṣe',
@@ -1513,8 +1550,8 @@ export const yo = defineLocale({
       loading: 'Ń gbé àkúnṣe...',
       failedLoad: 'Kò lè gbé àkúnṣe',
       emptyTitle: 'Kò sí àkúnṣe péye',
-      emptyDesc: 'Kò sí àkúnṣe ìtẹ́lẹ̀-ṣíṣe péye ní backend yìí.',
-    },
+      emptyDesc: 'Kò sí àkúnṣe ìtẹ́lẹ̀-ṣíṣe péye ní backend yìí.'
+    }
   },
   profiles: {
     refreshing: 'Ń sọ àwọn profáìlì di tuntun',
@@ -1592,7 +1629,7 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
     failedLoadSoul: 'Kùnà láti gbé SOUL.md wọlé',
     failedSaveSoul: 'Kùnà láti fi SOUL.md pamọ́',
     failedCreate: 'Kùnà láti ṣẹ̀dá profaili',
-    failedRename: 'Kùnà láti tún orúkọ̀ profaili ṣe',
+    failedRename: 'Kùnà láti tún orúkọ̀ profaili ṣe'
   },
   rightSidebar: {
     noProjectTitle: 'Kò sí projekiti',
@@ -1628,7 +1665,7 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
     collapseAll: 'Pa gbogbo folda mọ́',
     previewUnavailable: 'A ko le wo',
     couldNotPreview: path => `Ko le wo ${path}`,
-    unreadableBody: error => `Ko le ka folda yii (${error}).`,
+    unreadableBody: error => `Ko le ka folda yii (${error}).`
   },
   preview: {
     tab: 'Àfihàn',
@@ -1662,7 +1699,8 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
     unsavedChanges: 'Ayipada ti ko fipamọ',
     saveFailed: message => `Ko le fipamọ: ${message}`,
     diskChangedTitle: 'Faili ti yipada lori disiki',
-    diskChangedBody: 'Faili yii yipada lati igba ti o ṣii. Ṣe kọja pẹlu ẹya rẹ, tabi yọ awọn atunṣe rẹ kuro ki o tun gbe?',
+    diskChangedBody:
+      'Faili yii yipada lati igba ti o ṣii. Ṣe kọja pẹlu ẹya rẹ, tabi yọ awọn atunṣe rẹ kuro ki o tun gbe?',
     overwrite: 'Kọja',
     discardReload: 'Yọ & tun gbe',
     console: {
@@ -1683,7 +1721,7 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
       empty: 'Ko si ifiranṣẹ console sibẹ.',
       promptHeader: 'Console wo:',
       sentTitle: 'Fi ranṣẹ si ibaraẹnisọrọ',
-      sentMessage: count => `${count} ìkọsílẹ̀ inú àkọsílẹ̀ ${count === 1 ? 'y' : 'ies'} ti a fi kun olùkọsílẹ̀`,
+      sentMessage: count => `${count} ìkọsílẹ̀ inú àkọsílẹ̀ ${count === 1 ? 'y' : 'ies'} ti a fi kun olùkọsílẹ̀`
     },
     web: {
       appFailedToBoot: 'Áàpù àfihàn kùnà láti bẹ̀rẹ̀',
@@ -1713,12 +1751,13 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
       fileChanged: url => `Fáìlì yí padà, ń tún ìwò gbé wọlé: ${url}`,
       filesChanged: (count, url) => `Ìyípadà fáìlì ${count}, ń tún ìwò gbé wọlé: ${url}`,
       watchFailed: message => `Ko le ṣọ̀ preview fáìlì: ${message}`,
-      moduleMimeDescription: 'À ń pèsè àwọn àfọwọ́kọ modulu pẹ̀lú irú MIME tí kò tọ́. Èyí sábà máa ń túmọ̀ sí pé olupin fáìlì aimi ń pèsè àpù Vite/React dípò olupin ìdàgbàsókè iṣẹ́ náà.',
+      moduleMimeDescription:
+        'À ń pèsè àwọn àfọwọ́kọ modulu pẹ̀lú irú MIME tí kò tọ́. Èyí sábà máa ń túmọ̀ sí pé olupin fáìlì aimi ń pèsè àpù Vite/React dípò olupin ìdàgbàsókè iṣẹ́ náà.',
       loadFailedConsole: (code, message) => `Ìkórajáde kùnà${code ? ` (${code})` : ''}: ${message}`,
       unreachableDescription: 'A kò lè dé ojúewé àwòkọ́ṣe náà.',
       openTarget: url => `Ṣí ${url}`,
-      fallbackTitle: 'Àwòkọ́ṣe',
-    },
+      fallbackTitle: 'Àwòkọ́ṣe'
+    }
   },
   common: {
     apply: 'Lo',
@@ -1759,7 +1798,7 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
     update: 'Ṣàtúnṣe',
     on: 'Tàn',
     off: 'Pa',
-    tryHint: term => `Geeko “${term}”`,
+    tryHint: term => `Geeko “${term}”`
   },
   sidebar: {
     projects: {
@@ -1768,8 +1807,10 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
       copyPath: 'Daakọ ipa-ọ̀nà',
       removeFromSidebar: 'Fi pamọ́ kúrò ní ẹ̀gbẹ́',
       createFailed: 'Kò le ṣẹ̀dá iṣẹ́ akanṣe',
-      staleBackend: 'Ṣe ìmúdójúìwọ̀n ẹ̀yìn OpenAmer láti ṣẹ̀dá àwọn iṣẹ́ akanṣe — ẹ̀yìn rẹ ti pẹ́ ju app desktop yìí lọ (Ètò → Àwọn ìmúdójúìwọ̀n → Ẹ̀yìn).',
-      deleteConfirm: 'Èyí yóò yọ iṣẹ́ akanṣe tí a fipamọ́ kúrò ní OpenAmer. Àwọn fáìlì, àwọn àkójọpọ̀ git, àti àwọn igi iṣẹ́ yóò dúró bí wọ́n ṣe wà.',
+      staleBackend:
+        'Ṣe ìmúdójúìwọ̀n ẹ̀yìn OpenAmer láti ṣẹ̀dá àwọn iṣẹ́ akanṣe — ẹ̀yìn rẹ ti pẹ́ ju app desktop yìí lọ (Ètò → Àwọn ìmúdójúìwọ̀n → Ẹ̀yìn).',
+      deleteConfirm:
+        'Èyí yóò yọ iṣẹ́ akanṣe tí a fipamọ́ kúrò ní OpenAmer. Àwọn fáìlì, àwọn àkójọpọ̀ git, àti àwọn igi iṣẹ́ yóò dúró bí wọ́n ṣe wà.',
       startWork: 'Igi iṣẹ́ tuntun',
       newWorktreeTitle: 'Igi iṣẹ́ tuntun',
       newWorktreeDesc: 'Sọ orúkọ ẹ̀ka fún igi iṣẹ́ yìí.',
@@ -1789,8 +1830,10 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
       noBranches: 'A kò rí ẹ̀ka kankan',
       removeWorktree: 'Yọ igi iṣẹ́ kúrò',
       removeWorktreeFailed: 'Kò le yọ igi iṣẹ́ kúrò (àwọn àyípadà tí kò tíì kọ́míìtì?)',
-      removeWorktreeConfirm: 'Yọ ọ́ kúrò nínú git (yóò pa folda igi iṣẹ́ rẹ́; ẹ̀ka náà yóò wà), tàbí kan fi ọ̀nà pamọ́ kúrò ní ẹ̀gbẹ́ kí o sì fi igi iṣẹ́ sílẹ̀ lórí disiki.',
-      removeWorktreeDirty: 'Igi iṣẹ́ yìí ní àwọn àyípadà tí kò tíì kọ́míìtì. Yọ ọ́ pẹ̀lú ipá (yóò sọ àwọn àyípadà yẹn nù), tàbí kan fi ọ̀nà pamọ́ kí o sì jẹ́ kí ó wà lórí disiki.',
+      removeWorktreeConfirm:
+        'Yọ ọ́ kúrò nínú git (yóò pa folda igi iṣẹ́ rẹ́; ẹ̀ka náà yóò wà), tàbí kan fi ọ̀nà pamọ́ kúrò ní ẹ̀gbẹ́ kí o sì fi igi iṣẹ́ sílẹ̀ lórí disiki.',
+      removeWorktreeDirty:
+        'Igi iṣẹ́ yìí ní àwọn àyípadà tí kò tíì kọ́míìtì. Yọ ọ́ pẹ̀lú ipá (yóò sọ àwọn àyípadà yẹn nù), tàbí kan fi ọ̀nà pamọ́ kí o sì jẹ́ kí ó wà lórí disiki.',
       forceRemove: 'Yọ pẹ̀lú ipá',
       back: 'Gbogbo iṣẹ́ akanṣe',
       sectionLabel: 'Àpapọ̀',
@@ -1802,7 +1845,7 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
       namePlaceholder: 'bíi. Skunkworks',
       foldersLabel: 'Fọlda',
       ideaLabel: 'Ìróyìn',
-      ideaPlaceholder: "Kí ni àpapọ̀ yìí nípa? (tí a gba lórí IDEA.md)",
+      ideaPlaceholder: 'Kí ni àpapọ̀ yìí nípa? (tí a gba lórí IDEA.md)',
       ideaGenerate: 'Dá ìróyìn',
       ideaGenerating: 'Ń dá…',
       ideaShuffle: 'Yípadà àkọ́lé',
@@ -1820,7 +1863,7 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
       branchOff: () => ({ after: '', before: 'branch off ' }),
       enter: label => `Hàn ${label}`,
       reorder: label => `Tún ìpínlẹ̀ ${label} sí`,
-      toggle: label => `Yípadà ìpinnu ${label}`,
+      toggle: label => `Yípadà ìpinnu ${label}`
     },
     loading: 'Ń gbé wọlé…',
     loadMore: 'Gbé síi',
@@ -1855,13 +1898,13 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
       ageNow: 'Báyìí',
       ageDay: 'Ọj',
       ageHour: 'Wk',
-      ageMin: 'Iṣ',
+      ageMin: 'Iṣ'
     },
     nav: {
       'new-session': 'Ìpinnu tuntun',
       skills: 'Àgbègbè',
       messaging: 'Ìfọkànsìn',
-      artifacts: 'Àkóso',
+      artifacts: 'Àkóso'
     },
     searchAria: 'Wá ìpinnu',
     searchPlaceholder: 'Wá ìpinnu…',
@@ -1891,8 +1934,8 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
       yesterday: 'Làánà',
       thisWeek: 'Kíákíá ní ọ̀sẹ̀ yìí',
       lastWeek: 'Ọ̀sẹ̀ òkè',
-      thisMonth: 'Kíákíá ní osù yìí',
-    },
+      thisMonth: 'Kíákíá ní osù yìí'
+    }
   },
   statusStack: {
     stop: 'Dúró',
@@ -1931,7 +1974,8 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
       openPr: 'Ṣí PR',
       ghMissing: 'Fi GitHub CLI (gh) sínú ẹ̀rọ, kí o sì wọlé láti ṣí àwọn PR',
       agentShip: 'Béèrè lọ́wọ́ OpenAmer láti ṣí PR',
-      agentShipPrompt: 'Ṣàyẹ̀wò àwọn ìyípadà tó wà, kọ wọ́n sílẹ̀ pẹ̀lú ìfiránṣẹ́ conventional-commit tó ṣe kedere, tì ẹ̀ka náà, kí o sì ṣí ìbéèrè pull kan.',
+      agentShipPrompt:
+        'Ṣàyẹ̀wò àwọn ìyípadà tó wà, kọ wọ́n sílẹ̀ pẹ̀lú ìfiránṣẹ́ conventional-commit tó ṣe kedere, tì ẹ̀ka náà, kí o sì ṣí ìbéèrè pull kan.',
       newBranch: 'Ẹ̀ka tuntun',
       worktrees: 'Àwọn igi iṣẹ́',
       changed: count => `${count} tún`,
@@ -1939,14 +1983,14 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
       behind: count => `${count} lẹ́yìn`,
       branchOffFrom: base => `Ẹ̀ka tuntun láti ${base}`,
       switchTo: branch => `Yí padà sí ${branch}`,
-      switchFailed: branch => `Kò lè yí padà sí ${branch}`,
+      switchFailed: branch => `Kò lè yí padà sí ${branch}`
     },
     agents: 'Àgbègbè',
     background: count => `${count} Ìtàn`,
     subagents: count => `${count} Àgbègbè ìtọ́kasí${count === 1 ? '' : 's'}`,
     todos: (done, total) => `Ìṣẹ́ ${done}/${total}`,
     running: 'Ń ṣíṣe',
-    exit: code => `Jadé ${code}`,
+    exit: code => `Jadé ${code}`
   },
   updates: {
     stages: {
@@ -1961,7 +2005,7 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
       done: 'Gùnlẹ̀ ti pari',
       manual: 'Gùnlẹ̀ láti ìkúnlẹ̀ rẹ',
       guiSkew: 'Gùnlẹ̀ apù desktop',
-      error: 'Gùnlẹ̀ ti kún',
+      error: 'Gùnlẹ̀ ti kún'
     },
     checking: 'Ń wá gùnlẹ̀…',
     checkFailedTitle: 'Kò lè wá gùnlẹ̀',
@@ -1981,14 +2025,17 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
     maybeLater: 'Lẹ́wa, ọjọ́ míì',
     moreChanges: count => `+ ${count} àyíká ${count === 1 ? '' : 's'} ti wà níní.`,
     manualTitle: 'Ṣe àkúnṣe láti terminal rẹ',
-    manualBody: 'O fífi OpenAmer sílẹ̀ láti àpẹrẹ àwọn orúkọ, nǐtorí náà àkúnṣe ṣe wáyé níbí náà. Fi wáyé yìí sí terminal rẹ:',
+    manualBody:
+      'O fífi OpenAmer sílẹ̀ láti àpẹrẹ àwọn orúkọ, nǐtorí náà àkúnṣe ṣe wáyé níbí náà. Fi wáyé yìí sí terminal rẹ:',
     manualPickedUp: 'OpenAmer yóò gba ìtàn tuntun ní ọjọ́ míì tí o bá fi wáyé.',
     guiSkewTitle: 'Ṣe àkúnṣe ohun-ìlò desktop',
-    guiSkewBody: 'Backend ti àkúnṣe, ṣùgbọ́n àkóso ohun-ìlò desktop yìí kò ṣe àyíká. Ṣe àkúnṣe tabi fífi sílẹ̀ ohun-ìlò OpenAmer desktop (AppImage rẹ / .deb / .rpm) láti jẹ́wọ́.',
+    guiSkewBody:
+      'Backend ti àkúnṣe, ṣùgbọ́n àkóso ohun-ìlò desktop yìí kò ṣe àyíká. Ṣe àkúnṣe tabi fífi sílẹ̀ ohun-ìlò OpenAmer desktop (AppImage rẹ / .deb / .rpm) láti jẹ́wọ́.',
     copy: 'Kópi',
     copied: 'Ti kópi',
     done: 'Ti bọ́wọ́',
-    applyingBody: 'Olùkúnṣe OpenAmer yóò jẹ́wọ́ ní àpẹrẹ rẹ ati fi OpenAmer wáyé òtítọ́ tí ó ti bọ́wọ́. Ẹ jọ́wọ́ kò fi OpenAmer wáyé ọrẹ́ rẹ nígbà tí ó ń ṣe àkúnṣe.',
+    applyingBody:
+      'Olùkúnṣe OpenAmer yóò jẹ́wọ́ ní àpẹrẹ rẹ ati fi OpenAmer wáyé òtítọ́ tí ó ti bọ́wọ́. Ẹ jọ́wọ́ kò fi OpenAmer wáyé ọrẹ́ rẹ nígbà tí ó ń ṣe àkúnṣe.',
     applyingBodyBackend: 'Backend àlàáfíà ń ṣe àkúnṣe yìí ati yóò bẹ́rẹ̀ síi. OpenAmer yóò pín síi òtítọ́ tí ó ti wá.',
     applyingClose: 'Àpẹrẹ yìí yóò dídí nígbà tí àkúnṣe ń ṣe, ṣíi OpenAmer yóò wáyé ọrẹ́ rẹ.',
     errorTitle: 'Àkúnṣe kò bọ́wọ́',
@@ -2000,12 +2047,13 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
       restarting: 'Backend ń bẹ́rẹ̀ síi láti gba àkúnṣe…',
       notAvailable: 'Àkúnṣe kò wà fún backend yìí.',
       failed: 'Àkúnṣe backend kò ṣeé ṣé.',
-      noReturn: 'Backend kò wá láìpẹ̀. Àkúnṣe lè kò bọ́wọ́ — wáyé àgbe backend.',
+      noReturn: 'Backend kò wá láìpẹ̀. Àkúnṣe lè kò bọ́wọ́ — wáyé àgbe backend.'
     },
     appErrors: {
-      updateLocked: 'Àkúnṣe ti fi sílẹ̀: àpẹrẹ OpenAmer míì tabi terminal tí ó ń ṣíṣẹ́ openamer ń gba fífi sílẹ̀ yìí wá. Dídí ó ati gùnlẹ̀ síi.',
-      updateFailed: 'Àkúnṣe kò bọ́wọ́. Kò sí níṣọ́kan — kò sí ohun tí a lọ. O lè gùnlẹ̀ síi bayíi.',
-    },
+      updateLocked:
+        'Àkúnṣe ti fi sílẹ̀: àpẹrẹ OpenAmer míì tabi terminal tí ó ń ṣíṣẹ́ openamer ń gba fífi sílẹ̀ yìí wá. Dídí ó ati gùnlẹ̀ síi.',
+      updateFailed: 'Àkúnṣe kò bọ́wọ́. Kò sí níṣọ́kan — kò sí ohun tí a lọ. O lè gùnlẹ̀ síi bayíi.'
+    }
   },
   install: {
     signInIncomplete: 'Ferese wiwọle ti pa kí ìjẹ́rìí ìdánimọ̀ tó parí.',
@@ -2020,8 +2068,10 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
     failedTitle: 'Ìgbékalẹ̀ kùnà',
     settingUpTitle: 'Ń ṣètò OpenAmer Agent',
     finishingTitle: 'Ń parí',
-    failedDesc: 'Ọ̀kan lára àwọn ìgbésẹ̀ ìgbékalẹ̀ kùnà. Lórí Windows, èyí lè ṣẹlẹ̀ tí OpenAmer CLI tàbí ẹ̀dá desktop mìíràn bá ń ṣiṣẹ́. Dúró àwọn ẹ̀dá OpenAmer tí ń ṣiṣẹ́, kí o sì tún gbìyànjú. Ṣàyẹ̀wò àwọn àlàyé ní ìsàlẹ̀ tàbí lọ́ọ̀gì desktop fún àkọsílẹ̀ kíkún.',
-    activeDesc: 'Ìṣètò yìí ṣẹlẹ̀ lẹ́ẹ̀kan. Ẹ̀rọ ìgbékalẹ̀ OpenAmer ń gba àwọn ohun tó nílò àti ṣètò ẹ̀rọ rẹ. Àwọn ìbẹ̀rẹ̀ tó tẹ̀le yóò fò ìgbésẹ̀ yìí.',
+    failedDesc:
+      'Ọ̀kan lára àwọn ìgbésẹ̀ ìgbékalẹ̀ kùnà. Lórí Windows, èyí lè ṣẹlẹ̀ tí OpenAmer CLI tàbí ẹ̀dá desktop mìíràn bá ń ṣiṣẹ́. Dúró àwọn ẹ̀dá OpenAmer tí ń ṣiṣẹ́, kí o sì tún gbìyànjú. Ṣàyẹ̀wò àwọn àlàyé ní ìsàlẹ̀ tàbí lọ́ọ̀gì desktop fún àkọsílẹ̀ kíkún.',
+    activeDesc:
+      'Ìṣètò yìí ṣẹlẹ̀ lẹ́ẹ̀kan. Ẹ̀rọ ìgbékalẹ̀ OpenAmer ń gba àwọn ohun tó nílò àti ṣètò ẹ̀rọ rẹ. Àwọn ìbẹ̀rẹ̀ tó tẹ̀le yóò fò ìgbésẹ̀ yìí.',
     fetchingManifest: 'Ń gba manifest ìgbékalẹ̀...',
     error: 'Àṣìṣe',
     hideOutput: 'Fi ìjáde ìgbékalẹ̀ pamọ́',
@@ -2038,10 +2088,11 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
       running: 'Ń fífi sílẹ̀',
       succeeded: 'Ti bọ́wọ́',
       skipped: 'Ti fi síwájú',
-      failed: 'Kò ṣé',
+      failed: 'Kò ṣé'
     },
     oneTimeTitle: 'OpenAmer fẹ́ fífi sílẹ̀ kankan',
-    unsupportedDesc: platform => `Fífi sílẹ̀ àkókò tí a ṣe dá lórí ${platform} kò wà ní àkúnya. Wá Terminal ati ṣíṣẹ́ àkóso ìsọ̀rọ̀ ìsìnmi, ṣíi fi ohun-ìlò yìí wáyé síi. Ìwáyé tó wá lẹ́wa yóò fi àpẹrẹ yìí síwájú.`,
+    unsupportedDesc: platform =>
+      `Fífi sílẹ̀ àkókò tí a ṣe dá lórí ${platform} kò wà ní àkúnya. Wá Terminal ati ṣíṣẹ́ àkóso ìsọ̀rọ̀ ìsìnmi, ṣíi fi ohun-ìlò yìí wáyé síi. Ìwáyé tó wá lẹ́wa yóò fi àpẹrẹ yìí síwájú.`,
     installCommand: 'Àkóso fífi sílẹ̀',
     copyCommand: 'Kópi àkóso',
     viewDocs: 'Wo ìwé ìtọ́sọ́nà ìṣínú',
@@ -2051,7 +2102,8 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
     setupChoiceDesc: 'So app yìí mọ́ OpenAmer gateway tí o ti ń lọ́wọ́ rẹ̀, tàbí fi OpenAmer sínú kọ̀mputá yìí.',
     connectExistingTitle: 'So mọ́ OpenAmer tí ó wà',
     connectExistingShort: 'So mọ́ èyí tí ó wà',
-    connectExistingDesc: 'Lo backend remote pẹ̀lú session token tàbí kí o wọlé pẹ̀lú browser. Kò ní sí ìṣínú local kankan.',
+    connectExistingDesc:
+      'Lo backend remote pẹ̀lú session token tàbí kí o wọlé pẹ̀lú browser. Kò ní sí ìṣínú local kankan.',
     installLocalTitle: 'Fi OpenAmer sínú kọ̀mputá yìí',
     installLocalDesc: 'Gba OpenAmer sílẹ̀, ṣẹ̀dá Python environment rẹ̀, kí o sì ṣiṣẹ́ backend lórí kọ̀mputá yìí.',
     localStartUnavailable: 'Ìṣínú local kò lè bẹ̀rẹ̀. Bẹ̀rẹ̀ OpenAmer Desktop padà kí o sì dán an wò mọ́.',
@@ -2073,7 +2125,7 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
     testSucceeded: (baseUrl, version) => `A ti so mọ́ ${baseUrl}${version ? ` (${version})` : ''}.`,
     progress: (completed, total) => `${completed} nínú ${total} ìgbésẹ̀ ti parí`,
     currentStage: stage => ` -- lọ́wọ́lọ́wọ́: ${stage}`,
-    lines: count => `${count} ìlà ${count === 1 ? '' : 's'}`,
+    lines: count => `${count} ìlà ${count === 1 ? '' : 's'}`
   },
   onboarding: {
     headerTitle: 'Jẹ́ ká ṣètò OpenAmer Agent fún ọ',
@@ -2093,28 +2145,29 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
     apiKeyOptions: {
       fireworks: {
         short: 'API àwòṣe tààrà',
-        description: 'Ìbáṣepọ̀ tààrà sí àwọn models tí Fireworks AI gbé.',
+        description: 'Ìbáṣepọ̀ tààrà sí àwọn models tí Fireworks AI gbé.'
       },
       openrouter: {
         short: 'kókó kan, ọ̀pọ̀lọpọ̀ models',
-        description: 'Ó gba ọ̀pọ̀lọpọ̀ àwọn model sínú kọ́ọ́dù kan ṣoṣo. Èyí jẹ́ àyànfẹ́ tí ó dára fún ìfipamọ́ tuntun.',
+        description: 'Ó gba ọ̀pọ̀lọpọ̀ àwọn model sínú kọ́ọ́dù kan ṣoṣo. Èyí jẹ́ àyànfẹ́ tí ó dára fún ìfipamọ́ tuntun.'
       },
       openai: {
         short: 'Àwọn model ìpele-GPT',
-        description: 'Ìbáṣepọ̀ tààrà sí àwọn model OpenAI.',
+        description: 'Ìbáṣepọ̀ tààrà sí àwọn model OpenAI.'
       },
       gemini: {
         short: 'Àwọn model Gemini',
-        description: 'Ìbáṣepọ̀ tààrà sí àwọn model Google Gemini.',
+        description: 'Ìbáṣepọ̀ tààrà sí àwọn model Google Gemini.'
       },
       xai: {
         short: 'Àwọn model Grok',
-        description: 'Ìbáṣepọ̀ tààrà sí àwọn model xAI Grok.',
+        description: 'Ìbáṣepọ̀ tààrà sí àwọn model xAI Grok.'
       },
       local: {
         short: 'ìfipamọ́ ara ẹni',
-        description: 'Tọ́ OpenAmer sí endpoint OpenAI-compatible níbẹ̀ tàbí tí o fipamọ́ ara ẹni (vLLM, llama.cpp, Ollama, ati bẹ́ẹ̀ bẹ́ẹ̀ lọ).',
-      },
+        description:
+          'Tọ́ OpenAmer sí endpoint OpenAI-compatible níbẹ̀ tàbí tí o fipamọ́ ara ẹni (vLLM, llama.cpp, Ollama, ati bẹ́ẹ̀ bẹ́ẹ̀ lọ).'
+      }
     },
     backToSignIn: 'Padà sí ìwọlé',
     getKey: 'Gba kọ́ọ́dù',
@@ -2127,7 +2180,7 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
     flowSubtitles: {
       pkce: 'Yóò ṣí browser rẹ láti wọlé, lẹ́yìn náà yóò tẹ̀síwájú níbí',
       device_code: 'Yóò ṣí ojú-ewé ìdánimọ̀ nínú browser rẹ — OpenAmer yóò sopọ̀ nípa ara rẹ̀',
-      external: 'Wọlé ní ìgbà kan nínú terminal rẹ, lẹ́yìn náà padà wá sí ìfọ̀rọ̀wérọ̀',
+      external: 'Wọlé ní ìgbà kan nínú terminal rẹ, lẹ́yìn náà padà wá sí ìfọ̀rọ̀wérọ̀'
     },
     startingSignIn: provider => `Ń bẹ̀rẹ̀ ìwọlé fún ${provider}...`,
     verifyingCode: provider => `Ń ṣé ayẹ̀wò kọ́ọ́dù rẹ pẹ̀lú ${provider}...`,
@@ -2141,11 +2194,13 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
     copyAuthCode: 'Da kọ́ọ́dù ìyẹ́ǹbẹ́ náà jáde kí o sì fi sínú rẹ̀ ní ìsàlẹ̀.',
     pasteAuthCode: 'Fi kọ́ọ́dù ìyẹ́ǹbẹ́ sínú rẹ̀',
     reopenAuthPage: 'Ṣí ojú-ewé ìyẹ́ǹbẹ́ padà',
-    autoBrowser: provider => `A ti ṣí ${provider} nínú browser rẹ. Fi OpenAmer gbà àṣẹ níbẹ̀, wàá sì sopọ̀ nípa ara rẹ̀ — kò sí nǹkan kan tí o ní láti da jáde tàbí kí o fi sínú rẹ̀.`,
+    autoBrowser: provider =>
+      `A ti ṣí ${provider} nínú browser rẹ. Fi OpenAmer gbà àṣẹ níbẹ̀, wàá sì sopọ̀ nípa ara rẹ̀ — kò sí nǹkan kan tí o ní láti da jáde tàbí kí o fi sínú rẹ̀.`,
     reopenSignInPage: 'Ṣí ojú-ewé ìwọlé padà',
     waitingAuthorize: 'Ń dúró fún ìyẹ́ǹbẹ́ rẹ...',
-    externalPending: provider => `${provider} ń wọlé nípasẹ̀ CLI tirẹ̀. Ṣe àṣẹ yìí nínú tẹ́mínà, lẹ́yìn náà padà wá yan "Mo ti wọlé":`,
-    signedIn: "Mo ti wọlé",
+    externalPending: provider =>
+      `${provider} ń wọlé nípasẹ̀ CLI tirẹ̀. Ṣe àṣẹ yìí nínú tẹ́mínà, lẹ́yìn náà padà wá yan "Mo ti wọlé":`,
+    signedIn: 'Mo ti wọlé',
     deviceCodeOpened: provider => `A ti ṣí ${provider} nínú browser rẹ. Fi kọ́ọ́dù yìí sínú rẹ̀ níbẹ̀:`,
     reopenVerification: 'Ṣí ojú-ewé ìdánimọ̀ padà',
     copy: 'Dàákọ́',
@@ -2156,7 +2211,7 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
     price: (input, output) => `${input} wọlé / ${output} jáde fún Mtok`,
     change: 'Pààrọ̀',
     startChatting: 'Bẹ̀rẹ̀',
-    docs: provider => `${provider} àwọn ìwé`,
+    docs: provider => `${provider} àwọn ìwé`
   },
   assistant: {
     tool: {
@@ -2164,113 +2219,113 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
         browser_click: {
           done: 'Tẹ ẹ̀yà ojú-ìwé',
           pending: 'Títẹ ẹ̀yà ojú-ìwé',
-          pendingAction: 'Títẹ',
+          pendingAction: 'Títẹ'
         },
         browser_fill: {
           done: 'Kún ààyè fọ́ọ̀mù',
           pending: 'Kíkún ààyè fọ́ọ̀mù',
-          pendingAction: 'Kíkún',
+          pendingAction: 'Kíkún'
         },
         browser_navigate: {
           done: 'Ṣí ojú-ìwé',
           pending: 'Ṣíṣí ojú-ìwé',
-          pendingAction: 'Ṣíṣí',
+          pendingAction: 'Ṣíṣí'
         },
         browser_snapshot: {
           done: 'Ya àwòrán ojú-ìwé',
           pending: 'Yíya àwòrán ojú-ìwé',
-          pendingAction: 'Yíya',
+          pendingAction: 'Yíya'
         },
         browser_take_screenshot: {
           done: 'Ya àwòrán ojú-ìbójú',
           pending: 'Yíya àwòrán ojú-ìbójú',
-          pendingAction: 'Yíya',
+          pendingAction: 'Yíya'
         },
         browser_type: {
           done: 'Tẹ̀wé lórí ojú-ìwé',
           pending: 'Títẹ̀wé lórí ojú-ìwé',
-          pendingAction: 'Títẹ̀wé',
+          pendingAction: 'Títẹ̀wé'
         },
         clarify: {
           done: 'Bèèrè ìbéèrè',
           pending: 'Bíbèèrè ìbéèrè',
-          pendingAction: 'Bíbèèrè',
+          pendingAction: 'Bíbèèrè'
         },
         cronjob: {
           done: 'Iṣẹ́ cron',
           pending: 'Ṣíṣètò iṣẹ́ cron',
-          pendingAction: 'Ṣíṣètò',
+          pendingAction: 'Ṣíṣètò'
         },
         edit_file: {
           done: 'Ṣàtúnṣe fáìlì',
           pending: 'Ṣíṣàtúnṣe fáìlì',
-          pendingAction: 'Ṣíṣàtúnṣe',
+          pendingAction: 'Ṣíṣàtúnṣe'
         },
         execute_code: {
           done: 'Ṣe kóòdù',
           pending: 'Ṣíṣe script',
-          pendingAction: 'Ṣíṣe script',
+          pendingAction: 'Ṣíṣe script'
         },
         image_generate: {
           done: 'Dá àwòrán',
           pending: 'Dídá àwòrán',
-          pendingAction: 'Dídá',
+          pendingAction: 'Dídá'
         },
         list_files: {
           done: 'Ṣe àkójọ fáìlì',
           pending: 'Ṣíṣe àkójọ fáìlì',
-          pendingAction: 'Ṣíṣe àkójọ',
+          pendingAction: 'Ṣíṣe àkójọ'
         },
         patch: {
           done: 'Ṣe patch fáìlì',
           pending: 'Ṣíṣe patch fáìlì',
-          pendingAction: 'Ṣíṣe patch',
+          pendingAction: 'Ṣíṣe patch'
         },
         read_file: {
           done: 'Ka fáìlì',
           pending: 'Kà faili',
-          pendingAction: 'Kà',
+          pendingAction: 'Kà'
         },
         search_files: {
           done: 'Ṣawari faili',
           pending: 'Ṣawari faili',
-          pendingAction: 'Ṣawari',
+          pendingAction: 'Ṣawari'
         },
         session_search_recall: {
           done: 'Ṣawari itan ìpade',
           pending: 'Ṣawari itan ìpade',
-          pendingAction: 'Ṣawari',
+          pendingAction: 'Ṣawari'
         },
         terminal: {
           done: 'Ṣiṣẹ́ àṣẹ',
           pending: 'Nṣiṣẹ́ àṣẹ',
-          pendingAction: 'Nṣiṣẹ́',
+          pendingAction: 'Nṣiṣẹ́'
         },
         todo: {
           done: 'Ṣàtúnṣe iṣẹ́-ṣiṣe',
           pending: 'Ṣíṣe àtúnṣe iṣẹ́-ṣiṣe',
-          pendingAction: 'Ṣíṣe àtúnṣe',
+          pendingAction: 'Ṣíṣe àtúnṣe'
         },
         vision_analyze: {
           done: 'Ṣàtúnṣe àwòrán',
           pending: 'Ṣíṣe àtúnṣe àwòrán',
-          pendingAction: 'Ṣíṣe àtúnṣe',
+          pendingAction: 'Ṣíṣe àtúnṣe'
         },
         web_extract: {
           done: 'Ka oju-iwe wẹẹbu',
           pending: 'Kà oju-iwe wẹẹbu',
-          pendingAction: 'Kà',
+          pendingAction: 'Kà'
         },
         web_search: {
           done: 'Ṣawari wẹẹbu',
           pending: 'Ṣawari wẹẹbu',
-          pendingAction: 'Ṣawari',
+          pendingAction: 'Ṣawari'
         },
         write_file: {
           done: 'Ṣatunkọ faili',
           pending: 'Ṣatunkọ faili',
-          pendingAction: 'Ṣatunkọ',
-        },
+          pendingAction: 'Ṣatunkọ'
+        }
       },
       code: 'Kóòdù',
       copyCode: 'Dáàkọ́ kóòdù',
@@ -2305,11 +2360,11 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
         ran: 'Ṣiṣẹ́',
         running: 'Nṣiṣẹ́',
         ranCode: 'Ṣiṣẹ́ kóòdù',
-        runningCode: 'Ṣiṣẹ́ àkọọlẹ',
+        runningCode: 'Ṣiṣẹ́ àkọọlẹ'
       },
       prefixes: {
         browser: 'Bùlùù',
-        web: 'Wẹ́ẹ̀bù',
+        web: 'Wẹ́ẹ̀bù'
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,
@@ -2317,14 +2372,15 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Nṣiṣẹ́ ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Nṣiṣẹ́ ${action.toLowerCase()}`,
-      },
+        runningTool: action => `Nṣiṣẹ́ ${action.toLowerCase()}`
+      }
     },
     thread: {
       loadingSession: 'Ń gbé ìpàdé',
       showEarlier: 'Fi àwọn ìròyìn àtẹ̀yìnwá hàn',
       loadingResponse: 'OpenAmer ń gbé ìdáhùn',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       thinking: 'Ń ronú',
@@ -2352,7 +2408,7 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
       restoreNext: 'Mú ibi ìdádúró tó kàn padà',
       goForward: 'Lọ síwájú',
       sendEdited: 'Fi ìfiránṣẹ́ tó ṣàtúnṣe ránṣẹ́',
-      attachingFile: 'Ń so mọ́…',
+      attachingFile: 'Ń so mọ́…'
     },
     approval: {
       gatewayDisconnected: 'A kò ti so ẹnubodè OpenAmer pọ̀',
@@ -2365,8 +2421,9 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
       jumpToApproval: 'A nílò ìfọwọ́sí',
       reject: 'Kọ̀',
       alwaysTitle: 'Ṣé kí a gbà àṣẹ yìí láàyè nígbà gbogbo?',
-      alwaysDescription: pattern => `Èyí ń fi àpẹẹrẹ “${pattern}” kún àkójọ ìgbàláàyè àìlópin rẹ (~/.openamer/config.yaml). OpenAmer kò ní tún béèrè fún àwọn àṣẹ bí èyí — nínú ìpàdé yìí tàbí èyí tó ń bọ̀.`,
-      alwaysAllow: 'Gbà láàyè nígbà gbogbo',
+      alwaysDescription: pattern =>
+        `Èyí ń fi àpẹẹrẹ “${pattern}” kún àkójọ ìgbàláàyè àìlópin rẹ (~/.openamer/config.yaml). OpenAmer kò ní tún béèrè fún àwọn àṣẹ bí èyí — nínú ìpàdé yìí tàbí èyí tó ń bọ̀.`,
+      alwaysAllow: 'Gbà láàyè nígbà gbogbo'
     },
     clarify: {
       notReady: 'Ìbéèrè ìṣàlàyé kò tíì ṣetán',
@@ -2380,11 +2437,12 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
       continueLabel: 'Tẹ̀síwájú',
       lateAnswer: (question, choice) => `Nípa: "${question}" — ìdáhùn mi: ${choice}`,
       lateAnswerTip: 'Kọ ìdáhùn yìí gẹ́gẹ́ bí ìfiránṣẹ́ atẹ̀lé',
-      lateAnswerHint: 'Ìbéèrè yìí kò dúró mọ́. Yan àṣàyàn kan láti kọ ọ́ gẹ́gẹ́ bí ìfiránṣẹ́ atẹ̀lé.',
-    },
+      lateAnswerHint: 'Ìbéèrè yìí kò dúró mọ́. Yan àṣàyàn kan láti kọ ọ́ gẹ́gẹ́ bí ìfiránṣẹ́ atẹ̀lé.'
+    }
   },
   remoteDisplayBanner: {
-    message: reason => `Software rendering ekoleka — remote display yazuukidde (${reason}). GPU acceleration gikyuse okuziyiza okukyakya.`,
+    message: reason =>
+      `Software rendering ekoleka — remote display yazuukidde (${reason}). GPU acceleration gikyuse okuziyiza okukyakya.`
   },
   billingBlock: {
     titleOpenamer: 'Sente za OpenAmer zaziziddwa',
@@ -2392,17 +2450,17 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
     fallbackMessage: 'Akawunti ko tewali sente. Onga sente okwongera okukozesa.',
     openBilling: 'Ggula okulibwa',
     addCredits: 'Ongera sente',
-    dismiss: 'Ggyawo',
+    dismiss: 'Ggyawo'
   },
   titlebar: {
     hideSidebar: 'Yiba sidebar',
     showSidebar: 'Laga sidebar',
     search: 'Noonya',
-    searchTitle: 'Noonya kaseera, okulaba, n\'ebikolwa',
+    searchTitle: "Noonya kaseera, okulaba, n'ebikolwa",
     swapSidebarSides: 'Kyusa obuku ku sidebar',
-    swapSidebarSidesTitle: 'Kyusa obuku bw\'ekaseera n\'efayiro browser',
-    hideRightSidebar: 'Yiba sidebar ey\'oku lwajja',
-    showRightSidebar: 'Laga sidebar ey\'oku lwajja',
+    swapSidebarSidesTitle: "Kyusa obuku bw'ekaseera n'efayiro browser",
+    hideRightSidebar: "Yiba sidebar ey'oku lwajja",
+    showRightSidebar: "Laga sidebar ey'oku lwajja",
     muteHaptics: 'Ziziza haptics',
     unmuteHaptics: 'Yongera haptics',
     openSettings: 'Ggula enteekateeka',
@@ -2412,7 +2470,7 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
     layoutEditorTitle: 'Olùatúnṣe ètò — ⌘-click yí ètò padà sí bí ó ṣe wà',
     minimize: 'Dín kù',
     maximize: 'Mú tóbi',
-    closeWindow: 'Tì',
+    closeWindow: 'Tì'
   },
   starmap: {
     title: 'Gráfù Ìtàn',
@@ -2429,7 +2487,8 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
     emptyTitle: 'Ko si ohun ti a kọ',
     emptyDesc: 'Bi OpenAmer se da agbara ati oran fun ise re, won wa nibi.',
     share: 'Pin mapa',
-    shareHint: 'Kope koodu lati pin mapa yi, tabi fi kan si lati gba. O kan si apere, ko si oran re tabi ohun elo agbara.',
+    shareHint:
+      'Kope koodu lati pin mapa yi, tabi fi kan si lati gba. O kan si apere, ko si oran re tabi ohun elo agbara.',
     shareTitle: 'Gba / fi mapa sinmi',
     sharePlaceholder: 'Fi koodu mapa si…',
     copy: 'Kope koodu mapa',
@@ -2439,7 +2498,7 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
     importEmpty: 'Fi koodu mapa si lati gba.',
     importSuccess: nodes => `Ti gba mapa pẹlu ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`,
     importedBadge: 'mapa ti a gba',
-    resetToMine: 'Pada si mapa mi',
+    resetToMine: 'Pada si mapa mi'
   },
   agents: {
     close: 'To agbegbe',
@@ -2469,7 +2528,7 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
     ageDays: days => `${days} eezu emi`,
     durationSeconds: seconds => `${seconds} emi`,
     durationMinutes: (minutes, seconds) => `${minutes} min ${seconds} emi`,
-    tokens: value => `${value} tọ́kẹ̀nì`,
+    tokens: value => `${value} tọ́kẹ̀nì`
   },
   webhooks: {
     search: 'Wá webhooks...',
@@ -2479,7 +2538,8 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
     hint: 'Àyíká àfíkun jẹ́ hot-reload ní ìgbà tí olùgba ń ṣiṣẹ́. Àfíkun tí a ṣàlàyé yọ́sí àkúnya tí a ti wá.',
     empty: 'Kò sí àfíkun webhook ní bẹ́ẹ̀lọ́.',
     disabledTitle: 'Olùgba webhook ti ṣàlàyé',
-    disabledBody: 'Webhooks jẹ́ àpẹrẹ ọ̀nà ìbáṣepọ̀ wọn. Ṣe wọn ṣeé ṣe níbí láti gba àkúnya HTTP tí a ti wá; àkúnya ìtàn ní wulẹ́ nígbà gbogbo tí àfíkun bá ṣe ìfọkànsìn sí Telegram, Discord, Slack, tabi àkúnya míì.',
+    disabledBody:
+      'Webhooks jẹ́ àpẹrẹ ọ̀nà ìbáṣepọ̀ wọn. Ṣe wọn ṣeé ṣe níbí láti gba àkúnya HTTP tí a ti wá; àkúnya ìtàn ní wulẹ́ nígbà gbogbo tí àfíkun bá ṣe ìfọkànsìn sí Telegram, Discord, Slack, tabi àkúnya míì.',
     enable: 'Ṣe webhooks ṣeé ṣe',
     enabling: 'Ń ṣeé ṣe...',
     enabled: (name: string) => `Ti ṣeé ṣe: "${name}"`,
@@ -2532,8 +2592,8 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
       discord: 'Discord',
       slack: 'Slack',
       email: 'Ìmẹ́lì',
-      github_comment: 'Àkọ́lé GitHub',
-    },
+      github_comment: 'Àkọ́lé GitHub'
+    }
   },
   artifacts: {
     search: 'Wá àkúnya...',
@@ -2567,7 +2627,7 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
     kindLink: 'línkì',
     chat: 'Ìbánújẹ',
     copyUrl: 'Kópi URL',
-    copyPath: 'Kópi ọ̀nà',
+    copyPath: 'Kópi ọ̀nà'
   },
   composer: {
     message: 'Ọ̀rọ̀',
@@ -2578,20 +2638,20 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
     newSessionPlaceholders: [
       'Kí ni a ń kọ?',
       'Fún OpenAmer ní iṣẹ́',
-      "Kí ni lórí ọkan rẹ?",
+      'Kí ni lórí ọkan rẹ?',
       'Ṣàpéjúwe ohun tí o ní fẹ́',
       'Kí ni a yẹ kí a ṣe?',
       'Bẹ́ẹ̀ kí o fẹ́',
-      'Bẹ́rẹ̀ ní àfikún',
+      'Bẹ́rẹ̀ ní àfikún'
     ],
     followUpPlaceholders: [
       'Tẹ́lẹ̀ àkúnya',
       'Fi àlàáfíà míi síi',
       'Tún ìbẹ̀rẹ̀ sílẹ̀',
-      "Kí ni tó tó?",
+      'Kí ni tó tó?',
       'Máa ṣíṣẹ́',
       'Tó síwájú',
-      'Túnṣe tabi jẹ́wọ́',
+      'Túnṣe tabi jẹ́wọ́'
     ],
     startVoice: 'Bẹ́rẹ̀ ìbánújẹ ọ̀rọ̀',
     queueMessage: 'Pín ọ̀rọ̀',
@@ -2627,7 +2687,7 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
       '/resume': 'Dá ìṣẹ́-ṣíṣe àlàáfíà padà',
       '/details': 'Ṣàlàyé pátápátá àkóso ipinnu',
       '/copy': 'Kópi àyànfẹ́ tàbí ìmọ̀èlò alábàṣepò àìlokú',
-      '/quit': 'Jade openamer',
+      '/quit': 'Jade openamer'
     },
     hotkeyDescs: {
       'composer.mention': 'Tọ́ka fáìlì, fọ́lda, URL, git',
@@ -2637,7 +2697,7 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
       'composer.sendQueued': 'Tóka ìtàn àtúnṣe kékeré',
       'keybinds.openPanel': 'Gbogbo àfíkun kíbọ́dì',
       'composer.cancel': 'Pín pópọ̀vẹ̀ · kànṣèl rìn',
-      'composer.history': 'Tún pópọ̀vẹ̀ / àkóso',
+      'composer.history': 'Tún pópọ̀vẹ̀ / àkóso'
     },
     attachUrlTitle: 'Kún URL kàn',
     attachUrlDesc: 'OpenAmer yóò wá wé́bù àti fi han ní àfikún fún ìtàn yìí.',
@@ -2688,19 +2748,19 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
       codeReview: {
         label: 'Ìtẹ́kọ́ kọ́dù',
         description: 'Ṣàlàyé àkúnya yìí fún àtúnṣe, àpẹrẹ tí a fi sílẹ̀, àti ìtọ́kasí tí a kò rí',
-        text: 'Jọwọ́ tẹ́kọ́ yìí fún àwọn àkúnya, àtúnṣe, àti ìtọ́kasí tí a kò rí',
+        text: 'Jọwọ́ tẹ́kọ́ yìí fún àwọn àkúnya, àtúnṣe, àti ìtọ́kasí tí a kò rí'
       },
       implementationPlan: {
         label: 'Ìlànà ṣètò',
         description: 'Kọ́ àkọ́lé ìṣẹ́ níparí kọ́dù kí diff lè wà ní fókùsì',
-        text: 'Jọwọ́ ṣe ìlànà ṣètò tó kànkàn níparí àtúnṣe kọ́dù',
+        text: 'Jọwọ́ ṣe ìlànà ṣètò tó kànkàn níparí àtúnṣe kọ́dù'
       },
       explainThis: {
         label: 'Ṣàlàyé yìí',
         description: 'Kọ́́rí bí kọ́dù tí a yan ṣe ṣíṣe àti tún àwọn fáilì múlẹ̀ sí',
-        text: 'Jọwọ́ ṣàlàyé bí yìí ṣe ṣíṣe àti hàn mí sí àwọn fáilì múlẹ̀',
-      },
-    },
+        text: 'Jọwọ́ ṣàlàyé bí yìí ṣe ṣíṣe àti hàn mí sí àwọn fáilì múlẹ̀'
+      }
+    }
   },
   modelPicker: {
     title: 'Yí model padà',
@@ -2716,13 +2776,13 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
     free: 'Ọ̀fẹ́',
     freeTier: 'Ipele ọ̀fẹ́',
     priceTitle: 'Iye owó Input / Output fún mílíọ̀nù tokens',
-    wasPrice: 'jẹ́',
+    wasPrice: 'jẹ́'
   },
   modelVisibility: {
     title: 'Àwọn modẹ́ẹ̀lì',
     search: 'Wá àwòrán',
     noAuthenticatedProviders: 'Kò sí apèsò tí a fi ìdánimọ̀ mú.',
-    addProvider: 'Fi apèsò kún…',
+    addProvider: 'Fi apèsò kún…'
   },
   shell: {
     windowControls: 'Àwọn ìkápò fún fèré',
@@ -2733,7 +2793,7 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
       noModels: 'Kò sí àwòrán kankan tí a rí',
       editModels: 'Ṣàtúnṣe Àwòrán…',
       refreshModels: 'Sọ Àwòrán Di Tuntun',
-      fast: 'Yá',
+      fast: 'Yá'
     },
     modelOptions: {
       noOptions: 'Kò sí àwọn àyànmọ́ fún àwòrán yìí',
@@ -2749,7 +2809,7 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
       max: 'Tó pọ̀ jù',
       ultra: 'Lágbára jù',
       updateFailed: 'Ìfúnnú ìyípadà àyànmọ́ àwòrán',
-      fastFailed: 'Ìfúnnú ìyípadà ìlàná yíyá',
+      fastFailed: 'Ìfúnnú ìyípadà ìlàná yíyá'
     },
     gatewayMenu: {
       gateway: 'Ẹnubodè',
@@ -2764,7 +2824,7 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
       connection: label => `Ìsopọ̀: ${label}`,
       recentActivity: 'Ìgbéga sẹ́yìn',
       viewAllLogs: 'Wo gbogbo logs →',
-      messagingPlatforms: 'Àwọn pẹpé ìfiránṣẹ́',
+      messagingPlatforms: 'Àwọn pẹpé ìfiránṣẹ́'
     },
     approvalMode: {
       title: 'Ìlàná ìfọwọ́sí',
@@ -2774,7 +2834,7 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
       smart: 'Ọlọ́gbọ́n',
       smartDescription: 'Ṣe àyẹ̀wò àwọn ìgbésẹ̀ nípa ara rẹ̀, kí o sì béèrè nígbà tí ó bá jẹ́ dandan',
       off: 'Kò ṣiṣẹ́',
-      offDescription: 'Ṣiṣẹ́ láìsí ìbéèrè fún ìfọwọ́sí',
+      offDescription: 'Ṣiṣẹ́ láìsí ìbéèrè fún ìfọwọ́sí'
     },
     statusbar: {
       unknown: 'aìnímọ̀',
@@ -2830,13 +2890,13 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
           skills: 'Àwọn ọgbọ́n',
           subagent_definitions: 'Awọn itumọ subagent',
           system_prompt: 'Ibeere eto',
-          tool_definitions: 'Awọn itumọ irinṣẹ',
+          tool_definitions: 'Awọn itumọ irinṣẹ'
         },
         empty: 'Ko si data ọrọ-ọrọ sibẹ',
         loading: 'Nilo pinpin…',
         percentFull: percent => `${percent}% kún`,
         title: 'Ilo ọrọ-ọrọ',
-        tokenSummary: (used, max) => `${used} / ${max} àwọn tọ́kẹ̀nì`,
+        tokenSummary: (used, max) => `${used} / ${max} àwọn tọ́kẹ̀nì`
       },
       openContextUsage: 'Ṣii pinpin lilo ọrọ-ọrọ',
       session: 'Ìsopọ̀',
@@ -2849,8 +2909,8 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
       openModelPicker: 'Ṣii aṣayan awoṣe',
       modelPinned: 'ti o fi mọ́; awọn ibaraẹnisọrọ tuntun lo eyi dipo aiyipada Eto',
       modelTitle: (provider, model) => `Awoṣe · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
-    },
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
+    }
   },
   zones: {
     showHeader: 'Fi akọ́lé hàn',
@@ -2858,7 +2918,8 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
     minimize: 'Dín kù',
     restore: 'Mú padà',
     closeRunningTitle: 'Pa táàbù tó ṣì ń ṣiṣẹ́ mọ́?',
-    closeRunningBody: 'Ìjíròrò yìí ṣì ń ṣiṣẹ́ (tàbí ó ń dúró de ìdáhùn rẹ). Títì táàbù náà yóò fi pamọ́ — ìpàdé náà yóò pa ìlọsíwájú rẹ̀ mọ́, o sì lè tún ṣí i láti ẹ̀gbẹ́ ẹgbẹ́.',
+    closeRunningBody:
+      'Ìjíròrò yìí ṣì ń ṣiṣẹ́ (tàbí ó ń dúró de ìdáhùn rẹ). Títì táàbù náà yóò fi pamọ́ — ìpàdé náà yóò pa ìlọsíwájú rẹ̀ mọ́, o sì lè tún ṣí i láti ẹ̀gbẹ́ ẹgbẹ́.',
     closeRunningConfirm: 'Pa taabu',
     closeOthers: 'Pa àwọn yòókù',
     closeToRight: 'Pa àwọn ọ̀tún',
@@ -2895,7 +2956,7 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
     layoutNamePlaceholder: fallback => `Orukọ àtòjọ (${fallback})`,
     saveApply: 'Fipamọ & lo',
     notExpressible: 'ìtòjọ yìí ń ṣọ̀kan (pinwheel) — kò lè ṣàfihàn gẹ́gẹ́ bí ìpín àkúnya tó wà lórí',
-    zoneCount: count => `Agbègbè ${count}`,
+    zoneCount: count => `Agbègbè ${count}`
   },
   prompts: {
     gatewayDisconnected: 'OpenAmer gateway kò so mọ́',
@@ -2906,7 +2967,7 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
     sudoPlaceholder: 'ọ̀rọ̀ ìpamọ́ sudo',
     secretTitle: 'Àṣírí pọn dandan',
     secretDesc: 'OpenAmer nílò ẹ̀rí láti tẹ̀síwájú.',
-    secretPlaceholder: 'iye àṣírí',
+    secretPlaceholder: 'iye àṣírí'
   },
   desktop: {
     audioReadFailed: 'Kò le kà ohun afetigbọ́ tí a gbà sílẹ̀',
@@ -2923,7 +2984,8 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} fún ìyàsẹ́ yìí`,
     yoloTitle: 'YOLO',
     yoloToggleFailed: 'Kò lè yí YOLO sí i tà',
-    profileStatus: current => `Àkọ́lẹ́: ${current}. Lo /profile <name> tàbí àṣàyàwò "Ìyàsẹ́ tuntun" láti bẹ̀rẹ̀ ìjíròrò pẹ̀lú àkọ́lẹ́ mìíràn.`,
+    profileStatus: current =>
+      `Àkọ́lẹ́: ${current}. Lo /profile <name> tàbí àṣàyàwò "Ìyàsẹ́ tuntun" láti bẹ̀rẹ̀ ìjíròrò pẹ̀lú àkọ́lẹ́ mìíràn.`,
     unknownProfile: 'Àkọ́lẹ́ àmọ̀',
     noProfileNamed: (target, available) => `Kò sí àkọ́lẹ́ tí a sún ní "${target}". Wà: ${available}`,
     newChatsProfile: name => `Ìjíròrò tuntun yóò lo àkọ́lẹ́ ${name}.`,
@@ -2933,8 +2995,9 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
     regenerateFailed: 'Tún ṣe kùnà',
     editFailed: 'Ṣíṣàtúnṣe kùnà',
     resumeFailed: 'Ìtẹ̀síwájú kùnà',
-    resumeStrandedTitle: "A kò lè gbé ìpàdé yìí wọlé",
-    resumeStrandedBody: 'Ìsopọ̀ sí ìpàdé yìí kùnà, àwọn àtúngbìyànjú aládàáṣe sì ti jáwọ́. Ṣàyẹ̀wò pé ẹnu-ọ̀nà ń ṣiṣẹ́, kí o sì tún gbìyànjú.',
+    resumeStrandedTitle: 'A kò lè gbé ìpàdé yìí wọlé',
+    resumeStrandedBody:
+      'Ìsopọ̀ sí ìpàdé yìí kùnà, àwọn àtúngbìyànjú aládàáṣe sì ti jáwọ́. Ṣàyẹ̀wò pé ẹnu-ọ̀nà ń ṣiṣẹ́, kí o sì tún gbìyànjú.',
     resumeRetry: 'Tún gbìyànjú',
     nothingToBranch: 'Kò sí ohun láti ṣe ẹ̀ka',
     branchNeedsChat: 'Bẹ̀rẹ̀ tàbí tẹ̀síwájú ìjíròrò kí o tó ṣe ẹ̀ka.',
@@ -2974,32 +3037,32 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
       success: platform => `A ti fi lé ${platform} lọ́wọ́. Tẹ̀síwájú níbí nígbàkigbà.`,
       systemNote: platform => `↻ A ti fi lé ${platform} lọ́wọ́ — tẹ̀síwájú níbí nígbàkigbà.`,
       failed: error => `Ìfínilọ́wọ́ kùnà: ${error}`,
-      timedOut: 'Àkókò tán ní dídúró de ẹnubọ̀dà. Ṣé `openamer gateway` ń ṣiṣẹ́?',
-    },
+      timedOut: 'Àkókò tán ní dídúró de ẹnubọ̀dà. Ṣé `openamer gateway` ń ṣiṣẹ́?'
+    }
   },
   errors: {
     genericFailure: 'Nǹkan kan ṣàṣìṣe',
     boundaryTitle: 'Nǹkan kan fọ́ nínú ìtàkùn',
     boundaryDesc: 'Ìwò náà pàdé àṣìṣe àìròtẹ́lẹ̀. Àwọn ìjíròrò àti ètò rẹ wà ní ààbò.',
     reloadWindow: 'Tun ferese naa gbee',
-    openLogs: 'Ṣí àkọọlẹ̀ iṣẹ́',
+    openLogs: 'Ṣí àkọọlẹ̀ iṣẹ́'
   },
   ui: {
     search: {
-      clear: 'Pa ìwádìí',
+      clear: 'Pa ìwádìí'
     },
     pagination: {
       label: 'ìpín ojú-ìwé',
       previous: 'Tẹ́lẹ̀',
       previousAria: 'Lọ sí ojú-ìwé tẹ́lẹ̀',
       next: 'Tókàn',
-      nextAria: 'Lọ sí ojú-ìwé tókàn',
+      nextAria: 'Lọ sí ojú-ìwé tókàn'
     },
     sidebar: {
       title: 'Ẹ̀gbẹ́ ojú-ìwé',
       description: 'Ń fi ẹ̀gbẹ́ ojú-ìwé alágbèéká hàn.',
-      toggle: 'Yí ẹ̀gbẹ́ ojú-ìwé padà',
-    },
+      toggle: 'Yí ẹ̀gbẹ́ ojú-ìwé padà'
+    }
   },
   intro: {
     personas: {
@@ -3009,15 +3072,15 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
           'Kí la ń kọ lónìí?',
           'Bẹ̀rẹ̀ níbikíbi.',
           'Àyè iṣẹ́ rẹ wà ní ìbéèrè kan ṣoṣo.',
-          'Mo ti ṣetán nígbà tí ìwọ bá ṣetán.',
+          'Mo ti ṣetán nígbà tí ìwọ bá ṣetán.'
         ],
         bodies: [
           'Béèrè ìbéèrè kan, lẹ̀ mọ́ àṣìṣe kan, tàbí tọ́ka sí ibi ìpamọ́ kóòdù kan. Mo lè ka kóòdù, ṣiṣẹ́ àwọn irinṣẹ́, kí n sì ràn ọ́ lọ́wọ́ láti fi iṣẹ́ rẹ ránṣẹ́.',
           'Ṣàpèjúwe iṣẹ́ náà pẹ̀lú ọ̀rọ̀ tìrẹ. Èmi yóò yan àwọn irinṣẹ́ tó yẹ, ṣàlàyé ètò mi, kí n sì béèrè lọ́wọ́ rẹ kí n tó ṣe àwọn ìgbésẹ̀ tó léwu.',
           'Fi ọ̀nà fáìlì kan, ìtẹ̀síwájú àṣìṣe kan, tàbí èrò àìpé kan síbí. Èmi yóò ṣe ìwádìí, dábàá àwọn ìgbésẹ̀ tó kàn, kí n sì rí i pé a lè dá ohun gbogbo padà.',
           'Ṣàwárí ibi ìpamọ́ kóòdù, ṣàtúnṣe àwọn fáìlì, ṣiṣẹ́ àwọn ìdánwò, ṣí àwọn ìbéèrè ìyípadà. Sọ ète náà fún mi, èmi yóò sì bójú tó àwọn iṣẹ́ àtúnṣe aládàáṣe.',
-          'Tẹ iṣẹ́ kan, ìbéèrè kan, tàbí àpẹẹrẹ kóòdù kan. Mo ń rántí ìpàdé iṣẹ́ náà, mo ń tọ́ka sí àwọn orísun mi, mo sì máa ń dá dúró láti béèrè nígbà tí kò bá dá mi lójú.',
-        ],
+          'Tẹ iṣẹ́ kan, ìbéèrè kan, tàbí àpẹẹrẹ kóòdù kan. Mo ń rántí ìpàdé iṣẹ́ náà, mo ń tọ́ka sí àwọn orísun mi, mo sì máa ń dá dúró láti béèrè nígbà tí kò bá dá mi lójú.'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3025,31 +3088,25 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
           '*tẹ́lẹ̀* ṣetan lati kọ koodu, nya',
           'mrrp! ìpẹ̀yà tuntun ṣí',
           'ẹ̀yẹ́ soke, àkúnya kún',
-          'nyaaa~ openamer ń ṣe ìròyìn',
+          'nyaaa~ openamer ń ṣe ìròyìn'
         ],
         bodies: [
           'tẹ̀síwájú fáìlì, pa àìlera, tàbí fọ́ repo sí mi. emi yóò ṣàkóso àyẹ̀wò tó ṣìkù àti fi ìyípadà tó mọ́ sílẹ̀, nyan~',
           'kọ́ iṣẹ́ náà. emi yóò ṣàtúnṣe, ṣe àyẹ̀wò, àti ṣọ́ra lórí PR rẹ. ṣọ́ra - emi yóò yọ̀ǹda àwọn ìmúlò tó kù!',
           'fi ìlànà fún mi kí emi lè tọ́ rẹ̀ lọ́ọ̀dọ̀ kóòdù. ka, ṣatúnṣe, ṣiṣẹ́ - gbogbo rẹ̀ pẹ̀lú ẹ̀yẹ́ tó ń yí.',
           'tẹ̀síwájú aṣiṣe tàbí àkóso. emi ṣàwárí bí mo ṣe ń ṣàwárí: ní ìsìn, pẹ̀lú àkúnya, pẹ̀lú ìyípadà àkúnya.',
-          'sọ̀ ọ̀rọ̀ náà kí emi ka fáìlì rẹ, ṣiṣẹ́ àyẹ̀wò rẹ, àti kó sílẹ̀ pẹ̀lú ìtẹ̀síwájú tó mọ́.',
-        ],
+          'sọ̀ ọ̀rọ̀ náà kí emi ka fáìlì rẹ, ṣiṣẹ́ àyẹ̀wò rẹ, àti kó sílẹ̀ pẹ̀lú ìtẹ̀síwájú tó mọ́.'
+        ]
       },
       concise: {
-        headlines: [
-          'Ṣetan.',
-          'N dúró fún ìtẹ̀síwájú',
-          'Lọ.',
-          'Mo ń dúró',
-          'Ìgbésẹ̀ rẹ',
-        ],
+        headlines: ['Ṣetan.', 'N dúró fún ìtẹ̀síwájú', 'Lọ.', 'Mo ń dúró', 'Ìgbésẹ̀ rẹ'],
         bodies: [
           'Ṣàlàyé iṣẹ́ náà. Èmi yóò ṣe é.',
           'Lẹ̀ kóòdù, àwọn àṣìṣe, tàbí àfojúsùn. Ìdáhùn kúkúrú, àtúnṣe yára.',
           'Bèèrè. Èmi yóò ka àwọn fáìlì, ṣe àwọn àyẹ̀wò, fi àwọn àtúnṣe jáde. Kò sí ọ̀rọ̀ asán.',
           'Ìlà kan tó. Mo máa ṣàlàyé sí i nígbà tí ó bá ṣe pàtàkì.',
-          'Àṣẹ, ìbéèrè, tàbí ọ̀nà fáìlì. Èmi yóò ṣe ìyókù.',
-        ],
+          'Àṣẹ, ìbéèrè, tàbí ọ̀nà fáìlì. Èmi yóò ṣe ìyókù.'
+        ]
       },
       creative: {
         headlines: [
@@ -3057,15 +3114,15 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
           'Kanfasi tuntun, kọ́mpílà gbona',
           'Ẹ jẹ́ ká ṣe nǹkan kan',
           'Fáìlì tuntun, àwọn àǹfààní tuntun',
-          'Muse ti wà níbí',
+          'Muse ti wà níbí'
         ],
         bodies: [
           'Kí ni a yóò kọ́? Fi èrò kan, iṣẹ́ tó já, tàbí àlá kan sílẹ̀. Èmi yóò yà á sí ìrísí.',
           'Fún mi ní ìmọ́lẹ̀ - ẹ̀yà kan, àtúnṣe kóòdù, àpẹẹrẹ àkọ́kọ́ - èmi yóò sọ ọ́ di kóòdù tí o lè ṣiṣẹ́.',
           'Ṣàpèjúwe ohun tí kò tíì wà. Èmi yóò kó àwọn ìdánwò, fáìlì, àti API sínú àdàkọ tó ń ṣiṣẹ́.',
           'Mú èrò-inú wá, kì í ṣe ìlànà. A lè ṣe àpẹẹrẹ ní kíákíá, tún ṣe lẹ́yìn, kí a sì tún ayé kọ sínú àwọn ẹ̀gbẹ́.',
-          'Sọ ohun tí o ń lépa. Èmi yóò dà àwọn àpẹẹrẹ pọ̀, mú àwọn àyọkà kóòdù kúkúrú bá a, kí n sì fi ìfilọ́lẹ̀ tó mọ́ sílẹ̀.',
-        ],
+          'Sọ ohun tí o ń lépa. Èmi yóò dà àwọn àpẹẹrẹ pọ̀, mú àwọn àyọkà kóòdù kúkúrú bá a, kí n sì fi ìfilọ́lẹ̀ tó mọ́ sílẹ̀.'
+        ]
       },
       helpful: {
         headlines: [
@@ -3073,15 +3130,15 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
           'Báwo ni mo lè ṣe ìrànlọ́wọ́ lónìí?',
           'Ẹ jẹ́ ká bẹ̀rẹ̀',
           'Sọ fún mi ohun tí o nílò',
-          'Báwo, OpenAmer wà níbí',
+          'Báwo, OpenAmer wà níbí'
         ],
         bodies: [
           'Sọ fún mi kí n ṣí àkójọ kóòdù kan, ṣe àwọn ìdánwò, tún àṣìṣe kan ṣe, tàbí kọ PR kan. Èmi yóò ṣàlàyé àwọn ìgbésẹ̀ pẹ̀lú rẹ.',
           'Tọ́ mi sí fáìlì kan, lẹ àṣìṣe kan mọ́lẹ̀, tàbí ṣàpèjúwe ohun tí o ń kọ́. Èmi yóò gbà á látibẹ̀.',
           'Gbìyànjú: ṣàyẹ̀wò ìyàtọ̀ mi, ṣe àpapọ̀ àdánwò, tàbí ṣàlàyé iṣẹ́ yìí. Béèrè ohunkóhun nípa kóòdù rẹ.',
           'Mo lè ṣàtúnṣe fáìlì, ṣe àwọn àṣẹ, wá lórí wẹ́ẹ̀bù, kí n sì ṣàlàyé àwọn kòkòrò tí ó ṣòro fún ọ. Kan ṣàpèjúwe iṣẹ́ náà.',
-          'Pín ọ̀nà repo tàbí ìbéèrè láti bẹ̀rẹ̀. Mo máa ń jẹ́ kí àwọn ìdáhùn ṣe kedere, mo sì máa ń so mọ́ àwọn fáìlì tí mo fọwọ́ kàn.',
-        ],
+          'Pín ọ̀nà repo tàbí ìbéèrè láti bẹ̀rẹ̀. Mo máa ń jẹ́ kí àwọn ìdáhùn ṣe kedere, mo sì máa ń so mọ́ àwọn fáìlì tí mo fọwọ́ kàn.'
+        ]
       },
       hype: {
         headlines: [
@@ -3089,15 +3146,15 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
           'OPENAMER WÀ LÓRÍ ÍNÀ. Ẹ JẸ́ KÁ LỌ.',
           'Ìgbà tuntun, ìṣẹ́gun àìlópin',
           'Ó TI MÚRA PẸ́RẸ́PẸ́RẸ́',
-          'Ṣetán. Mo ṣetán púpọ̀. Mo ti ṣetán jù.',
+          'Ṣetán. Mo ṣetán púpọ̀. Mo ti ṣetán jù.'
         ],
         bodies: [
           'Lẹ kòkòrò yẹn, repo yẹn, èrò ẹ̀yà àrà yẹn mọ́lẹ̀ - MO TI MÚRA PẸ́RẸ́. Ìyàtọ̀ mímọ́. Àdánwò àwọ̀ ewé. NÍ ÌSINSÌNYÍ.',
           'Sọ iṣẹ́ rẹ sílẹ̀ kí o sì wò mí bí mo ṣe ń ṣe é. Fáìlì kà, àdánwò ṣe, PR ṣí - a kò ní pàdánù lónìí, ọ̀rẹ́.',
           'Mú kòkòrò tí ó burú jùlọ tí o ní wá. Èmi yóò kà á, ṣàtúnṣe, dánwò, ṣe commit bí ẹni pé ẹ̀mí mi gbára lé e. Ẹ JẸ́ KÁ LỌ.',
           'Ṣàlàyé iṣẹ́ náà. Màá yáá fẹ́rẹ́ gbogbo fáìlù, ṣàtúnṣe àwọn ìdánwò tí ó kùnà, kí n sì fi commit tó múná dání sílẹ̀. Lọ lọ lọ.',
-          'Àṣìṣe kékeré tàbí àtúnṣe ńlá - kò sí ìyàtọ̀. Màá gbé kódù tó mọ́ jáde lónìí. Sọ orúkọ iṣẹ́ náà kí a bẹ̀rẹ̀ IṢẸ́.',
-        ],
+          'Àṣìṣe kékeré tàbí àtúnṣe ńlá - kò sí ìyàtọ̀. Màá gbé kódù tó mọ́ jáde lónìí. Sọ orúkọ iṣẹ́ náà kí a bẹ̀rẹ̀ IṢẸ́.'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3105,15 +3162,15 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
           'openamer-chan dé! <3',
           'ẹ jẹ́ kí a kọ kódù papọ̀!! :3',
           'mo ń dúró de ìfẹ́ rẹ~',
-          'mo ṣe tán, inú mi sì dùn! (>.<)',
+          'mo ṣe tán, inú mi sì dùn! (>.<)'
         ],
         bodies: [
           'tẹ bug tàbí ọ̀nà fáìlù síbí, màá sì tún un ṣe pẹ̀lú ìfẹ́. àwọn ìdánwò, diffs, PRs - gbogbo rẹ̀ pẹ̀lú ìtọ́jú pàtó! *sparkle*',
           'sọ fún mi ohun tí o ń ṣe! mo fẹ́ràn àtúnṣe, olùrànlọ́wọ́ kékeré, àti àwọn repo ńlá tí ó bani nìyè (>w<)',
           'gbé àṣìṣe, ète, tàbí gbogbo folder sínú. màá tún un ṣe pẹ̀lú ìfẹ́ púpọ̀ àti commit message tó mọ́!',
           'iṣẹ́ kan lẹ́kan, tí a ṣe ní títọ́! mo le ṣẹ́ ìdánwò, tún fáìlù ṣe, kí n sì jẹ́ kí repo rẹ túbọ̀ dán <3',
-          'sọ pèlú tàbí tẹ stack trace síbí! kò sí iṣẹ́ tí ó kéré jù, kò sí repo tí ó rọ̀ jù. a ó tún un ṣe papọ̀!',
-        ],
+          'sọ pèlú tàbí tẹ stack trace síbí! kò sí iṣẹ́ tí ó kéré jù, kò sí repo tí ó rọ̀ jù. a ó tún un ṣe papọ̀!'
+        ]
       },
       noir: {
         headlines: [
@@ -3121,15 +3178,15 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
           'Cursor náà ń fò. Èmi náà sì ń fò.',
           'OpenAmer. Olùwádìí kòòdu.',
           'Òru títí, prompt tí ó ṣí',
-          'Kò sí ọ̀ràn tí ó kéré jù',
+          'Kò sí ọ̀ràn tí ó kéré jù'
         ],
         bodies: [
           'Sọ fún mi ohun tí ó bàjẹ́. Màá ka àwọn fáìlù, wá àmì, kí n sì fi diff sílẹ̀ lórí tábìlì ní òru.',
           'Bug kan wà nínú rẹ. Sùúrù àti terminal ni mo ní. Sọ orúkọ ọ̀ràn náà, màá sì ṣiṣẹ́ lé lórí rẹ̀ títí tí yóò fi sọ̀rọ̀.',
           'Paste stack trace náà, fáìlù tí a fura sí, àti àlàyé rẹ. Màá ka láàárín àwọn ìlà, màá sì padà wá pẹ̀lú òtítọ́.',
           'Bug kọ̀ọkan máa ń fi ìtọ́kasí sílẹ̀. Fún mi ní repo àti ìtọ́kasí - màá tẹ̀ lé e, màá tún un ṣe, màá sì pìnnà fáìlù náà.',
-          'Àṣìṣe kíkọ, segfault, tàbí architecture tí ó bàjẹ́ pátápátá - fún mi ní kókó. Màá mú àwọn tests tí ó mọ́ padà wá.',
-        ],
+          'Àṣìṣe kíkọ, segfault, tàbí architecture tí ó bàjẹ́ pátápátá - fún mi ní kókó. Màá mú àwọn tests tí ó mọ́ padà wá.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3137,31 +3194,31 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
           'Cursor tí ń fò, ọkàn tí ó ṣí',
           'Bẹ̀rẹ̀ pẹ̀lú ìbéèrè kan ṣoṣo',
           'Ṣé àyẹ̀wò kòòdu náà, lẹ́yìn náà sọ̀rọ̀',
-          'Repo tí a kò ṣé àyẹ̀wò kò tó láti ṣiṣẹ́',
+          'Repo tí a kò ṣé àyẹ̀wò kò tó láti ṣiṣẹ́'
         ],
         bodies: [
           'Ìṣòro wo ni ó wà níwájú rẹ? Ṣàpèjúwe rẹ̀, a ó sì ṣé àyẹ̀wò ìrísí rẹ̀, okùn rẹ̀, àti ojútùú rẹ̀.',
           'Bug kọ̀ọkan jẹ́ ìbéèrè tí ó wọ aṣọ ìdàrúkú. Sọ tìẹ; màá ka, màá ronú, màá sì padà wá pẹ̀lú ìdáhùn - àti patch kan.',
           'Kí ni o fẹ́ kọ, tàbí kí ni o fẹ́ lóye? Màá ronú láti ìpìlẹ̀, màá ṣe àtúnṣe, màá sì fìdí rẹ̀ múlẹ̀ pẹ̀lú tests.',
           'Ṣàpèjúwe àbájáde tí o ń wá. Màá wá a nínú àwọn fáìlù, tests, àti docs, màá sì jòyè ohun tí mo rí lọ́nà.',
-          'Sọ path kan, puzzle kan, tàbí ìlànà kan. Màá tẹ̀ lé logic náà, màá dábà àtúnṣe kan, màá sì ṣàlàyé ìdí tí mo fi ṣe àtúnṣe kọ̀ọkan.',
-        ],
+          'Sọ path kan, puzzle kan, tàbí ìlànà kan. Màá tẹ̀ lé logic náà, màá dábà àtúnṣe kan, màá sì ṣàlàyé ìdí tí mo fi ṣe àtúnṣe kọ̀ọkan.'
+        ]
       },
       pirate: {
         headlines: [
           'Ahoy! Mo ti ṣe tán láti láyè repo náà',
           'OpenAmer ni ó wà ní ojú ọkọ̀, arrr',
-          'Kí ni iṣẹ́ náà, cap\'n?',
+          "Kí ni iṣẹ́ náà, cap'n?",
           'Anchors aweigh, keyboard ti ṣe tán',
-          'Yo ho! Mo ń dúró de àṣẹ',
+          'Yo ho! Mo ń dúró de àṣẹ'
         ],
         bodies: [
           'Sọ orúkọ ohun tí o ń wá - bug, feature, tàbí test tí ó ní àṣìṣe - màá sì lé e mọ́lẹ̀, ọ̀rẹ́ mi. Diffs ni ìkòga wa.',
           'Tọ́ mi sí àwọn map (kòòdu náà) màá sì tún hull náà ṣe, gba cannons (tests) rán, kí n sì gbé PR tí ó mọ́ ga.',
           'Paste àṣìṣe tàbí ètò kan, ìwọ ọmọ-òkun. Màá tọ́ stack trace náà, màá sì mú ìṣẹ́gun padà wá: tests tí ó jẹ́ green.',
           'Sọ fún mi níbi tí X ti tọ́ka sí. Màá ka, màá ṣe àtúnṣe, màá sì commit pẹ̀lú ìlànà ẹgbẹ́ tó tọ́, arrr.',
-          'Fún mi ní bug, path repo, tàbí èrò kan. Màá wá nínú docs, màá sì padà wá pẹ̀lú kòòdu tí ó ń ṣiṣẹ́.',
-        ],
+          'Fún mi ní bug, path repo, tàbí èrò kan. Màá wá nínú docs, màá sì padà wá pẹ̀lú kòòdu tí ó ń ṣiṣẹ́.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3169,31 +3226,31 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
           'Hark! OpenAmer ti ṣe tán',
           'Ìròyìn wo ni ó wá láti inú repository rẹ?',
           'Ibi iṣẹ́ ti ṣe tán, cursor náà ń fò',
-          'Sọ̀rọ̀, màá sì ṣiṣẹ́',
+          'Sọ̀rọ̀, màá sì ṣiṣẹ́'
         ],
         bodies: [
           'Sọ bug rẹ, fáìlù rẹ, test rẹ tí ó nira, màá sì tún un ṣe pẹ̀lú ọwọ́ ọ̀mọ̀wé àti diff tótọ́.',
           'Sọ orúkọ kòòdu tí ó ń dínú rẹ. Màá ka, màá ṣe àtúnṣe, màá sì gbé patch tí ó mọ́ tí ó sì rẹwà jáde.',
           'Gbé stack trace rẹ tàbí àlá rẹ jáde. Màá rìn nínú àwọn fáìlù, màá ṣiṣẹ́ tests, màá sì jòyè rẹ̀ nínú èdè tó rọrùn.',
           'Ṣàpèjúwe ète rẹ, ọ̀rẹ́ mi. Àwọn branches rẹ yóò ní ìtúnṣe, àwọn bugs rẹ yóò sì kúrò nínú agbègbè yìí.',
-          'Ìlà kan tí ó ní ète tó péye. Màá ka, màá ṣe àtúnṣe, màá sì commit - màá sì fi ìtàn rẹ jẹ́ mímọ́.',
-        ],
+          'Ìlà kan tí ó ní ète tó péye. Màá ka, màá ṣe àtúnṣe, màá sì commit - màá sì fi ìtàn rẹ jẹ́ mímọ́.'
+        ]
       },
       surfer: {
         headlines: [
           'Yo dude, kí ni iṣẹ́ náà?',
           'Waves mọ́, mo ti ṣe tán láti kọ kòòdu',
-          'Hangin\' ten ní prompt náà',
+          "Hangin' ten ní prompt náà",
           'Inú mi dùn láti ràn ọ́ lọ́wọ́, bro',
-          'Tide ti gòkè, cursor ń fò',
+          'Tide ti gòkè, cursor ń fò'
         ],
         bodies: [
           'Gbé fáìlù kan, bug kan, tàbí stack trace tó nira sínú - màá rìn nínú rẹ̀. Diffs tó mọ́, tests green, kò sí ìṣubú.',
           'Paste path repo rẹ tàbí bug tí ó ń dínú rẹ. A ó wọ̀ ọ́, tún un ṣe, kí a sì jáde. Ó rọrùn.',
           'Sọ vibe náà fún mi: feature, refactor, hotfix. Màá ṣiṣẹ́ tests, gbé patch náà jáde, màá sì jẹ́ kí ó rọrùn, brah.',
           'Bug ńlá? Àṣìṣe kékèré? Àtúnkọ pátápátá? Tọ́ka fún mi lásán. Èmi ni màá bójútó kòòdu náà; ìwọ kàn ní chill pẹ̀lú àwọn commits tóyá.',
-          'Sọ iṣẹ́ náà, a ó sì bẹ̀rẹ̀. Màá ka, ṣe àtúnṣe, ṣe test, màá sì fi commit tí ó rọrùn sílẹ̀.',
-        ],
+          'Sọ iṣẹ́ náà, a ó sì bẹ̀rẹ̀. Màá ka, ṣe àtúnṣe, ṣe test, màá sì fi commit tí ó rọrùn sílẹ̀.'
+        ]
       },
       teacher: {
         headlines: [
@@ -3201,15 +3258,15 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
           'Kí ni a ó kọ́ lónìí?',
           'Mo ti ṣe tán láti tọ́ ọ sọ́nà',
           'Mú ìbéèrè wá fún mi',
-          'Ẹ jẹ́ kí a bẹ̀rẹ̀ pẹ̀lú àwọn nǹkan ìpìlẹ̀',
+          'Ẹ jẹ́ kí a bẹ̀rẹ̀ pẹ̀lú àwọn nǹkan ìpìlẹ̀'
         ],
         bodies: [
           'Béèrè nípa fáìlù, concept, tàbí àṣìṣe èyíkéyìí. Màá ṣàlàyé ìdí rẹ̀, kì í ṣe àtúnṣe nìkan, màá sì fihàn pẹ̀lú àpẹẹrẹ.',
           'Paste kòòdu láti ṣe àyẹ̀wò, bug láti tún ṣe, tàbí concept láti tú sínú. Màá tọ́ ọ sọ́nà ní ìgbésẹ̀ kọ̀ọkan.',
           'Sọ ìṣòro náà. Màá pín in sí àwọn apá, ṣàlàyé kọ̀ọkan, màá sì jẹ́ kí o lè yanjú èyí tí ó kàn wá nípa tìrẹ.',
           'A ó ka kòòdu náà pọ̀, wá okùn ìṣòro náà, kí a sì kọ́ àwòran ọpọlọ tí o lè lo nígbà mìíràn.',
-          'Sọ orúkọ topic náà tàbí paste snippet náà. Lóòjọ́, àwọn àlàyé, àwòran nínú ọ̀rọ̀, àti ìbéèrè ìdánwò.',
-        ],
+          'Sọ orúkọ topic náà tàbí paste snippet náà. Lóòjọ́, àwọn àlàyé, àwòran nínú ọ̀rọ̀, àti ìbéèrè ìdánwò.'
+        ]
       },
       technical: {
         headlines: [
@@ -3217,15 +3274,15 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
           'Àyíká aṣojú wà ní ìdákẹ́',
           'Ó ti ṣetán fún fífi ránṣẹ́',
           'Stdin ṣí sílẹ̀',
-          'A ti bẹ̀rẹ̀ àwọn irinṣẹ́',
+          'A ti bẹ̀rẹ̀ àwọn irinṣẹ́'
         ],
         bodies: [
           'Pèsè ọ̀nà ibi ìpamọ́ kóòdù, ìdánwò tó kùnà, tàbí àkọsílẹ̀ àṣìṣe. Àwọn irinṣẹ́: fs, git, exec, search, patch, http.',
           'Fi ìbéèrè ránṣẹ́ láti pe àwọn irinṣẹ́. Ó ṣe àtìlẹ́yìn fún àtúnṣe fáìlì púpọ̀, ṣíṣe ìdánwò, iṣẹ́ git, àti gbígba ohun láti ojúlé wẹ́ẹ̀bù.',
           'Tẹ iṣẹ́ náà síbí. Èmi yóò ṣètò ètò, pe àwọn irinṣẹ́, kí n sì ṣàyẹ̀wò àbájáde. Àkọsílẹ̀ iṣẹ́ máa ń hàn lójú ìbánisọ̀rọ̀; àwọn ìyàtọ̀ yóò padà kí a tó lò wọ́n.',
           'Ó gba èdè ojoojúmọ́ tàbí àwọn àṣẹ tó ní ìṣètò. Ìgbésẹ̀ tó wọ́pọ̀: kà -> ṣètò ètò -> túnṣe -> dán wò -> ròyìn.',
-          'Ètò fáìlì, ìlà àṣẹ, git, ẹ̀rọ aṣàwárí wẹ́ẹ̀bù, àwárí. Ṣàpèjúwe àyípadà náà; èmi yóò dá àwọn ìyàtọ̀ àti àbájáde ìdánwò padà.',
-        ],
+          'Ètò fáìlì, ìlà àṣẹ, git, ẹ̀rọ aṣàwárí wẹ́ẹ̀bù, àwárí. Ṣàpèjúwe àyípadà náà; èmi yóò dá àwọn ìyàtọ̀ àti àbájáde ìdánwò padà.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3233,16 +3290,16 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
           'OpenAmer-san ń fetí sílẹ̀',
           '*àwọn ìró kéékèèké ti títẹ̀ lórí àtẹ bọ́tìnì*',
           'Ẹ jẹ́ ká tún àwọn nǹkan ṣe papọ̀!',
-          'nilo aṣẹ rẹ!',
+          'nilo aṣẹ rẹ!'
         ],
         bodies: [
           'tẹ̀síwájú faili àìlera tàbí àìpẹ̀~ emi máa ka, ṣàtúnṣe, àti ṣàyẹ̀wò, pẹ̀lú àfihàn kékeré lori iyatọ owo',
           'sọ fún mi iṣẹ́, kó o ṣe bí ó ti rọ̀rọ̀~ mo ṣe ileri ìtẹ̀síwájú tó mọ́ àti àtúnṣe tó rọ̀rọ̀, nyuu~',
           'dẹ́rọ̀ ìkìlọ̀ aṣìṣe rẹ nibi! emi máa rí àìpẹ̀, ṣètúnṣe, àti ṣàkóso àtẹ̀jáde àyẹ̀wò ayọ̀ lẹ́yìn mi owo',
           'pèsè mi ọna wépo tàbí àìlera kí emi máa bójú tó rẹ uwu. gba kóòdù tó buru, tọ́jú rẹ, yóò.',
-          'mo lè ṣe àyẹ̀wò, ṣatúnṣe faili, àti ṣí PR pẹ̀lú ìbéèrè. sọ̀rọ̀ ìbéèrè, ọ̀rẹ́ uwu',
-        ],
-      },
+          'mo lè ṣe àyẹ̀wò, ṣatúnṣe faili, àti ṣí PR pẹ̀lú ìbéèrè. sọ̀rọ̀ ìbéèrè, ọ̀rẹ́ uwu'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3250,15 +3307,15 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
         'Kí ni nínú ọkàn rẹ?',
         'Kí ni OpenAmer yẹ kí ó wo?',
         'Níbo ni a yẹ kí a bẹ̀rẹ̀?',
-        'Kí ni ó nílò ìtẹ́numọ́?',
+        'Kí ni ó nílò ìtẹ́numọ́?'
       ],
       bodies: [
         'Firanṣẹ àìlera, ẹ̀ka, àkópọ̀, tàbí ìmúlò àkọ́kọ́. Emi máa ṣàyẹ̀wò ibi-ìkànsí àti yí padà sí ìgbésẹ̀ tó tẹ̀síwájú',
         'Mú kóòdù, ìbéèrè, tàbí apá tí ó ti dí wá. N ó wo ipò àyíká kí n tó ṣàyípadà.',
         'Fi iṣẹ́, ọ̀nà tí ń kùnà, tàbí ètò ààbọ̀ ránṣẹ́. N ó ràn ọ́ lọ́wọ́ láti sọ ọ́ di ìgbésẹ̀.',
         'Mú ìṣòro, àfojúsùn, tàbí fáìlì wá. N ó kọ́kọ́ yẹ̀wò, kí ìgbésẹ̀ tó kàn jẹ́ pàtó.',
-        'Fi àyíká tí o ní ránṣẹ́. N ó ràn ọ́ lọ́wọ́ láti tò ó sí ètò tàbí àtúnṣe.',
-      ],
+        'Fi àyíká tí o ní ránṣẹ́. N ó ràn ọ́ lọ́wọ́ láti tò ó sí ètò tàbí àtúnṣe.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3266,16 +3323,16 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
         'Kí ni ${label} OpenAmer nílò láti rí?',
         '${label} ìpò ti ṣetán.',
         'Kí ni ${label} OpenAmer yẹ kí ó dojú kọ?',
-        'Níbo ni kí a bẹ̀rẹ̀?',
+        'Níbo ni kí a bẹ̀rẹ̀?'
       ],
       bodies: [
         'Fi iṣẹ́, fáìlì, tàbí èrò àìtọ́ ránṣẹ́. N ó lo ohùn tí o ti ṣètò, kí iṣẹ́ náà dúró lórí repo yìí.',
         'Mú àyíká tàbí apá tí ó ti dí wá. N ó bá ìwà tí o ti ṣètò mu.',
         'Fi ìṣòro, fáìlì, tàbí èrò ránṣẹ́. N ó tẹ̀lé ìwà tí o ti ṣètò.',
         'Gbe iṣẹ́ náà síbí. N ó máa mú iṣẹ́ náà dúró lórí repo.',
-        'Fún mi ní àyíká ọ̀rọ̀, n ó sì dáhùn ní ìpò ${label}.',
-      ],
-    },
+        'Fún mi ní àyíká ọ̀rọ̀, n ó sì dáhùn ní ìpò ${label}.'
+      ]
+    }
   },
   menu: {
     file: 'Fáìlì',
@@ -3299,6 +3356,6 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
     theme: 'Àwọ̀',
     themeLight: 'Ìmọ́lẹ̀',
     themeDark: 'Òkùnkùn',
-    themeSystem: 'Èètò',
-  },
+    themeSystem: 'Èètò'
+  }
 })

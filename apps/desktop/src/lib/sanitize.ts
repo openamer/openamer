@@ -3,8 +3,7 @@
 // typeable ("feat/" and then keep going); the final trim happens on submit.
 
 /** Collapse every run matching `pattern` into `replacement`. */
-const collapse = (pattern: RegExp, replacement: string) => (value: string) =>
-  value.replace(pattern, replacement)
+const collapse = (pattern: RegExp, replacement: string) => (value: string) => value.replace(pattern, replacement)
 
 /** Drop a leading run of the characters a ref may not start with. */
 const trimLeadingSeparators = (value: string) => value.replace(/^[-./]+/, '')
@@ -20,8 +19,7 @@ const GIT_REF_RULES: ReadonlyArray<(value: string) => string> = [
 ]
 
 /** A git-ref-safe branch name: spaces become "-", forbidden characters go. */
-export const gitRef = (raw: string): string =>
-  GIT_REF_RULES.reduce((value, rule) => rule(value), raw)
+export const gitRef = (raw: string): string => GIT_REF_RULES.reduce((value, rule) => rule(value), raw)
 
 /** Applied in order to turn free text into a kebab slug. */
 const SLUG_RULES: ReadonlyArray<(value: string) => string> = [
@@ -31,5 +29,4 @@ const SLUG_RULES: ReadonlyArray<(value: string) => string> = [
 ]
 
 /** A kebab slug: lowercase, every run of non-alphanumerics becomes one "-". */
-export const slug = (raw: string): string =>
-  SLUG_RULES.reduce((value, rule) => rule(value), raw)
+export const slug = (raw: string): string => SLUG_RULES.reduce((value, rule) => rule(value), raw)
