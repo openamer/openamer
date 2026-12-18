@@ -5,15 +5,15 @@
   "upstream_only_dropped": 2780,
   "classes": {
     "IDENTICAL": 0,
-    "COSMETIC": 151,
+    "COSMETIC": 149,
     "MINOR": 144,
-    "SUBSTANTIVE": 639
+    "SUBSTANTIVE": 641
   },
   "lines": {
     "IDENTICAL": 0,
-    "COSMETIC": 11397,
+    "COSMETIC": 11166,
     "MINOR": 27503,
-    "SUBSTANTIVE": 306794
+    "SUBSTANTIVE": 307025
   },
   "identical_files": [],
   "files_with_marker": [
@@ -109,9 +109,7 @@
     "components/pet/use-pet-zoom-gesture.ts",
     "components/remote-display-banner.tsx",
     "components/ui/dialog-dismiss-repro.test.tsx",
-    "components/ui/fade-text.tsx",
     "components/ui/loader.tsx",
-    "components/ui/pagination.tsx",
     "components/ui/sheet.tsx",
     "contrib/react/contribute.tsx",
     "contrib/react/use-contributions.ts",
@@ -666,6 +664,7 @@
     "components/ui/dropdown-menu.tsx",
     "components/ui/empty-state.tsx",
     "components/ui/error-state.tsx",
+    "components/ui/fade-text.tsx",
     "components/ui/field.tsx",
     "components/ui/file-type-icon.tsx",
     "components/ui/generate-button.tsx",
@@ -674,6 +673,7 @@
     "components/ui/input.tsx",
     "components/ui/kbd.tsx",
     "components/ui/log-view.tsx",
+    "components/ui/pagination.tsx",
     "components/ui/pane-tab.test.tsx",
     "components/ui/pane-tab.tsx",
     "components/ui/popover.tsx",
