@@ -1,8 +1,6 @@
-// The contribution-driven shell package. `controller` registers panes /
-// layouts / chrome and mounts the app root; `wiring` is the data controller +
-// memoized pane surfaces; `panes` holds the real-data pane bodies + statusbar
-// group setters. Only the controller is a public entry (the app root renders
-// it); the rest are internal to this directory.
-// Upstream-Derived: apps/desktop/src/app/contrib/index.ts @ 0f922002e (MIT)
+// Public surface of the contribution-driven shell. The app root renders exactly
+// one thing -- the controller -- so that is the only value it needs from here;
+// the wired pane surfaces are re-exported for the layout code, and the rest of
+// this directory stays internal.
 export { ContribController } from './controller'
 export { ContribWiring, WiredPane } from './wiring'
