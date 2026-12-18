@@ -5,15 +5,15 @@
   "upstream_only_dropped": 2780,
   "classes": {
     "IDENTICAL": 0,
-    "COSMETIC": 159,
+    "COSMETIC": 155,
     "MINOR": 143,
-    "SUBSTANTIVE": 632
+    "SUBSTANTIVE": 636
   },
   "lines": {
     "IDENTICAL": 0,
-    "COSMETIC": 11991,
+    "COSMETIC": 11758,
     "MINOR": 27395,
-    "SUBSTANTIVE": 306308
+    "SUBSTANTIVE": 306541
   },
   "identical_files": [],
   "files_with_marker": [
@@ -108,12 +108,8 @@
     "components/pet/roam-geometry.ts",
     "components/pet/use-pet-zoom-gesture.ts",
     "components/remote-display-banner.tsx",
-    "components/ui/alert.tsx",
-    "components/ui/color-swatches.tsx",
     "components/ui/dialog-dismiss-repro.test.tsx",
-    "components/ui/error-state.tsx",
     "components/ui/fade-text.tsx",
-    "components/ui/generate-button.tsx",
     "components/ui/input.tsx",
     "components/ui/kbd.tsx",
     "components/ui/loader.tsx",
@@ -653,10 +649,12 @@
     "components/status-dot.tsx",
     "components/ui/__tests__/no-native-title.test.ts",
     "components/ui/action-status.tsx",
+    "components/ui/alert.tsx",
     "components/ui/badge.tsx",
     "components/ui/button.tsx",
     "components/ui/checkbox.tsx",
     "components/ui/codicon.tsx",
+    "components/ui/color-swatches.tsx",
     "components/ui/command.tsx",
     "components/ui/confirm-dialog.tsx",
     "components/ui/context-menu.tsx",
@@ -671,8 +669,10 @@
     "components/ui/drop-affordance.tsx",
     "components/ui/dropdown-menu.tsx",
     "components/ui/empty-state.tsx",
+    "components/ui/error-state.tsx",
     "components/ui/field.tsx",
     "components/ui/file-type-icon.tsx",
+    "components/ui/generate-button.tsx",
     "components/ui/glyph-spinner.tsx",
     "components/ui/input.test.tsx",
     "components/ui/log-view.tsx",
