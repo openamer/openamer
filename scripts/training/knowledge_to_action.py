@@ -424,6 +424,32 @@ def experiment_competitor_gap():
         # a reason to leave the capability sentence unmapped.
         ("emailed contract", "email/calendar agent integration (inbox + scheduling)"),
         ("schedule a meeting", "email/calendar agent integration (inbox + scheduling)"),
+        # Grown from a REAL signal (13.12.26): the competitor pipeline landed
+        #   "An autonomous AI agent must analyze actual source code, commit
+        #    history, and semantic relationships rather than relying on static
+        #    file listings to derive meaningful technical insights."
+        # That IS a capability description (semantic source-code analysis over a
+        # repository: code + commit history + symbol relations), so the lexicon
+        # having no token for it is a lexicon gap (class 1), not broken upstream.
+        # Predicates all measured clean on that row, scoring `a` only (which is
+        # all `signal` ever is): echo 0.17 at 183 chars (the headline test needs
+        # echo >= 0.6 AND < 160), 0 currency amounts, no dated phase, no
+        # rogue/destructive outcome, no `new X({` constructor -- so the
+        # code-sample predicate above still wins for real samples -- and no
+        # verbatim-repeated nav segment.
+        # Measured over the 21 competitor rows this function reads today,
+        # scoring `a` only: `source code` 1/21 and that row IS this signal
+        # -> 0 mis-maps. Rejected on the same corpus: `actual source code` /
+        # `commit history` / `semantic relationships` 1/21 each (same row, but
+        # narrower or more brittle phrasings of one clause); `analyze source
+        # code` / `code intelligence` / `codebase` / `repository` /
+        # `static analysis` / `read code` / `code analysis` 0/21 (unsupported by
+        # the corpus); `autonomous ai agent` 1/21 (generic, mis-maps the moment
+        # another row describes any autonomous agent).
+        # The two-word phrase names the artefact analysed, the label names the
+        # capability. Longest-match selection is unaffected: no other token in
+        # this tuple matches the row.
+        ("source code", "semantic source-code analysis over repo history"),
         # Grown from a REAL signal (10.12.26): the competitor pipeline landed
         #   "Deciding what an authenticated user may do - enforcing at the data
         #    layer, preventing IDOR, and modelling roles without permission sprawl."
