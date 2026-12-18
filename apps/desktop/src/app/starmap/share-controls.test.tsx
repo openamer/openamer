@@ -1,25 +1,30 @@
-// Upstream-Derived: apps/desktop/src/app/starmap/share-controls.test.tsx @ 84db32484 (MIT)
 import { cleanup, fireEvent, render, screen, within } from '@testing-library/react'
 import { afterEach, describe, expect, it } from 'vitest'
 
 import { ShareControls } from './share-controls'
+
+const LABEL = 'Import / export map'
 
 describe('ShareControls', () => {
   afterEach(() => {
     cleanup()
   })
 
-  it('opens its dialog when the trigger has a tooltip', async () => {
+  it('opens its dialog from the trigger that also carries a tooltip', async () => {
     render(<ShareControls shareCode="map-code" />)
 
-    const trigger = screen.getByRole('button', { name: 'Import / export map' })
+    const trigger = screen.getByRole('button', { name: LABEL })
 
+    // The tooltip is the reason this test exists: an earlier version mounted it
+    // over the trigger and swallowed the click.
     fireEvent.pointerMove(trigger, { pointerType: 'mouse' })
-    expect((await screen.findByRole('tooltip')).textContent).toContain('Import / export map')
+
+    expect((await screen.findByRole('tooltip')).textContent).toContain(LABEL)
 
     fireEvent.click(trigger)
 
     const dialog = await screen.findByRole('dialog')
-    expect(within(dialog).getByRole('heading', { name: 'Import / export map' })).toBeTruthy()
+
+    expect(within(dialog).getByRole('heading', { name: LABEL })).toBeTruthy()
   })
 })

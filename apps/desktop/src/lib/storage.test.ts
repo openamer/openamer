@@ -1,26 +1,27 @@
-// Upstream-Derived: apps/desktop/src/lib/storage.test.ts @ 1e755ff55 (MIT)
 import { beforeEach, describe, expect, it } from 'vitest'
 
 import { persistStringArray, storedStringArray } from './storage'
+
+const KEY = 'test.order'
 
 describe('string array storage', () => {
   beforeEach(() => {
     window.localStorage.clear()
   })
 
-  it('removes the key for an empty array', () => {
-    window.localStorage.setItem('test.order', JSON.stringify(['a']))
+  it('drops the key instead of storing an empty array', () => {
+    window.localStorage.setItem(KEY, JSON.stringify(['a']))
 
-    persistStringArray('test.order', [])
+    persistStringArray(KEY, [])
 
-    expect(window.localStorage.getItem('test.order')).toBeNull()
-    expect(storedStringArray('test.order')).toEqual([])
+    expect(window.localStorage.getItem(KEY)).toBeNull()
+    expect(storedStringArray(KEY)).toEqual([])
   })
 
-  it('persists non-empty arrays', () => {
-    persistStringArray('test.order', ['a', 'b'])
+  it('round-trips a non-empty array as JSON', () => {
+    persistStringArray(KEY, ['a', 'b'])
 
-    expect(window.localStorage.getItem('test.order')).toBe(JSON.stringify(['a', 'b']))
-    expect(storedStringArray('test.order')).toEqual(['a', 'b'])
+    expect(window.localStorage.getItem(KEY)).toBe(JSON.stringify(['a', 'b']))
+    expect(storedStringArray(KEY)).toEqual(['a', 'b'])
   })
 })
