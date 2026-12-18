@@ -5,15 +5,15 @@
   "upstream_only_dropped": 2780,
   "classes": {
     "IDENTICAL": 0,
-    "COSMETIC": 126,
-    "MINOR": 146,
-    "SUBSTANTIVE": 662
+    "COSMETIC": 124,
+    "MINOR": 147,
+    "SUBSTANTIVE": 663
   },
   "lines": {
     "IDENTICAL": 0,
-    "COSMETIC": 10816,
-    "MINOR": 27551,
-    "SUBSTANTIVE": 307327
+    "COSMETIC": 10743,
+    "MINOR": 27577,
+    "SUBSTANTIVE": 307374
   },
   "identical_files": [],
   "files_with_marker": [
@@ -97,14 +97,12 @@
     "components/ui/sheet.tsx",
     "contrib/react/contribute.tsx",
     "contrib/registry.ts",
-    "hooks/use-delayed-true.ts",
     "lib/composer-input-sanitize.ts",
     "lib/desktop-remote-auth.ts",
     "lib/drag-ghost.ts",
     "lib/escape-layers.test.ts",
     "lib/escape-layers.ts",
     "lib/haptics.ts",
-    "lib/json-format.test.ts",
     "lib/loadout.ts",
     "lib/pool.test.ts",
     "lib/profile-color.ts",
@@ -114,7 +112,6 @@
     "lib/sanitize.test.ts",
     "lib/selectable-card.ts",
     "lib/session-ids.test.ts",
-    "lib/session-ids.ts",
     "lib/session-refs.test.ts",
     "lib/session-refs.ts",
     "lib/session-search.test.ts",
@@ -701,6 +698,7 @@
     "contrib/runtime-loader.ts",
     "contrib/types.ts",
     "global.d.ts",
+    "hooks/use-delayed-true.ts",
     "hooks/use-image-download.ts",
     "hooks/use-media-query.ts",
     "hooks/use-mobile.ts",
@@ -761,6 +759,7 @@
     "lib/incremental-external-store-runtime.ts",
     "lib/inflight-turn-journal.test.ts",
     "lib/inflight-turn-journal.ts",
+    "lib/json-format.test.ts",
     "lib/json-format.ts",
     "lib/json-rpc-gateway-url-guard.test.ts",
     "lib/katex-memo.ts",
@@ -808,6 +807,7 @@
     "lib/session-date-groups.test.ts",
     "lib/session-date-groups.ts",
     "lib/session-export.ts",
+    "lib/session-ids.ts",
     "lib/session-link-title.test.ts",
     "lib/session-link-title.ts",
     "lib/session-search.ts",
