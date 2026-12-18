@@ -1,3 +1,10 @@
-// Upstream-Derived: apps/desktop/src/app/chat/composer/drop-affordance.ts @ 51c68d4ab (MIT)
-export const COMPOSER_DROP_FADE_CLASS = 'transition-opacity duration-150 ease-out'
-export const COMPOSER_DROP_ACTIVE_CLASS = 'opacity-60'
+/** The composer's drop affordance. Fade and dimmed state are declared
+ *  together: they are applied as a pair, and splitting them is how the
+ *  easing on one ends up out of step with the other. */
+const DROP_AFFORDANCE = {
+  fade: 'transition-opacity duration-150 ease-out',
+  active: 'opacity-60'
+} as const
+
+export const COMPOSER_DROP_FADE_CLASS = DROP_AFFORDANCE.fade
+export const COMPOSER_DROP_ACTIVE_CLASS = DROP_AFFORDANCE.active
