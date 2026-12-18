@@ -1,19 +1,26 @@
-// Upstream-Derived: apps/desktop/src/app/overlays/overlay-chrome.tsx @ 715aa3de8 (MIT)
 import type { ButtonHTMLAttributes, ReactNode } from 'react'
 
 import { Button } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
 
+/** The titlebar-sized ghost action, so header and footer overlay controls read
+ *  identically at every breakpoint instead of drifting apart per surface. */
+const ICON_ACTION_CLASS =
+  'text-(--ui-text-tertiary) hover:bg-(--chrome-action-hover) hover:text-foreground'
+
 interface OverlayIconButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   children: ReactNode
 }
 
-// Overlay chrome icon action — same titlebar-sized ghost button as the overlay
-// close (X), so footer/header actions read identically across breakpoints.
-export function OverlayIconButton({ children, className, type = 'button', ...props }: OverlayIconButtonProps) {
+export function OverlayIconButton({
+  children,
+  className,
+  type = 'button',
+  ...props
+}: OverlayIconButtonProps) {
   return (
     <Button
-      className={cn('text-(--ui-text-tertiary) hover:bg-(--chrome-action-hover) hover:text-foreground', className)}
+      className={cn(ICON_ACTION_CLASS, className)}
       size="icon-titlebar"
       type={type}
       variant="ghost"
