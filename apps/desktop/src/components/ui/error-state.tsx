@@ -1,28 +1,29 @@
-// Upstream-Derived: apps/desktop/src/components/ui/error-state.tsx @ e0325cf76 (MIT)
 import type { ReactNode } from 'react'
 
 import { Codicon } from '@/components/ui/codicon'
 import { AlertTriangle } from '@/lib/icons'
 import { cn } from '@/lib/utils'
 
-// The single canonical error glyph (codicon's filled error mark). Use this
-// everywhere an error is surfaced (boundaries, dialogs, banners) so failures
-// read identically — one icon, one color, no background chip.
+/**
+ * The error shapes this app uses, in one place.
+ *
+ * There are exactly two: a compact inline banner for a failing detail pane, and
+ * a centred block for a surface that failed as a whole. Keeping both here is the
+ * reason an error looks the same in a dialog, a banner and a boundary.
+ */
+
+/** The filled error mark. No background chip — the glyph carries the weight. */
 export function ErrorIcon({ className, size = '1.75rem' }: { className?: string; size?: string }) {
   return <Codicon className={cn('text-destructive', className)} name="error" size={size} />
 }
 
-// Inline error banner for detail panes (born in Messaging's platform error,
-// now shared with the MCP config pane): warn glyph + tinted rounded box.
-// For centered full-surface failures use ErrorState below instead.
+/** A tinted strip for one failing region inside an otherwise working pane. */
 export function ErrorBanner({ children, className }: { children: ReactNode; className?: string }) {
+  const styles =
+    'flex items-start gap-2 rounded-xl border border-destructive/30 bg-destructive/10 px-3 py-2 text-[length:var(--conversation-caption-font-size)] leading-(--conversation-caption-line-height) text-destructive'
+
   return (
-    <div
-      className={cn(
-        'flex items-start gap-2 rounded-xl border border-destructive/30 bg-destructive/10 px-3 py-2 text-[length:var(--conversation-caption-font-size)] leading-(--conversation-caption-line-height) text-destructive',
-        className
-      )}
-    >
+    <div className={cn(styles, className)}>
       <AlertTriangle className="mt-0.5 size-3.5 shrink-0" />
       <span className="min-w-0 whitespace-pre-wrap break-words">{children}</span>
     </div>
@@ -39,28 +40,36 @@ export interface ErrorStateProps {
   title: ReactNode
 }
 
-// Shared, presentation-only error layout: the canonical ErrorIcon (no bg chip)
-// over a centered title + body, with an optional actions stack. Used by the
-// React error boundary, the in-dialog update error, and the boot-failure banner
-// so every failure reads the same. Title/description accept nodes so Radix
-// Dialog callers can pass DialogTitle/DialogDescription for accessibility.
+/** Strings get the house typography; nodes are rendered untouched so a Radix
+ *  dialog can pass DialogTitle / DialogDescription and stay accessible. */
+function Heading({ title }: { title: ReactNode }) {
+  if (typeof title !== 'string') {
+    return <>{title}</>
+  }
+
+  return <h2 className="text-center text-xl font-semibold tracking-tight">{title}</h2>
+}
+
+function Body({ description }: { description?: ReactNode }) {
+  if (description === undefined || description === null) {
+    return null
+  }
+
+  if (typeof description !== 'string') {
+    return <>{description}</>
+  }
+
+  return <p className="max-w-prose text-center text-sm leading-5 text-muted-foreground">{description}</p>
+}
+
+/** A whole surface that failed: icon, title, body, optional actions. */
 export function ErrorState({ children, className, description, icon, title }: ErrorStateProps) {
   return (
     <div className={cn('grid gap-5', className)}>
       <div className="flex flex-col items-center gap-3 text-center">
         {icon ?? <ErrorIcon />}
-
-        {typeof title === 'string' ? (
-          <h2 className="text-center text-xl font-semibold tracking-tight">{title}</h2>
-        ) : (
-          title
-        )}
-
-        {typeof description === 'string' ? (
-          <p className="max-w-prose text-center text-sm leading-5 text-muted-foreground">{description}</p>
-        ) : (
-          description
-        )}
+        <Heading title={title} />
+        <Body description={description} />
       </div>
 
       {children && <div className="grid gap-2">{children}</div>}

@@ -1,4 +1,3 @@
-// Upstream-Derived: apps/desktop/src/components/ui/alert.tsx @ 51c68d4ab (MIT)
 import { cva, type VariantProps } from 'class-variance-authority'
 import * as React from 'react'
 
@@ -24,31 +23,31 @@ const alertVariants = cva(
   }
 )
 
-function Alert({ className, variant, ...props }: React.ComponentProps<'div'> & VariantProps<typeof alertVariants>) {
-  return <div className={cn(alertVariants({ variant }), className)} data-slot="alert" role="alert" {...props} />
+/**
+ * An inline message block: icon in the first column, title and description in
+ * the second.
+ *
+ * The three parts are exported separately so a caller can render only the parts
+ * it has; `role="alert"` sits on the container, not on the parts, so a screen
+ * reader announces the block once.
+ */
+
+type AlertProps = React.ComponentProps<'div'> & VariantProps<typeof alertVariants>
+
+function Alert({ className, variant, ...rest }: AlertProps) {
+  return <div className={cn(alertVariants({ variant }), className)} data-slot="alert" role="alert" {...rest} />
 }
 
-function AlertTitle({ className, ...props }: React.ComponentProps<'div'>) {
-  return (
-    <div
-      className={cn('col-start-2 line-clamp-1 min-h-4 font-medium tracking-tight text-foreground', className)}
-      data-slot="alert-title"
-      {...props}
-    />
-  )
+function AlertTitle({ className, ...rest }: React.ComponentProps<'div'>) {
+  const styles = 'col-start-2 line-clamp-1 min-h-4 font-medium tracking-tight text-foreground'
+
+  return <div className={cn(styles, className)} data-slot="alert-title" {...rest} />
 }
 
-function AlertDescription({ className, ...props }: React.ComponentProps<'div'>) {
-  return (
-    <div
-      className={cn(
-        'col-start-2 grid justify-items-start gap-1 text-muted-foreground [&_p]:leading-relaxed',
-        className
-      )}
-      data-slot="alert-description"
-      {...props}
-    />
-  )
+function AlertDescription({ className, ...rest }: React.ComponentProps<'div'>) {
+  const styles = 'col-start-2 grid justify-items-start gap-1 text-muted-foreground [&_p]:leading-relaxed'
+
+  return <div className={cn(styles, className)} data-slot="alert-description" {...rest} />
 }
 
 export { Alert, AlertDescription, AlertTitle }
