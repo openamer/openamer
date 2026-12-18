@@ -1,27 +1,34 @@
-// Upstream-Derived: apps/desktop/src/components/assistant-ui/embeds/providers/pinterest.ts @ 81ac562bf (MIT)
 import { bareHost, type EmbedMatcher } from './types'
 
+/** A pin id is digits only. */
+const isPinId = (value: string) => /^\d+$/.test(value)
+
+/** Pinterest's small pin size -- the default card dominates a message inline. */
+const SMALL_PIN = { height: 380, maxWidth: 236 } as const
+
+/**
+ * Pinterest serves a locale TLD per market (pinterest.co.uk, fr.pinterest.com), so
+ * only the host family can be matched, never one exact hostname.
+ */
+const isPinterestHost = (hostname: string) => bareHost(hostname).includes('pinterest.')
+
 export const pinterest: EmbedMatcher = url => {
-  // Pinterest runs many locale TLDs (pinterest.co.uk, fr.pinterest.com, ...).
-  if (!bareHost(url.hostname).includes('pinterest.')) {
+  if (!isPinterestHost(url.hostname)) {
     return null
   }
 
-  const segments = url.pathname.split('/').filter(Boolean)
+  const [section, pinId] = url.pathname.split('/').filter(Boolean)
 
-  if (segments[0] !== 'pin' || !/^\d+$/.test(segments[1] || '')) {
+  if (section !== 'pin' || !pinId || !isPinId(pinId)) {
     return null
   }
-
-  const id = segments[1]
 
   return {
-    embedUrl: `https://assets.pinterest.com/ext/embed.html?id=${id}`,
-    // Pinterest's "small" pin size — the default card is too dominant inline.
-    height: 380,
-    id: `pinterest:${id}`,
+    embedUrl: `https://assets.pinterest.com/ext/embed.html?id=${pinId}`,
+    height: SMALL_PIN.height,
+    id: `pinterest:${pinId}`,
     label: 'Pinterest',
-    maxWidth: 236,
+    maxWidth: SMALL_PIN.maxWidth,
     provider: 'pinterest',
     renderer: 'frame',
     sourceUrl: url.toString()
