@@ -31,7 +31,10 @@ function readViewport(path: string): { lat: number; lng: number; zoom: number | 
     return null
   }
 
-  const [latRaw = '', lngRaw = '', zoomRaw = ''] = path.slice(at + 1).split('/')[0].split(',')
+  const [latRaw = '', lngRaw = '', zoomRaw = ''] = path
+    .slice(at + 1)
+    .split('/')[0]
+    .split(',')
   const lat = Number(latRaw)
   const lng = Number(lngRaw)
 
@@ -136,12 +139,7 @@ function openStreetMapEmbed(url: URL): FrameEmbed | null {
   const latSpan = lonSpan / MAP_FRAME.aspectRatio
   const position = { lat: coordinate(lat), lng: coordinate(lng) }
 
-  const bbox = [
-    lng - lonSpan / 2,
-    lat - latSpan / 2,
-    lng + lonSpan / 2,
-    lat + latSpan / 2
-  ]
+  const bbox = [lng - lonSpan / 2, lat - latSpan / 2, lng + lonSpan / 2, lat + latSpan / 2]
     .map(edge => edge.toFixed(5))
     .join(',')
 

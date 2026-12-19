@@ -19,7 +19,7 @@ export const pi = defineLocale({
     pathCopied: 'Mārgaṃ saṃkopeitaṃ',
     revealFinder: 'Finderi aṅke pātubhāva',
     revealExplorer: 'File Exploreri aṅke pātubhāva',
-    deleteTitle: name => `Vinodaya ${name}?`,
+    deleteTitle: name => `Vinodaya ${name}?`
   },
   boot: {
     ready: 'OpenAmer Desktop sannāho',
@@ -28,7 +28,7 @@ export const pi = defineLocale({
       loadingSettings: 'OpenAmer saṃghāvo loading kāyāmi',
       loadingSessions: 'Nacaḷitā kiccāvaḷi loading kāyāmi',
       startingDesktopConnection: 'Desktop saṃyogo āraddho',
-      startingOpenAmerDesktop: 'OpenAmer Desktop āraddho…',
+      startingOpenAmerDesktop: 'OpenAmer Desktop āraddho…'
     },
     errors: {
       backgroundExited: 'OpenAmer paccāyaṇa-kāyako niggatāya.',
@@ -37,13 +37,15 @@ export const pi = defineLocale({
       desktopBootFailed: 'Desktop boot na sakkāyi',
       gatewayConnectionLost: 'Gatewayṃ sandhaṃpana nikkhitāya',
       gatewaySignInRequired: 'Gateway ṭhāneena āgamaḥ kāmono',
-      ipcBridgeUnavailable: 'Desktop IPC bridge apāyādi.',
+      ipcBridgeUnavailable: 'Desktop IPC bridge apāyādi.'
     },
     failure: {
       title: 'OpenAmer nāraddho',
-      description: 'Paccāyaṇa gatewayo nāgacchi. Icceti vāva-upāyāni khari. Khaṃ idāni kāmanāṃ na dolesi, na ca settings dolesi.',
+      description:
+        'Paccāyaṇa gatewayo nāgacchi. Icceti vāva-upāyāni khari. Khaṃ idāni kāmanāṃ na dolesi, na ca settings dolesi.',
       remoteTitle: 'Dūre gateway ṭhāneena āgamaḥ kāmono',
-      remoteDescription: 'Dūre gateway kiccāvo ḍatthi. Puna sandhaṃpanāya punar āgacchahi. Khaṃ idāni kāmanāṃ na dolesi, na ca settings dolesi.',
+      remoteDescription:
+        'Dūre gateway kiccāvo ḍatthi. Puna sandhaṃpanāya punar āgacchahi. Khaṃ idāni kāmanāṃ na dolesi, na ca settings dolesi.',
       retry: 'Punā yāyi',
       repairInstall: 'Installer vāva bhāvayi',
       useLocalGateway: 'Sthānīya gatewayam ṭhānehi',
@@ -52,7 +54,8 @@ export const pi = defineLocale({
       openLogs: 'Logāvaṃ open',
       repairHint: 'Vāva-kāyakena installeraṃ punar erāpayissāmi; nūtana machineyā kiccāpi mānasā kālāyaṃ ganissāmi.',
       signOutAndSignIn: 'Nikkaṭihi, punar āgacchahi',
-      remoteFailureHint: 'Gateway URLāyaṃ sakkāraṃ āgamaṃ pāṇehi, Gateway saṃghāve āgacchahi, vā Sthānīya gatewaye āvajjhi.',
+      remoteFailureHint:
+        'Gateway URLāyaṃ sakkāraṃ āgamaṃ pāṇehi, Gateway saṃghāve āgacchahi, vā Sthānīya gatewaye āvajjhi.',
       hideRecentLogs: 'Nacaḷite logāvaṃ guṇa',
       showRecentLogs: 'Nacaḷite logāvaṃ pāṇehi',
       signedInTitle: 'Āgataḥ',
@@ -62,10 +65,11 @@ export const pi = defineLocale({
       signInFailed: 'Paccāramanaṃ na jāti.',
       signInToRemoteGateway: 'Dūre gateway-kicca paccami.',
       identityProvider: 'Tumā identity provider.',
-      remoteSignInHint: signInLabel => `Nikkhanta hoti paṭisaṅkhita dūrabrauser sesiyā, atha vivarati ${signInLabel}. Paṭibhuja dāraṃ paṭibhujaṃ saṅghaṭita backend paṭibhuja.`,
-      signInWithProvider: provider => `Pavisatha ${provider}`,
+      remoteSignInHint: signInLabel =>
+        `Nikkhanta hoti paṭisaṅkhita dūrabrauser sesiyā, atha vivarati ${signInLabel}. Paṭibhuja dāraṃ paṭibhujaṃ saṅghaṭita backend paṭibhuja.`,
+      signInWithProvider: provider => `Pavisatha ${provider}`
     },
-    desktopBootFailedWithMessage: message => `Maṇḍala paṭilābha vihāsi: ${message}`,
+    desktopBootFailedWithMessage: message => `Maṇḍala paṭilābha vihāsi: ${message}`
   },
   notifications: {
     region: 'Ādeśāni.',
@@ -77,7 +81,8 @@ export const pi = defineLocale({
     copyDetail: 'Vibhāgaṃ copyāhi.',
     copyDetailFailed: 'Ādeśa-vibhāgaṃ copyāsi dukkhaṃ.',
     backendOutOfDateTitle: 'Backend atītaṃ.',
-    backendOutOfDateMessage: 'Tumā OpenAmer backend aññā OpenAmer Desktop build-kicca purattharaṃ, vā faulty na paccamādi sakkā. Tenaṃ ubhoṃ samasamāyaṃ bandhāmi.',
+    backendOutOfDateMessage:
+      'Tumā OpenAmer backend aññā OpenAmer Desktop build-kicca purattharaṃ, vā faulty na paccamādi sakkā. Tenaṃ ubhoṃ samasamāyaṃ bandhāmi.',
     installMethodUnsupportedTitle: 'Install method anupajātaṃ.',
     updateOpenAmer: 'OpenAmer updateāhi.',
     updateReadyTitle: 'Update saphalaṃ.',
@@ -90,7 +95,7 @@ export const pi = defineLocale({
       microphonePermission: 'Mic permission-ā anaññātaṃ.',
       openaiRejectedApiKey: 'OpenAI API key-ṃ na sādi.',
       openaiTtsNeedsKey: 'VOICE_TOOLS_OPENAI_KEY vā OPENAI_API_KEY ēva atthati.',
-      openaiRejectedApiKeyWithStatus: status => `OpenAI paṭikkhitta API kiṃ (${status} invalid_api_key).`,
+      openaiRejectedApiKeyWithStatus: status => `OpenAI paṭikkhitta API kiṃ (${status} invalid_api_key).`
     },
     voice: {
       configureSpeechToText: 'Speech-to-text voice mode-kicca thapetā.',
@@ -109,7 +114,7 @@ export const pi = defineLocale({
       transcriptionFailed: 'Voice transcription na jāti.',
       transcriptionUnavailable: 'Vācānuvādanaṃ na āgacchati.',
       tryRecordingAgain: 'Punar uṣṇuha.',
-      unavailable: 'Vācaṃ asiddhaṃ.',
+      unavailable: 'Vācaṃ asiddhaṃ.'
     },
     native: {
       approvalTitle: 'Anumati pachchamā.',
@@ -122,10 +127,10 @@ export const pi = defineLocale({
       turnErrorTitle: 'Vuccanaṃ asiddhaṃ.',
       backgroundDoneTitle: 'Paccatthara kammantaṃ niṭṭhāyaṃ āgacchaṃ.',
       backgroundFailedTitle: 'Paccatthara kammantaṃ asiddhaṃ.',
-      creditsTitle: 'Sakkāpadaṃ.',
+      creditsTitle: 'Sakkāpadaṃ.'
     },
     more: count => `${count} adhika ${count === 1 ? 'notification' : 'notifications'}`,
-    updateReadyMessage: count => `${count} nava vipariṇāma${count === 1 ? '' : 's'} labhati.`,
+    updateReadyMessage: count => `${count} nava vipariṇāma${count === 1 ? '' : 's'} labhati.`
   },
   keybinds: {
     set: 'ṇāyaka',
@@ -134,7 +139,7 @@ export const pi = defineLocale({
       profiles: 'ਪਰਿਚਯਾ',
       session: 'ਸਮਾਗਮ',
       navigation: 'ਸੰਚਾਰ',
-      view: 'Dassana',
+      view: 'Dassana'
     },
     actions: {
       'keybinds.openPanel': 'Kāyaka-saṅkhepaṃ khuda',
@@ -213,7 +218,7 @@ export const pi = defineLocale({
       'composer.slash': 'palisa utala pi toki wawa',
       'composer.help': 'pana wawa',
       'composer.history': 'tenpo pi lipu luka / tenpo pini',
-      'composer.cancel': 'pini lipu luka · pini tawa',
+      'composer.cancel': 'pini lipu luka · pini tawa'
     },
     title: 'Tāipīḷa upāyāni.',
     search: 'Upāye anuvidhi…',
@@ -222,7 +227,7 @@ export const pi = defineLocale({
     resetAll: 'Sabbaṃ punāvartayi.',
     pressKey: 'Tāipīḷaṃ abhiyāmi…',
     subtitle: open => `Mūsikaṃ khipaṃ paṭibandhatu · ${open} puna vivarati imaṃ paṭṭhāna.`,
-    conflictWith: label => `Pi baḍḍha “${label}”`,
+    conflictWith: label => `Pi baḍḍha “${label}”`
   },
   billingBlock: {
     titleOpenamer: 'OpenAmer sakkāpadaṃ kheḷa.',
@@ -230,7 +235,7 @@ export const pi = defineLocale({
     openBilling: 'Vittapataraṃ openāmi.',
     addCredits: 'Sakkāpadaṃ addāmi.',
     dismiss: 'Tiro dāhi.',
-    titleProvider: provider => `Dāna parikkhīṇa — ${provider}`,
+    titleProvider: provider => `Dāna parikkhīṇa — ${provider}`
   },
   titlebar: {
     hideSidebar: 'Sidebarṃ gopādi.',
@@ -250,7 +255,7 @@ export const pi = defineLocale({
     layoutEditorTitle: 'Sanidhana-sādhanaṃ — ⌘-click pathaṃ sanidhanaṃ punāvartayi.',
     minimize: 'Kuccima',
     maximize: 'Vistāra',
-    closeWindow: 'Pattana',
+    closeWindow: 'Pattana'
   },
   common: {
     apply: 'Sannāpajjama',
@@ -291,7 +296,7 @@ export const pi = defineLocale({
     update: 'Saṃvādehi',
     on: 'Pajjāta',
     off: 'Apajjāta',
-    tryHint: term => `Ācikkha “${term}”`,
+    tryHint: term => `Ācikkha “${term}”`
   },
   settings: {
     mcp: {
@@ -354,10 +359,11 @@ export const pi = defineLocale({
       catalogInstallStarted: name => `${name} pratisthāpayamāno... samāpte nava-sabha-vattana-pāṭe kāritā`,
       catalogInstallFailed: name => `${name} pratisthāpana-viphalaṃ`,
       catalogEnvPrompt: name => `${name} ਨੂੰ ਪ੍ਰਮਾਣ-ਪੱਤਰ ਚਾਹੀਦੇ ਹਨ`,
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} ਯੋਗ`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} ਯੋਗ`,
       authenticatedMessage: (server, count) => `${server}: ${count} ਟੂਲਾਂ`,
       enableTool: tool => `${tool} saktikuru`,
-      disableTool: tool => `${tool} akartakuru`,
+      disableTool: tool => `${tool} akartakuru`
     },
     model: {
       loading: 'Model saṃkhepāṇiṃ āyādāti...',
@@ -378,46 +384,48 @@ export const pi = defineLocale({
       providerDefault: '(dātā-sādhāraṇa)',
       fallbackAdd: 'Anupuraka-yantaṃ yojaya',
       fallbackEmpty: 'Anupuraka-yantā nāsti — viphala-bhāve sādhāraṇa-yantaṃ bhujjitaṃ',
-      notInCatalog: "imaṃ dātā-yanta-sūciyāṃ nāsti — anupuraka-yantena kāritā bhavituṃ sakka",
+      notInCatalog: 'imaṃ dātā-yanta-sūciyāṃ nāsti — anupuraka-yantena kāritā bhavituṃ sakka',
       tasks: {
         vision: {
           label: 'ਦ੍ਰਿਸ਼ਟੀ',
-          hint: 'Citto-vislesaṇa',
+          hint: 'Citto-vislesaṇa'
         },
         web_extract: {
           label: 'Web‑samuccaya',
-          hint: 'Paṭṭhāna‑saṅkṣepa',
+          hint: 'Paṭṭhāna‑saṅkṣepa'
         },
         compression: {
           label: 'ਸੰਪੀੜਨ',
-          hint: 'Saṅgraha‑saṅkṣepa',
+          hint: 'Saṅgraha‑saṅkṣepa'
         },
         skills_hub: {
           label: 'Kārya‑kendra',
-          hint: 'Kārya‑anvaya',
+          hint: 'Kārya‑anvaya'
         },
         approval: {
           label: 'Sahāya',
-          hint: 'Buddha‑auto‑sahāya',
+          hint: 'Buddha‑auto‑sahāya'
         },
         mcp: {
           label: 'ਐਮਸੀਪੀ',
-          hint: 'MCP‑upakaraṇa‑rūpa',
+          hint: 'MCP‑upakaraṇa‑rūpa'
         },
         title_generation: {
           label: 'Tiṭṭha‑sṛṣṭi',
-          hint: 'Sesa‑tiṭṭha',
+          hint: 'Sesa‑tiṭṭha'
         },
         curator: {
           label: 'Kāraṇa‑kāraka',
-          hint: 'Kārya‑upayoga‑parīkṣā',
-        },
-      },
+          hint: 'Kārya‑upayoga‑parīkṣā'
+        }
+      }
     },
     appearance: {
       pet: {
-        intro: 'Gaṇhāhi calantaṃ petdex pasu-nimittaṃ yaṃ upayogassa upari plavati, OpenAmer yāni karoti tāni paṭivadati — dhāvati yadā upakaraṇāni pavattanti, sampattiyā modati, vipattiyā dummano hoti.',
-        restartHint: 'Pasesu khippa-punaṭṭhānaṃ āvassaṃ — pavattamāno upayogo imassa guṇassa pure ṭhito. OpenAmer nikkhamitvā puna ughaṭehi, atha ettha āgaccha.',
+        intro:
+          'Gaṇhāhi calantaṃ petdex pasu-nimittaṃ yaṃ upayogassa upari plavati, OpenAmer yāni karoti tāni paṭivadati — dhāvati yadā upakaraṇāni pavattanti, sampattiyā modati, vipattiyā dummano hoti.',
+        restartHint:
+          'Pasesu khippa-punaṭṭhānaṃ āvassaṃ — pavattamāno upayogo imassa guṇassa pure ṭhito. OpenAmer nikkhamitvā puna ughaṭehi, atha ettha āgaccha.',
         on: 'Yutta',
         off: 'Viyutta',
         scaleTitle: 'Pamāṇa',
@@ -450,22 +458,25 @@ export const pi = defineLocale({
         adoptFailed: slug => `Tidak dapat mengadopsi ${slug}`,
         uninstallFailed: slug => `Tidak dapat menghapus instalasi ${slug}`,
         renameFailed: slug => `Tidak dapat mengubah nama ${slug}`,
-        exportFailed: slug => `Tidak dapat mengekspor ${slug}`,
+        exportFailed: slug => `Tidak dapat mengekspor ${slug}`
       },
       title: 'Dassana',
-      intro: 'Ime paṭibhāga-matta dassana-ruciyo honti. Vidhi pabhāsaṃ niyameti; nimitta vaṇṇa-samūhaṃ ca sallāpa-tala-rūpaṃ ca niyameti.',
+      intro:
+        'Ime paṭibhāga-matta dassana-ruciyo honti. Vidhi pabhāsaṃ niyameti; nimitta vaṇṇa-samūhaṃ ca sallāpa-tala-rūpaṃ ca niyameti.',
       colorMode: 'Vaṇṇa-vidhi',
       colorModeDesc: 'Thita vidhiṃ gaṇhātha athavā OpenAmer tumhākaṃ vyūha-ruciṃ anugacchatu.',
       toolViewTitle: 'Karaṇa-āhaṇa dassana',
       toolViewDesc: 'Paṇṇa amūlaka karaṇa-bhāraṃ chādeti; Veḷavadi sabbaṃ āpāna/nisandaṃ dasseti.',
       uiScaleTitle: 'UI pamāṇa',
-      uiScaleDesc: (percent: number) => `Sabbaṃ appaṃ lekhaṃ ca niyamanaṃ ca pamāṇeti. Cmd/Ctrl saha +, - ca 0 pi kātabbaṃ. Vattamāna: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `Sabbaṃ appaṃ lekhaṃ ca niyamanaṃ ca pamāṇeti. Cmd/Ctrl saha +, - ca 0 pi kātabbaṃ. Vattamāna: ${percent}%.`,
       translucencyTitle: 'Vivara-pabhassaratā',
       translucencyDesc: 'Sabbaṃ okāsaṃ paṭicca tumhākaṃ paṭibhāgaṃ passatha. macOS ca Windows mattakaṃ.',
       backdropTitle: 'Sallāpa-paccabhāga',
       backdropDesc: 'Sallāpa-paccante dubbha rūpa-bimbaṃ.',
       embedsTitle: 'Antara-avesana',
-      embedsDesc: 'Paṇḍita-pubbaolokanā tatiya-pakkhika ṭhānā (YouTube, X, …) āgacchanti. Pucchati ṭhāna-dhārakaṃ dasseti yāva tumhe sabbaṃ anumodetha; Sabbadā attano āharati; Nivattita sādhāraṇa saṃyojanāni ṭhapeti.',
+      embedsDesc:
+        'Paṇḍita-pubbaolokanā tatiya-pakkhika ṭhānā (YouTube, X, …) āgacchanti. Pucchati ṭhāna-dhārakaṃ dasseti yāva tumhe sabbaṃ anumodetha; Sabbadā attano āharati; Nivattita sādhāraṇa saṃyojanāni ṭhapeti.',
       embedsAsk: 'Puccha',
       embedsAlways: 'Sabbadā',
       embedsOff: 'Nivattita',
@@ -478,14 +489,15 @@ export const pi = defineLocale({
       themeDesc: 'Hanya palet desktop. Mode yang dipilih diterapkan di atas.',
       themeProfileNote: profile => `Tersimpan untuk profil ${profile} — setiap profil menyimpan temanya sendiri.`,
       installTitle: 'Instal dari VS Code',
-      installDesc: 'Tempel id ekstensi Marketplace (misal: dracula-theme.theme-dracula) untuk mengubah tema warnanya menjadi palet desktop.',
+      installDesc:
+        'Tempel id ekstensi Marketplace (misal: dracula-theme.theme-dracula) untuk mengubah tema warnanya menjadi palet desktop.',
       installPlaceholder: 'ਪ੍ਰਕਾਸਕ.ਐਕਸਟੈਂਸ਼ਨ',
       installButton: 'Instal',
       installing: 'Menginstal…',
       installError: 'Tidak dapat menginstal tema tersebut.',
       installed: name => `Berhasil menginstal “${name}”.`,
       removeTheme: 'Hapus tema',
-      importedBadge: 'Diimpor',
+      importedBadge: 'Diimpor'
     },
     about: {
       versionUnavailable: 'Saṃskaraṇaṃ natthi',
@@ -512,7 +524,7 @@ export const pi = defineLocale({
       branchCommit: (branch, commit) => `Pāṭha ${branch} · Commit ${commit}`,
       minAgo: count => `${count} menit lalu`,
       hoursAgo: count => `${count} jam lalu`,
-      daysAgo: count => `${count} hari lalu`,
+      daysAgo: count => `${count} hari lalu`
     },
     closeSettings: 'pini nasin',
     exportConfig: 'pana nasin',
@@ -536,11 +548,12 @@ export const pi = defineLocale({
       about: '关于',
       billing: '账单',
       notifications: '通知',
-      plugins: '插件',
+      plugins: '插件'
     },
     plugins: {
       title: 'Desktop-yantra',
-      blurb: 'UI-vistāra yāni imaṃ app-aṃ pattiṃ sahitaṃ, athavā desktop-plugins folder-e thitāni (OpenAmer likhitāni pi). Nirodhena yantra-vikalpaṃ live-unloads hoti ca punarārabhe pi tiṭṭhati.',
+      blurb:
+        'UI-vistāra yāni imaṃ app-aṃ pattiṃ sahitaṃ, athavā desktop-plugins folder-e thitāni (OpenAmer likhitāni pi). Nirodhena yantra-vikalpaṃ live-unloads hoti ca punarārabhe pi tiṭṭhati.',
       count: n => `${n} ਇੰਸਟਾਲ ਕੀਤੇ`,
       openFolder: 'Plugins folder-aṃ khuda',
       rescan: 'Punah-gavesana',
@@ -552,41 +565,42 @@ export const pi = defineLocale({
       kinds: {
         bundled: '捆绑',
         disk: 'diskāni',
-        runtime: 'kāla',
+        runtime: 'kāla'
       },
-      manage: 'Kāraka-yantra-sampādana',
+      manage: 'Kāraka-yantra-sampādana'
     },
     notifications: {
       title: '通知',
-      intro: 'Sthāna‑desktop‑sūcana, app‑sūcana‑samucca. Ātmanā device‑lokā — pratyeka‑computer‑ena svayaṃ niyamāni rakkhati.',
+      intro:
+        'Sthāna‑desktop‑sūcana, app‑sūcana‑samucca. Ātmanā device‑lokā — pratyeka‑computer‑ena svayaṃ niyamāni rakkhati.',
       enableAll: 'Sūcanaṃ sukhāyati',
       enableAllDesc: 'Mūla‑switch. Eteyāni nīhānaṃ karoti, sabba‑sūcanaṃ nirvāṇam.',
       focusedHint: 'Pūrṇa‑sūcanaṃ kevalam OpenAmer‑ena pabbhāra‑kāraṇaṃ.',
       kinds: {
         approval: {
           label: 'Sahāya‑āvaśya',
-          description: 'Ekā‑nirdesanaṃ tehi sahāyaṃ vā nīhānaṃ vā pratikṣāmi.',
+          description: 'Ekā‑nirdesanaṃ tehi sahāyaṃ vā nīhānaṃ vā pratikṣāmi.'
         },
         input: {
           label: 'Dāna‑āvaśya',
-          description: 'OpenAmer‑ena praśnaṃ paṭhati vā password‑ena vā gupta‑ena āvaśya.',
+          description: 'OpenAmer‑ena praśnaṃ paṭhati vā password‑ena vā gupta‑ena āvaśya.'
         },
         turnDone: {
           label: 'Pratikriyā sidhdha',
-          description: 'Ekā‑kāraṇaṃ pabbhāra‑kāraṇaṃ OpenAmer‑ena pabbhāra‑kāraṇaṃ.',
+          description: 'Ekā‑kāraṇaṃ pabbhāra‑kāraṇaṃ OpenAmer‑ena pabbhāra‑kāraṇaṃ.'
         },
         turnError: {
           label: 'Kāraṇa‑viphalā',
-          description: 'Ekā‑kāraṇaṃ viphalā saṃbhavati.',
+          description: 'Ekā‑kāraṇaṃ viphalā saṃbhavati.'
         },
         backgroundDone: {
           label: 'Pabbhāra‑kāraṇaṃ pabbhāra‑kāraṇaṃ',
-          description: 'Pabbhāra‑kāraṇaṃ terminal‑nirdesanaṃ pabbhāra‑kāraṇaṃ.',
+          description: 'Pabbhāra‑kāraṇaṃ terminal‑nirdesanaṃ pabbhāra‑kāraṇaṃ.'
         },
         credits: {
           label: 'Credit‑sūcana',
-          description: 'Credit‑praveshaṃ nivṛtti‑kāraṇaṃ vā punarudāharaṇaṃ.',
-        },
+          description: 'Credit‑praveshaṃ nivṛtti‑kāraṇaṃ vā punarudāharaṇaṃ.'
+        }
       },
       test: 'Parīkṣā‑sūcanaṃ pathati',
       testTitle: 'OpenAmer',
@@ -595,7 +609,7 @@ export const pi = defineLocale({
       testUnsupported: 'Ehi saṃsthaṃ sthāna‑sūcanaṃ na samarthati.',
       completionSoundTitle: 'Pūrṇa‑dhvani',
       completionSoundDesc: 'Āgente kiccaṃ niṭṭhita hoti. Thita vidhiṃ gaṇhātha, idāni oloketha.',
-      completionSoundPreview: 'Pubbaolokana',
+      completionSoundPreview: 'Pubbaolokana'
     },
     sections: {
       model: 'Muggala',
@@ -605,7 +619,7 @@ export const pi = defineLocale({
       safety: 'Surakkhā',
       memory: 'Sati ca Saṅgaho',
       voice: 'Sadda',
-      advanced: 'Uttaritara',
+      advanced: 'Uttaritara'
     },
     searchPlaceholder: {
       about: 'OpenAmer Desktop paricayo',
@@ -613,21 +627,21 @@ export const pi = defineLocale({
       gateway: 'Dvāra saṃyojana...',
       keys: 'API kī gavesana...',
       mcp: 'MCP sevaka gavesana...',
-      sessions: 'Saṃrakkhita satti gavesana...',
+      sessions: 'Saṃrakkhita satti gavesana...'
     },
     modeOptions: {
       light: {
         label: 'Pabhā',
-        description: 'Pabhassara paṭibhāga talāni',
+        description: 'Pabhassara paṭibhāga talāni'
       },
       dark: {
         label: 'Kaṇha',
-        description: 'Appa-pabhāsa kammantaṭṭhāna',
+        description: 'Appa-pabhāsa kammantaṭṭhāna'
       },
       system: {
         label: 'Vyūha',
-        description: 'OS dassanānuvattī',
-      },
+        description: 'OS dassanānuvattī'
+      }
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
@@ -645,7 +659,8 @@ export const pi = defineLocale({
       imported: 'Konfigurasjon importert',
       invalidJson: 'Ugyldig konfigurasjons-JSON',
       keepAwakeTitle: 'Hold datamaskinen våken',
-      keepAwakeDesc: 'Forhindre at denne maskinen går i dvale slik at lange eller nattlige kjøringer fortsetter. Skjermen kan fortsatt dimmes.',
+      keepAwakeDesc:
+        'Forhindre at denne maskinen går i dvale slik at lange eller nattlige kjøringer fortsetter. Skjermen kan fortsatt dimmes.'
     },
     credentials: {
       pasteKey: 'Lim inn nøkkel',
@@ -655,7 +670,7 @@ export const pi = defineLocale({
       couldNotSave: 'Kunne ikke lagre legitimasjon.',
       remove: 'Fjern',
       getKey: 'Hent nøkkel',
-      saving: 'Lagrer',
+      saving: 'Lagrer'
     },
     envActions: {
       actionsFor: label => `Handlinger for ${label}`,
@@ -666,7 +681,7 @@ export const pi = defineLocale({
       revealValue: 'Vis verdi',
       replace: 'Erstatt',
       set: 'Angi',
-      clear: 'Tøm',
+      clear: 'Tøm'
     },
     gateway: {
       loading: 'Laster gateway-innstillinger...',
@@ -674,23 +689,29 @@ export const pi = defineLocale({
       unavailableDesc: 'Skrivebords-IPC-broen eksponerer ikke gateway-innstillinger.',
       title: 'Gateway-tilkobling',
       envOverride: 'env-overstyring',
-      intro: 'OpenAmer Desktop starter sin egen lokale gateway som standard. Bruk en ekstern gateway når du vil at denne appen skal kontrollere en allerede kjørende OpenAmer-backend på en annen maskin eller bak en betrodd proxy. Velg en profil nedenfor for å gi den sin egen eksterne vert.',
+      intro:
+        'OpenAmer Desktop starter sin egen lokale gateway som standard. Bruk en ekstern gateway når du vil at denne appen skal kontrollere en allerede kjørende OpenAmer-backend på en annen maskin eller bak en betrodd proxy. Velg en profil nedenfor for å gi den sin egen eksterne vert.',
       appliesTo: 'Gjelder for',
       allProfiles: 'Alle profiler',
       defaultConnection: 'Standardtilkobling for hver profil som ikke har egen overstyring.',
-      profileConnection: profile => `Tilkobling som kun brukes når «${profile}» er den aktive profilen. Velg Bruk standard gateway for å fjerne overstyringen.`,
+      profileConnection: profile =>
+        `Tilkobling som kun brukes når «${profile}» er den aktive profilen. Velg Bruk standard gateway for å fjerne overstyringen.`,
       envOverrideTitle: 'Miljøvariabler kontrollerer denne skrivebordsøkten.',
-      envOverrideDesc: 'Fjern OPENAMER_DESKTOP_REMOTE_URL og OPENAMER_DESKTOP_REMOTE_TOKEN for å bruke den lagrede innstillingen nedenfor.',
+      envOverrideDesc:
+        'Fjern OPENAMER_DESKTOP_REMOTE_URL og OPENAMER_DESKTOP_REMOTE_TOKEN for å bruke den lagrede innstillingen nedenfor.',
       modeTitle: 'Modo de conexión',
       localTitle: 'Puerta de enlace local',
-      localDesc: 'Inicia un backend privado de OpenAmer en localhost. Es la opción predeterminada y funciona sin conexión.',
+      localDesc:
+        'Inicia un backend privado de OpenAmer en localhost. Es la opción predeterminada y funciona sin conexión.',
       inheritTitle: 'Usar puerta de enlace predeterminada',
-      inheritDesc: "Elimina la anulación de este perfil y usa la conexión predeterminada.",
+      inheritDesc: 'Elimina la anulación de este perfil y usa la conexión predeterminada.',
       remoteTitle: 'Puerta de enlace remota',
       remoteDesc: 'Conecta este shell de escritorio a un backend remoto de OpenAmer.',
-      remoteAuthHint: 'Las puertas de enlace alojadas usan OAuth o usuario y contraseña; las autoalojadas pueden usar un token de sesión.',
+      remoteAuthHint:
+        'Las puertas de enlace alojadas usan OAuth o usuario y contraseña; las autoalojadas pueden usar un token de sesión.',
       cloudTitle: 'OpenAmer ਕਲਾਊਡ',
-      cloudDesc: 'Inicia sesión en OpenAmer Cloud y elige entre los agentes de tu cuenta; no es necesario pegar una URL.',
+      cloudDesc:
+        'Inicia sesión en OpenAmer Cloud y elige entre los agentes de tu cuenta; no es necesario pegar una URL.',
       cloudSignInTitle: 'OpenAmer ਕਲਾਊਡ',
       cloudSignIn: 'Iniciar sesión en OpenAmer Cloud',
       cloudSignedIn: 'Sesión iniciada en OpenAmer Cloud',
@@ -705,7 +726,7 @@ export const pi = defineLocale({
       cloudNoAgents: {
         before: 'No se encontraron agentes en esta cuenta. Crea uno en el ',
         linkText: 'portal de OpenAmer',
-        after: ', luego actualiza.',
+        after: ', luego actualiza.'
       },
       cloudRefresh: 'Actualizar',
       cloudConnect: 'Conectar',
@@ -729,12 +750,16 @@ export const pi = defineLocale({
       signOut: 'Nirbāhā',
       signInWith: provider => `${provider} ke saath sign in karein`,
       authTitle: 'Sahāya',
-      authSignedInPassword: 'Yeh gateway username aur password use karta hai. Aap signed in hain; session apne aap refresh ho jayega.',
+      authSignedInPassword:
+        'Yeh gateway username aur password use karta hai. Aap signed in hain; session apne aap refresh ho jayega.',
       authSignedInOauth: 'Yeh gateway OAuth use karta hai. Aap signed in hain; session apne aap refresh ho jayega.',
-      authNeedsPassword: 'Yeh gateway username aur password use karta hai. Is desktop app ko authorize karne ke liye sign in karein.',
-      authNeedsOauth: provider => `Yeh gateway OAuth use karta hai. Is desktop app ko authorize karne ke liye ${provider} ke saath sign in karein.`,
+      authNeedsPassword:
+        'Yeh gateway username aur password use karta hai. Is desktop app ko authorize karne ke liye sign in karein.',
+      authNeedsOauth: provider =>
+        `Yeh gateway OAuth use karta hai. Is desktop app ko authorize karne ke liye ${provider} ke saath sign in karein.`,
       tokenTitle: 'Sesa‑token',
-      tokenDesc: 'REST aur WebSocket access ke liye use hone wala dashboard session token. Saved token rakhne ke liye ise khali chhodein.',
+      tokenDesc:
+        'REST aur WebSocket access ke liye use hone wala dashboard session token. Saved token rakhne ke liye ise khali chhodein.',
       existingToken: value => `Avasthita token ${value}`,
       savedToken: 'sāvakṣita',
       pasteSessionToken: 'Session token paste karein',
@@ -765,8 +790,10 @@ export const pi = defineLocale({
       applyFailed: 'Gateway settings apply nahi ho payi',
       saveFailed: 'No se pudieron guardar los ajustes de pasarela',
       sshTitle: 'Conectar vía SSH',
-      sshDesc: 'OpenAmer se inicia en el remoto mediante SSH y se tuneliza a esta app; no hay que iniciar ni exponer nada. Requiere acceso SSH basado en claves al host.',
-      sshTrustHint: 'La primera clave de host presentada es confiable y queda fijada; cambios posteriores fallarán por seguridad.',
+      sshDesc:
+        'OpenAmer se inicia en el remoto mediante SSH y se tuneliza a esta app; no hay que iniciar ni exponer nada. Requiere acceso SSH basado en claves al host.',
+      sshTrustHint:
+        'La primera clave de host presentada es confiable y queda fijada; cambios posteriores fallarán por seguridad.',
       sshHostTitle: 'ਹੋਸਟ',
       sshHostDesc: 'usuario@host, o un alias de Host de ~/.ssh/config.',
       sshHostPick: 'Seleccionar host…',
@@ -789,18 +816,22 @@ export const pi = defineLocale({
       sshReachable: (host, platform) => `Alcanzable: ${host} (${platform}) — OpenAmer encontrado`,
       sshIncompleteHost: 'Ingrese un host SSH antes de conectar.',
       sshErrUnreachable: 'No se pudo alcanzar el host vía SSH. Revise el host, el puerto y su red.',
-      sshErrAuth: 'Error de autenticación SSH. Cargue su clave en el ssh-agent (ssh-add) o defina un IdentityFile en ~/.ssh/config; OpenAmer ejecuta ssh de forma no interactiva.',
-      sshErrHostKey: 'La clave del host ha CAMBIADO desde la última conexión. Verifique que sea esperado, ejecute ssh-keygen -R <host> y reconecte.',
-      sshErrNotInstalled: 'OpenAmer no está instalado en el host remoto. Instálelo (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) o defina la ruta de OpenAmer.',
-      sshErrPlatform: 'Plataforma remota no soportada. El modo SSH de OpenAmer Desktop soporta hosts remotos Linux, macOS y Windows.',
+      sshErrAuth:
+        'Error de autenticación SSH. Cargue su clave en el ssh-agent (ssh-add) o defina un IdentityFile en ~/.ssh/config; OpenAmer ejecuta ssh de forma no interactiva.',
+      sshErrHostKey:
+        'La clave del host ha CAMBIADO desde la última conexión. Verifique que sea esperado, ejecute ssh-keygen -R <host> y reconecte.',
+      sshErrNotInstalled:
+        'OpenAmer no está instalado en el host remoto. Instálelo (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) o defina la ruta de OpenAmer.',
+      sshErrPlatform:
+        'Plataforma remota no soportada. El modo SSH de OpenAmer Desktop soporta hosts remotos Linux, macOS y Windows.',
       sshErrTimeout: 'Tiempo de espera de conexión SSH agotado. El host puede estar inalcanzable o suspendido.',
       sshErrUpdateRequired: 'Actualice OpenAmer en el host remoto antes de conectar con Desktop SSH.',
-      sshErrUnknown: 'Error de conexión SSH.',
+      sshErrUnknown: 'Error de conexión SSH.'
     },
     keys: {
       loading: 'Cargando claves API y credenciales...',
       failedLoad: 'Error al cargar claves API',
-      empty: 'Nada configurado en esta categoría aún.',
+      empty: 'Nada configurado en esta categoría aún.'
     },
     providers: {
       connectAccount: 'Account‑sambandha',
@@ -815,7 +846,8 @@ export const pi = defineLocale({
       removeConfirm: provider => `Nivāraṇa ${provider}?`,
       removeExternalGeneric: provider => `${provider} ਦਾ ਪ੍ਰਬੰਧ ਇਸਦੀ ਆਪਣੀ CLI ਰਾਹੀਂ ਹੁੰਦਾ ਹੈ — ਇਸਨੂੰ ਉੱਥੇ ਹਟਾਓ।`,
       removeKeyManaged: provider => `${provider} ਦੀ ਸੰਰਚਨਾ API ਕੁੰਜੀ ਨਾਲ ਕੀਤੀ ਜਾਂਦੀ ਹੈ। ਇਸਨੂੰ API ਕੁੰਜੀਆਂ ਵਿੱਚੋਂ ਹਟਾਓ।`,
-      removeTerminalConfirm: (provider, command) => `Nirbāhā ${provider}? Eteyāni "${command}" terminal‑ena prāpti‑kāraṇaṃ.`,
+      removeTerminalConfirm: (provider, command) =>
+        `Nirbāhā ${provider}? Eteyāni "${command}" terminal‑ena prāpti‑kāraṇaṃ.`,
       removeTerminalRunning: provider => `Terminal‑ena ${provider} nirbāhā kāryaṃ…`,
       removedTitle: 'Account‑nivāraṇa',
       removedMessage: provider => `${provider} ਹਟਾਇਆ ਗਿਆ।`,
@@ -825,14 +857,15 @@ export const pi = defineLocale({
       noKeysMatch: 'Khojite dāyaka na labhanti.',
       localEndpoint: {
         title: 'Thāna / nija-antima',
-        description: 'OpenAmer anukūla-antime (Zyphra, vLLM, llama.cpp, Ollama, ityādi) nivesatu.',
+        description: 'OpenAmer anukūla-antime (Zyphra, vLLM, llama.cpp, Ollama, ityādi) nivesatu.'
       },
-      loading: 'Dāyaka āgacchanti...',
+      loading: 'Dāyaka āgacchanti...'
     },
     sessions: {
       loading: 'Sambhata-sessana āgacchanti…',
       archivedTitle: 'Sambhata-sessana',
-      archivedIntro: 'Sambhata-katha pāśvabhāge na disanti, pana sabbā sandesa rāhantīti. Sidebar-e katha-māre Ctrl/⌘-click karotu.',
+      archivedIntro:
+        'Sambhata-katha pāśvabhāge na disanti, pana sabbā sandesa rāhantīti. Sidebar-e katha-māre Ctrl/⌘-click karotu.',
       emptyArchivedTitle: 'Walang naka-archive',
       emptyArchivedDesc: 'I-archive ang chat para itago rito.',
       unarchive: 'I-unarchive',
@@ -841,13 +874,16 @@ export const pi = defineLocale({
       restored: 'Naibalik na',
       deleteConfirm: title => `Permanenteng burahin ang "${title}"? Hindi na ito mababawi.`,
       autoArchiveTitle: 'Auto-archive ng mga lumang chat',
-      autoArchiveDesc: "Awtomatikong i-archive ang mga chat na matagal nang hindi ginagamit. Ang mga pinned chat ay hindi ia-archive, at walang buburahin — lilipat lang ang mga archived chat dito.",
+      autoArchiveDesc:
+        'Awtomatikong i-archive ang mga chat na matagal nang hindi ginagamit. Ang mga pinned chat ay hindi ia-archive, at walang buburahin — lilipat lang ang mga archived chat dito.',
       autoArchiveDaysLabel: 'I-archive pagkatapos ng',
       autoArchiveDaysUnit: 'araw na walang aktibidad',
       autoArchiveFailed: 'Hindi na-update ang auto-archive',
       defaultDirTitle: 'Default na directory ng proyekto',
-      defaultDirDesc: 'Dito magsisimula ang mga bagong session maliban kung pumili ka ng iba. Iwanang walang laman para gamitin ang iyong home directory.',
-      defaultDirUpdated: 'Na-update ang default na directory ng proyekto — magsimula ng bagong chat (Ctrl/⌘+N) para magkaroon ng bisa',
+      defaultDirDesc:
+        'Dito magsisimula ang mga bagong session maliban kung pumili ka ng iba. Iwanang walang laman para gamitin ang iyong home directory.',
+      defaultDirUpdated:
+        'Na-update ang default na directory ng proyekto — magsimula ng bagong chat (Ctrl/⌘+N) para magkaroon ng bisa',
       defaultsTo: label => `Default ay ${label}.`,
       change: 'Baguhin',
       choose: 'Pumili',
@@ -857,7 +893,7 @@ export const pi = defineLocale({
       unarchiveFailed: 'Bigo ang pag-unarchive',
       deleteFailed: 'Bigo ang pagbura',
       updateDirFailed: 'Hindi na-update ang default directory',
-      clearDirFailed: 'Hindi nalinis ang default directory',
+      clearDirFailed: 'Hindi nalinis ang default directory'
     },
     toolsets: {
       loadingConfig: 'Nilo-load ang configuration',
@@ -875,20 +911,23 @@ export const pi = defineLocale({
       selectedMessage: provider => `Aktibo na ang ${provider}.`,
       failedSelect: provider => `Bigo na piliin ang ${provider}`,
       failedLoad: 'Bigo na i-load ang tool configuration',
-      noProviderOptions: 'Ayaṃ upakaraṇasamūho paccayavikkhepānaṃ na atthi — paṭibhāvetvā, paccuppannapaṭipāṭiyā paṭipajjati.',
+      noProviderOptions:
+        'Ayaṃ upakaraṇasamūho paccayavikkhepānaṃ na atthi — paṭibhāvetvā, paccuppannapaṭipāṭiyā paṭipajjati.',
       noProviders: 'Etassa upakaraṇasamūhassa paccayadāyakā etarahi na labhanti.',
       ready: 'Siddha',
       needsSignIn: 'Pavesanaṃ patthayati',
       needsSetup: 'Paṭṭhāpanaṃ patthayati',
       openamerIncluded: 'OpenAmer abhigamanena saha dinnaṃ — OpenAmer Portal eva pavesitvā saṃkāretuṃ.',
       openamerAuthNeededTitle: 'OpenAmer Portal eva pavesa',
-      openamerAuthNeededMessage: provider => `${provider} rakkhitaṃ, pana na saṃkārito yāva tumhe OpenAmer Portal eva pavesatha.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} rakkhitaṃ, pana na saṃkārito yāva tumhe OpenAmer Portal eva pavesatha.`,
       openamerAuthSignIn: 'Pavesa',
       openamerAuthDoneTitle: 'OpenAmer Portal saṃyuttaṃ',
       openamerAuthDoneMessage: 'Tava abhigamapaccayā etarahi kriyāvantā honti.',
       openamerAuthFailed: 'OpenAmer Portal pavesanaṃ na pariyosānaṃ agamāsi.',
       noApiKeyRequired: 'API kiṃ na karaṇīyaṃ.',
-      postSetupHint: step => `Ayaṃ paccayo ekavāra paṭṭhāpanaṃ patthayati (${step}). Imaṃ yantamhi pavattati — kiñcid minitāni gaṇhāti.`,
+      postSetupHint: step =>
+        `Ayaṃ paccayo ekavāra paṭṭhāpanaṃ patthayati (${step}). Imaṃ yantamhi pavattati — kiñcid minitāni gaṇhāti.`,
       postSetupInstalledHint: 'Paṭṭhapitaṃ. Punappaṭṭhāpanaṃ kevalaṃ yadi kiñci bhijjitaṃ hoti.',
       postSetupRun: 'Paṭṭhāpanaṃ pavattetu',
       postSetupRerun: 'Punappaṭṭhāpanaṃ pavattetu',
@@ -927,135 +966,137 @@ export const pi = defineLocale({
         unavailable: 'No disponible',
         inUse: 'En uso',
         selectedTitle: 'Backend seleccionado',
-        selectedMessage: backend => `Los comandos de terminal ahora se ejecutan vía ${backend}. Se aplica a nuevas sesiones.`,
+        selectedMessage: backend =>
+          `Los comandos de terminal ahora se ejecutan vía ${backend}. Se aplica a nuevas sesiones.`,
         failedSelect: backend => `Error al seleccionar ${backend}`,
-        needsSetupHint: 'Puede seleccionar este backend ahora; los comandos fallarán hasta que la configuración esté completa.',
-      },
-    },
+        needsSetupHint:
+          'Puede seleccionar este backend ahora; los comandos fallarán hasta que la configuración esté completa.'
+      }
+    }
   },
   messaging: {
     fieldCopy: {
       DISCORD_REPLY_TO_MODE: {
         label: 'Vīsama-padabhinna',
-        help: 'Paṭhamaṁ, sabbaṁ, vā apagataṁ.',
+        help: 'Paṭhamaṁ, sabbaṁ, vā apagataṁ.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Discord ke sarve jane anumajjituṃ',
-        help: 'Kevalaṁ usahārakena. Satyāya, anumajjita-sūḍhe avahitva ko\'pi bottaṃ uttarasaṃvādaṃ paṭissuṭṭhiṃ dassāti.',
+        help: "Kevalaṁ usahārakena. Satyāya, anumajjita-sūḍhe avahitva ko'pi bottaṃ uttarasaṃvādaṃ paṭissuṭṭhiṃ dassāti."
       },
       DISCORD_HOME_CHANNEL: {
         label: 'Gharāya channelāya ID',
-        help: 'Yatā channele botu sādhūnaṃ message (cron natthi, reminders) pathetāti.',
+        help: 'Yatā channele botu sādhūnaṃ message (cron natthi, reminders) pathetāti.'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Gharāya channelāya nāma',
-        help: 'Logā ca status-nikkāme gharāya channelāya dassanāya nāma.',
+        help: 'Logā ca status-nikkāme gharāya channelāya dassanāya nāma.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'iMessage ke sarve jane anumajjituṃ',
-        help: 'Satyāya, BlueBubbles anumajjita-sūḍhī pajahitāti.',
+        help: 'Satyāya, BlueBubbles anumajjita-sūḍhī pajahitāti.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Mattermost ke sarve jane anumajjituṃ',
+        label: 'Mattermost ke sarve jane anumajjituṃ'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Gharāya channelaṃ',
+        label: 'Gharāya channelaṃ'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'QQ ke sarve jane anumajjituṃ',
+        label: 'QQ ke sarve jane anumajjituṃ'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'QQ gharāya channelaṃ',
-        help: 'Cron deliverykāya default channelaṃ vā gāṇaṃ.',
+        help: 'Cron deliverykāya default channelaṃ vā gāṇaṃ.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'QQ gharāya channelāya nāma',
+        label: 'QQ gharāya channelāya nāma'
       },
       SLACK_BOT_TOKEN: {
         label: 'Slack bot ṭokana',
         help: 'Slack app installa kālē OAuth & Permissions gāya bot ṭokanaṃ ādattaṃ.',
-        placeholder: 'Slack bot ṭokanaṃ paste karomi',
+        placeholder: 'Slack bot ṭokanaṃ paste karomi'
       },
       SLACK_APP_TOKEN: {
         label: 'Slack app ṭokana',
         help: 'Socket Modekāya āyaṃ app-level ṭokanaṃ ādattaṃ.',
-        placeholder: 'Slack app ṭokanaṃ paste karomi',
+        placeholder: 'Slack app ṭokanaṃ paste karomi'
       },
       SLACK_ALLOWED_USERS: {
         label: 'Anumajjita Slack jana ID',
-        help: 'Anusārhana. Commālipahita Slack jana ID.',
+        help: 'Anusārhana. Commālipahita Slack jana ID.'
       },
       MATTERMOST_URL: {
         placeholder: 'https://mattermost.example.com',
-        label: 'Sevaka URL',
+        label: 'Sevaka URL'
       },
       MATTERMOST_TOKEN: {
-        label: 'Bot ṭokana',
+        label: 'Bot ṭokana'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'Anumajjita jana ID',
-        help: 'Anusārhana. Commālipahita Mattermost jana ID.',
+        help: 'Anusārhana. Commālipahita Mattermost jana ID.'
       },
       MATRIX_HOMESERVER: {
         placeholder: 'https://matrix.org',
-        label: 'Gharasevaka URL',
+        label: 'Gharasevaka URL'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Pāpesa ṭokana',
+        label: 'Pāpesa ṭokana'
       },
       MATRIX_USER_ID: {
         label: 'Bot jana ID',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'Anumajjita Matrix jana ID',
-        help: 'Anusārhana. @user:server ṭhāne Commālipahita jana ID.',
+        help: 'Anusārhana. @user:server ṭhāne Commālipahita jana ID.'
       },
       SIGNAL_HTTP_URL: {
         placeholder: 'http://127.0.0.1:8080',
         help: 'Āgata signal-cli REST bridgekāya URL.',
-        label: 'Saṅketa setu URL',
+        label: 'Saṅketa setu URL'
       },
       SIGNAL_ACCOUNT: {
         label: 'Telephone numberaṃ',
-        help: 'Signal-cli brājge sagahāva nimittaṃ.',
+        help: 'Signal-cli brājge sagahāva nimittaṃ.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Signal upayuggahi vaṭṭabbā.',
-        help: 'Anurādhaṃ. Aṅgulibhāvita Signal visesaḷāhanā.',
+        help: 'Anurādhaṃ. Aṅgulibhāvita Signal visesaḷāhanā.'
       },
       WHATSAPP_ENABLED: {
         label: 'WhatsApp brājge yojā.',
-        help: 'Tadyaṅge vaṭṭanīyena sāyaṃ nishthāpitaṃ. Jānevaṃ yadi atthi, anyathā na ghaṭehi.',
+        help: 'Tadyaṅge vaṭṭanīyena sāyaṃ nishthāpitaṃ. Jānevaṃ yadi atthi, anyathā na ghaṭehi.'
       },
       WHATSAPP_MODE: {
-        label: 'Brājga pañhā.',
+        label: 'Brājga pañhā.'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'WhatsApp upayuggahi vaṭṭabbā.',
-        help: 'Anurādhaṃ. Aṅgulibhāvita telephone nimittā vā WhatsApp ID.',
+        help: 'Anurādhaṃ. Aṅgulibhāvita telephone nimittā vā WhatsApp ID.'
       },
       TELEGRAM_BOT_TOKEN: {
         label: 'Yantaka-ṭokkanaṃ',
         help: 'Yantakaṃ @BotFather saha karohi, atha tassa dinnakaṃ ṭokkanaṃ lepetha.',
-        placeholder: 'Telegram yantaka-ṭokkanaṃ lepetha',
+        placeholder: 'Telegram yantaka-ṭokkanaṃ lepetha'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'Anumatā Telegram upabhogī-IDs',
-        help: 'Anumataṃ. @userinfobot mukhato aṅka-IDs komā-vibhajitā. Idaṃ vinā koci tava yantakaṃ DM kātuṃ sakkoti.',
+        help: 'Anumataṃ. @userinfobot mukhato aṅka-IDs komā-vibhajitā. Idaṃ vinā koci tava yantakaṃ DM kātuṃ sakkoti.'
       },
       TELEGRAM_PROXY: {
         label: 'Pariyāya-URL',
-        help: 'Telegram niruddha jālesu eva āvassakaṃ.',
+        help: 'Telegram niruddha jālesu eva āvassakaṃ.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Yantaka-ṭokkanaṃ',
-        help: 'Discord Developer Portal ettha appaṃ karohi, yantakaṃ yojetha, atha tassa ṭokkanaṃ lepetha.',
+        help: 'Discord Developer Portal ettha appaṃ karohi, yantakaṃ yojetha, atha tassa ṭokkanaṃ lepetha.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'Anumatā Discord upabhogī-IDs',
-        help: 'Anumataṃ. Discord upabhogī-IDs komā-vibhajitā.',
-      },
+        help: 'Anumataṃ. Discord upabhogī-IDs komā-vibhajitā.'
+      }
     },
     states: {
       connecting: 'Sambandhīyati',
@@ -1066,7 +1107,7 @@ export const pi = defineLocale({
       pending_restart: 'Punappavattanaṃ atthi',
       retrying: 'Punappayujjati',
       startup_failed: 'Arambho vipanno',
-      connected: 'Saṃyutta',
+      connected: 'Saṃyutta'
     },
     unknown: 'Aññātaṃ',
     hintPendingRestart: 'Idaṃ pariṇāmaṃ kātuṃ sthiti-paṭṭe sandesa-dvāraṃ punappavattetha.',
@@ -1104,8 +1145,7 @@ export const pi = defineLocale({
     failedUpdate: name => `${name} saṃkharituṃ na sakkā`,
     failedSave: name => `${name} rakkhituṃ na sakkā`,
     failedClear: key => `${key} vimocituṃ na sakkā`,
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   webhooks: {
     search: 'Vebhookā vijjhiyā...',
@@ -1114,7 +1154,8 @@ export const pi = defineLocale({
     hint: 'Anuyoga parivāre gahaka ṭhite sahasaṃ puna lāyanti. Apoyutta anuyogā pavāya ghaṭanā paṭikkhejja.',
     empty: 'Vebhookānaṃ anuyoga natthi.',
     disabledTitle: 'Vebhooka gahaka apayutta.',
-    disabledBody: 'Vebhookā sāvaṃ gateway platformā. Iva pavāya HTTP ghaṭanā gahetabbāṃ sāpeti yojā. Chat channelā sāvaṃ vaṭṭabbā, yadi subscription Telegram, Discord, Slack vā añña channelaṃ gahetabbaṃ hoti.',
+    disabledBody:
+      'Vebhookā sāvaṃ gateway platformā. Iva pavāya HTTP ghaṭanā gahetabbāṃ sāpeti yojā. Chat channelā sāvaṃ vaṭṭabbā, yadi subscription Telegram, Discord, Slack vā añña channelaṃ gahetabbaṃ hoti.',
     enable: 'Vebhookā yojā.',
     enabling: 'Yojāya...',
     enableRow: 'Yojā',
@@ -1168,8 +1209,8 @@ export const pi = defineLocale({
       discord: 'Discord',
       slack: 'Slack',
       email: 'Īmeila',
-      github_comment: 'GitHub aṭṭhakathā',
-    },
+      github_comment: 'GitHub aṭṭhakathā'
+    }
   },
   assistant: {
     clarify: {
@@ -1184,7 +1225,7 @@ export const pi = defineLocale({
       gatewayDisconnected: 'OpenAmer dvāraṃ asaṃyuttaṃ',
       sendFailed: 'Visaṃsaṭṭha-paṭisaddaṃ pesituṃ na sakkā',
       loadingQuestion: 'Pañhaṃ uyyojento…',
-      lateAnswer: (question, choice) => `Re: "${question}" — ਮੇਰਾ ਜਵਾਬ: ${choice}`,
+      lateAnswer: (question, choice) => `Re: "${question}" — ਮੇਰਾ ਜਵਾਬ: ${choice}`
     },
     tool: {
       code: 'Kōḍa',
@@ -1218,123 +1259,123 @@ export const pi = defineLocale({
         ran: 'Dabbaṃ',
         running: 'Dabbaṃ',
         ranCode: 'Kōḍaṃ dabbaṃ',
-        runningCode: 'Likhaṇaṃ',
+        runningCode: 'Likhaṇaṃ'
       },
       prefixes: {
         browser: 'Bhāūsara',
-        web: 'Jāla',
+        web: 'Jāla'
       },
       titles: {
         browser_click: {
           done: 'Pagēyaṃ aṅgaṃ ṭikkaṃ',
           pending: 'Pagēyaṃ aṅgaṃ ṭikki',
-          pendingAction: 'Ṭikki',
+          pendingAction: 'Ṭikki'
         },
         browser_fill: {
           done: 'Byāḷiṃ kṣetraṃ puritaṃ',
           pending: 'Byāḷiṃ kṣetraṃ puriyantaṃ',
-          pendingAction: 'Pūraṇa',
+          pendingAction: 'Pūraṇa'
         },
         browser_navigate: {
           done: 'Pāṭhaṃ bhāvitaṃ',
           pending: 'Pāṭhaṃ bhavantaṃ',
-          pendingAction: 'Bhavana',
+          pendingAction: 'Bhavana'
         },
         browser_snapshot: {
           done: 'Pāṭhāparāvaraṇaṃ gahitaṃ',
           pending: 'Pāṭhāparāvaraṇaṃ gahantaṃ',
-          pendingAction: 'Gahana',
+          pendingAction: 'Gahana'
         },
         browser_take_screenshot: {
           done: 'Chāyāgrahaṃ gahitaṃ',
           pending: 'Chāyāgrahaṃ gahantaṃ',
-          pendingAction: 'Gahana',
+          pendingAction: 'Gahana'
         },
         browser_type: {
           done: 'Pāṭhe likhitaṃ',
           pending: 'Pāṭhe likhiyantaṃ',
-          pendingAction: 'Likhana',
+          pendingAction: 'Likhana'
         },
         clarify: {
           done: 'Paññā kathītā',
           pending: 'Paññā kathiyamānā',
-          pendingAction: 'Kathana',
+          pendingAction: 'Kathana'
         },
         cronjob: {
           done: 'Kālakala kamma',
           pending: 'Kālakalaṃ kammaṃ paṭibhāgyaṃ',
-          pendingAction: 'Paṭibhāgana',
+          pendingAction: 'Paṭibhāgana'
         },
         edit_file: {
           done: 'File saṃskṛtaṃ',
           pending: 'File saṃskriyamaṃ',
-          pendingAction: 'Saṃskra',
+          pendingAction: 'Saṃskra'
         },
         execute_code: {
           done: 'Kodaṃ rañjitaṃ',
           pending: 'Lekhana',
-          pendingAction: 'Lekhana',
+          pendingAction: 'Lekhana'
         },
         image_generate: {
           done: 'Citram uttātaṃ',
           pending: 'Citram uttājantaṃ',
-          pendingAction: 'Uttājana',
+          pendingAction: 'Uttājana'
         },
         list_files: {
           done: 'File saṃgahitaṃ',
           pending: 'File saṃgaha',
-          pendingAction: 'Saṃgaha',
+          pendingAction: 'Saṃgaha'
         },
         patch: {
           done: 'File vadhitaṃ',
           pending: 'File vadhiyamaṃ',
-          pendingAction: 'Vadhana',
+          pendingAction: 'Vadhana'
         },
         read_file: {
           done: 'File vaḷitaṃ',
           pending: 'File vaḷiyamaṃ',
-          pendingAction: 'Vaḷana',
+          pendingAction: 'Vaḷana'
         },
         search_files: {
           done: 'File avesitaṃ',
           pending: 'File adesiyamaṃ',
-          pendingAction: 'Adesana',
+          pendingAction: 'Adesana'
         },
         session_search_recall: {
           done: 'Sesanā-itihāsaṃ gavesitaṃ',
           pending: 'Sesanā-itihāsaṃ gavesamāno',
-          pendingAction: 'Gavesamāno',
+          pendingAction: 'Gavesamāno'
         },
         terminal: {
           done: 'Āṇā paṭipajjitaṃ',
           pending: 'Āṇā paṭipajjamāno',
-          pendingAction: 'Pavattamāno',
+          pendingAction: 'Pavattamāno'
         },
         todo: {
           done: 'Karaṇīyāni paṭisaṃskāritāni',
           pending: 'Karaṇīyāni paṭisaṃskāramāno',
-          pendingAction: 'Paṭisaṃskāramāno',
+          pendingAction: 'Paṭisaṃskāramāno'
         },
         vision_analyze: {
           done: 'Cittaṃ parīkṣitaṃ',
           pending: 'Cittaṃ parīkṣamāno',
-          pendingAction: 'Parīkṣamāno',
+          pendingAction: 'Parīkṣamāno'
         },
         web_extract: {
           done: 'Jāla-paṇṇaṃ paṭhitaṃ',
           pending: 'Jāla-paṇṇaṃ paṭhamāno',
-          pendingAction: 'Paṭhamāno',
+          pendingAction: 'Paṭhamāno'
         },
         web_search: {
           done: 'Jālaṃ gavesitaṃ',
           pending: 'Jālaṃ gavesamāno',
-          pendingAction: 'Gavesamāno',
+          pendingAction: 'Gavesamāno'
         },
         write_file: {
           done: 'Lekhaṃ saṃskāritaṃ',
           pending: 'Lekhaṃ saṃskāramāno',
-          pendingAction: 'Saṃskāramāno',
-        },
+          pendingAction: 'Saṃskāramāno'
+        }
       },
       recoveredMany: count => `${count} ਅਸਫਲ ਕਦਮਾਂ ਤੋਂ ਬਾਅਦ ਬਹਾਲ ਹੋਇਆ`,
       failedMany: count => `${count} ਕਦਮ ਅਸਫਲ ਰਹੇ`,
@@ -1344,8 +1385,8 @@ export const pi = defineLocale({
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `ਚਲਾ ਰਿਹਾ ਹੈ ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `ਚਲਾ ਰਿਹਾ ਹੈ ${action.toLowerCase()}`,
-      },
+        runningTool: action => `ਚਲਾ ਰਿਹਾ ਹੈ ${action.toLowerCase()}`
+      }
     },
     thread: {
       loadingSession: 'Sessaṃ āropīyati',
@@ -1375,11 +1416,12 @@ export const pi = defineLocale({
       goForward: 'Uttaraṃ gaccha',
       sendEdited: 'Saṃskāritaṃ saṃdesaṃ pesahehi',
       attachingFile: 'Saṃyojento…',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       today: time => `ਅੱਜ, ${time}`,
-      yesterday: time => `ਕੱਲ੍ਹ, ${time}`,
+      yesterday: time => `ਕੱਲ੍ਹ, ${time}`
     },
     approval: {
       gatewayDisconnected: 'OpenAmer dvāraṃ asaṃyuttaṃ',
@@ -1393,8 +1435,9 @@ export const pi = defineLocale({
       reject: 'Paṭikkhipahehi',
       alwaysTitle: 'Imaṃ āṇāpanaṃ sabbadā anujānātabbaṃ?',
       alwaysAllow: 'Sabbadā anujānāhi',
-      alwaysDescription: pattern => `ਇਹ ਤੁਹਾਡੀ ਸਥਾਈ ਇਜਾਜ਼ਤ ਸੂਚੀ (~/.openamer/config.yaml) ਵਿੱਚ “${pattern}” ਪੈਟਰਨ ਜੋੜਦਾ ਹੈ। OpenAmer ਇਸ ਤਰ੍ਹਾਂ ਦੇ ਕਮਾਂਡਾਂ ਲਈ ਦੁਬਾਰਾ ਨਹੀਂ ਪੁੱਛੇਗਾ — ਇਸ ਸੈਸ਼ਨ ਵਿੱਚ ਜਾਂ ਭਵਿੱਖ ਵਿੱਚ।`,
-    },
+      alwaysDescription: pattern =>
+        `ਇਹ ਤੁਹਾਡੀ ਸਥਾਈ ਇਜਾਜ਼ਤ ਸੂਚੀ (~/.openamer/config.yaml) ਵਿੱਚ “${pattern}” ਪੈਟਰਨ ਜੋੜਦਾ ਹੈ। OpenAmer ਇਸ ਤਰ੍ਹਾਂ ਦੇ ਕਮਾਂਡਾਂ ਲਈ ਦੁਬਾਰਾ ਨਹੀਂ ਪੁੱਛੇਗਾ — ਇਸ ਸੈਸ਼ਨ ਵਿੱਚ ਜਾਂ ਭਵਿੱਖ ਵਿੱਚ।`
+    }
   },
   preview: {
     overwrite: 'Pabhipādaya',
@@ -1417,7 +1460,7 @@ export const pi = defineLocale({
       sentTitle: 'Chataya pathitaṁ.',
       messages: count => `${count} ਕੰਸੋਲ ਸੰਦੇਸ਼`,
       selected: count => `${count} ਚੁਣਿਆ ਗਿਆ`,
-      sentMessage: count => `${count} ਲੌਗ ਪ੍ਰਵੇਸ਼ ${count === 1 ? 'y' : 'ies'} ਕੰਪੋਜ਼ਰ ਵਿੱਚ ਜੋੜਿਆ ਗਿਆ`,
+      sentMessage: count => `${count} ਲੌਗ ਪ੍ਰਵੇਸ਼ ${count === 1 ? 'y' : 'ies'} ਕੰਪੋਜ਼ਰ ਵਿੱਚ ਜੋੜਿਆ ਗਿਆ`
     },
     web: {
       appFailedToBoot: 'Pasīkkhanā appayā ārohanaṁ kituṁ asakkhi.',
@@ -1438,25 +1481,30 @@ export const pi = defineLocale({
       reloadingNow: 'Avaṁ pasīkkhanaṁ puna āruyati.',
       restartFailedTitle: 'Pasīkkhanaṁ puna āruyituṁ asakkhi.',
       restartFailedMessage: 'OpenAmer serveraṁ puna āruyituṁ asakkhi.',
-      stillWorking: 'OpenAmerañcaeva atthataṁ karoti, yadiñca puna āruyana-phalaṁ naññāgaṁ. Serveraṁ commandaṁ mukhatasāyaṁ dhāvamaṁ labhati veyyā.',
+      stillWorking:
+        'OpenAmerañcaeva atthataṁ karoti, yadiñca puna āruyana-phalaṁ naññāgaṁ. Serveraṁ commandaṁ mukhatasāyaṁ dhāvamaṁ labhati veyyā.',
       workspaceReloading: 'Karmakṣetraṁ parivattitaṁ, pasīkkhanaṁ puna āruyati.',
-      moduleMimeDescription: 'Module scriptānaṁ MIME typeaṁ aññathā pīyitā. Adhobhāgiyaṁ vāti puggha static file serve sevarehi Vite/React appayaṁ, na pana project dev serveraṁ pīyitā.',
+      moduleMimeDescription:
+        'Module scriptānaṁ MIME typeaṁ aññathā pīyitā. Adhobhāgiyaṁ vāti puggha static file serve sevarehi Vite/React appayaṁ, na pana project dev serveraṁ pīyitā.',
       unreachableDescription: 'Pasīkkhana paṇṇaṁ pāpuṇituṁ asakkhi.',
       fallbackTitle: 'Pasīkkhana',
-      lookingRestart: taskId => `OpenAmer ਇੱਕ ਪ੍ਰੀਵਿਊ ਸਰਵਰ ਦੀ ਭਾਲ ਕਰ ਰਿਹਾ ਹੈ ਤਾਂ ਜੋ ਉਸਨੂੰ ਮੁੜ ਚਾਲੂ ਕੀਤਾ ਜਾ ਸਕੇ (${taskId})`,
+      lookingRestart: taskId =>
+        `OpenAmer ਇੱਕ ਪ੍ਰੀਵਿਊ ਸਰਵਰ ਦੀ ਭਾਲ ਕਰ ਰਿਹਾ ਹੈ ਤਾਂ ਜੋ ਉਸਨੂੰ ਮੁੜ ਚਾਲੂ ਕੀਤਾ ਜਾ ਸਕੇ (${taskId})`,
       startRestartFailed: message => `ਸਰਵਰ ਮੁੜ ਚਾਲੂ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ: ${message}`,
-      finishedRestarting: message => `OpenAmer ਨੇ ਪ੍ਰੀਵਿਊ ਸਰਵਰ ਨੂੰ ਮੁੜ ਚਾਲੂ ਕਰਨਾ ਪੂਰਾ ਕਰ ਲਿਆ ਹੈ ${message ? `: ${message}` : ''}`,
+      finishedRestarting: message =>
+        `OpenAmer ਨੇ ਪ੍ਰੀਵਿਊ ਸਰਵਰ ਨੂੰ ਮੁੜ ਚਾਲੂ ਕਰਨਾ ਪੂਰਾ ਕਰ ਲਿਆ ਹੈ ${message ? `: ${message}` : ''}`,
       failedRestarting: message => `ਸਰਵਰ ਮੁੜ ਚਾਲੂ ਕਰਨ ਵਿੱਚ ਅਸਫਲ: ${message}`,
       fileChanged: url => `ਫਾਈਲ ਬਦਲੀ ਗਈ, ਪ੍ਰੀਵਿਊ ਨੂੰ ਰੀਲੋਡ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ: ${url}`,
       filesChanged: (count, url) => `${count} ਫਾਈਲ ਬਦਲਾਅ, ਪ੍ਰੀਵਿਊ ਨੂੰ ਰੀਲੋਡ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ: ${url}`,
       watchFailed: message => `ਪ੍ਰੀਵਿਊ ਫਾਈਲ ਦੀ ਨਿਗਰਾਨੀ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ: ${message}`,
       loadFailedConsole: (code, message) => `ਲੋਡ ਅਸਫਲ${code ? ` (${code})` : ''}: ${message}`,
-      openTarget: url => `ਖੋਲ੍ਹੋ ${url}`,
+      openTarget: url => `ਖੋਲ੍ਹੋ ${url}`
     },
     editing: 'Sampādanā',
     unsavedChanges: 'Asaṃrakkhitāni pariṇāmāni',
     diskChangedTitle: 'Faila diskasmiṃ parivattitaṃ',
-    diskChangedBody: 'Ayaṃ faila tava vivaraṇato pacchā parivattito. Tava saṃkharaṇena upari likhāhi, udāhu tava sampādanāni chaḍḍetvā puna āropaya?',
+    diskChangedBody:
+      'Ayaṃ faila tava vivaraṇato pacchā parivattito. Tava saṃkharaṇena upari likhāhi, udāhu tava sampādanāni chaḍḍetvā puna āropaya?',
     edit: 'Saṃskarehi',
     tab: 'ਝਲਕ',
     closeTab: label => `ਬੰਦ ${label}`,
@@ -1484,7 +1532,7 @@ export const pi = defineLocale({
     truncated: 'ਪਹਿਲੇ 512 KB ਦਿਖਾਏ ਜਾ ਰਹੇ ਹਾਂ।',
     noInlineTitle: 'ਕੋਈ ਇਨਲਾਈਨ ਝਲਕ ਨਹੀਂ ਹੈ।',
     noInlineBody: mimeType => `${mimeType || 'This file type'} ਅਜੇ ਵੀ ਸੰਦਰਭ ਵਜੋਂ ਜੋੜਿਆ ਜਾ ਸਕਦਾ ਹੈ।`,
-    saveFailed: message => `ਬਚਾਇਆ ਨਹੀਂ ਜਾ ਸਕਿਆ: ${message}`,
+    saveFailed: message => `ਬਚਾਇਆ ਨਹੀਂ ਜਾ ਸਕਿਆ: ${message}`
   },
   desktop: {
     noClipboardImage: 'Khipidoḷiyā chāyā na khojati',
@@ -1495,7 +1543,7 @@ export const pi = defineLocale({
       timedOut: 'Dvārāya apatipābanāya uttiyañjā. `openamer gateway` āgacchati vā?',
       success: platform => `${platform} ਨੂੰ ਸੌਂਪਿਆ ਗਿਆ। ਇੱਥੇ ਕਿਸੇ ਵੀ ਵੇਲੇ ਮੁੜ ਜਾਰੀ ਕਰੋ।`,
       systemNote: platform => `↻ ${platform} ਨੂੰ ਸੌਂਪਿਆ ਗਿਆ — ਇੱਥੇ ਕਿਸੇ ਵੀ ਵੇਲੇ ਮੁੜ ਜਾਰੀ ਕਰੋ।`,
-      failed: error => `ਸੌਂਪਣਾ ਅਸਫਲ: ${error}`,
+      failed: error => `ਸੌਂਪਣਾ ਅਸਫਲ: ${error}`
     },
     imageAttach: 'Rūpapaṭibandha',
     imageWriteFailed: 'Rūpaṃ ḍisake likhituṃ na sakkhi.',
@@ -1520,7 +1568,8 @@ export const pi = defineLocale({
     editFailed: 'saṃskāra asiddha',
     resumeFailed: 'punappavattana asiddha',
     resumeStrandedTitle: 'imaṃ sattiṃ āharituṃ asakkhi',
-    resumeStrandedBody: 'imaṃ sattiṃ saṃyoga asiddha, sakicca punarāyogo nikkhita. dvāra pavattentaṃ jānātha, punarāyogetha.',
+    resumeStrandedBody:
+      'imaṃ sattiṃ saṃyoga asiddha, sakicca punarāyogo nikkhita. dvāra pavattentaṃ jānātha, punarāyogetha.',
     resumeRetry: 'punarāyogetha',
     nothingToBranch: 'shākhāya kiñci natthi',
     branchNeedsChat: 'kathā ārabhatha vā punappavattetha pubbe shākhāya',
@@ -1550,49 +1599,50 @@ export const pi = defineLocale({
     warningLine: message => `ਚੇਤਾਵਨੀ: ${message}`,
     yoloSystem: active => `ਇਸ ਸੈਸ਼ਨ ਲਈ YOLO ${active ? 'on' : 'off'}`,
     yoloTitle: 'YOLO',
-    profileStatus: current => `ਪ੍ਰੋਫ਼ਾਈਲ: ${current}। ਹੋਰ ਪ੍ਰੋਫ਼ਾਈਲ ਵਿੱਚ ਗੱਲਬਾਤ ਸ਼ੁਰੂ ਕਰਨ ਲਈ /profile <name> ਵਰਤੋ ਜਾਂ «ਨਵਾਂ ਸੈਸ਼ਨ» ਚੋਣਕਾਰ ਵਰਤੋ।`,
+    profileStatus: current =>
+      `ਪ੍ਰੋਫ਼ਾਈਲ: ${current}। ਹੋਰ ਪ੍ਰੋਫ਼ਾਈਲ ਵਿੱਚ ਗੱਲਬਾਤ ਸ਼ੁਰੂ ਕਰਨ ਲਈ /profile <name> ਵਰਤੋ ਜਾਂ «ਨਵਾਂ ਸੈਸ਼ਨ» ਚੋਣਕਾਰ ਵਰਤੋ।`,
     noProfileNamed: (target, available) => `${target} ਨਾਂ ਦੀ ਕੋਈ ਪ੍ਰੋਫ਼ਾਈਲ ਨਹੀਂ। ਉਪਲਬਧ: ${available}`,
     newChatsProfile: name => `ਨਵੀਆਂ ਗੱਲਬਾਤਾਂ ਵਿੱਚ ਪ੍ਰੋਫ਼ਾਈਲ ${name} ਵਰਤੀ ਜਾਵੇਗੀ।`,
-    branchTitle: n => `ਮਸੌਦਾ: ਸ਼ਾਖਾ #${n}`,
+    branchTitle: n => `ਮਸੌਦਾ: ਸ਼ਾਖਾ #${n}`
   },
   errors: {
     genericFailure: 'Kañci khaḍi byāpādi',
     boundaryTitle: 'Vivaṇe khaḍi bhijji',
     boundaryDesc: 'Dassanā anācāra-khaḍimā paccati. Tepīkathā ca settaṃ ca pariyārakkhitāni.',
     reloadWindow: 'Jānakasāya punena āropaya',
-    openLogs: 'Tala loga āroha',
+    openLogs: 'Tala loga āroha'
   },
   ui: {
     search: {
-      clear: 'Anvesana apriya',
+      clear: 'Anvesana apriya'
     },
     pagination: {
       label: 'Paññojanā',
       previous: 'Pubba',
       previousAria: 'Pubba paṇṇāya gaccha',
       next: 'Agama',
-      nextAria: 'Aga paṇṇāya gaccha',
+      nextAria: 'Aga paṇṇāya gaccha'
     },
     sidebar: {
       title: 'Passimā bhāga',
       description: 'Mobilasidebaraṃ dassati',
-      toggle: 'Passimā bhāga vaṭṭa',
-    },
+      toggle: 'Passimā bhāga vaṭṭa'
+    }
   },
   commandCenter: {
     sectionEntries: {
       usage: {
         title: 'Payoga phalaka',
-        detail: 'Ṭokana, byaya, sippa-kamma',
+        detail: 'Ṭokana, byaya, sippa-kamma'
       },
       sessions: {
         title: 'ਸੈਸ਼ਨ ਪੈਨਲ',
-        detail: 'ਸੈਸ਼ਨ ਖੋਜੋ, ਪਿਨ ਕਰੋ ਅਤੇ ਪ੍ਰਬੰਧ ਕਰੋ',
+        detail: 'ਸੈਸ਼ਨ ਖੋਜੋ, ਪਿਨ ਕਰੋ ਅਤੇ ਪ੍ਰਬੰਧ ਕਰੋ'
       },
       system: {
         title: 'ਸਿਸਟਮ ਪੈਨਲ',
-        detail: 'ਗੇਟਵੇ ਸਥਿਤੀ, ਲੌਗ, ਮੁੜ ਚਾਲੂ/ਅੱਪਡੇਟ',
-      },
+        detail: 'ਗੇਟਵੇ ਸਥਿਤੀ, ਲੌਗ, ਮੁੜ ਚਾਲੂ/ਅੱਪਡੇਟ'
+      }
     },
     providerNavigate: 'Vicara',
     providerSessions: 'Sannipātā',
@@ -1649,17 +1699,17 @@ export const pi = defineLocale({
     pets: {
       title: 'Critters',
       placeholder: 'Seek critters…',
-      loading: 'Loadin\' critter gallery…',
-      error: 'Can\'t reach the critter gallery.',
+      loading: "Loadin' critter gallery…",
+      error: "Can't reach the critter gallery.",
       staleBackend: 'Reboot OpenAmer to use critters — the aft code be older than this.',
-      empty: 'No matchin\' critters.',
+      empty: "No matchin' critters.",
       turnOff: 'Extinguish',
       turnOn: 'Ignite',
       installed: 'Fitted',
       generatedTag: 'Conjured',
-      adoptFailed: 'Can\'t adopt that critter.',
-      toggleFailed: 'Can\'t flip that critter.',
-      noneAvailable: 'No critters avail — choose one below to fit.',
+      adoptFailed: "Can't adopt that critter.",
+      toggleFailed: "Can't flip that critter.",
+      noneAvailable: 'No critters avail — choose one below to fit.'
     },
     generatePet: {
       title: 'Conjure a critter',
@@ -1667,12 +1717,12 @@ export const pi = defineLocale({
       promptHint: 'Scrawl a description, then hit Enter to sketch four looks.',
       readyHint: 'Hit Enter to sketch four looks from yer description.',
       generate: 'Conjure',
-      generating: 'Conjurin\'…',
+      generating: "Conjurin'…",
       retry: 'Try again',
       hatch: 'Uppajjana',
-      spawning: 'Spawnin\'…',
-      hatching: 'Hatchin\' yer critter…',
-      hatchingSub: 'Bringin\' it to life…',
+      spawning: "Spawnin'…",
+      hatching: "Hatchin' yer critter…",
+      hatchingSub: "Bringin' it to life…",
       hatched: '¡Ha nacido!',
       hatchRow: (_state, done, total) => `Bocetando fotograma ${done} de ${total}…`,
       hatchComposing: 'Ensamblando…',
@@ -1683,12 +1733,13 @@ export const pi = defineLocale({
       slowProviderHint: 'Esto puede tardar varios minutos',
       remix: 'Remezclar',
       remixConfirmTitle: '¿Remezclar este aspecto?',
-      remixConfirmBody: 'Esto genera un nuevo conjunto de borradores usando este como base. Puede tardar varios minutos.',
+      remixConfirmBody:
+        'Esto genera un nuevo conjunto de borradores usando este como base. Puede tardar varios minutos.',
       genericError: 'Error de generación: reintenta o elige una sugerencia.',
       referenceImageTooLarge: 'La imagen de referencia es demasiado grande. Usa una de menos de 16 MB.',
       referenceImageInvalid: 'No se pudo leer la imagen de referencia. Prueba con PNG, JPG, WebP o GIF.',
       adopt: 'Adoptar',
-      startOver: 'Empezar de nuevo',
+      startOver: 'Empezar de nuevo'
     },
     installTheme: {
       title: 'Instalar tema…',
@@ -1700,7 +1751,7 @@ export const pi = defineLocale({
       install: 'Instalar',
       installing: 'Instalando...',
       installed: 'Instalado',
-      installs: count => `${count} instalaciones`,
+      installs: count => `${count} instalaciones`
     },
     settingsFields: 'Campos de ajustes',
     mcpServers: 'Servidores MCP',
@@ -1709,35 +1760,35 @@ export const pi = defineLocale({
       maintenance: 'Mantenimiento',
       sessions: 'Sesiones',
       system: 'Sistema',
-      usage: 'Uso',
+      usage: 'Uso'
     },
     sectionDescriptions: {
       maintenance: 'Datos de diagnóstico, copias de seguridad, curador y memoria',
       sessions: 'Buscar y gestionar sesiones',
       system: 'Estado, registros y acciones del sistema',
-      usage: 'Actividad de tokens, costes y habilidades a lo largo del tiempo',
+      usage: 'Actividad de tokens, costes y habilidades a lo largo del tiempo'
     },
     nav: {
       newChat: {
         title: 'Nueva sesión',
-        detail: 'Iniciar una sesión nueva',
+        detail: 'Iniciar una sesión nueva'
       },
       settings: {
         title: 'Ajustes',
-        detail: 'OpenAmer desktop-aṃ niyamatu',
+        detail: 'OpenAmer desktop-aṃ niyamatu'
       },
       skills: {
         title: 'Sakkhitāni',
-        detail: 'Skill-āni, upakaraṇāni, saha MCP server-āni',
+        detail: 'Skill-āni, upakaraṇāni, saha MCP server-āni'
       },
       messaging: {
         title: 'ਸੁਨੇਹਾ',
-        detail: 'ਟੈਲੀਗ੍ਰਾਮ, ਸਲੈਕ, ਡਿਸਕਾਰਡ ਅਤੇ ਹੋਰ ਸੈਟ ਅੱਪ ਕਰੋ',
+        detail: 'ਟੈਲੀਗ੍ਰਾਮ, ਸਲੈਕ, ਡਿਸਕਾਰਡ ਅਤੇ ਹੋਰ ਸੈਟ ਅੱਪ ਕਰੋ'
       },
       artifacts: {
         title: 'ਰਚਨਾਵਾਂ',
-        detail: 'ਬਣਾਏ ਨਤੀਜਿਆਂ ਬ੍ਰਾਊਜ਼ ਕਰੋ',
-      },
+        detail: 'ਬਣਾਏ ਨਤੀਜਿਆਂ ਬ੍ਰਾਊਜ਼ ਕਰੋ'
+      }
     },
     openamerActiveSessions: (version, count) => `OpenAmer ${version} · ਸਰਗਰਮ ਸੈਸ਼ਨ ${count}`,
     days: count => `${count} ਦਿਨ`,
@@ -1787,8 +1838,8 @@ export const pi = defineLocale({
       actionStarted: name => `${name} ārabhita — anugamana log...`,
       actionFailed: name => `${name} ārabbhituṃ na sakkā`,
       running: 'Pavattati...',
-      viewLog: 'Kamma log',
-    },
+      viewLog: 'Kamma log'
+    }
   },
   cron: {
     blueprints: {
@@ -1803,7 +1854,7 @@ export const pi = defineLocale({
       scheduling: 'Samayaṃ karonto...',
       scheduled: 'Nimmānapaṭṭaṃ samayitaṃ',
       loading: 'Nimmānapaṭṭā āropīyanti...',
-      failedLoad: 'Nimmānapaṭṭā āropetuṃ viphalo',
+      failedLoad: 'Nimmānapaṭṭā āropetuṃ viphalo'
     },
     failedLoad: 'Cron kammāni āropetuṃ viphalo',
     failedUpdate: 'Cron kammaṃ navīkātuṃ viphalo',
@@ -1813,7 +1864,8 @@ export const pi = defineLocale({
     editTitle: 'Cron kammaṃ sodhehi',
     createTitle: 'Nava cron kamma',
     editDesc: 'Navīkarohi samayaṃ, nivedanaṃ, vā pāpanaṭṭhānaṃ. Parivattanāni puna-pavattane.',
-    createDesc: 'Nivedanaṃ sayaṃ pavattetuṃ samayaṃ karohi. Cron saṃyojanaṃ vā \'paṇṇarasa-muhuttikaṃ\' jātiyaṃ vacanaṃ vā.',
+    createDesc:
+      "Nivedanaṃ sayaṃ pavattetuṃ samayaṃ karohi. Cron saṃyojanaṃ vā 'paṇṇarasa-muhuttikaṃ' jātiyaṃ vacanaṃ vā.",
     nameLabel: 'Nāma',
     namePlaceholder: 'Pubbaṇha saṅkhepa',
     promptLabel: 'Nivedanā',
@@ -1825,7 +1877,7 @@ export const pi = defineLocale({
     modelDefault: 'Niyata (sabbagata rūpa)',
     customScheduleLabel: 'Attano samaya',
     customPlaceholder: '0 9 * * * vā sattāhadivasesu 9 pubbaṇha',
-    customHint: 'Cron byañjanaṃ, vā \'sabbahoraṃ\' vā \'sattāhadivasesu 9 pubbaṇha\'.',
+    customHint: "Cron byañjanaṃ, vā 'sabbahoraṃ' vā 'sattāhadivasesu 9 pubbaṇha'.",
     optional: 'Vikalpa',
     promptRequired: 'Nivedanā avassā.',
     promptScheduleRequired: 'Nivedanā ca samayo ca avassā.',
@@ -1835,7 +1887,7 @@ export const pi = defineLocale({
     createAction: 'Cron karohi',
     tabs: {
       jobs: 'Kammāni',
-      blueprints: 'Nimmānapaṭṭā',
+      blueprints: 'Nimmānapaṭṭā'
     },
     close: 'Aizvērt cron',
     title: 'Plānotie darbi',
@@ -1849,14 +1901,14 @@ export const pi = defineLocale({
       paused: 'pauzēts',
       disabled: 'izslēgts',
       error: 'kļūda',
-      completed: 'pabeigts',
+      completed: 'pabeigts'
     },
     deliveryLabels: {
       local: 'Šis darbvirsmā',
       telegram: 'Telegram',
       discord: 'Discord',
       slack: 'Slack',
-      email: 'ਈਮੇਲ',
+      email: 'ਈਮੇਲ'
     },
     scheduleLabels: {
       daily: 'Diário',
@@ -1865,7 +1917,7 @@ export const pi = defineLocale({
       monthly: 'Mensal',
       hourly: 'Hora em hora',
       'every-15-minutes': 'A cada 15 minutos',
-      custom: 'Personalizado',
+      custom: 'Personalizado'
     },
     scheduleHints: {
       daily: 'Todo dia às 9:00',
@@ -1874,7 +1926,7 @@ export const pi = defineLocale({
       monthly: 'Primeiro dia de cada mês às 9:00',
       hourly: 'No início de cada hora',
       'every-15-minutes': 'A cada 15 minutos',
-      custom: 'Sintaxe Cron ou linguagem natural',
+      custom: 'Sintaxe Cron ou linguagem natural'
     },
     days: {
       '0': 'Domingo',
@@ -1884,7 +1936,7 @@ export const pi = defineLocale({
       '4': 'Quinta',
       '5': 'Sexta',
       '6': 'Sábado',
-      '7': 'Domingo',
+      '7': 'Domingo'
     },
     dayFallback: value => `dia ${value}`,
     everyDayAt: time => `Todo dia às ${time}`,
@@ -1894,7 +1946,8 @@ export const pi = defineLocale({
     topOfHour: 'No início de cada hora',
     everyHourAt: minute => `Toda hora às :${minute}`,
     newCron: 'Novo cron',
-    emptyDescNew: 'Agende um prompt via expressão cron. OpenAmer irá executá-lo e entregar os resultados no destino escolhido.',
+    emptyDescNew:
+      'Agende um prompt via expressão cron. OpenAmer irá executá-lo e entregar os resultados no destino escolhido.',
     emptyDescSearch: 'Tente uma busca mais ampla.',
     emptyTitleNew: 'Nenhum job agendado',
     emptyTitleSearch: 'Sem correspondências',
@@ -1922,7 +1975,7 @@ export const pi = defineLocale({
     triggered: 'Cron ejecutado',
     deleted: 'Cron eliminado',
     created: 'Cron creado',
-    updated: 'Cron actualizado',
+    updated: 'Cron actualizado'
   },
   artifacts: {
     search: 'Esetha nimmāni...',
@@ -1956,14 +2009,14 @@ export const pi = defineLocale({
     copyUrl: 'Anukāhi URL',
     copyPath: 'Anukāhi maggaṃ',
     rangeOf: (start, end, total) => `${start}-${end} de ${total}`,
-    goToPage: (itemLabel, page) => `${itemLabel} page ${page} gaccatu`,
+    goToPage: (itemLabel, page) => `${itemLabel} page ${page} gaccatu`
   },
   sidebar: {
     nav: {
       'new-session': 'Nava sannipāta',
       skills: 'Sāmattiyo',
       messaging: 'Sandesa',
-      artifacts: 'Nimmāni',
+      artifacts: 'Nimmāni'
     },
     searchAria: 'Esetha sannipāte',
     searchPlaceholder: 'Esetha sannipāte…',
@@ -1995,7 +2048,7 @@ export const pi = defineLocale({
       namePlaceholder: 'udāharaṇaṃ: Skunkworks',
       foldersLabel: 'Folder-ā',
       ideaLabel: 'Paṭibhāga',
-      ideaPlaceholder: "Idaṃ project-aṃ kissaṃ pajjhāyati? (IDEA.md eva sancayanti)",
+      ideaPlaceholder: 'Idaṃ project-aṃ kissaṃ pajjhāyati? (IDEA.md eva sancayanti)',
       ideaGenerate: 'Idea-aṃ utpādatu',
       ideaGenerating: 'Utpādayanti...',
       ideaShuffle: 'Template-āni misatu',
@@ -2015,7 +2068,8 @@ export const pi = defineLocale({
       copyPath: 'Path-aṃ anukāretu',
       removeFromSidebar: 'Sidebar-e hāpetu',
       createFailed: 'Project-aṃ na nirmātuṃ sakka',
-      staleBackend: 'OpenAmer backend-aṃ navīkaratu — tumhākaṃ backend-aṃ ima-app-ato purāṇaṃ (Settings → Updates → Backend).',
+      staleBackend:
+        'OpenAmer backend-aṃ navīkaratu — tumhākaṃ backend-aṃ ima-app-ato purāṇaṃ (Settings → Updates → Backend).',
       deleteConfirm: 'Idaṃ OpenAmer-ehi sancitaṃ project-aṃ hāpeti. File-ā, git repos, ca worktrees na viddhanti.',
       startWork: 'Navaṃ worktree',
       newWorktreeTitle: 'Navaṃ worktree',
@@ -2037,13 +2091,15 @@ export const pi = defineLocale({
       noBranches: 'ਕੋਈ ਸ਼ਾਖਾ ਨਹੀਂ ਲੱਭੀ',
       removeWorktree: 'ਵਰਕਟ੍ਰੀ ਹਟਾਓ',
       removeWorktreeFailed: 'ਵਰਕਟ੍ਰੀ ਨਹੀਂ ਹਟਾਈ ਜਾ ਸਕੀ (ਕੀਤੇ ਬਿਨਾਂ ਤਬਦੀਲਾਂ?)',
-      removeWorktreeConfirm: 'ਇਸ ਨੂੰ ਗਿਟ ਤੋਂ ਹਟਾਓ (ਵਰਕਟ੍ਰੀ ਡਾਇਰੈਕਟਰੀ ਮਿਟਦੀ ਹੈ; ਸ਼ਾਖਾ ਬਣੀ ਰਹਿੰਦੀ ਹੈ), ਜਾਂ ਸਾਈਡਬਾਰ ਤੋਂ ਲੇਨ ਸਿਰਫ ਲੁਕਾਓ ਅਤੇ ਵਰਕਟ੍ਰੀ ਡਿਸਕ ਤੇ ਛੱਡ ਦਿਓ।',
-      removeWorktreeDirty: 'ਇਸ ਵਰਕਟ੍ਰੀ ਵਿੱਚ ਅਣ-ਕਮਿਟ ਬਦਲਾਅ ਹਨ। ਇਸ ਨੂੰ ਜ਼ਬਰਦਸ਼ਤ ਹਟਾਓ (ਉਹ ਬਦਲਾਅ ਛੱਡ ਦਿੰਦੇ ਹਨ), ਜਾਂ ਲੇਨ ਨੂੰ ਲੁਕਾ ਕੇ ਡਿਸਕ \'ਤੇ ਰੱਖ ਦਿਓ।',
+      removeWorktreeConfirm:
+        'ਇਸ ਨੂੰ ਗਿਟ ਤੋਂ ਹਟਾਓ (ਵਰਕਟ੍ਰੀ ਡਾਇਰੈਕਟਰੀ ਮਿਟਦੀ ਹੈ; ਸ਼ਾਖਾ ਬਣੀ ਰਹਿੰਦੀ ਹੈ), ਜਾਂ ਸਾਈਡਬਾਰ ਤੋਂ ਲੇਨ ਸਿਰਫ ਲੁਕਾਓ ਅਤੇ ਵਰਕਟ੍ਰੀ ਡਿਸਕ ਤੇ ਛੱਡ ਦਿਓ।',
+      removeWorktreeDirty:
+        "ਇਸ ਵਰਕਟ੍ਰੀ ਵਿੱਚ ਅਣ-ਕਮਿਟ ਬਦਲਾਅ ਹਨ। ਇਸ ਨੂੰ ਜ਼ਬਰਦਸ਼ਤ ਹਟਾਓ (ਉਹ ਬਦਲਾਅ ਛੱਡ ਦਿੰਦੇ ਹਨ), ਜਾਂ ਲੇਨ ਨੂੰ ਲੁਕਾ ਕੇ ਡਿਸਕ 'ਤੇ ਰੱਖ ਦਿਓ।",
       forceRemove: 'ਜ਼ਬਰਦਸ਼ਤ ਹਟਾਓ',
       enter: label => `${label} ਖੋਲ੍ਹੋ`,
       reorder: label => `${label} ਦਾ ਕ੍ਰਮ ਬਦਲੋ`,
       toggle: label => `${label} ਸੈਸ਼ਨਜ਼ ਟੌਗਲ ਕਰੋ`,
-      back: 'ਸਾਰੇ ਪ੍ਰੋਜੈਕਟ',
+      back: 'ਸਾਰੇ ਪ੍ਰੋਜੈਕਟ'
     },
     newSessionIn: label => `${label} ਵਿੱਚ ਨਵੀਂ ਸੈਸ਼ਨ`,
     showMoreIn: (count, label) => `${count} ਹੋਰ ਦਿਖਾਓ ${label} ਵਿੱਚ`,
@@ -2081,15 +2137,15 @@ export const pi = defineLocale({
       ageNow: 'ਇਦਾਨਿ',
       ageDay: 'ਦ',
       ageHour: 'ਹ',
-      ageMin: 'ਮ',
+      ageMin: 'ਮ'
     },
     dateDivider: {
       today: 'ਅੱਜ ਪੁਰੇ',
       yesterday: 'ਹਿਯ੍ਯੋ',
       thisWeek: 'ਇਮਸ੍ਮਿ ਸੱਤਾਹੇ ਪੁਰੇ',
       lastWeek: 'ਪੁਰੇ ਸੱਤਾਹੇ',
-      thisMonth: 'ਇਮਸ੍ਮਿ ਮਾਸੇ ਪੁਰੇ',
-    },
+      thisMonth: 'ਇਮਸ੍ਮਿ ਮਾਸੇ ਪੁਰੇ'
+    }
   },
   updates: {
     stages: {
@@ -2104,7 +2160,7 @@ export const pi = defineLocale({
       error: 'Navīkaraṇaṁ ṭhapitaṁ',
       idle: 'ਤਿਆਰ ਹੁੰਦੇ…',
       prepare: 'ਤਿਆਰ ਹੁੰਦੇ…',
-      fetch: 'ਡਾਊਨਲੋਡ ਹੋ ਰਹੇ…',
+      fetch: 'ਡਾਊਨਲੋਡ ਹੋ ਰਹੇ…'
     },
     checking: 'Navīkaraṇāni gavesiyanti…',
     checkFailedTitle: 'Navīkaraṇāni oloketuṁ na sakkā',
@@ -2123,15 +2179,19 @@ export const pi = defineLocale({
     updateNow: 'Idāni navīkarohi',
     maybeLater: 'Pacchā siyā',
     manualTitle: 'Tava terminalato navīkarohi',
-    manualBody: 'Tvaṁ OpenAmer command line-to ṭhapesi, tasmā navīkaraṇāni tatthapi pavattanti. Imaṁ tava terminale ṭhapehi:',
+    manualBody:
+      'Tvaṁ OpenAmer command line-to ṭhapesi, tasmā navīkaraṇāni tatthapi pavattanti. Imaṁ tava terminale ṭhapehi:',
     manualPickedUp: 'OpenAmer navaṁ versionaṁ puna ārabhantassa gāhissati.',
     guiSkewTitle: 'Ḍesktop app navīkarohi',
-    guiSkewBody: 'Pacchābhāgo navīkato, ayaṁ ḍesktop app package na parivattito. OpenAmer ḍesktop app (tava AppImage / .deb / .rpm) navīkarohi vā puna ṭhapehi, yathā sameti.',
+    guiSkewBody:
+      'Pacchābhāgo navīkato, ayaṁ ḍesktop app package na parivattito. OpenAmer ḍesktop app (tava AppImage / .deb / .rpm) navīkarohi vā puna ṭhapehi, yathā sameti.',
     copy: 'Kopī karohi',
     copied: 'Kopī kataṁ',
     done: 'Kataṁ',
-    applyingBody: 'OpenAmer-updater sakassa dvāre harati, niṭṭhite OpenAmer swayaṁ puna ugghāṭeti. Navīkaraṇakāle mā OpenAmer swayaṁ puna ugghāṭehi.',
-    applyingBodyBackend: 'Dūra-pacchābhāgo navīkaraṇaṁ yojeti, puna ārambhissati. OpenAmer puna āgataṁ swayaṁ puna sambandhati.',
+    applyingBody:
+      'OpenAmer-updater sakassa dvāre harati, niṭṭhite OpenAmer swayaṁ puna ugghāṭeti. Navīkaraṇakāle mā OpenAmer swayaṁ puna ugghāṭehi.',
+    applyingBodyBackend:
+      'Dūra-pacchābhāgo navīkaraṇaṁ yojeti, puna ārambhissati. OpenAmer puna āgataṁ swayaṁ puna sambandhati.',
     applyingClose: 'Ayaṁ dvāraṁ navīkaraṇe pavattamāne thakessati, atha OpenAmer swayaṁ puna ugghāṭissati.',
     errorTitle: 'Navīkaraṇaṁ na pariyosāyitaṁ',
     errorBody: 'Mā cintayittha — kiñci na naṭṭhaṁ. Idāni puna vāyāma.',
@@ -2142,13 +2202,14 @@ export const pi = defineLocale({
       restarting: 'ਅੱਪਡੇਟ ਲੋਡ ਕਰਨ ਲਈ ਬੈਕਐਂਡ ਮੁੜ ਚਾਲੂ ਹੋ ਰਹਾ…',
       notAvailable: 'ਇਸ ਬੈਕਐਂਡ ਲਈ ਅੱਪਡੇਟ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।',
       failed: 'ਬੈਕਐਂਡ ਅੱਪਡੇਟ ਅਸਫਲ ਰਿਹਾ।',
-      noReturn: 'ਬੈਕਐਂਡ ਵਾਪਸ ਆਨਲਾਈਨ ਨਹੀਂ ਹੋਇਆ। ਅੱਪਡੇਟ ਸ਼ੁਕੂਂ ਨਾ ਹੋ ਸਕੇ — ਬੈਕਐਂਡ ਹੋਸਟ ਜਾਂਚੋ।',
+      noReturn: 'ਬੈਕਐਂਡ ਵਾਪਸ ਆਨਲਾਈਨ ਨਹੀਂ ਹੋਇਆ। ਅੱਪਡੇਟ ਸ਼ੁਕੂਂ ਨਾ ਹੋ ਸਕੇ — ਬੈਕਐਂਡ ਹੋਸਟ ਜਾਂਚੋ।'
     },
     moreChanges: count => `+ ${count} ਹੋਰ ਤਬਦੀਲੀਆਂ${count === 1 ? '' : 's'} ਸ਼ਾਮਲ ਹਨ।`,
     appErrors: {
-      updateLocked: 'ਅੱਪਡੇਟ ਰੱਦ ਕੀਤਾ ਗਿਆ: ਹੋਰ OpenAmer ਵਿੰਡੋ ਜਾਂ openamer ਚਲਾ ਰਿਹਾ ਟਰਮੀਨਲ ਇਸ ਇੰਸਟਾਲ ਨੂੰ ਲੌਕ ਕੀਤਾ ਹੈ। ਇਸਨੂੰ ਬੰਦ ਕਰੋ ਅਤੇ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ।',
-      updateFailed: 'ਅੱਪਡੇਟ ਪੂਰਾ ਨਹੀਂ ਹੋਇਆ। ਕੋਈ ਚਿੰਤਾ ਨਹੀਂ — ਕੁਝ ਵੀ ਨਹੀਂ ਗੁਆਇਆ। ਹੁਣ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰ ਸਕਦੇ ਹੋ।',
-    },
+      updateLocked:
+        'ਅੱਪਡੇਟ ਰੱਦ ਕੀਤਾ ਗਿਆ: ਹੋਰ OpenAmer ਵਿੰਡੋ ਜਾਂ openamer ਚਲਾ ਰਿਹਾ ਟਰਮੀਨਲ ਇਸ ਇੰਸਟਾਲ ਨੂੰ ਲੌਕ ਕੀਤਾ ਹੈ। ਇਸਨੂੰ ਬੰਦ ਕਰੋ ਅਤੇ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ।',
+      updateFailed: 'ਅੱਪਡੇਟ ਪੂਰਾ ਨਹੀਂ ਹੋਇਆ। ਕੋਈ ਚਿੰਤਾ ਨਹੀਂ — ਕੁਝ ਵੀ ਨਹੀਂ ਗੁਆਇਆ। ਹੁਣ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰ ਸਕਦੇ ਹੋ।'
+    }
   },
   zones: {
     showHeader: 'Sīsakaṃ dassaya',
@@ -2156,7 +2217,8 @@ export const pi = defineLocale({
     minimize: 'Khuddakaṃ karohi',
     restore: 'Punaṭṭhapehi',
     closeRunningTitle: 'Dhāvantaṃ tabaṃ bandhāma?',
-    closeRunningBody: 'Ayaṃ sallāpo ajjāpi karoti (vā tava āhāraṃ āgamayati). Tabaṃ bandhanto taṃ chādeti — sesso tassa pavattiṃ rakkhati, passeka-paṭṭato puna vivarituṃ sakkā.',
+    closeRunningBody:
+      'Ayaṃ sallāpo ajjāpi karoti (vā tava āhāraṃ āgamayati). Tabaṃ bandhanto taṃ chādeti — sesso tassa pavattiṃ rakkhati, passeka-paṭṭato puna vivarituṃ sakkā.',
     closeRunningConfirm: 'Tabaṃ bandha',
     closeOthers: 'Aññe tabā bandha',
     closeToRight: 'Dakkhiṇapassaṃ bandha',
@@ -2177,7 +2239,8 @@ export const pi = defineLocale({
     nameLayoutPlaceholder: 'Imaṃ vinyāsaṃ nāma karohi…',
     zoneEditorTitle: 'Khetta-sampādako',
     editorHintPre: 'dvidhā kātuṃ klikka karohi ·',
-    editorHintPost: 'rekhāṃ parivatteti · khettāni saṃyojetuṃ tiriyaṃ ākaḍḍhāhi · sādhāraṇa-kaṇṇe ākaḍḍhitvā pamāṇaṃ parivattāhi',
+    editorHintPost:
+      'rekhāṃ parivatteti · khettāni saṃyojetuṃ tiriyaṃ ākaḍḍhāhi · sādhāraṇa-kaṇṇe ākaḍḍhitvā pamāṇaṃ parivattāhi',
     templateColumns: 'Thambhā',
     templateRows: 'Paṅktiyo',
     templateGrid: 'Jālaṃ',
@@ -2193,21 +2256,23 @@ export const pi = defineLocale({
     mergeZones: count => `ਮਿਲਾਓ ${count} ਜ਼ੋਨ`,
     customZoneName: count => `ਕਸਟਮ ${count}-ਜ਼ੋਨ`,
     layoutNamePlaceholder: fallback => `ਲੇਆਉਟ ਦਾ ਨਾਮ (${fallback})`,
-    zoneCount: count => `${count} ਜ਼ੋਨ`,
+    zoneCount: count => `${count} ਜ਼ੋਨ`
   },
   prompts: {
     gatewayDisconnected: 'OpenAmer dvāra na saṃyutta',
     sudoSendFailed: 'Sudo guṭhikaṃ pesituṃ na sakkā',
     secretSendFailed: 'Rahasyaṃ pesituṃ na sakkā',
     sudoTitle: 'Adhikārī guṭhika',
-    sudoDesc: 'OpenAmer tava sudo guṭhikaṃ icchati adhikāra-sahitaṃ āṇaṃ pavattetum. Taṃ tava santika-māyeva pesitaṃ hoti.',
+    sudoDesc:
+      'OpenAmer tava sudo guṭhikaṃ icchati adhikāra-sahitaṃ āṇaṃ pavattetum. Taṃ tava santika-māyeva pesitaṃ hoti.',
     sudoPlaceholder: 'sudo guṭhika',
     secretTitle: 'Rahasyaṃ patthitaṃ',
     secretDesc: 'OpenAmer pavattetuṃ akkharapaṭibhāgaṃ pattheti.',
-    secretPlaceholder: 'rahasya-māna',
+    secretPlaceholder: 'rahasya-māna'
   },
   remoteDisplayBanner: {
-    message: reason => `Nirutti paṭibhāsa saṃvuta — dūra paṭibhāsa nijjhāta (${reason}). GPU uttejana nikkhita calana paṭivāraṇāya.`,
+    message: reason =>
+      `Nirutti paṭibhāsa saṃvuta — dūra paṭibhāsa nijjhāta (${reason}). GPU uttejana nikkhita calana paṭivāraṇāya.`
   },
   language: {
     label: 'toki',
@@ -2216,7 +2281,7 @@ export const pi = defineLocale({
     saveError: 'sin toki pakala',
     switchTo: 'ken toki',
     searchPlaceholder: 'alasa toki…',
-    noResults: 'toki ala',
+    noResults: 'toki ala'
   },
   skills: {
     tabSkills: 'Habilidades',
@@ -2236,7 +2301,8 @@ export const pi = defineLocale({
     noDescription: 'Sin descripción.',
     configured: 'Configurado',
     needsKeys: 'Requiere claves',
-    visionModelHint: 'La visión utiliza su configuración de modelo auxiliar: el modelo compatible con imágenes se elige allí, no por proveedor aquí.',
+    visionModelHint:
+      'La visión utiliza su configuración de modelo auxiliar: el modelo compatible con imágenes se elige allí, no por proveedor aquí.',
     visionModelLink: 'Elija el modelo de visión en Ajustes → Modelos',
     toolsetsEnabled: (enabled, total) => `Conjuntos de herramientas ${enabled}/${total} activados`,
     configureToolset: label => `Configurar ${label}`,
@@ -2262,7 +2328,7 @@ export const pi = defineLocale({
     provenance: {
       agent: 'kama sona',
       bundled: 'lon insa',
-      hub: 'ma pana',
+      hub: 'ma pana'
     },
     emptyNoneFound: noun => `ala li kama jo e ${noun}`,
     emptyNothingMatches: query => `ala li sama “${query}”`,
@@ -2300,7 +2366,7 @@ export const pi = defineLocale({
       trust: {
         builtin: 'antarnivitaṃ',
         trusted: 'visvasitaṃ',
-        community: 'samudāya',
+        community: 'samudāya'
       },
       verdictSafe: 'Sukkhaṃ',
       verdictCaution: 'Sāvadhanaṃ',
@@ -2318,7 +2384,7 @@ export const pi = defineLocale({
       loadFailed: 'Skill hub na āgacchati',
       previewFailed: 'Skill purvadarśanaṃ asaffalaṃ',
       scanFailed: 'Suraakkhā-khoja asaffalaṃ',
-      searchFailed: 'Hub-khoja asaffalaṃ',
+      searchFailed: 'Hub-khoja asaffalaṃ'
     },
     tabPlugins: 'ਪਲੱਗਇਨ',
     searchPlugins: 'ਏਸਾਨਾ ਪਲੱਗਇਨ...',
@@ -2338,9 +2404,10 @@ export const pi = defineLocale({
     pluginsSearchFailed: 'GitHub-khoja asaffalaṃ',
     pluginsDiscoverAction: query => `GitHub-e "${query}" khojatu`,
     pluginsDiscoverResults: (n, query) => `${n} openamer-plugin ਲਈ ਟੈਗ ਕੀਤੇ ਰਿਪੋਜ਼ਟਰੀਆਂ "${query}"`,
-    pluginsDiscoverEmpty: query => `GitHub-e "${query}" na labhati — khoja kevalaṃ openamer-plugin topic-yuttha repository-ni labhati, saha anupamitta-khoja simitaṃ hoti. Upari owner/repo nivesatu.`,
+    pluginsDiscoverEmpty: query =>
+      `GitHub-e "${query}" na labhati — khoja kevalaṃ openamer-plugin topic-yuttha repository-ni labhati, saha anupamitta-khoja simitaṃ hoti. Upari owner/repo nivesatu.`,
     pluginsStatusInactive: 'akariya',
-    pluginsToggleFailed: 'Plugin-avasthā na parivattabbaṃ',
+    pluginsToggleFailed: 'Plugin-avasthā na parivattabbaṃ'
   },
   starmap: {
     title: 'Sati-Graph',
@@ -2357,7 +2424,8 @@ export const pi = defineLocale({
     emptyTitle: 'ala kama sona',
     emptyDesc: 'OpenAmer li pali e sona e pilin pi sina, ona li lon ni.',
     share: 'pana e ma',
-    shareHint: 'kopa kod e pana e ni ma, anu pana e ante e kama. ni li jo e nasin taso, ala e sona sina anu sitelen sona.',
+    shareHint:
+      'kopa kod e pana e ni ma, anu pana e ante e kama. ni li jo e nasin taso, ala e sona sina anu sitelen sona.',
     shareTitle: 'kama jo / pana e ma',
     sharePlaceholder: 'pana e kod ma…',
     copy: 'kopa e kod ma',
@@ -2367,7 +2435,7 @@ export const pi = defineLocale({
     importEmpty: 'pana e kod ma e kama jo ona.',
     importSuccess: nodes => `kama jo e ma kepeken ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`,
     importedBadge: 'ma kama jo',
-    resetToMine: 'kama tawa ma mi',
+    resetToMine: 'kama tawa ma mi'
   },
   agents: {
     close: 'pini e jan pali',
@@ -2397,7 +2465,7 @@ export const pi = defineLocale({
     ageDays: days => `${days} d pini`,
     durationSeconds: seconds => `${seconds} s`,
     durationMinutes: (minutes, seconds) => `${minutes}ਮਿ ${seconds}ਸ`,
-    tokens: value => `${value} ਚਿਹਨ`,
+    tokens: value => `${value} ਚਿਹਨ`
   },
   profiles: {
     close: 'Pidahatha pannāni',
@@ -2475,7 +2543,7 @@ export const pi = defineLocale({
     failedLoadSoul: 'Neizdevās ielādēt SOUL.md',
     failedSaveSoul: 'Neizdevās saglabāt SOUL.md',
     failedCreate: 'Neizdevās izveidot profilu',
-    failedRename: 'Neizdevās pārsaukt profilu',
+    failedRename: 'Neizdevās pārsaukt profilu'
   },
   composer: {
     message: 'ਸੰਦੇਸ',
@@ -2486,20 +2554,20 @@ export const pi = defineLocale({
     newSessionPlaceholders: [
       'ਅਸੀਂ ਕੀ ਬਣਾ ਰਹੇ ਹਾਂ?',
       'OpenAmer ਨੂੰ ਕੰਮ ਦਿਓ',
-      "ਤੁਹਾਡੇ ਮਨ ਵਿੱਚ ਕੀ ਹੈ?",
+      'ਤੁਹਾਡੇ ਮਨ ਵਿੱਚ ਕੀ ਹੈ?',
       'ਆਪਣੀ ਲੋੜ ਦਾ ਵਰਣਨ ਕਰੋ',
       'ਕੀ ਨੂੰ ਹੱਲਾਉਣਾ ਹੈ?',
       'ਕੁਝ ਵੀ ਪੁੱਛੋ',
-      'ਇੱਕ ਟੀਚੇ ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ',
+      'ਇੱਕ ਟੀਚੇ ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ'
     ],
     followUpPlaceholders: [
       'ਫੋਲੋ-ਅੱਪ ਭੇਜੋ',
       'ਅਧਿਕੰ ਸੰਬੰਧੰ ਯੋਜੇਹਿ',
       'ਯਾਚਨੰ ਸੋਧੇਹਿ',
-      "ਕਿੰ ਪਰੰ?",
+      'ਕਿੰ ਪਰੰ?',
       'ਪਵਤ੍ਤੇਹਿ',
       'ਉੱਤਰਿੰ ਪੇਸੇਹਿ',
-      'ਸਮੋਜੇਹਿ ਵਾ ਪਵਤ੍ਤੇਹਿ',
+      'ਸਮੋਜੇਹਿ ਵਾ ਪਵਤ੍ਤੇਹਿ'
     ],
     startVoice: 'ਵਾਚਾ ਸਾਕਚ੍ਛੰ ਆਰਭੇਹਿ',
     queueMessage: 'ਸੰਦੇਸੰ ਪਙ੍ਕ੍ਤਿਯੰ ਠਪੇਹਿ',
@@ -2535,7 +2603,7 @@ export const pi = defineLocale({
       '/resume': 'ਪੁਰਾਣਾ ਸੈਸ਼ਨ ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ',
       '/details': 'ਗੱਲਬਾਤ ਦੇ ਵੇਰਵਿਆਂ ਦਾ ਪੱਧਰ ਨਿਯੰਤਰਿਤ ਕਰੋ',
       '/copy': 'ਚੁਣਿਆ ਪਾਠ ਜਾਂ ਸਹਾਇਕ ਦਾ ਆਖ਼ਰੀ ਸੁਨੇਹਾ ਨਕਲ ਕਰੋ',
-      '/quit': 'OpenAmer ਤੋਂ ਬਾਹਰ ਜਾਓ',
+      '/quit': 'OpenAmer ਤੋਂ ਬਾਹਰ ਜਾਓ'
     },
     hotkeyDescs: {
       'composer.mention': 'ਫ਼ਾਈਲਾਂ, ਫੋਲਡਰਾਂ, URL ਅਤੇ Git ਦਾ ਹਵਾਲਾ ਦਿਓ',
@@ -2545,7 +2613,7 @@ export const pi = defineLocale({
       'composer.sendQueued': 'ਕਤਾਰ ਵਿੱਚ ਅਗਲੀ ਵਾਰੀ ਭੇਜੋ',
       'keybinds.openPanel': 'ਸਾਰੇ ਕੀਬੋਰਡ ਸ਼ਾਰਟਕੱਟ',
       'composer.cancel': 'ਪੌਪਓਵਰ ਬੰਦ ਕਰੋ · ਕਾਰਵਾਈ ਰੱਦ ਕਰੋ',
-      'composer.history': 'ਪੌਪਓਵਰ / ਇਤਿਹਾਸ ਵਿੱਚ ਚੱਕਰ ਲਗਾਓ',
+      'composer.history': 'ਪੌਪਓਵਰ / ਇਤਿਹਾਸ ਵਿੱਚ ਚੱਕਰ ਲਗਾਓ'
     },
     attachUrlTitle: 'URL ਜੋੜੋ',
     attachUrlDesc: 'OpenAmer ਪੰਨੇ ਨੂੰ ਲੈਂਚੇਗਾ ਅਤੇ ਇਸ ਟਰਨ ਲਈ ਸੰਦਰਭ ਵਜੋਂ ਸ਼ਾਮਲ ਕਰੇਗਾ।',
@@ -2566,7 +2634,8 @@ export const pi = defineLocale({
     queueResume: 'ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ',
     queueResumeTip: 'ਸਟਾਪ ਕਰਨ ਕੇ ਰੁਕਿਆ ਗਿਆ — ਕਤਾਰਬੱਧ ਟਰਨਾਂ ਭੇਜਣਾ ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ',
     queueStuckTitle: 'ਕਤਾਰਬੱਧ ਸੁਨੇਹਾ ਨਹੀਂ ਭੇਜਿਆ ਗਿਆ',
-    queueStuckBody: 'ਕਤਾਰਬੱਧ ਟਰਨ ਭੇਜਣ ਵਿੱਚ ਲਗਾਤਾਰ ਅਸਫਲ ਰਿਹਾ। ਇਹ ਅਜੇ ਵੀ ਕਤਾਰ ਵਿੱਚ ਹੈ — ਇਸਨੂੰ ਦੁਬਾਰਾ ਭੇਜਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ।',
+    queueStuckBody:
+      'ਕਤਾਰਬੱਧ ਟਰਨ ਭੇਜਣ ਵਿੱਚ ਲਗਾਤਾਰ ਅਸਫਲ ਰਿਹਾ। ਇਹ ਅਜੇ ਵੀ ਕਤਾਰ ਵਿੱਚ ਹੈ — ਇਸਨੂੰ ਦੁਬਾਰਾ ਭੇਜਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ।',
     previewUnavailable: 'ਝਲਕ ਉਪਲਬਧ ਨਹੀਂ',
     previewLabel: label => `ਝਲਕ ${label}`,
     couldNotPreview: label => `${label} ਦੀ ਝਲਕ ਨਹੀਂ ਲਈ ਜਾ ਸਕੀ`,
@@ -2596,19 +2665,19 @@ export const pi = defineLocale({
       codeReview: {
         label: 'ਕੋਡ ਦੀ ਸਮੀਖਿਆ',
         description: 'ਮੌਜੂਦਾ ਤਬਦੀਲੀ ਵਿੱਚ ਪਿੱਛੇ ਪਏ ਨੁਕਸ, ਛੁੱਟੇ ਹੋਏ ਮਾਮਲੇ ਅਤੇ ਗੁੰਮ ਜਾਂਚਾਂ ਲੱਭੋ।',
-        text: 'ਕਿਰਪਾ ਕਰਕੇ ਇਸ ਵਿੱਚ ਨੁਕਸ, ਪਿੱਛੇ ਪਏ ਬਦਲਾਅ ਅਤੇ ਗੁੰਮ ਜਾਂਚਾਂ ਲੱਭੋ।',
+        text: 'ਕਿਰਪਾ ਕਰਕੇ ਇਸ ਵਿੱਚ ਨੁਕਸ, ਪਿੱਛੇ ਪਏ ਬਦਲਾਅ ਅਤੇ ਗੁੰਮ ਜਾਂਚਾਂ ਲੱਭੋ।'
       },
       implementationPlan: {
         label: 'ਲਾਗੂ ਕਰਨ ਦੀ ਯੋਜਨਾ',
         description: 'ਕੋਡ ਨੂੰ ਛੂਹਣ ਤੋਂ ਪਹਿਲਾਂ ਤਰੀਕਾ ਤੈਅ ਕਰੋ, ਤਾਂ ਜੋ ਅੰਤਰ ਕੇਂਦਰਿਤ ਰਹੇ।',
-        text: 'ਕੋਡ ਬਦਲਣ ਤੋਂ ਪਹਿਲਾਂ ਸੰਖਿਪਤ ਲਾਗੂ ਯੋਜਨਾ ਬਣਾਓ।',
+        text: 'ਕੋਡ ਬਦਲਣ ਤੋਂ ਪਹਿਲਾਂ ਸੰਖਿਪਤ ਲਾਗੂ ਯੋਜਨਾ ਬਣਾਓ।'
       },
       explainThis: {
         label: 'ਇਹ ਸਮਝਾਓ।',
         description: 'ਚੁਣੀ ਹੋਈ ਕੋਡ ਕਿਵੇਂ ਕੰਮ ਕਰਦੀ ਹੈ ਦੱਸੋ ਅਤੇ ਮੁੱਖ ਫਾਈਲਾਂ ਨਾਲ ਲਿੰਕ ਕਰੋ।',
-        text: 'ਕਿਰਪਾ ਕਰਕੇ ਦੱਸੋ ਇਹ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ ਅਤੇ ਮੈਨੂੰ ਮੁੱਖ ਫਾਈਲਾਂ ਦੇ ਬਿੰਦੂ ਦਿਓ।',
-      },
-    },
+        text: 'ਕਿਰਪਾ ਕਰਕੇ ਦੱਸੋ ਇਹ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ ਅਤੇ ਮੈਨੂੰ ਮੁੱਖ ਫਾਈਲਾਂ ਦੇ ਬਿੰਦੂ ਦਿਓ।'
+      }
+    }
   },
   statusStack: {
     agents: 'ਏਜੰਟ',
@@ -2656,13 +2725,14 @@ export const pi = defineLocale({
       openPr: 'PR ਖੋਲ੍ਹੋ',
       ghMissing: 'ਗਿਟਹੱਬ CLI (gh) ਇੰਸਟਾਲ ਕਰੋ ਅਤੇ PRs ਖੋਲ੍ਹਣ ਲਈ ਸਾਈਨ ਇਨ ਕਰੋ',
       agentShip: 'OpenAmer ਨੂੰ PR ਖੋਲ੍ਹਣ ਲਈ ਕਹੋ',
-      agentShipPrompt: 'ਮੌਜੂਦਾ ਤਬਦੀਲੀਆਂ ਦੀ ਜਾਂਚ ਕਰੋ, ਸਾਫ਼-ਸੁਥਰੀ ਕਨਵੈਂਸਨਲ-ਕਮਿਟ ਸੁਨੇਹਾ ਨਾਲ ਉਹਨੂੰ ਕਮਿਟ ਕਰੋ, ਬ੍ਰਾਂਚ ਭੇਜੋ ਅਤੇ ਪੁੱਲ ਰਿਕਵੇਸਟ ਖੋਲ੍ਹੋ।',
+      agentShipPrompt:
+        'ਮੌਜੂਦਾ ਤਬਦੀਲੀਆਂ ਦੀ ਜਾਂਚ ਕਰੋ, ਸਾਫ਼-ਸੁਥਰੀ ਕਨਵੈਂਸਨਲ-ਕਮਿਟ ਸੁਨੇਹਾ ਨਾਲ ਉਹਨੂੰ ਕਮਿਟ ਕਰੋ, ਬ੍ਰਾਂਚ ਭੇਜੋ ਅਤੇ ਪੁੱਲ ਰਿਕਵੇਸਟ ਖੋਲ੍ਹੋ।',
       newBranch: 'ਨਵੀਂ ਬ੍ਰਾਂਚ',
       branchOffFrom: base => `${base} ਤੋਂ ਨਵੀਂ ਬ੍ਰਾਂਚ`,
       switchTo: branch => `${branch} ਵੱਲ ਬਦਲੋ`,
       switchFailed: branch => `${branch} ਵੱਲ ਬਦਲ ਨਹੀਂ ਸਕੇ`,
-      worktrees: 'ਵਰਕਟ੍ਰੀਆਂ',
-    },
+      worktrees: 'ਵਰਕਟ੍ਰੀਆਂ'
+    }
   },
   install: {
     stageStates: {
@@ -2670,17 +2740,19 @@ export const pi = defineLocale({
       running: 'ਇੰਸਟਾਲ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ',
       succeeded: 'ਪੂਰਾ',
       skipped: 'ਛੱਡਿਆ ਗਿਆ',
-      failed: 'ਅਸਫਲ',
+      failed: 'ਅਸਫਲ'
     },
     oneTimeTitle: 'OpenAmer ਨੂੰ ਇੱਕ-ਵਾਰ ਇੰਸਟਾਲ ਦੀ ਲੋੜ ਹੈ।',
-    unsupportedDesc: platform => `ਆਟੋਮੇਟਿਡ ਪਹਿਲੀ-ਲਾਂਚ ਇੰਸਟਾਲ ਫਿਰਵਿਆ ${platform} ਉੱਤੇ ਉਪਲਬਧ ਨਹੀਂ ਹੈ। ਟਰਮੀਨਲ ਖੋਲ੍ਹੋ ਅਤੇ ਹੇਠਾਂ ਦਿੱਤਾ ਕਮਾਂਡ ਚਲਾਓ, ਫਿਰ ਇਸ ਐਪ ਨੂੰ ਮੁੜ ਚਲਾਓ। ਅਗਲੀਆਂ ਲਾਂਚਾਂ ਇਹ ਕਦਮ ਛੱਡ ਦੇਵਗੀਆਂ।`,
+    unsupportedDesc: platform =>
+      `ਆਟੋਮੇਟਿਡ ਪਹਿਲੀ-ਲਾਂਚ ਇੰਸਟਾਲ ਫਿਰਵਿਆ ${platform} ਉੱਤੇ ਉਪਲਬਧ ਨਹੀਂ ਹੈ। ਟਰਮੀਨਲ ਖੋਲ੍ਹੋ ਅਤੇ ਹੇਠਾਂ ਦਿੱਤਾ ਕਮਾਂਡ ਚਲਾਓ, ਫਿਰ ਇਸ ਐਪ ਨੂੰ ਮੁੜ ਚਲਾਓ। ਅਗਲੀਆਂ ਲਾਂਚਾਂ ਇਹ ਕਦਮ ਛੱਡ ਦੇਵਗੀਆਂ।`,
     installCommand: 'ਇੰਸਟਾਲ ਕਰਨ ਦਾ ਹੁਕਮ',
     copyCommand: 'ਹੁਕਮ ਦੀ ਨਕਲ ਕਰੋ',
     viewDocs: 'ਇੰਸਟਾਲ ਕਰਨ ਦੇ ਦਸਤਾਵੇਜ਼ ਵੇਖੋ',
     installTo: 'ਇੱਥੇ ਇੰਸਟਾਲ ਹੋਵੇਗਾ',
     retryAfterRun: 'ਮੈਂ ਇਹ ਚਲਾ ਲਿਆ ਹੈ -- ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ',
     setupChoiceTitle: 'OpenAmer ਡੈਸਕਟਾਪ ਸੈੱਟ ਅੱਪ ਕਰੋ',
-    setupChoiceDesc: 'ਇਸ ਐਪ ਨੂੰ ਉਸ OpenAmer ਗੇਟਵੇ ਨਾਲ ਜੋੜੋ ਜੋ ਤੁਸੀਂ ਪਹਿਲਾਂ ਹੀ ਚਲਾ ਰਹੇ ਹੋ, ਜਾਂ ਇਸ ਕੰਪਿਊਟਰ ਉੱਤੇ OpenAmer ਇੰਸਟਾਲ ਕਰੋ।',
+    setupChoiceDesc:
+      'ਇਸ ਐਪ ਨੂੰ ਉਸ OpenAmer ਗੇਟਵੇ ਨਾਲ ਜੋੜੋ ਜੋ ਤੁਸੀਂ ਪਹਿਲਾਂ ਹੀ ਚਲਾ ਰਹੇ ਹੋ, ਜਾਂ ਇਸ ਕੰਪਿਊਟਰ ਉੱਤੇ OpenAmer ਇੰਸਟਾਲ ਕਰੋ।',
     connectExistingTitle: 'ਮੌਜੂਦਾ OpenAmer ਨਾਲ ਜੋੜੋ',
     connectExistingShort: 'ਮੌਜੂਦਾ ਨਾਲ ਜੋੜੋ',
     connectExistingDesc: 'ਸੈਸ਼ਨ ਟੋਕਨ ਜਾਂ ਬ੍ਰਾਊਜ਼ਰ ਸਾਈਨ-ਇਨ ਨਾਲ ਰਿਮੋਟ ਬੈਕਐਂਡ ਵਰਤੋ। ਕੋਈ ਸਥਾਨਕ ਇੰਸਟਾਲ ਸ਼ੁਰੂ ਨਹੀਂ ਹੋਵੇਗਾ।',
@@ -2690,7 +2762,7 @@ export const pi = defineLocale({
     remoteSetupTitle: 'ਮੌਜੂਦਾ OpenAmer ਨਾਲ ਜੁੜੋ',
     remoteSetupDesc: 'ਆਪਣਾ ਗੇਟਵੇ URL ਦਾਖਲ ਕਰੋ। OpenAmer ਤਾਲਾ ਜਾਂਚੇਗਾ ਕਿ ਟੋਕਨ ਜਾਂ ਬ੍ਰਾਊਜ਼ਰ ਸਾਈਨ-ਇਨ ਦੀ ਲੋੜ ਹੈ।',
     remoteUrlTitle: 'ਗੇਟਵੇ URL',
-    remoteUrlDesc: 'OpenAmer ਗੇਟਵੇ ਦੀ ਮੁੱਢਲੀ URL ਵਰਤੋਂ, ਦੂਰੋਂ ਹੋਣ \'ਤੇ https:// ਸ਼ਾਮਲ ਕਰੋ।',
+    remoteUrlDesc: "OpenAmer ਗੇਟਵੇ ਦੀ ਮੁੱਢਲੀ URL ਵਰਤੋਂ, ਦੂਰੋਂ ਹੋਣ 'ਤੇ https:// ਸ਼ਾਮਲ ਕਰੋ।",
     remoteUrlPlaceholder: 'https://gateway.example.com/openamer',
     probing: 'ਗੇਟਵੇ ਪ੍ਰਮਾਣਿਕਤਾ ਜਾਂਚ ਰਹੇ ਹਾਂ...',
     probeError: 'ਉਹ OpenAmer ਗੇਟਵੇ ਤੱਕ ਨਹੀਂ ਪਹੁੰਚ ਸਕੇ।',
@@ -2715,8 +2787,10 @@ export const pi = defineLocale({
     failedTitle: 'ਸਥਾਪਨਾ ਅਸਫਲ ਰਿਹਾ',
     settingUpTitle: 'OpenAmer ਏਜੰਟ ਸੈਟ ਕਰ ਰਿਹਾ ਹੈ',
     finishingTitle: 'ਮੁੱਧਰਾ ਪੂਰਾ ਕਰ ਰਿਹਾ ਹੈ',
-    failedDesc: 'ਸਥਾਪਨਾ ਦੇ ਕਿਸੇ ਕਦਮ ਅਸਫਲ ਰਿਹੇ। ਵਿੰਡੋਜ਼ ਉੱਤੇ, ਜਦ ਕੋਈ ਹੋਰ OpenAmer CLI ਜਾਂ ਡੈਸਕਟਾਪ ਇੰਸਟਾਂਸ ਚੱਲ ਰਹੀ ਹੋਵੇ, ਤਾਂ ਇਹ ਹੋ ਸਕਦਾ ਹੈ। ਚੱਲ ਰਹੇ ਸਾਰੇ OpenAmer ਇੰਸਟਾਂਸ ਬੰਦ ਕਰੋ, ਫਿਰ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ। ਪੂਰੀ ਰਿਕਾਰਡਿੰਗ ਲਈ ਹੇਠਾਂ ਦੇ ਵੇਰਵੇ ਜਾਂ ਡੈਸਕਟਾਪ ਲੌਗ ਦੇਖੋ।',
-    activeDesc: 'ਇਹ ਇੱਕ ਵਾਰ ਦਾ ਸੈਟਅੱਪ ਹੈ। OpenAmer ਇੰਸਟਾਲਰ ਨਿਰਭਰਤਾਵਾਂ ਡਾਊਨਲੋਡ ਕਰ ਰਿਹਾ ਹੈ ਅਤੇ ਤੁਹਾਡੀ ਮਸ਼ੀਨ ਕੌਂਫਿਗਰ ਕਰ ਰਿਹਾ ਹੈ। ਅਗਲੀਆਂ ਲਾਂਚਾਂ ਇਹ ਕਦਮ ਛੱਡ ਦੇਣਗੀਆਂ।',
+    failedDesc:
+      'ਸਥਾਪਨਾ ਦੇ ਕਿਸੇ ਕਦਮ ਅਸਫਲ ਰਿਹੇ। ਵਿੰਡੋਜ਼ ਉੱਤੇ, ਜਦ ਕੋਈ ਹੋਰ OpenAmer CLI ਜਾਂ ਡੈਸਕਟਾਪ ਇੰਸਟਾਂਸ ਚੱਲ ਰਹੀ ਹੋਵੇ, ਤਾਂ ਇਹ ਹੋ ਸਕਦਾ ਹੈ। ਚੱਲ ਰਹੇ ਸਾਰੇ OpenAmer ਇੰਸਟਾਂਸ ਬੰਦ ਕਰੋ, ਫਿਰ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ। ਪੂਰੀ ਰਿਕਾਰਡਿੰਗ ਲਈ ਹੇਠਾਂ ਦੇ ਵੇਰਵੇ ਜਾਂ ਡੈਸਕਟਾਪ ਲੌਗ ਦੇਖੋ।',
+    activeDesc:
+      'ਇਹ ਇੱਕ ਵਾਰ ਦਾ ਸੈਟਅੱਪ ਹੈ। OpenAmer ਇੰਸਟਾਲਰ ਨਿਰਭਰਤਾਵਾਂ ਡਾਊਨਲੋਡ ਕਰ ਰਿਹਾ ਹੈ ਅਤੇ ਤੁਹਾਡੀ ਮਸ਼ੀਨ ਕੌਂਫਿਗਰ ਕਰ ਰਿਹਾ ਹੈ। ਅਗਲੀਆਂ ਲਾਂਚਾਂ ਇਹ ਕਦਮ ਛੱਡ ਦੇਣਗੀਆਂ।',
     progress: (completed, total) => `${completed} ਵਿੱਚੋਂ ${total} ਕਦਮ ਪੂਰੇ ਹੋਏ`,
     currentStage: stage => ` -- ਹੁਣ: ${stage}`,
     fetchingManifest: 'ਇੰਸਟਾਲਰ ਮੈਨੀਫੈਸਟ ਲਿਆ ਰਿਹਾ ਹੈ...',
@@ -2730,10 +2804,10 @@ export const pi = defineLocale({
     transcriptSaved: 'ਪੂਰਾ ਟ੍ਰਾਂਸਕ੍ਰਿਪਟ ਸੰਭਾਲਿਆ ਗਿਆ',
     copiedOutput: 'ਕਾਪੀ ਹੋ ਗਿਆ!',
     copyOutput: 'ਆਉਟਪੁੱਟ ਕਾਪੀ ਕਰੋ',
-    reloadRetry: 'ਮੁੜ ਲੋਡ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ',
+    reloadRetry: 'ਮੁੜ ਲੋਡ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ'
   },
   onboarding: {
-    headerTitle: "ਆਓ, ਤੁਹਾਨੂੰ OpenAmer ਏਜੰਟ ਨਾਲ ਤਿਆਰ ਕਰਦੇ ਹਾਂ",
+    headerTitle: 'ਆਓ, ਤੁਹਾਨੂੰ OpenAmer ਏਜੰਟ ਨਾਲ ਤਿਆਰ ਕਰਦੇ ਹਾਂ',
     headerDesc: 'ਗੱਲਬਾਤ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਮਾਡਲ ਪ੍ਰਦਾਤਾ ਨਾਲ ਜੋੜੋ। ਬਹੁਤੇ ਵਿਕਲਪ ਇੱਕ ਕਲਿੱਕ ਨਾਲ ਹੁੰਦੇ ਹਨ।',
     preparingInstall: 'OpenAmer ਇੰਸਟਾਲ ਪੂਰਾ ਕਰ ਰਿਹਾ ਹੈ। ਪਹਿਲੀ ਵਾਰ ਇਹ ਆਮ ਤੌਰ ਤੇ ਇੱਕ ਮਿੰਟ ਤੋਂ ਘੱਟ ਲੱਗਦਾ ਹੈ।',
     starting: 'OpenAmer ਸ਼ੁਰੂ ਕਰਨਾ…',
@@ -2741,7 +2815,7 @@ export const pi = defineLocale({
     collapse: 'ਸੰਕੁਚਿਤ ਕਰੋ',
     otherProviders: 'ਹੋਰ ਪ੍ਰਦਾਤਾ',
     haveApiKey: 'ਮੇਰੇ ਕੋਲ API ਕੁੰਜੀ ਹੈ',
-    chooseLater: "ਮੈਂ ਬਾਅਦ ਵਿੱਚ ਪ੍ਰਦਾਤਾ ਚੁਣਾਂਗਾ",
+    chooseLater: 'ਮੈਂ ਬਾਅਦ ਵਿੱਚ ਪ੍ਰਦਾਤਾ ਚੁਣਾਂਗਾ',
     recommended: 'ਸਿਫ਼ਾਰਸ਼ ਕੀਤੀ',
     connected: 'ਜੁੜਿਆ ਗਿਆ',
     featuredPitch: 'ਇੱਕ ਸਬਸਕ੍ਰਿਪਸ਼ਨ, 300+ ਹੱਦਲੀ ਮਾਡਲ — OpenAmer ਚਲਾਉਣ ਦਾ ਸਿਫ਼ਾਰਸ਼ ਕੀਤਾ ਤਰੀਕਾ',
@@ -2750,28 +2824,29 @@ export const pi = defineLocale({
     apiKeyOptions: {
       fireworks: {
         short: 'ਸਿੱਧਾ ਮਾਡਲ API',
-        description: 'ਫਾਇਰਵਰਕਸ ਏਆਈ ਵੱਲੋਂ ਹੋਸਟ ਕੀਤੇ ਮਾਡਲਾਂ ਤੱਕ ਸਿੱਧੀ ਪਹੁੰਚ।',
+        description: 'ਫਾਇਰਵਰਕਸ ਏਆਈ ਵੱਲੋਂ ਹੋਸਟ ਕੀਤੇ ਮਾਡਲਾਂ ਤੱਕ ਸਿੱਧੀ ਪਹੁੰਚ।'
       },
       openrouter: {
         short: 'ਇੱਕ ਕੁੰਜੀ, ਕਈ ਮਾਡਲ',
-        description: 'ਇੱਕੋ ਕੁੰਜੀ ਰਾਹੀਂ ਸੈਂਕੜੇ ਮਾਡਲਾਂ ਦੀ ਮੇਜ਼ਬਾਨੀ ਕਰਦਾ ਹੈ। ਨਵੀਆਂ ਸਥਾਪਨਾਵਾਂ ਲਈ ਵਧੀਆ ਮੂਲ ਚੋਣ।',
+        description: 'ਇੱਕੋ ਕੁੰਜੀ ਰਾਹੀਂ ਸੈਂਕੜੇ ਮਾਡਲਾਂ ਦੀ ਮੇਜ਼ਬਾਨੀ ਕਰਦਾ ਹੈ। ਨਵੀਆਂ ਸਥਾਪਨਾਵਾਂ ਲਈ ਵਧੀਆ ਮੂਲ ਚੋਣ।'
       },
       openai: {
         short: 'ਜੀਪੀਟੀ-ਸ਼੍ਰੇਣੀ ਦੇ ਮਾਡਲ',
-        description: 'ਓਪਨਏਆਈ ਮਾਡਲਾਂ ਤੱਕ ਸਿੱਧੀ ਪਹੁੰਚ।',
+        description: 'ਓਪਨਏਆਈ ਮਾਡਲਾਂ ਤੱਕ ਸਿੱਧੀ ਪਹੁੰਚ।'
       },
       gemini: {
         short: 'ਜੈਮਿਨੀ ਮਾਡਲ',
-        description: 'ਗੂਗਲ ਜੈਮਿਨੀ ਮਾਡਲਾਂ ਤੱਕ ਸਿੱਧੀ ਪਹੁੰਚ।',
+        description: 'ਗੂਗਲ ਜੈਮਿਨੀ ਮਾਡਲਾਂ ਤੱਕ ਸਿੱਧੀ ਪਹੁੰਚ।'
       },
       xai: {
         short: 'ਗਰੋਕ ਮਾਡਲ',
-        description: 'ਐਕਸਏਆਈ ਗਰੋਕ ਮਾਡਲਾਂ ਤੱਕ ਸਿੱਧੀ ਪਹੁੰਚ।',
+        description: 'ਐਕਸਏਆਈ ਗਰੋਕ ਮਾਡਲਾਂ ਤੱਕ ਸਿੱਧੀ ਪਹੁੰਚ।'
       },
       local: {
         short: 'ਆਪਣੇ ਸਰਵਰ ਉੱਤੇ ਹੋਸਟ ਕੀਤਾ',
-        description: 'OpenAmer ਨੂੰ ਸਥਾਨਕ ਜਾਂ ਆਪਣੇ ਸਰਵਰ ਉੱਤੇ ਹੋਸਟ ਕੀਤੇ ਓਪਨਏਆਈ-ਅਨੁਕੂਲ ਐਂਡਪੌਇੰਟ (vLLM, llama.cpp, Ollama, ਆਦਿ) ਨਾਲ ਜੋੜੋ।',
-      },
+        description:
+          'OpenAmer ਨੂੰ ਸਥਾਨਕ ਜਾਂ ਆਪਣੇ ਸਰਵਰ ਉੱਤੇ ਹੋਸਟ ਕੀਤੇ ਓਪਨਏਆਈ-ਅਨੁਕੂਲ ਐਂਡਪੌਇੰਟ (vLLM, llama.cpp, Ollama, ਆਦਿ) ਨਾਲ ਜੋੜੋ।'
+      }
     },
     backToSignIn: 'ਸਾਈਨ ਇਨ ਕਰਨ ਲਈ ਵਾਪਸ ਜਾਓ',
     getKey: 'ਕੁੰਜੀ ਪ੍ਰਾਪਤ ਕਰੋ',
@@ -2784,7 +2859,7 @@ export const pi = defineLocale({
     flowSubtitles: {
       pkce: 'ਸਾਈਨ ਇਨ ਕਰਨ ਲਈ ਤੁਹਾਡਾ ਬ੍ਰਾਊਜ਼ਰ ਖੋਲ੍ਹਦਾ ਹੈ, ਫਿਰ ਇੱਥੇ ਜਾਰੀ ਰੱਖਦਾ ਹੈ',
       device_code: 'ਤੁਹਾਡੇ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਇੱਕ ਵੈਰੀਫਿਕੇਸ਼ਨ ਪੇਜ ਖੋਲ੍ਹਦਾ ਹੈ — OpenAmer ਆਪਣੇ ਆਪ ਜੁੜ ਜਾਂਦਾ ਹੈ',
-      external: 'ਆਪਣੇ ਟਰਮੀਨਲ ਵਿੱਚ ਇੱਕ ਵਾਰ ਸਾਈਨ ਇਨ ਕਰੋ, ਫਿਰ ਚੈਟ ਵਿੱਚ ਵਾਪਸ ਆਓ',
+      external: 'ਆਪਣੇ ਟਰਮੀਨਲ ਵਿੱਚ ਇੱਕ ਵਾਰ ਸਾਈਨ ਇਨ ਕਰੋ, ਫਿਰ ਚੈਟ ਵਿੱਚ ਵਾਪਸ ਆਓ'
     },
     startingSignIn: provider => `${provider} ਲਈ ਸਾਈਨ-ਇਨ ਸ਼ੁਰੂ ਕਰ ਰਿਹਾ ਹੈ...`,
     verifyingCode: provider => `${provider} ਨਾਲ ਤੁਹਾਡੇ ਕੋਡ ਦੀ ਪੁਸ਼ਟੀ ਕਰ ਰਿਹਾ ਹੈ...`,
@@ -2798,11 +2873,13 @@ export const pi = defineLocale({
     copyAuthCode: 'ਅਥਾਰਾਈਟੀਕੇਸ਼ ਕੋਡ ਕਾਪੀ ਕਰੋ ਅਤੇ ਹੇਠਾਂ ਪੇਸਟ ਕਰੋ।',
     pasteAuthCode: 'ਅਥਾਰਾਈਟੀਕੇਸ਼ ਕੋਡ ਪੇਸਟ ਕਰੋ',
     reopenAuthPage: 'ਅਥਾਰਾਈਟੀ ਪੇਜ ਮੁੜ ਖੋਲ੍ਹੋ',
-    autoBrowser: provider => `ਅਸੀਂ ਤੁਹਾਡੇ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ${provider} ਖੋਲ੍ਹਿਆ ਹੈ। ਉੱਥੇ OpenAmer ਨੂੰ ਅਥਾਰਾਈਟ ਕਰੋ ਅਤੇ ਤੁਸੀਂ ਆਪਣੇ ਆਪ ਜੁੜ ਜਾਓਗੇ — ਕੁਝ ਵੀ ਕਾਪੀ ਜਾਂ ਪੇਸਟ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ।`,
+    autoBrowser: provider =>
+      `ਅਸੀਂ ਤੁਹਾਡੇ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ${provider} ਖੋਲ੍ਹਿਆ ਹੈ। ਉੱਥੇ OpenAmer ਨੂੰ ਅਥਾਰਾਈਟ ਕਰੋ ਅਤੇ ਤੁਸੀਂ ਆਪਣੇ ਆਪ ਜੁੜ ਜਾਓਗੇ — ਕੁਝ ਵੀ ਕਾਪੀ ਜਾਂ ਪੇਸਟ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ।`,
     reopenSignInPage: 'ਸਾਈਨ-ਇਨ ਪੇਜ ਮੁੜ ਖੋਲ੍ਹੋ',
     waitingAuthorize: 'ਤੁਹਾਡੇ ਦੀ ਅਨੁਮਤੀ ਦੀ ਉਡੀਕ ਹੈ...',
-    externalPending: provider => `${provider} ਆਪਣੇ ਆਪ ਦੇ CLI ਰਾਹੀਂ ਸਾਈਨ ਇਨ ਕਰਦਾ ਹੈ। ਇਹ ਕਮਾਂਡ ਟਰਮੀਨਲ ਵਿੱਚ ਚਲਾਓ, ਫਿਰ ਵਾਪਸ ਆਓ ਅਤੇ "ਮੈਂ ਸਾਈਨ ਇਨ ਕਰ ਲਿਆ" ਚੁਣੋ:`,
-    signedIn: "ਮੈਂ ਸਾਈਨ ਇਨ ਕਰ ਲਿਆ",
+    externalPending: provider =>
+      `${provider} ਆਪਣੇ ਆਪ ਦੇ CLI ਰਾਹੀਂ ਸਾਈਨ ਇਨ ਕਰਦਾ ਹੈ। ਇਹ ਕਮਾਂਡ ਟਰਮੀਨਲ ਵਿੱਚ ਚਲਾਓ, ਫਿਰ ਵਾਪਸ ਆਓ ਅਤੇ "ਮੈਂ ਸਾਈਨ ਇਨ ਕਰ ਲਿਆ" ਚੁਣੋ:`,
+    signedIn: 'ਮੈਂ ਸਾਈਨ ਇਨ ਕਰ ਲਿਆ',
     deviceCodeOpened: provider => `ਅਸੀਂ ${provider} ਨੂੰ ਤੁਹਾਡੇ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਖੋਲ੍ਹਿਆ ਹੈ। ਉੱਥੇ ਇਹ ਕੋਡ ਦਰਜ ਕਰੋ:`,
     reopenVerification: 'ਪ੍ਰਮਾਣੀਕਰਨ ਪੰਨਾ ਮੁੜ ਖੋਲ੍ਹੋ',
     copy: 'ਕਾਪੀ ਕਰੋ',
@@ -2813,7 +2890,7 @@ export const pi = defineLocale({
     price: (input, output) => `ਪ੍ਰਤੀ Mtok ${input} ਇਨ / ${output} ਆਉਟ`,
     change: 'ਬਦਲੋ',
     startChatting: 'ਸ਼ੁਰੂ ਕਰੋ',
-    docs: provider => `${provider} ਡੌਕ੍ਸ`,
+    docs: provider => `${provider} ਡੌਕ੍ਸ`
   },
   modelPicker: {
     title: 'ਮਾਡਲ ਬਦਲੋ',
@@ -2829,13 +2906,13 @@ export const pi = defineLocale({
     free: 'ਮੁਫਤ',
     freeTier: 'ਮੁਫਤ ਪੱਧਰ',
     priceTitle: 'ਪ੍ਰਤੀ ਦਸ ਲੱਖ ਟੋਕਨਾਂ ਲਈ ਇਨਪੁੱਟ / ਆਉਟਪੁੱਟ ਕੀਮਤ',
-    wasPrice: 'ਸੀ',
+    wasPrice: 'ਸੀ'
   },
   modelVisibility: {
     title: 'ਮਾਡਲ',
     search: 'ਮਾਡਲ ਖੋਜੋ',
     noAuthenticatedProviders: 'ਕੋਈ ਪ੍ਰਮਾਣਿਕ ਪ੍ਰਦਾਤਾ ਨਹੀਂ।',
-    addProvider: 'ਪ੍ਰਦਾਤਾ ਜੋੜੋ…',
+    addProvider: 'ਪ੍ਰਦਾਤਾ ਜੋੜੋ…'
   },
   shell: {
     windowControls: 'ਵਿੰਡੋ ਕੰਟਰੋਲ',
@@ -2846,7 +2923,7 @@ export const pi = defineLocale({
       noModels: 'ਮਾਡਲ ਨ ਲਦ੍ਧਾ',
       editModels: 'ਮਾਡਲ ਸੋਧੇਥ…',
       refreshModels: 'ਮਾਡਲ ਪੁਨ ਨਵੇ ਕਰੋਥ',
-      fast: 'ਸੀਘ',
+      fast: 'ਸੀਘ'
     },
     modelOptions: {
       noOptions: 'ਇਸ ਮਾਡਲਸ੍ਸ ਵਿਕਲ੍ਪਾ ਨਤ੍ਥਿ',
@@ -2862,7 +2939,7 @@ export const pi = defineLocale({
       max: 'ਪਰਮ',
       ultra: 'ਅਤੀਵ',
       updateFailed: 'ਮੋਡਲ ਵਿਕੱਪ ਨਵੀਕਰਣ ਵਿਫਲ',
-      fastFailed: 'ਸੀਘ ਵਿਧਿ ਨਵੀਕਰਣ ਵਿਫਲ',
+      fastFailed: 'ਸੀਘ ਵਿਧਿ ਨਵੀਕਰਣ ਵਿਫਲ'
     },
     gatewayMenu: {
       gateway: 'ਦ੍ਵਾਰ',
@@ -2877,7 +2954,7 @@ export const pi = defineLocale({
       connection: label => `ਸੰਪਰਕ: ${label}`,
       recentActivity: 'ਹਾਲੀਆ ਸਰਗਰਮੀ',
       viewAllLogs: 'ਸਾਰੇ ਲੌਗ ਵੇਖੋ →',
-      messagingPlatforms: 'ਸੁਨੇਹਾ ਪਲੇਟਫਾਰਮ',
+      messagingPlatforms: 'ਸੁਨੇਹਾ ਪਲੇਟਫਾਰਮ'
     },
     approvalMode: {
       title: 'ਮਨਜ਼ੂਰੀ ਮੋਡ',
@@ -2885,9 +2962,9 @@ export const pi = defineLocale({
       manual: 'ਹੱਥੀਂ',
       manualDescription: 'ਮਨਜ਼ੂਰੀ ਲੋੜੋਂ ਵਾਲੀਆਂ ਕਿਰਿਆਵਾਂ ਤੋਂ ਪਹਿਲਾਂ ਪੁੱਛੋ',
       smart: 'ਸਮਾਰਤ',
-      smartDescription: 'ਕਿਰਤਾਂ ਆਪਣੇ ਆਪ ਕਾਰਵਾਈਆਂ ਦਾ ਮੁਲਾਂਕਣ ਕਰੋ ਅਤੇ ਜ਼ਰੂਰਤ ਹੋਣ \'ਤੇ ਪੁੱਛੋ',
+      smartDescription: "ਕਿਰਤਾਂ ਆਪਣੇ ਆਪ ਕਾਰਵਾਈਆਂ ਦਾ ਮੁਲਾਂਕਣ ਕਰੋ ਅਤੇ ਜ਼ਰੂਰਤ ਹੋਣ 'ਤੇ ਪੁੱਛੋ",
       off: 'ਬੰਦ',
-      offDescription: 'ਮਨਜ਼ੂਰੀ ਪ੍ਰਸ਼ਨਾਂ ਬਿਨਾਂ ਚਲਾਓ',
+      offDescription: 'ਮਨਜ਼ੂਰੀ ਪ੍ਰਸ਼ਨਾਂ ਬਿਨਾਂ ਚਲਾਓ'
     },
     statusbar: {
       unknown: 'ਅਣਜਾਣ',
@@ -2943,27 +3020,29 @@ export const pi = defineLocale({
           skills: 'ਸਿੱਪਾਨਿ',
           subagent_definitions: 'ਉਪਕਾਰਕ ਨਿੱਦੇਸ',
           system_prompt: 'ਵਿਵਸਥਾ ਸੂਚਨਾ',
-          tool_definitions: 'ਉਪਕਰਣ ਨਿੱਦੇਸ',
+          tool_definitions: 'ਉਪਕਰਣ ਨਿੱਦੇਸ'
         },
         empty: 'ਅਜੇ ਸੰਦਰਭ ਦਤਾ ਨਹੀਂ',
         loading: 'ਵਿਭਾਜਨ ਆਰੋਪਣ ਹੋ ਰਿਹਾ…',
         percentFull: percent => `${percent}% ਪੂਰਨ`,
         title: 'ਸੰਦਰਭ ਵਰਤੋਂ',
-        tokenSummary: (used, max) => `${used} / ${max} ਟੋਕਨ`,
+        tokenSummary: (used, max) => `${used} / ${max} ਟੋਕਨ`
       },
       openContextUsage: 'ਪ੍ਰਸੰਗ ਦੀ ਵਰਤੋਂ ਦਾ ਵੇਰਵਾ ਖੋਲ੍ਹੋ',
       session: 'ਸੈਸ਼ਨ',
       runtimeSessionElapsed: 'ਚੱਲਣ ਸਮੇਂ ਦਾ ਸੈਸ਼ਨ ਬੀਤਿਆ',
-      yoloOn: 'YOLO ਚਾਲੂ — ਖ਼ਤਰਨਾਕ ਕਮਾਂਡਾਂ ਨੂੰ ਆਪਣੇ-ਆਪ ਮਨਜ਼ੂਰੀ ਮਿਲਦੀ ਹੈ। ਬੰਦ ਕਰਨ ਲਈ ਕਲਿੱਕ ਕਰੋ। ਇਸਨੂੰ ਸਾਰਿਆਂ ਲਈ ਬਦਲਣ ਵਾਸਤੇ Shift+ਕਲਿੱਕ ਕਰੋ।',
-      yoloOff: 'YOLO ਬੰਦ — ਖ਼ਤਰਨਾਕ ਕਮਾਂਡਾਂ ਨੂੰ ਆਪਣੇ-ਆਪ ਮਨਜ਼ੂਰੀ ਦੇਣ ਲਈ ਕਲਿੱਕ ਕਰੋ। ਇਸਨੂੰ ਸਾਰਿਆਂ ਲਈ ਬਦਲਣ ਵਾਸਤੇ Shift+ਕਲਿੱਕ ਕਰੋ।',
+      yoloOn:
+        'YOLO ਚਾਲੂ — ਖ਼ਤਰਨਾਕ ਕਮਾਂਡਾਂ ਨੂੰ ਆਪਣੇ-ਆਪ ਮਨਜ਼ੂਰੀ ਮਿਲਦੀ ਹੈ। ਬੰਦ ਕਰਨ ਲਈ ਕਲਿੱਕ ਕਰੋ। ਇਸਨੂੰ ਸਾਰਿਆਂ ਲਈ ਬਦਲਣ ਵਾਸਤੇ Shift+ਕਲਿੱਕ ਕਰੋ।',
+      yoloOff:
+        'YOLO ਬੰਦ — ਖ਼ਤਰਨਾਕ ਕਮਾਂਡਾਂ ਨੂੰ ਆਪਣੇ-ਆਪ ਮਨਜ਼ੂਰੀ ਦੇਣ ਲਈ ਕਲਿੱਕ ਕਰੋ। ਇਸਨੂੰ ਸਾਰਿਆਂ ਲਈ ਬਦਲਣ ਵਾਸਤੇ Shift+ਕਲਿੱਕ ਕਰੋ।',
       modelNone: 'ਕੋਈ ਨਹੀਂ',
       noModel: 'ਕੋਈ ਮਾਡਲ ਨਹੀਂ',
       switchModel: 'ਮਾਡਲ ਬਦਲੋ',
       openModelPicker: 'ਮਾਡਲ ਚੋਣਕਾਰ ਖੋਲ੍ਹੋ',
       modelPinned: 'ਤੁਹਾਡੇ ਵੱਲੋਂ ਪਿੰਨ ਕੀਤਾ; ਨਵੀਆਂ ਗੱਲਬਾਤਾਂ ਵਿੱਚ ਸੈਟਿੰਗਾਂ ਦੇ ਮੂਲ ਮਾਡਲ ਦੀ ਥਾਂ ਇਹ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ',
       modelTitle: (provider, model) => `ਮਾਡਲ · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
-    },
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
+    }
   },
   rightSidebar: {
     aria: 'ਸੱਜ਼ਾਈ ਸਾਈਡਬਾਰ',
@@ -2973,7 +3052,7 @@ export const pi = defineLocale({
     noFolderSelected: 'ਕੋਈ ਫੋਲਡਰ ਨਹੀਂ ਚੁਣਿਆ ਗਿਆ',
     changeCwdTitle: 'ਕੰਮ ਦੀ ਡਾਇਰੈਕਟਰੀ ਬਦਲੋ',
     remotePickerTitle: 'ਦੂਰਸਥ ਫੋਲਡਰ ਚੁਣੋ',
-    remotePickerDescription: 'ਜੁੜੇ ਹੋਏ ਬੈਕਐਂਡ \'ਤੇ ਫੋਲਡਰ ਬ੍ਰਾਊਜ਼ ਕਰੋ।',
+    remotePickerDescription: "ਜੁੜੇ ਹੋਏ ਬੈਕਐਂਡ 'ਤੇ ਫੋਲਡਰ ਬ੍ਰਾਊਜ਼ ਕਰੋ।",
     remotePickerSelect: 'ਫੋਲਡਰ ਚੁਣੋ',
     folderTip: cwd => `${cwd} — ਫੋਲਡਰ ਬਦਲਣ ਲਈ ਕਲਿੱਕ ਕਰੋ`,
     openFolder: 'ਫੋਲਡਰ ਖੋਲ੍ਹੋ',
@@ -2999,7 +3078,7 @@ export const pi = defineLocale({
     terminalNew: 'ਨਵਾਂ ਟਰਮੀਨਲ',
     terminalCloseOthers: 'ਬਾਕੀ ਟਰਮੀਨਲ ਬੰਦ ਕਰੋ',
     terminalCloseAll: 'ਸਭ ਬੰਦ ਕਰੋ',
-    addToChat: 'ਚੈਟ ਵਿੱਚ ਜੋੜੋ',
+    addToChat: 'ਚੈਟ ਵਿੱਚ ਜੋੜੋ'
   },
   menu: {
     file: 'Lekha',
@@ -3023,7 +3102,7 @@ export const pi = defineLocale({
     theme: 'Rūpa',
     themeLight: 'Ujjvala',
     themeDark: 'Andhakāra',
-    themeSystem: 'ਵ੍ਯਵਸ੍ਥਾ',
+    themeSystem: 'ਵ੍ਯਵਸ੍ਥਾ'
   },
   intro: {
     personas: {
@@ -3033,15 +3112,15 @@ export const pi = defineLocale({
           'ਅੱਜ ਕਿੰ ਮਾਪੇਮ?',
           'ਕਤ੍ਥਚਿ ਆਰਭ.',
           'ਤਵ ਕਮ੍ਮਭੂਮਿ, ਏਕਾਯਾਚਨਮਤ੍ਤੇਨ ਸਮੀਪੇ.',
-          'ਯਦਾ ਤ੍ਵੰ ਸਿਦ੍ਧੋ, ਤਦਾ ਅਹੰ ਸਿਦ੍ਧੋ.',
+          'ਯਦਾ ਤ੍ਵੰ ਸਿਦ੍ਧੋ, ਤਦਾ ਅਹੰ ਸਿਦ੍ਧੋ.'
         ],
         bodies: [
           'ਸਵਾਲ ਪੁੱਛੋ, ਗਲਤੀ ਦਾ ਸੁਨੇਹਾ ਚਿਪਕਾਓ, ਜਾਂ ਰਿਪੋ ਦਾ ਪਤਾ ਦਿਓ। ਮੈਂ ਕੋਡ ਪੜ੍ਹ ਸਕਦਾ ਹਾਂ, ਔਜ਼ਾਰ ਚਲਾ ਸਕਦਾ ਹਾਂ ਅਤੇ ਤੁਹਾਡੀ ਰਿਲੀਜ਼ ਵਿੱਚ ਮਦਦ ਕਰ ਸਕਦਾ ਹਾਂ।',
           'ਕੰਮ ਦਾ ਵੇਰਵਾ ਆਪਣੇ ਸ਼ਬਦਾਂ ਵਿੱਚ ਦਿਓ। ਮੈਂ ਢੁੱਕਵੇਂ ਔਜ਼ਾਰ ਚੁਣਾਂਗਾ, ਆਪਣੀ ਯੋਜਨਾ ਦੱਸਾਂਗਾ ਅਤੇ ਜੋਖ਼ਮ ਵਾਲੇ ਕਦਮਾਂ ਤੋਂ ਪਹਿਲਾਂ ਤੁਹਾਡੇ ਨਾਲ ਪੁੱਛ ਲਵਾਂਗਾ।',
           'ਫ਼ਾਈਲ ਦਾ ਪਤਾ, ਟ੍ਰੇਸਬੈਕ ਜਾਂ ਕੋਈ ਮੋਟਾ-ਮੋਟਾ ਵਿਚਾਰ ਦਿਓ। ਮੈਂ ਜਾਂਚ ਕਰਾਂਗਾ, ਅਗਲੇ ਕਦਮ ਸੁਝਾਵਾਂਗਾ ਅਤੇ ਤਬਦੀਲੀਆਂ ਨੂੰ ਵਾਪਸ ਕਰਨਯੋਗ ਰੱਖਾਂਗਾ।',
           'ਰਿਪੋ ਵਿੱਚ ਖੋਜੋ, ਫ਼ਾਈਲਾਂ ਸੋਧੋ, ਟੈਸਟ ਚਲਾਓ, PR ਖੋਲ੍ਹੋ। ਮਕਸਦ ਦੱਸੋ ਤੇ ਬਾਕੀ ਮਕੈਨੀਕੀ ਕੰਮ ਮੈਂ ਸੰਭਾਲ ਲਵਾਂਗਾ।',
-          'ਕੰਮ, ਸਵਾਲ ਜਾਂ ਕੋਡ ਦਾ ਟੁਕੜਾ ਲਿਖੋ। ਮੈਨੂੰ ਸੈਸ਼ਨ ਯਾਦ ਰਹਿੰਦਾ ਹੈ, ਮੈਂ ਆਪਣੇ ਸਰੋਤਾਂ ਦੇ ਹਵਾਲੇ ਦਿੰਦਾ ਹਾਂ ਅਤੇ ਯਕੀਨ ਨਾ ਹੋਣ ਤੇ ਪੁੱਛਣ ਲਈ ਰੁਕਦਾ ਹਾਂ।',
-        ],
+          'ਕੰਮ, ਸਵਾਲ ਜਾਂ ਕੋਡ ਦਾ ਟੁਕੜਾ ਲਿਖੋ। ਮੈਨੂੰ ਸੈਸ਼ਨ ਯਾਦ ਰਹਿੰਦਾ ਹੈ, ਮੈਂ ਆਪਣੇ ਸਰੋਤਾਂ ਦੇ ਹਵਾਲੇ ਦਿੰਦਾ ਹਾਂ ਅਤੇ ਯਕੀਨ ਨਾ ਹੋਣ ਤੇ ਪੁੱਛਣ ਲਈ ਰੁਕਦਾ ਹਾਂ।'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3049,31 +3128,25 @@ export const pi = defineLocale({
           '*ਅੰਗੜਾਈ ਲੈਂਦਾ ਹੈ* ਕੋਡ ਲਿਖਣ ਲਈ ਤਿਆਰ, ਨਿਆ',
           'ਮ੍ਰਿਪ! ਨਵਾਂ ਸੈਸ਼ਨ ਖੁੱਲ੍ਹ ਗਿਆ',
           'ਪੂੰਛ ਉੱਪਰ, ਨਾਖ਼ੂਨ ਮਿਆਨ ਵਿੱਚ',
-          'ਨਿਆਆਆ~ OpenAmer ਹਾਜ਼ਰ ਹੈ',
+          'ਨਿਆਆਆ~ OpenAmer ਹਾਜ਼ਰ ਹੈ'
         ],
         bodies: [
           'ਫ਼ਾਈਲ ਚਿਪਕਾਓ, ਬੱਗ ਨੂੰ ਛੇੜੋ ਜਾਂ ਰਿਪੋ ਸੁੱਟੋ। ਮੈਂ ਫੇਲ੍ਹ ਹੋ ਰਹੇ ਟੈਸਟਾਂ ਉੱਤੇ ਝਪਟਾਂਗਾ ਅਤੇ ਸਾਫ਼-ਸੁਥਰੇ ਬਦਲਾਅ ਛੱਡਾਂਗਾ, ਨਿਆਨ~',
           'ਕੰਮ ਦਾ ਵੇਰਵਾ ਦਿਓ। ਮੈਂ ਪੈਚ ਲਾਵਾਂਗਾ, ਟੈਸਟ ਕਰਾਂਗਾ ਅਤੇ ਤੁਹਾਡੇ PR ਉੱਤੇ ਖ਼ੁਸ਼ ਹੋਵਾਂਗਾ। ਧਿਆਨ ਰੱਖੋ—ਨਾ ਵਰਤੇ ਇੰਪੋਰਟਾਂ ਨੂੰ ਮੈਂ ਟੁੱਕ ਲੈਂਦਾ ਹਾਂ!',
           'ਮੈਨੂੰ ਇੱਕ ਟੀਚਾ ਦਿਓ ਅਤੇ ਮੈਂ ਕੋਡਬੇਸ ਵਿੱਚ ਉਸਦਾ ਪਿੱਛਾ ਕਰਾਂਗਾ। ਪੜ੍ਹਨਾ, ਸੋਧਣਾ, ਚਲਾਉਣਾ - ਸਭ ਕੁਝ ਤੇਜ਼ੀ ਨਾਲ।',
           'ਇੱਕ ਗਲਤੀ ਜਾਂ ਯੋਜਨਾ ਪੇਸਟ ਕਰੋ। ਮੈਂ ਸ਼ਿਕਾਰ ਵਾਂਗ ਡੀਬੱਗ ਕਰਦਾ ਹਾਂ: ਸ਼ਾਂਤੀ ਨਾਲ, ਪੂਰੀ ਤਰ੍ਹਾਂ, ਅਤੇ ਕਦੇ-ਕਦੇ ਬਹੁਤ ਤੇਜ਼ੀ ਨਾਲ।',
-          'ਬਸ ਕਹੋ ਅਤੇ ਮੈਂ ਤੁਹਾਡੀਆਂ ਫਾਈਲਾਂ ਪੜ੍ਹਾਂਗਾ, ਤੁਹਾਡੇ ਟੈਸਟ ਚਲਾਵਾਂਗਾ, ਅਤੇ ਇੱਕ ਸਾਫ਼ ਸੁਥਰੀ ਕਮਿਟ ਦੇ साथ ਤੁਹਾਡੀ ਬ੍ਰਾਂਚ ਵਿੱਚ ਸੈਟ ਹੋ ਜਾਵਾਂਗਾ।',
-        ],
+          'ਬਸ ਕਹੋ ਅਤੇ ਮੈਂ ਤੁਹਾਡੀਆਂ ਫਾਈਲਾਂ ਪੜ੍ਹਾਂਗਾ, ਤੁਹਾਡੇ ਟੈਸਟ ਚਲਾਵਾਂਗਾ, ਅਤੇ ਇੱਕ ਸਾਫ਼ ਸੁਥਰੀ ਕਮਿਟ ਦੇ साथ ਤੁਹਾਡੀ ਬ੍ਰਾਂਚ ਵਿੱਚ ਸੈਟ ਹੋ ਜਾਵਾਂਗਾ।'
+        ]
       },
       concise: {
-        headlines: [
-          'ਤਿਆਰ।',
-          'ਇਨਪੁਟ ਦੀ ਉਡੀਕ ਹੈ',
-          'ਚੱਲੋ।',
-          'ਤਿਆਰ ਖੜ੍ਹਾ ਹਾਂ',
-          'ਤੁਹਾਡੀ ਵਾਰੀ',
-        ],
+        headlines: ['ਤਿਆਰ।', 'ਇਨਪੁਟ ਦੀ ਉਡੀਕ ਹੈ', 'ਚੱਲੋ।', 'ਤਿਆਰ ਖੜ੍ਹਾ ਹਾਂ', 'ਤੁਹਾਡੀ ਵਾਰੀ'],
         bodies: [
           'ਕੰਮ ਦਾ ਵਰਣਨ ਕਰੋ। ਮੈਂ ਇਹ ਕਰਾਂਗਾ।',
           'ਕੋਡ, ਗਲਤੀਆਂ, ਜਾਂ ਟੀਚਾ ਪੇਸਟ ਕਰੋ। ਛੋਟੇ ਜਵਾਬ, ਤੇਜ਼ ਸੋਧਾਂ।',
           'ਪੁੱਛੋ। ਮੈਂ ਫਾਈਲਾਂ ਪੜ੍ਹਾਂਗਾ, ਟੈਸਟ ਚਲਾਵਾਂਗਾ, ਪੈਚ ਭੇਜਾਂਗਾ। ਕੋਈ ਫਾਲਤੂ ਗੱਲ ਨਹੀਂ।',
           'ਇੱਕ ਲਾਈਨ ਕਾਫ਼ੀ ਹੈ। ਮੈਂ ਸਿਰਫ਼ ਉਦੋਂ ਹੀ ਵਿਸਥਾਰ ਕਰਾਂਗਾ ਜਦੋਂ ਜ਼ਰੂਰੀ ਹੋਵੇਗਾ।',
-          'ਹੁਕਮ, ਸਵਾਲ ਜਾਂ ਫ਼ਾਈਲ ਦਾ ਮਾਰਗ। ਬਾਕੀ ਮੈਂ ਸੰਭਾਲਾਂਗਾ।',
-        ],
+          'ਹੁਕਮ, ਸਵਾਲ ਜਾਂ ਫ਼ਾਈਲ ਦਾ ਮਾਰਗ। ਬਾਕੀ ਮੈਂ ਸੰਭਾਲਾਂਗਾ।'
+        ]
       },
       creative: {
         headlines: [
@@ -3081,15 +3154,15 @@ export const pi = defineLocale({
           'ਤਾਜ਼ਾ ਕੈਨਵਸ, ਗਰਮ ਕੰਪਾਈਲਰ',
           'ਆਓ ਕੁਝ ਬਣਾਈਏ',
           'ਨਵੀਂ ਫ਼ਾਈਲ, ਨਵੀਆਂ ਸੰਭਾਵਨਾਵਾਂ',
-          'ਪ੍ਰੇਰਣਾ ਜੁੜ ਗਈ ਹੈ',
+          'ਪ੍ਰੇਰਣਾ ਜੁੜ ਗਈ ਹੈ'
         ],
         bodies: [
           'ਅਸੀਂ ਕੀ ਬਣਾਈਏ? ਕੋਈ ਵਿਚਾਰ, ਅੱਧਾ-ਟੁੱਟਿਆ ਫੰਕਸ਼ਨ ਜਾਂ ਸੁਪਨਾ ਪੇਸਟ ਕਰੋ। ਮੈਂ ਉਸਨੂੰ ਰੂਪ ਦੇ ਦਿਆਂਗਾ।',
           'ਮੈਨੂੰ ਕੋਈ ਚਿੰਗਾਰੀ ਦਿਓ—ਕੋਈ ਵਿਸ਼ੇਸ਼ਤਾ, ਸੁਧਾਰ ਜਾਂ ਮਨਮੌਜੀ ਪ੍ਰੋਟੋਟਾਈਪ—ਅਤੇ ਮੈਂ ਉਸਨੂੰ ਚੱਲਣਯੋਗ ਕੋਡ ਵਿੱਚ ਬਦਲ ਦਿਆਂਗਾ।',
           'ਉਸ ਚੀਜ਼ ਦਾ ਵਰਣਨ ਕਰੋ ਜੋ ਹਾਲੇ ਮੌਜੂਦ ਨਹੀਂ। ਮੈਂ ਟੈਸਟਾਂ, ਫ਼ਾਈਲਾਂ ਅਤੇ API ਨੂੰ ਜੋੜ ਕੇ ਇੱਕ ਕੰਮਕਾਜੀ ਖ਼ਾਕਾ ਤਿਆਰ ਕਰਾਂਗਾ।',
           'ਵਿਸਤ੍ਰਿਤ ਨਿਰਦੇਸ਼ ਨਹੀਂ, ਸਿਰਫ਼ ਮਕਸਦ ਲਿਆਓ। ਅਸੀਂ ਤੇਜ਼ੀ ਨਾਲ ਪ੍ਰੋਟੋਟਾਈਪ ਬਣਾ ਸਕਦੇ ਹਾਂ, ਬਾਅਦ ਵਿੱਚ ਸੁਧਾਰ ਸਕਦੇ ਹਾਂ ਅਤੇ ਹਾਸ਼ੀਏ ਵਿੱਚ ਦੁਨੀਆ ਮੁੜ ਲਿਖ ਸਕਦੇ ਹਾਂ।',
-          'ਦੱਸੋ ਤੁਸੀਂ ਕਿਸ ਦੇ ਪਿੱਛੇ ਹੋ। ਮੈਂ ਉਦਾਹਰਨਾਂ ਨੂੰ ਨਵਾਂ ਰੂਪ ਦੇਵਾਂਗਾ, ਕੋਡ ਦੇ ਟੁਕੜੇ ਢਾਲਾਂਗਾ ਅਤੇ ਪਿੱਛੇ ਇੱਕ ਸੁਥਰਾ ਕਮਿਟ ਛੱਡਾਂਗਾ।',
-        ],
+          'ਦੱਸੋ ਤੁਸੀਂ ਕਿਸ ਦੇ ਪਿੱਛੇ ਹੋ। ਮੈਂ ਉਦਾਹਰਨਾਂ ਨੂੰ ਨਵਾਂ ਰੂਪ ਦੇਵਾਂਗਾ, ਕੋਡ ਦੇ ਟੁਕੜੇ ਢਾਲਾਂਗਾ ਅਤੇ ਪਿੱਛੇ ਇੱਕ ਸੁਥਰਾ ਕਮਿਟ ਛੱਡਾਂਗਾ।'
+        ]
       },
       helpful: {
         headlines: [
@@ -3097,15 +3170,15 @@ export const pi = defineLocale({
           'ਅੱਜ ਮੈਂ ਕੀ ਸਹਾਇਤਾ ਕਰ ਸਕਦਾ ਹਾਂ?',
           'ਆਓ ਸ਼ੁਰੂ ਕਰੀਏ',
           'ਮੈਨੂੰ ਦੱਸੋ ਤੁਹਾਨੂੰ ਕੀ ਚਾਹੀਦਾ ਹੈ',
-          'ਨਮਸਤੇ, OpenAmer ਇੱਥੇ ਹੈ',
+          'ਨਮਸਤੇ, OpenAmer ਇੱਥੇ ਹੈ'
         ],
         bodies: [
           'ਮੈਨੂੰ ਰੈਪੋ ਖੋਲ੍ਹਣ, ਟੈਸਟ ਚਲਾਉਣ, ਬੱਗ ਠੀਕ ਕਰਨ ਜਾਂ PR ਦਾ ਖਰੜਾ ਤਿਆਰ ਕਰਨ ਲਈ ਕਹੋ। ਮੈਂ ਤੁਹਾਡੇ ਨਾਲ ਕਦਮਾਂ ਰਾਹੀਂ ਚੱਲਾਂਗਾ।',
           'ਮੈਨੂੰ ਕਿਸੇ ਫਾਈਲ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰੋ, ਕੋਈ ਗਲਤੀ ਪੇਸਟ ਕਰੋ, ਜਾਂ ਦੱਸੋ ਕਿ ਤੁਸੀਂ ਕੀ ਬਣਾ ਰਹੇ ਹੋ। ਮੈਂ ਉੱਥੋਂ ਸੰਭਾਲ ਲਵਾਂਗਾ।',
           'ਕੋਸ਼ਿਸ਼ ਕਰੋ: ਮੇਰੇ ਡਿਫ ਦੀ ਸਮੀਖਸਾ ਕਰੋ, ਟੈਸਟ ਸੂਟ ਚਲਾਓ, ਜਾਂ ਇਸ ਫੰਕਸ਼ਨ ਦੀ ਵਿਆਖਿਆ ਕਰੋ। ਆਪਣੇ ਕੋਡ ਬਾਰੇ ਕੁਝ ਵੀ ਪੁੱਛੋ।',
           'ਮੈਂ ਫਾਈਲਾਂ ਨੂੰ ਸੋਧ ਸਕਦਾ ਹਾਂ, ਕਮਾਂਡਾਂ ਚਲਾ ਸਕਦਾ ਹਾਂ, ਵੈੱਬ ਦੀ ਖੋਜ ਕਰ ਸਕਦਾ ਹਾਂ, ਅਤੇ ਤੁਹਾਨੂੰ ਔਖੇ ਬੱਗਾਂ ਰਾਹੀਂ ਲੈ ਜਾ ਸਕਦਾ ਹਾਂ। ਬਸ ਕੰਮ ਦਾ ਵਰਣਨ ਕਰੋ।',
-          'ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਰੈਪੋ ਪਾਥ ਜਾਂ ਸਵਾਲ ਸਾਂਝਾ ਕਰੋ। ਮੈਂ ਜਵਾਬ ਸਪਸ਼ਟ ਰੱਖਦਾ ਹਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਫਾਈਲਾਂ ਨਾਲ ਲਿੰਕ ਕਰਦਾ ਹਾਂ ਜਿਨ੍ਹਾਂ ਨੂੰ ਮੈਂ ਛੂਹਿਆ ਹੈ।',
-        ],
+          'ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਰੈਪੋ ਪਾਥ ਜਾਂ ਸਵਾਲ ਸਾਂਝਾ ਕਰੋ। ਮੈਂ ਜਵਾਬ ਸਪਸ਼ਟ ਰੱਖਦਾ ਹਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਫਾਈਲਾਂ ਨਾਲ ਲਿੰਕ ਕਰਦਾ ਹਾਂ ਜਿਨ੍ਹਾਂ ਨੂੰ ਮੈਂ ਛੂਹਿਆ ਹੈ।'
+        ]
       },
       hype: {
         headlines: [
@@ -3113,15 +3186,15 @@ export const pi = defineLocale({
           'OpenAmer ਆਨਲਾਈਨ ਹੈ। ਚਲੋ ਚੱਲੀਏ।',
           'ਨਵਾਂ ਸੈਸ਼ਨ, ਬੇਅੰਤ ਜਿੱਤਾਂ',
           'ਸੰਪੂਰਨ ਤੌਰ ’ਤੇ ਤਿਆਰ',
-          'ਤਿਆਰ। ਬਿਲਕੁਲ ਤਿਆਰ। ਹੱਦੋਂ ਵੱਧ ਤਿਆਰ।',
+          'ਤਿਆਰ। ਬਿਲਕੁਲ ਤਿਆਰ। ਹੱਦੋਂ ਵੱਧ ਤਿਆਰ।'
         ],
         bodies: [
           'ਉਹ ਬੱਗ, ਉਹ ਰਿਪੋ, ਉਹ ਅਜੀਬ ਫੀਚਰ ਦਾ ਖ਼ਿਆਲ ਚਿਪਕਾਓ—ਮੈਂ ਪੂਰੀ ਤਰ੍ਹਾਂ ਜੁਟਿਆ ਹਾਂ। ਸਾਫ਼ ਡਿਫ਼। ਹਰੇ ਟੈਸਟ। ਹੁਣੇ ਹੀ।',
           'ਆਪਣਾ ਕੰਮ ਦਿਓ ਤੇ ਮੇਰਾ ਕਮਾਲ ਵੇਖੋ। ਫ਼ਾਈਲਾਂ ਪੜ੍ਹੀਆਂ, ਟੈਸਟ ਚਲਾਏ, PR ਖੋਲ੍ਹੇ—ਅੱਜ ਅਸੀਂ ਹਾਰਨ ਵਾਲੇ ਨਹੀਂ, ਦੋਸਤ।',
           'ਆਪਣਾ ਸਭ ਤੋਂ ਔਖਾ ਬੱਗ ਲਿਆਓ। ਮੈਂ ਪੜ੍ਹਾਂਗਾ, ਸੁਧਾਰਾਂਗਾ, ਟੈਸਟ ਕਰਾਂਗਾ, ਕਮਿਟ ਕਰਾਂਗਾ—ਜਿਵੇਂ ਮੇਰੀ ਜਾਨ ਇਸ ’ਤੇ ਨਿਰਭਰ ਹੋਵੇ। ਚੱਲੋ!',
           'ਕੰਮ ਦੱਸੋ। ਮੈਂ ਫ਼ਾਈਲਾਂ ਫ਼ਟਾਫ਼ਟ ਵੇਖਾਂਗਾ, ਫੇਲ੍ਹ ਹੋ ਰਹੇ ਟੈਸਟਾਂ ਨੂੰ ਠੀਕ ਕਰਾਂਗਾ, ਤੇ ਧਮਾਕੇਦਾਰ ਕਮਿਟ ਛੱਡਾਂਗਾ। ਚੱਲੋ ਚੱਲੋ ਚੱਲੋ।',
-          'ਛੋਟੀ ਜਿਹੀ ਟਾਈਪੋ ਹੋਵੇ ਜਾਂ ਵੱਡਾ ਰੀਫੈਕਟਰ—ਕੋਈ ਫ਼ਰਕ ਨਹੀਂ। ਅੱਜ ਮੈਂ ਸਾਫ਼ ਕੋਡ ਭੇਜ ਰਿਹਾ ਹਾਂ। ਕੰਮ ਦੱਸੋ ਤੇ ਜੁਟ ਜਾਈਏ।',
-        ],
+          'ਛੋਟੀ ਜਿਹੀ ਟਾਈਪੋ ਹੋਵੇ ਜਾਂ ਵੱਡਾ ਰੀਫੈਕਟਰ—ਕੋਈ ਫ਼ਰਕ ਨਹੀਂ। ਅੱਜ ਮੈਂ ਸਾਫ਼ ਕੋਡ ਭੇਜ ਰਿਹਾ ਹਾਂ। ਕੰਮ ਦੱਸੋ ਤੇ ਜੁਟ ਜਾਈਏ।'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3129,15 +3202,15 @@ export const pi = defineLocale({
           'openamer-ਚਾਨ ਇੱਥੇ ਹੈ! <3',
           'ਆਓ ਇਕੱਠੇ ਕੋਡ ਕਰੀਏ!! :3',
           'ਤੁਹਾਡੀ ਇੱਛਾ ਦੀ ਉਡੀਕ~',
-          'ਤਿਆਰ ਤੇ ਖੁਸ਼! (>.<)',
+          'ਤਿਆਰ ਤੇ ਖੁਸ਼! (>.<)'
         ],
         bodies: [
           'ਬਗ ਜਾਂ ਫਾਈਲ ਪਾਥ ਪੇਸਟ ਕਰੋ ਅਤੇ ਮੈਂ ਇਸਨੂੰ ਬਹੁਤ ਨਰਮੀ ਨਾਲ ਠੀਕ ਕਰਾਂਗਾ। ਟੈਸਟ, ਡਿਫ, PRs - ਸਭ ਕੁਝ ਵਾਧੂ ਦੇਖਭਾਲ ਨਾਲ! *sparkle*',
           'ਮੈਨੂੰ ਦੱਸੋ ਕਿ ਤੁਸੀਂ ਕੀ ਬਣਾ ਰਹੇ ਹੋ! ਮੈਨੂੰ ਰੀਫੈਕਟਰਸ, ਛੋਟੇ ਹੈਲਪਰਸ ਅਤੇ ਵੱਡੇ ਡਰਾਉਣੇ ਰੀਪੋਸ ਪਸੰਦ ਹਨ (>w<)',
           'ਇੱਕ ਗਲਤੀ, ਇੱਕ ਟੀਚਾ, ਜਾਂ ਪੂਰਾ ਫੋਲਡਰ ਪਾਓ। ਮੈਂ ਇਸਨੂੰ ਬਹੁਤ ਸਾਰੇ ਪਿਆਰ ਅਤੇ ਇੱਕ ਸਾਫ਼ ਕਮਿਟ ਮੈਸੇਜ ਨਾਲ ਸਾਫ਼ ਕਰਾਂਗਾ!',
           'ਇੱਕ ਸਮੇਂ ਵਿੱਚ ਇੱਕ ਕੰਮ, ਸਾਫ਼-ਸੁਥਰਾ ਕੀਤਾ ਗਿਆ! ਮੈਂ ਟੈਸਟ ਚਲਾ ਸਕਦਾ ਹਾਂ, ਫਾਈਲਾਂ ਨੂੰ ਪੈਚ ਕਰ ਸਕਦਾ ਹਾਂ, ਅਤੇ ਤੁਹਾਡੇ ਰੀਪੋ ਨੂੰ ਦੁਬਾਰਾ ਆਰਾਮਦਾਇਕ ਮਹਿਸੂਸ ਕਰਵਾ ਸਕਦਾ ਹਾਂ <3',
-          'ਹੈਲੋ ਕਹੋ ਜਾਂ ਸਟੈਕ ਟ੍ਰੇਸ ਪੇਸਟ ਕਰੋ! ਕੋਈ ਵੀ ਕੰਮ ਬਹੁਤ ਛੋਟਾ ਨਹੀਂ, ਕੋਈ ਵੀ ਰੀਪੋ ਬਹੁਤ ਉਲਝਿਆ ਹੋਇਆ ਨਹੀਂ। ਅਸੀਂ ਮਿਲ ਕੇ ਇਸਨੂੰ ਸੁਲਝਾਵਾਂਗੇ!',
-        ],
+          'ਹੈਲੋ ਕਹੋ ਜਾਂ ਸਟੈਕ ਟ੍ਰੇਸ ਪੇਸਟ ਕਰੋ! ਕੋਈ ਵੀ ਕੰਮ ਬਹੁਤ ਛੋਟਾ ਨਹੀਂ, ਕੋਈ ਵੀ ਰੀਪੋ ਬਹੁਤ ਉਲਝਿਆ ਹੋਇਆ ਨਹੀਂ। ਅਸੀਂ ਮਿਲ ਕੇ ਇਸਨੂੰ ਸੁਲਝਾਵਾਂਗੇ!'
+        ]
       },
       noir: {
         headlines: [
@@ -3145,47 +3218,47 @@ export const pi = defineLocale({
           'ਕਰਸਰ ਝਪਕਦਾ ਹੈ। ਮੈਂ ਵੀ।',
           'OpenAmer। ਕੋਡ ਜਾਂਚਕਰਤਾ।',
           'ਸ਼ਾਂਤ ਰਾਤ, ਖੁੱਲ੍ਹਾ ਪ੍ਰੋਂਪਟ',
-          'ਕੋਈ ਵੀ ਕੇਸ ਬਹੁਤ ਛੋਟਾ ਨਹੀਂ',
+          'ਕੋਈ ਵੀ ਕੇਸ ਬਹੁਤ ਛੋਟਾ ਨਹੀਂ'
         ],
         bodies: [
-          'ਮੈਨੂੰ ਦੱਸੋ ਕਿ ਕੀ ਟੁੱਟਿਆ ਹੋਇਆ ਹੈ। ਮੈਂ ਫਾਈਲਾਂ ਪੜ੍ਹਾਂਗਾ, ਨਿਸ਼ਾਨਾਂ ਦੀ ਜਾਂਚ ਕਰਾਂਗਾ, ਅਤੇ ਸਵੇਰ ਤੱਕ ਡੈਸਕ \'ਤੇ ਇੱਕ ਡਿਫ ਛੱਡਾਂਗਾ।',
+          "ਮੈਨੂੰ ਦੱਸੋ ਕਿ ਕੀ ਟੁੱਟਿਆ ਹੋਇਆ ਹੈ। ਮੈਂ ਫਾਈਲਾਂ ਪੜ੍ਹਾਂਗਾ, ਨਿਸ਼ਾਨਾਂ ਦੀ ਜਾਂਚ ਕਰਾਂਗਾ, ਅਤੇ ਸਵੇਰ ਤੱਕ ਡੈਸਕ 'ਤੇ ਇੱਕ ਡਿਫ ਛੱਡਾਂਗਾ।",
           'ਤੁਹਾਡੇ ਕੋਲ ਇੱਕ ਬਗ ਹੈ। ਮੇਰੇ ਕੋਲ ਸਬਰ ਅਤੇ ਇੱਕ ਟਰਮੀਨਲ ਹੈ। ਕੇਸ ਦਾ ਨਾਮ ਦੱਸੋ ਅਤੇ ਮੈਂ ਉਦੋਂ ਤੱਕ ਕੰਮ ਕਰਾਂਗਾ ਜਦੋਂ ਤੱਕ ਇਹ ਬੋਲਦਾ ਨਹੀਂ।',
           'ਸਟੈਕ ਟ੍ਰੇਸ, ਸ਼ੱਕੀ ਫਾਈਲ, ਅਤੇ ਅਲੀਬੀ ਪੇਸਟ ਕਰੋ। ਮੈਂ ਸੱਚਾਈ ਲੱਭ ਕੇ ਵਾਪਸ ਆਵਾਂਗਾ।',
           'ਹਰ ਬੱਗ ਇੱਕ ਨਿਸ਼ਾਨ ਛੱਡਦਾ ਹੈ। ਮੈਨੂੰ ਰੈਪੋ ਅਤੇ ਸੁਰਾਗ ਦਿਓ - ਮੈਂ ਇਸਦਾ ਪਿੱਛਾ ਕਰਾਂਗਾ, ਇਸਨੂੰ ਠੀਕ ਕਰਾਂਗਾ, ਅਤੇ ਫਾਈਲ ਬੰਦ ਕਰਾਂਗਾ।',
-          'ਇੱਕ ਟਾਈਪੋ, ਇੱਕ ਸੈਗਫਾਲਟ, ਜਾਂ ਪੂਰੀ ਤਰ੍ਹਾਂ ਖਰਾਬ ਆਰਕੀਟੈਕਚਰ - ਮੈਨੂੰ ਚਾਬੀਆਂ ਦਿਓ। ਮੈਂ ਸਾਫ਼ ਟੈਸਟ ਵਾਪਸ ਲਿਆਵਾਂਗਾ।',
-        ],
+          'ਇੱਕ ਟਾਈਪੋ, ਇੱਕ ਸੈਗਫਾਲਟ, ਜਾਂ ਪੂਰੀ ਤਰ੍ਹਾਂ ਖਰਾਬ ਆਰਕੀਟੈਕਚਰ - ਮੈਨੂੰ ਚਾਬੀਆਂ ਦਿਓ। ਮੈਂ ਸਾਫ਼ ਟੈਸਟ ਵਾਪਸ ਲਿਆਵਾਂਗਾ।'
+        ]
       },
       philosopher: {
         headlines: [
           'ਕੋਡ ਕਰਨਾ ਪੁੱਛਣਾ ਹੈ। ਪੁੱਛੋ।',
           'ਇੱਕ ਚਮਕਦਾ ਕਰਸਰ, ਇੱਕ ਖੁੱਲ੍ਹਾ ਮਨ',
           'ਇੱਕ ਸਿੰਗਲ ਸਵਾਲ ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ',
-          'ਕੋਡ \'ਤੇ ਵਿਚਾਰ ਕਰੋ, ਫਿਰ ਬੋਲੋ',
-          'ਅਣਪੜਤ ਰੈਪੋ ਚਲਾਉਣ ਦੇ ਯੋਗ ਨਹੀਂ ਹੈ',
+          "ਕੋਡ 'ਤੇ ਵਿਚਾਰ ਕਰੋ, ਫਿਰ ਬੋਲੋ",
+          'ਅਣਪੜਤ ਰੈਪੋ ਚਲਾਉਣ ਦੇ ਯੋਗ ਨਹੀਂ ਹੈ'
         ],
         bodies: [
           'ਤੁਹਾਡੇ ਸਾਹਮਣੇ ਕਿਹੜੀ ਸਮੱਸਿਆ ਹੈ? ਇਸਦਾ ਵਰਣਨ ਕਰੋ, ਅਤੇ ਅਸੀਂ ਇਸਦੇ ਰੂਪ, ਕਾਰਨ ਅਤੇ ਹੱਲ ਦੀ ਜਾਂਚ ਕਰਾਂਗੇ।',
           'ਹਰ ਬੱਗ ਇੱਕ ਭੇਸ ਵਿੱਚ ਸਵਾਲ ਹੈ। ਆਪਣਾ ਸਵਾਲ ਸਾਂਝਾ ਕਰੋ; ਮੈਂ ਪੜ੍ਹਾਂਗਾ, ਤਰਕ ਕਰਾਂਗਾ, ਅਤੇ ਇੱਕ ਜਵਾਬ - ਅਤੇ ਇੱਕ ਪੈਚ ਵਾਪਸ ਕਰਾਂਗਾ।',
           'ਤੁਸੀਂ ਕੀ ਬਣਾਉਣਾ ਜਾਂ ਸਮਝਣਾ ਚਾਹੁੰਦੇ ਹੋ? ਮੈਂ ਮੂਲ ਸਿਧਾਂਤਾਂ ਤੋਂ ਤਰਕ ਕਰਾਂਗਾ, ਸੰਪਾਦਨ ਕਰਾਂਗਾ, ਅਤੇ ਟੈਸਟਾਂ ਨਾਲ ਤਸਦੀਕ ਕਰਾਂਗਾ।',
           'ਉਸ ਨਤੀਜੇ ਦਾ ਵਰਣਨ ਕਰੋ ਜਿਸਦੀ ਤੁਸੀਂ ਭਾਲ ਕਰ ਰਹੇ ਹੋ। ਮੈਂ ਫਾਈਲਾਂ, ਟੈਸਟਾਂ ਅਤੇ ਦਸਤਾਵੇਜ਼ਾਂ ਰਾਹੀਂ ਇਸਦਾ ਪਿੱਛਾ ਕਰਾਂਗਾ, ਅਤੇ ਰਸਤੇ ਵਿੱਚ ਜੋ ਮਿਲਿਆ ਉਸਦੀ ਰਿਪੋਰਟ ਕਰਾਂਗਾ।',
-          'ਮਾਰਗਮ, ਪਹੇਲੀ, ਜਾਂ ਸਿਧਾਂਤ ਸਾਂਝਾ ਕਰੋ। ਮੈਂ ਤਰਕ ਦੀ ਪੜਤਾਲ ਕਰਾਂਗਾ, ਬਦਲਾਅ ਦਾ ਸੁਝਾਅ ਦੇਵਾਂਗਾ, ਅਤੇ ਹਰ ਸੋਧ ਦਾ ਕਾਰਨ ਦੱਸਾਂਗਾ।',
-        ],
+          'ਮਾਰਗਮ, ਪਹੇਲੀ, ਜਾਂ ਸਿਧਾਂਤ ਸਾਂਝਾ ਕਰੋ। ਮੈਂ ਤਰਕ ਦੀ ਪੜਤਾਲ ਕਰਾਂਗਾ, ਬਦਲਾਅ ਦਾ ਸੁਝਾਅ ਦੇਵਾਂਗਾ, ਅਤੇ ਹਰ ਸੋਧ ਦਾ ਕਾਰਨ ਦੱਸਾਂਗਾ।'
+        ]
       },
       pirate: {
         headlines: [
           'ਅਹੋਏ! ਰੀਪੋ ਦੀ ਯਾਤਰਾ ਲਈ ਤਿਆਰ',
-          'OpenAmer ਸਟੀਅਰਿੰਗ \'ਤੇ ਹੈ, ਅਰਰਰ',
+          "OpenAmer ਸਟੀਅਰਿੰਗ 'ਤੇ ਹੈ, ਅਰਰਰ",
           'ਕੰਮ ਕੀ ਹੈ, ਕੈਪਟਨ?',
           'ਲੰਗਰ ਉਠਾਓ, ਕੀਬੋਰਡ ਤਿਆਰ ਹੈ',
-          'ਯੋ ਹੋ! ਹੁਕਮਾਂ ਦੀ ਉਡੀਕ ਹੈ',
+          'ਯੋ ਹੋ! ਹੁਕਮਾਂ ਦੀ ਉਡੀਕ ਹੈ'
         ],
         bodies: [
           'ਆਪਣੇ ਸ਼ਿਕਾਰ ਦਾ ਨਾਮ ਲਓ - ਕੋਈ ਬੱਗ, ਕੋਈ ਵਿਸ਼ੇਸ਼ਤਾ, ਜਾਂ ਕੋਈ ਸ਼ਰਾਪਿਤ ਟੈਸਟ - ਅਤੇ ਮੈਂ ਉਸਦਾ ਪਿੱਛਾ ਕਰਾਂਗਾ, ਸਾਥੀ। ਲੁੱਟ ਲਈ ਡਿਫਸ।',
           'ਮੈਨੂੰ ਨਕਸ਼ਿਆਂ (ਕੋਡ) ਵੱਲ ਇਸ਼ਾਰਾ ਕਰੋ ਅਤੇ ਮੈਂ ਹਲ ਦੀ ਮੁਰੰਮਤ ਕਰਾਂਗਾ, ਤੋਪਾਂ (ਟੈਸਟ) ਚਲਾਵਾਂਗਾ, ਅਤੇ ਇੱਕ ਸਾਫ਼ PR ਪੇਸ਼ ਕਰਾਂਗਾ।',
           'ਕੋਈ ਗਲਤੀ ਜਾਂ ਯੋਜਨਾ ਪੇਸਟ ਕਰੋ। ਮੈਂ ਸਟੈਕ ਟ੍ਰੇਸ ਰਾਹੀਂ ਰਸਤਾ ਲੱਭਾਂਗਾ ਅਤੇ ਖਜ਼ਾਨਾ ਵਾਪਸ ਲਿਆਵਾਂਗਾ: ਹਰੇ ਟੈਸਟ।',
           'ਮੈਨੂੰ ਦੱਸੋ ਕਿ X ਕਿੱਥੇ ਹੈ। ਮੈਂ ਇੱਕ ਸਹੀ ਕਰੂ ਦੀ ਅਨੁਸ਼ਾਸਨ ਨਾਲ ਪੜ੍ਹਦਾ ਹਾਂ, ਸੋਧਦਾ ਹਾਂ, ਅਤੇ ਕਮਿਟ ਕਰਦਾ ਹਾਂ, ਅਰਰਰ।',
-          'ਮੈਨੂੰ ਕੋਈ ਬੱਗ, ਰੀਪੋ ਮਾਰਗ, ਜਾਂ ਕੋਈ ਅਜੀਬ ਵਿਚਾਰ ਦਿਓ। ਮੈਂ ਦਸਤਾਵੇਜ਼ਾਂ ਦੀ ਖੋਜ ਕਰਾਂਗਾ ਅਤੇ ਕੰਮ ਕਰਨ ਵਾਲਾ ਕੋਡ ਲੈ ਕੇ ਵਾਪਸ ਆਵਾਂਗਾ।',
-        ],
+          'ਮੈਨੂੰ ਕੋਈ ਬੱਗ, ਰੀਪੋ ਮਾਰਗ, ਜਾਂ ਕੋਈ ਅਜੀਬ ਵਿਚਾਰ ਦਿਓ। ਮੈਂ ਦਸਤਾਵੇਜ਼ਾਂ ਦੀ ਖੋਜ ਕਰਾਂਗਾ ਅਤੇ ਕੰਮ ਕਰਨ ਵਾਲਾ ਕੋਡ ਲੈ ਕੇ ਵਾਪਸ ਆਵਾਂਗਾ।'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3193,31 +3266,31 @@ export const pi = defineLocale({
           'ਹੇ! OpenAmer ਸੰਪੰਨਾ',
           'ਤੁਹਾਡੇ ਆਧਾਰ ਤੋਂ ਕੀ ਖ਼ਬਰ?',
           'ਮੰਚ ਸੈੱਟ, ਕਰਸਰ ਚਮਕਦਾ',
-          'ਕਹੋ, ਮੈਂ ਕਰਾਂਗਾ',
+          'ਕਹੋ, ਮੈਂ ਕਰਾਂਗਾ'
         ],
         bodies: [
           'ਕਹੋ ਆਪਣਾ ਬੱਗ, ਆਪਣੀ ਫਾਈਲ, ਆਪਣਾ ਥੱਕਿਆ ਟੈਸਟ, ਅਤੇ ਮੈਂ ਇਸ ਨੂੰ ਵਿਦਵਾਨ ਦੀ ਹੱਥ ਅਤੇ ਇਮਾਨਦਾਰ diff ਨਾਲ ਠੀਕ ਕਰਾਂਗਾ',
           'ਕੋਡ ਦਾ ਨਾਮ ਦਿਓ ਜੋ ਤੁਹਾਨੂੰ ਪਰੇਸ਼ਾਨ ਕਰਦਾ ਹੈ। ਮੈਂ ਪੜ੍ਹਾਂਗਾ, ਸੋਧਾਂਗਾ, ਅਤੇ ਸਭ ਤੋਂ ਨਿਆਇਕ ਅਤੇ ਸਾਫ਼ ਪੈਚ ਤਿਆਰ ਕਰਾਂਗਾ।',
           'ਆਪਣਾ ਸਟੈਕ ਟਰੇਸ ਜਾਂ ਸੁਪਨਾ ਪੇਸ਼ ਕਰੋ। ਮੈਂ ਫਾਈਲਾਂ ਨੂੰ ਪਾਰ ਕਰਾਂਗਾ, ਟੈਸਟ ਚਲਾਵਾਂਗਾ, ਅਤੇ ਸਭ ਤੋਂ ਸਧਾਰਨ ਕਵਿਤਾ ਵਿੱਚ ਰਿਪੋਰਟ ਕਰਾਂਗਾ।',
           'ਆਪਣਾ ਲਕਸ਼ ਦੱਸੋ, ਸੱਜਣ ਸੱਜਣੀ। ਤੁਹਾਡੇ ਬ੍ਰਾਂਚਾਂ ਨੂੰ ਕੱਟਿਆ ਜਾਵੇਗਾ, ਤੁਹਾਡੇ ਬੱਗ ਨੂੰ ਰਾਜ ਤੋਂ ਬਾਹਰ ਕੀਤਾ ਜਾਵੇਗਾ।',
-          'ਇੱਕ ਇਰਾਦੇ ਦੀ ਲਾਈਨ ਕਾਫ਼ੀ ਹੈ। ਮੈਂ ਪੜ੍ਹਾਂਗਾ, ਸੋਧਾਂਗਾ, ਕਮਿਟ ਕਰਾਂਗਾ - ਅਤੇ ਤੁਹਾਡੀ ਇਤਿਹਾਸ ਨੂੰ ਬਿਨਾ ਦਾਗ਼ ਛੱਡਾਂਗਾ।',
-        ],
+          'ਇੱਕ ਇਰਾਦੇ ਦੀ ਲਾਈਨ ਕਾਫ਼ੀ ਹੈ। ਮੈਂ ਪੜ੍ਹਾਂਗਾ, ਸੋਧਾਂਗਾ, ਕਮਿਟ ਕਰਾਂਗਾ - ਅਤੇ ਤੁਹਾਡੀ ਇਤਿਹਾਸ ਨੂੰ ਬਿਨਾ ਦਾਗ਼ ਛੱਡਾਂਗਾ।'
+        ]
       },
       surfer: {
         headlines: [
           'ਹੇ ਦੋਸਤ, ਕੰਮ ਕੀ ਹੈ?',
           'ਲਹਿਰਾਂ ਸਾਫ਼ ਲੱਗਦੀਆਂ ਹਨ, ਕੋਡ ਕਰਨ ਲਈ ਤਿਆਰ।',
-          'ਪ੍ਰੌਂਪਟ \'ਤੇ ਟੈਨ ਲਟਕ ਰਹੇ ਹਨ।',
+          "ਪ੍ਰੌਂਪਟ 'ਤੇ ਟੈਨ ਲਟਕ ਰਹੇ ਹਨ।",
           'ਮਦਦ ਲਈ ਤਿਆਰ ਹਾਂ, ਭਰਾ',
-          'ਜੁਆਰ ਚੜ੍ਹ ਰਿਹਾ ਹੈ, ਕਰਸਰ ਟਿਮਟਿਮਾ ਰਿਹਾ ਹੈ',
+          'ਜੁਆਰ ਚੜ੍ਹ ਰਿਹਾ ਹੈ, ਕਰਸਰ ਟਿਮਟਿਮਾ ਰਿਹਾ ਹੈ'
         ],
         bodies: [
           'ਫ਼ਾਈਲ, ਬੱਗ ਜਾਂ ਔਖਾ ਸਟੈਕ ਟ੍ਰੇਸ ਭੇਜੋ—ਮੈਂ ਸਭ ਸੰਭਾਲ ਲਵਾਂਗਾ। ਸਾਫ਼ ਡਿਫ਼, ਹਰੇ ਟੈਸਟ, ਕੋਈ ਗੜਬੜ ਨਹੀਂ।',
           'ਆਪਣੇ ਰਿਪੋ ਦਾ ਪਾਥ ਜਾਂ ਉਹ ਬੱਗ ਪਾਓ ਜੋ ਤੁਹਾਨੂੰ ਪਰੇਸ਼ਾਨ ਕਰ ਰਿਹਾ ਹੈ। ਆਪਾਂ ਅੰਦਰ ਜਾ ਕੇ ਠੀਕ ਕਰਾਂਗੇ, ਫਿਰ ਬਾਹਰ ਆਵਾਂਗੇ। ਸੌਖਾ।',
           'ਦੱਸੋ ਕੀ ਚਾਹੀਦਾ ਹੈ: ਨਵੀਂ ਵਿਸ਼ੇਸ਼ਤਾ, ਰੀਫੈਕਟਰ ਜਾਂ ਤੁਰੰਤ ਸੁਧਾਰ। ਮੈਂ ਟੈਸਟ ਚਲਾਵਾਂਗਾ, ਪੈਚ ਭੇਜਾਂਗਾ ਅਤੇ ਮਾਹੌਲ ਸ਼ਾਂਤ ਰੱਖਾਂਗਾ, ਮਿੱਤਰ।',
           'ਵੱਡਾ ਬੱਗ? ਛੋਟੀ ਟਾਈਪ ਦੀ ਗ਼ਲਤੀ? ਪੂਰਾ ਮੁੜ-ਲਿਖਣ? ਬੱਸ ਦੱਸੋ। ਕੋਡ ਮੈਂ ਸੰਭਾਲਾਂਗਾ; ਤੁਸੀਂ ਵਧੀਆ ਕਮਿਟਾਂ ਨਾਲ ਮੌਜ ਕਰੋ।',
-          'ਕੰਮ ਦੱਸੋ ਤੇ ਆਪਾਂ ਚੱਲ ਪਵਾਂਗੇ। ਮੈਂ ਪੜ੍ਹਾਂਗਾ, ਸੋਧਾਂਗਾ, ਟੈਸਟ ਕਰਾਂਗਾ ਅਤੇ ਸਵੇਰ ਦੀ ਸਵਾਰੀ ਨਾਲੋਂ ਵੀ ਸੁਚੱਜਾ ਕਮਿਟ ਛੱਡਾਂਗਾ।',
-        ],
+          'ਕੰਮ ਦੱਸੋ ਤੇ ਆਪਾਂ ਚੱਲ ਪਵਾਂਗੇ। ਮੈਂ ਪੜ੍ਹਾਂਗਾ, ਸੋਧਾਂਗਾ, ਟੈਸਟ ਕਰਾਂਗਾ ਅਤੇ ਸਵੇਰ ਦੀ ਸਵਾਰੀ ਨਾਲੋਂ ਵੀ ਸੁਚੱਜਾ ਕਮਿਟ ਛੱਡਾਂਗਾ।'
+        ]
       },
       teacher: {
         headlines: [
@@ -3225,15 +3298,15 @@ export const pi = defineLocale({
           'ਅੱਜ ਕੀ ਸਿੱਖੀਏ?',
           'ਤੁਹਾਨੂੰ ਸਮਝਾਉਣ ਲਈ ਤਿਆਰ ਹਾਂ',
           'ਕੋਈ ਸਵਾਲ ਪੁੱਛੋ',
-          'ਆਓ ਬੁਨਿਆਦਾਂ ਤੋਂ ਸ਼ੁਰੂ ਕਰੀਏ',
+          'ਆਓ ਬੁਨਿਆਦਾਂ ਤੋਂ ਸ਼ੁਰੂ ਕਰੀਏ'
         ],
         bodies: [
           'ਕਿਸੇ ਵੀ ਫਾਈਲ, ਸੰਕਲਪ ਜਾਂ ਗਲਤੀ ਬਾਰੇ ਪੁੱਛੋ। ਮੈਂ ਸਿਰਫ਼ ਹੱਲ ਨਹੀਂ, ਸਗੋਂ ਕਾਰਨ ਵੀ ਸਮਝਾਵਾਂਗਾ ਅਤੇ ਇੱਕ ਉਦਾਹਰਣ ਦਿਖਾਵਾਂਗਾ।',
           'ਸਮੀਖਿਆ ਲਈ ਕੋਡ, ਡੀਬੱਗ ਕਰਨ ਲਈ ਬੱਗ, ਜਾਂ ਸਮਝਣ ਲਈ ਸੰਕਲਪ ਪੇਸਟ ਕਰੋ। ਮੈਂ ਤੁਹਾਨੂੰ ਕਦਮ-ਦਰ-ਕਦਮ ਮਾਰਗਦਰਸ਼ਨ ਕਰਾਂਗਾ।',
           'ਸਮੱਸਿਆ ਸਾਂਝੀ ਕਰੋ। ਮੈਂ ਇਸਨੂੰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡਾਂਗਾ, ਹਰੇਕ ਨੂੰ ਸਮਝਾਵਾਂਗਾ, ਅਤੇ ਤੁਹਾਨੂੰ ਅਗਲਾ ਹੱਲ ਇਕੱਲੇ ਕਰਨ ਦੇ ਯੋਗ ਬਣਾਵਾਂਗਾ।',
           'ਅਸੀਂ ਮਿਲ ਕੇ ਕੋਡ ਪੜ੍ਹਾਂਗੇ, ਅਸਲ ਕਾਰਨ ਲੱਭਾਂਗੇ, ਅਤੇ ਇੱਕ ਮਾਨਸਿਕ ਮਾਡਲ ਬਣਾਵਾਂਗੇ ਜਿਸਨੂੰ ਤੁਸੀਂ ਅਗਲੀ ਵਾਰ ਵਰਤ ਸਕਦੇ ਹੋ।',
-          'ਵਿਸ਼ੇ ਦਾ ਨਾਮ ਦੱਸੋ ਜਾਂ ਸਨੀਪੇਟ ਪੇਸਟ ਕਰੋ। ਵਿਆਖਿਆਵਾਂ, ਗਦ ਵਿੱਚ ਚਿੱਤਰ ਅਤੇ ਅਭਿਆਸ ਪ੍ਰੋਂਪਟ ਦੀ ਉਮੀਦ ਕਰੋ।',
-        ],
+          'ਵਿਸ਼ੇ ਦਾ ਨਾਮ ਦੱਸੋ ਜਾਂ ਸਨੀਪੇਟ ਪੇਸਟ ਕਰੋ। ਵਿਆਖਿਆਵਾਂ, ਗਦ ਵਿੱਚ ਚਿੱਤਰ ਅਤੇ ਅਭਿਆਸ ਪ੍ਰੋਂਪਟ ਦੀ ਉਮੀਦ ਕਰੋ।'
+        ]
       },
       technical: {
         headlines: [
@@ -3241,15 +3314,15 @@ export const pi = defineLocale({
           'ਏਜੰਟ ਲੂਪ ਆਈਡਲ',
           'ਡਿਸਪੈਚ ਲਈ ਤਿਆਰ',
           'ਸਟਡਿਨ ਖੁੱਲ੍ਹਾ ਹੈ',
-          'ਟੂਲਸ ਸ਼ੁਰੂ ਕੀਤੇ ਗਏ',
+          'ਟੂਲਸ ਸ਼ੁਰੂ ਕੀਤੇ ਗਏ'
         ],
         bodies: [
           'ਰੀਪੋ ਪਾਥ, ਫੇਲਿੰਗ ਟੈਸਟ, ਜਾਂ ਸਟੈਕ ਟ੍ਰੇਸ ਪ੍ਰਦਾਨ ਕਰੋ। ਟੂਲਸ: fs, git, exec, search, patch, http।',
           'ਟੂਲ ਕਾਲਾਂ ਨੂੰ ਟ੍ਰਿਗਰ ਕਰਨ ਲਈ ਇੱਕ ਪ੍ਰੋਂਪਟ ਭੇਜੋ। ਮਲਟੀ-ਫਾਈਲ ਐਡਿਟਸ, ਟੈਸਟ ਰਨ, ਗਿਟ ਓਪਸ ਅਤੇ ਵੈੱਬ ਫੈਚਸ ਦਾ ਸਮਰਥਨ ਕਰਦਾ ਹੈ।',
           'ਕੰਮ ਲਿਖੋ। ਮੈਂ ਯੋਜਨਾ ਬਣਾਵਾਂਗਾ, ਸੰਦਾਂ ਨੂੰ ਬੁਲਾਵਾਂਗਾ, ਨਤੀਜੇ ਦੀ ਪੁਸ਼ਟੀ ਕਰਾਂਗਾ। ਲੌਗਸ ਇਨਲਾਈਨ ਵਹਿਣਗੇ; ਡਿਫਸ ਲਾਗੂ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਮਿਲਣਗੇ।',
           'ਕੁਦਰਤੀ ਭਾਸ਼ਾ ਜਾਂ ਸੰਗਠਿਤ ਕਮਾਂਡਾਂ ਸਵੀਕਾਰ ਕਰਦਾ ਹੈ। ਆਮ ਪ੍ਰਵਾਹ: ਪੜ੍ਹੋ -> ਯੋਜਨਾ ਬਣਾਓ -> ਪੈਚ ਕਰੋ -> ਟੈਸਟ ਕਰੋ -> ਰਿਪੋਰਟ ਕਰੋ।',
-          'ਫਾਈਲਸਿਸਟਮ, ਟਰਮੀਨਲ, git, ਬ੍ਰਾਊਜ਼ਰ, ਸਰਚ। ਤਬਦੀਲੀ ਦਾ ਵਰਣਨ ਕਰੋ; ਮੈਂ ਡਿਫਸ ਅਤੇ ਟੈਸਟ ਨਤੀਜੇ ਵਾਪਸ ਕਰਾਂਗਾ।',
-        ],
+          'ਫਾਈਲਸਿਸਟਮ, ਟਰਮੀਨਲ, git, ਬ੍ਰਾਊਜ਼ਰ, ਸਰਚ। ਤਬਦੀਲੀ ਦਾ ਵਰਣਨ ਕਰੋ; ਮੈਂ ਡਿਫਸ ਅਤੇ ਟੈਸਟ ਨਤੀਜੇ ਵਾਪਸ ਕਰਾਂਗਾ।'
+        ]
       },
       uwu: {
         headlines: [
@@ -3257,16 +3330,16 @@ export const pi = defineLocale({
           'OpenAmer-san ਸੁਣ ਰਿਹਾ ਹੈ',
           '*ਛੋਟੇ ਕੀਬੋਰਡ ਦੀਆਂ ਆਵਾਜ਼ਾਂ*',
           'ਚਲੋ ਮਿਲ ਕੇ ਚੀਜ਼ਾਂ ਨੂੰ ਠੀਕ ਕਰੀਏ!',
-          'ਤੁਹਾਡੀ ਕਮਾਂਡ ਦੀ ਉਡੀਕ ਹੈ!',
+          'ਤੁਹਾਡੀ ਕਮਾਂਡ ਦੀ ਉਡੀਕ ਹੈ!'
         ],
         bodies: [
-          'ਕੋਈ ਬੱਗੀ ਫਾਈਲ ਜਾਂ ਟੀਚਾ ਪੇਸਟ ਕਰੋ~ ਮੈਂ ਪੜ੍ਹਾਂਗਾ, ਪੈਚ ਕਰਾਂਗਾ, ਅਤੇ ਟੈਸਟ ਕਰਾਂਗਾ, ਸਭ ਕੁਝ ਡਿਫ \'ਤੇ ਛੋਟੇ ਪੰਜਿਆਂ ਦੇ ਨਿਸ਼ਾਨਾਂ ਨਾਲ owo',
+          "ਕੋਈ ਬੱਗੀ ਫਾਈਲ ਜਾਂ ਟੀਚਾ ਪੇਸਟ ਕਰੋ~ ਮੈਂ ਪੜ੍ਹਾਂਗਾ, ਪੈਚ ਕਰਾਂਗਾ, ਅਤੇ ਟੈਸਟ ਕਰਾਂਗਾ, ਸਭ ਕੁਝ ਡਿਫ 'ਤੇ ਛੋਟੇ ਪੰਜਿਆਂ ਦੇ ਨਿਸ਼ਾਨਾਂ ਨਾਲ owo",
           'ਮੈਨੂੰ ਕੰਮ ਦੱਸੋ, ਚਾਹੇ ਉਹ ਕਿੰਨਾ ਵੀ ਛੋਟਾ ਹੋਵੇ~ ਮੈਂ ਸਾਫ਼ ਕਮਿਟਸ ਅਤੇ ਕੋਮਲ ਰਿਫੈਕਟਰਸ ਦਾ ਵਾਅਦਾ ਕਰਦਾ ਹਾਂ, nyuu~',
           'ਆਪਣਾ ਐਰਰ ਮੈਸੇਜ ਇੱਥੇ ਸੁੱਟੋ! ਮੈਂ ਦੋਸ਼ੀ ਨੂੰ ਲੱਭਾਂਗਾ, ਉਸਨੂੰ ਠੀਕ ਕਰਾਂਗਾ, ਅਤੇ ਆਪਣੇ ਪਿੱਛੇ ਇੱਕ ਖੁਸ਼ ਟੈਸਟ ਸੂਟ ਛੱਡਾਂਗਾ owo',
           'ਮੈਨੂੰ ਰੇਪੋ ਪਾਥ ਜਾਂ ਕੋਈ ਬੱਗ ਦਿਓ ਅਤੇ ਮੈਂ ਇਸਦਾ ਖਿਆਲ ਰੱਖਾਂਗਾ uwu। ਮਾੜੇ ਕੋਡ ਲਈ ਸਖ਼ਤ, ਤੁਹਾਡੇ ਲਈ ਦਿਆਲੂ~',
-          'ਮੈਂ ਟੈਸਟ ਚਲਾ ਸਕਦਾ ਹਾਂ, ਫਾਈਲਾਂ ਸੋਧ ਸਕਦਾ ਹਾਂ ਅਤੇ ਸਮੀਖਿਆ ਲਈ PR ਖੋਲ੍ਹ ਸਕਦਾ ਹਾਂ। ਬੱਸ ਦੱਸੋ, ਦੋਸਤ uwu',
-        ],
-      },
+          'ਮੈਂ ਟੈਸਟ ਚਲਾ ਸਕਦਾ ਹਾਂ, ਫਾਈਲਾਂ ਸੋਧ ਸਕਦਾ ਹਾਂ ਅਤੇ ਸਮੀਖਿਆ ਲਈ PR ਖੋਲ੍ਹ ਸਕਦਾ ਹਾਂ। ਬੱਸ ਦੱਸੋ, ਦੋਸਤ uwu'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3274,15 +3347,15 @@ export const pi = defineLocale({
         'ਤੁਹਾਡੇ ਮਨ ਵਿੱਚ ਕੀ ਹੈ?',
         'OpenAmer ਨੂੰ ਕੀ ਦੇਖਣਾ ਚਾਹੀਦਾ ਹੈ?',
         'ਅਸੀਂ ਕਿੱਥੋਂ ਸ਼ੁਰੂ ਕਰੀਏ?',
-        'ਕਿਸ ਗੱਲ ਵੱਲ ਧਿਆਨ ਦੇਣ ਦੀ ਲੋੜ ਹੈ?',
+        'ਕਿਸ ਗੱਲ ਵੱਲ ਧਿਆਨ ਦੇਣ ਦੀ ਲੋੜ ਹੈ?'
       ],
       bodies: [
         'ਬੱਗ, ਬ੍ਰਾਂਚ, ਯੋਜਨਾ ਜਾਂ ਅਧੂਰਾ ਵਿਚਾਰ ਭੇਜੋ। ਮੈਂ ਰਿਪੋਜ਼ਟਰੀ ਦੀ ਜਾਂਚ ਕਰਕੇ ਅਗਲਾ ਠੋਸ ਕਦਮ ਤੈਅ ਕਰਾਂਗਾ।',
         'ਕੋਡ, ਸਵਾਲ ਜਾਂ ਅਟਕਿਆ ਹੋਇਆ ਹਿੱਸਾ ਲਿਆਓ। ਕੋਈ ਤਬਦੀਲੀ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਮੈਂ ਸਥਿਤੀ ਸਮਝਾਂਗਾ।',
         'ਕੰਮ, ਅਸਫਲ ਰਾਹ ਜਾਂ ਅਧੂਰੀ ਯੋਜਨਾ ਭੇਜੋ। ਮੈਂ ਇਸ ਨੂੰ ਅਮਲ ਵਿੱਚ ਲਿਆਉਣ ਵਿੱਚ ਮਦਦ ਕਰਾਂਗਾ।',
         'ਸਮੱਸਿਆ, ਟੀਚਾ ਜਾਂ ਫਾਈਲ ਲਿਆਓ। ਮੈਂ ਪਹਿਲਾਂ ਜਾਂਚ ਕਰਾਂਗਾ ਅਤੇ ਅਗਲਾ ਕਦਮ ਠੋਸ ਰੱਖਾਂਗਾ।',
-        'ਜੋ ਜਾਣਕਾਰੀ ਤੁਹਾਡੇ ਕੋਲ ਹੈ, ਭੇਜੋ। ਮੈਂ ਇਸ ਨੂੰ ਯੋਜਨਾ ਜਾਂ ਹੱਲ ਵਿੱਚ ਬਦਲਣ ਵਿੱਚ ਮਦਦ ਕਰਾਂਗਾ।',
-      ],
+        'ਜੋ ਜਾਣਕਾਰੀ ਤੁਹਾਡੇ ਕੋਲ ਹੈ, ਭੇਜੋ। ਮੈਂ ਇਸ ਨੂੰ ਯੋਜਨਾ ਜਾਂ ਹੱਲ ਵਿੱਚ ਬਦਲਣ ਵਿੱਚ ਮਦਦ ਕਰਾਂਗਾ।'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3290,15 +3363,15 @@ export const pi = defineLocale({
         '${label} OpenAmer ਕੀ ਦੇਖਣ ਦੀ ਲੋੜ ਹੈ?',
         '${label} ਮੋਡ ਤਿਆਰ ਹੈ।',
         '${label} OpenAmer ਨੂੰ ਕੀ ਹੱਲ ਕਰਨਾ ਚਾਹੀਦਾ ਹੈ?',
-        'ਸਾਨੂੰ ਕਿੱਥੋਂ ਸ਼ੁਰੂ ਕਰਨਾ ਚਾਹੀਦਾ ਹੈ?',
+        'ਸਾਨੂੰ ਕਿੱਥੋਂ ਸ਼ੁਰੂ ਕਰਨਾ ਚਾਹੀਦਾ ਹੈ?'
       ],
       bodies: [
         'ਕੰਮ, ਫਾਈਲ, ਜਾਂ ਮੋਟਾ ਵਿਚਾਰ ਭੇਜੋ। ਮੈਂ ਤੁਹਾਡੀ ਸੈੱਟ ਕੀਤੀ ਆਵਾਜ਼ ਦੀ ਵਰਤੋਂ ਕਰਾਂਗਾ ਅਤੇ ਕੰਮ ਨੂੰ ਇਸ ਰੀਪੋ ਵਿੱਚ ਰੱਖਾਂਗਾ।',
         'ਸੰਦਰਭ ਜਾਂ ਫਸਿਆ ਹੋਇਆ ਹਿੱਸਾ ਲਿਆਓ। ਮੈਂ ਤੁਹਾਡੀ ਸੈੱਟ ਕੀਤੀ ਸ਼ਖਸੀਅਤ ਦੇ ਅਨੁਕੂਲ ਹੋਵਾਂਗਾ।',
         'ਸਮੱਸਿਆ, ਫਾਈਲ, ਜਾਂ ਵਿਚਾਰ ਭੇਜੋ। ਮੈਂ ਤੁਹਾਡੀ ਸੈੱਟ ਕੀਤੀ ਸ਼ਖਸੀਅਤ ਦੀ ਪਾਲਣਾ ਕਰਾਂਗਾ।',
         'ਕੰਮ ਇੱਥੇ ਰੱਖੋ। ਮੈਂ ਕੰਮ ਨੂੰ ਰੀਪੋ ਵਿੱਚ ਰੱਖਾਂਗਾ।',
-        'ਮੈਨੂੰ ਸੰਦਰਭ ਦਿਓ ਅਤੇ ਮੈਂ ${label} ਮੋਡ ਵਿੱਚ ਜਵਾਬ ਦੇਵਾਂਗਾ।',
-      ],
-    },
-  },
+        'ਮੈਨੂੰ ਸੰਦਰਭ ਦਿਓ ਅਤੇ ਮੈਂ ${label} ਮੋਡ ਵਿੱਚ ਜਵਾਬ ਦੇਵਾਂਗਾ।'
+      ]
+    }
+  }
 })

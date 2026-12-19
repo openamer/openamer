@@ -93,7 +93,7 @@ export function pickStrollTarget(ledge: Ledge, fromX: number, rng: Rng = Math.ra
   const roomRight = ledge.right - fromX
   // The roomier side is taken by default; the 15% tail of the coin still sends
   // the pet the other way, which is what keeps the walk from looking mechanical.
-  const goRight = rng() < STROLL_TOWARD_ROOM === (roomRight >= roomLeft)
+  const goRight = rng() < STROLL_TOWARD_ROOM === roomRight >= roomLeft
   const room = Math.max(0, goRight ? roomRight : roomLeft)
   const minDist = Math.min(room, Math.max(span * STROLL_MIN_FRACTION, STROLL_MIN_PX))
   const dist = minDist + rng() * Math.max(0, room - minDist)
