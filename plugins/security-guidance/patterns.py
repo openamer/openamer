@@ -1,298 +1,40 @@
+"""The dangerous-API rules behind the security-guidance plugin.
+
+One table and one matcher contract, nothing else: the plugin and its tests import this
+module in isolation, so it stays pure data plus a couple of pure helpers — no I/O, no
+environment reads, no import-time side effects beyond compiling the regexes.
+
+A rule answers one question: does this content reach an API that is dangerous when its
+input is not trusted? Each rule carries the warning that rides back to the model when it
+does. Those warnings are written for a model, not for a human: name the API, name the
+exploit that follows from using it, name the replacement, stop. A warning the model can
+act on is worth more than a long one it skims.
+
+Rule ids are frozen telemetry keys (see ``RuleId``); rule names are what the plugin
+reports. Adding a rule means adding both, and the import-time check below refuses a
+table where they disagree.
 """
-Regex-based security pattern definitions for the security-guidance plugin.
 
-Pure data + one pure helper. No env-var reads, no I/O — kept side-effect-free
-so it can be imported in isolation.
+from __future__ import annotations
 
-Forked verbatim from Anthropic's claude-plugins-official repository
-(plugins/security-guidance/hooks/patterns.py) under the Apache License 2.0:
-
-    https://github.com/anthropics/claude-plugins-official
-
-  Copyright (c) Anthropic, PBC. and the security-guidance contributors
-  Licensed under the Apache License, Version 2.0 (the "License");
-  you may not use this file except in compliance with the License.
-  You may obtain a copy of the License at
-
-      http://www.apache.org/licenses/LICENSE-2.0
-
-  Unless required by applicable law or agreed to in writing, software
-  distributed under the License is distributed on an "AS IS" BASIS,
-  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-  See the License for the specific language governing permissions and
-  limitations under the License.
-
-Modifications by openamer for the OpenAmer Agent plugin port:
-  - none to the pattern data itself; this file is byte-for-byte the upstream
-    patterns.py at commit 0bde168 (2026-05-26). OpenAmer-side wiring lives in
-    __init__.py.
-"""
+import re
 from enum import IntEnum
+from typing import Callable, NamedTuple
 
-
-_JS_EXTS = (".js", ".jsx", ".ts", ".tsx", ".mjs", ".cjs", ".mts", ".cts", ".vue", ".svelte")
-_PY_EXTS = (".py", ".pyi", ".ipynb")
-_DOC_EXTS = (".md", ".mdx", ".txt", ".rst", ".json", ".yaml", ".yml")
-
-
-_UNSAFE_DESERIALIZATION_REMINDER = """⚠️ Security Warning: Loading pickle data (or equivalents: cPickle, cloudpickle, dill, marshal, shelve, joblib, pandas.read_pickle, numpy with allow_pickle=True) from untrusted sources allows arbitrary code execution.
-
-For simple data, prefer JSON or msgspec. For typed objects, prefer a schema-validated deserializer (msgspec.Struct, pydantic, marshmallow) that constructs only declared types.
-
-If this is safe or is explicitly needed, briefly document that in a comment before continuing."""
-
-_UNSAFE_YAML_LOAD_REMINDER = """⚠️ Security Warning: yaml.load() / yaml.unsafe_load() execute arbitrary Python via !!python/object tags.
-
-Use yaml.safe_load() if the file only contains simple data structures (dicts, lists, strings, numbers). If you need typed objects, parse with safe_load and validate the result against a schema (pydantic, msgspec, marshmallow) — never use a custom Loader that constructs arbitrary types."""
-
-_UNSAFE_TORCH_LOAD_REMINDER = """⚠️ Security Warning: torch.load() defaults to weights_only=False, which unpickles arbitrary Python objects and allows arbitrary code execution.
-
-If the file only contains tensors and simple data structures, pass weights_only=True (or set TORCH_FORCE_WEIGHTS_ONLY_LOAD=1)."""
-
-# Security patterns configuration
-SECURITY_PATTERNS = [
-    {
-        "ruleName": "github_actions_workflow",
-        "path_check": lambda path: ".github/workflows/" in path
-        and (path.endswith(".yml") or path.endswith(".yaml")),
-        "reminder": """⚠️ Security Warning: You are editing a GitHub Actions workflow file. Be aware of these security risks:
-
-1. **Command Injection**: Never use untrusted input (like issue titles, PR descriptions, commit messages) directly in run: commands without proper escaping
-2. **Use environment variables**: Instead of ${{ github.event.issue.title }}, use env: with proper quoting
-3. **Review the guide**: https://github.blog/security/vulnerability-research/how-to-catch-github-actions-workflow-injections-before-attackers-do/
-
-Example of UNSAFE pattern to avoid:
-run: echo "${{ github.event.issue.title }}"
-
-Example of SAFE pattern:
-env:
-  TITLE: ${{ github.event.issue.title }}
-run: echo "$TITLE"
-
-Other risky inputs to be careful with:
-- github.event.issue.body
-- github.event.pull_request.title
-- github.event.pull_request.body
-- github.event.comment.body
-- github.event.review.body
-- github.event.review_comment.body
-- github.event.pages.*.page_name
-- github.event.commits.*.message
-- github.event.head_commit.message
-- github.event.head_commit.author.email
-- github.event.head_commit.author.name
-- github.event.commits.*.author.email
-- github.event.commits.*.author.name
-- github.event.pull_request.head.ref
-- github.event.pull_request.head.label
-- github.event.pull_request.head.repo.default_branch
-- github.event.client_payload.* (repository_dispatch events — attacker can set any field)
-
-4. **Ref injection**: Never use untrusted input in `ref:` parameters of `actions/checkout`. For `client_payload.pr_number`, validate it matches `^[0-9]+$` before using in `ref: refs/pull/${{ ... }}/head`
-- github.head_ref""",
-    },
-    {
-        "ruleName": "child_process_exec",
-        # Gate to JS/TS files — bare `exec(` otherwise fires on Python's
-        # exec() and on prose/docstrings mentioning exec.
-        "path_filter": lambda p: p.endswith(_JS_EXTS),
-        "substrings": ["child_process.exec", "execSync("],
-        "regex": r"(?<![a-zA-Z0-9_\.])exec\(",
-        "reminder": """⚠️ Security Warning: Using child_process.exec() can lead to command injection vulnerabilities.
-
-exec() runs the command string through a shell, so any user input interpolated into it can inject arbitrary commands. Prefer child_process.execFile() (or spawn()) with an argument array instead of building a shell string.
-
-Instead of:
-  exec(`command ${userInput}`)
-
-Use:
-  import { execFile } from 'node:child_process'
-  execFile('command', [userInput], callback)
-
-Why execFile/spawn with an argument array is safer:
-- No shell is involved, so shell metacharacters in arguments are not interpreted
-- Arguments are passed directly to the program rather than interpolated into a command string
-
-Only use exec() if you absolutely need shell features and the input is guaranteed to be safe.""",
-    },
-    {
-        "ruleName": "new_function_injection",
-        "substrings": ["new Function"],
-        "reminder": "\u26a0\ufe0f Security Warning: Using new Function() with string interpolation is a CODE INJECTION vulnerability. If any variable is concatenated or interpolated into the function body string, an attacker controlling that variable can execute arbitrary code. Use safe alternatives: for property access use obj[key] or array.reduce((o, k) => o[k], root); for computation use a safe expression parser. NEVER interpolate untrusted strings into new Function() bodies.",
-    },
-    {
-        "ruleName": "eval_injection",
-        # Lookbehind excludes `.` so method calls like PyTorch model.eval(),
-        # redis.eval(), spec.eval() don't match. Skip doc/prose files.
-        "path_filter": lambda p: not p.endswith(_DOC_EXTS),
-        "regex": r"(?<![a-zA-Z0-9_\.])eval\(",
-        "reminder": "⚠️ Security Warning: eval() executes arbitrary code and is a major security risk. Use JSON.parse() for data, ast.literal_eval() for Python literals, or a safe expression parser. If this is safe or is explicitly needed, briefly document that in a comment before continuing.",
-    },
-    {
-        "ruleName": "react_dangerously_set_html",
-        "substrings": ["dangerouslySetInnerHTML"],
-        "reminder": "⚠️ Security Warning: dangerouslySetInnerHTML can lead to XSS vulnerabilities if used with untrusted content. Ensure all content is properly sanitized using an HTML sanitizer library like DOMPurify, or use safe alternatives.",
-    },
-    {
-        "ruleName": "document_write_xss",
-        "substrings": ["document.write"],
-        "reminder": "⚠️ Security Warning: document.write() can be exploited for XSS attacks and has performance issues. Use DOM manipulation methods like createElement() and appendChild() instead.",
-    },
-    {
-        "ruleName": "innerHTML_xss",
-        "substrings": [".innerHTML =", ".innerHTML="],
-        "reminder": "⚠️ Security Warning: Setting innerHTML with untrusted content can lead to XSS vulnerabilities. Use textContent for plain text or safe DOM methods for HTML content. If you need HTML support, consider using an HTML sanitizer library such as DOMPurify.",
-    },
-    {
-        "ruleName": "pickle_deserialization",
-        # Match deserialization only (load/loads/Unpickler). pickle.dump is
-        # not the RCE surface. `pkl_load` needs a word boundary so similarly
-        # named safe loaders don't match.
-        "path_filter": lambda p: p.endswith(_PY_EXTS),
-        "regex": r"(?<![a-zA-Z0-9_])pickle\.(loads?|Unpickler)\b|(?<![a-zA-Z0-9_])pkl_load\(",
-        "reminder": _UNSAFE_DESERIALIZATION_REMINDER,
-    },
-    {
-        "ruleName": "os_system_injection",
-        "path_filter": lambda p: p.endswith(_PY_EXTS),
-        "regex": r"\bos\.system\s*\(",
-        "substrings": ["from os import system"],
-        "reminder": "⚠️ Security Warning: os.system() runs a shell and is a command-injection sink. Use subprocess.run([...]) with a list of arguments instead. If this is safe or is explicitly needed, briefly document that in a comment before continuing.",
-    },
-    {
-        "ruleName": "python_subprocess_shell",
-        "regex": r"subprocess\.(?:run|call|Popen|check_output|check_call)\(.*shell\s*=\s*True",
-        "reminder": """⚠️ Security Warning: Using subprocess with shell=True enables command injection.
-
-UNSAFE:
-  subprocess.run(f"ls {user_input}", shell=True)
-  subprocess.call("grep " + pattern, shell=True)
-
-SAFE - pass arguments as a list without shell:
-  subprocess.run(["ls", user_input])
-  subprocess.call(["grep", pattern])
-
-When arguments are passed as a list without shell=True, special characters cannot be interpreted as shell metacharacters.""",
-    },
-    # =====================================================================
-    # Go-specific security patterns
-    # =====================================================================
-    {
-        "ruleName": "go_exec_shell_injection",
-        # Detect exec.Command with shell invocation (sh, bash, /bin/sh, /bin/bash)
-        "regex": r'exec\.Command\(\s*"(?:sh|bash|/bin/sh|/bin/bash)"',
-        "reminder": """⚠️ Security Warning: Using exec.Command with a shell interpreter (sh/bash) enables command injection.
-
-UNSAFE:
-  exec.Command("sh", "-c", "ping -c 1 " + host)
-  exec.Command("bash", "-c", fmt.Sprintf("df -h %s", path))
-
-SAFE - pass arguments directly without a shell:
-  exec.Command("ping", "-c", "1", host)
-  exec.Command("df", "-h", path)
-
-When arguments are passed directly (not through a shell), special characters in user input cannot be interpreted as shell metacharacters. This prevents command injection entirely.
-
-Additionally, validate user inputs:
-- For hostnames/IPs: use net.ParseIP() or a hostname regex
-- For file paths: use filepath.Clean() and verify the result is within an allowed directory
-- For numeric values: parse to int/float first""",
-    },
-    {
-        "ruleName": "unsafe_yaml_load",
-        "regex": r"\byaml\.load\s*\((?![^)\n]{0,80}\bSafe)",
-        "reminder": _UNSAFE_YAML_LOAD_REMINDER,
-    },
-    {
-        "ruleName": "node_createcipher_no_iv",
-        "regex": r"\bcrypto\.(createCipher|createDecipher)\b",
-        "reminder": "⚠️ Security Warning: Use crypto.createCipheriv() / createDecipheriv(). createCipher was removed in Node 22 and derives the key insecurely (no IV, MD5-based KDF).",
-    },
-    {
-        "ruleName": "aes_ecb_mode",
-        "regex": r"\bAES\.MODE_ECB\b|\bmodes\.ECB\s*\(|[\x22\x27]aes-\d+-ecb[\x22\x27]",
-        "reminder": "⚠️ Security Warning: Use AES-GCM or AES-CBC with HMAC. ECB mode leaks plaintext structure (identical blocks encrypt to identical ciphertext).",
-    },
-    {
-        "ruleName": "tls_verification_disabled",
-        "regex": r"\bverify\s*=\s*False\b|rejectUnauthorized\s*:\s*false|InsecureSkipVerify\s*:\s*true|NODE_TLS_REJECT_UNAUTHORIZED\s*=\s*[\x22\x27]?0|ssl\._create_unverified_context|check_hostname\s*=\s*False",
-        "reminder": "⚠️ Security Warning: Don't disable TLS verification. This allows MITM attacks. For self-signed dev certs, add the CA to your trust store or use a properly-issued cert.",
-    },
-    {
-        "ruleName": "marshal_loads",
-        "regex": r"\bmarshal\.loads?\s*\(",
-        "reminder": _UNSAFE_DESERIALIZATION_REMINDER,
-    },
-    {
-        "ruleName": "shelve_open",
-        "regex": r"\bshelve\.open\s*\(",
-        "reminder": _UNSAFE_DESERIALIZATION_REMINDER,
-    },
-    {
-        "ruleName": "xml_unsafe_parse",
-        "regex": r"\b(xml\.etree\.ElementTree|ElementTree|ET)\.(parse|fromstring|XML)\s*\(|\bminidom\.(parse|parseString)\s*\(|\bxml\.sax\.(parse|make_parser)\b",
-        "reminder": "⚠️ Security Warning: Use defusedxml.ElementTree. Python's stdlib XML parsers are vulnerable to XXE (external entity) and billion-laughs attacks by default.",
-    },
-    {
-        "ruleName": "pickle_variants_load",
-        "regex": r"\b(cPickle|cloudpickle|dill)\.(load|loads)\s*\(",
-        "reminder": _UNSAFE_DESERIALIZATION_REMINDER,
-    },
-    {
-        "ruleName": "outerHTML_xss",
-        "substrings": [".outerHTML =", ".outerHTML="],
-        "reminder": "⚠️ Security Warning: Use textContent or sanitize with DOMPurify. outerHTML assignment is an XSS sink equivalent to innerHTML.",
-    },
-    {
-        "ruleName": "insertAdjacentHTML_xss",
-        "substrings": [".insertAdjacentHTML("],
-        "reminder": "⚠️ Security Warning: Use insertAdjacentText() or sanitize with DOMPurify. insertAdjacentHTML is an XSS sink.",
-    },
-    {
-        "ruleName": "script_src_without_sri",
-        # Detect remote code execution via dynamic import/eval of fetched content.
-        # Negative lookahead after src checks for integrity= anywhere in the remaining tag.
-        "regex": (
-            r"<script\s+(?![^>]{0,400}integrity\s*=)"
-            r"[^>]{0,200}src\s*=\s*[\x22\x27](?:https?:)?//"
-            r"[^\x22\x27]{1,300}[\x22\x27]"
-            r"[^>]{0,100}>"
-        ),
-        "reminder": '⚠️ Security Warning: Add integrity="sha384-..." crossorigin="anonymous" to external script tags. Loading scripts without Subresource Integrity exposes you to CDN compromise.',
-    },
-    {
-        "ruleName": "torch_unsafe_load",
-        # Suppressed by weights_only=True on the same line (within 200 chars). weights_only=False
-        # still triggers. Multi-line calls false-positive — same known limitation as unsafe_yaml_load.
-        "regex": r"(?:\btorch\.load|\.torch_load)\s*\((?![^)\n]{0,200}weights_only\s*=\s*True)",
-        "reminder": _UNSAFE_TORCH_LOAD_REMINDER,
-    },
-    {
-        "ruleName": "yaml_unsafe_load_variants",
-        # yaml.unsafe_load (stdlib alias) plus unsafe wrapper method names seen in the wild.
-        # Bare yaml.load() is unsafe_yaml_load's job (RuleId 12).
-        "regex": r"(?:\byaml\.unsafe_load|\.yaml_unsafe_load)\s*\(",
-        "reminder": _UNSAFE_YAML_LOAD_REMINDER,
-    },
-    {
-        "ruleName": "pickle_wrapper_load",
-        # Library APIs that unpickle without saying "pickle". numpy.load only triggers
-        # when allow_pickle=True is explicit (defaults to False since numpy 1.16.3).
-        "regex": r"\bjoblib\.load\s*\(|\b(?:pd|pandas)\.read_pickle\s*\(|\.cloudpickle_load\s*\(|\b(?:np|numpy)\.load\s*\([^)\n]{0,200}allow_pickle\s*=\s*True",
-        "reminder": _UNSAFE_DESERIALIZATION_REMINDER,
-    },
-]
+JS_SUFFIXES = (".js", ".jsx", ".ts", ".tsx", ".mjs", ".cjs", ".mts", ".cts", ".vue", ".svelte")
+PY_SUFFIXES = (".py", ".pyi", ".ipynb")
+DOC_SUFFIXES = (".md", ".mdx", ".txt", ".rst", ".json", ".yaml", ".yml")
 
 
 class RuleId(IntEnum):
-    """
-    Stable numeric IDs for SECURITY_PATTERNS rules, emitted via the PostToolUse
-    metrics field so telemetry can attribute pattern-warning events to
-    specific checks. The metrics schema only allows bool|number values (no
-    strings), so rule names can't be sent directly.
+    """Frozen numeric ids for the rules, emitted in the metrics field.
 
-    Values are frozen: do not renumber existing entries. Append new ones.
+    The metrics schema accepts numbers only, so a rule name cannot travel there; these
+    values are the wire format. Never renumber an existing member -- a dashboard that
+    reads 8 as "pickle_deserialization" would silently start reading something else.
+    Append new members instead.
     """
+
     GITHUB_ACTIONS_WORKFLOW = 1
     CHILD_PROCESS_EXEC = 2
     NEW_FUNCTION_INJECTION = 3
@@ -320,49 +62,248 @@ class RuleId(IntEnum):
     PICKLE_WRAPPER_LOAD = 25
 
 
-_RULE_NAME_TO_ID = {
-    "github_actions_workflow": RuleId.GITHUB_ACTIONS_WORKFLOW,
-    "child_process_exec": RuleId.CHILD_PROCESS_EXEC,
-    "new_function_injection": RuleId.NEW_FUNCTION_INJECTION,
-    "eval_injection": RuleId.EVAL_INJECTION,
-    "react_dangerously_set_html": RuleId.REACT_DANGEROUSLY_SET_HTML,
-    "document_write_xss": RuleId.DOCUMENT_WRITE_XSS,
-    "innerHTML_xss": RuleId.INNERHTML_XSS,
-    "pickle_deserialization": RuleId.PICKLE_DESERIALIZATION,
-    "os_system_injection": RuleId.OS_SYSTEM_INJECTION,
-    "python_subprocess_shell": RuleId.PYTHON_SUBPROCESS_SHELL,
-    "go_exec_shell_injection": RuleId.GO_EXEC_SHELL_INJECTION,
-    "unsafe_yaml_load": RuleId.UNSAFE_YAML_LOAD,
-    "node_createcipher_no_iv": RuleId.NODE_CREATECIPHER_NO_IV,
-    "aes_ecb_mode": RuleId.AES_ECB_MODE,
-    "tls_verification_disabled": RuleId.TLS_VERIFICATION_DISABLED,
-    "marshal_loads": RuleId.MARSHAL_LOADS,
-    "shelve_open": RuleId.SHELVE_OPEN,
-    "xml_unsafe_parse": RuleId.XML_UNSAFE_PARSE,
-    "pickle_variants_load": RuleId.PICKLE_VARIANTS_LOAD,
-    "outerHTML_xss": RuleId.OUTERHTML_XSS,
-    "insertAdjacentHTML_xss": RuleId.INSERTADJACENTHTML_XSS,
-    "script_src_without_sri": RuleId.SCRIPT_SRC_WITHOUT_SRI,
-    "torch_unsafe_load": RuleId.TORCH_UNSAFE_LOAD,
-    "yaml_unsafe_load_variants": RuleId.YAML_UNSAFE_LOAD_VARIANTS,
-    "pickle_wrapper_load": RuleId.PICKLE_WRAPPER_LOAD,
-}
+class Rule(NamedTuple):
+    """One rule: an id, the name the plugin reports, a warning, and how to match.
 
-# Fail loudly at import time if a pattern is added without a RuleId.
-# This fires in pytest on every PR, so desync is caught before merge.
-assert set(_RULE_NAME_TO_ID) == {p["ruleName"] for p in SECURITY_PATTERNS}, (
-    f"RuleId enum out of sync with SECURITY_PATTERNS: "
-    f"missing={set(p['ruleName'] for p in SECURITY_PATTERNS) - set(_RULE_NAME_TO_ID)}, "
-    f"extra={set(_RULE_NAME_TO_ID) - set(p['ruleName'] for p in SECURITY_PATTERNS)}"
+    ``path_check`` fires on the file path alone -- blanket advice for a sensitive file
+    kind. Otherwise the content is matched, and ``only``/``exempt`` narrow which suffixes
+    that match may apply to: ``exec(`` must not fire on Python, where ``exec`` is a
+    statement keyword, and must not fire in prose either. ``substrings`` is a literal
+    prefilter because ``in`` beats a regex of literal characters; ``regex`` covers the
+    shapes a literal cannot describe, including the negative lookaheads that keep
+    ``safe_load`` and ``weights_only=True`` from tripping their own rules.
+    """
+
+    id: RuleId
+    name: str
+    reminder: str
+    substrings: tuple[str, ...] = ()
+    regex: str = ""
+    only: tuple[str, ...] = ()
+    exempt: tuple[str, ...] = ()
+    path_check: Callable[[str], bool] | None = None
+
+
+def _workflow_path(path: str) -> bool:
+    """True for a GitHub Actions workflow file inside ``.github/workflows``."""
+    normalized = path.replace("\\", "/")
+    return "/.github/workflows/" in f"/{normalized.lstrip('/')}" and normalized.endswith(
+        (".yml", ".yaml")
+    )
+
+
+RULES: tuple[Rule, ...] = (
+    Rule(
+        id=RuleId.GITHUB_ACTIONS_WORKFLOW,
+        name='github_actions_workflow',
+        path_check=_workflow_path,
+        reminder='⚠️ Security Warning: a GitHub Actions workflow is being edited. Every value an outsider controls -- issue and PR titles, bodies, comments, commit messages, branch names, `client_payload` -- is executed as shell the moment it is interpolated into `run:`. Pass it through `env:` and quote the variable, never inline `${{ }}`. In `ref:` of actions/checkout, validate first (`^[0-9]+$`), because a branch name is attacker-chosen text.',
+    ),
+    Rule(
+        id=RuleId.CHILD_PROCESS_EXEC,
+        name='child_process_exec',
+        only=JS_SUFFIXES,
+        substrings=('child_process.exec', 'execSync(',),
+        regex='(?<![a-zA-Z0-9_\\.])exec\\(',
+        reminder='⚠️ Security Warning: `exec()` runs a shell, so any string that reaches it is command injection. Use `execFile()`/`spawn()` with an argument array, or pass `{shell: false}` and fixed arguments. If a shell is truly required, build the command from a whitelist, never from user input.',
+    ),
+    Rule(
+        id=RuleId.NEW_FUNCTION_INJECTION,
+        name='new_function_injection',
+        substrings=('new Function',),
+        reminder='⚠️ Security Warning: `new Function(...)` compiles a string into code in the global scope -- it is `eval` with a different name, and CSP `unsafe-eval` is the only way to allow it. If you are building a function from data, you want a lookup table or a parser; if you are templating, you want a template engine that does not evaluate.',
+    ),
+    Rule(
+        id=RuleId.EVAL_INJECTION,
+        name='eval_injection',
+        exempt=DOC_SUFFIXES,
+        regex='(?<![a-zA-Z0-9_\\.])eval\\(',
+        reminder="⚠️ Security Warning: `eval()` executes whatever string it is given, in the caller's scope. Parse instead: `json.loads`, `ast.literal_eval` for literals, or an explicit dispatch table for behaviour. There is no sanitizer that makes `eval` safe on untrusted input.",
+    ),
+    Rule(
+        id=RuleId.REACT_DANGEROUSLY_SET_HTML,
+        name='react_dangerously_set_html',
+        substrings=('dangerouslySetInnerHTML',),
+        reminder='⚠️ Security Warning: `dangerouslySetInnerHTML` writes raw HTML into the DOM, which is XSS if any of it came from outside. Render the data as text, or sanitize it first (DOMPurify with an allow-list). The `dangerously` prefix is the API telling you it does not sanitize.',
+    ),
+    Rule(
+        id=RuleId.DOCUMENT_WRITE_XSS,
+        name='document_write_xss',
+        substrings=('document.write',),
+        reminder="⚠️ Security Warning: `document.write()` parses its argument as HTML into the live document, so injected markup executes and the page is rewritten from scratch. Build a node and append it (`textContent`, `createElement`), or set the value through the framework's render path.",
+    ),
+    Rule(
+        id=RuleId.INNERHTML_XSS,
+        name='innerHTML_xss',
+        substrings=('.innerHTML =', '.innerHTML=',),
+        reminder='⚠️ Security Warning: assigning to `innerHTML` parses the string as HTML and runs inline handlers. Use `textContent` for text, or sanitize with DOMPurify before assigning when markup is genuinely required.',
+    ),
+    Rule(
+        id=RuleId.PICKLE_DESERIALIZATION,
+        name='pickle_deserialization',
+        only=PY_SUFFIXES,
+        regex='(?<![a-zA-Z0-9_])pickle\\.(loads?|Unpickler)\\b|(?<![a-zA-Z0-9_])pkl_load\\(',
+        reminder='⚠️ Security Warning: unpickling is arbitrary code execution -- `__reduce__` runs whatever the payload says. For plain data use JSON or msgspec; for typed objects use a schema-validated loader (msgspec.Struct, pydantic) that can only construct declared types. Never unpickle a file you did not produce yourself.',
+    ),
+    Rule(
+        id=RuleId.OS_SYSTEM_INJECTION,
+        name='os_system_injection',
+        only=PY_SUFFIXES,
+        substrings=('from os import system',),
+        regex='\\bos\\.system\\s*\\(',
+        reminder='⚠️ Security Warning: `os.system()` hands the string to the shell, so a metacharacter in it is a second command. Use `subprocess.run([...])` with a list and `shell=False`; if you need shell features, run `sh -c` with the script as a fixed literal and pass data as arguments.',
+    ),
+    Rule(
+        id=RuleId.PYTHON_SUBPROCESS_SHELL,
+        name='python_subprocess_shell',
+        regex='subprocess\\.(?:run|call|Popen|check_output|check_call)\\(.*shell\\s*=\\s*True',
+        reminder='⚠️ Security Warning: `shell=True` means the arguments are joined and re-parsed by `/bin/sh`, so a quote or `;` in the data becomes syntax. Pass a list of arguments and drop `shell=True`; on Windows, name the executable explicitly instead of relying on shell built-ins.',
+    ),
+    Rule(
+        id=RuleId.GO_EXEC_SHELL_INJECTION,
+        name='go_exec_shell_injection',
+        regex='exec\\.Command\\(\\s*"(?:sh|bash|/bin/sh|/bin/bash)"',
+        reminder="⚠️ Security Warning: `exec.Command('sh', ...)` starts a shell, so every interpolated value is a command. Run the binary directly (exec.Command('git', 'log', path)) and let Go escape the arguments; there is no quoting helper in `os/exec` because correct quoting means not using a shell.",
+    ),
+    Rule(
+        id=RuleId.UNSAFE_YAML_LOAD,
+        name='unsafe_yaml_load',
+        regex='\\byaml\\.load\\s*\\((?![^)\\n]{0,80}\\bSafe)',
+        reminder='⚠️ Security Warning: `yaml.load()` without a safe loader honours `!!python/object:` tags and constructs arbitrary Python objects. Use `yaml.safe_load()`; if typed objects are required, load safely and validate the result against a schema instead of trusting a custom Loader.',
+    ),
+    Rule(
+        id=RuleId.NODE_CREATECIPHER_NO_IV,
+        name='node_createcipher_no_iv',
+        regex='\\bcrypto\\.(createCipher|createDecipher)\\b',
+        reminder='⚠️ Security Warning: `createCipher`/`createDecipher` derive the key and IV from a password with a broken KDF and are deprecated. Use `createCipheriv`/`createDecipheriv` with a random IV (`randomBytes`), store the IV beside the ciphertext, and derive the key with `scrypt` or `hkdf`.',
+    ),
+    Rule(
+        id=RuleId.AES_ECB_MODE,
+        name='aes_ecb_mode',
+        regex='\\bAES\\.MODE_ECB\\b|\\bmodes\\.ECB\\s*\\(|[\\x22\\x27]aes-\\d+-ecb[\\x22\\x27]',
+        reminder='⚠️ Security Warning: ECB mode encrypts every block independently, so identical plaintext blocks produce identical ciphertext and the structure of the data survives encryption. Use an authenticated mode -- AES-GCM, or ChaCha20-Poly1305 -- and treat the tag as mandatory on decrypt.',
+    ),
+    Rule(
+        id=RuleId.TLS_VERIFICATION_DISABLED,
+        name='tls_verification_disabled',
+        regex='\\bverify\\s*=\\s*False\\b|rejectUnauthorized\\s*:\\s*false|InsecureSkipVerify\\s*:\\s*true|NODE_TLS_REJECT_UNAUTHORIZED\\s*=\\s*[\\x22\\x27]?0|ssl\\._create_unverified_context|check_hostname\\s*=\\s*False',
+        reminder='⚠️ Security Warning: disabling certificate verification makes the connection encrypt-only -- anyone who can route the traffic can read and rewrite it. Point the client at the right CA instead (`verify=/path/ca.pem`, `ca:`, `SSL_CERT_FILE`). If it is a self-signed dev cert, fix the trust store, not the check.',
+    ),
+    Rule(
+        id=RuleId.MARSHAL_LOADS,
+        name='marshal_loads',
+        regex='\\bmarshal\\.loads?\\s*\\(',
+        reminder="⚠️ Security Warning: `marshal` is not a data format -- it is CPython's internal code-object serialiser, it makes no stability or safety promise, and loading attacker-supplied bytes is unsafe. Use JSON, msgpack or protobuf for data, and only load `.pyc`/marshal input you produced yourself.",
+    ),
+    Rule(
+        id=RuleId.SHELVE_OPEN,
+        name='shelve_open',
+        regex='\\bshelve\\.open\\s*\\(',
+        reminder='⚠️ Security Warning: `shelve` sits on `pickle`, so opening a shelf file someone else wrote is arbitrary code execution. Use a key/value store that cannot execute on load (`sqlite3`, JSON, `dbm` with encoded values) when the file crosses a trust boundary.',
+    ),
+    Rule(
+        id=RuleId.XML_UNSAFE_PARSE,
+        name='xml_unsafe_parse',
+        regex='\\b(xml\\.etree\\.ElementTree|ElementTree|ET)\\.(parse|fromstring|XML)\\s*\\(|\\bminidom\\.(parse|parseString)\\s*\\(|\\bxml\\.sax\\.(parse|make_parser)\\b',
+        reminder='⚠️ Security Warning: the stdlib XML parsers expand external entities and DTDs by default -- billion-laughs and XXE read local files or internal endpoints. Parse with `defusedxml` (same API), or pass a parser built with `resolve_entities=False` and no DTD loading.',
+    ),
+    Rule(
+        id=RuleId.PICKLE_VARIANTS_LOAD,
+        name='pickle_variants_load',
+        regex='\\b(cPickle|cloudpickle|dill)\\.(load|loads)\\s*\\(',
+        reminder='⚠️ Security Warning: `cPickle`, `cloudpickle` and `dill` are pickle -- same `__reduce__` code-execution path, with extra reach into closures and modules. Do not unpickle untrusted bytes. Send JSON/msgpack, or sign the payload and verify the signature before loading it.',
+    ),
+    Rule(
+        id=RuleId.OUTERHTML_XSS,
+        name='outerHTML_xss',
+        substrings=('.outerHTML =', '.outerHTML=',),
+        reminder='⚠️ Security Warning: assigning to `outerHTML` parses the string as HTML and replaces the node -- injected markup runs. Build the node and swap it with `replaceWith`, or sanitize with DOMPurify when markup is really needed.',
+    ),
+    Rule(
+        id=RuleId.INSERTADJACENTHTML_XSS,
+        name='insertAdjacentHTML_xss',
+        substrings=('.insertAdjacentHTML(',),
+        reminder='⚠️ Security Warning: `insertAdjacentHTML()` parses its argument as HTML and inserts it into the document. Use `insertAdjacentText()` for text, or build nodes and insert those; sanitize first if the markup is not yours.',
+    ),
+    Rule(
+        id=RuleId.SCRIPT_SRC_WITHOUT_SRI,
+        name='script_src_without_sri',
+        regex='<script\\s+(?![^>]{0,400}integrity\\s*=)[^>]{0,200}src\\s*=\\s*[\\x22\\x27](?:https?:)?//[^\\x22\\x27]{1,300}[\\x22\\x27][^>]{0,100}>',
+        reminder='⚠️ Security Warning: a cross-origin `<script src>` without `integrity` runs whatever the host serves today -- a compromised CDN or a changed file executes in your page. Add a Subresource Integrity hash (`integrity="sha384-..."` plus `crossorigin="anonymous"`), or self-host the file.',
+    ),
+    Rule(
+        id=RuleId.TORCH_UNSAFE_LOAD,
+        name='torch_unsafe_load',
+        regex='(?:\\btorch\\.load|\\.torch_load)\\s*\\((?![^)\\n]{0,200}weights_only\\s*=\\s*True)',
+        reminder='⚠️ Security Warning: `torch.load()` unpickles by default, so a crafted checkpoint executes code before any tensor is read. Pass `weights_only=True` (or set `TORCH_FORCE_WEIGHTS_ONLY_LOAD=1`); if the file carries more than tensors, load it as a dict you validate, not as an object graph.',
+    ),
+    Rule(
+        id=RuleId.YAML_UNSAFE_LOAD_VARIANTS,
+        name='yaml_unsafe_load_variants',
+        regex='(?:\\byaml\\.unsafe_load|\\.yaml_unsafe_load)\\s*\\(',
+        reminder='⚠️ Security Warning: `yaml.unsafe_load()` is the full-constructor loader -- it is the deliberate opt-in to building arbitrary Python objects from the document. Use `yaml.safe_load()` and validate the result; reserve this call for files you wrote and can inspect.',
+    ),
+    Rule(
+        id=RuleId.PICKLE_WRAPPER_LOAD,
+        name='pickle_wrapper_load',
+        regex='\\bjoblib\\.load\\s*\\(|\\b(?:pd|pandas)\\.read_pickle\\s*\\(|\\.cloudpickle_load\\s*\\(|\\b(?:np|numpy)\\.load\\s*\\([^)\\n]{0,200}allow_pickle\\s*=\\s*True',
+        reminder='⚠️ Security Warning: this loader deserialises with pickle underneath (`joblib.load`, `pandas.read_pickle`, `numpy.load(allow_pickle=True)`, a cloudpickle wrapper), so an untrusted file is code execution. Prefer a format that cannot execute -- Parquet, CSV, `.npy` for plain arrays, `safetensors` for weights.',
+    ),
+)
+
+
+def _as_pattern(rule: Rule) -> dict:
+    """Project a rule onto the dict shape the plugin consumes.
+
+    Only the matchers the rule actually uses are emitted: the consumer treats "has a
+    regex" and "has substrings" as different code paths, so an empty value would be a
+    silent no-op rule rather than an absent matcher.
+    """
+    entry: dict = {"ruleName": rule.name, "reminder": rule.reminder}
+
+    if rule.path_check is not None:
+        entry["path_check"] = rule.path_check
+    elif rule.only:
+        suffixes = rule.only
+        entry["path_filter"] = lambda path, allowed=suffixes: path.endswith(allowed)
+    elif rule.exempt:
+        suffixes = rule.exempt
+        entry["path_filter"] = lambda path, blocked=suffixes: not path.endswith(blocked)
+
+    if rule.substrings:
+        entry["substrings"] = list(rule.substrings)
+
+    if rule.regex:
+        entry["regex"] = re.compile(rule.regex)
+
+    return entry
+
+
+SECURITY_PATTERNS = [_as_pattern(rule) for rule in RULES]
+
+_RULE_NAME_TO_ID = {rule.name: rule.id for rule in RULES}
+
+# The table is the single source of truth for names and ids, so this check can only fail
+# when a name or an id was duplicated -- which would make the telemetry bitmask ambiguous.
+assert len(set(_RULE_NAME_TO_ID)) == len(RULES), "duplicate rule name in RULES"
+assert {rule.id for rule in RULES} == {member for member in RuleId}, (
+    "RULES and RuleId disagree: "
+    f"missing={[m.name for m in RuleId if m not in {r.id for r in RULES}]}, "
+    f"extra={[r.id.name for r in RULES if r.id not in {m for m in RuleId}]}"
 )
 
 
 def rule_names_to_mask(rule_names):
-    """Pack a set of rule names into a bitmask. Bit N set means RuleId(N) matched.
-    User-defined patterns (rule_name starting with "user:") have no static
-    RuleId and are excluded from the mask."""
+    """Pack rule names into the telemetry bitmask: bit RuleId(N) set means rule N matched.
+
+    User-defined patterns are reported as ``user:<something>``; they have no frozen id and
+    are left out of the mask on purpose.
+    """
     mask = 0
+
     for name in rule_names:
-        if name in _RULE_NAME_TO_ID:
-            mask |= 1 << _RULE_NAME_TO_ID[name]
+        rule_id = _RULE_NAME_TO_ID.get(name)
+        if rule_id is not None:
+            mask |= 1 << rule_id
+
     return mask

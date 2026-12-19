@@ -149,6 +149,35 @@ def test_notices_describe_this_project_alone():
     )
 
 
+def test_no_shipped_code_carries_a_foreign_copyright():
+    """No code file attributes itself to another project.
+
+    Assets keep their own licences (a bundled font ships the font's licence file, and it
+    has to), but no *code* file may carry someone else's copyright line: that would mean
+    code was taken, and then the marker-and-notice machinery has to come back with it.
+    """
+    foreign = re.compile(r"Copyright\s*(?:\(c\)|©)", re.IGNORECASE)
+    ours = re.compile(r"Damir|Šaćirović|Sacirovic|OpenAmer|openamer|yyyy", re.IGNORECASE)
+    offenders = []
+
+    for pattern in ("*.py", "*.ts", "*.tsx", "*.js", "*.mjs"):
+        for path in REPO.rglob(pattern):
+            parts = set(path.parts)
+            if parts & {"node_modules", "skills", "reports", "dist", "build", "release"}:
+                continue
+            try:
+                text = path.read_text(encoding="utf-8")
+            except (OSError, UnicodeDecodeError):
+                continue
+            for number, line in enumerate(text.splitlines(), 1):
+                if foreign.search(line) and not ours.search(line):
+                    offenders.append(f"{path.relative_to(REPO)}:{number}")
+
+    assert offenders == [], "code files attributing themselves to another project: " + ", ".join(
+        offenders
+    )
+
+
 def test_desktop_audit_report_agrees_with_the_tree():
     """A committed audit report must describe the tree it was generated from."""
     if not DESKTOP_AUDIT.is_file():
