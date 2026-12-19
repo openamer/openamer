@@ -5,15 +5,15 @@
   "upstream_only_dropped": 2780,
   "classes": {
     "IDENTICAL": 0,
-    "COSMETIC": 116,
+    "COSMETIC": 114,
     "MINOR": 147,
-    "SUBSTANTIVE": 671
+    "SUBSTANTIVE": 673
   },
   "lines": {
     "IDENTICAL": 0,
-    "COSMETIC": 10516,
+    "COSMETIC": 10397,
     "MINOR": 27577,
-    "SUBSTANTIVE": 307601
+    "SUBSTANTIVE": 307720
   },
   "identical_files": [],
   "files_with_marker": [
@@ -57,9 +57,7 @@
     "components/assistant-ui/ansi-text.tsx",
     "components/assistant-ui/embeds/alert.test.tsx",
     "components/assistant-ui/embeds/frame-embed.tsx",
-    "components/assistant-ui/embeds/providers/index.ts",
     "components/assistant-ui/embeds/providers/maps.ts",
-    "components/assistant-ui/embeds/providers/youtube.ts",
     "components/assistant-ui/embeds/rich-boundary.tsx",
     "components/assistant-ui/embeds/scroll-gate.tsx",
     "components/assistant-ui/embeds/spotify-embed.tsx",
@@ -497,6 +495,7 @@
     "components/assistant-ui/embeds/index.ts",
     "components/assistant-ui/embeds/mermaid-embed.tsx",
     "components/assistant-ui/embeds/providers/detect.test.ts",
+    "components/assistant-ui/embeds/providers/index.ts",
     "components/assistant-ui/embeds/providers/instagram.ts",
     "components/assistant-ui/embeds/providers/pinterest.ts",
     "components/assistant-ui/embeds/providers/spotify.ts",
@@ -504,6 +503,7 @@
     "components/assistant-ui/embeds/providers/twitter.ts",
     "components/assistant-ui/embeds/providers/types.ts",
     "components/assistant-ui/embeds/providers/vimeo.ts",
+    "components/assistant-ui/embeds/providers/youtube.ts",
     "components/assistant-ui/embeds/registry.tsx",
     "components/assistant-ui/embeds/social-embed.tsx",
     "components/assistant-ui/embeds/types.ts",
