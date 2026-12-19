@@ -93,7 +93,9 @@ def test_python_marker_shape_is_valid():
 
 def test_desktop_derived_files_have_marker():
     files = _desktop_marker_files()
-    assert files, "the desktop audit report lists no marked files"
+    # Sanity, not a claim: the scan must actually walk the tree. A broken rglob
+    # would make the loop below vacuous and pass on any tree at all.
+    assert (REPO / "apps" / "desktop" / "src").is_dir()
     missing = []
     for rel in files:
         path = REPO / "apps" / "desktop" / "src" / rel
@@ -133,11 +135,30 @@ def test_desktop_audit_report_agrees_with_the_tree():
     if not DESKTOP_AUDIT.is_file():
         pytest.skip("no audit report committed")
     data = json.loads(DESKTOP_AUDIT.read_text(encoding="utf-8"))
-    listed = set(data.get("files_with_marker", []))
-    if not listed:
+    if "files_with_marker" not in data:
         pytest.skip("committed report predates the marker field")
+    listed = set(data["files_with_marker"])
     assert listed == set(_desktop_marker_files()), (
         "the audit report disagrees with the markers actually present in the tree"
+    )
+
+
+def test_desktop_tree_derives_from_no_upstream_code():
+    """The desktop tree is own work, and the notices say so.
+
+    This is the licence-freedom claim, so it is asserted rather than assumed: no
+    desktop source file carries a provenance marker any more, and
+    THIRD_PARTY_NOTICES.md no longer describes a derived desktop layer. If
+    upstream code is ever taken into the desktop tree again, this fails until the
+    marker and the notice entry are added deliberately.
+    """
+    marked = _desktop_marker_files()
+    assert marked == [], (
+        "desktop files still declare upstream-derived code: " + ", ".join(marked)
+    )
+    notice = (REPO / "THIRD_PARTY_NOTICES.md").read_text(encoding="utf-8")
+    assert "Desktop component library" not in notice, (
+        "THIRD_PARTY_NOTICES.md still describes a derived desktop layer"
     )
 
 

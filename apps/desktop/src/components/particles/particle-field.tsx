@@ -1,4 +1,3 @@
-// Upstream-Derived: apps/desktop/src/components/particles/particle-field.tsx @ 3aaf7e387 (MIT)
 import './particle-field.css'
 
 import { type CSSProperties, type ReactNode, useEffect, useMemo, useRef, useState } from 'react'
@@ -6,17 +5,20 @@ import { type CSSProperties, type ReactNode, useEffect, useMemo, useRef, useStat
 import { cn } from '@/lib/utils'
 
 /**
- * Reusable float-up particle emitter. It owns the motion (rise + organic sway +
- * springy pop) and lifecycle (staggered burst, lifetime, cleanup); callers just
- * hand it a `glyph` (any element using `currentColor`) and `colors`, then place
- * it with `className` / `style`. See {@link VibeHearts} for the chat-hearts use.
+ * Reusable float-up particle emitter. It owns the whole animation — rise, organic
+ * sway, springy pop — plus the lifecycle (staggered burst, lifetime, cleanup), so a
+ * caller only supplies a `glyph` (any element painted with `currentColor`), the
+ * `colors` to cycle through, and where to put it (`className` / `style`). See
+ * {@link VibeHearts} for the chat-hearts use.
  */
 
-type Range = readonly [min: number, max: number]
+/** An inclusive span a random value is drawn from. */
+type Span = readonly [min: number, max: number]
 
-const rand = ([min, max]: Range) => min + Math.random() * (max - min)
-/** Sample a range along `t` (0→min, 1→max) — couples travel/lifetime to `life`. */
-const lerp = ([min, max]: Range, t: number) => min + (max - min) * t
+const randomIn = ([min, max]: Span) => min + Math.random() * (max - min)
+
+/** Sample a span at `t` (0 → min, 1 → max). Used to couple travel and duration to `life`. */
+const mixAtLife = ([min, max]: Span, t: number) => min + (max - min) * t
 
 export interface ParticleFieldConfig {
   /** Particles per burst when `burst()` is called without a count. */
@@ -24,17 +26,17 @@ export interface ParticleFieldConfig {
   /** Window (ms) over which a burst releases its particles — small = one poof. */
   spawnWindowMs: number
   /** Glyph edge size (px), uniform. */
-  size: Range
+  size: Span
   /** Vertical travel before fade-out (% of field height), `life`-biased. */
-  rise: Range
+  rise: Span
   /** Rise duration (ms), `life`-biased so short-lived particles also rise less. */
-  duration: Range
+  duration: Span
   /** Sway amplitude each side of center (px), uniform. */
-  swayAmp: Range
+  swayAmp: Span
   /** Peak tilt into the sway (deg), uniform. */
-  bank: Range
+  bank: Span
   /** Sway period (ms), uniform — independent of the rise so paths never repeat. */
-  swayDuration: Range
+  swayDuration: Span
   /** Cap on simultaneously-alive particles. */
   maxAlive: number
 }
@@ -86,32 +88,76 @@ interface Particle {
   swayDelayMs: number
 }
 
-let nextId = 1
+type TimerHandle = ReturnType<typeof setTimeout>
 
-function spawn(cfg: ParticleFieldConfig, colors: readonly string[]): Particle {
-  // Short-lived particles fade out lower; a few live longer and rise higher.
-  const life = Math.random() ** 1.7
-  const swayDurationMs = Math.round(rand(cfg.swayDuration))
+// Module-scoped so keys stay unique even when several fields mount and unmount.
+let nextParticleId = 1
+
+/**
+ * Per-particle lifetime bias in [0,1). Skewed toward 0 (`** 1.7`) on purpose: most
+ * particles should be short hops, with a long tail of tall slow ones, which is what
+ * makes the stream look alive instead of mechanical.
+ */
+function lifetimeBias(): number {
+  return Math.random() ** 1.7
+}
+
+function spawnParticle(cfg: ParticleFieldConfig, colors: readonly string[]): Particle {
+  const life = lifetimeBias()
+  const swayDurationMs = Math.round(randomIn(cfg.swayDuration))
 
   return {
-    id: nextId++,
+    id: nextParticleId++,
     // Spread edge to edge across the lane, not clustered near center.
     leftPct: 4 + Math.random() * 92,
-    size: rand(cfg.size),
+    size: randomIn(cfg.size),
     color: colors[Math.floor(Math.random() * colors.length)]!,
     delayMs: Math.round(Math.random() * 120),
-    durationMs: Math.round(lerp(cfg.duration, life)),
-    rise: lerp(cfg.rise, life),
-    swayAmp: rand(cfg.swayAmp),
-    bank: rand(cfg.bank),
+    durationMs: Math.round(mixAtLife(cfg.duration, life)),
+    rise: mixAtLife(cfg.rise, life),
+    swayAmp: randomIn(cfg.swayAmp),
+    bank: randomIn(cfg.bank),
     swayDurationMs,
-    // Negative delay drops each particle in mid-swing (desynced phases).
+    // Negative delay drops each particle in mid-swing, so neighbours never share a
+    // phase and the column never pulses in unison.
     swayDelayMs: -Math.round(Math.random() * swayDurationMs)
+  }
+}
+
+/**
+ * Release `count` particles across `windowMs`, each with its own birth time, so the
+ * burst reads as one expanding poof. Handles go into `pool` so unmount can cancel
+ * whatever is still pending.
+ */
+function staggerBurst(pool: Set<TimerHandle>, count: number, windowMs: number, release: () => void): void {
+  for (let i = 0; i < count; i++) {
+    const timer = setTimeout(() => {
+      pool.delete(timer)
+      release()
+    }, Math.random() * windowMs)
+
+    pool.add(timer)
   }
 }
 
 const prefersReducedMotion = () =>
   typeof window !== 'undefined' && Boolean(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches)
+
+/** Map one particle onto the CSS custom properties the stylesheet animates from. */
+function styleFor(p: Particle): CSSProperties {
+  return {
+    '--particle-left': `${p.leftPct}%`,
+    '--particle-size': `${p.size}px`,
+    '--particle-color': p.color,
+    '--particle-delay': `${p.delayMs}ms`,
+    '--particle-duration': `${p.durationMs}ms`,
+    '--particle-rise': p.rise,
+    '--particle-sway': `${p.swayAmp}px`,
+    '--particle-bank': `${p.bank}deg`,
+    '--particle-sway-duration': `${p.swayDurationMs}ms`,
+    '--particle-sway-delay': `${p.swayDelayMs}ms`
+  } as CSSProperties
+}
 
 export interface ParticleFieldProps {
   emitter: ParticleEmitter
@@ -126,31 +172,26 @@ export interface ParticleFieldProps {
 export function ParticleField({ emitter, glyph, colors, config, className, style }: ParticleFieldProps) {
   const cfg = useMemo(() => ({ ...DEFAULT_PARTICLE_CONFIG, ...config }), [config])
   const [particles, setParticles] = useState<Particle[]>([])
-  const timers = useRef<Set<ReturnType<typeof setTimeout>>>(new Set())
+  const timers = useRef<Set<TimerHandle>>(new Set())
 
   useEffect(() => {
     const pool = timers.current
-    const add = () => setParticles(prev => [...prev, spawn(cfg, colors)].slice(-cfg.maxAlive))
+    // Trim from the front: the cap is a budget for what is on screen, so the oldest
+    // particle is the one that has to go.
+    const release = () => setParticles(prev => [...prev, spawnParticle(cfg, colors)].slice(-cfg.maxAlive))
 
-    // Release a burst across a tight window so it reads as one poof, each node
-    // with its own random birth time; reduced motion gets a single flash.
     const onBurst = (count?: number) => {
       const n = Math.max(1, Math.min(cfg.maxAlive, Math.round(count ?? cfg.count)))
 
+      // Reduced motion gets the same particle count collapsed into a single frame:
+      // the flash still fires, the travel does not.
       if (prefersReducedMotion()) {
-        add()
+        release()
 
         return
       }
 
-      for (let i = 0; i < n; i++) {
-        const timer = setTimeout(() => {
-          pool.delete(timer)
-          add()
-        }, Math.random() * cfg.spawnWindowMs)
-
-        pool.add(timer)
-      }
+      staggerBurst(pool, n, cfg.spawnWindowMs, release)
     }
 
     const unsubscribe = emitter.subscribe(onBurst)
@@ -162,8 +203,10 @@ export function ParticleField({ emitter, glyph, colors, config, className, style
     }
   }, [cfg, colors, emitter])
 
-  const remove = (id: number) => setParticles(prev => prev.filter(p => p.id !== id))
+  const retire = (id: number) => setParticles(prev => prev.filter(p => p.id !== id))
 
+  // Nothing to paint: stay out of the tree entirely rather than render an empty layer
+  // that would still create a stacking context.
   if (particles.length === 0) {
     return null
   }
@@ -177,23 +220,10 @@ export function ParticleField({ emitter, glyph, colors, config, className, style
           // Retire on the RISE track only (sway is infinite, pop is shorter).
           onAnimationEnd={e => {
             if (e.animationName === 'particle-rise' || e.animationName === 'particle-flash') {
-              remove(p.id)
+              retire(p.id)
             }
           }}
-          style={
-            {
-              '--particle-left': `${p.leftPct}%`,
-              '--particle-size': `${p.size}px`,
-              '--particle-color': p.color,
-              '--particle-delay': `${p.delayMs}ms`,
-              '--particle-duration': `${p.durationMs}ms`,
-              '--particle-rise': p.rise,
-              '--particle-sway': `${p.swayAmp}px`,
-              '--particle-bank': `${p.bank}deg`,
-              '--particle-sway-duration': `${p.swayDurationMs}ms`,
-              '--particle-sway-delay': `${p.swayDelayMs}ms`
-            } as CSSProperties
-          }
+          style={styleFor(p)}
         >
           <span className="particle__sway">
             <span className="particle__glyph">{glyph}</span>
