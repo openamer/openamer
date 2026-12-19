@@ -1,5 +1,47 @@
 # Funding Link Status — Live Audit
 
+> ## ⚠️ Superseded 2026-12-18 — this audit's central verdict is now false
+>
+> This document (audit date 2026-09-14) states below that the hosted button
+> `3HMBFYC9CQTMS` is "the one working pay route". **It no longer is.**
+>
+> Re-measured again 2026-12-19 (plain HTTP, un-piped):
+>
+> ```
+> curl -sIL https://www.paypal.com/ncp/payment/3HMBFYC9CQTMS
+>   -> final=https://www.paypal.com/ncp/notfound http=200 bytes=98629
+> curl -sIL https://www.paypal.com/paypalme/openamer
+>   -> http=200, 346188 bytes, profile name "Amer Sacirovic" appears 0 times
+>      (its payload has no profile; the page is the not-found shell)
+> curl -sIL https://www.paypal.com/paypalme/AmerSacirovic
+>   -> http=200, 347537 bytes, profile name appears 2 times
+> ```
+>
+> Re-measured 2026-12-18 in a real Chrome 159 session over CDP (`:9222`):
+>
+> ```
+> https://www.paypal.com/ncp/payment/3HMBFYC9CQTMS
+>   -> committed https://www.paypal.com/ncp/notfound
+>   -> title "PayPal", bodyLen 79
+>   -> "Etwas ist schiefgelaufen. Wenden Sie sich an den Händler, um Hilfe zu erhalten."
+> ```
+>
+> The replacement was also measured the same way, and works:
+>
+> ```
+> https://www.paypal.com/paypalme/AmerSacirovic
+>   -> title "PayPal.Me", bodyLen 172
+>   -> "Amer Sacirovic @AmerSacirovic ZÜRICH, ZH ... Senden"
+> https://www.paypal.com/paypalme/openamer
+>   -> "Wir können dieses Profil nicht finden"   (the tip jar pointed here — dead)
+> ```
+>
+> All user-facing money links in `docs/*.html`, `README.md`, `SPONSORS.md`,
+> `PRODUCTS.md`, `LICENSE.md`, `.github/FUNDING.yml` and `LAUNCH/support_posts.md`
+> were repointed to `paypal.com/paypalme/AmerSacirovic` (amountless), except the
+> single priced $29 product which uses `/29USD`. The text below is preserved as
+> the 2026-09-14 snapshot, not as current state.
+
 **Audit date:** 2026-09-14 (Europe/Berlin)
 **Method:** `rg` sweep of the whole repo for payment/donation patterns, then a live
 HTTP check on every distinct user-facing URL plus a rendered-page check

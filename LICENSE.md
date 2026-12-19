@@ -91,7 +91,7 @@ limitations under the License.
 ## 📋 Funding
 
 **OpenAmer accepts contributions via:**
-- [PayPal](https://www.paypal.com/ncp/payment/3HMBFYC9CQTMS) — One-time or custom amount (verified live 2026-09-14)
+- [PayPal](https://www.paypal.com/paypalme/AmerSacirovic) — One-time or custom amount (re-measured 2026-12-19)
 - **Enterprise sales** — The real revenue engine
 
 > Dead funding links were removed on 2026-09-14 (verified by *rendered page*,

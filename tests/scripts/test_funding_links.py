@@ -16,10 +16,13 @@ import yaml
 
 REPO = Path(__file__).resolve().parents[2]
 
-LIVE = "www.paypal.com/ncp/payment/3HMBFYC9CQTMS"
+LIVE = "www.paypal.com/paypalme/AmerSacirovic"
 
 # Each of these answered 200/302/404 while being useless to a donor.
+# paypal.com/ncp/payment was added on 2026-12-19: the hosted button behind it
+# (id 3HMBFYC9CQTMS) 302s to ncp/notfound since at least 2026-12-07.
 DEAD = (
+    "paypal.com/ncp/payment",
     "paypal.com/paypalme/openamer",
     "github.com/sponsors/openamer",
     "buymeacoffee.com/openamer",
@@ -63,7 +66,7 @@ def test_funding_script_exposes_only_the_live_route():
     spec.loader.exec_module(mod)
 
     assert "issuehunt" not in mod.PAYMENT_LINKS, "dead issuehunt route still wired"
-    assert mod.PAYMENT_LINKS["paypal"].endswith("ncp/payment/3HMBFYC9CQTMS")
+    assert mod.PAYMENT_LINKS["paypal"].endswith("paypalme/AmerSacirovic")
     for url in mod.PAYMENT_LINKS.values():
         assert not any(d in url for d in DEAD), f"dead url wired: {url}"
 
