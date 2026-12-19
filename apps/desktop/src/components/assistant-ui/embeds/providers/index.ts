@@ -1,4 +1,3 @@
-// Upstream-Derived: apps/desktop/src/components/assistant-ui/embeds/providers/index.ts @ 81ac562bf (MIT)
 import { instagram } from './instagram'
 import { maps } from './maps'
 import { pinterest } from './pinterest'
@@ -11,10 +10,23 @@ import { youtube } from './youtube'
 
 export type { EmbedDescriptor, EmbedProvider, EmbedRenderer, FrameEmbed, TweetEmbed } from './types'
 
-// All provider hosts are disjoint, so order is irrelevant — first match wins.
-const MATCHERS: EmbedMatcher[] = [youtube, vimeo, instagram, pinterest, tiktok, twitter, spotify, maps]
+/**
+ * Every provider, in no meaningful order: their hosts are disjoint, so at most one
+ * of them can ever return a descriptor for a given URL.
+ */
+const MATCHERS: EmbedMatcher[] = [
+  youtube,
+  vimeo,
+  instagram,
+  pinterest,
+  tiktok,
+  twitter,
+  spotify,
+  maps
+]
 
-function parseUrl(raw: string): URL | null {
+/** An embeddable URL is an absolute http(s) one, and nothing else. */
+function parseHttpUrl(raw: string): URL | null {
   try {
     const url = new URL(raw)
 
@@ -25,31 +37,22 @@ function parseUrl(raw: string): URL | null {
 }
 
 /**
- * Resolve a URL to a rich-embed descriptor, or null when no provider matches.
- * Pure and synchronous — safe to call during render.
+ * Resolve a URL to a rich-embed descriptor, or null when no provider claims it.
+ *
+ * Pure and synchronous, so it is safe to call during render -- no effect and no
+ * memoisation needed. The reduce stops calling matchers as soon as one answers.
  */
 export function detectEmbed(rawUrl: string | null | undefined): EmbedDescriptor | null {
-  if (!rawUrl) {
-    return null
-  }
-
-  const url = parseUrl(rawUrl)
+  const url = rawUrl ? parseHttpUrl(rawUrl) : null
 
   if (!url) {
     return null
   }
 
-  for (const match of MATCHERS) {
-    const descriptor = match(url)
-
-    if (descriptor) {
-      return descriptor
-    }
-  }
-
-  return null
+  return MATCHERS.reduce<EmbedDescriptor | null>((found, match) => found ?? match(url), null)
 }
 
+/** Whether any provider can render this URL as an embed. */
 export function isEmbeddableUrl(rawUrl: string | null | undefined): boolean {
   return detectEmbed(rawUrl) !== null
 }
