@@ -651,6 +651,35 @@ def test_bare_permission_word_does_not_hijack_an_unrelated_row():
         kta.T = old
 
 
+def test_price_table_without_bills_or_spend_is_a_cost_datapoint():
+    """Live 19.12.26: a price TABLE stalled this arm 13x since 04.11.26.
+
+    The row "Here is the graph: Here is Anthropic's pricing data, priced per
+    million tokens (MTok): Opus 4.5 $5/MTok ..." carries 9 currency amounts and
+    the words pricing/priced/MTok but ZERO of bills/spend/spent. A money-word
+    set limited to reported spend let a price table fall through to the
+    lexicon-gap branch and claim a token was missing. Widened 19.12.26 to
+    pricing|price[sd]?|mtok: trips 1 of the 19 competitor rows in the 300-row
+    buffer and that row IS this signal, so 0 capability rows are swallowed.
+    """
+    old = kta.T
+    try:
+        kta.T = _tmp_env([
+            ("Competitor intelligence: Electricity use of AI coding agents",
+             "Here\\u2019s the graph: Here\\u2019s Anthropic\\u2019s pricing data, priced "
+             "per million tokens (MTok): Opus 4.5 $5/MTok, Sonnet 4.5 $3/MTok, "
+             "Haiku 4.5 $1/MTok, and cached input at $0.50/MTok"),
+        ], tool_server_src=FAKE_TOOL_SERVER)
+        r = kta.experiment_competitor_gap()
+        assert r["measurable"] is True, r
+        assert "cost datapoint" in r["result"], r["result"]
+        assert "not a lexicon gap" in r["result"], r["result"]
+        assert "extraction-side gap" in r["result"], r["result"]
+        assert "pricing data" in r["insight_analyzed"], r["insight_analyzed"]
+    finally:
+        kta.T = old
+
+
 if __name__ == "__main__":
     fails = 0
     for name, fn in sorted(globals().items()):
