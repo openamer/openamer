@@ -192,6 +192,45 @@ def test_no_shipped_code_carries_a_foreign_copyright():
     )
 
 
+def test_license_is_apache_2_everywhere():
+    """One owner, one licence: Apache-2.0, declared the same way everywhere.
+
+    The tree is OpenAmer's own work, so a manifest that declares something else is either
+    a leftover from an older licence or a vendored package nobody noticed. Both are worth
+    failing over, because the licence field is the first thing a downstream user reads.
+    """
+    license_text = (REPO / "LICENSE").read_text(encoding="utf-8")
+    assert license_text.lstrip().startswith("Apache License")
+    assert "Version 2.0" in license_text
+
+    pyproject = (REPO / "pyproject.toml").read_text(encoding="utf-8")
+    assert 'license = { text = "Apache-2.0" }' in pyproject, (
+        "pyproject.toml does not declare Apache-2.0"
+    )
+
+    # Manifests live near the top; prune the deep trees that cannot hold one so this stays
+    # a second-long check rather than a minute-long walk.
+    env_dirs = {"node_modules", "site-packages", "venv", "__pycache__", "dist", "build",
+                "release", "skills", "reports", "docs", "coverage"}
+    offenders = []
+
+    for directory, subdirs, names in os.walk(REPO):
+        subdirs[:] = [d for d in subdirs if d not in env_dirs and not d.startswith(".")]
+        if "package.json" not in names:
+            continue
+        path = pathlib.Path(directory) / "package.json"
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, UnicodeDecodeError, json.JSONDecodeError):
+            continue
+        if "name" not in data:
+            continue
+        if data.get("license") != "Apache-2.0":
+            offenders.append(f"{path.relative_to(REPO)}: {data.get('license')!r}")
+
+    assert offenders == [], "manifests that do not declare Apache-2.0: " + ", ".join(offenders)
+
+
 def test_desktop_audit_report_agrees_with_the_tree():
     """A committed audit report must describe the tree it was generated from."""
     if not DESKTOP_AUDIT.is_file():
