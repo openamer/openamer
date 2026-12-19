@@ -26,10 +26,14 @@ export const tn = defineLocale({
       sshButtonsHint: 'Tshwarelo e tla diragala mo thabologong e e tlang. Kopanya bo kgatlha gompieno.',
       sshIncompleteHost: 'Tlhagisa hosto ya SSH pele o kopanya.',
       sshErrUnreachable: 'Go sa kgonego go fihla kwa hosto eo ka SSH. Leka hosto, koti le network ya gago.',
-      sshErrAuth: 'Netlamo ya SSH e e gagaletseng. Laola senotlha sa gago mo `ssh-agent` (`ssh-add`) kapa bega IdentityFile mo `~/.ssh/config` — OpenAmer e runa `ssh` ka ntlha ya dipopanyo.',
-      sshErrHostKey: 'Senotlha sa hosto se SE CHANGEDITS mme o nnile o kopana. Netlha fa e ntse ya nnetshetsa, mme o runa `ssh-keygen -R <host>` o gape o kopana.',
-      sshErrNotInstalled: 'OpenAmer ga e a installswa mo hosto e e kgatlhang. E installswe koo (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) kapa bega tsela ya OpenAmer.',
-      sshErrPlatform: 'Seterofo sa kgatlhang ga a amogeliwe. SSH mode ya OpenAmer Desktop e tsweetsha Linux, macOS le Windows.',
+      sshErrAuth:
+        'Netlamo ya SSH e e gagaletseng. Laola senotlha sa gago mo `ssh-agent` (`ssh-add`) kapa bega IdentityFile mo `~/.ssh/config` — OpenAmer e runa `ssh` ka ntlha ya dipopanyo.',
+      sshErrHostKey:
+        'Senotlha sa hosto se SE CHANGEDITS mme o nnile o kopana. Netlha fa e ntse ya nnetshetsa, mme o runa `ssh-keygen -R <host>` o gape o kopana.',
+      sshErrNotInstalled:
+        'OpenAmer ga e a installswa mo hosto e e kgatlhang. E installswe koo (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) kapa bega tsela ya OpenAmer.',
+      sshErrPlatform:
+        'Seterofo sa kgatlhang ga a amogeliwe. SSH mode ya OpenAmer Desktop e tsweetsha Linux, macOS le Windows.',
       sshErrTimeout: 'Kopano ya SSH e leetlhile. Hosto e kgonego nka kgatlha kana e robala.',
       sshErrUpdateRequired: 'Update OpenAmer mo hosto e e kgatlhang pele o kopana le Desktop SSH.',
       sshErrUnknown: 'Kopano ya SSH e e gagaletseng.',
@@ -38,38 +42,44 @@ export const tn = defineLocale({
       unavailableDesc: 'Kgokagano ya desktop IPC e sa ntshe dipokaello tsa kgokagano.',
       title: 'Kopano ya Kgokagano',
       envOverride: 'env e e fetolang',
-      intro: 'OpenAmer Desktop e simolola kgokagano ya gagwe ya legae ka default. Dirisa kgokagano ya bogolo fa o batla gore app e eno e lawule backend ya OpenAmer e e tswelelang mo moshini o mongwe kgotsa mo morago ga proxy e e dumaletsweng. Kgetha porofaile tlhase go e fa kgokagano ya gagwe ya bogolo.',
+      intro:
+        'OpenAmer Desktop e simolola kgokagano ya gagwe ya legae ka default. Dirisa kgokagano ya bogolo fa o batla gore app e eno e lawule backend ya OpenAmer e e tswelelang mo moshini o mongwe kgotsa mo morago ga proxy e e dumaletsweng. Kgetha porofaile tlhase go e fa kgokagano ya gagwe ya bogolo.',
       appliesTo: 'E diriswang mo',
       allProfiles: 'Diporofaile tsotlhe',
       defaultConnection: 'Kopano ya default ya porofaile e le nngwe le e le nngwe e sa nang fetolelo ya yone.',
-      profileConnection: profile => `Connexion utilisée uniquement lorsque « ${profile} » est le profil actif. Choisissez Utiliser la passerelle par défaut pour supprimer sa substitution.`,
-      envOverrideTitle: 'Des variables d\'environnement contrôlent cette session de bureau.',
-      envOverrideDesc: 'Effacez OPENAMER_DESKTOP_REMOTE_URL et OPENAMER_DESKTOP_REMOTE_TOKEN pour utiliser le paramètre enregistré ci-dessous.',
+      profileConnection: profile =>
+        `Connexion utilisée uniquement lorsque « ${profile} » est le profil actif. Choisissez Utiliser la passerelle par défaut pour supprimer sa substitution.`,
+      envOverrideTitle: "Des variables d'environnement contrôlent cette session de bureau.",
+      envOverrideDesc:
+        'Effacez OPENAMER_DESKTOP_REMOTE_URL et OPENAMER_DESKTOP_REMOTE_TOKEN pour utiliser le paramètre enregistré ci-dessous.',
       modeTitle: 'Mode de connexion',
       localTitle: 'Passerelle locale',
-      localDesc: 'Démarrer un backend OpenAmer privé sur localhost. C\'est le mode par défaut et il fonctionne hors ligne.',
+      localDesc:
+        "Démarrer un backend OpenAmer privé sur localhost. C'est le mode par défaut et il fonctionne hors ligne.",
       inheritTitle: 'Utiliser la passerelle par défaut',
-      inheritDesc: "Supprimer la substitution de ce profil et utiliser la connexion par défaut.",
+      inheritDesc: 'Supprimer la substitution de ce profil et utiliser la connexion par défaut.',
       remoteTitle: 'Passerelle distante',
       remoteDesc: 'Connecter ce shell de bureau à un backend OpenAmer distant.',
-      remoteAuthHint: 'Les passerelles hébergées utilisent OAuth ou un nom d\'utilisateur et un mot de passe ; celles auto-hébergées peuvent utiliser un jeton de session.',
+      remoteAuthHint:
+        "Les passerelles hébergées utilisent OAuth ou un nom d'utilisateur et un mot de passe ; celles auto-hébergées peuvent utiliser un jeton de session.",
       cloudTitle: 'Leru la OpenAmer',
-      cloudDesc: 'Connectez-vous une fois à OpenAmer Cloud et choisissez parmi les agents de votre compte — pas d\'URL à coller.',
+      cloudDesc:
+        "Connectez-vous une fois à OpenAmer Cloud et choisissez parmi les agents de votre compte — pas d'URL à coller.",
       cloudSignInTitle: 'Leru la OpenAmer',
       cloudSignIn: 'Se connecter à OpenAmer Cloud',
       cloudSignedIn: 'Connecté à OpenAmer Cloud',
       cloudNeedsSignIn: 'Connectez-vous à OpenAmer Cloud pour découvrir les agents de votre compte.',
-      cloudSignedInDesc: 'Vous êtes connecté. Choisissez un agent ci-dessous ; la session s\'actualise automatiquement.',
+      cloudSignedInDesc: "Vous êtes connecté. Choisissez un agent ci-dessous ; la session s'actualise automatiquement.",
       cloudAgentsTitle: 'Vos agents',
       cloudOrgPickerTitle: 'Choisir une organisation',
       cloudOrgSelect: 'Sélectionner',
-      cloudOrgChange: 'Changer d\'org',
+      cloudOrgChange: "Changer d'org",
       cloudOrgRole: role => `Rôle : ${role}`,
       cloudLoadingAgents: 'Chargement de vos agents…',
       cloudNoAgents: {
         before: 'Aucun agent trouvé sur ce compte. Créez-en un dans le ',
         linkText: 'portail OpenAmer',
-        after: ', puis actualisez.',
+        after: ', puis actualisez.'
       },
       cloudRefresh: 'Actualiser',
       cloudConnect: 'Connecter',
@@ -77,7 +87,7 @@ export const tn = defineLocale({
       cloudDiscoverFailed: 'Impossible de charger vos agents OpenAmer Cloud',
       cloudConnectFailed: 'Impossible de se connecter à cet agent',
       cloudSignInFailed: 'Échec de la connexion à OpenAmer Cloud',
-      cloudSignedOutTitle: 'Déconnecté d\'OpenAmer Cloud',
+      cloudSignedOutTitle: "Déconnecté d'OpenAmer Cloud",
       cloudSignedOutMessage: 'Session OpenAmer Cloud effacée.',
       cloudConnectedTitle: 'Connecté',
       cloudConnectedPill: 'Connecté',
@@ -85,20 +95,26 @@ export const tn = defineLocale({
       cloudAgentProvisioning: 'Provisionnement…',
       cloudStatusLabel: status => `Maemo: ${status}`,
       remoteUrlTitle: 'URL distante',
-      remoteUrlDesc: 'URL de base pour le backend du tableau de bord distant. Les préfixes de chemin sont supportés, par exemple /openamer.',
-      probing: 'Vérification du mode d\'authentification de cette passerelle…',
-      probeError: 'Impossible de joindre cette passerelle pour le moment. Vérifiez l\'URL — la méthode d\'authentification apparaîtra une fois qu\'elle répondra.',
+      remoteUrlDesc:
+        'URL de base pour le backend du tableau de bord distant. Les préfixes de chemin sont supportés, par exemple /openamer.',
+      probing: "Vérification du mode d'authentification de cette passerelle…",
+      probeError:
+        "Impossible de joindre cette passerelle pour le moment. Vérifiez l'URL — la méthode d'authentification apparaîtra une fois qu'elle répondra.",
       signedIn: 'Connecté',
       signIn: 'Se connecter',
       signOut: 'Se déconnecter',
       signInWith: provider => `Se connecter avec ${provider}`,
       authTitle: 'Authentification',
-      authSignedInPassword: 'Cette passerelle utilise un nom d\'utilisateur et un mot de passe. Vous êtes connecté ; la session s\'actualise automatiquement.',
-      authSignedInOauth: 'Cette passerelle utilise OAuth. Vous êtes connecté ; la session s\'actualise automatiquement.',
-      authNeedsPassword: 'Cette passerelle utilise un nom d\'utilisateur et un mot de passe. Connectez-vous pour autoriser cette application de bureau.',
-      authNeedsOauth: provider => `Cette passerelle utilise OAuth. Connectez-vous avec ${provider} pour autoriser cette application de bureau.`,
+      authSignedInPassword:
+        "Cette passerelle utilise un nom d'utilisateur et un mot de passe. Vous êtes connecté ; la session s'actualise automatiquement.",
+      authSignedInOauth: "Cette passerelle utilise OAuth. Vous êtes connecté ; la session s'actualise automatiquement.",
+      authNeedsPassword:
+        "Cette passerelle utilise un nom d'utilisateur et un mot de passe. Connectez-vous pour autoriser cette application de bureau.",
+      authNeedsOauth: provider =>
+        `Cette passerelle utilise OAuth. Connectez-vous avec ${provider} pour autoriser cette application de bureau.`,
       tokenTitle: 'Jeton de session',
-      tokenDesc: 'Le jeton de session du tableau de bord utilisé pour l\'accès REST et WebSocket. Laissez vide pour conserver le jeton enregistré.',
+      tokenDesc:
+        "Le jeton de session du tableau de bord utilisé pour l'accès REST et WebSocket. Laissez vide pour conserver le jeton enregistré.",
       existingToken: value => `Jeton existant ${value}`,
       savedToken: 'enregistré',
       pasteSessionToken: 'Coller le jeton de session',
@@ -106,7 +122,8 @@ export const tn = defineLocale({
       saveForRestart: 'Enregistrer pour le prochain redémarrage',
       saveAndReconnect: 'Enregistrer et se reconnecter',
       diagnostics: 'Tlhatlhobo ya mathata',
-      diagnosticsDesc: 'Afficher desktop.log dans votre gestionnaire de fichiers — utile lorsque la passerelle ne démarre pas.',
+      diagnosticsDesc:
+        'Afficher desktop.log dans votre gestionnaire de fichiers — utile lorsque la passerelle ne démarre pas.',
       openLogs: 'Ouvrir les logs',
       incompleteTitle: 'Kgoro ya kgokelo ya kgakala ga e a felela',
       incompleteSignIn: 'Tsenya URL ya kgakala mme o tsene pele o fetogela go kgakala.',
@@ -116,7 +133,8 @@ export const tn = defineLocale({
       enterUrlFirst: 'Tsenya URL ya kgakala pele.',
       restartingTitle: 'Kgokagano ya kgoro e simolola gape',
       savedTitle: 'Ditlhophiso tsa kgoro di bolokilwe',
-      restartingMessage: 'OpenAmer ya khomphiutha e tla golagana gape ka ditlhophiso tse di bolokilweng — shele e nna e butswe.',
+      restartingMessage:
+        'OpenAmer ya khomphiutha e tla golagana gape ka ditlhophiso tse di bolokilweng — shele e nna e butswe.',
       savedMessage: 'E boloketswe go simolola gape mo go latelang.',
       connectedTo: (baseUrl, version) => `E golagane le ${baseUrl}${version ? ` · OpenAmer ${version}` : ''}`,
       reachableTitle: 'Kgoro ya kgakala e a fitlhelelwa',
@@ -129,17 +147,19 @@ export const tn = defineLocale({
       applyFailed: 'Ga go a kgonega go dirisa ditlhophiso tsa kgoro ya kgokagano',
       saveFailed: 'Ga go a kgonega go boloka ditlhophiso tsa kgoro ya kgokagano',
       sshTitle: 'Golaganya ka SSH',
-      sshDesc: 'OpenAmer e simololwa mo khomphiutheng ya kgakala ka SSH mme e golaganngwa le tiriso eno ka kanale e e sireletsegileng — ga o tlhoke go simolola sepe kgotsa go se baya mo pepeneneng. Go tlhokega phitlhelelo ya SSH e e dirang e e dirisang senotlolo go tsena mo khomphiutheng eo.',
-      sshTrustHint: 'Senotlolo sa ntlha se se tlhagisiwang sa khomphiutha e e amogelang se a tshepiwa le go tlhomamisiwa; diphetogo tsa morago di thibela kgolagano.',
+      sshDesc:
+        'OpenAmer e simololwa mo khomphiutheng ya kgakala ka SSH mme e golaganngwa le tiriso eno ka kanale e e sireletsegileng — ga o tlhoke go simolola sepe kgotsa go se baya mo pepeneneng. Go tlhokega phitlhelelo ya SSH e e dirang e e dirisang senotlolo go tsena mo khomphiutheng eo.',
+      sshTrustHint:
+        'Senotlolo sa ntlha se se tlhagisiwang sa khomphiutha e e amogelang se a tshepiwa le go tlhomamisiwa; diphetogo tsa morago di thibela kgolagano.',
       sshHostTitle: 'Khomphiutha e e amogelang',
       sshHostDesc: 'user@host, kgotsa leina le lengwe la khomphiutha e e amogelang go tswa mo ~/.ssh/config.',
       sshHostPick: 'Tlhopha khomphiutha e e amogelang…',
-      sshReachable: (host, platform) => `E a fitlhelelega: ${host} (${platform}) — OpenAmer e bonwe`,
+      sshReachable: (host, platform) => `E a fitlhelelega: ${host} (${platform}) — OpenAmer e bonwe`
     },
     keys: {
       loading: 'Go laodisa dinotlha tsa API le ditona…',
       failedLoad: 'Go laodisa dinotlha tsa API ga go kgonegale',
-      empty: 'Ga go na seng se se setseng mo category keng.',
+      empty: 'Ga go na seng se se setseng mo category keng.'
     },
     mcp: {
       loading: 'Go laodisa dithusa tsa MCP…',
@@ -191,7 +211,8 @@ export const tn = defineLocale({
       catalogInstallFailed: name => `Go paletswe go tsenya ${name}`,
       catalogEnvPrompt: name => `${name} e tlhoka dintlha tsa go tsena`,
       catalogEnvRequired: 'Tlatsa boleng jo bo tlhokegang pele o tsenya.',
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} e a dirisiwa`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} e a dirisiwa`,
       statusConnecting: 'E a golagana…',
       statusNeedsAuth: 'E tlhoka netefatso',
       statusError: 'Phoso',
@@ -204,7 +225,7 @@ export const tn = defineLocale({
       unsavedConnect: 'Ga e a bolokwa — boloka mcp.json go golagana.',
       enableTool: tool => `Dira gore ${tool} e bereke`,
       disableTool: tool => `Emisa ${tool}`,
-      noOutput: 'Ga go na tlhagiso go fitlha jaanong.',
+      noOutput: 'Ga go na tlhagiso go fitlha jaanong.'
     },
     nav: {
       providerCustomEndpoints: 'Mabapi a Tsena',
@@ -221,11 +242,12 @@ export const tn = defineLocale({
       providers: 'Baneeledi',
       providerAccounts: 'Diakhaonto',
       providerApiKeys: 'Dikara tsa API',
-      mcp: 'MCP',
+      mcp: 'MCP'
     },
     plugins: {
       title: 'Mabapi a Desktop',
-      blurb: 'Mabapi a UI e lelemeletswe ke this app — e bundle le build le folder desktop-plugins (OpenAmer). E lelemeletswe live le e leba le tshwaraganelwa.',
+      blurb:
+        'Mabapi a UI e lelemeletswe ke this app — e bundle le build le folder desktop-plugins (OpenAmer). E lelemeletswe live le e leba le tshwaraganelwa.',
       openFolder: 'Leleme le mabapi',
       rescan: 'Tshwaraganetse',
       reveal: 'Tshwarewa le manager ya mabapi',
@@ -236,37 +258,37 @@ export const tn = defineLocale({
       kinds: {
         bundled: 'tshedisetsang',
         disk: 'ka leleme',
-        runtime: 'go tshwara',
+        runtime: 'go tshwara'
       },
       count: n => `${n} e tsenyeditse`,
-      manage: 'Laola plugins tsa agent',
+      manage: 'Laola plugins tsa agent'
     },
     notifications: {
       kinds: {
         credits: {
           description: 'Dipotso tsa kgotso di tshwanetso.',
-          label: 'Diphoofolo jwa kgotla.',
+          label: 'Diphoofolo jwa kgotla.'
         },
         approval: {
           label: 'Go tshwara go tshwara ga gagwe',
-          description: 'Lefoko la go tshwara e le e ka go tshwara ga go tshwara ga gagwe.',
+          description: 'Lefoko la go tshwara e le e ka go tshwara ga go tshwara ga gagwe.'
         },
         input: {
           label: 'Go tshwara.',
-          description: 'OpenAmer e le e tshwara ga password ga secret.',
+          description: 'OpenAmer e le e tshwara ga password ga secret.'
         },
         turnDone: {
           label: 'Go tshwara e le e lekgotla.',
-          description: 'Lefoko la go tshwara e le e le ka go tshwara OpenAmer e le background.',
+          description: 'Lefoko la go tshwara e le e le ka go tshwara OpenAmer e le background.'
         },
         turnError: {
           label: 'Go tshwara e le e lefatshe.',
-          description: 'Lefoko la go tshwara e le e le ka go tshwara ga gagwe.',
+          description: 'Lefoko la go tshwara e le e le ka go tshwara ga gagwe.'
         },
         backgroundDone: {
           label: 'Go tshwara jwa background e le e lekgotla.',
-          description: 'Lefoko la go tshwara jwa lefu e le e lekgotla.',
-        },
+          description: 'Lefoko la go tshwara jwa lefu e le e lekgotla.'
+        }
       },
       test: 'Tlhokomisa notifisend ye test.',
       testTitle: 'OpenAmer',
@@ -280,7 +302,7 @@ export const tn = defineLocale({
       intro: 'Bophelo jwa go tshwara jwa desktop jwa naga, e le device-local; lekgotla tsa go tshwara e le e ka rona.',
       enableAll: 'Go tshwara diphoofolo',
       enableAllDesc: 'Kgosi switch. Go tshwara ka gagwe go tshwarela bophelo jwa diphoofolo tsa lefapha.',
-      focusedHint: 'Bophelo jwa go diretlwa e le e le ka go tshwara OpenAmer e le background.',
+      focusedHint: 'Bophelo jwa go diretlwa e le e le ka go tshwara OpenAmer e le background.'
     },
     sections: {
       model: 'Molao.',
@@ -290,7 +312,7 @@ export const tn = defineLocale({
       safety: 'Tshwanelo.',
       memory: 'Memori le Kontekst.',
       voice: 'Phatlhane.',
-      advanced: 'Tshwanelo tsa lefatshe.',
+      advanced: 'Tshwanelo tsa lefatshe.'
     },
     searchPlaceholder: {
       about: 'Kopano ya OpenAmer Desktop.',
@@ -298,7 +320,7 @@ export const tn = defineLocale({
       gateway: 'Konexione ye Gateway...',
       keys: 'Batla dikara tsa API...',
       mcp: 'Batla diseriva tsa MCP...',
-      sessions: 'Batla dipoledišano tse di eilweng...',
+      sessions: 'Batla dipoledišano tse di eilweng...'
     },
     toolsets: {
       terminalBackend: {
@@ -311,8 +333,9 @@ export const tn = defineLocale({
         unavailable: 'Ga e gona',
         inUse: 'E dirisiwang',
         selectedTitle: 'Backend e e kgethile',
-        selectedMessage: backend => `Ditlhopho tsa terminal di tsamaisiwa ka ${backend}. E tlaa a dirisiwa mo dikgobong tse di latelang.`,
-        failedSelect: backend => `E paletšwe go kgetha ${backend}`,
+        selectedMessage: backend =>
+          `Ditlhopho tsa terminal di tsamaisiwa ka ${backend}. E tlaa a dirisiwa mo dikgobong tse di latelang.`,
+        failedSelect: backend => `E paletšwe go kgetha ${backend}`
       },
       loadingConfig: 'Go laisiwa dithulaganyo',
       savedTitle: 'Tshedimosetso ya go tsena e bolokilwe',
@@ -329,20 +352,23 @@ export const tn = defineLocale({
       selectedMessage: provider => `${provider} e a dira jaanong.`,
       failedSelect: provider => `Go palelwe go tlhopha ${provider}`,
       failedLoad: 'Konfigureshone ya sesekanyo e palelwe go loadiwa',
-      noProviderOptions: 'Setshutshumelo se ga se na dikgothutlo tsa mofani — se enable-e mme se tla shuma le thulaganyo ya gago ya gompieno.',
+      noProviderOptions:
+        'Setshutshumelo se ga se na dikgothutlo tsa mofani — se enable-e mme se tla shuma le thulaganyo ya gago ya gompieno.',
       noProviders: 'Ga go na bafani ba ba utlwalanang le setshutshumelo se gompieno.',
       ready: 'E siametse',
       needsSignIn: 'Go tlhoka go sign-in',
       needsSetup: 'Go tlhoka thulaganyo',
       openamerIncluded: 'E akaretswe ka subscription ya OpenAmer — sign-in go OpenAmer Portal go e activate.',
       openamerAuthNeededTitle: 'Sign-in go OpenAmer Portal',
-      openamerAuthNeededMessage: provider => `${provider} e bolokilwe mme ga e kitla e dira go fitlha o tsena mo Kgorong ya OpenAmer.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} e bolokilwe mme ga e kitla e dira go fitlha o tsena mo Kgorong ya OpenAmer.`,
       openamerAuthSignIn: 'Sign-in',
       openamerAuthDoneTitle: 'OpenAmer Portal e kopantswe',
       openamerAuthDoneMessage: 'Backends tsa subscription ya gago di tsogile jaanong.',
       openamerAuthFailed: 'Sign-in ya OpenAmer Portal ga e a fela',
       noApiKeyRequired: 'Ga go tlhoke API key.',
-      postSetupHint: step => `Backend e e tlhoka install ya gantsi fela (${step}). E tsamaya mo machine e — e ka tsaya metsotso e se kae.`,
+      postSetupHint: step =>
+        `Backend e e tlhoka install ya gantsi fela (${step}). E tsamaya mo machine e — e ka tsaya metsotso e se kae.`,
       postSetupInstalledHint: 'E installilwe. Tsamaya gape thulaganyo fela fa go na le se se thubegileng.',
       postSetupRun: 'Tsamaya thulaganyo',
       postSetupRerun: 'Tsamaya gape thulaganyo',
@@ -371,7 +397,7 @@ export const tn = defineLocale({
       modelInactiveHint: 'Tlhopha backend e pele go fetola model ya yona.',
       modelSelectedTitle: 'Model e tlhophilwe',
       modelSelectedMessage: model => `${model} e dira mo dipakeng tse disha.`,
-      failedSelectModel: model => `Go palelwe go tlhopha ${model}`,
+      failedSelectModel: model => `Go palelwe go tlhopha ${model}`
     },
     closeSettings: 'Kgotsa dithulaganyo',
     exportConfig: 'Isa ntle thulaganyo',
@@ -383,32 +409,36 @@ export const tn = defineLocale({
     modeOptions: {
       light: {
         label: 'Lebone',
-        description: 'Ditafelong tse di kgakgalang',
+        description: 'Ditafelong tse di kgakgalang'
       },
       dark: {
         label: 'Lefifi',
-        description: 'Lefelo la tiro le le senang kgakgamalo',
+        description: 'Lefelo la tiro le le senang kgakgamalo'
       },
       system: {
         label: 'Sisteme',
-        description: 'Latela ponagalo ya OS',
-      },
+        description: 'Latela ponagalo ya OS'
+      }
     },
     appearance: {
       title: 'Ponagalo',
-      intro: 'Dineo tse di kwa tafoleng fela. Mohwa o laola kgakgamalo; thema e laola palete ya kgakgamalo le pontšho ya pogo ya buisano.',
+      intro:
+        'Dineo tse di kwa tafoleng fela. Mohwa o laola kgakgamalo; thema e laola palete ya kgakgamalo le pontšho ya pogo ya buisano.',
       colorMode: 'Mohwa wa Mmala',
       colorModeDesc: 'Kgetha mohwa o o tshwarelwang goba emele OpenAmer a latele thulaganyo ya sisteme ya gago.',
       toolViewTitle: 'Pontšho ya Kopo ya Setho',
-      toolViewDesc: 'Setho se tshwara dithoto tsa setho tse di sa dirisiwang; Thekhenikale e bontsha tsena/tlhagiso e e akaretsang.',
+      toolViewDesc:
+        'Setho se tshwara dithoto tsa setho tse di sa dirisiwang; Thekhenikale e bontsha tsena/tlhagiso e e akaretsang.',
       uiScaleTitle: 'Bokgoni jwa UI',
-      uiScaleDesc: (percent: number) => `E aka mantšu le dilaola mo app e e akaretsang. Cmd/Ctrl le +, - le 0 di a sebetsa. Gajaana: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `E aka mantšu le dilaola mo app e e akaretsang. Cmd/Ctrl le +, - le 0 di a sebetsa. Gajaana: ${percent}%.`,
       translucencyTitle: 'Botlhagafala jwa Lebati',
       translucencyDesc: 'Bona tafolong ya gago ka lebati le le akaretsang. macOS le Windows fela.',
       backdropTitle: 'Motswako wa Buisano',
       backdropDesc: 'Sefanekwana sa setshwantsho se se senang maemo a buisanong.',
       embedsTitle: 'Dithulaganyo tse di Kgatellwang',
-      embedsDesc: 'Diponatshepedi tse di kgolo di tla kwa dibuka tse di sa tshwaneng (YouTube, X, …). Kopa e bontsha se e lego mo teng gonne o dumedisa sengwe le sengwe; Tsotlhe di tlaa e kgatsa ka botlhoko; Tswaletswe e bea dikaelo tse di bonolo.',
+      embedsDesc:
+        'Diponatshepedi tse di kgolo di tla kwa dibuka tse di sa tshwaneng (YouTube, X, …). Kopa e bontsha se e lego mo teng gonne o dumedisa sengwe le sengwe; Tsotlhe di tlaa e kgatsa ka botlhoko; Tswaletswe e bea dikaelo tse di bonolo.',
       embedsAsk: 'Botsa',
       embedsAlways: 'Ka nako tshotle',
       embedsOff: 'Tlogela',
@@ -419,9 +449,11 @@ export const tn = defineLocale({
       technicalDesc: 'Tsenya dithulaganyo tsa thekenoloji tse di sa fetoleng/dipoelo le dintlha tse tlhase.',
       themeTitle: 'Mofuta',
       themeDesc: 'Dipaletse tsa desktop fela. Moemo o kgethilweng o dirisiwa godimo.',
-      themeProfileNote: profile => `E bolokilwe mo profaileng ya ${profile} — profaileng e le nngwe e boloka mofuta wa yone.`,
+      themeProfileNote: profile =>
+        `E bolokilwe mo profaileng ya ${profile} — profaileng e le nngwe e boloka mofuta wa yone.`,
       installTitle: 'Tsenya go VS Code',
-      installDesc: 'Lekanya ID ya extension ya Marketplace (b.j. dracula-theme.theme-dracula) go fetola mofuta wa mmele wa yone go palete ya desktop.',
+      installDesc:
+        'Lekanya ID ya extension ya Marketplace (b.j. dracula-theme.theme-dracula) go fetola mofuta wa mmele wa yone go palete ya desktop.',
       installPlaceholder: 'moletsi.kgolagano',
       installButton: 'Tsenya',
       installing: 'Go tsenya…',
@@ -431,8 +463,10 @@ export const tn = defineLocale({
       importedBadge: 'E tswetswe',
       pet: {
         title: 'Mogwera',
-        intro: 'Amogela mogwera wa petdex o o animetsweng o o fofang godimo ga app a arabela se OpenAmer se se dirang — o raloka nako e leng thekenoloji di dirwa, o lebelela mo phumelelong, o thiboga mo diphoso tsa mabaka.',
-        restartHint: 'Mogwera o nyakisa go thoma hape ka bonako — app e e rulagang e simolotse pele kgato eno e tsweditšwe. Tlogela le bulela hape OpenAmer, gape o boele mo.',
+        intro:
+          'Amogela mogwera wa petdex o o animetsweng o o fofang godimo ga app a arabela se OpenAmer se se dirang — o raloka nako e leng thekenoloji di dirwa, o lebelela mo phumelelong, o thiboga mo diphoso tsa mabaka.',
+        restartHint:
+          'Mogwera o nyakisa go thoma hape ka bonako — app e e rulagang e simolotse pele kgato eno e tsweditšwe. Tlogela le bulela hape OpenAmer, gape o boele mo.',
         on: 'Tswela',
         off: 'Tlogela',
         scaleTitle: 'Bogolo',
@@ -442,7 +476,7 @@ export const tn = defineLocale({
         chooseTitle: 'Kgetha mogwera',
         chooseDesc: 'Go kgetha e nngwe go e tsenya (fa go swanetse) le go e dirisa.',
         searchPlaceholder: 'Batla megwera…',
-        unreachable: "Ga se ka fiwa petdex gallery. Hlakola kobokano ya gago le bulela hape leqephe leno.",
+        unreachable: 'Ga se ka fiwa petdex gallery. Hlakola kobokano ya gago le bulela hape leqephe leno.',
         noMatch: query => `Ga go na megwera e e malebanang le "${query}".`,
         installedTag: 'e tsenyitšwe',
         generatedTag: 'E dirilwe',
@@ -451,7 +485,7 @@ export const tn = defineLocale({
         uninstall: name => `Ntsha ${name}`,
         delete: name => `Susa ${name}`,
         deleteTitle: name => `Susa ${name}?`,
-        deleteBody: "Se susa setshwantsho ka botlalo — ga se kgonege go se tsosa.",
+        deleteBody: 'Se susa setshwantsho ka botlalo — ga se kgonege go se tsosa.',
         deleteConfirm: 'Susa',
         rename: name => `Fela leina ${name}`,
         renameTitle: 'Fela leina la setshwantsho',
@@ -464,8 +498,8 @@ export const tn = defineLocale({
         exportFailed: slug => `Ga se kgonege go isa ntle ${slug}`,
         noneAvailable: 'A go na ditshwantsho tse di nang le matla go tsoswa gompieno.',
         turnOnFailed: 'Ga se kgonege go tsosa setshwantsho.',
-        turnOffFailed: 'Ga se kgonege go tima setshwantsho.',
-      },
+        turnOffFailed: 'Ga se kgonege go tima setshwantsho.'
+      }
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
@@ -476,13 +510,13 @@ export const tn = defineLocale({
       updates: 'Diphetogo',
       checkNow: 'Lekola gompieno',
       checking: 'Go lekolwa…',
-      seeWhatsNew: "Bona se se tshwa",
+      seeWhatsNew: 'Bona se se tshwa',
       updateNow: 'Phetogela gompieno',
       releaseNotes: 'Dikaelo tsa phatlalatsa',
-      onLatest: "O mo mophatong wa boswa.",
+      onLatest: 'O mo mophatong wa boswa.',
       installing: 'Phetogo e tsamaya ka gaja e e fitlhetsweng.',
-      cantUpdate: "Mokgwa oo ga o kgone go iphetogela mo go app.",
-      cantReach: "Re sa kgone go fihlela sefera sa diphetogo.",
+      cantUpdate: 'Mokgwa oo ga o kgone go iphetogela mo go app.',
+      cantReach: 'Re sa kgone go fihlela sefera sa diphetogo.',
       tapCheck: 'Tshaya "Lekola gompieno" go lebatela diphetogo.',
       updateReady: count => `Phetogo e e tshwa e teng (${count} phetogo${count === 1 ? '' : 's'} e akaretsweng).`,
       lastChecked: age => `Lekotlwe ka ${age}`,
@@ -494,7 +528,7 @@ export const tn = defineLocale({
       justNow: 'Gompieno',
       minAgo: count => `${count} metsotso a fetileng`,
       hoursAgo: count => `${count} diura tse di fetileng`,
-      daysAgo: count => `${count} matsatsi a fetileng`,
+      daysAgo: count => `${count} matsatsi a fetileng`
     },
     config: {
       none: 'Sengwe',
@@ -510,7 +544,8 @@ export const tn = defineLocale({
       imported: 'Pokaello e tsweditse',
       invalidJson: 'JSON ya pokaello e sa maleba',
       keepAwakeTitle: 'Tshwara kompiutara e le phela',
-      keepAwakeDesc: 'Ema moshini oo go sa robale ka nako e telele kgotsa matsatsi a bosigo a tswelele. Tshupo e ka nna e phirimoga.',
+      keepAwakeDesc:
+        'Ema moshini oo go sa robale ka nako e telele kgotsa matsatsi a bosigo a tswelele. Tshupo e ka nna e phirimoga.'
     },
     credentials: {
       pasteKey: 'Bea tlhako',
@@ -520,7 +555,7 @@ export const tn = defineLocale({
       couldNotSave: 'E sa kgone go boloka tshupo.',
       remove: 'Susetsa',
       getKey: 'Amogela tlhako',
-      saving: 'Go boloka',
+      saving: 'Go boloka'
     },
     envActions: {
       actionsFor: label => `Maitsholo a ${label}`,
@@ -531,11 +566,12 @@ export const tn = defineLocale({
       revealValue: 'Bonisa boleng',
       replace: 'Tswaletsa',
       set: 'Bea',
-      clear: 'Hlwaya',
+      clear: 'Hlwaya'
     },
     model: {
       loading: 'Go laisiwa dithulaganyo tsa mmotlolo...',
-      appliesDesc: 'E ama ditiragalo tse disha. Dirisa setlhophi sa mmotlolo mo lefelong la go kwala go fetola mmotlolo wa motlotlo o o dirang.',
+      appliesDesc:
+        'E ama ditiragalo tse disha. Dirisa setlhophi sa mmotlolo mo lefelong la go kwala go fetola mmotlolo wa motlotlo o o dirang.',
       provider: 'Motlamedi',
       model: 'Mmotlolo',
       applying: 'Go diragadiwa...',
@@ -545,53 +581,55 @@ export const tn = defineLocale({
       defaultsFailed: 'Go paletswe go boloka dithulaganyo tsa ka gale tsa mmotlolo',
       auxiliaryTitle: 'Mmotlolo e e thusang',
       resetAllToMain: 'Busetsa tsotlhe mo go o mogolo',
-      auxiliaryDesc: 'Ditiro tsa thuso di dirisa mmotlolo o mogolo ka tlwaelo. Abela tiro nngwe le nngwe mmotlolo o o kgethegileng go fetola seno.',
+      auxiliaryDesc:
+        'Ditiro tsa thuso di dirisa mmotlolo o mogolo ka tlwaelo. Abela tiro nngwe le nngwe mmotlolo o o kgethegileng go fetola seno.',
       setToMain: 'Dirisa o mogolo',
       change: 'Fetola',
       autoUseMain: 'itirise · dirisa mmotlolo o mogolo',
       providerDefault: '(wa tlwaelo wa motlamedi)',
       fallbackAdd: 'Tsenya mmotlolo wa boemedi',
       fallbackEmpty: 'Ga go na dimmotlolo tsa boemedi — go dirisiwa mmotlolo wa tlwaelo ntle le fa o palelwa.',
-      notInCatalog: "ga o mo lenaaneng la dimmotlolo tsa motlamedi yono — dikopo di ka dirisa mmotlolo wa boemedi.",
+      notInCatalog: 'ga o mo lenaaneng la dimmotlolo tsa motlamedi yono — dikopo di ka dirisa mmotlolo wa boemedi.',
       tasks: {
         vision: {
           label: 'Pono',
-          hint: 'Tshekatsheko ya ditshwantsho',
+          hint: 'Tshekatsheko ya ditshwantsho'
         },
         web_extract: {
           label: 'Ntsha tshedimosetso mo webeng',
-          hint: 'Tshobokanyo ya tsebe',
+          hint: 'Tshobokanyo ya tsebe'
         },
         compression: {
           label: 'Go gatelela',
-          hint: 'Go khutshwafatsa bokao',
+          hint: 'Go khutshwafatsa bokao'
         },
         skills_hub: {
           label: 'Lefelo la dikgoni',
-          hint: 'Go batla dikgoni',
+          hint: 'Go batla dikgoni'
         },
         approval: {
           label: 'Tetlelelo',
-          hint: 'Tetlelelo e e itiragalelang ka botlhale',
+          hint: 'Tetlelelo e e itiragalelang ka botlhale'
         },
         mcp: {
           label: 'MCP',
-          hint: 'Go kaela didirisiwa tsa MCP',
+          hint: 'Go kaela didirisiwa tsa MCP'
         },
         title_generation: {
           label: 'Go tlhama ditlhogo',
-          hint: 'Ditlhogo tsa dipaka',
+          hint: 'Ditlhogo tsa dipaka'
         },
         curator: {
           label: 'Motlhokomedi',
-          hint: 'Tshekatsheko ya tiriso ya dikgoni',
-        },
-      },
+          hint: 'Tshekatsheko ya tiriso ya dikgoni'
+        }
+      }
     },
     providers: {
       connectAccount: 'Golaganya akhaonto',
       haveApiKey: 'A o na le senotlolo sa API go na le moo?',
-      intro: 'Tsena ka peeletso — ga go na senotlolo sa API se o tshwanetseng go se kopolola. OpenAmer e go tsenya ka sebatli, gone mo tirisong.',
+      intro:
+        'Tsena ka peeletso — ga go na senotlolo sa API se o tshwanetseng go se kopolola. OpenAmer e go tsenya ka sebatli, gone mo tirisong.',
       connected: 'E golagantswe',
       collapse: 'Phutha',
       connectAnother: 'Golaganya motlamedi yo mongwe',
@@ -601,7 +639,8 @@ export const tn = defineLocale({
       removeConfirm: provider => `Tlosa ${provider}?`,
       removeExternalGeneric: provider => `${provider} e laolwa ke CLI ya yone — e tlose koo.`,
       removeKeyManaged: provider => `${provider} e rulagantswe ka senotlolo sa API. E tlose mo Dinotlolong tsa API.`,
-      removeTerminalConfirm: (provider, command) => `Kgaoganya ${provider}? Seno se tsamaisa "${command}" mo theminaleng go phimola tshedimosetso ya go tsena.`,
+      removeTerminalConfirm: (provider, command) =>
+        `Kgaoganya ${provider}? Seno se tsamaisa "${command}" mo theminaleng go phimola tshedimosetso ya go tsena.`,
       removeTerminalRunning: provider => `Go tsamaisa go kgaoganya ${provider} mo theminaleng…`,
       removedTitle: 'Akhaonto e tlositswe',
       removedMessage: provider => `${provider} e tlositswe.`,
@@ -611,14 +650,16 @@ export const tn = defineLocale({
       noKeysMatch: 'Ga go na batlamedi ba ba tsamaelanang le patlo ya gago.',
       localEndpoint: {
         title: 'Ntlha ya bofelo ya selegae / e e rulagantsweng',
-        description: 'Kgolaganya OpenAmer le ntlha nngwe le nngwe ya bofelo e e dumalanang le OpenAI (Zyphra, vLLM, llama.cpp, Ollama, jalo le jalo).',
+        description:
+          'Kgolaganya OpenAmer le ntlha nngwe le nngwe ya bofelo e e dumalanang le OpenAI (Zyphra, vLLM, llama.cpp, Ollama, jalo le jalo).'
       },
-      loading: 'Go laisiwa batlamedi...',
+      loading: 'Go laisiwa batlamedi...'
     },
     sessions: {
       loading: 'Go laisiwa dipaka tse di bolokilweng…',
       archivedTitle: 'Dikopano tse di mo polokelong',
-      archivedIntro: 'Dipuisano tse di mo polokelong di fitlhilwe mo bareng ya letlhakore mme di boloka melaetsa yotlhe ya tsone. Tobetsa puisano mo bareng ya letlhakore o tshwere Ctrl/⌘ go e tsenya mo polokelong.',
+      archivedIntro:
+        'Dipuisano tse di mo polokelong di fitlhilwe mo bareng ya letlhakore mme di boloka melaetsa yotlhe ya tsone. Tobetsa puisano mo bareng ya letlhakore o tshwere Ctrl/⌘ go e tsenya mo polokelong.',
       emptyArchivedTitle: 'Ga go sepe mo polokelong',
       emptyArchivedDesc: 'Tsenya puisano mo polokelong go e fitlha fano.',
       unarchive: 'Ntsha mo polokelong',
@@ -627,13 +668,16 @@ export const tn = defineLocale({
       restored: 'E buseditswe',
       deleteConfirm: title => `A o batla go phimola "${title}" ruri? Seno ga se ka ke sa dirololwa.`,
       autoArchiveTitle: 'Tsenya dipuisano tse di sa dirisiweng mo polokelong ka tsone',
-      autoArchiveDesc: "Tsenya dipuisano tse o sa bolong go di dirisa mo polokelong ka tsone. Dipuisano tse di kokotetsweng ga di tsenngwe mo polokelong, e bile ga go phimolwe sepe — dipuisano tse di mo polokelong di fudugela fano fela.",
+      autoArchiveDesc:
+        'Tsenya dipuisano tse o sa bolong go di dirisa mo polokelong ka tsone. Dipuisano tse di kokotetsweng ga di tsenngwe mo polokelong, e bile ga go phimolwe sepe — dipuisano tse di mo polokelong di fudugela fano fela.',
       autoArchiveDaysLabel: 'Tsenya mo polokelong morago ga',
       autoArchiveDaysUnit: 'malatsi a go sa dire sepe',
       autoArchiveFailed: 'Ga go a kgonega go ntšhafatsa go boloka mo polokelong ka go itirisa',
       defaultDirTitle: 'Foldara ya porojeke ya tlwaelo',
-      defaultDirDesc: 'Dipuisano tse disha di simolola mo foldareng eno ntle le fa o tlhopha e nngwe. E tlogele e sa tlhomiwa gore go dirisiwe foldara ya gago ya gae.',
-      defaultDirUpdated: 'Foldara ya porojeke ya tlwaelo e ntšhafaditswe — simolola puisano e ntšha (Ctrl/⌘+N) gore phetogo e dire',
+      defaultDirDesc:
+        'Dipuisano tse disha di simolola mo foldareng eno ntle le fa o tlhopha e nngwe. E tlogele e sa tlhomiwa gore go dirisiwe foldara ya gago ya gae.',
+      defaultDirUpdated:
+        'Foldara ya porojeke ya tlwaelo e ntšhafaditswe — simolola puisano e ntšha (Ctrl/⌘+N) gore phetogo e dire',
       defaultsTo: label => `Ka tlwaelo ke ${label}.`,
       change: 'Fetola',
       choose: 'Tlhopha',
@@ -643,8 +687,8 @@ export const tn = defineLocale({
       unarchiveFailed: 'Go ntsha mo polokelong go paletswe',
       deleteFailed: 'Go phimola go paletswe',
       updateDirFailed: 'Ga go a kgonega go ntšhafatsa foldara ya thulaganyetso',
-      clearDirFailed: 'Ga go a kgonega go tlosa foldara ya thulaganyetso',
-    },
+      clearDirFailed: 'Ga go a kgonega go tlosa foldara ya thulaganyetso'
+    }
   },
   messaging: {
     states: {
@@ -656,7 +700,7 @@ export const tn = defineLocale({
       pending_restart: 'Go tlhabologa go tlhokwa',
       retrying: 'Go leka gape',
       startup_failed: 'Go simolola go phaologa',
-      connected: 'E golagane',
+      connected: 'E golagane'
     },
     unknown: 'Se o itsisise',
     hintPendingRestart: 'Tlhabologa gateway go tloga mo seemong se tlhasego go diragetsa phetlho eno.',
@@ -668,7 +712,8 @@ export const tn = defineLocale({
     openSetupGuide: 'Bu tataiso ya go setiga',
     required: 'Go tlhokwa',
     recommended: 'Go kgatlha',
-    noTokenNeeded: 'Seweruta eno e sa tlhokwe tšhimo mo fa kwe. Dirisa tataiso ya go setiga e fa godimo, mme o e kgone mo tlase.',
+    noTokenNeeded:
+      'Seweruta eno e sa tlhokwe tšhimo mo fa kwe. Dirisa tataiso ya go setiga e fa godimo, mme o e kgone mo tlase.',
     enabled: 'E kgontse',
     disabled: 'E kotithathedilwe',
     unsavedChanges: 'Diphetlho tse sa bolokwang',
@@ -683,124 +728,124 @@ export const tn = defineLocale({
       TELEGRAM_BOT_TOKEN: {
         label: 'Tšhimo ya bot',
         help: 'Mpho bot ka @BotFather, mme o kgone tšhimo e o e nnang.',
-        placeholder: 'Kgamoga tšhimo ya bot ya Telegram',
+        placeholder: 'Kgamoga tšhimo ya bot ya Telegram'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'IDs tsa batho ba Telegram ba letleletsweng',
-        help: 'Go kgatlha. IDs tsa linotso tse di fa ka @userinfobot, di fa go comma. Ka ntlha eno, mongwe le mongwe o ka bua ka bot.',
+        help: 'Go kgatlha. IDs tsa linotso tse di fa ka @userinfobot, di fa go comma. Ka ntlha eno, mongwe le mongwe o ka bua ka bot.'
       },
       TELEGRAM_PROXY: {
         label: 'URL ya proxy',
-        help: 'E tlhokwa mo marangong a Telegram a kgatlhangweng.',
+        help: 'E tlhokwa mo marangong a Telegram a kgatlhangweng.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Tšhimo ya bot',
-        help: 'Mpho kopo mo Discord Developer Portal, tswela bot, mme o kgone tšhimo ya yone.',
+        help: 'Mpho kopo mo Discord Developer Portal, tswela bot, mme o kgone tšhimo ya yone.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'IDs tsa batho ba Discord ba letleletsweng',
-        help: 'Go kgatlha. IDs tsa batho ba Discord tse di fa ka comma.',
+        help: 'Go kgatlha. IDs tsa batho ba Discord tse di fa ka comma.'
       },
       SIGNAL_ACCOUNT: {
         help: 'Nomoro e e ngoketshitsweng le signal-cli bridge.',
-        label: 'Nomoro ya mogala',
+        label: 'Nomoro ya mogala'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Basebeledisi tsa Signal tse a dumeletswa',
-        help: 'Tshumetso. Maitseboa tsa Signal a a nengweka ka comma.',
+        help: 'Tshumetso. Maitseboa tsa Signal a a nengweka ka comma.'
       },
       WHATSAPP_ENABLED: {
         label: 'Tshegisa kgatlhegamede ya WhatsApp',
-        help: 'A tshegitswe ke togola fa tlase. E nna fa o sa itse gore o e hloke.',
+        help: 'A tshegitswe ke togola fa tlase. E nna fa o sa itse gore o e hloke.'
       },
       WHATSAPP_MODE: {
-        label: 'Mokwa wa kgatlhegamede',
+        label: 'Mokwa wa kgatlhegamede'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Basebeledisi tsa WhatsApp tse a dumeletswa',
-        help: 'Tshumetso. Di-nomoro tsa telefone tsa WhatsApp kwa maitseboa tsa WhatsApp a a nengweka ka comma.',
+        help: 'Tshumetso. Di-nomoro tsa telefone tsa WhatsApp kwa maitseboa tsa WhatsApp a a nengweka ka comma.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Mokgwa wa karabo',
-        help: 'pele, tsotlhe, kgotsa go tima.',
+        help: 'pele, tsotlhe, kgotsa go tima.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Letla badirisi botlhe ba Discord',
-        help: 'Ya tlhabololo fela. Fa e le boammaaruri, mongwe le mongwe a ka romela bot molaetsa wa sephiri ntle le lenane la tetla.',
+        help: 'Ya tlhabololo fela. Fa e le boammaaruri, mongwe le mongwe a ka romela bot molaetsa wa sephiri ntle le lenane la tetla.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'ID ya kanale ya gae',
-        help: 'Kanale e bot e romelang melaetsa ya go simolola (dipoelo tsa cron, dikgakololo).',
+        help: 'Kanale e bot e romelang melaetsa ya go simolola (dipoelo tsa cron, dikgakololo).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Leina la kanale ya gae',
-        help: 'Leina la pontsho la kanale ya gae mo di-log le mo dipoelong tsa maemo.',
+        help: 'Leina la pontsho la kanale ya gae mo di-log le mo dipoelong tsa maemo.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Letla badirisi botlhe ba iMessage',
-        help: 'Fa e le boammaaruri, tlogela lenane la tetla la BlueBubbles.',
+        help: 'Fa e le boammaaruri, tlogela lenane la tetla la BlueBubbles.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Letla badirisi botlhe ba Mattermost',
+        label: 'Letla badirisi botlhe ba Mattermost'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Kanale ya gae',
+        label: 'Kanale ya gae'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Letla badirisi botlhe ba QQ',
+        label: 'Letla badirisi botlhe ba QQ'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'Kanale ya gae ya QQ',
-        help: 'Kanale kgotsa setlhopha sa tlwaelo sa go isa cron.',
+        help: 'Kanale kgotsa setlhopha sa tlwaelo sa go isa cron.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'Leina la kanale ya gae ya QQ',
+        label: 'Leina la kanale ya gae ya QQ'
       },
       SLACK_BOT_TOKEN: {
         label: 'Token ya bot ya Slack',
         help: 'Dirisa token ya bot go tswa mo OAuth & Permissions morago ga go tsenya app ya gago ya Slack.',
-        placeholder: 'Baya token ya bot ya Slack',
+        placeholder: 'Baya token ya bot ya Slack'
       },
       SLACK_APP_TOKEN: {
         label: 'Token ya app ya Slack',
         help: 'Dirisa token ya legato la app e e tlhokegang mo Socket Mode.',
-        placeholder: 'Baya token ya app ya Slack',
+        placeholder: 'Baya token ya app ya Slack'
       },
       SLACK_ALLOWED_USERS: {
         label: 'Di-ID tsa badirisi ba Slack ba ba letleletsweng',
-        help: 'Go kgothaletswa. Di-ID tsa badirisi ba Slack di kgaogantswe ka dikoma.',
+        help: 'Go kgothaletswa. Di-ID tsa badirisi ba Slack di kgaogantswe ka dikoma.'
       },
       MATTERMOST_URL: {
         label: 'URL ya server',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Token ya bot',
+        label: 'Token ya bot'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'Di-ID tsa badirisi ba ba letleletsweng',
-        help: 'Go kgothaletswa. Di-ID tsa badirisi ba Mattermost di kgaogantswe ka dikoma.',
+        help: 'Go kgothaletswa. Di-ID tsa badirisi ba Mattermost di kgaogantswe ka dikoma.'
       },
       MATRIX_HOMESERVER: {
         label: 'URL ya homeserver',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Token ya phitlhelelo',
+        label: 'Token ya phitlhelelo'
       },
       MATRIX_USER_ID: {
         label: 'ID ya modirisi wa bot',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'Di-ID tsa badirisi ba Matrix ba ba letleletsweng',
-        help: 'Go kgothaletswa. Di-ID tsa badirisi di kgaogantswe ka dikoma ka sebopego sa @user:server.',
+        help: 'Go kgothaletswa. Di-ID tsa badirisi di kgaogantswe ka dikoma ka sebopego sa @user:server.'
       },
       SIGNAL_HTTP_URL: {
         label: 'URL ya borogo jwa signal',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'URL ya borogo jwa signal-cli REST jo bo tsamayang.',
-      },
+        help: 'URL ya borogo jwa signal-cli REST jo bo tsamayang.'
+      }
     },
     search: 'Batla melaetsa...',
     loading: 'Go laisa dipolatefomo tsa melaetsa...',
@@ -817,8 +862,7 @@ export const tn = defineLocale({
     failedUpdate: name => `Go palelwe go ntshafatsa ${name}`,
     failedSave: name => `Go palelwe go boloka ${name}`,
     failedClear: key => `Go palelwe go tlhapisa ${key}`,
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   webhooks: {
     search: 'Tshola webhooks...',
@@ -827,7 +871,8 @@ export const tn = defineLocale({
     hint: 'Kopanyo di fetogola ka morago ga go simolola mogoneng. Kopanyo tse a nengweka di latla ma-events a tla bogoma.',
     empty: 'Ga go na le kopanyo tsa webhook kwa tshwanetso.',
     disabledTitle: 'Mogoneng wa webhook o nengwekswe',
-    disabledBody: 'Webhooks ke naga ya kgheghe ya bone. Di tshegisa fa kwalodito go amogela ma-events a HTTP a tla bogoma; ditlhabana tsa pego di tlhokwa fela fa kopanyo e isa fa Telegram, Discord, Slack kwa egale.',
+    disabledBody:
+      'Webhooks ke naga ya kgheghe ya bone. Di tshegisa fa kwalodito go amogela ma-events a HTTP a tla bogoma; ditlhabana tsa pego di tlhokwa fela fa kopanyo e isa fa Telegram, Discord, Slack kwa egale.',
     enable: 'Tshegisa webhooks',
     enabling: 'A tshegisa...',
     enableRow: 'Tshegisa',
@@ -874,7 +919,7 @@ export const tn = defineLocale({
       github_comment: 'Komentario ya GitHub',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     subscriptions: (count: number) => `Ditshubanyetso (${count})`,
     enabled: (name: string) => `E kgontshitswe: "${name}"`,
@@ -882,7 +927,7 @@ export const tn = defineLocale({
     deleteFailed: (name: string) => `Go palelwe go tlosa "${name}"`,
     toggleFailed: (name: string) => `Go palelwe go ntshafatsa "${name}"`,
     restartFailed: (detail: string) => `Go palelwe go simolola gape gateway${detail}`,
-    createFailed: (detail: string) => `Go palelwe go tlhama: ${detail}`,
+    createFailed: (detail: string) => `Go palelwe go tlhama: ${detail}`
   },
   updates: {
     stages: {
@@ -897,7 +942,7 @@ export const tn = defineLocale({
       pull: 'Go setse go le gonnye…',
       pydeps: 'Go fetsa…',
       update: 'E ntšhafatsa OpenAmer…',
-      rebuild: 'E aga sesebelisoa sa komporo gape…',
+      rebuild: 'E aga sesebelisoa sa komporo gape…'
     },
     checking: 'Go batla dithabologo…',
     checkFailedTitle: 'Empolokazwe go tlhabologo',
@@ -912,19 +957,24 @@ export const tn = defineLocale({
     availableBody: 'Phetso ntle ya OpenAmer e ipaetse go e fa.',
     availableTitleBackend: 'Tlhabologo ya boitsoaro e nna le',
     availableBodyBackend: 'Phetso ntle ya boitsoaro ya OpenAmer e kgatlhang go e fa.',
-    availableBodyNoChangelog: 'Phetso ntle e ipaetse. Ditlhaotlelo tsa phetso ga di na teng fa mofuta ongwe wa instalasi.',
+    availableBodyNoChangelog:
+      'Phetso ntle e ipaetse. Ditlhaotlelo tsa phetso ga di na teng fa mofuta ongwe wa instalasi.',
     updateNow: 'Tlhabologo jaanong',
     maybeLater: 'Ka moro tlhaphe',
     manualTitle: 'Tlhabologo fa kwa mo taelo',
-    manualBody: 'O installment OpenAmer mo line ya command, ka jalo dithabologo di dira koo. Tsaya mo kwalong ya mo taelo:',
+    manualBody:
+      'O installment OpenAmer mo line ya command, ka jalo dithabologo di dira koo. Tsaya mo kwalong ya mo taelo:',
     manualPickedUp: 'OpenAmer o tla tsaya phetso ntle fa o tlola o e dirisa.',
     guiSkewTitle: 'Tlhabologo kgomo ya desktop',
-    guiSkewBody: 'Boitsoaro bo tlhabologilwe, mme package ya kgomo ya desktop e sa fetogetswe. Tlhabologa kapa boinstalla kgomo ya desktop ya OpenAmer (ya AppImage / .deb / .rpm) go e imanye.',
+    guiSkewBody:
+      'Boitsoaro bo tlhabologilwe, mme package ya kgomo ya desktop e sa fetogetswe. Tlhabologa kapa boinstalla kgomo ya desktop ya OpenAmer (ya AppImage / .deb / .rpm) go e imanye.',
     copy: 'Kopanya',
     copied: 'Go kopantswe',
     done: 'Go feditse',
-    applyingBody: 'MoTlhabologo ya OpenAmer o tla tsaya karabo ya gagwe mme o tla simolola OpenAmer ya go itsa fa a fetsa. Tsweetswee o sa simole OpenAmer fa o ntse o tlhabologa.',
-    applyingBodyBackend: 'Boitsoaro ya kwa hole bo tsena tlhabologo mme bo tla simolola. OpenAmer o tla khonekana go botshelago fa bo tlaba.',
+    applyingBody:
+      'MoTlhabologo ya OpenAmer o tla tsaya karabo ya gagwe mme o tla simolola OpenAmer ya go itsa fa a fetsa. Tsweetswee o sa simole OpenAmer fa o ntse o tlhabologa.',
+    applyingBodyBackend:
+      'Boitsoaro ya kwa hole bo tsena tlhabologo mme bo tla simolola. OpenAmer o tla khonekana go botshelago fa bo tlaba.',
     applyingClose: 'Fenseter ena e tla tswalwa fa tlhabologo e ntse e dira, mme OpenAmer o tla simolola ka noka.',
     errorTitle: 'Tlhabologo e sa fetha',
     errorBody: 'Ga go na le mathata — sengwe ga se la tlogwa. O ka kopa gape jaanong.',
@@ -935,13 +985,16 @@ export const tn = defineLocale({
       restarting: 'Boitsoaro bo simolola go dira tlhabologo…',
       notAvailable: 'Tlhabologo ga e na le mo boitsoaro eno.',
       failed: 'Tlhabologo ya boitsoaro e fofuletsa.',
-      noReturn: 'Karolo ya ka fa morago ga moo ga e a boela mo inthaneteng. Ntšhafatso e ka tswa e sa wediwa — tlhola moamogedi wa karolo ya ka fa morago ga moo.',
+      noReturn:
+        'Karolo ya ka fa morago ga moo ga e a boela mo inthaneteng. Ntšhafatso e ka tswa e sa wediwa — tlhola moamogedi wa karolo ya ka fa morago ga moo.'
     },
     moreChanges: count => `+ diphetogo tse dingwe di le ${count} di akareditswe${count === 1 ? '' : 's'}.`,
     appErrors: {
-      updateLocked: 'Ntšhafatso e khutliseditswe morago: fensetere e nngwe ya OpenAmer kgotsa theminale e e dirisang openamer e sa ntse e dirisa kopo eno. E tswale mme o leke gape.',
-      updateFailed: 'Ntšhafatso ga e a wediwa. O se ka wa tshwenyega — ga go sepe se se latlhegileng. O ka leka gape jaanong.',
-    },
+      updateLocked:
+        'Ntšhafatso e khutliseditswe morago: fensetere e nngwe ya OpenAmer kgotsa theminale e e dirisang openamer e sa ntse e dirisa kopo eno. E tswale mme o leke gape.',
+      updateFailed:
+        'Ntšhafatso ga e a wediwa. O se ka wa tshwenyega — ga go sepe se se latlhegileng. O ka leka gape jaanong.'
+    }
   },
   modelPicker: {
     loadFailed: 'Ema kgone go dira',
@@ -957,13 +1010,13 @@ export const tn = defineLocale({
     unknown: '(ga e itsiwe)',
     search: 'Tlhotlha bafani le model...',
     noModels: 'Ga go na model e e bonweng.',
-    addProvider: 'Tsenya mofani',
+    addProvider: 'Tsenya mofani'
   },
   modelVisibility: {
     title: 'Dira',
     search: 'Tshoma dira',
     noAuthenticatedProviders: 'A go na le mofana o o kgatlhagetsweng.',
-    addProvider: 'Tlatlhela mofana…',
+    addProvider: 'Tlatlhela mofana…'
   },
   shell: {
     windowControls: 'Taolo ya dikgwindowo',
@@ -974,7 +1027,7 @@ export const tn = defineLocale({
       noModels: 'Ga a go bone dira',
       editModels: 'Fetisa Dira…',
       refreshModels: 'Haisetsa dira',
-      fast: 'Bonako',
+      fast: 'Bonako'
     },
     modelOptions: {
       noOptions: 'A go na le dikgetho tsa moo diri a',
@@ -990,7 +1043,7 @@ export const tn = defineLocale({
       max: 'Tlhokomologo',
       ultra: 'Kwa godimo ka morago',
       updateFailed: 'Go haetsa kgetho ya moo diri a go kgatlhatsa',
-      fastFailed: 'Go haetsa ntlha ya motsamaisa e e bonako e fa go kgone',
+      fastFailed: 'Go haetsa ntlha ya motsamaisa e e bonako e fa go kgone'
     },
     gatewayMenu: {
       gateway: 'Kgwedi',
@@ -1005,7 +1058,7 @@ export const tn = defineLocale({
       connection: label => `Kgolagano: ${label}`,
       recentActivity: 'Ditiro tsa bosheng',
       viewAllLogs: 'Bona dikwalo tsotlhe →',
-      messagingPlatforms: 'Dipolatformu tsa melaetsa',
+      messagingPlatforms: 'Dipolatformu tsa melaetsa'
     },
     approvalMode: {
       title: 'Mokgwa wa tumelelo',
@@ -1015,7 +1068,7 @@ export const tn = defineLocale({
       smart: 'Bohlale',
       smartDescription: 'Sekaseka ditiro ka boikemelo mme o botse fa go tlhokega',
       off: 'Tima',
-      offDescription: 'Tsamaisa ntle le dikgakololo tsa tumelelo',
+      offDescription: 'Tsamaisa ntle le dikgakololo tsa tumelelo'
     },
     statusbar: {
       unknown: 'sa itsiweng',
@@ -1071,27 +1124,29 @@ export const tn = defineLocale({
           skills: 'Dikgoni',
           subagent_definitions: 'Ditlhaloso tsa baemedi ba dipotlana',
           system_prompt: 'Kaelo ya tsamaiso',
-          tool_definitions: 'Ditlhaloso tsa didirisiwa',
+          tool_definitions: 'Ditlhaloso tsa didirisiwa'
         },
         empty: 'Ga go na datha ya konteksete go fitlha jaanong',
         loading: 'Go laisa kgaoganyo…',
         percentFull: percent => `${percent}% E tletse`,
         title: 'Tiriso ya konteksete',
-        tokenSummary: (used, max) => `${used} / ${max} Ditokene`,
+        tokenSummary: (used, max) => `${used} / ${max} Ditokene`
       },
       openContextUsage: 'Bula kgaoganyo ya tiriso ya konteksete',
       session: 'Seshene',
       runtimeSessionElapsed: 'Seshene ya nako ya tsamaiso e fetile',
-      yoloOn: 'YOLO e kgotso — go tlhagoga kopo tse di neng di tshireiditsa ka ntlha. Tsweetswee go e foša. Shift+tlhagoga go e fetola kwa lefatsheng lotlhe.',
-      yoloOff: 'YOLO e foša — tsweetswee go tlhagoga kopo tse di neng di tshireiditsa ka ntlha. Shift+tlhagoga go e fetola kwa lefatsheng lotlhe.',
+      yoloOn:
+        'YOLO e kgotso — go tlhagoga kopo tse di neng di tshireiditsa ka ntlha. Tsweetswee go e foša. Shift+tlhagoga go e fetola kwa lefatsheng lotlhe.',
+      yoloOff:
+        'YOLO e foša — tsweetswee go tlhagoga kopo tse di neng di tshireiditsa ka ntlha. Shift+tlhagoga go e fetola kwa lefatsheng lotlhe.',
       modelNone: 'tšhula',
       noModel: 'modyula e se kgone',
       switchModel: 'Fetisa modyula',
       openModelPicker: 'Bula khetho ya modyula',
       modelPinned: 'e kgabeditswe ke wena; dipuo tse dintšhha di dirisa ena go na le ya Seterase ka tlhokomelo',
       modelTitle: (provider, model) => `Modyula · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
-    },
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
+    }
   },
   skills: {
     tabSkills: 'Bokgowe',
@@ -1110,7 +1165,8 @@ export const tn = defineLocale({
     noDescription: 'Ga go na le tlhagiso.',
     configured: 'Tlhameilwe',
     needsKeys: 'E tlhoka dinotlhe',
-    visionModelHint: 'Ponaledo e dirisa tlhameileng ya modomo yo thusa — modomo e kgonang go na le dikgatlho o tsopiwa fa koo, eseng mo mothoferong yo mongwe wa.',
+    visionModelHint:
+      'Ponaledo e dirisa tlhameileng ya modomo yo thusa — modomo e kgonang go na le dikgatlho o tsopiwa fa koo, eseng mo mothoferong yo mongwe wa.',
     visionModelLink: 'Tsaya modomo wa ponaledo mo Tlharetsong → Modomo',
     skillsLoadFailed: 'Bokgowe bo fa go laela',
     toolsetsRefreshFailed: 'Setsa tšhireletso di fa go laela go bohlafatswa',
@@ -1128,7 +1184,7 @@ export const tn = defineLocale({
     provenance: {
       agent: 'A thunnilwe',
       bundled: 'Mo motshegare',
-      hub: 'Bogare',
+      hub: 'Bogare'
     },
     changesApplyNewSessions: 'Diphetoho di diragetsa mo ma kgatlheng tse ntshwa.',
     skillUpdated: 'Bokgowe bo botlhwa',
@@ -1145,7 +1201,8 @@ export const tn = defineLocale({
       connectingHubs: 'Go golagana le dihub tsa dibokgoni...',
       connectedHubs: 'Dihub tse di golagantsweng:',
       featured: 'Dibokgoni tse di totilweng',
-      landingHint: 'Batla mo hub go leba dibokgoni tse di ka tsenyagang go tswa mo index ya semmuso, GitHub, le mehlodi ya setšhaba.',
+      landingHint:
+        'Batla mo hub go leba dibokgoni tse di ka tsenyagang go tswa mo index ya semmuso, GitHub, le mehlodi ya setšhaba.',
       noResults: 'Ga go na dibokgoni tse di tshwanang tse di fitlhetsweng mo hub.',
       installed: 'E tsenyilwe',
       install: 'Tsenya',
@@ -1163,7 +1220,7 @@ export const tn = defineLocale({
       trust: {
         builtin: 'ya motheo',
         trusted: 'e e tshepiwang',
-        community: 'ya setšhaba',
+        community: 'ya setšhaba'
       },
       verdictSafe: 'Sireletsegile',
       verdictCaution: 'Kelotlhoko',
@@ -1179,7 +1236,7 @@ export const tn = defineLocale({
       timedOut: sources => `Go fetile mo nakong: ${sources}`,
       findings: count => `${count} diphitlhelelo${count === 1 ? '' : 's'}`,
       installStarted: name => `Go tsenya ${name}...`,
-      uninstallStarted: name => `Go tloša ${name}...`,
+      uninstallStarted: name => `Go tloša ${name}...`
     },
     skillArchivedTitle: 'Bokgoni bo bolokilwe',
     skillArchivedMessage: 'Bo ka busediwa ka openamer curator restore.',
@@ -1199,7 +1256,8 @@ export const tn = defineLocale({
     searchPlugins: 'Fetola dikgontsi...',
     pluginsCount: n => `${n} dipolokini`,
     pluginsEmptyTitle: 'Ga go na dikgontsi',
-    pluginsEmptyDesc: 'Seta se mo godimo go tswa mo setšhabeng sa Git — dikgontsi tsa mošomi di le mo go se kgone go dirisiwa go fihla go kgonwa.',
+    pluginsEmptyDesc:
+      'Seta se mo godimo go tswa mo setšhabeng sa Git — dikgontsi tsa mošomi di le mo go se kgone go dirisiwa go fihla go kgonwa.',
     pluginsNoMatch: 'Ga go na kgontsi e e kopang le fetiso',
     pluginsLoadFailed: 'Ga e kgone go loada dikgontsi',
     pluginsInstall: 'Tsenya',
@@ -1213,9 +1271,10 @@ export const tn = defineLocale({
     pluginsSearchFailed: 'Fetiso ya GitHub paletšwe',
     pluginsDiscoverAction: query => `Fetola GitHub bakeng sa "${query}"`,
     pluginsDiscoverResults: (n, query) => `Dipositori tse ${n} tse di tshwailweng ka openamer-plugin tsa "${query}"`,
-    pluginsDiscoverEmpty: query => `Ga go na sengwe mo GitHub bakeng sa "${query}" — fetiso e e fetola feela setšhabeng se se nang le sehlooho sa openamer-plugin, mme fetiso ya GitHub e se e lekgobologetswe e e se e lekgobologetswe. Seta se se nepahetseng sa owner/repo mo godimo.`,
+    pluginsDiscoverEmpty: query =>
+      `Ga go na sengwe mo GitHub bakeng sa "${query}" — fetiso e e fetola feela setšhabeng se se nang le sehlooho sa openamer-plugin, mme fetiso ya GitHub e se e lekgobologetswe e e se e lekgobologetswe. Seta se se nepahetseng sa owner/repo mo godimo.`,
     pluginsStatusInactive: 'e se se dirisiwe',
-    pluginsToggleFailed: 'Ga e kgone go fetola maemo a kgontsi',
+    pluginsToggleFailed: 'Ga e kgone go fetola maemo a kgontsi'
   },
   profiles: {
     close: 'Tetsa dinotso',
@@ -1274,7 +1333,8 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     deleteDescMid: ' mme se tlhose ',
     deleteDescSuffix: ' folder. Se ga sena go utlwala gape.',
     deleting: 'Go tlosa...',
-    createDesc: 'Diprofailo ke ditiro tsa OpenAmer tse di ikemetseng: thulaganyo, bokgoni, le SOUL.md tse di farologaneng.',
+    createDesc:
+      'Diprofailo ke ditiro tsa OpenAmer tse di ikemetseng: thulaganyo, bokgoni, le SOUL.md tse di farologaneng.',
     nameLabel: 'Leina',
     cloneFrom: 'Kopia go tswa go',
     cloneFromNone: 'Ga go na (tlhola)',
@@ -1293,7 +1353,7 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     created: 'Porofailo e tlhamilwe',
     renamed: 'Profaele e filwe leina lesha',
     deleted: 'Profaele e phimotswe',
-    setupCopied: 'Taelo ya peakanyo e kopilwe',
+    setupCopied: 'Taelo ya peakanyo e kopilwe'
   },
   cron: {
     close: 'Tetsa cron',
@@ -1307,14 +1367,14 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       paused: 'E eme',
       disabled: 'E kgotsobetse',
       error: 'Phoso',
-      completed: 'E feditse',
+      completed: 'E feditse'
     },
     deliveryLabels: {
       local: 'Desktôp ena',
       email: 'Lemail',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'Mo botselo',
@@ -1323,7 +1383,7 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       monthly: 'Kgwelo',
       hourly: 'Nako ya ura',
       'every-15-minutes': 'Go engwe ya 15',
-      custom: 'Kwa ik-customize',
+      custom: 'Kwa ik-customize'
     },
     scheduleHints: {
       daily: 'Mo motshegare ka 9:00 AM',
@@ -1332,7 +1392,7 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       monthly: 'Mo motshegare wa ntlha wa kgwelo ka 9:00 AM',
       hourly: 'Kwa morago wa ura',
       'every-15-minutes': 'Go engwe ya 15',
-      custom: 'Sintaksisi ya cron kwa puo ya tlhawa',
+      custom: 'Sintaksisi ya cron kwa puo ya tlhawa'
     },
     count: count => `${count} ${count === 1 ? 'job' : 'jobs'}`,
     days: {
@@ -1343,7 +1403,7 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       '4': 'Labone',
       '5': 'Labotlhano',
       '6': 'Matlhatso',
-      '7': 'Sontaga',
+      '7': 'Sontaga'
     },
     dayFallback: value => `letsatsi ${value}`,
     everyDayAt: time => `Letsatsi le leng le le leng ka ${time}`,
@@ -1353,7 +1413,8 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     topOfHour: 'Mathomong a hora e nngwe le e nngwe',
     everyHourAt: minute => `Hora e nngwe le e nngwe ka :${minute}`,
     newCron: 'Cron e ntšha',
-    emptyDescNew: 'Rulaganya taelo gore e dirwe go ya ka cron expression. OpenAmer e tla e dira mme e romele diphetho lefelong le o le tlhophang.',
+    emptyDescNew:
+      'Rulaganya taelo gore e dirwe go ya ka cron expression. OpenAmer e tla e dira mme e romele diphetho lefelong le o le tlhophang.',
     emptyDescSearch: 'Leka go batlisisa ka potso e e anameng.',
     emptyTitleNew: 'Ga go na ditiro tse di rulagantsweng',
     emptyTitleSearch: 'Ga go na tse di nyalanang',
@@ -1389,8 +1450,10 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     failedSave: 'Go palelwe go boloka cron job',
     editTitle: 'Lokisa cron job',
     createTitle: 'Cron job e ntsha',
-    editDesc: 'Ntshwafaditsa poloko, potso, kgotsa setlhogo sa go romela. Diphetolo di tla simolola go bereka mo letseleng le le latelang.',
-    createDesc: 'Beela potso gore e tsamaye ka boikaika. Dirisa syntax ya cron kgotsa mafoko a a tlwaelegileng jaaka "motsotso o le 15 o le o le mongwe".',
+    editDesc:
+      'Ntshwafaditsa poloko, potso, kgotsa setlhogo sa go romela. Diphetolo di tla simolola go bereka mo letseleng le le latelang.',
+    createDesc:
+      'Beela potso gore e tsamaye ka boikaika. Dirisa syntax ya cron kgotsa mafoko a a tlwaelegileng jaaka "motsotso o le 15 o le o le mongwe".',
     nameLabel: 'Leina',
     namePlaceholder: 'Tlhaloso ya mo mosong',
     promptLabel: 'Taelo',
@@ -1412,7 +1475,7 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     createAction: 'Dira cron',
     tabs: {
       jobs: 'Ditiro',
-      blueprints: 'Dipulaganyo',
+      blueprints: 'Dipulaganyo'
     },
     blueprints: {
       tab: 'Dipulaganyo',
@@ -1426,8 +1489,8 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       loading: 'Go load blueprints...',
       failedLoad: 'Go palelwe go load blueprints',
       emptyTitle: 'Ga go na blueprints tse di utlwang',
-      emptyDesc: 'Ga go na dipulaganyo tsa boitlamo tse di gona mo backend eno.',
-    },
+      emptyDesc: 'Ga go na dipulaganyo tsa boitlamo tse di gona mo backend eno.'
+    }
   },
   rightSidebar: {
     emptyTitle: 'Se ntle',
@@ -1463,7 +1526,7 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     noProjectOpen: 'Ga go na porojeke e e bulegileng',
     noDiffs: 'Ga go na diphapang',
     unreadableTitle: 'Ga e balwe',
-    unreadableBody: error => `Ga re a ka ra bala foldara eno (${error}).`,
+    unreadableBody: error => `Ga re a ka ra bala foldara eno (${error}).`
   },
   preview: {
     tab: 'Tontonelo',
@@ -1502,9 +1565,11 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       reloadingNow: 'Go laisa ponelopele gape jaanong.',
       restartFailedTitle: 'Go simolola sesha ponelopele go paletswe',
       restartFailedMessage: 'OpenAmer ga e a kgona go simolola seva sesha.',
-      stillWorking: 'OpenAmer e santse e dira, mme ga go ise go fitlhele maduo a go simolola sesha. Taelo ya seva e kanna ya bo e diragatsa kwa pele.',
+      stillWorking:
+        'OpenAmer e santse e dira, mme ga go ise go fitlhele maduo a go simolola sesha. Taelo ya seva e kanna ya bo e diragatsa kwa pele.',
       workspaceReloading: 'Lefelo la tiro le fetogile, go laiswa ponelopele gape',
-      moduleMimeDescription: 'Dikwalwa tsa module di neelwa ka mofuta o phoso wa MIME. Gantsi seno se raya gore seva ya difaele e e sa fetogeng e neela app ya Vite/React go e na le seva ya go tlhabolola ya porojeke.',
+      moduleMimeDescription:
+        'Dikwalwa tsa module di neelwa ka mofuta o phoso wa MIME. Gantsi seno se raya gore seva ya difaele e e sa fetogeng e neela app ya Vite/React go e na le seva ya go tlhabolola ya porojeke.',
       unreachableDescription: 'Leqephe la ponelopele ga le a kgonwa go fitlhelelwa.',
       fallbackTitle: 'Ponelopele',
       appFailedToBoot: 'Tlhola app e paletšwe go thoma',
@@ -1519,13 +1584,14 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       startRestartFailed: message => `Ga e kgone go thoma sešweletšwe: ${message}`,
       restartFailed: 'Thomogo ya sešweletšwe e paletšwe',
       hideConsole: 'Phela console ya tlhola',
-      finishedRestarting: message => `OpenAmer e e feletseng go thoma gape sešweletšwe sa tlhola${message ? `: ${message}` : ''}`,
+      finishedRestarting: message =>
+        `OpenAmer e e feletseng go thoma gape sešweletšwe sa tlhola${message ? `: ${message}` : ''}`,
       failedRestarting: message => `Thomogo ya sešweletšwe e paletšwe: ${message}`,
       fileChanged: url => `Faele e fetogile, e latlhelelwa tlhola: ${url}`,
       filesChanged: (count, url) => `Diphetogo tsa difaele tse ${count}, go laisa lesha ponelopele: ${url}`,
       watchFailed: message => `Ga e kgone go bona faele ya tlhola: ${message}`,
       loadFailedConsole: (code, message) => `Laola paletšwe${code ? ` (${code})` : ''}: ${message}`,
-      openTarget: url => `Bula ${url}`,
+      openTarget: url => `Bula ${url}`
     },
     closeTab: label => `Tswala ${label}`,
     binaryBody: label => `Go leba ${label} pele go ka bontsha mokwalo o o sa balweng.`,
@@ -1552,8 +1618,8 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       empty: 'Ga go na melaetsa ya console gape.',
       promptHeader: 'Console ya tlhola:',
       sentTitle: 'E romelwago go kgale',
-      sentMessage: count => `${count} dikwadiso tsa log${count === 1 ? 'y' : 'ies'} di okeditswe mo mokwading`,
-    },
+      sentMessage: count => `${count} dikwadiso tsa log${count === 1 ? 'y' : 'ies'} di okeditswe mo mokwading`
+    }
   },
   fileMenu: {
     revealFileManager: 'Kgethwa lefateng',
@@ -1568,7 +1634,7 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     pathCopied: 'Le lepatha e kopedile',
     revealFinder: 'Bontsha mo Finder',
     revealExplorer: 'Bonisa mo File Explorer',
-    deleteTitle: name => `Susa ${name}?`,
+    deleteTitle: name => `Susa ${name}?`
   },
   boot: {
     ready: 'OpenAmer Le kgotla e le tsamaiso.',
@@ -1577,7 +1643,7 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       loadingSettings: 'Lemolotsi le setshwantsho e OpenAmer.',
       loadingSessions: 'Lemolotsi le tsheletsong tse di lefatshe.',
       startingDesktopConnection: 'Kgang le tshwanetso le kgotla.',
-      startingOpenAmerDesktop: 'Kgang OpenAmer Le kgotla…',
+      startingOpenAmerDesktop: 'Kgang OpenAmer Le kgotla…'
     },
     errors: {
       backgroundExited: 'OpenAmer tshepedi e le tshwene e le tsamaiso.',
@@ -1586,20 +1652,23 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       desktopBootFailed: 'Le kgotla e le tsamaiso le kgang.',
       gatewayConnectionLost: 'Ga re thusang le gateway',
       gatewaySignInRequired: 'Gwaya ye le gateway e diretsweng',
-      ipcBridgeUnavailable: 'Dithubaruba tsa go thusa ye le desktop e le diretsweng',
+      ipcBridgeUnavailable: 'Dithubaruba tsa go thusa ye le desktop e le diretsweng'
     },
     failure: {
       title: 'OpenAmer e le diretsweng',
-      description: 'Gwayagwaya ye le go thusa gateway ye ga e le kae. Ga re thusa go tshwara le chatlo le setswaro tsa hlogo.',
+      description:
+        'Gwayagwaya ye le go thusa gateway ye ga e le kae. Ga re thusa go tshwara le chatlo le setswaro tsa hlogo.',
       remoteTitle: 'Gwaya ye le gateway ye le remote e diretsweng',
-      remoteDescription: 'Sesi ye le remote gateway ye e le diretsweng. Gwaya Setshedišo ye le go rekonesa. Ga re thusa go tshwara le chatlo le setswaro tsa hlogo.',
+      remoteDescription:
+        'Sesi ye le remote gateway ye e le diretsweng. Gwaya Setshedišo ye le go rekonesa. Ga re thusa go tshwara le chatlo le setswaro tsa hlogo.',
       retry: 'Re thusa',
       repairInstall: 'Go tshwara ye le installer',
       useLocalGateway: 'Go leka le gateway ye le local',
       gatewaySettings: 'Setseto sa gateway',
       back: 'Ka le',
       openLogs: 'Go tshwara le logs',
-      repairHint: 'Go tshwara go re-tshwara ye le installer ye e le mete a go tshwara mo letsatsi tse di tshwareletseng.',
+      repairHint:
+        'Go tshwara go re-tshwara ye le installer ye e le mete a go tshwara mo letsatsi tse di tshwareletseng.',
       signOutAndSignIn: 'Go diretsa & go gwaya',
       remoteFailureHint: 'Go tshwara URL ye le gateway le gwaya setseto sa gateway, le go leka le gateway ye le local.',
       hideRecentLogs: 'Go tshwara le logs tse di lekgotla',
@@ -1611,10 +1680,11 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       signInFailed: 'Go tshwarela go thusa',
       signInToRemoteGateway: 'Go tshwarela go gateway ye lefapha',
       identityProvider: 'Mmutlwa wa go tshwarela wa o',
-      remoteSignInHint: signInLabel => `E tloga mo sesene ya browser ya remote e e bolokilweng, e be e vula ${signInLabel}. Dirisa kgateway ya local go fetola go backend e e kopantsweng.`,
-      signInWithProvider: provider => `Tsena ka ${provider}`,
+      remoteSignInHint: signInLabel =>
+        `E tloga mo sesene ya browser ya remote e e bolokilweng, e be e vula ${signInLabel}. Dirisa kgateway ya local go fetola go backend e e kopantsweng.`,
+      signInWithProvider: provider => `Tsena ka ${provider}`
     },
-    desktopBootFailedWithMessage: message => `Tiro ya Desktop e file: ${message}`,
+    desktopBootFailedWithMessage: message => `Tiro ya Desktop e file: ${message}`
   },
   notifications: {
     region: 'Bakgatso',
@@ -1626,7 +1696,8 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     copyDetail: 'Go kopya mmino',
     copyDetailFailed: 'Ga ke tswile go kopya mmino ya bakgatso',
     backendOutOfDateTitle: 'Backend e le go thusa ga gagalelwa',
-    backendOutOfDateMessage: 'Backend ya OpenAmer wa o e le go thusa le go thusa go tshwarelo go thusa ga gagalelwa. Tlhola go thusa go thusa.',
+    backendOutOfDateMessage:
+      'Backend ya OpenAmer wa o e le go thusa le go thusa go tshwarelo go thusa ga gagalelwa. Tlhola go thusa go thusa.',
     installMethodUnsupportedTitle: 'Go thusa go tshwarelo ga e le go thusa',
     updateOpenAmer: 'Tlhola OpenAmer',
     updateReadyTitle: 'Tlhola e le',
@@ -1635,11 +1706,12 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       elevenLabsNeedsKey: 'ElevenLabs STT e ne ELEVENLABS_API_KEY.',
       elevenLabsRejectedKey: 'ElevenLabs e legofa key ya API (401).',
       gatewayAuthFailed: 'Gotshe authetikasi ga gagwe e legofa - tshwala API_SERVER_KEY ya gago.',
-      methodNotAllowed: 'Backend ya desktop e legofa request e lefe (405 Method Not Allowed). Tshwaretsa go thusa OpenAmer Desktop.',
+      methodNotAllowed:
+        'Backend ya desktop e legofa request e lefe (405 Method Not Allowed). Tshwaretsa go thusa OpenAmer Desktop.',
       microphonePermission: 'Phala ya gagare e legofa.',
       openaiRejectedApiKey: 'OpenAI e legofa key ya API.',
       openaiTtsNeedsKey: 'OpenAI TTS go thusa VOICE_TOOLS_OPENAI_KEY or OPENAI_API_KEY.',
-      openaiRejectedApiKeyWithStatus: status => `OpenAI e kanetse API key (${status} invalid_api_key).`,
+      openaiRejectedApiKeyWithStatus: status => `OpenAI e kanetse API key (${status} invalid_api_key).`
     },
     voice: {
       configureSpeechToText: 'Tshwanetse go direla setshaba go thusa modiri wa phala.',
@@ -1658,7 +1730,7 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       transcriptionFailed: 'Go direla phala e lekgomodimo.',
       transcriptionUnavailable: 'Tlhagiso ya molomo ga e nne teng gompieno.',
       tryRecordingAgain: 'Leka go thala bobedi.',
-      unavailable: 'Molomo ga o nne teng',
+      unavailable: 'Molomo ga o nne teng'
     },
     more: count => `${count} tse dingwe ${count === 1 ? 'notification' : 'notifications'}`,
     updateReadyMessage: count => `${count} phetogo e ntsha ${count === 1 ? '' : 's'} e teng.`,
@@ -1673,8 +1745,8 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       turnErrorTitle: 'Kgetho e file',
       backgroundDoneTitle: 'Tiro ya background e fedile',
       backgroundFailedTitle: 'Mosebetsi wa morago o shwele',
-      creditsTitle: 'Dikrediti',
-    },
+      creditsTitle: 'Dikrediti'
+    }
   },
   titlebar: {
     showSidebar: 'Hlatshela khati',
@@ -1694,7 +1766,7 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     hideSidebar: 'Fihla sebaka sa tlase',
     minimize: 'Nyisetsa',
     maximize: 'Gogola',
-    closeWindow: 'Kwala',
+    closeWindow: 'Kwala'
   },
   keybinds: {
     title: 'Makgowa a keyboard',
@@ -1709,7 +1781,7 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       profiles: 'Mmino a setswara',
       session: 'Mmino',
       navigation: 'Go tshwaraganelwa',
-      view: 'Lemogolo',
+      view: 'Lemogolo'
     },
     actions: {
       'keybinds.openPanel': 'Kgaogela dinthatso tsa keyboard',
@@ -1788,10 +1860,10 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       'composer.slash': 'Palete ya maemo a slash',
       'composer.help': 'Thuso e kgotso',
       'composer.history': 'Saekela popover / histore',
-      'composer.cancel': 'Vala popover · khansela thutiso',
+      'composer.cancel': 'Vala popover · khansela thutiso'
     },
     subtitle: open => `Klatlha segwagwa go se kgetha fela · ${open} e fosa e fula phanele eno.`,
-    conflictWith: label => `E le e e amogetsweng mo “${label}”`,
+    conflictWith: label => `E le e e amogetsweng mo “${label}”`
   },
   starmap: {
     title: 'Kerafo ya Memori',
@@ -1807,7 +1879,8 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     emptyTitle: 'Ga go sepe se ithutilweng',
     emptyDesc: 'Fa OpenAmer e aga dikgono le memori ya tiro ya gago, di tlhagelela fano.',
     share: 'Abelana ka mmapa',
-    shareHint: 'Kopolola khoutu go abelana mmapa ono, kgotsa o kgomarele nngwe go o loda. E akaretsa feela peakanyo, eseng memori kgotsa mokwalo wa kgono.',
+    shareHint:
+      'Kopolola khoutu go abelana mmapa ono, kgotsa o kgomarele nngwe go o loda. E akaretsa feela peakanyo, eseng memori kgotsa mokwalo wa kgono.',
     shareTitle: 'Tsenya / Ntsha mmapa',
     sharePlaceholder: 'Kgomarela khoutu ya mmapa…',
     copy: 'Kopolola khoutu ya mmapa',
@@ -1818,7 +1891,7 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     importedBadge: 'mmapa o o tsenyilweng',
     resetToMine: 'Boela kwa mmapeng wa me',
     subtitle: (nodes, clusters) => `${nodes} bokgoni mo ditlhopheng di le ${clusters}`,
-    importSuccess: nodes => `Go tsentswe mmapa o o nang le ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`,
+    importSuccess: nodes => `Go tsentswe mmapa o o nang le ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`
   },
   agents: {
     close: 'Tswala baemedi',
@@ -1848,7 +1921,7 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     ageDays: days => `Malatsi a ${days} a a fetileng`,
     durationSeconds: seconds => `Metsotswana e ${seconds}`,
     durationMinutes: (minutes, seconds) => `Metsotso e ${minutes} le metsotswana e ${seconds}`,
-    tokens: value => `Ditokeni di le ${value}`,
+    tokens: value => `Ditokeni di le ${value}`
   },
   commandCenter: {
     close: 'Tswala setheo sa ditaelo',
@@ -1870,7 +1943,8 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       placeholder: 'Batla diruiwa…',
       loading: 'Go laisiwa pokello ya ditshwantsho tsa diruiwa…',
       error: 'Ga go a kgonega go fitlhelela pokello ya ditshwantsho tsa diruiwa.',
-      staleBackend: 'Simolola OpenAmer sesha go dirisa diruiwa — tsamaiso ya kwa morago e tlhamilwe pele ga karolo eno.',
+      staleBackend:
+        'Simolola OpenAmer sesha go dirisa diruiwa — tsamaiso ya kwa morago e tlhamilwe pele ga karolo eno.',
       empty: 'Ga go na diruiwa tse di tsamaelanang.',
       turnOff: 'Tima',
       turnOn: 'Bulela',
@@ -1878,7 +1952,7 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       generatedTag: 'E tlhamilwe',
       adoptFailed: 'Go paletswe go tsaya seruiwa seo.',
       toggleFailed: 'Go paletswe go fetola boemo jwa seruiwa.',
-      noneAvailable: 'Ga go na diruiwa — tlhopha se le sengwe fa tlase go se tsenya.',
+      noneAvailable: 'Ga go na diruiwa — tlhopha se le sengwe fa tlase go se tsenya.'
     },
     generatePet: {
       title: 'Tlhama seruiwa',
@@ -1902,12 +1976,13 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       slowProviderHint: 'Seno se ka tsaya metsotso e le mmalwa',
       remix: 'Tlhakanya sesha',
       remixConfirmTitle: 'Tlhakanya ponalo eno sesha?',
-      remixConfirmBody: 'Seno se tlhama ditshwantsho tse disha tsa ntlha se dirisa seno e le motheo. Go ka tsaya metsotso e le mmalwa.',
+      remixConfirmBody:
+        'Seno se tlhama ditshwantsho tse disha tsa ntlha se dirisa seno e le motheo. Go ka tsaya metsotso e le mmalwa.',
       genericError: 'Go tlhama go padile — leka gape kgotsa tlhopha kakantsho.',
       referenceImageTooLarge: 'Setshwantsho sa kaelo se segolo thata. Dirisa se se kwa tlase ga 16 MB.',
       referenceImageInvalid: 'Ga go a kgonega go bala setshwantsho seo sa kaelo. Leka PNG, JPG, WebP, kgotsa GIF.',
       adopt: 'Dirisa',
-      startOver: 'Simolola sesha',
+      startOver: 'Simolola sesha'
     },
     installTheme: {
       title: 'Tsenya setlhogo…',
@@ -1919,7 +1994,7 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       install: 'Tsenya',
       installing: 'E a tsenya...',
       installed: 'E tsentswe',
-      installs: count => `${count} ditsenyo`,
+      installs: count => `${count} ditsenyo`
     },
     settingsFields: 'Mafelo a ditlhophiso',
     mcpServers: 'Dikgatlhong tsa MCP',
@@ -1928,49 +2003,49 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       maintenance: 'Tlhokomelo',
       sessions: 'Dikopano',
       system: 'Tsamaiso',
-      usage: 'Tiriso',
+      usage: 'Tiriso'
     },
     sectionDescriptions: {
       maintenance: 'Tlhatlhobo, dikhopi tsa polokelo, morulaganyi le tshedimosetso ya kgakologelo',
       sessions: 'Batla le go laola dipaka',
       system: 'Maemo, direkoto le ditiro tsa tsamaiso',
-      usage: 'Tiriso ya ditokene, ditshenyegelo le bokgoni mo nakong',
+      usage: 'Tiriso ya ditokene, ditshenyegelo le bokgoni mo nakong'
     },
     nav: {
       newChat: {
         title: 'Paka e ntšha',
-        detail: 'Simolola paka e ntšha',
+        detail: 'Simolola paka e ntšha'
       },
       settings: {
         title: 'Ditlhophiso',
-        detail: 'Rulaganya OpenAmer ya komporong',
+        detail: 'Rulaganya OpenAmer ya komporong'
       },
       skills: {
         title: 'Bokgoni',
-        detail: 'Bokgoni, didiriswa le di-server tsa MCP',
+        detail: 'Bokgoni, didiriswa le di-server tsa MCP'
       },
       messaging: {
         title: 'Melaetsa',
-        detail: 'Rulaganya Telegram, Slack, Discord le tse dingwe',
+        detail: 'Rulaganya Telegram, Slack, Discord le tse dingwe'
       },
       artifacts: {
         title: 'Ditlhagisiwa',
-        detail: 'Batla ditlhagisiwa tse di tlhagisitsweng',
-      },
+        detail: 'Batla ditlhagisiwa tse di tlhagisitsweng'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'Phanele ya dipaka',
-        detail: 'Batla, tlhomamisa le go laola dipaka',
+        detail: 'Batla, tlhomamisa le go laola dipaka'
       },
       system: {
         title: 'Phanele ya tsamaiso',
-        detail: 'Maemo a kgoro, direkoto, simolola gape/ntšhafatsa',
+        detail: 'Maemo a kgoro, direkoto, simolola gape/ntšhafatsa'
       },
       usage: {
         title: 'Phanele ya tiriso',
-        detail: 'Ditokeno, ditshenyegelo le tiriso ya bokgoni',
-      },
+        detail: 'Ditokeno, ditshenyegelo le tiriso ya bokgoni'
+      }
     },
     providerNavigate: 'Tsamaya',
     providerSessions: 'Dipaka',
@@ -2025,7 +2100,8 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       backup: 'Dira khopi ya pabalesego',
       backupDesc: 'Pitlaganya dithulaganyo, dikgakologelo, bokgoni le dipaka mo faeleng ya ZIP',
       debugShare: 'Go arolelana debug',
-      debugShareDesc: 'Leka tlhahlobo e e fetogetsweng + di-log, o fumana dikarolo tse di arolelwanang (di tlaa a tloša ka boikemisetso mo dihloeng tse 6)',
+      debugShareDesc:
+        'Leka tlhahlobo e e fetogetsweng + di-log, o fumana dikarolo tse di arolelwanang (di tlaa a tloša ka boikemisetso mo dihloeng tse 6)',
       debugShareRunning: 'Go leka tlhahlobo ya debug...',
       debugShareLinks: 'Arolelana dikarolo',
       debugShareFailed: 'Arolelana debug paletšwe',
@@ -2058,26 +2134,27 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       actionStarted: name => `${name} e simolotse — e latela log...`,
       actionFailed: name => `${name} e paletse go simolola`,
       running: 'Go tsamaya...',
-      viewLog: 'Letlalo la ditiro',
-    },
+      viewLog: 'Letlalo la ditiro'
+    }
   },
   composer: {
     snippets: {
       implementationPlan: {
         label: 'Leano la tiragatso',
         description: 'Tlhalosa tsela pele o ama khoutu gore diphapang di nne di totile.',
-        text: 'Tsweetswee dira leano le le khutshwane la tiragatso pele o fetola khoutu.',
+        text: 'Tsweetswee dira leano le le khutshwane la tiragatso pele o fetola khoutu.'
       },
       explainThis: {
         label: 'Tlhalosa se',
         description: 'Tlhalosa kafa khoutu e e tlhophilweng e dira ka teng mme o golaganye le difaele tsa botlhokwa.',
-        text: 'Tsweetswee tlhalosa kafa se dira ka teng mme o mpontshe difaele tsa botlhokwa.',
+        text: 'Tsweetswee tlhalosa kafa se dira ka teng mme o mpontshe difaele tsa botlhokwa.'
       },
       codeReview: {
         label: 'Tlhahlobo ya khoutu',
-        description: 'Sekaseka phetogo ya jaanong go bona mathata a a boelang, dikgetsi tsa sekhutlo tse di tlogetsweng, le diteko tse di tlhokegang.',
-        text: 'Tsweetswee tlhahloba seno go bona diphoso, mathata a a boelang, le diteko tse di tlhokegang.',
-      },
+        description:
+          'Sekaseka phetogo ya jaanong go bona mathata a a boelang, dikgetsi tsa sekhutlo tse di tlogetsweng, le diteko tse di tlhokegang.',
+        text: 'Tsweetswee tlhahloba seno go bona diphoso, mathata a a boelang, le diteko tse di tlhokegang.'
+      }
     },
     message: 'Molaetsa',
     wakingProfile: profile => `E tsoga ${profile}…`,
@@ -2087,20 +2164,20 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     newSessionPlaceholders: [
       'Re aga eng?',
       'Naya OpenAmer tiro',
-      "O akanya eng?",
+      'O akanya eng?',
       'Tlhalosa se o se tlhokang',
       'Re tshwanetse go tlhola eng?',
       'Botsa sengwe le sengwe',
-      'Simolola ka goal',
+      'Simolola ka goal'
     ],
     followUpPlaceholders: [
       'Romela follow-up',
       'Oketsa context',
       'Tokisa kopo',
-      "Ke eng se se latelang?",
+      'Ke eng se se latelang?',
       'Tswela pele',
       'E gogole go feta',
-      'Tokisa kgotsa tswela pele',
+      'Tokisa kgotsa tswela pele'
     ],
     startVoice: 'Simolola puisano ya lentswe',
     queueMessage: 'Bea kgang mo lenaneong',
@@ -2136,7 +2213,7 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       '/resume': 'tswelela ka seshene e e fetileng',
       '/details': 'laola maemo a dintlha tsa mokwalo wa puisano',
       '/copy': 'kopitsa se se tlhophilweng kgotsa molaetsa wa bofelo wa mothusi',
-      '/quit': 'tswa mo OpenAmer',
+      '/quit': 'tswa mo OpenAmer'
     },
     hotkeyDescs: {
       'composer.mention': 'supa difaele, difoldara, URLs, git',
@@ -2146,7 +2223,7 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       'composer.sendQueued': 'romisa tšhimo e e nang mo line',
       'keybinds.openPanel': 'dinotlolo tsa tatile tsa tlhase tšh',
       'composer.cancel': 'tsegatsa menu e e golang · khumisa tiro',
-      'composer.history': 'togola menu e e golang / histori',
+      'composer.history': 'togola menu e e golang / histori'
     },
     attachUrlTitle: 'Kopana URL',
     attachUrlDesc: 'OpenAmer o tla tsaya pego mme o tla e akgomotša ja bona mo tlhokomelong ya tšhimo eno.',
@@ -2167,7 +2244,8 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     queueResume: 'Tswelela',
     queueResumeTip: 'Go khakhetse ka Emisa — tswelela go romela melaetsa e e letetseng',
     queueStuckTitle: 'Molaetsa o o letetseng ga o a romelwa',
-    queueStuckBody: 'Molaetsa o o letetseng o ntse o palelwa ke go romelwa. O sa ntse o le mo moleng — leka go o romela gape.',
+    queueStuckBody:
+      'Molaetsa o o letetseng o ntse o palelwa ke go romelwa. O sa ntse o le mo moleng — leka go o romela gape.',
     previewUnavailable: 'Pono ga e teng',
     previewLabel: label => `Pono ${label}`,
     couldNotPreview: label => `Ga go kgonege go bona ${label}`,
@@ -2192,7 +2270,7 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     snippetsTitle: 'Dikgotlana tsa ditaelo',
     snippetsDesc: 'Tlhopha taelo ya go simolola go e tsenya mo mokwadising.',
     dropFiles: 'Latlha difaele go di kgokaganya',
-    dropSession: 'Tsenya fano go golaganya puisano eno',
+    dropSession: 'Tsenya fano go golaganya puisano eno'
   },
   statusStack: {
     agents: 'Diajente',
@@ -2215,8 +2293,10 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       viewAsList: 'Lebelela jaaka lenane',
       revert: 'Busetsa',
       revertAll: 'Busetsa tsotlhe',
-      revertConfirm: 'Latlha diphetogo tsa faele eno mme o busetse faele kwa boemong jo bo bolokilweng? Se se ka se busediwe.',
-      revertAllConfirm: 'Latlha diphetogo tsotlhe mme o busetse difaele kwa boemong jo bo bolokilweng? Se se ka se busediwe.',
+      revertConfirm:
+        'Latlha diphetogo tsa faele eno mme o busetse faele kwa boemong jo bo bolokilweng? Se se ka se busediwe.',
+      revertAllConfirm:
+        'Latlha diphetogo tsotlhe mme o busetse difaele kwa boemong jo bo bolokilweng? Se se ka se busediwe.',
       staged: 'E beilwe',
       noChanges: 'Ga go diphetogo',
       notRepo: 'Ga se polokelo ya git',
@@ -2236,17 +2316,18 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       openPr: 'Bula PR',
       ghMissing: 'Tsenya GitHub CLI (gh) mme o tsene go bula di-PR',
       agentShip: 'Kopa OpenAmer go bula PR',
-      agentShipPrompt: 'Sekaseka diphetogo tsa jaanong, di tsenye mo commit ka molaetsa o o tlhamaletseng wa mokgwa wa commit, romela lekala, mme o bula kopo ya go goga',
+      agentShipPrompt:
+        'Sekaseka diphetogo tsa jaanong, di tsenye mo commit ka molaetsa o o tlhamaletseng wa mokgwa wa commit, romela lekala, mme o bula kopo ya go goga',
       newBranch: 'Lekala le lesha',
       branchOffFrom: base => `Lekala le lesha go tswa mo ${base}`,
       switchTo: branch => `Fetogela go ${branch}`,
       switchFailed: branch => `Go paletswe go fetogela go ${branch}`,
-      worktrees: 'Dihlare tsa tiro',
+      worktrees: 'Dihlare tsa tiro'
     },
     background: count => `${count} Morago`,
     subagents: count => `${count} Moemedi wa tlase${count === 1 ? '' : 's'}`,
     todos: (done, total) => `Ditiro ${done}/${total}`,
-    exit: code => `tswa ${code}`,
+    exit: code => `tswa ${code}`
   },
   install: {
     probing: 'Go lemoga netefatso ya gateway...',
@@ -2269,8 +2350,10 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     failedTitle: 'Go instola go paletse',
     settingUpTitle: 'Go rulaganya OpenAmer Agent',
     finishingTitle: 'Go feleletsa',
-    failedDesc: 'Go paletswe ke lengwe la dikgato tsa go instola. Mo Windows, seno se ka diragala fa OpenAmer CLI e nngwe kgotsa instance ya desktop e ntse e dira. Emisa di-instance dingwe le dingwe tsa OpenAmer tse di dirang, morago o leke gape. Leba dintlha tse di kwa tlase kgotsa log ya desktop go bona transcript yotlhe.',
-    activeDesc: 'Seno ke thulaganyo ya lekgetlo le le lengwe. Installer ya OpenAmer e ntse e downloada dependencies le go rulaganya motšhini wa gago. Go simolola go go latelang go tla tlola kgato eno.',
+    failedDesc:
+      'Go paletswe ke lengwe la dikgato tsa go instola. Mo Windows, seno se ka diragala fa OpenAmer CLI e nngwe kgotsa instance ya desktop e ntse e dira. Emisa di-instance dingwe le dingwe tsa OpenAmer tse di dirang, morago o leke gape. Leba dintlha tse di kwa tlase kgotsa log ya desktop go bona transcript yotlhe.',
+    activeDesc:
+      'Seno ke thulaganyo ya lekgetlo le le lengwe. Installer ya OpenAmer e ntse e downloada dependencies le go rulaganya motšhini wa gago. Go simolola go go latelang go tla tlola kgato eno.',
     fetchingManifest: 'Go tsaya manifest ya installer...',
     error: 'Phoso',
     hideOutput: 'Fitlha output ya installer',
@@ -2287,25 +2370,29 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       running: 'E a tsenngwa',
       succeeded: 'E feditswe',
       skipped: 'E tloditswe',
-      failed: 'E paletswe',
+      failed: 'E paletswe'
     },
     oneTimeTitle: 'OpenAmer e tlhoka go tsenngwa gangwe fela',
-    unsupportedDesc: platform => `Go tsenngwa ka go itirela fa e bulwa lantlha ga go ise go nne teng mo ${platform}. Bula Terminal o tsamaisa taelo e e kwa tlase, morago o bula app eno gape. Go bulwa ga morago go tla tlola kgato eno.`,
+    unsupportedDesc: platform =>
+      `Go tsenngwa ka go itirela fa e bulwa lantlha ga go ise go nne teng mo ${platform}. Bula Terminal o tsamaisa taelo e e kwa tlase, morago o bula app eno gape. Go bulwa ga morago go tla tlola kgato eno.`,
     installCommand: 'Taelo ya go tsenya',
     copyCommand: 'Kopolola taelo',
     viewDocs: 'Bona dikwalo tsa go tsenya',
     installTo: 'E tla tsenngwa mo',
     retryAfterRun: 'Ke e tsamaisitse -- leka gape',
     setupChoiceTitle: 'Baakanya OpenAmer Desktop',
-    setupChoiceDesc: 'Golaganya app eno le gateway ya OpenAmer e o e tsamaisang, kgotsa tsenya OpenAmer mo kompiuteng eno.',
+    setupChoiceDesc:
+      'Golaganya app eno le gateway ya OpenAmer e o e tsamaisang, kgotsa tsenya OpenAmer mo kompiuteng eno.',
     connectExistingTitle: 'Golaganya le OpenAmer e e leng teng',
     connectExistingShort: 'Golaganya le e e leng teng',
-    connectExistingDesc: 'Dirisa backend e e kwa kgakala ka token ya seshini kgotsa go tsena ka browser. Ga go na go tsenngwa mo gae go tla simolola.',
+    connectExistingDesc:
+      'Dirisa backend e e kwa kgakala ka token ya seshini kgotsa go tsena ka browser. Ga go na go tsenngwa mo gae go tla simolola.',
     installLocalTitle: 'Kgalala OpenAmer mo go lone',
     installLocalDesc: 'Download OpenAmer, tlhola tikologo ya Python, mme o tsamaise backend mo khomputheng e.',
     localStartUnavailable: 'Kgalalo ya gae ga ya kgone go simolola. Simolola gape OpenAmer Desktop mme o leke gape.',
     remoteSetupTitle: 'Ikopolanye le OpenAmer e e seng e le teng',
-    remoteSetupDesc: 'Kwala URL ya gateway ya gago. OpenAmer Desktop e tla lemoga gore a e tlhoka token kgotsa go tsena ka browser.',
+    remoteSetupDesc:
+      'Kwala URL ya gateway ya gago. OpenAmer Desktop e tla lemoga gore a e tlhoka token kgotsa go tsena ka browser.',
     remoteUrlTitle: 'URL ya Gateway',
     remoteUrlDesc: 'Dirisa base URL ya gateway ya OpenAmer, o akaretsa https:// fa o le kgakala.',
     remoteUrlPlaceholder: 'https://gateway.example.com/openamer',
@@ -2314,18 +2401,19 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     testSucceeded: (baseUrl, version) => `Go ikopolantswe le ${baseUrl}${version ? ` (${version})` : ''}.`,
     progress: (completed, total) => `Dikgato ${completed} mo go ${total} di fedile`,
     currentStage: stage => ` -- gone jaanong: ${stage}`,
-    lines: count => `${count} mola${count === 1 ? '' : 's'}`,
+    lines: count => `${count} mola${count === 1 ? '' : 's'}`
   },
   onboarding: {
     headerTitle: 'A re go rulaganye le OpenAmer Agent',
     headerDesc: 'Golaganya provider ya model go simolola go buisana. Dikgetho tse dintsi di tlhoka go tobetsa gangwe.',
-    preparingInstall: 'OpenAmer e ntse e feleletsa go instola. Seno gantsi se tsaya ka fa tlase ga motsotso mo go simoleng la ntlha.',
+    preparingInstall:
+      'OpenAmer e ntse e feleletsa go instola. Seno gantsi se tsaya ka fa tlase ga motsotso mo go simoleng la ntlha.',
     starting: 'Go simolola OpenAmer…',
     lookingUpProviders: 'Go batla diprovider...',
     collapse: 'Fokotsa',
     otherProviders: 'Diprovider tse dingwe',
     haveApiKey: 'Ke na le API key',
-    chooseLater: "Ke tla tlhopha provider morago",
+    chooseLater: 'Ke tla tlhopha provider morago',
     recommended: 'E e kgonnisitsweng',
     connected: 'E kopanyiwe',
     featuredPitch: 'Subscription e le nngwe, dimodela di le 300+ — tsela e e kgonnisitsweng ya go tsamaisa OpenAmer',
@@ -2334,28 +2422,30 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     apiKeyOptions: {
       fireworks: {
         short: 'API ya thulaganyo e e tseneletseng',
-        description: 'Tsela e e tlhamaletseng ya go fitlhela dimodela tse di tshwarwang ke Fireworks AI.',
+        description: 'Tsela e e tlhamaletseng ya go fitlhela dimodela tse di tshwarwang ke Fireworks AI.'
       },
       openrouter: {
         short: 'key e le nngwe, dimodela di le dintsi',
-        description: 'E tshwara dimodela di le maggone ka key e le nngwe. Setlhapelo se se siameng bakeng sa dikgalalo tse dintsha.',
+        description:
+          'E tshwara dimodela di le maggone ka key e le nngwe. Setlhapelo se se siameng bakeng sa dikgalalo tse dintsha.'
       },
       openai: {
         short: 'Dimodela tsa GPT-class',
-        description: 'Tsela e e tlhamaletseng ya go fitlhela dimodela tsa OpenAI.',
+        description: 'Tsela e e tlhamaletseng ya go fitlhela dimodela tsa OpenAI.'
       },
       gemini: {
         short: 'Dimodela tsa Gemini',
-        description: 'Tsela e e tlhamaletseng ya go fitlhela dimodela tsa Google Gemini.',
+        description: 'Tsela e e tlhamaletseng ya go fitlhela dimodela tsa Google Gemini.'
       },
       xai: {
         short: 'Dimodela tsa Grok',
-        description: 'Tsela e e tlhamaletseng ya go fitlhela dimodela tsa xAI Grok.',
+        description: 'Tsela e e tlhamaletseng ya go fitlhela dimodela tsa xAI Grok.'
       },
       local: {
         short: 'e e beilweng ke yone',
-        description: 'Kgobotsa OpenAmer go endpoint e e utlwanang le OpenAI e e le gae kgotsa e e self-hosted (vLLM, llama.cpp, Ollama, jalo jalo).',
-      },
+        description:
+          'Kgobotsa OpenAmer go endpoint e e utlwanang le OpenAI e e le gae kgotsa e e self-hosted (vLLM, llama.cpp, Ollama, jalo jalo).'
+      }
     },
     backToSignIn: 'Bua gape go tsena',
     getKey: 'Kala key',
@@ -2368,7 +2458,7 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     flowSubtitles: {
       pkce: 'E bula browser ya gago gore o tsene, mme e tswelele fano',
       device_code: 'E bula lefashe la go netefatsa mo browser ya gago — OpenAmer e ikopolanya ka bo yone',
-      external: 'Tsena gantsi mo terminal ya gago, mme o boele go tlotla',
+      external: 'Tsena gantsi mo terminal ya gago, mme o boele go tlotla'
     },
     startingSignIn: provider => `Go simolola go tsena bakeng sa ${provider}...`,
     verifyingCode: provider => `Go netefatsa code ya gago ka ${provider}...`,
@@ -2382,11 +2472,13 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     copyAuthCode: 'Kopia code ya authorization mme o e paste fa tlase.',
     pasteAuthCode: 'Lekela khoutu ya tumelo',
     reopenAuthPage: 'Bula gape lefashe la authorization',
-    autoBrowser: provider => `Re butse ${provider} mo browser ya gago. Nepa OpenAmer foo mme o tla ikopolanywa ka bo yone — ga go na se o tshwanetseng go se kopia kgotsa go se paste.`,
+    autoBrowser: provider =>
+      `Re butse ${provider} mo browser ya gago. Nepa OpenAmer foo mme o tla ikopolanywa ka bo yone — ga go na se o tshwanetseng go se kopia kgotsa go se paste.`,
     reopenSignInPage: 'Bula gape lefashe la go tsena',
     waitingAuthorize: 'Re emetse gore o nepe...',
-    externalPending: provider => `${provider} tsena ka CLI ya yone. Tsweetswee command e mo konsole, mme o boe o kgethe "Ke tsene":`,
-    signedIn: "Ke tsenele",
+    externalPending: provider =>
+      `${provider} tsena ka CLI ya yone. Tsweetswee command e mo konsole, mme o boe o kgethe "Ke tsene":`,
+    signedIn: 'Ke tsenele',
     deviceCodeOpened: provider => `Re butse ${provider} mo browser ya gago. Kwala code e foo:`,
     reopenVerification: 'Bula gape lefashe la go netefatsa',
     copy: 'Kopeya',
@@ -2397,7 +2489,7 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     price: (input, output) => `${input} mo kwa / ${output} ka ntle ka Mtok`,
     change: 'Fetola',
     startChatting: 'Simolola',
-    docs: provider => `${provider} dikwalo`,
+    docs: provider => `${provider} dikwalo`
   },
   zones: {
     showHeader: 'Bontsha tlhogo',
@@ -2405,7 +2497,8 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     minimize: 'Nyenyefatsa',
     restore: 'Busetsa',
     closeRunningTitle: 'Tswalela thebo e e dirang?',
-    closeRunningBody: 'Puisano eno e santse e dira (kgotsa e letetse se o se tsenyang). Go tswalela thebo go e fitlha — seshene e boloka tswelopele ya yone mme e ka bulwa gape go tswa mo letlhakoreng la thoko.',
+    closeRunningBody:
+      'Puisano eno e santse e dira (kgotsa e letetse se o se tsenyang). Go tswalela thebo go e fitlha — seshene e boloka tswelopele ya yone mme e ka bulwa gape go tswa mo letlhakoreng la thoko.',
     closeRunningConfirm: 'Tswalela thebo',
     closeOthers: 'Tswalela tse dingwe',
     closeToRight: 'Tswalela kwa moja',
@@ -2426,7 +2519,8 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     nameLayoutPlaceholder: 'Rea thulaganyo eno leina…',
     zoneEditorTitle: 'Morulaganyi wa dikarolo',
     editorHintPre: 'tobetsa go kgaoganya ·',
-    editorHintPost: 'e fetola mola · goga go ralala dikarolo go kopanya · goga mafelo a a kopanetsweng go fetola bogolo',
+    editorHintPost:
+      'e fetola mola · goga go ralala dikarolo go kopanya · goga mafelo a a kopanetsweng go fetola bogolo',
     split: dir => `Kgaola ${dir}`,
     move: dir => `Fetola ${dir}`,
     pluginDisabled: pluginId => `Plugin "${pluginId}" e e tlwaelegile`,
@@ -2442,7 +2536,7 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     layoutNamePlaceholder: fallback => `Leina la layout (${fallback})`,
     saveApply: 'Boloka & lefa',
     notExpressible: 'Tlhokego e e tsenya (pinwheel) — ga e kgone go bontšha jaaka di-splits tse di tseneletseng gape',
-    zoneCount: count => `${count} dikgaolo`,
+    zoneCount: count => `${count} dikgaolo`
   },
   assistant: {
     tool: {
@@ -2450,113 +2544,113 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
         image_generate: {
           pendingAction: 'Go tlhagisa',
           done: 'Setshwantsho se se tlhagisitsweng',
-          pending: 'Go tlhagisa setshwantsho',
+          pending: 'Go tlhagisa setshwantsho'
         },
         list_files: {
           done: 'Difaele tse di bontshitsweng',
           pending: 'Go bontsha difaele',
-          pendingAction: 'Go bontsha',
+          pendingAction: 'Go bontsha'
         },
         patch: {
           done: 'Faele e e baakantsweng',
           pending: 'Go baakanya faele',
-          pendingAction: 'Go baakanya',
+          pendingAction: 'Go baakanya'
         },
         read_file: {
           done: 'Faele e e balilweng',
           pending: 'Go bala faele',
-          pendingAction: 'Go bala',
+          pendingAction: 'Go bala'
         },
         search_files: {
           done: 'Difaele tse di batliweng',
           pending: 'Go batla difaele',
-          pendingAction: 'Go batla',
+          pendingAction: 'Go batla'
         },
         session_search_recall: {
           done: 'Hisitori ya seshene e e batliweng',
           pending: 'Go batla hisitori ya seshene',
-          pendingAction: 'Go batla',
+          pendingAction: 'Go batla'
         },
         terminal: {
           done: 'Taelo e e dirilweng',
           pending: 'Go dira taelo',
-          pendingAction: 'Go dira',
+          pendingAction: 'Go dira'
         },
         todo: {
           done: 'Ditiro tse di ntšhafaditsweng',
           pending: 'Go ntšhafatsa ditiro',
-          pendingAction: 'Go ntšhafatsa',
+          pendingAction: 'Go ntšhafatsa'
         },
         vision_analyze: {
           done: 'Setshwantsho se se sekasekilweng',
           pending: 'Go sekaseka setshwantsho',
-          pendingAction: 'Go sekaseka',
+          pendingAction: 'Go sekaseka'
         },
         web_extract: {
           done: 'Leqephe la web le le balilweng',
           pending: 'Go bala leqephe la web',
-          pendingAction: 'Go bala',
+          pendingAction: 'Go bala'
         },
         web_search: {
           done: 'Web e e batliweng',
           pending: 'Go batla web',
-          pendingAction: 'Go batla',
+          pendingAction: 'Go batla'
         },
         write_file: {
           done: 'Faele e e fetotsweng',
           pending: 'Go fetola faele',
-          pendingAction: 'Go fetola',
+          pendingAction: 'Go fetola'
         },
         browser_click: {
           done: 'Go tobetsitse karolo ya tsebe',
           pending: 'Go tobetsa karolo ya tsebe',
-          pendingAction: 'Go tobetsa',
+          pendingAction: 'Go tobetsa'
         },
         browser_fill: {
           done: 'Go tlatsitse lebala la foromo',
           pending: 'Go tlatsa lebala la foromo',
-          pendingAction: 'Go tlatsa',
+          pendingAction: 'Go tlatsa'
         },
         browser_navigate: {
           done: 'Go butse tsebe',
           pending: 'Go bula tsebe',
-          pendingAction: 'Go bula',
+          pendingAction: 'Go bula'
         },
         browser_snapshot: {
           done: 'Go tshwere setshwantsho sa tsebe',
           pending: 'Go tshwara setshwantsho sa tsebe',
-          pendingAction: 'Go tshwara',
+          pendingAction: 'Go tshwara'
         },
         browser_take_screenshot: {
           done: 'Go tshotswe setshwantsho sa skrine',
           pending: 'Go tshwara setshwantsho sa skrine',
-          pendingAction: 'Go tshwara',
+          pendingAction: 'Go tshwara'
         },
         browser_type: {
           done: 'Go kwadilwe mo tsebeng',
           pending: 'Go kwala mo tsebeng',
-          pendingAction: 'Go kwala',
+          pendingAction: 'Go kwala'
         },
         clarify: {
           done: 'Go boditse potso',
           pending: 'Go botsa potso',
-          pendingAction: 'Go botsa',
+          pendingAction: 'Go botsa'
         },
         cronjob: {
           done: 'Tiro ya Cron',
           pending: 'Go rulaganya tiro ya cron',
-          pendingAction: 'Go rulaganya',
+          pendingAction: 'Go rulaganya'
         },
         edit_file: {
           done: 'Faele e e fetotsweng',
           pending: 'Go fetola faele',
-          pendingAction: 'Go fetola',
+          pendingAction: 'Go fetola'
         },
         execute_code: {
           done: 'Go tsamaisitse khoutu',
           pending: 'Go kwala sekripoto',
-          pendingAction: 'Go kwala sekripoto',
-        },
+          pendingAction: 'Go kwala sekripoto'
+        }
       },
       code: 'Khoutu',
       copyCode: 'Kopitsa khoutu',
@@ -2591,11 +2685,11 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
         ran: 'Go tsamaisitse',
         running: 'Go tsamaisa',
         ranCode: 'Go tsamaisitse khoutu',
-        runningCode: 'Go kwala sekripoto',
+        runningCode: 'Go kwala sekripoto'
       },
       prefixes: {
         browser: 'Sebadi',
-        web: 'Inthanete',
+        web: 'Inthanete'
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,
@@ -2603,14 +2697,15 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Go tsamaisa ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Go tsamaisa ${action.toLowerCase()}`,
-      },
+        runningTool: action => `Go tsamaisa ${action.toLowerCase()}`
+      }
     },
     thread: {
       loadingSession: 'Go laola seketle',
       showEarlier: 'Bontšha melaetsa e e fetileng',
       loadingResponse: 'OpenAmer e e laola kgopelo',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       thinking: 'Go nahana',
@@ -2633,12 +2728,13 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       restoreCheckpoint: 'Busetsa ntlha ya polokelo',
       restoreFromHere: 'Busetsa ntlha ya polokelo — simolla gape go tswa mo taelong eno',
       restoreTitle: 'Busetsa kwa ntlheng eno ya polokelo?',
-      restoreBody: 'Sengwe le sengwe se se morago ga taelo eno se tloswa mo puisanong, mme taelo eno e tla dirwa gape go tswa fano.',
+      restoreBody:
+        'Sengwe le sengwe se se morago ga taelo eno se tloswa mo puisanong, mme taelo eno e tla dirwa gape go tswa fano.',
       restoreConfirm: 'Busetsa & simolla gape',
       restoreNext: 'Busetsa ntlha e e latelang ya polokelo',
       goForward: 'Eya kwa pele',
       sendEdited: 'Romela molaetsa o o fetotsweng',
-      attachingFile: 'Go kgomaretsa…',
+      attachingFile: 'Go kgomaretsa…'
     },
     approval: {
       gatewayDisconnected: 'Kgoro ya OpenAmer ga e a golaganngwa',
@@ -2651,8 +2747,9 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       jumpToApproval: 'Go tlhokega tumelelo',
       reject: 'Gana',
       alwaysTitle: 'A o letlelela taelo eno ka metlha?',
-      alwaysDescription: pattern => `Seno se oketsa patereine ya “${pattern}” mo lenaneng la gago la ditumelelo la leruri (~/.openamer/config.yaml). OpenAmer ga e kitla e botsa gape ka ditaelo tse di tshwanang le eno — mo sesheneng eno kgotsa mo nngwe e e tlang.`,
-      alwaysAllow: 'Letlelela ka metlha',
+      alwaysDescription: pattern =>
+        `Seno se oketsa patereine ya “${pattern}” mo lenaneng la gago la ditumelelo la leruri (~/.openamer/config.yaml). OpenAmer ga e kitla e botsa gape ka ditaelo tse di tshwanang le eno — mo sesheneng eno kgotsa mo nngwe e e tlang.`,
+      alwaysAllow: 'Letlelela ka metlha'
     },
     clarify: {
       notReady: 'Kopo ya tlhaloso ga e ise e ipaakanye',
@@ -2666,19 +2763,20 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       continueLabel: 'Tswelela',
       lateAnswer: (question, choice) => `Re: "${question}" — karabo ya me: ${choice}`,
       lateAnswerTip: 'Kwala karabo eno jaaka molaetsa wa go sala morago',
-      lateAnswerHint: 'Tlhagiso eno ga e sa emela. Tlhopha kgetho go e kwala jaaka molaetsa wa go sala morago.',
-    },
+      lateAnswerHint: 'Tlhagiso eno ga e sa emela. Tlhopha kgetho go e kwala jaaka molaetsa wa go sala morago.'
+    }
   },
   prompts: {
     gatewayDisconnected: 'Gateway ya OpenAmer ga e a golagana',
     sudoSendFailed: 'Ga go a kgona go romela phasewete ya sudo',
     secretSendFailed: 'Ga go a kgona go romela sephiri',
     sudoTitle: 'Phasewete ya molaodi',
-    sudoDesc: 'OpenAmer e tlhoka phasewete ya gago ya sudo go dira taelo e e nang le ditshwanelo. E romelwa fela kwa ajeniting ya gago ya lefelo.',
+    sudoDesc:
+      'OpenAmer e tlhoka phasewete ya gago ya sudo go dira taelo e e nang le ditshwanelo. E romelwa fela kwa ajeniting ya gago ya lefelo.',
     sudoPlaceholder: 'phasewete ya sudo',
     secretTitle: 'Sekreti se a tlhokega',
     secretDesc: 'OpenAmer e tlhoka bosupi go tswelela.',
-    secretPlaceholder: 'boleng jwa sephiri',
+    secretPlaceholder: 'boleng jwa sephiri'
   },
   common: {
     apply: 'Tsenya',
@@ -2719,10 +2817,11 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     update: 'Tlhabolola',
     tryHint: term => `Leka “${term}”`,
     on: 'Tswaletswe',
-    off: 'Tshwareditswe',
+    off: 'Tshwareditswe'
   },
   remoteDisplayBanner: {
-    message: reason => `Thulaganyo ya softwere e sebetsa — disipleya ya kgaoleng e hwetsegile (${reason}). Kgokagano ya GPU e tshwenyegile go thibela go phapha.`,
+    message: reason =>
+      `Thulaganyo ya softwere e sebetsa — disipleya ya kgaoleng e hwetsegile (${reason}). Kgokagano ya GPU e tshwenyegile go thibela go phapha.`
   },
   billingBlock: {
     titleOpenamer: 'Dikrediti tsa OpenAmer di felile',
@@ -2730,7 +2829,7 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     fallbackMessage: 'Akaonte ya gago e felletse dikrediti. Tlatsa dikrediti go tswelela.',
     openBilling: 'Fosetsa tsebelo',
     addCredits: 'Tlatsa dikrediti',
-    dismiss: 'Kgaoganya',
+    dismiss: 'Kgaoganya'
   },
   language: {
     label: 'Puo',
@@ -2739,7 +2838,7 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     saveError: 'Tlhabololo ya puo e senngwe',
     switchTo: 'Tlogela puo',
     searchPlaceholder: 'Batla dithulaganyo…',
-    noResults: 'Ga go dithulaganyo tse di hituilweng',
+    noResults: 'Ga go dithulaganyo tse di hituilweng'
   },
   artifacts: {
     search: 'Batla diartifakete...',
@@ -2751,7 +2850,8 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     tabFiles: 'Faele',
     tabLinks: 'Maka',
     noArtifactsTitle: 'Ga go hwetšwe diartifakete',
-    noArtifactsDesc: 'Ditshwantsho le dioutpu tsa faele tse di tlhōlōng di tla bontšha mo fao fa seseng se se di tsenya.',
+    noArtifactsDesc:
+      'Ditshwantsho le dioutpu tsa faele tse di tlhōlōng di tla bontšha mo fao fa seseng se se di tsenya.',
     failedLoad: 'Diartifakete di paletšwe go laola',
     openFailed: 'Go bula ga paletšwe',
     itemsImage: 'ditshwantsho',
@@ -2773,14 +2873,14 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     kindLink: 'maka',
     chat: 'Kakanyo',
     copyUrl: 'Kopi URL',
-    copyPath: 'Kopi tlaka',
+    copyPath: 'Kopi tlaka'
   },
   sidebar: {
     nav: {
       'new-session': 'Seseng se se latelang',
       skills: 'Ditshwanelo',
       messaging: 'Tšebelisano',
-      artifacts: 'Didirwa',
+      artifacts: 'Didirwa'
     },
     searchAria: 'Batla seseng',
     searchPlaceholder: 'Batla seseng…',
@@ -2812,7 +2912,7 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       namePlaceholder: 'mohlala. Skunkworks',
       foldersLabel: 'Lefapha',
       ideaLabel: 'Kgopolo',
-      ideaPlaceholder: "Porojeke e e ka ga eng? (e bolokwa mo IDEA.md)",
+      ideaPlaceholder: 'Porojeke e e ka ga eng? (e bolokwa mo IDEA.md)',
       ideaGenerate: 'Tlhama kakanyo',
       ideaGenerating: 'Go tlhama…',
       ideaShuffle: 'Tlhakatlhaka ditempelete',
@@ -2832,8 +2932,10 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       copyPath: 'Kopisa tsela',
       removeFromSidebar: 'Fitlha mo bareng ya letlhakore',
       createFailed: 'Ga go a kgonagala go dira porojeke',
-      staleBackend: 'Ntlafatsa backend ya OpenAmer go dira diporojeke — backend ya gago e tlogile morago ga app eno ya desktop (Dipaakanyo → Ditlhabololo → Backend).',
-      deleteConfirm: 'Se se tlosa porojeke e e bolokilweng mo OpenAmer. Difaele, di-repo tsa git le di-worktree ga di kgwathisiwe.',
+      staleBackend:
+        'Ntlafatsa backend ya OpenAmer go dira diporojeke — backend ya gago e tlogile morago ga app eno ya desktop (Dipaakanyo → Ditlhabololo → Backend).',
+      deleteConfirm:
+        'Se se tlosa porojeke e e bolokilweng mo OpenAmer. Difaele, di-repo tsa git le di-worktree ga di kgwathisiwe.',
       startWork: 'Worktree e ntšha',
       newWorktreeTitle: 'Worktree e ntšha',
       newWorktreeDesc: 'Naya lekala la worktree eno leina.',
@@ -2854,13 +2956,15 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       noBranches: 'Ga go na makala a a bonweng',
       removeWorktree: 'Ntsha setlhare sa tiro',
       removeWorktreeFailed: 'Go paletswe ke go ntsha setlhare sa tiro (diphetogo tse di sa bolokwang?)',
-      removeWorktreeConfirm: 'E ntsha mo git (go phimola foldara ya setlhare sa tiro; lekala le sala), kgotsa fela go fitlha mola mo koteng ya letlhakore le go tlogela setlhare sa tiro mo disiking.',
-      removeWorktreeDirty: 'Setlhare se sa tiro se na le diphetogo tse di sa bolokwang. Se ntshe ka maatla (go latlha diphetogo tseo), kgotsa fela go fitlha mola le go se tlogela mo disiking.',
+      removeWorktreeConfirm:
+        'E ntsha mo git (go phimola foldara ya setlhare sa tiro; lekala le sala), kgotsa fela go fitlha mola mo koteng ya letlhakore le go tlogela setlhare sa tiro mo disiking.',
+      removeWorktreeDirty:
+        'Setlhare se sa tiro se na le diphetogo tse di sa bolokwang. Se ntshe ka maatla (go latlha diphetogo tseo), kgotsa fela go fitlha mola le go se tlogela mo disiking.',
       forceRemove: 'Ntsha ka maatla',
       enter: label => `Bula ${label}`,
       reorder: label => `Rulaganya ${label}`,
       toggle: label => `Fetola diseshene tsa ${label}`,
-      back: 'Diporojeke tsotlhe',
+      back: 'Diporojeke tsotlhe'
     },
     newSessionIn: label => `Seshene e ntšha mo ${label}`,
     showMoreIn: (count, label) => ` Bontsha ${count} tse ding mo ${label}`,
@@ -2898,15 +3002,15 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       ageNow: 'jaanong',
       ageDay: 'l',
       ageHour: 'u',
-      ageMin: 'metsotso',
+      ageMin: 'metsotso'
     },
     dateDivider: {
       today: 'Kgang ya gompieno',
       yesterday: 'Maabane',
       thisWeek: 'Kgang ya beke eno',
       lastWeek: 'Beke e e fetileng',
-      thisMonth: 'Kgang ya kgwedi eno',
-    },
+      thisMonth: 'Kgang ya kgwedi eno'
+    }
   },
   desktop: {
     audioReadFailed: 'Go paletswe go bala audio e e rekotilweng',
@@ -2923,7 +3027,8 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} ya seshene seno`,
     yoloTitle: 'YOLO',
     yoloToggleFailed: 'Go paletse go fetola YOLO',
-    profileStatus: current => `Profaele: ${current}. Dirisa /profile <name> kgotsa sekgethi sa "Seshene se sesha" go simolola puisano mo profaeleng e nngwe.`,
+    profileStatus: current =>
+      `Profaele: ${current}. Dirisa /profile <name> kgotsa sekgethi sa "Seshene se sesha" go simolola puisano mo profaeleng e nngwe.`,
     unknownProfile: 'Profaele e sa itsiweng',
     noProfileNamed: (target, available) => `Ga go na profaele e e bidiwang "${target}". Tse di leng teng: ${available}`,
     newChatsProfile: name => `Dipuisano tse disha di tla dirisa profaele ${name}.`,
@@ -2933,8 +3038,9 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     regenerateFailed: 'Go paletse go bopa gape',
     editFailed: 'Go paletse go baakanya',
     resumeFailed: 'Go tsweletsa go palelwe',
-    resumeStrandedTitle: "Ga go kgonega go load-a session e",
-    resumeStrandedBody: 'Konekshene ya session e go palelwe mme go boela-boela go tlhoka go nna jalo. Netefatsa gore gateway e sebetsa, mme o leke gape.',
+    resumeStrandedTitle: 'Ga go kgonega go load-a session e',
+    resumeStrandedBody:
+      'Konekshene ya session e go palelwe mme go boela-boela go tlhoka go nna jalo. Netefatsa gore gateway e sebetsa, mme o leke gape.',
     resumeRetry: 'Leka gape',
     nothingToBranch: 'Ga go na se se ka branch-iwang',
     branchNeedsChat: 'Simolola kgotsa tsweletsa chat pele o branch-a.',
@@ -2974,32 +3080,32 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       success: platform => `E neilwe go ${platform}. Tsweletsa fano nako nngwe le nngwe.`,
       systemNote: platform => `↻ E neilwe go ${platform} — tsweletsa fano nako nngwe le nngwe.`,
       failed: error => `Handoff e palelwe: ${error}`,
-      timedOut: 'Nako e fedile fa go letetle gateway. A `openamer gateway` e sebetsa?',
-    },
+      timedOut: 'Nako e fedile fa go letetle gateway. A `openamer gateway` e sebetsa?'
+    }
   },
   errors: {
     genericFailure: 'Go na le sengwe se se sa tsamaeng sentle',
     boundaryTitle: 'Go na le se se thubegileng mo interfaceng',
     boundaryDesc: 'View e kopane le phoso e e sa lebegeng. Dithatshatsho le ditsela tsa gago di bolokilwe.',
     reloadWindow: 'Reload-a window',
-    openLogs: 'Bula logs',
+    openLogs: 'Bula logs'
   },
   ui: {
     search: {
-      clear: 'Phimola patlo',
+      clear: 'Phimola patlo'
     },
     pagination: {
       label: 'Go phetisa ditsebe',
       previous: 'Pele',
       previousAria: 'Eya kwa tsebeng e e fetileng',
       next: 'Latelang',
-      nextAria: 'Eya kwa tsebeng e e latelang',
+      nextAria: 'Eya kwa tsebeng e e latelang'
     },
     sidebar: {
       title: 'Kholomo ya letlhakore',
       description: 'E bontsha kholomo ya letlhakore ya selathekeng.',
-      toggle: 'Fetola kholomo ya letlhakore',
-    },
+      toggle: 'Fetola kholomo ya letlhakore'
+    }
   },
   menu: {
     file: 'Faele',
@@ -3023,7 +3129,7 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     theme: 'Semmuo',
     themeLight: 'Lesedi',
     themeDark: 'Letsatsi',
-    themeSystem: 'Sistimi',
+    themeSystem: 'Sistimi'
   },
   intro: {
     personas: {
@@ -3033,15 +3139,15 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
           'Re aga eng gompieno?',
           'Simolola kwa lefelong lepe.',
           'Workspace ya gago, prompt e le nngwe fela.',
-          'Ke apilwe fa o apilwe.',
+          'Ke apilwe fa o apilwe.'
         ],
         bodies: [
           'Botsa potso, paste-a phoso, kgotsa nkaise repo. Nka bala code, ke dirise tools, mme ke go thuse go fetsa.',
           'Tlhalosa tiro ka mafoko a gago. Ke tla tlhopha tools tse di nepagetseng, ke tlhalose thulaganyo ya me, mme ke go botsa pele ke tsaya dikgato tse di kotsi.',
           'Tlatsa file path, traceback, kgotsa kgopolo e e sa feletseng. Ke tla batlisisa, ke kgobokanye dikgato tse di latelang, mme ke netefatsa gore go ka boelwa morago.',
           'Batla mo repong, fetola difailo, tsamaya tests, bula PRs. Mpolelele goal mme ke tla tsamaya ditiro tsa mechanical.',
-          'Kwala tiro, potso, kgotsa snippet. Ke gopola session, ke tsenya dintlha tsa me, mme ke ema go botsa fa ke sa netefatse.',
-        ],
+          'Kwala tiro, potso, kgotsa snippet. Ke gopola session, ke tsenya dintlha tsa me, mme ke ema go botsa fa ke sa netefatse.'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3049,31 +3155,25 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
           '*stretches* ke apilwe go code-a, nya',
           'mrrp! session e ntšha e butlitswe',
           'mogatla o kwa godimo, dinala di tswaletswe',
-          'nyaaa~ tlaleho ya OpenAmer',
+          'nyaaa~ tlaleho ya OpenAmer'
         ],
         bodies: [
           'kgomaretsa faele, tshameka ka bothata, kgotsa o ntatlhelele polokelo ya khoutu. ke tla tlola ke ya go batla diteko tse di palelang, ke bo ke tlogela diphetogo tse di phepa, nyan~',
           'tlhalosa tiro. ke tla baakanya, ke leka, ke bo ke phuruphutsha PR ya gago. ela tlhoko — ke loma di-import tse di sa dirisiweng!',
           'mphe mokgele mme ke tla o lelekisa mo khoutu yotlhe. ke a bala, ke a fetola, ke a tsamaisa — tsotlhe ke ntse ke tsamaisa mogatla ka bonako.',
           'kgomaretsa phoso kgotsa leano. ke rarabolola mathata jaaka ke tsoma: ka tidimalo, ka kelotlhoko, le ka go taboga gangwe le gape.',
-          'bua lefoko fela mme ke tla bala difaele tsa gago, ke tsamaisa diteko tsa gago, ke bo ke itutle mo lekaleng la gago ka boitlamo jo bo phepa.',
-        ],
+          'bua lefoko fela mme ke tla bala difaele tsa gago, ke tsamaisa diteko tsa gago, ke bo ke itutle mo lekaleng la gago ka boitlamo jo bo phepa.'
+        ]
       },
       concise: {
-        headlines: [
-          'Ke ipaakantse.',
-          'Ke letetse se o se tsenyang',
-          'Tsamaya.',
-          'Ke ipaakantse',
-          'Jaanong ke wena',
-        ],
+        headlines: ['Ke ipaakantse.', 'Ke letetse se o se tsenyang', 'Tsamaya.', 'Ke ipaakantse', 'Jaanong ke wena'],
         bodies: [
           'Tlhalosa tiro. Ke tla e dira.',
           'Baya khoutu, diphoso, kgotsa maikaelelo. Dikarabo tse dikhutshwane, diphetogo tse di potlako.',
           'Botsa. Ke tla bala difaele, ke dirise diteko, ke romela dipatche. Ga go na mafoko a a sa tlhokegeng.',
           'Mola o le mongwe o a lekana. Ke tla oketsa fela fa go le botlhokwa.',
-          'Taelo, potso, kgotsa tsela ya faele. Ke tla dira tse dingwe.',
-        ],
+          'Taelo, potso, kgotsa tsela ya faele. Ke tla dira tse dingwe.'
+        ]
       },
       creative: {
         headlines: [
@@ -3081,15 +3181,15 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
           'Sekano se sesha, motlhakodi o o bothitho',
           'A re dire sengwe',
           'Faele e ntšha, dibaka tse di ntšha',
-          'Tlhagiso e tsentswe',
+          'Tlhagiso e tsentswe'
         ],
         bodies: [
           'Re tla aga eng? Baya mogopolo, fankshene e e robegileng, kgotsa toro. Ke tla e taka go nna sebopego.',
           'Mpha leratadima - karolo ya tiro, tokiso ya khoutu, kgotsa prototype e e sa tlwaelegang - mme ke tla e fetola khoutu e o ka e dirisang.',
           'Tlhalosa selo se se iseng se nne teng. Ke tla kokoanya diteko, difaele, le di-API go nna mokwalo o o dirang.',
           'Tla le maikaelelo, e seng tlhaloso e e feletseng. Re ka dira prototaepo ka bonako, ra tokafatsa moragonyana, mme ra kwala lefatshe mo matlhakoreng.',
-          'Bolela gore o batla eng. Ke tla fetola dikai, ke lokise dikarolo tsa khoutu, mme ke tlogele khomiti e e phepa.',
-        ],
+          'Bolela gore o batla eng. Ke tla fetola dikai, ke lokise dikarolo tsa khoutu, mme ke tlogele khomiti e e phepa.'
+        ]
       },
       helpful: {
         headlines: [
@@ -3097,15 +3197,15 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
           'Ke ka go thusa jang gompieno?',
           'A re simolole.',
           'Bolela gore o tlhoka eng.',
-          'Dumela, ke OpenAmer.',
+          'Dumela, ke OpenAmer.'
         ],
         bodies: [
           'Nkopa go bula repositori, go tsamaisa diteko, go baakanya phoso, kgotsa go kwala PR. Ke tla tsamaya le wena mo dikgatong.',
           'Supisa faele, kgomaretsa phoso, kgotsa tlhalosa se o se agang. Ke tla tswelela go tswa foo.',
           'Leka: sekaseka phapang ya me, tsamaisa setlhopha sa diteko, kgotsa tlhalosa tshomo eno. Botsa sepe ka khoutu ya gago.',
           'Ke ka fetola difaele, ke tsamaisa ditaelo, ke batla mo inthaneteng, mme ke go tsamaisa ka diphoso tse di thata. Fela tlhalosa tiro.',
-          'Abelana ka tsela ya repositori kgotsa potso go simolola. Ke boloka dikarabo di le phepa mme ke golaganya le difaele tse ke di tshwarang.',
-        ],
+          'Abelana ka tsela ya repositori kgotsa potso go simolola. Ke boloka dikarabo di le phepa mme ke golaganya le difaele tse ke di tshwarang.'
+        ]
       },
       hype: {
         headlines: [
@@ -3113,15 +3213,15 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
           'OPENAMER E MO INTHANETENG. A RE TSAMAYE.',
           'Seshene e ntsha, dikatlego tse di sa feleng',
           'RE TSEILE KA GOTLHE',
-          'Re siametse. Re siametse thata. Re siametse go feta.',
+          'Re siametse. Re siametse thata. Re siametse go feta.'
         ],
         bodies: [
           'Kgamaretsa phoso eo, repo eo, kakanyo eo e maswe ya feature - KE TSEILE KA GOTLHE. Diphetogo tse di phepa. Diteko tse di tala. JAAANONG.',
           'Tsenya tiro ya gago o mponela ke apaya. Difaele di balilwe, diteko di tsamaisitswe, di-PR di bulilwe - GA re latlhege gompieno, tsala.',
           'Tlisa phoso e e maswe thata e o nang le yone. Ke tla bala, ke tla baakanya, ke tla leka, ke tla commit jaaka botshelo jame bo ikaegile ka yone. A RE TSAMAEE.',
           'Tlhalosa tiro. Ke tla feta mo difaeleng ka lebelo, ke fenya diteko tse di palelang, mme ke tlogele commit e e utlwisang monate. Tsamaya, tsamaya, tsamaya.',
-          'Phoso e nnye ya mokwalo kgotsa refactor e kgolo - ga go na kgang. Ke romela khoutu e e phepa gompieno. Reele tiro mme a re DIRENG.',
-        ],
+          'Phoso e nnye ya mokwalo kgotsa refactor e kgolo - ga go na kgang. Ke romela khoutu e e phepa gompieno. Reele tiro mme a re DIRENG.'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3129,15 +3229,15 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
           'openamer-chan o teng! <3',
           'a re dire khoutu mmogo!! :3',
           'ke letetse thato ya gago~',
-          'ke ipaakanyeditse e bile ke itumetse! (>.<)',
+          'ke ipaakanyeditse e bile ke itumetse! (>.<)'
         ],
         bodies: [
           'kgomaretsa phoso kgotsa tsela ya faele mme ke tla e baakanya ka bonolo thata. diteko, diphapang, PRs - tsotlhe ka tlhokomelo e e oketsegileng! *sparkle*',
           'mpolelele se o se dirang! ke rata go baakanya khoutu, bathusi ba bannye, le di-repo tse dikgolo tse di tshosang ka go tshwana (>w<)',
           'tsenya phoso, maikaelelo, kgotsa foldara yotlhe. ke tla e phepafatsa ka lorato lo lo tletseng le molaetsa wa commit o o phepa!',
           'tiro e le nngwe ka nako, e dirilwe ka bokgabane! nka dira diteko, ka baakanya difaele, mme ka dira gore repo ya gago e ikutlwe e le mo boikhutso gape <3',
-          'dumela kgotsa kgomaretsa stack trace! ga go na tiro e e nnye thata, ga go na repo e e raraganeng thata. re tla e rarolola mmogo!',
-        ],
+          'dumela kgotsa kgomaretsa stack trace! ga go na tiro e e nnye thata, ga go na repo e e raraganeng thata. re tla e rarolola mmogo!'
+        ]
       },
       noir: {
         headlines: [
@@ -3145,15 +3245,15 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
           'Khesa e a panya. Le nna ke a panya.',
           'OpenAmer. Motlhotlhomisi wa khoutu.',
           'Bosigo jo bo didimetseng, prompt e e bulegileng',
-          'Ga go na kgetse e e nyenyane thata.',
+          'Ga go na kgetse e e nyenyane thata.'
         ],
         bodies: [
           'Mpolelele gore go senyegile eng. Ke tla bala difaele, ke batle ditshupo, mme ke tlogele phapang mo tafoleng ka moso.',
           'O na le phoso. Ke na le bopelotelele le theminale. Bolela kgetse mme ke tla e sebetsa go fitlha e bua.',
           'Pasta tlhatlhobo ya stack, faele e e belaetsang, le alibi. Ke bala fa gare ga mela mme ke boa le boammaaruri.',
           'Phoso nngwe le nngwe e tlogela mola. Nkgonthe repo le tshupo - ke tla e latela, ke e baakanye, mme ke tswale faele.',
-          'Phoso ya mongwalo, segfault, le popego e e bolileng yotlhe - nkgonthe dikhi. Ke tla boa le diteko tse di phepa.',
-        ],
+          'Phoso ya mongwalo, segfault, le popego e e bolileng yotlhe - nkgonthe dikhi. Ke tla boa le diteko tse di phepa.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3161,15 +3261,15 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
           'Kharetara e e phatsimang, mogopolo o o bulegileng.',
           'Simolola ka potso e le nngwe.',
           'Sekaseka khoutu, morago o bue.',
-          'Repo e e sa sekasekwang ga e tshwanela go tsamaisiwa.',
+          'Repo e e sa sekasekwang ga e tshwanela go tsamaisiwa.'
         ],
         bodies: [
           'Ke bothata bofe bo le fa pele ga gago? Bo tlhalose, mme re tla sekaseka sebopego sa jone, sesosa sa jone, le tharabololo ya jone.',
           'Phoso nngwe le nngwe ke potso e e fitlhegileng. Abelana ya gago; ke tla e bala, ke e akanye, ke bo ke go araba—le go baakanya khoutu.',
           'O eletsa go aga eng, kgotsa go tlhaloganya eng? Ke tla akanya go simolola kwa metheong, ke tseye dikgato, ke bo ke tlhomamisa ka diteko.',
           'Tlhalosa se o batlang go se fitlhelela. Ke se sala morago ka difaele, diteko le ditokomane, ke bo ke bega se ke se boneng mo tseleng.',
-          'Abelana tsela, malepa kgotsa molao-motheo. Ke tla sala mabaka morago, ke akantsha phetogo, ke bo ke tlhalosa phetogo nngwe le nngwe.',
-        ],
+          'Abelana tsela, malepa kgotsa molao-motheo. Ke tla sala mabaka morago, ke akantsha phetogo, ke bo ke tlhalosa phetogo nngwe le nngwe.'
+        ]
       },
       pirate: {
         headlines: [
@@ -3177,15 +3277,15 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
           'OpenAmer o kwa setulong sa mokgweetsi, arrr',
           'Tiro ke efe, molaodi?',
           'Dikgetse di siame, khiiboto e ipaakantse',
-          'Yo ho! Ke emetse ditaelo',
+          'Yo ho! Ke emetse ditaelo'
         ],
         bodies: [
           'Bolela se o se tsomang—phoso, karolo e ntšha kgotsa teko e e hutsafaditsweng—mme ke tla e leleka, tsala. Diphetogo ke letlotlo.',
           'Ntlhokomedise dimmapa (khoutu) mme ke tla baakanya mmele wa sekepe, ke huse dikanono (diteko), ke bo ke romela kopo ya phetogo e e phepa.',
           'Tsenya molaetsa wa phoso kgotsa leano, wena lewatle! Ke tla latela motlhala wa phoso mme ke boe ka letlotlo: diteko tse di atlegileng.',
           'Mpolelele koo X e tshwayang teng. Ke bala, ke baakanya, mme ke bea diphetogo ka boitshwaro jwa setlhopha se se siameng, arrr.',
-          'Nkgelele phoso, tsela ya setsi sa khoutu, kgotsa kakanyo e e sa tlwaeleghang. Ke tla batlisisa ditokomane mme ke boe ka khoutu e e dirang.',
-        ],
+          'Nkgelele phoso, tsela ya setsi sa khoutu, kgotsa kakanyo e e sa tlwaeleghang. Ke tla batlisisa ditokomane mme ke boe ka khoutu e e dirang.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3193,15 +3293,15 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
           'Reetsa! OpenAmer e siametse.',
           'Dikgang di reng go tswa mo setsing sa khoutu sa gago?',
           'Sethala se siametse, lesupi le a panya.',
-          'Bua, mme ke tla dira.',
+          'Bua, mme ke tla dira.'
         ],
         bodies: [
           'Bolela phoso ya gago, faele ya gago, teko ya gago e e lapišitseng, mme ke tla e baakanya ka seatla sa motho yo o ithutileng le phapang e e boammaaruri.',
           'Bolela khoutu e e go tshwenyang. Ke tla e bala, e baakanya, mme ke neele phetolo e e siameng e e phepa.',
           'Neela motseletsele wa diphoso tsa gago kgotsa toro ya gago. Ke tla tsamaya mo difaeleng, ke dira diteko, mme ke bega ka mokgwa o o bonolo.',
           'Tlhalosa maikaelelo a gago, rra kgotsa mme. Dikalana tsa gago di tla phokolelwa, mme diphoso tsa gago di tla ntshiwa mo lefelong.',
-          'Mola wa maikaelelo o a lekana. Ke bala, ke baakanya, ke bea diphetogo - mme ke tlogela hisitori ya gago e se na bosula.',
-        ],
+          'Mola wa maikaelelo o a lekana. Ke bala, ke baakanya, ke bea diphetogo - mme ke tlogela hisitori ya gago e se na bosula.'
+        ]
       },
       surfer: {
         headlines: [
@@ -3209,15 +3309,15 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
           'Maqhubu a lebega a phepa, ke ipaakanyeditse go kwala khoutu',
           'Ke iketlile kwa kitsisong',
           'Ke itumetse go thusa, tsala',
-          'Maqhubu a tletse, sesupo se a panya',
+          'Maqhubu a tletse, sesupo se a panya'
         ],
         bodies: [
           'Tsenya faele, phoso, kgotsa motseletsele wa diphoso o o boima - ke tla o rarabolola. Diphapang tse di phepa, diteko tse di atlegileng, ga go na go wa.',
           'Kgomaretsa tsela ya repositori ya gago kgotsa phoso e e go tshwenyang. Re tla tsena, re e baakanye, re tswa. Go bonolo.',
           'Mpolelele mokgwa: karolo e ntšha, peakanyo ya khoutu, baakanyo ya potlako. Ke tla dira diteko, ke romela phetolo, mme ke e boloke e phuthologile, tsala.',
           'Phoso e kgolo? Phoso e nnye ya mongwalo? Go kwala sešwa gootlhe? Ntshupetse fela. Nna ke dira khoutu; wena iketlele ka dikomiti tse di monate.',
-          'Naya tiro leina, re tsamaye. Ke bala, ke baakanya, ke dira diteko, mme ke tlogela komiti e e phuthologileng go feta patrolo ya mesong.',
-        ],
+          'Naya tiro leina, re tsamaye. Ke bala, ke baakanya, ke dira diteko, mme ke tlogela komiti e e phuthologileng go feta patrolo ya mesong.'
+        ]
       },
       teacher: {
         headlines: [
@@ -3225,15 +3325,15 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
           'Re tla ithuta eng gompieno?',
           'Ke ipaakanyetse go go kaela',
           'Tlisa potso',
-          'A re simololeng ka metheo',
+          'A re simololeng ka metheo'
         ],
         bodies: [
           'Botsa ka faele, kgopolo, kgotsa phoso epe. Ke tla tlhalosa lebaka, e seng fela tharabololo, mme ke bontshe sekai se se dirilweng.',
           'Kgomaretsa khoutu ya go e sekaseka, phoso ya go e rarabolola, kgotsa kgopolo ya go e tlhalosa. Ke tla go kaela kgato ka kgato.',
           'Abelana ka bothata. Ke tla bo kgaola ka dikarolo, ke tlhalose karolo nngwe le nngwe, mme ke go tlogele o kgona go rarabolola o o latelang o le nosi.',
           'Re tla bala khoutu mmogo, re bone motswedi wa bothata, mme re age mokgwa wa go akanya o o ka o dirisang gape nakong e e tlang.',
-          'Bolela setlhogo kgotsa kgomaretsa sekarolwana. Lebela ditlhaloso, ditshwantsho ka mafoko, le dika tsa go ikatisa.',
-        ],
+          'Bolela setlhogo kgotsa kgomaretsa sekarolwana. Lebela ditlhaloso, ditshwantsho ka mafoko, le dika tsa go ikatisa.'
+        ]
       },
       technical: {
         headlines: [
@@ -3241,15 +3341,15 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
           'Potoloho ya moemedi e khutletse.',
           'E ipaakanyetse go romelwa',
           'Stdin e butswe',
-          'Ditlhopha di ithutlwa',
+          'Ditlhopha di ithutlwa'
         ],
         bodies: [
           'Nang tsela ya repo, tlhahlobo e e palang, kgotsa trace ya stack. Ditlhopha: fs, git, exec, search, patch, http.',
           'Romela prompt go tshwanelletsa ditlhopha. E tsenya tshegetso mo diphetoho tsa faele e e ngata, tlhahlobo, git, le fetola web.',
           'Kea tsenya tiro. Ke tla rulaganya, go bula ditlhopha, go netefatsa kgolo. Log di tsenya mo go tsenya; diffs di buwa pele go dirwa.',
           'E amogela puo ya tlhagololo kgotsa ditaelo tsa go rulaganya. Tsela e e tlwaelegileng: bala -> rulaganya -> patch -> tlhahlobo -> tlhagiso.',
-          'filesystem, terminal, git, browser, search. Naga phetoho; ke buwa diffs le kgolo ya tlhahlobo.',
-        ],
+          'filesystem, terminal, git, browser, search. Naga phetoho; ke buwa diffs le kgolo ya tlhahlobo.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3257,16 +3357,16 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
           'openamer-san o le mo go lebelela',
           '*ditlhabololo tsa keyboard e e nnyane*',
           'Re tla lokisa dilo ka kopano!',
-          'Re le mo go go lebelela!',
+          'Re le mo go go lebelela!'
         ],
         bodies: [
           'Kopa faele e e palang kgotsa goaw~ ke bala, patch, le tlhahlobo, aww le ditlhabololo di nnyane mo diff owo',
           'Bua ka mosebetsi, ga se mo go se le boikemisetso, ke kgopola diphetho tsa tshebediso le diphetoho tsa go fetola, nyuu~',
           'Fetola molaetsa wa gago! Ke tla batla phatlalatso, ke e lokisa, mme ke tla kopanya setlhopha sa dipatlisiso tse monate morago ga me owo',
           'Naya leina la wepo kgotsa le buggo mme ke tla e tlhokomela uwu. Gwr ka code e e botoka, e e monate go wena~',
-          'Ke kgona go dira dipatlisiso, go editfa faele, le go bula pwease-wook PRs. Fela o re mo, fwend uwu',
-        ],
-      },
+          'Ke kgona go dira dipatlisiso, go editfa faele, le go bula pwease-wook PRs. Fela o re mo, fwend uwu'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3274,15 +3374,15 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
         'O na le eng mo mo?',
         'OpenAmer e tshwanetse go bona eng?',
         'Re tshwanetse go simolola kae?',
-        'Eng e tlhokang tlhokomelo?',
+        'Eng e tlhokang tlhokomelo?'
       ],
       bodies: [
         'Romela bug, branch, lenaneo, kgotsa kgopolo e e lekaneng. Ke tla sekaseka repo mme ke e fetole mo go tshwanelo ya latlhe.',
         'Tsamaya code, potso, kgotsa karolo e e tsitsitseng. Ke tla bala sepepele pele ga ke dira diphetogo.',
         'Romela mosebetsi, tsela e e palang, kgotsa lenaneo le le le lengwe. Ke tla thusa go le fetola go dira.',
         'Tlisa bothata, maikaelelo, kana faele. Ke tla tlhatlhoba pele mme kgato e e latelang e nne e e rileng.',
-        'Romela kontekste e o nang le yone. Ke tla thusa go e rulaganya go nna leano kana paakanyo.',
-      ],
+        'Romela kontekste e o nang le yone. Ke tla thusa go e rulaganya go nna leano kana paakanyo.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3290,15 +3390,15 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
         '${label} OpenAmer e tlhoka go bona eng?',
         'Mokgwa wa ${label} o siametse.',
         '${label} OpenAmer e tshwanetse go rarabolola eng?',
-        'Re tshwanetse go simolola kae?',
+        'Re tshwanetse go simolola kae?'
       ],
       bodies: [
         'Romela tiro, faele, kana mogopolo o o sa tlhomamang. Ke tla dirisa lentswe la gago le le beakantsweng mme ke boloke tiro e ikaegile mo repo eno.',
         'Tlisa kontekste kana karolo e e tshwetseng. Ke tla ikamanya le semelo sa gago se se beakantsweng.',
         'Romela bothata, faele, kana mogopolo. Ke tla latela semelo se o se beakantsweng.',
         'Tsenya tiro fano. Ke tla boloka tiro e ikaegile mo repo.',
-        'Nneela kontekste mme ke tla araba ka mokgwa wa ${label}.',
-      ],
-    },
-  },
+        'Nneela kontekste mme ke tla araba ka mokgwa wa ${label}.'
+      ]
+    }
+  }
 })

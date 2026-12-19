@@ -45,7 +45,7 @@ export const ce = defineLocale({
     update: 'Керладаккха',
     tryHint: term => `Prueba “${term}”`,
     on: 'Йолуш',
-    off: 'Йоцуш',
+    off: 'Йоцуш'
   },
   fileMenu: {
     revealFinder: 'Finder чохь гайта',
@@ -60,7 +60,7 @@ export const ce = defineLocale({
     renameLabel: 'Керла цӀе',
     deleteTitle: name => `Eliminar ${name}?`,
     deleteBody: 'Иза Корзина чу дӀахьо — цигара меттахӀотто йиш ю.',
-    pathCopied: 'Некъ копийина',
+    pathCopied: 'Некъ копийина'
   },
   boot: {
     ready: 'OpenAmer Desktop кийча ду',
@@ -70,7 +70,7 @@ export const ce = defineLocale({
       loadingSettings: 'OpenAmer параметраш чулоцу',
       loadingSessions: 'ТӀаьхьара сессиш чулоцу',
       startingDesktopConnection: 'Десктопан зӀе доладо',
-      startingOpenAmerDesktop: 'OpenAmer Desktop доладо…',
+      startingOpenAmerDesktop: 'OpenAmer Desktop доладо…'
     },
     errors: {
       backgroundExited: 'OpenAmer фонови процесс дӀаяьлла.',
@@ -79,13 +79,15 @@ export const ce = defineLocale({
       desktopBootFailed: 'Десктопан буут аьтту цахилла',
       gatewayConnectionLost: 'Гейтвей тӀе зӀе йайна',
       gatewaySignInRequired: 'Гейтвей чубахар тӀедиллина',
-      ipcBridgeUnavailable: 'Desktop IPC тӀай тӀекхочуш яц.',
+      ipcBridgeUnavailable: 'Desktop IPC тӀай тӀекхочуш яц.'
     },
     failure: {
-      title: "OpenAmer йолаяла ца йелира",
-      description: "Фонера гейтвей ца хьалаевлла. Лахара меттахӀотторан цхьа гӀулч леладе. Кхузахь хӀума а дӀацӀанна дац хьан дийцарий я параметрий.",
+      title: 'OpenAmer йолаяла ца йелира',
+      description:
+        'Фонера гейтвей ца хьалаевлла. Лахара меттахӀотторан цхьа гӀулч леладе. Кхузахь хӀума а дӀацӀанна дац хьан дийцарий я параметрий.',
       remoteTitle: 'Дистанцера гейтвей чубахар тӀедиллина',
-      remoteDescription: 'Хьан дистанцера гейтвей сесси чекхъяьлла. ЮхазӀе хоттадала юха чубала. Кхузахь хӀума а дӀацӀанна дац хьан дийцарий я параметрий.',
+      remoteDescription:
+        'Хьан дистанцера гейтвей сесси чекхъяьлла. ЮхазӀе хоттадала юха чубала. Кхузахь хӀума а дӀацӀанна дац хьан дийцарий я параметрий.',
       retry: 'Юха гӀорто',
       repairInstall: 'Установка меттахӀотто',
       useLocalGateway: 'Локалера гейтвей леладе',
@@ -93,7 +95,8 @@ export const ce = defineLocale({
       back: 'Юха',
       openLogs: 'Логаш дӀаелла',
       repairHint: 'МеттахӀотторо установщик юха лелайо, цхьацца минот яла мега керла машина тӀаьхь.',
-      remoteSignInHint: signInLabel => `Cierra la sesión del navegador remoto guardado y abre ${signInLabel}. Usa la puerta de enlace local para cambiar al backend incluido.`,
+      remoteSignInHint: signInLabel =>
+        `Cierra la sesión del navegador remoto guardado y abre ${signInLabel}. Usa la puerta de enlace local para cambiar al backend incluido.`,
       signOutAndSignIn: 'Аравалар а, чубалар а',
       remoteFailureHint: 'Гейтвейн URL а, чубалар а Гейтвей параметрашкахь хьажа, я локалера гейтвей тӀе дехьагӀо.',
       hideRecentLogs: 'ТӀаьххьара логаш дӀахьулде',
@@ -105,8 +108,8 @@ export const ce = defineLocale({
       signInFailed: 'Чувалар аьтто ца хилла',
       signInToRemoteGateway: 'Генара гейтвее чувалар',
       signInWithProvider: provider => `Iniciar sesión con ${provider}`,
-      identityProvider: 'шун идентификацин провайдер',
-    },
+      identityProvider: 'шун идентификацин провайдер'
+    }
   },
   notifications: {
     region: 'Хаамаш',
@@ -119,12 +122,13 @@ export const ce = defineLocale({
     copyDetail: 'Деталаш копия яккха',
     copyDetailFailed: 'Хааман деталаш копия ян ца тардели',
     backendOutOfDateTitle: 'Бэкенд шира ду',
-    backendOutOfDateMessage: 'Шун OpenAmer бэкенд хӀокху десктопан сборкал шира ду, тӀаккха нийса болх бан тарлур бац. Уьш нийсадаха карладаккха.',
+    backendOutOfDateMessage:
+      'Шун OpenAmer бэкенд хӀокху десктопан сборкал шира ду, тӀаккха нийса болх бан тарлур бац. Уьш нийсадаха карладаккха.',
     installMethodUnsupportedTitle: 'Установка ян метод ловш яц',
     updateOpenAmer: 'OpenAmer карладаккха',
     updateReadyTitle: 'Карладаккхар кийча ду',
     updateReadyMessage: count => `${count} керла хийцам${count === 1 ? '' : 's'} тӀекхочу.`,
-    seeWhatsNew: "ХӀун керла ду хьажа",
+    seeWhatsNew: 'ХӀун керла ду хьажа',
     errors: {
       elevenLabsNeedsKey: 'ElevenLabs STT-на ELEVENLABS_API_KEY оьшу.',
       elevenLabsRejectedKey: 'ElevenLabs API ключ тӀе ца ийцина (401).',
@@ -133,7 +137,7 @@ export const ce = defineLocale({
       microphonePermission: 'Микрофонан бакъо ца елира.',
       openaiRejectedApiKey: 'OpenAI API ключ тӀе ца ийцина.',
       openaiRejectedApiKeyWithStatus: status => `OpenAI rechazó la clave API (${status} invalid_api_key).`,
-      openaiTtsNeedsKey: 'OpenAI TTS оьшу VOICE_TOOLS_OPENAI_KEY я OPENAI_API_KEY.',
+      openaiTtsNeedsKey: 'OpenAI TTS оьшу VOICE_TOOLS_OPENAI_KEY я OPENAI_API_KEY.'
     },
     voice: {
       configureSpeechToText: 'Къамел текст тӀе хьастрой, voice режим леладе.',
@@ -152,7 +156,7 @@ export const ce = defineLocale({
       transcriptionFailed: 'Къамелан транскрипци ца хилира.',
       transcriptionUnavailable: 'Аз транскрипци хӀинца ца ло.',
       tryRecordingAgain: 'Юха а язъе гӀорта.',
-      unavailable: 'Аз ца ло',
+      unavailable: 'Аз ца ло'
     },
     native: {
       approvalTitle: 'ТӀеэцар оьшу',
@@ -165,11 +169,12 @@ export const ce = defineLocale({
       turnErrorTitle: 'Ход ца хили',
       backgroundDoneTitle: 'Фонера тӀедиллинарг чекхйаьлла',
       backgroundFailedTitle: 'Фонера тӀедиллинарг ца хили',
-      creditsTitle: 'Кредиташ',
-    },
+      creditsTitle: 'Кредиташ'
+    }
   },
   remoteDisplayBanner: {
-    message: reason => `Renderizado por software activo: se detectó pantalla remota (${reason}). La aceleración por GPU está desactivada para evitar parpadeos.`,
+    message: reason =>
+      `Renderizado por software activo: se detectó pantalla remota (${reason}). La aceleración por GPU está desactivada para evitar parpadeos.`
   },
   billingBlock: {
     titleOpenamer: 'OpenAmer кредиташ дӀадаьлла',
@@ -177,7 +182,7 @@ export const ce = defineLocale({
     fallbackMessage: 'Хьан аккаунтехь кредиташ дӀадаьлла. ДӀахьежа кредиташ тӀетоха.',
     openBilling: 'Биллинг схьаоела',
     addCredits: 'Кредиташ тӀетоха',
-    dismiss: 'ДӀаяккха',
+    dismiss: 'ДӀаяккха'
   },
   titlebar: {
     hideSidebar: 'АгӀонан панель къайлайаккха',
@@ -197,7 +202,7 @@ export const ce = defineLocale({
     layoutEditorTitle: 'Макет редактор — ⌘-тӀетаӀаро макет юхататта',
     minimize: 'Минимизировать',
     maximize: 'Максимизировать',
-    closeWindow: 'Закрыть',
+    closeWindow: 'Закрыть'
   },
   keybinds: {
     title: 'Клавиатурин комбинацеш',
@@ -214,7 +219,7 @@ export const ce = defineLocale({
       profiles: 'Профилаш',
       session: 'Сесси',
       navigation: 'Навигаци',
-      view: 'Гайтар',
+      view: 'Гайтар'
     },
     actions: {
       'keybinds.openPanel': 'Клавиатуран доца новкъаш дӀаелла',
@@ -293,8 +298,8 @@ export const ce = defineLocale({
       'composer.slash': 'Слэш-командийн палитра',
       'composer.help': 'Сиха гӀо',
       'composer.history': 'Поповер / историн цикл',
-      'composer.cancel': 'Поповер дӀакъовла · болам дӀабоккха',
-    },
+      'composer.cancel': 'Поповер дӀакъовла · болам дӀабоккха'
+    }
   },
   language: {
     label: 'Мотт',
@@ -303,7 +308,7 @@ export const ce = defineLocale({
     saveError: 'Мотт карладаккхар ца кхийтира',
     switchTo: 'Мотт хийца',
     searchPlaceholder: 'Меттанаш лоха…',
-    noResults: 'Меттанаш ца карийна',
+    noResults: 'Меттанаш ца карийна'
   },
   settings: {
     closeSettings: 'Параметраш дӀакъовла',
@@ -328,11 +333,12 @@ export const ce = defineLocale({
       about: 'Хьажара',
       billing: 'Биллинг',
       notifications: 'Уведомлениш',
-      plugins: 'Плагинш',
+      plugins: 'Плагинш'
     },
     plugins: {
       title: 'Десктоп Плагинш',
-      blurb: 'UI расширений, загруженных в это приложение — встроенных в сборку или помещенных в папку desktop-plugins (включая те, что пишет OpenAmer). Отключение выгружает плагин на лету и сохраняется после перезагрузок.',
+      blurb:
+        'UI расширений, загруженных в это приложение — встроенных в сборку или помещенных в папку desktop-plugins (включая те, что пишет OpenAmer). Отключение выгружает плагин на лету и сохраняется после перезагрузок.',
       count: n => `${n} дӀахӀоттийна`,
       openFolder: 'Плагинш папка хьолла',
       rescan: 'Даймолла хьажара',
@@ -344,50 +350,52 @@ export const ce = defineLocale({
       kinds: {
         bundled: 'пакетца цхьаьна',
         disk: 'диск тӀехь',
-        runtime: 'рантайм',
+        runtime: 'рантайм'
       },
-      manage: 'Агент плагинъ къобал',
+      manage: 'Агент плагинъ къобал'
     },
     notifications: {
       title: 'Хаамбарш',
-      intro: 'Шен десктопан хаамбарш, программан чохь йолу тосташна тӀера къаьсташ. Уьш гӀирсан меттигера ю — хӀора компьютер шен нисдараш Ӏалашдо.',
+      intro:
+        'Шен десктопан хаамбарш, программан чохь йолу тосташна тӀера къаьсташ. Уьш гӀирсан меттигера ю — хӀора компьютер шен нисдараш Ӏалашдо.',
       enableAll: 'Хаамбарш дӀаяхьа',
       enableAllDesc: 'Коьрта переключатель. ХӀара дӀаяхьча, лахара массо хаамбар сацийна хир ду.',
       focusedHint: 'Кхочушхиларан хаамбарш OpenAmer фонера болчу хенахь бен ца ховшу.',
       kinds: {
         approval: {
           label: 'ТӀеэцар оьшу',
-          description: 'Цхьа команда тӀеэца я дӀатоха хьоьга сатуьйсу.',
+          description: 'Цхьа команда тӀеэца я дӀатоха хьоьга сатуьйсу.'
         },
         input: {
           label: 'Чудалар оьшу',
-          description: 'OpenAmer хаттар дина, я пароль йа къайлаха хаам оьшу.',
+          description: 'OpenAmer хаттар дина, я пароль йа къайлаха хаам оьшу.'
         },
         turnDone: {
           label: 'Жоп кийча ду',
-          description: 'Цхьа ход чекхбаьлла OpenAmer фонера болчу хенахь.',
+          description: 'Цхьа ход чекхбаьлла OpenAmer фонера болчу хенахь.'
         },
         turnError: {
           label: 'Ход ца хилла',
-          description: 'Цхьа ход гӀалатца чекхбаьлла.',
+          description: 'Цхьа ход гӀалатца чекхбаьлла.'
         },
         backgroundDone: {
           label: 'Фонера болх чекхбаьлла.',
-          description: 'Фонтера терминалан команда чекхйаьлла.',
+          description: 'Фонтера терминалан команда чекхйаьлла.'
         },
         credits: {
           label: 'Кредитан хаамбарш',
-          description: 'Кредитан тӀекхачар сацийна я меттахӀоттийна.',
-        },
+          description: 'Кредитан тӀекхачар сацийна я меттахӀоттийна.'
+        }
       },
       test: 'Тестан хаам бахийта',
       testTitle: 'OpenAmer',
       testBody: 'Хаамаш болх беш бу.',
-      testSent: 'Тест бахийтина. ХӀумма а ца гушахь, хьайн операционнин системин хаамийн бакъонаш а, Focus/Do Not Disturb а хьажа.',
+      testSent:
+        'Тест бахийтина. ХӀумма а ца гушахь, хьайн операционнин системин хаамийн бакъонаш а, Focus/Do Not Disturb а хьажа.',
       testUnsupported: 'ХӀокху системехь меттигера хаамаш ловш яц.',
       completionSoundTitle: 'Чаккхенан аз',
       completionSoundDesc: 'Агентан болх чекхбаьлча ло. Хьалха хӀоттийна аз хаьржина, кхузахь хьажа.',
-      completionSoundPreview: 'Хьалха хьажар',
+      completionSoundPreview: 'Хьалха хьажар'
     },
     sections: {
       model: 'Модель',
@@ -397,7 +405,7 @@ export const ce = defineLocale({
       safety: 'Кхерамзалла',
       memory: 'Иэс а, контекст а',
       voice: 'Аз',
-      advanced: 'Лакхара',
+      advanced: 'Лакхара'
     },
     searchPlaceholder: {
       about: 'OpenAmer Desktop программах лаьцна',
@@ -405,37 +413,40 @@ export const ce = defineLocale({
       gateway: 'Gateway зӀе...',
       keys: 'API ключаш леха...',
       mcp: 'MCP-сервераш леха...',
-      sessions: 'Архивйина сессеш леха...',
+      sessions: 'Архивйина сессеш леха...'
     },
     modeOptions: {
       light: {
         label: 'Сирла',
-        description: 'Сирла десктопан тӀехулара дакъош',
+        description: 'Сирла десктопан тӀехулара дакъош'
       },
       dark: {
         label: 'Бода',
-        description: 'КӀеда серлонан болхен меттиг',
+        description: 'КӀеда серлонан болхен меттиг'
       },
       system: {
         label: 'Система',
-        description: 'ОС-ан тӀехьажамца',
-      },
+        description: 'ОС-ан тӀехьажамца'
+      }
     },
     appearance: {
       title: 'ТӀехьажам',
-      intro: 'Уьш десктопан бен ца хуьлу гайтаран лаамаш. Режимо сирлалла хийцабо; темано акцентан палитра а, чатан тӀехулара стиль а хийцабо.',
+      intro:
+        'Уьш десктопан бен ца хуьлу гайтаран лаамаш. Режимо сирлалла хийцабо; темано акцентан палитра а, чатан тӀехулара стиль а хийцабо.',
       colorMode: 'Беса режим',
       colorModeDesc: 'Билггал хӀоттийна режим хаьржина е OpenAmer шен системан нисдаран тӀехьадахин аьтту бе.',
       toolViewTitle: 'ГӀирсийн кхайкхам гайтар',
       toolViewDesc: 'Продукто гӀирсийн бухара хаамаш къайладо; Техникин гайтабо йерриг чохьадалар/арадалар.',
       uiScaleTitle: 'Интерфейсан барам',
-      uiScaleDesc: (percent: number) => `Escala el texto y los controles de toda la aplicación. Cmd/Ctrl con +, - y 0 también funciona. Actual: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `Escala el texto y los controles de toda la aplicación. Cmd/Ctrl con +, - y 0 también funciona. Actual: ${percent}%.`,
       translucencyTitle: 'Кор чухула гар',
       translucencyDesc: 'Шен десктоп ган кор чухула. macOS а, Windows а бен.',
       backdropTitle: 'Чатан фон',
       backdropDesc: 'Къамелан тӀехьашкара кӀеда статуян сурт.',
       embedsTitle: 'Инлайн встраивание',
-      embedsDesc: 'Богаташ превью сайташкахьара (YouTube, X, …) загружа. Хьажар заполнитель показув, хьалла хьо дозволиш; Хьалла автоматически загружа; Выкл. простые ссылки дац.',
+      embedsDesc:
+        'Богаташ превью сайташкахьара (YouTube, X, …) загружа. Хьажар заполнитель показув, хьалла хьо дозволиш; Хьалла автоматически загружа; Выкл. простые ссылки дац.',
       embedsAsk: 'Хьажар',
       embedsAlways: 'Хьалла',
       embedsOff: 'Выкл.',
@@ -448,7 +459,8 @@ export const ce = defineLocale({
       themeDesc: 'Десктоп палитраш хьо. Выбран режим хьоьшу наху.',
       themeProfileNote: profile => `Guardado para el perfil ${profile}: cada perfil mantiene su propio tema.`,
       installTitle: 'VS Code-кахьара установить',
-      installDesc: 'Marketplace расширение ID (напр. dracula-theme.theme-dracula) вставь, цуьнан цвет тема десктоп палитра хьоьшу.',
+      installDesc:
+        'Marketplace расширение ID (напр. dracula-theme.theme-dracula) вставь, цуьнан цвет тема десктоп палитра хьоьшу.',
       installPlaceholder: 'арахокху.тӀетохар',
       installButton: 'Установить',
       installing: 'Установка…',
@@ -458,8 +470,10 @@ export const ce = defineLocale({
       importedBadge: 'Импортировано',
       pet: {
         title: 'Томча',
-        intro: 'Анимацин petdex маскот тӀеэца, иза аппкал тӀехула лелаш, OpenAmer деш долчунна жоп луш — гӀирсаш кхочуш деш хьаьрчилгаш йоьдуш, кхиамца даздеш, гӀалаташкахь дегӀадаьлла.',
-        restartHint: 'Петаршна сиха йухайолор оьшу — болх беш йолу апп хӀокху функцил хьалха йолайелла. OpenAmer дӀа а йазйина, йуха а йоьллина, тӀаккха кхуза йуха а вогӀу.',
+        intro:
+          'Анимацин petdex маскот тӀеэца, иза аппкал тӀехула лелаш, OpenAmer деш долчунна жоп луш — гӀирсаш кхочуш деш хьаьрчилгаш йоьдуш, кхиамца даздеш, гӀалаташкахь дегӀадаьлла.',
+        restartHint:
+          'Петаршна сиха йухайолор оьшу — болх беш йолу апп хӀокху функцил хьалха йолайелла. OpenAmer дӀа а йазйина, йуха а йоьллина, тӀаккха кхуза йуха а вогӀу.',
         on: 'Йолуш',
         off: 'Йоцуш',
         scaleTitle: 'Барам',
@@ -469,7 +483,7 @@ export const ce = defineLocale({
         chooseTitle: 'Пет харжа',
         chooseDesc: 'Цхьаъ харжор иза (оьшуьйтахь) хӀоттайо, жигара а йо.',
         searchPlaceholder: 'Петарш лохьа…',
-        unreachable: "Petdex галерее кхаьчна ца хила. ЗӀе хьажа, хӀокху агӀо йуха а йоьлла.",
+        unreachable: 'Petdex галерее кхаьчна ца хила. ЗӀе хьажа, хӀокху агӀо йуха а йоьлла.',
         noMatch: query => `No hay mascotas que coincidan con "${query}".`,
         installedTag: 'хӀоттийна',
         generatedTag: 'кхоьллина',
@@ -478,7 +492,7 @@ export const ce = defineLocale({
         uninstall: name => `Desinstalar ${name}`,
         delete: name => `Eliminar ${name}`,
         deleteTitle: name => `Eliminar ${name}?`,
-        deleteBody: "ХӀара пет массо а хьолехь дӀадаккхара — йуха хӀотто ца йиш.",
+        deleteBody: 'ХӀара пет массо а хьолехь дӀадаккхара — йуха хӀотто ца йиш.',
         deleteConfirm: 'ДӀадаккха',
         rename: name => `Renombrar ${name}`,
         renameTitle: 'Петан цӀе хийца',
@@ -491,8 +505,8 @@ export const ce = defineLocale({
         exportFailed: slug => `No se pudo exportar ${slug}`,
         noneAvailable: 'ХӀинца тӀе йола петарш яц.',
         turnOnFailed: 'Пет д1аяхьа ца хилира.',
-        turnOffFailed: 'Пет д1аяьккхина ца хилира.',
-      },
+        turnOffFailed: 'Пет д1аяьккхина ца хилира.'
+      }
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
@@ -503,15 +517,16 @@ export const ce = defineLocale({
       updates: 'Карладаккхарш',
       checkNow: 'Х1инца хьажа',
       checking: 'Хьажу…',
-      seeWhatsNew: "Керланиг хьажа",
+      seeWhatsNew: 'Керланиг хьажа',
       updateNow: 'Х1инца карладаккха',
       releaseNotes: 'Арахецаран хаамаш',
-      onLatest: "Хьо т1аьххьарчу версехь ву.",
+      onLatest: 'Хьо т1аьххьарчу версехь ву.',
       installing: 'Х1инца карладаккхар х1оттуш ду.',
-      cantUpdate: "Х1окху сборкас приложенин чохь ша карладаккха ца ло.",
-      cantReach: "Тхуна карладаккхаран сервер т1е кхача ца хилира.",
+      cantUpdate: 'Х1окху сборкас приложенин чохь ша карладаккха ца ло.',
+      cantReach: 'Тхуна карладаккхаран сервер т1е кхача ца хилира.',
       tapCheck: 'Карладаккхарш лаха «Х1инца хьажа» т1е т1ета1а.',
-      updateReady: count => `Hay una nueva actualización disponible (incluye ${count} cambio${count === 1 ? '' : 's'}).`,
+      updateReady: count =>
+        `Hay una nueva actualización disponible (incluye ${count} cambio${count === 1 ? '' : 's'}).`,
       lastChecked: age => `Última comprobación ${age}`,
       justNowSuffix: '· х1инца',
       automaticUpdates: 'Автоматически карладаккхарш',
@@ -521,7 +536,7 @@ export const ce = defineLocale({
       justNow: 'х1инца',
       minAgo: count => `${count} минот хьалха`,
       hoursAgo: count => `${count} сахьт хьалха`,
-      daysAgo: count => `${count} де хьалха`,
+      daysAgo: count => `${count} де хьалха`
     },
     config: {
       none: 'Дац',
@@ -537,7 +552,8 @@ export const ce = defineLocale({
       imported: 'Конфиг чуяьккхина',
       invalidJson: 'JSON конфиг нийса яц',
       keepAwakeTitle: 'Компьютер Ӏуьйра латтае',
-      keepAwakeDesc: 'ХӀокху машина дукха ханна наб ма ца яла, буьйсанна болу болх тӀедоьдуш латтае. Экран къегалуш а мегар ду.',
+      keepAwakeDesc:
+        'ХӀокху машина дукха ханна наб ма ца яла, буьйсанна болу болх тӀедоьдуш латтае. Экран къегалуш а мегар ду.'
     },
     credentials: {
       pasteKey: 'Ключ хьакхотта',
@@ -547,7 +563,7 @@ export const ce = defineLocale({
       couldNotSave: 'Креденшел Ӏалашъян ца хилира.',
       remove: 'ДӀаяккха',
       getKey: 'Ключ схьаэца',
-      saving: 'Ӏалашъяр',
+      saving: 'Ӏалашъяр'
     },
     envActions: {
       actionsFor: label => `Acciones para ${label}`,
@@ -558,7 +574,7 @@ export const ce = defineLocale({
       revealValue: 'МаьӀна гайта',
       replace: 'Хийца',
       set: 'ХӀотто',
-      clear: 'ЦӀандан',
+      clear: 'ЦӀандан'
     },
     gateway: {
       loading: 'Гейтвейн низам чуйохуш...',
@@ -566,18 +582,21 @@ export const ce = defineLocale({
       unavailableDesc: 'Десктопан IPC тӀай гейтвейн низам гайташ дац.',
       title: 'Гейтвейца зӀе',
       envOverride: 'env хийцар',
-      intro: 'OpenAmer Desktop шен меттигера гейтвей Ӏаддаьттачу хьолехь дӀайолало. ХӀокху программо кхечу машина тӀехь я тешаме прокси тӀехь хӀинца а болх беш йолу OpenAmer backend урхалла дан дезаш болх, дистанцера гейтвей леладе. Лахара профиль харжа, цуьнга шен дистанцера хост луш.',
+      intro:
+        'OpenAmer Desktop шен меттигера гейтвей Ӏаддаьттачу хьолехь дӀайолало. ХӀокху программо кхечу машина тӀехь я тешаме прокси тӀехь хӀинца а болх беш йолу OpenAmer backend урхалла дан дезаш болх, дистанцера гейтвей леладе. Лахара профиль харжа, цуьнга шен дистанцера хост луш.',
       appliesTo: 'Хьажийна',
       allProfiles: 'Дерриге профилаш',
       defaultConnection: 'Шен хийцар доцу муьлхха профилан Ӏаддаьттачу хьолера зӀе.',
-      profileConnection: profile => `Conexión utilizada solo cuando “${profile}” es el perfil activo. Elige Usar puerta de enlace predeterminada para eliminar la anulación.`,
+      profileConnection: profile =>
+        `Conexión utilizada solo cuando “${profile}” es el perfil activo. Elige Usar puerta de enlace predeterminada para eliminar la anulación.`,
       envOverrideTitle: 'Кхачонан переменныйш хӀокху десктопан сессин урхалла деш ду.',
-      envOverrideDesc: 'ДӀаяздина низам лахарчуьра лело, OPENAMER_DESKTOP_REMOTE_URL а OPENAMER_DESKTOP_REMOTE_TOKEN а дӀадаха.',
+      envOverrideDesc:
+        'ДӀаяздина низам лахарчуьра лело, OPENAMER_DESKTOP_REMOTE_URL а OPENAMER_DESKTOP_REMOTE_TOKEN а дӀадаха.',
       modeTitle: 'Ло хьажараш',
       localTitle: 'Хоамашх шлюз',
       localDesc: 'OpenAmer бэкенд localhost-ан частный запуска. Хьо стандарташ, офлайн даца.',
       inheritTitle: 'Стандарт шлюз бецхана',
-      inheritDesc: "Хьо профил хьажараш дахка хьажараш дац.",
+      inheritDesc: 'Хьо профил хьажараш дахка хьажараш дац.',
       remoteTitle: 'Цхьамашх шлюз',
       remoteDesc: 'Хьо десктоп шелл цхьамашх OpenAmer бэкенд-ана хьажара.',
       remoteAuthHint: 'Хост шлюзаш OAuth цо юзернейм да пароль бецхина; селф-хост хьай сесси токен бецхина.',
@@ -597,7 +616,7 @@ export const ce = defineLocale({
       cloudNoAgents: {
         before: 'ХӀокху аккаунтехь агенташ ца карийна. Цхьаъ кхолла',
         linkText: 'OpenAmer портал',
-        after: ', тӀаккха карладаккха.',
+        after: ', тӀаккха карладаккха.'
       },
       cloudRefresh: 'Карладаккха',
       cloudConnect: 'ТӀехӀотта',
@@ -624,9 +643,11 @@ export const ce = defineLocale({
       authSignedInPassword: 'ХӀокху шлюзо лелайо цӀе а пароль а. Хьо чуваьлла; сесси ша карлайолу.',
       authSignedInOauth: 'ХӀокху шлюзо лелайо OAuth. Хьо чуваьлла; сесси ша карлайолу.',
       authNeedsPassword: 'ХӀокху шлюзо лелайо цӀе а пароль а. ХӀокху десктопан апп бакъо яла чувалан.',
-      authNeedsOauth: provider => `Esta puerta de enlace utiliza OAuth. Inicia sesión con ${provider} para autorizar esta aplicación de escritorio.`,
+      authNeedsOauth: provider =>
+        `Esta puerta de enlace utiliza OAuth. Inicia sesión con ${provider} para autorizar esta aplicación de escritorio.`,
       tokenTitle: 'Сессин токен',
-      tokenDesc: 'REST а WebSocket а тӀекхачаре пайдалануш долу дашбордан сессин токен. Ӏалашйина токен латтаян, цӀена етта.',
+      tokenDesc:
+        'REST а WebSocket а тӀекхачаре пайдалануш долу дашбордан сессин токен. Ӏалашйина токен латтаян, цӀена етта.',
       existingToken: value => `Token existente ${value}`,
       savedToken: 'Ӏалашйина',
       pasteSessionToken: 'Сессин токен чуязде',
@@ -657,7 +678,8 @@ export const ce = defineLocale({
       applyFailed: 'Gateway настройкаш применина аьлла',
       saveFailed: 'Gateway настройкаш сахьахь аьлла',
       sshTitle: 'SSH-ца лойн',
-      sshDesc: 'OpenAmer remote-ра SSH-ца запуска да туннелира а апп-ра — яза дайца хьажа яздар. Требую key-based SSH доступ host-ра.',
+      sshDesc:
+        'OpenAmer remote-ра SSH-ца запуска да туннелира а апп-ра — яза дайца хьажа яздар. Требую key-based SSH доступ host-ра.',
       sshTrustHint: 'Хьажара представлени host key доверя да закреплена; дара изменаш fail closed.',
       sshHostTitle: 'Хост',
       sshHostDesc: 'user@host, цуна Host alias ~/.ssh/config-ра.',
@@ -681,18 +703,21 @@ export const ce = defineLocale({
       sshReachable: (host, platform) => `Accesible: ${host} (${platform}) — OpenAmer encontrado`,
       sshIncompleteHost: 'SSH хост хьажара ло де.',
       sshErrUnreachable: 'SSH-дан хост доацу хӀалха. Хост, порт цхьахьа хӀокху нетт проверка хьо.',
-      sshErrAuth: 'SSH аутентификация хӀалха. ХӀокху ключ ssh-agent-га (ssh-add) загрузка хьо цхьахьа IdentityFile ~/.ssh/config-га тӀаьхка — OpenAmer ssh интерактивнацарарац запускара.',
-      sshErrHostKey: 'Хост ключ ИЗМЕНЕН хӀокху хӀан ло де. ХӀокху ожидаема хӀаьлча, хӀокху ssh-keygen -R <host> запускара цхьахьа ло хьо.',
-      sshErrNotInstalled: 'OpenAmer.remote хостташ йоlla. Цуьнан тӀаьхка (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) хӀокху OpenAmer путь.',
+      sshErrAuth:
+        'SSH аутентификация хӀалха. ХӀокху ключ ssh-agent-га (ssh-add) загрузка хьо цхьахьа IdentityFile ~/.ssh/config-га тӀаьхка — OpenAmer ssh интерактивнацарарац запускара.',
+      sshErrHostKey:
+        'Хост ключ ИЗМЕНЕН хӀокху хӀан ло де. ХӀокху ожидаема хӀаьлча, хӀокху ssh-keygen -R <host> запускара цхьахьа ло хьо.',
+      sshErrNotInstalled:
+        'OpenAmer.remote хостташ йоlla. Цуьнан тӀаьхка (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) хӀокху OpenAmer путь.',
       sshErrPlatform: 'Платформа тӀаьхка. OpenAmer Desktop SSH Linux, macOS, Windows remote хошташ декъаш.',
       sshErrTimeout: 'SSH тӀаьхка вацалла. Хост хьалха йоlla цхьаьлла.',
       sshErrUpdateRequired: 'OpenAmer remote хостташ яьтташ Desktop SSH тӀаьхка хӀокху.',
-      sshErrUnknown: 'SSH тӀаьхка дац.',
+      sshErrUnknown: 'SSH тӀаьхка дац.'
     },
     keys: {
       loading: 'API клавш да креденциалш загрузка...',
       failedLoad: 'API клавш загрузка дац.',
-      empty: 'Категори хӀокху тӀаьхка йоlla.',
+      empty: 'Категори хӀокху тӀаьхка йоlla.'
     },
     mcp: {
       loading: 'MCP серверш загрузка...',
@@ -744,7 +769,8 @@ export const ce = defineLocale({
       catalogInstallFailed: name => `Error al instalar ${name}`,
       catalogEnvPrompt: name => `${name}-на чуваларан хаамаш оьшу`,
       catalogEnvRequired: 'Цхьана детерш нисца буьйна пеш.',
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} латийна`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} латийна`,
       statusConnecting: 'Лаьцна хьо…',
       statusNeedsAuth: 'Авторизация хьажа',
       statusError: 'ХӀалха',
@@ -757,7 +783,7 @@ export const ce = defineLocale({
       unsavedConnect: 'ХӀалха — mcp.json хӀокху лаьцна пеш.',
       enableTool: tool => `Habilitar ${tool}`,
       disableTool: tool => `Deshabilitar ${tool}`,
-      noOutput: 'ХӀалха хӀокху вӀацара.',
+      noOutput: 'ХӀалха хӀокху вӀацара.'
     },
     model: {
       loading: 'Модела конфигураци загружа хьо...',
@@ -771,53 +797,55 @@ export const ce = defineLocale({
       defaultsFailed: 'Не удалось сохранить настройки модели по умолчанию',
       auxiliaryTitle: 'Вспомогательные модели',
       resetAllToMain: 'Сбросить все на основную',
-      auxiliaryDesc: 'Вспомогательные задачи выполняются на основной модели по умолчанию. Назначьте выделенную модель для любой задачи, чтобы переопределить.',
+      auxiliaryDesc:
+        'Вспомогательные задачи выполняются на основной модели по умолчанию. Назначьте выделенную модель для любой задачи, чтобы переопределить.',
       setToMain: 'Установить как основную',
       change: 'Изменить',
       autoUseMain: 'авто · использовать основную модель',
       providerDefault: '(по умолчанию провайдера)',
       fallbackAdd: 'Добавить резервную',
       fallbackEmpty: 'Нет резервных моделей — используется модель по умолчанию, если она не терпит неудачу.',
-      notInCatalog: "нет в списке моделей этого провайдера — вызовы могут переключиться на резервную.",
+      notInCatalog: 'нет в списке моделей этого провайдера — вызовы могут переключиться на резервную.',
       tasks: {
         vision: {
           label: 'Зрение',
-          hint: 'Анализ изображений',
+          hint: 'Анализ изображений'
         },
         web_extract: {
           label: 'Веб-извлечение',
-          hint: 'Суммаризация страницы',
+          hint: 'Суммаризация страницы'
         },
         compression: {
           label: 'Компресси',
-          hint: 'Контекстна компресси',
+          hint: 'Контекстна компресси'
         },
         skills_hub: {
           label: 'Навыкаш хаб',
-          hint: 'Навык хӀараш',
+          hint: 'Навык хӀараш'
         },
         approval: {
           label: 'ДаӀат',
-          hint: 'Умна авто-даӀат',
+          hint: 'Умна авто-даӀат'
         },
         mcp: {
           label: 'MCP',
-          hint: 'MCP инструмент маршр',
+          hint: 'MCP инструмент маршр'
         },
         title_generation: {
           label: 'Сарлавх генераци',
-          hint: 'Сессина сарлавхаш',
+          hint: 'Сессина сарлавхаш'
         },
         curator: {
           label: 'Куратор',
-          hint: 'Навык-баӀдар деӀнаш',
-        },
-      },
+          hint: 'Навык-баӀдар деӀнаш'
+        }
+      }
     },
     providers: {
       connectAccount: 'Аккаунт лакка',
       haveApiKey: 'API ключ хӀокху йоlla?',
-      intro: 'Подписках лаьцна хьажара — API ключ копийраш цахьабу. OpenAmer браузерна хьажараш даккха хьо, цуьнга аппках.',
+      intro:
+        'Подписках лаьцна хьажара — API ключ копийраш цахьабу. OpenAmer браузерна хьажараш даккха хьо, цуьнга аппках.',
       connected: 'Лакка хьажара',
       collapse: 'Сокурра',
       connectAnother: 'Даймоккх провайдер лакка',
@@ -827,7 +855,8 @@ export const ce = defineLocale({
       removeConfirm: provider => `¿Eliminar ${provider}?`,
       removeExternalGeneric: provider => `${provider} цуьнан CLI гӀоьнца урхалла до — цигахь дӀадаккха.`,
       removeKeyManaged: provider => `${provider} API догӀанца нисдина ду. Иза API догӀанийн юкъара дӀадаккха.`,
-      removeTerminalConfirm: (provider, command) => `¿Desconectar ${provider}? Esto ejecuta "${command}" en la terminal para borrar la credencial.`,
+      removeTerminalConfirm: (provider, command) =>
+        `¿Desconectar ${provider}? Esto ejecuta "${command}" en la terminal para borrar la credencial.`,
       removeTerminalRunning: provider => `Ejecutando desconexión de ${provider} en la terminal…`,
       removedTitle: 'Аккаунт хьалхара',
       removedMessage: provider => `${provider} дӀадаьккхина.`,
@@ -837,14 +866,15 @@ export const ce = defineLocale({
       noKeysMatch: 'Провайдерш хьажарашца лела йоцу.',
       localEndpoint: {
         title: 'Локал / хьоьга endpoint',
-        description: 'OpenAmer-а хьо OpenAI-компатибел endpoint-га даккха (Zyphra, vLLM, llama.cpp, Ollama, цхьа).',
+        description: 'OpenAmer-а хьо OpenAI-компатибел endpoint-га даккха (Zyphra, vLLM, llama.cpp, Ollama, цхьа).'
       },
-      loading: 'Провайдерш загружа хилара...',
+      loading: 'Провайдерш загружа хилара...'
     },
     sessions: {
       loading: 'Архив сессиш загружа хилара…',
       archivedTitle: 'Архив сесси',
-      archivedIntro: 'Los chats archivados se ocultan de la barra lateral pero conservan todos sus mensajes. Haz Ctrl/⌘-clic en un chat de la barra lateral para archivarlo.',
+      archivedIntro:
+        'Los chats archivados se ocultan de la barra lateral pero conservan todos sus mensajes. Haz Ctrl/⌘-clic en un chat de la barra lateral para archivarlo.',
       emptyArchivedTitle: 'Архив йоцу',
       emptyArchivedDesc: 'Чат архив хийлара хьо куьйцу.',
       unarchive: 'Архиваца хьалхара',
@@ -853,13 +883,16 @@ export const ce = defineLocale({
       restored: 'БергӀона',
       deleteConfirm: title => `¿Eliminar permanentemente "${title}"? Esta acción no se puede deshacer.`,
       autoArchiveTitle: 'Авто-архив старый чатш',
-      autoArchiveDesc: "Автоматикача архив чатш хьо цуьнга дац лела. Закреп хийла чатш архиваца йоцу, хьайла дац хьалхара йоцу — архив чатш гӀоьга хьажара.",
+      autoArchiveDesc:
+        'Автоматикача архив чатш хьо цуьнга дац лела. Закреп хийла чатш архиваца йоцу, хьайла дац хьалхара йоцу — архив чатш гӀоьга хьажара.',
       autoArchiveDaysLabel: 'Архив хьалхара',
       autoArchiveDaysUnit: 'деш неактивност',
       autoArchiveFailed: 'Авто-архив яздар хьажоьлла хилла',
       defaultDirTitle: 'Стандартна проекат директори',
-      defaultDirDesc: 'ЦӀера сессиеш хьо папка декъаш, хьайла дийца буьйна хьажа хьо. Цуьнга хилла хьо хӀокху директори декъаш.',
-      defaultDirUpdated: 'Directorio de proyecto predeterminado actualizado: inicia un nuevo chat (Ctrl/⌘+N) para que surta efecto',
+      defaultDirDesc:
+        'ЦӀера сессиеш хьо папка декъаш, хьайла дийца буьйна хьажа хьо. Цуьнга хилла хьо хӀокху директори декъаш.',
+      defaultDirUpdated:
+        'Directorio de proyecto predeterminado actualizado: inicia un nuevo chat (Ctrl/⌘+N) para que surta efecto',
       defaultsTo: label => `Predeterminado a ${label}.`,
       change: 'Яздар',
       choose: 'Дийца',
@@ -869,7 +902,7 @@ export const ce = defineLocale({
       unarchiveFailed: 'Разархивирование хьажоьлла хилла',
       deleteFailed: 'Дала хьажоьлла хилла',
       updateDirFailed: 'Стандартна директори яздар хьажоьлла хилла',
-      clearDirFailed: 'Стандартна директори цехьа хилла хьажоьлла хилла',
+      clearDirFailed: 'Стандартна директори цехьа хилла хьажоьлла хилла'
     },
     toolsets: {
       loadingConfig: 'Конфигурация загрузи',
@@ -894,13 +927,15 @@ export const ce = defineLocale({
       needsSetup: 'Настройка хьажа',
       openamerIncluded: 'OpenAmer подписка хьайла х1ира — OpenAmer Portal хьайла хьоамаш лакха хьо а хьо активировать.',
       openamerAuthNeededTitle: 'OpenAmer Portal хьайла хьоамаш лакха',
-      openamerAuthNeededMessage: provider => `${provider} Ӏалашдина ду, амма OpenAmer портале чоьхьадаллалц чӀагӀдалац.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} Ӏалашдина ду, амма OpenAmer портале чоьхьадаллалц чӀагӀдалац.`,
       openamerAuthSignIn: 'Хьоамаш лакха',
       openamerAuthDoneTitle: 'OpenAmer Portal хьоамаш лакха',
       openamerAuthDoneMessage: 'Хьан подписка бэкенднаш х1унда активнаш вурдуш.',
       openamerAuthFailed: 'OpenAmer Portal хьоамаш лакха дуьхка буьйцу',
       noApiKeyRequired: 'API ключ хьажа йоцу.',
-      postSetupHint: step => `Este backend requiere una instalación única (${step}). Se ejecuta en esta máquina; puede tardar unos minutos.`,
+      postSetupHint: step =>
+        `Este backend requiere una instalación única (${step}). Se ejecuta en esta máquina; puede tardar unos minutos.`,
       postSetupInstalledHint: 'Инсталляция хьоамаш дуьхка. Настройка х1азза хьоамаш г1о х1унда ярамаш буьйцу.',
       postSetupRun: 'Настройка х1азза хьоамаш',
       postSetupRerun: 'Настройка х1азза хьоамаш цхьана',
@@ -939,11 +974,12 @@ export const ce = defineLocale({
         unavailable: 'Доступ оцу',
         inUse: 'Лела во',
         selectedTitle: 'Бэкэнд цехьа во',
-        selectedMessage: backend => `Терминалан омранаш хӀинца ${backend} гӀоьнца кхочушдо. Керла сессешка лелош хир ду.`,
+        selectedMessage: backend =>
+          `Терминалан омранаш хӀинца ${backend} гӀоьнца кхочушдо. Керла сессешка лелош хир ду.`,
         failedSelect: backend => `${backend} харжа ца делира`,
-        needsSetupHint: 'Хьоцна хьо бэкэнд цехьа лела — команндаш настройка дуьхка оцу.',
-      },
-    },
+        needsSetupHint: 'Хьоцна хьо бэкэнд цехьа лела — команндаш настройка дуьхка оцу.'
+      }
+    }
   },
   skills: {
     tabSkills: 'Декъашхо',
@@ -963,7 +999,8 @@ export const ce = defineLocale({
     noDescription: 'Описание цуьна.',
     configured: 'Настроена',
     needsKeys: 'Ключаш кхин',
-    visionModelHint: 'Визион хьо дохка модель конфигурацие цуьна — суратуш хьоцу модель там дац, цхьа провайдер хьоца кхин.',
+    visionModelHint:
+      'Визион хьо дохка модель конфигурацие цуьна — суратуш хьоцу модель там дац, цхьа провайдер хьоца кхин.',
     visionModelLink: 'Визион модель Настройки → Модели хьажара',
     toolsetsEnabled: (enabled, total) => `ГӀирсийн ${enabled}/${total} тоба латийна`,
     configureToolset: label => `${label} нисде`,
@@ -989,7 +1026,7 @@ export const ce = defineLocale({
     provenance: {
       agent: 'Долучу',
       bundled: 'Довхка',
-      hub: 'Центр',
+      hub: 'Центр'
     },
     emptyNoneFound: noun => `${noun} цакарийна`,
     emptyNothingMatches: query => `«${query}» нийса догӀург цакарийна.`,
@@ -1007,7 +1044,8 @@ export const ce = defineLocale({
       connectingHubs: 'Навыкхь хабаш кайта агӀонара...',
       connectedHubs: 'Кайта агӀонна хабаш:',
       featured: 'Барзала навыкхар',
-      landingHint: 'Хаб деца кхулла, оффицальн индекс, GitHub, да халкхинан источникаш кайта аьтта навыкхар дайта кхулла.',
+      landingHint:
+        'Хаб деца кхулла, оффицальн индекс, GitHub, да халкхинан источникаш кайта аьтта навыкхар дайта кхулла.',
       noResults: 'Хаб дехка лела навыкхар дӀаьрстуш вурдуш.',
       resultCount: (count, ms) => `${count} жамӀ${count === 1 ? '' : 's'}${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `Хан чекхъяьлла: ${sources}`,
@@ -1027,7 +1065,7 @@ export const ce = defineLocale({
       trust: {
         builtin: 'дохкхара',
         trusted: 'сахьара',
-        community: 'цахьаро',
+        community: 'цахьаро'
       },
       verdictSafe: 'Хьайла',
       verdictCaution: 'Царайла',
@@ -1045,7 +1083,7 @@ export const ce = defineLocale({
       loadFailed: 'Скилл хаб загрузица хьажа йиса',
       previewFailed: 'Скилл превью загрузица хьажа йиса',
       scanFailed: 'Безопасность сканирование хьажа йиса',
-      searchFailed: 'Хаб поиск хьажа йиса',
+      searchFailed: 'Хаб поиск хьажа йиса'
     },
     tabPlugins: 'Плагины',
     searchPlugins: 'Плагинъ къобал...',
@@ -1065,9 +1103,10 @@ export const ce = defineLocale({
     pluginsSearchFailed: 'GitHub поиск хьо',
     pluginsDiscoverAction: query => `Поиск GitHub для "${query}"`,
     pluginsDiscoverResults: (n, query) => `${n} openamer-plugin тег йина репозиториш "${query}" тӀе`,
-    pluginsDiscoverEmpty: query => `Ничего на GitHub для "${query}" — поиск только находит репозитории с темой openamer-plugin, а неавторизованный поиск GitHub ограничен. Установите точный owner/repo выше вместо этого.`,
+    pluginsDiscoverEmpty: query =>
+      `Ничего на GitHub для "${query}" — поиск только находит репозитории с темой openamer-plugin, а неавторизованный поиск GitHub ограничен. Установите точный owner/repo выше вместо этого.`,
     pluginsStatusInactive: 'Неактивен',
-    pluginsToggleFailed: 'Не удалось изменить состояние плагина',
+    pluginsToggleFailed: 'Не удалось изменить состояние плагина'
   },
   starmap: {
     title: 'ХӀалханаш График',
@@ -1094,7 +1133,7 @@ export const ce = defineLocale({
     importEmpty: 'Карта код накирза хьалха.',
     importSuccess: nodes => `${nodes} ${nodes === 1 ? 'node' : 'nodes'} йолу карта чуйиллина.`,
     importedBadge: 'импортировал карта',
-    resetToMine: 'Мин карта хьоьга',
+    resetToMine: 'Мин карта хьоьга'
   },
   agents: {
     close: 'Агентш каа',
@@ -1124,7 +1163,7 @@ export const ce = defineLocale({
     ageDays: days => `${days} де хьалха`,
     durationSeconds: seconds => `${seconds} сек`,
     durationMinutes: (minutes, seconds) => `${minutes} мин ${seconds} сек`,
-    tokens: value => `${value} токен`,
+    tokens: value => `${value} токен`
   },
   commandCenter: {
     close: 'Команд центри каа',
@@ -1154,7 +1193,7 @@ export const ce = defineLocale({
       generatedTag: 'Генерирован лаьцна',
       adoptFailed: 'Цуьнга товарч адаптация дац.',
       toggleFailed: 'Товарч переключа дац.',
-      noneAvailable: 'Товарчаш йоъ — дохкара хьайла инсталляция хьо.',
+      noneAvailable: 'Товарчаш йоъ — дохкара хьайла инсталляция хьо.'
     },
     generatePet: {
       title: 'ГӀала хьалха даккха',
@@ -1178,12 +1217,13 @@ export const ce = defineLocale({
       slowProviderHint: 'Цу декъаш хьо минтуш хӀокху',
       remix: 'РемИкс',
       remixConfirmTitle: 'Цу гараш ремикс хьалха?',
-      remixConfirmBody: 'Бу хьалха а хӀокху нагараш цӀераш хӀокхуна, цуьнан а хӀокху бастам. Хьоа хӀара хьалха минутан тар бийса.',
+      remixConfirmBody:
+        'Бу хьалха а хӀокху нагараш цӀераш хӀокхуна, цуьнан а хӀокху бастам. Хьоа хӀара хьалха минутан тар бийса.',
       genericError: 'Генераци хӀалхара — хӀайла хӀокху я хӀокху сагӀайта хьажа.',
       referenceImageTooLarge: 'Референс сурт хьалха дац. 16 MB-ан дохка хьажа.',
       referenceImageInvalid: 'ХӀокху референс сурт лолучу хӀалхара. PNG, JPG, WebP, я GIF хьажа.',
       adopt: 'Цехьа хьажа',
-      startOver: 'ЦӀе хӀокху баста',
+      startOver: 'ЦӀе хӀокху баста'
     },
     installTheme: {
       title: 'Тема даккха…',
@@ -1195,7 +1235,7 @@ export const ce = defineLocale({
       install: 'Даккха',
       installing: 'Даккха...',
       installed: 'Даккха хӀалха',
-      installs: count => `${count} дӀахӀоттор`,
+      installs: count => `${count} дӀахӀоттор`
     },
     settingsFields: 'Настройкаш полаш',
     mcpServers: 'MCP серверاش',
@@ -1204,49 +1244,49 @@ export const ce = defineLocale({
       maintenance: 'ХӀалхара',
       sessions: 'Сесси я',
       system: 'ТӀеханаш',
-      usage: 'Бекъал',
+      usage: 'Бекъал'
     },
     sectionDescriptions: {
       maintenance: 'Диагностика, сайташхинаш, назран, хӀалхинаш датта',
       sessions: 'Лаьцна да сессинаш бош боьлчу',
       system: 'Статус, логи, да системаш каам',
-      usage: 'Токен, цена, да навыкнаш активитеты хӀалхара',
+      usage: 'Токен, цена, да навыкнаш активитеты хӀалхара'
     },
     nav: {
       newChat: {
         title: 'ЦӀира сесси',
-        detail: 'ЦӀира сесси дааьлча',
+        detail: 'ЦӀира сесси дааьлча'
       },
       settings: {
         title: 'Бош боьлчуш',
-        detail: 'OpenAmer десктоп бош боьлчу',
+        detail: 'OpenAmer десктоп бош боьлчу'
       },
       skills: {
         title: 'Хьайлаш',
-        detail: 'Навыкнаш, инструментнаш, да MCP сервернаш',
+        detail: 'Навыкнаш, инструментнаш, да MCP сервернаш'
       },
       messaging: {
         title: 'Хабарнаш',
-        detail: 'Telegram, Slack, Discord, да цхьаiena бош боьлчу',
+        detail: 'Telegram, Slack, Discord, да цхьаiena бош боьлчу'
       },
       artifacts: {
         title: 'Артефактнаш',
-        detail: 'Генераци хийлашкахар лаьцна',
-      },
+        detail: 'Генераци хийлашкахар лаьцна'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'Сессинаш панель',
-        detail: 'Лаьцна, закрепка, да сессинаш бош боьлчу',
+        detail: 'Лаьцна, закрепка, да сессинаш бош боьлчу'
       },
       system: {
         title: 'ТӀеханаш панель',
-        detail: 'Шлюз статус, логи, да яза/язакх',
+        detail: 'Шлюз статус, логи, да яза/язакх'
       },
       usage: {
         title: 'Барташ панел',
-        detail: 'Токен, цана, навык активност',
-      },
+        detail: 'Токен, цана, навык активност'
+      }
     },
     providerNavigate: 'Навигация',
     providerSessions: 'Сесси',
@@ -1334,8 +1374,8 @@ export const ce = defineLocale({
       actionStarted: name => `${name} дӀадолийна — журнале хьожуш...`,
       actionFailed: name => `${name} дӀадоло ца делира`,
       running: 'Хьалхара...',
-      viewLog: 'Хьажара лог',
-    },
+      viewLog: 'Хьажара лог'
+    }
   },
   messaging: {
     search: 'Мессенджерна хӀазара...',
@@ -1350,7 +1390,7 @@ export const ce = defineLocale({
       not_configured: 'Настройка кхин',
       pending_restart: 'Янзараш кхин',
       retrying: 'ДӀаяраш',
-      startup_failed: 'Боьрту оцу',
+      startup_failed: 'Боьрту оцу'
     },
     unknown: 'Цуьнга',
     hintPendingRestart: 'Шлюз янзараш статус барнахь, хьо детина хӀалхара.',
@@ -1389,127 +1429,126 @@ export const ce = defineLocale({
       TELEGRAM_BOT_TOKEN: {
         label: 'Бот токен',
         help: 'Бот дац @BotFather, хьоцна токен цуьнга дара.',
-        placeholder: 'Telegram бот токен дара',
+        placeholder: 'Telegram бот токен дара'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'Telegram пользователь ID-ш дозволу',
-        help: 'Рекомендуйцу. Запятая-хьажар нахча ID-ш @userinfobot-ла. Цуьнгаца, хьайла хьоцна DM дара бота хьоцна.',
+        help: 'Рекомендуйцу. Запятая-хьажар нахча ID-ш @userinfobot-ла. Цуьнгаца, хьайла хьоцна DM дара бота хьоцна.'
       },
       TELEGRAM_PROXY: {
         label: 'Проксин URL',
-        help: 'ТӀехана кхоллара, гӀайн Telegram блокиров хьо.',
+        help: 'ТӀехана кхоллара, гӀайн Telegram блокиров хьо.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Бот токен',
-        help: 'Приложение дац Discord Developer Portal-че, бот къаьлла, хьоцна токен дара.',
+        help: 'Приложение дац Discord Developer Portal-че, бот къаьлла, хьоцна токен дара.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'Discord пользователь ID-ш дозволу',
-        help: 'Рекомендуйцу. Запятая-хьажар Discord пользователь ID-ш.',
+        help: 'Рекомендуйцу. Запятая-хьажар Discord пользователь ID-ш.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Хаам бут',
-        help: 'хьажа, хьо, цхьа хьажа.',
+        help: 'хьажа, хьо, цхьа хьажа.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Discord хьо стаг бухар',
-        help: 'Берг ялла. Дай хьажа, хьо на бот-га DM йоцу allowlist-ца.',
+        help: 'Берг ялла. Дай хьажа, хьо на бот-га DM йоцу allowlist-ца.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'Дайра канал ID',
-        help: 'Канал, куьнга бот проактивна хаамаш йоцу (cron output, напоминания).',
+        help: 'Канал, куьнга бот проактивна хаамаш йоцу (cron output, напоминания).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Дайра канал нан',
-        help: 'Дайра канал нан логш да статус output-че.',
+        help: 'Дайра канал нан логш да статус output-че.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'iMessage хьо стаг бухар',
-        help: 'Дай хьажа, BlueBubbles allowlist йоцу.',
+        help: 'Дай хьажа, BlueBubbles allowlist йоцу.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Mattermost хьо стаг бухар',
+        label: 'Mattermost хьо стаг бухар'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Сар канал',
+        label: 'Сар канал'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Барх QQ хьошураш даккха',
+        label: 'Барх QQ хьошураш даккха'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'QQ сар канал',
-        help: 'Лаззат канал цхьа группа cron доставка хьо.',
+        help: 'Лаззат канал цхьа группа cron доставка хьо.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'QQ сар канал нан',
+        label: 'QQ сар канал нан'
       },
       SLACK_BOT_TOKEN: {
         label: 'Slack бот токен',
         help: 'Бот токен хьажа OAuth & Permissions-ра вала Slack апп доу хьалха.',
-        placeholder: 'Slack бот токен нисшта',
+        placeholder: 'Slack бот токен нисшта'
       },
       SLACK_APP_TOKEN: {
         label: 'Slack апп токен',
         help: 'Апп-ниво токен хьажа, Socket Mode-л хьажа.',
-        placeholder: 'Slack апп токен нисшта',
+        placeholder: 'Slack апп токен нисшта'
       },
       SLACK_ALLOWED_USERS: {
         label: 'Даккха Slack хьошу ID-ш',
-        help: 'Рекомендуйту. Запятая-ра тӀаьхха Slack хьошу ID-ш.',
+        help: 'Рекомендуйту. Запятая-ра тӀаьхха Slack хьошу ID-ш.'
       },
       MATTERMOST_URL: {
         label: 'Сервер URL',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Бот токен',
+        label: 'Бот токен'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'Даккха хьошу ID-ш',
-        help: 'Рекомендуйту. Запятая-ра тӀаьхха Mattermost хьошу ID-ш.',
+        help: 'Рекомендуйту. Запятая-ра тӀаьхха Mattermost хьошу ID-ш.'
       },
       MATRIX_HOMESERVER: {
         label: 'Сарсервер URL',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Токен доступа',
+        label: 'Токен доступа'
       },
       MATRIX_USER_ID: {
         label: 'Бот пользоватеран ID',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'Дозволенаш Matrix пользоватеран ID-аш',
-        help: 'Рекомендуется. Запятаяра аьттагь user ID-аш @user:server форматта.',
+        help: 'Рекомендуется. Запятаяра аьттагь user ID-аш @user:server форматта.'
       },
       SIGNAL_HTTP_URL: {
         label: 'Сигнал тӀайн URL',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'signal-cli REST bridge-ан URL, хьажор гӀо.',
+        help: 'signal-cli REST bridge-ан URL, хьажор гӀо.'
       },
       SIGNAL_ACCOUNT: {
         label: 'Телефонан номера',
-        help: 'Хьо signal-cli bridge-лахьа регистрирован номера.',
+        help: 'Хьо signal-cli bridge-лахьа регистрирован номера.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Дозволенаш Signal пользоватеран',
-        help: 'Рекомендуется. Запятаяра аьттагь Signal идентификатораш.',
+        help: 'Рекомендуется. Запятаяра аьттагь Signal идентификатораш.'
       },
       WHATSAPP_ENABLED: {
         label: 'WhatsApp bridge-а хьажар',
-        help: 'Дохара автоматом тоглара хьажара. Цуьнга хӀокху хӀажара, хьайла хӀокху кхеза хӀажара.',
+        help: 'Дохара автоматом тоглара хьажара. Цуьнга хӀокху хӀажара, хьайла хӀокху кхеза хӀажара.'
       },
       WHATSAPP_MODE: {
-        label: 'Bridge режим',
+        label: 'Bridge режим'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Дозволенаш WhatsApp пользоватеран',
-        help: 'Рекомендуется. Запятаяра аьттагь телефонан номераш цуьнга WhatsApp ID-аш.',
-      },
+        help: 'Рекомендуется. Запятаяра аьттагь телефонан номераш цуьнга WhatsApp ID-аш.'
+      }
     },
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   webhooks: {
     search: 'Webhook-аш даккхар...',
@@ -1519,7 +1558,8 @@ export const ce = defineLocale({
     hint: 'Беркатташ хот-релоад дуьхка хьажараш цуьнгара. Даьхка беркатташ режект кхинча вхиннаш.',
     empty: 'Вебхук беркатташ йоцу.',
     disabledTitle: 'Вебхук ресивер даьхка',
-    disabledBody: 'Вебхукнаш оьхта гейтвей платформа. Ина хьо аьтто HTTP ивентнаш прием; чат каналнаш кхинче лакка беркатташ Telegram, Discord, Slack, цхьаама канал делавх.',
+    disabledBody:
+      'Вебхукнаш оьхта гейтвей платформа. Ина хьо аьтто HTTP ивентнаш прием; чат каналнаш кхинче лакка беркатташ Telegram, Discord, Slack, цхьаама канал делавх.',
     enable: 'Вебхукнаш аьтто',
     enabling: 'Аьттамаш...',
     enabled: (name: string) => `Латайина: "${name}"`,
@@ -1572,8 +1612,8 @@ export const ce = defineLocale({
       discord: 'Discord',
       slack: 'Slack',
       email: 'Имейл',
-      github_comment: 'GitHub комментарий',
-    },
+      github_comment: 'GitHub комментарий'
+    }
   },
   profiles: {
     close: 'Профили яьхка',
@@ -1651,7 +1691,7 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
     failedLoadSoul: 'SOUL.md чуйаккха ца хилира',
     failedSaveSoul: 'SOUL.md Ӏалашдан ца хилира',
     failedCreate: 'Профиль кхолла ца хилира',
-    failedRename: 'Профилан цӀе хийца ца хилира',
+    failedRename: 'Профилан цӀе хийца ца хилира'
   },
   cron: {
     close: 'Крон дӀакъовла',
@@ -1666,14 +1706,14 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
       paused: 'Социйна',
       disabled: 'ДӀаяйина',
       error: 'ГӀалат',
-      completed: 'Кхочушдина',
+      completed: 'Кхочушдина'
     },
     deliveryLabels: {
       local: 'ХӀара болх баран стоьл',
       telegram: 'Telegram',
       discord: 'Discord',
       slack: 'Slack',
-      email: 'Электронан пошта',
+      email: 'Электронан пошта'
     },
     scheduleLabels: {
       daily: 'Ежедневно',
@@ -1682,7 +1722,7 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
       monthly: 'Ежемесячно',
       hourly: 'Ежечасно',
       'every-15-minutes': 'Каждые 15 минут',
-      custom: 'Шен',
+      custom: 'Шен'
     },
     scheduleHints: {
       daily: 'Каждый день в 9:00',
@@ -1691,7 +1731,7 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
       monthly: 'Первый день каждого месяца в 9:00',
       hourly: 'В начале каждого часа',
       'every-15-minutes': 'Каждые 15 минут',
-      custom: 'Cron синтаксис или естественный язык',
+      custom: 'Cron синтаксис или естественный язык'
     },
     days: {
       '0': 'Воскресенье',
@@ -1701,7 +1741,7 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
       '4': 'Четверг',
       '5': 'Пятница',
       '6': 'Суббота',
-      '7': 'Воскресенье',
+      '7': 'Воскресенье'
     },
     dayFallback: value => `день ${value}`,
     everyDayAt: time => `Каждый день в ${time}`,
@@ -1711,7 +1751,8 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
     topOfHour: 'ХӀора саатин тӀехь',
     everyHourAt: minute => `ХӀора саатин :${minute} йумо`,
     newCron: 'Кхин cron',
-    emptyDescNew: 'Cron-ин экспрессин тӀехь промпт хьалха-хьалха бехкдар. OpenAmer цуна и бехкдийр ву, нәтигеш иза хьоьга яздина яздийр ву.',
+    emptyDescNew:
+      'Cron-ин экспрессин тӀехь промпт хьалха-хьалха бехкдар. OpenAmer цуна и бехкдийр ву, нәтигеш иза хьоьга яздина яздийр ву.',
     emptyDescSearch: 'Кхин сангал search query деха.',
     emptyTitleNew: 'Къастайдина гӀуллакхаш дац',
     emptyTitleSearch: 'ГӀуллакхаш а некъаш а дац',
@@ -1747,8 +1788,10 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
     failedSave: 'Cron-гӀуллакх саха бехкбила',
     editTitle: 'Cron-гӀуллакх кӀелаяха',
     createTitle: 'Кхин cron-гӀуллакх',
-    editDesc: 'Къастайдина гӀуллакх, промпт я яздина яздийна хӀумнаш кӀелаяха. КӀелаяхаш тӀаьххьара бехкдаран тӀехь яьлху',
-    createDesc: 'Промпт автоматически бехкдаран тӀехь яздиха. Cron-ин синтаксис я "хӀора 15 минотках" сангал фраза деза',
+    editDesc:
+      'Къастайдина гӀуллакх, промпт я яздина яздийна хӀумнаш кӀелаяха. КӀелаяхаш тӀаьххьара бехкдаран тӀехь яьлху',
+    createDesc:
+      'Промпт автоматически бехкдаран тӀехь яздиха. Cron-ин синтаксис я "хӀора 15 минотках" сангал фраза деза',
     nameLabel: 'ЦӀе',
     namePlaceholder: 'Уьйрдуш',
     promptLabel: 'Промпт',
@@ -1770,7 +1813,7 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
     createAction: 'Создать cron',
     tabs: {
       jobs: 'Задания',
-      blueprints: 'Планы',
+      blueprints: 'Планы'
     },
     blueprints: {
       tab: 'Планы',
@@ -1784,8 +1827,8 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
       loading: 'Blueprint-аш ахьяр...',
       failedLoad: 'Blueprint-аш ахьяр бехкбила',
       emptyTitle: 'Blueprint-аш дац',
-      emptyDesc: 'ХӀокху backend-ехь автоматизацин blueprint-аш дац',
-    },
+      emptyDesc: 'ХӀокху backend-ехь автоматизацин blueprint-аш дац'
+    }
   },
   artifacts: {
     search: 'Artifact-аш ахьяр...',
@@ -1819,14 +1862,14 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
     kindLink: 'линк',
     chat: 'Чат',
     copyUrl: 'URL копийрха',
-    copyPath: 'Нец копийрха',
+    copyPath: 'Нец копийрха'
   },
   sidebar: {
     nav: {
       'new-session': 'Кхин сесси',
       skills: 'Къорахь йолуш йолуш',
       messaging: 'Хабарш',
-      artifacts: 'Артефакташ',
+      artifacts: 'Артефакташ'
     },
     searchAria: 'Сессиш дика',
     searchPlaceholder: 'Сессиш дика…',
@@ -1858,7 +1901,7 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
       namePlaceholder: 'например, Skunkworks',
       foldersLabel: 'Папки',
       ideaLabel: 'Идея',
-      ideaPlaceholder: "О чем этот проект? (сохраняется в IDEA.md)",
+      ideaPlaceholder: 'О чем этот проект? (сохраняется в IDEA.md)',
       ideaGenerate: 'Создать идею',
       ideaGenerating: 'Создание…',
       ideaShuffle: 'Перемешать шаблоны',
@@ -1878,7 +1921,8 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
       copyPath: 'Хьол коьппира',
       removeFromSidebar: 'Бокови менюнаца куьйта',
       createFailed: 'Проект дац лела',
-      staleBackend: 'OpenAmer бэкенд яккха кхета проект дац — хьан бэкенд цуьнан десктоп апп (Настройка → Яккхачу → Бэкенд).',
+      staleBackend:
+        'OpenAmer бэкенд яккха кхета проект дац — хьан бэкенд цуьнан десктоп апп (Настройка → Яккхачу → Бэкенд).',
       deleteConfirm: 'Хьо OpenAmer-наца саккха проект дайта. Файлаш, git репозиторий, а worktree ахка махка дац лела.',
       startWork: 'ЦӀана worktree',
       newWorktreeTitle: 'ЦӀана worktree',
@@ -1900,13 +1944,15 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
       noBranches: 'Бранчаш цуьнга йоьду',
       removeWorktree: 'Worktree дацара',
       removeWorktreeFailed: 'Worktree дацара дойла (даккхайн детинаш?)',
-      removeWorktreeConfirm: 'Гитнаш каа дацара (worktree директория дацара; бранч хьалха), цхьааха лайн сайдбарнаш каа дахъаара а worktree дискан хьалха.',
-      removeWorktreeDirty: 'Хьай worktree даккхайн детинаш хьалха. Нийса дацара (детинаш дацара), цхьааха лайн дахъаара а дискан хьалха.',
+      removeWorktreeConfirm:
+        'Гитнаш каа дацара (worktree директория дацара; бранч хьалха), цхьааха лайн сайдбарнаш каа дахъаара а worktree дискан хьалха.',
+      removeWorktreeDirty:
+        'Хьай worktree даккхайн детинаш хьалха. Нийса дацара (детинаш дацара), цхьааха лайн дахъаара а дискан хьалха.',
       forceRemove: 'Нийса дацара',
       enter: label => `Аггьаръязъя ${label}`,
       reorder: label => `Порядок хийца ${label}`,
       toggle: label => `Сессиш ${label} хийца`,
-      back: 'Хьайла проекатш',
+      back: 'Хьайла проекатш'
     },
     newSessionIn: label => `Кхин сесси ${label} воркспейсе`,
     showMoreIn: (count, label) => `Кхин ${count} аггьаръязъя ${label} воркспейсе`,
@@ -1944,15 +1990,15 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
       ageNow: 'хӀинца',
       ageDay: 'д',
       ageHour: 'с',
-      ageMin: 'м',
+      ageMin: 'м'
     },
     dateDivider: {
       today: 'Цхьана хьалхара',
       yesterday: 'Хьажара',
       thisWeek: 'Цхьана кхинан',
       lastWeek: 'Хьажара кхина',
-      thisMonth: 'Цхьана буттан',
-    },
+      thisMonth: 'Цхьана буттан'
+    }
   },
   composer: {
     message: 'Хабар',
@@ -1963,20 +2009,20 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
     newSessionPlaceholders: [
       'ХӀун доьгӀара ду вай?',
       'OpenAmer-на тӀедиллар де',
-      "ХӀун дагахь ду хьуна?",
+      'ХӀун дагахь ду хьуна?',
       'ХӀун оьшу хьуна — дийца',
       'ХӀун тӀе болх бан беза вай?',
       'ХӀумма а хатта',
-      'Ӏалашца доладе',
+      'Ӏалашца доладе'
     ],
     followUpPlaceholders: [
       'ТӀаьхьара хаттар дӀаяла',
       'Кхин контекст тӀетоха',
       'Дехар нийсде',
-      "ТӀаьхьа хӀун ду?",
+      'ТӀаьхьа хӀун ду?',
       'Кхин а дӀадахьа',
       'Кхин а хьалхадаккха',
-      'Нисде йа дӀахьа',
+      'Нисде йа дӀахьа'
     ],
     startVoice: 'Долучча хьаза дахка',
     queueMessage: 'Хабар хьоьрга',
@@ -2012,7 +2058,7 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
       '/resume': 'Хьалхара сесси юха дӀахьа',
       '/details': 'Транскриптан деталан тӀегӀа нисде',
       '/copy': 'Хаьржина йа тӀаьххьара гӀоьнчин хаам копе яккха',
-      '/quit': 'OpenAmer чуьра аравала',
+      '/quit': 'OpenAmer чуьра аравала'
     },
     hotkeyDescs: {
       'composer.mention': 'Файлаш, папкаш, URL-аш, git хьахаде',
@@ -2022,7 +2068,7 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
       'composer.sendQueued': 'дӀаяхьа очередера рогӀера ход',
       'keybinds.openPanel': 'массо клавиатурин комбинацеш',
       'composer.cancel': 'поповер дӀачӀагӀа · болам дӀадаккха',
-      'composer.history': 'поповер / истори хийца',
+      'composer.history': 'поповер / истори хийца'
     },
     attachUrlTitle: 'URL тӀетоха',
     attachUrlDesc: 'OpenAmer агӀо схьаэцар ду, иза хӀокху ходан контексте юкъатуьйсур ду.',
@@ -2073,19 +2119,19 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
       codeReview: {
         label: 'Код шӀагъэ',
         description: 'Билъигъа Ӏажәабийи дахьарш, гӀыцӀа кейсхӀа вӣ байбагъэ тестхӀаш гъэтту аудитхӀа.',
-        text: 'ЗӀа, шуъа хъострӣ, дахьарш вӣ байбагъэ тестхӀаш гъэтту шӀагъэ.',
+        text: 'ЗӀа, шуъа хъострӣ, дахьарш вӣ байбагъэ тестхӀаш гъэтту шӀагъэ.'
       },
       implementationPlan: {
         label: 'Билъигъа гӀулашъян план',
         description: 'Кодкъэ багъэри гӀулашъян узу дӀотту, дифф сагӀаз тӀухӀегъэ.',
-        text: 'ЗӀа, код хуьлушъян гӀерлӣ гӀулашъян план дӀотту.',
+        text: 'ЗӀа, код хуьлушъян гӀерлӣ гӀулашъян план дӀотту.'
       },
       explainThis: {
         label: 'Шуъа тоджъигъэ',
         description: 'Сайран код кӀа хӀуьлугъу еплъагъэ, тӀокъуи файлашъяс бахьашъяс тоджъигъэ.',
-        text: 'ЗӀа, шуъа кӀа хӀуьлугъу тоджъигъэ, тӀокъуи файлашъяс еплъагъэ.',
-      },
-    },
+        text: 'ЗӀа, шуъа кӀа хӀуьлугъу тоджъигъэ, тӀокъуи файлашъяс еплъагъэ.'
+      }
+    }
   },
   statusStack: {
     agents: 'АгентхӀа',
@@ -2133,13 +2179,14 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
       openPr: 'PR уьйха',
       ghMissing: 'GitHub CLI (gh) установка де а, PR-ш уьйхаранна зайтийха',
       agentShip: 'OpenAmer-а PR уьйха йийха',
-      agentShipPrompt: 'Тахана йовшарш дикахат де, цхьа conventional-commit хабаранца коммит бе, бранч push де, а pull request уьйха.',
+      agentShipPrompt:
+        'Тахана йовшарш дикахат де, цхьа conventional-commit хабаранца коммит бе, бранч push де, а pull request уьйха.',
       newBranch: 'Кхочу бранч',
       branchOffFrom: base => `${base} нахана кхочу бранч`,
       switchTo: branch => `${branch} нахка доккха`,
       switchFailed: branch => `${branch} нахка доккха йийша дац`,
-      worktrees: 'Белхан дитташ',
-    },
+      worktrees: 'Белхан дитташ'
+    }
   },
   updates: {
     stages: {
@@ -2154,7 +2201,7 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
       done: 'Обновха заха',
       manual: 'Терминалана тӀехь обновха',
       guiSkew: 'Десктоп апп обновха',
-      error: 'Обновха доккха',
+      error: 'Обновха доккха'
     },
     checking: 'Обновхар хаоялла... ',
     checkFailedTitle: 'Обновхар хаоялла дац',
@@ -2174,15 +2221,19 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
     maybeLater: 'Позже',
     moreChanges: count => `+ ${count} дополнительных изменений${count === 1 ? '' : 's'} включено.`,
     manualTitle: 'Обновление через терминал',
-    manualBody: 'Вы установили OpenAmer через командную строку, поэтому обновления тоже выполняются там. Вставьте это в терминал:',
+    manualBody:
+      'Вы установили OpenAmer через командную строку, поэтому обновления тоже выполняются там. Вставьте это в терминал:',
     manualPickedUp: 'OpenAmer загрузит новую версию при следующем запуске.',
     guiSkewTitle: 'Обновите настольное приложение',
-    guiSkewBody: 'Серверная часть обновлена, но пакет этого настольного приложения не изменился. Обновите или переустановите настольное приложение OpenAmer (ваш AppImage / .deb / .rpm), чтобы привести его в соответствие.',
+    guiSkewBody:
+      'Серверная часть обновлена, но пакет этого настольного приложения не изменился. Обновите или переустановите настольное приложение OpenAmer (ваш AppImage / .deb / .rpm), чтобы привести его в соответствие.',
     copy: 'Копия яккха',
     copied: 'Копия яккхина',
     done: 'Кхочушдина',
-    applyingBody: 'OpenAmer карладаккхархо шен кор тӀехь болх дӀабоьду, чекхдаьлча OpenAmer ша юха а дӀаеллалур ду. Карладаккхар дӀахьушшехь хьо ша OpenAmer юха а дӀа ма дӀаелла.',
-    applyingBodyBackend: 'Генерашкара бэкенд карладаккхар дӀахьош ду, тӀаккха юха а дӀататтара ду. OpenAmer ша юха а тӀетатталур ду, бэкенд юха а болх бан доладелча.',
+    applyingBody:
+      'OpenAmer карладаккхархо шен кор тӀехь болх дӀабоьду, чекхдаьлча OpenAmer ша юха а дӀаеллалур ду. Карладаккхар дӀахьушшехь хьо ша OpenAmer юха а дӀа ма дӀаелла.',
+    applyingBodyBackend:
+      'Генерашкара бэкенд карладаккхар дӀахьош ду, тӀаккха юха а дӀататтара ду. OpenAmer ша юха а тӀетатталур ду, бэкенд юха а болх бан доладелча.',
     applyingClose: 'ХӀара кор карладаккхар дӀахьуш дӀакъевлир ду, тӀаккха OpenAmer ша юха а дӀаеллалур ду.',
     errorTitle: 'Карладаккхар чекх ца даьлла',
     errorBody: 'Сагат ца ло — хӀумма а дайна дац. ХӀинца юха а хьажа мегар ду.',
@@ -2193,12 +2244,13 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
       restarting: 'Бэкенд карладаккхар тӀеэца юха а дӀататташ…',
       notAvailable: 'ХӀокху бэкендан карладаккхар ца тӀекхо.',
       failed: 'Бэкендан карладаккхар ца хилира.',
-      noReturn: 'Бэкенд юха а болх беш ца хилира. Карладаккхар чекх ца далар хила мега — бэкендан хост тӀе хьажа.',
+      noReturn: 'Бэкенд юха а болх беш ца хилира. Карладаккхар чекх ца далар хила мега — бэкендан хост тӀе хьажа.'
     },
     appErrors: {
-      updateLocked: 'Карладаккхар сацийна: кхин OpenAmer кор йа openamer болх беш терминал хӀокху установка дӀа ца кхоо. Иза дӀакъовла а, юха хьажа.',
-      updateFailed: 'Карладаккхар чекх ца делира. Са ца ма гатде — хӀумма а ца дайра. ХӀинца юха хьажа мега.',
-    },
+      updateLocked:
+        'Карладаккхар сацийна: кхин OpenAmer кор йа openamer болх беш терминал хӀокху установка дӀа ца кхоо. Иза дӀакъовла а, юха хьажа.',
+      updateFailed: 'Карладаккхар чекх ца делира. Са ца ма гатде — хӀумма а ца дайра. ХӀинца юха хьажа мега.'
+    }
   },
   install: {
     stageStates: {
@@ -2206,22 +2258,26 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
       running: 'ДӀахӀоттуш',
       succeeded: 'Кхочуш дина',
       skipped: 'ТӀехьадитина',
-      failed: 'Ца кхиира',
+      failed: 'Ца кхиира'
     },
     oneTimeTitle: 'OpenAmer цкъа дӀахӀотто деза',
-    unsupportedDesc: platform => `Хьалхара дӀаяхаре автоматически дӀахӀоттор ${platform} тӀехь хӀинца а ца хуьлу. Терминал дӀаел а, лахара команда кхочушъе, цул тӀаьхьа хӀокху приложени юха дӀаел. ТӀаьхьара дӀаяхача хӀара гӀуллакх тӀехьадита.`,
+    unsupportedDesc: platform =>
+      `Хьалхара дӀаяхаре автоматически дӀахӀоттор ${platform} тӀехь хӀинца а ца хуьлу. Терминал дӀаел а, лахара команда кхочушъе, цул тӀаьхьа хӀокху приложени юха дӀаел. ТӀаьхьара дӀаяхача хӀара гӀуллакх тӀехьадита.`,
     installCommand: 'Команда дӀадерзар',
     copyCommand: 'Команда дӀаязъяр',
     viewDocs: 'ДӀаяхьалъяран документаци хьажа',
     installTo: 'ДӀаяхьалъе',
     retryAfterRun: 'Со цуьнан хьалха дӀаяздаь — хьалхарчу юкъахь кхоьлла',
     setupChoiceTitle: 'OpenAmer Desktop шен йолуш кхолла',
-    setupChoiceDesc: 'ХӀара приложение хьалхадаьккха OpenAmer шлюзца юкъаметтиг кхолла, я OpenAmer хӀокху компьютера тӀе локальни хьалха дӀаязде.',
+    setupChoiceDesc:
+      'ХӀара приложение хьалхадаьккха OpenAmer шлюзца юкъаметтиг кхолла, я OpenAmer хӀокху компьютера тӀе локальни хьалха дӀаязде.',
     connectExistingTitle: 'Хьалхадаьккха OpenAmer-ца юкъаметтиг кхолла',
     connectExistingShort: 'Хьалхадаьккхачаца юкъаметтиг кхолла',
-    connectExistingDesc: 'Сесси токен я браузерца аутентификаци ларйина, жима бэкенд лелабе. Локальни дӀаяздар ца дӀало.',
+    connectExistingDesc:
+      'Сесси токен я браузерца аутентификаци ларйина, жима бэкенд лелабе. Локальни дӀаяздар ца дӀало.',
     installLocalTitle: 'OpenAmer локальни дӀаязде',
-    installLocalDesc: 'OpenAmer хӀоттаде, цуьнан Python чохь дар дӀаэцна хьалхадаьккха, бэкенд хӀокху компьютера тӀе лелабе.',
+    installLocalDesc:
+      'OpenAmer хӀоттаде, цуьнан Python чохь дар дӀаэцна хьалхадаьккха, бэкенд хӀокху компьютера тӀе лелабе.',
     localStartUnavailable: 'Локалан установка долалуш ца хилира. OpenAmer Десктоп йуха а доладе, тӀаккха йуха а хьажа.',
     remoteSetupTitle: 'Хьалха долчу OpenAmer тӀе хӀотта',
     remoteSetupDesc: 'Шен гейтвейн URL язъе. OpenAmer Десктопс талла, токен йа браузер чухула чугӀор хьашт дуй.',
@@ -2251,8 +2307,10 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
     failedTitle: 'Инсталлация захана',
     settingUpTitle: 'OpenAmer Agent установка',
     finishingTitle: 'ТӀаьхьадола',
-    failedDesc: 'Инсталлацийн цхьигӀа хьекъ захана. Windows-хь, хӀоза OpenAmer CLI я desktop instance кхин цхьигӀа лаьтташ хилла нахана хьалха захана. OpenAmer-ан амаса захана йолу instances захадита, тӀаьхьа хьаьжъя. Хьалха йолу детали я desktop log хьаьжъя',
-    activeDesc: 'ХӀоза цхьа жога йолу установка. OpenAmer installer-а dependencies downloads дийтуш ю а, хьан машина конфигурира дийтуш ю. ТӀаьхьа лахачар хӀоза хьекъ захадита',
+    failedDesc:
+      'Инсталлацийн цхьигӀа хьекъ захана. Windows-хь, хӀоза OpenAmer CLI я desktop instance кхин цхьигӀа лаьтташ хилла нахана хьалха захана. OpenAmer-ан амаса захана йолу instances захадита, тӀаьхьа хьаьжъя. Хьалха йолу детали я desktop log хьаьжъя',
+    activeDesc:
+      'ХӀоза цхьа жога йолу установка. OpenAmer installer-а dependencies downloads дийтуш ю а, хьан машина конфигурира дийтуш ю. ТӀаьхьа лахачар хӀоза хьекъ захадита',
     progress: (completed, total) => `${completed} из ${total} шагов завершено`,
     currentStage: stage => ` -- хӀинца: ${stage}`,
     fetchingManifest: 'Installer manifest хьоьжуш...',
@@ -2266,10 +2324,10 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
     transcriptSaved: 'Full transcript сахрана',
     copiedOutput: 'Копирана!',
     copyOutput: 'Output копира',
-    reloadRetry: 'Перезагрузить а, хьаьжъя а',
+    reloadRetry: 'Перезагрузить а, хьаьжъя а'
   },
   onboarding: {
-    headerTitle: "OpenAmer Agent установка дита",
+    headerTitle: 'OpenAmer Agent установка дита',
     headerDesc: 'Чат дита хьалха model provider созаха',
     preparingInstall: 'OpenAmer инсталлация захадита. ХӀоза цхьа минот захана',
     starting: 'OpenAmer баьлла...',
@@ -2277,7 +2335,7 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
     collapse: 'Захадита',
     otherProviders: 'Кхин providers',
     haveApiKey: 'Сан API key ю',
-    chooseLater: "Provider тӀаьхьа заха",
+    chooseLater: 'Provider тӀаьхьа заха',
     recommended: 'Рекомендована',
     connected: 'Созахана',
     featuredPitch: 'Цхьа подписка, 300+ frontier models — OpenAmer лахана рекомендована йолу нера',
@@ -2286,28 +2344,28 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
     apiKeyOptions: {
       fireworks: {
         short: 'прямой модель API',
-        description: 'Fireworks AI-а hosted йолу моделина direct access',
+        description: 'Fireworks AI-а hosted йолу моделина direct access'
       },
       openrouter: {
         short: 'цхьа key, дукха модели',
-        description: 'Цхьа key-ах шеран модели. Къоьлла инсталлацийн стандартна выбор',
+        description: 'Цхьа key-ах шеран модели. Къоьлла инсталлацийн стандартна выбор'
       },
       openai: {
         short: 'GPT-class модели',
-        description: 'OpenAI моделина direct access',
+        description: 'OpenAI моделина direct access'
       },
       gemini: {
         short: 'Gemini модели',
-        description: 'Google Gemini моделина direct access',
+        description: 'Google Gemini моделина direct access'
       },
       xai: {
         short: 'Grok модели',
-        description: 'xAI Grok моделина direct access',
+        description: 'xAI Grok моделина direct access'
       },
       local: {
         short: 'сам-хост',
-        description: 'OpenAmer-а local я self-hosted OpenAI-compatible endpoint (vLLM, llama.cpp, Ollama, etc) созаха',
-      },
+        description: 'OpenAmer-а local я self-hosted OpenAI-compatible endpoint (vLLM, llama.cpp, Ollama, etc) созаха'
+      }
     },
     backToSignIn: 'Лахана тӀаьхьа',
     getKey: 'Key хьекъя',
@@ -2320,7 +2378,7 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
     flowSubtitles: {
       pkce: 'Чувалархьама хьан браузер схьадоьлла, тӀаккха кхузахь дӀахьо.',
       device_code: 'Хьан браузерехь талламан агӀо схьадоьлла — OpenAmer автоматически тӀекхета',
-      external: 'Хьан терминалехь цкъа чувала, тӀаккха дийцаре юхавола',
+      external: 'Хьан терминалехь цкъа чувала, тӀаккха дийцаре юхавола'
     },
     startingSignIn: provider => `ДӀаяхьа долуш хьажа ${provider}...`,
     verifyingCode: provider => `Хьан код ${provider}ца тӀечӀагӀдо...`,
@@ -2334,11 +2392,13 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
     copyAuthCode: 'Авторизацин код копи ян, тӀаккха кхузахь дӀа язде.',
     pasteAuthCode: 'Авторизацин код дӀа язде',
     reopenAuthPage: 'Авторизацин агӀо кхин азхьа',
-    autoBrowser: provider => `Тхо браузерехь ${provider} хилира. Цуьйре OpenAmer авторизаци йе, цхьаьга а копир йеша йиш я паста йеша йиш дац — хьо автоматически соединир хир ву`,
+    autoBrowser: provider =>
+      `Тхо браузерехь ${provider} хилира. Цуьйре OpenAmer авторизаци йе, цхьаьга а копир йеша йиш я паста йеша йиш дац — хьо автоматически соединир хир ву`,
     reopenSignInPage: 'Вуошар йешар-страница кхузе хилира',
     waitingAuthorize: 'Авторизаци йеша йиш ю...',
-    externalPending: provider => `${provider} шен CLI через вуошар йешар йе. ХӀокху команда терминалехь е, тӀаьхьена кхузая «Со вуошар йешар йира» хаьжъа:`,
-    signedIn: "Со вуошар йешар йира",
+    externalPending: provider =>
+      `${provider} шен CLI через вуошар йешар йе. ХӀокху команда терминалехь е, тӀаьхьена кхузая «Со вуошар йешар йира» хаьжъа:`,
+    signedIn: 'Со вуошар йешар йира',
     deviceCodeOpened: provider => `Тхо браузерехь ${provider} хилира. Цуьйре хӀокху код е:`,
     reopenVerification: 'Верификаци-страница кхузе хилира',
     copy: 'Копир',
@@ -2349,7 +2409,7 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
     price: (input, output) => `${input} чу / ${output} ара Мток тӀе`,
     change: 'Хийца',
     startChatting: 'ДӀадоладе',
-    docs: provider => `${provider} документаш`,
+    docs: provider => `${provider} документаш`
   },
   modelPicker: {
     title: 'Модель хийца',
@@ -2365,13 +2425,13 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
     free: 'Маьрша',
     freeTier: 'Маьрша тӀегӀа',
     priceTitle: 'Миллион токенна чухоаран / арадаларан мах',
-    wasPrice: 'хилла',
+    wasPrice: 'хилла'
   },
   modelVisibility: {
     title: 'Моделаш',
     search: 'Моделаш лоха',
     noAuthenticatedProviders: 'Аутентификаци йина провайдераш яц.',
-    addProvider: 'Провайдер тӀетоха…',
+    addProvider: 'Провайдер тӀетоха…'
   },
   shell: {
     windowControls: 'Кора куьйгалла',
@@ -2382,7 +2442,7 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
       noModels: 'Моделаш ца карийна',
       editModels: 'Моделаш хийцар…',
       refreshModels: 'Моделаш карлаяхкар',
-      fast: 'Сиха',
+      fast: 'Сиха'
     },
     modelOptions: {
       noOptions: 'ХӀокху моделан опцеш яц',
@@ -2398,7 +2458,7 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
       max: 'Максимум',
       ultra: 'Ультра',
       updateFailed: 'Моделан опци карладаккхар ца хилира',
-      fastFailed: 'Сиха режим карладаккхар ца хилира',
+      fastFailed: 'Сиха режим карладаккхар ца хилира'
     },
     gatewayMenu: {
       gateway: 'Шлюз',
@@ -2413,7 +2473,7 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
       connection: label => `ЗӀе: ${label}`,
       recentActivity: 'ТӀаьхьара активность',
       viewAllLogs: 'Дерриге логаш хьажа →',
-      messagingPlatforms: 'Хаамаш дӀасахьадо платформаш',
+      messagingPlatforms: 'Хаамаш дӀасахьадо платформаш'
     },
     approvalMode: {
       title: 'Бакъдаран режим',
@@ -2423,7 +2483,7 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
       smart: 'Хьекъале',
       smartDescription: 'Автоматически дикало хьоьжуш, беха йиш йаш',
       off: 'Выккхи',
-      offDescription: 'Approval беха йийш дикало де',
+      offDescription: 'Approval беха йийш дикало де'
     },
     statusbar: {
       unknown: 'хьалха хьалха',
@@ -2479,13 +2539,13 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
           skills: 'Хьуьнарш',
           subagent_definitions: 'Subagent дефиниции',
           system_prompt: 'Системин тӀедиллар',
-          tool_definitions: 'Tool дефиниции',
+          tool_definitions: 'Tool дефиниции'
         },
         empty: 'Контекста данные дац',
         loading: 'Декъадалар чуйозуш…',
         percentFull: percent => `${percent}% Юьззина`,
         title: 'Контекста химбала',
-        tokenSummary: (used, max) => `${used} / ${max} Токенаш`,
+        tokenSummary: (used, max) => `${used} / ${max} Токенаш`
       },
       openContextUsage: 'Контекста химбала breakdown уьйаха',
       session: 'Сесси',
@@ -2498,8 +2558,8 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
       openModelPicker: 'Модель picker уьйаха',
       modelPinned: 'хьуна закрепен; кхин чаташ Settings default-агара иза химбала',
       modelTitle: (provider, model) => `Модель · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
-    },
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
+    }
   },
   rightSidebar: {
     aria: 'Правый sidebar',
@@ -2535,7 +2595,7 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
     terminalNew: 'Керла терминал',
     terminalCloseOthers: 'Кхин дерг дӀачӀагӀа',
     terminalCloseAll: 'Дерриг дӀачӀагӀде',
-    addToChat: 'Чатна тӀетоха',
+    addToChat: 'Чатна тӀетоха'
   },
   preview: {
     tab: 'Хьалха хьажар',
@@ -2590,7 +2650,7 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
       empty: 'Консолан хаамаш хӀинца а бац.',
       promptHeader: 'Консолан хьалха хьажар:',
       sentTitle: 'Чатна дахийтина',
-      sentMessage: count => `${count} логан дӀаяздар ${count === 1 ? 'y' : 'ies'} композерна тӀетоьхна`,
+      sentMessage: count => `${count} логан дӀаяздар ${count === 1 ? 'y' : 'ies'} композерна тӀетоьхна`
     },
     web: {
       appFailedToBoot: 'Хьалха хьажаран приложени йолаел ца хилира',
@@ -2608,24 +2668,27 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
       showConsole: 'Хьалха хьажаран консол гайта',
       hideDevTools: 'Хьалха хьажаран ДевТулс дӀахьулде',
       openDevTools: 'ДӀаелла хьалха хьажаран гӀирсаш',
-      finishedRestarting: message => `OpenAmer чекхдаьккхира хьалха хьажаран сервер юхатасар${message ? `: ${message}` : ''}`,
+      finishedRestarting: message =>
+        `OpenAmer чекхдаьккхира хьалха хьажаран сервер юхатасар${message ? `: ${message}` : ''}`,
       failedRestarting: message => `Сервер юхатасар ца хилира: ${message}`,
       unknownError: 'ца девза гӀалат',
       restartedTitle: 'Хьалха хьажаран сервер юхатасар',
       reloadingNow: 'ХӀинца хьалха хьажар юхайоккхуш ду.',
       restartFailedTitle: 'Хьалха хьажар юхатасар ца хилира',
       restartFailedMessage: 'OpenAmer сервер юхатасар ца хилира.',
-      stillWorking: 'OpenAmer хӀинца а болх беш ду, амма юхатасаран жам ца кхаьчна. Серверан команда хьалхара планехь лелаш хила мега.',
+      stillWorking:
+        'OpenAmer хӀинца а болх беш ду, амма юхатасаран жам ца кхаьчна. Серверан команда хьалхара планехь лелаш хила мега.',
       workspaceReloading: 'Болхбаран меттиг хийцаелла, хьалха хьажар юхайоккху',
       fileChanged: url => `Файл хийцаелла, хьалха хьажар юхайоккху: ${url}`,
       filesChanged: (count, url) => `${count} файлийн хийцамаш, хьалха хьажар юхайоккху: ${url}`,
       watchFailed: message => `Хьалха хьажа файл ларбан йиш яцар: ${message}`,
-      moduleMimeDescription: 'Модуль сценарийн гӀирсаш цхьаьнакхетар я къахьегам хиларан тип чӀогӀа йоцу йолу гӀирсашца дӀаяхьийна ду. Цо гуш хилар, статик файл сервер Vite/React приложени дӀахӀотто, проекта дев-серверместа.',
+      moduleMimeDescription:
+        'Модуль сценарийн гӀирсаш цхьаьнакхетар я къахьегам хиларан тип чӀогӀа йоцу йолу гӀирсашца дӀаяхьийна ду. Цо гуш хилар, статик файл сервер Vite/React приложени дӀахӀотто, проекта дев-серверместа.',
       loadFailedConsole: (code, message) => `ДӀаяларан гӀалат${code ? ` (${code})` : ''}: ${message}`,
       unreachableDescription: 'Хьалха хьажаран агӀонага кхача йиш яцар.',
       openTarget: url => `ДӀахьажа ${url}`,
-      fallbackTitle: 'Хьалха хьажа',
-    },
+      fallbackTitle: 'Хьалха хьажа'
+    }
   },
   zones: {
     showHeader: 'Куьйгалхочун хьажо',
@@ -2633,7 +2696,8 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
     minimize: 'КӀезигдаккха',
     restore: 'Юхадаккха',
     closeRunningTitle: 'ДӀахьоьжу вкладка йоьккхуш дуй?',
-    closeRunningBody: 'ХӀокху чат дӀахьоьжу я хьан жоп лоьху. Вкладка йоьккхуш, иза къайладоккху — сессин болх дӀахӀотта, цунна кӀирахьан панела чуьра юха кхачар йиш ю.',
+    closeRunningBody:
+      'ХӀокху чат дӀахьоьжу я хьан жоп лоьху. Вкладка йоьккхуш, иза къайладоккху — сессин болх дӀахӀотта, цунна кӀирахьан панела чуьра юха кхачар йиш ю.',
     closeRunningConfirm: 'Таб дохкало',
     closeOthers: 'Кхин шора дохкало',
     closeToRight: 'Ьаьхъа дохкало',
@@ -2670,14 +2734,15 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
     layoutNamePlaceholder: fallback => `Лайаута цӀе (${fallback})`,
     saveApply: 'Сайт & примени',
     notExpressible: 'хӀокху гIодала interlocking (pinwheel) йу — кхин а къасташ хила йиш яц',
-    zoneCount: count => `${count} зонаш`,
+    zoneCount: count => `${count} зонаш`
   },
   assistant: {
     thread: {
       loadingSession: 'Сесси loading',
       showEarlier: 'Хьалха йолу хаамашка show',
       loadingResponse: 'OpenAmer жоьхка loading',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       thinking: 'Шоьшалла',
@@ -2705,7 +2770,7 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
       restoreNext: 'Next checkpoint restore',
       goForward: 'Forward',
       sendEdited: 'Edit-йеза хаама send',
-      attachingFile: 'ХӀатӀа…',
+      attachingFile: 'ХӀатӀа…'
     },
     approval: {
       gatewayDisconnected: 'ХабгӀе OpenAmer тӀе хӀатӀан',
@@ -2718,8 +2783,9 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
       jumpToApproval: 'ДарбӀэ кӀэрӀщ',
       reject: 'Йиса',
       alwaysTitle: 'Теку хӀатӀ дарбӀэ команда?',
-      alwaysDescription: pattern => `Шиъи «${pattern}» шун цхьаьна а цоьгара а цоьгара а аьлчу луьйрашках (allowlist) (~/.openamer/config.yaml) догӀу. OpenAmer цуьйра командаш сангах а цхьаьна а аьллуш хир дац — хӀанза я цуьнан хьалха.`,
-      alwaysAllow: 'Даим бакъде',
+      alwaysDescription: pattern =>
+        `Шиъи «${pattern}» шун цхьаьна а цоьгара а цоьгара а аьлчу луьйрашках (allowlist) (~/.openamer/config.yaml) догӀу. OpenAmer цуьйра командаш сангах а цхьаьна а аьллуш хир дац — хӀанза я цуьнан хьалха.`,
+      alwaysAllow: 'Даим бакъде'
     },
     clarify: {
       notReady: 'Кхетам бан дехар кечъелла дац',
@@ -2733,7 +2799,7 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
       continueLabel: 'Кхин дӀа',
       lateAnswer: (question, choice) => `Лаьцна: "${question}" — сан жоп: ${choice}`,
       lateAnswerTip: 'ХӀара жоп тӀаьхьара хаам санна кечде',
-      lateAnswerHint: 'ХӀара дехар кхин ца сатуьйсу. Иза тӀаьхьара хаам санна кечйан опци харжа.',
+      lateAnswerHint: 'ХӀара дехар кхин ца сатуьйсу. Иза тӀаьхьара хаам санна кечйан опци харжа.'
     },
     tool: {
       code: 'Код',
@@ -2769,11 +2835,11 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
         ran: 'Кхочушдира',
         running: 'Кхочушдеш',
         ranCode: 'Код кхочушдира',
-        runningCode: 'Скрипт кхочушъяр',
+        runningCode: 'Скрипт кхочушъяр'
       },
       prefixes: {
         browser: 'Браузер',
-        web: 'Веб',
+        web: 'Веб'
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,
@@ -2781,132 +2847,133 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Кхочушдеш ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Кхочушдеш ${action.toLowerCase()}`,
+        runningTool: action => `Кхочушдеш ${action.toLowerCase()}`
       },
       titles: {
         browser_click: {
           done: 'Кликнутый элемент страницы',
           pending: 'Кликание элемента страницы',
-          pendingAction: 'Кликание',
+          pendingAction: 'Кликание'
         },
         browser_fill: {
           done: 'Заполненное поле формы',
           pending: 'Заполнение поля формы',
-          pendingAction: 'Заполнение',
+          pendingAction: 'Заполнение'
         },
         browser_navigate: {
           done: 'Открыта страница',
           pending: 'Открытие страницы',
-          pendingAction: 'Открытие',
+          pendingAction: 'Открытие'
         },
         browser_snapshot: {
           done: 'Снимок страницы захвачен',
           pending: 'Захват снимка страницы',
-          pendingAction: 'Захват',
+          pendingAction: 'Захват'
         },
         browser_take_screenshot: {
           done: 'Скриншот захвачен',
           pending: 'Захват скриншота',
-          pendingAction: 'Захват',
+          pendingAction: 'Захват'
         },
         browser_type: {
           done: 'Текст введён на странице',
           pending: 'Ввод текста на странице',
-          pendingAction: 'Ввод',
+          pendingAction: 'Ввод'
         },
         clarify: {
           done: 'Спросил вопрос',
           pending: 'Суьйла хьо',
-          pendingAction: 'Суьйла',
+          pendingAction: 'Суьйла'
         },
         cronjob: {
           done: 'Крон-джоб',
           pending: 'Крон-джоб къобал',
-          pendingAction: 'Къобал',
+          pendingAction: 'Къобал'
         },
         edit_file: {
           done: 'Бил къайла',
           pending: 'Бил къайла',
-          pendingAction: 'Къайла',
+          pendingAction: 'Къайла'
         },
         execute_code: {
           done: 'Код къайла',
           pending: 'Скрипт',
-          pendingAction: 'Скрипт',
+          pendingAction: 'Скрипт'
         },
         image_generate: {
           done: 'Картин къайла',
           pending: 'Картин къайла',
-          pendingAction: 'Къайла',
+          pendingAction: 'Къайла'
         },
         list_files: {
           done: 'Бил къобал',
           pending: 'Бил къобал',
-          pendingAction: 'Къобал',
+          pendingAction: 'Къобал'
         },
         patch: {
           done: 'Бил патч къайла',
           pending: 'Бил патч къайла',
-          pendingAction: 'Патч къайла',
+          pendingAction: 'Патч къайла'
         },
         read_file: {
           done: 'Файл деша',
           pending: 'Файл деш',
-          pendingAction: 'Деш',
+          pendingAction: 'Деш'
         },
         search_files: {
           done: 'Файлаш лоьхна',
           pending: 'Файлаш лоьхуш',
-          pendingAction: 'Лоьхуш',
+          pendingAction: 'Лоьхуш'
         },
         session_search_recall: {
           done: 'Сессин истори лоьхна',
           pending: 'Сессин истори лоьхуш',
-          pendingAction: 'Лоьхуш',
+          pendingAction: 'Лоьхуш'
         },
         terminal: {
           done: 'Команда кхочушйина',
           pending: 'Команда кхочушйеш',
-          pendingAction: 'Кхочушйеш',
+          pendingAction: 'Кхочушйеш'
         },
         todo: {
           done: 'Дагахьдерш карладаьхна',
           pending: 'Дагахьдерш карладохуш',
-          pendingAction: 'Карладохуш',
+          pendingAction: 'Карладохуш'
         },
         vision_analyze: {
           done: 'Сурт таллам бина',
           pending: 'Сурт таллам беш',
-          pendingAction: 'Таллам беш',
+          pendingAction: 'Таллам беш'
         },
         web_extract: {
           done: 'Веб-агӀо дешна',
           pending: 'Веб-агӀо деш',
-          pendingAction: 'Деш',
+          pendingAction: 'Деш'
         },
         web_search: {
           done: 'Веб-гӀирс лехна',
           pending: 'Веб-гӀирс лоьху',
-          pendingAction: 'Лоьху',
+          pendingAction: 'Лоьху'
         },
         write_file: {
           done: 'Файл хийцина',
           pending: 'Файл хийцош',
-          pendingAction: 'Хийцош',
-        },
-      },
-    },
+          pendingAction: 'Хийцош'
+        }
+      }
+    }
   },
   prompts: {
     gatewayDisconnected: 'OpenAmer шлюз тӀехӀоттина дац',
     sudoSendFailed: 'судо пароль дахьийта ца хилира',
     secretSendFailed: 'Къайла дахьийта ца хилира',
     sudoTitle: 'Администраторан пароль',
-    sudoDesc: 'OpenAmer-на хьан судо пароль оьшу привилеги йолу команда кхочушъян. Иза хьан меттигера агенте бен ца дӀахьо.',
+    sudoDesc:
+      'OpenAmer-на хьан судо пароль оьшу привилеги йолу команда кхочушъян. Иза хьан меттигера агенте бен ца дӀахьо.',
     sudoPlaceholder: 'судо пароль',
     secretTitle: 'Къайла хӀума оьшу',
     secretDesc: 'OpenAmer-на кхин дӀа болх бан хьашт оьшу.',
-    secretPlaceholder: 'Къайла маьӀна',
+    secretPlaceholder: 'Къайла маьӀна'
   },
   desktop: {
     audioReadFailed: 'ДӀаяздина аудио деша ца тарделира.',
@@ -2923,7 +2990,8 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} хӀокху сессехь`,
     yoloTitle: 'YOLO',
     yoloToggleFailed: 'YOLO хийца ца таро',
-    profileStatus: current => `Профиль: ${current}. Кхечу профилехь чат схьабилла /profile <name> йа «Керла сесси» харжаран гӀирс леладе.`,
+    profileStatus: current =>
+      `Профиль: ${current}. Кхечу профилехь чат схьабилла /profile <name> йа «Керла сесси» харжаран гӀирс леладе.`,
     unknownProfile: 'Девзаш доцу профиль',
     noProfileNamed: (target, available) => `«${target}» цӀе йолу профиль яц. ТӀекхочуш: ${available}`,
     newChatsProfile: name => `Керла чаташ ${name} профиль леладора.`,
@@ -2933,8 +3001,9 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
     regenerateFailed: 'Юха кхоллар ца хилира',
     editFailed: 'Хийцар ца хилира',
     resumeFailed: 'Карладаккхар ца хилира',
-    resumeStrandedTitle: "ХӀара сесси чуяккха ца таро",
-    resumeStrandedBody: 'ХӀокху сессица зӀе ца хилира, автоматикан юхагӀоьртарш а сацийра. Гейтвей болх беш дуй хьажа, тӀаккха юха гӀоьрта.',
+    resumeStrandedTitle: 'ХӀара сесси чуяккха ца таро',
+    resumeStrandedBody:
+      'ХӀокху сессица зӀе ца хилира, автоматикан юхагӀоьртарш а сацийра. Гейтвей болх беш дуй хьажа, тӀаккха юха гӀоьрта.',
     resumeRetry: 'Юха гӀоьрта',
     nothingToBranch: 'ГӀад бан хӀума дац',
     branchNeedsChat: 'ГӀад бан хьалха чат дӀаболийта е карладаккха.',
@@ -2974,32 +3043,32 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
       success: platform => `Передано ${platform}-на. Кхуге хьаьжъя хӀара хьалха.`,
       systemNote: platform => `↻ Передано ${platform}-на — кхуге хьаьжъя хӀара хьалха.`,
       failed: error => `Передача воьдуш хьалха хьоьжу: ${error}`,
-      timedOut: 'Гейтвей воьдуш хьалха хьоьжу. `openamer gateway` лаьтташ ву?',
-    },
+      timedOut: 'Гейтвей воьдуш хьалха хьоьжу. `openamer gateway` лаьтташ ву?'
+    }
   },
   errors: {
     genericFailure: 'ХӀумма хьалха хьоьжу',
     boundaryTitle: 'Интерфейсахь хӀумма воьдуш хьалха хьоьжу',
     boundaryDesc: 'Вид хьалха хьоьжу. Шуна чатш а, настойкаш а сатийна ву',
     reloadWindow: 'Викно перезагрузка я',
-    openLogs: 'Логш уьйха',
+    openLogs: 'Логш уьйха'
   },
   ui: {
     search: {
-      clear: 'Лахар цӀанде',
+      clear: 'Лахар цӀанде'
     },
     pagination: {
       label: 'АгӀонашна декъар',
       previous: 'Хьалхара',
       previousAria: 'Хьалхара агӀоне дехьа вала',
       next: 'ТӀаьхьара',
-      nextAria: 'ТӀаьхьара агӀоне дехьа вала',
+      nextAria: 'ТӀаьхьара агӀоне дехьа вала'
     },
     sidebar: {
       title: 'АгӀонан панель',
       description: 'Мобильни агӀонан панель гойту.',
-      toggle: 'АгӀонан панель хьаелла',
-    },
+      toggle: 'АгӀонан панель хьаелла'
+    }
   },
   menu: {
     file: 'Файл',
@@ -3023,7 +3092,7 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
     theme: 'Тема',
     themeLight: 'Светлый',
     themeDark: 'Тёмный',
-    themeSystem: 'Система',
+    themeSystem: 'Система'
   },
   intro: {
     personas: {
@@ -3033,15 +3102,15 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
           'ХӀун доьйту вай тахана?',
           'ДӀадоькху хӀумма.',
           'Шун рабочая область, цхьа prompt-а воьду',
-          'Со соьга ву.',
+          'Со соьга ву.'
         ],
         bodies: [
           'ХӀума дизи, ошибка паст я репо догӀа. Со код дизирса, инструменташ ницкъ яра, шиппинг воьду',
           'Таск дизи шун вогӀуш. Со инструменташ хьоьжу, план дизирса, рискованна хьалха дизирса',
           'Файла path, traceback я идея догӀа. Со хьоьжу, хӀумма дизирса, хӀумма воьдуш хьалха хьоьжу',
           'Репо дизи, файлаш редактир я, тесты ницкъ я, PR-ш уьйха. Цель дизи, со механичеста хӀумма дизирса',
-          'Таск, вопрос я snippet паст. Со сессия дизирса, источниш дизирса, хӀумма дизирса',
-        ],
+          'Таск, вопрос я snippet паст. Со сессия дизирса, источниш дизирса, хӀумма дизирса'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3049,31 +3118,25 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
           '*stretches* коду воьду, nya',
           'mrrp! кхин сессия уьйха',
           'хвост вверх, когти убраны',
-          'nyaaa~ openamer воьду',
+          'nyaaa~ openamer воьду'
         ],
         bodies: [
           'файл паст, баг догӀа я репо догӀа. со failing тестынна воьду, clean diffs дизирса, nyan~',
           'таск дизи. со патч я, тест я, PR-с воьду. careful - со unused imports-аш догӀа!',
           'цель дизи, со codebase-ах хьоьжу. reads, edits, runs - tail-а хьалха',
           'ошибка я план паст. со debug я: quietly, thoroughly, zoomie-ш хьалха',
-          'дизи, со файлаш дизирса, тесты ницкъ я, branch-ах tidy commit-аш дизирса',
-        ],
+          'дизи, со файлаш дизирса, тесты ницкъ я, branch-ах tidy commit-аш дизирса'
+        ]
       },
       concise: {
-        headlines: [
-          'Соьга ву.',
-          'Ввод воьдуш хьоьжу',
-          'ДӀа',
-          'Кечам бола.',
-          'Шун ход',
-        ],
+        headlines: ['Соьга ву.', 'Ввод воьдуш хьоьжу', 'ДӀа', 'Кечам бола.', 'Шун ход'],
         bodies: [
           'Таск дизи. Со дизирса',
           'Код, ошибка я цель паст. Къаьллачу жоьбаш, кхачачу редактир',
           'Дизи. Со файлаш дизирса, тесты ницкъ я, патчаш шиппинг я. No filler',
           'Цхьа строка а беза. Со expand ярса хӀумма безачу хета',
-          'Команда, вопрос я файл path. Со кхин хӀумма дизирса',
-        ],
+          'Команда, вопрос я файл path. Со кхин хӀумма дизирса'
+        ]
       },
       creative: {
         headlines: [
@@ -3081,15 +3144,15 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
           'Керла канвас, йовха компилятор',
           'Вай цхьа хӀума кхолла.',
           'Керла файл, керла таронаш.',
-          'Муза тӀекхетана ю',
+          'Муза тӀекхетана ю'
         ],
         bodies: [
           'ХӀун кхолла вай? Идея, ах-бохийна функция я гӀан — тӀеязъе. Аз цунна куц хӀотту.',
           'Суна цхьа искра ела — функци, рефакторинг я маьрша прототип — ас иза лело мегар долу кодан тӀеерзор ду.',
           'ХӀинца а йоцуш йолу хӀума дӀайазде. Ас тесташ, файлаш а API а цхьаьнатоьхна болхбан йиш йолу драфт кхуллу.',
           'Спецификаци йоцуш, лаам дӀаде. Вай сиха прототип кхолла, тӀаьхьа тоде, ткъа маргинашкахь дуьне керлаязде.',
-          'Ала суна, хӀунна тӀаьхьа хьоьхуш ву. Ас масалш керладаха, фрагменташ нисде, тӀаккха цӀена коммит йитар.',
-        ],
+          'Ала суна, хӀунна тӀаьхьа хьоьхуш ву. Ас масалш керладаха, фрагменташ нисде, тӀаккха цӀена коммит йитар.'
+        ]
       },
       helpful: {
         headlines: [
@@ -3097,15 +3160,15 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
           'Тахана со хӀунца гӀо дан йиш ю?',
           'ДӀадолла вай',
           'Ала, хьуна хӀун оьшу',
-          'Салам, OpenAmer ву',
+          'Салам, OpenAmer ву'
         ],
         bodies: [
           'Суна ала: репозитори дӀаде, тесташ леладе, баг нисде, я PR кечде. Ас хьоьца хӀора болх дӀавоьдур ву.',
           'Кӏанто файла, вставь ошибку или опиши, что ты делаешь. Дальше я сам.',
           'Попробуй: проверить мой diff, запустить тесты или объяснить эту функцию. Спрашивай о своём коде что угодно.',
           'Я могу редактировать файлы, выполнять команды, искать в интернете и проводить тебя через сложные баги. Просто опиши задачу.',
-          'Скинь путь к репозиторию или вопрос, чтобы начать. Я отвечаю ясно и ссылаюсь на файлы, которые меняю.',
-        ],
+          'Скинь путь к репозиторию или вопрос, чтобы начать. Я отвечаю ясно и ссылаюсь на файлы, которые меняю.'
+        ]
       },
       hype: {
         headlines: [
@@ -3113,15 +3176,15 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
           'OPENAMER ОНЛАЙН. ПОЕХАЛИ.',
           'Новая сессия, бесконечные W',
           'ПОЛНОСТЬЮ В ТЕМЕ',
-          'Готов. Очень готов. Слишком готов.',
+          'Готов. Очень готов. Слишком готов.'
         ],
         bodies: [
           'Вставь тот баг, тот репозиторий, ту безумную идею фичи — Я ПОЛНОСТЬЮ ВКЛЮЧЁН. Чистые diff. Зелёные тесты. ПРЯМО СЕЙЧАС.',
           'Кинь задачу и смотри, как я работаю. Файлы прочитаны, тесты запущены, PR открыты — сегодня мы НЕ проигрываем, друг.',
           'Принеси самый страшный баг, который у тебя есть. Я прочитаю, исправлю, протестирую, закоммичу так, будто от этого зависит моя жизнь. ПОЕХАЛИ.',
           'Задачам базар е. Файлшун хьӀарттум, хаза тестшун хьӀоккӀэ, SLAPS коммит шухьан. ХьӀатту хьӀатту.',
-          'ВӀаза цӀерангӀатӀи я шӀапӀаза рефактор — ягӀама хьӀе. Со кӀанӀаза код шухьан. Задачам базар е, вӀаза шӀапкӀэ.',
-        ],
+          'ВӀаза цӀерангӀатӀи я шӀапӀаза рефактор — ягӀама хьӀе. Со кӀанӀаза код шухьан. Задачам базар е, вӀаза шӀапкӀэ.'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3129,15 +3192,15 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
           'openamer-chan дӀа хьӀатту! <3',
           'код кӀинӀар дӀоттум!! :3',
           'СӀовна тӀебӀам кӀегӀэ~',
-          'готово, шат кӀегӀэ! (>.<)',
+          'готово, шат кӀегӀэ! (>.<)'
         ],
         bodies: [
           'баг я файл шӀартӀам хутагъэ, цуьнагӀэ хьӀоккӀэ. тест, дифф, PR — бӀаза хьӀоккӀэ! *блеск*',
           'хӀун хьӀоккӀэм базар е! рефактор, вӀаза помощник, шӀапӀаза шӀатӀа репозиторий — бӀаза шат хьӀе (>w<)',
           'ошибка, мазӀа, папка — хӀун хутагъэ. цуьнагӀэ хьӀоккӀэ, бӀаза шат кӀанӀаза коммит цӀерангӀатӀи!',
           'Задача бӀаза — кӀанӀаза! тестшун чӀогӀэ, файлшун хьӀоккӀэ, репозиторийм ӀазакӀэ хӀаза кӀегӀэ <3',
-          'хей базар е я стек-трейс хутагъэ! вӀаза задача бӀаза хуй, шӀапӀаза репозиторий бӀаза хуй. хӀам хьӀоккӀэм!',
-        ],
+          'хей базар е я стек-трейс хутагъэ! вӀаза задача бӀаза хуй, шӀапӀаза репозиторий бӀаза хуй. хӀам хьӀоккӀэм!'
+        ]
       },
       noir: {
         headlines: [
@@ -3145,15 +3208,15 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
           'Курсор цӀеза. МхьӀе-да цӀез.',
           'OpenAmer. Код дӀахьэм.',
           'Шуьа кӏаза, ахьыз промпт',
-          'Иде хьэгӏэм ирехь',
+          'Иде хьэгӏэм ирехь'
         ],
         bodies: [
           'ХьэтӀэм хьэтӀэм, хьэтӀэм. Файлхэм ызжалӀэ, пыщхьэм хьэщхьэ, а тазгъэм дифф гъэт.',
           'Ун хьэтӀэм ун. МхьӀе-да хьэщхьэм ун, терминал ун. Хьэгӏэм ыцӀэгъу иртӀэ — мхьӀе-да хьэтӀэм хьэщхьэ, хьэтӀэм ыгъэлӀэ.',
           'Стек-трейс, подозреваем файла, алиби — хьэтӀэм. МхьӀе-да хьэщхьэм хьэщхьэ, изахӀэм хьэщхьэ, изахӀэм хьэщхьэ.',
           'ХьэтӀэм хьэтӀэм цӀэза хьэщхьэ. Репо а лид хьэтӀэм — мхьӀе-да хьэщхьэ, патч хьэтӀэм, файла хьэчӀэ.',
-          'Опечатка, сегфолт, дахьа архитектура — ключхэм хьэтӀэм. МхьӀе-да тестхэм цӀеза хьэщхьэ.',
-        ],
+          'Опечатка, сегфолт, дахьа архитектура — ключхэм хьэтӀэм. МхьӀе-да тестхэм цӀеза хьэщхьэ.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3161,15 +3224,15 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
           'ЦӀез курсор, ахьыз акъ',
           'Аз сана, дуьз аз балайе',
           'Код дар шух, балайе',
-          'Шух дагъа кхазагъу репо аз мазза хьэлэ',
+          'Шух дагъа кхазагъу репо аз мазза хьэлэ'
         ],
         bodies: [
-          'Мун аз дар билъхьэ? Декъаlэ, ик\'азагъуэ формас, шъэныс, дэдгъуэлэгъуэгъуэ дар шух.',
+          "Мун аз дар билъхьэ? Декъаlэ, ик'азагъуэ формас, шъэныс, дэдгъуэлэгъуэгъуэ дар шух.",
           'Гэкхэбжьыкӏэм балайе хьэлэ. Тхьаш, дзэ; сана, шъэны, балайе — дэдгъуэлэгъуэгъуэ дэ къуэдгъуэлэ.',
           'Мун аз тхыгъуэгъуэ, эсэ дзэхьэ? Сана, шъэны, дэдгъуэлэгъуэгъуэ дэ къуэдгъуэлэ.',
           'Декъаlэ, мун аз кхьэлъхьэ. Файл, тест, документацэ дар зэрых, дзэрихьэ.',
-          'Дзэрихьэ, мун аз кхьэлъхьэ. Сана, шъэны, дэдгъуэлэгъуэгъуэ дэ къуэдгъуэлэ.',
-        ],
+          'Дзэрихьэ, мун аз кхьэлъхьэ. Сана, шъэны, дэдгъуэлэгъуэгъуэ дэ къуэдгъуэлэ.'
+        ]
       },
       pirate: {
         headlines: [
@@ -3177,15 +3240,15 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
           'OpenAmer штурвал дэ, аррр',
           'Мун аз хьэлэ, капитан?',
           'Якорь дэ дзэхьэ, клавиатур дэ хьэлэ',
-          'Йо-хо! Булъяр хьэт',
+          'Йо-хо! Булъяр хьэт'
         ],
         bodies: [
           'Аз хьээр, аз функци, аз хьэу тест — ныгъэст, диффхьээр',
           'Чарт (код) кӀани — тӀетагъэст, пушка (тест) дзэгу, таза PR кӀани',
           'Хьат, план, хьат дӀажэгъэ, хьат хӀаза. Стек трейс кӀани — шогъэ тест хьэт',
           'Хьэу, X кӀани, хьэт. Бигъэ, татхьэ, коммит — кӀегъэлф дукхьэм',
-          'Аз хьээр, репо путь, аз саъа хьэу — докъ хьэт, код кӀани',
-        ],
+          'Аз хьээр, репо путь, аз саъа хьэу — докъ хьэт, код кӀани'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3193,15 +3256,15 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
           'Слушай! OpenAmer таэр хьэт',
           'Аз репода аз хьэ?',
           'Сцена таэр, курсор цӀегъэ',
-          'Дуй, зэ хьэлла',
+          'Дуй, зэ хьэлла'
         ],
         bodies: [
           'Аз хьээр, аз файл, аз хьэу тест дуй — зэ хьэлла, зэрыш татхьэ',
           'Назови код, который тебя терзает. Я прочитаю, исправлю и подам самый чистый патч.',
           'Покажи свой стек-трейс или свою мечту. Я пройду по файлам, запущу тесты и отчитаюсь самым простым языком.',
           'Опиши свою цель, добрый сэр или мадам. Твои ветки будут подстрижены, твои баги изгнаны из царства.',
-          'Достаточно одной строки намерения. Я читаю, правлю, коммичу — и оставляю твою историю незапятнанной.',
-        ],
+          'Достаточно одной строки намерения. Я читаю, правлю, коммичу — и оставляю твою историю незапятнанной.'
+        ]
       },
       surfer: {
         headlines: [
@@ -3209,15 +3272,15 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
           'Волны чистые, готов к коду',
           'Висю на десятке у промпта',
           'Готов помочь, бро',
-          'Прилив вверх, курсор мигает',
+          'Прилив вверх, курсор мигает'
         ],
         bodies: [
           'Кинь файл, баг, злой стек-трейс — я выдержу. Чистые диффы, зелёные тесты, без падений.',
           'Вставь путь к репозиторию или баг, который тебя гнетёт. Мы заплывём, починим, выплывем. Легко.',
           'Скажи мне вайб: фича, рефакторинг, хотфикс. Я запущу тесты, отправлю патч и останусь спокойным, братан.',
           'Большой баг? Маленькая опечатка? Полный рерайт? Просто укажи. Я занимаюсь кодом, а ты отдыхай с крутыми коммитами.',
-          'Назови задачу — и поехали. Я читаю, правлю, тестирую и оставляю коммит глаже утреннего патруля.',
-        ],
+          'Назови задачу — и поехали. Я читаю, правлю, тестирую и оставляю коммит глаже утреннего патруля.'
+        ]
       },
       teacher: {
         headlines: [
@@ -3225,15 +3288,15 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
           'Что будем учить сегодня?',
           'Готов провести тебя через это',
           'Задай мне вопрос',
-          'Начнём с основ',
+          'Начнём с основ'
         ],
         bodies: [
           'Спроси о любом файле, понятии или ошибке. Я объясню почему, а не только как исправить, и покажу пример.',
           'Вставь код для проверки, баг для отладки или понятие для разбора. Я проведу тебя шаг за шагом.',
           'Опиши проблему. Я разобью её на части, объясню каждую, и ты сможешь решить следующую сам.',
           'Мы вместе прочитаем код, найдём первопричину и построим модель в голове, которую сможешь использовать в следующий раз.',
-          'Назови тему или вставь фрагмент. Будут объяснения, схемы словами и вопросы для практики.',
-        ],
+          'Назови тему или вставь фрагмент. Будут объяснения, схемы словами и вопросы для практики.'
+        ]
       },
       technical: {
         headlines: [
@@ -3241,15 +3304,15 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
           'Агент цикл кӏегъу',
           'Гизар кӏегъу',
           'Stdin аҧсан',
-          'ГӏоӀашӏаш кӏегъу',
+          'ГӏоӀашӏаш кӏегъу'
         ],
         bodies: [
           'Репозиторийн некъыр, урӑн тест е стек-трейс билъхьэ. ГӏоӀашӏаш: fs, git, exec, search, patch, http.',
           'ГӏоӀашӏаш цӏажӏажӏа къигъэдзэнун пайда кӏегъу промпт ыцӏе. Кӏа файлын зэм, тест, git операци, веб аибашьта.',
           'Задание ыцӏе. Мун цуькӏ, гӏоӀашӏаш цӏажӏажӏа, нахьан хьэ. Лог алар кӏинхӏа; diff ыцӏе хьэкӏэ.',
           'Тасагъэл е структурӏашӏа команда ыцӏе. Типик: read -> plan -> patch -> test -> report.',
-          'filesystem, terminal, git, browser, search. Бзэсгъэл ыцӏе; diff а тест нахьан хьэкӏэ.',
-        ],
+          'filesystem, terminal, git, browser, search. Бзэсгъэл ыцӏе; diff а тест нахьан хьэкӏэ.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3257,16 +3320,16 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
           'openamer-san хьэл шъэс',
           '*чӏагӏэ кнопкӏэнийн звук*',
           'Хьэ, шуьэну гъэтгъэ!',
-          'Ду команда къыда тӀэкъу!',
+          'Ду команда къыда тӀэкъу!'
         ],
         bodies: [
           'БаггӀи файл пастала, йи йишв, патч, тест — дифф кӀехь маштахь лаппа тӀегӀу owo',
           'Задача мала, хьэтӀэ маштахь — эй цуьнагъуэну коммит ва, кӀод цӀегъэну рефакторинг ва, нюу~',
           'Ду хату тарил йикъисти хьу! Эй баг тафу, гъэтгъэ, тест нагъэст тетчу owo',
           'БаггӀи репо путь мала, дуэ — эй гъэтгъэну хьэну уьху uwu. Хьуьтту кӀод хьэгъэ, дуэ кӀод къыдгъэ~',
-          'Эй тест вуй, файл хуьтту, PR-ш вуй. Только да шъэры, уьху uwu',
-        ],
-      },
+          'Эй тест вуй, файл хуьтту, PR-ш вуй. Только да шъэры, уьху uwu'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3274,15 +3337,15 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
         'Ду шӏхьэм кӀан?',
         'OpenAmer кӀан хьэлъхьэ?',
         'ХьэтӀэ дӀагъэ?',
-        'Кӏэтӏэмэ дыкъигъуэл?',
+        'Кӏэтӏэмэ дыкъигъуэл?'
       ],
       bodies: [
         'Хьакъуэ, бранч, план, ерш сан мехьӀэмэ язъи. Репо еплъаю, кӏэтӏэмэ азӀащӏэмэ хьэщ.',
         'Код, вопрос, ерш сан урӀэмэ егъэлъыт. УсӀуны хьэщ даиридэ, дызгъэлъытха.',
         'Къэралыгъэ, дызэрыкъуэмэ, ерш сан планы язъи. Дыкъийгъэ дызгъэлъытха.',
         'МэтӀан, макӏ, файл егъэлъыт. Кӏэтӏэ еплъаю, кӏэтӏэмэ азӀащӏэмэ хьэщ.',
-        'Сан билъэмэ егъэлъыт. Дыкъийгъэ план ем дызгъэлъытха азӀащӏэмэ.',
-      ],
+        'Сан билъэмэ егъэлъыт. Дыкъийгъэ план ем дызгъэлъытха азӀащӏэмэ.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3290,15 +3353,15 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
         'ХӀун ган деза ${label} OpenAmer-на?',
         '${label} режим хъун.',
         'ХӀун тӀелаца деза ${label} OpenAmer-на?',
-        'Хьэ щыдэ епкъуэс?',
+        'Хьэ щыдэ епкъуэс?'
       ],
       bodies: [
         'Къэралыгъэ, файл, ерш сан мехьӀэмэ язъи. Сан хьэлъэмэ пайда егъэсэбжьы, репо еплъэмэ егъэлъыт.',
         'Контекст я сацийна дакъа схьадала. Со хьан хӀоттийначу амале нислур ву.',
         'Проблема, файл я идея дӀадахьийта. Со хьан хӀоттийначу амале тӀехьагӀур ву.',
         'ТӀедиллар хӀокху тӀе дӀататта. Со болх репозиторехь чӀагӀдина латтор ду.',
-        'Суна контекст схьадала, со ${label} режимехь жоп лур ву.',
-      ],
-    },
-  },
+        'Суна контекст схьадала, со ${label} режимехь жоп лур ву.'
+      ]
+    }
+  }
 })

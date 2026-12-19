@@ -13,7 +13,7 @@ export const sd = defineLocale({
       profiles: 'پروفائلز',
       session: 'سيشن',
       navigation: 'نيگريشن',
-      view: 'ڏس',
+      view: 'ڏس'
     },
     actions: {
       'keybinds.openPanel': 'ڪي بورڊ شارٽ ڪٽس کوليو',
@@ -92,7 +92,7 @@ export const sd = defineLocale({
       'composer.slash': 'سليش ڪمانڊ پيليٽ',
       'composer.help': 'جلدي مدد',
       'composer.history': 'پاپ ايور / تاريخ چڙهاو',
-      'composer.cancel': 'پاپ ايور بند ڪريو · چلائو منسوخ ڪريو',
+      'composer.cancel': 'پاپ ايور بند ڪريو · چلائو منسوخ ڪريو'
     },
     title: 'ڪي بورڊ شارٽ ڪٽس',
     search: 'شارٽ ڪٽ ڳوليو…',
@@ -101,7 +101,7 @@ export const sd = defineLocale({
     resetAll: 'سڀ ري سيٽ ڪريو',
     pressKey: 'ڪي دبائن…',
     subtitle: open => `شارٽڪٽ تي ڪلڪ ڪريو تاڪو اھو واپس بينڊ ٿو · ${open} اهو پينل واپس ڪيندو آهي.`,
-    conflictWith: label => `بينڊ آهي “${label}” سان`,
+    conflictWith: label => `بينڊ آهي “${label}” سان`
   },
   common: {
     apply: 'لاڳيو',
@@ -142,7 +142,7 @@ export const sd = defineLocale({
     update: 'اپڊيٽ ڪريو',
     on: 'آن',
     off: 'آف',
-    tryHint: term => `آزمائو “${term}”`,
+    tryHint: term => `آزمائو “${term}”`
   },
   fileMenu: {
     revealFinder: 'Finder ۾ ظاهر ڪريو',
@@ -157,7 +157,7 @@ export const sd = defineLocale({
     renameLabel: 'نئون نام',
     deleteTitle: name => `${name} مٽايو؟`,
     deleteBody: 'اهو ڪچري ۾ منتقل ڏيندو — توهان اهن کي ٿي واپس حاصل ڪري سگهو ٿا.',
-    pathCopied: 'مسار ڪاپي ٿي',
+    pathCopied: 'مسار ڪاپي ٿي'
   },
   starmap: {
     title: 'میموری گراف',
@@ -173,7 +173,8 @@ export const sd = defineLocale({
     emptyTitle: 'اڃا تائين ڪجهه به نه سيکيو',
     emptyDesc: 'جيئن OpenAmer توهان جي ڪم لاءِ مهر excellence ۽ ميموري تيار ڪندو، وڃي هتي ظاهر ٿيندو.',
     share: 'نقشو شئير ڪريو',
-    shareHint: 'هن نقشي کي شئير ڪرڻ لاءِ ڪوڊ ڪاپي ڪريو، يا لوڊ ڪرڻ لاءِ پيٽ ڪريو. اهو صرف ترتيب شامل آهي، توهان جي ميمورِ يا مهر متن شامل نه آهي.',
+    shareHint:
+      'هن نقشي کي شئير ڪرڻ لاءِ ڪوڊ ڪاپي ڪريو، يا لوڊ ڪرڻ لاءِ پيٽ ڪريو. اهو صرف ترتيب شامل آهي، توهان جي ميمورِ يا مهر متن شامل نه آهي.',
     shareTitle: 'نقشو درآو / برآمد ڪريو',
     sharePlaceholder: 'نقشي جو ڪوڊ پيٽ ڪريو…',
     copy: 'نقشي جو ڪوڊ ڪاپي ڪريو',
@@ -184,7 +185,7 @@ export const sd = defineLocale({
     importedBadge: 'درآمد ٿيل نقشو',
     resetToMine: 'پنهنجي نقشي واپس وڃو',
     subtitle: (nodes, clusters) => `${nodes} سڪل ${clusters} زمرن مان`,
-    importSuccess: nodes => `${nodes} ${nodes === 1 ? 'node' : 'nodes'} سان نقشو لوڊيو.`,
+    importSuccess: nodes => `${nodes} ${nodes === 1 ? 'node' : 'nodes'} سان نقشو لوڊيو.`
   },
   agents: {
     close: 'ايجنٽ بند ڪريو',
@@ -214,7 +215,7 @@ export const sd = defineLocale({
     ageDays: days => `${days}d پهرين`,
     durationSeconds: seconds => `${seconds}ث`,
     durationMinutes: (minutes, seconds) => `${minutes}م ${seconds}ث`,
-    tokens: value => `${value} ٽوڪن`,
+    tokens: value => `${value} ٽوڪن`
   },
   commandCenter: {
     close: 'ڪمانڊ سينٽر بند ڪريو',
@@ -250,7 +251,7 @@ export const sd = defineLocale({
       backgroundHint: 'توهان اھو بند ڪري سگهو ٿو — OpenAmer توهان کي مطلع ڪري چڪي جي وقت ڪم پوري ٿيندو.',
       slowProviderHint: 'اھو چند منٽ لئي سگھي ٿو',
       remix: 'ريمڪس',
-      remixConfirmTitle: 'اھو نظر ريمڪس ڪريو؟',
+      remixConfirmTitle: 'اھو نظر ريمڪس ڪريو؟'
     },
     installTheme: {
       title: 'ٿيم انسٽال ڪريو…',
@@ -262,7 +263,7 @@ export const sd = defineLocale({
       install: 'انسٽال ڪريو',
       installing: 'انسٽال ٿي رهيو آهي…',
       installed: 'انسٽال ٿي ويو',
-      installs: count => `${count} انسٽال`,
+      installs: count => `${count} انسٽال`
     },
     settingsFields: 'سيٽنگز فيلڊز',
     mcpServers: 'MCP سرورز',
@@ -271,49 +272,49 @@ export const sd = defineLocale({
       maintenance: 'مينٽيننس',
       sessions: 'سيشنز',
       system: 'نظام',
-      usage: 'استعمال',
+      usage: 'استعمال'
     },
     sectionDescriptions: {
       maintenance: 'ڊائگنوسٽڪس، بيٽ اپ، نگہبان ۽ ميموري ڊيٽا',
       sessions: 'سيشنز ڳوليو ۽ منظم ڪريو',
       system: 'اسٽيٽس، لاگز ۽ نظامي عمل',
-      usage: 'وقت سان ٽوڪن، قيمت ۽ سڪل سرگامي',
+      usage: 'وقت سان ٽوڪن، قيمت ۽ سڪل سرگامي'
     },
     nav: {
       newChat: {
         title: 'نئو سيشن',
-        detail: 'نئو سيشن شروع ڪريو',
+        detail: 'نئو سيشن شروع ڪريو'
       },
       settings: {
         title: 'سيٽنگز',
-        detail: 'OpenAmer ڊيسڪ ٽاپ ترتيب ڏيو',
+        detail: 'OpenAmer ڊيسڪ ٽاپ ترتيب ڏيو'
       },
       skills: {
         title: 'خاصيتون',
-        detail: 'سڪلز، اوزار ۽ MCP سرورز',
+        detail: 'سڪلز، اوزار ۽ MCP سرورز'
       },
       messaging: {
         title: 'پيغامن',
-        detail: 'Telegram، Slack، Discord ۽ ٻيون ترتيب ڏيو',
+        detail: 'Telegram، Slack، Discord ۽ ٻيون ترتيب ڏيو'
       },
       artifacts: {
         title: 'آرٽي فاڪٽس',
-        detail: 'ٺاهيل پيٺن ڏسو',
-      },
+        detail: 'ٺاهيل پيٺن ڏسو'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'سيشنز پينل',
-        detail: 'سيشنز ڳوليو، پن ۽ منظم ڪريو',
+        detail: 'سيشنز ڳوليو، پن ۽ منظم ڪريو'
       },
       system: {
         title: 'نظام پينل',
-        detail: 'گيٽ وي اسٽيٽس، لاگز، ريزارٽ/اپڊيٽ',
+        detail: 'گيٽ وي اسٽيٽس، لاگز، ريزارٽ/اپڊيٽ'
       },
       usage: {
         title: 'استعمال پينل',
-        detail: 'ٽوڪن، قيمت ۽ مهرارت سرگرمي',
-      },
+        detail: 'ٽوڪن، قيمت ۽ مهرارت سرگرمي'
+      }
     },
     logSearchPlaceholder: 'لاگ لائنز فلٽر ڪريو...',
     maintenance: {
@@ -358,7 +359,7 @@ export const sd = defineLocale({
       resetConfirm: target => `${target} کي حذف ڪريو؟ اھو واپس نه آئي سگھي.`,
       resetDone: files => `${files} حذف ڪيو ويو.`,
       actionStarted: name => `${name} شروع ٿيو — لاگ فالو ڪيو ويو...`,
-      actionFailed: name => `${name} شروع نه ٿيو سڪيو`,
+      actionFailed: name => `${name} شروع نه ٿيو سڪيو`
     },
     providerNavigate: 'سنڀيو',
     providerSessions: 'سيشنز',
@@ -419,13 +420,13 @@ export const sd = defineLocale({
       generatedTag: 'جنريٽ ٿي',
       adoptFailed: 'هو پيٽ اپنائ نه سگهو.',
       toggleFailed: 'پيٽ کي ٽاگل نه ڪري سگهو.',
-      noneAvailable: 'ڪو پيٽس دستياب نه — ئيٿي کان هڪ ڪٽي انٽال ڪريو.',
+      noneAvailable: 'ڪو پيٽس دستياب نه — ئيٿي کان هڪ ڪٽي انٽال ڪريو.'
     },
     openamerActiveSessions: (version, count) => `OpenAmer ${version} · فعال سيشن ${count}`,
     days: count => `${count}ڏ`,
     actualCost: cost => `حقيقي ${cost}`,
     noUsage: period => `پچھيل ${period} ڏينهن ۾ ڪو استعمال نه.`,
-    actions: count => `${count} اقدام`,
+    actions: count => `${count} اقدام`
   },
   messaging: {
     search: 'پيغام رسائي لاءِ ڳوليو...',
@@ -440,7 +441,7 @@ export const sd = defineLocale({
       not_configured: 'ترتيب لازم آهي',
       pending_restart: 'ٻيهر ٿورو لازم آهي',
       retrying: 'ٻيهر ڪوشش ڪري رهيا آهن',
-      startup_failed: 'شروعات ناڪام رهي',
+      startup_failed: 'شروعات ناڪام رهي'
     },
     unknown: 'نامعلوم',
     hintPendingRestart: 'هي بدل لاگو ڪرڻ لاءِ اسٽيٽس بار مان سنڌر کي ٻيهر ٿورو.',
@@ -467,124 +468,124 @@ export const sd = defineLocale({
       TELEGRAM_BOT_TOKEN: {
         label: 'بوٽ ٽوڪن',
         help: '@BotFather سان بوٽ ٺاهيو، پوءِ ٽوڪن پیسٽ ڪريو.',
-        placeholder: 'Telegram بوٽ ٽوڪن پیسٽ ڪريو',
+        placeholder: 'Telegram بوٽ ٽوڪن پیسٽ ڪريو'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'اجازت ٿيل Telegram صارف IDs',
-        help: 'ڀيٰ. @userinfobot مان ڪاما سان جڏيل نمبري IDs. انWithout ڪريو ڪوبه به توهان جي بوٽ کي DM ڪري سگهي ٿا.',
+        help: 'ڀيٰ. @userinfobot مان ڪاما سان جڏيل نمبري IDs. انWithout ڪريو ڪوبه به توهان جي بوٽ کي DM ڪري سگهي ٿا.'
       },
       TELEGRAM_PROXY: {
         label: 'پروڪسي URL',
-        help: 'صرف ان نٽورڪس تي ضرورت آهي جن ۾ Telegram بلاڪ آهي.',
+        help: 'صرف ان نٽورڪس تي ضرورت آهي جن ۾ Telegram بلاڪ آهي.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'بوٽ ٽوڪن',
-        help: 'Discord ڊولپر پورٽل ۾ اپليڪيشن ٺاهيو، بوٽ شامل ڪريو، پوءِ ٽوڪن پیسٽ ڪريو.',
+        help: 'Discord ڊولپر پورٽل ۾ اپليڪيشن ٺاهيو، بوٽ شامل ڪريو، پوءِ ٽوڪن پیسٽ ڪريو.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'اجازت ٿيل Discord صارف IDs',
-        help: 'ڀيٰ. ڪاما سان جڏيل Discord صارف IDs.',
+        help: 'ڀيٰ. ڪاما سان جڏيل Discord صارف IDs.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'جواب جي اسلوب',
-        help: 'پهرين، تمام، يا بند.',
+        help: 'پهرين، تمام، يا بند.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'تمام Discord صارفين کي اجازت ڏيو',
-        help: 'تنهي ترقي لاءِ. جيڪر سچو، تو ڪوڇي شخص بغير الوليسٽ جي بوٽ کي DM ڪري سگھي ٿو.',
+        help: 'تنهي ترقي لاءِ. جيڪر سچو، تو ڪوڇي شخص بغير الوليسٽ جي بوٽ کي DM ڪري سگھي ٿو.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'گهر جي چينل آئي ڊي',
-        help: 'چينل جithe بوٽ نشيط پيغام ويندڻي ٿو (cron آؤٽ پٽ، يادڏاني).',
+        help: 'چينل جithe بوٽ نشيط پيغام ويندڻي ٿو (cron آؤٽ پٽ، يادڏاني).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'گهر جي چينل جو نالو',
-        help: 'Ngaran tampilan pikeun saluran utama dina log jeung kaluaran status.',
+        help: 'Ngaran tampilan pikeun saluran utama dina log jeung kaluaran status.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Idinan sadaya pamaké iMessage',
-        help: 'Lamun diaktipkeun, liwati daptar idin BlueBubbles.',
+        help: 'Lamun diaktipkeun, liwati daptar idin BlueBubbles.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Idinan sadaya pamaké Mattermost',
+        label: 'Idinan sadaya pamaké Mattermost'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Saluran utama',
+        label: 'Saluran utama'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Idinan sadaya pamaké QQ',
+        label: 'Idinan sadaya pamaké QQ'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'Saluran utama QQ',
-        help: 'Saluran atawa grup standar pikeun pangiriman cron.',
+        help: 'Saluran atawa grup standar pikeun pangiriman cron.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'Ngaran saluran utama QQ',
+        label: 'Ngaran saluran utama QQ'
       },
       SLACK_BOT_TOKEN: {
         label: 'Token bot Slack',
         help: 'Anggo token bot ti OAuth & Permissions saatos masang aplikasi Slack anjeun.',
-        placeholder: 'Tempel token bot Slack',
+        placeholder: 'Tempel token bot Slack'
       },
       SLACK_APP_TOKEN: {
         label: 'Token aplikasi Slack',
         help: 'Anggo token tingkat aplikasi anu diperyogikeun pikeun Socket Mode.',
-        placeholder: 'Tempel token aplikasi Slack',
+        placeholder: 'Tempel token aplikasi Slack'
       },
       SLACK_ALLOWED_USERS: {
         label: 'ID pamaké Slack anu diidinan',
-        help: 'Disarankeun. ID pamaké Slack dipisah ku koma.',
+        help: 'Disarankeun. ID pamaké Slack dipisah ku koma.'
       },
       MATTERMOST_URL: {
         label: 'URL server',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Token bot',
+        label: 'Token bot'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'ID pamaké anu diidinan',
-        help: 'Disarankeun. ID pamaké Mattermost dipisah ku koma.',
+        help: 'Disarankeun. ID pamaké Mattermost dipisah ku koma.'
       },
       MATRIX_HOMESERVER: {
         label: 'URL homeserver',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Token aksés',
+        label: 'Token aksés'
       },
       MATRIX_USER_ID: {
         label: 'ID pamaké bot',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'ID pamaké Matrix anu diidinan',
-        help: 'Disarankeun. ID pamaké dipisah ku koma dina format @user:server.',
+        help: 'Disarankeun. ID pamaké dipisah ku koma dina format @user:server.'
       },
       SIGNAL_HTTP_URL: {
         label: 'URL bridge Signal',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'URL bridge REST signal-cli anu jalan.',
+        help: 'URL bridge REST signal-cli anu jalan.'
       },
       SIGNAL_ACCOUNT: {
         label: 'Nomer telepon',
-        help: 'Nomer anu didaptarkeun dina bridge signal-cli anjeun.',
+        help: 'Nomer anu didaptarkeun dina bridge signal-cli anjeun.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Pamaké Signal anu diidinan',
-        help: 'Disarankeun. Identifier Signal dipisah ku koma.',
+        help: 'Disarankeun. Identifier Signal dipisah ku koma.'
       },
       WHATSAPP_ENABLED: {
         label: 'Aktipkeun bridge WhatsApp',
-        help: 'Diatur otomatis ku toggle di handap. Ulah dirobah iwal anjeun terang anjeun peryogi.',
+        help: 'Diatur otomatis ku toggle di handap. Ulah dirobah iwal anjeun terang anjeun peryogi.'
       },
       WHATSAPP_MODE: {
-        label: 'Mode bridge',
+        label: 'Mode bridge'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Pamaké WhatsApp anu diidinan',
-        help: 'پيشنھاد. ڪاما سان جدا ڪيل فون نمبر يا WhatsApp آئٽي.',
-      },
+        help: 'پيشنھاد. ڪاما سان جدا ڪيل فون نمبر يا WhatsApp آئٽي.'
+      }
     },
     advanced: count => `پيشرفتا (${count})`,
     clearField: key => `${key} کي صاف ڪريو`,
@@ -598,8 +599,7 @@ export const sd = defineLocale({
     failedUpdate: name => `${name} کي اپڊيٽ ڪرڻ ۾ ناکام`,
     failedSave: name => `${name} کي محفوظ ڪرڻ ۾ ناکام`,
     failedClear: key => `${key} کي صاف ڪرڻ ۾ ناکام`,
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   profiles: {
     soulSaved: '`SOUL.md` محفوظ ڪيو ويو',
@@ -677,7 +677,7 @@ export const sd = defineLocale({
     created: 'پروفائل ٺاهي وئي',
     renamed: 'پروفائل جو نالو تبديل ٿيو',
     deleted: 'پروفائل حذف ٿي وئي',
-    setupCopied: 'سيٽ اپ حڪم نقل ڪيو ويو',
+    setupCopied: 'سيٽ اپ حڪم نقل ڪيو ويو'
   },
   cron: {
     close: 'ڪرون بند ڪريو',
@@ -691,14 +691,14 @@ export const sd = defineLocale({
       paused: 'ٽيوقف',
       disabled: 'غیر فعال',
       error: 'خ_SYNC',
-      completed: 'مڪمل',
+      completed: 'مڪمل'
     },
     deliveryLabels: {
       local: 'هي ڊيسڪ ٽاپ',
       telegram: 'Telegram',
       discord: 'Discord',
       slack: 'Slack',
-      email: 'ايميل',
+      email: 'ايميل'
     },
     scheduleLabels: {
       daily: 'روزانه',
@@ -707,7 +707,7 @@ export const sd = defineLocale({
       monthly: 'مهلاتي',
       hourly: 'گهريٽي',
       'every-15-minutes': 'هر 15 منٽ',
-      custom: 'ناختي',
+      custom: 'ناختي'
     },
     scheduleHints: {
       daily: 'هر روز صبح 9:00',
@@ -716,7 +716,7 @@ export const sd = defineLocale({
       monthly: 'هر مهين جي پهلي ڏينهن صبح 9:00',
       hourly: 'هر گهريٽ جي شروعات ۾',
       'every-15-minutes': 'هر 15 منٽ',
-      custom: 'ڪرون نحو يا قدرتي ٻولي',
+      custom: 'ڪرون نحو يا قدرتي ٻولي'
     },
     days: {
       '0': 'اتوار',
@@ -726,7 +726,7 @@ export const sd = defineLocale({
       '4': 'جمعرات',
       '5': 'جمعو',
       '6': 'ڇنڇر',
-      '7': 'آچر',
+      '7': 'آچر'
     },
     count: count => `${count} ${count === 1 ? 'job' : 'jobs'}`,
     dayFallback: value => `ڏينهن ${value}`,
@@ -737,7 +737,8 @@ export const sd = defineLocale({
     topOfHour: 'هر گھنٽ جي شروعات تي',
     everyHourAt: minute => `هر گھنٽ :${minute} تي`,
     newCron: 'نئون ڪرون',
-    emptyDescNew: 'پرامپٽ کي ڪرون اظهار تي هلائڻ لاءِ شيڊول ڪريو. OpenAmer ان کي هلائيندو ۽ نتيجا توهان جي چونڊيل منزل تي پهچائيندو.',
+    emptyDescNew:
+      'پرامپٽ کي ڪرون اظهار تي هلائڻ لاءِ شيڊول ڪريو. OpenAmer ان کي هلائيندو ۽ نتيجا توهان جي چونڊيل منزل تي پهچائيندو.',
     emptyDescSearch: 'هڪ وسيع سرچ سوال آزمائي ڏسو.',
     emptyTitleNew: 'اڃا تائين ڪو شيڊول ٿيل ڪم ناهي',
     emptyTitleSearch: 'ڪو مطابقت ناهي',
@@ -796,7 +797,7 @@ export const sd = defineLocale({
     createAction: 'ڪرون ٺاھيو',
     tabs: {
       jobs: 'ڪم',
-      blueprints: 'بلُوپرنٽس',
+      blueprints: 'بلُوپرنٽس'
     },
     blueprints: {
       tab: 'بلُوپرنٽس',
@@ -810,8 +811,8 @@ export const sd = defineLocale({
       loading: 'بلُوپرنٽس لوڊ ڪري رهيو آهي...',
       failedLoad: 'بلُوپرنٽس لوڊ ڪرڻ ۾ ناڪام',
       emptyTitle: 'ڪوبه بلُوپرنٽ موجود ناهي',
-      emptyDesc: 'هن بیک اينڊ تي ڪو خودڪار بلُوپرنٽ موجود ناهي.',
-    },
+      emptyDesc: 'هن بیک اينڊ تي ڪو خودڪار بلُوپرنٽ موجود ناهي.'
+    }
   },
   artifacts: {
     refreshing: 'آرٽي فاڪٽس تازه ڪرڻ',
@@ -845,14 +846,14 @@ export const sd = defineLocale({
     search: 'آرٽيفيڪٽ ڳوليو...',
     refresh: 'آرٽيفيڪٽ تازو ڪريو',
     rangeOf: (start, end, total) => `${start}-${end}، مجموعي ${total}`,
-    goToPage: (itemLabel, page) => `جاءِ ${itemLabel} صفحو ${page}`,
+    goToPage: (itemLabel, page) => `جاءِ ${itemLabel} صفحو ${page}`
   },
   sidebar: {
     nav: {
       'new-session': 'نئون سيشن',
       skills: 'صلاحيتون',
       messaging: 'پيغام رساني',
-      artifacts: 'آرٽي فاڪٽس',
+      artifacts: 'آرٽي فاڪٽس'
     },
     searchAria: 'سيشنز ڀوليو',
     searchPlaceholder: 'سيشنز ڀوليو…',
@@ -884,7 +885,7 @@ export const sd = defineLocale({
       namePlaceholder: 'مثال طور Skunkworks',
       foldersLabel: 'فولڊرز',
       ideaLabel: 'خيال',
-      ideaPlaceholder: "هي پروجيڪٽ ڇا بابت آهي؟ (IDEA.md ۾ محفوظ ٿيل)",
+      ideaPlaceholder: 'هي پروجيڪٽ ڇا بابت آهي؟ (IDEA.md ۾ محفوظ ٿيل)',
       ideaGenerate: 'خيال پيدا ڪريو',
       ideaGenerating: 'پيدا ڪري رهيو آهي…',
       ideaShuffle: 'ٽيمپليٽس کي شفل ڪريو',
@@ -904,7 +905,8 @@ export const sd = defineLocale({
       copyPath: 'راستو نقل ڪريو',
       removeFromSidebar: 'سائڊبار مان لڪايو',
       createFailed: 'پروجيڪٽ ٺاهي نه سگهيو',
-      staleBackend: 'پروجيڪٽس ٺاهڻ لاءِ OpenAmer بیک اينڊ اپڊيٽ ڪريو — توهان جو بیک اينڊ هن ڊيسڪ ٽاپ ايپ کان پراڻو آهي (Settings → Updates → Backend).',
+      staleBackend:
+        'پروجيڪٽس ٺاهڻ لاءِ OpenAmer بیک اينڊ اپڊيٽ ڪريو — توهان جو بیک اينڊ هن ڊيسڪ ٽاپ ايپ کان پراڻو آهي (Settings → Updates → Backend).',
       deleteConfirm: 'اهو محفوظ ٿيل پروجيڪٽ OpenAmer مان هٽائي ٿو. فائلون، گٽ رپو، ۽ ورڪٽرس غير متاثر رهندا.',
       startWork: 'نئون ورڪٽري',
       newWorktreeTitle: 'نئون ورڪٽري',
@@ -926,13 +928,15 @@ export const sd = defineLocale({
       noBranches: 'برانچز نه مليا',
       removeWorktree: 'ورڪٽري هٽايو',
       removeWorktreeFailed: 'ورڪٽري هٽائي نه سگهيو (غير ڪميٽ ٿيل تبديليون؟)',
-      removeWorktreeConfirm: 'گٽ مان هٽايو (ورڪٽري ڊائريڪٽري حذف ڪري ٿو؛ برانچ برقرار رهندي)، يا صرف لائين سائیڊبار مان لڪايو ۽ ورڪٽري ڊسڪ تي رکو.',
-      removeWorktreeDirty: 'هن ورڪٽري ۾ غير ڪميٽ ٿيل تبديليون آهن. ان کي فورس-هٽايو (انهن تبديليون رهايو)، يا صرف لائين لڪايو ۽ ڊسڪ تي رکو.',
+      removeWorktreeConfirm:
+        'گٽ مان هٽايو (ورڪٽري ڊائريڪٽري حذف ڪري ٿو؛ برانچ برقرار رهندي)، يا صرف لائين سائیڊبار مان لڪايو ۽ ورڪٽري ڊسڪ تي رکو.',
+      removeWorktreeDirty:
+        'هن ورڪٽري ۾ غير ڪميٽ ٿيل تبديليون آهن. ان کي فورس-هٽايو (انهن تبديليون رهايو)، يا صرف لائين لڪايو ۽ ڊسڪ تي رکو.',
       forceRemove: 'فورس هٽايو',
       enter: label => `کوليو ${label}`,
       reorder: label => `ترتيب بدليو ${label}`,
       toggle: label => `${label} سيشن ٽوگل ڪريو`,
-      back: 'سڀ پروجيڪٽ',
+      back: 'سڀ پروجيڪٽ'
     },
     newSessionIn: label => `${label} ۾ نئون سيشن`,
     showMoreIn: (count, label) => `${count} وڌيڪ ${label} ۾ ڏيکار`,
@@ -970,19 +974,20 @@ export const sd = defineLocale({
       ageNow: 'هاڻي',
       ageDay: 'ڏينهن',
       ageHour: 'ڪلاڪ',
-      ageMin: 'منٽ',
+      ageMin: 'منٽ'
     },
     dateDivider: {
       today: 'اڄ جي شروعات ۾',
       yesterday: 'ڪالهه',
       thisWeek: 'هن هفتي جي شروعات ۾',
       lastWeek: 'گذريل هفتو',
-      thisMonth: 'هن مهيني جي شروعات ۾',
-    },
+      thisMonth: 'هن مهيني جي شروعات ۾'
+    }
   },
   composer: {
     queueStuckTitle: 'ٽيور ٿيل پيغام نه وي پهچو',
-    queueStuckBody: 'هڪ ٽيور ٿيل پيغام ٻيهر ڏيکارڻ کان پهچو نه وي پهچو. اهاStill queue ۾ آهي — ٻيهر ڏيکارڻ جي ڪوشش ڪريو.',
+    queueStuckBody:
+      'هڪ ٽيور ٿيل پيغام ٻيهر ڏيکارڻ کان پهچو نه وي پهچو. اهاStill queue ۾ آهي — ٻيهر ڏيکارڻ جي ڪوشش ڪريو.',
     previewUnavailable: 'Preview دستياب نه آهي',
     dictating: 'Dictation ٿي رهيو آهي',
     preparingAudio: 'آڊيو تيار ٿي رهيو آهي',
@@ -1006,18 +1011,18 @@ export const sd = defineLocale({
       codeReview: {
         label: 'ڪوڊ review',
         description: 'موجوده تبديلين کي regressions، ڇاپيل edge cases ۽ miss ٿيل tests لاءِ audit ڪريو.',
-        text: 'اهو bugs، regressions ۽ miss ٿيل tests لاءِ review ڪريو.',
+        text: 'اهو bugs، regressions ۽ miss ٿيل tests لاءِ review ڪريو.'
       },
       implementationPlan: {
         description: 'ڪوڊ ٿيڏ کان په� اپنايو رٿيو ٺاهي جيڪي diff focused رهجي.',
         text: 'ڪوڊ بدلن کان په� مختصر implementation plan ٺاهيو.',
-        label: 'نفاذ جو منصوبو',
+        label: 'نفاذ جو منصوبو'
       },
       explainThis: {
         label: 'هي توضيح ڪريو',
         description: 'چونڊيل ڪوڊ ڪيئن ڪم ڪري اهو سمجهيو ۽ اهم فائلن طرف ڊirected ڪريو.',
-        text: 'هي ڪيئن ڪم ڪري اهو سمجهيو ۽ اهم فائلن طرف ڊirected ڪريو.',
-      },
+        text: 'هي ڪيئن ڪم ڪري اهو سمجهيو ۽ اهم فائلن طرف ڊirected ڪريو.'
+      }
     },
     transcribingDictation: 'ڊڪٽيشن لکيو پيو وڃي',
     voiceDictation: 'آوازي ڊڪٽيشن',
@@ -1036,7 +1041,7 @@ export const sd = defineLocale({
       '/resume': 'اڳوڻو سيشن جاري ڪريو',
       '/details': 'ٽرانسڪرپٽ تفصيل جي سطح ڪنٽرول ڪريو',
       '/copy': 'چونڊ يا آخري اسسٽنٽ پيغام ڪاپي ڪريو',
-      '/quit': 'openamer مان ٻاهر نڪرو',
+      '/quit': 'openamer مان ٻاهر نڪرو'
     },
     hotkeyDescs: {
       'composer.mention': 'فائلون، فولڊر، urls، git جو حوالو ڏيو',
@@ -1046,7 +1051,7 @@ export const sd = defineLocale({
       'composer.sendQueued': 'اڳيون قطار ۾ رکيل ٽرن موڪليو',
       'keybinds.openPanel': 'سڀ ڪي بورڊ شارٽ ڪٽ',
       'composer.cancel': 'پاپ اوور بند ڪريو · رن منسوخ ڪريو',
-      'composer.history': 'پاپ اوور / تاريخچي کي چڪر ڏيو',
+      'composer.history': 'پاپ اوور / تاريخچي کي چڪر ڏيو'
     },
     attachUrlTitle: 'URL منسلڪ ڪريو',
     attachUrlDesc: 'OpenAmer صفحو آڻيندو ۽ ان کي هن ٽرن جي حوالي طور شامل ڪندو.',
@@ -1071,20 +1076,20 @@ export const sd = defineLocale({
     newSessionPlaceholders: [
       'اسان ڇا ٺاهي رهيا آهيون؟',
       'OpenAmer کي ڪم ڏيو',
-      "توهان جو ذهن ڇا آهي؟",
+      'توهان جو ذهن ڇا آهي؟',
       'توهان جي ضرورت بيان ڪريو',
       'اسان ڇا حل ڪرڻ گهرون؟',
       'ڪو به پڇو',
-      'هڪ هدف سان شروع ڪريو',
+      'هڪ هدف سان شروع ڪريو'
     ],
     followUpPlaceholders: [
       'پوءِ پيغام موڪليو',
       'وڌيڪ حوالو شامل ڪريو',
       'درخواست کي بهتر ڪريو',
-      "اڳيون ڇا آهي؟",
+      'اڳيون ڇا آهي؟',
       'اهو جاري رکو',
       'ان کي وڌيڪ اڳتي وڌايو',
-      'تبديل ڪريو يا جاري رکو',
+      'تبديل ڪريو يا جاري رکو'
     ],
     startVoice: 'صوتي گفتگو شروع ڪريو',
     queueMessage: 'ميسيج قطار ۾ رکو',
@@ -1111,7 +1116,7 @@ export const sd = defineLocale({
     removeAttachment: label => `هٽايو ${label}`,
     url: 'URL…',
     promptSnippets: 'پروپٽ ٽڪڙا…',
-    snippetsTitle: 'پروپٽ ٽڪڙا',
+    snippetsTitle: 'پروپٽ ٽڪڙا'
   },
   statusStack: {
     stop: 'روڪو',
@@ -1153,19 +1158,20 @@ export const sd = defineLocale({
       openPr: 'PR کوليو',
       ghMissing: 'PR کولڻ لاءِ گِٽ هَب CLI (gh) انسٽال ڪريو ۽ سائن اِن ڪريو',
       agentShip: 'OpenAmer کي PR کولڻ لاءِ چئو',
-      agentShipPrompt: 'موجوده تبديلين جو جائزو وٺو، انهن کي واضح ڪنوينشنل ڪمِٽ پيغام سان ڪمِٽ ڪريو، برانچ پش ڪريو، ۽ پُل رڪوئسٽ کوليو.',
+      agentShipPrompt:
+        'موجوده تبديلين جو جائزو وٺو، انهن کي واضح ڪنوينشنل ڪمِٽ پيغام سان ڪمِٽ ڪريو، برانچ پش ڪريو، ۽ پُل رڪوئسٽ کوليو.',
       newBranch: 'نئين برانچ',
       branchOffFrom: base => `${base} کان نئين برانچ`,
       switchTo: branch => `${branch} ڏانهن مٽايو`,
       switchFailed: branch => `${branch} ڏانهن مٽائي نه سگهيو`,
-      worktrees: 'ورڪ ٽريز',
+      worktrees: 'ورڪ ٽريز'
     },
     agents: 'ايجنٽ',
     background: count => `${count} پس منظر`,
     subagents: count => `${count} ذيلي ايجنٽ${count === 1 ? '' : 's'}`,
     todos: (done, total) => `ٽاسڪ ${done}/${total}`,
     running: 'چلندڙ',
-    exit: code => `نڪرڻ ${code}`,
+    exit: code => `نڪرڻ ${code}`
   },
   modelPicker: {
     loadFailed: 'ماڊلز لوڊ نه ٿو سگهي',
@@ -1181,13 +1187,13 @@ export const sd = defineLocale({
     unknown: '(اڻڄاتل)',
     search: 'فراهم ڪندڙ ۽ ماڊل فلٽر ڪريو...',
     noModels: 'ڪوبه ماڊل نه مليو.',
-    addProvider: 'فراهم ڪندڙ شامل ڪريو',
+    addProvider: 'فراهم ڪندڙ شامل ڪريو'
   },
   modelVisibility: {
     title: 'ماڊلز',
     search: 'ماڊلز ڳوليو',
     noAuthenticatedProviders: 'ڪو به تصديق شدہ پروائیڊر ناهي.',
-    addProvider: 'پروائیڊر شامل ڪريو…',
+    addProvider: 'پروائیڊر شامل ڪريو…'
   },
   shell: {
     windowControls: 'ونڊو ڪنٽرولز',
@@ -1198,7 +1204,7 @@ export const sd = defineLocale({
       noModels: 'ڪو به ماڊل ناهي مليو',
       editModels: 'ماڊلز ایڊٽ ڪريو…',
       refreshModels: 'ماڊلز ٻيڊش ڪريو',
-      fast: 'speedy',
+      fast: 'speedy'
     },
     modelOptions: {
       noOptions: 'هن ماڊل لاءِ ڪو به آپشن ناهي',
@@ -1214,7 +1220,7 @@ export const sd = defineLocale({
       max: 'MAX',
       ultra: 'ULTRA',
       updateFailed: 'ماڊل آپشن اپڊيٽ ناڪام',
-      fastFailed: 'speedy موڊ اپڊيٽ ناڪام',
+      fastFailed: 'speedy موڊ اپڊيٽ ناڪام'
     },
     gatewayMenu: {
       gateway: 'گيٽ وے',
@@ -1229,7 +1235,7 @@ export const sd = defineLocale({
       recentActivity: 'تازيون سرگرمون',
       viewAllLogs: 'سڀ لاگ ڏيکو →',
       messagingPlatforms: 'پيغام رسائي پليٽفارم',
-      connection: label => `ڪنيڪشن: ${label}`,
+      connection: label => `ڪنيڪشن: ${label}`
     },
     approvalMode: {
       title: 'منظوري جو موڊ',
@@ -1239,7 +1245,7 @@ export const sd = defineLocale({
       smartDescription: 'اڳالن جو خودकार طور تي جائزو ٿيڪر ضرورت کيڀي پوڇيو',
       off: 'بند',
       offDescription: 'منظوري جي پوڇ کان بي کلائي هلائو',
-      ariaLabel: mode => `منظوري موڊ: ${mode}`,
+      ariaLabel: mode => `منظوري موڊ: ${mode}`
     },
     statusbar: {
       unknown: 'اڻاڻيو',
@@ -1279,19 +1285,21 @@ export const sd = defineLocale({
           subagent_definitions: 'سب ايجنٽ تعريفات',
           system_prompt: 'سسٽم پرامپٽ',
           tool_definitions: 'ٽول تعريفات',
-          mcp: 'MCP',
+          mcp: 'MCP'
         },
         empty: 'اڃا تائين ڪانٽيڪٽ جو ڊيٽا ناهي',
         loading: 'ڪانٽيڪٽ جو تفصيل لوڊ ٿي رهيا آهن…',
         title: 'ڪانٽيڪٽ جو استعمال',
         percentFull: percent => `${percent}% ڀريل`,
-        tokenSummary: (used, max) => `${used} / ${max} ٽوڪن`,
+        tokenSummary: (used, max) => `${used} / ${max} ٽوڪن`
       },
       openContextUsage: 'ڪانٽيڪٽ جو استعمال تفصيل کي کولڻ',
       session: 'سيشن',
       runtimeSessionElapsed: 'رن ٽائم سيشن گذشت',
-      yoloOn: 'YOLO آن — خطرناڪ ڪمانڊز خودکار طور تي منظور ٿي رهيا آهن. بند ڪرڻ لاءِ ڪلڪ ڪريو. Shift+click ان کي سراسري طور تي بدلڻو ڪري ٿو.',
-      yoloOff: 'YOLO بند — خطرناڪ ڪمانڊز خودکار طور تي منظور ڪرڻ لاءِ ڪلڪ ڪريو. Shift+click ان کي سراسري طور تي بدلڻو ڪري ٿو.',
+      yoloOn:
+        'YOLO آن — خطرناڪ ڪمانڊز خودکار طور تي منظور ٿي رهيا آهن. بند ڪرڻ لاءِ ڪلڪ ڪريو. Shift+click ان کي سراسري طور تي بدلڻو ڪري ٿو.',
+      yoloOff:
+        'YOLO بند — خطرناڪ ڪمانڊز خودکار طور تي منظور ڪرڻ لاءِ ڪلڪ ڪريو. Shift+click ان کي سراسري طور تي بدلڻو ڪري ٿو.',
       modelNone: 'ڪجهه ناهي',
       noModel: 'ڪوئي ماڊل ناهي',
       switchModel: 'ماڊل تبديل ڪريو',
@@ -1314,8 +1322,8 @@ export const sd = defineLocale({
       failed: count => `${count} ناڪام`,
       running: count => `${count} هلندڙ`,
       modelTitle: (provider, model) => `ماڊل · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
-    },
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
+    }
   },
   rightSidebar: {
     emptyTitle: 'خالي',
@@ -1351,7 +1359,7 @@ export const sd = defineLocale({
     unreadableTitle: 'پڙهه نه ٿي سگهي',
     folderTip: cwd => `${cwd} — فولڊر مٽائڻ لاءِ ڪلڪ ڪريو`,
     couldNotPreview: path => `${path} جو پيش منظر نه ٿي سگهيو`,
-    unreadableBody: error => `هي فولڊر پڙهي نه ٿي سگهيو (${error}).`,
+    unreadableBody: error => `هي فولڊر پڙهي نه ٿي سگهيو (${error}).`
   },
   preview: {
     tab: 'پيش نظريو',
@@ -1380,7 +1388,8 @@ export const sd = defineLocale({
     editing: 'سنوار ٿي رهي آهي',
     unsavedChanges: 'غير محفوظ تغييرات',
     diskChangedTitle: 'فائل ڊسڪ تي تبديل ٿي آهي',
-    diskChangedBody: 'هي فائل توهان جي کولڻ کان پوءِ تبديل ٿي چڪي آهي. ان کي پنهنجي نسخي سان مٿان لکو، يا پنهنجون ترميمون رد ڪري ٻيهر لوڊ ڪريو؟',
+    diskChangedBody:
+      'هي فائل توهان جي کولڻ کان پوءِ تبديل ٿي چڪي آهي. ان کي پنهنجي نسخي سان مٿان لکو، يا پنهنجون ترميمون رد ڪري ٻيهر لوڊ ڪريو؟',
     overwrite: 'اڳو تيار ڪريو',
     discardReload: 'ڇڙي ڪريلا ٻيهر لوڊ ڪريو',
     console: {
@@ -1401,7 +1410,7 @@ export const sd = defineLocale({
       sentTitle: 'چيٽ ڏهرل',
       messages: count => `${count} ڪنسول پيغام`,
       selected: count => `${count} چونڊيو ويو`,
-      sentMessage: count => `${count} لاگ اندراج${count === 1 ? 'y' : 'ies'} ڪمپوزر ۾ شامل ڪيو ويو`,
+      sentMessage: count => `${count} لاگ اندراج${count === 1 ? 'y' : 'ies'} ڪمپوزر ۾ شامل ڪيو ويو`
     },
     web: {
       appFailedToBoot: 'پري ويو شروع ٿيڻ جي ناڪامي',
@@ -1422,9 +1431,11 @@ export const sd = defineLocale({
       reloadingNow: 'پري ويو هاڻي ٻيهر لوڊ ٿي رهيو آهي.',
       restartFailedTitle: 'پري ويو ٻيهر شروع ٿيڻ جي ناڪامي',
       restartFailedMessage: 'OpenAmer سرور ٻيهر شروع نه ڪري سگهيو.',
-      stillWorking: 'OpenAmer اڃا تائين کم ڪري رهيو آهي، پر ٻيهر شروع ٿيڻ جو نتيجو هنوز نه مليو آهي. سرور ڪمانڊ اڳواڻي چلڻ جي امکان آهي.',
+      stillWorking:
+        'OpenAmer اڃا تائين کم ڪري رهيو آهي، پر ٻيهر شروع ٿيڻ جو نتيجو هنوز نه مليو آهي. سرور ڪمانڊ اڳواڻي چلڻ جي امکان آهي.',
       workspaceReloading: 'ورڪ اسپيس بدلج، پري ويو ٻيهر لوڊ ٿي رهيو آهي',
-      moduleMimeDescription: 'ماڊيول اسڪرپٽس غلط MIME ٽائپ سان فراهم ڪي رهيا آهن. هي عام طور پر ماني ڊي سرور جي بجاءِ اسٽيٽڪ فائل سرور په Vite/React اپ ڏي رهيو آهي.',
+      moduleMimeDescription:
+        'ماڊيول اسڪرپٽس غلط MIME ٽائپ سان فراهم ڪي رهيا آهن. هي عام طور پر ماني ڊي سرور جي بجاءِ اسٽيٽڪ فائل سرور په Vite/React اپ ڏي رهيو آهي.',
       unreachableDescription: 'پري ويو پيج تائين نه پهچي سگهيو.',
       fallbackTitle: 'پري ويو',
       lookingRestart: taskId => `OpenAmer ٻيهر شروع ڪرڻ لاءِ پيش منظر سرور ڳولي رهيو آهي (${taskId})`,
@@ -1435,13 +1446,13 @@ export const sd = defineLocale({
       filesChanged: (count, url) => `${count} فائل تبديليون، پيش نظارو ٻيهر لوڊ ٿي رهيو آهي: ${url}`,
       watchFailed: message => `پيش نظارو فائل جي نگراني ناڪام ٿي: ${message}`,
       loadFailedConsole: (code, message) => `لوڊ ناڪام ٿيو${code ? ` (${code})` : ''}: ${message}`,
-      openTarget: url => `${url} کوليو`,
+      openTarget: url => `${url} کوليو`
     },
     closeTab: label => `بند ڪريو ${label}`,
     binaryBody: label => `${label} جو پيش منظر ناقابلِ پڙهڻ متن ڏيکاري سگهي ٿو.`,
     largeBody: (label, size) => `${label} ${size} آهي. OpenAmer صرف پهرين 512 KB ڏيکاريندو.`,
     noInlineBody: mimeType => `${mimeType || 'This file type'} کي اڃا به پس منظر طور منسلڪ ڪري سگهجي ٿو.`,
-    saveFailed: message => `محفوظ نه ٿي سگهيو: ${message}`,
+    saveFailed: message => `محفوظ نه ٿي سگهيو: ${message}`
   },
   zones: {
     showHeader: 'ھیڊر ڏيکاري',
@@ -1449,7 +1460,8 @@ export const sd = defineLocale({
     minimize: 'گهٽيو',
     restore: 'بحال ڪريو',
     closeRunningTitle: 'چلتا ٽيب بند ڪرڻ آهي؟',
-    closeRunningBody: 'هي چيٽ اڃايو بهل رهيو آهي (يا توهان جي ڄواب جو انتظار ہے). ٽيب بند ڪرڻ تي اها لڪي ويندو — سیشن کي پيشه رکي ۽ سائڊ بار مان ٻيهر کولي سگهجي ٿو.',
+    closeRunningBody:
+      'هي چيٽ اڃايو بهل رهيو آهي (يا توهان جي ڄواب جو انتظار ہے). ٽيب بند ڪرڻ تي اها لڪي ويندو — سیشن کي پيشه رکي ۽ سائڊ بار مان ٻيهر کولي سگهجي ٿو.',
     closeRunningConfirm: 'ٽيب بند ڪريو',
     closeOthers: 'ٻيون بند ڪريو',
     closeToRight: 'ساڄي طرف بند ڪريو',
@@ -1486,7 +1498,7 @@ export const sd = defineLocale({
     mergeZones: count => `${count} زون ضم ڪريو`,
     customZoneName: count => `حسبِ ضرورت ${count}-زون`,
     layoutNamePlaceholder: fallback => `لئ آئوٽ جو نالو (${fallback})`,
-    zoneCount: count => `${count} زون`,
+    zoneCount: count => `${count} زون`
   },
   assistant: {
     thread: {
@@ -1517,11 +1529,12 @@ export const sd = defineLocale({
       goForward: 'اڳتي وڃو',
       sendEdited: 'edited پيغام مو send ڪريو',
       attachingFile: 'ڪاٽي رهيا آهن...',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       today: time => `اڄ، ${time}`,
-      yesterday: time => `ڪالهه، ${time}`,
+      yesterday: time => `ڪالهه، ${time}`
     },
     approval: {
       gatewayDisconnected: 'OpenAmer گيٽ وي سان لنڪ ناهي',
@@ -1535,7 +1548,8 @@ export const sd = defineLocale({
       reject: 'رد ڪريو',
       alwaysTitle: 'هن ڪمانڊ کي هميشه اجازت ڏيو؟',
       alwaysAllow: 'هميشه اجازت ڏيو',
-      alwaysDescription: pattern => `هي “${pattern}” پيٽرن کي توهان جي مستقل اجازت-فهرست (~/.openamer/config.yaml) ۾ شامل ڪري ٿو. OpenAmer هاڻي هن جهڙن ڪمانڊن لاءِ ٻيهر نه پڇندو — نه هن سيشن ۾ ۽ نه ڪنهن ايندڙ سيشن ۾.`,
+      alwaysDescription: pattern =>
+        `هي “${pattern}” پيٽرن کي توهان جي مستقل اجازت-فهرست (~/.openamer/config.yaml) ۾ شامل ڪري ٿو. OpenAmer هاڻي هن جهڙن ڪمانڊن لاءِ ٻيهر نه پڇندو — نه هن سيشن ۾ ۽ نه ڪنهن ايندڙ سيشن ۾.`
     },
     clarify: {
       notReady: 'وضاحت جو طلب اڃا تيار نه آهي',
@@ -1549,7 +1563,7 @@ export const sd = defineLocale({
       continueLabel: 'جاري رکو',
       lateAnswerTip: 'هن پيغام کي جهل ٻي پيغام طور تي ڊرافٽ ڪريو',
       lateAnswerHint: 'هي پيغام اڳتي ڪٿي نه ٿي رهيو آهي. جهل ٻي پيغام طور تي ڊرافٽ ڪرڻ لاءِ ڪجهه چونڊيو.',
-      lateAnswer: (question, choice) => `بابت: "${question}" — منهنجو جواب: ${choice}`,
+      lateAnswer: (question, choice) => `بابت: "${question}" — منهنجو جواب: ${choice}`
     },
     tool: {
       code: 'ڪوڊ',
@@ -1583,123 +1597,123 @@ export const sd = defineLocale({
         ran: 'چلايو',
         running: 'هل ٻي رهيو آهي',
         ranCode: 'ڪوڊ چلايو',
-        runningCode: 'اسڪرپٽ لکي رهيو آهي',
+        runningCode: 'اسڪرپٽ لکي رهيو آهي'
       },
       prefixes: {
         browser: 'برائوزر',
-        web: 'ويب',
+        web: 'ويب'
       },
       titles: {
         browser_click: {
           done: 'پيج جو عنصر ڪلڪيو',
           pending: 'پيج جو عنصر ڪلڪي رهيو آهي',
-          pendingAction: 'ڪلڪي رهيو آهي',
+          pendingAction: 'ڪلڪي رهيو آهي'
         },
         browser_fill: {
           done: 'فارم فيلڊ ڀريو',
           pending: 'فارم فيلڊ ڀري رهيو آهي',
-          pendingAction: 'پُر ڪرڻ',
+          pendingAction: 'پُر ڪرڻ'
         },
         browser_navigate: {
           done: 'صفحه کليلو',
           pending: 'صفحه کلڻ',
-          pendingAction: 'کلڻ',
+          pendingAction: 'کلڻ'
         },
         browser_snapshot: {
           done: 'صفحو اسنيپ شاٽ وٺيو',
           pending: 'صفحو اسنيپ شاٽ وٺڻ',
-          pendingAction: 'شاٽ وٺڻ',
+          pendingAction: 'شاٽ وٺڻ'
         },
         browser_take_screenshot: {
           done: 'اسڪرين شاٽ وٺيو',
           pending: 'اسڪرين شاٽ وٺڻ',
-          pendingAction: 'شاٽ وٺڻ',
+          pendingAction: 'شاٽ وٺڻ'
         },
         browser_type: {
           done: 'صفحه تي ٽائپ ڪيو',
           pending: 'صفحه تي ٽائپ ڪرڻ',
-          pendingAction: 'ٽائپ ڪرڻ',
+          pendingAction: 'ٽائپ ڪرڻ'
         },
         clarify: {
           done: 'سوال پوچيو',
           pending: 'سوال پوچڻ',
-          pendingAction: 'پوچڻ',
+          pendingAction: 'پوچڻ'
         },
         cronjob: {
           done: 'ڪرون نو',
           pending: 'ڪرون نو شڊيول ڪرڻ',
-          pendingAction: 'شڊيول ڪرڻ',
+          pendingAction: 'شڊيول ڪرڻ'
         },
         edit_file: {
           done: 'فائل ایڊٽ ڪيو',
           pending: 'فائل ایڊٽ ڪرڻ',
-          pendingAction: 'ایڊٽ ڪرڻ',
+          pendingAction: 'ایڊٽ ڪرڻ'
         },
         execute_code: {
           done: 'ڪوڊ چلايو',
           pending: 'اسڪريپٽنگ',
-          pendingAction: 'اسڪريپٽنگ',
+          pendingAction: 'اسڪريپٽنگ'
         },
         image_generate: {
           done: 'تصوير جنرائي',
           pending: 'تصوير جنرائي ڪرڻ',
-          pendingAction: 'جنرائي ڪرڻ',
+          pendingAction: 'جنرائي ڪرڻ'
         },
         list_files: {
           done: 'فائلون لسٽ ڪيون',
           pending: 'فائلون لسٽ ڪرڻ',
-          pendingAction: 'لسٽ ڪرڻ',
+          pendingAction: 'لسٽ ڪرڻ'
         },
         patch: {
           done: 'فائل ے پيچ ڪيو',
           pending: 'فائل ے پيچ ڪرڻ',
-          pendingAction: 'پيچ ڪرڻ',
+          pendingAction: 'پيچ ڪرڻ'
         },
         read_file: {
           done: 'فائل پڙهيو',
           pending: 'فائل پڙهڻ',
-          pendingAction: 'پڙهڻ',
+          pendingAction: 'پڙهڻ'
         },
         search_files: {
           done: 'فائلون ڳوليو',
           pending: 'فائلون ڳولڻ',
-          pendingAction: 'ڳولڻ',
+          pendingAction: 'ڳولڻ'
         },
         session_search_recall: {
           done: 'سيشن جي تاريخ ڳوليو',
           pending: 'سيشن جي تاريخ ڳولي رهيو آهي',
-          pendingAction: 'ڳولي رهيو آهي',
+          pendingAction: 'ڳولي رهيو آهي'
         },
         terminal: {
           done: 'ڪمانڊ چلايو',
           pending: 'ڪمانڊ چلايو رهيو آهي',
-          pendingAction: 'جاري آهي',
+          pendingAction: 'جاري آهي'
         },
         todo: {
           done: 'TODO اپڊيٽ ڪيو',
           pending: 'TODO اپڊيٽ ڪري رهيو آهي',
-          pendingAction: 'اپڊيٽ ڪري رهيو آهي',
+          pendingAction: 'اپڊيٽ ڪري رهيو آهي'
         },
         vision_analyze: {
           done: 'تصور جو تجزيو ڪيو',
           pending: 'تصور جو تجزيو ڪري رهيو آهي',
-          pendingAction: 'تجزيو ڪري رهيو آهي',
+          pendingAction: 'تجزيو ڪري رهيو آهي'
         },
         web_extract: {
           done: 'ويب پيج پڙهو',
           pending: 'ويب پيج پڙهي رهيو آهي',
-          pendingAction: 'پڙهي رهيو آهي',
+          pendingAction: 'پڙهي رهيو آهي'
         },
         web_search: {
           done: 'ويب ڳوليو',
           pending: 'ويب ڳولي رهيو آهي',
-          pendingAction: 'ڳولي رهيو آهي',
+          pendingAction: 'ڳولي رهيو آهي'
         },
         write_file: {
           done: 'فائل ايڊٽ ڪيو',
           pending: 'فائل ايڊٽ ڪري رهيو آهي',
-          pendingAction: 'ايڊٽ ڪري رهيو آهي',
-        },
+          pendingAction: 'ايڊٽ ڪري رهيو آهي'
+        }
       },
       recoveredMany: count => `${count} ناڪام قدمن کان پوءِ بحال ٿيو`,
       failedMany: count => `${count} قدم ناڪام`,
@@ -1709,20 +1723,21 @@ export const sd = defineLocale({
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `هلندڙ ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `هلندڙ ${action.toLowerCase()}`,
-      },
-    },
+        runningTool: action => `هلندڙ ${action.toLowerCase()}`
+      }
+    }
   },
   prompts: {
     gatewayDisconnected: 'OpenAmer گيٽ وي نه ويڪاريل آهي',
     sudoSendFailed: 'sudo پاس ورڊ نه ڏيڪري سگهي',
     secretSendFailed: 'راز نه ڏيڪري سگهي',
     sudoTitle: 'منتظم جو پاس ورڊ',
-    sudoDesc: 'OpenAmer کو خاص ڪمانڊ چلانے لاء توهان جو sudo پاس ورڊ ضرور آهي. اهو صرف توهان جي مقامي ايجنٽ کي ڏيڻو ويڪري ٿو.',
+    sudoDesc:
+      'OpenAmer کو خاص ڪمانڊ چلانے لاء توهان جو sudo پاس ورڊ ضرور آهي. اهو صرف توهان جي مقامي ايجنٽ کي ڏيڻو ويڪري ٿو.',
     sudoPlaceholder: 'sudo پاس ورڊ',
     secretTitle: 'راز ضروري آهي',
     secretDesc: 'OpenAmer کي جاري رکڻ لاء ڪريڊينشل ضرور آهي.',
-    secretPlaceholder: 'راز جي قدر',
+    secretPlaceholder: 'راز جي قدر'
   },
   desktop: {
     audioReadFailed: 'recording ڊي آڊيو نه پڙهي سگهي',
@@ -1742,7 +1757,7 @@ export const sd = defineLocale({
       timedOut: 'گيٽ وي کي انتظار ٿيو، ٽائيم آٽ ٿيو. `openamer gateway` چل رهيو آهي؟',
       success: platform => `${platform} کي حوالي ڪيو ويو. ڪنهن به وقت هتي واپس اچو.`,
       systemNote: platform => `↻ ${platform} کي حوالي ڪيو ويو — ڪنهن به وقت هتي واپس اچو.`,
-      failed: error => `حوالو ناڪام ٿيو: ${error}`,
+      failed: error => `حوالو ناڪام ٿيو: ${error}`
     },
     yoloToggleFailed: 'YOLO تبديل نه ڪري سگهو',
     unknownProfile: 'نامعلوم پروفائل',
@@ -1753,7 +1768,8 @@ export const sd = defineLocale({
     editFailed: 'ایڊٽ ناڪام',
     resumeFailed: 'دوبارو جاري نه ڪري سگهو',
     resumeStrandedTitle: 'هي سيشن لوڊ نه ڪري سگهو',
-    resumeStrandedBody: 'هن سيشن سان ڪنيڪشن ناڪام ٿيو ۽ خودکار ٻيهر ڪوششون بند ٿي ڪن._gateway چيڪ ڪري، پوءِ ٻيهر ڪوشش ڪريو.',
+    resumeStrandedBody:
+      'هن سيشن سان ڪنيڪشن ناڪام ٿيو ۽ خودکار ٻيهر ڪوششون بند ٿي ڪن._gateway چيڪ ڪري، پوءِ ٻيهر ڪوشش ڪريو.',
     resumeRetry: 'ٻيهر ڪوشش',
     nothingToBranch: 'ڪ shading لاءِ ڪجهه ناهي',
     branchNeedsChat: 'شاخ ڪرڻ کان په� چيٽ شروع ڪريو يا جاري ڪريو.',
@@ -1788,34 +1804,35 @@ export const sd = defineLocale({
     warningLine: message => `خبردار: ${message}`,
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} هن سيشن لاءِ`,
     yoloTitle: 'YOLO',
-    profileStatus: current => `پروفائل: ${current}. ٻئي پروفائل ۾ چيٽ شروع ڪرڻ لاءِ /profile <نالو> يا "نئون سيشن" چونڊ استعمال ڪريو.`,
+    profileStatus: current =>
+      `پروفائل: ${current}. ٻئي پروفائل ۾ چيٽ شروع ڪرڻ لاءِ /profile <نالو> يا "نئون سيشن" چونڊ استعمال ڪريو.`,
     noProfileNamed: (target, available) => `ڪو به پروفائل "${target}" نالي سان ناهي. دستياب: ${available}`,
     newChatsProfile: name => `نئين چيٽون پروفائل ${name} استعمال ڪنديون.`,
-    branchTitle: n => `مسودو: برانچ #${n}`,
+    branchTitle: n => `مسودو: برانچ #${n}`
   },
   errors: {
     genericFailure: 'ڪجهه غلط ٿيو',
     boundaryTitle: 'انٽرفيس ۾ ڪجهه ٽوٽ پيو',
     boundaryDesc: 'ڏيکار تي غلطي آئي. توهان جي چيٽس ۽ سيٽنگز محفوظ آهن.',
     reloadWindow: 'ونڊو ٻيٺ لوڊ ڪريو',
-    openLogs: 'لاگز کولو',
+    openLogs: 'لاگز کولو'
   },
   ui: {
     search: {
-      clear: 'ڳوڻورو صاف ڪريو',
+      clear: 'ڳوڻورو صاف ڪريو'
     },
     pagination: {
       label: 'صفحه بندي',
       previous: 'پ.previous',
       previousAria: 'پ.previous صفحو ڏيک',
       next: 'اڳتي',
-      nextAria: 'اڳتي صفحو ڏيک',
+      nextAria: 'اڳتي صفحو ڏيک'
     },
     sidebar: {
       title: 'سائائڊ بار',
       description: 'موبائل سائائڊ بار ڏيکاري ٿو.',
-      toggle: 'سائائڊ بار ٽوگل ڪريو',
-    },
+      toggle: 'سائائڊ بار ٽوگل ڪريو'
+    }
   },
   notifications: {
     voice: {
@@ -1835,7 +1852,7 @@ export const sd = defineLocale({
       noSpeechDetected: 'ڪو بولي پڇاڻ نه ٿي',
       playbackFailed: 'آواز پلي بيك ناکام',
       recordingFailed: 'آواز رڪارڊنگ ناکام',
-      transcriptionFailed: 'آواز ترانسڪرپشن ناکام',
+      transcriptionFailed: 'آواز ترانسڪرپشن ناکام'
     },
     native: {
       approvalTitle: 'منظوري ضروري',
@@ -1848,7 +1865,7 @@ export const sd = defineLocale({
       turnErrorTitle: 'ٽرن ناڪام',
       backgroundDoneTitle: 'پٺاڻ ڪم مڪمل ٿيو',
       backgroundFailedTitle: 'پٺاڻ ڪم ناڪام',
-      creditsTitle: 'ائٽس',
+      creditsTitle: 'ائٽس'
     },
     region: 'اطلاعات',
     hide: 'ڀاپيو',
@@ -1860,22 +1877,24 @@ export const sd = defineLocale({
     copyDetail: 'تفصيل ڪاپي ڪريو',
     copyDetailFailed: 'اطلاع جي تفصيل ڪاپي نه ٿي سگھي',
     backendOutOfDateTitle: 'بیک اینڊ پُرانو',
-    backendOutOfDateMessage: 'توهان جو OpenAmer بیک اینڊ هو ايڊيسڪٽپ بيلڊ کان پُرانو آهي ۽ هڪي درست طور تي ڪم نه ڪري سگھي. هڪي مطابقت ڪرڻ لاءِ اپڊيٽ ڪريو.',
+    backendOutOfDateMessage:
+      'توهان جو OpenAmer بیک اینڊ هو ايڊيسڪٽپ بيلڊ کان پُرانو آهي ۽ هڪي درست طور تي ڪم نه ڪري سگھي. هڪي مطابقت ڪرڻ لاءِ اپڊيٽ ڪريو.',
     installMethodUnsupportedTitle: 'غير مدعوم انسٽال طريقيو',
     updateOpenAmer: 'OpenAmer اپڊيٽ ڪريو',
     updateReadyTitle: 'اپڊيٽ تيار آهي',
     updateReadyMessage: count => `${count} نئون تبديلي ${count === 1 ? '' : 's'} دستيابي آهي.`,
-    seeWhatsNew: "نئون ڇا آهي ڏسو",
+    seeWhatsNew: 'نئون ڇا آهي ڏسو',
     errors: {
       elevenLabsNeedsKey: 'ElevenLabs STT کي ELEVENLABS_API_KEY جي ضرورت آهي.',
       elevenLabsRejectedKey: 'ElevenLabs API ڪي (401) مسترد ڪيو.',
       gatewayAuthFailed: 'جيٽ وي توثيقيت ناکام — توهان جي API_SERVER_KEY چيڪ ڪريو.',
-      methodNotAllowed: 'ڊيسڪٽپ بیک اینڊ هو طلب (405 ميثڊ اجازت نه) مسترد ڪيو. OpenAmer Desktop ڊوبارو ستارت ڪرڻ جي ڪوشش ڪريو.',
+      methodNotAllowed:
+        'ڊيسڪٽپ بیک اینڊ هو طلب (405 ميثڊ اجازت نه) مسترد ڪيو. OpenAmer Desktop ڊوبارو ستارت ڪرڻ جي ڪوشش ڪريو.',
       microphonePermission: 'مائڪرافون جي اجازت مسترد ڪيو.',
       openaiRejectedApiKey: 'OpenAI API ڪي مسترد ڪيو.',
       openaiRejectedApiKeyWithStatus: status => `OpenAI API ڪي (${status} invalid_api_key) مسترد ڪيو.`,
-      openaiTtsNeedsKey: 'OpenAI TTS کي VOICE_TOOLS_OPENAI_KEY يا OPENAI_API_KEY جي ضرورت آهي.',
-    },
+      openaiTtsNeedsKey: 'OpenAI TTS کي VOICE_TOOLS_OPENAI_KEY يا OPENAI_API_KEY جي ضرورت آهي.'
+    }
   },
   billingBlock: {
     titleOpenamer: 'OpenAmer اائٽس ختم',
@@ -1883,7 +1902,7 @@ export const sd = defineLocale({
     openBilling: 'بلنگ کوليو',
     addCredits: 'ائٽس شامل ڪريو',
     dismiss: 'انڪار ڪريو',
-    titleProvider: provider => `ڪريڊٽن سان باہر — ${provider}`,
+    titleProvider: provider => `ڪريڊٽن سان باہر — ${provider}`
   },
   titlebar: {
     hideSidebar: 'سائڊبار لڪايو',
@@ -1903,11 +1922,12 @@ export const sd = defineLocale({
     layoutEditorTitle: 'لي آئوٽ ايڊيٽر — ⌘-click لي آئوٽ ري سيٽ ڪري ٿو',
     minimize: 'ننڍو ڪريو',
     maximize: 'وڏو ڪريو',
-    closeWindow: 'بند ڪريو',
+    closeWindow: 'بند ڪريو'
   },
   settings: {
     toolsets: {
-      noProviderOptions: 'هن اوزار سيٽ ۾ ڪوبه پرووائيڊر آپشن ناهي — ان کي چالو ڪريو ۽ اهو توهان جي موجوده سيٽ اپ سان ڪم ڪندو.',
+      noProviderOptions:
+        'هن اوزار سيٽ ۾ ڪوبه پرووائيڊر آپشن ناهي — ان کي چالو ڪريو ۽ اهو توهان جي موجوده سيٽ اپ سان ڪم ڪندو.',
       noProviders: 'هن اوزار سيٽ لاءِ هن وقت ڪوبه پرووائيڊر موجود ناهي.',
       ready: 'تيار',
       needsSignIn: 'سائن اِن گهربل',
@@ -1949,7 +1969,7 @@ export const sd = defineLocale({
         selectedTitle: 'بئڪ اينڊ چونڊيو ويو',
         needsSetupHint: 'توهان هاڻي هي بئڪ اينڊ چونڊي سگهو ٿا — سيٽ اپ مڪمل ٿيڻ تائين ڪمانڊ ناڪام ٿيندا.',
         selectedMessage: backend => `ٽرمينل هڪم هڪا ${backend} جي واسطي چلندو آهن. نئين سيشنز تي لاگو ٿيندو آهي.`,
-        failedSelect: backend => `${backend} پسند ڪرڻ ۾ ناکام`,
+        failedSelect: backend => `${backend} پسند ڪرڻ ۾ ناکام`
       },
       loadingConfig: 'ڪانفڪريشن لوڊ ڪندو',
       savedTitle: 'ڪريڊينشيل سيو ٿي',
@@ -1966,8 +1986,10 @@ export const sd = defineLocale({
       selectedMessage: provider => `${provider} هڪل فعال آهي.`,
       failedSelect: provider => `${provider} چوڻڻ ناکام`,
       failedLoad: 'ٽول ڪانفڪريشن لوڊ ڪرڻ ناکام',
-      openamerAuthNeededMessage: provider => `${provider} سيو ٿيو پر انڪي فعال نه ٿيندو جڏهن تون OpenAmer Portal تي سائن ان نه ڪرو.`,
-      postSetupHint: step => `هن بیک اینڊ کي وڪھا ويڪ انسٽال (${step}) جي ضرورت آهي. هڪو مشين تي چلندو آهي — چند منٽ لڳي سگھندو آهي.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} سيو ٿيو پر انڪي فعال نه ٿيندو جڏهن تون OpenAmer Portal تي سائن ان نه ڪرو.`,
+      postSetupHint: step =>
+        `هن بیک اینڊ کي وڪھا ويڪ انسٽال (${step}) جي ضرورت آهي. هڪو مشين تي چلندو آهي — چند منٽ لڳي سگھندو آهي.`,
       postSetupCompleteMessage: step => `${step} انسٽال ٿي ويو.`,
       postSetupErrorMessage: step => `${step} لاگ چيڪ ڪريو.`,
       postSetupFailed: step => `${step} سيٽ اپ چلائڻ ۾ ناکام`,
@@ -1977,7 +1999,7 @@ export const sd = defineLocale({
       failedSelectCapability: provider => `${provider} سيٽ ڪرڻ ۾ ناکام`,
       modelCount: count => `${count} ماڊل${count === 1 ? '' : 's'}`,
       modelSelectedMessage: model => `${model} نئين سيشنز تي لاگو ٿيندو آهي.`,
-      failedSelectModel: model => `${model} پسند ڪرڻ ۾ ناکام`,
+      failedSelectModel: model => `${model} پسند ڪرڻ ۾ ناکام`
     },
     closeSettings: 'سيٽنگز بند ڪريو',
     exportConfig: 'کانفگ برآمد ڪريو',
@@ -2001,11 +2023,12 @@ export const sd = defineLocale({
       about: 'ڄا باري',
       billing: 'بلنگ',
       notifications: 'نوتیفیکيشن',
-      plugins: 'پلاگنز',
+      plugins: 'پلاگنز'
     },
     plugins: {
       title: 'ڊيسڪٽاپ پلاگنز',
-      blurb: 'اِس ايپ ۾ لوڊ ڪيل UI ايڪسٽينشن — بيلڊ سان بندل، يا ڊيسڪٽاپ-پلاگنز فولڊر ۾ ڏاڻل (OpenAmer جي لکيل مان شامل آھن). غير فعال ڪرڻ پلاگڻ کي لايو ان لوڊ ڪري ٿو آھي ۽ ريستارٽ sobrevivin ٿيندو آھي.',
+      blurb:
+        'اِس ايپ ۾ لوڊ ڪيل UI ايڪسٽينشن — بيلڊ سان بندل، يا ڊيسڪٽاپ-پلاگنز فولڊر ۾ ڏاڻل (OpenAmer جي لکيل مان شامل آھن). غير فعال ڪرڻ پلاگڻ کي لايو ان لوڊ ڪري ٿو آھي ۽ ريستارٽ sobrevivin ٿيندو آھي.',
       count: n => `${n} انسٽال`,
       openFolder: 'پلاگنز فولڊر کول',
       rescan: 'دوبارا اسڪين',
@@ -2017,41 +2040,42 @@ export const sd = defineLocale({
       kinds: {
         bundled: 'بندل',
         disk: 'ڊيسڪ تي',
-        runtime: 'رڻٽائم',
+        runtime: 'رڻٽائم'
       },
-      manage: 'ايجنٽ پلگ انز جو انتظام ڪريو',
+      manage: 'ايجنٽ پلگ انز جو انتظام ڪريو'
     },
     notifications: {
       title: 'نوتیفیکيشن',
-      intro: 'نيتيو ڊيسڪٽاپ نوتیفیکيشن، ان-ايپ ٹوسٽون کان الگ. اهو ڊوائس-مقامي آھن — هر ڪمپيوٽر اپنِي سيٽنگ رाखي ٿو آھي.',
+      intro:
+        'نيتيو ڊيسڪٽاپ نوتیفیکيشن، ان-ايپ ٹوسٽون کان الگ. اهو ڊوائس-مقامي آھن — هر ڪمپيوٽر اپنِي سيٽنگ رाखي ٿو آھي.',
       enableAll: 'نوتیفیکيشن فعال ڪر',
       enableAllDesc: 'ماسٽر سويچ. اهن کي بند ڪرڻ تي هڪو نوتیفیکيشن خاموش ٿيندي آھي.',
       focusedHint: 'مکمل اليرٽ صرف تڄ چلتي آھن جڏهن OpenAmer پيچھو ۾ آھي.',
       kinds: {
         approval: {
           label: 'منظوري درکار',
-          description: 'هڪ ڪمانڊ توھان جي منظوري يا رد لاءِ انتظار ڪري آھي.',
+          description: 'هڪ ڪمانڊ توھان جي منظوري يا رد لاءِ انتظار ڪري آھي.'
         },
         input: {
           label: 'انپٽ درکار',
-          description: 'OpenAmer سوال پڇيو يا پاسورڊ يا راز جي ضرورت آهي.',
+          description: 'OpenAmer سوال پڇيو يا پاسورڊ يا راز جي ضرورت آهي.'
         },
         turnDone: {
           label: 'جواب تیار',
-          description: 'هڪ ٽرن مکمل ٿيو جڏهن OpenAmer پيچھو ۾ هو.',
+          description: 'هڪ ٽرن مکمل ٿيو جڏهن OpenAmer پيچھو ۾ هو.'
         },
         turnError: {
           label: 'ٽرن ناکام',
-          description: 'هڪ ٽرن خرابي سان ختم ٿيو.',
+          description: 'هڪ ٽرن خرابي سان ختم ٿيو.'
         },
         backgroundDone: {
           label: 'پيچھو ٽاسك مکمل',
-          description: 'پيچھو ٽرمينل ڪمانڊ مکمل ٿيو.',
+          description: 'پيچھو ٽرمينل ڪمانڊ مکمل ٿيو.'
         },
         credits: {
           label: 'ڪريڊ اليرٽ',
-          description: 'ڪريڊ رسائي روڪي ويو يا بحال ڪيو ويو.',
-        },
+          description: 'ڪريڊ رسائي روڪي ويو يا بحال ڪيو ويو.'
+        }
       },
       test: 'ٽيسٽ نوتیفیکيشن سيند ڪر',
       testTitle: 'OpenAmer',
@@ -2059,8 +2083,9 @@ export const sd = defineLocale({
       testSent: 'ٽيسٽ سيند ٿيو. جيڪڏهن ڪجهه ظاہر نه هجے، توھان جي OS نوتیفیکيشن پرميشن ۽ Focus/Do Not Disturb چيڪ ڪر.',
       testUnsupported: 'اهو سسٽم نيتيو نوتیفیکيشن جي حمايت نه ڪري.',
       completionSoundTitle: 'مکمل آواز',
-      completionSoundDesc: 'جڏهن ايجنٽ جو تيرن ختم ٿيندو آهي، تب يہ بجيندو آهي. ايڪ پريسيٽ انتخاب ڪريو ۽ هتي پريويو ڪريو.',
-      completionSoundPreview: 'پريويو',
+      completionSoundDesc:
+        'جڏهن ايجنٽ جو تيرن ختم ٿيندو آهي، تب يہ بجيندو آهي. ايڪ پريسيٽ انتخاب ڪريو ۽ هتي پريويو ڪريو.',
+      completionSoundPreview: 'پريويو'
     },
     sections: {
       model: 'ماڊل',
@@ -2070,7 +2095,7 @@ export const sd = defineLocale({
       safety: 'حفاظت',
       memory: 'ميميوري ۽ سياق و سباق',
       voice: 'آواز',
-      advanced: 'پيشرو',
+      advanced: 'پيشرو'
     },
     searchPlaceholder: {
       about: 'OpenAmer ڊيسڪٽاپ جو بارے ۾',
@@ -2078,37 +2103,40 @@ export const sd = defineLocale({
       gateway: 'جيٽوي ڪनेकشن...',
       keys: 'API ڪيڊ ڳوليو...',
       mcp: 'MCP سرور ڳوليو...',
-      sessions: 'آرڪائيو سیشنز ڳوليو...',
+      sessions: 'آرڪائيو سیشنز ڳوليو...'
     },
     modeOptions: {
       light: {
         label: 'رڏ',
-        description: 'چمڪدار ڊيسڪٽاپ سطح',
+        description: 'چمڪدار ڊيسڪٽاپ سطح'
       },
       dark: {
         label: 'ڪارو',
-        description: 'کم چمڪ ورڪسپيس',
+        description: 'کم چمڪ ورڪسپيس'
       },
       system: {
         label: 'سسٽم',
-        description: 'OS ظراهٽ تي عمل ڪريو',
-      },
+        description: 'OS ظراهٽ تي عمل ڪريو'
+      }
     },
     appearance: {
       title: 'ظراهٽ',
-      intro: 'هن ڊيسڪٽاپ-تنهائي ڊسپلي ترجيحن آهن. موڊ چمڪ ڪنٽرول ڪري آهي; ٿيم اكسينٽ پاليٽ ۽ چيٽ سطح اسٽائلنگ ڪنٽرول ڪري آهي.',
+      intro:
+        'هن ڊيسڪٽاپ-تنهائي ڊسپلي ترجيحن آهن. موڊ چمڪ ڪنٽرول ڪري آهي; ٿيم اكسينٽ پاليٽ ۽ چيٽ سطح اسٽائلنگ ڪنٽرول ڪري آهي.',
       colorMode: 'رڳ موڊ',
       colorModeDesc: 'ايڪ ثابت موڊ انتخاب ڪريو يا OpenAmer کي اپن جي سسٽم سيٽنگ تي ڪنٽرول ڏيو.',
       toolViewTitle: 'ٽول ڪال ڊسپلي',
       toolViewDesc: 'پروڊڪٽ ڪاچو ٽول پيلوڊ ڀاپي آهي; ٽيڪنيڪل پورا انپٽ/آوٽپٽ ڏکائي آهي.',
       uiScaleTitle: 'UI سڪيل',
-      uiScaleDesc: (percent: number) => `سرا ايپ تي ٽيڪسٽ ۽ ڪنٽرول کي سڪيل ڪري آهي. Cmd/Ctrl سان +, - ۽ 0 به ڪم آهي. موجودو: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `سرا ايپ تي ٽيڪسٽ ۽ ڪنٽرول کي سڪيل ڪري آهي. Cmd/Ctrl سان +, - ۽ 0 به ڪم آهي. موجودو: ${percent}%.`,
       translucencyTitle: 'ونڊو ترانسليوٽنسي',
       translucencyDesc: 'سرو ونڊو کان اپن جو ڊيسڪٽاپ وينو. ڪنهن macOS ۽ وينڊوز لاءِ.',
       backdropTitle: 'چيٽ بیک ڈراپ',
       backdropDesc: 'گپشپ جو پيچھو مدھم موٽو تصوير.',
       embedsTitle: 'ان لائن ايمبيڊز',
-      embedsDesc: 'ريچ پريويو ٿرڊ پارٽي سائٽن کان لوڊ ٿيندا آهن (YouTube, X, …). آسک پليس هولڊر ڏکائي آهي جاب تک توهان هڪ هڪ کي اجازت نه ڏيندا; اولويز آتونوماتڪلي لوڊ ڪري آهي; آف سادو لنڪ رکو آهي.',
+      embedsDesc:
+        'ريچ پريويو ٿرڊ پارٽي سائٽن کان لوڊ ٿيندا آهن (YouTube, X, …). آسک پليس هولڊر ڏکائي آهي جاب تک توهان هڪ هڪ کي اجازت نه ڏيندا; اولويز آتونوماتڪلي لوڊ ڪري آهي; آف سادو لنڪ رکو آهي.',
       embedsAsk: 'پوڇو',
       embedsAlways: 'هرदम',
       embedsOff: 'بند',
@@ -2121,7 +2149,8 @@ export const sd = defineLocale({
       themeDesc: 'ڊيسڪٽ پيليٽس فقط. چڏيو موڊ اُپر لاگو ٿيندو آهي.',
       themeProfileNote: profile => `${profile} پروفائل لاءِ محفوظ — هر پروفائل اپنو ٿيم رाखي آهي.`,
       installTitle: 'VS Code سان انسٽال ڪريو',
-      installDesc: 'مارڪيٽپليس اكستينشن آئيڊي پيسٽ ڪريو (مثال: dracula-theme.theme-dracula) تاڪي اسڪي ڪالر ٿيم ڊيسڪٽ پيليٽ ۾ تبديل ٿي وي.',
+      installDesc:
+        'مارڪيٽپليس اكستينشن آئيڊي پيسٽ ڪريو (مثال: dracula-theme.theme-dracula) تاڪي اسڪي ڪالر ٿيم ڊيسڪٽ پيليٽ ۾ تبديل ٿي وي.',
       installPlaceholder: 'پبلشر.ايڪسٽينشن',
       installButton: 'انسٽال ڪريو',
       installing: 'انسٽال हो رهي آهي…',
@@ -2131,8 +2160,10 @@ export const sd = defineLocale({
       importedBadge: 'درآمد ٿيو',
       pet: {
         title: 'پالتو جانور',
-        intro: 'انيميٽڊ پيٽڊيڪس ماسڪٽ اپنائو جيڪو ايپ تي اُڌي رهو آهي ۽ OpenAmer جو ڪم رياڪٽ ڪري آهي — ٽولز تنفيذ ڪندين دوڙندو، کاميابي تي خوشي مناؤن، خرابي تي روٹھ جان.',
-        restartHint: 'پالتو جانورون کي فوري ريستارٽ جو ضرورت آهي — چالو ايپ اِه فيچر شامل ڪرڻ اڳون شروڏ ٿيو. OpenAmer کي بند ڪري پهرين ڪولو، پهرين يتي وڃو.',
+        intro:
+          'انيميٽڊ پيٽڊيڪس ماسڪٽ اپنائو جيڪو ايپ تي اُڌي رهو آهي ۽ OpenAmer جو ڪم رياڪٽ ڪري آهي — ٽولز تنفيذ ڪندين دوڙندو، کاميابي تي خوشي مناؤن، خرابي تي روٹھ جان.',
+        restartHint:
+          'پالتو جانورون کي فوري ريستارٽ جو ضرورت آهي — چالو ايپ اِه فيچر شامل ڪرڻ اڳون شروڏ ٿيو. OpenAmer کي بند ڪري پهرين ڪولو، پهرين يتي وڃو.',
         on: 'چالو',
         off: 'بند',
         scaleTitle: 'سائيز',
@@ -2142,7 +2173,7 @@ export const sd = defineLocale({
         chooseTitle: 'پالتو جانور ڇڏو',
         chooseDesc: 'هڪ ڇڏڻ انسٽال ڪري آهي (جي ضرورت ڏسي) ۽ اس کي فعال ڪري آهي.',
         searchPlaceholder: 'پالتو جانورون کي ڳوليو…',
-        unreachable: "پيٽڊيڪس گيلري تي نه پوهچي سگهو. اپنو ڪڻيڪشن چيڪ ڪري پهرين اِه صفحو ڪولو.",
+        unreachable: 'پيٽڊيڪس گيلري تي نه پوهچي سگهو. اپنو ڪڻيڪشن چيڪ ڪري پهرين اِه صفحو ڪولو.',
         noMatch: query => `ڪو پالتو جانور "${query}" جي مطابقت نه ڪري.`,
         installedTag: 'انسٽال ٿيو',
         generatedTag: 'پيدا ٿيو',
@@ -2151,7 +2182,7 @@ export const sd = defineLocale({
         uninstall: name => `${name} کي ان-انسٽال ڪريو`,
         delete: name => `${name} ڊيليٽ ڪريو`,
         deleteTitle: name => `${name} ڊيليٽ ڪريو?`,
-        deleteBody: "اهو پالتو جانور کي مستقل طور تي ڊيليٽ ڪري آهي — اهو پهرين انسٽال نه ٿو سگهو.",
+        deleteBody: 'اهو پالتو جانور کي مستقل طور تي ڊيليٽ ڪري آهي — اهو پهرين انسٽال نه ٿو سگهو.',
         deleteConfirm: 'ڊيليٽ ڪريو',
         rename: name => `${name} کي نئون نالو ڏيو`,
         renameTitle: 'Pet-êna gūyā',
@@ -2164,8 +2195,8 @@ export const sd = defineLocale({
         exportFailed: slug => `Export nē-kāyā ${slug}`,
         noneAvailable: 'Hali kōī pet on karnē kē liye maujūd nēhī hai.',
         turnOnFailed: 'Pet on nē-kāyā.',
-        turnOffFailed: 'Pet off nē-kāyā.',
-      },
+        turnOffFailed: 'Pet off nē-kāyā.'
+      }
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
@@ -2176,25 +2207,26 @@ export const sd = defineLocale({
       updates: 'تازه ڪاريون',
       checkNow: 'Hali check karē',
       checking: 'Check ho rahā hai…',
-      seeWhatsNew: "Naya kya hai dēkhē",
+      seeWhatsNew: 'Naya kya hai dēkhē',
       updateNow: 'Hali update karē',
       releaseNotes: 'ريليز نوٽس',
-      onLatest: "Tusān latest version par hō.",
+      onLatest: 'Tusān latest version par hō.',
       installing: 'Update install ho rahā hai.',
-      cantUpdate: "Ēh build app kē andar sē update nēhī ho saktā.",
-      cantReach: "Update server tak rābtā nēhī ho sakyā.",
+      cantUpdate: 'Ēh build app kē andar sē update nēhī ho saktā.',
+      cantReach: 'Update server tak rābtā nēhī ho sakyā.',
       tapCheck: 'Updates dēkhnē kē liye "Check now" dabāē.',
       updateReady: count => `Ik nayā update tayyār hai (${count} change${count === 1 ? '' : 's'} shāmil hai).`,
       lastChecked: age => `Ākhirī check ${age}`,
       justNowSuffix: ' · hali',
       automaticUpdates: 'خودڪار اپڊيٽس',
-      automaticUpdatesDesc: 'OpenAmer background mē automatic updates check karē hai aur tayyār honē par tusānū dasē hai.',
+      automaticUpdatesDesc:
+        'OpenAmer background mē automatic updates check karē hai aur tayyār honē par tusānū dasē hai.',
       branchCommit: (branch, commit) => `برانچ ${branch} · ڪمٽ ${commit}`,
       never: 'kadhī nēhī',
       justNow: 'hali',
       minAgo: count => `${count} min pēhlē`,
       hoursAgo: count => `${count} ghantē pēhlē`,
-      daysAgo: count => `${count} dīn pēhlē`,
+      daysAgo: count => `${count} dīn pēhlē`
     },
     config: {
       none: 'Kōī nēhī',
@@ -2210,7 +2242,7 @@ export const sd = defineLocale({
       imported: 'ڪانفڪ درآمد ڪيو',
       invalidJson: 'غير صحيح ڪانفڪ JSON',
       keepAwakeTitle: 'ڪمپيوٽر کي جاگتي رکو',
-      keepAwakeDesc: 'اهو مشين کي لمبي رات جو سونڻو روڪو تاڪي رات جي رڻ چالئي راھن. ڊسپلي هڪڙي ڌيمٽ هو سگھي آهي.',
+      keepAwakeDesc: 'اهو مشين کي لمبي رات جو سونڻو روڪو تاڪي رات جي رڻ چالئي راھن. ڊسپلي هڪڙي ڌيمٽ هو سگھي آهي.'
     },
     credentials: {
       pasteKey: 'ڪي چسپ ڪرو',
@@ -2220,7 +2252,7 @@ export const sd = defineLocale({
       couldNotSave: 'ڪريڊينشيل سيو نه ٿو سگھو.',
       remove: 'ٿوڙو',
       getKey: 'ڪي حاصل ڪرو',
-      saving: 'سيو ڪندو آهي',
+      saving: 'سيو ڪندو آهي'
     },
     envActions: {
       actionsFor: label => `${label} لاءِ اقدام`,
@@ -2231,7 +2263,7 @@ export const sd = defineLocale({
       revealValue: 'قيمت ظاہر ڪرو',
       replace: 'بدلي',
       set: 'مقرر ڪرو',
-      clear: 'صاف ڪرو',
+      clear: 'صاف ڪرو'
     },
     gateway: {
       loading: 'جيٽوي سيٽنگ لوڊ हो رها آهي...',
@@ -2239,21 +2271,25 @@ export const sd = defineLocale({
       unavailableDesc: 'ڊيسڪٽاپ IPC برج جيٽوي سيٽنگ ظاہر نه ڪري.',
       title: 'جيٽوي ڪڻيڪشن',
       envOverride: 'env اڻرائيڊ',
-      intro: 'OpenAmer ڊيسڪٽاپ پنهنجو لوڪل جيٽوي پيش ڏفالٽ شروڪ ڪري آهي. ريموٽ جيٽوي استعمال ڪرو جڏهن توهان اهو ايپ کي وڏي چالو OpenAmer بيك اينڊ ڪنٽرول ڪرڻ چاهيو آهي ڪجهه بريل مشين تي يا معتبر پروکسي پيچھو. نٽو پروفائل چڻو تاڪي اهو پنهنجو ريموٽ هاسٽ حاصل ڪري سگه.',
+      intro:
+        'OpenAmer ڊيسڪٽاپ پنهنجو لوڪل جيٽوي پيش ڏفالٽ شروڪ ڪري آهي. ريموٽ جيٽوي استعمال ڪرو جڏهن توهان اهو ايپ کي وڏي چالو OpenAmer بيك اينڊ ڪنٽرول ڪرڻ چاهيو آهي ڪجهه بريل مشين تي يا معتبر پروکسي پيچھو. نٽو پروفائل چڻو تاڪي اهو پنهنجو ريموٽ هاسٽ حاصل ڪري سگه.',
       appliesTo: 'لاگو ٿيندو آهي',
       allProfiles: 'سڀ پروفائل',
       defaultConnection: 'هر پروفائل لاءِ ڊفالٽ ڪڻيڪشن جيڪو پنهنجو اڻرائيڊ نه رڪي.',
-      profileConnection: profile => `ڪڻيڪشن ڪينھن “${profile}” نشيط پروفائل آهي تب استعمال ٿيندو آهي. ڊفالٽ جيٽوي استعمال ڪرڻ جو انتخاب ڪرو تاڪي اهو اڻرائيڊ ٿوڙي ويند.`,
+      profileConnection: profile =>
+        `ڪڻيڪشن ڪينھن “${profile}” نشيط پروفائل آهي تب استعمال ٿيندو آهي. ڊفالٽ جيٽوي استعمال ڪرڻ جو انتخاب ڪرو تاڪي اهو اڻرائيڊ ٿوڙي ويند.`,
       envOverrideTitle: 'محيطي متغير اهو ڊيسڪٽاپ سيشن کنٽرول ڪري رھي آهن.',
-      envOverrideDesc: 'OPENAMER_DESKTOP_REMOTE_URL ۽ OPENAMER_DESKTOP_REMOTE_TOKEN کي انسيٽ ڪرو تاڪي نٽو محفوظ سيٽنگ استعمال ٿو.',
+      envOverrideDesc:
+        'OPENAMER_DESKTOP_REMOTE_URL ۽ OPENAMER_DESKTOP_REMOTE_TOKEN کي انسيٽ ڪرو تاڪي نٽو محفوظ سيٽنگ استعمال ٿو.',
       modeTitle: 'ڪڻيڪشن موڊ',
       localTitle: 'بوابة محلية',
       localDesc: 'بدء خلفية OpenAmer خاصة على المضيف المحلي. هذا هو الوضع الافتراضي ويعمل دون اتصال.',
       inheritTitle: 'استخدام البوابة الافتراضية',
-      inheritDesc: "إزالة تجاوز هذا الملف الشخصي واستخدام الاتصال الافتراضي.",
+      inheritDesc: 'إزالة تجاوز هذا الملف الشخصي واستخدام الاتصال الافتراضي.',
       remoteTitle: 'بوابة بعيدة',
       remoteDesc: 'ربط غلاف سطح المكتب هذا بخلفية OpenAmer بعيدة.',
-      remoteAuthHint: 'تستخدم البوابات المستضافة OAuth أو اسم مستخدم وكلمة مرور؛ بينما قد تستخدم البوابات المستضافة ذاتياً رمز جلسة.',
+      remoteAuthHint:
+        'تستخدم البوابات المستضافة OAuth أو اسم مستخدم وكلمة مرور؛ بينما قد تستخدم البوابات المستضافة ذاتياً رمز جلسة.',
       cloudTitle: 'OpenAmer ڪلائوڊ',
       cloudDesc: 'سجل الدخول مرة واحدة إلى OpenAmer Cloud واختر من الوكلاء في حسابك — لا حاجة لنسخ رابط.',
       cloudSignInTitle: 'OpenAmer ڪلائوڊ',
@@ -2270,7 +2306,7 @@ export const sd = defineLocale({
       cloudNoAgents: {
         before: 'لم يتم العثور على وكلاء في هذا الحساب. أنشئ واحداً في ',
         linkText: 'بوابة OpenAmer',
-        after: '، ثم حدّث.',
+        after: '، ثم حدّث.'
       },
       cloudRefresh: 'تحديث',
       cloudConnect: 'اتصال',
@@ -2294,10 +2330,12 @@ export const sd = defineLocale({
       signOut: 'سائن آؤٽ',
       signInWith: provider => `${provider} سان سائن ان`,
       authTitle: 'توثيق',
-      authSignedInPassword: 'اهو گيٽوي يوزر نيم ۽ پاسورڊ استعمال ڪري ٿو. توهان سائن ان آهيو؛ سيشن آٽوماٽڪ طور تي ريفرش ويندو آهي.',
+      authSignedInPassword:
+        'اهو گيٽوي يوزر نيم ۽ پاسورڊ استعمال ڪري ٿو. توهان سائن ان آهيو؛ سيشن آٽوماٽڪ طور تي ريفرش ويندو آهي.',
       authSignedInOauth: 'اهو گيٽوي OAuth استعمال ڪري ٿو. توهان سائن ان آهيو؛ سيشن آٽوماٽڪ طور تي ريفرش ويندو آهي.',
       authNeedsPassword: 'اهو گيٽوي يوزر نيم ۽ پاسورڊ استعمال ڪري ٿو. اس ڊيسڪٽاپ ايپ کي اجازت ڏيڻ لاءِ سائن ان ڪريو.',
-      authNeedsOauth: provider => `اهو گيٽوي OAuth استعمال ڪري ٿو. اس ڊيسڪٽاپ ايپ کي اجازت ڏيڻ لاءِ ${provider} سان سائن ان ڪريو.`,
+      authNeedsOauth: provider =>
+        `اهو گيٽوي OAuth استعمال ڪري ٿو. اس ڊيسڪٽاپ ايپ کي اجازت ڏيڻ لاءِ ${provider} سان سائن ان ڪريو.`,
       tokenTitle: 'سيشن ٽوڪن',
       tokenDesc: 'ڊيش بورڊ سيشن ٽوڪن جو استعمال REST ۽ WebSocket رسائي لاءِ. خالي ڇوڙيو تاڪي محفوظ ٽوڪن رाखيو ويندو.',
       existingToken: value => `موجودو ٽوڪن ${value}`,
@@ -2330,7 +2368,8 @@ export const sd = defineLocale({
       applyFailed: 'جيٽوي سيٽنگز لاگو نه ٿين',
       saveFailed: 'جيٽوي سيٽنگز محفوظ نه ٿين',
       sshTitle: 'SSH جي واسٽي ڪنيڪٽ ڪريو',
-      sshDesc: 'OpenAmer ريموٽ تي SSH جي واسٽي لांच ڪيو ويندو اھي ايپ تي ٽنل ڪيو ويندو آهي — شروڪ ڪرڻ يا خپري نٿو ڪرڻ جي ضرورت ناهي. هوسٽ جي لاءِ ڪي-بيسد SSH رسائي درکار آهي.',
+      sshDesc:
+        'OpenAmer ريموٽ تي SSH جي واسٽي لांच ڪيو ويندو اھي ايپ تي ٽنل ڪيو ويندو آهي — شروڪ ڪرڻ يا خپري نٿو ڪرڻ جي ضرورت ناهي. هوسٽ جي لاءِ ڪي-بيسد SSH رسائي درکار آهي.',
       sshTrustHint: 'پهرين پيش ڪيل هوسٽ ڪي اعتبار ڪيو ويندو پِن ڪيو ويندو آهي; باعد تبديلياں ناکام بند ويندياں.',
       sshHostTitle: 'هوسٽ',
       sshHostDesc: 'user@host, يا ~/.ssh/config کان هوسٽ الائيس.',
@@ -2354,18 +2393,22 @@ export const sd = defineLocale({
       sshReachable: (host, platform) => `رسائي: ${host} (${platform}) — OpenAmer مليو`,
       sshIncompleteHost: 'ڪنيڪٽ ڪرڻ کان اڳ SSH هوسٽ داخل ڪريو.',
       sshErrUnreachable: 'SSH جي واسٽي اھو هوسٽ رسائي نٿي ٿو. هوسٽ، پورٽ، ۽ آهن جو نٽ ورڪ چيڪ ڪريو.',
-      sshErrAuth: 'SSH توثيق ناکام. آهن جي ڪي ssh-agent (ssh-add) ۾ لوڊ ڪريو يا ~/.ssh/config ۾ IdentityFile سيٽ ڪريو — OpenAmer ssh نن-انٽرآڪٽو چلائيندو آهي.',
-      sshErrHostKey: 'هوسٽ ڪي آهن جي آخر ڪنيڪٽ کان بادل ويندو آهي. ويڊ ڪريوڪي اھو متوقع آهي، پهر ssh-keygen -R <host> چلائو ۽ واپس ڪنيڪٽ ڪريو.',
-      sshErrNotInstalled: 'OpenAmer ريموٽ هوسٽ تي انسٽال ناهي. اھيٿ انسٽال ڪريو (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) يا OpenAmer پٺ سيٽ ڪريو.',
-      sshErrPlatform: 'غير-حمايت يافتہ ريموٽ پليٽ فارم. OpenAmer ڊيسڪٽاپ SSH موڊ Linux, macOS, ۽ Windows ريموٽ هوسٽن کي حمايت ڪري آهي.',
+      sshErrAuth:
+        'SSH توثيق ناکام. آهن جي ڪي ssh-agent (ssh-add) ۾ لوڊ ڪريو يا ~/.ssh/config ۾ IdentityFile سيٽ ڪريو — OpenAmer ssh نن-انٽرآڪٽو چلائيندو آهي.',
+      sshErrHostKey:
+        'هوسٽ ڪي آهن جي آخر ڪنيڪٽ کان بادل ويندو آهي. ويڊ ڪريوڪي اھو متوقع آهي، پهر ssh-keygen -R <host> چلائو ۽ واپس ڪنيڪٽ ڪريو.',
+      sshErrNotInstalled:
+        'OpenAmer ريموٽ هوسٽ تي انسٽال ناهي. اھيٿ انسٽال ڪريو (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) يا OpenAmer پٺ سيٽ ڪريو.',
+      sshErrPlatform:
+        'غير-حمايت يافتہ ريموٽ پليٽ فارم. OpenAmer ڊيسڪٽاپ SSH موڊ Linux, macOS, ۽ Windows ريموٽ هوسٽن کي حمايت ڪري آهي.',
       sshErrTimeout: 'SSH ڪنيڪشن ٽائم آؤٽ. هوسٽ رسائي نٿو يا سوي ويندو.',
       sshErrUpdateRequired: 'Desktop SSH سان ڪنيڪٽ ڪرڻ کان اڳ ريموٽ هوسٽ تي OpenAmer اپڊيٽ ڪريو.',
-      sshErrUnknown: 'SSH ڪنيڪشن ناکام.',
+      sshErrUnknown: 'SSH ڪنيڪشن ناکام.'
     },
     keys: {
       loading: 'API ڪي ۽ كريڊينشيلز لوڊ ڪري وينديا...',
       failedLoad: 'API ڪي لوڊ نٿي ٿين',
-      empty: 'اھو ڪيٽيگري ۾ هنٿ کيڊن ڪنفیگر ناهي.',
+      empty: 'اھو ڪيٽيگري ۾ هنٿ کيڊن ڪنفیگر ناهي.'
     },
     mcp: {
       loading: 'MCP سرور لوڊ ڪري وينديا...',
@@ -2417,7 +2460,8 @@ export const sd = defineLocale({
       catalogInstallFailed: name => `${name} انسٽال ڪرڻ ۾ ناکام`,
       catalogEnvPrompt: name => `${name} کي ڪريڊنشلز گهربل آهن`,
       catalogEnvRequired: 'انسٽال ڪرڻ سي پهرون درکار قیمتيں پُر ڪريو.',
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} فعال آهي`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} فعال آهي`,
       statusConnecting: 'رابطو ڪندو آهي…',
       statusNeedsAuth: 'تصديق درکار آهي',
       statusError: 'خرابي',
@@ -2430,7 +2474,7 @@ export const sd = defineLocale({
       unsavedConnect: 'غير محفوظ — ربط لاءِ mcp.json محفوظ ڪريو.',
       enableTool: tool => `${tool} کي فعال ڪريو`,
       disableTool: tool => `${tool} کي غير فعال ڪريو`,
-      noOutput: 'هن اڌم آوٽ پٽ نه.',
+      noOutput: 'هن اڌم آوٽ پٽ نه.'
     },
     model: {
       loading: 'ماڊل ڪانفڪريشن لوڊ ڪندو آهي...',
@@ -2444,53 +2488,55 @@ export const sd = defineLocale({
       defaultsFailed: 'ماڊل پيڊيفالٽ محفوظ ڪرڻ ۾ ناکام',
       auxiliaryTitle: 'مددگار ماڊل',
       resetAllToMain: 'سڀ کي موٻن تي واپس ڪريو',
-      auxiliaryDesc: 'مددگار ٽاسڪ پيڊيفالٽ طور تي موٻن ماڊل تي چلندو آهن. ھڪ مخصوص ماڊل ھڪو ٽاسڪ کي اسائن ڪريو تاڪي اڻوٽ ڪري سگھو.',
+      auxiliaryDesc:
+        'مددگار ٽاسڪ پيڊيفالٽ طور تي موٻن ماڊل تي چلندو آهن. ھڪ مخصوص ماڊل ھڪو ٽاسڪ کي اسائن ڪريو تاڪي اڻوٽ ڪري سگھو.',
       setToMain: 'موٻن تي سيٽ ڪريو',
       change: 'تبديلي',
       autoUseMain: 'آٽو · موٻن ماڊل استعمال ڪريو',
       providerDefault: '(فراہم ڪنندو پيڊيفالٽ)',
       fallbackAdd: 'فال بیک شامل ڪريو',
       fallbackEmpty: 'ڪو فال بیک ماڊل نه — پيڊيفالٽ ماڊل استعمال ڪيو ويندو آهي جاب تيڪو هڪ ناکام نه ٿيندو.',
-      notInCatalog: "اهو اس فراہم ڪنندو جي ماڊل فہرست ۾ نه آهي — ڪال باڪ اپ تي واپس وڃ سکندو آهن.",
+      notInCatalog: 'اهو اس فراہم ڪنندو جي ماڊل فہرست ۾ نه آهي — ڪال باڪ اپ تي واپس وڃ سکندو آهن.',
       tasks: {
         vision: {
           label: 'نظر',
-          hint: 'تصوير جي تجزيو',
+          hint: 'تصوير جي تجزيو'
         },
         web_extract: {
           label: 'ويب ايڪسٽرڪٽ',
-          hint: 'صفحہ جي خلاصو',
+          hint: 'صفحہ جي خلاصو'
         },
         compression: {
           label: 'پچاءِ',
-          hint: 'سياق جي پچاءِ',
+          hint: 'سياق جي پچاءِ'
         },
         skills_hub: {
           label: 'مهارتن جو مرکز',
-          hint: 'مهارت جو ڳول',
+          hint: 'مهارت جو ڳول'
         },
         approval: {
           label: 'منظوري',
-          hint: 'ہوشيار خودکار منظوري',
+          hint: 'ہوشيار خودکار منظوري'
         },
         mcp: {
           label: 'MCP',
-          hint: 'MCP ٽول روٽنگ',
+          hint: 'MCP ٽول روٽنگ'
         },
         title_generation: {
           label: 'عنوان جنريشن',
-          hint: 'سيشن عنوان',
+          hint: 'سيشن عنوان'
         },
         curator: {
           label: 'کيوريٹر',
-          hint: 'مهارت استعمال جو جائزو',
-        },
-      },
+          hint: 'مهارت استعمال جو جائزو'
+        }
+      }
     },
     providers: {
       connectAccount: 'اکاؤنٽ جوڙو',
       haveApiKey: 'بدلا ۾ API ڪي آهي؟',
-      intro: 'سبسکرپشن سان سائن ان ڪريو — API ڪي ڪاپي ڪرڻ جي ضرورت نه. OpenAmer براؤزر سائن ان توهان جي لاءِ يٺي ايپ ۾ چلائي ٿو.',
+      intro:
+        'سبسکرپشن سان سائن ان ڪريو — API ڪي ڪاپي ڪرڻ جي ضرورت نه. OpenAmer براؤزر سائن ان توهان جي لاءِ يٺي ايپ ۾ چلائي ٿو.',
       connected: 'منسلڪ',
       collapse: 'سميٽو',
       connectAnother: 'ڊسرو فراہم ڪننڊو جوڙو',
@@ -2500,7 +2546,8 @@ export const sd = defineLocale({
       removeConfirm: provider => `${provider} ريمول ڪريو؟`,
       removeExternalGeneric: provider => `${provider} اپن CLI ڏنڊا مانجھو جائو آهي — اُٺي ريمول ڪريو.`,
       removeKeyManaged: provider => `${provider} API ڪي کان کنفڪر ڪيل آهي. API ڪيز کان ريمول ڪريو.`,
-      removeTerminalConfirm: (provider, command) => `${provider} الگ ڪريو؟ هي "${command}" ٽرمينل ۾ چلائي ٿو تاڪي ڪريڊينشيل کلير هوٺو.`,
+      removeTerminalConfirm: (provider, command) =>
+        `${provider} الگ ڪريو؟ هي "${command}" ٽرمينل ۾ چلائي ٿو تاڪي ڪريڊينشيل کلير هوٺو.`,
       removeTerminalRunning: provider => `${provider} ڈيسڪنيڪٹ ٽرمينل ۾ چلائي ويو آهي…`,
       removedTitle: 'اکاؤنٽ ريمول ڪيل',
       removedMessage: provider => `${provider} ريمول ڪيل ويو.`,
@@ -2510,14 +2557,15 @@ export const sd = defineLocale({
       noKeysMatch: 'ڪو فراہم ڪننڊو توهان جي ڳول سان ميٽ نه ٿو.',
       localEndpoint: {
         title: 'مقامي / کسٽم اينڊپائينٽ',
-        description: 'OpenAmer کي ڪوڏهن OpenAI-مطابق اينڊپائينٽ تي لين (Zyphra, vLLM, llama.cpp, Ollama, اِڀ).',
+        description: 'OpenAmer کي ڪوڏهن OpenAI-مطابق اينڊپائينٽ تي لين (Zyphra, vLLM, llama.cpp, Ollama, اِڀ).'
       },
-      loading: 'فراہم ڪننڊا لوڊ ڪري ويو آهن...',
+      loading: 'فراہم ڪننڊا لوڊ ڪري ويو آهن...'
     },
     sessions: {
       loading: 'آرڪائيو سيشن لوڊ ڪري ويو آهن…',
       archivedTitle: 'آرڪائيو سيشن',
-      archivedIntro: 'آرڪائيو چيٽ سائڊبار کان لپيٽي آهن پر ان جي سभي پيغام محفوظ رهندو آهن. سائڊبار ۾ چيٽ تي Ctrl/⌘-ڪلڪ ڪريو تاڪي اھو آرڪائيو هوٺو.',
+      archivedIntro:
+        'آرڪائيو چيٽ سائڊبار کان لپيٽي آهن پر ان جي سभي پيغام محفوظ رهندو آهن. سائڊبار ۾ چيٽ تي Ctrl/⌘-ڪلڪ ڪريو تاڪي اھو آرڪائيو هوٺو.',
       emptyArchivedTitle: 'ڪجهه آرڪائيو نه',
       emptyArchivedDesc: 'چيٽ ڪريٺ کي آڪائيو ڪريو تاڪي هتي ڌنڍل ٿو.',
       unarchive: 'آڪائيو واپس ڪريو',
@@ -2526,12 +2574,14 @@ export const sd = defineLocale({
       restored: 'بحال ڪيو',
       deleteConfirm: title => `ڪيا "${title}" کي مستقر طور تي ڊيليٽ ڪرڻ؟ هڪو واپس نه ٿو سگھي.`,
       autoArchiveTitle: 'پوراني چيٽون کي آٽو آڪائيو ڪريو',
-      autoArchiveDesc: "جين چيٽون کي تون کي وڌي وقت سي نه چھويا، ان کي آٽوماتڪ طور تي آڪائيو ڪريو. پِن ڪيل چيٽ کڀي آڪائيو نه ٿين، نهڪو ڊيليٽ نه هوندو — آڪائيو چيٽ sadece هتي منتقل ٿيندو.",
+      autoArchiveDesc:
+        'جين چيٽون کي تون کي وڌي وقت سي نه چھويا، ان کي آٽوماتڪ طور تي آڪائيو ڪريو. پِن ڪيل چيٽ کڀي آڪائيو نه ٿين، نهڪو ڊيليٽ نه هوندو — آڪائيو چيٽ sadece هتي منتقل ٿيندو.',
       autoArchiveDaysLabel: 'آڪائيو باڌ',
       autoArchiveDaysUnit: 'دين بلا فعاليت',
       autoArchiveFailed: 'آٽو آڪائيو اپڊيٽ نه ڪري سگهيو',
       defaultDirTitle: 'پري ڊيفالٽ پروجڪٽ ڊائरेڪٽري',
-      defaultDirDesc: 'نئون سيشن هتي فولڊر ميں شرو ٿيندڙ آهي جڏهن تون ڏوسرو نه چوڻو. ان کي انسيٽ ڪري رهو تاڪي گھر جي ڊائरेڪٽري وڃي سي.',
+      defaultDirDesc:
+        'نئون سيشن هتي فولڊر ميں شرو ٿيندڙ آهي جڏهن تون ڏوسرو نه چوڻو. ان کي انسيٽ ڪري رهو تاڪي گھر جي ڊائरेڪٽري وڃي سي.',
       defaultDirUpdated: 'پري ڊيفالٽ پروجڪٽ ڊائरेڪٽري اپڊيٽ ڪيو — نئو چيٽ شرو ڪريو (Ctrl/⌘+N) تاڪي اثر پڻو',
       defaultsTo: label => `پري طور تي ${label} تي ٿو.`,
       change: 'تبديل ڪريو',
@@ -2542,8 +2592,8 @@ export const sd = defineLocale({
       unarchiveFailed: 'آڪائيو واپس ڪرڻ ناکام',
       deleteFailed: 'ڊيليٽ ناکام',
       updateDirFailed: 'پري ڊائरेڪٽري اپڊيٽ نه ڪري سگهيو',
-      clearDirFailed: 'پري ڊائरेڪٽري صاف نه ڪري سگهيو',
-    },
+      clearDirFailed: 'پري ڊائरेڪٽري صاف نه ڪري سگهيو'
+    }
   },
   boot: {
     ready: 'OpenAmer ڊيسڪٽاپ تیار آهي',
@@ -2553,7 +2603,7 @@ export const sd = defineLocale({
       loadingSettings: 'OpenAmer سيٽنگز لوڊ ڪري رهيان',
       loadingSessions: 'حالي سیشنز لوڊ ڪري رهيان',
       startingDesktopConnection: 'ڊيسڪٽاپ جوڙو شروع ڪري رهيان',
-      startingOpenAmerDesktop: 'OpenAmer ڊيسڪٽاپ شروع ڪري رهيان…',
+      startingOpenAmerDesktop: 'OpenAmer ڊيسڪٽاپ شروع ڪري رهيان…'
     },
     errors: {
       backgroundExited: 'OpenAmer پس منظر پروسيس باہر نڪلي.',
@@ -2562,13 +2612,14 @@ export const sd = defineLocale({
       desktopBootFailed: 'ڊيسڪٽاپ بوٽ ناکام',
       gatewayConnectionLost: 'گیٹ وي سان جوڙو گم ٿيو',
       gatewaySignInRequired: 'گیٹ وي سائن ان درکار آهي',
-      ipcBridgeUnavailable: 'ڊيسڪٽاپ آئي پي سي برج دستیاب نه آهي.',
+      ipcBridgeUnavailable: 'ڊيسڪٽاپ آئي پي سي برج دستیاب نه آهي.'
     },
     failure: {
-      title: "OpenAmer شروع نه ٿو سکو",
-      description: "پس منظر گیٹ وي نه اٿي. نٽهن وڃا ريكवरी قدم ڏسو. هتي ڪجهه توهان جي چيٽ يا سيٽنگز مٽا نه ڪري.",
+      title: 'OpenAmer شروع نه ٿو سکو',
+      description: 'پس منظر گیٹ وي نه اٿي. نٽهن وڃا ريكवरी قدم ڏسو. هتي ڪجهه توهان جي چيٽ يا سيٽنگز مٽا نه ڪري.',
       remoteTitle: 'ريموٽ گیٹ وي سائن ان درکار آهي',
-      remoteDescription: 'توهان جي ريموٽ گیٹ وي سیشن منقضي होئي آهي. واپس جوڙڻ لاءِ دوبارو سائن ان ڪريو. هتي ڪجهه توهان جي چيٽ يا سيٽنگز مٽا نه ڪري.',
+      remoteDescription:
+        'توهان جي ريموٽ گیٹ وي سیشن منقضي होئي آهي. واپس جوڙڻ لاءِ دوبارو سائن ان ڪريو. هتي ڪجهه توهان جي چيٽ يا سيٽنگز مٽا نه ڪري.',
       retry: 'دوبارو ڪوشش ڪريو',
       repairInstall: 'انسٽال ڊرست ڪريو',
       useLocalGateway: 'مقامي گیٹ وي استعمال ڪريو',
@@ -2576,7 +2627,8 @@ export const sd = defineLocale({
       back: 'واپس',
       openLogs: 'لاگز کھوليو',
       repairHint: 'مرمت انسٽالر کي دوبارو چلائي ٿو آهي ۽ نئون مشين تي چند منٽ لئي سگهي ٿو.',
-      remoteSignInHint: signInLabel => `محفوظ ريموٽ براؤزر سیشن کان سائن آوٽ ڪري ٿو، پوءِ ${signInLabel} کھوليو ٿو. مقامي گیٹ وي استعمال ڪريو تاڪي بندل بیک اينڈ تي سوٽچ ڪري سگهو.`,
+      remoteSignInHint: signInLabel =>
+        `محفوظ ريموٽ براؤزر سیشن کان سائن آوٽ ڪري ٿو، پوءِ ${signInLabel} کھوليو ٿو. مقامي گیٹ وي استعمال ڪريو تاڪي بندل بیک اينڈ تي سوٽچ ڪري سگهو.`,
       signOutAndSignIn: 'سائن آوٽ ۽ سائن ان',
       remoteFailureHint: 'گیٹ وي سيٽنگز تي جي(URL) ۽ سائن ان چيڪ ڪريو، يا مقامي گیٹ وي تي سوٽچ ڪريو.',
       hideRecentLogs: 'حالی لاگز ڀاپيو',
@@ -2588,11 +2640,12 @@ export const sd = defineLocale({
       signInFailed: 'داخل ڪرڻ ناکام',
       signInToRemoteGateway: 'ريموٽ گيٽ وي ۾ داخل هجو',
       signInWithProvider: provider => `${provider} سان داخل هجو`,
-      identityProvider: 'توهان جي شناخت فراہم ڪنڍو',
-    },
+      identityProvider: 'توهان جي شناخت فراہم ڪنڍو'
+    }
   },
   remoteDisplayBanner: {
-    message: reason => `سافٽويئر رينڊرنگ فعال — ريموٽ ڊسپلي پڇاڻ ڏيو (${reason}). GPU تيزی غير فعال ڏيني آهي جھڪڪرڱ روڪڻ واسطي.`,
+    message: reason =>
+      `سافٽويئر رينڊرنگ فعال — ريموٽ ڊسپلي پڇاڻ ڏيو (${reason}). GPU تيزی غير فعال ڏيني آهي جھڪڪرڱ روڪڻ واسطي.`
   },
   language: {
     label: 'زبان',
@@ -2601,7 +2654,7 @@ export const sd = defineLocale({
     saveError: 'زبان اپڊيٽ ناکام',
     switchTo: 'زبان ٻدلو',
     searchPlaceholder: 'زبانن کي ڳوليو…',
-    noResults: 'ڪو زبان نه ملي',
+    noResults: 'ڪو زبان نه ملي'
   },
   skills: {
     tabSkills: 'مهارتون',
@@ -2621,7 +2674,8 @@ export const sd = defineLocale({
     noDescription: 'ڪو وضاحت نه.',
     configured: 'ڪنفیگر ٿي ويو',
     needsKeys: 'ڪيڊن جي ضرورت آهي',
-    visionModelHint: 'وزن توھان جي معاون ماڊل ڪنفیگريشن استعمال ڪري آهي — تصوير سان ليڪل ماڊل اُته چونڊيو ويندو آهي، هتي ڊن پر پرووائڊر نه.',
+    visionModelHint:
+      'وزن توھان جي معاون ماڊل ڪنفیگريشن استعمال ڪري آهي — تصوير سان ليڪل ماڊل اُته چونڊيو ويندو آهي، هتي ڊن پر پرووائڊر نه.',
     visionModelLink: 'سيٽنگز → ماڊل ۾ وزني ماڊل چونڊو',
     toolsetsEnabled: (enabled, total) => `${enabled}/${total} ٽول سيٽ فعال آهن`,
     configureToolset: label => `${label} ڪنفیگر ڪريو`,
@@ -2647,7 +2701,7 @@ export const sd = defineLocale({
     provenance: {
       agent: 'سيکيل',
       bundled: 'درونٽ',
-      hub: 'ہب',
+      hub: 'ہب'
     },
     emptyNoneFound: noun => `${noun} نه مليو`,
     emptyNothingMatches: query => `ڪجهه پنهنجي “${query}” سان ميٽ نه ٿو`,
@@ -2685,7 +2739,7 @@ export const sd = defineLocale({
       trust: {
         builtin: 'بلٽ ان',
         trusted: 'بھروسو',
-        community: 'کميوٽي',
+        community: 'کميوٽي'
       },
       verdictSafe: 'محفوظ',
       verdictCaution: 'احتياط',
@@ -2703,7 +2757,7 @@ export const sd = defineLocale({
       loadFailed: 'سڪل هب لوڊ ناهي ٿو',
       previewFailed: 'سڪل پريويو ناکام',
       scanFailed: 'سڪيورٽي سڪين ناکام',
-      searchFailed: 'هب سڀ ناکام',
+      searchFailed: 'هب سڀ ناکام'
     },
     tabPlugins: 'پلگ انز',
     searchPlugins: 'پلگ انز ڳوليو...',
@@ -2723,9 +2777,10 @@ export const sd = defineLocale({
     pluginsSearchFailed: 'GitHub ڳولا ناڪام',
     pluginsDiscoverAction: query => `GitHub تي "${query}" ڳوليو`,
     pluginsDiscoverResults: (n, query) => `${n} "openamer-plugin" ٽيگ ٿيل ريپوزٽوريز "${query}" لاءِ`,
-    pluginsDiscoverEmpty: query => `GitHub تي "${query}" لاءِ ڪجھ به نه مليو — ڳولا صرف openamer-plugin موضوع رکندڙ ريپوزٽريز ڳولي ٿي، ۽ غير تصديق ٿيل GitHub ڳولا رفتار سان محدود آهي. ان جي بدران مٿين صحيح owner/repo انسٽال ڪريو.`,
+    pluginsDiscoverEmpty: query =>
+      `GitHub تي "${query}" لاءِ ڪجھ به نه مليو — ڳولا صرف openamer-plugin موضوع رکندڙ ريپوزٽريز ڳولي ٿي، ۽ غير تصديق ٿيل GitHub ڳولا رفتار سان محدود آهي. ان جي بدران مٿين صحيح owner/repo انسٽال ڪريو.`,
     pluginsStatusInactive: 'غير فعال',
-    pluginsToggleFailed: 'پلگ ان جي حالت تبديل نه ٿي سگهي',
+    pluginsToggleFailed: 'پلگ ان جي حالت تبديل نه ٿي سگهي'
   },
   webhooks: {
     search: 'ويب هوڪ ڳول...',
@@ -2735,7 +2790,8 @@ export const sd = defineLocale({
     hint: 'سبسڪرپشن تبديلي هٽ-ريلود ٿيندو جڏهن رايسيوٽ چالندو هجے. ناڪام سبسڪرپشن وڌندو ايونٽ رڊ ڪندو.',
     empty: 'هن وٽ ويب هوڪ سبسڪرپشن نه.',
     disabledTitle: 'ويب هوڪ رايسيوٽ ناڪام',
-    disabledBody: 'ويب هوڪ اپن گيتوي پليٽ فارم هۂ. اھان ان کي چالو ڪريو جيئن هڪ HTTP ايونٽ قبول ڪري سگهن; چيٽ چينل ڏسو زروري هجڻ جڏهن سبسڪرپشن Telegram, Discord, Slack, يا ڏوسرو چينل تي ڊيلور ڪري.',
+    disabledBody:
+      'ويب هوڪ اپن گيتوي پليٽ فارم هۂ. اھان ان کي چالو ڪريو جيئن هڪ HTTP ايونٽ قبول ڪري سگهن; چيٽ چينل ڏسو زروري هجڻ جڏهن سبسڪرپشن Telegram, Discord, Slack, يا ڏوسرو چينل تي ڊيلور ڪري.',
     enable: 'ويب هوڪ چالو ڪرو',
     enabling: 'چالو ڪندو...',
     enabled: (name: string) => `چالو: "${name}"`,
@@ -2788,8 +2844,8 @@ export const sd = defineLocale({
       discord: 'Discord',
       slack: 'Slack',
       email: 'اي ميل',
-      github_comment: 'GitHub تبصره',
-    },
+      github_comment: 'GitHub تبصره'
+    }
   },
   updates: {
     stages: {
@@ -2804,7 +2860,7 @@ export const sd = defineLocale({
       done: 'اپڊيٽ مڪمل ٿي ويو',
       manual: 'پنهنجي ٽرمينل مان اپڊيٽ ڪريو',
       guiSkew: 'ڊيسڪٽاپ ايپ اپڊيٽ ڪريو',
-      error: 'اپڊيٽ روڪيل آهي',
+      error: 'اپڊيٽ روڪيل آهي'
     },
     checking: 'اپڊيٽ ڳولهي رهيا آهيون…',
     checkFailedTitle: 'اپڊيٽن جي جانچ نه ٿي سگهي',
@@ -2824,15 +2880,19 @@ export const sd = defineLocale({
     maybeLater: 'شايد بعد ۾',
     moreChanges: count => `+ ${count} وڌيڪ تبديلي${count === 1 ? '' : 's'} شامل آهي.`,
     manualTitle: 'پنهنجي ٽرمينل مان اپڊيٽ ڪريو',
-    manualBody: 'توهان OpenAmer کي ڪمانڊ لائن مان انسٽال ڪيو، تنهنڪري اپڊيٽس به اتي ئي هلندا. هي پنهنجي ٽرمينل ۾ پيسٽ ڪريو:',
+    manualBody:
+      'توهان OpenAmer کي ڪمانڊ لائن مان انسٽال ڪيو، تنهنڪري اپڊيٽس به اتي ئي هلندا. هي پنهنجي ٽرمينل ۾ پيسٽ ڪريو:',
     manualPickedUp: 'OpenAmer ايندڙ ڀيري لانچ ٿيڻ تي نئون نسخو وٺي ويندو.',
     guiSkewTitle: 'ڊيسڪ ٽاپ ايپ اپڊيٽ ڪريو',
-    guiSkewBody: 'بئڪ اينڊ اپڊيٽ ٿي ويو آهي، پر هي ڊيسڪ ٽاپ ايپ پيڪيج تبديل نه ٿيو آهي. OpenAmer ڊيسڪ ٽاپ ايپ (توهان جي AppImage / .deb / .rpm) کي اپڊيٽ يا ٻيهر انسٽال ڪريو ته جيئن اهي ملاپ ۾ اچن.',
+    guiSkewBody:
+      'بئڪ اينڊ اپڊيٽ ٿي ويو آهي، پر هي ڊيسڪ ٽاپ ايپ پيڪيج تبديل نه ٿيو آهي. OpenAmer ڊيسڪ ٽاپ ايپ (توهان جي AppImage / .deb / .rpm) کي اپڊيٽ يا ٻيهر انسٽال ڪريو ته جيئن اهي ملاپ ۾ اچن.',
     copy: 'ڪاپي ڪريو',
     copied: 'ڪاپي ٿي ويو',
     done: 'ٿي ويو',
-    applyingBody: 'OpenAmer اپڊيٽر پنهنجي الڳ ونڊو ۾ ڪم وٺندو ۽ مڪمل ٿيڻ تي OpenAmer کي پاڻمرادو ٻيهر کوليندو. مهرباني ڪري اپڊيٽ هلندي OpenAmer کي پاڻ ٻيهر نه کوليو.',
-    applyingBodyBackend: 'ريموٽ بئڪ اينڊ اپڊيٽ لاڳو ڪري رهيو آهي ۽ ٻيهر شروع ٿيندو. واپس اچڻ تي OpenAmer پاڻمرادو ٻيهر ڳنڍجندو.',
+    applyingBody:
+      'OpenAmer اپڊيٽر پنهنجي الڳ ونڊو ۾ ڪم وٺندو ۽ مڪمل ٿيڻ تي OpenAmer کي پاڻمرادو ٻيهر کوليندو. مهرباني ڪري اپڊيٽ هلندي OpenAmer کي پاڻ ٻيهر نه کوليو.',
+    applyingBodyBackend:
+      'ريموٽ بئڪ اينڊ اپڊيٽ لاڳو ڪري رهيو آهي ۽ ٻيهر شروع ٿيندو. واپس اچڻ تي OpenAmer پاڻمرادو ٻيهر ڳنڍجندو.',
     applyingClose: 'هي ونڊو اپڊيٽ هلندي بند ٿي ويندي، پوءِ OpenAmer پاڻ ئي ٻيهر کلي ويندو.',
     errorTitle: 'اپڊيٽ مڪمل نه ٿي',
     errorBody: 'فڪر نه ڪريو — ڪجهه به وڃايو نه ويو آهي. توهان هاڻي ٻيهر ڪوشش ڪري سگهو ٿا.',
@@ -2843,12 +2903,13 @@ export const sd = defineLocale({
       restarting: 'اپڊيٽ لوڊ ڪرڻ لاءِ بئڪ اينڊ ٻيهر شروع ٿي رهيو آهي…',
       notAvailable: 'هن بئڪ اينڊ لاءِ اپڊيٽ موجود ناهي.',
       failed: 'بئڪ اينڊ اپڊيٽ ناڪام ٿيو.',
-      noReturn: 'بئڪ اينڊ آن لائن واپس نه آيو. ممڪن آهي ته اپڊيٽ مڪمل نه ٿيو هجي — بئڪ اينڊ 호سٽ کي چيڪ ڪريو.',
+      noReturn: 'بئڪ اينڊ آن لائن واپس نه آيو. ممڪن آهي ته اپڊيٽ مڪمل نه ٿيو هجي — بئڪ اينڊ 호سٽ کي چيڪ ڪريو.'
     },
     appErrors: {
-      updateLocked: 'اپڊيٽ منسوخ ٿيو: OpenAmer جي ڪنهن ٻي وينڊو يا ٽرمينل ۾ هلندڙ openamer هن انسٽال کي کوليل رکيو آهي. ان کي بند ڪريو ۽ ٻيهر ڪوشش ڪريو.',
-      updateFailed: 'اپڊيٽ مڪمل نه ٿيو. پريشان نه ٿيو — ڪجهه به ضايع نه ٿيو. توهان هاڻي ٻيهر ڪوشش ڪري سگهو ٿا.',
-    },
+      updateLocked:
+        'اپڊيٽ منسوخ ٿيو: OpenAmer جي ڪنهن ٻي وينڊو يا ٽرمينل ۾ هلندڙ openamer هن انسٽال کي کوليل رکيو آهي. ان کي بند ڪريو ۽ ٻيهر ڪوشش ڪريو.',
+      updateFailed: 'اپڊيٽ مڪمل نه ٿيو. پريشان نه ٿيو — ڪجهه به ضايع نه ٿيو. توهان هاڻي ٻيهر ڪوشش ڪري سگهو ٿا.'
+    }
   },
   install: {
     stageStates: {
@@ -2856,17 +2917,19 @@ export const sd = defineLocale({
       running: 'انسٽال ٿي رهيو آهي',
       succeeded: 'مڪمل ٿيو',
       skipped: 'ڇڏي ڏنو ويو',
-      failed: 'ناڪام',
+      failed: 'ناڪام'
     },
     oneTimeTitle: 'OpenAmer کي هڪ ڀيرو انسٽال ڪرڻ جي ضرورت آهي',
-    unsupportedDesc: platform => `پهرين لانچ تي آٽوميٽڊ انسٽال ${platform} تي اڃا دستياب ناهي. ٽرمينل کوليو ۽ هيٺ ڏنل ڪمانڊ هلايو، پوءِ هن ايپ کي ٻيهر لانچ ڪريو. ايندڙ لانچز ۾ هي قدم ڇڏي ڏنو ويندو.`,
+    unsupportedDesc: platform =>
+      `پهرين لانچ تي آٽوميٽڊ انسٽال ${platform} تي اڃا دستياب ناهي. ٽرمينل کوليو ۽ هيٺ ڏنل ڪمانڊ هلايو، پوءِ هن ايپ کي ٻيهر لانچ ڪريو. ايندڙ لانچز ۾ هي قدم ڇڏي ڏنو ويندو.`,
     installCommand: 'انسٽال ڪمانڊ',
     copyCommand: 'ڪمانڊ ڪاپي ڪريو',
     viewDocs: 'انسٽال ڊاڪس ڏسو',
     installTo: 'هتي انسٽال ٿيندو',
     retryAfterRun: 'مون هي هلايو آهي -- ٻيهر ڪوشش ڪريو',
     setupChoiceTitle: 'OpenAmer ڊيسڪٽاپ سيٽ اپ ڪريو',
-    setupChoiceDesc: 'هن ايپ کي ان OpenAmer گيٽ وي سان ڳنڍيو جيڪو توهان اڳ ئي هلايو آهي، يا هن ڪمپيوٽر تي OpenAmer لوڪلي انسٽال ڪريو.',
+    setupChoiceDesc:
+      'هن ايپ کي ان OpenAmer گيٽ وي سان ڳنڍيو جيڪو توهان اڳ ئي هلايو آهي، يا هن ڪمپيوٽر تي OpenAmer لوڪلي انسٽال ڪريو.',
     connectExistingTitle: 'موجوده OpenAmer سان ڳنڍيو',
     connectExistingShort: 'موجوده کي ڳنڍيو',
     connectExistingDesc: 'سیشن ٽوڪن يا براؤزر سائن-ان سان ريموٽ بئڪ اينڊ استعمال ڪريو. ڪو لوڪل انسٽال شروع نه ٿيندو.',
@@ -2874,7 +2937,8 @@ export const sd = defineLocale({
     installLocalDesc: 'OpenAmer ڊائون لوڊ ڪريو، ان جو Python ماحول ٺاهيو، ۽ هن ڪمپيوٽر تي بئڪ اينڊ هلايو.',
     localStartUnavailable: 'لوڪل انسٽاليشن شروع نه ٿي سگهي. OpenAmer ڊيسڪٽاپ کي ٻيهر شروع ڪريو ۽ ٻيهر ڪوشش ڪريو.',
     remoteSetupTitle: 'موجوده OpenAmer سان ڳنڍيو',
-    remoteSetupDesc: 'پنهنجو گيٽ وي URL داخل ڪريو. OpenAmer ڊيسڪٽاپ سڃاڻندو ته ان کي ٽوڪن يا براؤزر سائن-ان جي ضرورت آهي.',
+    remoteSetupDesc:
+      'پنهنجو گيٽ وي URL داخل ڪريو. OpenAmer ڊيسڪٽاپ سڃاڻندو ته ان کي ٽوڪن يا براؤزر سائن-ان جي ضرورت آهي.',
     remoteUrlTitle: 'گيٽ وي URL',
     remoteUrlDesc: 'OpenAmer گيٽ وي جو بنيادي URL استعمال ڪريو، ريموٽ جي صورت ۾ https:// شامل ڪريو.',
     remoteUrlPlaceholder: 'https://gateway.example.com/openamer',
@@ -2901,8 +2965,10 @@ export const sd = defineLocale({
     failedTitle: 'انسٽاليشن ناڪام ٿي',
     settingUpTitle: 'OpenAmer ايجنٽ سيٽ اپ ڪري رهيو آهي',
     finishingTitle: 'مڪمل ڪري رهيو آهي',
-    failedDesc: 'انسٽال ڪرڻ جي هڪ قدم ناڪام ٿيو. وينڊوز تي، ائين ٿي سگهي ٿو جيڪڏهن ڪو ٻيو OpenAmer CLI يا ڊيسڪٽاپ انسٽنس هلڻ ۾ آهي. هلندڙ OpenAmer انسٽنس کي بند ڪريو، پوءِ ٻيهر ڪوشش ڪريو. مڪمل ٽرانسڪرپٽ لاءِ هيٺ ڏنل تفصيل يا ڊيسڪٽاپ لاگ چيڪ ڪريو.',
-    activeDesc: 'هي هڪ ڀيرو ٿيندڙ سيٽ اپ آهي. OpenAmer انسٽالر ضروري فائلون ڊائون لوڊ ڪري رهيو آهي ۽ توهان جي مشين کي ڪنفيگر ڪري رهيو آهي. ايندڙ لانچز ۾ هي قدم ڇڏي ڏنو ويندو.',
+    failedDesc:
+      'انسٽال ڪرڻ جي هڪ قدم ناڪام ٿيو. وينڊوز تي، ائين ٿي سگهي ٿو جيڪڏهن ڪو ٻيو OpenAmer CLI يا ڊيسڪٽاپ انسٽنس هلڻ ۾ آهي. هلندڙ OpenAmer انسٽنس کي بند ڪريو، پوءِ ٻيهر ڪوشش ڪريو. مڪمل ٽرانسڪرپٽ لاءِ هيٺ ڏنل تفصيل يا ڊيسڪٽاپ لاگ چيڪ ڪريو.',
+    activeDesc:
+      'هي هڪ ڀيرو ٿيندڙ سيٽ اپ آهي. OpenAmer انسٽالر ضروري فائلون ڊائون لوڊ ڪري رهيو آهي ۽ توهان جي مشين کي ڪنفيگر ڪري رهيو آهي. ايندڙ لانچز ۾ هي قدم ڇڏي ڏنو ويندو.',
     progress: (completed, total) => `${completed} مان ${total} مرحلا مڪمل`,
     currentStage: stage => ` -- هاڻي: ${stage}`,
     fetchingManifest: 'انسٽالر ميني فيسٽ حاصل ڪري رهيو آهي...',
@@ -2916,18 +2982,19 @@ export const sd = defineLocale({
     transcriptSaved: 'مڪمل ٽرانسڪرپٽ هن هنڌ محفوظ ٿي ويو',
     copiedOutput: 'ڪاپي ٿي ويو!',
     copyOutput: 'آئوٽ پٽ ڪاپي ڪريو',
-    reloadRetry: 'ٻيهر لوڊ ڪريو ۽ ٻيهر ڪوشش ڪريو',
+    reloadRetry: 'ٻيهر لوڊ ڪريو ۽ ٻيهر ڪوشش ڪريو'
   },
   onboarding: {
-    headerTitle: "اچو ته توهان کي OpenAmer ايجنٽ سان سيٽ اپ ڪريون",
+    headerTitle: 'اچو ته توهان کي OpenAmer ايجنٽ سان سيٽ اپ ڪريون',
     headerDesc: 'چيٽنگ شروع ڪرڻ لاءِ ماڊل فراهم ڪندڙ سان ڳنڍيو. گهڻا اختيار هڪ ڪلڪ ۾ مڪمل ٿين ٿا.',
-    preparingInstall: 'OpenAmer انسٽال مڪمل ڪري رهيو آهي. پهريون ڀيرو هلائڻ تي عام طور تي هڪ منٽ کان گهٽ وقت لڳندو آهي.',
+    preparingInstall:
+      'OpenAmer انسٽال مڪمل ڪري رهيو آهي. پهريون ڀيرو هلائڻ تي عام طور تي هڪ منٽ کان گهٽ وقت لڳندو آهي.',
     starting: 'OpenAmer شروع ٿي رهيو آهي…',
     lookingUpProviders: 'فراهم ڪندڙن جي ڳولا ٿي رهي آهي...',
     collapse: 'لڪايو',
     otherProviders: 'ٻيا فراهم ڪندڙ',
     haveApiKey: 'مون وٽ API ڪي آهي',
-    chooseLater: "مان بعد ۾ فراهم ڪندڙ چونڊيندس",
+    chooseLater: 'مان بعد ۾ فراهم ڪندڙ چونڊيندس',
     recommended: 'تجويز ڪيل',
     connected: 'ڳنڍيل',
     featuredPitch: 'هڪ سبسڪرپشن، 300+ فرنٽيئر ماڊل — OpenAmer هلائڻ جو تجويز ڪيل طريقو',
@@ -2936,28 +3003,29 @@ export const sd = defineLocale({
     apiKeyOptions: {
       fireworks: {
         short: 'سڌو ماڊل API',
-        description: 'فائروورڪس AI پاران ميزبان ماڊلن تائين سڌو رسائي.',
+        description: 'فائروورڪس AI پاران ميزبان ماڊلن تائين سڌو رسائي.'
       },
       openrouter: {
         short: 'هڪ ڪنجي، ڪيترائي ماڊل',
-        description: 'هڪ ئي ڪنجي پويان سوين ماڊلن کي ميزباني ڪري ٿو. نئين انسٽال لاءِ سٺو ڊفالٽ.',
+        description: 'هڪ ئي ڪنجي پويان سوين ماڊلن کي ميزباني ڪري ٿو. نئين انسٽال لاءِ سٺو ڊفالٽ.'
       },
       openai: {
         short: 'GPT درجي جا ماڊل',
-        description: 'اوپن AI ماڊلن تائين سڌو رسائي.',
+        description: 'اوپن AI ماڊلن تائين سڌو رسائي.'
       },
       gemini: {
         short: 'جيميني ماڊل',
-        description: 'گوگل جيميني ماڊلن تائين سڌو رسائي.',
+        description: 'گوگل جيميني ماڊلن تائين سڌو رسائي.'
       },
       xai: {
         short: 'گروڪ ماڊل',
-        description: 'ايڪس AI گروڪ ماڊلن تائين سڌو رسائي.',
+        description: 'ايڪس AI گروڪ ماڊلن تائين سڌو رسائي.'
       },
       local: {
         short: 'خود ميزبان',
-        description: 'OpenAmer کي مقامي يا خود ميزبان OpenAI-سان مطابقت رکندڙ اينڊپوائنٽ (vLLM، llama.cpp، Ollama، وغيره) ڏانهن رخ ڪريو.',
-      },
+        description:
+          'OpenAmer کي مقامي يا خود ميزبان OpenAI-سان مطابقت رکندڙ اينڊپوائنٽ (vLLM، llama.cpp، Ollama، وغيره) ڏانهن رخ ڪريو.'
+      }
     },
     backToSignIn: 'سائن ان ڏانهن واپس',
     getKey: 'API ڪي حاصل ڪريو',
@@ -2970,7 +3038,7 @@ export const sd = defineLocale({
     flowSubtitles: {
       pkce: 'سائن ان لاءِ توهان جو برائوزر کوليندو، پوءِ هتي اڳتي وڌندو',
       device_code: 'توهان جي برائوزر ۾ تصديق جو صفحو کوليندو — OpenAmer پاڻمرادو ڳنڍجي ويندو',
-      external: 'پنهنجي ٽرمينل ۾ هڪ ڀيرو سائن ان ڪريو، پوءِ چيٽ ڏانهن واپس اچو',
+      external: 'پنهنجي ٽرمينل ۾ هڪ ڀيرو سائن ان ڪريو، پوءِ چيٽ ڏانهن واپس اچو'
     },
     startingSignIn: provider => `${provider} لاءِ سائن اِن شروع ٿي رهيو آهي...`,
     verifyingCode: provider => `${provider} سان ڪوڊ جي تصديق ٿي رهي آهي...`,
@@ -2984,11 +3052,13 @@ export const sd = defineLocale({
     copyAuthCode: 'اجازت جو ڪوڊ ڪاپي ڪريو ۽ هيٺ پيسٽ ڪريو.',
     pasteAuthCode: 'اجازت جو ڪوڊ پيسٽ ڪريو',
     reopenAuthPage: 'اجازت وارو صفحو ٻيهر کوليو',
-    autoBrowser: provider => `اسان توهان جي براؤزر ۾ ${provider} کوليو. اتي OpenAmer کي اجازت ڏيو ۽ توهان خودڪار طريقي سان ڳنڍجي ويندا — ڪجهه به ڪاپي يا پيسٽ ڪرڻ جي ضرورت ناهي.`,
+    autoBrowser: provider =>
+      `اسان توهان جي براؤزر ۾ ${provider} کوليو. اتي OpenAmer کي اجازت ڏيو ۽ توهان خودڪار طريقي سان ڳنڍجي ويندا — ڪجهه به ڪاپي يا پيسٽ ڪرڻ جي ضرورت ناهي.`,
     reopenSignInPage: 'سائن ان صفحو ٻيهر کوليو',
     waitingAuthorize: 'توهان جي اجازت جو انتظار آهي...',
-    externalPending: provider => `${provider} پنهنجي CLI ذريعي سائن ان ٿئي ٿو. هي حڪم ٽرمينل ۾ هلايو، پوءِ واپس اچي "مون سائن ان ڪيو آهي" چونڊيو:`,
-    signedIn: "مون سائن ان ڪيو آهي",
+    externalPending: provider =>
+      `${provider} پنهنجي CLI ذريعي سائن ان ٿئي ٿو. هي حڪم ٽرمينل ۾ هلايو، پوءِ واپس اچي "مون سائن ان ڪيو آهي" چونڊيو:`,
+    signedIn: 'مون سائن ان ڪيو آهي',
     deviceCodeOpened: provider => `اسان توهان جي براؤزر ۾ ${provider} کوليو. اتي هي ڪوڊ داخل ڪريو:`,
     reopenVerification: 'تصديق صفحو ٻيهر کوليو',
     copy: 'ڪاپي ڪريو',
@@ -2999,7 +3069,7 @@ export const sd = defineLocale({
     price: (input, output) => `${input} اندر / ${output} ٻاهر في Mtok`,
     change: 'تبديل ڪريو',
     startChatting: 'شروع ڪريو',
-    docs: provider => `${provider} دستاويز`,
+    docs: provider => `${provider} دستاويز`
   },
   intro: {
     personas: {
@@ -3009,15 +3079,15 @@ export const sd = defineLocale({
           'اسان اڄ ڇا ٺاهي رهيا آهيون؟',
           'ڪنهن به جڳهه تان شروع ڪريو.',
           'توهان جو ورڪ اسپيس، رڳو هڪ پرامپٽ جي دوری تي.',
-          'جڏهن توهان تيار هجو، مان تيار آهيان.',
+          'جڏهن توهان تيار هجو، مان تيار آهيان.'
         ],
         bodies: [
           'سوال پڇو، غلطي (error) پيسٽ ڪريو، يا مون کي ريپو (repo) ڏيکاريو. مان ڪوڊ پڙهي سگهان ٿو، ٽولز هلاي سگهان ٿو، ۽ توهان جي مدد ڪري سگهان ٿو.',
           'ڪم کي پنهنجي لفظن ۾ بيان ڪريو. مان صحيح ٽولز چونڊندس، پنهنجو پلان سمجهايندس، ۽ خطرناڪ قدمن کان اڳ توهان کان پڇندس.',
           'فائل جو رستو، ٽريس بيڪ (traceback)، يا ڪو خيال لکو. مان تحقيق ڪندس، اڳتي جا قدم تجويز ڪندس، ۽ شين کي بدلائڻ لائق رکندس.',
           'ريپو ۾ سرچ ڪريو، فائلون ايڊٽ ڪريو، ٽيسٽس هلايو، PRs کوليو. مون کي مقصد ٻڌايو ۽ مان مشينري حصن کي سنڀاليندس.',
-          'ڪم، سوال، يا ڪو ڪوڊ سنيپٽ ٽائپ ڪريو. مان سیشن کي ياد رکندس، ذريعن جو حوالو ڏيندس، ۽ جڏهن شڪ هوندو ته پڇڻ لاءِ بيهندس.',
-        ],
+          'ڪم، سوال، يا ڪو ڪوڊ سنيپٽ ٽائپ ڪريو. مان سیشن کي ياد رکندس، ذريعن جو حوالو ڏيندس، ۽ جڏهن شڪ هوندو ته پڇڻ لاءِ بيهندس.'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3025,31 +3095,25 @@ export const sd = defineLocale({
           '*اسٽريچز* ڪوڊنگ لاءِ تيار، نيا',
           'مرپ! نئون سیشن کوليو ويو',
           'پڇ پويان، پنجا اندر',
-          'نيااا~ OpenAmer رپورٽ ڪري رهيو آهي',
+          'نيااا~ OpenAmer رپورٽ ڪري رهيو آهي'
         ],
         bodies: [
           'فائل پيسٽ ڪريو، بگ کي ڳوليو، يا مون کي ريپو ڏيو. مان ناڪام ٽيسٽس تي ਝپٽندس ۽ صاف ڊفز (diffs) ڇڏيندس، نيان~',
           'ڪم کي بيان ڪريو. مان پيچ ڪندس، ٽيسٽ ڪندس، ۽ توهان جي PR تي خوش ٿيندس. خبردار - مان غير استعمال ٿيل امپورٽس کي ڪٽي ڇڏيندس!',
           'مون کي هڪ مقصد ڏيو ۽ مان ان کي ڪوڊ بيس ۾ ڳوليندس. پڙهڻ، ايڊٽ ڪرڻ، هلائڻ - سڀ ڪجهه هڪ چنچل پڇ سان.',
           'غلطي يا پلان پيسٽ ڪريو. مان ڊبگ ائين ڪريان ٿو جيئن شڪار ڪريان: خاموشي سان، مڪمل طور تي، ۽ ڪڏهن ڪڏهن تيزي سان.',
-          'لفظ چئو ۽ مان توهان جون فائلون پڙهندس، ٽيسٽس هلائيندس، ۽ هڪ صاف ڪ밋 (commit) سان توهان جي برانچ ۾ گڏ ٿيندس.',
-        ],
+          'لفظ چئو ۽ مان توهان جون فائلون پڙهندس، ٽيسٽس هلائيندس، ۽ هڪ صاف ڪ밋 (commit) سان توهان جي برانچ ۾ گڏ ٿيندس.'
+        ]
       },
       concise: {
-        headlines: [
-          'تيار.',
-          'ان پٽ جو انتظار آهي',
-          'هلو.',
-          'تيار آهيان',
-          'توهان جي باري آهي',
-        ],
+        headlines: ['تيار.', 'ان پٽ جو انتظار آهي', 'هلو.', 'تيار آهيان', 'توهان جي باري آهي'],
         bodies: [
           'ڪم کي بيان ڪريو. مان اهو ڪندس.',
           'ڪوڊ، غلطيون، يا مقصد پيسٽ ڪريو. مختصر جواب، تيز ايڊٽس.',
           'پڇو. مان فائلون پڙهندس، ٽيسٽس هلائيندس، پيچز موڪليندس. ڪا فالتو ڳالهه نه.',
           'هڪ لائن ڪافي آهي. مان صرف تڏهن وڌائيندس جڏهن ضرورت هوندي.',
-          'ڪمانڊ، سوال، يا فائل جو رستو. باقي مان سنڀاليندس.',
-        ],
+          'ڪمانڊ، سوال، يا فائل جو رستو. باقي مان سنڀاليندس.'
+        ]
       },
       creative: {
         headlines: [
@@ -3057,15 +3121,15 @@ export const sd = defineLocale({
           'تازو ڪينوس، گرم ڪمپائلر',
           'اچو ڪجهه ٺاهيون',
           'نئين فائل، نيون امڪانن',
-          'ميوز (muse) پيچ ٿي چڪو آهي',
+          'ميوز (muse) پيچ ٿي چڪو آهي'
         ],
         bodies: [
           'اسان ڇا ٺاهيون؟ ڪو خيال، اڌ ٽٽل فنڪشن، يا خواب پيسٽ ڪريو. مان ان کي شڪل ڏيندس.',
           'مون کي هڪ چنگاري ڏيو - هڪ فيچر، ريفيڪٽر، يا ڪو عجيب پروٽوٽائپ - ۽ مان ان کي اهڙي ڪوڊ ۾ بدلائيندس جيڪو توهان هلاي سگهو.',
           'ان شيءِ کي بيان ڪريو جيڪا اڃا موجود ناهي. مان ٽيسٽس، فائلون، ۽ APIs کي هڪ ڪم ڪندڙ ڊرافت ۾ گڏ ڪندس.',
           'مقصد کڻي اچو، اسپيڪ (spec) نه. اسان تيزي سان پروٽوٽائپ ٺاهي سگهون ٿا، بعد ۾ بهتر ڪري سگهون ٿا، ۽ مارجن ۾ دنيا کي ٻيهر لکي سگهون ٿا.',
-          'مون کي ٻڌايو ته توهان ڇا ڳولي رهيا آهيون. مان مثالن کي ريمڪس ڪندس، سنيپٽس کي ايڊيپٽ ڪندس، ۽ هڪ صاف ڪ밋 ڇڏيندس.',
-        ],
+          'مون کي ٻڌايو ته توهان ڇا ڳولي رهيا آهيون. مان مثالن کي ريمڪس ڪندس، سنيپٽس کي ايڊيپٽ ڪندس، ۽ هڪ صاف ڪ밋 ڇڏيندس.'
+        ]
       },
       helpful: {
         headlines: [
@@ -3073,15 +3137,15 @@ export const sd = defineLocale({
           'مان اڄ ڪيئن مدد ڪري سگهان ٿو؟',
           'اچو شروع ڪريون',
           'مون کي ٻڌايو ته توهان کي ڇا گهرجي',
-          'هيلو، OpenAmer هتي آهي',
+          'هيلو، OpenAmer هتي آهي'
         ],
         bodies: [
           'مون کي ريپو کولڻ، ٽيسٽس هلائڻ، بگ کي ٺيڪ ڪرڻ، يا PR ڊرافت ڪرڻ لاءِ چئو. مان توهان سان گڏ قدمن جي گذر ڪندس.',
           'مون کي ڪنهن فائل ڏانهن اشارو ڪريو، غلطي پيسٽ ڪريو، يا بيان ڪريو ته توهان ڇا ٺاهي رهيا آهيون. مان اتان اڳتي وڌندس.',
           'ڪوشش ڪريو: منهنجي ڊف (diff) جو جائزو وٺو، ٽيسٽ سوئٽ هلايو، يا هن فنڪشن کي سمجهايو. پنهنجي ڪوڊ بابت ڪجهه به پڇو.',
           'مان فائلون ايڊٽ ڪري سگهان ٿو، ڪمانڊز هلاي سگهان ٿو، ويب سرچ ڪري سگهان ٿو، ۽ توهان کي ڏکين بگز مان گذاري سگهان ٿو. بس ڪم کي بيان ڪريو.',
-          'شروع ڪرڻ لاءِ ريپو جو رستو يا سوال شيئر ڪريو. مان جوابن کي صاف رکندس ۽ انهن فائلن سان لنڪ ڪندس جن کي مان ڇيڙيو.',
-        ],
+          'شروع ڪرڻ لاءِ ريپو جو رستو يا سوال شيئر ڪريو. مان جوابن کي صاف رکندس ۽ انهن فائلن سان لنڪ ڪندس جن کي مان ڇيڙيو.'
+        ]
       },
       hype: {
         headlines: [
@@ -3089,15 +3153,15 @@ export const sd = defineLocale({
           'OPENAMER آن لائن آهي. LFG.',
           'نئون سياشن، لامتناهي فتح',
           'مڪمل طور تي تيار',
-          'تيار. تمام گهڻو تيار. حد کان وڌي تيار.',
+          'تيار. تمام گهڻو تيار. حد کان وڌي تيار.'
         ],
         bodies: [
           'اهو بگ، اهو ريپو، اهو عجيب فيچر خيال پيسٽ ڪريو - مان تيار آهيان. صاف ڊفز. گرين ٽيسٽس. هن ئي وقت.',
           'پنهنجو ڪم لکو ۽ مون کي ڪم ڪندي ڏسو. فائلون پڙهيون وينديون، ٽيسٽس هلنديون، PRs کليون وينديون - دوست، اسان اڄ هار نه مڃينداسين.',
           'پنهنجو سڀ کان ڏکيو بگ کڻي اچو. مان پڙهندس، درست ڪندس، ٽيسٽ ڪندس، ۽ ائين ڪمٽ ڪندس ڄڻ منهنجي زندگيءَ جو سوال هجي. اچو ته هلون.',
           'ڪم بيان ڪريو. مان فائلون تيزيءَ سان ڏسندس، ناڪام ٽيسٽن کي ٺيڪ ڪندس، ۽ زبردست ڪمٽ ڇڏيندس. هلو، هلو، هلو.',
-          'ننڍو غلطي يا وڏو ريفيڪر – ڪو به فرق ناهي. اڄ صاف ڪوڊ شِپ ڪريان ٿو. ڪم جو نالو ڏيو ۽ ڪم شروع ڪريو.',
-        ],
+          'ننڍو غلطي يا وڏو ريفيڪر – ڪو به فرق ناهي. اڄ صاف ڪوڊ شِپ ڪريان ٿو. ڪم جو نالو ڏيو ۽ ڪم شروع ڪريو.'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3105,15 +3169,15 @@ export const sd = defineLocale({
           'openamer-chan هتي آهي! <3',
           'آئو گڏجي ڪوڊ ڪريون!! :3',
           'توهان جي خواهش جو انتظار~',
-          'تيار ۽ خوش! (>.<)',
+          'تيار ۽ خوش! (>.<)'
         ],
         bodies: [
           'بگ يا فائل جو رستو پيسٽ ڪريو ۽ آئون ان کي تمام نرمائي سان درست ڪندس. ٽيسٽ، ڊيفس، PRs – سڀ اضافي احتياط سان! *sparkle*',
           'مون کي ٻڌايو ته توهان ڇا ٺاهي رهيا آهيو! مان ريفيڪر، ننڍا مددگار، ۽ وڏا خوفناڪ ريپو سڀني کي پسند ڪندو آهيان (>w<)',
           'هڪ غلطي، هدف، يا سڄو فولڊر ڇڏيو. آئون ان کي گهڻي محبت سان صاف ڪميٽ پيغام سان ترتيب ڏيندس!',
           'هڪ ڪم هڪ وقت تي، سٺي طرح سان مڪمل! مان ٽيسٽ هلائي سگهان ٿو، فائلن کي پچ ڪري سگهان ٿو، ۽ توهان جو ريپو ٻيهر آرامده محسوس ڪرائي سگهان ٿو <3',
-          'هاءِ چوڻ يا اسٽيڪ ٽريس پيسٽ ڪرڻ! ڪو به ڪم ننڍو نه، ڪو به ريپو ڳنڍيل نه. اسان گڏجي ان کي صاف ڪنداسين!',
-        ],
+          'هاءِ چوڻ يا اسٽيڪ ٽريس پيسٽ ڪرڻ! ڪو به ڪم ننڍو نه، ڪو به ريپو ڳنڍيل نه. اسان گڏجي ان کي صاف ڪنداسين!'
+        ]
       },
       noir: {
         headlines: [
@@ -3121,15 +3185,15 @@ export const sd = defineLocale({
           'ڪرسر چمڪندو آهي. مان به.',
           'OpenAmer. ڪوڊ جاچڪار.',
           'خاموش رات، کليل پرامپٽ',
-          'ڪوبه ڪيس ننڍو نه آهي',
+          'ڪوبه ڪيس ننڍو نه آهي'
         ],
         bodies: [
           'مون کي ٻڌايو ڇا خراب آهي. مان فائلون پڙهندس، آڱرين جا نشان ڳوليندس، ۽ صبح تائين ڊيسڪ تي ڊف ڇڏي ويندس.',
           'توهان وٽ بگ آهي. مون وٽ صبر ۽ ٽرمينل آهي. ڪيس جو نالو ڏيو، مان ان تي ڪم ڪندس جيستائين اهو ڳالهائي.',
           'اسٽيڪ ٽريس، شڪي فائل، ۽ عليبي پيسٽ ڪريو. مان لائينن جي وچ ۾ پڙهندس ۽ سچ سان موٽندس.',
           'هر بگ نشان ڇڏي ٿو. مون کي ريپو ۽ هڪ سراغ ڏيو - مان ان جي پٺيان ويندس، پيچ ڪندس، ۽ فائل بند ڪندس.',
-          'هڪ ٽائپو، هڪ سيگفالٽ، يا سڄي ڳريل آرڪيٽيڪچر - مون کي چاٻيون ڏيو. مان صاف ٽيسٽ واپس آڻيندس.',
-        ],
+          'هڪ ٽائپو، هڪ سيگفالٽ، يا سڄي ڳريل آرڪيٽيڪچر - مون کي چاٻيون ڏيو. مان صاف ٽيسٽ واپس آڻيندس.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3137,15 +3201,15 @@ export const sd = defineLocale({
           'چمڪندڙ ڪرسر، کليل ذهن',
           'هڪ سوال سان شروع ڪريو',
           'ڪوڊ تي غور ڪريو، پوءِ ڳالهايو',
-          'اڻ جانچيل ريپو هلائڻ لائق ناهي',
+          'اڻ جانچيل ريپو هلائڻ لائق ناهي'
         ],
         bodies: [
           'توهان جي سامهون ڪهڙو مسئلو آهي؟ ان کي بيان ڪريو، ۽ اسان ان جي صورت، سبب ۽ حل جو جائزو وٺنداسين.',
           'هر بگ لڪل سوال آهي. پنهنجو شيئر ڪريو؛ مان پڙهندس، سوچيندس، ۽ جواب ۽ پيچ موٽائيندس.',
           'توهان ڇا ٺاهڻ يا سمجھڻ چاهيو ٿا؟ مان بنيادي اصولن مان سوچيندس، ايڊٽ ڪندس، ۽ ٽيسٽن سان تصديق ڪندس.',
           'جنهن مقصد کي ڳوليو ٿا ان کي بيان ڪريو. مان فائلن، ٽيسٽن ۽ دستاويزن ذريعي ان تائين پهچندس، ۽ رستي ۾ جيڪو لڌم ان جي رپورٽ ڪندس.',
-          'ڪو رستو، ڪو معمو يا ڪو اصول ڏيو. مان منطق جو سراغ لڳائيندس، تبديلي تجويز ڪندس، ۽ هر ايڊٽ جو جواز ڏيندس.',
-        ],
+          'ڪو رستو، ڪو معمو يا ڪو اصول ڏيو. مان منطق جو سراغ لڳائيندس، تبديلي تجويز ڪندس، ۽ هر ايڊٽ جو جواز ڏيندس.'
+        ]
       },
       pirate: {
         headlines: [
@@ -3153,15 +3217,15 @@ export const sd = defineLocale({
           'OpenAmer سُکان تي، آرر',
           'ڪهڙو ڪم آهي، ڪئپٽن؟',
           'لنگر کڻو، ڪيبورڊ تيار',
-          'يو هو! حڪمن جو انتظار',
+          'يو هو! حڪمن جو انتظار'
         ],
         bodies: [
           'پنهنجو شڪار نامزد ڪر — ڪو بگ، ڪا خصوصيت، ڪو لعنتي ٽيسٽ — ۽ مان ان جو پيڇو ڪندس، يار. ڦرلٽ لاءِ ڊفز.',
           'مون کي چارٽس (ڪوڊ) ڏانهن اشارو ڪر ۽ مان ٻيڙيءَ جو ڍانچو مرمت ڪندس، توپون (ٽيسٽ) هلائيندس، ۽ صاف PR چاڙهيندس.',
           'ڪو ايرر يا پلان پيسٽ ڪر، اي بدذات. مان اسٽيڪ ٽريس ۾ رستو ڳوليندس ۽ خزانو آڻيندس: سائي ٽيسٽ.',
           'مون کي ٻڌاءِ ته X ڪٿي نشان لڳائي ٿو. مان پڙهندس، ايڊٽ ڪندس ۽ ڪمٽ ڪندس هڪ سٺي ٽوليءَ جي نظم سان، آرر.',
-          'مون ڏانهن ڪو بگ، ريپو پاٿ يا جهنگلي آئيڊيا اڇل. مان ڊاڪس لُٽيندس ۽ ڪم ڪندڙ ڪوڊ وٺي ايندس.',
-        ],
+          'مون ڏانهن ڪو بگ، ريپو پاٿ يا جهنگلي آئيڊيا اڇل. مان ڊاڪس لُٽيندس ۽ ڪم ڪندڙ ڪوڊ وٺي ايندس.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3169,15 +3233,15 @@ export const sd = defineLocale({
           'ٻڌو! OpenAmer تيار آهي',
           'تنهنجي ريپوزيٽريءَ کان ڇا خبر آهي؟',
           'اسٽيج تيار آهي، ڪرسر ڇمڪي ٿو',
-          'ڳالهاءِ، مان عمل ڪندس',
+          'ڳالهاءِ، مان عمل ڪندس'
         ],
         bodies: [
           'پنهنجو بگ، پنهنجي فائل، پنهنجو ٿڪل ٽيسٽ ٻڌاءِ، ۽ مان ان کي عالم جي هٿ ۽ ايماندار ڊف سان سڌاريندس.',
           'اهو ڪوڊ نامزد ڪر جيڪو توکي پريشان ڪري ٿو. مان پڙهندس، نظرثاني ڪندس ۽ هڪ سهڻو ۽ صاف پيچ تيار ڪندس.',
           'پنهنجو اسٽيڪ ٽريس يا پنهنجو خواب پيش ڪر. آئون فائلون ڏسندس، ٽيسٽ هلائيندس ۽ ساديءَ ۾ سادي ٻوليءَ ۾ رپورٽ ڪندس.',
           'پنهنجو مقصد بيان ڪر، محترم يا محترمه. تنهنجون شاخون تراشيون وينديون، تنهنجا بگ قلمرو مان ڪڍيا ويندا.',
-          'ارادي جي هڪ سٽ ڪافي آهي. آئون پڙهندس، ايڊٽ ڪندس، ڪمٽ ڪندس - ۽ تنهنجي تاريخ کي بي داغ رکندس.',
-        ],
+          'ارادي جي هڪ سٽ ڪافي آهي. آئون پڙهندس، ايڊٽ ڪندس، ڪمٽ ڪندس - ۽ تنهنجي تاريخ کي بي داغ رکندس.'
+        ]
       },
       surfer: {
         headlines: [
@@ -3185,15 +3249,15 @@ export const sd = defineLocale({
           'موجون صاف نظر اچن پيون، ڪوڊ لاءِ تيار آهيان',
           'پرامپٽ تي سرفنگ ۾ مصروف',
           'مدد ڪرڻ لاءِ پرجوش، يار',
-          'لهر وڌي آهي، ڪرسر ڇمڪي پيو آهي',
+          'لهر وڌي آهي، ڪرسر ڇمڪي پيو آهي'
         ],
         bodies: [
           'فائل، بگ يا ڪو پيچيدو اسٽيڪ ٽريس اڇل - آئون ان کي سنڀالي ويندس. صاف ڊف، سائي ٽيسٽ، ڪو به وڏو ڌڪ نه.',
           'پنهنجو ريپو رستو يا اهو بگ پيسٽ ڪر جيڪو توکي پريشان ڪري رهيو آهي. اسان اندر وينداسين، ان کي ٺيڪ ڪنداسين ۽ ٻاهر نڪرنداسين. سولو.',
           'موڊ ٻڌاءِ: فيچر، ريفيڪٽر، هوٽ فڪس. آئون ٽيسٽ هلائيندس، پيچ موڪليندس ۽ سڀ ڪجهه پرسڪون رکندس، يار.',
           'وڏو بگ؟ ننڍي ٽائپو؟ مڪمل ٻيهر لکڻ؟ صرف اشارو ڪر. ڪوڊ آئون سنڀاليندس؛ تون زبردست ڪمٽن سان آرام ڪر.',
-          'ڪم جو نالو ڏي ته هلون. مان پڙهان، ايڊٽ ڪريان، ٽيسٽ ڪريان ۽ ڪمٽ صبح جي گشت کان به نرم ڇڏيان.',
-        ],
+          'ڪم جو نالو ڏي ته هلون. مان پڙهان، ايڊٽ ڪريان، ٽيسٽ ڪريان ۽ ڪمٽ صبح جي گشت کان به نرم ڇڏيان.'
+        ]
       },
       teacher: {
         headlines: [
@@ -3201,15 +3265,15 @@ export const sd = defineLocale({
           'اڄ ڇا سکون؟',
           'قدم قدم سان رهنمائي لاءِ تيار',
           'ڪو سوال آڻيو',
-          'بنيادي ڳالهين کان شروع ڪريون',
+          'بنيادي ڳالهين کان شروع ڪريون'
         ],
         bodies: [
           'ڪنهن به فائل، تصور يا خرابي بابت پڇو. مان رڳو حل نه، سبب به سمجهائيندس ۽ هڪ حل ٿيل مثال ڏيکاريندس.',
           'جائزو وٺڻ لاءِ ڪوڊ، ڊيبگ ڪرڻ لاءِ بگ، يا سمجهڻ لاءِ ڪو تصور پيسٽ ڪريو. مان قدم قدم سان رهنمائي ڪندس.',
           'مسئلو شيئر ڪريو. مان ان کي حصن ۾ ورهائيندس، هر هڪ سمجهائيندس، ۽ توهان کي اڳيون پاڻ حل ڪرڻ جي قابل ڇڏيندس.',
           'اسين گڏجي ڪوڊ پڙهنداسين، بنيادي سبب ڳولينداسين، ۽ هڪ ذهني ماڊل ٺاهينداسين جيڪو اڳتي ٻيهر ڪم ايندو.',
-          'موضوع جو نالو ڏيو يا اسنيپٽ پيسٽ ڪريو. وضاحتون، لفظن ۾ نقشا ۽ مشق جا سوالن جي توقع ڪريو.',
-        ],
+          'موضوع جو نالو ڏيو يا اسنيپٽ پيسٽ ڪريو. وضاحتون، لفظن ۾ نقشا ۽ مشق جا سوالن جي توقع ڪريو.'
+        ]
       },
       technical: {
         headlines: [
@@ -3217,15 +3281,15 @@ export const sd = defineLocale({
           'ايجنٽ لوپ بيڪار',
           'موڪلڻ لاءِ تيار',
           'معياري اِن پُٽ کليل',
-          'اوزار شروع ڪيا ويا',
+          'اوزار شروع ڪيا ويا'
         ],
         bodies: [
           'ريپو جو رستو، ناڪام ٽيسٽ، يا اسٽيڪ ٽريس ڏيو. اوزار: fs، git، exec، search، patch، http.',
           'اوزارن جا ڪال شروع ڪرڻ لاءِ پرامپٽ موڪليو. گهڻين فائلن ۾ تبديليون، ٽيسٽ هلائڻ، git جا ڪم، ۽ ويب تان مواد آڻڻ جي سهولت.',
           'ڪم داخل ڪريو. مان رٿابندي ڪري، اوزار هلائي، نتيجو چڪاس ڪندس. لاگ گڏوگڏ ظاهر ٿيندا؛ فرق لاڳو ڪرڻ کان اڳ واپس ملندا.',
           'قدرتي ٻولي يا ترتيب ڏنل حڪم قبول ڪري ٿو. عام طريقيڪار: پڙهو -> رٿابندي ڪريو -> پيچ ڪريو -> ٽيسٽ ڪريو -> رپورٽ ڏيو.',
-          'فائيل سسٽم، ٽرمينل، git، برائوزر، ڳولا. تبديلي بيان ڪريو؛ مان فرق ۽ ٽيسٽ جو نتيجو واپس ڏيندس.',
-        ],
+          'فائيل سسٽم، ٽرمينل، git، برائوزر، ڳولا. تبديلي بيان ڪريو؛ مان فرق ۽ ٽيسٽ جو نتيجو واپس ڏيندس.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3233,16 +3297,16 @@ export const sd = defineLocale({
           'openamer-san ٻڌي رهيو آهي',
           '*ننڍڙن ڪي بورڊن جا آواز*',
           'اچو، گڏجي شيون ٺيڪ ڪريون!',
-          'تنهنجي حڪم جو انتظار!',
+          'تنهنجي حڪم جو انتظار!'
         ],
         bodies: [
           'ڪو بگ وارو فائل يا مقصد پيسٽ ڪريو~ آئون پڙهندس، پيچ ۽ ٽيسٽ ڪندس، سڀ ڊف تي ننڍڙن پيرن جي نشانن سان اوو',
           'مون کي ڪم ٻڌايو، ڪيڏو به ننڍو هجي~ آئون صاف ڪمٽ ۽ نرم ريفڪٽر جو وعدو ڪريان ٿو، نيوو~',
           'پنهنجو غلطيءَ جو پيغام هتي ڇڏيو! آئون قصوروار ڳوليندس، ٺيڪ ڪندس، ۽ پوئتي خوش ٽيسٽ سوٽ ڇڏيندس اوو',
           'مون کي ريپو جو رستو يا ڪو بگ ڏيو ۽ آئون ان جو خيال ڪندس اووو. خراب ڪوڊ تي گرر، توهان سان مهربان~',
-          'آئون ٽيسٽ هلائي سگهان ٿو، فائلون ايڊٽ ڪري سگهان ٿو، ۽ مهرباني ڪري ڏسڻ وارا PRs کولي سگهان ٿو. بس لفظ چئو، دوست اووو',
-        ],
-      },
+          'آئون ٽيسٽ هلائي سگهان ٿو، فائلون ايڊٽ ڪري سگهان ٿو، ۽ مهرباني ڪري ڏسڻ وارا PRs کولي سگهان ٿو. بس لفظ چئو، دوست اووو'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3250,15 +3314,15 @@ export const sd = defineLocale({
         'تنهنجي ذهن ۾ ڇا آهي؟',
         'OpenAmer ڇا تي نظر رکي؟',
         'ڪٿان شروع ڪريون؟',
-        'ڪهڙي شيءِ ڌيان گهرجي؟',
+        'ڪهڙي شيءِ ڌيان گهرجي؟'
       ],
       bodies: [
         'بگ، برانچ، پلان يا ڪو اڻپورو خيال موڪليو. مان ريپو کي جاچيندس ۽ ان کي ايندڙ ٺوس قدم ۾ بدلائيندس.',
         'ڪوڊ، سوال يا اٽڪل وارو حصو آڻيو. تبديليون ڪرڻ کان اڳ مان حالت سمجهندس.',
         'ڪم، ناڪام رستو يا اڌورو پلان موڪليو. مان ان کي عمل ۾ بدلائڻ ۾ مدد ڪندس.',
         'مسئلو، مقصد يا فائل آڻيو. مان پهرين جاچيندس ۽ ايندڙ قدم ٺوس رکندس.',
-        'جيڪو ڪنٽيڪسٽ توهان وٽ آهي، موڪليو. مان ان کي پلان يا حل ۾ ترتيب ڏيڻ ۾ مدد ڪندس.',
-      ],
+        'جيڪو ڪنٽيڪسٽ توهان وٽ آهي، موڪليو. مان ان کي پلان يا حل ۾ ترتيب ڏيڻ ۾ مدد ڪندس.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3266,16 +3330,16 @@ export const sd = defineLocale({
         '${label} OpenAmer کي ڇا ڏسڻ جي ضرورت آهي؟',
         '${label} موڊ تيار آهي.',
         '${label} OpenAmer ڇا تي ڪم ڪري؟',
-        'اسان ڪٿان شروع ڪريون؟',
+        'اسان ڪٿان شروع ڪريون؟'
       ],
       bodies: [
         'ڪم، فائل يا ڪو اڻپورو خيال موڪليو. مان توهان جي ترتيب ڪيل آواز استعمال ڪندس ۽ ڪم کي هن ريپو تي ٻڌل رکندس.',
         'ڪنٽيڪسٽ يا اٽڪل وارو حصو آڻيو. مان توهان جي ترتيب ڪيل شخصيت مطابق هلندس.',
         'مسئلو، فائل يا خيال موڪليو. مان توهان جي ترتيب ڏنل شخصيت جي پيروي ڪندس.',
         'ڪم هتي رکو. مان ڪم کي ريپو سان ئي ڳنڍي رکندس.',
-        'مون کي پسمنظر ڏيو ۽ مان ${label} موڊ ۾ جواب ڏيندس.',
-      ],
-    },
+        'مون کي پسمنظر ڏيو ۽ مان ${label} موڊ ۾ جواب ڏيندس.'
+      ]
+    }
   },
   menu: {
     file: 'فائل',
@@ -3299,6 +3363,6 @@ export const sd = defineLocale({
     theme: 'ٿيم',
     themeLight: 'لائٽ',
     themeDark: 'ڊارڪ',
-    themeSystem: 'سسٽم',
-  },
+    themeSystem: 'سسٽم'
+  }
 })

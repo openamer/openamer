@@ -5,11 +5,7 @@
  * repository at once. It is also clamped to the item count, so an empty list
  * starts no workers instead of one idle one.
  */
-export async function mapPool<T, R>(
-  items: readonly T[],
-  limit: number,
-  fn: (item: T) => Promise<R>
-): Promise<R[]> {
+export async function mapPool<T, R>(items: readonly T[], limit: number, fn: (item: T) => Promise<R>): Promise<R[]> {
   const results = new Array<R>(items.length)
   const workerCount = Math.min(Math.max(1, limit), items.length)
   let cursor = 0

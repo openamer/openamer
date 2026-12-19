@@ -12,10 +12,11 @@ export const my = defineLocale({
       kinds: {
         bundled: 'ပါဝင်သည်',
         disk: 'ဒစ်ခ်ပေါ်တွင်',
-        runtime: 'အလုပ်လုပ်အချိန်',
+        runtime: 'အလုပ်လုပ်အချိန်'
       },
       title: 'ဒက်စတော့ plugins များ',
-      blurb: 'ဤအက်ပ်တွင် ထည့်သွင်းထားသော UI extension များ — build နှင့်အတူ ပါရှိသည် သို့မဟုတ် desktop-plugins ဖိုဒါထဲသို့ ထည့်ထားသည် (OpenAmer ရေးသားထားသည်များ အပါအဝင်)။ ပိတ်လိုက်ပါက plugin ကို ချက်ချင်းဖြုတ်ချမည်ဖြစ်ပြီး restart ချပြီးနောက်တွင်လည်း ပိတ်ထားမည်ဖြစ်သည်။',
+      blurb:
+        'ဤအက်ပ်တွင် ထည့်သွင်းထားသော UI extension များ — build နှင့်အတူ ပါရှိသည် သို့မဟုတ် desktop-plugins ဖိုဒါထဲသို့ ထည့်ထားသည် (OpenAmer ရေးသားထားသည်များ အပါအဝင်)။ ပိတ်လိုက်ပါက plugin ကို ချက်ချင်းဖြုတ်ချမည်ဖြစ်ပြီး restart ချပြီးနောက်တွင်လည်း ပိတ်ထားမည်ဖြစ်သည်။',
       count: n => `${n} ထည့်သွင်းထားသည်`,
       openFolder: 'plugins ဖိုဒါကို ဖွင့်ရန်',
       rescan: 'ပြန်လည်စစ်ဆေးရန်',
@@ -23,48 +24,50 @@ export const my = defineLocale({
       enable: 'ဖွင့်ရန်',
       disable: 'ပိတ်ရန်',
       failed: 'မအောင်မြင်ပါ',
-      manage: 'agent plugins များကို စီမံရန်',
+      manage: 'agent plugins များကို စီမံရန်'
     },
     notifications: {
       title: 'အကြောင်းကြားချက်များ',
-      intro: 'အမှီအယုံ ဒီးကတ် အကြောင်းကြားချက်များ။ အက်ပ်အတွင်း ချက်ပြမှုများမှ သီးခြားသည်။ ဤသည်များသည် စက်လုံးအတွက် ဒေသမှာသာ ဖြစ်ပြီး ကျော်ကြောင်းတိုင်းက ကိုယ်ပိုင် ဆက်တင်များကို သိမ်းဆည်းထားပါမည်။',
+      intro:
+        'အမှီအယုံ ဒီးကတ် အကြောင်းကြားချက်များ။ အက်ပ်အတွင်း ချက်ပြမှုများမှ သီးခြားသည်။ ဤသည်များသည် စက်လုံးအတွက် ဒေသမှာသာ ဖြစ်ပြီး ကျော်ကြောင်းတိုင်းက ကိုယ်ပိုင် ဆက်တင်များကို သိမ်းဆည်းထားပါမည်။',
       enableAll: 'အကြောင်းကြားချက်များ ဖွင့်ရန်',
       enableAllDesc: 'အဓိက ခလုတ်။ အောက်ရှိ အကြောင်းကြားချက်အားလုံးကို အသံပိတ်ရန် ဤကို ပိတ်ပါ။',
       focusedHint: 'ပြီးဆုံးချက်ချင်းများကို OpenAmer နောက်ခံအခြေအနေတွင် ရှိစဉ်သာ ထုတ်ပေးပါမည်။',
       kinds: {
         approval: {
           label: 'အတည်ပြုမှု လိုအပ်သည်',
-          description: 'အတည်ပြုရန် သို့မဟုတ် ငြင်းပယ်ရန် စောင့်ဆိုင်းနေသော ကိုမ်းရိုးတစ်ခု ရှိပါသည်။',
+          description: 'အတည်ပြုရန် သို့မဟုတ် ငြင်းပယ်ရန် စောင့်ဆိုင်းနေသော ကိုမ်းရိုးတစ်ခု ရှိပါသည်။'
         },
         input: {
           label: 'ထည့်သွင်းမှု လိုအပ်သည်',
-          description: 'OpenAmer က မေးခွန်းတစ်ခု မေးခြင်း သို့မဟုတ် စကားဝှက်စကား လိုအပ်နေသည်။',
+          description: 'OpenAmer က မေးခွန်းတစ်ခု မေးခြင်း သို့မဟုတ် စကားဝှက်စကား လိုအပ်နေသည်။'
         },
         turnDone: {
           label: 'ပြောပြန်ချက် အသင့်ဖြစ်ပါပြီ',
-          description: 'OpenAmer နောက်ခံအခြေအနေတွင် ရှိစဉ် အလုပ်လုပ်မှုတစ်ခု ပြီးဆုံးခဲ့သည်။',
+          description: 'OpenAmer နောက်ခံအခြေအနေတွင် ရှိစဉ် အလုပ်လုပ်မှုတစ်ခု ပြီးဆုံးခဲ့သည်။'
         },
         turnError: {
           label: 'အလုပ်လုပ်မှု မအောင်မြင်ပါ',
-          description: 'အလုပ်လုပ်မှုသည် အမှားဖြင့် ပြီးဆုံးခဲ့သည်။',
+          description: 'အလုပ်လုပ်မှုသည် အမှားဖြင့် ပြီးဆုံးခဲ့သည်။'
         },
         backgroundDone: {
           label: 'နောက်ခံလုပ်ငန်း ပြီးဆုံးခဲ့သည်',
-          description: 'နောက်ခံအခြေအနေတွင် လုပ်ဆောင်ခဲ့သော တာမီနယ် ကိုမ်းရိုး ပြီးဆုံးခဲ့သည်။',
+          description: 'နောက်ခံအခြေအနေတွင် လုပ်ဆောင်ခဲ့သော တာမီနယ် ကိုမ်းရိုး ပြီးဆုံးခဲ့သည်။'
         },
         credits: {
           label: 'ချွန်းသတိပေးချက်များ',
-          description: 'ချေးချင်းအသုံးပြုမှုကို ခဏရပ်ထားသည် သို့မဟုတ် ပြန်လည်သွင့်ပေးထားသည်။',
-        },
+          description: 'ချေးချင်းအသုံးပြုမှုကို ခဏရပ်ထားသည် သို့မဟုတ် ပြန်လည်သွင့်ပေးထားသည်။'
+        }
       },
       test: 'စမ်းသပ်အကြောင်းကြားချက် ပို့ရန်',
       testTitle: 'OpenAmer',
       testBody: 'အကြောင်းကြားချက်များ အလုပ်လုပ်နေသည်။',
-      testSent: 'စမ်းသပ်ပို့ပြီးပါပြီ။ ဘာမှ မပေါ်လာပါက သင့် OS ၏ အကြောင်းကြားချက် ခွင့်ပြုချက်များနှင့် အာရုံစိုင်မှု/မစွပ်ရန် ဆက်တင်ကို စစ်ဆေးပါ။',
+      testSent:
+        'စမ်းသပ်ပို့ပြီးပါပြီ။ ဘာမှ မပေါ်လာပါက သင့် OS ၏ အကြောင်းကြားချက် ခွင့်ပြုချက်များနှင့် အာရုံစိုင်မှု/မစွပ်ရန် ဆက်တင်ကို စစ်ဆေးပါ။',
       testUnsupported: 'ဤစနစ်သည် ပုံမှန် OS အကြောင်းကြားချက်များကို မပံ့ပိုးပါ။',
       completionSoundTitle: 'ပြီးဆုံးအသံ',
       completionSoundDesc: 'အက်ဇိုဂျင်တစ်ချက် ပြီးဆုံးသည့်အခါ ဖွင့်ပါမည်။ ပုံမှန်တစ်ခုရွေး၍ ဤနေရာတွင် ကြိုတင်နှင့်းပါ။',
-      completionSoundPreview: 'ကြိုတင်နှင့်း',
+      completionSoundPreview: 'ကြိုတင်နှင့်း'
     },
     sections: {
       model: 'မော်ဒယ်',
@@ -74,7 +77,7 @@ export const my = defineLocale({
       safety: 'ဘေးကင်းရေး',
       memory: 'မှတ်တမ်းနှင့် အခြေအနေ',
       voice: 'အသံ',
-      advanced: 'အဆင့်မြင့်',
+      advanced: 'အဆင့်မြင့်'
     },
     searchPlaceholder: {
       about: 'OpenAmer Desktop အကြောင်း',
@@ -82,40 +85,45 @@ export const my = defineLocale({
       gateway: 'ဂိတ်ဝေးဝေချိတ်ဆက်မှု...',
       keys: 'API သားချိတ်များ ရှာဖွေရန်...',
       mcp: 'MCP ဆာဗာများ ရှာဖွေရန်...',
-      sessions: 'မိုးမှတ်တမ်းထားသော အသုံးအနေများ ရှာဖွေရန်...',
+      sessions: 'မိုးမှတ်တမ်းထားသော အသုံးအနေများ ရှာဖွေရန်...'
     },
     modeOptions: {
       light: {
         label: 'အလင်းမျက်နှာ',
-        description: 'အလင်းရှင်းသော ဒေစာင်မျက်နှာနောက်ခံများ',
+        description: 'အလင်းရှင်းသော ဒေစာင်မျက်နှာနောက်ခံများ'
       },
       dark: {
         label: 'အမှောင်',
-        description: 'အလင်းမျက်စိမ်းသည့် အလုပ်ဇိုင်း',
+        description: 'အလင်းမျက်စိမ်းသည့် အလုပ်ဇိုင်း'
       },
       system: {
         label: 'စနစ်',
-        description: 'OS အပြင်အဆင်ကို နားလိုက်ရန်',
-      },
+        description: 'OS အပြင်အဆင်ကို နားလိုက်ရန်'
+      }
     },
     appearance: {
       title: 'အပြင်အဆင်',
-      intro: 'ဤတို့သည် ဒေစာင်သာ ပြသမှု စိတ်ကြိုက်ရမှုများဖြစ်သည်။ အပြင်အဆင်က အလင်းပြင်းမှုကို နားချိန်သည်။ အပြင်အဆင်အရောင်သည် အထူးအရောင်စီစဉ်နှင့် စကားဝိုင်း နောက်ခံပုံစတာကို နားချိန်သည်။',
+      intro:
+        'ဤတို့သည် ဒေစာင်သာ ပြသမှု စိတ်ကြိုက်ရမှုများဖြစ်သည်။ အပြင်အဆင်က အလင်းပြင်းမှုကို နားချိန်သည်။ အပြင်အဆင်အရောင်သည် အထူးအရောင်စီစဉ်နှင့် စကားဝိုင်း နောက်ခံပုံစတာကို နားချိန်သည်။',
       colorMode: 'အရောင်အပြင်အဆင်',
       colorModeDesc: 'ပုံသေတဲ့အပြင်အဆင်ကို ရွေးချယ်ပါ သို့မဟုတ် OpenAmer ကို စနစ်ဆက်တင်ကို နားလိုက်ရန် ခွင့်ပြုပါ။',
       toolViewTitle: 'ကိရိယာခေါ်ဝေါ်မှု ပြသမှု',
-      toolViewDesc: 'Product က ကိရိယာ၏ ရှိလင်းသော သတင်းအချက်အလက်များကို ဖုံးပါသည်။ Technical က အချက်အလက်ထိုးအတွင်း/အထွက်ကို အပြည့်အစုံ ပြသါသည်။',
+      toolViewDesc:
+        'Product က ကိရိယာ၏ ရှိလင်းသော သတင်းအချက်အလက်များကို ဖုံးပါသည်။ Technical က အချက်အလက်ထိုးအတွင်း/အထွက်ကို အပြည့်အစုံ ပြသါသည်။',
       uiScaleTitle: 'UI အရွယ်အစား',
       translucencyTitle: 'ပြတ်ပိုင်း စိတ်လင်မြည်ခြင်း',
-      translucencyDesc: 'ပြတ်ပိုင်းတစ်ခုလုံးမှတစ်ဆင့် သင့်ဒေစာင်ကို မြင်ရန် ရနိုင်သည်။ macOS နှင့် Windows တွင်သာ အလုပ်ဆောင်သည်။',
+      translucencyDesc:
+        'ပြတ်ပိုင်းတစ်ခုလုံးမှတစ်ဆင့် သင့်ဒေစာင်ကို မြင်ရန် ရနိုင်သည်။ macOS နှင့် Windows တွင်သာ အလုပ်ဆောင်သည်။',
       backdropTitle: 'စကားဝိုင်း နောက်ခံပုံ',
       backdropDesc: 'စကားဝိုင်းနောက်တွင် ရှိသော မှိန်းဖျော့သည့် ရာစုရုပ်ပုံ။',
       pet: {
         turnOnFailed: 'ပိတ်ကို ဖွင့်၍ မရပါ။',
         turnOffFailed: 'ပိတ်ကို ပိတ်၍ မရပါ။',
         title: 'အိမ်မွေးတိရစ္ဆာန်',
-        intro: 'OpenAmer ၏ လုပ်ဆောင်ချက်များအပေါ် တုံ့ပြန်ပေးမည့် (ဥပမာ- tool များ အလုပ်လုပ်နေစဉ် ပြေးလွှားခြင်း၊ အောင်မြင်ပါက အောင်ပွဲခံခြင်း၊ အမှားတက်ပါက စိတ်ကောက်ခြင်း) အန်နီမေးရှင်းပါဝင်သော petdex mascot လေးတစ်ကောင်ကို မွေးမြူပါ။',
-        restartHint: 'အိမ်မွေးတိရစ္ဆာန်များအတွက် app ကို restart လုပ်ရန် လိုအပ်ပါသည် — ဤ feature မပါရှိခင် app ကို စတင်ခဲ့သောကြောင့် ဖြစ်ပါသည်။ OpenAmer ကို ပိတ်ပြီး ပြန်ဖွင့်ပါ၊ ထို့နောက် ဤနေရာသို့ ပြန်လာပါ။',
+        intro:
+          'OpenAmer ၏ လုပ်ဆောင်ချက်များအပေါ် တုံ့ပြန်ပေးမည့် (ဥပမာ- tool များ အလုပ်လုပ်နေစဉ် ပြေးလွှားခြင်း၊ အောင်မြင်ပါက အောင်ပွဲခံခြင်း၊ အမှားတက်ပါက စိတ်ကောက်ခြင်း) အန်နီမေးရှင်းပါဝင်သော petdex mascot လေးတစ်ကောင်ကို မွေးမြူပါ။',
+        restartHint:
+          'အိမ်မွေးတိရစ္ဆာန်များအတွက် app ကို restart လုပ်ရန် လိုအပ်ပါသည် — ဤ feature မပါရှိခင် app ကို စတင်ခဲ့သောကြောင့် ဖြစ်ပါသည်။ OpenAmer ကို ပိတ်ပြီး ပြန်ဖွင့်ပါ၊ ထို့နောက် ဤနေရာသို့ ပြန်လာပါ။',
         on: 'ဖွင့်',
         off: 'ပိတ်',
         scaleTitle: 'အရွယ်အစား',
@@ -125,7 +133,7 @@ export const my = defineLocale({
         chooseTitle: 'အိမ်မွေးတိရစ္ဆာန် ရွေးချယ်ပါ',
         chooseDesc: 'တစ်ခုကို ရွေးချယ်လိုက်ပါက (လိုအပ်ပါက) ထည့်သွင်းပေးမည်ဖြစ်ပြီး ၎င်းကို အသက်ဝင်စေမည်ဖြစ်သည်။',
         searchPlaceholder: 'အိမ်မွေးတိရစ္ဆာန်များ ရှာဖွေရန်…',
-        unreachable: "petdex gallery သို့ ချိတ်ဆက်၍မရပါ။ အင်တာနက်ချိတ်ဆက်မှုကို စစ်ဆေးပြီး ဤစာမျက်နှာကို ပြန်ဖွင့်ပါ။",
+        unreachable: 'petdex gallery သို့ ချိတ်ဆက်၍မရပါ။ အင်တာနက်ချိတ်ဆက်မှုကို စစ်ဆေးပြီး ဤစာမျက်နှာကို ပြန်ဖွင့်ပါ။',
         noMatch: query => `"${query}" နှင့် ကိုက်ညီသော အိမ်မွေးတိရစ္ဆာန် မရှိပါ။`,
         installedTag: 'ထည့်သွင်းပြီး',
         generatedTag: 'ဖန်တီးပြီး',
@@ -134,7 +142,7 @@ export const my = defineLocale({
         uninstall: name => `${name} ကို ပယ်ဖျက်ရန်`,
         delete: name => `${name} ကို ဖျက်ရန်`,
         deleteTitle: name => `${name} ကို ဖျက်မည်လား?`,
-        deleteBody: "ဤသည်မှာ အိမ်မွေးတိရစ္ဆာန်ကို အပြီးတိုင်ဖျက်ခြင်းဖြစ်သည် — ပြန်လည်ထည့်သွင်း၍ မရနိုင်ပါ။",
+        deleteBody: 'ဤသည်မှာ အိမ်မွေးတိရစ္ဆာန်ကို အပြီးတိုင်ဖျက်ခြင်းဖြစ်သည် — ပြန်လည်ထည့်သွင်း၍ မရနိုင်ပါ။',
         deleteConfirm: 'ဖျက်ရန်',
         rename: name => `${name} ကို အမည်ပြောင်းရန်`,
         renameTitle: 'အိမ်မွေးတိရစ္ဆာန် အမည်ပြောင်းရန်',
@@ -145,31 +153,36 @@ export const my = defineLocale({
         uninstallFailed: slug => `${slug} ကို ပယ်ဖျက်၍မရပါ`,
         renameFailed: slug => `${slug} ကို အမည်ပြောင်း၍မရပါ`,
         exportFailed: slug => `${slug} ကို export လုပ်၍မရပါ`,
-        noneAvailable: 'ယခုအချိန်တွင် ဖွင့်ရန် အိမ်မွေးတိရစ္ဆာန် မရှိပါ။',
+        noneAvailable: 'ယခုအချိန်တွင် ဖွင့်ရန် အိမ်မွေးတိရစ္ဆာန် မရှိပါ။'
       },
-      uiScaleDesc: (percent: number) => `အက်ပ်တစ်ခုလုံးရှိ စာသားနှင့် ထိန်းချုပ်မှုများကို ပုံကြီးချဲ့/ချုံ့သည်။ Cmd/Ctrl နှင့် +, - နှင့် 0 တို့ကိုလည်း အသုံးပြုနိုင်သည်။ လက်ရှိ- ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `အက်ပ်တစ်ခုလုံးရှိ စာသားနှင့် ထိန်းချုပ်မှုများကို ပုံကြီးချဲ့/ချုံ့သည်။ Cmd/Ctrl နှင့် +, - နှင့် 0 တို့ကိုလည်း အသုံးပြုနိုင်သည်။ လက်ရှိ- ${percent}%.`,
       embedsTitle: 'Inline Embeds များ',
-      embedsDesc: 'ပြင်ပဆိုဒ်များ (YouTube, X, …) မှ rich previews များကို ဖော်ပြသည်။ \'မေးမြန်းရန်\' သည် တစ်ခုချင်းစီကို ခွင့်ပြုသည်အထိ နေရာလွတ်တစ်ခုကို ပြသမည်၊ \'အမြဲတမ်း\' သည် ၎င်းတို့ကို အလိုအလျောက် ဖော်ပြမည်၊ \'ပိတ်ရန်\' သည် ရိုးရိုးလင့်ခ်များအဖြစ်သာ ထားရှိမည်။',
+      embedsDesc:
+        "ပြင်ပဆိုဒ်များ (YouTube, X, …) မှ rich previews များကို ဖော်ပြသည်။ 'မေးမြန်းရန်' သည် တစ်ခုချင်းစီကို ခွင့်ပြုသည်အထိ နေရာလွတ်တစ်ခုကို ပြသမည်၊ 'အမြဲတမ်း' သည် ၎င်းတို့ကို အလိုအလျောက် ဖော်ပြမည်၊ 'ပိတ်ရန်' သည် ရိုးရိုးလင့်ခ်များအဖြစ်သာ ထားရှိမည်။",
       embedsAsk: 'မေးမြန်းရန်',
       embedsAlways: 'အမြဲတမ်း',
       embedsOff: 'ပိတ်ရန်',
-      embedsReset: (count: number) => `ခွင့်ပြုထားသော ${count} ခုကို ပြန်လည်သတ်မှတ်ရန် ${count === 1 ? 'service' : 'services'}`,
+      embedsReset: (count: number) =>
+        `ခွင့်ပြုထားသော ${count} ခုကို ပြန်လည်သတ်မှတ်ရန် ${count === 1 ? 'service' : 'services'}`,
       product: 'ထုတ်ကုန်',
       productDesc: 'လိုရင်းတိုရှင်း အနှစ်ချုပ်များဖြင့် လူသားများနားလည်လွယ်သော tool activity များ။',
       technical: 'နည်းပညာပိုင်း',
       technicalDesc: 'raw tool args/results နှင့် အသေးစိတ် အချက်အလက်များကို ထည့်သွင်းရန်။',
       themeTitle: 'သံမ်း',
       themeDesc: 'ဒက်စတော့ palette များသာ။ ရွေးချယ်ထားသော mode ကို အပေါ်မှ ထပ်ဆင့်အသုံးပြုသည်။',
-      themeProfileNote: profile => `${profile} ပရိုဖိုင်အတွက် သိမ်းဆည်းထားသည် — ပရိုဖိုင်တစ်ခုစီတွင် ကိုယ်ပိုင် theme ရှိသည်။`,
+      themeProfileNote: profile =>
+        `${profile} ပရိုဖိုင်အတွက် သိမ်းဆည်းထားသည် — ပရိုဖိုင်တစ်ခုစီတွင် ကိုယ်ပိုင် theme ရှိသည်။`,
       installTitle: 'VS Code မှတစ်ဆင့် ထည့်သွင်းရန်',
-      installDesc: 'အရောင်အသွေး theme ကို desktop palette အဖြစ် ပြောင်းလဲရန် Marketplace extension id (ဥပမာ dracula-theme.theme-dracula) ကို ဤနေရာတွင် ပေးပါ။',
+      installDesc:
+        'အရောင်အသွေး theme ကို desktop palette အဖြစ် ပြောင်းလဲရန် Marketplace extension id (ဥပမာ dracula-theme.theme-dracula) ကို ဤနေရာတွင် ပေးပါ။',
       installPlaceholder: 'ထုတ်ဝေသူ.တိုးချဲ့မှု',
       installButton: 'ထည့်သွင်းရန်',
       installing: 'ထည့်သွင်းနေသည်…',
       installError: 'ထို theme ကို ထည့်သွင်း၍မရပါ။',
       installed: name => `“${name}” ကို ထည့်သွင်းပြီးပါပြီ။`,
       removeTheme: 'Theme ကို ဖယ်ရှားရန်',
-      importedBadge: 'Import လုပ်ပြီး',
+      importedBadge: 'Import လုပ်ပြီး'
     },
     about: {
       heading: 'OpenAmer ဒေဃန်းတစ်',
@@ -187,16 +200,18 @@ export const my = defineLocale({
       tapCheck: 'အဆင့်မြင့်များ ရှာဖွေရန် “ယခု စစ်ဆေးပါ” ကို နှိပ်ပါ။',
       justNowSuffix: '· ခုလေးတင်',
       automaticUpdates: 'အလိုအလျောက် အဆင့်မြင့်များ',
-      automaticUpdatesDesc: 'OpenAmer သည် နောက်ခံလုပ်တွင် အဆင့်မြင့်များကို အလိုအလျောက် စစ်ဆေးပြီး အဆင့်မြင့် ရနိုင်သည့်အခါ အကြောင်းကြားပေးပါသည်။',
+      automaticUpdatesDesc:
+        'OpenAmer သည် နောက်ခံလုပ်တွင် အဆင့်မြင့်များကို အလိုအလျောက် စစ်ဆေးပြီး အဆင့်မြင့် ရနိုင်သည့်အခါ အကြောင်းကြားပေးပါသည်။',
       never: 'ဘယ်တော့မှ',
       justNow: 'ခုလေးတင်',
       version: value => `ဗားရှင်း ${value}`,
-      updateReady: count => `အသစ်သော အပ်ဒိတ်တစ်ခု အသင့်ဖြစ်နေသည် (${count} ပြောင်းလဲမှု${count === 1 ? '' : 's'} ပါဝင်သည်)။`,
+      updateReady: count =>
+        `အသစ်သော အပ်ဒိတ်တစ်ခု အသင့်ဖြစ်နေသည် (${count} ပြောင်းလဲမှု${count === 1 ? '' : 's'} ပါဝင်သည်)။`,
       lastChecked: age => `နောက်ဆုံးစစ်ဆေးခဲ့သည် ${age}`,
       branchCommit: (branch, commit) => `ဇွန် ${branch} · ကော်မီတ် ${commit}`,
       minAgo: count => `${count} မိနစ်က`,
       hoursAgo: count => `${count} နာရီက`,
-      daysAgo: count => `${count} ရက်က`,
+      daysAgo: count => `${count} ရက်က`
     },
     config: {
       none: 'မရှိ',
@@ -212,7 +227,8 @@ export const my = defineLocale({
       imported: 'ဖွဲ့စည်းပုံကို တင်ယူပြီးပါပြီ',
       invalidJson: 'ဖွဲ့စည်းပုံ JSON မမှန်ကန်ပါ',
       keepAwakeTitle: 'ကွန်ပျူတာကို မအိပ်စေထားရ',
-      keepAwakeDesc: 'ကွန်ပျူတာကို အိပ်ခြင်းမှ တားဆီးထားပါမည်။ ရှည်လျားသော သို့မဟုတ် ညနေအထက်အစ် လုပ်ဆောင်မှုများ ဆက်လက်လုပ်ဆောင်နိုင်ပါမည်။ ပြသစက်များကိုတို့ မှောင်းနိုင်သေးသည်။',
+      keepAwakeDesc:
+        'ကွန်ပျူတာကို အိပ်ခြင်းမှ တားဆီးထားပါမည်။ ရှည်လျားသော သို့မဟုတ် ညနေအထက်အစ် လုပ်ဆောင်မှုများ ဆက်လက်လုပ်ဆောင်နိုင်ပါမည်။ ပြသစက်များကိုတို့ မှောင်းနိုင်သေးသည်။'
     },
     credentials: {
       pasteKey: 'ကိုယ်ရေးကို ကူးထည့်ရန်',
@@ -222,7 +238,7 @@ export const my = defineLocale({
       remove: 'ဖယ်ရှားရန်',
       getKey: 'ကိုယ်ရေးရယူရန်',
       saving: 'သိမ်းဆည်းခြင်း',
-      pasteLabelKey: label => `${label} key ကို ပေးပါ`,
+      pasteLabelKey: label => `${label} key ကို ပေးပါ`
     },
     envActions: {
       credentialActions: 'အမှတ်အသားစီမံခြင်းလုပ်ငန်းများ',
@@ -233,7 +249,7 @@ export const my = defineLocale({
       replace: 'အစားထိုးရန်',
       set: 'သတ်မှတ်ရန်',
       clear: 'ရှင်းလင်းရန်',
-      actionsFor: label => `${label} အတွက် လုပ်ဆောင်ချက်များ`,
+      actionsFor: label => `${label} အတွက် လုပ်ဆောင်ချက်များ`
     },
     gateway: {
       loading: 'ဂိတ်ဝေးဆက်တိုက်ဆက် ဆက်တင်မှုများ ဖွင့်နေသည်...',
@@ -241,26 +257,33 @@ export const my = defineLocale({
       unavailableDesc: 'ဒက်စတော IPC ချိတ်ဆက်က ဂိတ်ဝေးဆက်တိုက်ဆက် ဆက်တင်မှုများကို မဖွင့်ပါ။',
       title: 'ဂိတ်ဝေးဆက်တိုက်ဆက်ချိတ်ဆက်မှု',
       envOverride: 'ပတ်ဝန်းပိုင်း အတည်ပြုချက်ပို့စ်ခြင်း',
-      intro: 'OpenAmer Desktop က မူလအနေဖြင့် ကိုယ်တိုင်ရှိ ဒေသခံဂိတ်ဝေးကို စတင်သည်။ အခြားစက်တစ်ခုတွင် သို့မဟုတ် ယုံကြည်လောက်သော proxy အနောက်ရှိ အဆင်းရှိ OpenAmer backend ကို ဤအက်ပ်က ထိန်းချုပ်လိုလျှင် အဝေးခံဂိတ်ဝေးကို သုံးပါ။ ကိုယ်ပိုင်အဝေးခံအင်္ဂါတစ်ခု သတ်မှတ်ရန် အောက်ရှိ ပရိုဖိုင်တစ်ခုကို ရွေးပါ။',
+      intro:
+        'OpenAmer Desktop က မူလအနေဖြင့် ကိုယ်တိုင်ရှိ ဒေသခံဂိတ်ဝေးကို စတင်သည်။ အခြားစက်တစ်ခုတွင် သို့မဟုတ် ယုံကြည်လောက်သော proxy အနောက်ရှိ အဆင်းရှိ OpenAmer backend ကို ဤအက်ပ်က ထိန်းချုပ်လိုလျှင် အဝေးခံဂိတ်ဝေးကို သုံးပါ။ ကိုယ်ပိုင်အဝေးခံအင်္ဂါတစ်ခု သတ်မှတ်ရန် အောက်ရှိ ပရိုဖိုင်တစ်ခုကို ရွေးပါ။',
       appliesTo: 'အသုံးပြုသည့်နေရာ',
       allProfiles: 'ပရိုဖိုင်အားလုံး',
       defaultConnection: 'ကိုယ်ပိုင် အတည်ပြုချက်ပို့စ်မှုမရှိသော ပရိုဖိုင်အားလုံးအတွက် မူလအသုံးပြုသည့်ချိတ်ဆက်မှု။',
       envOverrideTitle: 'ပတ်ဝန်းပိုင်းပြောင်းလဲမှန်းများက ဤဒက်စတောအသုံးပြုမှုကို တိုက်ရိုက်ထိန်းချုပ်ထားသည်။',
-      envOverrideDesc: 'အောက်ရှိ သိမ်းဆည်းထားသော ဆက်တင်မှုကို သုံးရန် OPENAMER_DESKTOP_REMOTE_URL နှင့် OPENAMER_DESKTOP_REMOTE_TOKEN ကို မသတ်မှတ်ဘဲထားပါ။',
+      envOverrideDesc:
+        'အောက်ရှိ သိမ်းဆည်းထားသော ဆက်တင်မှုကို သုံးရန် OPENAMER_DESKTOP_REMOTE_URL နှင့် OPENAMER_DESKTOP_REMOTE_TOKEN ကို မသတ်မှတ်ဘဲထားပါ။',
       signOut: 'ထွက်ခြင်း',
       authTitle: 'အမှတ်စစ်ခြင်း',
-      authSignedInPassword: 'ဤဂိတ်ဝေကတ်သည် အသုံးပြုသူအမည်နှင့် စကားဝှက်ကို သုံးသည်။ သင့်သည် ဝင်ရောက်ထားပြီး အသုံးပြုမှုကို အလိုအလျောက် ပြန်လည်အသစ်စေသည်။',
-      authSignedInOauth: 'ဤဂိတ်ဝေကတ်သည် OAuth ကို သုံးသည်။ သင့်သည် ဝင်ရောက်ထားပြီး အသုံးပြုမှုကို အလိုအလျောက် ပြန်လည်အသစ်စေသည်။',
-      authNeedsPassword: 'ဤဂိတ်ဝေကတ်သည် အသုံးပြုသူအမည်နှင့် စကားဝှက်ကို သုံးသည်။ ဤဒက်စတေပ်အက်ပ်ကို ခွင့်ပြုရန် ဝင်ရောက်ပါ။',
+      authSignedInPassword:
+        'ဤဂိတ်ဝေကတ်သည် အသုံးပြုသူအမည်နှင့် စကားဝှက်ကို သုံးသည်။ သင့်သည် ဝင်ရောက်ထားပြီး အသုံးပြုမှုကို အလိုအလျောက် ပြန်လည်အသစ်စေသည်။',
+      authSignedInOauth:
+        'ဤဂိတ်ဝေကတ်သည် OAuth ကို သုံးသည်။ သင့်သည် ဝင်ရောက်ထားပြီး အသုံးပြုမှုကို အလိုအလျောက် ပြန်လည်အသစ်စေသည်။',
+      authNeedsPassword:
+        'ဤဂိတ်ဝေကတ်သည် အသုံးပြုသူအမည်နှင့် စကားဝှက်ကို သုံးသည်။ ဤဒက်စတေပ်အက်ပ်ကို ခွင့်ပြုရန် ဝင်ရောက်ပါ။',
       tokenTitle: 'အသုံးပြုမှု တိုက်',
-      tokenDesc: 'REST နှင့် WebSocket ချိတ်ဆက်ရေးအတွက် သုံးသည့် ဒက်စတေပ်အက်ပ် အသုံးပြုမှု တိုက်။ သိမ်းဆည်းထားသော တိုက်ကို ဆက်လက်သုံးရန် ဗလာထားပါ။',
+      tokenDesc:
+        'REST နှင့် WebSocket ချိတ်ဆက်ရေးအတွက် သုံးသည့် ဒက်စတေပ်အက်ပ် အသုံးပြုမှု တိုက်။ သိမ်းဆည်းထားသော တိုက်ကို ဆက်လက်သုံးရန် ဗလာထားပါ။',
       savedToken: 'သိမ်းဆည်းထားသည်',
       pasteSessionToken: 'အသုံးပြုမှု တိုက်ကို ကူးထည့်ပါ',
       testRemote: 'အဝေးမှန် စမ်းသပ်ပါ',
       saveForRestart: 'နောက်ထပ် ပြန်လည်စတင်ရန် သိမ်းဆည်းပါ',
       saveAndReconnect: 'သိမ်းဆည်းပြီး ပြန်လည်ချိတ်ဆက်ပါ',
       diagnostics: 'ရေးယုံးခြင်းများ',
-      diagnosticsDesc: 'သင့်ဖိုင်မန်ဂေးစာတမ်းတွင် `desktop.log` ကို ပေါ်လွင်ပါ — ဂိတ်ဝေကတ် မစတင်နိုင်ချိန်တွင် အသုံးဝင်သည်။',
+      diagnosticsDesc:
+        'သင့်ဖိုင်မန်ဂေးစာတမ်းတွင် `desktop.log` ကို ပေါ်လွင်ပါ — ဂိတ်ဝေကတ် မစတင်နိုင်ချိန်တွင် အသုံးဝင်သည်။',
       openLogs: 'မှတ်တမ်းများ ဖွင့်ပါ',
       incompleteTitle: 'အဝေးမှန် ဂိတ်ဝေကတ် မပြည့်စုံပါ',
       incompleteSignIn: 'အဝေးမှန် URL ထည့်ပြီး အဝေးမှန်သို့ ကူးပြောင်းမည်အတွက် ဦးစွာ ဝင်ရောက်ပါ။',
@@ -285,12 +308,15 @@ export const my = defineLocale({
       sshButtonsHint: 'သိမ်းဆည်းမှုကို နောက်တစ်ကြိမ်စတင်သည့်အခါ အသုံးပြုမည်။ Connect က ယခု ပြန်လည်ချိတ်ဆက်မည်။',
       sshIncompleteHost: 'ချိတ်ဆက်မီမတိုင် ရို့ကောက် SSH အက်အဖုတ်ထည့်ပါ။',
       sshErrUnreachable: 'SSH မှတဆင့် အက်အဖုတ်ကို မရောက်နိုင်ပါ။ အက်အဖုတ်၊ ပို့တ်နှင့် ကွန်တက်ဝက်ကို စစ်ဆေးပါ။',
-      sshErrAuth: 'SSH အတည်ပြုမှု မအောင်မြင်ပါ။ သင့်ကိုးချောင်းကို ssh-agent (ssh-add) ထဲတွင် ထည့်ပါ သို့မဟုတ် ~/.ssh/config တွင် IdentityFile သတ်မှတ်ပါ — OpenAmer သည် ssh ကို အပြန်အလှန်မဟုတ်ဘဲ လုပ်ဆောင်သည်။',
-      sshErrHostKey: 'နောက်ဆုံးချိတ်ဆက်ခဲ့သည့်အခါမှစ၍ အက်အဖုတ်ကီးသည် ပြောင်းလဲနေသည်။ ယခုအတိုင်အောက်စဉ်ဖြစ်ကြောင်း အတည်ပြုပြီးနောက် ssh-keygen -R <host> ကို လုပ်ဆောင်ကာ ပြန်လည်ချိတ်ဆက်ပါ။',
+      sshErrAuth:
+        'SSH အတည်ပြုမှု မအောင်မြင်ပါ။ သင့်ကိုးချောင်းကို ssh-agent (ssh-add) ထဲတွင် ထည့်ပါ သို့မဟုတ် ~/.ssh/config တွင် IdentityFile သတ်မှတ်ပါ — OpenAmer သည် ssh ကို အပြန်အလှန်မဟုတ်ဘဲ လုပ်ဆောင်သည်။',
+      sshErrHostKey:
+        'နောက်ဆုံးချိတ်ဆက်ခဲ့သည့်အခါမှစ၍ အက်အဖုတ်ကီးသည် ပြောင်းလဲနေသည်။ ယခုအတိုင်အောက်စဉ်ဖြစ်ကြောင်း အတည်ပြုပြီးနောက် ssh-keygen -R <host> ကို လုပ်ဆောင်ကာ ပြန်လည်ချိတ်ဆက်ပါ။',
       enterUrlFirst: 'ဦးစွာ အလင်္က် URL ထည့်ပါ။',
       restartingTitle: 'Gateway ချိတ်ဆက်မှုကို ပြန်လည်စတင်နေသည်',
       savedTitle: 'Gateway ဆက်တင်များကို သိမ်းဆည်းပြီးပါပြီ',
-      restartingMessage: 'OpenAmer Desktop သည် သိမ်းဆည်းထားသော ဆက်တင်များဖြင့် ပြန်လည်ချိတ်ဆက်မည် — shell ကို ဖွင့်ထားဆဲဖြစ်သည်။',
+      restartingMessage:
+        'OpenAmer Desktop သည် သိမ်းဆည်းထားသော ဆက်တင်များဖြင့် ပြန်လည်ချိတ်ဆက်မည် — shell ကို ဖွင့်ထားဆဲဖြစ်သည်။',
       savedMessage: 'နောက်တစ်ခါ ပြန်လည်စတင်ရန် သိမ်းဆည်းထားပြီး။',
       reachableTitle: 'Remote gateway ကို ရောက်ရှိနိုင်သည်',
       signedOutTitle: 'အကောင့်မှ ထွက်ပြီးပါပြီ',
@@ -302,31 +328,41 @@ export const my = defineLocale({
       applyFailed: 'Gateway ဆက်တင်များကို မသုံးနိုင်ပါ',
       saveFailed: 'Gateway ဆက်တင်များကို မသိမ်းဆည်းနိုင်ပါ',
       sshTitle: 'SSH မှတစ်ဆင့် ချိတ်ဆက်ရန်',
-      sshDesc: 'OpenAmer ကို remote တွင် SSH မှတစ်ဆင့် စတင်ပြီး ဤ app သို့ tunnel လုပ်ထားသည် — စတင်ရန်မှု သို့မဟုတ် ကိုယ်တိုင် expose လုပ်ရန် မလိုအပ်ပါ။ host သို့ key-based SSH access အလုပ်လုပ်ရန် လိုအပ်သည်။',
-      sshTrustHint: 'ပထမဆုံး တင်ပြသော host key ကို ယုံကြည်ပြီး pin လုပ်ထားသည်; နောက်ပိုင်း ပြောင်းလဲမှုများကို fail closed အဖြစ် ငြင်းထားသည်။',
+      sshDesc:
+        'OpenAmer ကို remote တွင် SSH မှတစ်ဆင့် စတင်ပြီး ဤ app သို့ tunnel လုပ်ထားသည် — စတင်ရန်မှု သို့မဟုတ် ကိုယ်တိုင် expose လုပ်ရန် မလိုအပ်ပါ။ host သို့ key-based SSH access အလုပ်လုပ်ရန် လိုအပ်သည်။',
+      sshTrustHint:
+        'ပထမဆုံး တင်ပြသော host key ကို ယုံကြည်ပြီး pin လုပ်ထားသည်; နောက်ပိုင်း ပြောင်းလဲမှုများကို fail closed အဖြစ် ငြင်းထားသည်။',
       sshHostDesc: 'user@host သို့မဟုတ် ~/.ssh/config မှ Host alias။',
       sshHostPick: 'Host ရွေးပါ…',
-      sshErrNotInstalled: '`OpenAmer` ကို အလှပြင်သောအကြားစက်တွင် မထည့်ရှိသေးပါ။ ထိုင်းလိုက်ပါ (`curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh`) သို့မဟုတ် `OpenAmer` path ကို သတ်မှတ်ပါ။',
-      sshErrPlatform: 'အလှပြင်သော platform ကို မပံ့ပိုးပါ။ `OpenAmer Desktop` SSH mode သည် Linux၊ macOS နှင့် Windows အကြားစက်များကို ပံ့ပိုးသည်။',
+      sshErrNotInstalled:
+        '`OpenAmer` ကို အလှပြင်သောအကြားစက်တွင် မထည့်ရှိသေးပါ။ ထိုင်းလိုက်ပါ (`curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh`) သို့မဟုတ် `OpenAmer` path ကို သတ်မှတ်ပါ။',
+      sshErrPlatform:
+        'အလှပြင်သော platform ကို မပံ့ပိုးပါ။ `OpenAmer Desktop` SSH mode သည် Linux၊ macOS နှင့် Windows အကြားစက်များကို ပံ့ပိုးသည်။',
       sshErrTimeout: 'SSH ချိတ်ဆက်မှု အချိန်ကုန်သွားပါသည်။ အကြားစက်သည် မရောက်နိုင်သော သို့မဟုတ် အိပ်နေသည်ဖြစ်နိုင်သည်။',
-      sshErrUpdateRequired: '`Desktop SSH` ဖြင့် ချိတ်ဆက်မည်မသည်မတိုင်မီ အလှပြင်သောအကြားစက်တွင် `OpenAmer` ကို အဆင့်မြှင့်တင်ပါ။',
+      sshErrUpdateRequired:
+        '`Desktop SSH` ဖြင့် ချိတ်ဆက်မည်မသည်မတိုင်မီ အလှပြင်သောအကြားစက်တွင် `OpenAmer` ကို အဆင့်မြှင့်တင်ပါ။',
       sshErrUnknown: 'SSH ချိတ်ဆက်မှု မအောင်မြင်ပါ။',
-      profileConnection: profile => `ဤချိတ်ဆက်မှုကို “${profile}” profile အသုံးပြုနေချိန်တွင်သာ အသုံးပြုပါသည်။ ၎င်း၏ override ကို ဖယ်ရှားရန် 'Use default gateway' ကို ရွေးချယ်ပါ။`,
+      profileConnection: profile =>
+        `ဤချိတ်ဆက်မှုကို “${profile}” profile အသုံးပြုနေချိန်တွင်သာ အသုံးပြုပါသည်။ ၎င်း၏ override ကို ဖယ်ရှားရန် 'Use default gateway' ကို ရွေးချယ်ပါ။`,
       modeTitle: 'ချိတ်ဆက်မှု ပုံစံ',
       localTitle: 'လိုကယ်ဂိတ်ေဝါ',
-      localDesc: 'localhost ပေါ်တွင် သီးသန့် OpenAmer backend တစ်ခုကို စတင်ပါ။ ၎င်းသည် default ဖြစ်ပြီး offline တွင် အလုပ်လုပ်ပါသည်။',
+      localDesc:
+        'localhost ပေါ်တွင် သီးသန့် OpenAmer backend တစ်ခုကို စတင်ပါ။ ၎င်းသည် default ဖြစ်ပြီး offline တွင် အလုပ်လုပ်ပါသည်။',
       inheritTitle: 'Default gateway ကို အသုံးပြုရန်',
-      inheritDesc: "ဤ profile ၏ override ကို ဖယ်ရှားပြီး default ချိတ်ဆက်မှုကို အသုံးပြုပါ။",
+      inheritDesc: 'ဤ profile ၏ override ကို ဖယ်ရှားပြီး default ချိတ်ဆက်မှုကို အသုံးပြုပါ။',
       remoteTitle: 'ရေမိုတ်ဂိတ်ေဝါ',
       remoteDesc: 'ဤ desktop shell ကို remote OpenAmer backend တစ်ခုနှင့် ချိတ်ဆက်ပါ။',
-      remoteAuthHint: 'Hosted gateways များသည် OAuth သို့မဟုတ် username နှင့် password ကို အသုံးပြုပြီး self-hosted များသည် session token ကို အသုံးပြုနိုင်ပါသည်။',
+      remoteAuthHint:
+        'Hosted gateways များသည် OAuth သို့မဟုတ် username နှင့် password ကို အသုံးပြုပြီး self-hosted များသည် session token ကို အသုံးပြုနိုင်ပါသည်။',
       cloudTitle: 'OpenAmer ကလောက်',
-      cloudDesc: 'OpenAmer Cloud သို့ တစ်ကြိမ်ဝင်ရောက်ပြီး သင့်အကောင့်ရှိ agent များထဲမှ ရွေးချယ်ပါ — URL ပေးရန် မလိုပါ။',
+      cloudDesc:
+        'OpenAmer Cloud သို့ တစ်ကြိမ်ဝင်ရောက်ပြီး သင့်အကောင့်ရှိ agent များထဲမှ ရွေးချယ်ပါ — URL ပေးရန် မလိုပါ။',
       cloudSignInTitle: 'OpenAmer ကလောက်',
       cloudSignIn: 'OpenAmer Cloud သို့ Sign in ဝင်ပါ',
       cloudSignedIn: 'OpenAmer Cloud သို့ Sign in ဝင်ပြီးပါပြီ',
       cloudNeedsSignIn: 'သင့်အကောင့်ရှိ agent များကို ရှာဖွေရန် OpenAmer Cloud သို့ Sign in ဝင်ပါ။',
-      cloudSignedInDesc: 'သင် Sign in ဝင်ထားပြီး ဖြစ်ပါသည်။ အောက်မှ agent တစ်ခုကို ရွေးချယ်ပါ၊ session သည် အလိုအလျောက် refresh ဖြစ်မည်ဖြစ်သည်။',
+      cloudSignedInDesc:
+        'သင် Sign in ဝင်ထားပြီး ဖြစ်ပါသည်။ အောက်မှ agent တစ်ခုကို ရွေးချယ်ပါ၊ session သည် အလိုအလျောက် refresh ဖြစ်မည်ဖြစ်သည်။',
       cloudAgentsTitle: 'သင့် agent များ',
       cloudOrgPickerTitle: 'အဖွဲ့အစည်းတစ်ခု ရွေးချယ်ပါ',
       cloudOrgSelect: 'ရွေးချယ်ပါ',
@@ -336,7 +372,7 @@ export const my = defineLocale({
       cloudNoAgents: {
         before: 'ဤအကောင့်တွင် agent တစ်စုံတစ်ရာ မတွေ့ရှိပါ။ ',
         linkText: 'OpenAmer ပိုတာလ်',
-        after: 'တွင် တစ်ခုဖန်တီးပြီး refresh ပြုလုပ်ပါ။',
+        after: 'တွင် တစ်ခုဖန်တီးပြီး refresh ပြုလုပ်ပါ။'
       },
       cloudRefresh: 'ရီဖရက့်',
       cloudConnect: 'ချိတ်ဆက်ရန်',
@@ -354,15 +390,17 @@ export const my = defineLocale({
       remoteUrlTitle: 'ရေမိုတ် URL',
       remoteUrlDesc: 'Remote dashboard backend အတွက် Base URL ဖြစ်သည်။ Path prefixes များကို လက်ခံသည်၊ ဥပမာ /openamer။',
       probing: 'ဤ gateway မည်သို့ authentication ပြုလုပ်သည်ကို စစ်ဆေးနေသည်…',
-      probeError: 'ဤ gateway သို့ မရောက်ရှိနိုင်သေးပါ။ URL ကို စစ်ဆေးပါ — ၎င်းတုံ့ပြန်သည်နှင့် auth method ပေါ်လာမည်ဖြစ်သည်။',
+      probeError:
+        'ဤ gateway သို့ မရောက်ရှိနိုင်သေးပါ။ URL ကို စစ်ဆေးပါ — ၎င်းတုံ့ပြန်သည်နှင့် auth method ပေါ်လာမည်ဖြစ်သည်။',
       signedIn: 'Sign in ပြီး',
       signIn: 'Sign in ဝင်ရန်',
       signInWith: provider => `${provider} ဖြင့် Sign in ဝင်ရန်`,
-      authNeedsOauth: provider => `ဤ gateway သည် OAuth ကို အသုံးပြုသည်။ ဤ desktop app ကို ခွင့်ပြုရန် ${provider} ဖြင့် Sign in ဝင်ပါ။`,
+      authNeedsOauth: provider =>
+        `ဤ gateway သည် OAuth ကို အသုံးပြုသည်။ ဤ desktop app ကို ခွင့်ပြုရန် ${provider} ဖြင့် Sign in ဝင်ပါ။`,
       existingToken: value => `ရှိပြီးသား token ${value}`,
       connectedTo: (baseUrl, version) => `${baseUrl} သို့ ကနက့်ပြီးပါပြီ${version ? ` · OpenAmer ${version}` : ''}`,
       sshHostTitle: 'ဟိုစ်',
-      sshReachable: (host, platform) => `ရောက်ရှိနိုင်သည်: ${host} (${platform}) — OpenAmer ကို တွေ့ရှိသည်`,
+      sshReachable: (host, platform) => `ရောက်ရှိနိုင်သည်: ${host} (${platform}) — OpenAmer ကို တွေ့ရှိသည်`
     },
     mcp: {
       reloadFailed: 'MCP ပြန်လည်ဖတ်ခြင်း မအောင်မြင်ပါ',
@@ -410,11 +448,13 @@ export const my = defineLocale({
       catalogNeedsInstall: 'Build လုပ်ရန် လိုအပ်သည်',
       catalogInstall: 'ထည့်သွင်းပါ',
       catalogInstalling: 'Install လုပ်နေသည်...',
-      catalogInstallStarted: name => `${name} ကို Install လုပ်နေသည်... ပြီးသွားပါက session အသစ်များတွင် အကျိုးသက်ရောက်မည်။`,
+      catalogInstallStarted: name =>
+        `${name} ကို Install လုပ်နေသည်... ပြီးသွားပါက session အသစ်များတွင် အကျိုးသက်ရောက်မည်။`,
       catalogInstallFailed: name => `${name} ကို Install လုပ်၍ မရပါ`,
       catalogEnvPrompt: name => `${name} အတွက် အထောက်အထား လိုအပ်သည်`,
       catalogEnvRequired: 'Install မလုပ်မီ လိုအပ်သော တန်ဖိုးများကို ဖြည့်စွက်ပါ။',
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} ဖွင့်ထားသည်`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} ဖွင့်ထားသည်`,
       statusConnecting: 'ချိတ်ဆက်နေသည်…',
       statusNeedsAuth: 'Authentication လိုအပ်သည်',
       statusError: 'အမှား',
@@ -427,50 +467,51 @@ export const my = defineLocale({
       unsavedConnect: 'မသိမ်းရသေးပါ — ချိတ်ဆက်ရန် mcp.json ကို သိမ်းဆည်းပါ။',
       enableTool: tool => `${tool} ကို ဖွင့်ရန်`,
       disableTool: tool => `${tool} ကို ပိတ်ရန်`,
-      noOutput: 'Output မရှိသေးပါ။',
+      noOutput: 'Output မရှိသေးပါ။'
     },
     keys: {
       loading: 'API keys နှင့် credentials များကို ဖတ်နေသည်...',
       failedLoad: 'API keys များကို မဖတ်နိုင်ပါ။',
-      empty: 'ဤအမျိုးအစားတွင် မည်သူမျှ မစီစဉ်ရှိသေးပါ။',
+      empty: 'ဤအမျိုးအစားတွင် မည်သူမျှ မစီစဉ်ရှိသေးပါ။'
     },
     model: {
       tasks: {
         compression: {
           label: 'ဖိအားချိန်ခြင်း',
-          hint: 'အခြေအနေ ပေါ်တွင်းလျှင့်ချုပ်ခြင်း',
+          hint: 'အခြေအနေ ပေါ်တွင်းလျှင့်ချုပ်ခြင်း'
         },
         skills_hub: {
           label: 'ကျွမ်းမာ ဗီဘာ',
-          hint: 'ကျွမ်းမာ ရှာဖွေခြင်း',
+          hint: 'ကျွမ်းမာ ရှာဖွေခြင်း'
         },
         approval: {
           label: 'အတည်ပြုချက်',
-          hint: 'အလိုအလျောက် အတည်ပြုခြင်း',
+          hint: 'အလိုအလျောက် အတည်ပြုခြင်း'
         },
         mcp: {
           hint: 'MCP ရေက်လမ်းညွှန်ခြင်း',
-          label: 'MCP',
+          label: 'MCP'
         },
         title_generation: {
           label: 'ခေါင်းစဉ် ထုတ်လုပ်ခြင်း',
-          hint: 'အသုံးအစား ခေါင်းစဉ်များ',
+          hint: 'အသုံးအစား ခေါင်းစဉ်များ'
         },
         curator: {
           label: 'စောင့်သပ်သူ',
-          hint: 'ကျွမ်းမာအသုံးပြုမှု ပြန်လည်စစ်ဆေးခြင်း',
+          hint: 'ကျွမ်းမာအသုံးပြုမှု ပြန်လည်စစ်ဆေးခြင်း'
         },
         vision: {
           label: 'အမြင်အာရုံ',
-          hint: 'ပုံခွမ်းစိစစ်ခြင်း',
+          hint: 'ပုံခွမ်းစိစစ်ခြင်း'
         },
         web_extract: {
           label: 'ဝဘ်မှ ထုတ်ယူခြင်း',
-          hint: 'စာမျက်နှာ အနှစ်ချုပ်ခြင်း',
-        },
+          hint: 'စာမျက်နှာ အနှစ်ချုပ်ခြင်း'
+        }
       },
       loading: 'Model configuration ကို တင်နေသည်...',
-      appliesDesc: 'Session အသစ်များတွင် အကျိုးသက်ရောက်မည်။ လက်ရှိ chat ကို ချက်ချင်းပြောင်းလဲရန် composer ရှိ model picker ကို အသုံးပြုပါ။',
+      appliesDesc:
+        'Session အသစ်များတွင် အကျိုးသက်ရောက်မည်။ လက်ရှိ chat ကို ချက်ချင်းပြောင်းလဲရန် composer ရှိ model picker ကို အသုံးပြုပါ။',
       provider: 'ပံ့ပိုးသူ',
       model: 'မော်ဒယ်',
       applying: 'အကျိုးသက်ရောက်စေနေသည်...',
@@ -480,19 +521,21 @@ export const my = defineLocale({
       defaultsFailed: 'မော်ဒယ် ပုံသေများကို သိမ်းဆည်း၍ မရပါ',
       auxiliaryTitle: 'အရန်မော်ဒယ်များ',
       resetAllToMain: 'အားလုံးကို ပင်မသို့ ပြန်လည်သတ်မှတ်ရန်',
-      auxiliaryDesc: 'အကူအညီလုပ်ငန်းများသည် ပုံသေအားဖြင့် ပင်မမော်ဒယ်တွင် လုပ်ဆောင်ပါသည်။ မည်သည့်လုပ်ငန်းအတွက်မဆို သီးသန့်မော်ဒယ်တစ်ခု သတ်မှတ်၍ အစားထိုးနိုင်ပါသည်။',
+      auxiliaryDesc:
+        'အကူအညီလုပ်ငန်းများသည် ပုံသေအားဖြင့် ပင်မမော်ဒယ်တွင် လုပ်ဆောင်ပါသည်။ မည်သည့်လုပ်ငန်းအတွက်မဆို သီးသန့်မော်ဒယ်တစ်ခု သတ်မှတ်၍ အစားထိုးနိုင်ပါသည်။',
       setToMain: 'ပင်မသို့ သတ်မှတ်ရန်',
       change: 'ပြောင်းရန်',
       autoUseMain: 'အလိုအလျောက် · ပင်မမော်ဒယ်ကို အသုံးပြု',
       providerDefault: '(ပံ့ပိုးသူ၏ ပုံသေ)',
       fallbackAdd: 'အရန်ထည့်ရန်',
       fallbackEmpty: 'အရန်မော်ဒယ်များ မရှိပါ — ပုံသေမော်ဒယ်ကို မအောင်မြင်သည်အထိ အသုံးပြုပါသည်။',
-      notInCatalog: "ဤပံ့ပိုးသူ၏ မော်ဒယ်စာရင်းတွင် မပါဝင်ပါ — ခေါ်ဆိုမှုများသည် အရန်တစ်ခုသို့ ပြောင်းနိုင်ပါသည်။",
+      notInCatalog: 'ဤပံ့ပိုးသူ၏ မော်ဒယ်စာရင်းတွင် မပါဝင်ပါ — ခေါ်ဆိုမှုများသည် အရန်တစ်ခုသို့ ပြောင်းနိုင်ပါသည်။'
     },
     providers: {
       connectAccount: 'အကောင့်တစ်ခု ချိတ်ဆက်ပါ',
       haveApiKey: 'API သေား ရှိပါသလား?',
-      intro: 'သုံးသပ်ချက်ဖြင့့ ဝင်ရောက်ပါ — ကူးစက်ရန် API သေားမလိုအပ်ပါ။ OpenAmer သည် ဤအက်ပ်အတွင်းမှ ဘရောက်ဆာဝင်ရောက်မှုကို အလိုအလျောက် လုပ်ဆောင်ပေးပါမည်။',
+      intro:
+        'သုံးသပ်ချက်ဖြင့့ ဝင်ရောက်ပါ — ကူးစက်ရန် API သေားမလိုအပ်ပါ။ OpenAmer သည် ဤအက်ပ်အတွင်းမှ ဘရောက်ဆာဝင်ရောက်မှုကို အလိုအလျောက် လုပ်ဆောင်ပေးပါမည်။',
       connected: 'ချိတ်ဆက်ပြီး',
       collapse: 'ပိုမိုပေါ်နေရာသို့ ပြန်လည်ဖွင့်ပါ',
       connectAnother: 'ပေါ်ပေါ်ထွက် ပေးသူတစ်ခုကို ချိတ်ဆက်ပါ',
@@ -505,22 +548,28 @@ export const my = defineLocale({
       noKeysMatch: 'ရှာဖွေမှုနှင့်ကိုက်ညီသော ဝန်ဆောင်သူ မရှိပါ။',
       localEndpoint: {
         title: 'ဒေသအတွင်း / သီးသန့် အဆုံးအမည်',
-        description: 'OpenAmer ကို OpenAI နှင့်ကိုက်ညီသော အဆုံးအမည်တိုင်းသို့ ညွှန်ပါ (Zyphra, vLLM, llama.cpp, Ollama, စသည်ဖြင့်)။',
+        description:
+          'OpenAmer ကို OpenAI နှင့်ကိုက်ညီသော အဆုံးအမည်တိုင်းသို့ ညွှန်ပါ (Zyphra, vLLM, llama.cpp, Ollama, စသည်ဖြင့်)။'
       },
       loading: 'ဝန်ဆောင်သူများ ဖွင့်နေသည်...',
       removeConfirm: provider => `${provider} ကို ဖယ်ရှာမည်လဲ။`,
-      removeExternalGeneric: provider => `${provider} ကို ကိုယ်တိုင် CLI ဖြင့် စီမံခြင်းဖြစ်သည် — ထိုနေရာတွင် ဖယ်ရှာပါ။`,
-      removeKeyManaged: provider => `${provider} ကို API သို့မဟုတ် လက်ကမ်းစာရင်းမှ စီမံထားသည်။ ၎င်းကို API သို့မဟုတ် လက်ကမ်းစာရင်းများမှ ဖယ်ရှာပါ။`,
-      removeTerminalConfirm: (provider, command) => `${provider} ချိတ်ဆက်မှုကို ဖြတ်မည်လဲ။ အထိအောင်စာရင်းကို ရှင်းလင်းရန် အတန်းလမ်းတွင် "${command}" ကို လုပ်ဆောင်မည်။`,
+      removeExternalGeneric: provider =>
+        `${provider} ကို ကိုယ်တိုင် CLI ဖြင့် စီမံခြင်းဖြစ်သည် — ထိုနေရာတွင် ဖယ်ရှာပါ။`,
+      removeKeyManaged: provider =>
+        `${provider} ကို API သို့မဟုတ် လက်ကမ်းစာရင်းမှ စီမံထားသည်။ ၎င်းကို API သို့မဟုတ် လက်ကမ်းစာရင်းများမှ ဖယ်ရှာပါ။`,
+      removeTerminalConfirm: (provider, command) =>
+        `${provider} ချိတ်ဆက်မှုကို ဖြတ်မည်လဲ။ အထိအောင်စာရင်းကို ရှင်းလင်းရန် အတန်းလမ်းတွင် "${command}" ကို လုပ်ဆောင်မည်။`,
       removeTerminalRunning: provider => `အတန်းလမ်းတွင် ${provider} ချိတ်ဆက်မှုဖြတ်နေသည်…`,
       removedMessage: provider => `${provider} ကို ဖယ်ရှာပြီးဖြစ်သည်။`,
-      failedRemove: provider => `${provider} ကို မဖယ်ရှာနိုင်ခဲ့ပါ`,
+      failedRemove: provider => `${provider} ကို မဖယ်ရှာနိုင်ခဲ့ပါ`
     },
     sessions: {
       autoArchiveFailed: 'အော်တီကာဗိုင်းကို မွမ်းမံ့ မရှိနိုင်ခဲ့',
       defaultDirTitle: 'မူလအကြမ်း ပိုစတာ ဖိုင်တွဲ',
-      defaultDirDesc: 'အခြားသင့်ဖိုင်တွဲကို မရွေးချယ်ဘဲ ဆက်တိုက်စမ်းသပ်ခန်းများသည် ဤဖိုင်တွဲတွင် စတင်ပါမည်။ သင့်အိမ်ဖိုင်တွဲကို အသုံးပြုရန် မသတ်မှတ်ထားပါ။',
-      defaultDirUpdated: 'မူလအကြမ်း ပိုစတာ ဖိုင်တွဲကို ပြောင်းလဲပြီး — အသုံးပြုရန် ဆက်တိုက်စမ်းသပ်ခန်းအသစ်ကို စတင်ပါ (Ctrl/⌘+N)',
+      defaultDirDesc:
+        'အခြားသင့်ဖိုင်တွဲကို မရွေးချယ်ဘဲ ဆက်တိုက်စမ်းသပ်ခန်းများသည် ဤဖိုင်တွဲတွင် စတင်ပါမည်။ သင့်အိမ်ဖိုင်တွဲကို အသုံးပြုရန် မသတ်မှတ်ထားပါ။',
+      defaultDirUpdated:
+        'မူလအကြမ်း ပိုစတာ ဖိုင်တွဲကို ပြောင်းလဲပြီး — အသုံးပြုရန် ဆက်တိုက်စမ်းသပ်ခန်းအသစ်ကို စတင်ပါ (Ctrl/⌘+N)',
       change: 'ပြောင်းလဲပါ',
       choose: 'ရွေးပါ',
       clear: 'ရှင်းလင်းပါ',
@@ -532,19 +581,21 @@ export const my = defineLocale({
       clearDirFailed: 'မူလဖိုင်တွဲကို မရှင်းလင်းနိုင်ခဲ့',
       loading: 'မော်ကားထားသော အသုံးအထိုးများ ဖွင့်နေသည်…',
       archivedTitle: 'မော်ကားထားသော အသုံးအထိုးများ',
-      archivedIntro: 'မော်ကားထားသော စကားဝိုင်းများကို ဘေးလမ်းတွင် ဖုံးကွယ်ထားသော်လည်း မကြားခဲ့ဘဲ မကြောင်းခံမှုအားလုံး ထိန်းသိမ်းထားပါမည်။ ဘေးလမ်းရှိ စကားဝိုင်းကို မော်ကားရန် Ctrl/⌘-click ပြုလုပ်ပါ။',
+      archivedIntro:
+        'မော်ကားထားသော စကားဝိုင်းများကို ဘေးလမ်းတွင် ဖုံးကွယ်ထားသော်လည်း မကြားခဲ့ဘဲ မကြောင်းခံမှုအားလုံး ထိန်းသိမ်းထားပါမည်။ ဘေးလမ်းရှိ စကားဝိုင်းကို မော်ကားရန် Ctrl/⌘-click ပြုလုပ်ပါ။',
       emptyArchivedTitle: 'မော်ကားထားသည့်အများ မရှိပါ',
       emptyArchivedDesc: 'ဤနေရာတွင် ဖုံးကွယ်ရန် စကားဝိုင်းကို မော်ကားပါ။',
       unarchive: 'မော်ကားမှုကို ပြန်ဖြည်ရန်',
       deletePermanently: 'အပြီးတည်း ဖျက်ပါ',
       restored: 'ပြန်လည်ရေးသွင်းပြီး',
       autoArchiveTitle: 'အသုံးမပြုသော စကားဝိုင်းများကို အလိုအလျောက် မော်ကားရန်',
-      autoArchiveDesc: 'အချိန်ကြာစွာ မသုံးသော စကားဝိုင်းများကို အလိုအလျောက် မော်ကားပါမည်။ ချည်နှောင်ထားသော စကားဝိုင်းများကို မည်သည့်အခါမျှ မော်ကားမည် မဟုတ်ပါ။ ဘာများမှ မဖျက်မည် ဖြစ်ပြီး မော်ကားထားသော စကားဝိုင်းများသာ ဤနေရာသို့ ရွှေ့ပါမည်။',
+      autoArchiveDesc:
+        'အချိန်ကြာစွာ မသုံးသော စကားဝိုင်းများကို အလိုအလျောက် မော်ကားပါမည်။ ချည်နှောင်ထားသော စကားဝိုင်းများကို မည်သည့်အခါမျှ မော်ကားမည် မဟုတ်ပါ။ ဘာများမှ မဖျက်မည် ဖြစ်ပြီး မော်ကားထားသော စကားဝိုင်းများသာ ဤနေရာသို့ ရွှေ့ပါမည်။',
       autoArchiveDaysLabel: 'မော်ကားမည့်အချိန်',
       autoArchiveDaysUnit: 'လှုပ်ရှားမှုမရှိသော ရက်များအောက်တွင်',
       messages: count => `${count} ${count === 1 ? 'message' : 'messages'}`,
       deleteConfirm: title => `"${title}" ကို အပြီးတိုင်ဖျက်ရန်လား? ဤလုပ်ဆောင်ချက်ကို ပြန်ပြင်၍မရပါ။`,
-      defaultsTo: label => `မူလသတ်မှတ်ချက်မှာ ${label} ဖြစ်သည်။`,
+      defaultsTo: label => `မူလသတ်မှတ်ချက်မှာ ${label} ဖြစ်သည်။`
     },
     toolsets: {
       loadingConfig: 'ဖွဲ့စည်းပုံကို ဖွင့်နေသည်',
@@ -575,8 +626,9 @@ export const my = defineLocale({
         inUse: 'အသုံးပြုနေသည်',
         selectedTitle: 'နောက်ခံစနစ်ကို ရွေးပြီးပါပြီ',
         needsSetupHint: 'ဤနောက်ခံစနစ်ကို ယခုရွေးနိုင်ပါသည် — တပ်ဆင်မှုပြီးမီအထိ ကိုးမိုဒ်များ မအောင်မြင်ပါ။',
-        selectedMessage: backend => `Terminal command များကို ယခုအခါ ${backend} မှတစ်ဆင့် လုပ်ဆောင်နိုင်သည်။ session အသစ်များအတွက် အကျုံးဝင်သည်။`,
-        failedSelect: backend => `${backend} ကို ရွေးချယ်၍မရပါ`,
+        selectedMessage: backend =>
+          `Terminal command များကို ယခုအခါ ${backend} မှတစ်ဆင့် လုပ်ဆောင်နိုင်သည်။ session အသစ်များအတွက် အကျုံးဝင်သည်။`,
+        failedSelect: backend => `${backend} ကို ရွေးချယ်၍မရပါ`
       },
       noProviderOptions: 'ဤလုပ်ငန်းစုံတွင် ပေးသူမရှိပါ — ဖွင့်ပေးရုံသာလျှင် လက်ရှိစီမံချိတ်ဖြင့် အလုပ်လုပ်ပါမည်။',
       noProviders: 'ဤလုပ်ငန်းစုံအတွက် ယခုအချိန်တွင် ပေးသူမရှိပါ။',
@@ -606,8 +658,10 @@ export const my = defineLocale({
       removeConfirm: key => `.env မှ ${key} ကို ဖယ်ရှားမလား?`,
       selectedMessage: provider => `${provider} ယခု အသက်ဝင်နေပါပြီ။`,
       failedSelect: provider => `${provider} ကို ရွေးချယ်၍မရပါ`,
-      openamerAuthNeededMessage: provider => `${provider} ကို သိမ်းဆည်းထားပြီးဖြစ်သော်လည်း OpenAmer ပေါ်တယ်သို့ ဝင်ရောက်သည်အထိ အသက်ဝင်မည်မဟုတ်ပါ။`,
-      postSetupHint: step => `ဤ backend အတွက် တစ်ကြိမ်တည်းတင်ပြီး install လုပ်ရန်လိုအပ်သည် (${step})။ ဤစက်တွင် အလုပ်လုပ်မည်ဖြစ်ပြီး မိနစ်အနည်းငယ် ကြာနိုင်ပါသည်။`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} ကို သိမ်းဆည်းထားပြီးဖြစ်သော်လည်း OpenAmer ပေါ်တယ်သို့ ဝင်ရောက်သည်အထိ အသက်ဝင်မည်မဟုတ်ပါ။`,
+      postSetupHint: step =>
+        `ဤ backend အတွက် တစ်ကြိမ်တည်းတင်ပြီး install လုပ်ရန်လိုအပ်သည် (${step})။ ဤစက်တွင် အလုပ်လုပ်မည်ဖြစ်ပြီး မိနစ်အနည်းငယ် ကြာနိုင်ပါသည်။`,
       postSetupCompleteMessage: step => `${step} ထည့်သွင်းပြီးပါပြီ။`,
       postSetupErrorMessage: step => `${step} log ကို စစ်ဆေးပါ။`,
       postSetupFailed: step => `${step} setup ကို လုပ်ဆောင်၍မရပါ`,
@@ -617,7 +671,7 @@ export const my = defineLocale({
       failedSelectCapability: provider => `${provider} ကို သတ်မှတ်၍မရပါ`,
       modelCount: count => `${count} မော်ဒယ်${count === 1 ? '' : 's'}`,
       modelSelectedMessage: model => `${model} သည် စက်ရှင်အသစ်များတွင် အကျုံးဝင်သည်။`,
-      failedSelectModel: model => `${model} ကို ရွေးချယ်၍မရပါ`,
+      failedSelectModel: model => `${model} ကို ရွေးချယ်၍မရပါ`
     },
     closeSettings: 'ဆက်တင်များ ပိတ်ရန်',
     exportConfig: 'config ထုတ်ယူရန်',
@@ -641,10 +695,10 @@ export const my = defineLocale({
       about: 'အကြောင်းအရာ',
       billing: 'ငွေတောင်းခံလွှာ',
       notifications: 'အသိပေးချက်များ',
-      plugins: 'Plugins များ',
+      plugins: 'Plugins များ'
     },
     fieldLabels: FIELD_LABELS,
-    fieldDescriptions: FIELD_DESCRIPTIONS,
+    fieldDescriptions: FIELD_DESCRIPTIONS
   },
   skills: {
     toolsetsRefreshFailed: 'လုပ်ငန်းစုံများ မွမ်းမံခြင်း မအောင်မြင်',
@@ -662,7 +716,7 @@ export const my = defineLocale({
     provenance: {
       agent: 'လေ့လာပြီးပါပြီ',
       bundled: 'ပုံပိုင်းအတွဲ',
-      hub: 'ဗဟိုတ်ဘ်',
+      hub: 'ဗဟိုတ်ဘ်'
     },
     changesApplyNewSessions: 'ပြောင်းလဲမှုများသည် ဆက်စပီရှင်းများတွင် အသုံးပြုရမည်။',
     skillUpdated: 'ကိရိယာ ပြောင်းလဲပြီးပါပြီ',
@@ -677,7 +731,8 @@ export const my = defineLocale({
       connectingHubs: 'လုပ်ငန်းဗီတာများနှင့် ချိတ်ဆက်နေသည်...',
       connectedHubs: 'ချိတ်ဆက်ထားသော ဗီတာများ:',
       featured: 'အထူးပေါ်ပြားလုပ်ငန်းများ',
-      landingHint: 'တရားဝင်ညွှန်းစာရင်း၊ GitHub နှင့် လူထုအရင်းအနှီးများမှ တပ်ဆင်နိုင်သော လုပ်ငန်းများကို ကြည့်ရန် ဗီတာတွင် ရှာဖွေပါ။',
+      landingHint:
+        'တရားဝင်ညွှန်းစာရင်း၊ GitHub နှင့် လူထုအရင်းအနှီးများမှ တပ်ဆင်နိုင်သော လုပ်ငန်းများကို ကြည့်ရန် ဗီတာတွင် ရှာဖွေပါ။',
       noResults: 'ဗီတာတွင် မတူညီသော လုပ်ငန်းများ မတွေ့ပါ။',
       installed: 'တပ်ဆင်ပြီး',
       install: 'တပ်ဆင်မည်',
@@ -695,7 +750,7 @@ export const my = defineLocale({
       trust: {
         builtin: 'ပုံကြီးသင့်လုပ်ဆောင်နေသည်',
         trusted: 'ယုံကြည်ရသည်',
-        community: 'လူထုအကယ်',
+        community: 'လူထုအကယ်'
       },
       verdictSafe: 'ဘေးကင်မှု',
       verdictCaution: 'သတိပေးရန်',
@@ -715,7 +770,7 @@ export const my = defineLocale({
       timedOut: sources => `အချိန်ကုန်ဆုံးသွားသည်: ${sources}`,
       findings: count => `${count} ရှာနေသည်${count === 1 ? '' : 's'}`,
       installStarted: name => `${name} ကို install လုပ်နေသည်...`,
-      uninstallStarted: name => `${name} ကို uninstall လုပ်နေသည်...`,
+      uninstallStarted: name => `${name} ကို uninstall လုပ်နေသည်...`
     },
     tabSkills: 'ကျွမ်းမှုများ',
     tabToolsets: 'လုပ်ငန်းများ',
@@ -733,7 +788,8 @@ export const my = defineLocale({
     noDescription: 'ဖော်ပြချက်မရှိပါ။',
     configured: 'သတ်မှတ်ပြီး',
     needsKeys: 'သော့ချက်များ လိုအပ်သည်',
-    visionModelHint: 'ဝေမ်းမြင်မှုသည် သင့်အကူအကောင့်မော်ဒယ်ဆက်တင်ကို အသုံးပြုသည် — ပုံရိုက်နိုင်သောမော်ဒယ်ကို ဤနေရာတွင်မဟုတ်ဘဲ ထိုနေရာတွင် ရွေးချယ်ပါသည်။',
+    visionModelHint:
+      'ဝေမ်းမြင်မှုသည် သင့်အကူအကောင့်မော်ဒယ်ဆက်တင်ကို အသုံးပြုသည် — ပုံရိုက်နိုင်သောမော်ဒယ်ကို ဤနေရာတွင်မဟုတ်ဘဲ ထိုနေရာတွင် ရွေးချယ်ပါသည်။',
     visionModelLink: 'ဆက်တင်များ → မော်ဒယ်များတွင် ဝေမ်းမြင်မော်ဒယ်ရွေးပါ',
     skillsLoadFailed: 'ကျွမ်းမှုများ ဖွင့်ရန် မအောင်မြင်ပါ',
     tabMcp: 'MCP',
@@ -752,7 +808,8 @@ export const my = defineLocale({
     searchPlugins: 'Plugins များ ရှာဖွေရန်...',
     pluginsCount: n => `ပလပ်အင် ${n} ခု`,
     pluginsEmptyTitle: 'Plugin တစ်ခုမှ မတွေ့ရှိပါ',
-    pluginsEmptyDesc: 'အထက်ပါ Git repository မှ တစ်ခုကို install လုပ်ပါ — agent plugins များသည် enable မလုပ်မချင်း အလုပ်မလုပ်ပါ။',
+    pluginsEmptyDesc:
+      'အထက်ပါ Git repository မှ တစ်ခုကို install လုပ်ပါ — agent plugins များသည် enable မလုပ်မချင်း အလုပ်မလုပ်ပါ။',
     pluginsNoMatch: 'ဤရှာဖွေမှုနှင့် ကိုက်ညီသော plugin မရှိပါ',
     pluginsLoadFailed: 'Plugins များကို load လုပ်၍မရပါ',
     pluginsInstall: 'ထည့်သွင်းရန်',
@@ -766,9 +823,10 @@ export const my = defineLocale({
     pluginsSearchFailed: 'GitHub ရှာဖွေမှု မအောင်မြင်ပါ',
     pluginsDiscoverAction: query => `GitHub တွင် "${query}" ကို ရှာဖွေရန်`,
     pluginsDiscoverResults: (n, query) => `${n} သိုလှောင်ရာများကို "${query}" အတွက် openamer-plugin ဟု တဂ်ထားသည်`,
-    pluginsDiscoverEmpty: query => `GitHub တွင် "${query}" အတွက် ဘာမှမရှိပါ — ဤရှာဖွေမှုသည် openamer-plugin topic ပါသော repository များကိုသာ ရှာဖွေပေးပြီး၊ အကောင့်မဝင်ဘဲ ရှာဖွေခြင်းသည် ကန့်သတ်ချက်ရှိပါသည်။ အထက်တွင် တိကျသော owner/repo ကို install လုပ်ပါ။`,
+    pluginsDiscoverEmpty: query =>
+      `GitHub တွင် "${query}" အတွက် ဘာမှမရှိပါ — ဤရှာဖွေမှုသည် openamer-plugin topic ပါသော repository များကိုသာ ရှာဖွေပေးပြီး၊ အကောင့်မဝင်ဘဲ ရှာဖွေခြင်းသည် ကန့်သတ်ချက်ရှိပါသည်။ အထက်တွင် တိကျသော owner/repo ကို install လုပ်ပါ။`,
     pluginsStatusInactive: 'အသုံးမပြုဘဲရှိသည်',
-    pluginsToggleFailed: 'Plugin အခြေအနေကို ပြောင်းလဲ၍မရပါ',
+    pluginsToggleFailed: 'Plugin အခြေအနေကို ပြောင်းလဲ၍မရပါ'
   },
   starmap: {
     title: 'မှတ်တမ်း မြင်ကွက်',
@@ -784,7 +842,8 @@ export const my = defineLocale({
     emptyTitle: 'မလေ့လာရသေးပါ',
     emptyDesc: 'သင့်အလုပအတွက် OpenAmer က ကျွမ်းမှုများနှင့် မှတ်တမ်းများကို တည်ဆောက်သည့်အတိုင်း ယခုဒီမှာ ပေါ်လာပါမည်။',
     share: 'မြင်ကွက် မှတ်သိမ်းရန်',
-    shareHint: 'ဤမြင်ကွက်ကို မှတ်သိမ်းရန် ကုဒ်ကို ကူးယူပါ သို့မဟုတ် ဖွင့်ရန် ကူးထည့်ပါ။ ၎င်းတွင် အပြင်အဆင်သာ ပါဝင်ပြီး မှတ်တမ်း သို့မဟုတ် ကျွမ်းမှု စာသားများ မပါဝင်ပါ။',
+    shareHint:
+      'ဤမြင်ကွက်ကို မှတ်သိမ်းရန် ကုဒ်ကို ကူးယူပါ သို့မဟုတ် ဖွင့်ရန် ကူးထည့်ပါ။ ၎င်းတွင် အပြင်အဆင်သာ ပါဝင်ပြီး မှတ်တမ်း သို့မဟုတ် ကျွမ်းမှု စာသားများ မပါဝင်ပါ။',
     shareTitle: 'မြင်ကွက် တင်သွင်း/တင်ပို့ရန်',
     sharePlaceholder: 'မြင်ကွက်ကုဒ်ကို ကူးထည့်ပါ…',
     copy: 'မြင်ကွက်ကုဒ်ကို ကူးယူရန်',
@@ -795,7 +854,7 @@ export const my = defineLocale({
     importedBadge: 'ပြောင်းထုတ်ထားသော မှတ်တမ်း',
     resetToMine: 'ကျွန်ုပ်၏မှတ်တမ်းသို့ ပြန်သွားပါ',
     subtitle: (nodes, clusters) => `${nodes} ကျွမ်းကျင်မှုများ ${clusters} အမျိုးအစားများအတွင်း`,
-    importSuccess: nodes => `${nodes} ${nodes === 1 ? 'node' : 'nodes'} ပါဝင်သော map တစ်ခုကို load လုပ်ပြီးပါပြီ။`,
+    importSuccess: nodes => `${nodes} ${nodes === 1 ? 'node' : 'nodes'} ပါဝင်သော map တစ်ခုကို load လုပ်ပြီးပါပြီ။`
   },
   agents: {
     close: 'အက်အက်တ်များ ပိတ်ပါ',
@@ -825,7 +884,7 @@ export const my = defineLocale({
     ageDays: days => `${days} ရက်က`,
     durationSeconds: seconds => `${seconds} စက္ကန့်`,
     durationMinutes: (minutes, seconds) => `${minutes} မိနစ် ${seconds} စက္ကန့်`,
-    tokens: value => `${value} တိုကင်`,
+    tokens: value => `${value} တိုကင်`
   },
   commandCenter: {
     close: 'အမိန့်ဗီးစင်တာ ပိတ်ပါ',
@@ -854,7 +913,7 @@ export const my = defineLocale({
       generatedTag: 'ထုတ်လုပ်ပြီး',
       adoptFailed: 'ထိုပိုးများကို မော်စားနိုင်ခဲ့ပါမည်မထရဆို။',
       toggleFailed: 'ပိုးများကို ဖွင့်/ပိတ် မပြုနိုင်ခဲ့ပါ။',
-      noneAvailable: 'ပိုးများ မရှိသေးပါ — တင်ဆက်ရန် အောက်တွင် တစ်ကောင်ကို ရွေးပါ။',
+      noneAvailable: 'ပိုးများ မရှိသေးပါ — တင်ဆက်ရန် အောက်တွင် တစ်ကောင်ကို ရွေးပါ။'
     },
     generatePet: {
       title: 'ပိုင်းတစ်ကောင် ဖန်တီးပါ',
@@ -877,13 +936,14 @@ export const my = defineLocale({
       slowProviderHint: 'ဤသည် မိနစ်အနောက်ပိုင်း ကြာနိုင်သည်',
       remix: 'ပြန်လည်ဖွဲ့စည်းပါ',
       remixConfirmTitle: 'ဒီဒုံးကို ပြန်လည်ဖွဲ့စည်းမလား?',
-      remixConfirmBody: 'ဤအရာကို အခြေခံအဖြစ်အသုံးပြု၍ ဆွဲထုတ်မည့် မူရင်းအစားအစာများကို ထုတ်လုပ်ပေးပါသည်။ မိနစ်များစွာ ကြာနိုင်ပါသည်။',
+      remixConfirmBody:
+        'ဤအရာကို အခြေခံအဖြစ်အသုံးပြု၍ ဆွဲထုတ်မည့် မူရင်းအစားအစာများကို ထုတ်လုပ်ပေးပါသည်။ မိနစ်များစွာ ကြာနိုင်ပါသည်။',
       genericError: 'ထုတ်လုပ်ခြင်း မအောင်မြင်ပါ — ထပ်မံကြိုးစားပါ သို့မဟုတ် အကြံပြုချက်တစ်ခုကို ရွေးပါ။',
       referenceImageTooLarge: 'ကိုယ်ကိုးကားပုံက ကြီးလွန်းနေပါသည်။ 16 MB အောက်ရှိ ပုံကို သုံးပါ။',
       referenceImageInvalid: 'ကိုယ်ကိုးကားပုံကို ဖတ်၍ မရပါ။ PNG, JPG, WebP သို့မဟုတ် GIF ကို ကြိုးစားပါ။',
       adopt: 'လက်ခံရေး',
       startOver: 'အစမှ စတင်ရန်',
-      hatchRow: (_state, done, total) => `Frame ${done} (စုစုပေါင်း ${total}) ကို ပုံကြမ်းဆွဲနေသည်...`,
+      hatchRow: (_state, done, total) => `Frame ${done} (စုစုပေါင်း ${total}) ကို ပုံကြမ်းဆွဲနေသည်...`
     },
     installTheme: {
       title: 'အပြင်အဆင် တပ်ဆင်ရန်…',
@@ -895,7 +955,7 @@ export const my = defineLocale({
       install: 'တပ်ဆင်ရန်',
       installing: 'တပ်ဆင်နေပါသည်...',
       installed: 'တပ်ဆင်ပြီးပါပြီ',
-      installs: count => `${count} ထည့်သွင်းမှု`,
+      installs: count => `${count} ထည့်သွင်းမှု`
     },
     settingsFields: 'ဆက်တင်နေရာများ',
     mcpServers: 'MCP ဆာဗာများ',
@@ -904,49 +964,49 @@ export const my = defineLocale({
       maintenance: 'ထိန်းသိမ်းရေး',
       sessions: 'အထိအစ်များ',
       system: 'စနစ်',
-      usage: 'အသုံးပြုမှု',
+      usage: 'အသုံးပြုမှု'
     },
     sectionDescriptions: {
       maintenance: 'ရေးနပ်ခြင်းများ၊ မိတ်ကန်များ၊ စောင့်ရှောက်သူနှင့် မှတ်တမ်းဒေတာ',
       sessions: 'အကြောင်းအရာများရှာဖွေပြီး စကားဝိန်းများကို စီမံပါ',
       system: 'အခြေအနေ၊ မှတ်တမ်းများနှင့် စနစ်လုပ်ဆောင်ချက်များ',
-      usage: 'ဒေတာ၊ ကုန်ကျစရိတ်နှင့် ကျွမ်းကျင်မှုများ အချိန်တိုင်',
+      usage: 'ဒေတာ၊ ကုန်ကျစရိတ်နှင့် ကျွမ်းကျင်မှုများ အချိန်တိုင်'
     },
     nav: {
       newChat: {
         title: 'စကားဝိန်းအသစ်',
-        detail: 'စကားဝိန်းအသစ်ဖွင့်ပါ',
+        detail: 'စကားဝိန်းအသစ်ဖွင့်ပါ'
       },
       settings: {
         title: 'ဆက်တင်များ',
-        detail: '`OpenAmer` ဒေတ်စတောကို ပုံဖော်ပါ',
+        detail: '`OpenAmer` ဒေတ်စတောကို ပုံဖော်ပါ'
       },
       skills: {
         title: 'စွမ်းဆောင်ရည်များ',
-        detail: 'ကျွမ်းကျင်မှုများ၊ ကိရိယာများနှင့် MCP ဆာဗာများ',
+        detail: 'ကျွမ်းကျင်မှုများ၊ ကိရိယာများနှင့် MCP ဆာဗာများ'
       },
       messaging: {
         title: 'မက်ဆေ့ဂျစ်နိုင်မှု',
-        detail: 'Telegram၊ Slack၊ Discord နှင့် နောက်ထပ်များကို သတ်မှတ်ပါ',
+        detail: 'Telegram၊ Slack၊ Discord နှင့် နောက်ထပ်များကို သတ်မှတ်ပါ'
       },
       artifacts: {
         title: 'အနုပညာများ',
-        detail: 'ထုတ်လုပ်ထားသော ရလဒ်များကို ရှာဖွေပါ',
-      },
+        detail: 'ထုတ်လုပ်ထားသော ရလဒ်များကို ရှာဖွေပါ'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'စကားဝိန်းပန်းချက်',
-        detail: 'စကားဝိန်းများရှာဖွေပြီး ပူးတွယ်ကာ စီမံပါ',
+        detail: 'စကားဝိန်းများရှာဖွေပြီး ပူးတွယ်ကာ စီမံပါ'
       },
       system: {
         title: 'စနစ်ပန်းချက်',
-        detail: 'Gateway အခြေအနေ၊ မှတ်တမ်းများ၊ ပြန်လည်စတင်/မွမ်းမံ',
+        detail: 'Gateway အခြေအနေ၊ မှတ်တမ်းများ၊ ပြန်လည်စတင်/မွမ်းမံ'
       },
       usage: {
         title: 'အသုံးပြုမှုအပိုင်း',
-        detail: 'တိုက်ခေါင်း၊ ကုန်ကျစရိတ်နှင့် ကျွမ်းကျင်မှု',
-      },
+        detail: 'တိုက်ခေါင်း၊ ကုန်ကျစရိတ်နှင့် ကျွမ်းကျင်မှု'
+      }
     },
     providerNavigate: 'ရွှေ့နိုင်ရန်',
     providerSessions: 'စကားဝေများ',
@@ -996,7 +1056,8 @@ export const my = defineLocale({
       backup: 'အရန်ကူးမှတ်တမ်း ဖန်တီးရန်',
       backupDesc: 'ပုံစံ၊ မှတ်တမ်းများ၊ ကျွမ်းကျင်များနှင့် အသုံးအထိုးမှုများကို ဇစ်ပိုင်း ထုပ်ရန်',
       debugShare: 'ရှုပ်ထွေးမှု မျှဝေမှု',
-      debugShareDesc: 'လွတ်လင်းချက်ပြင်ထားသော အစီရံချက်နှင့် မှတ်တမ်းများ တင်ပြီး မျှဝေနိုင်သည့် လင့်ခ်များ ရယူရန် (နာရီ ၆ အတွင်း အလိုအလျောက် ဖျက်မည်)',
+      debugShareDesc:
+        'လွတ်လင်းချက်ပြင်ထားသော အစီရံချက်နှင့် မှတ်တမ်းများ တင်ပြီး မျှဝေနိုင်သည့် လင့်ခ်များ ရယူရန် (နာရီ ၆ အတွင်း အလိုအလျောက် ဖျက်မည်)',
       debugShareRunning: 'ရှုပ်ထွေးမှု အစီရံချက် တင်နေသည်...',
       debugShareLinks: 'မျှဝေလင့်ခ်များ',
       debugShareFailed: 'ရှုပ်ထွေးမှု မျှဝေမှု မအောင်မြင်ပါ',
@@ -1029,14 +1090,14 @@ export const my = defineLocale({
       resetConfirm: target => `${target} ကို ဖျက်မလား? ဤလုပ်ဆောင်ချက်ကို ပြန်ပြင်၍မရပါ။`,
       resetDone: files => `${files} ကို ဖျက်ပြီးပါပြီ။`,
       actionStarted: name => `${name} စတင်ပါပြီ — လော့ဂ်ကို နောက်ကပ်ကြည့်နေသည်...`,
-      actionFailed: name => `${name} စတင်မှု မအောင်မြင်ပါ`,
+      actionFailed: name => `${name} စတင်မှု မအောင်မြင်ပါ`
     },
     startInBranch: branch => `${branch} တွင် စကားပြောဆိုမှုအသစ်`,
     openamerActiveSessions: (version, count) => `OpenAmer ${version} · လက်ရှိ ဆက်ရှင်များ ${count}`,
     days: count => `${count} ရက်`,
     actualCost: cost => `အမှန်တကယ် ${cost}`,
     noUsage: period => `ပြီးခဲ့သော ${period} ရက်အတွင်း အသုံးပြုမှုမရှိပါ။`,
-    actions: count => `${count} လုပ်ဆောင်ချက်`,
+    actions: count => `${count} လုပ်ဆောင်ချက်`
   },
   messaging: {
     search: 'မက်ဆေ့ဂျင်းများ ရှာဖွေ...',
@@ -1051,7 +1112,7 @@ export const my = defineLocale({
       not_configured: 'တပ်ဆင်ရန်လိုအပ်သည်',
       pending_restart: 'ပြန်စတင်ရန်လိုအပ်သည်',
       retrying: 'ထပ်စမ်းနေသည်',
-      startup_failed: 'စတင်မှု မအောင်မြင်',
+      startup_failed: 'စတင်မှု မအောင်မြင်'
     },
     unknown: 'မသိ',
     hintPendingRestart: 'ဤပြောင်းလဲမှုကို အသုံးပြုရန် အချိန်းဘားကို ပြန်စတင်ပါ။',
@@ -1078,124 +1139,124 @@ export const my = defineLocale({
       TELEGRAM_BOT_TOKEN: {
         label: 'ဘော့တိုကတ်',
         help: '@BotFather ဖြင့် ဘော့တစ်ခုဖန်တီးပြီး ပေးထားသော တိုက်ကို ကူးထည့်ပါ။',
-        placeholder: 'Telegram ဘော့တိုက်ကို ကူးထည့်ပါ',
+        placeholder: 'Telegram ဘော့တိုက်ကို ကူးထည့်ပါ'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'ခွင့်ပြုထားသော Telegram အသုံးပြုသူ ID များ',
-        help: 'အကြံပြုထားသည်။ @userinfobot မှ ရှေးကျက်စဉ်ဖြင့် နံပါတ်ဆိုင်ရာ ID များ။ မသတ်မှတ်ထားပါက လူတိုင်းသည် သင့်ဘော့ကို DM ပို့နိုင်မည်။',
+        help: 'အကြံပြုထားသည်။ @userinfobot မှ ရှေးကျက်စဉ်ဖြင့် နံပါတ်ဆိုင်ရာ ID များ။ မသတ်မှတ်ထားပါက လူတိုင်းသည် သင့်ဘော့ကို DM ပို့နိုင်မည်။'
       },
       TELEGRAM_PROXY: {
         label: 'ပရိုစီ URL',
-        help: 'Telegram ကို ပိတ်ဆိုင်းထားသော ကွန်တက်များတွင်သာ လိုအပ်ပါသည်။',
+        help: 'Telegram ကို ပိတ်ဆိုင်းထားသော ကွန်တက်များတွင်သာ လိုအပ်ပါသည်။'
       },
       DISCORD_BOT_TOKEN: {
         label: 'ဘော့တိုက်',
-        help: 'Discord Developer Portal တွင် အက်ပ်လီကေးရှင်းတစ်ခုဖန်တီးပြီး ဘော့ထည့်ကာ တိုက်ကို ကူးထည့်ပါ။',
+        help: 'Discord Developer Portal တွင် အက်ပ်လီကေးရှင်းတစ်ခုဖန်တီးပြီး ဘော့ထည့်ကာ တိုက်ကို ကူးထည့်ပါ။'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'ခွင့်ပြုထားသော Discord အသုံးပြုသူ ID များ',
-        help: 'အကြံပြုထားသည်။ ရှေးကျက်စဉ်ဖြင့် ဖော်ပြထားသော Discord အသုံးပြုသူ ID များ။',
+        help: 'အကြံပြုထားသည်။ ရှေးကျက်စဉ်ဖြင့် ဖော်ပြထားသော Discord အသုံးပြုသူ ID များ။'
       },
       SLACK_APP_TOKEN: {
         help: 'Socket Mode အတွက် လိုအပ်သော အက်ပ်အဆင့် တိုက်ကို သုံးပါ။',
         placeholder: 'Slack အက်ပ် တိုက်ကို ကူးထည့်ပါ',
-        label: 'Slack အက်ပ် တိုက်ကန်',
+        label: 'Slack အက်ပ် တိုက်ကန်'
       },
       SLACK_ALLOWED_USERS: {
         label: 'ခွင့်ပြုထားသော Slack အသုံးပြုသူ ID များ',
-        help: 'အကြံပြုထားသည်။ Slack အသုံးပြုသူ ID များကို ကော်မာဖြင့် ချိတ်ထားပါ။',
+        help: 'အကြံပြုထားသည်။ Slack အသုံးပြုသူ ID များကို ကော်မာဖြင့် ချိတ်ထားပါ။'
       },
       MATTERMOST_URL: {
         label: 'ဆာဗာ URL',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'ဘော့တ် တိုက်',
+        label: 'ဘော့တ် တိုက်'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'ခွင့်ပြုထားသော အသုံးပြုသူ ID များ',
-        help: 'အကြံပြုထားသည်။ Mattermost အသုံးပြုသူ ID များကို ကော်မာဖြင့် ချိတ်ထားပါ။',
+        help: 'အကြံပြုထားသည်။ Mattermost အသုံးပြုသူ ID များကို ကော်မာဖြင့် ချိတ်ထားပါ။'
       },
       MATRIX_HOMESERVER: {
         label: 'ပင်မဆာဗာ URL',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'ဝင်ခွင့် တိုက်',
+        label: 'ဝင်ခွင့် တိုက်'
       },
       MATRIX_USER_ID: {
         label: 'ဘော့တ် အသုံးပြုသူ ID',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'ခွင့်ပြုထားသော Matrix အသုံးပြုသူ ID များ',
-        help: 'အကြံပြုထားသည်။ @user:server ပုံစံဖြင့် အသုံးပြုသူ ID များကို ကော်မာဖြင့် ချိတ်ထားပါ။',
+        help: 'အကြံပြုထားသည်။ @user:server ပုံစံဖြင့် အသုံးပြုသူ ID များကို ကော်မာဖြင့် ချိတ်ထားပါ။'
       },
       SIGNAL_HTTP_URL: {
         label: 'Signal ချိတ်ဆက်မှု URL',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'လည်ပတ်နေသော signal-cli REST ချိတ်ဆက်မှု၏ URL။',
+        help: 'လည်ပတ်နေသော signal-cli REST ချိတ်ဆက်မှု၏ URL။'
       },
       SIGNAL_ACCOUNT: {
         label: 'ဖုန်းနံပါတ်',
-        help: 'သင့် signal-cli လွတ်စ်ရှင်းနှင့် မှတ်ပြီးထားသော နံပါတ်။',
+        help: 'သင့် signal-cli လွတ်စ်ရှင်းနှင့် မှတ်ပြီးထားသော နံပါတ်။'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'ပထမ်း၊ အားလုံး သို့မဟုတ် ပိတ်',
-        help: 'ပထမ်း၊ အားလုံး သို့မဟုတ် ပိတ်',
+        help: 'ပထမ်း၊ အားလုံး သို့မဟုတ် ပိတ်'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Discord အသုံးပြုသူအားလုံးကို ခွင့်ပေးရန်',
-        help: 'ဖွံ့ဖြို့လုပ်ရန်သာ။ true ဖြစ်လျှင် ခွင့်ပေးစာရင်းမရှိဘဲ ဘော့ကို မည်သူမျိုးလည်း DM ပို့နိုင်သည်။',
+        help: 'ဖွံ့ဖြို့လုပ်ရန်သာ။ true ဖြစ်လျှင် ခွင့်ပေးစာရင်းမရှိဘဲ ဘော့ကို မည်သူမျိုးလည်း DM ပို့နိုင်သည်။'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'ပင်ရိယာ ID',
-        help: 'ဘော့က အစောအတိုင်း မကြာမီ မက်ဆေဂျ်များ (cron ရလဒ်၊ သတိပေးချက်များ) ပို့သည့် ချန်း။',
+        help: 'ဘော့က အစောအတိုင်း မကြာမီ မက်ဆေဂျ်များ (cron ရလဒ်၊ သတိပေးချက်များ) ပို့သည့် ချန်း။'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'ပင်ရိယာ အမည်',
-        help: 'မှတ်တမ်းများနှင့် အခြေအနေ ရလဒ်တွင် ပင်ရိယာအတွက် ပြသထားမည့် အမည်။',
+        help: 'မှတ်တမ်းများနှင့် အခြေအနေ ရလဒ်တွင် ပင်ရိယာအတွက် ပြသထားမည့် အမည်။'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'iMessage အသုံးပြုသူအားလုံးကို ခွင့်ပေးရန်',
-        help: 'true ဖြစ်လျှင် BlueBubbles ခွင့်ပေးစာရင်းကို ကျော်ရန်။',
+        help: 'true ဖြစ်လျှင် BlueBubbles ခွင့်ပေးစာရင်းကို ကျော်ရန်။'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Mattermost အသုံးပြုသူအားလုံးကို ခွင့်ပေးရန်',
+        label: 'Mattermost အသုံးပြုသူအားလုံးကို ခွင့်ပေးရန်'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'ပင်ရိယာ ချန်း',
+        label: 'ပင်ရိယာ ချန်း'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'QQ အသုံးပြုသူအားလုံးကို ခွင့်ပေးရန်',
+        label: 'QQ အသုံးပြုသူအားလုံးကို ခွင့်ပေးရန်'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'QQ ပင်ရိယာ ချန်း',
-        help: 'cron ဖြင့် ပို့ဆောင်ရန် ပုံမှန် ချန်း သို့မဟုတ် အုပ်စု။',
+        help: 'cron ဖြင့် ပို့ဆောင်ရန် ပုံမှန် ချန်း သို့မဟုတ် အုပ်စု။'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'QQ ပင်ရိယာ အမည်',
+        label: 'QQ ပင်ရိယာ အမည်'
       },
       SLACK_BOT_TOKEN: {
         label: 'Slack ဘော့ တိုက်ကန်',
         help: 'Slack အက်ပ်ကို ထည့်သွင်းပြီးနောက် OAuth & Permissions မှ ဘော့ တိုက်ကန်ကို သုံးပါ။',
-        placeholder: 'Slack ဘော့ တိုက်ကန်ကို ကူးထည့်ပါ',
+        placeholder: 'Slack ဘော့ တိုက်ကန်ကို ကူးထည့်ပါ'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'ခွင့်ပြုထားသော Signal အသုံးပြုသူများ',
-        help: 'အကြံပြုထားသည်။ ကော်မာဖြင့် ခွဲထားသော Signal အမှတ်အသားများ။',
+        help: 'အကြံပြုထားသည်။ ကော်မာဖြင့် ခွဲထားသော Signal အမှတ်အသားများ။'
       },
       WHATSAPP_ENABLED: {
         label: 'WhatsApp လွတ်စ်ရှင်းကို ဖွင့်ရန်',
-        help: 'အောက်ရှိ ခလုတ်ဖြင့် အလိုအလျောက် သတ်မှတ်ပေးပါမည်။ လိုအပ်သည်ဟု မသိမှ မလှမ်းရန်။',
+        help: 'အောက်ရှိ ခလုတ်ဖြင့် အလိုအလျောက် သတ်မှတ်ပေးပါမည်။ လိုအပ်သည်ဟု မသိမှ မလှမ်းရန်။'
       },
       WHATSAPP_MODE: {
-        label: 'လွတ်စ်ရှင်းမုဒ်',
+        label: 'လွတ်စ်ရှင်းမုဒ်'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'ခွင့်ပြုထားသော WhatsApp အသုံးပြုသူများ',
-        help: 'အကြံပြုထားသည်။ ကော်မာဖြင့် ခွဲထားသော ဖုန်းနံပါတ်များ သို့မဟုတ် WhatsApp IDs များ။',
-      },
+        help: 'အကြံပြုထားသည်။ ကော်မာဖြင့် ခွဲထားသော ဖုန်းနံပါတ်များ သို့မဟုတ် WhatsApp IDs များ။'
+      }
     },
     advanced: count => `အဆင့်မြင့် (${count})`,
     clearField: key => `${key} ကို ရှင်းလင်းရန်`,
@@ -1209,8 +1270,7 @@ export const my = defineLocale({
     failedUpdate: name => `${name} ကို အပ်ဒိတ်လုပ်ရန် မအောင်မြင်ပါ။`,
     failedSave: name => `${name} ကို သိမ်းဆည်းရန် မအောင်မြင်ပါ။`,
     failedClear: key => `${key} ကို ရှင်းလင်းရန် မအောင်မြင်ပါ။`,
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   webhooks: {
     search: 'ဝဘ်ချောင်းများ ရှာဖွေရန်...',
@@ -1219,7 +1279,8 @@ export const my = defineLocale({
     hint: 'လက်ခံသူ စတင်အလုပ်လုပ်ပြီးနောက် အကျုသီပြောင်းလဲမှုများကို ချက်ချင်း ပြန်ဖတ်ပေးပါမည်။ ပိတ်ထားသော အကျုသီများက ဝင်ရောက်လာသော ဖြစ်ပွားမှုများကို ငြင်းပယ်ပါမည်။',
     empty: 'ဝဘ်ချောင်း အကျုသီများ မရှိသေးပါ။',
     disabledTitle: 'ဝဘ်ချောင်း လက်ခံသူ ပိတ်ထားသည်',
-    disabledBody: 'ဝဘ်ချောင်းများသည် သီးသန့် ဂိတ်ဝေးပလက်ဖောမ်းများ ဖြစ်ကြသည်။ ဝင်ရောက်လာသော HTTP ဖြစ်ပွားမှုများကို လက်ခံရန် ဤနေရာတွင် ဖွင့်ပါ။ အကျုသီတစ်ခုက Telegram၊ Discord၊ Slack သို့မဟုတ် ကျန်ခေတ်ပိတ်တစ်ခုသို့ ပေးပို့သည့်အခါသာ ခေတ်ပိတ်များ လိုအပ်ပါမည်။',
+    disabledBody:
+      'ဝဘ်ချောင်းများသည် သီးသန့် ဂိတ်ဝေးပလက်ဖောမ်းများ ဖြစ်ကြသည်။ ဝင်ရောက်လာသော HTTP ဖြစ်ပွားမှုများကို လက်ခံရန် ဤနေရာတွင် ဖွင့်ပါ။ အကျုသီတစ်ခုက Telegram၊ Discord၊ Slack သို့မဟုတ် ကျန်ခေတ်ပိတ်တစ်ခုသို့ ပေးပို့သည့်အခါသာ ခေတ်ပိတ်များ လိုအပ်ပါမည်။',
     enable: 'ဝဘ်ချောင်းများကို ဖွင့်ရန်',
     enabling: 'ဖွင့်နေသည်...',
     enableRow: 'ဖွင့်ရန်',
@@ -1246,7 +1307,7 @@ export const my = defineLocale({
       github_comment: 'GitHub မှတိုင်းချက်',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     deleting: 'ဖျက်နေသည်...',
     deleted: 'ဝဲဗှုက် ဖျက်ပြီးပါပြီ',
@@ -1274,11 +1335,12 @@ export const my = defineLocale({
     deleteFailed: (name: string) => `"${name}" ကို ဖျက်ရန် မအောင်မြင်ပါ။`,
     toggleFailed: (name: string) => `"${name}" ကို အပ်ဒိတ်လုပ်ရန် မအောင်မြင်ပါ`,
     restartFailed: (detail: string) => `ဂိတ်ဝေး ပြန်လည်စတင်ခြင်း မအောင်မြင်ပါ${detail}`,
-    createFailed: (detail: string) => `ဖန်တီးရန် မအောင်မြင်ပါ: ${detail}`,
+    createFailed: (detail: string) => `ဖန်တီးရန် မအောင်မြင်ပါ: ${detail}`
   },
   profiles: {
     close: 'ပရိုဖိုင်များကို ပိတ်ပါ',
-    nameHint: 'အင်္ဂလိပ်စာလုံးအောက်ခေါင်း၊ နံပါတ်များ၊ သင်္ကေတများနှင့် အောက်မျက်စိနှင့် ဖြစ်သင့်သည်။ စာလုံးသို့မဟုတ် နံပါတ်ဖြင့် စတင်ရမည်။',
+    nameHint:
+      'အင်္ဂလိပ်စာလုံးအောက်ခေါင်း၊ နံပါတ်များ၊ သင်္ကေတများနှင့် အောက်မျက်စိနှင့် ဖြစ်သင့်သည်။ စာလုံးသို့မဟုတ် နံပါတ်ဖြင့် စတင်ရမည်။',
     title: 'ပရိုဖိုင်များ',
     search: 'ပရိုဖိုင်များရှာဖွေပါ...',
     loading: 'ပရိုဖိုင်များကို ဖွင့်နေသည်...',
@@ -1317,7 +1379,8 @@ export const my = defineLocale({
     deleteDescMid: 'ကို ဖျက်ပြီး ၎င်း၏',
     deleteDescSuffix: 'မြို့တွဲကို ဖျက်မည်။ ဤလုပ်ဆောင်ခြင်းကို နောက်ပြန် မပြုနိုင်ပါ။',
     deleting: 'ဖျက်နေသည်...',
-    createDesc: 'ပရိုဖိုင်များသည် အချင်းချင်းကိုယ်ပိုင် OpenAmer ပတ်ဝန်းကျင်များဖြစ်ပြီး config၊ skills နှင့် SOUL.md တို့ကို သီးခြားစီမံကိုင်ထားသည်။',
+    createDesc:
+      'ပရိုဖိုင်များသည် အချင်းချင်းကိုယ်ပိုင် OpenAmer ပတ်ဝန်းကျင်များဖြစ်ပြီး config၊ skills နှင့် SOUL.md တို့ကို သီးခြားစီမံကိုင်ထားသည်။',
     nameLabel: 'အမည်',
     cloneFrom: 'မှတ်တောက်မှကူးထုတ်ရန်',
     cloneFromNone: 'မရှိ (ဗလက်ကင်း)',
@@ -1352,7 +1415,7 @@ export const my = defineLocale({
     skills: count => `${count} ${count === 1 ? 'skill' : 'skills'}`,
     soulPlaceholder: mode => `ဤပရိုဖိုင်အတွက် စနစ်ပရော့ပ် / ပင်ကိုယ်ပုံစံ။
 မူလ ${mode} တန်ဖိုးကို ထားရှိရန် ကွက်လပ်ထားပါ။`,
-    invalidName: hint => `အမည် မမှန်ကန်ပါ။ ${hint}`,
+    invalidName: hint => `အမည် မမှန်ကန်ပါ။ ${hint}`
   },
   cron: {
     close: 'ကရန်ပိတ်ရန်',
@@ -1366,14 +1429,14 @@ export const my = defineLocale({
       paused: 'ခဏရပ်ထားသည်',
       disabled: 'ပိတ်ထားသည်',
       error: 'အမှား',
-      completed: 'ပြီးဆုံးသည်',
+      completed: 'ပြီးဆုံးသည်'
     },
     deliveryLabels: {
       local: 'ဤဒက်စ်တုပ်',
       email: 'အီးမေးလ်',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'နေ့စဉ်',
@@ -1382,7 +1445,7 @@ export const my = defineLocale({
       monthly: 'လတိုင်း',
       hourly: 'နာရီတိုင်း',
       'every-15-minutes': 'မိနစ် 15 ခုတိုင်း',
-      custom: 'စိတ်ကြိုက်',
+      custom: 'စိတ်ကြိုက်'
     },
     scheduleHints: {
       daily: 'နေ့တိုင်း နံနက် ၉:၀၀ တွင်',
@@ -1391,7 +1454,7 @@ export const my = defineLocale({
       monthly: 'လတိုင်း၏ ပထမဆုံးနေ့ နံနက် ၉:၀၀ တွင်',
       hourly: 'နာရီတိုင်း၏ အစောပိုင်းတွင်',
       'every-15-minutes': 'မိနစ် 15 ခုတိုင်း',
-      custom: 'Cron အသုံးအနှုန်း သို့မဟုတ် သဘာဝအသုံးအနှုန်း',
+      custom: 'Cron အသုံးအနှုန်း သို့မဟုတ် သဘာဝအသုံးအနှုန်း'
     },
     days: {
       '0': 'တနင်္ဂနွေ',
@@ -1401,11 +1464,12 @@ export const my = defineLocale({
       '4': 'ကြာသပတေး',
       '5': 'သောကြာ',
       '6': 'စနေ',
-      '7': 'တနင်္ဂနွေ',
+      '7': 'တနင်္ဂနွေ'
     },
     topOfHour: 'နာရီတိုင်းတိုင်း အပေါ်ဆုံးတွင်',
     newCron: 'ခရန်အသစ်',
-    emptyDescNew: 'ခရန်ဖော်ပြချက်အတိုင်း ပြေးဆောင်ရန် ပြဇာတ်ကို ရက်စွဲချိန်တင်ပါ။ OpenAmer က လုပ်ဆောင်ပေးပြီး ရလဒ်များကို သင့်ရွေးချယ်ထားသည့်နေရာသို့ ပေးပို့ပါမည်။',
+    emptyDescNew:
+      'ခရန်ဖော်ပြချက်အတိုင်း ပြေးဆောင်ရန် ပြဇာတ်ကို ရက်စွဲချိန်တင်ပါ။ OpenAmer က လုပ်ဆောင်ပေးပြီး ရလဒ်များကို သင့်ရွေးချယ်ထားသည့်နေရာသို့ ပေးပို့ပါမည်။',
     emptyDescSearch: 'ပိုမိုကျယ်ပြန့်သော ရှာဖွေမှုကို စမ်းပါ။',
     emptyTitleNew: 'ရက်စွဲချိန်တင်ထားသော အလုပ်များ မရှိသေးပါ',
     emptyTitleSearch: 'မတူညီမှုများ မရှိပါ',
@@ -1440,8 +1504,10 @@ export const my = defineLocale({
     failedSave: 'cron job ကို သိမ်းဆည်း၍ မအောင်မြင်ပါ',
     editTitle: 'cron job ကို တည်းဖြတ်ရန်',
     createTitle: 'cron job အသစ်',
-    editDesc: 'အချိန်စီစဉ်၊ သတိပေးချက် သို့မဟုတ် ပို့ဆောင်ရမည့်နေရာကို ပြောင်းလဲပါ။ ပြောင်းလဲမှုများကို နောက်တစ်ကြိမ် လုပ်ဆောင်ချိန်တွင် အသက်သွင်းမည်။',
-    createDesc: 'သတိပေးချက်တစ်ခုကို အလိုအလျောက် လုပ်ဆောင်ရန် အချိန်စီစဉ်ပေးပါ။ cron ဖွဲ့စည်းပုံ သို့မဟုတ် “မိနစ်ပိုင်းတိုင်း” ကဲ့သို့သော စာသားသုံးပါ။',
+    editDesc:
+      'အချိန်စီစဉ်၊ သတိပေးချက် သို့မဟုတ် ပို့ဆောင်ရမည့်နေရာကို ပြောင်းလဲပါ။ ပြောင်းလဲမှုများကို နောက်တစ်ကြိမ် လုပ်ဆောင်ချိန်တွင် အသက်သွင်းမည်။',
+    createDesc:
+      'သတိပေးချက်တစ်ခုကို အလိုအလျောက် လုပ်ဆောင်ရန် အချိန်စီစဉ်ပေးပါ။ cron ဖွဲ့စည်းပုံ သို့မဟုတ် “မိနစ်ပိုင်းတိုင်း” ကဲ့သို့သော စာသားသုံးပါ။',
     nameLabel: 'အမည်',
     namePlaceholder: 'မနက်စောစာစီစဉ်',
     promptLabel: 'သတိပေးချက်',
@@ -1463,7 +1529,7 @@ export const my = defineLocale({
     createAction: 'cron ဖန်တီးရန်',
     tabs: {
       jobs: 'အလုပ်များ',
-      blueprints: 'ပုံစံများ',
+      blueprints: 'ပုံစံများ'
     },
     blueprints: {
       tab: 'ပုံစံများ',
@@ -1477,7 +1543,7 @@ export const my = defineLocale({
       loading: 'ပုံစံများ ဖွင့်နေသည်...',
       failedLoad: 'ပုံစံများ မဖွင့်နိုင်ခဲ့ပါ',
       emptyTitle: 'ပုံစံများ မရှိပါ',
-      emptyDesc: 'ဤ backend တွင် အလိုအလျောက်စနစ် ပုံစံများ မရှိပါ။',
+      emptyDesc: 'ဤ backend တွင် အလိုအလျောက်စနစ် ပုံစံများ မရှိပါ။'
     },
     count: count => `${count} ${count === 1 ? 'job' : 'jobs'}`,
     dayFallback: value => `ရက် ${value}`,
@@ -1486,7 +1552,7 @@ export const my = defineLocale({
     everyDayOfWeekAt: (day, time) => `${day} တိုင်း ${time} တွင်`,
     monthlyOnDayAt: (dayOfMonth, time) => `လစဉ် ရက် ${dayOfMonth} ${time} တွင်`,
     everyHourAt: minute => `နာရီတိုင်း :${minute} တွင်`,
-    actionsFor: title => `${title} အတွက် လုပ်ဆောင်ချက်များ`,
+    actionsFor: title => `${title} အတွက် လုပ်ဆောင်ချက်များ`
   },
   artifacts: {
     search: 'အနုပ်အရာများကို ရှာဖွေရန်...',
@@ -1520,14 +1586,14 @@ export const my = defineLocale({
     copyUrl: 'URL ကိုယ်ပိုင်ရန်',
     copyPath: 'လမ်းကြောင်းကိုယ်ပိုင်ရန်',
     rangeOf: (start, end, total) => `${start}-${end} အနက် ${total}`,
-    goToPage: (itemLabel, page) => `${itemLabel} စာမျက်နှာ ${page} သို့ သွား`,
+    goToPage: (itemLabel, page) => `${itemLabel} စာမျက်နှာ ${page} သို့ သွား`
   },
   sidebar: {
     nav: {
       'new-session': 'အစ်ကားအသစ်',
       skills: 'စွမ်းဆောင်ရည်များ',
       messaging: 'မက်ဆေ့ဂျင်း',
-      artifacts: 'ရလဒ်ဖိုင်များ',
+      artifacts: 'ရလဒ်ဖိုင်များ'
     },
     searchAria: 'အစ်ကားများရှာဖွေရန်',
     searchPlaceholder: 'အစ်ကားများရှာဖွေရန်…',
@@ -1578,8 +1644,10 @@ export const my = defineLocale({
       copyPath: 'လမ်းကြောင်း ကူးယူပါ',
       removeFromSidebar: 'ဘယ်ဘက်ခေတ်မှုမှ ဖယ်ရှားပါ',
       createFailed: 'ပရောဂျ် မဖန်တီးနိုင်ပါ',
-      staleBackend: 'OpenAmer နောက်ကွယ်ကို စီမံကိန်းများဖန်တီးနိုင်ရန် ပြင်ဆင်ပါ — သင့် နောက်ကွယ်သည် ဤ desktop အက်ပ်ထက် နောက်ကျက်နေသည် (ဆက်တင်မှုများ → နောက်ကွယ်)',
-      deleteConfirm: 'သိမ်းထားသော စီမံကိန်းကို OpenAmer မှ ဖယ်ရှားပါမည်။ ဖိုင်များ၊ git repos နှင့် worktrees များကို မထိခိုက်ပါ။',
+      staleBackend:
+        'OpenAmer နောက်ကွယ်ကို စီမံကိန်းများဖန်တီးနိုင်ရန် ပြင်ဆင်ပါ — သင့် နောက်ကွယ်သည် ဤ desktop အက်ပ်ထက် နောက်ကျက်နေသည် (ဆက်တင်မှုများ → နောက်ကွယ်)',
+      deleteConfirm:
+        'သိမ်းထားသော စီမံကိန်းကို OpenAmer မှ ဖယ်ရှားပါမည်။ ဖိုင်များ၊ git repos နှင့် worktrees များကို မထိခိုက်ပါ။',
       startWork: 'အသစ် worktree',
       newWorktreeTitle: 'အသစ် worktree',
       newWorktreeDesc: 'ဤ worktree အတွက် branch အမည်ပေးပါ။',
@@ -1599,14 +1667,16 @@ export const my = defineLocale({
       noBranches: 'Branch များ မတွေ့ပါ',
       removeWorktree: 'Worktree ကို ဖယ်ရှားပါ',
       removeWorktreeFailed: 'အလုပ်စောင်ကို မဖျက်နိုင်ခဲ့ပါ (မသိမ်းဆည်းထားသော ပြောင်းလဲမှုများ ရှိသလား?)',
-      removeWorktreeConfirm: 'အဲဒါကို git မှ ဖယ်ရှာပါ (အလုပ်စောင် နိုင်ခွဲကို ဖျက်မည်; အခက်ကူး အတည်နေမည်), ဒီကဇာမှာ လမ်းကြောင်းကို ဖုံးပြီး အလုပ်စောင်ကို ဒစ်ခ်ထဲတွင် ထားခဲ့ပါ။',
-      removeWorktreeDirty: 'ဤအလုပ်စောင်တွင် မသိမ်းဆည်းထားသော ပြောင်းလဲမှုများ ရှိနေသည်။ အချင်းဖျက်ပါ (ပြောင်းလဲမှုများကို ပစ်ပျိုးမည်), ဒီကဇာမှာ လမ်းကြောင်းကို ဖုံးပြီး ဒစ်ခ်ထဲတွင် ထားခဲ့ပါ။',
+      removeWorktreeConfirm:
+        'အဲဒါကို git မှ ဖယ်ရှာပါ (အလုပ်စောင် နိုင်ခွဲကို ဖျက်မည်; အခက်ကူး အတည်နေမည်), ဒီကဇာမှာ လမ်းကြောင်းကို ဖုံးပြီး အလုပ်စောင်ကို ဒစ်ခ်ထဲတွင် ထားခဲ့ပါ။',
+      removeWorktreeDirty:
+        'ဤအလုပ်စောင်တွင် မသိမ်းဆည်းထားသော ပြောင်းလဲမှုများ ရှိနေသည်။ အချင်းဖျက်ပါ (ပြောင်းလဲမှုများကို ပစ်ပျိုးမည်), ဒီကဇာမှာ လမ်းကြောင်းကို ဖုံးပြီး ဒစ်ခ်ထဲတွင် ထားခဲ့ပါ။',
       forceRemove: 'အချင်းဖျက်မည်',
       back: 'စီမံကိုးအားလုံး',
       branchOff: () => ({ after: '', before: 'branch off ' }),
       enter: label => `${label} ဖွင့်`,
       reorder: label => `${label} ပြန်စီ`,
-      toggle: label => `${label} ဆက်ရှင်များ ဖွင့်/ပိတ်`,
+      toggle: label => `${label} ဆက်ရှင်များ ဖွင့်/ပိတ်`
     },
     loading: 'ဖွင့်နေသည်…',
     loadMore: 'နောက်ထပ်ဖွင့်မည်',
@@ -1641,19 +1711,19 @@ export const my = defineLocale({
       actionsFor: title => `${title} အတွက် လုပ်ဆောင်ချက်များ`,
       handoffOrigin: platform => `${platform} ထံမှ လွှဲပြောင်းထားသည်`,
       ownedByProfile: profile => `ပရိုဖိုင်: ${profile}`,
-      untitledChat: id => `${id} နှင့် ချတ်`,
+      untitledChat: id => `${id} နှင့် ချတ်`
     },
     dateDivider: {
       today: 'ယနေ့ အထက်တွင်',
       yesterday: 'မနက်ဖြန်',
       thisWeek: 'ဤအပတ် အထက်တွင်',
       lastWeek: 'ပြီးခဲ့သောအပတ်',
-      thisMonth: 'ဤလ အထက်တွင်',
+      thisMonth: 'ဤလ အထက်တွင်'
     },
     noMatch: query => `“${query}” နှင့် ကိုက်ညီသော ဆက်ရှင်များ မရှိပါ။`,
     newSessionIn: label => `${label} တွင် ဆက်ရှင်အသစ်`,
     showMoreIn: (count, label) => `${label} တွင် နောက်ထပ် ${count} ခု ပြရန်`,
-    loadCount: step => `နောက်ထပ် ${step} ခု ဖွင့်ရန်`,
+    loadCount: step => `နောက်ထပ် ${step} ခု ဖွင့်ရန်`
   },
   composer: {
     message: 'မက်ဆေဇာဘိုတ်',
@@ -1694,7 +1764,7 @@ export const my = defineLocale({
       '/resume': 'ယခင်စွန့်ချန်မှုကို ဆက်လုပ်ပါ',
       '/details': 'စကားမှတ်တမ်း အသေးစိတ်အဆင့်ကို ထိန်းချုပ်ပါ',
       '/copy': 'ရွေးချယ်မှု သို့မဟုတ် အကူအကောင့်၏ နောက်ဆုံး မက်ဆော်စာကို ကူးထည့်ပါ',
-      '/quit': '`OpenAmer` မှ ထွက်ပါ',
+      '/quit': '`OpenAmer` မှ ထွက်ပါ'
     },
     hotkeyDescs: {
       'composer.mention': 'ရိုင်္ဖိုင်များ၊ ဖိုင်တန်းများ၊ url၊ git',
@@ -1704,7 +1774,7 @@ export const my = defineLocale({
       'composer.sendQueued': 'တန်းစီထားသော နောက်တစ်ခုကို ပို့ရန်',
       'keybinds.openPanel': 'ကီးဘိုတ်ဖြတ်လမ်းအားလုံး',
       'composer.cancel': 'ပို့က်ပေါ်ဝန်ကို ပိတ်ရန် · ပို့မှုကို ပယ်ဖျက်ရန်',
-      'composer.history': 'ပို့က်ပေါ်ဝန် / မှတ်တမ်းအား လှည့်ရန်',
+      'composer.history': 'ပို့က်ပေါ်ဝန် / မှတ်တမ်းအား လှည့်ရန်'
     },
     attachUrlTitle: 'URL တွဲဖိုက်ရန်',
     attachUrlDesc: 'OpenAmer သည် စာမျက်နှာကို ရယူကာ ဤပို့မှုအတွက် ဆက်စပ်မှုအဖြစ် ထည့်ပေးမည်။',
@@ -1722,7 +1792,8 @@ export const my = defineLocale({
     queueResume: 'ဆက်လုပ်',
     queueResumeTip: 'ရပ်ဖျက်ခြင်းကြောင့် ခဏရပ်ထားသည် — တန်းစီပို့မှုများကို ဆက်လုပ်ပို့ရန်',
     queueStuckTitle: 'စုစည်းထားသော မက်ဆေ့ချ် မပို့ရသေးပါ',
-    queueStuckBody: 'စုစည်းထားသော အကြောင်းပြချက်ကို ပို့ရန် ဆက်တိုက် မအောင်မြင်ခဲ့ပါ။ အဲဒီသော စာရင်းထဲတွင် ရှိနေဆဲဖြစ်သေးပါ — ထပ်မံပို့ကြည့်ပါ။',
+    queueStuckBody:
+      'စုစည်းထားသော အကြောင်းပြချက်ကို ပို့ရန် ဆက်တိုက် မအောင်မြင်ခဲ့ပါ။ အဲဒီသော စာရင်းထဲတွင် ရှိနေဆဲဖြစ်သေးပါ — ထပ်မံပို့ကြည့်ပါ။',
     previewUnavailable: 'အကြိတ်မှု မရှိနိုင်ပါ',
     dictating: 'စကားမေးနေသည်',
     preparingAudio: 'အသံအသင့်နေသည်',
@@ -1748,45 +1819,46 @@ export const my = defineLocale({
     snippets: {
       codeReview: {
         label: 'ကုဒ်ပိုင်း ပြန်လည်စစ်ခြင်း',
-        description: 'လက်ရှိပြောင်းလဲမှုတွင် ပြန်လည်လှမ်းမှုများ၊ လွတ်ကျန်အခြေအနေများနှင့် မရှိသောစမ်းသပ်မှုများကို စစ်ဆေးပါ။',
-        text: 'ပြန်လည်စစ်ပေးရန် ဘူးများ၊ ပြန်လည်လှမ်းမှုများနှင့် မရှိသောစမ်းသပ်မှုများကို စစ်ဆေးပါ။',
+        description:
+          'လက်ရှိပြောင်းလဲမှုတွင် ပြန်လည်လှမ်းမှုများ၊ လွတ်ကျန်အခြေအနေများနှင့် မရှိသောစမ်းသပ်မှုများကို စစ်ဆေးပါ။',
+        text: 'ပြန်လည်စစ်ပေးရန် ဘူးများ၊ ပြန်လည်လှမ်းမှုများနှင့် မရှိသောစမ်းသပ်မှုများကို စစ်ဆေးပါ။'
       },
       implementationPlan: {
         label: 'အဖွဲ့စည်းချက် လမ်းညွှန်ချက်',
         description: 'ကုဒ်ကို မထိမ်းမီ နည်းလမ်းတစ်ခု ရှင်းလင်းချက်ပေးပါ။',
-        text: 'ကုဒ်ပြောင်းလဲမှုများမလုပ်မီ ကုဒ်သည်းတင် အဖွဲ့စည်းချက် လမ်းညွှန်ချက်တစ်ခု ပေးပါ။',
+        text: 'ကုဒ်ပြောင်းလဲမှုများမလုပ်မီ ကုဒ်သည်းတင် အဖွဲ့စည်းချက် လမ်းညွှန်ချက်တစ်ခု ပေးပါ။'
       },
       explainThis: {
         label: 'ဤသည်ကို ရှင်းပြပါ',
         description: 'ရွေးထားသောကုဒ် မည်သို့လုပ်သည်ကို ရှင်းပြပီး အဓိကဖိုင်များကို လင့်ခ်ပါ။',
-        text: 'ဤသည်ကို ရှင်းပြပီး အဓိကဖိုင်များကို ညွှန်ပြပါ။',
-      },
+        text: 'ဤသည်ကို ရှင်းပြပီး အဓိကဖိုင်များကို ညွှန်ပြပါ။'
+      }
     },
     wakingProfile: profile => `${profile} နိုးထနေသည်…`,
     newSessionPlaceholders: [
       'ဘာတွေ တည်ဆောက်နေကြသလဲ?',
       'OpenAmer ကို တာဝန်တစ်ခု ပေးပါ',
-      "စိတ်ထဲ ဘာရှိလဲ?",
+      'စိတ်ထဲ ဘာရှိလဲ?',
       'လိုအပ်တာကို ဖော်ပြပါ',
       'ဘာကို ကိုင်တွယ်ကြမလဲ?',
       'ဘာမဆို မေးပါ',
-      'ပန်းတိုင်တစ်ခုဖြင့် စတင်ပါ',
+      'ပန်းတိုင်တစ်ခုဖြင့် စတင်ပါ'
     ],
     followUpPlaceholders: [
       'နောက်ဆက်တွဲ ပို့ပါ',
       'အကြောင်းအရာ ထပ်ထည့်ပါ',
       'တောင်းဆိုချက် ပြုပြင်ပါ',
-      "နောက်တစ်ဆင့် ဘာလဲ။",
+      'နောက်တစ်ဆင့် ဘာလဲ။',
       'ဆက်လုပ်ပါ',
       'ပိုမိုလုပ်ဆောင်ပါ',
-      'ချိန်ညှိ သို့မဟုတ် ဆက်လုပ်ပါ',
+      'ချိန်ညှိ သို့မဟုတ် ဆက်လုပ်ပါ'
     ],
     queued: count => `${count} စောင့်ဆိုင်းနေသည်`,
     queuedPaused: count => `${count} စောင့်ဆိုင်းနေသည် — ခေတ္တရပ်ထားသည်`,
     attachments: count => `${count} ပူးတွဲဖိုင်${count === 1 ? '' : 's'}`,
     previewLabel: label => `${label} အစမ်းကြည့်`,
     couldNotPreview: label => `${label} ကို အစမ်းကြည့်၍ မရပါ`,
-    removeAttachment: label => `${label} ကို ဖယ်ရှားရန်`,
+    removeAttachment: label => `${label} ကို ဖယ်ရှားရန်`
   },
   statusStack: {
     agents: 'အက်ဂျင်များ',
@@ -1809,8 +1881,10 @@ export const my = defineLocale({
       viewAsList: 'စာရင်းအတုံးအတန်းဖြင့်ကြည့်မည်',
       revert: 'ပြန်လည်ရေးသားမည်',
       revertAll: 'အားလုံးကို ပြန်လည်ရေးသားမည်',
-      revertConfirm: 'ဤဖိုင်၏ အပြင်းအနားများကို ပစ်ပယ်ပြီး တင်သွင်းထားသောအတိုင်း ပြန်လည်သို့ ရေးသားမည်လား။ ဤသည်ကို နောက်ပြန်မရှိနိုင်ပါ။',
-      revertAllConfirm: 'အပြင်းအနားအားလုံးကို ပစ်ပယ်ပြီး ဖိုင်များကို တင်သွင်းထားသောအတိုင်း ပြန်လည်သို့ ရေးသားမည်လား။ ဤသည်ကို နောက်ပြန်မရှိနိုင်ပါ။',
+      revertConfirm:
+        'ဤဖိုင်၏ အပြင်းအနားများကို ပစ်ပယ်ပြီး တင်သွင်းထားသောအတိုင်း ပြန်လည်သို့ ရေးသားမည်လား။ ဤသည်ကို နောက်ပြန်မရှိနိုင်ပါ။',
+      revertAllConfirm:
+        'အပြင်းအနားအားလုံးကို ပစ်ပယ်ပြီး ဖိုင်များကို တင်သွင်းထားသောအတိုင်း ပြန်လည်သို့ ရေးသားမည်လား။ ဤသည်ကို နောက်ပြန်မရှိနိုင်ပါ။',
       staged: 'အဆင့်တင်ပြီး',
       noChanges: 'အပြင်းအနားမရှိပါ',
       notRepo: 'Git သို့မဟုတ်ပါ',
@@ -1827,7 +1901,8 @@ export const my = defineLocale({
       openPr: 'PR ဖွင့်ပါ',
       ghMissing: 'GitHub CLI (gh) ကို ထည့်သွင်းပြီး PR ဖွင့်ရန် ဝင်ရောက်ပါ',
       agentShip: 'OpenAmer ကို PR ဖွင့်ပေးရန် ပြောပါ',
-      agentShipPrompt: 'လက်ရှိပြောင်းလဲမှုများကို စစ်ဆေးပြီး ရှင်းလင်းသော conventional-commit မက်ဆေ့ဂျဖြင့် မှတ်သားကာ အချိုက်ကို တင်သွင်းပြီး pull request ဖွင့်ပါ။',
+      agentShipPrompt:
+        'လက်ရှိပြောင်းလဲမှုများကို စစ်ဆေးပြီး ရှင်းလင်းသော conventional-commit မက်ဆေ့ဂျဖြင့် မှတ်သားကာ အချိုက်ကို တင်သွင်းပြီး pull request ဖွင့်ပါ။',
       newBranch: 'အချိုက်အသစ်',
       worktrees: 'အလုပ်သစ်ချိုက်များ',
       changed: count => `${count} ပြောင်းလဲထားသည်`,
@@ -1835,12 +1910,12 @@ export const my = defineLocale({
       behind: count => `${count} နောက်ကျနေသည်`,
       branchOffFrom: base => `${base} မှ ဘရန်ခ်အသစ်`,
       switchTo: branch => `${branch} သို့ ပြောင်းရန်`,
-      switchFailed: branch => `${branch} သို့ ပြောင်း၍ မရပါ`,
+      switchFailed: branch => `${branch} သို့ ပြောင်း၍ မရပါ`
     },
     background: count => `${count} နောက်ခံ`,
     subagents: count => `${count} ခွဲအေးဂျင့်${count === 1 ? '' : 's'}`,
     todos: (done, total) => `လုပ်ဆောင်စရာများ ${done}/${total}`,
-    exit: code => `${code} ထွက်ရန်`,
+    exit: code => `${code} ထွက်ရန်`
   },
   updates: {
     stages: {
@@ -1855,7 +1930,7 @@ export const my = defineLocale({
       done: 'အဆင်မွမ်းပြီးပါပြီ',
       manual: 'Terminal မှတစ်ဆင့်တင်မွမ်းပါလိုက်',
       guiSkew: 'ဒေးစတော့အက်ပ်ကို တင်မွမ်းပါလိုက်',
-      error: 'တင်မွမ်းမှု ခဏရပ်နေသည်',
+      error: 'တင်မွမ်းမှု ခဏရပ်နေသည်'
     },
     checking: 'အဆင်မွမ်းများ ရှာဖွေနေသည်…',
     checkFailedTitle: 'အဆင်မွမ်းများ စစ်ဆေးမရှုပ်နိုင်ခဲ့ပါ',
@@ -1870,20 +1945,26 @@ export const my = defineLocale({
     availableBody: 'OpenAmer ဗားရှင်အသစ် ရနိုင်သည်။',
     availableTitleBackend: 'နောက်ကွယ်အဆင်မွမ်း ရရှိနိုင်သည်',
     availableBodyBackend: 'ချိတ်ဆက်ထားသော OpenAmer နောက်ကွယ်၏ နောက်ဆုံးဗားရှင် ပြင်ဆင်ရန် အသင့်ဖြစ်ပါပြီ။',
-    availableBodyNoChangelog: 'ဗားရှင်အသစ် အသင့်ဖြစ်ပါပြီ။ ဤထည့်သွင်းအမျိုးအစားအတွက် ထုတ်လွှင်မှတ်တမ်းများ မရရှိနိုင်ပါ။',
+    availableBodyNoChangelog:
+      'ဗားရှင်အသစ် အသင့်ဖြစ်ပါပြီ။ ဤထည့်သွင်းအမျိုးအစားအတွက် ထုတ်လွှင်မှတ်တမ်းများ မရရှိနိုင်ပါ။',
     updateNow: 'ယခုတင်မွမ်းပါ',
     maybeLater: 'နောက်မှပြန်မည်',
     manualTitle: 'သင့် စက်ပိုးအခေါ်အောင်မှတစ်ဆင့် အဆင်သတ်မွမ်းရန်',
-    manualBody: 'သင် အမိန့်ကြောင်းလမ်းမှတစ်ဆင့် OpenAmer ကို ထည့်သွင်းခဲ့သဖြင့် အဆင်သတ်မွမ်းမှုများကိုလည်း ထိုမှတ်တမ်းတွင်ပင် လုပ်ဆောင်ပါမည်။ ဤကို သင့်စက်ပိုးအခေါ်အောင်ထဲ ကူးထည့်ပါ။',
+    manualBody:
+      'သင် အမိန့်ကြောင်းလမ်းမှတစ်ဆင့် OpenAmer ကို ထည့်သွင်းခဲ့သဖြင့် အဆင်သတ်မွမ်းမှုများကိုလည်း ထိုမှတ်တမ်းတွင်ပင် လုပ်ဆောင်ပါမည်။ ဤကို သင့်စက်ပိုးအခေါ်အောင်ထဲ ကူးထည့်ပါ။',
     manualPickedUp: 'OpenAmer ကို နောက်တစ်ကြိမ် ဖွင့်တဲ့အခါ အဆင်သတ်မွမ်းမှုအသစ်ကို အလိုအလျောက် ရယူမည်။',
     guiSkewTitle: 'ဒေက်စတောပ် အက်ပ်ကို အဆင်သတ်မွမ်းရန်',
-    guiSkewBody: 'နောက်ကွယ်မှုကို အဆင်သတ်မွမ်းခဲ့သော်လည်း ဤဒေက်စတောပ် အက်ပ် ပက်ကေ့ဂျ်ကို မပြောင်းလဲခဲ့ပါ။ ညီညွတ်အောင် OpenAmer ဒေက်စတောပ် အက်ပ်ကို အဆင်သတ်မွမ်းရန် သို့မဟုတ် ပြန်ထည့်ရန် (သင့် AppImage / .deb / .rpm) လုပ်ပါ။',
+    guiSkewBody:
+      'နောက်ကွယ်မှုကို အဆင်သတ်မွမ်းခဲ့သော်လည်း ဤဒေက်စတောပ် အက်ပ် ပက်ကေ့ဂျ်ကို မပြောင်းလဲခဲ့ပါ။ ညီညွတ်အောင် OpenAmer ဒေက်စတောပ် အက်ပ်ကို အဆင်သတ်မွမ်းရန် သို့မဟုတ် ပြန်ထည့်ရန် (သင့် AppImage / .deb / .rpm) လုပ်ပါ။',
     copy: 'ကူးယူရန်',
     copied: 'ကူးယူပြီး',
     done: 'ပြီးပါပြီ',
-    applyingBody: 'OpenAmer အဆင်သတ်မွမ်းသူက အဆင်သတ်မွမ်းမှုကို သီးသန့်ပေါ်တွင် လက်ယူလုပ်ဆောင်ပြီး ပြီးဆုံးတွင် OpenAmer ကို အလိုအလျောက် ပြန်ဖွင့်ပေးပါမည်။ အဆင်သတ်မွမ်းနေစဉ် OpenAmer ကို ကိုယ်တိုင် ပြန်ဖွင့်မည်ကို မလုပ်ပါနှင့်။',
-    applyingBodyBackend: 'ပိုမိုနောက်ကွယ်မှုက အဆင်သတ်မွမ်းမှုကို လုပ်ဆောင်ပြီး ပြန်လည်စတင်မည်။ ပြန်ရောက်လာပါက OpenAmer က အလိုအလျောက် ပြန်ချိတ်ဆက်မည်။',
-    applyingClose: 'အဆင်သတ်မွမ်းမှု လုပ်ဆောင်နေစဉ် ဤပြတ်တောက်မှုက ပိတ်သွားပြီးနောက် OpenAmer က အလိုအလျောက် ပြန်ဖွင့်မည်။',
+    applyingBody:
+      'OpenAmer အဆင်သတ်မွမ်းသူက အဆင်သတ်မွမ်းမှုကို သီးသန့်ပေါ်တွင် လက်ယူလုပ်ဆောင်ပြီး ပြီးဆုံးတွင် OpenAmer ကို အလိုအလျောက် ပြန်ဖွင့်ပေးပါမည်။ အဆင်သတ်မွမ်းနေစဉ် OpenAmer ကို ကိုယ်တိုင် ပြန်ဖွင့်မည်ကို မလုပ်ပါနှင့်။',
+    applyingBodyBackend:
+      'ပိုမိုနောက်ကွယ်မှုက အဆင်သတ်မွမ်းမှုကို လုပ်ဆောင်ပြီး ပြန်လည်စတင်မည်။ ပြန်ရောက်လာပါက OpenAmer က အလိုအလျောက် ပြန်ချိတ်ဆက်မည်။',
+    applyingClose:
+      'အဆင်သတ်မွမ်းမှု လုပ်ဆောင်နေစဉ် ဤပြတ်တောက်မှုက ပိတ်သွားပြီးနောက် OpenAmer က အလိုအလျောက် ပြန်ဖွင့်မည်။',
     errorTitle: 'အဆင်သတ်မွမ်းမှု မပြီးပါ',
     errorBody: 'စိတ်ရှည်ပါစေ — မည်သူမျှ မဆုံးရှုံးခဲ့ပါ။ ယခု ထပ်မံကြိုးစားနိုင်ပါသည်။',
     notNow: 'ယခုမဟုတ်ဘူး',
@@ -1893,13 +1974,16 @@ export const my = defineLocale({
       restarting: 'အဆင်သတ်မွမ်းမှုကို ဖတ်ရန် နောက်ကွယ်မှုကို ပြန်လည်စတင်နေပါသည်…',
       notAvailable: 'ဤနောက်ကွယ်မှုအတွက် အဆင်သတ်မွမ်းမှု မရှိပါ။',
       failed: 'နောက်ကွယ်မှု အဆင်သတ်မွမ်းမှု မအောင်မြင်ပါ။',
-      noReturn: 'နောက်ကွယ်သော အဝေးချိုင့်စနစ် ပြန်လည်အွန်လိုင်မလာပါ။ အပြင်းအဆင်း မပြီးဆုံးနိုင်ခြင်း မရှိနိုင်သေးသောလျှင် — အဝေးချိုင့်စနစ်အိမ်ရှိကို စစ်ဆေးပါ။',
+      noReturn:
+        'နောက်ကွယ်သော အဝေးချိုင့်စနစ် ပြန်လည်အွန်လိုင်မလာပါ။ အပြင်းအဆင်း မပြီးဆုံးနိုင်ခြင်း မရှိနိုင်သေးသောလျှင် — အဝေးချိုင့်စနစ်အိမ်ရှိကို စစ်ဆေးပါ။'
     },
     appErrors: {
-      updateLocked: 'အပြင်းအဆင်း ပျက်ပန်းခဲ့သည်။ OpenAmer လေးတစ်ခုချင်း သို့မဟုတ် တစ်ခုချင်းတွင် `openamer` ကို လုပ်ဆောင်နေသည့် terminal က ထည့်သွင်းမှုကို ဖွင့်ထားသဖြင့် ဖြစ်ပါသည်။ အတန်းကို ပိတ်ပြီး ထပ်ကြိုးစားပါ။',
-      updateFailed: 'အပြင်းအဆင်း မပြီးဆုံးခဲ့ပါ။ စိတ်ရှည်ပါးမထိပ်ရ — မည်သူမျှ မဆုံးရှုံးခဲ့ပါ။ ယခု ထပ်ကြိုးစားနိုင်ပါသည်။',
+      updateLocked:
+        'အပြင်းအဆင်း ပျက်ပန်းခဲ့သည်။ OpenAmer လေးတစ်ခုချင်း သို့မဟုတ် တစ်ခုချင်းတွင် `openamer` ကို လုပ်ဆောင်နေသည့် terminal က ထည့်သွင်းမှုကို ဖွင့်ထားသဖြင့် ဖြစ်ပါသည်။ အတန်းကို ပိတ်ပြီး ထပ်ကြိုးစားပါ။',
+      updateFailed:
+        'အပြင်းအဆင်း မပြီးဆုံးခဲ့ပါ။ စိတ်ရှည်ပါးမထိပ်ရ — မည်သူမျှ မဆုံးရှုံးခဲ့ပါ။ ယခု ထပ်ကြိုးစားနိုင်ပါသည်။'
     },
-    moreChanges: count => `+ ထပ်ဆောင်း အပြောင်းအလဲ ${count} ခု${count === 1 ? '' : 's'} ပါဝင်သည်။`,
+    moreChanges: count => `+ ထပ်ဆောင်း အပြောင်းအလဲ ${count} ခု${count === 1 ? '' : 's'} ပါဝင်သည်။`
   },
   install: {
     stageStates: {
@@ -1907,7 +1991,7 @@ export const my = defineLocale({
       running: 'ထည့်သွင်းနေသည်',
       succeeded: 'ပြီးဆုံး',
       skipped: 'ကျော်လို့',
-      failed: 'မအောင်မြင်',
+      failed: 'မအောင်မြင်'
     },
     oneTimeTitle: 'OpenAmer အတွက် တစ်ခါတစ်လေ ထည့်သွင်းရန်လိုသည်',
     installCommand: 'ထည့်သွင်းမှု အမိန့်',
@@ -1916,15 +2000,19 @@ export const my = defineLocale({
     installTo: 'ထည့်သွင်းမည့် နေရာ',
     retryAfterRun: 'ကျွန်ုပ် လုပ်ပြီးပါပြီ -- ထပ်ကြိုးစားပါ',
     setupChoiceTitle: 'OpenAmer Desktop ကို တပ်ဆင်ရန်',
-    setupChoiceDesc: 'ဤအက်ပ်ကို သင့်ရှိပြီးသော OpenAmer gateway နှင့် ချိတ်ဆက်ပါ၊ သို့မဟုတ် ဤကွန်ပျူတာထဲတွင် OpenAmer ကို တိုင်းရင်းထည့်သွင်းပါ။',
+    setupChoiceDesc:
+      'ဤအက်ပ်ကို သင့်ရှိပြီးသော OpenAmer gateway နှင့် ချိတ်ဆက်ပါ၊ သို့မဟုတ် ဤကွန်ပျူတာထဲတွင် OpenAmer ကို တိုင်းရင်းထည့်သွင်းပါ။',
     connectExistingTitle: 'ရှိပြီးသော OpenAmer နှင့် ချိတ်ဆက်ရန်',
     connectExistingShort: 'ရှိပြီးသောကို ချိတ်ဆက်ရန်',
-    connectExistingDesc: 'စကားရှင် token သို့မဟုတ် ဘရောက်စာရင်းဝင်ခြင်းဖြင့် အဝေးချိုင့် အဝေးချိုင့်စနစ်ကို သုံးပါ။ တိုင်းရင်း ထည့်သွင်းမှု မစတင်ပါ။',
+    connectExistingDesc:
+      'စကားရှင် token သို့မဟုတ် ဘရောက်စာရင်းဝင်ခြင်းဖြင့် အဝေးချိုင့် အဝေးချိုင့်စနစ်ကို သုံးပါ။ တိုင်းရင်း ထည့်သွင်းမှု မစတင်ပါ။',
     installLocalTitle: 'OpenAmer ကို တိုင်းရင်းထည့်သွင်းရန်',
-    installLocalDesc: 'OpenAmer ကို ဒေါင်လုဒ်လုပ်၊ Python ပတ်ဝန်းကျင်ကို ဖန်တီးပါ၊ ပြီးလျှင် backend ကို ဤကွန်ပျူတာတွင် အသုံးပြုပါ။',
+    installLocalDesc:
+      'OpenAmer ကို ဒေါင်လုဒ်လုပ်၊ Python ပတ်ဝန်းကျင်ကို ဖန်တီးပါ၊ ပြီးလျှင် backend ကို ဤကွန်ပျူတာတွင် အသုံးပြုပါ။',
     localStartUnavailable: 'ဒေသဖွင့်မှု မစတင်နိုင်ပါ။ OpenAmer Desktop ကို ပြန်လည်စတင်ကာ ထပ်မံကြိုးစားပါ။',
     remoteSetupTitle: 'လက်ရှိ OpenAmer နှင့် ချိတ်ဆက်ပါ',
-    remoteSetupDesc: 'ဂိတ်ဝေ URL ကို ထည့်ပါ။ OpenAmer Desktop က တိုက်ကလေး သို့မဟုတ် ဘရောက်ဇာ ဝင်ရောက်မှု လိုအပ်သည်မှာ သိမ်းဆေးပါမည်။',
+    remoteSetupDesc:
+      'ဂိတ်ဝေ URL ကို ထည့်ပါ။ OpenAmer Desktop က တိုက်ကလေး သို့မဟုတ် ဘရောက်ဇာ ဝင်ရောက်မှု လိုအပ်သည်မှာ သိမ်းဆေးပါမည်။',
     remoteUrlTitle: 'ဂိတ်ဝေ URL',
     remoteUrlDesc: 'အမြဲလ်ဂိတ်ဝေအတွက် https:// ပါဝင်သော OpenAmer ဂိတ်ဝေ၏ အခြေခံ URL ကို သုံးပါ။',
     remoteUrlPlaceholder: 'https://gateway.example.com/openamer',
@@ -1948,8 +2036,10 @@ export const my = defineLocale({
     failedTitle: 'တပ်ဆင်မှု မအောင်မြင်ပါ',
     settingUpTitle: 'OpenAmer Agent ကို တည်ဆောက်နေသည်',
     finishingTitle: 'နောက်ဆုံးဆုံး လုပ်ဆောင်နေသည်',
-    failedDesc: 'တပ်ဆင်မှု အဆင့်တစ်ခုခု မအောင်မြင်ပါ။ Windows တွင် OpenAmer CLI သို့မဟုတ် desktop instance အချားတစ်ခုခု အကြောင်းရှိနေသည့်အခါ ဖြစ်နိုင်သည်။ အကြောင်းရှိသော OpenAmer instances အားရပ်ပြီးနောက် ထပ်စမ်းသပ်ပါ။ အပြည့်အစုံ မှတ်တမ်းကို အောက်ပါအသေးစိတ်များ သို့မဟုတ် desktop log တွင် ကြည့်ပါ။',
-    activeDesc: 'ဤသည်မှာ တစ်ခါတလေသော တည်ဆောက်မှု ဖြစ်ပါသည်။ OpenAmer installer က dependencies များကို ဒေါင်းလုဒ်နေပြီး သင့်စက်ကို ဖွဲ့စည်းနေသည်။ နောက်လည်များတွင် ဤအဆင့်ကို ကျော်သွားပါမည်။',
+    failedDesc:
+      'တပ်ဆင်မှု အဆင့်တစ်ခုခု မအောင်မြင်ပါ။ Windows တွင် OpenAmer CLI သို့မဟုတ် desktop instance အချားတစ်ခုခု အကြောင်းရှိနေသည့်အခါ ဖြစ်နိုင်သည်။ အကြောင်းရှိသော OpenAmer instances အားရပ်ပြီးနောက် ထပ်စမ်းသပ်ပါ။ အပြည့်အစုံ မှတ်တမ်းကို အောက်ပါအသေးစိတ်များ သို့မဟုတ် desktop log တွင် ကြည့်ပါ။',
+    activeDesc:
+      'ဤသည်မှာ တစ်ခါတလေသော တည်ဆောက်မှု ဖြစ်ပါသည်။ OpenAmer installer က dependencies များကို ဒေါင်းလုဒ်နေပြီး သင့်စက်ကို ဖွဲ့စည်းနေသည်။ နောက်လည်များတွင် ဤအဆင့်ကို ကျော်သွားပါမည်။',
     fetchingManifest: 'Installer manifest ကို ယူယူနေသည်...',
     error: 'အမှား',
     hideOutput: 'Installer output ကို ဖုံးပါ',
@@ -1961,13 +2051,14 @@ export const my = defineLocale({
     copiedOutput: 'ကူးယူပြီး!',
     copyOutput: 'ရလဒ်ကို ကူးယူရန်',
     reloadRetry: 'ပြန်လည်ဖတ်ရေးပြီး ထပ်စမ်းသပ်ပါ',
-    unsupportedDesc: platform => `${platform} တွင် အလိုအလျောက် ပထမဆုံးစတင်တပ်ဆင်မှုကို မရနိုင်သေးပါ။ Terminal ကိုဖွင့်ပြီး အောက်ပါ command ကို လုပ်ဆောင်ပါ၊ ထို့နောက် ဤအက်ပ်ကို ပြန်ဖွင့်ပါ။ နောက်တစ်ကြိမ်မှစ၍ ဤအဆင့်ကို ကျော်သွားပါမည်။`,
+    unsupportedDesc: platform =>
+      `${platform} တွင် အလိုအလျောက် ပထမဆုံးစတင်တပ်ဆင်မှုကို မရနိုင်သေးပါ။ Terminal ကိုဖွင့်ပြီး အောက်ပါ command ကို လုပ်ဆောင်ပါ၊ ထို့နောက် ဤအက်ပ်ကို ပြန်ဖွင့်ပါ။ နောက်တစ်ကြိမ်မှစ၍ ဤအဆင့်ကို ကျော်သွားပါမည်။`,
     authNeedsOauth: provider => `ဤ gateway ကို မစမ်းသပ်မီ ${provider} ဖြင့် အကောင့်ဝင်ပါ။`,
     signInWith: provider => `${provider} ဖြင့် အကောင့်ဝင်ရန်`,
     testSucceeded: (baseUrl, version) => `${baseUrl}${version ? ` (${version})` : ''} သို့ ချိတ်ဆက်ပြီးပါပြီ။`,
     progress: (completed, total) => `${completed}/${total} အဆင့် ပြီးစီး`,
     currentStage: stage => ` -- ယခု: ${stage}`,
-    lines: count => `စာကြောင်း ${count} ${count === 1 ? '' : 's'} ခု`,
+    lines: count => `စာကြောင်း ${count} ${count === 1 ? '' : 's'} ခု`
   },
   onboarding: {
     headerTitle: 'OpenAmer Agent ကို သင့်အတွက် သတ်မှတ်ပါ',
@@ -1987,28 +2078,30 @@ export const my = defineLocale({
     apiKeyOptions: {
       fireworks: {
         description: 'Fireworks AI ကိုင်းသည့် မော်ဒယ်များကို တိုက်ရိုက်အသုံးပြုနိုင်ပါသည်။',
-        short: 'တိုက်ရိုက် မော်ဒယ် API',
+        short: 'တိုက်ရိုက် မော်ဒယ် API'
       },
       openrouter: {
         short: 'ခုလေးတစ်ခုနဲ့ မော်ဒယ်များစွာ',
-        description: 'ခုလေးတစ်ခုတည်းအောက် မော်ဒယ်များစွာကို ပေးသည်။ အသစ်ထည့်မှုများအတွက် ကောင်းမွန်းသော ပုံမှန်ရွေးချယ်မှု။',
+        description:
+          'ခုလေးတစ်ခုတည်းအောက် မော်ဒယ်များစွာကို ပေးသည်။ အသစ်ထည့်မှုများအတွက် ကောင်းမွန်းသော ပုံမှန်ရွေးချယ်မှု။'
       },
       openai: {
         short: 'GPT အဆင့် မော်ဒယ်များ',
-        description: 'OpenAI မော်ဒယ်များကို တိုက်ရိုက်အသုံးပြုနိုင်ပါသည်။',
+        description: 'OpenAI မော်ဒယ်များကို တိုက်ရိုက်အသုံးပြုနိုင်ပါသည်။'
       },
       gemini: {
         short: 'Gemini မော်ဒယ်များ',
-        description: 'Google Gemini မော်ဒယ်များကို တိုက်ရိုက်အသုံးပြုရန်။',
+        description: 'Google Gemini မော်ဒယ်များကို တိုက်ရိုက်အသုံးပြုရန်။'
       },
       xai: {
         short: 'Grok မော်ဒယ်များ',
-        description: 'xAI Grok မော်ဒယ်များကို တိုက်ရိုက်အသုံးပြုရန်။',
+        description: 'xAI Grok မော်ဒယ်များကို တိုက်ရိုက်အသုံးပြုရန်။'
       },
       local: {
         short: 'ကိုယ်တိုင်အိမ်တွင် ဖွင့်ထားသည်',
-        description: 'OpenAmer ကို ဒေသမြေနိုင်ရာ သို့မဟုတ် ကိုယ်တိုင်အိမ်တွင်ဖွင့်ထားသော OpenAI-တူညီသည့် endpoint သို့ ညွှန်ချရန် (vLLM, llama.cpp, Ollama, စသည်)။',
-      },
+        description:
+          'OpenAmer ကို ဒေသမြေနိုင်ရာ သို့မဟုတ် ကိုယ်တိုင်အိမ်တွင်ဖွင့်ထားသော OpenAI-တူညီသည့် endpoint သို့ ညွှန်ချရန် (vLLM, llama.cpp, Ollama, စသည်)။'
+      }
     },
     backToSignIn: 'အကောင့်ဝင်မှုသို့ ပြန်သွားရန်',
     getKey: 'key ရယူရန်',
@@ -2020,8 +2113,9 @@ export const my = defineLocale({
     update: 'အသစ်ဖြင့် ပြောင်းလဲရန်',
     flowSubtitles: {
       pkce: 'သင့် browser ကို ဖွင့်၍ အကောင့်ဝင်ပြီးနောက် ဤနေရာတွင် ဆက်လက်ရန်',
-      device_code: 'သင့် browser တွင် အတည်ပြုစစ်ဆေးမှုစာမျက်နှာကို ဖွင့်ပေးပါမည် — OpenAmer သည် အလိုအလျောက် ချိတ်ဆက်ပါမည်',
-      external: 'သင့် terminal တွင် တစ်ကြိမ် အကောင့်ဝင်ပြီးနောက် စကားဆိုရန် ပြန်လာပါ',
+      device_code:
+        'သင့် browser တွင် အတည်ပြုစစ်ဆေးမှုစာမျက်နှာကို ဖွင့်ပေးပါမည် — OpenAmer သည် အလိုအလျောက် ချိတ်ဆက်ပါမည်',
+      external: 'သင့် terminal တွင် တစ်ကြိမ် အကောင့်ဝင်ပြီးနောက် စကားဆိုရန် ပြန်လာပါ'
     },
     signInFailed: 'အကောင့်ဝင်ခြင်း မအောင်မြင်ပါ။ ထပ်မံကြိုးစားပါ။',
     pickDifferentProvider: 'အခြား provider တစ်ခု ရွေးရန်',
@@ -2046,11 +2140,13 @@ export const my = defineLocale({
     connectedPicking: provider => `${provider} ချိတ်ဆက်ပြီး။ မူလမော်ဒယ်ရွေးချယ်နေသည်...`,
     signInWith: provider => `${provider} ဖြင့်လော့ဂ်အင်`,
     openedBrowser: provider => `သင်၏ဘရောက်ဇာတွင် ${provider} ဖွင့်ခဲ့သည်။`,
-    autoBrowser: provider => `သင်၏ဘရောက်ဇာတွင် ${provider} ဖွင့်ခဲ့သည်။ OpenAmer ကို အဲဒီမှာ ခွင့်ပြုပါက သင်အလိုအလျောက်ချိတ်ဆက်မည် — ကူးယူသို့မဟုတ်ထည့်သွင်းရန်မလိုပါ။`,
-    externalPending: provider => `${provider} သည်၎င်း၏ CLI မှတစ်ဆင့်လော့ဂ်အင်လုပ်သည်။ တာမန်နယ်တွင် ဤအမိန့်ကိုသုံးပြီး၊ ပြန်လာ၍ "လော့ဂ်အင်ပြီး" ကိုရွေးပါ။`,
+    autoBrowser: provider =>
+      `သင်၏ဘရောက်ဇာတွင် ${provider} ဖွင့်ခဲ့သည်။ OpenAmer ကို အဲဒီမှာ ခွင့်ပြုပါက သင်အလိုအလျောက်ချိတ်ဆက်မည် — ကူးယူသို့မဟုတ်ထည့်သွင်းရန်မလိုပါ။`,
+    externalPending: provider =>
+      `${provider} သည်၎င်း၏ CLI မှတစ်ဆင့်လော့ဂ်အင်လုပ်သည်။ တာမန်နယ်တွင် ဤအမိန့်ကိုသုံးပြီး၊ ပြန်လာ၍ "လော့ဂ်အင်ပြီး" ကိုရွေးပါ။`,
     deviceCodeOpened: provider => `သင်၏ဘရောက်ဇာတွင် ${provider} ဖွင့်ခဲ့သည်။ ဤကုဒ်ကိုထိုနေရာတွင်ထည့်ပါ။`,
     price: (input, output) => `${input} အတွင်း / ${output} အပြင် တစ်မိုက်တောက်စီ`,
-    docs: provider => `${provider} စာရွက်`,
+    docs: provider => `${provider} စာရွက်`
   },
   modelPicker: {
     title: 'မော်ဒယ်ကို ပြောင်းရန်',
@@ -2066,13 +2162,13 @@ export const my = defineLocale({
     free: 'အခမဲ့',
     freeTier: 'အခမဲ့အဆင့်',
     priceTitle: 'သက်တမ်း တစ်သင်းလျှင် ထည့်သွင်းခြင်း/ထုတ်ခြင်း စျေးနှုန်း',
-    wasPrice: 'ဖြစ်ခဲ့သည်',
+    wasPrice: 'ဖြစ်ခဲ့သည်'
   },
   modelVisibility: {
     title: 'မော်ဒယ်များ',
     search: 'မော်ဒယ်များ ရှာဖွေရန်',
     noAuthenticatedProviders: 'အတည်ပြုပြီးသော ပေးသန်များ မရှိပါ။',
-    addProvider: 'ပေးသန်ထည့်ရန်…',
+    addProvider: 'ပေးသန်ထည့်ရန်…'
   },
   shell: {
     windowControls: 'အခန်းထိန်းချုပ်များ',
@@ -2083,7 +2179,7 @@ export const my = defineLocale({
       noModels: 'မော်ဒယ်များ မတွေ့ရှိပါ',
       editModels: 'မော်ဒယ်များ တည်းဖြတ်ရန်…',
       refreshModels: 'မော်ဒယ်များ ပြန်ဖတ်ရန်',
-      fast: 'လျင်မြန်',
+      fast: 'လျင်မြန်'
     },
     modelOptions: {
       noOptions: 'ဤမော်ဒီလ်အတွက် ရွေးစားချက်မရှိပါ',
@@ -2099,7 +2195,7 @@ export const my = defineLocale({
       max: 'အမြင့်ဆုံး',
       ultra: 'အလွန်အစွန်ဆုံး',
       updateFailed: 'မော်ဒီလ်ရွေးစားချက် မွမ်းမံခြင်း မအောင်မြင်ပါ',
-      fastFailed: 'မြန်မြန်သောမုဒ် မွမ်းမံခြင်း မအောင်မြင်ပါ',
+      fastFailed: 'မြန်မြန်သောမုဒ် မွမ်းမံခြင်း မအောင်မြင်ပါ'
     },
     gatewayMenu: {
       gateway: 'ဂိတ်ဝေယျ',
@@ -2114,7 +2210,7 @@ export const my = defineLocale({
       recentActivity: 'လွန်ခဲ့သော လှုပ်ရှားမှုများ',
       viewAllLogs: 'မှတ်တမ်းအားလုံးကို ကြည့်ပါ →',
       messagingPlatforms: 'မက်ဆေ့ဂျင်းပလက်ဖောင်းများ',
-      connection: label => `ချိတ်ဆက်မှု: ${label}`,
+      connection: label => `ချိတ်ဆက်မှု: ${label}`
     },
     approvalMode: {
       title: 'အတည်ပြုမှု မုဒ်',
@@ -2124,7 +2220,7 @@ export const my = defineLocale({
       smartDescription: 'လုပ်ဆောင်ခြင်းများကို အလိုအလျောက် တွင်းဝင်စစ်ပြီး လိုအပ်ပါက မေးပါ',
       off: 'ပိတ်',
       offDescription: 'အတည်ပြုမှု မေးခွန်းများမရှိဘဲ လုပ်ဆောင်ပါ',
-      ariaLabel: mode => `အတည်ပြုမှုမုဒ်- ${mode}`,
+      ariaLabel: mode => `အတည်ပြုမှုမုဒ်- ${mode}`
     },
     statusbar: {
       unknown: 'မသိ',
@@ -2164,19 +2260,21 @@ export const my = defineLocale({
           subagent_definitions: 'ဒုတိယအကူ သတ်မှတ်ချက်များ',
           system_prompt: 'စစ်မက် ပြောဆိုချက်',
           tool_definitions: 'လုပ်ငန်းစနစ် သတ်မှတ်ချက်များ',
-          mcp: 'MCP',
+          mcp: 'MCP'
         },
         empty: 'အကြောင်းအရာ ဒေတာမရှိသေးပါ',
         loading: 'အသုံးပြုမှု ခွဲခြမ်းမှုကို ဖတ်နေသည်…',
         title: 'အကြောင်းအရာ အသုံးပြုမှု',
         percentFull: percent => `${percent}% ပြည့်`,
-        tokenSummary: (used, max) => `${used} / ${max} တိုကင်`,
+        tokenSummary: (used, max) => `${used} / ${max} တိုကင်`
       },
       openContextUsage: 'အကြောင်းအရာ အသုံးပြုမှု ခွဲခြမ်းမှုကို ဖွင့်ပါ',
       session: 'အစ်းနှင့်',
       runtimeSessionElapsed: 'အစ်းနှင့် ကြာချိန်',
-      yoloOn: 'YOLO ဖွင့်နေသည် — အန္တရာယ်ရှိသော ကွေ့ပို့စတို့ကို အလိုအလျောက် ခွင့်ပြုနေသည်။ ပိတ်ရန် နှိပ်ပါ။ Shift+click ဖြင့် တစ်ဝှမ်းတလုံးတွင် ပြောင်းလဲပေးသည်။',
-      yoloOff: 'YOLO ပိတ်နေသည် — အန္တရာယ်ရှိသော ကွေ့ပို့စတို့ကို အလိုအလျောက် ခွင့်ပြုရန် နှိပ်ပါ။ Shift+click ဖြင့် တစ်ဝှမ်းတလုံးတွင် ပြောင်းလဲပေးသည်။',
+      yoloOn:
+        'YOLO ဖွင့်နေသည် — အန္တရာယ်ရှိသော ကွေ့ပို့စတို့ကို အလိုအလျောက် ခွင့်ပြုနေသည်။ ပိတ်ရန် နှိပ်ပါ။ Shift+click ဖြင့် တစ်ဝှမ်းတလုံးတွင် ပြောင်းလဲပေးသည်။',
+      yoloOff:
+        'YOLO ပိတ်နေသည် — အန္တရာယ်ရှိသော ကွေ့ပို့စတို့ကို အလိုအလျောက် ခွင့်ပြုရန် နှိပ်ပါ။ Shift+click ဖြင့် တစ်ဝှမ်းတလုံးတွင် ပြောင်းလဲပေးသည်။',
       modelNone: 'မရှိ',
       noModel: 'မော်ဒယ်မရှိ',
       switchModel: 'မော်ဒယ်ပြောင်းပါ',
@@ -2199,8 +2297,8 @@ export const my = defineLocale({
       failed: count => `${count} မအောင်မြင်ပါ`,
       running: count => `${count} လည်ပတ်နေသည်`,
       modelTitle: (provider, model) => `မော်ဒယ် · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
-    },
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
+    }
   },
   rightSidebar: {
     aria: 'ညာဘက် လေးထွက်ခေါင်းစီး',
@@ -2236,7 +2334,7 @@ export const my = defineLocale({
     addToChat: 'ခိုင်းတိုင််သို့ ထည့်ပါ',
     folderTip: cwd => `${cwd} — ဖိုလ်ဒါပြောင်းရန် နှိပ်ပါ`,
     couldNotPreview: path => `${path} ကို ကြိုတင်မကြည့်နိုင်ပါ`,
-    unreadableBody: error => `ဤဖိုဒါ (${error}) ကို ဖတ်၍မရပါ`,
+    unreadableBody: error => `ဤဖိုဒါ (${error}) ကို ဖတ်၍မရပါ`
   },
   preview: {
     tab: 'အကြည့်ရှုမှု',
@@ -2265,7 +2363,8 @@ export const my = defineLocale({
     editing: 'တည်းဖြတ်နေသည်',
     unsavedChanges: 'မသိမ်းဆုံးရသော ပြောင်းလဲမှုများ',
     diskChangedTitle: 'ဖိုင်သည် ဒစ်ကွင့်တွင် ပြောင်းလဲသွားသည်',
-    diskChangedBody: 'ဤဖိုင်သည် သင့်ဖွင့်ချိန်ကတည်းက ပြောင်းလဲခဲ့သည်။ ၎င်းကို သင့်ဗားစနှင့် အစားထိုးမည်လား၊ သို့မဟုတ် သင့်တည်းဖြတ်မှုများကို ပယ်ဖျက်၍ ပြန်ဖတ်မလား။',
+    diskChangedBody:
+      'ဤဖိုင်သည် သင့်ဖွင့်ချိန်ကတည်းက ပြောင်းလဲခဲ့သည်။ ၎င်းကို သင့်ဗားစနှင့် အစားထိုးမည်လား၊ သို့မဟုတ် သင့်တည်းဖြတ်မှုများကို ပယ်ဖျက်၍ ပြန်ဖတ်မလား။',
     overwrite: 'အစားထိုးရန်',
     discardReload: 'ပယ်ဖျက်ပြီး ပြန်ဖတ်ရန်',
     console: {
@@ -2286,7 +2385,7 @@ export const my = defineLocale({
       sentTitle: 'စကားဝိုင်းသို့ ပို့ပြီးပါပြီ',
       messages: count => `ကွန်ဆိုးလ် မက်ဆေ့ချ် ${count} ခု`,
       selected: count => `${count} ခု ရွေးထားသည်`,
-      sentMessage: count => `${count} လော့ဂ် မှတ်တမ်း ${count === 1 ? 'y' : 'ies'} ကို ကွန်ပိုဇာသို့ ထည့်ထားသည်`,
+      sentMessage: count => `${count} လော့ဂ် မှတ်တမ်း ${count === 1 ? 'y' : 'ies'} ကို ကွန်ပိုဇာသို့ ထည့်ထားသည်`
     },
     web: {
       appFailedToBoot: 'မူးရင်းအက်ပ် မစတင်နိုင်ခဲ့ပါ',
@@ -2296,7 +2395,8 @@ export const my = defineLocale({
       restarting: 'OpenAmer ကို ပြန်လည်စတင်နေသည်...',
       askRestart: 'OpenAmer ကို ဆာဗာကို ပြန်လည်စတင်ရန် ပြောပါ',
       restartingTitle: 'ပြန်လည်ကြည့်ဆာဗာကို ပြန်လည်စတင်နေသည်',
-      restartingMessage: 'OpenAmer က နောက်ကွယ်တွင် အလုပ်လုပ်နေသည်။ တိုးမျက်နှာ ကွန်ဆိုလ်တွင် တိုးမျက်နှာကို စောင့်ကြည့်ပါ။',
+      restartingMessage:
+        'OpenAmer က နောက်ကွယ်တွင် အလုပ်လုပ်နေသည်။ တိုးမျက်နှာ ကွန်ဆိုလ်တွင် တိုးမျက်နှာကို စောင့်ကြည့်ပါ။',
       restartFailed: 'ဆာဗာကို ပြန်လည်စတင်ခြင်း မအောင်မြင်ပါ',
       hideConsole: 'ပြန်လည်ကြည့်ဆာဗာကို ဖျောက်ပါ',
       showConsole: 'ပြန်လည်ကြည့်ဆာဗာကို ပြပါ',
@@ -2307,26 +2407,29 @@ export const my = defineLocale({
       reloadingNow: 'ပြန်လည်ကြည့်မှုကို ယခု ပြန်လည်ဖတ်နေသည်။',
       restartFailedTitle: 'ပြန်လည်ကြည့်မှုကို ပြန်လည်စတင်ခြင်း မအောင်မြင်ပါ',
       restartFailedMessage: 'OpenAmer က ဆာဗာကို ပြန်လည်မစတင်နိုင်ပါ။',
-      stillWorking: 'OpenAmer က နောက်ကွယ်တွင် ဆက်လက်အလုပ်လုပ်နေသော်လည်း ပြန်လည်စတင်မှုရလဒ် မရောက်သေးပါ။ ဆာဗာကိုင်းက ရှေ့တွင် အလုပ်လုပ်နေနိုင်သည်။',
+      stillWorking:
+        'OpenAmer က နောက်ကွယ်တွင် ဆက်လက်အလုပ်လုပ်နေသော်လည်း ပြန်လည်စတင်မှုရလဒ် မရောက်သေးပါ။ ဆာဗာကိုင်းက ရှေ့တွင် အလုပ်လုပ်နေနိုင်သည်။',
       workspaceReloading: 'လုပ်ငန်းချိန်ပြောင်းလဲသဖြင့် ပြန်လည်ကြည့်မှုကို ပြန်လည်ဖတ်နေသည်',
-      moduleMimeDescription: 'Module scripts များကို မှားသော MIME type ဖြင့် ဝန်ဆောင်နေသည်။ ယခုအခြေအနေက ပုံမှန်သော ဖိုင်ဆာဗာတစ်ခုက Vite/React အက်ပ်ကို ဝန်ဆောင်နေခြင်းကြောင့် ဖြစ်ပါသည်။',
+      moduleMimeDescription:
+        'Module scripts များကို မှားသော MIME type ဖြင့် ဝန်ဆောင်နေသည်။ ယခုအခြေအနေက ပုံမှန်သော ဖိုင်ဆာဗာတစ်ခုက Vite/React အက်ပ်ကို ဝန်ဆောင်နေခြင်းကြောင့် ဖြစ်ပါသည်။',
       unreachableDescription: 'ပြန်လည်ကြည့်မှုစာမျက်နှာကို မရောက်နိုင်ပါ။',
       fallbackTitle: 'ပြန်လည်ကြည့်မှု',
       lookingRestart: taskId => `OpenAmer သည် ပြန်လည်စတင်ရန် preview server ကို ရှာဖွေနေသည် (${taskId})`,
       startRestartFailed: message => `Server ပြန်လည်စတင်ခြင်းကို မလုပ်ဆောင်နိုင်ပါ- ${message}`,
-      finishedRestarting: message => `OpenAmer သည် preview server ကို ပြန်လည်စတင်ခြင်း ပြီးဆုံးပါပြီ${message ? `: ${message}` : ''}`,
+      finishedRestarting: message =>
+        `OpenAmer သည် preview server ကို ပြန်လည်စတင်ခြင်း ပြီးဆုံးပါပြီ${message ? `: ${message}` : ''}`,
       failedRestarting: message => `Server ပြန်လည်စတင်ခြင်း မအောင်မြင်ပါ- ${message}`,
       fileChanged: url => `ဖိုင်ပြောင်းလဲသွားသည်၊ preview ကို ပြန်တင်နေသည်- ${url}`,
       filesChanged: (count, url) => `ဖိုင် ပြောင်းလဲမှု ${count} ခု၊ အစမ်းကြည့်ကို ပြန်တင်နေသည်: ${url}`,
       watchFailed: message => `preview ဖိုင်ကို စောင့်ကြည့်၍မရပါ- ${message}`,
       loadFailedConsole: (code, message) => `တင်ခြင်း မအောင်မြင်ပါ${code ? ` (${code})` : ''}: ${message}`,
-      openTarget: url => `${url} ကို ဖွင့်ပါ`,
+      openTarget: url => `${url} ကို ဖွင့်ပါ`
     },
     closeTab: label => `${label} ကို ပိတ်ပါ`,
     binaryBody: label => `${label} ကို ကြိုတင်ကြည့်ရှုရာတွင် ဖတ်မရသော စာသားများ ပေါ်လာနိုင်သည်`,
     largeBody: (label, size) => `${label} သည် ${size} ဖြစ်သည်။ OpenAmer သည် ပထမ 512 KB ကိုသာ ပြသမည်။`,
     noInlineBody: mimeType => `${mimeType || 'This file type'} ကို အကြောင်းအရာအဖြစ် ဆက်ပူးတွဲနိုင်သည်။`,
-    saveFailed: message => `သိမ်းဆည်း၍မရပါ- ${message}`,
+    saveFailed: message => `သိမ်းဆည်း၍မရပါ- ${message}`
   },
   zones: {
     showHeader: 'ခေါင်းစဉ်ပြထားရန်',
@@ -2334,7 +2437,8 @@ export const my = defineLocale({
     minimize: 'အနည်းဆုံးသောအောင်လုပ်ရန်',
     restore: 'ပြန်လည်ဖွင့်ရန်',
     closeRunningTitle: 'အလုပ်လုပ်နေသော တပ်းကို ပိတ်မည်လား?',
-    closeRunningBody: 'ဤစကားက မလုပ်ဆောင်နေသေး (သို့မဟုတ် သင့်သွင်းချက်ကို စောင့်ဆိုင်းနေသည်)။ တပ်းကို ပိတ်လိုက်ပါက ဖုံးသွားမည်ဖြစ်သော်လည်း စကားသည် ဆက်လက်တိုးမှုကို ထိန်းသိမ်းထားပြီး ရေဘူးဘားမှ ပြန်လည်ဖွင့်နိုင်သည်။',
+    closeRunningBody:
+      'ဤစကားက မလုပ်ဆောင်နေသေး (သို့မဟုတ် သင့်သွင်းချက်ကို စောင့်ဆိုင်းနေသည်)။ တပ်းကို ပိတ်လိုက်ပါက ဖုံးသွားမည်ဖြစ်သော်လည်း စကားသည် ဆက်လက်တိုးမှုကို ထိန်းသိမ်းထားပြီး ရေဘူးဘားမှ ပြန်လည်ဖွင့်နိုင်သည်။',
     closeRunningConfirm: 'တပ်းပိတ်ရန်',
     closeOthers: 'အခြားတပ်းများပိတ်ရန်',
     closeToRight: 'ညာဘက်ရှိ တပ်းများပိတ်ရန်',
@@ -2346,7 +2450,8 @@ export const my = defineLocale({
     dirRight: 'ညာ',
     pluginDisabledBody: 'ပိုင်းကို ပြန်လည်ဖွင့်ရန် ဆက်တင်များ → ပလက်ဂင်များတွင် ပြန်လည်ဖွင့်ပါ။',
     editTitle: 'အပြင်အဆင်များ',
-    editHint: 'အပြင်အဆင်တစ်ခုကို ရွေးချယ်ပါ။ သို့မဟုတ် ပိုင်းအပိုင်းများကို ဇုန်းများအကြား ဆွဲနိုင်သည်။ ဇုန်းတစ်ခုကို ညာဘက်နှိပ်၍ နှစ်ပိုင်းခွဲနိုင်သည်။',
+    editHint:
+      'အပြင်အဆင်တစ်ခုကို ရွေးချယ်ပါ။ သို့မဟုတ် ပိုင်းအပိုင်းများကို ဇုန်းများအကြား ဆွဲနိုင်သည်။ ဇုန်းတစ်ခုကို ညာဘက်နှိပ်၍ နှစ်ပိုင်းခွဲနိုင်သည်။',
     reset: 'ပြန်လည်သတ်မှတ်ရန်',
     templates: 'ပုံစံများ',
     custom: 'စိတ်ကူးပြုစုံ',
@@ -2371,7 +2476,7 @@ export const my = defineLocale({
     mergeZones: count => `${count} ဇုန်များကို ပေါင်းပါ`,
     customZoneName: count => `စိတ်ကြိုက် ${count}-ဇုန်`,
     layoutNamePlaceholder: fallback => `Layout အမည် (${fallback})`,
-    zoneCount: count => `ဇုန် ${count} ခု`,
+    zoneCount: count => `ဇုန် ${count} ခု`
   },
   assistant: {
     thread: {
@@ -2396,17 +2501,19 @@ export const my = defineLocale({
       restoreCheckpoint: 'အမှတ်အသားကို ပြန်လည်သုံးသပ်',
       restoreFromHere: 'အမှတ်အသားကို ပြန်လည်သုံးသပ် — ဤအခေါင်းစဉ်မှ ပြန်လည်လုပ်',
       restoreTitle: 'ဤအမှတ်အသားသို့ ပြန်လည်သုံးသပ်မည်လား?',
-      restoreBody: 'ဤအခေါင်းစဉ်နောက်ရှေ့ရှိ အားလုံးကို စကားဝှေ့ပိုင်းမှ ဖျက်လိမ့်ပြီး အခေါင်းစဉ်ကို ဤနေရာမှ ပြန်လည်လုပ်ပါမည်။',
+      restoreBody:
+        'ဤအခေါင်းစဉ်နောက်ရှေ့ရှိ အားလုံးကို စကားဝှေ့ပိုင်းမှ ဖျက်လိမ့်ပြီး အခေါင်းစဉ်ကို ဤနေရာမှ ပြန်လည်လုပ်ပါမည်။',
       restoreConfirm: 'ပြန်လည်သုံးသပ်ပြီး ပြန်လည်လုပ်',
       restoreNext: 'နောက်အမှတ်အသားကို ပြန်လည်သုံးသပ်',
       goForward: 'ရှေ့သို့သွား',
       sendEdited: 'တည်းဖြတ်ထားသော မက်ဆေ့ဂျ် ပို့',
       attachingFile: 'ပူးတှက်နေသည်…',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       today: time => `ယနေ့၊ ${time}`,
-      yesterday: time => `မနေ့က၊ ${time}`,
+      yesterday: time => `မနေ့က၊ ${time}`
     },
     approval: {
       gatewayDisconnected: 'OpenAmer gateway မချိတ်ဆက်ထားပါ',
@@ -2420,7 +2527,8 @@ export const my = defineLocale({
       reject: 'ငြင်းပယ်ပါ',
       alwaysTitle: 'ဤအမိန့်ကို အပြုံလျက် ခွင့်ပြုမည်လား?',
       alwaysAllow: 'အပြုံလျက် ခွင့်ပြုပါ',
-      alwaysDescription: pattern => `ဤသည်မှာ “${pattern}” ပုံစံကို သင်၏ အမြဲတမ်းခွင့်ပြုစာရင်း (~/.openamer/config.yaml) သို့ ထည့်သွင်းမည်ဖြစ်သည်။ OpenAmer သည် ဤ session သို့မဟုတ် နောင်တွင် ဤကဲ့သို့သော အမိန့်များအတွက် ထပ်မံမမေးတော့ပါ။`,
+      alwaysDescription: pattern =>
+        `ဤသည်မှာ “${pattern}” ပုံစံကို သင်၏ အမြဲတမ်းခွင့်ပြုစာရင်း (~/.openamer/config.yaml) သို့ ထည့်သွင်းမည်ဖြစ်သည်။ OpenAmer သည် ဤ session သို့မဟုတ် နောင်တွင် ဤကဲ့သို့သော အမိန့်များအတွက် ထပ်မံမမေးတော့ပါ။`
     },
     clarify: {
       notReady: 'ရှင်းလင်းချက် တောင်းဆိုချက်သည် အဆင်သင့်မဟုတ်သေးပါ',
@@ -2434,7 +2542,7 @@ export const my = defineLocale({
       continueLabel: 'ဆက်လက်ပါ',
       lateAnswerTip: 'ဤအဖြေကို လုပ်ဆောင်ချက်အဖြစ် ရေးဆွဲရန်',
       lateAnswerHint: 'ဤပြေးစာကို မစောင့်တော့ပါ။ လုပ်ဆောင်ချက်အဖြစ် ရေးဆွဲရန် ရွေးချယ်စရိတ်တစ်ခုကို ရွေးပါ။',
-      lateAnswer: (question, choice) => `Re: "${question}" — ကျွန်ုပ်၏ အဖြေ- ${choice}`,
+      lateAnswer: (question, choice) => `Re: "${question}" — ကျွန်ုပ်၏ အဖြေ- ${choice}`
     },
     tool: {
       code: 'ကုဒ်',
@@ -2468,123 +2576,123 @@ export const my = defineLocale({
         ran: 'လုပ်ဆောင်ပြီး',
         running: 'လုပ်ဆောင်နေသည်',
         ranCode: 'ကုဒ်ကို လုပ်ဆောင်ပြီး',
-        runningCode: 'စကရင်းရေးနေသည်',
+        runningCode: 'စကရင်းရေးနေသည်'
       },
       prefixes: {
         browser: 'ဘရာဝက်တာ',
-        web: 'ဝက်',
+        web: 'ဝက်'
       },
       titles: {
         browser_click: {
           done: 'စာမျက်နှာပေါ်ရှိ အစိတ်အပိုးကို နှိပ်ပြီး',
           pending: 'စာမျက်နှာပေါ်ရှိ အစိတ်အပိုးကို နှိပ်နေသည်',
-          pendingAction: 'နှိပ်နေသည်',
+          pendingAction: 'နှိပ်နေသည်'
         },
         browser_fill: {
           done: 'ပုံစံအကွက်ကို ဖြည့်ပြီး',
           pending: 'ပုံစံအကွက်ကို ဖြည့်နေသည်',
-          pendingAction: 'ဖြည့်နေသည်',
+          pendingAction: 'ဖြည့်နေသည်'
         },
         browser_navigate: {
           done: 'စာမျက်နှာကို ဖွင့်ပြီး',
           pending: 'စာမျက်နှာကို ဖွင့်နေသည်',
-          pendingAction: 'ဖွင့်နေသည်',
+          pendingAction: 'ဖွင့်နေသည်'
         },
         browser_snapshot: {
           done: 'စာမျက်နှာ ပုံရိပ်ကို ဖမ်းယူပြီး',
           pending: 'စာမျက်နှာ ပုံရိပ်ကို ဖမ်းယူနေသည်',
-          pendingAction: 'ဖမ်းယူနေသည်',
+          pendingAction: 'ဖမ်းယူနေသည်'
         },
         browser_take_screenshot: {
           done: 'မြင်ကောင်းတင်ကို ဖမ်းယူပြီး',
           pending: 'မြင်ကောင်းတင်ကို ဖမ်းယူနေသည်',
-          pendingAction: 'ဖမ်းယူနေသည်',
+          pendingAction: 'ဖမ်းယူနေသည်'
         },
         browser_type: {
           done: 'စာမျက်နှာတွင် ရိုက်ထည့်ပြီး',
           pending: 'စာမျက်နှာတွင် ရိုက်ထည့်နေသည်',
-          pendingAction: 'ရိုက်ထည့်နေသည်',
+          pendingAction: 'ရိုက်ထည့်နေသည်'
         },
         clarify: {
           done: 'မေးခွန်းမေးပြီး',
           pending: 'မေးခွန်းမေးနေသည်',
-          pendingAction: 'မေးခွန်းမေးနေသည်',
+          pendingAction: 'မေးခွန်းမေးနေသည်'
         },
         cronjob: {
           done: 'အချိန်ဇယားအလုပ်',
           pending: 'အချိန်ဇယားအလုပ်ကို အချိန်ဇယားမှတ်ပုံတင်နေသည်',
-          pendingAction: 'အချိန်ဇယားချရနေသည်',
+          pendingAction: 'အချိန်ဇယားချရနေသည်'
         },
         edit_file: {
           done: 'ဖိုင်ကို တည်းဖြတ်ပြီး',
           pending: 'ဖိုင်ကို တည်းဖြတ်နေသည်',
-          pendingAction: 'တည်းဖြတ်နေသည်',
+          pendingAction: 'တည်းဖြတ်နေသည်'
         },
         execute_code: {
           done: 'ကုဒ်ကို လုပ်ဆောင်လိုက်သည်',
           pending: 'စိတ်ကူးရေးလုပ်နေသည်',
-          pendingAction: 'စိတ်ကူးရေးလုပ်နေသည်',
+          pendingAction: 'စိတ်ကူးရေးလုပ်နေသည်'
         },
         image_generate: {
           done: 'ပုံကို ထုတ်လုပ်လိုက်သည်',
           pending: 'ပုံထုတ်လုပ်နေသည်',
-          pendingAction: 'ထုတ်လုပ်နေသည်',
+          pendingAction: 'ထုတ်လုပ်နေသည်'
         },
         list_files: {
           done: 'ဖိုင်များကို စာရင်းပြုလိုက်သည်',
           pending: 'ဖိုင်များကို စာရင်းပြုနေသည်',
-          pendingAction: 'စာရင်းပြုနေသည်',
+          pendingAction: 'စာရင်းပြုနေသည်'
         },
         patch: {
           done: 'ဖိုင်ကို ပြင်ဆင်လိုက်သည်',
           pending: 'ဖိုင်ကို ပြင်ဆင်နေသည်',
-          pendingAction: 'ပြင်ဆင်နေသည်',
+          pendingAction: 'ပြင်ဆင်နေသည်'
         },
         read_file: {
           done: 'ဖိုင်ကို ဖတ်လိုက်သည်',
           pending: 'ဖိုင်ကို ဖတ်နေသည်',
-          pendingAction: 'ဖတ်နေသည်',
+          pendingAction: 'ဖတ်နေသည်'
         },
         search_files: {
           done: 'ဖိုင်များကို ရှာဖွေလိုက်သည်',
           pending: 'ဖိုင်များကို ရှာဖွေနေသည်',
-          pendingAction: 'ရှာဖွေနေသည်',
+          pendingAction: 'ရှာဖွေနေသည်'
         },
         session_search_recall: {
           done: 'အကြောင်းအရာမှတ်တမ်း ရှာဖွေပြီး',
           pending: 'အကြောင်းအရာမှတ်တမ်း ရှာဖွေနေသည်',
-          pendingAction: 'ရှာဖွေနေသည်',
+          pendingAction: 'ရှာဖွေနေသည်'
         },
         terminal: {
           done: 'အမိန့်ကို လုပ်ဆောင်ပြီး',
           pending: 'အမိန့်ကို လုပ်ဆောင်နေသည်',
-          pendingAction: 'လုပ်ဆောင်နေသည်',
+          pendingAction: 'လုပ်ဆောင်နေသည်'
         },
         todo: {
           done: 'လုပ်ငန်းစဉ်များ ပြောင်းလဲပြီး',
           pending: 'လုပ်ငန်းစဉ်များ ပြောင်းလဲနေသည်',
-          pendingAction: 'ပြောင်းလဲနေသည်',
+          pendingAction: 'ပြောင်းလဲနေသည်'
         },
         vision_analyze: {
           done: 'ပုံကို ခွဲခြမ်းစိတ်ဖြာပြီး',
           pending: 'ပုံကို ခွဲခြမ်းစိတ်ဖြာနေသည်',
-          pendingAction: 'ခွဲခြမ်းစိတ်ဖြာနေသည်',
+          pendingAction: 'ခွဲခြမ်းစိတ်ဖြာနေသည်'
         },
         web_extract: {
           done: 'ဝဘ်ဘုတ်ကို ဖတ်ပြီး',
           pending: 'ဝဘ်ဘုတ်ကို ဖတ်နေသည်',
-          pendingAction: 'ဖတ်နေသည်',
+          pendingAction: 'ဖတ်နေသည်'
         },
         web_search: {
           done: 'ဝဘ်ကို ရှာဖွေပြီး',
           pending: 'ဝဘ်ကို ရှာဖွေနေသည်',
-          pendingAction: 'ရှာဖွေနေသည်',
+          pendingAction: 'ရှာဖွေနေသည်'
         },
         write_file: {
           done: 'ဖိုင်ကို တည်းဖြတ်ပြီး',
           pending: 'ဖိုင်ကို တည်းဖြတ်နေသည်',
-          pendingAction: 'တည်းဖြတ်ခြင်း',
-        },
+          pendingAction: 'တည်းဖြတ်ခြင်း'
+        }
       },
       recoveredMany: count => `ကျရှုံးခဲ့သော အဆင့် ${count} ခုပြီးနောက် ပြန်လည်ရရှိသည်`,
       failedMany: count => `${count} အဆင့်များ မအောင်မြင်ခဲ့ပါ`,
@@ -2594,9 +2702,9 @@ export const my = defineLocale({
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `လုပ်ဆောင်နေသည် ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `လုပ်ဆောင်နေသည် ${action.toLowerCase()}`,
-      },
-    },
+        runningTool: action => `လုပ်ဆောင်နေသည် ${action.toLowerCase()}`
+      }
+    }
   },
   desktop: {
     yoloToggleFailed: 'YOLO ကို ဖွင့်/ပိတ်နိုင်ခဲ့မရ',
@@ -2608,7 +2716,8 @@ export const my = defineLocale({
     editFailed: 'တည်းဖြတ်ရန် မအောင်မြင်ပါ',
     resumeFailed: 'ဆက်လုပ်ရန် မအောင်မြင်ပါ',
     resumeStrandedTitle: 'ဤစကားသုံးကို မဖွင့်နိုင်ခဲ့ပါ',
-    resumeStrandedBody: 'ဤစကားသုံးနှင့် ချိတ်ဆက်မှု မအောင်မြင်ပြီး အလိုအလျောက် ထပ်ကြိုးစားမှုများလည်း ရပ်တန့်သွားပါသည်။ ဂိတ်ဝေးဝါစ် လည်ပတ်နေကြောင်း စစ်ဆေးပြီး ထပ်ကြိုးစားကြည့်ပါ။',
+    resumeStrandedBody:
+      'ဤစကားသုံးနှင့် ချိတ်ဆက်မှု မအောင်မြင်ပြီး အလိုအလျောက် ထပ်ကြိုးစားမှုများလည်း ရပ်တန့်သွားပါသည်။ ဂိတ်ဝေးဝါစ် လည်ပတ်နေကြောင်း စစ်ဆေးပြီး ထပ်ကြိုးစားကြည့်ပါ။',
     resumeRetry: 'ထပ်ကြိုးစားပါ',
     nothingToBranch: 'ခေတ်ခွဲစရာ မရှိပါ',
     branchNeedsChat: 'ခေတ်ခွဲမည်ဆိုပါက စကားသုံးတစ်ခုကို စတင်ရန် သို့မဟုတ် ဆက်လုပ်ရန်ပါ။',
@@ -2631,7 +2740,8 @@ export const my = defineLocale({
     yoloTitle: 'ယိုလို',
     cwdChangeFailed: 'လုပ်ဆောင်မှု လမ်းညွှန်ပြောင်းလဲမှု မအောင်မြင်ပါ',
     cwdStagedTitle: 'လုပ်ဆောင်မှု လမ်းညွှန်ကို ပြင်ဆင်ပြီး',
-    cwdStagedMessage: 'ဤ အသက်ဝင်သော စကားဝင်မှုတွင် cwd ပြောင်းလဲမှုများ အသုံးပြုရန် ဒက်စတောန် နောက်ကွယ်ကို ပြန်လည်စတင်ပါ။',
+    cwdStagedMessage:
+      'ဤ အသက်ဝင်သော စကားဝင်မှုတွင် cwd ပြောင်းလဲမှုများ အသုံးပြုရန် ဒက်စတောန် နောက်ကွယ်ကို ပြန်လည်စတင်ပါ။',
     modelSwitchFailed: 'မော်ဒယ် ပြောင်းလဲမှု မအောင်မြင်ပါ',
     sessionExported: 'စကားဝင်မှု တင်ပို့ပြီး',
     sessionExportFailed: 'စကားဝင်မှုကို မတင်ပို့နိုင်ပါ',
@@ -2657,50 +2767,53 @@ export const my = defineLocale({
       timedOut: 'ဂိတ်ဝေးအတွက် စောင့်ရှောက်ချိန် ကုန်သွားပါသည်။ `openamer gateway` ကို လည်ပတ်နေပါသလား။',
       success: platform => `${platform} ထံ လွှဲပြောင်းပေးပြီးပါပြီ။ အချိန်မရွေး ဤနေရာတွင် ပြန်စပါ။`,
       systemNote: platform => `↻ ${platform} ထံ လွှဲပြောင်းပေးပြီးပါပြီ — အချိန်မရွေး ဤနေရာတွင် ပြန်စပါ။`,
-      failed: error => `လွှဲပြောင်းမှု မအောင်မြင်ပါ- ${error}`,
+      failed: error => `လွှဲပြောင်းမှု မအောင်မြင်ပါ- ${error}`
     },
     skillCommandsAvailable: count => `${count} ကျွမ်းကျင်မှု အမိန့်များ ရနိုင်ပါသည်။`,
     warningLine: message => `သတိပေးချက်- ${message}`,
     yoloSystem: active => `ဤဆက်ရှင်အတွက် YOLO ${active ? 'on' : 'off'}`,
-    profileStatus: current => `Profile- ${current}။ အခြား profile တစ်ခုတွင် chat စတင်ရန် /profile <name> သို့မဟုတ် "New session" ကို အသုံးပြုပါ။`,
+    profileStatus: current =>
+      `Profile- ${current}။ အခြား profile တစ်ခုတွင် chat စတင်ရန် /profile <name> သို့မဟုတ် "New session" ကို အသုံးပြုပါ။`,
     noProfileNamed: (target, available) => `"${target}" အမည်ရှိ profile မရှိပါ။ ရရှိနိုင်သည်များ- ${available}`,
     newChatsProfile: name => `Chat အသစ်များသည် profile ${name} ကို အသုံးပြုမည်ဖြစ်သည်။`,
-    branchTitle: n => `မူကြမ်း- Branch #${n}`,
+    branchTitle: n => `မူကြမ်း- Branch #${n}`
   },
   prompts: {
     gatewayDisconnected: 'OpenAmer gateway ချိတ်ဆက်မှု မရှိပါ',
     sudoSendFailed: 'sudo စားပြီးမှု မပို့နိုင်ပါ',
     secretSendFailed: 'လျှိုက်နှင့် မပို့နိုင်ပါ',
     sudoTitle: 'အက်ဒမင်စားပြီး စားပြီးမှု',
-    sudoDesc: 'OpenAmer သည် privileged command ကို လုပ်ရန် sudo စားပြီးမှု လိုအပ်ပါသည်။ သင့်ဒေသဂိုလိုက် agent သို့သာ ပို့ပါမည်။',
+    sudoDesc:
+      'OpenAmer သည် privileged command ကို လုပ်ရန် sudo စားပြီးမှု လိုအပ်ပါသည်။ သင့်ဒေသဂိုလိုက် agent သို့သာ ပို့ပါမည်။',
     sudoPlaceholder: 'sudo စားပြီးမှု',
     secretTitle: 'လျှိုက်နှင့် လိုအပ်ပါသည်',
     secretDesc: 'OpenAmer သည် ဆက်လက်ရန် credential တစ်ခု လိုအပ်ပါသည်။',
-    secretPlaceholder: 'လျှိုက်နှင့် တန်ဖိုး',
+    secretPlaceholder: 'လျှိုက်နှင့် တန်ဖိုး'
   },
   errors: {
     genericFailure: 'တစ်ခုခု မှားယွင်းသွားပါသည်',
     boundaryTitle: 'အင်တာပ်ဖေးစနစ်တွင် တစ်ခုခု ပျက်စီးသွားပါသည်',
-    boundaryDesc: 'မြင်ကြည့်မှုတွင် မမူနောက်သည့် အမှားဖြစ်ပွားခဲ့ပါသည်။ သင့်စကားများနှင့် ဆက်တင်များမှာ ဘေးမလိုက်ဘဲ ရှိပါသည်။',
+    boundaryDesc:
+      'မြင်ကြည့်မှုတွင် မမူနောက်သည့် အမှားဖြစ်ပွားခဲ့ပါသည်။ သင့်စကားများနှင့် ဆက်တင်များမှာ ဘေးမလိုက်ဘဲ ရှိပါသည်။',
     reloadWindow: 'ဝင်းကို ပြန်ဖတ်ပါ',
-    openLogs: 'မှတ်တမ်းများ ဖွင့်ပါ',
+    openLogs: 'မှတ်တမ်းများ ဖွင့်ပါ'
   },
   ui: {
     search: {
-      clear: 'ရှာဖွေမှု ရှင်းလင်းပါ',
+      clear: 'ရှာဖွေမှု ရှင်းလင်းပါ'
     },
     pagination: {
       label: 'စာမျက်နှာ ရှင်းလင်းခြင်း',
       previous: 'ရှေ့သို့',
       previousAria: 'ယခင်စာမျက်နှာသို့ သွားပါ',
       next: 'နောက်သို့',
-      nextAria: 'နောက်စာမျက်နှာသို့ သွားပါ',
+      nextAria: 'နောက်စာမျက်နှာသို့ သွားပါ'
     },
     sidebar: {
       title: 'ဘကားဘက်ကား',
       description: 'မိုဘိုင်းဘက်ကားကို ပြသည်။',
-      toggle: 'ဘက်ကားကို ဖွင့်/ပိတ်ပါ',
-    },
+      toggle: 'ဘက်ကားကို ဖွင့်/ပိတ်ပါ'
+    }
   },
   common: {
     apply: 'အသုံးပြုပါ',
@@ -2741,7 +2854,7 @@ export const my = defineLocale({
     update: 'မွမ်းမံရန်',
     tryHint: term => `Try "${term}"`,
     on: 'ဖွင့်ထားသည်',
-    off: 'ပိတ်ထားသည်',
+    off: 'ပိတ်ထားသည်'
   },
   fileMenu: {
     revealFinder: 'Finder တွင်ပြပါ',
@@ -2756,7 +2869,7 @@ export const my = defineLocale({
     renameLabel: 'အသစ်အမည်',
     deleteTitle: name => `${name} ကိုဖျက်ပါသလား?`,
     deleteBody: '၎င်းကို Trash သို့ရွှေ့မည် — သင်ထိုနေရာမှပြန်လည်ထူထောင်နိုင်သည်။',
-    pathCopied: 'လမ်းကြောင်းကူးယူပြီး',
+    pathCopied: 'လမ်းကြောင်းကူးယူပြီး'
   },
   boot: {
     ready: 'OpenAmer Desktop အသင့်ဖြစ်သည်',
@@ -2766,7 +2879,7 @@ export const my = defineLocale({
       loadingSettings: 'OpenAmer settings ကိုလှုပ်ရှားနေသည်',
       loadingSessions: 'မကြာသေးမီ session များကိုလှုပ်ရှားနေသည်',
       startingDesktopConnection: 'Desktop ချိတ်ဆက်မှုကိုစတင်နေသည်',
-      startingOpenAmerDesktop: 'OpenAmer Desktop ကိုစတင်နေသည်…',
+      startingOpenAmerDesktop: 'OpenAmer Desktop ကိုစတင်နေသည်…'
     },
     errors: {
       backgroundExited: 'OpenAmer background process ပိတ်သွားသည်။',
@@ -2775,13 +2888,15 @@ export const my = defineLocale({
       desktopBootFailed: 'Desktop boot မအောင်မြင်ပါ',
       gatewayConnectionLost: 'gateway နှင့်ချိတ်ဆက်မှု ပျောက်သွားသည်',
       gatewaySignInRequired: 'Gateway sign-in လိုအပ်သည်',
-      ipcBridgeUnavailable: 'Desktop IPC bridge မရနိုင်ပါ။',
+      ipcBridgeUnavailable: 'Desktop IPC bridge မရနိုင်ပါ။'
     },
     failure: {
-      title: "OpenAmer ကို စတင်၍မရပါ",
-      description: "နောက်ခံ gateway ပွင့်မလာပါ။ အောက်ပါ ပြန်လည်ပြုပြင်ရေး အဆင့်များကို စမ်းကြည့်ပါ။ ဤနေရာတွင် သင်၏ chat များ သို့မဟုတ် ဆက်တင်များကို ဖျက်ပစ်မည်မဟုတ်ပါ။",
+      title: 'OpenAmer ကို စတင်၍မရပါ',
+      description:
+        'နောက်ခံ gateway ပွင့်မလာပါ။ အောက်ပါ ပြန်လည်ပြုပြင်ရေး အဆင့်များကို စမ်းကြည့်ပါ။ ဤနေရာတွင် သင်၏ chat များ သို့မဟုတ် ဆက်တင်များကို ဖျက်ပစ်မည်မဟုတ်ပါ။',
       remoteTitle: 'Remote gateway တွင် sign-in ဝင်ရန် လိုအပ်သည်',
-      remoteDescription: 'သင်၏ remote gateway session သက်တမ်းကုန်ဆုံးသွားပါပြီ။ ပြန်လည်ချိတ်ဆက်ရန် sign in ပြန်ဝင်ပါ။ ဤနေရာတွင် သင်၏ chat များ သို့မဟုတ် ဆက်တင်များကို ဖျက်ပစ်မည်မဟုတ်ပါ။',
+      remoteDescription:
+        'သင်၏ remote gateway session သက်တမ်းကုန်ဆုံးသွားပါပြီ။ ပြန်လည်ချိတ်ဆက်ရန် sign in ပြန်ဝင်ပါ။ ဤနေရာတွင် သင်၏ chat များ သို့မဟုတ် ဆက်တင်များကို ဖျက်ပစ်မည်မဟုတ်ပါ။',
       retry: 'ပြန်ကြိုးစားရန်',
       repairInstall: 'Repair install ပြုလုပ်ရန်',
       useLocalGateway: 'Local gateway ကို အသုံးပြုရန်',
@@ -2789,9 +2904,11 @@ export const my = defineLocale({
       back: 'နောက်သို့',
       openLogs: 'Logs များဖွင့်ရန်',
       repairHint: 'Repair သည် installer ကို ပြန်လည်ပတ်စေပြီး စက်အသစ်တွင် မိနစ်အနည်းငယ် ကြာနိုင်ပါသည်။',
-      remoteSignInHint: signInLabel => `သိမ်းဆည်းထားသော remote browser session မှ sign out လုပ်ပြီး ${signInLabel} ကို ဖွင့်ပါမည်။ bundled backend သို့ ပြောင်းရန် local gateway ကို အသုံးပြုပါ။`,
+      remoteSignInHint: signInLabel =>
+        `သိမ်းဆည်းထားသော remote browser session မှ sign out လုပ်ပြီး ${signInLabel} ကို ဖွင့်ပါမည်။ bundled backend သို့ ပြောင်းရန် local gateway ကို အသုံးပြုပါ။`,
       signOutAndSignIn: 'Sign out လုပ်ပြီး sign in ဝင်ရန်',
-      remoteFailureHint: 'Gateway settings အောက်ရှိ gateway URL နှင့် sign-in ကို စစ်ဆေးပါ သို့မဟုတ် local gateway သို့ ပြောင်းပါ။',
+      remoteFailureHint:
+        'Gateway settings အောက်ရှိ gateway URL နှင့် sign-in ကို စစ်ဆေးပါ သို့မဟုတ် local gateway သို့ ပြောင်းပါ။',
       hideRecentLogs: 'လတ်တလော logs များကို ဖျောက်ရန်',
       showRecentLogs: 'လတ်တလော logs များကို ပြရန်',
       signedInTitle: 'Sign in ဝင်ပြီး',
@@ -2801,8 +2918,8 @@ export const my = defineLocale({
       signInFailed: 'Sign-in မအောင်မြင်ပါ',
       signInToRemoteGateway: 'Remote gateway တွင် sign in ဝင်ရန်',
       signInWithProvider: provider => `${provider} ဖြင့် sign in ဝင်ရန်`,
-      identityProvider: 'သင်၏ identity provider',
-    },
+      identityProvider: 'သင်၏ identity provider'
+    }
   },
   notifications: {
     region: 'အသိပေးချက်များ',
@@ -2815,21 +2932,23 @@ export const my = defineLocale({
     copyDetail: 'အသေးစိတ်ကို ကူးယူရန်',
     copyDetailFailed: 'အကြောင်းကြားချက် အသေးစိတ်ကို ကူးယူ၍မရပါ',
     backendOutOfDateTitle: 'Backend ဗားရှင်း ဟောင်းနေသည်',
-    backendOutOfDateMessage: 'သင်၏ OpenAmer backend သည် ဤ desktop build ထက် ပိုဟောင်းနေပြီး မှန်ကန်စွာ အလုပ်မလုပ်နိုင်ပါ။ ၎င်းတို့ကို ကိုက်ညီစေရန် update ပြုလုပ်ပါ။',
+    backendOutOfDateMessage:
+      'သင်၏ OpenAmer backend သည် ဤ desktop build ထက် ပိုဟောင်းနေပြီး မှန်ကန်စွာ အလုပ်မလုပ်နိုင်ပါ။ ၎င်းတို့ကို ကိုက်ညီစေရန် update ပြုလုပ်ပါ။',
     installMethodUnsupportedTitle: 'ထောက်ပံ့မှုမရှိသော install နည်းလမ်း',
     updateOpenAmer: 'OpenAmer ကို update ပြုလုပ်ရန်',
     updateReadyTitle: 'Update အဆင်သင့်ဖြစ်ပြီ',
     updateReadyMessage: count => `${count} ပြောင်းလဲမှုအသစ် ${count === 1 ? '' : 's'} ခု ရရှိနိုင်ပါသည်။`,
-    seeWhatsNew: "ဘာတွေအသစ်ပါလာလဲ ကြည့်ရန်",
+    seeWhatsNew: 'ဘာတွေအသစ်ပါလာလဲ ကြည့်ရန်',
     errors: {
       elevenLabsNeedsKey: 'ElevenLabs STT အတွက် ELEVENLABS_API_KEY လိုအပ်ပါသည်။',
       elevenLabsRejectedKey: 'ElevenLabs မှ API key ကို ပယ်ချခဲ့သည် (401)။',
       gatewayAuthFailed: 'Gateway authentication မအောင်မြင်ပါ — သင်၏ API_SERVER_KEY ကို စစ်ဆေးပါ။',
-      methodNotAllowed: 'Desktop backend မှ ထိုတောင်းဆိုချက်ကို ပယ်ချခဲ့သည် (405 Method Not Allowed)။ OpenAmer Desktop ကို restart လုပ်ကြည့်ပါ။',
+      methodNotAllowed:
+        'Desktop backend မှ ထိုတောင်းဆိုချက်ကို ပယ်ချခဲ့သည် (405 Method Not Allowed)။ OpenAmer Desktop ကို restart လုပ်ကြည့်ပါ။',
       microphonePermission: 'မိုက်ခရိုဖုန်း ခွင့်ပြုချက် ငြင်းပယ်ခံရသည်။',
       openaiRejectedApiKey: 'OpenAI မှ API key ကို ပယ်ချခဲ့သည်။',
       openaiRejectedApiKeyWithStatus: status => `OpenAI မှ API key ကို ပယ်ချခဲ့သည် (${status} invalid_api_key)။`,
-      openaiTtsNeedsKey: 'OpenAI TTS အတွက် VOICE_TOOLS_OPENAI_KEY သို့မဟုတ် OPENAI_API_KEY လိုအပ်ပါသည်။',
+      openaiTtsNeedsKey: 'OpenAI TTS အတွက် VOICE_TOOLS_OPENAI_KEY သို့မဟုတ် OPENAI_API_KEY လိုအပ်ပါသည်။'
     },
     voice: {
       configureSpeechToText: 'အသံမုဒ် (voice mode) အသုံးပြုရန် speech-to-text ကို configure ပြုလုပ်ပါ။',
@@ -2848,7 +2967,7 @@ export const my = defineLocale({
       transcriptionFailed: 'အသံမှ စာသားပြောင်းလဲခြင်း မအောင်မြင်ပါ',
       transcriptionUnavailable: 'အသံမှ စာသားပြောင်းလဲခြင်း လုပ်ဆောင်ချက် မရရှိသေးပါ။',
       tryRecordingAgain: 'ပြန်လည်သွင်းရန် ကြိုးစားပါ။',
-      unavailable: 'အသံ မရနိုင်ပါ',
+      unavailable: 'အသံ မရနိုင်ပါ'
     },
     native: {
       approvalTitle: 'အတည်ပြုချက်လိုအပ်သည်',
@@ -2861,11 +2980,12 @@ export const my = defineLocale({
       turnErrorTitle: 'ပြောင်းလဲမှု မအောင်မြင်ပါ',
       backgroundDoneTitle: 'နောက်ခံလုပ်ငန်း ပြီးဆုံးသွားသည်',
       backgroundFailedTitle: 'နောက်ခံလုပ်ငန်း မအောင်မြင်ပါ',
-      creditsTitle: 'ခရက်ဒစ်များ',
-    },
+      creditsTitle: 'ခရက်ဒစ်များ'
+    }
   },
   remoteDisplayBanner: {
-    message: reason => `ဆော့ဝဲလ် rendering လုပ်ဆောင်နေသည် — အဝေးကွန်ရက်ပြသနာ (${reason}) တွေ့ရှိသည်။ GPU တိုးတက်မှုကို ပိတ်ထားသည်။`,
+    message: reason =>
+      `ဆော့ဝဲလ် rendering လုပ်ဆောင်နေသည် — အဝေးကွန်ရက်ပြသနာ (${reason}) တွေ့ရှိသည်။ GPU တိုးတက်မှုကို ပိတ်ထားသည်။`
   },
   billingBlock: {
     titleOpenamer: 'OpenAmer credit မရှိသေးပါ',
@@ -2873,7 +2993,7 @@ export const my = defineLocale({
     fallbackMessage: 'သင်၏အကောင့်တွင် credit မရှိသေးပါ။ ဆက်လက်လုပ်ဆောင်ရန် credit ထပ်ထည့်ပါ။',
     openBilling: 'ငွေပေးချေမှု ဖွင့်ပါ',
     addCredits: 'credit ထပ်ထည့်ပါ',
-    dismiss: 'ပယ်ဖျက်ပါ',
+    dismiss: 'ပယ်ဖျက်ပါ'
   },
   titlebar: {
     hideSidebar: 'sidebar ကို ဖုံးကွယ်ပါ',
@@ -2893,7 +3013,7 @@ export const my = defineLocale({
     layoutEditorTitle: 'အဆောက်အအုံတည်းဖြတ်ကိရိယာ — ⌘-click သည် အဆောက်အအုံကို ပြန်လည်သတ်မှတ်သည်',
     minimize: 'သိမ်းသိမ်း',
     maximize: 'အများဆုံး',
-    closeWindow: 'ပိတ်မည်',
+    closeWindow: 'ပိတ်မည်'
   },
   keybinds: {
     title: 'ကီးဘုတ်အတိုကောက်များ',
@@ -2910,7 +3030,7 @@ export const my = defineLocale({
       profiles: 'ပရိုဖိုင်များ',
       session: 'ဆက်ရှင်',
       navigation: 'လမ်းညွှန်',
-      view: 'ကြည့်ရန်',
+      view: 'ကြည့်ရန်'
     },
     actions: {
       'keybinds.openPanel': 'ကီးဘုတ်အတိုကောက်များ ဖွင့်ပါ',
@@ -2989,8 +3109,8 @@ export const my = defineLocale({
       'composer.slash': 'Slash ကွန်မန်ပယ်လက်တ်',
       'composer.help': 'အမြန်အကူအညီ',
       'composer.history': 'popover / history ကို အလှည့်ကျပြရန်',
-      'composer.cancel': 'popover ပိတ်ရန် · လုပ်ဆောင်ချက်ကို ပယ်ဖျက်ရန်',
-    },
+      'composer.cancel': 'popover ပိတ်ရန် · လုပ်ဆောင်ချက်ကို ပယ်ဖျက်ရန်'
+    }
   },
   language: {
     label: 'ဘာသာစကား',
@@ -2999,7 +3119,7 @@ export const my = defineLocale({
     saveError: 'ဘာသာစကား အပ်ဒိတ်ပြုလုပ်မှု မအောင်မြင်ပါ',
     switchTo: 'ဘာသာစကား ပြောင်းရန်',
     searchPlaceholder: 'ဘာသာစကားများ ရှာဖွေရန်…',
-    noResults: 'ဘာသာစကား တစ်စုံတစ်ရာ မတွေ့ရှိပါ',
+    noResults: 'ဘာသာစကား တစ်စုံတစ်ရာ မတွေ့ရှိပါ'
   },
   intro: {
     personas: {
@@ -3009,15 +3129,15 @@ export const my = defineLocale({
           'ဒီနေ့ ဘာတွေ တည်ဆောက်ကြမလဲ?',
           'မည်သည့်နေရာမှမဆို စတင်ပါ။',
           'သင်၏ လုပ်ငန်းခွင်၊ prompt တစ်ခုတည်းဖြင့်။',
-          'သင်အဆင်သင့်ဖြစ်ချိန်တွင် ကျွန်ုပ်လည်း အဆင်သင့်ပါ။',
+          'သင်အဆင်သင့်ဖြစ်ချိန်တွင် ကျွန်ုပ်လည်း အဆင်သင့်ပါ။'
         ],
         bodies: [
           'မေးခွန်းတစ်ခုမေးပါ၊ error တစ်ခုကို paste လုပ်ပါ၊ သို့မဟုတ် repo တစ်ခုကို ညွှန်ပြပါ။ ကျွန်ုပ်သည် ကုဒ်များကို ဖတ်နိုင်သည်၊ tools များကို အသုံးပြုနိုင်သည်၊ နှင့် သင့်ကို ကူညီပေးနိုင်ပါသည်။',
           'လုပ်ဆောင်ရမည့်အလုပ်ကို သင့်စကားလုံးများဖြင့် ဖော်ပြပါ။ ကျွန်ုပ်သည် မှန်ကန်သော tools များကို ရွေးချယ်မည်၊ အစီအစဉ်ကို ရှင်းပြမည်၊ နှင့် စွန့်စားရသော အဆင့်များမတိုင်မီ အကြောင်းကြားပါမည်။',
           'ဖိုင်လမ်းကြောင်း၊ traceback သို့မဟုတ် အကြမ်းဖျင်း အကြံဉာဏ်တစ်ခု ပေးပါ။ ကျွန်ုပ်သည် စုံစမ်းစစ်ဆေးမည်၊ နောက်ထပ်လုပ်ဆောင်ရမည့် အဆင့်များကို အကြံပြုမည်၊ နှင့် ပြန်ပြင်နိုင်သော အခြေအနေတွင် ထားရှိပါမည်။',
           'repo ကို ရှာဖွေပါ၊ ဖိုင်များကို ပြင်ဆင်ပါ၊ tests များကို run ပါ၊ PR များ ဖွင့်ပါ။ ပန်းတိုင်ကို ပြောပြပါ၊ ကျွန်ုပ်က နည်းပညာပိုင်းဆိုင်ရာများကို ကိုင်တွယ်ပါမည်။',
-          'အလုပ်တစ်ခု၊ မေးခွန်းတစ်ခု သို့မဟုတ် ကုဒ်အပိုင်းအစတစ်ခုကို ရိုက်ထည့်ပါ။ ကျွန်ုပ်သည် session ကို မှတ်မိသည်၊ အကိုးအကားများကို ဖော်ပြသည်၊ နှင့် မသေချာပါက ရပ်တန့်၍ မေးမြန်းပါမည်။',
-        ],
+          'အလုပ်တစ်ခု၊ မေးခွန်းတစ်ခု သို့မဟုတ် ကုဒ်အပိုင်းအစတစ်ခုကို ရိုက်ထည့်ပါ။ ကျွန်ုပ်သည် session ကို မှတ်မိသည်၊ အကိုးအကားများကို ဖော်ပြသည်၊ နှင့် မသေချာပါက ရပ်တန့်၍ မေးမြန်းပါမည်။'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3025,31 +3145,25 @@ export const my = defineLocale({
           '*အကြောဆန့်သည်* ကုဒ်ရေးရန် အဆင်သင့်ပါပဲ၊ ညား',
           'မြွတ်! session အသစ် ဖွင့်လိုက်ပါပြီ',
           'အမြီးထောင်၊ လက်သည်းဝှက်',
-          'ညားးး~ OpenAmer သတင်းပို့ပါတယ်',
+          'ညားးး~ OpenAmer သတင်းပို့ပါတယ်'
         ],
         bodies: [
           'ဖိုင်တစ်ခု ကူးထည့်၊ ချို့ယွင်းချက်တစ်ခုကို လိုက်ရှာခိုင်း၊ ဒါမှမဟုတ် ကုဒ်သိုလှောင်ရာကို ပေးလိုက်ပါ။ မအောင်မြင်တဲ့ စမ်းသပ်မှုတွေကို ဖမ်းပြီး သန့်ရှင်းတဲ့ ပြောင်းလဲချက်တွေ ချန်ထားခဲ့မယ်၊ ညောင်~',
           'လုပ်စရာကို ဖော်ပြပါ။ ကုဒ်ပြင်၊ စမ်းသပ်ပြီး သင့် PR ကို ကျေနပ်စွာ ကြည့်ပေးမယ်။ သတိထားပါ—မသုံးတဲ့ တင်သွင်းမှုတွေကို ကိုက်ဖြတ်တတ်တယ်နော်!',
           'ရည်မှန်းချက်တစ်ခု ပေးလိုက်ပါ၊ ကုဒ်အခြေခံတစ်လျှောက် လိုက်လုပ်မယ်။ ဖတ်၊ ပြင်၊ လုပ်ဆောင်—အမြီးလှုပ်လှုပ်နဲ့ပေါ့။',
           'အမှားတစ်ခု ဒါမှမဟုတ် အစီအစဉ်တစ်ခု ကူးထည့်ပါ။ အမှားရှာတာကို အမဲလိုက်သလို တိတ်တိတ်ဆိတ်ဆိတ်၊ စေ့စေ့စပ်စပ် လုပ်မယ်။ တစ်ခါတလေတော့ အပျော်ပြေးလေးလည်း ပြေးမယ်။',
-          'ပြောလိုက်တာနဲ့ ဖိုင်တွေဖတ်၊ စမ်းသပ်မှုတွေ လုပ်ဆောင်ပြီး သင့်ကုဒ်ခွဲထဲမှာ သပ်ရပ်တဲ့ ကွန်မစ်တစ်ခုနဲ့ နားနေမယ်။',
-        ],
+          'ပြောလိုက်တာနဲ့ ဖိုင်တွေဖတ်၊ စမ်းသပ်မှုတွေ လုပ်ဆောင်ပြီး သင့်ကုဒ်ခွဲထဲမှာ သပ်ရပ်တဲ့ ကွန်မစ်တစ်ခုနဲ့ နားနေမယ်။'
+        ]
       },
       concise: {
-        headlines: [
-          'အဆင်သင့်ပါ။',
-          'ထည့်သွင်းချက်ကို စောင့်နေသည်',
-          'စလိုက်ပါ။',
-          'အသင့်စောင့်နေသည်',
-          'သင့်အလှည့်ပါ',
-        ],
+        headlines: ['အဆင်သင့်ပါ။', 'ထည့်သွင်းချက်ကို စောင့်နေသည်', 'စလိုက်ပါ။', 'အသင့်စောင့်နေသည်', 'သင့်အလှည့်ပါ'],
         bodies: [
           'လုပ်စရာကို ဖော်ပြပါ။ လုပ်ပေးမယ်။',
           'ကုဒ်၊ အမှားများ ဒါမှမဟုတ် ရည်မှန်းချက်တစ်ခု ကူးထည့်ပါ။ အဖြေတိုတို၊ ပြင်ဆင်မှုမြန်မြန်။',
           'မေးပါ။ ဖိုင်ဖတ်၊ စမ်းသပ်၊ ပြင်ဆင်ချက်ပို့။ မလိုအပ်တာ မထည့်။',
           'တစ်လိုင်းတည်းက够။ အရေးပါသလောက်တည်းတိုးချဲ့မယ်။',
-          'အမိန့်၊ မေးခွန်း၊ ဖိုင်လမ်းကြောင်း။ ကျွန်တော် ကျန်တာကို စီမံမယ်။',
-        ],
+          'အမိန့်၊ မေးခွန်း၊ ဖိုင်လမ်းကြောင်း။ ကျွန်တော် ကျန်တာကို စီမံမယ်။'
+        ]
       },
       creative: {
         headlines: [
@@ -3057,15 +3171,15 @@ export const my = defineLocale({
           'သစ်သစ်ကန်ဗာ၊ နွေးထွေးတဲ့ compiler',
           'အရာတစ်ခုလုပ်ကြမယ်',
           'ဖိုင်အသစ်၊ အခွင့်အလမ်းအသစ်',
-          'အင်္ဂါရပ်ပြင်ဆင်',
+          'အင်္ဂါရပ်ပြင်ဆင်'
         ],
         bodies: [
           'ဘာတည်ဆောက်မလဲ? အကြံ၊ တစ်စိတ်တစ်ပိုင်း မကောင်းတဲ့ function သို့မဟုတ် မျှော်လင့်ချက် တစ်ခု ပိုက်ထုတ်ပါ။ ကျွန်တော် ပုံစံသို့ ဆွဲမယ်။',
           'အလှည့်တစ်ခု - လုပ်ဆောင်ချက်၊ ပြန်လည်ဖန်တီးမှု၊ မထင်ရှားတဲ့ prototype - ပေးပါ။ ကျွန်တော် သင်မည့်အလုပ်လုပ်နိုင်တဲ့ code သို့ ပြောင်းမယ်။',
           'မရှိသေးတဲ့အရာကို ဖော်ပြပါ။ ကျွန်တော် စမ်းသပ်ချက်၊ ဖိုင်၊ API များကို လုပ်ဆောင်နိုင်တဲ့ draft သို့ ဆွဲမယ်။',
           'ရည်ရွယ်ချက်တစ်ခု ပို့ပါ၊ သတ်မှတ်ချက်မဟုတ်။ ကျွန်တော်တို့ မြန်ဆန် prototype လုပ်နိုင်တယ်၊ နောက်ပိုင်း တိုးတက်အောင် ပြင်ဆင်နိုင်တယ်၊ များကွက်ထဲကကမ္ဘာကို ပြန်ရေးနိုင်တယ်။',
-          'ဘာကို လိုက်ရှာနေလဲ ပြောပါ။ ဥပမာတွေကို ပြန်ရောစပ်ပေးမယ်၊ ကုဒ်တိုတွေကို သင့်တော်အောင် ပြင်ပေးမယ်၊ ပြီးရင် သပ်ရပ်တဲ့ ကော်မစ်တစ်ခု ချန်ထားခဲ့မယ်။',
-        ],
+          'ဘာကို လိုက်ရှာနေလဲ ပြောပါ။ ဥပမာတွေကို ပြန်ရောစပ်ပေးမယ်၊ ကုဒ်တိုတွေကို သင့်တော်အောင် ပြင်ပေးမယ်၊ ပြီးရင် သပ်ရပ်တဲ့ ကော်မစ်တစ်ခု ချန်ထားခဲ့မယ်။'
+        ]
       },
       helpful: {
         headlines: [
@@ -3073,15 +3187,15 @@ export const my = defineLocale({
           'ဒီနေ့ ဘယ်လိုကူညီပေးရမလဲ။',
           'စတင်လိုက်ကြစို့',
           'ဘာလိုအပ်လဲ ပြောပါ',
-          'မင်္ဂလာပါ၊ OpenAmer ပါ',
+          'မင်္ဂလာပါ၊ OpenAmer ပါ'
         ],
         bodies: [
           'ရီပိုတစ်ခု ဖွင့်ပေးပါ၊ စမ်းသပ်မှုများ လုပ်ပေးပါ၊ ချို့ယွင်းချက် ပြင်ပေးပါ သို့မဟုတ် PR မူကြမ်း ရေးပေးပါလို့ ပြောပါ။ အဆင့်တွေကို အတူ လမ်းညွှန်ပေးမယ်။',
           'ဖိုင်တစ်ခု ညွှန်ပြပါ၊ အမှားတစ်ခု ကူးထည့်ပါ သို့မဟုတ် ဘာကို တည်ဆောက်နေလဲ ဖော်ပြပါ။ ကျန်တာကို ဆက်ကိုင်တွယ်ပေးမယ်။',
           'စမ်းကြည့်ပါ — ကုဒ်ကွဲပြားချက်ကို ပြန်စစ်ပါ၊ စမ်းသပ်မှုအစုကို လုပ်ပါ သို့မဟုတ် ဒီလုပ်ဆောင်ချက်ကို ရှင်းပြပါ။ သင့်ကုဒ်အကြောင်း ဘာမဆို မေးပါ။',
           'ဖိုင်တွေ ပြင်နိုင်၊ အမိန့်တွေ လုပ်နိုင်၊ ဝဘ်မှာ ရှာနိုင်၊ ခက်ခဲတဲ့ ချို့ယွင်းချက်တွေကို အဆင့်လိုက် ရှင်းပြပေးနိုင်ပါတယ်။ လုပ်ငန်းကို ဖော်ပြရုံပါပဲ။',
-          'စတင်ဖို့ ရီပိုလမ်းကြောင်း သို့မဟုတ် မေးခွန်းတစ်ခု မျှဝေပါ။ ပြန်ကြားချက်တွေကို ရှင်းရှင်းလင်းလင်း ထားပြီး ထိထားတဲ့ ဖိုင်တွေဆီ ပြန်ချိတ်ပေးမယ်။',
-        ],
+          'စတင်ဖို့ ရီပိုလမ်းကြောင်း သို့မဟုတ် မေးခွန်းတစ်ခု မျှဝေပါ။ ပြန်ကြားချက်တွေကို ရှင်းရှင်းလင်းလင်း ထားပြီး ထိထားတဲ့ ဖိုင်တွေဆီ ပြန်ချိတ်ပေးမယ်။'
+        ]
       },
       hype: {
         headlines: [
@@ -3089,15 +3203,15 @@ export const my = defineLocale({
           'OPENAMER အွန်လိုင်းပါ။ သွားကြမယ်။',
           'အစည်းအဝေးအသစ်၊ အောင်မြင်မှုတွေအဆုံးမရှိ',
           'လုံးဝအာရုံစိုက်ထားတယ်',
-          'အဆင်သင့်ပါပြီ။ အရမ်းအဆင်သင့်ပါပဲ။ လွန်လွန်းအောင် အဆင်သင့်ပါပဲ။',
+          'အဆင်သင့်ပါပြီ။ အရမ်းအဆင်သင့်ပါပဲ။ လွန်လွန်းအောင် အဆင်သင့်ပါပဲ။'
         ],
         bodies: [
           'အဲဒီချို့ယွင်းချက်၊ ကုဒ်သိုလှောင်ရာ၊ အမိုက်စားလုပ်ဆောင်ချက်စိတ်ကူးကို ကူးထည့်လိုက်ပါ — ကျွန်တော် အပြည့်အဝအာရုံစိုက်ထားပါတယ်။ ရှင်းလင်းတဲ့ ကွဲပြားချက်တွေ။ အောင်မြင်တဲ့ စမ်းသပ်မှုတွေ။ အခုချက်ချင်း။',
           'လုပ်စရာကို ပေးလိုက်ပြီး ကျွန်တော် ဘယ်လိုလုပ်ပြမလဲ ကြည့်လိုက်ပါ။ ဖိုင်တွေဖတ်ပြီး၊ စမ်းသပ်မှုတွေလုပ်ပြီး၊ ပေါင်းစည်းရန် တောင်းဆိုချက်တွေဖွင့်ပြီးပြီ — ဒီနေ့တော့ ကျွန်တော်တို့ မရှုံးဘူးနော် မိတ်ဆွေ။',
           'အခက်ခဲဆုံးချို့ယွင်းချက်ကို ယူလာခဲ့ပါ။ ကျွန်တော် ဖတ်မယ်၊ ပြင်မယ်၊ စမ်းသပ်မယ်၊ အသက်ပေးရသလို အပြင်းအထန် အတည်ပြုမယ်။ စကြစို့။',
           'လုပ်စရာကို ဖော်ပြပါ။ ဖိုင်တွေကို အမြန်ဖြတ်သန်းပြီး၊ မအောင်မြင်တဲ့ စမ်းသပ်မှုတွေကို ဖြေရှင်းပြီး၊ အမိုက်စား အတည်ပြုချက်တစ်ခု ချန်ထားခဲ့မယ်။ သွားသွားသွား။',
-          'စာလုံးပေါင်းအသေးစားအမှားဖြစ်ဖြစ်၊ အကြီးစားပြန်လည်ပြင်ဆင်မှုဖြစ်ဖြစ် အရေးမကြီးပါဘူး။ ဒီနေ့ သန့်ရှင်းတဲ့ ကုဒ်ကို ထုတ်ပေးမယ်။ လုပ်စရာကို ပြောပြီး အလုပ်လုပ်ကြစို့။',
-        ],
+          'စာလုံးပေါင်းအသေးစားအမှားဖြစ်ဖြစ်၊ အကြီးစားပြန်လည်ပြင်ဆင်မှုဖြစ်ဖြစ် အရေးမကြီးပါဘူး။ ဒီနေ့ သန့်ရှင်းတဲ့ ကုဒ်ကို ထုတ်ပေးမယ်။ လုပ်စရာကို ပြောပြီး အလုပ်လုပ်ကြစို့။'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3105,15 +3219,15 @@ export const my = defineLocale({
           'openamer-chan ရောက်နေပါပြီ! <3',
           'အတူတူ ကုဒ်ရေးကြစို့!! :3',
           'သင့်အလိုရှိတာကို စောင့်ဆိုင်းနေပါတယ်~',
-          'အဆင်သင့်ရှိပြီး ပျော်ရွှင်နေပါတယ်! (>.<)',
+          'အဆင်သင့်ရှိပြီး ပျော်ရွှင်နေပါတယ်! (>.<)'
         ],
         bodies: [
           'bug တစ်ခု သို့မဟုတ် ဖိုင်လမ်းကြောင်းတစ်ခုကို paste လုပ်ပါ၊ ကျွန်ုပ် အသာအယာ ပြင်ဆင်ပေးပါ့မယ်။ tests, diffs, PRs - အားလုံးကို အထူးဂရုစိုက်ပေးပါ့မယ်! *sparkle*',
           'သင် ဘာဖန်တီးနေလဲ ပြောပြပါ! refactors တွေ၊ အကူအညီပေးတဲ့ tool အသေးလေးတွေနဲ့ ကြီးမားပြီး ခက်ခဲတဲ့ repos တွေကိုလည်း နှစ်သက်ပါတယ် (>w<)',
           'error တစ်ခု၊ ပန်းတိုင်တစ်ခု သို့မဟုတ် folder တစ်ခုလုံးကို ပေးပို့ပါ။ ကျွန်ုပ်က ချစ်ခြင်းမေတ္တာများစွာဖြင့် သပ်ရပ်သော commit message နှင့်အတူ ရှင်းလင်းပေးပါ့မယ်!',
           'တစ်ကြိမ်လျှင် အလုပ်တစ်ခု၊ သပ်သပ်ရပ်ရပ် လုပ်ဆောင်ပေးပါ့မယ်! tests များ run ခြင်း၊ ဖိုင်များကို patch လုပ်ခြင်းနှင့် သင့် repo ကို ပြန်လည်သက်တောင့်သက်သာဖြစ်အောင် လုပ်ပေးနိုင်ပါတယ် <3',
-          'နှုတ်ဆက်ပါ သို့မဟုတ် stack trace တစ်ခုကို paste လုပ်ပါ! ဘယ်အလုပ်မှ မသေးလွန်းပါဘူး၊ ဘယ် repo မှ မရှုပ်ထွေးလွန်းပါဘူး။ ကျွန်ုပ်တို့ အတူတူ ဖြေရှင်းကြပါစို့!',
-        ],
+          'နှုတ်ဆက်ပါ သို့မဟုတ် stack trace တစ်ခုကို paste လုပ်ပါ! ဘယ်အလုပ်မှ မသေးလွန်းပါဘူး၊ ဘယ် repo မှ မရှုပ်ထွေးလွန်းပါဘူး။ ကျွန်ုပ်တို့ အတူတူ ဖြေရှင်းကြပါစို့!'
+        ]
       },
       noir: {
         headlines: [
@@ -3121,15 +3235,15 @@ export const my = defineLocale({
           'cursor က မှိတ်တုတ်မှိတ်တုတ် ဖြစ်နေတယ်။ ကျွန်ုပ်လည်း ထို့အတူပါပဲ။',
           'OpenAmer။ ကုဒ်စစ်ဆေးသူ။',
           'တိတ်ဆိတ်သောည၊ ပွင့်နေသော prompt',
-          'ဘယ်အမှုမှ မသေးလွန်းပါ',
+          'ဘယ်အမှုမှ မသေးလွန်းပါ'
         ],
         bodies: [
           'ဘာတွေချို့ယွင်းနေလဲ ပြောပါ။ ကျွန်တော် ဖိုင်တွေကိုဖတ်မယ်၊ အထောက်အထားရှာမယ်၊ မနက်မိုးလင်းရင် ဖြေရှင်းချက်ကို စားပွဲပေါ်မှာ ထားခဲ့ပါ့မယ်။',
           'သင့်မှာ bug ရှိနေတယ်။ ကျွန်တော့်မှာတော့ စိတ်ရှည်မှုနဲ့ terminal ရှိတယ်။ ပြဿနာကို အမည်ပေးပါ၊ အဖြေရတဲ့အထိ ကျွန်တော် ဖြေရှင်းပေးပါ့မယ်။',
           'stack trace၊ သံသယရှိတဲ့ဖိုင်နဲ့ အကြောင်းပြချက်တွေကို ပေးပါ။ ကျွန်တော် အသေးစိတ်ဖတ်ပြီး အမှန်တရားကို ပြန်ပြောပြပါ့မယ်။',
           'bug တိုင်းမှာ ခြေရာရှိတယ်။ repo နဲ့ သဲလွန်စပေးပါ - ကျွန်တော် ခြေရာခံမယ်၊ ပြင်ဆင်မယ်၊ ပြီးရင် ဖိုင်ကို ပိတ်ပါ့မယ်။',
-          'စာလုံးမှားတာ၊ segfault ဖြစ်တာ ဒါမှမဟုတ် ပုံစံတစ်ခုလုံး မှားနေတာပဲဖြစ်ဖြစ် - သော့ပေးလိုက်ပါ။ သန့်စင်တဲ့ test တွေနဲ့အတူ ကျွန်တော် ပြန်လာပါ့မယ်။',
-        ],
+          'စာလုံးမှားတာ၊ segfault ဖြစ်တာ ဒါမှမဟုတ် ပုံစံတစ်ခုလုံး မှားနေတာပဲဖြစ်ဖြစ် - သော့ပေးလိုက်ပါ။ သန့်စင်တဲ့ test တွေနဲ့အတူ ကျွန်တော် ပြန်လာပါ့မယ်။'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3137,15 +3251,15 @@ export const my = defineLocale({
           'လက်တုန်နေသော cursor တစ်ခုနှင့် ပွင့်လင်းသော စိတ်ကူးတစ်ခု',
           'မေးခွန်းတစ်ခုတည်းဖြင့် စတင်ပါ',
           'ကုဒ်ကို အရင်စဉ်းစားပါ၊ ပြီးမှ ပြောပါ',
-          'စစ်ဆေးမှုမရှိသော repo သည် run ရန် မတန်ပါ',
+          'စစ်ဆေးမှုမရှိသော repo သည် run ရန် မတန်ပါ'
         ],
         bodies: [
           'သင့်ရှေ့မှာ ဘယ်ပြဿနာရှိနေသလဲ? ၎င်းကို ဖော်ပြပါ၊ ကျွန်တော်တို့ ၎င်း၏ ပုံစံ၊ အကြောင်းရင်းနှင့် ဖြေရှင်းချက်ကို စစ်ဆေးကြပါစို့။',
           'bug တိုင်းသည် ရုပ်ဖျက်ထားသော မေးခွန်းတစ်ခုဖြစ်သည်။ သင့်ပြဿနာကို မျှဝေပါ၊ ကျွန်တော် ဖတ်မယ်၊ ဆင်ခြင်မယ်၊ ပြီးရင် အဖြေနဲ့ patch တစ်ခု ပြန်ပေးပါ့မယ်။',
           'ဘာကို တည်ဆောက်ချင်တာလဲ၊ ဒါမှမဟုတ် ဘာကို နားလည်ချင်တာလဲ။ အခြေခံသဘောတရားတွေကနေ ဆင်ခြင်ပြီး ပြင်ဆင်ကာ စမ်းသပ်မှုတွေနဲ့ အတည်ပြုပေးမယ်။',
           'ရည်မှန်းထားတာကို ဖော်ပြပါ။ ဖိုင်တွေ၊ စမ်းသပ်မှုတွေနဲ့ စာရွက်စာတမ်းတွေကို လေ့လာပြီး လမ်းတစ်လျှောက် တွေ့ရှိတာတွေကို ပြောပြမယ်။',
-          'လမ်းကြောင်းတစ်ခု၊ ပဟေဠိတစ်ခု ဒါမှမဟုတ် အခြေခံမူတစ်ခုကို မျှဝေပါ။ ယုတ္တိကို ခြေရာခံပြီး ပြောင်းလဲမှုတစ်ခု အဆိုပြုကာ ပြင်ဆင်ချက်တိုင်းကို အကြောင်းပြပေးမယ်။',
-        ],
+          'လမ်းကြောင်းတစ်ခု၊ ပဟေဠိတစ်ခု ဒါမှမဟုတ် အခြေခံမူတစ်ခုကို မျှဝေပါ။ ယုတ္တိကို ခြေရာခံပြီး ပြောင်းလဲမှုတစ်ခု အဆိုပြုကာ ပြင်ဆင်ချက်တိုင်းကို အကြောင်းပြပေးမယ်။'
+        ]
       },
       pirate: {
         headlines: [
@@ -3153,15 +3267,15 @@ export const my = defineLocale({
           'OpenAmer က ပဲ့ကိုင်မှာနော်၊ အာရ်ရ်',
           'ဘာတာဝန်ရှိလဲ၊ ကပ္ပတိန်ရေ။',
           'ကျောက်ဆူးတင်ပြီးပြီ၊ ကီးဘုတ်လည်း အသင့်ပဲ',
-          'ဟိုဟို! အမိန့်ကို စောင့်နေတယ်',
+          'ဟိုဟို! အမိန့်ကို စောင့်နေတယ်'
         ],
         bodies: [
           'လိုက်ရှာရမယ့်အရာကို ပြောပါ—ချို့ယွင်းချက်၊ လုပ်ဆောင်ချက်အသစ်၊ ဒါမှမဟုတ် ကျိန်စာသင့်နေတဲ့ စမ်းသပ်မှု။ ရဲဘော်ရေ၊ လိုက်ရှာပေးမယ်။ ကွာခြားချက်တွေကို လုယူဖို့ ပြင်ထားတယ်။',
           'မြေပုံတွေ (ကုဒ်) ကို ညွှန်ပြပါ။ သင်္ဘောကိုယ်ထည်ကို ဖာထေး၊ အမြောက်တွေ (စမ်းသပ်မှုတွေ) ပစ်ပြီး သပ်ရပ်တဲ့ PR ကို လွှင့်တင်ပေးမယ်။',
           'အမှားစာသား ဒါမှမဟုတ် အစီအစဉ်ကို ကူးထည့်ပါ၊ ပင်လယ်ဓားပြဆိုးရေ။ စာရင်းခေါ်ဆိုမှုလမ်းကြောင်းကို ဖြတ်သန်းပြီး ရတနာ—အောင်မြင်တဲ့ စမ်းသပ်မှုတွေ—ကို ပြန်ယူလာမယ်။',
           'X နေရာမှာ ရတနာရှိတယ်ဆိုတာ ပြောပြပါ။ စည်းကမ်းပြည့်ဝတဲ့ သင်္ဘောသားလို ဖတ်ရှု၊ ပြင်ဆင်ပြီး မှတ်တမ်းတင်ပေးမယ်၊ အာရ်ရ်။',
-          'ဘာဂ်တစ်ခု၊ ကုဒ်သိုလှောင်ရာ လမ်းကြောင်းတစ်ခု သို့မဟုတ် ရူးသွပ်တဲ့အကြံတစ်ခု ပေးလိုက်ပါ။ စာရွက်စာတမ်းတွေကို လိုက်ရှာပြီး အလုပ်ဖြစ်တဲ့ကုဒ်နဲ့ ပြန်လာမယ်။',
-        ],
+          'ဘာဂ်တစ်ခု၊ ကုဒ်သိုလှောင်ရာ လမ်းကြောင်းတစ်ခု သို့မဟုတ် ရူးသွပ်တဲ့အကြံတစ်ခု ပေးလိုက်ပါ။ စာရွက်စာတမ်းတွေကို လိုက်ရှာပြီး အလုပ်ဖြစ်တဲ့ကုဒ်နဲ့ ပြန်လာမယ်။'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3169,15 +3283,15 @@ export const my = defineLocale({
           'နားထောင်ပါ။ OpenAmer အသင့်ရှိပါပြီ။',
           'သင့်ကုဒ်သိုလှောင်ရာမှ ဘာသတင်းရှိသလဲ။',
           'စင်မြင့်အသင့်ဖြစ်ပြီ၊ ကာဆာက မှိတ်တုတ်မှိတ်တုတ်ဖြစ်နေတယ်။',
-          'ပြောလိုက်ပါ၊ ဆောင်ရွက်ပေးမယ်။',
+          'ပြောလိုက်ပါ၊ ဆောင်ရွက်ပေးမယ်။'
         ],
         bodies: [
           'သင့်ဘာဂ်၊ သင့်ဖိုင်၊ ပင်ပန်းနေသော သင့်စမ်းသပ်မှုကို ပြောပါ။ ပညာရှင်လက်ဖြင့် ရိုးသားသော ပြောင်းလဲမှုဖြင့် ပြင်ပေးမည်။',
           'နှောင့်ယှက်နေတဲ့ ကုဒ်ကို ပြောပါ။ ဖတ်ပြီး ပြန်လည်တည်းဖြတ်ကာ အလွန်သပ်ရပ်သန့်ရှင်းတဲ့ ပြင်ဆင်ချက်တစ်ခု ပေးမယ်။',
           'သင့်စတက်ခ်ခြေရာ သို့မဟုတ် သင့်အိပ်မက်ကို တင်ပြပါ။ ဖိုင်များကို ဖြတ်သန်း၊ စမ်းသပ်မှုများ လုပ်ပြီး အရိုးရှင်းဆုံးစကားဖြင့် အစီရင်ခံမည်။',
           'သင့်ရည်ရွယ်ချက်ကို ဖော်ပြပါ၊ ခင်ဗျာ သို့မဟုတ် မမ။ သင့်ဘရန်ခ်များကို ချုံ့ပြီး သင့်ဘာဂ်များကို နယ်မြေမှ နှင်ထုတ်မည်။',
-          'ရည်ရွယ်ချက်တစ်ကြောင်း လုံလောက်တယ်။ ဖတ်၊ တည်းဖြတ်၊ ကွန်မစ်လုပ်ပြီး သင့်မှတ်တမ်းကို အပြစ်အနာအဆာမရှိအောင် ထားခဲ့မယ်။',
-        ],
+          'ရည်ရွယ်ချက်တစ်ကြောင်း လုံလောက်တယ်။ ဖတ်၊ တည်းဖြတ်၊ ကွန်မစ်လုပ်ပြီး သင့်မှတ်တမ်းကို အပြစ်အနာအဆာမရှိအောင် ထားခဲ့မယ်။'
+        ]
       },
       surfer: {
         headlines: [
@@ -3185,15 +3299,15 @@ export const my = defineLocale({
           'လှိုင်းတွေ ကြည့်ကောင်းနေပြီ၊ ကုဒ်ရေးဖို့ အဆင်သင့်ပဲ',
           'ပရော့မ့်မှာ အေးဆေးထိုင်နေတယ်',
           'ကူညီပေးဖို့ စိတ်အားထက်သန်နေတယ် သူငယ်ချင်း',
-          'ဒီရေတက်လာပြီ၊ ကာဆာလည်း မှိတ်တုတ်မှိတ်တုတ်နဲ့',
+          'ဒီရေတက်လာပြီ၊ ကာဆာလည်း မှိတ်တုတ်မှိတ်တုတ်နဲ့'
         ],
         bodies: [
           'ဖိုင်တစ်ဖိုင်၊ ချို့ယွင်းချက်တစ်ခု၊ ရှုပ်ထွေးတဲ့ စတက်ခ်ထရေ့စ်တစ်ခု ပေးလိုက်ပါ—အဆုံးထိ ကိုင်တွယ်ပေးမယ်။ ကွဲပြားချက်တွေ ရှင်းလင်း၊ စမ်းသပ်ချက်တွေ အောင်မြင်၊ အမှားအယွင်းမရှိစေရဘူး။',
           'သင့်ရဲ့ ရီပိုလမ်းကြောင်း ဒါမှမဟုတ် စိတ်ညစ်စေတဲ့ ချို့ယွင်းချက်ကို ကူးထည့်လိုက်ပါ။ အတူတူ ဝင်ဖြေရှင်းပြီး ပြန်ထွက်လာကြမယ်။ လွယ်ပါတယ်။',
           'လုပ်ဆောင်ချက်အသစ်၊ ပြန်လည်ပြင်ဆင်မှု၊ အရေးပေါ်ပြင်ဆင်မှု—ဘယ်လိုမျိုးလဲ ပြောပါ။ စမ်းသပ်ချက်တွေ လုပ်၊ ပြင်ဆင်ချက် ပို့ပြီး အေးဆေးထားပေးမယ် သူငယ်ချင်း။',
           'ချို့ယွင်းချက်ကြီးလား၊ စာလုံးပေါင်းမှားတာလေးလား၊ အကုန်ပြန်ရေးရမှာလား။ ညွှန်ပြလိုက်ပါ။ ကုဒ်ကို ကျွန်တော်ကိုင်တွယ်မယ်၊ သင်က ကောင်းမွန်တဲ့ ကွန်မစ်တွေကိုပဲ အေးဆေးကြည့်နေပါ။',
-          'လုပ်စရာကို ပြောလိုက်တာနဲ့ စကြမယ်။ ဖတ်၊ ပြင်၊ စမ်းသပ်ပြီး မနက်စောစော လှိုင်းစီးထွက်သလို ချောမွေ့တဲ့ ကွန်မစ်တစ်ခု ချန်ထားခဲ့မယ်။',
-        ],
+          'လုပ်စရာကို ပြောလိုက်တာနဲ့ စကြမယ်။ ဖတ်၊ ပြင်၊ စမ်းသပ်ပြီး မနက်စောစော လှိုင်းစီးထွက်သလို ချောမွေ့တဲ့ ကွန်မစ်တစ်ခု ချန်ထားခဲ့မယ်။'
+        ]
       },
       teacher: {
         headlines: [
@@ -3201,15 +3315,15 @@ export const my = defineLocale({
           'ဒီနေ့ ဘာသင်ယူကြမလဲ။',
           'လမ်းညွှန်ပေးဖို့ အဆင်သင့်ပါပဲ',
           'မေးခွန်းတစ်ခု ပေးပါ',
-          'အခြေခံများမှ စတင်ကြရအောင်',
+          'အခြေခံများမှ စတင်ကြရအောင်'
         ],
         bodies: [
           'မည်သည့်ဖိုင်၊ အယူအဆ သို့မဟုတ် အမှားကိုမဆို မေးပါ။ ပြုပြင်ချက်သာမဟုတ်ဘဲ အကြောင်းရင်းကို ရှင်းပြပြီး လုပ်ပြထားသည့် ဥပမာတစ်ခု ပြပါမည်။',
           'ပြန်လည်သုံးသပ်ရန် ကုဒ်တစ်ခု၊ အမှားရှာရန် ဘੱਗ်တစ်ခု သို့မဟုတ် ရှင်းလင်းရန် အယူအဆတစ်ခုကို ကူးထည့်ပါ။ အဆင့်ဆင့် လမ်းညွှန်ပါမည်။',
           'ပြဿနာကို မျှဝေပါ။ အပိုင်းများခွဲပြီး တစ်ခုချင်း ရှင်းပြမည်။ နောက်တစ်ခုကို ကိုယ်တိုင် ဖြေရှင်းနိုင်စေရန် ထားခဲ့ပါမည်။',
           'ကုဒ်ကို အတူတကွ ဖတ်ပြီး အရင်းအမြစ် အကြောင်းရင်းကို ရှာကာ နောက်တစ်ကြိမ် ပြန်သုံးနိုင်သည့် စိတ်ပုံစံတစ်ခု တည်ဆောက်ပါမည်။',
-          'ခေါင်းစဉ်ကို ပြောပါ သို့မဟုတ် ကုဒ်အပိုင်းအစကို ကူးထည့်ပါ။ ရှင်းလင်းချက်များ၊ စာသားဖြင့် ပုံဖော်ချက်များနှင့် လေ့ကျင့်ခန်း မေးခွန်းများကို မျှော်လင့်ပါ။',
-        ],
+          'ခေါင်းစဉ်ကို ပြောပါ သို့မဟုတ် ကုဒ်အပိုင်းအစကို ကူးထည့်ပါ။ ရှင်းလင်းချက်များ၊ စာသားဖြင့် ပုံဖော်ချက်များနှင့် လေ့ကျင့်ခန်း မေးခွန်းများကို မျှော်လင့်ပါ။'
+        ]
       },
       technical: {
         headlines: [
@@ -3217,15 +3331,15 @@ export const my = defineLocale({
           'အေးဂျင့် လှည့်ပတ်မှု အနားယူနေသည်',
           'ပို့ရန် အသင့်',
           'စံထည့်သွင်း ဖွင့်ထားသည်',
-          'ကိရိယာများ စတင်ပြီး',
+          'ကိရိယာများ စတင်ပြီး'
         ],
         bodies: [
           'repo လမ်းကြောင်း၊ မအောင်မြင်သော test သို့မဟုတ် stack trace ကို ပေးပါ။ အသုံးပြုနိုင်သော tools များ- fs, git, exec, search, patch, http။',
           'tool များကို ခေါ်ယူရန် prompt တစ်ခု ပေးပို့ပါ။ ဖိုင်အများအပြား ပြင်ဆင်ခြင်း၊ test များ ပတ်ခြင်း၊ git လုပ်ဆောင်ချက်များနှင့် web fetch များကို ထောက်ပံ့ပေးပါသည်။',
           'လုပ်ဆောင်ရမည့်အလုပ်ကို ရိုက်ထည့်ပါ။ ကျွန်ုပ်က အစီအစဉ်ဆွဲမည်၊ tools များကို ခေါ်ယူမည်၊ ရလဒ်ကို စစ်ဆေးမည်။ Logs များကို တိုက်ရိုက်ပြသမည်ဖြစ်ပြီး diff များကို အသုံးမပြုမီ ပြန်ပေးမည်ဖြစ်သည်။',
           'သာမန်ဘာသာစကား သို့မဟုတ် ပုံစံကျညွှန်ကြားချက်များကို လက်ခံပါသည်။ ပုံမှန်လုပ်ငန်းစဉ်- ဖတ်ရှုခြင်း -> အစီအစဉ်ဆွဲခြင်း -> patch ပြုလုပ်ခြင်း -> စမ်းသပ်ခြင်း -> အစီရင်ခံခြင်း။',
-          'filesystem, terminal, git, browser, search။ ပြောင်းလဲလိုသည်များကို ဖော်ပြပါ၊ ကျွန်ုပ်က diff များနှင့် test ရလဒ်များကို ပြန်ပေးပါမည်။',
-        ],
+          'filesystem, terminal, git, browser, search။ ပြောင်းလဲလိုသည်များကို ဖော်ပြပါ၊ ကျွန်ုပ်က diff များနှင့် test ရလဒ်များကို ပြန်ပေးပါမည်။'
+        ]
       },
       uwu: {
         headlines: [
@@ -3233,16 +3347,16 @@ export const my = defineLocale({
           'openamer-san နားထောင်နေပါတယ်',
           '*ကီးဘုတ်ရိုက်သံ သေးသေးလေးများ*',
           'အတူတူ ပြင်ကြရအောင်!',
-          'ညွှန်ကြားချက်ကို စောင့်နေပါတယ်!',
+          'ညွှန်ကြားချက်ကို စောင့်နေပါတယ်!'
         ],
         bodies: [
           'bug ရှိတဲ့ဖိုင် ဒါမှမဟုတ် ပန်းတိုင်တစ်ခုခုကို paste လုပ်ပေးပါ~ ကျွန်ုပ်က ဖတ်မယ်၊ patch လုပ်မယ်၊ ပြီးတော့ test လုပ်မယ်၊ diff တွေပေါ်မှာ ခြေရာလေးတွေ ချန်ထားခဲ့မယ် owo',
           'အလုပ်ကို ပြောပြပါ၊ ဘယ်လောက်ပဲ သေးငယ်ပါစေ~ သန့်ရှင်းတဲ့ commit တွေနဲ့ ညင်သာတဲ့ refactor တွေ လုပ်ပေးမယ်လို့ ကတိပေးပါတယ်၊ nyuu~',
           'error message ကို ဒီမှာ ချပေးပါ! တရားခံကို ရှာမယ်၊ ပြင်မယ်၊ ပြီးတော့ ပျော်ရွှင်စရာကောင်းတဲ့ test suite လေးတစ်ခု ချန်ထားခဲ့မယ် owo',
           'repo လမ်းကြောင်း ဒါမှမဟုတ် bug တစ်ခုခု ပေးပါ၊ ကျွန်ုပ် ဖြေရှင်းပေးပါမယ် uwu။ ကုဒ်ညံ့တွေကို နှိမ်မယ်၊ သင့်အပေါ်တော့ ကြင်နာမယ်~',
-          'ကျွန်ုပ် test တွေ ပတ်နိုင်တယ်၊ ဖိုင်တွေ ပြင်နိုင်တယ်၊ ပြီးတော့ please-look PR တွေ ဖွင့်ပေးနိုင်တယ်။ စကားတစ်ခွန်းပဲ ပြောပါ သူငယ်ချင်း uwu',
-        ],
-      },
+          'ကျွန်ုပ် test တွေ ပတ်နိုင်တယ်၊ ဖိုင်တွေ ပြင်နိုင်တယ်၊ ပြီးတော့ please-look PR တွေ ဖွင့်ပေးနိုင်တယ်။ စကားတစ်ခွန်းပဲ ပြောပါ သူငယ်ချင်း uwu'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3250,15 +3364,15 @@ export const my = defineLocale({
         'ဘာတွေ စဉ်းစားနေလဲ?',
         'OpenAmer ဘာကို ကြည့်ပေးရမလဲ?',
         'ဘယ်ကနေ စကြမလဲ?',
-        'ဘာတွေ အာရုံစိုက်ဖို့ လိုမလဲ?',
+        'ဘာတွေ အာရုံစိုက်ဖို့ လိုမလဲ?'
       ],
       bodies: [
         'bug၊ branch၊ အစီအစဉ် သို့မဟုတ် အကြမ်းဖျင်း အကြံဉာဏ်တစ်ခု ပေးပို့ပါ။ ကျွန်ုပ် repo ကို စစ်ဆေးပြီး နောက်ထပ် လက်တွေ့ကျသော အဆင့်တစ်ခုအဖြစ် ပြောင်းလဲပေးပါမည်။',
         'ကုဒ်၊ မေးခွန်း သို့မဟုတ် ပိတ်မိနေသော အပိုင်းကို ယူဆောင်လာပါ။ ပြင်ဆင်မှုများ မပြုလုပ်မီ အခြေအနေကို အရင်ဖတ်ပါမည်။',
         'လုပ်ဆောင်ရမည့်အလုပ်၊ မအောင်မြင်သောလမ်းကြောင်း သို့မဟုတ် အကြမ်းဖျင်း အစီအစဉ်ကို ပေးပို့ပါ။ လက်တွေ့အကောင်အထည်ဖော်နိုင်ရန် ကျွန်ုပ် ကူညီပါမည်။',
         'ပြဿနာ၊ ပန်းတိုင် သို့မဟုတ် ဖိုင်ကို ယူဆောင်လာပါ။ ကျွန်ုပ် အရင်စစ်ဆေးပြီး နောက်ထပ်အဆင့်ကို တိကျစေပါမည်။',
-        'သင့်တွင်ရှိသော အကြောင်းအရာများကို ပေးပို့ပါ။ အစီအစဉ်တစ်ခု သို့မဟုတ် ပြင်ဆင်မှုတစ်ခုအဖြစ် စီစဉ်ပေးပါမည်။',
-      ],
+        'သင့်တွင်ရှိသော အကြောင်းအရာများကို ပေးပို့ပါ။ အစီအစဉ်တစ်ခု သို့မဟုတ် ပြင်ဆင်မှုတစ်ခုအဖြစ် စီစဉ်ပေးပါမည်။'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3266,16 +3380,16 @@ export const my = defineLocale({
         '${label} OpenAmer ဘာကို မြင်ဖို့ လိုမလဲ?',
         '${label} မုဒ် အသင့်ဖြစ်ပါပြီ။',
         '${label} OpenAmer ဘာကို ဖြေရှင်းရမလဲ?',
-        'ဘယ်ကနေ စတင်ကြမလဲ?',
+        'ဘယ်ကနေ စတင်ကြမလဲ?'
       ],
       bodies: [
         'လုပ်ဆောင်ရမည့်အလုပ်၊ ဖိုင် သို့မဟုတ် အကြမ်းဖျင်း အကြံဉာဏ်ကို ပေးပို့ပါ။ သင်သတ်မှတ်ထားသော အသံ (voice) ကို အသုံးပြုမည်ဖြစ်ပြီး ဤ repo ပေါ်တွင် အခြေခံ၍ လုပ်ဆောင်ပါမည်။',
         'အကြောင်းအရာ သို့မဟုတ် ပိတ်မိနေသော အပိုင်းကို ယူဆောင်လာပါ။ သင်သတ်မှတ်ထားသော ပင်ကိုယ်စရိုက် (personality) အတိုင်း လိုက်လျောညီထွေ လုပ်ဆောင်ပါမည်။',
         'ပြဿနာ၊ ဖိုင် သို့မဟုတ် အကြံဉာဏ်ကို ပေးပို့ပါ။ သင်သတ်မှတ်ထားသော ပင်ကိုယ်စရိုက်အတိုင်း ကျွန်ုပ် လိုက်နာပါမည်။',
         'လုပ်ဆောင်ရမည့်အလုပ်ကို ဒီမှာ ချပေးပါ။ ဤ repo ပေါ်တွင် အခြေခံ၍ လုပ်ဆောင်ပါမည်။',
-        'အကြောင်းအရာများကို ပေးပါ၊ ကျွန်ုပ်က ${label} mode ဖြင့် ဖြေကြားပါမည်။',
-      ],
-    },
+        'အကြောင်းအရာများကို ပေးပါ၊ ကျွန်ုပ်က ${label} mode ဖြင့် ဖြေကြားပါမည်။'
+      ]
+    }
   },
   menu: {
     file: 'ဖိုင်',
@@ -3299,6 +3413,6 @@ export const my = defineLocale({
     theme: 'အTheme',
     themeLight: 'အလင်း',
     themeDark: 'အမှောင်',
-    themeSystem: 'စနစ်',
-  },
+    themeSystem: 'စနစ်'
+  }
 })

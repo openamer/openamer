@@ -13,25 +13,26 @@ export const io = defineLocale({
       sessions: 'Serchez arkivigita sesioni...',
       about: 'Pri OpenAmer Desktop',
       config: 'Sercha agordi...',
-      gateway: 'Gatevo konektado...',
+      gateway: 'Gatevo konektado...'
     },
     modeOptions: {
       light: {
         label: 'Klera',
-        description: 'Klera surfaci di skriptorio',
+        description: 'Klera surfaci di skriptorio'
       },
       dark: {
         label: 'Obscura',
-        description: 'Labor-spaco kun basa brilo',
+        description: 'Labor-spaco kun basa brilo'
       },
       system: {
         label: 'Sistemo',
-        description: 'Sequar aspekto di OS',
-      },
+        description: 'Sequar aspekto di OS'
+      }
     },
     appearance: {
       title: 'Aspekto',
-      intro: 'Ici esas preferi pri montro nur por skriptorio. Rejimo kontrolas brilo; temo kontrolas la paletro di acenti e la stilo di surfaco di babilo.',
+      intro:
+        'Ici esas preferi pri montro nur por skriptorio. Rejimo kontrolas brilo; temo kontrolas la paletro di acenti e la stilo di surfaco di babilo.',
       colorMode: 'Rejimo di kolori',
       colorModeDesc: 'Selektez fixa rejimo o lassez OpenAmer sequar vua parametro di sistemo.',
       toolViewTitle: 'Montro di voko di utensilo',
@@ -42,8 +43,10 @@ export const io = defineLocale({
       backdropTitle: 'Fono di babilo',
       backdropDesc: 'La pala imajo di statuo dop la konverso.',
       pet: {
-        intro: 'Adoptez animita petdex-maskoto; ol flotacas super la aplikajo e reaktas a to quo OpenAmer facas — kurante dum utensili exekutas, celebrante pri suceso, morosante pri erori.',
-        restartHint: 'Maskoti bezonas rapida rikomenco — la kuranta aplikajo startis ante ke ca funciono adjuntesis. Klozez e riapertez OpenAmer, pose retrovenez hike.',
+        intro:
+          'Adoptez animita petdex-maskoto; ol flotacas super la aplikajo e reaktas a to quo OpenAmer facas — kurante dum utensili exekutas, celebrante pri suceso, morosante pri erori.',
+        restartHint:
+          'Maskoti bezonas rapida rikomenco — la kuranta aplikajo startis ante ke ca funciono adjuntesis. Klozez e riapertez OpenAmer, pose retrovenez hike.',
         on: 'Aktiva',
         off: 'Neaktiva',
         scaleTitle: 'Grandeso',
@@ -76,11 +79,13 @@ export const io = defineLocale({
         renameFailed: slug => `Ne povis redenomi ${slug}`,
         exportFailed: slug => `Ne povis eksporti ${slug}`,
         turnOnFailed: 'Ne povis aktivigi la besteton.',
-        turnOffFailed: 'Ne povis deaktivigi la besteton.',
+        turnOffFailed: 'Ne povis deaktivigi la besteton.'
       },
-      uiScaleDesc: (percent: number) => `Skalas testo e kontroloye tra la tota apliko. Cmd/Ctrl kun +, - e 0 anke funkcias. Aktuala: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `Skalas testo e kontroloye tra la tota apliko. Cmd/Ctrl kun +, - e 0 anke funkcias. Aktuala: ${percent}%.`,
       embedsTitle: 'Inline Enmeti',
-      embedsDesc: 'Rica previsualizi carigas de triesma partio sitii (YouTube, X, …). Peta montras un placeholder til vu permesas chak un; Semper carigas li automatiche; Of gardas simpla ligiloj.',
+      embedsDesc:
+        'Rica previsualizi carigas de triesma partio sitii (YouTube, X, …). Peta montras un placeholder til vu permesas chak un; Semper carigas li automatiche; Of gardas simpla ligiloj.',
       embedsAsk: 'Peta',
       embedsAlways: 'Semper',
       embedsOff: 'Of',
@@ -93,14 +98,15 @@ export const io = defineLocale({
       themeDesc: 'Nur deskopa paleti. La elektita modo esas aplikata supre.',
       themeProfileNote: profile => `Konservita por la ${profile} profilo — chak profilo konservas sua propra temo.`,
       installTitle: 'Instalez de VS Kodo',
-      installDesc: 'Gluzez Merkateyo extenso ID (ek. dracula-theme.theme-dracula) por konvertar sua kolora temo en deskopa paleto.',
+      installDesc:
+        'Gluzez Merkateyo extenso ID (ek. dracula-theme.theme-dracula) por konvertar sua kolora temo en deskopa paleto.',
       installPlaceholder: 'publikisto.extenso',
       installButton: 'Instalez',
       installing: 'Instalanta…',
       installError: 'Ne povis instalar ta temo.',
       installed: name => `Instalita “${name}”.`,
       removeTheme: 'Foriguez temo',
-      importedBadge: 'Importita',
+      importedBadge: 'Importita'
     },
     gateway: {
       modeTitle: 'Modo di konekto',
@@ -110,7 +116,8 @@ export const io = defineLocale({
       inheritDesc: 'Forigez la substituco di ca profilo e uzez la defaulta konekto.',
       remoteTitle: 'Remota pordego',
       remoteDesc: 'Konektez ca laborotabla shelo a remota OpenAmer backend.',
-      remoteAuthHint: 'Gastigita pordegi uzas OAuth o uzanto-nomo e pasvorto; su-gastigita pordegi povas uzar sesion-tokeno.',
+      remoteAuthHint:
+        'Gastigita pordegi uzas OAuth o uzanto-nomo e pasvorto; su-gastigita pordegi povas uzar sesion-tokeno.',
       cloudDesc: 'Ensignez unfoye a OpenAmer Cloud e selektez de la agenti en vua konto — nula URL por pastear.',
       cloudSignIn: 'Ensignez a OpenAmer Cloud',
       cloudSignedIn: 'Ensignita a OpenAmer Cloud',
@@ -124,7 +131,7 @@ export const io = defineLocale({
       cloudNoAgents: {
         before: 'Nula agenti trovita en ica konto. Krear un en la',
         linkText: 'OpenAmer portalo',
-        after: ', lore rifreshigez.',
+        after: ', lore rifreshigez.'
       },
       cloudRefresh: 'Rifreshigar',
       cloudConnect: 'Konektar',
@@ -138,9 +145,11 @@ export const io = defineLocale({
       cloudConnectedPill: 'Konektita',
       cloudAgentProvisioning: 'Provizionante…',
       remoteUrlTitle: 'Distanta URL',
-      remoteUrlDesc: 'Baza URL por la dopala servilo di la distanta tablo. Prefiksi di voyo suportesas, exemple /openamer.',
+      remoteUrlDesc:
+        'Baza URL por la dopala servilo di la distanta tablo. Prefiksi di voyo suportesas, exemple /openamer.',
       probing: 'Kontrolante quale ica pordego autentikigas…',
-      probeError: 'Ne povis atingar ica pordego ankore. Kontrolez la URL — la autentikigo-metodo aparos kande ol respondos.',
+      probeError:
+        'Ne povis atingar ica pordego ankore. Kontrolez la URL — la autentikigo-metodo aparos kande ol respondos.',
       signedIn: 'Enirinta',
       signIn: 'Enirar',
       enterUrlFirst: 'Entrez un URL distanta primero.',
@@ -158,18 +167,21 @@ export const io = defineLocale({
       applyFailed: 'Ne povis aplikar pordego-parametri',
       saveFailed: 'Ne povis registragar pordego-parametri',
       sshTitle: 'Konektar per SSH',
-      sshDesc: 'OpenAmer lansesas sur la distanta hosto per SSH e tunelesas a ca apliko — nulo startenda o expozenda da vi. Postulas funcionanta klavo-bazita SSH-aceso a la hosto.',
+      sshDesc:
+        'OpenAmer lansesas sur la distanta hosto per SSH e tunelesas a ca apliko — nulo startenda o expozenda da vi. Postulas funcionanta klavo-bazita SSH-aceso a la hosto.',
       sshTrustHint: 'La unesma prizentita hosto-klavo esas fidita e fixigita; pose chanji faliar klozite.',
       sshHostTitle: 'Hosto',
       sshHostDesc: 'user@host, o aliaso Host de ~/.ssh/config.',
       sshHostPick: 'Selektez hosto…',
       signOut: 'Ekirar',
       authTitle: 'Autentikigo',
-      authSignedInPassword: 'Ca pordego uzas uzantonom e pasvorton. Vu esas enirinta; la sesiono rifreshigas su automatale.',
+      authSignedInPassword:
+        'Ca pordego uzas uzantonom e pasvorton. Vu esas enirinta; la sesiono rifreshigas su automatale.',
       authSignedInOauth: 'Ca pordego uzas OAuth. Vu esas enirinta; la sesiono rifreshigas su automatale.',
       authNeedsPassword: 'Ca pordego uzas uzantonom e pasvorton. Enirez por autorizar ca surtabla aplikacionon.',
       tokenTitle: 'Sesiono-tokeno',
-      tokenDesc: 'La dashboard sesiono-tokeno uzata por REST e WebSocket accesso. Lasez vakua por konservar la savita tokeno.',
+      tokenDesc:
+        'La dashboard sesiono-tokeno uzata por REST e WebSocket accesso. Lasez vakua por konservar la savita tokeno.',
       savedToken: 'savita',
       pasteSessionToken: 'Pastez sesiono-tokenon',
       testRemote: 'Testez remota',
@@ -201,20 +213,25 @@ export const io = defineLocale({
       sshButtonsHint: 'Konservar aplikas ye la sequanta lanso. Konektar rikonektas nun.',
       sshIncompleteHost: 'Enirez SSH-hosto ante konektar.',
       sshErrUnreachable: 'Ne povis atingar ta hosto per SSH. Kontrolez la hosto, porto, e vua reto.',
-      sshErrAuth: 'SSH-autentikigo faliis. Kargez vua klefo en ssh-agent (ssh-add) o agordez IdentityFile en ~/.ssh/config — OpenAmer exekutas ssh ne-interaktive.',
-      sshErrHostKey: 'La hosto-klefo CHANJIS depos vua lasta konekto. Verifikez ke to esas expektata, lore exekutez ssh-keygen -R <host> e rikonektez.',
+      sshErrAuth:
+        'SSH-autentikigo faliis. Kargez vua klefo en ssh-agent (ssh-add) o agordez IdentityFile en ~/.ssh/config — OpenAmer exekutas ssh ne-interaktive.',
+      sshErrHostKey:
+        'La hosto-klefo CHANJIS depos vua lasta konekto. Verifikez ke to esas expektata, lore exekutez ssh-keygen -R <host> e rikonektez.',
       loading: 'Ŝargar portilo-agordoj...',
       unavailableTitle: 'Portilo-agordoj ne havebla',
       unavailableDesc: 'La deskto IPC-pont ne espoz portilo-agordoj.',
       title: 'Portilo-konekto',
       envOverride: 'Medio-ignoro',
-      intro: 'OpenAmer Desktop komencas sian propran loka portilo per defalto. Uzu distanca portilo kiam vu volas ke cisa apliko kontrole jam-funkcanta OpenAmer backend sur altra masino o detra fidinda proxy. Elektu profilo sube por doni ol sian propran distanca hospito.',
+      intro:
+        'OpenAmer Desktop komencas sian propran loka portilo per defalto. Uzu distanca portilo kiam vu volas ke cisa apliko kontrole jam-funkcanta OpenAmer backend sur altra masino o detra fidinda proxy. Elektu profilo sube por doni ol sian propran distanca hospito.',
       appliesTo: 'Validas por',
       allProfiles: 'Omni profili',
       defaultConnection: 'Defaula konekto por omni profili ne havanta propran ignoro.',
-      profileConnection: profile => `Konekto uzata nur quan “${profile}” esas la aktiva profilo. Elektu Uzu defaula portilo por forigar ol ignoro.`,
+      profileConnection: profile =>
+        `Konekto uzata nur quan “${profile}” esas la aktiva profilo. Elektu Uzu defaula portilo por forigar ol ignoro.`,
       envOverrideTitle: 'Medio-variabli kontrolozas cisa deskto sesio.',
-      envOverrideDesc: 'Nuligu OPENAMER_DESKTOP_REMOTE_URL e OPENAMER_DESKTOP_REMOTE_TOKEN por uzi la konservita agordo sube.',
+      envOverrideDesc:
+        'Nuligu OPENAMER_DESKTOP_REMOTE_URL e OPENAMER_DESKTOP_REMOTE_TOKEN por uzi la konservita agordo sube.',
       cloudTitle: 'OpenAmer Nubo',
       cloudSignInTitle: 'OpenAmer Nubo',
       cloudOrgRole: role => `Rolo: ${role}`,
@@ -225,11 +242,13 @@ export const io = defineLocale({
       existingToken: value => `Ekzistanta tokeno ${value}`,
       connectedTo: (baseUrl, version) => `Konektita a ${baseUrl}${version ? ` · OpenAmer ${version}` : ''}`,
       sshReachable: (host, platform) => `Atingebla: ${host} (${platform}) — OpenAmer trovita`,
-      sshErrNotInstalled: 'OpenAmer ne estas instalita sur la distanca gazono. Instalu ol ta (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) o difinu la OpenAmer voyo.',
-      sshErrPlatform: 'Ne-subtenata distanca platformo. OpenAmer Deskopa SSH modo subtenas Linux, macOS, e Windows distancaj gazoni.',
+      sshErrNotInstalled:
+        'OpenAmer ne estas instalita sur la distanca gazono. Instalu ol ta (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) o difinu la OpenAmer voyo.',
+      sshErrPlatform:
+        'Ne-subtenata distanca platformo. OpenAmer Deskopa SSH modo subtenas Linux, macOS, e Windows distancaj gazoni.',
       sshErrTimeout: 'SSH konektado tempolimite. La gazono povas ne-atingebla esar o dormanta.',
       sshErrUpdateRequired: 'Actualizu OpenAmer sur la distanca gazono avan konektar per Deskopa SSH.',
-      sshErrUnknown: 'SSH konektado misis.',
+      sshErrUnknown: 'SSH konektado misis.'
     },
     model: {
       model: 'Modelo',
@@ -240,7 +259,8 @@ export const io = defineLocale({
       defaultsFailed: 'Faliis konservar predefiniti di modelo',
       auxiliaryTitle: 'Auxiliara modeli',
       resetAllToMain: 'Riestablisar omno a chefa',
-      auxiliaryDesc: 'Helpo-taski funcionas sur la chefa modelo predefinite. Asignez dedikata modelo a irga tasko por remplasar ol.',
+      auxiliaryDesc:
+        'Helpo-taski funcionas sur la chefa modelo predefinite. Asignez dedikata modelo a irga tasko por remplasar ol.',
       setToMain: 'Ajustar a chefa',
       change: 'Chanjar',
       autoUseMain: 'automatika · uzar chefa modelo',
@@ -251,45 +271,46 @@ export const io = defineLocale({
       tasks: {
         vision: {
           label: 'Vido',
-          hint: 'Imajo-analizo',
+          hint: 'Imajo-analizo'
         },
         web_extract: {
           label: 'Web-extraktado',
-          hint: 'Pagino-rezumo',
+          hint: 'Pagino-rezumo'
         },
         compression: {
           label: 'Kompreso',
-          hint: 'Kompaktigo di kontexto',
+          hint: 'Kompaktigo di kontexto'
         },
         skills_hub: {
           label: 'Centro di habilesi',
-          hint: 'Sercho di habilesi',
+          hint: 'Sercho di habilesi'
         },
         approval: {
           label: 'Aprobo',
-          hint: 'Inteligenta autoaprobo',
+          hint: 'Inteligenta autoaprobo'
         },
         mcp: {
           hint: 'Direktado di MCP-utensili',
-          label: 'MCP',
+          label: 'MCP'
         },
         title_generation: {
           label: 'Titul-generado',
-          hint: 'Tituli di sesioni',
+          hint: 'Tituli di sesioni'
         },
         curator: {
           label: 'Kuratoro',
-          hint: 'Revidado di habileso-uzo',
-        },
+          hint: 'Revidado di habileso-uzo'
+        }
       },
       loading: 'Charganta modelo konfiguraciono...',
       appliesDesc: 'Aplicesas a nova sessioni. Uzeza la modelo elektoro en la komponisto por cangebla la aktiva chato.',
-      provider: 'Provizisto',
+      provider: 'Provizisto'
     },
     providers: {
       connectAccount: 'Konektar konto',
       haveApiKey: 'Ka vu havas API-klavo vice?',
-      intro: 'Enirar kun abono — nula API-klavo por kopiar. OpenAmer lansas la retumila eniro por vu, exakte hike en la aplikajo.',
+      intro:
+        'Enirar kun abono — nula API-klavo por kopiar. OpenAmer lansas la retumila eniro por vu, exakte hike en la aplikajo.',
       connected: 'Konektita',
       collapse: 'Faldar',
       connectAnother: 'Konektar altra provizanto',
@@ -302,36 +323,41 @@ export const io = defineLocale({
       noKeysMatch: 'Nula provizanto konformas a vua sercho.',
       localEndpoint: {
         title: 'Lokala / personala finpunto',
-        description: 'Direktez OpenAmer a irga OpenAI-kompatibla finpunto (Zyphra, vLLM, llama.cpp, Ollama, e.c.).',
+        description: 'Direktez OpenAmer a irga OpenAI-kompatibla finpunto (Zyphra, vLLM, llama.cpp, Ollama, e.c.).'
       },
       loading: 'Kargante provizanti...',
       removeConfirm: provider => `Removizar ${provider}?`,
       removeExternalGeneric: provider => `${provider} estas administrita per sua propra CLI — removizu ol ta.`,
       removeKeyManaged: provider => `${provider} estas konfigurita ex API klevo. Removizu ol ex API Klevi.`,
-      removeTerminalConfirm: (provider, command) => `Deconektizar ${provider}? Ci ekzekutas "${command}" en la terminalo por nuligar la kredencialo.`,
+      removeTerminalConfirm: (provider, command) =>
+        `Deconektizar ${provider}? Ci ekzekutas "${command}" en la terminalo por nuligar la kredencialo.`,
       removeTerminalRunning: provider => `Ekzekutanta ${provider} deconexion en la terminalo…`,
       removedMessage: provider => `${provider} esis removita.`,
-      failedRemove: provider => `Ne povis removizar ${provider}`,
+      failedRemove: provider => `Ne povis removizar ${provider}`
     },
     sessions: {
       loading: 'Kargante arkivigita sesioni…',
       archivedTitle: 'Arkivigita sesioni',
-      archivedIntro: 'Arkivigita chati esas celita de la laterala panelo, ma retenas omna sua mesaji. Ctrl/⌘-click chato en la laterala panelo por arkivigar ol.',
+      archivedIntro:
+        'Arkivigita chati esas celita de la laterala panelo, ma retenas omna sua mesaji. Ctrl/⌘-click chato en la laterala panelo por arkivigar ol.',
       emptyArchivedTitle: 'Nulo arkivigita',
       emptyArchivedDesc: 'Arkivigez chato por celar ol hike.',
       unarchive: 'Desarkivigar',
       deletePermanently: 'Forigar permanente',
       restored: 'Restaurita',
       autoArchiveTitle: 'Auto-arkivigar neaktiva chati',
-      autoArchiveDesc: 'Automatale arkivigar chati quin vu ne tuchesis dum tempo. Pinglita chati nultempe arkivesas, e nulo forigesas — arkivigita chati simple movas ad hike.',
+      autoArchiveDesc:
+        'Automatale arkivigar chati quin vu ne tuchesis dum tempo. Pinglita chati nultempe arkivesas, e nulo forigesas — arkivigita chati simple movas ad hike.',
       autoArchiveDaysLabel: 'Arkivigar pos',
       autoArchiveDaysUnit: 'dii di neaktiveso',
       messages: count => `${count} ${count === 1 ? 'message' : 'messages'}`,
       deleteConfirm: title => `Permanente deletizar "${title}"? Ci ne povas esar anullita.`,
       autoArchiveFailed: 'Ne povis actualizar auto-arkivo',
       defaultDirTitle: 'Defaula projekto direktorio',
-      defaultDirDesc: 'Nova sessioni komencas en ci dosiero, malse vu elektas altra. Lasu ol ne-definita por uzeza vua hema direktorio.',
-      defaultDirUpdated: 'Defaula projekto direktorio actualizita — komencu nova chato (Ctrl/⌘+N) por ke ol preneze efecto',
+      defaultDirDesc:
+        'Nova sessioni komencas en ci dosiero, malse vu elektas altra. Lasu ol ne-definita por uzeza vua hema direktorio.',
+      defaultDirUpdated:
+        'Defaula projekto direktorio actualizita — komencu nova chato (Ctrl/⌘+N) por ke ol preneze efecto',
       defaultsTo: label => `Defaulas a ${label}.`,
       change: 'Changar',
       choose: 'Elektar',
@@ -341,10 +367,11 @@ export const io = defineLocale({
       unarchiveFailed: 'Dearkivigo misigis',
       deleteFailed: 'Deleto misigis',
       updateDirFailed: 'Ne povis actualizar predefinita dosiero',
-      clearDirFailed: 'Ne povis nuligar predefinita dosiero',
+      clearDirFailed: 'Ne povis nuligar predefinita dosiero'
     },
     toolsets: {
-      noProviderOptions: 'Ca utensilaro ne havas opcioni di provizanto — aktivigez ol e ol funcionos kun vua nuna konfiguro.',
+      noProviderOptions:
+        'Ca utensilaro ne havas opcioni di provizanto — aktivigez ol e ol funcionos kun vua nuna konfiguro.',
       noProviders: 'Nula provizanto disponeblas por ca utensilaro nun.',
       ready: 'Pronta',
       needsSignIn: 'Bezonas sinidentigo',
@@ -379,8 +406,10 @@ export const io = defineLocale({
       selectedMessage: provider => `${provider} nun esas aktiva.`,
       failedSelect: provider => `Malsukcesis elekti ${provider}`,
       failedLoad: 'Ila agordo malsukcesis carigar',
-      openamerAuthNeededMessage: provider => `${provider} esas conservita ma ne aktivigos til vu eniras OpenAmer Portal.`,
-      postSetupHint: step => `Cisa postparto bezonas unun-tempa instalo (${step}). Funas sur cisa masino — povas durar kelka minuti.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} esas conservita ma ne aktivigos til vu eniras OpenAmer Portal.`,
+      postSetupHint: step =>
+        `Cisa postparto bezonas unun-tempa instalo (${step}). Funas sur cisa masino — povas durar kelka minuti.`,
       postSetupCompleteMessage: step => `${step} instalita.`,
       postSetupErrorMessage: step => `Chekesa la ${step} jurnal.`,
       postSetupFailed: step => `Malsukcesis exekutar ${step} instalo`,
@@ -413,8 +442,8 @@ export const io = defineLocale({
         selectedTitle: 'Fonrilato elektita',
         selectedMessage: backend => `Terminalaj komandoj nun rulas per ${backend}. Validas por novaj sesioj.`,
         failedSelect: backend => `Malsukcesis elekti ${backend}`,
-        needsSetupHint: 'Vi povas elekti ĉi tiun fonrilaton nun — komandoj malsukcesos ĝis agordo estas kompletiga.',
-      },
+        needsSetupHint: 'Vi povas elekti ĉi tiun fonrilaton nun — komandoj malsukcesos ĝis agordo estas kompletiga.'
+      }
     },
     closeSettings: 'Fermar agordos',
     exportConfig: 'Exportar konfiguracion',
@@ -438,11 +467,12 @@ export const io = defineLocale({
       about: 'Pri',
       billing: 'Fakturado',
       notifications: 'Notifikoj',
-      plugins: 'Plugini',
+      plugins: 'Plugini'
     },
     plugins: {
       title: 'Desktopa plugini',
-      blurb: 'UI-etendoj ŝargitaj en ĉi tiu apliko — kunpakitaj kun la konstruo, aŭ metitaj en la dosierujo desktop-plugins (inkluzive tiuj, kiujn OpenAmer skribas). Malebligo deŝargas plugine vive kaj restas post repornoj.',
+      blurb:
+        'UI-etendoj ŝargitaj en ĉi tiu apliko — kunpakitaj kun la konstruo, aŭ metitaj en la dosierujo desktop-plugins (inkluzive tiuj, kiujn OpenAmer skribas). Malebligo deŝargas plugine vive kaj restas post repornoj.',
       count: n => `${n} instalitaj`,
       openFolder: 'Malfermi pluginejon',
       rescan: 'Reserĉi',
@@ -454,41 +484,42 @@ export const io = defineLocale({
       kinds: {
         bundled: 'kunpakita',
         disk: 'sur disko',
-        runtime: 'dum funkciado',
+        runtime: 'dum funkciado'
       },
-      manage: 'Manajar agent-plugini',
+      manage: 'Manajar agent-plugini'
     },
     notifications: {
       title: 'Notifikoj',
-      intro: 'Nativaj desktopa notifikoj, apartaj de en-aplikaj mesaĝoj. Ĉiu aparato konservas siajn proprajn agordojn.',
+      intro:
+        'Nativaj desktopa notifikoj, apartaj de en-aplikaj mesaĝoj. Ĉiu aparato konservas siajn proprajn agordojn.',
       enableAll: 'Ebligi notifikojn',
       enableAllDesc: 'Mestra interruptero. Iru of por silencar omni notifikacioni infra.',
       focusedHint: 'Completa alerti nur fajras dum OpenAmer esas en la fono.',
       kinds: {
         approval: {
           label: 'Aprobeso besonata',
-          description: 'Komando atendas por ke vu aproba o rektas olu.',
+          description: 'Komando atendas por ke vu aproba o rektas olu.'
         },
         input: {
           label: 'Enigo besonata',
-          description: 'OpenAmer demandis questio o besonas pasvorto o sekreto.',
+          description: 'OpenAmer demandis questio o besonas pasvorto o sekreto.'
         },
         turnDone: {
           label: 'Responso preta',
-          description: 'Turno finis dum OpenAmer esis en la fono.',
+          description: 'Turno finis dum OpenAmer esis en la fono.'
         },
         turnError: {
           label: 'Turno misyesis',
-          description: 'Turno finis kun erro.',
+          description: 'Turno finis kun erro.'
         },
         backgroundDone: {
           label: 'Fona tasko finita',
-          description: 'Fonita terminala komando komplitis.',
+          description: 'Fonita terminala komando komplitis.'
         },
         credits: {
           label: 'Kredita alerti',
-          description: 'Kredita aceso esas pauzita o restorita.',
-        },
+          description: 'Kredita aceso esas pauzita o restorita.'
+        }
       },
       test: 'Sendar testa notifikacion',
       testTitle: 'OpenAmer',
@@ -497,7 +528,7 @@ export const io = defineLocale({
       testUnsupported: 'Cisa sistemo ne subtenas nativa notifikacioni.',
       completionSoundTitle: 'Completa Sono',
       completionSoundDesc: 'Lu ludas quande un agento turno finesas. Elekte un preset e previsualize lu hike.',
-      completionSoundPreview: 'Previsualizo',
+      completionSoundPreview: 'Previsualizo'
     },
     sections: {
       model: 'Modelo',
@@ -507,7 +538,7 @@ export const io = defineLocale({
       safety: 'Secureso',
       memory: 'Memoro & Kontext',
       voice: 'Voco',
-      advanced: 'Avansita',
+      advanced: 'Avansita'
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
@@ -518,13 +549,13 @@ export const io = defineLocale({
       updates: 'Aktualizoj',
       checkNow: 'Kontrolu nun',
       checking: 'Kontrolante…',
-      seeWhatsNew: "Vidu kio novas",
+      seeWhatsNew: 'Vidu kio novas',
       updateNow: 'Aktualizu nun',
       releaseNotes: 'Eldona notoj',
-      onLatest: "Vi uzas la plej novan versionon.",
+      onLatest: 'Vi uzas la plej novan versionon.',
       installing: 'Un aktualizo instalezas nun.',
-      cantUpdate: "Cez konstruo ne povas aktualizar se mem ex interne del aplikacione.",
-      cantReach: "Ni ne povis atingar la aktualiza servisto.",
+      cantUpdate: 'Cez konstruo ne povas aktualizar se mem ex interne del aplikacione.',
+      cantReach: 'Ni ne povis atingar la aktualiza servisto.',
       tapCheck: 'Tuktu "Verificar nun" por serchar aktualizoj.',
       updateReady: count => `Nova aktualizo estas preta (${count} chango${count === 1 ? '' : 's'} inkluzita).`,
       lastChecked: age => `Lasta kontrolita ${age}`,
@@ -536,7 +567,7 @@ export const io = defineLocale({
       justNow: 'nun',
       minAgo: count => `${count} min pasita`,
       hoursAgo: count => `${count} horoj pasita`,
-      daysAgo: count => `${count} dij pasita`,
+      daysAgo: count => `${count} dij pasita`
     },
     config: {
       none: 'Nul',
@@ -552,7 +583,8 @@ export const io = defineLocale({
       imported: 'Konfiguro importita',
       invalidJson: 'Nevalida konfiguro JSON',
       keepAwakeTitle: 'Mantenar komputilo vekita',
-      keepAwakeDesc: 'Haltar ca machino de dormar tam longe o nokte, por ke kursoj kontinua. La displeyo ankore povas malheliar.',
+      keepAwakeDesc:
+        'Haltar ca machino de dormar tam longe o nokte, por ke kursoj kontinua. La displeyo ankore povas malheliar.'
     },
     credentials: {
       pasteKey: 'Gluar klebo',
@@ -562,7 +594,7 @@ export const io = defineLocale({
       couldNotSave: 'Ne povis konservar kredencialo.',
       remove: 'Remover',
       getKey: 'Akirar klebo',
-      saving: 'Konservanta',
+      saving: 'Konservanta'
     },
     envActions: {
       actionsFor: label => `Akcioni por ${label}`,
@@ -573,12 +605,12 @@ export const io = defineLocale({
       revealValue: 'Montrer valoro',
       replace: 'Inlocar',
       set: 'Fikar',
-      clear: 'Nuligar',
+      clear: 'Nuligar'
     },
     keys: {
       loading: 'Carganta API kluzi e kredenciali...',
       failedLoad: 'API kluzi misis cargar',
-      empty: 'Nulo konfigurita en ca kategorio ankore.',
+      empty: 'Nulo konfigurita en ca kategorio ankore.'
     },
     mcp: {
       loading: 'Carganta MCP servici...',
@@ -630,7 +662,8 @@ export const io = defineLocale({
       catalogInstallFailed: name => `Faliis instalar ${name}`,
       catalogEnvPrompt: name => `${name} bezonas akreditivi`,
       catalogEnvRequired: 'Kompletez la bezonata valori ante instalar.',
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} aktivigita`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} aktivigita`,
       statusConnecting: 'Konektante…',
       statusNeedsAuth: 'Bezonas autentikigo',
       statusError: 'Eroro',
@@ -643,8 +676,8 @@ export const io = defineLocale({
       unsavedConnect: 'Nesalvita — salvez mcp.json por konektar.',
       enableTool: tool => `Aktivigez ${tool}`,
       disableTool: tool => `Desaktivigez ${tool}`,
-      noOutput: 'Ankore nula ekfluo.',
-    },
+      noOutput: 'Ankore nula ekfluo.'
+    }
   },
   skills: {
     tabSkills: 'Habilesi',
@@ -663,7 +696,8 @@ export const io = defineLocale({
     noDescription: 'Nula deskripto.',
     configured: 'Konfigurita',
     needsKeys: 'Bezonas klefi',
-    visionModelHint: 'Viziono uzas vua auxiliara modelo-konfiguro — la imajo-kapabla modelo elektesas ibe, ne po-provizanto hike.',
+    visionModelHint:
+      'Viziono uzas vua auxiliara modelo-konfiguro — la imajo-kapabla modelo elektesas ibe, ne po-provizanto hike.',
     visionModelLink: 'Selektez viziono-modelo en Parametri → Modeli',
     skillsLoadFailed: 'Kargado di habilesi faliis.',
     skillArchivedTitle: 'Habileso arkivigita',
@@ -693,7 +727,7 @@ export const io = defineLocale({
       trust: {
         builtin: 'enkonstruita',
         trusted: 'fidinda',
-        community: 'komunumo',
+        community: 'komunumo'
       },
       verdictSafe: 'Sekura',
       verdictCaution: 'Precaucion',
@@ -713,13 +747,13 @@ export const io = defineLocale({
       timedOut: sources => `Tempolimito atingita: ${sources}`,
       findings: count => `${count} deskovro${count === 1 ? '' : 's'}`,
       installStarted: name => `Instalado di ${name}...`,
-      uninstallStarted: name => `Desinstalado di ${name}...`,
+      uninstallStarted: name => `Desinstalado di ${name}...`
     },
     tabMcp: 'MCP',
     toolsetsEnabled: (enabled, total) => `${enabled}/${total} ilaroj aktivigitaj`,
     configureToolset: label => `Agordu ${label}`,
     toggleToolset: label => `Ŝaltu ${label} ilaron`,
-    toolsetsRefreshFailed: 'Ne sucesis riaktualigar l\'utensilari',
+    toolsetsRefreshFailed: "Ne sucesis riaktualigar l'utensilari",
     skillEnabled: 'Habileso aktivigita',
     skillDisabled: 'Habileso desaktivigita',
     toolsetEnabled: 'Utensilaro aktivigita',
@@ -739,7 +773,7 @@ export const io = defineLocale({
     provenance: {
       agent: 'Lernita',
       bundled: 'Enkonstruktita',
-      hub: 'Centro',
+      hub: 'Centro'
     },
     emptyNoneFound: noun => `Nula ${noun} trovita`,
     emptyNothingMatches: query => `Nulo korespondas a “${query}”.`,
@@ -766,9 +800,10 @@ export const io = defineLocale({
     pluginsSearchFailed: 'GitHub-sercho fallita',
     pluginsDiscoverAction: query => `Serchar en GitHub por "${query}"`,
     pluginsDiscoverResults: (n, query) => `${n} depozeyi etiketizita kun openamer-plugin por "${query}"`,
-    pluginsDiscoverEmpty: query => `Nul thingo en GitHub por "${query}" — la sercho trovas nur repositorii kun la topiko openamer-plugin, e ne-autentifikata GitHub-sercho esas limitita. Instalar preciza proprietaro/repo supra anstatauce.`,
+    pluginsDiscoverEmpty: query =>
+      `Nul thingo en GitHub por "${query}" — la sercho trovas nur repositorii kun la topiko openamer-plugin, e ne-autentifikata GitHub-sercho esas limitita. Instalar preciza proprietaro/repo supra anstatauce.`,
     pluginsStatusInactive: 'inaktiva',
-    pluginsToggleFailed: 'Ne possible changar la plugin-stato',
+    pluginsToggleFailed: 'Ne possible changar la plugin-stato'
   },
   starmap: {
     importEmpty: 'Pastez mapokodo por charjar ol.',
@@ -788,14 +823,15 @@ export const io = defineLocale({
     emptyTitle: 'Nulo ankore lernita',
     emptyDesc: 'Dum OpenAmer developas habilesi e memori por vua laboro, li aparas hike.',
     share: 'Partigar mapo',
-    shareHint: 'Kopiez la kodo por partigar ca mapo, o gluez un por kargar. Ol inkluzas nur la aranjo, ne la texto di vua memori o habilesi.',
+    shareHint:
+      'Kopiez la kodo por partigar ca mapo, o gluez un por kargar. Ol inkluzas nur la aranjo, ne la texto di vua memori o habilesi.',
     shareTitle: 'Importar / exportar mapo',
     sharePlaceholder: 'Gluez mapo-kodo…',
     copy: 'Kopiar mapo-kodo',
     copied: 'Kopiita!',
     importMap: 'Importar mapo',
     importBtn: 'Kargar',
-    importSuccess: nodes => `Mapo kargita kun ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`,
+    importSuccess: nodes => `Mapo kargita kun ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`
   },
   agents: {
     close: 'Klozez agenti',
@@ -825,7 +861,7 @@ export const io = defineLocale({
     ageDays: days => `ante ${days} dii`,
     durationSeconds: seconds => `${seconds} sekundi`,
     durationMinutes: (minutes, seconds) => `${minutes} minuti ${seconds} sekundi`,
-    tokens: value => `${value} jetoni`,
+    tokens: value => `${value} jetoni`
   },
   commandCenter: {
     close: 'Klozez komando-centro',
@@ -837,16 +873,16 @@ export const io = defineLocale({
     sectionEntries: {
       usage: {
         title: 'Panelo di uzo',
-        detail: 'Token, kusto e aktiveso di habilesi',
+        detail: 'Token, kusto e aktiveso di habilesi'
       },
       sessions: {
         title: 'Panelo di sesioni',
-        detail: 'Serchar, fixigar e administrar sesioni',
+        detail: 'Serchar, fixigar e administrar sesioni'
       },
       system: {
         title: 'Panelo di sistemo',
-        detail: 'Stando di pordego, protokoli, ristartigo/aktualigo',
-      },
+        detail: 'Stando di pordego, protokoli, ristartigo/aktualigo'
+      }
     },
     providerNavigate: 'Navigar',
     providerSessions: 'Sesioni',
@@ -909,7 +945,7 @@ export const io = defineLocale({
       resetConfirm: target => `Efacar ${target}? To ne povas desfac esar.`,
       resetDone: files => `${files} efacita.`,
       actionStarted: name => `${name} komencis — sequante la protokolo...`,
-      actionFailed: name => `${name} ne povis komencar`,
+      actionFailed: name => `${name} ne povis komencar`
     },
     branches: 'Branchi',
     commands: 'Komandi',
@@ -924,7 +960,8 @@ export const io = defineLocale({
       placeholder: 'Serchar domestika animali…',
       loading: 'Kargante la galerio di domestika animali…',
       error: 'Ne esis posibla atingar la galerio di domestika animali.',
-      staleBackend: 'Ristartigar OpenAmer por uzar domestika animali — la servila parto esas tro anciena por ca funciono.',
+      staleBackend:
+        'Ristartigar OpenAmer por uzar domestika animali — la servila parto esas tro anciena por ca funciono.',
       empty: 'Nula kongruanta domestika animali.',
       turnOff: 'Desaktivigar',
       turnOn: 'Aktivigar',
@@ -932,7 +969,7 @@ export const io = defineLocale({
       generatedTag: 'Generita',
       adoptFailed: 'Ne esis posibla adoptar ta domestika animalo.',
       toggleFailed: 'Ne povis chanjar la stato di la domestika bestio.',
-      noneAvailable: 'Nula domestika bestii disponebla — selektez un sube por instalar.',
+      noneAvailable: 'Nula domestika bestii disponebla — selektez un sube por instalar.'
     },
     generatePet: {
       title: 'Generar domestika bestio',
@@ -961,7 +998,7 @@ export const io = defineLocale({
       referenceImageTooLarge: 'La referenca imajo esas tro granda. Uzez imajo di min kam 16 MB.',
       referenceImageInvalid: 'Ne povis lektar ta referenca imajo. Provez PNG, JPG, WebP o GIF.',
       adopt: 'Adoptar',
-      startOver: 'Rikomencar',
+      startOver: 'Rikomencar'
     },
     installTheme: {
       title: 'Instalar temo…',
@@ -973,7 +1010,7 @@ export const io = defineLocale({
       install: 'Instalar',
       installing: 'Instalante...',
       installed: 'Instalita',
-      installs: count => `${count} instaladi`,
+      installs: count => `${count} instaladi`
     },
     settingsFields: 'Ajusto-kampi',
     mcpServers: 'MCP-servili',
@@ -982,35 +1019,35 @@ export const io = defineLocale({
       maintenance: 'Mantenado',
       sessions: 'Sesioni',
       system: 'Sistemo',
-      usage: 'Uzado',
+      usage: 'Uzado'
     },
     sectionDescriptions: {
       maintenance: 'Diagnostiko, rezerva kopii, kuratoro e memor-dati',
       sessions: 'Serchez e administrez sesioni',
       system: 'Stato, registri e sistem-agadi',
-      usage: 'Jetoni, kusto e habilitat-aktiveso tra la tempo',
+      usage: 'Jetoni, kusto e habilitat-aktiveso tra la tempo'
     },
     nav: {
       newChat: {
         title: 'Nova sesiono',
-        detail: 'Startez nova sesiono',
+        detail: 'Startez nova sesiono'
       },
       settings: {
         title: 'Parametri',
-        detail: 'Konfigurez OpenAmer por la skribotablo',
+        detail: 'Konfigurez OpenAmer por la skribotablo'
       },
       skills: {
         title: 'Kapablesi',
-        detail: 'Habilitati, utensili e MCP-servili',
+        detail: 'Habilitati, utensili e MCP-servili'
       },
       messaging: {
         title: 'Mesajado',
-        detail: 'Konfigurez Telegram, Slack, Discord e plu',
+        detail: 'Konfigurez Telegram, Slack, Discord e plu'
       },
       artifacts: {
         title: 'Artefakti',
-        detail: 'Foliumez la generita rezultaji',
-      },
+        detail: 'Foliumez la generita rezultaji'
+      }
     },
     openamerActiveSessions: (version, count) => `OpenAmer ${version} · Aktiva sesioni ${count}`,
     actionStartedWaiting: 'Ago komencita, vartante stando...',
@@ -1036,7 +1073,7 @@ export const io = defineLocale({
     noSkillActivity: 'Ankore nula aktiveso di habilesi.',
     actions: count => `${count} agi`,
     logFile: 'Dosiero di protokolo',
-    logLevel: 'Nivelo',
+    logLevel: 'Nivelo'
   },
   messaging: {
     search: 'Serchar mesajado...',
@@ -1051,130 +1088,130 @@ export const io = defineLocale({
       not_configured: 'Bezonas konfiguro',
       pending_restart: 'Rikomenco bezonata',
       retrying: 'Riprovante',
-      startup_failed: 'Startigo fiaskis',
+      startup_failed: 'Startigo fiaskis'
     },
     fieldCopy: {
       DISCORD_REPLY_TO_MODE: {
         label: 'Stilo di respondo',
-        help: 'unesma, omna, o desaktiva.',
+        help: 'unesma, omna, o desaktiva.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Permisar omna uzanti di Discord',
-        help: 'Nur developo. Kande vera, irgu povas sendar privata mesaji al la bot sen permislisto.',
+        help: 'Nur developo. Kande vera, irgu povas sendar privata mesaji al la bot sen permislisto.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'ID di hema kanalo',
-        help: 'Kanalo ube la bot sendas proaktiva mesaji (rezulto di cron, memorigi).',
+        help: 'Kanalo ube la bot sendas proaktiva mesaji (rezulto di cron, memorigi).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Nomo di hema kanalo',
-        help: 'Montrota nomo por la hema kanalo en registri e rezulto di stando.',
+        help: 'Montrota nomo por la hema kanalo en registri e rezulto di stando.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Permisar omna uzanti di iMessage',
-        help: 'Kande vera, omisar la permislisto di BlueBubbles.',
+        help: 'Kande vera, omisar la permislisto di BlueBubbles.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Permisar omna uzanti di Mattermost',
+        label: 'Permisar omna uzanti di Mattermost'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Hema kanalo',
+        label: 'Hema kanalo'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Permisar omna uzanti di QQ',
+        label: 'Permisar omna uzanti di QQ'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'Hema kanalo di QQ',
-        help: 'Defalta kanalo o grupo por sendado di cron.',
+        help: 'Defalta kanalo o grupo por sendado di cron.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'Nomo di hema kanalo di QQ',
+        label: 'Nomo di hema kanalo di QQ'
       },
       SLACK_BOT_TOKEN: {
         label: 'Token di bot di Slack',
         help: 'Uzar la token di bot de OAuth & Permissions pos instalar vua Slack-app.',
-        placeholder: 'Pastez token di bot di Slack',
+        placeholder: 'Pastez token di bot di Slack'
       },
       SLACK_APP_TOKEN: {
         label: 'Token di Slack-app',
         help: 'Uzez la tokeno ye nivelo di aplikajo bezonata por Socket Mode.',
-        placeholder: 'Pastez la tokeno di Slack-aplikajo.',
+        placeholder: 'Pastez la tokeno di Slack-aplikajo.'
       },
       SLACK_ALLOWED_USERS: {
         label: 'Permisata ID-i di Slack-uzanti',
-        help: 'Rekomendata. ID-i di Slack-uzanti separita per komi.',
+        help: 'Rekomendata. ID-i di Slack-uzanti separita per komi.'
       },
       MATTERMOST_URL: {
         label: 'URL di servilo',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Bot-tokeno',
+        label: 'Bot-tokeno'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'Permisata ID-i di uzanti',
-        help: 'Rekomendata. ID-i di Mattermost-uzanti separita per komi.',
+        help: 'Rekomendata. ID-i di Mattermost-uzanti separita per komi.'
       },
       MATRIX_HOMESERVER: {
         label: 'URL di hejmo-servilo',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Aceso-tokeno',
+        label: 'Aceso-tokeno'
       },
       MATRIX_USER_ID: {
         label: 'ID di bot-uzanto',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'Permisata ID-i di Matrix-uzanti',
-        help: 'Rekomendata. ID-i di uzanti separita per komi en formato @user:server.',
+        help: 'Rekomendata. ID-i di uzanti separita per komi en formato @user:server.'
       },
       SIGNAL_HTTP_URL: {
         label: 'URL di Signal-ponto',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'URL di funcionanta signal-cli REST-ponto.',
+        help: 'URL di funcionanta signal-cli REST-ponto.'
       },
       SIGNAL_ACCOUNT: {
         label: 'Telefon-numero',
-        help: 'La numero registrita che vua signal-cli ponto.',
+        help: 'La numero registrita che vua signal-cli ponto.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Permisata Signal-uzanti',
-        help: 'Rekomendata. Signal-identifikatori separita per komi.',
+        help: 'Rekomendata. Signal-identifikatori separita per komi.'
       },
       WHATSAPP_ENABLED: {
         label: 'Aktivigez WhatsApp-ponto',
-        help: 'Fixesas automatale per la baskulilo sube. Ne tushez ol ecepte se vu savas ke vu bezonas ol.',
+        help: 'Fixesas automatale per la baskulilo sube. Ne tushez ol ecepte se vu savas ke vu bezonas ol.'
       },
       WHATSAPP_MODE: {
-        label: 'Ponto-rejimo',
+        label: 'Ponto-rejimo'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Permisata WhatsApp-uzanti',
-        help: 'Rekomendata. Telefon-numeri o WhatsApp-ID separita per komi.',
+        help: 'Rekomendata. Telefon-numeri o WhatsApp-ID separita per komi.'
       },
       TELEGRAM_BOT_TOKEN: {
         label: 'Jetono di roboto',
         help: 'Kreez roboto per @BotFather, pose gluez la jetono quan ol donas a vu.',
-        placeholder: 'Gluez la jetono di la Telegram-roboto',
+        placeholder: 'Gluez la jetono di la Telegram-roboto'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'Permisata identifikivi di Telegram-uzanti',
-        help: 'Rekomendata. Numerala identifikivi de @userinfobot, separita per komi. Sen to, irgu povas sendar privata mesaji a vua roboto.',
+        help: 'Rekomendata. Numerala identifikivi de @userinfobot, separita per komi. Sen to, irgu povas sendar privata mesaji a vua roboto.'
       },
       TELEGRAM_PROXY: {
         label: 'URL di intermediario',
-        help: 'Bezonata nur en reti ube Telegram esas blokita.',
+        help: 'Bezonata nur en reti ube Telegram esas blokita.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Jetono di roboto',
-        help: 'Krear aplikaciono en la Discord Developer Portal, adar bot, e ol tide pastar sua tokeno.',
+        help: 'Krear aplikaciono en la Discord Developer Portal, adar bot, e ol tide pastar sua tokeno.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'Permisita Discord-uzant-ID-i',
-        help: 'Rekomendita. Per virgulo separita Discord-uzant-ID-i.',
-      },
+        help: 'Rekomendita. Per virgulo separita Discord-uzant-ID-i.'
+      }
     },
     unknown: 'Nekonocata',
     hintPendingRestart: 'Rikomencez la pordeyo de la stato-stango por aplikar ca chanjo.',
@@ -1209,8 +1246,7 @@ export const io = defineLocale({
     failedUpdate: name => `Ne povis aktualigar ${name}`,
     failedSave: name => `Ne povis konservar ${name}`,
     failedClear: key => `Ne povis vakigar ${key}`,
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   webhooks: {
     search: 'Serchez webhoki...',
@@ -1219,7 +1255,8 @@ export const io = defineLocale({
     hint: 'Chanji di aboni rikargas varme kande la recevilo funcionas. Aboni desaktivigita refuzas arivanta eventi.',
     empty: 'Ankore nula webhoko-aboni.',
     disabledTitle: 'Webhoko-recevilo desaktivigita.',
-    disabledBody: 'Webhoki esas sua propra pordego-platformo. Aktivigez li hike por aceptar arivanta HTTP-eventi; babilo-kanali bezonesas nur kande abono livras a Telegram, Discord, Slack o altra kanalo.',
+    disabledBody:
+      'Webhoki esas sua propra pordego-platformo. Aktivigez li hike por aceptar arivanta HTTP-eventi; babilo-kanali bezonesas nur kande abono livras a Telegram, Discord, Slack o altra kanalo.',
     enable: 'Aktivigez webhoki',
     enabling: 'Aktivigante...',
     enableRow: 'Aktivigez',
@@ -1232,7 +1269,8 @@ export const io = defineLocale({
     deleteDescSuffix: '. Ico ne povas esar desfacita.',
     newSubscription: 'Nova abono',
     restarting: 'Pordego ri-startas...',
-    restartNeeded: 'Webhoki esas aktivigita, ma la pordego ankore bezonas ri-startigo ante ke la recevanto povas venar enlinea.',
+    restartNeeded:
+      'Webhoki esas aktivigita, ma la pordego ankore bezonas ri-startigo ante ke la recevanto povas venar enlinea.',
     restartGateway: 'Ri-startigar pordego',
     restartingGateway: 'Ri-startas...',
     enabledRestarting: 'Webhoki aktivigita; pordego ri-startas...',
@@ -1251,7 +1289,7 @@ export const io = defineLocale({
       telegram: 'Telegram',
       discord: 'Discord',
       slack: 'Slack',
-      email: 'E-posto',
+      email: 'E-posto'
     },
     subscriptions: (count: number) => `Subskribi (${count})`,
     enabled: (name: string) => `Aktivigita: "${name}"`,
@@ -1274,7 +1312,7 @@ export const io = defineLocale({
     creating: 'Kreante...',
     created: 'Kreatita',
     createFailed: (detail: string) => `Fallita kreatar: ${detail}`,
-    copy: 'Kopiar',
+    copy: 'Kopiar'
   },
   profiles: {
     close: 'Klozar profili',
@@ -1352,7 +1390,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     failedLoadSoul: 'Malsukcesis ŝarĝi SOUL.md',
     failedSaveSoul: 'Malsukcesis konservi SOUL.md',
     failedCreate: 'Malsukcesis krei profilo',
-    failedRename: 'Malsukcesis renomi profilo',
+    failedRename: 'Malsukcesis renomi profilo'
   },
   cron: {
     deliveryLabels: {
@@ -1360,7 +1398,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       local: 'Tio desktop',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'Diala',
@@ -1369,7 +1407,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       monthly: 'Monatala',
       hourly: 'Horala',
       'every-15-minutes': 'Omna 15 minuti',
-      custom: 'Personala',
+      custom: 'Personala'
     },
     scheduleHints: {
       daily: 'Omna dio ye 9:00 AM',
@@ -1378,7 +1416,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       monthly: 'Unesma dio di singla monato ye 9:00 AM',
       hourly: 'Ye la komenco di omna horo',
       'every-15-minutes': 'Omna 15 minuti',
-      custom: 'Sintaxo Cron o naturala linguo',
+      custom: 'Sintaxo Cron o naturala linguo'
     },
     days: {
       '0': 'Sundio',
@@ -1388,11 +1426,12 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       '4': 'Jovdio',
       '5': 'Venerdio',
       '6': 'Saturdio',
-      '7': 'Sundio',
+      '7': 'Sundio'
     },
     topOfHour: 'Ye la komenco di singla horo',
     newCron: 'Nova cron',
-    emptyDescNew: 'Programigez prompto por exekutar segun cron-expression. OpenAmer exekutos ol e livros rezultati a la destino quan vu selektos.',
+    emptyDescNew:
+      'Programigez prompto por exekutar segun cron-expression. OpenAmer exekutos ol e livros rezultati a la destino quan vu selektos.',
     emptyDescSearch: 'Probez plu larja sercho-demando.',
     emptyTitleNew: 'Ankore nula planigita taski',
     emptyTitleSearch: 'Nula korespondi',
@@ -1416,7 +1455,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       startFrom: 'Komenci de',
       custom: 'Personala',
       subtitle: 'Pretfarita aŭtomatigoj',
-      dialogDesc: 'Plenigi la detalojn kaj horari ĝin.',
+      dialogDesc: 'Plenigi la detalojn kaj horari ĝin.'
     },
     close: 'Fermi cron',
     title: 'Planita laboroj',
@@ -1430,7 +1469,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       paused: 'paŭzita',
       disabled: 'malaktivita',
       error: 'eroro',
-      completed: 'kompletita',
+      completed: 'kompletita'
     },
     dayFallback: value => `tago ${value}`,
     everyDayAt: time => `Ĉiuj tagoj je ${time}`,
@@ -1463,7 +1502,8 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     editTitle: 'Redakti cron laboron',
     createTitle: 'Nova cron laboro',
     editDesc: 'Aktualigi la horaron, la prompton, aŭ la liveran celon. Ŝanĝoj aplikas en la sekva ekzekuto.',
-    createDesc: 'Horari un prompton por ekzekuti aŭtomate. Uzi cron sintakson aŭ naturan frazon kiel "ĉiuj 15 minutoj".',
+    createDesc:
+      'Horari un prompton por ekzekuti aŭtomate. Uzi cron sintakson aŭ naturan frazon kiel "ĉiuj 15 minutoj".',
     nameLabel: 'Nomo',
     namePlaceholder: 'Matena briefing',
     promptLabel: 'Solicito',
@@ -1485,8 +1525,8 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     createAction: 'Krei cron',
     tabs: {
       jobs: 'Taski',
-      blueprints: 'Planaroj',
-    },
+      blueprints: 'Planaroj'
+    }
   },
   shell: {
     statusbar: {
@@ -1545,24 +1585,25 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
           skills: 'Habilesi',
           subagent_definitions: 'Defini di subagenti',
           system_prompt: 'Prompto di sistemo',
-          tool_definitions: 'Defini di utensili',
+          tool_definitions: 'Defini di utensili'
         },
         empty: 'Ankore nula kontesto-datumi',
         loading: 'Kargante detalo…',
         percentFull: percent => `${percent}% Plena`,
         title: 'Uzo di kontesto',
-        tokenSummary: (used, max) => `${used} / ${max} Tokeni`,
+        tokenSummary: (used, max) => `${used} / ${max} Tokeni`
       },
       openContextUsage: 'Apertar detalo di kontesto-uzo',
       session: 'Sesiono',
       runtimeSessionElapsed: 'Pasinta exekutotempo di sesiono',
-      yoloOn: 'YOLO aktivigita — auto-aprobas danjeroza komandi. Klikez por desaktivigar. Shift+kliko alternas ol globale.',
+      yoloOn:
+        'YOLO aktivigita — auto-aprobas danjeroza komandi. Klikez por desaktivigar. Shift+kliko alternas ol globale.',
       yoloOff: 'YOLO desaktivigita — klikez por auto-aprobar danjeroza komandi. Shift+kliko alternas ol globale.',
       modelNone: 'nulo',
       noModel: 'nula modelo',
       switchModel: 'Chanjar modelo',
       modelTitle: (provider, model) => `Modelo · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
     },
     windowControls: 'Kontroloj de fenestro',
     paneControls: 'Kontroloj de panelo',
@@ -1572,7 +1613,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       noModels: 'Neniuj modeloj trovit',
       editModels: 'Redakti modelojn…',
       refreshModels: 'Refreŝigi modelojn',
-      fast: 'Rapida',
+      fast: 'Rapida'
     },
     modelOptions: {
       noOptions: 'Neniuj opcioj por tiu modelo',
@@ -1588,7 +1629,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       max: 'Maxima',
       ultra: 'Ultra',
       updateFailed: 'Modelo opcio ĝisdatigo malsukcesis',
-      fastFailed: 'Rapida modo ĝisdatigo malsukcesis',
+      fastFailed: 'Rapida modo ĝisdatigo malsukcesis'
     },
     gatewayMenu: {
       gateway: 'Pordego',
@@ -1603,7 +1644,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       connection: label => `Konekto: ${label}`,
       recentActivity: 'Lasta aktivaĵo',
       viewAllLogs: 'Vidi ĉiuj protokoloj →',
-      messagingPlatforms: 'Messagaj platformoj',
+      messagingPlatforms: 'Messagaj platformoj'
     },
     approvalMode: {
       title: 'Aproba modo',
@@ -1613,8 +1654,8 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       smart: 'Inteligenta',
       smartDescription: 'Aŭtomate taksadi agoj kaj demandi kiam bezonata',
       off: 'Malŝaltita',
-      offDescription: 'Ruli sen aproba demando',
-    },
+      offDescription: 'Ruli sen aproba demando'
+    }
   },
   rightSidebar: {
     aria: 'Dextra flankopanelo',
@@ -1650,7 +1691,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     terminalNew: 'Nova terminalo',
     terminalCloseOthers: 'Klozar altri',
     terminalCloseAll: 'Klozar omni',
-    addToChat: 'Adjuntar a babilo',
+    addToChat: 'Adjuntar a babilo'
   },
   assistant: {
     approval: {
@@ -1665,7 +1706,8 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       reject: 'Rejektar',
       alwaysTitle: 'Sempre permisar ca komando?',
       alwaysAllow: 'Sempre permisar',
-      alwaysDescription: pattern => `Ico adjuntas la shablono “${pattern}” a vua permananta permislisto (~/.openamer/config.yaml). OpenAmer ne demandos ankore pri komandi quale ica — en ca sesiono o en irga futura.`,
+      alwaysDescription: pattern =>
+        `Ico adjuntas la shablono “${pattern}” a vua permananta permislisto (~/.openamer/config.yaml). OpenAmer ne demandos ankore pri komandi quale ica — en ca sesiono o en irga futura.`
     },
     clarify: {
       notReady: 'Klarigo-demando ne esas ankore pronta',
@@ -1679,120 +1721,120 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       continueLabel: 'Durigar',
       lateAnswer: (question, choice) => `Pri: "${question}" — mea respondo: ${choice}`,
       lateAnswerTip: 'Skisar ca respondo kom sequanta mesajo',
-      lateAnswerHint: 'Ca prompto ne plu vartas. Selektez opciono por skisar ol kom sequanta mesajo.',
+      lateAnswerHint: 'Ca prompto ne plu vartas. Selektez opciono por skisar ol kom sequanta mesajo.'
     },
     tool: {
       titles: {
         session_search_recall: {
           done: 'Serchis en historio di sesiono',
           pending: 'Serchanta en historio di sesiono',
-          pendingAction: 'Serchanta',
+          pendingAction: 'Serchanta'
         },
         terminal: {
           done: 'Exekutis komando',
           pending: 'Exekutanta komando',
-          pendingAction: 'Exekutanta',
+          pendingAction: 'Exekutanta'
         },
         todo: {
           done: 'Aktualigis taski',
           pending: 'Aktualiganta taski',
-          pendingAction: 'Aktualiganta',
+          pendingAction: 'Aktualiganta'
         },
         vision_analyze: {
           done: 'Analizis imajo',
           pending: 'Analizanta imajo',
-          pendingAction: 'Analizanta',
+          pendingAction: 'Analizanta'
         },
         web_extract: {
           done: 'Lektis retpagino',
           pending: 'Lektanta retpagino',
-          pendingAction: 'Lektanta',
+          pendingAction: 'Lektanta'
         },
         web_search: {
           done: 'Serchis en la reto',
           pending: 'Serchanta en la reto',
-          pendingAction: 'Serchanta',
+          pendingAction: 'Serchanta'
         },
         write_file: {
           done: 'Redaktis dosiero',
           pending: 'Redaktanta dosiero',
-          pendingAction: 'Redaktado',
+          pendingAction: 'Redaktado'
         },
         browser_fill: {
           pendingAction: 'Plenigado',
           done: 'Plenigis formulario-kampo',
-          pending: 'Plenigas formulario-kampo',
+          pending: 'Plenigas formulario-kampo'
         },
         browser_navigate: {
           done: 'Pagino apertita',
           pending: 'Apertado di pagino',
-          pendingAction: 'Apertado',
+          pendingAction: 'Apertado'
         },
         browser_snapshot: {
           done: 'Kaptita pagino-snapshoto',
           pending: 'Kaptado di pagino-snapshoto',
-          pendingAction: 'Kaptado',
+          pendingAction: 'Kaptado'
         },
         browser_take_screenshot: {
           done: 'Kaptita ekranokapturo',
           pending: 'Kaptado di ekranokapturo',
-          pendingAction: 'Kaptado',
+          pendingAction: 'Kaptado'
         },
         browser_type: {
           done: 'Tipita sur pagino',
           pending: 'Tipado sur pagino',
-          pendingAction: 'Tipado',
+          pendingAction: 'Tipado'
         },
         clarify: {
           done: 'Demandita questiono',
           pending: 'Demandado di questiono',
-          pendingAction: 'Demandado',
+          pendingAction: 'Demandado'
         },
         cronjob: {
           done: 'Cron laboro',
           pending: 'Planigado di cron laboro',
-          pendingAction: 'Planigado',
+          pendingAction: 'Planigado'
         },
         edit_file: {
           done: 'Redaktita failo',
           pending: 'Redaktado di dosiero',
-          pendingAction: 'Redaktado',
+          pendingAction: 'Redaktado'
         },
         execute_code: {
           done: 'Exekutis kodon',
           pending: 'Skriptado',
-          pendingAction: 'Skriptado',
+          pendingAction: 'Skriptado'
         },
         image_generate: {
           done: 'Generis imajon',
           pending: 'Generado di imajo',
-          pendingAction: 'Generado',
+          pendingAction: 'Generado'
         },
         list_files: {
           done: 'Listis dosierin',
           pending: 'Listado di dosieri',
-          pendingAction: 'Listado',
+          pendingAction: 'Listado'
         },
         patch: {
           done: 'Patchis dosieron',
           pending: 'Patchado di dosiero',
-          pendingAction: 'Patchado',
+          pendingAction: 'Patchado'
         },
         read_file: {
           done: 'Lektis dosieron',
           pending: 'Lektado di dosiero',
-          pendingAction: 'Lektado',
+          pendingAction: 'Lektado'
         },
         search_files: {
           done: 'Serchis dosierin',
           pending: 'Serchado di dosieri',
-          pendingAction: 'Serchado',
+          pendingAction: 'Serchado'
         },
         browser_click: {
           done: 'Klikis pagin-elemento',
           pending: 'Klikas pagin-elemento',
-          pendingAction: 'Klikas',
-        },
+          pendingAction: 'Klikas'
+        }
       },
       code: 'Kodo',
       copyCode: 'Kopiar kodo',
@@ -1827,11 +1869,11 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
         ran: 'Exekutis',
         running: 'Exekutante',
         ranCode: 'Exekutis kodo',
-        runningCode: 'Skriptante',
+        runningCode: 'Skriptante'
       },
       prefixes: {
         browser: 'Navegilo',
-        web: 'Reto',
+        web: 'Reto'
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,
@@ -1839,14 +1881,15 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Exekutas ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Exekutas ${action.toLowerCase()}`,
-      },
+        runningTool: action => `Exekutas ${action.toLowerCase()}`
+      }
     },
     thread: {
       loadingSession: 'Karganta sesiono',
       showEarlier: 'Montrez plu frua mesaji',
       loadingResponse: 'OpenAmer kargas responson',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       thinking: 'Pensanta',
@@ -1874,19 +1917,20 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       restoreNext: 'Restaurar la sequanta punto di kontrolo',
       goForward: 'Irar adavane',
       sendEdited: 'Sendar redaktita mesajo',
-      attachingFile: 'Atachante…',
-    },
+      attachingFile: 'Atachante…'
+    }
   },
   prompts: {
     gatewayDisconnected: 'OpenAmer-pordego ne esas konektita',
     sudoSendFailed: 'Ne povis sendar sudo-pasvorto',
     secretSendFailed: 'Ne povis sendar sekreto',
     sudoTitle: 'Pasvorto di administranto',
-    sudoDesc: 'OpenAmer bezonas vua sudo-pasvorto por exekutar privilejizita komando. Ol sendesas nur a vua lokala agento.',
+    sudoDesc:
+      'OpenAmer bezonas vua sudo-pasvorto por exekutar privilejizita komando. Ol sendesas nur a vua lokala agento.',
     sudoPlaceholder: 'sudo-pasvorto',
     secretTitle: 'Sekreto bezonata',
     secretDesc: 'OpenAmer bezonas legitimilo por kontinuar.',
-    secretPlaceholder: 'sekreto-valoro',
+    secretPlaceholder: 'sekreto-valoro'
   },
   desktop: {
     audioReadFailed: 'Ne povis lektar registragita audio',
@@ -1907,7 +1951,8 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     editFailed: 'Redakto falis',
     resumeFailed: 'Rikontinuo falis',
     resumeStrandedTitle: 'Ne povis kargar ca sesiono',
-    resumeStrandedBody: 'La konekto a ca sesiono falis e automatika riprobi rezignis. Kontrolez ke la pordego funcionas, e pose probez itere.',
+    resumeStrandedBody:
+      'La konekto a ca sesiono falis e automatika riprobi rezignis. Kontrolez ke la pordego funcionas, e pose probez itere.',
     resumeRetry: 'Riprobez',
     nothingToBranch: 'Nulo por branchar',
     branchNeedsChat: 'Komencar o rikontinuar babilo ante branchar.',
@@ -1926,19 +1971,21 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       timedOut: 'Tempolimito atingesis vartante la pordego. Kad `openamer gateway` funcionas?',
       success: platform => `Transdonita a ${platform}. Riprenez hike omnatempe.`,
       systemNote: platform => `↻ Transdonita a ${platform} — riprenez hike omnatempe.`,
-      failed: error => `Transdono falis: ${error}`,
+      failed: error => `Transdono falis: ${error}`
     },
     skillCommandsAvailable: count => `${count} komandi di habileso disponebla.`,
     warningLine: message => `averto: ${message}`,
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} por ica sesiono`,
     yoloTitle: 'YOLO',
-    profileStatus: current => `Profilo: ${current}. Uzez /profile <nom> o la selektilo "Nova sesiono" por komencar babilo en altra profilo.`,
+    profileStatus: current =>
+      `Profilo: ${current}. Uzez /profile <nom> o la selektilo "Nova sesiono" por komencar babilo en altra profilo.`,
     noProfileNamed: (target, available) => `Ne existas profilo nomizita "${target}". Disponebla: ${available}`,
     newChatsProfile: name => `Nova babili uzos profilo ${name}.`,
     branchTitle: n => `Esbosajo: Brancho #${n}`,
     cwdChangeFailed: 'Chanjo di laborala dosierujo faliis.',
     cwdStagedTitle: 'Laborala dosierujo preparita.',
-    cwdStagedMessage: 'Rikomencz la dopala servado di la surtablo por aplikar chanji di laborala dosierujo a ca aktiva sesiono.',
+    cwdStagedMessage:
+      'Rikomencz la dopala servado di la surtablo por aplikar chanji di laborala dosierujo a ca aktiva sesiono.',
     modelSwitchFailed: 'Chanjo di modelo faliis.',
     sessionExported: 'Sesiono exportita.',
     sessionExportFailed: 'Ne povis exportar la sesiono.',
@@ -1955,31 +2002,31 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     imageWriteFailed: 'Faliis skribar imajo a disko.',
     imageAttachFailed: 'Atacho di imajo faliis',
     attachImages: 'Atachar imaji',
-    clipboard: 'Paper-monujo',
+    clipboard: 'Paper-monujo'
   },
   errors: {
     genericFailure: 'Ulto iris male',
-    boundaryTitle: 'Ulto ruptesis en l\'interfacilo',
+    boundaryTitle: "Ulto ruptesis en l'interfacilo",
     boundaryDesc: 'La vido renkontris neexpektita eroro. Vua chati e parametri esas sekura.',
     reloadWindow: 'Rikargar fenestro',
-    openLogs: 'Apertar registri',
+    openLogs: 'Apertar registri'
   },
   ui: {
     search: {
-      clear: 'Klarigar sercho',
+      clear: 'Klarigar sercho'
     },
     pagination: {
       label: 'paginizado',
       previous: 'Antea',
       previousAria: 'Irez a la antea pagino',
       next: 'Sequanta',
-      nextAria: 'Irez a la sequanta pagino',
+      nextAria: 'Irez a la sequanta pagino'
     },
     sidebar: {
       title: 'Flankpanelo',
       description: 'Montras la mobila flankpanelo.',
-      toggle: 'Baskuligar flankpanelo',
-    },
+      toggle: 'Baskuligar flankpanelo'
+    }
   },
   artifacts: {
     search: 'Serchar artefakti...',
@@ -2013,14 +2060,14 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     tabFiles: 'Dosieroj',
     itemsFile: 'dosieroj',
     rangeOf: (start, end, total) => `${start}-${end} de ${total}`,
-    goToPage: (itemLabel, page) => `Iri al ${itemLabel} paĝo ${page}`,
+    goToPage: (itemLabel, page) => `Iri al ${itemLabel} paĝo ${page}`
   },
   sidebar: {
     nav: {
       'new-session': 'Nova sesiono',
       skills: 'Kapabilitaji',
       messaging: 'Mesagaji',
-      artifacts: 'Artefakti',
+      artifacts: 'Artefakti'
     },
     searchAria: 'Serĉi sesiojn',
     searchPlaceholder: 'Serĉi sesiojn…',
@@ -2052,7 +2099,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       namePlaceholder: 'ekz. Skunkworks',
       foldersLabel: 'Dosierujaj',
       ideaLabel: 'Ideo',
-      ideaPlaceholder: "Kio estas tiu projekto? (konservita en IDEA.md)",
+      ideaPlaceholder: 'Kio estas tiu projekto? (konservita en IDEA.md)',
       ideaGenerate: 'Generi ideon',
       ideaGenerating: 'Generante…',
       ideaShuffle: 'Miksar ŝablonoj',
@@ -2072,8 +2119,10 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       copyPath: 'Kopii vojo',
       removeFromSidebar: 'Kaŝi de flankpanelo',
       createFailed: 'Ne povis krei projekto',
-      staleBackend: 'Aktualizi la OpenAmer retajn servoj por krei projekto — via retajn servoj estas pli malnova ol tiu ĉi labortabla aplikaĵo (Agordoj → Ĝisdatigoj → Retaj servoj).',
-      deleteConfirm: 'Tio forigas la konservitan projekto de OpenAmer. Dosieroj, git-repozitorioj, kaj laborarboj restas neŝanĝitaj.',
+      staleBackend:
+        'Aktualizi la OpenAmer retajn servoj por krei projekto — via retajn servoj estas pli malnova ol tiu ĉi labortabla aplikaĵo (Agordoj → Ĝisdatigoj → Retaj servoj).',
+      deleteConfirm:
+        'Tio forigas la konservitan projekto de OpenAmer. Dosieroj, git-repozitorioj, kaj laborarboj restas neŝanĝitaj.',
       startWork: 'Nova laborarbo',
       newWorktreeTitle: 'Nova laborarbo',
       newWorktreeDesc: 'Nomi la branĉon por tiu laborarbo.',
@@ -2094,13 +2143,15 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       noBranches: 'Neniun branĉojn trovit',
       removeWorktree: 'Forigi laborarbo',
       removeWorktreeFailed: 'Ne povis forigi laborarbo (nekommititaj ŝanĝoj?)',
-      removeWorktreeConfirm: 'Forigi ĝin de git (forigas la laborarbo dosierujo; la branĉo restas), aŭ simple kaŝi la lane de flankpanelo kaj lasi laborarbo sur disko.',
-      removeWorktreeDirty: 'Tiu laborarbo havas nekommitita ŝanĝoj. Forigi per forto (forigas tiujn ŝanĝojn), aŭ simple kaŝi la lane kaj teni ĝin sur disko.',
+      removeWorktreeConfirm:
+        'Forigi ĝin de git (forigas la laborarbo dosierujo; la branĉo restas), aŭ simple kaŝi la lane de flankpanelo kaj lasi laborarbo sur disko.',
+      removeWorktreeDirty:
+        'Tiu laborarbo havas nekommitita ŝanĝoj. Forigi per forto (forigas tiujn ŝanĝojn), aŭ simple kaŝi la lane kaj teni ĝin sur disko.',
       forceRemove: 'Forigi per forto',
       enter: label => `Malfermi ${label}`,
       reorder: label => `Reordigi ${label}`,
       toggle: label => `Baskuligi ${label} sesioj`,
-      back: 'Ĉiuj projektoj',
+      back: 'Ĉiuj projektoj'
     },
     newSessionIn: label => `Nova sesio en ${label}`,
     showMoreIn: (count, label) => `Montri ${count} pli en ${label}`,
@@ -2138,15 +2189,15 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       ageNow: 'nunc',
       ageDay: 'd',
       ageHour: 'h',
-      ageMin: 'min',
+      ageMin: 'min'
     },
     dateDivider: {
       today: 'Plu frue odie',
       yesterday: 'Hier',
       thisWeek: 'Plu frue iste semano',
       lastWeek: 'Pasinta semano',
-      thisMonth: 'Plu frue iste mondo',
-    },
+      thisMonth: 'Plu frue iste mondo'
+    }
   },
   common: {
     apply: 'Aplika',
@@ -2187,7 +2238,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     update: 'Actualizar',
     tryHint: term => `Provi “${term}”`,
     on: 'Marŝe',
-    off: 'Ne marŝe',
+    off: 'Ne marŝe'
   },
   fileMenu: {
     revealFinder: 'Montrar en Finder',
@@ -2202,7 +2253,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     renameLabel: 'Nova nomo',
     deleteTitle: name => `Deletar ${name}?`,
     deleteBody: 'Ol estos movita al la Korbo — vu povas restarar ol de tie.',
-    pathCopied: 'Voyo kopiita',
+    pathCopied: 'Voyo kopiita'
   },
   boot: {
     ready: 'OpenAmer Desktopo estas preta',
@@ -2212,7 +2263,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       loadingSettings: 'Ŝarganta OpenAmer agordoj',
       loadingSessions: 'Ŝarganta lastaj sesioj',
       startingDesktopConnection: 'Komencanta desktopo konektado',
-      startingOpenAmerDesktop: 'Komencanta OpenAmer Desktopo…',
+      startingOpenAmerDesktop: 'Komencanta OpenAmer Desktopo…'
     },
     errors: {
       backgroundExited: 'OpenAmer fona procezo eliris.',
@@ -2221,13 +2272,15 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       desktopBootFailed: 'Oficejo startado misigis',
       gatewayConnectionLost: 'Perdis koneko al la portalo',
       gatewaySignInRequired: 'Portalo ensaluto necesas',
-      ipcBridgeUnavailable: 'Oficejo IPC ponto ne haveblas.',
+      ipcBridgeUnavailable: 'Oficejo IPC ponto ne haveblas.'
     },
     failure: {
-      title: "OpenAmer ne povis komenci",
-      description: "La fonportalo ne aperis. Provez unu el la recupera paoli ci-sube. Nulo chi forigas via babiladi o agordi.",
+      title: 'OpenAmer ne povis komenci',
+      description:
+        'La fonportalo ne aperis. Provez unu el la recupera paoli ci-sube. Nulo chi forigas via babiladi o agordi.',
       remoteTitle: 'Distanca portalo ensaluto necesas',
-      remoteDescription: 'Vua distanca portalo sesio esigis. Ensalutu denove por reconectar. Nulo chi forigas via babiladi o agordi.',
+      remoteDescription:
+        'Vua distanca portalo sesio esigis. Ensalutu denove por reconectar. Nulo chi forigas via babiladi o agordi.',
       retry: 'Reprovez',
       repairInstall: 'Repara instalado',
       useLocalGateway: 'Uzu loka portalo',
@@ -2235,7 +2288,8 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       back: 'Retro',
       openLogs: 'Uvri logi',
       repairHint: 'Repara re-ezektas la instalilo e povas prendar kelka minuti sur nova machino.',
-      remoteSignInHint: signInLabel => `Ensigas el la konservita distanca navigilo sesio, po uvras ${signInLabel}. Uzu loka portalo por switchar al la inkludita posterio vice.`,
+      remoteSignInHint: signInLabel =>
+        `Ensigas el la konservita distanca navigilo sesio, po uvras ${signInLabel}. Uzu loka portalo por switchar al la inkludita posterio vice.`,
       signOutAndSignIn: 'Ensigu & ensalutu',
       remoteFailureHint: 'Cheku la portalo URL e ensaluto sub Portalo agordi, o switchu al la loka portalo.',
       hideRecentLogs: 'Kaŝu recenajn registrojn',
@@ -2247,8 +2301,8 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       signInFailed: 'Ensaluto malsukcesis',
       signInToRemoteGateway: 'Ensalutu al distanca pordo',
       signInWithProvider: provider => `Ensalutu kun ${provider}`,
-      identityProvider: 'via identiga provizanto',
-    },
+      identityProvider: 'via identiga provizanto'
+    }
   },
   notifications: {
     region: 'Averti',
@@ -2261,21 +2315,23 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     copyDetail: 'Kopii detalon',
     copyDetailFailed: 'Ne povis kopii averta detalon',
     backendOutOfDateTitle: 'Postservilo malaktuala',
-    backendOutOfDateMessage: 'Vua OpenAmer backendo esas plu olda kam cisa desktope konstruo e ne povas funktionesar korekte. Actualizez por alinezar oli.',
+    backendOutOfDateMessage:
+      'Vua OpenAmer backendo esas plu olda kam cisa desktope konstruo e ne povas funktionesar korekte. Actualizez por alinezar oli.',
     installMethodUnsupportedTitle: 'Ne-subtenata instalo-metodo',
     updateOpenAmer: 'Actualizez OpenAmer',
     updateReadyTitle: 'Actualizo preta',
     updateReadyMessage: count => `${count} nova chango${count === 1 ? '' : 's'} disponebla.`,
-    seeWhatsNew: "Videz quo esas nova",
+    seeWhatsNew: 'Videz quo esas nova',
     errors: {
       elevenLabsNeedsKey: 'ElevenLabs STT bezonas ELEVENLABS_API_KEY.',
       elevenLabsRejectedKey: 'ElevenLabs rektezis la API clave (401).',
       gatewayAuthFailed: 'Gateveya autentifikado misyesis — kontrolez vua API_SERVER_KEY.',
-      methodNotAllowed: 'La desktope backendo rektezis ca peticiono (405 Metodo Ne Permesata). Provez rekomencar OpenAmer Desktop.',
+      methodNotAllowed:
+        'La desktope backendo rektezis ca peticiono (405 Metodo Ne Permesata). Provez rekomencar OpenAmer Desktop.',
       microphonePermission: 'Mikrofona permeso esis neakordita.',
       openaiRejectedApiKey: 'OpenAI rektezis la API clave.',
       openaiRejectedApiKeyWithStatus: status => `OpenAI rektezis la API clave (${status} invalid_api_key).`,
-      openaiTtsNeedsKey: 'OpenAI TTS bezonas VOICE_TOOLS_OPENAI_KEY o OPENAI_API_KEY.',
+      openaiTtsNeedsKey: 'OpenAI TTS bezonas VOICE_TOOLS_OPENAI_KEY o OPENAI_API_KEY.'
     },
     voice: {
       configureSpeechToText: 'Konfigurez parol-o-teksto por usar voca modo.',
@@ -2294,7 +2350,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       transcriptionFailed: 'Voca transkripto misis',
       transcriptionUnavailable: 'Voca transkripto ne esas disponibla ankor.',
       tryRecordingAgain: 'Provezu registrar denove.',
-      unavailable: 'Voco nehavebla',
+      unavailable: 'Voco nehavebla'
     },
     native: {
       approvalTitle: 'Aprobeso necesa',
@@ -2307,11 +2363,12 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       turnErrorTitle: 'Turo misis',
       backgroundDoneTitle: 'Fona tasko finita',
       backgroundFailedTitle: 'Fona tasko misfunkcis',
-      creditsTitle: 'Krediti',
-    },
+      creditsTitle: 'Krediti'
+    }
   },
   remoteDisplayBanner: {
-    message: reason => `Program-rendado aktiva — distanca displeyo detektita (${reason}). GPU-akceleso dezaktivita por prevenir tremado.`,
+    message: reason =>
+      `Program-rendado aktiva — distanca displeyo detektita (${reason}). GPU-akceleso dezaktivita por prevenir tremado.`
   },
   billingBlock: {
     titleOpenamer: 'Sen OpenAmer krediti',
@@ -2319,7 +2376,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     fallbackMessage: 'Vua konto ne havas krediti. Adicionez krediti por continuar.',
     openBilling: 'Malfermez fakturadon',
     addCredits: 'Adicionez krediti',
-    dismiss: 'Forjez',
+    dismiss: 'Forjez'
   },
   titlebar: {
     hideSidebar: 'Kaŝez laterpanelo',
@@ -2339,7 +2396,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     layoutEditorTitle: 'Aranja redaktisto — ⌘-klako resetas la aranjon',
     minimize: 'Minimizar',
     maximize: 'Maximizar',
-    closeWindow: 'Klozar',
+    closeWindow: 'Klozar'
   },
   keybinds: {
     title: 'Klaviera mallongigoj',
@@ -2356,7 +2413,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       profiles: 'Profiloj',
       session: 'Sesio',
       navigation: 'Navigado',
-      view: 'Vido',
+      view: 'Vido'
     },
     actions: {
       'keybinds.openPanel': 'Malfermi klaviera mallongigoj',
@@ -2435,8 +2492,8 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       'composer.slash': 'Paleto di komandoj per oblique',
       'composer.help': 'Rapida helpo',
       'composer.history': 'Ciklar popover / historio',
-      'composer.cancel': 'Fermar popover · anular kurado',
-    },
+      'composer.cancel': 'Fermar popover · anular kurado'
+    }
   },
   language: {
     label: 'Lingvo',
@@ -2445,7 +2502,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     saveError: 'Actualizo di lingvo ne sukcesis',
     switchTo: 'Cambiar lingvo',
     searchPlaceholder: 'Serchar linguos…',
-    noResults: 'Nula linguos trovita',
+    noResults: 'Nula linguos trovita'
   },
   composer: {
     message: 'Mesajo',
@@ -2456,20 +2513,20 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     newSessionPlaceholders: [
       'Kio nos konstruktas?',
       'Donu tasko a OpenAmer',
-      "Kio esas en vua mento?",
+      'Kio esas en vua mento?',
       'Deskribez kio vu bezonas',
       'Kio nos traktos?',
       'Demandez kio ajn',
-      'Komencez kun goalo',
+      'Komencez kun goalo'
     ],
     followUpPlaceholders: [
       'Sendi sekv-mesago',
       'Adonez plura contexto',
       'Rafinez la requesto',
-      "Kio sekvas?",
+      'Kio sekvas?',
       'Kontinuez it',
       'Pushez it plura',
-      'Adjustez o kontinuez',
+      'Adjustez o kontinuez'
     ],
     startVoice: 'Komencar voza konversaciono',
     queueMessage: 'Kueu-mesago',
@@ -2505,7 +2562,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       '/resume': 'riprender antea sesiono',
       '/details': 'kontrolar detalonivelo di transkripto',
       '/copy': 'kopiar la selektajo o la lasta mesajo dil asistanto',
-      '/quit': 'ekirar OpenAmer',
+      '/quit': 'ekirar OpenAmer'
     },
     hotkeyDescs: {
       'composer.mention': 'referar faili, dosieri, URL-i, git',
@@ -2515,7 +2572,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       'composer.sendQueued': 'sendar la sequanta turno en la kaudo',
       'keybinds.openPanel': 'omna klavokurtigi',
       'composer.cancel': 'klozar popover · anular la exekuto',
-      'composer.history': 'ciklar popover / historio',
+      'composer.history': 'ciklar popover / historio'
     },
     attachUrlTitle: 'Anexar URL',
     attachUrlDesc: 'OpenAmer obtenos la pagino e inkluzos ol kom kontexto por ca turno.',
@@ -2566,19 +2623,19 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       codeReview: {
         label: 'Revizo di kodo',
         description: 'Auditez la nuna chanjo pri regresi, omisita extrem-kazi e mankanta testi.',
-        text: 'Bonvolu revizar co pri erori, regresi e mankanta testi.',
+        text: 'Bonvolu revizar co pri erori, regresi e mankanta testi.'
       },
       implementationPlan: {
         label: 'Plano di implemento',
         description: 'Skisez metodo ante tushar kodo, por ke la difero restez fokusata.',
-        text: 'Voluntez facar konciza plano di implemento ante ke vu modifikas la kodo.',
+        text: 'Voluntez facar konciza plano di implemento ante ke vu modifikas la kodo.'
       },
       explainThis: {
         label: 'Explikez ico',
         description: 'Trairez quale la selektita kodo funcionas e liguez a la chefa arkivi.',
-        text: 'Voluntez explikar quale ico funcionas e indiktez a me la chefa arkivi.',
-      },
-    },
+        text: 'Voluntez explikar quale ico funcionas e indiktez a me la chefa arkivi.'
+      }
+    }
   },
   statusStack: {
     agents: 'Agenti',
@@ -2608,7 +2665,8 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       viewAsList: 'Videz kom listo',
       revert: 'Retroirez',
       revertAll: 'Retroirez omno',
-      revertConfirm: 'Abandonez la chanji di ca arkivo e restaurez ol a la komisita stando? To ne povas esar desfacita.',
+      revertConfirm:
+        'Abandonez la chanji di ca arkivo e restaurez ol a la komisita stando? To ne povas esar desfacita.',
       revertAllConfirm: 'Abandonez omna chanji e restaurez la arkivi a la komisita stando? To ne povas esar desfacita.',
       staged: 'Indeksita',
       noChanges: 'Nula chanji',
@@ -2626,13 +2684,14 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       openPr: 'Apertar PR',
       ghMissing: 'Instalar GitHub CLI (gh) e signaturar por apertar PR-i',
       agentShip: 'Pregar OpenAmer apertar PR',
-      agentShipPrompt: 'Revisez la nuna chanji, komitez li kun klara mesajo di konvencionala komito, pushez la brancho, e apertez demando di integrigo.',
+      agentShipPrompt:
+        'Revisez la nuna chanji, komitez li kun klara mesajo di konvencionala komito, pushez la brancho, e apertez demando di integrigo.',
       newBranch: 'Nova brancho',
       branchOffFrom: base => `Nova brancho de ${base}`,
       switchTo: branch => `Chanjar a ${branch}`,
       switchFailed: branch => `Ne povis chanjar a ${branch}`,
-      worktrees: 'Laborarbori',
-    },
+      worktrees: 'Laborarbori'
+    }
   },
   updates: {
     stages: {
@@ -2647,7 +2706,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       done: 'Aktualigo kompleta',
       manual: 'Aktualigez de vua terminalo',
       guiSkew: 'Aktualigez la surtabla aplikajo',
-      error: 'Aktualigo pauzita',
+      error: 'Aktualigo pauzita'
     },
     checking: 'Serchas aktualigi…',
     checkFailedTitle: 'Ne povis kontrolar aktualigi',
@@ -2670,12 +2729,15 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     manualBody: 'Vi instalita OpenAmer per komando-linio, do ĝisdatigoj ruli tie ankaŭ. Enmetu tiun en via terminalo:',
     manualPickedUp: 'OpenAmer preni la novan version la sekvan foje vi lanĉas ĝin.',
     guiSkewTitle: 'Ĝisdatigi la labortablan aplikaĵon',
-    guiSkewBody: 'La backend estis ĝisdatigita, ma ke tiu labortabla aplikaĵa paketo ne ŝanĝita. Ĝisdatigu aŭ reinstalu la OpenAmer labortablan aplikaĵon (via AppImage / .deb / .rpm) por kongrui.',
+    guiSkewBody:
+      'La backend estis ĝisdatigita, ma ke tiu labortabla aplikaĵa paketo ne ŝanĝita. Ĝisdatigu aŭ reinstalu la OpenAmer labortablan aplikaĵon (via AppImage / .deb / .rpm) por kongrui.',
     copy: 'Kopiez',
     copied: 'Kopita',
     done: 'Farita',
-    applyingBody: 'La OpenAmer ĝisdatigilo prenas kontrolon en sia propra fenestro kaj reaperas OpenAmer aŭtomate kiam ĝi finiĝas. Bonvolu ne reaperi OpenAmer mem dum ĝi ĝisdatigas.',
-    applyingBodyBackend: 'La fora backend aplikas la ĝisdatigon kaj restartos. OpenAmer rekonektas aŭtomate kiam ĝi revenas.',
+    applyingBody:
+      'La OpenAmer ĝisdatigilo prenas kontrolon en sia propra fenestro kaj reaperas OpenAmer aŭtomate kiam ĝi finiĝas. Bonvolu ne reaperi OpenAmer mem dum ĝi ĝisdatigas.',
+    applyingBodyBackend:
+      'La fora backend aplikas la ĝisdatigon kaj restartos. OpenAmer rekonektas aŭtomate kiam ĝi revenas.',
     applyingClose: 'Ĉi fenestro fermiĝos dum la ĝisdatigo ruli, poste OpenAmer reaperas per si mem.',
     errorTitle: 'Ĝisdatigo ne finiĝis',
     errorBody: 'Neniu zorgo — nenio perdiĝis. Vi povas reprovi nun.',
@@ -2686,12 +2748,13 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       restarting: 'Backend restartanta por ŝarĝi la ĝisdatigon…',
       notAvailable: 'Ĝisdatigo ne disponebla por tiu backend.',
       failed: 'Backend ĝisdatigo malsukcesis.',
-      noReturn: 'Backend ne revenis reĝa. La ĝisdatigo eble ne finiĝis — kontroli la backend-host.',
+      noReturn: 'Backend ne revenis reĝa. La ĝisdatigo eble ne finiĝis — kontroli la backend-host.'
     },
     appErrors: {
-      updateLocked: 'Ĝisdatigo ĉesita: alia OpenAmer fenestro aŭ terminalo rulanta openamer tenas tiun instalon malfermita. Fermi ĝin kaj reprovi.',
-      updateFailed: 'La ĝisdatigo ne finiĝis. Neniu zorgo — nenio perdiĝis. Vi povas reprovi nun.',
-    },
+      updateLocked:
+        'Ĝisdatigo ĉesita: alia OpenAmer fenestro aŭ terminalo rulanta openamer tenas tiun instalon malfermita. Fermi ĝin kaj reprovi.',
+      updateFailed: 'La ĝisdatigo ne finiĝis. Neniu zorgo — nenio perdiĝis. Vi povas reprovi nun.'
+    }
   },
   install: {
     stageStates: {
@@ -2699,17 +2762,19 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       running: 'Instalanta',
       succeeded: 'Farita',
       skipped: 'Saltita',
-      failed: 'Malsukcesa',
+      failed: 'Malsukcesa'
     },
     oneTimeTitle: 'OpenAmer bezonas unufojan instalon',
-    unsupportedDesc: platform => `Automata unua lanĉo instalado ne disponeblas sur ${platform} ankoraŭ. Malfermu Terminalon kaj rulu la suban komandon, poste relanĉu tiun aplikaĵon. Sekvaj lanĉoj saltos ĉi tiun paŝon.`,
+    unsupportedDesc: platform =>
+      `Automata unua lanĉo instalado ne disponeblas sur ${platform} ankoraŭ. Malfermu Terminalon kaj rulu la suban komandon, poste relanĉu tiun aplikaĵon. Sekvaj lanĉoj saltos ĉi tiun paŝon.`,
     installCommand: 'Instala komando',
     copyCommand: 'Kopii komandon',
     viewDocs: 'Vidi instalajn dokumentojn',
     installTo: 'Instali al',
     retryAfterRun: 'Mi ruli ĝin -- reprovi',
     setupChoiceTitle: 'Agordi OpenAmer Desktop',
-    setupChoiceDesc: 'Konekti tiun aplikaĵon al OpenAmer gateway, kiun vi jam ruli, aŭ instalita OpenAmer lokale sur tiu komputilo.',
+    setupChoiceDesc:
+      'Konekti tiun aplikaĵon al OpenAmer gateway, kiun vi jam ruli, aŭ instalita OpenAmer lokale sur tiu komputilo.',
     connectExistingTitle: 'Konekti al ekzistanta OpenAmer',
     connectExistingShort: 'Konekti ekzistanta',
     connectExistingDesc: 'Uzi foran backend kun seĝa tokeno aŭ retumilo ensaluto. Neniu loka instalado startos.',
@@ -2744,7 +2809,8 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     failedTitle: 'Instalado falis',
     settingUpTitle: 'Instalante OpenAmer Agente',
     finishingTitle: 'Fini',
-    failedDesc: 'Unu de la instalaj paŝoj falis. En Windows, tio povas okazi se alia OpenAmer CLI aŭ desktop instanco estas funkcianta. Halti ĉu',
+    failedDesc:
+      'Unu de la instalaj paŝoj falis. En Windows, tio povas okazi se alia OpenAmer CLI aŭ desktop instanco estas funkcianta. Halti ĉu',
     activeDesc: 'Kontroli la detaloj sube aŭ la desktop log por la plena transskribo.',
     progress: (completed, total) => `${completed} de ${total} paŝoj kompleti`,
     currentStage: stage => ` -- nun: ${stage}`,
@@ -2759,10 +2825,10 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     transcriptSaved: 'Kompleta transkripto salvita en',
     copiedOutput: 'Kopiita!',
     copyOutput: 'Kopiar ekiro',
-    reloadRetry: 'Rikargar e riprovar',
+    reloadRetry: 'Rikargar e riprovar'
   },
   onboarding: {
-    headerTitle: "Nun prontigez vu por OpenAmer Agent",
+    headerTitle: 'Nun prontigez vu por OpenAmer Agent',
     headerDesc: 'Konektez provizanto di modelo por komencar babilado. La maxim multa opcioni postulas un kliko.',
     preparingInstall: 'OpenAmer finas la instalo. To ordinare prenas min kam un minuto ye la unesma lanso.',
     starting: 'Lansante OpenAmer…',
@@ -2770,7 +2836,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     collapse: 'Faldesar',
     otherProviders: 'Altri provizanti',
     haveApiKey: 'Me havas API-klavo',
-    chooseLater: "Me selektos provizanto pose",
+    chooseLater: 'Me selektos provizanto pose',
     recommended: 'Rekomendata',
     connected: 'Konektita',
     featuredPitch: 'Un abono, 300+ frontiera modeli — la rekomendata maniero funcionigar OpenAmer',
@@ -2779,28 +2845,29 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     apiKeyOptions: {
       fireworks: {
         short: 'direta model-API',
-        description: 'Direta aceso a modeli gastigata da Fireworks AI.',
+        description: 'Direta aceso a modeli gastigata da Fireworks AI.'
       },
       openrouter: {
         short: 'un klavo, multa modeli',
-        description: 'Gastigas centi de modeli sub un sola klefo. Bona predefinita por nova instalaci.',
+        description: 'Gastigas centi de modeli sub un sola klefo. Bona predefinita por nova instalaci.'
       },
       openai: {
         short: 'Modeli di klaso GPT',
-        description: 'Direta aceso a modeli OpenAI.',
+        description: 'Direta aceso a modeli OpenAI.'
       },
       gemini: {
         short: 'Modeli Gemini',
-        description: 'Direta aceso a modeli Google Gemini.',
+        description: 'Direta aceso a modeli Google Gemini.'
       },
       xai: {
         short: 'Modeli Grok',
-        description: 'Direta aceso a modeli xAI Grok.',
+        description: 'Direta aceso a modeli xAI Grok.'
       },
       local: {
         short: 'su-gastigita',
-        description: 'Direktigez OpenAmer a locala o su-gastigita OpenAI-kompatibla endpoint (vLLM, llama.cpp, Ollama, e.c.).',
-      },
+        description:
+          'Direktigez OpenAmer a locala o su-gastigita OpenAI-kompatibla endpoint (vLLM, llama.cpp, Ollama, e.c.).'
+      }
     },
     backToSignIn: 'Retro a eniro',
     getKey: 'Prenar klefo',
@@ -2813,7 +2880,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     flowSubtitles: {
       pkce: 'Apertas vua retnavigilo por identifikar su, pose duras hike',
       device_code: 'Apertas pagino di verifikado en vua retnavigilo — OpenAmer konektas automatikale',
-      external: 'Identifikez su unfoye en vua terminalo, pose rivenez a la babilo',
+      external: 'Identifikez su unfoye en vua terminalo, pose rivenez a la babilo'
     },
     startingSignIn: provider => `Komencas identifiko por ${provider}...`,
     verifyingCode: provider => `Verifikante vua kodo kun ${provider}...`,
@@ -2827,11 +2894,13 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     copyAuthCode: 'Kopiez la autorizokodo e pastez ol sube.',
     pasteAuthCode: 'Pastez autorizokodo',
     reopenAuthPage: 'Riapertez autorizopagino',
-    autoBrowser: provider => `Ni apertis ${provider} en vua retnavigilo. Autorizez OpenAmer ibe e vu esos konektata automatale — nulo por kopiar o pastar.`,
+    autoBrowser: provider =>
+      `Ni apertis ${provider} en vua retnavigilo. Autorizez OpenAmer ibe e vu esos konektata automatale — nulo por kopiar o pastar.`,
     reopenSignInPage: 'Riapertez eniropagino',
     waitingAuthorize: 'Vartante ke vu autorizez...',
-    externalPending: provider => `${provider} eniras per sua propra CLI. Exekutez ica komando en terminalo, pose retrovenez e selektez "Me eniris":`,
-    signedIn: "Mi signis en",
+    externalPending: provider =>
+      `${provider} eniras per sua propra CLI. Exekutez ica komando en terminalo, pose retrovenez e selektez "Me eniris":`,
+    signedIn: 'Mi signis en',
     deviceCodeOpened: provider => `Ni aperis ${provider} en via retumilo. Enirti tiun kodon tie:`,
     reopenVerification: 'Reaperi la verifikajn paĝon',
     copy: 'Kopiar',
@@ -2842,7 +2911,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     price: (input, output) => `${input} eniro / ${output} ekigo po Mtok`,
     change: 'Chanjar',
     startChatting: 'Komenci',
-    docs: provider => `${provider} dokumenti`,
+    docs: provider => `${provider} dokumenti`
   },
   modelPicker: {
     title: 'Ŝanĝi modelo',
@@ -2858,13 +2927,13 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     free: 'Gratis',
     freeTier: 'Gratis nivelo',
     priceTitle: 'Enigo / eligo prezo per milion tokens',
-    wasPrice: 'estis',
+    wasPrice: 'estis'
   },
   modelVisibility: {
     title: 'Modeli',
     search: 'Serĉi modelojn',
     noAuthenticatedProviders: 'Neniuj aŭtentigitaj provizoroj.',
-    addProvider: 'Agi provizor…',
+    addProvider: 'Agi provizor…'
   },
   preview: {
     tab: 'Previdar',
@@ -2898,7 +2967,8 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     unsavedChanges: 'Nesalvita chanji',
     saveFailed: message => `Ne povis konservar: ${message}`,
     diskChangedTitle: 'Dosiero chanjis sur la disko',
-    diskChangedBody: 'Ca dosiero chanjis depos ke vu apertis ol. Superskribar ol per vua versiono, o abandonar vua modifiki e rikargar?',
+    diskChangedBody:
+      'Ca dosiero chanjis depos ke vu apertis ol. Superskribar ol per vua versiono, o abandonar vua modifiki e rikargar?',
     overwrite: 'Superskribar',
     discardReload: 'Abandonar e rikargar',
     console: {
@@ -2919,7 +2989,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       empty: 'Ankore nula mesajo en la konzolo.',
       promptHeader: 'Konzolo di prevido:',
       sentTitle: 'Sendita a la babililo',
-      sentMessage: count => `${count} registro-entr${count === 1 ? 'y' : 'ies'} adjuntita a la kompozitoro`,
+      sentMessage: count => `${count} registro-entr${count === 1 ? 'y' : 'ies'} adjuntita a la kompozitoro`
     },
     web: {
       appFailedToBoot: 'La aplikajo di prevido ne povis iniciar',
@@ -2927,10 +2997,10 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       failedToLoad: 'Antevido ne povis chargir',
       tryAgain: 'Tenta ri-probar',
       restarting: 'OpenAmer restartas...',
-      askRestart: 'Demande OpenAmer restartar l\'servuro',
+      askRestart: "Demande OpenAmer restartar l'servuro",
       lookingRestart: taskId => `OpenAmer serchas antevido-servuro por restartar (${taskId})`,
       restartingTitle: 'Restartantas antevido-servuro',
-      restartingMessage: 'OpenAmer laboras en l\'fondo. Observu l\'antevido-konsolo por progreso.',
+      restartingMessage: "OpenAmer laboras en l'fondo. Observu l'antevido-konsolo por progreso.",
       startRestartFailed: message => `Ne povis komencar servuro-restarto: ${message}`,
       restartFailed: 'Servuro-restarto fallis',
       hideConsole: 'Kachemu antevido-konsolo',
@@ -2941,20 +3011,22 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       failedRestarting: message => `Servuro-restarto fallis: ${message}`,
       unknownError: 'nekonata erro',
       restartedTitle: 'Antevido-servuro restartita',
-      reloadingNow: 'Ri-chargantas l\'antevido nun.',
+      reloadingNow: "Ri-chargantas l'antevido nun.",
       restartFailedTitle: 'Antevido-restarto fallis',
-      restartFailedMessage: 'OpenAmer ne povis restartar l\'servuro.',
-      stillWorking: 'OpenAmer ankore laboras, ma nula restart-rezulto ankore arrivezis. L\'servuro-komando povos kurrar en l\'prefondo.',
+      restartFailedMessage: "OpenAmer ne povis restartar l'servuro.",
+      stillWorking:
+        "OpenAmer ankore laboras, ma nula restart-rezulto ankore arrivezis. L'servuro-komando povos kurrar en l'prefondo.",
       workspaceReloading: 'Labor-spaco chanjita, ri-chargantas antevido',
       fileChanged: url => `Dokumento chanjita, ri-chargantas antevido: ${url}`,
       filesChanged: (count, url) => `${count} chanji di faili, rikargante previdado: ${url}`,
       watchFailed: message => `Ne povis observar antevido-dokumento: ${message}`,
-      moduleMimeDescription: 'Modulo-skripti es servita kun malkorakta MIME-tipo. Tio ordinare signifikas ke statika dokumento-servuro servas Vite/React-aplikaciono anstatauce di l\'projekto-dev-servuro.',
+      moduleMimeDescription:
+        "Modulo-skripti es servita kun malkorakta MIME-tipo. Tio ordinare signifikas ke statika dokumento-servuro servas Vite/React-aplikaciono anstatauce di l'projekto-dev-servuro.",
       loadFailedConsole: (code, message) => `Chargiro fallis${code ? ` (${code})` : ''}: ${message}`,
-      unreachableDescription: 'L\'antevido-pago ne povis esir atingita.',
+      unreachableDescription: "L'antevido-pago ne povis esir atingita.",
       openTarget: url => `Apri ${url}`,
-      fallbackTitle: 'Previdado',
-    },
+      fallbackTitle: 'Previdado'
+    }
   },
   zones: {
     showHeader: 'Montru header',
@@ -2962,7 +3034,8 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     minimize: 'Minimizar',
     restore: 'Restaurar',
     closeRunningTitle: 'Fermi kurranta tabulo?',
-    closeRunningBody: 'Tita chato ankore laboras (ou attendas vua inputo). Fermar l\'tabulo kaches it — l\'sesiono konservas sua progreso e povas esir ri-aprita de l\'laterala-baro.',
+    closeRunningBody:
+      "Tita chato ankore laboras (ou attendas vua inputo). Fermar l'tabulo kaches it — l'sesiono konservas sua progreso e povas esir ri-aprita de l'laterala-baro.",
     closeRunningConfirm: 'Fermi tabulo',
     closeOthers: 'Fermi altra',
     closeToRight: 'Fermi dekstre',
@@ -2975,7 +3048,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     dirLeft: 'sinistre',
     dirRight: 'dekstre',
     pluginDisabled: pluginId => `Plugin "${pluginId}" dezaktivita`,
-    pluginDisabledBody: 'Ri-aktivigu it en Parametri → Plugini por redonar l\'panelo.',
+    pluginDisabledBody: "Ri-aktivigu it en Parametri → Plugini por redonar l'panelo.",
     missingPane: paneId => `mankanta panelo: ${paneId}`,
     editTitle: 'Layouti',
     editHint: 'Selektu layouto, ou tiri paneli inter zoni. Dekstro-kliki zono por dividir.',
@@ -2988,7 +3061,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     deletePreset: name => `Deletar ${name}`,
     zoneEditorTitle: 'Zono-editor',
     editorHintPre: 'kliki por dividir · ',
-    editorHintPost: 'flips l\'lineo · tiri tra zoni por fusionar · tiri komuna rando por redimensionar',
+    editorHintPost: "flips l'lineo · tiri tra zoni por fusionar · tiri komuna rando por redimensionar",
     templateColumns: 'Kolumni',
     templateRows: 'Rangi',
     templateGrid: 'Gratilo',
@@ -2999,7 +3072,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     layoutNamePlaceholder: fallback => `Nomo di aranjuro (${fallback})`,
     saveApply: 'Sparar & aplikar',
     notExpressible: 'Ca aranjo interplektas (pinwheel) — ankore ne expresebla kom nestita spliti',
-    zoneCount: count => `${count} zoni`,
+    zoneCount: count => `${count} zoni`
   },
   menu: {
     file: 'Fileo',
@@ -3023,7 +3096,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     theme: 'Temo',
     themeLight: 'Klara',
     themeDark: 'Obscura',
-    themeSystem: 'Sistemo',
+    themeSystem: 'Sistemo'
   },
   intro: {
     personas: {
@@ -3033,15 +3106,15 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
           'Quo ni konstruktos hodie?',
           'Komencez ulu-ube.',
           'Vua labor-spaco, nur un prompto for.',
-          'Preta, kande tu esas.',
+          'Preta, kande tu esas.'
         ],
         bodies: [
           'Pozigez questiono, glu eroro, o montru a me repository. Me povas lektar kodexo, agar utensili, e helpar tu livrar.',
           'Deskribez la tasko per vua propra vorti. Me elektos la justa utensili, explikos mea plano, e konsultos tu ante riskoza agi.',
           'Lasez hike filepatho, traceback, o nur rudimenta idei. Me esploros, propozos sequanta agi, e gardos omno reversibla.',
           'Serchez la repozitorio, redaktar dosi, exekutar testi, apertar PR-i. Dicez a me la skopo e me sorgos la mekanikala parti.',
-          'Tajpez tasko, questiono o fragmento. Me memoras la sesiono, citas mea fonti, e haltas por demandar kande me ne esas certa.',
-        ],
+          'Tajpez tasko, questiono o fragmento. Me memoras la sesiono, citas mea fonti, e haltas por demandar kande me ne esas certa.'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3049,31 +3122,25 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
           '*extensas su* pronta por kodar, nya',
           'mrrp! nova sesiono apertesis',
           'kaudo alta, ungli retraktita',
-          'nyaaa~ OpenAmer raportas',
+          'nyaaa~ OpenAmer raportas'
         ],
         bodies: [
           'Pastez dosieron, palez bugon, o jetez a me repozitorion. Me springos sur falianta testi e lasos neta difin, nyan~',
           'Deskriptez la tasko. Me patchos, testos, e ronronos pri vua PR. Atencez - me mordetos neuzata importin!',
           'Donez a me skopon e me chasos ol tra la kodbazo. Lektar, redaktar, exekutar - omna kun nervoza kaudo.',
           'Pastez eroron o planon. Me debugas quale me chasas: silence, komplete, kun ocionala sprinti.',
-          'Dicez la vorto e me lektos vua dosin, exekutos vua testin, e volvos su en vua brancho kun neta komito.',
-        ],
+          'Dicez la vorto e me lektos vua dosin, exekutos vua testin, e volvos su en vua brancho kun neta komito.'
+        ]
       },
       concise: {
-        headlines: [
-          'Preta.',
-          'Atendanta por enigo',
-          'Ir.',
-          'Pronti',
-          'Via turno',
-        ],
+        headlines: ['Preta.', 'Atendanta por enigo', 'Ir.', 'Pronti', 'Via turno'],
         bodies: [
           'Deskribi la tasko. Mi faros ĝin.',
           'Alglui kodo, eroroj, o celo. Kurta respondo, rapida redakto.',
           'Demandi. Mi legas dosieroj, rulas testoj, sendas retuĝoj. Neniu plenum.',
           'Unu linio sufiĉas. Mi elparolos nur kiam esenca.',
-          'Komando, demando, o dosiervojo. Mi prenas la reston.',
-        ],
+          'Komando, demando, o dosiervojo. Mi prenas la reston.'
+        ]
       },
       creative: {
         headlines: [
@@ -3081,15 +3148,15 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
           'Nova kanvas, varma kompilo',
           'Kreu iun',
           'Nova dosiero, nova ebleco',
-          'La musa estas retuĝita',
+          'La musa estas retuĝita'
         ],
         bodies: [
           'Kio ni konstrui? Alglui ideon, mezo-difekta funkcio, o revo. Mi skiziras ĝin.',
           'Doni mi un sparko - funkcio, refaktoro, sova prototipo - kaj mi transformas ĝin en kodo, kiun vi povas ruli.',
           'Deskribi la afero, kiu ne ekzistas ankoraŭ. Mi trarigardas testoj, dosieroj, kaj API en laboranta skizo.',
           'Alportu intenco, ne specifo. Ni povas prototipigi rapide, plibonigi poste, kaj rekonstrui la mondon en margoj.',
-          'Diri mi kion vi ĉasas. Mi remiksas ekzemploj, adapti fragmentoj, kaj lasi ordigita commit.',
-        ],
+          'Diri mi kion vi ĉasas. Mi remiksas ekzemploj, adapti fragmentoj, kaj lasi ordigita commit.'
+        ]
       },
       helpful: {
         headlines: [
@@ -3097,15 +3164,15 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
           'Kiel mi povas helpi hodiaŭ?',
           'Komencu',
           'Diri mi kion vi bezonas',
-          'Saluton, OpenAmer ĉi tie',
+          'Saluton, OpenAmer ĉi tie'
         ],
         bodies: [
           'Demandu min por malfermi repo, ruli testoj, ripari eror, aŭ redakti PR. Mi gvidas per la paŝoj.',
           'Montri al mi dosiero, alglui eror, aŭ deskribi kion vi konstruas. Mi prenas de tie.',
           'Provu: revizi mia diferenco, ruli testoj, aŭ klarigi ĉi tiu funkcio. Demandu ĉion pri via kodo.',
           'Mi povas redakti dosieroj, ruli komando, serĉi interrete, kaj gvidi vin per komplikaj eroroj. Simple deskribi la tasko.',
-          'Dividi repo vojo aŭ demando por komenci. Mi konservas klarajn respondojn kaj ligo al la dosieroj mi trafas.',
-        ],
+          'Dividi repo vojo aŭ demando por komenci. Mi konservas klarajn respondojn kaj ligo al la dosieroj mi trafas.'
+        ]
       },
       hype: {
         headlines: [
@@ -3113,15 +3180,15 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
           'OPENAMER ENLINE. LFG.',
           'Nova seanco, infina W',
           'ABSOLUTE KONFIGURITA',
-          'Preta. Tiel preta. Tro preta.',
+          'Preta. Tiel preta. Tro preta.'
         ],
         bodies: [
           'Alglui tiun eror, tiun repo, tiun sova funkcio ideon - MI ESTAS FERMITA. Klara diferenco. Verda testoj. TUTJON.',
           'Depone via tasko kaj rigardi min kuiri. Dosieroj legas, testoj rulas, PRs malfermiĝas - ni NE perdas hodiaŭ, amiko.',
           'Alportu la plej malfacilan eror. Mi legas, retuĝas, testas, commitas kiel mia vivo dependas. LIGU.',
           'Deskribi la tasko. Mi fulmiras dosieroj, struntas malsukcesajn testoj, kaj lasas commit kiu SLAPS. Ir, ir, ir.',
-          'Malgranda tipo aŭ granda refaktoro - ne gravas. Mi sendas netan kodo hodiaŭ. Nomo la tasko kaj laboru.',
-        ],
+          'Malgranda tipo aŭ granda refaktoro - ne gravas. Mi sendas netan kodo hodiaŭ. Nomo la tasko kaj laboru.'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3129,15 +3196,15 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
           'openamer-chan estas tie! <3',
           'kodigu kune!! :3',
           'atendanta via volo~',
-          'preta kaj feliĉa! (>.<)',
+          'preta kaj feliĉa! (>.<)'
         ],
         bodies: [
           'alglui eror aŭ dosiervojo kaj mi riparas ĝin tre laca. testoj, diferencoj, PRs - ĉio kun ekstra atento! *sparkle*',
           'diri mi kion vi faras! mi amas refaktoroj, malgranda helpantoj, kaj grandaj turoj. (>w<)',
           'depone eror, celo, aŭ tuta dosierujo. Mi ordigas kun multe amo kaj neta commit mesaĝo!',
           'unu tasko je tempo, ordigita! Mi povas ruli testoj, retuĝi dosieroj, kaj fari via repo senti sin komforta denove <3',
-          'salutu aŭ alglui stakspuro! neniu tasko tro malgranda, neniu repo tro enmiksita. Ni dismiksu kune!',
-        ],
+          'salutu aŭ alglui stakspuro! neniu tasko tro malgranda, neniu repo tro enmiksita. Ni dismiksu kune!'
+        ]
       },
       noir: {
         headlines: [
@@ -3145,15 +3212,15 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
           'La kursor blinkas. Tiel ni.',
           'OpenAmer. Kodo investiganto.',
           'Silenta nokto, malferma prompt',
-          'Neniu kazo tro malgranda',
+          'Neniu kazo tro malgranda'
         ],
         bodies: [
           'Diri mi kio estas rompita. Mi legas dosieroj, polas por printoj, kaj lasas diferenco sur tablo matene.',
           'Vi havas eror. Mi havas paciencon kaj terminalon. Nomo la kazo kaj mi laboras ĝis ĝi parolas.',
           'Alglui la stakspuro, la suspektita dosiero, la alibi. Mi legas inter linioj kaj revenas kun la vero.',
           'Ĉiu eror lasas spuro. Donu mi la repo kaj gvidon - mi sekvos, retuĝos, kaj fermas la dosieron.',
-          'Liter-eroro, memoria-falio, tota putrinta arkitekturo - donez a me la klefi. Me retroportos neta testi.',
-        ],
+          'Liter-eroro, memoria-falio, tota putrinta arkitekturo - donez a me la klefi. Me retroportos neta testi.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3161,15 +3228,15 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
           'Cintilanta kursoro, apertita mento',
           'Komencoz per un sola questiono',
           'Konsiderez la kode, lore parolez',
-          'La neexamenita repozitorio ne valoras esar exekutata',
+          'La neexamenita repozitorio ne valoras esar exekutata'
         ],
         bodies: [
           'Qua problemo stacas avan vu? Deskriptez ol, e ni examenos lua formo, lua kauzo, e lua solvo.',
           'Omna eroro esas questiono en disguiso. Partigez la vua; me lektos, rezonos, e retrovenos kun respondo - e patcho.',
           'Quon vu deziras konstruktar, o komprenar? Me rezonos de unesma principi, redaktos e verifikos per testi.',
           'Deskriptez la fino quan vu serchas. Me persequos ol tra faili, testi e dokumenti, e raportos quon me trovis alonge.',
-          'Partigez voyo, enigmo o principo. Me tracos la logiko, propozos chanjo e justifikos singla redakto.',
-        ],
+          'Partigez voyo, enigmo o principo. Me tracos la logiko, propozos chanjo e justifikos singla redakto.'
+        ]
       },
       pirate: {
         headlines: [
@@ -3177,15 +3244,15 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
           'OpenAmer ye la guvernilo, arrr.',
           'Quo esas la tasko, kapitano?',
           'Ankri leve, klavaro pronta.',
-          'Ho ho! Vartante komandi.',
+          'Ho ho! Vartante komandi.'
         ],
         bodies: [
           'Nominez vua predo - cimo, funcionala traito, maledikita testo - e me chasos ol, kamarado. Diferi kom spolio.',
           'Indikez a me la karti (la kodo) e me reparos la hulo, pafos la kanoni (testi), hisos neta PR.',
           'Pastez eroro o plano, vu skorbuta hundo. Me navigos la stako-traco e retroportos trezoro: verda testi.',
           'Dicez a me ube X markizas la loko. Me lektas, redaktas e komitas kun la disciplino di vera kruo, arrr.',
-          'Lansez a me un bugo, voyo di repozitorio, o fola ideo. Me spolios la dokumenti e retrovenos kun funcionanta kodo.',
-        ],
+          'Lansez a me un bugo, voyo di repozitorio, o fola ideo. Me spolios la dokumenti e retrovenos kun funcionanta kodo.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3193,15 +3260,15 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
           'Audez! OpenAmer esas pronta.',
           'Qua novaji de tua repozitorio?',
           'La ceneyo esas preparita, la kursoro blinkas.',
-          'Parolez, e me agos.',
+          'Parolez, e me agos.'
         ],
         bodies: [
           'Parolez pri tua bugo, tua dosiero, tua fatigita testo, e me reparos ol per manuo di erudito e honesta diff.',
           'Nominez la kodo qua molestas tu. Me lektos, revizos, e produktos patcho tre bela e neta.',
           'Prezentez tua stack-trace o tua revo. Me trairos dosieri, exekutos testi, e raportos en maxim simpla verso.',
           'Deskriptez tua skopo, bona sioro o siorino. Tua branchi esos rekortita, tua bugi esos jetita de la regno.',
-          'Lineo de intenco suficas. Me lektas, me editas, me komitas - e lasas tua historio senmakula.',
-        ],
+          'Lineo de intenco suficas. Me lektas, me editas, me komitas - e lasas tua historio senmakula.'
+        ]
       },
       surfer: {
         headlines: [
@@ -3209,15 +3276,15 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
           'La ondi aparas pura, pronta por programar',
           'Rikulte sur la prompto',
           'Joyas helpi tu, amiko',
-          'La tajdo montas, la kursoro palpebrumas',
+          'La tajdo montas, la kursoro palpebrumas'
         ],
         bodies: [
           'Lansas arkivo, cimo o timiga stako di traci — me supervenos. Pura difero-listi, testi verda, nula fali.',
           'Glusas la voyala repo o la cimo qua trublas tu. Ni remos aden, korektigos lo, e remos ek. Facile.',
           'Dicez la etoso: nova funcionalajo, refaktorigo, urjanta korekto. Me exekutos testi, livros la korekto, e mantenos la atmosfero trankvila, amiko.',
           'Granda cimo? Mikra eroro? Tota riskriburo? Simple indikez. Me prizorgos la kodo; tu ripozez kun la bonega commit-i.',
-          'Nominize la tasko e ni startos. Me lektos, redaktos, testos e lasos commit-o plu glata kam matina ronda.',
-        ],
+          'Nominize la tasko e ni startos. Me lektos, redaktos, testos e lasos commit-o plu glata kam matina ronda.'
+        ]
       },
       teacher: {
         headlines: [
@@ -3225,15 +3292,15 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
           'Quon ni lernu hodie?',
           'Preta por konduktar tu tra ol',
           'Donone me questiono',
-          'Komencem on omne per basikoyi',
+          'Komencem on omne per basikoyi'
         ],
         bodies: [
-          'Demande pri ula fajlo, koncepto, o erro. Me explikos la \'kial\', ne nur la solvo, e montros laborata exemplo.',
+          "Demande pri ula fajlo, koncepto, o erro. Me explikos la 'kial', ne nur la solvo, e montros laborata exemplo.",
           'Pastu kodo por revizio, bugo por debugo, o koncepto por analizar. Me guidos vu paso per paso.',
           'Partoji la problemo. Me dividos ta en parti, explikos each, e lasos vu kapabla solvar la proximo sole.',
           'Ni legos la kodo ensemble, trovos la radikala kauzo, e konstruos mentala modelo quam vu povas riuzar proximtempe.',
-          'Nomrez la topiko o pastu la fragmento. Attendi explanations, diagramoyi en prozo, e praktika promptoyi.',
-        ],
+          'Nomrez la topiko o pastu la fragmento. Attendi explanations, diagramoyi en prozo, e praktika promptoyi.'
+        ]
       },
       technical: {
         headlines: [
@@ -3241,15 +3308,15 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
           'Agent-ciclo idla',
           'Preta por dispatch',
           'Stdin aperta',
-          'Iloutil inicializita',
+          'Iloutil inicializita'
         ],
         bodies: [
           'Donar repo-chemen, fallanta testo, o stack-trace. Instrumenti: fs, git, exec, search, patch, http.',
           'Sendar prompto por stimular instrument-voki. Supportas multi-file-redakti, testo-kuradi, git-operacioni, e web-recuperadi.',
           'Entrer tasko. Me planos, vokos instrumenti, verifikos outputo. Logi fluas inline; diffi revenas pre-aplikado.',
           'Acceptas naturala lingwo o strukturita komando. Tipala fluo: legar -> planar -> patchar -> testar -> raportar.',
-          'filesistemo, terminalo, git, browser, search. Deskribar la chcambo; me returnos diffi e testo-outputo.',
-        ],
+          'filesistemo, terminalo, git, browser, search. Deskribar la chcambo; me returnos diffi e testo-outputo.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3257,16 +3324,16 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
           'openamer-san auskutas',
           '*minima klaviero-soni*',
           'ni fixar things togedda!',
-          'attendanta vua komando!',
+          'attendanta vua komando!'
         ],
         bodies: [
           'pastar bugy fiwe o goaw~ me legos, patchos, e testos, aww kun minima pawprints sur la diff owo',
           'teww me la tasko, ne importe quam smoww~ me promisos cwean commits e gentwe refactors, nyuu~',
           'Lansez vua mesajo di eroro hike! Me trovos la kulpanton, riparos ol, e texos felica testaron dop me owo',
           'Donez a me voyo di repozitorio o cimo, e me sorgos ol uwu. Grr a mala kodo, afabla a vu~',
-          'Me povas exekutar testi, redaktar faili, ed apertar PR-i \'bonvole regardez\'. Simple dicez la vorto, amiko uwu',
-        ],
-      },
+          "Me povas exekutar testi, redaktar faili, ed apertar PR-i 'bonvole regardez'. Simple dicez la vorto, amiko uwu"
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3274,15 +3341,15 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
         'Quo esas en vua mento?',
         'Quon OpenAmer debe regardar?',
         'Ube ni debe komencar?',
-        'Quo bezonas atencion?',
+        'Quo bezonas atencion?'
       ],
       bodies: [
         'Lansez cimo, brancho, plano o kruda ideo. Me inspektos la repozitorio e transformos ol ad la sequanta konkreta pazo.',
         'Portez la kodo, questiono o blokita parto. Me lektos la situacion ante facar chanji.',
         'Lansez la tasko, falianta voyo o mi-formita plano. Me helpos transformar ol ad ago.',
         'Portez la problemo, skopo o failo. Me unesme inspektos e tenos la sequanta pazo konkreta.',
-        'Sendez la kontesto quan vu havas. Me helpos aranjar ol en plano o reparo.',
-      ],
+        'Sendez la kontesto quan vu havas. Me helpos aranjar ol en plano o reparo.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3290,15 +3357,15 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
         'Quon ${label} OpenAmer bezonas vidar?',
         'La modo ${label} esas pronta.',
         'Quon ${label} OpenAmer devas traktar?',
-        'Ube ni devas komencar?',
+        'Ube ni devas komencar?'
       ],
       bodies: [
         'Sendez la tasko, arkivo o kruda ideo. Me uzos vua konfigurita voco e tenos la laboro en ca repozitorio.',
         'Adportez la kontesto o la blokita parto. Me adaptos me a vua konfigurita personaleso.',
         'Sendez la problemo, arkivo o ideo. Me sequos la personaleso quan vu konfiguris.',
         'Poz la tasko hike. Me tenos la laboro en la repozitorio.',
-        'Donez a me la kontesto e me respondos en la modo ${label}.',
-      ],
-    },
-  },
+        'Donez a me la kontesto e me respondos en la modo ${label}.'
+      ]
+    }
+  }
 })
