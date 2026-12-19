@@ -1,5 +1,4 @@
 'use client'
-// Upstream-Derived: apps/desktop/src/components/assistant-ui/embeds/spotify-embed.tsx @ 0c190083c (MIT)
 
 import { type CSSProperties, useMemo } from 'react'
 
@@ -8,14 +7,14 @@ import { useIsDark } from './use-is-dark'
 
 const ALLOW = 'autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture'
 
-// Spotify paints a white backdrop behind its card; theme=0 gives the dark
-// player and the card wrapper's overflow-hidden clips the corners.
-function spotifySrc(embedUrl: string, isDark: boolean): string {
+/** Spotify paints a white card behind the player, so the wrapper clips its corners. */
+function playerSource(embedUrl: string, dark: boolean): string {
   const url = new URL(embedUrl)
 
   url.searchParams.set('utm_source', 'generator')
 
-  if (isDark) {
+  // theme=0 is the dark player; without it Spotify ignores the app theme.
+  if (dark) {
     url.searchParams.set('theme', '0')
   }
 
@@ -23,15 +22,12 @@ function spotifySrc(embedUrl: string, isDark: boolean): string {
 }
 
 export default function SpotifyEmbedRenderer({ descriptor }: { descriptor: FrameEmbed }) {
-  const isDark = useIsDark()
-  const src = useMemo(() => spotifySrc(descriptor.embedUrl, isDark), [descriptor.embedUrl, isDark])
+  const dark = useIsDark()
+  const src = useMemo(() => playerSource(descriptor.embedUrl, dark), [descriptor.embedUrl, dark])
 
-  // Match the iframe's own (light) scheme — a `dark` mismatch makes the browser
-  // paint an opaque white Canvas behind it. theme=0 still gives the dark player.
-  const style: CSSProperties = {
-    colorScheme: 'light',
-    height: descriptor.height
-  }
+  // colorScheme stays `light` on purpose: the frame paints an opaque backdrop
+  // when the two disagree, which shows as a white rectangle behind the card.
+  const style: CSSProperties = { colorScheme: 'light', height: descriptor.height }
 
   return (
     <iframe
