@@ -15,6 +15,7 @@ marker and the notice entry are added deliberately.
 from __future__ import annotations
 
 import json
+import os
 import pathlib
 import re
 import sys
@@ -160,18 +161,31 @@ def test_no_shipped_code_carries_a_foreign_copyright():
     ours = re.compile(r"Damir|Šaćirović|Sacirovic|OpenAmer|openamer|yyyy", re.IGNORECASE)
     offenders = []
 
-    for pattern in ("*.py", "*.ts", "*.tsx", "*.js", "*.mjs"):
-        for path in REPO.rglob(pattern):
-            parts = set(path.parts)
-            if parts & {"node_modules", "skills", "reports", "dist", "build", "release"}:
-                continue
-            try:
-                text = path.read_text(encoding="utf-8")
-            except (OSError, UnicodeDecodeError):
-                continue
-            for number, line in enumerate(text.splitlines(), 1):
-                if foreign.search(line) and not ours.search(line):
-                    offenders.append(f"{path.relative_to(REPO)}:{number}")
+    # Scan the directories that ship OpenAmer code, and skip anything that is an installed
+    # environment rather than our source: a virtualenv or node_modules holds hundreds of
+    # third-party copyright lines and is not part of this tree's claim. Prune the walk
+    # instead of filtering afterwards -- node_modules is deep enough that walking into it
+    # costs a minute.
+    code_roots = ("agent", "openamer_cli", "tools", "scripts", "apps", "plugins", "tests")
+    env_dirs = {"node_modules", "site-packages", "venv", "skills", "reports", "dist", "build",
+                "release", "__pycache__"}
+    suffixes = {".py", ".ts", ".tsx", ".js", ".mjs"}
+    offenders = []
+
+    for root in code_roots:
+        for directory, subdirs, names in os.walk(REPO / root):
+            subdirs[:] = [d for d in subdirs if d not in env_dirs and not d.startswith(".")]
+            for name in names:
+                path = pathlib.Path(directory) / name
+                if path.suffix not in suffixes:
+                    continue
+                try:
+                    text = path.read_text(encoding="utf-8")
+                except (OSError, UnicodeDecodeError):
+                    continue
+                for number, line in enumerate(text.splitlines(), 1):
+                    if foreign.search(line) and not ours.search(line):
+                        offenders.append(f"{path.relative_to(REPO)}:{number}")
 
     assert offenders == [], "code files attributing themselves to another project: " + ", ".join(
         offenders
