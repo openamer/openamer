@@ -32,10 +32,12 @@ TIERS = {
     "enterprise": {"price": 250, "name": "🏆 Enterprise", "badge": "Enterprise"},
 }
 
-# Only URLs proven live on 2026-09-14 live here. Anything that redirects to a
+# Only URLs proven live by a RENDERED page live here. Anything that redirects to a
 # profile/homepage or renders a not-found body is treated as dead and removed.
+# Re-measured 2026-12-19: the hosted button ncp/payment/3HMBFYC9CQTMS is dead
+# (302 -> ncp/notfound); paypalme/AmerSacirovic renders a real profile.
 PAYMENT_LINKS = {
-    "paypal": "https://www.paypal.com/ncp/payment/3HMBFYC9CQTMS",
+    "paypal": "https://www.paypal.com/paypalme/AmerSacirovic",
     "enterprise": "mailto:openamer@openamer.ai",
 }
 
