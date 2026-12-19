@@ -2,6 +2,7 @@
   "name": "@openamer/bootstrap-installer",
   "private": true,
   "version": "0.0.1",
+  "license": "Apache-2.0",
   "description": "OpenAmer Setup — signed installer that drives scripts/install.ps1 with a polished native UI.",
   "type": "module",
   "scripts": {
