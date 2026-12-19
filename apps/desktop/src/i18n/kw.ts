@@ -13,7 +13,7 @@ export const kw = defineLocale({
       unavailable: 'Nys o lefs dhymp',
       configureSpeechToText: 'Kevrewgh leveryans dhe desten rag devnydhya modh lev.',
       couldNotStartSession: 'Ny yllis dalleth an esedh lev',
-      microphoneAccessDenied: 'Hedhas dhe\'n mikrofon a veu omwithys.',
+      microphoneAccessDenied: "Hedhas dhe'n mikrofon a veu omwithys.",
       microphoneConstraintsUnsupported: 'An devis ma ny skoodh strothansow an mikrofon.',
       microphoneFailed: 'An mikrofon a fyllyas',
       microphoneInUse: 'App aral a dhevnydh an mikrofon seulabrys.',
@@ -24,7 +24,7 @@ export const kw = defineLocale({
       noSpeechDetected: 'Ny veu helerghys kows vyth',
       playbackFailed: 'Y fyllis daswari an lev',
       recordingFailed: 'Y fyllis kovskriva an lev',
-      transcriptionFailed: 'Y fyllis treusskriva an lev',
+      transcriptionFailed: 'Y fyllis treusskriva an lev'
     },
     native: {
       approvalTitle: 'Pobl yn hy rak',
@@ -37,7 +37,7 @@ export const kw = defineLocale({
       turnErrorTitle: 'Kaspas an dro',
       backgroundDoneTitle: 'Tasch an arlod a vrys',
       backgroundFailedTitle: 'Tasch an arlod a kaspas',
-      creditsTitle: 'Kredio',
+      creditsTitle: 'Kredio'
     },
     region: 'Gwarnyansow',
     hide: 'Kudha',
@@ -49,22 +49,24 @@ export const kw = defineLocale({
     copyDetail: 'Kopia manylyn',
     copyDetailFailed: 'Ny allas kopia manylyn an gwarnyans',
     backendOutOfDateTitle: 'Re hen yw an rann a-dhelergh',
-    backendOutOfDateMessage: 'Hyns yw dha rann a-dhelergh OpenAmer ages an dassav skrifenyel ma, ha martesen ny wra oberi yn ta. Nowedh hi dhe\'n hevelebi.',
+    backendOutOfDateMessage:
+      "Hyns yw dha rann a-dhelergh OpenAmer ages an dassav skrifenyel ma, ha martesen ny wra oberi yn ta. Nowedh hi dhe'n hevelebi.",
     installMethodUnsupportedTitle: 'Fordh lea na skoodhys',
     updateOpenAmer: 'Nowedhi OpenAmer',
     updateReadyTitle: 'Nowedhyans parys',
     updateReadyMessage: count => `${count} chanj nowydh${count === 1 ? '' : 's'} kavadow.`,
-    seeWhatsNew: "Gweles an nowodhow",
+    seeWhatsNew: 'Gweles an nowodhow',
     errors: {
       elevenLabsNeedsKey: 'STT ElevenLabs a res ELEVENLABS_API_KEY.',
       elevenLabsRejectedKey: 'ElevenLabs a nasyas an alhwedh API (401).',
       gatewayAuthFailed: 'Gwirheans an porth a fyllyas — gwiryowgh agas API_SERVER_KEY.',
-      methodNotAllowed: 'System keyn an app bord gweyth a omwithas orth an govyn na (405 Fason Ny Asworrys). Assayewgh daslonchya OpenAmer Desktop.',
-      microphonePermission: 'Kummyas dhe\'n mikrofon a veu omwithys.',
+      methodNotAllowed:
+        'System keyn an app bord gweyth a omwithas orth an govyn na (405 Fason Ny Asworrys). Assayewgh daslonchya OpenAmer Desktop.',
+      microphonePermission: "Kummyas dhe'n mikrofon a veu omwithys.",
       openaiRejectedApiKey: 'OpenAI a omwithas orth an alhwedh API.',
       openaiRejectedApiKeyWithStatus: status => `OpenAI a omwithas orth an alhwedh API (${status} invalid_api_key).`,
-      openaiTtsNeedsKey: 'OpenAI TTS a res VOICE_TOOLS_OPENAI_KEY po OPENAI_API_KEY.',
-    },
+      openaiTtsNeedsKey: 'OpenAI TTS a res VOICE_TOOLS_OPENAI_KEY po OPENAI_API_KEY.'
+    }
   },
   billingBlock: {
     titleOpenamer: 'Seyn OpenAmer a veas',
@@ -72,7 +74,7 @@ export const kw = defineLocale({
     openBilling: 'Digor billyn',
     addCredits: 'Merio kredio',
     dismiss: 'Dross',
-    titleProvider: provider => `Kredysow deuys dhe benn — ${provider}`,
+    titleProvider: provider => `Kredysow deuys dhe benn — ${provider}`
   },
   titlebar: {
     hideSidebar: 'Kudji an tu-bar',
@@ -89,10 +91,10 @@ export const kw = defineLocale({
     openStarmap: 'Iegas ar y graff kof',
     openKeybinds: 'Gwyasoù byr',
     layoutEditor: 'Editour an tref',
-    layoutEditorTitle: 'Editour an tref — ⌘-click a\'th adlakaat',
+    layoutEditorTitle: "Editour an tref — ⌘-click a'th adlakaat",
     minimize: 'Minimizya',
     maximize: 'Maksimizya',
-    closeWindow: 'Kosek',
+    closeWindow: 'Kosek'
   },
   keybinds: {
     title: 'Gwyasoù byr',
@@ -107,7 +109,7 @@ export const kw = defineLocale({
       profiles: 'Profiloù',
       session: 'Sessiwn',
       navigation: 'Navigasyon',
-      view: 'Gwely',
+      view: 'Gwely'
     },
     actions: {
       'keybinds.openPanel': 'Openn agraf klawjyer',
@@ -133,15 +135,15 @@ export const kw = defineLocale({
       'profile.switch.16': 'Kewas dha profil 16',
       'profile.switch.17': 'Kewas dha profil 17',
       'profile.switch.18': 'Kewas dha profil 18',
-      'profile.next': 'Profil a\'n sou',
-      'profile.prev': 'Profil a\'n dewst',
+      'profile.next': "Profil a'n sou",
+      'profile.prev': "Profil a'n dewst",
       'profile.toggleAll': 'Tremas poblyer oll brofiel',
       'profile.create': 'Krewas profil',
       'composer.send': 'Heblys mesaj',
       'composer.newline': 'Asw n skyl',
-      'composer.steer': 'Kewas turn y\'n rug',
+      'composer.steer': "Kewas turn y'n rug",
       'composer.queue': 'Romphas mesaj',
-      'composer.sendQueued': 'Heblys an turn romplas a\'n sou',
+      'composer.sendQueued': "Heblys an turn romplas a'n sou",
       'composer.mention': 'Citeg filow, foldor, URL-ow',
       'composer.slash': 'Palet gommando slash',
       'view.showTerminal': 'Togal terminal',
@@ -149,21 +151,21 @@ export const kw = defineLocale({
       'view.nextTerminal': 'Terminal nes',
       'view.prevTerminal': 'Terminal kent',
       'view.closeTerminal': 'Kloaz terminal',
-      'view.terminalSelection': 'Send dibarth an terminal d\'an composer',
+      'view.terminalSelection': "Send dibarth an terminal d'an composer",
       'view.closeTab': 'Kloaz tab',
       'view.reopenTab': 'Adderg an tab kloazet',
       'view.flipPanes': 'Cemmwel tu-hyw an bar klank',
       'appearance.toggleMode': 'Togal skient / tealval',
-      'profile.default': 'Swit d\'ar profil ddefauld',
-      'profile.switch.1': 'Swit d\'ar profil 1',
-      'profile.switch.2': 'Swit d\'ar profil 2',
-      'profile.switch.3': 'Swit d\'ar profil 3',
-      'profile.switch.4': 'Swit d\'ar profil 4',
-      'profile.switch.5': 'Swit d\'ar profil 5',
-      'profile.switch.6': 'Swit d\'ar profil 6',
-      'profile.switch.7': 'Swit d\'ar profil 7',
-      'profile.switch.8': 'Swit d\'ar profil 8',
-      'profile.switch.9': 'Swit d\'ar profil 9',
+      'profile.default': "Swit d'ar profil ddefauld",
+      'profile.switch.1': "Swit d'ar profil 1",
+      'profile.switch.2': "Swit d'ar profil 2",
+      'profile.switch.3': "Swit d'ar profil 3",
+      'profile.switch.4': "Swit d'ar profil 4",
+      'profile.switch.5': "Swit d'ar profil 5",
+      'profile.switch.6': "Swit d'ar profil 6",
+      'profile.switch.7': "Swit d'ar profil 7",
+      'profile.switch.8': "Swit d'ar profil 8",
+      'profile.switch.9': "Swit d'ar profil 9",
       'session.prev': 'Esedh kyns',
       'session.slot.1': 'Chanj dhe esedh diwedhes 1',
       'session.slot.2': 'Chanj dhe esedh diwedhes 2',
@@ -186,52 +188,54 @@ export const kw = defineLocale({
       'view.showFiles': 'Diskwedhes peurell an restrow',
       'composer.help': 'Gweres uskis',
       'composer.history': 'Treylya dre an fenester lammus / istori',
-      'composer.cancel': 'Degea an fenester lammus · hepkori an resek',
+      'composer.cancel': 'Degea an fenester lammus · hepkori an resek'
     },
     subtitle: open => `Klyck fordh verr rag hy daskelmi · ${open} a ygor arta an panel ma.`,
-    conflictWith: label => `Kelmys ynwedh orth “${label}”`,
+    conflictWith: label => `Kelmys ynwedh orth “${label}”`
   },
   settings: {
     notifications: {
       kinds: {
         credits: {
-          description: 'Mynediad kredyd yn pausedig neu wedi\'i aswys.',
-          label: 'Kowlynti kredyt',
+          description: "Mynediad kredyd yn pausedig neu wedi'i aswys.",
+          label: 'Kowlynti kredyt'
         },
         approval: {
           label: 'Apobasyon eus',
-          description: 'Ur command a c\'hort d\'it dhe apobi pe has anha.',
+          description: "Ur command a c'hort d'it dhe apobi pe has anha."
         },
         input: {
           label: 'Ymplas eus',
-          description: 'OpenAmer a vys a gwestion, pe war an wordhev pe war an secred.',
+          description: 'OpenAmer a vys a gwestion, pe war an wordhev pe war an secred.'
         },
         turnDone: {
           label: 'Dewji a kla',
-          description: 'Ur tro a finish tra OpenAmer a vo a seer.',
+          description: 'Ur tro a finish tra OpenAmer a vo a seer.'
         },
         turnError: {
-          label: 'Tro a c\'hloas',
-          description: 'Ur tro a ghoan endeves gyd an eror.',
+          label: "Tro a c'hloas",
+          description: 'Ur tro a ghoan endeves gyd an eror.'
         },
         backgroundDone: {
           label: 'Tas a seer a finish',
-          description: 'Ur command terminal a seer a ghoan complete.',
-        },
+          description: 'Ur command terminal a seer a ghoan complete.'
+        }
       },
       test: 'Yannat test',
       testTitle: 'OpenAmer',
-      testBody: 'Mae\'r yannatomau yn gweithio.',
-      testSent: 'Test ynys. Os does dim yn ymddangos, gwiriwch beth gyda phersantiynau yannatomau eich system a Fokus/Peal heb Afon.',
-      testUnsupported: 'Nid y\'r system hon yn cynnal yannatomau gwreWTek.',
+      testBody: "Mae'r yannatomau yn gweithio.",
+      testSent:
+        'Test ynys. Os does dim yn ymddangos, gwiriwch beth gyda phersantiynau yannatomau eich system a Fokus/Peal heb Afon.',
+      testUnsupported: "Nid y'r system hon yn cynnal yannatomau gwreWTek.",
       completionSoundTitle: 'Sund gorffen',
-      completionSoundDesc: 'Mae\'n chwarae pan yn diweddu tro yr agent. Dewis rhaglen ac amleth hi yma.',
+      completionSoundDesc: "Mae'n chwarae pan yn diweddu tro yr agent. Dewis rhaglen ac amleth hi yma.",
       completionSoundPreview: 'Amleth',
       title: 'Kowlynti',
-      intro: 'Kowlynti komputer nativ, separate a\'r toasts a app. Ma dhomm leal an divwas — goll bep computer a wugh e y dewilow a\'n eus.',
+      intro:
+        "Kowlynti komputer nativ, separate a'r toasts a app. Ma dhomm leal an divwas — goll bep computer a wugh e y dewilow a'n eus.",
       enableAll: 'Yumlewi kowlynti',
-      enableAllDesc: 'Benk pennek. Troas hemw dhe dewluewi kowlynti a\'n dowl dowl.',
-      focusedHint: 'Kowlynti a gwerth finish a chlew an hepken tra OpenAmer a vo a seer.',
+      enableAllDesc: "Benk pennek. Troas hemw dhe dewluewi kowlynti a'n dowl dowl.",
+      focusedHint: 'Kowlynti a gwerth finish a chlew an hepken tra OpenAmer a vo a seer.'
     },
     sections: {
       chat: 'Siarad',
@@ -241,15 +245,15 @@ export const kw = defineLocale({
       memory: 'Coferio a chyd-destun',
       voice: 'Lais',
       advanced: 'Uwch',
-      model: 'Skantlyn',
+      model: 'Skantlyn'
     },
     searchPlaceholder: {
       about: 'Am OpenAmer y Ddesktop',
-      config: 'Chwilio\'r gosodiadau...',
+      config: "Chwilio'r gosodiadau...",
       gateway: 'Cysylltiad geoford...',
       keys: 'Hwlha API keys...',
       mcp: 'Hwlha MCP servers...',
-      sessions: 'Hwlha seshion archivio...',
+      sessions: 'Hwlha seshion archivio...'
     },
     nav: {
       providerCustomEndpoints: 'Endevloffa Dewis',
@@ -266,11 +270,12 @@ export const kw = defineLocale({
       providers: 'Darbaroryon',
       providerAccounts: 'Akontow',
       providerApiKeys: 'Alhwedhow API',
-      mcp: 'MCP',
+      mcp: 'MCP'
     },
     plugins: {
       title: 'Pluginoy an desk-top',
-      blurb: 'K Extensions UI a charghed yn dew app — gompak ha\'n build, pe daslet yn tas pluginoy an desk-top (a chammas OpenAmer a scrives). Anova an plugin a chargh yn leh hag a survives awr eno adlhog.',
+      blurb:
+        "K Extensions UI a charghed yn dew app — gompak ha'n build, pe daslet yn tas pluginoy an desk-top (a chammas OpenAmer a scrives). Anova an plugin a chargh yn leh hag a survives awr eno adlhog.",
       openFolder: 'Ygol tas pluginoy',
       rescan: 'Scan anew',
       reveal: 'Diskwarva yn renjel tas',
@@ -281,28 +286,29 @@ export const kw = defineLocale({
       kinds: {
         bundled: 'Kempas',
         disk: 'war an disk',
-        runtime: 'amzer red',
+        runtime: 'amzer red'
       },
       count: n => `${n} ynstallys`,
-      manage: 'Manajya plughynen agent',
+      manage: 'Manajya plughynen agent'
     },
     modeOptions: {
       light: {
         label: 'Lat',
-        description: 'Arvorioù sklaer an desktop',
+        description: 'Arvorioù sklaer an desktop'
       },
       dark: {
         label: 'Tewel',
-        description: 'Kompsha gleb-dar',
+        description: 'Kompsha gleb-dar'
       },
       system: {
         description: 'Heulia semper an OS',
-        label: 'Reyth',
-      },
+        label: 'Reyth'
+      }
     },
     appearance: {
       title: 'Semper',
-      intro: 'Hemmer yn gwellioù displa desktop hepken. An mod a reas brightness; an theme a reas palet lonsek hag ar stiil an iovch chat.',
+      intro:
+        'Hemmer yn gwellioù displa desktop hepken. An mod a reas brightness; an theme a reas palet lonsek hag ar stiil an iovch chat.',
       colorMode: 'Mod Liv',
       colorModeDesc: 'Dibab mod stiur po hiv an OpenAmer heulia setlynget an system.',
       toolViewTitle: 'Diskwel Galw-Teth',
@@ -313,28 +319,30 @@ export const kw = defineLocale({
       backdropTitle: 'Dreva Chat',
       backdropDesc: 'An skeudenn statiw slaw an drem a dervenn a gows.',
       pet: {
-        intro: 'Adopt an petdex mascot animat a flyn war\'n app ha gorth bynya a OpenAmer a wrio — running while tools execute, celebrating on success, sulking on errors.',
-        restartHint: 'Byddhag pets adkegas yn gyflyst — an app a rae erys a rae y\'n nod ma vewi gret. Quit ha re-open OpenAmer, y\'tha dewch y\'ta lec\'h ma.',
+        intro:
+          "Adopt an petdex mascot animat a flyn war'n app ha gorth bynya a OpenAmer a wrio — running while tools execute, celebrating on success, sulking on errors.",
+        restartHint:
+          "Byddhag pets adkegas yn gyflyst — an app a rae erys a rae y'n nod ma vewi gret. Quit ha re-open OpenAmer, y'tha dewch y'ta lec'h ma.",
         on: 'War',
         off: 'Aweg',
         scaleTitle: 'Meyn s',
         scaleDesc: 'Maynya an mascot a flyn. Y applies e duva.',
         roamTitle: 'Ramm',
-        roamDesc: 'Kpermit an pet ramm a brenn yn y\'n difa.',
+        roamDesc: "Kpermit an pet ramm a brenn yn y'n difa.",
         chooseTitle: 'Dewis pet',
         chooseDesc: 'Dewis unn a stelly an (mar eus reer) ha kemm an y aktif.',
         searchPlaceholder: 'Hwery pets…',
-        unreachable: 'Nep on dell dihenn an petdex gallery. Gwiria\' an koneksyon hag aildrop an paj ma.',
+        unreachable: "Nep on dell dihenn an petdex gallery. Gwiria' an koneksyon hag aildrop an paj ma.",
         installedTag: 'Stellys',
         generatedTag: 'Krew',
-        deleteBody: 'An hyn a dyl an pet y\'n oor — n\'eus reinstalled.',
+        deleteBody: "An hyn a dyl an pet y'n oor — n'eus reinstalled.",
         deleteConfirm: 'Dil',
         renameTitle: 'Anv gal pet',
         renamePlaceholder: 'Anv eich pet',
         renameSave: 'Gorth',
         noneAvailable: 'Nep pet a v Available a gellir war an lodma.',
-        turnOnFailed: 'N\'y koud an pet enaou.',
-        turnOffFailed: 'N\'y koud an pet trebuch.',
+        turnOnFailed: "N'y koud an pet enaou.",
+        turnOffFailed: "N'y koud an pet trebuch.",
         title: 'Enyval anwes',
         noMatch: query => `Nyns eus enyval anwes ow korthebi dhe "${query}".`,
         countCapped: (cap, total) => `Ow tiskwedhes ${cap} a ${total} — jynnskrif rag strinkya an dewis.`,
@@ -347,11 +355,13 @@ export const kw = defineLocale({
         adoptFailed: slug => `Ny veu possybyl adoptya ${slug}`,
         uninstallFailed: slug => `Ny veu possybyl diynstallya ${slug}`,
         renameFailed: slug => `Ny veu possybyl dasenwel ${slug}`,
-        exportFailed: slug => `Ny veu possybyl esporthya ${slug}`,
+        exportFailed: slug => `Ny veu possybyl esporthya ${slug}`
       },
-      uiScaleDesc: (percent: number) => `Brassa ha byghana tekst ha routyansow dre an towlen oll. Cmd/Ctrl gans +, - ha 0 a ober ynwedh. A-lemmyn: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `Brassa ha byghana tekst ha routyansow dre an towlen oll. Cmd/Ctrl gans +, - ha 0 a ober ynwedh. A-lemmyn: ${percent}%.`,
       embedsTitle: 'Enkorransow yn-linen',
-      embedsDesc: 'Ragwelyow rych a vydh kargys dhyworth gwiasvaow tressa parti (YouTube, X, …). Govynn a dhiskwedh tellerlenwel bys may permettydh pubonan; Pub prys a\'s karg yn awtomatek; Dhe-ves a vir kevrennow sempel.',
+      embedsDesc:
+        "Ragwelyow rych a vydh kargys dhyworth gwiasvaow tressa parti (YouTube, X, …). Govynn a dhiskwedh tellerlenwel bys may permettydh pubonan; Pub prys a's karg yn awtomatek; Dhe-ves a vir kevrennow sempel.",
       embedsAsk: 'Govynn',
       embedsAlways: 'Pupprys',
       embedsOff: 'Ladys',
@@ -364,14 +374,15 @@ export const kw = defineLocale({
       themeDesc: 'Palettow an borrd-gweyth hepken. An mod dewisys a vydh arloesys a-ugh.',
       themeProfileNote: profile => `Gwithys rag an profil ${profile} — pub profil a with y thema y honan.`,
       installTitle: 'Enstallya dhyworth VS Code',
-      installDesc: 'Glus ID ystynnans Marghasle (r.e. dracula-theme.theme-dracula) rag treylya y thema liwyow yn palet an bord skrifa.',
+      installDesc:
+        'Glus ID ystynnans Marghasle (r.e. dracula-theme.theme-dracula) rag treylya y thema liwyow yn palet an bord skrifa.',
       installPlaceholder: 'dyllor.ystynnans',
       installButton: 'Lea',
       installing: 'Ow lea…',
       installError: 'Ny allas lea an thema na.',
       installed: name => `“${name}” leys.`,
       removeTheme: 'Dilea an thema',
-      importedBadge: 'Enporzhys',
+      importedBadge: 'Enporzhys'
     },
     about: {
       heading: 'OpenAmer Kompûter',
@@ -379,17 +390,17 @@ export const kw = defineLocale({
       updates: 'Kevroù',
       checkNow: 'Chek bremañ',
       checking: 'O chek…',
-      seeWhatsNew: 'Gwelet a\'bep nevez',
+      seeWhatsNew: "Gwelet a'bep nevez",
       updateNow: 'Kevra bremañ',
       releaseNotes: 'Notennoù siver',
-      onLatest: 'D\'y ouzh ar stumps diweddh.',
-      installing: 'Kevr e\' o installing bremañ.',
-      cantUpdate: 'N\'allo an stumps-ma gevrañ eh a whek pennas an gamm.',
-      cantReach: 'Ny koud dos d\'ar servijer kevroù.',
+      onLatest: "D'y ouzh ar stumps diweddh.",
+      installing: "Kevr e' o installing bremañ.",
+      cantUpdate: "N'allo an stumps-ma gevrañ eh a whek pennas an gamm.",
+      cantReach: "Ny koud dos d'ar servijer kevroù.",
       tapCheck: 'Tapl "Chek bremañ" d\' hwilas kevroù.',
       justNowSuffix: '· a zo bremañ',
       automaticUpdates: 'Kevroù awtonom',
-      automaticUpdatesDesc: 'OpenAmer a chek kevroù yn awl war ar fon hag a vannou d\'it outa-vo pep un zo prest.',
+      automaticUpdatesDesc: "OpenAmer a chek kevroù yn awl war ar fon hag a vannou d'it outa-vo pep un zo prest.",
       never: 'nebeut',
       justNow: 'a zo bremañ',
       version: value => `Versyon ${value}`,
@@ -398,7 +409,7 @@ export const kw = defineLocale({
       branchCommit: (branch, commit) => `Skorr ${branch} · Kevrians ${commit}`,
       minAgo: count => `${count} mynysenn yn-rag`,
       hoursAgo: count => `${count} eur yn-rag`,
-      daysAgo: count => `${count} dydh yn-rag`,
+      daysAgo: count => `${count} dydh yn-rag`
     },
     config: {
       none: 'Kena',
@@ -408,23 +419,24 @@ export const kw = defineLocale({
       commaSeparated: 'Gwerthoù separated gorth komma',
       loading: 'O karg konfigurasyon OpenAmer...',
       emptyTitle: 'Kena y kamm',
-      emptyDesc: 'N\'eus na dozhiañ kemm eus an lodenn-ma.',
-      failedLoad: 'N\'eus kud karg an dozhiañ.',
-      autosaveFailed: 'N\'eus kud save otomatik.',
+      emptyDesc: "N'eus na dozhiañ kemm eus an lodenn-ma.",
+      failedLoad: "N'eus kud karg an dozhiañ.",
+      autosaveFailed: "N'eus kud save otomatik.",
       imported: 'Daz import konfigurasyon.',
       invalidJson: 'JSON konfigurasyon namBath.',
       keepAwakeTitle: 'Lawe an computer yn difret',
-      keepAwakeDesc: 'Stop an computer a ghoes pell ha war an neudha, evit ma redad pell pe war-ves vras a dhiswel. Yn gall an disply c\'hoazh tywelos.',
+      keepAwakeDesc:
+        "Stop an computer a ghoes pell ha war an neudha, evit ma redad pell pe war-ves vras a dhiswel. Yn gall an disply c'hoazh tywelos."
     },
     credentials: {
       pasteKey: 'Stap an afol',
       optional: 'Dizamm',
       enterValueFirst: 'Mercher an gwerth kent.',
-      couldNotSave: 'N\'eus possibl save an kredansial.',
+      couldNotSave: "N'eus possibl save an kredansial.",
       remove: 'Dilamm',
       getKey: 'Pyd an afol',
       saving: 'Owrtys',
-      pasteLabelKey: label => `Glus alhwedh ${label}`,
+      pasteLabelKey: label => `Glus alhwedh ${label}`
     },
     envActions: {
       credentialActions: 'Gweithredoù kredji',
@@ -435,45 +447,48 @@ export const kw = defineLocale({
       replace: 'Atammel',
       set: 'Seth',
       clear: 'Glan',
-      actionsFor: label => `Gwriansow rag ${label}`,
+      actionsFor: label => `Gwriansow rag ${label}`
     },
     gateway: {
       loading: 'O karg ar sett syn geofrynt...',
-      unavailableTitle: 'Ny\'rys ar sett syn geofrynt',
-      unavailableDesc: 'Ny\'rys ar sett syn geofrynt y porth IPC an deesktop.',
+      unavailableTitle: "Ny'rys ar sett syn geofrynt",
+      unavailableDesc: "Ny'rys ar sett syn geofrynt y porth IPC an deesktop.",
       title: 'Kevgeofrynt',
       envOverride: 'Gor-drection amghibyn',
-      intro: 'Yn ddefault, ra eus OpenAmer Desktop y krogi y geofrynt leokal yntau. Defydd geofrynt pell pan vo hwished ag arvor-ma re laval an dil unen OpenAmer a\'gh y krogi war bennak allos pe war-lyth y proxy yn termenig. Dibab profil isth below evit 气us eus host pell yn eyn.',
+      intro:
+        "Yn ddefault, ra eus OpenAmer Desktop y krogi y geofrynt leokal yntau. Defydd geofrynt pell pan vo hwished ag arvor-ma re laval an dil unen OpenAmer a'gh y krogi war bennak allos pe war-lyth y proxy yn termenig. Dibab profil isth below evit 气us eus host pell yn eyn.",
       appliesTo: 'Y splies dho',
       allProfiles: 'An holl profiloù',
-      defaultConnection: 'Kevgeofrynt ddefault an holl profil na veus gor-drection a\'y eus.',
-      envOverrideTitle: 'Lpery variable amghibyn a\'g control an deesktop session-ma.',
-      envOverrideDesc: 'Dibann OPENAMER_DESKTOP_REMOTE_URL hag OPENAMER_DESKTOP_REMOTE_TOKEN evit defydd an sett saves isth.',
+      defaultConnection: "Kevgeofrynt ddefault an holl profil na veus gor-drection a'y eus.",
+      envOverrideTitle: "Lpery variable amghibyn a'g control an deesktop session-ma.",
+      envOverrideDesc:
+        'Dibann OPENAMER_DESKTOP_REMOTE_URL hag OPENAMER_DESKTOP_REMOTE_TOKEN evit defydd an sett saves isth.',
       modeTitle: 'Mod kevreet',
       localTitle: 'Porth leol',
       localDesc: 'Kreata backend prewat OpenAmer war localhost. Honn yw an standard ha gûrd mes an internet.',
-      inheritTitle: 'Useva\'n porth standard',
-      inheritDesc: 'Dilamm ean ar gyfer-owerrid a\'profil ma, hag usya\'n kevreet standard.',
+      inheritTitle: "Useva'n porth standard",
+      inheritDesc: "Dilamm ean ar gyfer-owerrid a'profil ma, hag usya'n kevreet standard.",
       remoteTitle: 'Porth pell',
-      remoteDesc: 'Kevreata an kroen\'n desk ma war backend pell OpenAmer.',
+      remoteDesc: "Kevreata an kroen'n desk ma war backend pell OpenAmer.",
       remoteAuthHint: 'Porthow gwerthydig a wrañ OAuth orth dew ha password; porthow hun-propri a allus tokenn an ses.',
-      cloudDesc: 'Sign ina un weyth d\'OpenAmer Cloud ha selw agentan a\'kont ag hwi — URL blas na vo.',
-      cloudSignIn: 'Sign ina d\'OpenAmer Cloud',
+      cloudDesc: "Sign ina un weyth d'OpenAmer Cloud ha selw agentan a'kont ag hwi — URL blas na vo.",
+      cloudSignIn: "Sign ina d'OpenAmer Cloud",
       cloudSignedIn: 'Kevreet war OpenAmer Cloud',
-      cloudNeedsSignIn: 'Sign ina d\'OpenAmer Cloud ha kavya agentan a\'kont ag hwi.',
-      cloudSignedInDesc: 'Kevreet o vew hwi. Selw agent a\'r dale; an ses a adnewha a-zytaal.',
+      cloudNeedsSignIn: "Sign ina d'OpenAmer Cloud ha kavya agentan a'kont ag hwi.",
+      cloudSignedInDesc: "Kevreet o vew hwi. Selw agent a'r dale; an ses a adnewha a-zytaal.",
       cloudAgentsTitle: 'Ag agentan',
-      cloudOrgPickerTitle: 'Selw sosoc\'h',
+      cloudOrgPickerTitle: "Selw sosoc'h",
       cloudOrgSelect: 'Selw',
-      cloudOrgChange: 'Ditcha sosoc\'h',
-      cloudLoadingAgents: 'O karger a\'ge agentan…',
+      cloudOrgChange: "Ditcha sosoc'h",
+      cloudLoadingAgents: "O karger a'ge agentan…",
       signOut: 'Dremel dre blas',
       authTitle: 'Prendyal',
-      authSignedInPassword: 'An porth a yzur an anvyer hag an password. Keglynns dh\'eoc\'h; adkaves an sessyon awras.',
-      authSignedInOauth: 'An porth a yzur OAuth. Keglynns dh\'eoc\'h; adkaves an sessyon awras.',
+      authSignedInPassword: "An porth a yzur an anvyer hag an password. Keglynns dh'eoc'h; adkaves an sessyon awras.",
+      authSignedInOauth: "An porth a yzur OAuth. Keglynns dh'eoc'h; adkaves an sessyon awras.",
       authNeedsPassword: 'Keglynna evit avel an arvent desktop.',
       tokenTitle: 'Tokon sessyon',
-      tokenDesc: 'An tokon sessyon an desker a yzer dhe iges dre REST ha WebSocket. Dre eus mar folz evit mirout an tokon savet.',
+      tokenDesc:
+        'An tokon sessyon an desker a yzer dhe iges dre REST ha WebSocket. Dre eus mar folz evit mirout an tokon savet.',
       savedToken: 'Savel',
       pasteSessionToken: 'Pebbel an tokon sessyon',
       testRemote: 'Prof pell',
@@ -482,24 +497,27 @@ export const kw = defineLocale({
       diagnostics: 'Diannotia',
       diagnosticsDesc: 'Diskwel `desktop.log` yn reanjer restry azo — servjew pan na vus an porth da dre.',
       openLogs: 'Drema an toulo',
-      incompleteTitle: 'N\'eo porth pell complete',
+      incompleteTitle: "N'eo porth pell complete",
       incompleteSignIn: 'Merkin URL pell ha keglynna a-rao ma teuswypp da beo pell.',
       incompleteToken: 'Merkin URL pell hag an tokon sessyon a-rao ma teuswypp da beo pell.',
       incompleteSignInTest: 'Merkin URL pell ha keglynna a-rao ma test.',
       incompleteTokenTest: 'Merkin URL pell hag an tokon sessyon a-rao ma test.',
-      sshErrNotInstalled: 'N\'eus ket installet OpenAmer war an host pell. Install OpenAmer unnani (`curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh`) pe set the path OpenAmer.',
-      sshErrPlatform: 'N\'eus ket mewn an platfom pell-gorllewin. Mod pell SSH OpenAmer a goll Linux, macOS ha Windows a goll host pell.',
-      sshErrTimeout: 'Kroasiet eo an SSH. Mar genys, n\'eus ket reachabl an host pe y kroasit.',
+      sshErrNotInstalled:
+        "N'eus ket installet OpenAmer war an host pell. Install OpenAmer unnani (`curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh`) pe set the path OpenAmer.",
+      sshErrPlatform:
+        "N'eus ket mewn an platfom pell-gorllewin. Mod pell SSH OpenAmer a goll Linux, macOS ha Windows a goll host pell.",
+      sshErrTimeout: "Kroasiet eo an SSH. Mar genys, n'eus ket reachabl an host pe y kroasit.",
       sshErrUpdateRequired: 'Diupdatek OpenAmer war an host pell a-raok kevreañ gant Desktop SSH.',
-      sshErrUnknown: 'C\'hoas kudleet an kevreañ SSH.',
-      profileConnection: profile => `An junyans a vydh devnydhys pan vo “${profile}” an profil oberiant hepken. Dewis Devnydhya an porth defowt rag removya y worrewl.`,
+      sshErrUnknown: "C'hoas kudleet an kevreañ SSH.",
+      profileConnection: profile =>
+        `An junyans a vydh devnydhys pan vo “${profile}” an profil oberiant hepken. Dewis Devnydhya an porth defowt rag removya y worrewl.`,
       cloudTitle: 'Kommol OpenAmer',
       cloudSignInTitle: 'Kommol OpenAmer',
       cloudOrgRole: role => `Rol: ${role}`,
       cloudNoAgents: {
         before: 'Nyns eus oberoryon kevys war an akont ma. Gwra onan yn ',
         linkText: 'porth OpenAmer',
-        after: ', ena nowedhewgh.',
+        after: ', ena nowedhewgh.'
       },
       cloudRefresh: 'Nowedhi',
       cloudConnect: 'Junya',
@@ -517,11 +535,13 @@ export const kw = defineLocale({
       remoteUrlTitle: 'URL remota',
       remoteUrlDesc: 'URL bazya rag an backend dashboard remota. Prefiksyen kler yw dhiskythys, e.g. /openamer.',
       probing: 'Checkya pythya yth yw an gathway此 auth…',
-      probeError: 'Nyns yw possible reachya an gathway此 yet. Checkya an URL — an methode auth a res a thysk once it responds.',
+      probeError:
+        'Nyns yw possible reachya an gathway此 yet. Checkya an URL — an methode auth a res a thysk once it responds.',
       signedIn: 'Signys in',
       signIn: 'Synsa yn',
       signInWith: provider => `Sign in gans ${provider}`,
-      authNeedsOauth: provider => `Yth yw an gathway此 OAuth. Sign in gans ${provider} rag authorize-ya an app desktop此.`,
+      authNeedsOauth: provider =>
+        `Yth yw an gathway此 OAuth. Sign in gans ${provider} rag authorize-ya an app desktop此.`,
       existingToken: value => `Token dhiskythys ${value}`,
       enterUrlFirst: 'Skriv an URL remota first.',
       restartingTitle: 'Koneksyoun gathway restartya',
@@ -539,7 +559,8 @@ export const kw = defineLocale({
       applyFailed: 'Nyns yw possible apply-ya an settiyonyen gathway',
       saveFailed: 'Nyns yw possible save-ya an settiyonyen gathway',
       sshTitle: 'Konekt via SSH',
-      sshDesc: 'OpenAmer yw launchys war an remota over SSH ha tunneled to an app此 — nothing to start or expose yourself. Requires working key-based SSH access to an host.',
+      sshDesc:
+        'OpenAmer yw launchys war an remota over SSH ha tunneled to an app此 — nothing to start or expose yourself. Requires working key-based SSH access to an host.',
       sshTrustHint: 'An first host key presented yw trusted ha pinned; changes later a failys closed.',
       sshHostTitle: 'Ost',
       sshHostDesc: 'user@host, po alias Host dhy ~/.ssh/config.',
@@ -559,28 +580,30 @@ export const kw = defineLocale({
       sshOpenAmerPathPlaceholder: 'dyskudha emgevyzya',
       sshTestConnection: 'Arta SSH',
       sshConnect: 'Junya',
-      sshButtonsHint: 'Gweres a dal bos publa orth an dhalc\'hy. Junya a junya arnowgh.',
+      sshButtonsHint: "Gweres a dal bos publa orth an dhalc'hy. Junya a junya arnowgh.",
       sshReachable: (host, platform) => `Hedhas: ${host} (${platform}) — OpenAmer kevys`,
       sshIncompleteHost: 'Ynwor an ostyon SSH kyns junya.',
       sshErrUnreachable: 'Ny allas an ostyon-na bos hedhas dre SSH. Gwiryewgh an ostyon, an porth ha agas rouedh.',
-      sshErrAuth: 'Fyllys o omhleghans SSH. Karghe agas alhwedh yn ssh-agent (ssh-add) po gorra IdentityFile yn ~/.ssh/config — OpenAmer a drehedh ssh hep-goweth.',
-      sshErrHostKey: 'Chanjys yw alhwedh an ostyon abarth an diwezha lies ma junysowgh. Gwiryewgh bos hemma yn kewsel, hag yna eksekutya ssh-keygen -R <host> ha junya arta.',
+      sshErrAuth:
+        'Fyllys o omhleghans SSH. Karghe agas alhwedh yn ssh-agent (ssh-add) po gorra IdentityFile yn ~/.ssh/config — OpenAmer a drehedh ssh hep-goweth.',
+      sshErrHostKey:
+        'Chanjys yw alhwedh an ostyon abarth an diwezha lies ma junysowgh. Gwiryewgh bos hemma yn kewsel, hag yna eksekutya ssh-keygen -R <host> ha junya arta.'
     },
     keys: {
       loading: 'Karger an API keys hag an credentials...',
-      failedLoad: 'C\'hoas kudleet karger an API keys',
-      empty: 'N\'eus ket goulo e\'n gategori-ma.',
+      failedLoad: "C'hoas kudleet karger an API keys",
+      empty: "N'eus ket goulo e'n gategori-ma."
     },
     mcp: {
       loading: 'Karger an servici MCP...',
-      failedLoad: 'C\'hoas kudleet karger konfig MCP',
+      failedLoad: "C'hoas kudleet karger konfig MCP",
       nameRequiredTitle: 'Ret eo anv',
       nameRequiredMessage: 'Ro an servici MCP-ma a chavel konfig.',
       objectRequired: 'Kud e konfig an servici a dhene JSON.',
-      invalidJson: 'JSON MCP n\'eus ket valid',
-      saveFailed: 'C\'hoas kudleet enroll',
-      removeFailed: 'C\'hoas kudleet dibare',
-      gatewayUnavailableTitle: 'N\'eus ket kav an Gateway',
+      invalidJson: "JSON MCP n'eus ket valid",
+      saveFailed: "C'hoas kudleet enroll",
+      removeFailed: "C'hoas kudleet dibare",
+      gatewayUnavailableTitle: "N'eus ket kav an Gateway",
       gatewayUnavailableMessage: 'Adkevre an Gateway a-raok karger MCP en-dro.',
       reloadedTitle: 'Tools MCP a-is karger en-dro',
       reloadedMessage: 'Schemas toolow brevy a lennewek war dtrooù newydh.',
@@ -617,10 +640,10 @@ export const kw = defineLocale({
       statusOff: 'Dius',
       allServers: 'Servriedh oll',
       authenticatedTitle: 'Autentiket',
-      waitingForBrowser: 'O c\'horti\'r porfel…',
+      waitingForBrowser: "O c'horti'r porfel…",
       authenticate: 'Autentik',
       unsavedConnect: 'Anhoysiget — save `mcp.json` evit kevre.',
-      noOutput: 'C\'hoazh nebeut ez out.',
+      noOutput: "C'hoazh nebeut ez out.",
       savedMessage: name => `${name} a dal bos gweres a dal orth reload MCP.`,
       testOk: count => `Junys — ${count} towlel${count === 1 ? '' : 's'} kavadow`,
       enableServer: name => `Gallosegi ${name}`,
@@ -631,10 +654,11 @@ export const kw = defineLocale({
       catalogInstallStarted: name => `Owth ynstallya ${name}... a dheu yn-nerth rag sesyons nowydh pan vo gorfennys.`,
       catalogInstallFailed: name => `Fyllis ynstallya ${name}`,
       catalogEnvPrompt: name => `${name} a wymynn manylyon`,
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} anableys`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} anableys`,
       authenticatedMessage: (server, count) => `${server}: ${count} toulow`,
       enableTool: tool => `Anable ${tool}`,
-      disableTool: tool => `Dialla ${tool}`,
+      disableTool: tool => `Dialla ${tool}`
     },
     model: {
       loading: 'O karg konfigurasyon modol...',
@@ -643,58 +667,58 @@ export const kw = defineLocale({
       tasks: {
         compression: {
           label: 'Kompaksion',
-          hint: 'Kompaksion kontekst',
+          hint: 'Kompaksion kontekst'
         },
         skills_hub: {
           label: 'Hub skils',
-          hint: 'Hunt skils',
+          hint: 'Hunt skils'
         },
         approval: {
           label: 'Aotre',
-          hint: 'Aotre awtomatik',
+          hint: 'Aotre awtomatik'
         },
         mcp: {
           hint: 'Kevler MCP',
-          label: 'MCP',
+          label: 'MCP'
         },
         title_generation: {
           label: 'Kynvav titlo',
-          hint: 'Titlow ses',
+          hint: 'Titlow ses'
         },
         curator: {
           label: 'Kurator',
-          hint: 'Peviat implijout skils',
+          hint: 'Peviat implijout skils'
         },
         vision: {
           label: 'Gweles',
-          hint: 'Analiz imej',
+          hint: 'Analiz imej'
         },
         web_extract: {
           label: 'Extract web',
-          hint: 'Summarization pejyth',
-        },
+          hint: 'Summarization pejyth'
+        }
       },
       model: 'Model',
       applying: 'Ylapplya...',
       defaultsLabel: 'Defoltoù',
       reasoning: 'Rasonament',
       reasoningOff: 'Lestys',
-      defaultsFailed: 'Eved d\'isaveg defoltoùn model',
+      defaultsFailed: "Eved d'isaveg defoltoùn model",
       auxiliaryTitle: 'Modelyon auxiliary',
-      resetAllToMain: 'Adreset oll d\'an prif',
+      resetAllToMain: "Adreset oll d'an prif",
       auxiliaryDesc: 'Rhed taskyoneu helper war y prif model yn defolt. Assign model dedikket dhe task rag override.',
-      setToMain: 'Set d\'an prif',
+      setToMain: "Set d'an prif",
       change: 'Chanjya',
       autoUseMain: 'auto · defa prif model',
       providerDefault: '(defolt provider)',
       fallbackAdd: 'Ymgorres fallback',
       fallbackEmpty: 'Nyns eus modelyon fallback — defa y model defolt esau unless e fyl',
-      notInCatalog: "nyns yw yn lis modelyon provider此 — gall calls fall back d'un backup",
+      notInCatalog: "nyns yw yn lis modelyon provider此 — gall calls fall back d'un backup"
     },
     providers: {
       connectAccount: 'Konnekt un account',
       haveApiKey: 'Yew API key yn le?',
-      intro: 'Logi dre d subscription — nag API key rag kopio. OpenAmer a\'gtho an logi gester ev, yma omma yn an app.',
+      intro: "Logi dre d subscription — nag API key rag kopio. OpenAmer a'gtho an logi gester ev, yma omma yn an app.",
       connected: 'Konnektet',
       collapse: 'Kuddu',
       connectAnother: 'Konnekt provider arall',
@@ -706,36 +730,39 @@ export const kw = defineLocale({
       noKeysMatch: 'Nus providers hevel d’ your hunt.',
       localEndpoint: {
         title: 'Enboup lokal / personel',
-        description: 'Point OpenAmer at endpoint OpenAI-compatible (Zyphra, vLLM, llama.cpp, Ollama, etc).',
+        description: 'Point OpenAmer at endpoint OpenAI-compatible (Zyphra, vLLM, llama.cpp, Ollama, etc).'
       },
       loading: 'O karger providers...',
       disconnectInTerminal: 'Disconnect (rhed y command removal yn y terminal)',
       removeConfirm: provider => `Kemma ${provider}?`,
       removeExternalGeneric: provider => `${provider} yw governys gans y CLI y hon — dilea e ena.`,
       removeKeyManaged: provider => `${provider} yw konfigurys dhyworth alhwedh API. Dilea e dhyworth Alhwedhow API.`,
-      removeTerminalConfirm: (provider, command) => `Disconnect ${provider}? Rhed此 "${command}" yn y terminal rag clear y credential`,
+      removeTerminalConfirm: (provider, command) =>
+        `Disconnect ${provider}? Rhed此 "${command}" yn y terminal rag clear y credential`,
       removeTerminalRunning: provider => `Rhed ${provider} disconnect yn y terminal…`,
       removedMessage: provider => `${provider} a veu dileys.`,
-      failedRemove: provider => `Nyns yw possible remove ${provider}`,
+      failedRemove: provider => `Nyns yw possible remove ${provider}`
     },
     sessions: {
       loading: 'O karger sessions archiv…',
       archivedTitle: 'Sessions archiv',
       emptyArchivedTitle: 'Nuthyng archiv',
-      autoArchiveFailed: 'Nepas yw\' adnevas arhiv kiauto',
+      autoArchiveFailed: "Nepas yw' adnevas arhiv kiauto",
       defaultDirTitle: 'Kellowr defolt y projek',
-      defaultDirDesc: 'Sessyow newydh a grog y\'n folder ma war again y hama. M\'es kerc\'hias un all, hag ebrah yn set evit y duse y gêr.',
+      defaultDirDesc:
+        "Sessyow newydh a grog y'n folder ma war again y hama. M'es kerc'hias un all, hag ebrah yn set evit y duse y gêr.",
       defaultDirUpdated: 'Kellowr defolt y projek a ve adnevased — krog chat newydh (Ctrl/⌘+N) rag effekt',
       change: 'Kewas',
       choose: 'Kercho',
       clear: 'Divoe',
       notSet: 'Nynat set',
-      failedLoad: 'Nepas yw\' karga sessyow arhivet',
+      failedLoad: "Nepas yw' karga sessyow arhivet",
       unarchiveFailed: 'Dadarhiv a fia',
       deleteFailed: 'Dilem a fia',
-      updateDirFailed: 'Nepas yw\' adnevas kellowr defolt',
-      clearDirFailed: 'Nepas yw\' divoe kellowr defolt',
-      archivedIntro: 'Chats archived yw hidden dhy sidebar mes keep oll hir messages. Ctrl/⌘-click chat yn y sidebar rag archive it.',
+      updateDirFailed: "Nepas yw' adnevas kellowr defolt",
+      clearDirFailed: "Nepas yw' divoe kellowr defolt",
+      archivedIntro:
+        'Chats archived yw hidden dhy sidebar mes keep oll hir messages. Ctrl/⌘-click chat yn y sidebar rag archive it.',
       emptyArchivedDesc: 'Archive chat rag hide ityma.',
       unarchive: 'Dhe-archifa',
       deletePermanently: 'Kemma yn gwir',
@@ -743,10 +770,11 @@ export const kw = defineLocale({
       restored: 'Adhyscys',
       deleteConfirm: title => `Permanently delete "${title}"? Nyns yw possible undo此.`,
       autoArchiveTitle: 'Auto-archive chats stale',
-      autoArchiveDesc: "Automatically archive chats nyns yw touchydh yn amser. Pinned chats nyns yw archived, ha nyns yw deleted nog — archived chats just move yma.",
+      autoArchiveDesc:
+        'Automatically archive chats nyns yw touchydh yn amser. Pinned chats nyns yw archived, ha nyns yw deleted nog — archived chats just move yma.',
       autoArchiveDaysLabel: 'Archifa wosa',
       autoArchiveDaysUnit: 'dyddow a inactivity',
-      defaultsTo: label => `Defaults d'${label}.`,
+      defaultsTo: label => `Defaults d'${label}.`
     },
     toolsets: {
       loadingConfig: 'Karga an konfigurasy',
@@ -754,7 +782,7 @@ export const kw = defineLocale({
       removedTitle: 'Tegel-tester tuchet',
       notSet: 'Nynat set',
       selectedTitle: 'Darprov a ve selet',
-      failedLoad: 'Nepas yw\' karga konfigurasy an alwat',
+      failedLoad: "Nepas yw' karga konfigurasy an alwat",
       noProviderOptions: 'Nid eus dewisiow gorth war an reanjek — enaou hi hag hi a gweithio gans an stum kludhog.',
       noProviders: 'Nid eus gorthi kementek evit an reanjek war-g，控制 now.',
       ready: 'Par',
@@ -774,7 +802,7 @@ export const kw = defineLocale({
       postSetupRunning: 'O stum…',
       postSetupStarting: 'O krog…',
       postSetupCompleteTitle: 'Stum a’ van',
-      postSetupErrorTitle: 'Stum a\' gwrth gamm',
+      postSetupErrorTitle: "Stum a' gwrth gamm",
       webCapabilityUnset: 'Nyns yn hy',
       webUseForSearch: 'Usel rag chasse',
       webUseForExtract: 'Usel rag dysky',
@@ -782,9 +810,9 @@ export const kw = defineLocale({
       webUsedForExtract: 'Backend dysky',
       loadingModels: 'Karger kataloog modelloù...',
       modelSectionTitle: 'Modell',
-      modelInUse: 'Y\'n-c\'hwi',
+      modelInUse: "Y'n-c'hwi",
       modelDefault: 'Tepmann',
-      modelInactiveHint: 'Dibab dh\'he backend-ma yn cynta d\'hevoud e modell.',
+      modelInactiveHint: "Dibab dh'he backend-ma yn cynta d'hevoud e modell.",
       modelSelectedTitle: 'Modell dibabet',
       terminalBackend: {
         sectionTitle: 'Backend crugy',
@@ -793,11 +821,11 @@ export const kw = defineLocale({
         ready: 'Par',
         needsSetup: 'Ezhomm setup',
         unavailable: 'Dost nogh',
-        inUse: 'Y\'n-c\'hwi',
+        inUse: "Y'n-c'hwi",
         selectedTitle: 'Backend dibabet',
-        needsSetupHint: 'C\'hallit dibab dh\'he backend-ma anez — commandù a fayl a-bos ma veo setup a vo complet.',
+        needsSetupHint: "C'hallit dibab dh'he backend-ma anez — commandù a fayl a-bos ma veo setup a vo complet.",
         selectedMessage: backend => `Terminal commands run now via ${backend}. Applies d'sessions new.`,
-        failedSelect: backend => `Eved d'iselect ${backend}`,
+        failedSelect: backend => `Eved d'iselect ${backend}`
       },
       savedMessage: key => `${key} nowedhys.`,
       removedMessage: key => `${key} removys.`,
@@ -808,7 +836,8 @@ export const kw = defineLocale({
       set: 'Gosod',
       selectedMessage: provider => `Mae ${provider} yn weithredol rag`,
       failedSelect: provider => `Eved d'iselect ${provider}`,
-      openamerAuthNeededMessage: provider => `Mae ${provider} wedi'i gadw ond ni fydd yn cael ei weithredu nes i chi fewngofnodi i Borth OpenAmer.`,
+      openamerAuthNeededMessage: provider =>
+        `Mae ${provider} wedi'i gadw ond ni fydd yn cael ei weithredu nes i chi fewngofnodi i Borth OpenAmer.`,
       postSetupHint: step => `Backend此 needs one-time install (${step}). Rhed war machine-ma — gall take few minutes.`,
       postSetupCompleteMessage: step => `Mae ${step} wedi'i osod.`,
       postSetupErrorMessage: step => `Check y ${step} log.`,
@@ -819,17 +848,17 @@ export const kw = defineLocale({
       failedSelectCapability: provider => `Eved d'iset ${provider}`,
       modelCount: count => `${count} model${count === 1 ? '' : 's'}`,
       modelSelectedMessage: model => `${model} a ombleg dhe sesyons nowydh.`,
-      failedSelectModel: model => `Eved d'iselect ${model}`,
+      failedSelectModel: model => `Eved d'iselect ${model}`
     },
     closeSettings: 'Degea an settyansow',
     exportConfig: 'Esperthi an settyansow',
     importConfig: 'Ymperthi an settyansow',
-    resetToDefaults: 'Daskor dhe\'n ragosodow',
+    resetToDefaults: "Daskor dhe'n ragosodow",
     resetConfirm: 'Daskor pub settyans dhe ragosodow OpenAmer?',
     exportFailed: 'Y fyllis esperthi',
     resetFailed: 'Dasgorra a fyllyas',
     fieldLabels: FIELD_LABELS,
-    fieldDescriptions: FIELD_DESCRIPTIONS,
+    fieldDescriptions: FIELD_DESCRIPTIONS
   },
   skills: {
     tabSkills: 'Skilliow',
@@ -848,7 +877,8 @@ export const kw = defineLocale({
     noDescription: 'Kavaz deskripsiùn.',
     configured: 'Kefigyri',
     needsKeys: 'Meyn dufryow',
-    visionModelHint: 'Y weled yn defnyddi konfigurasjon y model keth — chwysir y model sy’n gallu delwedh yma, nid yn ôl gweddav unig yma.',
+    visionModelHint:
+      'Y weled yn defnyddi konfigurasjon y model keth — chwysir y model sy’n gallu delwedh yma, nid yn ôl gweddav unig yma.',
     visionModelLink: 'Dibab model gweled yn Kefriow → Modelloù',
     skillsLoadFailed: 'Kuddit nij kargadow skillio',
     toolsetsRefreshFailed: 'Kromennoù nîha adlama',
@@ -859,14 +889,14 @@ export const kw = defineLocale({
     sortMostUsed: 'Implaas a vrasa',
     sortMostUsedDesc: '↓ Implaas a vrasa',
     sortLeastUsedAsc: '↑ Implaas a vihya',
-    enableAll: 'Powersa dh\'oall',
-    disableAll: 'Antres dh\'oall',
+    enableAll: "Powersa dh'oall",
+    disableAll: "Antres dh'oall",
     disableUnused: 'Antres an dîr neu',
     bulkNoChange: 'Nîmet y kynnya.',
     provenance: {
       agent: 'Desket',
       bundled: 'Krefft',
-      hub: 'Krefft',
+      hub: 'Krefft'
     },
     changesApplyNewSessions: 'Kevythow a yamus dastokkoy nowydh.',
     skillUpdated: 'Sken adlama',
@@ -881,8 +911,8 @@ export const kw = defineLocale({
       connectingHubs: 'O kevlyn...',
       connectedHubs: 'Hubow kevlyn:',
       featured: 'Sgiliau nawasket',
-      landingHint: 'Hunt yn y hub i dhibennu sgiliau y gellir stelly o\'r indeks swyddogol, GitHub, ha men komuniti.',
-      noResults: 'C\'ev sgiliau oos yn y hub.',
+      landingHint: "Hunt yn y hub i dhibennu sgiliau y gellir stelly o'r indeks swyddogol, GitHub, ha men komuniti.",
+      noResults: "C'ev sgiliau oos yn y hub.",
       installed: 'Stellyet',
       install: 'Stelly',
       installing: 'O stelly...',
@@ -899,7 +929,7 @@ export const kw = defineLocale({
       trust: {
         builtin: 'Parthum',
         trusted: 'Dispus',
-        community: 'Komuniti',
+        community: 'Komuniti'
       },
       verdictSafe: 'Diogel',
       verdictCaution: 'Gwarn',
@@ -919,7 +949,7 @@ export const kw = defineLocale({
       timedOut: sources => `Ow klev ow klev: ${sources}`,
       findings: count => `${count} kavos${count === 1 ? '' : 's'}`,
       installStarted: name => `Stal ow klev ${name}...`,
-      uninstallStarted: name => `Unstale ow klev ${name}...`,
+      uninstallStarted: name => `Unstale ow klev ${name}...`
     },
     tabMcp: 'MCP',
     toolsetsEnabled: (enabled, total) => `${enabled}/${total} toulsetys yn-ober`,
@@ -937,7 +967,7 @@ export const kw = defineLocale({
     searchPlugins: 'Kerva plug-ins...',
     pluginsCount: n => `${n} pluginyow`,
     pluginsEmptyTitle: 'Nyns eus plug-ins kefys',
-    pluginsEmptyDesc: 'Install un d\'Git repository uhel — agent plugins stay inert until enabled.',
+    pluginsEmptyDesc: "Install un d'Git repository uhel — agent plugins stay inert until enabled.",
     pluginsNoMatch: 'No plugin matches search-ma',
     pluginsLoadFailed: 'Ny allas lodhya plug-ins',
     pluginsInstall: 'Installya',
@@ -951,9 +981,10 @@ export const kw = defineLocale({
     pluginsSearchFailed: 'Gwrys an gwelad GitHub',
     pluginsDiscoverAction: query => `Klev an gwelad GitHub evit "${query}"`,
     pluginsDiscoverResults: (n, query) => `${n} repositoriow tagys openamer-plugin rag "${query}"`,
-    pluginsDiscoverEmpty: query => `Nyns ow kelwel an gwelad GitHub evit "${query}" — an gwelad a yll gans ow klev an gwelad ow klev an gwelad? ha an gwelad GitHub a'n nans ow klev a vyn ow klev. Stal ow klev ow klev ow klev?`,
-    pluginsStatusInactive: 'n\'yn',
-    pluginsToggleFailed: 'Nyns ow klev ow klev ow klev',
+    pluginsDiscoverEmpty: query =>
+      `Nyns ow kelwel an gwelad GitHub evit "${query}" — an gwelad a yll gans ow klev an gwelad ow klev an gwelad? ha an gwelad GitHub a'n nans ow klev a vyn ow klev. Stal ow klev ow klev ow klev?`,
+    pluginsStatusInactive: "n'yn",
+    pluginsToggleFailed: 'Nyns ow klev ow klev ow klev'
   },
   starmap: {
     title: 'Graf Memori',
@@ -966,10 +997,11 @@ export const kw = defineLocale({
     viewGraph: 'Graf',
     loadFailed: 'Neyus yn kollos karg graf Memori',
     loading: 'O karg…',
-    emptyTitle: 'Nichts yw desket c\'hoazh',
+    emptyTitle: "Nichts yw desket c'hoazh",
     emptyDesc: 'Mar ta OpenAmer yn krogi skan hag ar gyfer dy weith, ew a yas yma.',
     share: 'Ranna mapp',
-    shareHint: 'Kopio an kod ha ranna an mapp-ma, pe peg ri da karg. N\'eus yndro hi a gomprehenda skeudenn an mapp, ny ket na memori na test skan.',
+    shareHint:
+      "Kopio an kod ha ranna an mapp-ma, pe peg ri da karg. N'eus yndro hi a gomprehenda skeudenn an mapp, ny ket na memori na test skan.",
     shareTitle: 'Dewl / allwargo mapp',
     sharePlaceholder: 'Peg code mapp…',
     copy: 'Kopio code mapp',
@@ -980,14 +1012,14 @@ export const kw = defineLocale({
     importedBadge: 'Kartenn a veu importiet',
     resetToMine: 'Dother d my kartenn',
     subtitle: (nodes, clusters) => `${nodes} sleys a-dreus ${clusters} klassys`,
-    importSuccess: nodes => `Kemmyn ow klev ow klev ow klev ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`,
+    importSuccess: nodes => `Kemmyn ow klev ow klev ow klev ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`
   },
   agents: {
     close: 'Ser agentoù',
     title: 'Krewi tre',
     subtitle: 'Gweithredoù en_directo agent-anelek evit an lornrez redak.',
     emptyTitle: 'Nqua agent-anelek en_directo',
-    emptyDesc: 'Pan delegh an lornrezober d\'ober, raquir o agent-anelek ag frammo a dreed amañ.',
+    emptyDesc: "Pan delegh an lornrezober d'ober, raquir o agent-anelek ag frammo a dreed amañ.",
     running: 'Rediet',
     failed: 'Cudz',
     done: 'Graet',
@@ -1010,7 +1042,7 @@ export const kw = defineLocale({
     ageDays: days => `${days} dedh a-dhelergh`,
     durationSeconds: seconds => `${seconds} seg`,
     durationMinutes: (minutes, seconds) => `${minutes} myn ${seconds} seg`,
-    tokens: value => `${value} token`,
+    tokens: value => `${value} token`
   },
   commandCenter: {
     close: 'Ser komand-kenter',
@@ -1039,7 +1071,7 @@ export const kw = defineLocale({
       generatedTag: 'Krewdhys',
       adoptFailed: 'Nepobed k kemerch an mil.',
       toggleFailed: 'Nepobed k che toggla an mil.',
-      noneAvailable: 'Nep mil byv — choosh un d’a d’do d’stallya.',
+      noneAvailable: 'Nep mil byv — choosh un d’a d’do d’stallya.'
     },
     generatePet: {
       title: 'Kemer un pet',
@@ -1061,62 +1093,62 @@ export const kw = defineLocale({
       slowProviderHint: 'Gall an c’hall g.take niverus munutow',
       remix: 'Remixer',
       remixConfirmTitle: 'Remixer an arva?',
-      remixConfirmBody: 'An hyn kynvys kynetennow fresk, omma an hyn y\'n gstart. Y fedir Several vunut.',
+      remixConfirmBody: "An hyn kynvys kynetennow fresk, omma an hyn y'n gstart. Y fedir Several vunut.",
       genericError: 'Kynvys failed —试.agebudh an haa gyselet.',
       referenceImageTooLarge: 'skeudenn referens too large. Ys',
       placeholder: 'Deskriv ow klev ow klev…',
       hatchRow: (_state, done, total) => `Sketching frame ${done} a ${total}…`,
       referenceImageInvalid: 'Nyns ow klev ow klev ow klev. Try a PNG, JPG, WebP, or GIF.',
       adopt: 'Adoptya',
-      startOver: 'Kensa gans nowydh',
+      startOver: 'Kensa gans nowydh'
     },
     sections: {
       usage: 'Usyow',
       maintenance: 'Mentenans',
       sessions: 'Seshyons',
-      system: 'Kevreyth',
+      system: 'Kevreyth'
     },
     sectionDescriptions: {
       maintenance: 'Diagnostikk, gwrachSAVE, kurator ha data memor',
       sessions: 'Hwerya ha rheoli sesyow',
       system: 'Stat, loghow ha gweithredoù sistema',
-      usage: 'Token, kosten ha oberiant skil dros amser',
+      usage: 'Token, kosten ha oberiant skil dros amser'
     },
     nav: {
       newChat: {
         title: 'Sesy new',
-        detail: 'Kroghei sesy newydh',
+        detail: 'Kroghei sesy newydh'
       },
       settings: {
         title: 'Setnya',
-        detail: 'Konfiguri OpenAmer desktop',
+        detail: 'Konfiguri OpenAmer desktop'
       },
       skills: {
         title: 'Galluoù',
-        detail: 'Skilù, tapper ha servow MCP',
+        detail: 'Skilù, tapper ha servow MCP'
       },
       messaging: {
         title: 'Messageri',
-        detail: 'Kurri Telegram, Slack, Discord ha mogh',
+        detail: 'Kurri Telegram, Slack, Discord ha mogh'
       },
       artifacts: {
         title: 'Artefaktow',
-        detail: 'Peurlerr erthyadau kinnet',
-      },
+        detail: 'Peurlerr erthyadau kinnet'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'Panel sesyow',
-        detail: 'Hwerya, pinn ha rheoli sesyow',
+        detail: 'Hwerya, pinn ha rheoli sesyow'
       },
       system: {
         title: 'Panel sistema',
-        detail: 'Stat y gateways, loghow, enaou anead hysavli',
+        detail: 'Stat y gateways, loghow, enaou anead hysavli'
       },
       usage: {
         title: 'Panel defnydd',
-        detail: 'Token, kosten ha ober sgìl',
-      },
+        detail: 'Token, kosten ha ober sgìl'
+      }
     },
     providerNavigate: 'Nevi',
     providerSessions: 'Sesiynau',
@@ -1179,12 +1211,12 @@ export const kw = defineLocale({
       resetConfirm: target => `Dileth ${target}? Nyns yll gonyn troya this.`,
       resetDone: files => `Dilewys ${files}.`,
       actionStarted: name => `${name} dallethys — ow holya an log...`,
-      actionFailed: name => `${name} fyllis dhe dhalleth`,
+      actionFailed: name => `${name} fyllis dhe dhalleth`
     },
     actionStartedWaiting: 'Gweithred destri, o waith dha stàtus...',
     loadingStatus: 'O kargi stàtus...',
     recentLogs: 'Coflowyw diwedd',
-    noLogs: 'Nen ys kargia\'n gowlyntow c\'w.',
+    noLogs: "Nen ys kargia'n gowlyntow c'w.",
     statSessions: 'Sessyons',
     statApiCalls: 'Galwydydh API',
     statTokens: 'Tokenys yn/er',
@@ -1192,13 +1224,13 @@ export const kw = defineLocale({
     loadingUsage: 'O kargi anv...',
     retry: 'Trysal arall',
     dailyTokens: 'Tokenys degweth',
-    input: 'y\'n',
+    input: "y'n",
     output: 'y war',
     noDailyActivity: 'Nen ys gweythred degweth.',
     topModels: 'Modelow dreist',
-    noModelUsage: 'Nen ys defnydhyth model c\'w.',
+    noModelUsage: "Nen ys defnydhyth model c'w.",
     topSkills: 'Skillyow dreist',
-    noSkillActivity: 'Nen ys gweythred skilli c\'w.',
+    noSkillActivity: "Nen ys gweythred skilli c'w.",
     logFile: 'Foyl gowlynt',
     startInBranch: branch => `Kemmavion nowydd yn ${branch}`,
     installTheme: {
@@ -1211,7 +1243,7 @@ export const kw = defineLocale({
       install: 'Installya',
       installing: 'Stal…',
       installed: 'Stal',
-      installs: count => `${count} ynstallyansow`,
+      installs: count => `${count} ynstallyansow`
     },
     settingsFields: 'Meysadow settings',
     mcpServers: 'Servers MCP',
@@ -1221,7 +1253,7 @@ export const kw = defineLocale({
     actualCost: cost => `wir ${cost}`,
     noUsage: period => `Nyns yw usage yn an ${period} dyghyans.`,
     actions: count => `${count} oberow`,
-    logLevel: 'Levil',
+    logLevel: 'Levil'
   },
   messaging: {
     search: 'Hwetha mesaj...',
@@ -1229,18 +1261,18 @@ export const kw = defineLocale({
     loadFailed: 'Cudfa karga lenj mesaj',
     states: {
       connected: 'Kavet',
-      connecting: 'O c\'hevad',
+      connecting: "O c'hevad",
       disabled: 'Digartas',
       fatal: 'Gwall',
       gateway_stopped: 'Stoppyd geoford mesaj',
       not_configured: 'Yeur re gyhevea',
       pending_restart: 'Ymaur adlauch',
       retrying: 'O adkemer',
-      startup_failed: 'Krog a c\'hwithe',
+      startup_failed: "Krog a c'hwithe"
     },
     unknown: 'Ans',
-    hintPendingRestart: 'Adlauch an geoford \'os bar statos evit kemm an kemm ma.',
-    hintGatewayStopped: 'Krog an geoford \'os bar statos evit kevet.',
+    hintPendingRestart: "Adlauch an geoford 'os bar statos evit kemm an kemm ma.",
+    hintGatewayStopped: "Krog an geoford 'os bar statos evit kevet.",
     credentialsSet: 'Kredanshes kroget',
     needsSetup: 'Yeur re gyhevea',
     gatewayStopped: 'Stoppyd geoford mesaj',
@@ -1248,7 +1280,7 @@ export const kw = defineLocale({
     openSetupGuide: 'Diger an gollos gyhevea',
     required: 'Ezhomm',
     recommended: 'Kervet',
-    noTokenNeeded: 'N\'eus token eus dhe an arvent ma yma. Porth an gollos gyhevea a-bove, hag aktivit yn go dener.',
+    noTokenNeeded: "N'eus token eus dhe an arvent ma yma. Porth an gollos gyhevea a-bove, hag aktivit yn go dener.",
     enabled: 'Aktiv',
     disabled: 'Anvakt',
     unsavedChanges: 'Kemmow diverr',
@@ -1263,124 +1295,124 @@ export const kw = defineLocale({
       TELEGRAM_BOT_TOKEN: {
         label: 'Token an bot',
         help: 'Krewgh bot gant @BotFather, ha pastow an token a ro dhyw.',
-        placeholder: 'Pastow token bot Telegram',
+        placeholder: 'Pastow token bot Telegram'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'ID-dyuser a gael an Telegram',
-        help: 'Rekommandet. ID-dyuser niverel, gwyseryn gant komma, a vew o @userinfobot. Hep this, neus dynn an holl re a allas messaos da\'ny bot.',
+        help: "Rekommandet. ID-dyuser niverel, gwyseryn gant komma, a vew o @userinfobot. Hep this, neus dynn an holl re a allas messaos da'ny bot."
       },
       TELEGRAM_PROXY: {
         label: 'URL an epoksi',
-        help: 'Kommodo bep mar bep en rohiom ma Telegram y.stek.',
+        help: 'Kommodo bep mar bep en rohiom ma Telegram y.stek.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Token an bot',
-        help: 'Krewgh an aplikasyon en Discord Developer Portal, adda bot, ha pastow an token.',
+        help: 'Krewgh an aplikasyon en Discord Developer Portal, adda bot, ha pastow an token.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'ID-dyuser a gael Discord',
-        help: 'Rekommandet. ID-dyuser Discord, gwyseryn gant komma.',
+        help: 'Rekommandet. ID-dyuser Discord, gwyseryn gant komma.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Kev styth',
-        help: 'ynt, holl, poff.',
+        help: 'ynt, holl, poff.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Alowgh holl dusers Discord',
-        help: 'Devlopans ynken. When true, anyon a allos DM dhe bot na hep roll a lowgh.',
+        help: 'Devlopans ynken. When true, anyon a allos DM dhe bot na hep roll a lowgh.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'ID kannel ek',
-        help: 'Channel y\'n an bot an send-ya proactive messages (cron output, reminders).',
+        help: "Channel y'n an bot an send-ya proactive messages (cron output, reminders)."
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Anv kannel ek',
-        help: 'Anv diskwelly an kannel ek en log-ha hag output stat.',
+        help: 'Anv diskwelly an kannel ek en log-ha hag output stat.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Alowgh holl dusers iMessage',
-        help: 'When true, skipep roll lowgh BlueBubbles.',
+        help: 'When true, skipep roll lowgh BlueBubbles.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Alowgh holl dusers Mattermost',
+        label: 'Alowgh holl dusers Mattermost'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Kannel ek',
+        label: 'Kannel ek'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Alowgh holl dusers QQ',
+        label: 'Alowgh holl dusers QQ'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'Kannel ek QQ',
-        help: 'Kannel po krokus da warc da d delivering cron.',
+        help: 'Kannel po krokus da warc da d delivering cron.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'Anv kannel ek QQ',
+        label: 'Anv kannel ek QQ'
       },
       SLACK_BOT_TOKEN: {
         label: 'Token bot Slack',
         help: 'Ushewch an token bot veus OAuth & Permissions war-ler neuzaat app Slack.',
-        placeholder: 'Peg token bot Slack',
+        placeholder: 'Peg token bot Slack'
       },
       SLACK_APP_TOKEN: {
         label: 'Token app Slack',
         help: 'Use an app-level token required rag Socket Mode.',
-        placeholder: 'Pasta token app Slack',
+        placeholder: 'Pasta token app Slack'
       },
       SIGNAL_ACCOUNT: {
         help: 'An niver a zo registret gans y bridj signal-cli azo.',
-        label: 'Nomer foon',
+        label: 'Nomer foon'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Defnydzory Signal aservys',
-        help: 'Rekomandet. Komplasow Signal separat gans kroegen.',
+        help: 'Rekomandet. Komplasow Signal separat gans kroegen.'
       },
       WHATSAPP_ENABLED: {
         label: 'Enaoz an bridj WhatsApp',
-        help: 'Krog yn awtomatik gans an togol a zo dindan. Dre na dhaal ma nym mar na gontus ivel e hene.',
+        help: 'Krog yn awtomatik gans an togol a zo dindan. Dre na dhaal ma nym mar na gontus ivel e hene.'
       },
       WHATSAPP_MODE: {
-        label: 'Doz an bridj',
+        label: 'Doz an bridj'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Defnydzory WhatsApp aservys',
-        help: 'Rekomandet. Nivysow telefon komplasow WhatsApp separat gans kroegen.',
+        help: 'Rekomandet. Nivysow telefon komplasow WhatsApp separat gans kroegen.'
       },
       SLACK_ALLOWED_USERS: {
         label: 'Slack user IDs allowed',
-        help: 'Recommended. Slack user IDs, comma-separated.',
+        help: 'Recommended. Slack user IDs, comma-separated.'
       },
       MATTERMOST_URL: {
         label: 'URL Server',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Token bot',
+        label: 'Token bot'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'User IDs allowed',
-        help: 'Kevynys. ID-yow Mattermost, skrifys gans komma.',
+        help: 'Kevynys. ID-yow Mattermost, skrifys gans komma.'
       },
       MATRIX_HOMESERVER: {
         label: 'URL Homeserver',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Token talan',
+        label: 'Token talan'
       },
       MATRIX_USER_ID: {
         label: 'ID bot',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'ID-yow Matrix permitted',
-        help: 'Kevynys. ID-yow user, skrifys gans komma yn format @user:server.',
+        help: 'Kevynys. ID-yow user, skrifys gans komma yn format @user:server.'
       },
       SIGNAL_HTTP_URL: {
         label: 'URL pont Signal',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'URL gon pont REST signal-cli yn run.',
-      },
+        help: 'URL gon pont REST signal-cli yn run.'
+      }
     },
     advanced: count => `Ugens (${count})`,
     clearField: key => `Glara ${key}`,
@@ -1394,8 +1426,7 @@ export const kw = defineLocale({
     failedUpdate: name => `Methys update-ya ${name}`,
     failedSave: name => `Methys save-ya ${name}`,
     failedClear: key => `Methys clear-ya ${key}`,
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   webhooks: {
     fieldDescription: 'Deskripsi',
@@ -1419,15 +1450,16 @@ export const kw = defineLocale({
       telegram: 'Telegram',
       discord: 'Discord',
       slack: 'Slack',
-      github_comment: 'Koment GitHub',
+      github_comment: 'Koment GitHub'
     },
     search: 'Hunt webhooks...',
     loading: 'O karg webhooks...',
-    loadFailed: 'C\'hoar karg webhooks',
-    hint: 'Kevennufo a changer hag a zo karg-der hagren hon mar der ar c\'hoar a zo da wel. Kevennufo disaozet a dhy错 digymynnyow a dha dhaal.',
+    loadFailed: "C'hoar karg webhooks",
+    hint: "Kevennufo a changer hag a zo karg-der hagren hon mar der ar c'hoar a zo da wel. Kevennufo disaozet a dhy错 digymynnyow a dha dhaal.",
     empty: 'Nep kevennufo webhooks eto.',
     disabledTitle: 'Gloves webhooks disaozet',
-    disabledBody: 'Webhooks yn platform gateway an oll dheby. Enaoz anez hene war-broas war gymer incoming HTTP events; striwennou chat nomm eus rae ma eur kevennufo a dha dorb dhod Telegram, Discord, Slack, pe strollenn allas.',
+    disabledBody:
+      'Webhooks yn platform gateway an oll dheby. Enaoz anez hene war-broas war gymer incoming HTTP events; striwennou chat nomm eus rae ma eur kevennufo a dha dorb dhod Telegram, Discord, Slack, pe strollenn allas.',
     enable: 'Enaoz webhooks',
     enabling: 'O enaoz...',
     enableRow: 'Enaoz',
@@ -1459,7 +1491,7 @@ export const kw = defineLocale({
     done: 'Klewys',
     fieldName: 'Hana',
     fieldNamePlaceholder: 'p.e. github-push',
-    createFailed: (detail: string) => `Mewnylle kreyya: ${detail}`,
+    createFailed: (detail: string) => `Mewnylle kreyya: ${detail}`
   },
   profiles: {
     soulSaved: '`SOUL.md` savas',
@@ -1489,7 +1521,7 @@ export const kw = defineLocale({
     deleteTitle: 'Dilemmel an profil?',
     deleteDescPrefix: 'Hag e dilemmelo',
     deleteDescMid: 'hag e dilemmel e',
-    deleteDescSuffix: 'pellgomz. N\'eus neba ket a dhaal.',
+    deleteDescSuffix: "pellgomz. N'eus neba ket a dhaal.",
     close: 'Kloseya profiles',
     nameHint: 'Literegynnow isel, digitow, hyphennow, ha underscores. Ryna dres letter po digit.',
     title: 'Profilys',
@@ -1533,11 +1565,11 @@ Gortha blank rag kemma an default ${mode}.`,
     renameDescPrefix: 'Yma an ad-hanvan yn hylanva an profil ha skriptow wrapper yn ',
     renameDescSuffix: '.',
     newNameLabel: 'Hanvan now',
-    renaming: 'Yma\'n ad-hanva...',
+    renaming: "Yma'n ad-hanva...",
     created: 'Profil kreyet',
     renamed: 'Profil ad-hanvet',
     deleted: 'Profil deletet',
-    setupCopied: 'Kommand setup kopiet',
+    setupCopied: 'Kommand setup kopiet'
   },
   cron: {
     close: 'Kloz cron',
@@ -1551,14 +1583,14 @@ Gortha blank rag kemma an default ${mode}.`,
       paused: 'ar gyr',
       disabled: 'nep aktiv',
       error: 'kamm',
-      completed: 'holl',
+      completed: 'holl'
     },
     deliveryLabels: {
       local: 'An desk-top ma',
       email: 'E-post',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'Deily',
@@ -1567,7 +1599,7 @@ Gortha blank rag kemma an default ${mode}.`,
       monthly: 'Misly',
       hourly: 'Horol',
       'every-15-minutes': 'Pub 15 vunut',
-      custom: 'Arbennik',
+      custom: 'Arbennik'
     },
     scheduleHints: {
       daily: 'Pub dydh war 9:00 AM',
@@ -1576,7 +1608,7 @@ Gortha blank rag kemma an default ${mode}.`,
       monthly: 'Dydh kentel an mis war 9:00 AM',
       hourly: 'Wor dervaen pub eur',
       'every-15-minutes': 'Pub 15 vunut',
-      custom: 'Syntaks cron pe y\'n hy natur',
+      custom: "Syntaks cron pe y'n hy natur"
     },
     days: {
       '0': 'Dydh Sul',
@@ -1586,7 +1618,7 @@ Gortha blank rag kemma an default ${mode}.`,
       '4': 'Tredred',
       '5': 'Gwenerdy',
       '6': 'Sodred',
-      '7': 'Dyghyll',
+      '7': 'Dyghyll'
     },
     count: count => `${count} ${count === 1 ? 'job' : 'jobs'}`,
     dayFallback: value => `dy ${value}`,
@@ -1597,12 +1629,13 @@ Gortha blank rag kemma an default ${mode}.`,
     topOfHour: 'Yn an penn owr',
     everyHourAt: minute => `Owr yn owr yn :${minute}`,
     newCron: 'Cron now',
-    emptyDescNew: 'Scedula prompt rag rann a espreksyoun cron. OpenAmer a ra an rann ha dhyvya an resultow dhy\'n destynasyon a wyl vy pikkya.',
+    emptyDescNew:
+      "Scedula prompt rag rann a espreksyoun cron. OpenAmer a ra an rann ha dhyvya an resultow dhy'n destynasyon a wyl vy pikkya.",
     emptyDescSearch: 'Provya kerys search meryas.',
     emptyTitleNew: 'Nyns eus jobow scedulys yet',
     emptyTitleSearch: 'Nyns eus matchow',
-    last: 'Yma\'n last:',
-    next: 'Yma\'n next:',
+    last: "Yma'n last:",
+    next: "Yma'n next:",
     noRuns: 'Nyns eus rannow yet',
     manage: 'Manaj',
     showRuns: 'Show rannow',
@@ -1651,12 +1684,12 @@ Gortha blank rag kemma an default ${mode}.`,
     promptRequired: 'Res yw an goulenn.',
     promptScheduleRequired: 'Res yw an goulenn ha an towlenn.',
     scheduleRequired: 'Res yw an towlenn.',
-    scriptOnlyEditHint: 'Ober a\'n script hepken (heb goulenn AI). ID an ober:',
+    scriptOnlyEditHint: "Ober a'n script hepken (heb goulenn AI). ID an ober:",
     saveChanges: 'Sawya chanjyow',
     createAction: 'Krouya Cron',
     tabs: {
       jobs: 'Oberyow',
-      blueprints: 'Planow',
+      blueprints: 'Planow'
     },
     blueprints: {
       tab: 'Planow',
@@ -1670,8 +1703,8 @@ Gortha blank rag kemma an default ${mode}.`,
       loading: 'Ow karga skantlyns...',
       failedLoad: 'Karga skantlyns a fyllis',
       emptyTitle: 'Nyns eus skantlyns kavadow',
-      emptyDesc: 'Nyns eus skantlyns awtomashyon kavadow y\'n backend ma.',
-    },
+      emptyDesc: "Nyns eus skantlyns awtomashyon kavadow y'n backend ma."
+    }
   },
   artifacts: {
     refreshing: 'Adnewheva artefaktow',
@@ -1680,10 +1713,10 @@ Gortha blank rag kemma an default ${mode}.`,
     tabImages: 'Delweddi',
     tabFiles: 'Restroù',
     tabLinks: 'Kevendmys',
-    noArtifactsTitle: 'N\'eus gwaredh artefaktow',
+    noArtifactsTitle: "N'eus gwaredh artefaktow",
     noArtifactsDesc: 'Lavadow delweddi ha restroù as seinioù a ymheglyn enni avel o vozhioù.',
     failedLoad: 'Cudenn an artefaktow',
-    openFailed: 'Cudenn y\'v ymheglyn',
+    openFailed: "Cudenn y'v ymheglyn",
     itemsImage: 'delweddi',
     itemsLink: 'kevendmys',
     itemsFile: 'restroù',
@@ -1705,13 +1738,15 @@ Gortha blank rag kemma an default ${mode}.`,
     kindLink: 'kever',
     chat: 'Keskows',
     copyUrl: 'Kopia URL',
-    copyPath: 'Kopia an hyns',
+    copyPath: 'Kopia an hyns'
   },
   sidebar: {
     projects: {
       removeWorktreeFailed: 'Kudji diffeil an gweith-tred (kemmù nekemmet?)',
-      removeWorktreeConfirm: 'Diver eus `git` (tears pellgamm an gweith-tred; an bransk a chom), pe nepp kuzh an lenn a chom an gweith-tred war an disk.',
-      removeWorktreeDirty: 'Kemmù nekemmet a veus er an gweith-tred. Diver redyk (tears an kemmù), pe nepp kuzh an lenn a chom an gweith-tred war an disk.',
+      removeWorktreeConfirm:
+        'Diver eus `git` (tears pellgamm an gweith-tred; an bransk a chom), pe nepp kuzh an lenn a chom an gweith-tred war an disk.',
+      removeWorktreeDirty:
+        'Kemmù nekemmet a veus er an gweith-tred. Diver redyk (tears an kemmù), pe nepp kuzh an lenn a chom an gweith-tred war an disk.',
       forceRemove: 'Diver redyk',
       back: 'Projektoù oll',
       ideaPlaceholder: 'Pha eo an projekt-ma? (soiegiet e’n `IDEA.md`)',
@@ -1743,8 +1778,10 @@ Gortha blank rag kemma an default ${mode}.`,
       namePlaceholder: 'r.e. Skunkworks',
       foldersLabel: 'Restrenvaow',
       ideaLabel: 'Tybyans',
-      staleBackend: 'Nowedha backend OpenAmer rag gul projektow — yma agas backend kottha es an app desktir ma (Settyansow → Nowedhyansow → Backend).',
-      deleteConfirm: 'Yma hemma ow remova an projekt gwithys dhyworth OpenAmer. Restrenyow, repoow git, ha gweythvaow a worta heb bos tochys.',
+      staleBackend:
+        'Nowedha backend OpenAmer rag gul projektow — yma agas backend kottha es an app desktir ma (Settyansow → Nowedhyansow → Backend).',
+      deleteConfirm:
+        'Yma hemma ow remova an projekt gwithys dhyworth OpenAmer. Restrenyow, repoow git, ha gweythvaow a worta heb bos tochys.',
       startWork: 'Gweythwedhen nowydh',
       newWorktreeTitle: 'Gweythwedhen nowydh',
       newWorktreeDesc: 'Henwel an skorren rag an weythwedhen ma.',
@@ -1766,10 +1803,10 @@ Gortha blank rag kemma an default ${mode}.`,
       removeWorktree: 'Dilea gweythbren',
       enter: label => `Yger ${label}`,
       reorder: label => `Dasordna ${label}`,
-      toggle: label => `Togla ${label} sesyons`,
+      toggle: label => `Togla ${label} sesyons`
     },
     loading: 'O karg…',
-    loadMore: 'Karga moc\'h',
+    loadMore: "Karga moc'h",
     row: {
       pin: 'Pinn',
       unpin: 'Diz Pinn',
@@ -1784,15 +1821,15 @@ Gortha blank rag kemma an default ${mode}.`,
       openInSplit: 'Eugh war rohs',
       copyIdFailed: 'Kudji kopia ID an sesion',
       sessionActions: 'Oberoù an sesion',
-      sessionRunning: 'Sesiyn a\'ober',
+      sessionRunning: "Sesiyn a'ober",
       needsInput: 'Goed ag yn dleet gweres',
-      waitingForAnswer: 'O c\'hortos gweres',
+      waitingForAnswer: "O c'hortos gweres",
       finishedUnread: 'Dervenn — nagel',
-      backgroundRunning: 'Tasg gefndir a\'ober',
+      backgroundRunning: "Tasg gefndir a'ober",
       renamed: 'Adelgwyd',
-      renameFailed: 'C\'hwit renam',
+      renameFailed: "C'hwit renam",
       renameTitle: 'Adelg an sesiyn',
-      renameDesc: 'Reit titel memorable d\'an sterg. Pugh mar am gyfer gallu kliañ.',
+      renameDesc: "Reit titel memorable d'an sterg. Pugh mar am gyfer gallu kliañ.",
       untitledPlaceholder: 'Sesiyn hep titel',
       ageNow: 'dawan',
       actionsFor: title => `Gobregyon dhe ${title}`,
@@ -1801,20 +1838,20 @@ Gortha blank rag kemma an default ${mode}.`,
       untitledChat: id => `Sgae ${id}`,
       ageDay: 'd',
       ageHour: 'o',
-      ageMin: 'm',
+      ageMin: 'm'
     },
     dateDivider: {
       today: 'Kegontrol hiziv',
       yesterday: 'Dec',
       thisWeek: 'Kegontrol an sennan',
       lastWeek: 'Sennan pass',
-      thisMonth: 'Kegontrol an mis ma',
+      thisMonth: 'Kegontrol an mis ma'
     },
     nav: {
       'new-session': 'Sesyon nowydh',
       skills: 'Gallosow',
       messaging: 'Messajys',
-      artifacts: 'Artefaktys',
+      artifacts: 'Artefaktys'
     },
     searchAria: 'Hwilas sesyons',
     searchPlaceholder: 'Hwilas sesyons…',
@@ -1830,7 +1867,7 @@ Gortha blank rag kemma an default ${mode}.`,
     showSessions: 'Diskwedhes sesyons',
     groupTitleGrouped: 'Digruppya sesyons',
     groupTitleUngrouped: 'Gruppya herwydh spas oberi',
-    allPinned: 'Poppyth omma yw pynnys. Dibynnya kowska dh\'y dhispletya y\'n a-dhiwedhes.',
+    allPinned: "Poppyth omma yw pynnys. Dibynnya kowska dh'y dhispletya y'n a-dhiwedhes.",
     shiftClickHint: 'Shift-klyckya kowska dhe bynnya',
     noWorkspace: 'Spaas oberi vyth',
     noProject: 'Ragdres vyth',
@@ -1838,7 +1875,7 @@ Gortha blank rag kemma an default ${mode}.`,
     noSessions: 'Nyns eus sesyonow hwath',
     newSessionIn: label => `Sesyon nowydh yn ${label}`,
     showMoreIn: (count, label) => `Diskwedhes ${count} moy yn ${label}`,
-    loadCount: step => `Karga ${step} moy`,
+    loadCount: step => `Karga ${step} moy`
   },
   composer: {
     message: 'Kemm',
@@ -1850,10 +1887,10 @@ Gortha blank rag kemma an default ${mode}.`,
       'composer.history': 'Prenn boblenn / istor',
       'composer.mention': 'referens restrennys, fouldrys, urls, git',
       'composer.slash': 'palett gorhemmyn slash',
-      'composer.help': 'an kev re hedhyw (dileva rag gorfenna)',
+      'composer.help': 'an kev re hedhyw (dileva rag gorfenna)'
     },
     attachUrlTitle: 'Keg URL',
-    attachUrlDesc: 'OpenAmer a\' dledo an folsten hag e hev e\'vel kontest an tro hedo.',
+    attachUrlDesc: "OpenAmer a' dledo an folsten hag e hev e'vel kontest an tro hedo.",
     urlPlaceholder: 'https://example.com/post',
     urlHintPre: 'Keg URL bep, e.g.',
     attach: 'Keg',
@@ -1874,20 +1911,20 @@ Gortha blank rag kemma an default ${mode}.`,
     newSessionPlaceholders: [
       'Pyth yw an tis',
       'Tug OpenAmer task',
-      "Pyth yw war an menyl?",
+      'Pyth yw war an menyl?',
       'Diskrif pyth a eustev',
       'Pyth a vynnym gubryth?',
       'Kysya pydh',
-      'Kevreka gans goal',
+      'Kevreka gans goal'
     ],
     followUpPlaceholders: [
       'Anvys an dhown',
       'Yskell meryon',
       'Kygas an gowys',
-      "Pyth yw nes?",
+      'Pyth yw nes?',
       'Kevreka gans an hwil',
       'Pusha ev pellach',
-      'Dassaya po keffrys',
+      'Dassaya po keffrys'
     ],
     startVoice: 'Kevreka kemmav voice',
     queueMessage: 'Rol an neges',
@@ -1923,7 +1960,7 @@ Gortha blank rag kemma an default ${mode}.`,
       '/resume': 'adhewedh sesiow a-dro',
       '/details': 'kuntrol lefel detail an transkript',
       '/copy': 'kopi an dewis po neges diwetha an kuntelles',
-      '/quit': 'kesa openamer',
+      '/quit': 'kesa openamer'
     },
     queued: count => `${count} Y'n lost`,
     queuedPaused: count => `${count} Y'n lost — powesys`,
@@ -1959,19 +1996,19 @@ Gortha blank rag kemma an default ${mode}.`,
       codeReview: {
         label: 'Adrewidya kod',
         description: 'Audit an kemmyans ma rag regresyonyen, kasegyen an korn, ha testhonyen a vynn',
-        text: 'Gorth a vynn adrewidya ma rag bugyon, regresyonyen, ha testhonyen a vynn',
+        text: 'Gorth a vynn adrewidya ma rag bugyon, regresyonyen, ha testhonyen a vynn'
       },
       implementationPlan: {
         label: 'Plan implementasyon',
         description: 'Delineya ansell rag kod so that an diff yma fokused.',
-        text: 'Gorth a vynn plana implementasyon briev rag kemmyans kod.',
+        text: 'Gorth a vynn plana implementasyon briev rag kemmyans kod.'
       },
       explainThis: {
         label: 'Esplika ma',
         description: 'Sowla pepinnag kod ha kerya fyllovyon yn klever.',
-        text: 'Gorth a vynn esplika pepinnag ma ha tiskas fyllovyon yn klever.',
-      },
-    },
+        text: 'Gorth a vynn esplika pepinnag ma ha tiskas fyllovyon yn klever.'
+      }
+    }
   },
   updates: {
     stages: {
@@ -1986,7 +2023,7 @@ Gortha blank rag kemma an default ${mode}.`,
       pull: 'Kith a vynn…',
       pydeps: 'O gwrysa…',
       update: 'Ow nowedhi OpenAmer…',
-      rebuild: 'Ow taswul an app desktos…',
+      rebuild: 'Ow taswul an app desktos…'
     },
     checking: 'O hwlookup diwallio…',
     checkFailedTitle: 'N’os kud diwallio',
@@ -2009,28 +2046,33 @@ Gortha blank rag kemma an default ${mode}.`,
       pulling: 'An backend ow nowedhi…',
       restarting: 'An backend ow talleth arta dhe garga an nowedhyans…',
       notAvailable: 'Nyns eus kemm da wrians evit an drevn-mañ.',
-      failed: 'C\'hwitañ a reas kemmañ an drevn.',
+      failed: "C'hwitañ a reas kemmañ an drevn."
     },
     appErrors: {
-      updateLocked: 'An diwedhlo a’n rugs: lennewer OpenAmer arall, orth termonal o’r skoegell `openamer`, y’nno an stegf yn stryp. Klos anez hi ha geve tried.',
-      updateFailed: 'An diwedhlo n’a vea kurrys. K’eus van — ne losea gwyth. Ynnow kloch hennw.',
+      updateLocked:
+        'An diwedhlo a’n rugs: lennewer OpenAmer arall, orth termonal o’r skoegell `openamer`, y’nno an stegf yn stryp. Klos anez hi ha geve tried.',
+      updateFailed: 'An diwedhlo n’a vea kurrys. K’eus van — ne losea gwyth. Ynnow kloch hennw.'
     },
     maybeLater: 'Martesen a-wosa',
     moreChanges: count => `+ ${count} moy a chanjys ${count === 1 ? '' : 's'} komprehendys.`,
     manualTitle: 'Nowedhi dhyworth dha derminal',
-    manualBody: 'Hwi a ynstallyas OpenAmer dhyworth an linen arghadow, ytho nowedhyansow a res ena ynwedh. Gludewgh hemma y\'n derminal:',
+    manualBody:
+      "Hwi a ynstallyas OpenAmer dhyworth an linen arghadow, ytho nowedhyansow a res ena ynwedh. Gludewgh hemma y'n derminal:",
     manualPickedUp: 'OpenAmer a wra kemmeres an versyon nowydh an nessa tro may hwreldh y lonchya.',
     guiSkewTitle: 'Nowedhi an app desktos',
-    guiSkewBody: 'An backend a veu nowedhys, mes ny veu an fardel app desktos ma chanjys. Nowedhewgh po dasynstallewgh an app desktos OpenAmer (dha AppImage / .deb / .rpm) rag kesunya.',
+    guiSkewBody:
+      'An backend a veu nowedhys, mes ny veu an fardel app desktos ma chanjys. Nowedhewgh po dasynstallewgh an app desktos OpenAmer (dha AppImage / .deb / .rpm) rag kesunya.',
     copy: 'Kopia',
     copied: 'Kopiys',
     done: 'Gwrys',
-    applyingBody: 'An nowedhyer OpenAmer a gemmer an rewl yn y fenester y honan hag a dhas-egor OpenAmer yn awtomatek pan vo gorfennys. Mar pleg, na wra das-egor OpenAmer dha honan hag ev ow nowedhi.',
-    applyingBodyBackend: 'Yma\'n backend a-bell ow kweytha an nowedhyans hag a wra dasdalleth. OpenAmer a omjunya arta yn awtomatek pan dhehwel arta.',
-    applyingClose: 'An fenester ma a wra degea ha\'n nowedhyans ow resek, ena OpenAmer a dhas-egor y honan.',
+    applyingBody:
+      'An nowedhyer OpenAmer a gemmer an rewl yn y fenester y honan hag a dhas-egor OpenAmer yn awtomatek pan vo gorfennys. Mar pleg, na wra das-egor OpenAmer dha honan hag ev ow nowedhi.',
+    applyingBodyBackend:
+      "Yma'n backend a-bell ow kweytha an nowedhyans hag a wra dasdalleth. OpenAmer a omjunya arta yn awtomatek pan dhehwel arta.",
+    applyingClose: "An fenester ma a wra degea ha'n nowedhyans ow resek, ena OpenAmer a dhas-egor y honan.",
     errorTitle: 'Ny worfennas an nowedhyans',
     errorBody: 'Heb bern — ny veu kellys travyth. Hwi a yll assaya arta lemmyn.',
-    notNow: 'Na lemmyn',
+    notNow: 'Na lemmyn'
   },
   install: {
     stageStates: {
@@ -2038,7 +2080,7 @@ Gortha blank rag kemma an default ${mode}.`,
       running: 'O stegf',
       succeeded: 'Dewhoys',
       skipped: 'Neusiet',
-      failed: 'Cudh',
+      failed: 'Cudh'
     },
     oneTimeTitle: 'OpenAmer eus un stegf unweyd',
     installCommand: 'Lenh y stegf',
@@ -2047,7 +2089,8 @@ Gortha blank rag kemma an default ${mode}.`,
     installTo: 'Y stegf y',
     retryAfterRun: 'Runnet eo hi — geve tried',
     setupChoiceTitle: 'Kurrys OpenAmer Desktop',
-    setupChoiceDesc: 'Kevell an ar-gouez-ma dha porth OpenAmer a ranno hwi yn jennus, na stegf OpenAmer lec’hma war an computer-ma.',
+    setupChoiceDesc:
+      'Kevell an ar-gouez-ma dha porth OpenAmer a ranno hwi yn jennus, na stegf OpenAmer lec’hma war an computer-ma.',
     connectExistingTitle: 'Kevell dha OpenAmer a vo',
     connectExistingShort: 'Kevell an a vo',
     connectExistingDesc: 'Defnydh teknal pell gant token olevel na war-lev en-dor. N deu vaq an stegf lec’h a ranno.',
@@ -2057,7 +2100,7 @@ Gortha blank rag kemma an default ${mode}.`,
     remoteSetupTitle: 'Kev gyskod an OpenAmer savaz',
     remoteSetupDesc: 'Merker URL an gateway chyou. OpenAmer Desktop a diskwedh megha token pe sign-in pellgrom.',
     remoteUrlTitle: 'URL an gateway',
-    remoteUrlDesc: 'Usel URL bon an OpenAmer gateway, gant https:// ma\'n dia war bell.',
+    remoteUrlDesc: "Usel URL bon an OpenAmer gateway, gant https:// ma'n dia war bell.",
     remoteUrlPlaceholder: 'https://gateway.example.com/openamer',
     probing: 'Diwarnodhaw an autentheg an gateway...',
     probeError: 'Nepobed dos an OpenAmer gateway hwn.',
@@ -2069,7 +2112,7 @@ Gortha blank rag kemma an default ${mode}.`,
     enterUrlFirst: 'Merker URL an gateway yn kent.',
     signInIncomplete: 'Echuennas an venthan enaou adolf an autentheg.',
     tokenTitle: 'Token an setas',
-    tokenDesc: 'Pegglec token an setas a\'n gateway pell e\'n .env file.',
+    tokenDesc: "Pegglec token an setas a'n gateway pell e'n .env file.",
     pasteSessionToken: 'Pegglec token an setas',
     incompleteSignInTest: 'Kev gyskod kent a-dug gwii an gateway OAuth-gated-ma.',
     incompleteTokenTest: 'Merryl token seshunn a-raok da gerrtesting an porth.',
@@ -2079,8 +2122,10 @@ Gortha blank rag kemma an default ${mode}.`,
     failedTitle: 'Kuddo stellyans a-dallas',
     settingUpTitle: 'Stumpend OpenAmer Agent',
     finishingTitle: 'Kremp a-rag',
-    failedDesc: 'Kuddo unan an lètho a-dallas. On Windows, ma mar eus OpenAmer CLI na desk all y\'o merowel. Stopp pep OpenAmer y\'o merowel, ha reiter. Check an munudo a-ree na log an desk va rag an trask dhyal.',
-    activeDesc: 'Henn yw stumpend unweyth. Y\'n stelyer OpenAmer y\'n karr an egewisedh ha y\'n stumpep an drim. I\'n prentthoadow a war-leh, yn jumpsow an lètho-ma.',
+    failedDesc:
+      "Kuddo unan an lètho a-dallas. On Windows, ma mar eus OpenAmer CLI na desk all y'o merowel. Stopp pep OpenAmer y'o merowel, ha reiter. Check an munudo a-ree na log an desk va rag an trask dhyal.",
+    activeDesc:
+      "Henn yw stumpend unweyth. Y'n stelyer OpenAmer y'n karr an egewisedh ha y'n stumpep an drim. I'n prentthoadow a war-leh, yn jumpsow an lètho-ma.",
     fetchingManifest: 'Karr manifest an stelyer...',
     error: 'Karr',
     hideOutput: 'Kuzh keth an stelyer',
@@ -2092,53 +2137,54 @@ Gortha blank rag kemma an default ${mode}.`,
     copiedOutput: 'Kopyet!',
     copyOutput: 'Kopyo keth',
     reloadRetry: 'Karg ha reiter',
-    unsupportedDesc: platform => `N'eo ket hegerz staliañ emgefreek war an distro-kentañ war ${platform} c'hoazh. Digerit an Termenell ha grit an urzh a-is, goude-se adloc'hit an arload-mañ. Er loc'hoù da heul e vo tremenet ar bazenn-mañ.`,
+    unsupportedDesc: platform =>
+      `N'eo ket hegerz staliañ emgefreek war an distro-kentañ war ${platform} c'hoazh. Digerit an Termenell ha grit an urzh a-is, goude-se adloc'hit an arload-mañ. Er loc'hoù da heul e vo tremenet ar bazenn-mañ.`,
     authNeedsOauth: provider => `Kevreit gant ${provider} a-raok amprouiñ ar porched-mañ.`,
     signInWith: provider => `Kevreit gant ${provider}`,
     testSucceeded: (baseUrl, version) => `Kevreet ouzh ${baseUrl}${version ? ` (${version})` : ''}.`,
     progress: (completed, total) => `${completed} diwar ${total} bazenn klok`,
     currentStage: stage => ` -- bremañ: ${stage}`,
-    lines: count => `Linenn ${count}${count === 1 ? '' : 's'}`,
+    lines: count => `Linenn ${count}${count === 1 ? '' : 's'}`
   },
   onboarding: {
     apiKeyOptions: {
       gemini: {
         short: 'Modello Gemini',
-        description: 'Kev dos yn union dhe modello Gemini a Google.',
+        description: 'Kev dos yn union dhe modello Gemini a Google.'
       },
       xai: {
         short: 'Modello Grok',
-        description: 'Kev dos yn union dhe modello xAI Grok.',
+        description: 'Kev dos yn union dhe modello xAI Grok.'
       },
       local: {
         short: 'Gompys yn gervel',
-        description: 'Kev puent OpenAmer at arbenn lec\'h yn goll an OpenAI (vLLM, llama.cpp, Ollama, etc).',
+        description: "Kev puent OpenAmer at arbenn lec'h yn goll an OpenAI (vLLM, llama.cpp, Ollama, etc)."
       },
       fireworks: {
         short: 'API modeles war-eeun',
-        description: 'Avyonans war-eeun dhe vodeles synsys gans Fireworks AI.',
+        description: 'Avyonans war-eeun dhe vodeles synsys gans Fireworks AI.'
       },
       openrouter: {
         short: 'unn alhwedh, lies model',
-        description: 'Syns kansow a vodeles a-dryv unn alhwedh. Defowlt da rag ynstallyansow nowydh.',
+        description: 'Syns kansow a vodeles a-dryv unn alhwedh. Defowlt da rag ynstallyansow nowydh.'
       },
       openai: {
         short: 'modeles klass GPT',
-        description: 'Avyonans war-eeun dhe vodeles OpenAI.',
-      },
+        description: 'Avyonans war-eeun dhe vodeles OpenAI.'
+      }
     },
     backToSignIn: 'Distro a-dro dhe assou',
     getKey: 'Pymp a k',
     replaceCurrent: 'Damooud hiz werth',
     pasteApiKey: 'Stap a k API',
-    localApiKeyPlaceholder: 'K API (dewisol — hepken mar eus rod e\'f arbenn un)',
+    localApiKeyPlaceholder: "K API (dewisol — hepken mar eus rod e'f arbenn un)",
     couldNotSave: 'Nep ulls gorth an kredial.',
     connecting: 'Kev gomp',
     update: 'Diwedhla',
     flowSubtitles: {
-      pkce: 'Y\'n eus y dheula e\'f browser dhe assou, hag anha kél a-rap',
-      device_code: 'Y\'n eus pajenn hwirya e\'f browser — OpenAmer肯 kend connect y\'n awt',
-      external: 'Assou yn un war e\'f termynel, hag anha kél a-dro dhe g-chat',
+      pkce: "Y'n eus y dheula e'f browser dhe assou, hag anha kél a-rap",
+      device_code: "Y'n eus pajenn hwirya e'f browser — OpenAmer肯 kend connect y'n awt",
+      external: "Assou yn un war e'f termynel, hag anha kél a-dro dhe g-chat"
     },
     signInFailed: 'Cudda an assou. Geffrys art.',
     pickDifferentProvider: 'Pymp kynprovider allwedh',
@@ -2157,14 +2203,15 @@ Gortha blank rag kemma an default ${mode}.`,
     change: 'Kewlys',
     startChatting: 'Krog',
     headerTitle: "Deomp da gefluniañ OpenAmer Agent evidoc'h",
-    headerDesc: 'Kevreit ur pourchaser model evit kregiñ da gaozeal. Un klik hepken a zo ret evit an darn vrasañ eus an dibarzhioù.',
+    headerDesc:
+      'Kevreit ur pourchaser model evit kregiñ da gaozeal. Un klik hepken a zo ret evit an darn vrasañ eus an dibarzhioù.',
     preparingInstall: 'Yma OpenAmer ow korfenna installya. Hemm a gemer yn-dann vynysen dre vras war an kynsa tro.',
     starting: 'Ow talleth OpenAmer…',
     lookingUpProviders: 'Ow hwilas darbaroryon...',
     collapse: 'Kuntel',
     otherProviders: 'Darbaroryon erel',
     haveApiKey: 'Yma dhymm alhwedh API',
-    chooseLater: "My a wra dewis darbaror a-wosa",
+    chooseLater: 'My a wra dewis darbaror a-wosa',
     recommended: 'Argemennys',
     connected: 'Omjynnys',
     featuredPitch: 'Onn ragbren, 300+ modelow amal — an fordh argemennys dhe resek OpenAmer',
@@ -2176,12 +2223,14 @@ Gortha blank rag kemma an default ${mode}.`,
     connectedPicking: provider => `${provider} keverys. Ow kwisya model defowlt...`,
     signInWith: provider => `Ynskrifa gans ${provider}`,
     openedBrowser: provider => `Ni a ygeris ${provider} yn agas porrhes.`,
-    autoBrowser: provider => `Odh a'n gwrys ${provider} yn ow browser. Alys OpenAmer dhywgh ha owth kelwel ow kelwel — nyn ow kopya ow pasta.`,
-    externalPending: provider => `${provider} a'n gwrys yn ow CLI ow gwrys. Ranna an gwrys yma yn ow terminal, ha owth ow kelwel ow kelwel ha gwrys "Odh a'n gwrys":`,
+    autoBrowser: provider =>
+      `Odh a'n gwrys ${provider} yn ow browser. Alys OpenAmer dhywgh ha owth kelwel ow kelwel — nyn ow kopya ow pasta.`,
+    externalPending: provider =>
+      `${provider} a'n gwrys yn ow CLI ow gwrys. Ranna an gwrys yma yn ow terminal, ha owth ow kelwel ow kelwel ha gwrys "Odh a'n gwrys":`,
     deviceCodeOpened: provider => `Odh a'n gwrys ${provider} yn ow browser. Entra an gwrys yma:`,
     pro: 'Profyesyel',
     price: (input, output) => `${input} yn / ${output} owgh per Mtok`,
-    docs: provider => `${provider} doks`,
+    docs: provider => `${provider} doks`
   },
   modelPicker: {
     title: 'Swaps an modell',
@@ -2190,14 +2239,14 @@ Gortha blank rag kemma an default ${mode}.`,
     search: 'Filtere kowri ha modello...',
     noModels: 'Chani found modello.',
     addProvider: 'Outh kower',
-    loadFailed: 'Nyn a\'n gwrys kelwel modelow',
+    loadFailed: "Nyn a'n gwrys kelwel modelow",
     noAuthenticatedProviders: 'Nyn authentifys providers.',
     pro: 'Profyesyel',
-    proNeedsSubscription: 'Pro modelow a\'n gwrys ow kelwel paid OpenAmer subscription.',
+    proNeedsSubscription: "Pro modelow a'n gwrys ow kelwel paid OpenAmer subscription.",
     free: 'Am-kos',
     freeTier: 'Tier am-kos',
     priceTitle: 'Pris ayns / mes pub milvil token',
-    wasPrice: 'o',
+    wasPrice: 'o'
   },
   shell: {
     gatewayMenu: {
@@ -2213,7 +2262,7 @@ Gortha blank rag kemma an default ${mode}.`,
       offline: 'Anlinen',
       inferenceReady: 'Inferens parys',
       inferenceNotReady: 'Inferens nag yw parys',
-      connection: label => `Kevryans: ${label}`,
+      connection: label => `Kevryans: ${label}`
     },
     approvalMode: {
       title: 'Modh avouy',
@@ -2223,7 +2272,7 @@ Gortha blank rag kemma an default ${mode}.`,
       smartDescription: 'Assessiañ an oberow hag arlooe gant an eus hon',
       off: 'Eoff',
       offDescription: 'Runn hep prompt avouy',
-      ariaLabel: mode => `Modh aprovans: ${mode}`,
+      ariaLabel: mode => `Modh aprovans: ${mode}`
     },
     statusbar: {
       unknown: 'Anseazh',
@@ -2254,7 +2303,7 @@ Gortha blank rag kemma an default ${mode}.`,
       turnRunning: 'o ober',
       currentTurnElapsed: 'Trevgh an turn redr',
       openModelPicker: 'Dig dewell model',
-      modelPinned: 'Pinnet gans wis; serysow new a yn ynuses an holl holl eus namas an default e\'n Settings.',
+      modelPinned: "Pinnet gans wis; serysow new a yn ynuses an holl holl eus namas an default e'n Settings.",
       commitsBehind: (count, branch) => `${count} kemmît${count === 1 ? '' : 's'} a-dren ${branch}`,
       desktopVersion: version => `OpenAmer Deskbord v${version}`,
       backendVersion: version => `Gisva v${version}`,
@@ -2281,13 +2330,13 @@ Gortha blank rag kemma an default ${mode}.`,
           skills: 'Sleyghnethow',
           subagent_definitions: 'Definisyonyonyonyen sub-agent',
           system_prompt: 'Prompt system',
-          tool_definitions: 'Definisyonyonyen tool',
+          tool_definitions: 'Definisyonyonyen tool'
         },
         empty: 'Nyns yw data kontekstt dhisyll dheu yet',
         loading: 'Lloden breakdown…',
         percentFull: percent => `${percent}% Leun`,
         title: 'Defnansyons Kontekst',
-        tokenSummary: (used, max) => `${used} / ${max} Tokennow`,
+        tokenSummary: (used, max) => `${used} / ${max} Tokennow`
       },
       openContextUsage: 'Kregol breakdown defnansyons kontekst',
       session: 'Seshyon',
@@ -2298,7 +2347,7 @@ Gortha blank rag kemma an default ${mode}.`,
       noModel: 'na model',
       switchModel: 'Klowsh model',
       modelTitle: (provider, model) => `Model · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
     },
     windowControls: 'Kontrolyow fenester',
     paneControls: 'Kontrolyow panel',
@@ -2308,7 +2357,7 @@ Gortha blank rag kemma an default ${mode}.`,
       noModels: 'Ny veu modellys kavys',
       editModels: 'Golegi Modellys…',
       refreshModels: 'Daswul Modelow',
-      fast: 'Uskis',
+      fast: 'Uskis'
     },
     modelOptions: {
       noOptions: 'Nyns eus opsyonow rag an model ma',
@@ -2324,8 +2373,8 @@ Gortha blank rag kemma an default ${mode}.`,
       max: 'Moyha',
       ultra: 'Dres Eghen',
       updateFailed: 'Nowedhans dewisyans an model a fyllis',
-      fastFailed: 'Nowedhans modh uskis a fyllis',
-    },
+      fastFailed: 'Nowedhans modh uskis a fyllis'
+    }
   },
   rightSidebar: {
     aria: 'Klos war dtu',
@@ -2347,11 +2396,11 @@ Gortha blank rag kemma an default ${mode}.`,
     noDiffs: 'Nep comparez',
     unreadableTitle: 'Neth yn kreadl',
     emptyTitle: 'Prig',
-    emptyBody: 'N\'eus ket nevel e\'n folder ma.',
+    emptyBody: "N'eus ket nevel e'n folder ma.",
     treeErrorTitle: 'Error tre',
     treeErrorBody: 'Hav error dre dremm an folder ma.',
-    tryAgain: 'Ceall dh\'aght',
-    loadingTree: 'O karr an tre\'f restow',
+    tryAgain: "Ceall dh'aght",
+    loadingTree: "O karr an tre'f restow",
     loadingFiles: 'O karr an restow',
     terminalHide: 'Kuzh an termonal',
     terminalsAria: 'Termonaloù',
@@ -2361,7 +2410,7 @@ Gortha blank rag kemma an default ${mode}.`,
     addToChat: 'Keg dan y chat',
     folderTip: cwd => `${cwd} — klikya dhe chanjya folen`,
     couldNotPreview: path => `Nyns yllva preview ${path}`,
-    unreadableBody: error => `Nyns yllva legenn an folder此 (${error}).`,
+    unreadableBody: error => `Nyns yllva legenn an folder此 (${error}).`
   },
   preview: {
     tab: 'Prevew',
@@ -2370,7 +2419,7 @@ Gortha blank rag kemma an default ${mode}.`,
     closeAll: 'Kuzh an holl',
     closePane: 'Kuzh banell an prevew',
     loading: 'O karr an prevew',
-    unavailable: 'N\'eus ket prevew',
+    unavailable: "N'eus ket prevew",
     overwrite: 'Amzerio',
     discardReload: 'Raoil & adloda',
     console: {
@@ -2382,8 +2431,8 @@ Gortha blank rag kemma an default ${mode}.`,
       resize: 'Hikmat an konsol previzya',
       title: 'Konsol Previzya',
       sendToChat: 'Herm dhe chat',
-      copySelected: 'Kopia an dibladh dhe\'r clipboard',
-      copyAll: 'Kopia holl dhe\'r clipboard',
+      copySelected: "Kopia an dibladh dhe'r clipboard",
+      copyAll: "Kopia holl dhe'r clipboard",
       copy: 'Kopia',
       clear: 'Kler',
       empty: 'Nyal tebrium konsol eto.',
@@ -2391,7 +2440,7 @@ Gortha blank rag kemma an default ${mode}.`,
       sentTitle: 'Hermet dhe chat',
       messages: count => `${count} messajys konsol`,
       selected: count => `${count} dewisys`,
-      sentMessage: count => `${count} entr log ${count === 1 ? 'y' : 'ies'} keworrys dhe'n komposydh`,
+      sentMessage: count => `${count} entr log ${count === 1 ? 'y' : 'ies'} keworrys dhe'n komposydh`
     },
     web: {
       appFailedToBoot: 'Previzya an app kudsa war-lergh',
@@ -2409,23 +2458,26 @@ Gortha blank rag kemma an default ${mode}.`,
       showConsole: 'Diskwedha konsolen ragweles',
       hideDevTools: 'Kudha DevTools ragweles',
       openDevTools: 'Ygeri DevTools ragweles',
-      finishedRestarting: message => `OpenAmer re orfennas dasdalleth an serveryer ragweles${message ? `: ${message}` : ''}`,
+      finishedRestarting: message =>
+        `OpenAmer re orfennas dasdalleth an serveryer ragweles${message ? `: ${message}` : ''}`,
       failedRestarting: message => `Dasdalleth an serveryer a fyllas: ${message}`,
       unknownError: 'gwall ankoth',
       restartedTitle: 'An serveryer ragweles a dhasdallethas',
       reloadingNow: 'Ow karga an ragweles arta lemmyn.',
       restartFailedTitle: 'Dasdalleth an ragweles a fyllas',
       restartFailedMessage: 'Ny allas OpenAmer dasdalleth an serveryer.',
-      stillWorking: 'Yma OpenAmer hwath owth oberi, mes ny dheuth sewyans dasdalleth vyth hwath. Y hall an gorgh serveryer bos owth oberi y\'n raglan.',
+      stillWorking:
+        "Yma OpenAmer hwath owth oberi, mes ny dheuth sewyans dasdalleth vyth hwath. Y hall an gorgh serveryer bos owth oberi y'n raglan.",
       workspaceReloading: 'An lesober a janjas, ow karga an ragweles arta',
       fileChanged: url => `An restren a janjas, ow karga an ragweles arta: ${url}`,
       filesChanged: (count, url) => `${count} chanjys restren, ow karga an ragweles arta: ${url}`,
       watchFailed: message => `Ny allas golyas restren an ragweles: ${message}`,
-      moduleMimeDescription: 'Klapkodhys modul a via servys gans an eghen MIME dheg. Hemm a styr dre vras yma servyor restren statyk ow servya app Vite/React yn le servyor displegyans an ragdres.',
+      moduleMimeDescription:
+        'Klapkodhys modul a via servys gans an eghen MIME dheg. Hemm a styr dre vras yma servyor restren statyk ow servya app Vite/React yn le servyor displegyans an ragdres.',
       loadFailedConsole: (code, message) => `Karga a fyllas${code ? ` (${code})` : ''}: ${message}`,
       unreachableDescription: 'Ny yllir drehedhes an folen ragweles.',
       openTarget: url => `Ygeri ${url}`,
-      fallbackTitle: 'Ragweles',
+      fallbackTitle: 'Ragweles'
     },
     closeTab: label => `Kose ${label}`,
     opening: 'Kregol...',
@@ -2451,7 +2503,7 @@ Gortha blank rag kemma an default ${mode}.`,
     unsavedChanges: 'Kynsyonyonyen nyns yw savet',
     saveFailed: message => `Nyns yllva savya: ${message}`,
     diskChangedTitle: 'Fyl kynsyonyen yn disk',
-    diskChangedBody: 'Yma an fyl-ma kynsyonyen dhywyl dhywyl. Overwrite gant hwi, po discard an edits ha reload?',
+    diskChangedBody: 'Yma an fyl-ma kynsyonyen dhywyl dhywyl. Overwrite gant hwi, po discard an edits ha reload?'
   },
   zones: {
     custom: 'Kustum',
@@ -2471,18 +2523,19 @@ Gortha blank rag kemma an default ${mode}.`,
     minimize: 'Minhe',
     restore: 'Daskorr',
     closeRunningTitle: 'Klosya an tab owth oberi?',
-    closeRunningBody: 'An chat ma a ober hwath (po ow korta war dha ynworrans). Klosya an tab a\'n kudh — an esedh a with y avonsyans hag a yll bos igerys arta dhyworth an barren den.',
+    closeRunningBody:
+      "An chat ma a ober hwath (po ow korta war dha ynworrans). Klosya an tab a'n kudh — an esedh a with y avonsyans hag a yll bos igerys arta dhyworth an barren den.",
     closeRunningConfirm: 'Klosya tab',
     closeOthers: 'Degea erell',
-    closeToRight: 'Degea dhe\'n dheghow',
+    closeToRight: "Degea dhe'n dheghow",
     closeAll: 'Degea oll',
     newSessionTab: 'Tab seshyon nowydh',
     split: dir => `Ranna ${dir}`,
     move: dir => `Gwaya ${dir}`,
     dirUp: 'yn-bann',
     dirDown: 'yn-dann',
-    dirLeft: 'dhe\'n gledh',
-    dirRight: 'dhe\'n dheghow',
+    dirLeft: "dhe'n gledh",
+    dirRight: "dhe'n dheghow",
     pluginDisabled: pluginId => `Plugin "${pluginId}" diweredhys`,
     pluginDisabledBody: 'Dasalloseg e yn Settyansow → Plegynnow rag dri an panel arta.',
     missingPane: paneId => `panell gellys: ${paneId}`,
@@ -2496,7 +2549,7 @@ Gortha blank rag kemma an default ${mode}.`,
     customZoneName: count => `Ranndir ${count} arbennek`,
     layoutNamePlaceholder: fallback => `Hanow aray (${fallback})`,
     saveApply: 'Gwitha & omri',
-    zoneCount: count => `${count} ranndir`,
+    zoneCount: count => `${count} ranndir`
   },
   assistant: {
     thread: {
@@ -2507,7 +2560,8 @@ Gortha blank rag kemma an default ${mode}.`,
       copy: 'Kopia',
       refresh: 'Adlamaeth',
       moreActions: 'Keviañ mar',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       today: time => `Hedhyw, ${time}`,
@@ -2520,7 +2574,7 @@ Gortha blank rag kemma an default ${mode}.`,
       readAloud: 'Redya yn ughel',
       editMessage: 'Golegi messaj',
       expandMessage: 'Ystyn messaj',
-      scrollToBottom: 'Skrollya dhe\'n goles',
+      scrollToBottom: "Skrollya dhe'n goles",
       stop: 'Hedhi',
       restorePrevious: 'Daskore an destenn dhebvel',
       restoreCheckpoint: 'Daskore an destenn',
@@ -2531,10 +2585,10 @@ Gortha blank rag kemma an default ${mode}.`,
       restoreNext: 'Daskore an destenn nessa',
       goForward: 'Mos yn-rag',
       sendEdited: 'Danvon an messach dasplegys',
-      attachingFile: 'Ow keworra…',
+      attachingFile: 'Ow keworra…'
     },
     approval: {
-      gatewayDisconnected: 'Porth OpenAmer n\'eus ketjennet',
+      gatewayDisconnected: "Porth OpenAmer n'eus ketjennet",
       sendFailed: 'Neput kys daproement',
       run: 'Kemer',
       command: 'Kemenn',
@@ -2545,11 +2599,12 @@ Gortha blank rag kemma an default ${mode}.`,
       reject: 'Dihi',
       alwaysTitle: 'Dha gwell kemenn yn pur evit?',
       alwaysAllow: 'Kemer pur evit',
-      alwaysDescription: pattern => `Hemma a gressa an pattryn “${pattern}” dhe’th restren gallowyansow padus (~/.openamer/config.yaml). OpenAmer ny wra govyn arta rag arghansow kepar ha hemma — yn an sesiwn ma po neb a dheu.`,
+      alwaysDescription: pattern =>
+        `Hemma a gressa an pattryn “${pattern}” dhe’th restren gallowyansow padus (~/.openamer/config.yaml). OpenAmer ny wra govyn arta rag arghansow kepar ha hemma — yn an sesiwn ma po neb a dheu.`
     },
     clarify: {
-      notReady: 'N\'eus klyviet y g/request na disa eis',
-      gatewayDisconnected: 'Porth OpenAmer n\'eus ketjennet',
+      notReady: "N'eus klyviet y g/request na disa eis",
+      gatewayDisconnected: "Porth OpenAmer n'eus ketjennet",
       sendFailed: 'Neput kys dheut daproement',
       loadingQuestion: 'Karr gwern…',
       other: 'Rhyddh (skriv y grefn)',
@@ -2559,7 +2614,7 @@ Gortha blank rag kemma an default ${mode}.`,
       continueLabel: 'Kenderch',
       lateAnswer: (question, choice) => `Ad.: “${question}” — ow gorthyp: ${choice}`,
       lateAnswerTip: 'Draftya an gorthyp ma avel messaj holya',
-      lateAnswerHint: 'Nyns yw an promptyans ma ow kwaytya namoy. Dewis opsyon rag y draftya avel messaj holya.',
+      lateAnswerHint: 'Nyns yw an promptyans ma ow kwaytya namoy. Dewis opsyon rag y draftya avel messaj holya.'
     },
     tool: {
       statusRecovered: 'Adlhwythas',
@@ -2575,123 +2630,123 @@ Gortha blank rag kemma an default ${mode}.`,
         ran: 'Runnet',
         running: 'O runnet',
         ranCode: 'Runnet kod',
-        runningCode: 'Skripta',
+        runningCode: 'Skripta'
       },
       prefixes: {
         browser: 'Pellbrowser',
-        web: 'Gorbob',
+        web: 'Gorbob'
       },
       titles: {
         browser_click: {
           done: 'Kliket elwent an duplik',
           pending: 'O klik elwent an duplik',
-          pendingAction: 'O klik',
+          pendingAction: 'O klik'
         },
         browser_fill: {
           done: 'Llanmer maen an low',
           pending: 'O llanmer maen an low',
-          pendingAction: 'Olammer',
+          pendingAction: 'Olammer'
         },
         browser_navigate: {
           done: 'Peba opennet',
           pending: 'Peba o beo',
-          pendingAction: 'Ope',
+          pendingAction: 'Ope'
         },
         browser_snapshot: {
           done: 'Skeudenn skrin a gemer',
           pending: 'O gemer skeudenn skrin',
-          pendingAction: 'O gemer',
+          pendingAction: 'O gemer'
         },
         browser_take_screenshot: {
           done: 'Skeudenn skrin a gemer',
           pending: 'O gemer skeudenn skrin',
-          pendingAction: 'O gemer',
+          pendingAction: 'O gemer'
         },
         browser_type: {
           done: 'Teipet war peba',
           pending: 'Teipya war peba',
-          pendingAction: 'Teipya',
+          pendingAction: 'Teipya'
         },
         clarify: {
           done: 'Hwedhys hynn',
           pending: 'Hwedh hynn',
-          pendingAction: 'Hwedh',
+          pendingAction: 'Hwedh'
         },
         cronjob: {
           pending: 'Amcyn cron job',
           pendingAction: 'Amcyn',
-          done: 'Ober cron',
+          done: 'Ober cron'
         },
         edit_file: {
           done: 'Kemmethas rest',
           pending: 'O redig restr',
-          pendingAction: 'O redig',
+          pendingAction: 'O redig'
         },
         execute_code: {
           done: 'Kod kevreus',
           pending: 'O skriptia',
-          pendingAction: 'O skriptia',
+          pendingAction: 'O skriptia'
         },
         image_generate: {
           done: 'Skeudenn a breitha',
           pending: 'O breitha skeudenn',
-          pendingAction: 'O breitha',
+          pendingAction: 'O breitha'
         },
         list_files: {
           done: 'Restr a roltis',
           pending: 'O rolti restr',
-          pendingAction: 'O rolti',
+          pendingAction: 'O rolti'
         },
         patch: {
           done: 'Restr pasis',
           pending: 'O pasi restr',
-          pendingAction: 'O pasi',
+          pendingAction: 'O pasi'
         },
         read_file: {
           done: 'Lêa restr',
           pending: 'O lêa restr',
-          pendingAction: 'O lêa',
+          pendingAction: 'O lêa'
         },
         search_files: {
           done: 'Restr a hwilvas',
           pending: 'O hwilva restr',
-          pendingAction: 'O hwilva',
+          pendingAction: 'O hwilva'
         },
         write_file: {
           pendingAction: 'Kemm',
           done: 'Restren golegys',
-          pending: 'Gweres fyl',
+          pending: 'Gweres fyl'
         },
         session_search_recall: {
           done: 'Hwilys istori seshyon',
           pending: 'Ow hwilas istori seshyon',
-          pendingAction: 'Ow hwilas',
+          pendingAction: 'Ow hwilas'
         },
         terminal: {
           done: 'Arghadow oberys',
           pending: 'Owth oberi arghadow',
-          pendingAction: 'Owth oberi',
+          pendingAction: 'Owth oberi'
         },
         todo: {
           done: 'Oberennow nowedhys',
           pending: 'Ow nowedhi oberow',
-          pendingAction: 'Ow nowedhi',
+          pendingAction: 'Ow nowedhi'
         },
         vision_analyze: {
           done: 'Imach analysys',
           pending: 'Ow analysa imach',
-          pendingAction: 'Ow analysa',
+          pendingAction: 'Ow analysa'
         },
         web_extract: {
           done: 'Redys folen wias',
           pending: 'Ow redya folen wias',
-          pendingAction: 'Ow redya',
+          pendingAction: 'Ow redya'
         },
         web_search: {
           done: 'Hwilys an wias',
           pending: 'Ow hwilas an wias',
-          pendingAction: 'Ow hwilas',
-        },
+          pendingAction: 'Ow hwilas'
+        }
       },
       code: 'Kod',
       copyCode: 'Kopia kod',
@@ -2719,9 +2774,9 @@ Gortha blank rag kemma an default ${mode}.`,
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Owth oberi ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Owth oberi ${action.toLowerCase()}`,
-      },
-    },
+        runningTool: action => `Owth oberi ${action.toLowerCase()}`
+      }
+    }
   },
   prompts: {
     gatewayDisconnected: 'Nia kevet eus porth OpenAmer',
@@ -2732,7 +2787,7 @@ Gortha blank rag kemma an default ${mode}.`,
     sudoPlaceholder: 'Password sudo',
     secretTitle: 'Gozh ret',
     secretDesc: 'Eus kredans an OpenAmer evit肯續.',
-    secretPlaceholder: 'Niver an gozh',
+    secretPlaceholder: 'Niver an gozh'
   },
   desktop: {
     audioReadFailed: 'Nio bo keles audio rekoret',
@@ -2742,43 +2797,45 @@ Gortha blank rag kemma an default ${mode}.`,
     providerCredentialRequired: 'Kevia kredans a phasder ari ari kent kent anavez.',
     emptySlashCommand: 'Kement slash prennam',
     desktopCommands: 'Kementù an desktop',
-    yoloArmed: 'YOLO laflyn d\'an chat ma',
+    yoloArmed: "YOLO laflyn d'an chat ma",
     noClipboardImage: 'Noy skeudenn a gorf yn an gromm',
     clipboardPasteFailed: 'Cuddaas peustry an gromm',
     dropFiles: 'Teugh files',
     handoff: {
-      pickPlatform: 'Dewis an lec\'h ma dhodh',
+      pickPlatform: "Dewis an lec'h ma dhodh",
       timedOut: 'Kroazh amser yn gortheby an porth. Ha `openamer gateway` yn-taa?',
       success: platform => `Troget dhe ${platform}. Ad-startya ymat an time.`,
       systemNote: platform => `↻ Troget dhe ${platform} — ad-startya ymat an time.`,
-      failed: error => `Methyv troget: ${error}`,
+      failed: error => `Methyv troget: ${error}`
     },
-    yoloToggleFailed: 'N\'yall k toggel YOLO',
+    yoloToggleFailed: "N'yall k toggel YOLO",
     unknownProfile: 'Profil dydhys',
-    setProfileFailed: 'C\'hwezheas ouzh taoset an profil',
+    setProfileFailed: "C'hwezheas ouzh taoset an profil",
     sttDisabled: 'Differet eo an text war sonn yn an tas.',
-    stopFailed: 'C\'hwezheas ouzh stop',
-    regenerateFailed: 'C\'hwezheas ouzh adkenerere',
-    editFailed: 'C\'hwezheas ouzh kemma',
-    resumeFailed: 'C\'hwezheas ouzh adlaka',
-    resumeStrandedTitle: 'N\'yall k karg an sessiom-ma',
-    resumeStrandedBody: 'C\'hwezheas kevre an sessiom-ma, hag an adkavatañ aetek a zo e goude. Gwiriaat ma re o ober an porth, hag emprenn agev.',
+    stopFailed: "C'hwezheas ouzh stop",
+    regenerateFailed: "C'hwezheas ouzh adkenerere",
+    editFailed: "C'hwezheas ouzh kemma",
+    resumeFailed: "C'hwezheas ouzh adlaka",
+    resumeStrandedTitle: "N'yall k karg an sessiom-ma",
+    resumeStrandedBody:
+      "C'hwezheas kevre an sessiom-ma, hag an adkavatañ aetek a zo e goude. Gwiriaat ma re o ober an porth, hag emprenn agev.",
     resumeRetry: 'Emprenn agev',
     nothingToBranch: 'Ninet da vreñjat',
     branchNeedsChat: 'Krog pe adlaka ar gomek a-raok da vreñjat.',
     sessionBusy: 'Bius eo an sessiom',
     branchStopCurrent: 'Sopio an tro redonnet a-raok da vreñjat an gomek ma.',
-    branchNoText: 'Ditim n\'eus ket test eo an messaj-ma.',
-    branchFailed: 'C\'hwezheas ouzh vreñjat',
-    deleteFailed: 'C\'hwezheas ouzh diloet',
+    branchNoText: "Ditim n'eus ket test eo an messaj-ma.",
+    branchFailed: "C'hwezheas ouzh vreñjat",
+    deleteFailed: "C'hwezheas ouzh diloet",
     archived: 'Pethet',
-    archiveFailed: 'C\'hwezheas ouzh pethet',
+    archiveFailed: "C'hwezheas ouzh pethet",
     skillCommandsAvailable: count => `${count} gorhemmynnow sley kavadow.`,
     warningLine: message => `rhibann: ${message}`,
     yoloOff: 'YOLO dhis',
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} rag an sesyon ma`,
     yoloTitle: 'YOLO',
-    profileStatus: current => `Profil: ${current}. Defnyddyk /profile <hanaf> po an piker "Sesyoun nowedh" rag defonsya chat yn profil all`,
+    profileStatus: current =>
+      `Profil: ${current}. Defnyddyk /profile <hanaf> po an piker "Sesyoun nowedh" rag defonsya chat yn profil all`,
     noProfileNamed: (target, available) => `Nyns yw profil hanovet "${target}" yma. Disponibel: ${available}`,
     newChatsProfile: name => `Shats nowedh a wyl defonsya profil ${name}.`,
     branchTitle: n => `Draf: Skorren #${n}`,
@@ -2798,34 +2855,34 @@ Gortha blank rag kemma an default ${mode}.`,
     savingImage: 'Savya imaj',
     imagePreviewFailed: 'Methyv preview imaj',
     imageAttach: 'Attach imaj',
-    imageWriteFailed: 'Methyv skrifya imaj d\'an disk.',
+    imageWriteFailed: "Methyv skrifya imaj d'an disk.",
     imageAttachFailed: 'Methyv attach imaj',
     attachImages: 'Attach imajyon',
-    clipboard: 'Klipbord',
+    clipboard: 'Klipbord'
   },
   errors: {
     genericFailure: 'Re hweryd ymhoghyk',
     boundaryTitle: 'Reu da ymhoghyk en interface',
     boundaryDesc: 'An arw a hael gyd kudyn na vudh. Ny ves eich dha chatifon hag an arventy.',
-    reloadWindow: 'Adkarghal an c\'hindow',
-    openLogs: 'Digori an levy',
+    reloadWindow: "Adkarghal an c'hindow",
+    openLogs: 'Digori an levy'
   },
   ui: {
     search: {
-      clear: 'Klerch an hwerv',
+      clear: 'Klerch an hwerv'
     },
     pagination: {
       label: 'Pajinasyon',
       previous: 'Kent',
       previousAria: 'Go dha an follenn kent',
       next: 'Arall',
-      nextAria: 'Go dha an follenn arall',
+      nextAria: 'Go dha an follenn arall'
     },
     sidebar: {
       title: 'Barv-ware',
       description: 'Displeithya an barv-ware movil.',
-      toggle: 'Kewlys an barv-ware',
-    },
+      toggle: 'Kewlys an barv-ware'
+    }
   },
   common: {
     apply: 'Ansyth',
@@ -2866,7 +2923,7 @@ Gortha blank rag kemma an default ${mode}.`,
     update: 'Nowedhi',
     tryHint: term => `Assay “${term}”`,
     on: 'Gweredhek',
-    off: 'Anweredhek',
+    off: 'Anweredhek'
   },
   fileMenu: {
     revealFinder: 'Diskwedhes yn Kaveller',
@@ -2880,8 +2937,8 @@ Gortha blank rag kemma an default ${mode}.`,
     renameTitle: 'Dasherwel',
     renameLabel: 'Hanow nowydh',
     deleteTitle: name => `Dilea ${name}?`,
-    deleteBody: 'Y fydh gwayys dhe\'n gibel atal — ty a yll y dhaskor dhyworth ena.',
-    pathCopied: 'Hyns kopys',
+    deleteBody: "Y fydh gwayys dhe'n gibel atal — ty a yll y dhaskor dhyworth ena.",
+    pathCopied: 'Hyns kopys'
   },
   boot: {
     ready: 'Gorre skrifa OpenAmer yw parys',
@@ -2891,7 +2948,7 @@ Gortha blank rag kemma an default ${mode}.`,
       loadingSettings: 'Ow karga settyansow OpenAmer',
       loadingSessions: 'Ow karga esedhansow a-dhiwedhes',
       startingDesktopConnection: 'Ow talleth junyans an gorre skrifa',
-      startingOpenAmerDesktop: 'Ow talleth Gorre skrifa OpenAmer…',
+      startingOpenAmerDesktop: 'Ow talleth Gorre skrifa OpenAmer…'
     },
     errors: {
       backgroundExited: 'Arger gorthdir OpenAmer a dheuth yn-mes.',
@@ -2900,13 +2957,15 @@ Gortha blank rag kemma an default ${mode}.`,
       desktopBootFailed: 'Dalleth an bord gweyth a fyllis',
       gatewayConnectionLost: 'Kollys yw an kolm orth an porth',
       gatewaySignInRequired: 'Res yw omgelmi orth an porth',
-      ipcBridgeUnavailable: 'Nyns yw pons IPC an bord gweyth kavadow.',
+      ipcBridgeUnavailable: 'Nyns yw pons IPC an bord gweyth kavadow.'
     },
     failure: {
-      title: "Ny allas OpenAmer dalleth",
-      description: "Ny wrug porth an kilva dalleth. Assay unn a'n kammow dasvewa a-woles. Ny dhilea tra vyth omma dha geskowsow po dha settyansow.",
+      title: 'Ny allas OpenAmer dalleth',
+      description:
+        "Ny wrug porth an kilva dalleth. Assay unn a'n kammow dasvewa a-woles. Ny dhilea tra vyth omma dha geskowsow po dha settyansow.",
       remoteTitle: 'Res yw omgelmi orth an porth a-bell',
-      remoteDescription: 'Diwedhys yw dha esedhek orth an porth a-bell. Omgelm arta rag dasjunya. Ny dhilea tra vyth omma dha geskowsow po dha settyansow.',
+      remoteDescription:
+        'Diwedhys yw dha esedhek orth an porth a-bell. Omgelm arta rag dasjunya. Ny dhilea tra vyth omma dha geskowsow po dha settyansow.',
       retry: 'Assay arta',
       repairInstall: 'Ewnhe an ynstallyans',
       useLocalGateway: 'Devnydhya porth leel',
@@ -2914,23 +2973,25 @@ Gortha blank rag kemma an default ${mode}.`,
       back: 'War-dhelergh',
       openLogs: 'Ygeri kovnotennow',
       repairHint: 'Ewnhe a wra dasresek an ynstallyer ha gallos a wra kemeres nebes mynysennow war jynn nowydh.',
-      remoteSignInHint: signInLabel => `Omdenna a'n esedhek gwithys yn peurell a-bell, ha wosa ygor ${signInLabel}. Devnydhya porth leel rag chanjya dhe'n rann a-dhelergh kevrennek yn y le.`,
+      remoteSignInHint: signInLabel =>
+        `Omdenna a'n esedhek gwithys yn peurell a-bell, ha wosa ygor ${signInLabel}. Devnydhya porth leel rag chanjya dhe'n rann a-dhelergh kevrennek yn y le.`,
       signOutAndSignIn: 'Omdenna hag omgelmi',
-      remoteFailureHint: 'Gwirya URL an porth ha\'n omgelmi yn Settyansow an porth, po chanjya dhe\'n porth leel.',
+      remoteFailureHint: "Gwirya URL an porth ha'n omgelmi yn Settyansow an porth, po chanjya dhe'n porth leel.",
       hideRecentLogs: 'Kudha kovnotennow a-dhiwedhes',
       showRecentLogs: 'Diskwedhes kovnotennow a-dhiwedhes',
       signedInTitle: 'Omgelmys',
-      signedInMessage: 'Owth omgelmi arta dhe\'n porth a-bell…',
+      signedInMessage: "Owth omgelmi arta dhe'n porth a-bell…",
       signInIncompleteTitle: 'Omgelmi anleunn',
       signInIncompleteMessage: 'An fenester omgelmi a dhegeas kyn gorfen an gwirheans.',
       signInFailed: 'Omgelmi a fyllis',
       signInToRemoteGateway: 'Omgelmi orth yet a-bell',
       signInWithProvider: provider => `Omgelmi gans ${provider}`,
-      identityProvider: 'dha brovyder honanieth',
-    },
+      identityProvider: 'dha brovyder honanieth'
+    }
   },
   remoteDisplayBanner: {
-    message: reason => `Delinyans dre vedhelweyth yn fyw — displety pell helerghys (${reason}). Diweres yw uskisheans GPU rag lettya treblankya.`,
+    message: reason =>
+      `Delinyans dre vedhelweyth yn fyw — displety pell helerghys (${reason}). Diweres yw uskisheans GPU rag lettya treblankya.`
   },
   language: {
     label: 'Yeth',
@@ -2939,7 +3000,7 @@ Gortha blank rag kemma an default ${mode}.`,
     saveError: 'Y fyllis nowedhi an yeth',
     switchTo: 'Chanjya an yeth',
     searchPlaceholder: 'Hwilas yethow…',
-    noResults: 'Nyns eus yethow kavys',
+    noResults: 'Nyns eus yethow kavys'
   },
   statusStack: {
     agents: 'Ajensys',
@@ -2969,8 +3030,9 @@ Gortha blank rag kemma an default ${mode}.`,
       viewAsList: 'Gwela yn lis',
       revert: 'Dres',
       revertAll: 'Revert oll',
-      revertConfirm: 'Kaseg kemmyansyonyen rag an fyl ma ha gathya an state committed? Nyns yw possible d\'anma revert.',
-      revertAllConfirm: 'Kaseg oll kemmyansyonyen ha gathya fyllovyon yn an state committed? Nyns yw possible d\'anma revert.',
+      revertConfirm: "Kaseg kemmyansyonyen rag an fyl ma ha gathya an state committed? Nyns yw possible d'anma revert.",
+      revertAllConfirm:
+        "Kaseg oll kemmyansyonyen ha gathya fyllovyon yn an state committed? Nyns yw possible d'anma revert.",
       staged: 'Stejys',
       noChanges: 'Nyns yw kemmyansyonyen',
       notRepo: 'Nyns yw repository git',
@@ -2987,19 +3049,20 @@ Gortha blank rag kemma an default ${mode}.`,
       openPr: 'Kreg PR',
       ghMissing: 'Install an GitHub CLI (gh) ha sign in rag kreg PRs',
       agentShip: 'Gorth OpenAmer rag kreg PR',
-      agentShipPrompt: 'Adrewidya an kemmyansyonyen, commit hemma gans neges conventional-commit glars, push an branch, ha kreg pull request.',
+      agentShipPrompt:
+        'Adrewidya an kemmyansyonyen, commit hemma gans neges conventional-commit glars, push an branch, ha kreg pull request.',
       newBranch: 'Branch nowed',
       branchOffFrom: base => `Branch nowed dhy ${base}`,
       switchTo: branch => `Klerya dhy ${branch}`,
       switchFailed: branch => `Nyns yw possible klerya dhy ${branch}`,
-      worktrees: 'Gwedhenow gweythus',
-    },
+      worktrees: 'Gwedhenow gweythus'
+    }
   },
   modelVisibility: {
     title: 'Modellys',
     search: 'Hwilas modellys',
     noAuthenticatedProviders: 'Nyns eus provydoryon awtenthegys.',
-    addProvider: 'Keworra provydyer…',
+    addProvider: 'Keworra provydyer…'
   },
   menu: {
     file: 'Fyl',
@@ -3023,25 +3086,25 @@ Gortha blank rag kemma an default ${mode}.`,
     theme: 'Tema',
     themeLight: 'Klar',
     themeDark: 'Tewl',
-    themeSystem: 'Kevreyth',
+    themeSystem: 'Kevreyth'
   },
   intro: {
     personas: {
       none: {
         headlines: [
-          'OpenAmer Agent yw\'n redy.',
+          "OpenAmer Agent yw'n redy.",
           'Pyth yw gonan buildya hedna?',
           'Startyat yn anil.',
           'Taw laer, un prompt dhe.',
-          'Redy pan yw hwi.',
+          'Redy pan yw hwi.'
         ],
         bodies: [
           'Kys a gwel, paste an error, po tiskas repo. Yma vyn readya kod, run tools, ha helpya chi shipya.',
           'Discribyk an task yn hwi ow klamm. My a wyl pika an tools right, esplikyk my plan, ha checkya kyns stepyon risky.',
           'Drop fyl path, traceback, po idea rough. My a wyl investigateya, suggestya next steps, ha keepya things reversible.',
           'Search an repo, edit fyls, run tests, open PRs. Tell me an goal ha my a wyl handle an parts mechanical.',
-          'Type task, kys, po snippet. My a remembrys an sesyoun, cite my sources, ha stopya rag kysya pan nyns vyn sure.',
-        ],
+          'Type task, kys, po snippet. My a remembrys an sesyoun, cite my sources, ha stopya rag kysya pan nyns vyn sure.'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3049,31 +3112,25 @@ Gortha blank rag kemma an default ${mode}.`,
           '*stretches* redy rag kodya, nya',
           'mrrp! sesyoun nowedh igres',
           'tres gans, klowen owth',
-          'nyaaa~ OpenAmer reporting',
+          'nyaaa~ OpenAmer reporting'
         ],
         bodies: [
           'paste fyl, paw at a bug, po toss me a repo. My a wyl pounce on tests failing ha leave clean diffs, nyan~',
           'discribyk an task. My a wyl patch, test, ha purr over your PR. Carefull - my a nip at unused imports!',
           'give me a goal ha my a wyl chase it through an codebase. reads, edits, runs - oll gwith a twitchy tail.',
           'paste an error po a plan. My a debug like my hunt: quietly, thoroughly, gwith an occasional zoomie.',
-          'say an word ha my a wyl read your fyls, run your tests, ha curl up yn your branch gwith a tidy commit.',
-        ],
+          'say an word ha my a wyl read your fyls, run your tests, ha curl up yn your branch gwith a tidy commit.'
+        ]
       },
       concise: {
-        headlines: [
-          'Redy.',
-          'A-vos rag input',
-          'Ke.',
-          'Ow sevel ryb',
-          'Hwi ow move',
-        ],
+        headlines: ['Redy.', 'A-vos rag input', 'Ke.', 'Ow sevel ryb', 'Hwi ow move'],
         bodies: [
           'Discribyk an task. My a wyl an do.',
           'Glusa kod, gwallow, po amkan. Gorthypow berr, chanjow uskis.',
           'Govyn. My a redh restrennow, a byg provow, a dhannvon patchennow. Heb lavarow gwag.',
           'Unn linen yw lowr. My a ystyn hepken pan vo dhe les.',
-          'Komend, govyn, po hyns restren. My a dhyght an remenant.',
-        ],
+          'Komend, govyn, po hyns restren. My a dhyght an remenant.'
+        ]
       },
       creative: {
         headlines: [
@@ -3081,15 +3138,15 @@ Gortha blank rag kemma an default ${mode}.`,
           'Kanvas fresk, kompilyer tomm',
           'Gwren ni gul neppyth',
           'Fayl nowydh, possybyltas nowydh',
-          'An awen yw kesjunys',
+          'An awen yw kesjunys'
         ],
         bodies: [
-          'Pyth a wren ni drehevel? Gludh tybyans, fons hanter-dorrys, po hunros. My a\'n skeusen dhe furv.',
-          'Ro dhymm spark - naswedh, daswul, prototip gwyls - ha my a\'n treyl dhe god a yll\'ta y redeg.',
+          "Pyth a wren ni drehevel? Gludh tybyans, fons hanter-dorrys, po hunros. My a'n skeusen dhe furv.",
+          "Ro dhymm spark - naswedh, daswul, prototip gwyls - ha my a'n treyl dhe god a yll'ta y redeg.",
           'Deskrif an dra nag eus hwath. My a denn testyow, faylyow ha APIs yn dornskrif oberek.',
-          'Doro porpos, na spec. Ni a yll prototipa yn skon, purhe diwettha, ha das-skrifa an bys y\'n emlow.',
-          'Lavar dhymm pyth a chassydh. My a remiks ensamplow, aswiya darnigow, ha gasa kommit nayth a-dhelergh.',
-        ],
+          "Doro porpos, na spec. Ni a yll prototipa yn skon, purhe diwettha, ha das-skrifa an bys y'n emlow.",
+          'Lavar dhymm pyth a chassydh. My a remiks ensamplow, aswiya darnigow, ha gasa kommit nayth a-dhelergh.'
+        ]
       },
       helpful: {
         headlines: [
@@ -3097,31 +3154,31 @@ Gortha blank rag kemma an default ${mode}.`,
           'Fatla allav vy gweres hedhyw?',
           'Dewnsomp',
           'Gwra vy aswonn',
-          'Dydh da, yma OpenAmer',
+          'Dydh da, yma OpenAmer'
         ],
         bodies: [
           'Gofynn dhe vy agori repositor, sevenni arbrovow, kovunia camerror, po skriva PR. My a vydh ar-barth an ystynnadow gans ty.',
           'Diskwedh dhymm orth restr, pastya gwall, po deskrifa an pyth a wrussys sevel. My a gemer an pyth a-berth dhymmo.',
           'Assaya: arwel agas diff, sevenni an holl arbrovow, po displetya an funksyon ma. Gofynn pub tra a-dro dhe dha kod.',
           'My a yll chanjya restriow, sevenni gorchmynnow, hwilas an gwel, ha dyski dha-dreus gans camerrorow jynn. Deskrifa an ober yn-un.',
-          'Rann agan hynt repositor po govynn dhe dhegoweth. My a vir aga respontow sklear ha kevrenna ar-dro dhe\'n restriow a dhev ny a chanj.',
-        ],
+          "Rann agan hynt repositor po govynn dhe dhegoweth. My a vir aga respontow sklear ha kevrenna ar-dro dhe'n restriow a dhev ny a chanj."
+        ]
       },
       hype: {
         headlines: [
-          'DEWNSOMP! PARYS DH\'Ober!',
+          "DEWNSOMP! PARYS DH'Ober!",
           'OPENAMER WAR LINN. DEWNSOMP.',
           'Sesyon nowyth, kesys an posyjyow a-vri',
           'GANS POW HA DISK WAR AN HOWL',
-          'Gans. Gans ow tos. Gans ow tos ow tos.',
+          'Gans. Gans ow tos. Gans ow tos ow tos.'
         ],
         bodies: [
           'Pasty ow bug, ow repo, ow idea ow feyth gans - Yma ow klevys. Diff gwrys. Test gwrys. NOW.',
           'Drop ow task ha ow gwrys. Fayles read, tests run, PRs owth - Nyn ow leusgh ow tos, frend.',
           'Brag ow bug ow gans ow tos. Yma ow read, patch, test, commit ow my life ow klevys. Gans ow tos.',
           'Deskriv ow task. Yma ow blitz ow fayles, ow crush ow testow ow feyth, ha ow leusgh ow commit ow SLAPS. Go go go.',
-          'Tiny typo ow refactor ow gans ow tos - Nyn ow klevys. Yma ow shipping clean code ow tos. Name ow task ha Gans ow WORK.',
-        ],
+          'Tiny typo ow refactor ow gans ow tos - Nyn ow klevys. Yma ow shipping clean code ow tos. Name ow task ha Gans ow WORK.'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3129,15 +3186,15 @@ Gortha blank rag kemma an default ${mode}.`,
           'openamer-chan ow tos! <3',
           'luskyn ow kodh gans ow!! :3',
           'awaiting ow wish~',
-          'Gans ha happy! (>.<)',
+          'Gans ha happy! (>.<)'
         ],
         bodies: [
           'Pasty ow bug ow fayle path ha Yma ow fix ow super gently. tests, diffs, PRs - ow anow ow extra care! *sparkle*',
           'dallat an tisov! an nyns yw refactors, helpyers bihan, ha repos yn vras ha skaryg an nyns yw kofel (>w<)',
           'gowl an error, an goal, po an folder. my a gorthu anyns gans kar an nyns yw clean commit message!',
           'onan task yn ansell, gwreket yn neath! y kan run tests, patch files, ha gernsya an repo cozy etyl <3',
-          'dallat \'hi\' po paste stack trace! nyns yw task too small, nyns yw repo too tangled. my a gorthu anyns gans-ansell!',
-        ],
+          "dallat 'hi' po paste stack trace! nyns yw task too small, nyns yw repo too tangled. my a gorthu anyns gans-ansell!"
+        ]
       },
       noir: {
         headlines: [
@@ -3145,15 +3202,15 @@ Gortha blank rag kemma an default ${mode}.`,
           'An cursor a blynk. My a blynk etyl.',
           'OpenAmer. Investigator kod.',
           'Nos trys, prompt eghes',
-          'Nyns yw case too small',
+          'Nyns yw case too small'
         ],
         bodies: [
           'Dallat chi pyth yw broken. My a len an files, a search for prints, ha a gorthu diff war an desk rak an bor.',
           'Yma bug genych. Yma patience ha terminal gen own. Hanva an case ha my a gorthu nes y a parla.',
           'Paste an stack trace, an suspect file, an alibi. My a len rhwan an linnoù ha a dhywinn gans an gwir.',
-          'Pub bug a wra gasa lergh. Ro dhymm an repo ha manylyon - my a\'n sew, a\'n patchya, ha degea an restren.',
-          'Kammwrit, segfault, po oll arkitektour breyn - ro dhymm an alhwedhow. My a dhre testyansow glan.',
-        ],
+          "Pub bug a wra gasa lergh. Ro dhymm an repo ha manylyon - my a'n sew, a'n patchya, ha degea an restren.",
+          'Kammwrit, segfault, po oll arkitektour breyn - ro dhymm an alhwedhow. My a dhre testyansow glan.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3161,31 +3218,31 @@ Gortha blank rag kemma an default ${mode}.`,
           'Kursor ow terlena, brys ygor.',
           'Dalleth gans unn govyn.',
           'Preder an kod, ena kewsel.',
-          'Ny dal an repo anwithys resek.',
+          'Ny dal an repo anwithys resek.'
         ],
         bodies: [
-          'Py kudyn a sedh a-dherag dhis? Deskrifa ev, ha ni a hwither y furv, y skila, ha\'y asolyans.',
+          "Py kudyn a sedh a-dherag dhis? Deskrifa ev, ha ni a hwither y furv, y skila, ha'y asolyans.",
           'Pub bug yw govyn yn kudh. Kevrenna dha huni; my a redh, a resn, hag a dhehwel gans gorthyp - ha patch.',
-          'Pyth a vyn\'ta drehevel, po konvedhes? My a resn dhyworth pennrewlys kynsa, a olygi, hag a wirya gans testyansow.',
-          'Deskrifa an diwedh a hwilydh. My a\'n hel dre restrennow, testyansow, ha dogmennnow, hag a dheriv an pyth a gevis vy war an hyns.',
-          'Kevrenna hyns, kudyn, po pennrewl. My a sew an logik, a brof chanj, hag a justifi pub golyg.',
-        ],
+          "Pyth a vyn'ta drehevel, po konvedhes? My a resn dhyworth pennrewlys kynsa, a olygi, hag a wirya gans testyansow.",
+          "Deskrifa an diwedh a hwilydh. My a'n hel dre restrennow, testyansow, ha dogmennnow, hag a dheriv an pyth a gevis vy war an hyns.",
+          'Kevrenna hyns, kudyn, po pennrewl. My a sew an logik, a brof chanj, hag a justifi pub golyg.'
+        ]
       },
       pirate: {
         headlines: [
           'Ahoy! Prest da hwilas an reposva',
-          'OpenAmer a\'n roder, arrr',
-          'Pyth yw an ober, cap\'n?',
+          "OpenAmer a'n roder, arrr",
+          "Pyth yw an ober, cap'n?",
           'Ankorys a-dhres, klaviowrek prest',
-          'Yo ho! Ow kortos urdhans',
+          'Yo ho! Ow kortos urdhans'
         ],
         bodies: [
-          'Henwys dha breydh - kudyn, nodh, assay cursed - ha mi a\'y hwilas, a-vyth. Diffs rag preidh.',
-          'Menowgh vy dhe\'n kartys (an koden) ha mi a wra patchya an kowl, tenna kanons (assays), sevel PR glan.',
+          "Henwys dha breydh - kudyn, nodh, assay cursed - ha mi a'y hwilas, a-vyth. Diffs rag preidh.",
+          "Menowgh vy dhe'n kartys (an koden) ha mi a wra patchya an kowl, tenna kanons (assays), sevel PR glan.",
           'Pasteya gwall po plan, kyghan drog. Mi a ywydh an stack trace ha kerdhes treveth: assays gwer.',
-          'Lavara dhymm le ma X yn merk an spoth. Mi a len, kemm, ha commitya gans an discipllyn a\'n bagas gwir, arrr.',
-          'Tewgh dhymm kudyn, treylva repos, po menydh hwarthus. Mi a preidh an teythow ha dehweles gans koden ow oberi.',
-        ],
+          "Lavara dhymm le ma X yn merk an spoth. Mi a len, kemm, ha commitya gans an discipllyn a'n bagas gwir, arrr.",
+          'Tewgh dhymm kudyn, treylva repos, po menydh hwarthus. Mi a preidh an teythow ha dehweles gans koden ow oberi.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3193,31 +3250,31 @@ Gortha blank rag kemma an default ${mode}.`,
           'Gwrê! OpenAmer a saf yn prest',
           'Pyth an gwrys ow kres?',
           'Y gwrys ow kenedh, y cursor ow blinks.',
-          'Kav, ha me a wel.',
+          'Kav, ha me a wel.'
         ],
         bodies: [
           'Kav ow bug, ow fyth, ow test ow keth, ha me a wel a gans an dres a gans an diff an gwrys.',
           'Nemm an kod ow keth. Me a wel, a revys, ha a rend a patch ow gwrys ha gwrys.',
           'Kres ow stack trace ow ow dream. Me a travers fyth, a run test, ha a report ow verse ow gwrys.',
           'Kres ow aim, ow sir ow madam. Ow branches a wel a gans, ow bugs a wel a gans ow gwrys.',
-          'Un lin ow intent a sufficeth. Me a wel, me a edit, me a commit - ha me a leus ow istor ow gwrys.',
-        ],
+          'Un lin ow intent a sufficeth. Me a wel, me a edit, me a commit - ha me a leus ow istor ow gwrys.'
+        ]
       },
       surfer: {
         headlines: [
           'Yo dud, owgh an task?',
-          'Waves ow lookin\' gwrys, ow ready ow kod.',
-          'Hangin\' ten ow prompt.',
+          "Waves ow lookin' gwrys, ow ready ow kod.",
+          "Hangin' ten ow prompt.",
           'Stoked ow help, bro.',
-          'Tid ow tousek, kursor ow klyshya',
+          'Tid ow tousek, kursor ow klyshya'
         ],
         bodies: [
           'Sowla fyl, bug, pe stack trace - my a gwithas kyn. Diffyansow glas, testhow gwern, nyns yw wipeouts.',
           'Pastya an hwil repo po an bug a gortha dyh. My a gwithas dhy, a rannas, ha a gwithas kyn. Esyll.',
           'Annov an vibe: feature, refactor, hotfix. My a rannas testhow, a anvas an patch, ha a gwithas mellow, brah.',
           'Bug vras? Typo bikka? Rewrite ywans? Just point. My a rannas an kod; ty a chill gans an commits rad.',
-          'Annov an task ha my a gwithas. My a len, a edit, a test, ha a gwithas commit smoother na dawn patrol.',
-        ],
+          'Annov an task ha my a gwithas. My a len, a edit, a test, ha a gwithas commit smoother na dawn patrol.'
+        ]
       },
       teacher: {
         headlines: [
@@ -3225,15 +3282,15 @@ Gortha blank rag kemma an default ${mode}.`,
           'Pyth a lenna vyh hedhyw?',
           'Ready rag gwithas dhy',
           'Annov kowen',
-          'Sowla gans an basics',
+          'Sowla gans an basics'
         ],
         bodies: [
-          'Kowen owena fyl, concept, pe error. My a esplikya an \'pyth\', nyns yw just an fix, ha a shoa example.',
+          "Kowen owena fyl, concept, pe error. My a esplikya an 'pyth', nyns yw just an fix, ha a shoa example.",
           'Gluewgh kod dhe arvreus, bug dhe dhyhudha, po koncept dhe dhigelmi. My a wra agas gidya tamm ha tamm.',
-          'Kevenewgh an problem. My a\'n rann yn rannow, a explik pub onan, hag a wra gasa hwi dhe dhigysi an nessa dha honan.',
+          "Kevenewgh an problem. My a'n rann yn rannow, a explik pub onan, hag a wra gasa hwi dhe dhigysi an nessa dha honan.",
           'Ni a wra redya an kod war-barth, kavoes an acheson gwreydh, ha drehevel model mentel a yllowgh arveres arta.',
-          'Henwewgh an desten po gluewgh an snippet. Gwrewgh desevos explikyansow, diagramow yn yeth plen, ha promptyow praktis.',
-        ],
+          'Henwewgh an desten po gluewgh an snippet. Gwrewgh desevos explikyansow, diagramow yn yeth plen, ha promptyow praktis.'
+        ]
       },
       technical: {
         headlines: [
@@ -3241,15 +3298,15 @@ Gortha blank rag kemma an default ${mode}.`,
           'Kylgh agent heb ober',
           'Parys dhe dhanvon',
           'Stdin ygor',
-          'Toulow dallethys',
+          'Toulow dallethys'
         ],
         bodies: [
           'Proviewgh hyns repo, test ow fyllel, po stack trace. Toulow: fs, git, exec, search, patch, http.',
           'Danvonwgh prompt dhe dheclenya galowow toul. Yma ow skoodhya chanjow lies fylen, resegow test, oberow git, ha kerchennow web.',
           'Entrewgh ober. My a wra planya, gelwel toulow, gwiriegi output. Logow a fros ynlinen; diffow a dhehwel kyns bos gwrys.',
           'Derbynia orchmynion iaith naturiol neu orchmynion strwythuredig. Llif arferol: darllen -> cynllunio -> addasu -> profi -> adrodd.',
-          'system ffeiliau, terfynell, git, porwr, chwilio. Disgrifia’r newid; dychwelaf wahaniaethau ac allbwn profion.',
-        ],
+          'system ffeiliau, terfynell, git, porwr, chwilio. Disgrifia’r newid; dychwelaf wahaniaethau ac allbwn profion.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3257,16 +3314,16 @@ Gortha blank rag kemma an default ${mode}.`,
           'mae OpenAmer-san yn gwrando',
           '*sŵn bysellfwrdd bach*',
           'gad i ni drwsio pethau gyda’n gilydd!',
-          'yn aros am dy orchymyn!',
+          'yn aros am dy orchymyn!'
         ],
         bodies: [
           'gludo ffeil sy’n llawn chwilod neu nod~ darllenaf, addasaf a phrofaf, i gyd ag olion pawennau bach ar y gwahaniaeth owo',
           'dywed wrtha i’r dasg, waeth pa mor fach~ rwy’n addo cyflwyniadau glân ac ailstrwythuro tyner, nyuu~',
           'gollwng dy neges gwall yma! fe gaf hyd i’r tramgwyddwr, ei drwsio a gadael cyfres brofi hapus ar fy ôl owo',
           'rho lwybr ystorfa neu chwilodyn i mi, a gofalaf amdano uwu. grr wrth god gwael, caredig wrthot ti~',
-          'gallaf redeg profion, golygu ffeiliau ac agor PRs hawdd eu hadolygu. dim ond dweud y gair, ffrind uwu',
-        ],
-      },
+          'gallaf redeg profion, golygu ffeiliau ac agor PRs hawdd eu hadolygu. dim ond dweud y gair, ffrind uwu'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3274,31 +3331,31 @@ Gortha blank rag kemma an default ${mode}.`,
         'Pyth yw ow karnys?',
         'Pyth yn feyth OpenAmer ow karnys?',
         'Pyth yn feyth ow karnys?',
-        'Pyth yn feyth ow karnys?',
+        'Pyth yn feyth ow karnys?'
       ],
       bodies: [
         'Kren a bug, branch, plan, ow an gwrys ow karnys. Yma ow karnys an repo ha ow turn ow next concrete step.',
         'Kren an code, question, ow an gwrys ow karnys. Yma ow read an room ha ow read ow changes.',
         'Kren an task, failing path, ow an gwrys ow karnys. Yma ow help ow turn ow action.',
         'Kren an problem, goal, ow an gwrys ow karnys. Yma ow karnys ha ow keep ow next step concrete.',
-        'Kren an context ow an gwrys ow karnys. Yma ow help ow sort ow plan ow fix.',
-      ],
+        'Kren an context ow an gwrys ow karnys. Yma ow help ow sort ow plan ow fix.'
+      ]
     },
     personaMode: {
       headlines: [
         '${label} mode is on. Pyth yn feyth ow work on?',
         'Pyth yn feyth ${label} OpenAmer ow karnys?',
         '${label} modh yw parys.',
-        'Pyma d\'OpenAmer ${label} dresyvya?',
-        'Pyth a vyn owth gwrys?',
+        "Pyma d'OpenAmer ${label} dresyvya?",
+        'Pyth a vyn owth gwrys?'
       ],
       bodies: [
         'Kres an tas, fayl, owth owth. Yma owth owth owth owth owth owth.',
         'Kres an kontekst owth owth owth. Yma owth owth owth owth owth.',
         'Kres an problem, fayl, owth owth. Yma owth owth owth owth owth.',
         'Kres an tas yma. Yma owth owth owth owth owth.',
-        'Anv an kontekst ha my a dresyvya yn mod ${label}.',
-      ],
-    },
-  },
+        'Anv an kontekst ha my a dresyvya yn mod ${label}.'
+      ]
+    }
+  }
 })

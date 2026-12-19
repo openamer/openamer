@@ -13,7 +13,7 @@ export const su = defineLocale({
       profiles: 'Profil',
       session: 'Sesi',
       navigation: 'Navigasi',
-      view: 'Tingali',
+      view: 'Tingali'
     },
     actions: {
       'keybinds.openPanel': 'Buka pintasan papan katon',
@@ -92,7 +92,7 @@ export const su = defineLocale({
       'composer.slash': 'Palet perintah slash',
       'composer.help': 'Bantuan cepat',
       'composer.history': 'Siklus popover / riwayat',
-      'composer.cancel': 'Tutup popover · batalkan jalankan',
+      'composer.cancel': 'Tutup popover · batalkan jalankan'
     },
     title: 'Pangguh pangguh papan ketik',
     search: 'Mangkeur pangguh pangguh…',
@@ -101,7 +101,7 @@ export const su = defineLocale({
     resetAll: 'Kembalikeun sakabeh',
     pressKey: 'Tik tombol…',
     subtitle: open => `Klik shortcut kanggo ngatur ulang · ${open} mbukak maneh panel iki.`,
-    conflictWith: label => `Uga dikaitake karo “${label}”`,
+    conflictWith: label => `Uga dikaitake karo “${label}”`
   },
   skills: {
     skillArchivedTitle: 'Kaahlian diarsipkeun',
@@ -113,7 +113,8 @@ export const su = defineLocale({
       connectingHubs: 'Nyambung ka pusat kaahlian...',
       connectedHubs: 'Pusat anu disambung:',
       featured: 'Kaahlian unggulan',
-      landingHint: 'Pilarian di pusat pikeun ngajalajah kaahlian nu tiasa dipasang ti indeks resmi, GitHub, sareng sumber komunitas.',
+      landingHint:
+        'Pilarian di pusat pikeun ngajalajah kaahlian nu tiasa dipasang ti indeks resmi, GitHub, sareng sumber komunitas.',
       noResults: 'Henteu aya kaahlian nu cocog kapanggih di pusat.',
       installed: 'Dipasang',
       install: 'Pasang',
@@ -131,7 +132,7 @@ export const su = defineLocale({
       trust: {
         builtin: 'bawaan',
         trusted: 'dipercaya',
-        community: 'komunitas',
+        community: 'komunitas'
       },
       verdictSafe: 'Aman',
       verdictCaution: 'Ati-ati',
@@ -151,7 +152,7 @@ export const su = defineLocale({
       timedOut: sources => `Waktuna béak: ${sources}`,
       findings: count => `${count} papanggihan${count === 1 ? '' : 's'}`,
       installStarted: name => `Masang ${name}...`,
-      uninstallStarted: name => `Nyabut ${name}...`,
+      uninstallStarted: name => `Nyabut ${name}...`
     },
     tabSkills: 'Kemampuan',
     tabToolsets: 'Alat',
@@ -169,7 +170,8 @@ export const su = defineLocale({
     noDescription: 'Téa deskripsi.',
     configured: 'Dikonfigurasi',
     needsKeys: 'Perlu kunci',
-    visionModelHint: 'Vision ngagunakeun konfigurasi model bantuan anjeun — model nu kapabel gambar dipilih di éta, teu per-provider di dieu.',
+    visionModelHint:
+      'Vision ngagunakeun konfigurasi model bantuan anjeun — model nu kapabel gambar dipilih di éta, teu per-provider di dieu.',
     visionModelLink: 'Pilih model vision di Setelan → Model',
     skillsLoadFailed: 'Kemampuan gagal dimuat',
     tabMcp: 'MCP',
@@ -196,7 +198,7 @@ export const su = defineLocale({
     provenance: {
       agent: 'Dipelajari',
       bundled: 'Bawaan',
-      hub: 'Puseur',
+      hub: 'Puseur'
     },
     emptyNoneFound: noun => `${noun} teu kapanggih`,
     emptyNothingMatches: query => `Euweuh nu cocog jeung “${query}”.`,
@@ -223,9 +225,10 @@ export const su = defineLocale({
     pluginsSearchFailed: 'Pilarian GitHub gagal',
     pluginsDiscoverAction: query => `Pilari di GitHub pikeun "${query}"`,
     pluginsDiscoverResults: (n, query) => `${n} repositori ditandaan openamer-plugin pikeun "${query}"`,
-    pluginsDiscoverEmpty: query => `Teu aya nanaon di GitHub pikeun "${query}" — pilarian ngan ukur mendakan répositori anu gaduh topik openamer-plugin, sareng pilarian GitHub tanpa autentikasi diwatesan. Pasang nu gaduh/repo anu tepat di luhur.`,
+    pluginsDiscoverEmpty: query =>
+      `Teu aya nanaon di GitHub pikeun "${query}" — pilarian ngan ukur mendakan répositori anu gaduh topik openamer-plugin, sareng pilarian GitHub tanpa autentikasi diwatesan. Pasang nu gaduh/repo anu tepat di luhur.`,
     pluginsStatusInactive: 'teu aktif',
-    pluginsToggleFailed: 'Teu tiasa ngarobah status plugin',
+    pluginsToggleFailed: 'Teu tiasa ngarobah status plugin'
   },
   sidebar: {
     groupAriaUngrouped: 'Grupus sesiun pong workspace',
@@ -268,7 +271,8 @@ export const su = defineLocale({
       copyPath: 'Kopi path',
       removeFromSidebar: 'Sembunyikan dari sidebar',
       createFailed: 'Tidak bisa membuat proyek',
-      staleBackend: 'Onak backend OpenAmer kana pakeh proyek — backendmu kudu luwih tuh tadi aplikasi desktop (Settings → Updates → Backend).',
+      staleBackend:
+        'Onak backend OpenAmer kana pakeh proyek — backendmu kudu luwih tuh tadi aplikasi desktop (Settings → Updates → Backend).',
       deleteConfirm: 'Iini ngabun proyek tane tina OpenAmer. File, git repos, lan worktrees tina kudu luwih.',
       startWork: 'Worktree barau',
       newWorktreeTitle: 'Worktree barau',
@@ -288,8 +292,10 @@ export const su = defineLocale({
       noBranches: 'Branches tina kudu ditebuthi.',
       removeWorktree: 'Hapus worktree',
       removeWorktreeFailed: 'Teges ngehapus worktree (perubahan tina kudu?)',
-      removeWorktreeConfirm: 'Hapus tina git (nggeusak directory worktree; branch tina kudu), atawa lupas jalur dari sidebar, tadi tina disk.',
-      removeWorktreeDirty: 'Worktree tini tina perubahan tina kudu. Hapus tegas (nggeusak perubahan tina kudu), atau lupas jalur tadi, tadi tina disk.',
+      removeWorktreeConfirm:
+        'Hapus tina git (nggeusak directory worktree; branch tina kudu), atawa lupas jalur dari sidebar, tadi tina disk.',
+      removeWorktreeDirty:
+        'Worktree tini tina perubahan tina kudu. Hapus tegas (nggeusak perubahan tina kudu), atau lupas jalur tadi, tadi tina disk.',
       forceRemove: 'Hapus tegas',
       back: 'Proyek tina kudu',
       ideaLabel: 'Ide',
@@ -297,13 +303,13 @@ export const su = defineLocale({
       branchOff: () => ({ after: '', before: 'branch off ' }),
       enter: label => `Buka ${label}`,
       reorder: label => `Urangkeun deui ${label}`,
-      toggle: label => `Toggle sesi ${label}`,
+      toggle: label => `Toggle sesi ${label}`
     },
     nav: {
       'new-session': 'Sesi baru',
       skills: 'Kemampuan',
       messaging: 'Pesan',
-      artifacts: 'Artefak',
+      artifacts: 'Artefak'
     },
     searchAria: 'Sesi pencarian',
     searchPlaceholder: 'Sesi pencarian…',
@@ -344,21 +350,21 @@ export const su = defineLocale({
       untitledChat: id => `Obrolan ${id}`,
       ageDay: 'p',
       ageHour: 'j',
-      ageMin: 'mnt',
+      ageMin: 'mnt'
     },
     dateDivider: {
       today: 'Tadi hari',
       yesterday: 'Kemarin',
       thisWeek: 'Tadi minggu ini',
       lastWeek: 'Seminggu lalu',
-      thisMonth: 'Tadi bulan ini',
+      thisMonth: 'Tadi bulan ini'
     },
     loadMore: 'Load lebih',
     noMatch: query => `Henteu aya sesi nu cocog jeung “${query}”.`,
     newSessionIn: label => `Sesi anyar di ${label}`,
     showMoreIn: (count, label) => `Tembongkeun ${count} deui di ${label}`,
     loading: 'Ngamuat…',
-    loadCount: step => `Muatan ${step} deui`,
+    loadCount: step => `Muatan ${step} deui`
   },
   artifacts: {
     refreshing: 'Memperbarui artefak',
@@ -392,14 +398,14 @@ export const su = defineLocale({
     search: 'Cari artefak...',
     refresh: 'Tambahkan artefak...',
     rangeOf: (start, end, total) => `${start}-${end} tina ${total}`,
-    goToPage: (itemLabel, page) => `Pindah ka kaca ${itemLabel} kaca ${page}`,
+    goToPage: (itemLabel, page) => `Pindah ka kaca ${itemLabel} kaca ${page}`
   },
   cron: {
     failedSave: 'Gagal menyimpan job cron',
     editTitle: 'Edit job cron',
     createTitle: 'Buat job cron',
     editDesc: 'Ubah jadwal, prompt, atau target. Perubahan berlaku pada run berikutnya.',
-    createDesc: 'Jadwal prompt otomatis. Gunakan sintaks cron atau frasa seperti \'setiap 15 menit\'.',
+    createDesc: "Jadwal prompt otomatis. Gunakan sintaks cron atau frasa seperti 'setiap 15 menit'.",
     nameLabel: 'Nama',
     namePlaceholder: 'Pembicaraan pagi',
     promptPlaceholder: 'Ringkas thread Slack yang belum dibaca, kirim 5 teratas ke saya.',
@@ -408,7 +414,7 @@ export const su = defineLocale({
     deliverNeedsHomeChannel: 'Tetapkan saluran utama dulu',
     modelDefault: 'Jadwal custom',
     customScheduleLabel: 'Jadwal khusus',
-    customHint: 'Ekspresi cron, atau frasa seperti \'setiap jam\' atau \'hari kerja pukul 9\'.',
+    customHint: "Ekspresi cron, atau frasa seperti 'setiap jam' atau 'hari kerja pukul 9'.",
     optional: 'Opsional',
     promptRequired: 'Prompt wajib.',
     promptScheduleRequired: 'Prompt dan jadwal wajib.',
@@ -418,7 +424,7 @@ export const su = defineLocale({
     createAction: 'Buat cron',
     tabs: {
       blueprints: 'Rancangan',
-      jobs: 'Tugas',
+      jobs: 'Tugas'
     },
     blueprints: {
       tab: 'Rancangan',
@@ -432,7 +438,7 @@ export const su = defineLocale({
       failedLoad: 'Gagal memuat blueprints',
       emptyTitle: 'Blueprints tidak tersedia',
       emptyDesc: 'Tidak ada blueprints otomasi di backend ini.',
-      custom: 'Kustom',
+      custom: 'Kustom'
     },
     days: {
       '0': 'Minggu',
@@ -442,7 +448,7 @@ export const su = defineLocale({
       '4': 'Hari Jumat',
       '5': 'Hari Sabtu',
       '6': 'Hari Minggu',
-      '7': 'Hari Pagi',
+      '7': 'Hari Pagi'
     },
     topOfHour: 'Di bagian atas jam',
     newCron: 'Baru cron',
@@ -489,14 +495,14 @@ export const su = defineLocale({
       paused: 'direureuhkeun',
       disabled: 'di-nonaktifkeun',
       error: 'kasalahan',
-      completed: 'selesai',
+      completed: 'selesai'
     },
     deliveryLabels: {
       local: 'Desktop ieu',
       telegram: 'Telegram',
       discord: 'Discord',
       slack: 'Slack',
-      email: 'Surélék',
+      email: 'Surélék'
     },
     scheduleLabels: {
       daily: 'Sakali poé',
@@ -505,7 +511,7 @@ export const su = defineLocale({
       monthly: 'Sakali bulan',
       hourly: 'Sakali jam',
       'every-15-minutes': 'Unggal 15 menit',
-      custom: 'Kustom',
+      custom: 'Kustom'
     },
     scheduleHints: {
       daily: 'Unggal poé jam 9:00 AM',
@@ -514,7 +520,7 @@ export const su = defineLocale({
       monthly: 'Poé kahiji unggal bulan jam 9:00 AM',
       hourly: 'Di luhur unggal jam',
       'every-15-minutes': 'Unggal 15 menit',
-      custom: 'Sintaks Cron atawa basa alami',
+      custom: 'Sintaks Cron atawa basa alami'
     },
     dayFallback: value => `poé ${value}`,
     everyDayAt: time => `Unggal poé jam ${time}`,
@@ -526,7 +532,7 @@ export const su = defineLocale({
     edit: 'Édit cron',
     promptLabel: 'Pituduh',
     modelLabel: 'Modél',
-    customPlaceholder: '0 9 * * * atawa dinten kerja jam 9am',
+    customPlaceholder: '0 9 * * * atawa dinten kerja jam 9am'
   },
   composer: {
     message: 'Pesan',
@@ -565,7 +571,7 @@ export const su = defineLocale({
       '/resume': 'teruskeun sessi baheula',
       '/details': 'atur tingkat detil transkrip',
       '/copy': 'salin pilihan atawa mesen asisten terakhir',
-      '/quit': 'keluar ti OpenAmer',
+      '/quit': 'keluar ti OpenAmer'
     },
     hotkeyDescs: {
       'composer.mention': 'rujukan file, folder, URL, git',
@@ -575,7 +581,7 @@ export const su = defineLocale({
       'composer.sendQueued': 'kirim giliran ngantre anyar',
       'keybinds.openPanel': 'sadaya pintasan keyboard',
       'composer.cancel': 'tutup popover · batalkeun run',
-      'composer.history': 'pindahkeun antara popover / riwayat',
+      'composer.history': 'pindahkeun antara popover / riwayat'
     },
     attachUrlTitle: 'Lampirkan URL',
     attachUrlDesc: 'OpenAmer bakal nyokot halaman jeung ng把它 jadi konteks pikeun giliran ieu.',
@@ -598,20 +604,20 @@ export const su = defineLocale({
     newSessionPlaceholders: [
       'Naon nu urang bangun?',
       'Pasihan OpenAmer tugas',
-      "Naon nu aya di pikiran anjeun?",
+      'Naon nu aya di pikiran anjeun?',
       'Jelaskeun naon anu anjeun peryogi',
       'Naon nu kedah urang atur?',
       'Tanya naon wae',
-      'Mimitian ku tujuan',
+      'Mimitian ku tujuan'
     ],
     followUpPlaceholders: [
       'Kirim tindak lanjut',
       'Tambahkeun konteks deui',
       'Panghaluskeun pamundut',
-      "Naon salajengna?",
+      'Naon salajengna?',
       'Teraskeun',
       'Maju leuwih jauh',
-      'Saluyukeun atawa teraskeun',
+      'Saluyukeun atawa teraskeun'
     ],
     transcribingDictation: 'Nranskripsi dikte',
     voiceDictation: 'Dikte sora',
@@ -647,19 +653,19 @@ export const su = defineLocale({
       codeReview: {
         label: 'Tinjauan kode',
         description: 'Audit parobahan ayeuna pikeun régrési, kasus tepi anu leungit, sareng tés anu kirang.',
-        text: 'Punten pariksa ieu pikeun bug, régrési, sareng tés anu kirang.',
+        text: 'Punten pariksa ieu pikeun bug, régrési, sareng tés anu kirang.'
       },
       implementationPlan: {
         label: 'Rencana palaksanaan',
         description: 'Jieun rancangan pendekatan saméméh ngarobah kode sangkan diff tetep fokus.',
-        text: 'Punten jieun rencana palaksanaan ringkes saméméh ngarobah kode.',
+        text: 'Punten jieun rencana palaksanaan ringkes saméméh ngarobah kode.'
       },
       explainThis: {
         label: 'Jelaskeun ieu',
         description: 'Jelaskeun cara kode anu dipilih jalan jeung sambungkeun ka file konci.',
-        text: 'Punten jelaskeun kumaha ieu jalan jeung tuduhkeun file konci.',
-      },
-    },
+        text: 'Punten jelaskeun kumaha ieu jalan jeung tuduhkeun file konci.'
+      }
+    }
   },
   zones: {
     showHeader: 'Tampilkan header',
@@ -667,7 +673,8 @@ export const su = defineLocale({
     minimize: 'Minimalkan',
     restore: 'Restor',
     closeRunningTitle: 'Tutup tab yang sedang berjalan?',
-    closeRunningBody: 'Chat ini masih berjalan (atau menunggu input Anda). Menutup tab akan menyembunyikannya — sesi tetap progressnya dan dapat dibuka kembali dari sidebar.',
+    closeRunningBody:
+      'Chat ini masih berjalan (atau menunggu input Anda). Menutup tab akan menyembunyikannya — sesi tetap progressnya dan dapat dibuka kembali dari sidebar.',
     closeRunningConfirm: 'Tutup tab',
     closeOthers: 'Tutup yang lain',
     closeToRight: 'Tutup ke kanan',
@@ -704,7 +711,7 @@ export const su = defineLocale({
     mergeZones: count => `Gabungkeun zona ${count}`,
     customZoneName: count => `Zona ${count} kustom`,
     layoutNamePlaceholder: fallback => `Ngaran layout (${fallback})`,
-    zoneCount: count => `${count} zona`,
+    zoneCount: count => `${count} zona`
   },
   assistant: {
     thread: {
@@ -714,7 +721,8 @@ export const su = defineLocale({
       thinking: 'Pemikiran',
       copy: 'Kopi',
       moreActions: 'Aksi lain',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       today: time => `Poé ieu, ${time}`,
@@ -739,120 +747,120 @@ export const su = defineLocale({
       restoreNext: 'Balikeun titik cek salajengna',
       goForward: 'Maju',
       sendEdited: 'Kirim pesen anu diédit',
-      attachingFile: 'Ngaitkeun…',
+      attachingFile: 'Ngaitkeun…'
     },
     tool: {
       titles: {
         browser_click: {
           pending: 'Kliking élemén halaman',
           pendingAction: 'Kliking',
-          done: 'Unsur kaca diklik',
+          done: 'Unsur kaca diklik'
         },
         browser_fill: {
           done: 'Field formulir geus diasien',
           pending: 'Ngisi formulir',
-          pendingAction: 'Ngisi',
+          pendingAction: 'Ngisi'
         },
         browser_navigate: {
           done: 'Halaman geus kabuka',
           pending: 'Nuka halaman',
-          pendingAction: 'Nuka',
+          pendingAction: 'Nuka'
         },
         browser_snapshot: {
           done: 'Snapshot halaman geus dicaptured',
           pending: 'Nangkep snapshot halaman',
-          pendingAction: 'Nangkep',
+          pendingAction: 'Nangkep'
         },
         browser_take_screenshot: {
           done: 'Screenshot geus dicaptured',
           pending: 'Nangkep screenshot',
-          pendingAction: 'Nangkep',
+          pendingAction: 'Nangkep'
         },
         browser_type: {
           done: 'Ngetik dina halaman',
           pending: 'Ngetik dina halaman',
-          pendingAction: 'Ngetik',
+          pendingAction: 'Ngetik'
         },
         clarify: {
           done: 'Geus nanya hiji pertanyaan',
           pending: 'Nanya hiji pertanyaan',
-          pendingAction: 'Nanya',
+          pendingAction: 'Nanya'
         },
         cronjob: {
           done: 'Tugas cron',
           pending: 'Ngatur tugas cron',
-          pendingAction: 'Ngatur',
+          pendingAction: 'Ngatur'
         },
         edit_file: {
           done: 'File geus diédit',
           pending: 'Ngédit file',
-          pendingAction: 'Ngédit',
+          pendingAction: 'Ngédit'
         },
         execute_code: {
           done: 'Kode geus dilaksanakeun',
           pending: 'Nulis skrip',
-          pendingAction: 'Nulis skrip',
+          pendingAction: 'Nulis skrip'
         },
         image_generate: {
           done: 'Gambar geus dijadulkeun',
           pending: 'Ngadrupal gambar',
-          pendingAction: 'Ngadrupal',
+          pendingAction: 'Ngadrupal'
         },
         list_files: {
           done: 'File geus dilist',
           pending: 'Nyalist file',
-          pendingAction: 'Nyalist',
+          pendingAction: 'Nyalist'
         },
         patch: {
           done: 'File geus dipatch',
           pending: 'Ngepatch file',
-          pendingAction: 'Ngepatch',
+          pendingAction: 'Ngepatch'
         },
         read_file: {
           done: 'File geus dibaca',
           pending: 'Ngamac file',
-          pendingAction: 'Maca',
+          pendingAction: 'Maca'
         },
         search_files: {
           done: 'Berkas dipilarian',
           pending: 'Néangan berkas',
-          pendingAction: 'Néangan',
+          pendingAction: 'Néangan'
         },
         session_search_recall: {
           done: 'Sajarah sési dipilarian',
           pending: 'Néangan sajarah sési',
-          pendingAction: 'Néangan',
+          pendingAction: 'Néangan'
         },
         terminal: {
           done: 'Paréntah dijalankeun',
           pending: 'Ngajalankeun paréntah',
-          pendingAction: 'Ngajalankeun',
+          pendingAction: 'Ngajalankeun'
         },
         todo: {
           done: 'Tugas diropéa',
           pending: 'Ngamutahirkeun tugas',
-          pendingAction: 'Ngamutahirkeun',
+          pendingAction: 'Ngamutahirkeun'
         },
         vision_analyze: {
           done: 'Gambar dianalisis',
           pending: 'Nganalisis gambar',
-          pendingAction: 'Nganalisis',
+          pendingAction: 'Nganalisis'
         },
         web_extract: {
           done: 'Halaman wéb dibaca',
           pending: 'Maca halaman wéb',
-          pendingAction: 'Nuju maca',
+          pendingAction: 'Nuju maca'
         },
         web_search: {
           done: 'Geus milari web',
           pending: 'Nuju milari web',
-          pendingAction: 'Nuju milari',
+          pendingAction: 'Nuju milari'
         },
         write_file: {
           done: 'Geus ngaropea file',
           pending: 'Nuju ngaropea file',
-          pendingAction: 'Nuju ngaropea',
-        },
+          pendingAction: 'Nuju ngaropea'
+        }
       },
       code: 'Kode',
       copyCode: 'Salin kode',
@@ -887,11 +895,11 @@ export const su = defineLocale({
         ran: 'Dijalankeun',
         running: 'Ngajalankeun',
         ranCode: 'Ngajalankeun kode',
-        runningCode: 'Nyieun skrip',
+        runningCode: 'Nyieun skrip'
       },
       prefixes: {
         browser: 'Panyungsi',
-        web: 'Wéb',
+        web: 'Wéb'
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,
@@ -899,8 +907,8 @@ export const su = defineLocale({
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Ngajalankeun ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Ngajalankeun ${action.toLowerCase()}`,
-      },
+        runningTool: action => `Ngajalankeun ${action.toLowerCase()}`
+      }
     },
     approval: {
       gatewayDisconnected: 'Gateway OpenAmer teu nyambung',
@@ -913,8 +921,9 @@ export const su = defineLocale({
       jumpToApproval: 'Perlu persetujuan',
       reject: 'Tolak',
       alwaysTitle: 'Salawasna ijinkeun paréntah ieu?',
-      alwaysDescription: pattern => `Ieu nambahkeun pola “${pattern}” kana daptar widi permanén anjeun (~/.openamer/config.yaml). OpenAmer moal naros deui pikeun paréntah sapertos kieu — dina sesi ieu atanapi sesi nu bakal datang.`,
-      alwaysAllow: 'Salawasna ijinkeun',
+      alwaysDescription: pattern =>
+        `Ieu nambahkeun pola “${pattern}” kana daptar widi permanén anjeun (~/.openamer/config.yaml). OpenAmer moal naros deui pikeun paréntah sapertos kieu — dina sesi ieu atanapi sesi nu bakal datang.`,
+      alwaysAllow: 'Salawasna ijinkeun'
     },
     clarify: {
       notReady: 'Paménta klarifikasi teu acan siap',
@@ -928,8 +937,8 @@ export const su = defineLocale({
       continueLabel: 'Teruskeun',
       lateAnswer: (question, choice) => `Re: "${question}" — waleran abdi: ${choice}`,
       lateAnswerTip: 'Draf waleran ieu salaku pesen susulan',
-      lateAnswerHint: 'Pamundut ieu teu nungguan deui. Pilih pilihan pikeun ngadraf jadi pesen susulan.',
-    },
+      lateAnswerHint: 'Pamundut ieu teu nungguan deui. Pilih pilihan pikeun ngadraf jadi pesen susulan.'
+    }
   },
   desktop: {
     noClipboardImage: 'Tanpa gambar ditemukan di clipboard.',
@@ -940,7 +949,7 @@ export const su = defineLocale({
       timedOut: 'Waktu habis menunggu gerayap. Adakah `openamer gateway` sedang berjalan?',
       success: platform => `Diserahkeun ka ${platform}. Teruskeun di dieu iraha waé.`,
       systemNote: platform => `↻ Diserahkeun ka ${platform} — teruskeun di dieu iraha waé.`,
-      failed: error => `Handoff gagal: ${error}`,
+      failed: error => `Handoff gagal: ${error}`
     },
     audioReadFailed: 'Teu tiasa maca audio anu dirékam',
     sessionUnavailable: 'Sési henteu sayogi',
@@ -956,7 +965,8 @@ export const su = defineLocale({
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} pikeun sési ieu`,
     yoloTitle: 'YOLO',
     yoloToggleFailed: 'Teu tiasa ngarobih YOLO',
-    profileStatus: current => `Profil: ${current}. Anggo /profile <name> atanapi pamilih "Sési anyar" pikeun ngamimitian obrolan dina profil sanés.`,
+    profileStatus: current =>
+      `Profil: ${current}. Anggo /profile <name> atanapi pamilih "Sési anyar" pikeun ngamimitian obrolan dina profil sanés.`,
     unknownProfile: 'Profil teu dipikanyaho',
     noProfileNamed: (target, available) => `Teu aya profil anu namina "${target}". Anu sayogi: ${available}`,
     newChatsProfile: name => `Obrolan anyar bakal nganggo profil ${name}.`,
@@ -966,8 +976,9 @@ export const su = defineLocale({
     regenerateFailed: 'Gagal ngahasilkeun deui',
     editFailed: 'Gagal ngedit',
     resumeFailed: 'Gagal neruskeun',
-    resumeStrandedTitle: "Teu tiasa muka sési ieu",
-    resumeStrandedBody: 'Sambungan ka sési ieu gagal sareng panyobaan otomatis parantos eureun. Pariksa yén gateway jalan, teras cobian deui.',
+    resumeStrandedTitle: 'Teu tiasa muka sési ieu',
+    resumeStrandedBody:
+      'Sambungan ka sési ieu gagal sareng panyobaan otomatis parantos eureun. Pariksa yén gateway jalan, teras cobian deui.',
     resumeRetry: 'Cobian deui',
     nothingToBranch: 'Henteu aya anu tiasa dicabang',
     branchNeedsChat: 'Mimitian atanapi neruskeun obrolan sateuacan nyabang.',
@@ -998,31 +1009,31 @@ export const su = defineLocale({
     imageWriteFailed: 'Gagal nulis gambar ka disk.',
     imageAttachFailed: 'Ngalampirkeun gambar gagal',
     attachImages: 'Lampirkeun gambar',
-    clipboard: 'Klipboard',
+    clipboard: 'Klipboard'
   },
   errors: {
     genericFailure: 'Sihapkeun gawe.',
     boundaryTitle: 'Sihapkeun robok di interface.',
     boundaryDesc: 'Pantulan tiba-tiba. Chat-keutamu dan pengaturan aman.',
     reloadWindow: 'Kirim ulang jendela.',
-    openLogs: 'Buka log.',
+    openLogs: 'Buka log.'
   },
   ui: {
     search: {
-      clear: 'Hap pencarian.',
+      clear: 'Hap pencarian.'
     },
     pagination: {
       label: 'Pagination',
       previousAria: 'Pergi ke halaman tadi.',
       nextAria: 'Pergi ke halaman berikutnya.',
       previous: 'Sateuacanna',
-      next: 'Salajengna',
+      next: 'Salajengna'
     },
     sidebar: {
       description: 'Menampilkan sidebar mobile.',
       toggle: 'Tumbuk Sidebar.',
-      title: 'Bilah gigir',
-    },
+      title: 'Bilah gigir'
+    }
   },
   common: {
     apply: 'Terapkeun',
@@ -1063,7 +1074,7 @@ export const su = defineLocale({
     update: 'Apdét',
     on: 'Aktif',
     off: 'Nonaktif',
-    tryHint: term => `Coba “${term}”`,
+    tryHint: term => `Coba “${term}”`
   },
   boot: {
     errors: {
@@ -1073,13 +1084,15 @@ export const su = defineLocale({
       backgroundExited: 'Proses latar OpenAmer keluar.',
       backgroundExitedDuringStartup: 'Proses latar OpenAmer keluar saat startup.',
       backendStopped: 'Backend dihentikeun',
-      desktopBootFailed: 'Boot desktop gagal',
+      desktopBootFailed: 'Boot desktop gagal'
     },
     failure: {
       title: 'OpenAmer teu bisa start',
-      description: 'Gateway latar teu muncul. Coba salah sahiji langkah pulih di handap. Teu aya anu ngahapus obrolan atawa setting anjeun.',
+      description:
+        'Gateway latar teu muncul. Coba salah sahiji langkah pulih di handap. Teu aya anu ngahapus obrolan atawa setting anjeun.',
       remoteTitle: 'Perlu masuk gateway remote',
-      remoteDescription: 'Sesi gateway remote anjeun kadaluwarsa. Masuk deui pikeun nyambung deui. Teu aya anu ngahapus obrolan atawa setting anjeun.',
+      remoteDescription:
+        'Sesi gateway remote anjeun kadaluwarsa. Masuk deui pikeun nyambung deui. Teu aya anu ngahapus obrolan atawa setting anjeun.',
       retry: 'Coba deui',
       repairInstall: 'Reparasi install',
       useLocalGateway: 'Gunakan gateway lokal',
@@ -1098,8 +1111,9 @@ export const su = defineLocale({
       signInFailed: 'Masuk gagal',
       signInToRemoteGateway: 'Masuk ke gateway jauh',
       identityProvider: 'penyedia identitas anjeun',
-      remoteSignInHint: signInLabel => `Metu saka sesi browser remote sing wis disimpen, banjur mbukak ${signInLabel}. Gunakake gateway lokal kanggo ganti menyang backend bundled.`,
-      signInWithProvider: provider => `Mlebu nganggo ${provider}`,
+      remoteSignInHint: signInLabel =>
+        `Metu saka sesi browser remote sing wis disimpen, banjur mbukak ${signInLabel}. Gunakake gateway lokal kanggo ganti menyang backend bundled.`,
+      signInWithProvider: provider => `Mlebu nganggo ${provider}`
     },
     ready: 'OpenAmer Desktop siap',
     steps: {
@@ -1107,9 +1121,9 @@ export const su = defineLocale({
       loadingSettings: 'Ngamuat setting OpenAmer',
       loadingSessions: 'Ngamuat sesi kanyar',
       startingDesktopConnection: 'Mimiti koneksi desktop',
-      startingOpenAmerDesktop: 'Mimiti OpenAmer Desktop…',
+      startingOpenAmerDesktop: 'Mimiti OpenAmer Desktop…'
     },
-    desktopBootFailedWithMessage: message => `Boot desktop gagal: ${message}`,
+    desktopBootFailedWithMessage: message => `Boot desktop gagal: ${message}`
   },
   fileMenu: {
     revealFileManager: 'Buka Folder Indung',
@@ -1124,7 +1138,7 @@ export const su = defineLocale({
     pathCopied: 'Path disalin',
     revealFinder: 'Témbongkeun dina Finder',
     revealExplorer: 'Témbongkeun dina File Explorer',
-    deleteTitle: name => `Busak ${name}?`,
+    deleteTitle: name => `Busak ${name}?`
   },
   notifications: {
     errors: {
@@ -1135,7 +1149,7 @@ export const su = defineLocale({
       openaiRejectedApiKey: 'OpenAI nolak kunci API.',
       openaiTtsNeedsKey: 'OpenAI TTS butuh VOICE_TOOLS_OPENAI_KEY atawa OPENAI_API_KEY.',
       elevenLabsNeedsKey: 'ElevenLabs STT butuh ELEVENLABS_API_KEY.',
-      openaiRejectedApiKeyWithStatus: status => `OpenAI nolak kunci API (${status} invalid_api_key).`,
+      openaiRejectedApiKeyWithStatus: status => `OpenAI nolak kunci API (${status} invalid_api_key).`
     },
     voice: {
       configureSpeechToText: 'Konfigurasi ucapan-ke-teks pikeun nggunakake mode swara.',
@@ -1154,7 +1168,7 @@ export const su = defineLocale({
       transcriptionFailed: 'Transkripsi swara gagal',
       transcriptionUnavailable: 'Transkripsi swara teu aya dina pikeun.',
       tryRecordingAgain: 'Coba ngrékam maneh.',
-      unavailable: 'Swara teu aya',
+      unavailable: 'Swara teu aya'
     },
     region: 'Notifikasi',
     hide: 'Nyeun',
@@ -1165,7 +1179,8 @@ export const su = defineLocale({
     copyDetail: 'Salin detail',
     copyDetailFailed: 'Teu bisa nyalin detail notifikasi',
     backendOutOfDateTitle: 'Backend usang',
-    backendOutOfDateMessage: 'Backend OpenAmer anjeun loba nu ieu build desktop, tina ieu bisa teu jalan bener. Diupdate supaya cocog.',
+    backendOutOfDateMessage:
+      'Backend OpenAmer anjeun loba nu ieu build desktop, tina ieu bisa teu jalan bener. Diupdate supaya cocog.',
     installMethodUnsupportedTitle: 'Cara pasang teu didukung',
     updateReadyTitle: 'Update siap',
     seeWhatsNew: 'Lihat anyar naon',
@@ -1180,11 +1195,11 @@ export const su = defineLocale({
       turnErrorTitle: 'Giliran gagal',
       backgroundDoneTitle: 'Tugas latar rampung',
       backgroundFailedTitle: 'Tugas latar gagal',
-      creditsTitle: 'Kredit',
+      creditsTitle: 'Kredit'
     },
     updateOpenAmer: 'Apdét OpenAmer',
     more: count => `${count} deui ${count === 1 ? 'notification' : 'notifications'}`,
-    updateReadyMessage: count => `${count} parobahan anyar${count === 1 ? '' : 's'} sayaga.`,
+    updateReadyMessage: count => `${count} parobahan anyar${count === 1 ? '' : 's'} sayaga.`
   },
   billingBlock: {
     titleOpenamer: 'Kredit OpenAmer habis',
@@ -1192,7 +1207,7 @@ export const su = defineLocale({
     openBilling: 'Buka tagihan',
     addCredits: 'Tambah kredit',
     dismiss: 'Tutup',
-    titleProvider: provider => `Kredit entek — ${provider}`,
+    titleProvider: provider => `Kredit entek — ${provider}`
   },
   titlebar: {
     hideSidebar: 'Nyembunyikeun sidebar',
@@ -1212,7 +1227,7 @@ export const su = defineLocale({
     layoutEditorTitle: 'Editor tata letak — ⌘-klik ngareset tata letak',
     minimize: 'Kecilkeun',
     maximize: 'Gedekeun',
-    closeWindow: 'Tutup',
+    closeWindow: 'Tutup'
   },
   language: {
     label: 'Basa',
@@ -1221,7 +1236,7 @@ export const su = defineLocale({
     saveError: 'Pembaruan basa gagal',
     switchTo: 'Ganti basa',
     searchPlaceholder: 'Keur basa…',
-    noResults: 'Teu temuan basa',
+    noResults: 'Teu temuan basa'
   },
   settings: {
     closeSettings: 'Tutup setelan',
@@ -1246,17 +1261,18 @@ export const su = defineLocale({
       billing: 'Tagihan',
       notifications: 'Bewara',
       plugins: 'Panyambung',
-      mcp: 'MCP',
+      mcp: 'MCP'
     },
     plugins: {
       empty: 'Belum ngagunakeun plugin desktop.',
       kinds: {
         bundled: 'dibungkus',
         disk: 'di disk',
-        runtime: 'waktu jalan',
+        runtime: 'waktu jalan'
       },
       title: 'Panyambung Desktop',
-      blurb: 'Éksténsi UI dimuatkeun kana aplikasi ieu — dibuntel sareng build, atanapi dilebetkeun kana polder desktop-plugins (kaasup anu ditulis ku OpenAmer). Nganonaktifkeun bakal ngaluarkeun panyambung sacara langsung sareng tetep saatos di-restart.',
+      blurb:
+        'Éksténsi UI dimuatkeun kana aplikasi ieu — dibuntel sareng build, atanapi dilebetkeun kana polder desktop-plugins (kaasup anu ditulis ku OpenAmer). Nganonaktifkeun bakal ngaluarkeun panyambung sacara langsung sareng tetep saatos di-restart.',
       openFolder: 'Buka polder panyambung',
       rescan: 'Pindai deui',
       reveal: 'Témbongkeun dina pangatur file',
@@ -1264,39 +1280,40 @@ export const su = defineLocale({
       disable: 'Nonaktifkeun',
       count: n => `${n} geus dipasang`,
       failed: 'gagal',
-      manage: 'Kelola plugin agén',
+      manage: 'Kelola plugin agén'
     },
     notifications: {
       title: 'Notifikasi',
-      intro: 'Notifikasi desktop asli, terpisah tina toast in-app. Ieu perangkat-lokal — sabaraha komputer nyimpen setting na deui.',
+      intro:
+        'Notifikasi desktop asli, terpisah tina toast in-app. Ieu perangkat-lokal — sabaraha komputer nyimpen setting na deui.',
       enableAll: 'Nganaktikeun notifikasi',
       enableAllDesc: 'Saklar induk. Matikeun pikeun nyenyepkeun notifikasi sabaraha di handap.',
       focusedHint: 'Alert panungtukan deui nyala nalika OpenAmer di latar.',
       kinds: {
         approval: {
           label: 'Dibutuhkeun persetujuan',
-          description: 'Perintah nunggu anjeun pikeun setuju atawa nolak.',
+          description: 'Perintah nunggu anjeun pikeun setuju atawa nolak.'
         },
         input: {
           label: 'Dibutuhkeun input',
-          description: 'OpenAmer nanya atawa butuh password/rahasia.',
+          description: 'OpenAmer nanya atawa butuh password/rahasia.'
         },
         turnDone: {
           label: 'Respons siap',
-          description: 'Giliran rampung nalika OpenAmer di latar.',
+          description: 'Giliran rampung nalika OpenAmer di latar.'
         },
         turnError: {
           label: 'Giliran gagal',
-          description: 'Giliran rampung ku kasalahan.',
+          description: 'Giliran rampung ku kasalahan.'
         },
         backgroundDone: {
           label: 'Tugas latar rampung',
-          description: 'Perintah terminal latar rampung.',
+          description: 'Perintah terminal latar rampung.'
         },
         credits: {
           label: 'Alert kredit',
-          description: 'Akses kredit diendhegake utawa dipulihake.',
-        },
+          description: 'Akses kredit diendhegake utawa dipulihake.'
+        }
       },
       test: 'Kirim notifikasi tes',
       testTitle: 'OpenAmer',
@@ -1305,7 +1322,7 @@ export const su = defineLocale({
       testUnsupported: 'Sistem iki ora ndhukung notifikasi asli.',
       completionSoundTitle: 'Swara Rampung',
       completionSoundDesc: 'Muni nalika giliran agen rampung. Pilih preset lan pratinjau ing kene.',
-      completionSoundPreview: 'Sawangan',
+      completionSoundPreview: 'Sawangan'
     },
     searchPlaceholder: {
       keys: 'Mangga API keys...',
@@ -1313,25 +1330,26 @@ export const su = defineLocale({
       sessions: 'Mangga sesi arsip...',
       about: 'Babagan OpenAmer Desktop',
       config: 'Goleki setelan...',
-      gateway: 'Koneksi gateway...',
+      gateway: 'Koneksi gateway...'
     },
     modeOptions: {
       light: {
         label: 'Terang',
-        description: 'Permukaan desktop terang',
+        description: 'Permukaan desktop terang'
       },
       dark: {
         label: 'Gelap',
-        description: 'Ruang kerja anti silau',
+        description: 'Ruang kerja anti silau'
       },
       system: {
         label: 'Sistim',
-        description: 'Ikut tampilan OS',
-      },
+        description: 'Ikut tampilan OS'
+      }
     },
     appearance: {
       title: 'Tampilan',
-      intro: 'Ieu preferensi tampilan desktop deui. Mode ngontrol kecerahan; tema ngontrol palet aksen jeung gaya permukaan obrolan.',
+      intro:
+        'Ieu preferensi tampilan desktop deui. Mode ngontrol kecerahan; tema ngontrol palet aksen jeung gaya permukaan obrolan.',
       colorMode: 'Mode Warna',
       colorModeDesc: 'Pilih mode tetep atawa biar OpenAmer ngikuti setting sistim anjeun.',
       toolViewTitle: 'Tampilan Panggilan Alat',
@@ -1342,7 +1360,8 @@ export const su = defineLocale({
       backdropTitle: 'Latar Obrolan',
       backdropDesc: 'Gambar patung kabur di likur obrolan.',
       embedsTitle: 'Sisipan Embeds',
-      embedsDesc: 'Pratinjau kaya muat tina situs pihak katilu (YouTube, X, …). Tanya nudokeun placeholder sagantosna diizinkan; Selalu muat otomatis; Mati tetep link biasana.',
+      embedsDesc:
+        'Pratinjau kaya muat tina situs pihak katilu (YouTube, X, …). Tanya nudokeun placeholder sagantosna diizinkan; Selalu muat otomatis; Mati tetep link biasana.',
       embedsAsk: 'Tanya',
       embedsAlways: 'Selalu',
       embedsOff: 'Mati',
@@ -1353,7 +1372,8 @@ export const su = defineLocale({
       themeTitle: 'Tema',
       themeDesc: 'Palet desktop deui. Mode dipilih diterapkeun di luhur.',
       installTitle: 'Pasang tina VS Code',
-      installDesc: 'Sisipkeun id ekstensi Marketplace (contohna dracula-theme.theme-dracula) pikeun ngubah tema warna na dadi palet desktop.',
+      installDesc:
+        'Sisipkeun id ekstensi Marketplace (contohna dracula-theme.theme-dracula) pikeun ngubah tema warna na dadi palet desktop.',
       installButton: 'Pasang',
       installing: 'Mangpasang…',
       installError: 'Teu bisa ngapasang tema ieu.',
@@ -1361,8 +1381,10 @@ export const su = defineLocale({
       importedBadge: 'Diimpor',
       pet: {
         title: 'Peliharaan',
-        intro: 'Adopsi maskot petdex animasi anu melayang di luhur app jeung mereaksikeun OpenAmer — larian saatos tool dieksekusi, nurayakeun ka sukses, sedih ka error.',
-        restartHint: 'Pet butuh restart cepat — app anu jalan dimimitian sadurunge fitur ieu ditambahkeun. Tutup jeung buka deui OpenAmer, banjur balik kemari.',
+        intro:
+          'Adopsi maskot petdex animasi anu melayang di luhur app jeung mereaksikeun OpenAmer — larian saatos tool dieksekusi, nurayakeun ka sukses, sedih ka error.',
+        restartHint:
+          'Pet butuh restart cepat — app anu jalan dimimitian sadurunge fitur ieu ditambahkeun. Tutup jeung buka deui OpenAmer, banjur balik kemari.',
         on: 'Nyalain',
         off: 'Matiin',
         scaleTitle: 'Ukuran',
@@ -1394,13 +1416,14 @@ export const su = defineLocale({
         adoptFailed: slug => `Ora bisa ngadopsi ${slug}`,
         uninstallFailed: slug => `Ora bisa uninstal ${slug}`,
         renameFailed: slug => `Ora bisa jenengake maneh ${slug}`,
-        exportFailed: slug => `Ora bisa ekspor ${slug}`,
+        exportFailed: slug => `Ora bisa ekspor ${slug}`
       },
-      uiScaleDesc: (percent: number) => `Ngatur ukuran teks lan kontrol ing kabeh aplikasi. Cmd/Ctrl karo +, - lan 0 uga bisa. Saiki: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `Ngatur ukuran teks lan kontrol ing kabeh aplikasi. Cmd/Ctrl karo +, - lan 0 uga bisa. Saiki: ${percent}%.`,
       embedsReset: (count: number) => `Setel ulang ${count} diidinan ${count === 1 ? 'service' : 'services'}`,
       themeProfileNote: profile => `Disimpen kanggo profil ${profile} — saben profil nduweni tema dhewe.`,
       installPlaceholder: 'pamedal.éksténsi',
-      installed: name => `Wis masang “${name}”.`,
+      installed: name => `Wis masang “${name}”.`
     },
     about: {
       versionUnavailable: 'Versi teu kasedya',
@@ -1417,7 +1440,8 @@ export const su = defineLocale({
       tapCheck: 'Tepuk "Tiksa ayeuna" pikeun nyeusik pembaruan.',
       justNowSuffix: '· ayeuna',
       automaticUpdates: 'Pembaruan otomatis',
-      automaticUpdatesDesc: 'OpenAmer mangtiksa pembaruan otomatis di latar jeung ngaberi tahu anjeun lamun aya anu siap.',
+      automaticUpdatesDesc:
+        'OpenAmer mangtiksa pembaruan otomatis di latar jeung ngaberi tahu anjeun lamun aya anu siap.',
       never: 'Teu kala',
       justNow: 'Ayeuna',
       heading: 'OpenAmer Méja Gawé',
@@ -1427,7 +1451,7 @@ export const su = defineLocale({
       branchCommit: (branch, commit) => `Cabang ${branch} · Komit ${commit}`,
       minAgo: count => `${count} menit ka tukang`,
       hoursAgo: count => `${count} jam ka tukang`,
-      daysAgo: count => `${count} poé katukang`,
+      daysAgo: count => `${count} poé katukang`
     },
     credentials: {
       saving: 'Nyeun',
@@ -1437,7 +1461,7 @@ export const su = defineLocale({
       couldNotSave: 'Teu bisa nyimpen kredensial.',
       remove: 'Hapus',
       getKey: 'Dapatkeun key',
-      pasteLabelKey: label => `Tempel kunci ${label}`,
+      pasteLabelKey: label => `Tempel kunci ${label}`
     },
     envActions: {
       credentialActions: 'Aksi kredensial',
@@ -1448,19 +1472,21 @@ export const su = defineLocale({
       replace: 'Ganti',
       set: 'Setel',
       clear: 'Hapus',
-      actionsFor: label => `Tindakan kanggo ${label}`,
+      actionsFor: label => `Tindakan kanggo ${label}`
     },
     gateway: {
       loading: 'Muatan setelan gateway...',
       unavailableTitle: 'Setelan gateway teu tersedia',
       unavailableDesc: 'Jembatan IPC desktop teu nampikeun setelan gateway.',
       title: 'Koneksi Gateway',
-      intro: 'OpenAmer Desktop ngawengku gateway lokal deui ku standar. Gunakeun gateway remote lamun anjeun badé aplikasi ieu ngontrol backend OpenAmer anu sudah jalan di mesin lianna atawa di likur proxy anu dipercaya. Pili profil di handap supadosna mibanda remote host deui.',
+      intro:
+        'OpenAmer Desktop ngawengku gateway lokal deui ku standar. Gunakeun gateway remote lamun anjeun badé aplikasi ieu ngontrol backend OpenAmer anu sudah jalan di mesin lianna atawa di likur proxy anu dipercaya. Pili profil di handap supadosna mibanda remote host deui.',
       appliesTo: 'Berlaku pikeun',
       allProfiles: 'Sakabeh profil',
       defaultConnection: 'Koneksi standar pikeun sabaraha profil anu teu mibanda override deui.',
       envOverrideTitle: 'Variabel lingkungan ngontrol sesi desktop ieu.',
-      envOverrideDesc: 'Hapus OPENAMER_DESKTOP_REMOTE_URL jeung OPENAMER_DESKTOP_REMOTE_TOKEN pikeun nggunakeun setelan anu disimpen di handap.',
+      envOverrideDesc:
+        'Hapus OPENAMER_DESKTOP_REMOTE_URL jeung OPENAMER_DESKTOP_REMOTE_TOKEN pikeun nggunakeun setelan anu disimpen di handap.',
       modeTitle: 'Mode koneksi',
       localTitle: 'Gateway lokal',
       localDesc: 'Mimiti backend Openamer pribadi di localhost. Ieu default jeung jalan offline.',
@@ -1468,7 +1494,8 @@ export const su = defineLocale({
       inheritDesc: 'Buang override profil ieu jeung gunakan koneksi default.',
       remoteTitle: 'Gateway remote',
       remoteDesc: 'Hubungkeun shell desktop ieu ka backend Openamer remote.',
-      remoteAuthHint: 'Gateway hosted ngagunakeun OAuth atawa username jeung password; self-hosted bisa ngagunakeun session token.',
+      remoteAuthHint:
+        'Gateway hosted ngagunakeun OAuth atawa username jeung password; self-hosted bisa ngagunakeun session token.',
       cloudDesc: 'Masuk sakedung ke OpenAmer Cloud jeung pilih agent di akun anjeun — teu perlu URL.',
       cloudSignIn: 'Masuk ke OpenAmer Cloud',
       cloudSignedIn: 'Sudah masuk ke OpenAmer Cloud',
@@ -1482,7 +1509,7 @@ export const su = defineLocale({
       cloudNoAgents: {
         before: 'Teu kaheulan ajen di akun ieu. Gawé sabaraha di',
         after: ', banar muarif.',
-        linkText: 'portal OpenAmer',
+        linkText: 'portal OpenAmer'
       },
       cloudRefresh: 'Muarif',
       cloudConnect: 'Nyangkeun',
@@ -1505,7 +1532,8 @@ export const su = defineLocale({
       authTitle: 'Autentikasi',
       authSignedInPassword: 'Ieu gateway nggunakeun username jeung password. Anjeun aya di luhur; sesi anyar otomatis.',
       authSignedInOauth: 'Ieu gateway nggunakeun OAuth. Anjeun aya di luhur; sesi anyar otomatis.',
-      authNeedsPassword: 'Ieu gateway nggunakeun username jeung password. Masuk kanggo ngotorisasi aplikasi desktop ieu.',
+      authNeedsPassword:
+        'Ieu gateway nggunakeun username jeung password. Masuk kanggo ngotorisasi aplikasi desktop ieu.',
       tokenTitle: 'Token sesi',
       tokenDesc: 'Token sesi dashboard kanggo akses REST jeung WebSocket. Kosongkeun kanggo nyimpen token disimpen.',
       savedToken: 'disimpen',
@@ -1536,7 +1564,8 @@ export const su = defineLocale({
       applyFailed: 'Teu bisa nganjangkeun sétélan gateway',
       saveFailed: 'Teu bisa nyimpen sétélan gateway',
       sshTitle: 'Nyambung lewat SSH',
-      sshDesc: 'OpenAmer dilancarkan di remote lewat SSH jeung ditunnel kana ieu app — teu kudu nganjangkeun nawaasana. Mibanda akses SSH key-based anu lumangsung ka host.',
+      sshDesc:
+        'OpenAmer dilancarkan di remote lewat SSH jeung ditunnel kana ieu app — teu kudu nganjangkeun nawaasana. Mibanda akses SSH key-based anu lumangsung ka host.',
       sshTrustHint: 'Host key pisan anu ditampikeun dipercaya jeung dipin; robah séjén gagal ditutup.',
       sshHostDesc: 'user@host, atawa alias Host tina ~/.ssh/config.',
       sshHostPick: 'Pilih host…',
@@ -1556,28 +1585,34 @@ export const su = defineLocale({
       sshButtonsHint: 'Simpan berlaku di peluncuran salajengna. Koneksi nyambungkeun saiki.',
       sshIncompleteHost: 'Masukkeun host SSH sadurunge nyambung.',
       sshErrUnreachable: 'Teu bisa nyampeun host ieu lewat SSH. Cek host, port, jeung jaringan anjeun.',
-      sshErrAuth: 'Otentikasi SSH gagal. Muat kunci anjeun ke ssh-agent (ssh-add) atawa tetepkeun IdentityFile di ~/.ssh/config — OpenAmer njalankan ssh non-interaktif.',
-      sshErrHostKey: 'Kunci host TELAH BERUBAH salaku anjeun kasep nyambung. Pastikeun ieu diharapkeun, terus jalakkeun ssh-keygen -R <host> jeung nyambung deui.',
+      sshErrAuth:
+        'Otentikasi SSH gagal. Muat kunci anjeun ke ssh-agent (ssh-add) atawa tetepkeun IdentityFile di ~/.ssh/config — OpenAmer njalankan ssh non-interaktif.',
+      sshErrHostKey:
+        'Kunci host TELAH BERUBAH salaku anjeun kasep nyambung. Pastikeun ieu diharapkeun, terus jalakkeun ssh-keygen -R <host> jeung nyambung deui.',
       envOverride: 'override env',
-      profileConnection: profile => `Koneksi mung digunakake nalika “${profile}” dadi profil aktif. Pilih Gunakake gateway default kanggo mbusak override-ne.`,
+      profileConnection: profile =>
+        `Koneksi mung digunakake nalika “${profile}” dadi profil aktif. Pilih Gunakake gateway default kanggo mbusak override-ne.`,
       cloudTitle: 'Awan OpenAmer',
       cloudSignInTitle: 'Awan OpenAmer',
       cloudOrgRole: role => `Peran: ${role}`,
       cloudConnectedTo: name => `Koneksi menyang ${name}.`,
       cloudStatusLabel: status => `Kaayaan: ${status}`,
       signInWith: provider => `Mlebu nganggo ${provider}`,
-      authNeedsOauth: provider => `Gateway iki nggunakake OAuth. Mlebu nganggo ${provider} kanggo menehi wewenang aplikasi desktop iki.`,
+      authNeedsOauth: provider =>
+        `Gateway iki nggunakake OAuth. Mlebu nganggo ${provider} kanggo menehi wewenang aplikasi desktop iki.`,
       existingToken: value => `Token sing ana ${value}`,
       connectedTo: (baseUrl, version) => `Koneksi menyang ${baseUrl}${version ? ` · OpenAmer ${version}` : ''}`,
       sshHostTitle: 'Inang',
       sshHostPickTitle: 'Inang',
       sshPortTitle: 'Palabuhan',
       sshReachable: (host, platform) => `Bisa dijangkau: ${host} (${platform}) — OpenAmer ditemokake`,
-      sshErrNotInstalled: 'OpenAmer ora dipasang ing host remote. Pasang ing kono (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) utawa setel path OpenAmer.',
-      sshErrPlatform: 'Platform remote ora didhukung. Mode SSH OpenAmer Desktop ndhukung host remote Linux, macOS, lan Windows.',
+      sshErrNotInstalled:
+        'OpenAmer ora dipasang ing host remote. Pasang ing kono (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) utawa setel path OpenAmer.',
+      sshErrPlatform:
+        'Platform remote ora didhukung. Mode SSH OpenAmer Desktop ndhukung host remote Linux, macOS, lan Windows.',
       sshErrTimeout: 'Koneksi SSH timeout. Host mbokmenawa ora bisa dijangkau utawa lagi turu.',
       sshErrUpdateRequired: 'Apdet OpenAmer dina inang jauh saméméh nyambung ku SSH Desktop.',
-      sshErrUnknown: 'Sambungan SSH gagal.',
+      sshErrUnknown: 'Sambungan SSH gagal.'
     },
     config: {
       none: 'Teu aya',
@@ -1593,7 +1628,7 @@ export const su = defineLocale({
       imported: 'Konfigurasi diimpor',
       invalidJson: 'JSON konfigurasi teu sah',
       keepAwakeTitle: 'Tetepkeun komputer henteu sare',
-      keepAwakeDesc: 'Cegah mesin sare panjang/malam supaya proses tetep jalan. Layar bisa redup.',
+      keepAwakeDesc: 'Cegah mesin sare panjang/malam supaya proses tetep jalan. Layar bisa redup.'
     },
     mcp: {
       catalogEmpty: 'Teu aya entri katalog anu tersedia.',
@@ -1655,10 +1690,11 @@ export const su = defineLocale({
       catalogInstallStarted: name => `Masang ${name}... lumaku pikeun sési anyar sanggeus réngsé.`,
       catalogInstallFailed: name => `Gagal masang ${name}`,
       catalogEnvPrompt: name => `${name} merlukeun kredénsial`,
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} diaktipkeun`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} diaktipkeun`,
       authenticatedMessage: (server, count) => `${server}: ${count} pakakas`,
       enableTool: tool => `Aktipkeun ${tool}`,
-      disableTool: tool => `Pareuman ${tool}`,
+      disableTool: tool => `Pareuman ${tool}`
     },
     model: {
       loading: 'Muatan konfigurasi model...',
@@ -1667,36 +1703,36 @@ export const su = defineLocale({
       tasks: {
         compression: {
           label: 'Kompresi',
-          hint: 'Kompaksi konteks',
+          hint: 'Kompaksi konteks'
         },
         skills_hub: {
           label: 'Pusat keterampilan',
-          hint: 'Pencarian keterampilan',
+          hint: 'Pencarian keterampilan'
         },
         approval: {
           label: 'Persetujuan',
-          hint: 'Otomatis setuju cerdas',
+          hint: 'Otomatis setuju cerdas'
         },
         mcp: {
           hint: 'Routing alat MCP',
-          label: 'MCP',
+          label: 'MCP'
         },
         title_generation: {
           label: 'Generate judul',
-          hint: 'Judul sesi',
+          hint: 'Judul sesi'
         },
         curator: {
           label: 'Kurator',
-          hint: 'Tinjauan penggunaan keterampilan',
+          hint: 'Tinjauan penggunaan keterampilan'
         },
         vision: {
           hint: 'Analisis gambar',
-          label: 'Paningal',
+          label: 'Paningal'
         },
         web_extract: {
           label: 'Ekstrak web',
-          hint: 'Ringkasan halaman',
-        },
+          hint: 'Ringkasan halaman'
+        }
       },
       applying: 'Ngalakkeun...',
       defaultsLabel: 'Default',
@@ -1713,7 +1749,7 @@ export const su = defineLocale({
       fallbackAdd: 'Tambah cadangan',
       fallbackEmpty: 'Teu aya model cadangan — default dipake kecuali gagal.',
       notInCatalog: 'Teu aya di daftar model provider — bisa fallback ka cadangan.',
-      model: 'Modél',
+      model: 'Modél'
     },
     providers: {
       disconnectInTerminal: 'Putuskeun (ngajalankeun perintah paninggalan di terminal)',
@@ -1723,12 +1759,13 @@ export const su = defineLocale({
       noKeysMatch: 'Teu aya provider anu cocog jeung kasarian anjeun.',
       localEndpoint: {
         title: 'Lokal / endpoint kustom',
-        description: 'Arahkeun OpenAmer kana endpoint OpenAI-kompatibel saha (Zyphra, vLLM, llama.cpp, Ollama, dll).',
+        description: 'Arahkeun OpenAmer kana endpoint OpenAI-kompatibel saha (Zyphra, vLLM, llama.cpp, Ollama, dll).'
       },
       loading: 'Ngamuat provider...',
       connectAccount: 'Sambung akun',
       haveApiKey: 'Mili API key as anu lianna?',
-      intro: 'Masuk langganan — teu perlu API key. OpenAmer jalankeun masuk browser pikeun anjeun, di dieu dina aplikasi.',
+      intro:
+        'Masuk langganan — teu perlu API key. OpenAmer jalankeun masuk browser pikeun anjeun, di dieu dina aplikasi.',
       connected: 'Tersambung',
       collapse: 'Lipat',
       connectAnother: 'Sambung penyedia lianna',
@@ -1737,27 +1774,31 @@ export const su = defineLocale({
       removeConfirm: provider => `Hapus ${provider}?`,
       removeExternalGeneric: provider => `${provider} dikokolakeun ku CLI sorangan — hapus di dinya.`,
       removeKeyManaged: provider => `${provider} dikonfigurasi tina konci API. Hapus tina Konci API.`,
-      removeTerminalConfirm: (provider, command) => `Pegatkeun sambungan ${provider}? Ieu ngajalankeun "${command}" dina términal pikeun mupus kredénsial.`,
+      removeTerminalConfirm: (provider, command) =>
+        `Pegatkeun sambungan ${provider}? Ieu ngajalankeun "${command}" dina términal pikeun mupus kredénsial.`,
       removeTerminalRunning: provider => `Ngajalankeun pegat sambungan ${provider} dina términal…`,
       removedMessage: provider => `${provider} geus dihapus.`,
-      failedRemove: provider => `Teu bisa ngahapus ${provider}`,
+      failedRemove: provider => `Teu bisa ngahapus ${provider}`
     },
     sessions: {
       loading: 'Ngamuat sesi arsip…',
       archivedTitle: 'Sesi arsip',
-      archivedIntro: 'Obrolan arsip disembunyikeun tina sidebar tapi tetep nyimpen pesan na. Ctrl/⌘-klik obrolan di sidebar pikeun ngarsipkeun.',
+      archivedIntro:
+        'Obrolan arsip disembunyikeun tina sidebar tapi tetep nyimpen pesan na. Ctrl/⌘-klik obrolan di sidebar pikeun ngarsipkeun.',
       emptyArchivedTitle: 'Teu aya anu diarsipkeun',
       emptyArchivedDesc: 'Arsipkeun obrolan pikeun nyembunyikeun di dieu.',
       unarchive: 'Batal arsip',
       deletePermanently: 'Hapus permanen',
       restored: 'Dipulihkeun',
       autoArchiveTitle: 'Otomatis ngarsipkeun obrolan usang',
-      autoArchiveDesc: 'Otomatis ngarsipkeun obrolan anu teu disentuh anjeun salila. Obrolan pin teu pernah diarsipkeun, lan teu aya anu dihapus — obrolan arsip pindah ke dieu.',
+      autoArchiveDesc:
+        'Otomatis ngarsipkeun obrolan anu teu disentuh anjeun salila. Obrolan pin teu pernah diarsipkeun, lan teu aya anu dihapus — obrolan arsip pindah ke dieu.',
       autoArchiveDaysLabel: 'Arsip sawengi',
       autoArchiveDaysUnit: 'poé teu aktif',
       autoArchiveFailed: 'Teu bisa ngarobahan auto-arsip',
       defaultDirTitle: 'Direktori proyek default',
-      defaultDirDesc: 'Sesi anyar dimimitian dina folder ieu kecuali anjeun milih lianna. Biarkan teu diset keur ngagunakeun direktori home anjeun.',
+      defaultDirDesc:
+        'Sesi anyar dimimitian dina folder ieu kecuali anjeun milih lianna. Biarkan teu diset keur ngagunakeun direktori home anjeun.',
       defaultDirUpdated: 'Direktori proyek default dirobah — mimiti obrolan anyar (Ctrl/⌘+N) supaya ngrasa',
       change: 'Robah',
       choose: 'Milih',
@@ -1770,7 +1811,7 @@ export const su = defineLocale({
       clearDirFailed: 'Teu bisa ngabersihkeun direktori default',
       messages: count => `${count} ${count === 1 ? 'message' : 'messages'}`,
       deleteConfirm: title => `Hapus "${title}" salamina? Ieu teu bisa dibolaykeun.`,
-      defaultsTo: label => `Sacara baku nganggo ${label}.`,
+      defaultsTo: label => `Sacara baku nganggo ${label}.`
     },
     toolsets: {
       loadingConfig: 'Muat konfigurasi',
@@ -1799,8 +1840,9 @@ export const su = defineLocale({
         inUse: 'Sedang dipake',
         selectedTitle: 'Backend dipilih',
         needsSetupHint: 'Anjeun bisa pilih backend ieu ayeuna — perintah bakal gagal sampe setup rampung.',
-        selectedMessage: backend => `Paréntah konsol ayeuna dijalankeun ngaliwatan ${backend}. Lumaku pikeun sési anyar.`,
-        failedSelect: backend => `Gagal milih ${backend}`,
+        selectedMessage: backend =>
+          `Paréntah konsol ayeuna dijalankeun ngaliwatan ${backend}. Lumaku pikeun sési anyar.`,
+        failedSelect: backend => `Gagal milih ${backend}`
       },
       savedMessage: key => `${key} diropéa.`,
       removedMessage: key => `${key} dipupus.`,
@@ -1818,13 +1860,15 @@ export const su = defineLocale({
       needsSetup: 'Kudu disetel',
       openamerIncluded: 'Kaasup dina langganan OpenAmer — asup ka Portal OpenAmer pikeun ngaktipkeun.',
       openamerAuthNeededTitle: 'Asup ka Portal OpenAmer',
-      openamerAuthNeededMessage: provider => `${provider} geus disimpen tapi moal aktip saacan anjeun asup ka Portal OpenAmer.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} geus disimpen tapi moal aktip saacan anjeun asup ka Portal OpenAmer.`,
       openamerAuthSignIn: 'Asup',
       openamerAuthDoneTitle: 'Portal OpenAmer nyambung',
       openamerAuthDoneMessage: 'Layanan tukang langganan anjeun ayeuna aktip.',
       openamerAuthFailed: 'Asup ka Portal OpenAmer teu réngsé',
       noApiKeyRequired: 'Teu merlukeun konci API.',
-      postSetupHint: step => `Backend ieu perlu dipasang sakali (${step}). Dijalankeun dina komputer ieu — bisa butuh sababaraha menit.`,
+      postSetupHint: step =>
+        `Backend ieu perlu dipasang sakali (${step}). Dijalankeun dina komputer ieu — bisa butuh sababaraha menit.`,
       postSetupInstalledHint: 'Geus dipasang. Jalankeun deui pangaturan ngan lamun aya nu ruksak.',
       postSetupRun: 'Jalankeun pangaturan',
       postSetupRerun: 'Jalankeun deui pangaturan',
@@ -1843,7 +1887,7 @@ export const su = defineLocale({
       modelSectionTitle: 'Modél',
       modelCount: count => `${count} modél${count === 1 ? '' : 's'}`,
       modelSelectedMessage: model => `${model} lumaku pikeun sési anyar.`,
-      failedSelectModel: model => `Gagal milih ${model}`,
+      failedSelectModel: model => `Gagal milih ${model}`
     },
     sections: {
       model: 'Modél',
@@ -1853,15 +1897,15 @@ export const su = defineLocale({
       safety: 'Keamanan',
       memory: 'Memori & Konteks',
       voice: 'Swara',
-      advanced: 'Lanjutan',
+      advanced: 'Lanjutan'
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
     keys: {
       loading: 'Ngamuat konci API jeung kredénsial...',
       failedLoad: 'Gagal ngamuat konci API',
-      empty: 'Can aya nu dikonfigurasi dina kategori ieu.',
-    },
+      empty: 'Can aya nu dikonfigurasi dina kategori ieu.'
+    }
   },
   starmap: {
     title: 'Grafik Memori',
@@ -1877,7 +1921,8 @@ export const su = defineLocale({
     emptyTitle: 'Belum aya nu dipelajari',
     emptyDesc: 'Saperti OpenAmer ngabangun kaseut jeung memori pikeun karya anjeun, aya di dieu.',
     share: 'Bagiakeun peta',
-    shareHint: 'Salin kode pikeun bagiakeun peta ieu, atawa tempel kode pikeun muat. Hanya kalebaran, teu memori atawa teks kaseut anjeun.',
+    shareHint:
+      'Salin kode pikeun bagiakeun peta ieu, atawa tempel kode pikeun muat. Hanya kalebaran, teu memori atawa teks kaseut anjeun.',
     shareTitle: 'Impor / ekspor peta',
     sharePlaceholder: 'Tempel kode peta…',
     copy: 'Salin kode peta',
@@ -1888,7 +1933,7 @@ export const su = defineLocale({
     importedBadge: 'peta diimpor',
     resetToMine: 'Muntul ka peta abdi',
     subtitle: (nodes, clusters) => `${nodes} kaparigelan dina ${clusters} kategori`,
-    importSuccess: nodes => `Peta dimuat kalayan ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`,
+    importSuccess: nodes => `Peta dimuat kalayan ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`
   },
   agents: {
     close: 'Tutup ajan',
@@ -1918,7 +1963,7 @@ export const su = defineLocale({
     ageDays: days => `${days} poé ka tukang`,
     durationSeconds: seconds => `${seconds} detik`,
     durationMinutes: (minutes, seconds) => `${minutes} menit ${seconds} detik`,
-    tokens: value => `${value} token`,
+    tokens: value => `${value} token`
   },
   commandCenter: {
     close: 'Tutup pusat perintah',
@@ -1947,7 +1992,7 @@ export const su = defineLocale({
       generatedTag: 'Dihasilkan',
       adoptFailed: 'Teu bisa ngadopsi hewan peliharaan ieu.',
       toggleFailed: 'Teu bisa ngaliwakeun hewan peliharaan.',
-      noneAvailable: 'Teu aya hewan peliharaan nu tersedia — pilih sabaraha di handap pikeun dipasang.',
+      noneAvailable: 'Teu aya hewan peliharaan nu tersedia — pilih sabaraha di handap pikeun dipasang.'
     },
     generatePet: {
       title: 'Buat Héwan Peliharaan',
@@ -1971,26 +2016,27 @@ export const su = defineLocale({
       remixConfirmTitle: 'Remix tampilan ieu?',
       hatchRow: (_state, done, total) => `Ngadamel rangka ${done} tina ${total}…`,
       remix: 'Nyieun variasi',
-      remixConfirmBody: 'Ieu ngahasilkeun draf anyar ngagunakeun ieu salaku titik awal. Bisa meryogikeun sababaraha menit.',
+      remixConfirmBody:
+        'Ieu ngahasilkeun draf anyar ngagunakeun ieu salaku titik awal. Bisa meryogikeun sababaraha menit.',
       genericError: 'Generasi gagal — cobaan deui atanapi pilih saran.',
       referenceImageTooLarge: 'Gambar referensi teuing badag. Gunakeun anu handapeun 16 MB.',
       referenceImageInvalid: 'Teu tiasa maca gambar referensi éta. Cobaan PNG, JPG, WebP, atanapi GIF.',
       adopt: 'Adopsi',
-      startOver: 'Mimitian deui',
+      startOver: 'Mimitian deui'
     },
     sectionEntries: {
       usage: {
         title: 'Panel Pamakaéan',
-        detail: 'Token, biaya, jeung aktivitas skill',
+        detail: 'Token, biaya, jeung aktivitas skill'
       },
       sessions: {
         title: 'Panel sesi',
-        detail: 'Pilarian, pin, sareng ngatur sesi',
+        detail: 'Pilarian, pin, sareng ngatur sesi'
       },
       system: {
         title: 'Panel sistem',
-        detail: 'Status gerbang, log, restart/énggal',
-      },
+        detail: 'Status gerbang, log, restart/énggal'
+      }
     },
     providerNavigate: 'Navigasi',
     providerSessions: 'Sesi',
@@ -2020,7 +2066,7 @@ export const su = defineLocale({
       install: 'Pasang',
       installing: 'Nuju masang...',
       installed: 'Dipasang',
-      installs: count => `${count} pamasangan`,
+      installs: count => `${count} pamasangan`
     },
     settingsFields: 'Field setélan',
     mcpServers: 'Server MCP',
@@ -2029,35 +2075,35 @@ export const su = defineLocale({
       maintenance: 'Pangropéa',
       sessions: 'Sési',
       system: 'Sistem',
-      usage: 'Pamakéan',
+      usage: 'Pamakéan'
     },
     sectionDescriptions: {
       maintenance: 'Diagnostik, cadangan, kurator, sareng data memori',
       sessions: 'Pilari sareng kelola sési',
       system: 'Status, log, jeung aksi sistem',
-      usage: 'Aktivitas token, biaya, jeung kaahlian dumasar waktu',
+      usage: 'Aktivitas token, biaya, jeung kaahlian dumasar waktu'
     },
     nav: {
       newChat: {
         title: 'Sési anyar',
-        detail: 'Mimitian sési anyar',
+        detail: 'Mimitian sési anyar'
       },
       settings: {
         title: 'Setélan',
-        detail: 'Atur OpenAmer desktop',
+        detail: 'Atur OpenAmer desktop'
       },
       skills: {
         title: 'Kamampuan',
-        detail: 'Kaahlian, alat, jeung server MCP',
+        detail: 'Kaahlian, alat, jeung server MCP'
       },
       messaging: {
         title: 'Olahpesen',
-        detail: 'Setél Telegram, Slack, Discord, sareng deui',
+        detail: 'Setél Telegram, Slack, Discord, sareng deui'
       },
       artifacts: {
         title: 'Artefak',
-        detail: 'Jelajah hasil anu dihasilkeun',
-      },
+        detail: 'Jelajah hasil anu dihasilkeun'
+      }
     },
     openamerActiveSessions: (version, count) => `OpenAmer ${version} · Sesi aktif ${count}`,
     updateOpenAmer: 'Ngapdet OpenAmer',
@@ -2128,8 +2174,8 @@ export const su = defineLocale({
       actionStarted: name => `${name} dimimitian — nyusul log...`,
       actionFailed: name => `${name} gagal dimimitian`,
       running: 'Sedang dijalankeun...',
-      viewLog: 'Log tindakan',
-    },
+      viewLog: 'Log tindakan'
+    }
   },
   shell: {
     gatewayMenu: {
@@ -2145,7 +2191,7 @@ export const su = defineLocale({
       inferenceNotReady: 'Inference teu siap',
       checkingInference: 'Marios inference',
       disconnected: 'Teu sambung',
-      connection: label => `Sambungan: ${label}`,
+      connection: label => `Sambungan: ${label}`
     },
     approvalMode: {
       title: 'Mode persetujuan',
@@ -2155,7 +2201,7 @@ export const su = defineLocale({
       off: 'Mati',
       offDescription: 'Jalankeun tanpa prompt persetujuan',
       ariaLabel: mode => `Mode persetujuan: ${mode}`,
-      manual: 'Manual',
+      manual: 'Manual'
     },
     statusbar: {
       unknown: 'henteu dikenal',
@@ -2193,18 +2239,19 @@ export const su = defineLocale({
           subagent_definitions: 'Definisi subagen',
           system_prompt: 'Prompt sistem',
           tool_definitions: 'Definisi alat',
-          mcp: 'MCP',
+          mcp: 'MCP'
         },
         empty: 'Belum aya data konteks',
         loading: 'Ngamuat rincian…',
         title: 'Penggunaan Konteks',
         percentFull: percent => `${percent}% Pinuh`,
-        tokenSummary: (used, max) => `${used} / ${max} Token`,
+        tokenSummary: (used, max) => `${used} / ${max} Token`
       },
       openContextUsage: 'Buka rincian penggunaan konteks',
       session: 'Sesi',
       runtimeSessionElapsed: 'Waktu runtime geus liwat',
-      yoloOn: 'YOLO huruup — otomatik nyetujuin par_COMMAND 길. Klik pikeun ngahurupkeun. Shift+click ngalihkeun global.',
+      yoloOn:
+        'YOLO huruup — otomatik nyetujuin par_COMMAND 길. Klik pikeun ngahurupkeun. Shift+click ngalihkeun global.',
       yoloOff: 'YOLO mati — klik pikeun otomatik nyetujuin par_COMMAND 길. Shift+click ngalihkeun global.',
       modelNone: 'teu aya',
       noModel: 'teu aya model',
@@ -2230,7 +2277,7 @@ export const su = defineLocale({
       running: count => `${count} jalan`,
       cron: 'Cron',
       modelTitle: (provider, model) => `Modél · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
     },
     windowControls: 'Kontrol jandela',
     paneControls: 'Kontrol panel',
@@ -2240,7 +2287,7 @@ export const su = defineLocale({
       noModels: 'Teu aya model anu kapanggih',
       editModels: 'Edit Model…',
       refreshModels: 'Muat Ulang Model',
-      fast: 'Gancang',
+      fast: 'Gancang'
     },
     modelOptions: {
       noOptions: 'Teu aya pilihan pikeun model ieu',
@@ -2256,132 +2303,132 @@ export const su = defineLocale({
       max: 'Pangluhurna',
       ultra: 'Ultra',
       updateFailed: 'Pembaruan pilihan model gagal',
-      fastFailed: 'Pembaruan mode gancang gagal',
-    },
+      fastFailed: 'Pembaruan mode gancang gagal'
+    }
   },
   messaging: {
     fieldCopy: {
       SLACK_APP_TOKEN: {
         help: 'Token tingkat-aplikasi',
         placeholder: 'Témpel token aplikasi Slack',
-        label: 'Token aplikasi Slack',
+        label: 'Token aplikasi Slack'
       },
       SLACK_ALLOWED_USERS: {
         label: 'ID pangguna Slack anu diidinkeun',
-        help: 'Disaranké. ID pangguna Slack dipisahkeun ku koma.',
+        help: 'Disaranké. ID pangguna Slack dipisahkeun ku koma.'
       },
       MATTERMOST_URL: {
         label: 'URL server',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Token bot',
+        label: 'Token bot'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'ID pangguna anu diidinkeun',
-        help: 'Disaranké. ID pangguna Mattermost dipisahkeun ku koma.',
+        help: 'Disaranké. ID pangguna Mattermost dipisahkeun ku koma.'
       },
       MATRIX_HOMESERVER: {
         label: 'URL homeserver',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Token akses',
+        label: 'Token akses'
       },
       MATRIX_USER_ID: {
         label: 'ID pangguna bot',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'ID pangguna Matrix anu diidinkeun',
-        help: 'Disaranké. ID pangguna dipisahkeun ku koma dina format @pangguna:server.',
+        help: 'Disaranké. ID pangguna dipisahkeun ku koma dina format @pangguna:server.'
       },
       SIGNAL_HTTP_URL: {
         label: 'URL jembatan Signal',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'URL jembatan REST signal-cli anu jalan.',
+        help: 'URL jembatan REST signal-cli anu jalan.'
       },
       SIGNAL_ACCOUNT: {
         label: 'Nomor telepon',
-        help: 'Nomor anu didaftarkeun dina jembatan signal-cli anjeun.',
+        help: 'Nomor anu didaftarkeun dina jembatan signal-cli anjeun.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Pangguna Signal anu diidinkeun',
-        help: 'Disaranké. ID Signal dipisahkeun ku koma.',
+        help: 'Disaranké. ID Signal dipisahkeun ku koma.'
       },
       WHATSAPP_ENABLED: {
         label: 'Aktifkeun jembatan WhatsApp',
-        help: 'Otomatis disetel ku sakelar di handap.asional teuing lamun anjeun 需要.',
+        help: 'Otomatis disetel ku sakelar di handap.asional teuing lamun anjeun 需要.'
       },
       WHATSAPP_MODE: {
-        label: 'Mode jembatan',
+        label: 'Mode jembatan'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Pangguna WhatsApp anu diidinkeun',
-        help: 'Disaranké. Nomor telepon atawa ID WhatsApp dipisahkeun ku koma.',
+        help: 'Disaranké. Nomor telepon atawa ID WhatsApp dipisahkeun ku koma.'
       },
       TELEGRAM_BOT_TOKEN: {
         label: 'Token bot',
         help: 'Buat bot nganggo @BotFather, teras tempel token anu dipasihkeun.',
-        placeholder: 'Tempel token bot Telegram',
+        placeholder: 'Tempel token bot Telegram'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'ID pangguna Telegram anu diijinkeun',
-        help: 'Disarankeun. ID numerik dipisah koma ti @userinfobot. Tanpa ieu, saha waé tiasa DM bot anjeun.',
+        help: 'Disarankeun. ID numerik dipisah koma ti @userinfobot. Tanpa ieu, saha waé tiasa DM bot anjeun.'
       },
       TELEGRAM_PROXY: {
         label: 'URL proxy',
-        help: 'Ngan diperlukeun di jaringan dimana Telegram diblokir.',
+        help: 'Ngan diperlukeun di jaringan dimana Telegram diblokir.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Token bot',
-        help: 'Buat aplikasi di Discord Developer Portal, tambah bot, teras tempel tokenna.',
+        help: 'Buat aplikasi di Discord Developer Portal, tambah bot, teras tempel tokenna.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'ID pangguna Discord anu diijinkeun',
-        help: 'Disarankeun. ID pangguna Discord dipisah koma.',
+        help: 'Disarankeun. ID pangguna Discord dipisah koma.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Gaya bales',
-        help: 'pertama, kabéh, atawa off.',
+        help: 'pertama, kabéh, atawa off.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Ijinkeun kabéh pangguna Discord',
-        help: 'Hanya pikeun pangembangan. Nalika leres, saha waé tiasa DM bot tanpa daptar ijin.',
+        help: 'Hanya pikeun pangembangan. Nalika leres, saha waé tiasa DM bot tanpa daptar ijin.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'ID saluran bumi',
-        help: 'Saluran tempat bot ngirim pesen proaktif (hasil cron, pangeling).',
+        help: 'Saluran tempat bot ngirim pesen proaktif (hasil cron, pangeling).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Nami saluran bumi',
-        help: 'Ngaran tampilan pikeun saluran utama dina log sareng kaluaran status.',
+        help: 'Ngaran tampilan pikeun saluran utama dina log sareng kaluaran status.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Idinan sadaya pamaké iMessage',
-        help: 'Lamun leres, teu nganggo daptar idinan BlueBubbles.',
+        help: 'Lamun leres, teu nganggo daptar idinan BlueBubbles.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Ngidinan sadaya pangguna Mattermost',
+        label: 'Ngidinan sadaya pangguna Mattermost'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Saluran utama',
+        label: 'Saluran utama'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Ngidinan sadaya pangguna QQ',
+        label: 'Ngidinan sadaya pangguna QQ'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'Saluran utama QQ',
-        help: 'Saluran atawa grup standar pikeun pangiriman cron.',
+        help: 'Saluran atawa grup standar pikeun pangiriman cron.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'Ngaran saluran utama QQ',
+        label: 'Ngaran saluran utama QQ'
       },
       SLACK_BOT_TOKEN: {
         label: 'Token bot Slack',
         help: 'Panggunakeun token bot ti OAuth & Permissions sabada masang aplikasi Slack anjeun.',
-        placeholder: 'Témpélkeun token bot Slack',
-      },
+        placeholder: 'Témpélkeun token bot Slack'
+      }
     },
     search: 'Pilarian pesen...',
     loading: 'Ngamuat platform pesen...',
@@ -2395,7 +2442,7 @@ export const su = defineLocale({
       not_configured: 'Perlu disetel',
       pending_restart: 'Perlu di-restart',
       retrying: 'Ngalakukeun deui',
-      startup_failed: 'Gagal ngamimitian',
+      startup_failed: 'Gagal ngamimitian'
     },
     unknown: 'Teu dikenal',
     hintPendingRestart: 'Restart gerbang tina status bar pikeun nerapkeun parobahan ieu.',
@@ -2430,8 +2477,7 @@ export const su = defineLocale({
     failedUpdate: name => `Gagal ngapdet ${name}`,
     failedSave: name => `Gagal nyimpen ${name}`,
     failedClear: key => `Gagal ngahapus ${key}`,
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   webhooks: {
     search: 'Cari webhook...',
@@ -2440,7 +2486,8 @@ export const su = defineLocale({
     hint: 'Perubahan langganan langsung dimuat deui lamun nu menerima webhook jalan. Langganan nu dinonaktifkeun nolak events anu masuk.',
     empty: 'Belum aya langganan webhook.',
     disabledTitle: 'Nu menerima webhook dinonaktifkeun',
-    disabledBody: 'Webhook téh platform gateway sorangan. Aktifkeun di dieu pikeun nampa events HTTP anu masuk; channel chat ngan perlu lamun langganan dikirim ka Telegram, Discord, Slack, atawa channel séjén.',
+    disabledBody:
+      'Webhook téh platform gateway sorangan. Aktifkeun di dieu pikeun nampa events HTTP anu masuk; channel chat ngan perlu lamun langganan dikirim ka Telegram, Discord, Slack, atawa channel séjén.',
     enable: 'Aktifkeun webhook',
     enabling: 'Keur ngaktifkeun...',
     enableRow: 'Aktifkeun',
@@ -2494,35 +2541,36 @@ export const su = defineLocale({
       discord: 'Discord',
       slack: 'Slack',
       email: 'Surélék',
-      github_comment: 'Komentar GitHub',
-    },
+      github_comment: 'Komentar GitHub'
+    }
   },
   onboarding: {
     apiKeyOptions: {
       xai: {
         short: 'Model Grok',
-        description: 'Akses langsung kana model xAI Grok.',
+        description: 'Akses langsung kana model xAI Grok.'
       },
       local: {
         short: 'Nu disimpen dina server sorangan',
-        description: 'Arahkeun OpenAmer ka endpoint lokal atawa nu disimpen dina server sorangan nu kompatibel jeung OpenAI (vLLM, llama.cpp, Ollama, jsb).',
+        description:
+          'Arahkeun OpenAmer ka endpoint lokal atawa nu disimpen dina server sorangan nu kompatibel jeung OpenAI (vLLM, llama.cpp, Ollama, jsb).'
       },
       fireworks: {
         short: 'API modél langsung',
-        description: 'Aksés langsung ka modél anu di-host ku Fireworks AI.',
+        description: 'Aksés langsung ka modél anu di-host ku Fireworks AI.'
       },
       openrouter: {
         short: 'hiji konci, seueur modél',
-        description: 'Ngahost ratusan modél dina hiji konci. Pilihan standar anu saé pikeun pamasangan anyar.',
+        description: 'Ngahost ratusan modél dina hiji konci. Pilihan standar anu saé pikeun pamasangan anyar.'
       },
       openai: {
         short: 'Model kelas GPT',
-        description: 'Aksés langsung ka model OpenAI.',
+        description: 'Aksés langsung ka model OpenAI.'
       },
       gemini: {
         short: 'Model Gemini',
-        description: 'Aksés langsung ka model Google Gemini.',
-      },
+        description: 'Aksés langsung ka model Google Gemini.'
+      }
     },
     backToSignIn: 'Balik ka login',
     getKey: 'Ambil kunci',
@@ -2535,7 +2583,7 @@ export const su = defineLocale({
     flowSubtitles: {
       pkce: 'Ngangkeut browser anjeun pikeun login, tuluy deui di dieu',
       device_code: 'Ngangkeut halaman verifikasi di browser anjeun — OpenAmer nyambungkeun otomatis',
-      external: 'Login kahiji di terminal anjeun, tuluy balik ka obrolan',
+      external: 'Login kahiji di terminal anjeun, tuluy balik ka obrolan'
     },
     signInFailed: 'Login gagal. Coba deui.',
     pickDifferentProvider: 'Pilih panyedot sanes',
@@ -2554,15 +2602,16 @@ export const su = defineLocale({
     free: 'Gratis',
     change: 'Ganti',
     startChatting: 'Mulai',
-    headerTitle: "Hayu urang siapkeun OpenAmer Agent",
+    headerTitle: 'Hayu urang siapkeun OpenAmer Agent',
     headerDesc: 'Sambungkeun panyadia model pikeun ngamimitian ngobrol. Kalolobaan pilihan cukup hiji klik.',
-    preparingInstall: 'OpenAmer nuju ngarengsekeun instalasi. Biasana ieu kurang ti hiji menit dina mimiti dijalankeun.',
+    preparingInstall:
+      'OpenAmer nuju ngarengsekeun instalasi. Biasana ieu kurang ti hiji menit dina mimiti dijalankeun.',
     starting: 'Ngamimitian OpenAmer…',
     lookingUpProviders: 'Neangan panyadia...',
     collapse: 'Ciutkeun',
     otherProviders: 'Panyadia séjén',
     haveApiKey: 'Kuring boga konci API',
-    chooseLater: "Kuring bakal milih panyadia engké",
+    chooseLater: 'Kuring bakal milih panyadia engké',
     recommended: 'Disarankeun',
     connected: 'Kasambung',
     featuredPitch: 'Hiji langganan, 300+ modél canggih — cara anu disarankeun pikeun ngajalankeun OpenAmer',
@@ -2574,11 +2623,13 @@ export const su = defineLocale({
     connectedPicking: provider => `${provider} kahubung. Milih model standar...`,
     signInWith: provider => `Asup nganggo ${provider}`,
     openedBrowser: provider => `Kami muka ${provider} dina panyungsi anjeun.`,
-    autoBrowser: provider => `Kami muka ${provider} dina panyungsi anjeun. Otorisasi OpenAmer di dinya sareng anjeun bakal kahubung otomatis — teu aya anu kudu disalin atanapi ditempel.`,
-    externalPending: provider => `${provider} asup ngaliwatan CLI sorangan. Jalankeun paréntah ieu dina layar paréntah, teras balik deui sareng pilih "Geus asup":`,
+    autoBrowser: provider =>
+      `Kami muka ${provider} dina panyungsi anjeun. Otorisasi OpenAmer di dinya sareng anjeun bakal kahubung otomatis — teu aya anu kudu disalin atanapi ditempel.`,
+    externalPending: provider =>
+      `${provider} asup ngaliwatan CLI sorangan. Jalankeun paréntah ieu dina layar paréntah, teras balik deui sareng pilih "Geus asup":`,
     deviceCodeOpened: provider => `Kami muka ${provider} dina panyungsi anjeun. Lebetkeun kode ieu di dinya:`,
     price: (input, output) => `${input} asup / ${output} kaluar per Mtok`,
-    docs: provider => `${provider} dokumén`,
+    docs: provider => `${provider} dokumén`
   },
   modelPicker: {
     title: 'Ganti model',
@@ -2594,7 +2645,7 @@ export const su = defineLocale({
     free: 'Gratis',
     freeTier: 'Tingkat Gratis',
     priceTitle: 'Harga Input / Output per juta token',
-    wasPrice: 'nyaéta',
+    wasPrice: 'nyaéta'
   },
   rightSidebar: {
     aria: 'Sidebar kanan',
@@ -2630,10 +2681,11 @@ export const su = defineLocale({
     terminalNew: 'Terminal anyar',
     terminalCloseOthers: 'Tutup séjén',
     terminalCloseAll: 'Tutup sadayana',
-    addToChat: 'Tambahkeun kana obrolan',
+    addToChat: 'Tambahkeun kana obrolan'
   },
   remoteDisplayBanner: {
-    message: reason => `Rendering software aktif — tampilan remote dideteksi (${reason}). Akselerasi GPU dipateni kanggo nyegah kedhep.`,
+    message: reason =>
+      `Rendering software aktif — tampilan remote dideteksi (${reason}). Akselerasi GPU dipateni kanggo nyegah kedhep.`
   },
   profiles: {
     close: 'Tutup profil',
@@ -2711,7 +2763,7 @@ Kosongkeun pikeun ngajaga ${mode} standar.`,
     failedLoadSoul: 'Gagal ngamuat SOUL.md',
     failedSaveSoul: 'Gagal nyimpen SOUL.md',
     failedCreate: 'Gagal nyieun profil',
-    failedRename: 'Gagal ngaganti ngaran profil',
+    failedRename: 'Gagal ngaganti ngaran profil'
   },
   statusStack: {
     agents: 'Agén',
@@ -2741,8 +2793,10 @@ Kosongkeun pikeun ngajaga ${mode} standar.`,
       viewAsList: 'Tingali salaku daptar',
       revert: 'Balikeun',
       revertAll: 'Balikeun sadayana',
-      revertConfirm: 'Hapus parobahan kana file ieu sareng balikeun ka kaayaan anu parantos dikommit? Ieu teu tiasa dibalikkeun.',
-      revertAllConfirm: 'Hapus sadaya parobahan sareng balikeun file ka kaayaan anu parantos dikommit? Ieu teu tiasa dibalikkeun.',
+      revertConfirm:
+        'Hapus parobahan kana file ieu sareng balikeun ka kaayaan anu parantos dikommit? Ieu teu tiasa dibalikkeun.',
+      revertAllConfirm:
+        'Hapus sadaya parobahan sareng balikeun file ka kaayaan anu parantos dikommit? Ieu teu tiasa dibalikkeun.',
       staged: 'Di-stage',
       noChanges: 'Henteu aya parobahan',
       notRepo: 'Henteu repository git',
@@ -2759,13 +2813,14 @@ Kosongkeun pikeun ngajaga ${mode} standar.`,
       openPr: 'Buka PR',
       ghMissing: 'Pasang GitHub CLI (gh) sareng asup pikeun muka PR',
       agentShip: 'Menta OpenAmer pikeun muka PR',
-      agentShipPrompt: 'Tinjau parobahan ayeuna, commit ku pesen conventional-commit anu jelas, push cabang, sareng buka pull request.',
+      agentShipPrompt:
+        'Tinjau parobahan ayeuna, commit ku pesen conventional-commit anu jelas, push cabang, sareng buka pull request.',
       newBranch: 'Cabang anyar',
       branchOffFrom: base => `Cabang anyar ti ${base}`,
       switchTo: branch => `Pindah ka ${branch}`,
       switchFailed: branch => `Henteu tiasa pindah ka ${branch}`,
-      worktrees: 'Tempat gawé',
-    },
+      worktrees: 'Tempat gawé'
+    }
   },
   updates: {
     stages: {
@@ -2780,7 +2835,7 @@ Kosongkeun pikeun ngajaga ${mode} standar.`,
       done: 'Pembaruan réngsé',
       manual: 'Pembaruan ti terminal anjeun',
       guiSkew: 'Pembaruan aplikasi desktop',
-      error: 'Pembaruan dipareuman',
+      error: 'Pembaruan dipareuman'
     },
     checking: 'Ngalacak pembaruan…',
     checkFailedTitle: 'Henteu tiasa mariksa pembaruan',
@@ -2800,15 +2855,19 @@ Kosongkeun pikeun ngajaga ${mode} standar.`,
     maybeLater: 'Meureun engke',
     moreChanges: count => `+ ${count} parobahan deui${count === 1 ? '' : 's'} kaasup.`,
     manualTitle: 'Anyarkeun tina terminal anjeun',
-    manualBody: 'Anjeun masang OpenAmer tina garis paréntah, janten pembaruan ogé dijalankeun di dinya. Témpélkeun ieu kana terminal anjeun:',
+    manualBody:
+      'Anjeun masang OpenAmer tina garis paréntah, janten pembaruan ogé dijalankeun di dinya. Témpélkeun ieu kana terminal anjeun:',
     manualPickedUp: 'OpenAmer bakal nyandak versi anyar nalika anjeun ngajalankeunana deui.',
     guiSkewTitle: 'Anyarkeun aplikasi desktop',
-    guiSkewBody: 'Backend parantos dianyarkeun, tapi pakét aplikasi desktop ieu henteu robih. Anyarkeun atanapi pasang deui aplikasi desktop OpenAmer (AppImage / .deb / .rpm anjeun) supados cocog.',
+    guiSkewBody:
+      'Backend parantos dianyarkeun, tapi pakét aplikasi desktop ieu henteu robih. Anyarkeun atanapi pasang deui aplikasi desktop OpenAmer (AppImage / .deb / .rpm anjeun) supados cocog.',
     copy: 'Salin',
     copied: 'Disalin',
     done: 'Réngsé',
-    applyingBody: 'Pangapdet OpenAmer jalan dina jandela sorangan jeung muka deui OpenAmer otomatis sawisé réngsé. Punten ulah muka OpenAmer sorangan nalika nuju ngapdet.',
-    applyingBodyBackend: 'Backend jarak jauh nuju nerapkeun apdet sareng bakal di-restart. OpenAmer nyambung deui otomatis sawisé balik.',
+    applyingBody:
+      'Pangapdet OpenAmer jalan dina jandela sorangan jeung muka deui OpenAmer otomatis sawisé réngsé. Punten ulah muka OpenAmer sorangan nalika nuju ngapdet.',
+    applyingBodyBackend:
+      'Backend jarak jauh nuju nerapkeun apdet sareng bakal di-restart. OpenAmer nyambung deui otomatis sawisé balik.',
     applyingClose: 'Jandela ieu bakal ditutup nalika apdet dijalankeun, tuluy OpenAmer muka deui sorangan.',
     errorTitle: 'Apdet teu réngsé',
     errorBody: 'Entong hariwang — teu aya anu leungit. Anjeun tiasa cobian deui ayeuna.',
@@ -2819,12 +2878,13 @@ Kosongkeun pikeun ngajaga ${mode} standar.`,
       restarting: 'Backend nuju di-restart pikeun ngamuat apdet…',
       notAvailable: 'Apdet teu sayogi pikeun backend ieu.',
       failed: 'Apdet backend gagal.',
-      noReturn: 'Backend teu balik online. Apdet meureun teu réngsé — pariksa host backend.',
+      noReturn: 'Backend teu balik online. Apdet meureun teu réngsé — pariksa host backend.'
     },
     appErrors: {
-      updateLocked: 'Pamutahiran dibatalkeun: jandéla OpenAmer sanés atanapi terminal anu ngajalankeun openamer masih ngahalangan pamasangan ieu. Tutup teras cobian deui.',
-      updateFailed: 'Pamutahiran teu réngsé. Henteu kunanaon — teu aya anu leungit. Anjeun tiasa cobian deui ayeuna.',
-    },
+      updateLocked:
+        'Pamutahiran dibatalkeun: jandéla OpenAmer sanés atanapi terminal anu ngajalankeun openamer masih ngahalangan pamasangan ieu. Tutup teras cobian deui.',
+      updateFailed: 'Pamutahiran teu réngsé. Henteu kunanaon — teu aya anu leungit. Anjeun tiasa cobian deui ayeuna.'
+    }
   },
   install: {
     stageStates: {
@@ -2832,25 +2892,29 @@ Kosongkeun pikeun ngajaga ${mode} standar.`,
       running: 'Nuju masang',
       succeeded: 'Réngsé',
       skipped: 'Dilangkungan',
-      failed: 'Gagal',
+      failed: 'Gagal'
     },
     oneTimeTitle: 'OpenAmer peryogi pamasangan sakali',
-    unsupportedDesc: platform => `Pamasangan otomatis dina peluncuran munggaran henteu acan sayogi dina ${platform}. Buka terminal teras jalankeun paréntah di handap, teras peluncuran deui aplikasi ieu. Peluncuran salajengna bakal ngalangkungan léngkah ieu.`,
+    unsupportedDesc: platform =>
+      `Pamasangan otomatis dina peluncuran munggaran henteu acan sayogi dina ${platform}. Buka terminal teras jalankeun paréntah di handap, teras peluncuran deui aplikasi ieu. Peluncuran salajengna bakal ngalangkungan léngkah ieu.`,
     installCommand: 'Paréntah pamasangan',
     copyCommand: 'Salin paréntah',
     viewDocs: 'Tempo dokumén pamasangan',
     installTo: 'Bakal dipasang ka',
     retryAfterRun: 'Geus dijalankeun -- cobian deui',
     setupChoiceTitle: 'Atur OpenAmer Desktop',
-    setupChoiceDesc: 'Sambungkeun aplikasi ieu ka gateway OpenAmer anu geus anjeun jalankeun, atawa pasang OpenAmer sacara lokal dina komputer ieu.',
+    setupChoiceDesc:
+      'Sambungkeun aplikasi ieu ka gateway OpenAmer anu geus anjeun jalankeun, atawa pasang OpenAmer sacara lokal dina komputer ieu.',
     connectExistingTitle: 'Sambungkeun ka OpenAmer anu geus aya',
     connectExistingShort: 'Sambungkeun anu geus aya',
-    connectExistingDesc: 'Paké backend jauh ku token sésion atawa asup liwat browser. Taya instalasi lokal anu bakal dijalankeun.',
+    connectExistingDesc:
+      'Paké backend jauh ku token sésion atawa asup liwat browser. Taya instalasi lokal anu bakal dijalankeun.',
     installLocalTitle: 'Pasang OpenAmer sacara lokal',
     installLocalDesc: 'Undeur OpenAmer, nyieun lingkungan Python-na, jeung jalankeun backend dina komputer ieu.',
     localStartUnavailable: 'Instalasi lokal teu tiasa dijalankeun. Balikan deui OpenAmer Desktop jeung cobian deui.',
     remoteSetupTitle: 'Sambungkeun ka OpenAmer anu geus aya',
-    remoteSetupDesc: 'Asupkeun URL gateway anjeun. OpenAmer Desktop bakal ngadeteksi naha butuh token atawa asup liwat browser.',
+    remoteSetupDesc:
+      'Asupkeun URL gateway anjeun. OpenAmer Desktop bakal ngadeteksi naha butuh token atawa asup liwat browser.',
     remoteUrlTitle: 'URL Gerbang',
     remoteUrlDesc: 'Paké URL dasar gerbang OpenAmer, kaasup https:// lamun jarak jauh.',
     remoteUrlPlaceholder: 'https://gateway.example.com/openamer',
@@ -2877,8 +2941,10 @@ Kosongkeun pikeun ngajaga ${mode} standar.`,
     failedTitle: 'Pamasangan gagal',
     settingUpTitle: 'Mangatur OpenAmer Agent',
     finishingTitle: 'Ngaréngsékeun',
-    failedDesc: 'Salah sahiji léngkah instalasi gagal. Dina Windows, ieu bisa kajadian lamun aya OpenAmer CLI atawa instansi desktop séjén anu keur jalan. Eureunkeun sadaya instansi OpenAmer anu keur jalan, teras cobian deui. Pariksa detil di handap atawa log desktop pikeun transkrip lengkep.',
-    activeDesc: 'Ieu mangrupikeun panyetelan sakali. Panginstal OpenAmer nuju ngundeur dependensi sareng ngonfigurasi mesin anjeun. Peluncuran saterusna bakal ngalangkungan léngkah ieu.',
+    failedDesc:
+      'Salah sahiji léngkah instalasi gagal. Dina Windows, ieu bisa kajadian lamun aya OpenAmer CLI atawa instansi desktop séjén anu keur jalan. Eureunkeun sadaya instansi OpenAmer anu keur jalan, teras cobian deui. Pariksa detil di handap atawa log desktop pikeun transkrip lengkep.',
+    activeDesc:
+      'Ieu mangrupikeun panyetelan sakali. Panginstal OpenAmer nuju ngundeur dependensi sareng ngonfigurasi mesin anjeun. Peluncuran saterusna bakal ngalangkungan léngkah ieu.',
     progress: (completed, total) => `${completed} ti ${total} léngkah réngsé`,
     currentStage: stage => ` -- ayeuna: ${stage}`,
     fetchingManifest: 'Nyokot manifes panginstal...',
@@ -2892,13 +2958,13 @@ Kosongkeun pikeun ngajaga ${mode} standar.`,
     transcriptSaved: 'Transkrip lengkep disimpen ka',
     copiedOutput: 'Disalin!',
     copyOutput: 'Salin kaluaran',
-    reloadRetry: 'Muat deui jeung cobaan deui',
+    reloadRetry: 'Muat deui jeung cobaan deui'
   },
   modelVisibility: {
     title: 'Modél',
     search: 'Pilarian model',
     noAuthenticatedProviders: 'Teu aya panyadia anu dioténtikasi.',
-    addProvider: 'Tambah panyadia…',
+    addProvider: 'Tambah panyadia…'
   },
   preview: {
     tab: 'Pratinjau',
@@ -2932,7 +2998,8 @@ Kosongkeun pikeun ngajaga ${mode} standar.`,
     unsavedChanges: 'Parobahan can disimpen',
     saveFailed: message => `Teu tiasa nyimpen: ${message}`,
     diskChangedTitle: 'Berkas robah dina disk',
-    diskChangedBody: 'Ieu berkas robah saprak anjeun muka. Timpa ku vérsi anjeun, atawa buang éditan anjeun sarta muat deui?',
+    diskChangedBody:
+      'Ieu berkas robah saprak anjeun muka. Timpa ku vérsi anjeun, atawa buang éditan anjeun sarta muat deui?',
     overwrite: 'Timpa',
     discardReload: 'Buang & muat deui',
     console: {
@@ -2953,7 +3020,7 @@ Kosongkeun pikeun ngajaga ${mode} standar.`,
       empty: 'Teu acan aya pesen konsol.',
       promptHeader: 'Konsol sawangan:',
       sentTitle: 'Dikirim ka obrolan',
-      sentMessage: count => `${count} entri log ${count === 1 ? 'y' : 'ies'} ditambahkeun kana komposer`,
+      sentMessage: count => `${count} entri log ${count === 1 ? 'y' : 'ies'} ditambahkeun kana komposer`
     },
     web: {
       appFailedToBoot: 'Aplikasi sawangan gagal ngamimitian',
@@ -2978,28 +3045,31 @@ Kosongkeun pikeun ngajaga ${mode} standar.`,
       reloadingNow: 'Ngamuat deui sawangan ayeuna.',
       restartFailedTitle: 'Nga-restart sawangan gagal',
       restartFailedMessage: 'OpenAmer teu tiasa nga-restart server.',
-      stillWorking: 'OpenAmer masih berpungsi, tapi hasil restart tacan sumping. Paréntah server meureun keur dijalankeun di latar hareup.',
+      stillWorking:
+        'OpenAmer masih berpungsi, tapi hasil restart tacan sumping. Paréntah server meureun keur dijalankeun di latar hareup.',
       workspaceReloading: 'Workspace robah, ngamuat deui preview',
       fileChanged: url => `File robah, muat ulang préview: ${url}`,
       filesChanged: (count, url) => `${count} parobahan berkas, muat ulang pratinjau: ${url}`,
       watchFailed: message => `Teu tiasa ngawas file préview: ${message}`,
-      moduleMimeDescription: 'Skrip modul disayogikeun kalayan MIME type nu salah. Biasana hartina server file statik nu nyayogikeun aplikasi Vite/React tibatan server dev proyék.',
+      moduleMimeDescription:
+        'Skrip modul disayogikeun kalayan MIME type nu salah. Biasana hartina server file statik nu nyayogikeun aplikasi Vite/React tibatan server dev proyék.',
       loadFailedConsole: (code, message) => `Gagal muat${code ? ` (${code})` : ''}: ${message}`,
       unreachableDescription: 'Halaman preview teu tiasa diaksés.',
       openTarget: url => `Buka ${url}`,
-      fallbackTitle: 'Pratinjau',
-    },
+      fallbackTitle: 'Pratinjau'
+    }
   },
   prompts: {
     gatewayDisconnected: 'Gerbang OpenAmer teu nyambung',
     sudoSendFailed: 'Teu tiasa ngirim sandi sudo',
     secretSendFailed: 'Teu tiasa ngirim rusiah',
     sudoTitle: 'Sandi administrator',
-    sudoDesc: 'OpenAmer peryogi sandi sudo anjeun pikeun ngajalankeun paréntah anu miboga hak husus. Éta ngan ukur dikirim ka agén lokal anjeun.',
+    sudoDesc:
+      'OpenAmer peryogi sandi sudo anjeun pikeun ngajalankeun paréntah anu miboga hak husus. Éta ngan ukur dikirim ka agén lokal anjeun.',
     sudoPlaceholder: 'Sandi sudo',
     secretTitle: 'Rahasia diperlukeun',
     secretDesc: 'OpenAmer peryogi kredensial pikeun neraskeun.',
-    secretPlaceholder: 'Nilai rahasia',
+    secretPlaceholder: 'Nilai rahasia'
   },
   menu: {
     file: 'Bérkas',
@@ -3023,7 +3093,7 @@ Kosongkeun pikeun ngajaga ${mode} standar.`,
     theme: 'Téma',
     themeLight: 'Caang',
     themeDark: 'Poék',
-    themeSystem: 'Sistem',
+    themeSystem: 'Sistem'
   },
   intro: {
     personas: {
@@ -3033,15 +3103,15 @@ Kosongkeun pikeun ngajaga ${mode} standar.`,
           'Naon anu bade urang bangun dinten ieu?',
           'Mimitian ti mana waé.',
           'Ruang gawé anjeun, sakali prompt.',
-          'Sayagi upami anjeun tos siap.',
+          'Sayagi upami anjeun tos siap.'
         ],
         bodies: [
           'Tanyakeun, tempelkeun kasalahan, atanapi tunjukkeun repo. Abdi tiasa maca kode, ngajalankeun alat, sareng ngabantosan anjeun ngirimkeun hasilna.',
           'Jelaskeun pancén ku basa anjeun sorangan. Abdi bakal milih alat anu tepat, ngajelaskeun rencana, sareng mastikeun sateuacan léngkah anu résiko.',
           'Pasang jalur berkas, traceback, atanapi ide kasar. Abdi bakal nalungtik, nyarankeun léngkah salajengna, sareng mastikeun sagalana tiasa dibalikkeun.',
           'Pilari repo, édit berkas, jalankeun tés, buka PR. Béjakeun tujuanna sareng abdi bakal nangani bagian téknisna.',
-          'Ketik pancén, patarosan, atanapi cuplikan kode. Abdi émut sési ieu, nyebutkeun sumberna, sareng bakal naros upami abdi teu yakin.',
-        ],
+          'Ketik pancén, patarosan, atanapi cuplikan kode. Abdi émut sési ieu, nyebutkeun sumberna, sareng bakal naros upami abdi teu yakin.'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3049,31 +3119,25 @@ Kosongkeun pikeun ngajaga ${mode} standar.`,
           '*stretches* sayagi kanggo ngoding, nya',
           'mrrp! sési énggal dibuka',
           'buntut ka luhur, kuku disumputkeun',
-          'nyaaa~ openamer lapor',
+          'nyaaa~ openamer lapor'
         ],
         bodies: [
           'tempelkeun berkas, pilari bug, atanapi pasang repo. abdi bakal narajang tés anu gagal sareng ninggalkeun diff anu beresih, nyan~',
           'jelaskeun pancénna. abdi bakal nambal, nguji, sareng ngaruksak PR anjeun kalayan senang. ati-ati - abdi sok nyakot import anu teu dipaké!',
           'béré abdi tujuan sareng abdi bakal ngudagna dina codebase. maca, ngédit, ngajalankeun - sadayana kalayan buntut anu oyag.',
           'tempelkeun kasalahan atanapi rencana. abdi debug sapertos ngaburu: jempe, taliti, sareng sakali-kali lumpat gura-giru.',
-          'sebutkeun waé, abdi bakal maca berkas, ngajalankeun tés, sareng meringkuk dina branch anjeun kalayan commit anu rapih.',
-        ],
+          'sebutkeun waé, abdi bakal maca berkas, ngajalankeun tés, sareng meringkuk dina branch anjeun kalayan commit anu rapih.'
+        ]
       },
       concise: {
-        headlines: [
-          'Sayagi.',
-          'Ngantosan input',
-          'Jalankeun.',
-          'Sayagi',
-          'Giliran anjeun',
-        ],
+        headlines: ['Sayagi.', 'Ngantosan input', 'Jalankeun.', 'Sayagi', 'Giliran anjeun'],
         bodies: [
           'Jelaskeun pancénna. Abdi bakal ngalakukeunana.',
           'Tempelkeun kode, kasalahan, atanapi tujuan. Jawaban sing pondok, édit sing gancang.',
           'Tanya. Abdi bakal maca berkas, ngajalankeun tés, ngirim tambalan. Teu aya basa nu mubadir.',
           'Sajajar waé tos cekap. Abdi bakal ngalegaan ngan upami diperlukeun.',
-          'Paréntah, patarosan, atanapi jalur berkas. Sésana ku abdi.',
-        ],
+          'Paréntah, patarosan, atanapi jalur berkas. Sésana ku abdi.'
+        ]
       },
       creative: {
         headlines: [
@@ -3081,15 +3145,15 @@ Kosongkeun pikeun ngajaga ${mode} standar.`,
           'Kanvas anyar, compiler haneut',
           'Hayu urang jieun hiji hal',
           'Berkas anyar, kamungkinan anyar',
-          'Inspirasi tos dipasang',
+          'Inspirasi tos dipasang'
         ],
         bodies: [
           'Naon anu bade urang bangun? Tempelkeun ide, fungsi anu rada ruksak, atanapi impian. Abdi bakal ngarancangna janten wujud.',
           'Béré abdi pemicu - fitur, refactor, prototipe liar - sareng abdi bakal ngarobahna janten kode anu tiasa dijalankeun.',
           'Jelaskeun hal anu can aya. Abdi bakal narik tés, berkas, sareng API janten draf anu jalan.',
           'Bawa maksudna, sanés spésifikasina. Urang tiasa nyieun prototipe gancang, nyampurnakeun engké, sareng nulis ulang dunya dina catetan.',
-          'Béjakeun naon anu nuju dipilari. Abdi bakal ngarombak conto, nyaluyukeun cuplikan, sareng ninggalkeun commit anu rapih.',
-        ],
+          'Béjakeun naon anu nuju dipilari. Abdi bakal ngarombak conto, nyaluyukeun cuplikan, sareng ninggalkeun commit anu rapih.'
+        ]
       },
       helpful: {
         headlines: [
@@ -3097,15 +3161,15 @@ Kosongkeun pikeun ngajaga ${mode} standar.`,
           'Kumaha abdi tiasa ngabantosan dinten ieu?',
           'Hayu urang mimitian',
           'Béjakeun naon anu diperlukeun',
-          'Halo, OpenAmer di dieu',
+          'Halo, OpenAmer di dieu'
         ],
         bodies: [
           'Tanya abdi kanggo muka repo, ngajalankeun tés, ngoméan bug, atanapi nyieun draf PR. Abdi bakal ngaping léngkah-léngkahna sareng anjeun.',
           'Tunjukkeun berkasna, tempelkeun kasalahan, atanapi jelaskeun naon anu nuju dibangun. Abdi bakal neraskeunna ti dinya.',
           'Cobi: review diff abdi, jalankeun suite tés, atanapi jelaskeun fungsi ieu. Tanyakeun naon waé ngeunaan kode anjeun.',
           'Abdi tiasa ngédit berkas, ngajalankeun paréntah, milari dina wéb, sareng ngaping anjeun ngalangkungan bug anu hésé. Jelaskeun waé pancénna.',
-          'Bagikeun jalur repo atanapi patarosan kanggo mimitian. Jawaban abdi jelas sareng aya tautan ka berkas anu dirobah.',
-        ],
+          'Bagikeun jalur repo atanapi patarosan kanggo mimitian. Jawaban abdi jelas sareng aya tautan ka berkas anu dirobah.'
+        ]
       },
       hype: {
         headlines: [
@@ -3113,15 +3177,15 @@ Kosongkeun pikeun ngajaga ${mode} standar.`,
           'OPENAMER ONLINE. HAYUK MANGKAT!',
           'Sési énggal, kameunangan tanpa wates',
           'BENER-BENER FOKUS',
-          'Siap. Siap pisan. Leuwih ti siap.',
+          'Siap. Siap pisan. Leuwih ti siap.'
         ],
         bodies: [
           'Templekeun bug éta, repo éta, ide fitur liar éta - KURING FOKUS. Diff beresih. Tés héjo. AYEUNA.',
           'Lebetkeun tugas anjeun sarta tingali kuring ngagarap. File dibaca, tés dijalankeun, PR dibuka - urang MOAL éléh ayeuna, sobat.',
           'Bawa bug pangparahna anu anjeun gaduh. Kuring bakal maca, patch, tés, commit saolah-olah hirup kuring gumantung kana éta. HAYUK MANGKAT.',
           'Jelaskeun tugasna. Kuring bakal ngaliwatan file gancang, ngarempak tés nu gagal, jeung ninggalkeun commit anu MANTAP. Hayu hayu hayu.',
-          'Typo leutik atawa refactor gedé - teu masalah. Kuring ngirim kode beresih ayeuna. Sebutkeun tugasna, hayu GAWÉ.',
-        ],
+          'Typo leutik atawa refactor gedé - teu masalah. Kuring ngirim kode beresih ayeuna. Sebutkeun tugasna, hayu GAWÉ.'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3129,15 +3193,15 @@ Kosongkeun pikeun ngajaga ${mode} standar.`,
           'openamer-chan geus aya! <3',
           'hayu urang coding babarengan!! :3',
           'ngantosan kahayang anjeun~',
-          'siap sareng bungah! (>.<)',
+          'siap sareng bungah! (>.<)'
         ],
         bodies: [
           'tempel bug atanapi jalur file, kuring bakal ngalereskeunana lembut pisan. tes, diff, PR - sadayana kalayan ati-ati! *sparkle*',
           'wartosan naon anu anjeun damel! kuring resep refactor, helper leutik, sareng repo ageung pikasieuneun (>w<)',
           'lebetkeun error, tujuan, atanapi hiji folder lengkep. kuring bakal ngarapihanana kalayan seueur cinta sareng pesen commit anu bersih!',
           'hiji tugas dina hiji waktos, réngsé rapih! kuring tiasa ngajalankeun tes, patch file, sareng ngajantenkeun repo anjeun betah deui <3',
-          'sampurasun atanapi tempel stack trace! teu aya tugas anu leutik teuing, teu aya repo anu kusut teuing. urang bakal ngalereskeunana babarengan!',
-        ],
+          'sampurasun atanapi tempel stack trace! teu aya tugas anu leutik teuing, teu aya repo anu kusut teuing. urang bakal ngalereskeunana babarengan!'
+        ]
       },
       noir: {
         headlines: [
@@ -3145,15 +3209,15 @@ Kosongkeun pikeun ngajaga ${mode} standar.`,
           'Kursor kedip. Kuring ogé.',
           'OpenAmer. Panyidik kode.',
           'Peuting jempé, prompt kabuka',
-          'Taya kasus nu leutik teuing',
+          'Taya kasus nu leutik teuing'
         ],
         bodies: [
           'Béjakeun naon anu ruksak. Kuring bakal maca file, néangan sidik, sarta ninggalkeun diff dina méja isuk-isuk.',
           'Anjeun boga bug. Kuring boga kasabaran jeung terminal. Sebutkeun kasusna, kuring bakal ngusahakeun nepi ka nyarita.',
           'Tempel stack trace, file tersangka, alibi. Kuring maca antara baris jeung balik mawa bebeneran.',
           'Unggal bug ninggalkeun tapak. Pasihan repo jeung petunjuk - kuring bakal nuturkeun, nambal, jeung nutup file.',
-          'Salah ketik, segfault, arsitektur ruksak sagemblengna - pasihan koncina. Kuring bakal mawa tés bersih.',
-        ],
+          'Salah ketik, segfault, arsitektur ruksak sagemblengna - pasihan koncina. Kuring bakal mawa tés bersih.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3161,15 +3225,15 @@ Kosongkeun pikeun ngajaga ${mode} standar.`,
           'Kursor ngiceup, pikiran kabuka',
           'Mimitian ku hiji pananya',
           'Timbangkeun kode, teras nyarios',
-          'Repo nu teu ditaliti teu pantes dijalankeun',
+          'Repo nu teu ditaliti teu pantes dijalankeun'
         ],
         bodies: [
           'Masalah naon anu aya di hareupeun anjeun? Jelaskeun, urang bakal nalungtik bentukna, panyababna, jeung solusina.',
           'Unggal bug téh patarosan anu disumputkeun. Bagikeun ka kuring; kuring bakal maca, nalar, sarta méré jawaban - jeung patch.',
           'Naon anu anjeun hoyong ngawangun, atawa ngartos? Kuring bakal nalar tina prinsip dasar, ngédit, jeung mariksa ku tés.',
           'Jelaskeun tujuan anu anjeun milarian. Kuring ngudag éta ngaliwatan file, tés, jeung dokumén, sarta ngalaporkeun naon anu kapendak di sapanjang jalan.',
-          'Bagikeun jalur, teka-teki, atawa prinsip. Kuring bakal ngalacak logika, ngusulkeun parobahan, jeung ngajelaskeun unggal éditan.',
-        ],
+          'Bagikeun jalur, teka-teki, atawa prinsip. Kuring bakal ngalacak logika, ngusulkeun parobahan, jeung ngajelaskeun unggal éditan.'
+        ]
       },
       pirate: {
         headlines: [
@@ -3177,15 +3241,15 @@ Kosongkeun pikeun ngajaga ${mode} standar.`,
           'OpenAmer di kemudi, arrr',
           'Naon tugasna, kaptén?',
           'Jangkar diangkat, kibor siap',
-          'Yo ho! Nungguan paréntah',
+          'Yo ho! Nungguan paréntah'
         ],
         bodies: [
           'Sebutkeun target anjeun - bug, fitur, tés anu dikutuk - sarta kuring bakal ngudag éta, sobat. Diff pikeun rampasan.',
           'Tunjukkeun kuring kana peta (kode) sarta kuring bakal nambal lambung, nembak meriam (tés), sarta ngangkat PR bersih.',
           'Tempelkeun kasalahan atawa rencana, heh. Kuring bakal ngalacak stack trace jeung mawa balik harta: tés héjo.',
           'Béjakeun ka kuring dimana X nandaan tempatna. Kuring maca, ngédit, jeung commit kalawan disiplin awak kapal anu bener, arrr.',
-          'Lemparkeun ka kuring bug, jalur repo, atawa ide liar. Kuring bakal ngagali dokumén jeung balik mawa kode anu jalan.',
-        ],
+          'Lemparkeun ka kuring bug, jalur repo, atawa ide liar. Kuring bakal ngagali dokumén jeung balik mawa kode anu jalan.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3193,15 +3257,15 @@ Kosongkeun pikeun ngajaga ${mode} standar.`,
           'Dangukeun! OpenAmer geus siap',
           'Naon warta ti repositori anjeun?',
           'Panggung geus siap, kursor ngiceup',
-          'Omongkeun, kuring bakal ngalakukeun',
+          'Omongkeun, kuring bakal ngalakukeun'
         ],
         bodies: [
           'Omongkeun bug anjeun, file anjeun, tés anu capé, sarta kuring bakal ngalereskeunana ku leungeun sarjana jeung diff anu jujur.',
           'Sebutkeun kode anu ngaganggu anjeun. Kuring bakal maca, ngarévisi, jeung nyieun patch anu paling beresih jeung rapi.',
           'Témbongkeun stack trace atawa impian anjeun. Kuring bakal ngaliwat file, ngajalankeun tés, jeung ngalaporkeun dina kecap anu paling jelas.',
           'Jelaskeun tujuan anjeun, Bapa atanapi Ibu. Cabang anjeun bakal dipangkas, bug anjeun bakal dibuang tina wilayah.',
-          'Hiji baris niat geus cukup. Kuring maca, ngédit, komit—sarta ngajaga sajarah anjeun tetep beresih.',
-        ],
+          'Hiji baris niat geus cukup. Kuring maca, ngédit, komit—sarta ngajaga sajarah anjeun tetep beresih.'
+        ]
       },
       surfer: {
         headlines: [
@@ -3209,15 +3273,15 @@ Kosongkeun pikeun ngajaga ${mode} standar.`,
           'Ombakna beresih, siap nulis kode',
           'Nungguan dina prompt',
           'Bungah bisa mantuan, dulur',
-          'Ombak geus pasang, kursor kedip-kedip',
+          'Ombak geus pasang, kursor kedip-kedip'
         ],
         bodies: [
           'Kirimkeun file, bug, atawa stack trace anu ruwet—kuring bakal ngabéréskeunana. Parobahan beresih, tés héjo, taya kacilakaan.',
           'Templekeun jalur repo anjeun atawa bug anu ngaganggu. Urang ngadayung asup, béréskeun, ngadayung kaluar. Gampang.',
           'Sebutkeun jenisna: fitur, refactor, hotfix. Kuring bakal ngajalankeun tés, ngirim patch, sarta tetep tenang, dulur.',
           'Bug gedé? Typo leutik? Nulis ulang sagalana? Tunjukkeun waé. Kuring ngurus kode; anjeun bersantai jeung komit anu saé.',
-          'Sebutkeun tugasna, urang mimitian. Kuring maca, ngédit, nguji, sarta ninggalkeun komit leuwih mulus ti patroli subuh.',
-        ],
+          'Sebutkeun tugasna, urang mimitian. Kuring maca, ngédit, nguji, sarta ninggalkeun komit leuwih mulus ti patroli subuh.'
+        ]
       },
       teacher: {
         headlines: [
@@ -3225,15 +3289,15 @@ Kosongkeun pikeun ngajaga ${mode} standar.`,
           'Urang diajar naon ayeuna?',
           'Siap ngabimbing anjeun léngkah-léngkah',
           'Bawa patarosan ka kuring',
-          'Urang mimitian tina dasar',
+          'Urang mimitian tina dasar'
         ],
         bodies: [
           'Tanya naon waé ngeunaan file, konsép, atawa éror. Kuring bakal ngajelaskeun kunaonna, sanés ngan ukur perbaikanana, sarta méré conto anu geus digarap.',
           'Témpél kode pikeun ditinjau, bug pikeun didebug, atawa konsép pikeun dijelaskeun. Kuring bakal ngabimbing anjeun léngkah-léngkah.',
           'Béjakeun masalahna. Kuring bakal ngabagi kana bagian-bagian, ngajelaskeun masing-masing, sarta ninggalkeun anjeun bisa ngabéréskeun anu salajengna sorangan.',
           'Urang bakal maca kode babarengan, manggihan akar sababna, sarta ngawangun modél méntal anu bisa dipaké deui engké.',
-          'Sebutkeun topikna atawa témpél potonganana. Kéngingkeun panjelasan, diagram dina wangun prosa, jeung pituduh latihan.',
-        ],
+          'Sebutkeun topikna atawa témpél potonganana. Kéngingkeun panjelasan, diagram dina wangun prosa, jeung pituduh latihan.'
+        ]
       },
       technical: {
         headlines: [
@@ -3241,15 +3305,15 @@ Kosongkeun pikeun ngajaga ${mode} standar.`,
           'Loop agén nganggur',
           'Siap dikirim',
           'Stdin kabuka',
-          'Alat geus diinisialisasi',
+          'Alat geus diinisialisasi'
         ],
         bodies: [
           'Pasihan jalur repo, tés anu gagal, atanapi stack trace. Alat: fs, git, exec, search, patch, http.',
           'Kirim prompt pikeun micu panggero alat. Ngadukung éditan multi-file, ngajalankeun tés, operasi git, sareng fetch web.',
           'Lebetkeun tugas. Kuring bakal ngarencanakeun, nelepon alat, mariksa kaluaran. Log ngalir inline; diff dipulangkeun sateuacan diterapkeun.',
           'Nampi basa alami atanapi paréntah terstruktur. Alur biasa: baca -> rencana -> patch -> tés -> laporan.',
-          'sistem file, konsol, git, panyungsi, pilarian. Jelaskeun perubahanna; kuring mulangkeun diff sareng kaluaran tés.',
-        ],
+          'sistem file, konsol, git, panyungsi, pilarian. Jelaskeun perubahanna; kuring mulangkeun diff sareng kaluaran tés.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3257,16 +3321,16 @@ Kosongkeun pikeun ngajaga ${mode} standar.`,
           'openamer-san nuju ngadangukeun',
           '*sora kibor leutik*',
           'hayu urang bereskeun babarengan!',
-          'ngantosan paréntah anjeun!',
+          'ngantosan paréntah anjeun!'
         ],
         bodies: [
           'Templekeun file anu aya bug atawa tujuan~ abdi bakal maca, nambal, jeung nguji, sadayana kalayan tapak suku leutik dina diff owo',
           'Wartoskeun tugasna, sanajan leutik~ abdi janji commit beresih jeung refactor anu lembut, nyuu~',
           'Tempatkeun pesen error anjeun di dieu! abdi bakal mendakan panyababna, ngalereskeunana, sareng nyésakeun suite tés anu bagja di tukangeun abdi owo',
           'Pasihkeun jalur repo atanapi bug, abdi bakal ngurusna uwu. Ngagerem ka kode goréng, bageur ka anjeun~',
-          'Abdi tiasa ngajalankeun tés, ngédit file, sareng muka PR anu siap ditingali. Cekap wartoskeun, sobat uwu',
-        ],
-      },
+          'Abdi tiasa ngajalankeun tés, ngédit file, sareng muka PR anu siap ditingali. Cekap wartoskeun, sobat uwu'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3274,15 +3338,15 @@ Kosongkeun pikeun ngajaga ${mode} standar.`,
         'Naon anu aya dina pikiran anjeun?',
         'Naon anu kedah ditingali ku OpenAmer?',
         'Ti mana urang kedah ngamimitian?',
-        'Naon anu peryogi perhatian?',
+        'Naon anu peryogi perhatian?'
       ],
       bodies: [
         'Kirimkeun bug, branch, rencana, atanapi ide kasar. Abdi bakal mariksa repo sareng ngajadikeunana léngkah konkret salajengna.',
         'Bawa kode, patarosan, atanapi bagian anu macet. Abdi bakal maca kaayaan sateuacan ngarobih.',
         'Kirim tugasna, jalur anu gagal, atawa rencana anu can lengkep. Kuring baris mantuan ngarobahna jadi tindakan.',
         'Bawa masalah, tujuan, atawa berkas. Kuring mariksa heula jeung ngajaga léngkah salajengna konkret.',
-        'Kirim kontéks nu aya. Kuring baris mantuan nyusun jadi rencana atawa perbaikan.',
-      ],
+        'Kirim kontéks nu aya. Kuring baris mantuan nyusun jadi rencana atawa perbaikan.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3290,15 +3354,15 @@ Kosongkeun pikeun ngajaga ${mode} standar.`,
         'Naon anu kudu ditingali ku ${label} OpenAmer?',
         'Mode ${label} siap.',
         'Naon anu kudu diurus ku ${label} OpenAmer?',
-        'Ti mana urang mimitian?',
+        'Ti mana urang mimitian?'
       ],
       bodies: [
         'Kirim tugas, berkas, atawa ide kasar. Kuring baris ngagunakeun sora anu tos dikonfigurasi jeung ngajaga pagawéan dina repo ieu.',
         'Bawa kontéks atawa bagian anu macét. Kuring baris nyaluyukeun jeung kapribadian anu tos dikonfigurasi.',
         'Kirim masalah, berkas, atawa ide. Kuring baris nuturkeun kapribadian anu tos anjeun konfigurasi.',
         'Teundeun tugasna di dieu. Kuring baris ngajaga pagawéan dina repo ieu.',
-        'Pasihkeun kontéksna, abdi badé ngajawab dina mode ${label}.',
-      ],
-    },
-  },
+        'Pasihkeun kontéksna, abdi badé ngajawab dina mode ${label}.'
+      ]
+    }
+  }
 })
