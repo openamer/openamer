@@ -1,4 +1,3 @@
-// Upstream-Derived: apps/desktop/src/app/pet-overlay/overlay-root.tsx @ 86b990fe0 (MIT)
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 
@@ -7,27 +6,31 @@ import { ThemeProvider } from '@/themes/context'
 
 import { PetOverlayApp } from './pet-overlay-app'
 
+// index.html pre-paints an opaque themed background so normal windows never
+// flash. The overlay window must be see-through, so every host layer is forced
+// transparent after that paint; a style element is used (not inline styles) so
+// the rule can carry `!important` and outrank the boot stylesheet.
+const TRANSPARENT_HOST_RULE = 'html,body,#root{background:transparent !important;}'
+
 /**
- * Boot the pet-overlay window. Loaded by the same bundle as the main app but
- * via `?win=overlay`, so it shares CSS/atoms while mounting a minimal, transparent
- * surface (no app shell, no gateway, no I18n — the bubble strings are inline).
- *
- * The index.html boot script paints an OPAQUE themed background to avoid a flash
- * in normal windows; the overlay must be see-through, so we force every host
- * layer transparent with a late, high-specificity style tag.
+ * Boot the pet-overlay window, which the shared bundle serves for `?win=overlay`
+ * so it reuses the app's CSS and atoms while mounting only a minimal surface:
+ * no app shell, no gateway, no I18n (the bubble strings are inlined).
  */
 export function mountPetOverlay(): void {
-  const style = document.createElement('style')
-  style.textContent = 'html,body,#root{background:transparent !important;}'
-  document.head.appendChild(style)
+  const transparency = document.createElement('style')
+  transparency.textContent = TRANSPARENT_HOST_RULE
+  document.head.appendChild(transparency)
 
-  const root = document.getElementById('root')
+  const host = document.getElementById('root')
 
-  if (!root) {
+  if (!host) {
     return
   }
 
-  createRoot(root).render(
+  const root = createRoot(host)
+
+  root.render(
     <StrictMode>
       <ErrorBoundary label="pet-overlay">
         <ThemeProvider>

@@ -1,21 +1,40 @@
-// Upstream-Derived: apps/desktop/src/app/hooks/use-refresh-hotkey.ts @ ac9de2e80 (MIT)
 import { useEffect, useRef } from 'react'
 
+// A bare "r" is a character, not a shortcut, when focus sits in something the
+// user can type into. Textareas/selects are not all contentEditable, so each
+// case is checked explicitly.
+function editsText(target: EventTarget | null): boolean {
+  if (!(target instanceof HTMLElement)) {
+    return false
+  }
+
+  return (
+    target.isContentEditable ||
+    target instanceof HTMLInputElement ||
+    target instanceof HTMLTextAreaElement ||
+    target instanceof HTMLSelectElement
+  )
+}
+
 /**
- * Binds the bare `r` key to a refresh action while the calling view is mounted.
- * Ignored when a modifier is held, the event repeats, or focus is in an
- * editable field (so typing "r" in a search/input never triggers it).
+ * Binds the bare `r` key to a refresh action for as long as the calling view is
+ * mounted. It deliberately stays out of the way of the user: a held modifier, an
+ * auto-repeat, or focus inside an editable field all suppress it, so typing "r"
+ * into a search box never reloads the list under the cursor.
  */
 export function useRefreshHotkey(onRefresh: () => void, enabled = true) {
-  const ref = useRef(onRefresh)
-  ref.current = onRefresh
+  // The ref carries the newest callback so the listener can be bound once per
+  // `enabled` change instead of once per render — a keypress landing between
+  // renders would otherwise hit a stale closure.
+  const latestRefresh = useRef(onRefresh)
+  latestRefresh.current = onRefresh
 
   useEffect(() => {
     if (!enabled) {
       return
     }
 
-    const onKeyDown = (event: KeyboardEvent) => {
+    const handleKeyDown = (event: KeyboardEvent) => {
       if (event.key !== 'r' && event.key !== 'R') {
         return
       }
@@ -24,23 +43,16 @@ export function useRefreshHotkey(onRefresh: () => void, enabled = true) {
         return
       }
 
-      const target = event.target as HTMLElement | null
-
-      if (
-        target?.isContentEditable ||
-        target instanceof HTMLInputElement ||
-        target instanceof HTMLTextAreaElement ||
-        target instanceof HTMLSelectElement
-      ) {
+      if (editsText(event.target)) {
         return
       }
 
       event.preventDefault()
-      ref.current()
+      latestRefresh.current()
     }
 
-    window.addEventListener('keydown', onKeyDown)
+    window.addEventListener('keydown', handleKeyDown)
 
-    return () => window.removeEventListener('keydown', onKeyDown)
+    return () => window.removeEventListener('keydown', handleKeyDown)
   }, [enabled])
 }

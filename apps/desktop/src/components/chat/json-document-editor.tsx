@@ -1,4 +1,3 @@
-// Upstream-Derived: apps/desktop/src/components/chat/json-document-editor.tsx @ 914d19b3a (MIT)
 import type * as React from 'react'
 import { type RefObject, useRef } from 'react'
 
@@ -9,8 +8,8 @@ import { Tip } from '@/components/ui/tooltip'
 import { useI18n } from '@/i18n'
 import { cn } from '@/lib/utils'
 
-// Kept a string (not a shared CSS utility): the `size-5` prefix lets
-// tailwind-merge override <Button size="icon">'s larger built-in size.
+// Kept a plain string rather than a shared CSS utility: the leading `size-5` is
+// what lets tailwind-merge override the larger geometry of <Button size="icon">.
 const ICON_BUTTON =
   'size-5 cursor-pointer rounded-[4px] text-muted-foreground/70 hover:bg-(--ui-control-active-background) hover:text-foreground'
 
@@ -30,7 +29,10 @@ interface JsonDocumentEditorProps {
   trailing?: React.ReactNode
 }
 
-/** In-memory JSON editor — not for on-disk file previews in the right rail. */
+/**
+ * An in-memory JSON buffer for chat-side documents. On-disk file previews in the
+ * right rail have their own read-only editor; this one is editable by design.
+ */
 export function JsonDocumentEditor({
   apiRef,
   className,
@@ -47,14 +49,29 @@ export function JsonDocumentEditor({
   trailing
 }: JsonDocumentEditorProps) {
   const { t } = useI18n()
-  const localApi = useRef<CodeEditorApi | null>(null)
-  const editorApi = apiRef ?? localApi
+  // Callers that drive the editor themselves pass a handle; otherwise the header
+  // buttons talk to the instance this component owns.
+  const ownApi = useRef<CodeEditorApi | null>(null)
+  const editorApi = apiRef ?? ownApi
+
+  // Formatting is a request, not a guarantee: a parse failure comes back as a
+  // value, and it is surfaced through the same callback the keyboard shortcut
+  // uses so both routes report identically.
+  const formatJson = () => {
+    const result = editorApi.current?.formatJson()
+
+    if (result && !result.ok) {
+      onFormatJsonError(result.error)
+    }
+  }
 
   return (
     <div className={cn('flex min-h-0 flex-1 flex-col overflow-hidden', className)}>
       <div className="flex h-8 shrink-0 items-center gap-2 px-3">
         {header ? (
-          <span className="flex min-w-0 items-center gap-1.5 text-[0.68rem] text-(--ui-text-tertiary)">{header}</span>
+          <span className="flex min-w-0 items-center gap-1.5 text-[0.68rem] text-(--ui-text-tertiary)">
+            {header}
+          </span>
         ) : null}
         <div className="ml-auto flex items-center gap-1">
           <Tip label={t.common.formatJson}>
@@ -62,13 +79,7 @@ export function JsonDocumentEditor({
               aria-label={t.common.formatJson}
               className={ICON_BUTTON}
               disabled={disabled}
-              onClick={() => {
-                const result = editorApi.current?.formatJson()
-
-                if (result && !result.ok) {
-                  onFormatJsonError(result.error)
-                }
-              }}
+              onClick={formatJson}
               size="icon"
               variant="ghost"
             >

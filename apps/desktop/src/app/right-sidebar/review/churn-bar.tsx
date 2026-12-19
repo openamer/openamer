@@ -1,4 +1,3 @@
-// Upstream-Derived: apps/desktop/src/app/right-sidebar/review/churn-bar.tsx @ 68680db10 (MIT)
 import { useStore } from '@nanostores/react'
 import { useMemo } from 'react'
 
@@ -6,7 +5,7 @@ import type { OpenAmerReviewFile } from '@/global'
 import { $reviewMaxChurn } from '@/store/review'
 
 // Per-row "digital rain" churn bar: a right-anchored, clipped stream of
-// Matrix-ish glyphs whose width is the file's churn relative to the biggest
+// Matrix-ish glyphs whose width is this file's churn relative to the biggest
 // changed file. Not wired in — drop `<ChurnBar file={file} />` into a review row
 // (which must be `relative isolate overflow-hidden`) to revive it.
 const GLYPHS = 'ｱｲｳｴｵｶｷｸｹｺｻｼｽｾｿﾀﾁﾂﾃﾅﾆﾇﾉﾊﾋﾌﾍﾎﾏﾐﾑﾒﾓﾔﾕﾖﾗﾘﾚﾜ0123456789:=*+<>¦'

@@ -1,4 +1,3 @@
-// Upstream-Derived: apps/desktop/src/app/right-sidebar/terminal/workspace.tsx @ 1a3b22065 (MIT)
 import { useStore } from '@nanostores/react'
 import { useEffect } from 'react'
 
@@ -13,16 +12,17 @@ interface TerminalWorkspaceProps {
   onAddSelectionToChat: (text: string, label?: string) => void
 }
 
-/** The persistent-overlay layer: the stack of live xterm instances (only these
- *  must stay in the fixed overlay, for the WebGL host). Mount/visibility is owned
- *  by PersistentTerminal (latched so shells survive hiding); the tab rail and
- *  new-terminal control live in the pane DOM — see TerminalPaneChrome. */
+/** The persistent-overlay layer: the stack of live xterm instances, and nothing
+ *  else — only these nodes have to stay inside the fixed overlay for the WebGL
+ *  host. Mounting and visibility belong to PersistentTerminal (latched, so shells
+ *  survive being hidden); the tab rail and the new-terminal control live in the
+ *  pane DOM — see TerminalPaneChrome. */
 export function TerminalWorkspace({ onAddSelectionToChat }: TerminalWorkspaceProps) {
   const terminals = useStore($terminals)
   const activeId = useStore($activeTerminalId)
   const background = useStore($backgroundStatusBySession)
 
-  // Mirror the tab selection into the agent reader (read_terminal reads it).
+  // Mirror the selected tab into the agent-side reader that read_terminal reads.
   useEffect(() => {
     const unsubscribe = $activeTerminalId.subscribe(setActiveTerminalId)
 
@@ -32,15 +32,15 @@ export function TerminalWorkspace({ onAddSelectionToChat }: TerminalWorkspacePro
     }
   }, [])
 
-  // Surface the agent's background processes as read-only tabs (once each).
-  // Live chunks stream via agent.terminal.output; the process-list snapshot also
-  // seeds/falls back so the tab never stays blank if the stream races startup.
+  // Surface the agent's background processes as read-only tabs, once each. Live
+  // chunks arrive via agent.terminal.output; the process-list snapshot is applied
+  // too, so a tab never sits blank when the stream loses the race against startup.
   useEffect(() => {
-    for (const list of Object.values(background)) {
-      for (const item of list) {
-        ensureAgentTerminal(item.id, item.title)
-        seedAgentTerminalCommand(item.id, item.title)
-        syncAgentTerminalSnapshot(item.id, item.output ?? '')
+    for (const processes of Object.values(background)) {
+      for (const proc of processes) {
+        ensureAgentTerminal(proc.id, proc.title)
+        seedAgentTerminalCommand(proc.id, proc.title)
+        syncAgentTerminalSnapshot(proc.id, proc.output ?? '')
       }
     }
   }, [background])
