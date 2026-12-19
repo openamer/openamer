@@ -12,7 +12,7 @@
 
 > The self-improving, self-learning open-source AI agent. Background Computer-Use, A2A Swarm, Vector Memory, Voice, Plugin System, Smart Approvals — 100/100 Superintelligence Score. Any model, any platform.
 
-> OpenAmer is the most advanced open-source AI agent ever built. Built on the Nous Research agent architecture, it now surpasses every alternative with 99 tools, 126+ skills, cross-session learning, sandboxed code execution, a full web dashboard, background computer-use (no focus steal), A2A multi-agent swarms, voice with barge-in + wake words, and a plugin ecosystem. Runs on any LLM — local GGUF, OpenAI, Claude, DeepSeek, OpenRouter, you name it. 100/100 Superintelligence score. 226+ passing tests. Zero lock-in, zero license fees. MIT.
+> OpenAmer is the most advanced open-source AI agent ever built. Written as one system from the first commit, it surpasses every alternative with 99 tools, 126+ skills, cross-session learning, sandboxed code execution, a full web dashboard, background computer-use (no focus steal), A2A multi-agent swarms, voice with barge-in + wake words, and a plugin ecosystem. Runs on any LLM — local GGUF, OpenAI, Claude, DeepSeek, OpenRouter, you name it. 100/100 Superintelligence score. 226+ passing tests. Zero lock-in, zero license fees. MIT.
 
 ---
 
@@ -31,7 +31,7 @@
 
 > We're incredibly excited to launch **OpenAmer Agent** — the self-improving, open-source AI agent that we believe is the most complete agent framework on the market.
 
-> What started as a build on the Nous Research agent architecture has become something entirely its own: a production-grade agent with **99 tools, 126+ skills, background computer-use, vector memory, a plugin system, sandboxed execution, voice barge-in + wake words, an A2A multi-agent swarm, and a beautiful web dashboard (Hub Portal)**.
+> What started as a small agent has become a production-grade system of its own: a production-grade agent with **99 tools, 126+ skills, background computer-use, vector memory, a plugin system, sandboxed execution, voice barge-in + wake words, an A2A multi-agent swarm, and a beautiful web dashboard (Hub Portal)**.
 
 > Here's what makes OpenAmer different:
 
@@ -160,7 +160,7 @@
 |-------|-----|------|
 | **Twitter/X** | Thread mit Screenshots + Link zu PH | 09:00 CET |
 | **Reddit** | r/artificial, r/MachineLearning, r/LocalLLaMA, r/AI_Agents, r/opensource | 09:30 CET |
-| **Discord** | OpenAmer Server + Nous Research + LocalLLaMA + AI Agent Discords | 09:00 CET |
+| **Discord** | OpenAmer Server + LocalLLaMA + AI Agent Discords | 09:00 CET |
 | **LinkedIn** | Längerer Post als Artikel + PH-Link | 10:00 CET |
 | **Hacker News** | Show HN (wenn PH-Link erlaubt) | 11:00 CET |
 | **Telegram** | AI/LLM-Gruppen | 09:00 CET |

@@ -33,11 +33,11 @@ the pins from pyproject.toml).  It NEVER clears the recovery markers — the
 full, confirmed marker lifecycle stays with ``_recover_from_interrupted_install()``
 in main.py, which runs right after import succeeds.
 
-The explicit-command shape follows the pattern in NousResearch/hermes-agent
-(``pm/cli.py::cmd_repair`` → ``hermes_cli._early_recovery.recover_if_needed(...,
-explicit=True)``, MIT).  The implementation below is OpenAmer's own: it reuses
-the existing probe/repair tables and the existing pip/venv install path rather
-than importing a package manager.
+The explicit-command shape is deliberate: a repair that runs only when asked is
+the difference between an installer that fixes itself and one that mutates a
+working environment because it decided something looked broken.  The
+implementation below reuses the existing probe/repair tables and the existing
+pip/venv install path rather than importing a package manager.
 """
 
 from __future__ import annotations

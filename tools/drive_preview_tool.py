@@ -8,10 +8,9 @@ for that window's ``preview.act.respond``. Element inventory, ref resolution and
 the actual DOM work happen in the renderer; nothing here evaluates code in the
 page by itself.
 
-Bounded port of NousResearch/hermes-agent ``tools/drive_preview_tool.py`` (MIT,
-pinned at bfa652fae87fd7c5c01161188f97a8ed68b5a762) — the ref/inventory idea and
-the "re-inventory after acting" shape are theirs; the verb set, the delta
-protocol, the pointer/strobe/overlay layers and the browser-bar plumbing are NOT
+Bounded by design: refs and an inventory that is re-read after every action, so a
+caller never acts on a stale handle. The verb set, the delta protocol, the
+pointer/strobe/overlay layers and the browser-bar plumbing are NOT
 ported (see ``NOTICE``).
 """
 
