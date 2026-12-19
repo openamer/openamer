@@ -1,29 +1,31 @@
-// Upstream-Derived: apps/desktop/src/store/provider-collapse.ts @ e89bc58a5 (MIT)
 import { Codecs, persistentAtom } from '@/lib/persisted'
 
+// Which provider groups the model picker renders folded shut. One global key on
+// purpose: folding a group is a property of how this person likes to read a
+// dropdown, not of any single profile's model configuration, so it must survive
+// a profile switch the way a window size would.
 const STORAGE_KEY = 'openamer.desktop.collapsed-providers'
 
-/** Set of provider slugs whose model groups are currently collapsed in the
- *  model picker dropdown. Persisted to localStorage globally — this is a
- *  presentation-layer preference, not a per-profile setting.
+/**
+ * Slugs of collapsed providers, oldest collapse first.
  *
- *  We deliberately do NOT prune this set when the active provider catalog
- *  changes (e.g. profile switch, Refresh Models, API key revoked). The catalog
- *  the picker renders is profile-scoped (`getGlobalModelOptions` routes through
- *  `profileScoped()`), so pruning against only the active catalog would delete
- *  a user's collapse preference every time they switch to a profile whose
- *  configured providers don't include it — silently losing state across what
- *  is otherwise a pure presentational toggle.
- *
- *  Provider slugs come from a small bounded configured set (not user input),
- *  so dead entries in the array cost a few bytes and have no observable effect:
- *  the render loop only visits providers present in the active `groups`, and
- *  `collapsedProviders.includes(slug)` against an absent slug is a no-op.
+ * Entries are never reconciled against the currently configured provider list.
+ * The picker's catalog is profile-scoped, so a slug can legitimately be stale
+ * for the active profile while still meaning something for the next one.
+ * Pruning against the live catalog would therefore throw away a real preference
+ * on every switch and silently re-expand groups the user had folded. Stale slugs
+ * are also cheap to keep: they are drawn from a small bounded set of known
+ * provider names, never from arbitrary user text, and a stale slug simply never
+ * matches anything the picker iterates over.
  */
 export const $collapsedProviders = persistentAtom<string[]>(STORAGE_KEY, [], Codecs.stringArray)
 
-/** Toggle a provider slug in/out of the collapsed set. */
+/** Fold a provider group if it is open, unfold it if it is folded. */
 export function toggleCollapsedProvider(slug: string): void {
-  const current = $collapsedProviders.get()
-  $collapsedProviders.set(current.includes(slug) ? current.filter(s => s !== slug) : [...current, slug])
+  const collapsed = $collapsedProviders.get()
+  const remaining = collapsed.filter(entry => entry !== slug)
+
+  // The filter only shortens the list when the slug was in it, so a changed
+  // length is the "already folded, unfold it" case; otherwise append.
+  $collapsedProviders.set(remaining.length === collapsed.length ? [...collapsed, slug] : remaining)
 }

@@ -1,4 +1,3 @@
-// Upstream-Derived: apps/desktop/src/store/session-switcher.test.ts @ ab5f1a1f1 (MIT)
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 
 import type { SessionInfo } from '@/types/openamer'
@@ -17,14 +16,18 @@ import {
   SWITCHER_REVEAL_MS
 } from './session-switcher'
 
-const session = (id: string): SessionInfo => ({ id }) as SessionInfo
+// The store only ever reads `id` and `last_active`; a partial cast keeps the
+// fixtures focused on the switcher's own behaviour.
+const stubSession = (id: string): SessionInfo => ({ id }) as SessionInfo
 
 const seed = (ids: string[], selected: null | string) => {
-  $sessions.set(ids.map(session))
+  $sessions.set(ids.map(stubSession))
   $selectedStoredSessionId.set(selected)
 }
 
-const tabTap = (direction: 1 | -1 = 1) => {
+// One complete Ctrl+Tab tap: press, ask the switcher where Ctrl+Tab should land,
+// release. The target is returned so a case can assert on the jump directly.
+const tapTab = (direction: 1 | -1 = 1) => {
   onSwitcherTabDown()
   const target = openOrAdvanceSwitcher(direction)
   onSwitcherTabUp()
@@ -54,7 +57,7 @@ describe('openOrAdvanceSwitcher', () => {
   it('jumps immediately on a quick Tab tap without opening the HUD', () => {
     seed(['a', 'b', 'c'], 'a')
 
-    expect(tabTap()).toBe('b')
+    expect(tapTab()).toBe('b')
     expect($switcherOpen.get()).toBe(false)
     expect(commitOnCtrlUp()).toBeNull()
   })
@@ -63,7 +66,7 @@ describe('openOrAdvanceSwitcher', () => {
     vi.useFakeTimers()
     seed(['a', 'b', 'c'], 'a')
 
-    tabTap()
+    tapTab()
     vi.advanceTimersByTime(SWITCHER_REVEAL_MS)
 
     expect($switcherOpen.get()).toBe(false)
@@ -84,7 +87,7 @@ describe('openOrAdvanceSwitcher', () => {
   it('opens on a second Tab while Ctrl is still down', () => {
     seed(['a', 'b', 'c'], 'a')
 
-    expect(tabTap()).toBe('b')
+    expect(tapTab()).toBe('b')
     onSwitcherTabDown()
     openOrAdvanceSwitcher(1)
     onSwitcherTabUp()
@@ -96,7 +99,7 @@ describe('openOrAdvanceSwitcher', () => {
   it('commits the HUD highlight on Ctrl up', () => {
     seed(['a', 'b', 'c'], 'a')
 
-    expect(tabTap()).toBe('b')
+    expect(tapTab()).toBe('b')
     onSwitcherTabDown()
     openOrAdvanceSwitcher(1)
     onSwitcherTabUp()
@@ -108,8 +111,8 @@ describe('openOrAdvanceSwitcher', () => {
 describe('slotSessionId', () => {
   it('reads the armed snapshot while browsing is pending', () => {
     seed(['a', 'b', 'c'], 'a')
-    tabTap()
-    $sessions.set([session('x')])
+    tapTab()
+    $sessions.set([stubSession('x')])
 
     expect(slotSessionId(2)).toBe('b')
   })

@@ -1,3 +1,6 @@
+// Provider registry and the single entry point the renderer calls. Detection is
+// pure and synchronous, so it can run on every render without side effects.
+
 import { instagram } from './instagram'
 import { maps } from './maps'
 import { pinterest } from './pinterest'
@@ -10,49 +13,43 @@ import { youtube } from './youtube'
 
 export type { EmbedDescriptor, EmbedProvider, EmbedRenderer, FrameEmbed, TweetEmbed } from './types'
 
-/**
- * Every provider, in no meaningful order: their hosts are disjoint, so at most one
- * of them can ever return a descriptor for a given URL.
- */
-const MATCHERS: EmbedMatcher[] = [
-  youtube,
-  vimeo,
-  instagram,
-  pinterest,
-  tiktok,
-  twitter,
-  spotify,
-  maps
-]
+/** No two providers claim the same host, so the first match is the only match. */
+const MATCHERS: readonly EmbedMatcher[] = [youtube, vimeo, instagram, pinterest, tiktok, twitter, spotify, maps]
 
-/** An embeddable URL is an absolute http(s) one, and nothing else. */
-function parseHttpUrl(raw: string): URL | null {
+/** Parse a candidate link, keeping only the two schemes a frame may load. */
+function toUrl(raw: string): URL | null {
   try {
     const url = new URL(raw)
 
-    return url.protocol === 'http:' || url.protocol === 'https:' ? url : null
+    return url.protocol === 'https:' || url.protocol === 'http:' ? url : null
   } catch {
     return null
   }
 }
 
 /**
- * Resolve a URL to a rich-embed descriptor, or null when no provider claims it.
- *
- * Pure and synchronous, so it is safe to call during render -- no effect and no
- * memoisation needed. The reduce stops calling matchers as soon as one answers.
+ * Resolve a link to its rich-embed descriptor, or null when nothing claims it.
+ * Pure and synchronous — safe to call during render.
  */
 export function detectEmbed(rawUrl: string | null | undefined): EmbedDescriptor | null {
-  const url = rawUrl ? parseHttpUrl(rawUrl) : null
+  const url = rawUrl ? toUrl(rawUrl) : null
 
   if (!url) {
     return null
   }
 
-  return MATCHERS.reduce<EmbedDescriptor | null>((found, match) => found ?? match(url), null)
+  for (const matcher of MATCHERS) {
+    const descriptor = matcher(url)
+
+    if (descriptor) {
+      return descriptor
+    }
+  }
+
+  return null
 }
 
-/** Whether any provider can render this URL as an embed. */
+/** Whether a link renders as a rich embed rather than as a plain link. */
 export function isEmbeddableUrl(rawUrl: string | null | undefined): boolean {
   return detectEmbed(rawUrl) !== null
 }

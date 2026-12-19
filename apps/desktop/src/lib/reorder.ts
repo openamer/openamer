@@ -1,34 +1,34 @@
 /**
- * THE reorder feel — one primitive for every horizontal drag-to-reorder strip
- * (profile rail squares, pane tab chips, and whatever comes next). Reorder
- * surfaces must read identically:
+ * The single source of truth for how a horizontal drag-to-reorder strip feels:
+ * profile rail squares, pane tab chips, and anything added later. Every reorder
+ * surface reads the same way —
  *
- *  - the dragged item GLIDES BETWEEN SNAPPED SLOTS (it steps cell-to-cell on
- *    the snappier drag transition, never floats freely),
- *  - displaced neighbors spring aside on the slower rail transition,
- *  - both use the same easeOutBack overshoot,
- *  - a haptic tick marks each slot crossing, a success pulse the commit.
+ *  - the item being dragged jumps from slot to slot on the snappier drag
+ *    transition instead of floating smoothly under the pointer,
+ *  - the neighbours it displaces spring out of the way on the slower rail
+ *    transition,
+ *  - both share the easeOutBack overshoot so nothing looks mismatched,
+ *  - a selection tick fires per slot crossing and a success pulse on commit.
  *
- * Consumers differ in machinery (dnd-kit for the profile rail, the layout
- * tree's pointer-capture drag for tabs) but share these exact parameters.
+ * The mechanisms differ per surface (dnd-kit on the profile rail, pointer
+ * capture in the layout tree's tab strip) but the timings must not.
  */
-// Upstream-Derived: apps/desktop/src/lib/reorder.ts @ 7f74b324c (MIT)
 
 import { triggerHaptic } from '@/lib/haptics'
 
-/** easeOutBack — a little overshoot so items spring into their slot. */
+/** easeOutBack: overshoots slightly, so an item lands with a small spring. */
 export const REORDER_SPRING = 'cubic-bezier(0.34, 1.56, 0.64, 1)'
 
-/** Displaced neighbors reflow on this (dnd-kit object + CSS string forms). */
+/** Displaced neighbours reflow on this, in both dnd-kit and CSS-string form. */
 export const REORDER_RAIL_DURATION_MS = 300
 export const REORDER_RAIL_TRANSITION = { duration: REORDER_RAIL_DURATION_MS, easing: REORDER_SPRING }
 export const REORDER_RAIL_TRANSITION_CSS = `transform ${REORDER_RAIL_DURATION_MS}ms ${REORDER_SPRING}`
 
-/** The dragged item glides between snapped slots on this (snappier). */
+/** The held item hops between slots on this — deliberately quicker than the rail. */
 export const REORDER_DRAG_TRANSITION_CSS = `transform 200ms ${REORDER_SPRING}`
 
-/** Tick each time the drag crosses into a new slot. */
+/** Fired whenever the drag crosses into a different slot. */
 export const reorderStepHaptic = () => triggerHaptic('selection')
 
-/** Satisfying confirm on a committed reorder. */
+/** Fired once, when a reorder is committed. */
 export const reorderCommitHaptic = () => triggerHaptic('success')

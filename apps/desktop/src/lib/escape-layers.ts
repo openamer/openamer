@@ -1,51 +1,54 @@
 /**
- * Ordered Escape ownership for the app's transient window-level layers.
+ * A single ordering for Escape across the app's transient window-level layers.
  *
- * Several surfaces bind their own `window` `keydown` Escape handler (narrow-pane
- * reveal, layout edit mode, the zone editor, full-page overlays). Without a
- * shared order a single Escape fired all of them at once — closing a pinned
- * pane *and* exiting edit mode, or dismissing an overlay *and* the pane beneath
- * it. Radix dialogs already stop propagation / preventDefault, so this is only
- * about the app's own handlers.
+ * Narrow-pane reveal, layout edit mode, the zone editor and full-page overlays
+ * each bind their own `window` `keydown` handler for Escape. With no shared order
+ * one Escape press hit all of them at once — closing a pinned pane *and* leaving
+ * edit mode, or dismissing an overlay *and* the pane underneath. Radix dialogs
+ * already call stopPropagation / preventDefault, so this ordering only governs
+ * the app's own handlers.
  *
- * Contract for a layer handler:
- *   1. bail if `event.defaultPrevented` (a higher, propagation-stopping layer
- *      — a Radix dialog — already handled it);
- *   2. bail unless `isTopEscapeLayer(myPriority)` (a higher app layer is open);
- *   3. otherwise act and `event.preventDefault()`.
+ * What a layer handler owes the contract:
+ *   1. do nothing if `event.defaultPrevented` — a propagation-stopping layer
+ *      above it (a Radix dialog) already handled the key;
+ *   2. do nothing unless `isTopEscapeLayer(myPriority)` — something above is open;
+ *   3. otherwise act, and `event.preventDefault()`.
  *
- * A layer registers its priority (via `pushEscapeLayer`) only while it's open.
+ * A layer registers (through `pushEscapeLayer`) only while it is actually open.
  */
-// Upstream-Derived: apps/desktop/src/lib/escape-layers.ts @ 7f74b324c (MIT)
 
-// Higher number = closer to the user. Gaps leave room to slot new layers.
+// Larger means closer to the user. The gaps are intentional: new layers can be
+// slotted in later without renumbering the existing ones.
 export const ESCAPE_PRIORITY = {
   narrowOverlay: 10,
   layoutEdit: 20,
   zoneEditor: 30,
   overlay: 40,
-  // An in-flight pane drag: Esc means "abort the drag", never ALSO exit edit
-  // mode / close the overlay the drag started over. Registered only for the
-  // drag's few-hundred-ms lifetime (drag-session.ts).
+  // An in-flight pane drag: Escape means "abort this drag" and must not also
+  // exit edit mode or close the overlay the drag began over. Registered only for
+  // the drag's few-hundred-millisecond lifetime (drag-session.ts).
   drag: 50
 } as const
 
-const active = new Map<symbol, number>()
+// Keyed by an opaque token rather than the priority, so two layers of equal
+// priority both stay registered and both release independently.
+const openLayers = new Map<symbol, number>()
 
-/** Register a layer as open; call the returned disposer when it closes. */
+/** Mark a layer as open. Call the returned function when it closes. */
 export function pushEscapeLayer(priority: number): () => void {
-  const key = Symbol('escape-layer')
-  active.set(key, priority)
+  const token = Symbol('escape-layer')
+
+  openLayers.set(token, priority)
 
   return () => {
-    active.delete(key)
+    openLayers.delete(token)
   }
 }
 
-/** True when no open layer outranks `priority`, so its handler should act. */
+/** True when no open layer outranks `priority`, meaning its handler should act. */
 export function isTopEscapeLayer(priority: number): boolean {
-  for (const p of active.values()) {
-    if (p > priority) {
+  for (const openPriority of openLayers.values()) {
+    if (openPriority > priority) {
       return false
     }
   }

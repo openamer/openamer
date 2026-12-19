@@ -1,55 +1,104 @@
-// Upstream-Derived: apps/desktop/src/components/assistant-ui/embeds/providers/maps.ts @ 81ac562bf (MIT)
+// Map embeds — Google Maps and OpenStreetMap.
+//
+// Both providers publish a keyless iframe endpoint, so this matcher only has to
+// read the location out of a shared link and re-address it to that endpoint.
+// Nothing here contacts either provider; the frame renders lazily.
+
 import { bareHost, type EmbedMatcher, type FrameEmbed } from './types'
 
-// `@lat,lng` (optionally `,<zoom>z`) as it appears in Google Maps URLs.
-const LATLNG_RE = /@(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)(?:,(\d+(?:\.\d+)?)z)?/
+/** Both map frames share one box, so it lives in a single constant. */
+const MAP_FRAME = { aspectRatio: 16 / 10, maxWidth: 640 } as const
+
+/** Shortest exact decimal form of a coordinate (`-74.0060` becomes `-74.006`). */
+function coordinate(value: number): string {
+  return String(Number(value.toFixed(7)))
+}
+
+/**
+ * Google fronts Maps under many domains: `google.com`, `google.de`, but also
+ * `maps.google.co.uk`. Accept the apex `google.<tld>` form and any subdomain of
+ * it; anything else falls through to no match.
+ */
+function isGoogleHost(host: string): boolean {
+  return host.startsWith('google.') || host.includes('.google.')
+}
+
+/** `@<lat>,<lng>[,<zoom>z]` — the viewport Google writes into a Maps path. */
+function readViewport(path: string): { lat: number; lng: number; zoom: number | null } | null {
+  const at = path.indexOf('@')
+
+  if (at === -1) {
+    return null
+  }
+
+  const [latRaw = '', lngRaw = '', zoomRaw = ''] = path.slice(at + 1).split('/')[0].split(',')
+  const lat = Number(latRaw)
+  const lng = Number(lngRaw)
+
+  if (latRaw === '' || lngRaw === '' || !Number.isFinite(lat) || !Number.isFinite(lng)) {
+    return null
+  }
+
+  const zoom = Number(zoomRaw.replace(/z$/i, ''))
+
+  return { lat, lng, zoom: zoomRaw !== '' && Number.isFinite(zoom) ? Math.round(zoom) : null }
+}
+
+/** The `<name>` of a `/maps/place/<name>/` link, in plain text. */
+function readPlace(path: string): string | null {
+  const segments = path.split('/').filter(Boolean)
+  const index = segments.indexOf('place')
+  const raw = index === -1 ? '' : segments[index + 1] || ''
+
+  if (raw === '') {
+    return null
+  }
+
+  const spaced = raw.replace(/\+/g, ' ')
+
+  try {
+    return decodeURIComponent(spaced)
+  } catch {
+    return spaced
+  }
+}
 
 function googleMapsEmbed(url: URL): FrameEmbed | null {
   const host = bareHost(url.hostname)
 
-  if (host !== 'google.com' && host !== 'maps.google.com' && !host.startsWith('google.')) {
+  if (!isGoogleHost(host)) {
     return null
   }
 
-  const isMapsPath = host.startsWith('maps.') || url.pathname.startsWith('/maps')
-
-  if (!isMapsPath) {
+  // Either the `maps.` subdomain or a `/maps/...` path marks a Maps link; a
+  // plain `google.com/search` link is not one and matches no provider.
+  if (!host.startsWith('maps.') && !url.pathname.startsWith('/maps')) {
     return null
   }
 
-  // Prefer explicit coordinates; then a `q=` query; then a `/place/<name>`.
-  const coords = url.pathname.match(LATLNG_RE)
-  const placeName = url.pathname.match(/\/place\/([^/@]+)/)
-  const query = url.searchParams.get('q') || url.searchParams.get('query')
-  let q = ''
-  let zoom = ''
+  const viewport = readViewport(url.pathname)
+  const named = url.searchParams.get('q') || url.searchParams.get('query') || readPlace(url.pathname)
 
-  if (coords) {
-    q = `${coords[1]},${coords[2]}`
-    zoom = coords[3] ? String(Math.round(Number(coords[3]))) : ''
-  } else if (query) {
-    q = query
-  } else if (placeName) {
-    q = decodeURIComponent(placeName[1].replace(/\+/g, ' '))
-  }
+  // A viewport pins an exact point; `q=` and `/place/` only name one, which the
+  // embed still resolves server-side.
+  const target = viewport ? `${coordinate(viewport.lat)},${coordinate(viewport.lng)}` : named
 
-  if (!q) {
+  if (target === null || target === '') {
     return null
   }
 
-  // `output=embed` is the long-standing keyless Maps embed surface.
-  const params = new URLSearchParams({ output: 'embed', q })
+  const params = new URLSearchParams({ output: 'embed', q: target })
+  const zoom = viewport?.zoom ?? null
 
-  if (zoom) {
-    params.set('z', zoom)
+  if (zoom !== null) {
+    params.set('z', String(zoom))
   }
 
   return {
-    aspectRatio: 16 / 10,
+    ...MAP_FRAME,
     embedUrl: `https://maps.google.com/maps?${params.toString()}`,
-    id: `googlemaps:${q}${zoom ? `@${zoom}` : ''}`,
+    id: `googlemaps:${target}${zoom === null ? '' : `@${zoom}`}`,
     label: 'Google Maps',
-    maxWidth: 640,
     provider: 'googlemaps',
     renderer: 'frame',
     sourceUrl: url.toString()
@@ -61,36 +110,56 @@ function openStreetMapEmbed(url: URL): FrameEmbed | null {
     return null
   }
 
-  // State lives in the fragment: `#map=<zoom>/<lat>/<lng>`.
-  const match = url.hash.match(/map=(\d+(?:\.\d+)?)\/(-?\d+(?:\.\d+)?)\/(-?\d+(?:\.\d+)?)/)
+  // OSM keeps its whole viewport in the fragment: `#map=<zoom>/<lat>/<lng>`.
+  // Read it as query parameters so extra fragment keys (`layers`, ...) are
+  // harmless instead of breaking the parse.
+  const fragment = new URLSearchParams(url.hash.replace(/^#/, ''))
+  const [zoomRaw = '', latRaw = '', lngRaw = ''] = (fragment.get('map') || '').split('/')
+  const zoom = Number(zoomRaw)
+  const lat = Number(latRaw)
+  const lng = Number(lngRaw)
 
-  if (!match) {
+  if (zoomRaw === '' || latRaw === '' || lngRaw === '') {
     return null
   }
 
-  const zoom = Number(match[1])
-  const lat = Number(match[2])
-  const lng = Number(match[3])
-  // Degrees spanned at this zoom; halved for the bbox half-extent.
-  const lonDelta = 360 / 2 ** zoom
-  const latDelta = lonDelta / 2
+  if (!Number.isFinite(zoom) || !Number.isFinite(lat) || !Number.isFinite(lng)) {
+    return null
+  }
 
-  const bbox = [lng - lonDelta / 2, lat - latDelta / 2, lng + lonDelta / 2, lat + latDelta / 2]
-    .map(value => value.toFixed(5))
+  // Span the frame covers, derived from the tile grid: 2^zoom tiles of 256 px
+  // across 360 degrees, scaled to the frame box. Deriving it from the frame
+  // instead of guessing an offset keeps the bbox consistent with the requested
+  // zoom, so the marker sits where the link said it would.
+  const worldPx = 256 * 2 ** zoom
+  const lonSpan = (MAP_FRAME.maxWidth / worldPx) * 360
+  const latSpan = lonSpan / MAP_FRAME.aspectRatio
+  const position = { lat: coordinate(lat), lng: coordinate(lng) }
+
+  const bbox = [
+    lng - lonSpan / 2,
+    lat - latSpan / 2,
+    lng + lonSpan / 2,
+    lat + latSpan / 2
+  ]
+    .map(edge => edge.toFixed(5))
     .join(',')
 
-  const params = new URLSearchParams({ bbox, layer: 'mapnik', marker: `${lat},${lng}` })
+  const params = new URLSearchParams({
+    bbox,
+    layer: 'mapnik',
+    marker: `${position.lat},${position.lng}`
+  })
 
   return {
-    aspectRatio: 16 / 10,
+    ...MAP_FRAME,
     embedUrl: `https://www.openstreetmap.org/export/embed.html?${params.toString()}`,
-    id: `openstreetmap:${lat},${lng}@${zoom}`,
+    id: `openstreetmap:${position.lat},${position.lng}@${zoom}`,
     label: 'OpenStreetMap',
-    maxWidth: 640,
     provider: 'openstreetmap',
     renderer: 'frame',
     sourceUrl: url.toString()
   }
 }
 
-export const maps: EmbedMatcher = url => googleMapsEmbed(url) || openStreetMapEmbed(url)
+export const maps: EmbedMatcher = url => googleMapsEmbed(url) ?? openStreetMapEmbed(url)

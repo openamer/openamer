@@ -1,31 +1,36 @@
 'use client'
-// Upstream-Derived: apps/desktop/src/components/assistant-ui/embeds/scroll-gate.tsx @ 0c190083c (MIT)
 
 import { useEffect, useState } from 'react'
 
 import { cn } from '@/lib/utils'
 
-/** Block wheel until ⌘/Ctrl so map embeds don't hijack transcript scroll. */
+/**
+ * Wheel guard for interactive frames (maps).
+ *
+ * The overlay sits on top of the frame and is transparent; it is present only
+ * while no modifier is held, so a normal wheel gesture keeps scrolling the
+ * transcript and ⌘/Ctrl hands the gesture to the map.
+ */
 export function ScrollGate() {
-  const [active, setActive] = useState(false)
+  const [modifierHeld, setModifierHeld] = useState(false)
 
   useEffect(() => {
-    const sync = (event: KeyboardEvent) => setActive(event.metaKey || event.ctrlKey)
-    const clear = () => setActive(false)
+    const track = (event: KeyboardEvent) => setModifierHeld(event.metaKey || event.ctrlKey)
+    const release = () => setModifierHeld(false)
 
-    window.addEventListener('keydown', sync)
-    window.addEventListener('keyup', sync)
-    window.addEventListener('blur', clear)
+    window.addEventListener('keydown', track)
+    window.addEventListener('keyup', track)
+    window.addEventListener('blur', release)
 
     return () => {
-      window.removeEventListener('keydown', sync)
-      window.removeEventListener('keyup', sync)
-      window.removeEventListener('blur', clear)
+      window.removeEventListener('keydown', track)
+      window.removeEventListener('keyup', track)
+      window.removeEventListener('blur', release)
     }
   }, [])
 
   return (
-    <div className={cn('group/gate absolute inset-0', active ? 'pointer-events-none' : 'pointer-events-auto')}>
+    <div className={cn('group/gate absolute inset-0', modifierHeld ? 'pointer-events-none' : 'pointer-events-auto')}>
       <span className="pointer-events-none absolute bottom-2 left-2 rounded-md bg-black/55 px-1.5 py-0.5 text-[0.625rem] font-medium text-white opacity-0 transition-opacity group-hover/embed:opacity-100">
         Hold ⌘ to zoom
       </span>
