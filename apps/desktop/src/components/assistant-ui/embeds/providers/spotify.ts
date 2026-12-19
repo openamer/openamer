@@ -1,40 +1,34 @@
+// Spotify's player iframe only comes in two heights: compact and full. Anything
+// between them pads the card with grey, so every embed type is pinned to the
+// compact box — no dead space, one size to reason about.
+
 import { bareHost, type EmbedMatcher } from './types'
 
-/**
- * Spotify's embed has exactly two layouts: compact (<= 152) and full (352). An
- * in-between height renders the compact player and pads the rest with grey, so every
- * type snaps to the compact height -- tight, no dead space.
- */
-const COMPACT_HEIGHT = 152
+const COMPACT = { height: 152, maxWidth: 480 } as const
 
-/** The content types that have their own embed route. */
-const EMBED_TYPES = new Set(['album', 'artist', 'episode', 'playlist', 'show', 'track'])
-
-/** A Spotify id is alphanumeric. */
-const isSpotifyId = (value: string) => /^[A-Za-z0-9]+$/.test(value)
-
-/** `/intl-de/track/...` carries a locale prefix that the embed route does not take. */
-function withoutLocalePrefix(segments: string[]): string[] {
-  return segments[0]?.startsWith('intl-') ? segments.slice(1) : segments
-}
+/** Path segments Spotify serves an embeddable player for. */
+const EMBEDDABLE = new Set(['album', 'artist', 'episode', 'playlist', 'show', 'track'])
 
 export const spotify: EmbedMatcher = url => {
   if (bareHost(url.hostname) !== 'open.spotify.com') {
     return null
   }
 
-  const [type = '', id = ''] = withoutLocalePrefix(url.pathname.split('/').filter(Boolean))
+  // A shared link may carry a market prefix (`/intl-de/track/...`); the player
+  // URL never does, so it is dropped here.
+  const segments = url.pathname.split('/').filter(Boolean)
+  const offset = segments[0]?.startsWith('intl-') ? 1 : 0
+  const [type = '', id = ''] = segments.slice(offset)
 
-  if (!EMBED_TYPES.has(type) || !isSpotifyId(id)) {
+  if (!EMBEDDABLE.has(type) || !/^[A-Za-z0-9]+$/.test(id)) {
     return null
   }
 
   return {
+    ...COMPACT,
     embedUrl: `https://open.spotify.com/embed/${type}/${id}`,
-    height: COMPACT_HEIGHT,
     id: `spotify:${type}:${id}`,
     label: 'Spotify',
-    maxWidth: 480,
     provider: 'spotify',
     renderer: 'frame',
     sourceUrl: url.toString()
