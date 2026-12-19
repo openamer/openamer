@@ -15,9 +15,8 @@ readback), so the gateway also installs a *blocking* requester via
 request reaches one window, that window answers with a ``*.respond`` RPC, and
 any other window's answer is rejected as cross-session.
 
-The blocking requester shape is derived from NousResearch/hermes-agent
-(``tools/desktop_ui.py``, MIT, pinned at bfa652fae87fd7c5c01161188f97a8ed68b5a762);
-see ``NOTICE``.
+The blocking requester shape is what makes the RPC safe to call from a
+synchronous tool: one request, one window, one answer, no event loop to poll.
 """
 
 import json
