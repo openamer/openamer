@@ -1,24 +1,35 @@
 /**
- * Strip terminal bracketed-paste leaks and repeated artifact tails from composer
- * text before it is shown in the UI or sent to the gateway.
+ * Last-line cleanup for composer text, applied before it is rendered and again
+ * before it is submitted or saved as a draft.
  *
- * Mirrors openamer_cli/input_sanitize.py (CLI/TUI gateway defensive path).
+ * Two unrelated kinds of damage are repaired: bracketed-paste wrapper markers
+ * that survive a copy out of a terminal, and a long repeated tail of the desktop
+ * paste corruption described in #62557.
+ *
+ * Behaviour mirrors openamer_cli/input_sanitize.py — the CLI/TUI gateway's own
+ * defensive path. The two are meant to strip exactly the same bytes.
  */
-// Upstream-Derived: apps/desktop/src/lib/composer-input-sanitize.ts @ 93808ca6a (MIT)
 
-const BRACKETED_PASTE_BOUNDARY_START = /(^|[\s\n>:\])])\[200~/g
-const BRACKETED_PASTE_BOUNDARY_END = /\[201~(?=$|[\s\n<[():;.,!?])/g
-const BRACKETED_PASTE_DEGRADED_START = /(^|[\s\n>:\])])00~/g
-const BRACKETED_PASTE_DEGRADED_END = /01~(?=$|[\s\n<[():;.,!?])/g
+// A wrapper marker is only recognized when it sits next to a boundary character,
+// so text somebody actually typed (a bare "[200~") is never eaten. The "degraded"
+// pair covers the case where the ESC byte was lost on the way in, leaving "00~"
+// and "01~" behind.
+const PASTE_OPEN_AT_BOUNDARY = /(^|[\s\n>:\])])\[200~/g
+const PASTE_CLOSE_AT_BOUNDARY = /\[201~(?=$|[\s\n<[():;.,!?])/g
+const PASTE_OPEN_AT_BOUNDARY_DEGRADED = /(^|[\s\n>:\])])00~/g
+const PASTE_CLOSE_AT_BOUNDARY_DEGRADED = /01~(?=$|[\s\n<[():;.,!?])/g
 
-const DESKTOP_PASTE_ARTIFACT = '~[[e'
+// The desktop corruption signature: a label fragment that repeats many times.
+const REPEATED_INPUT_TAIL = '~[[e'
 
-/** Strip leaked bracketed-paste wrapper markers from user-visible text. */
+/** Remove leaked bracketed-paste wrapper markers from user-visible text. */
 export function stripLeakedBracketedPasteWrappers(text: string): string {
   if (!text) {
     return text
   }
 
+  // Escaped and caret-notation forms carry no boundary requirement, so they go
+  // first. Whatever they leave behind is caught by the anchored patterns below.
   let cleaned = text
     // eslint-disable-next-line no-control-regex -- terminal data may contain control chars
     .replace(/\x1b\[200~/g, '')
@@ -27,10 +38,10 @@ export function stripLeakedBracketedPasteWrappers(text: string): string {
     .replace(/\^\[\[200~/g, '')
     .replace(/\^\[\[201~/g, '')
 
-  cleaned = cleaned.replace(BRACKETED_PASTE_BOUNDARY_START, '$1')
-  cleaned = cleaned.replace(BRACKETED_PASTE_BOUNDARY_END, '')
-  cleaned = cleaned.replace(BRACKETED_PASTE_DEGRADED_START, '$1')
-  cleaned = cleaned.replace(BRACKETED_PASTE_DEGRADED_END, '')
+  cleaned = cleaned.replace(PASTE_OPEN_AT_BOUNDARY, '$1')
+  cleaned = cleaned.replace(PASTE_CLOSE_AT_BOUNDARY, '')
+  cleaned = cleaned.replace(PASTE_OPEN_AT_BOUNDARY_DEGRADED, '$1')
+  cleaned = cleaned.replace(PASTE_CLOSE_AT_BOUNDARY_DEGRADED, '')
 
   return cleaned
 }
@@ -41,28 +52,32 @@ export function collapseRepeatedInputArtifacts(text: string, minRepeats = 4): st
     return text
   }
 
-  const marker = DESKTOP_PASTE_ARTIFACT
-  let index = text.length
-  let repeatCount = 0
+  const tail = REPEATED_INPUT_TAIL
+  let cursor = text.length
+  let repeats = 0
 
-  while (index >= marker.length && text.slice(index - marker.length, index) === marker) {
-    repeatCount += 1
-    index -= marker.length
+  // Walk backwards over the tail: no regex, no backtracking risk on a long
+  // corrupted run, and the count comes out exact.
+  while (cursor >= tail.length && text.slice(cursor - tail.length, cursor) === tail) {
+    repeats += 1
+    cursor -= tail.length
   }
 
-  if (repeatCount < minRepeats) {
+  if (repeats < minRepeats) {
     return text
   }
 
-  let start = index
+  // The final repetition was cut off mid-wrapper; swallow the leftover "[e" or
+  // "[" so no dangling bracket is left at the end of the draft.
+  let cut = cursor
 
-  if (start >= 2 && text.slice(start - 2, start) === '[e') {
-    start -= 2
-  } else if (start >= 1 && text[start - 1] === '[') {
-    start -= 1
+  if (cut >= 2 && text.slice(cut - 2, cut) === '[e') {
+    cut -= 2
+  } else if (cut >= 1 && text[cut - 1] === '[') {
+    cut -= 1
   }
 
-  return text.slice(0, start)
+  return text.slice(0, cut)
 }
 
 /** Normalize composer text before submit or draft persistence. */

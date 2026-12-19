@@ -1,35 +1,41 @@
-/** Coalesce a stream of values (pointermove positions, resize deltas) to one
- *  `apply` per animation frame, so a drag can't drive several layouts per frame.
- *  `push` records the latest value and schedules a frame; `finish` commits the
- *  last value and cancels any pending frame (call it on pointerup/cancel).
- *  `null` is the empty sentinel, so `T` must never legitimately be `null`. */
-// Upstream-Derived: apps/desktop/src/lib/raf-coalesce.ts @ efa09f49c (MIT)
+/**
+ * Collapses a burst of values into one `apply` call per animation frame, so a
+ * pointer drag or a resize cannot force several layouts inside a single frame.
+ *
+ * `push` keeps only the newest value and arms one animation frame; `finish` is
+ * the terminal flush for pointerup / pointercancel — it hands over the last
+ * value straight away and cancels a frame still in flight, so the final position
+ * is never lost.
+ *
+ * `null` is the "nothing pending" sentinel, which is why `T` must never be a
+ * type that can legitimately be `null`.
+ */
 export function rafCoalesce<T>(apply: (value: T) => void): { finish: () => void; push: (value: T) => void } {
-  let frame: null | number = null
-  let pending: null | T = null
+  let armedFrame: null | number = null
+  let latest: null | T = null
 
-  const flush = () => {
-    frame = null
+  const deliver = () => {
+    armedFrame = null
 
-    if (pending !== null) {
-      apply(pending)
+    if (latest !== null) {
+      apply(latest)
     }
   }
 
   return {
     finish() {
-      if (frame !== null) {
-        cancelAnimationFrame(frame)
-        frame = null
+      if (armedFrame !== null) {
+        cancelAnimationFrame(armedFrame)
+        armedFrame = null
       }
 
-      if (pending !== null) {
-        apply(pending)
+      if (latest !== null) {
+        apply(latest)
       }
     },
     push(value) {
-      pending = value
-      frame ??= requestAnimationFrame(flush)
+      latest = value
+      armedFrame ??= requestAnimationFrame(deliver)
     }
   }
 }

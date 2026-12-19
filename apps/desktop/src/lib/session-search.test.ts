@@ -1,11 +1,11 @@
-// Upstream-Derived: apps/desktop/src/lib/session-search.test.ts @ 4e7b0389e (MIT)
 import { describe, expect, it } from 'vitest'
 
 import type { SessionInfo } from '@/types/openamer'
 
 import { sessionMatchesSearch } from './session-search'
 
-function makeSession(overrides: Partial<SessionInfo> = {}): SessionInfo {
+/** A realistic loaded session; every field the matcher may look at is present. */
+function session(overrides: Partial<SessionInfo> = {}): SessionInfo {
   return {
     archived: false,
     cwd: '/home/user/projects/openamer-agent',
@@ -27,47 +27,47 @@ function makeSession(overrides: Partial<SessionInfo> = {}): SessionInfo {
 }
 
 describe('sessionMatchesSearch', () => {
-  it('matches loaded sessions by full and partial session id', () => {
-    const session = makeSession()
+  it('matches a loaded session on the whole id and on any fragment of it', () => {
+    const target = session()
 
-    expect(sessionMatchesSearch(session, '20260603_090200_abcd12')).toBe(true)
-    expect(sessionMatchesSearch(session, '090200')).toBe(true)
-    expect(sessionMatchesSearch(session, 'ABCD12')).toBe(true)
+    expect(sessionMatchesSearch(target, '20260603_090200_abcd12')).toBe(true)
+    expect(sessionMatchesSearch(target, '090200')).toBe(true)
+    expect(sessionMatchesSearch(target, 'ABCD12')).toBe(true)
   })
 
-  it('matches projected compression sessions by lineage root id', () => {
-    const session = makeSession({
+  it('matches a projected compression session through its lineage root id', () => {
+    const target = session({
       _lineage_root_id: '20260602_235959_root99',
       id: '20260603_010000_tip01'
     })
 
-    expect(sessionMatchesSearch(session, 'root99')).toBe(true)
-    expect(sessionMatchesSearch(session, '20260602')).toBe(true)
+    expect(sessionMatchesSearch(target, 'root99')).toBe(true)
+    expect(sessionMatchesSearch(target, '20260602')).toBe(true)
   })
 
-  it('preserves title, preview, and workspace matching', () => {
-    const session = makeSession()
+  it('still matches on title, preview and workspace path', () => {
+    const target = session()
 
-    expect(sessionMatchesSearch(session, 'desktop search')).toBe(true)
-    expect(sessionMatchesSearch(session, 'session search')).toBe(true)
-    expect(sessionMatchesSearch(session, 'openamer-agent')).toBe(true)
+    expect(sessionMatchesSearch(target, 'desktop search')).toBe(true)
+    expect(sessionMatchesSearch(target, 'session search')).toBe(true)
+    expect(sessionMatchesSearch(target, 'openamer-agent')).toBe(true)
   })
 
-  it('matches sessions by git branch', () => {
-    expect(sessionMatchesSearch(makeSession({ git_branch: 'feat/cool-thing' }), 'feat/cool-thing')).toBe(true)
-    expect(sessionMatchesSearch(makeSession({ git_branch: 'feat/cool-thing' }), 'cool')).toBe(true)
-    expect(sessionMatchesSearch(makeSession({ git_branch: 'main' }), 'main')).toBe(true)
+  it('matches on the git branch, in full and in part', () => {
+    expect(sessionMatchesSearch(session({ git_branch: 'feat/cool-thing' }), 'feat/cool-thing')).toBe(true)
+    expect(sessionMatchesSearch(session({ git_branch: 'feat/cool-thing' }), 'cool')).toBe(true)
+    expect(sessionMatchesSearch(session({ git_branch: 'main' }), 'main')).toBe(true)
   })
 
-  it('matches sessions by source platform and aliases', () => {
-    expect(sessionMatchesSearch(makeSession({ source: 'telegram' }), 'Telegram')).toBe(true)
-    expect(sessionMatchesSearch(makeSession({ source: 'whatsapp' }), 'WhatsApp')).toBe(true)
-    expect(sessionMatchesSearch(makeSession({ source: 'whatsapp' }), 'wa')).toBe(true)
-    expect(sessionMatchesSearch(makeSession({ source: 'slack' }), 'slack')).toBe(true)
-    expect(sessionMatchesSearch(makeSession({ source: 'bluebubbles' }), 'imessage')).toBe(true)
+  it('matches on the source platform, including its aliases', () => {
+    expect(sessionMatchesSearch(session({ source: 'telegram' }), 'Telegram')).toBe(true)
+    expect(sessionMatchesSearch(session({ source: 'whatsapp' }), 'WhatsApp')).toBe(true)
+    expect(sessionMatchesSearch(session({ source: 'whatsapp' }), 'wa')).toBe(true)
+    expect(sessionMatchesSearch(session({ source: 'slack' }), 'slack')).toBe(true)
+    expect(sessionMatchesSearch(session({ source: 'bluebubbles' }), 'imessage')).toBe(true)
   })
 
-  it('does not match unrelated queries', () => {
-    expect(sessionMatchesSearch(makeSession(), 'totally-unrelated')).toBe(false)
+  it('rejects a query that hits nothing', () => {
+    expect(sessionMatchesSearch(session(), 'totally-unrelated')).toBe(false)
   })
 })

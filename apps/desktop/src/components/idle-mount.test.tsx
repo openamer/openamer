@@ -1,9 +1,10 @@
-// Upstream-Derived: apps/desktop/src/components/idle-mount.test.tsx @ e702a45b5 (MIT)
 import { act, cleanup, render, screen } from '@testing-library/react'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 
 import { IdleMount } from './idle-mount'
 
+// Every case here stubs globals, so the teardown has to undo both the DOM and
+// the stubs — otherwise the second case inherits the first one's idle scheduler.
 afterEach(() => {
   cleanup()
   vi.unstubAllGlobals()
@@ -23,15 +24,17 @@ describe('IdleMount', () => {
   })
 
   it('defers the child to idle, then keeps it mounted', () => {
-    let fire: (() => void) | null = null
+    // The scheduled callback is captured rather than executed, because the
+    // interesting half of the contract is what has NOT rendered yet.
+    let scheduled: (() => void) | null = null
 
-    const ric = vi.fn((cb: () => void) => {
-      fire = cb
+    const idleSpy = vi.fn((callback: () => void) => {
+      scheduled = callback
 
       return 1
     })
 
-    vi.stubGlobal('requestIdleCallback', ric)
+    vi.stubGlobal('requestIdleCallback', idleSpy)
     vi.stubGlobal('cancelIdleCallback', vi.fn())
 
     render(
@@ -40,11 +43,10 @@ describe('IdleMount', () => {
       </IdleMount>
     )
 
-    // Not on the first-paint path — nothing rendered until the browser is idle.
     expect(screen.queryByText('child')).toBeNull()
-    expect(ric).toHaveBeenCalledOnce()
+    expect(idleSpy).toHaveBeenCalledOnce()
 
-    act(() => fire?.())
+    act(() => scheduled?.())
 
     expect(screen.getByText('child')).toBeTruthy()
   })

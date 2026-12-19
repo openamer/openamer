@@ -1,34 +1,34 @@
-// Upstream-Derived: apps/desktop/src/lib/escape-layers.test.ts @ 7f74b324c (MIT)
 import { describe, expect, it } from 'vitest'
 
 import { ESCAPE_PRIORITY, isTopEscapeLayer, pushEscapeLayer } from './escape-layers'
 
 describe('escape-layers', () => {
-  it('reports top when nothing is registered', () => {
+  it('treats any layer as top while nothing is registered', () => {
     expect(isTopEscapeLayer(ESCAPE_PRIORITY.narrowOverlay)).toBe(true)
   })
 
-  it('a lower layer yields to a higher open one, and reclaims top when it closes', () => {
-    const releaseOverlay = pushEscapeLayer(ESCAPE_PRIORITY.overlay)
+  it('makes a lower layer yield to an open higher one, and hand top back when it closes', () => {
+    const closeOverlay = pushEscapeLayer(ESCAPE_PRIORITY.overlay)
 
-    // Narrow overlay is open under a full-page overlay — it must not act.
+    // A narrow overlay sitting under a full-page overlay must stay passive.
     expect(isTopEscapeLayer(ESCAPE_PRIORITY.narrowOverlay)).toBe(false)
-    // The overlay itself is top.
+    // The overlay itself is what Escape belongs to.
     expect(isTopEscapeLayer(ESCAPE_PRIORITY.overlay)).toBe(true)
 
-    releaseOverlay()
+    closeOverlay()
     expect(isTopEscapeLayer(ESCAPE_PRIORITY.narrowOverlay)).toBe(true)
   })
 
-  it('equal-or-higher priority counts as top (ties act)', () => {
-    const release = pushEscapeLayer(ESCAPE_PRIORITY.zoneEditor)
+  it('counts equal priority as top, so ties all act', () => {
+    const close = pushEscapeLayer(ESCAPE_PRIORITY.zoneEditor)
+
     expect(isTopEscapeLayer(ESCAPE_PRIORITY.zoneEditor)).toBe(true)
     expect(isTopEscapeLayer(ESCAPE_PRIORITY.layoutEdit)).toBe(false)
-    release()
+    close()
   })
 
-  it('tracks the max across several open layers', () => {
-    const releases = [
+  it('tracks the highest of several simultaneously open layers', () => {
+    const closers = [
       pushEscapeLayer(ESCAPE_PRIORITY.narrowOverlay),
       pushEscapeLayer(ESCAPE_PRIORITY.layoutEdit),
       pushEscapeLayer(ESCAPE_PRIORITY.zoneEditor)
@@ -37,11 +37,11 @@ describe('escape-layers', () => {
     expect(isTopEscapeLayer(ESCAPE_PRIORITY.zoneEditor)).toBe(true)
     expect(isTopEscapeLayer(ESCAPE_PRIORITY.layoutEdit)).toBe(false)
 
-    // Close the zone editor — layout edit becomes top.
-    releases[2]()
+    // Zone editor closes — layout edit becomes the owner of Escape.
+    closers[2]()
     expect(isTopEscapeLayer(ESCAPE_PRIORITY.layoutEdit)).toBe(true)
 
-    releases.forEach(release => release())
+    closers.forEach(close => close())
     expect(isTopEscapeLayer(ESCAPE_PRIORITY.narrowOverlay)).toBe(true)
   })
 })

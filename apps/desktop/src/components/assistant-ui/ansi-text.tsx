@@ -1,4 +1,3 @@
-// Upstream-Derived: apps/desktop/src/components/assistant-ui/ansi-text.tsx @ fb2a35c0b (MIT)
 import { memo, useMemo } from 'react'
 
 import { ansiColorClass, hasAnsiCodes, parseAnsi } from '@/lib/ansi'
@@ -9,24 +8,26 @@ interface AnsiTextProps {
   className?: string
 }
 
-/** Renders text with embedded ANSI SGR codes as colored / bold spans. Falls
- *  back to a plain string node when no codes are present so the parser cost
- *  is paid only when there's something to colorize. */
+/**
+ * Renders CLI output that still carries raw ANSI SGR escape codes as coloured
+ * and/or bold spans.
+ *
+ * Two guards keep the common case cheap: the parse is memoised per string, and
+ * a string without any escape code short-circuits to a single text node — no
+ * segments, no per-run wrapper elements.
+ */
 export const AnsiText = memo(({ className, text }: AnsiTextProps) => {
-  const segments = useMemo(() => (hasAnsiCodes(text) ? parseAnsi(text) : null), [text])
+  const runs = useMemo(() => (hasAnsiCodes(text) ? parseAnsi(text) : null), [text])
 
-  if (!segments) {
+  if (!runs) {
     return <span className={className}>{text}</span>
   }
 
   return (
     <span className={className}>
-      {segments.map((segment, index) => (
-        <span
-          className={cn(segment.bold && 'font-semibold', segment.fg && ansiColorClass(segment.fg))}
-          key={`ansi-${index}`}
-        >
-          {segment.text}
+      {runs.map((run, index) => (
+        <span className={cn(run.bold && 'font-semibold', run.fg && ansiColorClass(run.fg))} key={`ansi-${index}`}>
+          {run.text}
         </span>
       ))}
     </span>
