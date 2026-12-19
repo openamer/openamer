@@ -1,24 +1,24 @@
-// Upstream-Derived: apps/desktop/src/app/chat/composer/hooks/use-composer-url-dialog.test.tsx @ b48fcfa8b (MIT)
 import { act, renderHook } from '@testing-library/react'
 import { describe, expect, it, vi } from 'vitest'
 
 import { useComposerUrlDialog } from './use-composer-url-dialog'
 
+// Haptics touch the DOM/navigator, which has nothing to do with this hook's logic.
 vi.mock('@/lib/haptics', () => ({ triggerHaptic: () => {} }))
 
 describe('useComposerUrlDialog', () => {
-  it('drops an @url: directive into the draft when there is no host onAddUrl', () => {
+  it('falls back to an @url: directive when the host passes no onAddUrl', () => {
     const insertText = vi.fn()
     const { result } = renderHook(() => useComposerUrlDialog({ insertText }))
 
     act(() => result.current.setUrlValue('  https://example.dev  '))
     act(() => result.current.submitUrl())
 
-    // The trailing/leading whitespace is trimmed before building the directive.
+    // Surrounding whitespace must be gone before the directive is built.
     expect(insertText).toHaveBeenCalledWith('@url:https://example.dev')
   })
 
-  it('prefers the host onAddUrl handler, then clears + closes the dialog', () => {
+  it('routes through the host onAddUrl and then resets the dialog', () => {
     const insertText = vi.fn()
     const onAddUrl = vi.fn()
     const { result } = renderHook(() => useComposerUrlDialog({ insertText, onAddUrl }))
@@ -35,7 +35,7 @@ describe('useComposerUrlDialog', () => {
     expect(result.current.urlOpen).toBe(false)
   })
 
-  it('no-ops on an empty / whitespace-only URL', () => {
+  it('ignores a URL that is only whitespace', () => {
     const insertText = vi.fn()
     const onAddUrl = vi.fn()
     const { result } = renderHook(() => useComposerUrlDialog({ insertText, onAddUrl }))

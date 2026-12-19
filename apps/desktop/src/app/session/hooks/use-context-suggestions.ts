@@ -1,4 +1,3 @@
-// Upstream-Derived: apps/desktop/src/app/session/hooks/use-context-suggestions.ts @ 51c68d4ab (MIT)
 import { type MutableRefObject, useCallback, useEffect } from 'react'
 
 import { $currentCwd, setContextSuggestions } from '@/store/session'
@@ -13,6 +12,12 @@ interface ContextSuggestionsOptions {
   requestGateway: <T = unknown>(method: string, params?: Record<string, unknown>) => Promise<T>
 }
 
+/**
+ * Keeps the `@file:` path completions for the active session in the session
+ * store. The list is (re)built when the session or the gateway connection
+ * changes; with no session there is nothing to complete against, so the list is
+ * emptied instead of left to go stale.
+ */
 export function useContextSuggestions({
   activeSessionId,
   activeSessionIdRef,
@@ -30,22 +35,26 @@ export function useContextSuggestions({
     const sessionId = activeSessionId
     const cwd = currentCwd || ''
 
-    // Race guard: only commit if the session+cwd we sent for still match
-    // by the time the gateway responds.
-    const stillCurrent = () => activeSessionIdRef.current === sessionId && $currentCwd.get() === cwd
+    // The reply can land after the user switched session or folder. A result is
+    // only committed while the session+cwd it was asked for still hold; anything
+    // else is an answer for a screen nobody is looking at any more.
+    const stillWanted = () => activeSessionIdRef.current === sessionId && $currentCwd.get() === cwd
 
     try {
-      const result = await requestGateway<{ items?: ContextSuggestion[] }>('complete.path', {
+      const { items } = await requestGateway<{ items?: ContextSuggestion[] }>('complete.path', {
+        cwd: cwd || undefined,
         session_id: sessionId,
-        word: '@file:',
-        cwd: cwd || undefined
+        word: '@file:'
       })
 
-      if (stillCurrent()) {
-        setContextSuggestions((result.items || []).filter(i => i.text))
+      if (stillWanted()) {
+        // Text-less rows would render as blank hits in the popover.
+        setContextSuggestions((items || []).filter(item => item.text))
       }
     } catch {
-      if (stillCurrent()) {
+      // A failed completion stays quiet: clearing beats offering paths the
+      // backend just refused to confirm.
+      if (stillWanted()) {
         setContextSuggestions([])
       }
     }

@@ -1,8 +1,9 @@
-// Keep the live primary gateway socket alive across Vite HMR so editing UI never
-// drops the agent session. Stash on dispose, re-adopt on remount. globalThis +
-// self-accept so this module's own reload doesn't reset the cache. Prod strips
-// import.meta.hot → byte-for-byte unchanged live unmount.
-// Upstream-Derived: apps/desktop/src/app/gateway/hooks/gateway-hmr-survivor.ts @ cbea2acbb (MIT)
+// The primary gateway socket has to outlive a Vite HMR pass: otherwise every
+// save while editing UI drops the live agent session. So the socket is parked on
+// dispose and re-adopted when the module comes back. The slot lives on
+// globalThis under a process-stable Symbol, and this module self-accepts, which
+// is what keeps its own reload from wiping the cache it manages. Production
+// strips import.meta.hot, leaving the unmount path byte-for-byte unchanged.
 
 import type { OpenAmerConnection } from '@/global'
 import type { OpenAmerGateway } from '@/openamer'
@@ -13,45 +14,51 @@ export interface GatewaySurvivor {
   connection: OpenAmerConnection | null
 }
 
-// One slot on globalThis, keyed by a process-stable Symbol so repeated imports
-// (across hot reloads) resolve the exact same store.
+// Keyed by Symbol.for (not Symbol) so every import instance in this process —
+// including the one created after a hot reload — resolves the same slot.
 const SURVIVOR_KEY = Symbol.for('openamer.desktop.gatewaySurvivor')
 
 interface SurvivorGlobal {
   [SURVIVOR_KEY]?: GatewaySurvivor | null
 }
 
-function slot(): SurvivorGlobal {
+/** globalThis viewed as the one-slot store. */
+function survivorSlot(): SurvivorGlobal {
   return globalThis as unknown as SurvivorGlobal
 }
 
 /** Park the live gateway so the next module instance can re-adopt it. */
 export function stashGatewaySurvivor(survivor: GatewaySurvivor): void {
-  slot()[SURVIVOR_KEY] = survivor
+  survivorSlot()[SURVIVOR_KEY] = survivor
 }
 
 /**
- * Take the parked gateway, if any. Single-shot: the slot is cleared on read.
- * The caller decides whether to adopt or discard it via `survivorIsStale` — a
- * socket that died while parked (e.g. backend restart between edits) is still
- * returned so the caller can close it and boot fresh.
+ * Take the parked gateway, if any. Single-shot: reading clears the slot.
+ *
+ * A socket that died while parked (backend restarted between two edits) is
+ * still returned — the slot is not in a position to know whether the session is
+ * worth resuming, so the caller decides with `survivorIsStale`: adopt it, or
+ * close it and boot fresh.
  */
 export function takeGatewaySurvivor(): GatewaySurvivor | null {
-  const store = slot()
-  const survivor = store[SURVIVOR_KEY] ?? null
+  const store = survivorSlot()
+  const parked = store[SURVIVOR_KEY] ?? null
   store[SURVIVOR_KEY] = null
 
-  return survivor
+  return parked
 }
 
-/** A parked survivor whose socket is no longer open — caller should discard it. */
+/**
+ * A parked survivor whose socket is neither open nor still handshaking — the
+ * caller should discard it instead of adopting it.
+ */
 export function survivorIsStale(survivor: GatewaySurvivor): boolean {
   const state = survivor.gateway.connectionState
 
   return state !== 'open' && state !== 'connecting'
 }
 
-// Self-accept so editing THIS module doesn't blow away the cache it manages.
+// Self-accept so editing THIS module does not blow away the cache it owns.
 if (import.meta.hot) {
   import.meta.hot.accept()
 }
