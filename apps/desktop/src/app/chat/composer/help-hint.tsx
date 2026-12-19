@@ -1,4 +1,3 @@
-// Upstream-Derived: apps/desktop/src/app/chat/composer/help-hint.tsx @ 62fe9fd10 (MIT)
 import type { ReactNode } from 'react'
 
 import { KbdCombo } from '@/components/ui/kbd'
@@ -6,6 +5,8 @@ import { useI18n } from '@/i18n'
 
 import { COMPLETION_DRAWER_CLASS } from './completion-drawer'
 
+// The handful of slash commands a newcomer reaches for first. The literals are
+// the command text itself and double as `composer.commandDescs` lookup keys.
 const COMMON_COMMAND_KEYS = ['/help', '/clear', '/resume', '/details', '/copy', '/quit']
 
 /** Stable ids → i18n `hotkeyDescs` keys. Combos resolve mod labels per OS. */
@@ -20,23 +21,24 @@ const COMPOSER_HOTKEY_ROWS = [
   { id: 'composer.history', combos: ['up', 'down'] }
 ] as const
 
+/** The `?` cheat sheet: common commands first, then the composer's hotkeys. */
 export function HelpHint() {
   const { t } = useI18n()
   const c = t.composer
 
   return (
     <div className={COMPLETION_DRAWER_CLASS} data-slot="composer-completion-drawer" data-state="open" role="dialog">
-      <Section title={c.commonCommands}>
-        {COMMON_COMMAND_KEYS.map(key => (
-          <Row description={c.commandDescs[key] ?? ''} key={key} keyLabel={key} mono />
+      <HintGroup title={c.commonCommands}>
+        {COMMON_COMMAND_KEYS.map(command => (
+          <CommandRow description={c.commandDescs[command] ?? ''} key={command} keyLabel={command} mono />
         ))}
-      </Section>
+      </HintGroup>
 
-      <Section title={c.hotkeys}>
+      <HintGroup title={c.hotkeys}>
         {COMPOSER_HOTKEY_ROWS.map(row => (
           <HotkeyRow combos={[...row.combos]} description={c.hotkeyDescs[row.id] ?? ''} key={row.id} />
         ))}
-      </Section>
+      </HintGroup>
 
       <p className="px-2.5 py-1 text-xs text-muted-foreground/80">
         <span className="font-mono text-foreground/80">/help</span> {c.helpFooter}
@@ -45,7 +47,7 @@ export function HelpHint() {
   )
 }
 
-function Section({ children, title }: { children: ReactNode; title: string }) {
+function HintGroup({ children, title }: { children: ReactNode; title: string }) {
   return (
     <div className="grid gap-0.5 pt-0.5">
       <p className="px-2.5 pb-0.5 pt-1 text-[0.65rem] font-medium uppercase tracking-wide text-muted-foreground/75">
@@ -56,7 +58,8 @@ function Section({ children, title }: { children: ReactNode; title: string }) {
   )
 }
 
-function Row({ description, keyLabel, mono = false }: { description: string; keyLabel: string; mono?: boolean }) {
+/** Slash command + one-line description. `mono` marks the command itself. */
+function CommandRow({ description, keyLabel, mono = false }: { description: string; keyLabel: string; mono?: boolean }) {
   return (
     <div className="flex min-w-0 items-baseline gap-2 rounded-md px-2.5 py-1 text-xs">
       <span
@@ -71,6 +74,7 @@ function Row({ description, keyLabel, mono = false }: { description: string; key
   )
 }
 
+/** One or more key caps followed by what they do. */
 function HotkeyRow({ combos, description }: { combos: string[]; description: string }) {
   return (
     <div className="flex min-w-0 items-center gap-2 rounded-md px-2.5 py-1 text-xs">

@@ -1,14 +1,14 @@
-// Upstream-Derived: apps/desktop/src/components/pet/pet-star-shower.tsx @ 62fe9fd10 (MIT)
 import { useEffect, useRef } from 'react'
 
 /**
- * Canvas hatch celebration layered over a freshly revealed pet: a one-shot
- * sunburst of rotating god-rays, a fast radial star burst (confetti physics —
- * velocity + decay + gravity + spin), and a light trickle of rising twinkle
- * motes. Additive (`lighter`) so the sparkles bloom. No glow-halo flash.
+ * Canvas hatch celebration layered over a freshly revealed pet: a one-shot sunburst
+ * of spinning god-rays, a fast radial star burst with confetti physics (velocity +
+ * decay + gravity + spin), and a slow trickle of rising twinkle motes. Everything is
+ * drawn additively (`lighter`) so the sparkles bloom into each other; there is
+ * deliberately no glow-halo flash behind the pet.
  *
- * Sized to its container (absolute inset-0, pointer-events: none) and disabled
- * under `prefers-reduced-motion`.
+ * Sized to its container (`absolute inset-0`, `pointer-events: none`) and skipped
+ * entirely under `prefers-reduced-motion`.
  */
 
 const GOLD = '#ffd76a'
@@ -20,6 +20,15 @@ const RAY_COUNT = 24
 const GOLD_MIX = 0.6
 const MOTE_MS = 333 // ~3 / sec
 
+// Motes are buoyant: a small upward push that outlives the initial kick so they
+// drift instead of falling back into the crowd.
+const MOTE_BUOYANCY = 7
+
+// Additive blending saturates fast, so the mote trickle is capped rather than
+// unbounded — beyond this the canvas reads as solid white.
+const MAX_STARS = 40
+
+/** One twinkling sprite: burst shards fall, rising motes drift and pulse. */
 interface Star {
   x: number
   y: number
@@ -36,7 +45,24 @@ interface Star {
   rise: boolean
 }
 
-function readAccent(el: HTMLElement): string {
+/** Canvas-space origin and size, remeasured on every container resize. */
+interface Stage {
+  cx: number
+  cy: number
+  h: number
+  w: number
+}
+
+/** The rotating ray fan, in the same life/ttl units as a star. */
+interface RayFan {
+  life: number
+  rot: number
+  ttl: number
+}
+
+type ColorPicker = () => string
+
+function accentColor(el: HTMLElement): string {
   return getComputedStyle(el).getPropertyValue('--ui-accent').trim() || '#9aa0ff'
 }
 
@@ -44,10 +70,14 @@ function sparkle(ctx: CanvasRenderingContext2D, size: number, rot: number, color
   ctx.rotate(rot)
   ctx.fillStyle = color
 
-  for (const [rx, ry] of [
+  // Two crossed four-point lozenges; the second is squashed across the first, which
+  // is what turns a plus sign into a twinkle.
+  const axes: Array<[number, number]> = [
     [size, size * 0.26],
     [size * 0.26, size]
-  ]) {
+  ]
+
+  for (const [rx, ry] of axes) {
     ctx.beginPath()
     ctx.moveTo(0, -ry)
     ctx.lineTo(rx, 0)
@@ -57,9 +87,122 @@ function sparkle(ctx: CanvasRenderingContext2D, size: number, rot: number, color
     ctx.fill()
   }
 
+  // A tiny white core, never smaller than a pixel, keeps the sprite legible when a
+  // mote shrinks late in life.
   const core = Math.max(1, Math.round(size * 0.4))
+
   ctx.fillStyle = '#fff'
   ctx.fillRect(-core / 2, -core / 2, core, core)
+}
+
+/** A shard of the initial radial burst: launched outward, then handed to gravity. */
+function burstStar(stage: Stage, pickColor: ColorPicker): Star {
+  const angle = Math.random() * Math.PI * 2
+  const speed = VELOCITY * (0.4 + Math.random() * 0.7)
+
+  return {
+    x: stage.cx,
+    y: stage.cy,
+    vx: Math.cos(angle) * speed,
+    vy: Math.sin(angle) * speed,
+    size: 3.5 + Math.random() * 5.5,
+    rot: Math.random() * 6.28,
+    vrot: (Math.random() - 0.5) * 8,
+    phase: 0,
+    twinkle: 0,
+    life: 0,
+    ttl: 0.8 + Math.random() * 0.7,
+    color: pickColor(),
+    rise: false
+  }
+}
+
+/** A rising mote, spawned in the upper half so it is visible where the eye already is. */
+function moteStar(stage: Stage, pickColor: ColorPicker): Star {
+  return {
+    x: stage.cx + (Math.random() - 0.5) * stage.w * 0.85,
+    y: stage.cy + Math.random() * stage.h * 0.25,
+    vx: (Math.random() - 0.5) * 14,
+    vy: -(14 + Math.random() * 26),
+    size: 2.5 + Math.random() * 3.5,
+    rot: Math.random() * 6.28,
+    vrot: (Math.random() - 0.5) * 2,
+    phase: Math.random() * 6.28,
+    twinkle: 5 + Math.random() * 4,
+    life: 0,
+    ttl: 1.2 + Math.random(),
+    color: pickColor(),
+    rise: true
+  }
+}
+
+/** Integrate one star over `dt`; burst shards drag and fall, motes float and pulse. */
+function advance(star: Star, dt: number, decay: number): void {
+  star.life += dt
+
+  if (star.rise) {
+    star.vy += MOTE_BUOYANCY * dt
+    star.phase += star.twinkle * dt
+  } else {
+    star.vx *= decay
+    star.vy = star.vy * decay + GRAVITY * dt
+  }
+
+  star.x += star.vx * dt
+  star.y += star.vy * dt
+  star.rot += star.vrot * dt
+}
+
+/** Draw opacity: bursts fade out only, motes also breathe at their own twinkle rate. */
+function alphaOf(star: Star): number {
+  if (!star.rise) {
+    return Math.min(1, (star.ttl - star.life) * 3)
+  }
+
+  return Math.min(1, star.life * 5, (star.ttl - star.life) * 3) * (0.45 + 0.55 * Math.abs(Math.sin(star.phase)))
+}
+
+/**
+ * Advance and draw the sunburst. Returns whether it is still on screen — once its
+ * life is spent it never comes back, so the caller drops it for good.
+ */
+function drawRayFan(ctx: CanvasRenderingContext2D, fan: RayFan, stage: Stage, dt: number): boolean {
+  fan.life += dt
+  fan.rot += dt * 0.6
+  const t = fan.life / fan.ttl
+
+  if (t >= 1) {
+    return false
+  }
+
+  // Ease-out growth: fast off the mark, settling as it reaches 62% of the canvas.
+  const len = Math.max(stage.w, stage.h) * 0.62 * (1 - (1 - t) ** 2)
+
+  ctx.save()
+  ctx.translate(stage.cx, stage.cy)
+  ctx.rotate(fan.rot)
+
+  for (let i = 0; i < RAY_COUNT; i++) {
+    ctx.rotate((Math.PI * 2) / RAY_COUNT)
+    // Every other spoke is dimmed so the fan reads as depth rather than a flat disc.
+    const alpha = (1 - t) * 0.3 * (i % 2 ? 0.65 : 1)
+    const halfWidth = len * 0.05
+    const gradient = ctx.createLinearGradient(0, 0, 0, -len)
+
+    gradient.addColorStop(0, `rgba(255,255,255,${alpha})`)
+    gradient.addColorStop(1, 'rgba(255,255,255,0)')
+    ctx.fillStyle = gradient
+    ctx.beginPath()
+    ctx.moveTo(-halfWidth, 0)
+    ctx.lineTo(halfWidth, 0)
+    ctx.lineTo(0, -len)
+    ctx.closePath()
+    ctx.fill()
+  }
+
+  ctx.restore()
+
+  return true
 }
 
 export function PetStarShower() {
@@ -78,21 +221,21 @@ export function PetStarShower() {
       return
     }
 
-    const accent = readAccent(canvas)
+    const accent = accentColor(canvas)
     const dpr = Math.min(window.devicePixelRatio || 1, 3)
-    let w = 0
-    let h = 0
-    let cx = 0
-    let cy = 0
+    const stage: Stage = { cx: 0, cy: 0, h: 0, w: 0 }
 
     const resize = () => {
       const r = parent.getBoundingClientRect()
-      w = r.width
-      h = r.height
-      cx = w / 2
-      cy = h * 0.54
-      canvas.width = Math.round(w * dpr)
-      canvas.height = Math.round(h * dpr)
+
+      stage.w = r.width
+      stage.h = r.height
+      stage.cx = stage.w / 2
+      // Slightly below centre: the burst should read as coming from the pet, which
+      // sits low in the frame.
+      stage.cy = stage.h * 0.54
+      canvas.width = Math.round(stage.w * dpr)
+      canvas.height = Math.round(stage.h * dpr)
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
     }
 
@@ -100,30 +243,17 @@ export function PetStarShower() {
     const ro = new ResizeObserver(resize)
     ro.observe(parent)
 
-    const pick = () => (Math.random() < GOLD_MIX ? GOLD : Math.random() < 0.5 ? accent : '#ffffff')
+    // Gold dominates; the rest splits evenly between the UI accent and plain white.
+    const pickColor: ColorPicker = () =>
+      Math.random() < GOLD_MIX ? GOLD : Math.random() < 0.5 ? accent : '#ffffff'
+
     const stars: Star[] = []
 
     for (let i = 0; i < BURST; i++) {
-      const a = Math.random() * Math.PI * 2
-      const sp = VELOCITY * (0.4 + Math.random() * 0.7)
-      stars.push({
-        x: cx,
-        y: cy,
-        vx: Math.cos(a) * sp,
-        vy: Math.sin(a) * sp,
-        size: 3.5 + Math.random() * 5.5,
-        rot: Math.random() * 6.28,
-        vrot: (Math.random() - 0.5) * 8,
-        phase: 0,
-        twinkle: 0,
-        life: 0,
-        ttl: 0.8 + Math.random() * 0.7,
-        color: pick(),
-        rise: false
-      })
+      stars.push(burstStar(stage, pickColor))
     }
 
-    const rays = { life: 0, ttl: 0.9, rot: Math.random() * 6.28 }
+    const fan: RayFan = { life: 0, ttl: 0.9, rot: Math.random() * 6.28 }
 
     let raf = 0
     let last = performance.now()
@@ -131,99 +261,49 @@ export function PetStarShower() {
     let raysAlive = true
 
     const tick = (now: number) => {
+      // Re-arm first so a throw below cannot strand the loop.
       raf = requestAnimationFrame(tick)
       const ms = now - last
+
       last = now
+
+      // Clamp dt: a backgrounded tab returns a huge delta that would teleport every
+      // star off-canvas in one step.
       const dt = Math.min(0.05, ms / 1000)
       const decay = Math.pow(DECAY, dt * 60)
+
       acc += ms
 
-      if (acc >= MOTE_MS && stars.length < 40) {
+      if (acc >= MOTE_MS && stars.length < MAX_STARS) {
         acc = 0
-        stars.push({
-          x: cx + (Math.random() - 0.5) * w * 0.85,
-          y: cy + Math.random() * h * 0.25,
-          vx: (Math.random() - 0.5) * 14,
-          vy: -(14 + Math.random() * 26),
-          size: 2.5 + Math.random() * 3.5,
-          rot: Math.random() * 6.28,
-          vrot: (Math.random() - 0.5) * 2,
-          phase: Math.random() * 6.28,
-          twinkle: 5 + Math.random() * 4,
-          life: 0,
-          ttl: 1.2 + Math.random(),
-          color: pick(),
-          rise: true
-        })
+        stars.push(moteStar(stage, pickColor))
       }
 
-      ctx.clearRect(0, 0, w, h)
+      ctx.clearRect(0, 0, stage.w, stage.h)
       ctx.globalCompositeOperation = 'lighter'
 
-      // Sunburst god-rays — one-shot bloom + slow spin.
       if (raysAlive) {
-        rays.life += dt
-        rays.rot += dt * 0.6
-        const t = rays.life / rays.ttl
-
-        if (t >= 1) {
-          raysAlive = false
-        } else {
-          const len = Math.max(w, h) * 0.62 * (1 - (1 - t) ** 2)
-          ctx.save()
-          ctx.translate(cx, cy)
-          ctx.rotate(rays.rot)
-
-          for (let i = 0; i < RAY_COUNT; i++) {
-            ctx.rotate((Math.PI * 2) / RAY_COUNT)
-            const a = (1 - t) * 0.3 * (i % 2 ? 0.65 : 1)
-            const wd = len * 0.05
-            const g = ctx.createLinearGradient(0, 0, 0, -len)
-            g.addColorStop(0, `rgba(255,255,255,${a})`)
-            g.addColorStop(1, 'rgba(255,255,255,0)')
-            ctx.fillStyle = g
-            ctx.beginPath()
-            ctx.moveTo(-wd, 0)
-            ctx.lineTo(wd, 0)
-            ctx.lineTo(0, -len)
-            ctx.closePath()
-            ctx.fill()
-          }
-
-          ctx.restore()
-        }
+        raysAlive = drawRayFan(ctx, fan, stage, dt)
       }
 
+      // Backwards walk: splicing the current index leaves the next candidate intact.
       for (let i = stars.length - 1; i >= 0; i--) {
-        const s = stars[i]
-        s.life += dt
+        const star = stars[i]
 
-        if (s.rise) {
-          s.vy += 7 * dt
-          s.phase += s.twinkle * dt
-        } else {
-          s.vx *= decay
-          s.vy = s.vy * decay + GRAVITY * dt
-        }
+        advance(star, dt, decay)
 
-        s.x += s.vx * dt
-        s.y += s.vy * dt
-        s.rot += s.vrot * dt
-
-        if (s.life >= s.ttl || s.y < -12) {
+        if (star.life >= star.ttl || star.y < -12) {
           stars.splice(i, 1)
 
           continue
         }
 
-        const fade = s.rise
-          ? Math.min(1, s.life * 5, (s.ttl - s.life) * 3) * (0.45 + 0.55 * Math.abs(Math.sin(s.phase)))
-          : Math.min(1, (s.ttl - s.life) * 3)
-
         ctx.save()
-        ctx.globalAlpha = fade
-        ctx.translate(Math.round(s.x), Math.round(s.y))
-        sparkle(ctx, s.size, s.rot, s.color)
+        ctx.globalAlpha = alphaOf(star)
+        // Whole-pixel translation: subpixel positions make the crisp white core crawl
+        // and the twinkle reads as a flicker.
+        ctx.translate(Math.round(star.x), Math.round(star.y))
+        sparkle(ctx, star.size, star.rot, star.color)
         ctx.restore()
       }
 

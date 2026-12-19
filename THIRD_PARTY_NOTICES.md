@@ -1,10 +1,10 @@
 # Third-party notices
 
 OpenAmer is an independently developed agent project, built and maintained by
-OpenAmer. Two bodies of code carry an MIT attribution: the Python modules listed
-below, and the desktop component layer described further down. Each derived file
-names the upstream commit it derives from. Nothing outside those files is
-taken from another project.
+OpenAmer. The files listed below carry an MIT attribution for a specific idea or
+code shape taken from earlier work. Where the code itself derives from upstream,
+the file header names the upstream commit it derives from; nothing outside those
+files is taken from another project.
 
 The upstream work is by Nous Research
 (https://github.com/NousResearch/hermes-agent), MIT-licensed, and reproduced
@@ -28,31 +28,11 @@ in full at the end of this file.
       the kanban swarm topology helpers
 
 The attribution in each of those files names the upstream commit the work was
-derived from. Everything else in this product is OpenAmer's own work. The
-derived portions above are distributed under the MIT License reproduced below.
+derived from, where the code itself derives. Everything else in this product is
+OpenAmer's own work. The portions above are distributed under the MIT License
+reproduced below.
 
 --------------------------------------------------------------------------------
-Desktop component library (163 files)
-
-The desktop app's React component library, the store slices and the pure
-helper modules are derived from upstream. Each of these 163 files carries a
-machine-readable provenance marker naming the exact upstream path and commit
-it derives from:
-
-    // Upstream-Derived: apps/desktop/src/lib/json-format.ts @ 0c190083c (MIT)
-
-The markers live in the file headers. The full list, with the upstream commit
-for every file, is in:
-
-    reports/upstream-independence-audit-desktop.json
-
-These files are the layers with no product-specific behavior to differentiate
-from upstream: a React component library, a Zustand-style store and pure
-helpers. The rest of the desktop app (621 files, 88.09% of the upstream
-desktop tree) carries OpenAmer's own implementation.
-
-The upstream commits are MIT-licensed, as reproduced above.
-
 MIT License
 
 Copyright (c) 2025 Nous Research
