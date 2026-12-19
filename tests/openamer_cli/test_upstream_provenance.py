@@ -138,6 +138,16 @@ def test_notices_describe_this_project_alone():
         "THIRD_PARTY_NOTICES.md exists although no file in the tree is derived"
     )
 
+    # README is where a reader looks first, so it may not describe inherited components
+    # either -- and it may not link a file that no longer exists.
+    readme = (REPO / "README.md").read_text(encoding="utf-8")
+    assert "THIRD_PARTY_NOTICES" not in readme, (
+        "README still links the deleted third-party notices file"
+    )
+    assert "Inherited" not in readme, (
+        "README still claims inherited components; the tree carries none"
+    )
+
 
 def test_desktop_audit_report_agrees_with_the_tree():
     """A committed audit report must describe the tree it was generated from."""
