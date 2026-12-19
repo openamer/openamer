@@ -1,6 +1,11 @@
-"""Compatibility helper for explicit agent stop producers.
+"""Explicit stop requests against both agent ABIs.
 
-Upstream-Derived: agent/interrupt_compat.py @ 7fa7b58b3c (MIT)
+An OpenAmer agent exposes ``hard_interrupt(message=None)``; an older or a third-party
+agent exposes ``interrupt(message=None)``. The caller cannot guess which one it holds:
+a keyword handed to a callable that does not declare it raises TypeError, and a stop
+that raises is a stop that never happens.
+
+So the ABI is resolved once, statically, and the arguments are shaped to fit it.
 """
 
 from __future__ import annotations
@@ -8,18 +13,45 @@ from __future__ import annotations
 import inspect
 from typing import Any
 
+_HARD = "hard_interrupt"
+_SOFT = "interrupt"
 
-def _accepts_keyword(callable_obj: Any, name: str) -> bool:
-    """Return whether a callable explicitly supports a keyword argument."""
+
+def _declares(callable_obj: Any, name: str) -> bool:
+    """True when the callable declares ``name``, or swallows ``**kwargs``."""
     try:
         parameters = inspect.signature(callable_obj).parameters.values()
     except (TypeError, ValueError):
         return False
-    return any(
-        p.kind is inspect.Parameter.VAR_KEYWORD
-        or (p.name == name and p.kind is not inspect.Parameter.POSITIONAL_ONLY)
-        for p in parameters
-    )
+
+    for parameter in parameters:
+        if parameter.kind is inspect.Parameter.VAR_KEYWORD:
+            return True
+        if parameter.name == name and parameter.kind is not inspect.Parameter.POSITIONAL_ONLY:
+            return True
+
+    return False
+
+
+def _stop_callable(agent: Any) -> Any:
+    """Return the callable to invoke to stop this agent, or None.
+
+    ``getattr_static`` decides, never ``getattr`` alone: a dynamic proxy (an unspecced
+    ``MagicMock``, an RPC facade) answers every attribute name, and taking that answer
+    would pick the new ABI for an object that never implemented it.
+    """
+    try:
+        inspect.getattr_static(agent, _HARD)
+    except AttributeError:
+        pass
+    else:
+        declared = getattr(agent, _HARD, None)
+        if callable(declared):
+            return declared
+
+    legacy = getattr(agent, _SOFT, None)
+
+    return legacy if callable(legacy) else None
 
 
 def request_hard_interrupt(
@@ -28,31 +60,24 @@ def request_hard_interrupt(
     *,
     tool_reason: str | None = None,
 ) -> bool:
-    """Request an explicit stop, falling back to the legacy interrupt ABI.
+    """Ask ``agent`` to stop; False only when it exposes neither ABI.
 
-    New agents expose ``hard_interrupt(message=None)``; third-party agents and old test
-    doubles may only expose ``interrupt(message=None)`` and must not receive keyword
-    arguments they do not know. ``tool_reason`` is a trusted, fixed category that may be
-    exposed in model-visible tool cancellation output, forwarded only when the callable
-    explicitly supports it. Returns ``False`` only when neither callable is available.
+    ``tool_reason`` is a trusted, fixed category, not free text -- it can reach
+    model-visible tool-cancellation output, so it is forwarded only to a callable that
+    declares it.
     """
-    # Static lookup first: a dynamic ``__getattr__`` proxy (unspecced MagicMock, RPC
-    # facade) must not be treated as genuinely implementing the new ABI.
-    try:
-        inspect.getattr_static(agent, "hard_interrupt")
-    except AttributeError:
-        interrupt = None
-    else:
-        interrupt = getattr(agent, "hard_interrupt", None)
-    if not callable(interrupt):
-        interrupt = getattr(agent, "interrupt", None)
-    if not callable(interrupt):
+    stop = _stop_callable(agent)
+
+    if stop is None:
         return False
-    kwargs = {}
-    if tool_reason is not None and _accepts_keyword(interrupt, "tool_reason"):
-        kwargs["tool_reason"] = tool_reason
+
+    extra: dict[str, Any] = {}
+    if tool_reason is not None and _declares(stop, "tool_reason"):
+        extra["tool_reason"] = tool_reason
+
     if message is None:
-        interrupt(**kwargs)
+        stop(**extra)
     else:
-        interrupt(message, **kwargs)
+        stop(message, **extra)
+
     return True

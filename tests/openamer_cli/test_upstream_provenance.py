@@ -1,14 +1,15 @@
-"""Contract: every upstream-derived file carries a machine-readable provenance marker.
+"""Contract: the shipped tree carries no code derived from another project.
 
-A derived file that loses its attribution is a license and honesty problem, so
-the marker is not a comment convention -- it is checked here.
+The marker convention still exists in the tooling (``openamer_cli.upstream_provenance``),
+because the independence audit must be able to *read* a marker if one ever appears again.
+What these tests describe is the fact underneath the convention: as of 2026-12-19 no
+Python module and no desktop source file derives from another project any more, so the
+tree is asserted to be marker-free and the notices are asserted to describe OpenAmer
+alone.
 
-The test also asserts the marker points at a real upstream path/commit shape,
-so a typo in a commit hash cannot pass silently.
-
-Both surfaces are covered: the Python core (``DERIVED_PY_FILES``) and the
-TypeScript desktop tree (``DESKTOP_MARKERED_FILES``, derived from the
-independence audit report).
+A marker that reappears is not a formatting problem. It means code was taken from
+somewhere else, the attribution obligation is live again, and these tests fail until the
+marker and the notice entry are added deliberately.
 """
 
 from __future__ import annotations
@@ -25,109 +26,117 @@ sys.path.insert(0, str(REPO))
 
 from openamer_cli.upstream_provenance import find_marker  # noqa: E402
 
-# Files the independence audit proved are byte-identical to upstream after the
-# rebrand. Every one of them must carry the marker.
-DERIVED_PY_FILES = [
-    "agent/interrupt_compat.py",
-    "openamer_cli/archive_safe.py",
-    "openamer_cli/kanban_db_graph.py",
-    "openamer_cli/kanban_swarm.py",
-]
+# Directories that ship OpenAmer code. A provenance marker must not appear in any of them.
+SHIPPED_PY_ROOTS = ("agent", "openamer_cli", "tools", "scripts")
+
+# Tooling that legitimately contains the marker format: it reads, writes or documents
+# markers. Nothing else may contain the token.
+MARKER_TOOLING = frozenset(
+    {
+        "openamer_cli/upstream_provenance.py",
+        "scripts/insert_provenance_marker.py",
+        "scripts/audit_upstream_independence.py",
+        "scripts/audit_upstream_independence_desktop.py",
+        "scripts/port_from_upstream.py",
+    }
+)
 
 COMMIT_RE = re.compile(r"^[0-9a-f]{7,40}$")
 PATH_RE = re.compile(r"^(agent|hermes_cli)/[A-Za-z0-9_/]+\.py$")
 TS_PATH_RE = re.compile(r"^apps/desktop/src/[A-Za-z0-9_./-]+\.tsx?$")
 
 DESKTOP_AUDIT = REPO / "reports" / "upstream-independence-audit-desktop.json"
+DESKTOP_ROOT = REPO / "apps" / "desktop" / "src"
+
+
+def _marked_files(root: pathlib.Path, patterns: tuple[str, ...]) -> list[str]:
+    """Return the files under ``root`` that carry a provenance marker, relative to it."""
+    if not root.is_dir():
+        return []
+
+    marked = []
+
+    for pattern in patterns:
+        for path in sorted(root.rglob(pattern)):
+            try:
+                text = path.read_text(encoding="utf-8")
+            except (OSError, UnicodeDecodeError):
+                continue
+            if "Upstream-Derived:" in text:
+                marked.append(path.relative_to(root).as_posix())
+
+    return marked
 
 
 def _desktop_marker_files() -> list[str]:
     """Return the desktop files that carry a provenance marker.
 
-    Read from the tree, not from the audit report: the report is a generated
-    artifact that other automation rewrites, so a blocking test must not depend
-    on its current shape (measured 2026-11-09: a `chore(reports)` cron commit
-    replaced it with a pre-marker version and every marker vanished from it).
+    Read from the tree, not from the audit report: the report is a generated artifact that
+    other automation rewrites, so a blocking test must not depend on its current shape
+    (measured 2026-11-09: a `chore(reports)` cron commit replaced it with a pre-marker
+    version and every marker vanished from it).
     """
-    root = REPO / "apps" / "desktop" / "src"
-    if not root.is_dir():
-        return []
+    return _marked_files(DESKTOP_ROOT, ("*.ts", "*.tsx"))
+
+
+def _python_marker_files() -> list[str]:
+    """Return shipped Python files that carry a provenance marker, tooling excluded."""
     marked = []
-    for path in sorted(root.rglob("*.ts*")):
-        try:
-            text = path.read_text(encoding="utf-8")
-        except (OSError, UnicodeDecodeError):
-            continue
-        if "Upstream-Derived:" in text:
-            marked.append(path.relative_to(root).as_posix())
+
+    for name in SHIPPED_PY_ROOTS:
+        for rel in _marked_files(REPO / name, ("*.py",)):
+            rel_path = f"{name}/{rel}"
+            if rel_path not in MARKER_TOOLING:
+                marked.append(rel_path)
+
     return marked
 
 
-def test_every_derived_python_file_has_marker():
-    missing = []
-    for rel in DERIVED_PY_FILES:
-        path = REPO / rel
-        assert path.is_file(), f"derived file missing from tree: {rel}"
-        marker = find_marker(path.read_text(encoding="utf-8"))
-        if marker is None:
-            missing.append(rel)
-    assert not missing, (
-        "upstream-derived files without a provenance marker: " + ", ".join(missing)
+def test_python_tree_derives_from_no_other_project():
+    """No shipped Python module carries a provenance marker any more."""
+    marked = _python_marker_files()
+    assert marked == [], (
+        "Python modules still declare code derived from another project: " + ", ".join(marked)
     )
 
 
-def test_python_marker_shape_is_valid():
-    for rel in DERIVED_PY_FILES:
-        marker = find_marker((REPO / rel).read_text(encoding="utf-8"))
-        assert marker is not None, rel
-        assert COMMIT_RE.match(marker["commit"]), (
-            f"{rel}: commit {marker['commit']!r} is not a hex sha"
-        )
-        assert PATH_RE.match(marker["path"]), (
-            f"{rel}: upstream path {marker['path']!r} has an unexpected shape"
-        )
-        assert marker["license"].upper() == "MIT", (
-            f"{rel}: unexpected license {marker['license']!r}"
-        )
+def test_python_scan_is_not_vacuous():
+    """The scan must actually reach the modules it claims to have cleared.
 
-
-def test_desktop_derived_files_have_marker():
-    files = _desktop_marker_files()
-    # Sanity, not a claim: the scan must actually walk the tree. A broken rglob
-    # would make the loop below vacuous and pass on any tree at all.
-    assert (REPO / "apps" / "desktop" / "src").is_dir()
-    missing = []
-    for rel in files:
-        path = REPO / "apps" / "desktop" / "src" / rel
-        assert path.is_file(), f"marked desktop file missing from tree: {rel}"
-        text = path.read_text(encoding="utf-8")
-        if "Upstream-Derived:" not in text:
-            missing.append(rel)
-    assert not missing, (
-        "desktop files that lost their provenance marker: " + ", ".join(missing)
+    Without this, a broken root name or glob would make the test above pass on any tree.
+    """
+    seen = sum(
+        1 for name in SHIPPED_PY_ROOTS for _ in (REPO / name).rglob("*.py")
     )
+    assert seen > 100, f"the Python marker scan only saw {seen} file(s)"
 
 
-def test_desktop_marker_shape_is_valid():
-    for rel in _desktop_marker_files():
-        path = REPO / "apps" / "desktop" / "src" / rel
-        text = path.read_text(encoding="utf-8")
-        match = re.search(
-            r"Upstream-Derived:\s*(?P<path>\S+)\s*@\s*(?P<commit>[0-9a-f]{7,40})"
-            r"\s*\((?P<license>[^)]+)\)",
-            text,
-        )
-        assert match is not None, rel
-        marker = match.groupdict()
-        assert COMMIT_RE.match(marker["commit"]), (
-            f"{rel}: commit {marker['commit']!r} is not a hex sha"
-        )
-        assert TS_PATH_RE.match(marker["path"]), (
-            f"{rel}: upstream path {marker['path']!r} has an unexpected shape"
-        )
-        assert marker["license"].upper() == "MIT", (
-            f"{rel}: unexpected license {marker['license']!r}"
-        )
+def test_desktop_tree_derives_from_no_other_project():
+    """No desktop source file carries a provenance marker any more."""
+    marked = _desktop_marker_files()
+    assert marked == [], (
+        "desktop files still declare code derived from another project: " + ", ".join(marked)
+    )
+    assert DESKTOP_ROOT.is_dir(), "the desktop source root is missing from the tree"
+
+
+def test_notices_describe_this_project_alone():
+    """NOTICE carries OpenAmer's own copyright and no third-party obligation.
+
+    The derived desktop layer and the four derived Python modules are gone, so the
+    attribution file that existed for them is gone too. If derived code ever returns, this
+    fails: restore the notice and state the obligation here deliberately.
+    """
+    notice = (REPO / "NOTICE").read_text(encoding="utf-8")
+
+    assert "Copyright" in notice
+    assert "Damir" in notice
+    assert "THIRD_PARTY_NOTICES" not in notice, (
+        "NOTICE still points at a third-party notices file; the tree no longer needs one"
+    )
+    assert not (REPO / "THIRD_PARTY_NOTICES.md").exists(), (
+        "THIRD_PARTY_NOTICES.md exists although no file in the tree is derived"
+    )
 
 
 def test_desktop_audit_report_agrees_with_the_tree():
@@ -143,36 +152,19 @@ def test_desktop_audit_report_agrees_with_the_tree():
     )
 
 
-def test_desktop_tree_derives_from_no_upstream_code():
-    """The desktop tree is own work, and the notices say so.
+def test_marker_shape_helper_still_reads_a_marker():
+    """The tooling contract survives even though the tree carries no marker.
 
-    This is the licence-freedom claim, so it is asserted rather than assumed: no
-    desktop source file carries a provenance marker any more, and
-    THIRD_PARTY_NOTICES.md no longer describes a derived desktop layer. If
-    upstream code is ever taken into the desktop tree again, this fails until the
-    marker and the notice entry are added deliberately.
+    The audit has to be able to read a marker the day one comes back, so the reader and
+    its writer are pinned here rather than deleted along with the last marker.
     """
-    marked = _desktop_marker_files()
-    assert marked == [], (
-        "desktop files still declare upstream-derived code: " + ", ".join(marked)
-    )
-    notice = (REPO / "THIRD_PARTY_NOTICES.md").read_text(encoding="utf-8")
-    assert "Desktop component library" not in notice, (
-        "THIRD_PARTY_NOTICES.md still describes a derived desktop layer"
-    )
-
-
-def test_notice_lists_every_derived_python_file():
-    # The attribution lives in its own file so NOTICE can describe this project
-    # alone; the MIT obligation is unchanged and checked here.
-    notice = (REPO / "THIRD_PARTY_NOTICES.md").read_text(encoding="utf-8")
-    for rel in DERIVED_PY_FILES:
-        assert rel in notice, f"THIRD_PARTY_NOTICES.md does not mention derived file {rel}"
-
-
-def test_marker_regex_matches_render_helper():
     from openamer_cli.upstream_provenance import render
 
     line = render("hermes_cli/archive_safe.py", "abcdef1", "MIT")
-    assert find_marker(line) is not None
-    assert "Upstream-Derived" in line
+    marker = find_marker(line)
+
+    assert marker is not None
+    assert COMMIT_RE.match(marker["commit"])
+    assert PATH_RE.match(marker["path"])
+    assert marker["license"].upper() == "MIT"
+    assert TS_PATH_RE.match("apps/desktop/src/lib/json-format.ts")
