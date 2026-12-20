@@ -4,12 +4,17 @@ import {
   Archive,
   BarChart3,
   Bell,
+  Box,
+  Cpu,
+  GitFork,
   Globe,
   Info,
   Keyboard,
   KeyRound,
+  Layers3,
   Package,
   Settings2,
+  Users,
   Wrench,
   Zap
 } from '@/lib/icons'
@@ -18,6 +23,7 @@ import type { OverlayNavGroup } from '../overlays/overlay-split-layout'
 
 import { SECTIONS } from './constants'
 import type { KeysView } from './keys-settings'
+import type { ModelView } from './model-settings'
 import type { ProviderView } from './providers-settings'
 import type { SettingsView } from './types'
 
@@ -25,7 +31,10 @@ export interface SettingsNavInput {
   activeView: SettingsView
   /** Selected sub-view of the Tools & Keys section. */
   keysView: KeysView
+  /** Selected sub-view of the Model section (Hauptmodell, Fallback, …). */
+  modelView: ModelView
   openKeysView: (view: KeysView) => void
+  openModelView: (view: ModelView) => void
   openProviderView: (view: ProviderView) => void
   /** Selected sub-view of the Providers section. */
   providerView: ProviderView
@@ -41,7 +50,9 @@ export interface SettingsNavInput {
 export function buildSettingsNav({
   activeView,
   keysView,
+  modelView,
   openKeysView,
+  openModelView,
   openProviderView,
   providerView,
   setActiveView,
@@ -69,9 +80,35 @@ export function buildSettingsNav({
     }
   }
 
+  const m = t.settings.nav.modelViews
+
+  const modelChild = (view: ModelView, icon: OverlayNavGroup['icon'], label: string) => ({
+    active: activeView === 'config:model' && modelView === view,
+    icon,
+    id: `mview:${view}`,
+    label,
+    onSelect: () => openModelView(view)
+  })
+
   return [
     // ── Chat & Antworten ──────────────────────────────────────────────────
-    config('model', { heading: g.chat }),
+    // Model is the one section a newcomer enters first, so it is a tree: the
+    // five sub-views sit under it exactly like the pages they open.
+    {
+      active: activeView === 'config:model',
+      children: [
+        modelChild('main', Box, m.main),
+        modelChild('fallback', Layers3, m.fallback),
+        modelChild('auxiliary', Cpu, m.auxiliary),
+        modelChild('subagents', GitFork, m.subagents),
+        modelChild('moa', Users, m.moa)
+      ],
+      heading: g.chat,
+      icon: Box,
+      id: 'config:model',
+      label: t.settings.sections.model ?? 'Model',
+      onSelect: () => openModelView('main')
+    },
     config('chat'),
     config('voice'),
 

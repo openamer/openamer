@@ -344,6 +344,13 @@ export const de = defineLocale({
         surface: 'Oberfläche',
         system: 'System'
       },
+      modelViews: {
+        main: 'Hauptmodell',
+        fallback: 'Fallback-Modelle',
+        auxiliary: 'Hilfsmodelle',
+        subagents: 'Subagenten',
+        moa: 'Mixture of Agents'
+      },
       providers: 'Anbieter',
       providerAccounts: 'Konten',
       providerApiKeys: 'API-Schlüssel',

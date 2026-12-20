@@ -322,6 +322,14 @@ export interface Translations {
         surface: string
         system: string
       }
+      /** Sub-items of the Model group (Hauptmodell, Fallback, Hilfsmodelle, …). */
+      modelViews: {
+        main: string
+        fallback: string
+        auxiliary: string
+        subagents: string
+        moa: string
+      }
       providers: string
       providerAccounts: string
       providerApiKeys: string

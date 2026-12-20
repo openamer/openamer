@@ -11,7 +11,9 @@ function nav(overrides: Partial<Parameters<typeof buildSettingsNav>[0]> = {}) {
   return buildSettingsNav({
     activeView: 'config:model',
     keysView: 'tools',
+    modelView: 'main',
     openKeysView: noop,
+    openModelView: noop,
     openProviderView: noop,
     providerView: 'accounts',
     setActiveView: noop,
@@ -65,6 +67,31 @@ describe('settings nav', () => {
     ])
   })
 
+  it('splits Model into its five sub-views', () => {
+    const model = nav().find(group => group.id === 'config:model')
+
+    expect(model?.children?.map(child => child.id)).toEqual([
+      'mview:main',
+      'mview:fallback',
+      'mview:auxiliary',
+      'mview:subagents',
+      'mview:moa'
+    ])
+    expect(model?.children?.map(child => child.label)).toEqual([
+      en.settings.nav.modelViews.main,
+      en.settings.nav.modelViews.fallback,
+      en.settings.nav.modelViews.auxiliary,
+      en.settings.nav.modelViews.subagents,
+      en.settings.nav.modelViews.moa
+    ])
+  })
+
+  it('marks the selected model sub-view', () => {
+    const model = nav({ modelView: 'auxiliary' }).find(group => group.id === 'config:model')
+
+    expect(model?.children?.filter(child => child.active).map(child => child.id)).toEqual(['mview:auxiliary'])
+  })
+
   it('keeps the multi-view sections listing their sub-views', () => {
     const groups = nav()
     const providers = groups.find(group => group.id === 'providers')
@@ -91,11 +118,14 @@ describe('settings nav', () => {
     const setActiveView = vi.fn()
     const openProviderView = vi.fn()
     const openKeysView = vi.fn()
+    const openModelView = vi.fn()
 
     const groups = buildSettingsNav({
       activeView: 'config:model',
       keysView: 'tools',
+      modelView: 'main',
       openKeysView,
+      openModelView,
       openProviderView,
       providerView: 'accounts',
       setActiveView,
@@ -103,11 +133,15 @@ describe('settings nav', () => {
     })
 
     groups.find(group => group.id === 'config:model')?.onSelect()
+    groups.find(group => group.id === 'config:model')?.children?.[3].onSelect()
     groups.find(group => group.id === 'providers')?.children?.[1].onSelect()
     groups.find(group => group.id === 'keys')?.children?.[1].onSelect()
+    groups.find(group => group.id === 'notifications')?.onSelect()
 
-    expect(setActiveView).toHaveBeenCalledWith('config:model')
+    expect(openModelView).toHaveBeenCalledWith('main')
+    expect(openModelView).toHaveBeenCalledWith('subagents')
     expect(openProviderView).toHaveBeenCalledWith('keys')
     expect(openKeysView).toHaveBeenCalledWith('settings')
+    expect(setActiveView).toHaveBeenCalledWith('notifications')
   })
 })

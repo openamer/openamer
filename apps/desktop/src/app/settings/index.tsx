@@ -18,10 +18,11 @@ import { AboutSettings } from './about-settings'
 import { AppearanceSettings } from './appearance-settings'
 import { BillingSettings } from './billing'
 import { ConfigSettings } from './config-settings'
-import { SECTIONS } from './constants'
+import { MODEL_FALLBACK_KEYS, MODEL_SUBAGENT_KEYS, SECTIONS } from './constants'
 import { GatewaySettings } from './gateway-settings'
 import { KeybindSettings } from './keybind-settings'
 import { KEYS_VIEWS, KeysSettings, type KeysView } from './keys-settings'
+import { MODEL_VIEWS, ModelSettings, type ModelSettingsView, type ModelView } from './model-settings'
 import { buildSettingsNav } from './nav-model'
 import { NotificationsSettings } from './notifications-settings'
 import { PluginsSettings } from './plugins-settings'
@@ -66,6 +67,8 @@ export function SettingsView({ onClose, onConfigSaved, onMainModelChanged }: Set
   // sub-view is deep-linkable and survives a refresh.
   const [providerView, setProviderView] = useRouteEnumParam<ProviderView>('pview', PROVIDER_VIEWS, 'accounts')
   const [keysView] = useRouteEnumParam<KeysView>('kview', KEYS_VIEWS, 'tools')
+  // Model sub-views: Hauptmodell / Fallback-Modelle / Hilfsmodelle / Subagenten / MoA.
+  const [modelView, setModelView] = useRouteEnumParam<ModelView>('mview', MODEL_VIEWS, 'main')
 
   // Jump to a section + its sub-view in one navigate. Two sequential setters
   // would each read the same stale `search` and the second would clobber the
@@ -86,6 +89,7 @@ export function SettingsView({ onClose, onConfigSaved, onMainModelChanged }: Set
 
   const openProviderView = (view: ProviderView) => openSubView('providers', 'pview', view, 'accounts')
   const openKeysView = (view: KeysView) => openSubView('keys', 'kview', view, 'tools')
+  const openModelView = (view: ModelView) => openSubView('config:model', 'mview', view, 'main')
 
   const importInputRef = useRef<HTMLInputElement | null>(null)
 
@@ -122,7 +126,9 @@ export function SettingsView({ onClose, onConfigSaved, onMainModelChanged }: Set
   const navGroups: OverlayNavGroup[] = buildSettingsNav({
     activeView,
     keysView,
+    modelView,
     openKeysView,
+    openModelView,
     openProviderView,
     providerView,
     setActiveView,
@@ -174,6 +180,27 @@ export function SettingsView({ onClose, onConfigSaved, onMainModelChanged }: Set
             <GatewaySettings />
           ) : activeView === 'keybinds' ? (
             <KeybindSettings />
+          ) : activeView === 'config:model' && modelView === 'fallback' ? (
+            <ConfigSettings
+              activeSectionId="model"
+              importInputRef={importInputRef}
+              onConfigSaved={onConfigSaved}
+              onlyKeys={MODEL_FALLBACK_KEYS}
+              onMainModelChanged={onMainModelChanged}
+            />
+          ) : activeView === 'config:model' && modelView === 'subagents' ? (
+            <ConfigSettings
+              activeSectionId="advanced"
+              importInputRef={importInputRef}
+              onConfigSaved={onConfigSaved}
+              onlyKeys={MODEL_SUBAGENT_KEYS}
+              onMainModelChanged={onMainModelChanged}
+            />
+          ) : activeView === 'config:model' ? (
+            <ModelSettings
+              onMainModelChanged={onMainModelChanged}
+              view={modelView === 'auxiliary' || modelView === 'moa' ? modelView : ('main' as ModelSettingsView)}
+            />
           ) : activeView.startsWith('config:') ? (
             <ConfigSettings
               activeSectionId={activeView.slice('config:'.length)}

@@ -1,4 +1,4 @@
-import { cleanup, render, screen, within } from '@testing-library/react'
+import { cleanup, fireEvent, render, screen, within } from '@testing-library/react'
 import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 
 import { Box, Globe, KeyRound } from '@/lib/icons'
@@ -46,13 +46,35 @@ describe('OverlayNav', () => {
     expect(screen.getByText('Access & keys')).toBeTruthy()
   })
 
-  it('lists the sub-views even while their parent row is not the active one', () => {
+  it('keeps a branch closed while neither it nor a child is active', () => {
     render(<OverlayNav groups={groups('model')} />)
+
+    const rail = within(document.querySelector('aside') as HTMLElement)
+
+    expect(rail.queryByRole('button', { name: 'Accounts' })).toBeNull()
+    expect(rail.queryByRole('button', { name: 'API keys' })).toBeNull()
+  })
+
+  it('opens the branch that holds the active sub-view', () => {
+    render(<OverlayNav groups={groups('keys')} />)
 
     const rail = within(document.querySelector('aside') as HTMLElement)
 
     expect(rail.getByRole('button', { name: 'Accounts' })).toBeTruthy()
     expect(rail.getByRole('button', { name: 'API keys' })).toBeTruthy()
+  })
+
+  it('opens and closes a branch by clicking its parent row', () => {
+    render(<OverlayNav groups={groups('model')} />)
+
+    const rail = () => within(document.querySelector('aside') as HTMLElement)
+    const parent = rail().getByRole('button', { name: 'Providers' })
+
+    fireEvent.click(parent)
+    expect(rail().getByRole('button', { name: 'Accounts' })).toBeTruthy()
+
+    fireEvent.click(rail().getByRole('button', { name: 'Providers' }))
+    expect(rail().queryByRole('button', { name: 'Accounts' })).toBeNull()
   })
 
   it('marks the active row and the active sub-view', () => {

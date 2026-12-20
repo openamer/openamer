@@ -357,6 +357,13 @@ export const en: Translations = {
         surface: 'Interface',
         system: 'System'
       },
+      modelViews: {
+        main: 'Main model',
+        fallback: 'Fallback models',
+        auxiliary: 'Auxiliary models',
+        subagents: 'Subagents',
+        moa: 'Mixture of Agents'
+      },
       providers: 'Providers',
       providerAccounts: 'Accounts',
       providerApiKeys: 'API keys',

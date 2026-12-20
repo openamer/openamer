@@ -483,3 +483,36 @@ describe('ModelSettings MoA preset editor', () => {
     }
   })
 })
+
+describe('ModelSettings sub-views', () => {
+  async function renderView(view: 'auxiliary' | 'main' | 'moa') {
+    const { ModelSettings } = await import('./model-settings')
+    const client = new QueryClient({ defaultOptions: { queries: { retry: false } } })
+
+    return render(
+      <MemoryRouter>
+        <QueryClientProvider client={client}>
+          <ModelSettings view={view} />
+        </QueryClientProvider>
+      </MemoryRouter>
+    )
+  }
+
+  it('renders only the main block for the main view', async () => {
+    const { en } = await import('@/i18n/en')
+
+    await renderView('main')
+
+    await waitFor(() => expect(screen.getByText(en.settings.model.appliesDesc)).toBeTruthy())
+    expect(screen.queryByText(en.settings.model.auxiliaryTitle)).toBeNull()
+  })
+
+  it('renders only the auxiliary block for the auxiliary view', async () => {
+    const { en } = await import('@/i18n/en')
+
+    await renderView('auxiliary')
+
+    await waitFor(() => expect(screen.getByText(en.settings.model.auxiliaryTitle)).toBeTruthy())
+    expect(screen.queryByText(en.settings.model.appliesDesc)).toBeNull()
+  })
+})

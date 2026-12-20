@@ -178,12 +178,21 @@ function StaleAuxWarning({ applying, onReset, slots, taskLabel }: StaleAuxWarnin
   )
 }
 
+export const MODEL_VIEWS = ['main', 'fallback', 'auxiliary', 'subagents', 'moa'] as const
+export type ModelView = (typeof MODEL_VIEWS)[number]
+/** Blocks this component renders; fallback + subagents are config slices. */
+export type ModelSettingsView = Extract<ModelView, 'main' | 'auxiliary' | 'moa'>
+/** 'all' keeps the legacy single-page render (every block below each other). */
+export type ModelSettingsBlock = ModelSettingsView | 'all'
+
 interface ModelSettingsProps {
   /** Notified after the main model is applied, so live UI stores can sync. */
   onMainModelChanged?: (provider: string, model: string) => void
+  /** Which block of the model page renders (the rail addresses each one). */
+  view?: ModelSettingsBlock
 }
 
-export function ModelSettings({ onMainModelChanged }: ModelSettingsProps) {
+export function ModelSettings({ onMainModelChanged, view = 'all' }: ModelSettingsProps) {
   const { t } = useI18n()
   const m = t.settings.model
   const [loading, setLoading] = useState(true)
@@ -724,9 +733,11 @@ export function ModelSettings({ onMainModelChanged }: ModelSettingsProps) {
     return <ModelSettingsSkeleton />
   }
 
+  const shows = (block: ModelSettingsView) => view === 'all' || view === block
+
   return (
     <div className="grid gap-6">
-      <section>
+      {shows('main') && <section>
         <p className="mb-3 text-xs text-muted-foreground">{m.appliesDesc}</p>
         <div className="flex flex-wrap items-center gap-2">
           <Select onValueChange={setSelectedProvider} value={selectedProvider}>
@@ -849,9 +860,9 @@ export function ModelSettings({ onMainModelChanged }: ModelSettingsProps) {
             />
           </div>
         )}
-      </section>
+      </section>}
 
-      <section>
+      {shows('auxiliary') && <section>
         <div className="mb-2.5 flex items-center justify-between">
           <SectionHeading icon={Cpu} title={m.auxiliaryTitle} />
           <Button
@@ -968,8 +979,8 @@ export function ModelSettings({ onMainModelChanged }: ModelSettingsProps) {
             )
           })}
         </div>
-      </section>
-      {moa && currentMoaPreset && (
+      </section>}
+      {shows('moa') && moa && currentMoaPreset && (
         <section>
           <SectionHeading icon={Cpu} title="Mixture of Agents" />
           <p className="mb-2 text-xs text-muted-foreground">

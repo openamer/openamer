@@ -1,7 +1,7 @@
-import { Fragment, type ReactNode } from 'react'
+import { Fragment, type ReactNode, useState } from 'react'
 
 import { TabDropdown } from '@/components/ui/tab-dropdown'
-import type { IconComponent } from '@/lib/icons'
+import { ChevronRight, type IconComponent } from '@/lib/icons'
 import { cn } from '@/lib/utils'
 
 import { PAGE_MAX_W } from '../layout-constants'
@@ -149,7 +149,24 @@ export interface OverlayNavGroup extends OverlayNavLink {
 // dropdown in PageSearchShell), so every OverlaySplitLayout pane degrades the
 // same way instead of stacking its whole sidebar. Drop it in as the first
 // child of an OverlaySplitLayout, before OverlayMain.
+// A group that owns sub-views behaves like a tree branch: the parent row gets
+// a chevron, its children render while the branch is open, and the branch opens
+// itself whenever one of its children is the current view. Collapsing a branch
+// the user opened by hand stays collapsed until the user opens it again.
 export function OverlayNav({ footer, groups }: { footer?: ReactNode; groups: OverlayNavGroup[] }) {
+  const [toggled, setToggled] = useState<Record<string, boolean>>({})
+  const activeParentId = groups.find(group => group.children?.some(child => child.active))?.id
+
+  const isOpen = (group: OverlayNavGroup) =>
+    group.children ? (toggled[group.id] ?? group.id === activeParentId) : false
+
+  const toggle = (id: string) =>
+    setToggled(previous => {
+      const current = previous[id] ?? (id === activeParentId)
+
+      return { ...previous, [id]: !current }
+    })
+
   return (
     <>
       <OverlaySidebar className={RAIL_HIDDEN}>
@@ -164,8 +181,29 @@ export function OverlayNav({ footer, groups }: { footer?: ReactNode; groups: Ove
                 {group.heading}
               </div>
             )}
-            <OverlayNavItem active={group.active} icon={group.icon} label={group.label} onClick={group.onSelect} />
-            {group.children && (
+            <OverlayNavItem
+              active={group.active}
+              icon={group.icon}
+              label={group.label}
+              onClick={() => {
+                group.onSelect()
+
+                if (group.children) {
+                  toggle(group.id)
+                }
+              }}
+              trailing={
+                group.children ? (
+                  <ChevronRight
+                    className={cn(
+                      'size-3.5 shrink-0 text-muted-foreground transition-transform',
+                      isOpen(group) && 'rotate-90'
+                    )}
+                  />
+                ) : undefined
+              }
+            />
+            {group.children && isOpen(group) && (
               <div className="ml-3.5 flex flex-col gap-0.5 border-l border-(--ui-stroke-tertiary) pl-1.5">
                 {group.children.map(child => (
                   <OverlayNavItem
