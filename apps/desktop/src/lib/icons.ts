@@ -96,12 +96,16 @@ import {
 } from '@/components/ui/openamer-icons'
 
 function stub(path: string): React.FC<{className?: string; size?: string | number; style?: React.CSSProperties}> {
-  // Neural network wrapper: adds corner nodes + connection lines
-  // to every icon, giving it the OpenAmer superintelligence identity.
-  const C: React.FC<any> = ({ className, style }) =>
+  // Plain stroke icon: the one path, 1.5 stroke, round caps — the same optical
+  // weight as the Oa set. It used to stamp four corner dots, a faint frame and
+  // two diagonal hairlines onto every legacy icon ("neural" identity wrapper):
+  // across 49 icons that is 196 dots, and at a 12px statusbar size the dots
+  // were the only thing left legible. Identity comes from the mark, not from
+  // decorating every glyph.
+  const C: React.FC<any> = ({ className, style, size }) =>
     React.createElement('svg', {
       xmlns: 'http://www.w3.org/2000/svg',
-      width: 24, height: 24,
+      width: size ?? 24, height: size ?? 24,
       viewBox: '0 0 24 24',
       fill: 'none',
       stroke: 'currentColor',
@@ -111,24 +115,10 @@ function stub(path: string): React.FC<{className?: string; size?: string | numbe
       className,
       style,
     },
-      // Neural network nodes (4 corners)
-      React.createElement('circle', { cx: 4, cy: 4, r: 1.5, fill: 'currentColor' }),
-      React.createElement('circle', { cx: 20, cy: 4, r: 1.5, fill: 'currentColor' }),
-      React.createElement('circle', { cx: 4, cy: 20, r: 1.5, fill: 'currentColor' }),
-      React.createElement('circle', { cx: 20, cy: 20, r: 1.5, fill: 'currentColor' }),
-      // Connection lines (frame)
-      React.createElement('line', { x1: 4, y1: 4, x2: 20, y2: 4, stroke: 'currentColor', strokeWidth: 1, opacity: 0.3 }),
-      React.createElement('line', { x1: 20, y1: 4, x2: 20, y2: 20, stroke: 'currentColor', strokeWidth: 1, opacity: 0.3 }),
-      React.createElement('line', { x1: 4, y1: 20, x2: 20, y2: 20, stroke: 'currentColor', strokeWidth: 1, opacity: 0.3 }),
-      React.createElement('line', { x1: 4, y1: 4, x2: 4, y2: 20, stroke: 'currentColor', strokeWidth: 1, opacity: 0.3 }),
-      // Diagonal connections
-      React.createElement('line', { x1: 4, y1: 4, x2: 20, y2: 20, stroke: 'currentColor', strokeWidth: 0.5, opacity: 0.15 }),
-      React.createElement('line', { x1: 20, y1: 4, x2: 4, y2: 20, stroke: 'currentColor', strokeWidth: 0.5, opacity: 0.15 }),
-      // Center icon path
       React.createElement('path', { d: path })
     )
 
-  C.displayName = 'OaNeural'
+  C.displayName = 'OaIcon'
 
   return C
 }
