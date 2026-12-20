@@ -45,7 +45,7 @@ def run(script, *args, want=None):
 
 def main():
     legacy = run("predict_validate.py", want="predictions checked")
-    cycle = run("rsi_cycle.py", "once", want="predictions:")
+    cycle = run("rsi_cycle.py", "once", want="proposals:")
     print(f"RSI: {cycle}")
     print(f"legacy: {legacy}")
     return 0
