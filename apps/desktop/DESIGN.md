@@ -215,6 +215,16 @@ Notes:
   `openamer-girl` mark on a white tile, softly rounded, identical in light/dark.
   It replaced scattered Sparkles glyphs in updates / onboarding / about. Use it
   for hero/brand moments; don't reintroduce decorative star/sparkle icons.
+- **`BrandWatermark`** (`src/components/ui/brand-watermark.tsx`) is the same O/A
+  geometry as `BrandLoader`, static and in `currentColor`, used by `Backdrop` as
+  the resting field (bottom-right, bled, ~2.8% in the theme foreground). It is
+  the one sanctioned large-scale mark; don't add a second watermark, and don't
+  put it under a heading's first line — it must read as a field, not as a logo.
+- **Quiet status items.** A `StatusbarItem` marked `quiet: true` (session timer,
+  context usage) keeps its slot and menu but rests at `opacity-0`, revealed when
+  the pointer is over the bar or the item holds focus. Use it for telemetry that
+  matters while you look at it, never for navigation (Agents / Cron / Webhooks
+  stay visible at rest).
 
 ## Motion
 

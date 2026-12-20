@@ -47,6 +47,11 @@ export interface StatusbarItem {
   title?: string
   to?: string
   variant?: 'action' | 'link' | 'menu' | 'text'
+  /** Telemetry that matters while you are looking at it, not while you read
+   *  the transcript: hidden at rest, revealed when the pointer is over the
+   *  bar or a quiet item holds focus. The item keeps its slot, tooltip and
+   *  menu — only the resting pixel noise goes away. */
+  quiet?: boolean
 }
 
 export interface StatusbarSelectModifiers {
@@ -67,7 +72,7 @@ export function StatusbarControls({ className, leftItems = [], items = [], ...pr
   return (
     <footer
       className={cn(
-        'flex h-5 shrink-0 items-stretch justify-between gap-2 border-t border-(--ui-stroke-tertiary) bg-(--ui-sidebar-surface-background) px-1 py-0 text-(--ui-text-tertiary) [-webkit-app-region:no-drag]',
+        'group/statusbar flex h-5 shrink-0 items-stretch justify-between gap-2 border-t border-(--ui-stroke-tertiary) bg-(--ui-sidebar-surface-background) px-1 py-0 text-(--ui-text-tertiary) [-webkit-app-region:no-drag]',
         className
       )}
       data-slot="statusbar"
@@ -81,17 +86,36 @@ export function StatusbarControls({ className, leftItems = [], items = [], ...pr
         {leftItems
           .filter(item => !item.hidden)
           .map(item => (
-            <StatusbarItemView item={item} key={`left:${item.id}`} navigate={navigate} />
+            <StatusbarSlot item={item} key={`left:${item.id}`} navigate={navigate} />
           ))}
       </div>
       <div className="flex min-w-0 items-stretch gap-0.5 overflow-x-clip">
         {items
           .filter(item => !item.hidden)
           .map(item => (
-            <StatusbarItemView item={item} key={`right:${item.id}`} navigate={navigate} />
+            <StatusbarSlot item={item} key={`right:${item.id}`} navigate={navigate} />
           ))}
       </div>
     </footer>
+  )
+}
+
+/** A quiet item keeps its layout slot and reveal-on-hover/focus; a normal one
+ *  renders straight into the bar. */
+function StatusbarSlot({ item, navigate }: { item: StatusbarItem; navigate: ReturnType<typeof useNavigate> }) {
+  const view = <StatusbarItemView item={item} navigate={navigate} />
+
+  if (!item.quiet) {
+    return view
+  }
+
+  return (
+    <span
+      className="flex items-stretch opacity-0 transition-opacity duration-150 focus-within:opacity-100 group-hover/statusbar:opacity-100 motion-reduce:transition-none"
+      data-quiet={item.id}
+    >
+      {view}
+    </span>
   )
 }
 
