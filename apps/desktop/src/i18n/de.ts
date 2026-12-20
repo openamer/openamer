@@ -439,7 +439,7 @@ export const de = defineLocale({
       workspace: 'Arbeitsbereich',
       safety: 'Sicherheit',
       memory: 'Speicher & Kontext',
-      voice: 'Sprache',
+      voice: 'Stimme',
       advanced: 'Erweitert',
     },
     searchPlaceholder: {
@@ -489,6 +489,8 @@ export const de = defineLocale({
       technicalDesc: 'Rohdaten von Tool-Argumenten/Ergebnissen und niedrigstufige Details einbeziehen.',
       themeTitle: 'Design',
       themeDesc: 'Nur Desktop-Paletten. Der ausgewählte Modus wird darüber angewendet.',
+      themeSearchPlaceholder: 'Themes durchsuchen oder im VS-Code-Marketplace suchen…',
+      themeMarketplaceTag: 'Aus dem VS-Code-Marketplace',
       themeProfileNote: profile => `Für das Profil ${profile} gespeichert — jedes Profil behält sein eigenes Design.`,
       installTitle: 'Aus VS Code installieren',
       installDesc: 'Füge eine Marketplace-Erweiterungs-ID ein (z. B. dracula-theme.theme-dracula), um ihr Farbdesign in eine Desktop-Palette zu konvertieren.',

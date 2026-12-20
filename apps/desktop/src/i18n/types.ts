@@ -414,6 +414,8 @@ export interface Translations {
       technicalDesc: string
       themeTitle: string
       themeDesc: string
+      themeSearchPlaceholder: string
+      themeMarketplaceTag: string
       themeProfileNote: (profile: string) => string
       installTitle: string
       installDesc: string

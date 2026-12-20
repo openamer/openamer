@@ -107,6 +107,7 @@ function MarketplaceThemeResults({
   onInstalled: (name: string) => void
 }) {
   const { t } = useI18n()
+  const a = t.settings.appearance
   const copy = t.commandCenter.installTheme
   const debounced = useDebounced(query.trim(), 300)
   const [installingId, setInstallingId] = useState<string | null>(null)
@@ -159,7 +160,7 @@ function MarketplaceThemeResults({
 
   const header = (
     <p className="mb-2 mt-4 text-[length:var(--conversation-caption-font-size)] font-medium text-(--ui-text-tertiary)">
-      From the VS Code Marketplace
+      {a.themeMarketplaceTag}
     </p>
   )
 
