@@ -1,58 +1,63 @@
-// Upstream-Derived: apps/desktop/src/store/workspace-events.ts @ 0aa64ffcf (MIT)
 import { atom } from 'nanostores'
 
-// Event-driven "the working tree changed" signal — the smart replacement for
-// polling. The agent only mutates files by running a tool, so the message
-// stream's `tool.complete` (esp. ones carrying an inline_diff) is the precise
-// trigger. Surfaces that mirror the filesystem / git state — the coding rail,
-// the review pane, the file tree — subscribe to this tick and refresh, so they
-// move exactly when the agent acts and stay idle otherwise.
+// A change signal for "the working tree moved", which is what lets the filesystem
+// views stop polling. The agent can only touch files by running a tool, so the
+// message stream's `tool.complete` — especially one carrying an inline_diff — is
+// an exact trigger. The coding rail, the review pane and the file tree listen to
+// this tick and re-read; when the agent is idle they do nothing at all.
 
 export const $workspaceChangeTick = atom(0)
 
-// What changed since the last consume. The file tree targets `dirs` (surgical
-// subtree re-reads) and only falls back to a whole-tree rescan when `full` is
-// set — an opaque mutation (a terminal command, or a path we can't resolve to
-// the tree's absolute ids) whose touched paths we can't enumerate. Coarse
-// subscribers (coding rail, review) ignore this and just react to the tick.
+// What to re-read on the next consume. The file tree wants narrow answers: a set
+// of directories it can re-read as a surgical subtree. Only when we cannot name
+// the touched paths — a terminal command, or a path that does not resolve to a
+// tree id — does it fall back to a whole-tree rescan via `full`. Coarse listeners
+// (rail, review) ignore both fields and just react to the tick.
 let pendingDirs = new Set<string>()
 let pendingFull = false
 
-/** Drain the accumulated change since the previous call (the tree's consumer). */
+/** Take the accumulated change and reset it (the tree is the consumer here). */
 export function consumeWorkspaceChange(): { dirs: string[]; full: boolean } {
   const change = { dirs: [...pendingDirs], full: pendingFull }
-  pendingDirs = new Set()
+
+  pendingDirs = new Set<string>()
   pendingFull = false
 
   return change
 }
 
-// Parent dir of an ABSOLUTE path (POSIX or `C:/…`); null for a relative path we
-// can't anchor to the tree — the caller treats null as "rescan to be safe".
-function dirOf(path: string): null | string {
-  const p = path.replace(/\\/g, '/').replace(/\/+$/, '')
-  const absolute = p.startsWith('/') || /^[a-z]:\//i.test(p)
-  const slash = p.lastIndexOf('/')
+// Parent directory of an absolute path, POSIX (`/a/b`) or Windows (`C:/a/b`).
+// null means "relative, or nothing we can anchor to the tree", which the caller
+// must treat as "rescan everything to stay correct".
+function parentDirOf(target: string): null | string {
+  const normalized = target.replace(/\\/g, '/').replace(/\/+$/, '')
+  const isAbsolute = normalized.startsWith('/') || /^[a-z]:\//i.test(normalized)
 
-  return absolute && slash >= 0 ? p.slice(0, slash) : null
+  if (!isAbsolute) {
+    return null
+  }
+
+  const lastSlash = normalized.lastIndexOf('/')
+
+  return lastSlash >= 0 ? normalized.slice(0, lastSlash) : null
 }
 
-// Throttle so a burst of edits in one turn coalesces: fire on the leading edge
-// for instant feedback, then at most once per window (a trailing fire catches
-// the last edit of the burst).
-const MIN_INTERVAL_MS = 500
-let lastFired = 0
-let trailing: null | ReturnType<typeof setTimeout> = null
+// Edits arrive in bursts (one turn writes several files), so the tick is
+// throttled: fire on the leading edge for immediate feedback, then at most once
+// per window, with one trailing fire so the last edit of the burst still counts.
+const THROTTLE_MS = 500
+let lastEmitAt = 0
+let trailingEmit: null | ReturnType<typeof setTimeout> = null
 
-function fire(): void {
-  lastFired = Date.now()
+function emitTick(): void {
+  lastEmitAt = Date.now()
   $workspaceChangeTick.set($workspaceChangeTick.get() + 1)
 }
 
-/** @param changedPath absolute path a tool touched; omit (or pass a relative /
- *  unknowable path) to force a full-tree rescan. */
+/** @param changedPath absolute path a tool touched; omit it (or pass something
+ *  relative / unknowable) to force a full-tree rescan. */
 export function notifyWorkspaceChanged(changedPath?: string): void {
-  const dir = changedPath ? dirOf(changedPath) : null
+  const dir = changedPath ? parentDirOf(changedPath) : null
 
   if (dir) {
     pendingDirs.add(dir)
@@ -60,49 +65,77 @@ export function notifyWorkspaceChanged(changedPath?: string): void {
     pendingFull = true
   }
 
-  const since = Date.now() - lastFired
+  const sinceLastEmit = Date.now() - lastEmitAt
 
-  if (since >= MIN_INTERVAL_MS) {
-    if (trailing) {
-      clearTimeout(trailing)
-      trailing = null
+  if (sinceLastEmit >= THROTTLE_MS) {
+    if (trailingEmit) {
+      // The burst is over sooner than the throttle assumed; a pending trailing
+      // fire would only duplicate this one.
+      clearTimeout(trailingEmit)
+      trailingEmit = null
     }
 
-    fire()
-  } else if (!trailing) {
-    trailing = setTimeout(() => {
-      trailing = null
-      fire()
-    }, MIN_INTERVAL_MS - since)
+    emitTick()
+
+    return
   }
+
+  if (trailingEmit) {
+    return
+  }
+
+  trailingEmit = setTimeout(() => {
+    trailingEmit = null
+    emitTick()
+  }, THROTTLE_MS - sinceLastEmit)
 }
 
-// Tool names that can touch the working tree (everything else — read_file,
-// search, web — never does, so it shouldn't trigger a refresh). NB: no bare
-// `file` token — it matched the read-only `read_file` / `search_files` /
-// `list_files`, firing a git probe on the single most common tool. Real file
-// writers carry a verb (`write_file`, `apply_patch`, …) or an inline_diff.
-const MUTATING_TOOL_RE =
-  /terminal|shell|exec|bash|command|write|edit|patch|replace|apply|create|delete|remove|move|rename|mkdir|format/i
+// Tool names that can touch the working tree; everything else (reading, search,
+// web) never does and must not cost a refresh. Note the absence of a bare `file`
+// token: it also matched the read-only read_file / search_files / list_files and
+// so fired a git probe on the most common tool of all. Real writers either carry
+// a verb (write_file, apply_patch, …) or an inline_diff, which is checked first.
+const MUTATING_WORDS = [
+  'terminal',
+  'shell',
+  'exec',
+  'bash',
+  'command',
+  'write',
+  'edit',
+  'patch',
+  'replace',
+  'apply',
+  'create',
+  'delete',
+  'remove',
+  'move',
+  'rename',
+  'mkdir',
+  'format'
+]
 
-/** True when a finished tool may have changed files (carries a diff, or its
- *  name implies a filesystem/terminal mutation). */
+const MUTATING_TOOL_RE = new RegExp(MUTATING_WORDS.join('|'), 'i')
+
+/** True when a finished tool may have changed files: it carries a diff, or its
+ *  name says filesystem/terminal work. */
 export function toolMayMutateFiles(payload: { name?: unknown; tool?: unknown; inline_diff?: unknown }): boolean {
-  if (typeof payload.inline_diff === 'string' && payload.inline_diff.trim()) {
+  const diff = payload.inline_diff
+
+  if (typeof diff === 'string' && diff.trim()) {
     return true
   }
 
-  const name = String(payload.name ?? payload.tool ?? '')
-
-  return MUTATING_TOOL_RE.test(name)
+  return MUTATING_TOOL_RE.test(String(payload.name ?? payload.tool ?? ''))
 }
 
-// Common arg keys a single-file writer/mover uses for its target. A hit lets the
-// tree target that dir; a miss (terminal, multi-path, odd schema) → full rescan.
+// Argument keys a single-file writer or mover uses for its target. A hit lets the
+// tree re-read just that directory; a miss (terminal, several paths, an unusual
+// schema) means a full rescan.
 const PATH_ARG_KEYS = ['path', 'file_path', 'filename', 'file', 'target_file', 'new_path', 'dest', 'destination']
 
-/** Best-effort absolute path a finished tool touched, from its args — or
- *  undefined (→ full rescan) for terminal/opaque/multi-path mutations. */
+/** Best-effort absolute path a finished tool touched, read from its arguments —
+ *  undefined (→ full rescan) for terminal, opaque or multi-path mutations. */
 export function toolChangedPath(payload: { args?: unknown; arguments?: unknown }): string | undefined {
   const args = payload.args ?? payload.arguments
 
@@ -112,6 +145,8 @@ export function toolChangedPath(payload: { args?: unknown; arguments?: unknown }
 
   const record = args as Record<string, unknown>
 
+  // Key order decides the answer, so iterate the known keys rather than the
+  // payload's own property order.
   for (const key of PATH_ARG_KEYS) {
     const value = record[key]
 

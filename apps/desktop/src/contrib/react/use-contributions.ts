@@ -19,6 +19,7 @@ export function useContributions(area: string): readonly Contribution[] {
     (onChange: () => void) => registry.subscribeArea(area, onChange),
     [area]
   )
+
   const getSnapshot = useCallback(() => registry.getArea(area), [area])
 
   return useSyncExternalStore(subscribe, getSnapshot, getSnapshot)

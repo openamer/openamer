@@ -1,4 +1,3 @@
-// Upstream-Derived: apps/desktop/src/components/chat/code-editor.tsx @ e026fd61d (MIT)
 import { defaultKeymap, history, historyKeymap, indentWithTab } from '@codemirror/commands'
 import { bracketMatching, indentOnInput, LanguageDescription } from '@codemirror/language'
 import { languages } from '@codemirror/language-data'
@@ -14,24 +13,28 @@ import { githubEditorTheme } from './code-editor-theme'
 
 type FormatOutcome = { ok: true } | { ok: false; error: string }
 
-function applyFormatJson(view: EditorView, onError?: (error: string) => void): FormatOutcome {
-  const text = view.state.doc.toString()
-  const result = tryFormatJson(text)
+/**
+ * Pretty-print the buffer in place and report how it went, so a toolbar button
+ * and the keyboard shortcut can share one code path — and one error sink.
+ */
+function rewriteJson(view: EditorView, report?: (error: string) => void): FormatOutcome {
+  const before = view.state.doc.toString()
+  const formatted = tryFormatJson(before)
 
-  if (!result.ok) {
-    onError?.(result.error)
+  if (!formatted.ok) {
+    report?.(formatted.error)
 
-    return result
+    return formatted
   }
 
-  if (result.text !== text) {
-    view.dispatch({ changes: { from: 0, insert: result.text, to: view.state.doc.length } })
+  if (formatted.text !== before) {
+    view.dispatch({ changes: { from: 0, insert: formatted.text, to: view.state.doc.length } })
   }
 
   return { ok: true }
 }
 
-/** Imperative surface for callers that drive selection from outside (e.g. a
+/** Imperative surface for callers that drive the editor from outside (e.g. a
  *  config list focusing its block in the document). */
 export interface CodeEditorApi {
   formatJson: () => FormatOutcome
@@ -41,87 +44,81 @@ export interface CodeEditorApi {
 interface CodeEditorProps {
   apiRef?: RefObject<CodeEditorApi | null>
   className?: string
-  /** Read-only: block edits (e.g. while a save is in flight) without unmounting. */
+  /** Read-only: blocks edits (e.g. while a save is in flight) without unmounting. */
   disabled?: boolean
-  /** Mod-Shift-F + `apiRef.formatJson()`. In-memory JSON docs only. */
+  /** Enables Mod-Shift-F and `apiRef.formatJson()`. In-memory JSON docs only. */
   formatJson?: boolean
   /**
-   * Standalone chrome: rounded border on an outer shell. The CodeMirror surface
+   * Standalone chrome: a rounded border on an outer shell. The CodeMirror surface
    * inside is identical to pane previews (no extra inset). Off by default.
    */
   framed?: boolean
   filePath: string
   /** Character range to wash with a subtle background (the "you are here" block). */
   highlight?: null | { from: number; to: number }
-  // Read once at mount. To load a different file or discard edits, remount the
-  // component (give it a new React `key`) rather than pushing a new value in.
+  // Read once at mount. To load a different file, or to discard edits, remount
+  // the component (give it a new React `key`) rather than pushing a new value in.
   initialValue: string
   onCancel?: () => void
   onChange: (value: string) => void
-  /** Button or Mod-Shift-F. */
+  /** Toolbar button or Mod-Shift-F. */
   onFormatJsonError?: (error: string) => void
   /** Fires with the primary cursor offset whenever the selection moves. */
   onCursorChange?: (pos: number) => void
   onSave?: () => void
 }
 
-// Focus treatment for the active range: a subtle wash on its lines, and
-// everything OUTSIDE dimmed — the document recedes so the block you're in
-// reads as "you are here".
-function blockHighlight(range: { from: number; to: number }) {
-  return EditorView.decorations.compute([], state => {
-    const clamp = (pos: number) => Math.max(0, Math.min(pos, state.doc.length))
-    const active = Decoration.line({ class: 'cm-openamer-active-block' })
-    // Inline style, not a theme class: theme rules are scoped per-extension
-    // and line opacity must never lose that fight.
-    const dimmed = Decoration.line({ attributes: { style: 'opacity:0.5;transition:opacity 120ms ease-out' } })
-    const first = state.doc.lineAt(clamp(range.from)).number
-    const last = state.doc.lineAt(clamp(range.to)).number
-    const marks = []
-
-    for (let n = 1; n <= state.doc.lines; n++) {
-      marks.push((n >= first && n <= last ? active : dimmed).range(state.doc.line(n).from))
-    }
-
-    return Decoration.set(marks)
-  })
+/** The four switchable slices of the editor configuration. */
+interface EditorCompartments {
+  editable: Compartment
+  highlight: Compartment
+  language: Compartment
+  theme: Compartment
 }
 
-function baseName(filePath: string): string {
-  const cleaned = filePath.replace(/[\\/]+$/, '')
-
-  return (
-    cleaned
-      .slice(cleaned.lastIndexOf('/') + 1)
-      .split('\\')
-      .pop() ?? cleaned
-  )
+/**
+ * The newest render's handlers. These live in a ref rather than in the mount
+ * effect's dependency list: the view is built once, yet every key binding and
+ * listener must still call the callback of the current render.
+ */
+interface EditorCallbacks {
+  cancel?: () => void
+  change: (value: string) => void
+  cursorChange?: (pos: number) => void
+  formatError?: (error: string) => void
+  jsonEnabled: boolean
+  save?: () => void
 }
 
-// Mirror SourceView's geometry/typography 1:1 so toggling preview⇄edit never
-// shifts the file. CM's base stylesheet targets some of these with two-class
-// selectors (e.g. `.cm-lineNumbers .cm-gutterElement`) that out-specify a bare
-// `.cm-gutterElement` rule, so we match that specificity to win. SourceView
-// reference: font var(--font-mono)/0.7rem/400, 1.25rem rows, gutter w-9 + pr-2
-// (muted/55), code 0.625rem line inset.
-const MONO_FONT = 'var(--font-mono)'
+// Type and geometry are lifted from the read-only SourceView this replaces, so
+// toggling preview⇄edit never nudges the text. CodeMirror's own base sheet styles
+// a few of these with two-class selectors (`.cm-lineNumbers .cm-gutterElement`),
+// which out-specify a bare class rule — hence the gutter rule below repeats that
+// specificity to win. SourceView reference: mono at 0.7rem/400 on 1.25rem rows,
+// a 2.25rem gutter with a 0.5rem right pad, and a 0.625rem code inset.
+const FONT_STACK = 'var(--font-mono)'
 const ROW_HEIGHT = '1.25rem'
 const CODE_SIZE = '0.7rem'
-const GUTTER_COLOR = 'color-mix(in oklab, var(--muted-foreground) 55%, transparent)'
+const GUTTER_INK = 'color-mix(in oklab, var(--muted-foreground) 55%, transparent)'
 
-const LAYOUT_THEME = EditorView.theme({
+const MONO_TEXT = {
+  fontFamily: FONT_STACK,
+  fontSize: CODE_SIZE,
+  fontWeight: '400',
+  lineHeight: ROW_HEIGHT
+}
+
+const PANE_THEME = EditorView.theme({
   '&': {
     WebkitFontSmoothing: 'antialiased',
     backgroundColor: 'transparent',
     height: '100%'
   },
-  // CM's base theme ships `.cm-content { padding: 4px 0 }` (~5px top/bottom).
-  // Zero it explicitly so pane + framed interiors match SourceView flush-top.
+  // CM's base theme ships `.cm-content { padding: 4px 0 }` (~5px top and bottom).
+  // Zero it explicitly so pane and framed interiors both start flush, exactly
+  // like the SourceView they stand in for.
   '.cm-content': {
-    fontFamily: MONO_FONT,
-    fontSize: CODE_SIZE,
-    fontWeight: '400',
-    lineHeight: ROW_HEIGHT,
+    ...MONO_TEXT,
     padding: '0',
     paddingBottom: '0',
     paddingTop: '0'
@@ -129,11 +126,11 @@ const LAYOUT_THEME = EditorView.theme({
   '.cm-gutters': {
     backgroundColor: 'transparent',
     border: 'none',
-    color: GUTTER_COLOR,
-    fontFamily: MONO_FONT,
+    color: GUTTER_INK,
+    fontFamily: FONT_STACK,
     fontSize: CODE_SIZE
   },
-  // Two-class selector to beat CM's base `.cm-lineNumbers .cm-gutterElement`.
+  // Two-class selector, to beat CM's base `.cm-lineNumbers .cm-gutterElement`.
   '.cm-lineNumbers .cm-gutterElement': {
     boxSizing: 'border-box',
     fontVariantNumeric: 'tabular-nums',
@@ -144,14 +141,11 @@ const LAYOUT_THEME = EditorView.theme({
     textAlign: 'right'
   },
   '.cm-line': {
-    fontFamily: MONO_FONT,
-    fontSize: CODE_SIZE,
-    fontWeight: '400',
-    lineHeight: ROW_HEIGHT,
+    ...MONO_TEXT,
     padding: '0 0.625rem'
   },
   '.cm-scroller': {
-    fontFamily: MONO_FONT,
+    fontFamily: FONT_STACK,
     fontSize: CODE_SIZE,
     lineHeight: ROW_HEIGHT,
     overflow: 'auto'
@@ -161,20 +155,121 @@ const LAYOUT_THEME = EditorView.theme({
   }
 })
 
-// Framed = prose editing (SOUL.md, skills, memories): no line-number gutter (it
-// shoved text right and made the left inset dwarf the top), and zero the line's
-// own horizontal padding so the host's uniform `p-2` is the ONLY inset — even
-// breathing room on all four sides. Long lines wrap rather than scroll.
+// Framed mode is prose editing (SOUL.md, skills, memories): no line-number
+// gutter — it shoved the text right and made the left inset dwarf the top — and
+// the line's own horizontal padding goes to zero so the host's uniform `p-2` is
+// the ONLY inset: even breathing room on all four sides. Long lines wrap instead
+// of scrolling.
 const FRAMED_THEME = EditorView.theme({
   '.cm-line': { padding: '0' }
 })
 
+/**
+ * Focus treatment for the active range: its own lines get a subtle wash and
+ * everything outside is dimmed, so the document recedes and the block you are in
+ * reads as "you are here".
+ */
+function activeRangeWash(range: { from: number; to: number }) {
+  return EditorView.decorations.compute([], state => {
+    const clamp = (pos: number) => Math.max(0, Math.min(pos, state.doc.length))
+    const lit = Decoration.line({ class: 'cm-openamer-active-block' })
+    // An inline style rather than a theme rule: theme rules are scoped per
+    // extension and the dim must never lose that fight.
+    const dim = Decoration.line({ attributes: { style: 'opacity:0.5;transition:opacity 120ms ease-out' } })
+    const firstLine = state.doc.lineAt(clamp(range.from)).number
+    const lastLine = state.doc.lineAt(clamp(range.to)).number
+
+    const marks = Array.from({ length: state.doc.lines }, (_, index) => {
+      const lineNumber = index + 1
+
+      return (lineNumber >= firstLine && lineNumber <= lastLine ? lit : dim).range(state.doc.line(lineNumber).from)
+    })
+
+    return Decoration.set(marks)
+  })
+}
+
+/**
+ * The file's own name: strip trailing separators, keep the last slash-separated
+ * segment, then the last backslash-separated one — so a Windows path still yields
+ * a language lookup key.
+ */
+function fileName(filePath: string): string {
+  const trimmed = filePath.replace(/[\\/]+$/, '')
+  const afterLastSlash = trimmed.slice(trimmed.lastIndexOf('/') + 1)
+
+  return afterLastSlash.split('\\').pop() ?? trimmed
+}
+
+/**
+ * Mod-S and Mod-Enter commit, Mod-Shift-F reformats (JSON documents only) and
+ * Escape backs out. Each handler reports whether it consumed the key; a handler
+ * that returns true always consumes, even when the caller supplied no callback,
+ * so the browser default for that chord never fires.
+ */
+function documentKeymap(callbacks: RefObject<EditorCallbacks>, viewRef: RefObject<EditorView | null>, jsonEnabled: boolean) {
+  const commit = () => {
+    callbacks.current.save?.()
+
+    return true
+  }
+
+  const reformat = () => {
+    const view = viewRef.current
+
+    if (!callbacks.current.jsonEnabled || !view) {
+      return false
+    }
+
+    rewriteJson(view, error => callbacks.current.formatError?.(error))
+
+    return true
+  }
+
+  return keymap.of([
+    ...defaultKeymap,
+    ...historyKeymap,
+    indentWithTab,
+    { key: 'Mod-s', preventDefault: true, run: commit },
+    { key: 'Mod-Enter', preventDefault: true, run: commit },
+    ...(jsonEnabled ? [{ key: 'Mod-Shift-f', preventDefault: true, run: reformat }] : []),
+    {
+      key: 'Escape',
+      run: () => {
+        const cancel = callbacks.current.cancel
+
+        if (!cancel) {
+          return false
+        }
+
+        cancel()
+
+        return true
+      }
+    }
+  ])
+}
+
+/** Bridges CodeMirror's mutation stream to the parent's change/cursor callbacks. */
+function changeBridge(callbacks: RefObject<EditorCallbacks>) {
+  return EditorView.updateListener.of(update => {
+    if (update.docChanged) {
+      callbacks.current.change(update.state.doc.toString())
+    }
+
+    if (update.selectionSet || update.docChanged) {
+      callbacks.current.cursorChange?.(update.state.selection.main.head)
+    }
+  })
+}
+
 // A deliberately small CodeMirror 6 surface for *spot edits* — not an IDE: line
 // numbers, history, selection, bracket matching, syntax highlighting. No fold
-// gutter, autocomplete, or active-line chrome, so it reads like the preview it
-// replaces. It owns its own buffer; the parent tracks dirty via `onChange` and
-// resets by remounting. ⌘/Ctrl+S and ⌘/Ctrl+Enter save; Esc cancels; the app's
-// light/dark mode is followed live without losing the cursor.
+// gutter, no autocomplete, no active-line chrome, so it reads like the preview it
+// replaces. It owns its own buffer; the parent tracks dirtiness through
+// `onChange` and resets by remounting. Cmd/Ctrl+S and Cmd/Ctrl+Enter save, Esc
+// cancels, and the app's light/dark mode is followed live without losing the
+// cursor.
 export function CodeEditor({
   apiRef,
   className,
@@ -191,50 +286,35 @@ export function CodeEditor({
   onSave
 }: CodeEditorProps) {
   const { resolvedMode } = useTheme()
-  const hostRef = useRef<HTMLDivElement | null>(null)
+  const mountRef = useRef<HTMLDivElement | null>(null)
   const viewRef = useRef<EditorView | null>(null)
-  const languageConf = useRef(new Compartment())
-  const themeConf = useRef(new Compartment())
-  const highlightConf = useRef(new Compartment())
-  const editableConf = useRef(new Compartment())
-  const onCancelRef = useRef(onCancel)
-  const onChangeRef = useRef(onChange)
-  const onCursorChangeRef = useRef(onCursorChange)
-  const onFormatJsonErrorRef = useRef(onFormatJsonError)
-  const onSaveRef = useRef(onSave)
-  const formatJsonRef = useRef(formatJson)
-  onCancelRef.current = onCancel
-  onChangeRef.current = onChange
-  onCursorChangeRef.current = onCursorChange
-  onFormatJsonErrorRef.current = onFormatJsonError
-  onSaveRef.current = onSave
-  formatJsonRef.current = formatJson
+
+  const compartmentsRef = useRef<EditorCompartments>({
+    editable: new Compartment(),
+    highlight: new Compartment(),
+    language: new Compartment(),
+    theme: new Compartment()
+  })
+
+  const callbacksRef = useRef<EditorCallbacks>({ change: onChange, jsonEnabled: formatJson })
+  callbacksRef.current = {
+    cancel: onCancel,
+    change: onChange,
+    cursorChange: onCursorChange,
+    formatError: onFormatJsonError,
+    jsonEnabled: formatJson,
+    save: onSave
+  }
 
   // eslint-disable-next-line no-restricted-syntax -- legitimate non-atom ref write (see eslint rule comment)
   useEffect(() => {
-    const host = hostRef.current
+    const mount = mountRef.current
 
-    if (!host) {
+    if (!mount) {
       return
     }
 
-    const isDark = resolvedMode === 'dark'
-
-    const save = () => {
-      onSaveRef.current?.()
-
-      return true
-    }
-
-    const runFormatJson = () => {
-      if (!formatJsonRef.current || !viewRef.current) {
-        return false
-      }
-
-      applyFormatJson(viewRef.current, error => onFormatJsonErrorRef.current?.(error))
-
-      return true
-    }
+    const compartments = compartmentsRef.current
 
     const state = EditorState.create({
       doc: initialValue,
@@ -245,60 +325,33 @@ export function CodeEditor({
         drawSelection(),
         indentOnInput(),
         bracketMatching(),
-        keymap.of([
-          ...defaultKeymap,
-          ...historyKeymap,
-          indentWithTab,
-          { key: 'Mod-s', preventDefault: true, run: save },
-          { key: 'Mod-Enter', preventDefault: true, run: save },
-          ...(formatJson ? [{ key: 'Mod-Shift-f', preventDefault: true, run: runFormatJson }] : []),
-          {
-            key: 'Escape',
-            run: () => {
-              if (!onCancelRef.current) {
-                return false
-              }
-
-              onCancelRef.current()
-
-              return true
-            }
-          }
-        ]),
-        languageConf.current.of([]),
-        themeConf.current.of(githubEditorTheme(isDark)),
-        highlightConf.current.of([]),
-        editableConf.current.of(EditorState.readOnly.of(disabled)),
-        EditorView.updateListener.of(update => {
-          if (update.docChanged) {
-            onChangeRef.current(update.state.doc.toString())
-          }
-
-          if (update.selectionSet || update.docChanged) {
-            onCursorChangeRef.current?.(update.state.selection.main.head)
-          }
-        }),
-        LAYOUT_THEME,
-        // Standalone edits (SOUL.md, skills, memories) are prose, not code —
-        // wrap long lines instead of scrolling horizontally, and drop the gutter
-        // inset. Pane previews stay flush/scrolling to mirror their SourceView.
+        documentKeymap(callbacksRef, viewRef, formatJson),
+        compartments.language.of([]),
+        compartments.theme.of(githubEditorTheme(resolvedMode === 'dark')),
+        compartments.highlight.of([]),
+        compartments.editable.of(EditorState.readOnly.of(disabled)),
+        changeBridge(callbacksRef),
+        PANE_THEME,
+        // Standalone edits (SOUL.md, skills, memories) are prose, not code: wrap
+        // long lines instead of scrolling sideways, and drop the gutter inset.
+        // Pane previews stay flush and scrolling, mirroring their SourceView.
         ...(framed ? [EditorView.lineWrapping, FRAMED_THEME] : [])
       ]
     })
 
-    const view = new EditorView({ parent: host, state })
+    const view = new EditorView({ parent: mount, state })
     viewRef.current = view
 
     if (apiRef) {
       apiRef.current = {
         formatJson: () => {
-          const view = viewRef.current
+          const live = viewRef.current
 
-          if (!view || !formatJsonRef.current) {
+          if (!live || !callbacksRef.current.jsonEnabled) {
             return { ok: false, error: 'JSON formatting is not enabled for this editor' }
           }
 
-          return applyFormatJson(view)
+          return rewriteJson(live)
         },
         setCursor: pos => {
           const clamped = Math.max(0, Math.min(pos, view.state.doc.length))
@@ -309,7 +362,7 @@ export function CodeEditor({
     }
 
     // Focus on mount so entering edit mode (button or double-click) lands the
-    // caret in the buffer ready to type, no extra click required.
+    // caret in the buffer, ready to type, with no extra click.
     view.focus()
 
     return () => {
@@ -320,25 +373,27 @@ export function CodeEditor({
         apiRef.current = null
       }
     }
-    // Created once per mount; the parent remounts (via `key`) to load a new
-    // file or discard. Theme/language are applied reactively below.
+    // Built once per mount; the parent remounts (via `key`) to load a different
+    // file or to discard edits. Theme, language, highlight and read-only are
+    // pushed in reactively by the effects below.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
-  // Load + apply syntax highlighting for the file's language (lazy per language).
+  // Load and apply syntax highlighting for this file's language, lazily and per
+  // language so the editor never pays for grammars it will not use.
   useEffect(() => {
     let cancelled = false
-    const description = LanguageDescription.matchFilename(languages, baseName(filePath))
+    const description = LanguageDescription.matchFilename(languages, fileName(filePath))
 
     if (!description) {
-      viewRef.current?.dispatch({ effects: languageConf.current.reconfigure([]) })
+      viewRef.current?.dispatch({ effects: compartmentsRef.current.language.reconfigure([]) })
 
       return
     }
 
     void description.load().then(support => {
       if (!cancelled && viewRef.current) {
-        viewRef.current.dispatch({ effects: languageConf.current.reconfigure(support) })
+        viewRef.current.dispatch({ effects: compartmentsRef.current.language.reconfigure(support) })
       }
     })
 
@@ -349,32 +404,34 @@ export function CodeEditor({
 
   useEffect(() => {
     viewRef.current?.dispatch({
-      effects: themeConf.current.reconfigure(githubEditorTheme(resolvedMode === 'dark'))
+      effects: compartmentsRef.current.theme.reconfigure(githubEditorTheme(resolvedMode === 'dark'))
     })
   }, [resolvedMode])
 
+  // Destructured so the wash is re-applied when the range moves, not on every
+  // render that merely passes a fresh object with the same numbers.
   const highlightFrom = highlight?.from
   const highlightTo = highlight?.to
 
   useEffect(() => {
     viewRef.current?.dispatch({
-      effects: highlightConf.current.reconfigure(
+      effects: compartmentsRef.current.highlight.reconfigure(
         highlightFrom !== undefined && highlightTo !== undefined
-          ? blockHighlight({ from: highlightFrom, to: highlightTo })
+          ? activeRangeWash({ from: highlightFrom, to: highlightTo })
           : []
       )
     })
   }, [highlightFrom, highlightTo])
 
   useEffect(() => {
-    viewRef.current?.dispatch({ effects: editableConf.current.reconfigure(EditorState.readOnly.of(disabled)) })
+    viewRef.current?.dispatch({ effects: compartmentsRef.current.editable.reconfigure(EditorState.readOnly.of(disabled)) })
   }, [disabled])
 
   if (!framed) {
-    return <div className={cn('h-full min-h-0 overflow-hidden', className)} ref={hostRef} />
+    return <div className={cn('h-full min-h-0 overflow-hidden', className)} ref={mountRef} />
   }
 
-  // Border on the shell only — inner body matches preview-file / DetailPane:
+  // Border on the shell only — the inner body matches preview-file / DetailPane:
   // <div className="min-h-0 flex-1 overflow-hidden"><CodeEditor /></div>
   return (
     <div
@@ -383,11 +440,11 @@ export function CodeEditor({
         className
       )}
     >
-      {/* Padding lives on the CM *mount node* itself — outside CodeMirror's
-          DOM entirely, so its `.cm-content { padding: 0 }` can't fight it. This
-          is why every prior attempt (Tailwind on .cm-content, scroller padding)
-          lost: they targeted CM-owned nodes. This div isn't one. */}
-      <div className="min-h-0 flex-1 overflow-hidden p-2" ref={hostRef} />
+      {/* Padding lives on the CM *mount node* itself — outside CodeMirror's DOM
+          entirely, so its `.cm-content { padding: 0 }` cannot fight it. That is
+          why every earlier attempt (Tailwind on .cm-content, scroller padding)
+          lost: those all targeted CM-owned nodes. This div is not one. */}
+      <div className="min-h-0 flex-1 overflow-hidden p-2" ref={mountRef} />
     </div>
   )
 }

@@ -1,29 +1,38 @@
-// Upstream-Derived: apps/desktop/src/components/idle-mount.tsx @ e702a45b5 (MIT)
 import { type ReactNode, useEffect, useState } from 'react'
 
 /**
- * Mounts `children` only once the browser goes idle (or `timeout` ms elapse),
- * then keeps them mounted for good. Lifts non-critical, boot-hidden surfaces
- * (display:none panes: files/preview/review/logs) off the first-paint critical
- * path with ZERO visible change — idle fires within a frame of first paint, so
- * a hidden pane is warm long before the user can reveal it, preserving the
- * "toggle back is instant" contract while shrinking cold-start app-mount.
+ * Why this component exists: several shell panes (files, preview, review, logs)
+ * are mounted with `display: none` and stay invisible until the user reveals
+ * them. Building their trees during the first paint is time the user never sees
+ * spent — so we push that work behind the first idle slot instead.
  *
- * Degrades to eager mount where requestIdleCallback is absent (jsdom/tests,
- * older webviews), so there's no behavioral fork to reason about there.
+ * Nothing visible changes: the panes are hidden either way, and idle fires
+ * within a frame of first paint, so the pane is warm long before it can be
+ * toggled. That keeps the "toggling back is instant" contract intact while
+ * shrinking cold-start app-mount.
+ *
+ * Where `requestIdleCallback` is missing (jsdom, older webviews) there is
+ * nothing to schedule against, so the children render immediately — a single
+ * code path, no behavioural fork to reason about in tests.
  */
+const canScheduleIdle = () => typeof requestIdleCallback === 'function'
+
 export function IdleMount({ children, timeout = 2000 }: { children: ReactNode; timeout?: number }) {
-  const [ready, setReady] = useState(typeof requestIdleCallback !== 'function')
+  // Seeded lazily on purpose: in an environment without the idle API we must be
+  // "done" on the very first render, before any effect could run.
+  const [isMounted, setIsMounted] = useState(() => !canScheduleIdle())
 
   useEffect(() => {
-    if (ready) {
+    if (isMounted) {
       return undefined
     }
 
-    const id = requestIdleCallback(() => setReady(true), { timeout })
+    const idleHandle = requestIdleCallback(() => setIsMounted(true), { timeout })
 
-    return () => cancelIdleCallback(id)
-  }, [ready, timeout])
+    // Unmounting before idle must release the pending slot, otherwise the
+    // callback would later poke a component that no longer exists.
+    return () => cancelIdleCallback(idleHandle)
+  }, [isMounted, timeout])
 
-  return ready ? <>{children}</> : null
+  return isMounted ? <>{children}</> : null
 }

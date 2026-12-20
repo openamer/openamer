@@ -1,4 +1,3 @@
-// Upstream-Derived: apps/desktop/src/themes/user-themes.test.ts @ 04639adac (MIT)
 import { beforeEach, describe, expect, it } from 'vitest'
 
 import { BUILTIN_THEMES, DEFAULT_SKIN_NAME } from './presets'
@@ -14,6 +13,13 @@ import {
 } from './user-themes'
 import { convertVscodeColorTheme } from './vscode'
 
+/** The storage key the registry persists to — part of the on-disk contract. */
+const STORAGE_KEY = 'openamer-desktop-user-themes-v1'
+
+const DRACULA_ID = 'dracula-theme.theme-dracula'
+
+/** A real converted theme (not a hand-built object) so the tests exercise the
+ *  same shape `installUserTheme` sees in production. */
 const makeTheme = (label: string, source?: string) =>
   convertVscodeColorTheme(
     {
@@ -24,11 +30,13 @@ const makeTheme = (label: string, source?: string) =>
     source ? { source } : undefined
   ).theme
 
+const resetRegistry = () => {
+  window.localStorage.clear()
+  $userThemes.set({})
+}
+
 describe('user theme registry', () => {
-  beforeEach(() => {
-    window.localStorage.clear()
-    $userThemes.set({})
-  })
+  beforeEach(resetRegistry)
 
   it('installs a theme into the merged registry and persists it', () => {
     const theme = installUserTheme(makeTheme('Tokyo Night'))
@@ -36,19 +44,22 @@ describe('user theme registry', () => {
     expect(isUserTheme(theme.name)).toBe(true)
     expect(resolveTheme(theme.name)).toEqual(theme)
     expect(listAllThemes().map(t => t.name)).toContain(theme.name)
-    expect(window.localStorage.getItem('openamer-desktop-user-themes-v1')).toContain(theme.name)
+    expect(window.localStorage.getItem(STORAGE_KEY)).toContain(theme.name)
   })
 
   it('lists built-ins before user themes', () => {
     installUserTheme(makeTheme('Custom'))
-    const names = listAllThemes().map(t => t.name)
 
-    expect(names.slice(0, Object.keys(BUILTIN_THEMES).length)).toEqual(Object.keys(BUILTIN_THEMES))
+    const names = listAllThemes().map(t => t.name)
+    const builtinNames = Object.keys(BUILTIN_THEMES)
+
+    expect(names.slice(0, builtinNames.length)).toEqual(builtinNames)
     expect(names.at(-1)).toBe('vsc-custom')
   })
 
   it('removes a theme', () => {
     const theme = installUserTheme(makeTheme('Throwaway'))
+
     removeUserTheme(theme.name)
 
     expect(isUserTheme(theme.name)).toBe(false)
@@ -60,14 +71,16 @@ describe('user theme registry', () => {
   })
 
   it('refuses to shadow a built-in name', () => {
-    const builtinName = makeTheme('x')
-    builtinName.name = DEFAULT_SKIN_NAME
+    const themed = makeTheme('x')
 
-    expect(() => installUserTheme(builtinName)).toThrow(/built-in/)
+    themed.name = DEFAULT_SKIN_NAME
+
+    expect(() => installUserTheme(themed)).toThrow(/built-in/)
   })
 
   it('rejects a theme missing required colors', () => {
     const broken = makeTheme('Broken')
+
     // @ts-expect-error — intentionally corrupt the palette for the test.
     broken.colors = { background: '#000000' }
 
@@ -76,31 +89,29 @@ describe('user theme registry', () => {
 })
 
 describe('marketplace install tracking', () => {
-  beforeEach(() => {
-    window.localStorage.clear()
-    $userThemes.set({})
-  })
+  beforeEach(resetRegistry)
 
   it('recovers the extension id only from Marketplace-sourced themes', () => {
-    expect(marketplaceIdOf(makeTheme('Dracula', 'dracula-theme.theme-dracula'))).toBe('dracula-theme.theme-dracula')
-    // A pasted (non-Marketplace) import has no extension id to report.
+    expect(marketplaceIdOf(makeTheme('Dracula', DRACULA_ID))).toBe(DRACULA_ID)
+    // A pasted import never came from an extension, so it has no id to report.
     expect(marketplaceIdOf(makeTheme('Pasted'))).toBeNull()
   })
 
   it('maps installed Marketplace extension ids to their theme, reactively', () => {
     expect($marketplaceInstalls.get().size).toBe(0)
 
-    const theme = installUserTheme(makeTheme('Dracula', 'dracula-theme.theme-dracula'))
-    const map = $marketplaceInstalls.get()
+    const theme = installUserTheme(makeTheme('Dracula', DRACULA_ID))
 
-    expect(map.get('dracula-theme.theme-dracula')).toEqual(theme)
+    expect($marketplaceInstalls.get().get(DRACULA_ID)).toEqual(theme)
 
     removeUserTheme(theme.name)
-    expect($marketplaceInstalls.get().has('dracula-theme.theme-dracula')).toBe(false)
+
+    expect($marketplaceInstalls.get().has(DRACULA_ID)).toBe(false)
   })
 
   it('omits pasted imports (no extension id) from the map', () => {
     installUserTheme(makeTheme('Pasted'))
+
     expect($marketplaceInstalls.get().size).toBe(0)
   })
 })

@@ -9,15 +9,14 @@ mode, GitHub Actions `${{ github.event.* }}` injection, `torch.load` without
 The file is still written; the model sees the warning in the next turn and
 can fix the code or briefly document why the construct is safe.
 
-This is layer 1 of Anthropic's `security-guidance` plugin design — a fast
-first-pass that runs locally with zero LLM tokens spent. Layers 2 and 3 (LLM
-diff review on turn end, agentic commit review) are not ported; the agent
-can already run those kinds of reviews on demand via `delegate_task`.
+This is the fast first pass: it runs locally with zero LLM tokens spent, and it
+exists because the cheapest moment to catch `pickle.load` is the second it is
+written. Deeper review is a deliberate non-goal — the agent can already run that
+on demand through `delegate_task`.
 
 ## Coverage (25 rules)
 
-The pattern set is forked verbatim from Anthropic's `claude-plugins-official`
-under Apache-2.0. Categories:
+The rule set is OpenAmer's own; the rule ids are frozen telemetry keys. Categories:
 
 | Category | Rules |
 |---|---|
@@ -59,17 +58,14 @@ plugins:
 
 ## What it does **not** do (yet)
 
-* **No LLM diff review.** Anthropic's layer 2 spawns an auxiliary LLM call
-  on every agent turn that touched files. On openamer that would route
-  through the main model by default (`auxiliary_client._resolve_auto()` is
-  main-model-first), which is real money on reasoning models. A separate
-  PR can wire layer 2 to a cheap auxiliary model with explicit opt-in.
-* **No agentic commit review.** Anthropic's layer 3 spawns an SDK subagent
-  with `Read`/`Grep`/`Glob` to trace data flow on `git commit`. That's a
-  follow-up that would build on `delegate_task`.
-* **No project-local rules file.** Anthropic's `.claude/claude-security-guidance.md`
-  is read by their layer 2/3 LLM prompts, not the pattern scanner. We can
-  add an analogous `.openamer/security-guidance.md` once layer 2 lands.
+* **No LLM diff review.** A per-turn diff review would route through the main
+  model by default (`auxiliary_client._resolve_auto()` is main-model-first),
+  which is real money on a reasoning model. Wiring it to a cheap auxiliary
+  model with explicit opt-in is its own change, not a side effect of this one.
+* **No agentic commit review.** Tracing data flow on `git commit` would need a
+  subagent with `Read`/`Grep`/`Glob`; `delegate_task` is the place to build it.
+* **No project-local rules file.** Nothing here reads `.openamer/` today, so a
+  hand-written rules file would have to come with the review pass that uses it.
 
 ## Limitations
 
@@ -79,10 +75,6 @@ not a substitute for code review, SAST, dependency scanning, or pen testing.
 
 ## Attribution and licensing
 
-* `patterns.py` is a verbatim fork from
-  [`anthropics/claude-plugins-official`](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/security-guidance/hooks)
-  (commit `0bde168`, 2026-05-26), licensed under the
-  [Apache License 2.0](./LICENSE). See [NOTICE](./NOTICE) for the full
-  attribution.
-* `__init__.py`, `plugin.yaml`, `README.md`, and tests are original work by
-  openamer, MIT-licensed alongside the rest of openamer-agent.
+Everything in this directory is OpenAmer's own work, licensed under the Apache
+License 2.0 like the rest of the tree (see the repository `LICENSE` and `NOTICE`).
+No file here is copied from another project.

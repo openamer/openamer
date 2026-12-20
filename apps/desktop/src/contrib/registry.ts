@@ -1,161 +1,176 @@
-// Upstream-Derived: apps/desktop/src/contrib/registry.ts @ aefb36299 (MIT)
 import { atom } from 'nanostores'
 
 import type { Contribution } from './types'
 
-/** Bumped on every registry mutation — the reactive hook for non-React
+/** Bumped on every registry mutation. This is the reactive handle for non-React
  *  consumers (nanostores `computed`s, memo deps) that read `registry.getArea`
- *  imperatively. React trees should keep using `useContributions`. */
+ *  imperatively; React trees should keep using `useContributions`. */
 export const $registryVersion = atom(0)
 
 type Listener = () => void
 
+/** Shared value for "this area has nothing" — one frozen instance, so two empty
+ *  areas compare equal and no render is triggered by a fresh `[]`. */
 const EMPTY: readonly Contribution[] = Object.freeze([])
 
 /**
- * The one registry every area reads from. Keyed by namespaced area id so the
- * same primitive resolves at any depth of the recursive Area scene graph
- * (`statusBar.right`, `rightColumn.panel`, `capabilities.detail.actions`, ...).
+ * The single registry every UI area reads from, keyed by namespaced area id
+ * (`statusBar.right`, `rightColumn.panel`, `capabilities.detail.actions`, …) so the
+ * same primitive resolves at any depth of the recursive Area graph.
  *
- * Snapshots are cached per area and only invalidated on mutation so the value
- * is referentially stable for `useSyncExternalStore` (no render loops).
+ * Snapshots are cached per area and dropped only on mutation, which keeps the
+ * returned value referentially stable for `useSyncExternalStore` — an unstable
+ * snapshot is an infinite render loop.
  *
- * Invalidation is AREA-SCOPED: mutating one area only clears that area's
- * snapshot and only notifies subscribers of that area, so registering a
- * statusbar item can never re-render a titlebar slot (or any other unrelated
- * area). `registerMany`/`removeMany` collapse a batch into one notification
- * per touched area. A global listener channel (`subscribe`) still fires on
- * every mutation for engines that react to any change (pane adoption).
+ * Invalidation is AREA-SCOPED: mutating one area clears that area's snapshot and
+ * wakes only that area's subscribers, so registering a status-bar item can never
+ * re-render a titlebar slot or any other unrelated area. `registerMany` /
+ * `removeMany` collapse a batch into one notification per touched area. The global
+ * channel (`subscribe`) still fires on every mutation, for engines that react to
+ * any change at all (pane adoption).
  *
- * Note: cache invalidation is mutation-driven, so a purely dynamic `when()`
- * that flips without a register/remove won't re-resolve on its own -- fine for
- * the current surfaces (no dynamic `when` is in use); revisit if we need
- * reactive `when`.
+ * One consequence worth knowing: because cache invalidation is mutation-driven, a
+ * `when()` that starts returning a different answer without a register/remove will
+ * not re-resolve by itself. No current surface uses a dynamic `when`; if one ever
+ * does, it needs a mutation to accompany the flip.
  */
 class ContributionRegistry {
-  private byArea = new Map<string, Contribution[]>()
-  private snapshot = new Map<string, readonly Contribution[]>()
-  private areaListeners = new Map<string, Set<Listener>>()
-  private globalListeners = new Set<Listener>()
+  /** Raw entries per area, in insertion order (ordering happens on resolve). */
+  private entries = new Map<string, Contribution[]>()
+  /** Resolved per-area snapshots; a miss means "recompute". */
+  private cache = new Map<string, readonly Contribution[]>()
+  private areaSubscribers = new Map<string, Set<Listener>>()
+  private anySubscribers = new Set<Listener>()
 
   /** Register one contribution. Returns a disposer that removes it. */
-  register = (c: Contribution): (() => void) => this.registerMany([c])
+  register = (contribution: Contribution): (() => void) => this.registerMany([contribution])
 
   /** Register several at once. Returns a disposer that removes all of them.
    *  A batch touches each affected area exactly once — no per-item churn. */
-  registerMany = (cs: Contribution[]): (() => void) => {
-    cs.forEach(c => this.put(c))
-    this.invalidate(cs.map(c => c.area))
+  registerMany = (contributions: Contribution[]): (() => void) => {
+    for (const contribution of contributions) {
+      this.store(contribution)
+    }
 
-    return () => this.removeMany(cs.map(c => ({ area: c.area, id: c.id })))
+    this.notifyChanged(contributions.map(contribution => contribution.area))
+
+    return () => this.removeMany(contributions.map(contribution => ({ area: contribution.area, id: contribution.id })))
   }
 
   /** Resolved, sorted, filtered entries for an area. Stable ref until mutated. */
   getArea = (area: string): readonly Contribution[] => {
-    const cached = this.snapshot.get(area)
+    const cached = this.cache.get(area)
 
     if (cached) {
       return cached
     }
 
-    const raw = this.byArea.get(area)
+    const resolved = this.resolve(area)
 
-    const resolved: readonly Contribution[] =
-      !raw || raw.length === 0
-        ? EMPTY
-        : raw
-            .filter(c => c.enabled !== false && (c.when ? c.when() : true))
-            .sort((a, b) => (a.order ?? 0) - (b.order ?? 0))
-
-    this.snapshot.set(area, resolved)
+    this.cache.set(area, resolved)
 
     return resolved
   }
 
-  /** Subscribe to ANY registry mutation (engines that react to every change,
-   *  e.g. pane adoption). React trees should prefer `subscribeArea`. */
+  /** Subscribe to ANY registry mutation — for engines that react to every change,
+   *  e.g. pane adoption. React trees should prefer `subscribeArea`. */
   subscribe = (fn: Listener): (() => void) => {
-    this.globalListeners.add(fn)
+    this.anySubscribers.add(fn)
 
     return () => {
-      this.globalListeners.delete(fn)
+      this.anySubscribers.delete(fn)
     }
   }
 
-  /** Subscribe to mutations of ONE area only — the leaf-level channel behind
-   *  `useContributions`, so a slot re-renders solely for its own area. */
+  /** Subscribe to mutations of ONE area — the leaf-level channel behind
+   *  `useContributions`, so a slot re-renders only for its own area. */
   subscribeArea = (area: string, fn: Listener): (() => void) => {
-    const set = this.areaListeners.get(area) ?? new Set<Listener>()
-    set.add(fn)
-    this.areaListeners.set(area, set)
+    const subscribers = this.areaSubscribers.get(area) ?? new Set<Listener>()
+
+    subscribers.add(fn)
+    this.areaSubscribers.set(area, subscribers)
 
     return () => {
-      set.delete(fn)
+      subscribers.delete(fn)
 
-      if (set.size === 0) {
-        this.areaListeners.delete(area)
+      if (subscribers.size === 0) {
+        this.areaSubscribers.delete(area)
       }
     }
+  }
+
+  /** Applies the display rules for an area: enabled, `when`-passing, in `order`. */
+  private resolve(area: string): readonly Contribution[] {
+    const entries = this.entries.get(area)
+
+    if (!entries || entries.length === 0) {
+      return EMPTY
+    }
+
+    return entries
+      .filter(entry => entry.enabled !== false && (entry.when ? entry.when() : true))
+      .sort((left, right) => (left.order ?? 0) - (right.order ?? 0))
   }
 
   private removeMany(entries: { area: string; id: string }[]) {
-    const changed: string[] = []
+    const touched: string[] = []
 
-    for (const { area, id } of entries) {
-      if (this.take(area, id)) {
-        changed.push(area)
+    for (const entry of entries) {
+      if (this.drop(entry.area, entry.id)) {
+        touched.push(entry.area)
       }
     }
 
-    if (changed.length) {
-      this.invalidate(changed)
+    if (touched.length) {
+      this.notifyChanged(touched)
     }
   }
 
-  /** Insert/replace an entry without notifying (batchable). */
-  private put(c: Contribution) {
-    const list = this.byArea.get(c.area) ?? []
-    this.byArea.set(c.area, [...list.filter(e => e.id !== c.id), c])
+  /** Inserts or replaces an entry without notifying — batching is the caller's job. */
+  private store(contribution: Contribution) {
+    const existing = this.entries.get(contribution.area) ?? []
+
+    this.entries.set(contribution.area, [...existing.filter(entry => entry.id !== contribution.id), contribution])
   }
 
-  /** Remove an entry without notifying (batchable). Returns whether it existed. */
-  private take(area: string, id: string): boolean {
-    const list = this.byArea.get(area)
+  /** Removes an entry without notifying. Reports whether it was there, so a
+   *  disposer that runs twice cannot fire a spurious invalidation. */
+  private drop(area: string, id: string): boolean {
+    const existing = this.entries.get(area)
 
-    if (!list) {
+    if (!existing) {
       return false
     }
 
-    const next = list.filter(e => e.id !== id)
+    const remaining = existing.filter(entry => entry.id !== id)
 
-    if (next.length === list.length) {
+    if (remaining.length === existing.length) {
       return false
     }
 
-    if (next.length) {
-      this.byArea.set(area, next)
+    if (remaining.length) {
+      this.entries.set(area, remaining)
     } else {
-      this.byArea.delete(area)
+      this.entries.delete(area)
     }
 
     return true
   }
 
-  private invalidate(areas: readonly string[]) {
-    const unique = new Set(areas)
+  /** Clears the snapshots of the touched areas, wakes their subscribers, then the
+   *  global channel once for the whole batch, then bumps the version atom. */
+  private notifyChanged(areas: readonly string[]) {
+    for (const area of new Set(areas)) {
+      this.cache.delete(area)
 
-    for (const area of unique) {
-      this.snapshot.delete(area)
+      const subscribers = this.areaSubscribers.get(area)
 
-      const listeners = this.areaListeners.get(area)
-
-      if (listeners) {
-        listeners.forEach(l => l())
+      if (subscribers) {
+        subscribers.forEach(listener => listener())
       }
     }
 
-    // Global listeners fire once per batch, regardless of how many areas moved.
-    this.globalListeners.forEach(l => l())
+    this.anySubscribers.forEach(listener => listener())
     $registryVersion.set($registryVersion.get() + 1)
   }
 }

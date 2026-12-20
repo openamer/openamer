@@ -1,12 +1,13 @@
 /**
- * Install desktop themes from external sources.
+ * Install a desktop theme from an external source.
  *
- * The heavy lifting (network + .vsix unzip) lives in the Electron main process
- * (`electron/vscode-marketplace.ts`), reached via `window.openamerDesktop.themes`.
- * Main hands back the raw theme JSON; we parse + convert + persist here so the
- * conversion stays in one unit-testable place.
+ * Fetching and unpacking a `.vsix` needs the Electron main process
+ * (`electron/vscode-marketplace.ts`), reached through
+ * `window.openamerDesktop.themes`. Main hands back raw theme JSON; parsing,
+ * conversion and persistence happen here — the renderer — so the whole
+ * conversion stays in one unit-testable place instead of being split across the
+ * process boundary.
  */
-// Upstream-Derived: apps/desktop/src/themes/install.ts @ 39d09453f (MIT)
 
 import type { DesktopMarketplaceThemeResult } from '@/global'
 
@@ -17,6 +18,29 @@ import { convertVscodeColorTheme, parseVscodeTheme, vscodeThemeSlug } from './vs
 /** A `publisher.extension` id, e.g. `dracula-theme.theme-dracula`. */
 export const MARKETPLACE_ID_RE = /^[\w-]+\.[\w-]+$/
 
+/** Prefix of a Marketplace theme's description — where the theme came from. */
+const SOURCE_LABEL = 'VS Code'
+
+/** One contributing color theme, reduced to what the picker needs: which pole it
+ *  paints, its palette, and its terminal ANSI mapping. */
+interface ThemeVariant {
+  mode: 'dark' | 'light'
+  palette: DesktopTheme['colors']
+  terminal?: DesktopTheme['terminal']
+}
+
+function toVariant(
+  file: DesktopMarketplaceThemeResult['themes'][number],
+  extensionId: string,
+  displayName: string
+): ThemeVariant {
+  const raw = parseVscodeTheme(file.contents)
+  const label = file.label || raw.name || displayName
+  const { mode, theme } = convertVscodeColorTheme(raw, { label, source: extensionId })
+
+  return { mode, palette: theme.colors, terminal: theme.terminal }
+}
+
 /** Parse + convert + persist a pasted VS Code theme JSON. */
 export function installVscodeThemeFromText(text: string, opts?: { label?: string; source?: string }): DesktopTheme {
   const raw = parseVscodeTheme(text)
@@ -26,43 +50,37 @@ export function installVscodeThemeFromText(text: string, opts?: { label?: string
 }
 
 /**
- * Fold every color theme an extension contributes into ONE desktop theme family.
+ * Folds every color theme an extension contributes into ONE desktop theme family.
  *
- * Many extensions ship a light *and* a dark variant (GitHub, Solarized, Winter
- * is Coming…). Rather than install them as separate flat entries — which made
- * the light/dark toggle a no-op and let "install in dark mode" land on the light
- * variant — we map the first light variant onto `colors` and the first dark
- * variant onto `darkColors`. The result is a single picker entry whose light/dark
- * toggle switches between the real variants. A single-variant extension fills
- * both slots with its one palette (the toggle is a no-op, as it must be).
+ * Extensions routinely ship a light *and* a dark variant (GitHub, Solarized,
+ * Winter is Coming…). Installing them as separate flat entries made the light/dark
+ * toggle a no-op and let "install while in dark mode" land on the light variant.
+ * So the first light variant becomes `colors` and the first dark variant becomes
+ * `darkColors`: one picker entry whose light/dark toggle switches between the real
+ * variants. An extension with a single variant fills both slots with that one
+ * palette, which makes the toggle a no-op — correct, because there is nothing to
+ * switch to.
  */
 export function buildThemeFromMarketplace(result: DesktopMarketplaceThemeResult): DesktopTheme {
   if (!result.themes.length) {
     throw new Error(`"${result.extensionId}" does not contribute any color themes.`)
   }
 
-  const variants = result.themes.map(file => {
-    const raw = parseVscodeTheme(file.contents)
-    const label = file.label || raw.name || result.displayName
-    const { mode, theme } = convertVscodeColorTheme(raw, { label, source: result.extensionId })
+  const variants = result.themes.map(file => toVariant(file, result.extensionId, result.displayName))
+  const first = variants[0]
+  const light = variants.find(variant => variant.mode === 'light') ?? first
+  const dark = variants.find(variant => variant.mode === 'dark') ?? first
 
-    return { mode, palette: theme.colors, terminal: theme.terminal }
-  })
-
-  const fallback = variants[0]
-  const light = variants.find(variant => variant.mode === 'light') ?? fallback
-  const dark = variants.find(variant => variant.mode === 'dark') ?? fallback
-
-  // The terminal ANSI palette tracks the painted variant the same way colors do
-  // (light → terminal, dark → darkTerminal); each falls back to the other so a
-  // single-variant import still themes the terminal in both modes.
+  // Terminal ANSI colors follow the variant that paints the UI (light → terminal,
+  // dark → darkTerminal), each falling back to the other so a single-variant
+  // import still themes the terminal in both modes.
   const terminal = light.terminal ?? dark.terminal
   const darkTerminal = dark.terminal ?? light.terminal
 
   return {
     name: vscodeThemeSlug(result.displayName),
     label: result.displayName,
-    description: `VS Code · ${result.extensionId}`,
+    description: `${SOURCE_LABEL} · ${result.extensionId}`,
     colors: light.palette,
     darkColors: dark.palette,
     ...(terminal ? { terminal } : {}),

@@ -2,6 +2,7 @@
   "name": "@openamer-agent/photon-sidecar",
   "private": true,
   "version": "0.4.0",
+  "license": "Apache-2.0",
   "description": "Spectrum-ts bridge for the OpenAmer Agent Photon platform plugin.",
   "type": "module",
   "main": "index.mjs",

@@ -6,7 +6,7 @@ OpenAmer is 100% open-source and free forever. But servers, development, and inf
 
 Now you can support us directly via PayPal — choose YOUR amount, no strings attached.
 
-💳 → paypal.com/ncp/payment/3HMBFYC9CQTMS
+💳 → paypal.com/paypalme/AmerSacirovic
 
 Every contribution keeps the agent growing 🚀
 
@@ -22,7 +22,7 @@ Built an AI agent that controls your Windows desktop in the background. 250+ ski
 
 If OpenAmer saves you time, consider buying me a coffee ☕
 
-💳 → paypal.com/ncp/payment/3HMBFYC9CQTMS
+💳 → paypal.com/paypalme/AmerSacirovic
 
 @openamer_agent
 
@@ -38,7 +38,7 @@ Just shipped PayPal payments for OpenAmer 🎉
 → All proceeds go to infrastructure + development
 → 100% open-source, always
 
-Link: paypal.com/ncp/payment/3HMBFYC9CQTMS
+Link: paypal.com/paypalme/AmerSacirovic
 
 (One route only — PayPal. GitHub Sponsors was never set up and Ko-fi is dead;
 both removed 2026-09-14 after checking the rendered pages, not just the codes.)
@@ -62,7 +62,7 @@ But running a project like this isn't free:
 
 I just set up PayPal payments — choose your own amount, no subscription needed. Every coffee helps keep the project alive.
 
-💳 https://www.paypal.com/ncp/payment/3HMBFYC9CQTMS
+💳 https://www.paypal.com/paypalme/AmerSacirovic
 
 **Also available:**
 - Consulting (€499-€4.999, delivered in 48h)
@@ -80,7 +80,7 @@ I just set up PayPal payments — choose your own amount, no subscription needed
 **Text:**
 Just added PayPal payments to OpenAmer — an open-source AI agent that runs on YOUR machine, controls the real Windows desktop in the background, and has 250+ skills.
 
-The PayPal link: https://www.paypal.com/ncp/payment/3HMBFYC9CQTMS
+The PayPal link: https://www.paypal.com/paypalme/AmerSacirovic
 Repo: https://github.com/openamer/openamer
 
 It's free, always will be. But if it helps you, consider a contribution ☕

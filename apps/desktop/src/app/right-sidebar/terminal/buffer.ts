@@ -1,4 +1,3 @@
-// Upstream-Derived: apps/desktop/src/app/right-sidebar/terminal/buffer.ts @ 6875d6cd3 (MIT)
 import type { Terminal } from '@xterm/xterm'
 
 // Serialized view of the in-app terminal, handed to the agent's `read_terminal`
@@ -18,17 +17,19 @@ export interface TerminalReadOptions {
   count?: number
 }
 
-type Reader = (opts: TerminalReadOptions) => TerminalReadResult
+type TerminalReader = (opts: TerminalReadOptions) => TerminalReadResult
 
-// Each live terminal registers a reader keyed by its id; a single `activeId`
-// (driven by the tab selection) decides which one the agent's `read_terminal`
-// tool sees. Keying by id keeps switching race-free — a deactivating tab's
-// cleanup can't null out the tab that just activated.
-const readers = new Map<string, Reader>()
+type ActiveBuffer = Terminal['buffer']['active']
+
+// One reader per live terminal id. `activeId` (driven by the tab selection)
+// decides which of them the agent's `read_terminal` tool sees. Keeping the
+// registry keyed by id is what makes tab switching race-free: the cleanup of a
+// tab that is being deactivated can never null out the tab that just activated.
+const readers = new Map<string, TerminalReader>()
 let activeId: string | null = null
 
 /** Register a live terminal's reader; returns an idempotent unregister. */
-export function registerTerminalReader(id: string, reader: Reader): () => void {
+export function registerTerminalReader(id: string, reader: TerminalReader): () => void {
   readers.set(id, reader)
 
   return () => {
@@ -43,31 +44,59 @@ export function setActiveTerminalId(id: string | null): void {
 }
 
 export function readActiveTerminal(opts: TerminalReadOptions = {}): TerminalReadResult | null {
-  const reader = activeId === null ? null : readers.get(activeId)
+  if (activeId === null) {
+    return null
+  }
+
+  const reader = readers.get(activeId)
 
   return reader ? reader(opts) : null
 }
 
-export function makeTerminalReader(term: Terminal): Reader {
+/**
+ * Visible window in absolute buffer rows, as a half-open `[from, to)` range.
+ * The default window is the screen the user is looking at, whose top row is
+ * `baseY`; an explicit start wins, and both ends are clamped into the buffer.
+ */
+function lineWindow(
+  start: number | undefined,
+  count: number | undefined,
+  baseY: number,
+  rows: number,
+  total: number
+): { from: number; to: number } {
+  const from = Math.max(0, Math.min(start ?? baseY, total))
+  const span = Math.max(1, count ?? rows)
+
+  return { from, to: Math.max(from, Math.min(from + span, total)) }
+}
+
+/**
+ * Rows `[from, to)` as plain text. `translateToString(true)` right-trims each
+ * line and resolves wide characters, dropping SGR color runs — which is exactly
+ * what the agent wants to read. Blank padding below the prompt is dropped so the
+ * text does not end in a wall of empty lines.
+ */
+function rowText(buf: ActiveBuffer, from: number, to: number): string {
+  const lines: string[] = []
+
+  for (let row = from; row < to; row += 1) {
+    lines.push(buf.getLine(row)?.translateToString(true) ?? '')
+  }
+
+  while (lines.length > 0 && !lines[lines.length - 1].trim()) {
+    lines.pop()
+  }
+
+  return lines.join('\n')
+}
+
+export function makeTerminalReader(term: Terminal): TerminalReader {
   return ({ start, count }) => {
     const buf = term.buffer.active
     const total = buf.length
     const rows = term.rows
-    // Default window = the visible screen; baseY is the viewport's top row.
-    const from = Math.max(0, Math.min(start ?? buf.baseY, total))
-    const to = Math.max(from, Math.min(from + Math.max(1, count ?? rows), total))
-
-    const lines: string[] = []
-
-    // translateToString(true) right-trims and resolves wide chars, dropping SGR
-    // colors — exactly what the agent wants.
-    for (let i = from; i < to; i += 1) {
-      lines.push(buf.getLine(i)?.translateToString(true) ?? '')
-    }
-
-    while (lines.length && !lines[lines.length - 1].trim()) {
-      lines.pop()
-    }
+    const { from, to } = lineWindow(start, count, buf.baseY, rows, total)
 
     return {
       total_lines: total,
@@ -75,7 +104,7 @@ export function makeTerminalReader(term: Terminal): Reader {
       end: to,
       viewport_rows: rows,
       cursor_row: buf.baseY + buf.cursorY,
-      text: lines.join('\n')
+      text: rowText(buf, from, to)
     }
   }
 }

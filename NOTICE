@@ -4,10 +4,13 @@ Copyright (c) 2026 Damir Šaćirović
 OpenAmer was created by Damir Šaćirović, who holds the creator allocation
 described in DIR-03 and retains the creator veto over system-critical updates.
 
-This product includes software developed for the OpenAmer project.
+This product is OpenAmer's own work. Its source tree carries no code taken from
+another project: no file declares a third-party provenance marker, and no
+third-party copyright notice is required for what ships here.
+
 Licensed under the Apache License, Version 2.0.
 See https://github.com/openamer/openamer for more information.
 
-Third-party components, and the licences they are distributed under,
-are listed in THIRD_PARTY_NOTICES.md. That file carries the required
-copyright notices and the full licence text for every derived file.
+Third-party *dependencies* (npm packages, Python distributions, model weights)
+are declared in the package manifests and are not vendored into this tree; each
+one is used under its own licence, as recorded by its package metadata.

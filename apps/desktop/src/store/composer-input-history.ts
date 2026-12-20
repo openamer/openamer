@@ -1,165 +1,167 @@
-// Upstream-Derived: apps/desktop/src/store/composer-input-history.ts @ 62fe9fd10 (MIT)
 import { atom } from 'nanostores'
 
 /**
- * Per-session input history browse state.
+ * How far back the user is browsing the input history of one session.
  *
- * The user-text ring is **derived from the live session messages** on each
- * keypress — it is not mirrored anywhere. This keeps a single source of truth
- * and avoids the entire class of seeding/dedup bugs that come from trying to
- * keep a parallel ring in sync with submit/queue/voice paths.
+ * The history ring itself is never stored: it is re-derived from the session's
+ * live messages on each keypress (see `deriveUserHistory`). That keeps exactly
+ * one source of truth. A mirrored ring would have to be kept in step with every
+ * submit, queue drain and voice path, and the first path someone forgets would
+ * leave duplicate or phantom entries behind.
  *
- * We only persist the cursor and the saved draft:
- *   - `cursor` — index into the derived user-text ring (0 = newest, larger = older).
- *     `-1` means "not browsing".
- *   - `draftSnapshot` — the composer text at the moment the user started
- *     browsing, so ArrowDown back to the "present" restores it.
+ * So only two things are state: where the cursor is, and the draft that was in
+ * the composer when browsing started.
  */
 export interface SessionBrowseState {
+  /** Index into the derived ring, 0 = newest, growing towards older entries. */
   cursor: number
+  /** Composer text captured at browse start; restored on the way back. */
   draftSnapshot: string
 }
 
-const $perSessionBrowse = atom<Record<string, SessionBrowseState>>({})
+/** Sentinel cursor value meaning "the user is not browsing". */
+const NOT_BROWSING = -1
 
-function ensure(sessionId: string): SessionBrowseState {
+export const $perSessionBrowse = atom<Record<string, SessionBrowseState>>({})
+
+function stateFor(sessionId: string): SessionBrowseState {
   const all = { ...$perSessionBrowse.get() }
-  let s = all[sessionId]
+  const existing = all[sessionId]
 
-  if (!s) {
-    s = { cursor: -1, draftSnapshot: '' }
-    all[sessionId] = s
-    $perSessionBrowse.set(all)
+  if (existing) {
+    return existing
   }
 
-  return s
+  const fresh: SessionBrowseState = { cursor: NOT_BROWSING, draftSnapshot: '' }
+  all[sessionId] = fresh
+  $perSessionBrowse.set(all)
+
+  return fresh
 }
 
-function persist() {
+// Browsing mutates the per-session record in place (the cursor is a single
+// number, not worth copying around), so each step republishes to notify
+// subscribers.
+function publish(): void {
   $perSessionBrowse.set({ ...$perSessionBrowse.get() })
 }
 
-function valid(sessionId: string | null | undefined): sessionId is string {
-  return typeof sessionId === 'string' && sessionId.length > 0
+function isSessionId(candidate: string | null | undefined): candidate is string {
+  return typeof candidate === 'string' && candidate.length > 0
 }
 
 /**
- * Derive the user-text ring (newest first) from session messages.
- * The caller is responsible for providing already-session-scoped messages.
+ * Build the user-text ring, newest first, from session messages.
+ * The caller must already have scoped `messages` to one session.
  */
 export function deriveUserHistory<T extends { role: string }>(
   messages: readonly T[],
   getText: (m: T) => string
 ): string[] {
-  const out: string[] = []
+  const ring: string[] = []
 
-  for (let i = messages.length - 1; i >= 0; i--) {
-    const m = messages[i]!
+  for (let index = messages.length - 1; index >= 0; index--) {
+    const message = messages[index]!
 
-    if (m.role !== 'user') {
-      continue
-    }
+    if (message.role === 'user') {
+      const text = getText(message).trim()
 
-    const t = getText(m).trim()
-
-    if (t) {
-      out.push(t)
+      if (text) {
+        ring.push(text)
+      }
     }
   }
 
-  return out
+  return ring
 }
 
 /**
- * Start browsing backward, or step to the next older entry.
- * Returns the text to place in the composer, or null if already at the oldest
- * entry (or the ring is empty).
+ * Step one entry back in time, starting to browse if needed.
+ * Returns the text to put in the composer, or null when there is nothing older
+ * (already at the oldest entry, or the ring is empty).
  */
 export function browseBackward(
   sessionId: string | null | undefined,
   currentDraft: string,
   history: readonly string[]
 ): string | null {
-  if (!valid(sessionId) || history.length === 0) {
+  if (!isSessionId(sessionId) || history.length === 0) {
     return null
   }
 
-  const s = ensure(sessionId)
+  const browse = stateFor(sessionId)
 
-  if (s.cursor === -1) {
-    s.draftSnapshot = currentDraft
-    s.cursor = 0
-  } else if (s.cursor < history.length - 1) {
-    s.cursor += 1
+  if (browse.cursor === NOT_BROWSING) {
+    // First step: remember the draft so the way back can restore it.
+    browse.draftSnapshot = currentDraft
+    browse.cursor = 0
+  } else if (browse.cursor < history.length - 1) {
+    browse.cursor += 1
   } else {
     return null
   }
 
-  persist()
+  publish()
 
-  return history[s.cursor]!
+  return history[browse.cursor]!
 }
 
 /**
- * Browse forward toward the present. When reaching the "newest" entry the
- * saved draft is restored and the cursor resets.
+ * Step forward towards the present. Stepping past the newest entry restores the
+ * saved draft and clears the cursor.
  */
 export function browseForward(
   sessionId: string | null | undefined,
   history: readonly string[]
 ): { text: string; returnedToPresent: boolean } | null {
-  if (!valid(sessionId)) {
+  if (!isSessionId(sessionId)) {
     return null
   }
 
-  const s = ensure(sessionId)
+  const browse = stateFor(sessionId)
 
-  if (s.cursor === -1) {
+  if (browse.cursor === NOT_BROWSING) {
     return null
   }
 
-  if (s.cursor > 0) {
-    s.cursor -= 1
-    persist()
+  if (browse.cursor > 0) {
+    browse.cursor -= 1
+    publish()
 
-    return { text: history[s.cursor]!, returnedToPresent: false }
+    return { text: history[browse.cursor]!, returnedToPresent: false }
   }
 
-  // At newest; moving forward restores the saved draft.
-  const text = s.draftSnapshot
-  s.cursor = -1
-  s.draftSnapshot = ''
-  persist()
+  const draft = browse.draftSnapshot
+  browse.cursor = NOT_BROWSING
+  browse.draftSnapshot = ''
+  publish()
 
-  return { text, returnedToPresent: true }
+  return { text: draft, returnedToPresent: true }
 }
 
-/** Clear browse state for a session (e.g. on session switch or new submit). */
+/** Drop the browse state of one session (on session switch, or after submit). */
 export function resetBrowseState(sessionId: string | null | undefined) {
-  if (!valid(sessionId)) {
+  if (!isSessionId(sessionId)) {
     return
   }
 
   const all = { ...$perSessionBrowse.get() }
-  const existing = all[sessionId]
 
-  if (!existing) {
+  if (!all[sessionId]) {
     return
   }
 
-  all[sessionId] = { cursor: -1, draftSnapshot: '' }
+  all[sessionId] = { cursor: NOT_BROWSING, draftSnapshot: '' }
   $perSessionBrowse.set(all)
 }
 
-/** True if the user is currently browsing history for this session. */
+/** True while the user is browsing this session's history. */
 export function isBrowsingHistory(sessionId: string | null | undefined): boolean {
-  if (!valid(sessionId)) {
+  if (!isSessionId(sessionId)) {
     return false
   }
 
-  const s = $perSessionBrowse.get()[sessionId]
+  const browse = $perSessionBrowse.get()[sessionId]
 
-  return s ? s.cursor >= 0 : false
+  return browse ? browse.cursor >= 0 : false
 }
-
-export { $perSessionBrowse }

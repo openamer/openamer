@@ -1,5 +1,4 @@
 'use client'
-// Upstream-Derived: apps/desktop/src/components/assistant-ui/embeds/frame-embed.tsx @ 0c190083c (MIT)
 
 import { type CSSProperties } from 'react'
 
@@ -9,31 +8,40 @@ import { useIsDark } from './use-is-dark'
 
 const ALLOW = 'autoplay; encrypted-media; picture-in-picture; clipboard-write; fullscreen'
 
-// Plain iframes (not webviews): a non-scrollable cross-origin iframe lets the
-// wheel chain to the transcript instead of capturing it. Maps are the one
-// exception — they're interactive, so a ScrollGate blocks them until ⌘ is held.
+/** Every frame shares these; only the box and the scrolling behaviour differ. */
+const FRAME_ATTRS = {
+  allow: ALLOW,
+  loading: 'lazy',
+  referrerPolicy: 'strict-origin-when-cross-origin'
+} as const
+
+/** Providers whose frame is meant to be dragged and zoomed. */
+const INTERACTIVE_PROVIDERS = ['googlemaps', 'openstreetmap']
+
+// Plain iframes rather than webviews: a cross-origin, non-scrollable frame lets
+// the wheel chain to the transcript instead of swallowing it. Maps are the one
+// exception — they are interactive on purpose, so a ScrollGate holds them until
+// ⌘/Ctrl is held down.
 export default function FrameEmbedRenderer({ descriptor }: { descriptor: FrameEmbed }) {
-  const isDark = useIsDark()
-  const isMap = descriptor.provider === 'googlemaps' || descriptor.provider === 'openstreetmap'
-  // color-scheme makes the iframe's default (unpainted) backdrop follow the
-  // theme instead of flashing white at the corners / during load.
-  const colorScheme = isDark ? 'dark' : 'light'
+  // colorScheme keeps the frame's unpainted backdrop on the app theme, so it
+  // does not flash white while loading.
+  const colorScheme = useIsDark() ? 'dark' : 'light'
 
   const style: CSSProperties = descriptor.aspectRatio
     ? { aspectRatio: descriptor.aspectRatio, colorScheme }
     : { colorScheme, height: descriptor.height }
 
-  if (isMap) {
+  const title = `${descriptor.label} embed`
+
+  if (INTERACTIVE_PROVIDERS.includes(descriptor.provider)) {
     return (
       <div className="relative w-full overflow-hidden" style={style}>
         <iframe
-          allow={ALLOW}
+          {...FRAME_ATTRS}
           className="absolute inset-0 size-full border-0 bg-transparent"
-          loading="lazy"
-          referrerPolicy="strict-origin-when-cross-origin"
           src={descriptor.embedUrl}
           style={{ colorScheme }}
-          title={`${descriptor.label} embed`}
+          title={title}
         />
         <ScrollGate />
       </div>
@@ -42,15 +50,13 @@ export default function FrameEmbedRenderer({ descriptor }: { descriptor: FrameEm
 
   return (
     <iframe
-      allow={ALLOW}
+      {...FRAME_ATTRS}
       allowFullScreen
       className="block w-full border-0 bg-transparent"
-      loading="lazy"
-      referrerPolicy="strict-origin-when-cross-origin"
       scrolling="no"
       src={descriptor.embedUrl}
       style={style}
-      title={`${descriptor.label} embed`}
+      title={title}
     />
   )
 }

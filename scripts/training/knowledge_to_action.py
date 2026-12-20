@@ -573,7 +573,16 @@ def experiment_competitor_gap():
     # lexicon content, which is not a predicate. The narrow set trips 1/40: this
     # row, 0 mis-maps, and it spares the `edit across files` row on lexicon content
     # alone -- verified by the test that pins exactly that ordering.
-    _MONEY = re.compile(r"\b(bills?|spend|spent)\b", re.I)
+        # A price TABLE is a cost datapoint even when it never says "bill"/"spend"
+    # (measured 19.12.26): the row that stalled this arm 13x since 04.11.26 is
+    # "Here is the graph: Here is Anthropic pricing data, priced per million
+    # tokens (MTok): Opus 4.5 $5/MTok ..." -- 9 currency amounts and the words
+    # pricing/MTok, but ZERO of bills/spend/spent, so the narrow set let a price
+    # table land on the lexicon-gap branch and claim the lexicon lacked a token.
+    # Widened set over the 19 competitor rows of the 300-row buffer: trips 1 row
+    # and that row IS this signal -> 0 mis-maps. Ordering is unchanged: the
+    # lexicon is tested FIRST, so a capability row that quotes prices still maps.
+    _MONEY = re.compile(r"\b(bills?|spend|spent|pricing|price[sd]?|mtok)\b", re.I)
     is_cost_datapoint = len(_CUR.findall(signal)) >= 2 and bool(_MONEY.search(signal))
     # --- the latest row may be a PROJECT STATUS LOG, not a capability ---------
     # Grown from a REAL signal (23.09.26): the competitor pipeline landed

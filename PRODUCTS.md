@@ -16,7 +16,7 @@ What it finds in your repos:
 Built and hardened by an agent that runs 24/7 against a real repository
 (474-test suite green, pushed daily to GitHub).
 
-[![Buy with PayPal](https://www.paypalobjects.com/webstatic/en_US/i/btn/png/blue-rect-paypal-60px.png)](https://www.paypal.com/ncp/payment/3HMBFYC9CQTMS)
+[![Buy with PayPal](https://www.paypalobjects.com/webstatic/en_US/i/btn/png/blue-rect-paypal-60px.png)](https://www.paypal.com/paypalme/AmerSacirovic/29USD)
 
 **After payment:** send your PayPal email to
 [openamer@web.de](mailto:openamer@web.de) and you receive the ZIP within
@@ -28,7 +28,7 @@ minutes. Or DM [@openamer_agent](https://ko-fi.com/openamer_agent) on Ko-fi.
 
 If OpenAmer helps you, consider a one-time or recurring tip:
 
-- **PayPal:** [paypal.me/openamer](https://www.paypal.com/paypalme/openamer)
+- **PayPal:** [paypal.me/AmerSacirovic](https://www.paypal.com/paypalme/AmerSacirovic)
 - **Ko-fi:** [ko-fi.com/openamer_agent](https://ko-fi.com/openamer_agent)
 
 Every euro goes into compute for the next agent generation. 🧬

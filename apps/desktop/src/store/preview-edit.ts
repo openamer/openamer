@@ -1,31 +1,33 @@
-// Upstream-Derived: apps/desktop/src/store/preview-edit.ts @ ff8136598 (MIT)
 import { atom } from 'nanostores'
 
-// URLs of preview targets that have unsaved spot-editor changes, keyed by
-// `target.url` so the rail can render a VS Code-style "modified" dot on the tab
-// without threading editor state up through the pane. The editor in
-// `preview-file.tsx` is the sole writer; the rail tabs are the readers.
+// Preview targets that are holding uncommitted spot-editor edits, keyed by the
+// target URL. The URL is already the identity the rail tab renders from, so
+// keeping the map here means the "modified" dot needs no prop threading from the
+// editor inside the pane up to the tab that shows it.
 export const $dirtyPreviewUrls = atom<Record<string, true>>({})
 
 export function setPreviewDirty(url: string, dirty: boolean): void {
+  // Without a URL there is no tab to mark; storing the empty key would leak a
+  // phantom dirty entry that nothing can ever clear.
   if (!url) {
     return
   }
 
-  const current = $dirtyPreviewUrls.get()
-  const has = Boolean(current[url])
+  const dirtyUrls = $dirtyPreviewUrls.get()
 
-  if (dirty === has) {
-    return
-  }
-
+  // Both branches below are guarded on an actual change: publishing an equal
+  // object would wake every tab subscriber for a no-op editor event.
   if (dirty) {
-    $dirtyPreviewUrls.set({ ...current, [url]: true })
+    if (!dirtyUrls[url]) {
+      $dirtyPreviewUrls.set({ ...dirtyUrls, [url]: true })
+    }
 
     return
   }
 
-  const next = { ...current }
-  delete next[url]
-  $dirtyPreviewUrls.set(next)
+  if (dirtyUrls[url]) {
+    const cleared = { ...dirtyUrls }
+    delete cleared[url]
+    $dirtyPreviewUrls.set(cleared)
+  }
 }

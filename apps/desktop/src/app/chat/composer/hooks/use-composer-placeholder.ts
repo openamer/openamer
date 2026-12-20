@@ -1,4 +1,3 @@
-// Upstream-Derived: apps/desktop/src/app/chat/composer/hooks/use-composer-placeholder.ts @ e026fd61d (MIT)
 import { useEffect, useRef, useState } from 'react'
 
 import { useI18n } from '@/i18n'
@@ -13,50 +12,51 @@ interface UseComposerPlaceholderOptions {
 }
 
 /**
- * The composer's placeholder text. A resting starter (new session) / continuation
- * (existing session) is picked once and only re-rolled when we genuinely move to
- * a *different* conversation — the null→id persist of a freshly-started session
- * keeps its starter so the text doesn't flip mid-stream. While the transport is
- * down, it swaps to a reconnecting / starting message instead.
+ * The composer's placeholder text.
+ *
+ * The resting line — a starter for a new session, a continuation for an existing
+ * one — is drawn once and re-rolled only when the user genuinely lands in a
+ * different conversation. The null→id transition of a session that has just been
+ * persisted deliberately keeps its starter, so the text does not flip under the
+ * user mid-stream. While the transport is down the line is replaced by a
+ * starting / reconnecting message instead.
  */
 export function useComposerPlaceholder({ disabled, reconnecting, sessionId }: UseComposerPlaceholderOptions): string {
   const { t } = useI18n()
-  const newSessionPlaceholders = t.composer.newSessionPlaceholders
-  const followUpPlaceholders = t.composer.followUpPlaceholders
+  const starters = t.composer.newSessionPlaceholders
+  const continuations = t.composer.followUpPlaceholders
 
-  const [restingPlaceholder, setRestingPlaceholder] = useState(() =>
-    pickPlaceholder(sessionId ? followUpPlaceholders : newSessionPlaceholders)
-  )
+  const [restingPlaceholder, setRestingPlaceholder] = useState(() => pickPlaceholder(sessionId ? continuations : starters))
 
-  const prevSessionIdRef = useRef(sessionId)
+  const previousSessionId = useRef(sessionId)
 
   // eslint-disable-next-line no-restricted-syntax -- legitimate non-atom ref write (see eslint rule comment)
   useEffect(() => {
-    const prev = prevSessionIdRef.current
-    prevSessionIdRef.current = sessionId
+    const previous = previousSessionId.current
+    previousSessionId.current = sessionId
 
-    if (prev === sessionId) {
+    if (previous === sessionId) {
       return
     }
 
-    // null → id: the new session we're already in just got persisted. Keep the
-    // starter we showed instead of swapping to a follow-up under the user.
-    if (prev == null && sessionId) {
+    // Our own new session just got its id. Keep the starter already on screen
+    // rather than swapping to a follow-up while the first turn is still running.
+    if (previous == null && sessionId) {
       return
     }
 
-    resetBrowseState(prev)
-    setRestingPlaceholder(pickPlaceholder(sessionId ? followUpPlaceholders : newSessionPlaceholders))
-  }, [followUpPlaceholders, newSessionPlaceholders, sessionId])
+    // A different conversation: the old browse history no longer applies.
+    resetBrowseState(previous)
+    setRestingPlaceholder(pickPlaceholder(sessionId ? continuations : starters))
+  }, [continuations, sessionId, starters])
 
-  // When the transport is disabled it's because the gateway isn't open.
-  // Distinguish a cold start ("Starting OpenAmer...") from a dropped connection
-  // we're trying to restore. During reconnect, keep the textbox editable so a
-  // flaky network doesn't block drafting; only submit/backend actions stay
-  // disabled until the gateway is open again.
-  return disabled
-    ? reconnecting
-      ? t.composer.placeholderReconnecting
-      : t.composer.placeholderStarting
-    : restingPlaceholder
+  // `disabled` means the gateway is not open. A cold start and a dropped
+  // connection read differently, and during a reconnect the textbox stays
+  // editable on purpose — a flaky network must not block drafting; only submit
+  // and other backend actions wait for the gateway.
+  if (!disabled) {
+    return restingPlaceholder
+  }
+
+  return reconnecting ? t.composer.placeholderReconnecting : t.composer.placeholderStarting
 }

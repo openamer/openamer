@@ -1,190 +1,209 @@
-// Adapted from condensed-milk-pi's command dispatcher: split compounds first,
-// strip pipe tails (`| head`, `| tail`, ...), then clean redirects/env prefixes
-// before deciding which segment is meaningful. This is display-only; the full
-// command remains available through Copy / detail.
-// Upstream-Derived: apps/desktop/src/lib/summarize-command.ts @ 41f302fa7 (MIT)
-const SILENT_HEADS = new Set(['cd', 'pushd', 'popd', 'export', 'set', 'unset', 'source', '.', 'true', 'false', ':'])
-const PIPE_TAIL_HEADS = new Set(['head', 'tail', 'wc', 'sort', 'uniq'])
+// Display-only summarizer for shell commands.
+//
+// Agents wrap real work in plumbing — `cd <dir> && <cmd> 2>&1 | tail -N; echo
+// "x_exit=${PIPESTATUS[0]}"` — which buries the command the user actually cares
+// about. This peels the wrapper off in four passes, each with its own small rule
+// instead of one unreadable regex:
+//
+//   1. segment the command on top-level `&&` `||` `;` (quote-aware)
+//   2. drop trailing output shapers (`| head`, `| tail`, `| wc`, ...)
+//   3. drop env prefixes, redirections and pipes' tails from each segment
+//   4. discard setup/banner/status segments, then compact what is left
+//
+// Nothing here is authoritative: the full command stays available through Copy
+// and the tool-detail view, so a wrong guess costs nothing.
 
-const basename = (head: string): string => head.split('/').pop() || head
+/** Commands that only set the stage for the next segment — never "the command". */
+const SETUP_HEADS = new Set(['cd', 'pushd', 'popd', 'export', 'set', 'unset', 'source', '.', 'true', 'false', ':'])
 
-// Split on command-chain separators, but NOT pipe. A pipe usually belongs to
-// the segment's output plumbing (`cmd 2>&1 | tail -20`); condensed-milk strips
-// that after segmenting instead of treating it as a separate producer.
-function splitCompoundCommand(input: string): string[] {
-  const segments: string[] = []
-  let buf = ''
-  let quote: '"' | "'" | null = null
+/** Last stage of a pipeline that only reshapes output already produced. */
+const OUTPUT_SHAPERS = new Set(['head', 'tail', 'wc', 'sort', 'uniq'])
 
-  for (let i = 0; i < input.length; i += 1) {
-    const ch = input[i]!
+/** `>`, `>>`, `<`, optionally behind a file descriptor: swallows the next token
+ *  because that token is the redirect target. */
+const REDIRECT_TARGET_RE = /^\d*(?:>>?|<)$/
 
-    if (quote) {
-      buf += ch
+/** `2>&1`, `<&0`: a descriptor duplication, self-contained in one token. */
+const REDIRECT_DUP_RE = /^\d*(?:>&|<&)\d+$/
 
-      if (ch === quote && input[i - 1] !== '\\') {
-        quote = null
-      }
+/** Leading `NAME=value` assignment. */
+const ENV_ASSIGNMENT_RE = /^[A-Za-z_]\w*=/
 
-      continue
-    }
+/** Banner and status machinery: rule lines, `_exit=` bookkeeping, `${...}`
+ *  expansions at a word start and `PIPESTATUS` reports. */
+const BANNER_ECHO_RE = /-{2,}|_exit=|(?:^|\s|=)\$[?{]|PIPESTATUS/
 
-    if (ch === '"' || ch === "'") {
-      quote = ch
-      buf += ch
+const QUOTE_CHARS = new Set(['"', "'"])
 
-      continue
-    }
+const CHAIN_SEPARATORS = ['&&', '||'] as const
 
-    const op =
-      input.startsWith('&&', i) || input.startsWith('||', i)
-        ? input.slice(i, i + 2)
-        : ch === ';' || ch === '\n'
-          ? ch
-          : ''
+type Quote = '"' | "'"
 
-    if (op) {
-      segments.push(buf)
-      buf = ''
-      i += op.length - 1
+/** The last path component of a token, so `~/.proto/bin/pnpm` reads as `pnpm`. */
+function commandName(token: string): string {
+  const parts = token.split('/')
 
-      continue
-    }
-
-    buf += ch
-  }
-
-  segments.push(buf)
-
-  return segments.map(segment => stripPipeTail(segment.trim())).filter(Boolean)
-}
-
-function splitWords(segment: string): string[] {
-  const words: string[] = []
-  let buf = ''
-  let quote: '"' | "'" | null = null
-
-  for (let i = 0; i < segment.length; i += 1) {
-    const ch = segment[i]!
-
-    if (quote) {
-      buf += ch
-
-      if (ch === quote && segment[i - 1] !== '\\') {
-        quote = null
-      }
-
-      continue
-    }
-
-    if (ch === '"' || ch === "'") {
-      quote = ch
-      buf += ch
-
-      continue
-    }
-
-    if (/\s/.test(ch)) {
-      if (buf) {
-        words.push(buf)
-        buf = ''
-      }
-
-      continue
-    }
-
-    buf += ch
-  }
-
-  if (buf) {
-    words.push(buf)
-  }
-
-  return words
-}
-
-// The command word of a segment, skipping any `FOO=bar` env assignments.
-function headWord(segment: string): string {
-  const tokens = splitWords(segment)
-  let index = 0
-
-  while (index < tokens.length && /^[A-Za-z_]\w*=/.test(tokens[index]!)) {
-    index += 1
-  }
-
-  return basename(tokens[index] ?? '')
-}
-
-function stripPipeTail(segment: string): string {
-  const words = splitWords(segment)
-  const out: string[] = []
-
-  for (let i = 0; i < words.length; i += 1) {
-    const word = words[i]!
-
-    if (word === '|' && PIPE_TAIL_HEADS.has(basename(words[i + 1] ?? ''))) {
-      break
-    }
-
-    out.push(word)
-  }
-
-  return out.join(' ').trim()
-}
-
-function cleanSegment(segment: string): string {
-  const words = splitWords(segment)
-  const out: string[] = []
-
-  for (let i = 0; i < words.length; i += 1) {
-    const word = words[i]!
-
-    if (/^\d*(?:>>?|<)$/.test(word)) {
-      i += 1
-
-      continue
-    }
-
-    if (/^\d*(?:>&|<&)\d+$/.test(word) || /^\d*>&\d+$/.test(word)) {
-      continue
-    }
-
-    out.push(word)
-  }
-
-  return out.join(' ').trim()
-}
-
-function isBoundaryEcho(segment: string): boolean {
-  const words = splitWords(segment)
-
-  if (basename(words[0] ?? '') !== 'echo') {
-    return false
-  }
-
-  // Banner/status echoes are UI plumbing. Do not treat arbitrary `echo $VALUE`
-  // as noise; it may be the command's actual output.
-  const rest = words.slice(1).join(' ')
-
-  return /-{2,}|_exit=|(?:^|\s|=)\$[?{]|PIPESTATUS/.test(rest)
+  return parts[parts.length - 1] || token
 }
 
 /**
- * Reduce a verbose shell command to the "main" command, for display only.
+ * Splits `input` wherever `separatorWidth` reports a separator starting at that
+ * index (0 means "not a separator"), ignoring anything inside quotes.
  *
- * Agents wrap real work in plumbing — `cd <dir> && <cmd> 2>&1 | tail -N; echo
- * "x_exit=${PIPESTATUS[0]}"` — which buries the command the user actually cares
- * about. This peels that wrapper off using small head-word allowlists instead of
- * one giant regex:
+ * Quoting is tracked here and nowhere else: a separator or a space inside `'…'`
+ * / `"…"` belongs to a single argument, and a quote preceded by a backslash does
+ * not close the run. Each splitter below supplies only its own separator rule.
+ */
+function splitOutsideQuotes(input: string, separatorWidth: (at: number) => number): string[] {
+  const parts: string[] = []
+  let current = ''
+  let quote: null | Quote = null
+
+  for (let at = 0; at < input.length; at += 1) {
+    const ch = input[at]!
+
+    if (quote) {
+      current += ch
+
+      if (ch === quote && input[at - 1] !== '\\') {
+        quote = null
+      }
+
+      continue
+    }
+
+    if (QUOTE_CHARS.has(ch)) {
+      quote = ch as Quote
+      current += ch
+
+      continue
+    }
+
+    const width = separatorWidth(at)
+
+    if (width > 0) {
+      parts.push(current)
+      current = ''
+      at += width - 1
+
+      continue
+    }
+
+    current += ch
+  }
+
+  parts.push(current)
+
+  return parts
+}
+
+/** Whitespace-separated tokens, with quoted runs kept whole. */
+function splitWords(segment: string): string[] {
+  return splitOutsideQuotes(segment, at => (/\s/.test(segment[at]!) ? 1 : 0)).filter(Boolean)
+}
+
+/** Width of the chain operator at `at`: `&&`/`||` are two characters, `;` and a
+ *  newline one, anything else nothing. */
+function chainSeparatorWidth(input: string, at: number): number {
+  const pair = CHAIN_SEPARATORS.find(operator => input.startsWith(operator, at))
+
+  if (pair) {
+    return pair.length
+  }
+
+  return input[at] === ';' || input[at] === '\n' ? 1 : 0
+}
+
+/**
+ * The command's segments, with pipe tails already stripped.
  *
- *   1. split into segments on top-level `&&` `||` `;` (quote-aware)
- *   2. strip trailing pipe tails (`| head`, `| tail`, `| wc`, ...)
- *   3. clean env var prefixes / redirects
- *   4. drop setup/banner/status segments
+ * A pipe is deliberately NOT a boundary. `cmd 2>&1 | tail -20` is one segment
+ * whose output is being shaped; treating `tail` as its own command would report
+ * `tail` as the thing the user asked for.
+ */
+function splitCompoundCommand(input: string): string[] {
+  return splitOutsideQuotes(input, at => chainSeparatorWidth(input, at))
+    .map(segment => stripPipeTail(segment.trim()))
+    .filter(Boolean)
+}
+
+/** Cuts everything from the first `| head` / `| tail` / `| wc` / `| sort` /
+ *  `| uniq` onwards: output shaping, not the command. */
+function stripPipeTail(segment: string): string {
+  const words = splitWords(segment)
+  const kept: string[] = []
+
+  for (let at = 0; at < words.length; at += 1) {
+    if (words[at] === '|' && OUTPUT_SHAPERS.has(commandName(words[at + 1] ?? ''))) {
+      break
+    }
+
+    kept.push(words[at]!)
+  }
+
+  return kept.join(' ').trim()
+}
+
+/** Drops redirections (and the file a `>` points at), keeping the words that
+ *  make up the command itself. */
+function stripRedirections(segment: string): string {
+  const words = splitWords(segment)
+  const kept: string[] = []
+
+  for (let at = 0; at < words.length; at += 1) {
+    const word = words[at]!
+
+    if (REDIRECT_TARGET_RE.test(word)) {
+      at += 1
+
+      continue
+    }
+
+    if (REDIRECT_DUP_RE.test(word)) {
+      continue
+    }
+
+    kept.push(word)
+  }
+
+  return kept.join(' ').trim()
+}
+
+/** The command a segment actually runs: env assignments skipped, path stripped. */
+function headWord(segment: string): string {
+  const tokens = splitWords(segment)
+  let at = 0
+
+  while (at < tokens.length && ENV_ASSIGNMENT_RE.test(tokens[at]!)) {
+    at += 1
+  }
+
+  return commandName(tokens[at] ?? '')
+}
+
+/**
+ * Whether a segment is only a banner or a status report.
  *
- * If one real command survives, show it. If multiple real commands survive,
- * show a short `first command + N commands` label instead of flooding the row
- * with every probe. The full command is always still available via Copy/detail.
+ * `echo $VALUE` alone is not noise — it can be the command's real output — so
+ * only an echo carrying shell bookkeeping is treated as plumbing.
+ */
+function isBannerEcho(segment: string): boolean {
+  const words = splitWords(segment)
+
+  if (commandName(words[0] ?? '') !== 'echo') {
+    return false
+  }
+
+  return BANNER_ECHO_RE.test(words.slice(1).join(' '))
+}
+
+/**
+ * Reduces a verbose shell command to its main command, for display.
+ *
+ * One surviving command is shown as-is. Several surviving commands are compacted
+ * to `first command + N commands` rather than flooding the row with every probe.
+ * When everything was plumbing, the original text is returned unchanged — a
+ * useless summary is worse than no summary.
  */
 export function summarizeShellCommand(raw: string): string {
   const original = (raw ?? '').trim()
@@ -196,13 +215,11 @@ export function summarizeShellCommand(raw: string): string {
   const segments = splitCompoundCommand(original)
 
   if (segments.length <= 1) {
-    return cleanSegment(original) || original
+    return stripRedirections(original) || original
   }
 
-  const core = segments.map(cleanSegment).filter(segment => {
-    const head = headWord(segment)
-
-    return segment && !SILENT_HEADS.has(head) && !isBoundaryEcho(segment)
+  const core = segments.map(stripRedirections).filter(segment => {
+    return segment && !SETUP_HEADS.has(headWord(segment)) && !isBannerEcho(segment)
   })
 
   if (core.length === 0) {
@@ -213,5 +230,7 @@ export function summarizeShellCommand(raw: string): string {
     return core[0]!
   }
 
-  return `${core[0]} + ${core.length - 1} ${core.length === 2 ? 'command' : 'commands'}`
+  const hidden = core.length - 1
+
+  return `${core[0]} + ${hidden} ${hidden === 1 ? 'command' : 'commands'}`
 }

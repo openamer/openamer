@@ -1,6 +1,5 @@
-// Upstream-Derived: apps/desktop/src/components/chat/fixed-row-window.ts @ 344415892 (MIT)
 import type { RefObject, UIEvent } from 'react'
-import { useCallback, useLayoutEffect, useRef, useState } from 'react'
+import { useCallback, useLayoutEffect, useMemo, useRef, useState } from 'react'
 
 export interface LineChunk<T> {
   lines: T[]
@@ -28,6 +27,8 @@ export interface FixedRowWindow {
 }
 
 export function chunkLines<T>(lines: T[], perChunk: number): Array<LineChunk<T>> {
+  // The whole-array case hands the caller's own array back (not a copy): callers
+  // treat chunk identity as a cheap "nothing moved" signal.
   if (lines.length <= perChunk) {
     return [{ lines, start: 0 }]
   }
@@ -48,7 +49,56 @@ export function chunkTextLines(text: string, perChunk: number): TextLineChunk[] 
   }))
 }
 
+/** The four boundaries that decide which chunks mount; nothing else is worth re-rendering for. */
 type ChunkWindow = Pick<FixedRowWindow, 'afterRows' | 'beforeRows' | 'endChunk' | 'startChunk'>
+
+/** Row geometry the window math reads. Any change here invalidates a measured window. */
+interface RowGeometry {
+  overscanRows: number
+  rowPx: number
+  rowsPerChunk: number
+  totalRows: number
+}
+
+/** The scroller's two numbers: viewport height and scroll offset. */
+interface ScrollMetrics {
+  height: number
+  scrollTop: number
+}
+
+// Before the first layout pass there is no node to measure, so the initial window
+// is derived from this assumed viewport height instead of a zero-height one.
+const UNMEASURED_VIEWPORT_PX = 800
+
+function readMetrics(node: HTMLDivElement | null): ScrollMetrics {
+  return { height: node?.clientHeight || UNMEASURED_VIEWPORT_PX, scrollTop: node?.scrollTop ?? 0 }
+}
+
+/**
+ * Translate scroll position into the chunk range that must be mounted. Pure and
+ * total: it takes plain numbers, so the caller can diff two results instead of
+ * trusting a DOM read.
+ */
+function windowFor(geometry: RowGeometry, metrics: ScrollMetrics): ChunkWindow {
+  const { overscanRows, rowPx, rowsPerChunk, totalRows } = geometry
+  const firstRow = Math.max(0, Math.floor(metrics.scrollTop / rowPx) - overscanRows)
+  const lastRow = Math.min(totalRows, Math.ceil((metrics.scrollTop + metrics.height) / rowPx) + overscanRows)
+  const startChunk = Math.floor(firstRow / rowsPerChunk)
+  const endChunk = Math.max(startChunk, Math.floor(Math.max(firstRow, lastRow - 1) / rowsPerChunk))
+
+  return {
+    afterRows: Math.max(0, totalRows - Math.min(totalRows, (endChunk + 1) * rowsPerChunk)),
+    beforeRows: Math.min(totalRows, startChunk * rowsPerChunk),
+    endChunk,
+    startChunk
+  }
+}
+
+function sameWindow(a: ChunkWindow, b: ChunkWindow): boolean {
+  return (
+    a.startChunk === b.startChunk && a.endChunk === b.endChunk && a.beforeRows === b.beforeRows && a.afterRows === b.afterRows
+  )
+}
 
 export function useFixedRowWindow({
   overscanRows,
@@ -57,78 +107,62 @@ export function useFixedRowWindow({
   totalRows
 }: FixedRowWindowOptions): FixedRowWindow {
   const scrollerRef = useRef<HTMLDivElement | null>(null)
-  const rafRef = useRef<number | null>(null)
+  const frameRef = useRef<number | null>(null)
 
-  // Derive the visible chunk window from a node's scroll geometry. Pure so we
-  // can compare results and skip a re-render unless the window actually moved.
-  const compute = useCallback(
-    (node: HTMLDivElement | null): ChunkWindow => {
-      const height = node?.clientHeight || 800
-      const scrollTop = node?.scrollTop ?? 0
-      const firstRow = Math.max(0, Math.floor(scrollTop / rowPx) - overscanRows)
-      const lastRow = Math.min(totalRows, Math.ceil((scrollTop + height) / rowPx) + overscanRows)
-      const startChunk = Math.floor(firstRow / rowsPerChunk)
-      const endChunk = Math.max(startChunk, Math.floor(Math.max(firstRow, lastRow - 1) / rowsPerChunk))
-
-      return {
-        afterRows: Math.max(0, totalRows - Math.min(totalRows, (endChunk + 1) * rowsPerChunk)),
-        beforeRows: Math.min(totalRows, startChunk * rowsPerChunk),
-        endChunk,
-        startChunk
-      }
-    },
+  // Identity changes exactly when one of the four numbers does, which is what
+  // makes the measure callback and therefore the re-sync effect re-run.
+  const geometry = useMemo<RowGeometry>(
+    () => ({ overscanRows, rowPx, rowsPerChunk, totalRows }),
     [overscanRows, rowPx, rowsPerChunk, totalRows]
   )
 
-  const [win, setWin] = useState<ChunkWindow>(() => compute(null))
+  const measure = useCallback((node: HTMLDivElement | null) => windowFor(geometry, readMetrics(node)), [geometry])
 
-  // Only commit a new window when a boundary is crossed — scrolling within the
-  // current chunk span (the common case, every rAF) keeps the same object and
-  // re-renders nothing.
-  const sync = useCallback(
-    (node: HTMLDivElement | null = scrollerRef.current) => {
+  const [win, setWin] = useState<ChunkWindow>(() => measure(null))
+
+  // Commit only when a boundary moved: scrolling inside the current chunk span is
+  // the common case (once per rAF) and must not re-render, so the previous window
+  // object is returned by identity and React bails out.
+  const commitWindow = useCallback(
+    (node: HTMLDivElement | null) => {
       if (!node) {
         return
       }
 
-      const next = compute(node)
+      const next = measure(node)
 
-      setWin(prev =>
-        prev.startChunk === next.startChunk &&
-        prev.endChunk === next.endChunk &&
-        prev.beforeRows === next.beforeRows &&
-        prev.afterRows === next.afterRows
-          ? prev
-          : next
-      )
+      setWin(prev => (sameWindow(prev, next) ? prev : next))
     },
-    [compute]
+    [measure]
   )
 
-  const cancelFrame = useCallback(() => {
-    if (rafRef.current == null) {
+  const dropPendingFrame = useCallback(() => {
+    if (frameRef.current == null) {
       return
     }
 
-    cancelAnimationFrame(rafRef.current)
-    rafRef.current = null
+    cancelAnimationFrame(frameRef.current)
+    frameRef.current = null
   }, [])
 
+  // Scroll fires far more often than layout changes, so coalesce to one measure
+  // per frame and always against the freshest geometry — a burst of scroll events
+  // must not queue a burst of measures.
   const onScroll = useCallback(
     (event: UIEvent<HTMLDivElement>) => {
       const node = event.currentTarget
 
-      cancelFrame()
-      rafRef.current = requestAnimationFrame(() => {
-        rafRef.current = null
-        sync(node)
+      dropPendingFrame()
+      frameRef.current = requestAnimationFrame(() => {
+        frameRef.current = null
+        commitWindow(node)
       })
     },
-    [cancelFrame, sync]
+    [commitWindow, dropPendingFrame]
   )
 
-  // Re-sync on mount, on resize, and whenever the row geometry changes (new
-  // file/diff → `compute` identity changes → effect re-runs).
+  // Re-measure on mount, on resize, and whenever the row geometry changes (a new
+  // file or diff reaches us as a new `measure` identity).
   useLayoutEffect(() => {
     const node = scrollerRef.current
 
@@ -136,21 +170,21 @@ export function useFixedRowWindow({
       return
     }
 
-    sync(node)
+    commitWindow(node)
 
     if (typeof ResizeObserver === 'undefined') {
-      return cancelFrame
+      return dropPendingFrame
     }
 
-    const observer = new ResizeObserver(() => sync(node))
+    const observer = new ResizeObserver(() => commitWindow(node))
 
     observer.observe(node)
 
     return () => {
       observer.disconnect()
-      cancelFrame()
+      dropPendingFrame()
     }
-  }, [cancelFrame, sync])
+  }, [commitWindow, dropPendingFrame])
 
   return { ...win, onScroll, scrollerRef }
 }

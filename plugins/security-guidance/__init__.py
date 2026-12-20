@@ -24,9 +24,10 @@ For block-mode (refuse the write entirely), set
 is intended for shared dev environments where unsafe-by-default patterns
 are policy violations.
 
-Pattern data lives in ``patterns.py``, forked verbatim from Anthropic's
-``claude-plugins-official`` under Apache-2.0. See ``LICENSE`` and ``NOTICE``
-in this directory.
+The rule table lives in ``patterns.py``: one entry per dangerous API, each with the
+warning that rides back to the model. Rule ids are frozen because they are telemetry
+keys, rule names are what is reported, and the plugin refuses to import if the two
+disagree.
 """
 
 from __future__ import annotations

@@ -1,18 +1,19 @@
-// Upstream-Derived: apps/desktop/src/app/shell/hooks/use-window-controls-overlay-width.ts @ 3b1344c18 (MIT)
 import { useEffect, useState } from 'react'
 
-// Measure the EXACT width of the native window-controls overlay (min/max/close)
-// straight from the browser, instead of a hardcoded reservation.
+// Measure the width the native window controls (min/max/close) actually occupy,
+// read straight out of the browser instead of reserving a hardcoded number.
 //
-// When Electron's Window Controls Overlay is active (native Windows AND WSLg),
-// Chromium exposes `navigator.windowControlsOverlay`. Its getTitlebarAreaRect()
-// returns the draggable title-bar rect that EXCLUDES the controls, so the
-// controls' width on the right is `innerWidth - rect.right`. This is precise and
-// self-correcting across DPI / host themes / window states — no magic numbers,
-// and it sidesteps the WSLg-vs-Windows footprint guesswork.
+// While Electron's Window Controls Overlay is active (native Windows as well as
+// WSLg), Chromium exposes `navigator.windowControlsOverlay`. Its
+// getTitlebarAreaRect() reports the draggable title-bar rect that EXCLUDES the
+// controls, so their width on the right is `innerWidth - rect.right`. That stays
+// correct by construction across DPI changes, host themes and window states: no
+// magic numbers, and no guessing whether the footprint came from WSLg or from
+// Windows.
 //
-// Returns null when WCO is unavailable (macOS, plain Linux, or before first
-// layout), so callers fall back to the static reservation from the main process.
+// null means the overlay is unavailable (macOS, plain Linux, or before the first
+// layout pass), so callers fall back to the static reservation the main process
+// reports.
 
 interface WindowControlsOverlayLike {
   visible: boolean
@@ -27,7 +28,7 @@ const overlay = () =>
 function measure(wco: WindowControlsOverlayLike | null): number | null {
   const rect = wco?.visible ? wco.getTitlebarAreaRect() : null
 
-  // No overlay, or it isn't laid out yet.
+  // Either there is no overlay, or it has not been laid out yet.
   if (!rect?.width) {
     return null
   }
@@ -53,8 +54,8 @@ export function useWindowControlsOverlayWidth(): number | null {
 
     const update = () => setWidth(measure(wco))
 
-    // Re-measure on overlay geometry changes (maximize/restore, DPI) and on
-    // window resize (innerWidth feeds the calc).
+    // Re-measure on overlay geometry changes (maximize/restore, DPI) and on window
+    // resize, because innerWidth is part of the calculation.
     wco.addEventListener('geometrychange', update)
     window.addEventListener('resize', update)
     update()

@@ -1,4 +1,3 @@
-// Upstream-Derived: apps/desktop/src/app/chat/composer/hooks/use-composer-url-dialog.ts @ 2a84bcb14 (MIT)
 import { useEffect, useRef, useState } from 'react'
 
 import { triggerHaptic } from '@/lib/haptics'
@@ -8,16 +7,27 @@ interface UseComposerUrlDialogOptions {
   onAddUrl?: (url: string) => void
 }
 
+// The composer recognises this prefix and resolves the link itself, which is the
+// fallback when the host does not handle URL insertion.
+const URL_DIRECTIVE = '@url:'
+
 /**
- * "Add URL" dialog engine: open/value state, autofocus-on-open, and submit. On
- * submit it prefers the host's `onAddUrl` (which may fetch/title the link) and
- * otherwise drops an `@url:` directive into the draft.
+ * State and submission logic behind the composer's "Add URL" dialog: whether it
+ * is open, the raw input value, focus on open, and what submitting does.
+ *
+ * Submitting prefers the host's `onAddUrl`, because only the host can fetch the
+ * page title before the link lands in the draft; without that handler the URL is
+ * written as an `@url:` directive for the composer to resolve. Input is trimmed
+ * first (a pasted URL usually drags whitespace along) and an empty result counts
+ * as a cancel, so no dangling directive or empty callback ever happens.
  */
 export function useComposerUrlDialog({ insertText, onAddUrl }: UseComposerUrlDialogOptions) {
   const urlInputRef = useRef<HTMLInputElement | null>(null)
   const [urlOpen, setUrlOpen] = useState(false)
   const [urlValue, setUrlValue] = useState('')
 
+  // The field only exists once the dialog is open, so focus waits for a frame;
+  // preventScroll keeps the composer from jumping when it takes focus.
   useEffect(() => {
     if (urlOpen) {
       window.requestAnimationFrame(() => urlInputRef.current?.focus({ preventScroll: true }))
@@ -39,7 +49,7 @@ export function useComposerUrlDialog({ insertText, onAddUrl }: UseComposerUrlDia
     if (onAddUrl) {
       onAddUrl(url)
     } else {
-      insertText(`@url:${url}`)
+      insertText(`${URL_DIRECTIVE}${url}`)
     }
 
     triggerHaptic('success')

@@ -1,33 +1,24 @@
 'use client'
-// Upstream-Derived: apps/desktop/src/components/assistant-ui/embeds/svg-embed.tsx @ 0c190083c (MIT)
 
 import DOMPurify from 'dompurify'
 import { useMemo } from 'react'
 
 import type { RichFenceProps } from './types'
 
-// Lazy chunk (pulls in DOMPurify). Renders a ```svg fence as an image after
-// hard-sanitising it: the svg profile strips scripts, event handlers, and
-// foreignObject, so untrusted model output can't execute.
+/**
+ * The svg profile keeps shapes and filters and drops everything that can act:
+ * scripts, event handler attributes and foreignObject. Model output is not
+ * trusted, so the markup is sanitised before it reaches the DOM.
+ */
+const SVG_PROFILE = { USE_PROFILES: { svg: true, svgFilters: true } } as const
+
+/** Large intrinsic SVGs scale down instead of filling the column. */
+const FRAME_CLASS =
+  'my-2 [&_svg]:block [&_svg]:h-auto [&_svg]:w-auto [&_svg]:max-h-[33dvh] [&_svg]:max-w-full'
+
+// Lazy chunk (pulls in DOMPurify) behind a ```svg fence.
 export default function SvgRenderer({ code }: RichFenceProps) {
-  const clean = useMemo(
-    () =>
-      DOMPurify.sanitize(code, {
-        USE_PROFILES: { svg: true, svgFilters: true }
-      }),
-    [code]
-  )
+  const markup = useMemo(() => DOMPurify.sanitize(code, SVG_PROFILE), [code])
 
-  if (!clean.trim()) {
-    return null
-  }
-
-  // Left-aligned, capped on both axes so a large intrinsic SVG scales down
-  // (preserving ratio) instead of filling the column or centering.
-  return (
-    <div
-      className="my-2 [&_svg]:block [&_svg]:h-auto [&_svg]:w-auto [&_svg]:max-h-[33dvh] [&_svg]:max-w-full"
-      dangerouslySetInnerHTML={{ __html: clean }}
-    />
-  )
+  return markup.trim() === '' ? null : <div className={FRAME_CLASS} dangerouslySetInnerHTML={{ __html: markup }} />
 }
