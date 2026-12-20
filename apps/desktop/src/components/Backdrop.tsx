@@ -2,6 +2,8 @@ import { useStore } from '@nanostores/react'
 import { Leva, useControls } from 'leva'
 import { type CSSProperties, useEffect, useState } from 'react'
 
+import prismaFieldLight from '@/assets/prisma-field-light.jpg'
+import prismaFieldDark from '@/assets/prisma-field.jpg'
 import { BrandWatermark } from '@/components/ui/brand-watermark'
 import { $backdrop } from '@/store/backdrop'
 
@@ -111,6 +113,21 @@ export function Backdrop() {
 
       {on && (
         <div aria-hidden className="pointer-events-none absolute inset-0 z-2 overflow-hidden">
+          {/* The field: a low horizon grid that grounds the composition. Two
+              files, one per theme; the mask fades the top out so the transcript
+              stays on clean ground and the grid only carries the bottom. */}
+          <img
+            alt=""
+            className="pointer-events-none absolute inset-0 hidden h-full w-full object-cover opacity-[0.22] [mask-image:linear-gradient(to_bottom,transparent_30%,black_100%)] [-webkit-mask-image:linear-gradient(to_bottom,transparent_30%,black_100%)] dark:block"
+            fetchPriority="low"
+            src={prismaFieldDark}
+          />
+          <img
+            alt=""
+            className="pointer-events-none absolute inset-0 block h-full w-full object-cover opacity-[0.28] [mask-image:linear-gradient(to_bottom,transparent_30%,black_100%)] [-webkit-mask-image:linear-gradient(to_bottom,transparent_30%,black_100%)] dark:hidden"
+            fetchPriority="low"
+            src={prismaFieldLight}
+          />
           {/* The signature: the O/A monogram at ~2.8% in the theme's own
               foreground, bled off the bottom-right so it reads as a field,
               not as a logo stuck in a corner. Sized so the ring never sits
