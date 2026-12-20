@@ -172,6 +172,7 @@ import {
 } from './ssh-connection'
 import { installStdioGuards } from './stdio-guard'
 import { nativeOverlayWidth as computeNativeOverlayWidth, macTitleBarOverlayHeight } from './titlebar-overlay-width'
+import { decideUpdateChannel } from './update-channel'
 import { resolveBehindCount, shouldCountCommits } from './update-count'
 import { claimUpdateWorkerDrain, readLiveUpdateMarker, releaseUpdateWorkerDrain, waitForUpdateRelease, writeUpdateMarker } from './update-marker'
 import { runRebuildWithRetry } from './update-rebuild'
@@ -2399,7 +2400,15 @@ async function checkUpdates() {
       reason: 'not-a-git-checkout',
       message: `${updateRoot} isn't a git checkout — desktop self-update only runs against a source install.`,
       openamerRoot: updateRoot,
-      branch
+      branch,
+      // A packaged install is never a checkout; name the channel it actually
+      // has instead of leaving the caller to guess from "not a git checkout".
+      guiChannel: decideUpdateChannel({
+        isPackaged: app.isPackaged,
+        hasAppUpdateYml: fileExists(path.join(process.resourcesPath || '', 'app-update.yml')),
+        hasStagedUpdater: Boolean(resolveUpdaterBinary()),
+        hasGitCheckout: false
+      })
     }
   }
 

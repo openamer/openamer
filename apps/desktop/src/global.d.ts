@@ -327,6 +327,8 @@ export interface DesktopUpdateStatus {
   commits?: DesktopUpdateCommit[]
   dirty?: boolean
   fetchedAt?: number
+  /** Which update path this install has: gui-feed | staged-updater | source-checkout | unsupported. */
+  guiChannel?: string
 }
 
 export type DesktopUpdateDirtyStrategy = 'abort' | 'stash' | 'force'
