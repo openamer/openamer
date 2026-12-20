@@ -491,6 +491,31 @@ def experiment_competitor_gap():
         # packs -- none of them names the dispatch mechanism behind the cut).
         # The two-word phrase states the mechanism itself.
         ("routing skills", "skill-routing layer (dispatch to one skill, not the whole index)"),
+        # Grown from a REAL signal (18.12.26): the competitor pipeline landed
+        #   "In 2026 AI agent architecture, tools are the component that let
+        #    agents act on and interact with external systems -- extending them
+        #    beyond reasoning -- so architecting robust, well-scoped tool
+        #    integrations is the key lever for turning a reasoning-only agent
+        #    into an actionable one."
+        # That IS a capability description (a tool-integration layer), so the
+        # lexicon having no token for it is a lexicon gap (class 1) -- not a
+        # headline, and not a blob to discard.
+        # Every other predicate measured clean on that row: echo 0.5 at 274
+        # chars (headline needs >= 0.6 AND < 160), no verbatim-repeated nav
+        # segment, 0 currency amounts, no dated phase, no rogue/destructive
+        # outcome, no `new X({` constructor.
+        # Measured over the 13 competitor rows the running buffer holds
+        # (scoring `a` only, which is all that `signal` ever is):
+        #   `tool integration` 1/13 -> that row IS this signal, 0 mis-maps
+        # The plural `tool integrations` and `external systems` also score
+        # 1/13 on that row; the singular phrase is a substring of the plural,
+        # so longest-wins reaches both spellings from one token.
+        # Rejected, all measured on the same 13: `tool` 7/13 -> REAL mis-maps
+        # (the modular-composition rows and the Haystack row, all "tool use"
+        # prose), `tool surface` 0/13, `tool integration surface` 0/13,
+        # `robust tool` 0/13, `act on external` 0/13, `actionable agent`
+        # 0/13, `reasoning-only` 1/13 (a state, not the capability).
+        ("tool integration", "tool-integration layer (agent acts on external systems)"),
 
     )
     # --- the latest row may be an ARTICLE TITLE, not a capability description ---
