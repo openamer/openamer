@@ -412,7 +412,46 @@ export interface Translations {
     uninstall: {
       dangerZone: string
       confirm: string
-      action: string
+      action: string,
+      guiTitle: string
+      guiDesc: string
+      guiConsequence: string
+      liteTitle: string
+      liteDesc: string
+      liteConsequence: string
+      fullTitle: string
+      fullDesc: string
+      fullConsequence: string
+    }
+    billingUi: {
+      threshold: string
+      thresholdAria: string
+      reloadTo: string
+      reloadToAria: string
+      turnOffQuestion: string
+      turnOff: string
+      disable: string
+      openVerification: string
+      dismiss: string
+      waiting: string
+      verifyToContinue: string
+      openPortal: string
+      currentPlan: string
+      scheduled: string
+      downgrade: string
+      backToBilling: string
+      plans: string
+      noPlans: string
+      tryAgain: string
+    }
+    memoryProvider: {
+      loadFailed: (error: string) => string
+      retry: string
+      loading: string
+      settingsTitle: (label: string) => string
+      pillSet: (label: string) => string
+      pillUnset: (label: string) => string
+      fullConfig: string
     }
     appearance: {
       title: string
@@ -438,6 +477,7 @@ export interface Translations {
       technical: string
       technicalDesc: string
       themeTitle: string
+      themeDescriptions: Record<string, string>
       themeDesc: string
       themeSearchPlaceholder: string
       themeMarketplaceTag: string

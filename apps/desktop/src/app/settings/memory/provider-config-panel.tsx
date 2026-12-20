@@ -3,6 +3,7 @@ import { useCallback, useEffect, useState } from 'react'
 import { PageLoader } from '@/components/page-loader'
 import { Button } from '@/components/ui/button'
 import { DisclosureCaret } from '@/components/ui/disclosure-caret'
+import { useI18n } from '@/i18n'
 import { SlidersHorizontal } from '@/lib/icons'
 import { getMemoryProviderConfig, saveMemoryProviderConfig } from '@/openamer'
 import { notifyError } from '@/store/notifications'
@@ -21,6 +22,8 @@ function seedValues(config: MemoryProviderConfig): Record<string, string> {
 }
 
 export function ProviderConfigPanel({ provider }: { provider: string }) {
+  const { t } = useI18n()
+  const mp = t.settings.memoryProvider
   const [config, setConfig] = useState<MemoryProviderConfig | null>(null)
   const [loadError, setLoadError] = useState<null | string>(null)
   const [values, setValues] = useState<Record<string, string>>({})
@@ -87,16 +90,16 @@ export function ProviderConfigPanel({ provider }: { provider: string }) {
       return (
         <div className="flex items-center justify-between gap-3 py-2">
           <span className="text-[length:var(--conversation-caption-font-size)] text-muted-foreground">
-            Memory provider settings failed to load: {loadError}
+            {mp.loadFailed(loadError ?? '')}
           </span>
           <Button onClick={() => void refresh()} size="sm" type="button" variant="secondary">
-            Retry
+            {mp.retry}
           </Button>
         </div>
       )
     }
 
-    return <PageLoader className="min-h-24" label="Loading memory provider settings..." />
+    return <PageLoader className="min-h-24" label={mp.loading} />
   }
 
   const inlineFields = config.fields.filter(field => field.inline)
@@ -114,16 +117,16 @@ export function ProviderConfigPanel({ provider }: { provider: string }) {
         >
           <DisclosureCaret open={expanded} />
           <span className="text-[length:var(--conversation-text-font-size)] font-medium text-foreground">
-            {config.label} settings
+            {mp.settingsTitle(config.label)}
           </span>
           {secretFields.map(field => (
-            <Pill key={field.key}>{field.is_set ? `${field.label} set` : `${field.label} not set`}</Pill>
+            <Pill key={field.key}>{field.is_set ? mp.pillSet(field.label) : mp.pillUnset(field.label)}</Pill>
           ))}
         </button>
         {hasFullConfig && (
           <Button onClick={() => setShowModal(true)} size="sm" type="button" variant="secondary">
             <SlidersHorizontal className="size-3.5" />
-            Full config…
+            {mp.fullConfig}
           </Button>
         )}
       </div>

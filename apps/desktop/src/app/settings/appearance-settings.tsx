@@ -371,7 +371,7 @@ export function AppearanceSettings({ view = 'all' }: { view?: AppearanceView | '
                                   {theme.label}
                                 </div>
                                 <div className="mt-0.5 line-clamp-2 text-[length:var(--conversation-caption-font-size)] leading-(--conversation-caption-line-height) text-(--ui-text-tertiary)">
-                                  {theme.description}
+                                  {a.themeDescriptions[theme.name] ?? theme.description}
                                 </div>
                               </div>
                             </button>
