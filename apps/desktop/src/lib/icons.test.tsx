@@ -60,17 +60,15 @@ describe('icons module', () => {
     expect(offenders).toEqual([])
   })
 
-  it('legacy stub icons honour the size prop instead of a fixed 24px box', () => {
-    // The stub helper is the icon family the wrapper used to decorate; the Oa
-    // set is sized by its caller's class. These four are built by the helper.
-    const legacy = ['MonitorPlay', 'RefreshCwIcon', 'ZoomIn', 'ZoomOut']
+  it('every icon renders at the size the caller passes', () => {
+    const offenders: string[] = []
 
-    for (const name of legacy) {
-      const Icon = (icons as unknown as Record<string, IconComponent>)[name]
-      expect(Icon, name).toBeDefined()
-      const small = render(Icon, { size: 12 })
-      expect(small, name).toContain('width="12"')
-      expect(small, name).toContain('height="12"')
+    for (const [name, Icon] of ICONS) {
+      const markup = render(Icon, { size: 12 })
+
+      if (!markup.includes('width="12"') || !markup.includes('height="12"')) {offenders.push(name)}
     }
+
+    expect(offenders).toEqual([])
   })
 })
