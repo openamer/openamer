@@ -1,0 +1,195 @@
+import { codiconIcon } from '@/components/ui/codicon'
+import type { Translations } from '@/i18n'
+import {
+  Archive,
+  BarChart3,
+  Bell,
+  Globe,
+  Info,
+  Keyboard,
+  KeyRound,
+  Package,
+  Settings2,
+  Wrench,
+  Zap
+} from '@/lib/icons'
+
+import type { OverlayNavGroup } from '../overlays/overlay-split-layout'
+
+import { SECTIONS } from './constants'
+import type { KeysView } from './keys-settings'
+import type { ProviderView } from './providers-settings'
+import type { SettingsView } from './types'
+
+export interface SettingsNavInput {
+  activeView: SettingsView
+  /** Selected sub-view of the Tools & Keys section. */
+  keysView: KeysView
+  openKeysView: (view: KeysView) => void
+  openProviderView: (view: ProviderView) => void
+  /** Selected sub-view of the Providers section. */
+  providerView: ProviderView
+  setActiveView: (view: SettingsView) => void
+  t: Translations
+}
+
+// The rail is grouped so a first-time user can find a setting by intent instead
+// of scanning 17 flat rows: five labelled blocks, with the multi-view sections
+// (providers, tools & keys) listing their sub-views inline. Kept free of React
+// so the structure itself is testable (settings/nav-model.test.ts) — the order
+// of the blocks IS the documentation of "where do I click for what".
+export function buildSettingsNav({
+  activeView,
+  keysView,
+  openKeysView,
+  openProviderView,
+  providerView,
+  setActiveView,
+  t
+}: SettingsNavInput): OverlayNavGroup[] {
+  const g = t.settings.nav.groups
+  const byId = new Map(SECTIONS.map(section => [section.id, section]))
+
+  const config = (id: string, extra?: Partial<OverlayNavGroup>): OverlayNavGroup => {
+    const section = byId.get(id)
+
+    if (!section) {
+      throw new Error(`unknown settings section: ${id}`)
+    }
+
+    const view = `config:${section.id}` as SettingsView
+
+    return {
+      active: activeView === view,
+      icon: section.icon,
+      id: view,
+      label: t.settings.sections[section.id] ?? section.label,
+      onSelect: () => setActiveView(view),
+      ...extra
+    }
+  }
+
+  return [
+    // ── Chat & Antworten ──────────────────────────────────────────────────
+    config('model', { heading: g.chat }),
+    config('chat'),
+    config('voice'),
+
+    // ── Zugang & Schlüssel ────────────────────────────────────────────────
+    {
+      active: activeView === 'providers',
+      children: [
+        {
+          active: activeView === 'providers' && providerView === 'accounts',
+          icon: codiconIcon('account'),
+          id: 'pview:accounts',
+          label: t.settings.nav.providerAccounts,
+          onSelect: () => openProviderView('accounts')
+        },
+        {
+          active: activeView === 'providers' && providerView === 'keys',
+          icon: KeyRound,
+          id: 'pview:keys',
+          label: t.settings.nav.providerApiKeys,
+          onSelect: () => openProviderView('keys')
+        },
+        {
+          active: activeView === 'providers' && providerView === 'custom-endpoints',
+          icon: Globe,
+          id: 'pview:custom-endpoints',
+          label: t.settings.nav.providerCustomEndpoints,
+          onSelect: () => openProviderView('custom-endpoints')
+        }
+      ],
+      heading: g.connect,
+      icon: Zap,
+      id: 'providers',
+      label: t.settings.nav.providers,
+      onSelect: () => setActiveView('providers')
+    },
+    {
+      active: activeView === 'keys',
+      children: [
+        {
+          active: activeView === 'keys' && keysView === 'tools',
+          icon: Wrench,
+          id: 'kview:tools',
+          label: t.settings.nav.keysTools,
+          onSelect: () => openKeysView('tools')
+        },
+        {
+          active: activeView === 'keys' && keysView === 'settings',
+          icon: Settings2,
+          id: 'kview:settings',
+          label: t.settings.nav.keysSettings,
+          onSelect: () => openKeysView('settings')
+        }
+      ],
+      icon: KeyRound,
+      id: 'keys',
+      label: t.settings.nav.apiKeys,
+      onSelect: () => setActiveView('keys')
+    },
+    {
+      active: activeView === 'gateway',
+      icon: Globe,
+      id: 'gateway',
+      label: t.settings.nav.gateway,
+      onSelect: () => setActiveView('gateway')
+    },
+
+    // ── Verhalten ─────────────────────────────────────────────────────────
+    config('safety', { heading: g.behavior }),
+    config('workspace'),
+    config('memory'),
+    config('advanced'),
+
+    // ── Oberfläche ────────────────────────────────────────────────────────
+    config('appearance', { heading: g.surface }),
+    {
+      active: activeView === 'notifications',
+      icon: Bell,
+      id: 'notifications',
+      label: t.settings.nav.notifications,
+      onSelect: () => setActiveView('notifications')
+    },
+    {
+      active: activeView === 'keybinds',
+      icon: Keyboard,
+      id: 'keybinds',
+      label: t.settings.nav.keybinds,
+      onSelect: () => setActiveView('keybinds')
+    },
+    {
+      active: activeView === 'plugins',
+      icon: Package,
+      id: 'plugins',
+      label: t.settings.nav.plugins,
+      onSelect: () => setActiveView('plugins')
+    },
+
+    // ── System ────────────────────────────────────────────────────────────
+    {
+      active: activeView === 'billing',
+      heading: g.system,
+      icon: BarChart3,
+      id: 'billing',
+      label: t.settings.nav.billing,
+      onSelect: () => setActiveView('billing')
+    },
+    {
+      active: activeView === 'sessions',
+      icon: Archive,
+      id: 'sessions',
+      label: t.settings.nav.archivedChats,
+      onSelect: () => setActiveView('sessions')
+    },
+    {
+      active: activeView === 'about',
+      icon: Info,
+      id: 'about',
+      label: t.settings.nav.about,
+      onSelect: () => setActiveView('about')
+    }
+  ]
+}

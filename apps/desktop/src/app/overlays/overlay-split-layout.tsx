@@ -132,12 +132,16 @@ export interface OverlayNavLink {
 }
 
 export interface OverlayNavGroup extends OverlayNavLink {
-  /** Sub-links: expanded under the active group on the rail, always listed
-   *  (flattened + indented) in the narrow dropdown. */
+  /** Sub-links: always listed under their parent on the rail (indented, with a
+   *  hairline) and flattened in the narrow dropdown, so the pane's structure is
+   *  readable without first clicking through a section. */
   children?: OverlayNavLink[]
   /** Visual break before this group — a spacer on the rail, a separator in
    *  the dropdown. */
   gapBefore?: boolean
+  /** Named block heading rendered above this group on the rail. A long flat
+   *  rail (settings) reads as a few labelled blocks instead of one list of 17. */
+  heading?: string
 }
 
 // Data-driven pane nav: one model renders a persistent left rail on wide
@@ -152,9 +156,17 @@ export function OverlayNav({ footer, groups }: { footer?: ReactNode; groups: Ove
         {groups.map(group => (
           <Fragment key={group.id}>
             {group.gapBefore && <div aria-hidden className="h-2" />}
+            {group.heading && (
+              <div
+                className="px-2 pb-0.5 pt-1.5 text-[0.6875rem] font-semibold uppercase tracking-wider text-(--ui-text-tertiary)"
+                role="presentation"
+              >
+                {group.heading}
+              </div>
+            )}
             <OverlayNavItem active={group.active} icon={group.icon} label={group.label} onClick={group.onSelect} />
-            {group.children && group.active && (
-              <div className="ml-3.5 flex flex-col gap-0.5 pl-1.5">
+            {group.children && (
+              <div className="ml-3.5 flex flex-col gap-0.5 border-l border-(--ui-stroke-tertiary) pl-1.5">
                 {group.children.map(child => (
                   <OverlayNavItem
                     active={child.active}

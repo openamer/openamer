@@ -314,6 +314,14 @@ export interface Translations {
     exportFailed: string
     resetFailed: string
     nav: {
+      /** Section headings that break the settings rail into named blocks. */
+      groups: {
+        chat: string
+        connect: string
+        behavior: string
+        surface: string
+        system: string
+      }
       providers: string
       providerAccounts: string
       providerApiKeys: string

@@ -337,6 +337,13 @@ export const de = defineLocale({
     exportFailed: 'Export fehlgeschlagen',
     resetFailed: 'Zurücksetzen fehlgeschlagen',
     nav: {
+      groups: {
+        chat: 'Chat & Antworten',
+        connect: 'Zugang & Schlüssel',
+        behavior: 'Verhalten',
+        surface: 'Oberfläche',
+        system: 'System'
+      },
       providers: 'Anbieter',
       providerAccounts: 'Konten',
       providerApiKeys: 'API-Schlüssel',

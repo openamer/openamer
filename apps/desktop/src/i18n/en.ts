@@ -350,6 +350,13 @@ export const en: Translations = {
     exportFailed: 'Export failed',
     resetFailed: 'Reset failed',
     nav: {
+      groups: {
+        chat: 'Chat & answers',
+        connect: 'Access & keys',
+        behavior: 'Behavior',
+        surface: 'Interface',
+        system: 'System'
+      },
       providers: 'Providers',
       providerAccounts: 'Accounts',
       providerApiKeys: 'API keys',
