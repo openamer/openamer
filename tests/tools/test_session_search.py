@@ -59,6 +59,17 @@ def _seed_modpack_sessions(db):
     db.append_message("s_newest", role="user", content="Fix the modpack mob spawning")
     db.append_message("s_newest", role="assistant", content="Investigating elite mob gating in the modpack KubeJS.")
     db.append_message("s_newest", role="assistant", content="Shipped commit b850442. Modpack alternator nerfed too.")
+
+    # Pin the MESSAGE timestamps too. ``sort=newest|oldest`` orders by
+    # messages.timestamp with BM25 rank only as the tiebreaker; appends that
+    # land inside the same wall-clock second all share one timestamp, so the
+    # tiebreaker decided the order. The seed then passed alone and failed at
+    # random under a loaded nightly. Explicit stamps make it deterministic.
+    for sid, ts in (("s_oldest", now - 30000),
+                    ("s_middle", now - 15000),
+                    ("s_newest", now - 1000)):
+        db._conn.execute("UPDATE messages SET timestamp = ? WHERE session_id = ?",
+                         (ts, sid))
     db._conn.commit()
 
 
