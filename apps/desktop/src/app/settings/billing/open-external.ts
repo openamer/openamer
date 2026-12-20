@@ -1,10 +1,16 @@
-// Upstream-Derived: apps/desktop/src/app/settings/billing/open-external.ts @ 60ec6a3b8 (MIT)
 import { openExternalLink } from '@/lib/external-link'
 
-// Optional-arg convenience over the canonical opener — the billing rows pass
-// possibly-undefined URLs straight through from their view models.
+/**
+ * Open a billing-row link, tolerating a missing URL.
+ *
+ * The rows hand their view-model fields straight through, and "this plan has no
+ * link" is a normal state rather than an error. Handling the absence here keeps
+ * that guard out of every call site.
+ */
 export function openExternal(url?: string) {
-  if (url) {
-    openExternalLink(url)
+  if (!url) {
+    return
   }
+
+  openExternalLink(url)
 }

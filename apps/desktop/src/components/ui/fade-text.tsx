@@ -1,4 +1,3 @@
-// Upstream-Derived: apps/desktop/src/components/ui/fade-text.tsx @ 7c226cc57 (MIT)
 import type { ComponentProps, CSSProperties } from 'react'
 import { memo, useCallback, useRef, useState } from 'react'
 
@@ -16,65 +15,22 @@ interface FadeTextProps extends Omit<ComponentProps<'span'>, 'children'> {
   fadeWidth?: string
 }
 
+/** Fallback trailing-edge fade. */
+const DEFAULT_FADE_WIDTH = '3rem'
+
+/** One CSS pixel of slack in the overflow test: fractional layout means text
+ *  that fits exactly can still measure a hair wider than its box. */
+const OVERFLOW_SLACK_PX = 1
+
 /**
- * Single-line text that fades out instead of truncating with an ellipsis.
+ * Equal when both sides expose the same own keys with the same values.
  *
- * Uses an inline mask-image so the fade resolves against whatever the parent
- * background is — no need to know the surface color, no after-pseudo overlap.
- * The mask is only applied when the text is actually overflowing, so short
- * strings render as plain text without an unnecessary gradient on their tail.
- *
- * Layout reads (`el.scrollWidth`) are forced reflows. To avoid measuring
- * once per parent re-render — which during streaming happens on every token —
- * we only re-measure when the ResizeObserver fires (real size changes), not
- * on every `children` reference change. Wrapped in `memo` with a custom
- * comparator so scalar-string children skip re-render entirely when the text
- * is unchanged but the parent re-rendered.
+ * Kept generic rather than style-shaped: the invariant the comparator needs is
+ * "same keys, same values", not anything about CSS. A style object merely
+ * happens to be the one prop that a parent rebuilds as a fresh literal on
+ * nearly every render, which is why identity comparison is useless for it.
  */
-function FadeTextImpl({ children, className, fadeWidth = '3rem', style, ...rest }: FadeTextProps) {
-  const ref = useRef<HTMLSpanElement>(null)
-  const [overflowing, setOverflowing] = useState(false)
-
-  const measureOverflow = useCallback((entries: readonly ResizeObserverEntry[]) => {
-    const el = ref.current
-
-    if (!el) {
-      return
-    }
-
-    // `clientWidth` from the RO entry when available (already computed);
-    // `scrollWidth` is unavoidable — content width isn't part of the entry —
-    // but inside RO timing layout is already clean so the read is cheap.
-    const clientWidth = entries.find(entry => entry.target === el)?.contentRect?.width ?? el.clientWidth
-
-    // setState is identity-stable: React bails out when the boolean doesn't
-    // change, so repeated RO fires with the same answer don't re-render.
-    setOverflowing(el.scrollWidth - clientWidth > 1)
-  }, [])
-
-  useResizeObserver(measureOverflow, ref)
-
-  const maskStyle: CSSProperties = overflowing
-    ? {
-        maskImage: `linear-gradient(to right, black calc(100% - ${fadeWidth}), transparent)`,
-        WebkitMaskImage: `linear-gradient(to right, black calc(100% - ${fadeWidth}), transparent)`,
-        ...style
-      }
-    : (style ?? {})
-
-  return (
-    <span
-      {...rest}
-      className={cn('block min-w-0 max-w-full overflow-hidden whitespace-nowrap', className)}
-      ref={ref}
-      style={maskStyle}
-    >
-      {children}
-    </span>
-  )
-}
-
-function styleEqual(a: CSSProperties | undefined, b: CSSProperties | undefined) {
+function shallowEqual(a: object | undefined, b: object | undefined): boolean {
   if (a === b) {
     return true
   }
@@ -89,30 +45,88 @@ function styleEqual(a: CSSProperties | undefined, b: CSSProperties | undefined) 
     return false
   }
 
-  for (const k of aKeys) {
-    if ((a as Record<string, unknown>)[k] !== (b as Record<string, unknown>)[k]) {
-      return false
-    }
-  }
+  const aRecord = a as Record<string, unknown>
+  const bRecord = b as Record<string, unknown>
 
-  return true
+  return aKeys.every(key => aRecord[key] === bRecord[key])
 }
 
-export const FadeText = memo(FadeTextImpl, (prev, next) => {
-  if (prev.className !== next.className) {
+/**
+ * The trailing-edge mask. Expressed as a mask rather than an overlay gradient
+ * because a mask composites against whatever the parent already painted: the
+ * caller never has to hand over the surface colour, and there is no pseudo
+ * element that can fall out of sync with it.
+ */
+function fadeMask(fadeWidth: string): CSSProperties {
+  // Chromium still resolves the prefixed form, so both properties carry the
+  // same gradient instead of relying on one alias.
+  const gradient = `linear-gradient(to right, black calc(100% - ${fadeWidth}), transparent)`
+
+  return { maskImage: gradient, WebkitMaskImage: gradient }
+}
+
+/**
+ * Single-line text that fades out instead of truncating with an ellipsis.
+ *
+ * The mask is applied only while the text actually overflows, so a short string
+ * stays plain text rather than carrying a gradient on its tail.
+ *
+ * Layout reads (`el.scrollWidth`) force a reflow. Measuring once per parent
+ * render would mean one reflow per streaming token, so measurement is driven by
+ * the ResizeObserver — real size changes only, never a `children` change.
+ */
+function FadeTextImpl({ children, className, fadeWidth = DEFAULT_FADE_WIDTH, style, ...rest }: FadeTextProps) {
+  const ref = useRef<HTMLSpanElement>(null)
+  const [overflowing, setOverflowing] = useState(false)
+
+  const measureOverflow = useCallback((entries: readonly ResizeObserverEntry[]) => {
+    const el = ref.current
+
+    if (!el) {
+      return
+    }
+
+    // Prefer the entry's content width, which the observer already computed.
+    // scrollWidth is not part of the entry and can only be read off the
+    // element, but under ResizeObserver timing layout is clean so it is cheap.
+    const boxWidth = entries.find(entry => entry.target === el)?.contentRect?.width ?? el.clientWidth
+
+    // setState compares by value, so repeated observer fires that reach the
+    // same verdict cost no render.
+    setOverflowing(el.scrollWidth - boxWidth > OVERFLOW_SLACK_PX)
+  }, [])
+
+  useResizeObserver(measureOverflow, ref)
+
+  const maskStyle: CSSProperties = overflowing ? { ...fadeMask(fadeWidth), ...style } : (style ?? {})
+
+  return (
+    <span
+      {...rest}
+      className={cn('block min-w-0 max-w-full overflow-hidden whitespace-nowrap', className)}
+      ref={ref}
+      style={maskStyle}
+    >
+      {children}
+    </span>
+  )
+}
+
+/** Props whose identity alone answers "would this render differently?". */
+const IDENTITY_PROPS = ['className', 'fadeWidth', 'children'] as const
+
+/**
+ * Memo comparator. `children` is compared by identity: a new JSX node is a real
+ * change, and the common case — a scalar string — survives parent re-renders
+ * untouched. `style` is the exception that needs its own comparison, because
+ * parents rebuild it constantly and only its keys are meaningful.
+ */
+function sameRender(prev: FadeTextProps, next: FadeTextProps): boolean {
+  if (!IDENTITY_PROPS.every(prop => prev[prop] === next[prop])) {
     return false
   }
 
-  if (prev.fadeWidth !== next.fadeWidth) {
-    return false
-  }
+  return shallowEqual(prev.style, next.style)
+}
 
-  if (!styleEqual(prev.style, next.style)) {
-    return false
-  }
-
-  // Cheap path: the common case is a scalar string/number child. Identity
-  // comparison is correct for any other element type (a new JSX node should
-  // force a re-render).
-  return prev.children === next.children
-})
+export const FadeText = memo(FadeTextImpl, sameRender)

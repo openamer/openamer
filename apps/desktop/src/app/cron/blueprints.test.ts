@@ -1,106 +1,73 @@
-// Upstream-Derived: apps/desktop/src/app/cron/blueprints.test.ts @ d460118a1 (MIT)
 import { describe, expect, it } from 'vitest'
 
-import type { AutomationBlueprint } from '@/openamer'
+import type { AutomationBlueprint, AutomationBlueprintField } from '@/openamer'
 
 import { initialBlueprintValues } from './blueprints'
 
-function blueprint(fields: AutomationBlueprint['fields']): AutomationBlueprint {
+// Minimal blueprint around the slots under test: the seeding rules only read
+// `fields`, so every other catalog field is a fixed placeholder.
+function withSlots(fields: AutomationBlueprint['fields']): AutomationBlueprint {
   return {
-    key: 'test',
-    title: 'Test',
-    description: '',
-    category: 'general',
-    tags: [],
-    command: '',
     appUrl: '',
-    fields
+    category: 'general',
+    command: '',
+    description: '',
+    fields,
+    key: 'test',
+    tags: [],
+    title: 'Test'
   }
 }
 
+// One catalog slot with the boring properties defaulted, so each case below states
+// only the property it is actually about.
+function slot(spec: Partial<AutomationBlueprintField> & Pick<AutomationBlueprintField, 'name'>): AutomationBlueprintField {
+  return {
+    default: null,
+    help: '',
+    label: spec.name,
+    options: [],
+    optional: false,
+    type: 'text',
+    ...spec
+  }
+}
+
+const seed = (...fields: AutomationBlueprintField[]): Record<string, string> => initialBlueprintValues(withSlots(fields))
+
 describe('initialBlueprintValues', () => {
-  it('seeds each field from its default', () => {
-    const values = initialBlueprintValues(
-      blueprint([
-        { name: 'time', type: 'time', label: 'Time', default: '08:00', options: [], optional: false, help: '' },
-        {
-          name: 'topic',
-          type: 'enum',
-          label: 'Topic',
-          default: 'news',
-          options: ['news', 'sports'],
-          optional: false,
-          help: ''
-        }
-      ])
-    )
+  it('seeds every slot from its declared default', () => {
+    const time = slot({ default: '08:00', label: 'Time', name: 'time', type: 'time' })
+    const topic = slot({ default: 'news', name: 'topic', options: ['news', 'sports'], type: 'enum' })
 
-    expect(values).toEqual({ time: '08:00', topic: 'news' })
+    expect(seed(time, topic)).toEqual({ time: '08:00', topic: 'news' })
   })
 
-  it('falls back to an empty string when a field has no default', () => {
-    const values = initialBlueprintValues(
-      blueprint([{ name: 'topic', type: 'text', label: 'Topic', default: null, options: [], optional: true, help: '' }])
-    )
+  it('falls back to an empty string for a slot with no default', () => {
+    const topic = slot({ name: 'topic', optional: true })
 
-    expect(values).toEqual({ topic: '' })
+    expect(seed(topic)).toEqual({ topic: '' })
   })
 
-  it('returns an empty object for a blueprint with no fields', () => {
-    expect(initialBlueprintValues(blueprint([]))).toEqual({})
+  it('yields no values at all for a blueprint without slots', () => {
+    expect(initialBlueprintValues(withSlots([]))).toEqual({})
   })
 
-  it("seeds the deliver slot to 'local' when its default is the dashboard-only 'origin'", () => {
-    const values = initialBlueprintValues(
-      blueprint([
-        {
-          name: 'deliver',
-          type: 'enum',
-          label: 'Deliver',
-          default: 'origin',
-          options: ['origin', 'local', 'telegram'],
-          optional: false,
-          help: ''
-        }
-      ])
-    )
+  it("re-seeds the deliver slot to 'local' when it declares the dashboard-only 'origin'", () => {
+    const deliver = slot({ default: 'origin', name: 'deliver', options: ['origin', 'local', 'telegram'], type: 'enum' })
 
-    expect(values).toEqual({ deliver: 'local' })
+    expect(seed(deliver)).toEqual({ deliver: 'local' })
   })
 
-  it("seeds the deliver slot to 'local' when it has no default", () => {
-    const values = initialBlueprintValues(
-      blueprint([
-        {
-          name: 'deliver',
-          type: 'enum',
-          label: 'Deliver',
-          default: null,
-          options: ['origin', 'local'],
-          optional: false,
-          help: ''
-        }
-      ])
-    )
+  it("re-seeds the deliver slot to 'local' when it declares no default", () => {
+    const deliver = slot({ name: 'deliver', options: ['origin', 'local'], type: 'enum' })
 
-    expect(values).toEqual({ deliver: 'local' })
+    expect(seed(deliver)).toEqual({ deliver: 'local' })
   })
 
-  it('leaves a non-origin deliver default untouched', () => {
-    const values = initialBlueprintValues(
-      blueprint([
-        {
-          name: 'deliver',
-          type: 'enum',
-          label: 'Deliver',
-          default: 'telegram',
-          options: ['origin', 'local', 'telegram'],
-          optional: false,
-          help: ''
-        }
-      ])
-    )
+  it('keeps a deliver default that already names a real target', () => {
+    const deliver = slot({ default: 'telegram', name: 'deliver', options: ['origin', 'local', 'telegram'], type: 'enum' })
 
-    expect(values).toEqual({ deliver: 'telegram' })
+    expect(seed(deliver)).toEqual({ deliver: 'telegram' })
   })
 })

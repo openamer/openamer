@@ -197,12 +197,15 @@ def experiment_competitor_gap():
     signal_keys = ("openhands", "devin", "autogpt", "competitor", "sdk",
                    "agent architecture")
     competitors = []
-    competitors = []
-    # Our OWN output is not competitor intelligence (24.12.26): the arm read a
-    # row that was its own previous audit summary ("only local capability gap
-    # audit for competitor adoption ..."), 0 capability, off-subject verdict,
-    # one cycle short of a 6h stall. Measured 1/13 competitor rows (the signal
-    # itself) -> 0 mis-maps; see buffer_store._SELF_OUTPUT_MARKERS.
+    # Our OWN output is not competitor intelligence (24.12.26). Live: this
+    # function's signal row was "only local capability gap audit for competitor
+    # adoption — ## Ergebnis: <German audit text>", a previous knowledge-to-
+    # action verdict that a writer put back into the buffer. It carried no
+    # capability, classified as off-subject, and consumed the arm's slot one
+    # cycle short of arming a 6h stall (repeats was already 2). Measured over
+    # the 13 competitor rows read that day: 1 hit and that hit IS the signal
+    # -> 0 mis-maps; see buffer_store._SELF_OUTPUT_MARKERS for the 59,804-row
+    # precision measurement, which also refuses it at write time.
     _SELF_ECHO_MARKERS = ("capability gap audit",)
     self_echo_skipped = 0
     buf_file = os.path.join(T, "online_buffer.jsonl")
@@ -571,7 +574,16 @@ def experiment_competitor_gap():
     # lexicon content, which is not a predicate. The narrow set trips 1/40: this
     # row, 0 mis-maps, and it spares the `edit across files` row on lexicon content
     # alone -- verified by the test that pins exactly that ordering.
-    _MONEY = re.compile(r"\b(bills?|spend|spent)\b", re.I)
+        # A price TABLE is a cost datapoint even when it never says "bill"/"spend"
+    # (measured 19.12.26): the row that stalled this arm 13x since 04.11.26 is
+    # "Here is the graph: Here is Anthropic pricing data, priced per million
+    # tokens (MTok): Opus 4.5 $5/MTok ..." -- 9 currency amounts and the words
+    # pricing/MTok, but ZERO of bills/spend/spent, so the narrow set let a price
+    # table land on the lexicon-gap branch and claim the lexicon lacked a token.
+    # Widened set over the 19 competitor rows of the 300-row buffer: trips 1 row
+    # and that row IS this signal -> 0 mis-maps. Ordering is unchanged: the
+    # lexicon is tested FIRST, so a capability row that quotes prices still maps.
+    _MONEY = re.compile(r"\b(bills?|spend|spent|pricing|price[sd]?|mtok)\b", re.I)
     is_cost_datapoint = len(_CUR.findall(signal)) >= 2 and bool(_MONEY.search(signal))
     # --- the latest row may be a PROJECT STATUS LOG, not a capability ---------
     # Grown from a REAL signal (23.09.26): the competitor pipeline landed
@@ -620,6 +632,33 @@ def experiment_competitor_gap():
         r"\b(?:deleted|deletes|wiped|destroy\w*|sabotag\w*)\b",
         re.I)
     is_incident_report = bool(_INCIDENT.search(signal))
+    # --- the latest row may be an incident CONSEQUENCE / liability commentary ---
+    # Grown from a REAL signal (18.12.26): the competitor pipeline landed
+    #   "This incident could influence policy discussions about liability when AI
+    #    systems cause operational failures, potentially leading to stricter
+    #    requirements for AI agent deployment in critical infrastructure."
+    # That is an incident FOLLOW-ON -- liability/policy commentary with no product
+    # feature in it -- so the lexicon having no token for it is CORRECT and the
+    # else-branch verdict ("lexicon gap") misdirects. It dodges every existing
+    # predicate: echo 0.125 at 205 chars (headline needs >= 0.6 AND < 160), no
+    # currency amounts, no dated phases, no constructor call, no repeated nav
+    # segment, and no rogue/destructive verb -- the original _INCIDENT requires
+    # one -- so is_incident_report stayed False although the row is plainly
+    # incident-class.
+    # Measured over the 12 competitor rows this function read that day (scoring
+    # `a` only, which is all `signal` ever is): incident + a policy/liability/
+    # regulation word within 160 chars trips 1/12 and that row IS this signal ->
+    # 0 mis-maps, 0 rows the lexicon already maps swallowed. Rejected on the same
+    # 12: `incident` alone 1/12 (same row, but the bare incident noun is the wide
+    # net the 23.09.26 measurement already refused), `liability` alone 1/12 and
+    # `policy discussion` 1/12 (same row each -- single-word nets whose precision
+    # on future rows is unmeasured), `blame` 0/12 (unsupported).
+    # Checked AFTER the lexicon, exactly like the cost/status/incident/code/nav
+    # predicates: a capability sentence that also mentions liability still reaches
+    # the lexicon first (pinned by the ordering test).
+    _INCIDENT_CONSEQ = re.compile(
+        r"\bincident\b[^.]{0,160}\b(?:polic\w*|liabilit\w*|regulat\w*)\b", re.I)
+    is_incident_consequence = bool(_INCIDENT_CONSEQ.search(signal))
     # --- the latest row may be a CODE SNIPPET, not a capability --------------
     # Grown from a REAL signal (09.12.26): the competitor pipeline landed
     #   "Agent = new Agent({  name: "Translator Agent",  instructions:
@@ -734,6 +773,18 @@ def experiment_competitor_gap():
         result = (f"signal NOT mappable: '{signal[:60]}' | {measured} — incident "
                   f"report (rogue/destructive agent outcome), no capability "
                   f"sentence to map; extraction-side gap, not a lexicon gap")
+    elif is_incident_consequence:
+        gap = (f"no mappable capability in latest signal ({measured}) — "
+               f"signal is incident consequence (FOLLOW-ON) commentary -- "
+               f"liability / policy / regulation framing of an incident, not a "
+               f"product capability description")
+        fix = ("carry a capability sentence alongside the incident consequence "
+               "in the competitor pipeline; policy/liability commentary is not a "
+               "lexicon gap and no token should be invented to map it onto one")
+        result = (f"signal NOT mappable: '{signal[:60]}' | {measured} — "
+                  f"incident consequence commentary (liability/policy framing, "
+                  f"no feature named), no capability sentence to map; "
+                  f"extraction-side gap, not a lexicon gap")
     elif is_code_snippet:
         gap = (f"no mappable capability in latest signal ({measured}) — "
                f"signal is a code snippet (a constructor call with its arguments "

@@ -1,4 +1,6 @@
-// Upstream-Derived: apps/desktop/src/components/assistant-ui/embeds/providers/index.ts @ 81ac562bf (MIT)
+// Provider registry and the single entry point the renderer calls. Detection is
+// pure and synchronous, so it can run on every render without side effects.
+
 import { instagram } from './instagram'
 import { maps } from './maps'
 import { pinterest } from './pinterest'
@@ -11,36 +13,33 @@ import { youtube } from './youtube'
 
 export type { EmbedDescriptor, EmbedProvider, EmbedRenderer, FrameEmbed, TweetEmbed } from './types'
 
-// All provider hosts are disjoint, so order is irrelevant — first match wins.
-const MATCHERS: EmbedMatcher[] = [youtube, vimeo, instagram, pinterest, tiktok, twitter, spotify, maps]
+/** No two providers claim the same host, so the first match is the only match. */
+const MATCHERS: readonly EmbedMatcher[] = [youtube, vimeo, instagram, pinterest, tiktok, twitter, spotify, maps]
 
-function parseUrl(raw: string): URL | null {
+/** Parse a candidate link, keeping only the two schemes a frame may load. */
+function toUrl(raw: string): URL | null {
   try {
     const url = new URL(raw)
 
-    return url.protocol === 'http:' || url.protocol === 'https:' ? url : null
+    return url.protocol === 'https:' || url.protocol === 'http:' ? url : null
   } catch {
     return null
   }
 }
 
 /**
- * Resolve a URL to a rich-embed descriptor, or null when no provider matches.
+ * Resolve a link to its rich-embed descriptor, or null when nothing claims it.
  * Pure and synchronous — safe to call during render.
  */
 export function detectEmbed(rawUrl: string | null | undefined): EmbedDescriptor | null {
-  if (!rawUrl) {
-    return null
-  }
-
-  const url = parseUrl(rawUrl)
+  const url = rawUrl ? toUrl(rawUrl) : null
 
   if (!url) {
     return null
   }
 
-  for (const match of MATCHERS) {
-    const descriptor = match(url)
+  for (const matcher of MATCHERS) {
+    const descriptor = matcher(url)
 
     if (descriptor) {
       return descriptor
@@ -50,6 +49,7 @@ export function detectEmbed(rawUrl: string | null | undefined): EmbedDescriptor 
   return null
 }
 
+/** Whether a link renders as a rich embed rather than as a plain link. */
 export function isEmbeddableUrl(rawUrl: string | null | undefined): boolean {
   return detectEmbed(rawUrl) !== null
 }

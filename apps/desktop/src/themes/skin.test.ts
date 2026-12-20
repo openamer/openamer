@@ -1,24 +1,36 @@
-// Upstream-Derived: apps/desktop/src/themes/skin.test.ts @ a8444fbca (MIT)
 import { describe, expect, it } from 'vitest'
 
 import { contrastRatio, luminance, normalizeHex } from './color'
 import { skinToDesktopTheme } from './skin'
 
+/** Minimum contrast a body foreground needs against its own background. */
+const READABLE = 4.5
+
 const withColors = (name: string, colors: Record<string, string>) => skinToDesktopTheme({ name, colors })
 
+/** Body text has to be legible on whichever pole is painted — a skin that only
+ *  works in one mode is a skin that ships an invisible window in the other. */
+function expectReadableOnBothPoles(theme: {
+  colors: { background: string; foreground: string }
+  darkColors?: { background: string; foreground: string }
+}) {
+  expect(contrastRatio(theme.colors.foreground, theme.colors.background)).toBeGreaterThanOrEqual(READABLE)
+  expect(contrastRatio(theme.darkColors!.foreground, theme.darkColors!.background)).toBeGreaterThanOrEqual(READABLE)
+}
+
 describe('skinToDesktopTheme', () => {
-  it('returns null without a name or colors', () => {
+  it('needs both a name and colors to produce a theme', () => {
     expect(skinToDesktopTheme({ name: 'x' })).toBeNull()
     expect(skinToDesktopTheme({ name: '', colors: { background: '#101010' } })).toBeNull()
   })
 
-  it('maps the accent onto every brand token and keeps a single palette', () => {
+  it('paints every brand token from the accent and keeps one palette', () => {
     const theme = withColors('neon', { background: '#101020', ui_accent: '#ff33aa', banner_text: '#eeeeee' })!
 
     expect(theme.name).toBe('neon')
     expect(theme.colors.ring).toBe(theme.colors.primary)
     expect(theme.colors.midground).toBe(theme.colors.primary)
-    // No overlay ⇒ single-mode: the light/dark toggle must not invert it.
+    // No overlay ⇒ single-mode, so the light/dark toggle must not invert anything.
     expect(theme.colors).toBe(theme.darkColors)
   })
 
@@ -34,7 +46,7 @@ describe('skinToDesktopTheme', () => {
     expect(luminance(theme.colors.background)).toBeGreaterThan(0.5)
     expect(luminance(theme.darkColors!.background)).toBeLessThan(0.2)
     expect(theme.colors).not.toBe(theme.darkColors)
-    // Both poles are converted, not copied: each keeps its own foreground.
+    // Both poles were converted, not copied — each keeps its own foreground.
     expect(theme.colors.foreground).not.toBe(theme.darkColors!.foreground)
   })
 
@@ -49,17 +61,17 @@ describe('skinToDesktopTheme', () => {
     expect(luminance(theme.darkColors!.background)).toBeLessThan(0.2)
   })
 
-  it('seeds the background from status_bar_bg when none is explicit', () => {
+  it('seeds the background from status_bar_bg when no background is given', () => {
     const theme = withColors('s', { status_bar_bg: '#0b0b0b', banner_text: '#ffffff' })!
 
     expect(theme.colors.background).toBe('#0b0b0b')
     expect(theme.colors.foreground).toBe('#ffffff')
   })
 
-  // The shipped shape of every overlay-carrying builtin: `light_colors` mirrors the
-  // 28 tunable TUI roles, and `ui_text` is NOT one of them. Seeding the body
-  // foreground from `ui_text` therefore paired the dark pole's near-white text with
-  // the overlay's light background — 1.14-1.43:1 across 15 builtin skins.
+  // Every overlay-carrying builtin ships this shape: `light_colors` mirrors the 28
+  // tunable TUI roles, and `ui_text` is NOT one of them. Seeding the body
+  // foreground from `ui_text` therefore paired the dark pole's near-white text
+  // with the overlay's light background — 1.14-1.43:1 across 15 builtin skins.
   it('keeps body text readable on a pole-flipping overlay that carries no ui_text', () => {
     const theme = skinToDesktopTheme({
       name: 'overlay',
@@ -67,18 +79,17 @@ describe('skinToDesktopTheme', () => {
       light_colors: { background: '#f7fefb', banner_text: '#050808', ui_accent: '#0b8f5f' }
     })!
 
-    expect(contrastRatio(theme.colors.foreground, theme.colors.background)).toBeGreaterThanOrEqual(4.5)
-    expect(contrastRatio(theme.darkColors!.foreground, theme.darkColors!.background)).toBeGreaterThanOrEqual(4.5)
+    expectReadableOnBothPoles(theme)
     // The overlay's own ink wins over the dark pole's text on the light ground.
     expect(theme.colors.foreground).toBe(normalizeHex('#050808'))
   })
 
   it('rescues a foreground that is unreadable on its own background', () => {
-    // No overlay at all: a skin whose text colour is wrong for its ground still
-    // renders legible text instead of an invisible window.
+    // No overlay at all: text that is wrong for its ground still renders legibly
+    // rather than as an invisible window.
     const theme = withColors('broken', { background: '#fafafa', banner_text: '#f0f0f0' })!
 
-    expect(contrastRatio(theme.colors.foreground, theme.colors.background)).toBeGreaterThanOrEqual(4.5)
+    expect(contrastRatio(theme.colors.foreground, theme.colors.background)).toBeGreaterThanOrEqual(READABLE)
   })
 
   it('keeps a fills-only overlay readable (no background to flip the pole)', () => {
@@ -89,8 +100,7 @@ describe('skinToDesktopTheme', () => {
       light_colors: { status_bar_bg: '#eaf3f9', banner_text: '#0f3550', completion_menu_bg: '#f0f6fb' }
     })!
 
-    expect(contrastRatio(theme.colors.foreground, theme.colors.background)).toBeGreaterThanOrEqual(4.5)
-    expect(contrastRatio(theme.darkColors!.foreground, theme.darkColors!.background)).toBeGreaterThanOrEqual(4.5)
+    expectReadableOnBothPoles(theme)
   })
 
   it('buckets dark vs light from background luminance', () => {

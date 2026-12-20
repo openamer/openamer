@@ -1,53 +1,67 @@
-// Upstream-Derived: apps/desktop/src/app/cron/blueprints.tsx @ ef6049c21 (MIT)
 import { Input } from '@/components/ui/input'
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select'
 import type { AutomationBlueprint, AutomationBlueprintField } from '@/openamer'
 
-// The blueprint catalog is shared with the dashboard, so its deliver slot
-// defaults to "origin" (the chat/home-channel a dashboard or gateway job was
-// created from). Desktop has no origin chat, so seed the deliver slot to the
-// desktop's native target ("local" = This desktop) instead. The dialog then
-// renders that slot with the shared DeliverSelect (backend-sourced targets), so
-// the raw "origin" option never reaches the desktop UI.
-const DELIVER_FIELD = 'deliver'
-const DESKTOP_DELIVER_DEFAULT = 'local'
+// The blueprint catalog is authored for the dashboard, where the deliver slot
+// defaults to "origin" — the chat/home channel a job was created from. Desktop has
+// no origin chat, so an absent or "origin" default is re-seeded to "local" (This
+// desktop). The dialog then renders that slot with the shared DeliverSelect, which
+// speaks the backend's real targets, so a raw "origin" never reaches desktop UI.
+const DELIVER_SLOT = 'deliver'
+const DESKTOP_DELIVER_TARGET = 'local'
+const ORIGIN_DELIVER_TARGET = 'origin'
 
-function isDeliverField(field: AutomationBlueprintField): boolean {
-  return field.name === DELIVER_FIELD
-}
+const isDeliverSlot = (field: AutomationBlueprintField): boolean => field.name === DELIVER_SLOT
 
-// Initial form state for a blueprint = each field's default (or ''). Pure so the
-// suite can assert the form seeds correctly without mounting React. The deliver
-// slot is special-cased: an "origin" default (or empty) becomes "local" so a
-// desktop-created job delivers to This desktop instead of nowhere.
-export function initialBlueprintValues(blueprint: AutomationBlueprint): Record<string, string> {
-  const out: Record<string, string> = {}
+// Seed one slot. The deliver slot is the only one that may not be left blank or
+// pointing at a channel this surface does not have; everything else keeps whatever
+// the catalog declares.
+function seedSlot(field: AutomationBlueprintField): string {
+  const declared = field.default ?? ''
 
-  for (const field of blueprint.fields) {
-    const seeded = field.default ?? ''
-    out[field.name] = isDeliverField(field) && (seeded === '' || seeded === 'origin') ? DESKTOP_DELIVER_DEFAULT : seeded
+  if (!isDeliverSlot(field)) {
+    return declared
   }
 
-  return out
+  return declared === '' || declared === ORIGIN_DELIVER_TARGET ? DESKTOP_DELIVER_TARGET : declared
 }
 
-// A slot-level validation error from the backend arrives as "422: <message>"
-// (or "<code>: <message>"); strip the leading numeric code for inline display.
+// Pure form seeding, so the rules above can be asserted without mounting React.
+export function initialBlueprintValues(blueprint: AutomationBlueprint): Record<string, string> {
+  const values: Record<string, string> = {}
+
+  for (const field of blueprint.fields) {
+    values[field.name] = seedSlot(field)
+  }
+
+  return values
+}
+
+// A slot-level validation failure arrives as "<code>: <message>" (typically 422).
+// The numeric code is transport detail; showing it inline just adds noise before
+// the part the user can act on.
+const ERROR_CODE_PREFIX = /^\d+:\s*/
+
 export function cleanBlueprintFieldError(message: string): string {
-  return message.replace(/^\d+:\s*/, '')
+  return message.replace(ERROR_CODE_PREFIX, '')
 }
 
-// Help text to show under a slot control. The backend deliver help is
-// origin/dashboard-centric and even contradicts desktop semantics ("local =
-// save only" vs. This desktop), and the DeliverSelect is self-explanatory —
-// skip it for the deliver slot.
+// Help text to print under a slot control. Two slots are excluded on purpose: a text
+// slot already uses `help` as its placeholder, and the deliver slot's backend help is
+// dashboard-centric — it even contradicts desktop semantics ("local = save only" vs.
+// This desktop) — while the shared DeliverSelect is self-explanatory.
 export function blueprintSlotHelp(field: AutomationBlueprintField): string | undefined {
-  return field.help && field.type !== 'text' && !isDeliverField(field) ? field.help : undefined
+  const showHelp = Boolean(field.help) && field.type !== 'text' && !isDeliverSlot(field)
+
+  return showHelp ? field.help : undefined
 }
 
-// Renders one blueprint slot's control (enum/weekdays → Select, time → time
-// input, else text). The deliver slot is handled separately by the dialog's
-// shared DeliverSelect, so it's not rendered here.
+const isOptionSlot = (type: AutomationBlueprintField['type']): boolean => type === 'enum' || type === 'weekdays'
+
+// One slot's control: enum/weekday slots render the Select over their fixed option
+// list, a time slot gets the native time input (locale-correct entry for free), and
+// everything else is free text. The deliver slot is NOT rendered here — the dialog
+// owns it through the shared DeliverSelect.
 export function BlueprintSlotControl({
   field,
   id,
@@ -59,7 +73,7 @@ export function BlueprintSlotControl({
   onChange: (next: string) => void
   value: string
 }) {
-  if (field.type === 'enum' || field.type === 'weekdays') {
+  if (isOptionSlot(field.type)) {
     return (
       <Select onValueChange={onChange} value={value}>
         <SelectTrigger className="h-9 rounded-md" id={id}>

@@ -1,9 +1,10 @@
-// Upstream-Derived: apps/desktop/src/app/settings/ssh-host-selection.test.ts @ faa3bce6d (MIT)
 import { describe, expect, it } from 'vitest'
 
 import { enrichSelectedSshHost, selectSshHost } from './ssh-host-selection'
 
-const state = {
+// A draft that already carries values for one host, so switching hosts has
+// something to clear.
+const linuxDraft = {
   mode: 'ssh',
   sshHost: 'linux-box',
   sshUser: 'operator',
@@ -13,8 +14,8 @@ const state = {
 }
 
 describe('selectSshHost', () => {
-  it('clears host-specific fields when the selected host changes', () => {
-    expect(selectSshHost(state, 'mac-box')).toEqual({
+  it('wipes the host-specific fields when a different host is picked', () => {
+    expect(selectSshHost(linuxDraft, 'mac-box')).toEqual({
       mode: 'ssh',
       sshHost: 'mac-box',
       sshUser: '',
@@ -24,14 +25,15 @@ describe('selectSshHost', () => {
     })
   })
 
-  it('preserves state when reselecting the same host', () => {
-    expect(selectSshHost(state, state.sshHost)).toBe(state)
+  it('returns the very same object when the host is unchanged', () => {
+    expect(selectSshHost(linuxDraft, linuxDraft.sshHost)).toBe(linuxDraft)
   })
 
-  it('enriches only the host that produced the ssh config result', () => {
-    const selected = selectSshHost(state, 'mac-box')
+  it('applies resolved ssh defaults only to the host that produced them', () => {
+    const macDraft = selectSshHost(linuxDraft, 'mac-box')
+
     expect(
-      enrichSelectedSshHost(selected, 'mac-box', {
+      enrichSelectedSshHost(macDraft, 'mac-box', {
         identityFile: '~/.ssh/id_ed25519',
         port: 22,
         user: 'openamer'
@@ -42,6 +44,8 @@ describe('selectSshHost', () => {
       sshPort: null,
       sshKeyPath: '~/.ssh/id_ed25519'
     })
-    expect(enrichSelectedSshHost(state, 'mac-box', { user: 'wrong' })).toBe(state)
+
+    // A result that arrives after the user switched back to linux-box is dropped.
+    expect(enrichSelectedSshHost(linuxDraft, 'mac-box', { user: 'wrong' })).toBe(linuxDraft)
   })
 })

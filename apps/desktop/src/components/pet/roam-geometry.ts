@@ -1,11 +1,10 @@
 /**
- * The "where can it stand" layer of the floating pet's wander: it measures the
- * live DOM for walkable surfaces and answers pure questions about them. Split
- * from the decision logic (`roam-behavior.ts`) and the RAF/DOM loop
- * (`use-pet-roam.ts`) so the loop reads as physics, not geometry, and the pure
- * helpers (`overlapsX`, `resolveLedge`, `groundTop`) stay unit testable.
+ * The "where may it stand" layer of the pet's wander. It measures the live DOM for
+ * walkable surfaces and answers pure questions about them, kept apart from the
+ * decision logic (`roam-behavior.ts`) and the RAF/DOM loop (`use-pet-roam.ts`) so
+ * that loop reads as motion rather than layout, and so the pure predicates below
+ * (`overlapsX`, `resolveLedge`, `groundTop`) stay unit-testable without a DOM.
  */
-// Upstream-Derived: apps/desktop/src/components/pet/roam-geometry.ts @ b7322f946 (MIT)
 
 import { TITLEBAR_HEIGHT } from '@/app/shell/titlebar'
 
@@ -20,50 +19,74 @@ export interface Ledge {
   right: number
 }
 
-// Elements the pet can perch on top of, measured fresh each beat. The bottom
-// floor is always a ledge; these add app furniture the pet can climb onto (the
-// composer, the profile rail). Add a `data-slot` here to grow the playground.
+/** Live viewport in CSS px, with the same fallbacks the layout engine assumes before first paint. */
+interface Viewport {
+  height: number
+  width: number
+}
+
+// Elements the pet can perch on top of, measured fresh each beat. The bottom floor
+// is always a ledge; these add the app furniture it can climb onto (the composer,
+// the profile rail). Adding a `data-slot` here grows the playground.
 const PERCH_SELECTORS = ['[data-slot="composer-surface"]', '[data-slot="profile-rail"]']
 
-// A full-width bar pinned to the window bottom (the status bar). When present,
-// the pet walks along its TOP edge instead of the window edge, so it stands on
-// the bar rather than covering it.
+// A full-width bar pinned to the window bottom (the status bar). When present the
+// pet walks along its TOP edge instead of the window edge, so it stands on the bar
+// rather than covering it.
 const FLOOR_BAR_SELECTOR = '[data-slot="statusbar"]'
 
-// Sprites carry a few px of transparent padding below the feet; sink the pet by
-// this much so the visible feet meet the surface instead of hovering above it.
+// Sprites carry a few px of transparent padding under the feet; sink the pet by this
+// much so the visible feet meet the surface instead of hovering above it.
 const FEET_DROP_PX = 4
+
 // Snap distance: how close the feet must be to count as "on this ledge".
 export const GROUND_EPS = 2
 
-const vw = (): number => window.innerWidth || 800
-const vh = (): number => window.innerHeight || 600
+// Slack on either side of the pet's walkable x-range. Absorbs subpixel layout noise
+// when it steps between adjacent columns, and keeps a perch from being counted when
+// barely wider than the sprite.
+const EDGE_SLACK_PX = 2
+
+// A perch closer than this to the window floor gives the pet nowhere to fall from,
+// and one shorter than this has no room for the sprite above its top edge — both
+// read as glitches, so they are not offered as ledges at all.
+const FLOOR_PROXIMITY_PX = 8
+const MIN_PERCH_HEIGHT_PX = 12
+
+function viewport(): Viewport {
+  return { height: window.innerHeight || 600, width: window.innerWidth || 800 }
+}
 
 /** The y a pet of height `petH` rests at when standing on `ledge`. */
-export const groundTop = (ledge: Ledge, petH: number): number => ledge.y - petH + FEET_DROP_PX
+export function groundTop(ledge: Ledge, petH: number): number {
+  return ledge.y - petH + FEET_DROP_PX
+}
 
 /**
  * Do the pet's walkable x-ranges on two ledges overlap enough to step across?
  * (Pure — the wander uses it to find hop-reachable neighbours.)
  */
-export const overlapsX = (from: Ledge, to: Ledge): boolean =>
-  Math.min(from.right, to.right) > Math.max(from.left, to.left) + 2
+export function overlapsX(from: Ledge, to: Ledge): boolean {
+  return Math.min(from.right, to.right) > Math.max(from.left, to.left) + EDGE_SLACK_PX
+}
 
 /**
- * The highest surface at or below the pet's feet under its current x — i.e. what
- * it's standing on, or what it would fall onto. Pure; falls back to the floor
- * (always `ledges[0]`) if the pet is somehow below everything.
+ * The highest surface at or below the pet's feet under its current x — i.e. what it
+ * is standing on, or what it would fall onto. Pure; falls back to the floor (always
+ * `ledges[0]`) if the pet is somehow below everything.
  */
 export function resolveLedge(ledges: Ledge[], x: number, y: number, petH: number): Ledge {
   const bottom = y + petH
   let best: Ledge | null = null
 
   for (const ledge of ledges) {
-    if (x < ledge.left - 2 || x > ledge.right + 2) {
+    if (!coversX(ledge, x) || ledge.y < bottom - GROUND_EPS) {
       continue
     }
 
-    if (ledge.y >= bottom - GROUND_EPS && (!best || ledge.y < best.y)) {
+    // Strict `<` keeps the first of two surfaces at the same height, so the floor
+    // wins ties against a perch drawn at the same line.
+    if (!best || ledge.y < best.y) {
       best = ledge
     }
   }
@@ -71,28 +94,58 @@ export function resolveLedge(ledges: Ledge[], x: number, y: number, petH: number
   return best ?? ledges[0]!
 }
 
-/** The bottom ground line: the top of the status bar if it's pinned full-width
- *  across the window bottom, otherwise the window edge. */
-function floorY(width: number, height: number, petH: number): number {
+/**
+ * `x` is the sprite's top-left corner, so the 2px slack on each side absorbs
+ * subpixel layout noise when the pet steps between adjacent columns.
+ */
+function coversX(ledge: Ledge, x: number): boolean {
+  return x >= ledge.left - EDGE_SLACK_PX && x <= ledge.right + EDGE_SLACK_PX
+}
+
+/**
+ * The bottom ground line: the top of the status bar when it is pinned full-width
+ * across the window bottom, otherwise the window edge.
+ */
+function floorLine(view: Viewport, petH: number): number {
   const bar = document.querySelector(FLOOR_BAR_SELECTOR)
 
   if (bar) {
     const rect = bar.getBoundingClientRect()
 
-    if (rect.width >= width * 0.5 && height - rect.bottom < 4 && rect.top - petH >= 0) {
+    if (rect.width >= view.width * 0.5 && view.height - rect.bottom < 4 && rect.top - petH >= 0) {
       return rect.top
     }
   }
 
-  return height
+  return view.height
+}
+
+/**
+ * The perch a single element offers, or null when it is unusable — too narrow for
+ * the sprite, no headroom above, off-screen, or flush with the floor.
+ */
+function perchOf(el: Element, view: Viewport, petW: number, petH: number): Ledge | null {
+  const rect = el.getBoundingClientRect()
+  const left = Math.max(0, rect.left)
+  const right = Math.min(view.width - petW, rect.right - petW)
+
+  if (
+    right <= left + EDGE_SLACK_PX ||
+    rect.top - petH < 0 ||
+    rect.top > view.height - FLOOR_PROXIMITY_PX ||
+    view.height - rect.top < MIN_PERCH_HEIGHT_PX
+  ) {
+    return null
+  }
+
+  return { left, right, y: rect.top }
 }
 
 /** Snapshot the walkable surfaces right now: the bottom floor plus any on-screen
  *  perch element with room above it for the pet to stand. */
 export function snapshotLedges(petW: number, petH: number): Ledge[] {
-  const width = vw()
-  const height = vh()
-  const ledges: Ledge[] = [{ left: 0, right: Math.max(0, width - petW), y: floorY(width, height, petH) }]
+  const view = viewport()
+  const ledges: Ledge[] = [{ left: 0, right: Math.max(0, view.width - petW), y: floorLine(view, petH) }]
 
   for (const selector of PERCH_SELECTORS) {
     const el = document.querySelector(selector)
@@ -101,31 +154,26 @@ export function snapshotLedges(petW: number, petH: number): Ledge[] {
       continue
     }
 
-    const rect = el.getBoundingClientRect()
-    const left = Math.max(0, rect.left)
-    const right = Math.min(width - petW, rect.right - petW)
+    const perch = perchOf(el, view, petW, petH)
 
-    // Skip surfaces that are too narrow for the pet, have no headroom above, or
-    // sit off-screen / flush with the floor (no daylight between them).
-    if (right <= left + 2 || rect.top - petH < 0 || rect.top > height - 8 || height - rect.top < 12) {
-      continue
+    if (perch) {
+      ledges.push(perch)
     }
-
-    ledges.push({ left, right, y: rect.top })
   }
 
   return ledges
 }
 
 /**
- * While a full-screen route overlay is up it's the only walkable surface: a
- * single ledge at the overlay card's bottom inner edge. The card uses
- * `OverlayView`'s equal inset on every side — `titlebar-height + padding` — so
- * we derive it from that rather than measuring.
+ * While a full-screen route overlay is up it is the only walkable surface: a single
+ * ledge at the overlay card's bottom inner edge. The card uses `OverlayView`'s equal
+ * inset on every side — `titlebar-height + padding` — so we derive it instead of
+ * measuring, which keeps the pet in place while the overlay animates in.
  */
 export function overlayLedge(petW: number): Ledge {
+  const view = viewport()
   const rem = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16
-  const inset = TITLEBAR_HEIGHT + (vw() >= 640 ? 0.875 : 0.625) * rem
+  const inset = TITLEBAR_HEIGHT + (view.width >= 640 ? 0.875 : 0.625) * rem
 
-  return { left: inset, right: Math.max(0, vw() - inset - petW), y: vh() - inset }
+  return { left: inset, right: Math.max(0, view.width - inset - petW), y: view.height - inset }
 }

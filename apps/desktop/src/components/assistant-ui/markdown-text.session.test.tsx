@@ -1,4 +1,3 @@
-// Upstream-Derived: apps/desktop/src/components/assistant-ui/markdown-text.session.test.tsx @ 9edbc68d0 (MIT)
 import { cleanup, render, screen } from '@testing-library/react'
 import { afterEach, describe, expect, it } from 'vitest'
 
@@ -8,7 +7,10 @@ import type { SessionInfo } from '@/types/openamer'
 
 import { MarkdownTextContent } from './markdown-text'
 
-function makeSession(overrides: Partial<SessionInfo> = {}): SessionInfo {
+/** The ref form the agent writes, without the `@session:` prefix. */
+const REF = 'work/20260101_abc123'
+
+function sessionFixture(overrides: Partial<SessionInfo> = {}): SessionInfo {
   return {
     ended_at: null,
     id: '20260101_abc123',
@@ -28,40 +30,43 @@ function makeSession(overrides: Partial<SessionInfo> = {}): SessionInfo {
   }
 }
 
+const renderMarkdown = (text: string) => render(<MarkdownTextContent isRunning={false} text={text} />)
+
 afterEach(() => {
   cleanup()
   $sessions.set([])
   __resetSessionLinkTitleCache()
 })
 
-// End-to-end for the agent-authored path: a bare ref in assistant markdown has
-// to survive preprocessMarkdown -> Streamdown -> MarkdownLink and come out as
+// Full pipeline for the agent-authored path: a bare ref in assistant markdown
+// has to survive preprocessMarkdown → Streamdown → MarkdownLink and come out as
 // an inline link titled after the session, not as literal text.
 describe('MarkdownTextContent session refs', () => {
   it('renders an agent-written @session ref as a link showing the session title', async () => {
-    $sessions.set([makeSession()])
+    $sessions.set([sessionFixture()])
 
-    render(<MarkdownTextContent isRunning={false} text="Context lives in @session:work/20260101_abc123 today." />)
+    renderMarkdown(`Context lives in @session:${REF} today.`)
 
-    const link = await screen.findByTitle('work/20260101_abc123')
+    const link = await screen.findByTitle(REF)
 
     expect(link.tagName).toBe('A')
     expect(link.textContent).toBe('Branch plan')
+    // The raw ref must not survive alongside the link.
     expect(screen.queryByText(/@session:/)).toBeNull()
   })
 
   it('falls back to a short id when the session is unknown', async () => {
-    render(<MarkdownTextContent isRunning={false} text="See @session:work/20260101_abc123 for context." />)
+    renderMarkdown(`See @session:${REF} for context.`)
 
-    const link = await screen.findByTitle('work/20260101_abc123')
+    const link = await screen.findByTitle(REF)
 
     expect(link.textContent).toBe('20260101…')
   })
 
   it('leaves a ref inside inline code as literal text', () => {
-    render(<MarkdownTextContent isRunning={false} text="Write `@session:work/20260101_abc123` to link a chat." />)
+    renderMarkdown(`Write \`@session:${REF}\` to link a chat.`)
 
-    expect(screen.getByText('@session:work/20260101_abc123')).toBeTruthy()
-    expect(screen.queryByTitle('work/20260101_abc123')).toBeNull()
+    expect(screen.getByText(`@session:${REF}`)).toBeTruthy()
+    expect(screen.queryByTitle(REF)).toBeNull()
   })
 })

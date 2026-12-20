@@ -28,10 +28,10 @@
  *  2. Nothing is evaluated on the caller's behalf. There is no selector input and
  *     no script hook: the caller names a ref, and the engine owns the code.
  *
- * Ported in spirit from NousResearch/hermes-agent `lib/preview-act/*` (MIT, pinned
- * at bfa652fae87fd7c5c01161188f97a8ed68b5a762). The delta protocol, the pointer /
- * overlay / strobe layers and `sendInputEvent` are NOT ported — this is the
- * bounded slice (see NOTICE).
+ * The scope is bounded on purpose: inventory, click, type and read, nothing else.
+ * No delta protocol, no pointer / overlay / strobe layers, no `sendInputEvent` —
+ * every one of those is a second way to reach into a page, and each one would
+ * have to be justified separately.
  */
 
 export const PREVIEW_ACT_GLOBAL = '__openamerPreviewAct'

@@ -1,4 +1,3 @@
-// Upstream-Derived: apps/desktop/src/app/settings/billing/use-subscription-change.ts @ 60ec6a3b8 (MIT)
 import { useQueryClient } from '@tanstack/react-query'
 import { useRef, useState } from 'react'
 
@@ -12,10 +11,11 @@ export interface DowngradeTarget {
 }
 
 /**
- * The state machine for one downgrade attempt. Modeled as a discriminated union
- * rather than four independent nullables so impossible combinations (a preview AND a
- * refusal, a "ready" with no quote) simply cannot be represented, and the panel reads
- * exactly one `kind`.
+ * One downgrade attempt is a state machine, and it is modeled as a discriminated
+ * union rather than four independent nullables so impossible combinations — a quote
+ * AND a refusal, a "ready" with no quote, a schedule that is both in flight and
+ * failed — cannot be represented at all. The panel reads exactly one `kind` and never
+ * has to cross-check the others.
  */
 export type DowngradePhase =
   | { kind: 'previewFailed'; refusal: BillingRefusal }
@@ -29,53 +29,65 @@ export interface ActiveDowngrade {
   target: DowngradeTarget
 }
 
-function invalidateBilling(queryClient: ReturnType<typeof useQueryClient>) {
+type BillingClient = ReturnType<typeof useBillingApi>
+type BillingQueries = ReturnType<typeof useQueryClient>
+
+// The two keys move together: the plan card reads `state`, the downgrade panel reads
+// `subscription`, so refreshing only one leaves the screen showing two different
+// plans.
+function refreshBilling(queries: BillingQueries) {
   return Promise.all([
-    queryClient.invalidateQueries({ queryKey: ['billing', 'state'] }),
-    queryClient.invalidateQueries({ queryKey: ['billing', 'subscription'] })
+    queries.invalidateQueries({ queryKey: ['billing', 'state'] }),
+    queries.invalidateQueries({ queryKey: ['billing', 'subscription'] })
   ])
 }
 
+// One chargeless quote round-trip, folded straight into the phase it produces — the
+// caller never sees the raw result, only a quotable attempt or a refusal to render.
+async function quotePhase(api: BillingClient, target: DowngradeTarget): Promise<DowngradePhase> {
+  const result = await api.previewSubscriptionChange(target.tierId)
+
+  return result.ok ? { kind: 'ready', preview: result.data } : { kind: 'previewFailed', refusal: result.refusal }
+}
+
 /**
- * The in-app downgrade flow: preview (chargeless quote) → confirm → schedule at
- * period end. Typed refusals surface via the shared BillingRefusalInline (which
- * drives the step-up for insufficient_scope, exactly like the auto-reload save);
- * the caller retries by clicking the same button after verifying. On a scheduled
- * success it refetches billing + subscription and calls `onScheduled`.
+ * The in-app downgrade flow: quote (chargeless preview) → confirm → schedule at period
+ * end. Refusals surface through the shared BillingRefusalInline, which drives the
+ * step-up for insufficient_scope exactly like the auto-reload save; the user retries
+ * by pressing the same button. On a scheduled success it refetches billing +
+ * subscription and calls `onScheduled`.
  *
  * The api comes from `useBillingApi`, which DEV fixtures override with a simulated
  * implementation — so this flow has no fixture/simulation awareness of its own.
  */
 export function useDowngradeFlow({ onScheduled }: { onScheduled: () => void }) {
   const api = useBillingApi()
-  const queryClient = useQueryClient()
+  const queries = useQueryClient()
   const [active, setActive] = useState<ActiveDowngrade | null>(null)
-  // Monotonic run id discards results from a superseded/cancelled attempt.
-  const runIdRef = useRef(0)
-  // Synchronous mutex: two clicks in the same tick both see active.busy === null
-  // (React hasn't committed the 'schedule' state yet), so guard on a ref too — no
-  // double schedule RPC. Cleared on every confirm() exit (below).
-  const schedulingRef = useRef(false)
+  // Every attempt carries a token. A result whose token is no longer current belongs
+  // to an attempt the user already abandoned and is dropped instead of painted.
+  const attemptRef = useRef(0)
+  // A synchronous mutex. In a single tick React has not committed 'scheduling' yet,
+  // so two clicks would both pass the phase guard and schedule twice — this ref closes
+  // that window. Cleared on every confirm() exit.
+  const lockedRef = useRef(false)
 
-  const runPreview = async (target: DowngradeTarget, runId: number) => {
-    const result = await api.previewSubscriptionChange(target.tierId)
+  const runQuote = async (target: DowngradeTarget, attempt: number) => {
+    const phase = await quotePhase(api, target)
 
-    if (runIdRef.current !== runId) {
+    if (attemptRef.current !== attempt) {
       return
     }
 
-    setActive({
-      phase: result.ok ? { kind: 'ready', preview: result.data } : { kind: 'previewFailed', refusal: result.refusal },
-      target
-    })
+    setActive({ phase, target })
   }
 
   const begin = (target: DowngradeTarget) => {
-    const runId = runIdRef.current + 1
+    attemptRef.current += 1
+    const attempt = attemptRef.current
 
-    runIdRef.current = runId
     setActive({ phase: { kind: 'previewing' }, target })
-    void runPreview(target, runId)
+    void runQuote(target, attempt)
   }
 
   const retryPreview = () => {
@@ -85,64 +97,71 @@ export function useDowngradeFlow({ onScheduled }: { onScheduled: () => void }) {
   }
 
   const confirm = async () => {
-    // Only a quoted state (ready, or a failed schedule being retried) can commit.
-    if (!active || schedulingRef.current || (active.phase.kind !== 'ready' && active.phase.kind !== 'scheduleFailed')) {
+    if (!active || lockedRef.current) {
       return
     }
 
-    schedulingRef.current = true
+    // Only a quoted attempt can commit: a fresh quote, or one whose schedule already
+    // failed and is being retried against the same quote.
+    if (active.phase.kind !== 'ready' && active.phase.kind !== 'scheduleFailed') {
+      return
+    }
+
+    lockedRef.current = true
     const { target } = active
     const { preview } = active.phase
-    const runId = runIdRef.current + 1
+    attemptRef.current += 1
+    const attempt = attemptRef.current
 
-    runIdRef.current = runId
     setActive({ phase: { kind: 'scheduling', preview }, target })
 
     const result = await api.scheduleSubscriptionChange(target.tierId)
-    schedulingRef.current = false
+    lockedRef.current = false
 
-    if (runIdRef.current !== runId) {
+    if (attemptRef.current !== attempt) {
       return
     }
 
     if (!result.ok) {
       // A refusal (e.g. insufficient_scope → step-up) leaves the panel open in
       // scheduleFailed, so the same button becomes a manual "Try again" AFTER the
-      // user elevates. We deliberately do NOT auto-replay the mutation on step-up
-      // success — this matches the auto-reload save's manual-retry pattern.
+      // user elevates. Replaying the mutation automatically once step-up succeeds is
+      // deliberately avoided — it matches the auto-reload save's manual-retry
+      // pattern.
       setActive({ phase: { kind: 'scheduleFailed', preview, refusal: result.refusal }, target })
 
       return
     }
 
-    await invalidateBilling(queryClient)
+    await refreshBilling(queries)
     setActive(null)
     onScheduled()
   }
 
   const cancel = () => {
-    runIdRef.current += 1
+    attemptRef.current += 1
     setActive(null)
   }
 
-  // True only while the mutating RPC (schedule) is in flight — used to lock out
-  // every other Downgrade tile + Back while one change is committing (the server
-  // also 409s overlapping mutations per-org, so this is UI honesty, not the only
-  // defense).
+  // True only while the mutating RPC (schedule) is in flight. Callers use it to lock
+  // out every other Downgrade tile and Back while one change is committing; the server
+  // also 409s overlapping mutations per org, so this is UI honesty rather than the only
+  // defense.
   const mutating = active?.phase.kind === 'scheduling'
 
   return { active, begin, cancel, confirm, mutating, retryPreview }
 }
 
 /**
- * The undo for a scheduled downgrade / cancellation: a chargeless
- * `subscription.resume` (no confirm step) that refetches on success. A refusal
- * (e.g. insufficient_scope → step-up) surfaces via `refusal`. The api (real or the
- * DEV-fixture simulation) comes from `useBillingApi`.
+ * The undo for a scheduled downgrade or cancellation: a chargeless
+ * `subscription.resume`, with no confirm step, that refetches on success. A refusal
+ * (insufficient_scope → step-up) surfaces through `refusal` so the caller renders the
+ * same inline notice as the rest of billing. The api — real, or the DEV-fixture
+ * simulation — comes from `useBillingApi`.
  */
 export function useResumeFlow() {
   const api = useBillingApi()
-  const queryClient = useQueryClient()
+  const queries = useQueryClient()
   const [busy, setBusy] = useState(false)
   const [refusal, setRefusal] = useState<BillingRefusal | null>(null)
   const runningRef = useRef(false)
@@ -159,7 +178,7 @@ export function useResumeFlow() {
     const result = await api.resumeSubscription()
 
     if (!result.ok) {
-      // Refusal → unlock immediately so the user can retry / step up.
+      // A refusal unlocks immediately: the user has to be able to retry or step up.
       runningRef.current = false
       setBusy(false)
       setRefusal(result.refusal)
@@ -167,9 +186,9 @@ export function useResumeFlow() {
       return
     }
 
-    // Success → hold the lock (Undo stays disabled) THROUGH the refetch, so the
-    // button never re-enables against the stale, still-pending card.
-    await invalidateBilling(queryClient)
+    // Success holds the lock (Undo stays disabled) THROUGH the refetch, so the button
+    // never re-enables against the stale, still-pending card.
+    await refreshBilling(queries)
     runningRef.current = false
     setBusy(false)
   }

@@ -51,7 +51,12 @@ def _find_sft():
 BASE = os.environ.get("BASE_MODEL", "Qwen/Qwen3.5-2B")
 DATA = _find_sft()
 OUT = "/kaggle/working/adapter"
-MAX_LEN = 1024
+# The v9 run trained at 1024 and both arms came back degenerate: agent traces
+# are longer than 1024 tokens, so every long trace was cut mid-thought and the
+# model learned to continue a severed conversation. 4096 is the floor that keeps
+# a full tool-call trace intact; the distribution is MEASURED below and recorded
+# in the manifest, so the next run is tuned from data rather than from a guess.
+MAX_LEN = int(os.environ.get("MAX_LEN", "4096"))
 
 
 def log(msg):
@@ -81,13 +86,44 @@ log("sample:\n" + ds[0]["text"][:400])
 
 
 def tokenize(batch):
-    enc = tok(batch["text"], truncation=True, max_length=MAX_LEN, padding=False)
-    # labels are derived by the collator from input_ids
-    return enc
+    # Deliberately WITHOUT truncation: a cut encode cannot report the length
+    # distribution, and the distribution is what justifies max_len. Truncation is
+    # applied below, after the numbers exist.
+    return tok(batch["text"], truncation=False, padding=False)
 
 
 ds = ds.map(tokenize, batched=True, remove_columns=["text"])
-log(f"tokenized: {len(ds)} samples, avg tokens ~{sum(len(x) for x in ds['input_ids'])/len(ds):.0f}")
+
+_lens = sorted(len(x) for x in ds["input_ids"])
+
+
+def _pct(p: float) -> int:
+    return _lens[min(len(_lens) - 1, int(len(_lens) * p))]
+
+
+_over = sum(1 for n in _lens if n > MAX_LEN)
+TOKEN_STATS = {
+    "max_len": MAX_LEN,
+    "tokens_mean": round(sum(_lens) / len(_lens)),
+    "tokens_p50": _pct(0.50),
+    "tokens_p95": _pct(0.95),
+    "tokens_p99": _pct(0.99),
+    "tokens_max": _lens[-1],
+    "examples_over_max_len": _over,
+    "over_max_len_share": round(_over / len(_lens), 4),
+}
+# Printed on one line so the number survives in the kernel log, which is the only
+# record of a Kaggle run once the notebook is closed.
+log("TOKEN_STATS " + json.dumps(TOKEN_STATS))
+if _over:
+    log("WARNING %d/%d examples (%.1f%%) exceed max_len=%d; their tail is cut"
+        % (_over, len(_lens), 100.0 * _over / len(_lens), MAX_LEN))
+
+ds = ds.map(
+    lambda b: {"input_ids": [ids[:MAX_LEN] for ids in b["input_ids"]]},
+    batched=True,
+)
+log(f"tokenized: {len(ds)} samples, avg kept ~{sum(len(x) for x in ds['input_ids'])/len(ds):.0f}")
 
 model = AutoModelForCausalLM.from_pretrained(
     BASE, torch_dtype=torch.float32, device_map="auto", trust_remote_code=True
@@ -108,8 +144,11 @@ model.print_trainable_parameters()
 args = TrainingArguments(
     output_dir="/kaggle/working/checkpoints",
     num_train_epochs=3,
-    per_device_train_batch_size=2,
-    gradient_accumulation_steps=8,
+    # 4096 tokens needs half the batch of 1024 to stay inside the same
+    # activation budget (fp32 weights alone are 8 GiB of a 16 GiB T4); the
+    # effective batch stays 16.
+    per_device_train_batch_size=1,
+    gradient_accumulation_steps=16,
     learning_rate=1e-4,
     lr_scheduler_type="cosine",
     warmup_steps=40,
@@ -122,7 +161,11 @@ args = TrainingArguments(
     max_grad_norm=1.0,
     optim="adamw_torch",
     logging_steps=10,
-    save_strategy="no",
+    # "no" means one crash costs the whole run. Step checkpoints bound that to
+    # minutes; save_total_limit keeps the disk image small.
+    save_strategy="steps",
+    save_steps=200,
+    save_total_limit=1,
     report_to=[],
     remove_unused_columns=False,
     gradient_checkpointing=True,
@@ -169,8 +212,8 @@ manifest = {
     "global_step": int(result.global_step),
     "lora_r": 16,
     "lora_alpha": 32,
-    "max_len": MAX_LEN,
     "dtype": "float32",
+    **TOKEN_STATS,
     "nan_tensors": len(_all_nan),
 }
 with open(os.path.join(OUT, "training_manifest.json"), "w", encoding="utf-8") as fh:

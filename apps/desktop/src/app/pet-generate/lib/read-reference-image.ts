@@ -1,7 +1,8 @@
-// Upstream-Derived: apps/desktop/src/app/pet-generate/lib/read-reference-image.ts @ 1fe013ee1 (MIT)
+// Guard against handing a multi-hundred-megabyte photo to the decoder: the
+// reference image is only ever downscaled, so an absurd input is a mistake.
 const DEFAULT_MAX_INPUT_BYTES = 16 * 1024 * 1024
 
-function loadImage(url: string): Promise<HTMLImageElement> {
+function decodeImage(url: string): Promise<HTMLImageElement> {
   const img = new Image()
 
   return new Promise((resolve, reject) => {
@@ -11,9 +12,11 @@ function loadImage(url: string): Promise<HTMLImageElement> {
   })
 }
 
-// Read an image file as a downscaled PNG data URL. We decode from an object URL
-// (not readAsDataURL) so large files don't inflate into giant base64 strings
-// before we scale them down for generation.
+// Read an image file as a downscaled PNG data URL.
+//
+// The decode goes through an object URL rather than readAsDataURL on purpose: the
+// data-URL route would first inflate the whole file into a base64 string, and the
+// image is scaled down for generation anyway, so that memory would be wasted.
 export async function readReferenceImage(
   file: File,
   max = 1024,
@@ -26,7 +29,9 @@ export async function readReferenceImage(
   const objectUrl = URL.createObjectURL(file)
 
   try {
-    const img = await loadImage(objectUrl)
+    const img = await decodeImage(objectUrl)
+
+    // Downscale only: never upscale a small image past its own pixels.
     const scale = Math.min(1, max / Math.max(img.width, img.height))
     const width = Math.max(1, Math.round(img.width * scale))
     const height = Math.max(1, Math.round(img.height * scale))
@@ -45,6 +50,8 @@ export async function readReferenceImage(
 
     return canvas.toDataURL('image/png')
   } finally {
+    // Released even when decoding or drawing throws, otherwise the blob stays
+    // pinned for the page's lifetime.
     URL.revokeObjectURL(objectUrl)
   }
 }

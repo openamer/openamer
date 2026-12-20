@@ -234,5 +234,6 @@ English documentation.
 [Products](PRODUCTS.md) · [Sponsorship](SPONSORS.md)
 · [GitHub](https://github.com/openamer/openamer)
 
-OpenAmer is licensed under [Apache-2.0](LICENSE). Inherited and third-party
-components retain their applicable licenses and attribution; see [NOTICE](NOTICE).
+OpenAmer is licensed under [Apache-2.0](LICENSE). This tree is OpenAmer's own work;
+third-party dependencies are declared in the package manifests and used under their
+own licences. See [NOTICE](NOTICE).

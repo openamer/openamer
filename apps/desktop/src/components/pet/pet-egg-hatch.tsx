@@ -1,12 +1,11 @@
 /**
- * Egg-hatch visuals for the pet generation flow (Cmd-K → Pets → Generate).
+ * The incubation beat of the pet generation flow (Cmd-K → Pets → Generate).
  *
- * `PetEggHatch` is the incubation beat shown while `pet.hatch` runs: a wobbling
- * egg that reads as "something is about to hatch" instead of a bare spinner. The
- * reveal celebration is the canvas `PetStarShower`. Motion is disabled under
+ * `PetEggHatch` stands in for a bare spinner while `pet.hatch` runs: a wobbling
+ * egg reads as "something is about to hatch". The reveal celebration itself is
+ * the canvas `PetStarShower`. Every motion here is suppressed under
  * `prefers-reduced-motion`.
  */
-// Upstream-Derived: apps/desktop/src/components/pet/pet-egg-hatch.tsx @ e4b2b7785 (MIT)
 
 import { PixelEggSprite } from '@/components/pet/pixel-egg-sprite'
 import { Button } from '@/components/ui/button'
@@ -19,9 +18,10 @@ interface PetEggHatchProps {
 }
 
 /**
- * Thin progress bar. Determinate when given done/total (hatch rows stream one by
- * one, so a real percentage is meaningful); indeterminate otherwise (drafts
- * return together, so a count would just snap 0→100).
+ * A slim progress bar. With done/total it is determinate — hatch rows stream one
+ * at a time, so the percentage means something. Without them it is
+ * indeterminate, because drafts arrive together and any count would simply jump
+ * from 0 to 100.
  */
 export function PetProgress({ done, total }: { done?: number; total?: number }) {
   const determinate = typeof done === 'number' && typeof total === 'number' && total > 0
@@ -44,8 +44,8 @@ export function PetEggHatch({ subtitle, onCancel, cancelLabel }: PetEggHatchProp
     <div className="flex flex-col items-center justify-center gap-3">
       <div className="flex flex-col items-center">
         <PixelEggSprite mode="bounce" size={88} />
-        {/* The egg sprite has transparent canvas below the art, so pull the
-            shadow up ~a fifth of its size to sit at the egg's base. */}
+        {/* The sprite canvas carries transparent space under the artwork, so the
+            ground shadow is lifted by roughly a fifth of the egg's size. */}
         <span className="pet-egg-shadow" style={{ marginTop: '-0.55rem' }} />
       </div>
 

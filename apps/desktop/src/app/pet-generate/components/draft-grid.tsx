@@ -1,4 +1,3 @@
-// Upstream-Derived: apps/desktop/src/app/pet-generate/components/draft-grid.tsx @ 6b3ea2cea (MIT)
 import { PixelEggSprite } from '@/components/pet/pixel-egg-sprite'
 import { Button } from '@/components/ui/button'
 import { Codicon } from '@/components/ui/codicon'
@@ -21,6 +20,18 @@ interface DraftGridProps {
   selected: number | null
 }
 
+interface DraftCellProps {
+  draft: { index: number; dataUri: string } | null
+  generating: boolean
+  onRemix: (draft: { index: number; dataUri: string }) => void
+  onSelect: (index: number) => void
+  remixLabel: string
+  /** Position in the row; the egg sprite picks its variant from this. */
+  seat: number
+  selected: number | null
+}
+
+/** The four-up preview of generated looks, plus Hatch / Remix / Cancel. */
 export function DraftGrid({
   drafts,
   generating,
@@ -33,9 +44,12 @@ export function DraftGrid({
 }: DraftGridProps) {
   const { t } = useI18n()
   const copy = t.commandCenter.generatePet
+  const landed = Math.min(drafts.length, VARIANT_COUNT)
 
-  const slots = generating
-    ? Array.from({ length: VARIANT_COUNT }, (_, i) => drafts.find(draft => draft.index === i) ?? null)
+  // While generating, the grid stays a fixed row of four seats so each arriving
+  // draft fills its own slot instead of reflowing the row around it.
+  const seats: ({ index: number; dataUri: string } | null)[] = generating
+    ? Array.from({ length: VARIANT_COUNT }, (_, seat) => drafts.find(draft => draft.index === seat) ?? null)
     : drafts
 
   return (
@@ -45,73 +59,27 @@ export function DraftGrid({
           {copy.generating}
         </span>
         <span className="tabular-nums">
-          {Math.min(drafts.length, VARIANT_COUNT)}/{VARIANT_COUNT}
+          {landed}/{VARIANT_COUNT}
         </span>
       </div>
 
       <div className="grid grid-cols-2 gap-2">
-        {slots.map((draft, i) => {
-          // A streamed draft is selectable immediately — even mid-generation —
-          // so the user can commit to one without waiting for the rest.
-          const isSelected = draft != null && selected === draft.index
-
-          return (
-            <div className="group relative aspect-[192/208]" key={draft ? `draft-${draft.index}` : `slot-${i}`}>
-              <button
-                className={cn(
-                  'absolute inset-0 flex items-center justify-center overflow-hidden',
-                  selectableCardClass({ active: isSelected, prominent: true })
-                )}
-                disabled={draft == null}
-                onClick={() => draft != null && onSelect(draft.index)}
-                type="button"
-              >
-                {draft != null ? (
-                  // Hatches into place as each draft streams back.
-                  <img
-                    alt=""
-                    className="pet-reveal size-full object-contain p-1.5"
-                    draggable={false}
-                    src={draft.dataUri}
-                  />
-                ) : (
-                  // Incubating: a creme egg bouncing on its contact shadow.
-                  <div className="relative z-10 flex flex-col items-center">
-                    <PixelEggSprite index={i} mode="bounce" size={48} />
-                    <span className="pet-egg-shadow pet-egg-shadow--sm" style={{ marginTop: '-0.3rem' }} />
-                  </div>
-                )}
-              </button>
-
-              {/* Remix: branch a new round off this look. Revealed on hover/focus. */}
-              {draft != null && !generating && (
-                <Tip label={copy.remix}>
-                  <Button
-                    aria-label={copy.remix}
-                    className={cn(
-                      'absolute right-1 top-1 z-20',
-                      'text-(--ui-text-tertiary) opacity-10 transition',
-                      'hover:bg-transparent hover:text-foreground focus-visible:opacity-100 group-hover:opacity-100'
-                    )}
-                    onClick={event => {
-                      event.stopPropagation()
-                      onRemix(draft)
-                    }}
-                    size="icon-xs"
-                    type="button"
-                    variant="ghost"
-                  >
-                    <Codicon name="git-branch" size={12} />
-                  </Button>
-                </Tip>
-              )}
-            </div>
-          )
-        })}
+        {seats.map((draft, seat) => (
+          <DraftCell
+            draft={draft}
+            generating={generating}
+            key={draft ? `draft-${draft.index}` : `slot-${seat}`}
+            onRemix={onRemix}
+            onSelect={onSelect}
+            remixLabel={copy.remix}
+            seat={seat}
+            selected={selected}
+          />
+        ))}
       </div>
 
-      {/* Same abort/go-back text link in both states (sits right under the grid);
-          once drafts land, the full-width Hatch drops in below it. */}
+      {/* The same abort/go-back text link in both states, sitting right under
+          the grid; once drafts land the full-width Hatch drops in below it. */}
       <Button className="self-center" onClick={onCancel} size="xs" variant="text">
         {t.common.cancel}
       </Button>
@@ -120,6 +88,66 @@ export function DraftGrid({
           <PawPrint />
           {copy.hatch}
         </Button>
+      )}
+    </div>
+  )
+}
+
+/** One preview tile: the draft image, or a bouncing egg while it incubates. */
+function DraftCell({ draft, generating, onRemix, onSelect, remixLabel, seat, selected }: DraftCellProps) {
+  // A streamed draft becomes selectable the moment it lands — even mid-run — so
+  // the user can commit to one without waiting for the rest of the row.
+  const isSelected = draft != null && selected === draft.index
+
+  return (
+    <div className="group relative aspect-[192/208]">
+      <button
+        className={cn(
+          'absolute inset-0 flex items-center justify-center overflow-hidden',
+          selectableCardClass({ active: isSelected, prominent: true })
+        )}
+        disabled={draft == null}
+        onClick={() => draft != null && onSelect(draft.index)}
+        type="button"
+      >
+        {draft != null ? (
+          // Hatches into place as each draft streams back.
+          <img
+            alt=""
+            className="pet-reveal size-full object-contain p-1.5"
+            draggable={false}
+            src={draft.dataUri}
+          />
+        ) : (
+          // Incubating: a creme egg bouncing on its contact shadow.
+          <div className="relative z-10 flex flex-col items-center">
+            <PixelEggSprite index={seat} mode="bounce" size={48} />
+            <span className="pet-egg-shadow pet-egg-shadow--sm" style={{ marginTop: '-0.3rem' }} />
+          </div>
+        )}
+      </button>
+
+      {/* Remix branches a fresh round off this look; revealed on hover/focus. */}
+      {draft != null && !generating && (
+        <Tip label={remixLabel}>
+          <Button
+            aria-label={remixLabel}
+            className={cn(
+              'absolute right-1 top-1 z-20',
+              'text-(--ui-text-tertiary) opacity-10 transition',
+              'hover:bg-transparent hover:text-foreground focus-visible:opacity-100 group-hover:opacity-100'
+            )}
+            onClick={event => {
+              event.stopPropagation()
+              onRemix(draft)
+            }}
+            size="icon-xs"
+            type="button"
+            variant="ghost"
+          >
+            <Codicon name="git-branch" size={12} />
+          </Button>
+        </Tip>
       )}
     </div>
   )

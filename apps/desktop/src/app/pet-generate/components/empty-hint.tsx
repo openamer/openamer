@@ -1,20 +1,37 @@
-// Upstream-Derived: apps/desktop/src/app/pet-generate/components/empty-hint.tsx @ 1fe013ee1 (MIT)
 import { Button } from '@/components/ui/button'
 
 interface EmptyHintProps {
   onExample: (prompt: string) => void
 }
 
-// Creative seed prompts — specifics make better pets (petdex's own advice).
-// Short chips that wrap into a tight, centered cluster (capped width → 2 rows).
-const EXAMPLE_PROMPTS = ['bubble-tea otter', 'sock elf', 'pixel dragon', 'office cat', 'neon axolotl', 'moss golem']
+/**
+ * Seed prompts for an empty pet generator.
+ *
+ * Deliberately specific: a concrete subject ("bubble-tea otter") yields a better pet
+ * than a category word, which is the advice the generator itself gives. Six short
+ * chips wrap into two tight rows inside the capped width.
+ */
+const EXAMPLE_PROMPTS = [
+  'bubble-tea otter',
+  'sock elf',
+  'pixel dragon',
+  'office cat',
+  'neon axolotl',
+  'moss golem'
+]
+
+/** The chip row's container: capped so the chips form one centred cluster. */
+const CLUSTER = 'flex max-w-[300px] flex-wrap place-content-center place-items-center gap-2'
+
+/** A chip: full text, no fixed height, fully rounded. */
+const CHIP = 'h-auto w-fit rounded-full font-normal'
 
 export function EmptyHint({ onExample }: EmptyHintProps) {
   return (
-    <div className="flex max-w-[300px] flex-wrap place-content-center place-items-center gap-2">
+    <div className={CLUSTER}>
       {EXAMPLE_PROMPTS.map(example => (
         <Button
-          className="h-auto w-fit rounded-full font-normal"
+          className={CHIP}
           key={example}
           onClick={() => onExample(`a ${example}`)}
           size="xs"

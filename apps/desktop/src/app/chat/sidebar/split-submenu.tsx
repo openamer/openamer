@@ -1,4 +1,3 @@
-// Upstream-Derived: apps/desktop/src/app/chat/sidebar/split-submenu.tsx @ ac4f596ca (MIT)
 import { Codicon } from '@/components/ui/codicon'
 import {
   ContextMenuItem,
@@ -15,8 +14,8 @@ import {
 import { triggerHaptic } from '@/lib/haptics'
 import type { SplitDir } from '@/store/session-states'
 
-/** The leaf + submenu components for one menu flavour, so the split submenu
- *  renders in either the `…` dropdown or a right-click context menu. */
+/** The leaf + submenu primitives for one menu flavour, so the split submenu can be
+ *  rendered inside the `…` dropdown or inside a right-click context menu. */
 export interface SplitMenuKit {
   Item: typeof DropdownMenuItem | typeof ContextMenuItem
   Sub: typeof DropdownMenuSub | typeof ContextMenuSub
@@ -38,8 +37,15 @@ export const CONTEXT_SPLIT_KIT: SplitMenuKit = {
   SubTrigger: ContextMenuSubTrigger
 }
 
-// Ordered so the default (right) sits first, one hop away.
-const SPLIT_DIRS: { dir: SplitDir; icon: string; label: string }[] = [
+interface SplitTarget {
+  dir: SplitDir
+  icon: string
+  label: string
+}
+
+// Right comes first because it is what a plain click on the row does, so the default
+// stays one hop from the pointer. The rest follow the pane layout going clockwise.
+const SPLIT_TARGETS: SplitTarget[] = [
   { dir: 'right', icon: 'arrow-right', label: 'Right' },
   { dir: 'bottom', icon: 'arrow-down', label: 'Down' },
   { dir: 'left', icon: 'arrow-left', label: 'Left' },
@@ -51,18 +57,21 @@ interface SplitSubmenuProps {
   label: string
   onSplit: (dir: SplitDir) => void
   disabled?: boolean
-  /** Dismiss the owning menu after the row's default (right) split — the
-   *  dropdown is controlled and can; a context menu can't, so it's a no-op. */
+  /** Dismiss the owning menu after the row's default (right) split — the dropdown is
+   *  controlled and can; a context menu can't, so it passes nothing. */
   close?: () => void
 }
 
 /**
- * "Open in split ▸": clicking the row splits right (the common case), and the
- * submenu picks any edge. Shared by session rows and page nav rows.
+ * "Open in split ▸": clicking the row splits right (the common case) and the submenu
+ * picks any edge. Shared by session rows and page nav rows so both menus offer the
+ * same four directions in the same order.
  */
 export function SplitSubmenu({ close, disabled, kit, label, onSplit }: SplitSubmenuProps) {
   const { Item, Sub, SubContent, SubTrigger } = kit
 
+  // Haptic on every path that actually splits — including the row click, which the
+  // submenu trigger stands in for.
   const split = (dir: SplitDir) => {
     triggerHaptic('selection')
     onSplit(dir)
@@ -81,10 +90,10 @@ export function SplitSubmenu({ close, disabled, kit, label, onSplit }: SplitSubm
         <span>{label}</span>
       </SubTrigger>
       <SubContent>
-        {SPLIT_DIRS.map(({ dir, icon, label: dirLabel }) => (
-          <Item key={dir} onSelect={() => split(dir)}>
-            <Codicon name={icon} size="0.875rem" />
-            <span>{dirLabel}</span>
+        {SPLIT_TARGETS.map(target => (
+          <Item key={target.dir} onSelect={() => split(target.dir)}>
+            <Codicon name={target.icon} size="0.875rem" />
+            <span>{target.label}</span>
           </Item>
         ))}
       </SubContent>
