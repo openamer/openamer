@@ -1,6 +1,8 @@
 # OpenAmer ASI Core
 
-**5 native model tools · 10 subsystem heartbeat · 16/16 ASI capabilities proven · CLI · A2A Mesh**
+> **Correction, measured 2026-12-20.** Four claims on this page do not survive measurement: the heartbeat state file `memory/asi_heartbeat.json` holds **14** subsystems (not 10); the cron fleet is **175 jobs, 100 enabled** (the heartbeat did not replace 84); the capability audit `capability_inventory.json` reports **26 of 28** working — 1 partial, 0 broken, 1 blocked (not 16/16 proven); and the A2A transport is a **single-node prototype** whose peer set is empty (not a global mesh). The page below is otherwise kept as written on 2026-09-25.
+
+**5 native model tools · one heartbeat over 14 subsystems · 26/28 capabilities working (audit 2026-12-20) · CLI · single-node A2A prototype**
 
 ---
 
@@ -38,7 +40,7 @@ OpenAmer ASI Core is an integrated superintelligence subsystem that runs in-proc
 
 ## ASI Heartbeat
 
-One cron job replaces **84 separate cron jobs**. The heartbeat ticks every 5 minutes and executes each subsystem when its cadence is due.
+The heartbeat is one loop that ticks **14** subsystems (`memory/asi_heartbeat.json`, measured 2026-12-20) every 5 minutes and executes each subsystem when its cadence is due. The cron fleet still runs alongside it: **175 jobs, 100 enabled**.
 
 | Subsystem | Cadence | Function |
 |---|---|---|
@@ -53,9 +55,11 @@ One cron job replaces **84 separate cron jobs**. The heartbeat ticks every 5 min
 | Infra | 30m | Environment checks, model sync, browser watchdog |
 | Meta | 60m | Self-reflection, goal engine, domain mastery, research |
 
+The table lists 10 of the **14** subsystems recorded in `memory/asi_heartbeat.json`; the other four are `a2a_server`, `desktop`, `cognition`, `si_core` (measured 2026-12-20).
+
 The heartbeat state is stored in `memory/asi_heartbeat.json` and persists across cron cycles.
 
-## 16/16 ASI Capabilities
+## The 16 ASI capability areas (status: see the correction above)
 
 | # | Capability | Status | ASI Tool |
 |---|---|---|---|
@@ -103,9 +107,9 @@ openamer asi heartbeat --tick --force            # execute all now
 openamer asi heartbeat --tick --system learning  # just one subsystem
 ```
 
-## A2A Global Mesh
+## A2A transport — single-node prototype
 
-Every OpenAmer instance can communicate with every other instance in real-time:
+A signed peer card and the ask/answer transport exist; the peer set holds one node today (measured 2026-12-20). Example:
 
 ```bash
 # Start your A2A server
