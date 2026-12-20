@@ -148,11 +148,11 @@ export function PluginsTab({ query }: { query: string }) {
           onClick={() => install.mutate(identifier.trim())}
           size="sm"
         >
-          <Codicon name={install.isPending ? 'loading~spin' : 'cloud-download'} size="0.85rem" />
+          <Codicon name={install.isPending ? 'loading' : 'cloud-download'} size="0.85rem" spinning={install.isPending} />
           {t.skills.pluginsInstall}
         </Button>
         <Button disabled={rescan.isPending} onClick={() => rescan.mutate()} size="sm" variant="ghost">
-          <Codicon name={rescan.isPending ? 'loading~spin' : 'refresh'} size="0.85rem" />
+          <Codicon name={rescan.isPending ? 'loading' : 'refresh'} size="0.85rem" spinning={rescan.isPending} />
           {t.skills.pluginsRescan}
         </Button>
       </div>
@@ -196,7 +196,7 @@ export function PluginsTab({ query }: { query: string }) {
               size="sm"
               variant="outline"
             >
-              <Codicon name={discover.isPending ? 'loading~spin' : 'search'} size="0.85rem" />
+              <Codicon name={discover.isPending ? 'loading' : 'search'} size="0.85rem" spinning={discover.isPending} />
               {t.skills.pluginsDiscoverAction(needle)}
             </Button>
           )}
