@@ -45,7 +45,7 @@ export const af = defineLocale({
     update: 'Opdateer',
     on: 'Aan',
     off: 'Af',
-    tryHint: term => `Probeer “${term}”`,
+    tryHint: term => `Probeer “${term}”`
   },
   fileMenu: {
     revealFinder: 'Wys in Finder',
@@ -60,7 +60,7 @@ export const af = defineLocale({
     renameLabel: 'Nuwe naam',
     deleteBody: 'Dit sal na die Asblik geskuif word — jy kan dit daarvandaan herstel.',
     pathCopied: 'Pad gekopieer',
-    deleteTitle: name => `Vee ${name} uit?`,
+    deleteTitle: name => `Vee ${name} uit?`
   },
   boot: {
     ready: 'OpenAmer Desktop is gereed',
@@ -69,7 +69,7 @@ export const af = defineLocale({
       loadingSettings: 'Laai OpenAmer-instellings',
       loadingSessions: 'Laai onlangse sessies',
       startingDesktopConnection: 'Begin lessenaarverbinding',
-      startingOpenAmerDesktop: 'Begin OpenAmer Desktop…',
+      startingOpenAmerDesktop: 'Begin OpenAmer Desktop…'
     },
     errors: {
       backgroundExited: 'OpenAmer-agtergrondproses het afgesluit.',
@@ -78,22 +78,25 @@ export const af = defineLocale({
       desktopBootFailed: 'Lessenaar-opstart het misluk',
       gatewayConnectionLost: 'Verbinding met die gateway verloor',
       gatewaySignInRequired: 'Gateway-aanmelding vereis',
-      ipcBridgeUnavailable: 'Lessenaar-IPC-brug is nie beskikbaar nie.',
+      ipcBridgeUnavailable: 'Lessenaar-IPC-brug is nie beskikbaar nie.'
     },
     failure: {
       title: 'OpenAmer kon nie begin nie',
-      description: 'Die agtergrond-gateway het nie opgekom nie. Probeer een van die herstelstappe hieronder. Niks hier verwyder jou gesprekke of instellings nie.',
+      description:
+        'Die agtergrond-gateway het nie opgekom nie. Probeer een van die herstelstappe hieronder. Niks hier verwyder jou gesprekke of instellings nie.',
       remoteTitle: 'Afgeleë-gateway-aanmelding vereis',
-      remoteDescription: 'Jou afgeleë gateway-sessie het verval. Meld weer aan om te herverbind. Niks hier verwyder jou gesprekke of instellings nie.',
+      remoteDescription:
+        'Jou afgeleë gateway-sessie het verval. Meld weer aan om te herverbind. Niks hier verwyder jou gesprekke of instellings nie.',
       retry: 'Probeer weer',
       repairInstall: 'Herstel installasie',
       useLocalGateway: 'Gebruik plaaslike gateway',
       gatewaySettings: 'Gateway-instellings',
       back: 'Terug',
       openLogs: 'Maak logs oop',
-      repairHint: 'Herstel voer die installeerder weer uit en kan \'n paar minute duur op \'n nuwe masjien.',
+      repairHint: "Herstel voer die installeerder weer uit en kan 'n paar minute duur op 'n nuwe masjien.",
       signOutAndSignIn: 'Meld af & meld aan',
-      remoteFailureHint: 'Kontroleer die gateway-URL en aanmelding onder Gateway-instellings, of skakel oor na die plaaslike gateway.',
+      remoteFailureHint:
+        'Kontroleer die gateway-URL en aanmelding onder Gateway-instellings, of skakel oor na die plaaslike gateway.',
       hideRecentLogs: 'Versteek onlangse logs',
       showRecentLogs: 'Wys onlangse logs',
       signedInTitle: 'Aangemeld',
@@ -103,10 +106,11 @@ export const af = defineLocale({
       signInFailed: 'Aanmelding misluk',
       signInToRemoteGateway: 'Meld aan by afgeleë gateway',
       identityProvider: 'jou identiteitsverskaffer',
-      remoteSignInHint: signInLabel => `Teken uit die gestoorde afstand-blaaier-sessie, en maak dan ${signInLabel} oop. Gebruik die plaaslike gateway om na die gebundelde backend te skakel.`,
-      signInWithProvider: provider => `Teken in met ${provider}`,
+      remoteSignInHint: signInLabel =>
+        `Teken uit die gestoorde afstand-blaaier-sessie, en maak dan ${signInLabel} oop. Gebruik die plaaslike gateway om na die gebundelde backend te skakel.`,
+      signInWithProvider: provider => `Teken in met ${provider}`
     },
-    desktopBootFailedWithMessage: message => `Desktop-boot het misluk: ${message}`,
+    desktopBootFailedWithMessage: message => `Desktop-boot het misluk: ${message}`
   },
   notifications: {
     region: 'Kennisgewings',
@@ -118,7 +122,8 @@ export const af = defineLocale({
     copyDetail: 'Kopieer detail',
     copyDetailFailed: 'Kon nie kennisgewingdetail kopieer nie',
     backendOutOfDateTitle: 'Backend verouderd',
-    backendOutOfDateMessage: 'Jou OpenAmer-backend is ouer as hierdie desktop-bou en werk dalk nie korrek nie. Dateer op om hulle te belyn.',
+    backendOutOfDateMessage:
+      'Jou OpenAmer-backend is ouer as hierdie desktop-bou en werk dalk nie korrek nie. Dateer op om hulle te belyn.',
     installMethodUnsupportedTitle: 'Onondersteunde installasiemetode',
     updateOpenAmer: 'Dateer OpenAmer op',
     updateReadyTitle: 'Opdatering gereed',
@@ -127,11 +132,12 @@ export const af = defineLocale({
       elevenLabsNeedsKey: 'ElevenLabs STT benodig ELEVENLABS_API_KEY.',
       elevenLabsRejectedKey: 'ElevenLabs het die API-sleutel verwerp (401).',
       gatewayAuthFailed: 'Gateway-verifikasie het misluk — kontroleer jou API_SERVER_KEY.',
-      methodNotAllowed: 'Die lessenaar-agterkant het daardie versoek verwerp (405 Method Not Allowed). Probeer OpenAmer Desktop herbegin.',
+      methodNotAllowed:
+        'Die lessenaar-agterkant het daardie versoek verwerp (405 Method Not Allowed). Probeer OpenAmer Desktop herbegin.',
       microphonePermission: 'Mikrofoontoestemming is geweier.',
       openaiRejectedApiKey: 'OpenAI het die API-sleutel verwerp.',
       openaiTtsNeedsKey: 'OpenAI TTS benodig VOICE_TOOLS_OPENAI_KEY of OPENAI_API_KEY.',
-      openaiRejectedApiKeyWithStatus: status => `OpenAI het die API-sleutel verwerp (${status} invalid_api_key).`,
+      openaiRejectedApiKeyWithStatus: status => `OpenAI het die API-sleutel verwerp (${status} invalid_api_key).`
     },
     voice: {
       configureSpeechToText: 'Stel spraak-na-teks in om stemmodus te gebruik.',
@@ -139,7 +145,7 @@ export const af = defineLocale({
       microphoneAccessDenied: 'Mikrofoontoegang is geweier.',
       microphoneConstraintsUnsupported: 'Mikrofoonbeperkings word nie deur hierdie toestel ondersteun nie.',
       microphoneFailed: 'Mikrofoon het misluk',
-      microphoneInUse: 'Mikrofoon word reeds deur \'n ander app gebruik.',
+      microphoneInUse: "Mikrofoon word reeds deur 'n ander app gebruik.",
       microphonePermissionDenied: 'Mikrofoontoestemming is geweier.',
       microphoneStartFailed: 'Kon nie mikrofoonopname begin nie.',
       microphoneUnsupported: 'Hierdie runtime ondersteun nie mikrofoonopname nie.',
@@ -150,7 +156,7 @@ export const af = defineLocale({
       transcriptionFailed: 'Stemtranskripsie het misluk',
       transcriptionUnavailable: 'Stemtranskripsie is nog nie beskikbaar nie.',
       tryRecordingAgain: 'Probeer weer opneem.',
-      unavailable: 'Stem onbeskikbaar',
+      unavailable: 'Stem onbeskikbaar'
     },
     native: {
       approvalTitle: 'Goedkeuring nodig',
@@ -163,10 +169,10 @@ export const af = defineLocale({
       turnErrorTitle: 'Beurt het misluk',
       backgroundDoneTitle: 'Agtergrondtaak voltooi',
       backgroundFailedTitle: 'Agtergrondtaak misluk',
-      creditsTitle: 'Krediete',
+      creditsTitle: 'Krediete'
     },
     more: count => `${count} meer ${count === 1 ? 'notification' : 'notifications'}`,
-    updateReadyMessage: count => `${count} nuwe verandering${count === 1 ? '' : 's'} beskikbaar.`,
+    updateReadyMessage: count => `${count} nuwe verandering${count === 1 ? '' : 's'} beskikbaar.`
   },
   billingBlock: {
     titleOpenamer: 'OpenAmer-krediete op',
@@ -174,7 +180,7 @@ export const af = defineLocale({
     openBilling: 'Maak fakturering oop',
     addCredits: 'Voeg krediete by',
     dismiss: 'Sluit',
-    titleProvider: provider => `Krediete opgebruik — ${provider}`,
+    titleProvider: provider => `Krediete opgebruik — ${provider}`
   },
   titlebar: {
     hideSidebar: 'Verberg sybalk',
@@ -194,7 +200,7 @@ export const af = defineLocale({
     layoutEditorTitle: 'Uitlegredigeerder â€” âŒ˜-click stel die uitleg terug',
     minimize: 'Minimeer',
     maximize: 'Maksimeer',
-    closeWindow: 'Sluit',
+    closeWindow: 'Sluit'
   },
   keybinds: {
     title: 'Sleutelbordkortpaaie',
@@ -202,14 +208,14 @@ export const af = defineLocale({
     rebind: 'Herbind',
     reset: 'Stel terug na verstek',
     resetAll: 'Stel alles terug',
-    pressKey: 'Druk \'n sleutel…',
+    pressKey: "Druk 'n sleutel…",
     set: 'stel',
     categories: {
       composer: 'Opsteller',
       profiles: 'Profiele',
       session: 'Sessie',
       navigation: 'Navigasie',
-      view: 'Aansig',
+      view: 'Aansig'
     },
     actions: {
       'keybinds.openPanel': 'Open sleutelbordkortpaaie',
@@ -284,14 +290,14 @@ export const af = defineLocale({
       'composer.steer': 'Rig die lopende beurt',
       'composer.queue': 'Boodskap in wagry',
       'composer.sendQueued': 'Stuur volgende wagry-beurt',
-      'composer.mention': 'Verwys na lêers, vouers, URL\'s',
+      'composer.mention': "Verwys na lêers, vouers, URL's",
       'composer.slash': 'Skuinsstreep-opdragpalet',
       'composer.help': 'Vinnige hulp',
       'composer.history': 'Wissel popover / geskiedenis',
-      'composer.cancel': 'Sluit popover · kanselleer uitvoering',
+      'composer.cancel': 'Sluit popover · kanselleer uitvoering'
     },
     subtitle: open => `Klik 'n kortpad om dit te herbind · ${open} maak hierdie paneel weer oop.`,
-    conflictWith: label => `Ook gebind aan “${label}”`,
+    conflictWith: label => `Ook gebind aan “${label}”`
   },
   language: {
     label: 'Taal',
@@ -300,7 +306,7 @@ export const af = defineLocale({
     saveError: 'Taalopdatering misluk',
     switchTo: 'Wissel taal',
     searchPlaceholder: 'Soek tale…',
-    noResults: 'Geen tale gevind',
+    noResults: 'Geen tale gevind'
   },
   settings: {
     closeSettings: 'Sluit instellings',
@@ -325,11 +331,12 @@ export const af = defineLocale({
       billing: 'Fakturering',
       notifications: 'Kennisgewings',
       plugins: 'Invoegtoepassings',
-      mcp: 'MCP',
+      mcp: 'MCP'
     },
     plugins: {
       title: 'Lessenaar-invoegtoepassings',
-      blurb: 'UI-uitbreidings wat in hierdie app gelaai word — saamgebundel met die bou, of in die desktop-plugins-lêergids geplaas (insluitend dié wat OpenAmer skryf). Deaktivering laai \'n invoegtoepassing lewendig af en oorleef herstarts.',
+      blurb:
+        "UI-uitbreidings wat in hierdie app gelaai word — saamgebundel met die bou, of in die desktop-plugins-lêergids geplaas (insluitend dié wat OpenAmer skryf). Deaktivering laai 'n invoegtoepassing lewendig af en oorleef herstarts.",
       openFolder: 'Maak invoegtoepassings-lêergids oop',
       rescan: 'Skandeer weer',
       reveal: 'Wys in lêerbestuurder',
@@ -340,51 +347,53 @@ export const af = defineLocale({
       kinds: {
         bundled: 'saamgebundel',
         disk: 'op skyf',
-        runtime: 'looptyd',
+        runtime: 'looptyd'
       },
       count: n => `${n} geïnstalleer`,
-      manage: 'Bestuur agent-plugins',
+      manage: 'Bestuur agent-plugins'
     },
     notifications: {
       title: 'Kennisgewings',
-      intro: 'Inheemse lessenaarkennisgewings, apart van in-toepassing-kortkennisgewings. Hierdie is toestel-plaaslik — elke rekenaar hou sy eie instellings.',
+      intro:
+        'Inheemse lessenaarkennisgewings, apart van in-toepassing-kortkennisgewings. Hierdie is toestel-plaaslik — elke rekenaar hou sy eie instellings.',
       enableAll: 'Aktiveer kennisgewings',
       enableAllDesc: 'Hoofskakelaar. Skakel dit af om elke kennisgewing hieronder stil te maak.',
       focusedHint: 'Voltooiingswaarskuwings word net gestuur terwyl OpenAmer in die agtergrond is.',
       kinds: {
         approval: {
           label: 'Goedkeuring nodig',
-          description: '\'n Opdrag wag vir jou om dit goed te keur of te verwerp.',
+          description: "'n Opdrag wag vir jou om dit goed te keur of te verwerp."
         },
         input: {
           label: 'Inset nodig',
-          description: 'OpenAmer het \'n vraag gevra of het \'n wagwoord of geheim nodig.',
+          description: "OpenAmer het 'n vraag gevra of het 'n wagwoord of geheim nodig."
         },
         turnDone: {
           label: 'Antwoord gereed',
-          description: '\'n Beurt het klaargemaak terwyl OpenAmer in die agtergrond was.',
+          description: "'n Beurt het klaargemaak terwyl OpenAmer in die agtergrond was."
         },
         turnError: {
           label: 'Beurt het misluk',
-          description: '\'n Beurt het met \'n fout geëindig.',
+          description: "'n Beurt het met 'n fout geëindig."
         },
         backgroundDone: {
           label: 'Agtergrondtaak voltooi',
-          description: '\'n Terminalopdrag in die agtergrond is voltooi.',
+          description: "'n Terminalopdrag in die agtergrond is voltooi."
         },
         credits: {
           label: 'Kredietwaarskuwings',
-          description: 'Krediettoegang is gepouseer of herstel.',
-        },
+          description: 'Krediettoegang is gepouseer of herstel.'
+        }
       },
       test: 'Stuur toetskennisgewing',
       testTitle: 'OpenAmer',
       testBody: 'Kennisgewings werk.',
-      testSent: 'Toets gestuur. As niks verskyn nie, kontroleer jou OS-kennisgewingtoestemmings en Fokus/Moenie steur nie.',
+      testSent:
+        'Toets gestuur. As niks verskyn nie, kontroleer jou OS-kennisgewingtoestemmings en Fokus/Moenie steur nie.',
       testUnsupported: 'Hierdie stelsel ondersteun nie inheemse kennisgewings nie.',
       completionSoundTitle: 'Voltooiingsklank',
-      completionSoundDesc: 'Speel wanneer \'n agentbeurt klaarmaak. Kies \'n voorinstelling en voorskou dit hier.',
-      completionSoundPreview: 'Voorskou',
+      completionSoundDesc: "Speel wanneer 'n agentbeurt klaarmaak. Kies 'n voorinstelling en voorskou dit hier.",
+      completionSoundPreview: 'Voorskou'
     },
     sections: {
       chat: 'Gesels',
@@ -394,7 +403,7 @@ export const af = defineLocale({
       memory: 'Geheue en Konteks',
       voice: 'Stem',
       advanced: 'Gevorderd',
-      model: 'Model',
+      model: 'Model'
     },
     searchPlaceholder: {
       about: 'Oor OpenAmer Desktop',
@@ -402,27 +411,28 @@ export const af = defineLocale({
       gateway: 'Gateway-verbinding...',
       keys: 'Soek API-sleutels...',
       mcp: 'Soek MCP-bedieners...',
-      sessions: 'Soek geargiveerde sessies...',
+      sessions: 'Soek geargiveerde sessies...'
     },
     modeOptions: {
       light: {
         label: 'Lig',
-        description: 'Helder werkskerm-oppervlaktes',
+        description: 'Helder werkskerm-oppervlaktes'
       },
       dark: {
         label: 'Donker',
-        description: 'Werkruimte met lae glans',
+        description: 'Werkruimte met lae glans'
       },
       system: {
         label: 'Stelsel',
-        description: 'Volg bedryfstelsel-voorkoms',
-      },
+        description: 'Volg bedryfstelsel-voorkoms'
+      }
     },
     appearance: {
       title: 'Voorkoms',
-      intro: 'Hierdie is slegs lessenaar-vertoningsvoorkeure. Modus beheer helderheid; tema beheer die aksentpalet en gesels-oppervlakstyl.',
+      intro:
+        'Hierdie is slegs lessenaar-vertoningsvoorkeure. Modus beheer helderheid; tema beheer die aksentpalet en gesels-oppervlakstyl.',
       colorMode: 'Kleurmodus',
-      colorModeDesc: 'Kies \'n vaste modus of laat OpenAmer jou stelselinstelling volg.',
+      colorModeDesc: "Kies 'n vaste modus of laat OpenAmer jou stelselinstelling volg.",
       toolViewTitle: 'Gereedskapoproep-vertoning',
       toolViewDesc: 'Produk verberg rou gereedskapdata; Tegnies wys volledige invoer/uitset.',
       uiScaleTitle: 'UI-skaal',
@@ -431,7 +441,8 @@ export const af = defineLocale({
       backdropTitle: 'Gesels-agtergrond',
       backdropDesc: 'Die vaal standbeeldbeeld agter die gesprek.',
       embedsTitle: 'Inlyn-inbeddings',
-      embedsDesc: 'Ryke voorskoue laai van derdeparty-webwerwe (YouTube, X, …). Vra wys \'n plekhouer totdat jy elkeen toelaat; Altyd laai dit outomaties; Af hou gewone skakels.',
+      embedsDesc:
+        "Ryke voorskoue laai van derdeparty-webwerwe (YouTube, X, …). Vra wys 'n plekhouer totdat jy elkeen toelaat; Altyd laai dit outomaties; Af hou gewone skakels.",
       embedsAsk: 'Vra',
       embedsAlways: 'Altyd',
       embedsOff: 'Af',
@@ -442,7 +453,8 @@ export const af = defineLocale({
       themeTitle: 'Tema',
       themeDesc: 'Slegs lessenaarpalette. Die gekose modus word bo-op toegepas.',
       installTitle: 'Installeer vanaf VS Code',
-      installDesc: 'Plak \'n Marketplace-uitbreidings-ID (bv. dracula-theme.theme-dracula) om die kleurtema na \'n lessenaarpalet om te skakel.',
+      installDesc:
+        "Plak 'n Marketplace-uitbreidings-ID (bv. dracula-theme.theme-dracula) om die kleurtema na 'n lessenaarpalet om te skakel.",
       installButton: 'Installeer',
       installing: 'Installeer…',
       installError: 'Kon nie daardie tema installeer nie.',
@@ -450,15 +462,17 @@ export const af = defineLocale({
       importedBadge: 'Ingevoer',
       pet: {
         title: 'Troeteldier',
-        intro: 'Neem \'n geanimeerde petdex-maskot aan wat oor die app sweef en reageer op wat OpenAmer doen — hardloop terwyl gereedskap uitgevoer word, vier sukses, en pruil by foute.',
-        restartHint: 'Troeteldiere benodig \'n vinnige herbegin — die lopende app het begin voordat hierdie funksie bygevoeg is. Sluit OpenAmer en maak dit weer oop, kom dan terug hierheen.',
+        intro:
+          "Neem 'n geanimeerde petdex-maskot aan wat oor die app sweef en reageer op wat OpenAmer doen — hardloop terwyl gereedskap uitgevoer word, vier sukses, en pruil by foute.",
+        restartHint:
+          "Troeteldiere benodig 'n vinnige herbegin — die lopende app het begin voordat hierdie funksie bygevoeg is. Sluit OpenAmer en maak dit weer oop, kom dan terug hierheen.",
         on: 'Aan',
         off: 'Af',
         scaleTitle: 'Grootte',
         scaleDesc: 'Pas die grootte van die swewende maskot aan. Geld dadelik oral.',
         roamTitle: 'Rondswerf',
         roamDesc: 'Laat die troeteldier self in die venster rondswerf terwyl dit onaktief is.',
-        chooseTitle: 'Kies \'n troeteldier',
+        chooseTitle: "Kies 'n troeteldier",
         chooseDesc: 'As jy een kies, word dit geïnstalleer (indien nodig) en aktief gemaak.',
         searchPlaceholder: 'Soek troeteldiere…',
         unreachable: 'Kon nie die petdex-galery bereik nie. Kontroleer jou verbinding en maak hierdie bladsy weer oop.',
@@ -483,13 +497,14 @@ export const af = defineLocale({
         adoptFailed: slug => `Kon nie ${slug} aanneem nie`,
         uninstallFailed: slug => `Kon nie ${slug} deïnstalleer nie`,
         renameFailed: slug => `Kon nie ${slug} hernoem nie`,
-        exportFailed: slug => `Kon nie ${slug} uitvoer nie`,
+        exportFailed: slug => `Kon nie ${slug} uitvoer nie`
       },
       installPlaceholder: 'uitgewer.uitbreiding',
-      uiScaleDesc: (percent: number) => `Skaal teks en bewerkings oor die hele toepassing. Cmd/Ctrl met +, - en 0 werk ook. Huidig: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `Skaal teks en bewerkings oor die hele toepassing. Cmd/Ctrl met +, - en 0 werk ook. Huidig: ${percent}%.`,
       embedsReset: (count: number) => `Stel ${count} toegelate ${count === 1 ? 'service' : 'services'} terug`,
       themeProfileNote: profile => `Gestoor vir die ${profile}-profiel — elke profiel hou sy eie tema.`,
-      installed: name => `“${name}” geïnstalleer.`,
+      installed: name => `“${name}” geïnstalleer.`
     },
     about: {
       versionUnavailable: 'Weergawe nie beskikbaar nie',
@@ -500,13 +515,14 @@ export const af = defineLocale({
       updateNow: 'Dateer nou op',
       releaseNotes: 'Vrystellingsnotas',
       onLatest: 'Jy het die nuutste weergawe.',
-      installing: '\'n Opdatering word tans geïnstalleer.',
+      installing: "'n Opdatering word tans geïnstalleer.",
       cantUpdate: 'Hierdie bou kan nie homself van binne die toep opdateer nie.',
       cantReach: 'Ons kon nie die opdateringsbediener bereik nie.',
       tapCheck: 'Tik "Kontroleer nou" om na opdaterings te soek.',
       justNowSuffix: '· nou net',
       automaticUpdates: 'Outomatiese opdaterings',
-      automaticUpdatesDesc: 'OpenAmer kyk outomaties in die agtergrond vir opdaterings en laat jou weet wanneer een gereed is.',
+      automaticUpdatesDesc:
+        'OpenAmer kyk outomaties in die agtergrond vir opdaterings en laat jou weet wanneer een gereed is.',
       never: 'nooit',
       justNow: 'nou net',
       heading: 'OpenAmer Lessenaar',
@@ -516,7 +532,7 @@ export const af = defineLocale({
       branchCommit: (branch, commit) => `Tak ${branch} · Commit ${commit}`,
       minAgo: count => `${count} min gelede`,
       hoursAgo: count => `${count} uur gelede`,
-      daysAgo: count => `${count} dae gelede`,
+      daysAgo: count => `${count} dae gelede`
     },
     config: {
       none: 'Geen',
@@ -532,17 +548,18 @@ export const af = defineLocale({
       imported: 'Konfigurasie ingevoer',
       invalidJson: 'Ongeldige konfigurasie-JSON',
       keepAwakeTitle: 'Hou rekenaar wakker',
-      keepAwakeDesc: 'Verhoed dat hierdie masjien slaap sodat lang of oornaglopies kan aanhou. Die skerm kan steeds verdof.',
+      keepAwakeDesc:
+        'Verhoed dat hierdie masjien slaap sodat lang of oornaglopies kan aanhou. Die skerm kan steeds verdof.'
     },
     credentials: {
       pasteKey: 'Plak sleutel',
       optional: 'Opsioneel',
-      enterValueFirst: 'Voer eers \'n waarde in.',
+      enterValueFirst: "Voer eers 'n waarde in.",
       couldNotSave: 'Kon nie geloofsbrief stoor nie.',
       remove: 'Verwyder',
-      getKey: 'Kry \'n sleutel',
+      getKey: "Kry 'n sleutel",
       saving: 'Stoor',
-      pasteLabelKey: label => `Plak ${label}-sleutel`,
+      pasteLabelKey: label => `Plak ${label}-sleutel`
     },
     envActions: {
       credentialActions: 'Geloofsbriefaksies',
@@ -553,7 +570,7 @@ export const af = defineLocale({
       replace: 'Vervang',
       set: 'Stel',
       clear: 'Vee uit',
-      actionsFor: label => `Aksies vir ${label}`,
+      actionsFor: label => `Aksies vir ${label}`
     },
     gateway: {
       loading: 'Laai tans gateway-instellings...',
@@ -561,34 +578,38 @@ export const af = defineLocale({
       unavailableDesc: 'Die lessenaar-IPC-brug stel nie gateway-instellings bloot nie.',
       title: 'Gateway-verbinding',
       envOverride: 'omgewings-oorskrywing',
-      intro: 'OpenAmer Desktop begin by verstek sy eie plaaslike gateway. Gebruik \'n afgeleë gateway wanneer jy wil hê hierdie app moet \'n reeds lopende OpenAmer-backend op \'n ander masjien of agter \'n vertroude proxy beheer. Kies hieronder \'n profiel om dit sy eie afgeleë gasheer te gee.',
+      intro:
+        "OpenAmer Desktop begin by verstek sy eie plaaslike gateway. Gebruik 'n afgeleë gateway wanneer jy wil hê hierdie app moet 'n reeds lopende OpenAmer-backend op 'n ander masjien of agter 'n vertroude proxy beheer. Kies hieronder 'n profiel om dit sy eie afgeleë gasheer te gee.",
       appliesTo: 'Van toepassing op',
       allProfiles: 'Alle profiele',
       defaultConnection: 'Verstekverbinding vir elke profiel wat nie sy eie oorskrywing het nie.',
       envOverrideTitle: 'Omgewingsveranderlikes beheer hierdie lessenaarsessie.',
-      envOverrideDesc: 'Verwyder OPENAMER_DESKTOP_REMOTE_URL en OPENAMER_DESKTOP_REMOTE_TOKEN om die gestoorde instelling hieronder te gebruik.',
+      envOverrideDesc:
+        'Verwyder OPENAMER_DESKTOP_REMOTE_URL en OPENAMER_DESKTOP_REMOTE_TOKEN om die gestoorde instelling hieronder te gebruik.',
       modeTitle: 'Verbindingsmodus',
       localTitle: 'Plaaslike gateway',
-      localDesc: 'Begin \'n privaat OpenAmer-agterkant op localhost. Dit is die verstek en werk vanlyn.',
+      localDesc: "Begin 'n privaat OpenAmer-agterkant op localhost. Dit is die verstek en werk vanlyn.",
       inheritTitle: 'Gebruik verstekgateway',
       inheritDesc: 'Verwyder hierdie profiel se oorheersing en gebruik die verstekverbinding.',
       remoteTitle: 'Afgeleë gateway',
-      remoteDesc: 'Koppel hierdie lessenaarskulp aan \'n afgeleë OpenAmer-agterkant.',
-      remoteAuthHint: 'Gehoste gateways gebruik OAuth of \'n gebruikersnaam en wagwoord; self-gehoste kan \'n sessietoken gebruik.',
-      cloudDesc: 'Meld een keer aan by OpenAmer Cloud en kies uit die agente op jou rekening — geen URL om te plak nie.',
+      remoteDesc: "Koppel hierdie lessenaarskulp aan 'n afgeleë OpenAmer-agterkant.",
+      remoteAuthHint:
+        "Gehoste gateways gebruik OAuth of 'n gebruikersnaam en wagwoord; self-gehoste kan 'n sessietoken gebruik.",
+      cloudDesc:
+        'Meld een keer aan by OpenAmer Cloud en kies uit die agente op jou rekening — geen URL om te plak nie.',
       cloudSignIn: 'Meld aan by OpenAmer Cloud',
       cloudSignedIn: 'Aangemeld by OpenAmer Cloud',
       cloudNeedsSignIn: 'Meld aan by OpenAmer Cloud om die agente op jou rekening te ontdek.',
-      cloudSignedInDesc: 'Jy is aangemeld. Kies \'n agent hieronder; die sessie verfris outomaties.',
+      cloudSignedInDesc: "Jy is aangemeld. Kies 'n agent hieronder; die sessie verfris outomaties.",
       cloudAgentsTitle: 'Jou agente',
-      cloudOrgPickerTitle: 'Kies \'n organisasie',
+      cloudOrgPickerTitle: "Kies 'n organisasie",
       cloudOrgSelect: 'Kies',
       cloudOrgChange: 'Verander org',
       cloudLoadingAgents: 'Laai jou agente…',
       cloudNoAgents: {
         before: 'Geen agente op hierdie rekening gevind nie. Skep een in die',
         linkText: 'OpenAmer-portaal',
-        after: ', en verfris dan.',
+        after: ', en verfris dan.'
       },
       cloudRefresh: 'Verfris',
       cloudConnect: 'Koppel',
@@ -602,18 +623,23 @@ export const af = defineLocale({
       cloudConnectedPill: 'Gekoppel',
       cloudAgentProvisioning: 'Voorsiening…',
       remoteUrlTitle: 'Afgeleë URL',
-      remoteUrlDesc: 'Basis-URL vir die afgeleë dashboard-agterkant. Padvoorvoegsels word ondersteun, byvoorbeeld /openamer.',
+      remoteUrlDesc:
+        'Basis-URL vir die afgeleë dashboard-agterkant. Padvoorvoegsels word ondersteun, byvoorbeeld /openamer.',
       probing: 'Kontroleer hoe hierdie gateway verifieer…',
-      probeError: 'Kon nog nie hierdie gateway bereik nie. Kontroleer die URL — die verifikasiemetode sal verskyn sodra dit reageer.',
+      probeError:
+        'Kon nog nie hierdie gateway bereik nie. Kontroleer die URL — die verifikasiemetode sal verskyn sodra dit reageer.',
       signedIn: 'Aangemeld',
       signIn: 'Meld aan',
       signOut: 'Teken uit',
       authTitle: 'Verifikasie',
-      authSignedInPassword: 'Hierdie gateway gebruik \'n gebruikersnaam en wagwoord. Jy is aangemeld; die sessie verfris outomaties.',
+      authSignedInPassword:
+        "Hierdie gateway gebruik 'n gebruikersnaam en wagwoord. Jy is aangemeld; die sessie verfris outomaties.",
       authSignedInOauth: 'Hierdie gateway gebruik OAuth. Jy is aangemeld; die sessie verfris outomaties.',
-      authNeedsPassword: 'Hierdie gateway gebruik \'n gebruikersnaam en wagwoord. Meld aan om hierdie lessenaartoepassing te magtig.',
+      authNeedsPassword:
+        "Hierdie gateway gebruik 'n gebruikersnaam en wagwoord. Meld aan om hierdie lessenaartoepassing te magtig.",
       tokenTitle: 'Sessietoken',
-      tokenDesc: 'Die dashboard-sessietoken wat vir REST- en WebSocket-toegang gebruik word. Laat leeg om die gestoorde token te behou.',
+      tokenDesc:
+        'Die dashboard-sessietoken wat vir REST- en WebSocket-toegang gebruik word. Laat leeg om die gestoorde token te behou.',
       savedToken: 'gestoor',
       pasteSessionToken: 'Plak sessietoken',
       testRemote: 'Toets remote',
@@ -623,11 +649,11 @@ export const af = defineLocale({
       diagnosticsDesc: 'Wys desktop.log in jou lêerbestuurder — nuttig wanneer die gateway nie begin nie.',
       openLogs: 'Open logboeke',
       incompleteTitle: 'Remote-gateway onvolledig',
-      incompleteSignIn: 'Voer \'n remote-URL in en meld aan voordat jy na remote skakel.',
-      incompleteToken: 'Voer \'n remote-URL en sessietoken in voordat jy na remote skakel.',
-      incompleteSignInTest: 'Voer \'n remote-URL in en meld aan voordat jy toets.',
-      incompleteTokenTest: 'Voer \'n remote-URL en sessietoken in voordat jy toets.',
-      enterUrlFirst: 'Voer eers \'n afgeleë URL in.',
+      incompleteSignIn: "Voer 'n remote-URL in en meld aan voordat jy na remote skakel.",
+      incompleteToken: "Voer 'n remote-URL en sessietoken in voordat jy na remote skakel.",
+      incompleteSignInTest: "Voer 'n remote-URL in en meld aan voordat jy toets.",
+      incompleteTokenTest: "Voer 'n remote-URL en sessietoken in voordat jy toets.",
+      enterUrlFirst: "Voer eers 'n afgeleë URL in.",
       restartingTitle: 'Gateway-verbinding herbegin',
       savedTitle: 'Gateway-instellings gestoor',
       restartingMessage: 'OpenAmer Desktop sal met die gestoorde instellings weer koppel — die shell bly oop.',
@@ -642,11 +668,12 @@ export const af = defineLocale({
       applyFailed: 'Kon nie Gateway-instellings toepas nie',
       saveFailed: 'Kon nie Gateway-instellings stoor nie',
       sshTitle: 'Koppel via SSH',
-      sshDesc: 'OpenAmer word op die afgeleë host via SSH begin en na hierdie app getunnel — niks om self te begin of bloot te stel nie. Vereis werkende sleutelgebaseerde SSH-toegang tot die host.',
+      sshDesc:
+        'OpenAmer word op die afgeleë host via SSH begin en na hierdie app getunnel — niks om self te begin of bloot te stel nie. Vereis werkende sleutelgebaseerde SSH-toegang tot die host.',
       sshTrustHint: 'Die eerste aangebode host-sleutel word vertrou en vasgepen; latere veranderinge misluk geslote.',
       sshHostTitle: 'Gasheer',
-      sshHostDesc: 'user@host, of \'n Host-alias van ~/.ssh/config.',
-      sshHostPick: 'Kies \'n gasheer…',
+      sshHostDesc: "user@host, of 'n Host-alias van ~/.ssh/config.",
+      sshHostPick: "Kies 'n gasheer…",
       sshHostPickTitle: 'Gasheer',
       sshHostPickDesc: 'Gasheer-alias vanaf ~/.ssh/config, of Pasgemaak om een in te voer.',
       sshHostCustom: 'Pasgemaak (voer handmatig in)…',
@@ -663,52 +690,58 @@ export const af = defineLocale({
       sshTestConnection: 'Toets SSH',
       sshConnect: 'Verbind',
       sshButtonsHint: 'Stoor geld by die volgende bekendstelling. Verbind herverbind nou.',
-      sshIncompleteHost: 'Voer \'n SSH-gasheer in voordat jy verbind.',
+      sshIncompleteHost: "Voer 'n SSH-gasheer in voordat jy verbind.",
       sshErrUnreachable: 'Kon nie daardie gasheer oor SSH bereik nie. Kontroleer die gasheer, poort en jou netwerk.',
-      sshErrAuth: 'SSH-verifikasie het misluk. Laai jou sleutel in die ssh-agent (ssh-add) of stel \'n IdentityFile in ~/.ssh/config — OpenAmer voer ssh nie-interaktief uit.',
-      sshErrHostKey: 'Die gasheer se sleutel het VERANDER sedert jy laas verbind het. Verifieer dat dit verwag word, en voer dan ssh-keygen -R <host> uit en verbind weer.',
-      sshErrNotInstalled: 'OpenAmer is nie op die afgeleë gasheer geïnstalleer nie. Installeer dit daar (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) of stel die OpenAmer-pad.',
-      sshErrPlatform: 'Nie-ondersteunde afgeleë platform. OpenAmer Desktop SSH-modus ondersteun Linux-, macOS- en Windows-afgeleë gashere.',
+      sshErrAuth:
+        "SSH-verifikasie het misluk. Laai jou sleutel in die ssh-agent (ssh-add) of stel 'n IdentityFile in ~/.ssh/config — OpenAmer voer ssh nie-interaktief uit.",
+      sshErrHostKey:
+        'Die gasheer se sleutel het VERANDER sedert jy laas verbind het. Verifieer dat dit verwag word, en voer dan ssh-keygen -R <host> uit en verbind weer.',
+      sshErrNotInstalled:
+        'OpenAmer is nie op die afgeleë gasheer geïnstalleer nie. Installeer dit daar (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) of stel die OpenAmer-pad.',
+      sshErrPlatform:
+        'Nie-ondersteunde afgeleë platform. OpenAmer Desktop SSH-modus ondersteun Linux-, macOS- en Windows-afgeleë gashere.',
       sshErrTimeout: 'SSH-verbinding het tyd uitgeloop. Die gasheer is dalk onbereikbaar of in slaap.',
       sshErrUpdateRequired: 'Dateer OpenAmer op die afgeleë gasheer op voordat jy met Desktop SSH verbind.',
       sshErrUnknown: 'SSH-verbinding het misluk.',
       cloudTitle: 'OpenAmer Wolk',
       cloudSignInTitle: 'OpenAmer Wolk',
-      profileConnection: profile => `Verbinding word slegs gebruik wanneer “${profile}” die aktiewe profiel is. Kies 'Gebruik standaard gateway' om die oorskrywing te verwyder.`,
+      profileConnection: profile =>
+        `Verbinding word slegs gebruik wanneer “${profile}” die aktiewe profiel is. Kies 'Gebruik standaard gateway' om die oorskrywing te verwyder.`,
       cloudOrgRole: role => `Rol: ${role}`,
       cloudConnectedTo: name => `Verbond aan ${name}.`,
       cloudStatusLabel: status => `Status: ${status}`,
       signInWith: provider => `Teken in met ${provider}`,
-      authNeedsOauth: provider => `Hierdie gateway gebruik OAuth. Teken in met ${provider} om hierdie desktop-toepassing te outoriseer.`,
+      authNeedsOauth: provider =>
+        `Hierdie gateway gebruik OAuth. Teken in met ${provider} om hierdie desktop-toepassing te outoriseer.`,
       existingToken: value => `Bestaande token ${value}`,
       connectedTo: (baseUrl, version) => `Verbond aan ${baseUrl}${version ? ` · OpenAmer ${version}` : ''}`,
-      sshReachable: (host, platform) => `Bereikbaar: ${host} (${platform}) — OpenAmer gevind`,
+      sshReachable: (host, platform) => `Bereikbaar: ${host} (${platform}) — OpenAmer gevind`
     },
     keys: {
       loading: 'Laai tans API-sleutels en geloofsbriewe...',
       failedLoad: 'API-sleutels kon nie laai nie',
-      empty: 'Nog niks in hierdie kategorie opgestel nie.',
+      empty: 'Nog niks in hierdie kategorie opgestel nie.'
     },
     mcp: {
       loading: 'Laai tans MCP-bedieners...',
       failedLoad: 'MCP-konfigurasie kon nie laai nie',
       nameRequiredTitle: 'Naam vereis',
-      nameRequiredMessage: 'Gee hierdie MCP-bediener \'n konfigurasiesleutel.',
-      objectRequired: 'Bedienerkonfigurasie moet \'n JSON-objek wees',
+      nameRequiredMessage: "Gee hierdie MCP-bediener 'n konfigurasiesleutel.",
+      objectRequired: "Bedienerkonfigurasie moet 'n JSON-objek wees",
       invalidJson: 'Ongeldige MCP-JSON',
       saveFailed: 'Stoor het misluk',
       removeFailed: 'Verwydering het misluk',
       gatewayUnavailableTitle: 'Deurgang nie beskikbaar nie',
       gatewayUnavailableMessage: 'Herverbind die deurgang voordat MCP herlaai word.',
       reloadedTitle: 'MCP-gereedskap herlaai',
-      reloadedMessage: 'Nuwe gereedskap-skema\'s geld vir nuwe beurte.',
+      reloadedMessage: "Nuwe gereedskap-skema's geld vir nuwe beurte.",
       reloadFailed: 'MCP-herlaai het misluk',
       savedTitle: 'MCP-bediener gestoor',
       newServer: 'Nuwe bediener',
       reload: 'Herlaai MCP',
       reloading: 'Herlaai tans...',
       emptyTitle: 'Geen MCP-bedieners nie',
-      emptyDesc: 'Voeg \'n stdio- of HTTP-bediener by om MCP-gereedskap te ontbloot.',
+      emptyDesc: "Voeg 'n stdio- of HTTP-bediener by om MCP-gereedskap te ontbloot.",
       disabled: 'gedeaktiveer',
       editServer: 'Wysig bediener',
       name: 'Naam',
@@ -749,14 +782,16 @@ export const af = defineLocale({
       catalogInstallStarted: name => `Installeer ${name}... geld vir nuwe sessies wanneer voltooi.`,
       catalogInstallFailed: name => `Het misluk om ${name} te installeer`,
       catalogEnvPrompt: name => `${name} vereis aanmeldbesonderhede`,
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} geaktiveer`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} geaktiveer`,
       authenticatedMessage: (server, count) => `${server}: ${count} nutsmiddels`,
       enableTool: tool => `Aktiveer ${tool}`,
-      disableTool: tool => `Deaktiveer ${tool}`,
+      disableTool: tool => `Deaktiveer ${tool}`
     },
     model: {
       loading: 'Laai modelkonfigurasie...',
-      appliesDesc: 'Geld vir nuwe sessies. Gebruik die modelkieser in die samesteller om die aktiewe gesprek dadelik te wissel.',
+      appliesDesc:
+        'Geld vir nuwe sessies. Gebruik die modelkieser in die samesteller om die aktiewe gesprek dadelik te wissel.',
       provider: 'Verskaffer',
       applying: 'Besig om toe te pas...',
       defaultsLabel: 'Verstekke',
@@ -765,57 +800,59 @@ export const af = defineLocale({
       defaultsFailed: 'Kon nie modelverstekke stoor nie',
       auxiliaryTitle: 'Hulpmodels',
       resetAllToMain: 'Stel alles terug na hoof',
-      auxiliaryDesc: 'Hulptake gebruik by verstek die hoofmodel. Wys \'n toegewyde model aan \'n taak toe om dit te oorheers.',
+      auxiliaryDesc:
+        "Hulptake gebruik by verstek die hoofmodel. Wys 'n toegewyde model aan 'n taak toe om dit te oorheers.",
       setToMain: 'Stel na hoof',
       change: 'Verander',
       autoUseMain: 'outo · gebruik hoofmodel',
       providerDefault: '(verskafferverstek)',
       fallbackAdd: 'Voeg terugval by',
       fallbackEmpty: 'Geen terugvalmodelle nie — die verstekmodel word gebruik tensy dit misluk.',
-      notInCatalog: 'is nie in hierdie verskaffer se modellys nie — oproepe kan na \'n rugsteun terugval.',
+      notInCatalog: "is nie in hierdie verskaffer se modellys nie — oproepe kan na 'n rugsteun terugval.",
       tasks: {
         vision: {
           label: 'Visie',
-          hint: 'Beeldanalise',
+          hint: 'Beeldanalise'
         },
         web_extract: {
           label: 'Web-onttrekking',
-          hint: 'Bladsyopsomming',
+          hint: 'Bladsyopsomming'
         },
         compression: {
           label: 'Kompressie',
-          hint: 'Kontekskompaksie',
+          hint: 'Kontekskompaksie'
         },
         skills_hub: {
           label: 'Vaardigheidshub',
-          hint: 'Vaardigheidsoek',
+          hint: 'Vaardigheidsoek'
         },
         approval: {
           label: 'Goedkeuring',
-          hint: 'Slim outo-goedkeuring',
+          hint: 'Slim outo-goedkeuring'
         },
         mcp: {
           hint: 'MCP-gereedskaproetering',
-          label: 'MCP',
+          label: 'MCP'
         },
         title_generation: {
           label: 'Titelgen',
-          hint: 'Sessietitels',
+          hint: 'Sessietitels'
         },
         curator: {
           label: 'Kurator',
-          hint: 'Vaardigheidsgebruik-oorsig',
-        },
+          hint: 'Vaardigheidsgebruik-oorsig'
+        }
       },
-      model: 'Model',
+      model: 'Model'
     },
     providers: {
-      connectAccount: 'Koppel \'n rekening',
-      haveApiKey: 'Het jy eerder \'n API-sleutel?',
-      intro: 'Meld aan met \'n subskripsie — geen API-sleutel om te kopieer nie. OpenAmer hanteer die blaaier-aanmelding vir jou, reg hier in die app.',
+      connectAccount: "Koppel 'n rekening",
+      haveApiKey: "Het jy eerder 'n API-sleutel?",
+      intro:
+        "Meld aan met 'n subskripsie — geen API-sleutel om te kopieer nie. OpenAmer hanteer die blaaier-aanmelding vir jou, reg hier in die app.",
       connected: 'Gekoppel',
       collapse: 'Inklap',
-      connectAnother: 'Koppel nog \'n verskaffer',
+      connectAnother: "Koppel nog 'n verskaffer",
       otherProviders: 'Ander verskaffers',
       disconnect: 'Ontkoppel',
       disconnectInTerminal: 'Ontkoppel (voer die verwyderingsopdrag in die terminaal uit)',
@@ -825,32 +862,35 @@ export const af = defineLocale({
       noKeysMatch: 'Geen verskaffers pas by jou soektog nie.',
       localEndpoint: {
         title: 'Plaaslike / pasgemaakte eindpunt',
-        description: 'Wys OpenAmer na enige OpenAI-versoenbare eindpunt (Zyphra, vLLM, llama.cpp, Ollama, ens.).',
+        description: 'Wys OpenAmer na enige OpenAI-versoenbare eindpunt (Zyphra, vLLM, llama.cpp, Ollama, ens.).'
       },
       loading: 'Laai verskaffers...',
       removeConfirm: provider => `Verwyder ${provider}?`,
       removeExternalGeneric: provider => `${provider} word deur sy eie CLI bestuur — verwyder dit daar.`,
       removeKeyManaged: provider => `${provider} is met 'n API-sleutel opgestel. Verwyder dit onder API-sleutels.`,
-      removeTerminalConfirm: (provider, command) => `Koppel ${provider} weg? Dit voer "${command}" in die terminaal uit om die geloofsbrief te wis.`,
+      removeTerminalConfirm: (provider, command) =>
+        `Koppel ${provider} weg? Dit voer "${command}" in die terminaal uit om die geloofsbrief te wis.`,
       removeTerminalRunning: provider => `Voer ${provider} ontkoppeling in die terminaal uit…`,
       removedMessage: provider => `${provider} is verwyder.`,
-      failedRemove: provider => `Kon nie ${provider} verwyder nie`,
+      failedRemove: provider => `Kon nie ${provider} verwyder nie`
     },
     sessions: {
       loading: 'Laai geargiveerde sessies…',
       archivedTitle: 'Geargiveerde sessies',
       emptyArchivedTitle: 'Niks geargiveer nie',
-      emptyArchivedDesc: 'Argiveer \'n gesprek om dit hier te versteek.',
+      emptyArchivedDesc: "Argiveer 'n gesprek om dit hier te versteek.",
       unarchive: 'Dearchiveer',
       deletePermanently: 'Verwyder permanent',
       restored: 'Herstel',
       autoArchiveTitle: 'Outo-argiveer verouderde gesprekke',
-      autoArchiveDesc: 'Argiveer outomaties gesprekke wat jy \'n rukkie nie aangeraak het nie. Vasgepen gesprekke word nooit geargiveer nie, en niks word verwyder nie — geargiveerde gesprekke skuif net hierheen.',
+      autoArchiveDesc:
+        "Argiveer outomaties gesprekke wat jy 'n rukkie nie aangeraak het nie. Vasgepen gesprekke word nooit geargiveer nie, en niks word verwyder nie — geargiveerde gesprekke skuif net hierheen.",
       autoArchiveDaysLabel: 'Argiveer na',
       autoArchiveDaysUnit: 'dae van onaktiwiteit',
       autoArchiveFailed: 'Kon nie outo-argief opdateer nie',
       defaultDirTitle: 'Verstekprojekgids',
-      defaultDirDesc: 'Nuwe sessies begin in hierdie gids tensy jy \'n ander kies. Laat dit ongestel om jou tuisgids te gebruik.',
+      defaultDirDesc:
+        "Nuwe sessies begin in hierdie gids tensy jy 'n ander kies. Laat dit ongestel om jou tuisgids te gebruik.",
       change: 'Verander',
       choose: 'Kies',
       clear: 'Vee uit',
@@ -860,11 +900,13 @@ export const af = defineLocale({
       deleteFailed: 'Verwydering het misluk',
       updateDirFailed: 'Kon nie verstekgids bywerk nie',
       clearDirFailed: 'Kon nie verstekgids uitvee nie',
-      archivedIntro: 'Geargiveerde gesprekke word van die sybalk versteek, maar behou al hul boodskappe. Ctrl/âŒ˜-click op \'n gesprek in die sybalk om dit te argiveer.',
-      defaultDirUpdated: 'Verstekprojekgids opgedateer â€” begin \'n nuwe gesprek (Ctrl/âŒ˜+N) sodat dit in werking tree',
+      archivedIntro:
+        "Geargiveerde gesprekke word van die sybalk versteek, maar behou al hul boodskappe. Ctrl/âŒ˜-click op 'n gesprek in die sybalk om dit te argiveer.",
+      defaultDirUpdated:
+        "Verstekprojekgids opgedateer â€” begin 'n nuwe gesprek (Ctrl/âŒ˜+N) sodat dit in werking tree",
       messages: count => `${count} ${count === 1 ? 'message' : 'messages'}`,
       deleteConfirm: title => `Vee "${title}" permanent uit? Dit kan nie ongedaan gemaak word nie.`,
-      defaultsTo: label => `Standaard is ${label}.`,
+      defaultsTo: label => `Standaard is ${label}.`
     },
     toolsets: {
       loadingConfig: 'Konfigurasie word gelaai',
@@ -874,12 +916,13 @@ export const af = defineLocale({
       notSet: 'Nie gestel nie',
       selectedTitle: 'Verskaffer gekies',
       failedLoad: 'Kon nie gereedskapkonfigurasie laai nie',
-      noProviderOptions: 'Hierdie gereedskapstel het geen verskafferopsies nie — aktiveer dit en dit werk met jou huidige opstelling.',
+      noProviderOptions:
+        'Hierdie gereedskapstel het geen verskafferopsies nie — aktiveer dit en dit werk met jou huidige opstelling.',
       noProviders: 'Geen verskaffers is tans vir hierdie gereedskapstel beskikbaar nie.',
       ready: 'Gereed',
       needsSignIn: 'Aanmelding nodig',
       needsSetup: 'Opstelling nodig',
-      openamerIncluded: 'Ingesluit by \'n OpenAmer-intekening — meld by OpenAmer Portal aan om te aktiveer.',
+      openamerIncluded: "Ingesluit by 'n OpenAmer-intekening — meld by OpenAmer Portal aan om te aktiveer.",
       openamerAuthNeededTitle: 'Meld aan by OpenAmer Portal',
       openamerAuthSignIn: 'Meld aan',
       openamerAuthDoneTitle: 'OpenAmer Portal gekoppel',
@@ -915,7 +958,7 @@ export const af = defineLocale({
         selectedTitle: 'Agterkant gekies',
         needsSetupHint: 'Jy kan hierdie agterkant nou kies — opdragte sal misluk totdat die opstelling voltooi is.',
         selectedMessage: backend => `Terminaalopdragte loop nou via ${backend}. Geld vir nuwe sessies.`,
-        failedSelect: backend => `Kon nie ${backend} kies nie`,
+        failedSelect: backend => `Kon nie ${backend} kies nie`
       },
       savedMessage: key => `${key} opgedateer.`,
       removedMessage: key => `${key} verwyder.`,
@@ -925,8 +968,10 @@ export const af = defineLocale({
       removeConfirm: key => `Verwyder ${key} uit .env?`,
       selectedMessage: provider => `${provider} is nou aktief.`,
       failedSelect: provider => `Het misluk om ${provider} te kies`,
-      openamerAuthNeededMessage: provider => `${provider} is gestoor, maar word eers geaktiveer wanneer jy by die OpenAmer-portaal aanmeld.`,
-      postSetupHint: step => `Hierdie backend benodig ŉ eenmalige installasie (${step}). Loop op hierdie masjien — mag 'n paar minute neem.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} is gestoor, maar word eers geaktiveer wanneer jy by die OpenAmer-portaal aanmeld.`,
+      postSetupHint: step =>
+        `Hierdie backend benodig ŉ eenmalige installasie (${step}). Loop op hierdie masjien — mag 'n paar minute neem.`,
       postSetupCompleteMessage: step => `${step} geïnstalleer.`,
       postSetupErrorMessage: step => `Kontroleer die ${step}-logboek.`,
       postSetupFailed: step => `Het misluk om ${step}-opstelling te voer`,
@@ -937,10 +982,10 @@ export const af = defineLocale({
       modelSectionTitle: 'Model',
       modelCount: count => `${count} model${count === 1 ? '' : 's'}`,
       modelSelectedMessage: model => `${model} geld vir nuwe sessies.`,
-      failedSelectModel: model => `Kon nie ${model} kies nie`,
+      failedSelectModel: model => `Kon nie ${model} kies nie`
     },
     fieldLabels: FIELD_LABELS,
-    fieldDescriptions: FIELD_DESCRIPTIONS,
+    fieldDescriptions: FIELD_DESCRIPTIONS
   },
   skills: {
     tabSkills: 'Vaardighede',
@@ -953,13 +998,14 @@ export const af = defineLocale({
     refreshing: 'Vaardighede word verfris',
     loading: 'Laai vermoëns...',
     noSkillsTitle: 'Geen vaardighede gevind nie',
-    noSkillsDesc: 'Probeer \'n breër soektog of \'n ander kategorie.',
+    noSkillsDesc: "Probeer 'n breër soektog of 'n ander kategorie.",
     noToolsetsTitle: 'Geen gereedskapstelle gevind nie',
-    noToolsetsDesc: 'Probeer \'n breër soeknavraag.',
+    noToolsetsDesc: "Probeer 'n breër soeknavraag.",
     noDescription: 'Geen beskrywing nie.',
     configured: 'Gekonfigureer',
     needsKeys: 'Benodig sleutels',
-    visionModelHint: 'Visie gebruik jou bykomende modelkonfigurasie — die beeldvermoënde model word daar gekies, nie per verskaffer hier nie.',
+    visionModelHint:
+      'Visie gebruik jou bykomende modelkonfigurasie — die beeldvermoënde model word daar gekies, nie per verskaffer hier nie.',
     visionModelLink: 'Kies visiemodel in Instellings → Modelle',
     skillsLoadFailed: 'Vaardighede kon nie laai nie',
     toolsetsRefreshFailed: 'Gereedskapstelle kon nie verfris nie',
@@ -977,7 +1023,7 @@ export const af = defineLocale({
     provenance: {
       agent: 'Geleer',
       bundled: 'Ingebou',
-      hub: 'Spil',
+      hub: 'Spil'
     },
     changesApplyNewSessions: 'Veranderinge geld vir nuwe sessies.',
     skillUpdated: 'Vaardigheid bygewerk',
@@ -992,7 +1038,8 @@ export const af = defineLocale({
       connectingHubs: 'Verbinding met vaardigheidsentrums...',
       connectedHubs: 'Gekoppelde sentrums:',
       featured: 'Uitgeligte vaardighede',
-      landingHint: 'Deursoek die sentrum om installeerbare vaardighede uit die amptelike indeks, GitHub en gemeenskapsbronne te blaai.',
+      landingHint:
+        'Deursoek die sentrum om installeerbare vaardighede uit die amptelike indeks, GitHub en gemeenskapsbronne te blaai.',
       noResults: 'Geen passende vaardighede in die sentrum gevind nie.',
       installed: 'Geïnstalleer',
       install: 'Installeer',
@@ -1010,7 +1057,7 @@ export const af = defineLocale({
       trust: {
         builtin: 'ingebou',
         trusted: 'vertroude',
-        community: 'gemeenskap',
+        community: 'gemeenskap'
       },
       verdictSafe: 'Veilig',
       verdictCaution: 'Versigtig',
@@ -1030,7 +1077,7 @@ export const af = defineLocale({
       timedOut: sources => `Tyd verstreke: ${sources}`,
       findings: count => `${count} bevinding${count === 1 ? '' : 's'}`,
       installStarted: name => `Installeer ${name}...`,
-      uninstallStarted: name => `Deïnstalleer ${name}...`,
+      uninstallStarted: name => `Deïnstalleer ${name}...`
     },
     sortAlpha: 'A–Z',
     tabMcp: 'MCP',
@@ -1048,7 +1095,7 @@ export const af = defineLocale({
     searchPlugins: 'Soek plugins...',
     pluginsCount: n => `${n} inproppe`,
     pluginsEmptyTitle: 'Geen plugins gevind nie',
-    pluginsEmptyDesc: 'Installeer een vanaf \'n Git-repo hierbo — agent-plugins bly inert totdat dit geaktiveer is.',
+    pluginsEmptyDesc: "Installeer een vanaf 'n Git-repo hierbo — agent-plugins bly inert totdat dit geaktiveer is.",
     pluginsNoMatch: 'Geen plugin pas by hierdie soektog nie',
     pluginsLoadFailed: 'Kon nie plugins laai nie',
     pluginsInstall: 'Installeer',
@@ -1062,9 +1109,10 @@ export const af = defineLocale({
     pluginsSearchFailed: 'GitHub-soektog het misluk',
     pluginsDiscoverAction: query => `Soek GitHub vir "${query}"`,
     pluginsDiscoverResults: (n, query) => `${n} bewaarplekke gemerk openamer-plugin vir "${query}"`,
-    pluginsDiscoverEmpty: query => `Niks op GitHub vir "${query}" nie — die soektog vind slegs repo's met die openamer-plugin-onderwerp, en nie-geoutentiseerde GitHub-soektogte is beperk. Installeer eerder 'n presiese eienaar/repo hierbo.`,
+    pluginsDiscoverEmpty: query =>
+      `Niks op GitHub vir "${query}" nie — die soektog vind slegs repo's met die openamer-plugin-onderwerp, en nie-geoutentiseerde GitHub-soektogte is beperk. Installeer eerder 'n presiese eienaar/repo hierbo.`,
     pluginsStatusInactive: 'inaktief',
-    pluginsToggleFailed: 'Kon nie die plugin-status verander nie',
+    pluginsToggleFailed: 'Kon nie die plugin-status verander nie'
   },
   starmap: {
     title: 'Geheuegrafiek',
@@ -1080,25 +1128,26 @@ export const af = defineLocale({
     emptyTitle: 'Nog niks geleer nie',
     emptyDesc: 'Soos OpenAmer vaardighede en geheues vir jou werk bou, verskyn dit hier.',
     share: 'Deel kaart',
-    shareHint: 'Kopieer die kode om hierdie kaart te deel, of plak een om te laai. Dit sluit net die uitleg in, nie jou geheue- of vaardigheidsteks nie.',
+    shareHint:
+      'Kopieer die kode om hierdie kaart te deel, of plak een om te laai. Dit sluit net die uitleg in, nie jou geheue- of vaardigheidsteks nie.',
     shareTitle: 'Voer kaart in / uit',
-    sharePlaceholder: 'Plak \'n kaartkode…',
+    sharePlaceholder: "Plak 'n kaartkode…",
     copy: 'Kopieer kaartkode',
     copied: 'Gekopieer!',
-    importMap: 'Voer \'n kaart in',
+    importMap: "Voer 'n kaart in",
     importBtn: 'Laai',
-    importEmpty: 'Plak \'n kaartkode om dit te laai.',
+    importEmpty: "Plak 'n kaartkode om dit te laai.",
     importedBadge: 'ingevoerde kaart',
     resetToMine: 'Terug na my kaart',
     subtitle: (nodes, clusters) => `${nodes} vaardighede in ${clusters} kategorieë`,
-    importSuccess: nodes => `'n Kaart met ${nodes} ${nodes === 1 ? 'node' : 'nodes'} is gelaai.`,
+    importSuccess: nodes => `'n Kaart met ${nodes} ${nodes === 1 ? 'node' : 'nodes'} is gelaai.`
   },
   agents: {
     close: 'Sluit agente',
     title: 'Skep boom',
     subtitle: 'Lewende subagent-aktiwiteit vir die huidige beurt.',
     emptyTitle: 'Geen lewende subagente nie',
-    emptyDesc: 'Wanneer \'n beurt werk delegeer, stroom kindagente hul vordering hier.',
+    emptyDesc: "Wanneer 'n beurt werk delegeer, stroom kindagente hul vordering hier.",
     running: 'Loop',
     failed: 'Misluk',
     done: 'Klaar',
@@ -1121,7 +1170,7 @@ export const af = defineLocale({
     ageDays: days => `${days} d gelede`,
     durationSeconds: seconds => `${seconds}s`,
     durationMinutes: (minutes, seconds) => `${minutes}min ${seconds}s`,
-    tokens: value => `${value} tekens`,
+    tokens: value => `${value} tekens`
   },
   commandCenter: {
     close: 'Sluit opdragsentrum',
@@ -1150,12 +1199,12 @@ export const af = defineLocale({
       generatedTag: 'Gegenereer',
       adoptFailed: 'Kon nie daardie troeteldier adopteer nie.',
       toggleFailed: 'Kon nie die troeteldier wissel nie.',
-      noneAvailable: 'Geen troeteldiere beskikbaar nie — kies een hieronder om te installeer.',
+      noneAvailable: 'Geen troeteldiere beskikbaar nie — kies een hieronder om te installeer.'
     },
     generatePet: {
-      title: 'Genereer \'n troeteldier',
-      placeholder: 'Beskryf \'n troeteldier om te genereer…',
-      promptHint: 'Tik \'n beskrywing, druk dan Enter om vier voorkomste te konsep.',
+      title: "Genereer 'n troeteldier",
+      placeholder: "Beskryf 'n troeteldier om te genereer…",
+      promptHint: "Tik 'n beskrywing, druk dan Enter om vier voorkomste te konsep.",
       readyHint: 'Druk Enter om vier voorkomste uit jou beskrywing te konsep.',
       generate: 'Genereer',
       generating: 'Genereer…',
@@ -1173,13 +1222,14 @@ export const af = defineLocale({
       slowProviderHint: 'Dit kan etlike minute neem',
       remix: 'Hervermeng',
       remixConfirmTitle: 'Hervermeng hierdie voorkoms?',
-      remixConfirmBody: 'Dit genereer \'n nuwe stel konsepte met hierdie een as die beginpunt. Dit kan etlike minute duur.',
-      genericError: 'Generering het misluk — probeer weer of kies \'n voorstel.',
+      remixConfirmBody:
+        "Dit genereer 'n nuwe stel konsepte met hierdie een as die beginpunt. Dit kan etlike minute duur.",
+      genericError: "Generering het misluk — probeer weer of kies 'n voorstel.",
       referenceImageTooLarge: 'Verwysingsbeeld is te groot. Gebruik een onder 16 MB.',
-      referenceImageInvalid: 'Kon nie daardie verwysingsbeeld lees nie. Probeer \'n PNG, JPG, WebP of GIF.',
+      referenceImageInvalid: "Kon nie daardie verwysingsbeeld lees nie. Probeer 'n PNG, JPG, WebP of GIF.",
       adopt: 'Aanvaar',
       startOver: 'Begin oor',
-      hatchRow: (_state, done, total) => `Skets raam ${done} van ${total}…`,
+      hatchRow: (_state, done, total) => `Skets raam ${done} van ${total}…`
     },
     installTheme: {
       title: 'Installeer tema…',
@@ -1191,7 +1241,7 @@ export const af = defineLocale({
       install: 'Installeer',
       installing: 'Installeer tans...',
       installed: 'Geïnstalleer',
-      installs: count => `${count} installasies`,
+      installs: count => `${count} installasies`
     },
     settingsFields: 'Instellingsvelde',
     mcpServers: 'MCP-bediensers',
@@ -1200,49 +1250,49 @@ export const af = defineLocale({
       maintenance: 'Onderhoud',
       sessions: 'Sessies',
       system: 'Stelsel',
-      usage: 'Gebruik',
+      usage: 'Gebruik'
     },
     sectionDescriptions: {
       maintenance: 'Diagnostiek, rugsteun, kurator en geheuedata',
       sessions: 'Soek en bestuur sessies',
       system: 'Status, logboeke en stelselaksies',
-      usage: 'Token-, koste- en vaardigheidsaktiwiteit oor tyd',
+      usage: 'Token-, koste- en vaardigheidsaktiwiteit oor tyd'
     },
     nav: {
       newChat: {
         title: 'Nuwe sessie',
-        detail: 'Begin \'n nuwe sessie',
+        detail: "Begin 'n nuwe sessie"
       },
       settings: {
         title: 'Instellings',
-        detail: 'Konfigureer OpenAmer-lessenaar',
+        detail: 'Konfigureer OpenAmer-lessenaar'
       },
       skills: {
         title: 'Vermoëns',
-        detail: 'Vaardighede, gereedskap en MCP-bedieners',
+        detail: 'Vaardighede, gereedskap en MCP-bedieners'
       },
       messaging: {
         title: 'Boodskapdienste',
-        detail: 'Stel Telegram, Slack, Discord en meer op',
+        detail: 'Stel Telegram, Slack, Discord en meer op'
       },
       artifacts: {
         title: 'Artefakte',
-        detail: 'Blaai deur gegenereerde uitsette',
-      },
+        detail: 'Blaai deur gegenereerde uitsette'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'Sessiespaneel',
-        detail: 'Soek, speld en bestuur sessies',
+        detail: 'Soek, speld en bestuur sessies'
       },
       system: {
         title: 'Stelselpaneel',
-        detail: 'Gateway-status, logboeke, herbegin/opdateer',
+        detail: 'Gateway-status, logboeke, herbegin/opdateer'
       },
       usage: {
         title: 'Gebruikspaneel',
-        detail: 'Token-, koste- en vaardigheidsaktiwiteit',
-      },
+        detail: 'Token-, koste- en vaardigheidsaktiwiteit'
+      }
     },
     providerNavigate: 'Navigeer',
     providerSessions: 'Sessies',
@@ -1292,7 +1342,7 @@ export const af = defineLocale({
       backup: 'Skep rugsteun',
       backupDesc: 'Komprimeer konfigurasie, herinneringe, vaardighede en sessies',
       debugShare: 'Ontfoutingsdeling',
-      debugShareDesc: 'Laai \'n geredigeerde verslag + logs op, kry deelbare skakels (outo-verwyder na 6h)',
+      debugShareDesc: "Laai 'n geredigeerde verslag + logs op, kry deelbare skakels (outo-verwyder na 6h)",
       debugShareRunning: 'Laai ontfoutingsverslag op...',
       debugShareLinks: 'Deel skakels',
       debugShareFailed: 'Ontfoutingsdeling het misluk',
@@ -1325,14 +1375,14 @@ export const af = defineLocale({
       resetConfirm: target => `Vee ${target} uit? Dit kan nie ongedaan gemaak word nie.`,
       resetDone: files => `${files} is uitgevee.`,
       actionStarted: name => `${name} het begin — volg logboek...`,
-      actionFailed: name => `${name} kon nie begin nie`,
+      actionFailed: name => `${name} kon nie begin nie`
     },
     startInBranch: branch => `Nuwe gesprek in ${branch}`,
     openamerActiveSessions: (version, count) => `OpenAmer ${version} · Aktiewe sessies ${count}`,
     days: count => `${count}d`,
     actualCost: cost => `werklik ${cost}`,
     noUsage: period => `Geen gebruik in die afgelope ${period} dae nie.`,
-    actions: count => `${count} aksies`,
+    actions: count => `${count} aksies`
   },
   messaging: {
     search: 'Soek boodskappe...',
@@ -1347,7 +1397,7 @@ export const af = defineLocale({
       not_configured: 'Vereis opstelling',
       pending_restart: 'Herbegin nodig',
       retrying: 'Probeer weer',
-      startup_failed: 'Opstart misluk',
+      startup_failed: 'Opstart misluk'
     },
     unknown: 'Onbekend',
     hintPendingRestart: 'Herbegin die gateway vanaf die statusbalk om hierdie verandering toe te pas.',
@@ -1359,7 +1409,8 @@ export const af = defineLocale({
     openSetupGuide: 'Maak opstelgids oop',
     required: 'Vereis',
     recommended: 'Aanbeveel',
-    noTokenNeeded: 'Hierdie platform het nie \'n token hier nodig nie. Gebruik die opstelgids hierbo en aktiveer dit dan hieronder.',
+    noTokenNeeded:
+      "Hierdie platform het nie 'n token hier nodig nie. Gebruik die opstelgids hierbo en aktiveer dit dan hieronder.",
     enabled: 'Geaktiveer',
     disabled: 'Gedeaktiveer',
     unsavedChanges: 'Ongestoorde wysigings',
@@ -1368,130 +1419,130 @@ export const af = defineLocale({
     saved: 'Gestoor',
     replaceValue: 'Vervang huidige waarde',
     openDocs: 'Open dokumentasie',
-    restartToApply: 'Hierdie verandering tree in werking ná \'n gateway-herbegin.',
-    restartToReconnect: 'Nuwe geloofsbriewe tree in werking ná \'n gateway-herbegin.',
+    restartToApply: "Hierdie verandering tree in werking ná 'n gateway-herbegin.",
+    restartToReconnect: "Nuwe geloofsbriewe tree in werking ná 'n gateway-herbegin.",
     fieldCopy: {
       TELEGRAM_BOT_TOKEN: {
         label: 'Bot-token',
-        help: 'Skep \'n bot met @BotFather, plak dan die token wat dit vir jou gee.',
-        placeholder: 'Plak Telegram-bot-token',
+        help: "Skep 'n bot met @BotFather, plak dan die token wat dit vir jou gee.",
+        placeholder: 'Plak Telegram-bot-token'
       },
       TELEGRAM_ALLOWED_USERS: {
-        label: 'Toegelate Telegram-gebruiker-ID\'s',
-        help: 'Aanbeveel. Komma-geskeide numeriese ID\'s van @userinfobot. Sonder dit kan enigiemand jou bot DM.',
+        label: "Toegelate Telegram-gebruiker-ID's",
+        help: "Aanbeveel. Komma-geskeide numeriese ID's van @userinfobot. Sonder dit kan enigiemand jou bot DM."
       },
       TELEGRAM_PROXY: {
         label: 'Proxy-URL',
-        help: 'Slegs nodig op netwerke waar Telegram geblokkeer is.',
+        help: 'Slegs nodig op netwerke waar Telegram geblokkeer is.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Bot-token',
-        help: 'Skep \'n toepassing in die Discord Developer Portal, voeg \'n bot by, plak dan sy token.',
+        help: "Skep 'n toepassing in die Discord Developer Portal, voeg 'n bot by, plak dan sy token."
       },
       DISCORD_ALLOWED_USERS: {
-        label: 'Toegelate Discord-gebruiker-ID\'s',
-        help: 'Aanbeveel. Komma-geskeide Discord-gebruiker-ID\'s.',
+        label: "Toegelate Discord-gebruiker-ID's",
+        help: "Aanbeveel. Komma-geskeide Discord-gebruiker-ID's."
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Antwoordstyl',
-        help: 'eerste, alles of af.',
+        help: 'eerste, alles of af.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Laat alle Discord-gebruikers toe',
-        help: 'Slegs ontwikkeling. Wanneer waar, kan enigiemand die bot DM sonder \'n toelaatlys.',
+        help: "Slegs ontwikkeling. Wanneer waar, kan enigiemand die bot DM sonder 'n toelaatlys."
       },
       DISCORD_HOME_CHANNEL: {
         label: 'Tuiskanaal-ID',
-        help: 'Kanaal waar die bot proaktiewe boodskappe stuur (cron-uitset, herinnerings).',
+        help: 'Kanaal waar die bot proaktiewe boodskappe stuur (cron-uitset, herinnerings).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Tuiskanaalnaam',
-        help: 'Vertoonnaam vir die tuiskanal in logs en statusuitset.',
+        help: 'Vertoonnaam vir die tuiskanal in logs en statusuitset.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Laat alle iMessage-gebruikers toe',
-        help: 'Wanneer waar, slaan die BlueBubbles-toelaatlys oor.',
+        help: 'Wanneer waar, slaan die BlueBubbles-toelaatlys oor.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Laat alle Mattermost-gebruikers toe',
+        label: 'Laat alle Mattermost-gebruikers toe'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Tuiskanal',
+        label: 'Tuiskanal'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Laat alle QQ-gebruikers toe',
+        label: 'Laat alle QQ-gebruikers toe'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'QQ-tuiskanal',
-        help: 'Verstekkanaal of -groep vir cron-aflewering.',
+        help: 'Verstekkanaal of -groep vir cron-aflewering.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'QQ-tuiskanalnaam',
+        label: 'QQ-tuiskanalnaam'
       },
       SLACK_BOT_TOKEN: {
         label: 'Slack-bottoken',
         help: 'Gebruik die bottoken van OAuth & Permissions nadat jy jou Slack-program geïnstalleer het.',
-        placeholder: 'Plak Slack-bottoken',
+        placeholder: 'Plak Slack-bottoken'
       },
       SLACK_APP_TOKEN: {
         label: 'Slack-programtoken',
         help: 'Gebruik die app-vlak token wat vir Socket Mode vereis word.',
-        placeholder: 'Plak Slack-app-token',
+        placeholder: 'Plak Slack-app-token'
       },
       SLACK_ALLOWED_USERS: {
-        label: 'Toegelate Slack-gebruiker-ID\'s',
-        help: 'Aanbeveel. Komma-geskeide Slack-gebruiker-ID\'s.',
+        label: "Toegelate Slack-gebruiker-ID's",
+        help: "Aanbeveel. Komma-geskeide Slack-gebruiker-ID's."
       },
       MATTERMOST_URL: {
         label: 'Bediener-URL',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Bot-token',
+        label: 'Bot-token'
       },
       MATTERMOST_ALLOWED_USERS: {
-        label: 'Toegelate gebruiker-ID\'s',
-        help: 'Aanbeveel. Komma-geskeide Mattermost-gebruiker-ID\'s.',
+        label: "Toegelate gebruiker-ID's",
+        help: "Aanbeveel. Komma-geskeide Mattermost-gebruiker-ID's."
       },
       MATRIX_HOMESERVER: {
         label: 'Homeserver-URL',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Toegangstoken',
+        label: 'Toegangstoken'
       },
       MATRIX_USER_ID: {
         label: 'Bot-gebruiker-ID',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
-        label: 'Toegelate Matrix-gebruiker-ID\'s',
-        help: 'Aanbeveel. Komma-geskeide gebruiker-ID\'s in @user:server-formaat.',
+        label: "Toegelate Matrix-gebruiker-ID's",
+        help: "Aanbeveel. Komma-geskeide gebruiker-ID's in @user:server-formaat."
       },
       SIGNAL_HTTP_URL: {
         label: 'Signal-brug-URL',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'URL van \'n lopende signal-cli REST-brug.',
+        help: "URL van 'n lopende signal-cli REST-brug."
       },
       SIGNAL_ACCOUNT: {
         label: 'Telefoonnommer',
-        help: 'Die nommer wat by jou signal-cli-brug geregistreer is.',
+        help: 'Die nommer wat by jou signal-cli-brug geregistreer is.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Toegelate Signal-gebruikers',
-        help: 'Aanbeveel. Signal-identifiseerders deur kommas geskei.',
+        help: 'Aanbeveel. Signal-identifiseerders deur kommas geskei.'
       },
       WHATSAPP_ENABLED: {
         label: 'Aktiveer WhatsApp-brug',
-        help: 'Word outomaties deur die skakelaar hieronder gestel. Los dit alleen tensy jy weet jy het dit nodig.',
+        help: 'Word outomaties deur die skakelaar hieronder gestel. Los dit alleen tensy jy weet jy het dit nodig.'
       },
       WHATSAPP_MODE: {
-        label: 'Brugmodus',
+        label: 'Brugmodus'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Toegelate WhatsApp-gebruikers',
-        help: 'Aanbeveel. Telefoonnommers of WhatsApp-ID\'s deur kommas geskei.',
-      },
+        help: "Aanbeveel. Telefoonnommers of WhatsApp-ID's deur kommas geskei."
+      }
     },
     advanced: count => `Gevorderd (${count})`,
     clearField: key => `Maak ${key} skoon`,
@@ -1505,8 +1556,7 @@ export const af = defineLocale({
     failedUpdate: name => `Konversie van ${name} het misluk`,
     failedSave: name => `Stoor van ${name} het misluk`,
     failedClear: key => `Vee ${key} nie suksesvol uit nie`,
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   webhooks: {
     search: 'Soek webhooks...',
@@ -1515,7 +1565,8 @@ export const af = defineLocale({
     hint: 'Inskrywingveranderinge herlaai dadelik sodra die ontvanger loop. Gedeaktiveerde inskrywings verwerp inkomende gebeurtenisse.',
     empty: 'Nog geen webhook-inskrywings nie.',
     disabledTitle: 'Webhook-ontvanger gedeaktiveer',
-    disabledBody: 'Webhooks is hul eie gateway-platform. Aktiveer hulle hier om inkomende HTTP-gebeurtenisse te aanvaar; kletskanale is net nodig wanneer \'n inskrywing by Telegram, Discord, Slack of \'n ander kanaal aflewer.',
+    disabledBody:
+      "Webhooks is hul eie gateway-platform. Aktiveer hulle hier om inkomende HTTP-gebeurtenisse te aanvaar; kletskanale is net nodig wanneer 'n inskrywing by Telegram, Discord, Slack of 'n ander kanaal aflewer.",
     enable: 'Aktiveer webhooks',
     enabling: 'Aktiveer...',
     enableRow: 'Aktiveer',
@@ -1528,7 +1579,8 @@ export const af = defineLocale({
     deleteDescSuffix: '. Dit kan nie ongedaan gemaak word nie.',
     newSubscription: 'Nuwe subskripsie',
     restarting: 'Gateway herbegin...',
-    restartNeeded: 'Webhooks is geaktiveer, maar die gateway moet steeds herbegin word voordat die ontvanger aanlyn kan kom.',
+    restartNeeded:
+      'Webhooks is geaktiveer, maar die gateway moet steeds herbegin word voordat die ontvanger aanlyn kan kom.',
     restartGateway: 'Herbegin gateway',
     restartingGateway: 'Herbegin...',
     enabledRestarting: 'Webhooks geaktiveer; gateway herbegin...',
@@ -1562,7 +1614,7 @@ export const af = defineLocale({
       github_comment: 'GitHub-kommentaar',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     subscriptions: (count: number) => `Intekenings (${count})`,
     enabled: (name: string) => `Geaktiveer: "${name}"`,
@@ -1570,11 +1622,11 @@ export const af = defineLocale({
     deleteFailed: (name: string) => `Kon nie "${name}" uitvee nie`,
     toggleFailed: (name: string) => `Kon nie "${name}" opdateer nie`,
     restartFailed: (detail: string) => `Gateway-herstart het misluk${detail}`,
-    createFailed: (detail: string) => `Kon nie skep nie: ${detail}`,
+    createFailed: (detail: string) => `Kon nie skep nie: ${detail}`
   },
   profiles: {
     close: 'Sluit profiele',
-    nameHint: 'Kleinletters, syfers, koppeltekens en onderstrepings. Moet met \'n letter of syfer begin.',
+    nameHint: "Kleinletters, syfers, koppeltekens en onderstrepings. Moet met 'n letter of syfer begin.",
     title: 'Profiele',
     search: 'Soek profiele...',
     loading: 'Laai profiele...',
@@ -1585,7 +1637,7 @@ export const af = defineLocale({
     color: 'Kleur…',
     autoColor: 'Outo',
     noProfiles: 'Nog geen profiele nie.',
-    selectPrompt: 'Kies \'n profiel om sy besonderhede te sien.',
+    selectPrompt: "Kies 'n profiel om sy besonderhede te sien.",
     refresh: 'Verfris profiele',
     refreshing: 'Profiele word verfris',
     default: 'verstek',
@@ -1648,7 +1700,7 @@ export const af = defineLocale({
     modelLabel: 'Model',
     soulPlaceholder: mode => `Die stelsel-opdrag / persona vir hierdie profiel.
 Los dit leeg om die ${mode}-standaard te behou.`,
-    invalidName: hint => `Ongeldige naam. ${hint}`,
+    invalidName: hint => `Ongeldige naam. ${hint}`
   },
   cron: {
     close: 'Sluit cron',
@@ -1662,14 +1714,14 @@ Los dit leeg om die ${mode}-standaard te behou.`,
       paused: 'gepouseer',
       disabled: 'gedeaktiveer',
       error: 'fout',
-      completed: 'voltooi',
+      completed: 'voltooi'
     },
     deliveryLabels: {
       local: 'Hierdie lessenaar',
       email: 'E-pos',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'Daagliks',
@@ -1678,7 +1730,7 @@ Los dit leeg om die ${mode}-standaard te behou.`,
       monthly: 'Maandeliks',
       hourly: 'Uurliks',
       'every-15-minutes': 'Elke 15 minute',
-      custom: 'Pasgemaak',
+      custom: 'Pasgemaak'
     },
     scheduleHints: {
       daily: 'Elke dag om 9:00 VM',
@@ -1687,7 +1739,7 @@ Los dit leeg om die ${mode}-standaard te behou.`,
       monthly: 'Die eerste dag van elke maand om 9:00 VM',
       hourly: 'Aan die begin van elke uur',
       'every-15-minutes': 'Elke 15 minute',
-      custom: 'Cron-sintaksis of natuurlike taal',
+      custom: 'Cron-sintaksis of natuurlike taal'
     },
     days: {
       '0': 'Sondag',
@@ -1697,12 +1749,13 @@ Los dit leeg om die ${mode}-standaard te behou.`,
       '4': 'Donderdag',
       '5': 'Vrydag',
       '6': 'Saterdag',
-      '7': 'Sondag',
+      '7': 'Sondag'
     },
     topOfHour: 'Aan die begin van elke uur',
     newCron: 'Nuwe cron',
-    emptyDescNew: 'Skeduleer \'n prompt om op \'n cron-uitdrukking te loop. OpenAmer sal dit uitvoer en resultate na die bestemming wat jy kies stuur.',
-    emptyDescSearch: 'Probeer \'n breër soeknavraag.',
+    emptyDescNew:
+      "Skeduleer 'n prompt om op 'n cron-uitdrukking te loop. OpenAmer sal dit uitvoer en resultate na die bestemming wat jy kies stuur.",
+    emptyDescSearch: "Probeer 'n breër soeknavraag.",
     emptyTitleNew: 'Nog geen geskeduleerde take nie',
     emptyTitleSearch: 'Geen ooreenkomste nie',
     last: 'Laaste:',
@@ -1737,14 +1790,15 @@ Los dit leeg om die ${mode}-standaard te behou.`,
     editTitle: 'Wysig cron-taak',
     createTitle: 'Nuwe cron-taak',
     editDesc: 'Opdateer die skedule, opdrag of afleweringsdoel. Veranderinge geld by die volgende lopie.',
-    createDesc: 'Skeduleer \'n opdrag om outomaties te loop. Gebruik cron-sintaksis of \'n natuurlike frase soos "elke 15 minute".',
+    createDesc:
+      'Skeduleer \'n opdrag om outomaties te loop. Gebruik cron-sintaksis of \'n natuurlike frase soos "elke 15 minute".',
     nameLabel: 'Naam',
     namePlaceholder: 'Oggendbriefing',
     promptLabel: 'Opdrag',
     promptPlaceholder: 'Som my ongeleesde Slack-drade op en e-pos my die top 5...',
     frequencyLabel: 'Frekwensie',
     deliverLabel: 'Aflewer aan',
-    deliverNeedsHomeChannel: 'stel eers \'n tuiskanaal',
+    deliverNeedsHomeChannel: "stel eers 'n tuiskanaal",
     modelDefault: 'Verstek (globale model)',
     customScheduleLabel: 'Pasgemaakte skedule',
     customPlaceholder: '0 9 * * * of weeksdae om 9vm',
@@ -1758,7 +1812,7 @@ Los dit leeg om die ${mode}-standaard te behou.`,
     createAction: 'Skep cron',
     tabs: {
       jobs: 'Take',
-      blueprints: 'Bloudrukke',
+      blueprints: 'Bloudrukke'
     },
     blueprints: {
       tab: 'Bloudrukke',
@@ -1772,7 +1826,7 @@ Los dit leeg om die ${mode}-standaard te behou.`,
       loading: 'Laai bloudrukke...',
       failedLoad: 'Kon nie bloudrukke laai nie',
       emptyTitle: 'Geen bloudrukke beskikbaar nie',
-      emptyDesc: 'Geen outomatiseringsbloudrukke is op hierdie backend beskikbaar nie.',
+      emptyDesc: 'Geen outomatiseringsbloudrukke is op hierdie backend beskikbaar nie.'
     },
     count: count => `${count} ${count === 1 ? 'job' : 'jobs'}`,
     dayFallback: value => `dag ${value}`,
@@ -1782,7 +1836,7 @@ Los dit leeg om die ${mode}-standaard te behou.`,
     monthlyOnDayAt: (dayOfMonth, time) => `Maandeliks op dag ${dayOfMonth} om ${time}`,
     everyHourAt: minute => `Elke uur om :${minute}`,
     actionsFor: title => `Aksies vir ${title}`,
-    modelLabel: 'Model',
+    modelLabel: 'Model'
   },
   artifacts: {
     search: 'Soek artefakte...',
@@ -1816,14 +1870,14 @@ Los dit leeg om die ${mode}-standaard te behou.`,
     copyPath: 'Kopieer pad',
     itemsGeneric: 'artikels',
     rangeOf: (start, end, total) => `${start}-${end} van ${total}`,
-    goToPage: (itemLabel, page) => `Gaan na ${itemLabel}-bladsy ${page}`,
+    goToPage: (itemLabel, page) => `Gaan na ${itemLabel}-bladsy ${page}`
   },
   sidebar: {
     nav: {
       'new-session': 'Nuwe sessie',
       skills: 'Vermoëns',
       messaging: 'Boodskappe',
-      artifacts: 'Artefakte',
+      artifacts: 'Artefakte'
     },
     searchAria: 'Soek sessies',
     searchPlaceholder: 'Soek sessies…',
@@ -1832,14 +1886,14 @@ Los dit leeg om die ${mode}-standaard te behou.`,
     pinned: 'Vasgepen',
     sessions: 'Sessies',
     cronJobs: 'Cron-take',
-    groupAriaGrouped: 'Wys sessies as \'n enkele lys',
+    groupAriaGrouped: "Wys sessies as 'n enkele lys",
     groupAriaUngrouped: 'Groepeer sessies volgens werkspasie',
     showProjects: 'Wys projekte',
     showSessions: 'Wys sessies',
     groupTitleGrouped: 'Ontgroepeer sessies',
     groupTitleUngrouped: 'Groepeer volgens werkspasie',
-    allPinned: 'Alles hier is vasgepen. Heg \'n klets los om dit in onlangs te wys.',
-    shiftClickHint: 'Shift-klik \'n klets om vas te pen',
+    allPinned: "Alles hier is vasgepen. Heg 'n klets los om dit in onlangs te wys.",
+    shiftClickHint: "Shift-klik 'n klets om vas te pen",
     noWorkspace: 'Geen werkspasie',
     noProject: 'Geen projek',
     projectEmpty: 'Nog geen sessies',
@@ -1848,7 +1902,7 @@ Los dit leeg om die ${mode}-standaard te behou.`,
       sectionLabel: 'Projekte',
       newButton: 'Nuwe projek',
       createTitle: 'Nuwe projek',
-      createDesc: 'Gee \'n werkspasie \'n naam en voeg een of meer vouers by.',
+      createDesc: "Gee 'n werkspasie 'n naam en voeg een of meer vouers by.",
       renameTitle: 'Hernoem projek',
       addFolderTitle: 'Voeg vouer by',
       namePlaceholder: 'bv. Skunkworks',
@@ -1874,8 +1928,9 @@ Los dit leeg om die ${mode}-standaard te behou.`,
       copyPath: 'Kopieer pad',
       removeFromSidebar: 'Verberg uit sybalk',
       createFailed: 'Kon nie projek skep nie',
-      staleBackend: 'Dateer die OpenAmer-agterkant op om projekte te skep — jou agterkant is ouer as hierdie lessenaar-app (Instellings → Opdaterings → Agterkant).',
-      deleteConfirm: 'Dit verwyder die gestoorde projek uit OpenAmer. Lêers, git-repo\'s en werkbome bly onaangeraak.',
+      staleBackend:
+        'Dateer die OpenAmer-agterkant op om projekte te skep — jou agterkant is ouer as hierdie lessenaar-app (Instellings → Opdaterings → Agterkant).',
+      deleteConfirm: "Dit verwyder die gestoorde projek uit OpenAmer. Lêers, git-repo's en werkbome bly onaangeraak.",
       startWork: 'Nuwe werkboom',
       newWorktreeTitle: 'Nuwe werkboom',
       newWorktreeDesc: 'Noem die tak vir hierdie werkboom.',
@@ -1883,26 +1938,28 @@ Los dit leeg om die ${mode}-standaard te behou.`,
       baseBranchPlaceholder: 'Soek takke…',
       baseBranchNone: 'Geen takke gevind nie',
       startWorkFailed: 'Kon nie werkboom skep nie',
-      convertBranch: 'Omskep \'n tak…',
-      convertBranchTitle: 'Omskep \'n tak',
-      convertBranchDesc: 'Open uitgecheckte takke, of skep \'n werkboom vir \'n beskikbare tak.',
+      convertBranch: "Omskep 'n tak…",
+      convertBranchTitle: "Omskep 'n tak",
+      convertBranchDesc: "Open uitgecheckte takke, of skep 'n werkboom vir 'n beskikbare tak.",
       convertBranchPlaceholder: 'Soek takke…',
-      convertBranchInstead: 'Omskep \'n bestaande tak',
+      convertBranchInstead: "Omskep 'n bestaande tak",
       branchSwitchHome: 'skakel na tuis',
       branchCreateWorktree: 'nuwe werkboom',
       branchesLoading: 'Laai takke…',
       noBranches: 'Geen takke gevind nie',
       removeWorktree: 'Verwyder werkboom',
       removeWorktreeFailed: 'Kon nie werkboom verwyder nie (onvasgelegde veranderinge?)',
-      removeWorktreeConfirm: 'Verwyder dit uit git (verwyder die werkboomgids; die tak bly), of versteek net die baan in die sybalk en laat die werkboom op skyf.',
-      removeWorktreeDirty: 'Hierdie werkboom het onvasgelegde veranderinge. Dwing verwydering (gooi daardie veranderinge weg), of versteek net die baan en hou dit op skyf.',
+      removeWorktreeConfirm:
+        'Verwyder dit uit git (verwyder die werkboomgids; die tak bly), of versteek net die baan in die sybalk en laat die werkboom op skyf.',
+      removeWorktreeDirty:
+        'Hierdie werkboom het onvasgelegde veranderinge. Dwing verwydering (gooi daardie veranderinge weg), of versteek net die baan en hou dit op skyf.',
       forceRemove: 'Dwing verwyder',
       back: 'Alle projekte',
       branchOpenExisting: 'oop',
       branchOff: () => ({ after: '', before: 'branch off ' }),
       enter: label => `Maak ${label} oop`,
       reorder: label => `Herorder ${label}`,
-      toggle: label => `Wissel ${label}-sessies`,
+      toggle: label => `Wissel ${label}-sessies`
     },
     loading: 'Laai…',
     loadMore: 'Laai meer',
@@ -1928,7 +1985,7 @@ Los dit leeg om die ${mode}-standaard te behou.`,
       renamed: 'Hernoem',
       renameFailed: 'Hernoeming misluk',
       renameTitle: 'Hernoem sessie',
-      renameDesc: 'Gee hierdie gesprek \'n onthoubare titel. Laat leeg om te wis.',
+      renameDesc: "Gee hierdie gesprek 'n onthoubare titel. Laat leeg om te wis.",
       untitledPlaceholder: 'Sessie sonder titel',
       ageNow: 'nou',
       ageHour: 'u',
@@ -1937,19 +1994,19 @@ Los dit leeg om die ${mode}-standaard te behou.`,
       ownedByProfile: profile => `Profiel: ${profile}`,
       untitledChat: id => `Klets ${id}`,
       ageDay: 'd',
-      ageMin: 'm',
+      ageMin: 'm'
     },
     dateDivider: {
       today: 'Vroeër vandag',
       yesterday: 'Gister',
       thisWeek: 'Vroeër hierdie week',
       lastWeek: 'Verlede week',
-      thisMonth: 'Vroeër hierdie maand',
+      thisMonth: 'Vroeër hierdie maand'
     },
     noMatch: query => `Geen sessies pas by “${query}”.`,
     newSessionIn: label => `Nuwe sessie in ${label}`,
     showMoreIn: (count, label) => `Wys ${count} meer in ${label}`,
-    loadCount: step => `Laai ${step} meer`,
+    loadCount: step => `Laai ${step} meer`
   },
   composer: {
     message: 'Boodskap',
@@ -1984,11 +2041,11 @@ Los dit leeg om die ${mode}-standaard te behou.`,
     helpFooter: 'maak die volle paneel oop · backspace sluit',
     commandDescs: {
       '/help': 'volledige lys opdragte + sneltoetse',
-      '/clear': 'begin \'n nuwe sessie',
-      '/resume': 'hervat \'n vorige sessie',
+      '/clear': "begin 'n nuwe sessie",
+      '/resume': "hervat 'n vorige sessie",
       '/details': 'beheer transkripsiedetailvlak',
       '/copy': 'kopieer seleksie of laaste assistentboodskap',
-      '/quit': 'verlaat OpenAmer',
+      '/quit': 'verlaat OpenAmer'
     },
     hotkeyDescs: {
       'composer.mention': 'verwys na lêers, gidse, urls, git',
@@ -1998,9 +2055,9 @@ Los dit leeg om die ${mode}-standaard te behou.`,
       'composer.sendQueued': 'stuur volgende beurt in die tou',
       'keybinds.openPanel': 'alle sleutelbordkortpaaie',
       'composer.cancel': 'sluit popover · kanselleer uitvoering',
-      'composer.history': 'wissel popover / geskiedenis',
+      'composer.history': 'wissel popover / geskiedenis'
     },
-    attachUrlTitle: 'Heg \'n URL aan',
+    attachUrlTitle: "Heg 'n URL aan",
     attachUrlDesc: 'OpenAmer sal die bladsy haal en dit as konteks vir hierdie beurt insluit.',
     urlPlaceholder: 'https://example.com/post',
     urlHintPre: 'Sluit die volledige URL in, bv.',
@@ -2016,7 +2073,8 @@ Los dit leeg om die ${mode}-standaard te behou.`,
     queueResume: 'Hervat',
     queueResumeTip: 'Gepouseer deur Stop — hervat stuur van beurte in die tou',
     queueStuckTitle: 'Wagtende boodskap nie gestuur nie',
-    queueStuckBody: '\'n Wagtende beurt het aanhoudend misluk om te stuur. Dit is steeds in die wagry — probeer om dit weer te stuur.',
+    queueStuckBody:
+      "'n Wagtende beurt het aanhoudend misluk om te stuur. Dit is steeds in die wagry — probeer om dit weer te stuur.",
     previewUnavailable: 'Voorskou nie beskikbaar nie',
     dictating: 'Dikteer',
     preparingAudio: 'Berei klank voor',
@@ -2035,25 +2093,25 @@ Los dit leeg om die ${mode}-standaard te behou.`,
     tipPre: 'Wenk: tik',
     tipPost: 'om lêers inlyn te verwys.',
     snippetsTitle: 'Prompfragmente',
-    snippetsDesc: 'Kies \'n beginprompt om in die opsteller te sleep.',
+    snippetsDesc: "Kies 'n beginprompt om in die opsteller te sleep.",
     dropFiles: 'Sleep lêers om aan te heg',
     dropSession: 'Sleep om hierdie klets te koppel',
     snippets: {
       codeReview: {
         label: 'Kode-oorsig',
         description: 'Ouditeer die huidige verandering vir regressies, weggelate randgevalle en ontbrekende toetse.',
-        text: 'Hersien asseblief dit vir foute, regressies en ontbrekende toetse.',
+        text: 'Hersien asseblief dit vir foute, regressies en ontbrekende toetse.'
       },
       implementationPlan: {
         label: 'Implementeringsplan',
-        description: 'Skets \'n benadering voordat jy kode aanraak sodat die diff gefokus bly.',
-        text: 'Maak asseblief \'n bondige implementeringsplan voordat jy kode verander.',
+        description: "Skets 'n benadering voordat jy kode aanraak sodat die diff gefokus bly.",
+        text: "Maak asseblief 'n bondige implementeringsplan voordat jy kode verander."
       },
       explainThis: {
         label: 'Verduidelik dit',
         description: 'Gaan deur hoe die gekose kode werk en skakel na die sleutellêers.',
-        text: 'Verduidelik asseblief hoe dit werk en verwys my na die sleutellêers.',
-      },
+        text: 'Verduidelik asseblief hoe dit werk en verwys my na die sleutellêers.'
+      }
     },
     stop: 'Staak',
     stopShort: 'Staak',
@@ -2061,28 +2119,28 @@ Los dit leeg om die ${mode}-standaard te behou.`,
     wakingProfile: profile => `Maak ${profile} wakker…`,
     newSessionPlaceholders: [
       'Wat bou ons?',
-      'Gee OpenAmer \'n taak',
-      "Wat is op jou hart?",
+      "Gee OpenAmer 'n taak",
+      'Wat is op jou hart?',
       'Beskryf wat jy nodig het',
       'Wat moet ons aanpak?',
       'Vra enigiets',
-      'Begin met \'n doel',
+      "Begin met 'n doel"
     ],
     followUpPlaceholders: [
-      'Stuur \'n opvolg',
+      "Stuur 'n opvolg",
       'Voeg meer konteks by',
       'Verfyn die versoek',
-      "Wat is volgende?",
+      'Wat is volgende?',
       'Hou so aan',
       'Stoot dit verder',
-      'Pas aan of gaan voort',
+      'Pas aan of gaan voort'
     ],
     queued: count => `${count} In die waglys`,
     queuedPaused: count => `${count} In die waglys — onderbreek`,
     attachments: count => `${count} aanhegsel${count === 1 ? '' : 's'}`,
     previewLabel: label => `Voorbeskou ${label}`,
     couldNotPreview: label => `Kon nie ${label} voorskou nie`,
-    removeAttachment: label => `Verwyder ${label}`,
+    removeAttachment: label => `Verwyder ${label}`
   },
   statusStack: {
     agents: 'Agente',
@@ -2104,11 +2162,13 @@ Los dit leeg om die ${mode}-standaard te behou.`,
       viewAsList: 'Bekyk as lys',
       revert: 'Herstel',
       revertAll: 'Herstel alles',
-      revertConfirm: 'Gooi wysigings aan hierdie lêer weg en herstel dit na die vasgelegde toestand? Dit kan nie ongedaan gemaak word nie.',
-      revertAllConfirm: 'Gooi elke wysiging weg en herstel lêers na die vasgelegde toestand? Dit kan nie ongedaan gemaak word nie.',
+      revertConfirm:
+        'Gooi wysigings aan hierdie lêer weg en herstel dit na die vasgelegde toestand? Dit kan nie ongedaan gemaak word nie.',
+      revertAllConfirm:
+        'Gooi elke wysiging weg en herstel lêers na die vasgelegde toestand? Dit kan nie ongedaan gemaak word nie.',
       staged: 'Gemark',
       noChanges: 'Geen wysigings',
-      notRepo: 'Nie \'n git-bewaarplek nie',
+      notRepo: "Nie 'n git-bewaarplek nie",
       noDiff: 'Geen verskil om te wys nie',
       scopeUncommitted: 'Onvasgelê',
       scopeBranch: 'Tak',
@@ -2116,9 +2176,10 @@ Los dit leeg om die ${mode}-standaard te behou.`,
       generateCommitMessage: 'Genereer commit-boodskap',
       stopGenerating: 'Stop generering',
       createPr: 'Skep PR',
-      ghMissing: 'Installeer die GitHub CLI (gh) en teken in om PR\'s oop te maak',
-      agentShip: 'Vra OpenAmer om \'n PR oop te maak',
-      agentShipPrompt: 'Hersien die huidige veranderinge, commit dit met \'n duidelike conventional-commit-boodskap, push die tak en maak \'n pull request oop.',
+      ghMissing: "Installeer die GitHub CLI (gh) en teken in om PR's oop te maak",
+      agentShip: "Vra OpenAmer om 'n PR oop te maak",
+      agentShipPrompt:
+        "Hersien die huidige veranderinge, commit dit met 'n duidelike conventional-commit-boodskap, push die tak en maak 'n pull request oop.",
       newBranch: 'Nuwe tak',
       commit: 'Vaslê',
       commitAndPush: 'Vaslê & Stoot',
@@ -2130,13 +2191,13 @@ Los dit leeg om die ${mode}-standaard te behou.`,
       behind: count => `${count} agter`,
       branchOffFrom: base => `Nuwe tak vanaf ${base}`,
       switchTo: branch => `Skakel oor na ${branch}`,
-      switchFailed: branch => `Kon nie skakel na ${branch} nie`,
+      switchFailed: branch => `Kon nie skakel na ${branch} nie`
     },
     stop: 'Staak',
     background: count => `${count} Agtergrond`,
     subagents: count => `${count} Subagent${count === 1 ? '' : 's'}`,
     todos: (done, total) => `Take ${done}/${total}`,
-    exit: code => `verlaat ${code}`,
+    exit: code => `verlaat ${code}`
   },
   updates: {
     stages: {
@@ -2151,7 +2212,7 @@ Los dit leeg om die ${mode}-standaard te behou.`,
       done: 'Opdatering voltooi',
       manual: 'Dateer op vanaf jou terminaal',
       guiSkew: 'Dateer die lessenaartoepassing op',
-      error: 'Opdatering gepouseer',
+      error: 'Opdatering gepouseer'
     },
     checking: 'Soek opdaterings…',
     checkFailedTitle: 'Kon nie opdaterings nagaan nie',
@@ -2166,19 +2227,24 @@ Los dit leeg om die ${mode}-standaard te behou.`,
     availableBody: '’n Nuwe weergawe van OpenAmer is gereed om te installeer.',
     availableTitleBackend: 'Backend-opdatering beskikbaar',
     availableBodyBackend: '’n Nuwer weergawe van die gekoppelde OpenAmer-backend is gereed om te installeer.',
-    availableBodyNoChangelog: '’n Nuwer weergawe is gereed. Vrystellingsnotas is nie beskikbaar vir hierdie installasietipe nie.',
+    availableBodyNoChangelog:
+      '’n Nuwer weergawe is gereed. Vrystellingsnotas is nie beskikbaar vir hierdie installasietipe nie.',
     updateNow: 'Dateer nou op',
     maybeLater: 'Miskien later',
     manualTitle: 'Dateer op vanaf jou terminaal',
-    manualBody: 'Jy het OpenAmer vanaf die opdragreël geïnstalleer, so opdaterings loop ook daar. Plak dit in jou terminaal:',
+    manualBody:
+      'Jy het OpenAmer vanaf die opdragreël geïnstalleer, so opdaterings loop ook daar. Plak dit in jou terminaal:',
     manualPickedUp: 'OpenAmer sal die nuwe weergawe optel die volgende keer wat jy dit begin.',
     guiSkewTitle: 'Dateer die tafelbladprogram op',
-    guiSkewBody: 'Die backend is opgedateer, maar hierdie tafelbladprogram-pakket is nie verander nie. Dateer die OpenAmer-tafelbladprogram op of herinstalleer dit (jou AppImage / .deb / .rpm) om te pas.',
+    guiSkewBody:
+      'Die backend is opgedateer, maar hierdie tafelbladprogram-pakket is nie verander nie. Dateer die OpenAmer-tafelbladprogram op of herinstalleer dit (jou AppImage / .deb / .rpm) om te pas.',
     copy: 'Kopieer',
     copied: 'Gekopieer',
     done: 'Klaar',
-    applyingBody: 'Die OpenAmer-opdateerder neem oor in sy eie venster en maak OpenAmer outomaties weer oop wanneer dit klaar is. Moet asseblief nie self OpenAmer weer oopmaak terwyl dit opdateer nie.',
-    applyingBodyBackend: 'Die afgeleë backend pas die opdatering toe en sal herbegin. OpenAmer verbind outomaties weer wanneer dit terug is.',
+    applyingBody:
+      'Die OpenAmer-opdateerder neem oor in sy eie venster en maak OpenAmer outomaties weer oop wanneer dit klaar is. Moet asseblief nie self OpenAmer weer oopmaak terwyl dit opdateer nie.',
+    applyingBodyBackend:
+      'Die afgeleë backend pas die opdatering toe en sal herbegin. OpenAmer verbind outomaties weer wanneer dit terug is.',
     applyingClose: 'Hierdie venster sal sluit terwyl die opdatering loop, dan maak OpenAmer vanself weer oop.',
     errorTitle: 'Opdatering het nie klaargemaak nie',
     errorBody: 'Geen kommer — niks het verlore gegaan nie. Jy kan nou weer probeer.',
@@ -2189,13 +2255,16 @@ Los dit leeg om die ${mode}-standaard te behou.`,
       restarting: 'Backend herbegin om die opdatering te laai…',
       notAvailable: 'Opdatering nie beskikbaar vir hierdie backend nie.',
       failed: 'Backend-opdatering het misluk.',
-      noReturn: 'Backend het nie weer aanlyn gekom nie. Die opdatering het dalk nie voltooi nie — kontroleer die backend-gasheer.',
+      noReturn:
+        'Backend het nie weer aanlyn gekom nie. Die opdatering het dalk nie voltooi nie — kontroleer die backend-gasheer.'
     },
     appErrors: {
-      updateLocked: 'Opdatering gestaak: \'n ander OpenAmer-venster of \'n terminal wat openamer laat loop, hou hierdie installasie oop. Maak dit toe en probeer weer.',
-      updateFailed: 'Die opdatering het nie voltooi nie. Geen bekommernis — niks is verloor nie. Jy kan nou weer probeer.',
+      updateLocked:
+        "Opdatering gestaak: 'n ander OpenAmer-venster of 'n terminal wat openamer laat loop, hou hierdie installasie oop. Maak dit toe en probeer weer.",
+      updateFailed:
+        'Die opdatering het nie voltooi nie. Geen bekommernis — niks is verloor nie. Jy kan nou weer probeer.'
     },
-    moreChanges: count => `+ ${count} meer verandering${count === 1 ? '' : 's'} ingesluit.`,
+    moreChanges: count => `+ ${count} meer verandering${count === 1 ? '' : 's'} ingesluit.`
   },
   install: {
     stageStates: {
@@ -2203,24 +2272,27 @@ Los dit leeg om die ${mode}-standaard te behou.`,
       running: 'Installeer tans',
       succeeded: 'Klaar',
       skipped: 'Oorgeslaan',
-      failed: 'Misluk',
+      failed: 'Misluk'
     },
-    oneTimeTitle: 'OpenAmer benodig \'n eenmalige installasie',
+    oneTimeTitle: "OpenAmer benodig 'n eenmalige installasie",
     installCommand: 'Installasiebevel',
     copyCommand: 'Kopieer bevel',
     viewDocs: 'Bekyk installasiedokumente',
     installTo: 'Sal installeer na',
     retryAfterRun: 'Ek het dit uitgevoer -- probeer weer',
     setupChoiceTitle: 'Stel OpenAmer Desktop op',
-    setupChoiceDesc: 'Koppel hierdie app aan \'n OpenAmer-gateway wat jy reeds bedryf, of installeer OpenAmer plaaslik op hierdie rekenaar.',
+    setupChoiceDesc:
+      "Koppel hierdie app aan 'n OpenAmer-gateway wat jy reeds bedryf, of installeer OpenAmer plaaslik op hierdie rekenaar.",
     connectExistingTitle: 'Koppel aan bestaande OpenAmer',
     connectExistingShort: 'Koppel bestaande',
-    connectExistingDesc: 'Gebruik \'n afgeleë backend met \'n sessietoken of blaaier-aanmelding. Geen plaaslike installasie sal begin nie.',
+    connectExistingDesc:
+      "Gebruik 'n afgeleë backend met 'n sessietoken of blaaier-aanmelding. Geen plaaslike installasie sal begin nie.",
     installLocalTitle: 'Installeer OpenAmer plaaslik',
     installLocalDesc: 'Laai OpenAmer af, skep sy Python-omgewing en laat die backend op hierdie rekenaar loop.',
     localStartUnavailable: 'Plaaslike installasie kon nie begin nie. Herbegin OpenAmer Desktop en probeer weer.',
     remoteSetupTitle: 'Koppel aan bestaande OpenAmer',
-    remoteSetupDesc: 'Voer jou gateway-URL in. OpenAmer Desktop sal bepaal of dit \'n token of blaaieraanmelding nodig het.',
+    remoteSetupDesc:
+      "Voer jou gateway-URL in. OpenAmer Desktop sal bepaal of dit 'n token of blaaieraanmelding nodig het.",
     remoteUrlTitle: 'Gateway-URL',
     remoteUrlDesc: 'Gebruik die basis-URL van die OpenAmer-gateway, insluitend https:// wanneer dit op afstand is.',
     remoteUrlPlaceholder: 'https://gateway.example.com/openamer',
@@ -2231,21 +2303,23 @@ Los dit leeg om die ${mode}-standaard te behou.`,
     authSignedIn: 'Blaaieraanmelding voltooi.',
     connected: 'Gekoppel',
     signIn: 'Meld aan',
-    enterUrlFirst: 'Voer eers \'n gateway-URL in.',
+    enterUrlFirst: "Voer eers 'n gateway-URL in.",
     signInIncomplete: 'Die aanmeldvenster het gesluit voordat verifikasie voltooi is.',
     tokenTitle: 'Sessietoken',
     tokenDesc: 'Plak die sessietoken uit die .env-lêer van die afgeleë gateway.',
     pasteSessionToken: 'Plak sessietoken',
     incompleteSignInTest: 'Meld aan voordat jy hierdie OAuth-beheerde gateway toets.',
-    incompleteTokenTest: 'Voer \'n sessietoken in voordat jy hierdie poort toets.',
+    incompleteTokenTest: "Voer 'n sessietoken in voordat jy hierdie poort toets.",
     testConnection: 'Toets verbinding',
     applyRemote: 'Pas toe en herverbind',
     backToSetup: 'Terug',
     failedTitle: 'Installasie het misluk',
     settingUpTitle: 'Stel OpenAmer Agent op',
     finishingTitle: 'Maak klaar',
-    failedDesc: 'Een van die installasiestappe het misluk. Op Windows kan dit gebeur as nog \'n OpenAmer CLI of lessenaar-instansie loop. Stop enige lopende OpenAmer-instansies en probeer dan weer. Kyk na die besonderhede hieronder of die lessenaarlog vir die volledige transkripsie.',
-    activeDesc: 'Dit is \'n eenmalige opstelling. Die OpenAmer-installeerder laai afhanklikhede af en konfigureer jou masjien. Volgende bekendstellings sal hierdie stap oorslaan.',
+    failedDesc:
+      "Een van die installasiestappe het misluk. Op Windows kan dit gebeur as nog 'n OpenAmer CLI of lessenaar-instansie loop. Stop enige lopende OpenAmer-instansies en probeer dan weer. Kyk na die besonderhede hieronder of die lessenaarlog vir die volledige transkripsie.",
+    activeDesc:
+      "Dit is 'n eenmalige opstelling. Die OpenAmer-installeerder laai afhanklikhede af en konfigureer jou masjien. Volgende bekendstellings sal hierdie stap oorslaan.",
     fetchingManifest: 'Haal installeerder-manifes...',
     error: 'Fout',
     hideOutput: 'Versteek installeerder-uitset',
@@ -2257,57 +2331,59 @@ Los dit leeg om die ${mode}-standaard te behou.`,
     copiedOutput: 'Gekopieer!',
     copyOutput: 'Kopieer uitset',
     reloadRetry: 'Herlaai en probeer weer',
-    unsupportedDesc: platform => `Geoutomatiseerde eerste-bekendstellingsinstallasie is nog nie beskikbaar op ${platform} nie. Maak Terminal oop en voer die onderstaande opdrag uit, en herbegin dan hierdie toepassing. Daaropvolgende bekendstellings sal hierdie stap oorslaan.`,
+    unsupportedDesc: platform =>
+      `Geoutomatiseerde eerste-bekendstellingsinstallasie is nog nie beskikbaar op ${platform} nie. Maak Terminal oop en voer die onderstaande opdrag uit, en herbegin dan hierdie toepassing. Daaropvolgende bekendstellings sal hierdie stap oorslaan.`,
     authNeedsOauth: provider => `Teken in met ${provider} voordat jy hierdie gateway toets.`,
     signInWith: provider => `Teken in met ${provider}`,
     testSucceeded: (baseUrl, version) => `Gekoppel aan ${baseUrl}${version ? ` (${version})` : ''}.`,
     progress: (completed, total) => `${completed} van ${total} stappe voltooi`,
     currentStage: stage => ` -- nou: ${stage}`,
-    lines: count => `${count} reël${count === 1 ? '' : 's'}`,
+    lines: count => `${count} reël${count === 1 ? '' : 's'}`
   },
   onboarding: {
     headerTitle: 'Kom ons stel jou op met OpenAmer Agent',
-    headerDesc: 'Koppel \'n modelverskaffer om te begin gesels. Meeste opsies neem een klik.',
-    preparingInstall: 'OpenAmer voltooi die installasie. Dit neem gewoonlik minder as \'n minuut by die eerste lopie.',
+    headerDesc: "Koppel 'n modelverskaffer om te begin gesels. Meeste opsies neem een klik.",
+    preparingInstall: "OpenAmer voltooi die installasie. Dit neem gewoonlik minder as 'n minuut by die eerste lopie.",
     starting: 'Begin OpenAmer…',
     lookingUpProviders: 'Soek verskaffers...',
     collapse: 'Vou in',
     otherProviders: 'Ander verskaffers',
-    haveApiKey: 'Ek het \'n API-sleutel',
-    chooseLater: 'Ek kies later \'n verskaffer',
+    haveApiKey: "Ek het 'n API-sleutel",
+    chooseLater: "Ek kies later 'n verskaffer",
     recommended: 'Aanbeveel',
     connected: 'Gekoppel',
     featuredPitch: 'Een intekening, 300+ voorste modelle — die aanbevole manier om OpenAmer te gebruik',
     fireworksPitch: 'Direkte model-API — voorste modelle gehuisves deur Fireworks',
-    openRouterPitch: 'Een sleutel, honderde modelle — \'n soliede verstek',
+    openRouterPitch: "Een sleutel, honderde modelle — 'n soliede verstek",
     apiKeyOptions: {
       fireworks: {
         short: 'direkte model-API',
-        description: 'Direkte toegang tot modelle wat deur Fireworks AI gehuisves word.',
+        description: 'Direkte toegang tot modelle wat deur Fireworks AI gehuisves word.'
       },
       openrouter: {
         short: 'een sleutel, baie modelle',
-        description: 'Huisves honderde modelle agter \'n enkele sleutel. Goeie verstek vir nuwe installasies.',
+        description: "Huisves honderde modelle agter 'n enkele sleutel. Goeie verstek vir nuwe installasies."
       },
       openai: {
         short: 'GPT-klas modelle',
-        description: 'Direkte toegang tot OpenAI-modelle.',
+        description: 'Direkte toegang tot OpenAI-modelle.'
       },
       gemini: {
         short: 'Gemini-modelle',
-        description: 'Direkte toegang tot Google Gemini-modelle.',
+        description: 'Direkte toegang tot Google Gemini-modelle.'
       },
       xai: {
         short: 'Grok-modelle',
-        description: 'Direkte toegang tot xAI Grok-modelle.',
+        description: 'Direkte toegang tot xAI Grok-modelle.'
       },
       local: {
         short: 'self-gehost',
-        description: 'Wys OpenAmer na \'n plaaslike of self-gehoste OpenAI-versoenbare eindpunt (vLLM, llama.cpp, Ollama, ens).',
-      },
+        description:
+          "Wys OpenAmer na 'n plaaslike of self-gehoste OpenAI-versoenbare eindpunt (vLLM, llama.cpp, Ollama, ens)."
+      }
     },
     backToSignIn: 'Terug na aanmelding',
-    getKey: 'Kry \'n sleutel',
+    getKey: "Kry 'n sleutel",
     replaceCurrent: 'Vervang huidige waarde',
     pasteApiKey: 'Plak API-sleutel',
     localApiKeyPlaceholder: 'API-sleutel (opsioneel — net as jou eindpunt een vereis)',
@@ -2316,11 +2392,11 @@ Los dit leeg om die ${mode}-standaard te behou.`,
     update: 'Opdateer',
     flowSubtitles: {
       pkce: 'Maak jou blaaier oop om aan te meld, en gaan dan hier voort',
-      device_code: 'Maak \'n verifikasiebladsy in jou blaaier oop — OpenAmer verbind outomaties',
-      external: 'Meld een keer in jou terminal aan, kom dan terug na die gesprek',
+      device_code: "Maak 'n verifikasiebladsy in jou blaaier oop — OpenAmer verbind outomaties",
+      external: 'Meld een keer in jou terminal aan, kom dan terug na die gesprek'
     },
     signInFailed: 'Aanmelding het misluk. Probeer weer.',
-    pickDifferentProvider: 'Kies \'n ander verskaffer',
+    pickDifferentProvider: "Kies 'n ander verskaffer",
     authorizeThere: 'Magtig OpenAmer daar.',
     copyAuthCode: 'Kopieer die magtigingskode en plak dit hieronder.',
     pasteAuthCode: 'Plak magtigingskode',
@@ -2340,13 +2416,15 @@ Los dit leeg om die ${mode}-standaard te behou.`,
     connectedPicking: provider => `${provider} gekoppel. Kies 'n verstekmodel...`,
     signInWith: provider => `Meld aan met ${provider}`,
     openedBrowser: provider => `Ons het ${provider} in jou blaaier oopgemaak.`,
-    autoBrowser: provider => `Ons het ${provider} in jou blaaier oopgemaak. Magtig OpenAmer daar en jy sal outomaties verbind word — niks om te kopieer of te plak nie.`,
-    externalPending: provider => `${provider} meld aan via sy eie CLI. Voer hierdie opdrag in 'n terminaal uit, kom dan terug en kies "Ek het aangemeld":`,
+    autoBrowser: provider =>
+      `Ons het ${provider} in jou blaaier oopgemaak. Magtig OpenAmer daar en jy sal outomaties verbind word — niks om te kopieer of te plak nie.`,
+    externalPending: provider =>
+      `${provider} meld aan via sy eie CLI. Voer hierdie opdrag in 'n terminaal uit, kom dan terug en kies "Ek het aangemeld":`,
     deviceCodeOpened: provider => `Ons het ${provider} in jou blaaier oopgemaak. Voer hierdie kode daar in:`,
     pro: 'Professioneel',
     price: (input, output) => `${input} in / ${output} uit per Mtok`,
     startChatting: 'Begin',
-    docs: provider => `${provider}-dokumentasie`,
+    docs: provider => `${provider}-dokumentasie`
   },
   modelPicker: {
     title: 'Wissel model',
@@ -2357,18 +2435,18 @@ Los dit leeg om die ${mode}-standaard te behou.`,
     addProvider: 'Voeg verskaffer by',
     loadFailed: 'Kon nie modelle laai nie',
     noAuthenticatedProviders: 'Geen geauthentiseerde verskaffers nie.',
-    proNeedsSubscription: 'Pro-modelle benodig \'n betaalde OpenAmer-intekening.',
+    proNeedsSubscription: "Pro-modelle benodig 'n betaalde OpenAmer-intekening.",
     free: 'Gratis',
     freeTier: 'Gratis vlak',
     priceTitle: 'Inset / Uitset prys per miljoen tokens',
     pro: 'Professioneel',
-    wasPrice: 'was',
+    wasPrice: 'was'
   },
   modelVisibility: {
     title: 'Modelle',
     search: 'Soek modelle',
     noAuthenticatedProviders: 'Geen geauthentiseerde verskaffers nie.',
-    addProvider: 'Voeg verskaffer by…',
+    addProvider: 'Voeg verskaffer by…'
   },
   shell: {
     windowControls: 'Vensterbeheer',
@@ -2379,7 +2457,7 @@ Los dit leeg om die ${mode}-standaard te behou.`,
       noModels: 'Geen modelle gevind nie',
       editModels: 'Wysig modelle…',
       refreshModels: 'Verfris modelle',
-      fast: 'Vinnig',
+      fast: 'Vinnig'
     },
     modelOptions: {
       noOptions: 'Geen opsies vir hierdie model nie',
@@ -2395,7 +2473,7 @@ Los dit leeg om die ${mode}-standaard te behou.`,
       updateFailed: 'Modelopsie-opdatering het misluk',
       fastFailed: 'Vinnige modus-opdatering het misluk',
       medium: 'Gemiddeld',
-      ultra: 'Uitgebreid',
+      ultra: 'Uitgebreid'
     },
     gatewayMenu: {
       connected: 'Gekoppel',
@@ -2410,7 +2488,7 @@ Los dit leeg om die ${mode}-standaard te behou.`,
       viewAllLogs: 'Bekyk alle logs →',
       messagingPlatforms: 'Boodskapplatforms',
       gateway: 'Poort',
-      connection: label => `Verbinding: ${label}`,
+      connection: label => `Verbinding: ${label}`
     },
     approvalMode: {
       title: 'Goedkeuringsmodus',
@@ -2420,7 +2498,7 @@ Los dit leeg om die ${mode}-standaard te behou.`,
       smartDescription: 'Beoordeel aksies outomaties en vra wanneer nodig',
       off: 'Af',
       offDescription: 'Voer uit sonder goedkeuringsvrae',
-      ariaLabel: mode => `Goedkeuringsmodus: ${mode}`,
+      ariaLabel: mode => `Goedkeuringsmodus: ${mode}`
     },
     statusbar: {
       unknown: 'onbekend',
@@ -2457,13 +2535,13 @@ Los dit leeg om die ${mode}-standaard te behou.`,
           subagent_definitions: 'Subagent-definisies',
           system_prompt: 'Stelselprompt',
           tool_definitions: 'Gereedskapdefinisies',
-          mcp: 'MCP',
+          mcp: 'MCP'
         },
         empty: 'Nog geen konteksdata nie',
         loading: 'Laai uiteensetting…',
         title: 'Konteksgebruik',
         percentFull: percent => `${percent}% vol`,
-        tokenSummary: (used, max) => `${used} / ${max} tekseenhede`,
+        tokenSummary: (used, max) => `${used} / ${max} tekseenhede`
       },
       openContextUsage: 'Open konteksgebruik-uiteensetting',
       session: 'Sessie',
@@ -2475,7 +2553,8 @@ Los dit leeg om die ${mode}-standaard te behou.`,
       modelPinned: 'deur jou vasgespeld; nuwe gesprekke gebruik dit in plaas van die Instellings-verstek',
       webhooks: 'Webhake',
       openWebhooks: 'Maak webhake oop',
-      yoloOn: 'YOLO aan — keur gevaarlike opdragte outomaties goed. Klik om af te skakel. Shift+click wissel dit globaal.',
+      yoloOn:
+        'YOLO aan — keur gevaarlike opdragte outomaties goed. Klik om af te skakel. Shift+click wissel dit globaal.',
       yoloOff: 'YOLO af — klik om gevaarlike opdragte outomaties goed te keur. Shift+click wissel dit globaal.',
       commitsBehind: (count, branch) => `${count} vaslegging${count === 1 ? '' : 's'} agter ${branch}`,
       desktopVersion: version => `OpenAmer-werkskerm weergawe ${version}`,
@@ -2495,8 +2574,8 @@ Los dit leeg om die ${mode}-standaard te behou.`,
       running: count => `${count} loop`,
       cron: 'Taakskeduleerder',
       modelTitle: (provider, model) => `Model · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
-    },
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
+    }
   },
   rightSidebar: {
     aria: 'Regter sybalk',
@@ -2513,14 +2592,14 @@ Los dit leeg om die ${mode}-standaard te behou.`,
     collapseAll: 'Vou alle gidse in',
     previewUnavailable: 'Voorskou nie beskikbaar nie',
     noProjectTitle: 'Geen projek nie',
-    noProjectBody: 'Maak \'n projek oop om sy lêers te blaai en veranderinge te hersien.',
+    noProjectBody: "Maak 'n projek oop om sy lêers te blaai en veranderinge te hersien.",
     noProjectOpen: 'Geen projek oop nie',
     noDiffs: 'Geen verskille nie',
     unreadableTitle: 'Onleesbaar',
     emptyTitle: 'Leeg',
     emptyBody: 'Hierdie vouer is leeg.',
     treeErrorTitle: 'Boomfout',
-    treeErrorBody: 'Die lêerboom het \'n fout ondervind met die vertoon van hierdie vouer.',
+    treeErrorBody: "Die lêerboom het 'n fout ondervind met die vertoon van hierdie vouer.",
     tryAgain: 'Probeer weer',
     loadingTree: 'Lêerboom laai',
     loadingFiles: 'Lêers laai',
@@ -2532,7 +2611,7 @@ Los dit leeg om die ${mode}-standaard te behou.`,
     addToChat: 'Voeg by gesprek',
     folderTip: cwd => `${cwd} — klik om vouer te verander`,
     couldNotPreview: path => `Kon nie ${path} voorskou nie`,
-    unreadableBody: error => `Kon nie hierdie vouer lees nie (${error}).`,
+    unreadableBody: error => `Kon nie hierdie vouer lees nie (${error}).`
   },
   preview: {
     tab: 'Voorskou',
@@ -2551,7 +2630,7 @@ Los dit leeg om die ${mode}-standaard te behou.`,
     renderedPreview: 'VOORSKOU',
     diff: 'VERSKIL',
     unknownSize: 'onbekende grootte',
-    binaryTitle: 'Dit lyk soos \'n binêre lêer',
+    binaryTitle: "Dit lyk soos 'n binêre lêer",
     largeTitle: 'Hierdie lêer is groot',
     previewAnyway: 'Voorskou tog',
     truncated: 'Wys eerste 512 KB.',
@@ -2560,7 +2639,8 @@ Los dit leeg om die ${mode}-standaard te behou.`,
     editing: 'Wysig tans',
     unsavedChanges: 'Onbewaarde veranderinge',
     diskChangedTitle: 'Lêer het op skyf verander',
-    diskChangedBody: 'Hierdie lêer het verander sedert jy dit oopgemaak het. Oorskryf dit met jou weergawe, of verwerp jou wysigings en herlaai?',
+    diskChangedBody:
+      'Hierdie lêer het verander sedert jy dit oopgemaak het. Oorskryf dit met jou weergawe, of verwerp jou wysigings en herlaai?',
     overwrite: 'Oorskryf',
     discardReload: 'Verwerp en herlaai',
     console: {
@@ -2581,7 +2661,7 @@ Los dit leeg om die ${mode}-standaard te behou.`,
       sentTitle: 'Na klets gestuur',
       messages: count => `${count} konsoleboodskappe`,
       selected: count => `${count} gekies`,
-      sentMessage: count => `${count} logboekinskrywing${count === 1 ? 'y' : 'ies'} by boodskapveld gevoeg`,
+      sentMessage: count => `${count} logboekinskrywing${count === 1 ? 'y' : 'ies'} by boodskapveld gevoeg`
     },
     web: {
       appFailedToBoot: 'Voorskou-app kon nie begin nie',
@@ -2602,9 +2682,11 @@ Los dit leeg om die ${mode}-standaard te behou.`,
       reloadingNow: 'Herlaai nou die voorskou.',
       restartFailedTitle: 'Voorskou-herbegin het misluk',
       restartFailedMessage: 'OpenAmer kon nie die bediener herbegin nie.',
-      stillWorking: 'OpenAmer werk nog, maar geen herbeginresultaat het nog gekom nie. Die bedieneropdrag loop moontlik in die voorgrond.',
+      stillWorking:
+        'OpenAmer werk nog, maar geen herbeginresultaat het nog gekom nie. Die bedieneropdrag loop moontlik in die voorgrond.',
       workspaceReloading: 'Werkruimte het verander, voorskou word herlaai',
-      moduleMimeDescription: 'Moduleskrifte word met die verkeerde MIME-tipe bedien. Dit beteken gewoonlik dat \'n statiese lêerbediener \'n Vite/React-app bedien in plaas van die projek se ontwikkelbediener.',
+      moduleMimeDescription:
+        "Moduleskrifte word met die verkeerde MIME-tipe bedien. Dit beteken gewoonlik dat 'n statiese lêerbediener 'n Vite/React-app bedien in plaas van die projek se ontwikkelbediener.",
       unreachableDescription: 'Die voorskoubladsy kon nie bereik word nie.',
       fallbackTitle: 'Voorskou',
       lookingRestart: taskId => `OpenAmer soek 'n voorskoubediener om te herbegin (${taskId})`,
@@ -2615,14 +2697,14 @@ Los dit leeg om die ${mode}-standaard te behou.`,
       filesChanged: (count, url) => `${count} lêerveranderings, herlaai voorskou: ${url}`,
       watchFailed: message => `Kon nie voorskoulêer monitor nie: ${message}`,
       loadFailedConsole: (code, message) => `Laai het misluk${code ? ` (${code})` : ''}: ${message}`,
-      openTarget: url => `Maak ${url} oop`,
+      openTarget: url => `Maak ${url} oop`
     },
     linkHint: 'âŒ˜/Ctrl-click vir voorskoupaneel',
     closeTab: label => `Sluit ${label}`,
     binaryBody: label => `Die voorskou van ${label} kan onleesbare teks wys.`,
     largeBody: (label, size) => `${label} is ${size}. OpenAmer sal slegs die eerste 512 KB wys.`,
     noInlineBody: mimeType => `${mimeType || 'This file type'} kan steeds as konteks aangeheg word.`,
-    saveFailed: message => `Kon nie stoor nie: ${message}`,
+    saveFailed: message => `Kon nie stoor nie: ${message}`
   },
   zones: {
     showHeader: 'Wys kopbalk',
@@ -2630,7 +2712,8 @@ Los dit leeg om die ${mode}-standaard te behou.`,
     minimize: 'Minimeer',
     restore: 'Herstel',
     closeRunningTitle: 'Sluit lopende oortjie?',
-    closeRunningBody: 'Hierdie gesprek werk nog (of wag op jou insette). As jy die oortjie sluit, word dit verberg — die sessie behou sy vordering en kan vanaf die sybalk heropen word.',
+    closeRunningBody:
+      'Hierdie gesprek werk nog (of wag op jou insette). As jy die oortjie sluit, word dit verberg — die sessie behou sy vordering en kan vanaf die sybalk heropen word.',
     closeRunningConfirm: 'Sluit oortjie',
     closeOthers: 'Sluit ander',
     closeToRight: 'Sluit regs',
@@ -2642,7 +2725,7 @@ Los dit leeg om die ${mode}-standaard te behou.`,
     dirRight: 'regs',
     pluginDisabledBody: 'Heraktiveer dit in Instellings → Inproppe om die paneel terug te bring.',
     editTitle: 'Uitlegte',
-    editHint: 'Kies \'n uitleg, of sleep panele tussen sones. Regskliek op \'n sone om te verdeel.',
+    editHint: "Kies 'n uitleg, of sleep panele tussen sones. Regskliek op 'n sone om te verdeel.",
     reset: 'Stel terug',
     templates: 'Sjablone',
     custom: 'Pasgemaak',
@@ -2667,13 +2750,13 @@ Los dit leeg om die ${mode}-standaard te behou.`,
     mergeZones: count => `Voeg ${count} sones saam`,
     customZoneName: count => `Pasgemaakte ${count}-sone`,
     layoutNamePlaceholder: fallback => `Uitlegnaam (${fallback})`,
-    zoneCount: count => `${count} sones`,
+    zoneCount: count => `${count} sones`
   },
   assistant: {
     thread: {
       loadingSession: 'Laai sessie',
       showEarlier: 'Wys vroeëre boodskappe',
-      loadingResponse: 'OpenAmer laai \'n antwoord',
+      loadingResponse: "OpenAmer laai 'n antwoord",
       thinking: 'Dink',
       copy: 'Kopieer',
       refresh: 'Verfris',
@@ -2691,18 +2774,20 @@ Los dit leeg om die ${mode}-standaard te behou.`,
       restoreCheckpoint: 'Herstel kontrolepunt',
       restoreFromHere: 'Herstel kontrolepunt — voer weer uit vanaf hierdie prompt',
       restoreTitle: 'Herstel na hierdie kontrolepunt?',
-      restoreBody: 'Alles ná hierdie prompt word uit die gesprek verwyder, en die prompt word van hier af weer uitgevoer.',
+      restoreBody:
+        'Alles ná hierdie prompt word uit die gesprek verwyder, en die prompt word van hier af weer uitgevoer.',
       restoreConfirm: 'Herstel & voer weer uit',
       restoreNext: 'Herstel volgende kontrolepunt',
       goForward: 'Gaan vorentoe',
       sendEdited: 'Stuur gewysigde boodskap',
       attachingFile: 'Heg aan...',
       stop: 'Staak',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       today: time => `Vandag, ${time}`,
-      yesterday: time => `Gister, ${time}`,
+      yesterday: time => `Gister, ${time}`
     },
     approval: {
       gatewayDisconnected: 'OpenAmer-gateway is nie gekoppel nie',
@@ -2716,7 +2801,8 @@ Los dit leeg om die ${mode}-standaard te behou.`,
       reject: 'Verwerp',
       alwaysTitle: 'Sta hierdie opdrag altyd toe?',
       alwaysAllow: 'Sta altyd toe',
-      alwaysDescription: pattern => `Dit voeg die patroon “${pattern}” by jou permanente toelaatlys (~/.openamer/config.yaml). OpenAmer sal nie weer vir sulke opdragte vra nie — in hierdie sessie of enige toekomstige sessie.`,
+      alwaysDescription: pattern =>
+        `Dit voeg die patroon “${pattern}” by jou permanente toelaatlys (~/.openamer/config.yaml). OpenAmer sal nie weer vir sulke opdragte vra nie — in hierdie sessie of enige toekomstige sessie.`
     },
     clarify: {
       notReady: 'Ophelderingversoek is nog nie gereed nie',
@@ -2728,9 +2814,9 @@ Los dit leeg om die ${mode}-standaard te behou.`,
       skip: 'Slaan oor',
       skipped: 'Oorgeslaan',
       continueLabel: 'Gaan voort',
-      lateAnswerTip: 'Stel hierdie antwoord as \'n opvolgberig op',
-      lateAnswerHint: 'Hierdie prompt wag nie meer nie. Kies \'n opsie om dit as \'n opvolgberig op te stel.',
-      lateAnswer: (question, choice) => `Oor: "${question}" — my antwoord: ${choice}`,
+      lateAnswerTip: "Stel hierdie antwoord as 'n opvolgberig op",
+      lateAnswerHint: "Hierdie prompt wag nie meer nie. Kies 'n opsie om dit as 'n opvolgberig op te stel.",
+      lateAnswer: (question, choice) => `Oor: "${question}" — my antwoord: ${choice}`
     },
     tool: {
       code: 'Kode',
@@ -2764,123 +2850,123 @@ Los dit leeg om die ${mode}-standaard te behou.`,
         ran: 'Uitgevoer',
         running: 'Voer uit',
         ranCode: 'Kode uitgevoer',
-        runningCode: 'Skrip',
+        runningCode: 'Skrip'
       },
       prefixes: {
         browser: 'Blaaier',
-        web: 'Web',
+        web: 'Web'
       },
       titles: {
         browser_click: {
           done: 'Op bladsyelement geklik',
           pending: 'Klik op bladsyelement',
-          pendingAction: 'Klik',
+          pendingAction: 'Klik'
         },
         browser_fill: {
           done: 'Vormveld ingevul',
           pending: 'Vul vormveld in',
-          pendingAction: 'Invul',
+          pendingAction: 'Invul'
         },
         browser_navigate: {
           done: 'Bladsy oopgemaak',
           pending: 'Bladsy oopmaak',
-          pendingAction: 'Oopmaak',
+          pendingAction: 'Oopmaak'
         },
         browser_snapshot: {
           done: 'Bladsy-momentopname vasgelê',
           pending: 'Neem bladsy-momentopname',
-          pendingAction: 'Vaslé',
+          pendingAction: 'Vaslé'
         },
         browser_take_screenshot: {
           done: 'Skermskoot geneem',
           pending: 'Neem skermskoot',
-          pendingAction: 'Vaslé',
+          pendingAction: 'Vaslé'
         },
         browser_type: {
           done: 'Op bladsy getik',
           pending: 'Tik op bladsy',
-          pendingAction: 'Tik',
+          pendingAction: 'Tik'
         },
         clarify: {
           done: 'Vraag gevra',
-          pending: 'Vra \'n vraag',
-          pendingAction: 'Vra',
+          pending: "Vra 'n vraag",
+          pendingAction: 'Vra'
         },
         cronjob: {
           done: 'Cron-taak',
           pending: 'Skeduleer cron-taak',
-          pendingAction: 'Skeduleer',
+          pendingAction: 'Skeduleer'
         },
         edit_file: {
           done: 'Lêer geredigeer',
           pending: 'Redigeer lêer',
-          pendingAction: 'Redigering',
+          pendingAction: 'Redigering'
         },
         execute_code: {
           done: 'Kode uitgevoer',
           pending: 'Skriptering',
-          pendingAction: 'Skriptering',
+          pendingAction: 'Skriptering'
         },
         image_generate: {
           done: 'Beeld gegenereer',
           pending: 'Genereer beeld',
-          pendingAction: 'Genereer',
+          pendingAction: 'Genereer'
         },
         list_files: {
           done: 'Lêers gelys',
           pending: 'Lys lêers',
-          pendingAction: 'Lys',
+          pendingAction: 'Lys'
         },
         patch: {
           done: 'Lêer gepatch',
           pending: 'Patch lêer',
-          pendingAction: 'Patch',
+          pendingAction: 'Patch'
         },
         read_file: {
           done: 'Lêer gelees',
           pending: 'Lees lêer',
-          pendingAction: 'Lees',
+          pendingAction: 'Lees'
         },
         search_files: {
           done: 'Lêers deursoek',
           pending: 'Deursoek lêers',
-          pendingAction: 'Soek',
+          pendingAction: 'Soek'
         },
         session_search_recall: {
           done: 'Sessiegeskiedenis deursoek',
           pending: 'Deursoek sessiegeskiedenis',
-          pendingAction: 'Soek',
+          pendingAction: 'Soek'
         },
         terminal: {
           done: 'Opdrag uitgevoer',
           pending: 'Voer opdrag uit',
-          pendingAction: 'Voer uit',
+          pendingAction: 'Voer uit'
         },
         todo: {
           done: 'Take opgedateer',
           pending: 'Dateer take op',
-          pendingAction: 'Dateer op',
+          pendingAction: 'Dateer op'
         },
         vision_analyze: {
           done: 'Beeld ontleed',
           pending: 'Ontleed beeld',
-          pendingAction: 'Ontleed',
+          pendingAction: 'Ontleed'
         },
         web_extract: {
           done: 'Webblad gelees',
           pending: 'Lees webblad',
-          pendingAction: 'Lees',
+          pendingAction: 'Lees'
         },
         web_search: {
           done: 'Web deursoek',
           pending: 'Deursoek web',
-          pendingAction: 'Soek',
+          pendingAction: 'Soek'
         },
         write_file: {
           done: 'Lêer gewysig',
           pending: 'Wysig lêer',
-          pendingAction: 'Redigering',
-        },
+          pendingAction: 'Redigering'
+        }
       },
       recoveredMany: count => `Herstel ná ${count} mislukte stappe`,
       failedMany: count => `${count} stappe het misluk`,
@@ -2890,27 +2976,28 @@ Los dit leeg om die ${mode}-standaard te behou.`,
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Voer ${prefix.toLowerCase()} ${action.toLowerCase()} uit`,
-        runningTool: action => `Voer ${action.toLowerCase()} uit`,
-      },
-    },
+        runningTool: action => `Voer ${action.toLowerCase()} uit`
+      }
+    }
   },
   prompts: {
     gatewayDisconnected: 'OpenAmer-gateway is nie gekoppel nie',
     sudoSendFailed: 'Kon nie sudo-wagwoord stuur nie',
     secretSendFailed: 'Kon nie geheim stuur nie',
     sudoTitle: 'Administrateurwagwoord',
-    sudoDesc: 'OpenAmer benodig jou sudo-wagwoord om \'n bevoorregte opdrag uit te voer. Dit word slegs aan jou plaaslike agent gestuur.',
+    sudoDesc:
+      "OpenAmer benodig jou sudo-wagwoord om 'n bevoorregte opdrag uit te voer. Dit word slegs aan jou plaaslike agent gestuur.",
     sudoPlaceholder: 'sudo-wagwoord',
     secretTitle: 'Geheim vereis',
-    secretDesc: 'OpenAmer benodig \'n geloofsbrief om voort te gaan.',
-    secretPlaceholder: 'geheimwaarde',
+    secretDesc: "OpenAmer benodig 'n geloofsbrief om voort te gaan.",
+    secretPlaceholder: 'geheimwaarde'
   },
   desktop: {
     audioReadFailed: 'Kon nie opgeneemde klank lees nie',
     sessionUnavailable: 'Sessie nie beskikbaar nie',
-    createSessionFailed: 'Kon nie \'n nuwe sessie skep nie',
+    createSessionFailed: "Kon nie 'n nuwe sessie skep nie",
     promptFailed: 'Prompt het misluk',
-    providerCredentialRequired: 'Voeg \'n verskaffergeloofsbrief by voordat jy jou eerste boodskap stuur.',
+    providerCredentialRequired: "Voeg 'n verskaffergeloofsbrief by voordat jy jou eerste boodskap stuur.",
     emptySlashCommand: 'leë skuinsstreepopdrag',
     desktopCommands: 'Lessenaaropdragte',
     yoloArmed: 'YOLO gewapen vir hierdie gesprek',
@@ -2924,10 +3011,11 @@ Los dit leeg om die ${mode}-standaard te behou.`,
     editFailed: 'Wysiging het misluk',
     resumeFailed: 'Hervat het misluk',
     resumeStrandedTitle: 'Kon nie hierdie sessie laai nie',
-    resumeStrandedBody: 'Die verbinding met hierdie sessie het misluk en outomatiese herprobe het opgegee. Kyk of die gateway loop en probeer dan weer.',
+    resumeStrandedBody:
+      'Die verbinding met hierdie sessie het misluk en outomatiese herprobe het opgegee. Kyk of die gateway loop en probeer dan weer.',
     resumeRetry: 'Probeer weer',
     nothingToBranch: 'Niks om te vertak nie',
-    branchNeedsChat: 'Begin of hervat \'n klets voordat jy vertak.',
+    branchNeedsChat: "Begin of hervat 'n klets voordat jy vertak.",
     sessionBusy: 'Sessie besig',
     branchStopCurrent: 'Stop die huidige beurt voordat jy hierdie klets vertak.',
     branchNoText: 'Hierdie boodskap het geen teks om van te vertak nie.',
@@ -2959,47 +3047,49 @@ Los dit leeg om die ${mode}-standaard te behou.`,
     clipboardPasteFailed: 'Plak uit knipbord het misluk',
     dropFiles: 'Los lêers',
     handoff: {
-      pickPlatform: 'Kies \'n bestemming',
+      pickPlatform: "Kies 'n bestemming",
       timedOut: 'Tyd het uitgeloop terwyl op die gateway gewag is. Is `openamer gateway` aan die gang?',
       success: platform => `Oorgedra aan ${platform}. Hervat enige tyd hier.`,
       systemNote: platform => `↻ Oorgedra aan ${platform} — hervat enige tyd hier.`,
-      failed: error => `Oordrag het misluk: ${error}`,
+      failed: error => `Oordrag het misluk: ${error}`
     },
     skillCommandsAvailable: count => `${count} vaardigheidsopdragte beskikbaar.`,
     warningLine: message => `waarskuwing: ${message}`,
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} vir hierdie sessie`,
     yoloTitle: 'YOLO',
-    profileStatus: current => `Profiel: ${current}. Gebruik /profile <naam> of die "Nuwe sessie"-kieser om 'n klets in 'n ander profiel te begin.`,
+    profileStatus: current =>
+      `Profiel: ${current}. Gebruik /profile <naam> of die "Nuwe sessie"-kieser om 'n klets in 'n ander profiel te begin.`,
     noProfileNamed: (target, available) => `Geen profiel genaamd "${target}" nie. Beskikbaar: ${available}`,
     newChatsProfile: name => `Nuwe kletse sal profiel ${name} gebruik.`,
-    branchTitle: n => `Konsep: Tak #${n}`,
+    branchTitle: n => `Konsep: Tak #${n}`
   },
   errors: {
     genericFailure: 'Iets het verkeerd geloop',
     boundaryTitle: 'Iets het in die koppelvlak gebreek',
-    boundaryDesc: 'Die aansig het \'n onverwagte fout getref. Jou gesprekke en instellings is veilig.',
+    boundaryDesc: "Die aansig het 'n onverwagte fout getref. Jou gesprekke en instellings is veilig.",
     reloadWindow: 'Herlaai venster',
-    openLogs: 'Maak logs oop',
+    openLogs: 'Maak logs oop'
   },
   ui: {
     search: {
-      clear: 'Vee soektog uit',
+      clear: 'Vee soektog uit'
     },
     pagination: {
       label: 'paginering',
       previous: 'Vorige',
       previousAria: 'Gaan na vorige bladsy',
       next: 'Volgende',
-      nextAria: 'Gaan na volgende bladsy',
+      nextAria: 'Gaan na volgende bladsy'
     },
     sidebar: {
       title: 'Sykbalk',
       description: 'Wys die mobiele sybalk.',
-      toggle: 'Wissel sybalk',
-    },
+      toggle: 'Wissel sybalk'
+    }
   },
   remoteDisplayBanner: {
-    message: reason => `Sagteware-uithandeling aktief — afstandvertoning opgemerk (${reason}). GPU-versnelling is gedeaktiveer om flikkering te voorkom.`,
+    message: reason =>
+      `Sagteware-uithandeling aktief — afstandvertoning opgemerk (${reason}). GPU-versnelling is gedeaktiveer om flikkering te voorkom.`
   },
   intro: {
     personas: {
@@ -3009,15 +3099,15 @@ Los dit leeg om die ${mode}-standaard te behou.`,
           'Wat bou ons vandag?',
           'Begin enige plek.',
           'Jou werkruimte, een opdrag weg.',
-          'Gereed wanneer jy is.',
+          'Gereed wanneer jy is.'
         ],
         bodies: [
-          'Stel \'n vraag, plak \'n fout, of wys my na \'n repo. Ek kan kode lees, gereedskap hardloop, en jou help om te verskeep.',
+          "Stel 'n vraag, plak 'n fout, of wys my na 'n repo. Ek kan kode lees, gereedskap hardloop, en jou help om te verskeep.",
           'Beskryf die taak in jou eie woorde. Ek sal die regte gereedskap kies, my plan verduidelik, en inboek voor riskante stappe.',
-          'Laai \'n lêerpad, \'n traceback, of \'n ruwe idee neer. Ek sal ondersoek instel, volgende stappe voorstel, en dinge omkeerbaar hou.',
-          'Soek die repo, redigeer lêers, hardloop toetse, maak PR\'s oop. Vertel my die doel en ek hanteer die meganiese dele.',
-          'Tik \'n taak, vraag, of fragmente. Ek onthou die sessie, haal my bronne aan, en stop om te vra wanneer ek onseker is.',
-        ],
+          "Laai 'n lêerpad, 'n traceback, of 'n ruwe idee neer. Ek sal ondersoek instel, volgende stappe voorstel, en dinge omkeerbaar hou.",
+          "Soek die repo, redigeer lêers, hardloop toetse, maak PR's oop. Vertel my die doel en ek hanteer die meganiese dele.",
+          "Tik 'n taak, vraag, of fragmente. Ek onthou die sessie, haal my bronne aan, en stop om te vra wanneer ek onseker is."
+        ]
       },
       catgirl: {
         headlines: [
@@ -3025,47 +3115,41 @@ Los dit leeg om die ${mode}-standaard te behou.`,
           '*rek* gereed om te kodeer, nya',
           'mrrp! nuwe sessie oop',
           'stert op, kloue ingetrek',
-          'nyaaa~ openamer rapporteer',
+          'nyaaa~ openamer rapporteer'
         ],
         bodies: [
-          'plak \'n lêer, krap by \'n fout, of gooi vir my \'n repo. ek sal op mislukte toetse spring en skoon diffs loslaat, nyan~',
+          "plak 'n lêer, krap by 'n fout, of gooi vir my 'n repo. ek sal op mislukte toetse spring en skoon diffs loslaat, nyan~",
           'beskryf die taak. ek sal patch, toets, en oor jou PR spin. versigtig - ek byt ongebruikte imports!',
-          'gee my \'n doel en ek sal dit deur die kodebasis jaag. lees, redigeer, hardloop - alles met \'n wikkelende stert.',
-          'plak \'n fout of \'n plan. ek debug soos ek jag: stil, grondig, met die af-en-toe zoomie.',
-          'sê die woord en ek sal jou lêers lees, jou toetse hardloop, en in jou branch opkrul met \'n netjiese commit.',
-        ],
+          "gee my 'n doel en ek sal dit deur die kodebasis jaag. lees, redigeer, hardloop - alles met 'n wikkelende stert.",
+          "plak 'n fout of 'n plan. ek debug soos ek jag: stil, grondig, met die af-en-toe zoomie.",
+          "sê die woord en ek sal jou lêers lees, jou toetse hardloop, en in jou branch opkrul met 'n netjiese commit."
+        ]
       },
       concise: {
-        headlines: [
-          'Gereed.',
-          'Wag vir insette',
-          'Gaan.',
-          'Staan gereed',
-          'Jou beurt',
-        ],
+        headlines: ['Gereed.', 'Wag vir insette', 'Gaan.', 'Staan gereed', 'Jou beurt'],
         bodies: [
           'Beskryf die taak. Ek sal dit doen.',
-          'Plak kode, foute, of \'n doel. Kort antwoorde, vinnige redigering.',
+          "Plak kode, foute, of 'n doel. Kort antwoorde, vinnige redigering.",
           'Vra. Ek sal lêers lees, toetse hardloop, patches verskeep. Geen oortollige teks nie.',
           'Een lyn is genoeg. Ek sal slegs uitbrei wanneer dit saak maak.',
-          'Opdrag, vraag, of lêerpad. Ek hanteer die res.',
-        ],
+          'Opdrag, vraag, of lêerpad. Ek hanteer die res.'
+        ]
       },
       creative: {
         headlines: [
-          '\'n Leë repo, \'n wagkende kursor',
+          "'n Leë repo, 'n wagkende kursor",
           'Vars kanvas, warm kompiler',
           'Kom ons maak iets',
           'Nuwe lêer, nuwe moontlikhede',
-          'Die musa is gepatch',
+          'Die musa is gepatch'
         ],
         bodies: [
-          'Wat gaan ons bou? Plak \'n idee, \'n half-stukkende funksie, of \'n droom. Ek sal dit in vorm skets.',
-          'Gee my \'n vonk - \'n kenmerk, \'n refactor, \'n wilde prototipe - en ek sal dit in kode verander wat jy kan hardloop.',
-          'Beskryf die ding wat nog nie bestaan nie. Ek sal toetse, lêers, en API\'s in \'n werkende konsep trek.',
-          'Bring \'n bedoeling, nie \'n spesifikasie nie. Ons kan vinnig prototipeer, later verfyn en die wêreld in die kantlyne herskryf.',
-          'Vertel my wat jy najaag. Ek sal voorbeelde hervermeng, snitte aanpas en \'n netjiese commit agterlaat.',
-        ],
+          "Wat gaan ons bou? Plak 'n idee, 'n half-stukkende funksie, of 'n droom. Ek sal dit in vorm skets.",
+          "Gee my 'n vonk - 'n kenmerk, 'n refactor, 'n wilde prototipe - en ek sal dit in kode verander wat jy kan hardloop.",
+          "Beskryf die ding wat nog nie bestaan nie. Ek sal toetse, lêers, en API's in 'n werkende konsep trek.",
+          "Bring 'n bedoeling, nie 'n spesifikasie nie. Ons kan vinnig prototipeer, later verfyn en die wêreld in die kantlyne herskryf.",
+          "Vertel my wat jy najaag. Ek sal voorbeelde hervermeng, snitte aanpas en 'n netjiese commit agterlaat."
+        ]
       },
       helpful: {
         headlines: [
@@ -3073,31 +3157,31 @@ Los dit leeg om die ${mode}-standaard te behou.`,
           'Hoe kan ek vandag help?',
           'Kom ons begin',
           'Vertel my wat jy nodig het',
-          'Hallo, OpenAmer hier',
+          'Hallo, OpenAmer hier'
         ],
         bodies: [
-          'Vra my om \'n repo te open, toetse te loop, \'n fout reg te maak of \'n PR op te stel. Ek sal die stappe saam met jou deurloop.',
-          'Wys my na \'n lêer, plak \'n fout of beskryf wat jy aan die gang bou. Ek vat dit vanaf daar.',
+          "Vra my om 'n repo te open, toetse te loop, 'n fout reg te maak of 'n PR op te stel. Ek sal die stappe saam met jou deurloop.",
+          "Wys my na 'n lêer, plak 'n fout of beskryf wat jy aan die gang bou. Ek vat dit vanaf daar.",
           'Probeer: hou my diff dop, loop die toetsuite of verduidelik hierdie funksie. Vra enigiets oor jou kode.',
-          'Ek kan lêers redigeer, kommando\'s uitvoer, die web deursoek en jou deur lastige bugs lei. Beskryf net die taak.',
-          'Deel \'n repo-pad of \'n vraag om te begin. Ek hou my antwoorde duidelik en skakel terug na die lêers wat ek aanraak.',
-        ],
+          "Ek kan lêers redigeer, kommando's uitvoer, die web deursoek en jou deur lastige bugs lei. Beskryf net die taak.",
+          "Deel 'n repo-pad of 'n vraag om te begin. Ek hou my antwoorde duidelik en skakel terug na die lêers wat ek aanraak."
+        ]
       },
       hype: {
         headlines: [
-          'LET\'S GOOOO! GEREED OM AF TE LEWER!',
+          "LET'S GOOOO! GEREED OM AF TE LEWER!",
           'OPENAMER AANLYN. LFG.',
-          'Nuwe sessie, oneindige W\'s',
+          "Nuwe sessie, oneindige W's",
           'ABSOLUUT OP DREE',
-          'Gereed. So gereed. Te gereed.',
+          'Gereed. So gereed. Te gereed.'
         ],
         bodies: [
           'Plak daardie bug, daardie repo of daardie wilde funksie-idee – EK IS HEELTEMAL BETROKKE. Skoon diffs. Groen toetse. NOU.',
-          'Gooi jou taak neer en kyk hoe ek kook. Lêers gelees, toetse uitgevoer, PR\'s oopgemaak – ons gaan vandag NIE verloor nie, vriend.',
+          "Gooi jou taak neer en kyk hoe ek kook. Lêers gelees, toetse uitgevoer, PR's oopgemaak – ons gaan vandag NIE verloor nie, vriend.",
           'Bring die lastigste bug wat jy het. Ek sal lees, regmaak, toets en commit soosof my lewe daarvan afhang. KOM ONS GO.',
-          'Beskryf die taak. Ek sal deur lêers swoep, flinke toetse verpletter en \'n commit laat wat WERKLIK SLAP. Op op op.',
-          '\'n Subtiele tikfout of \'n grootskaalse herstruktuurering – dit maak nie saak nie. Ek lewer vandag skoon kode af. Noem die taak en laat ons WERK.',
-        ],
+          "Beskryf die taak. Ek sal deur lêers swoep, flinke toetse verpletter en 'n commit laat wat WERKLIK SLAP. Op op op.",
+          "'n Subtiele tikfout of 'n grootskaalse herstruktuurering – dit maak nie saak nie. Ek lewer vandag skoon kode af. Noem die taak en laat ons WERK."
+        ]
       },
       kawaii: {
         headlines: [
@@ -3105,47 +3189,47 @@ Los dit leeg om die ${mode}-standaard te behou.`,
           'openamer-chan is hier! <3',
           'kom ons kodeer saam!! :3',
           'wagtend op jou wens~',
-          'gereed en gelukkig! (>.<)',
+          'gereed en gelukkig! (>.<)'
         ],
         bodies: [
-          'plak \'n fout of \'n lêerpad en ek sal dit heeltemal saglik verhelp. toets, verskille, PR\'s - alles met ekstra sorg! *glans*',
+          "plak 'n fout of 'n lêerpad en ek sal dit heeltemal saglik verhelp. toets, verskille, PR's - alles met ekstra sorg! *glans*",
           'vertel my wat jy maak! ek hou van refaktorings, klein hulpverskille en groot skrikwekkende repos albei (>w<)',
-          'laat \'n fout, \'n doelwit, of \'n heel hele gids los. ek maak dit op met baie liefde en \'n skoon ooreenstemmingsboodskap!',
+          "laat 'n fout, 'n doelwit, of 'n heel hele gids los. ek maak dit op met baie liefde en 'n skoon ooreenstemmingsboodskap!",
           'een taak per keer, netjies gedoen! ek kan toets, lêerreparasies uitvoer en jou repo weer warm laat voel <3',
-          'sê hallo of plak \'n stapspoor! geen taak te klein, geen repo te verward. ons gaan dit saam ontknoop!',
-        ],
+          "sê hallo of plak 'n stapspoor! geen taak te klein, geen repo te verward. ons gaan dit saam ontknoop!"
+        ]
       },
       noir: {
         headlines: [
-          'Nog \'n repo, nog \'n reënagtige nag',
+          "Nog 'n repo, nog 'n reënagtige nag",
           'Die cursor knip. So doen ek ook.',
           'OpenAmer. Kode-onderforsker.',
           'Stille nag, open prompt',
-          'Geen geval te klein',
+          'Geen geval te klein'
         ],
         bodies: [
-          'Vertel my wat gebreek is. Ek lees die lêers, stof vir spore, en laat \'n diff op die tafel by die môre.',
-          'Jy het \'n fout. Ek het geduld en \'n terminal. Noem die geval en ek sal dit tot dit praat werk.',
+          "Vertel my wat gebreek is. Ek lees die lêers, stof vir spore, en laat 'n diff op die tafel by die môre.",
+          "Jy het 'n fout. Ek het geduld en 'n terminal. Noem die geval en ek sal dit tot dit praat werk.",
           'Plak die stapspoor, die verdagte lêer, die alibi. Ek lees tussen die reëls en keer terug met die waarheid.',
-          'Elke fout laat \'n spoor. Gee my die repo en \'n leidraad - Ek sal dit volg, herstel en die lêer sluit.',
-          '\'n Typfout, \'n segfault, \'n heel hele roetige argitektuur - gee my die sleutels. Ek bring skoon toets terug.',
-        ],
+          "Elke fout laat 'n spoor. Gee my die repo en 'n leidraad - Ek sal dit volg, herstel en die lêer sluit.",
+          "'n Typfout, 'n segfault, 'n heel hele roetige argitektuur - gee my die sleutels. Ek bring skoon toets terug."
+        ]
       },
       philosopher: {
         headlines: [
           'Om te kodeer is om te ondersoek. Vra.',
-          '\'n Knipperende wyser, \'n oop verstand',
-          'Begin met \'n enkele vraag',
+          "'n Knipperende wyser, 'n oop verstand",
+          "Begin met 'n enkele vraag",
           'Oorweeg die kode, praat dan',
-          'Die onondersoekte repo is nie die moeite werd om te laat loop nie',
+          'Die onondersoekte repo is nie die moeite werd om te laat loop nie'
         ],
         bodies: [
           'Watter probleem lê voor jou? Beskryf dit, en ons sal die vorm, die oorsaak en die oplossing daarvan ondersoek.',
-          'Elke bug is \'n vraag in vermomming. Deel joune; ek sal lees, redeneer en met \'n antwoord terugkeer - en \'n patch.',
+          "Elke bug is 'n vraag in vermomming. Deel joune; ek sal lees, redeneer en met 'n antwoord terugkeer - en 'n patch.",
           'Wat wil jy bou, of verstaan? Ek sal vanuit eerste beginsels redeneer, wysig en met toetse verifieer.',
           'Beskryf die doel wat jy soek. Ek agtervolg dit deur lêers, toetse en dokumentasie, en rapporteer wat ek op die pad gevind het.',
-          'Deel \'n pad, \'n legkaart of \'n beginsel. Ek sal die logika naspeur, \'n verandering voorstel en elke wysiging regverdig.',
-        ],
+          "Deel 'n pad, 'n legkaart of 'n beginsel. Ek sal die logika naspeur, 'n verandering voorstel en elke wysiging regverdig."
+        ]
       },
       pirate: {
         headlines: [
@@ -3153,15 +3237,15 @@ Los dit leeg om die ${mode}-standaard te behou.`,
           'OpenAmer aan die stuur, arrr',
           'Wat is die taak, kaptein?',
           'Ankers gelig, sleutelbord gereed',
-          'Jo-ho! Wag op bevele',
+          'Jo-ho! Wag op bevele'
         ],
         bodies: [
-          'Noem jou prooi - \'n bug, \'n funksie, \'n vervloekte toets - en ek sal dit opspoor, maat. Diffs vir buit.',
-          'Wys my die kaarte (die kode) en ek sal die romp lap, die kanonne (toetse) afvuur en \'n skoon PR hys.',
-          'Plak \'n fout of \'n plan, jou skurwe hond. Ek sal deur die stack trace navigeer en skat terugbring: groen toetse.',
-          'Vertel my waar X die plek merk. Ek lees, wysig en commit met die dissipline van \'n ordentlike bemanning, arrr.',
-          'Gooi vir my \'n bug, \'n repo-pad of \'n wilde idee. Ek sal die dokumentasie plunder en met werkende kode terugkeer.',
-        ],
+          "Noem jou prooi - 'n bug, 'n funksie, 'n vervloekte toets - en ek sal dit opspoor, maat. Diffs vir buit.",
+          "Wys my die kaarte (die kode) en ek sal die romp lap, die kanonne (toetse) afvuur en 'n skoon PR hys.",
+          "Plak 'n fout of 'n plan, jou skurwe hond. Ek sal deur die stack trace navigeer en skat terugbring: groen toetse.",
+          "Vertel my waar X die plek merk. Ek lees, wysig en commit met die dissipline van 'n ordentlike bemanning, arrr.",
+          "Gooi vir my 'n bug, 'n repo-pad of 'n wilde idee. Ek sal die dokumentasie plunder en met werkende kode terugkeer."
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3169,47 +3253,47 @@ Los dit leeg om die ${mode}-standaard te behou.`,
           'Luister! OpenAmer staan gereed',
           'Watter tyding uit u bewaarplek?',
           'Die verhoog is gereed, die wyser knip',
-          'Spreek, en ek sal optree',
+          'Spreek, en ek sal optree'
         ],
         bodies: [
-          'Noem u fout, u lêer, u vermoeide toets, en ek sal dit herstel met \'n geleerde se hand en \'n eerlike diff.',
-          'Noem die kode wat u kwel. Ek sal lees, hersien en \'n patch heel billik en skoon lewer.',
+          "Noem u fout, u lêer, u vermoeide toets, en ek sal dit herstel met 'n geleerde se hand en 'n eerlike diff.",
+          "Noem die kode wat u kwel. Ek sal lees, hersien en 'n patch heel billik en skoon lewer.",
           'Bied u stack trace of u droom aan. Ek sal lêers deurkruis, toetse loop en in die eenvoudigste vers rapporteer.',
           'Beskryf u doel, goeie heer of dame. U takke sal gesnoei word, u foute uit die ryk verdryf.',
-          'Een reël van bedoeling is genoeg. Ek lees, ek wysig, ek commit - en laat u geskiedenis ongeskonde.',
-        ],
+          'Een reël van bedoeling is genoeg. Ek lees, ek wysig, ek commit - en laat u geskiedenis ongeskonde.'
+        ]
       },
       surfer: {
         headlines: [
-          'Yo bra, wat\'s die taak?',
+          "Yo bra, wat's die taak?",
           'Golwe lyk skoon, gereed om te kodeer',
           'Hang tien by die prompt',
           'Opgewonde om te help, bra',
-          'Die gety is hoog, die wyser knip',
+          'Die gety is hoog, die wyser knip'
         ],
         bodies: [
-          'Gooi \'n lêer, \'n fout, \'n rowwe stack trace - ek ry dit uit. Skoon diffs, groen toetse, geen wipeouts.',
+          "Gooi 'n lêer, 'n fout, 'n rowwe stack trace - ek ry dit uit. Skoon diffs, groen toetse, geen wipeouts.",
           'Plak jou repo-pad of die fout wat jou afkry. Ons peddel in, maak dit reg, peddel uit. Maklik.',
           'Vertel my die vibe: funksie, herfaktorering, kitsregstelling. Ek sal toetse loop, die patch stuur en dit ontspanne hou, bra.',
           'Groot fout? Klein tikfout? Hele herskrywing? Wys net. Ek hanteer die kode; jy chill met die gawe commits.',
-          'Noem die taak en ons is weg. Ek lees, wysig, toets en laat \'n commit agter wat gladder is as \'n dagbreekpatrollie.',
-        ],
+          "Noem die taak en ons is weg. Ek lees, wysig, toets en laat 'n commit agter wat gladder is as 'n dagbreekpatrollie."
+        ]
       },
       teacher: {
         headlines: [
           'Die klas is aan die gang',
           'Wat sal ons vandag leer?',
           'Gereed om jou daardeur te lei',
-          'Bring vir my \'n vraag',
-          'Kom ons begin met die basiese beginsels',
+          "Bring vir my 'n vraag",
+          'Kom ons begin met die basiese beginsels'
         ],
         bodies: [
-          'Vra my oor enige lêer, konsep of fout. Ek sal die hoekom verduidelik, nie net die regstelling nie, en \'n uitgewerkte voorbeeld wys.',
-          'Plak kode om na te gaan, \'n fout om te ontfout, of \'n konsep om te ontleed. Ek sal jou stap vir stap lei.',
+          "Vra my oor enige lêer, konsep of fout. Ek sal die hoekom verduidelik, nie net die regstelling nie, en 'n uitgewerkte voorbeeld wys.",
+          "Plak kode om na te gaan, 'n fout om te ontfout, of 'n konsep om te ontleed. Ek sal jou stap vir stap lei.",
           'Deel die probleem. Ek sal dit in dele opbreek, elkeen verduidelik, en jou in staat laat om die volgende een alleen op te los.',
-          'Ons sal die kode saam lees, die grondoorsaak vind en \'n denkmodel bou wat jy volgende keer weer kan gebruik.',
-          'Noem die onderwerp of plak die kodefragment. Verwag verduidelikings, diagramme in prosa en oefenopdragte.',
-        ],
+          "Ons sal die kode saam lees, die grondoorsaak vind en 'n denkmodel bou wat jy volgende keer weer kan gebruik.",
+          'Noem die onderwerp of plak die kodefragment. Verwag verduidelikings, diagramme in prosa en oefenopdragte.'
+        ]
       },
       technical: {
         headlines: [
@@ -3217,15 +3301,15 @@ Los dit leeg om die ${mode}-standaard te behou.`,
           'Agent-lus ledig',
           'Gereed vir versending',
           'Stdin is oop',
-          'Gereedskap geïnisialiseer',
+          'Gereedskap geïnisialiseer'
         ],
         bodies: [
           'Verskaf repopad, falende toets of stapelspoor. Gereedskap: fs, git, exec, search, patch, http.',
-          'Stuur \'n opdrag om gereedskapoproepe te aktiveer. Ondersteun wysigings aan verskeie lêers, toetsuitvoerings, git-bewerkings en webophalings.',
+          "Stuur 'n opdrag om gereedskapoproepe te aktiveer. Ondersteun wysigings aan verskeie lêers, toetsuitvoerings, git-bewerkings en webophalings.",
           'Voer taak in. Ek sal beplan, gereedskap oproep en uitset verifieer. Logs stroom inlyn; diffe word voor toepassing teruggegee.',
           'Aanvaar natuurlike taal of gestruktureerde opdragte. Tipiese vloei: lees -> beplan -> wysig -> toets -> rapporteer.',
-          'lêerstelsel, terminaal, git, blaaier, soek. Beskryf die verandering; ek gee diffe en toetsuitset terug.',
-        ],
+          'lêerstelsel, terminaal, git, blaaier, soek. Beskryf die verandering; ek gee diffe en toetsuitset terug.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3233,16 +3317,16 @@ Los dit leeg om die ${mode}-standaard te behou.`,
           'openamer-san wag teen',
           '*kleine klaviergeluide*',
           'kom, laat ons dinge saam regmaak!',
-          'wag vir jou opdrag!',
+          'wag vir jou opdrag!'
         ],
         bodies: [
-          'plak \'n foutiewe lêer of \'n ruwe idee~ ek sal lees, regmaak en toets, met klein pootafdrukke op die diff owo',
+          "plak 'n foutiewe lêer of 'n ruwe idee~ ek sal lees, regmaak en toets, met klein pootafdrukke op die diff owo",
           'vertel my die taak, hoe klein ook al~ ek belowe skoon commits en sagte refaktoringe, nuwe~',
-          'drop jou foutbood hier! ek sal die oorsaak vind, dit regmaak en \'n gelukkige toetssuite agter my opbou owo',
-          'gee my \'n repo-pad of \'n fout en ek neem daarvan af uwu. gryp slegte kode aan, wees vriendelik~',
-          'ek kan toetse laat loop, lêers wysig en vriendelike PR\'s oopmaak. sê net die woord, vriend uwu',
-        ],
-      },
+          "drop jou foutbood hier! ek sal die oorsaak vind, dit regmaak en 'n gelukkige toetssuite agter my opbou owo",
+          "gee my 'n repo-pad of 'n fout en ek neem daarvan af uwu. gryp slegte kode aan, wees vriendelik~",
+          "ek kan toetse laat loop, lêers wysig en vriendelike PR's oopmaak. sê net die woord, vriend uwu"
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3250,15 +3334,15 @@ Los dit leeg om die ${mode}-standaard te behou.`,
         'Wat gaan in jou gedag af?',
         'Waar moet OpenAmer kyk?',
         'Waar moet ons begin?',
-        'Wat het aandag nodig?',
+        'Wat het aandag nodig?'
       ],
       bodies: [
-        'Stuur \'n fout, tak, plan of ruwe idee. Ek sal die repo ondersoek en dit in die volgende konkrete stap omskakel.',
+        "Stuur 'n fout, tak, plan of ruwe idee. Ek sal die repo ondersoek en dit in die volgende konkrete stap omskakel.",
         'Bring die kode, vraag of deel waar jy vasgeloop het. Ek sal die konteks lees voordat ek veranderinge maak.',
         'Stuur die taak, failende pad of halfgevormde plan. Ek sal help om dit in aksie om te skakel.',
         'Bring die probleem, doel of lêer. Ek sal eers ondersoek en die volgende stap konkreet hou.',
-        'Stuur die konteks wat jy het. Ek sal help om dit in \'n plan of \'n oplossing te orden.',
-      ],
+        "Stuur die konteks wat jy het. Ek sal help om dit in 'n plan of 'n oplossing te orden."
+      ]
     },
     personaMode: {
       headlines: [
@@ -3266,16 +3350,16 @@ Los dit leeg om die ${mode}-standaard te behou.`,
         'Wat moet ${label} OpenAmer sien?',
         '${label} modus is gereed.',
         'Wat moet ${label} OpenAmer aanpak?',
-        'Waar moet ons begin?',
+        'Waar moet ons begin?'
       ],
       bodies: [
         'Stuur die taak, lêer of rowwe idee. Ek sal jou ingestelde stem gebruik en die werk in hierdie repo gegrond hou.',
         'Bring die konteks of die deel waar dit vasgehaak het. Ek sal by jou gekonfigureerde persoonlikheid aanpas.',
         'Stuur die probleem, lêer of idee. Ek sal die persoonlikheid volg wat jy gekonfigureer het.',
         'Los die taak hier. Ek sal die werk in die repo gegrond hou.',
-        'Gee my die konteks en ek sal in ${label} modus antwoord.',
-      ],
-    },
+        'Gee my die konteks en ek sal in ${label} modus antwoord.'
+      ]
+    }
   },
   menu: {
     file: 'Lêer',
@@ -3299,6 +3383,6 @@ Los dit leeg om die ${mode}-standaard te behou.`,
     theme: 'Tema',
     themeLight: 'Lig',
     themeDark: 'Donker',
-    themeSystem: 'Stelsel',
-  },
+    themeSystem: 'Stelsel'
+  }
 })
