@@ -13,7 +13,7 @@ export const ik = defineLocale({
       profiles: 'Qanertat',
       session: 'Qaulluaq',
       navigation: 'Navigatsi',
-      view: 'Qaulluaq',
+      view: 'Qaulluaq'
     },
     actions: {
       'keybinds.openPanel': 'Amarneq sipteq',
@@ -92,7 +92,7 @@ export const ik = defineLocale({
       'composer.slash': 'Ilisaġiġich aasit',
       'composer.help': 'Ikayuqatigeq',
       'composer.history': 'Kaagijaq / ulutich',
-      'composer.cancel': 'Akunniq · uqsriq',
+      'composer.cancel': 'Akunniq · uqsriq'
     },
     title: 'Kikniq shortcuti',
     search: 'Shortcuti qaaktuq…',
@@ -101,7 +101,7 @@ export const ik = defineLocale({
     resetAll: 'Hamma qinngutek',
     pressKey: 'Kikniq tuaten…',
     subtitle: open => `Haz clic en un acceso directo para reasignarlo · ${open} vuelve a abrir este panel.`,
-    conflictWith: label => `También asignado a “${label}”`,
+    conflictWith: label => `También asignado a “${label}”`
   },
   fileMenu: {
     revealFileManager: 'Aglura qaneraq-mi',
@@ -116,7 +116,7 @@ export const ik = defineLocale({
     pathCopied: 'Pati-patinga tauraqsiqata.',
     revealFinder: 'Iñuriurqit in Finder',
     revealExplorer: 'Iñuriurqit in File Explorer',
-    deleteTitle: name => `Borrar ${name}?`,
+    deleteTitle: name => `Borrar ${name}?`
   },
   boot: {
     ready: 'OpenAmer Desktop tauraqsiqata.',
@@ -125,7 +125,7 @@ export const ik = defineLocale({
       startingDesktopConnection: 'Qaneraqit-punga tauraqsiqata.',
       loadingSettings: 'OpenAmer savaaq atquti',
       loadingSessions: 'Atani nagaiyaglut atquti',
-      startingOpenAmerDesktop: 'OpenAmer Desktop atquti...',
+      startingOpenAmerDesktop: 'OpenAmer Desktop atquti...'
     },
     errors: {
       backendStopped: 'Qaneraqit-punga-mi tauraqsiqata.',
@@ -134,7 +134,7 @@ export const ik = defineLocale({
       gatewaySignInRequired: 'Qaneraqit-punga-mi tauraqsiqata.',
       ipcBridgeUnavailable: 'Qaneraqit-punga IPC bridge tauraqsiqata.',
       backgroundExited: 'OpenAmer kakii nagai aqattut.',
-      backgroundExitedDuringStartup: 'OpenAmer kakii nagai atqutiup aqattut.',
+      backgroundExitedDuringStartup: 'OpenAmer kakii nagai atqutiup aqattut.'
     },
     failure: {
       description: 'Qaneraqit-punga tauraqsiqata. Qaneraqit-punga-mi tauraqsiqata. Qiqpunga-mi tauraqsiqata.',
@@ -148,7 +148,8 @@ export const ik = defineLocale({
       openLogs: 'Qaneraqit-punga tauraqsiqata.',
       repairHint: 'Qaneraqit-punga tauraqsiqata. Qaneraqit-punga-mi tauraqsiqata.',
       signOutAndSignIn: 'Qaneraqit-punga-mi tauraqsiqata.',
-      remoteFailureHint: 'Qaneraqit-punga URL-mi tauraqsiqata. Qaneraqit-punga-mi tauraqsiqata. Qaneraqit-punga-mi tauraqsiqata.',
+      remoteFailureHint:
+        'Qaneraqit-punga URL-mi tauraqsiqata. Qaneraqit-punga-mi tauraqsiqata. Qaneraqit-punga-mi tauraqsiqata.',
       hideRecentLogs: 'Qaneraqit-punga tauraqsiqata.',
       showRecentLogs: 'Qaneraqit-punga tauraqsiqata.',
       signedInTitle: 'Qaneraqit-punga-mi tauraqsiqata.',
@@ -158,11 +159,12 @@ export const ik = defineLocale({
       signInFailed: 'Qautiqpalliaq qailluq',
       signInToRemoteGateway: 'Qautiqpalliaq qailluq',
       identityProvider: 'Qautiqpalliaq qailluq',
-      title: "OpenAmer aqattaqqai",
-      remoteSignInHint: signInLabel => `Cierra la sesión del navegador remoto guardado y abre ${signInLabel}. Usa la puerta de enlace local para cambiar al backend incluido.`,
-      signInWithProvider: provider => `Iniciar sesión con ${provider}`,
+      title: 'OpenAmer aqattaqqai',
+      remoteSignInHint: signInLabel =>
+        `Cierra la sesión del navegador remoto guardado y abre ${signInLabel}. Usa la puerta de enlace local para cambiar al backend incluido.`,
+      signInWithProvider: provider => `Iniciar sesión con ${provider}`
     },
-    desktopBootFailedWithMessage: message => `Fallo de arranque de escritorio: ${message}`,
+    desktopBootFailedWithMessage: message => `Fallo de arranque de escritorio: ${message}`
   },
   notifications: {
     region: 'Qautiqpalliaq qailluq',
@@ -183,11 +185,12 @@ export const ik = defineLocale({
       elevenLabsNeedsKey: 'ElevenLabs STT qautiqpalliaq qailluq ELEVENLABS_API_KEY.',
       elevenLabsRejectedKey: 'ElevenLabs qailluq ELEVENLABS_API_KEY (401).',
       gatewayAuthFailed: 'Qautiqpalliaq qailluq — qautiqpalliaq qailluq API_SERVER_KEY.',
-      methodNotAllowed: 'Qautiqpalliaq qailluq qautiqpalliaq qailluq (405 Method Not Allowed). Qautiqpalliaq qailluq OpenAmer Desktop.',
+      methodNotAllowed:
+        'Qautiqpalliaq qailluq qautiqpalliaq qailluq (405 Method Not Allowed). Qautiqpalliaq qailluq OpenAmer Desktop.',
       microphonePermission: 'Qautiqpalliaq qailluq qautiqpalliaq qailluq.',
       openaiRejectedApiKey: 'OpenAI qailluq API_KEY.',
       openaiTtsNeedsKey: 'OpenAI TTS qautiqpalliaq qailluq VOICE_TOOLS_OPENAI_KEY or OPENAI_API_KEY.',
-      openaiRejectedApiKeyWithStatus: status => `OpenAI rechazó la clave API (${status} invalid_api_key).`,
+      openaiRejectedApiKeyWithStatus: status => `OpenAI rechazó la clave API (${status} invalid_api_key).`
     },
     voice: {
       configureSpeechToText: 'Qautiqpalliaq qailluq qautiqpalliaq qailluq.',
@@ -206,7 +209,7 @@ export const ik = defineLocale({
       transcriptionFailed: 'Qautiqpalliaq qailluq qautiqpalliaq qailluq.',
       transcriptionUnavailable: 'Tusaq uqayuktut anguktut atanaqqai.',
       tryRecordingAgain: 'Atani tusaqpiqqauri.',
-      unavailable: 'Tusaq atanaqqai',
+      unavailable: 'Tusaq atanaqqai'
     },
     more: count => `${count} suli ${count === 1 ? 'notification' : 'notifications'}`,
     updateReadyMessage: count => `${count} nutaaq allaŋŋuqtaq${count === 1 ? '' : 's'} piñaqtuq.`,
@@ -221,8 +224,8 @@ export const ik = defineLocale({
       turnErrorTitle: 'Qaqqaurtuq qiqaqut',
       backgroundDoneTitle: 'Kakii nagai atqut',
       backgroundFailedTitle: 'Kakii nagai qiqaqut',
-      creditsTitle: 'Uqakti',
-    },
+      creditsTitle: 'Uqakti'
+    }
   },
   settings: {
     gateway: {
@@ -233,8 +236,10 @@ export const ik = defineLocale({
       inheritDesc: 'Qala-pijaaq-piirraat-kaanngilaq qaulleraaq, piqsirataat qala-pijaaq-llu.',
       remoteTitle: 'Qala-pijaaq-piirraq',
       remoteDesc: 'Desktop qaulleraq-kaanngilaq qala-pijaaq-piirraq-kaanngilaq OpenAmer backend-kaanngilaq qaulleraq.',
-      remoteAuthHint: 'Piqsirataat qala-pijaaq-piirraq OAuth-kaanngilaq naq pittaliq-llu, piqsirataat-piirraq qala-pijaaq-piirraq pittaliq-kaanngilaq.',
-      cloudDesc: 'OpenAmer Cloud-kaanngilaq pittaliq-kaanngilaq, piqsirataat-llu qala-pijaaq-piirraq-llu taam-llu. URL-kaanngiilaq qaulleraq-llu.',
+      remoteAuthHint:
+        'Piqsirataat qala-pijaaq-piirraq OAuth-kaanngilaq naq pittaliq-llu, piqsirataat-piirraq qala-pijaaq-piirraq pittaliq-kaanngilaq.',
+      cloudDesc:
+        'OpenAmer Cloud-kaanngilaq pittaliq-kaanngilaq, piqsirataat-llu qala-pijaaq-piirraq-llu taam-llu. URL-kaanngiilaq qaulleraq-llu.',
       cloudSignIn: 'OpenAmer Cloud-kaanngilaq pittaliq',
       cloudSignedIn: 'OpenAmer Cloud-kaanngilaq pittaliq-kaanngiilaq',
       cloudNeedsSignIn: 'OpenAmer Cloud-kaanngilaq pittaliq-kaanngilaq qala-pijaaq-piirraq-llu taam-llu.',
@@ -247,7 +252,7 @@ export const ik = defineLocale({
       cloudNoAgents: {
         before: 'Qala-pijaaq-piirraq-llu taam-llu. Taam-llu taam-llu.',
         after: ', taam-llu.',
-        linkText: 'OpenAmer Uqausiġvik',
+        linkText: 'OpenAmer Uqausiġvik'
       },
       cloudRefresh: 'Taam-llu',
       cloudConnect: 'Qaulleraq',
@@ -261,7 +266,8 @@ export const ik = defineLocale({
       cloudConnectedPill: 'Qaulleraq',
       cloudAgentProvisioning: 'Taam-llu-taam-llu…',
       remoteUrlTitle: 'Qala-pijaaq-URL',
-      remoteUrlDesc: 'Qala-pijaaq-URL-kaanngilaq qala-pijaaq-piirraq-kaanngilaq backend-kaanngilaq. Path taam-llu-llu taam-llu, /openamer taam-llu.',
+      remoteUrlDesc:
+        'Qala-pijaaq-URL-kaanngilaq qala-pijaaq-piirraq-kaanngilaq backend-kaanngilaq. Path taam-llu-llu taam-llu, /openamer taam-llu.',
       probing: 'Qala-pijaaq-piirraq-kaanngiilaq taam-llu…',
       probeError: 'Qala-pijaaq-piirraq-llu taam-llu taam-llu. URL-kaanngiilaq taam-llu — taam-llu taam-llu taam-llu.',
       signedIn: 'Pittaliq-kaanngiilaq',
@@ -271,13 +277,16 @@ export const ik = defineLocale({
       unavailableDesc: 'IPC uqaaġiruġiññik takkuut allanġimalling.',
       title: 'Uqaaġiruġiññik Iñuġiññinaat',
       envOverride: 'env takkuu',
-      intro: 'OpenAmer Desktop ilaŋaŋa ilagput uqaaġiruġiññik takkuu. Kamaiqqaa OpenAmer takkuaaġisiiqaa kamasiqut atułłuki niipiqłuki uqaaġiruġiññik pigirniñaat tusaqłuki. Uqaaġiruġiññik takkuu kamasiqut tusaquqłuki.',
+      intro:
+        'OpenAmer Desktop ilaŋaŋa ilagput uqaaġiruġiññik takkuu. Kamaiqqaa OpenAmer takkuaaġisiiqaa kamasiqut atułłuki niipiqłuki uqaaġiruġiññik pigirniñaat tusaqłuki. Uqaaġiruġiññik takkuu kamasiqut tusaquqłuki.',
       appliesTo: 'Takkuuguu',
       allProfiles: 'Tallimat pigirniññik',
       defaultConnection: 'Tallimat pigirniññik takkuu inuuqut ipipaġaġimmak.',
-      profileConnection: profile => `Conexión utilizada solo cuando “${profile}” es el perfil activo. Elige Usar puerta de enlace predeterminada para eliminar la anulación.`,
+      profileConnection: profile =>
+        `Conexión utilizada solo cuando “${profile}” es el perfil activo. Elige Usar puerta de enlace predeterminada para eliminar la anulación.`,
       envOverrideTitle: 'Piquqñiit uqurłutit ugrugit tiksiuq ipaqtuq.',
-      envOverrideDesc: 'OPENAMER_DESKTOP_REMOTE_URL aam OPENAMER_DESKTOP_REMOTE_TOKEN ugrugit ugrusqaqñik ugrusimaniqaq ugrusiq ugruniqaruniaq.',
+      envOverrideDesc:
+        'OPENAMER_DESKTOP_REMOTE_URL aam OPENAMER_DESKTOP_REMOTE_TOKEN ugrugit ugrusqaqñik ugrusimaniqaq ugrusiq ugruniqaruniaq.',
       cloudTitle: 'OpenAmer Silla',
       cloudSignInTitle: 'OpenAmer Silla',
       cloudOrgRole: role => `Rol: ${role}`,
@@ -289,9 +298,11 @@ export const ik = defineLocale({
       authSignedInPassword: 'Tiksiuq uqautiġvia uqauti aam siunut ugrugit. Kigutiktuŋa; ipaqtuq tikitqaqnik tiktuq.',
       authSignedInOauth: 'Tiksiuq uqautiġvia OAuth ugrugit. Kigutiktuŋa; ipaqtuq tikitqaqnik tiktuq.',
       authNeedsPassword: 'Tiksiuq uqautiġvia uqauti aam siunut ugrugit. Tiksiuq app ugruqsraqnik kigutik.',
-      authNeedsOauth: provider => `Esta puerta de enlace usa OAuth. Inicia sesión con ${provider} para autorizar esta aplicación de escritorio.`,
+      authNeedsOauth: provider =>
+        `Esta puerta de enlace usa OAuth. Inicia sesión con ${provider} para autorizar esta aplicación de escritorio.`,
       tokenTitle: 'Ipaqtuq ugrusi',
-      tokenDesc: 'Dashboard ipaqtuq ugrusi REST aam WebSocket unniaruniaq ugrusi. Ugrusimaniqaq ugruq ugruniqaruniaq ugrunian.',
+      tokenDesc:
+        'Dashboard ipaqtuq ugrusi REST aam WebSocket unniaruniaq ugrusi. Ugrusimaniqaq ugruq ugruniqaruniaq ugrunian.',
       existingToken: value => `Token existente ${value}`,
       savedToken: 'Ugrusimaniqaq',
       pasteSessionToken: 'Ipaqtuq ugrusiq utqar',
@@ -322,7 +333,8 @@ export const ik = defineLocale({
       applyFailed: 'Niqimak qitighhutik atuqtuġinnaunait',
       saveFailed: 'Niqimak qitighhutik naġijarijaraunait',
       sshTitle: 'SSH-mut tuqulaqtuġi',
-      sshDesc: 'OpenAmer SSH-milu ani-ami sinerluta atuutiqpaituq uummi app-mut suliqaytutiluunaq — atuktaunaituq atunnagunainaituq. Host-mut SSH qilluq ikayurunaituq pitquhaqtuq.',
+      sshDesc:
+        'OpenAmer SSH-milu ani-ami sinerluta atuutiqpaituq uummi app-mut suliqaytutiluunaq — atuktaunaituq atunnagunainaituq. Host-mut SSH qilluq ikayurunaituq pitquhaqtuq.',
       sshTrustHint: 'Ipaatulugit ilvik-mut kiguti nakuurruq pinnguutit; allannguqtuq.',
       sshHostTitle: 'Ilvik',
       sshHostDesc: 'user@host, aniglu ~/.ssh/config-mut Host alias.',
@@ -346,13 +358,17 @@ export const ik = defineLocale({
       sshReachable: (host, platform) => `Alcanzable: ${host} (${platform}) — OpenAmer encontrado`,
       sshIncompleteHost: 'Ipagtuutaarluniaq SSH host tigumiaqtiġa.',
       sshErrUnreachable: 'SSH atauttimik host-aarpiñuniaq ipagtuutaarluta. Tigu host, port, pisugniat.',
-      sshErrAuth: 'SSH uqautigunniqtaa. Iḷiġvikpiñuniaq ssh-agent (ssh-add) atauttimik ukiuġaulliuniaq IdentityFile ~/.ssh/config — OpenAmer ssh atautsimik atuqtuġaarluni.',
-      sshErrHostKey: 'Host iḷiġvik nutqaqami ipagtuutaarluni CHANGED. Taakpunga iñauniaqtaa, anga ssh-keygen -R <host> utiġñaatipagtuutinik.',
-      sshErrNotInstalled: 'OpenAmer remote host-aarpiñuniaqtuġaarluni. Taisi ipaqtigijik (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) atauttimik OpenAmer path sáivuġa.',
-      sshErrPlatform: 'Uqautillugu remote platform. OpenAmer Desktop SSH mode Linux, macOS, Windows remote host taisiniuġaarluni.',
+      sshErrAuth:
+        'SSH uqautigunniqtaa. Iḷiġvikpiñuniaq ssh-agent (ssh-add) atauttimik ukiuġaulliuniaq IdentityFile ~/.ssh/config — OpenAmer ssh atautsimik atuqtuġaarluni.',
+      sshErrHostKey:
+        'Host iḷiġvik nutqaqami ipagtuutaarluni CHANGED. Taakpunga iñauniaqtaa, anga ssh-keygen -R <host> utiġñaatipagtuutinik.',
+      sshErrNotInstalled:
+        'OpenAmer remote host-aarpiñuniaqtuġaarluni. Taisi ipaqtigijik (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) atauttimik OpenAmer path sáivuġa.',
+      sshErrPlatform:
+        'Uqautillugu remote platform. OpenAmer Desktop SSH mode Linux, macOS, Windows remote host taisiniuġaarluni.',
       sshErrTimeout: 'SSH ipagtuuniqtaa. Host ipagtuutaarlutaarluni.',
       sshErrUpdateRequired: 'OpenAmer remote host-aarpiñuniaq Desktop SSH ipagtuutaarluniaqiniqin.',
-      sshErrUnknown: 'SSH ipagtuuniqtaa.',
+      sshErrUnknown: 'SSH ipagtuuniqtaa.'
     },
     toolsets: {
       terminalBackend: {
@@ -365,8 +381,9 @@ export const ik = defineLocale({
         inUse: 'Aturruat',
         selectedTitle: 'Nauwaat',
         needsSetupHint: 'Nunamit backend-a nallunriitnrilnguuk; setup-ta nallunriitnrilnguq-llu uunaliutruuq.',
-        selectedMessage: backend => `Titiġaqviŋmi tiliġutit pakma ${backend}-kun atuqtauyut. Atuġnaqtuq atuġniġni nutaani.`,
-        failedSelect: backend => `${backend} niguarunnaŋitchuq`,
+        selectedMessage: backend =>
+          `Titiġaqviŋmi tiliġutit pakma ${backend}-kun atuqtauyut. Atuġnaqtuq atuġniġni nutaani.`,
+        failedSelect: backend => `${backend} niguarunnaŋitchuq`
       },
       loadingConfig: 'Qanuġijauq uŋġit',
       savedTitle: 'Tuktuġaq kaunġit',
@@ -390,13 +407,15 @@ export const ik = defineLocale({
       needsSetup: 'Silaunauniaq',
       openamerIncluded: 'OpenAmer natsiaqpak auliuriqsraq — OpenAmer Portal kimiugiaq.',
       openamerAuthNeededTitle: 'OpenAmer Portal kimiugiaq',
-      openamerAuthNeededMessage: provider => `${provider} tutquumaruq, aglaan atulaitchuq OpenAmer isiqvianut isiġiaġviŋñi.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} tutquumaruq, aglaan atulaitchuq OpenAmer isiqvianut isiġiaġviŋñi.`,
       openamerAuthSignIn: 'Kimiugiaq',
       openamerAuthDoneTitle: 'OpenAmer Portal qaniutaa',
       openamerAuthDoneMessage: 'Auliuriqsraq ulluutit qanittutik.',
       openamerAuthFailed: 'OpenAmer Portal kimiuniaq qanittuunnaq',
       noApiKeyRequired: 'API kii qanuunnaq.',
-      postSetupHint: step => `Una tunuani savaktuaq atausiġmi iḷḷiñiaġnaqtuq (${step}). Uvani qaritauyami savaktuq — qavsiñik minitchanik sivisutigiyumaruq.`,
+      postSetupHint: step =>
+        `Una tunuani savaktuaq atausiġmi iḷḷiñiaġnaqtuq (${step}). Uvani qaritauyami savaktuq — qavsiñik minitchanik sivisutigiyumaruq.`,
       postSetupInstalledHint: 'Aputiaq. Ilanuutit qimariulli.',
       postSetupRun: 'Silaunauniaq',
       postSetupRerun: 'Ilanuutit silaunauniaq',
@@ -415,7 +434,8 @@ export const ik = defineLocale({
       webUseForExtract: 'Alaqtaaulluunrit',
       webUsedForSearch: 'Qanirit backend',
       webUsedForExtract: 'Alaqtaat backend',
-      webCapabilitySelectedMessage: (provider, capability) => `${provider}-m paqitaaŋa qaritauyat ikayuutaanni ${capability}.`,
+      webCapabilitySelectedMessage: (provider, capability) =>
+        `${provider}-m paqitaaŋa qaritauyat ikayuutaanni ${capability}.`,
       failedSelectCapability: provider => `${provider} iḷḷiñaqsiñŋitchuq`,
       loadingModels: 'Model katalugu iqqiqaarullugu...',
       modelSectionTitle: 'Uuktuut',
@@ -425,7 +445,7 @@ export const ik = defineLocale({
       modelInactiveHint: 'Ilanrat tikiraarluniq modela allanritqaarluniq tusaarluniq.',
       modelSelectedTitle: 'Model allanritqaq',
       modelSelectedMessage: model => `${model} atuġnaqtuq atuġniġni nutaani.`,
-      failedSelectModel: model => `${model} niguarunnaŋitchuq`,
+      failedSelectModel: model => `${model} niguarunnaŋitchuq`
     },
     closeSettings: 'Sivunga niqqurlugu',
     exportConfig: 'Agglugi tigumiaq',
@@ -449,11 +469,12 @@ export const ik = defineLocale({
       about: 'Peŋŋivik',
       billing: 'Tollugut',
       notifications: 'Tuŋuvik',
-      plugins: 'Iḷaqutiit',
+      plugins: 'Iḷaqutiit'
     },
     plugins: {
       title: 'Tasiqqat iḷaqutiit',
-      blurb: 'UI iḷaqutiit tamana app aqutaqtuŋŋulutik — umiaqutiit tiguniaqtuŋŋulutik, imaa desktop-plugins katiqqataat qanuutigaa nuqqiviknik tukiktuŋŋulutik (OpenAmer isrutigaa imaa tuŋuqaaq). Qanuutigaa aniaqtuŋŋuqaa iḷaqutik siniruulutik, isruuqaaq tukiktuŋŋuqaaq.',
+      blurb:
+        'UI iḷaqutiit tamana app aqutaqtuŋŋulutik — umiaqutiit tiguniaqtuŋŋulutik, imaa desktop-plugins katiqqataat qanuutigaa nuqqiviknik tukiktuŋŋulutik (OpenAmer isrutigaa imaa tuŋuqaaq). Qanuutigaa aniaqtuŋŋuqaa iḷaqutik siniruulutik, isruuqaaq tukiktuŋŋuqaaq.',
       count: n => `${n} ikkunŋaruq`,
       openFolder: 'Iḷaqutiit katiqqataat aqutaqturaa',
       rescan: 'Akisikḷu tigumiik',
@@ -465,41 +486,42 @@ export const ik = defineLocale({
       kinds: {
         bundled: 'Qulipuaqtuq',
         disk: 'Kaagamin',
-        runtime: 'tiempo de ejecución',
+        runtime: 'tiempo de ejecución'
       },
-      manage: 'Agent plugins atqaqatigi',
+      manage: 'Agent plugins atqaqatigi'
     },
     notifications: {
       title: 'Uqaqtuqtuq',
-      intro: 'Uqaqtuqtuq atuqtuaqatigiinneq, imappummi uqaqtuqtuq atuqtuq. `Qakikisarniaqatigiinnia tukisigtuq — kisumiaq takkusut tagiippaa.',
+      intro:
+        'Uqaqtuqtuq atuqtuaqatigiinneq, imappummi uqaqtuqtuq atuqtuq. `Qakikisarniaqatigiinnia tukisigtuq — kisumiaq takkusut tagiippaa.',
       enableAll: 'Uqaqtuqtuq uaaqqisa',
       enableAllDesc: 'Uqaaqqisa. `Quppat atuqtuq uqaqtuqtuq tigumiai.',
       focusedHint: 'Qatami uqaqtuqtuq `Ukiuqaqmi `OpenAmer ataasi malunnut.',
       kinds: {
         approval: {
           label: 'Tuuqqaisiviaqtuq',
-          description: 'Tuuqqaisiviaqtuq kigumiaqatigiinneq `Ukiuqaqmi allait.',
+          description: 'Tuuqqaisiviaqtuq kigumiaqatigiinneq `Ukiuqaqmi allait.'
         },
         input: {
           label: 'Ilaqasiviaqtuq',
-          description: '`OpenAmer uqaaq tigumiait̂aa kigumiaqatigiinneq kuumiktuq.',
+          description: '`OpenAmer uqaaq tigumiait̂aa kigumiaqatigiinneq kuumiktuq.'
         },
         turnDone: {
           label: 'Tuuqqaqtuq utaqqivugit',
-          description: 'Tuuqqait `Ukiuqaqmi allait.',
+          description: 'Tuuqqait `Ukiuqaqmi allait.'
         },
         turnError: {
           label: 'Tuuqqait akisimariaqtuq',
-          description: 'Turn akkamik erneq utiqallineq.',
+          description: 'Turn akkamik erneq utiqallineq.'
         },
         backgroundDone: {
           label: 'Iñukiarniaraq taquqartineq.',
-          description: 'Kiviuq atuak qungutitaq utiqallineq.',
+          description: 'Kiviuq atuak qungutitaq utiqallineq.'
         },
         credits: {
           label: 'Nigiani tassartut.',
-          description: 'Nigani aullartuq uqausianguruni.',
-        },
+          description: 'Nigani aullartuq uqausianguruni.'
+        }
       },
       test: 'Naamangniat paasineq akkineq.',
       testTitle: 'OpenAmer',
@@ -508,7 +530,7 @@ export const ik = defineLocale({
       testUnsupported: 'Sikumiaq unupiqaq nisaartut atuak ulluniutiniq.',
       completionSoundTitle: 'Atuak Tugaaq.',
       completionSoundDesc: 'Turn akkamik erneq utiqalluq. Atuaq atuak tugganialutik.',
-      completionSoundPreview: 'Tugganialutik.',
+      completionSoundPreview: 'Tugganialutik.'
     },
     sections: {
       model: 'Uqausiak.',
@@ -518,7 +540,7 @@ export const ik = defineLocale({
       safety: 'Pilivik.',
       memory: 'Quñiñiġniq & Uqausiak.',
       voice: 'Nisaq.',
-      advanced: 'Iñukiq.',
+      advanced: 'Iñukiq.'
     },
     searchPlaceholder: {
       about: 'OpenAmer Aŋutiñiut esluguak',
@@ -526,21 +548,21 @@ export const ik = defineLocale({
       gateway: 'Gateway uqsiruq...',
       keys: 'API kiiyuŋ aniunaarit niusi...',
       mcp: 'MCP uqsiruŋ niusi...',
-      sessions: 'Taniutit niusi...',
+      sessions: 'Taniutit niusi...'
     },
     modeOptions: {
       light: {
         label: 'Kupkuaq',
-        description: 'Kupkuaq mikiqqaaruit',
+        description: 'Kupkuaq mikiqqaaruit'
       },
       dark: {
         label: 'Ubluk',
-        description: 'Ubluk mikiqqaaruit',
+        description: 'Ubluk mikiqqaaruit'
       },
       system: {
         label: 'Sisipa',
-        description: 'Sisipa naalaktu',
-      },
+        description: 'Sisipa naalaktu'
+      }
     },
     appearance: {
       title: 'Mikiqqaaruit',
@@ -550,13 +572,15 @@ export const ik = defineLocale({
       toolViewTitle: 'Uqtaitut Mikiqqaaruit',
       toolViewDesc: 'Product uqtaitut tukkuaq; sisipa uqikka unikkaaq aŋutik.',
       uiScaleTitle: 'UI Kiikkua',
-      uiScaleDesc: (percent: number) => `Escala el texto y los controles de toda la aplicación. Cmd/Ctrl con +, - y 0 también funciona. Actual: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `Escala el texto y los controles de toda la aplicación. Cmd/Ctrl con +, - y 0 también funciona. Actual: ${percent}%.`,
       translucencyTitle: 'Uiya Kupkuaaruit',
       translucencyDesc: 'Iñupiat siuneriġisivikput tigumiaqpat. macOS imminu Windows-kku.',
       backdropTitle: 'Katugamut Ullutaq',
       backdropDesc: 'Pupanqaq uqautiruat uqaqaqpalluq.',
       embedsTitle: 'Igluqaġikput',
-      embedsDesc: 'Uqayuqatigun uqayuqauyumi qanuġisivikput sivunpiŋirnik (YouTube, X, ...). Ask-imi ilagivinġikput una; Always-imi atugagauruni; Off-imi uqauniaqtugaa.',
+      embedsDesc:
+        'Uqayuqatigun uqayuqauyumi qanuġisivikput sivunpiŋirnik (YouTube, X, ...). Ask-imi ilagivinġikput una; Always-imi atugagauruni; Off-imi uqauniaqtugaa.',
       embedsAsk: 'Preguntar',
       embedsAlways: 'Siempre',
       embedsOff: 'Desactivado',
@@ -569,7 +593,8 @@ export const ik = defineLocale({
       themeDesc: 'Desktop piqpalugni. Iḷaŋŋauyaq uqautiruq tautuktuŋa.',
       themeProfileNote: profile => `Guardado para el perfil ${profile} — cada perfil mantiene su propio tema.`,
       installTitle: 'VS Code-mi Isi',
-      installDesc: 'Marketplace isiliuni (nuliagat dracula-theme.theme-dracula) uqaunik nuliuniariumi iñupialuqaq uqtuġisivikni.',
+      installDesc:
+        'Marketplace isiliuni (nuliagat dracula-theme.theme-dracula) uqaunik nuliuniariumi iñupialuqaq uqtuġisivikni.',
       installPlaceholder: 'saqqiqtitchiri.ilaliussaq',
       installButton: 'Isi',
       installing: 'Isigisagaa...',
@@ -579,8 +604,10 @@ export const ik = defineLocale({
       importedBadge: 'Siunnaaniqtuq',
       pet: {
         title: 'Siku',
-        intro: 'Ukkuqtaak petdex-i atuuttuaq imminiq ilagut tukilikni taqukaa — qanuqtuq tools tamana qanuqtuq, qaujilutaq naniq, naniqtuq ilagut.',
-        restartHint: 'Siku iglurtaa nalliaruq restart — app tamana qanuqtuq feature tauna uingaruaa. Quit kisiuliuktuk OpenAmer, qanirtungnittuk page tauna.',
+        intro:
+          'Ukkuqtaak petdex-i atuuttuaq imminiq ilagut tukilikni taqukaa — qanuqtuq tools tamana qanuqtuq, qaujilutaq naniq, naniqtuq ilagut.',
+        restartHint:
+          'Siku iglurtaa nalliaruq restart — app tamana qanuqtuq feature tauna uingaruaa. Quit kisiuliuktuk OpenAmer, qanirtungnittuk page tauna.',
         on: 'Activado',
         off: 'Desactivado',
         scaleTitle: 'Nani',
@@ -590,7 +617,7 @@ export const ik = defineLocale({
         chooseTitle: 'Siku taakka',
         chooseDesc: 'Akkuqtuq install (naniqtuq) qanuqtuq active.',
         searchPlaceholder: 'Siku sikuuk...',
-        unreachable: "Petdex gallery tamana atuktuq. Connection taakka check kisiuliuktuk page tauna.",
+        unreachable: 'Petdex gallery tamana atuktuq. Connection taakka check kisiuliuktuk page tauna.',
         noMatch: query => `Ninguna mascota coincide con "${query}".`,
         installedTag: 'instalado',
         generatedTag: 'Generado',
@@ -599,7 +626,7 @@ export const ik = defineLocale({
         uninstall: name => `Desinstalar ${name}`,
         delete: name => `Borrar ${name}`,
         deleteTitle: name => `Borrar ${name}?`,
-        deleteBody: "Tauna siku tauna delete kisumiqtuq — reinstall taakka ilagut.",
+        deleteBody: 'Tauna siku tauna delete kisumiqtuq — reinstall taakka ilagut.',
         deleteConfirm: 'Borrar',
         rename: name => `Renombrar ${name}`,
         renameTitle: 'Siku rename',
@@ -612,8 +639,8 @@ export const ik = defineLocale({
         exportFailed: slug => `No se pudo exportar ${slug}`,
         noneAvailable: 'Iña pet aivautniaqtaqtuq aŋuktuq.',
         turnOnFailed: 'Pet aivauttuinaqtuq.',
-        turnOffFailed: 'Pet tuquttuinaqtuq.',
-      },
+        turnOffFailed: 'Pet tuquttuinaqtuq.'
+      }
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
@@ -624,41 +651,43 @@ export const ik = defineLocale({
       updates: 'Aiviuyuq',
       checkNow: 'Aivaut aŋuktuq',
       checking: 'Aivaut...',
-      seeWhatsNew: "Tigumiaq aniruqtaq",
+      seeWhatsNew: 'Tigumiaq aniruqtaq',
       updateNow: 'Aiviut aŋuktuq',
       releaseNotes: 'Aiviuyuq tigumiaq',
-      onLatest: "Version aniruqtaq.",
+      onLatest: 'Version aniruqtaq.',
       installing: 'Aiviut aivauttaqtuq nanuq.',
-      cantUpdate: "Nanuq aivauttuinaqtuq ittuami app.",
-      cantReach: "Iña Server pivuqtuinaqtuq.",
+      cantUpdate: 'Nanuq aivauttuinaqtuq ittuami app.',
+      cantReach: 'Iña Server pivuqtuinaqtuq.',
       tapCheck: 'Tuqut "Aivaut aŋuktuq" aivaut.',
       updateReady: count => `Una nueva actualización está lista (incluye ${count} cambio${count === 1 ? '' : 's'}).`,
       lastChecked: age => `Última comprobación ${age}`,
       justNowSuffix: '· nanuqtaq',
       automaticUpdates: 'Aiviuyuq ikpiuraqtaq',
-      automaticUpdatesDesc: 'OpenAmer aiviuyuq aŋuktuq nanuqtaq aivautnaqtuq, tigumiaq aniruqtaq aivauttaqtaq ilisimait.',
+      automaticUpdatesDesc:
+        'OpenAmer aiviuyuq aŋuktuq nanuqtaq aivautnaqtuq, tigumiaq aniruqtaq aivauttaqtaq ilisimait.',
       branchCommit: (branch, commit) => `Rama ${branch} · Commit ${commit}`,
       never: 'umatchamiglu',
       justNow: 'niruktitqup',
       minAgo: count => `${count} minutsit qaangiqtut`,
       hoursAgo: count => `${count} ikaarrait qaangiqtut`,
-      daysAgo: count => `${count} uv lut qaangiqtut`,
+      daysAgo: count => `${count} uv lut qaangiqtut`
     },
     config: {
-      none: 'tuk\'ut',
-      noneParen: '(tuk\'ut)',
+      none: "tuk'ut",
+      noneParen: "(tuk'ut)",
       builtinOnly: 'Qelluniat tuqutin',
       notSet: 'Nelliaqaniklu',
-      commaSeparated: 'tuk\'aqturugluglutit nauqat',
+      commaSeparated: "tuk'aqturugluglutit nauqat",
       loading: 'OpenAmer iḷaganiataaq niqitiktuq...',
-      emptyTitle: 'Tuk\'ut iḷaganiataaq',
-      emptyDesc: 'Uqaqin nelliaqanik iḷaganiataaq tuk\'ut.',
+      emptyTitle: "Tuk'ut iḷaganiataaq",
+      emptyDesc: "Uqaqin nelliaqanik iḷaganiataaq tuk'ut.",
       failedLoad: 'Iḷaganiataaq niqitikluglu',
       autosaveFailed: 'Kaivalliaqanik tuqutin niklu',
       imported: 'Iḷaganiataaq tuqupti',
       invalidJson: 'Iḷaganiataaq JSON ulluaklu',
       keepAwakeTitle: 'Katiyuaq kaunagluglu',
-      keepAwakeDesc: 'Katiyuaq kaunaglugtuq utiqauniaqtuaq niqutitkuan uqaqaitun. Katiyuaq anaruniaqtuaq tuqutin ulluakluglu.',
+      keepAwakeDesc:
+        'Katiyuaq kaunaglugtuq utiqauniaqtuaq niqutitkuan uqaqaitun. Katiyuaq anaruniaqtuaq tuqutin ulluakluglu.'
     },
     credentials: {
       pasteKey: 'Kaivalliaqanik uqaqat',
@@ -668,7 +697,7 @@ export const ik = defineLocale({
       couldNotSave: 'Kaivalliaqanik uqaqat tuquptilu.',
       remove: 'Sanniqu',
       getKey: 'Ilaqsiru Ilaqsirua',
-      saving: 'Takkuugisiiqaa',
+      saving: 'Takkuugisiiqaa'
     },
     envActions: {
       actionsFor: label => `Acciones para ${label}`,
@@ -679,12 +708,12 @@ export const ik = defineLocale({
       revealValue: 'Sikkaat Pingaġiit',
       replace: 'Takkuu',
       set: 'Siññaġik',
-      clear: 'Sanniqu',
+      clear: 'Sanniqu'
     },
     keys: {
       loading: 'API keys and credentials utiñaqtuġaarluni...',
       failedLoad: 'API keys utiñaqtuġaarluta',
-      empty: 'Taakpunga category-aarpiñuniaq utiñaqtuġaarluta.',
+      empty: 'Taakpunga category-aarpiñuniaq utiñaqtuġaarluta.'
     },
     mcp: {
       loading: 'MCP servers utiñaqtuġaarluni...',
@@ -736,7 +765,8 @@ export const ik = defineLocale({
       catalogInstallFailed: name => `Error al instalar ${name}`,
       catalogEnvPrompt: name => `${name} ilisarnautinik piqaqtuksaq`,
       catalogEnvRequired: 'Paniarmiñiuk atuġiñniksaq iḷiunartuq.',
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} atuqtitauruq`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} atuqtitauruq`,
       statusConnecting: 'Sikumik unniaġunnartuq...',
       statusNeedsAuth: 'Kautakniktaginaqtuq',
       statusError: 'Kikkut',
@@ -749,7 +779,7 @@ export const ik = defineLocale({
       unsavedConnect: 'Sikuqaaqtaq — mcp.json-ii ilaġiniaruk, ilaaniikkun.',
       enableTool: tool => `Habilitar ${tool}`,
       disableTool: tool => `Deshabilitar ${tool}`,
-      noOutput: 'Ikayuutaq unaamik paasai.',
+      noOutput: 'Ikayuutaq unaamik paasai.'
     },
     model: {
       loading: 'Modela uqautigun atuġaaq...',
@@ -763,53 +793,55 @@ export const ik = defineLocale({
       defaultsFailed: 'Modela anuġautigut ilaġiniarunnait',
       auxiliaryTitle: 'Avankat modelat',
       resetAllToMain: 'Allanik tuvuġaġmut tuġaaq',
-      auxiliaryDesc: 'Ikayuutaq atuqayut anuġautigunni tuvuġaġuk modelamut atuġaaq. Atuqanmut uumak modela tuġayuk, uqautigunauyaaq.',
+      auxiliaryDesc:
+        'Ikayuutaq atuqayut anuġautigunni tuvuġaġuk modelamut atuġaaq. Atuqanmut uumak modela tuġayuk, uqautigunauyaaq.',
       setToMain: 'Tuvuġaġmut tuġaaq',
       change: 'Suliġaaq',
       autoUseMain: 'ikkajuġaaq · tuvuġaġuk modela',
       providerDefault: '(ipaġnagvigun anuġautigun)',
       fallbackAdd: 'Kangnaġuġvik ilaġiniq',
       fallbackEmpty: 'Kangnaġuġvik modelat paasai — anuġautigun modela atuġaaq, nutqaqtuita.',
-      notInCatalog: "provider-ayuñ modeliñ iḷitpiññiña — tuquqtaarutaq backup-mik tuquqtaarutaq.",
+      notInCatalog: 'provider-ayuñ modeliñ iḷitpiññiña — tuquqtaarutaq backup-mik tuquqtaarutaq.',
       tasks: {
         vision: {
           label: 'Siiḷutaq',
-          hint: 'Suliñiñ uqayutin',
+          hint: 'Suliñiñ uqayutin'
         },
         web_extract: {
           label: 'Iñuunait uqayutin',
-          hint: 'Page-ñ uqayutin',
+          hint: 'Page-ñ uqayutin'
         },
         compression: {
           label: 'Uqayutaun',
-          hint: 'Uqayutaun',
+          hint: 'Uqayutaun'
         },
         skills_hub: {
           label: 'Skills piqsiñiñ',
-          hint: 'Skills-taqaq',
+          hint: 'Skills-taqaq'
         },
         approval: {
           label: 'Kinaagluniñ',
-          hint: 'Smart-kinaagluniñ',
+          hint: 'Smart-kinaagluniñ'
         },
         mcp: {
           label: 'MCP',
-          hint: 'MCP utuqutin',
+          hint: 'MCP utuqutin'
         },
         title_generation: {
           label: 'Uqayuqiñ',
-          hint: 'Session-ut uqayuqat',
+          hint: 'Session-ut uqayuqat'
         },
         curator: {
           label: 'Tugutilik',
-          hint: 'Skills-ut tupiqsariñ',
-        },
-      },
+          hint: 'Skills-ut tupiqsariñ'
+        }
+      }
     },
     providers: {
       connectAccount: 'Account-at kiktuun',
       haveApiKey: 'API key-mik kiktuunaqa?',
-      intro: 'Subscription-mik kiktuunaq — API key-mik nakkaun. OpenAmer browser-kiktuutin tuquqtaarutaq, app-mi unaaqa.',
+      intro:
+        'Subscription-mik kiktuunaq — API key-mik nakkaun. OpenAmer browser-kiktuutin tuquqtaarutaq, app-mi unaaqa.',
       connected: 'Kiktuutaq',
       collapse: 'Kuiguk',
       connectAnother: 'Pillugit qaqqat una',
@@ -819,7 +851,8 @@ export const ik = defineLocale({
       removeConfirm: provider => `¿Eliminar ${provider}?`,
       removeExternalGeneric: provider => `${provider} aŋalataruq iŋmi CLI-miñ — tavranŋa piiġuŋ.`,
       removeKeyManaged: provider => `${provider} API matuŋautaanik iḷiqsugaq. API Matuŋautiniñ piiġuŋ.`,
-      removeTerminalConfirm: (provider, command) => `¿Desconectar ${provider}? Esto ejecuta "${command}" en la terminal para borrar las credenciales.`,
+      removeTerminalConfirm: (provider, command) =>
+        `¿Desconectar ${provider}? Esto ejecuta "${command}" en la terminal para borrar las credenciales.`,
       removeTerminalRunning: provider => `${provider} aviksiġniŋa titiġviŋmi aullaqtitauruq…`,
       removedTitle: 'Akaunti kikiqtiqtiarit',
       removedMessage: provider => `${provider} piiġtauruq.`,
@@ -829,14 +862,15 @@ export const ik = defineLocale({
       noKeysMatch: 'Qaqqat una ujukhiunniittut.',
       localEndpoint: {
         title: 'Qimughut / sivunniq kugjut',
-        description: 'OpenAmer ukiutquqlaagik OpenAI-unermik ingerunat (Zyphra, vLLM, llama.cpp, Ollama, etc).',
+        description: 'OpenAmer ukiutquqlaagik OpenAI-unermik ingerunat (Zyphra, vLLM, llama.cpp, Ollama, etc).'
       },
-      loading: 'Qaqqat kikisimaniqqut...',
+      loading: 'Qaqqat kikisimaniqqut...'
     },
     sessions: {
       loading: 'Inuut qimughut ukiatik...',
       archivedTitle: 'Inuut qimughut ukiatik',
-      archivedIntro: 'Inuut qimughut ukiatik isumakhiagik ingerunnak niagianik taamna; kisimaniqqut. Ctrl/⌘-ujjuk inuut ukiatik ingerunnut kikisimaniarluta.',
+      archivedIntro:
+        'Inuut qimughut ukiatik isumakhiagik ingerunnak niagianik taamna; kisimaniqqut. Ctrl/⌘-ujjuk inuut ukiatik ingerunnut kikisimaniarluta.',
       emptyArchivedTitle: 'Inuut ukiatik unaqtiqtiarit',
       emptyArchivedDesc: 'Inuut ukiutqugik ingerunnut.',
       unarchive: 'Kikisimaarluta',
@@ -845,12 +879,14 @@ export const ik = defineLocale({
       restored: 'Kikisimaarit',
       deleteConfirm: title => `"${title}" ataramik piiġḷugu? Una utiqtitchaġnaŋitchuq.`,
       autoArchiveTitle: 'Nuliġviit qayumaniġiit uksaarqiñiktuq',
-      autoArchiveDesc: "Nuliġviit qayumaniġiit uksaarqiññaqtuq. Ututut nuliġviit auksaaramikkaunġikkuit, imaak aŋaumikkaunġitugu — auksaarniqit nuliġviit uvak aullaqtuq.",
+      autoArchiveDesc:
+        'Nuliġviit qayumaniġiit uksaarqiññaqtuq. Ututut nuliġviit auksaaramikkaunġikkuit, imaak aŋaumikkaunġitugu — auksaarniqit nuliġviit uvak aullaqtuq.',
       autoArchiveDaysLabel: 'Auksaarpiñiktuq',
       autoArchiveDaysUnit: 'ukiut qayumaniġi',
       autoArchiveFailed: 'Auksaarqiñiktuq tukkiqaunġit',
       defaultDirTitle: 'Iluviait iluviaat unaqtaq',
-      defaultDirDesc: 'Tikkuġi nuliġviit uvak iluviaat aullaqtuq, maksauk aŋauniñaqtut. Qanuġijauqaunġit tukki, iluviait iluviaait uvangaq.',
+      defaultDirDesc:
+        'Tikkuġi nuliġviit uvak iluviaat aullaqtuq, maksauk aŋauniñaqtut. Qanuġijauqaunġit tukki, iluviait iluviaait uvangaq.',
       defaultDirUpdated: 'Iluviait iluviaat unaqtaq tukkiit — tikkuġi nuliġvik (Ctrl/⌘+N) qaunġipñiktuq',
       defaultsTo: label => `${label} atuqtauvaniktuq.`,
       change: 'Tukki',
@@ -861,8 +897,8 @@ export const ik = defineLocale({
       unarchiveFailed: 'Auksaaramikkaunġit',
       deleteFailed: 'Nakaaqaunġit',
       updateDirFailed: 'Iluviait iluviaat unaqtaq tukkiqaunġit',
-      clearDirFailed: 'Iluviait iluviaat unaqtaq nakaaqaunġit',
-    },
+      clearDirFailed: 'Iluviait iluviaat unaqtaq nakaaqaunġit'
+    }
   },
   skills: {
     tabSkills: 'Ilaliuat',
@@ -881,7 +917,8 @@ export const ik = defineLocale({
     noDescription: 'Naaqerruat.',
     configured: 'Nauwaat',
     needsKeys: 'Apiḷaḷat-unatek',
-    visionModelHint: 'Vision nunii-ta auxiliary model configuration-ki pitqaquta — image-capable model-ka ataat here, per-provider-ki-llu.',
+    visionModelHint:
+      'Vision nunii-ta auxiliary model configuration-ki pitqaquta — image-capable model-ka ataat here, per-provider-ki-llu.',
     visionModelLink: 'Settings → Models-ki vision model-a qaaqquta',
     skillsLoadFailed: 'Ilaliuat nallunriitnrilnguutellrua',
     toolsetsRefreshFailed: 'Nunamit piqqunrilnguutellrua',
@@ -908,7 +945,7 @@ export const ik = defineLocale({
     provenance: {
       agent: 'Iqqiqaarlutaq',
       bundled: 'Ilanruat',
-      hub: 'Katimmavik',
+      hub: 'Katimmavik'
     },
     emptyNoneFound: noun => `${noun} naninngitchuq`,
     emptyNothingMatches: query => `Sunauvvaunniiñ “${query}”-mun nalaunġitchuq.`,
@@ -946,7 +983,7 @@ export const ik = defineLocale({
       trust: {
         builtin: 'Ukiugaaq',
         trusted: 'Sikuq',
-        community: 'Iglagiat',
+        community: 'Iglagiat'
       },
       verdictSafe: 'Aanniq',
       verdictCaution: 'Piqujaaq',
@@ -964,7 +1001,7 @@ export const ik = defineLocale({
       loadFailed: 'Skill hub ulakpaktulugani ulagtiiqmani',
       previewFailed: 'Skill taqrumiaqan ulagtiiqmani',
       scanFailed: 'Sikunnialik scan ulagtiiqmani',
-      searchFailed: 'Hub usriq ulagtiiqmani',
+      searchFailed: 'Hub usriq ulagtiiqmani'
     },
     tabPlugins: 'Plugin-at',
     searchPlugins: 'Plugins suarneq...',
@@ -984,9 +1021,10 @@ export const ik = defineLocale({
     pluginsSearchFailed: 'GitHub search-nerrukan',
     pluginsDiscoverAction: query => `GitHub-mi "${query}" aivigivut`,
     pluginsDiscoverResults: (n, query) => `${n} piqputit taaggaaqtut openamer-plugin-mik "${query}"-mun`,
-    pluginsDiscoverEmpty: query => `GitHub-mi "${query}" ittuq-aq — aivigivut openamer-plugin topic-at ittuq, GitHub aivigivut rate limited. Owner/repo-mik ittuq-aq install-igivut.`,
+    pluginsDiscoverEmpty: query =>
+      `GitHub-mi "${query}" ittuq-aq — aivigivut openamer-plugin topic-at ittuq, GitHub aivigivut rate limited. Owner/repo-mik ittuq-aq install-igivut.`,
     pluginsStatusInactive: 'atitit',
-    pluginsToggleFailed: 'Plugin state-mik aivigivut',
+    pluginsToggleFailed: 'Plugin state-mik aivigivut'
   },
   preview: {
     largeTitle: 'Kunun fili pułruq.',
@@ -1018,7 +1056,7 @@ export const ik = defineLocale({
       messages: count => `${count} console apuniit`,
       selected: count => `${count} toqhatchuaq`,
       copy: 'Copyaq',
-      sentMessage: count => `${count} log entr${count === 1 ? 'y' : 'ies'} ikneqafiga composer-munani`,
+      sentMessage: count => `${count} log entr${count === 1 ? 'y' : 'ies'} ikneqafiga composer-munani`
     },
     web: {
       appFailedToBoot: 'Preview app boot-nallruuq.',
@@ -1048,11 +1086,12 @@ export const ik = defineLocale({
       fileChanged: url => `File qauyutsiqtuq, preview qasirnituq: ${url}`,
       filesChanged: (count, url) => `${count} file allrakqellrua, preview-ka kangru-lluku: ${url}`,
       watchFailed: message => `Preview file qauyutsiqtuq qasirnituq: ${message}`,
-      moduleMimeDescription: 'Module scripts MIME type-mik qauyutsiqtuq. Static file server Vite/React app-mik qauyutsiqtuq project dev server-mik qauyutsiqtuq.',
+      moduleMimeDescription:
+        'Module scripts MIME type-mik qauyutsiqtuq. Static file server Vite/React app-mik qauyutsiqtuq project dev server-mik qauyutsiqtuq.',
       loadFailedConsole: (code, message) => `Load qasirnituq${code ? ` (${code})` : ''}: ${message}`,
       unreachableDescription: 'Preview page-muu qasirnituq.',
       openTarget: url => `Aatchu ${url}`,
-      fallbackTitle: 'Qauyautigun',
+      fallbackTitle: 'Qauyautigun'
     },
     tab: 'Nallun',
     closeTab: label => `Maltaq ${label}`,
@@ -1076,7 +1115,7 @@ export const ik = defineLocale({
     binaryBody: label => `Previewing ${label} qauqiqtuq unreadable text.`,
     largeBody: (label, size) => `${label} ${size}. OpenAmer 512 KB-mi qauqiqtuq.`,
     noInlineBody: mimeType => `${mimeType || 'This file type'} suli context-nguġlugu ilaanniġlugu atuġnaqtuq.`,
-    saveFailed: message => `Saviqtuq: ${message}`,
+    saveFailed: message => `Saviqtuq: ${message}`
   },
   assistant: {
     tool: {
@@ -1091,123 +1130,123 @@ export const ik = defineLocale({
         opened: 'Qaaqtaa',
         opening: 'Qaaqtuq',
         failedToOpen: 'Qaaqsiichuunrilku',
-        searched: 'Qilautellruuq',
+        searched: 'Qilautellruuq'
       },
       prefixes: {
         browser: 'Browser-artuun',
-        web: 'Web-aruqta',
+        web: 'Web-aruqta'
       },
       titles: {
         browser_click: {
           done: 'Page element clicktaa',
           pending: 'Page element clickellria',
-          pendingAction: 'Clickellria',
+          pendingAction: 'Clickellria'
         },
         browser_fill: {
           done: 'Form field filltaa',
           pending: 'Form field fillellria',
-          pendingAction: 'Fillellria',
+          pendingAction: 'Fillellria'
         },
         browser_navigate: {
           done: 'Page opentaa',
           pending: 'Page openellria',
-          pendingAction: 'Openellria',
+          pendingAction: 'Openellria'
         },
         browser_snapshot: {
           done: 'Page snapshot capturetaa',
           pending: 'Page snapshot captureellria',
-          pendingAction: 'Captureellria',
+          pendingAction: 'Captureellria'
         },
         browser_take_screenshot: {
           done: 'Screenshot capturetaa',
           pending: 'Screenshot captureellria',
-          pendingAction: 'Captureellria',
+          pendingAction: 'Captureellria'
         },
         browser_type: {
           done: 'Page typetaa',
           pending: 'Page typeellria',
-          pendingAction: 'Typeellria',
+          pendingAction: 'Typeellria'
         },
         clarify: {
           done: 'Question asktaa',
           pending: 'Question askellria',
-          pendingAction: 'Askellria',
+          pendingAction: 'Askellria'
         },
         cronjob: {
           pending: 'Cron job scheduleellria',
           pendingAction: 'Scheduleellria',
-          done: 'Cron savaq',
+          done: 'Cron savaq'
         },
         edit_file: {
           done: 'File edittaa',
           pending: 'File editellria',
-          pendingAction: 'Editellria',
+          pendingAction: 'Editellria'
         },
         execute_code: {
           done: 'Code kallruqtaa',
           pending: 'Script pialellria',
-          pendingAction: 'Script pialellria',
+          pendingAction: 'Script pialellria'
         },
         image_generate: {
           done: 'Image generatetaa',
           pending: 'Image generateellria',
-          pendingAction: 'Generateellria',
+          pendingAction: 'Generateellria'
         },
         list_files: {
           done: 'Files listtaa',
           pending: 'Files listellria',
-          pendingAction: 'Listellria',
+          pendingAction: 'Listellria'
         },
         patch: {
           done: 'Fiilaq patchaqsimaaq',
           pending: 'Fiilam patchaqniŋa',
-          pendingAction: 'Patchaqniq',
+          pendingAction: 'Patchaqniq'
         },
         read_file: {
           done: 'Fiilaq naqitqaa',
           pending: 'Fiilam naqitniŋa',
-          pendingAction: 'Naqitniq',
+          pendingAction: 'Naqitniq'
         },
         search_files: {
           done: 'Fiilat qiniqsimaut',
           pending: 'Fiilat qiniqniŋa',
-          pendingAction: 'Qiniqniq',
+          pendingAction: 'Qiniqniq'
         },
         session_search_recall: {
           done: 'Sisina quliaqtuat qiniqsimaaq',
           pending: 'Sisina quliaqtuat qiniqniŋa',
-          pendingAction: 'Qiniqniq',
+          pendingAction: 'Qiniqniq'
         },
         terminal: {
           done: 'Komand savaaqsimaaq',
           pending: 'Komand savaaqtuq',
-          pendingAction: 'Savaaqtuq',
+          pendingAction: 'Savaaqtuq'
         },
         todo: {
           done: 'Tudut nutaaġsimaut',
           pending: 'Tudut nutaaġniŋa',
-          pendingAction: 'Nutaaġniq',
+          pendingAction: 'Nutaaġniq'
         },
         vision_analyze: {
           done: 'Asugruaq analysiġsimaaq',
           pending: 'Asugruam analysiġniŋa',
-          pendingAction: 'Analysiġniq',
+          pendingAction: 'Analysiġniq'
         },
         web_extract: {
           done: 'Ueb-paij naqitqaa',
           pending: 'Ueb-paij naqitniŋa',
-          pendingAction: 'Naqitniq',
+          pendingAction: 'Naqitniq'
         },
         web_search: {
           done: 'Ueb qiniqsimaaq',
           pending: 'Ueb qiniqniŋa',
-          pendingAction: 'Qiniqniq',
+          pendingAction: 'Qiniqniq'
         },
         write_file: {
           done: 'Fiilaq edit-aqsimaaq',
           pending: 'Fiilam edit-aqniŋa',
-          pendingAction: 'Edit-aqniq',
-        },
+          pendingAction: 'Edit-aqniq'
+        }
       },
       code: 'Koodii',
       copyCode: 'Koodii assilillugu',
@@ -1237,14 +1276,15 @@ export const ik = defineLocale({
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Yaqutaquk ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Yaqutaquk ${action.toLowerCase()}`,
-      },
+        runningTool: action => `Yaqutaquk ${action.toLowerCase()}`
+      }
     },
     thread: {
       loadingSession: 'tallur session',
       showEarlier: 'tallur tallur tallur',
       loadingResponse: 'OpenAmer tallur tallur',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       thinking: 'Sinniaq',
@@ -1252,12 +1292,12 @@ export const ik = defineLocale({
       yesterday: time => `Yestere, ${time}`,
       copy: 'Kopy',
       refresh: 'Yokhaŋ',
-      moreActions: 'Yuat\'ungrilka',
+      moreActions: "Yuat'ungrilka",
       branchNewChat: 'Nutaraunrilka qanruti',
-      dismissError: 'Yaqut\'ellrua',
+      dismissError: "Yaqut'ellrua",
       readAloudFailed: 'Yauraitellrua yamekallrua',
       preparingAudio: 'Yuaraitellrua...',
-      stopReading: 'Yauraitellrua yaget\'ellrua',
+      stopReading: "Yauraitellrua yaget'ellrua",
       readAloud: 'Yauraitellrua',
       editMessage: 'Taqiqsi',
       expandMessage: 'Aaqqiuraq',
@@ -1272,7 +1312,7 @@ export const ik = defineLocale({
       restoreNext: 'Uvayuq qatutit',
       goForward: 'Aniqiaq',
       sendEdited: 'Nallunriaq allrakhaa nallunriit',
-      attachingFile: 'Ilali\'qa…',
+      attachingFile: "Ilali'qa…"
     },
     approval: {
       gatewayDisconnected: 'OpenAmer gateway una taqellruuq',
@@ -1281,12 +1321,13 @@ export const ik = defineLocale({
       command: 'Kalleq',
       moreOptions: 'Naaqerru atqamun ilali',
       allowSession: 'Naaqerru kina',
-      alwaysAllowMenu: 'Naaqerru sua\'p…',
+      alwaysAllowMenu: "Naaqerru sua'p…",
       jumpToApproval: 'Naaqerru piqnaq',
       reject: 'Qilru',
-      alwaysTitle: 'Kalleq kina sua\'p naaqerru?',
-      alwaysDescription: pattern => `Uuna ${pattern} pattern-im ~/.openamer/config.yaml-muu. OpenAmer qanruqtuq qanruyutitut — qanruyutitut qanruyutitut.`,
-      alwaysAllow: 'Qanruti-llu qaaquta',
+      alwaysTitle: "Kalleq kina sua'p naaqerru?",
+      alwaysDescription: pattern =>
+        `Uuna ${pattern} pattern-im ~/.openamer/config.yaml-muu. OpenAmer qanruqtuq qanruyutitut — qanruyutitut qanruyutitut.`,
+      alwaysAllow: 'Qanruti-llu qaaquta'
     },
     clarify: {
       notReady: 'Clarify request-llu qilaut',
@@ -1300,8 +1341,8 @@ export const ik = defineLocale({
       continueLabel: 'Ilali',
       lateAnswer: (question, choice) => `Re: "${question}" — uani-llu nangneqsua: ${choice}`,
       lateAnswerTip: 'Tamatum una kiñiqtuġuk talġiġuinnaq',
-      lateAnswerHint: 'Una aperiḷḷiaq utaqqijunnaġuq. Piḷḷaġuŋ una kiñiqtuġuk talġiġuinnaq.',
-    },
+      lateAnswerHint: 'Una aperiḷḷiaq utaqqijunnaġuq. Piḷḷaġuŋ una kiñiqtuġuk talġiġuinnaq.'
+    }
   },
   desktop: {
     sessionUnavailable: 'Session-lu unuunrua',
@@ -1321,7 +1362,8 @@ export const ik = defineLocale({
     editFailed: 'Edit nallunrua',
     resumeFailed: 'Resume nallunrua',
     resumeStrandedTitle: 'Taam session-llu load allrakunrilkuq',
-    resumeStrandedBody: 'Taam session-llu connection-llu nallunrua, automatic retry-llu nallunrua. Gateway-llu qaillun, tuaaten try again.',
+    resumeStrandedBody:
+      'Taam session-llu connection-llu nallunrua, automatic retry-llu nallunrua. Gateway-llu qaillun, tuaaten try again.',
     resumeRetry: 'Try again',
     nothingToBranch: 'Branch-nrilkuq',
     branchNeedsChat: 'Chat-llu alerrlukuqunrilkuq, tuaaten branch.',
@@ -1363,25 +1405,26 @@ export const ik = defineLocale({
     clipboard: 'Klippipuut',
     noClipboardImage: 'Klippipuumi aŋalatchiaq piyauŋitluni',
     clipboardPasteFailed: 'Klippipuumit ilali aflaġtuq',
-    dropFiles: 'Neq\'aqaaŋ nuniiqtuat',
+    dropFiles: "Neq'aqaaŋ nuniiqtuat",
     handoff: {
       pickPlatform: 'Naaqerrua nallunrit',
       success: platform => `${platform}-mun tunuuyaq. Uvani qakugu aqqitqivik.`,
       systemNote: platform => `↻ ${platform}-mi aalliaqtuq — qanuqpunniqutik aalliaqtuq.`,
       failed: error => `Aalliaqtuq qanulliaq: ${error}`,
-      timedOut: 'Gateway-mun wait-aqellrua. `openamer gateway` qanrutet?',
-    },
+      timedOut: 'Gateway-mun wait-aqellrua. `openamer gateway` qanrutet?'
+    }
   },
   prompts: {
     gatewayDisconnected: 'OpenAmer gateway ilaŋitchuq',
     sudoSendFailed: 'Sudo paasuaq aġlaġisimaitchuq',
     secretSendFailed: 'Sikrit aġlaġisimaitchuq',
     sudoTitle: 'Administrator paasuaq',
-    sudoDesc: 'OpenAmer aqtuqtuq sudo paasuaq atuġlugu aqtuvak komand savaaqtittinġaġlugu. Local agent-nun kisimi aġlaġtaasuq.',
+    sudoDesc:
+      'OpenAmer aqtuqtuq sudo paasuaq atuġlugu aqtuvak komand savaaqtittinġaġlugu. Local agent-nun kisimi aġlaġtaasuq.',
     sudoPlaceholder: 'sudo paasuaq',
     secretTitle: 'Iglunnuaq piqqusaq piqqusaq',
     secretDesc: 'OpenAmer credential-ik piqqusaq piqqusaq',
-    secretPlaceholder: 'iglunnuaq ataqiq',
+    secretPlaceholder: 'iglunnuaq ataqiq'
   },
   common: {
     apply: 'Haktug',
@@ -1422,10 +1465,11 @@ export const ik = defineLocale({
     update: 'Uqsiuniaq',
     tryHint: term => `Prueba “${term}”`,
     on: 'Iñu',
-    off: 'Kajña',
+    off: 'Kajña'
   },
   remoteDisplayBanner: {
-    message: reason => `Renderizado por software activo — pantalla remota detectada (${reason}). La aceleración por GPU está desactivada para evitar parpadeos.`,
+    message: reason =>
+      `Renderizado por software activo — pantalla remota detectada (${reason}). La aceleración por GPU está desactivada para evitar parpadeos.`
   },
   billingBlock: {
     titleOpenamer: 'OpenAmer qanruutit turaqquq',
@@ -1433,7 +1477,7 @@ export const ik = defineLocale({
     fallbackMessage: 'Qanisaqutin qanruutit turaqquq. Qanruutit kiaqutin.',
     openBilling: 'Qanruut kiaquti',
     addCredits: 'Qanruutit kiaqutin',
-    dismiss: 'Mianiq',
+    dismiss: 'Mianiq'
   },
   titlebar: {
     hideSidebar: 'Nani kellu',
@@ -1453,7 +1497,7 @@ export const ik = defineLocale({
     layoutEditorTitle: 'Tikurpat tuqurpat — ⌘-click tikurpat tuquruti',
     minimize: 'Iñuqluku',
     maximize: 'Yuarrluku',
-    closeWindow: 'Wattiqa',
+    closeWindow: 'Wattiqa'
   },
   language: {
     label: 'Uqartuq',
@@ -1462,7 +1506,7 @@ export const ik = defineLocale({
     saveError: 'Uqartua auliuraq',
     switchTo: 'Uqartua taaqqiḷḷugu',
     searchPlaceholder: 'Uqartut tigumiaq...',
-    noResults: 'Uqartuq nanuqlutaq',
+    noResults: 'Uqartuq nanuqlutaq'
   },
   starmap: {
     title: 'Savut aġġuvak',
@@ -1479,7 +1523,8 @@ export const ik = defineLocale({
     emptyTitle: 'Iḷakiniun aniqañaqtuq',
     emptyDesc: 'OpenAmer tigumiaqatni ilaklugit savuġlugit, aniqañaituŋ ilakniññaqtuq.',
     share: 'Aġġuvak ikayuquq',
-    shareHint: 'Ilanġun kaṅaqtuq ikayuquq aġġuvak, ilanġun ulakpaktuquq. Alaguq layout, savut ilanu skill uqausiitniñaq.',
+    shareHint:
+      'Ilanġun kaṅaqtuq ikayuquq aġġuvak, ilanġun ulakpaktuquq. Alaguq layout, savut ilanu skill uqausiitniñaq.',
     shareTitle: 'Aġġuvak kaṅaqtuq / aŋayuquq',
     sharePlaceholder: 'Aġġuvak ilanġun kaṅiññaqtuq...',
     copy: 'Kuuviaqpak niraq',
@@ -1489,7 +1534,7 @@ export const ik = defineLocale({
     importEmpty: 'Kuuviaqpak suluunniq ilisimañiuvit.',
     importSuccess: nodes => `Nunaŋŋuaq aŋmaqtauruq ${nodes} ${nodes === 1 ? 'node' : 'nodes'}-nik.`,
     importedBadge: 'kisimani kuuviaqpak',
-    resetToMine: 'Niratkaugatku kuuviapamut',
+    resetToMine: 'Niratkaugatku kuuviapamut'
   },
   agents: {
     close: 'Ilisimat ulluikartut',
@@ -1519,7 +1564,7 @@ export const ik = defineLocale({
     ageDays: days => `${days} uvlut sivuani`,
     durationSeconds: seconds => `${seconds} sikuntit`,
     durationMinutes: (minutes, seconds) => `${minutes} minutsit ${seconds} sikuntit`,
-    tokens: value => `${value} taiguġautit`,
+    tokens: value => `${value} taiguġautit`
   },
   commandCenter: {
     close: 'Ilisimañnayuq kanqata',
@@ -1549,7 +1594,7 @@ export const ik = defineLocale({
       generatedTag: 'Saqqiḷḷaq',
       adoptFailed: 'Taamna quŋaq pigiliġniaġumiñaitchuq.',
       toggleFailed: 'Quŋaq ikitchiḷugulu qamillugulu allanġuġumiñaitchuq.',
-      noneAvailable: 'Quŋat piqañŋitchut — ataanni ataamik iḷisaksramik niruġiñ.',
+      noneAvailable: 'Quŋat piqañŋitchut — ataanni ataamik iḷisaksramik niruġiñ.'
     },
     generatePet: {
       title: 'Quŋamik saqqitchi',
@@ -1573,12 +1618,13 @@ export const ik = defineLocale({
       slowProviderHint: 'Minutinik qavsinik sivisuuŋuŋnaġaqtuq',
       remix: 'Nutaanuġuqtiruk',
       remixConfirmTitle: 'Una isiqnaġnia nutaanuġuqtiruk?',
-      remixConfirmBody: 'Una aullaqniġmun aturlugu nutaanik uuktuutinik piḷiuġniaqtuq. Minutinik qavsinik sivisuuŋuŋnaġaqtuq.',
+      remixConfirmBody:
+        'Una aullaqniġmun aturlugu nutaanik uuktuutinik piḷiuġniaqtuq. Minutinik qavsinik sivisuuŋuŋnaġaqtuq.',
       genericError: 'Piḷiuġniq iluatsinngitchuq — uuktutqiguk uvvaluunniin iḷaannik piksaġanik aivvuq.',
       referenceImageTooLarge: 'Tautuktitaksraq piksraq aŋivallaktuq. 16 MB-mi mikitluktuamik atuġuŋ.',
       referenceImageInvalid: 'Taamna tautuktitaksraq piksraq agliqiŋitkaa. PNG, JPG, WebP, uvvaluunniin GIF uuktuġuŋ.',
       adopt: 'Atuġuŋ',
-      startOver: 'Aullaqtitqiguk',
+      startOver: 'Aullaqtitqiguk'
     },
     installTheme: {
       title: 'Isiqnaġniq iḷḷiuŋ…',
@@ -1590,7 +1636,7 @@ export const ik = defineLocale({
       install: 'Iḷḷiuġu',
       installing: 'Iḷḷiuriniq...',
       installed: 'Iḷḷiuruaq',
-      installs: count => `${count} iḷḷiuġniġich`,
+      installs: count => `${count} iḷḷiuġniġich`
     },
     settingsFields: 'Atuqtaurat iñiqsaġviŋich',
     mcpServers: 'MCP kivgaqtuutit',
@@ -1599,49 +1645,49 @@ export const ik = defineLocale({
       maintenance: 'Qaunagniq',
       sessions: 'Katimaġniġich',
       system: 'Aaqqissuussaq',
-      usage: 'Atuġniq',
+      usage: 'Atuġniq'
     },
     sectionDescriptions: {
       maintenance: 'Isivġuusiat, paammautit, aŋalatchi, suli itqaumaniġmun naasautit',
       sessions: 'Pakiġḷugich aŋalaullugich katimanich',
       system: 'Qanuinniq, aglaich, suli aaqqissuussap savaaksraŋi',
-      usage: 'Kisitchuutit, akit, suli ayuiññiġich atuġniŋat piviksrami',
+      usage: 'Kisitchuutit, akit, suli ayuiññiġich atuġniŋat piviksrami'
     },
     nav: {
       newChat: {
         title: 'Katimaniq nutaaq',
-        detail: 'Aullaqtillagu katimaniq nutaaq',
+        detail: 'Aullaqtillagu katimaniq nutaaq'
       },
       settings: {
         title: 'Aaqqiksuutit',
-        detail: 'Aaqqiksuġu OpenAmer qaritauyami',
+        detail: 'Aaqqiksuġu OpenAmer qaritauyami'
       },
       skills: {
         title: 'Pisinnautit',
-        detail: 'Ayuiññiġich, sakkuich, suli MCP ikayuqtit',
+        detail: 'Ayuiññiġich, sakkuich, suli MCP ikayuqtit'
       },
       messaging: {
         title: 'Tuhaqatigiigñiq',
-        detail: 'Telegram, Slack, Discord suli allat piḷḷugiñ',
+        detail: 'Telegram, Slack, Discord suli allat piḷḷugiñ'
       },
       artifacts: {
         title: 'Savaaqat',
-        detail: 'Savaaġiruat qiniġlugit',
-      },
+        detail: 'Savaaġiruat qiniġlugit'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'Katimat saqqaat',
-        detail: 'Katimat qiniġlugit, nipitillugit suli aulallugit',
+        detail: 'Katimat qiniġlugit, nipitillugit suli aulallugit'
       },
       system: {
         title: 'Aulattirautip saqqaa',
-        detail: 'Iseriam qanuiliḷha, aglaat, aullaqtitqigñiq/nutaaġuqtitniq',
+        detail: 'Iseriam qanuiliḷha, aglaat, aullaqtitqigñiq/nutaaġuqtitniq'
       },
       usage: {
         title: 'Atuġniġum saqqaa',
-        detail: 'Kisitchuutit, aki suli ayuġitḷaġniġum atuġnia',
-      },
+        detail: 'Kisitchuutit, aki suli ayuġitḷaġniġum atuġnia'
+      }
     },
     providerNavigate: 'Ingiġra',
     providerSessions: 'Katimat',
@@ -1696,7 +1742,8 @@ export const ik = defineLocale({
       backup: 'Piqataaġmik savaġin',
       backupDesc: 'Aaqqiksuutit, itqaumassuutit, ayuiñiġich, atuġniġichlu mikigliḷugich',
       debugShare: 'Ihuaqhaġniġmik aviktuq',
-      debugShareDesc: 'Nassiḷḷugu uqautchiġun ilaani piiġausimaruamik aglausimaniglu, aviktuaksranik paġlagviñik pisillutin (piiaġniaqtut 6 ikaarnit)',
+      debugShareDesc:
+        'Nassiḷḷugu uqautchiġun ilaani piiġausimaruamik aglausimaniglu, aviktuaksranik paġlagviñik pisillutin (piiaġniaqtut 6 ikaarnit)',
       debugShareRunning: 'Ihuaqhaġniġmun uqautchiġun nassiġaa...',
       debugShareLinks: 'Aviktuaksrat paġlagvit',
       debugShareFailed: 'Ihuaqhaġniġmik aviktuq iluatsinngitchuq',
@@ -1729,8 +1776,8 @@ export const ik = defineLocale({
       actionStarted: name => `${name} aullaqtuq — aglaŋich malikkaġait...`,
       actionFailed: name => `${name} aullaġniŋa iluatsinngitchuq`,
       running: 'Aullaġaqtuq...',
-      viewLog: 'Suliat aglaŋich',
-    },
+      viewLog: 'Suliat aglaŋich'
+    }
   },
   messaging: {
     search: 'Tuhaqtitchiniq pakaklugu...',
@@ -1745,7 +1792,7 @@ export const ik = defineLocale({
       not_configured: 'Aaqqiksuġaksraq',
       pending_restart: 'Aullaqtitqigñiq piqaqtuksraq',
       retrying: 'Uuktuaqtuq suli',
-      startup_failed: 'Aullaqtitchiñiq iluatsinngitchuq',
+      startup_failed: 'Aullaqtitchiñiq iluatsinngitchuq'
     },
     unknown: 'Nalunaqtuq',
     hintPendingRestart: 'Aullaqtitqigguŋ paaŋa killisimautinit una asiḷḷuġniq atuliqtinniarlugu.',
@@ -1758,7 +1805,8 @@ export const ik = defineLocale({
     required: 'Piqaqtuksraq',
     recommended: 'Atuqqunaqtuq',
     advanced: count => `Sivumuktaq (${count})`,
-    noTokenNeeded: 'Una atuġvik nalunaitkutaqaqtuksraunngitchuq uvani. Atuqtuq ilitsersuut qulaani, aasiiḷḷi atuqtillagu ataani.',
+    noTokenNeeded:
+      'Una atuġvik nalunaitkutaqaqtuksraunngitchuq uvani. Atuqtuq ilitsersuut qulaani, aasiiḷḷi atuqtillagu ataani.',
     enabled: 'Atuqtitaq',
     disabled: 'Atuqtitaunngittuq',
     unsavedChanges: 'Tutquġniġitchuat allaŋŋuqtat',
@@ -1784,127 +1832,126 @@ export const ik = defineLocale({
       TELEGRAM_BOT_TOKEN: {
         label: 'Qarasaasiami kivgam isiġutaa',
         help: '@BotFather aturlugu qarasaasiami kivgamik piliuġiñ, aasii isiġun tunikkaŋa maŋŋa ilillugu.',
-        placeholder: 'Telegram-mi kivgam isiġutaa maŋŋa iliḷḷugu',
+        placeholder: 'Telegram-mi kivgam isiġutaa maŋŋa iliḷḷugu'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'Telegram-mi atuqtit aŋiqtauŋaruat ilisaġnautaat',
-        help: 'Atuqunaqtuq. @userinfobot-miñ naasautinik ilisaġnautit, «,» atorlugu avissaartillugit. Taamna piñŋitpat, kia payaqtuġumaguni kivgaich titiraġviigisinnaġaa.',
+        help: 'Atuqunaqtuq. @userinfobot-miñ naasautinik ilisaġnautit, «,» atorlugu avissaartillugit. Taamna piñŋitpat, kia payaqtuġumaguni kivgaich titiraġviigisinnaġaa.'
       },
       TELEGRAM_PROXY: {
         label: 'Akunniliuttam URL-ŋa',
-        help: 'Atuġnaqtuq Telegram atuġnaisaruani qarasaasiat ataqatigiigviiññi kisiḷḷaani.',
+        help: 'Atuġnaqtuq Telegram atuġnaisaruani qarasaasiat ataqatigiigviiññi kisiḷḷaani.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Qarasaasiami kivgam isiġutaa',
-        help: 'Discord-mi savaqtit isiqtaviani qarasaasiami atuġaksramik piliuġiñ, kivgamik ilasiḷḷutin, aasii isiġutaa maŋŋa ilillugu.',
+        help: 'Discord-mi savaqtit isiqtaviani qarasaasiami atuġaksramik piliuġiñ, kivgamik ilasiḷḷutin, aasii isiġutaa maŋŋa ilillugu.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'Discord-mi atuqtit aŋiqtauŋaruat ilisaġnautaat',
-        help: 'Atuqqunaqtuq. Discord atuqtit ID-ŋat, comma-nik avissaŋaruat.',
+        help: 'Atuqqunaqtuq. Discord atuqtit ID-ŋat, comma-nik avissaŋaruat.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Kiuttautit qanusiutilaat',
-        help: 'sivulliq, tamaita, suliunniġumi.',
+        help: 'sivulliq, tamaita, suliunniġumi.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Discord atuqtit tamaita akuġikkit',
-        help: 'Savaaksranik sivunmuktautiniñmun kisiimi. Ilumuuġumi, kinaapayaaq bot-mun tuyuqłuni tuyuġutinik akuġiyauŋaruat atiŋich aglaat iḷaunġitchuġlu.',
+        help: 'Savaaksranik sivunmuktautiniñmun kisiimi. Ilumuuġumi, kinaapayaaq bot-mun tuyuqłuni tuyuġutinik akuġiyauŋaruat atiŋich aglaat iḷaunġitchuġlu.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'Aŋiḷġaġmi tuyuġviup ID-ŋa',
-        help: 'Tuyuġvik bot tuyuġviqaqtaa sivulliġñi tuyuġutinik (cron-miñ aniruat, itqaqsaaġutit).',
+        help: 'Tuyuġvik bot tuyuġviqaqtaa sivulliġñi tuyuġutinik (cron-miñ aniruat, itqaqsaaġutit).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Aŋiḷġaġmi tuyuġviup atiŋa',
-        help: 'Aŋiḷġaġmi tuyuġviup atiŋa takupkaqtauyuk aglaŋani suli qanusiliŋani.',
+        help: 'Aŋiḷġaġmi tuyuġviup atiŋa takupkaqtauyuk aglaŋani suli qanusiliŋani.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'iMessage atuqtit tamaita akuġikkit',
-        help: 'Ilumuuġumi, BlueBubbles-mi akuġiyauŋaruat atiŋich aglaat qaaŋiġḷugu.',
+        help: 'Ilumuuġumi, BlueBubbles-mi akuġiyauŋaruat atiŋich aglaat qaaŋiġḷugu.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Mattermost atuqtit tamaita akuġikkit',
+        label: 'Mattermost atuqtit tamaita akuġikkit'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Aŋiġñi tuyuġvik',
+        label: 'Aŋiġñi tuyuġvik'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Akuqtuġlugit tamaita QQ-mik atuisut',
+        label: 'Akuqtuġlugit tamaita QQ-mik atuisut'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'QQ aŋiġñi tuyuġvia',
-        help: 'Sivulliulluni atuġaksraq tuyuġvik katimaruatchluunniit cron tuyuġutaanut.',
+        help: 'Sivulliulluni atuġaksraq tuyuġvik katimaruatchluunniit cron tuyuġutaanut.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'QQ aŋiġñi tuyuġviata atiŋa',
+        label: 'QQ aŋiġñi tuyuġviata atiŋa'
       },
       SLACK_BOT_TOKEN: {
         label: 'Slack savautim nalunaaqutaa',
         help: 'Atuġuŋ savautim nalunaaqutaa OAuth-mit suli akuqtuġniġñiñ, Slack savautiksran ikkuaqtuqqaaqługu.',
-        placeholder: 'Nipitin Slack savautim nalunaaqutaa',
+        placeholder: 'Nipitin Slack savautim nalunaaqutaa'
       },
       SLACK_APP_TOKEN: {
         label: 'Slack savautiksram nalunaaqutaa',
         help: 'Atuġuŋ savautiksram nalunaaqutaa Socket atuliqsaġniġanut piqaqtuksraq.',
-        placeholder: 'Nipitin Slack savautiksram nalunaaqutaa',
+        placeholder: 'Nipitin Slack savautiksram nalunaaqutaa'
       },
       SLACK_ALLOWED_USERS: {
         label: 'Akuqtat Slack-mik atuisut nalunaitkutait',
-        help: 'Piqasiñiqsuq. Slack atuqti ID-ŋit commakun avgunġitchut.',
+        help: 'Piqasiñiqsuq. Slack atuqti ID-ŋit commakun avgunġitchut.'
       },
       MATTERMOST_URL: {
         label: 'Serverim URL-a',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Bot tokeni',
+        label: 'Bot tokeni'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'Atkiqsuat atuqti ID-ŋit',
-        help: 'Piqasiñiqsuq. Mattermost atuqti ID-ŋit commakun avgunġitchut.',
+        help: 'Piqasiñiqsuq. Mattermost atuqti ID-ŋit commakun avgunġitchut.'
       },
       MATRIX_HOMESERVER: {
         label: 'Homeserverim URL-a',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Atuġnaġniq token',
+        label: 'Atuġnaġniq token'
       },
       MATRIX_USER_ID: {
         label: 'Bot atuqti ID-a',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'Atkiqsuat Matrix atuqti ID-ŋit',
-        help: 'Atuqqunaqtuq. Atuqtiit ID-ŋi @user:server iḷusiqaqtillugit, kammaliġlugit avissaaktillugit.',
+        help: 'Atuqqunaqtuq. Atuqtiit ID-ŋi @user:server iḷusiqaqtillugit, kammaliġlugit avissaaktillugit.'
       },
       SIGNAL_HTTP_URL: {
         label: 'Signal ikaġviŋata URL-ŋa',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'Ingerlasruġaqtuam signal-cli REST ikaġviŋata URL-ŋa.',
+        help: 'Ingerlasruġaqtuam signal-cli REST ikaġviŋata URL-ŋa.'
       },
       SIGNAL_ACCOUNT: {
         label: 'Sivayautim naasautaa',
-        help: 'Naasautaa nalunaarsimaruq signal-cli ikaġviŋni.',
+        help: 'Naasautaa nalunaarsimaruq signal-cli ikaġviŋni.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Signal atuqtiŋit aŋiqtauhimaruat',
-        help: 'Atuqqunaqtuq. Signal ilisarit kammaliġlugit avissaaktillugit.',
+        help: 'Atuqqunaqtuq. Signal ilisarit kammaliġlugit avissaaktillugit.'
       },
       WHATSAPP_ENABLED: {
         label: 'WhatsApp ikaġvia atuqtillagu',
-        help: 'Ataani ikitchautim iliḷḷagaa. Allanŋuqtinnagu piqaqtariaqaqtuq nalunngikkukku.',
+        help: 'Ataani ikitchautim iliḷḷagaa. Allanŋuqtinnagu piqaqtariaqaqtuq nalunngikkukku.'
       },
       WHATSAPP_MODE: {
-        label: 'Ikaġviŋ atuġusiŋa',
+        label: 'Ikaġviŋ atuġusiŋa'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'WhatsApp atuqtiŋit aŋiqtauhimaruat',
-        help: 'Atuqqunaqtuq. Sivayautit kisitchisaŋich WhatsApp ID-ŋichlu kaviqqiḷḷugich avissaartillugit.',
-      },
+        help: 'Atuqqunaqtuq. Sivayautit kisitchisaŋich WhatsApp ID-ŋichlu kaviqqiḷḷugich avissaartillugit.'
+      }
     },
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   webhooks: {
     search: 'Ikiaqqivikkut tuyuġniġich pakakkich...',
@@ -1914,7 +1961,8 @@ export const ik = defineLocale({
     hint: 'Atiliuġniġich allanniat iñiqtaurautiginiat tigusiruaq aullaġniŋagun. Atiliuġniġich atuutinġitchuat tikitchuat pisuniġich itiqtitŋitchait.',
     empty: 'Ikiaqqivikkut tuyuġniġnun atiliuġniġich suli piitchut.',
     disabledTitle: 'Ikiaqqivikkut tuyuġniġich tigusiruat atuutinġitchuq',
-    disabledBody: 'Ikiaqqivikkut tuyuġniġich iŋmiŋnik itiqviqaqtut. Mauna atuutiliqtikkich tikitchuat HTTP pisuniġich tigusukkupkich; uqaqatigiigviich atuuġniaqtut atiliuġniq Telegram, Discord, Slack, allanulluunniit tuyuqqan kisiŋŋa.',
+    disabledBody:
+      'Ikiaqqivikkut tuyuġniġich iŋmiŋnik itiqviqaqtut. Mauna atuutiliqtikkich tikitchuat HTTP pisuniġich tigusukkupkich; uqaqatigiigviich atuuġniaqtut atiliuġniq Telegram, Discord, Slack, allanulluunniit tuyuqqan kisiŋŋa.',
     enable: 'Ikiaqqivikkut tuyuġniġich atuutiliqtikkich',
     enabling: 'Atuutiliqtitkaa...',
     enabled: (name: string) => `Atuutiliqtuq: "${name}"`,
@@ -1931,7 +1979,8 @@ export const ik = defineLocale({
     toggleFailed: (name: string) => `"${name}" nutaanŋuqtitniaġniq iluatsinngitchuq`,
     newSubscription: 'Nutaaq atiliuġniq',
     restarting: 'Iserġvik aullaqtitqiḷiqsuq...',
-    restartNeeded: 'Ikiaqtuġviup atassutai atuġnaqsiḷḷutik, aglaan iserġvik aullaqtitqitchaġniaqtuq tigusiruaq atassutiliġuŋnaqsitinnagu.',
+    restartNeeded:
+      'Ikiaqtuġviup atassutai atuġnaqsiḷḷutik, aglaan iserġvik aullaqtitqitchaġniaqtuq tigusiruaq atassutiliġuŋnaqsitinnagu.',
     restartGateway: 'Aullaqtitqiḷḷugu iserġvik',
     restartingGateway: 'Aullaqtitqiḷiqsuq...',
     restartFailed: (detail: string) => `Iserġviup aullaqtitqinniŋa iluitchuq${detail}`,
@@ -1967,8 +2016,8 @@ export const ik = defineLocale({
       discord: 'Discord',
       slack: 'Slack',
       email: 'Atqaq',
-      github_comment: 'GitHub atqaq',
-    },
+      github_comment: 'GitHub atqaq'
+    }
   },
   profiles: {
     close: 'Profiles-mik qattigivut',
@@ -2046,7 +2095,7 @@ Blank aullaq ${mode} default-mun.`,
     failedLoadSoul: 'SOUL.md load-llu wichqerrluku',
     failedSaveSoul: 'SOUL.md save-llu wichqerrluku',
     failedCreate: 'Profili qallunait-llu wichqerrluku',
-    failedRename: 'Profili atqa allrakunrit-llu wichqerrluku',
+    failedRename: 'Profili atqa allrakunrit-llu wichqerrluku'
   },
   cron: {
     close: 'Cron matanrrua',
@@ -2061,14 +2110,14 @@ Blank aullaq ${mode} default-mun.`,
       paused: 'pausit',
       disabled: 'allrakunritngu',
       error: 'wichqerrluku',
-      completed: 'tammat',
+      completed: 'tammat'
     },
     deliveryLabels: {
       local: 'Uani desktop',
       telegram: 'Telegram',
       discord: 'Discord',
       slack: 'Slack',
-      email: 'E-mail',
+      email: 'E-mail'
     },
     scheduleLabels: {
       daily: 'Pallaa',
@@ -2077,7 +2126,7 @@ Blank aullaq ${mode} default-mun.`,
       monthly: 'Qaallaa',
       hourly: 'Aallaa',
       'every-15-minutes': '15 tupiqtut',
-      custom: 'Ilaliuraq',
+      custom: 'Ilaliuraq'
     },
     scheduleHints: {
       daily: 'Pallaa 9:00 AM-ki',
@@ -2086,7 +2135,7 @@ Blank aullaq ${mode} default-mun.`,
       monthly: 'Qaallaa-llu sallirmeng pallaa 9:00 AM-ki',
       hourly: 'Aallaa-llu aallaa qaallruani',
       'every-15-minutes': '15 tupiqtut',
-      custom: 'Cron syntax-llu allrakunrilngu ayuqta',
+      custom: 'Cron syntax-llu allrakunrilngu ayuqta'
     },
     days: {
       '0': 'Sapaat',
@@ -2096,7 +2145,7 @@ Blank aullaq ${mode} default-mun.`,
       '4': 'Aallruaqaat',
       '5': 'Aallruaquq',
       '6': 'Aallruaquluku',
-      '7': 'Sapaat',
+      '7': 'Sapaat'
     },
     dayFallback: value => `uvluk ${value}`,
     everyDayAt: time => `Every day ${time}-mi`,
@@ -2106,7 +2155,8 @@ Blank aullaq ${mode} default-mun.`,
     topOfHour: 'Upiarniq qatitut',
     everyHourAt: minute => `Upiarniq :${minute} qatitut`,
     newCron: 'Upirnaq cron',
-    emptyDescNew: 'Cron expression-mik prompt-imik qatitut. OpenAmer qatitut run-iġuq, results-ik qatitut destination-imik pick-iġuq.',
+    emptyDescNew:
+      'Cron expression-mik prompt-imik qatitut. OpenAmer qatitut run-iġuq, results-ik qatitut destination-imik pick-iġuq.',
     emptyDescSearch: 'Broader search query-mik try-liġuq.',
     emptyTitleNew: 'Suli savaŋat pilaaktuat ittuŋitchut.',
     emptyTitleSearch: 'Atuŋitchut.',
@@ -2142,14 +2192,14 @@ Blank aullaq ${mode} default-mun.`,
     failedSave: 'Cron savaaq ilitchuġiaq nakuuŋitchuq',
     editTitle: 'Cron savaaq alliġai',
     createTitle: 'Cron savaaq nutaaq',
-    editDesc: 'Nallruyaga pilguaqtut, kigruun, wall\'uku yugtun. Nallruyaget mangaluku panyun.',
+    editDesc: "Nallruyaga pilguaqtut, kigruun, wall'uku yugtun. Nallruyaget mangaluku panyun.",
     createDesc: 'Pilguaqa kigruun panyun autqaten. Cron syntax-aq wall\'ukuun, wall\'ikun "15 minutaq ellrian".',
     nameLabel: 'Atqa',
     namePlaceholder: 'Uunriluku qaaqtun',
     promptLabel: 'Kigruun',
     promptPlaceholder: 'Naaqerrua nallunrilnguut Slack-ut thread-ut, email-ut nallruyaga top 5-ut...',
     frequencyLabel: 'Panyaraq',
-    deliverLabel: 'Wall\'uku yugtun',
+    deliverLabel: "Wall'uku yugtun",
     deliverNeedsHomeChannel: 'Home channel-aq qaqqiutkellruuten.',
     modelLabel: 'Sukamun',
     modelDefault: 'Ilalii (global sukamun)',
@@ -2158,14 +2208,14 @@ Blank aullaq ${mode} default-mun.`,
     customHint: 'Cron expression, wall\'upi "taqullraa" wall\'upi "sapaatellriit 9ni"-mi.',
     optional: 'Naaqerrua',
     promptRequired: 'Prompt-llu pitallrua.',
-    promptScheduleRequired: 'Prompt wall\'upi Schedule-llu pitallruat.',
+    promptScheduleRequired: "Prompt wall'upi Schedule-llu pitallruat.",
     scheduleRequired: 'Schedule-llu pitallrua.',
     scriptOnlyEditHint: 'Script-llu-llu pikquta (AI prompt-llu-llu). Job id:',
     saveChanges: 'Allamkellrua',
     createAction: 'Cron piqquta',
     tabs: {
       jobs: 'Pikqutai',
-      blueprints: 'Sapaallriit',
+      blueprints: 'Sapaallriit'
     },
     blueprints: {
       tab: 'Sapaallriit',
@@ -2179,8 +2229,8 @@ Blank aullaq ${mode} default-mun.`,
       loading: 'Bluprintit tusaaġniq...',
       failedLoad: 'Bluprintit tusaaġsimaitchut',
       emptyTitle: 'Bluprintit atuġnaitchut',
-      emptyDesc: 'Avtomatikkaq bluprintit atuġnaitchut una backend-mi.',
-    },
+      emptyDesc: 'Avtomatikkaq bluprintit atuġnaitchut una backend-mi.'
+    }
   },
   artifacts: {
     search: 'Savaġaat nayumniaġit...',
@@ -2214,14 +2264,14 @@ Blank aullaq ${mode} default-mun.`,
     kindLink: 'Ilaliutaan',
     chat: 'Qaniqatigiik',
     copyUrl: 'URL paqit',
-    copyPath: 'Aqqut paqit',
+    copyPath: 'Aqqut paqit'
   },
   sidebar: {
     nav: {
       'new-session': 'Nutaaq katimmaun',
       skills: 'Piqaqtuat',
       messaging: 'Qaniqatigiit',
-      artifacts: 'Savaqtuat',
+      artifacts: 'Savaqtuat'
     },
     searchAria: 'Qinir katimmautit',
     searchPlaceholder: 'Qaqqiit sessiiŋ…',
@@ -2253,7 +2303,7 @@ Blank aullaq ${mode} default-mun.`,
       namePlaceholder: 'Aŋalatchiaq, Skunkworks',
       foldersLabel: 'Iḷaqat',
       ideaLabel: 'Isuma',
-      ideaPlaceholder: "Suuq una suli? (IDEA.md-mun savaksraq)",
+      ideaPlaceholder: 'Suuq una suli? (IDEA.md-mun savaksraq)',
       ideaGenerate: 'Isuma piġġi',
       ideaGenerating: 'Piġġisaaq…',
       ideaShuffle: 'Timplaatit qalipkai',
@@ -2273,7 +2323,8 @@ Blank aullaq ${mode} default-mun.`,
       copyPath: 'Path copy-tuq',
       removeFromSidebar: 'Sidebar qaqqutit',
       createFailed: 'Project pilittuq qanullaqtuq',
-      staleBackend: 'OpenAmer backend update-tuq project pilittuq — backend-i qanullaqtuq desktop app-mi (Settings → Updates → Backend).',
+      staleBackend:
+        'OpenAmer backend update-tuq project pilittuq — backend-i qanullaqtuq desktop app-mi (Settings → Updates → Backend).',
       deleteConfirm: 'OpenAmer-mi project aaqqiaqtuq. Files, git repos, and worktrees qanullaqtuq.',
       startWork: 'Nutaaq worktree',
       newWorktreeTitle: 'Nutaaq worktree',
@@ -2295,13 +2346,15 @@ Blank aullaq ${mode} default-mun.`,
       noBranches: 'Branch qanullaqtuq',
       removeWorktree: 'Worktree aaqqiaqtuq',
       removeWorktreeFailed: 'Worktree aaqqiaqtuq qanullaqtuq (uncommitted changes?)',
-      removeWorktreeConfirm: 'Git-mi aaqqiaqtuq (worktree directory aaqqiaqtuq; branch qanullaqtuq), sidebar qaqqutit worktree disk-mi qanullaqtuq.',
-      removeWorktreeDirty: 'Worktree uncommitted changes. Force-remove-tuq (changes aaqqiaqtuq), sidebar qaqqutit disk-mi qanullaqtuq.',
+      removeWorktreeConfirm:
+        'Git-mi aaqqiaqtuq (worktree directory aaqqiaqtuq; branch qanullaqtuq), sidebar qaqqutit worktree disk-mi qanullaqtuq.',
+      removeWorktreeDirty:
+        'Worktree uncommitted changes. Force-remove-tuq (changes aaqqiaqtuq), sidebar qaqqutit disk-mi qanullaqtuq.',
       forceRemove: 'Piniq nutqut',
       enter: label => `Qiniq ${label}`,
       reorder: label => `Atuq ${label}`,
       toggle: label => `Atuq ${label} kaivgiit`,
-      back: 'Tamat sulit',
+      back: 'Tamat sulit'
     },
     newSessionIn: label => `New session ${label}-mi`,
     showMoreIn: (count, label) => `Show ${count} more ${label}-mi`,
@@ -2339,15 +2392,15 @@ Blank aullaq ${mode} default-mun.`,
       ageNow: 'Aimaa',
       ageDay: 'p',
       ageHour: 'taaq',
-      ageMin: 'minuut',
+      ageMin: 'minuut'
     },
     dateDivider: {
       today: 'Aimaa wichaa',
       yesterday: 'Iŋnaq',
       thisWeek: 'Aimaa sapaa',
       lastWeek: 'Sapaa wichaa',
-      thisMonth: 'Aimaa napaaqta',
-    },
+      thisMonth: 'Aimaa napaaqta'
+    }
   },
   composer: {
     message: 'Kallun',
@@ -2358,20 +2411,20 @@ Blank aullaq ${mode} default-mun.`,
     newSessionPlaceholders: [
       'Suna sanasugut?',
       'OpenAmer-mun suliaq tuniġlugu',
-      "Suna isumagiviuk?",
+      'Suna isumagiviuk?',
       'Pisuktiġñiq naunaġlugu',
       'Suna sulliġsugut?',
       'Apiqsruun sunaulliaq',
-      'Aŋuŋnaq atuġlugu aullaġlugu',
+      'Aŋuŋnaq atuġlugu aullaġlugu'
     ],
     followUpPlaceholders: [
       'Kingulliñ apiqsruut tuniġlugu',
       'Iḷisautiḷaġniq allat iḷaġlugu',
       'Apiqquq naġġaġlugu',
-      "Sunuva?",
+      'Sunuva?',
       'Aŋayuġlugu',
       'Sivunġaġlugu',
-      'Naġġaġlugu vai aŋayuġlugu',
+      'Naġġaġlugu vai aŋayuġlugu'
     ],
     startVoice: 'Niġiq qaniq aullaġlugu',
     queueMessage: 'Tuġġaaq tummaġlugu',
@@ -2407,7 +2460,7 @@ Blank aullaq ${mode} default-mun.`,
       '/resume': 'uqiutaqtuq qaujimajut',
       '/details': 'qaujimajut qaujiqtuq',
       '/copy': 'copy qaujimajut',
-      '/quit': 'aullaq OpenAmer',
+      '/quit': 'aullaq OpenAmer'
     },
     hotkeyDescs: {
       'composer.mention': 'files, folders, urls, git',
@@ -2417,7 +2470,7 @@ Blank aullaq ${mode} default-mun.`,
       'composer.sendQueued': 'nailguq kinguliq',
       'keybinds.openPanel': 'keyboard shortcuts',
       'composer.cancel': 'pakkuq popover · nakuuruq run',
-      'composer.history': 'aullaq popover / unipchaaq',
+      'composer.history': 'aullaq popover / unipchaaq'
     },
     attachUrlTitle: 'URL qatitut',
     attachUrlDesc: 'OpenAmer page qaujimajut qatitut.',
@@ -2468,19 +2521,19 @@ Blank aullaq ${mode} default-mun.`,
       codeReview: {
         label: 'Kode qaaliqaaq',
         description: 'Kayurruq payaqta qaaliqaaqamun regressions-llu, edge cases dropped-llu, tests missing-llu.',
-        text: 'Ilaaqtu kuna qaaliqaaqamun bugs-llu, regressions-llu, tests missing-llu.',
+        text: 'Ilaaqtu kuna qaaliqaaqamun bugs-llu, regressions-llu, tests missing-llu.'
       },
       implementationPlan: {
         label: 'Payaq sura',
         description: 'Nalunaiqsruq suraġaich piqługu code-mun diff-at qanuqłuni.',
-        text: 'Nalunaiqsruq qanuq code suraġaich piqługu.',
+        text: 'Nalunaiqsruq qanuq code suraġaich piqługu.'
       },
       explainThis: {
         label: 'Qanuqłuni una',
         description: 'Pisruk code-mun qanuq sivuniqsuq suli ilaak key files-mun.',
-        text: 'Qanuqłuni una qanuq sivuniqsuq suli naggaq key files-mun.',
-      },
-    },
+        text: 'Qanuqłuni una qanuq sivuniqsuq suli naggaq key files-mun.'
+      }
+    }
   },
   statusStack: {
     agents: 'Suraġaat',
@@ -2528,13 +2581,14 @@ Blank aullaq ${mode} default-mun.`,
       openPr: 'PR amiq',
       ghMissing: 'GitHub CLI (gh) instal, PR amiqsran naitaġaq',
       agentShip: 'OpenAmer-mi PR-mik qulittaqniq',
-      agentShipPrompt: 'Kiniqtaqtuq qaujisarniq, commit-mik qulittaqniq, branch-mik push-niq, pull request-mik qulittaqniq.',
+      agentShipPrompt:
+        'Kiniqtaqtuq qaujisarniq, commit-mik qulittaqniq, branch-mik push-niq, pull request-mik qulittaqniq.',
       newBranch: 'Branch-llu nutaaq',
       branchOffFrom: base => `${base}-mik new branch`,
       switchTo: branch => `${branch}-mit nutaaqquta`,
       switchFailed: branch => `Switch-niq ${branch}-mik ittuq`,
-      worktrees: 'Worktree-llu',
-    },
+      worktrees: 'Worktree-llu'
+    }
   },
   updates: {
     stages: {
@@ -2549,7 +2603,7 @@ Blank aullaq ${mode} default-mun.`,
       done: 'Update paliqtuq',
       manual: 'Terminal-mik update-niq',
       guiSkew: 'Desktop app-mik update-niq',
-      error: 'Update naliqtuq',
+      error: 'Update naliqtuq'
     },
     checking: 'Update-mik qaujisarniq…',
     checkFailedTitle: 'Update-mik qaujisarniq ittuq',
@@ -2572,11 +2626,13 @@ Blank aullaq ${mode} default-mun.`,
     manualBody: 'OpenAmer command line-mik install-niq, update-niq terminal-mik. Paste-niq:',
     manualPickedUp: 'OpenAmer new version-mik qulittaqniq launch-niq.',
     guiSkewTitle: 'Desktop app-mik update-niq',
-    guiSkewBody: 'Backend update-tuq, desktop app package change-niq ittuq. Update OpenAmer desktop app (AppImage / .deb / .rpm).',
+    guiSkewBody:
+      'Backend update-tuq, desktop app package change-niq ittuq. Update OpenAmer desktop app (AppImage / .deb / .rpm).',
     copy: 'Koppi',
     copied: 'Aaqqiaqtuq',
     done: 'Taqqiqtuq',
-    applyingBody: 'OpenAmer updater window-mik qulittaqniq, OpenAmer automatically restart-tuq. OpenAmer-mik qulittaqniq update-tuq.',
+    applyingBody:
+      'OpenAmer updater window-mik qulittaqniq, OpenAmer automatically restart-tuq. OpenAmer-mik qulittaqniq update-tuq.',
     applyingBodyBackend: 'Remote backend update-tuq, restart-tuq. OpenAmer automatically reconnect-tuq.',
     applyingClose: 'Window-a close-tuq update-tuq, OpenAmer automatically reopen-tuq.',
     errorTitle: 'Update paliqtuq',
@@ -2588,38 +2644,43 @@ Blank aullaq ${mode} default-mun.`,
       restarting: 'Backend restarting update-mik…',
       notAvailable: 'Update ittuq backend-mik.',
       failed: 'Backend allrakun-ga pilirrua-lua.',
-      noReturn: 'Backend online ittuq. Update paliqtuq — check backend host.',
+      noReturn: 'Backend online ittuq. Update paliqtuq — check backend host.'
     },
     appErrors: {
       updateLocked: 'Update aborted: another OpenAmer window or terminal openamer ittuq. Close-niq, retry.',
-      updateFailed: 'Update paliqtuq. No worries — nothing was lost. Qulittaqniq.',
-    },
+      updateFailed: 'Update paliqtuq. No worries — nothing was lost. Qulittaqniq.'
+    }
   },
   install: {
     stageStates: {
       pending: 'Suraaqqin',
       running: 'Install-llu',
       succeeded: 'Waten',
-      skipped: 'Atla\'ellrua',
-      failed: 'Sallunrilnguut',
+      skipped: "Atla'ellrua",
+      failed: 'Sallunrilnguut'
     },
-    oneTimeTitle: 'OpenAmer-mun aturaqellrua kipaa\'ellrua',
-    unsupportedDesc: platform => `First-launch automated install isn't available on ${platform} yet. Open Terminal and run the command below, then relaunch this app. Subsequent launches will skip this step.`,
-    installCommand: 'Aipaa\'ellrua command',
+    oneTimeTitle: "OpenAmer-mun aturaqellrua kipaa'ellrua",
+    unsupportedDesc: platform =>
+      `First-launch automated install isn't available on ${platform} yet. Open Terminal and run the command below, then relaunch this app. Subsequent launches will skip this step.`,
+    installCommand: "Aipaa'ellrua command",
     copyCommand: 'Command-llu copy',
-    viewDocs: 'Aipaa\'ellrua docs view',
+    viewDocs: "Aipaa'ellrua docs view",
     installTo: 'Nallunrit',
     retryAfterRun: 'Nallunruat — takruq',
     setupChoiceTitle: 'OpenAmer Desktop nallunruat',
-    setupChoiceDesc: 'Ima app-llu nallunrilnguut OpenAmer gateway-llu, imalu nallunrilnguut OpenAmer-llu ima computer-llu.',
+    setupChoiceDesc:
+      'Ima app-llu nallunrilnguut OpenAmer gateway-llu, imalu nallunrilnguut OpenAmer-llu ima computer-llu.',
     connectExistingTitle: 'Nallunrilnguut OpenAmer-llu',
     connectExistingShort: 'Nallunrilnguut',
-    connectExistingDesc: 'Remote backend-llu session token wall\' browser sign-in wall\' aturaqellriit. Nunii nallunrilnguut.',
+    connectExistingDesc:
+      "Remote backend-llu session token wall' browser sign-in wall' aturaqellriit. Nunii nallunrilnguut.",
     installLocalTitle: 'OpenAmer-llu nallunrilnguut',
-    installLocalDesc: 'OpenAmer-llu aiggluku, Python environment-llu nallunruat, backend-llu ima computer-llu nallunruat.',
+    installLocalDesc:
+      'OpenAmer-llu aiggluku, Python environment-llu nallunruat, backend-llu ima computer-llu nallunruat.',
     localStartUnavailable: 'Nallunrilnguut nallunruat. OpenAmer Desktop-llu takruq nallunruat, takruq.',
     remoteSetupTitle: 'Nallunrilnguut OpenAmer-llu',
-    remoteSetupDesc: 'Gateway URL-llu igarruat. OpenAmer Desktop-llu nallunruat token wall\' browser sign-in wall\' aturaqellrii.',
+    remoteSetupDesc:
+      "Gateway URL-llu igarruat. OpenAmer Desktop-llu nallunruat token wall' browser sign-in wall' aturaqellrii.",
     remoteUrlTitle: 'Aŋŋutit URL-a',
     remoteUrlDesc: 'Atuġit OpenAmer aŋŋutit URL-a tumma, https:// ilaliugu ungasikku.',
     remoteUrlPlaceholder: 'https://gateway.example.com/openamer',
@@ -2646,8 +2707,10 @@ Blank aullaq ${mode} default-mun.`,
     failedTitle: 'Ikkussineq iluatsinngilaq',
     settingUpTitle: 'OpenAmer Agent setup-ŋa',
     finishingTitle: 'Iluani waten-ŋa',
-    failedDesc: 'Install-ŋat iluani tapviat allrakunrilugu. Windows-ŋun, OpenAmer CLI wall\'ku desktop-ŋun allrakunrilugu, una ugraluku. OpenAmer iluani uqutaillugu, una iluani aturluku. Details-ŋat una ataani nallunrilugu wall\'ku desktop log-ŋun, transcript-ŋun nallunrilugu.',
-    activeDesc: 'Una ataani aturluku. OpenAmer installer-ŋa dependencies-ŋat download-ŋa, machine-ŋun configure-ŋa. Una iluani aturluku, una skip-ŋa.',
+    failedDesc:
+      "Install-ŋat iluani tapviat allrakunrilugu. Windows-ŋun, OpenAmer CLI wall'ku desktop-ŋun allrakunrilugu, una ugraluku. OpenAmer iluani uqutaillugu, una iluani aturluku. Details-ŋat una ataani nallunrilugu wall'ku desktop log-ŋun, transcript-ŋun nallunrilugu.",
+    activeDesc:
+      'Una ataani aturluku. OpenAmer installer-ŋa dependencies-ŋat download-ŋa, machine-ŋun configure-ŋa. Una iluani aturluku, una skip-ŋa.',
     progress: (completed, total) => `${completed} of ${total} steps complete`,
     currentStage: stage => ` -- ittaq: ${stage}`,
     fetchingManifest: 'Installer manifest-ŋa fetch-ŋa...',
@@ -2661,10 +2724,10 @@ Blank aullaq ${mode} default-mun.`,
     transcriptSaved: 'Taqqiqtuq full transcript',
     copiedOutput: 'Kapiqtuq!',
     copyOutput: 'Kapiq output',
-    reloadRetry: 'Aaqqiaqtuq imaluq',
+    reloadRetry: 'Aaqqiaqtuq imaluq'
   },
   onboarding: {
-    headerTitle: "OpenAmer Agent aaqqiaqtuq",
+    headerTitle: 'OpenAmer Agent aaqqiaqtuq',
     headerDesc: 'Model provider-imik qanruqtuq. Aaqqiaqtuq qatitut.',
     preparingInstall: 'OpenAmer install aaqqiaqtuq. Minutaq qatitut.',
     starting: 'OpenAmer qalluarniq...',
@@ -2672,37 +2735,39 @@ Blank aullaq ${mode} default-mun.`,
     collapse: 'Aaqqiaqtuq',
     otherProviders: 'Suna provider-t',
     haveApiKey: 'API key-a nallrua',
-    chooseLater: "Provider-a kingqerrluku",
+    chooseLater: 'Provider-a kingqerrluku',
     recommended: 'Qannguaq',
     connected: 'Qallrutet',
-    featuredPitch: 'Sua\'niq subscription, 300+ frontier model-t — OpenAmer-ni qanrutelluku qannguaq',
+    featuredPitch: "Sua'niq subscription, 300+ frontier model-t — OpenAmer-ni qanrutelluku qannguaq",
     fireworksPitch: 'Model API toqaq — Fireworks-ni qanrutelluku frontier model-t',
-    openRouterPitch: 'Sua\'niq key, model-t pui\'pui\' — qannguaq nallun ayuq',
+    openRouterPitch: "Sua'niq key, model-t pui'pui' — qannguaq nallun ayuq",
     apiKeyOptions: {
       fireworks: {
         short: 'model API toqaq',
-        description: 'Fireworks AI-ni qanrutelluku model-t-ni toqaq nallrungqellrua.',
+        description: 'Fireworks AI-ni qanrutelluku model-t-ni toqaq nallrungqellrua.'
       },
       openrouter: {
-        short: 'sua\'niq key, model-t pui\'pui\'',
-        description: 'Sua\'niq key-ni qanrutelluku model-t pui\'pui\' qanrutelluku. Nutaraq installs-t qannguaq nallun ayuq.',
+        short: "sua'niq key, model-t pui'pui'",
+        description:
+          "Sua'niq key-ni qanrutelluku model-t pui'pui' qanrutelluku. Nutaraq installs-t qannguaq nallun ayuq."
       },
       openai: {
         short: 'GPT-klassan moŋŋat',
-        description: 'OpenAI moŋŋan nalluni naunani.',
+        description: 'OpenAI moŋŋan nalluni naunani.'
       },
       gemini: {
         short: 'Gemini moŋŋat',
-        description: 'Google Gemini moŋŋan nalluni naunani.',
+        description: 'Google Gemini moŋŋan nalluni naunani.'
       },
       xai: {
         short: 'Grok moŋŋat',
-        description: 'xAI Grok moŋŋan nalluni naunani.',
+        description: 'xAI Grok moŋŋan nalluni naunani.'
       },
       local: {
         short: 'nunamkellrua',
-        description: 'OpenAmer nalluni nunamkellruan OpenAI-nallun moŋŋan (vLLM, llama.cpp, Ollama, etc.) nalluni naunani.',
-      },
+        description:
+          'OpenAmer nalluni nunamkellruan OpenAI-nallun moŋŋan (vLLM, llama.cpp, Ollama, etc.) nalluni naunani.'
+      }
     },
     backToSignIn: 'Ulaunani sign in-ni.',
     getKey: 'Kii naunani.',
@@ -2715,7 +2780,7 @@ Blank aullaq ${mode} default-mun.`,
     flowSubtitles: {
       pkce: 'Browser-vit ammaqtuq atauttimi isiqquplutit, taava maani nangillugu',
       device_code: 'Browser-vit verification-mik quviaqtuq ammaqtuq — OpenAmer atauttimi attaveqtuq',
-      external: 'Terminal-vit ataasiinnaq isiqqugavit, taava chat-mut utiqtuq',
+      external: 'Terminal-vit ataasiinnaq isiqqugavit, taava chat-mut utiqtuq'
     },
     startingSignIn: provider => `Isiaqqunmi aallartitaq ${provider}...`,
     verifyingCode: provider => `Code-vit nalunaqtuq ${provider}-mik...`,
@@ -2729,11 +2794,13 @@ Blank aullaq ${mode} default-mun.`,
     copyAuthCode: 'Atuqqaġutim code-a kopiġit, ataani ikkit.',
     pasteAuthCode: 'Atuqqaġutim code-a ikkit',
     reopenAuthPage: 'Atuqqaġutim makpiġaa ataqqi mataġit',
-    autoBrowser: provider => `${provider} quppagviŋmi mataġmigut. OpenAmer uumi atuqqaġit, nalliŋŋuaq ilaagutin — kopiġiŋŋitun ikkiiŋŋitun.`,
+    autoBrowser: provider =>
+      `${provider} quppagviŋmi mataġmigut. OpenAmer uumi atuqqaġit, nalliŋŋuaq ilaagutin — kopiġiŋŋitun ikkiiŋŋitun.`,
     reopenSignInPage: 'Isiqtim makpiġaa ataqqi mataġit',
     waitingAuthorize: 'Utuqqaġivutin atuqqaġiññiaġapta...',
-    externalPending: provider => `${provider} nammi CLI-kun isiqtuq. Una command terminal-mi aŋalatiġit, tava qaaqit, "Isiqsuaq" atuqqaġit:`,
-    signedIn: "Isiqsuaq",
+    externalPending: provider =>
+      `${provider} nammi CLI-kun isiqtuq. Una command terminal-mi aŋalatiġit, tava qaaqit, "Isiqsuaq" atuqqaġit:`,
+    signedIn: 'Isiqsuaq',
     deviceCodeOpened: provider => `Qiñiġutiŋmi ${provider} matuaġa. Una allak tavra iserli:`,
     reopenVerification: 'Naunġaġniq makpiġaaq matuaġi',
     copy: 'Piiqsiruq',
@@ -2744,7 +2811,7 @@ Blank aullaq ${mode} default-mun.`,
     price: (input, output) => `${input} iser / ${output} anit Mtok-mik`,
     change: 'Alliġi',
     startChatting: 'Aullaġi',
-    docs: provider => `${provider} naaqsruutit`,
+    docs: provider => `${provider} naaqsruutit`
   },
   modelPicker: {
     title: 'Model alliġi',
@@ -2760,13 +2827,13 @@ Blank aullaq ${mode} default-mun.`,
     free: 'Nalunnaq',
     freeTier: 'Nalunnaq niuvirvik',
     priceTitle: 'Input / Output aqquq million tokens-ik',
-    wasPrice: 'uunnanuun',
+    wasPrice: 'uunnanuun'
   },
   modelVisibility: {
     title: 'Modeli',
     search: 'Models-ik qanullaq',
     noAuthenticatedProviders: 'Authenticated providers-ik qanullaq.',
-    addProvider: 'Provider aqqigivuq…',
+    addProvider: 'Provider aqqigivuq…'
   },
   shell: {
     windowControls: 'Qaŋŋaq atautchiqutit',
@@ -2777,7 +2844,7 @@ Blank aullaq ${mode} default-mun.`,
       noModels: 'Models-ik qanullaq',
       editModels: 'Models-ik aqqigivuq…',
       refreshModels: 'Models-ik qaqqiqtuq',
-      fast: 'Makittuq',
+      fast: 'Makittuq'
     },
     modelOptions: {
       noOptions: 'Model-ik qanullaq',
@@ -2793,7 +2860,7 @@ Blank aullaq ${mode} default-mun.`,
       max: 'Quliŋŋuaq',
       ultra: 'Quliqpaaq',
       updateFailed: 'Malliġutik nutaaqsruq nakuuruq',
-      fastFailed: 'Makittuq nutaaqsruq nakuuruq',
+      fastFailed: 'Makittuq nutaaqsruq nakuuruq'
     },
     gatewayMenu: {
       gateway: 'Aŋmaġvik',
@@ -2808,17 +2875,17 @@ Blank aullaq ${mode} default-mun.`,
       connection: label => `Atausriq: ${label}`,
       recentActivity: 'Ukiuniqsruq savaqatigiik',
       viewAllLogs: 'Qaiñiq tamanna logit →',
-      messagingPlatforms: 'Uqautchiq nuna',
+      messagingPlatforms: 'Uqautchiq nuna'
     },
     approvalMode: {
       title: 'Tallimaniq nuna',
       ariaLabel: mode => `Tallimaniq nuna: ${mode}`,
-      manual: 'Atqa\'asiq',
+      manual: "Atqa'asiq",
       manualDescription: 'Apqut tallimaniq piqtuq savaqatigiik',
       smart: 'Naaqerqellruuten',
       smartDescription: 'Automatically savaqatigiik nalunnaqsiññaq apqut piqtuq',
       off: 'Kumiq',
-      offDescription: 'Pisruq tallimaniq apqutit piññaq',
+      offDescription: 'Pisruq tallimaniq apqutit piññaq'
     },
     statusbar: {
       unknown: 'nalaunnaq',
@@ -2861,40 +2928,42 @@ Blank aullaq ${mode} default-mun.`,
       webhooks: 'Web-katchiit',
       openWebhooks: 'Kaikaq webhooks',
       starmap: 'Naaqun graph',
-      openStarmap: 'Naaqerkat neq\'elriaq siva',
+      openStarmap: "Naaqerkat neq'elriaq siva",
       turnRunning: 'Ayagtelluku',
-      currentTurnElapsed: 'Kingu mun pini\'ran',
+      currentTurnElapsed: "Kingu mun pini'ran",
       contextUsage: 'Ilaqut aturaqelluku',
       contextUsagePanel: {
         categories: {
           conversation: 'Qalluniq',
           mcp: 'MCP',
-          memory: 'Neq\'elriaq',
+          memory: "Neq'elriaq",
           rules: 'Maligtaat',
           skills: 'Maligtaalluut',
           subagent_definitions: 'Ilalii maligtaat',
           system_prompt: 'Qilanaaq suraq',
-          tool_definitions: 'Ilalii suraqat',
+          tool_definitions: 'Ilalii suraqat'
         },
         empty: 'Context data suli qanngitchuq',
         loading: 'Breakdown uuktuqpaktuq…',
         percentFull: percent => `${percent}% Ilumuuq`,
         title: 'Context atuġaġniq',
-        tokenSummary: (used, max) => `${used} / ${max} Token-it`,
+        tokenSummary: (used, max) => `${used} / ${max} Token-it`
       },
       openContextUsage: 'Context atuġaġniq breakdown amiḷḷa',
       session: 'Sessiaq',
       runtimeSessionElapsed: 'Runtime sessiaq aqqaaqtuq',
-      yoloOn: 'YOLO atuġnaqtuq — sakpalliġnaqtuq command-it auto-approve-ai. Off-aaġlugu click. Shift+click tamatmanun toggle-aqtuq.',
-      yoloOff: 'YOLO atuġnaġitchuq — click-ługu sakpalliġnaqtuq command-it auto-approve-ai. Shift+click tamatmanun toggle-aqtuq.',
+      yoloOn:
+        'YOLO atuġnaqtuq — sakpalliġnaqtuq command-it auto-approve-ai. Off-aaġlugu click. Shift+click tamatmanun toggle-aqtuq.',
+      yoloOff:
+        'YOLO atuġnaġitchuq — click-ługu sakpalliġnaqtuq command-it auto-approve-ai. Shift+click tamatmanun toggle-aqtuq.',
       modelNone: 'qanngitchuq',
       noModel: 'model qanngitchuq',
       switchModel: 'Modeli allamtaa',
       openModelPicker: 'Modeli pickeri nunguutaa',
       modelPinned: 'Naaqerruateng; nutaaq chatet nallunrit nallunrilkut',
       modelTitle: (provider, model) => `Modeli · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
-    },
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
+    }
   },
   rightSidebar: {
     aria: 'Nuniiqtut iluani',
@@ -2930,7 +2999,7 @@ Blank aullaq ${mode} default-mun.`,
     terminalNew: 'Taminal nutaaq',
     terminalCloseOthers: 'Maltaq ellamtaat',
     terminalCloseAll: 'Maltaq tamallik',
-    addToChat: 'Qaaqqut qallunmi',
+    addToChat: 'Qaaqqut qallunmi'
   },
   zones: {
     showHeader: 'Header qauyutsiqtuq',
@@ -2975,31 +3044,31 @@ Blank aullaq ${mode} default-mun.`,
     layoutNamePlaceholder: fallback => `qalliq tusaq (${fallback})`,
     saveApply: 'tallur & tallur',
     notExpressible: 'qalliqtallur (pinwheel) — nunat nunat',
-    zoneCount: count => `${count} qalliq`,
+    zoneCount: count => `${count} qalliq`
   },
   errors: {
     genericFailure: 'Qaillun',
     boundaryTitle: 'Interface-mun taqellrua',
     boundaryDesc: 'View-mun unexpected error qaillun. Chats-llu settings-llu nallunrit.',
     reloadWindow: 'Window-a tunluk',
-    openLogs: 'Logs-aq open',
+    openLogs: 'Logs-aq open'
   },
   ui: {
     search: {
-      clear: 'Qilaut-kan qilaut',
+      clear: 'Qilaut-kan qilaut'
     },
     pagination: {
       label: 'Makpiġaatigun',
       previous: 'Sivua',
       previousAria: 'Sivuani nunii-ranun',
       next: 'Kingua',
-      nextAria: 'Kinguani nunii-ranun',
+      nextAria: 'Kinguani nunii-ranun'
     },
     sidebar: {
       title: 'Aitquta',
       description: 'Aitquta-llu taana tunluku.',
-      toggle: 'Aitquta-llu pillruq',
-    },
+      toggle: 'Aitquta-llu pillruq'
+    }
   },
   menu: {
     file: 'Qaqit',
@@ -3023,7 +3092,7 @@ Blank aullaq ${mode} default-mun.`,
     theme: 'Nallun',
     themeLight: 'Qaaqtun',
     themeDark: 'Qiltaq',
-    themeSystem: 'Nalluniit',
+    themeSystem: 'Nalluniit'
   },
   intro: {
     personas: {
@@ -3033,15 +3102,15 @@ Blank aullaq ${mode} default-mun.`,
           'Tumaa qanuq ittuq?',
           'Qanuqpunniqutik aalliaqtuq.',
           'Kapiqtuq, qanuqpunniqutik.',
-          'Aalliaqtuq.',
+          'Aalliaqtuq.'
         ],
         bodies: [
           'Apaatit, qanulliaqit, uaqatit. Code-nik qiviuqtuq, tools-nik aalliaqtuq, shipping-nik ikiliuqtuq.',
           'Qanuqpunniqutik qanuq ittuq. Tools-nik piiqtuq, plan-nik qiviuqtuq, risky steps-nik ikiliuqtuq.',
           'File path, traceback, uaqatit. Investigate-tuq, next steps-nik qiviuqtuq, reversible-nik ikiliuqtuq.',
           'Repo-nik search-tuq, files-nik edit-tuq, tests-nik run-tuq, PRs-nik open-tuq. Goal-nik qiviuqtuq, mechanical parts-nik ikiliuqtuq.',
-          'Task, question, snippet. Session-nik qiviuqtuq, sources-nik cite-tuq, unsure-mi apaatit.',
-        ],
+          'Task, question, snippet. Session-nik qiviuqtuq, sources-nik cite-tuq, unsure-mi apaatit.'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3049,31 +3118,25 @@ Blank aullaq ${mode} default-mun.`,
           '*stretches* qallun codeg-lua, nya',
           'mrrp! nutaaq session openqellria',
           'kunuu up, kigru tunlleq',
-          'nyaaa~ OpenAmer reportallria',
+          'nyaaa~ OpenAmer reportallria'
         ],
         bodies: [
           'file pasteqellka, bug-lu aturluku, repo-llu ununneqellka. failing test-luun pounceqellka, clean diff-luun ununneqellka, nyan~',
           'task-lu qanrutellka. patch, test, PR-luun purr-llu qanrutellka. careful - unused import-luun niplyaqqa!',
           'goal-lu ununneqellka, codebase-luun chase-llu. read, edit, run - tamarmeng twitchy kunuu-lu.',
           'error-llu plan-llu pasteqellka. hunt-llu debug-llu: qaillun, thorough, zoomie-llu.',
-          'speak-llu, file-luun read-llu, test-luun run-llu, branch-luun curl up, tidy commit-llu.',
-        ],
+          'speak-llu, file-luun read-llu, test-luun run-llu, branch-luun curl up, tidy commit-llu.'
+        ]
       },
       concise: {
-        headlines: [
-          'Qallun.',
-          'Input-luun waitellria',
-          'Ayagaqellka.',
-          'Ulluunniq',
-          'Tikiq',
-        ],
+        headlines: ['Qallun.', 'Input-luun waitellria', 'Ayagaqellka.', 'Ulluunniq', 'Tikiq'],
         bodies: [
           'Piqatiq. Qauyutit.',
           'Koda, qauyutit, uviaq. Qalluunnat, qattut.',
           'Aputiq. File-it qauyutit, test-it run-it, patch-it ship-it. Qattut.',
           'Uqutit qattut. Qauyutit qattut.',
-          'Command, aputiq, file path. Qauyutit.',
-        ],
+          'Command, aputiq, file path. Qauyutit.'
+        ]
       },
       creative: {
         headlines: [
@@ -3081,15 +3144,15 @@ Blank aullaq ${mode} default-mun.`,
           'Canvas qattut, compiler uviaq',
           'Piqatiq',
           'File qattut, uviaq',
-          'Muse patch-it',
+          'Muse patch-it'
         ],
         bodies: [
-          'Qanuq pilruarru? Iḷuġaaq, ilaquyruq-llu pilruarru, wall\'ooq. I\'anga pilruarru.',
-          'Sparks-llu nallunritellruuten — feature-llu, refactor-llu, wild prototype-llu — I\'anga code-llu pilruarru, igarruq-llu.',
-          'Nallunritellruuten, piqaaŋuut-llu. I\'anga test-llu, file-llu, API-llu piqamta pilruarru.',
+          "Qanuq pilruarru? Iḷuġaaq, ilaquyruq-llu pilruarru, wall'ooq. I'anga pilruarru.",
+          "Sparks-llu nallunritellruuten — feature-llu, refactor-llu, wild prototype-llu — I'anga code-llu pilruarru, igarruq-llu.",
+          "Nallunritellruuten, piqaaŋuut-llu. I'anga test-llu, file-llu, API-llu piqamta pilruarru.",
           'Pilruarru-llu nallunritellruuten, spec-llu-llu. Nunguqsugut prototype-llu pilruarru, qanrutellruuten, allrakku nallunritellruuten.',
-          'Qanuq qilruaran nallunritellruuten. I\'anga example-llu qilruarru, snippet-llu pilruarru, commit-llu nallunritellruuten.',
-        ],
+          "Qanuq qilruaran nallunritellruuten. I'anga example-llu qilruarru, snippet-llu pilruarru, commit-llu nallunritellruuten."
+        ]
       },
       helpful: {
         headlines: [
@@ -3097,15 +3160,15 @@ Blank aullaq ${mode} default-mun.`,
           'Qanuq ikayunrilnguut tema?',
           'Nunguqsugut',
           'Qanuq pisqutan nallunritellruuten',
-          'Qauyagaa, OpenAmer-llu una',
+          'Qauyagaa, OpenAmer-llu una'
         ],
         bodies: [
           'Nauwaq-llu igarluku, test-llu igarluku, bug-llu pisquta, PR-llu pilruarru. Nallunritellruuten nunguqsugut.',
           'File-llu nallunritellruuten, error-llu iḷuġaaq, qanuq pilruaran nallunritellruuten. Nallunritellruuten.',
-          'Suraq: nunii diff-ka, test suite-ka, wall\'ukuq taaqellra. Kinaun iluani aperi.',
-          'Niiwi files-ka allrakun, commands-ka allrakun, web-ka allrakun, wall\'ukuq bugs-ka sallunani. Task-ka tunluki.',
-          'Repo path-ka wall\'ukun taaqellra. Reply-ka allrakun sallunani, files-ka nallrakun link-ka.',
-        ],
+          "Suraq: nunii diff-ka, test suite-ka, wall'ukuq taaqellra. Kinaun iluani aperi.",
+          "Niiwi files-ka allrakun, commands-ka allrakun, web-ka allrakun, wall'ukuq bugs-ka sallunani. Task-ka tunluki.",
+          "Repo path-ka wall'ukun taaqellra. Reply-ka allrakun sallunani, files-ka nallrakun link-ka."
+        ]
       },
       hype: {
         headlines: [
@@ -3113,15 +3176,15 @@ Blank aullaq ${mode} default-mun.`,
           'OPENAMER QARĠUQTUAQ. LFG.',
           'Session-ka allrakun, W-tun iluani',
           'TAMALLRAKUQ DIALED IN',
-          'Suraq. Suraq-llu. Suraq-llu-llu.',
+          'Suraq. Suraq-llu. Suraq-llu-llu.'
         ],
         bodies: [
-          'Bug-ka, repo-ka, feature idea-ka tunluki - TAMALLRAKUQ LOCKED IN. Diff-tun clean. Test-tun green. HUK\'AM.',
+          "Bug-ka, repo-ka, feature idea-ka tunluki - TAMALLRAKUQ LOCKED IN. Diff-tun clean. Test-tun green. HUK'AM.",
           'Task-ka tunluki, nallrakun. Files read-ka, tests run-ka, PR-tun open-ka - tena takuq aturluku, friend.',
           'Bug-ka nallrakun iluani nangiqellrua. Read-ka, patch-ka, test-ka, commit-ka niiwi. TAAQAA.',
           'Task-ka tunluki. Files-ka niiwi, failing tests-ka niiwi, commit-ka SLAPS. Yaa yai yai.',
-          'Sillaliq wanngitchaaq wall\'ukuq refactor - qaillun. Una singuq kayan nallun. Kalleq atqa, taaq ilaqut.',
-        ],
+          "Sillaliq wanngitchaaq wall'ukuq refactor - qaillun. Una singuq kayan nallun. Kalleq atqa, taaq ilaqut."
+        ]
       },
       kawaii: {
         headlines: [
@@ -3129,15 +3192,15 @@ Blank aullaq ${mode} default-mun.`,
           'openamer-chan una here! <3',
           'Taa kayan kattuut!! :3',
           'Sila wish aturruun~',
-          'Qailluni quyaqaaq! (>.<)',
+          'Qailluni quyaqaaq! (>.<)'
         ],
         bodies: [
-          'Bug wall\'iqaq path wall\'iqaq paste-lluni, una ilali. Tests, diffs, PRs - kattuut care! *sparkle*',
-          'Qaillun qanuq pilirtuq! Refactors, wall\'ukut helper-llu, wall\'ukut scary repo-llu quyaqaaq (>w<)',
-          'Sillaliq, goal, wall\'ukut folder-llu aigun. Una quyaqaaq love-llu singuq commit message-llu tidy-lluni!',
+          "Bug wall'iqaq path wall'iqaq paste-lluni, una ilali. Tests, diffs, PRs - kattuut care! *sparkle*",
+          "Qaillun qanuq pilirtuq! Refactors, wall'ukut helper-llu, wall'ukut scary repo-llu quyaqaaq (>w<)",
+          "Sillaliq, goal, wall'ukut folder-llu aigun. Una quyaqaaq love-llu singuq commit message-llu tidy-lluni!",
           'Kalleq atqa at aaten, singuq! Tests run-lluni, file-llu patch-lluni, repo-llu cozy-lluni qaillun <3',
-          'Hi qauyaq wall\'iqaq stack trace paste-lluni! Kalleq wanngitchaaq, repo tangled-llu wanngitchaaq. Taa kattuut untangle-lluni!',
-        ],
+          "Hi qauyaq wall'iqaq stack trace paste-lluni! Kalleq wanngitchaaq, repo tangled-llu wanngitchaaq. Taa kattuut untangle-lluni!"
+        ]
       },
       noir: {
         headlines: [
@@ -3145,15 +3208,15 @@ Blank aullaq ${mode} default-mun.`,
           'Cursor qimiqtuq. Naama qimiqtuq.',
           'OpenAmer. Code qisunniqti.',
           'Qiaqtuq qilaaq, open prompt',
-          'Taqqiqtuq qisunniq',
+          'Taqqiqtuq qisunniq'
         ],
         bodies: [
           'Taqqiqtuq qisunniq. File-niq qisunniq, qisunniq qisunniq, diff-niq qisunniq.',
           'Bug-niq. Patience-niq terminal-niq. Case-niq qisunniq.',
           'Stack trace, suspect file, alibi. Qisunniq qisunniq truth-niq.',
           'Bug-niq trail-niq. Repo-niq lead-niq - patch-niq, close file.',
-          'Typo, segfault, architecture - keys-niq. Clean tests.',
-        ],
+          'Typo, segfault, architecture - keys-niq. Clean tests.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3161,15 +3224,15 @@ Blank aullaq ${mode} default-mun.`,
           'Blinking cursor, open mind',
           'Single question-niq',
           'Kootaq qauyutik, qimigutqutik',
-          'Aaqqiaqtuq qauyutik qauyutunniqtuq',
+          'Aaqqiaqtuq qauyutik qauyutunniqtuq'
         ],
         bodies: [
           'Qauyutik qauyutunniqtuq? Qauyutik qauyutunniqtuq, qauyutik qauyutunniqtuq, qauyutik qauyutunniqtuq.',
           'Qauyutik qauyutunniqtuq. Qauyutik qauyutunniqtuq; qauyutik qauyutunniqtuq - qauyutik qauyutunniqtuq.',
           'Qauyutik qauyutunniqtuq? Qauyutik qauyutunniqtuq, qauyutik qauyutunniqtuq, qauyutik qauyutunniqtuq.',
           'Qauyutik qauyutunniqtuq. Qauyutik qauyutunniqtuq, qauyutik qauyutunniqtuq, qauyutik qauyutunniqtuq.',
-          'Qauyutik qauyutunniqtuq. Qauyutik qauyutunniqtuq, qauyutik qauyutunniqtuq, qauyutik qauyutunniqtuq.',
-        ],
+          'Qauyutik qauyutunniqtuq. Qauyutik qauyutunniqtuq, qauyutik qauyutunniqtuq, qauyutik qauyutunniqtuq.'
+        ]
       },
       pirate: {
         headlines: [
@@ -3177,15 +3240,15 @@ Blank aullaq ${mode} default-mun.`,
           'OpenAmer qauyutik qauyutunniqtuq',
           'Qauyutik qauyutunniqtuq?',
           'Qauyutik qauyutunniqtuq, qauyutik qauyutunniqtuq',
-          'Qauyutik qauyutunniqtuq',
+          'Qauyutik qauyutunniqtuq'
         ],
         bodies: [
           'Aaqqiuraqtuqtuq - qitutaq, ataqquaq, uaqtuq - aaqqiuraqtuqtuq. Diffs aaqqiuraqtuq.',
           'Kodaqtuq aaqqiuraqtuq, tests aaqqiuraqtuq, PR aaqqiuraqtuq.',
           'Error-imik uaqtuqimik qanulliq. Stack trace aaqqiuraqtuq, green tests aaqqiuraqtuq.',
           'X-imik qanulliq. Kodaqtuq, aaqqiuraqtuq, commit-tuq.',
-          'Bug-imik, repo path-imik, uaqtuqimik qanulliq. Docs aaqqiuraqtuq, kodaqtuq aaqqiuraqtuq.',
-        ],
+          'Bug-imik, repo path-imik, uaqtuqimik qanulliq. Docs aaqqiuraqtuq, kodaqtuq aaqqiuraqtuq.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3193,31 +3256,31 @@ Blank aullaq ${mode} default-mun.`,
           'Hark! OpenAmer qanulliq',
           'Repository-mi qanuq?',
           'Cursor qanulliq',
-          'Qanulliq, aaqqiuraqtuq',
+          'Qanulliq, aaqqiuraqtuq'
         ],
         bodies: [
           'Bug-imik, file-imik, test-imik qanulliq, aaqqiuraqtuq diff-imik.',
           'Kodaqtuq aaqqiuraqtuq. Read, revise, patch aaqqiuraqtuq.',
           'Sivkigiaq stack trace-nga, anngaq-nga. Qanuq file-nga, test-nga, report-nga plainest verse-nga.',
           'Sivkigiaq aim-nga, qanuq branch-nga. Qanuq bug-nga, qanuq realm-nga.',
-          'Line-nga intent-nga. Qanuq read-nga, edit-nga, commit-nga - qanuq history-nga unblemished-nga.',
-        ],
+          'Line-nga intent-nga. Qanuq read-nga, edit-nga, commit-nga - qanuq history-nga unblemished-nga.'
+        ]
       },
       surfer: {
         headlines: [
           'Yo dude, task-nga?',
           'Waves clean-nga, ready-nga code-nga.',
-          'Hangin\' ten at prompt-nga.',
+          "Hangin' ten at prompt-nga.",
           'Help-nga, bro.',
-          'Tide-nga up-nga, cursor-nga blinking-nga.',
+          'Tide-nga up-nga, cursor-nga blinking-nga.'
         ],
         bodies: [
           'Drop file-nga, bug-nga, stack trace-nga - Qanuq ride-nga out-nga. Clean diff-nga, green test-nga, no wipeout-nga.',
           'Paste repo path-nga or bug-nga bumming-nga. Qanuq paddle-nga in-nga, fix-nga, paddle-nga out-nga. Easy-nga.',
           'Tell me vibe-nga: feature-nga, refactor-nga, hotfix-nga. Qanuq run test-nga, ship patch-nga, keep mellow-nga, brah.',
           'Big bug-nga? Little typo-nga? Whole rewrite-nga? Just point-nga. Qanuq handle code-nga; you chill-nga rad commit-nga.',
-          'Task-mik atiqłutin, tavraŋniaqtuġikput. Atuġikka, allannguġikka, misigikka, commit-llu uvlup qaummataŋani siḷġaqtuq taamna qimakkiga.',
-        ],
+          'Task-mik atiqłutin, tavraŋniaqtuġikput. Atuġikka, allannguġikka, misigikka, commit-llu uvlup qaummataŋani siḷġaqtuq taamna qimakkiga.'
+        ]
       },
       teacher: {
         headlines: [
@@ -3225,31 +3288,25 @@ Blank aullaq ${mode} default-mun.`,
           'Uvlumi suna ilinniuġumaviuŋ?',
           'Tavraŋniaġikkit',
           'Aperġiḷiŋa',
-          'Aallaaġikput tunngaviŋnit',
+          'Aallaaġikput tunngaviŋnit'
         ],
         bodies: [
           'Sumik file-mik, suvalummigluunniit, suvalummigluunniit aperiŋa. Suna pillugu taamna ilisaġiga, aaqqiġutinnaġaan piḷuguunniit pinnagu, misigisimaruamik malġuġutaġlugu.',
           'Code-mik misissuiḷḷugu, bug-mik aaqqisuiḷḷugu, suvalummigluunniit paasisuiḷḷugu nassiutġiŋa. Pisuŋaġlugu ilisaġikkit.',
           'Piqatiġiŋa. Piqutigaat avguġikka, tamaita ilisaġikka, tulliani kisimi aaqqiḷḷugu pisinnaanġitit.',
           'Code-a atautchimuġlugik atuġikput, piguataq isuaġikput, isumami ilisaġikput atautchimi atullaġuta.',
-          'Topic-mik atiqtuŋ, snippet-migluunniit nassiutġiŋa. Ilisaġun, oqaasiŋmi diagram-ŋat, misigiuġutillu ilisaġikka.',
-        ],
+          'Topic-mik atiqtuŋ, snippet-migluunniit nassiutġiŋa. Ilisaġun, oqaasiŋmi diagram-ŋat, misigiuġutillu ilisaġikka.'
+        ]
       },
       technical: {
-        headlines: [
-          'Shell ikuqtuq. Tusaayumaruŋa.',
-          'Agent loop manruumaq',
-          'Yuaqaaq',
-          'Stdin kaaq',
-          'Nunam inirruq',
-        ],
+        headlines: ['Shell ikuqtuq. Tusaayumaruŋa.', 'Agent loop manruumaq', 'Yuaqaaq', 'Stdin kaaq', 'Nunam inirruq'],
         bodies: [
-          'Repo path, failing test, wall\'uku stack trace nallunriitellru. Nunam: fs, git, exec, search, patch, http.',
+          "Repo path, failing test, wall'uku stack trace nallunriitellru. Nunam: fs, git, exec, search, patch, http.",
           'Prompt nallunriitellru nunam aturluki. Nunam: multi-file edits, test runs, git ops, web fetches.',
           'Task nallunritellru. Plan, nunam aturluki, output nallunriitellru. Logs inline; diffs pre-apply nallunritellru.',
-          'Natural language wall\'uku structured commands aipaa. read -> plan -> patch -> test -> report.',
-          'filesystem, terminal, git, browser, search. Change nallunriitellru; diffs wall\'uku test output nallunritellru.',
-        ],
+          "Natural language wall'uku structured commands aipaa. read -> plan -> patch -> test -> report.",
+          "filesystem, terminal, git, browser, search. Change nallunriitellru; diffs wall'uku test output nallunritellru."
+        ]
       },
       uwu: {
         headlines: [
@@ -3257,16 +3314,16 @@ Blank aullaq ${mode} default-mun.`,
           'openamer-san wistening-llu',
           '*keyboard uunruuq*',
           'Ilisimaglugich piqpaglugich savak!',
-          'Pisrugniaqtuq pisruq-mun!',
+          'Pisrugniaqtuq pisruq-mun!'
         ],
         bodies: [
           'Akiliq buggy file-mik goal-miklu~ tusraaqtuq, patch-aaqtuq, test-aaqtuq, diff-mun mikiliurat pawprints-llu owo',
           'Uqaq task-mun, mikiliqsuq~ nakuuqtuaq clean commits-llu naglik refactors-llu nyuu~',
           'Qai error uqaq-mun! Tusraaqtuq culprit-mik, piqsaaqtuq, ulluqtuaq quvianaq test suite-mik owo',
           'Akkiliq repo path-mik bug-miklu ilisimaglugu uwu. Grr piqsaaq code-mun, nagliktin~',
-          'Test-llu run-aaqtuq, file-llu edit-aaqtuq, PR-llu qai-aaqtuq. Uqaq uqaq-mun, ilagi uwu',
-        ],
-      },
+          'Test-llu run-aaqtuq, file-llu edit-aaqtuq, PR-llu qai-aaqtuq. Uqaq uqaq-mun, ilagi uwu'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3274,15 +3331,15 @@ Blank aullaq ${mode} default-mun.`,
         'Suna isruma?',
         'Suna OpenAmer tusraaqtuq?',
         'Nami suliqsrugut?',
-        'Suna pisrugniaqtuq?',
+        'Suna pisrugniaqtuq?'
       ],
       bodies: [
         'Bug, branch, plan, qanruq. Repo-m qimiqtuq, qanruqtuq.',
         'Code, aappaq, qanruq. Qimiqtuq, qanruqtuq.',
         'Task, qanruq, plan. Qanruqtuq.',
         'Problem, goal, file. Qimiqtuq, qanruqtuq.',
-        'Context. Plan-m qanruqtuq.',
-      ],
+        'Context. Plan-m qanruqtuq.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3290,15 +3347,15 @@ Blank aullaq ${mode} default-mun.`,
         '${label} OpenAmer qimiqtuq?',
         '${label} mode-im aaqqiaqtuq.',
         '${label} OpenAmer qanruqtuq?',
-        'Taqqiqtuq?',
+        'Taqqiqtuq?'
       ],
       bodies: [
         'Task, file, qanruq. Voice-m qanruqtuq, repo-m aaqqiaqtuq.',
         'Context, qanruq. Personality-m aaqqiaqtuq.',
         'Problem, file, allamta-llu tunluku. Nunan-llu nangerrluku-llu tunluku.',
         'Una-llu tunluku. Nunan-llu repo-mun tunluku.',
-        'Qanuqtuuq tunisivik, uvanga ${label}-mi kiulluġa.',
-      ],
-    },
-  },
+        'Qanuqtuuq tunisivik, uvanga ${label}-mi kiulluġa.'
+      ]
+    }
+  }
 })

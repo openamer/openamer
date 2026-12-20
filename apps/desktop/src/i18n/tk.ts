@@ -45,7 +45,7 @@ export const tk = defineLocale({
     update: 'Ýenile',
     on: 'Açyk',
     off: 'Ýapyk',
-    tryHint: term => `“${term}” denemek`,
+    tryHint: term => `“${term}” denemek`
   },
   fileMenu: {
     revealFinder: 'Finder-de aç',
@@ -60,7 +60,7 @@ export const tk = defineLocale({
     renameLabel: 'Täze ad',
     deleteBody: 'Ol çöp belgisine geçiriler — ony şondan dikeldip bolar.',
     pathCopied: 'Ýol kopyalandy',
-    deleteTitle: name => `${name} silmek?`,
+    deleteTitle: name => `${name} silmek?`
   },
   boot: {
     ready: 'OpenAmer Desktop taýýar',
@@ -69,7 +69,7 @@ export const tk = defineLocale({
       loadingSettings: 'OpenAmer sazlamalary ýüklenýär',
       loadingSessions: 'Soňky sessiýalar ýüklenýär',
       startingDesktopConnection: 'İş stoly birikmesi başlaýar',
-      startingOpenAmerDesktop: 'OpenAmer Desktop başlaýar…',
+      startingOpenAmerDesktop: 'OpenAmer Desktop başlaýar…'
     },
     errors: {
       backgroundExited: 'OpenAmer fon processi ýapyldy.',
@@ -78,13 +78,15 @@ export const tk = defineLocale({
       desktopBootFailed: 'İş stoly açylyşy şowsuz boldy',
       gatewayConnectionLost: 'Geýç bilen baglanyşyk ýitdi',
       gatewaySignInRequired: 'Geýçe giriş talap edilýär',
-      ipcBridgeUnavailable: 'Iş stolynyň IPC köprüssi elýeterli däl.',
+      ipcBridgeUnavailable: 'Iş stolynyň IPC köprüssi elýeterli däl.'
     },
     failure: {
       title: 'OpenAmer başlap bilmedi',
-      description: 'Fon geýçi işledilmedi. Aşakdaky dikeltiş ädimlerinden birini synanyň. Hiç şu ýerde çatlar ýa-da sazlamalar ýok edilmeýär.',
+      description:
+        'Fon geýçi işledilmedi. Aşakdaky dikeltiş ädimlerinden birini synanyň. Hiç şu ýerde çatlar ýa-da sazlamalar ýok edilmeýär.',
       remoteTitle: 'Uzak geýçe giriş talap edilýär',
-      remoteDescription: 'Uzak geýçiň seansyň möhleti gutar. Gaýtadan birikmek üçin täzeden giriň. Hiç şu ýerde çatlar ýa-da sazlamalar ýok edilmeýär.',
+      remoteDescription:
+        'Uzak geýçiň seansyň möhleti gutar. Gaýtadan birikmek üçin täzeden giriň. Hiç şu ýerde çatlar ýa-da sazlamalar ýok edilmeýär.',
       retry: 'Gaýtadan synanyň',
       repairInstall: 'Gurluşy bejermek',
       useLocalGateway: 'Ýerli geýçi ulan',
@@ -103,10 +105,11 @@ export const tk = defineLocale({
       signInFailed: 'Giriş şowsuz boldy',
       signInToRemoteGateway: 'Daşky geçelgä giriň',
       identityProvider: 'şahsyýet üpjün edijiňiz',
-      remoteSignInHint: signInLabel => `Saklanan uzak brauzer sessiyasyndan çykýar, soňra ${signInLabel} açýar. Birleneş backendine geçmek üçin ýerli geçiş nokadyny ulanyň.`,
-      signInWithProvider: provider => `${provider} bilen giriş`,
+      remoteSignInHint: signInLabel =>
+        `Saklanan uzak brauzer sessiyasyndan çykýar, soňra ${signInLabel} açýar. Birleneş backendine geçmek üçin ýerli geçiş nokadyny ulanyň.`,
+      signInWithProvider: provider => `${provider} bilen giriş`
     },
-    desktopBootFailedWithMessage: message => `Iş stoli başlatmakda ýalňyşlyk: ${message}`,
+    desktopBootFailedWithMessage: message => `Iş stoli başlatmakda ýalňyşlyk: ${message}`
   },
   notifications: {
     region: 'Bildirişler',
@@ -118,7 +121,8 @@ export const tk = defineLocale({
     copyDetail: 'Jikme-jikligi kopyala',
     copyDetailFailed: 'Bildiriş jikme-jikligini kopyalap bolmady',
     backendOutOfDateTitle: 'Back-end könelipdir',
-    backendOutOfDateMessage: 'OpenAmer back-end-i bu desktop gurluşundan köne we dogry işlemek bilen biler. Olary deňleşdirmek üçin täzeläň.',
+    backendOutOfDateMessage:
+      'OpenAmer back-end-i bu desktop gurluşundan köne we dogry işlemek bilen biler. Olary deňleşdirmek üçin täzeläň.',
     installMethodUnsupportedTitle: 'Gurluş usuly goldamaýar',
     updateOpenAmer: 'OpenAmer-i täzeläň',
     updateReadyTitle: 'Täzeleýiş taýýar',
@@ -127,11 +131,12 @@ export const tk = defineLocale({
       elevenLabsNeedsKey: 'ElevenLabs STT üçin ELEVENLABS_API_KEY zerurdyr.',
       elevenLabsRejectedKey: 'ElevenLabs API açaryny kabul etmedi (401).',
       gatewayAuthFailed: 'Geçitde autentifikasiýa başarılmady — API_SERVER_KEY-ni barlaň.',
-      methodNotAllowed: 'Desktop backend-i şol soragy kabul etmedi (405 Görnüşi nädogry). OpenAmer Desktop-i täzeden başladyryň.',
+      methodNotAllowed:
+        'Desktop backend-i şol soragy kabul etmedi (405 Görnüşi nädogry). OpenAmer Desktop-i täzeden başladyryň.',
       microphonePermission: 'Mikrofon rugsady berilmedi.',
       openaiRejectedApiKey: 'OpenAI API açaryny kabul etmedi.',
       openaiTtsNeedsKey: 'OpenAI TTS üçin VOICE_TOOLS_OPENAI_KEY ýa-da OPENAI_API_KEY zerurdyr.',
-      openaiRejectedApiKeyWithStatus: status => `OpenAI API açaryny rad etdi (${status} invalid_api_key).`,
+      openaiRejectedApiKeyWithStatus: status => `OpenAI API açaryny rad etdi (${status} invalid_api_key).`
     },
     voice: {
       transcriptionUnavailable: 'Ses transkripsiýasy heniz elýeterli däl.',
@@ -150,7 +155,7 @@ export const tk = defineLocale({
       noSpeechDetected: 'Ses aýrylmady',
       playbackFailed: 'Sesi oýnatmak başarılmady',
       recordingFailed: 'Ses ýazgysy başarılmady',
-      transcriptionFailed: 'Sesi tekstä öwirmek başarılmady',
+      transcriptionFailed: 'Sesi tekstä öwirmek başarılmady'
     },
     native: {
       approvalTitle: 'Ygtyýar gerek',
@@ -163,10 +168,10 @@ export const tk = defineLocale({
       turnErrorTitle: 'Jogap başartylmady',
       backgroundDoneTitle: 'Göryň soňky wezipesi tamamlandy',
       backgroundFailedTitle: 'Göryň soňky wezipesi başartylmady',
-      creditsTitle: 'Krediler',
+      creditsTitle: 'Krediler'
     },
     more: count => `Ýene ${count} ${count === 1 ? 'notification' : 'notifications'}`,
-    updateReadyMessage: count => `${count} täze üýtgeşme${count === 1 ? '' : 's'} elýeterli.`,
+    updateReadyMessage: count => `${count} täze üýtgeşme${count === 1 ? '' : 's'} elýeterli.`
   },
   billingBlock: {
     titleOpenamer: 'OpenAmer kredileri tükendi',
@@ -174,7 +179,7 @@ export const tk = defineLocale({
     openBilling: 'Billing aç',
     addCredits: 'Krediler goş',
     dismiss: 'Ýap',
-    titleProvider: provider => `Krediler doly — ${provider}`,
+    titleProvider: provider => `Krediler doly — ${provider}`
   },
   titlebar: {
     hideSidebar: 'Paneli gizle',
@@ -194,7 +199,7 @@ export const tk = defineLocale({
     layoutEditorTitle: 'Ýerleşdirijini redaktory â€” âŒ˜-click ýerleşdirmäni täzeden ýagdaýlandyrýar',
     minimize: 'Kiçelt',
     maximize: 'Ulyalt',
-    closeWindow: 'Ýap',
+    closeWindow: 'Ýap'
   },
   keybinds: {
     actions: {
@@ -274,7 +279,7 @@ export const tk = defineLocale({
       'nav.agents': 'Agentlary aç',
       'session.new': 'Täze sesýa',
       'session.newTab': 'Täze sesýa taby',
-      'session.newWindow': 'Täze penjire',
+      'session.newWindow': 'Täze penjire'
     },
     title: 'Klawiatura gysgaldawlary',
     search: 'Gysgaldawlary gözle…',
@@ -288,10 +293,10 @@ export const tk = defineLocale({
       profiles: 'Profiller',
       session: 'Sesýa',
       navigation: 'Nawigasiýa',
-      view: 'Görnüş',
+      view: 'Görnüş'
     },
     subtitle: open => `Kısayolu basyň, yeniden bağlamak üçin · ${open} bu paneli açýar.`,
-    conflictWith: label => `Həm “${label}” bilen baglanyşykly`,
+    conflictWith: label => `Həm “${label}” bilen baglanyşykly`
   },
   skills: {
     skillArchivedTitle: 'Hünär arhiwlenildi',
@@ -303,7 +308,8 @@ export const tk = defineLocale({
       connectingHubs: 'Hünär merkezlerine birleşilýär...',
       connectedHubs: 'Birleşen merkezler:',
       featured: 'Aýratyn hünärler',
-      landingHint: 'Gurulýan hünärleri resmi indeksden, GitHub-dan we jemiýet çeşmelerinden görmek üçin merkezde gözle.',
+      landingHint:
+        'Gurulýan hünärleri resmi indeksden, GitHub-dan we jemiýet çeşmelerinden görmek üçin merkezde gözle.',
       noResults: 'Merkezde deňeşdirilýän hünär tapylmady.',
       installed: 'Gurnuldy',
       install: 'Gur',
@@ -321,7 +327,7 @@ export const tk = defineLocale({
       trust: {
         builtin: 'Gözbaşynda',
         trusted: 'Ygtybarly',
-        community: 'Jemiýet',
+        community: 'Jemiýet'
       },
       verdictSafe: 'Howpsuz',
       verdictCaution: 'Seredeli',
@@ -341,7 +347,7 @@ export const tk = defineLocale({
       timedOut: sources => `Wagt gutardy: ${sources}`,
       findings: count => `${count} tapyndy${count === 1 ? '' : 's'}`,
       installStarted: name => `${name} gurnalýar...`,
-      uninstallStarted: name => `${name} aýrylýar...`,
+      uninstallStarted: name => `${name} aýrylýar...`
     },
     tabSkills: 'Hünärler',
     tabToolsets: 'Guralar',
@@ -358,7 +364,7 @@ export const tk = defineLocale({
     provenance: {
       agent: 'Öwrenilen',
       bundled: 'Gurlan',
-      hub: 'Merkez',
+      hub: 'Merkez'
     },
     changesApplyNewSessions: 'Üýtgetmeler täze sessiýalara ulanylýar.',
     skillUpdated: 'Hünär uýdyldy',
@@ -373,7 +379,8 @@ export const tk = defineLocale({
     noDescription: 'Açyklamasy ýok.',
     configured: 'Sazlanan',
     needsKeys: 'Açarlar gerek',
-    visionModelHint: 'Görüş kömekçi model sazlamanyny ulanýar — suratlary goldaýan model şu ýerde, her üpjüňçilik üçin aýratyn däl-de, saýlanýar.',
+    visionModelHint:
+      'Görüş kömekçi model sazlamanyny ulanýar — suratlary goldaýan model şu ýerde, her üpjüňçilik üçin aýratyn däl-de, saýlanýar.',
     visionModelLink: 'Görüş modelini Saýlamalar – Modeller bölüminde saýlaň.',
     skillsLoadFailed: 'Bahaşlyklar ýüklenmedi',
     toolsetsRefreshFailed: 'Gural toplumlary täzelenmedi',
@@ -413,9 +420,10 @@ export const tk = defineLocale({
     pluginsSearchFailed: 'GitHub gözlegi başarylmady',
     pluginsDiscoverAction: query => `GitHub-da "${query}" gözleg`,
     pluginsDiscoverResults: (n, query) => `openamer-plugin bilen belliklenen ${n} ammar "${query}" üçin`,
-    pluginsDiscoverEmpty: query => `GitHub-da "${query}" üçin hiç zat ýok — gözleg diňe openamer-plugin temasy bolan repozitoriýalary tapýar, we awtorizasiýasyz GitHub gözlegine çäklendirme goýlan. Onuň ýerine ýokarda takyk eýe/repo ýazyň.`,
+    pluginsDiscoverEmpty: query =>
+      `GitHub-da "${query}" üçin hiç zat ýok — gözleg diňe openamer-plugin temasy bolan repozitoriýalary tapýar, we awtorizasiýasyz GitHub gözlegine çäklendirme goýlan. Onuň ýerine ýokarda takyk eýe/repo ýazyň.`,
     pluginsStatusInactive: 'aktiw däl',
-    pluginsToggleFailed: 'Plagin ýagdaýyny üýtgetmek başarylmady',
+    pluginsToggleFailed: 'Plagin ýagdaýyny üýtgetmek başarylmady'
   },
   starmap: {
     title: 'Ýat grafik',
@@ -431,7 +439,8 @@ export const tk = defineLocale({
     emptyTitle: 'Häzir ýat öwrenilme ýok',
     emptyDesc: 'OpenAmer siziň işiňiz üçin endikler we ýatlar döredende, olar bu ýerde görnüp başlar.',
     share: 'Mapy paýlaş',
-    shareHint: 'Bu mapy paýlaşmak üçin kodu kopyalaň ýa-da birini ýüklemek üçin goýuň. Onda diňe ýerleşiş bar, ýatyňyz ýa-da endikleriňiziň teksti ýok.',
+    shareHint:
+      'Bu mapy paýlaşmak üçin kodu kopyalaň ýa-da birini ýüklemek üçin goýuň. Onda diňe ýerleşiş bar, ýatyňyz ýa-da endikleriňiziň teksti ýok.',
     shareTitle: 'Mapy import/export et',
     sharePlaceholder: 'Map kodyny goýuň…',
     copy: 'Map kodyny kopyala',
@@ -442,7 +451,7 @@ export const tk = defineLocale({
     importedBadge: 'import edilen map',
     resetToMine: 'Meniň mapyma dolan',
     subtitle: (nodes, clusters) => `${nodes} endik, ${clusters} kategoriýa boýunça`,
-    importSuccess: nodes => `${nodes} ${nodes === 1 ? 'node' : 'nodes'} bolan karta ýüklendi.`,
+    importSuccess: nodes => `${nodes} ${nodes === 1 ? 'node' : 'nodes'} bolan karta ýüklendi.`
   },
   agents: {
     close: 'Agentleri ýap',
@@ -472,7 +481,7 @@ export const tk = defineLocale({
     ageDays: days => `${days} gün öň`,
     durationSeconds: seconds => `${seconds} sek`,
     durationMinutes: (minutes, seconds) => `${minutes} min ${seconds} sek`,
-    tokens: value => `${value} belgi`,
+    tokens: value => `${value} belgi`
   },
   commandCenter: {
     close: 'Buyruk merkezini ýap',
@@ -494,7 +503,7 @@ export const tk = defineLocale({
       title: 'Mashynlar',
       placeholder: 'Haýwanlary gözle…',
       loading: 'petdex galereýasy ýüklenýär…',
-      error: 'petdex galereýasyna ýetip bolmady.',
+      error: 'petdex galereýasyna ýetip bolmady.'
     },
     generatePet: {
       title: 'Hawa döret',
@@ -517,13 +526,14 @@ export const tk = defineLocale({
       slowProviderHint: 'Bu birnäçe minut wagt alabiler',
       remix: 'Täzeden düz',
       remixConfirmTitle: 'Bu stil täzeden düzülälimi?',
-      remixConfirmBody: 'Bu şu birini başlangyç nokat hökmünde ulanyp, täze çykyş toplumyny döredýär. Birnäçe minut wagt alabiler.',
+      remixConfirmBody:
+        'Bu şu birini başlangyç nokat hökmünde ulanyp, täze çykyş toplumyny döredýär. Birnäçe minut wagt alabiler.',
       genericError: 'Döretmek başarılmady — ýene denäň ýa-da maslahat saýlaň.',
       referenceImageTooLarge: 'Salgylanma suraty örän uly. 16 MB-dan kiçi ulanyň.',
       referenceImageInvalid: 'Şu salgylanma suratyny okap bolmady. PNG, JPG, WebP ýa-da GIF ulanyň.',
       adopt: 'Eýeleşdir',
       startOver: 'Başdan başla',
-      hatchRow: (_state, done, total) => `Kadr ${done}/${total} çyzylýar…`,
+      hatchRow: (_state, done, total) => `Kadr ${done}/${total} çyzylýar…`
     },
     input: 'Giriş',
     output: 'Çykyş',
@@ -544,7 +554,8 @@ export const tk = defineLocale({
       backup: 'ätiýaçlyk döred',
       backupDesc: 'Konfigurasiýany, ýatlamalary, endikleri we seanslary zip arkaly ätiýaçla',
       debugShare: 'Näsazlyk paýlaşy',
-      debugShareDesc: 'Redaktirlenen hasabat we loglary ýükle, paýlaşylýan baglanyşyklar al (6 sagatdan soň awtomatik ýyrylýar)',
+      debugShareDesc:
+        'Redaktirlenen hasabat we loglary ýükle, paýlaşylýan baglanyşyklar al (6 sagatdan soň awtomatik ýyrylýar)',
       debugShareRunning: 'Näsazlyk hasabaty ýüklenýär...',
       debugShareLinks: 'Baglanyşmalary paýlaş',
       debugShareFailed: 'Paýlaşdyryşy şöhlelemek başarýlmady',
@@ -577,7 +588,7 @@ export const tk = defineLocale({
       resetConfirm: target => `${target} pozulsynmy? Muny yzyna gaýtaryp bolmaz.`,
       resetDone: files => `${files} pozuldy.`,
       actionStarted: name => `${name} başlady — žurnala gözegçilik edilýär...`,
-      actionFailed: name => `${name} işe başlap bilmedi`,
+      actionFailed: name => `${name} işe başlap bilmedi`
     },
     branches: 'Branşlar',
     commands: 'Kommandalar',
@@ -596,7 +607,7 @@ export const tk = defineLocale({
       install: 'Gurmak',
       installing: 'Gurulýar...',
       installed: 'Guruldy',
-      installs: count => `${count} gurnama`,
+      installs: count => `${count} gurnama`
     },
     settingsFields: 'Sazlama meýdanlary',
     mcpServers: 'MCP serwerleri',
@@ -605,35 +616,35 @@ export const tk = defineLocale({
       maintenance: 'Tehniki hyzmat',
       sessions: 'Seansiýalar',
       system: 'Ulgam',
-      usage: 'Ulanyş',
+      usage: 'Ulanyş'
     },
     sectionDescriptions: {
       maintenance: 'Diagnostika, ätiýaçlyklar, kurator we ýatdaş maglumatlary',
       sessions: 'Seansiýalary gözle we dolandyyr',
       system: 'Ýagdaý, ýazgylar we ulgam hereketleri',
-      usage: 'Token, çykdajy we hünär işjeňligi',
+      usage: 'Token, çykdajy we hünär işjeňligi'
     },
     nav: {
       newChat: {
         title: 'Täze seansiýa',
-        detail: 'Täze seansiýa başla',
+        detail: 'Täze seansiýa başla'
       },
       settings: {
         title: 'Barlaglar',
-        detail: 'OpenAmer iş stol programmasyny düzleşdirin',
+        detail: 'OpenAmer iş stol programmasyny düzleşdirin'
       },
       skills: {
         title: 'Mümkinçilikler',
-        detail: 'Hünärler, guralar we MCP serwerleri',
+        detail: 'Hünärler, guralar we MCP serwerleri'
       },
       messaging: {
         title: 'Meslegenme',
-        detail: 'Telegram, Slack, Discord we beýlekileri gurmak',
+        detail: 'Telegram, Slack, Discord we beýlekileri gurmak'
       },
       artifacts: {
         title: 'Artefaktlar',
-        detail: 'Döredilen netijelere seredyň',
-      },
+        detail: 'Döredilen netijelere seredyň'
+      }
     },
     unpinSession: 'Sessiýany ýerinden ýokary çykar',
     exportSession: 'Sessiýany eksportla',
@@ -661,16 +672,16 @@ export const tk = defineLocale({
     sectionEntries: {
       sessions: {
         title: 'Sessii paneli',
-        detail: 'Sessilere gözlemek, ýygnamak we dolandyrmak',
+        detail: 'Sessilere gözlemek, ýygnamak we dolandyrmak'
       },
       system: {
         title: 'Sistem paneli',
-        detail: 'Geçitiň ýagdaýy, žurnallary, täzelemek/gaýtadan başlatmak',
+        detail: 'Geçitiň ýagdaýy, žurnallary, täzelemek/gaýtadan başlatmak'
       },
       usage: {
         title: 'Ulanyş paneli',
-        detail: 'Token, baha we hünär işjeňligi',
-      },
+        detail: 'Token, baha we hünär işjeňligi'
+      }
     },
     providerNavigate: 'Nawigasiýa',
     providerSessions: 'Sessii',
@@ -683,7 +694,7 @@ export const tk = defineLocale({
     days: count => `${count} gün`,
     actualCost: cost => `hakyky ${cost}`,
     noUsage: period => `Soňky ${period} günde ulanylmady.`,
-    actions: count => `${count} hereket`,
+    actions: count => `${count} hereket`
   },
   statusStack: {
     coding: {
@@ -699,8 +710,10 @@ export const tk = defineLocale({
       viewAsList: 'Sanaw görnüşinde',
       revert: 'Gaýtar',
       revertAll: 'Älisini gaýtar',
-      revertConfirm: 'Bu faýldaky ähli üýgeltmeleri ädim we commit edilen ýagdaýyna gaýtarmak? Bu amal yzyna gaýtarylyp bilinmez.',
-      revertAllConfirm: 'Ähli üýgeltmeleri ädim we commit edilen ýagdaýyna gaýtarmak? Bu amal yzyna gaýtarylyp bilinmez.',
+      revertConfirm:
+        'Bu faýldaky ähli üýgeltmeleri ädim we commit edilen ýagdaýyna gaýtarmak? Bu amal yzyna gaýtarylyp bilinmez.',
+      revertAllConfirm:
+        'Ähli üýgeltmeleri ädim we commit edilen ýagdaýyna gaýtarmak? Bu amal yzyna gaýtarylyp bilinmez.',
       staged: 'Sahnalandy',
       noChanges: 'Üýgeltme ýok',
       notRepo: 'GitDeposy ýok',
@@ -716,7 +729,8 @@ export const tk = defineLocale({
       openPr: 'PR aç',
       ghMissing: 'PR açmak üçin GitHub CLI (gh) gurnama we giriş et',
       agentShip: 'OpenAmer-e PR açmagyny haýsyň',
-      agentShipPrompt: 'Häzirki üýgeltmeleri barla, anyk conventional-commit mesajy bilen commit et, şahy push et we pull request aç.',
+      agentShipPrompt:
+        'Häzirki üýgeltmeleri barla, anyk conventional-commit mesajy bilen commit et, şahy push et we pull request aç.',
       newBranch: 'Täze şah',
       worktrees: 'Iş ýokollary',
       title: 'Işlenýän agaj',
@@ -728,7 +742,7 @@ export const tk = defineLocale({
       behind: count => `${count} geride`,
       branchOffFrom: base => `Yeni dal ${base}'den`,
       switchTo: branch => `Değiştir ${branch}`,
-      switchFailed: branch => `Şu şekilde değiştirilemedi: ${branch}`,
+      switchFailed: branch => `Şu şekilde değiştirilemedi: ${branch}`
     },
     agents: 'Agentlar',
     running: 'Işleýär',
@@ -737,7 +751,7 @@ export const tk = defineLocale({
     background: count => `${count} Fon`,
     subagents: count => `${count} Kömekçi agent${count === 1 ? '' : 's'}`,
     todos: (done, total) => `Wezipeler ${done}/${total}`,
-    exit: code => `Çıkış ${code}`,
+    exit: code => `Çıkış ${code}`
   },
   updates: {
     stages: {
@@ -752,7 +766,7 @@ export const tk = defineLocale({
       done: 'Täzeleýiş tamamlandy',
       manual: 'Terminaldan täzeleň',
       guiSkew: 'Desktop programmasyny täzeleň',
-      error: 'Täzeleýiş togtaldy',
+      error: 'Täzeleýiş togtaldy'
     },
     checking: 'Täzeleýişler gözlenýär…',
     checkFailedTitle: 'Täzeleýişleri barlap bolmady',
@@ -771,15 +785,19 @@ export const tk = defineLocale({
     updateNow: 'Häzir täzele',
     maybeLater: 'Soňra',
     manualTitle: 'Terminaldan täzeläň',
-    manualBody: 'OpenAmer bu düwmä basmak arkaly gurnaldy, şonuň üçin täzelemeler hem şol ýerde amala aşyrylýar. Muny terminalyňyza göçüriň:',
+    manualBody:
+      'OpenAmer bu düwmä basmak arkaly gurnaldy, şonuň üçin täzelemeler hem şol ýerde amala aşyrylýar. Muny terminalyňyza göçüriň:',
     manualPickedUp: 'OpenAmer indiki gezek açylanda täze wersiýany alyar.',
     guiSkewTitle: 'Desktop programmasyny täzeläň',
-    guiSkewBody: 'Serwer gowşaldy, emma bu desktop programma paketi üýtgemedi. OpenAmer desktop programmasyny (AppImage / .deb / .rpm) laýyk gelmek üçin täzeläň ýa-da täzeden gurnaşyň.',
+    guiSkewBody:
+      'Serwer gowşaldy, emma bu desktop programma paketi üýtgemedi. OpenAmer desktop programmasyny (AppImage / .deb / .rpm) laýyk gelmek üçin täzeläň ýa-da täzeden gurnaşyň.',
     copy: 'Göter',
     copied: 'Göçürildi',
     done: 'Tamam',
-    applyingBody: 'OpenAmer täzeleýjisi öz penjiresinde iş başlaýar we tamamlanan soň OpenAmer awtomatik ýagdaýda açylýar. Täzeleme dowamynda OpenAmer-iň özüni el bilen açmaň.',
-    applyingBodyBackend: 'Uzak serwer täzeleme amala aşyryp, täzeden başlaýar. Ol gaýtadan işläp başlanda OpenAmer awtomatik ýagdaýda birikýär.',
+    applyingBody:
+      'OpenAmer täzeleýjisi öz penjiresinde iş başlaýar we tamamlanan soň OpenAmer awtomatik ýagdaýda açylýar. Täzeleme dowamynda OpenAmer-iň özüni el bilen açmaň.',
+    applyingBodyBackend:
+      'Uzak serwer täzeleme amala aşyryp, täzeden başlaýar. Ol gaýtadan işläp başlanda OpenAmer awtomatik ýagdaýda birikýär.',
     applyingClose: 'Täzeleme amala aşyrylýanda bu penjire ýapylýar, soňra OpenAmer awtomatik ýagdaýda açylýar.',
     errorTitle: 'Täzeleme tamamlanmady',
     errorBody: 'Hamat ýok — hiç zat ýitirilmedi. Indi gaýtadan synanyp bilersiňiz.',
@@ -790,13 +808,15 @@ export const tk = defineLocale({
       restarting: 'Täzelemäni ýüklemek üçin serwer täzeden başlaýar…',
       notAvailable: 'Bu serwer üçin täzeleme elýeterli däl.',
       failed: 'Serweriň täzelenmesi başarylmady.',
-      noReturn: 'Serwer bölegi täzeden elýeterli bolmady. Täzelenme tamamlanmadyk bolup biler — serwer böleginiň işleýän kompýuterini barlaň.',
+      noReturn:
+        'Serwer bölegi täzeden elýeterli bolmady. Täzelenme tamamlanmadyk bolup biler — serwer böleginiň işleýän kompýuterini barlaň.'
     },
     appErrors: {
-      updateLocked: 'Täzeleme abort edildi: başga OpenAmer penjiresi ýa-da openamer işleýän terminal bu gurnama açyk saklaýar. Ony ýapyp, täzeden synanyň.',
-      updateFailed: 'Täzeleme tamamlanmady. Hiç zat ýitmedi. Indi täzeden synanyp bilersiňiz.',
+      updateLocked:
+        'Täzeleme abort edildi: başga OpenAmer penjiresi ýa-da openamer işleýän terminal bu gurnama açyk saklaýar. Ony ýapyp, täzeden synanyň.',
+      updateFailed: 'Täzeleme tamamlanmady. Hiç zat ýitmedi. Indi täzeden synanyp bilersiňiz.'
     },
-    moreChanges: count => `+ ${count} daha fazla değişiklik ${count === 1 ? '' : 's'} dahil.`,
+    moreChanges: count => `+ ${count} daha fazla değişiklik ${count === 1 ? '' : 's'} dahil.`
   },
   preview: {
     overwrite: 'Üstüne ýaz',
@@ -819,7 +839,7 @@ export const tk = defineLocale({
       sentTitle: 'Chat-a iberildi',
       messages: count => `${count} konsol habary`,
       selected: count => `${count} saýlandy`,
-      sentMessage: count => `${count} žurnal ýazgysy${count === 1 ? 'y' : 'ies'} ýazuw meýdanyna goşuldy`,
+      sentMessage: count => `${count} žurnal ýazgysy${count === 1 ? 'y' : 'ies'} ýazuw meýdanyna goşuldy`
     },
     web: {
       appFailedToBoot: 'Öň görkezij işe başlamady',
@@ -840,9 +860,11 @@ export const tk = defineLocale({
       reloadingNow: 'Öň görkezij indi täzeden ýüklenýär.',
       restartFailedTitle: 'Öň görkezij täzeden başlamak başarylmady',
       restartFailedMessage: 'OpenAmer serweri täzeden başlap bilmedi.',
-      stillWorking: 'OpenAmer heniz işleýär, ýöne täzeden başlamak netijesi gelmedi. Serwer komandy öň planda işläp biler.',
+      stillWorking:
+        'OpenAmer heniz işleýär, ýöne täzeden başlamak netijesi gelmedi. Serwer komandy öň planda işläp biler.',
       workspaceReloading: 'Iş ýeri üýtgendi, öň görkezij täzeden ýüklenýär',
-      moduleMimeDescription: 'Modul skriptleri ýalňyş MIME görnüşi bilen berilýär. Bu adatyda statik faýl serweri Vite/React programmasyna görnüşi ýaly hyzmat edýär, ýöne onuň ýerine öň görkezij serişdemesi işletilmelidir.',
+      moduleMimeDescription:
+        'Modul skriptleri ýalňyş MIME görnüşi bilen berilýär. Bu adatyda statik faýl serweri Vite/React programmasyna görnüşi ýaly hyzmat edýär, ýöne onuň ýerine öň görkezij serişdemesi işletilmelidir.',
       unreachableDescription: 'Öň görkezij sahypa ýetip bilmedik.',
       fallbackTitle: 'Öň görkezij',
       lookingRestart: taskId => `OpenAmer täzeden başlatmak üçin deslapky syn serwerini gözleýär (${taskId})`,
@@ -853,7 +875,7 @@ export const tk = defineLocale({
       filesChanged: (count, url) => `${count} faýl üýtgemesi, deslapky syn täzeden ýüklenýär: ${url}`,
       watchFailed: message => `Öňünden syn faýlyny yzarlap bolmady: ${message}`,
       loadFailedConsole: (code, message) => `Ýüklemek başa barmady${code ? ` (${code})` : ''}: ${message}`,
-      openTarget: url => `Aç ${url}`,
+      openTarget: url => `Aç ${url}`
     },
     tab: 'Öňünden gör',
     closeOthers: 'Beýlekileri ýapyň',
@@ -881,12 +903,13 @@ export const tk = defineLocale({
     editing: 'Üýtgedilýär',
     unsavedChanges: 'Ýatlanmadyk üýtgeşmeler',
     diskChangedTitle: 'Faýl diskde üýtgedildi',
-    diskChangedBody: 'Bu faýl açylandan bäri üýtgedildi. Ony öz wersiýaňyz bilen çalyşyň ýa-da üýtgeşmeleriňizi goýup täzeden ýükläň?',
+    diskChangedBody:
+      'Bu faýl açylandan bäri üýtgedildi. Ony öz wersiýaňyz bilen çalyşyň ýa-da üýtgeşmeleriňizi goýup täzeden ýükläň?',
     closeTab: label => `${label} ýap`,
     binaryBody: label => `${label} deslapky görkezilende okap bolmaýan tekst görünmegi mümkin.`,
     largeBody: (label, size) => `${label} — ${size}. OpenAmer diňe ilkinji 512 KB görkezer.`,
     noInlineBody: mimeType => `${mimeType || 'This file type'} henizem kontekst hökmünde birikdirilip bilner.`,
-    saveFailed: message => `Ýazyp bolmady: ${message}`,
+    saveFailed: message => `Ýazyp bolmady: ${message}`
   },
   desktop: {
     noClipboardImage: 'Gyrada surat tapylmady',
@@ -897,7 +920,7 @@ export const tk = defineLocale({
       timedOut: 'Geýit-gapak göreldeýildi. `openamer gateway` işleýärmi?',
       success: platform => `${platform}-e geçirildi. Islän wagtyňyz şu ýerden dowam ediň.`,
       systemNote: platform => `↻ ${platform}-e geçirildi — islän wagtyňyz şu ýerden dowam ediň.`,
-      failed: error => `Geçiriş şowsuz: ${error}`,
+      failed: error => `Geçiriş şowsuz: ${error}`
     },
     sessionUnavailable: 'Sessiýa elýeterli däl',
     createSessionFailed: 'Täze sessiýa döredip bilemedim',
@@ -916,7 +939,8 @@ export const tk = defineLocale({
     editFailed: 'Redaktirlemek ýumşaldy',
     resumeFailed: 'Dowam etdirmek ýumşaldy',
     resumeStrandedTitle: 'Bu sessiýany ýükläp bilmedim',
-    resumeStrandedBody: 'Bu sessiýä baglanyşyk ýumşaldy we awtomatik gaýtalama synaglary gutarýar. Geýtportiň işledigini barlap, soň ýene synanyň.',
+    resumeStrandedBody:
+      'Bu sessiýä baglanyşyk ýumşaldy we awtomatik gaýtalama synaglary gutarýar. Geýtportiň işledigini barlap, soň ýene synanyň.',
     resumeRetry: 'Gaýtala',
     archived: 'Arhiwlenen',
     archiveFailed: 'Arhiwlemek ýokarylandy',
@@ -952,34 +976,35 @@ export const tk = defineLocale({
     warningLine: message => `duýduryş: ${message}`,
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} şu sessiýa üçin`,
     yoloTitle: 'YOLO',
-    profileStatus: current => `Profil: ${current}. Başga profilde söhbet başlatmak üçin /profile <name> ýa-da "Täze sessiýa" saýlaýjysyny ulanyň.`,
+    profileStatus: current =>
+      `Profil: ${current}. Başga profilde söhbet başlatmak üçin /profile <name> ýa-da "Täze sessiýa" saýlaýjysyny ulanyň.`,
     noProfileNamed: (target, available) => `"${target}" atly profil ýok. Elýeterli: ${available}`,
     newChatsProfile: name => `Täze söhbetler ${name} profilini ulanar.`,
-    branchTitle: n => `Garalama: Şaha #${n}`,
+    branchTitle: n => `Garalama: Şaha #${n}`
   },
   errors: {
     genericFailure: 'Bir ýalňyşlyk ýüze çykty',
     boundaryTitle: 'Interfewsde bir ýalňyşlyk ýüze çykty',
     boundaryDesc: 'Görünüş çak edilmedik ýalňyşlyga duş geldi. Çatlar we sazlamalaryňyz goragly.',
     reloadWindow: 'Windowsy täzele',
-    openLogs: 'Ýazgylary aç',
+    openLogs: 'Ýazgylary aç'
   },
   ui: {
     search: {
-      clear: 'Gözlegi arassala',
+      clear: 'Gözlegi arassala'
     },
     pagination: {
       label: 'Sahypalaşdyrma',
       previous: 'Öňki',
       previousAria: 'Öňki sahypa geç',
       next: 'Indiki',
-      nextAria: 'Indiki sahypa geç',
+      nextAria: 'Indiki sahypa geç'
     },
     sidebar: {
       title: 'Gapdal panel',
       description: 'Mobil gapdal paneli görkezýär.',
-      toggle: 'Gapdal paneli aç/ýapy',
-    },
+      toggle: 'Gapdal paneli aç/ýapy'
+    }
   },
   language: {
     label: 'Hýat',
@@ -988,7 +1013,7 @@ export const tk = defineLocale({
     saveError: 'Hýat ýangylanda ýalňyşdy',
     switchTo: 'Hýaty üýtmek',
     searchPlaceholder: 'Hýatlary izlemek…',
-    noResults: 'Hýatlary tapmady',
+    noResults: 'Hýatlary tapmady'
   },
   settings: {
     closeSettings: 'Aýarlary ýap',
@@ -1013,11 +1038,12 @@ export const tk = defineLocale({
       billing: 'Öýümler',
       notifications: 'Bilýýetler',
       plugins: 'Plugýnlar',
-      mcp: 'MCP',
+      mcp: 'MCP'
     },
     plugins: {
       title: 'Desktop Plugýnlar',
-      blurb: 'UI kengýýämleri app-ge ýüklenýän - ýýgnaýa girýän ýa-da desktop-plugins foldera salynýan (OpenAmer tarapyndan ýazylanlar). Ondan ýygnaýaýýp, plugin çýkýşy we gaýta ýükleýş çäkli.',
+      blurb:
+        'UI kengýýämleri app-ge ýüklenýän - ýýgnaýa girýän ýa-da desktop-plugins foldera salynýan (OpenAmer tarapyndan ýazylanlar). Ondan ýygnaýaýýp, plugin çýkýşy we gaýta ýükleýş çäkli.',
       openFolder: 'Plugýnlar folderyny aç',
       rescan: 'Gaña ýükle',
       reveal: 'Faýl menýjerinde ýerlestir',
@@ -1028,59 +1054,63 @@ export const tk = defineLocale({
       kinds: {
         bundled: 'ýyralýan',
         disk: 'diskde',
-        runtime: 'ýürýş wagty',
+        runtime: 'ýürýş wagty'
       },
       count: n => `${n} gurnaldy`,
-      manage: 'Agent plaginlaryny dolandyrmak',
+      manage: 'Agent plaginlaryny dolandyrmak'
     },
     notifications: {
       title: 'Duýdurlar',
-      intro: 'Desktop native duýdurlar, ilatyň içindäki bildeýşlerden aýrylar. Bu qurýalyga bagyşylan — her komýuter öz sazlamalarýn saklaýar.',
+      intro:
+        'Desktop native duýdurlar, ilatyň içindäki bildeýşlerden aýrylar. Bu qurýalyga bagyşylan — her komýuter öz sazlamalarýn saklaýar.',
       enableAll: 'Duýdurlary çalykdyryň',
       enableAllDesc: 'Baş switch. Bu ýapyklanda-da asydaky ähli duýdurlar ýumurt ediler.',
       focusedHint: 'Tamamlaýyş duýdurlary OpenAmer fon-da bolanda çalykdyryýar.',
       kinds: {
         approval: {
           label: 'Taslamaly',
-          description: 'Sizden taslamak ýa-da ret etmeginiýän bir komanda gütýär.',
+          description: 'Sizden taslamak ýa-da ret etmeginiýän bir komanda gütýär.'
         },
         input: {
           label: 'Input gerek',
-          description: 'OpenAmer soramaly berdi ýa-da parol ýa-da sekret talap edýär.',
+          description: 'OpenAmer soramaly berdi ýa-da parol ýa-da sekret talap edýär.'
         },
         turnDone: {
           label: 'Jawap hazyr',
-          description: 'OpenAmer fon-da bolanda bir oýun tamamlandy.',
+          description: 'OpenAmer fon-da bolanda bir oýun tamamlandy.'
         },
         turnError: {
           label: 'Oýun amala ýetmedi',
-          description: 'Bir oýun hatamenny tamamlandy.',
+          description: 'Bir oýun hatamenny tamamlandy.'
         },
         backgroundDone: {
           label: 'Fon tapşyrmasy tamamlandy',
-          description: 'Fonlan terminal komandasy tamamlandy.',
+          description: 'Fonlan terminal komandasy tamamlandy.'
         },
         credits: {
           label: 'Kredit duýdurlary',
-          description: 'Kredit girişi togtaldyldy ýa-da dikeldildi.',
-        },
+          description: 'Kredit girişi togtaldyldy ýa-da dikeldildi.'
+        }
       },
       test: 'Synag habary iber',
       testTitle: 'OpenAmer',
       testBody: 'Habarlar işleýär.',
-      testSent: 'Synag iberildi. Hiç näme görünmeýän bolsa, OS habar rugsatatlaryny we Focus/Do Not Disturb režimini barlaň.',
+      testSent:
+        'Synag iberildi. Hiç näme görünmeýän bolsa, OS habar rugsatatlaryny we Focus/Do Not Disturb režimini barlaň.',
       testUnsupported: 'Bu ulgam öz habarlaryny natively goldamaýar.',
       completionSoundTitle: 'Tamamlanma sesi',
       completionSoundDesc: 'Agentiň nobaty gutaranda oýnadylar. Bir preýdi sowat we ony bu ýerde sylap görüň.',
-      completionSoundPreview: 'Öň görkezme',
+      completionSoundPreview: 'Öň görkezme'
     },
     appearance: {
       pet: {
         turnOnFailed: 'Peti ýaňlandyrýp bolmady.',
         turnOffFailed: 'Peti ýapyp bolmady.',
         title: 'Mascot',
-        intro: 'OpenAmer-iň üstünde ýüzýän, OpenAmer-iň edýän zadyna görüşlişiýän animasiýaly petdex maskotyny eýele — guralar işläp durka ýüzgün, üstünlikde gutlaýar, ýalňyşlykda hümmet çekýär.',
-        restartHint: 'Mascot gaýtadan başlamagy talap edýär — işleýän program bu aýratynlyk goşulmazdan öň açylypdyr. OpenAmer-i ýapyp, täzeden açyň, soňra bu sahypa dolanyň.',
+        intro:
+          'OpenAmer-iň üstünde ýüzýän, OpenAmer-iň edýän zadyna görüşlişiýän animasiýaly petdex maskotyny eýele — guralar işläp durka ýüzgün, üstünlikde gutlaýar, ýalňyşlykda hümmet çekýär.',
+        restartHint:
+          'Mascot gaýtadan başlamagy talap edýär — işleýän program bu aýratynlyk goşulmazdan öň açylypdyr. OpenAmer-i ýapyp, täzeden açyň, soňra bu sahypa dolanyň.',
         on: 'Ýan',
         off: 'Öç',
         scaleTitle: 'Ölçeg',
@@ -1110,12 +1140,13 @@ export const tk = defineLocale({
         adoptFailed: slug => `${slug} kabul edilmedi`,
         uninstallFailed: slug => `${slug} aýyrylamady`,
         renameFailed: slug => `${slug} adyny üýtgedip bilmedi`,
-        exportFailed: slug => `${slug} eksport edilmedi`,
+        exportFailed: slug => `${slug} eksport edilmedi`
       },
       backdropTitle: 'Söhbet fony',
       backdropDesc: 'Söhbetiň aňyrsynda ýeňil heykeltaraş suraty.',
       embedsTitle: 'Gömülen goşmaçalar',
-      embedsDesc: 'Baquly öňnizlemeler üçünji tarapdaky çenlilerden ýüklenýär (YouTube, X, â€¦). Sorag: her birine rugsat berýänçä ýer tutujy görkezilýär; Hemişe: awtomatik ýüklenýär; Öçen: adaty baglanyşyklary saklaýar.',
+      embedsDesc:
+        'Baquly öňnizlemeler üçünji tarapdaky çenlilerden ýüklenýär (YouTube, X, â€¦). Sorag: her birine rugsat berýänçä ýer tutujy görkezilýär; Hemişe: awtomatik ýüklenýär; Öçen: adaty baglanyşyklary saklaýar.',
       embedsAsk: 'Sorag',
       embedsAlways: 'Hemişe',
       embedsOff: 'Öçen',
@@ -1126,14 +1157,16 @@ export const tk = defineLocale({
       themeTitle: 'Tema',
       themeDesc: 'Diňe kompýuter palitralary. Saýlanan režim ýokarky gatynda ulanylýar.',
       installTitle: 'VS Code-dan gurmak',
-      installDesc: 'Reňk temasyny kompýuter palitrasyna öwürmek üçin Marketplace giňişlemesiniň id-sini goşuň (mysal üçin dracula-theme.theme-dracula).',
+      installDesc:
+        'Reňk temasyny kompýuter palitrasyna öwürmek üçin Marketplace giňişlemesiniň id-sini goşuň (mysal üçin dracula-theme.theme-dracula).',
       installButton: 'Gurmak',
       installing: 'Gurulýarâ€¦',
       installError: 'Şol tema guralyp bilmedi.',
       removeTheme: 'Temany aýyrmak',
       importedBadge: 'Import edildi',
       title: 'Görnüş',
-      intro: 'Bular diňe desktop görkezijileri üçin görkezme sazlamalary. Režim ýagtylygy, tema bolsa vurgu reňklerini we çat üstüň bezegini dolandyrýar.',
+      intro:
+        'Bular diňe desktop görkezijileri üçin görkezme sazlamalary. Režim ýagtylygy, tema bolsa vurgu reňklerini we çat üstüň bezegini dolandyrýar.',
       colorMode: 'Reňk režimi',
       colorModeDesc: 'Möhüm režimi saýlaň ýa-da OpenAmer sistemiňizi yzarlasyn.',
       toolViewTitle: 'Gurallaja çykyryş görkezilişi',
@@ -1141,11 +1174,12 @@ export const tk = defineLocale({
       uiScaleTitle: 'UI ölçegi',
       translucencyTitle: 'Peneýeň çýňňallagy',
       translucencyDesc: 'Desktopy doly penere arkaly görüň. Diňe macOS we Windows-da.',
-      uiScaleDesc: (percent: number) => `Metin we düwmeleri ähli programma boýunda ölçer. Cmd/Ctrl +, - we 0 bilen hem işledi. Halen: ${percent}%`,
+      uiScaleDesc: (percent: number) =>
+        `Metin we düwmeleri ähli programma boýunda ölçer. Cmd/Ctrl +, - we 0 bilen hem işledi. Halen: ${percent}%`,
       embedsReset: (count: number) => `${count} rugsat berlen ${count === 1 ? 'service' : 'services'} täzeden düz`,
       themeProfileNote: profile => `${profile} profiline saklanýar — her profil öz temasy bilen.`,
       installPlaceholder: 'neşirçi.giňeltme',
-      installed: name => `“${name}” girizildi.`,
+      installed: name => `“${name}” girizildi.`
     },
     about: {
       versionUnavailable: 'Wersýa ýetirilmedi',
@@ -1172,7 +1206,7 @@ export const tk = defineLocale({
       branchCommit: (branch, commit) => `Şaha ${branch} · Üýtgetme ${commit}`,
       minAgo: count => `${count} minut öň`,
       hoursAgo: count => `${count} sagat öň`,
-      daysAgo: count => `${count} gün öň`,
+      daysAgo: count => `${count} gün öň`
     },
     config: {
       none: 'Ýok',
@@ -1188,7 +1222,8 @@ export const tk = defineLocale({
       imported: 'Konfigurasiýa import edildi',
       invalidJson: 'Nädogry konfigurasiýa JSON',
       keepAwakeTitle: 'Komýutery uýataryň tut',
-      keepAwakeDesc: 'Bu maşyny uýamazlykdan saklaýyn, şol sebäpten gepleşikler we gepleşikler dowam edýär. Ekran sönýär bolup bilýär.',
+      keepAwakeDesc:
+        'Bu maşyny uýamazlykdan saklaýyn, şol sebäpten gepleşikler we gepleşikler dowam edýär. Ekran sönýär bolup bilýär.'
     },
     credentials: {
       pasteKey: 'Açyklanyşy ýapyşyň',
@@ -1198,7 +1233,7 @@ export const tk = defineLocale({
       remove: 'Aýryň',
       getKey: 'Açyklanyşy al',
       saving: 'Ýatda saklanýar',
-      pasteLabelKey: label => `Paste key ${label}`,
+      pasteLabelKey: label => `Paste key ${label}`
     },
     gateway: {
       modeTitle: 'Baglanyşyk režimi',
@@ -1208,7 +1243,8 @@ export const tk = defineLocale({
       inheritDesc: 'Bu profilinýň override-ny aýryň we default baglanyşykdany ulanyň.',
       remoteTitle: 'Aýryk şlýuz',
       remoteDesc: 'Bu desktop kabini remote OpenAmer backend-e baglanyň.',
-      remoteAuthHint: 'Hosted şlýuzlar OAuth ýa-da username we password ulanyş; özi host edýän şlýuzlar session token ulanyş bilen bolup bilýär.',
+      remoteAuthHint:
+        'Hosted şlýuzlar OAuth ýa-da username we password ulanyş; özi host edýän şlýuzlar session token ulanyş bilen bolup bilýär.',
       cloudDesc: 'OpenAmer Cloud bir gezek girin we account-daýy agentlerden saýlaň — URL-ny ýapýň.',
       cloudSignIn: 'OpenAmer Cloud-ä girin',
       cloudSignedIn: 'OpenAmer Cloud-ä girdiňiz',
@@ -1221,11 +1257,14 @@ export const tk = defineLocale({
       cloudLoadingAgents: 'Sizin agentler ýüklenýär…',
       signOut: 'Çyk',
       authTitle: 'Autentifikasiya',
-      authSignedInPassword: 'Bu gateway ulanyjy ady we paroly bilen işläýär. Siz girdiňiz; sessiýa awtomatikada ýenilener.',
+      authSignedInPassword:
+        'Bu gateway ulanyjy ady we paroly bilen işläýär. Siz girdiňiz; sessiýa awtomatikada ýenilener.',
       authSignedInOauth: 'Bu gateway OAuth bilen işläýär. Siz girdiňiz; sessiýa awtomatikada ýenilener.',
-      authNeedsPassword: 'Bu gateway ulanyjy ady we paroly bilen işläýär. Bu desktop app-nyň autorizasiýasy üçin giriň.',
+      authNeedsPassword:
+        'Bu gateway ulanyjy ady we paroly bilen işläýär. Bu desktop app-nyň autorizasiýasy üçin giriň.',
       tokenTitle: 'Sessiýa tokeni',
-      tokenDesc: 'REST we WebSocket ýetkezliýi üçin ulanylyň dashboard sessiýa tokeni. Saçylan tokeni saklamak üçin boş goý.',
+      tokenDesc:
+        'REST we WebSocket ýetkezliýi üçin ulanylyň dashboard sessiýa tokeni. Saçylan tokeni saklamak üçin boş goý.',
       savedToken: 'Saklandy',
       pasteSessionToken: 'Sessiýa tokeni ýapışdyryň',
       testRemote: 'Uzakdan syna',
@@ -1254,11 +1293,13 @@ export const tk = defineLocale({
       applyFailed: 'Gaplawyň sazlamalary uýdaşdyryp bilmedi',
       saveFailed: 'Gaplawyň sazlamalary saýlan bilmedi',
       sshTitle: 'SSH arkaly baglan',
-      sshDesc: 'OpenAmer SSH arkaly ýüpeýedä indirilip, bu app-ge tunnelenýär — start etmek ýa-da öňüňi ýaşyrmak ýok. Hosta işläp bilýän açyklavly SSH girisi talap edýär.',
+      sshDesc:
+        'OpenAmer SSH arkaly ýüpeýedä indirilip, bu app-ge tunnelenýär — start etmek ýa-da öňüňi ýaşyrmak ýok. Hosta işläp bilýän açyklavly SSH girisi talap edýär.',
       sshTrustHint: 'Birinji berilen host açyklavly saýlanýar we ilatyýanyň üýtgändikleri kabul etmeýär.',
       sshHostDesc: 'user@host, ýa-da ~/.ssh/config dan Host aliasy.',
       sshHostPick: 'Host saýla…',
-      sshErrNotInstalled: 'OpenAmer remote host-da oňlanmaýan. Olaryň ýerine (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) arkaly oňlaň, ýa-da OpenAmer ýolyny ber.',
+      sshErrNotInstalled:
+        'OpenAmer remote host-da oňlanmaýan. Olaryň ýerine (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) arkaly oňlaň, ýa-da OpenAmer ýolyny ber.',
       sshErrPlatform: 'Golýan platforma. OpenAmer Desktop SSH mode Linux, macOS we Windows remote hostlaryny kolýar.',
       sshErrTimeout: 'SSH ulanyşy wagt aýryldy. Host ýetimsiz bolup, ýa-da uýkuda bolup bilner.',
       sshErrUpdateRequired: 'OpenAmer Desktop SSH bilen baglanyşmanyň öňünde remote host-da OpenAmeri ýenil.',
@@ -1277,11 +1318,14 @@ export const tk = defineLocale({
       sshButtonsHint: 'Saklaň indiňräk başlamada ýääräär. Baglan indi gaýta baglan.',
       sshIncompleteHost: 'Baglanmadan SSH host girň.',
       sshErrUnreachable: 'Şol hosta SSH arkaly ýetip bilmedi. Host, port we şbejäň şbejesiň şbejesiň barada tekshiriň.',
-      sshErrAuth: 'SSH autentifikasiýa ýaýldy. ssh-agent (ssh-add) içine çekiňizi ýüklemiň ýa-da ~/.ssh/config-de IdentityFile beriň — OpenAmer ssh interaktiw däl çagyrdaşyr.',
-      sshErrHostKey: 'Host çekiň size soňraky baglandan beri ÜPGEDİ. Bu goralandygyny tekshiriň, soň ssh-keygen -R <host> çagyrdaşyň we gaýta baglaň.',
+      sshErrAuth:
+        'SSH autentifikasiýa ýaýldy. ssh-agent (ssh-add) içine çekiňizi ýüklemiň ýa-da ~/.ssh/config-de IdentityFile beriň — OpenAmer ssh interaktiw däl çagyrdaşyr.',
+      sshErrHostKey:
+        'Host çekiň size soňraky baglandan beri ÜPGEDİ. Bu goralandygyny tekshiriň, soň ssh-keygen -R <host> çagyrdaşyň we gaýta baglaň.',
       remoteUrlDesc: 'Uzak dashboards back-endi üçin esasy URL. Ýol prefiksleri goldamaýar, mysaly /openamer.',
       probing: 'Bu geçawitiň nähili autentifikasiýa ulanýandygyny barlaýarys...',
-      probeError: 'Bu geçawite ýene ýetip bilmedik. URL-ni barlaň — ol jogap berende autentifikasiýa usuly görkezilýär.',
+      probeError:
+        'Bu geçawite ýene ýetip bilmedik. URL-ni barlaň — ol jogap berende autentifikasiýa usuly görkezilýär.',
       signedIn: 'Giriş edildi',
       signIn: 'Giriş',
       sshHostTitle: 'Saly',
@@ -1294,7 +1338,8 @@ export const tk = defineLocale({
       unavailableDesc: 'Desktop IPC köprüsi geçirgiň sazlamalaryny açmaýar.',
       title: 'Geçirgi birikmesi',
       envOverride: 'env bilen basyp almak',
-      intro: 'OpenAmer Desktop öz ýerli geçirgisini adaty görnüşinde başladýar. Bu programanyň başga maşynada ýa-da ygtybarly proksi arkaly işleýän OpenAmer backend-sini dolandyrmak üçin uzak geçirgiden peýdalanýyň. Ona ýörite uzak host bermek üçin aşakdaky profilleriň birini saýlaň.',
+      intro:
+        'OpenAmer Desktop öz ýerli geçirgisini adaty görnüşinde başladýar. Bu programanyň başga maşynada ýa-da ygtybarly proksi arkaly işleýän OpenAmer backend-sini dolandyrmak üçin uzak geçirgiden peýdalanýyň. Ona ýörite uzak host bermek üçin aşakdaky profilleriň birini saýlaň.',
       appliesTo: 'Şu ýere ulanylýar',
       cloudConnectFailed: 'Şol agent-a baglanyşdyryp bolmady',
       cloudSignInFailed: 'OpenAmer Cloud-a girizmek başarylmady',
@@ -1310,7 +1355,7 @@ export const tk = defineLocale({
       cloudNoAgents: {
         before: 'Bu hasapda agent tapylmady. Birini',
         linkText: 'OpenAmer portalynda',
-        after: 'döredip, soňra täzeleň.',
+        after: 'döredip, soňra täzeleň.'
       },
       cloudRefresh: 'Täzele',
       cloudConnect: 'Birik',
@@ -1318,21 +1363,23 @@ export const tk = defineLocale({
       cloudDiscoverFailed: 'OpenAmer Cloud agentlerini ýüklemäge mümkin bolmady',
       cloudTitle: 'OpenAmer bulut',
       cloudSignInTitle: 'OpenAmer bulut',
-      profileConnection: profile => `Baglanyşyk diňe “${profile}” aktiv profil bolanda ulanylýar. Üstünlikini aýyrmak üçin "Öňden tanalýan geçiş nokady"ni saýlaň.`,
+      profileConnection: profile =>
+        `Baglanyşyk diňe “${profile}” aktiv profil bolanda ulanylýar. Üstünlikini aýyrmak üçin "Öňden tanalýan geçiş nokady"ni saýlaň.`,
       cloudOrgRole: role => `Rol: ${role}`,
       cloudConnectedTo: name => `${name} bilen baglanyşykda`,
       cloudStatusLabel: status => `Ýagdaý: ${status}`,
       signInWith: provider => `${provider} bilen giriş`,
-      authNeedsOauth: provider => `Bu geçiş nokady OAuth ulanyşýar. Bu iş stoli programmasyny tasdiqlamak üçin ${provider} bilen giriş.`,
+      authNeedsOauth: provider =>
+        `Bu geçiş nokady OAuth ulanyşýar. Bu iş stoli programmasyny tasdiqlamak üçin ${provider} bilen giriş.`,
       existingToken: value => `Mövcud token ${value}`,
       connectedTo: (baseUrl, version) => `${baseUrl} bilen baglandy${version ? ` · OpenAmer ${version}` : ''}`,
       sshPortTitle: 'Birikme porty',
-      sshReachable: (host, platform) => `Ýakyn: ${host} (${platform}) — OpenAmer tapyldy`,
+      sshReachable: (host, platform) => `Ýakyn: ${host} (${platform}) — OpenAmer tapyldy`
     },
     keys: {
       loading: 'API açylary we akreditasiýalarý ýüklenýär...',
       failedLoad: 'API açylary ýüklenip bilmedi',
-      empty: 'Bu kategorýada halaç heýbir nçe konfigurirlenmedi.',
+      empty: 'Bu kategorýada halaç heýbir nçe konfigurirlenmedi.'
     },
     mcp: {
       loading: 'MCP serverler ýüklenýär...',
@@ -1394,10 +1441,11 @@ export const tk = defineLocale({
       catalogInstallStarted: name => `${name} girizilýär... tamamlandanda täze sessiýalara geçer.`,
       catalogInstallFailed: name => `${name} girizmekde ýalňyşlyk`,
       catalogEnvPrompt: name => `${name} üçin giriş maglumatlary gerek`,
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} işjeňleşdirildi`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} işjeňleşdirildi`,
       authenticatedMessage: (server, count) => `${server}: ${count} gural`,
       enableTool: tool => `${tool} aç`,
-      disableTool: tool => `${tool} söw`,
+      disableTool: tool => `${tool} söw`
     },
     sections: {
       chat: 'Çat',
@@ -1407,7 +1455,7 @@ export const tk = defineLocale({
       memory: 'Ýat we kontekst',
       voice: 'Ses',
       advanced: 'Giňişleşdirilen',
-      model: 'Nusga',
+      model: 'Nusga'
     },
     searchPlaceholder: {
       about: 'OpenAmer Desktop hakynda',
@@ -1415,25 +1463,26 @@ export const tk = defineLocale({
       gateway: 'Gateýa birikmesi...',
       keys: 'API açarlaryny gözle...',
       mcp: 'MCP serwerlerini gözle...',
-      sessions: 'Arhiwlenen sessiýalary gözle...',
+      sessions: 'Arhiwlenen sessiýalary gözle...'
     },
     modeOptions: {
       light: {
         label: 'Ýagty',
-        description: 'Parlak desktop ýüzleri',
+        description: 'Parlak desktop ýüzleri'
       },
       dark: {
         label: 'Garaňky',
-        description: 'Az parlaklykly iş meýdany',
+        description: 'Az parlaklykly iş meýdany'
       },
       system: {
         description: 'OS görnüşini yzarla',
-        label: 'Systema',
-      },
+        label: 'Systema'
+      }
     },
     model: {
       loading: 'Model konfigurasiýasy ýüklenýär...',
-      appliesDesc: 'Täze sessiýalara ulanylýar. Işjeň gabyşdaky modeli çaltlyk çalyşmak üçin model saýlaýjysyny ulanyň.',
+      appliesDesc:
+        'Täze sessiýalara ulanylýar. Işjeň gabyşdaky modeli çaltlyk çalyşmak üçin model saýlaýjysyny ulanyň.',
       provider: 'Üpjün ediji',
       applying: 'Uygulanyp durýar...',
       defaultsLabel: 'Deslapky ýagdaýlar',
@@ -1442,7 +1491,8 @@ export const tk = defineLocale({
       defaultsFailed: 'Model deslapky ýagdaýlaryny ýatda saklamak başaryldy',
       auxiliaryTitle: 'Goşmaça modeller',
       resetAllToMain: 'Ählisini esasy modela dikelt',
-      auxiliaryDesc: 'Kömekçi wezipeler adatça esasy modelde ýerine ýetirilýär. Islendik wezipäni aýratyn modele barmak üçin ony bölüp berseňiz, şu ýerine ýetirilýär.',
+      auxiliaryDesc:
+        'Kömekçi wezipeler adatça esasy modelde ýerine ýetirilýär. Islendik wezipäni aýratyn modele barmak üçin ony bölüp berseňiz, şu ýerine ýetirilýär.',
       setToMain: 'Esasy modela barla',
       change: 'Üýtget',
       autoUseMain: 'awtomatik · esasy modeli ulan',
@@ -1453,38 +1503,38 @@ export const tk = defineLocale({
       tasks: {
         vision: {
           label: 'Görüş',
-          hint: 'Surat analizi',
+          hint: 'Surat analizi'
         },
         web_extract: {
           label: 'Webden maglumat alyş',
-          hint: 'Sahypany jemlemek',
+          hint: 'Sahypany jemlemek'
         },
         compression: {
           label: 'Gysystyrmak',
-          hint: 'Konteksti kompaktlaşdyrmak',
+          hint: 'Konteksti kompaktlaşdyrmak'
         },
         skills_hub: {
           label: 'Hünärler merkezi',
-          hint: 'Hünär gözleglemek',
+          hint: 'Hünär gözleglemek'
         },
         approval: {
           label: 'Tassyklamak',
-          hint: 'Akylly awtomatik tassyklamak',
+          hint: 'Akylly awtomatik tassyklamak'
         },
         mcp: {
           hint: 'MCP gurallaryny yönlendirmek',
-          label: 'MCP',
+          label: 'MCP'
         },
         title_generation: {
           label: 'At generasiýasy',
-          hint: 'Sessiya atlary',
+          hint: 'Sessiya atlary'
         },
         curator: {
           label: 'Kurator',
-          hint: 'Hümmür ulanyşyň barlagy',
-        },
+          hint: 'Hümmür ulanyşyň barlagy'
+        }
       },
-      model: 'Nusga',
+      model: 'Nusga'
     },
     envActions: {
       credentialActions: 'Gözlegçilik hereketleri',
@@ -1495,12 +1545,13 @@ export const tk = defineLocale({
       replace: 'Çalyş',
       set: 'Byle',
       clear: 'Arassala',
-      actionsFor: label => `${label} üçin hereketler`,
+      actionsFor: label => `${label} üçin hereketler`
     },
     providers: {
       connectAccount: 'Hasap birikdir',
       haveApiKey: 'Eýsem API açary bar bolsa?',
-      intro: 'Abone bilen gir — API açaryny götermäge mätäç bolsaňyz ýok. OpenAmer brauzeriň içindäki girişini sizin üçin şu ýerde amala aşyrar.',
+      intro:
+        'Abone bilen gir — API açaryny götermäge mätäç bolsaňyz ýok. OpenAmer brauzeriň içindäki girişini sizin üçin şu ýerde amala aşyrar.',
       connected: 'Birikdirildi',
       collapse: 'Ýygnama',
       connectAnother: 'Başda bir üpjünçi birikdir',
@@ -1513,33 +1564,38 @@ export const tk = defineLocale({
       noKeysMatch: 'Gözlegiňize degişli üpjünçi ýok.',
       localEndpoint: {
         title: 'Ýerli / ýörite endpoint',
-        description: 'OpenAmer-y OpenAI bilen gabat gelýän islendik endpoint-a (Zyphra, vLLM, llama.cpp, Ollama, we ş.m.) salgylaň.',
+        description:
+          'OpenAmer-y OpenAI bilen gabat gelýän islendik endpoint-a (Zyphra, vLLM, llama.cpp, Ollama, we ş.m.) salgylaň.'
       },
       loading: 'Üpjünçiler ýüklenýär...',
       removeConfirm: provider => `${provider} aýyrmak?`,
       removeExternalGeneric: provider => `${provider} öz CLI-si arkaly dolandyrylýar — ony şol ýerden aýryň.`,
       removeKeyManaged: provider => `${provider} API açary arkaly sazlanan. Ony API açarlary bölüminden aýryň.`,
-      removeTerminalConfirm: (provider, command) => `${provider} baglanyşygyňy aýyrmak? Bu terminalda "${command}" işläp, şahadatnamany aýyrýar.`,
+      removeTerminalConfirm: (provider, command) =>
+        `${provider} baglanyşygyňy aýyrmak? Bu terminalda "${command}" işläp, şahadatnamany aýyrýar.`,
       removeTerminalRunning: provider => `${provider} baglanyşygy aýyrýar terminalda…`,
       removedMessage: provider => `${provider} aýryldy.`,
-      failedRemove: provider => `${provider} aýyrylamady`,
+      failedRemove: provider => `${provider} aýyrylamady`
     },
     sessions: {
       loading: 'Arhiwlenen sessiyalar ýüklenýärâ€¦',
       archivedTitle: 'Arhiwlenen sessiyalar',
-      archivedIntro: 'Arhiwlenen çatlar ýan panelden gizlenýär, ýöne ähli mesajlary saklanýar. Çaty arhiwlemek üçin ýan paneldäki çata Ctrl/âŒ˜-click ediň.',
+      archivedIntro:
+        'Arhiwlenen çatlar ýan panelden gizlenýär, ýöne ähli mesajlary saklanýar. Çaty arhiwlemek üçin ýan paneldäki çata Ctrl/âŒ˜-click ediň.',
       emptyArchivedTitle: 'Hiç zat arhiwlenen däl',
       emptyArchivedDesc: 'Ony gizlemek üçin çaty arhiwleň.',
       unarchive: 'Arhiwdan çykar',
       deletePermanently: 'Hemişelik öçür',
       restored: 'Dikeldildi',
       autoArchiveTitle: 'Könelen çatları awtomat arhiwle',
-      autoArchiveDesc: 'Bir wagt işlemedik çatları awtomat arhiwle. Berkidilen çatlar hiç haçan arhiwlenmeýär we hiç näme öçürilmeýär â€” arhiwlenen çatlar diňe şu ýere geçýär.',
+      autoArchiveDesc:
+        'Bir wagt işlemedik çatları awtomat arhiwle. Berkidilen çatlar hiç haçan arhiwlenmeýär we hiç näme öçürilmeýär â€” arhiwlenen çatlar diňe şu ýere geçýär.',
       autoArchiveDaysLabel: 'Şondan soň arhiwle',
       autoArchiveDaysUnit: 'gün işjeňlik',
       autoArchiveFailed: 'Awtomat arhiwlemegi täzelemek bolmady',
       defaultDirTitle: 'Standart taslamanyň ýönegi',
-      defaultDirDesc: 'Täze sessiýalar bu papka içinde başlar, başga birini saýlamazdan. Başlangyç ýerini boş goýuň, öý papkasyny ulanyň.',
+      defaultDirDesc:
+        'Täze sessiýalar bu papka içinde başlar, başga birini saýlamazdan. Başlangyç ýerini boş goýuň, öý papkasyny ulanyň.',
       defaultDirUpdated: 'Standart taslamanyň ýönegi täzelenen â€” täsirini görkezmek üçin täze çat açyň (Ctrl/âŒ˜+N)',
       change: 'Üýtget',
       choose: 'Saýla',
@@ -1552,7 +1608,7 @@ export const tk = defineLocale({
       clearDirFailed: 'Başynky ýoly arassalamak bolmady',
       messages: count => `${count} ${count === 1 ? 'message' : 'messages'}`,
       deleteConfirm: title => `"${title}" ömür boyu silmek? Bu işlemi geri almaz.`,
-      defaultsTo: label => `Öňden tanalýan ${label}.`,
+      defaultsTo: label => `Öňden tanalýan ${label}.`
     },
     toolsets: {
       modelDefault: 'Standart',
@@ -1568,8 +1624,9 @@ export const tk = defineLocale({
         inUse: 'Ulanylýar',
         selectedTitle: 'Backend saýlandy',
         needsSetupHint: 'Bu backendi indi saýlap bilersiňiz â€” gurluş tamamlanýança komandalar işlemez.',
-        selectedMessage: backend => `Terminal buýruglary häzirki wagtda ${backend} arkaly işlenýär. Täze sessiýalara geçer.`,
-        failedSelect: backend => `${backend} saýlamakda ýalňyşlyk`,
+        selectedMessage: backend =>
+          `Terminal buýruglary häzirki wagtda ${backend} arkaly işlenýär. Täze sessiýalara geçer.`,
+        failedSelect: backend => `${backend} saýlamakda ýalňyşlyk`
       },
       loadingConfig: 'Konfigurasiýa ýüklenýär',
       savedTitle: 'Girizijilik maglumatlar ýatladyldy',
@@ -1578,7 +1635,8 @@ export const tk = defineLocale({
       notSet: 'Bellenmedi',
       selectedTitle: 'Üpjün ediji saýlandy',
       failedLoad: 'Guralyň konfigurasiýasy ýüklenmedi',
-      noProviderOptions: 'Bu gural toplumynyň üpjün ediji mümkinçilikleri ýok — ony açyň, ol indiki sazlamanyňyz bilen işleýär.',
+      noProviderOptions:
+        'Bu gural toplumynyň üpjün ediji mümkinçilikleri ýok — ony açyň, ol indiki sazlamanyňyz bilen işleýär.',
       noProviders: 'Bu gural toplumy üçin şu wagt üpjün edijiler elýeterli däl.',
       ready: 'Taýýar',
       needsSignIn: 'Giriş talap edýär',
@@ -1613,28 +1671,32 @@ export const tk = defineLocale({
       removeConfirm: key => `.env-dan ${key} aýyrmak?`,
       selectedMessage: provider => `${provider} indi işjeň.`,
       failedSelect: provider => `${provider} saýlamakda ýalňyşlyk`,
-      openamerAuthNeededMessage: provider => `${provider} ýatda saklandy, ýöne OpenAmer portalyna girýänçäňiz işjeňleşmez.`,
-      postSetupHint: step => `Bu backend bir gezek girizilmegi gerek (${step}). Bu makine üstünde işläp, birnäçe minut alýar.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} ýatda saklandy, ýöne OpenAmer portalyna girýänçäňiz işjeňleşmez.`,
+      postSetupHint: step =>
+        `Bu backend bir gezek girizilmegi gerek (${step}). Bu makine üstünde işläp, birnäçe minut alýar.`,
       postSetupCompleteMessage: step => `${step} gurnaldy.`,
       postSetupErrorMessage: step => `${step} logyny barla.`,
       postSetupFailed: step => `${step} sazlamasyny işlemekde ýalňyşlyk`,
       webSearchActive: backend => `Gözleg: ${backend}`,
       webExtractActive: backend => `Çykarmak: ${backend}`,
-      webCapabilitySelectedMessage: (provider, capability) => `${provider} indi web ${capability} amallaryny ýerine ýetirýär.`,
+      webCapabilitySelectedMessage: (provider, capability) =>
+        `${provider} indi web ${capability} amallaryny ýerine ýetirýär.`,
       failedSelectCapability: provider => `${provider} sazlanyp bilinmedi`,
       modelSectionTitle: 'Model',
       modelCount: count => `${count} modeli${count === 1 ? '' : 's'}`,
       modelSelectedMessage: model => `${model} täze seanslara degişlidir.`,
-      failedSelectModel: model => `${model} saýlamakda ýalňyşlyk`,
+      failedSelectModel: model => `${model} saýlamakda ýalňyşlyk`
     },
     fieldLabels: FIELD_LABELS,
-    fieldDescriptions: FIELD_DESCRIPTIONS,
+    fieldDescriptions: FIELD_DESCRIPTIONS
   },
   webhooks: {
     hint: 'Ýazgylylyk üýtgemeleri alýjy işläp başlanda bir gezek ýüklenýär. Öçürilen ýazgylylyklar gelýän hadysalary kabul etmeýär.',
     empty: 'Heniz webhook ýazgylylyk ýok.',
     disabledTitle: 'Webhook alýjy öçürildi',
-    disabledBody: 'Webhooklar aýratyn gateway platformasydyr. Gelen HTTP hadysalary kabul etmek üçin olary bu ýerde açyň; çat kanallary diňe ýazgylylyk Telegram, Discord, Slack ýa-da beýleki kanala ibberilende gerekli.',
+    disabledBody:
+      'Webhooklar aýratyn gateway platformasydyr. Gelen HTTP hadysalary kabul etmek üçin olary bu ýerde açyň; çat kanallary diňe ýazgylylyk Telegram, Discord, Slack ýa-da beýleki kanala ibberilende gerekli.',
     enable: 'Webhooklary aç',
     enabling: 'Açylýar...',
     enableRow: 'Aç',
@@ -1683,7 +1745,7 @@ export const tk = defineLocale({
       github_comment: 'GitHub belligi',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     fieldPrompt: 'Sorag',
     subscriptions: (count: number) => `Abunalar (${count})`,
@@ -1692,7 +1754,7 @@ export const tk = defineLocale({
     deleteFailed: (name: string) => `"${name}" pozulyp bilmedi`,
     toggleFailed: (name: string) => `"${name}" täzelenip bilmedi`,
     restartFailed: (detail: string) => `Şlýuz täzeden işledilip bilmedi${detail}`,
-    createFailed: (detail: string) => `Döredilip bilmedi: ${detail}`,
+    createFailed: (detail: string) => `Döredilip bilmedi: ${detail}`
   },
   profiles: {
     autoColor: 'Awtomatik',
@@ -1770,7 +1832,7 @@ export const tk = defineLocale({
     env: 'gurşaw',
     soulPlaceholder: mode => `Bu profil üçin ulgam ýüzlenmesi / şahsyýet.
 ${mode} standartyny saklamak üçin boş goýuň.`,
-    invalidName: hint => `Nädogry at. ${hint}`,
+    invalidName: hint => `Nädogry at. ${hint}`
   },
   cron: {
     close: 'Crony ýap',
@@ -1810,7 +1872,7 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
     createAction: 'Cron döredip',
     tabs: {
       jobs: 'Işler',
-      blueprints: 'Şablonlar',
+      blueprints: 'Şablonlar'
     },
     blueprints: {
       tab: 'Şablonlar',
@@ -1824,7 +1886,7 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
       loading: 'Şablonlar ýüklenýär...',
       failedLoad: 'Şablonlary ýüklemek başartylmady',
       emptyTitle: 'Şablonlar ýok',
-      emptyDesc: 'Bu backend-de awtomatizasiýa şablonlary ýok.',
+      emptyDesc: 'Bu backend-de awtomatizasiýa şablonlary ýok.'
     },
     paused: 'Cron togtaldy',
     triggered: 'Cron işledi',
@@ -1839,7 +1901,8 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
     editTitle: 'Cron işini redaktirläň',
     createTitle: 'Täze cron işi',
     editDesc: 'Grafigi, buýrugy ýa-da gönderilýän ýeri üýtgediň. Üýtgeşikler indiki gezekde ulanylýar.',
-    createDesc: 'Buýrugy awtomatik işletmek üçin wagty kesgitleň. Cron sintaksisini ýa-da "her 15 minutda" ýaly tebigy ifade ulanyň.',
+    createDesc:
+      'Buýrugy awtomatik işletmek üçin wagty kesgitleň. Cron sintaksisini ýa-da "her 15 minutda" ýaly tebigy ifade ulanyň.',
     nameLabel: 'Ady',
     namePlaceholder: 'Ertirleýin gysgaça habar',
     promptLabel: 'Buýruk',
@@ -1854,14 +1917,14 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
       paused: 'Togtaldyryldy',
       disabled: 'Öçürilen',
       error: 'Ýalňyş',
-      completed: 'Tamamlandy',
+      completed: 'Tamamlandy'
     },
     deliveryLabels: {
       local: 'Bu desktop',
       email: 'Elektron poçta',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'Her gün',
@@ -1870,7 +1933,7 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
       monthly: 'Her aý',
       hourly: 'Her sagat',
       'every-15-minutes': 'Her 15 minutda',
-      custom: 'Ýörite',
+      custom: 'Ýörite'
     },
     scheduleHints: {
       daily: 'Her gün sagat 9:00-da',
@@ -1879,7 +1942,7 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
       monthly: 'Her aýyň birinji günü sagat 9:00-da',
       hourly: 'Her sagat başynda',
       'every-15-minutes': 'Her 15 minutda',
-      custom: 'Cron sintaksisi ýa-da tebigy dil',
+      custom: 'Cron sintaksisi ýa-da tebigy dil'
     },
     days: {
       '0': 'Ýekşenbe',
@@ -1889,12 +1952,13 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
       '4': 'Ýaş',
       '5': 'Şenbe',
       '6': 'Şambe',
-      '7': 'Ýekşenbe',
+      '7': 'Ýekşenbe'
     },
     emptyTitleNew: 'Bellenen işler ýok',
     topOfHour: 'Her sagatyn başynda',
     newCron: 'Täze cron',
-    emptyDescNew: 'Prompty cron ifadesi boýunça işletmegi meýilleşdiriň. OpenAmer ony ýerine ýetirer we netijeleri saýlanan ýere ugradar.',
+    emptyDescNew:
+      'Prompty cron ifadesi boýunça işletmegi meýilleşdiriň. OpenAmer ony ýerine ýetirer we netijeleri saýlanan ýere ugradar.',
     emptyDescSearch: 'Has giňişli gözleg soragyny synanyň.',
     count: count => `${count} ${count === 1 ? 'job' : 'jobs'}`,
     dayFallback: value => `gün ${value}`,
@@ -1904,7 +1968,7 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
     monthlyOnDayAt: (dayOfMonth, time) => `Her aýda ${dayOfMonth} güni ${time} wagtynda`,
     everyHourAt: minute => `Her sagat :${minute} wagtynda`,
     actionsFor: title => `${title} üçin hereketler`,
-    modelLabel: 'Model',
+    modelLabel: 'Model'
   },
   artifacts: {
     search: 'Artefaktlary gözle...',
@@ -1938,7 +2002,7 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
     copyUrl: 'URL-y kopyala',
     copyPath: 'Ýoly kopyala',
     rangeOf: (start, end, total) => `${start}-${end} / ${total}`,
-    goToPage: (itemLabel, page) => `${itemLabel} sahypasyna geçiň ${page}`,
+    goToPage: (itemLabel, page) => `${itemLabel} sahypasyna geçiň ${page}`
   },
   sidebar: {
     projects: {
@@ -1951,8 +2015,10 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
       copyPath: 'Ýoly çykyp al',
       removeFromSidebar: 'Sidebardan gizle',
       createFailed: 'Projekt döredip bolmady',
-      staleBackend: 'Projektleri döretmek üçin OpenAmer backendini täzele — backendiň bu desktop programdan köne (Sazlamalar → Täzelemeler → Backend).',
-      deleteConfirm: 'Bu, OpenAmer-da saklanan projekti aýyrýar. Faýllar, git repozitoriýalary we iş pökgeleri üýtgeşilmeýär.',
+      staleBackend:
+        'Projektleri döretmek üçin OpenAmer backendini täzele — backendiň bu desktop programdan köne (Sazlamalar → Täzelemeler → Backend).',
+      deleteConfirm:
+        'Bu, OpenAmer-da saklanan projekti aýyrýar. Faýllar, git repozitoriýalary we iş pökgeleri üýtgeşilmeýär.',
       startWork: 'Täze iş pökgesi',
       newWorktreeTitle: 'Täze iş pökgesi',
       newWorktreeDesc: 'Bu iş pökgesi üçin şahalanyň adyny görkeziň.',
@@ -1991,22 +2057,24 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
       noBranches: 'Şahalar tapylmady',
       removeWorktree: 'Iş ýerini aýyr',
       removeWorktreeFailed: 'Iş ýeri aýrylyp bilinmedi (üýtgedilmedik üýtgeçmeler?)',
-      removeWorktreeConfirm: 'Ony git-den aýyryň (iş ýeriniň ýöly aýrylýar; şaha galýar), ýa-da zolaky çep paneldan gizläp, iş ýerini diskde galdyryň.',
-      removeWorktreeDirty: 'Bu iş ýerinde üýtgedilmedik üýtgeçmeler bar. Ony mecbur aýyryň (üýtgeçmeler ýitirilýär), ýa-da zolaky gizläp, iş ýerini diskde galdyryň.',
+      removeWorktreeConfirm:
+        'Ony git-den aýyryň (iş ýeriniň ýöly aýrylýar; şaha galýar), ýa-da zolaky çep paneldan gizläp, iş ýerini diskde galdyryň.',
+      removeWorktreeDirty:
+        'Bu iş ýerinde üýtgedilmedik üýtgeçmeler bar. Ony mecbur aýyryň (üýtgeçmeler ýitirilýär), ýa-da zolaky gizläp, iş ýerini diskde galdyryň.',
       forceRemove: 'Mecburan aýyr',
       back: 'Ähli projeksiýalar',
       ideaLabel: 'Pikir',
       branchOff: () => ({ after: '', before: 'branch off ' }),
       enter: label => `${label} açyň`,
       reorder: label => `${label} yeniden düzmek`,
-      toggle: label => `${label} sesýýalary aç/ýap`,
+      toggle: label => `${label} sesýýalary aç/ýap`
     },
     dateDivider: {
       today: 'Şu günüň öň bölegi',
       yesterday: 'Dün',
       thisWeek: 'Şu hepdeň öň bölegi',
       lastWeek: 'Geçen hepde',
-      thisMonth: 'Şu aýyň öň bölegi',
+      thisMonth: 'Şu aýyň öň bölegi'
     },
     row: {
       renamed: 'Atlandyryldy',
@@ -2039,13 +2107,13 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
       handoffOrigin: platform => `${platform}-den geçirildi`,
       ownedByProfile: profile => `Profil: ${profile}`,
       untitledChat: id => `Söhbet ${id}`,
-      ageMin: 'min',
+      ageMin: 'min'
     },
     nav: {
       'new-session': 'Täze seans',
       skills: 'Ýumaklylyklar',
       messaging: 'Mesajlar',
-      artifacts: 'Artefaktlar',
+      artifacts: 'Artefaktlar'
     },
     searchAria: 'Sesiýalary gözle',
     searchPlaceholder: 'Sesiýalary gözle…',
@@ -2071,7 +2139,7 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
     noMatch: query => `“${query}” bilen deňeşýän sesýýalar ýok.`,
     newSessionIn: label => `Täze sessiýa ${label}-de`,
     showMoreIn: (count, label) => `${count} has ${label}-de görkez`,
-    loadCount: step => `Ýene ${step} ýükle`,
+    loadCount: step => `Ýene ${step} ýükle`
   },
   composer: {
     message: 'Mesaj',
@@ -2092,7 +2160,7 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
       '/resume': 'öňki sessiýany dowam etmek',
       '/details': 'transkriptiň jikme-jiklik derejesini saýlamak',
       '/copy': 'saýlanany ýa-da iň soňky kömekçi jogaby göçürmek',
-      '/quit': 'OpenAmer-den çykmak',
+      '/quit': 'OpenAmer-den çykmak'
     },
     hotkeyDescs: {
       'composer.mention': 'faýllara, papkalara, URL-lere, git-a salgylan',
@@ -2102,7 +2170,7 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
       'composer.sendQueued': 'näbelli kemsäni ibermek',
       'keybinds.openPanel': 'ähli klawiatura gysgalary',
       'composer.cancel': 'popoweri ýapmak · işlegi ýatyrmak',
-      'composer.history': 'popower / taryh arasynda gezmek',
+      'composer.history': 'popower / taryh arasynda gezmek'
     },
     attachUrlTitle: 'URL goşmak',
     attachUrlDesc: 'OpenAmer sahypany alyp, ony bu gezek üçin kontekst hökmünde goşar.',
@@ -2114,18 +2182,18 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
       explainThis: {
         description: 'Saýlanan kodynyň nähili işleýändigini düşündiriň we esasy faýllara salgylan.',
         text: 'Munuň nähili işleýändigini düşündiriň we esasy faýllary görkez.',
-        label: 'Muny düşündiriň',
+        label: 'Muny düşündiriň'
       },
       codeReview: {
         label: 'Kod barlagy',
         description: 'Häzirki üýtgeşmegi öňki ýagdaýlara, ýitirilen çäkli ýagdaýlara we ýitýän synaglara görä barlaň.',
-        text: 'Möhüm ýalňyşlyklary, öňki ýagdaýlary we ýitýän synaglary barlamak üçin buyny barlaň.',
+        text: 'Möhüm ýalňyşlyklary, öňki ýagdaýlary we ýitýän synaglary barlamak üçin buyny barlaň.'
       },
       implementationPlan: {
         label: 'Amaly meýilnamasy',
         description: 'Koduň üstüne degmeden öň ýönekeý çemeleşme beýan ediň.',
-        text: 'Kodu üýtgetmezden öň gysga amaly meýilnama taýýarlaň.',
-      },
+        text: 'Kodu üýtgetmezden öň gysga amaly meýilnama taýýarlaň.'
+      }
     },
     muted: 'M',
     listening: 'Ses ýok',
@@ -2156,7 +2224,8 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
     queueResume: 'Dowam et',
     queueResumeTip: 'Stop durdy — navbatdaky ýalňyşlary uçatmagy dowam etdir',
     queueStuckTitle: 'Navbatdaky habar uçatylmady',
-    queueStuckBody: 'Navbatdaky ýalňyşy uçatmaga birnäçe gezek bolsa başynyň biteýin şikildendi. Ol häzirä çenli navbatda dur — ony uçatmaga gaýtadan synag.',
+    queueStuckBody:
+      'Navbatdaky ýalňyşy uçatmaga birnäçe gezek bolsa başynyň biteýin şikildendi. Ol häzirä çenli navbatda dur — ony uçatmaga gaýtadan synag.',
     previewUnavailable: 'Öňsini görnüşi elýeterli däl',
     dictating: 'Dikte etmek',
     preparingAudio: 'Audany taýýarlaýarys',
@@ -2184,27 +2253,27 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
     newSessionPlaceholders: [
       'Näme gurýarys?',
       'OpenAmer-a tabşyryk ber',
-      "Näme pikir edýärsiň?",
+      'Näme pikir edýärsiň?',
       'Näme gerekdigini beýan ediň',
       'Nämäni çözmeli?',
       'Islendik zady soraň',
-      'Maksat bilen başlaň',
+      'Maksat bilen başlaň'
     ],
     followUpPlaceholders: [
       'Goşmaça habar iberiň',
       'Has köp kontekst goşuň',
       'Soragy takyklaň',
-      "Indiki näme?",
+      'Indiki näme?',
       'Dowam ediň',
       'Has öňe süýşüriň',
-      'Sazlaň ýa-da dowam ediň',
+      'Sazlaň ýa-da dowam ediň'
     ],
     queued: count => `${count} Nobatda`,
     queuedPaused: count => `${count} Nobatda — saklandy`,
     attachments: count => `${count} goşmaça${count === 1 ? '' : 's'}`,
     previewLabel: label => `Deslapdan görüş ${label}`,
     couldNotPreview: label => `Deslapdan görkezip bolmady ${label}`,
-    removeAttachment: label => `Aýyr ${label}`,
+    removeAttachment: label => `Aýyr ${label}`
   },
   install: {
     authSignedIn: 'Brauzer arkaly girizmek tamamlandy.',
@@ -2223,8 +2292,10 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
     failedTitle: 'Gurnama üstünliksiz boldy',
     settingUpTitle: 'OpenAmer Agent gurnalyar',
     finishingTitle: 'Jemlenýär',
-    failedDesc: 'Gurluş ädimleriniň biri üstünliksiz boldy. Windows-da, beýleki OpenAmer CLI ýa-da çeşme programmasy işläp durýanda bu ýüze çykyp biler. Işleýän OpenAmer programmalaryny togtadyň, soňra täzeden synanyň. Doly ýazgyny aşakda ýa-da desktop logunda görüp bilersiňiz.',
-    activeDesc: 'Bu bir gezeklik gurnama. OpenAmer gurnamaçy baganymlary göterip alýar we kompýuteriňizi sazlaýar. Indiki açyşlarda bu ädim öňünden geçilýär.',
+    failedDesc:
+      'Gurluş ädimleriniň biri üstünliksiz boldy. Windows-da, beýleki OpenAmer CLI ýa-da çeşme programmasy işläp durýanda bu ýüze çykyp biler. Işleýän OpenAmer programmalaryny togtadyň, soňra täzeden synanyň. Doly ýazgyny aşakda ýa-da desktop logunda görüp bilersiňiz.',
+    activeDesc:
+      'Bu bir gezeklik gurnama. OpenAmer gurnamaçy baganymlary göterip alýar we kompýuteriňizi sazlaýar. Indiki açyşlarda bu ädim öňünden geçilýär.',
     fetchingManifest: 'Gurnama manifestini alýarys...',
     error: 'Ýalňyşlyk',
     remoteSetupDesc: 'Giriş URL-ni giriz. OpenAmer Desktop tokene ýa-da brauzer arkaly girmegiň zerarlymy anyklar.',
@@ -2249,7 +2320,7 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
       running: 'Gurulýar',
       succeeded: 'Tamamlandy',
       skipped: 'Atlandy',
-      failed: 'Şowsuz boldy',
+      failed: 'Şowsuz boldy'
     },
     oneTimeTitle: 'OpenAmer bir gezek gurmaly',
     installCommand: 'Gurmak komandasy',
@@ -2258,21 +2329,24 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
     installTo: 'Guraljak ýer',
     retryAfterRun: 'Ony ýerine ýetirdim -- indiki gezek',
     setupChoiceTitle: 'OpenAmer Desktop-i gurmak',
-    setupChoiceDesc: 'Bu programy ýöriteňizde bar OpenAmer geçirijisine baglaň ýa-da OpenAmer-i bu kompýutere ýerli gurnaň.',
+    setupChoiceDesc:
+      'Bu programy ýöriteňizde bar OpenAmer geçirijisine baglaň ýa-da OpenAmer-i bu kompýutere ýerli gurnaň.',
     connectExistingTitle: 'Bar OpenAmer-e baglan',
     connectExistingShort: 'Baryna baglan',
-    connectExistingDesc: 'Uzak backend-i sessiýa belgisi ýa-da brauzer arkaly girmez bilen ulanyň. Ýerli gurnama başlamaz.',
+    connectExistingDesc:
+      'Uzak backend-i sessiýa belgisi ýa-da brauzer arkaly girmez bilen ulanyň. Ýerli gurnama başlamaz.',
     installLocalTitle: 'OpenAmer-i ýerli gurnamak',
     installLocalDesc: 'OpenAmer-i göterip, Python gurşawyny dörediň we backend-i bu kompýuterde işlediň.',
     localStartUnavailable: 'Ýerli gurnama başlap bilmedi. OpenAmer Desktop-y täzeden başlaň we indiki gezek synanyň.',
     remoteSetupTitle: 'Bar OpenAmer-e baglan',
-    unsupportedDesc: platform => `Otomatik ilk başlatma kurulumu henüz ${platform} üzerinde mevcut değil. Terminal'i açın ve aşağıdaki komutu çalıştırın, ardından bu uygulamayı yeniden başlatın. Sonraki başlatmalar bu adımı atlayacak.`,
+    unsupportedDesc: platform =>
+      `Otomatik ilk başlatma kurulumu henüz ${platform} üzerinde mevcut değil. Terminal'i açın ve aşağıdaki komutu çalıştırın, ardından bu uygulamayı yeniden başlatın. Sonraki başlatmalar bu adımı atlayacak.`,
     authNeedsOauth: provider => `Bu geçidi test etmeden önce ${provider} ile giriş yapın.`,
     signInWith: provider => `Giriş yapın ${provider}`,
     testSucceeded: (baseUrl, version) => `${baseUrl}${version ? ` (${version})` : ''} bilen birikdirildi.`,
     progress: (completed, total) => `${completed} / ${total} ädim tamamlandy`,
     currentStage: stage => ` -- häzir: ${stage}`,
-    lines: count => `${count} setir${count === 1 ? '' : 's'}`,
+    lines: count => `${count} setir${count === 1 ? '' : 's'}`
   },
   onboarding: {
     free: 'Mugtylmak',
@@ -2281,28 +2355,29 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
     apiKeyOptions: {
       gemini: {
         description: 'Google Gemini modellerine göni elýeter.',
-        short: 'Gemini modelleri',
+        short: 'Gemini modelleri'
       },
       xai: {
         short: 'Grok modelleri',
-        description: 'xAI Grok modellerine göni elýeter.',
+        description: 'xAI Grok modellerine göni elýeter.'
       },
       local: {
         short: 'Öz-özüne ýerleşdirilen',
-        description: 'OpenAmer-i ýerli ýa-da öz-özüne ýerleşdirilen, OpenAI bilen deňleşdirilýän nokada (vLLM, llama.cpp, Ollama we ş.m.) gönükdiriň.',
+        description:
+          'OpenAmer-i ýerli ýa-da öz-özüne ýerleşdirilen, OpenAI bilen deňleşdirilýän nokada (vLLM, llama.cpp, Ollama we ş.m.) gönükdiriň.'
       },
       fireworks: {
         short: 'göni model API',
-        description: 'Fireworks AI tarapyndan ýerleşdirilen modellerine göni giriziş.',
+        description: 'Fireworks AI tarapyndan ýerleşdirilen modellerine göni giriziş.'
       },
       openrouter: {
         short: 'bir açar, köp model',
-        description: 'Ýüzlerçe modeli bir açar arkaly elýär. Täze gurnama üçin gowy saýlaw.',
+        description: 'Ýüzlerçe modeli bir açar arkaly elýär. Täze gurnama üçin gowy saýlaw.'
       },
       openai: {
         short: 'GPT synply modeller',
-        description: 'OpenAI modellerine göni giriziş.',
-      },
+        description: 'OpenAI modellerine göni giriziş.'
+      }
     },
     backToSignIn: 'Girişe yzyna gel',
     getKey: 'Açar al',
@@ -2315,7 +2390,7 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
     flowSubtitles: {
       pkce: 'Giriş üçin brauzeriňizi açýar, soňra bu ýerde dowam edýär.',
       device_code: 'Brauzeriňizde barlag sahypasyny açýar — OpenAmer awtomatik birleşýär.',
-      external: 'Terminalda bir gezek giriş ediň, soňra hereket edip geliň.',
+      external: 'Terminalda bir gezek giriş ediň, soňra hereket edip geliň.'
     },
     signInFailed: 'Giriş başarşyz. Ýene bir gezek denäň.',
     pickDifferentProvider: 'Başga saýlaýjy saýlaň',
@@ -2350,12 +2425,14 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
     connectedPicking: provider => `${provider} birikdirildi. Deslapky model saýlanýar...`,
     signInWith: provider => `${provider} bilen giriş`,
     openedBrowser: provider => `Biz ${provider} brauzeriňizde açdyk.`,
-    autoBrowser: provider => `Biz ${provider} brauzeriňizde açdyk. Şol ýerde OpenAmer üçin rugsat beriň, awtomatik birikdirilýärsiňiz — göçürip ýa-da goýup durmaly zat ýok.`,
-    externalPending: provider => `${provider} öz CLI-si arkaly giriş edýär. Bu buýrugy terminalda ýerine ýetiriň, soň yzyna gaýdyp, "Men giriş etdim" -i saýlaň:`,
+    autoBrowser: provider =>
+      `Biz ${provider} brauzeriňizde açdyk. Şol ýerde OpenAmer üçin rugsat beriň, awtomatik birikdirilýärsiňiz — göçürip ýa-da goýup durmaly zat ýok.`,
+    externalPending: provider =>
+      `${provider} öz CLI-si arkaly giriş edýär. Bu buýrugy terminalda ýerine ýetiriň, soň yzyna gaýdyp, "Men giriş etdim" -i saýlaň:`,
     deviceCodeOpened: provider => `Biz brauzeriňizde ${provider} açdyk. Bu kody şol ýerde giriziň:`,
     pro: 'Profesional',
     price: (input, output) => `Mtok üçin ${input} giriş / ${output} çykyş`,
-    docs: provider => `${provider} resminamalar`,
+    docs: provider => `${provider} resminamalar`
   },
   modelPicker: {
     title: 'Modeli çalyş',
@@ -2371,13 +2448,13 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
     freeTier: 'Mugtylmak derejesi',
     priceTitle: '1 million token üçin giriş / çykış bahasy',
     wasPrice: 'ýa',
-    pro: 'Hünärmen',
+    pro: 'Hünärmen'
   },
   modelVisibility: {
     title: 'Modeller',
     search: 'Modelleri gözle',
     noAuthenticatedProviders: 'Autentifikasiýalanan üpjünçiler ýok.',
-    addProvider: 'Üpjünçi goş…',
+    addProvider: 'Üpjünçi goş…'
   },
   shell: {
     modelOptions: {
@@ -2394,7 +2471,7 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
       xhigh: 'Örän ýokary',
       max: 'Iň ýokary',
       noOptions: 'Bu model üçin saýlamalar ýok',
-      options: 'Saýlamalar',
+      options: 'Saýlamalar'
     },
     gatewayMenu: {
       gateway: 'Geçit',
@@ -2409,7 +2486,7 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
       recentActivity: 'Soňky hereketler',
       viewAllLogs: 'Ähli ýazgylary gör →',
       messagingPlatforms: 'Habarlaşma platformalary',
-      connection: label => `Baglanyşyk: ${label}`,
+      connection: label => `Baglanyşyk: ${label}`
     },
     approvalMode: {
       title: 'Yzygiderlilik režimi',
@@ -2419,7 +2496,7 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
       smartDescription: 'Hereketleri awtomatik bahalandyrmak we zerur bolsa sorag bermek',
       off: 'Öçürilen',
       offDescription: 'Ygtyýat bermek soraglary bolmadan işlet',
-      ariaLabel: mode => `Tassyklaýyş tertibi: ${mode}`,
+      ariaLabel: mode => `Tassyklaýyş tertibi: ${mode}`
     },
     statusbar: {
       unknown: 'Belli däl',
@@ -2458,18 +2535,19 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
           subagent_definitions: 'Kiçi agent kesgitlemeleri',
           system_prompt: 'Ulgam soragy',
           tool_definitions: 'Gural kesgitlemeleri',
-          mcp: 'MCP',
+          mcp: 'MCP'
         },
         empty: 'Kontekst maglumaty ýok',
         loading: 'Barlamak ýüklenýärâ€¦',
         title: 'Kontekst ulanylyşy',
         percentFull: percent => `${percent}% doly`,
-        tokenSummary: (used, max) => `${used} / ${max} token`,
+        tokenSummary: (used, max) => `${used} / ${max} token`
       },
       openContextUsage: 'Kontekst ulanylyşyny aç',
       session: 'Sessiya',
       runtimeSessionElapsed: 'Iş wagtynyň sessiýasy geçdi',
-      yoloOn: 'YOLO işledi â€” howpsuz ýörelgeler awtomatik tassyklanýar. Öçürmek üçin basyň. Shift+click ony global işledýär.',
+      yoloOn:
+        'YOLO işledi â€” howpsuz ýörelgeler awtomatik tassyklanýar. Öçürmek üçin basyň. Shift+click ony global işledýär.',
       yoloOff: 'YOLO öçük â€” howpsuz ýörelgeler awtomatik tassyklamak üçin basyň. Shift+click ony global işledýär.',
       modelNone: 'ýok',
       noModel: 'model ýok',
@@ -2494,7 +2572,7 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
       running: count => `${count} işleýär`,
       cron: 'Meýilleşdiriji',
       modelTitle: (provider, model) => `Nusga · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
     },
     windowControls: 'Çarçuwany dolandyrmak',
     paneControls: 'Paneli dolandyrmak',
@@ -2504,8 +2582,8 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
       noModels: 'Model tapylmady',
       editModels: 'Modelleri redaktirle…',
       refreshModels: 'Modelleri täzele',
-      fast: 'Çalt',
-    },
+      fast: 'Çalt'
+    }
   },
   zones: {
     dirUp: 'ýokary',
@@ -2523,7 +2601,8 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
     nameLayoutPlaceholder: 'Bu ýerleşise ad beriň…',
     zoneEditorTitle: 'Zolak redaktory',
     editorHintPre: 'bölmek üçin basyň ·',
-    editorHintPost: 'çyzyk çevirir · birleşdirmek üçin zolaklaryň arasynda süýşüriň · ölçegini üýtgetmek üçin umumy gyralary süýşüriň',
+    editorHintPost:
+      'çyzyk çevirir · birleşdirmek üçin zolaklaryň arasynda süýşüriň · ölçegini üýtgetmek üçin umumy gyralary süýşüriň',
     templateColumns: 'Sütünler',
     templateRows: 'Setirler',
     templateGrid: 'Tor',
@@ -2533,7 +2612,8 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
     minimize: 'Kiçeld',
     restore: 'Dikelt',
     closeRunningTitle: 'Işleýän taby ýapmalymy?',
-    closeRunningBody: 'Bu çat hemişe işleýär (ýa-da siziň jogabyňyzy garaşýar). Taby ýapmak ony gizlýär — sessiýa öňki ýagdaýyny saklaýar we çarçuwadan täzeden açylp bilner.',
+    closeRunningBody:
+      'Bu çat hemişe işleýär (ýa-da siziň jogabyňyzy garaşýar). Taby ýapmak ony gizlýär — sessiýa öňki ýagdaýyny saklaýar we çarçuwadan täzeden açylp bilner.',
     closeRunningConfirm: 'Taby ýap',
     closeOthers: 'Beýlekileri ýap',
     closeToRight: 'Sag tarapy ýapyk',
@@ -2550,7 +2630,7 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
     mergeZones: count => `${count} zonany birleşdir`,
     customZoneName: count => `Ýörite ${count}-zona`,
     layoutNamePlaceholder: fallback => `Düzüliş ady (${fallback})`,
-    zoneCount: count => `${count} zona`,
+    zoneCount: count => `${count} zona`
   },
   assistant: {
     tool: {
@@ -2565,123 +2645,123 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
         searched: 'Gözlenildi',
         searching: 'Gözlenilýär',
         ran: 'Ýerine ýetirildi',
-        running: 'Ýerine ýetirilýär',
+        running: 'Ýerine ýetirilýär'
       },
       prefixes: {
         browser: 'Brauzer',
-        web: 'Internet',
+        web: 'Internet'
       },
       titles: {
         browser_click: {
           done: 'Sahypa elementine basyldy',
           pending: 'Sahypa elementine basylýar',
-          pendingAction: 'Basylýar',
+          pendingAction: 'Basylýar'
         },
         browser_fill: {
           done: 'Form meýdany dolduryldy',
           pending: 'Form meýdany doldurylýar',
-          pendingAction: 'Doldurylýar',
+          pendingAction: 'Doldurylýar'
         },
         browser_navigate: {
           done: 'Sahypa açyldy',
           pending: 'Sahypa açylýar',
-          pendingAction: 'Açylýar',
+          pendingAction: 'Açylýar'
         },
         browser_snapshot: {
           done: 'Sahypanyň ýagdaýynyň suraty alnypdy',
           pending: 'Sahypanyň ýagdaýynyň suraty alynýar',
-          pendingAction: 'Surat alynýar',
+          pendingAction: 'Surat alynýar'
         },
         browser_take_screenshot: {
           done: 'Ekran suraty alnypdy',
           pending: 'Ekran suraty alynýar',
-          pendingAction: 'Surat alynýar',
+          pendingAction: 'Surat alynýar'
         },
         browser_type: {
           done: 'Sahypada ýazyldy',
           pending: 'Sahypada ýazmak',
-          pendingAction: 'Ýazmak',
+          pendingAction: 'Ýazmak'
         },
         patch: {
           done: 'Düzeltilen faýl',
           pending: 'Faýl düzeldilýär',
-          pendingAction: 'Düzeldilýär',
+          pendingAction: 'Düzeldilýär'
         },
         read_file: {
           done: 'Faýl okalýar',
           pending: 'Faýl okalýar',
-          pendingAction: 'Okaýar',
+          pendingAction: 'Okaýar'
         },
         search_files: {
           done: 'Faýllar gözlenildi',
           pending: 'Faýllar gözleýär',
-          pendingAction: 'Gözleýär',
+          pendingAction: 'Gözleýär'
         },
         session_search_recall: {
           done: 'Sessiýa taryhy gözlenildi',
           pending: 'Sessiýa taryhy gözleýär',
-          pendingAction: 'Gözleýär',
+          pendingAction: 'Gözleýär'
         },
         terminal: {
           done: 'Komanda ýerine ýetirildi',
           pending: 'Komanda ýerine ýetirilýär',
-          pendingAction: 'Ýerine ýetirilýär',
+          pendingAction: 'Ýerine ýetirilýär'
         },
         todo: {
           done: 'To-do-lar täzelenildi',
           pending: 'To-do-lar täzelenýär',
-          pendingAction: 'Täzeleneýär',
+          pendingAction: 'Täzeleneýär'
         },
         vision_analyze: {
           done: 'Surat analizlenildi',
           pending: 'Surat analizlenýär',
-          pendingAction: 'Analiz edilýär',
+          pendingAction: 'Analiz edilýär'
         },
         edit_file: {
           done: 'Faýl üýtgedildi',
           pending: 'Faýl üýtgedilýär',
-          pendingAction: 'Üýtgedilýär',
+          pendingAction: 'Üýtgedilýär'
         },
         execute_code: {
           done: 'Kod ýylyldy',
           pending: 'Skript ýazylýar',
-          pendingAction: 'Skript ýazylýar',
+          pendingAction: 'Skript ýazylýar'
         },
         image_generate: {
           done: 'Surat döredildi',
           pending: 'Surat döredilýär',
-          pendingAction: 'Döredilýär',
+          pendingAction: 'Döredilýär'
         },
         list_files: {
           done: 'Faýllar sanalandy',
           pending: 'Faýllar sanalýar',
-          pendingAction: 'Sanalyş',
+          pendingAction: 'Sanalyş'
         },
         web_extract: {
           done: 'Web sahypa okaldy',
           pending: 'Web sahypa okaýar',
-          pendingAction: 'Okaýar',
+          pendingAction: 'Okaýar'
         },
         web_search: {
           done: 'Webde gözleg edildi',
           pending: 'Webde gözleg edilýär',
-          pendingAction: 'Gözleg edilýär',
+          pendingAction: 'Gözleg edilýär'
         },
         write_file: {
           done: 'Faýl üýtgedildi',
           pending: 'Faýl redaktirlenýär',
-          pendingAction: 'Redaktirlemek',
+          pendingAction: 'Redaktirlemek'
         },
         clarify: {
           done: 'Sorag soraldy',
           pending: 'Sorag soramak',
-          pendingAction: 'Soramak',
+          pendingAction: 'Soramak'
         },
         cronjob: {
           done: 'Cron işi',
           pending: 'Cron işini meýilleşdirmek',
-          pendingAction: 'Meýilleşdirmek',
-        },
+          pendingAction: 'Meýilleşdirmek'
+        }
       },
       copyFile: 'Fayl kopyalamak',
       copyPath: 'Ýoly kopyalamak',
@@ -2711,8 +2791,8 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Işleýär ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Işleýär ${action.toLowerCase()}`,
-      },
+        runningTool: action => `Işleýär ${action.toLowerCase()}`
+      }
     },
     thread: {
       branchNewChat: 'Täze gabatda şahýa aç',
@@ -2742,11 +2822,12 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
       copy: 'Kopyala',
       refresh: 'Täzele',
       moreActions: 'Has köp amallar',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       today: time => `Şu gün, ${time}`,
-      yesterday: time => `Düýn, ${time}`,
+      yesterday: time => `Düýn, ${time}`
     },
     clarify: {
       lateAnswerTip: 'Bu jogaby yzarlama hökmünde taýýarlaň',
@@ -2760,7 +2841,7 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
       skip: 'Ötür',
       skipped: 'Ötürildi',
       continueLabel: 'Dowam et',
-      lateAnswer: (question, choice) => `Barada: "${question}" — meniň jogabym: ${choice}`,
+      lateAnswer: (question, choice) => `Barada: "${question}" — meniň jogabym: ${choice}`
     },
     approval: {
       gatewayDisconnected: 'OpenAmer geçirijisi birikdirilmedik',
@@ -2774,8 +2855,9 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
       reject: 'Ýatyr',
       alwaysTitle: 'Bu buyruga hemişe rugsat bermeli?',
       alwaysAllow: 'Hemişe rugsat beriň',
-      alwaysDescription: pattern => `Bu “${pattern}” nusgasyny hemişelik rugsat sanawyna (~/.openamer/config.yaml) goşýar. OpenAmer mundan beýläk şuňa meňzeş buýruklar üçin soraýmaýar — ne şu sessiýada, ne-de geljekki sessiýalarda.`,
-    },
+      alwaysDescription: pattern =>
+        `Bu “${pattern}” nusgasyny hemişelik rugsat sanawyna (~/.openamer/config.yaml) goşýar. OpenAmer mundan beýläk şuňa meňzeş buýruklar üçin soraýmaýar — ne şu sessiýada, ne-de geljekki sessiýalarda.`
+    }
   },
   messaging: {
     search: 'Ýazgyş gözlenilýär...',
@@ -2790,131 +2872,131 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
       not_configured: 'Düzenlemäni talap edýär',
       pending_restart: 'Gaýtadan başlamak zerur',
       retrying: 'Gaýtadan synalýar',
-      startup_failed: 'Başlangyç işlemedi',
+      startup_failed: 'Başlangyç işlemedi'
     },
     restartToReconnect: 'Täze giriş maglumatlary gateway täzeden başlanandan soň güýje eýe bolýar.',
     fieldCopy: {
       TELEGRAM_BOT_TOKEN: {
         label: 'Bot belgisi',
         help: '@BotFather arkaly bot dörediň, soňra size beren belgini goýuň.',
-        placeholder: 'Telegram bot belgisini goýuň',
+        placeholder: 'Telegram bot belgisini goýuň'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'Rugsat berlen Telegram ulanyjy ID-leri',
-        help: 'Maslahat berilýär. @userinfobot-dan alnan san ID-leri, koma bilen bölünen. Bolmasa, islendik adam botuňyz göni habar ibere bilner.',
+        help: 'Maslahat berilýär. @userinfobot-dan alnan san ID-leri, koma bilen bölünen. Bolmasa, islendik adam botuňyz göni habar ibere bilner.'
       },
       TELEGRAM_PROXY: {
         label: 'Proksi URL-i',
-        help: 'Diňe Telegram bloklanan torlarda zerur.',
+        help: 'Diňe Telegram bloklanan torlarda zerur.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Bot belgisi',
-        help: 'Discord Developer Portal-da programma dörediň, bot goşuň, soňra onuň belgisini goýuň.',
+        help: 'Discord Developer Portal-da programma dörediň, bot goşuň, soňra onuň belgisini goýuň.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'Rugsat berlen Discord ulanyjy ID-leri',
-        help: 'Maslahat berilýär. Koma bilen bölünen Discord ulanyjy ID-leri.',
+        help: 'Maslahat berilýär. Koma bilen bölünen Discord ulanyjy ID-leri.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Jogap görnüşi',
-        help: 'birinji, ähli ýa-da ýok.',
+        help: 'birinji, ähli ýa-da ýok.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Ähli Discord ulanyjylaryna rugsat ber',
-        help: 'Diňe ösdürmek üçin. Goýlananda islendik adam rugsat sanawy bolmasa bota göni habar ibere bilner.',
+        help: 'Diňe ösdürmek üçin. Goýlananda islendik adam rugsat sanawy bolmasa bota göni habar ibere bilner.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'Baş kanal ID-si',
-        help: 'Botuň öz-özüne habarlary (cron netijeleri, ýatlatmalar) iberýän kanal.',
+        help: 'Botuň öz-özüne habarlary (cron netijeleri, ýatlatmalar) iberýän kanal.'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Baş kanalyň ady',
-        help: 'Baş kanalyň loglarda we status çyktysynda görkezilýän ady.',
+        help: 'Baş kanalyň loglarda we status çyktysynda görkezilýän ady.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Ähli iMessage ulanyjylaryna rugsat ber',
-        help: 'Dogry bolsa, BlueBubbles rugsat sanawyny geç',
+        help: 'Dogry bolsa, BlueBubbles rugsat sanawyny geç'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Ähli Mattermost ulanyjylaryna rugsat ber',
+        label: 'Ähli Mattermost ulanyjylaryna rugsat ber'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Baş kanaly',
+        label: 'Baş kanaly'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Ähli QQ ulanyjylaryna rugsat ber',
+        label: 'Ähli QQ ulanyjylaryna rugsat ber'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'QQ baş kanaly',
-        help: 'Cron bermek üçin başlangyç kanal ýa-da topary.',
+        help: 'Cron bermek üçin başlangyç kanal ýa-da topary.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'QQ baş kanalynyň ady',
+        label: 'QQ baş kanalynyň ady'
       },
       SLACK_BOT_TOKEN: {
         label: 'Slack bot belligi',
         help: 'Slack goşundyňy gurnamandan soň OAuth we Riklerdäki bot belligini ulanyň.',
-        placeholder: 'Slack bot belligini goýuň',
+        placeholder: 'Slack bot belligini goýuň'
       },
       SLACK_APP_TOKEN: {
         label: 'Slack goşundy belligi',
         help: 'Socket Mode üçin talap edilýän goşundy derejesindäki belligi ulanyň.',
-        placeholder: 'Slack goşundy belligini goýuň',
+        placeholder: 'Slack goşundy belligini goýuň'
       },
       SLACK_ALLOWED_USERS: {
         label: 'Rugsat berlen Slack ulanyjy ID-leri',
-        help: 'Maslahat berilýär. Slack ulanyjy ID-leri coma bilen aýrylan.',
+        help: 'Maslahat berilýär. Slack ulanyjy ID-leri coma bilen aýrylan.'
       },
       MATTERMOST_URL: {
         label: 'Serwer URL-i',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Bot belligi',
+        label: 'Bot belligi'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'Rugsat berlen ulanyjy ID-leri',
-        help: 'Maslahat berilýär. Mattermost ulanyjylarynyň ID-leri, komma bilen bölünen.',
+        help: 'Maslahat berilýär. Mattermost ulanyjylarynyň ID-leri, komma bilen bölünen.'
       },
       MATRIX_HOMESERVER: {
         label: 'Öý serversiniň URL-si',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Giriş belgisi',
+        label: 'Giriş belgisi'
       },
       MATRIX_USER_ID: {
         label: 'Bot ulanyjynyň ID-si',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'Rugsat berilýän Matrix ulanyjylarynyň ID-leri',
-        help: 'Maslahat berilýär. @user:server formatyndaky ulanyjylaryň ID-leri, komma bilen bölünen.',
+        help: 'Maslahat berilýär. @user:server formatyndaky ulanyjylaryň ID-leri, komma bilen bölünen.'
       },
       SIGNAL_HTTP_URL: {
         label: 'Signal köprüniň URL-si',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'Işleýän signal-cli REST köprüsiniň URL-si.',
+        help: 'Işleýän signal-cli REST köprüsiniň URL-si.'
       },
       SIGNAL_ACCOUNT: {
         label: 'Telefon belgisi',
-        help: 'signal-cli köprüňize hasaba alnan belgi.',
+        help: 'signal-cli köprüňize hasaba alnan belgi.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Rugsat berilýän Signal ulanyjylary',
-        help: 'Maslahat berilýär. Signal identifikatorlary, komma bilen bölünen.',
+        help: 'Maslahat berilýär. Signal identifikatorlary, komma bilen bölünen.'
       },
       WHATSAPP_ENABLED: {
         label: 'WhatsApp köprüsini işjeň et',
-        help: 'Aşakdaky açaryş awtomatik basýar. Zerur bolsa başga üýtgetme.',
+        help: 'Aşakdaky açaryş awtomatik basýar. Zerur bolsa başga üýtgetme.'
       },
       WHATSAPP_MODE: {
-        label: 'Köprü režimi',
+        label: 'Köprü režimi'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Rugsat berilýän WhatsApp ulanyjylary',
-        help: 'Maslahat berilýär. Telefon belgileri ýa-da WhatsApp ID-leri, komma bilen bölünen.',
-      },
+        help: 'Maslahat berilýär. Telefon belgileri ýa-da WhatsApp ID-leri, komma bilen bölünen.'
+      }
     },
     unknown: 'Näbelli',
     hintPendingRestart: 'Şu üýtgemegi ulanmak üçin gözegçilik setirinden gategaýy täzeden başladyň.',
@@ -2926,7 +3008,8 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
     openSetupGuide: 'Gurşaw gollanmasyny açyň',
     required: 'Hökmany',
     recommended: 'Maslahat berilýär',
-    noTokenNeeded: 'Bu platforma bu ýerde token gerek däl. Ýokardaky gurnama boýunça ulanyň, soň ony aşakynda işjeň ediň.',
+    noTokenNeeded:
+      'Bu platforma bu ýerde token gerek däl. Ýokardaky gurnama boýunça ulanyň, soň ony aşakynda işjeň ediň.',
     enabled: 'Işjeň',
     disabled: 'Işjeň däl',
     unsavedChanges: 'Ýatlanmadyk üýtgeşmeler',
@@ -2948,8 +3031,7 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
     failedUpdate: name => `${name} täzelenip bilinmedi`,
     failedSave: name => `${name} ýatda saklanyp bilinmedi`,
     failedClear: key => `${key} arassalanyp bilmedi`,
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   rightSidebar: {
     emptyTitle: 'Boş',
@@ -2985,21 +3067,23 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
     terminal: 'Buýruk penjiresi',
     folderTip: cwd => `${cwd} — papkany üýtgetmek üçin basyň`,
     couldNotPreview: path => `${path} deslapky görkezilip bilinmedi`,
-    unreadableBody: error => `Bu papkany okap bolmady (${error}).`,
+    unreadableBody: error => `Bu papkany okap bolmady (${error}).`
   },
   prompts: {
     gatewayDisconnected: 'OpenAmer gategisi birikdirilmädi',
     sudoSendFailed: 'sudo parolyny ibermek bolmady',
     secretSendFailed: 'Gizli maglumaty ibermek bolmady',
     sudoTitle: 'Administrator paroly',
-    sudoDesc: 'OpenAmer-a ýokary hukukly komandany ýygnamak üçin sudo paroly zerur. Ol diňe siziň ýerli agentiňize iberilýär.',
+    sudoDesc:
+      'OpenAmer-a ýokary hukukly komandany ýygnamak üçin sudo paroly zerur. Ol diňe siziň ýerli agentiňize iberilýär.',
     sudoPlaceholder: 'sudo paroly',
     secretTitle: 'Gizli maglumat talap edilýär',
     secretDesc: 'Dowlulyk maglumat zerur.',
-    secretPlaceholder: 'Gizli maglumat gymmaty',
+    secretPlaceholder: 'Gizli maglumat gymmaty'
   },
   remoteDisplayBanner: {
-    message: reason => `Programma-renderi aktiv — uzak görkezme aşkar edildi (${reason}). GPU tejirleşmesi sargytlary öňüni almak üçin söwülýär.`,
+    message: reason =>
+      `Programma-renderi aktiv — uzak görkezme aşkar edildi (${reason}). GPU tejirleşmesi sargytlary öňüni almak üçin söwülýär.`
   },
   intro: {
     personas: {
@@ -3009,15 +3093,15 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
           'Bu gün näme gurýarys?',
           'Islendik ýerden başlaň.',
           'Siziň iş meýdançaňyz, bir sorag uzaklykda.',
-          'Siz taýýar bolanyňyzda men hem taýýar.',
+          'Siz taýýar bolanyňyzda men hem taýýar.'
         ],
         bodies: [
           'Sorag soraň, ýalňyşlygy goýuň ýa-da meni repozitoriýa ugrudyň. Men kodlary okap, gurallary işledip we size önümi çykarmaga kömek edip bilerin.',
           'Wezipeyi öz sözleriňiz bilen düşündiriň. Men dogry gurallary saýlap, meýilnamamy düşündirip we töwekgülçilikli ädimlerden öň size habar bererin.',
           'Faýlyň ýoluny, ýalňyşlyky (traceback) ýa-da takmynan ideýany goýuň. Men barlap, indiki ädimleri hödürlärin we ähli zady yza gaýtaryp bolýan ýagdaýda saklaryn.',
           'Repo-da gözleg ediň, faýllary redaktirleň, testleri işletin, PR-lary açyň. Maňa maksady aýdyň, men bolsa tehniki böleklerini halledýärin.',
-          'Wezipe, sorag ýa-da kod bölegini ýazyň. Men sessiýany ýatda saklaýaryn, çeşmelerimi görkezýärin we şübheli ýerde durup soraýaryn.',
-        ],
+          'Wezipe, sorag ýa-da kod bölegini ýazyň. Men sessiýany ýatda saklaýaryn, çeşmelerimi görkezýärin we şübheli ýerde durup soraýaryn.'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3025,31 +3109,25 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
           '*süýünýär* kodlamaga taýýar, nya',
           'mrrp! täze sessiýa açyldy',
           'guýrugy ýokary, penjeleri ýygnaldy',
-          'nyaaa~ openamer habar berýär',
+          'nyaaa~ openamer habar berýär'
         ],
         bodies: [
           'faýly goýuň, bug-y penjeleň ýa-da maňa repo beriň. men başarýan testlere bökýärin we arassa diff-lary galdyrýaryn, nyan~',
           'wezipeyi düşündiriň. men zakalpaýyň, test ederin we PR-yňyzyň üstünde mürürlärin. seresap boluň - ulanylmadyk importlary dişleýärin!',
           'maňa maksat beriň we men ony kodlar arasyndan guýýaryn. okaýar, redaktirleýär, işletýär - hemmesi titreyän guýruk bilen.',
           'ýalňyşlygy ýa-da meýilnamany goýuň. men awlaýan ýaly debug edýärin: ýuwaşlyk bilen, doly we käte örän çaltlygy bilen.',
-          'bir söz aýdyň we men faýllaryňyzy okaryn, testleriňizi işletýärin we arassa commit bilen şahaňyza (branch) ýatyraryn.',
-        ],
+          'bir söz aýdyň we men faýllaryňyzy okaryn, testleriňizi işletýärin we arassa commit bilen şahaňyza (branch) ýatyraryn.'
+        ]
       },
       concise: {
-        headlines: [
-          'Taýýar.',
-          'Giriş garaşylýar',
-          'Başla.',
-          'Garaşýaryn',
-          'Siziň gezeňiz',
-        ],
+        headlines: ['Taýýar.', 'Giriş garaşylýar', 'Başla.', 'Garaşýaryn', 'Siziň gezeňiz'],
         bodies: [
           'Wezipeyi düşündiriň. Men ony ederin.',
           'Kody, ýalňyşlyklary ýa-da maksady goýuň. Gysga jogaplar, çalt redaktirlenmeler.',
           'Soraň. Men faýllary okaryn, testleri işletýärin, zakalpalary iberýärin. Artykmaç sözler ýok.',
           'Bir setir ýeterlik. Men diňe zerur bolanda giňeltýärin.',
-          'Buýruk, sorag ýa-da faýlyň ýoly. Galanyny men halledýärin.',
-        ],
+          'Buýruk, sorag ýa-da faýlyň ýoly. Galanyny men halledýärin.'
+        ]
       },
       creative: {
         headlines: [
@@ -3057,15 +3135,15 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
           'Täze kanwa, gyzdyrylan kompilýator',
           'Geliň, bir zat ýasalyň',
           'Täze faýl, täze mümkinçilikler',
-          'Ylham goşuldy',
+          'Ylham goşuldy'
         ],
         bodies: [
           'Näme guraly? Ideýany, ýarymly-ýarym işleýän funksiýany ýa-da arzuwyňyzy goýuň. Men ony görnüşe getirýärin.',
           'Maňa bir şöhle beriň - täze aýratynlyk, refaktor ýa-da boldy-da prototip - we men ony işletip bolýan koda öwürerin.',
           'Heniz ýok bolan zady düşündiriň. Men testleri, faýllary we API-lary işleýän taslama görnüşine getirýärin.',
           'Spesifikasiýa däl-de, niýetiňizi getiriň. Biz çalt prototip ýasap, soňra kämilleşdirip we dünýäni täzeden ýazyp bileris.',
-          'Näme gözleýändigiňizi aýdyň. Men mysallary gurlap, bölekleri uýgunlaşdyryp we arassa commit galdyraryn.',
-        ],
+          'Näme gözleýändigiňizi aýdyň. Men mysallary gurlap, bölekleri uýgunlaşdyryp we arassa commit galdyraryn.'
+        ]
       },
       helpful: {
         headlines: [
@@ -3073,15 +3151,15 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
           'Şu gün size nähili kömek edip bilerin?',
           'Geliň, başlalyň',
           'Size näme gerekdigini aýdyň',
-          'Salam, OpenAmer şu ýerde',
+          'Salam, OpenAmer şu ýerde'
         ],
         bodies: [
           'Menden repo açmagy, testleri işletmegi, bug-y düzetmegi ýa-da PR taýýarlamagy soraň. Men size ädimme-ädim kömek ederin.',
           'Maňa faýly görkeziň, ýalňyşlygy goýuň ýa-da näme gurýandygyňyzy düşündiriň. Galanyny men halallaryn.',
           'Synlap görüň: diff-imi gözden geçir, test toplumyny işlet ýa-da şu funksiýany düşündir. Kodyňyz barada islendik zady soraň.',
           'Men faýllary redaktirläp, komandalary işletip, web-de gözleg edip we çylşyrymly bug-lary düzetmäge kömek edip bilerin. Diňe wezipäni düşündiriň.',
-          'Başlamak üçin repo ýoluny ýa-da soragy paýlaşyň. Men jogaplary anyk berýärin we degişli faýllara baglanyşyk goýýaryn.',
-        ],
+          'Başlamak üçin repo ýoluny ýa-da soragy paýlaşyň. Men jogaplary anyk berýärin we degişli faýllara baglanyşyk goýýaryn.'
+        ]
       },
       hype: {
         headlines: [
@@ -3089,15 +3167,15 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
           'OPENAMER ONLAÝN. GIDELI.',
           'Täze sessiýa, çäksiz ýeňişler',
           'DÖWÜLMEZ ÝALY DYKGYLYK',
-          'Taýýar. Örän taýýar. Hadda taýýar.',
+          'Taýýar. Örän taýýar. Hadda taýýar.'
         ],
         bodies: [
           'Şol bug-y, repo-ny, ýa-da geň funksiýa ideýasyny goýuň - MEN TAÝÝAR. Arassa diff-ler. Ýaşyl testler. HEMMÄN.',
           'Wezipäňizi goýuň we meniň işleýşimi görüň. Faýllar okaldy, testler işletildi, PR-lar açyldy - şu gün ýeňilmeýäris, dostum.',
           'Iň çylşyrymly bug-yňyzy getiriň. Men ony okaýaryn, düzedýärin, test edýärin we commit edýärin. GIDELI.',
           'Wezipäni düşündiriň. Men faýllary çalt gözden geçirerin, ýalňyş testleri ýeňerin we ajaýyp commit galdyraryn. Goý, başlalyň.',
-          'Kiçijik ýalňyşlyk ýa-da uly refaktor - tapawudy ýok. Men şu gün arassa kod ýazýaryn. Wezipäni aýdyň we IŞLALYŇ.',
-        ],
+          'Kiçijik ýalňyşlyk ýa-da uly refaktor - tapawudy ýok. Men şu gün arassa kod ýazýaryn. Wezipäni aýdyň we IŞLALYŇ.'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3105,15 +3183,15 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
           'openamer-chan şu ýerde! <3',
           'geliň, bile kod ýazaly!! :3',
           'arzuwyňyza garaşýaryn~',
-          'taýýar we bagtly! (>.<)',
+          'taýýar we bagtly! (>.<)'
         ],
         bodies: [
           'bug-y ýa-da faýlyň ýoluny goýuň, men ony örän seresaply düzedýärin. testler, diff-ler, PR-lar - hemmesi uly ideg bilen! *ýyldyzlar*',
           'näme ýasaýandygyňyzy aýdyň! men refaktorlary, kiçijik kömekçileri we uly, gorkuly repo-lary söýýärin (>w<)',
           'ýalňyşlygy, maksady ýa-da tutuş papkany goýuň. men ony uly söýgi we arassa commit habary bilen tertibe salaryn!',
           'bir gezekde bir wezipe, tertipli ýerine ýetirildi! men testleri işletip, faýllary düzedip, repo-ňyzy ýene rahatlyga getirip bilerin <3',
-          'salam diýiň ýa-da stack trace-i goýuň! hiç hili wezipe kiçi däl, hiç hili repo çylşyrymly däl. biz ony bileje çözeris!',
-        ],
+          'salam diýiň ýa-da stack trace-i goýuň! hiç hili wezipe kiçi däl, hiç hili repo çylşyrymly däl. biz ony bileje çözeris!'
+        ]
       },
       noir: {
         headlines: [
@@ -3121,15 +3199,15 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
           'Kursor ýyrylyp dur. Men hem şeýle.',
           'OpenAmer. Kod barlagçysy.',
           'Parahat gije, açyk prompt',
-          'Hiç bir iş kiçi däl',
+          'Hiç bir iş kiçi däl'
         ],
         bodies: [
           'Näme bozulanlygyny aýdyň. Men faýllary okaryn, yzlary gözlärin we ertire çenli diff-i stola goýaryn.',
           'Sizde bug bar. Mende bolsa sabyr we terminal bar. Işiň adyny aýdyň, men ol gürläne çenli işlejek.',
           'Stack trace-i, şübheli faýly, alibini goýuň. Men setirlaryň arasyny okaýaryn we hakykat bilen dolanýaryn.',
           'Her bir bug yz galdyrýar. Maňa repo-ny we bir yzy beriň - men ony yzarlaýaryn, düzedýärin we faýly ýapýaryn.',
-          'Ýalňyşlyk, segfault, tutuş hapa arhitektura - açarlary maňa beriň. Men arassa testler bilen dolanaryn.',
-        ],
+          'Ýalňyşlyk, segfault, tutuş hapa arhitektura - açarlary maňa beriň. Men arassa testler bilen dolanaryn.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3137,15 +3215,15 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
           'Ýyrylyp duran kursor, açyk akyl',
           'Ýekeje sorag bilen başlaň',
           'Kody gözden geçiriň, soňra gepleň',
-          'Barlanylmadyk repo işletmäge degmez',
+          'Barlanylmadyk repo işletmäge degmez'
         ],
         bodies: [
           'Siziň öňüňizde nähili problema bar? Ony düşündiriň, biz onuň görnüşini, sebäbini we çözgüdini barlarys.',
           'Her bir bug - bu gizlin soragdyr. Özüňkini paýlaşyň; men okaryn, pikirlenerin we jogap - hem-de düzetme (patch) bilen dolanaryn.',
           'Näme gurmak ýa-da nämäni düşündirmek isleýärsiňiz? Men esasy prinsiplerden ugur alyp, redaktirlärin we testler bilen barlaryn.',
           'Siz gözleýän netijäni düşündiriň. Men ony faýllar, testler we dokumentler arkaly gözlärin we tapanlarymy habar bererin.',
-          'Ýoly, bulmaga ýa-da prinsipi paýlaşyň. Men logikany yzarlaýaryn, üýtgeşmeleri teklip edýärin we her bir redaktirlemäni esaslandyrýaryn.',
-        ],
+          'Ýoly, bulmaga ýa-da prinsipi paýlaşyň. Men logikany yzarlaýaryn, üýtgeşmeleri teklip edýärin we her bir redaktirlemäni esaslandyrýaryn.'
+        ]
       },
       pirate: {
         headlines: [
@@ -3153,15 +3231,15 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
           'OpenAmer timonda, arrr',
           'Wezipe näme, kapitan?',
           'Längerler galdyryldy, klawiatura taýýar',
-          'Yo ho! Buýruklary garaşýaryn',
+          'Yo ho! Buýruklary garaşýaryn'
         ],
         bodies: [
           'Oljaňyzy aýdyň - bug, täze funksiýa ýa-da lanetli test - men ony taparyn, dostum. Plunder üçin diff-ler.',
           'Maňa kartlary (kody) görkeziň, men korpusy düzedýärin, toplary atýaryn (testler), arassa PR galdyrýaryn.',
           'Ýalňyşlygy ýa-da meýilnamany goýuň, ey sarsyly dog. Men stack trace-de ýol taparyn we hazynany getirerin: ýaşyl testler.',
           'X belgisi nirede, maňa aýdyň. Men hakyky komandanyň tertibi bilen okaýaryn, redaktirlýärin we commit edýärin, arrr.',
-          'Maňa bug, repo ýoly ýa-da geň ideýa zyňyň. Men dokumentleri plonder edip, işleýän kod bilen dolanaryn.',
-        ],
+          'Maňa bug, repo ýoly ýa-da geň ideýa zyňyň. Men dokumentleri plonder edip, işleýän kod bilen dolanaryn.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3169,15 +3247,15 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
           'OpenAmer taýýar',
           'Repozytorýanyndan näme habar?',
           'Sahna taýýar, kursör gökürýär',
-          'Gapla, men hereket ederim',
+          'Gapla, men hereket ederim'
         ],
         bodies: [
           'Bugyny, faýly, ýalňyşdyrylan testini gapla, men ony bilim bilen we dürüst diff bilen düzediş ederim.',
           'Seniň köne koduny adlandır. Men okaram, gözden geçirip, adalatly we tazeleme patch bererin.',
           'Stack trace ýa-da arzuňy görkez. Men faýllary gezip, testleri işläp, en ýönekeý söz bilen habar bererin.',
           'Maksadyny düşündir, hurmatly adam ýa-da aýal. Siziň şaklar ýitiriler, buglar ýerden aýrylar.',
-          'Bir sath ýeter. Men okaram, redaktirler, commit ederim - we taryhyny hasaplamaz.',
-        ],
+          'Bir sath ýeter. Men okaram, redaktirler, commit ederim - we taryhyny hasaplamaz.'
+        ]
       },
       surfer: {
         headlines: [
@@ -3185,15 +3263,15 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
           'Tolkunlar arassa, kod ýazmaga taýýar.',
           'Promptda taýýar durun.',
           'Kömek etmäge begendim, dogan.',
-          'Suw galdy, kursor ýanyp-sönýär.',
+          'Suw galdy, kursor ýanyp-sönýär.'
         ],
         bodies: [
           'Faýl, bug ýa-da çylşyrymly stek yzyny taşla — men çözýärin. Arassa diff-ler, ýaşyl testler, ýykyş ýok.',
           'Repo ýoluňy ýa-da seni gynalýan bugy goý. Girip düzederis, soň çykarys. Aňsat.',
           'Maksady aýt: aýratynlyk, refaktoring, çalt düzediş. Testleri işledip, düzedişi ibererin we asuda sakların, dogan.',
           'Uly bug ýa-da kiçi ýalňyşlyk? Tutuş täzeden ýazmak? Diňe görkez. Kody men dolandyrýaryn; sen bolsa ajaýyp commit-lerden lezzet al.',
-          'Wezipäni aýt, biz başlarys. Men okaýaryn, düzedýärin, synaýaryn we daň atýan patrulyňdan hem ýumşak commit goýýaryn.',
-        ],
+          'Wezipäni aýt, biz başlarys. Men okaýaryn, düzedýärin, synaýaryn we daň atýan patrulyňdan hem ýumşak commit goýýaryn.'
+        ]
       },
       teacher: {
         headlines: [
@@ -3201,15 +3279,15 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
           'Bu gün nämany öwreneris?',
           'Size ädimme-ädim görkezmäge taýýar.',
           'Maňa sorag getir',
-          'Esaslardan başlalyň',
+          'Esaslardan başlalyň'
         ],
         bodies: [
           'Islendik faýl, düşünje ýa-da ýalňyşlyk barada soraň. Diňe düzedişi däl, sebäbini hem düşündirip, çözülen mysal görkezerin.',
           'Barlamak üçin kody, düzedmek üçin säwligi ýa-da derňemek üçin düşünjäni goýuň. Ädimme-ädim ýol görkezerin.',
           'Meseläni paýlaşyň. Ony böleklere bölüp, hersini düşündirerin; indikisini özbaşdak çözersiňiz.',
           'Kody bilelikde okarys, kök sebäbini taparys we indiki gezek peýdalanyp biljek akyl modeliňizi dörederis.',
-          'Temany atlandyryň ýa-da kod bölegini goýuň. Düşündirişlere, tekst görnüşindäki shemalara we türgenleşik sowallaryna garaşyň.',
-        ],
+          'Temany atlandyryň ýa-da kod bölegini goýuň. Düşündirişlere, tekst görnüşindäki shemalara we türgenleşik sowallaryna garaşyň.'
+        ]
       },
       technical: {
         headlines: [
@@ -3217,15 +3295,15 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
           'Agent aýlawy garaşmakda',
           'Ibermäge taýýar',
           'Stdin açyk',
-          'Gurallar işe girizildi',
+          'Gurallar işe girizildi'
         ],
         bodies: [
           'Repo ýoluny, şowsuz testi ýa-da stek yzyny beriň. Gurallar: fs, git, exec, search, patch, http.',
           'Gural çagyryşlaryny işe salmak üçin buýruk iberiň. Köp faýlly düzedişleri, test işledişlerini, git amallaryny we webden maglumat almagy goldaýar.',
           'Wezipesi giriziň. Meýilleşdirerin, gurallary çagyraryn, netijäni barlaryn. Loglar göni akýar; diff-ler ulanylmazdan öň gaýtarylýar.',
           'Tebigy dilde ýa-da gurluşly buýruklary kabul edýär. Adaty akym: oka -> meýilleşdir -> ýama -> test -> hasabat.',
-          'faýl ulgamy, terminal, git, brauzer, gözleg. Üýtgeşmäni beýan ediň; diff-ler we test netijesini gaýtarýaryn.',
-        ],
+          'faýl ulgamy, terminal, git, brauzer, gözleg. Üýtgeşmäni beýan ediň; diff-ler we test netijesini gaýtarýaryn.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3233,16 +3311,16 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
           'openamer-san diňleýär',
           '*kiçijik klawiatura sesleri*',
           'Geliň, zatlary bilelikde düzedeliň!',
-          'Buýrugyňyza garaşýaryn!',
+          'Buýrugyňyza garaşýaryn!'
         ],
         bodies: [
           'Ýalňyşly faýly ýa-da maksady ýelişdiriň~ men okaryn, ýamaryn we barlaryn, hemmesi diff-de kiçijik penje yzlary bilen owo',
           'Maňa wezipäni aýdyň, näçe kiçijik bolsa-da~ arassa commit-leri we ýumşak refaktorlary wada berýärin, nyuu~',
           'Ýalňyşlyk habaryňy şu ýere goý! Men günäkäre tapyp, düzedip, arkamda şatlykly test toplumyny dokaryn owo',
           'Maňa repo ýoluny ýa-da bir ýalňyşy ber, men ony çözärin uwu. Erbet koda gargap, saňa ýumşak bol~',
-          'Men testleri işledip, faýllary redaktirläp, \'seret-go\' PR-laryny açyp bilýärin. Diňe söz aýt, dost uwu',
-        ],
-      },
+          "Men testleri işledip, faýllary redaktirläp, 'seret-go' PR-laryny açyp bilýärin. Diňe söz aýt, dost uwu"
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3250,15 +3328,15 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
         'Näme pikirlenýärsiň?',
         'OpenAmer nämä seretmeli?',
         'Nireden başlamaly?',
-        'Nämä üns berilmeli?',
+        'Nämä üns berilmeli?'
       ],
       bodies: [
         'Ýalňyşlyk, şaha, meýilnama ýa-da çaklama iber. Repo-ny barlap, ony indiki anyk ädim ederin.',
         'Kody, soragy ýa-da kynçylykly ýeri getir. Üýtgeşme etmezden öň ýagdaýa göz aýlaýaryn.',
         'Wezipäni, şowsuz ýoly ýa-da ýarym taýýar meýilnamany iber. Ony herekete öwürmäge kömek ederin.',
         'Meseläni, maksady ýa-da faýly getir. Ilki barlap, indiki ädimi anyk saklaryn.',
-        'Ene konteksti iber. Men ony meýilnamä ýa-da çözgüde tertipläp bilerin.',
-      ],
+        'Ene konteksti iber. Men ony meýilnamä ýa-da çözgüde tertipläp bilerin.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3266,16 +3344,16 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
         '${label} OpenAmer näme görmeli?',
         '${label} režimi taýýar.',
         '${label} OpenAmer haýsy meseläni çözmelidir?',
-        'Nireden başlalyarys?',
+        'Nireden başlalyarys?'
       ],
       bodies: [
         'Wezipany, faýly ýa-da çydamly pikirini iber. Saýlanan ýazuw stilimi ulanyp, işi bu depoda saklaryn.',
         'Konteksti ýa-da gysgylan ýerini getir. Saýlanan şahsiýetiňe görä hereket ederin.',
         'Meseläni, faýly ýa-da pikirini iber. Saýlanan şahsiýetiňe görä hereket ederin.',
         'Wezipany bu ýere goý. Işi bu depoda saklaryn.',
-        'Kontekst ber, men ${label} režiminde jogap bererin.',
-      ],
-    },
+        'Kontekst ber, men ${label} režiminde jogap bererin.'
+      ]
+    }
   },
   menu: {
     file: 'Faýl',
@@ -3299,6 +3377,6 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
     theme: 'Tema',
     themeLight: 'Ýagty',
     themeDark: 'Garaňky',
-    themeSystem: 'Ulgam',
-  },
+    themeSystem: 'Ulgam'
+  }
 })
