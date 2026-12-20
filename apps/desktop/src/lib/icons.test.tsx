@@ -8,16 +8,17 @@
  * pin the second half of the contract: a stub icon must honour the size the
  * caller passes instead of rendering a fixed 24px box.
  */
-import { createElement } from 'react'
+import { type ComponentType, createElement } from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { describe, expect, it } from 'vitest'
+
 import * as icons from '@/lib/icons'
 
-type IconComponent = React.ComponentType<Record<string, unknown>>
+type IconComponent = ComponentType<Record<string, unknown>>
 
-const ICONS = Object.entries(icons).filter(
-  (entry): entry is [string, IconComponent] => typeof entry[1] === 'function'
-)
+const ICONS = Object.entries(icons).filter(([, value]) => typeof value === 'function') as Array<
+  [string, IconComponent]
+>
 
 function render(Icon: IconComponent, props: Record<string, unknown> = {}): string {
   return renderToStaticMarkup(createElement(Icon, props))
@@ -33,7 +34,9 @@ describe('icons module', () => {
 
     for (const [name, Icon] of ICONS) {
       const markup = render(Icon)
-      if (!markup.includes('<svg')) continue
+
+      if (!markup.includes('<svg')) {continue}
+
       // The wrapper's signature: corner circles at (4,4)/(20,4) and the faint frame.
       if (/<circle[^>]*cx="4"[^>]*cy="4"/.test(markup) || /<circle[^>]*cy="4"[^>]*cx="4"/.test(markup)) {
         offenders.push(name)
@@ -48,8 +51,10 @@ describe('icons module', () => {
 
     for (const [name, Icon] of ICONS) {
       const markup = render(Icon)
-      if (!markup.includes('<svg')) continue
-      if (markup.includes('<line') && markup.includes('opacity="0.3"')) offenders.push(name)
+
+      if (!markup.includes('<svg')) {continue}
+
+      if (markup.includes('<line') && markup.includes('opacity="0.3"')) {offenders.push(name)}
     }
 
     expect(offenders).toEqual([])
@@ -61,7 +66,7 @@ describe('icons module', () => {
     const legacy = ['MonitorPlay', 'RefreshCwIcon', 'ZoomIn', 'ZoomOut']
 
     for (const name of legacy) {
-      const Icon = (icons as Record<string, IconComponent>)[name]
+      const Icon = (icons as unknown as Record<string, IconComponent>)[name]
       expect(Icon, name).toBeDefined()
       const small = render(Icon, { size: 12 })
       expect(small, name).toContain('width="12"')
