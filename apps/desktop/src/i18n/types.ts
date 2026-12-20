@@ -389,6 +389,31 @@ export interface Translations {
     sections: Record<string, string>
     searchPlaceholder: Record<'about' | 'config' | 'gateway' | 'keys' | 'mcp' | 'sessions', string>
     modeOptions: Record<'light' | 'dark' | 'system', ModeOptionCopy>
+    customEndpoints: {
+      title: string
+      delete: string
+      emptyTitle: string
+      emptyDesc: string
+      providerId: string
+      endpointUrl: string
+      defaultModel: string
+      apiKey: string
+      useForNewChats: string
+      discover: string
+      newEndpoint: string
+    }
+    computerUse: {
+      checking: string
+      installHint: string
+      screenRecording: string
+      driverHealth: string
+      ready: string
+    }
+    uninstall: {
+      dangerZone: string
+      confirm: string
+      action: string
+    }
     appearance: {
       title: string
       intro: string
@@ -737,6 +762,13 @@ export interface Translations {
       defaultsFailed: string
       auxiliaryTitle: string
       resetAllToMain: string
+      staleAux: (count: number, names: string, provider: string) => string
+      otherProviders: string
+      moaDesc: string
+      setDefault: string
+      addPreset: string
+      addReference: string
+      aggregator: string
       auxiliaryDesc: string
       setToMain: string
       change: string

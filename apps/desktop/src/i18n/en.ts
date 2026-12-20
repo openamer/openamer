@@ -466,6 +466,31 @@ export const en: Translations = {
       dark: { label: 'Dark', description: 'Low-glare workspace' },
       system: { label: 'System', description: 'Follow OS appearance' }
     },
+    customEndpoints: {
+      title: 'Custom Endpoints',
+      delete: 'Delete endpoint',
+      emptyTitle: 'No custom endpoints',
+      emptyDesc: 'Add an OpenAI-compatible endpoint below.',
+      providerId: 'Provider ID',
+      endpointUrl: 'Endpoint URL',
+      defaultModel: 'Default Model',
+      apiKey: 'API Key',
+      useForNewChats: 'Use for new chats',
+      discover: 'Discover models',
+      newEndpoint: 'New endpoint'
+    },
+    computerUse: {
+      checking: 'Checking Computer Use status…',
+      installHint: 'Install the cua-driver backend below to drive this machine.',
+      screenRecording: 'Screen Recording',
+      driverHealth: 'Driver health',
+      ready: 'Computer Use is ready. Ask the agent to capture an app and click around.'
+    },
+    uninstall: {
+      dangerZone: 'Danger zone',
+      confirm: 'Confirm uninstall',
+      action: 'Uninstall OpenAmer'
+    },
     appearance: {
       title: 'Appearance',
       intro:
@@ -835,6 +860,15 @@ export const en: Translations = {
       defaultsFailed: 'Failed to save model defaults',
       auxiliaryTitle: 'Auxiliary models',
       resetAllToMain: 'Reset all to main',
+      moaDesc:
+        'Configure named presets that appear as models under the Mixture of Agents provider. The aggregator is the acting model - it runs every step of the tool loop and most of the run cost is billed to its provider.',
+      staleAux: (count, names, provider) =>
+        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+      otherProviders: 'other providers',
+      setDefault: 'Set default',
+      addPreset: 'Add preset',
+      addReference: 'Add reference model',
+      aggregator: 'Aggregator',
       auxiliaryDesc: 'Helper tasks run on the main model by default. Assign a dedicated model to any task to override.',
       setToMain: 'Set to main',
       change: 'Change',

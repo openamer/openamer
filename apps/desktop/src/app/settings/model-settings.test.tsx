@@ -284,8 +284,8 @@ describe('ModelSettings', () => {
     fireEvent.click(applyButton)
 
     // The switch-time notice names the pinned provider and offers a reset.
-    expect(await screen.findByText(/still run on/)).toBeTruthy()
-    expect(screen.getByText('openamer')).toBeTruthy()
+    // The notice names the pinned provider inside its own sentence (i18n string).
+    expect((await screen.findByText(/still run on/)).textContent).toContain('openamer')
   })
 
   it('shows a persistent banner when a loaded aux slot mismatches the main provider', async () => {

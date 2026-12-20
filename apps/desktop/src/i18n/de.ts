@@ -464,6 +464,31 @@ export const de = defineLocale({
         description: 'OS-Darstellung folgen',
       },
     },
+    customEndpoints: {
+      title: 'Benutzerdefinierte Endpunkte',
+      delete: 'Endpunkt löschen',
+      emptyTitle: 'Keine benutzerdefinierten Endpunkte',
+      emptyDesc: 'Füge unten einen OpenAI-kompatiblen Endpunkt hinzu.',
+      providerId: 'Anbieter-ID',
+      endpointUrl: 'Endpunkt-URL',
+      defaultModel: 'Standardmodell',
+      apiKey: 'API-Schlüssel',
+      useForNewChats: 'Für neue Chats verwenden',
+      discover: 'Modelle erkennen',
+      newEndpoint: 'Neuer Endpunkt'
+    },
+    computerUse: {
+      checking: 'Prüfe Computer-Use-Status…',
+      installHint: 'Installiere unten das cua-driver-Backend, um diesen Rechner zu steuern.',
+      screenRecording: 'Bildschirmaufnahme',
+      driverHealth: 'Treiberstatus',
+      ready: 'Computer Use ist bereit. Bitte den Agenten, eine App zu erfassen und darin zu klicken.'
+    },
+    uninstall: {
+      dangerZone: 'Gefahrenzone',
+      confirm: 'Deinstallation bestätigen',
+      action: 'OpenAmer deinstallieren'
+    },
     appearance: {
       title: 'Darstellung',
       intro: 'Dies sind Desktop-spezifische Anzeigeeinstellungen. Der Modus steuert die Helligkeit; das Thema steuert die Akzentpalette und die Chat-Oberflächengestaltung.',
@@ -816,6 +841,15 @@ export const de = defineLocale({
       defaultsFailed: 'Standardmodelleinstellungen konnten nicht gespeichert werden',
       auxiliaryTitle: 'Hilfsmodelle',
       resetAllToMain: 'Alle auf Hauptmodell zurücksetzen',
+      moaDesc:
+        'Konfiguriere benannte Vorlagen, die als Modelle unter dem Anbieter „Mixture of Agents" erscheinen. Der Aggregator ist das handelnde Modell — er führt jeden Schritt der Tool-Schleife aus, und fast alle Kosten des Laufs werden seinem Anbieter berechnet.',
+      staleAux: (count, names, provider) =>
+        `${count} Hilfsaufgabe${count === 1 ? '' : 'n'} (${names}) laufen noch über ${provider}, nicht über dein Hauptmodell.`,
+      otherProviders: 'andere Anbieter',
+      setDefault: 'Als Standard festlegen',
+      addPreset: 'Vorlage hinzufügen',
+      addReference: 'Referenzmodell hinzufügen',
+      aggregator: 'Aggregator',
       auxiliaryDesc: 'Hilfsaufgaben werden standardmäßig auf dem Hauptmodell ausgeführt. Weise einer Aufgabe ein dediziertes Modell zu, um dies zu überschreiben.',
       setToMain: 'Auf Hauptmodell setzen',
       change: 'Ändern',
