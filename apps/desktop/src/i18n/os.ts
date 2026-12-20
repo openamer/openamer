@@ -45,7 +45,7 @@ export const os = defineLocale({
     update: 'Ног кӕнын',
     on: 'Бакӕнгӕ',
     off: 'Астӕнгӕ',
-    tryHint: term => `Фӕлварут «${term}»`,
+    tryHint: term => `Фӕлварут «${term}»`
   },
   fileMenu: {
     revealFileManager: 'Мидӕггаг папкӕ бакусын',
@@ -60,7 +60,7 @@ export const os = defineLocale({
     pathCopied: 'Фӕндаг копи ӕрцыд',
     revealFinder: 'Finder-ы равдисын',
     revealExplorer: 'File Explorer-ы равдисын',
-    deleteTitle: name => `Аппарут ${name}?`,
+    deleteTitle: name => `Аппарут ${name}?`
   },
   boot: {
     ready: 'OpenAmer Desktop цӕттӕ у',
@@ -69,7 +69,7 @@ export const os = defineLocale({
       loadingSettings: 'OpenAmer-ы параметртӕ ӕвзарын',
       loadingSessions: 'Фӕстаг сеанстӕ ӕвзарын',
       startingDesktopConnection: 'Desktop-ы бастдзинад райдайын',
-      startingOpenAmerDesktop: 'OpenAmer Desktop райдайын…',
+      startingOpenAmerDesktop: 'OpenAmer Desktop райдайын…'
     },
     errors: {
       backgroundExited: 'OpenAmer-ы фоны процесс рацыд.',
@@ -78,13 +78,15 @@ export const os = defineLocale({
       desktopBootFailed: 'Desktop-ы райдайын нӕ рауад',
       gatewayConnectionLost: 'Шлюзимæ бастдзинад фесафт',
       gatewaySignInRequired: 'Шлюзмæ бацын хъæуы',
-      ipcBridgeUnavailable: 'Десктоп IPC-хид нæй.',
+      ipcBridgeUnavailable: 'Десктоп IPC-хид нæй.'
     },
     failure: {
       title: 'OpenAmer нæ райдыдта',
-      description: 'Фоны шлюз нæ срæзыд. Дæлдæр равзар иу расткæныны къахдзæф. Ам ницы фесафы дæ ныхасдзинæдтæ кæнæ уаг.',
+      description:
+        'Фоны шлюз нæ срæзыд. Дæлдæр равзар иу расткæныны къахдзæф. Ам ницы фесафы дæ ныхасдзинæдтæ кæнæ уаг.',
       remoteTitle: 'Дард шлюзмæ бацын хъæуы',
-      remoteDescription: 'Дæ дард шлюзы сесси аскъуыд. Бастдзинад сфидар кæнынмæ ногæй бац. Ам ницы фесафы дæ ныхасдзинæдтæ кæнæ уаг.',
+      remoteDescription:
+        'Дæ дард шлюзы сесси аскъуыд. Бастдзинад сфидар кæнынмæ ногæй бац. Ам ницы фесафы дæ ныхасдзинæдтæ кæнæ уаг.',
       retry: 'Ногæй бакæс',
       repairInstall: 'Исталад сфидар кæн',
       useLocalGateway: 'Локал шлюзæй пайда кæн',
@@ -103,10 +105,11 @@ export const os = defineLocale({
       signInFailed: 'Бахизд нæ фæци',
       signInToRemoteGateway: 'Бахиз дарддæр шлюзмæ',
       identityProvider: 'дæ идентификацийы провайдер',
-      remoteSignInHint: signInLabel => `Лыстӕг кӕны ӕвӕрд дӕлдӕр браузеры сесси, стӕй бакӕны ${signInLabel}. Минавард серверон хаймӕ кусынмӕ раивыны тыххӕй пайда кӕнут бынӕттон шлюзӕй.`,
-      signInWithProvider: provider => `Бахизут ${provider}-ы фӕрцы`,
+      remoteSignInHint: signInLabel =>
+        `Лыстӕг кӕны ӕвӕрд дӕлдӕр браузеры сесси, стӕй бакӕны ${signInLabel}. Минавард серверон хаймӕ кусынмӕ раивыны тыххӕй пайда кӕнут бынӕттон шлюзӕй.`,
+      signInWithProvider: provider => `Бахизут ${provider}-ы фӕрцы`
     },
-    desktopBootFailedWithMessage: message => `Десктопы райдайӕн нӕ рауад: ${message}`,
+    desktopBootFailedWithMessage: message => `Десктопы райдайӕн нӕ рауад: ${message}`
   },
   notifications: {
     region: 'Хъусынгæнинæгтæ',
@@ -118,7 +121,8 @@ export const os = defineLocale({
     copyDetail: 'Деталь копи кæнын',
     copyDetailFailed: 'Хъусынгæнинагы деталь копи кæнын нæ бантыст',
     backendOutOfDateTitle: 'Бэкенд зæронд у',
-    backendOutOfDateMessage: 'Дæ OpenAmer бэкенд зæронддæр у ацы desktop-версийæ æмæ гæнæн ис æмæ раст нæ куса. Сфидар кæн, цæмæй æмхуызон уой.',
+    backendOutOfDateMessage:
+      'Дæ OpenAmer бэкенд зæронддæр у ацы desktop-версийæ æмæ гæнæн ис æмæ раст нæ куса. Сфидар кæн, цæмæй æмхуызон уой.',
     installMethodUnsupportedTitle: 'Савæрды метод æмбæлгæ нæ у',
     updateOpenAmer: 'OpenAmer сфидар кæн',
     updateReadyTitle: 'Сфидар кæнын æххæст у',
@@ -127,11 +131,12 @@ export const os = defineLocale({
       elevenLabsNeedsKey: 'ElevenLabs STT-æн хъæуы ELEVENLABS_API_KEY.',
       elevenLabsRejectedKey: 'ElevenLabs нæ бавæрдта API ключ (401).',
       gatewayAuthFailed: 'Шлюзы аутентификаци нæ рауад — сбæрæг кæн дæ API_SERVER_KEY.',
-      methodNotAllowed: 'Десктопон бэкенд нæ бавæрдта уыцы курдиат (405 Метод нæ хъæуы). Бафæлвæр OpenAmer Desktop ногæй сæвæрын.',
+      methodNotAllowed:
+        'Десктопон бэкенд нæ бавæрдта уыцы курдиат (405 Метод нæ хъæуы). Бафæлвæр OpenAmer Desktop ногæй сæвæрын.',
       microphonePermission: 'Микрофонмæ бар нæ радтой.',
       openaiRejectedApiKey: 'OpenAI нæ бавæрдта API ключ.',
       openaiTtsNeedsKey: 'OpenAI TTS хъæуы VOICE_TOOLS_OPENAI_KEY кæнæ OPENAI_API_KEY.',
-      openaiRejectedApiKeyWithStatus: status => `ОпенАИ API-ы дӕр нӕ райста (${status} нӕтӕригъӕд_апи_дӕр).`,
+      openaiRejectedApiKeyWithStatus: status => `ОпенАИ API-ы дӕр нӕ райста (${status} нӕтӕригъӕд_апи_дӕр).`
     },
     voice: {
       configureSpeechToText: 'Дзургæйы текстмæ сæвæр, цæмæй пайда кæна хъæлæсон режимæй.',
@@ -150,7 +155,7 @@ export const os = defineLocale({
       transcriptionFailed: 'Хъæлæсон транскрипци нæ рауад.',
       transcriptionUnavailable: 'Хъæлæсы транскрипци нырма нæй.',
       tryRecordingAgain: 'Ногæй аудиофыст бафæлвар.',
-      unavailable: 'Хъæлæс нæй.',
+      unavailable: 'Хъæлæс нæй.'
     },
     native: {
       approvalTitle: 'Батæрх æмбæлы.',
@@ -163,10 +168,10 @@ export const os = defineLocale({
       turnErrorTitle: 'Раунд нæ рауад.',
       backgroundDoneTitle: 'Фоны хъуыддаг фæци.',
       backgroundFailedTitle: 'Фоны хъуыддаг нæ рауад.',
-      creditsTitle: 'Кредиттæ.',
+      creditsTitle: 'Кредиттæ.'
     },
     more: count => `Ногдӕр ${count} ${count === 1 ? 'notification' : 'notifications'}`,
-    updateReadyMessage: count => `${count} ног ивд${count === 1 ? '' : 's'} ӕвӕрд у.`,
+    updateReadyMessage: count => `${count} ног ивд${count === 1 ? '' : 's'} ӕвӕрд у.`
   },
   billingBlock: {
     titleOpenamer: 'OpenAmer-ы кредиттæ фæуыд.',
@@ -174,7 +179,7 @@ export const os = defineLocale({
     openBilling: 'Биллинг гом кæн.',
     addCredits: 'Кредиттæ бафтау.',
     dismiss: 'Æрбафснай.',
-    titleProvider: provider => `Кредиттӕ каст фӕци — ${provider}`,
+    titleProvider: provider => `Кредиттӕ каст фӕци — ${provider}`
   },
   titlebar: {
     hideSidebar: 'Фарсбаз басæтт.',
@@ -194,7 +199,7 @@ export const os = defineLocale({
     layoutEditorTitle: 'Ӕвӕрды редактор — ⌘-ӕн ӕмӕ ӕргомгӕнӕнӕй ӕвӕрд райдайӕнмӕ тӕхы',
     minimize: 'Чысыл кæнын',
     maximize: 'Стыр кæнын',
-    closeWindow: 'Æхгæнын',
+    closeWindow: 'Æхгæнын'
   },
   keybinds: {
     title: 'Клавиатурæйы фæрæзтæ',
@@ -209,7 +214,7 @@ export const os = defineLocale({
       profiles: 'Профилтæ',
       session: 'Сесси',
       navigation: 'Навигаци',
-      view: 'Уынд',
+      view: 'Уынд'
     },
     actions: {
       'keybinds.openPanel': 'Клавиатурон хæццæтæ бахом кæнын',
@@ -288,10 +293,10 @@ export const os = defineLocale({
       'composer.slash': 'Слэш-командæты палитрæ',
       'composer.help': 'Тагъд æххуыс',
       'composer.history': 'Поповер / историйы цикл',
-      'composer.cancel': 'Поповер æхгæн · æххæстгæнæн ныууадз',
+      'composer.cancel': 'Поповер æхгæн · æххæстгæнæн ныууадз'
     },
     subtitle: open => `Басут ӕвиппайды ӕмгъуыдмӕ, цӕмӕй ӕй раивут · ${open} ногӕй байгом кӕны ацы панель.`,
-    conflictWith: label => `«${label}»-имæ дæр баст у`,
+    conflictWith: label => `«${label}»-имæ дæр баст у`
   },
   language: {
     label: 'Æвзаг',
@@ -300,7 +305,7 @@ export const os = defineLocale({
     saveError: 'Æвзаджы ивд нæ рауад',
     switchTo: 'Æвзаг аив',
     searchPlaceholder: 'Æвзæгтæ агурын…',
-    noResults: 'Æвзæгтæ нæ ссардæуыд',
+    noResults: 'Æвзæгтæ нæ ссардæуыд'
   },
   settings: {
     closeSettings: 'Параметртæ æхгæн',
@@ -325,11 +330,12 @@ export const os = defineLocale({
       billing: 'Биллинг',
       notifications: 'Хабæрттæ',
       plugins: 'Плагинтæ',
-      mcp: 'MCP',
+      mcp: 'MCP'
     },
     plugins: {
       title: 'Десктоп плагинтæ',
-      blurb: 'UI фæрæзтæ ацы программæмæ æвæрд æрцыдысты — рауагъдимæ иумæ, кæнæ desktop-plugins фолдермæ æвæрд (OpenAmer кæй фыссы, уыдон дæр). Æхгæнын плагин кустæй рагæй æвзæры æмæ ногæй кустмæ куы рауайа, уæд дæр баззайы.',
+      blurb:
+        'UI фæрæзтæ ацы программæмæ æвæрд æрцыдысты — рауагъдимæ иумæ, кæнæ desktop-plugins фолдермæ æвæрд (OpenAmer кæй фыссы, уыдон дæр). Æхгæнын плагин кустæй рагæй æвзæры æмæ ногæй кустмæ куы рауайа, уæд дæр баззайы.',
       openFolder: 'Плагинты фолдер байгом кæн',
       rescan: 'Ногæй скан кæн',
       reveal: 'Файлы менеджеры равдис',
@@ -340,42 +346,43 @@ export const os = defineLocale({
       kinds: {
         bundled: 'бастгонд',
         disk: 'дискыл',
-        runtime: 'Куысты рæстæг',
+        runtime: 'Куысты рæстæг'
       },
       count: n => `${n} æвæрд у`,
-      manage: 'Агентты плагинаты уравнӕн',
+      manage: 'Агентты плагинаты уравнӕн'
     },
     notifications: {
       title: 'Хабæрттæ',
-      intro: 'Нативон десктопон хабæрттæ, æппæрццæг æпп-арты тосттæй. Уыдон иу компьютеры мидæг сты — алкæцы компьютер дæр йæхи уагæвæрдтæ хæссы.',
+      intro:
+        'Нативон десктопон хабæрттæ, æппæрццæг æпп-арты тосттæй. Уыдон иу компьютеры мидæг сты — алкæцы компьютер дæр йæхи уагæвæрдтæ хæссы.',
       enableAll: 'Хабæрттæ баиу',
       enableAllDesc: 'Сæйраг фадæн. Ацы ахицæн кæн, цæмæй дæлдæр æппæт хабæрттæ æнæхъус уой.',
       focusedHint: 'Æххæстгæныны хабæрттæ æрмæстдæр æрцæуынц, куы OpenAmer фоны у.',
       kinds: {
         approval: {
           label: 'Бар хъæуы',
-          description: 'Командæ æнхъæлмæ кæсы, цæмæй æй барад кæнæ нымад кæн.',
+          description: 'Командæ æнхъæлмæ кæсы, цæмæй æй барад кæнæ нымад кæн.'
         },
         input: {
           label: 'Бацисæн хъæуы',
-          description: 'OpenAmer фарст бафарста кæнæ хъæуы пароль æви тайнæ.',
+          description: 'OpenAmer фарст бафарста кæнæ хъæуы пароль æви тайнæ.'
         },
         turnDone: {
           label: 'Дзуапп цæттæ',
-          description: 'Раунд æххæст æрцыд, куы OpenAmer фоны уыд.',
+          description: 'Раунд æххæст æрцыд, куы OpenAmer фоны уыд.'
         },
         turnError: {
           label: 'Раунд нæ фæрæзт',
-          description: 'Раунд æххæст æрцыд рæдыдимæ.',
+          description: 'Раунд æххæст æрцыд рæдыдимæ.'
         },
         backgroundDone: {
           label: 'Фоны куыст æххæст æрцыд',
-          description: 'Фоны терминалы командæ æххæст æрцыд.',
+          description: 'Фоны терминалы командæ æххæст æрцыд.'
         },
         credits: {
           label: 'Кредиты хабæрттæ',
-          description: 'Кредиттæм бафарст æрлæууыд кæнæ рацаразтæ.',
-        },
+          description: 'Кредиттæм бафарст æрлæууыд кæнæ рацаразтæ.'
+        }
       },
       test: 'Тестон хабардард рарвит',
       testTitle: 'OpenAmer',
@@ -384,7 +391,7 @@ export const os = defineLocale({
       testUnsupported: 'Ацы системæ нæ дæтты хион хабардардтæ.',
       completionSoundTitle: 'Æххæсты зæл',
       completionSoundDesc: 'Агенты куыст æххæст куы вæййы, уæд зæлы. Равзар æрæвæрд æмæ йæ ацы ран фен.',
-      completionSoundPreview: 'Разгляд',
+      completionSoundPreview: 'Разгляд'
     },
     sections: {
       model: 'Модель',
@@ -394,7 +401,7 @@ export const os = defineLocale({
       safety: 'Æдасдзинад',
       memory: 'Зонды & Контекст',
       voice: 'Хъæлæс',
-      advanced: 'Æвзаргæ',
+      advanced: 'Æвзаргæ'
     },
     searchPlaceholder: {
       about: 'OpenAmer Desktop-ы тыххæй',
@@ -402,11 +409,12 @@ export const os = defineLocale({
       gateway: 'Шлюзы бастдзинад...',
       keys: 'API дӕлгӕтӕ агур...',
       mcp: 'MCP сервертӕ агур...',
-      sessions: 'Архивгонд сесситӕ агур...',
+      sessions: 'Архивгонд сесситӕ агур...'
     },
     appearance: {
       embedsTitle: 'Инлайн æмбæрзтæ',
-      embedsDesc: 'Хъæздыг разæвдисæнтæ æрбацæуынц æртыккаг сайттæй (YouTube, X, …). «Фæрсын» æвдисы бынатбаттæ, ыннæдæр куы бауадзай, уæдмæ; «Æдзух» сæ автоматиконæй æрбахæссы; «Аф» нысан кæны хуымæтæг æрвитæнтæ.',
+      embedsDesc:
+        'Хъæздыг разæвдисæнтæ æрбацæуынц æртыккаг сайттæй (YouTube, X, …). «Фæрсын» æвдисы бынатбаттæ, ыннæдæр куы бауадзай, уæдмæ; «Æдзух» сæ автоматиконæй æрбахæссы; «Аф» нысан кæны хуымæтæг æрвитæнтæ.',
       embedsAsk: 'Фæрсын',
       embedsAlways: 'Æдзух',
       embedsOff: 'Аф',
@@ -417,7 +425,8 @@ export const os = defineLocale({
       themeTitle: 'Темæ',
       themeDesc: 'Æрмæстдæр æвæрæн палитрæтæ. Æвзæрст режим æвæрд æрцæуы сæрмæ.',
       installTitle: 'Сæвæр VS Code-йæ',
-      installDesc: 'Бахаф Marketplace-ы æрбадтыты id (зæгъæм, dracula-theme.theme-dracula), цæмæй йæ хуызонтемæ æвæрæн палитрæмæ раивтай.',
+      installDesc:
+        'Бахаф Marketplace-ы æрбадтыты id (зæгъæм, dracula-theme.theme-dracula), цæмæй йæ хуызонтемæ æвæрæн палитрæмæ раивтай.',
       installButton: 'Сæвæр',
       installing: 'Сæвæры…',
       installError: 'Уыцы темæ сæвæрæн нæ бантыст.',
@@ -425,8 +434,10 @@ export const os = defineLocale({
       importedBadge: 'Æрбахаст',
       pet: {
         title: 'Хæдзарон цæрæгой',
-        intro: 'Æрбафснай анимацион petdex-ы маскот, кæцы app-ы уæлæ лæууы æмæ реагир кæны, OpenAmer цы кæны, уымæ — зилы, куы æххæст кæнынц инструменттæ, бæргæ кæны æнтыстæй, хъынцъым кæны рæдыдтыты.',
-        restartHint: 'Питомецтæн хъæуы тагъд ногæй райдайæн — архайæг app райдыдта раздæр, ацы функцийæ æрбафтыды размæ. Рахиз æмæ OpenAmer ногæй гом кæн, стæй æрбаздæх ам.',
+        intro:
+          'Æрбафснай анимацион petdex-ы маскот, кæцы app-ы уæлæ лæууы æмæ реагир кæны, OpenAmer цы кæны, уымæ — зилы, куы æххæст кæнынц инструменттæ, бæргæ кæны æнтыстæй, хъынцъым кæны рæдыдтыты.',
+        restartHint:
+          'Питомецтæн хъæуы тагъд ногæй райдайæн — архайæг app райдыдта раздæр, ацы функцийæ æрбафтыды размæ. Рахиз æмæ OpenAmer ногæй гом кæн, стæй æрбаздæх ам.',
         on: 'Баст',
         off: 'Æбаст',
         scaleTitle: 'Ас',
@@ -458,10 +469,11 @@ export const os = defineLocale({
         adoptFailed: slug => `${slug} райсын нӕ бантыст`,
         uninstallFailed: slug => `${slug} скъӕфын нӕ бантыст`,
         renameFailed: slug => `${slug}-ы ном баивын нӕ бантыст`,
-        exportFailed: slug => `${slug} экспорт кӕнын нӕ бантыст`,
+        exportFailed: slug => `${slug} экспорт кӕнын нӕ бантыст`
       },
       title: 'Фӕлгонц',
-      intro: 'Атӕ сты дӕсны равдысты фӕлгонцдӕттӕ. Режим контрол кӕны рухсдзинадӕй; тема контрол кӕны акценты палитрӕ ӕмӕ чаты ӕрмӕг стиль.',
+      intro:
+        'Атӕ сты дӕсны равдысты фӕлгонцдӕттӕ. Режим контрол кӕны рухсдзинадӕй; тема контрол кӕны акценты палитрӕ ӕмӕ чаты ӕрмӕг стиль.',
       colorMode: 'Хуызы режим',
       colorModeDesc: 'Равзар фиксион режим кенӕ OpenAmer-ӕн бар ратт, цӕмӕ фӕдзурӕ системӕйы уагмӕ.',
       toolViewTitle: 'Кузӕнмӕ сидыны равдыст',
@@ -471,25 +483,26 @@ export const os = defineLocale({
       translucencyDesc: 'Дӕ дӕснӕ фенӕ ӕгас рудзынгы фӕрцы. Тӕккӕ macOS ӕмӕ Windows.',
       backdropTitle: 'Чаты фон',
       backdropDesc: 'Ныхасы фӕстӕ къаддзаг статуйы ныв.',
-      uiScaleDesc: (percent: number) => `Тексты æмæ æрхæсæнты ас сивыцы æппæт æфтуанты. Cmd/Ctrl +, - æмæ 0-имæ дæр кусы. Ныр: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `Тексты æмæ æрхæсæнты ас сивыцы æппæт æфтуанты. Cmd/Ctrl +, - æмæ 0-имæ дæр кусы. Ныр: ${percent}%.`,
       embedsReset: (count: number) => `${count} сæйраг уавæрмæ ратæхын æнгъезы ${count === 1 ? 'service' : 'services'}`,
       themeProfileNote: profile => `«${profile}» профилæн бахызт у — алцы профил дæр йæхи темæ хæссы.`,
       installPlaceholder: 'рауадзæг.уæлæмхасæн',
-      installed: name => `«${name}» æвæрд у.`,
+      installed: name => `«${name}» æвæрд у.`
     },
     modeOptions: {
       light: {
         label: 'Рухс',
-        description: 'Дӕсны рухс ӕрмӕгтӕ',
+        description: 'Дӕсны рухс ӕрмӕгтӕ'
       },
       dark: {
         label: 'Тар',
-        description: 'Къаддзаг рухс кусӕн бынат',
+        description: 'Къаддзаг рухс кусӕн бынат'
       },
       system: {
         label: 'Системӕ',
-        description: 'ОС-ы фӕлгонцмӕ фӕдзур',
-      },
+        description: 'ОС-ы фӕлгонцмӕ фӕдзур'
+      }
     },
     about: {
       heading: 'OpenAmer десктоп',
@@ -507,7 +520,8 @@ export const os = defineLocale({
       tapCheck: 'Нывæрдтæ агурæн «Ныр сбæрæг кæн»-ыл зыл.',
       justNowSuffix: '· ныртæккæ',
       automaticUpdates: 'Автоматикон нывæрдтæ',
-      automaticUpdatesDesc: 'OpenAmer бэкграунды автоматикон æгъдауæй сбæрæг кæны нывæрдтæ æмæ дæ зонды кæны, кæд иу æвæрд æрцæуа.',
+      automaticUpdatesDesc:
+        'OpenAmer бэкграунды автоматикон æгъдауæй сбæрæг кæны нывæрдтæ æмæ дæ зонды кæны, кæд иу æвæрд æрцæуа.',
       never: 'никæд',
       justNow: 'ныртæккæ',
       version: value => `Верси ${value}`,
@@ -516,7 +530,7 @@ export const os = defineLocale({
       branchCommit: (branch, commit) => `Къабаз ${branch} · Фидаргонд ${commit}`,
       minAgo: count => `${count} минуты размӕ`,
       hoursAgo: count => `${count} сахаты размӕ`,
-      daysAgo: count => `${count} боны размӕ`,
+      daysAgo: count => `${count} боны размӕ`
     },
     config: {
       none: 'Нӕй',
@@ -532,7 +546,8 @@ export const os = defineLocale({
       imported: 'Конфигураци ӕрбахаст',
       invalidJson: 'JSON конфигураци нӕвӕрӕх',
       keepAwakeTitle: 'Компьютер фынӕй ма уадз',
-      keepAwakeDesc: 'Ацы машинӕ фынӕй ма уадз, цӕмӕй дӕргӕ кӕнӕ ӕхсӕвӕй ӕхсӕвмӕ цӕуӕг куыстытӕ дарддӕр цӕуой. Экран ма фӕлмӕн кӕнӕд.',
+      keepAwakeDesc:
+        'Ацы машинӕ фынӕй ма уадз, цӕмӕй дӕргӕ кӕнӕ ӕхсӕвӕй ӕхсӕвмӕ цӕуӕг куыстытӕ дарддӕр цӕуой. Экран ма фӕлмӕн кӕнӕд.'
     },
     credentials: {
       pasteKey: 'Кӕрдӕг бавӕр',
@@ -542,7 +557,7 @@ export const os = defineLocale({
       remove: 'Схафын',
       getKey: 'Кӕрдӕг райсын',
       saving: 'Æвæрын',
-      pasteLabelKey: label => `${label}-ы дындз инӕвӕр`,
+      pasteLabelKey: label => `${label}-ы дындз инӕвӕр`
     },
     envActions: {
       credentialActions: 'Креденциалон архайдтæ',
@@ -553,7 +568,7 @@ export const os = defineLocale({
       replace: 'Ивын',
       set: 'Сæвæрын',
       clear: 'Сыгъдæг кæнын',
-      actionsFor: label => `${label}-ӕн ӕмӕлттӕ`,
+      actionsFor: label => `${label}-ӕн ӕмӕлттӕ`
     },
     gateway: {
       loading: 'Гейтуэйы уагдæттæ æвæрын...',
@@ -561,12 +576,14 @@ export const os = defineLocale({
       unavailableDesc: 'Десктопон IPC-хыд гейтуэйы уагдæттæ нæ равдисы.',
       title: 'Гейтуэйимæ бастдзинад',
       envOverride: 'Æрбадзауы ивд',
-      intro: 'OpenAmer Desktop йæхи локалон гейтуэй æвæры априори. Пайда кæн æддаг гейтуэйæй, кæд дæ фæнды ацы апп контрол кæна æвæрд OpenAmer-ы бэкенд æндæр машинæйы кæнæ æууæнды проксийы фæстæ. Равзар дæлдæр профиль, цæмæй йын уа йæхи æддаг хост.',
+      intro:
+        'OpenAmer Desktop йæхи локалон гейтуэй æвæры априори. Пайда кæн æддаг гейтуэйæй, кæд дæ фæнды ацы апп контрол кæна æвæрд OpenAmer-ы бэкенд æндæр машинæйы кæнæ æууæнды проксийы фæстæ. Равзар дæлдæр профиль, цæмæй йын уа йæхи æддаг хост.',
       appliesTo: 'Хауы',
       allProfiles: 'Æппæт профилтæ',
       defaultConnection: 'Априори бастдзинад алы профилæн, кæцынæн нæй йæхи ивд.',
       envOverrideTitle: 'Æрбадзауы ивддзаутæ ацы десктопон сесси контрол кæнынц.',
-      envOverrideDesc: 'Аппæрст кæн OPENAMER_DESKTOP_REMOTE_URL æмæ OPENAMER_DESKTOP_REMOTE_TOKEN, цæмæй пайда кæнай дæлдæр æвæрд уагимæ.',
+      envOverrideDesc:
+        'Аппæрст кæн OPENAMER_DESKTOP_REMOTE_URL æмæ OPENAMER_DESKTOP_REMOTE_TOKEN, цæмæй пайда кæнай дæлдæр æвæрд уагимæ.',
       modeTitle: 'Бастдзинады режим',
       localTitle: 'Локалон шлюз',
       localDesc: 'Локалон хостыл приватон OpenAmer бэкенд байгом кæн. Уый стандартон у æмæ офлайн кусы.',
@@ -574,7 +591,8 @@ export const os = defineLocale({
       inheritDesc: 'Ацы профилы ивд раппæрст кæн æмæ стандартон бастдзинад пайда кæн.',
       remoteTitle: 'Дард шлюз',
       remoteDesc: 'Ацы десктопон оболочкæ баст кæн дард OpenAmer бэкендимæ.',
-      remoteAuthHint: 'Хостингон шлюзтæ пайда кæнынц OAuth кæнæ архайæджы ном æмæ пароль; хи-хостонтæ та сессион токен пайда кæнæн ис.',
+      remoteAuthHint:
+        'Хостингон шлюзтæ пайда кæнынц OAuth кæнæ архайæджы ном æмæ пароль; хи-хостонтæ та сессион токен пайда кæнæн ис.',
       cloudDesc: 'Иу хатт OpenAmer Cloud-мæ бахиз æмæ дæ аккаунты агенттæй равзар — URL бафтауæн нæй.',
       cloudSignIn: 'OpenAmer Cloud-мæ бахиз',
       cloudSignedIn: 'Бахизтæ OpenAmer Cloud-мæ',
@@ -588,7 +606,7 @@ export const os = defineLocale({
       cloudNoAgents: {
         before: 'Ацы аккаунты агенттæ не ссардæуыд. Сфæлдис иу',
         linkText: 'OpenAmer портал',
-        after: ', уый фæстæ ног кæн.',
+        after: ', уый фæстæ ног кæн.'
       },
       cloudRefresh: 'Ног кæн',
       cloudConnect: 'Баст кæн',
@@ -604,14 +622,16 @@ export const os = defineLocale({
       remoteUrlTitle: 'Ремот URL',
       remoteUrlDesc: 'Базон URL ремоут дашборды бэкендæн. Пулы префикстæ дæр æххуыс кæнынц, зæгъæм /openamer.',
       probing: 'Ацы шлюз куыд аутентификаци кæны, уый бæрæг кæны…',
-      probeError: 'Ацы шлюзмæ нырмæ æрхæццæ нæ бантыст. Сбæрæг кæн URL — аутентификацийы метод куы раргом уа, уæд æвдисдзысты.',
+      probeError:
+        'Ацы шлюзмæ нырмæ æрхæццæ нæ бантыст. Сбæрæг кæн URL — аутентификацийы метод куы раргом уа, уæд æвдисдзысты.',
       signedIn: 'Бацыд',
       signIn: 'Бацын',
       signOut: 'Рахиз',
       authTitle: 'Аутентификаци',
       authSignedInPassword: 'Ацы шлюз пайда кæны архайæджы ном æмæ паролæй. Ды бацыдтæ; сесси автоматиконæй ног кæны.',
       authSignedInOauth: 'Ацы шлюз пайда кæны OAuth. Ды бацыдтæ; сесси автоматиконæй ног кæны.',
-      authNeedsPassword: 'Ацы шлюз пайда кæны архайæджы ном æмæ паролæй. Бацæу, цæмæй ацы десктопон программæ авторизацигонд æрцæуа.',
+      authNeedsPassword:
+        'Ацы шлюз пайда кæны архайæджы ном æмæ паролæй. Бацæу, цæмæй ацы десктопон программæ авторизацигонд æрцæуа.',
       tokenTitle: 'Сессион токен',
       tokenDesc: 'Дашборды сессион токен, REST æмæ WebSocket-мæ бацынæн. Афтидæй ныууадз, цæмæй æвæрд токен баззайа.',
       savedToken: 'Æвæрд',
@@ -642,11 +662,14 @@ export const os = defineLocale({
       sshOpenAmerPathPlaceholder: 'Автоматиконæй бæрæн',
       sshTestConnection: 'SSH тест',
       sshConnect: 'Баст кæн',
-      sshButtonsHint: 'Æвæрд бавæрд цæуы иннæ хатт программæ байгом кæныны рæстæг. Баст кæн ныр бастдзинад ногæй саразы.',
+      sshButtonsHint:
+        'Æвæрд бавæрд цæуы иннæ хатт программæ байгом кæныны рæстæг. Баст кæн ныр бастдзинад ногæй саразы.',
       sshIncompleteHost: 'Баст кæныны размæ SSH-хост бафысс.',
       sshErrUnreachable: 'Уыцы хостмæ SSH-æй бахæццæ нæ фæрæзтæн. Сбæрæг кæн хост, порт æмæ дæ сеть.',
-      sshErrAuth: 'SSH-ы аутентификаци нæ рауæд. Дæ ключ ssh-agent-мæ бавæр (ssh-add) кæнæ ~/.ssh/config-ы IdentityFile сæвæр — OpenAmer ssh-ы интерактивонæй нæ архайы.',
-      sshErrHostKey: 'Хосты ключ ФÆИВТЫД, ды кæд фæстаг хатт бастдзинад сарæзтай. Бæрæг кæн, æмæ уый æнхъæлддзаг у, стæй ssh-keygen -R <host> æххæст кæн æмæ ногæй баст кæн.',
+      sshErrAuth:
+        'SSH-ы аутентификаци нæ рауæд. Дæ ключ ssh-agent-мæ бавæр (ssh-add) кæнæ ~/.ssh/config-ы IdentityFile сæвæр — OpenAmer ssh-ы интерактивонæй нæ архайы.',
+      sshErrHostKey:
+        'Хосты ключ ФÆИВТЫД, ды кæд фæстаг хатт бастдзинад сарæзтай. Бæрæг кæн, æмæ уый æнхъæлддзаг у, стæй ssh-keygen -R <host> æххæст кæн æмæ ногæй баст кæн.',
       enterUrlFirst: 'Фыццаг æдде URL бафысс.',
       restartingTitle: 'Шлюзы бастдзинад ногæй райдайы',
       savedTitle: 'Шлюзы параметртæ хъахъхъæд æрцыдысты',
@@ -662,27 +685,32 @@ export const os = defineLocale({
       applyFailed: 'Шлюзы параметртæ æвæрын нæ бантыст',
       saveFailed: 'Шлюзы параметртæ хъахъхъæнын нæ бантыст',
       sshTitle: 'SSH-æй бастдзинад саразын',
-      sshDesc: 'OpenAmer æдде SSH-йæ райдайы æмæ ацы программæмæ туннелæй æрбаст æрцæуы — дæхæдæг ницы райдайын кæнæ раргом кæнын хъæуы. Хостмæ дæгъæлтæй куыстаг SSH-бастдзинад хъæуы.',
+      sshDesc:
+        'OpenAmer æдде SSH-йæ райдайы æмæ ацы программæмæ туннелæй æрбаст æрцæуы — дæхæдæг ницы райдайын кæнæ раргом кæнын хъæуы. Хостмæ дæгъæлтæй куыстаг SSH-бастдзинад хъæуы.',
       sshTrustHint: 'Фыццаг равдыст хост-дæгъæл æууæнды æмæ фиксиргонд у; фæстæдæр ивддзинæдтæ æхгæдæй фæцæуынц.',
       sshHostTitle: 'Хост',
       sshHostDesc: 'user@host, кæнæ Host-алиас ~/.ssh/config-æй.',
       sshHostPick: 'Хост равзар…',
-      sshErrNotInstalled: 'OpenAmer дард хостмæ нæ сæвæрд æрцыд. Æй уым сæвæрут (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) кæнæ OpenAmer-ы фæндаг сæвæрут.',
-      sshErrPlatform: 'Дард платформæ æххуыс нæ кæны. OpenAmer Desktop SSH режим æххуыс кæны Linux, macOS æмæ Windows дард хосттæн.',
+      sshErrNotInstalled:
+        'OpenAmer дард хостмæ нæ сæвæрд æрцыд. Æй уым сæвæрут (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) кæнæ OpenAmer-ы фæндаг сæвæрут.',
+      sshErrPlatform:
+        'Дард платформæ æххуыс нæ кæны. OpenAmer Desktop SSH режим æххуыс кæны Linux, macOS æмæ Windows дард хосттæн.',
       sshErrTimeout: 'SSH бастдзинад тайм-аут радта. Хост, æвæццæгæн, æнæбары кæнæ æнкъарæны ис.',
       sshErrUpdateRequired: 'OpenAmer дард хостæй ногдзау кæнут, Desktop SSH-æй бастдзинадæй размæ.',
       sshErrUnknown: 'SSH бастдзинад нæ бантыст.',
-      profileConnection: profile => `Бастдзинад пайда кӕны ӕрмӕстдӕр уӕд, ӕмӕ «${profile}» активон профиль у. Йӕ хицӕн арӕзт сыхалынӕн бавзар «Стандартон шлюзӕй пайда кӕнын».`,
+      profileConnection: profile =>
+        `Бастдзинад пайда кӕны ӕрмӕстдӕр уӕд, ӕмӕ «${profile}» активон профиль у. Йӕ хицӕн арӕзт сыхалынӕн бавзар «Стандартон шлюзӕй пайда кӕнын».`,
       cloudTitle: 'OpenAmer Мигъ',
       cloudSignInTitle: 'OpenAmer Мигъ',
       cloudOrgRole: role => `Роль: ${role}`,
       cloudConnectedTo: name => `Баст у ${name}-имӕ.`,
       cloudStatusLabel: status => `Уавӕр: ${status}`,
       signInWith: provider => `Бахиз ${provider}-ы фæрцы`,
-      authNeedsOauth: provider => `Ацы шлюз OAuth-æй пайда кæны. Бахиз ${provider}-ы фæрцы, цæмæй ацы дæстопы æвæрдæн бар раттай.`,
+      authNeedsOauth: provider =>
+        `Ацы шлюз OAuth-æй пайда кæны. Бахиз ${provider}-ы фæрцы, цæмæй ацы дæстопы æвæрдæн бар раттай.`,
       existingToken: value => `Иуæй ис токен ${value}`,
       connectedTo: (baseUrl, version) => `Баст у ${baseUrl}${version ? ` · OpenAmer ${version}` : ''}-мæ`,
-      sshReachable: (host, platform) => `Хæццæг у: ${host} (${platform}) — OpenAmer ссард æрцыд`,
+      sshReachable: (host, platform) => `Хæццæг у: ${host} (${platform}) — OpenAmer ссард æрцыд`
     },
     mcp: {
       reloadFailed: 'MCP ногӕй ӕвзарын нӕ бантыст',
@@ -744,15 +772,16 @@ export const os = defineLocale({
       catalogInstallStarted: name => `${name} æвæрд цæуы... Фæуыны фæстæ ног сесситы кусы.`,
       catalogInstallFailed: name => `${name} æвæрын нæ бантыст`,
       catalogEnvPrompt: name => `${name}-æн авторизацийы рардтæ хъæуы`,
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} куыстмæ хаст у`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} куыстмæ хаст у`,
       authenticatedMessage: (server, count) => `${server}: ${count} фæрæзы`,
       enableTool: tool => `${tool} куыстмæ хæссын`,
-      disableTool: tool => `${tool}-йы куыст ауромын`,
+      disableTool: tool => `${tool}-йы куыст ауромын`
     },
     keys: {
       loading: 'API ключытæ æмæ бæрæггæнæнтæ æвæрын...',
       failedLoad: 'API ключытæ æвæрын нæ бантыст',
-      empty: 'Ацы категорийы нысангонд ницы ис.',
+      empty: 'Ацы категорийы нысангонд ницы ис.'
     },
     model: {
       loading: 'Моделы конфигураци æрхæссын...',
@@ -777,42 +806,43 @@ export const os = defineLocale({
       tasks: {
         vision: {
           label: 'Визуал',
-          hint: 'Нывы анализ',
+          hint: 'Нывы анализ'
         },
         web_extract: {
           label: 'Вебæй раргом',
-          hint: 'Фарсы бафхæрд',
+          hint: 'Фарсы бафхæрд'
         },
         compression: {
           label: 'Компресси',
-          hint: 'Контекст компакци',
+          hint: 'Контекст компакци'
         },
         skills_hub: {
           label: 'Хъуыддæгты центр',
-          hint: 'Хъуыддаг агурын',
+          hint: 'Хъуыддаг агурын'
         },
         approval: {
           label: 'Бауагъд',
-          hint: 'Фæрæзджын авто-бауагъд',
+          hint: 'Фæрæзджын авто-бауагъд'
         },
         mcp: {
           hint: 'MCP мигæнæнты рарвыст',
-          label: 'MCP',
+          label: 'MCP'
         },
         title_generation: {
           label: 'Сæргъы генераци',
-          hint: 'Сесситы сæргътæ',
+          hint: 'Сесситы сæргътæ'
         },
         curator: {
           label: 'Куратор',
-          hint: 'Хъуыддæгты пайдайы æркаст',
-        },
-      },
+          hint: 'Хъуыддæгты пайдайы æркаст'
+        }
+      }
     },
     providers: {
       connectAccount: 'Аккаунт баст кæнын',
       haveApiKey: 'API ключ дæр ис?',
-      intro: 'Абонементæй бахизын — копи кæнынæн API ключ нæй. OpenAmer браузеры бахизыны процесс дæуæн аразы, ацы программæйы.',
+      intro:
+        'Абонементæй бахизын — копи кæнынæн API ключ нæй. OpenAmer браузеры бахизыны процесс дæуæн аразы, ацы программæйы.',
       connected: 'Баст',
       collapse: 'Бафснайын',
       connectAnother: 'Æндæр провайдер баст кæнын',
@@ -825,16 +855,17 @@ export const os = defineLocale({
       noKeysMatch: 'Дæ агуырдмæ провайдертæ нæ ссардæуы.',
       localEndpoint: {
         title: 'Локалон / хæдбар ендпоинт',
-        description: 'OpenAmer сæвæр æникид OpenAI-совместим ендпоинтмæ (Zyphra, vLLM, llama.cpp, Ollama, æмæ æндæртæ).',
+        description: 'OpenAmer сæвæр æникид OpenAI-совместим ендпоинтмæ (Zyphra, vLLM, llama.cpp, Ollama, æмæ æндæртæ).'
       },
       loading: 'Провайдертæ æвзарын...',
       removeConfirm: provider => `${provider} аппарын?`,
       removeExternalGeneric: provider => `${provider} йæхи CLI-йæ æрвынавд цæуы — уым æй аппарут.`,
       removeKeyManaged: provider => `${provider} API-йы ключæй æрвынавд у. Æй аппарут «API-йы ключтæ»-йæ.`,
-      removeTerminalConfirm: (provider, command) => `${provider} аиувæзын? Авторизацийы рардтæ сыхалынæн терминалы «${command}» æххæстгонд цæудзæн.`,
+      removeTerminalConfirm: (provider, command) =>
+        `${provider} аиувæзын? Авторизацийы рардтæ сыхалынæн терминалы «${command}» æххæстгонд цæудзæн.`,
       removeTerminalRunning: provider => `Терминалы ${provider} ӕхгӕнынад ӕххӕст кӕнын…`,
       removedMessage: provider => `${provider} аппӕрст ӕрцыд.`,
-      failedRemove: provider => `${provider} аппарын нӕ бантыст`,
+      failedRemove: provider => `${provider} аппарын нӕ бантыст`
     },
     sessions: {
       loading: 'Архивгонд сесситæ æвзарын…',
@@ -845,12 +876,14 @@ export const os = defineLocale({
       deletePermanently: 'Æнæгъæлæн фесафын',
       restored: 'Æрæвæрд æрцыд',
       autoArchiveTitle: 'Зæронд ныхæстæ автоархив кæнын',
-      autoArchiveDesc: 'Автоматиконæй архив кæн ныхæстæ, кæцытыл дæргъвæтин рæстæг ницы сарæзтай. Æрцавд ныхæстæ никуы архивгонд æрцæуынц, æмæ ницы фесафы — архивгонд ныхæстæ ам æрбацæуынц.',
+      autoArchiveDesc:
+        'Автоматиконæй архив кæн ныхæстæ, кæцытыл дæргъвæтин рæстæг ницы сарæзтай. Æрцавд ныхæстæ никуы архивгонд æрцæуынц, æмæ ницы фесафы — архивгонд ныхæстæ ам æрбацæуынц.',
       autoArchiveDaysLabel: 'Архив кæнын фæстæ',
       autoArchiveDaysUnit: 'æнæархайды бонтæ',
       autoArchiveFailed: 'Автоматикон архив нӕ феивта',
       defaultDirTitle: 'Проекты стандартон папкӕ',
-      defaultDirDesc: 'Ног сесситӕ райдайынц ацы папкӕйӕ, иннӕ равзарынмӕ. Хомагон директори пайда кӕнынӕн ӕй ӕнӕӕвӕрдӕй ныууадз.',
+      defaultDirDesc:
+        'Ног сесситӕ райдайынц ацы папкӕйӕ, иннӕ равзарынмӕ. Хомагон директори пайда кӕнынӕн ӕй ӕнӕӕвӕрдӕй ныууадз.',
       change: 'Ивын',
       choose: 'Равзарын',
       clear: 'Сыгъдӕ',
@@ -860,14 +893,17 @@ export const os = defineLocale({
       deleteFailed: 'Сӕттын нӕ рауад',
       updateDirFailed: 'Стандартон папкӕ нӕ феивта',
       clearDirFailed: 'Стандартон папкӕ нӕ сыгъдӕ кодта',
-      archivedIntro: 'Архивгонд чӕттӕ фарсы панелӕй ӕмбӕхст сты, фӕлӕ сӕ ӕппӕт фыстӕгтӕ хъахъхъӕнынц. Чӕт архивмӕ бахӕссыны тыххӕй ыл фарсы панелы Ctrl/⌘ ӕрцауынӕй ӕркъул кӕн.',
+      archivedIntro:
+        'Архивгонд чӕттӕ фарсы панелӕй ӕмбӕхст сты, фӕлӕ сӕ ӕппӕт фыстӕгтӕ хъахъхъӕнынц. Чӕт архивмӕ бахӕссыны тыххӕй ыл фарсы панелы Ctrl/⌘ ӕрцауынӕй ӕркъул кӕн.',
       messages: count => `${count} ${count === 1 ? 'message' : 'messages'}`,
       deleteConfirm: title => `«${title}» ӕнӕздахгӕ аппарын? Ацы ӕххӕстгонд ӕрмӕг фӕстӕмӕ нӕ раздахӕн ис.`,
-      defaultDirUpdated: 'Проекты папкӕйы стандартон равзӕрст ноггонд ӕрцыд — йӕ фӕлгонцгӕнӕны тыххӕй райдай ног чӕт (Ctrl/⌘+N)',
-      defaultsTo: label => `Стандартонӕй — ${label}.`,
+      defaultDirUpdated:
+        'Проекты папкӕйы стандартон равзӕрст ноггонд ӕрцыд — йӕ фӕлгонцгӕнӕны тыххӕй райдай ног чӕт (Ctrl/⌘+N)',
+      defaultsTo: label => `Стандартонӕй — ${label}.`
     },
     toolsets: {
-      noProviderOptions: 'Ацы инструментты æмбырдæн провайдеры варианттæ нæй — æй æххуысгæнæг кæн, уæд уый дæ ныры æрæвæрдимимæ кусы.',
+      noProviderOptions:
+        'Ацы инструментты æмбырдæн провайдеры варианттæ нæй — æй æххуысгæнæг кæн, уæд уый дæ ныры æрæвæрдимимæ кусы.',
       noProviders: 'Ацы инструментты æмбырдæн ныр провайдертæ нæй.',
       ready: 'Цæттæ',
       needsSignIn: 'Бахиз хъæуы',
@@ -916,7 +952,7 @@ export const os = defineLocale({
         selectedTitle: 'Бэкенд равзæрст',
         needsSetupHint: 'Ныр ацы бэкенд равзарæн ис — командæтæ нæ бакусдзысты, онг цæмæй сæвæрд æххæст уа.',
         selectedMessage: backend => `Терминалы командæтæ ныр ${backend}-ы фæрцы куыст кæнынц. Ног сеанстæм хъæуы.`,
-        failedSelect: backend => `${backend} равзарын нæ бантыст`,
+        failedSelect: backend => `${backend} равзарын нæ бантыст`
       },
       savedMessage: key => `${key} ноггонд ӕрцыд.`,
       removedMessage: key => `${key} аппӕрст ӕрцыд.`,
@@ -926,8 +962,10 @@ export const os = defineLocale({
       removeConfirm: key => `${key} .env-æй сыхалын?`,
       selectedMessage: provider => `${provider} ныр актив у.`,
       failedSelect: provider => `${provider} равзарын не ’рцыд`,
-      openamerAuthNeededMessage: provider => `${provider} æвæрд у, фæлæ актив нæ рауыйдзæн, цалынмæ OpenAmer Порталмæ нæ бахизай.`,
-      postSetupHint: step => `Ацы бекенд æрмæст æнæрхъæн æвæрын домы (${step}). Ацы компьютеры кусы — æрцыдæй бирæ минут рацæуа.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} æвæрд у, фæлæ актив нæ рауыйдзæн, цалынмæ OpenAmer Порталмæ нæ бахизай.`,
+      postSetupHint: step =>
+        `Ацы бекенд æрмæст æнæрхъæн æвæрын домы (${step}). Ацы компьютеры кусы — æрцыдæй бирæ минут рацæуа.`,
       postSetupCompleteMessage: step => `${step} æвæрд у.`,
       postSetupErrorMessage: step => `${step}-ы журнал бакæс.`,
       postSetupFailed: step => `${step}-ы æвæрд аразын не ’рцыд`,
@@ -937,10 +975,10 @@ export const os = defineLocale({
       failedSelectCapability: provider => `${provider} æвæрын нæ бантыст`,
       modelCount: count => `${count} модель${count === 1 ? '' : 's'}`,
       modelSelectedMessage: model => `${model} ног сеанстæм хъæуы.`,
-      failedSelectModel: model => `${model} равзарын нæ бантыст`,
+      failedSelectModel: model => `${model} равзарын нæ бантыст`
     },
     fieldLabels: FIELD_LABELS,
-    fieldDescriptions: FIELD_DESCRIPTIONS,
+    fieldDescriptions: FIELD_DESCRIPTIONS
   },
   skills: {
     tabSkills: 'Дæсныйæдтæ',
@@ -959,7 +997,8 @@ export const os = defineLocale({
     noDescription: 'Æвдыст нæй.',
     configured: 'Конфигурацигонд',
     needsKeys: 'Æхсæртæ хъæуы',
-    visionModelHint: 'Кæсыны функци пайда кæны дæ æххуыс моделы конфигурациæй — нывты фадæттæ кæмæ ис, уыцы модель æвзарынц уым, нæ алы провайдеры дæр ам.',
+    visionModelHint:
+      'Кæсыны функци пайда кæны дæ æххуыс моделы конфигурациæй — нывты фадæттæ кæмæ ис, уыцы модель æвзарынц уым, нæ алы провайдеры дæр ам.',
     visionModelLink: 'Кæсыны модель равзар Æвæрæнтæ → Моделтæ',
     skillsLoadFailed: 'Дæсныйæдтæ æвзарын нæ бантыст',
     toolsetsRefreshFailed: 'Мигæнæнты æмбырдтæ ног кæнын нæ бантыст',
@@ -977,7 +1016,7 @@ export const os = defineLocale({
     provenance: {
       agent: 'Ахуыргонд',
       bundled: 'Бындурон',
-      hub: 'Хаб',
+      hub: 'Хаб'
     },
     changesApplyNewSessions: 'Ивдтытæ ног сесситæм хæцынц.',
     skillUpdated: 'Дæсныйад ноггонд',
@@ -1010,7 +1049,7 @@ export const os = defineLocale({
       trust: {
         builtin: 'бындурон',
         trusted: 'æууæнкджын',
-        community: 'æхсæнад',
+        community: 'æхсæнад'
       },
       verdictSafe: 'Æдас',
       verdictCaution: 'Хъусдард',
@@ -1030,7 +1069,7 @@ export const os = defineLocale({
       timedOut: sources => `Уæхт сабис: ${sources}`,
       findings: count => `${count} ссард${count === 1 ? '' : 's'}`,
       installStarted: name => `Инсталлацион ${name}...`,
-      uninstallStarted: name => `Деинсталлацион ${name}...`,
+      uninstallStarted: name => `Деинсталлацион ${name}...`
     },
     tabMcp: 'MCP',
     toolsetsEnabled: (enabled, total) => `${enabled}/${total} кусæнгæрзты æмбырдтæ æртых сты`,
@@ -1062,9 +1101,10 @@ export const os = defineLocale({
     pluginsSearchFailed: 'ГитХабы фынд уынын',
     pluginsDiscoverAction: query => `ГитХабы фынд "${query}"ы хъуы`,
     pluginsDiscoverResults: (n, query) => `${n} репозитори openamer-plugin тæгæн «${query}» æнæ`,
-    pluginsDiscoverEmpty: query => `ГитХабы "${query}"ы хъуы иу фындта — фынд æмӕ openamer-plugin топикæй кафыуыл репозиторийты фынд, уæд аутентификаци дзыл ГитХаб фынд лимитты. Цугъау owner/repo cimaстæ уарзыд.`,
+    pluginsDiscoverEmpty: query =>
+      `ГитХабы "${query}"ы хъуы иу фындта — фынд æмӕ openamer-plugin топикæй кафыуыл репозиторийты фынд, уæд аутентификаци дзыл ГитХаб фынд лимитты. Цугъау owner/repo cimaстæ уарзыд.`,
     pluginsStatusInactive: 'иуæвдзыл',
-    pluginsToggleFailed: 'Плагины дӕ уынын хъуыуыл',
+    pluginsToggleFailed: 'Плагины дӕ уынын хъуыуыл'
   },
   starmap: {
     title: 'Ӕрмӕджы граф',
@@ -1080,7 +1120,8 @@ export const os = defineLocale({
     emptyTitle: 'Нырма ницы базыдта',
     emptyDesc: 'Куыд OpenAmer дӕ куыстӕн фӕрцитӕ ӕмӕ ӕрмӕгтӕ аразы, афтӕ уыдон фӕзынынц ам.',
     share: 'Картӕ хабарын',
-    shareHint: 'Ацы картӕ хабарынӕн код копи кӕның, кӕнӕ йӕ бафтау ӕвзарынӕн. Уый бахасты ӕрмӕстдӕр фӕлгонц, дӕ ӕрмӕг кӕнӕ фӕрциты текст нӕ.',
+    shareHint:
+      'Ацы картӕ хабарынӕн код копи кӕның, кӕнӕ йӕ бафтау ӕвзарынӕн. Уый бахасты ӕрмӕстдӕр фӕлгонц, дӕ ӕрмӕг кӕнӕ фӕрциты текст нӕ.',
     shareTitle: 'Картӕ импорт / экспорт кӕнын',
     sharePlaceholder: 'Картӕйы код бафтау…',
     copy: 'Картӕйы код копи кӕнын',
@@ -1091,7 +1132,7 @@ export const os = defineLocale({
     importedBadge: 'Импортгонд картæ',
     resetToMine: 'Мæ картæмæ раздæх',
     subtitle: (nodes, clusters) => `${nodes} арӕхстдзинады ${clusters} категорийы`,
-    importSuccess: nodes => `Загружен карт ${nodes} ${nodes === 1 ? 'node' : 'nodes'}-имæ.`,
+    importSuccess: nodes => `Загружен карт ${nodes} ${nodes === 1 ? 'node' : 'nodes'}-имæ.`
   },
   agents: {
     close: 'Агентты æхгæнын',
@@ -1121,7 +1162,7 @@ export const os = defineLocale({
     ageDays: days => `${days} боны размӕ`,
     durationSeconds: seconds => `${seconds} сек`,
     durationMinutes: (minutes, seconds) => `${minutes} мин ${seconds} сек`,
-    tokens: value => `${value} токены`,
+    tokens: value => `${value} токены`
   },
   commandCenter: {
     close: 'Командæйы центры æхгæнын',
@@ -1157,7 +1198,7 @@ export const os = defineLocale({
       referenceImageInvalid: 'Уыцы æвдисæн ныв бакæсын нæ бантыст. Фæлвар PNG, JPG, WebP кæнæ GIF.',
       adopt: 'Райсын',
       startOver: 'Ногæй райдайын',
-      hatchRow: (_state, done, total) => `Эскиз фрейма ${done} из ${total}…`,
+      hatchRow: (_state, done, total) => `Эскиз фрейма ${done} из ${total}…`
     },
     installTheme: {
       title: 'Темæ сæвæрын…',
@@ -1169,7 +1210,7 @@ export const os = defineLocale({
       install: 'Сæвæрын',
       installing: 'Сæвæрын...',
       installed: 'Сæвæрд',
-      installs: count => `${count} ӕвӕрды`,
+      installs: count => `${count} ӕвӕрды`
     },
     settingsFields: 'Æвæрдты фæзтæ',
     mcpServers: 'MCP-сервертæ',
@@ -1178,49 +1219,49 @@ export const os = defineLocale({
       maintenance: 'Хъахъхъæнынад',
       sessions: 'Сесситæ',
       system: 'Системӕ',
-      usage: 'Пайда',
+      usage: 'Пайда'
     },
     sectionDescriptions: {
       maintenance: 'Диагностикӕ, резервон копиктӕ, куратор ӕмӕ меморийы дӕнттӕ',
       sessions: 'Сесситӕ агур ӕмӕ сӕ рауадз',
       system: 'Статус, логтӕ ӕмӕ системон архайдтӕ',
-      usage: 'Токентӕ, хардз ӕмӕ дӕсныйадты архайд рӕстӕджы дӕргъы',
+      usage: 'Токентӕ, хардз ӕмӕ дӕсныйадты архайд рӕстӕджы дӕргъы'
     },
     nav: {
       newChat: {
         title: 'Ног сесси',
-        detail: 'Ног сесси райдай',
+        detail: 'Ног сесси райдай'
       },
       settings: {
         title: 'Уагӕвӕрдтӕ',
-        detail: 'OpenAmer десктопы уагӕвӕрдтӕ',
+        detail: 'OpenAmer десктопы уагӕвӕрдтӕ'
       },
       skills: {
         title: 'Мӕнттӕ',
-        detail: 'Дӕсныйадтӕ, инструменттӕ ӕмӕ MCP сервертӕ',
+        detail: 'Дӕсныйадтӕ, инструменттӕ ӕмӕ MCP сервертӕ'
       },
       messaging: {
         title: 'Хабарӕвӕрд',
-        detail: 'Telegram, Slack, Discord ӕмӕ иннӕтӕ сӕвӕр',
+        detail: 'Telegram, Slack, Discord ӕмӕ иннӕтӕ сӕвӕр'
       },
       artifacts: {
         title: 'Артефакттӕ',
-        detail: 'Генерацигонд рауадзынгтӕ фен',
-      },
+        detail: 'Генерацигонд рауадзынгтӕ фен'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'Сесситы панель',
-        detail: 'Сесситӕ агур, сӕ фиксаци кӕн ӕмӕ сӕ рауадз',
+        detail: 'Сесситӕ агур, сӕ фиксаци кӕн ӕмӕ сӕ рауадз'
       },
       system: {
         title: 'Системӕйы панель',
-        detail: 'Шлюзы статус, логтӕ, ногӕй райдайын/нывдар',
+        detail: 'Шлюзы статус, логтӕ, ногӕй райдайын/нывдар'
       },
       usage: {
         title: 'Пайдайыны панель',
-        detail: 'Токен, аргъ ӕмӕ дӕсныды архайд',
-      },
+        detail: 'Токен, аргъ ӕмӕ дӕсныды архайд'
+      }
     },
     providerNavigate: 'Навигаци',
     providerSessions: 'Сесситӕ',
@@ -1265,7 +1306,8 @@ export const os = defineLocale({
       backup: 'Резервон копи саразын',
       backupDesc: 'Конфиг, меморитæ, дæсныйæдтæ æмæ сесситæ zip-кæнут',
       debugShare: 'Дебаг хæлиу кæнын',
-      debugShareDesc: 'Редакцигонд отчёт æмæ логтæ æвæрут, хæлиуæн ссылкæтæ ссарут (6 сахаты фæстæ автоматиконæй аиуæг кæны)',
+      debugShareDesc:
+        'Редакцигонд отчёт æмæ логтæ æвæрут, хæлиуæн ссылкæтæ ссарут (6 сахаты фæстæ автоматиконæй аиуæг кæны)',
       debugShareRunning: 'Дебаг отчёт æвæрын...',
       debugShareLinks: 'Хæлиуæн ссылкæтæ',
       debugShareFailed: 'Дебаг хæлиу нæ рауад',
@@ -1282,7 +1324,7 @@ export const os = defineLocale({
       resetConfirm: target => `Удалить ${target}? Это действие нельзя отменить.`,
       resetDone: files => `Удалено ${files}.`,
       actionStarted: name => `${name} райдыдта — журналмæ цæст дарын...`,
-      actionFailed: name => `${name} райдайын нæ фæразта`,
+      actionFailed: name => `${name} райдайын нæ фæразта`
     },
     logSearchPlaceholder: 'Логы рæнхъытæ фильтр кæнут...',
     branches: 'Къабæзтæ',
@@ -1306,7 +1348,7 @@ export const os = defineLocale({
       generatedTag: 'Сгенерировано',
       adoptFailed: 'Не удалось усыновить этого уæлæртæ.',
       toggleFailed: 'Не удалось переключить уæлæртæ.',
-      noneAvailable: 'Уæлæртæ небæр у — выберите один ниже для установки.',
+      noneAvailable: 'Уæлæртæ небæр у — выберите один ниже для установки.'
     },
     openamerActiveSessions: (version, count) => `OpenAmer ${version} · Активны сессии ${count}`,
     actionStartedWaiting: 'Действие начато, ожидание статуса...',
@@ -1332,7 +1374,7 @@ export const os = defineLocale({
     noSkillActivity: 'Активность навыков еще не зафиксирована.',
     actions: count => `${count} архайды`,
     logFile: 'Файл лога',
-    logLevel: 'Уровень',
+    logLevel: 'Уровень'
   },
   messaging: {
     search: 'Мессенджертæ агурын...',
@@ -1347,7 +1389,7 @@ export const os = defineLocale({
       not_configured: 'Хъæуы æрæвæрд',
       pending_restart: 'Хъæуы ногæй райдайын',
       retrying: 'Ногæй фæлвары',
-      startup_failed: 'Райдайын нæ бантыст',
+      startup_failed: 'Райдайын нæ бантыст'
     },
     unknown: 'Æнæзонгæ',
     hintPendingRestart: 'Ацы ивддзинад æххæст кæнынæн статусбарæй гейты ногæй райдай кæн.',
@@ -1359,130 +1401,131 @@ export const os = defineLocale({
     openSetupGuide: 'Æрæвæрды къухдариуæг байгом кæн',
     required: 'Æнæмæнг',
     recommended: 'Рекомендацигонд',
-    noTokenNeeded: 'Ацы платформæн ам токен нæ хъæуы. Уæлдæр æрæвæрды къухдариуæгæй пайда кæн, стæй дæлдæр æй байгом кæн.',
+    noTokenNeeded:
+      'Ацы платформæн ам токен нæ хъæуы. Уæлдæр æрæвæрды къухдариуæгæй пайда кæн, стæй дæлдæр æй байгом кæн.',
     enabled: 'Архайгæ',
     fieldCopy: {
       SLACK_APP_TOKEN: {
         help: 'Socket Mode-æн хъæуы æпп-æмвæзады токен.',
         placeholder: 'Slack-ы æпп-токен бауадзут',
-        label: 'Слэчы æфтуаны токен',
+        label: 'Слэчы æфтуаны токен'
       },
       SLACK_ALLOWED_USERS: {
         label: 'Slack-ы бардзинады архайджыты ID-тæ',
-        help: 'Хорз. Slack-ы архайджыты ID-тæ, хъæппæй хицæнгонд.',
+        help: 'Хорз. Slack-ы архайджыты ID-тæ, хъæппæй хицæнгонд.'
       },
       MATTERMOST_URL: {
         label: 'Серверы URL',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Боты токен',
+        label: 'Боты токен'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'Бардзинады архайджыты ID-тæ',
-        help: 'Хорз. Mattermost-ы архайджыты ID-тæ, хъæппæй хицæнгонд.',
+        help: 'Хорз. Mattermost-ы архайджыты ID-тæ, хъæппæй хицæнгонд.'
       },
       MATRIX_HOMESERVER: {
         label: 'Хæдзарон серверы URL',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Бардзинады токен',
+        label: 'Бардзинады токен'
       },
       MATRIX_USER_ID: {
         label: 'Боты архайæджы ID',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'Matrix-ы бардзинады архайджыты ID-тæ',
-        help: 'Хорз. Архайджыты ID-тæ, @user:server форматæй, хъæппæй хицæнгонд.',
+        help: 'Хорз. Архайджыты ID-тæ, @user:server форматæй, хъæппæй хицæнгонд.'
       },
       SIGNAL_HTTP_URL: {
         label: 'Signal-бриджы URL',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'Архайæг signal-cli REST-бриджы URL.',
+        help: 'Архайæг signal-cli REST-бриджы URL.'
       },
       SIGNAL_ACCOUNT: {
         label: 'Телефоны номер',
-        help: 'Дӕ signal-cli-мостмӕ регистрацигонд номыр.',
+        help: 'Дӕ signal-cli-мостмӕ регистрацигонд номыр.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Барӕгонд Signal-архайджытӕ',
-        help: 'Рекомендацигонд. Signal-идентификатортӕ запятойтӕй.',
+        help: 'Рекомендацигонд. Signal-идентификатортӕ запятойтӕй.'
       },
       WHATSAPP_ENABLED: {
         label: 'WhatsApp-мост бакусын кӕнын',
-        help: 'Дӕллаг переключательӕй автоматиконӕй ӕвӕрд цӕуы. Йӕ ма фехъуыс, уӕдмӕ дӕм хъуыддаг кӕй у, уый нӕ зонай.',
+        help: 'Дӕллаг переключательӕй автоматиконӕй ӕвӕрд цӕуы. Йӕ ма фехъуыс, уӕдмӕ дӕм хъуыддаг кӕй у, уый нӕ зонай.'
       },
       WHATSAPP_MODE: {
-        label: 'Мосты режим',
+        label: 'Мосты режим'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Барӕгонд WhatsApp-архайджытӕ',
-        help: 'Рекомендацигонд. Телефон номертӕ кӕнӕ WhatsApp ID-тӕ запятойтӕй.',
+        help: 'Рекомендацигонд. Телефон номертӕ кӕнӕ WhatsApp ID-тӕ запятойтӕй.'
       },
       TELEGRAM_BOT_TOKEN: {
         label: 'Боты токен',
         help: '@БотФазеры ӕххуысӕй бот саразут, стӕй уын куы радта, уыцы токен аппӕрут.',
-        placeholder: 'Телеграмы боты токен аппӕрут',
+        placeholder: 'Телеграмы боты токен аппӕрут'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'Телеграмы бардджын архайджыты ID-тӕ',
-        help: 'Рекомендаци кӕнӕм. @Юзеринфоботӕй райсгӕ нымӕцон ID-тӕ запятойтӕй хицӕн кӕнут. Уый нӕй куы уа, уӕд алчи дӕр уӕ ботмӕ хъусынгӕнӕг фыста кӕнын.',
+        help: 'Рекомендаци кӕнӕм. @Юзеринфоботӕй райсгӕ нымӕцон ID-тӕ запятойтӕй хицӕн кӕнут. Уый нӕй куы уа, уӕд алчи дӕр уӕ ботмӕ хъусынгӕнӕг фыста кӕнын.'
       },
       TELEGRAM_PROXY: {
         label: 'Проксийы URL',
-        help: 'Хъӕуы ӕрмӕст уыцы хызты, кӕм Телеграм блокгонд у.',
+        help: 'Хъӕуы ӕрмӕст уыцы хызты, кӕм Телеграм блокгонд у.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Боты токен',
-        help: 'Дискорды аразджыты порталы ӕфтуан саразут, бот бафтаут, стӕй йӕ токен аппӕрут.',
+        help: 'Дискорды аразджыты порталы ӕфтуан саразут, бот бафтаут, стӕй йӕ токен аппӕрут.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'Дискорды фæрæзгæ архайджыты идентификатортæ',
-        help: 'Рекомендаци. Дискорды архайджыты идентификатортæ запъятойтæй дих кæнут.',
+        help: 'Рекомендаци. Дискорды архайджыты идентификатортæ запъятойтæй дих кæнут.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Дзуаппы стиль',
-        help: 'Фыццаг, иууылдæр кæнæ æхгæд.',
+        help: 'Фыццаг, иууылдæр кæнæ æхгæд.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Дискорды алы архайæгæн дæр бар ратт',
-        help: 'Æрмæстдæр æвзæрынæн. Куы уа æцæг, уæд алы адæймаг дæр боты хицæн фыстæджытæ хæссын кæндзæн фæрæзгæты номхыгъдæй уæлдай.',
+        help: 'Æрмæстдæр æвзæрынæн. Куы уа æцæг, уæд алы адæймаг дæр боты хицæн фыстæджытæ хæссын кæндзæн фæрæзгæты номхыгъдæй уæлдай.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'Сæйраг каналы идентификатор',
-        help: 'Бот хæдæг æмæндзæнтæ кæмæ арвыст кæны, уыцы канал (кроны фæстиуджытæ, æрымысынадтæ).',
+        help: 'Бот хæдæг æмæндзæнтæ кæмæ арвыст кæны, уыцы канал (кроны фæстиуджытæ, æрымысынадтæ).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Сæйраг каналы ном',
-        help: 'Сæйраг каналы ном, кæцы равдыст цæуы журналты æмæ уавæры информацийы.',
+        help: 'Сæйраг каналы ном, кæцы равдыст цæуы журналты æмæ уавæры информацийы.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'АйМесседжы алы архайæгæн дæр бар ратт',
-        help: 'Куы уа æцæг, уæд БлуБаблзы фæрæзгæты номхыгъд ма бæрæг кæн.',
+        help: 'Куы уа æцæг, уæд БлуБаблзы фæрæзгæты номхыгъд ма бæрæг кæн.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Маттермост-ы алы архайæгæн дæр бар ратт',
+        label: 'Маттермост-ы алы архайæгæн дæр бар ратт'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Сæйраг канал',
+        label: 'Сæйраг канал'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'QQ-йы алы архайæгæн дæр бар ратт',
+        label: 'QQ-йы алы архайæгæн дæр бар ратт'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'QQ-йы сæйраг канал',
-        help: 'Кроны æрвитынæн стандартон канал кæнæ къорд.',
+        help: 'Кроны æрвитынæн стандартон канал кæнæ къорд.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'QQ-йы сæйраг каналы ном',
+        label: 'QQ-йы сæйраг каналы ном'
       },
       SLACK_BOT_TOKEN: {
         label: 'Слэчы боты токен',
         help: 'Дæ Слэчы æфтуан æвæрæд кæныны фæстæ райс боты токен «OAuth æмæ бартæ» хайæй.',
-        placeholder: 'Ныффысс Слэчы боты токен',
-      },
+        placeholder: 'Ныффысс Слэчы боты токен'
+      }
     },
     advanced: count => `Дополнительно (${count})`,
     disabled: 'Сæст',
@@ -1505,8 +1548,7 @@ export const os = defineLocale({
     failedUpdate: name => `Нӕ бантыст ног кӕнын ${name}`,
     failedSave: name => `Нӕ бантыст бахъахъхъӕнын ${name}`,
     failedClear: key => `Нӕ бантыст ссӕрфын ${key}`,
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   webhooks: {
     search: 'Агур webhooks...',
@@ -1515,7 +1557,8 @@ export const os = defineLocale({
     hint: 'Подпискӕты ивддзинӕдтӕ hot-reload кӕнынц, ресивер кусын куы райдайа. Ӕстӕг подпискӕтӕ иннӕфарсӕй цӕуӕг цаутӕ нӕ райсынц.',
     empty: 'Webhook-подпискӕтӕ нырма нӕй.',
     disabledTitle: 'Webhook-ресивер ӕстӕг',
-    disabledBody: 'Webhooks сты сӕхи gateway-платформӕ. Сӕ ам бакусын кӕн, цӕмӕй иннӕфарсӕй цӕуӕг HTTP-цаутӕ райсай; чат-каналтӕ хъӕуы ӕрмӕстдӕр, подпискӕ Telegram, Discord, Slack кӕнӕ ӕндӕр каналмӕ кӕй ратты.',
+    disabledBody:
+      'Webhooks сты сӕхи gateway-платформӕ. Сӕ ам бакусын кӕн, цӕмӕй иннӕфарсӕй цӕуӕг HTTP-цаутӕ райсай; чат-каналтӕ хъӕуы ӕрмӕстдӕр, подпискӕ Telegram, Discord, Slack кӕнӕ ӕндӕр каналмӕ кӕй ратты.',
     enable: 'Webhooks бакусын кӕнын',
     enabling: 'Бакусын кӕны...',
     enableRow: 'Бакусын кӕнын',
@@ -1562,7 +1605,7 @@ export const os = defineLocale({
       telegram: 'Telegram',
       discord: 'Discord',
       slack: 'Slack',
-      github_comment: 'GitHub-ы комментарий',
+      github_comment: 'GitHub-ы комментарий'
     },
     subscriptions: (count: number) => `Фыссынтæ (${count})`,
     enabled: (name: string) => `Куыстмæ æвæрд: "${name}"`,
@@ -1570,7 +1613,7 @@ export const os = defineLocale({
     deleteFailed: (name: string) => `"${name}" ныффесын нæ бантыст`,
     toggleFailed: (name: string) => `"${name}" ног кæнын нæ бантыст`,
     restartFailed: (detail: string) => `Шлюз ногæй райдайын кæнын нæ бантыст${detail}`,
-    createFailed: (detail: string) => `Сфæлдисын нæ бантыст: ${detail}`,
+    createFailed: (detail: string) => `Сфæлдисын нæ бантыст: ${detail}`
   },
   profiles: {
     renameMenu: 'Ном ивын…',
@@ -1648,14 +1691,15 @@ export const os = defineLocale({
     failedLoadSoul: 'SOUL.md уарзыст уынын',
     failedSaveSoul: 'SOUL.md хъуыуыст уынын',
     failedCreate: 'Профил кæныст уынын',
-    failedRename: 'Профил нæвæр ном уарзыст уынын',
+    failedRename: 'Профил нæвæр ном уарзыст уынын'
   },
   cron: {
     failedSave: 'Cron-куыст бавæрын нæ бантыст',
     editTitle: 'Cron-куыст ивын',
     createTitle: 'Ног cron-куыст',
     editDesc: 'График, промпт кæнæ рарвитыны нысан фестын. Ивддзинæдтæ архайдзысты иннæ æххæсты рæстæг.',
-    createDesc: 'Промпт æвæр, цæмæй æххæст æрцæуа автоматиконæй. Пайда кæн cron-синтаксисæй кæнæ æрдзон фразæй, зæгъæм «алы 15 минуты».',
+    createDesc:
+      'Промпт æвæр, цæмæй æххæст æрцæуа автоматиконæй. Пайда кæн cron-синтаксисæй кæнæ æрдзон фразæй, зæгъæм «алы 15 минуты».',
     nameLabel: 'Ном',
     namePlaceholder: 'Райсомы бацагаф',
     promptLabel: 'Промпт',
@@ -1697,7 +1741,7 @@ export const os = defineLocale({
     createAction: 'Cron саразын',
     tabs: {
       jobs: 'Куыстытæ',
-      blueprints: 'Блюпринттæ',
+      blueprints: 'Блюпринттæ'
     },
     blueprints: {
       tab: 'Блюпринттæ',
@@ -1711,7 +1755,7 @@ export const os = defineLocale({
       loading: 'Блюпринттæ æрбафтауы...',
       failedLoad: 'Блюпринттæ æрбафтауын нæ рауад',
       emptyTitle: 'Блюпринттæ нæй',
-      emptyDesc: 'Ацы бэкенды автоматизацийы блюпринттæ нæй.',
+      emptyDesc: 'Ацы бэкенды автоматизацийы блюпринттæ нæй.'
     },
     close: 'Cron даххъуыд',
     title: 'Плануыгдзыл уæззаг',
@@ -1725,14 +1769,14 @@ export const os = defineLocale({
       paused: 'уастылта',
       disabled: 'иуæвдзыл',
       error: 'бузг',
-      completed: 'уарзыдта',
+      completed: 'уарзыдта'
     },
     deliveryLabels: {
       local: 'Фыс десктоп',
       telegram: 'Telegram',
       discord: 'Discord',
       slack: 'Slack',
-      email: 'Электрон пост',
+      email: 'Электрон пост'
     },
     scheduleLabels: {
       daily: 'Хуыцауы бон',
@@ -1741,7 +1785,7 @@ export const os = defineLocale({
       monthly: 'Майы бон',
       hourly: 'Сæхъуы бон',
       'every-15-minutes': 'Хуыцæу 15 минут',
-      custom: 'Сæрмагонд',
+      custom: 'Сæрмагонд'
     },
     scheduleHints: {
       daily: 'Хуыцауы бон 9:00-ы',
@@ -1750,7 +1794,7 @@ export const os = defineLocale({
       monthly: 'Алы мæйы фыццаг бон райсом 9:00',
       hourly: 'Алы сахаты райдиан',
       'every-15-minutes': 'Алы 15 минут',
-      custom: 'Кроны синтаксис кæнæ æрдзон æвзаг',
+      custom: 'Кроны синтаксис кæнæ æрдзон æвзаг'
     },
     days: {
       '0': 'Хуыцаубон',
@@ -1760,7 +1804,7 @@ export const os = defineLocale({
       '4': 'Цыппӕрӕм',
       '5': 'Майрӕмбон',
       '6': 'Сабат',
-      '7': 'Хуыцаубон',
+      '7': 'Хуыцаубон'
     },
     dayFallback: value => `бон ${value}`,
     everyDayAt: time => `Алы бон ${time}`,
@@ -1770,7 +1814,8 @@ export const os = defineLocale({
     topOfHour: 'Алы сахаты райдайӕны',
     everyHourAt: minute => `Алы сахат :${minute}-йы`,
     newCron: 'Ног крон',
-    emptyDescNew: 'Кроны ивгъуыдмæ гæсгæ промпт æххæст кæныны график. OpenAmer йæ æххæст кæндзæн æмæ фæстиуджытæ рарвитдзæн æвзæрст бынатмæ.',
+    emptyDescNew:
+      'Кроны ивгъуыдмæ гæсгæ промпт æххæст кæныны график. OpenAmer йæ æххæст кæндзæн æмæ фæстиуджытæ рарвитдзæн æвзæрст бынатмæ.',
     emptyDescSearch: 'Уæрæхдæр агуырд бафæлвар.',
     emptyTitleNew: 'Нысангонд кусджытæ ма ис',
     emptyTitleSearch: 'Сæмбæлдытæ не ис',
@@ -1782,7 +1827,7 @@ export const os = defineLocale({
     hideRuns: 'Æххæстдзинæдтæ басакка кæнын',
     runHistory: 'Рунды хъады',
     actionsFor: title => `Дыгъдæрттæ ${title}-ы стæм`,
-    actionsTitle: 'Cron job-ы дыгъдæрттæ',
+    actionsTitle: 'Cron job-ы дыгъдæрттæ'
   },
   artifacts: {
     refreshing: 'Артефакттæ ног кæнын',
@@ -1816,14 +1861,14 @@ export const os = defineLocale({
     copyUrl: 'URL копи',
     copyPath: 'Фӕрдыг копи',
     rangeOf: (start, end, total) => `${start}-${end} æмæ ${total}`,
-    goToPage: (itemLabel, page) => `Цыд ${itemLabel} цæхцæхы ${page}`,
+    goToPage: (itemLabel, page) => `Цыд ${itemLabel} цæхцæхы ${page}`
   },
   sidebar: {
     nav: {
       'new-session': 'Ног сесси',
       skills: 'Фӕрӕзтытӕ',
       messaging: 'Хабӕрттӕ',
-      artifacts: 'Артефакттӕ',
+      artifacts: 'Артефакттӕ'
     },
     searchAria: 'Сесситӕ агурын',
     searchPlaceholder: 'Сесситӕ агурын…',
@@ -1854,8 +1899,10 @@ export const os = defineLocale({
       namePlaceholder: 'з.æ. Skunkworks',
       foldersLabel: 'Папкæтæ',
       ideaLabel: 'Хъуыды',
-      staleBackend: 'Раив OpenAmer-ы бэкенд проекттæ аразынæн — дæ бэкенд ацы десктоп-программæйæ зæронддæр у (Settings → Updates → Backend).',
-      deleteConfirm: 'Ацы æвæрд проект OpenAmer-æй сыхафы. Файлтæ, git-репозиторитæ æмæ worktree-тæ æнæивгæ баззайдзысты.',
+      staleBackend:
+        'Раив OpenAmer-ы бэкенд проекттæ аразынæн — дæ бэкенд ацы десктоп-программæйæ зæронддæр у (Settings → Updates → Backend).',
+      deleteConfirm:
+        'Ацы æвæрд проект OpenAmer-æй сыхафы. Файлтæ, git-репозиторитæ æмæ worktree-тæ æнæивгæ баззайдзысты.',
       startWork: 'Ног worktree',
       newWorktreeTitle: 'Ног worktree',
       newWorktreeDesc: 'Ацы worktree-æн къабазы ном ратт.',
@@ -1875,11 +1922,13 @@ export const os = defineLocale({
       noBranches: 'Къабазтæ не ссардтой',
       removeWorktree: 'Worktree сыхаф',
       removeWorktreeFailed: 'Worktree аиуварс кæнын нæ бафæндыд (коммитгонд нæ æрцыд ивындзинæдтæ?)',
-      removeWorktreeConfirm: 'Git-æй аиуварс æй кæн (worktree-ы директори сыхафы; къабаз баззайы), кæнæ лæн фарс панелæй басæтт æмæ worktree дискыл ныууадз.',
-      removeWorktreeDirty: 'Ацы worktree-йы ис коммитгонд нæ æрцыд ивындзинæдтæ. Тæрхъуыдæй æй аиуварс кæн (уыцы ивындзинæдтæ фесафынц), кæнæ лæн басæтт æмæ дискыл æй ныууадз.',
+      removeWorktreeConfirm:
+        'Git-æй аиуварс æй кæн (worktree-ы директори сыхафы; къабаз баззайы), кæнæ лæн фарс панелæй басæтт æмæ worktree дискыл ныууадз.',
+      removeWorktreeDirty:
+        'Ацы worktree-йы ис коммитгонд нæ æрцыд ивындзинæдтæ. Тæрхъуыдæй æй аиуварс кæн (уыцы ивындзинæдтæ фесафынц), кæнæ лæн басæтт æмæ дискыл æй ныууадз.',
       forceRemove: 'Тæрхъуыдæй аиуварс кæн',
       back: 'Æппæт проекттæ',
-      ideaPlaceholder: "Цы быть æфсæн у незæрæн? (хабæрттæ IDEA.md-ы)",
+      ideaPlaceholder: 'Цы быть æфсæн у незæрæн? (хабæрттæ IDEA.md-ы)',
       ideaGenerate: 'Идейæ рæсуг кæн',
       ideaGenerating: 'Рæсуг кæнæн...',
       ideaShuffle: 'Шаблонæтæ цæхцæх кæн',
@@ -1902,7 +1951,7 @@ export const os = defineLocale({
       branchOff: () => ({ after: '', before: 'branch off ' }),
       enter: label => `Уар ${label}`,
       reorder: label => `Рæтты кæн ${label}`,
-      toggle: label => `Сессионæтæ ${label} сæрæг/уар`,
+      toggle: label => `Сессионæтæ ${label} сæрæг/уар`
     },
     loading: 'Æвгъауы…',
     loadMore: 'Фылдæр æвгъау',
@@ -1937,19 +1986,19 @@ export const os = defineLocale({
       actionsFor: title => `Дыгъдæрттæ ${title}-ы стæм`,
       handoffOrigin: platform => `Передан ${platform}-ы`,
       ownedByProfile: profile => `Профил: ${profile}`,
-      untitledChat: id => `Чат ${id}`,
+      untitledChat: id => `Чат ${id}`
     },
     dateDivider: {
       today: 'Абон раздæр',
       yesterday: 'Знон',
       thisWeek: 'Ацы къуыри раздæр',
       lastWeek: 'Ивгъуыд къуыри',
-      thisMonth: 'Ацы мæй раздæр',
+      thisMonth: 'Ацы мæй раздæр'
     },
     noMatch: query => `Сессионæтæ “${query}”-ы хъæттæ нæс`,
     newSessionIn: label => `Ногдæр сессион ${label}-ы`,
     showMoreIn: (count, label) => `Уар ${count} нæг ${label}-ы`,
-    loadCount: step => `Уар ${step} нæг`,
+    loadCount: step => `Уар ${step} нæг`
   },
   composer: {
     message: 'Хабар',
@@ -1981,7 +2030,7 @@ export const os = defineLocale({
       'composer.history': 'Поповер / истори зылд',
       'composer.mention': 'ссылаться на файлы, папки, URL-адреса и Гит',
       'composer.slash': 'палитра команд со слэшем',
-      'composer.help': 'эта краткая справка (удалить, чтобы закрыть)',
+      'composer.help': 'эта краткая справка (удалить, чтобы закрыть)'
     },
     attachUrlTitle: 'Басвæр URL',
     attachUrlDesc: 'OpenAmer æрвитдзæн фарс æмæ йæ бафтаудзæн ацы рауагъды контекстæн.',
@@ -2025,37 +2074,37 @@ export const os = defineLocale({
       codeReview: {
         label: 'Коды æркаст',
         description: 'Ныры ивддзинады регресситæ, æрæфтыд кæрон уавæртæ æмæ æнæ тесттæ сбæрæг кæн',
-        text: 'Дæ хорзæхæй, ацы æркаст кæн рæдыдтæ, регресситæ æмæ æнæ тестты тыххæй',
+        text: 'Дæ хорзæхæй, ацы æркаст кæн рæдыдтæ, регресситæ æмæ æнæ тестты тыххæй'
       },
       implementationPlan: {
         label: 'Æххæстгæнæн план',
         description: 'Кодмæ къух æвæрынæй раздæр арæзт бафысс, цæмæй diff фокусы баззайа',
-        text: 'Дæ хорзæхæй, код ивынæй раздæр æххæстгæнæн цыбыр план сараз',
+        text: 'Дæ хорзæхæй, код ивынæй раздæр æххæстгæнæн цыбыр план сараз'
       },
       explainThis: {
         label: 'Ацы бамбарын кæн',
         description: 'Равзаргæ код куыд кусы, уый бамбарын кæн æмæ сæйраг файлтæм ссылкæ рат',
-        text: 'Дæ хорзæхæй, ацы куыд кусы, уый бамбарын кæн æмæ сæйраг файлтæм æрвит',
-      },
+        text: 'Дæ хорзæхæй, ацы куыд кусы, уый бамбарын кæн æмæ сæйраг файлтæм æрвит'
+      }
     },
     wakingProfile: profile => `Уар ${profile}...`,
     newSessionPlaceholders: [
       'Цы кæнæм?',
       'OpenAmer-æй таск ратт',
-      "Цы у дæ умайы?",
+      'Цы у дæ умайы?',
       'Цы пæлдуг у, хъатт кæн',
       'Цы хъæттæ кæнæм?',
       'Цыддæр зæгъ',
-      'Цæу goal-ы',
+      'Цæу goal-ы'
     ],
     followUpPlaceholders: [
       'Ногдæр хабæрттæ цæу',
       'Контекст æвдæр кæн',
       'Запрос рæсуг кæн',
-      "Цы у нæг?",
+      'Цы у нæг?',
       'Цæу уæй æвдæр',
       'Нæг рæсуг кæн',
-      'Рæсуг кæн я цæу',
+      'Рæсуг кæн я цæу'
     ],
     transcribingDictation: 'Диктационæтæ транскрибируй',
     voiceDictation: 'Голос диктацион',
@@ -2074,7 +2123,7 @@ export const os = defineLocale({
       '/resume': 'возобновить предыдущую сессию',
       '/details': 'регулировать подробность транскрипта',
       '/copy': 'копировать выделенный текст или последнее сообщение ассистента',
-      '/quit': 'выйти из OpenAmer',
+      '/quit': 'выйти из OpenAmer'
     },
     queued: count => `${count} В очереди`,
     queuedPaused: count => `${count} Рӕнхъы — ӕрлӕууыд`,
@@ -2082,7 +2131,7 @@ export const os = defineLocale({
     previewLabel: label => `Разӕрд ${label}`,
     couldNotPreview: label => `Разӕрдын нӕ фестад ${label}`,
     removeAttachment: label => `Афӕлхаф ${label}`,
-    url: 'URL…',
+    url: 'URL…'
   },
   statusStack: {
     coding: {
@@ -2098,8 +2147,10 @@ export const os = defineLocale({
       viewAsList: 'Номхыгъды хуызæн фен',
       revert: 'Раздæхын',
       revertAll: 'Æппæт раздæхын',
-      revertConfirm: 'Ацы файлы ивдтытæ ныппырх кæн æмæ йæ коммитгонд уавæрмæ æрбаздæх? Ацы æнæмæнг нæ фæстæмæ ракæнæн ис.',
-      revertAllConfirm: 'Æппæт ивдтытæ ныппырх кæн æмæ файлты коммитгонд уавæрмæ æрбаздæх? Ацы æнæмæнг нæ фæстæмæ ракæнæн ис.',
+      revertConfirm:
+        'Ацы файлы ивдтытæ ныппырх кæн æмæ йæ коммитгонд уавæрмæ æрбаздæх? Ацы æнæмæнг нæ фæстæмæ ракæнæн ис.',
+      revertAllConfirm:
+        'Æппæт ивдтытæ ныппырх кæн æмæ файлты коммитгонд уавæрмæ æрбаздæх? Ацы æнæмæнг нæ фæстæмæ ракæнæн ис.',
       staged: 'Æрæвæрд',
       noChanges: 'Ивдтытæ нæй',
       notRepo: 'Git-репозитори нæу',
@@ -2118,7 +2169,8 @@ export const os = defineLocale({
       openPr: 'PR байгом кӕнын',
       ghMissing: 'GitHub CLI (gh) сӕвӕрын ӕмӕ PR-тӕ байгом кӕнынмӕ бахизын',
       agentShip: 'OpenAmer-ӕй PR байгом кӕнын курын',
-      agentShipPrompt: 'Ныртӕккӕйы ивддзинӕдтӕ сбӕрӕг кӕнын, сӕ коммит кӕнын ӕвдыст conventional-commit хабарӕй, къабаз пуш кӕнын ӕмӕ pull request байгом кӕнын.',
+      agentShipPrompt:
+        'Ныртӕккӕйы ивддзинӕдтӕ сбӕрӕг кӕнын, сӕ коммит кӕнын ӕвдыст conventional-commit хабарӕй, къабаз пуш кӕнын ӕмӕ pull request байгом кӕнын.',
       newBranch: 'Ног къабаз',
       worktrees: 'Куысты бӕлӕстӕ',
       changed: count => `${count} ивыд`,
@@ -2127,7 +2179,7 @@ export const os = defineLocale({
       commitPlaceholder: 'Хъæлдзæг (⌘↵ фæххуыс кæн)',
       branchOffFrom: base => `Нæуæг æхсæнад ${base}-æй`,
       switchTo: branch => `Фæххуыс кæн ${branch}-мæ`,
-      switchFailed: branch => `Нæй фæххуыс кæнын ${branch}-мæ`,
+      switchFailed: branch => `Нæй фæххуыс кæнын ${branch}-мæ`
     },
     agents: 'Агенттæ',
     running: 'Куысы',
@@ -2136,7 +2188,7 @@ export const os = defineLocale({
     background: count => `${count} Фон`,
     subagents: count => `${count} Дӕлгӕнаг агент${count === 1 ? '' : 's'}`,
     todos: (done, total) => `Хӕсттӕ ${done}/${total}`,
-    exit: code => `рахиз ${code}`,
+    exit: code => `рахиз ${code}`
   },
   updates: {
     maybeLater: 'Фæстæдæр',
@@ -2144,12 +2196,15 @@ export const os = defineLocale({
     manualBody: 'OpenAmer командæйы рæнхъæй ратæвæрдтай, æмæ ногдзинад дæр уым цæуы. Ацы текст терминалмæ бафысс:',
     manualPickedUp: 'OpenAmer ног верси райсдзæн иннæ хатт куы байгом кæнай.',
     guiSkewTitle: 'Десктопон æпп баныгæн',
-    guiSkewBody: 'Бэкенд баныгæд цыд, фæлæ ацы десктопон æппы пакет нæ фæивта. OpenAmer десктопон æпп (AppImage / .deb / .rpm) баныгæн кæнæ ногæй ратæвæр, цæмæй æмбæла.',
+    guiSkewBody:
+      'Бэкенд баныгæд цыд, фæлæ ацы десктопон æппы пакет нæ фæивта. OpenAmer десктопон æпп (AppImage / .deb / .rpm) баныгæн кæнæ ногæй ратæвæр, цæмæй æмбæла.',
     copy: 'Копи',
     copied: 'Копигонд',
     done: 'Æххæст',
-    applyingBody: 'OpenAmer ногдзинады программæ йæхи къулы сæрдар кæндзæн æмæ, куы фæуа, уæд OpenAmer автоматиконæй байгом кæндзæн. Дæ хæрзгæнæг, ногдзинад куы цæуы, уæд OpenAmer дæхæдæг ма байгом кæн.',
-    applyingBodyBackend: 'Дистанцион бэкенд ногдзинад æвæры æмæ ногæй байгом кæндзæн. OpenAmer автоматиконæй баиу кæндзæн, куы фæстæмæ æрбаййа, уæд.',
+    applyingBody:
+      'OpenAmer ногдзинады программæ йæхи къулы сæрдар кæндзæн æмæ, куы фæуа, уæд OpenAmer автоматиконæй байгом кæндзæн. Дæ хæрзгæнæг, ногдзинад куы цæуы, уæд OpenAmer дæхæдæг ма байгом кæн.',
+    applyingBodyBackend:
+      'Дистанцион бэкенд ногдзинад æвæры æмæ ногæй байгом кæндзæн. OpenAmer автоматиконæй баиу кæндзæн, куы фæстæмæ æрбаййа, уæд.',
     applyingClose: 'Ацы къул æхгæд кæндзæн, ногдзинад куы цæуы, уæд; уый фæстæ OpenAmer йæхæдæг байгом кæндзæн.',
     errorTitle: 'Ногдзинад нæ фæцис',
     errorBody: 'Мæт ма кæн — ницы фесæфт. Ныр та бафæлвæр.',
@@ -2160,7 +2215,7 @@ export const os = defineLocale({
       restarting: 'Бэкенд ногæй байгом кæны, цæмæй ногдзинад бафтауа…',
       notAvailable: 'Ацы бэкендæн ногдзинад нæй.',
       failed: 'Бэкенды ногдзинад нæ рауад.',
-      noReturn: 'Бэкенд ногæй онлайн не сси. Апдейт кæд нæ фæци — бэкенды хост бакæс.',
+      noReturn: 'Бэкенд ногæй онлайн не сси. Апдейт кæд нæ фæци — бэкенды хост бакæс.'
     },
     stages: {
       restart: 'OpenAmer ногæй æрвитын…',
@@ -2174,7 +2229,7 @@ export const os = defineLocale({
       pull: 'Æввахс…',
       pydeps: 'Кӕронмӕ æркӕнын…',
       update: 'OpenAmer ног кӕнын…',
-      rebuild: 'Десктоп программӕ ногӕй аразын…',
+      rebuild: 'Десктоп программӕ ногӕй аразын…'
     },
     checking: 'Ногкæнынад æгурын…',
     checkFailedTitle: 'Ногкæнынад нæ бабæлвырд кодтон',
@@ -2192,10 +2247,11 @@ export const os = defineLocale({
     availableBodyNoChangelog: 'Ногдæр верси цæттæ у. Ацы установкæйы типæн рауагъды нотæтæ нæй.',
     updateNow: 'Ныр ног кæн',
     appErrors: {
-      updateLocked: 'Апдейт æрæгъуыд: иннæ OpenAmer-ы дзæуи кæнæ терминал, openamer-имæ архайæг, ацы установкæйы дарæ. Йæ сæхгæн æмæ ногæй фæлвар.',
-      updateFailed: 'Апдейт нæ фæци. Ма тæрс — ницы фесæфт. Ныр ногæй фæлварæн.',
+      updateLocked:
+        'Апдейт æрæгъуыд: иннæ OpenAmer-ы дзæуи кæнæ терминал, openamer-имæ архайæг, ацы установкæйы дарæ. Йæ сæхгæн æмæ ногæй фæлвар.',
+      updateFailed: 'Апдейт нæ фæци. Ма тæрс — ницы фесæфт. Ныр ногæй фæлварæн.'
     },
-    moreChanges: count => `+ ${count} æндæр хъуамæйы нысан ${count === 1 ? '' : 's'} бафæлвард.`,
+    moreChanges: count => `+ ${count} æндæр хъуамæйы нысан ${count === 1 ? '' : 's'} бафæлвард.`
   },
   install: {
     stageStates: {
@@ -2203,7 +2259,7 @@ export const os = defineLocale({
       running: 'Установкæ кæны',
       succeeded: 'Æххæст',
       skipped: 'Ауагъд',
-      failed: 'Нæ фæци',
+      failed: 'Нæ фæци'
     },
     oneTimeTitle: 'OpenAmer-æн хъæуы иу хатты установкæ',
     installCommand: 'Установкæйы командæ',
@@ -2212,13 +2268,16 @@ export const os = defineLocale({
     installTo: 'Æвæрд цæудзæн',
     retryAfterRun: 'Æз æй æххæст кодтон -- ногæй фæлвар',
     setupChoiceTitle: 'OpenAmer Desktop сараз',
-    setupChoiceDesc: 'Ацы апп бæтт OpenAmer-ы шлюзæй, кæцы уæддæр архайы, кæнæ OpenAmer ацы компьютермæ локалонæй æвæр.',
+    setupChoiceDesc:
+      'Ацы апп бæтт OpenAmer-ы шлюзæй, кæцы уæддæр архайы, кæнæ OpenAmer ацы компьютермæ локалонæй æвæр.',
     connectExistingTitle: 'Æвæрд OpenAmer-мæ бæтт',
     connectExistingShort: 'Æвæрд бæтт',
-    connectExistingDesc: 'Пайда кæн æддейæ бэкендæй сессийы токенимæ кæнæ браузеры бахизæндимæ. Локалон установкæ нæ райдайдзæн.',
+    connectExistingDesc:
+      'Пайда кæн æддейæ бэкендæй сессийы токенимæ кæнæ браузеры бахизæндимæ. Локалон установкæ нæ райдайдзæн.',
     installLocalTitle: 'OpenAmer локалонæй æвæр',
     installLocalDesc: 'Æрбавгæн OpenAmer, сараз ын Python-ы æргъæвд æмæ æххæст кæн бэкенд ацы компьютерæй.',
-    localStartUnavailable: 'Локалон инсталляци райдайын нæ бафæрæзта. Ногæй райдай OpenAmer Desktop æмæ бафæлвæр ногæй.',
+    localStartUnavailable:
+      'Локалон инсталляци райдайын нæ бафæрæзта. Ногæй райдай OpenAmer Desktop æмæ бафæлвæр ногæй.',
     remoteSetupTitle: 'Бастдзинад кæн æвæрд OpenAmer-имæ',
     remoteSetupDesc: 'Бафысс дæ шлюзы URL. OpenAmer Desktop базыддзæн, хъæуы токен æви браузерæй бацæуын.',
     remoteUrlTitle: 'Шлюзы URL',
@@ -2244,8 +2303,10 @@ export const os = defineLocale({
     failedTitle: 'Æвæрд нæ рауад',
     settingUpTitle: 'OpenAmer Agent саразын',
     finishingTitle: 'Фæуд кæнын',
-    failedDesc: 'Æвæрды къахдзæфтæй иу нæ рауад. Windows-ы ахæмдзинад вæййы, кæд æндæр OpenAmer CLI кæнæ desktop-экземпляр кусы. Æппæт кусæг OpenAmer-экземпляртæ сæвæр, стæй ногæй фæлвар. Детæлтæ дæлдæр кæнæ desktop-логмæ бакас, æппæт транскрипт фенонмæ.',
-    activeDesc: 'Ацы савæрд иу хатт кæнын. OpenAmer installer æвзаргæтæ æртæхы æмæ дæ машинæ конфигураци кæны. Иннæ хатт куы байгом уа, ацы къахдзæф ахиздзæн.',
+    failedDesc:
+      'Æвæрды къахдзæфтæй иу нæ рауад. Windows-ы ахæмдзинад вæййы, кæд æндæр OpenAmer CLI кæнæ desktop-экземпляр кусы. Æппæт кусæг OpenAmer-экземпляртæ сæвæр, стæй ногæй фæлвар. Детæлтæ дæлдæр кæнæ desktop-логмæ бакас, æппæт транскрипт фенонмæ.',
+    activeDesc:
+      'Ацы савæрд иу хатт кæнын. OpenAmer installer æвзаргæтæ æртæхы æмæ дæ машинæ конфигураци кæны. Иннæ хатт куы байгом уа, ацы къахдзæф ахиздзæн.',
     fetchingManifest: 'Installer-ы манифест æртæхын...',
     error: 'Рæдыд',
     hideOutput: 'Installer-ы рауагъд басæтт',
@@ -2257,40 +2318,42 @@ export const os = defineLocale({
     copiedOutput: 'Копи æрцыд!',
     copyOutput: 'Рауагъд копи кæн',
     reloadRetry: 'Ногæй æрбавгæн æмæ фæлвар',
-    unsupportedDesc: platform => `Автоматон бастæй рацæуæн æнæйаг кæнын нæй ${platform}-ы ныр. Ацы терминал æмæ æрвит команды, уæд апп нæуæгæй рацæу. Кæронмæ рацæуæнты фæстæ ацы æхсæн нæ уæд.`,
+    unsupportedDesc: platform =>
+      `Автоматон бастæй рацæуæн æнæйаг кæнын нæй ${platform}-ы ныр. Ацы терминал æмæ æрвит команды, уæд апп нæуæгæй рацæу. Кæронмæ рацæуæнты фæстæ ацы æхсæн нæ уæд.`,
     authNeedsOauth: provider => `Ацы gateway фæлварынмæ фæххуыс кæн ${provider}-ы.`,
     signInWith: provider => `Фæххуыс кæн ${provider}-ы`,
     testSucceeded: (baseUrl, version) => `Баст ${baseUrl}${version ? ` (${version})` : ''}-мæ.`,
     progress: (completed, total) => `${completed} из ${total} шагов завершено`,
     currentStage: stage => ` -- сейчас: ${stage}`,
-    lines: count => `${count} строка${count === 1 ? '' : 's'}`,
+    lines: count => `${count} строка${count === 1 ? '' : 's'}`
   },
   onboarding: {
     apiKeyOptions: {
       gemini: {
         short: 'Gemini-ы моделтæ',
-        description: 'Google Gemini-ы моделтæм æнæмæнг бацæуæн.',
+        description: 'Google Gemini-ы моделтæм æнæмæнг бацæуæн.'
       },
       xai: {
         short: 'Grok-ы моделтæ',
-        description: 'xAI Grok-ы моделтæм æнæмæнг бацæуæн.',
+        description: 'xAI Grok-ы моделтæм æнæмæнг бацæуæн.'
       },
       local: {
         short: 'хи хицæн хост',
-        description: 'OpenAmer-ы æрæвæр локалон кæнæ хи хицæн хостгонд OpenAI-кæнгæ endpoint-мæ (vLLM, llama.cpp, Ollama, æмæ а.д.).',
+        description:
+          'OpenAmer-ы æрæвæр локалон кæнæ хи хицæн хостгонд OpenAI-кæнгæ endpoint-мæ (vLLM, llama.cpp, Ollama, æмæ а.д.).'
       },
       fireworks: {
         short: 'моделты директ API',
-        description: 'Fireworks AI-йы хостгонд моделтӕм директ байзӕрд.',
+        description: 'Fireworks AI-йы хостгонд моделтӕм директ байзӕрд.'
       },
       openrouter: {
         short: 'иу дӕлӕвӕрд, бирӕ моделтӕ',
-        description: 'Иу дӕлӕвӕрды фӕстӕ сӕдӕтӕ моделты хост кӕны. Ног инсталляцитӕн хорз стандарт.',
+        description: 'Иу дӕлӕвӕрды фӕстӕ сӕдӕтӕ моделты хост кӕны. Ног инсталляцитӕн хорз стандарт.'
       },
       openai: {
         short: 'GPT-къласы моделтӕ',
-        description: 'OpenAI-ы моделтӕм директ байзӕрд.',
-      },
+        description: 'OpenAI-ы моделтӕм директ байзӕрд.'
+      }
     },
     backToSignIn: 'Базырдмæ æрбаздæх',
     getKey: 'Ключ райс',
@@ -2303,7 +2366,7 @@ export const os = defineLocale({
     flowSubtitles: {
       pkce: 'Дæ браузер ачиндзын кæны базырдмæ, уый фæстæ дарддæр кæны ам',
       device_code: 'Дæ браузеры бачиндзын кæны бæрæггæнæн фарс — OpenAmer æрбаст кæны автоматикæй',
-      external: 'Базырд иу хатт дæ терминалы, уый фæстæ æрбаздæх чатмæ',
+      external: 'Базырд иу хатт дæ терминалы, уый фæстæ æрбаздæх чатмæ'
     },
     signInFailed: 'Базырд нæ рауад. Фæлвар æй.',
     pickDifferentProvider: 'Æндæр провайдер равзар',
@@ -2341,12 +2404,14 @@ export const os = defineLocale({
     connectedPicking: provider => `${provider} подключён. Выбираю модель по умолчанию...`,
     signInWith: provider => `Войти с ${provider}`,
     openedBrowser: provider => `Мы открыли ${provider} в вашем браузере.`,
-    autoBrowser: provider => `Мы открыли ${provider} в вашем браузере. Авторизируйте OpenAmer там, и вы будете подключены автоматически — ничего не нужно копировать или вставлять.`,
-    externalPending: provider => `${provider} входит через свой собственный CLI. Запустите эту команду в терминале, затем вернитесь и выберите "Я вошёл":`,
+    autoBrowser: provider =>
+      `Мы открыли ${provider} в вашем браузере. Авторизируйте OpenAmer там, и вы будете подключены автоматически — ничего не нужно копировать или вставлять.`,
+    externalPending: provider =>
+      `${provider} входит через свой собственный CLI. Запустите эту команду в терминале, затем вернитесь и выберите "Я вошёл":`,
     deviceCodeOpened: provider => `Мы открыли ${provider} в вашем браузере. Введите этот код там:`,
     pro: 'Проф',
     price: (input, output) => `${input} уæ / ${output} æ æ Mtok`,
-    docs: provider => `${provider} док`,
+    docs: provider => `${provider} док`
   },
   modelPicker: {
     title: 'Модель баив',
@@ -2362,7 +2427,7 @@ export const os = defineLocale({
     freeTier: 'Æнæфист къæпхæн',
     priceTitle: 'Бацæуæн / Рацæуæн аргъ милуан токенмæ',
     wasPrice: 'уыд',
-    pro: 'Проф',
+    pro: 'Проф'
   },
   shell: {
     modelOptions: {
@@ -2379,7 +2444,7 @@ export const os = defineLocale({
       max: 'Максимум',
       ultra: 'Ультра',
       updateFailed: 'Моделы опциты фӕивд нӕ бантыст',
-      fastFailed: 'Тӕрхъуыд режимы фӕивд нӕ бантыст',
+      fastFailed: 'Тӕрхъуыд режимы фӕивд нӕ бантыст'
     },
     gatewayMenu: {
       gateway: 'Гейтвей',
@@ -2394,7 +2459,7 @@ export const os = defineLocale({
       recentActivity: 'Фæстаг архайд',
       viewAllLogs: 'Æппæт логтæ фен →',
       messagingPlatforms: 'Хабардзынады платформæтæ',
-      connection: label => `Сылдæ: ${label}`,
+      connection: label => `Сылдæ: ${label}`
     },
     windowControls: 'Рувæнды контролтæ',
     paneControls: 'Панелы контролтæ',
@@ -2404,7 +2469,7 @@ export const os = defineLocale({
       noModels: 'Моделтæ не ссарынц',
       editModels: 'Моделтæ ивын…',
       refreshModels: 'Моделтæ ног кæнын',
-      fast: 'Тагъд',
+      fast: 'Тагъд'
     },
     approvalMode: {
       title: 'Бæлвырдгæнæн режим',
@@ -2414,7 +2479,7 @@ export const os = defineLocale({
       smartDescription: 'Архайдтæ автоматиконæй аргъ кæн æмæ куы хъæуа, уæд бафарс',
       off: 'Æнæархайгæ',
       offDescription: 'Бæлвырдгæнæн фарстытæ æнæ æххæст кæн',
-      ariaLabel: mode => `Утверждæнæнæ: ${mode}`,
+      ariaLabel: mode => `Утверждæнæнæ: ${mode}`
     },
     statusbar: {
       unknown: 'Æнæбæрæг',
@@ -2434,18 +2499,19 @@ export const os = defineLocale({
           subagent_definitions: 'Суб-агентты æмбарынгæнæнтæ',
           system_prompt: 'Системæйы промпт',
           tool_definitions: 'Мигæнæнты æмбарынгæнæнтæ',
-          mcp: 'MCP',
+          mcp: 'MCP'
         },
         empty: 'Контексты датæтæ нæма ис',
         loading: 'Декъуынгæйæ рафыст…',
         title: 'Контексты пайда',
         percentFull: percent => `${percent}% дзаг`,
-        tokenSummary: (used, max) => `${used} / ${max} токены`,
+        tokenSummary: (used, max) => `${used} / ${max} токены`
       },
       openContextUsage: 'Контексты пайдайы рафыст бакæсын',
       session: 'Сесси',
       runtimeSessionElapsed: 'Сессийы архайды рæстæг рацыд',
-      yoloOn: 'YOLO æвзæрст — тæссаг командæтæ автоматиконæй фидар кæны. Æхгæнынмæ бакæс. Shift+click æй глобалонæй ивы.',
+      yoloOn:
+        'YOLO æвзæрст — тæссаг командæтæ автоматиконæй фидар кæны. Æхгæнынмæ бакæс. Shift+click æй глобалонæй ивы.',
       yoloOff: 'YOLO æхгæд — тæссаг командæтæ автоматиконæй фидар кæнынмæ бакæс. Shift+click æй глобалонæй ивы.',
       modelNone: 'нæй',
       noModel: 'модел нæй',
@@ -2489,14 +2555,14 @@ export const os = defineLocale({
       failed: count => `${count} нæ баххæст`,
       running: count => `${count} кусы`,
       modelTitle: (provider, model) => `Модель · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
-    },
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
+    }
   },
   modelVisibility: {
     title: 'Моделтæ',
     search: 'Моделтæ агурын',
     noAuthenticatedProviders: 'Аутентификацигонд провайдертæ нæй.',
-    addProvider: 'Провайдер æфтауын…',
+    addProvider: 'Провайдер æфтауын…'
   },
   rightSidebar: {
     aria: 'Рагъулон фарс',
@@ -2532,7 +2598,7 @@ export const os = defineLocale({
     addToChat: 'Чатмæ бафтау',
     folderTip: cwd => `${cwd} — клик къабæрæг кæн фæлварæн`,
     couldNotPreview: path => `Нæй уыдзы превью æвдисæн ${path}`,
-    unreadableBody: error => `Нæй уыдзы фæлварæнæй ахуыр кæнын (${error}).`,
+    unreadableBody: error => `Нæй уыдзы фæлварæнæй ахуыр кæнын (${error}).`
   },
   preview: {
     tab: 'Разæркаст',
@@ -2560,7 +2626,8 @@ export const os = defineLocale({
     editing: 'Ивыны',
     unsavedChanges: 'Æнæбахъæд ивдтытæ',
     diskChangedTitle: 'Файл дискыл ивд æрцыд',
-    diskChangedBody: 'Ацы файл ивд æрцыд, куы йæ рагом кодтай, уæдæй. Йæ дæ версиимæ ныффай, кæнæ дæ ивдтытæ ауадз æмæ йæ ногæй рагом кæн?',
+    diskChangedBody:
+      'Ацы файл ивд æрцыд, куы йæ рагом кодтай, уæдæй. Йæ дæ версиимæ ныффай, кæнæ дæ ивдтытæ ауадз æмæ йæ ногæй рагом кæн?',
     overwrite: 'Бафыссын',
     discardReload: 'Ныппырх кӕнын ӕмӕ ногӕй ӕрбафтын',
     console: {
@@ -2581,7 +2648,7 @@ export const os = defineLocale({
       sentTitle: 'Чатмӕ арвыст',
       messages: count => `${count} консольные сообщения`,
       selected: count => `${count} выбрано`,
-      sentMessage: count => `${count} лог-запись${count === 1 ? 'y' : 'ies'} добавлен в композер`,
+      sentMessage: count => `${count} лог-запись${count === 1 ? 'y' : 'ies'} добавлен в композер`
     },
     web: {
       appFailedToBoot: 'Фенын аппликаци нӕ бафтыд',
@@ -2604,25 +2671,27 @@ export const os = defineLocale({
       restartFailedMessage: 'OpenAmer сервер ногæй байдайын нæ бафæрæзта.',
       stillWorking: 'OpenAmer ма кусы, фæлæ ногæй байдайыны хабар нæма æрбацыд. Серверы командæ, гæнæн ис, разæй кусы.',
       workspaceReloading: 'Куысты бынат фæивта, разæвдыст ногæй æвзарын',
-      moduleMimeDescription: 'Модулон скрипттæ æвзарынц æвзæр MIME-типæй. Ацы хъуыддаг фылдæр хатт нысан кæны: статикон файлты сервер æвзары Vite/React æппæрцæуæг, проектæн йæ dev-серверы бæсты.',
+      moduleMimeDescription:
+        'Модулон скрипттæ æвзарынц æвзæр MIME-типæй. Ацы хъуыддаг фылдæр хатт нысан кæны: статикон файлты сервер æвзары Vite/React æппæрцæуæг, проектæн йæ dev-серверы бæсты.',
       unreachableDescription: 'Разæвдысты фарсмæ æрхæццæ нæ рауад.',
       fallbackTitle: 'Разæвдыст',
       lookingRestart: taskId => `OpenAmer сервер предпросмотра ищет перезапуска (${taskId})`,
       startRestartFailed: message => `Не удалось запустить перезапуск сервера: ${message}`,
-      finishedRestarting: message => `OpenAmer сервер предпросмотра перезапуск завершил${message ? `: ${message}` : ''}`,
+      finishedRestarting: message =>
+        `OpenAmer сервер предпросмотра перезапуск завершил${message ? `: ${message}` : ''}`,
       failedRestarting: message => `Перезапуск сервера не удался: ${message}`,
       fileChanged: url => `Файл изменен, перезагрузка предпросмотра: ${url}`,
       filesChanged: (count, url) => `${count} изменения файла, перезагрузка предпросмотра: ${url}`,
       watchFailed: message => `Не удалось наблюдать файл предпросмотра: ${message}`,
       loadFailedConsole: (code, message) => `Загрузка не удалась${code ? ` (${code})` : ''}: ${message}`,
-      openTarget: url => `Открыть ${url}`,
+      openTarget: url => `Открыть ${url}`
     },
     closeTab: label => `Фæлварæн фæлварæн кæнын ${label}`,
     linkHint: '⌘/Ctrl-клик кæн превью панелы',
     binaryBody: label => `${label}-ы превью æвдисæн цыдæр ныхасы нæхъæн текст æвдисын кæны.`,
     largeBody: (label, size) => `${label} у ${size}. OpenAmer фæстæмæ дæр 512 КБ æвдисдзæн.`,
     noInlineBody: mimeType => `${mimeType || 'This file type'} æмæ уыдзы контекстмæ æдæмæ хауын.`,
-    saveFailed: message => `Нæй уыдзы хъусын: ${message}`,
+    saveFailed: message => `Нæй уыдзы хъусын: ${message}`
   },
   zones: {
     showHeader: 'Сæр равдисын',
@@ -2630,7 +2699,8 @@ export const os = defineLocale({
     minimize: 'Фæкъаддæр кæнын',
     restore: 'Раргом кæнын',
     closeRunningTitle: 'Кусæг таб æхгæнын?',
-    closeRunningBody: 'Ацы чат ма кусы (кæнæ дæ бацæуæг æнхъæлмæ кæсы). Таб æхгæнынæй уый басусæг вæййы — сесси йæ прогресс хæссы æмæ йæ фарсбарылæй ногæй гом кæнынæн ис.',
+    closeRunningBody:
+      'Ацы чат ма кусы (кæнæ дæ бацæуæг æнхъæлмæ кæсы). Таб æхгæнынæй уый басусæг вæййы — сесси йæ прогресс хæссы æмæ йæ фарсбарылæй ногæй гом кæнынæн ис.',
     closeRunningConfirm: 'Таб æхгæнын',
     closeOthers: 'Иннæтæ æхгæнын',
     closeToRight: 'Рахизæй æхгæнын',
@@ -2667,7 +2737,7 @@ export const os = defineLocale({
     mergeZones: count => `Баиуар ${count} зонӕтӕ`,
     customZoneName: count => `Хицӕн ${count}-зонӕ`,
     layoutNamePlaceholder: fallback => `Ӕвӕрды ном (${fallback})`,
-    zoneCount: count => `${count} зонӕтӕ`,
+    zoneCount: count => `${count} зонӕтӕ`
   },
   assistant: {
     thread: {
@@ -2698,11 +2768,12 @@ export const os = defineLocale({
       goForward: 'Размæ цæуын',
       sendEdited: 'Ивд хабар арвитын',
       attachingFile: 'Баст цæуы...',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       today: time => `Абон, ${time}`,
-      yesterday: time => `Знон, ${time}`,
+      yesterday: time => `Знон, ${time}`
     },
     approval: {
       gatewayDisconnected: 'OpenAmer шлюз æбаст не у',
@@ -2716,7 +2787,8 @@ export const os = defineLocale({
       reject: 'Нæ бар кæн',
       alwaysTitle: 'Ацы командæн æдзух бар раттын?',
       alwaysAllow: 'Æдзух бар ратт',
-      alwaysDescription: pattern => `Уый кæны «${pattern}» паттерн дзынд разныхорæн списокы (~/.openamer/config.yaml). OpenAmer больше не спросит уыцы командæй — нæхæтæг æвидæр.`,
+      alwaysDescription: pattern =>
+        `Уый кæны «${pattern}» паттерн дзынд разныхорæн списокы (~/.openamer/config.yaml). OpenAmer больше не спросит уыцы командæй — нæхæтæг æвидæр.`
     },
     clarify: {
       notReady: 'Баясгæнæн бафарст ныридæг нæ цæттæ',
@@ -2730,7 +2802,7 @@ export const os = defineLocale({
       continueLabel: 'Дарддæр',
       lateAnswerTip: 'Ацы дзуапп дарддæр хабарæн черновик скæн',
       lateAnswerHint: 'Ацы промпт нал æнхъæлмæ кæсы. Йæ дарддæр хабарæн черновик скæнынæн равзар вариант.',
-      lateAnswer: (question, choice) => `Re: "${question}" — мæ ответ: ${choice}`,
+      lateAnswer: (question, choice) => `Re: "${question}" — мæ ответ: ${choice}`
     },
     tool: {
       statusRecovered: 'Растгонд',
@@ -2746,123 +2818,123 @@ export const os = defineLocale({
         ran: 'Æххæстгонд',
         running: 'Æххæст кæнын',
         ranCode: 'Код æххæстгонд',
-        runningCode: 'Скрипт кæнын',
+        runningCode: 'Скрипт кæнын'
       },
       prefixes: {
         browser: 'Браузер',
-        web: 'Веб',
+        web: 'Веб'
       },
       titles: {
         browser_click: {
           done: 'Фарсы элемент цъыпайд',
           pending: 'Фарсы элемент цъыпайын',
-          pendingAction: 'Цъыпайын',
+          pendingAction: 'Цъыпайын'
         },
         browser_fill: {
           done: 'Формæйы бынат æххæстгонд',
           pending: 'Формæйы бынат æххæст кæнын',
-          pendingAction: 'Бафтауын',
+          pendingAction: 'Бафтауын'
         },
         browser_navigate: {
           done: 'Байгомгонд фарс',
           pending: 'Фарс байгом кæнын',
-          pendingAction: 'Байгом кæнын',
+          pendingAction: 'Байгом кæнын'
         },
         browser_snapshot: {
           done: 'Фарсы снимок æрцахст',
           pending: 'Фарсы снимок æрцахсын',
-          pendingAction: 'Æрцахсын',
+          pendingAction: 'Æрцахсын'
         },
         browser_take_screenshot: {
           done: 'Экраны снимок æрцахст',
           pending: 'Экраны снимок æрцахсын',
-          pendingAction: 'Æрцахсын',
+          pendingAction: 'Æрцахсын'
         },
         browser_type: {
           done: 'Фарсыл ныффыст',
           pending: 'Фарсыл фыссын',
-          pendingAction: 'Фыссын',
+          pendingAction: 'Фыссын'
         },
         clarify: {
           done: 'Фарст бафарст',
           pending: 'Фарст бафарсын',
-          pendingAction: 'Бафарсын',
+          pendingAction: 'Бафарсын'
         },
         cronjob: {
           done: 'Cron-куыст',
           pending: 'Cron-куыст нысан кæнын',
-          pendingAction: 'Нысан кæнын',
+          pendingAction: 'Нысан кæнын'
         },
         edit_file: {
           done: 'Ивд файл',
           pending: 'Файл ивын',
-          pendingAction: 'Ивын',
+          pendingAction: 'Ивын'
         },
         session_search_recall: {
           done: 'Сессийы истори агуырдта',
           pending: 'Сессийы истори агуры',
-          pendingAction: 'Агуры',
+          pendingAction: 'Агуры'
         },
         terminal: {
           done: 'Командæ æххæст кодта',
           pending: 'Командæ æххæст кæны',
-          pendingAction: 'Æххæст кæны',
+          pendingAction: 'Æххæст кæны'
         },
         todo: {
           done: 'Хъуыддæгтæ ногæй фæивта',
           pending: 'Хъуыддæгтæ ногæй ивы',
-          pendingAction: 'Ногæй ивы',
+          pendingAction: 'Ногæй ивы'
         },
         vision_analyze: {
           done: 'Ныв анализ скодта',
           pending: 'Ныв анализ кæны',
-          pendingAction: 'Анализ кæны',
+          pendingAction: 'Анализ кæны'
         },
         web_extract: {
           done: 'Веб-страницæ бакаст',
           pending: 'Веб-страницæ касы',
-          pendingAction: 'Касы',
+          pendingAction: 'Касы'
         },
         web_search: {
           done: 'Веб агуырдта',
           pending: 'Веб агуры',
-          pendingAction: 'Агуры',
+          pendingAction: 'Агуры'
         },
         write_file: {
           done: 'Файл баивта',
           pending: 'Файл ивы',
-          pendingAction: 'Редакци кæнын',
+          pendingAction: 'Редакци кæнын'
         },
         execute_code: {
           done: 'Код æххæстгонд',
           pending: 'Скрипт кæнын',
-          pendingAction: 'Скрипт кæнын',
+          pendingAction: 'Скрипт кæнын'
         },
         image_generate: {
           done: 'Сарæзт ныв',
           pending: 'Ныв саразын',
-          pendingAction: 'Саразын',
+          pendingAction: 'Саразын'
         },
         list_files: {
           done: 'Номхыгъдгонд файлтæ',
           pending: 'Файлтæ номхыгъд кæнын',
-          pendingAction: 'Номхыгъд кæнын',
+          pendingAction: 'Номхыгъд кæнын'
         },
         patch: {
           done: 'Патчгонд файл',
           pending: 'Файл патч кæнын',
-          pendingAction: 'Патч кæнын',
+          pendingAction: 'Патч кæнын'
         },
         read_file: {
           done: 'Файл каст',
           pending: 'Файл кæсын',
-          pendingAction: 'Кæсын',
+          pendingAction: 'Кæсын'
         },
         search_files: {
           done: 'Файлтæ агуырд',
           pending: 'Файлтæ агурын',
-          pendingAction: 'Агурын',
-        },
+          pendingAction: 'Агурын'
+        }
       },
       code: 'Код',
       copyCode: 'Код копи кæн',
@@ -2890,20 +2962,21 @@ export const os = defineLocale({
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Кæнæд ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Кæнæд ${action.toLowerCase()}`,
-      },
-    },
+        runningTool: action => `Кæнæд ${action.toLowerCase()}`
+      }
+    }
   },
   prompts: {
     gatewayDisconnected: 'OpenAmer-ы шлюз баст нæу',
     sudoSendFailed: 'sudo-йы пароль арвысын нæ бантыст',
     secretSendFailed: 'Секрет арвысын нæ бантыст',
     sudoTitle: 'Администраторы пароль',
-    sudoDesc: 'OpenAmer-æн хъæуы дæ sudo-йы пароль привилегирован командæ æххæст кæнынæн. Уый арвыст цæуы æрмæст дæ локальон агентмæ.',
+    sudoDesc:
+      'OpenAmer-æн хъæуы дæ sudo-йы пароль привилегирован командæ æххæст кæнынæн. Уый арвыст цæуы æрмæст дæ локальон агентмæ.',
     sudoPlaceholder: 'sudo-йы пароль',
     secretTitle: 'Секрет хъæуы',
     secretDesc: 'OpenAmer-æн дарддæр цæуынæн хъæуы креденциал.',
-    secretPlaceholder: 'Секреты нысаниуæг',
+    secretPlaceholder: 'Секреты нысаниуæг'
   },
   desktop: {
     audioReadFailed: 'Фыст аудио бакæсын нæ бантыст',
@@ -2924,7 +2997,8 @@ export const os = defineLocale({
     editFailed: 'Ивын нæ бантыст',
     resumeFailed: 'Дарддæр кæнын нæ бантыст',
     resumeStrandedTitle: 'Ацы сесси нæ бафтыд',
-    resumeStrandedBody: 'Ацы сессимæ бастдзинад нæ бантыст æмæ автоматикон ногæй бафæлвæрдтæ фæстагмæ æрцыдысты. Шлюз кусы, уый сбæрæг кæн, стæй ногæй бафæлвæр.',
+    resumeStrandedBody:
+      'Ацы сессимæ бастдзинад нæ бантыст æмæ автоматикон ногæй бафæлвæрдтæ фæстагмæ æрцыдысты. Шлюз кусы, уый сбæрæг кæн, стæй ногæй бафæлвæр.',
     resumeRetry: 'Ногæй бафæлвæр',
     nothingToBranch: 'Къабаз кæнынæн ницы ис',
     branchNeedsChat: 'Къабаз кæнынмæ раздæр чат райдай кæн æви дарддæр кæн.',
@@ -2959,7 +3033,8 @@ export const os = defineLocale({
     warningLine: message => `бæлхæн: ${message}`,
     yoloSystem: active => `ЙОЛО ${active ? 'on' : 'off'} ацы сессийы`,
     yoloTitle: 'ЙОЛО',
-    profileStatus: current => `Профиль: ${current}. Уырысс /profile <name> æмæ алкъуыбыр «Нæуæг сессийы» кæнын, æндæр профильы чат райдайынæн.`,
+    profileStatus: current =>
+      `Профиль: ${current}. Уырысс /profile <name> æмæ алкъуыбыр «Нæуæг сессийы» кæнын, æндæр профильы чат райдайынæн.`,
     noProfileNamed: (target, available) => `Профиль «${target}» нæй. Æрмæст: ${available}`,
     newChatsProfile: name => `Нæуæг чаттæ профили ${name}ы райдайдзынæн.`,
     branchTitle: n => `Черновик: ветвь №${n}`,
@@ -2971,35 +3046,36 @@ export const os = defineLocale({
       success: platform => `${platform}мæ æрвыст. Цыма уыцы ныхæстæ кæнын мауæд.`,
       systemNote: platform => `↻ ${platform}мæ æрвыст — уыцы ныхæстæ кæнын мауæд.`,
       failed: error => `Передача не удалась: ${error}`,
-      timedOut: 'Время ожидания шлюза истекло. Запущен ли `openamer gateway`?',
-    },
+      timedOut: 'Время ожидания шлюза истекло. Запущен ли `openamer gateway`?'
+    }
   },
   remoteDisplayBanner: {
-    message: reason => `Программон нывгӕнӕн кусӕ — дӕлдӕр экраны фӕзынд (${reason}). GPU-ы ӕвзӕрӕн ӕхгӕд у, цӕмӕй экран ма фӕлӕбурӕд.`,
+    message: reason =>
+      `Программон нывгӕнӕн кусӕ — дӕлдӕр экраны фӕзынд (${reason}). GPU-ы ӕвзӕрӕн ӕхгӕд у, цӕмӕй экран ма фӕлӕбурӕд.`
   },
   errors: {
     genericFailure: 'Что-то пошло не так',
     boundaryTitle: 'В интерфейсе что-то сломалось',
     boundaryDesc: 'Произошла непредвиденная ошибка. Ваши чаты и настройки не пострадали.',
     reloadWindow: 'Перезагрузить окно',
-    openLogs: 'Открыть журналы',
+    openLogs: 'Открыть журналы'
   },
   ui: {
     search: {
-      clear: 'Аразы тӕргӕ',
+      clear: 'Аразы тӕргӕ'
     },
     pagination: {
       label: 'страницӕты номыр',
       previous: 'Раст',
       previousAria: 'Раст страницӕмӕ',
       next: 'Дард',
-      nextAria: 'Дард страницӕмӕ',
+      nextAria: 'Дард страницӕмӕ'
     },
     sidebar: {
       title: 'Фарсон панель',
       description: 'Мобилон фарсон панель равдысы.',
-      toggle: 'Фарсон панель ивын',
-    },
+      toggle: 'Фарсон панель ивын'
+    }
   },
   intro: {
     personas: {
@@ -3009,15 +3085,15 @@ export const os = defineLocale({
           'Что мы создаём сегодня?',
           'Начните с чего угодно.',
           'Ваше рабочее пространство — в одном запросе.',
-          'Готов, когда вы готовы.',
+          'Готов, когда вы готовы.'
         ],
         bodies: [
           'Удзурд рац, ошибкæ рацæхæр, уæддæ репо-йæ линк радæл. Æз код уынын дæр, инструментты хъусын дæр, дæShipping-ы кæнæн дæр уын',
           'Таскæр дæ хъæдæг найрæд. Æз зæронд инструментты сæрхæссæн, планæр радзынæн æмæ рисконд хъæдæгтæй радзæрæн',
           'Файлы путь, traceback уæддæр уынонд идеæ радæл. Æз уынонæн, кæдæй цæуын æмæ кæдæй зæгъдæн',
           'Репо-йæ поиск кæн, файлты æхсæн кæн, тестытæ хъусын, PR-тæ рабæлæн. Цæуæн хъæдæн æмæ æз механиконд хъæдæгтæ кæнæн',
-          'Таск, удзурд уæддæр snippet рацæхæр. Æз сессионæй уынын, историйæтæ радзынæн æмæ уынонд æнæй уынæн удзурд рацæхæр',
-        ],
+          'Таск, удзурд уæддæр snippet рацæхæр. Æз сессионæй уынын, историйæтæ радзынæн æмæ уынонд æнæй уынæн удзурд рацæхæр'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3025,31 +3101,25 @@ export const os = defineLocale({
           '*стрэтчинг* код кæнæн хъæдæн, ня',
           'мррп! нонæй сессионæй рабæлæн',
           'хвост уæлæм, тырнтытæ рахæссæн',
-          'няаа~ OpenAmer рацæхæр',
+          'няаа~ OpenAmer рацæхæр'
         ],
         bodies: [
           'файл рацæхæр, баг-ы хъæдæн уын, уæддæр репо радæл. Æз тестытæ кæнæн æмæ тартæгтæ рахæссæн, нян~',
           'таскæр найрæд. Æз патч кæнæн, тесты кæнæн æмæ дæ PR-ы хъæдæн уын. Фæсæн - æз уынонд импортытæ рахæссæн!',
           'целæн радæл æмæ æз кодæй уынонд хъæдæгтæ кæнæн. Уынын, æхсæн кæн, хъусын - хвостæй уын',
           'ошибкæ уæддæр план рацæхæр. Æз дебаг кæнæн: хъæдæн, зæронд, уæддæр уынонд zoomie-йæ',
-          'дæ уæдæн æмæ æз файлты уынын, тестытæ хъусын æмæ дæ бранчытæй тартæгтæ рахæссæн',
-        ],
+          'дæ уæдæн æмæ æз файлты уынын, тестытæ хъусын æмæ дæ бранчытæй тартæгтæ рахæссæн'
+        ]
       },
       concise: {
-        headlines: [
-          'Хъæдæн.',
-          'Инпутæй уын',
-          'Цæу.',
-          'Хъæдæн уын',
-          'Дæ хъæдæн',
-        ],
+        headlines: ['Хъæдæн.', 'Инпутæй уын', 'Цæу.', 'Хъæдæн уын', 'Дæ хъæдæн'],
         bodies: [
           'Таскæр найрæд. Æз кæнæн.',
           'Код, ошибктытæ уæддæр целæн рацæхæр. Цыдæр хъæдæн, æхсæн кæнæн',
           'Рацæхæр. Æз файлты уынын, тестытæ хъусын, патчтытæ рахæссæн. Æнæ-филлер',
           'Иу линæ дæр хъæдæн. Æз уынонд уынæн уæдæр, кæд уый хъæдæн у',
-          'Команда, удзурд уæддæр файл путь. Æз æнæн кæнæн',
-        ],
+          'Команда, удзурд уæддæр файл путь. Æз æнæн кæнæн'
+        ]
       },
       creative: {
         headlines: [
@@ -3057,15 +3127,15 @@ export const os = defineLocale({
           'Ногæй канвас, уымæн компилятор',
           'Цыдæр кæнæм',
           'Ногæй файл, ногæй возможность-тæ',
-          'Музæ патч кæнæн',
+          'Музæ патч кæнæн'
         ],
         bodies: [
           'Цы кæнæм? Идеæ, кæнæ кæдæй зæгъдæн функция, уæддæр дæдæр рацæхæр. Æз уый форма кæнæн',
           'Цыдæр искæн - фичу, рефактор, уæддæр прототип - æмæ æз уый код кæнæн',
           'Уый найрæд, кæд уый нæу у. Æз тестытæ, файлтытæ æмæ API-тæ рахæссæн',
           'Интент радæл, спек нæ. Прототип кæнæм, уæддæр рефактор кæнæм',
-          'Цы хъæдæн уый найрæд. Æз примертытæ ремикс кæнæн, snippet-тытæ адаптация кæнæн æмæ тартæгтæ рахæссæн',
-        ],
+          'Цы хъæдæн уый найрæд. Æз примертытæ ремикс кæнæн, snippet-тытæ адаптация кæнæн æмæ тартæгтæ рахæссæн'
+        ]
       },
       helpful: {
         headlines: [
@@ -3073,31 +3143,31 @@ export const os = defineLocale({
           'Цыдæр кæнæн æз иронæй?',
           'Цæуæм',
           'Цы хъæдæн уый найрæд',
-          'Салам, OpenAmer уын',
+          'Салам, OpenAmer уын'
         ],
         bodies: [
           'Репо рабæлæн, тестытæ хъусын, баг-ытæ фикс кæнæн, уæддæр PR рахæссæн. Æз дæймæ хъæдæн',
           'Файлы путь радæл, ошибкæ рацæхæр, уæддæр цы кæнæ дæ найрæд. Æз уый кæнæн',
           'Кæн: diff review кæн, тестытæ хъусын, уæддæр функция найрæд. Кодæй цыдæр рацæхæр',
           'Æз файлты æхсæн кæнæн, командатытæ хъусын, веб-ы поиск кæнæн æмæ баг-ытæ фикс кæнæн. Таскæр найрæд',
-          'Репо путь уæддæр удзурд радæл. Æз рацæхæрæн æмæ файлтытæй линк кæнæн',
-        ],
+          'Репо путь уæддæр удзурд радæл. Æз рацæхæрæн æмæ файлтытæй линк кæнæн'
+        ]
       },
       hype: {
         headlines: [
           'ЦÆУÆМ! SHIPPING-Ы ХЪÆДÆН!',
           'OPENAMER ОНЛАЙН. КЪУХЫ.',
-          'Ногæй сессия, infinite W\'s',
+          "Ногæй сессия, infinite W's",
           'АБСОЛЮТНО DIALED IN',
-          'Хъæдæн. Хъæдæн. Хъæдæн.',
+          'Хъæдæн. Хъæдæн. Хъæдæн.'
         ],
         bodies: [
           'Баг, репо, уæддæр фичу-йæ идеæ рацæхæр - ÆЗ LOCKED IN. Clean diffs. Green tests. РАХÆССÆН.',
           'Таск радæл æмæ уын. Файлты уынын, тестытæ хъусын, PR-тæ рабæлæн - нæу табæ кæнæм, хæдзæр',
           'Дæ зæронд баг радæл. Æз уынын, патч кæнæн, тесты кæнæн, commit кæнæн. ЦÆУÆМ',
           'Таскæр найрæд. Æз файлтытæй цæуын, тестытæ фикс кæнæн æмæ commit рахæссæн. Цæу цæу цæу',
-          'Типо уæддæр рефактор - хъæдæн. Æз clean код рахæссæн. Таскæр найрæд æмæ WORK кæнæм',
-        ],
+          'Типо уæддæр рефактор - хъæдæн. Æз clean код рахæссæн. Таскæр найрæд æмæ WORK кæнæм'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3105,15 +3175,15 @@ export const os = defineLocale({
           'openamer-chan уын! <3',
           'цæуæм код кæнæм!! :3',
           'дæ уæдæн уын~',
-          'хъæдæн æмæ хъæдæн! (>.<)',
+          'хъæдæн æмæ хъæдæн! (>.<)'
         ],
         bodies: [
           'баг уæддæр файлæн рацæйцæг кæн, æмæ æз уый хъæлæг цæрын. тесты, диффы, PR-тæ — стыр хъæлæг! *sparkle*',
           'уац, цы кæнысты! æз уарзын рефакторы, цыдæр цыдæр хъазын æмæ стыр репо-тæ (>w<)',
           'ошибка, хъазын уæддæр стыр папк раздæл. Æз уый хъæлæг цæрын æмæ коммит-хабæр хъæлæг кæнын!',
           'æххæст куыстонцæ! уый зæрдæйæ кæнын! æз тесттæ кæнын, файлтæ ивын æмæ дæ репозитори дæр зæрдæмæхсæн кæнын хъæуын <3',
-          'æзмæ зæгъ «бæрæгбон» æвæрын æви стэк-трейс! хъуыды дæр хъæуынц, репозитори дæр æмбæхсынц. æрцыдæрæн æмбæлддзæм!',
-        ],
+          'æзмæ зæгъ «бæрæгбон» æвæрын æви стэк-трейс! хъуыды дæр хъæуынц, репозитори дæр æмбæхсынц. æрцыдæрæн æмбæлддзæм!'
+        ]
       },
       noir: {
         headlines: [
@@ -3121,15 +3191,15 @@ export const os = defineLocale({
           'Курсор æнхъæлмæ кæсы. Æз дæр.',
           'OpenAmer. Кодæй æмбæхсгæнæг.',
           'Æхсæв нæуæг, æввахс промпт',
-          'Хъуыды дæр хъæуын',
+          'Хъуыды дæр хъæуын'
         ],
         bodies: [
           'Зæгъ, цы нæу. Файлты æрцыдæр æвзæрын, æртасæнтæ æнхъæлмæ кæнын æмæ дæ бæрæгæнæн диффæн æхсæвы фæстæ æвæрын.',
           'Багæрæнтæй æрцыдæр æмæ терминал æмæ мæнæн сабыр куыд. Хъуыды зæгъ æмæ уый æвзæрдзынæн, æмæ уый цы нæу.',
           'Стэк-трейсы, æвæрд файлы, алibi — æрæвæр. Æз æвзæрын фæндтæ фæстæмæ æмæ æрцыдæрæн æхсæв уындзынæн.',
           'Хъуыды фæстæмæ нæ хъуыд. Репозитори æмæ нысан дæтт, æз уымæ фæдæн, ивын æмæ хъуыд фæстæмæ кæнын.',
-          'Орфографион хатыр, сегфолт æви зæрдæйæ хъуамæ архитектурæ — къухтæ æвæр. Æз рæсугъд тесттæ æрбацæудзынæн.',
-        ],
+          'Орфографион хатыр, сегфолт æви зæрдæйæ хъуамæ архитектурæ — къухтæ æвæр. Æз рæсугъд тесттæ æрбацæудзынæн.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3137,15 +3207,15 @@ export const os = defineLocale({
           'Цыртты кæнæн курсор, уырыс хъæд',
           'Рæстæг иу къуэсæгæй рыст',
           'Уыдзæн кодæй, æвдис æфсæр',
-          'Уыдзæн репозиторий, кæд уый нæудыд, уый нæудыд хъæдæн',
+          'Уыдзæн репозиторий, кæд уый нæудыд, уый нæудыд хъæдæн'
         ],
         bodies: [
           'Куыд æнæн уæ комæнæн проблема? Уыдзæн уый, æмæ нæм уый, уыцы cause æмæ solution',
           'Бъыг уый къуэсæг у, кæд уый нæудыд. Зæгъ уæрæй; æз уый ныуæрæн, уыдзæн æмæ зæгъын æнæн - æмæ patch',
           'Цы уæнæн æсæнæн, уæзиуæн? Æз уый first principles-æй ныуæрæн, edit кæнын æмæ tests-æй verify кæнын',
           'Зæгъ уæнæн end. Æз уый files, tests æмæ docs-ы хъæдæн, æмæ зæгъын цы уæнæн æз уыдзæн',
-          'Зæгъ path, puzzle, уæзиуæн principle. Æз logic-ы хъæдæн, change-ы proposal кæнын æмæ edit-ы justification кæнын',
-        ],
+          'Зæгъ path, puzzle, уæзиуæн principle. Æз logic-ы хъæдæн, change-ы proposal кæнын æмæ edit-ы justification кæнын'
+        ]
       },
       pirate: {
         headlines: [
@@ -3153,15 +3223,15 @@ export const os = defineLocale({
           'OpenAmer рулæн, аррр',
           'Къæрæнæ цæрæнæ, капитан?',
           'Кæрæнæ кæрæнæ, клавиатура готов',
-          'Йо хо! Очакую приказов',
+          'Йо хо! Очакую приказов'
         ],
         bodies: [
           'Назовите цель – баг, фича, проклятый тест – и я пойду за ней, приятель. Диффы для набега.',
           'Укажите мне графики (код) и я зашлю корпус, запущу тесты, подниму чистый PR.',
           'Вставьте ошибку или план, ты чертов клоун. Я пройду стек-трейс и верну сокровище: зеленые тесты.',
           'Скажи, где X отмечает место. Я читаю, редактирую и коммитую с дисциплиной надёжной команды, арр.',
-          'Брось мне баг, путь репо или дикий идею. Я набегу по документам и вернусь с работающим кодом.',
-        ],
+          'Брось мне баг, путь репо или дикий идею. Я набегу по документам и вернусь с работающим кодом.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3169,15 +3239,15 @@ export const os = defineLocale({
           'Слушай! OpenAmer готов',
           'Какие новости из твоего репозитория?',
           'Сцена готова, курсор мигает',
-          'Гуыр, æз кæндзынæн',
+          'Гуыр, æз кæндзынæн'
         ],
         bodies: [
           'Равдæл кæн æ уæрæх, æ файлы, æ хъæуыд тесты, æз æй бонæй уæрдзынæн, студентон къæхты æмæ рæст уæрæгæй.',
           'Ном кæн код, кæцы æ уæрæх кæны. Æз æй фæрсын, ныррæвзын æмæ æвæрын æвæрæн, æхцæуæг æмæ æхсызгон.',
           'Равдæл кæн стек-трейсы æви æ уæлдæр хъуыды. Æз файлтæй уæлдай кæндзынæн, тесттæ рауадзынæн æмæ рæстæггай хъуыдытæй рапорт кæндзынæн.',
           'Бавдæл кæн æ мæт, нæ уæрæс, нæ уæрæсæй. Æ уæрæхтæ уæрдзынæн, æ уæрæхтæ дунейæй рарвдзынæн.',
-          'Фæндагон уæлæмæ хъуыды дæр бæззы. Æз кæсæн, ныррæвзæн, коммит кæнæн — æмæ æ уæрæхæн истори рæстæй кæнын.',
-        ],
+          'Фæндагон уæлæмæ хъуыды дæр бæззы. Æз кæсæн, ныррæвзæн, коммит кæнæн — æмæ æ уæрæхæн истори рæстæй кæнын.'
+        ]
       },
       surfer: {
         headlines: [
@@ -3185,15 +3255,15 @@ export const os = defineLocale({
           'Уæлæмæ уæлдæр, кодыныр æз дæр æмбæлдзынæн',
           'Командæйы уæлæмæ уыдзыстæм',
           'Хъæуыд æмæмæ, æрмæст æрмæст',
-          'Тид æвзæр, курсор æвзæр',
+          'Тид æвзæр, курсор æвзæр'
         ],
         bodies: [
           'Равдæл кæн файл, уæрæх æви хъæуыд стек-трейс — æз æй фæндзынæн. Рæст уæрæгтæ, уæлдæр тесттæ, нæ хъæуыд.',
           'Копируй репо-путь ягдæ баг, нонæй дæ хъазын. Мах бацæуынц, бахсæнæн, бацæуынц. Хъæзæн.',
           'Гыйд мæ: фичер, рефактор, хотфикс. Ез тестынц, патч цæуынц, æмæ стыр хъæзæн уыдзæн, бра.',
           'Стыр баг? Цыхъæн typo? Whole rewrite? Ныуæй дæуæн. Код мæ цæуынц; дæу æмæ rad commits-ы хъæзæн уыдзæн.',
-          'Таскы ном дæуæн æмæ мах цæуынц. Ез кæнæн, редагтынц, тестынц, æмæ dawn patrol-æй хъæзæн commit нывæлæн.',
-        ],
+          'Таскы ном дæуæн æмæ мах цæуынц. Ез кæнæн, редагтынц, тестынц, æмæ dawn patrol-æй хъæзæн commit нывæлæн.'
+        ]
       },
       teacher: {
         headlines: [
@@ -3201,15 +3271,15 @@ export const os = defineLocale({
           'Цы нæдæнæн æнæн нæуæй?',
           'Дæуæн æнæн хъæзæн',
           'Уæвæлæн уартæн',
-          'Басæнæн basics-ы æнæн',
+          'Басæнæн basics-ы æнæн'
         ],
         bodies: [
           'Файлы, концепты ягдæ ошибкæйы тыл уартæн. Ез бахсæнæн цы ирæдæн, негæд патч, æмæ worked example уыдзæн.',
           'Код копируй review-ы, баг debug-ы, ягдæ концепт unpack-ы. Ез дæуæн step by step.',
           'Проблемæ нывæлæн. Ез уый цæуынц, цыхъæн-цыхъæн бахсæнæн, æмæ дæу æнæн хъæзæн нæуæй solve кæнын.',
           'Мы читаæ кодæ æвæ, гæрæнæ кæвæ, менталь модел кæвæ кæрæнæнæ.',
-          'Назовæтæ темæ или вставæтæ фрагментæ. Ожидæтæ объяснæнæ, диаграммæ в прозе, и практикæ запросæ.',
-        ],
+          'Назовæтæ темæ или вставæтæ фрагментæ. Ожидæтæ объяснæнæ, диаграммæ в прозе, и практикæ запросæ.'
+        ]
       },
       technical: {
         headlines: [
@@ -3217,15 +3287,15 @@ export const os = defineLocale({
           'Агент цикл бездействæ.',
           'Готов к отправлæнæ.',
           'Stdin открыт.',
-          'Инструмент инициализæдæ.',
+          'Инструмент инициализæдæ.'
         ],
         bodies: [
           'Предоставитæ репо путь, неудачнæ тест, или стек трассæ. Инструментæ: fs, git, exec, search, patch, http.',
           'Отправитæ запросæ к активирæтæ инструментæ. Поддержæтæ многофайловæ редактæшнæ, тестæ запускæ, git операцæ, и веб загрузкæ.',
           'Введитæ задачу. Я планирæтæ, вызовæтæ инструментæ, проверитæ вывод. Логи поток inline; диффы возвращæтæ pre-apply.',
           'Принимает натуральнæ язык или структурæ командæ. Типичнæ поток: читаæ -> планирæтæ -> патч -> тест -> отчёт.',
-          'Файловæ система, терминал, git, браузер, поиск. Описæтæ изменение; Я возвращæтæ диффы и тест вывод.',
-        ],
+          'Файловæ система, терминал, git, браузер, поиск. Описæтæ изменение; Я возвращæтæ диффы и тест вывод.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3233,16 +3303,16 @@ export const os = defineLocale({
           'OpenAmer хъуысæтты',
           '*клавитурайы цыдытты*',
           'цæуæм, стырæн гæномытæ хъазын!',
-          'дæ командæй хъуысæтты!',
+          'дæ командæй хъуысæтты!'
         ],
         bodies: [
           'вкæн bugs-ых филæр или гæномытæ~ аз уыцы филæрæн уысæн, хъазын æмæ бахъазын, diff-ы бынæтты цыдытты хъазын owo',
           'дæ таск уыдæн цыдæр хъæлзæг уыдæр, мæнæн дæлæн~ аз уыцы commits-ты æмæ refactors-ты тартæгæн, nyuu~',
           'дæ error-ы хабæр вкæн æвзæр! аз уыцы виновныл хъуысæн, хъазын æмæ happy test suite хъазын owo',
           'репо-йы path или bug-ы хабæр ратт, аз уыцы хъазын uwu. фыд кодæй фыд, дæймæ хъæлзæг~',
-          'аз tests-ты хъазын, филæрæн æмæ PR-ты хъазын. гæномытæ вкæн, хæлбон uwu',
-        ],
-      },
+          'аз tests-ты хъазын, филæрæн æмæ PR-ты хъазын. гæномытæ вкæн, хæлбон uwu'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3250,15 +3320,15 @@ export const os = defineLocale({
         'Цы у дæ хъазынты?',
         'Что OpenAmer должен изучить?',
         'С чего нам начать?',
-        'Что требует внимания?',
+        'Что требует внимания?'
       ],
       bodies: [
         'Пришлите ошибку, ветку, план или черновую идею. Я изучу репозиторий и превращу это в следующий конкретный шаг.',
         'Принесите код, вопрос или место, где застряли. Я сначала ознакомлюсь с обстановкой, прежде чем вносить изменения.',
         'Пришлите задачу, неработающий путь или недоработанный план. Я помогу превратить это в действие.',
         'Принесите проблему, цель или файл. Я сначала изучу это и определю конкретный следующий шаг.',
-        'Пришлите имеющийся контекст. Я помогу превратить это в план или исправление.',
-      ],
+        'Пришлите имеющийся контекст. Я помогу превратить это в план или исправление.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3266,16 +3336,16 @@ export const os = defineLocale({
         'Что должен увидеть ${label} OpenAmer?',
         'Режим ${label} готов.',
         'Над чем должен работать ${label} OpenAmer?',
-        'Кӕмӕй райдайӕм?',
+        'Кӕмӕй райдайӕм?'
       ],
       bodies: [
         'Равдис фӕлтӕр, файл кӕнӕ цыдӕр фӕнд. Уӕдӕй æз айхæсдзынæн уӕ тохъон æмæ куыст райдайдзынæн аййевагӕй уыцы репозиториӕйы.',
         'Бавдис контекст кӕнӕ цыдӕр куыст кæны. Æз хъусын кæндзынæн уӕ тохъон хъуыддӕгӕй.',
         'Бавдис проблемӕ, файл кӕнӕ фӕнд. Æз куыст кӕндзынæн уӕ тохъон хъуыддӕгӕй.',
         'Бавдис уыцы куысты. Æз куыст кӕндзынӕн репозиториӕйы контекстӕй.',
-        'Дӕ контекстӕн мӕнæй æмæ æз дзурын ${label} режимӕй.',
-      ],
-    },
+        'Дӕ контекстӕн мӕнæй æмæ æз дзурын ${label} режимӕй.'
+      ]
+    }
   },
   menu: {
     file: 'Файл',
@@ -3299,6 +3369,6 @@ export const os = defineLocale({
     theme: 'Темæ',
     themeLight: 'Рухс',
     themeDark: 'Тар',
-    themeSystem: 'Системæ',
-  },
+    themeSystem: 'Системæ'
+  }
 })

@@ -51,13 +51,7 @@ export function ColorSwatches({
     <div>
       <div className="grid grid-cols-6 gap-1.5">
         {swatches.map(color => (
-          <Swatch
-            color={color}
-            key={color}
-            label={swatchLabel?.(color)}
-            onPick={onChange}
-            selected={color === value}
-          />
+          <Swatch color={color} key={color} label={swatchLabel?.(color)} onPick={onChange} selected={color === value} />
         ))}
       </div>
       <button
