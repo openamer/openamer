@@ -8,12 +8,14 @@ import { defineLocale } from './define-locale'
 export const hz = defineLocale({
   settings: {
     toolsets: {
-      noProviderOptions: 'Esta herramienta no tiene opciones de proveedor — activa y funciona con tu configuración actual.',
+      noProviderOptions:
+        'Esta herramienta no tiene opciones de proveedor — activa y funciona con tu configuración actual.',
       noProviders: 'Actualmente no hay proveedores disponibles para esta herramienta.',
       ready: 'Listo',
       needsSignIn: 'Necesita iniciar sesión',
       needsSetup: 'Necesita configuración',
-      openamerIncluded: 'Incluido con una suscripción a OpenAmer — inicia sesión en el Portal de OpenAmer para activar.',
+      openamerIncluded:
+        'Incluido con una suscripción a OpenAmer — inicia sesión en el Portal de OpenAmer para activar.',
       openamerAuthNeededTitle: 'Inicia sesión en el Portal de OpenAmer',
       openamerAuthSignIn: 'Inicia sesión',
       openamerAuthDoneTitle: 'Portal de OpenAmer conectado',
@@ -48,9 +50,11 @@ export const hz = defineLocale({
         unavailable: 'No disponible',
         inUse: 'En uso',
         selectedTitle: 'Backend seleccionado',
-        needsSetupHint: 'Puedes seleccionar este backend ahora — los comandos fallarán hasta que la configuración esté completa.',
-        selectedMessage: backend => `Omarawiro wotjikondo nai ma ya ungura okupitira mu ${backend}. Ma vi ungura momautano omape.`,
-        failedSelect: backend => `Ka pa pondwa okutoorora ${backend}`,
+        needsSetupHint:
+          'Puedes seleccionar este backend ahora — los comandos fallarán hasta que la configuración esté completa.',
+        selectedMessage: backend =>
+          `Omarawiro wotjikondo nai ma ya ungura okupitira mu ${backend}. Ma vi ungura momautano omape.`,
+        failedSelect: backend => `Ka pa pondwa okutoorora ${backend}`
       },
       loadingConfig: 'Kukwata konfigurasheni',
       savedTitle: 'Okutengesa hisebati dhi tondi',
@@ -67,8 +71,10 @@ export const hz = defineLocale({
       selectedMessage: provider => `${provider} nai ungura.`,
       failedSelect: provider => `Katji yenene okutoorora ${provider}`,
       failedLoad: 'Sere dhi kukonfigurasheni kuli load',
-      openamerAuthNeededMessage: provider => `${provider} ya pungurwa, nungwari kai ungura nga to riraisa mu Omuvero wa OpenAmer.`,
-      postSetupHint: step => `Ombazu ndji i hepa okutulwa mo rumwe (${step}). I ungura mokompiuta ndji — mape ya yakura ozominute ozongahu.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} ya pungurwa, nungwari kai ungura nga to riraisa mu Omuvero wa OpenAmer.`,
+      postSetupHint: step =>
+        `Ombazu ndji i hepa okutulwa mo rumwe (${step}). I ungura mokompiuta ndji — mape ya yakura ozominute ozongahu.`,
       postSetupCompleteMessage: step => `${step} ya tulwa mo.`,
       postSetupErrorMessage: step => `Tara orutjangwa rwa ${step}.`,
       postSetupFailed: step => `Katji yenene okuungurisa otutwamo twa ${step}`,
@@ -78,7 +84,7 @@ export const hz = defineLocale({
       failedSelectCapability: provider => `Ka pa pondwa okutula ${provider}`,
       modelCount: count => `Omuhingo ${count}${count === 1 ? '' : 's'}`,
       modelSelectedMessage: model => `${model} ma i ungura momautano omape.`,
-      failedSelectModel: model => `Ka pa pondwa okutoorora ${model}`,
+      failedSelectModel: model => `Ka pa pondwa okutoorora ${model}`
     },
     providers: {
       disconnectInTerminal: 'Katamuka',
@@ -88,12 +94,13 @@ export const hz = defineLocale({
       noKeysMatch: 'Hami moupandisi uushike etanguloko.',
       localEndpoint: {
         title: 'Lokali / ekisango ekyengu',
-        description: 'Kokonya `OpenAmer` ku ekisango ekye OpenAI-ekompatibile (Zyphra, vLLM, llama.cpp, Ollama, nj.k.).',
+        description: 'Kokonya `OpenAmer` ku ekisango ekye OpenAI-ekompatibile (Zyphra, vLLM, llama.cpp, Ollama, nj.k.).'
       },
       loading: 'Iikarererwa moupandisi...',
       connectAccount: 'Kwata akuneti',
       haveApiKey: 'Na API key ovahere?',
-      intro: 'Kwata ku subscription - ha API key okuteka kucopya. OpenAmer okutenga sign-in ye browser ovahere kwenye app ovahere',
+      intro:
+        'Kwata ku subscription - ha API key okuteka kucopya. OpenAmer okutenga sign-in ye browser ovahere kwenye app ovahere',
       connected: 'Kwata',
       collapse: 'Kukwata',
       connectAnother: 'Kwata otya provider',
@@ -102,29 +109,33 @@ export const hz = defineLocale({
       removeConfirm: provider => `Susa ${provider}?`,
       removeExternalGeneric: provider => `${provider} mai honaparwa i CLI yayo — i susa mbo.`,
       removeKeyManaged: provider => `${provider} ya pangwa okuza kokoki ya API. I toora mo Ozoki za API.`,
-      removeTerminalConfirm: (provider, command) => `Kuturura ${provider}? Otji matji tjitisa "${command}" motjihuuriro okutjinda ondjivisiro yokuyaruka.`,
+      removeTerminalConfirm: (provider, command) =>
+        `Kuturura ${provider}? Otji matji tjitisa "${command}" motjihuuriro okutjinda ondjivisiro yokuyaruka.`,
       removeTerminalRunning: provider => `Mapu tjitwa okukuturura ${provider} motjihuuriro…`,
       removedMessage: provider => `${provider} ya toorwa mo.`,
-      failedRemove: provider => `Ka tja sora okutoora ${provider} mo`,
+      failedRemove: provider => `Ka tja sora okutoora ${provider} mo`
     },
     sessions: {
       loading: 'Iikarererwa intango zotangurwa…',
       archivedTitle: 'Intango zotangurwa',
-      archivedIntro: 'Dimbambo dzotangurwa dzahilapo, kanye dzaenderereke kuzimwe meseho. Ctrl/⌘-click chat mu sidebar uutangure.',
+      archivedIntro:
+        'Dimbambo dzotangurwa dzahilapo, kanye dzaenderereke kuzimwe meseho. Ctrl/⌘-click chat mu sidebar uutangure.',
       emptyArchivedTitle: 'Hami chat yotangurwa',
       emptyArchivedDesc: 'Tangura chat uuhide fanapo hano.',
       unarchive: 'Tanganuna',
       deletePermanently: 'Sera kokuthi',
       restored: 'Iitanganuneko',
       autoArchiveTitle: 'Tangura automatiki dimbambo dzo',
-      autoArchiveDesc: 'Tangura automatiki dimbambo usike uatoye. Dimbambo dyoikereke haitangurwi, uye hakuna chat yesiserwa — dimbambo dzotangurwa dzaenderereka fukuha hano.',
+      autoArchiveDesc:
+        'Tangura automatiki dimbambo usike uatoye. Dimbambo dyoikereke haitangurwi, uye hakuna chat yesiserwa — dimbambo dzotangurwa dzaenderereka fukuha hano.',
       autoArchiveDaysLabel: 'Tangura ova',
       autoArchiveDaysUnit: 'erusiku rwo kusinga',
       messages: count => `${count} ${count === 1 ? 'message' : 'messages'}`,
       deleteConfirm: title => `Tjinda "${title}" nga aruhe? Ihi katji yenene okukotorwa.`,
       autoArchiveFailed: 'Ona kukwata okutenda okutshona',
       defaultDirTitle: 'Opujji ye project omuharare',
-      defaultDirDesc: 'Oseeshen ye session ku kerefu kwenye mfumu hawezi kerefu otya. Tende hawezi kurekebisha kwenye mfumu wahome.',
+      defaultDirDesc:
+        'Oseeshen ye session ku kerefu kwenye mfumu hawezi kerefu otya. Tende hawezi kurekebisha kwenye mfumu wahome.',
       defaultDirUpdated: 'Okutima gwa oprojecti dhiilile - kula chat (Ctrl/⌘+N) kwenye kudhila',
       defaultsTo: label => `Matji ungura na ${label} tji pe hi na ombangu.`,
       change: 'Kwedi',
@@ -135,7 +146,7 @@ export const hz = defineLocale({
       unarchiveFailed: 'Kudhila seshen dhi tondi',
       deleteFailed: 'Kukata dhi tondi',
       updateDirFailed: 'Sere dhi okutima',
-      clearDirFailed: 'Sere dhi kukata okutima',
+      clearDirFailed: 'Sere dhi kukata okutima'
     },
     closeSettings: 'Kupa pengolo',
     exportConfig: 'Kukupa konfigurasyon',
@@ -159,11 +170,12 @@ export const hz = defineLocale({
       about: '关于',
       billing: '账单',
       notifications: 'Omazivisiro',
-      plugins: '插件',
+      plugins: '插件'
     },
     plugins: {
       title: 'Ovipulagini vyorutafura',
-      blurb: 'Oviwedewa vyomuhingo womurumendu momburo ndji — mbya kongorerwa pomuhingo, poo mbya teterwa mokatjato desktop-plugins (mwa kwaterwa na imbi OpenAmer mbi tjanga). Okuzimisa ku pitisa otjipulagini tjimanga, nu ku kara nao nangarire porumwe mbwa patururwa.',
+      blurb:
+        'Oviwedewa vyomuhingo womurumendu momburo ndji — mbya kongorerwa pomuhingo, poo mbya teterwa mokatjato desktop-plugins (mwa kwaterwa na imbi OpenAmer mbi tjanga). Okuzimisa ku pitisa otjipulagini tjimanga, nu ku kara nao nangarire porumwe mbwa patururwa.',
       count: n => `${n} mbya twaerwa`,
       openFolder: 'Paturura okatjato kovipulagini',
       rescan: 'Tara rukwao',
@@ -175,50 +187,53 @@ export const hz = defineLocale({
       kinds: {
         bundled: 'Kukwata',
         disk: 'Kwa diski',
-        runtime: 'Oruveze rwokurungura',
+        runtime: 'Oruveze rwokurungura'
       },
-      manage: 'Rugana oplugini zaaagent',
+      manage: 'Rugana oplugini zaaagent'
     },
     notifications: {
       title: 'Amalwazi',
-      intro: 'Amalwazi ye desktop okuhamba, separa in-app toasts. Omuhona wa kushandisa: muntu kende kugandira settings yake.',
+      intro:
+        'Amalwazi ye desktop okuhamba, separa in-app toasts. Omuhona wa kushandisa: muntu kende kugandira settings yake.',
       enableAll: 'Tose amalwazi',
       enableAllDesc: 'Switchi ye kudhila. Tose kugandira omulwazi ye below.',
       focusedHint: 'Amalwazi ye completion iende osi OpenAmer i background.',
       kinds: {
         approval: {
           label: 'Tose kudhila',
-          description: 'Komandi i li tona kudhila au kugandira.',
+          description: 'Komandi i li tona kudhila au kugandira.'
         },
         input: {
           label: 'Tose gandiro',
-          description: 'OpenAmer a li tona kushema au kugandira password au secret.',
+          description: 'OpenAmer a li tona kushema au kugandira password au secret.'
         },
         turnDone: {
           label: 'Jibu lya kuready',
-          description: 'Kukwata iende osi OpenAmer i background.',
+          description: 'Kukwata iende osi OpenAmer i background.'
         },
         turnError: {
           label: 'Kukwata luswe',
-          description: 'Kukwata iende siku ye kusweka.',
+          description: 'Kukwata iende siku ye kusweka.'
         },
         backgroundDone: {
           label: 'Kusebi ye background iende.',
-          description: 'Komandi ye terminal ye background iende.',
+          description: 'Komandi ye terminal ye background iende.'
         },
         credits: {
           label: 'Mibonera ye credit',
-          description: 'Kugandira credit iende au iende.',
-        },
+          description: 'Kugandira credit iende au iende.'
+        }
       },
       test: 'Tose amalwazi ye test.',
       testTitle: 'OpenAmer',
       testBody: 'Omazuvakisiro ye ungura.',
-      testSent: 'Ondjezero ya hitisiwa. Tji pe hina otji raisiwa, tara omayandjerero womazuvakisiro wa OS yoye na Okujaterera / O Kandu Ndungisa.',
+      testSent:
+        'Ondjezero ya hitisiwa. Tji pe hina otji raisiwa, tara omayandjerero womazuvakisiro wa OS yoye na Okujaterera / O Kandu Ndungisa.',
       testUnsupported: 'Omuhingo mbwi kau yandja omuhunga komazuvakisiro womuhingo omuini.',
       completionSoundTitle: 'Ondaka yokumana',
-      completionSoundDesc: 'I rira indu oruveze rwomukarere aruhe mana. Toorora ondaka ndja tunganekwa rukuru, nu u i puratene mba.',
-      completionSoundPreview: 'Tara komurungu',
+      completionSoundDesc:
+        'I rira indu oruveze rwomukarere aruhe mana. Toorora ondaka ndja tunganekwa rukuru, nu u i puratene mba.',
+      completionSoundPreview: 'Tara komurungu'
     },
     sections: {
       model: 'Otjihorera',
@@ -226,9 +241,9 @@ export const hz = defineLocale({
       appearance: '外观',
       workspace: 'Oruveze rwoviungura',
       safety: '安全',
-      memory: 'Ondjiviro n\'ombatero',
+      memory: "Ondjiviro n'ombatero",
       voice: '语音',
-      advanced: '高级',
+      advanced: '高级'
     },
     searchPlaceholder: {
       about: '关于 OpenAmer Desktop',
@@ -236,37 +251,40 @@ export const hz = defineLocale({
       gateway: 'Okukwatakana nomuvero...',
       keys: 'Paha ozongoro za API...',
       mcp: 'Paha ozoseva za MCP...',
-      sessions: 'Paha omaraka nga pungurwa...',
+      sessions: 'Paha omaraka nga pungurwa...'
     },
     modeOptions: {
       light: {
         label: 'Omuhaturu',
-        description: 'Ombanda ye desktop omuhaturu',
+        description: 'Ombanda ye desktop omuhaturu'
       },
       dark: {
         label: 'Omuhonga',
-        description: 'Opuhaka lwahari ye omuharara',
+        description: 'Opuhaka lwahari ye omuharara'
       },
       system: {
         label: 'Osistema',
-        description: 'Tose osistema',
-      },
+        description: 'Tose osistema'
+      }
     },
     appearance: {
       title: 'Omugarara',
-      intro: 'Onyuune ye desktop-only vikwamwe vaha hahari; mode controls brightness; theme controls accent palette and chat surface styling.',
+      intro:
+        'Onyuune ye desktop-only vikwamwe vaha hahari; mode controls brightness; theme controls accent palette and chat surface styling.',
       colorMode: 'Omuharara wa Culori',
       colorModeDesc: 'Tose mode ye futi osistema; let OpenAmer follow your system setting.',
       toolViewTitle: 'Omuhimba ye Okutima Call Display',
       toolViewDesc: 'Omuhimba tose payload ye okutima; Teknikal tose input/output yohali.',
       uiScaleTitle: 'Uhahari wa UI',
-      uiScaleDesc: (percent: number) => `I rundurura ounene womatjangwa nozombatero mouprograma auhe. Cmd/Ctrl puna +, - na 0 navyo vi ungura. Nambano: ${percent}%.`,
-      translucencyTitle: 'Okutima lw\'okupa',
+      uiScaleDesc: (percent: number) =>
+        `I rundurura ounene womatjangwa nozombatero mouprograma auhe. Cmd/Ctrl puna +, - na 0 navyo vi ungura. Nambano: ${percent}%.`,
+      translucencyTitle: "Okutima lw'okupa",
       translucencyDesc: 'Tose desktop ye kuna whole window. macOS and Windows only.',
       backdropTitle: 'Okuru ye Chat',
       backdropDesc: 'Omutu wa statue omuhari pa conversation.',
       embedsTitle: 'Okutima lwahona',
-      embedsDesc: 'Okuvike vaha hahari load from third-party sites (YouTube, X, …). Tose shows a placeholder until you allow each one; Always loads them automatically; Off keeps plain links.',
+      embedsDesc:
+        'Okuvike vaha hahari load from third-party sites (YouTube, X, …). Tose shows a placeholder until you allow each one; Always loads them automatically; Off keeps plain links.',
       embedsAsk: 'Tose',
       embedsAlways: 'Kuru',
       embedsOff: 'Kaha',
@@ -279,7 +297,8 @@ export const hz = defineLocale({
       themeDesc: 'Pallete ya desktop vya kale. Mode yeleli ye kuli.',
       themeProfileNote: profile => `Ya pungurirwa omuhingo wa ${profile} — omuhingo auhe u kara noruvara rwawo.`,
       installTitle: 'Ondjindje kutoka VS Code',
-      installDesc: 'Paste id ya extension ya Marketplace e.g. `dracula-theme.theme-dracula` to convert theme yako ye palette ya desktop',
+      installDesc:
+        'Paste id ya extension ya Marketplace e.g. `dracula-theme.theme-dracula` to convert theme yako ye palette ya desktop',
       installPlaceholder: 'omuzemburukisi.otjiyandjura',
       installButton: 'Ondjindje',
       installing: 'Ondjindje...',
@@ -300,7 +319,7 @@ export const hz = defineLocale({
         chooseTitle: 'Pilwa omwana.',
         chooseDesc: 'Kupata omwana ye kudhila.',
         searchPlaceholder: 'Tafuta omwana…',
-        unreachable: "Siku na na omuhanga. Kurekea koneksheni.",
+        unreachable: 'Siku na na omuhanga. Kurekea koneksheni.',
         noMatch: query => `Kape na ozonama zomonganda nḓa hitasana na "${query}".`,
         installedTag: 'Kupasheni.',
         generatedTag: 'Kupashile.',
@@ -309,7 +328,7 @@ export const hz = defineLocale({
         uninstall: name => `卸载 ${name}`,
         delete: name => `删除 ${name}`,
         deleteTitle: name => `删除 ${name}？`,
-        deleteBody: "Kupusha omwana kudhi kudhi.",
+        deleteBody: 'Kupusha omwana kudhi kudhi.',
         deleteConfirm: 'Kupusha.',
         rename: name => `Rundurura ena ra ${name}`,
         renameTitle: 'Kupata emenyu omwana.',
@@ -322,8 +341,8 @@ export const hz = defineLocale({
         exportFailed: slug => `Ka pe ya sora okuhitisa ${slug} pendje`,
         noneAvailable: 'Aya omwana okupa kudhi.',
         turnOnFailed: 'Siku na na kupa omwana kudhi.',
-        turnOffFailed: 'Siku na na kupa omwana kushona.',
-      },
+        turnOffFailed: 'Siku na na kupa omwana kushona.'
+      }
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
@@ -334,13 +353,13 @@ export const hz = defineLocale({
       updates: 'Okukwata',
       checkNow: 'Kuta hwendo',
       checking: 'Kuta hwendo...',
-      seeWhatsNew: "Tona okukwata",
+      seeWhatsNew: 'Tona okukwata',
       updateNow: 'Okukwata hwendo',
       releaseNotes: 'Okuvanda talo',
-      onLatest: "Ondipo kudhi okukwata kwebi",
+      onLatest: 'Ondipo kudhi okukwata kwebi',
       installing: 'Okukwata iwe iinda kuinda',
-      cantUpdate: "Build yiine okuvanda kudhi iinda app.",
-      cantReach: "Sikuwe okuvanda kudhi server.",
+      cantUpdate: 'Build yiine okuvanda kudhi iinda app.',
+      cantReach: 'Sikuwe okuvanda kudhi server.',
       tapCheck: 'Tuta okukwata kudhi kuta okukwata.',
       updateReady: count => `Omatururiro omape ye ri popezu (ye na omarundururiro ${count}${count === 1 ? '' : 's'}).`,
       lastChecked: age => `Ya konḓononwa korusenina ${age}`,
@@ -352,7 +371,7 @@ export const hz = defineLocale({
       justNow: 'hwendo',
       minAgo: count => `Ozominute ${count} mbya kapita`,
       hoursAgo: count => `Ozowiri ${count} nd za kapita`,
-      daysAgo: count => `Omayuva ${count} nga kapita`,
+      daysAgo: count => `Omayuva ${count} nga kapita`
     },
     config: {
       none: 'Osamwenyo',
@@ -368,7 +387,7 @@ export const hz = defineLocale({
       imported: 'Config ye patikishe',
       invalidJson: 'Config JSON ye ine',
       keepAwakeTitle: 'Tukore komputa ye waku',
-      keepAwakeDesc: 'Tose komputa ye waku ye tunda; display ye patikise',
+      keepAwakeDesc: 'Tose komputa ye waku ye tunda; display ye patikise'
     },
     credentials: {
       pasteKey: 'Key ye patikisa',
@@ -378,7 +397,7 @@ export const hz = defineLocale({
       couldNotSave: 'Oku tose ku save credential',
       remove: 'Tosele',
       getKey: 'Geta key',
-      saving: 'Kusave',
+      saving: 'Kusave'
     },
     envActions: {
       actionsFor: label => `Oviungura vya ${label}`,
@@ -389,7 +408,7 @@ export const hz = defineLocale({
       revealValue: 'Raisa ondando',
       replace: 'Pingenisa',
       set: 'Tura',
-      clear: 'Pukuta',
+      clear: 'Pukuta'
     },
     gateway: {
       loading: 'Omatunino womuvero maye retwa...',
@@ -397,28 +416,34 @@ export const hz = defineLocale({
       unavailableDesc: 'Oruambukiro rwa IPC rwokompiuta karu raisa omatunino womuvero.',
       title: 'Okukwatathana nomuvero',
       envOverride: 'Omatunino womaundjiro maye pingenisa',
-      intro: 'OpenAmer yokompiuta i kutu omuvero wayo woponepa tjinene. Ungurisa omuvero wokokure tji mo vanga kutja ongurameno ndji i yandise ombinga yomerikotameneno ya OpenAmer ndji mai ungura rukuru pokompiuta ingwi poo kombunda yomupitithise omuhepundjo. Toorora omuhingo pu pehi kutja u pewe omukarere wayo wokokure.',
+      intro:
+        'OpenAmer yokompiuta i kutu omuvero wayo woponepa tjinene. Ungurisa omuvero wokokure tji mo vanga kutja ongurameno ndji i yandise ombinga yomerikotameneno ya OpenAmer ndji mai ungura rukuru pokompiuta ingwi poo kombunda yomupitithise omuhepundjo. Toorora omuhingo pu pehi kutja u pewe omukarere wayo wokokure.',
       appliesTo: 'I ungura ku',
       allProfiles: 'Ozoprofayele azehe',
       defaultConnection: 'Ekwatakaneno ryokutameka koprofayele aihe ndji hi na eyarukiro rayo oveni.',
-      profileConnection: profile => `Ekwatakaneno ndi ungurisiwa nungwari “${profile}” i ri oprofayele ndji ungura. Toorora Ungurisa omuvero wokutameka okukondorora eyarukiro rayo.`,
+      profileConnection: profile =>
+        `Ekwatakaneno ndi ungurisiwa nungwari “${profile}” i ri oprofayele ndji ungura. Toorora Ungurisa omuvero wokutameka okukondorora eyarukiro rayo.`,
       envOverrideTitle: 'Oviṋa vyomaturiro mbi runduruka vi hongorera oruveze ndwi rwokotafura.',
-      envOverrideDesc: 'Paha OPENAMER_DESKTOP_REMOTE_URL na OPENAMER_DESKTOP_REMOTE_TOKEN okukahungurisa ondungameno ndji pungurwa pehi.',
+      envOverrideDesc:
+        'Paha OPENAMER_DESKTOP_REMOTE_URL na OPENAMER_DESKTOP_REMOTE_TOKEN okukahungurisa ondungameno ndji pungurwa pehi.',
       modeTitle: 'Omuhingo wekwatakaneno',
       localTitle: 'Omuvero woponḓa',
-      localDesc: 'Ombwela OpenAmer backend ye okuwala kwenye okuvimbisa. Hini ino kugundira nawo na kugundwa kwenye okuvimbisa.',
+      localDesc:
+        'Ombwela OpenAmer backend ye okuwala kwenye okuvimbisa. Hini ino kugundira nawo na kugundwa kwenye okuvimbisa.',
       inheritTitle: 'Kubonga gateway ye kugundira.',
-      inheritDesc: "Runga override ye profile ye kugundira na kubonga connection ye kugundira.",
+      inheritDesc: 'Runga override ye profile ye kugundira na kubonga connection ye kugundira.',
       remoteTitle: 'Gaderi ye okuwanda.',
       remoteDesc: 'Kubonga desktop ye shell kwenye okuwanda OpenAmer backend.',
-      remoteAuthHint: 'Gaderi ye kugundwa kwenye OAuth ye kubonga username ye password; gaderi ye self-hosted ye kubonga session token.',
+      remoteAuthHint:
+        'Gaderi ye kugundwa kwenye OAuth ye kubonga username ye password; gaderi ye self-hosted ye kubonga session token.',
       cloudTitle: 'Otjikamba tja OpenAmer',
       cloudDesc: 'Kugundwa once kwenye OpenAmer Cloud na kubonga abakulu ye account — no URL ye paste.',
       cloudSignInTitle: 'Otjikamba tja OpenAmer',
       cloudSignIn: 'Kugundwa kwenye OpenAmer Cloud',
       cloudSignedIn: 'Kugundwa kwenye OpenAmer Cloud',
       cloudNeedsSignIn: 'Kugundwa kwenye OpenAmer Cloud kuzvimbisa abakulu ye account.',
-      cloudSignedInDesc: 'Umuvumbuko wako kugundwa. Kubonga abakulu mu bitafuta; session ye kugundwa kugundwa kwenye okuvimbisa automatically.',
+      cloudSignedInDesc:
+        'Umuvumbuko wako kugundwa. Kubonga abakulu mu bitafuta; session ye kugundwa kugundwa kwenye okuvimbisa automatically.',
       cloudAgentsTitle: 'Abakulu gwako',
       cloudOrgPickerTitle: 'Chonga musawo',
       cloudOrgSelect: 'Kubonga',
@@ -428,7 +453,7 @@ export const hz = defineLocale({
       cloudNoAgents: {
         before: 'Siku abakulu kwenye akunini. Kubona kwanini kwenye',
         linkText: 'OpenAmer Omuvumbuko',
-        after: ', then kuvuna.',
+        after: ', then kuvuna.'
       },
       cloudRefresh: 'kuvuna',
       cloudConnect: 'kukura',
@@ -444,7 +469,7 @@ export const hz = defineLocale({
       cloudAgentProvisioning: 'Okutengesa…',
       cloudStatusLabel: status => `Ongaro: ${status}`,
       remoteUrlTitle: 'URL ya Remote',
-      remoteUrlDesc: 'URL ya Base y\'remote dashboard backend. Path prefixes i-support, for example /openamer.',
+      remoteUrlDesc: "URL ya Base y'remote dashboard backend. Path prefixes i-support, for example /openamer.",
       probing: 'Okuhura kutheni gateway i-authenticate…',
       probeError: 'Ona okuhura gateway yi tatu. Kucha URL — omuthengi wa auth i-napeuta once i-respond.',
       signedIn: 'Okuyange okuganisa',
@@ -455,7 +480,8 @@ export const hz = defineLocale({
       authSignedInPassword: 'Gateway o funcana username na password. O sign in; session o refresh automatic.',
       authSignedInOauth: 'Gateway o funcana OAuth. O sign in; session o refresh automatic.',
       authNeedsPassword: 'Gateway o funcana username na password. Sign in o authorize desktop app.',
-      authNeedsOauth: provider => `Omuvero mbwi u ungurisa OAuth. Hita mo na ${provider} okuṱunina otjiungurisiwa hi tjo kombiyuta.`,
+      authNeedsOauth: provider =>
+        `Omuvero mbwi u ungurisa OAuth. Hita mo na ${provider} okuṱunina otjiungurisiwa hi tjo kombiyuta.`,
       tokenTitle: 'Token session',
       tokenDesc: 'Token dashboard o funcana REST/WebSocket. Leave blank o keep saved token.',
       existingToken: value => `Otjiratwako tji tji ri po ${value}`,
@@ -475,7 +501,8 @@ export const hz = defineLocale({
       enterUrlFirst: 'Enter remote URL first.',
       restartingTitle: 'Okukwatakana nomuvero ku matameke rukwao',
       savedTitle: 'Omarongerero womuvero ya yakwaterwa',
-      restartingMessage: 'OpenAmer yo kombiyuta mai kwatakana rukwao nomarongerero nga yakwaterwa — otjipaka matji kara tja paturuka.',
+      restartingMessage:
+        'OpenAmer yo kombiyuta mai kwatakana rukwao nomarongerero nga yakwaterwa — otjipaka matji kara tja paturuka.',
       savedMessage: 'Ya yakwaterwa okutameka rukwao kokurama.',
       connectedTo: (baseUrl, version) => `Ya kwatakanwa na ${baseUrl}${version ? ` · OpenAmer ${version}` : ''}`,
       reachableTitle: 'Omuvero wokokure mau yenene okukwatakanwa',
@@ -488,13 +515,16 @@ export const hz = defineLocale({
       applyFailed: 'Omarongerisiro womuvero ka ye yenene okutjita',
       saveFailed: 'Omarongerisiro womuvero ka ye yenene okuungurwa',
       sshTitle: 'Kwatakana okupitira mu SSH',
-      sshDesc: 'OpenAmer mai tangisiwa kokombiyuta yokokure okupitira mu SSH nokukwatakanisiwa ku indji otjiungurisiwa — ko na otjindu tjo kutangisa poo okuhongorera ove omuini. Ohepa okukwatakana nokombiyuta okupitira mu SSH nomakiyi nga ye ungura.',
-      sshTrustHint: 'Orukiyi rwokombiyuta ndwi maru raisiwa rutenga maru zeminwa nokupamisiwa; indu arwe tjinduka kombunda, okukwatakana maku patiwa.',
+      sshDesc:
+        'OpenAmer mai tangisiwa kokombiyuta yokokure okupitira mu SSH nokukwatakanisiwa ku indji otjiungurisiwa — ko na otjindu tjo kutangisa poo okuhongorera ove omuini. Ohepa okukwatakana nokombiyuta okupitira mu SSH nomakiyi nga ye ungura.',
+      sshTrustHint:
+        'Orukiyi rwokombiyuta ndwi maru raisiwa rutenga maru zeminwa nokupamisiwa; indu arwe tjinduka kombunda, okukwatakana maku patiwa.',
       sshHostTitle: 'Okompiuta omuhaka',
       sshHostDesc: 'omuruungurise@okompiuta-omuhaka, poo ena rokombanda rokompiuta omuhaka okuza mu ~/.ssh/config.',
       sshHostPick: 'Toorora okompiuta omuhaka…',
       sshHostPickTitle: 'Okompiuta omuhaka',
-      sshHostPickDesc: 'Ena rokombanda rokompiuta omuhaka okuza mu ~/.ssh/config, poo Toorora ove omuini okutjanga ena.',
+      sshHostPickDesc:
+        'Ena rokombanda rokompiuta omuhaka okuza mu ~/.ssh/config, poo Toorora ove omuini okutjanga ena.',
       sshHostCustom: 'Okuhwa (ondjohamena)…',
       sshUserTitle: 'Omuuseri',
       sshUserDesc: 'Ombadiri = ~/.ssh/config ne kuseri wako gwa hone.',
@@ -512,18 +542,22 @@ export const hz = defineLocale({
       sshReachable: (host, platform) => `Mai yenene okuṱunwa: ${host} (${platform}) — OpenAmer ya munikwa`,
       sshIncompleteHost: 'Ondjohame host SSH kudhila kuweta.',
       sshErrUnreachable: 'Ona kudhi hone host SSH. Kwata host, port, ne network yako.',
-      sshErrAuth: 'Kusave ya SSH gwa hone. Kupa key yako kudhila ssh-agent (ssh-add) ne kuseteka IdentityFile ne ~/.ssh/config — OpenAmer kupa SSH kudhila interaktif.',
-      sshErrHostKey: 'Key ya host gwa hone kudhila kuweta yako. Kwata ini gwa hone gwe, ne kupa ssh-keygen -R <host> ne kuweta.',
-      sshErrNotInstalled: 'OpenAmer na lwili kudhi host yepo. Kupa yepo (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) ne kuseteka Opu path ya OpenAmer.',
-      sshErrPlatform: 'Platform yepo lwili kuwapa. OpenAmer mode SSH Desktop kuwapa Linux, macOS, ne Windows host yepo.',
+      sshErrAuth:
+        'Kusave ya SSH gwa hone. Kupa key yako kudhila ssh-agent (ssh-add) ne kuseteka IdentityFile ne ~/.ssh/config — OpenAmer kupa SSH kudhila interaktif.',
+      sshErrHostKey:
+        'Key ya host gwa hone kudhila kuweta yako. Kwata ini gwa hone gwe, ne kupa ssh-keygen -R <host> ne kuweta.',
+      sshErrNotInstalled:
+        'OpenAmer na lwili kudhi host yepo. Kupa yepo (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) ne kuseteka Opu path ya OpenAmer.',
+      sshErrPlatform:
+        'Platform yepo lwili kuwapa. OpenAmer mode SSH Desktop kuwapa Linux, macOS, ne Windows host yepo.',
       sshErrTimeout: 'SSH otele yotjirira. Host oti unreachable ka tji tuka.',
       sshErrUpdateRequired: 'Panga OpenAmer kuhost remote ka konekta me Desktop SSH.',
-      sshErrUnknown: 'SSH otele oti tji tuka.',
+      sshErrUnknown: 'SSH otele oti tji tuka.'
     },
     keys: {
       loading: 'Kulunga API keys ka credentials...',
       failedLoad: 'API keys oti tji tuka kulunga.',
-      empty: 'Sivulu configetwa kati ye category.',
+      empty: 'Sivulu configetwa kati ye category.'
     },
     mcp: {
       loading: 'Kulunga MCP servers...',
@@ -575,7 +609,8 @@ export const hz = defineLocale({
       catalogInstallFailed: name => `Okutwapo ${name} kwa punduka`,
       catalogEnvPrompt: name => `${name} mai vanga ouyevere wokuizivisa`,
       catalogEnvRequired: 'Tjikejire valo tose ebuildu',
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} mai ungura`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} mai ungura`,
       statusConnecting: 'Ku linkana etu...',
       statusNeedsAuth: 'Tjikekwa okutjikeketa',
       statusError: 'Okuhona',
@@ -588,7 +623,7 @@ export const hz = defineLocale({
       unsavedConnect: 'Okutjikeketa otjikejire — hone mcp.json ku jeketa ku connect.',
       enableTool: tool => `Tjita kutja ${tool} i ungure`,
       disableTool: tool => `Tjita kutja ${tool} ai ungura`,
-      noOutput: 'Haina output etu.',
+      noOutput: 'Haina output etu.'
     },
     model: {
       loading: 'Kupanga konfigerensi ya modeli...',
@@ -609,42 +644,42 @@ export const hz = defineLocale({
       providerDefault: '(Okuhamba okutima)',
       fallbackAdd: 'Kuva kuvanda',
       fallbackEmpty: 'Haina kuvanda — modeli okutima yakuva kuthi.',
-      notInCatalog: "Ona iwe kwebi listi ya modeli kwebi okuruvaro — ovikwata yakuva kwebakwamakamodelyi.",
+      notInCatalog: 'Ona iwe kwebi listi ya modeli kwebi okuruvaro — ovikwata yakuva kwebakwamakamodelyi.',
       tasks: {
         vision: {
           label: 'Okutuntu',
-          hint: 'Kuzivutika gw\'omuhanga',
+          hint: "Kuzivutika gw'omuhanga"
         },
         web_extract: {
           label: 'Kuweta web',
-          hint: 'Kuzivutika gw\'ori',
+          hint: "Kuzivutika gw'ori"
         },
         compression: {
           label: 'Kukompressa',
-          hint: 'Kukompressa gw\'omuhanga',
+          hint: "Kukompressa gw'omuhanga"
         },
         skills_hub: {
           label: 'Okasamu kukwata',
-          hint: 'Okasamu kushandja',
+          hint: 'Okasamu kushandja'
         },
         approval: {
           label: 'Okutenda',
-          hint: 'Omuharare okutenda okutshona',
+          hint: 'Omuharare okutenda okutshona'
         },
         mcp: {
           label: 'MCP',
-          hint: 'MCP okutenga okasamu',
+          hint: 'MCP okutenga okasamu'
         },
         title_generation: {
           label: 'Okutengesa otjize',
-          hint: 'Otjize ovaseeshen',
+          hint: 'Otjize ovaseeshen'
         },
         curator: {
           label: 'Omukuru wokutshikira',
-          hint: 'Okuhona okutendeka okusamu',
-        },
-      },
-    },
+          hint: 'Okuhona okutendeka okusamu'
+        }
+      }
+    }
   },
   skills: {
     skillArchivedTitle: 'Skil arhiba',
@@ -653,7 +688,7 @@ export const hz = defineLocale({
       search: 'Bure',
       searching: 'Burekela...',
       connectingHubs: 'Kuxa skill hubs...',
-      connectedHubs: 'Kuxan\' hubs:',
+      connectedHubs: "Kuxan' hubs:",
       featured: 'Skil huzaritse',
       landingHint: 'Bure hubi uku bure skil huzaritse kukuxa uronga rarafa, GitHub, neCommunity sources.',
       noResults: 'Hakuna skil huzaritse akatara hubi.',
@@ -665,35 +700,35 @@ export const hz = defineLocale({
       updateAll: 'Kukuxa kudzimba',
       updating: 'Kukuxa kudzinga...',
       preview: 'Huzaritso',
-      scan: 'Kuxan\'ana',
-      scanning: 'Kuxan\'ana kudzinga...',
+      scan: "Kuxan'ana",
+      scanning: "Kuxan'ana kudzinga...",
       close: 'Kuunda',
       files: 'Rarafa',
       noReadme: 'Skil hauku `SKILL.md` huzaritso.',
       trust: {
         builtin: 'Rarafa rafa',
-        trusted: 'Kuxan\'ana',
-        community: 'Community',
+        trusted: "Kuxan'ana",
+        community: 'Community'
       },
       verdictSafe: 'Kuhlu',
       verdictCaution: 'Kuhlu kudzinga',
       verdictDangerous: 'Kuhlu kafundhi',
-      policyAllow: 'Kukuxa kuxan\'ana',
-      policyAsk: 'Kuxan\'ana uku kukuxa',
+      policyAllow: "Kukuxa kuxan'ana",
+      policyAsk: "Kuxan'ana uku kukuxa",
       policyBlock: 'Kukuxa kufuna kufuna uronga rarafa',
       noFindings: 'Hakuna uronga rarafa rarafa.',
       updateStarted: 'Kukuxa kudzimba skil huzaritse...',
       actionFailed: 'Skil akatara akatara',
       actionLog: 'Log akatara',
-      loadFailed: 'Skil hubi hauku kuxan\'ana',
-      previewFailed: 'Skil huzaritso hauku kuxan\'ana',
-      scanFailed: 'Kuxan\'ana uronga rarafa hauku kuxan\'ana',
-      searchFailed: 'Hubi bure hauku kuxan\'ana',
+      loadFailed: "Skil hubi hauku kuxan'ana",
+      previewFailed: "Skil huzaritso hauku kuxan'ana",
+      scanFailed: "Kuxan'ana uronga rarafa hauku kuxan'ana",
+      searchFailed: "Hubi bure hauku kuxan'ana",
       resultCount: (count, ms) => `${count} omboneno${count === 1 ? '' : 's'}${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `Oruveze rwapwa: ${sources}`,
       findings: count => `${count} otjimonikwa${count === 1 ? '' : 's'}`,
       installStarted: name => `Okutwako ${name}...`,
-      uninstallStarted: name => `Okukuthako ${name}...`,
+      uninstallStarted: name => `Okukuthako ${name}...`
     },
     toolsetsRefreshFailed: 'Mbumba dzipundu hairu ku hakatumburwa',
     skillEnabled: 'Iyambo yesebwilisise',
@@ -710,9 +745,9 @@ export const hz = defineLocale({
     provenance: {
       agent: 'Ihambelili',
       bundled: 'Iipangwa',
-      hub: 'Omutima',
+      hub: 'Omutima'
     },
-    changesApplyNewSessions: 'Ikotjura inahandeleka k\'okiama oonena.',
+    changesApplyNewSessions: "Ikotjura inahandeleka k'okiama oonena.",
     skillUpdated: 'Iyambo yatungulwa',
     edit: 'Tjindikila',
     archive: 'Akware',
@@ -752,7 +787,8 @@ export const hz = defineLocale({
     searchPlugins: 'Tura oplugini...',
     pluginsCount: n => `${n} ovipulugina`,
     pluginsEmptyTitle: 'Kauve oplugini kutjwa',
-    pluginsEmptyDesc: 'Kopelesa momwe mo repository ya Git kuhina — oplugini zaaagent zi kara zi tame ko kuza kwenyolwa.',
+    pluginsEmptyDesc:
+      'Kopelesa momwe mo repository ya Git kuhina — oplugini zaaagent zi kara zi tame ko kuza kwenyolwa.',
     pluginsNoMatch: 'Kauve oplugini ino kuya noku tura',
     pluginsLoadFailed: 'Ka na uwezo ko ku loda oplugini',
     pluginsInstall: 'Isa',
@@ -766,9 +802,10 @@ export const hz = defineLocale({
     pluginsSearchFailed: 'Okutura GitHub oku hunga',
     pluginsDiscoverAction: query => `Tura GitHub bakere "${query}"`,
     pluginsDiscoverResults: (n, query) => `${n} OpenAmer-plugin mu ${query} wa ṱona`,
-    pluginsDiscoverEmpty: query => `Kauve kutja GitHub bakere "${query}" — okutura ke na ku mona repository zi na topic ya openamer-plugin, noku tura GitHub ko na authentication ku na omikando. Kopelesa omunini/repo wetu kuhina momwe.`,
+    pluginsDiscoverEmpty: query =>
+      `Kauve kutja GitHub bakere "${query}" — okutura ke na ku mona repository zi na topic ya openamer-plugin, noku tura GitHub ko na authentication ku na omikando. Kopelesa omunini/repo wetu kuhina momwe.`,
     pluginsStatusInactive: 'okutjimeka',
-    pluginsToggleFailed: 'Ka na uwezo ko ku gunda omuriro woplugini',
+    pluginsToggleFailed: 'Ka na uwezo ko ku gunda omuriro woplugini'
   },
   messaging: {
     states: {
@@ -780,7 +817,7 @@ export const hz = defineLocale({
       pending_restart: 'Ku-hambaraba',
       retrying: 'Ku-hambaraba',
       startup_failed: 'Ku-goza go gohura',
-      connected: 'Verbunden',
+      connected: 'Verbunden'
     },
     unknown: 'Ku-kohoro',
     hintPendingRestart: 'Ku-hambaraba hambanana eka status bar eka ku-hambaraba haka.',
@@ -792,7 +829,8 @@ export const hz = defineLocale({
     openSetupGuide: 'Ku-gona gosa go hambarana',
     required: 'Ku-gosa',
     recommended: 'Ku-hambaraba',
-    noTokenNeeded: 'Ku-hambanana ha hambakureti ha ga gohura token hena. Ku-hambarana hambarana haka, ha ku-hambanana eka hambarana haka.',
+    noTokenNeeded:
+      'Ku-hambanana ha hambakureti ha ga gohura token hena. Ku-hambarana hambarana haka, ha ku-hambanana eka hambarana haka.',
     enabled: 'Hambanana',
     disabled: 'Hambangana',
     unsavedChanges: 'Hambarana ha gohura',
@@ -807,124 +845,124 @@ export const hz = defineLocale({
       TELEGRAM_BOT_TOKEN: {
         label: 'Token hambanana',
         help: 'Ku-hambanana bot ne @BotFather, ha ku-hambaretsa token haka.',
-        placeholder: 'Hambaretsa token hambanana hambakureti',
+        placeholder: 'Hambaretsa token hambanana hambakureti'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'ID hambakureti hambanana ha hambanana',
-        help: 'Ku-hambaraba. ID numeric ha hambakureti hambanana ne @userinfobot. Haha eka hambanana haka, hambakureti ha hambanana gohura.',
+        help: 'Ku-hambaraba. ID numeric ha hambakureti hambanana ne @userinfobot. Haha eka hambanana haka, hambakureti ha hambanana gohura.'
       },
       TELEGRAM_PROXY: {
         label: 'URL hambakureti',
-        help: 'Ku-gosa ha hambakureti ha hambanana gohura.',
+        help: 'Ku-gosa ha hambakureti ha hambanana gohura.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Token hambanana',
-        help: 'Ku-hambanana application eka portal go gohura hambakureti hambanana, ha ku-hambanana bot, ha ku-hambaretsa token haka.',
+        help: 'Ku-hambanana application eka portal go gohura hambakureti hambanana, ha ku-hambanana bot, ha ku-hambaretsa token haka.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'ID hambakureti hambanana hambakureti',
-        help: 'Ku-hambaraba. ID hambanana hambakureti hambakureti.',
+        help: 'Ku-hambaraba. ID hambanana hambakureti hambakureti.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Ngu yekwarero',
-        help: 'kwanza, yote, kana kufumwa',
+        help: 'kwanza, yote, kana kufumwa'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Yana abantu beDiscord bonke',
-        help: 'Ngu kutanga peene. Kokuba kwakene, umuntu woose akafume botu message ngeko ya runyumbo isina.',
+        help: 'Ngu kutanga peene. Kokuba kwakene, umuntu woose akafume botu message ngeko ya runyumbo isina.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'ID yekamboro yomudura',
-        help: 'Kamboro unokatuma botu messages doro (cron output, ireminders).',
+        help: 'Kamboro unokatuma botu messages doro (cron output, ireminders).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Zina lekamboro yomudura',
-        help: 'Zina lekamboro yomudura kumbanduko na output yestatus.',
+        help: 'Zina lekamboro yomudura kumbanduko na output yestatus.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Yana abantu beiMessage bonke',
-        help: 'Kokuba kwakene, ronga runyumbo lya BlueBubbles.',
+        help: 'Kokuba kwakene, ronga runyumbo lya BlueBubbles.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Yana abantu beMattermost bonke',
+        label: 'Yana abantu beMattermost bonke'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Kamboro yomudura',
+        label: 'Kamboro yomudura'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Yana abantu beQQ bonke',
+        label: 'Yana abantu beQQ bonke'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'Kamboro yomudura yeQQ',
-        help: 'Kamboro kana grupu default ya kutumira cron.',
+        help: 'Kamboro kana grupu default ya kutumira cron.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'Zina lekamboro yomudura yeQQ',
+        label: 'Zina lekamboro yomudura yeQQ'
       },
       SLACK_BOT_TOKEN: {
         label: 'Token yemubotu weSlack',
         help: 'Shisha token yemubotu oya eOAuth & Permissions hokwa kutura app yaSlack.',
-        placeholder: 'Namatera otjipaturure tjomutjitji woviungura wa Slack',
+        placeholder: 'Namatera otjipaturure tjomutjitji woviungura wa Slack'
       },
       SLACK_APP_TOKEN: {
         label: 'Otjipaturure tjotjirongwa tja Slack',
         help: 'Ungurisa otjipaturure tjotjirongwa tji tji hepa mokati kokuwondja kwehunganiro.',
-        placeholder: 'Namatera otjipaturure tjotjirongwa tja Slack',
+        placeholder: 'Namatera otjipaturure tjotjirongwa tja Slack'
       },
       SLACK_ALLOWED_USERS: {
         label: 'Ozondovisi zovahungirise va Slack mba pitikirwa',
-        help: 'Tji raerwa. Handjununa ozondovisi zovahungirise va Slack nozokoma.',
+        help: 'Tji raerwa. Handjununa ozondovisi zovahungirise va Slack nozokoma.'
       },
       MATTERMOST_URL: {
         label: 'URL yomuyandji',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Otjiraisiro tjoroboto',
+        label: 'Otjiraisiro tjoroboto'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'Ozondanda za ID zovarumatise mba yandjerwa',
-        help: 'Ya rekomendwa. Ozondanda za ID zovarumatise va Mattermost, za pangurwa i ozokoma.',
+        help: 'Ya rekomendwa. Ozondanda za ID zovarumatise va Mattermost, za pangurwa i ozokoma.'
       },
       MATRIX_HOMESERVER: {
         label: 'URL yoserver yomeumbo',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Otjiraisiro tjokuyingira',
+        label: 'Otjiraisiro tjokuyingira'
       },
       MATRIX_USER_ID: {
         label: 'ID yomurumatise woroboto',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'Ozondanda za ID zovarumatise va Matrix mba yandjerwa',
-        help: 'Ya rekomendwa. Ozondanda za ID zovarumatise, za pangurwa i ozokoma, momuhingo wa @user:server.',
+        help: 'Ya rekomendwa. Ozondanda za ID zovarumatise, za pangurwa i ozokoma, momuhingo wa @user:server.'
       },
       SIGNAL_HTTP_URL: {
         label: 'URL yotjiyambukiro tja Signal',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'URL yotjirambukiro tja signal-cli REST tji tji ungura.',
+        help: 'URL yotjirambukiro tja signal-cli REST tji tji ungura.'
       },
       SIGNAL_ACCOUNT: {
         label: 'Onomora yoterefona',
-        help: 'Onomora ndji ya tjangerwe kotjirambukiro tjoye tja signal-cli.',
+        help: 'Onomora ndji ya tjangerwe kotjirambukiro tjoye tja signal-cli.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Ovakarere va Signal mbe ve yandjerwa',
-        help: 'Tji tjiviywa. Omatarero wa Signal nga pangurwa nozokoma.',
+        help: 'Tji tjiviywa. Omatarero wa Signal nga pangurwa nozokoma.'
       },
       WHATSAPP_ENABLED: {
         label: 'Yandja otjirambukiro tja WhatsApp',
-        help: 'Tji twaerwa otjikeṋa notjitjindiro tjokohi. Oto tji esa nao indu u hi na ondjiviro yokutja u tji hepa.',
+        help: 'Tji twaerwa otjikeṋa notjitjindiro tjokohi. Oto tji esa nao indu u hi na ondjiviro yokutja u tji hepa.'
       },
       WHATSAPP_MODE: {
-        label: 'Omuhingo wotjirambukiro',
+        label: 'Omuhingo wotjirambukiro'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Ovakarere va WhatsApp mbe ve yandjerwa',
-        help: 'Tji tjiviywa. Ozononomora zoterefona poo omatarero wa WhatsApp nga pangurwa nozokoma.',
-      },
+        help: 'Tji tjiviywa. Ozononomora zoterefona poo omatarero wa WhatsApp nga pangurwa nozokoma.'
+      }
     },
     search: 'Nachrichten suchen...',
     loading: 'Lädt Nachrichtenplattformen...',
@@ -941,8 +979,7 @@ export const hz = defineLocale({
     failedUpdate: name => `Ka pa yenene okuherurura ${name}`,
     failedSave: name => `Ka pa yenene okuhupisa ${name}`,
     failedClear: key => `Ka pa yenene okukomba ${key}`,
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   commandCenter: {
     logSearchPlaceholder: 'Protokollzeilen filtern...',
@@ -955,7 +992,8 @@ export const hz = defineLocale({
       backup: 'Backup erstellen',
       backupDesc: 'Konfiguration, Erinnerungen, Skills und Sitzungen komprimieren',
       debugShare: 'Debug teilen',
-      debugShareDesc: 'Einen redigierten Bericht + Protokolle hochladen, sharebare Links erhalten (nach 6h automatisch löschen)',
+      debugShareDesc:
+        'Einen redigierten Bericht + Protokolle hochladen, sharebare Links erhalten (nach 6h automatisch löschen)',
       debugShareRunning: 'Debugbericht wird hochgeladen...',
       debugShareLinks: 'Teil-Links',
       debugShareFailed: 'Debug teilen fehlgeschlagen',
@@ -988,11 +1026,11 @@ export const hz = defineLocale({
       resetConfirm: target => `Komba ${target}? Katji yenene okuundurwa.`,
       resetDone: files => `${files} ya kombwa.`,
       actionStarted: name => `${name} ya tameka — maku kongorerwa ombapira yovihokohoko...`,
-      actionFailed: name => `${name} ya punduka okutameka`,
+      actionFailed: name => `${name} ya punduka okutameka`
     },
     logLevel: 'Ngu purifiera',
     close: 'Kupa Omulondo wokupangira',
-    paletteTitle: 'Paleti y\'okupangira',
+    paletteTitle: "Paleti y'okupangira",
     back: 'Kwata',
     searchPlaceholder: 'Kusoma omutima na omulondo',
     goTo: 'Kuenda',
@@ -1004,13 +1042,13 @@ export const hz = defineLocale({
     appearance: 'Ombadja',
     settings: 'Okutengesa',
     changeTheme: 'Kupanda ombadja',
-    changeColorMode: 'Kupanda mode y\'okutjitjisa…',
+    changeColorMode: "Kupanda mode y'okutjitjisa…",
     pets: {
       title: 'Okuru',
       placeholder: 'Kwetsa okuru…',
       loading: 'Kupanga petdex ombadja…',
       error: 'Ashipa kupa petdex ombadja.',
-      staleBackend: 'Kwata OpenAmer kudura okuru — bakendi y\'okutengesa ovakulongelwa.',
+      staleBackend: "Kwata OpenAmer kudura okuru — bakendi y'okutengesa ovakulongelwa.",
       empty: 'Okuru akashike.',
       turnOff: 'Kukupa.',
       turnOn: 'Kupanda.',
@@ -1018,7 +1056,7 @@ export const hz = defineLocale({
       generatedTag: 'Okukwata.',
       adoptFailed: 'Ashipa kudura okuru.',
       toggleFailed: 'Ashipa kugandjera okuru.',
-      noneAvailable: 'Aka okuru ashike — kupanga one below kudura.',
+      noneAvailable: 'Aka okuru ashike — kupanga one below kudura.'
     },
     generatePet: {
       title: 'Kukwata okuru.',
@@ -1042,12 +1080,13 @@ export const hz = defineLocale({
       slowProviderHint: 'Otji mape kambura ozominute omengi',
       remix: 'Hakanyisa rukwao',
       remixConfirmTitle: 'Hakanyisa omuhingo mbwi rukwao?',
-      remixConfirmBody: 'Otji matji ungura ombunga ombe yoviperendero vyokutenga, nokutjita otjiperendero hi otjotjikauriro. Otji mape kambura ozominute omengi.',
+      remixConfirmBody:
+        'Otji matji ungura ombunga ombe yoviperendero vyokutenga, nokutjita otjiperendero hi otjotjikauriro. Otji mape kambura ozominute omengi.',
       genericError: 'Okuungura kwa punduka — kondja rukwao poo to toorora otjiyandjewa.',
       referenceImageTooLarge: 'Otjiperendero tjokutara otjinene unene. Ungurisa tjimwe tji tji ri kehi ya 16 MB.',
       referenceImageInvalid: 'Otjiperendero tjondjivisiro katji lesewa. Hakaena PNG, JPG, WebP poo GIF.',
       adopt: 'Tambura',
-      startOver: 'Tameka ishewe',
+      startOver: 'Tameka ishewe'
     },
     installTheme: {
       title: 'Tura omuhingo…',
@@ -1059,7 +1098,7 @@ export const hz = defineLocale({
       install: 'Tura',
       installing: 'Matjiturwa...',
       installed: 'Tjiturwa',
-      installs: count => `${count} omatungiro`,
+      installs: count => `${count} omatungiro`
     },
     settingsFields: 'Oviwanja vyomatungiro',
     mcpServers: 'Ovakarere va MCP',
@@ -1068,49 +1107,49 @@ export const hz = defineLocale({
       maintenance: 'Omatjezero',
       sessions: 'Ovihako',
       system: 'Ondungiro',
-      usage: 'Omaungurisiro',
+      usage: 'Omaungurisiro'
     },
     sectionDescriptions: {
       maintenance: 'Omakezerero, omakopi wokupopera, omurangere, nozombuze zomuhupuro',
       sessions: 'Paha nokuhongorera ovihako',
       system: 'Oukaro, omatarero, noviungura vyondungiro',
-      usage: 'Omaungurisiro wozotokeni, ondando, noviungura vyounongo motuveze',
+      usage: 'Omaungurisiro wozotokeni, ondando, noviungura vyounongo motuveze'
     },
     nav: {
       newChat: {
         title: 'Omutumba omupe',
-        detail: 'Tameka omutumba omupe',
+        detail: 'Tameka omutumba omupe'
       },
       settings: {
         title: 'Omatungiro',
-        detail: 'Tunga OpenAmer yokompiuta',
+        detail: 'Tunga OpenAmer yokompiuta'
       },
       skills: {
         title: 'Oviṋa mbi i yenena',
-        detail: 'Ondjiviro, oviungurisiwa nozoseva za MCP',
+        detail: 'Ondjiviro, oviungurisiwa nozoseva za MCP'
       },
       messaging: {
         title: 'Okutumanga ombuze',
-        detail: 'Tunga Telegram, Slack, Discord na vyarwe',
+        detail: 'Tunga Telegram, Slack, Discord na vyarwe'
       },
       artifacts: {
         title: 'Oviungurwa',
-        detail: 'Tara oviungurwa mbi ungurwa',
-      },
+        detail: 'Tara oviungurwa mbi ungurwa'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'Otupa twomitumba',
-        detail: 'Paha, kwatisa nu rera omitumba',
+        detail: 'Paha, kwatisa nu rera omitumba'
       },
       system: {
         title: 'Otjipaka tjongongorasaneno',
-        detail: 'Omuhunga womuvero, omatjangwa, okuhovarurura n\'okutwapo oupe',
+        detail: "Omuhunga womuvero, omatjangwa, okuhovarurura n'okutwapo oupe"
       },
       usage: {
         title: 'Otjipaka tjomahandisiro',
-        detail: 'Oviraisiro, ongushu, n\'omirimo vyounongo',
-      },
+        detail: "Oviraisiro, ongushu, n'omirimo vyounongo"
+      }
     },
     providerNavigate: 'Katuka',
     providerSessions: 'Ouveze womirimo',
@@ -1153,7 +1192,7 @@ export const hz = defineLocale({
     topSkills: 'Ounongo ounene',
     noSkillActivity: 'Kape na ounongo mbwa ungurisiwa tjinene.',
     actions: count => `Ovikungura ${count}`,
-    logFile: 'Efayile romatjangwa',
+    logFile: 'Efayile romatjangwa'
   },
   webhooks: {
     disableRow: 'Kutanga',
@@ -1182,7 +1221,7 @@ export const hz = defineLocale({
       log: 'Omukanda womahungi',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     search: 'Kondja ozohuka zourutuu...',
     loading: 'Ozohuka zourutuu maze pangwa...',
@@ -1191,7 +1230,8 @@ export const hz = defineLocale({
     hint: 'Oviṋenge mbi vya rundururwa momaiyandjerero vi twaikwa ngahongwe indu omuyakure pe ungura. Omaiyandjerero ngu ya pindikwa ye yanda oviṋenge mbi mavi vanga.',
     empty: 'Kape na omaiyandjerero womahakerero wozombuze nai.',
     disabledTitle: 'Omuyakure womahakerero wozombuze wa pindikwa',
-    disabledBody: 'Omahakerero wozombuze ye na onḓila yao yokuyandja omapu. Ye pitikiza mba okuyakura oviṋenge vya HTTP mbi mavi vanga; ozonḓila zomapopasaneno ze hepa uriri indu eiyandjerero ndi mari tumu ku Telegram, Discord, Slack, poo konḓila imwe.',
+    disabledBody:
+      'Omahakerero wozombuze ye na onḓila yao yokuyandja omapu. Ye pitikiza mba okuyakura oviṋenge vya HTTP mbi mavi vanga; ozonḓila zomapopasaneno ze hepa uriri indu eiyandjerero ndi mari tumu ku Telegram, Discord, Slack, poo konḓila imwe.',
     enable: 'Pitikiza omahakerero wozombuze',
     enabling: 'Mape pitikizwa...',
     enabled: (name: string) => `Ya pitikizwa: "${name}"`,
@@ -1217,11 +1257,11 @@ export const hz = defineLocale({
     creating: 'Mapatungwa...',
     created: 'Tjatungwa',
     createFailed: (detail: string) => `Ya pandjara okutunga: ${detail}`,
-    copy: 'Kopa',
+    copy: 'Kopa'
   },
   profiles: {
     close: 'Viga ziprofela',
-    nameHint: 'Munyoro omut wa madimba, tiaha, hyphens na underscores. Omut wa ku-heta n\'omunyoro kana tiaha.',
+    nameHint: "Munyoro omut wa madimba, tiaha, hyphens na underscores. Omut wa ku-heta n'omunyoro kana tiaha.",
     title: 'Ziprofela',
     search: 'Rara ziprofela...',
     loading: 'Tjivanda ziprofela...',
@@ -1295,7 +1335,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     newNameLabel: 'Ena riyapayapa',
     renaming: 'Kutura edina...',
     created: 'Profile oya tondwa',
-    renamed: 'Profile oya turwa edina',
+    renamed: 'Profile oya turwa edina'
   },
   cron: {
     states: {
@@ -1305,14 +1345,14 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       running: 'yakangura',
       paused: 'yakafudikwa',
       disabled: 'yakashona',
-      error: 'pungo',
+      error: 'pungo'
     },
     deliveryLabels: {
       local: 'Desktop obonene',
       email: 'Emaile',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'Manenhe',
@@ -1321,7 +1361,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       monthly: 'Omonth',
       hourly: 'Awure',
       'every-15-minutes': 'Umbwike 15 minutu',
-      custom: 'Eyendjike',
+      custom: 'Eyendjike'
     },
     scheduleHints: {
       daily: 'Manenhe, 9:00 ngae',
@@ -1330,7 +1370,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       monthly: 'Omuturiro wa posiku omonene, 9:00 ngae',
       hourly: 'Pa ngulu yure',
       'every-15-minutes': 'Umbwike 15 minutu',
-      custom: 'Ulimba lwa Cron kana ngoye ina',
+      custom: 'Ulimba lwa Cron kana ngoye ina'
     },
     close: 'Funga cron',
     title: 'Mimepa yakarumbuka',
@@ -1364,7 +1404,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       '4': 'Thursda',
       '5': 'Fraida',
       '6': 'Saturda',
-      '7': 'Sunda',
+      '7': 'Sunda'
     },
     dayFallback: value => `ozuva ${value}`,
     everyDayAt: time => `Ozuva auhe pou ${time}`,
@@ -1374,7 +1414,8 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     topOfHour: 'Pou tjinona tjinawa tjo ora auhe',
     everyHourAt: minute => `Ora auhe pou :${minute}`,
     newCron: 'Cron yape',
-    emptyDescNew: 'Scedule prompt kutja oya randa pou cron expression. OpenAmer oyo ya randa oyo ya pe omutitira pou ondjila ndje wa tondwa.',
+    emptyDescNew:
+      'Scedule prompt kutja oya randa pou cron expression. OpenAmer oyo ya randa oyo ya pe omutitira pou ondjila ndje wa tondwa.',
     emptyDescSearch: 'Tjinda omutitira gwa tondwa.',
     emptyTitleNew: 'Kape na job oya scedule-wa',
     emptyTitleSearch: 'Kape na match',
@@ -1414,7 +1455,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     createAction: 'Reka cron',
     tabs: {
       jobs: 'Omabasa',
-      blueprints: 'Omapeke',
+      blueprints: 'Omapeke'
     },
     blueprints: {
       tab: 'Omapeke',
@@ -1428,8 +1469,8 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       loading: 'Okuva Blueprint...',
       failedLoad: 'Ehohwe okuva Blueprint.',
       emptyTitle: 'Ehohwe Blueprint ehohwe.',
-      emptyDesc: 'Ehohwe Automation Blueprint ehohwe ehohwe ehohwe backend.',
-    },
+      emptyDesc: 'Ehohwe Automation Blueprint ehohwe ehohwe ehohwe backend.'
+    }
   },
   artifacts: {
     search: 'Tinda zokumbo...',
@@ -1463,14 +1504,14 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     copyUrl: 'Kopora URL',
     copyPath: 'Kopora okhambiso',
     rangeOf: (start, end, total) => `${start}-${end} wa ${total}`,
-    goToPage: (itemLabel, page) => `Ova ${itemLabel} ova ${page}`,
+    goToPage: (itemLabel, page) => `Ova ${itemLabel} ova ${page}`
   },
   sidebar: {
     nav: {
       'new-session': 'Ikoro likhya',
       skills: 'Mbundu',
       messaging: 'Umenyerezho',
-      artifacts: 'Mikwanto',
+      artifacts: 'Mikwanto'
     },
     searchAria: 'Tseka makoro',
     searchPlaceholder: 'Tseka makoro…',
@@ -1508,8 +1549,10 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       namePlaceholder: 'm.e. Skunkworks',
       removeFromSidebar: 'Finda mo sidebar',
       createFailed: 'Kape na okuumba purojeke',
-      staleBackend: 'Pangura OpenAmer backend okukwata omapurojeke — backend yoye ya kala ombura komesho yodesktop app (Omapanguro → Omapya → Backend).',
-      deleteConfirm: 'Oku ri kovisa oprojeke yopashikeko kutja OpenAmer. Omafaile, git repos, nomaworktree kara ova popi.',
+      staleBackend:
+        'Pangura OpenAmer backend okukwata omapurojeke — backend yoye ya kala ombura komesho yodesktop app (Omapanguro → Omapya → Backend).',
+      deleteConfirm:
+        'Oku ri kovisa oprojeke yopashikeko kutja OpenAmer. Omafaile, git repos, nomaworktree kara ova popi.',
       startWork: 'Omaworktree ompe',
       newWorktreeTitle: 'Omaworktree ompe',
       newWorktreeDesc: 'Mupa omukunda omukunda gwa omaworktree ino.',
@@ -1530,13 +1573,15 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       noBranches: 'Kauhika omikunda',
       removeWorktree: 'Kovisa omaworktree',
       removeWorktreeFailed: 'Kauhike ko kovisa omaworktree (ovahendero vye pevi komitwa?)',
-      removeWorktreeConfirm: 'Kovisa mo git (kuyirura omakete gwa worktree; omukunda kara), kana veke ovanane kutja sidebar nye uleke worktree mo disk.',
-      removeWorktreeDirty: 'Omaworktree ino na ovahendero vye pevi komitwa. Kovisa ngazuko (kuyirura ovo vahendero), kana veke ovanane nye uleke mo disk.',
+      removeWorktreeConfirm:
+        'Kovisa mo git (kuyirura omakete gwa worktree; omukunda kara), kana veke ovanane kutja sidebar nye uleke worktree mo disk.',
+      removeWorktreeDirty:
+        'Omaworktree ino na ovahendero vye pevi komitwa. Kovisa ngazuko (kuyirura ovo vahendero), kana veke ovanane nye uleke mo disk.',
       forceRemove: 'Kovisa ngazuko',
       enter: label => `Vula ${label}`,
       reorder: label => `Karapo ${label}`,
       toggle: label => `Guva ${label} sessions`,
-      back: 'Oprojeke otjihe',
+      back: 'Oprojeke otjihe'
     },
     noMatch: query => `Kape na omasesioni nga ma kara pamwe na “${query}”.`,
     cronJobs: 'Oviungura vya Cron',
@@ -1588,15 +1633,15 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       ageNow: 'ngunda',
       ageDay: 'e',
       ageHour: 'o',
-      ageMin: 'omunute',
+      ageMin: 'omunute'
     },
     dateDivider: {
       today: 'Hangana etanga',
       yesterday: 'Ondu tunda ondjila',
       thisWeek: 'Ondu tunda ovinyanda',
       lastWeek: 'Ovinyanda ondjila',
-      thisMonth: 'Ondu tunda omvanda',
-    },
+      thisMonth: 'Ondu tunda omvanda'
+    }
   },
   composer: {
     queueResume: 'Paragbe',
@@ -1626,20 +1671,20 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     newSessionPlaceholders: [
       'Tjike matu tunga?',
       'Pa OpenAmer otjiungura',
-      "U ripurira ko tjike?",
+      'U ripurira ko tjike?',
       'Hanganisa tji u hepa',
       'Tjike matu ungura?',
       'Pura atjihe',
-      'Tanga nomuhaka',
+      'Tanga nomuhaka'
     ],
     followUpPlaceholders: [
       'Tuma ombuze yarwe',
       'Tjivisa tjimwe',
       'Pendukisa ondjivisiro',
-      "Tjike tji za ko?",
+      'Tjike tji za ko?',
       'Enda ko',
       'Kandjisa ko',
-      'Tjindja ngwiira eyende',
+      'Tjindja ngwiira eyende'
     ],
     startVoice: 'Tjanga ombapira yovipopya',
     queueMessage: 'Tjita ombapira mombimburiro',
@@ -1675,7 +1720,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       '/resume': 'kupanduka osession ondjenge',
       '/details': 'okutjora ondjamba yomutjora',
       '/copy': 'okukopa okutjora tau omambo omuandjo',
-      '/quit': 'kuhura OpenAmer',
+      '/quit': 'kuhura OpenAmer'
     },
     hotkeyDescs: {
       'composer.mention': 'okutjora omifailu, omifoloda, url, git',
@@ -1685,7 +1730,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       'composer.sendQueued': 'randa okutjora okutjora',
       'keybinds.openPanel': 'omakutjora ohemu',
       'composer.cancel': 'okupanduka popover · okutututa',
-      'composer.history': 'okutjora popover / history',
+      'composer.history': 'okutjora popover / history'
     },
     attachUrlTitle: 'Kutjora URL',
     attachUrlDesc: 'OpenAmer na kuta opage na kutjora ondjamba',
@@ -1717,19 +1762,19 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       codeReview: {
         label: 'Okutjora okode',
         description: 'Okutjora okode okutjora, omambo omutjora, na omutjora okutututa.',
-        text: 'Kutjora okode okutjora, omambo omutjora, na omutjora okutututa.',
+        text: 'Kutjora okode okutjora, omambo omutjora, na omutjora okutututa.'
       },
       implementationPlan: {
         label: 'Ondjamba yokutjora',
         description: 'Okutjora ondjamba okode okutjora ondjamba.',
-        text: 'Kutja ondjamba yokutjora okode okutjora.',
+        text: 'Kutja ondjamba yokutjora okode okutjora.'
       },
       explainThis: {
         label: 'Kutjora ondjamba',
         description: 'Tja oku okode nda soro okutjita na tja koma faila omanene.',
-        text: 'Arikana honga oku ku tjita na tja koma faila omanene.',
-      },
-    },
+        text: 'Arikana honga oku ku tjita na tja koma faila omanene.'
+      }
+    }
   },
   statusStack: {
     coding: {
@@ -1765,7 +1810,8 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       openPr: 'Fungula PR',
       ghMissing: 'Installa GitHub CLI (gh) utumbele uku fungula PR',
       agentShip: 'Requesta OpenAmer afungule PR',
-      agentShipPrompt: 'Talusa otjhise ngonye, uzitume nomunyeto wokurongo uhumbo wokutuma ngokwa conventional, uupushe mokukwa, ufungule PR.',
+      agentShipPrompt:
+        'Talusa otjhise ngonye, uzitume nomunyeto wokurongo uhumbo wokutuma ngokwa conventional, uupushe mokukwa, ufungule PR.',
       newBranch: 'Mokukwa omunthana',
       worktrees: 'Mokukwa doro',
       title: 'Omuti womurimo',
@@ -1774,7 +1820,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       behind: count => `${count} konima`,
       branchOffFrom: base => `Orutavi orupe okuza ku ${base}`,
       switchTo: branch => `Hindurira ku ${branch}`,
-      switchFailed: branch => `Kwa hiya vanga oku hindurira ku ${branch}`,
+      switchFailed: branch => `Kwa hiya vanga oku hindurira ku ${branch}`
     },
     agents: 'Ovaungure',
     background: count => `${count} Kombunda`,
@@ -1783,7 +1829,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     running: 'Mai randa',
     stop: 'Hita',
     dismiss: 'Isapo',
-    exit: code => `pita ${code}`,
+    exit: code => `pita ${code}`
   },
   updates: {
     stages: {
@@ -1798,7 +1844,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       done: 'Omuyekulo uhopa',
       manual: 'Eyekula ngokuti erim-Terminal',
       guiSkew: 'Eyekula omungoro wa desktop',
-      error: 'Omuyekulo wemisheka',
+      error: 'Omuyekulo wemisheka'
     },
     checking: 'Tindi omuyekulo…',
     checkFailedTitle: 'Haina nonkumeho omuyekulo',
@@ -1821,11 +1867,13 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     manualBody: 'Wakutja OpenAmer kutja omuriro, ndjina yandiso zi za kara po. Tjita mo omukanda yoye:',
     manualPickedUp: 'OpenAmer yi za kura orupitiro rweya rikwa u tji na kuyandisa.',
     guiSkewTitle: 'Yandisa app yepambiro',
-    guiSkewBody: 'Omuriro yi yandisiwa, konima app yepambiro yoyi kauhina yandisiwa. Yandisa kana u tji na kutja OpenAmer app yepambiro (AppImage / .deb / .rpm) okuza ko.',
+    guiSkewBody:
+      'Omuriro yi yandisiwa, konima app yepambiro yoyi kauhina yandisiwa. Yandisa kana u tji na kutja OpenAmer app yepambiro (AppImage / .deb / .rpm) okuza ko.',
     copy: 'Kopira',
     copied: 'Kopiriwa',
     done: 'Okuhepa',
-    applyingBody: 'Omupanduriro wOpenAmer ouna owindo wouyeu ndu ukaokopa OpenAmer uuze nawa. Ovanda tje OpenAmer mokuupandurira.',
+    applyingBody:
+      'Omupanduriro wOpenAmer ouna owindo wouyeu ndu ukaokopa OpenAmer uuze nawa. Ovanda tje OpenAmer mokuupandurira.',
     applyingBodyBackend: 'Onduundu yokuatira oupandura ondjila ndu ukaokopa. OpenAmer ukaokopa uuze nawa.',
     applyingClose: 'Owindo ndu ukaatira mokuupandurira, opo OpenAmer ukaokopa uuze nawa.',
     errorTitle: 'Oupanduriro uatira kure',
@@ -1837,12 +1885,13 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       restarting: 'Okuatira oupandura opo ukaokopa...',
       notAvailable: 'Oupanduriro kapeu mokuatira ndu.',
       failed: 'Oupanduriro wokuatira uatira kure.',
-      noReturn: 'Okuatira kapeu ukaokopa. Oupanduriro uatira kure — tje onduundu yokuatira.',
+      noReturn: 'Okuatira kapeu ukaokopa. Oupanduriro uatira kure — tje onduundu yokuatira.'
     },
     appErrors: {
-      updateLocked: 'Onduanduko oya tsimikwa: omutundu ongo OpenAmer ouu tjele nenge otuanduko twa openamer otwa tja tjele. Tura tjele ndjo u tye u rye.',
-      updateFailed: 'Onduanduko kaye ya tsimikwa. Kure tjele — kape na tjele tja tsimikwa. Oungwa u rye u tye u rye.',
-    },
+      updateLocked:
+        'Onduanduko oya tsimikwa: omutundu ongo OpenAmer ouu tjele nenge otuanduko twa openamer otwa tja tjele. Tura tjele ndjo u tye u rye.',
+      updateFailed: 'Onduanduko kaye ya tsimikwa. Kure tjele — kape na tjele tja tsimikwa. Oungwa u rye u tye u rye.'
+    }
   },
   install: {
     copyOutput: 'Kopya okuput',
@@ -1852,25 +1901,30 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       running: 'Onduanduko',
       succeeded: 'Ova tsimikwa',
       skipped: 'Ova tsimikwa',
-      failed: 'Ova tsimikwa',
+      failed: 'Ova tsimikwa'
     },
     oneTimeTitle: 'OpenAmer oya punda onduanduko omutundu omutundu',
-    unsupportedDesc: platform => `Onduanduko yombu tjele kaye ya tsimikwa mo ${platform}. Tura Terminal u tye u rye onduanduko ndjo, u tye u rye app ndjo. Omutundu omutundu u tye u rye u tsimikwa onduanduko ndjo.`,
+    unsupportedDesc: platform =>
+      `Onduanduko yombu tjele kaye ya tsimikwa mo ${platform}. Tura Terminal u tye u rye onduanduko ndjo, u tye u rye app ndjo. Omutundu omutundu u tye u rye u tsimikwa onduanduko ndjo.`,
     installCommand: 'Onduanduko',
     copyCommand: 'Kopi onduanduko',
     viewDocs: 'Tura onduanduko',
     installTo: 'Ma yenwa ku',
     retryAfterRun: 'Mbi za okuungura -- tjipura rukwao',
     setupChoiceTitle: 'Panga OpenAmer Desktop',
-    setupChoiceDesc: 'Hanganisa app ei ku gateway ya OpenAmer ndji wa za okuungura, poo yenwa OpenAmer mouzero wokompyuta ei.',
+    setupChoiceDesc:
+      'Hanganisa app ei ku gateway ya OpenAmer ndji wa za okuungura, poo yenwa OpenAmer mouzero wokompyuta ei.',
     connectExistingTitle: 'Hanganisa ku OpenAmer ndja ri po',
     connectExistingShort: 'Hanganisa ndja ri po',
-    connectExistingDesc: 'Varura backend okure na token yotjikando poo okusaina mubrowser. Kapa na omayeneno womouzero nguma maa tameke.',
+    connectExistingDesc:
+      'Varura backend okure na token yotjikando poo okusaina mubrowser. Kapa na omayeneno womouzero nguma maa tameke.',
     installLocalTitle: 'Yenwa OpenAmer mouzero',
     installLocalDesc: 'Kokota OpenAmer, panga omukuma wayo wa Python, nu ungura backend kokompyuta ei.',
-    localStartUnavailable: 'Omayeneno womouzero kaa ya sora okutameka. Tameka rukwao OpenAmer Desktop nu tjipura rukwao.',
+    localStartUnavailable:
+      'Omayeneno womouzero kaa ya sora okutameka. Tameka rukwao OpenAmer Desktop nu tjipura rukwao.',
     remoteSetupTitle: 'Hanganisa ku OpenAmer ndja ri po',
-    remoteSetupDesc: 'Nyora URL yogateway yoye. OpenAmer Desktop ma tara nangarire kutja ma hepa token poo okusaina mubrowser.',
+    remoteSetupDesc:
+      'Nyora URL yogateway yoye. OpenAmer Desktop ma tara nangarire kutja ma hepa token poo okusaina mubrowser.',
     remoteUrlTitle: 'URL ya Gateway',
     remoteUrlDesc: 'Longisa URL ya OpenAmer gateway, okuru yoye https:// ngele oye u li kure.',
     remoteUrlPlaceholder: 'https://gateway.example.com/openamer',
@@ -1897,7 +1951,8 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     failedTitle: 'Okutura okwa punda',
     settingUpTitle: 'Okutura OpenAmer Agent',
     finishingTitle: 'Okupurira',
-    failedDesc: 'Omambo okutura omue okwa punda. Mo Windows, otu pu ndu ngele OpenAmer CLI ya punda tjinene tjo desktop otu li okulongisa. Tura OpenAmer tjinene, utari u tura utari. Tuna omambo ondjenda ongauri log ya desktop.',
+    failedDesc:
+      'Omambo okutura omue okwa punda. Mo Windows, otu pu ndu ngele OpenAmer CLI ya punda tjinene tjo desktop otu li okulongisa. Tura OpenAmer tjinene, utari u tura utari. Tuna omambo ondjenda ongauri log ya desktop.',
     activeDesc: 'Ondu okutura tjinene. OpenAmer installer otu downloada omambo nokulongisa omashini owe.',
     progress: (completed, total) => `${completed} mo ${total} omikambo vya kona`,
     currentStage: stage => ` -- ngunda: ${stage}`,
@@ -1910,7 +1965,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     cancelling: 'Okutura...',
     cancelInstall: 'Kanza okutura',
     transcriptSaved: 'Omambo otu tura mo',
-    copiedOutput: 'Okwa kopierirwa!',
+    copiedOutput: 'Okwa kopierirwa!'
   },
   onboarding: {
     headerTitle: 'Hatimize OpenAmer Agent',
@@ -1930,28 +1985,29 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     apiKeyOptions: {
       fireworks: {
         short: 'API yemodolo ependulela',
-        description: 'Kufikilwa ngatutu kuumodolo ohostiwe na Fireworks AI.',
+        description: 'Kufikilwa ngatutu kuumodolo ohostiwe na Fireworks AI.'
       },
       openrouter: {
         short: 'Key imwe, mamodel omanii',
-        description: 'Wohosti mamodel mazana no key imwe. Nkwayo evuyi ku installs.',
+        description: 'Wohosti mamodel mazana no key imwe. Nkwayo evuyi ku installs.'
       },
       openai: {
         short: 'Omamodelo oGPT',
-        description: 'Okutondoka tjinene ku omamodelo oOpenAI.',
+        description: 'Okutondoka tjinene ku omamodelo oOpenAI.'
       },
       gemini: {
         short: 'Omamodelo oGemini',
-        description: 'Okutondoka tjinene ku omamodelo oGoogle Gemini.',
+        description: 'Okutondoka tjinene ku omamodelo oGoogle Gemini.'
       },
       xai: {
         short: 'Omamodelo oGrok',
-        description: 'Okutondoka tjinene ku omamodelo o xAI Grok.',
+        description: 'Okutondoka tjinene ku omamodelo o xAI Grok.'
       },
       local: {
         short: 'okuzikwa',
-        description: 'Longisa OpenAmer ku endpoint ya local ongauri self-hosted OpenAI-compatible (vLLM, llama.cpp, Ollama, etc).',
-      },
+        description:
+          'Longisa OpenAmer ku endpoint ya local ongauri self-hosted OpenAI-compatible (vLLM, llama.cpp, Ollama, etc).'
+      }
     },
     backToSignIn: 'Zoka okutamba',
     getKey: 'Kuna key',
@@ -1964,7 +2020,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     flowSubtitles: {
       pkce: 'Okupura browser okutamba, utari u zoka muno',
       device_code: 'Okupura omambo okutuna mumbrowser — OpenAmer otu tondoka yozina',
-      external: 'Tamba tjinene mterminal owe, utari u zoka okutambura',
+      external: 'Tamba tjinene mterminal owe, utari u zoka okutambura'
     },
     startingSignIn: provider => `Okutamba okutura ${provider}...`,
     verifyingCode: provider => `Okutuna code owe ku ${provider}...`,
@@ -1978,11 +2034,13 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     copyAuthCode: 'Kopa code yomburo nu u i nameke pehi.',
     pasteAuthCode: 'Nameka code yomburo',
     reopenAuthPage: 'Töa ombwa authorization page',
-    autoBrowser: provider => `Twa puka ${provider} moku-browser moye. Pa OpenAmer okuva moku-browser oyo, na u ka konektiva ozize — ka na utji u kopa tje u paste.`,
+    autoBrowser: provider =>
+      `Twa puka ${provider} moku-browser moye. Pa OpenAmer okuva moku-browser oyo, na u ka konektiva ozize — ka na utji u kopa tje u paste.`,
     reopenSignInPage: 'Töa ombwa sign-in page',
     waitingAuthorize: 'Tua riri tu lere okuva koye...',
-    externalPending: provider => `${provider} saina mo pu CLI yayo. Ryaisa otjirayiro tji moterminal, tji wa za ko rukwao nu u kope "Mba saina mo":`,
-    signedIn: "Nda puka",
+    externalPending: provider =>
+      `${provider} saina mo pu CLI yayo. Ryaisa otjirayiro tji moterminal, tji wa za ko rukwao nu u kope "Mba saina mo":`,
+    signedIn: 'Nda puka',
     deviceCodeOpened: provider => `Twa puka ${provider} moku-browser moye. Nyonga kodu oyo okuva:`,
     reopenVerification: 'Töa ombwa verification page',
     copy: 'Kopa',
@@ -1993,7 +2051,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     price: (input, output) => `${input} mu / ${output} kati pa Mtok`,
     change: 'Hindura',
     startChatting: 'Tanga',
-    docs: provider => `${provider} Omatjangwa`,
+    docs: provider => `${provider} Omatjangwa`
   },
   shell: {
     modelMenu: {
@@ -2001,7 +2059,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       fast: 'Nepo',
       search: 'Paha ozomodeli',
       noModels: 'Kape na ozomodeli ze kutiwa',
-      editModels: 'Hindura ozomodeli…',
+      editModels: 'Hindura ozomodeli…'
     },
     modelOptions: {
       noOptions: 'Hamwe enangolo yemodel',
@@ -2017,7 +2075,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       max: 'Tobona',
       ultra: 'Kambuna hei',
       updateFailed: 'Gengisa enangolo yemodel koikupa',
-      fastFailed: 'Gengisa nemba nepoko koikupa',
+      fastFailed: 'Gengisa nemba nepoko koikupa'
     },
     gatewayMenu: {
       gateway: 'Ekandero',
@@ -2032,7 +2090,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       connection: label => `Okuungana: ${label}`,
       recentActivity: 'Omazenguruko ya nambano',
       viewAllLogs: 'Tara omahata ohe dhimbuluke →',
-      messagingPlatforms: 'Ovimbo vyokutuma omaundjina',
+      messagingPlatforms: 'Ovimbo vyokutuma omaundjina'
     },
     windowControls: 'Ondjandja yovindira',
     paneControls: 'Ondjeverero yomapane',
@@ -2045,7 +2103,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       smart: 'Omuve',
       smartDescription: 'Yandja omahepero momahakero, u pule pevi',
       off: 'Tjita',
-      offDescription: 'Panda pevi omapulo wokupitisa',
+      offDescription: 'Panda pevi omapulo wokupitisa'
     },
     statusbar: {
       unknown: 'otjina muatji',
@@ -2101,13 +2159,13 @@ Sala ovahe ku landa ${mode} yomurongo.`,
           skills: 'Ounonono',
           subagent_definitions: 'Omavandeka omutura',
           system_prompt: 'Prompt yosisteme',
-          tool_definitions: 'Omayele omatool',
+          tool_definitions: 'Omayele omatool'
         },
         empty: 'Ka na data yokontekste',
         loading: 'Tua riri tu load breakdown…',
         percentFull: percent => `${percent}% ombura`,
         title: 'Okukalizira Kontekste',
-        tokenSummary: (used, max) => `${used} / ${max} oma token`,
+        tokenSummary: (used, max) => `${used} / ${max} oma token`
       },
       openContextUsage: 'Puka okukalizira kontekste breakdown',
       session: 'Omutumba',
@@ -2120,8 +2178,8 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       openModelPicker: 'Puka okuveta modelu',
       modelPinned: 'u va puka; omatsatua omaupe u ka longira oyo, si default yoku-Settings',
       modelTitle: (provider, model) => `Omuhingo · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
-    },
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
+    }
   },
   common: {
     apply: 'Kupata',
@@ -2162,7 +2220,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     update: 'Kukwata ulendo',
     tryHint: term => `“${term}”尝试`,
     on: 'Ye',
-    off: 'Hau',
+    off: 'Hau'
   },
   fileMenu: {
     revealFinder: 'Kukupa mu Finder',
@@ -2177,7 +2235,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     renameLabel: 'Ombango Tose',
     deleteTitle: name => `${name}删除？`,
     deleteBody: 'Ona O Kuta Trash — Oputa Okuhuta',
-    pathCopied: 'Ombanga Ona Kwata',
+    pathCopied: 'Ombanga Ona Kwata'
   },
   boot: {
     ready: 'OpenAmer Desktop Iwe Riri',
@@ -2187,7 +2245,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       loadingSettings: 'Kwata Seteni ya OpenAmer',
       loadingSessions: 'Kwata Sessiyen Tose',
       startingDesktopConnection: 'Kwata Konektimu ya Desktop',
-      startingOpenAmerDesktop: 'Kwata OpenAmer Desktop…',
+      startingOpenAmerDesktop: 'Kwata OpenAmer Desktop…'
     },
     errors: {
       backgroundExited: 'OpenAmer Processi ya Background Iwe Iende',
@@ -2196,13 +2254,15 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       desktopBootFailed: 'Desktop Boot Iwe Tona',
       gatewayConnectionLost: 'Kwata kweb gateway',
       gatewaySignInRequired: 'Kuganisa yek gateway',
-      ipcBridgeUnavailable: 'Bridge IPC ye desktop iwe unakuwe',
+      ipcBridgeUnavailable: 'Bridge IPC ye desktop iwe unakuwe'
     },
     failure: {
-      title: "OpenAmer ti kuganisa",
-      description: "Gateway ye omuhona wee ti ku kupa. Ganisa omulondo we okukundwa below. Sivula here iwe ti ku dhinga chats ye settings.",
+      title: 'OpenAmer ti kuganisa',
+      description:
+        'Gateway ye omuhona wee ti ku kupa. Ganisa omulondo we okukundwa below. Sivula here iwe ti ku dhinga chats ye settings.',
       remoteTitle: 'Sign-in yek remote gateway iwe kuganisa',
-      remoteDescription: 'Session ye remote gateway iwe kuganisa. Sign in again ku reconnect. Sivula here iwe ti ku dhinga chats ye settings.',
+      remoteDescription:
+        'Session ye remote gateway iwe kuganisa. Sign in again ku reconnect. Sivula here iwe ti ku dhinga chats ye settings.',
       retry: 'Kuganisa',
       repairInstall: 'Ye repair ye installer',
       useLocalGateway: 'Ku use gateway ye local',
@@ -2210,7 +2270,8 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       back: 'Ombili',
       openLogs: 'Ku open logs',
       repairHint: 'Ye repair re-runs installer, takes few minutes fresh machine.',
-      remoteSignInHint: signInLabel => `Mapita moruveze rwokurihonga rweṋa oruyendise rwokokure ndwa pungurwa, nu maruhura ${signInLabel}. Ungurisa omuvero gwopena okuhingurira komutjina womehi ngwa kongorerwa.`,
+      remoteSignInHint: signInLabel =>
+        `Mapita moruveze rwokurihonga rweṋa oruyendise rwokokure ndwa pungurwa, nu maruhura ${signInLabel}. Ungurisa omuvero gwopena okuhingurira komutjina womehi ngwa kongorerwa.`,
       signOutAndSignIn: 'Ku sign out & ku sign in',
       remoteFailureHint: 'Ku check gateway URL and sign-in under Gateway settings, or switch to local gateway.',
       hideRecentLogs: 'Ku hide recent logs',
@@ -2218,12 +2279,12 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       signedInTitle: 'Ku sign in iwe',
       signedInMessage: 'Ku reconnecting to the remote gateway…',
       signInIncompleteTitle: 'Ku hura kandi',
-      signInIncompleteMessage: 'Ombanda lw\'okuhura ovakulwa kumatendo.',
+      signInIncompleteMessage: "Ombanda lw'okuhura ovakulwa kumatendo.",
       signInFailed: 'Ku hura kome',
-      signInToRemoteGateway: 'Ku hura kumatengo rw\'omuhoro.',
+      signInToRemoteGateway: "Ku hura kumatengo rw'omuhoro.",
       signInWithProvider: provider => `Ryanga na ${provider}`,
-      identityProvider: 'Omuhanda w\'oye okuhura.',
-    },
+      identityProvider: "Omuhanda w'oye okuhura."
+    }
   },
   notifications: {
     region: 'Okuvumbura.',
@@ -2236,21 +2297,23 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     copyDetail: 'Kupanga kuvanda.',
     copyDetailFailed: 'Ona kuvanga kuvanda kuvumbura.',
     backendOutOfDateTitle: 'Okubakura kandi.',
-    backendOutOfDateMessage: 'Omuhaka w\'OpenAmer ovakulwa kumatendo rw\'omu desktop rw\'ini na ovakulwa kumatendo kome. Kukupa kumatendo kome.',
+    backendOutOfDateMessage:
+      "Omuhaka w'OpenAmer ovakulwa kumatendo rw'omu desktop rw'ini na ovakulwa kumatendo kome. Kukupa kumatendo kome.",
     installMethodUnsupportedTitle: 'Okutengesa kome kandi.',
     updateOpenAmer: 'Kukupa OpenAmer.',
     updateReadyTitle: 'Kukupa kome.',
     updateReadyMessage: count => `${count} omatjinduriro omape ${count === 1 ? '' : 's'} ye ri po.`,
-    seeWhatsNew: "Kona kome kandi.",
+    seeWhatsNew: 'Kona kome kandi.',
     errors: {
       elevenLabsNeedsKey: 'ElevenLabs STT tendeka ELEVENLABS_API_KEY.',
       elevenLabsRejectedKey: 'ElevenLabs iye kuli key API (401).',
       gatewayAuthFailed: 'Authentication ya Gateway iye kuli — check your API_SERVER_KEY.',
-      methodNotAllowed: 'Desktop backend iye kuli that request (405 Method Not Allowed). Try restarting OpenAmer Desktop.',
+      methodNotAllowed:
+        'Desktop backend iye kuli that request (405 Method Not Allowed). Try restarting OpenAmer Desktop.',
       microphonePermission: 'Microphone permission iye kala.',
       openaiRejectedApiKey: 'OpenAI iye kuli key API.',
       openaiRejectedApiKeyWithStatus: status => `OpenAI ya patere otjivirikiro tja API (${status} invalid_api_key).`,
-      openaiTtsNeedsKey: 'OpenAI TTS needs key VOICE_TOOLS_OPENAI_KEY or OPENAI_API_KEY.',
+      openaiTtsNeedsKey: 'OpenAI TTS needs key VOICE_TOOLS_OPENAI_KEY or OPENAI_API_KEY.'
     },
     voice: {
       configureSpeechToText: 'Configure speech-to-text ku use voice mode.',
@@ -2267,9 +2330,9 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       playbackFailed: 'Voice playback iye kala.',
       recordingFailed: 'Voice recording iye kala.',
       transcriptionFailed: 'Voice transcription iye kala.',
-      transcriptionUnavailable: 'Voikala lw\'ombili lwa kandi ipe nawa.',
+      transcriptionUnavailable: "Voikala lw'ombili lwa kandi ipe nawa.",
       tryRecordingAgain: 'Tose okovoikala kuli.',
-      unavailable: 'Voikala lwa kandi.',
+      unavailable: 'Voikala lwa kandi.'
     },
     native: {
       approvalTitle: 'Kupendula ipe nawa.',
@@ -2282,11 +2345,12 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       turnErrorTitle: 'Kupanda ipe nawa.',
       backgroundDoneTitle: 'Okashike lwa mbambi ile.',
       backgroundFailedTitle: 'Okashike lwa mbambi lwa kandi.',
-      creditsTitle: 'Ovikwata.',
-    },
+      creditsTitle: 'Ovikwata.'
+    }
   },
   remoteDisplayBanner: {
-    message: reason => `Okuraisa nosoftware makuungura — otjiraisiro tjokokure tja munikwa (${reason}). Okuharakisa na GPU kwa pandekwa okuvanga okukandeka okuraira-rarira.`,
+    message: reason =>
+      `Okuraisa nosoftware makuungura — otjiraisiro tjokokure tja munikwa (${reason}). Okuharakisa na GPU kwa pandekwa okuvanga okukandeka okuraira-rarira.`
   },
   billingBlock: {
     titleOpenamer: 'OpenAmer la kandi ovikwata.',
@@ -2294,7 +2358,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     fallbackMessage: 'Ovikelasi yako la kandi ovikwata. Tose okutenga ovikwata kuli tose.',
     openBilling: 'Kupenga okutenga ovikwata.',
     addCredits: 'Okutenga ovikwata.',
-    dismiss: 'Kukosa.',
+    dismiss: 'Kukosa.'
   },
   titlebar: {
     hideSidebar: 'Okupa sidebare.',
@@ -2314,7 +2378,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     layoutEditorTitle: 'Omuhonge wa layout — ⌘-click kupata okutshilongo',
     minimize: 'Kutjinisa',
     maximize: 'Kwandisa',
-    closeWindow: 'Vala',
+    closeWindow: 'Vala'
   },
   keybinds: {
     title: 'Kushorotshikwa kweboketi',
@@ -2331,7 +2395,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       profiles: 'Okuhona',
       session: 'Sesheni',
       navigation: 'Okutya',
-      view: 'Ongapo',
+      view: 'Ongapo'
     },
     actions: {
       'keybinds.openPanel': 'Kwata shortcuts yekitabo',
@@ -2401,17 +2465,17 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       'profile.prev': 'Profile opo',
       'profile.toggleAll': 'Togelela profile',
       'profile.create': 'Kona profile',
-      'composer.send': 'Tuna m\'kwaya',
+      'composer.send': "Tuna m'kwaya",
       'composer.newline': 'Kweta line ya tji',
       'composer.steer': 'Tuna omutima',
-      'composer.queue': 'Tjala m\'kwaya',
+      'composer.queue': "Tjala m'kwaya",
       'composer.sendQueued': 'Tuna osoma tjala',
-      'composer.mention': 'Kweta file, m\'banda, URLs',
+      'composer.mention': "Kweta file, m'banda, URLs",
       'composer.slash': 'Palette ya command /',
       'composer.help': 'Ombanda lwamakuru',
       'composer.history': 'Kukupa popover / omuhisa',
-      'composer.cancel': 'Kupa popover · kukupa run',
-    },
+      'composer.cancel': 'Kupa popover · kukupa run'
+    }
   },
   language: {
     label: 'Okuvanda',
@@ -2420,7 +2484,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     saveError: 'Kukupa ovanda lwamakuru kuhambelela',
     switchTo: 'Kukupa ovanda',
     searchPlaceholder: 'Kusonga ovanda…',
-    noResults: 'Ovanda ovakwamakuru hakusheka',
+    noResults: 'Ovanda ovakwamakuru hakusheka'
   },
   starmap: {
     title: 'Graphi ya memori',
@@ -2437,7 +2501,8 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     emptyTitle: 'Katji na tji tja rihongwa',
     emptyDesc: 'OpenAmer tji mai rihongo ovihako nokuzemburuka oviṋa vyoviungura vyoye, mavi munika mba.',
     share: 'Yandja otjikarata',
-    shareHint: 'Kopa okode okuyandja otjikarata hi, poo namatitha imwe okutji ungura. I na omutaro uriri, kai na omatjangwa womazemburukiro poo ovihako vyoye.',
+    shareHint:
+      'Kopa okode okuyandja otjikarata hi, poo namatitha imwe okutji ungura. I na omutaro uriri, kai na omatjangwa womazemburukiro poo ovihako vyoye.',
     shareTitle: 'Eta / pititha otjikarata',
     sharePlaceholder: 'Namatitha okode yokarata…',
     copy: 'Kopa okode yokarata',
@@ -2447,12 +2512,12 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     importEmpty: 'Namatitha okode yokarata okuketa mo.',
     importSuccess: nodes => `Paetwa mo okarata tjiri na ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`,
     importedBadge: 'okarata tjakaetwa mo',
-    resetToMine: 'Kotoka kokarata kandje',
+    resetToMine: 'Kotoka kokarata kandje'
   },
   agents: {
     close: 'Kupa omutima',
     title: 'Okupanga omutima',
-    subtitle: 'Tongo y\'omutima',
+    subtitle: "Tongo y'omutima",
     emptyTitle: 'Hakuna omutima',
     emptyDesc: 'Turn ku panga, omutima here',
     running: 'Kupanga',
@@ -2477,7 +2542,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     ageDays: days => `omayuva ${days} kombunda`,
     durationSeconds: seconds => `ozosekonde ${seconds}`,
     durationMinutes: (minutes, seconds) => `${minutes} ozominute ${seconds} ozosekonde`,
-    tokens: value => `${value} ozotokeni`,
+    tokens: value => `${value} ozotokeni`
   },
   modelPicker: {
     title: 'Hindura omuhindurwa',
@@ -2493,13 +2558,13 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     free: 'Ounona',
     freeTier: 'Ounona ounona',
     priceTitle: 'Ondjandja yokuingira / okutjura perimilyoni yotoken',
-    wasPrice: 'okari',
+    wasPrice: 'okari'
   },
   modelVisibility: {
     title: 'Omamodero',
     search: 'Zuva omamodero',
     noAuthenticatedProviders: 'Kaari ovatjireke ve na omutjireko.',
-    addProvider: 'Hanga omutjireko…',
+    addProvider: 'Hanga omutjireko…'
   },
   rightSidebar: {
     aria: 'Sidebar yoku-right',
@@ -2535,7 +2600,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     terminalNew: 'Terminal yopeke',
     terminalCloseOthers: 'Puka omaupe',
     terminalCloseAll: 'Puka ovehe',
-    addToChat: 'Yandeka moku-chat',
+    addToChat: 'Yandeka moku-chat'
   },
   preview: {
     tab: 'Okutara',
@@ -2590,7 +2655,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       empty: 'Kape na ombuze yokonsolo natjo.',
       promptHeader: 'Okutara konsolo:',
       sentTitle: 'Wa tumwa kochat',
-      sentMessage: count => `${count} ozongandjero zelog ${count === 1 ? 'y' : 'ies'} za wedjwa ku komposer`,
+      sentMessage: count => `${count} ozongandjero zelog ${count === 1 ? 'y' : 'ies'} za wedjwa ku komposer`
     },
     web: {
       appFailedToBoot: 'Okutara koapp kwa handja okuvaza',
@@ -2608,24 +2673,27 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       showConsole: 'Raisa okonsola yomatarisiro',
       hideDevTools: 'Horeka Ovivatero vyOkuhanga vyOmatarisiro',
       openDevTools: 'Patura Ovivatero vyOkuhanga vyOmatarisiro',
-      finishedRestarting: message => `OpenAmer wa mana okutangisa rukwao omuservera womatarisiro${message ? `: ${message}` : ''}`,
+      finishedRestarting: message =>
+        `OpenAmer wa mana okutangisa rukwao omuservera womatarisiro${message ? `: ${message}` : ''}`,
       failedRestarting: message => `Ongwaye okuhita ombango yokuhita: ${message}`,
       unknownError: 'omayereko ongahe',
       restartedTitle: 'Ombango yokuhinga yaahita ombango',
       reloadingNow: 'Ombango yokuhinga otjiṋe otjaṋa.',
       restartFailedTitle: 'Ongwaye okuhita ombango yokuhinga',
       restartFailedMessage: 'OpenAmer kaiṋa okuhita ombango.',
-      stillWorking: 'OpenAmer otjiṋa otjiṋa, mo ombango yokuhita otjiṋa kaiṋa. Otjiṋa otjiṋa otjiṋa okuhita ombango momuṱe.',
+      stillWorking:
+        'OpenAmer otjiṋa otjiṋa, mo ombango yokuhita otjiṋa kaiṋa. Otjiṋa otjiṋa otjiṋa okuhita ombango momuṱe.',
       workspaceReloading: 'Omutjitiro wotjipaturure wa tjindukire, okuhita ombango yokuhinga',
       fileChanged: url => `Otjipaturure otjiṋa otjiṋa, okuhita ombango yokuhinga: ${url}`,
       filesChanged: (count, url) => `Otjipaturure ${count} otjiṋa otjiṋa, okuhita ombango yokuhinga: ${url}`,
       watchFailed: message => `Kapu toora okuhonga otjipaturure otjiṋa: ${message}`,
-      moduleMimeDescription: 'Omayereko oma-module otjiṋa okutjirwa nomutjindo wa MIME otjiṋa. Omuṋeṋe otjiṋa otjiṋa kutja omuhonga wotjipaturure otjiṋa okuhonga Vite/React, mo omuhonga wotjiporo otjiṋa.',
+      moduleMimeDescription:
+        'Omayereko oma-module otjiṋa okutjirwa nomutjindo wa MIME otjiṋa. Omuṋeṋe otjiṋa otjiṋa kutja omuhonga wotjipaturure otjiṋa okuhonga Vite/React, mo omuhonga wotjiporo otjiṋa.',
       loadFailedConsole: (code, message) => `Okuloada kwa kapwa${code ? ` (${code})` : ''}: ${message}`,
       unreachableDescription: 'Orupa rwokutara pu mberi karu na okuhikwa.',
       openTarget: url => `Patura ${url}`,
-      fallbackTitle: 'Tara pu mberi',
-    },
+      fallbackTitle: 'Tara pu mberi'
+    }
   },
   zones: {
     showHeader: 'Raisa omutwe',
@@ -2633,7 +2701,8 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     minimize: 'Nyanyisa',
     restore: 'Yarura',
     closeRunningTitle: 'Tjipa otabu kwa ungura?',
-    closeRunningBody: 'Ombuzo ndji aje ungura (poo kwa tara ko omazunukisiro woye). Okutjipa otabu kwe i horeka — osesheni ndji ya kara nomurandu wayo nu i na okupaturwa rukwao ku ze orutavi rwomukuma.',
+    closeRunningBody:
+      'Ombuzo ndji aje ungura (poo kwa tara ko omazunukisiro woye). Okutjipa otabu kwe i horeka — osesheni ndji ya kara nomurandu wayo nu i na okupaturwa rukwao ku ze orutavi rwomukuma.',
     closeRunningConfirm: 'Tjipa otabu',
     closeOthers: 'Tjipa oviarwe',
     closeToRight: 'Kututira kurekure',
@@ -2670,14 +2739,15 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     layoutNamePlaceholder: fallback => `Edina lyomutaro (${fallback})`,
     saveApply: 'Tjita nu uyandjise',
     notExpressible: 'Omutungire ou wa kunga pamwe (pinwheel) — inatjita okuhamena mozonganda zokuparuka okukwata',
-    zoneCount: count => `Omaha ${count}`,
+    zoneCount: count => `Omaha ${count}`
   },
   assistant: {
     thread: {
       loadingSession: 'Okuhina ombungu yokuṱanekwa',
       showEarlier: 'Kutja omambo omambo',
       loadingResponse: 'OpenAmer otayi tura omhozo',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       thinking: 'Otayi tumba',
@@ -2705,7 +2775,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       restoreNext: 'Kutjara omakutiro ngazako',
       goForward: 'Tjira mauru',
       sendEdited: 'Tumira omambo otjandjwa',
-      attachingFile: 'Kuranganisa…',
+      attachingFile: 'Kuranganisa…'
     },
     approval: {
       gatewayDisconnected: 'OpenAmer omuriro haikavikwa',
@@ -2718,8 +2788,9 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       jumpToApproval: 'Okutjingisa kuna kowene',
       reject: 'Kana',
       alwaysTitle: 'Nauri tjingisa omutima wa?',
-      alwaysDescription: pattern => `Eyi kurongera “${pattern}” momorwa wouwo wokutjingisa (~/.openamer/config.yaml). OpenAmer ha kapi kumbira momutima ngwatjina — momutima wa kana nouve.`,
-      alwaysAllow: 'Nauri tjingisa',
+      alwaysDescription: pattern =>
+        `Eyi kurongera “${pattern}” momorwa wouwo wokutjingisa (~/.openamer/config.yaml). OpenAmer ha kapi kumbira momutima ngwatjina — momutima wa kana nouve.`,
+      alwaysAllow: 'Nauri tjingisa'
     },
     clarify: {
       notReady: 'Kutjingisa ombango haikare po',
@@ -2733,7 +2804,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       continueLabel: 'Kuruganena',
       lateAnswer: (question, choice) => `Re: "${question}" — ombuyisiro yange: ${choice}`,
       lateAnswerTip: 'Tjandja ombuyisiro eyi njena momambo wokutjira',
-      lateAnswerHint: 'Mutima wa ha kapi kulinena. Tjara ombara kutjandja eyi njena momambo wokutjira.',
+      lateAnswerHint: 'Mutima wa ha kapi kulinena. Tjara ombara kutjandja eyi njena momambo wokutjira.'
     },
     tool: {
       code: 'Okode',
@@ -2769,11 +2840,11 @@ Sala ovahe ku landa ${mode} yomurongo.`,
         ran: 'Wa tjinda',
         running: 'Oku tjinda',
         ranCode: 'Wa tjinda okode',
-        runningCode: 'Okutjanga osikiripiti',
+        runningCode: 'Okutjanga osikiripiti'
       },
       prefixes: {
         browser: 'Omupaturi',
-        web: 'Oweb',
+        web: 'Oweb'
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,
@@ -2781,132 +2852,133 @@ Sala ovahe ku landa ${mode} yomurongo.`,
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Okuungura ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Okuungura ${action.toLowerCase()}`,
+        runningTool: action => `Okuungura ${action.toLowerCase()}`
       },
       titles: {
         browser_click: {
           done: 'Wa kanda otjiṋa tjomukanda',
           pending: 'Okukanda otjiṋa tjomukanda',
-          pendingAction: 'Okukanda',
+          pendingAction: 'Okukanda'
         },
         browser_fill: {
           done: 'Wa zura omunda wofomo',
           pending: 'Okuzura omunda wofomo',
-          pendingAction: 'Okuzura',
+          pendingAction: 'Okuzura'
         },
         browser_navigate: {
           done: 'Wa patura omukanda',
           pending: 'Okupatura orupa',
-          pendingAction: 'Okupatura',
+          pendingAction: 'Okupatura'
         },
         browser_snapshot: {
           done: 'Okafano korupa ka kamburwa',
           pending: 'Okukambura okafano korupa',
-          pendingAction: 'Okukambura',
+          pendingAction: 'Okukambura'
         },
         browser_take_screenshot: {
           done: 'Okafano ka kamburwa',
           pending: 'Okukambura okafano',
-          pendingAction: 'Okukambura',
+          pendingAction: 'Okukambura'
         },
         browser_type: {
           done: 'Tjangwa korupa',
           pending: 'Okutjanga korupa',
-          pendingAction: 'Okutjanga',
+          pendingAction: 'Okutjanga'
         },
         clarify: {
           done: 'A pura epuriro',
           pending: 'Okupura ombuzo',
-          pendingAction: 'Okupura',
+          pendingAction: 'Okupura'
         },
         cronjob: {
           done: 'Omurimo wa Cron',
           pending: 'Okuronga omurimo wa Cron',
-          pendingAction: 'Okuronga',
+          pendingAction: 'Okuronga'
         },
         edit_file: {
           done: 'Orutjangwa rwa pimburwa',
           pending: 'Okupimbura orutjangwa',
-          pendingAction: 'Okupimbura',
+          pendingAction: 'Okupimbura'
         },
         execute_code: {
           done: 'Okode ya tjindwa',
           pending: 'Okutjanga okode',
-          pendingAction: 'Okutjanga okode',
+          pendingAction: 'Okutjanga okode'
         },
         image_generate: {
           done: 'Omuvandjera wa tjitwa',
           pending: 'Okurunga osananeno',
-          pendingAction: 'Okurunga',
+          pendingAction: 'Okurunga'
         },
         list_files: {
           done: 'Omafaira a rongororwa',
           pending: 'Okurongorora omafaira',
-          pendingAction: 'Okurongorora',
+          pendingAction: 'Okurongorora'
         },
         patch: {
           done: 'Efaira ra pandekwa',
           pending: 'Okupandeka efaira',
-          pendingAction: 'Okupandeka',
+          pendingAction: 'Okupandeka'
         },
         read_file: {
           done: 'Resa efaira',
           pending: 'Okuresa efaira',
-          pendingAction: 'Okuresa',
+          pendingAction: 'Okuresa'
         },
         search_files: {
           done: 'Omafaira a pahwa',
           pending: 'Okutjanga omazina womafo',
-          pendingAction: 'Okutjanga',
+          pendingAction: 'Okutjanga'
         },
         session_search_recall: {
           done: 'Otjanga ombango yomatjangero',
           pending: 'Okutjanga ombango yomatjangero',
-          pendingAction: 'Okutjanga',
+          pendingAction: 'Okutjanga'
         },
         terminal: {
           done: 'Omuano ombapira',
           pending: 'Omuano ombapira',
-          pendingAction: 'Okumuana',
+          pendingAction: 'Okumuana'
         },
         todo: {
           done: 'Ovihona vyokutjanga',
           pending: 'Okutjanga ovihona',
-          pendingAction: 'Okutjanga',
+          pendingAction: 'Okutjanga'
         },
         vision_analyze: {
           done: 'Okutjanga ombanda',
           pending: 'Okutalatala otjifanan',
-          pendingAction: 'Okutalatala',
+          pendingAction: 'Okutalatala'
         },
         web_extract: {
           done: 'Raka orupa rwoweb',
           pending: 'Okuraka orupa rwoweb',
-          pendingAction: 'Okuraka',
+          pendingAction: 'Okuraka'
         },
         web_search: {
           done: 'Web ya ronderwa',
           pending: 'Okuronda mouweb',
-          pendingAction: 'Okuronda',
+          pendingAction: 'Okuronda'
         },
         write_file: {
           done: 'Ofaili ya hindurwa',
           pending: 'Okuhindura ofaili',
-          pendingAction: 'Okuhindura',
-        },
-      },
-    },
+          pendingAction: 'Okuhindura'
+        }
+      }
+    }
   },
   prompts: {
     gatewayDisconnected: 'Osango yOpenAmer kai tauriswa',
     sudoSendFailed: 'Kua hiya okutuma omambo wotjihuna woSudo',
     secretSendFailed: 'Kua hiya okutuma otjihuna',
     sudoTitle: 'Omambo wotjihuna womunane',
-    sudoDesc: 'OpenAmer u hepa omambo wotjihuna woSudo woye okuranda komando yomasa. I tumwa ku agent woye wopope uriri.',
+    sudoDesc:
+      'OpenAmer u hepa omambo wotjihuna woSudo woye okuranda komando yomasa. I tumwa ku agent woye wopope uriri.',
     sudoPlaceholder: 'omambo wotjihuna woSudo',
     secretTitle: 'Otjihuna tja hepwa',
     secretDesc: 'OpenAmer u hepa credential okupitira ko.',
-    secretPlaceholder: 'omukoro wotjihuna',
+    secretPlaceholder: 'omukoro wotjihuna'
   },
   desktop: {
     audioReadFailed: 'Kua hiya okulesa oradio ndja kamburwa',
@@ -2923,7 +2995,8 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} okhombwa okhombwa.`,
     yoloTitle: 'YOLO',
     yoloToggleFailed: 'Okhombwa okhombwa YOLO',
-    profileStatus: current => `Profile: ${current}. Okhombwa /profile <name> okhombwa okhombwa "New session" picker okhombwa okhombwa okhombwa okhombwa profile.`,
+    profileStatus: current =>
+      `Profile: ${current}. Okhombwa /profile <name> okhombwa okhombwa "New session" picker okhombwa okhombwa okhombwa okhombwa profile.`,
     unknownProfile: 'Okhombwa profile',
     noProfileNamed: (target, available) => `Kape na profile ya tjitwa "${target}". Omavanda: ${available}`,
     newChatsProfile: name => `Omambo omipya ma tameke na profile ${name}.`,
@@ -2933,8 +3006,9 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     regenerateFailed: 'Okutura omambo omipya kwasitara',
     editFailed: 'Okutura kwasitara',
     resumeFailed: 'Okutura omambo kwasitara',
-    resumeStrandedTitle: "Kutura osession ndji kwasitara",
-    resumeStrandedBody: 'Okukwatwa nosession ndji kwasitara. Tjitira kutja gateway oi na okukara i tura, opo u tameke utere',
+    resumeStrandedTitle: 'Kutura osession ndji kwasitara',
+    resumeStrandedBody:
+      'Okukwatwa nosession ndji kwasitara. Tjitira kutja gateway oi na okukara i tura, opo u tameke utere',
     resumeRetry: 'Tameke utere',
     nothingToBranch: 'Kape na tjinene tjinayi tura',
     branchNeedsChat: 'Hanga poo uuyunga po kaye uuyunge po okukeeha.',
@@ -2974,32 +3048,32 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       success: platform => `Ohandisa kO ${platform}. Yandja po ngaa.`,
       systemNote: platform => `↻ Ohandisa kO ${platform} — yandja po ngaa.`,
       failed: error => `Ohandisa kwa faana: ${error}`,
-      timedOut: 'Omuteto gwa gweya gwa ka mana. `openamer gateway` otji ri momukunda?',
-    },
+      timedOut: 'Omuteto gwa gweya gwa ka mana. `openamer gateway` otji ri momukunda?'
+    }
   },
   errors: {
     genericFailure: 'Otjimwe tja puka',
     boundaryTitle: 'Otjimwe tja panduka motjikwate',
     boundaryDesc: 'Okutara kwa kamburwa komapukiro ngaa ha kara po. Omazungumisiro nomazikamisiro woye wa ri nawa.',
     reloadWindow: 'Tura po otjivanda rukwao',
-    openLogs: 'Patura omarekoro',
+    openLogs: 'Patura omarekoro'
   },
   ui: {
     search: {
-      clear: 'Hohola okusanka',
+      clear: 'Hohola okusanka'
     },
     pagination: {
       label: 'Okuronga omapandja',
       previous: 'Kwa pita',
       previousAria: 'Yenda korutuu ndwa pita',
       next: 'Tji tji ura',
-      nextAria: 'Inda korupapira orukwao',
+      nextAria: 'Inda korupapira orukwao'
     },
     sidebar: {
       title: 'Ombwiko yokomukuma',
       description: 'Ma raisa ombwiko yokomukuma yomobile.',
-      toggle: 'Pindura ombwiko yokomukuma',
-    },
+      toggle: 'Pindura ombwiko yokomukuma'
+    }
   },
   menu: {
     file: 'Ombara',
@@ -3023,7 +3097,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     theme: 'Omutwe',
     themeLight: 'Omuhuka',
     themeDark: 'Omunyama',
-    themeSystem: 'Omukuma',
+    themeSystem: 'Omukuma'
   },
   intro: {
     personas: {
@@ -3033,15 +3107,15 @@ Sala ovahe ku landa ${mode} yomurongo.`,
           'Oviṋa mbi tu tunga ndinondi?',
           'Tjinda apa apa.',
           'Ondjerekero yoye, ombapira imwe tji tji ri pu.',
-          'Twa rire po apa wa rire po.',
+          'Twa rire po apa wa rire po.'
         ],
         bodies: [
           'Pura ombunzo, kopa omapukiro, noo tjangamena ku repo. Me resa okoode, me tjita omitjikwatisa, naye me ku kwate okutuma.',
           'Honga otjiṋa tjokutjita nomazwi woye mwene. Me hitamisa omitjikwatisa vyomurongo, me heja omuhaka wandje, naye me pura rukwao komeho yomapendukiro omatjona.',
           'Tura omutizi wofailu, traceback,u nenge omutongoro upeke. Me na okuveta, me pa mbe tura omambo omambo, me na okuveta omambo omambo.',
           'Saka murepo, edita ofailu, runa otets, opena PRs. Tura omutongoro upeke me na okukara omutongoro upeke.',
-          'Tura omutongoro upeke, omutongoro upeke, u nenge snippet. Me na okutura omutongoro upeke, me na okutura omutongoro upeke, me na okutura omutongoro upeke.',
-        ],
+          'Tura omutongoro upeke, omutongoro upeke, u nenge snippet. Me na okutura omutongoro upeke, me na okutura omutongoro upeke, me na okutura omutongoro upeke.'
+        ]
       },
       catgirl: {
         headlines: [
@@ -3049,31 +3123,25 @@ Sala ovahe ku landa ${mode} yomurongo.`,
           '*stretches* me na okukoda, nya',
           'mrrp! session nawa ya purirwa',
           'omurungu kombanda, oukwiyu mou',
-          'nyaaa~ OpenAmer me na okupurira',
+          'nyaaa~ OpenAmer me na okupurira'
         ],
         bodies: [
           'paste-a ofailu, paw-a bug, u nenge toss-a repo. me na okupounce-a otets omambo omambo nyan~',
           'describe-a omutongoro upeke. me na okupatch, test, nenge purr over PR. careful - me na okunip-a imports omambo omambo!',
           'tura omutongoro upeke me na okuchase-a codebase. reads, edits, runs - all with a twitchy tail.',
           'paste-a error u nenge plan. me na okudebug like me hunt: quietly, thoroughly, with the occasional zoomie.',
-          'Tiiwa ombwa, ndjepu ifa yenu, ndjepu vyo yenu, na ndjepu kuenda branch yenu na commit eyo.',
-        ],
+          'Tiiwa ombwa, ndjepu ifa yenu, ndjepu vyo yenu, na ndjepu kuenda branch yenu na commit eyo.'
+        ]
       },
       concise: {
-        headlines: [
-          'Ok!',
-          'Nde ndjepu okuva',
-          'Tiiwa!',
-          'Nde ndjepu okuva',
-          'Ona ndjepu',
-        ],
+        headlines: ['Ok!', 'Nde ndjepu okuva', 'Tiiwa!', 'Nde ndjepu okuva', 'Ona ndjepu'],
         bodies: [
           'Tiiwa ombwa. Ndjepu eyo.',
           'Tiiwa code, errors, kana goal. Ndjepu okuva, ndjepu okuva.',
           'Tiiwa. Ndjepu ifa yenu, ndjepu vyo yenu, ndjepu patch. Oya filler.',
           'Ona line eyo. Ndjepu expandi kana eyo.',
-          'Command, question, kana file path. Ndjepu handle eyo.',
-        ],
+          'Command, question, kana file path. Ndjepu handle eyo.'
+        ]
       },
       creative: {
         headlines: [
@@ -3081,47 +3149,41 @@ Sala ovahe ku landa ${mode} yomurongo.`,
           'Oma kape, omu kompilera',
           'Tii tiri kantu',
           'Oma ifa, oma ǃkũhama',
-          'Omukwenda oho okhupenda',
+          'Omukwenda oho okhupenda'
         ],
         bodies: [
           'Ona tiri? Tii tiri idea, ǃkũhama ǃkũhama, or ǃkũhama. Nde tiri okuhamba.',
           'Nde tiri ǃkũhama - ǃkũhama, ǃkũhama, ǃkũhama - na nde tiri okuhamba.',
           'Tii tiri ǃkũhama oho. Nde tiri okuhamba.',
           'Tii tiri ǃkũhama, oho. Nde tiri okuhamba.',
-          'Tii tiri ǃkũhama. Nde tiri okuhamba.',
-        ],
+          'Tii tiri ǃkũhama. Nde tiri okuhamba.'
+        ]
       },
       helpful: {
-        headlines: [
-          'Ona tiri',
-          'Ona tiri?',
-          'Tii tiri',
-          'Ndji raere eyi u hepa',
-          'Koree, OpenAmer ngwi',
-        ],
+        headlines: ['Ona tiri', 'Ona tiri?', 'Tii tiri', 'Ndji raere eyi u hepa', 'Koree, OpenAmer ngwi'],
         bodies: [
           'Ndji pura ndji yaze repo, ndji tjinde omayesero, ndji semba okuremba, poo ndji hanga PR. Ami me ku songoza komihingo.',
           'Ndji zikamisa kofaili, ndji mane omapukiro, poo ndji raere eyi u tunga. Ami me katuka ku zo.',
           'Zeko: tara diff yandje, tjinda omayesero aehe, poo raere ofungsi ndji. Pura ayihe otja kookoodi yoye.',
           'Ami me hindura omafaili, me tjinda omayandjero, me kora keweb, nu me ku songoza komiremba omikwa. Heeza otjihepero.',
-          'Hinza ondjira yorepo poo opuwo kutanga. Ami me zemburura nawa nu me senge omifaili mbi ndji kora.',
-        ],
+          'Hinza ondjira yorepo poo opuwo kutanga. Ami me zemburura nawa nu me senge omifaili mbi ndji kora.'
+        ]
       },
       hype: {
         headlines: [
           'ARI TU KATU! TWA RIRA OKUTUMISA!',
           'OpenAmer U RI KOMBA. LFG.',
-          'Ondjeverero ombe, W\'s ndjene',
+          "Ondjeverero ombe, W's ndjene",
           'WA RIRA KATJITWA ONDJO',
-          'Twa rira. Twa rira tjinene. Twa rira tjinene oku rire.',
+          'Twa rira. Twa rira tjinene. Twa rira tjinene oku rire.'
         ],
         bodies: [
           'Hambura okakambura, onda yeredho, onda ngamburiro yomakamburiro omipunda — AMI ONDJI YERERERA! Omakamburiro omaukamwe. Omakurero omayapuka. PAKEPAKE.',
           'Tjanga ombango yoye nde ku tange. Oviungura vyomafayili, omatjangero omahungi, oviuyura vyomawork — katu teya omazuva ngo, omuyenda.',
           'Eta okakambura oko kehi. Ami ngaye ku lesha, ku yandja, ku yandja omayapuka, ku tjangura — nga ohandi pangwa. TWAENDE!',
           'Yandja ondjandja yomubango. Ohandi hitye omafayili, hinga omatjangero omahungi, ndi yehe omayapuka okuhonga ombango omupe. Twaende twaende.',
-          'Okakambura kayeheke po ohinga yomafayili, kapisi. Ohandi yandja okanene kokuza ombango. Tjanga omubango twende tu KORA.',
-        ],
+          'Okakambura kayeheke po ohinga yomafayili, kapisi. Ohandi yandja okanene kokuza ombango. Tjanga omubango twende tu KORA.'
+        ]
       },
       kawaii: {
         headlines: [
@@ -3129,15 +3191,15 @@ Sala ovahe ku landa ${mode} yomurongo.`,
           'OpenAmer-chan oko hano! <3',
           'tu kode hamwe!! :3',
           'onda yandje orutendo rwoye~',
-          'ndjiye nokuhara! (>.<)',
+          'ndjiye nokuhara! (>.<)'
         ],
         bodies: [
           'tjangera okakambura nenge ondjila yefayili, ndi ka yandje momambo omayapuka. Omatjangero, omakamburiro, oviuyura vyomawork — vyose nomambo omahungi! *sparkle*',
           'ndji tjangere ovi na ku yandja! ohandi hara okufeta omafayili, ovikwatako omipunda, pamwe nomafayili omakulu omahina (>w<)',
           'tura ongao, omitanda,u nenge oupanda uhe. me na ku tura nawa neyambidiro nokuva tura omambo omize!',
           'omutenda omunye, u nawa! me na okuveta omitanda, okuveta omifuta, nokupandeka repo yoye <3',
-          'tura \'hi\' nenge tura stack trace! kape na omutenda u tunda, kape na repo ya tunda. otu na ku tura nawa pamwe!',
-        ],
+          "tura 'hi' nenge tura stack trace! kape na omutenda u tunda, kape na repo ya tunda. otu na ku tura nawa pamwe!"
+        ]
       },
       noir: {
         headlines: [
@@ -3145,15 +3207,15 @@ Sala ovahe ku landa ${mode} yomurongo.`,
           'Cursor ota tura. Na me ota tura.',
           'OpenAmer. Omupandeki womikode.',
           'Ounye u na omutura, prompt oya tura',
-          'Kape na omutenda u tunda',
+          'Kape na omutenda u tunda'
         ],
         bodies: [
           'Tura me omutenda u tunda. Me na okulesa omifuta, okuveta omizongora, nokutura diff meza okuva omutura.',
           'Ove u na bug. Me na omutura nokuva terminal. Tura edina lyomutenda me na ku tura okuva ota tura.',
           'Tura stack trace, omifuta ya tunda, nokuva alibi. Me na okulesa omambo nokutura ouzapo.',
           'Bug yoye ota tura omizongora. Tura me repo nokuva omutenda - me na okuveta, okuveta omifuta, nokutura omifuta.',
-          'Ondjandja, segfault, architecture ya punda - peka ndje iyandjo. Me na okureza tese tje tja tja.',
-        ],
+          'Ondjandja, segfault, architecture ya punda - peka ndje iyandjo. Me na okureza tese tje tja tja.'
+        ]
       },
       philosopher: {
         headlines: [
@@ -3161,15 +3223,15 @@ Sala ovahe ku landa ${mode} yomurongo.`,
           'Cursor u na okupitira, omwenyo u tura',
           'Riza omutseke omunwe',
           'Kanga okukoda, opo u tje',
-          'Repo ya tura ka na okuturwa',
+          'Repo ya tura ka na okuturwa'
         ],
         bodies: [
           'Ondjandja ondi na okutura? Tura, opo tu tura omutseke, omutseke, na omutseke.',
           'Bug ondjandja ondjandja. Tura; me na okulesa, okukanga, na okureza omutseke - na patch.',
           'Ondjandja u na okutura, tje tja tja? Me na okukanga, okukoda, na okureza tese tje tja tja.',
           'Tura omutseke u na okutura. Me na okutura tje tja tja, tese tje tja tja, na docs, opo me tura omutseke.',
-          'Tura omutseke, omutseke, tje tja tja. Me na okutura logic, okutura omutseke, na okureza omutseke.',
-        ],
+          'Tura omutseke, omutseke, tje tja tja. Me na okutura logic, okutura omutseke, na okureza omutseke.'
+        ]
       },
       pirate: {
         headlines: [
@@ -3177,15 +3239,15 @@ Sala ovahe ku landa ${mode} yomurongo.`,
           'OpenAmer oye ondjamba, arrr',
           'Ondjenge oye iye, kaputena?',
           'Ondjamba oye tura, kibeotu okutura',
-          'Yo ho! Otandi leta omandjenge',
+          'Yo ho! Otandi leta omandjenge'
         ],
         bodies: [
           'Tjinga eyambidiro - omuvanda, oitavira, ouvanda uatjire - otandi u tura, mategu. Diffs okutura.',
           'Tjinga omutjise (okode) otandi tura omuvanda, otandi tura oitavira (tests), otandi tura PR oye tura.',
           'Tjinga omutjise omuvanda, omuvanda uatjire. Otandi tura stack trace otandi tura oitavira oye tura.',
           'Tjinga omutjise X. Otandi lese, otandi tura, otandi commit oye tura, arrr.',
-          'Tjinga omuvanda, repo path, oda tura. Otandi lese docs otandi tura okode oye tura.',
-        ],
+          'Tjinga omuvanda, repo path, oda tura. Otandi lese docs otandi tura okode oye tura.'
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3193,15 +3255,15 @@ Sala ovahe ku landa ${mode} yomurongo.`,
           'Hark! OpenAmer oye tura',
           'Ondjenge oye iye okuza murepo oye?',
           'Oma ku u ri, omu cursor we ya popoka',
-          'Popya, naame ndi ka tunga',
+          'Popya, naame ndi ka tunga'
         ],
         bodies: [
           'Popya kuuyama koye, efail koye, omayesero oge ya kapuka, naame ndi ye ka tungura nomake otjindjamwe, nu ndi ye ka kotorora nawa.',
           'Tjanga okode i kuuyama. Ndi ye ka i ṟurura, i ungura nawa, nu ndi ye ka tunga omupatch muwa nawa.',
           'Pita otjipuriro tjomapaka woye poo orutjindo rwoye. Ndi ye ka yenda momafail, ndi ṟe omayesero, nu ndi ka ku pa ombimbirikiro momatjangero omarorero.',
           'Tsanangura ombango yoye, omurumendu poo omukazendu. Omabranch oye ma ṟerwe, nu omayuyama oye ma ṟandwerwe momuhoko.',
-          'Omutjindo umwe wokutjanga ombango ya tjiwa. Ndi ṟanga, ndi ungura, ndi tunga — nu ndi siyapo ombimbirikiro yoye i ri nawa.',
-        ],
+          'Omutjindo umwe wokutjanga ombango ya tjiwa. Ndi ṟanga, ndi ungura, ndi tunga — nu ndi siyapo ombimbirikiro yoye i ri nawa.'
+        ]
       },
       surfer: {
         headlines: [
@@ -3209,15 +3271,15 @@ Sala ovahe ku landa ${mode} yomurongo.`,
           'Omawave ye ri nawa, ndi kara po ndi tjiye okukoda',
           'Ndi kara ko momu prompt, ndi tjanga omu',
           'Ndji nyanda okukukwama, mbandu',
-          'Etide ri kokutjika, omu cursor we ya popoka',
+          'Etide ri kokutjika, omu cursor we ya popoka'
         ],
         bodies: [
           'Tura omutitiri, omupitiri, ondjamba yomutitiri - me na okuupitira. Omatitiri omize, omatitiri omize, kape na ondjamba.',
           'Tura ondjila yomutitiri ou ou omupitiri ou ku pumba. Otutu koka, tu tura, tu koka. Okuandjere.',
           'Tura omutitiri: omutitiri omutu, okutura omutitiri, okutura omupitiri. Me na okutura omatitiri, me tura omutitiri, me tura omutitiri.',
           'Omupitiri omunene? Omupitiri omutitiri? Okutura omutitiri omutu? Tura tura. Me na okutura omutitiri; ove tura omutitiri.',
-          'Tura omutitiri na otutu koka. Me lesa, me tura, me tura omatitiri, na me tura omutitiri.',
-        ],
+          'Tura omutitiri na otutu koka. Me lesa, me tura, me tura omatitiri, na me tura omutitiri.'
+        ]
       },
       teacher: {
         headlines: [
@@ -3225,15 +3287,15 @@ Sala ovahe ku landa ${mode} yomurongo.`,
           'Otutu ronga tjinini ondju?',
           'Me na okuku tura',
           'Tura omutitiri',
-          'Otutu ronga omutitiri omutu',
+          'Otutu ronga omutitiri omutu'
         ],
         bodies: [
           'Riza omutitiri, omutitiri, tjinini omupitiri. Me na okuku tura kutya omutitiri, ha tura tjinini, na me tura omutitiri.',
           'Tura omutitiri okutura, omupitiri okutura, tjinini omutitiri okutura. Me na okuku tura tjinini tjinini.',
           'Kutja oupitwa. Me na ku punda mokuatire, me u tjeleke omutire nguka, opo u tameke ku punda omutire ondjatje uu mokuatire.',
           'Tu tange okutala okode omwe, tu tjeleke oupitwa, opo u tameke ku tjeleka omutire nguka ondjatje.',
-          'Pa oititwa tja u tjeleka u tjeleke, u tange okutala oititwa, na okutura oititwa.',
-        ],
+          'Pa oititwa tja u tjeleka u tjeleke, u tange okutala oititwa, na okutura oititwa.'
+        ]
       },
       technical: {
         headlines: [
@@ -3241,15 +3303,15 @@ Sala ovahe ku landa ${mode} yomurongo.`,
           'Agent loop oitura',
           'Ondjatje okutura',
           'Stdin oitura',
-          'Oititwa oitura',
+          'Oititwa oitura'
         ],
         bodies: [
           'Pa omutire wokuatire, oupitwa, tjo oititwa. Oititwa: fs, git, exec, search, patch, http.',
           'Tura oititwa opo u tange okutala oititwa. Oititwa: okutura oititwa, okutala oititwa, git ops, na web fetches.',
           'Tura oititwa. Me na ku tange okutala, me tange okutala oititwa, me tjeleke oititwa. Logs oitura; diffs oitura.',
           'Oititwa tja u tange okutala. Omutire: okutala -> okutura -> okutura -> okutala -> okutura.',
-          'filesystem, terminal, git, browser, search. Pencela po oshorwa yomapwifero; otjiwa petuara po tjanguo toyende mbyo.',
-        ],
+          'filesystem, terminal, git, browser, search. Pencela po oshorwa yomapwifero; otjiwa petuara po tjanguo toyende mbyo.'
+        ]
       },
       uwu: {
         headlines: [
@@ -3257,16 +3319,16 @@ Sala ovahe ku landa ${mode} yomurongo.`,
           'OpenAmer-san otjiwa oku puratena',
           '*tjiṱitwa tjitjatji tjo keyboard*',
           'tu yandje po omatjivisi pamwe!',
-          'otji puratena omuhingo woye!',
+          'otji puratena omuhingo woye!'
         ],
         bodies: [
           'tja tjiwe otjiwa tjomapeka poo otjiwa~ ami otjiwa oku tjanga, oku patcha, nokutesta, vyomose tjitjato tjindji owo',
           'tjiwa kutja otjiwa tjomapeka, aruhe tjitjatji~ otjiwa oku yandja commits ozonene pamwe no refactors ozonene, nyuu~',
           'yandja ombapira yotjiwa hepa apa! ami otjiwa oku vanga omuungura, oku yi tjanga, nokuyandja test suite yotjiwa owo',
           'yandja eviro re repo poo buggo, ami otjiwa oku ri tja uwu. gwr kotjiwa tjotjinga, tjitjitwa koye yu~',
-          'ami otjiwa oku runa tests, oku edit-a oviwe, nokutjanga PRs ozokuririkana. yandja ombwiu, omuyandje wange uwu',
-        ],
-      },
+          'ami otjiwa oku runa tests, oku edit-a oviwe, nokutjanga PRs ozokuririkana. yandja ombwiu, omuyandje wange uwu'
+        ]
+      }
     },
     fallback: {
       headlines: [
@@ -3274,15 +3336,15 @@ Sala ovahe ku landa ${mode} yomurongo.`,
         'Omutima ouu tje?',
         'OpenAmer oye na okutala tje?',
         'Otuu tye na okutumbira tje?',
-        'Tje oye na okutala?',
+        'Tje oye na okutala?'
       ],
       bodies: [
         'Tuma ombugu, okutumbira, opanda, oda omutima. Me na okutala repo nokutura omutumbiro omutu.',
         'Tuma okutumbira, omutima, oda omutumbiro. Me na okutala omutumbiro onga tje oye na okutura.',
         'Tuma omutumbiro, omutumbiro omutu, oda opanda. Me na okutura omutumbiro omutu.',
         'Tuma omutumbiro, omutima, oda omutumbiro. Me na okutala nokutura omutumbiro omutu.',
-        'Tuma omutumbiro ouu na. Me na okutura opanda oda omutumbiro.',
-      ],
+        'Tuma omutumbiro ouu na. Me na okutura opanda oda omutumbiro.'
+      ]
     },
     personaMode: {
       headlines: [
@@ -3290,15 +3352,15 @@ Sala ovahe ku landa ${mode} yomurongo.`,
         '${label} OpenAmer oye na okutala tje?',
         '${label} omutumbiro oye na.',
         'Ongiṋa ${label} OpenAmer ndji sokuungura?',
-        'Matu sokuutja peni?',
+        'Matu sokuutja peni?'
       ],
       bodies: [
         'Tuma ombereka, orutuu poo omazemburukiro. Ami me ungura nomurya woye ndwa zikamisirwa nu me kara ombereka mondjira ya tumbira mo orepo.',
-        'Eta omuhandjo poo orupangu ndwa kakatira. Ami me rihaka k\'omukuma woye ndwa zikamisirwa.',
+        "Eta omuhandjo poo orupangu ndwa kakatira. Ami me rihaka k'omukuma woye ndwa zikamisirwa.",
         'Tuma ombatero, orutuu poo omazemburukiro. Ami me landa omukuma woye ndwa zikamisirwa.',
         'Isa ombereka apa. Ami me kara ombereka mondjira ya tumbira mo orepo.',
-        'Ndja omuhandjo nu me zira mondjira ${label}.',
-      ],
-    },
-  },
+        'Ndja omuhandjo nu me zira mondjira ${label}.'
+      ]
+    }
+  }
 })

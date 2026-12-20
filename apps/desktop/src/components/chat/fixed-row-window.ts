@@ -96,7 +96,10 @@ function windowFor(geometry: RowGeometry, metrics: ScrollMetrics): ChunkWindow {
 
 function sameWindow(a: ChunkWindow, b: ChunkWindow): boolean {
   return (
-    a.startChunk === b.startChunk && a.endChunk === b.endChunk && a.beforeRows === b.beforeRows && a.afterRows === b.afterRows
+    a.startChunk === b.startChunk &&
+    a.endChunk === b.endChunk &&
+    a.beforeRows === b.beforeRows &&
+    a.afterRows === b.afterRows
   )
 }
 
