@@ -15,7 +15,7 @@ import { OverlayView } from '../overlays/overlay-view'
 import { SKILLS_ROUTE } from '../routes'
 
 import { AboutSettings } from './about-settings'
-import { AppearanceSettings } from './appearance-settings'
+import { APPEARANCE_VIEWS, AppearanceSettings, type AppearanceView } from './appearance-settings'
 import { BillingSettings } from './billing'
 import { ConfigSettings } from './config-settings'
 import { MODEL_FALLBACK_KEYS, MODEL_SUBAGENT_KEYS, SECTIONS } from './constants'
@@ -69,6 +69,7 @@ export function SettingsView({ onClose, onConfigSaved, onMainModelChanged }: Set
   const [keysView] = useRouteEnumParam<KeysView>('kview', KEYS_VIEWS, 'tools')
   // Model sub-views: Hauptmodell / Fallback-Modelle / Hilfsmodelle / Subagenten / MoA.
   const [modelView, setModelView] = useRouteEnumParam<ModelView>('mview', MODEL_VIEWS, 'main')
+  const [appearanceView, setAppearanceView] = useRouteEnumParam<AppearanceView>('aview', APPEARANCE_VIEWS, 'theme')
 
   // Jump to a section + its sub-view in one navigate. Two sequential setters
   // would each read the same stale `search` and the second would clobber the
@@ -90,6 +91,7 @@ export function SettingsView({ onClose, onConfigSaved, onMainModelChanged }: Set
   const openProviderView = (view: ProviderView) => openSubView('providers', 'pview', view, 'accounts')
   const openKeysView = (view: KeysView) => openSubView('keys', 'kview', view, 'tools')
   const openModelView = (view: ModelView) => openSubView('config:model', 'mview', view, 'main')
+  const openAppearanceView = (view: AppearanceView) => openSubView('config:appearance', 'aview', view, 'theme')
 
   const importInputRef = useRef<HTMLInputElement | null>(null)
 
@@ -125,6 +127,8 @@ export function SettingsView({ onClose, onConfigSaved, onMainModelChanged }: Set
 
   const navGroups: OverlayNavGroup[] = buildSettingsNav({
     activeView,
+    appearanceView,
+    openAppearanceView,
     keysView,
     modelView,
     openKeysView,
@@ -173,7 +177,7 @@ export function SettingsView({ onClose, onConfigSaved, onMainModelChanged }: Set
 
         <OverlayMain className="px-0 pb-0">
           {activeView === 'config:appearance' ? (
-            <AppearanceSettings />
+            <AppearanceSettings view={appearanceView} />
           ) : activeView === 'about' ? (
             <AboutSettings />
           ) : activeView === 'gateway' ? (

@@ -10,6 +10,8 @@ const noop = vi.fn()
 function nav(overrides: Partial<Parameters<typeof buildSettingsNav>[0]> = {}) {
   return buildSettingsNav({
     activeView: 'config:model',
+    appearanceView: 'theme',
+    openAppearanceView: noop,
     keysView: 'tools',
     modelView: 'main',
     openKeysView: noop,
@@ -105,6 +107,20 @@ describe('settings nav', () => {
     expect(keys?.children?.map(child => child.id)).toEqual(['kview:tools', 'kview:settings'])
   })
 
+  it('splits the appearance section into four sub-views', () => {
+    const groups = nav({ activeView: 'config:appearance', appearanceView: 'display' })
+    const appearance = groups.find(group => group.id === 'config:appearance')
+
+    expect(appearance?.children?.map(child => child.id)).toEqual([
+      'aview:language',
+      'aview:theme',
+      'aview:display',
+      'aview:pet'
+    ])
+    expect(appearance?.children?.find(child => child.id === 'aview:display')?.active).toBe(true)
+    expect(appearance?.children?.find(child => child.id === 'aview:theme')?.active).toBe(false)
+  })
+
   it('marks the active view, including a selected sub-view', () => {
     const groups = nav({ activeView: 'providers', providerView: 'keys' })
     const providers = groups.find(group => group.id === 'providers')
@@ -122,6 +138,8 @@ describe('settings nav', () => {
 
     const groups = buildSettingsNav({
       activeView: 'config:model',
+      appearanceView: 'theme',
+      openAppearanceView: noop,
       keysView: 'tools',
       modelView: 'main',
       openKeysView,

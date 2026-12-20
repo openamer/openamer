@@ -357,6 +357,12 @@ export const en: Translations = {
         surface: 'Interface',
         system: 'System'
       },
+      appearanceViews: {
+        display: 'Display',
+        language: 'Language',
+        pet: 'Companion',
+        theme: 'Theme'
+      },
       modelViews: {
         main: 'Main model',
         fallback: 'Fallback models',

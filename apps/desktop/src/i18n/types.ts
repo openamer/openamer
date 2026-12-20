@@ -322,6 +322,13 @@ export interface Translations {
         surface: string
         system: string
       }
+      /** Sub-view labels of the Appearance section. */
+      appearanceViews: {
+        display: string
+        language: string
+        pet: string
+        theme: string
+      }
       /** Sub-items of the Model group (Hauptmodell, Fallback, Hilfsmodelle, …). */
       modelViews: {
         main: string

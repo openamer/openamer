@@ -344,6 +344,12 @@ export const de = defineLocale({
         surface: 'Oberfläche',
         system: 'System'
       },
+      appearanceViews: {
+        display: 'Anzeige',
+        language: 'Sprache',
+        pet: 'Haustier',
+        theme: 'Design'
+      },
       modelViews: {
         main: 'Hauptmodell',
         fallback: 'Fallback-Modelle',

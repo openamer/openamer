@@ -12,7 +12,10 @@ import {
   Keyboard,
   KeyRound,
   Layers3,
+  Monitor,
   Package,
+  Palette,
+  PawPrint,
   Settings2,
   Users,
   Wrench,
@@ -21,6 +24,7 @@ import {
 
 import type { OverlayNavGroup } from '../overlays/overlay-split-layout'
 
+import type { AppearanceView } from './appearance-settings'
 import { SECTIONS } from './constants'
 import type { KeysView } from './keys-settings'
 import type { ModelView } from './model-settings'
@@ -29,6 +33,9 @@ import type { SettingsView } from './types'
 
 export interface SettingsNavInput {
   activeView: SettingsView
+  /** Selected sub-view of the Appearance section. */
+  appearanceView: AppearanceView
+  openAppearanceView: (view: AppearanceView) => void
   /** Selected sub-view of the Tools & Keys section. */
   keysView: KeysView
   /** Selected sub-view of the Model section (Hauptmodell, Fallback, …). */
@@ -49,6 +56,8 @@ export interface SettingsNavInput {
 // of the blocks IS the documentation of "where do I click for what".
 export function buildSettingsNav({
   activeView,
+  appearanceView,
+  openAppearanceView,
   keysView,
   modelView,
   openKeysView,
@@ -59,6 +68,7 @@ export function buildSettingsNav({
   t
 }: SettingsNavInput): OverlayNavGroup[] {
   const g = t.settings.nav.groups
+  const av = t.settings.nav.appearanceViews
   const byId = new Map(SECTIONS.map(section => [section.id, section]))
 
   const config = (id: string, extra?: Partial<OverlayNavGroup>): OverlayNavGroup => {
@@ -182,7 +192,39 @@ export function buildSettingsNav({
     config('advanced'),
 
     // ── Oberfläche ────────────────────────────────────────────────────────
-    config('appearance', { heading: g.surface }),
+    config('appearance', {
+      children: [
+        {
+          active: activeView === 'config:appearance' && appearanceView === 'language',
+          icon: Globe,
+          id: 'aview:language',
+          label: av.language,
+          onSelect: () => openAppearanceView('language')
+        },
+        {
+          active: activeView === 'config:appearance' && appearanceView === 'theme',
+          icon: Palette,
+          id: 'aview:theme',
+          label: av.theme,
+          onSelect: () => openAppearanceView('theme')
+        },
+        {
+          active: activeView === 'config:appearance' && appearanceView === 'display',
+          icon: Monitor,
+          id: 'aview:display',
+          label: av.display,
+          onSelect: () => openAppearanceView('display')
+        },
+        {
+          active: activeView === 'config:appearance' && appearanceView === 'pet',
+          icon: PawPrint,
+          id: 'aview:pet',
+          label: av.pet,
+          onSelect: () => openAppearanceView('pet')
+        }
+      ],
+      heading: g.surface
+    }),
     {
       active: activeView === 'notifications',
       icon: Bell,
