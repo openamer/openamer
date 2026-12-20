@@ -319,7 +319,7 @@
     --ui-text-primary: color-mix(in srgb, var(--ui-base) 94%, transparent);
     --ui-text-secondary: color-mix(in srgb, var(--ui-base) 78%, transparent);
     --ui-text-tertiary: color-mix(in srgb, var(--ui-base) 62%, transparent);
-    --ui-text-quaternary: color-mix(in srgb, var(--ui-base) 48%, transparent);
+    --ui-text-quaternary: color-mix(in srgb, var(--ui-base) 60%, transparent);
     --ui-stroke-primary: color-mix(
       in srgb,
       var(--ui-accent) var(--theme-stroke-primary-accent-mix),

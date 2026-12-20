@@ -2,6 +2,7 @@ import { useStore } from '@nanostores/react'
 import { Leva, useControls } from 'leva'
 import { type CSSProperties, useEffect, useState } from 'react'
 
+import { BrandWatermark } from '@/components/ui/brand-watermark'
 import { $backdrop } from '@/store/backdrop'
 
 // One backdrop in the tree; the flag only distinguishes mount from a real drag.
@@ -86,7 +87,9 @@ export function Backdrop() {
   const statue = useControls(
     'Backdrop / Statue',
     {
-      enabled: { value: true, label: 'on' },
+      // Off by default: the monogram watermark below is the resting backdrop.
+      // The photograph stays available for anyone who wants it (dev slider).
+      enabled: { value: false, label: 'photo on' },
       opacity: { value: 0.025, min: 0, max: 1, step: 0.005 },
       blendMode: { value: 'difference' as BlendMode, options: BLEND_MODES, label: 'blend' },
       invert: { value: true, label: 'invert color' },
@@ -105,6 +108,16 @@ export function Backdrop() {
   return (
     <>
       <Leva collapsed hidden={!import.meta.env.DEV || !controlsOpen} titleBar={{ title: 'backdrop', drag: true }} />
+
+      {on && (
+        <div aria-hidden className="pointer-events-none absolute inset-0 z-2 overflow-hidden">
+          {/* The signature: the O/A monogram at ~2.8% in the theme's own
+              foreground, bled off the bottom-right so it reads as a field,
+              not as a logo stuck in a corner. Sized so the ring never sits
+              under the first line of a heading. */}
+          <BrandWatermark className="absolute -bottom-[24vh] -right-[10vh] h-[62vh] w-[62vh] text-foreground opacity-[0.028]" />
+        </div>
+      )}
 
       {on && statue.enabled && (
         <div

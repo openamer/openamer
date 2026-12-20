@@ -482,6 +482,7 @@ export function useStatusbarItems({
             sessionId={activeSessionId}
           />
         ),
+        quiet: true,
         title: copy.openContextUsage,
         variant: 'menu'
       },
@@ -490,6 +491,7 @@ export function useStatusbarItems({
         hidden: !sessionStartedAt,
         id: 'session-timer',
         label: copy.session,
+        quiet: true,
         title: copy.runtimeSessionElapsed,
         variant: 'text'
       },
