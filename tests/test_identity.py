@@ -233,3 +233,25 @@ def test_unmeasurable_accelerators_are_reported_unmeasured(home: Path, monkeypat
     assert any("accelerators" in item for item in measured["unmeasured"])
     rendered = identity.render_identity(measured)
     assert "unmeasured on this platform" in rendered
+
+
+def test_every_rendered_row_is_gated(home: Path) -> None:
+    """The staleness gate iterates the renderer's key set, not a shorter list.
+
+    ``tools`` used to sit outside the hardcoded gate: the row was printed in
+    identity.md, deleting it by hand left ``verify`` green. Now the gate is
+    TABLE_FACT_KEYS -- the same constant ``render_identity`` prints -- so a
+    rendered row cannot disappear from the file unnoticed.
+    """
+    _seed_sources(home)
+    identity.refresh_identity()
+    written = identity.narrative_path().read_text(encoding="utf-8")
+    assert "Tools exposed by the core" in written
+    assert "tools" in identity.TABLE_FACT_KEYS
+
+    kept = [line for line in written.splitlines() if "Tools exposed by the core" not in line]
+    identity.narrative_path().write_text("\n".join(kept) + "\n", encoding="utf-8")
+
+    result = identity.verify_identity()
+    assert not result["ok"]
+    assert any("tools" in item for item in result["drift"])

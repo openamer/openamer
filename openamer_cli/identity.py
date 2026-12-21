@@ -344,6 +344,38 @@ def measure_facts() -> dict[str, Any]:
 # --------------------------------------------------------------------------
 
 
+#: Fact keys the rendered identity prints as a table row, in order.
+#:
+#: ONE list, TWO readers: ``render_identity`` prints exactly these rows, and
+#: ``verify_identity`` gates staleness on exactly these keys. They used to be
+#: two separate literals -- a renderer list and a shorter gate list -- and the
+#: gate silently lagged the renderer by four facts (``world_model_lines``,
+#: ``knowledge_to_action``, ``meta_lessons``, ``tools``): the row was printed,
+#: could be deleted from ``identity.md`` by hand, and ``verify`` stayed green.
+#: Deriving the gate from the renderer's own key set removes that whole class
+#: of mismatch: a fact that is rendered is always gated.
+#:
+#: The horizon is still a human-owned list in one respect this constant cannot
+#: fix: *which* facts exist at all is chosen in ``measure_facts``. What it
+#: guarantees is that no measured fact can be rendered-but-ungated by accident.
+TABLE_FACT_KEYS: tuple[str, ...] = (
+    "age_days",
+    "episodic_ledger_lines",
+    "memory_episodes",
+    "world_model_edges",
+    "world_model_lines",
+    "learning_buffer",
+    "evolution_events",
+    "knowledge_to_action",
+    "meta_lessons",
+    "tools",
+    "skills",
+    "cron_jobs",
+    "cron_jobs_active",
+    "accelerators",
+)
+
+
 def render_identity(measured: dict[str, Any] | None = None) -> str:
     """Render the identity text from genesis + live measurements."""
     genesis = ensure_genesis()
@@ -404,23 +436,7 @@ def render_identity(measured: dict[str, Any] | None = None) -> str:
         "cron_jobs_active": "Cron jobs active",
         "accelerators": "Accelerators (measured)",
     }
-    order = [
-        "age_days",
-        "episodic_ledger_lines",
-        "memory_episodes",
-        "world_model_edges",
-        "world_model_lines",
-        "learning_buffer",
-        "evolution_events",
-        "knowledge_to_action",
-        "meta_lessons",
-        "tools",
-        "skills",
-        "cron_jobs",
-        "cron_jobs_active",
-        "accelerators",
-    ]
-    for key in order:
+    for key in TABLE_FACT_KEYS:
         entry = facts.get(key)
         if not entry:
             continue
@@ -519,20 +535,12 @@ def verify_identity() -> dict[str, Any]:
             continue
         needle = f"| {value} |"
         if needle not in written:
-            # Only flag numeric counts we actually render, and only when the
-            # number is genuinely absent from every rendered row.
-            if key in {
-                "age_days",
-                "episodic_ledger_lines",
-                "memory_episodes",
-                "world_model_edges",
-                "learning_buffer",
-                "evolution_events",
-                "skills",
-                "cron_jobs",
-                "cron_jobs_active",
-                "accelerators",
-            }:
+            # The gate is the renderer's own key set (TABLE_FACT_KEYS), not a
+            # second hand-maintained list: whatever ``render_identity`` prints
+            # as a row is exactly what this loop will miss when it is deleted.
+            # Keys outside the table (e.g. the core's self-description, which
+            # is prose) are not gated by this needle check.
+            if key in TABLE_FACT_KEYS:
                 drift.append(
                     f"{key}: measured {value} but identity.md does not state it "
                     f"(stale -- run `openamer identity refresh`)"
