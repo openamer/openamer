@@ -171,7 +171,18 @@ export const ae = defineLocale({
       embedsReset: (count: number) => `ⱄⱄⱄ ${count} ⱄⱄⱄ ${count === 1 ? 'service' : 'services'}`,
       themeProfileNote: profile => `𐬀𐬀𐬀 ${profile} 𐬀𐬀𐬀 — 𐬀𐬀𐬀 𐬀𐬀𐬀 𐬀𐬀𐬀.`,
       installPlaceholder: 'fraδātar.vistāra',
-      installed: name => `𐬀𐬀𐬀 “${name}”.`
+      installed: name => `𐬀𐬀𐬀 “${name}”.`,
+      themeDescriptions: {
+        cyberpunk: '𐬀𐬀𐬀 𐬀𐬀𐬀 𐬀𐬀𐬀 — 𐬀𐬀𐬀𐬀𐬀𐬀',
+        ember: '𐬀𐬀𐬀 𐬀𐬀𐬀 𐬀𐬀𐬀 — 𐬀𐬀𐬀𐬀𐬀',
+        midnight: '𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀 𐬀𐬀𐬀',
+        mono: '𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 — 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀',
+        openamer: '𐬀𐬀𐬀 𐬀𐬀𐬀 𐬀𐬀𐬀 OpenAmer 𐬀𐬀𐬀',
+        'openamer-2026': 'Neutral greys, near-black actions, pill composer — the 2026 standard',
+        slate: 'Cool slate blue — focused developer theme'
+      },
+      themeSearchPlaceholder: 'Search your themes or the VS Code Marketplace…',
+      themeMarketplaceTag: 'From the VS Code Marketplace'
     },
     about: {
       heading: 'OpenAmer stāna',
@@ -496,7 +507,16 @@ export const ae = defineLocale({
           label: 'Paḵanḵ',
           hint: 'hunara-brūk dīd'
         }
-      }
+      },
+      moaDesc:
+        'Configure named presets that appear as models under the Mixture of Agents provider. The aggregator is the acting model - it runs every step of the tool loop and most of the run cost is billed to its provider.',
+      staleAux: (count, names, provider) =>
+        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+      otherProviders: 'other providers',
+      setDefault: 'Set default',
+      addPreset: 'Add preset',
+      addReference: 'Add reference model',
+      aggregator: 'Aggregator'
     },
     providers: {
       connectAccount: 'Hamaēz ka kār',
@@ -652,10 +672,94 @@ export const ae = defineLocale({
       about: 'Barǝ',
       billing: 'Hesablama',
       notifications: '𐬯𐬭𐬁𐬎𐬀𐬥𐬀',
-      plugins: '⸱⸱⸱'
+      plugins: '⸱⸱⸱',
+      groups: {
+        chat: 'Vāk ut̰ paitivāk',
+        connect: 'Pairi.ai ut̰ kīlā',
+        behavior: 'Varəštā',
+        surface: 'Ham.vāk',
+        system: 'Hāmōxti'
+      },
+      appearanceViews: {
+        display: 'Nidarsa',
+        language: 'Hizvā',
+        pet: 'Haxāi',
+        theme: 'Čihra'
+      },
+      modelViews: {
+        main: 'Paouruua nimūna',
+        fallback: 'Apara nimūna',
+        auxiliary: 'Ham.varəta nimūna',
+        subagents: 'Upa.kartār',
+        moa: 'Ham.varənā kartārān'
+      }
     },
     fieldLabels: FIELD_LABELS,
-    fieldDescriptions: FIELD_DESCRIPTIONS
+    fieldDescriptions: FIELD_DESCRIPTIONS,
+    customEndpoints: {
+      title: 'Xʷāsta apa.θβarəta',
+      delete: 'Nāš apa.θβarəta',
+      emptyTitle: 'Nōit xʷāsta apa.θβarəta',
+      emptyDesc: 'Ābar aδairi apa.θβarəta OpenAI-ham.varəta.',
+      providerId: 'Dātar ID',
+      endpointUrl: 'Apa.θβarəta URL',
+      defaultModel: 'Pauruua nimūna',
+      apiKey: 'API kīlā',
+      useForNewChats: 'Varətōi nava vāk',
+      discover: '𐬎𐬀𐬌𐬀𐬌𐬀𐬌 𐬎𐬀𐬌𐬀𐬌',
+      newEndpoint: '𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
+    },
+    computerUse: {
+      checking: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌…',
+      installHint: '𐬀𐬌𐬀𐬌 cua-driver 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+      screenRecording: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌',
+      driverHealth: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌',
+      ready: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌. 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.'
+    },
+    uninstall: {
+      dangerZone: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌',
+      confirm: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌',
+      action: 'OpenAmer 𐬀𐬌𐬀𐬌',
+      guiTitle: '𐬀𐬌𐬀𐬌 Chat GUI 𐬀𐬌𐬀𐬌',
+      guiDesc: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌. OpenAmer 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+      guiConsequence: '𐬀𐬌𐬀𐬌 Chat GUI',
+      liteTitle: '𐬀𐬌𐬀𐬌 GUI + 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌',
+      liteDesc: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 OpenAmer 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+      liteConsequence: '𐬀𐬌𐬀𐬌 Chat GUI 𐬀𐬌𐬀𐬌 OpenAmer 𐬀𐬌𐬀𐬌',
+      fullTitle: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌',
+      fullDesc: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 - 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌.',
+      fullConsequence: '𐬀𐬌𐬀𐬌 - Chat GUI, OpenAmer 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
+    },
+    billingUi: {
+      threshold: '𐬀𐬌𐬀𐬌',
+      thresholdAria: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌',
+      reloadTo: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌',
+      reloadToAria: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌',
+      turnOffQuestion: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌?',
+      turnOff: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌',
+      disable: '𐬀𐬀𐬀𐬀𐬀',
+      openVerification: '𐬀𐬀𐬀 𐬀𐬀𐬀𐬀𐬀𐬀',
+      dismiss: '𐬀𐬀𐬀𐬀',
+      waiting: '𐬀𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀𐬀𐬀…',
+      verifyToContinue: '𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀',
+      openPortal: '𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀',
+      currentPlan: '𐬀𐬀𐬀𐬀 𐬀𐬀𐬀',
+      scheduled: '𐬀𐬀𐬀𐬀𐬀𐬀',
+      downgrade: '𐬀𐬀𐬀𐬀𐬀𐬀',
+      backToBilling: '𐬀𐬀𐬀 𐬀𐬀𐬀𐬀',
+      plans: '𐬀𐬀𐬀𐬀',
+      noPlans: '𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀𐬀𐬀.',
+      tryAgain: '𐬀𐬀𐬀 𐬀𐬀𐬀'
+    },
+    memoryProvider: {
+      loadFailed: error => `𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀: ${error}`,
+      retry: '𐬀𐬀𐬀𐬀',
+      loading: '𐬀𐬀𐬀𐬀 𐬀𐬀𐬀𐬀...',
+      settingsTitle: label => `${label} 𐬀𐬀𐬀𐬀`,
+      pillSet: label => `${label} 𐬀𐬀𐬀`,
+      pillUnset: label => `${label} 𐬀𐬀𐬀 𐬀𐬀𐬀`,
+      fullConfig: '𐬀𐬀𐬀 𐬀𐬀𐬀𐬀…'
+    }
   },
   skills: {
     toolsetsRefreshFailed: 'Hunargōhar nōit frapāta',
@@ -807,7 +911,7 @@ export const ae = defineLocale({
     importedBadge: 'importēd kārxēr',
     resetToMine: 'apā mana map',
     subtitle: (nodes, clusters) => `${nodes} habilidades en ${clusters} categorías`,
-    importSuccess: nodes => `𐬀𐬀𐬀𐬀 ${nodes} ${nodes === 1 ? '𐬀𐬀𐬀𐬀' : '𐬀𐬀𐬀𐬀'}.`
+    importSuccess: nodes => `Loaded a map with ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`
   },
   agents: {
     close: 'agents nidā',

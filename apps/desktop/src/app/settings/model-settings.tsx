@@ -156,6 +156,9 @@ interface StaleAuxWarningProps {
 // $0-balance provider after switching main away from it) and offers the
 // existing one-click reset rather than auto-clearing legitimate pins.
 function StaleAuxWarning({ applying, onReset, slots, taskLabel }: StaleAuxWarningProps) {
+  const { t } = useI18n()
+  const m = t.settings.model
+
   if (!slots.length) {
     return null
   }
@@ -168,22 +171,30 @@ function StaleAuxWarning({ applying, onReset, slots, taskLabel }: StaleAuxWarnin
     <div className="flex flex-wrap items-center gap-2 rounded-md border border-amber-500/40 bg-amber-500/10 px-3 py-2 text-xs text-amber-200">
       <AlertTriangle className="size-3.5 shrink-0" />
       <span className="grow">
-        {slots.length} auxiliary task{slots.length === 1 ? '' : 's'} ({names}) still run on{' '}
-        <span className="font-mono">{allSameProvider ? provider : 'other providers'}</span>, not your main model.
+        {m.staleAux(slots.length, names, allSameProvider ? provider : m.otherProviders)}
       </span>
       <Button disabled={applying} onClick={onReset} size="sm" variant="textStrong">
-        Reset all to main
+        {m.resetAllToMain}
       </Button>
     </div>
   )
 }
 
+export const MODEL_VIEWS = ['main', 'fallback', 'auxiliary', 'subagents', 'moa'] as const
+export type ModelView = (typeof MODEL_VIEWS)[number]
+/** Blocks this component renders; fallback + subagents are config slices. */
+export type ModelSettingsView = Extract<ModelView, 'main' | 'auxiliary' | 'moa'>
+/** 'all' keeps the legacy single-page render (every block below each other). */
+export type ModelSettingsBlock = ModelSettingsView | 'all'
+
 interface ModelSettingsProps {
   /** Notified after the main model is applied, so live UI stores can sync. */
   onMainModelChanged?: (provider: string, model: string) => void
+  /** Which block of the model page renders (the rail addresses each one). */
+  view?: ModelSettingsBlock
 }
 
-export function ModelSettings({ onMainModelChanged }: ModelSettingsProps) {
+export function ModelSettings({ onMainModelChanged, view = 'all' }: ModelSettingsProps) {
   const { t } = useI18n()
   const m = t.settings.model
   const [loading, setLoading] = useState(true)
@@ -724,9 +735,11 @@ export function ModelSettings({ onMainModelChanged }: ModelSettingsProps) {
     return <ModelSettingsSkeleton />
   }
 
+  const shows = (block: ModelSettingsView) => view === 'all' || view === block
+
   return (
     <div className="grid gap-6">
-      <section>
+      {shows('main') && <section>
         <p className="mb-3 text-xs text-muted-foreground">{m.appliesDesc}</p>
         <div className="flex flex-wrap items-center gap-2">
           <Select onValueChange={setSelectedProvider} value={selectedProvider}>
@@ -849,9 +862,9 @@ export function ModelSettings({ onMainModelChanged }: ModelSettingsProps) {
             />
           </div>
         )}
-      </section>
+      </section>}
 
-      <section>
+      {shows('auxiliary') && <section>
         <div className="mb-2.5 flex items-center justify-between">
           <SectionHeading icon={Cpu} title={m.auxiliaryTitle} />
           <Button
@@ -968,13 +981,12 @@ export function ModelSettings({ onMainModelChanged }: ModelSettingsProps) {
             )
           })}
         </div>
-      </section>
-      {moa && currentMoaPreset && (
+      </section>}
+      {shows('moa') && moa && currentMoaPreset && (
         <section>
           <SectionHeading icon={Cpu} title="Mixture of Agents" />
           <p className="mb-2 text-xs text-muted-foreground">
-            Configure named presets that appear as models under the Mixture of Agents provider. The aggregator is the
-            acting model.
+            {m.moaDesc}
           </p>
           <div className="mb-2 flex flex-wrap items-center gap-2">
             <Select onValueChange={setSelectedMoaPreset} value={selectedMoaPreset || moa.default_preset}>
@@ -1011,7 +1023,7 @@ export function ModelSettings({ onMainModelChanged }: ModelSettingsProps) {
               size="sm"
               variant="text"
             >
-              Set default
+              {m.setDefault}
             </Button>
             <Button
               disabled={Object.keys(moa.presets).length <= 1 || applying}
@@ -1065,7 +1077,7 @@ export function ModelSettings({ onMainModelChanged }: ModelSettingsProps) {
               size="sm"
               variant="textStrong"
             >
-              Add preset
+              {m.addPreset}
             </Button>
           </div>
           <div className="mb-2 text-xs text-muted-foreground">
@@ -1178,7 +1190,7 @@ export function ModelSettings({ onMainModelChanged }: ModelSettingsProps) {
               size="sm"
               variant="textStrong"
             >
-              Add reference model
+              {m.addReference}
             </Button>
             <ListRow
               below={
@@ -1240,7 +1252,7 @@ export function ModelSettings({ onMainModelChanged }: ModelSettingsProps) {
                   {currentMoaPreset.aggregator.provider} · {currentMoaPreset.aggregator.model}
                 </span>
               }
-              title="Aggregator"
+              title={m.aggregator}
             />
           </div>
         </section>

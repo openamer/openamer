@@ -107,6 +107,7 @@ function MarketplaceThemeResults({
   onInstalled: (name: string) => void
 }) {
   const { t } = useI18n()
+  const a = t.settings.appearance
   const copy = t.commandCenter.installTheme
   const debounced = useDebounced(query.trim(), 300)
   const [installingId, setInstallingId] = useState<string | null>(null)
@@ -159,7 +160,7 @@ function MarketplaceThemeResults({
 
   const header = (
     <p className="mb-2 mt-4 text-[length:var(--conversation-caption-font-size)] font-medium text-(--ui-text-tertiary)">
-      From the VS Code Marketplace
+      {a.themeMarketplaceTag}
     </p>
   )
 
@@ -242,7 +243,13 @@ function MarketplaceThemeResults({
   )
 }
 
-export function AppearanceSettings() {
+// Sub-views of the Appearance page. The page used to be one long scroll that
+// mixed the UI language, the theme picker and five display knobs; each block
+// now has its own entry in the rail (same shape as the Model group).
+export const APPEARANCE_VIEWS = ['language', 'theme', 'display', 'pet'] as const
+export type AppearanceView = (typeof APPEARANCE_VIEWS)[number]
+
+export function AppearanceSettings({ view = 'all' }: { view?: AppearanceView | 'all' }) {
   const { t, isSavingLocale } = useI18n()
   const { themeName, mode, resolvedMode, availableThemes, setTheme, setMode } = useTheme()
   const toolViewMode = useStore($toolViewMode)
@@ -298,6 +305,8 @@ export function AppearanceSettings() {
 
   const matchedScalePreset = matchUiScalePreset(zoomPercent)
 
+  const shows = (block: AppearanceView) => view === 'all' || view === block
+
   return (
     <SettingsContent>
       <div>
@@ -307,12 +316,15 @@ export function AppearanceSettings() {
         </p>
 
         <div className="mt-2">
-          <ListRow
-            action={<LanguageSwitcher />}
-            description={isSavingLocale ? t.language.saving : t.language.description}
-            title={t.language.label}
-          />
+          {shows('language') && (
+            <ListRow
+              action={<LanguageSwitcher />}
+              description={isSavingLocale ? t.language.saving : t.language.description}
+              title={t.language.label}
+            />
+          )}
 
+          {shows('theme') && (
           <ListRow
             below={
               <>
@@ -359,7 +371,7 @@ export function AppearanceSettings() {
                                   {theme.label}
                                 </div>
                                 <div className="mt-0.5 line-clamp-2 text-[length:var(--conversation-caption-font-size)] leading-(--conversation-caption-line-height) text-(--ui-text-tertiary)">
-                                  {theme.description}
+                                  {a.themeDescriptions[theme.name] ?? theme.description}
                                 </div>
                               </div>
                             </button>
@@ -412,7 +424,10 @@ export function AppearanceSettings() {
             }
             wide
           />
+          )}
 
+          {shows('display') && (
+            <>
           <ListRow
             action={
               <SegmentedControl
@@ -515,12 +530,16 @@ export function AppearanceSettings() {
             description={a.embedsDesc}
             title={a.embedsTitle}
           />
+            </>
+          )}
         </div>
       </div>
 
-      <div className="mt-6">
-        <PetSettings />
-      </div>
+      {shows('pet') && (
+        <div className="mt-6">
+          <PetSettings />
+        </div>
+      )}
     </SettingsContent>
   )
 }

@@ -350,6 +350,26 @@ export const en: Translations = {
     exportFailed: 'Export failed',
     resetFailed: 'Reset failed',
     nav: {
+      groups: {
+        chat: 'Chat & answers',
+        connect: 'Access & keys',
+        behavior: 'Behavior',
+        surface: 'Interface',
+        system: 'System'
+      },
+      appearanceViews: {
+        display: 'Display',
+        language: 'Language',
+        pet: 'Companion',
+        theme: 'Theme'
+      },
+      modelViews: {
+        main: 'Main model',
+        fallback: 'Fallback models',
+        auxiliary: 'Auxiliary models',
+        subagents: 'Subagents',
+        moa: 'Mixture of Agents'
+      },
       providers: 'Providers',
       providerAccounts: 'Accounts',
       providerApiKeys: 'API keys',
@@ -446,6 +466,70 @@ export const en: Translations = {
       dark: { label: 'Dark', description: 'Low-glare workspace' },
       system: { label: 'System', description: 'Follow OS appearance' }
     },
+    customEndpoints: {
+      title: 'Custom Endpoints',
+      delete: 'Delete endpoint',
+      emptyTitle: 'No custom endpoints',
+      emptyDesc: 'Add an OpenAI-compatible endpoint below.',
+      providerId: 'Provider ID',
+      endpointUrl: 'Endpoint URL',
+      defaultModel: 'Default Model',
+      apiKey: 'API Key',
+      useForNewChats: 'Use for new chats',
+      discover: 'Discover models',
+      newEndpoint: 'New endpoint'
+    },
+    computerUse: {
+      checking: 'Checking Computer Use status…',
+      installHint: 'Install the cua-driver backend below to drive this machine.',
+      screenRecording: 'Screen Recording',
+      driverHealth: 'Driver health',
+      ready: 'Computer Use is ready. Ask the agent to capture an app and click around.'
+    },
+    uninstall: {
+      dangerZone: 'Danger zone',
+      confirm: 'Confirm uninstall',
+      action: 'Uninstall OpenAmer',
+      guiTitle: 'Uninstall Chat GUI only',
+      guiDesc: 'Remove this desktop app. The OpenAmer agent, your config, and chats all stay.',
+      guiConsequence: 'the desktop Chat GUI (this app and its data)',
+      liteTitle: 'Uninstall GUI + agent, keep my data',
+      liteDesc: 'Remove the app and the OpenAmer agent, but keep config, chats, and secrets for a future reinstall.',
+      liteConsequence: 'the Chat GUI and the OpenAmer agent (config, chats, and secrets are kept)',
+      fullTitle: 'Uninstall everything',
+      fullDesc: 'Remove the app, the agent, and all user data - config, chats, scheduled jobs, secrets, logs.',
+      fullConsequence: 'EVERYTHING - the Chat GUI, the OpenAmer agent, and all of your config, chats, secrets, and logs',
+    },
+    billingUi: {
+      threshold: 'Threshold',
+      thresholdAria: 'Auto-refill threshold',
+      reloadTo: 'Reload to',
+      reloadToAria: 'Auto-refill reload-to amount',
+      turnOffQuestion: 'Turn off auto-refill?',
+      turnOff: 'Turn off',
+      disable: 'Disable',
+      openVerification: 'Open verification page',
+      dismiss: 'Dismiss',
+      waiting: 'Waiting for verification link…',
+      verifyToContinue: 'Verify to continue',
+      openPortal: 'Open portal',
+      currentPlan: 'Current plan',
+      scheduled: 'Scheduled',
+      downgrade: 'Downgrade',
+      backToBilling: 'Back to billing',
+      plans: 'Plans',
+      noPlans: 'No plans are available to change to right now.',
+      tryAgain: 'Try again'
+    },
+    memoryProvider: {
+      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      retry: 'Retry',
+      loading: 'Loading memory provider settings...',
+      settingsTitle: label => `${label} settings`,
+      pillSet: label => `${label} set`,
+      pillUnset: label => `${label} not set`,
+      fullConfig: 'Full config…'
+    },
     appearance: {
       title: 'Appearance',
       intro:
@@ -473,7 +557,18 @@ export const en: Translations = {
       technical: 'Technical',
       technicalDesc: 'Include raw tool args/results and low-level details.',
       themeTitle: 'Theme',
+      themeDescriptions: {
+        cyberpunk: 'Neon green on black — matrix terminal',
+        ember: 'Warm crimson and bronze — forge vibes',
+        midnight: 'Deep blue-violet with cool accents',
+        mono: 'Clean grayscale — minimal and focused',
+        openamer: 'Glass neutrals with OpenAmer blue accents',
+        'openamer-2026': 'Neutral greys, near-black actions, pill composer — the 2026 standard',
+        slate: 'Cool slate blue — focused developer theme'
+      },
       themeDesc: 'Desktop palettes only. The selected mode is applied on top.',
+      themeSearchPlaceholder: 'Search your themes or the VS Code Marketplace…',
+      themeMarketplaceTag: 'From the VS Code Marketplace',
       themeProfileNote: profile => `Saved for the ${profile} profile — each profile keeps its own theme.`,
       installTitle: 'Install from VS Code',
       installDesc:
@@ -813,6 +908,15 @@ export const en: Translations = {
       defaultsFailed: 'Failed to save model defaults',
       auxiliaryTitle: 'Auxiliary models',
       resetAllToMain: 'Reset all to main',
+      moaDesc:
+        'Configure named presets that appear as models under the Mixture of Agents provider. The aggregator is the acting model - it runs every step of the tool loop and most of the run cost is billed to its provider.',
+      staleAux: (count, names, provider) =>
+        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+      otherProviders: 'other providers',
+      setDefault: 'Set default',
+      addPreset: 'Add preset',
+      addReference: 'Add reference model',
+      aggregator: 'Aggregator',
       auxiliaryDesc: 'Helper tasks run on the main model by default. Assign a dedicated model to any task to override.',
       setToMain: 'Set to main',
       change: 'Change',

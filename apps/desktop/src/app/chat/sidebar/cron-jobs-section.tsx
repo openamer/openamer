@@ -34,6 +34,15 @@ const INITIAL_VISIBLE_JOBS = 3
 const LOAD_MORE_STEP = 10
 
 function nextRunMs(job: CronJob): null | number {
+  // A paused/disabled/errored job keeps the next_run_at it had when it stopped
+  // — a stamp from weeks ago. Sorting on it put the dead jobs FIRST and filled
+  // the whole 3-row window while 126 live jobs stayed below the fold (measured
+  // 20.12.26: three paused September jobs, every scheduled one hidden). An
+  // inactive job has no upcoming run, so it sinks below the live ones.
+  if (INACTIVE_STATES.has(jobState(job))) {
+    return null
+  }
+
   if (!job.next_run_at) {
     return null
   }
@@ -54,6 +63,30 @@ function formatRunTime(seconds?: null | number): string {
   const date = new Date(seconds * 1000)
 
   return Number.isNaN(date.valueOf()) ? '—' : fmtDayTime.format(date)
+}
+
+/** Upcoming first (soonest next run); inactive jobs and jobs without a next run
+ *  sink to the bottom, then alphabetical for stability. Exported so the ordering
+ *  is testable without rendering the sidebar. */
+export function sortCronJobs(jobs: CronJob[]): CronJob[] {
+  return [...jobs].sort((a, b) => {
+    const an = nextRunMs(a)
+    const bn = nextRunMs(b)
+
+    if (an !== null && bn !== null && an !== bn) {
+      return an - bn
+    }
+
+    if (an === null && bn !== null) {
+      return 1
+    }
+
+    if (an !== null && bn === null) {
+      return -1
+    }
+
+    return jobTitle(a).localeCompare(jobTitle(b))
+  })
 }
 
 interface SidebarCronJobsSectionProps {
@@ -100,26 +133,7 @@ export function SidebarCronJobsSection({
 
   // Upcoming first (soonest next run), jobs with no next run sink to the bottom,
   // then alphabetical for stability.
-  const sorted = useMemo(() => {
-    return [...jobs].sort((a, b) => {
-      const an = nextRunMs(a)
-      const bn = nextRunMs(b)
-
-      if (an !== null && bn !== null && an !== bn) {
-        return an - bn
-      }
-
-      if (an === null && bn !== null) {
-        return 1
-      }
-
-      if (an !== null && bn === null) {
-        return -1
-      }
-
-      return jobTitle(a).localeCompare(jobTitle(b))
-    })
-  }, [jobs])
+  const sorted = useMemo(() => sortCronJobs(jobs), [jobs])
 
   const cap = Math.min(visibleCount, max)
   const shown = sorted.slice(0, cap)

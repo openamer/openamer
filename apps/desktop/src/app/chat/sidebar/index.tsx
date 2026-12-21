@@ -112,6 +112,7 @@ import { countLabel } from './chrome'
 import { SidebarCronJobsSection } from './cron-jobs-section'
 import { SidebarLoadMoreRow } from './load-more-row'
 import { orderByIds, reconcileOrderIds, resolveManualSessionOrderIds, sameIds } from './order'
+import { profileGroupSeeds } from './profile-groups'
 import { ProfileRail } from './profile-switcher'
 import { ProjectDialog } from './project-dialog'
 import {
@@ -927,6 +928,20 @@ export function ChatSidebar({
       group.sessions.push(session)
 
       groups.set(key, group)
+    }
+
+    // Profiles that have sessions on disk but none in the loaded window get an
+    // empty group so they stay visible (see profile-groups.ts for the measured
+    // 22-session gap this closes).
+    for (const seed of profileGroupSeeds(sessionProfileTotals, groups.keys())) {
+      groups.set(seed.id, {
+        color: profileColor(seed.id),
+        id: seed.id,
+        label: seed.id,
+        mode: 'profile',
+        path: null,
+        sessions: []
+      })
     }
 
     return (

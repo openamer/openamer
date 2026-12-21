@@ -335,7 +335,27 @@ export const dv = defineLocale({
       about: 'އެބްޓް',
       billing: 'ބިލިންގައިން',
       notifications: 'ނޮޓިފިކޭޝަންސް',
-      plugins: 'ޕްލަޖިންސް'
+      plugins: 'ޕްލަޖިންސް',
+      groups: {
+        chat: 'ޗަޓ & ޖާއަރު',
+        connect: 'އަކްސް & ކީރު',
+        behavior: 'ބުހާވަރު',
+        surface: 'އަނޓްފެރެއް',
+        system: 'ސިސްޓަމް'
+      },
+      appearanceViews: {
+        display: 'ޑިސޕލޭ',
+        language: 'ބަސާ',
+        pet: 'ކޮމްޕޭނިއަމް',
+        theme: 'ތީމް'
+      },
+      modelViews: {
+        main: 'މޭން މޯޑަލް',
+        fallback: 'ފެކްބެކް މޯޑަލް',
+        auxiliary: 'އަކްޒިއަރީ މޯޑަލް',
+        subagents: 'ސަބާޖެންޓު',
+        moa: 'އެޖެންޓު މިކްޗަރު'
+      }
     },
     plugins: {
       title: 'ދެސްކްޓޮޕް ޕްލަޖިންސް',
@@ -512,7 +532,18 @@ export const dv = defineLocale({
         noneAvailable: 'މިވަގުތު އޮންކުރަން ލިބޭ ޕެޓެއް ނެތް.',
         turnOnFailed: 'ޕެޓް އޮން ކުރެވެން ނުވިއެވެ.',
         turnOffFailed: 'ޕެޓް އޮފް ކުރެވެން ނުވިއެވެ.'
-      }
+      },
+      themeDescriptions: {
+        cyberpunk: 'Neon green on black — matrix terminal',
+        ember: 'Warm crimson and bronze — forge vibes',
+        midnight: 'Deep blue-violet with cool accents',
+        mono: 'Clean grayscale — minimal and focused',
+        openamer: 'Glass neutrals with OpenAmer blue accents',
+        'openamer-2026': 'ނިއުޓްރަލް ރީ and ގްރޭ، ކަހަލަ ކറുނު އެކްޝަންތައް، ޕިލް ކޮމްޕޯޒަރ — 2026 ގެ စਟޭންޑާޑް',
+        slate: 'ކޫލް and ސްލޭޓް ބްލޫ — ޑިވެލޮޕަރސްގެ ތީމް'
+      },
+      themeSearchPlaceholder: 'ތިޔަބޭނުންކުރާ ތީމްތަކުން ނުވަތަ VS Code Marketplace އިން ހޯދާ...',
+      themeMarketplaceTag: 'VS Code Marketplace އިން'
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
@@ -858,7 +889,16 @@ export const dv = defineLocale({
           label: 'ކުރަޓަރް',
           hint: 'ސްކިލްސް އުސަލުގެއްވަން ރިވީވް'
         }
-      }
+      },
+      moaDesc:
+        'Mixture of Agents ޕްރޮވައިޑަރအಡިގަބަގަބަ މޮޑެލްތަކުގެ ގޮތުގައި ښިމަގަބަގަބަ ނަން given ޕްރިސެޓްތައް ކޮންފިގްކުރޭ. އެގްރިਗੇޓަރަކީ ހަރަކާތްކުރާ މޮޑެލް - އެއީ ޓޫލް ލޫޕްގެ ކޮންމެ ހಂತެއް ހިންގާ and ހިނގާ ചിലവުގެ ބޮޑުބަޔެއް އެ ޕްރޮވައިޑަރަށް ބިލްކުރެއެވެ.',
+      staleAux: (count, names, provider) =>
+        `${count} އެހިލީ ޓާސްކް${count === 1 ? '' : 's'} (${names}) އަދިވެސް ހިނގަނީ ${provider} ގައި، ތިޔަބޭނުންކުރާ މައި މޮޑެލްގައި ނޫނެވެ.`,
+      otherProviders: 'ሌላ ޕްރޮވައިޑަރުން',
+      setDefault: 'ޑިފޯލްޓް ސެޓްކުރޭ',
+      addPreset: 'ޕްރިސެޓް އިތުރުކުރޭ',
+      addReference: 'ރެފަރެންސް މޮޑެލް އިތުރުކުރޭ',
+      aggregator: 'އެގްރިਗੇޓަރ'
     },
     providers: {
       connectAccount: 'އަކަންޓް ކަންނޭތައި',
@@ -1001,6 +1041,73 @@ export const dv = defineLocale({
         failedSelect: backend => `${backend} ނަގައިނުވުން ފެއިލްވި`,
         needsSetupHint: 'މި ބެކްއެންޑް މިހާރު ނަގައިދާނެ — ސެޓަޕް ފުރިހަމަވަންދެން ކޮމާންޑްތައް ފެއިލްވާނެ.'
       }
+    },
+    customEndpoints: {
+      title: 'ކަސްޓަމް އެންޑްޕޮއްޓު',
+      delete: 'އެންޑްޕޮއްޓު ނަންދު',
+      emptyTitle: 'ކަސްޓަމް އެންޑްޕޮއްޓު ނެއް',
+      emptyDesc: 'ތާއް އެންޑްޕޮއްޓަކަށް OpenAI-ކޮމްޕޭޓަބާން އިންދު.',
+      providerId: 'ޕްރޮވައާއް ID',
+      endpointUrl: 'އެންޑްޕޮއްޓު URL',
+      defaultModel: 'ޑިފަލްޓު މޯޑަލް',
+      apiKey: 'API ކީރު',
+      useForNewChats: 'ނައި ޗަޓްތަށް ބުންދު',
+      discover: 'މޮޑެލްތައް ހޯދާލާ',
+      newEndpoint: 'కొత్త އެންޑްޕޮއިންޓް'
+    },
+    computerUse: {
+      checking: 'Computer Use ގެ ހާލަތު ಪರಿກަހަމަ ކުރަމެވެ...',
+      installHint: 'މި މެޝިނަށް ބޭނުންވާ cua-driver ބެކްއެންޑް ތިރީގައި އިންސްޓޯލް ކުރޭ.',
+      screenRecording: 'ސްކްރީން ރެކޯޑިންގ',
+      driverHealth: 'ޑްރައިވަރުގެ ހާލަތު',
+      ready: 'Computer Use ތައްޔާރުވެއްޖެ. އެޕެއް ފޮޓޯއެއް ނަގާ އެކަހި ކްލިކް ކުރަން އެޖެންޓަށް އެދިލާ.'
+    },
+    uninstall: {
+      dangerZone: 'ހﯿސާރު ސަރި',
+      confirm: 'އަނބް-އިންސްޓޯލް ކުރުން ކަށަވަރުކުރޭ',
+      action: 'OpenAmer އަންބް-އިންސްޓޯލް ކުރޭ',
+      guiTitle: 'Chat GUI އެކަންކަމަށް އަންބް-އިންސްޓޯލް ކުރޭ',
+      guiDesc: 'މި ޑެސްކްޓޮޕް އެޕް తొలާލާ. OpenAmer އެޖެންޓް، ކޮންފިގް، އަދި ޗެޓްތައް ހުރިގޮތުން and ހުރޭ',
+      guiConsequence: 'ޑެސްކްޓޮޕް Chat GUI (މި އެޕް އަދި އޭގެ ޑޭޓާ)',
+      liteTitle: 'GUI + އެޖެންޓް އަންބް-އިންސްޓޯލް ކުރޭ، ޑޭޓާ ބަހައްޓާ',
+      liteDesc:
+        'އެޕް އަދި OpenAmer އެޖެންޓް తొలާލާ، ނަމަވެސް ފަހުން އަލުން އިންސްޓޯލްކުރުމަށްޓަކައި ކޮންފިގް، ޗެޓްތައް އަދި ސިކްރެޓްތައް ބަހައްޓާ',
+      liteConsequence: 'Chat GUI އަދި OpenAmer އެޖެންޓް (ކޮންފިގް، ޗެޓްތައް އަދި ސިކްރެޓްތައް ބަހައްޓާ)',
+      fullTitle: 'ހުރިހިူމọi އެއްޗެއް އަންބް-އިންސްޓޯލް ކުރޭ',
+      fullDesc:
+        'އެޕް، އެޖެންޓް އަދި ހުރިހާ ޔޫޒަރ ޑޭޓާއެއް - ކޮންފިގް، ޗެޓްތައް، ޝެޑިއުލްކޮށްފައިވާ ޖޮބްތައް، ސިކްރެޓްތައް އަދި ލޮގްތައް తొలާލާ',
+      fullConsequence:
+        'ހުރިހިူމọi އެއްޗެއް - Chat GUI، OpenAmer އެޖެންޓް، އަދި ހުރިހާ ކޮންފިގް، ޗެޓްތައް، ސިކްރެޓްތައް އަދި ލޮގްތައް'
+    },
+    billingUi: {
+      threshold: 'ތިރި',
+      thresholdAria: 'އޮޓޯ-ރީފިލް ތިރި',
+      reloadTo: 'ރީލޯޑް ކުރަން',
+      reloadToAria: 'އޮޓޯ-ރީފިލް ރީލޯޑް ކުރަންޖެހޭ އަދަދު',
+      turnOffQuestion: 'އޮޓޯ-ރީފިލް ပိတ်ކުރަން?',
+      turnOff: 'ޕިޓް ކުރޭ',
+      disable: 'Disable',
+      openVerification: 'Open verification page',
+      dismiss: 'Dismiss',
+      waiting: 'Waiting for verification link…',
+      verifyToContinue: 'Verify to continue',
+      openPortal: 'Open portal',
+      currentPlan: 'Current plan',
+      scheduled: 'Scheduled',
+      downgrade: 'Downgrade',
+      backToBilling: 'Back to billing',
+      plans: 'Plans',
+      noPlans: 'No plans are available to change to right now.',
+      tryAgain: 'Try again'
+    },
+    memoryProvider: {
+      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      retry: 'Retry',
+      loading: 'Loading memory provider settings...',
+      settingsTitle: label => `${label} settings`,
+      pillSet: label => `${label} set`,
+      pillUnset: label => `${label} not set`,
+      fullConfig: 'Full config…'
     }
   },
   skills: {
@@ -1637,9 +1744,9 @@ export const dv = defineLocale({
     copy: 'ކޮޕީ',
     deliverOptions: {
       log: 'ލޮގް',
-      telegram: 'Telegram',
-      discord: 'Discord',
-      slack: 'Slack',
+      telegram: 'ޓެލެގްރާމް',
+      discord: 'ޑިސްކޯޑް',
+      slack: 'ސްލެކް',
       email: 'އީމެއިލް',
       github_comment: 'GitHub ކޮމެންޓް'
     }
@@ -1740,9 +1847,9 @@ ${mode} ޑިފޯލްޓް ދެމެހެއްޓުމަށް ހުސްކޮށް ދޫކޮ�
     },
     deliveryLabels: {
       local: 'މި ޑެސްކްޓޮޕް',
-      telegram: 'Telegram',
-      discord: 'Discord',
-      slack: 'Slack',
+      telegram: 'ޓެލެގްރާމް',
+      discord: 'ޑިސްކޯޑް',
+      slack: 'ސްލެކް',
       email: 'އީމެއިލް'
     },
     scheduleLabels: {

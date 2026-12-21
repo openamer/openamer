@@ -314,6 +314,29 @@ export interface Translations {
     exportFailed: string
     resetFailed: string
     nav: {
+      /** Section headings that break the settings rail into named blocks. */
+      groups: {
+        chat: string
+        connect: string
+        behavior: string
+        surface: string
+        system: string
+      }
+      /** Sub-view labels of the Appearance section. */
+      appearanceViews: {
+        display: string
+        language: string
+        pet: string
+        theme: string
+      }
+      /** Sub-items of the Model group (Hauptmodell, Fallback, Hilfsmodelle, …). */
+      modelViews: {
+        main: string
+        fallback: string
+        auxiliary: string
+        subagents: string
+        moa: string
+      }
       providers: string
       providerAccounts: string
       providerApiKeys: string
@@ -366,6 +389,70 @@ export interface Translations {
     sections: Record<string, string>
     searchPlaceholder: Record<'about' | 'config' | 'gateway' | 'keys' | 'mcp' | 'sessions', string>
     modeOptions: Record<'light' | 'dark' | 'system', ModeOptionCopy>
+    customEndpoints: {
+      title: string
+      delete: string
+      emptyTitle: string
+      emptyDesc: string
+      providerId: string
+      endpointUrl: string
+      defaultModel: string
+      apiKey: string
+      useForNewChats: string
+      discover: string
+      newEndpoint: string
+    }
+    computerUse: {
+      checking: string
+      installHint: string
+      screenRecording: string
+      driverHealth: string
+      ready: string
+    }
+    uninstall: {
+      dangerZone: string
+      confirm: string
+      action: string,
+      guiTitle: string
+      guiDesc: string
+      guiConsequence: string
+      liteTitle: string
+      liteDesc: string
+      liteConsequence: string
+      fullTitle: string
+      fullDesc: string
+      fullConsequence: string
+    }
+    billingUi: {
+      threshold: string
+      thresholdAria: string
+      reloadTo: string
+      reloadToAria: string
+      turnOffQuestion: string
+      turnOff: string
+      disable: string
+      openVerification: string
+      dismiss: string
+      waiting: string
+      verifyToContinue: string
+      openPortal: string
+      currentPlan: string
+      scheduled: string
+      downgrade: string
+      backToBilling: string
+      plans: string
+      noPlans: string
+      tryAgain: string
+    }
+    memoryProvider: {
+      loadFailed: (error: string) => string
+      retry: string
+      loading: string
+      settingsTitle: (label: string) => string
+      pillSet: (label: string) => string
+      pillUnset: (label: string) => string
+      fullConfig: string
+    }
     appearance: {
       title: string
       intro: string
@@ -390,7 +477,10 @@ export interface Translations {
       technical: string
       technicalDesc: string
       themeTitle: string
+      themeDescriptions: Record<string, string>
       themeDesc: string
+      themeSearchPlaceholder: string
+      themeMarketplaceTag: string
       themeProfileNote: (profile: string) => string
       installTitle: string
       installDesc: string
@@ -712,6 +802,13 @@ export interface Translations {
       defaultsFailed: string
       auxiliaryTitle: string
       resetAllToMain: string
+      staleAux: (count: number, names: string, provider: string) => string
+      otherProviders: string
+      moaDesc: string
+      setDefault: string
+      addPreset: string
+      addReference: string
+      aggregator: string
       auxiliaryDesc: string
       setToMain: string
       change: string

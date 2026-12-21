@@ -47,12 +47,16 @@ export function ConfigSettings({
   activeSectionId,
   onConfigSaved,
   onMainModelChanged,
-  importInputRef
+  importInputRef,
+  onlyKeys
 }: {
   activeSectionId: string
   onConfigSaved?: () => void
   onMainModelChanged?: (provider: string, model: string) => void
   importInputRef: React.RefObject<HTMLInputElement | null>
+  /** Render only these keys of the section — the rail addresses a sub-view
+   *  (Fallback-Modelle, Subagenten) instead of the whole config page. */
+  onlyKeys?: readonly string[]
 }) {
   const { t } = useI18n()
   const c = t.settings.config
@@ -184,7 +188,8 @@ export function ConfigSettings({
     return sectionFieldEntries(schema, config)
   }, [schema, config])
 
-  const fields = sectionFields.get(activeSectionId) ?? []
+  const sectionFieldsForSection = sectionFields.get(activeSectionId) ?? []
+  const fields = onlyKeys ? sectionFieldsForSection.filter(([key]) => onlyKeys.includes(key)) : sectionFieldsForSection
 
   // Deep-link target from the command palette (?field=<key>): scroll the row
   // into view and flash it, then drop the param so it doesn't re-fire.
@@ -268,7 +273,7 @@ export function ConfigSettings({
 
     // Every section keeps its shape via a skeleton; model gets its bespoke one
     // (its catalog fetch is the slow part), the rest the shared field rhythm.
-    if (activeSectionId === 'model') {
+    if (activeSectionId === 'model' && !onlyKeys) {
       return (
         <SettingsContent>
           <div className="mb-6">
@@ -285,7 +290,7 @@ export function ConfigSettings({
 
   return (
     <SettingsContent>
-      {activeSectionId === 'model' && (
+      {activeSectionId === 'model' && !onlyKeys && (
         <div className="mb-6">
           <ModelSettings onMainModelChanged={onMainModelChanged} />
         </div>

@@ -1,7 +1,7 @@
-import { Fragment, type ReactNode } from 'react'
+import { Fragment, type ReactNode, useState } from 'react'
 
 import { TabDropdown } from '@/components/ui/tab-dropdown'
-import type { IconComponent } from '@/lib/icons'
+import { ChevronRight, type IconComponent } from '@/lib/icons'
 import { cn } from '@/lib/utils'
 
 import { PAGE_MAX_W } from '../layout-constants'
@@ -46,7 +46,7 @@ export function OverlaySplitLayout({ children, className }: OverlaySplitLayoutPr
         // Narrow: one column, and pin rows to [nav-bar auto | main 1fr] — without
         // an explicit template the grid's default align-content:stretch splits the
         // height evenly across the two rows, shoving the content to mid-screen.
-        'grid h-full min-h-0 flex-1 grid-cols-[13rem_minmax(0,1fr)] overflow-hidden bg-transparent max-[47.5rem]:grid-cols-1 max-[47.5rem]:grid-rows-[auto_minmax(0,1fr)]',
+        'grid h-full min-h-0 flex-1 grid-cols-[15rem_minmax(0,1fr)] overflow-hidden bg-transparent max-[47.5rem]:grid-cols-1 max-[47.5rem]:grid-rows-[auto_minmax(0,1fr)]',
         className
       )}
     >
@@ -132,12 +132,16 @@ export interface OverlayNavLink {
 }
 
 export interface OverlayNavGroup extends OverlayNavLink {
-  /** Sub-links: expanded under the active group on the rail, always listed
-   *  (flattened + indented) in the narrow dropdown. */
+  /** Sub-links: always listed under their parent on the rail (indented, with a
+   *  hairline) and flattened in the narrow dropdown, so the pane's structure is
+   *  readable without first clicking through a section. */
   children?: OverlayNavLink[]
   /** Visual break before this group — a spacer on the rail, a separator in
    *  the dropdown. */
   gapBefore?: boolean
+  /** Named block heading rendered above this group on the rail. A long flat
+   *  rail (settings) reads as a few labelled blocks instead of one list of 17. */
+  heading?: string
 }
 
 // Data-driven pane nav: one model renders a persistent left rail on wide
@@ -145,16 +149,62 @@ export interface OverlayNavGroup extends OverlayNavLink {
 // dropdown in PageSearchShell), so every OverlaySplitLayout pane degrades the
 // same way instead of stacking its whole sidebar. Drop it in as the first
 // child of an OverlaySplitLayout, before OverlayMain.
+// A group that owns sub-views behaves like a tree branch: the parent row gets
+// a chevron, its children render while the branch is open, and the branch opens
+// itself whenever one of its children is the current view. Collapsing a branch
+// the user opened by hand stays collapsed until the user opens it again.
 export function OverlayNav({ footer, groups }: { footer?: ReactNode; groups: OverlayNavGroup[] }) {
+  const [toggled, setToggled] = useState<Record<string, boolean>>({})
+  const activeParentId = groups.find(group => group.children?.some(child => child.active))?.id
+
+  const isOpen = (group: OverlayNavGroup) =>
+    group.children ? (toggled[group.id] ?? group.id === activeParentId) : false
+
+  const toggle = (id: string) =>
+    setToggled(previous => {
+      const current = previous[id] ?? (id === activeParentId)
+
+      return { ...previous, [id]: !current }
+    })
+
   return (
     <>
       <OverlaySidebar className={RAIL_HIDDEN}>
         {groups.map(group => (
           <Fragment key={group.id}>
             {group.gapBefore && <div aria-hidden className="h-2" />}
-            <OverlayNavItem active={group.active} icon={group.icon} label={group.label} onClick={group.onSelect} />
-            {group.children && group.active && (
-              <div className="ml-3.5 flex flex-col gap-0.5 pl-1.5">
+            {group.heading && (
+              <div
+                className="px-2 pb-0.5 pt-1.5 text-[0.6875rem] font-semibold uppercase tracking-wider text-(--ui-text-tertiary)"
+                role="presentation"
+              >
+                {group.heading}
+              </div>
+            )}
+            <OverlayNavItem
+              active={group.active}
+              icon={group.icon}
+              label={group.label}
+              onClick={() => {
+                group.onSelect()
+
+                if (group.children) {
+                  toggle(group.id)
+                }
+              }}
+              trailing={
+                group.children ? (
+                  <ChevronRight
+                    className={cn(
+                      'size-3.5 shrink-0 text-muted-foreground transition-transform',
+                      isOpen(group) && 'rotate-90'
+                    )}
+                  />
+                ) : undefined
+              }
+            />
+            {group.children && isOpen(group) && (
+              <div className="ml-3.5 flex flex-col gap-0.5 border-l border-(--ui-stroke-tertiary) pl-1.5">
                 {group.children.map(child => (
                   <OverlayNavItem
                     active={child.active}

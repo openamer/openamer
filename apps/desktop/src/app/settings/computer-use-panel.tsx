@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 
 import { BrandLoader } from '@/components/ui/brand-loader'
 import { Button } from '@/components/ui/button'
+import { useI18n } from '@/i18n'
 import { AlertTriangle, Check, ExternalLink, RefreshCw, X } from '@/lib/icons'
 import { getActionStatus, getComputerUseStatus, grantComputerUsePermissions } from '@/openamer'
 import { upsertDesktopActionTask } from '@/store/activity'
@@ -62,6 +63,8 @@ function PermissionRow({ granted, label, hint }: { granted: boolean | null; labe
  * below this card (the generic ToolsetConfigPanel).
  */
 export function ComputerUsePanel({ onConfiguredChange }: ComputerUsePanelProps) {
+  const { t } = useI18n()
+  const cu = t.settings.computerUse
   const [status, setStatus] = useState<ComputerUseStatus | null>(null)
   const [loading, setLoading] = useState(true)
   const [granting, setGranting] = useState(false)
@@ -138,7 +141,7 @@ export function ComputerUsePanel({ onConfiguredChange }: ComputerUsePanelProps) 
     return (
       <div className="flex items-center gap-2 px-1 text-xs text-muted-foreground">
         <BrandLoader className="size-3.5" decorative />
-        Checking Computer Use status…
+        {cu.checking}
       </div>
     )
   }
@@ -158,7 +161,7 @@ export function ComputerUsePanel({ onConfiguredChange }: ComputerUsePanelProps) 
   if (!status.installed) {
     return (
       <p className="px-1 text-xs text-muted-foreground">
-        Install the cua-driver backend below to drive this machine.
+        {cu.installHint}
         {status.can_grant && ' Then grant Accessibility and Screen Recording here.'}
       </p>
     )
@@ -196,12 +199,12 @@ export function ComputerUsePanel({ onConfiguredChange }: ComputerUsePanelProps) 
           <PermissionRow
             granted={status.screen_recording}
             hint="Lets cua-driver capture screenshots of app windows."
-            label="Screen Recording"
+            label={cu.screenRecording}
           />
         </>
       ) : (
         <div className="flex flex-wrap items-center justify-between gap-2 rounded-lg bg-background/55 p-2.5">
-          <span className="text-sm font-medium">Driver health</span>
+          <span className="text-sm font-medium">{cu.driverHealth}</span>
           <Pill tone={tone(status.ready)}>
             <GrantIcon granted={status.ready} />
             {status.ready === true ? 'Ready' : status.ready === false ? 'Not ready' : 'Unknown'}
@@ -226,7 +229,7 @@ export function ComputerUsePanel({ onConfiguredChange }: ComputerUsePanelProps) 
       {status.ready ? (
         <div className="flex items-center gap-1.5 px-1 text-xs text-muted-foreground">
           <Check className="size-3.5" />
-          Computer Use is ready. Ask the agent to capture an app and click around.
+          {cu.ready}
         </div>
       ) : (
         status.can_grant && (

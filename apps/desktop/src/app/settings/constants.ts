@@ -779,6 +779,17 @@ export const SECTIONS: DesktopConfigSection[] = [
   }
 ]
 
+/** Keys the Model group addresses as its own sub-views (Fallback-Modelle, Subagenten). */
+export const MODEL_FALLBACK_KEYS = ['fallback_providers'] as const
+export const MODEL_SUBAGENT_KEYS = [
+  'delegation.model',
+  'delegation.provider',
+  'delegation.max_iterations',
+  'delegation.max_concurrent_children',
+  'delegation.child_timeout_seconds',
+  'delegation.reasoning_effort'
+] as const
+
 export interface ModeOption {
   id: ThemeMode
   label: string
