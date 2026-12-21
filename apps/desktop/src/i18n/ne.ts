@@ -2878,8 +2878,8 @@ export const ne = defineLocale({
       attachingFile: 'संलग्न गर्दै…',
       resumeWhenBackgroundDone: count =>
         count === 1
-          ? 'Will resume when the background task finishes'
-          : `Will resume when ${count} background tasks finish`,
+          ? 'पृष्ठभूमि कार्य सकिएपछि पुनः सुरु हुनेछ'
+          : `${count} पृष्ठभूमि कार्यहरू सकिएपछि पुनः सुरु हुनेछ`,
       today: time => `आज, ${time}`,
       yesterday: time => `हिजो, ${time}`
     },

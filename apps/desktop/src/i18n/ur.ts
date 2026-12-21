@@ -2827,8 +2827,8 @@ ${mode} ڈیفالٹ رکھنے کے لیے خالی چھوڑ دیں۔`,
       attachingFile: 'منسلک کیا جا رہا ہے…',
       resumeWhenBackgroundDone: count =>
         count === 1
-          ? 'Will resume when the background task finishes'
-          : `Will resume when ${count} background tasks finish`,
+          ? 'جب پس منظر کا کام مکمل ہوگا تو دوبارہ شروع ہوگا'
+          : `جب ${count} پس منظر کے کام مکمل ہوں گے تو دوبارہ شروع ہوگا`,
       today: time => `آج، ${time}`,
       yesterday: time => `کل، ${time}`
     },

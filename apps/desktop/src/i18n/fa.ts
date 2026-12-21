@@ -2861,8 +2861,8 @@ export const fa = defineLocale({
       loadingResponse: 'OpenAmer در حال بارگذاری پاسخ است',
       resumeWhenBackgroundDone: count =>
         count === 1
-          ? 'Will resume when the background task finishes'
-          : `Will resume when ${count} background tasks finish`,
+          ? 'وقتی وظیفه پس‌زمینه تمام شود، ادامه می‌یابد'
+          : `وقتی ${count} وظیفه پس‌زمینه تمام شوند، ادامه می‌یابد`,
       thinking: 'در حال فکر کردن',
       today: time => `امروز، ${time}`,
       yesterday: time => `دیروز، ${time}`,

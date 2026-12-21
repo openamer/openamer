@@ -3003,8 +3003,8 @@ export const mk = defineLocale({
       loadingResponse: 'OpenAmer вчитува одговор',
       resumeWhenBackgroundDone: count =>
         count === 1
-          ? 'Will resume when the background task finishes'
-          : `Will resume when ${count} background tasks finish`,
+          ? 'Ќе продолжи кога ќе заврши задачата во позадина'
+          : `Ќе продолжи кога ќе завршат ${count} задачи во позадина`,
       thinking: 'Размислувам',
       today: time => `Денес, ${time}`,
       yesterday: time => `Вчера, ${time}`,
