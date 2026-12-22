@@ -8,10 +8,10 @@ approval:
   choose_short: '      [o] peteĩ jey  |  [s] sesión  |  [d] mbyai'
   prompt_long: '      Jeporavo [o/s/a/D]: '
   prompt_short: '      Jeporavo [o/s/D]: '
-  choose_smart_deny: '      [o] peteĩ jey  |  [d] mbyai'
-  prompt_smart_deny: '      Jeporavo [o/D]: '
-  smart_deny_once_inputs: o,once
-  smart_deny_deny_inputs: d,deny
+  choose_smart_deny: '      [p]eteĩ jey  |  [m]byai'
+  prompt_smart_deny: '      Jeporavo [p/M]: '
+  smart_deny_once_inputs: p,peteĩ jey
+  smart_deny_deny_inputs: m,mbyai
   timeout: '      ⏱ Ára opáma - ojejokóva comando'
   allowed_once: '      ✓ Ojeheja peteĩ jey'
   allowed_session: '      ✓ Ojeheja ko sesiónpe'
@@ -521,7 +521,7 @@ gateway:
     label_cache_read: 'Token cache ojeleéva: {count}'
     label_cache_write: 'Token cache ojehaíva: {count}'
     label_output_tokens: 'Token osẽva: {count}'
-    label_total: 'Total: {count}'
+    label_total: 'Opavave: {count}'
     label_api_calls: 'API jehenói: {count}'
     label_cost: 'Mba''epy: {prefix}${amount}'
     label_cost_included: 'Mba''epy: oñemoinge'
@@ -567,39 +567,39 @@ gateway:
       Opaite ñembohovái oguerekóta peteĩ ayvu marandu.'
     status_mode: 'Ayvu modo: {label}'
     status_channel: 'Ayvu kanal: #{channel}'
-    status_participants: 'Participants: {count}'
+    status_participants: 'Oĩva: {count}'
     status_member: '  - {name}{status}'
-    speaking: ' (speaking)'
-    enabled_short: Voice mode enabled.
-    disabled_short: Voice mode disabled.
-    label_off: Off (text only)
-    label_voice_only: On (voice reply to voice messages)
-    label_all: TTS (voice reply to all messages)
+    speaking: ' (oñe''ẽ)'
+    enabled_short: Modo ñe'ẽ oikóma.
+    disabled_short: Modo ñe'ẽ ndoikóimava.
+    label_off: Ndoikóiva (texto añónte)
+    label_voice_only: Oñemoneĩ (ñe'ẽ mbohovái marandu ñe'ẽme)
+    label_all: TTS (ñe'ẽ mbohovái opa marandúpe)
     help: '{toggle}
 
 
-      **How /voice works**
+      **Mba''éichapa oiko /voice**
 
-      • `/voice on` — voice reply when you send a voice message
+      • `/voice on` — ñe''ẽ mbohovái remondo jave peteĩ marandu ñe''ẽme
 
-      • `/voice tts` — voice reply to *every* message
+      • `/voice tts` — ñe''ẽ mbohovái *opa* marandúpe
 
-      • `/voice off` — back to text-only replies
+      • `/voice off` — jey mbohovái moñe''ẽrã añóntepe
 
-      • `/voice status` — show the current mode
+      • `/voice status` — hechauka modo oĩva ko''ág̃a
 
-      • `/voice` (no argument) — quick toggle between on and off{channels}'
+      • `/voice` (ndaipóri argumento) — emyambue pya''e on ha off{channels}'
     help_channels: '
 
 
-      **Live voice channels (Discord)**
+      **Kanal ñe''ẽ oikovéva (Discord)**
 
-      • Join a voice channel first, then `/voice channel` — I''ll join, listen, and speak my replies
+      • Eike raẽ peteĩ kanal ñe''ẽme, upéi `/voice channel` — aike, ahendu ha añe''ẽ che mbohovái
 
-      • `/voice leave` — disconnect from the voice channel'
+      • `/voice leave` — ejehekýi kanal ñe''ẽgui'
   yolo:
-    disabled: ⚠️ YOLO mode **OFF** for this session — dangerous commands will require approval.
-    enabled: ⚡ YOLO mode **ON** for this session — all commands auto-approved. Use with caution.
+    disabled: ⚠️ YOLO modo **OFF** ko sesiónpe — komando iñañávape oikotevẽta ñemoneĩ.
+    enabled: ⚡ YOLO modo **ON** ko sesiónpe — opa komando oñemoneĩ ijehegui. Eipuru eñangarekóke.
   shared:
     session_db_unavailable: Sesión mba'ekuaarã ryru ndoikói.
     session_db_unavailable_prefix: Sesión mba'ekuaarã ryru ndoikói

@@ -3,147 +3,147 @@
 # See locales/en.yaml for the source of truth; keep keys in sync.
 
 approval:
-  dangerous_header: '⚠️  DANGEROUS COMMAND: {description}'
-  choose_long: '      [o]nce  |  [s]ession  |  [a]lways  |  [d]eny'
-  choose_short: '      [o]nce  |  [s]ession  |  [d]eny'
-  prompt_long: '      Choice [o/s/a/D]: '
-  prompt_short: '      Choice [o/s/D]: '
-  choose_smart_deny: '      [o]nce  |  [d]eny'
-  prompt_smart_deny: '      Choice [o/D]: '
-  smart_deny_once_inputs: o,once
-  smart_deny_deny_inputs: d,deny
-  timeout: '      ⏱ Timeout - denying command'
-  allowed_once: '      ✓ Allowed once'
-  allowed_session: '      ✓ Allowed for this session'
-  allowed_always: '      ✓ Added to permanent allowlist'
-  denied: '      ✗ Denied'
-  cancelled: '      ✗ Cancelled'
-  blocklist_message: This command is on the unconditional blocklist and cannot be approved.
+  dangerous_header: '⚠️  BĄĄH DAʼIISDZÍH BEEHÓLZĮĮD: {description}'
+  choose_long: '      [o] tʼááłáʼí  |  [s] naʼníłkaad  |  [a] tʼáá ałtso  |  [d] kʼééʼdidlééh'
+  choose_short: '      [o] tʼááłáʼí  |  [s] naʼníłkaad  |  [d] kʼééʼdidlééh'
+  prompt_long: '      Bee naʼádleeh [o/s/a/D]: '
+  prompt_short: '      Bee naʼádleeh [o/s/D]: '
+  choose_smart_deny: '      [t]ʼááłáʼí  |  [k]ʼééʼdidlééh'
+  prompt_smart_deny: '      Tʼáá nitʼįįh [t/K]: '
+  smart_deny_once_inputs: t,tʼááłáʼí
+  smart_deny_deny_inputs: k,kʼééʼdidlééh
+  timeout: '      ⏱ Yiiłtʼáá - bee nihodííłʼįįd'
+  allowed_once: '      ✓ Tʼááłáʼídi chʼéédahwiiʼaah'
+  allowed_session: '      ✓ Díí naʼanishgi chʼéédahwiiʼaah'
+  allowed_always: '      ✓ Hoolʼáágóó chʼéédahwiiʼaahii biyiʼ yíníłtą́'
+  denied: '      ✗ Doo chʼéédahwiiʼaah da'
+  cancelled: '      ✗ Kʼéédínídzin'
+  blocklist_message: Díí haʼnínígíí tʼáá ákótʼéego blocklist biyiʼ hólǫ́ dóó doo bee yáʼátʼééh da.
 gateway:
-  approval_expired: ⚠️ Approval expired (agent is no longer waiting). Ask the agent to try again.
-  draining: ⏳ Draining {count} active agent(s) before restart...
-  goal_cleared: ✓ Goal cleared.
-  no_active_goal: No active goal.
-  config_read_failed: '⚠️ Could not read config.yaml: {error}'
-  config_save_failed: '⚠️ Could not save config: {error}'
+  approval_expired: ⚠️ Bee nihwiiʼaahii biiʼ hólnííh (naalnishii doo niyá da). Naalnishii tʼááʼíídą́ą́ʼ yínítʼįįhgo háʼní.
+  draining: ⏳ {count} naalnishii hólǫ́nii bichʼįʼ yíníłtįįh, tʼáádoo náábiʼdíilééh da...
+  goal_cleared: ✓ Bee hazʼą́ą́ʼ kʼéédínídzin.
+  no_active_goal: Doo bee hazʼą́ą́ʼ hólǫ́ da.
+  config_read_failed: '⚠️ config.yaml doo yínííł da: {error}'
+  config_save_failed: '⚠️ config doo yisdzííd da: {error}'
   model:
-    error_prefix: 'Error: {error}'
-    switched: Model switched to `{model}`
-    provider_label: 'Provider: {provider}'
-    context_label: 'Context: {tokens} tokens'
-    max_output_label: 'Max output: {tokens} tokens'
-    cost_label: 'Cost: {cost}'
-    capabilities_label: 'Capabilities: {capabilities}'
-    prompt_caching_enabled: 'Prompt caching: enabled'
-    warning_prefix: 'Warning: {warning}'
-    saved_global: Saved to config.yaml (`--global`)
-    session_only_hint: _(session only — add `--global` to persist)_
-    current_label: 'Current: `{model}` on {provider}'
-    current_tag: ' (current)'
-    more_models_suffix: ' (+{count} more)'
-    usage_switch_model: '`/model <name>` — switch model'
-    usage_switch_provider: '`/model <name> --provider <slug>` — switch provider'
-    usage_persist: '`/model <name> --global` — persist'
+    error_prefix: 'Ndínóolní: {error}'
+    switched: Bee naʼanishígíí `{model}` yiiłtsʼą́ą́ʼ
+    provider_label: 'Bííhwiilʼaahí: {provider}'
+    context_label: 'Baa haneʼ: {tokens} tokens'
+    max_output_label: 'T''áá áhání ch''į́į́h: {tokens} token'
+    cost_label: 'Bą́ą́h ílı́į́: {cost}'
+    capabilities_label: 'Bee hólǫ́nii: {capabilities}'
+    prompt_caching_enabled: 'Prompt caching: bee hólǫ́'
+    warning_prefix: 'Baa áhwiiʼní: {warning}'
+    saved_global: config.yaml (`--global`) biyiʼ bee yisdéíłtsą́
+    session_only_hint: _(session tʼéiyá — `--global` yíníłʼįįh, tʼáá íiyisíí hólǫ́ǫ doo)_
+    current_label: 'Kʼadígíí: `{model}` {provider} bikááʼ'
+    current_tag: ' (kʼadígíí)'
+    more_models_suffix: ' (+{count} náánáłaʼ)'
+    usage_switch_model: '`/model <name>` — model łahgo ádíílííł'
+    usage_switch_provider: '`/model <name> --provider <slug>` — provider łahgo ádíílííł'
+    usage_persist: '`/model <name> --global` — tʼáá ákótʼée doo'
   agents:
-    header: 🤖 **Active Agents & Tasks**
-    active_agents: '**Active agents:** {count}'
-    this_chat: ' · this chat'
-    more: '... and {count} more'
-    running_processes: '**Running background processes:** {count}'
-    async_jobs: '**Gateway async jobs:** {count}'
-    none: No active agents or running tasks.
-    state_starting: starting
-    state_running: running
+    header: 🤖 **Naʼałkaahii yídaʼałkaahígíí dóó Nidaʼiilnish**
+    active_agents: '**Naʼałkaahii yídaʼałkaahígíí:** {count}'
+    this_chat: ' · díí naʼídíłkid'
+    more: '... dóó {count} náánáłaʼ'
+    running_processes: '**Nidaʼałnishígíí yikááʼ naʼałnish:** {count}'
+    async_jobs: '**Bichʼįʼ háʼááh naanish tʼáá íiyisíí:** {count}'
+    none: Naalnishii yisdáʼínílį́į́gíí dóó naanish yíyáa ádin.
+    state_starting: bíníshtaʼgo
+    state_running: yíyá
   approve:
-    no_pending: No pending command to approve.
-    once_singular: ✅ Command approved. The agent is resuming...
-    once_plural: ✅ Commands approved ({count} commands). The agent is resuming...
-    session_singular: ✅ Command approved (pattern approved for this session). The agent is resuming...
-    session_plural: ✅ Commands approved (pattern approved for this session) ({count} commands). The agent is resuming...
-    always_singular: ✅ Command approved (pattern approved permanently). The agent is resuming...
-    always_plural: ✅ Commands approved (pattern approved permanently) ({count} commands). The agent is resuming...
+    no_pending: Bééhózí hazʼą́ą́ʼ bíʼdíʼááł ádin.
+    once_singular: ✅ Bééhózí bíʼdíʼááł. Naalnishii náʼníshtaʼ...
+    once_plural: ✅ Bee ííłʼįįh yeeʼą́ą́h ({count} bee ííłʼįįh). Naalʼaʼí náádííłtą́ą́...
+    session_singular: ✅ Bee ííłʼįįh yeeʼą́ą́h (bee ákʼehgo díí naʼiidzah baa yeeʼą́ą́h). Naalʼaʼí náádííłtą́ą́...
+    session_plural: ✅ Bee ííłʼįįh yeeʼą́ą́h (bee ákʼehgo díí naʼiidzah baa yeeʼą́ą́h) ({count} bee ííłʼįįh). Naalʼaʼí náádííłtą́ą́...
+    always_singular: ✅ Bee ííłʼįįh yeeʼą́ą́h (bee ákʼehgo tʼáá hoolʼá baa yeeʼą́ą́h). Naalʼaʼí náádííłtą́ą́...
+    always_plural: ✅ Bee ííłʼįįh yeeʼą́ą́h (bee ákʼehgo tʼáá hoolʼá baa yeeʼą́ą́h) ({count} bee ííłʼįįh). Naalʼaʼí náádííłtą́ą́...
   background:
-    usage: 'Usage: /background <prompt>
+    usage: 'Bee chʼį́į́h: /background <prompt>
 
-      Example: /background Summarize the top HN stories today
+      Bee ákʼehgo: /background Díí jį́ HN haneʼ tʼáá áníiltsoí baa áchʼįʼíníłtaʼ
 
 
-      Runs the prompt in a separate session. You can keep chatting — the result will appear here when done.'
-    started: '🔄 Background task started: "{preview}"
+      Díí bee naʼníłʼą́ą́ tʼáá sahdii naʼiidzahgi yíłchʼąąh. Tʼáá hó baa yáłtiʼgo yíníłʼįįh — yidzaazgo díígi bee hóʼį́į́h doo.'
+    started: '🔄 Naanish bineʼdę́ę́ʼ hazhį́į́ʼ: "{preview}"
 
-      Task ID: {task_id}
+      Naanish ID: {task_id}
 
-      You can keep chatting — results will appear when done.'
+      Saad bee ńdaʼahootʼįįhgo tʼáá íiyisíí — naanish bee niłdzilgo, bee haneʼ dooleeł.'
   branch:
-    db_unavailable: Session database not available.
-    no_conversation: No conversation to branch — send a message first.
-    create_failed: 'Failed to create branch: {error}'
-    switch_failed: Branch created but failed to switch to it.
-    branched_one: '⑂ Branched to **{title}** ({count} message copied)
+    db_unavailable: Saad bee ńdaʼahootʼįįh database doo hólǫ́ǫ da.
+    no_conversation: Ałtsʼááł ádíílįįh doo haneʼ hólǫ́ǫ da — áłtsé haneʼ yíníłʼįįh.
+    create_failed: 'Ałtsʼááł łaʼ ádíílįįh doo bíighah da: {error}'
+    switch_failed: Ałtsʼááł łaʼ ádíílįįd, ndi baa naniná doo bíighah da.
+    branched_one: '⑂ Ałtsʼááł **{title}** baa naniná ({count} haneʼ bee naashchʼąąʼ)
 
-      Original: `{parent}`
+      Áłtsé: `{parent}`
 
-      Branch: `{new}`
+      Ałtsʼááł: `{new}`
 
-      Use `/resume` to switch back to the original.'
-    branched_many: '⑂ Branched to **{title}** ({count} messages copied)
+      `/resume` choidííłʼįįhgo áłtséego baa nanínáa doo.'
+    branched_many: '⑂ **{title}** góneʼ atsʼą́ą́ʼ ályaa ({count} haneʼ náádiilyaa)
 
-      Original: `{parent}`
+      Bíniʼdii: `{parent}`
 
-      Branch: `{new}`
+      Atsʼą́ą́ʼ: `{new}`
 
-      Use `/resume` to switch back to the original.'
+      Bíniʼdii yaa náádíínááł biniinaa `/resume` chohooʼį́.'
   commands:
-    usage: 'Usage: `/commands [page]`'
-    skill_header: '⚡ **Skill Commands**:'
-    default_desc: Skill command
-    none: No commands available.
-    header: 📚 **Commands** ({total} total, page {page}/{total_pages})
-    nav_prev: '`/commands {page}` ← prev'
-    nav_next: next → `/commands {page}`
-    out_of_range: _(Requested page {requested} was out of range, showing page {page}.)_
+    usage: 'Chohooʼį́: `/commands [page]`'
+    skill_header: '⚡ **Íhooʼááh bee hazʼą́ą́ʼ**:'
+    default_desc: Íhooʼááh bee hazʼą́ą́ʼ
+    none: Doo bee hazʼą́ą́ʼ hólǫ́ da.
+    header: 📚 **Bee hazʼą́ą́ʼ** ({total} tʼáá átʼé, {page}/{total_pages} naaltsoos)
+    nav_prev: '`/commands {page}` ← Tʼáá ákóó'
+    nav_next: Náás → `/commands {page}`
+    out_of_range: _(Naaltsoos {requested} bíníʼníłígíí doo bichʼįʼ da, naaltsoos {page} bee hwííníshtaʼ.)_
   compress:
-    not_enough: Not enough conversation to compress (need at least 4 messages).
-    no_provider: No provider configured -- cannot compress.
-    nothing_to_do: Nothing to compress yet (the transcript is still all protected context).
-    aggressive_unsupported: --aggressive is not supported; use '/compress here [N]' to keep only recent exchanges, or /undo to drop turns.
-    focus_line: 'Focus: "{topic}"'
-    summary_failed: ⚠️ Summary generation failed ({error}). {count} historical message(s) were removed and replaced with a placeholder; earlier context is no longer recoverable. Consider checking your auxiliary.compression model configuration.
-    aborted: ⚠️ Compression aborted ({error}). No messages were dropped — conversation is unchanged. Run /compress to retry, /reset for a clean session, or check your auxiliary.compression model configuration.
-    aux_failed: ℹ️ Configured compression model `{model}` failed ({error}). Recovered using your main model — context is intact — but you may want to check `auxiliary.compression.model` in config.yaml.
-    failed: 'Compression failed: {error}'
+    not_enough: Naʼachʼąąh doo bíighah da bee yichʼąąh (4 haneʼ bee hwiinítʼįįh).
+    no_provider: Doo bííhwiinítʼįįh bee hazʼą́ą́ da -- doo bee yichʼąąh da.
+    nothing_to_do: Tʼóó doo bee yichʼąąh da hádą́ą́ʼ (hanéʼ tʼáá ákótʼé bee hwíníłʼįįh).
+    aggressive_unsupported: --aggressive doo bich'į' ha'ínízingo át'é da; t'áá íídą́ą́' ałha' bee nída'ááhígíí t'éiyá daadzohgo biniiyé '/compress here [N]' chohooł, doodaii' /undo chohoołgo turns yits'ą́ą́h.
+    focus_line: 'Díníłtsʼą́ą́góó: "{topic}"'
+    summary_failed: ⚠️ Naaltsoos áłtsʼíísí ályaaígíí doo ádzaa da ({error}). {count} naaltsoos bee yaa'áhoot'įįhígíí nínááł dóó placeholder bee łahgo ályaa; t'áá íídą́ą́' hane' doo ha'doonééł da. Ní auxiliary.compression model bee hazʼą́ą́gíí nídíłʼį́į́ł.
+    aborted: ⚠️ Compression kʼééh diniih ({error}). Naaltsoos daatsʼi doo nínááł da — bich'į' yá'áhoot'įįhígíí tʼáá áłtsééjí átʼé. /compress chohoołgo áłtsʼíísígo ályaa, /reset chohoołgo ániidí session, doodaii' ní auxiliary.compression model bee hazʼą́ą́gíí nídíłʼį́į́ł.
+    aux_failed: ℹ️ Bee hazʼą́ą́gíí compression model `{model}` doo ádzaa da ({error}). Ní t'áá íiyisíí model chohoołgo ha'doonééł — context tʼáá ákótʼé — ndi `auxiliary.compression.model` config.yaml biyi' nídíłʼį́į́ł.
+    failed: 'Compression doo ádzaa da: {error}'
   debug:
-    upload_failed: '✗ Failed to upload debug report: {error}'
-    header: '**Debug report uploaded:**'
-    auto_delete: ⏱ Pastes will auto-delete in 6 hours.
-    full_logs_hint: For full log uploads, use `openamer debug share` from the CLI.
-    share_hint: Share these links with the OpenAmer team for support.
+    upload_failed: '✗ Doo deigo yiłʼįįh da debug haneʼ: {error}'
+    header: '**Debug haneʼ deigo yiłʼįįh:**'
+    auto_delete: ⏱ Paste tʼáá átʼéego 6 ahééʼáłtsʼíísí yiiʼ náhididleeh.
+    full_logs_hint: Log yiłʼįįh tʼáá átʼé biniyé, CLI bitsʼą́ą́ʼ `openamer debug share` chodeeshʼįįł.
+    share_hint: Díí links OpenAmer team yił bee hólneʼ, bíká anáłwoʼ.
   deny:
-    stale: ❌ Command denied (approval was stale).
-    no_pending: No pending command to deny.
-    denied_singular: ❌ Command denied.
-    denied_plural: ❌ Commands denied ({count} commands).
-    denied_reason_singular: '❌ Command denied. Reason relayed to the agent: "{reason}"'
-    denied_reason_plural: '❌ Commands denied ({count} commands). Reason relayed to the agent: "{reason}"'
+    stale: ❌ Command doo binanitʼaʼ da (chʼį́įdiitʼaah yę́ę nináháhá).
+    no_pending: Doo bee hazʼą́ą́ʼ da doo yinízin da.
+    denied_singular: ❌ Bee hazʼą́ą́ʼ doo yinízin da.
+    denied_plural: ❌ Bee hazʼą́ą́ʼ doo yinízin da ({count} bee hazʼą́ą́ʼ).
+    denied_reason_singular: '❌ Bee hazʼą́ą́ʼ doo yinízin da. Binahjįʼ agent baa yíníłʼįįh: "{reason}"'
+    denied_reason_plural: '❌ Bee hazʼą́ą́ʼ doo yinízin da ({count} bee hazʼą́ą́ʼ). Binahjįʼ agent baa yíníłʼįįh: "{reason}"'
   fast:
-    not_supported: ⚡ /fast is only available for OpenAI models that support Priority Processing.
-    status: '⚡ Priority Processing
+    not_supported: ⚡ /fast tʼéiyá OpenAI models Priority Processing yikʼehgo yikáʼínízinígíí bichʼįʼ bee hólǫ́.
+    status: '⚡ Áłtsé Bee Naʼanish
 
 
-      Current mode: `{mode}`
+      Kʼadí bee naʼanish: `{mode}`
 
 
-      _Usage:_ `/fast <normal|fast|status>`'
-    unknown_arg: '⚠️ Unknown argument: `{arg}`
+      _Bee ádíłʼįįh:_ `/fast <normal|fast|status>`'
+    unknown_arg: '⚠️ Argument doo bił bééhózin da: `{arg}`
 
 
-      **Valid options:** normal, fast, status'
-    saved: '⚡ ✓ Priority Processing: **{label}** (saved to config)
+      **Bee ádíílį́įgo:** normal, fast, status'
+    saved: '⚡ ✓ Áłtsé Bee Naʼanish: **{label}** (config biiʼ yisʼą́ą́)
 
-      _(takes effect on next message)_'
-    session_only: '⚡ ✓ Priority Processing: **{label}** (this session only)'
-    label_fast: FAST
-    label_normal: NORMAL
+      _(Ntłʼizhgo haneʼ bichʼįʼ bee hahoolzhiizh doo)_'
+    session_only: '⚡ ✓ Áłtsé Bee Naʼanish: **{label}** (tʼáá díí daʼahijigą́ą́h tʼéiyá)'
+    label_fast: HAAʼNIH
+    label_normal: TʼÁÁ ÁKÓTʼÉ
     status_fast: hahgo
     status_normal: tʼáá ákótʼéego
     picker_title: '⚡ **Áłtsé Bee Naʼanish**
@@ -421,12 +421,12 @@ gateway:
   status:
     header: 📊 **OpenAmer Gateway Hazʼą́**
     matrix_scope_header: '**Matrix Beehazʼą́:**'
-    matrix_scope_room: '  room: {room}'
-    matrix_scope_room_id: '  room_id: {room_id}'
-    matrix_scope_thread: '  thread_id: {thread_id}'
-    matrix_scope_mode: '  session_scope: {scope}'
-    matrix_scope_key: '  session_key: {session_key}'
-    session_id: '**Session ID:** `{session_id}`'
+    matrix_scope_room: '  hooghan: {room}'
+    matrix_scope_room_id: '  hooghan ID: {room_id}'
+    matrix_scope_thread: '  tłʼóół ID: {thread_id}'
+    matrix_scope_mode: '  naʼnitin bee hazʼą́: {scope}'
+    matrix_scope_key: '  naʼahóóhai bee ʼaʼáán: {session_key}'
+    session_id: '**Naʼahóóhai ID:** `{session_id}`'
     title: '**Bízhiʼ:** {title}'
     created: '**Ályaa:** {timestamp}'
     last_activity: '**Ałkʼidą́ą́ʼ naʼanish:** {timestamp}'
@@ -514,7 +514,7 @@ gateway:
     start_failed: '✗ Update doo yíníłtʼééh da: {error}'
     starting: 🧬 OpenAmer update yíníłtʼééh… progress éí kǫ́ǫ́gi nídíínłtįįł.
   usage:
-    rate_limits: ⏱️ **Rate Limits:** {state}
+    rate_limits: ⏱️ **Bee ídíłkid hazʼą́ą́:** {state}
     header_session: 📊 **Session Token bee chʼííʼá**
     label_model: 'Beehazʼą́: `{model}`'
     label_input_tokens: 'Beehʼííłkid token: {count}'

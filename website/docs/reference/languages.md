@@ -19,7 +19,7 @@ numbers below are measurements, not marketing.
 | ISO 639-1 two-letter codes covered | 184 |
 | Locales outside ISO 639-1 | `torbeski`, `zh-hant` |
 | Right-to-left locales | `ar`, `dv`, `fa`, `he`, `ku`, `ps`, `sd`, `ug`, `ur`, `yi` |
-| CLI catalogs at ≥90% translated | 174 of 186 |
+| CLI catalogs at ≥90% translated | 185 of 186 |
 | CLI catalogs at ≥50% translated | 185 of 186 |
 | Desktop catalogs at ≥50% translated | 185 of 186 |
 
@@ -53,7 +53,7 @@ A new language is done when its catalog differs from English, the desktop
 
 ## The full list
 
-Generated 2026-12-20 from the repository. RTL = right-to-left script.
+Generated 2026-12-22 from the repository. RTL = right-to-left script.
 
 | Code | Language | English | CLI | Desktop | Dir |
 |---|---|---|---|---|---|
@@ -82,7 +82,7 @@ Generated 2026-12-20 from the repository. RTL = right-to-left script.
 | `br` | Brezhoneg | Breton | 94% | 84% | LTR |
 | `bg` | Български | Bulgarian | 94% | 98% | LTR |
 | `my` | မြန်မာ | Burmese | 95% | 97% | LTR |
-| `ca` | Català | Catalan | 89% | 84% | LTR |
+| `ca` | Català | Catalan | 91% | 84% | LTR |
 | `ch` | Chamoru | Chamorro | 93% | 83% | LTR |
 | `ce` | Нохчийн | Chechen | 94% | 96% | LTR |
 | `ny` | Chichewa | Chichewa | 95% | 84% | LTR |
@@ -107,11 +107,11 @@ Generated 2026-12-20 from the repository. RTL = right-to-left script.
 | `fr` | Français | French | 96% | 74% | LTR |
 | `ff` | Fulfulde | Fulah | 94% | 92% | LTR |
 | `gl` | Galego | Galician | 93% | 97% | LTR |
-| `lg` | Luganda | Ganda | 74% | 81% | LTR |
+| `lg` | Luganda | Ganda | 95% | 81% | LTR |
 | `ka` | ქართული | Georgian | 95% | 97% | LTR |
 | `de` | Deutsch | German | 95% | 97% | LTR |
 | `el` | Ελληνικά | Greek | 95% | 91% | LTR |
-| `gn` | Avañe\'ẽ | Guarani | 90% | 84% | LTR |
+| `gn` | Avañe\'ẽ | Guarani | 94% | 84% | LTR |
 | `gu` | ગુજરાતી | Gujarati | 95% | 97% | LTR |
 | `ht` | Kreyòl ayisyen | Haitian Creole | 93% | 75% | LTR |
 | `ha` | Hausa | Hausa | 93% | 87% | LTR |
@@ -151,25 +151,25 @@ Generated 2026-12-20 from the repository. RTL = right-to-left script.
 | `la` | Latina | Latin | 95% | 97% | LTR |
 | `lv` | Latviešu | Latvian | 94% | 98% | LTR |
 | `li` | Limburgish | Limburgish | 92% | 83% | LTR |
-| `ln` | Lingála | Lingala | 89% | 87% | LTR |
+| `ln` | Lingála | Lingala | 96% | 87% | LTR |
 | `lt` | Lietuvių | Lithuanian | 94% | 89% | LTR |
-| `lu` | Tshiluba | Luba-Katanga | 80% | 76% | LTR |
+| `lu` | Tshiluba | Luba-Katanga | 96% | 76% | LTR |
 | `lb` | Lëtzebuergesch | Luxembourgish | 93% | 79% | LTR |
-| `mk` | Македонски | Macedonian | 74% | 97% | LTR |
+| `mk` | Македонски | Macedonian | 96% | 97% | LTR |
 | `mg` | Malagasy | Malagasy | 94% | 84% | LTR |
 | `ms` | Bahasa Melayu | Malay | 92% | 96% | LTR |
-| `ml` | മലയാളം | Malayalam | 75% | 97% | LTR |
+| `ml` | മലയാളം | Malayalam | 96% | 97% | LTR |
 | `mt` | Malti | Maltese | 95% | 80% | LTR |
 | `gv` | Manx | Manx | 93% | 78% | LTR |
-| `mi` | Te Reo Māori | Maori | 86% | 97% | LTR |
+| `mi` | Te Reo Māori | Maori | 95% | 97% | LTR |
 | `mr` | मराठी | Marathi | 94% | 97% | LTR |
-| `mh` | Kajin M̧ajeļ | Marshallese | 79% | 96% | LTR |
+| `mh` | Kajin M̧ajeļ | Marshallese | 95% | 96% | LTR |
 | `mn` | Монгол | Mongolian | 95% | 97% | LTR |
-| `na` | Dorerin Naoero | Nauru | 85% | 78% | LTR |
-| `nv` | Diné bizaad | Navajo | 64% | 90% | LTR |
+| `na` | Dorerin Naoero | Nauru | 93% | 78% | LTR |
+| `nv` | Diné bizaad | Navajo | 96% | 90% | LTR |
 | `ng` | Ndonga | Ndonga | 94% | 76% | LTR |
 | `ne` | नेपाली | Nepali | 94% | 97% | LTR |
-| `nd` | isiNdebele | North Ndebele | 70% | 97% | LTR |
+| `nd` | isiNdebele | North Ndebele | 96% | 97% | LTR |
 | `se` | Davvisámegiella | Northern Sami | 94% | 96% | LTR |
 | `no` | Norsk | Norwegian | 95% | 98% | LTR |
 | `nb` | Norwegian Bokmal | Norwegian Bokmal | 94% | 96% | LTR |
