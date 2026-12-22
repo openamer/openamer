@@ -209,7 +209,7 @@ export const dz = defineLocale({
   },
   keybinds: {
     title: 'ཀྱི་རྟག་མཐའ་ཐད་ལུག།',
-    subtitle: open => `Click a shortcut to rebind it · ${open} reopens this panel.`,
+    subtitle: open => `དེ་བསྐྱར་སྦྲེལ་འབད་ནི་ལུ་མགྱོགས་ལམ་ཅིག་ལ་ཀླིཀ་འབད། · ${open} གིས་པེ་ནལ་འདི་ཡང་ཕྱེ་ནི།`,
     search: 'ཐད་ལུག་ཙལ་དྲགས…',
     rebind: 'བསྡི་རྟག་བསྐྱོད།',
     reset: 'དར་མ་དང་བསྲེག་ཐབས།',
@@ -883,7 +883,7 @@ export const dz = defineLocale({
       moaDesc:
         'མིང་བཏགས་པའི་སྔོན་འགྲོ་བཟོ་བཅོས་ཏེ་ Mixture of Agents ལྷགས་གནས་ཀྱི་མདོན་གྱི་ནང་འོན་འགྱུར་སོགས་ཀྱིས་སྣང་། མཉམ་བསྡུས་པ་ནི་ལས་ཀྱི་མདོན་ཡིན་ཏེ་—ཁོ་ཡིན་ལས་ཀྱི་འཁོར་ལོའི་ཡང་དག་སོགས་འགྲོ་བཞུགས་ཤིང་འགྲོ་གསང་གི་ཆེད་ཤོས་ལྷགས་གནས་ཀྱིས་རྒྱག་འགྲོ་བསྟན།',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} ཟུར་ལས་འགན${count === 1 ? '' : 's'} (${names}) ད་དུང་${provider} ལུ་འཁོར་བཞིན་ཡོད། ཁྱོད་ཀྱི་གཙོ་བོའི་དཔེ་དབྱིབས་ལུ་མིན།`,
       otherProviders: 'འབྲེལ་མཐུད་གཞན་ཚུ',
       setDefault: 'གཞི་རྟེན་བཟོ་',
       addPreset: 'སྔོན་བཀོད་སྣོན་',

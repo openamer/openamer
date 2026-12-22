@@ -891,7 +891,7 @@ export const fr = defineLocale({
       moaDesc:
         "Configurez des préréglages nommés qui apparaissent comme des modèles sous le fournisseur Mixture of Agents. L'agrégateur est le modèle actif - il exécute chaque étape de la boucle d'outils et la majeure partie du coût d'exécution est facturée à son fournisseur.",
       staleAux: (count, names, provider) =>
-        `${count} tâche ${count === 1 ? 'tâche' : 'tâches'} (${names}) s'exécute toujours sur ${provider}, pas votre modèle principal.`,
+        `${count} tâche ${count === 1 ? 'tâche' : 'tâches'} (${names}) s’exécute toujours sur ${provider}, et non sur votre modèle principal.`,
       otherProviders: 'autres fournisseurs',
       setDefault: 'Définir par défaut',
       addPreset: 'Ajouter un préréglage',

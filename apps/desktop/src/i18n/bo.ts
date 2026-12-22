@@ -1061,7 +1061,7 @@ export const bo = defineLocale({
       action: 'OpenAmer སྒྲིག་འཛུགས་ཕྱིར་འཐེལ།',
       guiTitle: 'Chat GUI ཁོ་ན་སྒྲིག་འཛུགས་ཕྱིར་འཐེལ།',
       guiDesc: 'Desktop app འདི་ཕྱིར་འཐེལ། OpenAmer agent དང་, གསོ་རིམ་, མཉམ་འབྲེལ་བཅས་འདུག',
-      guiConsequence: 'the desktop Chat GUI (this app and its data)',
+      guiConsequence: 'ޑེស្ཀ་ཐོབ་ཅེའི་ Chat GUI (ལག་རྩལ་འདི་དང་དེའི་གནས་ཚུལ།)',
       liteTitle: 'Uninstall GUI + agent, keep my data',
       liteDesc: 'Remove the app and the OpenAmer agent, but keep config, chats, and secrets for a future reinstall.',
       liteConsequence: 'Chat GUI དང་ OpenAmer agent (config, chats, དང་ secrets ཉར་བཞག་ཡོད།)',

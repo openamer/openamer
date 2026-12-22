@@ -340,7 +340,7 @@ export const nl = defineLocale({
         chat: 'Chat en antwoorden',
         connect: 'Toegang en sleutels',
         behavior: 'Gedrag',
-        surface: 'Interface',
+        surface: 'Koppelvlak',
         system: 'Systeem'
       },
       appearanceViews: {
@@ -888,12 +888,12 @@ export const nl = defineLocale({
       moaDesc:
         'Configureer benoemde presets die verschijnen als modellen onder de Mixture of Agents-provider. De aggregator is het actieve model - hij voert elke stap van de tool-loop uit en het meeste van de runkosten wordt aan zijn provider gefactureerd.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} hulptaak${count === 1 ? '' : 's'} (${names}) draait nog steeds op ${provider}, niet op je hoofdmodel.`,
       otherProviders: 'andere providers',
       setDefault: 'Standaard instellen',
       addPreset: 'Preset toevoegen',
       addReference: 'Referentiemodel toevoegen',
-      aggregator: 'Aggregator'
+      aggregator: 'Verzamelaar'
     },
     providers: {
       connectAccount: 'Een account koppelen',
@@ -1148,7 +1148,7 @@ export const nl = defineLocale({
     provenance: {
       agent: 'Geleerd',
       bundled: 'Ingebouwd',
-      hub: 'Hub'
+      hub: 'Knooppunt'
     },
     emptyNoneFound: noun => `Geen ${noun} gevonden`,
     emptyNothingMatches: query => `Niets komt overeen met “${query}”.`,

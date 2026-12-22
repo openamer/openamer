@@ -2132,7 +2132,7 @@ export const za = defineLocale({
       },
       WHATSAPP_ENABLED: {
         label: 'Hai gij gyaeujlienz WhatsApp',
-        help: 'Set automatically by the toggle below. Leave alone unless you know you need it.'
+        help: 'Baihlaj cuenqgvanh cihdoeng cihdingh. Gaej guh de, dwgmbouj mwngz rox mwngz aeu de.'
       },
       WHATSAPP_MODE: {
         label: 'Yiengh gyaeujlienz'
@@ -2216,7 +2216,7 @@ export const za = defineLocale({
       discord: 'Discord',
       slack: 'Slack',
       email: 'Yinli',
-      github_comment: 'GitHub comment'
+      github_comment: 'Gangjvah GitHub'
     },
     search: 'Saeu gij gou lienjvangj...',
     loading: 'Cingq doeg gij gou lienjvangj...',
@@ -2309,7 +2309,7 @@ export const za = defineLocale({
     soulPlaceholder: mode => `Nih cwz system prompt / persona gyaj profile.
 Liu kongh baez ${mode} moengzcingz.`,
     soulPlaceholderCloned: 'Fuzhi',
-    saveSoul: 'Save SOUL.md',
+    saveSoul: 'Baujcunz SOUL.md',
     invalidName: hint => `Mingz bouxdwk. ${hint}`,
     renameTitle: 'Mboujmingz profile',
     renameDescPrefix: 'Mboujmingz gengsin profile directory cwz naek wrapper scripts gyaj ',
@@ -3194,7 +3194,7 @@ Liu kongh baez ${mode} moengzcingz.`,
     agents: 'Daihlij',
     artifacts: 'Doxgaiq',
     keybinds: 'Banqim duanhdau',
-    about: 'About OpenAmer',
+    about: 'Gvendaengz OpenAmer',
     search: 'Caz',
     language: '语言',
     theme: '主题',

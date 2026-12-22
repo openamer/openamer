@@ -705,7 +705,7 @@ export const ae = defineLocale({
       endpointUrl: 'Pāyān URL',
       defaultModel: 'Pauruua nimūna',
       apiKey: 'API kīlā',
-      useForNewChats: 'Use for new chats',
+      useForNewChats: 'Nava hamvacah rāy bara',
       discover: '𐬎𐬀𐬌𐬀𐬌𐬀𐬌 𐬎𐬀𐬌𐬀𐬌',
       newEndpoint: '𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
     },
