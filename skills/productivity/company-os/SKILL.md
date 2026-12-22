@@ -63,6 +63,24 @@ python $C list ./firma 2026-12-22         # sorted by due date, marks OVERDUE
   summary line `tasks: N, pending: N, overdue: N`.
 - Every command appends a hash-chained record; `audit` recomputes the chain.
 
+## department packs
+
+Each pack sits on this spine and calls `company.py` - no pack invents its own gate.
+
+| Pack | Skill | What it adds | Gate |
+|---|---|---|---|
+| #1 Sekretariat | `secretariat` | mail triage, slots, booking, ICS, reply drafts | invoice > role limit, drafts `--approval` |
+| #2 Fristen | (in `secretariat`) | `due` from "zahlbar bis", `draft` | reply needs another role |
+| #3 Buchhaltung | `buchhaltung` | `open`, `aging` buckets, dunning level 1/2 | `MAHN-*` forced approval, L2 needs L1 |
+| #4 Personal | `personal` | `hire`, `roster`, `leave` | leave request forced approval |
+| #5 Vertrieb | `vertrieb` | `lead`, `quote`, `stage`, `pipeline` | discount > 10 % forced approval |
+
+Tools that only produce a document (`docx`, `xlsx`, `pdf`, `ocr-and-documents`,
+`notion`, `airtable`, `powerpoint`, `maps`, `nano-pdf`) stay outside the spine: they
+decide nothing. `e-rechnung`, `bescheid-widerspruch`, `google-workspace` and
+`teams-meeting-pipeline` touch money, deadlines or third parties - file their result
+here with `task ... --approval --due` so the audit ledger holds the task id.
+
 ## verification
 
 - `python company.py audit <dir>` -> `chain OK` with the event count; a single
