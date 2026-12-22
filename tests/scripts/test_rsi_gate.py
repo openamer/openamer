@@ -119,3 +119,59 @@ def test_an_explicit_score_skips_the_harness(gate, monkeypatch, capsys):
     monkeypatch.setattr(gate, "_bench_run", boom)
     monkeypatch.setattr(sys, "argv", ["rsi_gate.py", "check", "--score", "0.891"])
     assert gate.main() == 0
+
+# --- median verdicts (2026-12-22 noise measurement) -------------------------
+#
+# Eight quick runs on the local instrument that day:
+#   0.632 0.596 0.689 0.847 0.650 0.650 0.663 0.624
+# single-run range 0.251, median 0.650; three-run medians never fell more than
+# 0.039 below their own peak. The cases below are those measured numbers.
+
+
+def test_item_set_luck_does_not_cry_regression(gate, monkeypatch, capsys):
+    gate.STATE.write_text(json.dumps(
+        {"best_ever": 0.65, "best_median": 0.65, "history": [0.650, 0.663]}), encoding="utf-8")
+    run = {"overall_accuracy": 0.624, "harness_ok": True, "unscored": 0, "scored_items": 38}
+    code, out = _check(gate, monkeypatch, run, capsys)
+    assert code == 0
+    assert out == {}
+    assert _state(gate)["history"] == [0.650, 0.663, 0.624]
+
+
+def test_a_lucky_draw_does_not_raise_the_record(gate, monkeypatch, capsys):
+    gate.STATE.write_text(json.dumps(
+        {"best_ever": 0.65, "best_median": 0.65, "history": [0.650, 0.663]}), encoding="utf-8")
+    run = {"overall_accuracy": 0.847, "harness_ok": True, "unscored": 0, "scored_items": 43}
+    code, out = _check(gate, monkeypatch, run, capsys)
+    assert code == 0
+    st = _state(gate)
+    assert st["best_median"] == pytest.approx(0.663)  # median(0.650, 0.663, 0.847)
+    assert st["best_ever"] == pytest.approx(0.663)    # not the raw 0.847 draw
+
+
+def test_one_unlucky_run_is_absorbed_by_the_median(gate, monkeypatch, capsys):
+    gate.STATE.write_text(json.dumps(
+        {"best_ever": 0.689, "best_median": 0.689, "history": [0.650, 0.650]}), encoding="utf-8")
+    run = {"overall_accuracy": 0.45, "harness_ok": True, "unscored": 0, "scored_items": 38}
+    code, out = _check(gate, monkeypatch, run, capsys)
+    assert code == 0
+    assert out == {}
+
+
+def test_two_low_runs_still_report_a_regression(gate, monkeypatch, capsys):
+    gate.STATE.write_text(json.dumps(
+        {"best_ever": 0.689, "best_median": 0.689, "history": [0.650, 0.470]}), encoding="utf-8")
+    run = {"overall_accuracy": 0.45, "harness_ok": True, "unscored": 0, "scored_items": 38}
+    code, out = _check(gate, monkeypatch, run, capsys)
+    assert code == 1
+    assert out["status"] == "regression"
+    assert out["now"] == pytest.approx(0.470)  # the median, not the 0.45 sample
+    assert out["delta"] == pytest.approx(-0.219, abs=1e-3)
+    assert out["history"] == [0.650, 0.470, 0.450]
+
+
+def test_history_keeps_only_the_last_three_runs(gate, monkeypatch, capsys):
+    gate.STATE.write_text(json.dumps({"best_ever": 0.65}), encoding="utf-8")
+    for score in (0.61, 0.62, 0.63, 0.64):
+        _check(gate, monkeypatch, {}, capsys, score=score)
+    assert _state(gate)["history"] == [0.62, 0.63, 0.64]

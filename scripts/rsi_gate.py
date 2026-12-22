@@ -52,6 +52,7 @@ SNAP_DIR = GATE_DIR / "snapshot"
 STATE = GATE_DIR / "state.json"
 
 DEFAULT_TOLERANCE = 0.09  # above the measured post-fix noise floor, see below
+HISTORY_LEN = 3  # runs per verdict: the median of three survives item-set luck
 
 # NOISE FLOOR, RE-MEASURED 2026-12-05 (second measurement; the first was wrong).
 #
@@ -76,6 +77,21 @@ DEFAULT_TOLERANCE = 0.09  # above the measured post-fix noise floor, see below
 # MAX_ITEM_EXPOSURES=2 / 23 items per run) before it is exhausted, so n is
 # small. Re-measure once the pool is replenished; a gate that never fires is as
 # useless as one that always does.
+#
+# THIRD MEASUREMENT, 2026-12-22, on the local instrument the gate now watches
+# (qwen3.5-4b-npu, item set rotates every run, 38-43 scored items):
+#   eight quick runs that day: 0.632 0.596 0.689 0.847 0.650 0.650 0.663 0.624
+#   -> single-run median 0.650, stdev 0.072, RANGE 0.251 (0.596 .. 0.847)
+#   -> the same day: 0.847 at 19:31, 0.650 at 19:34 (43 items each)
+# A single sample is therefore WORSE than the 0.09 tolerance -- the cron flagged
+# "regression" (best_ever 0.748 -> 0.596, delta -0.152) purely from item-set
+# luck, and 0.748 itself was one lucky draw from a 28-item run.
+# What IS stable is the median of three runs: over the same eight runs the
+# running three-run median never dropped more than 0.039 below its own peak
+# (0.689 -> 0.650), which is inside the 0.09 tolerance. So the gate now decides
+# on the MEDIAN of the last HISTORY_LEN comparable runs and only raises the
+# record from that median; one lucky run can no longer set a bar the next run is
+# blamed for missing, and one unlucky run can no longer cry regression.
 
 
 def _die(msg: str, code: int = 2) -> None:
@@ -151,15 +167,28 @@ def _sha(p: Path) -> str:
     return hashlib.sha256(p.read_bytes()).hexdigest()[:16]
 
 
-def cmd_check(args) -> int:
-    """Objective watchdog: benchmark vs. best-ever, silent while it holds.
+def _median(xs):
+    s = sorted(xs)
+    n = len(s)
+    return s[n // 2] if n % 2 else (s[n // 2 - 1] + s[n // 2]) / 2.0
 
-    This is what makes the score an OBJECTIVE rather than a log: a drop below the
-    best-ever (outside tolerance) is printed and exits non-zero, so the regression
-    is surfaced instead of silently recorded. Silent + exit 0 while holding.
+
+def cmd_check(args) -> int:
+    """Objective watchdog: benchmark vs. record, silent while it holds.
+
+    Decides on the MEDIAN of the last HISTORY_LEN comparable runs, not on one
+    sample: the measured single-run range on the local instrument is 0.251
+    (see the third noise measurement above), i.e. larger than the tolerance.
+    The record can only be raised by that median as well, so a lucky draw does
+    not create a bar the next honest run is then blamed for missing. A drop
+    below the record (outside tolerance) is printed and exits non-zero; silent
+    + exit 0 while holding.
     """
     st = _load_state() or {}
     best = float(st.get("best_ever", 0.0))
+    # Older state files carry only best_ever; it is the record until a median
+    # has been recorded.
+    best_median = float(st.get("best_median", best))
     tolerance = float(args.tolerance if args.tolerance is not None else st.get("tolerance", DEFAULT_TOLERANCE))
     if args.score is not None:
         now = float(args.score)
@@ -184,23 +213,37 @@ def cmd_check(args) -> int:
             return 2
         now = float(run.get("overall_accuracy", 0.0))
 
-    if now > best:
-        st["best_ever"] = now
+    history = [float(x) for x in (st.get("history") or [])]
+    history = (history + [now])[-HISTORY_LEN:]
+    median = _median(history)
+    st["history"] = history
+    st["last_now"] = now
+
+    if median > best_median:
+        st["best_median"] = median
+        st["best_ever"] = max(best, median)  # never from a single sample
         _save_state(st)
         if args.verbose:
-            print(json.dumps({"ok": True, "action": "check", "status": "new_best", "now": now}, ensure_ascii=False))
+            print(json.dumps({"ok": True, "action": "check", "status": "new_best",
+                              "now": median, "last": now, "history": history},
+                             ensure_ascii=False))
         return 0
 
-    if now < best - tolerance:
+    if median < best_median - tolerance:
+        _save_state(st)
         print(json.dumps({"ok": True, "action": "check", "status": "regression",
-                          "best_ever": best, "now": now,
-                          "delta": round(now - best, 4), "tolerance": tolerance},
+                          "best_ever": best, "best_median": best_median,
+                          "now": median, "last": now, "history": history,
+                          "delta": round(median - best_median, 4),
+                          "tolerance": tolerance},
                          ensure_ascii=False))
         return 1
 
+    _save_state(st)
     if args.verbose:
         print(json.dumps({"ok": True, "action": "check", "status": "holding",
-                          "best_ever": best, "now": now}, ensure_ascii=False))
+                          "best_median": best_median, "now": median, "last": now,
+                          "history": history}, ensure_ascii=False))
     return 0
 
 
