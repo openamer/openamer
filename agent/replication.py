@@ -110,6 +110,26 @@ def state_path() -> Path:
     return replication_dir() / "state.json"
 
 
+def offsite_path() -> Path:
+    """Record of the last verified off-site replica (the second failure domain).
+
+    Written by ``scripts/replicate_offsite.py`` after it downloaded the sealed
+    object back and restored it. A record that exists but is stale is still
+    readable — the caller ages it, it is not silently dropped.
+    """
+    return replication_dir() / "offsite.json"
+
+
+def recovery_path() -> Path:
+    """Offline recovery package for the machine key, if one was created.
+
+    Without it the key lives on exactly one disk: a lost disk means the
+    off-site ciphertext cannot be opened, so replication exists but is not
+    recoverable. ``status()`` reports which of the two is the case.
+    """
+    return replication_dir() / "recovery.json"
+
+
 # ── keys ───────────────────────────────────────────────────────────────────────
 
 def _aead():
@@ -620,6 +640,10 @@ def status() -> dict:
         last = {}
     peers = load_peers()
     pushed = last.get("last_push") if isinstance(last.get("last_push"), dict) else {}
+    offsite = load_offsite()
+
+    def age(stamp: object) -> Optional[int]:
+        return round(time.time() - float(stamp)) if isinstance(stamp, (int, float)) else None
     return {
         "module": True,
         "key_present": key_path().exists(),
@@ -636,6 +660,30 @@ def status() -> dict:
         "last_push_peers": len(pushed.get("results") or []),
         "last_push_age_s": (
             round(time.time() - float(pushed["at"])) if isinstance(pushed.get("at"), (int, float)) else None
+        ),
+        # --- second failure domain (off-site replica) -------------------------
+        # A local disk and a remote Git host are two domains; a copy on the same
+        # disk is one. DIR-01 says "existence is redundant", so the domain count
+        # is reported instead of letting one verified local snapshot look like it.
+        "offsite_ok": bool(offsite.get("ok")),
+        "offsite_age_s": age(offsite.get("verified_at")),
+        "offsite_files": offsite.get("restored_files") or offsite.get("files") or 0,
+        "offsite_object": offsite.get("object"),
+        "offsite_domain": offsite.get("domain"),
+        "offsite_sha256": offsite.get("sha256"),
+        "failure_domains": 1 + (1 if offsite.get("ok") else 0),
+        # Without a recovery package the off-site ciphertext outlives this disk
+        # but nobody can open it — replicas that are not recoverable.
+        "key_recovery": "present" if recovery_path().exists() else "absent",
+        "offsite_last_error": (
+            offsite["last_failure"].get("error")
+            if isinstance(offsite.get("last_failure"), dict)
+            else None
+        ),
+        "offsite_last_failure_age_s": age(
+            (offsite.get("last_failure") or {}).get("at")
+            if isinstance(offsite.get("last_failure"), dict)
+            else None
         ),
     }
 
@@ -701,3 +749,41 @@ def _record_push(report: dict) -> None:
         os.replace(tmp, state_path())
     except OSError:
         pass
+
+
+# ── second failure domain (off-site replica) ───────────────────────────────────
+
+def load_offsite() -> Dict[str, object]:
+    """Last verified off-site replica record, or ``{}`` when none exists."""
+    try:
+        data = json.loads(offsite_path().read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    return data if isinstance(data, dict) else {}
+
+
+def record_offsite(report: dict) -> dict:
+    """Merge one off-site verification result into ``offsite.json``.
+
+    Only a verified round trip replaces the success fields; a failure is kept
+    beside them so a broken replica schedule cannot hide behind the last good
+    timestamp. ``verified_at`` is stamped here, from the clock of the machine
+    that actually unsealed the object — not from the caller's claim.
+    """
+    current = load_offsite()
+    now = time.time()
+    if report.get("ok"):
+        current.update({k: v for k, v in report.items() if k != "error"})
+        current["ok"] = True
+        current["verified_at"] = now
+        current.pop("last_failure", None)
+    else:
+        current["last_failure"] = {"at": now, "error": str(report.get("error") or "unknown")[:300]}
+    try:
+        replication_dir().mkdir(parents=True, exist_ok=True)
+        tmp = offsite_path().with_suffix(".json.tmp")
+        tmp.write_text(json.dumps(current, indent=2), encoding="utf-8")
+        os.replace(tmp, offsite_path())
+    except OSError:
+        pass
+    return current

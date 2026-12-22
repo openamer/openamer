@@ -144,6 +144,21 @@ def _cmd_replication(args) -> int:
 
 def _render_status(state: dict) -> str:
     age = state.get("last_selftest_age_s")
+    if state.get("offsite_ok"):
+        offsite = (
+            f"  off-site replica  VERIFIED {state.get('offsite_age_s')}s ago"
+            f" · {state.get('offsite_domain') or '?'}"
+            f" · {state.get('offsite_files')} files restored from the remote object"
+            f" · {state.get('offsite_object')}"
+        )
+    elif state.get("offsite_last_error"):
+        offsite = (
+            f"  off-site replica  FAILED {state.get('offsite_last_failure_age_s')}s ago: "
+            f"{state.get('offsite_last_error')}"
+        )
+    else:
+        offsite = "  off-site replica  none verified yet"
+    recovery = state.get("key_recovery", "absent")
     lines = [
         "replication (DIR-01)",
         f"  module            present",
@@ -155,8 +170,12 @@ def _render_status(state: dict) -> str:
             if state["last_selftest_ok"]
             else ""
         ),
+        f"  failure domains   {state.get('failure_domains', 1)} (this disk + off-site host)",
+        offsite,
+        f"  key recovery      {recovery}"
+        + ("" if recovery == "present" else "   <-- the off-site copy cannot be opened without this disk"),
         f"  peers             {state['peers']}"
-        + ("" if state["peers"] else "   <-- redundancy half unmeasured"),
+        + ("" if state["peers"] else "   <-- decentralised half: no second host"),
     ]
     return "\n".join(lines)
 

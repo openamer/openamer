@@ -295,12 +295,20 @@ def _probe_replication() -> Probe:
             values,
         )
     if state["last_selftest_ok"]:
-        return Probe(
-            PARTIAL,
+        detail = (
             f"{module}: sealed snapshot verified ({state['last_selftest_files']} files, "
-            f"{state['last_selftest_bytes']} B, {state['last_selftest_age_s']}s ago); peers=0",
-            values,
+            f"{state['last_selftest_bytes']} B, {state['last_selftest_age_s']}s ago)"
         )
+        if state.get("offsite_ok"):
+            detail += (
+                f"; off-site replica verified {state.get('offsite_age_s')}s ago in a second "
+                f"failure domain ({state.get('offsite_domain')}, "
+                f"{state.get('offsite_files')} files restored from the remote object)"
+            )
+        detail += f"; failure domains={state.get('failure_domains', 1)}; peers={state['peers']}"
+        if state.get("key_recovery") != "present":
+            detail += " (machine key has no recovery path: the off-site copy outlives this disk but cannot be opened without it)"
+        return Probe(PARTIAL, detail, values)
     return Probe(PARTIAL, f"{module} present; no verified snapshot yet; peers={state['peers']}", values)
 
 
