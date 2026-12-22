@@ -334,7 +334,7 @@ export const bo = defineLocale({
       notifications: 'བརྡ་ཤེས',
       plugins: 'སྦྱར་ཆས',
       groups: {
-        chat: 'Chat & answers',
+        chat: 'གླེང་མོལ་དང་ལན་གསོད།',
         connect: 'Access & keys',
         behavior: 'གོམ་པ་',
         surface: 'མཐོང་གསལ་',
@@ -1044,7 +1044,7 @@ export const bo = defineLocale({
       endpointUrl: 'མཐུད་མཐུད་ཁ་ཕྱོགས།',
       defaultModel: 'གོ་རིམ་དཔེ་མཚུན་',
       apiKey: 'API སྟེ',
-      useForNewChats: 'Use for new chats',
+      useForNewChats: 'གླེང་མོལ་གསར་པ་ལ་བེད་སྤྱོད་གཏོང་།',
       discover: 'མਾདེལ་རིགས་རྙེད་སྤྲོད་པ།',
       newEndpoint: 'མཐའ་མཚམས་གསར་པ།'
     },
@@ -1063,7 +1063,8 @@ export const bo = defineLocale({
       guiDesc: 'Desktop app འདི་ཕྱིར་འཐེལ། OpenAmer agent དང་, གསོ་རིམ་, མཉམ་འབྲེལ་བཅས་འདུག',
       guiConsequence: 'ޑེស្ཀ་ཐོབ་ཅེའི་ Chat GUI (ལག་རྩལ་འདི་དང་དེའི་གནས་ཚུལ།)',
       liteTitle: 'Uninstall GUI + agent, keep my data',
-      liteDesc: 'Remove the app and the OpenAmer agent, but keep config, chats, and secrets for a future reinstall.',
+      liteDesc:
+        'OpenAmer agent དང་ app སྤྲད་པར་གཏོར་། འོན་ཀྱང་མ་འོག་ཏུ་སྒྲིག་བཀོད་དང་གླེང་མོལ་། གསང་མིང་བཅས་ཉར་ཚགས་བྱོས།',
       liteConsequence: 'Chat GUI དང་ OpenAmer agent (config, chats, དང་ secrets ཉར་བཞག་ཡོད།)',
       fullTitle: 'ཡོངས་རྫོགས་ཕྱིར་འཐེལ།',
       fullDesc: 'Remove the app, the agent, and all user data - config, chats, scheduled jobs, secrets, logs.',
