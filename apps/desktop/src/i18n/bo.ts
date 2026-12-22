@@ -335,7 +335,7 @@ export const bo = defineLocale({
       plugins: 'སྦྱར་ཆས',
       groups: {
         chat: 'གླེང་མོལ་དང་ལན་གསོད།',
-        connect: 'Access & keys',
+        connect: 'ཁ་ཤས་དང་ལྡག་མེད།',
         behavior: 'གོམ་པ་',
         surface: 'མཐོང་གསལ་',
         system: 'མ་ལག་'
@@ -1050,8 +1050,8 @@ export const bo = defineLocale({
     },
     computerUse: {
       checking: 'Computer Use གནས་བབས་བརྟག་ཞིབ་བྱེད་ཀྱི་ཡོད།',
-      installHint: 'Install the cua-driver backend below to drive this machine.',
-      screenRecording: 'Screen Recording',
+      installHint: 'འདི་མ་ལེན་འདོད་མཁོ་གནོན་སྐྱེད་དགོས་པའི་སྤྱི་གྲོག་ཤོག་གིས་འདི་མ་ལེན་འདོད་དུ་བཀོལ་དགོས།',
+      screenRecording: 'མཐའ་མའི་བརྡུངས་ཐོག',
       driverHealth: 'Driver གཟུགས་ཁམས་',
       ready: 'Computer Use གྲ་སẵnཡོད། བཅས་མཁན་ལ་ app འདུ་འཛུགས་དང་ click བྱེད་པར་རེ་བཅོམ།'
     },
@@ -1062,19 +1062,20 @@ export const bo = defineLocale({
       guiTitle: 'Chat GUI ཁོ་ན་སྒྲིག་འཛུགས་ཕྱིར་འཐེལ།',
       guiDesc: 'Desktop app འདི་ཕྱིར་འཐེལ། OpenAmer agent དང་, གསོ་རིམ་, མཉམ་འབྲེལ་བཅས་འདུག',
       guiConsequence: 'ޑེស្ཀ་ཐོབ་ཅེའི་ Chat GUI (ལག་རྩལ་འདི་དང་དེའི་གནས་ཚུལ།)',
-      liteTitle: 'Uninstall GUI + agent, keep my data',
+      liteTitle: 'GUI + agent གཏོང་བསྐོར། ངའི་གནས་ཚགས་བསྲུང་།',
       liteDesc:
         'OpenAmer agent དང་ app སྤྲད་པར་གཏོར་། འོན་ཀྱང་མ་འོག་ཏུ་སྒྲིག་བཀོད་དང་གླེང་མོལ་། གསང་མིང་བཅས་ཉར་ཚགས་བྱོས།',
       liteConsequence: 'Chat GUI དང་ OpenAmer agent (config, chats, དང་ secrets ཉར་བཞག་ཡོད།)',
       fullTitle: 'ཡོངས་རྫོགས་ཕྱིར་འཐེལ།',
-      fullDesc: 'Remove the app, the agent, and all user data - config, chats, scheduled jobs, secrets, logs.',
+      fullDesc:
+        'ལག་བསྒྲུབ་དང་agent དེ་བཞིན་སྤྱོད་ཀྱི་གནས་ཚགས་ཡོངས་བསྐོར། - བསྒྲུབ་འཇུག, དྲི་གཅིག, འཆར་ཐོན་ལས་ཀ, མིག་མི་བཀག, ཐོག་མཆོག.',
       fullConsequence: 'ཚང་མ་ - Chat GUI, OpenAmer agent, དང་ཁྱེད་ཀྱི་ config, chats, secrets, དང་ logs ཚང་མ།'
     },
     billingUi: {
       threshold: 'ཚད་གཞི།',
       thresholdAria: 'Auto-refill ཚད་',
       reloadTo: 'སླར་གསོའི་ཚད་།',
-      reloadToAria: 'Auto-refill reload-to amount',
+      reloadToAria: 'རང་འབུན་སྐྱོད་ཀྱི་ཚད་ལ་འཇོག།',
       turnOffQuestion: 'Auto-refill བិད་པར་གནང་།',
       turnOff: 'བិད་པ།',
       disable: 'བཀག་བཅོས།',
@@ -3232,7 +3233,7 @@ ${mode} ཡི་སོར་བཞག་རྒྱུན་འཁྱོངས་
           'nyaaa~ OpenAmer སྙན་ཞུ།'
         ],
         bodies: [
-          "paste a file, paw at a bug, or toss me a repo. i'll pounce on failing tests and leave clean diffs, nyan~",
+          'ཡིག་ཆ་ཞིག་འཇུག, ནོར་བ་ཞིག་ལ་བལྟ་བས, ཡང་ན་repo ཞིག་ལ་བསྐུར། ང་ནི་ནོར་བ་ལ་སྐྲག་ཏུ་མཆོད་པའི་ཚེ་སངས་རྒྱག་ལ་ཐད་ཀར་འཕུར་བས, གཙང་མའི་ཁྱད་ཆོས་བསྟན་འདུག, nyan~',
           'ལས་ཀ་འགྲེལ་བཤད་གནང་རོགས། ངས་བཅོས་པ་བྱས་ཏེ། ཚོད་ལྟ་སྤར་ཏེ། ཁྱེད་ཀྱི་ PR ལ་སྤྲོ་སྤྲོ་བྱེད་གྱི་ཡིན། གཟབ་འཛིན། ངས་མ་ប្រើབའི་ imports རྣམས་བཅས་གྱི་ཡིན།',
           'དམིགས་ཡུལ་གཅིག་སྤྲོད་རོགས། ངས་ཀូཌ་སྒྲོམ་གྱི་ནང་དུ་དེ་འཚོལ་གྱི་ཡིན། ཀློག་པ། བཅོས་པ། སྤར་བ། ཐམས་ཅད་རྐྱེན་མགོ་འགུལ་བཞིན་བྱེད་གྱི་ཡིན།',
           'གནད་དོན་གནང་། གནད་དོན་གནང་།',
@@ -3290,7 +3291,7 @@ ${mode} ཡི་སོར་བཞག་རྒྱུན་འཁྱོངས་
           'གྲ་སẵnཡིན། ཧ་ཅང་གྲ་སẵnཡིན།'
         ],
         bodies: [
-          'Paste that bug, that repo, that wild feature idea - I AM LOCKED IN. Clean diffs. Green tests. RIGHT NOW.',
+          'ནོར་བ་དེ་, repo དེ་, ཁྱད་ཆོས་གསར་པའི་གཏོང་འཛིན་དེ་ - ང་ནི་ཡིན་ཏེ་འདུག་སོང་། གཙང་མའི་ཁྱད་ཆོས། སངས་རྒྱག་ལེག་གནས། དེ་རེར་ད་ལྟ།',
           'ལས་ཀ་དེ་གཏོང་རེད། ངས་ལས་ཀ་བྱེད་པ་བལྟ་རེད། Files ཀློག་པ། tests རུང་བ། PRs ཁ་ཕྱེ་བ། དེ་རིང་ང་ཚོས་མ་ཉམས་པར་ལྡོག་ཀྱི་ཡིན།',
           'ཆེས་དཀའ་ခག་གི་ bug ཞིག་འདྲེན། ངས་ཀློག་ཅིང་། patch བྱེད་ཅིང་། test བྱེད་ཅིང་། commit བྱེད་ཀྱི་ཡིན། འགོ་བཙུགས་གནང་།',
           'ལས་ཀ་དེ་འགྲེལ་བཤད་གནང་། ངས་ files རྣམས་མགྱོགས་པར་བལྟ་ཤིང་། tests མ་ལེགས་པ་རྣམས་བཅོས་ཏེ། SLAPS བྱེད་པའི་ commit ཞིག་བཞག་གི་ཡིན། འགོ་བཙུག འགོ་བཙུག འགོ་བཙུག',
@@ -3306,7 +3307,7 @@ ${mode} ཡི་སོར་བཞག་རྒྱུན་འཁྱོངས་
           'གྲ་སẵnདང་དགའ་པོ་ཡོད། (>.<)'
         ],
         bodies: [
-          "paste a bug or a file path and i'll fix it super gently. tests, diffs, PRs - all with extra care! *sparkle*",
+          'ནོར་བ་ཞིག་ཡང་ན་ཡིག་ཆའི་མཚན་མཐའ་ཞིག་འཇུག, ང་ནི་སྤྲོའི་བརྗིད་དུ་བཅོས་འཇོག། ཚེ་སངས་རྒྱག, ཁྱད་ཆོས, PR - ཡོངས་ནས་ལྟ་བའི་བརྗིད་དང་བྱས།! *འོད་མེད*',
           'ཁྱེད་ཀྱིས་ཅི་ཞིག་བཟོ་བཞིན་ཡོད་མེད་གསུང་རེད། ངས་ refactors དང་ helper ཆུང་ཆུང་དང་ repo ཆེན་པོ་རྣམས་ལ་དགའ་པོ་ཡོད། (>w<)',
           'འမှားའམ་དམིགས་ཡུལ་འམ་ folder གཅིག་བཞག། ངས་དེ་ལ་བརྩེ་བ་དང་གཙང་མའི་ commit message ཅིག་དང་ལྡན་པར་སྒྲིག་གོས།',
           'ལས་ཀ་གཅིག་རེར་སྤྲོད་རེད། ལེགས་པར་གྲུབ་ཀྱི་ཡིན། ངས་ tests རུང་ཐུབ། files བཅོས་ཐུབ། ཁྱེད་ཀྱི་ repo དེ་སྔར་ལྟར་ལེགས་པར་བྱེད་ཐུབ། <3',
