@@ -1,6 +1,6 @@
 # ASI Core Deep-Dive: 5 Native Tools, One Heartbeat, and a Single-Node A2A Prototype
 
-> **Correction, measured 2026-12-20.** The subtitle, section numbers and A2A claims below were corrected on 2026-12-20: heartbeat holds **14** subsystems, cron fleet is **175 jobs, 100 enabled**, capability audit is **26 of 28 working** (1 partial, 0 broken, 1 blocked), and the A2A transport is a **single-node prototype**. The 84-cron and 10-subsystem figures describe September 2026.
+> **Correction, measured 2026-12-22.** The subtitle, section numbers and A2A claims below were corrected: heartbeat holds **14** subsystems, cron fleet is **175 jobs, 100 enabled**, capability audit is **25 of 28 working** (2 partial, 0 broken, 1 blocked), and the A2A transport is a **single-node prototype**. The 84-cron and 10-subsystem figures describe September 2026.
 
 *Why OpenAmer's agent architecture dropped cron jobs for a heartbeat — and gave every instance a voice.*
 
@@ -35,7 +35,7 @@ A signed peer card and a transport exist; measured 2026-12-20 the peer set holds
 - Instances advertise capabilities and state over the mesh
 - Tasks route to the instance best suited for them (GPU vs. laptop)
 - Shared learnings propagate: what one instance learns, all can use
-- Capability audit (capability_inventory.json, measured 2026-12-20): 26 of 28 working — 1 partial, 0 broken, 1 blocked
+- Capability audit (capability_inventory.json, measured 2026-12-22): 25 of 28 working — 2 partial, 0 broken, 1 blocked
 
 Try it locally:
 
