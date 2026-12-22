@@ -223,12 +223,40 @@ def cmd_draft(company, maildir, filename, author="chef"):
     return 0
 
 
+def cmd_import_imap(company, folder, outdir, limit="50"):
+    host = os.environ.get("IMAP_HOST")
+    user = os.environ.get("IMAP_USER")
+    password = os.environ.get("IMAP_PASS")
+    if not (host and user and password):
+        print("no IMAP credentials: set IMAP_HOST, IMAP_USER, IMAP_PASS (nothing was contacted)")
+        return 2
+    import imaplib
+    os.makedirs(outdir, exist_ok=True)
+    box = imaplib.IMAP4_SSL(host)
+    box.login(user, password)
+    box.select(folder, readonly=True)
+    _typ, data = box.search(None, "ALL")
+    ids = data[0].split()[-int(limit):]
+    n = 0
+    for i in ids:
+        _typ, msg = box.fetch(i, "(RFC822)")
+        raw = msg[0][1]
+        with open(os.path.join(outdir, "imap-%s.eml" % i.decode()), "wb") as fh:
+            fh.write(raw)
+        n += 1
+    box.logout()
+    spine().audit_append(company, "imap_import", {"folder": folder, "mails": n})
+    print("imported %d mails -> %s" % (n, outdir))
+    return 0
+
+
 USAGE = __doc__ + """
   triage <company> <maildir> [role]        classify *.eml, create gated tasks
   slots <company> <YYYY-MM-DD> <minutes>   free slots 09:00-17:00
   book <company> <YYYY-MM-DD> <HH:MM> <minutes> <title>
   ics <company> <out.ics>                  export the calendar
   draft <company> <maildir> <file.eml> [role]  reply draft as an approval-gated task
+  import-imap <company> <folder> <outdir> [limit]  fetch *.eml via IMAP_HOST/IMAP_USER/IMAP_PASS
 """
 
 
@@ -248,6 +276,11 @@ def main(argv):
         return cmd_book(company, argv[3], argv[4], argv[5], " ".join(argv[6:]))
     if cmd == "ics":
         return cmd_ics(company, argv[3])
+    if cmd == "import-imap":
+        if len(argv) < 5:
+            print(USAGE)
+            return 2
+        return cmd_import_imap(company, argv[3], argv[4], argv[5] if len(argv) > 5 else "50")
     if cmd == "draft":
         if len(argv) < 5:
             print(USAGE)
