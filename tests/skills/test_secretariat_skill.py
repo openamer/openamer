@@ -115,3 +115,58 @@ def test_invoice_due_date_is_tracked(tmp_path: Path) -> None:
     r = run(SPINE, "list", comp, "2026-12-31")
     assert "OVERDUE" in r.stdout and "tasks: 1, pending: 1" in r.stdout
     assert "chain OK" in run(SPINE, "audit", comp).stdout
+
+
+def test_import_imap_refuses_without_credentials(tmp_path: Path, monkeypatch) -> None:
+    comp, _ = ws(tmp_path)
+    for k in ("IMAP_HOST", "IMAP_USER", "IMAP_PASS"):
+        monkeypatch.delenv(k, raising=False)
+    r = run(CLI, "import-imap", comp, "INBOX", str(tmp_path / "dl"))
+    assert r.returncode == 2 and "no IMAP credentials" in r.stdout
+    assert not (tmp_path / "dl").exists()
+
+
+def test_import_imap_writes_eml_with_fake_server(tmp_path: Path, monkeypatch) -> None:
+    import importlib.util
+    import types
+
+    comp, inbox = ws(tmp_path)
+    raw = b"From: kunde@example.com\nSubject: Rechnung 9\n\nRechnung ueber 90,00 EUR, zahlbar bis 2027-01-15.\n"
+    calls = {}
+
+    class FakeBox:
+        def __init__(self, host):
+            calls["host"] = host
+
+        def login(self, u, p):
+            calls["login"] = (u, p)
+
+        def select(self, folder, readonly=False):
+            calls["folder"] = (folder, readonly)
+
+        def search(self, charset, crit):
+            return "OK", [b"1 2"]
+
+        def fetch(self, i, spec):
+            return "OK", [(b"1 (RFC822)", raw)]
+
+        def logout(self):
+            calls["logout"] = True
+
+    fake = types.SimpleNamespace(IMAP4_SSL=FakeBox)
+    monkeypatch.setitem(sys.modules, "imaplib", fake)
+    monkeypatch.setenv("IMAP_HOST", "imap.example.com")
+    monkeypatch.setenv("IMAP_USER", "u")
+    monkeypatch.setenv("IMAP_PASS", "p")
+    spec = importlib.util.spec_from_file_location("secretariat_mod", CLI)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    out = tmp_path / "dl"
+    assert mod.cmd_import_imap(comp, "INBOX", str(out), "10") == 0
+    assert sorted(p.name for p in out.iterdir()) == ["imap-1.eml", "imap-2.eml"]
+    assert calls["host"] == "imap.example.com" and calls["folder"] == ("INBOX", True)
+    assert calls["logout"] is True
+    # the downloaded mails are triageable
+    assert run(CLI, "triage", comp, str(out), "buchhaltung").returncode == 0
+    assert run(CLI, "draft", comp, str(out), "imap-1.eml", "chef").returncode == 0
+    assert "chain OK" in run(SPINE, "audit", comp).stdout

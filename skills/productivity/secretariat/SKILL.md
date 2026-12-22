@@ -26,8 +26,9 @@ No network, no credentials, stdlib only.
 
 - "Sort my inbox", "Sekretariat", "Posteingang triagieren", "Termin vorschlagen".
 - A mailbox export (`*.eml`) must become tasks a second role has to approve.
-- Not for: sending mail, IMAP login, or anything that needs a real mail account
-  (use `google-workspace` for that); not for invoices themselves (use `e-rechnung`).
+- Not for: sending mail (there is no send path, by design) or anything that needs a
+  real mail account beyond read-only IMAPS; not for invoices themselves (use
+  `e-rechnung`).
 
 ## setup
 
@@ -44,6 +45,7 @@ python $S slots ./firma 2026-12-23 30
 python $S book ./firma 2026-12-23 10:00 30 "Besprechung Kunde"
 python $S ics ./firma ./firma/kalender.ics
 python $S draft ./firma ./inbox a1.eml chef
+IMAP_HOST=imap.example.com IMAP_USER=u IMAP_PASS=... python $S import-imap ./firma INBOX ./inbox 50
 ```
 
 ## usage
@@ -60,6 +62,10 @@ python $S draft ./firma ./inbox a1.eml chef
   `minutes` without overlapping a booked event.
 - `book` refuses an overlap with exit 4 and writes the booking plus an audit record.
 - `ics` exports the calendar as a plain `VCALENDAR` (local times, no timezone).
+- `import-imap` reads the last N mails of a folder over IMAPS and writes them as
+  `imap-<n>.eml` into a directory, so `triage` runs on them unchanged. Credentials
+  come from `IMAP_HOST`, `IMAP_USER`, `IMAP_PASS`; missing ones make it refuse
+  (exit 2) without opening a connection. It is read-only (`select(..., readonly=True)`).
 - Every command that changes state appends to the spine's `audit.jsonl`.
 
 ## verification
@@ -68,6 +74,8 @@ python $S draft ./firma ./inbox a1.eml chef
 - An invoice of 4800 EUR under a 500 EUR role limit must print `pending_approval`.
 - `book` twice in the same slot -> second call exit 4 and `slot busy`.
 - `ics` output must contain one `BEGIN:VEVENT` per booked event.
+- `import-imap` without credentials -> exit 2 and no connection attempt; with a fake
+  IMAP server it writes one `.eml` per fetched message.
 - A draft for a mail the same role wrote must be refused by `approve` (exit 3).
 
 ## pitfalls
