@@ -23,13 +23,14 @@ SKILL_DIR = Path(__file__).resolve().parents[2] / "skills" / "media" / "youtube-
 SCRIPT = SKILL_DIR / "scripts" / "check_audio_language.py"
 
 SECTIONS = (
-    "Overview",
-    "When to use",
-    "Installation",
-    "Usage",
-    "Verification",
-    "Pitfalls",
-    "Troubleshooting",
+    "overview",
+    "when to use",
+    "setup",
+    "installation",
+    "usage",
+    "verification",
+    "pitfalls",
+    "troubleshooting",
 )
 
 
@@ -84,3 +85,16 @@ def test_script_usage_path_is_dependency_free() -> None:
     )
     assert proc.returncode == 2
     assert "check_audio_language.py <file|url>" in proc.stdout
+
+
+def test_queue_script_and_references_ship() -> None:
+    queue = SKILL_DIR / "scripts" / "yt_queue.py"
+    assert queue.is_file()
+    py_compile.compile(str(queue), doraise=True)
+    for ref in ("yt-dlp-proof-recipes.md", "verified-german-audio.md"):
+        assert (SKILL_DIR / "references" / ref).is_file()
+
+
+def test_deliver_first_section_present(source: str) -> None:
+    # the lesson that cost 25 minutes of silence in the real session
+    assert "Deliver first, verify in the background" in source
