@@ -53,6 +53,8 @@ python $C approve ./firma T1 chef          # -> approved by chef
 python $C audit ./firma                    # -> audit: N events, chain OK
 python $C task ./firma T2 chef 0 "Antwort an Kunde" --approval --due 2026-12-30
 python $C list ./firma 2026-12-22         # sorted by due date, marks OVERDUE
+python $C report ./firma 2026-12-22       # one daily report across all packs
+python $C report ./firma 2026-12-22 --json
 ```
 
 - `task` above a role's limit lands in `pending_approval`; below it, `approved`.
@@ -62,6 +64,11 @@ python $C list ./firma 2026-12-22         # sorted by due date, marks OVERDUE
 - `list` prints every task by due date (undated last) with an `OVERDUE` marker and a
   summary line `tasks: N, pending: N, overdue: N`.
 - Every command appends a hash-chained record; `audit` recomputes the chain.
+- `report` is the chef's one-line-per-topic snapshot and is strictly read-only:
+  pending approvals, overdue tasks, open items with aging buckets (same numbers
+  `buchhaltung aging` prints), pipeline leads/value by stage, leave (pending and
+  who is out today), and the audit chain check. It never appends to the ledger.
+  Exit code 1 means the chain is BROKEN; the report still prints the numbers.
 
 ## department packs
 
@@ -83,6 +90,11 @@ here with `task ... --approval --due` so the audit ledger holds the task id.
 
 ## verification
 
+- `python company.py report <dir> 2026-12-22` -> `COMPANY REPORT <date> (<dir>)`
+  with `approvals pending: N`, `accounting open items: N, sum: X`, `pipeline
+  leads: N, open value: X`, `leave pending: N, on leave today: N` and the audit
+  line; `--json` prints the same numbers as a JSON object. The file bytes in the
+  workspace are identical before and after the call.
 - `python company.py audit <dir>` -> `chain OK` with the event count; a single
   edited byte in `audit.jsonl` -> `chain BROKEN at line N` and exit 1.
 - Self-approval must print `REFUSED: four-eyes rule` and exit 3.
