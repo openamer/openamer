@@ -178,11 +178,11 @@ export const ae = defineLocale({
         midnight: '𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀 𐬀𐬀𐬀',
         mono: '𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 — 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀',
         openamer: '𐬀𐬀𐬀 𐬀𐬀𐬀 𐬀𐬀𐬀 OpenAmer 𐬀𐬀𐬀',
-        'openamer-2026': 'Neutral greys, near-black actions, pill composer — the 2026 standard',
-        slate: 'Cool slate blue — focused developer theme'
+        'openamer-2026': 'Neitrali pelēkie toņi, gandrīz melnās darbības, pillu kompozitors — 2026. gada standarts',
+        slate: 'Vēsā tārkšņa zilā — fokusētā izstrādātāja tēma'
       },
-      themeSearchPlaceholder: 'Search your themes or the VS Code Marketplace…',
-      themeMarketplaceTag: 'From the VS Code Marketplace'
+      themeSearchPlaceholder: 'Meklējiet savas tēmas vai VS Code Marketplace…',
+      themeMarketplaceTag: 'No VS Code Marketplace'
     },
     about: {
       heading: 'OpenAmer stāna',
@@ -509,14 +509,14 @@ export const ae = defineLocale({
         }
       },
       moaDesc:
-        'Configure named presets that appear as models under the Mixture of Agents provider. The aggregator is the acting model - it runs every step of the tool loop and most of the run cost is billed to its provider.',
+        'Konfigurējiet nosauktos presetus, kas parādās kā modeļi pie Mixture of Agents piegādātāja. Agregators ir darbībā esošais modelis — tas izpilda katru rīku cilpas soli, un lielākā daļa izmaksas tiek rēķināta tā piegādātājam.',
       staleAux: (count, names, provider) =>
         `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
-      otherProviders: 'other providers',
-      setDefault: 'Set default',
-      addPreset: 'Add preset',
-      addReference: 'Add reference model',
-      aggregator: 'Aggregator'
+      otherProviders: 'citi piegādātāji',
+      setDefault: 'Iestatīt pēc noklusējuma',
+      addPreset: 'Pievienot presetu',
+      addReference: 'Pievienot atsauces modeli',
+      aggregator: 'Agregators'
     },
     providers: {
       connectAccount: 'Hamaēz ka kār',
@@ -676,7 +676,7 @@ export const ae = defineLocale({
       groups: {
         chat: 'Vāk ut̰ paitivāk',
         connect: 'Pairi.ai ut̰ kīlā',
-        behavior: 'Varəštā',
+        behavior: 'Behavior',
         surface: 'Ham.vāk',
         system: 'Hāmōxti'
       },
@@ -689,23 +689,23 @@ export const ae = defineLocale({
       modelViews: {
         main: 'Paouruua nimūna',
         fallback: 'Apara nimūna',
-        auxiliary: 'Ham.varəta nimūna',
+        auxiliary: 'Auxiliary models',
         subagents: 'Upa.kartār',
-        moa: 'Ham.varənā kartārān'
+        moa: 'Mixture of Agents'
       }
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
     customEndpoints: {
-      title: 'Xʷāsta apa.θβarəta',
-      delete: 'Nāš apa.θβarəta',
-      emptyTitle: 'Nōit xʷāsta apa.θβarəta',
-      emptyDesc: 'Ābar aδairi apa.θβarəta OpenAI-ham.varəta.',
+      title: 'Custom Endpoints',
+      delete: 'Delete endpoint',
+      emptyTitle: 'No custom endpoints',
+      emptyDesc: 'Add an OpenAI-compatible endpoint below.',
       providerId: 'Dātar ID',
-      endpointUrl: 'Apa.θβarəta URL',
+      endpointUrl: 'Endpoint URL',
       defaultModel: 'Pauruua nimūna',
       apiKey: 'API kīlā',
-      useForNewChats: 'Varətōi nava vāk',
+      useForNewChats: 'Use for new chats',
       discover: '𐬎𐬀𐬌𐬀𐬌𐬀𐬌 𐬎𐬀𐬌𐬀𐬌',
       newEndpoint: '𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
     },
@@ -911,7 +911,7 @@ export const ae = defineLocale({
     importedBadge: 'importēd kārxēr',
     resetToMine: 'apā mana map',
     subtitle: (nodes, clusters) => `${nodes} habilidades en ${clusters} categorías`,
-    importSuccess: nodes => `Loaded a map with ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`
+    importSuccess: nodes => `Māp mat ${nodes} ${nodes === 1 ? 'node' : 'nodes'} āpōxta.`
   },
   agents: {
     close: 'agents nidā',

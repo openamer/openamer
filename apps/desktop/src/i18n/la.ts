@@ -488,7 +488,7 @@ export const la = defineLocale({
         countCapped: (cap, total) => `Monens ${cap} ex ${total} — tange ad restringendum.`,
         count: n => `${n} animal domesticum${n === 1 ? '' : 's'}.`,
         uninstall: name => `Deinstallare ${name}`,
-        delete: name => `Delete ${name}`,
+        delete: name => `Dele ${name}`,
         deleteTitle: name => `Delere ${name}?`,
         rename: name => `Renominare ${name}`,
         exportPet: name => `Exportare ${name}`,
@@ -695,7 +695,8 @@ export const la = defineLocale({
         'Clavis hospitis MUTATA est ex quo novissime coniunctus es. Confirma hoc exspectatum esse, deinde ssh-keygen -R <host> exsequere et rursus coniunge.',
       modeTitle: 'Modus connexionis',
       localTitle: 'Porta localis',
-      localDesc: 'Start a private OpenAmer backend on localhost. This is the default and works offline.',
+      localDesc:
+        'Incipe systema posticum privatum OpenAmer in localhost. Hoc est praedefinitum et sine interrete operatur.',
       inheritTitle: 'Utere porta praedefinita',
       inheritDesc: 'Superpositionem huius profili elimina et utere connexione praedefinita.',
       remoteTitle: 'Porta remota',
@@ -2181,7 +2182,7 @@ Deixe em branco para manter o padrão do ${mode}.`,
       codeReview: {
         label: 'Recensio codicis',
         description:
-          'Audit the current change for regressions, dropped edge cases, and missing tests.',
+          'Recense mutationem praesentem pro regressionibus, casibus limitaneis omissis et probationibus absentibus.',
         text: 'Hanc recensionem quaeso ut regressions, errores et probationes desideratas invenias.'
       },
       implementationPlan: {

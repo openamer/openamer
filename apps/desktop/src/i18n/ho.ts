@@ -859,11 +859,11 @@ export const ho = defineLocale({
         'Configure presets namuna models Mixture of Agents provider. Aggregator be model-ia — ia run every step tool loop be cost-ia go long provider.',
       staleAux: (count, names, provider) =>
         `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) run yet long ${provider}, be sanda main model.`,
-      otherProviders: 'other providers',
-      setDefault: 'Set default',
-      addPreset: 'Add preset',
-      addReference: 'Add reference model',
-      aggregator: 'Aggregator'
+      otherProviders: 'Provida ma haida',
+      setDefault: 'Atua default',
+      addPreset: 'Ada preset',
+      addReference: 'Ada referens model',
+      aggregator: 'Haboua tauna'
     },
     sessions: {
       clear: 'Sakar',
@@ -1010,8 +1010,8 @@ export const ho = defineLocale({
       delete: 'Endpoint ihua',
       emptyTitle: 'Endpoint bema lasi',
       emptyDesc: 'OpenAI idauna endpoint boho henuai.',
-      providerId: 'Provider ID',
-      endpointUrl: 'Endpoint URL',
+      providerId: 'Provida ID',
+      endpointUrl: "URL mbypu'i",
       defaultModel: 'Model hanai',
       apiKey: 'API ki',
       useForNewChats: 'Hereva matamata totona',

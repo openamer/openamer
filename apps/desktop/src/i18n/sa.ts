@@ -729,7 +729,7 @@ export const sa = defineLocale({
         'OpenAmer दूरस्थ होस्ट पर स्थापित नहीं है। इसे वहाँ स्थापित करें (`curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh`) अथवा OpenAmer का पथ निर्धारित करें।',
       sshErrPlatform:
         'असमर्थित दूरस्थ प्लेटफ़ॉर्म। OpenAmer Desktop SSH मोड Linux, macOS और Windows दूरस्थ होस्टों का समर्थन करता है।',
-      sshErrTimeout: 'SSH connection timed out. The host may be unreachable or asleep.',
+      sshErrTimeout: 'SSH-संयोजनस्य समयसीमा अतिक्रान्ता। होस्ट् अगम्यः अथवा सुप्तः स्यात्।',
       sshErrUpdateRequired: 'Desktop SSH से संपर्क करने से पहले दूरस्थ होस्ट पर OpenAmer अद्यतन करें।',
       sshErrUnknown: 'SSH संपर्क विफल रहा।',
       profileConnection: profile =>

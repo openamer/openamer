@@ -876,7 +876,7 @@ export const ee = defineLocale({
       setDefault: 'Ðe default',
       addPreset: 'Kpe preset',
       addReference: 'Kpe reference model',
-      aggregator: 'Aggregator'
+      aggregator: 'Nuƒoƒula'
     },
     providers: {
       connectAccount: 'Te ɖe akɔnta ŋu',
@@ -1031,14 +1031,14 @@ export const ee = defineLocale({
     computerUse: {
       checking: 'Le kpɔkpɔ Computer Use status...',
       installHint: 'Kpɔ cua-driver backend le yome be naèakpɔ machine sia kpɔ.',
-      screenRecording: 'Screen Recording',
+      screenRecording: 'Nukpɔƒe nuŋlɔɖi',
       driverHealth: 'Driver dzidzedze',
       ready: 'Computer Use avɔ̃. Gbia agent wòaɖe app ɖe kpɔ eye wòakliko.'
     },
     uninstall: {
-      dangerZone: 'Danger zone',
+      dangerZone: 'Afɔku nutome',
       confirm: 'Kpɔ uninstall kpɔ',
-      action: 'Uninstall OpenAmer',
+      action: 'Ɖe OpenAmer ɖa',
       guiTitle: 'Uninstall Chat GUI ɖeka',
       guiDesc: 'Kpɔ desktop app sia kpɔ. OpenAmer agent, wò config, kple chatwo nɔm.',
       guiConsequence: 'desktop Chat GUI (app sia kple eya ƒe data)',
@@ -1051,10 +1051,10 @@ export const ee = defineLocale({
       fullConsequence: 'NU KATÃ - Chat GUI, OpenAmer agent, kple wò config, chatwo, secrets, kple logs katã'
     },
     billingUi: {
-      threshold: 'Threshold',
-      thresholdAria: 'Auto-refill threshold',
+      threshold: 'Se',
+      thresholdAria: 'Eɖokuiyɔyɔ ɖe eme ƒe se',
       reloadTo: 'Reload na',
-      reloadToAria: 'Auto-refill reload-to amount',
+      reloadToAria: 'Eɖokuiyɔyɔ ɖe eme ƒe home si gbɔ woyɔe ɖe eme',
       turnOffQuestion: 'Ðe auto-refill ɖe?',
       turnOff: 'Ðe ɖe',
       disable: 'Ðe dzo',
@@ -1075,7 +1075,7 @@ export const ee = defineLocale({
       loadFailed: error => `Memory provider settings meɖo nu: ${error}`,
       retry: 'Kpɔ ɖe eme bubu',
       loading: 'Le loading memory provider settings...',
-      settingsTitle: label => `${label} settings`,
+      settingsTitle: label => `${label} ɖoɖowo`,
       pillSet: label => `Woɖo ${label}`,
       pillUnset: label => `Womeɖo ${label}`,
       fullConfig: 'Configa kaba…'

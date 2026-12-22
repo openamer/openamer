@@ -1086,7 +1086,7 @@ export const gl = defineLocale({
       scheduled: 'Programado',
       downgrade: 'Rebaixar',
       backToBilling: 'Volver á facturación',
-      plans: 'Plans',
+      plans: 'Planos',
       noPlans: 'Non hai plans dispoñibles para cambiar neste momento.',
       tryAgain: 'Téntao de novo'
     },

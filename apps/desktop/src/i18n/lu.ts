@@ -1463,7 +1463,7 @@ export const lu = defineLocale({
     web: {
       appFailedToBoot: 'Preview app kashindwa kutanguka',
       serverNotFound: 'Server ekafwana',
-      failedToLoad: 'Preview failed to load',
+      failedToLoad: 'Kumona kwakana kutwala',
       tryAgain: 'Luka again',
       restarting: 'OpenAmer iko restart...',
       askRestart: 'Somba OpenAmer arestarte server',

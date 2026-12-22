@@ -1342,7 +1342,7 @@ export const ce = defineLocale({
       installs: count => `${count} дӀахӀоттор`
     },
     settingsFields: 'Настройкаш полаш',
-    mcpServers: 'MCP servers',
+    mcpServers: 'MCP сервераш',
     archivedChats: 'Архивлан чаташ',
     sections: {
       maintenance: 'ХӀалхара',

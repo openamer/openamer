@@ -1092,7 +1092,7 @@ Wayqllayta qiyarichay ${mode} default qhipaq.`,
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'WhatsApp rikuchiyuq allow',
-        help: "Recommended. Comma-separated phone numbers or WhatsApp IDs."
+        help: "Yuyaychasqa. Kumawan t'aqisqa telefono yupaykuna utaq WhatsApp IDkuna."
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Wasi kanali sutin',

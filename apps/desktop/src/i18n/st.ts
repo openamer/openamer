@@ -166,7 +166,7 @@ export const st = defineLocale({
     gateway: {
       loading: 'Ho loading litlhopheng tsa seteishen...',
       unavailableTitle: 'Litlhopheng tsa seteishen li a fumaneha',
-      unavailableDesc: 'The desktop IPC bridge does not expose gateway settings.',
+      unavailableDesc: 'Borokho ba IPC ba desktop ha bo hlahise litlhophiso tsa gateway.',
       title: 'Kopano ea seteishen',
       envOverride: 'Tlhabelo ya env',
       intro:
@@ -354,8 +354,8 @@ export const st = defineLocale({
           label: 'MCP'
         },
         title_generation: {
-          label: 'Title gen',
-          hint: 'Session titles'
+          label: 'Tlhahiso ea sehlooho',
+          hint: 'Lihlooho tsa seshene'
         },
         curator: {
           label: 'Tlhokomedi',

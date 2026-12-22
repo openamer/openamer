@@ -495,7 +495,7 @@ export const gn = defineLocale({
       sshErrHostKey:
         'La clave de host cambió desde la última conexión. Verifique que sea esperado, luego ejecute ssh-keygen -R <host> y reconecte.',
       cloudOrgSelect: 'Ele',
-      cloudOrgChange: 'Change org',
+      cloudOrgChange: 'Emoambue organización',
       cloudLoadingAgents: 'Cargando sus agentes…',
       signOut: 'Desloguearse',
       authTitle: 'Autenticación',
@@ -954,7 +954,8 @@ export const gn = defineLocale({
       guiDesc: "Eipe'a ko desktop app. OpenAmer agent, re config ha chats opa oĩ.",
       guiConsequence: 'ko desktop Chat GUI (ko app ha ko datos)',
       liteTitle: "Eipe'a GUI + agent, eipy so'o che datos",
-      liteDesc: "Remove the app and the OpenAmer agent, but keep config, chats, and secrets for a future reinstall.",
+      liteDesc:
+        "Eipe'a aplicación ha agente OpenAmer, ha katu eñongatu configuración, ñomongeta ha secretos peteĩ reinstalación oútava peguarã.",
       liteConsequence: 'ko Chat GUI ha OpenAmer agent (config, chats ha secrets oĩkue)',
       fullTitle: "Eipe'a opa",
       fullDesc: "Eipe'a ko app, agent ha opa usuario datos - config, chats, ñe'ẽme ñemohenda, secrets, logs.",

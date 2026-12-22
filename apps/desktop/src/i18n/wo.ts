@@ -356,7 +356,7 @@ export const wo = defineLocale({
     plugins: {
       title: 'Li plugin desktop',
       blurb:
-        'UI extensions loaded into this app — bundled with the build, or dropped into the desktop-plugins folder (including ones OpenAmer writes). Disabling unloads a plugin live and survives restarts.',
+        "Extensions UI chargées ci app bi — packées avec le build, ou déposées dans le dossier desktop-plugins (y compris celles qu'OpenAmer écrit). La désactivation décharge un plugin en direct et le résultat survit aux redémarrages.",
       openFolder: 'Sàgg li fii plugins',
       rescan: 'Sëkanaat',
       reveal: 'Dugg ci manajë fii',
@@ -384,7 +384,7 @@ export const wo = defineLocale({
         },
         input: {
           label: 'Tidjité kan',
-          description: 'OpenAmer asked a question or needs a password or secret.'
+          description: 'OpenAmer a posé une question ou demande un mot de passe ou un secret.'
         },
         turnDone: {
           label: 'Jaawale raxas',
@@ -830,7 +830,7 @@ export const wo = defineLocale({
       change: 'Sos',
       autoUseMain: 'auto · chocket modèl principal',
       providerDefault: '(defaut fournisseur)',
-      fallbackAdd: 'Add fallback',
+      fallbackAdd: 'Ajouter un repli',
       fallbackEmpty: 'Amul modèl backup — modèl defalu lay chi dokhal.',
       notInCatalog: 'dokhal ci liste modèl fournisseur bi — lay fallback ci modèl backup.',
       tasks: {
@@ -904,7 +904,7 @@ export const wo = defineLocale({
       restored: 'Restauré',
       autoArchiveTitle: 'Archivé automatique chats inveter',
       autoArchiveDesc:
-        'Automatically archive chats you haven\'t touched in a while. Pinned chats are never archived, and nothing is deleted — archived chats just move here.',
+        "Archive automatiquement les chats que vous n'avez pas touchés depuis un moment. Les chats épinglés ne sont jamais archivés, et rien n'est supprimé — les chats archivés se déplacent juste ici.",
       autoArchiveDaysLabel: 'Archivé après',
       autoArchiveDaysUnit: 'Bës bu lexer',
       messages: count => `${count} ${count === 1 ? 'message' : 'messages'}`,
@@ -920,7 +920,7 @@ export const wo = defineLocale({
       selectedTitle: 'Fournisseur sélectionné',
       failedLoad: 'Échec du chargement de la configuration des outils',
       noProviderOptions: 'Toolset bi amul provider options — aktive ko te dina dox ak li nga am',
-      noProviders: 'No providers are available for this toolset right now.',
+      noProviders: "Aucun fournisseur n'est disponible pour ce jeu d'outils pour le moment.",
       ready: 'Niooy',
       needsSignIn: 'Sos dugg',
       needsSetup: 'Sos konfigurasi',
@@ -1159,8 +1159,8 @@ export const wo = defineLocale({
       policyAllow: 'Install biTracking',
       policyAsk: 'Seeka-ci bëy tekki Install',
       policyBlock: 'Install buTracking bu politika',
-      noFindings: 'No security findings.',
-      updateStarted: 'Updating installed skills...',
+      noFindings: 'Aucune constatation de sécurité.',
+      updateStarted: 'Mise à jour des compétences installées...',
       actionFailed: 'Aksion sëkill bi dox',
       actionLog: 'Nitali aksion',
       loadFailed: 'Skill hub bi dox tek chwii',
@@ -1435,7 +1435,8 @@ export const wo = defineLocale({
       backup: 'Sos backup',
       backupDesc: 'Kompress konfigurasiyon, souvenirs, habiletés ak sesyon',
       debugShare: 'Partage débogage',
-      debugShareDesc: 'Upload a redacted report + logs, get shareable links (auto-deletes in 6h)',
+      debugShareDesc:
+        'Chargez un rapport expurgé + les journaux, obtenez des liens partageables (suppression automatique après 6h)',
       debugShareRunning: 'Dépozit rapport débogage...',
       debugShareLinks: 'Liens de partage',
       debugShareFailed: 'Partage débogage échoué',
@@ -3122,7 +3123,7 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
     restore: 'Restor',
     closeRunningTitle: 'Ferme tab li di kene run?',
     closeRunningBody:
-      'This chat is still working (or waiting on your input). Closing the tab hides it — the session keeps its progress and can be reopened from the sidebar.',
+      "Ce chat est toujours en cours (ou attend votre saisie). Fermer l'onglet le masque — la session conserve sa progression et peut être rouverte depuis la barre latérale.",
     closeRunningConfirm: 'Ferme tab',
     closeOthers: 'Ferme yi lay',
     closeToRight: 'Ferme ci dirok',

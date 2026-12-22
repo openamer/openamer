@@ -3198,7 +3198,7 @@ export const ti = defineLocale({
       },
       hype: {
         headlines: [
-          "LET'S GOOOO! READY TO SHIP!",
+          'ንኺድ ደኣ! ንምስዳድ ዝተዳለና!',
           'OPENAMER ኦንላይን። LFG.',
           'ሓድሽ ክፍለ-ስርሐት፣ ዘይተዛመለ ዓወት',
           'ብምሉእነት ዝተዳለወ',

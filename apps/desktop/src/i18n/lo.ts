@@ -3338,7 +3338,7 @@ export const lo = defineLocale({
       },
       surfer: {
         headlines: [
-          "Yo dude, what's the task?",
+          'ເອີ້ ອ້າຍ, ໜ້າວຽກແມ່ນຫຍັງ?',
           'ທຸກຢ່າງພ້ອມແລ້ວ, ເລີ່ມຂຽນໂຄ້ດໄດ້',
           'ພ້ອມເຮັດວຽກຢູ່ທີ່ prompt',
           'ຍິນດີຊ່ວຍເຕັມທີ່, ເກົລ',

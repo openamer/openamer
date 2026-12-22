@@ -319,7 +319,7 @@ export const io = defineLocale({
       moaDesc:
         'Configurez preseti nominata qua aparas como modeli sub la provider Mixture of Agents. La agregatoro es la modelo agante — ita executa omne pašo del tool-loop e la plu multa parto del kosto del runo es fakturigata a lua provider.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} auxiliara tasko${count === 1 ? '' : 's'} (${names}) ankore exekutas sur ${provider}, ne sur vua chefa modelo.`,
       otherProviders: 'altri provideri',
       setDefault: 'Fixa komo default',
       addPreset: 'Adjunge preset',
@@ -776,12 +776,12 @@ export const io = defineLocale({
       tryAgain: 'Probar di novo'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `Parametri dil provizanto di memoro faliis kargar: ${error}`,
       retry: 'Reprobar',
       loading: 'Loadanta la agordoj di la memoroprovizoro...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `Agordi di ${label}`,
+      pillSet: label => `${label} agordita`,
+      pillUnset: label => `${label} ne agordita`,
       fullConfig: 'Plena konfiguro…'
     }
   },
@@ -1673,7 +1673,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       subagents: count => `${count} subagento${count === 1 ? '' : 's'}`,
       failed: count => `${count} faliis`,
       running: count => `${count} funcionanta`,
-      cron: 'Cron',
+      cron: 'Kron',
       openCron: 'Apertar cron-taski',
       webhooks: 'Ret-hokoj',
       openWebhooks: 'Apertar ret-hokoj',

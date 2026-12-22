@@ -690,7 +690,7 @@ export const ny = defineLocale({
       sshDesc:
         'OpenAmer imayendetsedwa kwa kwal mbali ndichifukwa cha SSH ndipo imatsogola kwa njira kwa app iyi — palibe zoyenera kuyamba kapena kudziona. Zofunikira kufikira kwa SSH ndiye key kwa host.',
       sshTrustHint:
-        'The first presented host key is trusted and pinned; later changes fail closed.',
+        'Kiyi yoyamba ya host yomwe yaperekedwa ndi yodalirika ndipo yakhazikitsidwa; zosintha pambuyo pake zimalephera motetezeka.',
       sshHostTitle: 'Seva',
       sshHostDesc: 'user@host, kapena alias ya Host kuchokera mu `~/.ssh/config`.',
       sshHostPick: 'Seva…',
@@ -729,7 +729,7 @@ export const ny = defineLocale({
       catalogLoading: 'Kupeta katalogo ya MCP...',
       catalogLoadFailed: 'Kuloleka kwa katalogo ya MCP',
       loading: 'Tikuchinja ma server a MCP...',
-      failedLoad: 'MCP config failed to load',
+      failedLoad: 'Kasinthidwe ka MCP kalephera kutsitsa',
       nameRequiredTitle: 'Dzina lalembedwa',
       nameRequiredMessage: 'Perekeyi server iyi ya MCP mphatso ya kasinthidwe.',
       objectRequired: 'Mawonekedwe a server atayenera kukhala JSON object',
@@ -737,7 +737,7 @@ export const ny = defineLocale({
       saveFailed: 'Kupanga kwasepwalwa',
       removeFailed: 'Kuchotsa kwasepwalwa',
       gatewayUnavailableTitle: 'Gateway siapezekeka',
-      gatewayUnavailableMessage: 'Reconnect the gateway before reloading MCP.',
+      gatewayUnavailableMessage: 'Lumikizaninso geti musanatsitsenso MCP.',
       reloadedTitle: 'Zida za MCP zauchikidwa',
       reloadedMessage: 'Malipoti atsopano a zida azagwiritsa mu nthawi zatsopano.',
       catalogEmpty: 'Palibe zinthu zokhala mukatalogi.',
@@ -775,7 +775,7 @@ export const ny = defineLocale({
     },
     keys: {
       loading: 'Tikuchinja makhithi a API ndi zidziwino...',
-      failedLoad: 'API keys failed to load',
+      failedLoad: 'Mafungulo a API alephera kutsitsa',
       empty: 'Palibe zopangika pakati pa m Category iyi.'
     },
     model: {
@@ -1236,7 +1236,7 @@ export const ny = defineLocale({
     filterUsed: 'Zagwiritsidwa',
     filterLearned: 'Zaphunzitsidwa',
     viewGraph: 'Grafu',
-    loadFailed: 'Could not load memory graph',
+    loadFailed: 'Sikunatheka kutsitsa graph ya kukumbukira',
     loading: 'Kupakia…',
     emptyTitle: 'Palibe zophunzitsidwa',
     emptyDesc: 'Momodzi OpenAmer akakamba ntchito ndi kujenga luso ndi kumbukumbu, zidzawoneka apa.',
@@ -1531,7 +1531,7 @@ export const ny = defineLocale({
     saving: 'Kusungana...',
     saveChanges: 'Sungani zintha',
     saved: 'Zasungwa',
-    replaceValue: 'Replace current value',
+    replaceValue: 'Sinthani mtengo wapano',
     openDocs: 'Tsegula ndemu',
     restartToApply: 'Kusintha uku kumakhala mukuyambitsa kwa gateway.',
     restartToReconnect: 'Zadidwa zatsopano zikumakhala mukuyambitsa kwa gateway.',
@@ -2207,7 +2207,7 @@ Leeka okuba kwagalala okuleka ${mode} nga bwe kiri.`,
     promptSnippets: 'Ziduntside za prompt…',
     tipPre: 'Tip: lekani',
     tipPost: 'kuti m援ire mafile m’bali.',
-    snippetsTitle: 'Prompt snippets',
+    snippetsTitle: 'Zidutswa za mawu otsogolera',
     snippetsDesc: "Sankalako la prompt yoyamba yakuika m'chati.",
     dropFiles: 'Tsamuzani mafayilo kuwambatira',
     dropSession: 'Tsamuzani kuti mulambe chati',
@@ -2501,7 +2501,7 @@ Leeka okuba kwagalala okuleka ${mode} nga bwe kiri.`,
     flowSubtitles: {
       pkce: 'Iatsegula msinyi wanu kuzakhulamuka, ndiyeno bwerani apa',
       device_code: 'Iatsegula tsogolo la kutsimika mu msinyi wanu — OpenAmer imalumikana yokha',
-      external: 'Sign in once in your terminal, then come back to chat'
+      external: 'Lowani kamodzi mu terminal yanu, kenako bwererani ku chat'
     },
     signInFailed: 'Zakhulamuka kwalephera. Yesayini nthawi yake.',
     pickDifferentProvider: 'Sankhani wopangiwa wosiyana',
@@ -2651,7 +2651,7 @@ Leeka okuba kwagalala okuleka ${mode} nga bwe kiri.`,
           mcp: 'MCP'
         },
         empty: 'Palibe data ya ntchito yetu',
-        loading: 'Loading breakdown…',
+        loading: 'Kutsitsa kagawidwe…',
         title: 'Kugwiritsa ntchito',
         percentFull: percent => `${percent}% yadzaza`,
         tokenSummary: (used, max) => `${used} / ${max} matokeni`
@@ -3190,7 +3190,7 @@ Leeka okuba kwagalala okuleka ${mode} nga bwe kiri.`,
       'OpenAmer ilikhonza lozendo la sudo kuti imbuwe amuru ya mphamvu. Imatumiridwa kwa wakati wa ndani wa kompyuta yanu.',
     sudoPlaceholder: 'Lozendo la sudo',
     secretTitle: 'Chidokotoro ch Required',
-    secretDesc: 'OpenAmer needs a credential to continue.',
+    secretDesc: 'OpenAmer ikufuna chitsimikizo kuti ipitirize.',
     secretPlaceholder: 'Mtengo wa chidokotoro'
   },
   remoteDisplayBanner: {

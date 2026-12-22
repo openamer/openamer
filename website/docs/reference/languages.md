@@ -58,7 +58,7 @@ Generated 2026-12-22 from the repository. RTL = right-to-left script.
 | Code | Language | English | CLI | Desktop | Dir |
 |---|---|---|---|---|---|
 | `ab` | Аҧсуа | Abkhazian | 94% | 96% | LTR |
-| `aa` | Afaraf | Afar | 95% | 83% | LTR |
+| `aa` | Afaraf | Afar | 95% | 84% | LTR |
 | `af` | Afrikaans | Afrikaans | 95% | 81% | LTR |
 | `ak` | Akan | Akan | 93% | 83% | LTR |
 | `sq` | Shqip | Albanian | 93% | 82% | LTR |
@@ -71,7 +71,7 @@ Generated 2026-12-22 from the repository. RTL = right-to-left script.
 | `ae` | Avesta | Avestan | 94% | 97% | LTR |
 | `ay` | Aymar aru | Aymara | 93% | 87% | LTR |
 | `az` | Azərbaycan | Azerbaijani | 93% | 97% | LTR |
-| `bm` | Bamanankan | Bambara | 95% | 74% | LTR |
+| `bm` | Bamanankan | Bambara | 95% | 75% | LTR |
 | `ba` | Башҡортса | Bashkir | 94% | 97% | LTR |
 | `eu` | Euskara | Basque | 93% | 97% | LTR |
 | `be` | Беларуская | Belarusian | 94% | 86% | LTR |
@@ -111,14 +111,14 @@ Generated 2026-12-22 from the repository. RTL = right-to-left script.
 | `ka` | ქართული | Georgian | 95% | 97% | LTR |
 | `de` | Deutsch | German | 95% | 97% | LTR |
 | `el` | Ελληνικά | Greek | 95% | 91% | LTR |
-| `gn` | Avañe\'ẽ | Guarani | 90% | 85% | LTR |
+| `gn` | Avañe\'ẽ | Guarani | 90% | 86% | LTR |
 | `gu` | ગુજરાતી | Gujarati | 95% | 97% | LTR |
 | `ht` | Kreyòl ayisyen | Haitian Creole | 93% | 75% | LTR |
 | `ha` | Hausa | Hausa | 93% | 87% | LTR |
 | `he` | עברית | Hebrew | 94% | 73% | RTL |
 | `hz` | Otjiherero | Herero | 93% | 81% | LTR |
 | `hi` | हिन्दी | Hindi | 95% | 99% | LTR |
-| `ho` | Hiri Motu | Hiri Motu | 91% | 94% | LTR |
+| `ho` | Hiri Motu | Hiri Motu | 91% | 76% | LTR |
 | `hu` | Magyar | Hungarian | 95% | 99% | LTR |
 | `is` | Íslenska | Icelandic | 94% | 97% | LTR |
 | `io` | Ido | Ido | 95% | 89% | LTR |
@@ -135,7 +135,7 @@ Generated 2026-12-22 from the repository. RTL = right-to-left script.
 | `kl` | Kalaallisut | Kalaallisut | 94% | 76% | LTR |
 | `kn` | ಕನ್ನಡ | Kannada | 95% | 96% | LTR |
 | `kr` | Kanuri | Kanuri | 92% | 85% | LTR |
-| `ks` | کٲشُر | Kashmiri | 95% | 58% | LTR |
+| `ks` | کٲشُر | Kashmiri | 95% | 97% | LTR |
 | `kk` | Қазақша | Kazakh | 94% | 97% | LTR |
 | `km` | ខ្មែរ | Khmer | 91% | 97% | LTR |
 | `ki` | Gĩkũyũ | Kikuyu | 93% | 72% | LTR |
@@ -147,7 +147,7 @@ Generated 2026-12-22 from the repository. RTL = right-to-left script.
 | `kj` | Kuanyama | Kuanyama | 93% | 97% | LTR |
 | `ku` | Kurdî | Kurdish | 94% | 79% | RTL |
 | `ky` | Кыргызча | Kyrgyz | 95% | 91% | LTR |
-| `lo` | ລາວ | Lao | 94% | 96% | LTR |
+| `lo` | ລາວ | Lao | 94% | 97% | LTR |
 | `la` | Latina | Latin | 95% | 97% | LTR |
 | `lv` | Latviešu | Latvian | 94% | 98% | LTR |
 | `li` | Limburgish | Limburgish | 92% | 83% | LTR |
@@ -160,14 +160,14 @@ Generated 2026-12-22 from the repository. RTL = right-to-left script.
 | `ms` | Bahasa Melayu | Malay | 92% | 96% | LTR |
 | `ml` | മലയാളം | Malayalam | 75% | 97% | LTR |
 | `mt` | Malti | Maltese | 95% | 80% | LTR |
-| `gv` | Manx | Manx | 93% | 78% | LTR |
+| `gv` | Manx | Manx | 93% | 79% | LTR |
 | `mi` | Te Reo Māori | Maori | 86% | 97% | LTR |
 | `mr` | मराठी | Marathi | 94% | 97% | LTR |
 | `mh` | Kajin M̧ajeļ | Marshallese | 79% | 96% | LTR |
 | `mn` | Монгол | Mongolian | 95% | 97% | LTR |
 | `na` | Dorerin Naoero | Nauru | 85% | 78% | LTR |
 | `nv` | Diné bizaad | Navajo | 64% | 90% | LTR |
-| `ng` | Ndonga | Ndonga | 94% | 67% | LTR |
+| `ng` | Ndonga | Ndonga | 94% | 76% | LTR |
 | `ne` | नेपाली | Nepali | 94% | 97% | LTR |
 | `nd` | isiNdebele | North Ndebele | 70% | 97% | LTR |
 | `se` | Davvisámegiella | Northern Sami | 94% | 96% | LTR |
@@ -185,11 +185,11 @@ Generated 2026-12-22 from the repository. RTL = right-to-left script.
 | `pl` | Polski | Polish | 93% | 98% | LTR |
 | `pt` | Português | Portuguese | 95% | 98% | LTR |
 | `pa` | ਪੰਜਾਬੀ | Punjabi | 91% | 79% | LTR |
-| `qu` | Runa Simi | Quechua | 95% | 80% | LTR |
+| `qu` | Runa Simi | Quechua | 95% | 82% | LTR |
 | `ro` | Română | Romanian | 92% | 98% | LTR |
 | `rm` | Rumantsch | Romansh | 92% | 86% | LTR |
 | `ru` | Русский | Russian | 95% | 99% | LTR |
-| `sm` | Gagana Samoa | Samoan | 94% | 86% | LTR |
+| `sm` | Gagana Samoa | Samoan | 94% | 85% | LTR |
 | `sg` | Sängö | Sango | 95% | 92% | LTR |
 | `sa` | संस्कृतम् | Sanskrit | 95% | 97% | LTR |
 | `sc` | Sardu | Sardinian | 95% | 83% | LTR |
@@ -218,8 +218,8 @@ Generated 2026-12-22 from the repository. RTL = right-to-left script.
 | `te` | తెలుగు | Telugu | 95% | 97% | LTR |
 | `th` | ไทย | Thai | 95% | 99% | LTR |
 | `bo` | བོད་སྐད | Tibetan | 94% | 97% | LTR |
-| `ti` | ትግርኛ | Tigrinya | 95% | 96% | LTR |
-| `to` | Lea faka-Tonga | Tonga | 94% | 89% | LTR |
+| `ti` | ትግርኛ | Tigrinya | 95% | 97% | LTR |
+| `to` | Lea faka-Tonga | Tonga | 94% | 82% | LTR |
 | `torbeski` | Torbeški | Torbeški | 95% | 97% | LTR |
 | `zh-hant` | 繁體中文 | Traditional Chinese | 96% | 99% | LTR |
 | `ts` | Xitsonga | Tsonga | 93% | 76% | LTR |
@@ -237,7 +237,7 @@ Generated 2026-12-22 from the repository. RTL = right-to-left script.
 | `wa` | Walon | Walloon | 96% | 85% | LTR |
 | `cy` | Cymraeg | Welsh | 93% | 83% | LTR |
 | `fy` | Frysk | Western Frisian | 93% | 73% | LTR |
-| `wo` | Wolof | Wolof | 96% | 72% | LTR |
+| `wo` | Wolof | Wolof | 96% | 73% | LTR |
 | `xh` | isiXhosa | Xhosa | 95% | 97% | LTR |
 | `yi` | ייִדיש | Yiddish | 96% | 73% | RTL |
 | `yo` | Yorùbá | Yoruba | 96% | 80% | LTR |

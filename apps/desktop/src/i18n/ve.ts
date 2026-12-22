@@ -90,7 +90,7 @@ export const ve = defineLocale({
     openSettings: 'Vula tshetho',
     openStarmap: 'Vula tshengetedzo ya kuvhumbeleka',
     openKeybinds: 'Tinhwalo tia keyboard',
-    layoutEditor: 'Layout editor',
+    layoutEditor: 'Muelekanyi wa mufaniso',
     layoutEditorTitle: 'Mureditori wa leyaoutu — ⌘-click hu vhuyedza leyaoutu',
     minimize: 'Fhungudza',
     maximize: 'Gudulukanya',
@@ -239,7 +239,7 @@ export const ve = defineLocale({
         },
         backgroundDone: {
           label: 'Tiro yo emnyama yopela',
-          description: 'A backgrounded terminal command completed.'
+          description: 'Kombando ya theminala yo shumaho nga murahu yo fhela.'
         },
         credits: {
           label: 'Tizazisi tsa khiredi',

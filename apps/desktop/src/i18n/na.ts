@@ -748,12 +748,12 @@ export const na = defineLocale({
       moaDesc:
         'Configure nga preset ma i choo go model kei ka Mixture of Agents provider. Ka aggregator, ka model ma i act, i run every step kei ka tool loop, ar ka majority kei ka run cost i bill go i provider.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} task auxiliary ${count === 1 ? '' : 's'} (${names}) i run still on ${provider}, e n model main mou.`,
       otherProviders: 'providers kei ke',
       setDefault: 'Set ka default',
-      addPreset: 'Add preset',
-      addReference: 'Add reference model',
-      aggregator: 'Aggregator'
+      addPreset: 'Oga preset',
+      addReference: 'Oga referens model',
+      aggregator: 'Agrigeta'
     },
     providers: {
       connectAccount: 'Bwe',
@@ -819,8 +819,8 @@ export const na = defineLocale({
       delete: 'Derein endpoint',
       emptyTitle: 'Ea endpoint hua',
       emptyDesc: 'Oin endpoint OpenAI-odog iyo',
-      providerId: 'Provider ID',
-      endpointUrl: 'Endpoint URL',
+      providerId: 'ID Prowaida',
+      endpointUrl: 'URL Endpoin',
       defaultModel: 'Model dafult',
       apiKey: 'API ki',
       useForNewChats: 'Ogo omo ouwa',
@@ -982,7 +982,7 @@ export const na = defineLocale({
       },
       prefixes: {
         browser: 'Browsa',
-        web: 'Web'
+        web: 'Wep'
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,
@@ -1303,10 +1303,10 @@ export const na = defineLocale({
       backendLabel: version => `bakin v${version}`,
       commit: sha => `komit ${sha}`,
       branch: branch => `rara ${branch}`,
-      subagents: count => `${count} subagent${count === 1 ? '' : 's'}`,
+      subagents: count => `${count} iwiwin agan${count === 1 ? '' : 's'}`,
       failed: count => `${count} fail`,
       running: count => `${count} run`,
-      modelTitle: (provider, model) => `Model · ${provider}: ${model}`,
+      modelTitle: (provider, model) => `Moader · ${provider}: ${model}`,
       providerModelTitle: (provider, model) => `${provider} · ${model}`
     },
     approvalMode: {
@@ -3039,7 +3039,7 @@ Muri i addressi long keke ${mode} defalt.`,
     copy: 'Kopi',
     defaultModel: 'Defolt model',
     freeTier: 'Lait imala',
-    pro: 'Pro',
+    pro: 'Eab',
     free: 'Imala',
     price: (input, output) => `${input} in / ${output} out long Mtok`,
     change: 'Senere',
@@ -3055,7 +3055,7 @@ Muri i addressi long keke ${mode} defalt.`,
     addProvider: 'Bwina provider',
     loadFailed: 'Te model ra load',
     noAuthenticatedProviders: 'Te provider ra authenticate.',
-    pro: 'Pro',
+    pro: 'Eab',
     proNeedsSubscription: 'Model ra Pro ma i bwina subscription ma OpenAmer ra paid.',
     free: 'Fri',
     freeTier: 'Free level',

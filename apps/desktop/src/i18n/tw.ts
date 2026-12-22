@@ -860,7 +860,7 @@ export const tw = defineLocale({
       setDefault: 'Bɛ default',
       addPreset: 'Yɛ preset ka',
       addReference: 'Yɛ reference model ka',
-      aggregator: 'Aggregator'
+      aggregator: 'Nkabomfo'
     },
     providers: {
       connectAccount: 'Bɔ akaunt',
@@ -1022,8 +1022,8 @@ export const tw = defineLocale({
       delete: 'Yi endpoint',
       emptyTitle: "Endpoint a w'ayɛ biara nni hɔ",
       emptyDesc: 'Ka endpoint a ɛne OpenAI bɔ mu ho wɔ ase ha.',
-      providerId: 'Provider ID',
-      endpointUrl: 'Endpoint URL',
+      providerId: 'Ɔboafo ID',
+      endpointUrl: 'URL beae',
       defaultModel: 'Model a ɛyɛ default',
       apiKey: 'API safoa',
       useForNewChats: 'Fa di dwuma ma nkɔmmɔ fofor',
@@ -1070,7 +1070,7 @@ export const tw = defineLocale({
       scheduled: 'A nsɛnkyerɛ',
       downgrade: 'Soro kyerɛ',
       backToBilling: 'Baka kɔ billing',
-      plans: 'Plans',
+      plans: 'Nhyehyɛe',
       noPlans: 'Plans bi a ɛwɔ sɛ wɔbɛkyerɛ kɔ wɔn nyɛ ara.',
       tryAgain: 'Yɛ no bio'
     },
@@ -1078,8 +1078,8 @@ export const tw = defineLocale({
       loadFailed: error => `Nhyira nyia settings bi nyɛ load: ${error}`,
       retry: 'Yɛ bio',
       loading: 'Nhyira nyia settings a ɛka load...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
+      settingsTitle: label => `${label} Sɛting`,
+      pillSet: label => `${label} hyehyɛ`,
       pillUnset: label => `${label} nyɛ set`,
       fullConfig: 'Config nyinaa…'
     }

@@ -747,12 +747,12 @@ export const sm = defineLocale({
       sshReachable: (host, platform) => `E mafai ona fesootai: ${host} (${platform}) — ua maua le OpenAmer`
     },
     keys: {
-      loading: 'E加载ina API keys ma credentials...',
+      loading: 'Loading API keys and credentials...',
       failedLoad: "E le'i manuia le loadedina o API keys",
       empty: "E le'i fa'ausa se mea i lenei categoria."
     },
     mcp: {
-      loading: 'E加载ina MCP servers...',
+      loading: 'Loading MCP servers...',
       failedLoad: "E le'i manuia le loadedina o MCP config",
       nameRequiredTitle: 'E manaoga le suafa',
       nameRequiredMessage: "Tu'uina le config key mo lenei MCP server.",
@@ -875,12 +875,12 @@ export const sm = defineLocale({
       moaDesc:
         'Faʻatupu presets ua faʻaigoa e faʻaalia i se models i lalo o le provider Mixture of Agents. O le aggregator o le model e faʻaogolona - e faʻaogolona ia vaega uma o le tool loop ma o le tele o le tau o le run e faʻasina i lona provider.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} galuega fesoasoani${count === 1 ? '' : 's'} (${names}) o lo'o tamoe pea i luga o ${provider}, ae le o lau fa'ata'ita'iga autu.`,
       otherProviders: 'providers o isi',
       setDefault: 'Faʻaoga e le aoga',
       addPreset: 'Faʻaopoʻo preset',
       addReference: 'Faʻaopoʻo model faʻamatala',
-      aggregator: 'Aggregator'
+      aggregator: "Fa'aputuga"
     },
     providers: {
       connectAccount: 'Fesoʻai se account',
@@ -1083,12 +1083,12 @@ export const sm = defineLocale({
       tryAgain: "Fa'atau fo'i"
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `Ua le mafai ona uta fa'atulagaga o le tu'uina atu o le manatua: ${error}`,
       retry: "Fa'atau fo'i",
       loading: "E fa'atau ana uta o fa'atonuga o le provider o le manatu...",
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `${label} fa'atonuga`,
+      pillSet: label => `${label} ua seti`,
+      pillUnset: label => `${label} e le'i seti`,
       fullConfig: "Fa'atonuga atoa…"
     }
   },
@@ -1164,7 +1164,7 @@ export const sm = defineLocale({
         community: 'I le kauniunisi'
       },
       verdictSafe: 'Saogal',
-      verdictCaution: "Fa'小心",
+      verdictCaution: "Caution",
       verdictDangerous: 'Perilous',
       policyAllow: "E fa'atalia le fa'apetina",
       policyAsk: "Si'i asiga i luma o le fa'apetina",
@@ -2136,8 +2136,8 @@ Tuu avanoa e faaaogā ai le tulaga masani o ${mode}.`,
     unmuteMic: "Tatala le fa'amupataga o le microphone",
     stopListening: 'Taofi le fono ma tamafa',
     stopShort: 'Taofi',
-    endConversation: "Fa'结束 le talanoa leo",
-    endShort: "Fa'结束",
+    endConversation: "End voice conversation",
+    endShort: "End",
     stopDictation: 'Taofi le taofiga',
     transcribingDictation: 'Faʻatufia dictation',
     voiceDictation: 'Faʻatufia leoga',
@@ -2477,11 +2477,11 @@ Tuu avanoa e faaaogā ai le tulaga masani o ${mode}.`,
       },
       gemini: {
         short: 'Model Gemini',
-        description: "Fa'anatoga tuʻ直达 i model Google Gemini."
+        description: "Direct access to Google Gemini models."
       },
       xai: {
         short: 'Model Grok',
-        description: "Fa'anatoga tuʻ直达 i model xAI Grok."
+        description: "Direct access to xAI Grok models."
       },
       local: {
         short: "fa'apea e le tagata lava",
@@ -2498,7 +2498,7 @@ Tuu avanoa e faaaogā ai le tulaga masani o ${mode}.`,
     reopenVerification: "Toe tatalo le itulau fa'amafina",
     copy: 'Kopi',
     defaultModel: 'Model taua',
-    freeTier: 'T层级 fiafree',
+    freeTier: 'Free tier',
     free: 'Fiafree',
     change: 'Sui',
     startChatting: 'Amata',
@@ -3083,8 +3083,8 @@ Tuu avanoa e faaaogā ai le tulaga masani o ${mode}.`,
         actionQuoted: (action, value) => `${action} “${value}”`,
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
-        runningPrefixedTool: (prefix, action) => `O lo'o运行 ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `O lo'o运行 ${action.toLowerCase()}`
+        runningPrefixedTool: (prefix, action) => `Running ${prefix.toLowerCase()} ${action.toLowerCase()}`,
+        runningTool: action => `Running ${action.toLowerCase()}`
       }
     }
   },

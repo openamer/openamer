@@ -868,12 +868,12 @@ export const ug = defineLocale({
         }
       },
       moaDesc:
-        'Configure named presets that appear as models under the Mixture of Agents provider. The aggregator is the acting model - it runs every step of the tool loop and most of the run cost is billed to its provider.',
+        'Mixture of Agents تەمىنلىگۈچىسى ئاستىدا مودېل سۈپىتىدە كۆرۈنىدىغان ئىسىملىك ئالدىن تەڭشەكلەرنى تەڭشەڭ. ئاگىرىگاتور ھەرىكەت قىلغۇچى مودېل بولۇپ، قورال ھالقىسىنىڭ ھەر بىر باسقۇچىنى ئىجرا قىلىدۇ ۋە ئىجرا خىراجىتىنىڭ كۆپ قىسمى ئۇنىڭ تەمىنلىگۈچىسىگە ھېسابلىنىدۇ.',
       staleAux: (count, names, provider) =>
         `${count} كۆمەكچى ۋەزىپە${count === 1 ? '' : 's'} (${names}) ھالىەندا ${provider} دا ئىشلىيۋاتىدۇ، سىزنىڭ ئاساسلىق مودېلىڭىزدا ئەمەس.`,
       otherProviders: 'باشقا تەمىنەتكۈچىلەر',
       setDefault: 'ئاساسلىق قىلۇش',
-      addPreset: 'Add preset',
+      addPreset: 'ئالدىن تەڭشەك قوشۇش',
       addReference: 'ئاساسلىق مودېل قوشۇش',
       aggregator: 'ئاگىرەگاتور'
     },
@@ -1186,7 +1186,7 @@ export const ug = defineLocale({
     },
     tabMcp: 'MCP',
     toolsetsEnabled: (enabled, total) => `${enabled}/${total} قورال توپلىمى قوزغىتىلدى`,
-    configureToolset: label => `Configure ${label}`,
+    configureToolset: label => `سەپلەڭ ${label}`,
     toggleToolset: label => `${label} قوراللار توپىنى ئالماشتۇرۇش`,
     appliesToNewSessions: name => `${name} يېڭى سۆھبەتلەرگە قوللىنىلىدۇ.`,
     failedToUpdate: name => `${name} نى يېڭىلاش مەغلۇپ بولدى`,
@@ -1298,7 +1298,7 @@ export const ug = defineLocale({
       loading: 'petdex گەلەرىنى يۈكلىەۋاتىدۇ…',
       error: 'petdex گەلەرىگە يېتەلمىدى.',
       staleBackend: 'ئاياغلارنى ئىشلىتىش ئۈچۈن OpenAmer نى قايتا باشلاڭ — ئارقا سۇپا بۇ ئىقتىداردىن بۇرۇن.',
-      empty: 'No matching pets.',
+      empty: 'ماس كېلىدىغان ئۇي ھايۋانلىرى يوق.',
       turnOff: 'تاقاش',
       turnOn: 'ئېچىش',
       installed: 'ئورنىتىلدى',
@@ -2440,7 +2440,7 @@ ${mode} نىڭ ئاسىلىش تېمىنى ساقلاش ئۈچۈن بوش قال
       `ئوتوماتىك بىرىنچى قېتىم ئورنىتىش ${platform} دا ھالىچە بار ئەمەس. تېرمىنالنى ئاچىپ تۆۋەندىكى بۇيروقنى ئىشلىتىڭ، كېيىن بۇ ئاپپلىكاتسىوننى قايتا باشلاڭ. كېيىنكى قېتىم باشلىغاندا بۇ قەدەم تاشلىنىدۇ.`,
     authNeedsOauth: provider => `بۇ شتۇزنى سىناپ كۆرۈشتىن ئالدىن ${provider} بىلەن كىرىڭ.`,
     signInWith: provider => `${provider} بىلەن كىرىش`,
-    testSucceeded: (baseUrl, version) => `Connected to ${baseUrl}${version ? ` (${version})` : ''}.`,
+    testSucceeded: (baseUrl, version) => `ئالاقە قۇرۇلدى ${baseUrl}${version ? ` (${version})` : ''}.`,
     progress: (completed, total) => `${completed} / ${total} قەدەم تاماملاندى`,
     currentStage: stage => ` -- ھازىر: ${stage}`,
     lines: count => `${count} قۇر${count === 1 ? '' : 's'}`

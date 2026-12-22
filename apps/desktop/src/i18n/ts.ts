@@ -164,12 +164,12 @@ export const ts = defineLocale({
       moaDesc:
         "Lulamisa presets tika leyi a nga humeleleka eka models ta ka ha Mixture of Agents provider. Aggregator i model ya nkoka — u runa ntho hinkwato ya tool loop naswona n'hani ya mali ya run i billewa eka provider ya yena.",
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} ntirho wo pfuneta${count === 1 ? '' : 's'} (${names}) wu ha tirha eka ${provider}, a hi model ya wena leyikulu.`,
       otherProviders: 'providers tika',
       setDefault: 'Beka njhongo',
       addPreset: 'Heta preset',
       addReference: 'Heta model ya referensi',
-      aggregator: 'Aggregator'
+      aggregator: 'Muhlanganisi'
     },
     providers: {
       connectAccount: 'Faka ikhonto',
@@ -233,7 +233,7 @@ export const ts = defineLocale({
         countCapped: (cap, total) => `Ku tshama ${cap} eka ${total} — tsala leswaku u hoxa.`,
         count: n => `${n} swifuwana${n === 1 ? '' : 's'}.`,
         uninstall: name => `Sula ${name}`,
-        delete: name => `ลบ ${name}`,
+        delete: name => `Delete ${name}`,
         deleteTitle: name => `Sula ${name}?`,
         rename: name => `Vula ${name}.`,
         exportPet: name => `Rhumela ${name} ehandle`,
@@ -855,7 +855,7 @@ export const ts = defineLocale({
     uninstall: {
       dangerZone: 'Ndlala ya tika',
       confirm: 'Kongoma uninstall',
-      action: 'Uninstall OpenAmer',
+      action: 'Susa OpenAmer',
       guiTitle: 'Uninstall Chat GUI nkope',
       guiDesc: 'Yisi desktop app leyi. OpenAmer agent, config ya wena ni chats hinkwavo ma tshama.',
       guiConsequence: 'desktop Chat GUI (app leyi ni data ya yona)',
@@ -891,9 +891,9 @@ export const ts = defineLocale({
       loadFailed: error => `Tingana ya mfundisi wa nkondzo a hi rhendzelele: ${error}`,
       retry: 'Lula',
       loading: 'Ku titela tingana ya mfundisi wa nkondzo...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `${label} mimiselo`,
+      pillSet: label => `${label} yi vekiwe`,
+      pillUnset: label => `${label} a yi vekiwanga`,
       fullConfig: 'Config ya hinkwayo…'
     }
   },
@@ -1302,7 +1302,7 @@ Siya ku nga ri na xilo leswaku u hlayisa xiyimiso xa ntolovelo xa ${mode}.`,
     createTitle: 'Cron job leyintshwa',
     editDesc: 'Cukumisa nkarhi, pfunzo, nhlangho ya ku yisa. Tintshava ta tirha loko u tlanga.',
     createDesc:
-      'Lulama pfunzo leswaku tirha hi hi ntoma. Sebenzisa cron syntax kana ndzimi leyi nga ngwana, kutani "ka tin 分钟". Sebenzisa cron syntax kana ndzimi leyi nga ngwana, kutani "ka tin 15 wa minkarhi".',
+      'Schedule a prompt to run automatically. Use cron syntax or a natural phrase like "every 15 minutes".',
     nameLabel: 'Vito',
     namePlaceholder: 'Nkombiso ya makaya',
     promptLabel: 'Pfunzo',

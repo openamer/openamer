@@ -88,7 +88,7 @@ export const ks = defineLocale({
       identityProvider: 'تُہند شناخت فراہم کرن وول',
       title: 'OpenAmer شروع نہیں کر سکا',
       description:
-        "The background gateway didn't come up. Try one of the recovery steps below. Nothing here deletes your chats or settings.",
+        'پس منظر گیٹ وے شروع نہ گو۔ تھلہٕ دِتؠ ری کوری قدمن منٛز اَکھ آزمٲوِیو۔ یتھ کینٛہہ تہہ تُہنٛز چیٹس یا سیٹنگز نہ چھُ مِٹان۔',
       remoteTitle: 'ریموٹ گیٹ ویے سے لاگ ان کی ضرورت ہے',
       remoteDescription:
         'آپ کا ریموٹ گیٹ ویے سیشن ختم ہو گیا۔ دوبارہ رابطہ کرنے کے لیے دوبارہ لاگ ان کریں۔ یہاں کچھ بھی آپ کے چیٹس یا سیٹنگز کو حذف نہیں کرتا۔',

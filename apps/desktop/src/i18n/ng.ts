@@ -472,7 +472,7 @@ export const ng = defineLocale({
         chooseTitle: 'Keta mudyondzili',
         chooseDesc: 'Ku keta kwa wu kutambeka, ku futulela ku ambula.',
         searchPlaceholder: 'Tala vamudyondzili…',
-        unreachable: 'Couldn\'t reach the petdex gallery. Check your connection and reopen this page.',
+        unreachable: 'Hatanga ku landula petdex gallery. Chindika eshiukwameko wuulike no mupandululo yono shikula.',
         installedTag: 'Wakambekela',
         generatedTag: 'Kendwa',
         deleteBody: 'Hi yi fuma mudyondzili wu ku kongoma — a nga ka tambekwa.',
@@ -608,7 +608,7 @@ export const ng = defineLocale({
       title: 'Ukulandana kwa kiyingeli',
       envOverride: 'Kusefula kwa siphiwo sya nambwalo',
       intro:
-        'OpenAmer Desktop starts its own local gateway by default. Use a remote gateway when you want this app to control an already-running OpenAmer backend on another machine or behind a trusted proxy. Pick a profile below to give it its own remote host.',
+        'OpenAmer Desktop yimulikula gateway yake yalimwika lwa kuwanenena. Shikula gateway ya kure wu ulikula eshi app eshiku tula ku landula OpenAmer backend eshi kambelela kwenene kwi machine yimwe kana ku shi kana trusted proxy. Chikuna profile yehina nga ku landulela host yake ya kure.',
       appliesTo: 'Ambanza ku',
       allProfiles: 'Mokulo wohi',
       defaultConnection: 'Ukulandana wa pakelo kwa mokulo wohi wina onse asinene ku sefula siphiwo sya nambwalo.',
@@ -817,7 +817,7 @@ export const ng = defineLocale({
     },
     model: {
       loading: 'Ku loadela mtulilo wa modeli...',
-      appliesDesc: 'Applies to new sessions. Use the model picker in the composer to hot-swap the active chat.',
+      appliesDesc: 'Yimulikila kwi sesheni dinkopana. Shikula model picker mu composer ku hot-swap chat eshi active.',
       provider: 'Mupovideri',
       model: 'Modelo',
       applying: 'A aplicar...',
