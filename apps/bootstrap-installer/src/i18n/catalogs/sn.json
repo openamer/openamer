@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer ichiri kushanda. Vhara mahwindo ese eOpenAmer woedza kuvandudza zvakare.",
     "help": [
       "Tarisa kuti muchina uyu unokwanisa kubatana neindaneti.",
       "Tangazve kugadzirira — nhanho dzapera hadzidzokororwi.",

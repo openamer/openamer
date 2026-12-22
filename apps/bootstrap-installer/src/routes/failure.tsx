@@ -42,7 +42,9 @@ export default function Failure({ bootstrap }: FailureProps) {
 
           {bootstrap.error && (
             <pre className="mt-4 max-h-28 max-w-md overflow-auto rounded-lg border border-foreground/10 bg-foreground/[0.03] px-3 py-2 font-mono text-[10.5px] leading-relaxed whitespace-pre-wrap text-foreground/60">
-              {bootstrap.error}
+              {bootstrap.error.startsWith('OpenAmer is still running')
+                ? s.failure.errorStillRunning
+                : bootstrap.error}
             </pre>
           )}
 

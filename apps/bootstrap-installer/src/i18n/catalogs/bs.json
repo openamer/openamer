@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer se još uvijek izvršava. Zatvorite sve OpenAmer prozore i pokušajte ponovo s ažuriranjem.",
     "help": [
       "Provjerite ima li ovaj računar pristup internetu.",
       "Ponovo pokrenite postavljanje — završeni koraci se ne ponavljaju.",

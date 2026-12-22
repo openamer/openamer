@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "Ej jerbal wōt OpenAmer. Kajut aolep wūndo in OpenAmer im bar kajjioñ update eo.",
     "help": [
       "Lale bwe kein jerbal in emaron̄ deļo̧ñ internet.",
       "Bar jinoe kōpooj eo — buñten ne ko em̧ōj aer tōprak reban bar kōm̧m̧an.",

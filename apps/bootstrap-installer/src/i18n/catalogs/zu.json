@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "I-OpenAmer isasebenza. Vala wonke amawindi e-OpenAmer bese uzama ukubuyekeza futhi.",
     "help": [
       "Hlola ukuthi lo mshini uyakwazi ukufinyelela ku-inthanethi.",
       "Phinda uqalise ukusetha — izinyathelo eziqediwe ngeke ziphindwe.",

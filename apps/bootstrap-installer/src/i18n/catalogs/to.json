@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer icili kubeleka. Jala mawindo oonse aa OpenAmer, alimwi yesa kabili kusandula.",
     "help": [
       "Vakaiʻi pe ʻoku lava ʻa e mīsini ni ʻo fetuʻutaki ki he ʻinitaneti.",
       "Toe fakahoko e teuteu — he ʻikai toe fai e ngaahi sitepu kuo ʻosi.",

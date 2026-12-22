@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer yi ha tirha. Pfala hinkwawo mafasitere ya OpenAmer, kutani u ringeta ku pfuxeta nakambe.",
     "help": [
       "Kambela leswaku muchini lowu wu kota ku nghena eka inthanete.",
       "Tlhela u sungula malulamiselo — magoza lama hetiweke a ma phindhiwi.",

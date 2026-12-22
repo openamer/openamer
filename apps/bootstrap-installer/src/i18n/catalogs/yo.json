@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer ṣì ń ṣiṣẹ́. Tì gbogbo wíndò OpenAmer, kí o sì tún gbìyànjú ìmúdójúìwọ̀n.",
     "help": [
       "Ṣàyẹ̀wò pé ẹ̀rọ yìí lè wọ ayélujára.",
       "Tún ètò ìbẹ̀rẹ̀ ṣe — a kì í tún àwọn ìgbésẹ̀ tó ti parí ṣe.",

@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer isih mlaku. Tutup kabeh jendhela OpenAmer lan coba nganyari maneh.",
     "help": [
       "Priksa manawa mesin iki bisa nyambung menyang internet.",
       "Jalankan setelan maneh — langkah sing wis rampung ora diulang.",

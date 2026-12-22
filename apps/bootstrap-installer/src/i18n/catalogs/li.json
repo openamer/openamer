@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer is nog ummer actief. Sloet alle vensters van OpenAmer en probeer de update opniej.",
     "help": [
       "Controleer of deze computer verbinding mit internet kin make.",
       "Veer de installatie opnuuj oet — aafgerónde sjtappe waere neet herhaold.",

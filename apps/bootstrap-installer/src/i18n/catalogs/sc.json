@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer est galu in esecutzione. Serra totu sas ventanas de OpenAmer e prova torra s'aggiornamentu.",
     "help": [
       "Controlla chi custa màchina potzat atzèdere a internet.",
       "Torra a eseguire sa cunfiguratzione — is passos cumpletados non si repitint.",

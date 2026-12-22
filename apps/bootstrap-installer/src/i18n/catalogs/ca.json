@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer encara s'està executant. Tanqueu totes les finestres d'OpenAmer i torneu a provar l'actualització.",
     "help": [
       "Comprova que aquest ordinador tingui accés a Internet.",
       "Torna a executar la configuració: els passos completats no es repeteixen.",

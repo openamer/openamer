@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer 仍在執行。請關閉所有 OpenAmer 視窗，然後再試一次更新。",
     "help": [
       "請確認這台電腦可以連上網際網路。",
       "請重新執行設定，已完成的步驟不會重複。",

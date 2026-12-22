@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "Patuloy pang tumatakbo ang OpenAmer. Isara lahat ng bintana ng OpenAmer at subukang muli ang pag-update.",
     "help": [
       "Tiyaking nakakakonekta sa internet ang makinang ito.",
       "Patakbuhin muli ang pag-setup — hindi uulitin ang mga natapos na hakbang.",

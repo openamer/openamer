@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer ayeke sara kua gï nî. Kânga fenetre tî OpenAmer kûê, na kîri tara leke nî.",
     "help": [
       "Bâa sô ordinatêre so alîngbi ti lî na Interenête.",
       "Tô na lêgë ti leke ni encore — akota-kua so awe ayeke sara encore pëpe.",

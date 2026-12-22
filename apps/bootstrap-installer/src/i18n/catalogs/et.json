@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer töötab endiselt. Sulge kõik OpenAmeri aknad ja proovi värskendust uuesti.",
     "help": [
       "Kontrolli, kas sellel arvutil on internetiühendus.",
       "Käivita seadistus uuesti — lõpetatud samme ei korrata.",

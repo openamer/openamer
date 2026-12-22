@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer ka na-arụ ọrụ. Mechie windo OpenAmer niile ma nwaa mmelite ọzọ.",
     "help": [
       "Lelee ma igwe a nwere ike iru intaneti.",
       "Gbaa usoro ntọala ọzọ — nzọụkwụ emechara agaghị emegharịa.",

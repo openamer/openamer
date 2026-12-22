@@ -1,0 +1,128 @@
+{
+  "capabilities": [
+    {
+      "body": "OpenAmer arutire wira, akathire na thigari cia ma — terminal, browser, mapiara, code — na akigike kĩrĩa kĩrutire wira.",
+      "title": "Agent urĩ na wĩra wa kũhurũkia"
+    },
+    {
+      "body": "Mũthathi, rĩrĩrĩ na mĩhĩrĩga nĩ mĩrĩ mũthirĩ-inĩ ũyũ. Gũtirĩ kĩndũ kĩrutagwo ng'athi nginya ũhũthĩre.",
+      "title": "Hadiware yaku, data yaku"
+    },
+    {
+      "body": "Thiomi 186, o imwe na imwe na maandĩko marĩa uthoma. Kĩrĩndĩ kĩa mbere gĩa app nĩ kĩrakũria ũhithire ĩrĩa ũrenda.",
+      "title": "Thiomi yaku, na njĩra ya kũrĩma"
+    },
+    {
+      "body": "Ũmenyo nĩ uhoragwo kuuma wĩra-inĩ, nĩ ũndũ wĩra wa o mũthenya ũtuĩkaga mũkũrũ o na rĩrĩa ũhũthĩra app ĩno.",
+      "title": "Ũhoti ũrĩ na kũkũra"
+    }
+  ],
+  "failure": {
+    "errorStillRunning": "OpenAmer nĩ ĩrĩ kũrũgama. Hogera madiro mothe ma OpenAmer na ũgeke update rĩngĩ.",
+    "help": [
+      "Thuthuria kana mũthirĩ ũyũ nĩ ũhũthĩra internet.",
+      "Rũgama setup rĩngĩ — hatarĩ kĩndũ kĩrũgĩrĩirwo rĩngĩ.",
+      "Angĩkũra mĩri ithĩrĩ, fungura logs; mĩrongo ya thutha nĩ ĩrauga hatarĩ kĩndũ kĩrutire wira."
+    ],
+    "lead": "Gũtirĩ kĩndũ kĩgarũrĩrwo na thutha — OpenAmer nĩ ĩrũgama harĩa yarũgamire, nĩ ũndũ rũgama rwa keerĩ rũkũrũgĩrĩra kuuma ho.",
+    "leadUpdate": "OpenAmer nĩ ĩrĩ version ya mbeere na nĩ ĩrĩ kũrũgama. Gũtirĩ kĩndũ kĩgarũrĩrwo na gĩthaka.",
+    "log": "Log",
+    "openLogs": "Fungura logs",
+    "retry": "Geria rĩngĩ",
+    "retryUpdate": "Geria update rĩngĩ",
+    "title": "Setup ndĩrĩmatĩra",
+    "titleUpdate": "Update ndĩrĩmatĩra"
+  },
+  "language": {
+    "continue": "Enderea",
+    "lead": "Setup nĩ ĩkũenderea na thiomi ĩrĩa ũhithire haha. No ũĩgarũre thutha-inĩ app-inĩ.",
+    "search": "Thuthuria thiomi",
+    "title": "Hithira thiomi yaku"
+  },
+  "progress": {
+    "cancel": "Thatha",
+    "copy": "Kopi",
+    "done": "Yatĩire",
+    "elapsed": "Hatiire",
+    "follow": "Rũgĩrĩra",
+    "hideDetails": "Hithira uhoro",
+    "lead": "Setup ya mbeere: OpenAmer nĩ ĩrakũra kĩrĩa ĩrenda na ĩrĩkũrĩra mũthirĩ ũyũ. Thutha-inĩ gũtirĩ kĩndũ kĩrũgĩrĩrwo rĩngĩ.",
+    "leadUpdate": "OpenAmer nĩ ĩrakũrũgĩrĩra version ya mbeere. Session ciaku, rĩrĩrĩ na mĩhĩrĩga ndĩgarũrũka.",
+    "lines": "mĩrongo",
+    "liveOutput": "Output ya rĩu",
+    "search": "Filter mĩrongo…",
+    "showDetails": "Onia uhoro",
+    "showFile": "Onia faili",
+    "steps": "Hatari",
+    "stepsComplete": "{done} cia {total} hatari nĩ nĩmatĩire",
+    "title": "Kũrũgama OpenAmer",
+    "titleUpdate": "Kũupdate OpenAmer",
+    "wrap": "Kũhũra"
+  },
+  "stages": {
+    "bootstrap-marker": "Kũmarkia install nĩ nĩmatĩire",
+    "config-templates": "Kũandĩka templates cia configuration",
+    "configure": "Kũconfigure API keys na mĩhĩrĩga",
+    "dependencies": "Kũinstall Python dependencies",
+    "desktop": "Kũaka app ya desktop",
+    "gateway": "Kũmbũrĩria messaging gateway",
+    "git": "Kũinstall Git",
+    "handoff": "Kũrũgamĩria update",
+    "install": "Kũinstall update",
+    "node": "Kũthuthuria Node.js",
+    "node-deps": "Kũinstall Node.js dependencies",
+    "path": "Kũongehera OpenAmer PATH-inĩ",
+    "platform-sdks": "Kũinstall messaging platform SDKs",
+    "python": "Kũmenya Python",
+    "rebuild": "Kũaka rĩngĩ app ya desktop",
+    "repository": "Kũclone OpenAmer repository",
+    "system-packages": "Kũinstall ripgrep na ffmpeg",
+    "update": "Kũkũra version ya thutha",
+    "uv": "Kũinstall uv package manager",
+    "venv": "Kũaka Python virtual environment"
+  },
+  "stepper": {
+    "done": "Yatĩire",
+    "install": "Install",
+    "language": "Thiomi",
+    "update": "Update",
+    "welcome": "Nĩwakanyithio"
+  },
+  "success": {
+    "cards": [
+      {
+        "body": "Fungura app na uandĩke kĩrĩa ũrenda kĩrutire. OpenAmer nĩ ĩrũgama thutha na ĩkũgeithia.",
+        "title": "Ambĩrĩria na rũgano"
+      },
+      {
+        "body": "Settings → Display → Language. Thiomi 186, no ũgarũre o hĩndĩ.",
+        "title": "Hithira thiomi yaku"
+      },
+      {
+        "body": "Wĩra wa o mũthenya nĩ ũtuĩkaga ũmenyo — hĩndĩ ĩrĩa ĩrĩngĩ nĩ ũhũthĩra command ĩmwe.",
+        "title": "Reka ĩrĩrĩre"
+      }
+    ],
+    "command": "kana ĩmbũrĩrie thutha-inĩ kuuma terminal-inĩ:",
+    "cta": "Ambũrĩria OpenAmer",
+    "errorTitle": "Ndĩrĩmatĩra kũmbũrĩria app ya desktop",
+    "launching": "Nĩ ĩrakũmbũrĩria",
+    "lead": "Kĩndũ kyothe nĩ kĩrĩ. OpenAmer nĩ yaku rĩu — mũthirĩ-inĩ ũyũ, na thiomi yaku.",
+    "title": "OpenAmer nĩ yatĩire"
+  },
+  "welcome": {
+    "bullets": [
+      "Nĩ ĩrũgama locally — mũthathi waku nĩ ũtũũraga mũthirĩ-inĩ ũyũ",
+      "Thiomi 186, kũrũmĩrĩra maandĩko marĩa ũthoma",
+      "Kĩndũ kyothe no kĩgarũrũke thutha-inĩ; gũtirĩ kĩndũ kĩrĩ kĩrĩ"
+    ],
+    "cta": "Install",
+    "ctaUpdate": "Update rĩu",
+    "kicker": "Setup ya mbeere",
+    "lead": "Agent yaku. Hadiware yaku. Thiomi yaku.",
+    "leadUpdate": "OpenAmer nĩ ĩrĩ version njerũ. Ĩno nĩ ĩgarũrũra version ya mbeere na ĩtũũrĩria session na mĩhĩrĩga yothe.",
+    "note": "Nĩ ĩtwaraga mĩinĩ mĩhano na connection ya kawaida.",
+    "title": "Nĩwakanyithio OpenAmer",
+    "titleUpdate": "Update OpenAmer"
+  }
+}

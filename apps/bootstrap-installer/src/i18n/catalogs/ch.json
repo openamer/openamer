@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "Mama'laulau ha' OpenAmer. Funge todu i bentanå-ña siha OpenAmer ya chagi ta'lo i update.",
     "help": [
       "Chagi yanggen siña este na kompyutadora humålom gi internet.",
       "Na'gåsgås ta'lo i instalasion — ti para u ma'ulon i manmåkpo na pasu siha.",

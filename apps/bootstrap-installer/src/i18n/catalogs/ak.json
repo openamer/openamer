@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer da so ara reyɛ adwuma. To OpenAmer mpuei nyinaa mu na san sɔ nsesae no hwɛ.",
     "help": [
       "Hwɛ sɛ afiri yi tumi kɔ intanɛt so.",
       "Yɛ ahyehyɛ no bio — wɔrenyɛ anammɔn a wɔawie no bio.",

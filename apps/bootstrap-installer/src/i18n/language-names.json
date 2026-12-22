@@ -1,8 +1,4 @@
 {
-  "aa": {
-    "endonym": "Afaraf",
-    "englishName": "Afar"
-  },
   "ab": {
     "endonym": "Аҧсуа",
     "englishName": "Abkhazian"
@@ -171,10 +167,6 @@
     "endonym": "فارسی",
     "englishName": "Persian"
   },
-  "ff": {
-    "endonym": "Fulfulde",
-    "englishName": "Fulah"
-  },
   "fi": {
     "endonym": "Suomi",
     "englishName": "Finnish"
@@ -215,10 +207,6 @@
     "endonym": "ગુજરાતી",
     "englishName": "Gujarati"
   },
-  "gv": {
-    "endonym": "Manx",
-    "englishName": "Manx"
-  },
   "ha": {
     "endonym": "Hausa",
     "englishName": "Hausa"
@@ -230,10 +218,6 @@
   "hi": {
     "endonym": "हिन्दी",
     "englishName": "Hindi"
-  },
-  "ho": {
-    "endonym": "Hiri Motu",
-    "englishName": "Hiri Motu"
   },
   "hr": {
     "endonym": "Hrvatski",
@@ -250,10 +234,6 @@
   "hy": {
     "endonym": "Հայերեն",
     "englishName": "Armenian"
-  },
-  "hz": {
-    "endonym": "Otjiherero",
-    "englishName": "Herero"
   },
   "ia": {
     "endonym": "Interlingua",
@@ -291,10 +271,6 @@
     "endonym": "Italiano",
     "englishName": "Italian"
   },
-  "iu": {
-    "endonym": "ᐃᓄᒃᑎᑐᑦ",
-    "englishName": "Inuktitut"
-  },
   "ja": {
     "endonym": "日本語",
     "englishName": "Japanese"
@@ -314,10 +290,6 @@
   "ki": {
     "endonym": "Gĩkũyũ",
     "englishName": "Kikuyu"
-  },
-  "kj": {
-    "endonym": "Kuanyama",
-    "englishName": "Kuanyama"
   },
   "kk": {
     "endonym": "Қазақша",
@@ -354,10 +326,6 @@
   "kv": {
     "endonym": "Komi",
     "englishName": "Komi"
-  },
-  "kw": {
-    "endonym": "Cornish",
-    "englishName": "Cornish"
   },
   "ky": {
     "endonym": "Кыргызча",
@@ -489,7 +457,7 @@
   },
   "oj": {
     "endonym": "Anishinaabemowin",
-    "englishName": "Ojibwe"
+    "englishName": "Ojibwa"
   },
   "om": {
     "endonym": "Afaan Oromoo",

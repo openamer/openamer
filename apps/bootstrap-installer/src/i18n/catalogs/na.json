@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer e nga iya. Dibu windo OpenAmer aot, ko tema apdeit awe.",
     "help": [
       "Ribim kompiuta aiy e kona ar internet.",
       "Aeoen riring an oagada — eko riring edae imin ar oyon.",

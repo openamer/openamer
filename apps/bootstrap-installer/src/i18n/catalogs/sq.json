@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer është ende duke punuar. Mbyllni të gjitha dritaret e OpenAmer dhe provoni përditësimin përsëri.",
     "help": [
       "Kontrolloni nëse kjo pajisje mund të lidhet me internetin.",
       "Niseni sërish konfigurimin — hapat e përfunduar nuk përsëriten.",

@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer hələ də işləyir. Bütün OpenAmer pəncərələrini bağlayın və yeniləməni yenidən cəhd edin.",
     "help": [
       "Bu kompüterin internetə qoşula bildiyini yoxlayın.",
       "Quraşdırmanı yenidən başladın — tamamlanmış addımlar təkrarlanmayacaq.",

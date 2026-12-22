@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer est toujours en cours d'exécution. Fermez toutes les fenêtres OpenAmer et réessayez la mise à jour.",
     "help": [
       "Vérifiez que cet ordinateur peut accéder à Internet.",
       "Relancez la configuration : les étapes terminées ne seront pas répétées.",

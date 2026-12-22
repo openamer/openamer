@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "Mae OpenAmer yn dal i redeg. Caewch holl ffenestri OpenAmer a rhowch gynnig ar y diweddariad eto.",
     "help": [
       "Gwiriwch fod y peiriant hwn yn gallu cysylltu â'r rhyngrwyd.",
       "Rhedwch y gosodiad eto — ni chaiff camau sydd wedi gorffen eu hailadrodd.",

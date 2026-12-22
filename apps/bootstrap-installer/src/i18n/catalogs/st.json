@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer e ntse e sebetsa. Koala lifensetere tsohle tsa OpenAmer 'me u leke ntlafatso hape.",
     "help": [
       "Hlahloba hore khomphutha ena e kgona ho kena inthaneteng.",
       "Qala tlhophiso hape — mehato e qetilweng ha e phetwe.",

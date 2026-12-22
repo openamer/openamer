@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer vẫn đang chạy. Hãy đóng tất cả cửa sổ OpenAmer và thử cập nhật lại.",
     "help": [
       "Kiểm tra xem máy này có kết nối được Internet không.",
       "Chạy lại thiết lập — các bước đã hoàn tất sẽ không lặp lại.",

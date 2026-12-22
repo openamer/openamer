@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer rulează încă. Închide toate ferestrele OpenAmer și încearcă din nou actualizarea.",
     "help": [
       "Verifică dacă acest calculator se poate conecta la internet.",
       "Reia configurarea — pașii finalizați nu se repetă.",

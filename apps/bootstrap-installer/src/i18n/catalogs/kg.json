@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer ke na kusala kaka. Kanga ba fenetre yonso ya OpenAmer mpe meka kubongisa diaka.",
     "help": [
       "Prover'te, imeyet li eta mashina dostup k internetu.",
       "Zapustite ustanovku snova — zavershennye shagi ne povtoryayutsya.",

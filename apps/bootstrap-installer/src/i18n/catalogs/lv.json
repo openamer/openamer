@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer joprojām darbojas. Aizveriet visus OpenAmer logus un mēģiniet atjaunināt vēlreiz.",
     "help": [
       "Pārbaudiet, vai šim datoram ir piekļuve internetam.",
       "Palaidiet iestatīšanu vēlreiz — pabeigtās darbības netiks atkārtotas.",

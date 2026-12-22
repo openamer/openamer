@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer akyakola. Ggalawo amadirisa gonna ga OpenAmer era oddemu ogezeeko okuddaabiriza.",
     "help": [
       "Kebera nti ekyuma kino kisobola okuyungibwa ku yintaneeti.",
       "Ddamu okuteekateeka — emitendera egyaggwa tegiddibwamu.",

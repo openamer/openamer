@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer i kha ḓi shuma. Valani mafesetere oṱhe a OpenAmer, ni linge vhuyedzo nga hafhu.",
     "help": [
       "Sedzani uri uyu mutshini u kona u swikelela inthanethe.",
       "Itani nzudzanyo hafhu — maga o fhelaho ha nga dovhololwi.",

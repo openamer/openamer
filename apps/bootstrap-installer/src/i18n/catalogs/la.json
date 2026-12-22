@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer adhuc currit. Omnes fenestras OpenAmer claude et renovationem rursus tenta.",
     "help": [
       "Verifica machinam hanc ad interrete accedere.",
       "Reexecute configurationem — gradus finiti non iterantur.",

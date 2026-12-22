@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer e sa ntse e dira. Tswala difensetere tsotlhe tsa OpenAmer mme o leke go ntlafatsa gape.",
     "help": [
       "Netefatsa gore khomphiutha eno e kgona go tsena mo inthaneteng.",
       "Simolola thulaganyo gape — dikgato tse di fedileng ga di boelediwe.",

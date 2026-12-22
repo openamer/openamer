@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer ꇓꄿ ꑘꃅ. ꌠꁱꂷ OpenAmer ꁧꌠꄉꑳ ꃀꌠꄉꑳ, ꇓꄿ ꑘꃅ ꄉꑳꌠꄉꑳ.",
     "help": [
       "ꇈꁱꌠ ꈀꐥꌠ ꆹ ꋒꃅꇬ ꐊꄿꀋꄿ ꉜ。",
       "ꄓꅑ ꃅꐨ ꉈꑴ ꃅ — ꃅꉬꄉꌠ ꉈꑴ ꀋꃅ。",

@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer oraindik martxan dago. Itxi OpenAmer leiho guztiak eta saiatu eguneratzea berriro.",
     "help": [
       "Egiaztatu makina honek internetera iristea.",
       "Egin berriro konfigurazioa — amaitutako urratsak ez dira berriz errepikatzen.",

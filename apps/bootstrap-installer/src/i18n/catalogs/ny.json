@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer ikugwirabe ntchito. Tsekani mawindo onse a OpenAmer ndikuyesanso kusintha.",
     "help": [
       "Onetsetsani kuti kompyuta iyi imatha kulumikiza intaneti.",
       "Yambitsaninso kukonza koyambirira — magawo omalizidwa sabwerezedwa.",

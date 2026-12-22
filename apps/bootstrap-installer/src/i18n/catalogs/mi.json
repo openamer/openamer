@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "Kei te rere tonu a OpenAmer. Katia ngā matapihi OpenAmer katoa, kātahi ka whakamātau anō i te whakahōu.",
     "help": [
       "Tirohia mēnā ka taea e tēnei rorohiko te hono ki te ipurangi.",
       "Whakahaere anō i te tatūnga — kāore e tāruaruatia ngā hipanga kua oti.",

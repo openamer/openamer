@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer bɛ baara la kokura. OpenAmer feranw bɛɛ da, ka lajɛni kɛ kokura.",
     "help": [
       "A lajɛ ni nin masin bɛ se ka don ɛntɛrinɛti kan.",
       "Labɛnni daminɛ tuguni — taabolo dafalenw tɛ kɛ tuguni.",

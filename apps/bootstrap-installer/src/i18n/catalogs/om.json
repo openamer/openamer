@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer amma illee hojjechaa jira. Foddaa OpenAmer hunda cufiitii haaromsa ammas yaali.",
     "help": [
       "Kompiitarri kun interneetii qunnamuu akka danda'u mirkaneessi.",
       "Qindaa'ina irra deebi'ii raawwadhu — tarkaanfiiwwan xumuraman hin irra deebi'aman.",

@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer nū caraiti. Pairidā vispā OpenAmer duuarā uta paiti kərənu nauuō.",
     "help": [
       "Bu maşının internetə çıxışını yoxlayın.",
       "Qurulmanı yenidən işə salın — tamamlanmış addımlar təkrarlanmaz.",

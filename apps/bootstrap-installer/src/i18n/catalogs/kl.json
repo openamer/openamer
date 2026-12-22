@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer suli ingerlarpoq. OpenAmer-p ammassai tamaasa matukkit, kiisami nuussinermik kingullermik misilittakkit.",
     "help": [
       "Qarasaasiap matuma internettimut attaveqarsinnaanera misissuguk.",
       "Inissitsiterineq aallartiguk — alloriarnerit naammassereersut uteqqinneqassanngillat.",

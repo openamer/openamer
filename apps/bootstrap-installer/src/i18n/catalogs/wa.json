@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer rote co. Clôyez totes les finiesses OpenAmer et rissayîz l' mise a djoû.",
     "help": [
       "Verifyîz ki ciste éndjin ci pout s' raloyî al Daegntoele.",
       "Renondez l' astalaedje — les etapes dedja fwaite ni seront nén rfwaites.",

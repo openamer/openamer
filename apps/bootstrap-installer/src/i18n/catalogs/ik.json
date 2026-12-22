@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer suli aqsraġniqtuq. OpenAmer igalaat tamarmeng matutigilugit, aasii nutaaġunmik ata usuq piḷḷugu.",
     "help": [
       "Athugaðu að þessi vél geti tengst internetinu.",
       "Keyrðu uppsetningu aftur — lokið skref eru ekki endurtekin.",

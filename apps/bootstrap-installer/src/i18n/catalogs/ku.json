@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer hîn jî dimeşe. Hemû pencereyên OpenAmer bigire û nûvekirinê dîsa biceribîne.",
     "help": [
       "Kontrol bike ka ev makîne dikare bigihîje înternetê.",
       "Sazkirinê dîsa bimeşîne — gavên qediyayî nayên dubarekirin.",

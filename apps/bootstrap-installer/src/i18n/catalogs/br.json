@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "Emañ OpenAmer o redek c'hoazh. Serrit an holl brenestroù OpenAmer ha klaskit an hizivadenn en-dro.",
     "help": [
       "Gwiriit e c'hall an urzhiataer-mañ kevreañ ouzh ar genrouedad.",
       "Adloc'hit ar staliadur — ne vo ket adgraet ar pazennoù echuet.",

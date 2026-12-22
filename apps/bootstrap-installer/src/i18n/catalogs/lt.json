@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "„OpenAmer“ vis dar veikia. Uždarykite visus „OpenAmer“ langus ir bandykite atnaujinti dar kartą.",
     "help": [
       "Patikrinkite, ar šis kompiuteris gali prisijungti prie interneto.",
       "Paleiskite paruošimą dar kartą — atlikti veiksmai nebus kartojami.",

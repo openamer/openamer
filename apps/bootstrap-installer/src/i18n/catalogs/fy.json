@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer is noch hieltyd oan it draaien. Slút alle OpenAmer-finsters en probearje de fernijing opnij.",
     "help": [
       "Kontrolearje dat dizze masine it ynternet berikt.",
       "Run de ynstellings opnij — foltôge stappen wurde net opnij dien.",

@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer iracyakora. Funga amadirishya yose ya OpenAmer, hanyuma ugerageze kuvugurura ukundi.",
     "help": [
       "Reba ko iyi mudasobwa ishobora kugera kuri interineti.",
       "Ongera utangize iyinjizamo — intambwe zarangiye ntizisubirwamo.",

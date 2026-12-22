@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer loop steeds. Maak alle OpenAmer-vensters toe en probeer die opdatering weer.",
     "help": [
       "Maak seker dat hierdie rekenaar toegang tot die internet het.",
       "Voer die opstelling weer uit — voltooide stappe word nie herhaal nie.",

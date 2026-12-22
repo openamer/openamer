@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer yana gudana har yanzu. Rufe duk tagogin OpenAmer sannan ka sake gwada sabuntawa.",
     "help": [
       "Tabbatar cewa wannan na'ura na iya isa intanet.",
       "Gudanar da saitin sake — matakan da aka kammala ba a maimaita su ba.",

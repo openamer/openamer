@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer ota longo natango. Edha omawindo agehe gaOpenAmer no kambadhala okuyelela natango.",
     "help": [
       "Tala ngele okompiuta ndjika otayi vulu okuya kointaneta.",
       "Alulula elongekidho — oonkatu ndhoka dha pwa itadhi alululwa.",

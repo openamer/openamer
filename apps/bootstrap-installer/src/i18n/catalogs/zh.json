@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer 仍在运行。请关闭所有 OpenAmer 窗口，然后重试更新。",
     "help": [
       "检查这台电脑能否连接互联网。",
       "重新运行安装程序，已完成的步骤不会重复执行。",
