@@ -282,8 +282,15 @@ def _manifest_digest(entries: List[dict]) -> bytes:
 
 # ── seal / open ───────────────────────────────────────────────────────────────
 
-def seal(bundle: bytes, entries: List[dict], key: bytes) -> bytes:
-    """Encrypt + authenticate a bundle. Header carries KDF/format, not the key."""
+def seal(bundle: bytes, entries: List[dict], key: bytes, *, opaque: bool = False) -> bytes:
+    """Encrypt + authenticate a bundle. Header carries KDF/format, not the key.
+
+    ``opaque=True`` also seals the MANIFEST: the plaintext envelope lists every
+    path, size and sha256, which is fine for a private vault and a leak anywhere
+    public. An opaque envelope carries ciphertext + a sealed manifest, so its
+    file name reveals nothing about the tree it holds — that is what makes it
+    publishable without publishing the inventory.
+    """
     if len(key) != KEY_BYTES:
         raise ReplicationError(f"key must be {KEY_BYTES} bytes")
     aes = _aead()(key)
@@ -293,16 +300,25 @@ def seal(bundle: bytes, entries: List[dict], key: bytes) -> bytes:
         "cipher": "AES-256-GCM",
         "nonce": nonce.hex(),
         "entries": len(entries),
-        "manifest_sha256": _manifest_digest(entries).hex(),
         "encoding": "base64",
     }
+    if opaque:
+        header["opaque"] = True
+        header["manifest_nonce"] = os.urandom(NONCE_BYTES).hex()
+    else:
+        header["manifest_sha256"] = _manifest_digest(entries).hex()
     aad = json.dumps(header, sort_keys=True, separators=(",", ":")).encode("utf-8")
     ciphertext = aes.encrypt(nonce, bundle, aad)
     payload = {
         "header": header,
         "ciphertext": base64.b64encode(ciphertext).decode("ascii"),
-        "manifest": entries,
     }
+    if opaque:
+        blob = json.dumps(entries, sort_keys=True, separators=(",", ":")).encode("utf-8")
+        sealed_manifest = aes.encrypt(bytes.fromhex(header["manifest_nonce"]), blob, aad)
+        payload["manifest_ciphertext"] = base64.b64encode(sealed_manifest).decode("ascii")
+    else:
+        payload["manifest"] = entries
     return json.dumps(payload, sort_keys=True, separators=(",", ":")).encode("utf-8")
 
 
@@ -311,7 +327,6 @@ def open_sealed(envelope: bytes, key: bytes) -> tuple[bytes, List[dict], dict]:
     try:
         payload = json.loads(envelope.decode("utf-8"))
         header = payload["header"]
-        entries = payload["manifest"]
         if header.get("encoding") == "base64":
             ciphertext = base64.b64decode(payload["ciphertext"])
         else:
@@ -322,11 +337,23 @@ def open_sealed(envelope: bytes, key: bytes) -> tuple[bytes, List[dict], dict]:
 
     if header.get("format") != FORMAT_VERSION:
         raise ReplicationError(f"unsupported envelope format {header.get('format')!r}")
-    if _manifest_digest(entries).hex() != header.get("manifest_sha256"):
-        raise IntegrityError("manifest does not match the header digest")
-
     aes = _aead()(key)
     aad = json.dumps(header, sort_keys=True, separators=(",", ":")).encode("utf-8")
+
+    if payload.get("manifest_ciphertext"):
+        try:
+            blob = aes.decrypt(bytes.fromhex(header["manifest_nonce"]),
+                               base64.b64decode(payload["manifest_ciphertext"]), aad)
+            entries = json.loads(blob.decode("utf-8"))
+        except Exception as exc:
+            raise IntegrityError("sealed manifest failed (wrong key or tampered)") from exc
+    else:
+        entries = payload.get("manifest")
+        if not isinstance(entries, list):
+            raise IntegrityError("envelope carries no manifest")
+        if _manifest_digest(entries).hex() != header.get("manifest_sha256"):
+            raise IntegrityError("manifest does not match the header digest")
+
     try:
         bundle = aes.decrypt(nonce, ciphertext, aad)
     except Exception as exc:
@@ -456,7 +483,8 @@ def accept(envelope: bytes, store_dir: Optional[Path] = None, *, keep: int = 5) 
     header = payload.get("header") if isinstance(payload, dict) else None
     if not isinstance(header, dict) or header.get("format") not in (FORMAT_VERSION, 2):
         raise ReplicationError(f"unsupported envelope header: {header!r}")
-    if not isinstance(payload.get("manifest"), list):
+    opaque = bool(payload.get("manifest_ciphertext"))
+    if not isinstance(payload.get("manifest"), list) and not opaque:
         raise IntegrityError("envelope carries no manifest")
     try:
         if header["format"] == FORMAT_VERSION:
@@ -467,6 +495,11 @@ def accept(envelope: bytes, store_dir: Optional[Path] = None, *, keep: int = 5) 
                 _b64.b64decode(payload["ciphertext"], validate=True)
             else:
                 bytes.fromhex(payload["ciphertext"])
+            if opaque:
+                import base64 as _b64
+
+                _b64.b64decode(payload["manifest_ciphertext"], validate=True)
+                bytes.fromhex(header["manifest_nonce"])
         else:
             # v2 (per-recipient sealing): base64 nonce and ciphertext, and the
             # peer still needs no key — it stores what it cannot read.
@@ -498,8 +531,9 @@ def accept(envelope: bytes, store_dir: Optional[Path] = None, *, keep: int = 5) 
     return {
         "stored": str(path),
         "bytes": len(envelope),
-        "entries": len(payload["manifest"]),
+        "entries": len(payload["manifest"]) if isinstance(payload.get("manifest"), list) else header.get("entries", 0),
         "manifest_sha256": header.get("manifest_sha256"),
+        "opaque": opaque,
         "sha256": digest,
         "pruned": pruned,
     }
