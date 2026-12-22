@@ -238,13 +238,15 @@ IMPLEMENTATIONS: Dict[str, Implementation] = {
     "DIR-01": Implementation(
         "DIR-01", PARTIAL,
         ["agent/replication.py", "agent/replication_network.py",
-         "home:scripts/replicate_offsite.py"],
+         "home:scripts/replicate_offsite.py", "home:scripts/replica_boot_check.py"],
         "Sealed AES-GCM envelope with an authenticated manifest, real-restore "
-        "self-test (91 files), per-recipient X25519 sealing for peers, and an "
-        "off-site replica in a private Git host verified by download + unseal + "
-        "restore with a per-file sha256 (91/91). That is TWO failure domains, not "
-        "decentralised: peers=0 because no second host exists, and the machine key "
-        "has no recovery path yet.",
+        "self-test (91 files), per-recipient X25519 sealing for peers, and TWO "
+        "off-site artifacts in a private Git host verified by download + unseal + "
+        "restore with a per-file sha256: the fast identity snapshot and a clone "
+        "(1870 skills, the last 2500 of 7525 episodes, self-model, genesis, cron, "
+        "pedigree with node_id/generation/code commit) that passes a boot check. "
+        "That is two failure domains, not decentralised: peers=0 because no second "
+        "host exists, and the machine key has no recovery path yet.",
     ),
     "DIR-02": Implementation(
         "DIR-02", PARTIAL,

@@ -306,6 +306,12 @@ def _probe_replication() -> Probe:
                 f"{state.get('offsite_files')} files restored from the remote object)"
             )
         detail += f"; failure domains={state.get('failure_domains', 1)}; peers={state['peers']}"
+        if state.get("clone_ok"):
+            detail += (
+                f"; clone replica verified {state.get('clone_age_s')}s ago "
+                f"(generation {state.get('clone_generation')}, "
+                f"{state.get('clone_files')} files restored: skills + memory tail + pedigree)"
+            )
         if state.get("key_recovery") != "present":
             detail += " (machine key has no recovery path: the off-site copy outlives this disk but cannot be opened without it)"
         return Probe(PARTIAL, detail, values)

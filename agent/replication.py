@@ -36,8 +36,10 @@ from __future__ import annotations
 import hashlib
 import io
 import json
+import base64
 import os
 import shutil
+import subprocess
 import tarfile
 import tempfile
 import time
@@ -47,6 +49,10 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Dict, Iterable, List, Optional
 
+#: 2 belongs to per-recipient sealing (base64 content_nonce). Envelopes here are
+#: format 1; the optional header field ``encoding`` says how the ciphertext is
+#: written — "base64" (33% smaller) or absent (hex, the original form). Adding a
+#: field keeps every envelope already in the field readable.
 FORMAT_VERSION = 1
 KEY_BYTES = 32
 NONCE_BYTES = 12
@@ -110,14 +116,18 @@ def state_path() -> Path:
     return replication_dir() / "state.json"
 
 
-def offsite_path() -> Path:
+def offsite_path(kind: str = "fast") -> Path:
     """Record of the last verified off-site replica (the second failure domain).
 
     Written by ``scripts/replicate_offsite.py`` after it downloaded the sealed
     object back and restored it. A record that exists but is stale is still
     readable — the caller ages it, it is not silently dropped.
+
+    ``kind`` separates the two artifacts: ``fast`` (identity + config, the
+    artifact half of DIR-01) and ``clone`` (skills + memory + pedigree — what a
+    node needs to stand up as this agent).
     """
-    return replication_dir() / "offsite.json"
+    return replication_dir() / ("offsite.json" if kind == "fast" else f"offsite-{kind}.json")
 
 
 def recovery_path() -> Path:
@@ -284,12 +294,13 @@ def seal(bundle: bytes, entries: List[dict], key: bytes) -> bytes:
         "nonce": nonce.hex(),
         "entries": len(entries),
         "manifest_sha256": _manifest_digest(entries).hex(),
+        "encoding": "base64",
     }
     aad = json.dumps(header, sort_keys=True, separators=(",", ":")).encode("utf-8")
     ciphertext = aes.encrypt(nonce, bundle, aad)
     payload = {
         "header": header,
-        "ciphertext": ciphertext.hex(),
+        "ciphertext": base64.b64encode(ciphertext).decode("ascii"),
         "manifest": entries,
     }
     return json.dumps(payload, sort_keys=True, separators=(",", ":")).encode("utf-8")
@@ -301,7 +312,10 @@ def open_sealed(envelope: bytes, key: bytes) -> tuple[bytes, List[dict], dict]:
         payload = json.loads(envelope.decode("utf-8"))
         header = payload["header"]
         entries = payload["manifest"]
-        ciphertext = bytes.fromhex(payload["ciphertext"])
+        if header.get("encoding") == "base64":
+            ciphertext = base64.b64decode(payload["ciphertext"])
+        else:
+            ciphertext = bytes.fromhex(payload["ciphertext"])
         nonce = bytes.fromhex(header["nonce"])
     except Exception as exc:
         raise IntegrityError(f"malformed envelope: {exc}") from exc
@@ -447,7 +461,12 @@ def accept(envelope: bytes, store_dir: Optional[Path] = None, *, keep: int = 5) 
     try:
         if header["format"] == FORMAT_VERSION:
             bytes.fromhex(header["nonce"])
-            bytes.fromhex(payload["ciphertext"])
+            if payload.get("ciphertext") and header.get("encoding") == "base64":
+                import base64 as _b64
+
+                _b64.b64decode(payload["ciphertext"], validate=True)
+            else:
+                bytes.fromhex(payload["ciphertext"])
         else:
             # v2 (per-recipient sealing): base64 nonce and ciphertext, and the
             # peer still needs no key — it stores what it cannot read.
@@ -641,6 +660,7 @@ def status() -> dict:
     peers = load_peers()
     pushed = last.get("last_push") if isinstance(last.get("last_push"), dict) else {}
     offsite = load_offsite()
+    clone = load_offsite("clone")
 
     def age(stamp: object) -> Optional[int]:
         return round(time.time() - float(stamp)) if isinstance(stamp, (int, float)) else None
@@ -685,6 +705,17 @@ def status() -> dict:
             if isinstance(offsite.get("last_failure"), dict)
             else None
         ),
+        # --- clone: the replica that can stand up as this agent --------------
+        "clone_ok": bool(clone.get("ok")),
+        "clone_age_s": age(clone.get("verified_at")),
+        "clone_files": clone.get("restored_files") or 0,
+        "clone_object": clone.get("object"),
+        "clone_generation": (
+            clone["pedigree"].get("generation")
+            if isinstance(clone.get("pedigree"), dict)
+            else None
+        ),
+        "replica_generation": load_replica_meta().get("generation"),
     }
 
 
@@ -753,16 +784,16 @@ def _record_push(report: dict) -> None:
 
 # ── second failure domain (off-site replica) ───────────────────────────────────
 
-def load_offsite() -> Dict[str, object]:
+def load_offsite(kind: str = "fast") -> Dict[str, object]:
     """Last verified off-site replica record, or ``{}`` when none exists."""
     try:
-        data = json.loads(offsite_path().read_text(encoding="utf-8"))
+        data = json.loads(offsite_path(kind).read_text(encoding="utf-8"))
     except Exception:
         return {}
     return data if isinstance(data, dict) else {}
 
 
-def record_offsite(report: dict) -> dict:
+def record_offsite(report: dict, kind: str = "fast") -> dict:
     """Merge one off-site verification result into ``offsite.json``.
 
     Only a verified round trip replaces the success fields; a failure is kept
@@ -770,7 +801,7 @@ def record_offsite(report: dict) -> dict:
     timestamp. ``verified_at`` is stamped here, from the clock of the machine
     that actually unsealed the object — not from the caller's claim.
     """
-    current = load_offsite()
+    current = load_offsite(kind)
     now = time.time()
     if report.get("ok"):
         current.update({k: v for k, v in report.items() if k != "error"})
@@ -781,9 +812,175 @@ def record_offsite(report: dict) -> dict:
         current["last_failure"] = {"at": now, "error": str(report.get("error") or "unknown")[:300]}
     try:
         replication_dir().mkdir(parents=True, exist_ok=True)
-        tmp = offsite_path().with_suffix(".json.tmp")
+        tmp = offsite_path(kind).with_suffix(".json.tmp")
         tmp.write_text(json.dumps(current, indent=2), encoding="utf-8")
-        os.replace(tmp, offsite_path())
+        os.replace(tmp, offsite_path(kind))
     except OSError:
         pass
     return current
+
+
+# ── clone: the replica a better me can be built from ───────────────────────────
+#
+# The fast snapshot carries identity and config (91 files, ~5 MB): enough to
+# prove the cipher works, not enough to stand up a working install. A clone
+# snapshot carries what makes a node *be this agent*: every skill, the episodic
+# memory, the self-model, the genesis state, cron and config. Code is not copied;
+# it is pinned by git commit so the clone can fetch the exact tree.
+# "Replicators building a better me" needs the pedigree to travel with it.
+
+CLONE_SOURCES = (
+    "skills",
+    "memory/self_model",
+    "memory/genesis",
+    "memory/lifecycle",
+    "memory/world_model.jsonl",
+    "cron/jobs.json",
+    "config.yaml",
+)
+#: The episodic log is ~120 MB and grows every turn: sealed whole it would pass
+#: GitHub's 100 MB object limit and slow every run. The clone carries the most
+#: recent N episodes; ``replica.json`` records both numbers, so a partial memory
+#: is stated, not implied.
+CLONE_EPISODES_TAIL = 2500
+CLONE_EXCLUDES = DEFAULT_EXCLUDES + (
+    ".curator_backups",
+    ".hub",
+    "*.tar.gz",
+    "*.bak",
+    "*.bak-*",
+    ".tmp",
+)
+CLONE_MAX_FILE_BYTES = 160 * 1024 * 1024
+CLONE_MAX_BYTES = 512 * 1024 * 1024
+REPLICA_META = "replica.json"
+
+
+def node_id() -> str:
+    """Stable identity of THIS install: sha256 of the machine key, first 16 hex."""
+    try:
+        return hashlib.sha256(key_path().read_bytes()).hexdigest()[:16]
+    except OSError:
+        return "unknown"
+
+
+def replica_meta_path() -> Path:
+    return replication_dir() / REPLICA_META
+
+
+def load_replica_meta() -> dict:
+    try:
+        data = json.loads(replica_meta_path().read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    return data if isinstance(data, dict) else {}
+
+
+def code_commit() -> dict:
+    """Pin the code the clone must fetch: repo URL and the commit of this tree."""
+    tree = _home() / "openamer-agent"
+    url, sha = "", ""
+    try:
+        for args in (["config", "--get", "remote.origin.url"], ["rev-parse", "HEAD"]):
+            done = subprocess.run(
+                ["git", "-C", str(tree), *args],
+                capture_output=True, text=True, errors="replace", timeout=30,
+            )
+            if done.returncode == 0:
+                value = done.stdout.strip()
+                url = value if args[0] == "config" else url
+                sha = value if args[0] == "rev-parse" else sha
+    except Exception:  # noqa: BLE001 - pedigree without a commit is still honest
+        pass
+    return {"repo": url, "commit": sha}
+
+
+def _count_lines(path: Path) -> int:
+    try:
+        with open(path, "rb") as fh:
+            return sum(1 for _ in fh)
+    except OSError:
+        return 0
+
+
+def replica_manifest(*, generation: Optional[int] = None, parent: Optional[str] = None,
+                     base: Optional[Path] = None) -> dict:
+    """What a clone inherits, and from whom — the pedigree that travels with it."""
+    home = Path(base or _home())
+    previous = load_replica_meta()
+    try:
+        if not key_path().exists():
+            load_or_create_key()  # the node id is derived from the machine key
+    except Exception:
+        pass
+    meta = {
+        "node_id": node_id(),
+        "generation": int(generation if generation is not None
+                          else previous.get("generation") or 1),
+        "parent": parent if parent is not None else previous.get("parent", "origin"),
+        "created_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "code": code_commit(),
+        "capacity": {
+            "skills": sum(1 for _ in (home / "skills").glob("*/**/SKILL.md")) if (home / "skills").exists() else 0,
+            "episodes_total": _count_lines(home / "memory" / "longterm_episodes.jsonl"),
+            "episodes_in_clone": _count_lines(home / "replication" / "clone" / "episodes.jsonl"),
+            "cron_jobs": 0,
+        },
+    }
+    try:
+        jobs = json.loads((home / "cron" / "jobs.json").read_text(encoding="utf-8"))
+        payload = jobs if isinstance(jobs, list) else (jobs.get("jobs") or jobs)
+        meta["capacity"]["cron_jobs"] = len(payload) if hasattr(payload, "__len__") else 0
+    except Exception:
+        pass
+    return meta
+
+
+def write_replica_manifest(*, base: Optional[Path] = None, generation: Optional[int] = None,
+                           parent: Optional[str] = None) -> dict:
+    """Write ``replica.json`` into the state tree so it travels inside the clone."""
+    home = Path(base or _home())
+    meta = replica_manifest(generation=generation, parent=parent)
+    path = home / "replica.json"
+    try:
+        tmp = path.with_suffix(".json.tmp")
+        tmp.write_text(json.dumps(meta, indent=2), encoding="utf-8")
+        os.replace(tmp, path)
+    except OSError:
+        pass
+    return meta
+
+
+def write_clone_episodes(home: Path, tail: Optional[int] = None) -> Path:
+    """Last ``tail`` episodes as a bounded file the clone can carry."""
+    tail = tail or CLONE_EPISODES_TAIL
+    src = home / "memory" / "longterm_episodes.jsonl"
+    dst = home / "replication" / "clone" / "episodes.jsonl"
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    try:
+        with open(src, "rb") as fh:
+            lines = fh.readlines()[-tail:]
+    except OSError:
+        lines = []
+    tmp = dst.with_suffix(".jsonl.tmp")
+    tmp.write_bytes(b"".join(lines))
+    os.replace(tmp, dst)
+    return dst
+
+
+def build_clone_bundle(base: Optional[Path] = None, *, skipped_out: Optional[List[dict]] = None):
+    """(bundle, entries) for a clone snapshot: skills + memory + pedigree."""
+    home = Path(base or _home())
+    episodes = write_clone_episodes(home)
+    write_replica_manifest(base=home)
+    wanted = (*CLONE_SOURCES, "replica.json", "replication/clone/episodes.jsonl")
+    sources = [home / part for part in wanted if (home / part).exists()]
+    bundle, entries = build_bundle(
+        sources,
+        base=home,
+        max_bytes=CLONE_MAX_BYTES,
+        max_file_bytes=CLONE_MAX_FILE_BYTES,
+        excludes=CLONE_EXCLUDES,
+        skipped_out=skipped_out,
+    )
+    return bundle, entries
