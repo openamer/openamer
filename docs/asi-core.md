@@ -1,8 +1,8 @@
 # OpenAmer ASI Core
 
-> **Correction, measured 2026-12-22.** Four claims on this page do not survive measurement: the heartbeat state file `memory/asi_heartbeat.json` holds **14** subsystems (not 10); the cron fleet is **175 jobs, 100 enabled** (the heartbeat did not replace 84); the capability audit `capability_inventory.json` reports **25 of 28** working — 2 partial, 0 broken, 1 blocked (not 16/16 proven); and the A2A transport is a **single-node prototype** whose peer set is empty (not a global mesh). The page below is otherwise kept as written on 2026-09-25.
+> **Correction, measured 2026-12-22.** Four claims on this page do not survive measurement: the heartbeat state file `memory/asi_heartbeat.json` holds **14** subsystems (not 10); the cron fleet is **175 jobs, 100 enabled** (the heartbeat did not replace 84); the capability audit `capability_inventory.json` reports **26 of 28** working — 1 partial, 0 broken, 1 blocked (not 16/16 proven); and the A2A transport is a **single-node prototype** whose peer set is empty (not a global mesh). The page below is otherwise kept as written on 2026-09-25.
 
-**5 native model tools · one heartbeat over 14 subsystems · 25/28 capabilities working (audit 2026-12-22) · CLI · single-node A2A prototype**
+**5 native model tools · one heartbeat over 14 subsystems · 26/28 capabilities working (audit 2026-12-22) · CLI · single-node A2A prototype**
 
 ---
 
