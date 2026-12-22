@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer daal di dox. Tëj lépp fenet OpenAmer yi te jéema yeesalaat.",
     "help": [
       "Wóorallil ne masin bii mën na jot ci internet.",
       "Doxalaat samp gi — jéego yi jeex duñu leen defaat.",

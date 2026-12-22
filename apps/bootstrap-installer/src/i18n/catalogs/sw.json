@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer bado inaendesha. Funga madirisha yote ya OpenAmer na ujaribu kusasisha tena.",
     "help": [
       "Hakikisha kompyuta hii inaweza kuunganika kwenye intaneti.",
       "Endesha usanidi tena — hatua zilizokamilika hazitarudiwa.",

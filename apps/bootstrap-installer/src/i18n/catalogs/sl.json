@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer še vedno deluje. Zaprite vsa okna OpenAmer in znova poskusite s posodobitvijo.",
     "help": [
       "Preverite, ali ima ta računalnik dostop do interneta.",
       "Znova zaženite nastavitev — dokončani koraki se ne ponovijo.",

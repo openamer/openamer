@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "Tē haere tonu ra ʻo OpenAmer. ʻA pūpū i te mau ʻōrama OpenAmer atoa, e ʻa tamata faʻahou i te faʻafanoʻoraa.",
     "help": [
       "Hi'opo'a e e nehenehe teie roro uira e tū'ati i te itenati.",
       "Ha'amata fa'ahou i te fa'aineinera'a — e'ita te mau tuha'a i oti e rave-fa'ahou-hia.",

@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer isasebenta. Vala wonkhe emafasitela e-OpenAmer bese uphindze uzame kubuyeketa.",
     "help": [
       "Hlola kutsi lomshini uyakhona kufinyelela ku-inthanethi.",
       "Phindza usebentise kusetha — tinyatselo letiphelile atiphindvwa.",

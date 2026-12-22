@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer hali ham ishlamoqda. Barcha OpenAmer oynalarini yoping va yangilanishni qayta urinib ko‘ring.",
     "help": [
       "Bu kompyuter internetga ulana olishini tekshiring.",
       "Sozlashni qayta ishga tushiring — bajarilgan bosqichlar takrorlanmaydi.",

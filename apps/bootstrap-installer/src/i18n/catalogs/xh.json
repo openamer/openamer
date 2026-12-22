@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "I-OpenAmer isasebenza. Vala zonke iifestile ze-OpenAmer kwaye uzame uhlaziyo kwakhona.",
     "help": [
       "Jonga ukuba lo matshini uyakwazi na ukufikelela kwi-intanethi.",
       "Qhuba useto kwakhona — amanyathelo agqityiweyo akaphindwa.",

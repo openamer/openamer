@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer hâlâ çalışıyor. Tüm OpenAmer pencerelerini kapatıp güncellemeyi yeniden deneyin.",
     "help": [
       "Bu makinenin internete erişebildiğini kontrol edin.",
       "Kurulumu tekrar çalıştırın — tamamlanan adımlar tekrarlanmaz.",

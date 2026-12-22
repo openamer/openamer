@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer henizem işleýär. Ähli OpenAmer penjirelerini ýapyň we täzelenmegi ýene-de synanyşyň.",
     "help": [
       "Bu kompýuteriň internete birigip bilýändigini barlaň.",
       "Gurnamany täzeden işlediň — tamamlanan ädimler gaýtalanmaz.",

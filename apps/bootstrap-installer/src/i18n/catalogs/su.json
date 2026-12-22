@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer masih jalan. Tutup sadaya jandela OpenAmer teras cobian ngamutahirkeun deui.",
     "help": [
       "Pariksa yén komputer ieu bisa nyambung ka internét.",
       "Jalankeun deui pangaturan — léngkah anu geus réngsé moal diulang.",

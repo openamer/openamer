@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer kunanraq purichkanmi. Tukuy OpenAmer ventanakunata wichqay, chaymanta musuqyachiyta hukmanta kallpachay.",
     "help": [
       "Kay computadora internetman haykuyta atinchu chayta qhaway.",
       "Wakichiyta hukmanta qallariy — tukusqa puriykunaqa mana kutichikunchu.",

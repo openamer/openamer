@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "O lo'o tamoe pea OpenAmer. Tapuni uma fa'amalama OpenAmer ma toe taumafai le fa'afouga.",
     "help": [
       "Siaki pe mafai e lenei masini ona feso'ota'i i le initaneti.",
       "Toe fai le fa'atulagaina — e lē toe faia la'asaga ua mae'a.",

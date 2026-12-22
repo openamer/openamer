@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer è anc en funcziun. Serrai tut las fanestras dad OpenAmer e pruvai danovamain l'actualisaziun.",
     "help": [
       "Controllescha che quest computer possia acceder a l'internet.",
       "Exequescha danovamain la configuraziun — pass terminads na vegnan betg repetids.",

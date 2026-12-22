@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer da so reyɛ adwuma. Ka OpenAmer windows nyinaa to mu na san bɔ update no mmɔ.",
     "help": [
       "Hwɛ sɛ saa afiri yi tumi kɔ intanɛt so.",
       "Yɛ nhyehyɛe no bio — wɔrensan nyɛ anammɔn a wɔawie no.",

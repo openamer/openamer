@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer körs fortfarande. Stäng alla OpenAmer-fönster och försök uppdatera igen.",
     "help": [
       "Kontrollera att den här datorn har internetåtkomst.",
       "Kör konfigurationen igen — slutförda steg upprepas inte.",

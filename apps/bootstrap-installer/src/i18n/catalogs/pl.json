@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer nadal działa. Zamknij wszystkie okna OpenAmer i ponów aktualizację.",
     "help": [
       "Sprawdź, czy ten komputer ma dostęp do internetu.",
       "Uruchom konfigurację ponownie — ukończone kroki nie będą powtarzane.",
