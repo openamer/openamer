@@ -4,7 +4,7 @@ title: productivity
 
 # 📋 productivity
 
-11 skills
+12 skills
 
 - [airtable](airtable/) — Airtable REST API via curl. Records CRUD, filters, upserts.
 - [docx](docx/) — Create, read, edit Word .docx documents and templates.
@@ -17,3 +17,4 @@ title: productivity
 - [powerpoint](powerpoint/) — Create, read, edit .pptx decks, slides, notes, templates.
 - [teams-meeting-pipeline](teams-meeting-pipeline/) — Teams meeting summaries, job replay, Graph subscriptions.
 - [xlsx](xlsx/) — Create, read, edit Excel .xlsx spreadsheets and CSVs.
+- [e-rechnung](e-rechnung/) - Use when a German e-invoice (XRechnung) must be issued.

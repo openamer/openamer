@@ -1,0 +1,49 @@
+{
+ "number": "RE-2026-0001",
+ "issue_date": "2026-12-22",
+ "due_date": "2027-01-05",
+ "buyer_reference": "Bestellung 4711",
+ "currency": "EUR",
+ "payment_terms": "Zahlbar innerhalb 14 Tagen ohne Abzug.",
+ "seller": {
+  "name": "Beispiel GmbH",
+  "street": "Hauptstr. 1",
+  "city": "Berlin",
+  "postal_code": "10115",
+  "country": "DE",
+  "vat_id": "DE123456789",
+  "endpoint": "rechnung@beispiel.de",
+  "endpoint_scheme": "EM",
+  "iban": "DE89370400440532013000"
+ },
+ "buyer": {
+  "name": "Kunde AG",
+  "street": "Nebenweg 9",
+  "city": "Hamburg",
+  "postal_code": "20095",
+  "country": "DE",
+  "vat_id": "DE987654321",
+  "endpoint": "einkauf@kunde.de",
+  "endpoint_scheme": "EM"
+ },
+ "lines": [
+  {
+   "description": "Beratung Dezember 2026",
+   "quantity": 10,
+   "unit_price": "120.00",
+   "vat_rate": 19
+  },
+  {
+   "description": "Fachbuch",
+   "quantity": 2,
+   "unit_price": "39.90",
+   "vat_rate": 19
+  },
+  {
+   "description": "Schulung (steuerfrei)",
+   "quantity": 1,
+   "unit_price": "500.00",
+   "vat_rate": 0
+  }
+ ]
+}
