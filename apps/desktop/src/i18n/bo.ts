@@ -344,7 +344,7 @@ export const bo = defineLocale({
         display: 'སྟོན་ཁ་',
         language: 'སྐད་ཡོལ།',
         pet: 'གྲོགས་པོ།',
-        theme: 'Theme'
+        theme: 'བརྗིད་པར་'
       },
       modelViews: {
         main: 'གཙོ་མཁེན་དཔེ་མཚུན།',
@@ -1039,11 +1039,11 @@ export const bo = defineLocale({
       title: 'རང་བཟོ་མཐུད་མཐུད།',
       delete: 'མཐུད་མཐུད་སྤྲོད་པ།',
       emptyTitle: 'རང་བཟོ་མཐུད་མཐུད་མེད།',
-      emptyDesc: 'Add an OpenAI-compatible endpoint below.',
+      emptyDesc: 'OpenAI དང་མཐུན་པའི་ endpoint ཞིག་འོག་ཏུ་སྣོན་དགོས།',
       providerId: 'མཁྲེས་པའི་ངོས་འཛིན།',
       endpointUrl: 'མཐུད་མཐུད་ཁ་ཕྱོགས།',
       defaultModel: 'གོ་རིམ་དཔེ་མཚུན་',
-      apiKey: 'API Key',
+      apiKey: 'API སྟེ',
       useForNewChats: 'Use for new chats',
       discover: 'མਾདེལ་རིགས་རྙེད་སྤྲོད་པ།',
       newEndpoint: 'མཐའ་མཚམས་གསར་པ།'
@@ -1064,17 +1064,17 @@ export const bo = defineLocale({
       guiConsequence: 'the desktop Chat GUI (this app and its data)',
       liteTitle: 'Uninstall GUI + agent, keep my data',
       liteDesc: 'Remove the app and the OpenAmer agent, but keep config, chats, and secrets for a future reinstall.',
-      liteConsequence: 'the Chat GUI and the OpenAmer agent (config, chats, and secrets are kept)',
+      liteConsequence: 'Chat GUI དང་ OpenAmer agent (config, chats, དང་ secrets ཉར་བཞག་ཡོད།)',
       fullTitle: 'ཡོངས་རྫོགས་ཕྱིར་འཐེལ།',
       fullDesc: 'Remove the app, the agent, and all user data - config, chats, scheduled jobs, secrets, logs.',
-      fullConsequence: 'EVERYTHING - the Chat GUI, the OpenAmer agent, and all of your config, chats, secrets, and logs'
+      fullConsequence: 'ཚང་མ་ - Chat GUI, OpenAmer agent, དང་ཁྱེད་ཀྱི་ config, chats, secrets, དང་ logs ཚང་མ།'
     },
     billingUi: {
       threshold: 'ཚད་གཞི།',
-      thresholdAria: 'Auto-refill threshold',
+      thresholdAria: 'Auto-refill ཚད་',
       reloadTo: 'སླར་གསོའི་ཚད་།',
       reloadToAria: 'Auto-refill reload-to amount',
-      turnOffQuestion: 'Turn off auto-refill?',
+      turnOffQuestion: 'Auto-refill བិད་པར་གནང་།',
       turnOff: 'བិད་པ།',
       disable: 'བཀག་བཅོས།',
       openVerification: 'དཔྱངས་དཔོག་ཤིག་འདྲེབས།',
@@ -1944,7 +1944,7 @@ ${mode} ཡི་སོར་བཞག་རྒྱུན་འཁྱོངས་
       'every-15-minutes': 'སྐར་མ་བཅོ་ལྔ་རེར',
       custom: 'Cron ཡིག་ཚདདང་རང་བཞིན་སྐད'
     },
-    dayFallback: value => `day ${value}`,
+    dayFallback: value => `ཉིན་ ${value}`,
     everyDayAt: time => `ཉིན་ལྟར་ ${time} ལ།`,
     weekdaysAt: time => `ལས་ཉིན་རེར་ ${time} ལ།`,
     everyDayOfWeekAt: (day, time) => `${day} རེའི་ ${time} ལ།`,

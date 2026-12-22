@@ -1236,7 +1236,7 @@ export const oc = defineLocale({
     recentLogs: 'Journals recents',
     noLogs: 'Cap journal carregat per ara.',
     days: count => `${count}j`,
-    statSessions: 'Sessions',
+    statSessions: 'Sessiones',
     statApiCalls: 'Apels API',
     statTokens: 'Tokens entrants/sortints',
     statCost: 'Cost estimat',

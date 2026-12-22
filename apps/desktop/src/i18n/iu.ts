@@ -336,7 +336,7 @@ export const iu = defineLocale({
         connect: 'ᐊᓪᓚᕈᑎᑦ ᐊᒻᒪ ᑭᓕᑦ',
         behavior: 'ᐱᓕᕆᔾᔪᑎᒃ',
         surface: 'ᖃᐅᔨᓴᕈᑎᒃ',
-        system: 'ᓯስተᒧᑦ'
+        system: 'System'
       },
       appearanceViews: {
         display: 'ᑕᑯᒃᓴᐅᑎᒃ',
@@ -1023,37 +1023,37 @@ export const iu = defineLocale({
       defaultModel: 'ᐱᖁᑎ ᐱᖁᑎᒃᓴᐅᑎᒃ',
       apiKey: 'API Key',
       useForNewChats: 'ᐊᑐᖅᑕᐅᔪᖅ ᐅᖃᓪᓚᒃᑐᑎᒃ ᓄᑖᓄᑦ',
-      discover: 'Discover models',
-      newEndpoint: 'New endpoint'
+      discover: 'Kinaatitut models',
+      newEndpoint: 'Nunaaqtuq endpoint'
     },
     computerUse: {
-      checking: 'Checking Computer Use status…',
-      installHint: 'Install the cua-driver backend below to drive this machine.',
+      checking: 'Computer Use status-mik qaujisarniq…',
+      installHint: 'Cua-driver backend-mik install-iqquvut ituunnguqtut machine-mik drive-iqquvut.',
       screenRecording: 'Screen Recording',
       driverHealth: 'Driver health',
-      ready: 'Computer Use is ready. Ask the agent to capture an app and click around.'
+      ready: 'Computer Use ready-mi. Agent-mik aapp-mik capture-iqquvut click-iqquvut.'
     },
     uninstall: {
       dangerZone: 'Danger zone',
       confirm: 'Confirm uninstall',
       action: 'Uninstall OpenAmer',
       guiTitle: 'Uninstall Chat GUI only',
-      guiDesc: 'Remove this desktop app. The OpenAmer agent, your config, and chats all stay.',
-      guiConsequence: 'the desktop Chat GUI (this app and its data)',
+      guiDesc: 'Desktop app-mik remove-iqquvut. OpenAmer agent, config, chats ulluunnguqtut.',
+      guiConsequence: 'the desktop Chat GUI (app-mik data-mik)',
       liteTitle: 'Uninstall GUI + agent, keep my data',
-      liteDesc: 'Remove the app and the OpenAmer agent, but keep config, chats, and secrets for a future reinstall.',
-      liteConsequence: 'the Chat GUI and the OpenAmer agent (config, chats, and secrets are kept)',
+      liteDesc: 'App-mik OpenAmer agent-mik remove-iqquvut, config, chats, secrets keep-iqquvut reinstall-mi.',
+      liteConsequence: 'the Chat GUI and the OpenAmer agent (config, chats, secrets keep-iqquvut)',
       fullTitle: 'Uninstall everything',
-      fullDesc: 'Remove the app, the agent, and all user data - config, chats, scheduled jobs, secrets, logs.',
-      fullConsequence: 'EVERYTHING - the Chat GUI, the OpenAmer agent, and all of your config, chats, secrets, and logs'
+      fullDesc: 'App-mik, agent-mik, user data-mik remove-iqquvut - config, chats, scheduled jobs, secrets, logs.',
+      fullConsequence: 'EVERYTHING - Chat GUI, OpenAmer agent, config, chats, secrets, logs'
     },
     billingUi: {
       threshold: 'Threshold',
-      thresholdAria: 'Auto-refill threshold',
-      reloadTo: 'Reload to',
-      reloadToAria: 'Auto-refill reload-to amount',
-      turnOffQuestion: 'Turn off auto-refill?',
-      turnOff: 'Turn off',
+      thresholdAria: 'ᓂᕐᕿᓯᖅ ᓄᖅᑲᖅᑎᖅ ᐊᒃᓴᖅ',
+      reloadTo: 'ᓄᖅᑲᖅᑎᖅ ᓕᖅᑲᖅ',
+      reloadToAria: 'ᓂᕐᕿᓯᖅ ᓄᖅᑲᖅᑎᖅ ᓕᖅᑲᖅ',
+      turnOffQuestion: 'ᓂᕐᕿᓯᖅ ᓄᖅᑲᖅᑎᖅ ᓴᖅᑲᖅᑎᖅ?',
+      turnOff: 'ᓴᖅᑲᖅᑎᖅ',
       disable: 'ᐊᐃᑉᐱᒋᑦ',
       openVerification: 'ᐊᐃᑦᑐᑦ ᖃᐅᔨᓴᕈᑎᒃᓴᒧᑦ',
       dismiss: 'ᐊᐃᑉᐱᒋᑦ',
@@ -1185,7 +1185,7 @@ export const iu = defineLocale({
     searchPlugins: 'ᐐᓚܓᔅᓂᒃ ᕿᒥᕐᕈᑎ...',
     pluginsCount: n => `${n} ᐐᓚܓᔅᓂᒃ`,
     pluginsEmptyTitle: 'ᐐᓚܓᔅᓂᒃ ᑐᓂᓯᓚᐅᙱᑦᑐᑦ',
-    pluginsEmptyDesc: 'Git getRepository-ᖑᑦ ᐊᑐᖅᑎᑦᓯᓗᒍ — ᐊܓੈਂᑦ ᐐᓚܓᔅᓂᒃ ᐱᒋᐊᖅᑐᐃᓚᐅᙱᑦᑐᑦ ᐱᔭᐅᙱᑦᑐᑦ.',
+    pluginsEmptyDesc: 'Install one from a Git repository above — agent plugins stay inert until enabled.',
     pluginsNoMatch: 'ᐐᓚܓᔅᓂᒃ ᕿᒥᕐᕈᑎᒧᑦ ᑐᑭᓕོᖅᑐᑦ ᓇᓂᓯᓚᐅᙱᑦᑐᑦ',
     pluginsLoadFailed: 'ᐊᓯᖅᑯᓯ ᐱᓕᖅᑕᖅ ᐱᓕᖅᑕᖅ',
     pluginsInstall: 'ᐊᓚᖏᑦ',
@@ -1200,7 +1200,7 @@ export const iu = defineLocale({
     pluginsDiscoverAction: query => `GitHub-mi search-iqquvut "${query}"`,
     pluginsDiscoverResults: (n, query) => `${n} ᑎᑎᕋᐅᓯᕐᕕᑦ ᓇᓗᓇᐃᖅᓯᒪᔪᑦ openamer-plugin ᒥᒃᓵᓄᑦ "${query}"`,
     pluginsDiscoverEmpty: query =>
-      `GitHub ᐅᐉᒃᑐᖓ ${query} ᒧᐊᑕᖅᑐᖅ — ᒧᐊᑕᖅᑐᖅ ᐱᓇᓱᐊᕈᑎᓂ ᑐᑭᖃᖅᑐᓂ openamer-plugin, ᐊᒻᒪ ᖃᐅᑕᒫᑦ ᒧᐊᑕᖅᑐᑦ  제한ᑕᐅᔪᑦ. ᐱᓇᓱᐊᕈᑎᒥᒃ ᐃᑎᖑᑎᑦᑎᓗᒍ ᖁᑦᑎᒍᒃ.`,
+      `Nothing on GitHub for "${query}" — the search only finds repositories carrying the openamer-plugin topic, and unauthenticated GitHub search is rate limited. Install an exact owner/repo above instead.`,
     pluginsStatusInactive: 'ᐊᐃᑉᐱᖅᑐᖅ',
     pluginsToggleFailed: 'ᐱᓚᒍᐃᑦ ᐊᓯᐊᕈᑕᐅᔪᓐᓇᙱᑦᑐᖅ'
   },
@@ -3431,7 +3431,7 @@ export const iu = defineLocale({
     agents: 'ᐱᑎᑦᑎᔩᑦ',
     artifacts: 'ᓴᓇᐅᑎᑦ',
     keybinds: 'ᑭBoardManagerᐅᑉ ᐊᑐᐃᓐᓇᖅᑐᑦ',
-    about: 'OpenAmer ᒥ关于',
+    about: 'About OpenAmer',
     search: 'ᕿᓂᕐᓂᖅ',
     language: 'ᐅᖃᐅᓯᖅ',
     theme: 'ᑕᑯᒃᓴᐅᑎ',

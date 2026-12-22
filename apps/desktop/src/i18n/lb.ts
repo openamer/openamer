@@ -888,7 +888,7 @@ export const lb = defineLocale({
       setDefault: 'Als Standard setzen',
       addPreset: 'Preset bäisetzen',
       addReference: 'Referenzmodell bäisetzen',
-      aggregator: 'Aggregator'
+      aggregator: 'Sammler'
     },
     providers: {
       connectAccount: 'Kont verbannen',

@@ -878,12 +878,12 @@ export const da = defineLocale({
       moaDesc:
         'Konfigurer navngivne forudindstillinger, der vises som modeller under Mixture of Agents-provideren. Aggregatoren er den handlende model – den kører hvert trin i værktøjsløkken, og størstedelen af kørselens omkostninger faktureres til dens provider.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary ${count === 1 ? 'opgave' : 'opgaver'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} ${count === 1 ? 'opgave' : 'opgaver'} (${names}) kører stadig på ${provider}, ikke din primære model.`,
       otherProviders: 'andre providere',
       setDefault: 'Angiv som standard',
       addPreset: 'Tilføj forudindstilling',
       addReference: 'Tilføj referencemodel',
-      aggregator: 'Aggregator'
+      aggregator: 'Samler'
     },
     providers: {
       connectAccount: 'Tilslut en konto',
@@ -1086,7 +1086,7 @@ export const da = defineLocale({
       loading: 'Indlæser indstillinger for hukommelsesudbyder...',
       settingsTitle: label => `Indstillinger for ${label}`,
       pillSet: label => `Indstil ${label}`,
-      pillUnset: label => `${label} not set`,
+      pillUnset: label => `${label} ikke angivet`,
       fullConfig: 'Fuld konfiguration…'
     }
   },

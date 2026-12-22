@@ -427,7 +427,7 @@ export const oj = defineLocale({
       installTitle: "Aabida' iwidi VS Code",
       installDesc:
         "Aabida' Marketplace extension id (dracula-theme.theme-dracula) ji-aanjitooyin color theme iwidi desktop palette.",
-      installPlaceholder: 'publisher.extension',
+      installPlaceholder: 'ᒪᓯᓇᐃᑲᓂᑫ.ᐅᒋᑕᐧᐊᓐ',
       installButton: "Aabida'",
       installing: "Aabida'ang…",
       installError: 'Gaawiin gii-aabidaadesinoon iwidi theme.',
@@ -475,22 +475,22 @@ export const oj = defineLocale({
         turnOffFailed: "Gaawiin gii-booni'igaadesinoon bwaan."
       },
       themeDescriptions: {
-        cyberpunk: 'Neon green on black — matrix terminal',
-        ember: 'Warm crimson and bronze — forge vibes',
-        midnight: 'Deep blue-violet with cool accents',
-        mono: 'Clean grayscale — minimal and focused',
-        openamer: 'Glass neutrals with OpenAmer blue accents',
-        'openamer-2026': 'Neutral greys, near-black actions, pill composer — the 2026 standard',
-        slate: 'Cool slate blue — focused developer theme'
+        cyberpunk: 'Neon mashkikii bi mashkikii — matrix terminal',
+        ember: 'Warm crimson bi bronze — forge vibes',
+        midnight: 'Deep blue-violet bi cool accents',
+        mono: 'Gichi-waabishk — minimal and focused',
+        openamer: 'Glass neutrals bi OpenAmer blue accents',
+        'openamer-2026': 'Neutral greys, near-black actions, pill composer — 2026 standard',
+        slate: 'Cool slate blue — developer theme'
       },
-      themeSearchPlaceholder: 'Search your themes or the VS Code Marketplace…',
-      themeMarketplaceTag: 'From the VS Code Marketplace'
+      themeSearchPlaceholder: 'Mino-giizhigad themes aaniish VS Code Marketplace…',
+      themeMarketplaceTag: 'VS Code Marketplace gaa-izhi-wiidook'
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
     about: {
-      heading: 'OpenAmer Desktop',
-      version: value => `Version ${value}`,
+      heading: 'OpenAmer ᒥᑲᓇ',
+      version: value => `ᓇᑲᓐ ${value}`,
       versionUnavailable: 'Gaawiin aabidesinoon version',
       updates: 'Oshkitoonsowinan',
       checkNow: 'Nandodan noongom',
@@ -579,10 +579,10 @@ export const oj = defineLocale({
       remoteDesc: "Mamawizhi' onowe desktop shell iwidi remote OpenAmer backend.",
       remoteAuthHint:
         "Hosted gateways aabida' OAuth odoon username miinawaa password; self-hosted daa-aabida' session token.",
-      cloudTitle: 'OpenAmer Cloud',
+      cloudTitle: 'OpenAmer ᐙᓂᐸᓐ',
       cloudDesc:
         "Mazinaakize bezhig apii iwidi OpenAmer Cloud, miinawaa onadin agents iwidi giin account — gaawiin URL ji-aabida'ang.",
-      cloudSignInTitle: 'OpenAmer Cloud',
+      cloudSignInTitle: 'OpenAmer ᐙᓂᐸᓐ',
       cloudSignIn: 'Mazinaakize iwidi OpenAmer Cloud',
       cloudSignedIn: 'Gii-mazinaakize iwidi OpenAmer Cloud',
       cloudNeedsSignIn: 'Mazinaakize iwidi OpenAmer Cloud ji-mikamang agents iwidi giin account.',
@@ -666,16 +666,16 @@ export const oj = defineLocale({
         'OpenAmer maajii-izhichigaade iwidi remote iwidi SSH, miinawaa tunneled iwidi onowe app — gaawiin gegoo ji-maajii-izhitoojin. Aabide key-based SSH access iwidi host.',
       sshTrustHint:
         "Host key gii-waabanda'igaade iwidi, gii-naaskawaadizid miinawaa gii-pinned; aanji-izhichigewin iwidi naago da-gaawiin naaskawaadizisinoon.",
-      sshHostTitle: 'Host',
+      sshHostTitle: 'ᐅᑭᒪ',
       sshHostDesc: 'user@host, odoon Host alias iwidi ~/.ssh/config.',
       sshHostPick: 'Onadin bezhig host…',
-      sshHostPickTitle: 'Host',
+      sshHostPickTitle: 'ᐅᑭᒪ',
       sshHostPickDesc: "Host alias iwidi ~/.ssh/config, odoon Custom ji-ozhibii'ang bezhig.",
       sshHostCustom: "Custom (ozhibii'an giin)…",
       sshUserTitle: 'Aabajitod',
       sshUserDesc: 'Blank = ~/.ssh/config odoon giin noongom aabajitod.',
       sshUserPlaceholder: 'iwidi ~/.ssh/config',
-      sshPortTitle: 'Port',
+      sshPortTitle: 'ᐙᓂᑲᓐ',
       sshPortDesc: 'Blank = 22 odoon ~/.ssh/config port.',
       sshKeyTitle: "Mazina'igan identity",
       sshKeyDesc: 'Izhiwin private key. Blank = ssh-agent odoon ~/.ssh/config.',
@@ -763,7 +763,7 @@ export const oj = defineLocale({
       statusOff: 'Aabidesinoon',
       allServers: 'Gakina servers',
       authenticatedTitle: 'Gii-mazinaakize',
-      authenticatedMessage: (server, count) => `${server}: ${count} tools`,
+      authenticatedMessage: (server, count) => `${server}: ${count} ᓯᐃᔑᑲᓇᓐ`,
       waitingForBrowser: 'Babaamendan browser…',
       authenticate: 'Mazinaakize',
       unsavedConnect: "Gaawiin gii-ganawendamasinoon — ganawendan mcp.json iwidi mamawizhi'ang.",
@@ -829,12 +829,12 @@ export const oj = defineLocale({
         }
       },
       moaDesc:
-        'Configure named presets that appear as models under the Mixture of Agents provider. The aggregator is the acting model - it runs every step of the tool loop and most of the run cost is billed to its provider.',
+        'Configure named presets gaa-izhi-wiidook Mixture of Agents provider. The aggregator is the acting model - it runs every step of the tool loop and most of the run cost is billed to its provider.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
-      otherProviders: 'other providers',
-      setDefault: 'Set default',
-      addPreset: 'Add preset',
+        `${count} ᐐᒋᐊᓂᑭ${count === 1 ? '' : 's'} (${names}) ᑲᔦ ᐱᒧᔅ ᐅᓂ ${provider}, ᑲᐎᓐ ᑭᓇᐌ ᒥᑎᒧᐋᑭ.`,
+      otherProviders: 'eiyandawen providers',
+      setDefault: 'Shejige default',
+      addPreset: 'Daga preset',
       addReference: 'ᐊᑐᐣ ᐊᓂᔅᐣ ᒧᐣᐣᐣ',
       aggregator: 'ᐊᑲᐣᐣᐣ'
     },
@@ -899,8 +899,8 @@ export const oj = defineLocale({
       loading: 'ᐯᐣ-ᐯᐣ ᐯᐣ-ᐯᐣ ᐯᐣ-ᐯᐣ...',
       settingsTitle: label => `${label} ᐯᐣ-ᐯᐣ`,
       pillSet: label => `${label} ᐯᐣ-ᐯᐣ`,
-      pillUnset: label => `${label} not set`,
-      fullConfig: 'Full config…'
+      pillUnset: label => `${label} ᐊᓂᔅᐣᐣ`,
+      fullConfig: 'Gichi-giizhigad…'
     }
   },
   commandCenter: {
@@ -1574,7 +1574,7 @@ export const oj = defineLocale({
       running: count => `${count} izhichige`,
       cron: 'Cron',
       openCron: "Baakoda'an cron jobs",
-      webhooks: 'Webhooks',
+      webhooks: 'Wiichgaagi',
       openWebhooks: "Baakoda'an webhooks",
       starmap: 'Gikendamowin graph',
       openStarmap: "Baakoda'an gikendamowin graph",

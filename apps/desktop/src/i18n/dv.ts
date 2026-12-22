@@ -534,10 +534,10 @@ export const dv = defineLocale({
         turnOffFailed: 'ޕެޓް އޮފް ކުރެވެން ނުވިއެވެ.'
       },
       themeDescriptions: {
-        cyberpunk: 'Neon green on black — matrix terminal',
-        ember: 'Warm crimson and bronze — forge vibes',
-        midnight: 'Deep blue-violet with cool accents',
-        mono: 'Clean grayscale — minimal and focused',
+        cyberpunk: 'ކަޅު ކުލައިގެ މައްޗަށް ނިއޯން ފެހި - މެޓްރިކްސް ޓާމިނަލް',
+        ember: 'ގަދަ ރަތް އަދި ބްރޮންޒް - ފޯޖް ވައިބްސް',
+        midnight: 'ގަދަ ނޫނީ-ވައިލެޓް ކުލަ',
+        mono: 'ގްރޭސްކޭލް - މިނިމަލް އަދި ފޯކަސްޑް',
         openamer: 'Glass neutrals with OpenAmer blue accents',
         'openamer-2026': 'ނިއުޓްރަލް ރީ and ގްރޭ، ކަހަލަ ކറുނު އެކްޝަންތައް، ޕިލް ކޮމްޕޯޒަރ — 2026 ގެ စਟޭންޑާޑް',
         slate: 'ކޫލް and ސްލޭޓް ބްލޫ — ޑިވެލޮޕަރސްގެ ތީމް'
@@ -894,7 +894,7 @@ export const dv = defineLocale({
         'Configure named presets that appear as models under the Mixture of Agents provider. The aggregator is the acting model - it runs every step of the tool loop and most of the run cost is billed to its provider.',
       staleAux: (count, names, provider) =>
         `${count} އެހިލީ ޓާސްކް${count === 1 ? '' : 's'} (${names}) އަދިވެސް ހިނގަނީ ${provider} ގައި، ތިޔަބޭނުންކުރާ މައި މޮޑެލްގައި ނޫނެވެ.`,
-      otherProviders: 'other providers',
+      otherProviders: 'ሌހަ ޕްރޮވައިޑަރުން',
       setDefault: 'ޑިފޯލްޓް ސެޓްކުރޭ',
       addPreset: 'ޕްރިސެޓް އިތުރުކުރޭ',
       addReference: 'ރެފަރެންސް މޮޑެލް އިތުރުކުރޭ',
@@ -1067,13 +1067,15 @@ export const dv = defineLocale({
       confirm: 'އަނބް-އިންސްޓޯލް ކުރުން ކަށަވަރުކުރޭ',
       action: 'OpenAmer އަންބް-އިންސްޓޯލް ކުރޭ',
       guiTitle: 'Chat GUI އެކަންކަމަށް އަންބް-އިންސްޓޯލް ކުރޭ',
-      guiDesc: 'Remove this desktop app. The OpenAmer agent, your config, and chats all stay.',
+      guiDesc: 'މި ޑެސްކްޓޮޕް އެޕްް ރިމޫވް ކުރޭ. OpenAmer އެޖެންޓް، ކޮންފިގް، އަދި ޗެޓްތައް ހުރިގޮތުން and ހުރީ.',
       guiConsequence: 'ޑެސްކްޓޮޕް Chat GUI (މި އެޕް އަދި އޭގެ ޑޭޓާ)',
       liteTitle: 'GUI + އެޖެންޓް އަންބް-އިންސްޓޯލް ކުރޭ، ޑޭޓާ ބަހައްޓާ',
-      liteDesc: 'Remove the app and the OpenAmer agent, but keep config, chats, and secrets for a future reinstall.',
+      liteDesc:
+        'އެޕްް އަދި OpenAmer އެޖެންޓް ރިމޫވް ކުރޭ، ނަމަވެސް ފިއުޗަރ ރީ-އިންސްޓޯލްއަކަށްޓަކައި ކޮންފިގް، ޗެޓްތައް، އަދި ސީކްރެޓްތައް ބަހައްޓާލާށެވެ.',
       liteConsequence: 'Chat GUI އަދި OpenAmer އެޖެންޓް (ކޮންފިގް، ޗެޓްތައް އަދި ސިކްރެޓްތައް ބަހައްޓާ)',
       fullTitle: 'ހުރިހިူމọi އެއްޗެއް އަންބް-އިންސްޓޯލް ކުރޭ',
-      fullDesc: 'Remove the app, the agent, and all user data - config, chats, scheduled jobs, secrets, logs.',
+      fullDesc:
+        'އެޕްް، އެޖެންޓް، އަދި ހުރިހާ ޔޫޒަރ ޑޭޓާ - ކޮންފިގް، ޗެޓްތައް، ޝެޑިއުލްކޮށްފައިވާ ޖޮބްތައް، ސީކްރެޓްތައް، އަދި ލޮގްތައް ރިމޫވް ކުރޭ.',
       fullConsequence:
         'ހުރިހިူމọi އެއްޗެއް - Chat GUI، OpenAmer އެޖެންޓް، އަދި ހުރިހާ ކޮންފިގް، ޗެޓްތައް، ސިކްރެޓްތައް އަދި ލޮގްތައް'
     },
@@ -1082,30 +1084,30 @@ export const dv = defineLocale({
       thresholdAria: 'އޮޓޯ-ރީފިލް ތިރި',
       reloadTo: 'ރީލޯޑް ކުރަން',
       reloadToAria: 'އޮޓޯ-ރީފިލް ރީލޯޑް ކުރަންޖެހޭ އަދަދު',
-      turnOffQuestion: 'Turn off auto-refill?',
+      turnOffQuestion: 'އޯޓޯ-ރީފިލް އޮފް ކުރަން vēޢި?',
       turnOff: 'ޕިޓް ކުރޭ',
-      disable: 'Disable',
-      openVerification: 'Open verification page',
-      dismiss: 'Dismiss',
-      waiting: 'Waiting for verification link…',
-      verifyToContinue: 'Verify to continue',
-      openPortal: 'Open portal',
-      currentPlan: 'Current plan',
-      scheduled: 'Scheduled',
-      downgrade: 'Downgrade',
+      disable: 'ޑިސޭބަލް ކުރޭ',
+      openVerification: 'ވެރިފިކޭޝަން పేޖް ހުޅުވާލާ',
+      dismiss: 'ޑިސްމިސް',
+      waiting: 'ވެރިފިކޭޝަން ލިންކަށް and އިންތިޒާރު ކުރަމުން...',
+      verifyToContinue: 'މިނިވަންވާން ވެރިފައި ކުރޭ',
+      openPortal: 'ޕޯޓަލް ހުޅުވާލާ',
+      currentPlan: 'މިހާރުގެ ޕްލޭން',
+      scheduled: 'ޝެޑިއުލްކޮށްފައި',
+      downgrade: 'ޑައުންގްރޭޑް ކުރޭ',
       backToBilling: 'Back to billing',
-      plans: 'Plans',
+      plans: 'ޕްލޭންތައް',
       noPlans: 'No plans are available to change to right now.',
       tryAgain: 'Try again'
     },
     memoryProvider: {
       loadFailed: error => `Memory provider settings failed to load: ${error}`,
-      retry: 'Retry',
-      loading: 'Loading memory provider settings...',
+      retry: 'ރީޓްރައި',
+      loading: 'މެމަރީ ޕްރޮވައިޑަރ ސެޓިންގްސް ލޯޑް ކުރަމުން...',
       settingsTitle: label => `${label} ސެޓިންސް`,
       pillSet: label => `${label} ސެޓިން`,
       pillUnset: label => `${label} ނުސެޓިން`,
-      fullConfig: 'Full config…'
+      fullConfig: 'ފުލް ކޮންފިގް...'
     }
   },
   skills: {
