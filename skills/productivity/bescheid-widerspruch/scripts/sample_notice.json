@@ -1,0 +1,14 @@
+{
+  "authority": "Stadt Musterstadt - Buergeramt",
+  "aktenzeichen": "12/34-5678/2026",
+  "bescheid_date": "2026-12-01",
+  "zugang": "2026-12-05",
+  "subject": "den Gebuehrenbescheid",
+  "claimant": {"name": "Erika Mustermann", "address": "Musterstrasse 1, 12345 Musterstadt"},
+  "grounds": [
+    "Die festgesetzte Gebuehr ist der Hoehe nach nicht nachvollziehbar; die Gebuehrentatbestaende sind nicht angegeben.",
+    "Der Sachverhalt wurde unvollstaendig ermittelt (S 24 VwVfG)."
+  ],
+  "request_akteneinsicht": true,
+  "suspend": true
+}

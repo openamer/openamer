@@ -4,7 +4,7 @@ title: productivity
 
 # 📋 productivity
 
-12 skills
+13 skills
 
 - [airtable](airtable/) — Airtable REST API via curl. Records CRUD, filters, upserts.
 - [docx](docx/) — Create, read, edit Word .docx documents and templates.
@@ -18,3 +18,4 @@ title: productivity
 - [teams-meeting-pipeline](teams-meeting-pipeline/) — Teams meeting summaries, job replay, Graph subscriptions.
 - [xlsx](xlsx/) — Create, read, edit Excel .xlsx spreadsheets and CSVs.
 - [e-rechnung](e-rechnung/) - Use when a German e-invoice (XRechnung) must be issued.
+- [bescheid-widerspruch](bescheid-widerspruch/) - Use when a German official notice (Bescheid) needs a reply.
