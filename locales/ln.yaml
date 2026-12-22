@@ -8,10 +8,10 @@ approval:
   choose_short: '      [o] mbala moko  |  [s] sesio  |  [d] koboya'
   prompt_long: '      Pona [o/s/a/D]: '
   prompt_short: '      Pona [o/s/D]: '
-  choose_smart_deny: '      [o] mbala moko  |  [d] koboya'
-  prompt_smart_deny: '      Pona [o/D]: '
-  smart_deny_once_inputs: o,once
-  smart_deny_deny_inputs: d,deny
+  choose_smart_deny: '      [m]bala moko  |  [k]oboya'
+  prompt_smart_deny: '      Pona [m/K]: '
+  smart_deny_once_inputs: m,mbala moko
+  smart_deny_deny_inputs: k,koboya
   timeout: '      ⏱ Ntango esili - koboya komande'
   allowed_once: '      ✓ Ndingisami mbala moko'
   allowed_session: '      ✓ Ndingisami mpo na sesio oyo'
@@ -142,7 +142,7 @@ gateway:
 
       _(ekosalama na message oyo elandi)_'
     session_only: '⚡ ✓ Priority Processing: **{label}** (kaka na session oyo)'
-    label_fast: FAST
+    label_fast: NOKINOKI
     label_normal: NORMAL
     status_fast: noki
     status_normal: ya momeseno
@@ -422,10 +422,10 @@ gateway:
     header: 📊 **Etat ya OpenAmer Gateway**
     matrix_scope_header: '**Etando ya Matrix:**'
     matrix_scope_room: '  shambre: {room}'
-    matrix_scope_room_id: '  room_id: {room_id}'
-    matrix_scope_thread: '  thread_id: {thread_id}'
-    matrix_scope_mode: '  session_scope: {scope}'
-    matrix_scope_key: '  session_key: {session_key}'
+    matrix_scope_room_id: '  ID ya shambre: {room_id}'
+    matrix_scope_thread: '  ID ya fil: {thread_id}'
+    matrix_scope_mode: '  etando ya session: {scope}'
+    matrix_scope_key: '  nkingo ya session: {session_key}'
     session_id: '**ID ya session:** `{session_id}`'
     title: '**Titre:** {title}'
     created: '**Ekelami:** {timestamp}'
@@ -522,23 +522,23 @@ gateway:
     label_cache_write: 'Ba token ya kokoma na cache: {count}'
     label_output_tokens: 'Ba token ya kobimisa: {count}'
     label_total: 'Motuya mobimba: {count}'
-    label_api_calls: 'API calls: {count}'
+    label_api_calls: 'Ba appels ya API: {count}'
     label_cost: 'Ntalo: {prefix}${amount}'
-    label_cost_included: 'Cost: included'
+    label_cost_included: 'Ntalo: ezali na kati'
     label_context: 'Contexte: {used} / {total} ({pct}%)'
     label_compressions: 'Ba compressions: {count}'
     breakdown_header: 🧩 **Bokabwani ya contexte** _(o kanisami)_
     breakdown_line: '• {label}: ~{count} ({pct}%)'
-    breakdown_cat_system_prompt: System prompt
-    breakdown_cat_tool_definitions: Tool definitions
-    breakdown_cat_rules: Rules
-    breakdown_cat_skills: Skills
+    breakdown_cat_system_prompt: Prompt ya sistɛmɛ
+    breakdown_cat_tool_definitions: Bandimbola ya bisaleli
+    breakdown_cat_rules: Mibeko
+    breakdown_cat_skills: Makoki
     breakdown_cat_mcp: MCP
-    breakdown_cat_subagent_definitions: Subagent definitions
-    breakdown_cat_memory: Memory
-    breakdown_cat_conversation: Conversation
-    header_session_info: 📊 **Session Info**
-    label_messages: 'Messages: {count}'
+    breakdown_cat_subagent_definitions: Bandimbola ya ba-agent ya nse
+    breakdown_cat_memory: Bokundoli
+    breakdown_cat_conversation: Lisolo
+    header_session_info: 📊 **Nsango ya session**
+    label_messages: 'Nsango: {count}'
     label_estimated_context: 'Contexte o kanisami: ~{count} ba token'
     detailed_after_first: _(Ndenge ya kosalela na ndetail ezali kaka nsima ya eyano ya liboso ya mosalisi)_
     no_data: Ba nsango ya kosalela ezali te mpo na session oyo.
@@ -565,14 +565,14 @@ gateway:
     tts_enabled: 'Auto-TTS efungwami.
 
       Biyano nyonso bikozala na nsango ya mongongo.'
-    status_mode: 'Voice mode: {label}'
+    status_mode: 'Mode ya mongongo: {label}'
     status_channel: 'Canal ya mongongo: #{channel}'
     status_participants: 'Bapesalisi: {count}'
     status_member: '  - {name}{status}'
-    speaking: ' (speaking)'
-    enabled_short: Voice mode enabled.
-    disabled_short: Voice mode disabled.
-    label_off: Off (text only)
+    speaking: ' (koloba)'
+    enabled_short: Mode ya mongongo efungwami.
+    disabled_short: Mode ya mongongo ekangami.
+    label_off: Ezimbi (makomi kaka)
     label_voice_only: Efungwami (eyano na mongongo mpo na bansango ya mongongo)
     label_all: TTS (eyano na mongongo mpo na bansango nyonso)
     help: '{toggle}
