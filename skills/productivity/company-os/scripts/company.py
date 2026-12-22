@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
-"""company-os: roles, approval gates, tamper-evident audit ledger.\n\nUsage:\n    python company.py init <dir>\n    python company.py role <dir> <name> <limit_eur>\n    python company.py task <dir> <id> <role> <amount> <title>\n    python company.py approve <dir> <id> <approver_role>\n    python company.py audit <dir>\n"""
+"""company-os: roles, approval gates, tamper-evident audit ledger.\n\nUsage:\n    python company.py init <dir>\n    python company.py role <dir> <name> <limit_eur>\n    python company.py task <dir> <id> <role> <amount> <title>\n    python company.py approve <dir> <id> <approver_role>\n    python company.py task <dir> <id> <role> <amount> <title> [--due YYYY-MM-DD] [--approval]
+    python company.py list <dir> [today]
+    python company.py audit <dir>\n"""
 import hashlib
 import json
+from datetime import datetime
 import os
 import sys
 
@@ -83,19 +86,34 @@ def cmd_role(d, name, limit):
     print("role %s limit %s" % (name, limit))
 
 
-def cmd_task(d, tid, role, amount, title):
+def cmd_task(d, tid, role, amount, title, due="", force_approval=False):
     co = _load(os.path.join(d, "company.json"), {"roles": {}})
     if role not in co["roles"]:
         print("unknown role " + role)
         return 2
     ts = _load(os.path.join(d, "tasks.json"), {"tasks": {}})
     limit = co["roles"][role]["limit"]
-    need = limit > 0 and float(amount) > limit
+    need = force_approval or (limit > 0 and float(amount) > limit)
     ts["tasks"][tid] = {"role": role, "amount": float(amount), "title": title,
-                        "status": "pending_approval" if need else "approved"}
+                        "due": due, "status": "pending_approval" if need else "approved"}
     _save(os.path.join(d, "tasks.json"), ts)
-    audit_append(d, "task", {"id": tid, "role": role, "amount": float(amount)})
+    audit_append(d, "task", {"id": tid, "role": role, "amount": float(amount),
+                             "due": due, "force_approval": bool(force_approval)})
     print("%s %s" % (tid, ts["tasks"][tid]["status"]))
+    return 0
+
+
+def cmd_list(d, today=None):
+    ts = _load(os.path.join(d, "tasks.json"), {"tasks": {}})
+    today = today or datetime.now().strftime("%Y-%m-%d")
+    rows = sorted(ts["tasks"].items(), key=lambda kv: (kv[1].get("due") or "9999", kv[0]))
+    for tid, t in rows:
+        due = t.get("due") or "-"
+        late = "OVERDUE" if t.get("due") and t["due"] < today and t["status"] != "done" else ""
+        print("%-14s %-16s %-10s %10.2f  %s %s" % (tid, t["status"], due, t["amount"], late, t["title"]))
+    print("tasks: %d, pending: %d, overdue: %d" % (
+        len(rows), sum(1 for _, t in rows if t["status"] == "pending_approval"),
+        sum(1 for _, t in rows if t.get("due") and t["due"] < today)))
     return 0
 
 
@@ -135,7 +153,18 @@ def main(argv):
     if cmd == "role":
         cmd_role(d, argv[3], argv[4]); return 0
     if cmd == "task":
-        return cmd_task(d, argv[3], argv[4], argv[5], " ".join(argv[6:]))
+        rest, due, force = [], "", False
+        raw = argv[6:]
+        i = 0
+        while i < len(raw):
+            if raw[i] == "--due" and i + 1 < len(raw):
+                due = raw[i + 1]; i += 2; continue
+            if raw[i] == "--approval":
+                force = True; i += 1; continue
+            rest.append(raw[i]); i += 1
+        return cmd_task(d, argv[3], argv[4], argv[5], " ".join(rest), due, force)
+    if cmd in ("list", "ls"):
+        return cmd_list(d, argv[3] if len(argv) > 3 else None)
     if cmd == "approve":
         return cmd_approve(d, argv[3], argv[4])
     if cmd == "audit":

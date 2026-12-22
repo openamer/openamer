@@ -93,3 +93,25 @@ def test_unknown_role_and_usage(tmp_path: Path) -> None:
     assert run(CLI, "triage", comp, inbox, "praktikant").returncode == 2
     r = subprocess.run([sys.executable, str(CLI)], capture_output=True, text=True)
     assert r.returncode == 2 and "secretariat" in r.stdout
+
+
+def test_draft_is_gated_and_never_auto_sent(tmp_path: Path) -> None:
+    comp, inbox = ws(tmp_path)
+    run(CLI, "triage", comp, inbox, "buchhaltung")
+    r = run(CLI, "draft", comp, inbox, "a1.eml", "chef")
+    assert r.returncode == 0 and "MAIL-a1-REPLY pending_approval" in r.stdout
+    draft = (Path(comp) / "drafts" / "a1.txt").read_text(encoding="utf-8")
+    assert "2026-12-30" in draft and "Rechnung 2026-118" in draft
+    assert run(SPINE, "approve", comp, "MAIL-a1-REPLY", "chef").returncode == 3
+    assert run(SPINE, "approve", comp, "MAIL-a1-REPLY", "buchhaltung").returncode == 0
+    assert run(CLI, "draft", comp, inbox, "c3.eml", "chef").stdout.startswith("no reply drafted")
+
+
+def test_invoice_due_date_is_tracked(tmp_path: Path) -> None:
+    comp, inbox = ws(tmp_path)
+    run(CLI, "triage", comp, inbox, "buchhaltung")
+    tasks = json.loads((Path(comp) / "tasks.json").read_text(encoding="utf-8"))["tasks"]
+    assert tasks["MAIL-a1"]["due"] == "2026-12-30"
+    r = run(SPINE, "list", comp, "2026-12-31")
+    assert "OVERDUE" in r.stdout and "tasks: 1, pending: 1" in r.stdout
+    assert "chain OK" in run(SPINE, "audit", comp).stdout

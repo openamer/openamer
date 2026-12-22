@@ -51,10 +51,16 @@ python $C role ./firma chef 0              # 0 = unlimited
 python $C task ./firma T1 buchhaltung 4800 "Rechnung Kunde X"   # -> pending_approval
 python $C approve ./firma T1 chef          # -> approved by chef
 python $C audit ./firma                    # -> audit: N events, chain OK
+python $C task ./firma T2 chef 0 "Antwort an Kunde" --approval --due 2026-12-30
+python $C list ./firma 2026-12-22         # sorted by due date, marks OVERDUE
 ```
 
 - `task` above a role's limit lands in `pending_approval`; below it, `approved`.
+- `--approval` forces `pending_approval` even at 0 EUR (for anything that leaves the
+  house: replies, letters); `--due YYYY-MM-DD` stores a deadline.
 - `approve` refuses the same role that owns the task (exit 3) - four-eyes rule.
+- `list` prints every task by due date (undated last) with an `OVERDUE` marker and a
+  summary line `tasks: N, pending: N, overdue: N`.
 - Every command appends a hash-chained record; `audit` recomputes the chain.
 
 ## verification
