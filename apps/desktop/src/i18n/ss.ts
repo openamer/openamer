@@ -1094,12 +1094,12 @@ export const ss = defineLocale({
       tryAgain: 'Zama futhi'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `Kwehlulekile kulayisha tilungiselelo temnikeli wememori: ${error}`,
       retry: 'Zama futhi',
       loading: 'Ilayisha izilungiselo zomphathi wenkumbeko...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `Tilungiselelo ta ${label}`,
+      pillSet: label => `${label} kusetiwe`,
+      pillUnset: label => `${label} akusetiwe`,
       fullConfig: 'Ukucwangisa okugcwele…'
     }
   },

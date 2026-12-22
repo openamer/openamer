@@ -509,7 +509,7 @@ export const sc = defineLocale({
       cloudTitle: 'OpenAmer Nue',
       cloudDesc: 'Iscriviti una volta a OpenAmer Cloud e scegli da is agents de su contu tuo — no URL de incollare.',
       cloudSignInTitle: 'OpenAmer Nue',
-      cloudSignIn: '登录 OpenAmer Cloud',
+      cloudSignIn: 'Sign in to OpenAmer Cloud',
       cloudSignedIn: 'Iscritto a OpenAmer Cloud',
       cloudNeedsSignIn: 'Iscriviti a OpenAmer Cloud pro scoprire is agents de su contu tuo.',
       cloudSignedInDesc: 'Ses iscritto. Scegli un agent in deas; sa sessione si refresca automaticamente.',
@@ -517,11 +517,11 @@ export const sc = defineLocale({
       cloudOrgPickerTitle: 'Scegli una organizzatzione',
       cloudOrgSelect: '选择',
       cloudOrgChange: 'Cambia organizatzione',
-      cloudOrgRole: role => `角色: ${role}`,
+      cloudOrgRole: role => `Role: ${role}`,
       cloudLoadingAgents: 'Càrrigando is agents tuos…',
       cloudNoAgents: {
         before: 'No agents agatados in custu contu. Crea unu in su ',
-        linkText: 'OpenAmer 门户',
+        linkText: 'OpenAmer portal',
         after: ', a pustis annoa.'
       },
       cloudRefresh: 'Annoa',

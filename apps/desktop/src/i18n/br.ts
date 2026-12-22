@@ -1085,12 +1085,12 @@ export const br = defineLocale({
       tryAgain: 'Klask en-dro'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `N'eus ket bet gallet kargañ arventennoù ar pourvezer memor : ${error}`,
       retry: 'Klask en-dro',
       loading: 'O kargañ arventennoù ar pourveour memor...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `Arventennoù ${label}`,
+      pillSet: label => `${label} termenet`,
+      pillUnset: label => `${label} n'eo ket termenet`,
       fullConfig: 'Arventennoù holl...'
     }
   },

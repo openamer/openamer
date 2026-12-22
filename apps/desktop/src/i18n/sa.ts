@@ -729,7 +729,7 @@ export const sa = defineLocale({
         'OpenAmer दूरस्थ होस्ट पर स्थापित नहीं है। इसे वहाँ स्थापित करें (`curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh`) अथवा OpenAmer का पथ निर्धारित करें।',
       sshErrPlatform:
         'असमर्थित दूरस्थ प्लेटफ़ॉर्म। OpenAmer Desktop SSH मोड Linux, macOS और Windows दूरस्थ होस्टों का समर्थन करता है।',
-      sshErrTimeout: 'SSH संपर्क का समय समाप्त हो गया। होस्ट अ可达 या निष्क्रिय हो सकता है।',
+      sshErrTimeout: 'SSH connection timed out. The host may be unreachable or asleep.',
       sshErrUpdateRequired: 'Desktop SSH से संपर्क करने से पहले दूरस्थ होस्ट पर OpenAmer अद्यतन करें।',
       sshErrUnknown: 'SSH संपर्क विफल रहा।',
       profileConnection: profile =>
@@ -872,7 +872,7 @@ export const sa = defineLocale({
       moaDesc:
         'Mixture of Agents प्रदाता के अंतर्गत मॉडल के रूप में दिखने वाली नामित प्रीसेट कॉन्फ़िगर करें। एग्रीगेटर ही क्रियाशील मॉडल है — यह टूल लूप का हर चरण चलाता है और अधिकांश रन लागत उसके प्रदाता को बिल की जाती है।',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} सहायककार्य${count === 1 ? '' : 's'} (${names}) अद्यापि ${provider} इत्यस्मिन् चलति, न तु भवतः मुख्यमॉडल्।`,
       otherProviders: 'अन्य प्रदाता',
       setDefault: 'डिफ़ॉल्ट सेट करें',
       addPreset: 'प्रीसेट जोड़ें',
@@ -1076,12 +1076,12 @@ export const sa = defineLocale({
       tryAgain: 'पुनः प्रयास करें'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `स्मृतिप्रदातृ-अभिविन्यासाः लोड् कर्तुं विफलाः: ${error}`,
       retry: 'पुनः प्रयास करें',
       loading: 'मेमोरी प्रदाता सेटिंग्स लोड हो रही हैं...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `${label} सेटिङ्ग्`,
+      pillSet: label => `${label} निर्धारितम्`,
+      pillUnset: label => `${label} न निर्धारितम्`,
       fullConfig: 'पूर्ण विन्यास…'
     }
   },
@@ -1692,9 +1692,9 @@ export const sa = defineLocale({
       github_comment: 'GitHub टिप्पणी',
       log: 'लॉग',
       email: 'ईमेल',
-      telegram: 'टेलीग्राम',
-      discord: 'डिस्कॉर्ड',
-      slack: 'स्लैक'
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack'
     },
     fieldDescription: 'विवरण',
     fieldDescriptionPlaceholder: 'यह वेबहुक क्या करता है (वैकल्पिक)',
@@ -1814,9 +1814,9 @@ export const sa = defineLocale({
     deliveryLabels: {
       local: 'यह डेस्कटॉप',
       email: 'ईमेल',
-      telegram: 'टेलिग्राम',
-      discord: 'डिस्कॉर्ड',
-      slack: 'स्लैक'
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack'
     },
     days: {
       '0': 'रविवार',

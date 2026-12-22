@@ -1375,7 +1375,7 @@ export const vo = defineLocale({
     uninstall: {
       dangerZone: 'Dänger zon',
       confirm: 'Kontrol uninstall',
-      action: 'Uninstall OpenAmer',
+      action: 'Moükön OpenAmer',
       guiTitle: 'Uninstall Chat GUI sä',
       guiDesc: 'Remov dis desktop app. OpenAmer agent, yel konfig e sats alik töv tef.',
       guiConsequence: 'de desktop Chat GUI (dis app e its dat)',
@@ -1398,12 +1398,12 @@ export const vo = defineLocale({
       dismiss: 'Ignor',
       waiting: 'Awa verifikasion lenk…',
       verifyToContinue: 'Verifikir to kontinuir',
-      openPortal: 'Open portal',
+      openPortal: 'Maifikön portali',
       currentPlan: 'Aktual plan',
       scheduled: 'Planad',
       downgrade: 'Nidgräd',
       backToBilling: 'Retro to faktür',
-      plans: 'Plans',
+      plans: 'Pläns',
       noPlans: 'Nu plans sin disponibel to vö to nu.',
       tryAgain: 'Try age'
     },
@@ -1412,7 +1412,7 @@ export const vo = defineLocale({
       retry: 'Repö',
       loading: 'Loadig memori providir setings...',
       settingsTitle: label => `${label} setings`,
-      pillSet: label => `${label} set`,
+      pillSet: label => `${label} kolek`,
       pillUnset: label => `${label} no set`,
       fullConfig: 'Full konfig…'
     }

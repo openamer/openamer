@@ -991,12 +991,12 @@ export const yo = defineLocale({
       tryAgain: 'Gbìyànjú lẹ́ẹ̀kansí'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `Àwọn ìṣètò olùpèsè ìrántí kùnà láti gbé wọlé: ${error}`,
       retry: 'Tún gbìyànjú',
       loading: 'Ń ṣí àwọn ètò olùpèsè ìrọ̀wọ̀...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `${label} ètò`,
+      pillSet: label => `${label} ti ṣètò`,
+      pillUnset: label => `${label} kò ṣètò`,
       fullConfig: 'Ètò kíkún…'
     }
   },

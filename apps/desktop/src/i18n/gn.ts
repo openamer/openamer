@@ -495,7 +495,7 @@ export const gn = defineLocale({
       sshErrHostKey:
         'La clave de host cambió desde la última conexión. Verifique que sea esperado, luego ejecute ssh-keygen -R <host> y reconecte.',
       cloudOrgSelect: 'Ele',
-      cloudOrgChange: 'Cambio de ἐργον',
+      cloudOrgChange: 'Change org',
       cloudLoadingAgents: 'Cargando sus agentes…',
       signOut: 'Desloguearse',
       authTitle: 'Autenticación',
@@ -697,7 +697,7 @@ export const gn = defineLocale({
       moaDesc:
         'Configurá preajustes con nombre que aparecen como modelos bajo el proveedor Mixture of Agents. El agregador es el modelo enacting: ejecuta cada paso del bucle de herramientas y la mayor parte del costo de la ejecución se factura a su proveedor.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} tembiapo pytyvõha${count === 1 ? '' : 's'} (${names}) oiko gueteri ${provider}-pe, ndaha'éi nde modelo tenondegua.`,
       otherProviders: 'otros proveedores',
       setDefault: 'Establecer como predeterminado',
       addPreset: 'Agregar preajuste',
@@ -954,7 +954,7 @@ export const gn = defineLocale({
       guiDesc: "Eipe'a ko desktop app. OpenAmer agent, re config ha chats opa oĩ.",
       guiConsequence: 'ko desktop Chat GUI (ko app ha ko datos)',
       liteTitle: "Eipe'a GUI + agent, eipy so'o che datos",
-      liteDesc: "Eipe'a ko app ha OpenAmer agent, pero eipy so'o config, chats ha secrets che ñe'ẽmo t再生.",
+      liteDesc: "Remove the app and the OpenAmer agent, but keep config, chats, and secrets for a future reinstall.",
       liteConsequence: 'ko Chat GUI ha OpenAmer agent (config, chats ha secrets oĩkue)',
       fullTitle: "Eipe'a opa",
       fullDesc: "Eipe'a ko app, agent ha opa usuario datos - config, chats, ñe'ẽme ñemohenda, secrets, logs.",
@@ -982,12 +982,12 @@ export const gn = defineLocale({
       tryAgain: "Eha'ãjey"
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `Memoria me'ẽha ñemboheraguapy ndojehupytýi ojegueraha: ${error}`,
       retry: "Eha'ãjey",
       loading: "Oñemoĩ eñe'ẽ ñe'ẽmemoria...",
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `${label} ñemboheko`,
+      pillSet: label => `${label} oñemboheko`,
+      pillUnset: label => `${label} ndoñembohekoikói`,
       fullConfig: "Eñe'ẽ hovy..."
     }
   },

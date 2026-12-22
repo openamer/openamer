@@ -185,7 +185,7 @@ export const se = defineLocale({
         }
       },
       moaDesc:
-        'Konfigurovvuohka nammajuvvan preset-at nu go modelat Mixture of Agents-provider-ii. Aggregátor lea aktiivula model — dat juoksutlašlaš jogaš step tool-loop-as ja大部分 run-kostoahkát liittet dat provider-ii.',
+        'Configure named presets that appear as models under the Mixture of Agents provider. The aggregator is the acting model - it runs every step of the tool loop and most of the run cost is billed to its provider.',
       staleAux: (count, names, provider) =>
         `${count} auxiliary-task${count === 1 ? '' : 's'} (${names}) juoksuttuvvat vázálle ${provider}, eatnan gáspi modelas.`,
       otherProviders: 'bieru providerat',
@@ -2400,7 +2400,7 @@ Guđe guorus, vai ${mode} dábálašárvu geavahuvvo.`,
     soulSaved: 'SOUL.md vurkejuvvon',
     failedLoad: 'Profiillat eai lohkkon',
     failedDelete: 'Ii sáhttán sihkkot profiilla',
-    failedCopy: 'Ii sáhttán kopieret heivehанkomanda',
+    failedCopy: 'Failed to copy setup command',
     failedLoadSoul: 'Ii sáhttán lohkat SOUL.md',
     failedSaveSoul: 'Ii sáhttán vurket SOUL.md',
     failedCreate: 'Ii sáhttán ráhkadit profiilla',

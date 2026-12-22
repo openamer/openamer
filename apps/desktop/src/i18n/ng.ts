@@ -472,7 +472,7 @@ export const ng = defineLocale({
         chooseTitle: 'Keta mudyondzili',
         chooseDesc: 'Ku keta kwa wu kutambeka, ku futulela ku ambula.',
         searchPlaceholder: 'Tala vamudyondzili…',
-        unreachable: 'A ku fumani galeri ya petdex. Talela internet yi u tshame peji yi 다시.',
+        unreachable: 'Couldn\'t reach the petdex gallery. Check your connection and reopen this page.',
         installedTag: 'Wakambekela',
         generatedTag: 'Kendwa',
         deleteBody: 'Hi yi fuma mudyondzili wu ku kongoma — a nga ka tambekwa.',
@@ -608,7 +608,7 @@ export const ng = defineLocale({
       title: 'Ukulandana kwa kiyingeli',
       envOverride: 'Kusefula kwa siphiwo sya nambwalo',
       intro:
-        'OpenAmer Desktop u starta kiyingeli yayo ya endapa nga pakelo. Shikula kiyingeli ya kure unge ufuna u nene OpenAmer backend eshikilela komachine yana yobile kana ku proxy oyelekwa. Dula mok wa kuongonona u低位 ku eka host yayo ya kure.',
+        'OpenAmer Desktop starts its own local gateway by default. Use a remote gateway when you want this app to control an already-running OpenAmer backend on another machine or behind a trusted proxy. Pick a profile below to give it its own remote host.',
       appliesTo: 'Ambanza ku',
       allProfiles: 'Mokulo wohi',
       defaultConnection: 'Ukulandana wa pakelo kwa mokulo wohi wina onse asinene ku sefula siphiwo sya nambwalo.',
@@ -817,7 +817,7 @@ export const ng = defineLocale({
     },
     model: {
       loading: 'Ku loadela mtulilo wa modeli...',
-      appliesDesc: 'Ku sika miitangwa ya matanga. Shuna model picker mu composer ku swapela chat ya k活跃.',
+      appliesDesc: 'Applies to new sessions. Use the model picker in the composer to hot-swap the active chat.',
       provider: 'Mupovideri',
       model: 'Modelo',
       applying: 'A aplicar...',
@@ -1081,12 +1081,12 @@ export const ng = defineLocale({
       tryAgain: 'Tala ko sha'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `Iigandjwa yomugandji womemory oya kana okukuta: ${error}`,
       retry: 'Tameko hape',
       loading: 'Ku load-a settings dya memory provider...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `${label} omapangulo`,
+      pillSet: label => `${label} ya tulwa`,
+      pillUnset: label => `${label} inayi tulwa`,
       fullConfig: 'Config yontoko…'
     }
   },

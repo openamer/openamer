@@ -1090,7 +1090,7 @@ export const nr = defineLocale({
       tryAgain: 'Zama futhi'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `Iisetingi zomhlinzeki wememori azikwazanga ukulayisha: ${error}`,
       retry: 'Phinda',
       loading: 'Kufakela izilungiselelo zememori yeprovayida...',
       settingsTitle: label => `${label} settings`,

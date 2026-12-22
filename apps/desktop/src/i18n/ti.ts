@@ -1044,12 +1044,12 @@ export const ti = defineLocale({
       tryAgain: 'እንደገና ሞክር'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `ቅንብራት ኣቕራቢ ተዘክሮ ክጽዓኑ ኣይተኻእሉን፡ ${error}`,
       retry: 'እንደገና ሞክር',
       loading: 'የማስታወስ አቅራቢ ቅንብሮች በመጫን ላይ...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `ቅጥዒታት ${label}`,
+      pillSet: label => `${label} ተቐሚጡ`,
+      pillUnset: label => `${label} ኣይተቐመጠን`,
       fullConfig: 'ሙሉ ውቅር…'
     }
   },
@@ -1207,7 +1207,7 @@ export const ti = defineLocale({
     colTitleLink: 'ኣርእስቲ መላግቦ',
     colTitleFile: 'ስም',
     colTitleDefault: 'ኣርእስቲ / ስም',
-    colLocationLink: 'URL',
+    colLocationLink: 'ኣድራሻ',
     colLocationFile: 'መንገዲ',
     rangeOf: (start, end, total) => `${start}-${end} ካብ ${total}`,
     goToPage: (itemLabel, page) => `ናብ ${itemLabel} ገጽ ${page} ኪድ`
@@ -1452,7 +1452,7 @@ export const ti = defineLocale({
     promptSnippets: 'ቅርጽታት መምርሒâ€¦',
     tipPre: 'ምኽሪ፡ ጽሓፍ',
     tipPost: 'ፋይላት ብቐጥታ ንምዝንታው።',
-    url: 'URL…',
+    url: 'ኣድራሻ…',
     wakingProfile: profile => `${profile} ይበራበር ኣሎ…`,
     newSessionPlaceholders: [
       'እንታይ ንሃንጽ?',
@@ -2127,9 +2127,9 @@ export const ti = defineLocale({
     },
     deliveryLabels: {
       local: 'እዚ ዴስክቶፕ',
-      telegram: 'ቴሌግራም',
-      discord: 'ዲስኮርድ',
-      slack: 'ስላክ',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'ኢመይል'
     },
     scheduleLabels: {
@@ -2870,9 +2870,9 @@ export const ti = defineLocale({
     copy: 'ቅዳሕ',
     deliverOptions: {
       log: 'መዝገብ',
-      telegram: 'ቴሌግራም',
-      discord: 'ዲስኮርድ',
-      slack: 'ስላክ',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'ኢመይል',
       github_comment: 'GitHub ኣስተያየት'
     },
@@ -3198,7 +3198,7 @@ export const ti = defineLocale({
       },
       hype: {
         headlines: [
-          'ብቕوة ንጀምር! ንምልኣኽ ድሉው!',
+          "LET'S GOOOO! READY TO SHIP!",
           'OPENAMER ኦንላይን። LFG.',
           'ሓድሽ ክፍለ-ስርሐት፣ ዘይተዛመለ ዓወት',
           'ብምሉእነት ዝተዳለወ',

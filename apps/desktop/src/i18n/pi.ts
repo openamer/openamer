@@ -1069,12 +1069,12 @@ export const pi = defineLocale({
       tryAgain: 'ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `Sati-dāyaka-saṇṭhāpanāni āropetuṃ na sakkā: ${error}`,
       retry: 'ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ',
       loading: 'ਮੈਮੋਰੀ ਪ੍ਰਦਾਤਾ ਸੈਟਿੰਗਾਂ ਲੋਡ ਹੋ ਰਹੀਆਂ ਹਨ...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `${label} ਠਪਨਾ`,
+      pillSet: label => `${label} ਠਪਿਤ`,
+      pillUnset: label => `${label} ਨ ਠਪਿਤ`,
       fullConfig: 'ਪੂਰੀ ਕੌਂਫਿਗ…'
     }
   },
@@ -1309,9 +1309,9 @@ export const pi = defineLocale({
     copy: 'Nakalatha',
     deliverOptions: {
       log: 'Lekhanā',
-      telegram: 'ਟੈਲੀਗ੍ਰਾਮ',
-      discord: 'ਡਿਸਕਾਰਡ',
-      slack: 'ਸਲੈਕ',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'Īmeila',
       github_comment: 'GitHub aṭṭhakathā'
     }
@@ -2009,9 +2009,9 @@ export const pi = defineLocale({
     },
     deliveryLabels: {
       local: 'Šis darbvirsmā',
-      telegram: 'ਟੈਲੀਗ੍ਰਾਮ',
-      discord: 'ਡਿਸਕੋਰਡ',
-      slack: 'ਸਲੈਕ',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'ਈਮੇਲ'
     },
     scheduleLabels: {

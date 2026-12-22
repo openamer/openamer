@@ -869,7 +869,7 @@ export const ak = defineLocale({
       setDefault: 'Bɛ no default',
       addPreset: 'Preset bɛka',
       addReference: 'Reference model bɛka',
-      aggregator: 'Aggregator'
+      aggregator: 'Ɔboabɔfo'
     },
     providers: {
       connectAccount: 'Ka akaunt bi ho',

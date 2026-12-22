@@ -898,7 +898,7 @@ export const kl = defineLocale({
       setDefault: 'Default-it',
       addPreset: 'Preset immi',
       addReference: 'Reference model immi',
-      aggregator: 'Aggregator'
+      aggregator: 'Katersuisoq'
     },
     providers: {
       connectAccount: 'Kontomik attaveeriineq',
@@ -1052,8 +1052,8 @@ export const kl = defineLocale({
       delete: 'Endpointi qeerneq',
       emptyTitle: 'Pilatsit endpointit puunngit',
       emptyDesc: 'OpenAI-mik iluinnarleq pilatsit endpointi niaqqummi qangi.',
-      providerId: 'Provider ID',
-      endpointUrl: 'Endpoint URL',
+      providerId: 'Tunissuisup ID',
+      endpointUrl: 'Naleqquttarfik URL',
       defaultModel: 'Nammineq model',
       apiKey: 'API nøkli',
       useForNewChats: 'Oqallitsiit nutaatit atsigut',

@@ -53,7 +53,7 @@ A new language is done when its catalog differs from English, the desktop
 
 ## The full list
 
-Generated 2026-12-20 from the repository. RTL = right-to-left script.
+Generated 2026-12-22 from the repository. RTL = right-to-left script.
 
 | Code | Language | English | CLI | Desktop | Dir |
 |---|---|---|---|---|---|
@@ -111,7 +111,7 @@ Generated 2026-12-20 from the repository. RTL = right-to-left script.
 | `ka` | ქართული | Georgian | 95% | 97% | LTR |
 | `de` | Deutsch | German | 95% | 97% | LTR |
 | `el` | Ελληνικά | Greek | 95% | 91% | LTR |
-| `gn` | Avañe\'ẽ | Guarani | 90% | 84% | LTR |
+| `gn` | Avañe\'ẽ | Guarani | 90% | 85% | LTR |
 | `gu` | ગુજરાતી | Gujarati | 95% | 97% | LTR |
 | `ht` | Kreyòl ayisyen | Haitian Creole | 93% | 75% | LTR |
 | `ha` | Hausa | Hausa | 93% | 87% | LTR |
@@ -135,7 +135,7 @@ Generated 2026-12-20 from the repository. RTL = right-to-left script.
 | `kl` | Kalaallisut | Kalaallisut | 94% | 76% | LTR |
 | `kn` | ಕನ್ನಡ | Kannada | 95% | 96% | LTR |
 | `kr` | Kanuri | Kanuri | 92% | 85% | LTR |
-| `ks` | کٲشُر | Kashmiri | 95% | 97% | LTR |
+| `ks` | کٲشُر | Kashmiri | 95% | 58% | LTR |
 | `kk` | Қазақша | Kazakh | 94% | 97% | LTR |
 | `km` | ខ្មែរ | Khmer | 91% | 97% | LTR |
 | `ki` | Gĩkũyũ | Kikuyu | 93% | 72% | LTR |
@@ -147,7 +147,7 @@ Generated 2026-12-20 from the repository. RTL = right-to-left script.
 | `kj` | Kuanyama | Kuanyama | 93% | 97% | LTR |
 | `ku` | Kurdî | Kurdish | 94% | 79% | RTL |
 | `ky` | Кыргызча | Kyrgyz | 95% | 91% | LTR |
-| `lo` | ລາວ | Lao | 94% | 97% | LTR |
+| `lo` | ລາວ | Lao | 94% | 96% | LTR |
 | `la` | Latina | Latin | 95% | 97% | LTR |
 | `lv` | Latviešu | Latvian | 94% | 98% | LTR |
 | `li` | Limburgish | Limburgish | 92% | 83% | LTR |
@@ -167,7 +167,7 @@ Generated 2026-12-20 from the repository. RTL = right-to-left script.
 | `mn` | Монгол | Mongolian | 95% | 97% | LTR |
 | `na` | Dorerin Naoero | Nauru | 85% | 78% | LTR |
 | `nv` | Diné bizaad | Navajo | 64% | 90% | LTR |
-| `ng` | Ndonga | Ndonga | 94% | 76% | LTR |
+| `ng` | Ndonga | Ndonga | 94% | 67% | LTR |
 | `ne` | नेपाली | Nepali | 94% | 97% | LTR |
 | `nd` | isiNdebele | North Ndebele | 70% | 97% | LTR |
 | `se` | Davvisámegiella | Northern Sami | 94% | 96% | LTR |
@@ -185,7 +185,7 @@ Generated 2026-12-20 from the repository. RTL = right-to-left script.
 | `pl` | Polski | Polish | 93% | 98% | LTR |
 | `pt` | Português | Portuguese | 95% | 98% | LTR |
 | `pa` | ਪੰਜਾਬੀ | Punjabi | 91% | 79% | LTR |
-| `qu` | Runa Simi | Quechua | 95% | 82% | LTR |
+| `qu` | Runa Simi | Quechua | 95% | 80% | LTR |
 | `ro` | Română | Romanian | 92% | 98% | LTR |
 | `rm` | Rumantsch | Romansh | 92% | 86% | LTR |
 | `ru` | Русский | Russian | 95% | 99% | LTR |
@@ -211,14 +211,14 @@ Generated 2026-12-20 from the repository. RTL = right-to-left script.
 | `ss` | siSwati | Swati | 94% | 96% | LTR |
 | `sv` | Svenska | Swedish | 94% | 98% | LTR |
 | `tl` | Tagalog | Tagalog | 91% | 96% | LTR |
-| `ty` | Reo Tahiti | Tahitian | 96% | 92% | LTR |
+| `ty` | Reo Tahiti | Tahitian | 96% | 91% | LTR |
 | `tg` | Тоҷикӣ | Tajik | 94% | 97% | LTR |
 | `ta` | தமிழ் | Tamil | 94% | 97% | LTR |
 | `tt` | Татарча | Tatar | 95% | 97% | LTR |
 | `te` | తెలుగు | Telugu | 95% | 97% | LTR |
 | `th` | ไทย | Thai | 95% | 99% | LTR |
 | `bo` | བོད་སྐད | Tibetan | 94% | 97% | LTR |
-| `ti` | ትግርኛ | Tigrinya | 95% | 97% | LTR |
+| `ti` | ትግርኛ | Tigrinya | 95% | 96% | LTR |
 | `to` | Lea faka-Tonga | Tonga | 94% | 89% | LTR |
 | `torbeski` | Torbeški | Torbeški | 95% | 97% | LTR |
 | `zh-hant` | 繁體中文 | Traditional Chinese | 96% | 99% | LTR |
@@ -234,7 +234,7 @@ Generated 2026-12-20 from the repository. RTL = right-to-left script.
 | `ve` | Tshivenḓa | Venda | 96% | 75% | LTR |
 | `vi` | Tiếng Việt | Vietnamese | 95% | 99% | LTR |
 | `vo` | Volapük | Volapuk | 96% | 96% | LTR |
-| `wa` | Walon | Walloon | 96% | 86% | LTR |
+| `wa` | Walon | Walloon | 96% | 85% | LTR |
 | `cy` | Cymraeg | Welsh | 93% | 83% | LTR |
 | `fy` | Frysk | Western Frisian | 93% | 73% | LTR |
 | `wo` | Wolof | Wolof | 96% | 72% | LTR |

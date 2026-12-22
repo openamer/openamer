@@ -90,7 +90,7 @@ export const ve = defineLocale({
     openSettings: 'Vula tshetho',
     openStarmap: 'Vula tshengetedzo ya kuvhumbeleka',
     openKeybinds: 'Tinhwalo tia keyboard',
-    layoutEditor: 'Mundzudisi wa ma布局',
+    layoutEditor: 'Layout editor',
     layoutEditorTitle: 'Mureditori wa leyaoutu — ⌘-click hu vhuyedza leyaoutu',
     minimize: 'Fhungudza',
     maximize: 'Gudulukanya',
@@ -239,7 +239,7 @@ export const ve = defineLocale({
         },
         backgroundDone: {
           label: 'Tiro yo emnyama yopela',
-          description: 'Command yo terminal eyo tshila ka nt背景 yopela.'
+          description: 'A backgrounded terminal command completed.'
         },
         credits: {
           label: 'Tizazisi tsa khiredi',
@@ -850,7 +850,7 @@ export const ve = defineLocale({
       setDefault: 'Seta u vha default',
       addPreset: 'Atadza preset',
       addReference: 'Atadza model ya reference',
-      aggregator: 'Aggregator'
+      aggregator: 'Mukuvhanganyi'
     },
     providers: {
       connectAccount: 'Ṱumanyani akhaunthu',
@@ -975,12 +975,12 @@ export const ve = defineLocale({
       tryAgain: 'Kamba ha ka'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `Zwiimiswa zwa mufhasi wa memori zwo kundelwa u longa: ${error}`,
       retry: 'Kamba ha ka',
       loading: 'K laodisa seta yondzila ya memory provider...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `Zwiiteo zwa ${label}`,
+      pillSet: label => `${label} yo vhewa`,
+      pillUnset: label => `${label} a yo vhewa`,
       fullConfig: 'Config uri hinkwaro…'
     }
   },

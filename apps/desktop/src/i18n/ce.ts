@@ -874,7 +874,7 @@ export const ce = defineLocale({
       moaDesc:
         'Настройте именованные пресеты, которые отображаются как модели в провайдере Mixture of Agents. Агрегатор — это действующая модель: он выполняет каждый шаг цикла инструментов, и большая часть стоимости запуска списывается на его провайдера.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} гӀоьнан тӀедиллинарг${count === 1 ? '' : 's'} (${names}) хӀинца а ${provider} тӀехь болх беш ду, хьан коьрта модель тӀехь а яц.`,
       otherProviders: 'другие провайдеры',
       setDefault: 'Сделать по умолчанию',
       addPreset: 'Добавить пресет',
@@ -1076,12 +1076,12 @@ export const ce = defineLocale({
       tryAgain: 'Йеса кӀехь'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `Памятан провайдеран параметраш чуяха ца тарделира: ${error}`,
       retry: 'Йеса кӀехь',
       loading: 'Мемори провайдера настройкаш кӀажьа...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `${label} параметраш`,
+      pillSet: label => `${label} хӀоттийна`,
+      pillUnset: label => `${label} хӀоттийна яц`,
       fullConfig: 'Пурна настройка…'
     }
   },
@@ -1342,7 +1342,7 @@ export const ce = defineLocale({
       installs: count => `${count} дӀахӀоттор`
     },
     settingsFields: 'Настройкаш полаш',
-    mcpServers: 'MCP серверاش',
+    mcpServers: 'MCP servers',
     archivedChats: 'Архивлан чаташ',
     sections: {
       maintenance: 'ХӀалхара',
@@ -1814,9 +1814,9 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
     },
     deliveryLabels: {
       local: 'ХӀара болх баран стоьл',
-      telegram: 'Телеграм',
-      discord: 'Дискорд',
-      slack: 'Слэк',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'Электронан пошта'
     },
     scheduleLabels: {

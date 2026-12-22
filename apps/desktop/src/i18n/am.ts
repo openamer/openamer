@@ -1054,12 +1054,12 @@ export const am = defineLocale({
       tryAgain: 'እንደገና ሞክር'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `የማስታወሻ አቅራቢ ቅንብሮች መጫን አልተቻለም፦ ${error}`,
       retry: 'እንደገና ሞክር',
       loading: 'የማስታወስ አቅራቢ ቅንብሮች በመጫን ላይ...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `የ${label} ቅንብሮች`,
+      pillSet: label => `${label} ተቀናብሯል`,
+      pillUnset: label => `${label} አልተቀናበረም`,
       fullConfig: 'ሙሉ ውቅር…'
     }
   },
@@ -1680,9 +1680,9 @@ export const am = defineLocale({
     copy: 'ቅዳ',
     deliverOptions: {
       log: 'መዝገብ',
-      telegram: 'ቴሌግራም',
-      discord: 'ዲስኮርድ',
-      slack: 'ስላክ',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'ኢሜይል',
       github_comment: 'የGitHub አስተያየት'
     },
@@ -1788,9 +1788,9 @@ export const am = defineLocale({
     },
     deliveryLabels: {
       local: 'ይህ ዴስክቶፕ',
-      telegram: 'ቴሌግራም',
-      discord: 'ዲስኮርድ',
-      slack: 'ስላክ',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'ኢሜይል'
     },
     scheduleLabels: {

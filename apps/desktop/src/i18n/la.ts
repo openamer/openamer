@@ -488,7 +488,7 @@ export const la = defineLocale({
         countCapped: (cap, total) => `Monens ${cap} ex ${total} — tange ad restringendum.`,
         count: n => `${n} animal domesticum${n === 1 ? '' : 's'}.`,
         uninstall: name => `Deinstallare ${name}`,
-        delete: name => `ลบ ${name}`,
+        delete: name => `Delete ${name}`,
         deleteTitle: name => `Delere ${name}?`,
         rename: name => `Renominare ${name}`,
         exportPet: name => `Exportare ${name}`,
@@ -695,7 +695,7 @@ export const la = defineLocale({
         'Clavis hospitis MUTATA est ex quo novissime coniunctus es. Confirma hoc exspectatum esse, deinde ssh-keygen -R <host> exsequere et rursus coniunge.',
       modeTitle: 'Modus connexionis',
       localTitle: 'Porta localis',
-      localDesc: 'Inicia backend privatum OpenAmer in localhost. Hoc est praedefinitum et离线 non dependet.',
+      localDesc: 'Start a private OpenAmer backend on localhost. This is the default and works offline.',
       inheritTitle: 'Utere porta praedefinita',
       inheritDesc: 'Superpositionem huius profili elimina et utere connexione praedefinita.',
       remoteTitle: 'Porta remota',
@@ -1017,7 +1017,7 @@ export const la = defineLocale({
       setDefault: 'Fac predefinitum',
       addPreset: 'Adde praescriptum',
       addReference: 'Adde exemplar referentiale',
-      aggregator: 'Aggregator'
+      aggregator: 'Congregator'
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
@@ -2181,7 +2181,7 @@ Deixe em branco para manter o padrão do ${mode}.`,
       codeReview: {
         label: 'Recensio codicis',
         description:
-          'Recognosce mutationem currentem ut regressions, casus边缘 omissos et probationes desideratas invenias.',
+          'Audit the current change for regressions, dropped edge cases, and missing tests.',
         text: 'Hanc recensionem quaeso ut regressions, errores et probationes desideratas invenias.'
       },
       implementationPlan: {

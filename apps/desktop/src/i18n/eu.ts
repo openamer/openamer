@@ -881,7 +881,7 @@ export const eu = defineLocale({
       moaDesc:
         'Konfiguratu izeneko aurredefinituak, Mixture of Agents hornitzailearen erabiltzaile gisa agertzen direnak. Agregatzailea da eragiten duen modeloa - tresna-looparen urrats guztiak exekutatzen ditu eta exekuzioaren kostuaren gehiengoa bere hornitzaileari fakturatzen zaio.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} bigarren mailako zeregina${count === 1 ? '' : 's'} (${names}) oraindik ${provider}-n exekutatzen da, ez zure modelo nagusian.`,
       otherProviders: 'beste hornitzaileak',
       setDefault: 'Ezarri lehenetsia',
       addPreset: 'Gehitu aurredefinitua',
@@ -1037,7 +1037,7 @@ export const eu = defineLocale({
       emptyTitle: 'Ez dago endpoint pertsonalizaturik',
       emptyDesc: 'Gehitu OpenAI-rekin bateragarria den endpoint bat behean.',
       providerId: 'Hornitzailearen IDa',
-      endpointUrl: 'Endpoint URL',
+      endpointUrl: 'Amaiera-puntuaren URLa',
       defaultModel: 'Modelo lehenetsia',
       apiKey: 'API gakoa',
       useForNewChats: 'Erabili txat berrietarako',
