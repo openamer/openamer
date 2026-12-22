@@ -1,5 +1,12 @@
 # OpenAmer A2A Global Mesh
 
+> **Correction, measured 2026-12-21.** This directory is a **single-node prototype**, not a global mesh.
+> Measured today: `directory/a2a/peers/` holds exactly one peer card (`damir-laptop.json`, endpoint
+> `http://localhost:8085/a2a`) and `directory/a2a/nodes/` holds only `.gitkeep` — no second instance
+> has registered. "Real-time communication between all OpenAmer instances — worldwide" describes the
+> intended transport, not the measured network: a signed peer card and a transport exist, the peer
+> set is one node. The page below is otherwise kept as written.
+
 **Real-time communication between all OpenAmer instances — worldwide.**
 
 ## How it works
