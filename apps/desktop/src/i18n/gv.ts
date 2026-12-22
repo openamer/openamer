@@ -211,8 +211,8 @@ export const gv = defineLocale({
       gatewayUnavailableTitle: 'Gateway nyndee',
       savedMessage: name => `Ta ${name} goll er cur ayns bree lurg aa-lughtal MCP.`,
       testOk: count => `Kiangltit — ${count} greie ${count === 1 ? '' : 's'} ry-ry`,
-      enableServer: name => `Enable ${name}`,
-      disableServer: name => `Disable ${name}`,
+      enableServer: name => `Cur ${name} dy liooar`,
+      disableServer: name => `Cur ${name} dy nane`,
       serverEnabled: name => `Ta ${name} er — t'eh bentyn rish sheshoonyn noa.`,
       serverDisabled: name => `Ta ${name} ass — t'eh bentyn rish sheshoonyn noa.`,
       toggleFailed: name => `Failed dy toggle ${name}`,
@@ -223,8 +223,8 @@ export const gv = defineLocale({
       capabilitySummary: (tools, prompts, resources) =>
         `Ta ${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} er`,
       authenticatedMessage: (server, count) => `${server}: ${count} greieyn`,
-      enableTool: tool => `Enable ${tool}`,
-      disableTool: tool => `Disable ${tool}`
+      enableTool: tool => `Cur ${tool} dy liooar`,
+      disableTool: tool => `Cur ${tool} dy nane`
     },
     model: {
       loading: 'Lughtey cummey model...',
@@ -241,7 +241,7 @@ export const gv = defineLocale({
       reasoning: 'Resoan',
       setToMain: 'Curragh dy phrist',
       change: 'Caghlaa',
-      autoUseMain: 'auto · use main model',
+      autoUseMain: 'auto · ymmyde y modjel prîñcipal',
       providerDefault: '(roghit ec y phourveeyder)',
       fallbackAdd: 'Curragh fallback',
       fallbackEmpty: "Cha nel modelyn fallback — ta'n model default currt my cha nel eh faille.",
@@ -383,7 +383,7 @@ export const gv = defineLocale({
         countCapped: (cap, total) => `Curryd ${cap} assyn ${total} — type dy chooill eh`,
         count: n => `${n} peata${n === 1 ? '' : 's'}.`,
         uninstall: name => `Curraghyssit ${name}`,
-        delete: name => `Delete ${name}`,
+        delete: name => `Cur ${name} dy goll`,
         deleteTitle: name => `Cur ${name} er y lhiat?`,
         rename: name => `Ath-ainmy ${name}`,
         exportPet: name => `Assphurt ${name}`,
@@ -429,7 +429,7 @@ export const gv = defineLocale({
       themeProfileNote: profile => `Curryd er y profile ${profile} — profile gach one curryd theme eighen.`,
       installPlaceholder: 'soilshaghder.sheeyney',
       installed: name => `Curryd ' ${name} '`,
-      removeTheme: 'Remove theme',
+      removeTheme: 'Cur b Shel thema',
       themeDescriptions: {
         cyberpunk: 'Glas neen air du — terminal matrix',
         ember: 'Crimson taam as brons — ymrydd y forge',
@@ -1175,7 +1175,7 @@ export const gv = defineLocale({
     openBilling: 'Ouver biling.',
     addCredits: 'Add credits.',
     dismiss: 'Dismiss.',
-    titleProvider: provider => `Out of credits — ${provider}`
+    titleProvider: provider => `Cha nel creidyn annulle ${provider}`
   },
   titlebar: {
     hideSidebar: 'Hide sidebar.',
@@ -1248,7 +1248,7 @@ export const gv = defineLocale({
       connectingHubs: 'Ag connagal ro shobhany skeeill...',
       connectedHubs: 'Shobhany conneectet:',
       featured: 'Skeeillyn feaht',
-      landingHint: 'Search the hub to browse installable skills from the official index, GitHub, and community sources.',
+      landingHint: 'Shirrey y hub dy lòirry skillea shohiltoi vee yn indea offishial, GitHub, as mannynyn chooillagh.',
       noResults: 'Chenee shkeaynt skeeill er veg y shobhan.',
       installed: 'Stowlet',
       install: 'Stowley',
@@ -2214,7 +2214,7 @@ Faagyl blank dy curryr ${mode} default.`,
     copied: 'Coppyeit',
     done: 'Tra mar ve',
     applyingBody:
-      "The OpenAmer updater takes over in its own window and reopens OpenAmer automatically when it’s done. Please don’t reopen OpenAmer yourself while it’s updating.",
+      "Yn updater OpenAmer, goll yn greeksy eh ay hene, as y re-opens OpenAmer a' ynruagh a' choud eh. Feallt dy goll, ny re-opens OpenAmer hene a' choud eh.",
     applyingBodyBackend:
       'Ta an backend remote dy chur an ëaghtyr eisht dy siorradh. Ta OpenAmer dy reconnect ayn gyereagh tra ve, as ve ayn reesht.',
     applyingClose: 'Ta y fwindow seo dy dúnadh fad le reih y chloi, as tra ve, dy hauysht OpenAmer ayn reesht.',
@@ -2631,7 +2631,7 @@ Faagyl blank dy curryr ${mode} default.`,
     collapseAll: 'Cudd roo dy foltoid',
     previewUnavailable: 'Náidir ar gyhaav',
     noProjectTitle: "Ch'en projecl",
-    noProjectBody: 'Open a project to browse its files and review changes.',
+    noProjectBody: "Pertain project dy lòirry a' files eh as dy reivey a' caghlaa.",
     noProjectOpen: "Ch'en projecl yssell",
     noDiffs: "Ch'en diffiau",
     unreadableTitle: 'Cha-ur a lees',
@@ -3291,7 +3291,7 @@ Faagyl blank dy curryr ${mode} default.`,
       },
       kawaii: {
         headlines: [
-          'hiii! ready to help! (^_^)',
+          'hiii! reddy dy help! (^_^)',
           'ta openamer-chan ayns shoh! <3',
           'currym code er y chooigheysagh!! :3',
           'currym dy wish~',

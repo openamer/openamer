@@ -97,7 +97,7 @@ export const dz = defineLocale({
       repairHint:
         'ལག་འབུལ་གཟུགས་གཞིན་གཟུགས་གཞིན་གཟུགས་གཞིན་འགྱུར་བའི་ཐབས་ལ་ལག་འབུལ་གཟུགས་གཞིན་གཟུགས་གཞིན་གཟུགས་གཞིན་འགྱུར། དེ་ནི་ཉིན་མོ་གཟུགས་གཞིན་གཟུགས་གཞིན་གཟུགས་གཞིན་འགྱུར་བའི་ཐབས་ལ་ཉིན་མོ་གཟུགས་གཞིན་གཟུགས་གཞིན་གཟུགས་གཞིན་འགྱུར།',
       remoteSignInHint: signInLabel =>
-        `ཉར་བཅུག་བཞག་མི་རིམོ་བྲའུ་ཟེར་བའི་ སེਸ਼ਨལས་ཐོན་ཏེ་ ${signInLabel} ཁ་ཕྱེ་ནི། བཅུད་ལག་ལེན་འཐེབ་ནིའི་དོན་ལུ་ ལོཀལ་གޭཊ་ཝེ ལག་ལེན་འཐེབ།`,
+        `Signs out of the saved remote browser session, then opens ${signInLabel}. Use local gateway to switch to the bundled backend instead.`,
       signOutAndSignIn: 'ལག་འབུལ་ཤོར་བ། ལག་འབུལ་བ།',
       remoteFailureHint:
         'གོ་ལྷན་གི་URL བྱེས་བྲེས་གཟུགས་གཞིན་གཟུགས་གཞིན་གཟུགས་གཞིན་ལ་ལག་འབུལ་བ། དེ་བུ་གོ་ལྷན་ལ་ལག་འབུལ་བ།',
@@ -209,7 +209,7 @@ export const dz = defineLocale({
   },
   keybinds: {
     title: 'ཀྱི་རྟག་མཐའ་ཐད་ལུག།',
-    subtitle: open => `བརྟག་མཐེབ་ཅིག་ལུ་ བཅས་ནིའི་དོན་ལུ་ ཀླིཀ་འབད་ནི། · ${open} གིས་ པ্যানেལ་འདི་ སླར་བསྐྱར་ཁ་ཕྱེ།`,
+    subtitle: open => `Click a shortcut to rebind it · ${open} reopens this panel.`,
     search: 'ཐད་ལུག་ཙལ་དྲགས…',
     rebind: 'བསྡི་རྟག་བསྐྱོད།',
     reset: 'དར་མ་དང་བསྲེག་ཐབས།',
@@ -481,8 +481,7 @@ export const dz = defineLocale({
       technicalDesc: 'ལག་ཆའི་རྒྱུ་ཆ་/གྲུབ་འབྲས་རྩ་བ་དང་རིམ་པ་དམའ་བའི་ཁྱབ་ཆོས་བཙུགས།',
       themeTitle: 'བརྗོད་གཞི།',
       themeDesc: 'ཌེསཀ་ཐོབ་ཀྱི་ཚོན་མདོག་ཐོ་ཡིག་ཁོ་ན། འདེམས་ཟིན་པའི་ཐབས་ལམ་སྟེང་དུ་བཀོལ་ཡོད།',
-      themeProfileNote: profile =>
-        `${profile} པྲོ་ཕའයිལ གི་དོན་ལུ་ ཉར་བཅུག་བཞག་ནུག — པྲོ་ཕའයිལ རེ་རེའི་ ཐིམ་ རང་བཞིན་ལུ་ ཡོད།`,
+      themeProfileNote: profile => `Saved for the ${profile} profile — each profile keeps its own theme.`,
       installTitle: 'VS Code ལས་འཇུག',
       installDesc:
         'Marketplace གི་རྒྱ་བསྐྱེད་ id (དཔེར་ན། dracula-theme.theme-dracula) འཇུག་ནས་དེའི་ཚོན་མདོག་གི་བརྗོད་གཞི་ཌེསཀ་ཐོབ་ཀྱི་ཚོན་མདོག་ཐོ་ཡིག་ཏུ་བསྒྱུར།',
@@ -534,13 +533,13 @@ export const dz = defineLocale({
         turnOffFailed: 'མི་ཐུ་སེམས་མེ་བྱ་བ་མེད།'
       },
       themeDescriptions: {
-        cyberpunk: 'Neon green on black — matrix terminal',
-        ember: 'Warm crimson and bronze — forge vibes',
-        midnight: 'Deep blue-violet with cool accents',
-        mono: 'Clean grayscale — minimal and focused',
-        openamer: 'Glass neutrals with OpenAmer blue accents',
+        cyberpunk: 'ནིཨོན་ལྗོངས་ནས་སྦྲ་གྲགས་ཀྱི་མ་ཊི་ཀས་སྟེང་ཁུག་མཁན།',
+        ember: 'དགའ་བའི་དམར་ཁྲན་དང་བྲང་སྲོང་བསྣུན་ལས་བཟོ་ཁང་ལྟའི་སྣང་ཚུལ།',
+        midnight: 'སྔོན་པོའི་ལྗོངས་དང་ཁྱད་པར་གསེར་མདོག་ཅན་བཞིན་དང་མཉམ་སྦྱོར།',
+        mono: 'གཙང་མའི་གསེར་མདོག་ཅན་བཟང་མཐའ་ཅན་དང་གཙོ་བོར་བསྟུན།',
+        openamer: 'ཤེར་ཕྱིའི་གསེར་མདོག་ཅན་དང་OpenAmer ལྗོངས་ཀྱི་བཞིན་དང་མཉམ་སྦྱོར།',
         'openamer-2026': 'སྦྱིན་པ་མེད་པའི་ག灰色, ནག་པོའི་ཉེ་བའི་ལཱ་ཚནས, 💊 བཟོ་བཀོད་ — ༢༠༢༦ གི་གཞི་རྟེན',
-        slate: 'གྲགས་པའི་སྤྱིལ蓝色 — གགོ་རིམ་བཟོ་མཁན་གྱི་བརྗིད་པ'
+        slate: 'Cool slate blue — focused developer theme'
       },
       themeSearchPlaceholder: 'ཁྱོད་ཀྱི་བརྗིད་པམ་ ཡང་ན་ VS Code Marketplace ནང་ལས་འཚོལ་བགྱི',
       themeMarketplaceTag: 'VS Code Marketplace ལས་'
@@ -592,7 +591,7 @@ export const dz = defineLocale({
     },
     credentials: {
       pasteKey: 'བྱོགས་བརྒྱུད་',
-      pasteLabelKey: label => `${label} ཀི་ 粘贴འབད་ནི།`,
+      pasteLabelKey: label => `Paste ${label} key`,
       optional: 'ཉེ་བྱ་བུས་',
       enterValueFirst: 'ཉེ་བྱ་བུས་',
       couldNotSave: 'ཉེ་བྱ་བུས་',
@@ -805,7 +804,7 @@ export const dz = defineLocale({
       catalogNeedsInstall: 'Build yong.',
       catalogInstall: 'གཞི་བཙུགས།',
       catalogInstalling: 'Install ja...',
-      catalogInstallStarted: name => `${name} བཀོད་ནི་ འགོ་བཙུགས་ནུག... མཇུག་བསྡུ་བ་ཅིག་ སེਸ਼ਨགསརཔ་ལུ་ ལག་ལེན་འཐེབ།`,
+      catalogInstallStarted: name => `Installing ${name}... applies to new sessions when done.`,
       catalogInstallFailed: name => `${name} བཀོད་ནི་ མ་འགྲུབ་པས།`,
       catalogEnvPrompt: name => `${name} ལུ་ངོ་སྤྲོད་གནས་སྡུད་དགོ།`,
       catalogEnvRequired: 'Install ngaan khang khung yoden phrang gi dzong kha bzhag.',
@@ -881,13 +880,13 @@ export const dz = defineLocale({
         }
       },
       moaDesc:
-        'Mixture of Agents གི་འོག་ལུ་ མডেলལུ་མངོན་པའི་མིང་ཅན་གྱི་སྔོན་བཀོད་ཚུ་གསལ་བཀོད་འབད། འཛོམས་བསྡུ་མི་འདི་ ལཱ་འབད་མི་མডেলཨིན — འདི་གིས་ ལག་ཆའི་ལོ་ཐེབ་ཀྱི་གོམ་པ་རེ་རེ་བཞིན་དུ་ལཱ་འབདཝ་ཨིན and ལཱ་འབད་བའི་花费མང་ཤོས་འདི་ འདི་གི་འབྲེལ་མཐུད་ལུ་བརྩིས་འབདཝ་ཨིན',
+        'Configure named presets that appear as models under the Mixture of Agents provider. The aggregator is the acting model - it runs every step of the tool loop and most of the run cost is billed to its provider.',
       staleAux: (count, names, provider) =>
-        `${count} ཕྱག་ལཱ་འགྲོགས་པ${count === 1 ? '' : 's'} (${names}) འདི་ ${provider} གུར་ལཱ་འབད་བཞིན་ཡོད, ཁྱོད་ཀྱི་མডেলགཙོ་བོ་ནང་མེན`,
+        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
       otherProviders: 'འབྲེལ་མཐུད་གཞན་ཚུ',
       setDefault: 'གཞི་རྟེན་བཟོ་',
       addPreset: 'སྔོན་བཀོད་སྣོན་',
-      addReference: 'གོ་གཞི་མডেলསྣོན་',
+      addReference: 'Add reference model',
       aggregator: 'འཛོམས་བསྡུ་མི'
     },
     providers: {
@@ -1049,58 +1048,56 @@ export const dz = defineLocale({
     },
     computerUse: {
       checking: 'གློག་ཀླད་བེད་སྤྱོད་གནས་སྟངས་བརྟག་དཔྱད་འབདཝ་ཨིན',
-      installHint: 'འདི་གི་གློག་ཀླད་བདག་འཛིན་འབད་ནིའི་དོན་ལུ་ འོག་གི་ cua-driver backend སྒྲུབ་ติดตั้งའབད་ག',
+      installHint: 'Install the cua-driver backend below to drive this machine.',
       screenRecording: 'ས་བཅད་རికޯཌིང་',
       driverHealth: 'ཌྲ་ཨ་བར་གྱི་གནས་སྟངས',
       ready: 'གློག་ཀླད་བེད་སྤྱོད་གྲ་སྒྲིག་འབད་ཚར་ཅི། ཨེ་ཇེན་ཊ་ལུ་ ཨེཔ་བཟུང་ནི་དང་ ཀླིཀ་འབད་ནིའི་དོན་ལུ་ རེ་བ་འབད་ག'
     },
     uninstall: {
       dangerZone: 'ཉེན་ཁ་ཡོད་པའི་ས་ཁྱོམ',
-      confirm: 'བཀོལ་སྤྱོད་མེདཔར་བཟོ་ནིའི་确认',
+      confirm: 'Confirm uninstall',
       action: 'OpenAmer བཀོལ་སྤྱོད་མེདཔར་བཟོ་ནི',
       guiTitle: 'Chat GUI རྐྱེན་ཅིག་བཀོལ་སྤྱོད་མེདཔར་བཟོ་ནི',
       guiDesc:
         'ཌེស្ཀ་ཐོབ་ཨེཔ་འདི་ བཀོལ་སྤྱོད་མེདཔར་བཟོ་ནི། OpenAmer ཨེ་ཇེན་ཊ་དང་ ཁྱོད་ཀྱི་སྒྲིག་བཀོད་ ལྷག་ཅད་ཚུ་ བཞག་འབདཝ་ཨིན',
-      guiConsequence: 'ཌེស្ཀ་ཐོབ་ Chat GUI (ཨེཔ་འདི་དང་ དත්තཚུ་)',
-      liteTitle: 'GUI དང་ ཨེ་ཇེན་ཊ་བཀོལ་སྤྱོད་མེདཔར་བཟོ་ནི དත්තཚུ་བཞག་ནི',
+      guiConsequence: 'the desktop Chat GUI (this app and its data)',
+      liteTitle: 'Uninstall GUI + agent, keep my data',
       liteDesc:
         'ཨེཔ་དང་ OpenAmer ཨེ་ཇེན་ཊ་བཀོལ་སྤྱོད་མེདཔར་བཟོ་ནི འབདཝ་ད་ མ་འོངས་པ་ལུ་ སྒྲིག་བཀོད་ ལྷག་ཅད་ དང་ གསང་བའི་གནས་ཚུ་ བཞག་འབདཝ་ཨིན',
       liteConsequence: 'Chat GUI དང་ OpenAmer ཨེ་ཇེན་ཊ་ (སྒྲིག་བཀོད་ ལྷག་ཅད་ དང་ གསང་བའི་གནས་ཚུ་ བཞག་འབདཝ་ཨིན)',
       fullTitle: 'ག་ཅི་ར་ བཀོལ་སྤྱོད་མེདཔར་བཟོ་ནི',
-      fullDesc:
-        'ཨེཔ་ ཨེ་ཇེན་ཊ་ དང་ བེད་སྤྱོད་པའི་དත්තག་ཅི་ར་—སྒྲིག་བཀོད་ ལྷག་ཅད་ གོ་རིམ་ གསང་བའི་གནས་ དང་ ལོགས་记录ཚུ་ བཀོལ་སྤྱོད་མེདཔར་བཟོ་ནི',
-      fullConsequence:
-        'ག་ཅི་ར་—Chat GUI དང་ OpenAmer ཨེ་ཇེན་ཊ་ དེ་ལས་ ཁྱོད་ཀྱི་སྒྲིག་བཀོད་ ལྷག་ཅད་ གསང་བའི་གནས་ དང་ ལོགས་记录ཚུ་ ག་ཅི་ར་'
+      fullDesc: 'Remove the app, the agent, and all user data - config, chats, scheduled jobs, secrets, logs.',
+      fullConsequence: 'EVERYTHING - the Chat GUI, the OpenAmer agent, and all of your config, chats, secrets, and logs'
     },
     billingUi: {
       threshold: 'ཚད་གཞི',
-      thresholdAria: 'རང་อัตོ་བསྐོར་བཀོམ་ཚད་གཞི',
+      thresholdAria: 'Auto-refill threshold',
       reloadTo: 'བསྐྱར་བཀོམ་ནིའི་དོན་ལུ་',
-      reloadToAria: 'རང་อัตོ་བསྐོར་བཀོམ་གྱི་ བསྐྱར་བཀོམ་གྱི་ བརྩི་ཚད་',
-      turnOffQuestion: 'རང་อัตོ་བསྐོར་བཀོམ་ བཀག་འགོག་འབད་ནི་ Simultaneously?',
+      reloadToAria: 'Auto-refill reload-to amount',
+      turnOffQuestion: 'Turn off auto-refill?',
       turnOff: 'བཀག་འགོག་འབད་',
-      disable: 'Disable',
-      openVerification: 'Open verification page',
-      dismiss: 'Dismiss',
-      waiting: 'Waiting for verification link…',
-      verifyToContinue: 'Verify to continue',
-      openPortal: 'Open portal',
-      currentPlan: 'Current plan',
-      scheduled: 'Scheduled',
-      downgrade: 'Downgrade',
-      backToBilling: 'Back to billing',
-      plans: 'Plans',
-      noPlans: 'No plans are available to change to right now.',
-      tryAgain: 'Try again'
+      disable: 'སྤུས་འགོས',
+      openVerification: 'དཔྱད་རྟག་ཡིག་ཁང་འགྲེམས',
+      dismiss: 'འཇོལ',
+      waiting: 'དཔྱད་རྟག་ལས་འབྲེལ་བའི་བསྒང་བ་ཡོད།',
+      verifyToContinue: 'མཚོན་རྟག་བྱས་ནས་མུན་རྟེན་སྐྱེད་དུ་གཡོལ',
+      openPortal: 'སྒྲོན་ཁང་འགྲེམས',
+      currentPlan: 'ད་ལྟའི་འགན་སྐྱེས',
+      scheduled: 'ཡིན་ནས་བསྡུས་པ',
+      downgrade: 'འགན་སྐྱེས་ཉམས་བསྟན',
+      backToBilling: 'དངུལ་དང་ལོག',
+      plans: 'འགན་སྐྱེས་ཚོགས',
+      noPlans: 'ད་ལྟའི་འགན་སྐྱེས་བསྟེན་དུ་མེད་པར་གྱི་སྐྱེས་མེད།',
+      tryAgain: 'ཡང་བསྐྱར་ཚོགས'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
-      retry: 'Retry',
-      loading: 'Loading memory provider settings...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
-      fullConfig: 'Full config…'
+      loadFailed: error => `མེད་རིག་འཕྲིན་བྱེད་སྤྱིའི་བསྒྲུབ་སྟེང་ལྟར་མ་ཐོབ་བར་སོང་: ${error}`,
+      retry: 'ཡང་བསྐྱར་ཚོགས',
+      loading: 'མེད་རིག་འཕྲིན་བྱེད་སྤྱིའི་བསྒྲུབ་ལྟར་བསྐྱེད་ཡོད།',
+      settingsTitle: label => `${label} སྒྲིག་བཀོད།`,
+      pillSet: label => `${label} བཀོད་ཟིན།`,
+      pillUnset: label => `${label} མ་བཀོད།`,
+      fullConfig: 'མཐའ་ཡོད་བསྒྲུབ་ཚང་མ།'
     }
   },
   skills: {
@@ -1834,9 +1831,9 @@ ${mode} གི་སྔོན་སྒྲིག་བཞག་ནི་ལུ་
     },
     deliveryLabels: {
       local: 'དེསཀཏོཔ་འདི',
-      telegram: 'ཏེ་ལི་གྲམ',
-      discord: 'ཌིས་ཀོརཌ',
-      slack: 'སི་ལེཀ',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'ཡི་མེལ'
     },
     scheduleLabels: {
@@ -3233,7 +3230,7 @@ ${mode} གི་སྔོན་སྒྲིག་བཞག་ནི་ལུ་
           'nyaaa~ OpenAmer སྙན་སྲུང་ འབདཝ་ཨིན།'
         ],
         bodies: [
-          'ཡིག་སྣོད་ཅིག་粘贴འབད། འགྱུར་བ་ཅིག་བཟོ། ཡང་ན་ repo ཅིག་བྱིན་ནོ། ང་གིས་མ་འགྲུབ་པའི་ཐེསཊ་ཚུ་ལེགས་པར་བཟོ་སྟེ་ diffs གསལ་པོ་བཞག་གེ། nyan~',
+          "paste a file, paw at a bug, or toss me a repo. i'll pounce on failing tests and leave clean diffs, nyan~",
           'ལཱ་འདི་གསལ་བཤད་འབད། ང་གིས་ patch འབད་ནི་དང་ test འབད་ནི་དང་ ཁྱོད་ཀྱི་ PR ལུ་ལྟ་ནི་ཨིན། གཟབ་གཟབ་འབད།  Imports མ་ལག་ལེན་འབད་མི་ཚུ་ ང་གིས་བཟོ་ནི་ཨིན།',
           'དམིགས་ཡུལ་ ཅིག་ སྤྲོད། ང་གིས་ codebase ནང་ འཚོལ་གེ། ལྷག་ ཞུ་ འབྲི་ གནང་— རྐྱེན་ ཡར་འཐེབས་ དང་ གཅིག་ཁར་ འབདཝ་ཨིན།',
           'error ཅིག་ ཡང་ན་ འཆར་གཞི་ ཅིག་ 粘贴 འབད། ང་གིས་ བཟོ འཚོལ་ ལྟ་སྟེ། དྲགས་པར་ འབདཝ་ཨིན།',
@@ -3259,7 +3256,7 @@ ${mode} གི་སྔོན་སྒྲིག་བཞག་ནི་ལུ་
           'muse ཅིག་ patch འབདཝ་ཨིན།'
         ],
         bodies: [
-          'ག་ཅི་ བཟོ་གེ། བསམ་འཆར་ ཅིག་ ཡང་ན་ མི་འགྲུལ་ function ཅིག་ 粘贴 འབད། ང་གིས་ བཟོ་གེ།',
+          "What shall we build? Paste an idea, a half-broken function, or a dream. I'll sketch it into shape.",
           'མེ་ལྕེ་ ཅིག་ སྤྲོད— feature ཅིག་ ཡང་ན་ refactor ཅིག་ ང་གིས་ ལག་ལེན་ འབད་མི་ ཀོཌ་ བཟོ་གེ།',
           'ད་ལྟོ་ མེད་པའི་ ཅ་ཅུང་ གསལ་བཤད་ འབད། ང་གིས་ བཟ 시험 ཕའ Prel དང་ APIs ཚུ་ བཟོ་གེ།',
           'དམིགས་ཡུལ་ ཅིག་ འབྲིས། ང་བཅས་ prototype མགྱོགས་པར་ བཟོ་ནི་དང་ རྗེས་ལས་ བཟོ་བཅོས་ འབདཝ་ཨིན།',
@@ -3275,7 +3272,7 @@ ${mode} གི་སྔོན་སྒྲིག་བཞག་ནི་ལུ་
           'ཀྱེ་  OpenAmer འདུག'
         ],
         bodies: [
-          'repo ཁྱད་པར་ ཁྱད་པར་ བཟ 시험 འབདཝ་ ཡང་ན་ bug བཟོ་ནི་ ཡང་ན་ PR བཟོ་ནི་ དྲི་བ། ང་གིས་ གོམ་པ་ ཚུ་ ཁྱོད་དང་ གཅིག་ཁར་ འབདཝ་ཨིན།',
+          "Ask me to open a repo, run tests, fix a bug, or draft a PR. I'll walk through the steps with you.",
           'ཡིག་སྣོད་ཅིག་ང་ལ་སྟོན་རོགས། འཛོལ་བ་ཅིག་སྦྱར་རོགས། ཡང་ན་ཁྱེད་ཀྱིས་བཟོ་བཞིན་པ་གང་ཡིན་བརྗོད་རོགས། དེ་ནས་ངས་མུ་མཐུད་བྱ་གེ།',
           'ལྟོ། diff review འབད། test suite བཟ 시험 འབད། ཡང་ན་ function འདི་ གསལ་བཤད་ འབད། ཀོཌ་ སྐོར་ལས་ ག་ཅི་ར་ དྲི།',
           'ངས་ཡིག་སྣོད་ཁག་ཞུན་དག་བྱེད་ཐུབ། བཀའ་ཚིག་ཁག་སྒྲུབ་ཐུབ། དྲ་རྒྱའི་ནང་འཚོལ་ཐུབ། དཀའ་ངལ་ཅན་གྱི་འཛོལ་བ་ཁག་ལ་ཁྱེད་ལ་ལམ་སྟོན་བྱེད་ཐུབ། ལས་འགན་གང་ཡིན་བརྗོད་རོགས།',
@@ -3291,7 +3288,7 @@ ${mode} གི་སྔོན་སྒྲིག་བཞག་ནི་ལུ་
           'གྲ་སẵn འདུག གྲ་སẵn འདུག གྲ་སẵn འདུག'
         ],
         bodies: [
-          'bug དེ་ repo དེ་ feature བསམ་འཆར་ 粘贴 འབད— ང་ གྲ་སẵn འདུག Clean diffs དང་ Green tests ད་ལྟོ་ འབདཝ་ཨིན།',
+          'Paste that bug, that repo, that wild feature idea - I AM LOCKED IN. Clean diffs. Green tests. RIGHT NOW.',
           'ལཱ་འདི་བྱིན་ནོ། ང་གིས་ལཱ་འབད་ནི་ལྟ་གཟིགས། ဖയལ་ལྷག་ནི་དང་ tests བཏང་ནི་དང་ PRs ཕྱེ་ནི་— དེ་རིང་ ང་བཅས་མ་འཐོར་ནི་ཨིན།',
           'bug ཆེ་ཤོས་ ཅིག་ སྤྲོད། ང་གིས་ ལྷག་ patch བཟ 시험 commit འབདཝ་ཨིན། འགོ་བཙུགོ།',
           'ལཱ་འདི་གསལ་བཤད་འབད། ང་གིས་ ဖയལ་ཚུ་མགྱོགས་པར་ལྷག་ནི་དང་ tests མ་འགྲུབ་མི་ཚུ་བཟོ་ནི་དང་ commit ལེགས་ཤོམ་ཅིག་བཞག་ནི་ཨིན། འགོ་བཙུགས་གོ།',
@@ -3307,7 +3304,7 @@ ${mode} གི་སྔོན་སྒྲིག་བཞག་ནི་ལུ་
           'གྲ་སẵn དང་ དགའ་བའི་ སྒོ་ལས་! (>.<)'
         ],
         bodies: [
-          'bug ཡང་ན་ file path 粘贴 འབདནཱ་ ང་གིས་ བཟོ་བཅོས་ འབདཝ་ཨིན། tests, diffs, PRs— ག་ཅི་ར་ སེམས་ བཅུག་སྟེ་ འབདཝ་ཨིན། *sparkle*',
+          "paste a bug or a file path and i'll fix it super gently. tests, diffs, PRs - all with extra care! *sparkle*",
           'ཁྱོད་ ག་ཅི་ བཟོ་ འདུག་ སླབ་ནཱ་! ང་ refactors དང་ helpers ཆུང་ཀུ་ དེ་ལས་ repo ཆེ་བ་ ཚུ་ དགའཝ་ཨིན། (>w<)',
           'error ཅིག་ དམིགས་ཡུལ་ ཅིག་ ཡང་ན་ folder གཅིག་ སྤྲོད། ང་གིས་ དགའ་བའི་ སྒོ་ལས་ བཟོ་བཅོས་ འབདཝ་ དེ་ལས་ commit message གཙང་མ་ བཞག་གེ།',
           'ལཱ་གཅིག་རེ་ ལེགས་ཤོམ་སྦེ་འབད་གནངམ་ཨིན། ང་གིས་བརྟག་དཔྱད་འབད་ནི་དང་ ཕയལ་བཅོས་འབད་ནི་ དེ་ལས་ ཁྱོད་ཀྱི་རེ་པོ་འདི་ སྤྲོ་བ་ཅན་བཟོ་གནངམ་ཨིན། <3',
@@ -3429,7 +3426,7 @@ ${mode} གི་སྔོན་སྒྲིག་བཞག་ནི་ལུ་
           'ཁྱོད་ཀྱི་བრძ་འབད་ནི་ལུ་སྒུག་སྟེ་ཡོད།'
         ],
         bodies: [
-          'buggy fiwe ཅིག་ ཡང་ན་ goaw ཅིག་粘贴འབད~ ང་གིས་ལྷག་ནོ patch འབདད་ test འབདགེ owo',
+          "paste a buggy fiwe or a goaw~ i'll wead, patch, and test, aww with tiny pawprints on the diff owo",
           'ལཱ་འདི་བཤད་གནང་ ག་ཅི་ར་ཆུང་ཀུ་ཨིན་རུང་~ ང་གིས་ clean commits དང་ gentwe refactors ཚུ་བཟོ་གེ nyuu~',
           'ཁྱོད་ཀྱི་ ewwor message འདི་ག་ཏེར་ལུ་བཞག་གནང་! ང་གིས་དཀའ་ཚེགས་འདི་རྙེད་ནོ བཟོ་བཅོས་འབདད་ ပြီးတော့ happy test suite ཅིག་བཟོ་གེ owo',
           'ང་ལུ་ repo path ཡང་ན་ buggo ཅིག་གནང་ ང་གིས་དེ་ལྟ་གེ uwu. bad code ལུ་ག grow འབདད་ ཁྱོད་ལུ་སེམས་ཅན་འབདགེ~',
@@ -3439,7 +3436,7 @@ ${mode} གི་སྔོན་སྒྲིག་བཞག་ནི་ལུ་
     },
     fallback: {
       headlines: [
-        'ང་བཅས་དོ་ថ្ងៃལུ་ག་ཅི་འགྱུར་བཅོས་འབདཝ་མོ?',
+        'What are we moving today?',
         'ཁྱོད་ཀྱི་སེམས་ནང་ག་ཅི་ཡོད?',
         'OpenAmer གིས་ག་ཅི་ལྟ་དགོཔ?',
         'ང་བཅས་ག་ཏེར་ལས་འགོ་བཙུགས་དགོཔ?',

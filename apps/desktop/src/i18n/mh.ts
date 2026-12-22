@@ -526,7 +526,7 @@ export const mh = defineLocale({
       sshErrAuth:
         'SSH authentication emwi. Load key ke ssh-agent (ssh-add) eli IdentityFile ke ~/.ssh/config — OpenAmer aji run ssh non-interactively.',
       sshErrHostKey:
-        'The host key has CHANGED since you last connected. Verify this is expected, then run ssh-keygen -R <host> and reconnect.',
+        'Host key eo ear UJAK ālkin am̧ kar kōttar ilo iien eo lok. Lale bwe ekkar, innām kōm̧m̧an ssh-keygen -R <host> im bar kōttar.',
       sshErrNotInstalled:
         'OpenAmer emwi install remote host. Install ke remote (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) eli set OpenAmer path.',
       sshErrPlatform:
@@ -1749,7 +1749,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       restartFailedMessage: 'OpenAmer eweinelaij restart server.',
       stillWorking:
         'OpenAmer emi kajiki tok, aban emi result restart emi men arrived. Server command emi men run wape.',
-      workspaceReloading: 'Workspace changed, reloading preview',
+      workspaceReloading: 'Ear ujak workspace, bar kōm̧m̧an preview.',
       moduleMimeDescription:
         'Module scripts emi served wrong MIME type. Weti emi static file server emi serve Vite/React app, tababwe emi project dev server.',
       unreachableDescription: 'Emi lap page.',
@@ -2307,7 +2307,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Style eo an jino',
-        help: 'first, all, or off.'
+        help: 'm̧oktata, aolep, ak kōjjeek.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Iakwe all Discord users',
@@ -2356,7 +2356,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
         help: 'Iakwe. Komma-ik Slack user IDs.'
       },
       MATTERMOST_URL: {
-        label: 'Server URL',
+        label: 'URL eo an Server',
         placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {

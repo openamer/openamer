@@ -1083,7 +1083,7 @@ export const it = defineLocale({
       openPortal: 'Apri portale',
       currentPlan: 'Piano attuale',
       scheduled: 'Programmato',
-      downgrade: 'Downgrade',
+      downgrade: 'Retrocedi',
       backToBilling: 'Torna alla fatturazione',
       plans: 'Piani',
       noPlans: 'Nessun piano disponibile per il cambio al momento.',

@@ -511,7 +511,7 @@ export const ae = defineLocale({
       moaDesc:
         'Konfigurējiet nosauktos presetus, kas parādās kā modeļi pie Mixture of Agents piegādātāja. Agregators ir darbībā esošais modelis — tas izpilda katru rīku cilpas soli, un lielākā daļa izmaksas tiek rēķināta tā piegādātājam.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} yāvēn kār ${count === 1 ? '' : 's'} (${names}) hālā ${provider}-ē kār-ā, tōmāra mōdēl-ē nē.`,
       otherProviders: 'citi piegādātāji',
       setDefault: 'Iestatīt pēc noklusējuma',
       addPreset: 'Pievienot presetu',
@@ -676,7 +676,7 @@ export const ae = defineLocale({
       groups: {
         chat: 'Vāk ut̰ paitivāk',
         connect: 'Pairi.ai ut̰ kīlā',
-        behavior: 'Behavior',
+        behavior: 'Varštva',
         surface: 'Ham.vāk',
         system: 'Hāmōxti'
       },
@@ -689,20 +689,20 @@ export const ae = defineLocale({
       modelViews: {
         main: 'Paouruua nimūna',
         fallback: 'Apara nimūna',
-        auxiliary: 'Auxiliary models',
+        auxiliary: 'Hamayār mōdalhā',
         subagents: 'Upa.kartār',
-        moa: 'Mixture of Agents'
+        moa: 'Ham-puxw kārdārhā'
       }
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
     customEndpoints: {
-      title: 'Custom Endpoints',
+      title: 'Xwēš pāyānhā',
       delete: 'Delete endpoint',
-      emptyTitle: 'No custom endpoints',
-      emptyDesc: 'Add an OpenAI-compatible endpoint below.',
+      emptyTitle: 'Nōit xwēš pāyānhā',
+      emptyDesc: 'OpenAI-hamxwāst pāyān aδairi dāidhi',
       providerId: 'Dātar ID',
-      endpointUrl: 'Endpoint URL',
+      endpointUrl: 'Pāyān URL',
       defaultModel: 'Pauruua nimūna',
       apiKey: 'API kīlā',
       useForNewChats: 'Use for new chats',

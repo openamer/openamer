@@ -883,7 +883,7 @@ export const no = defineLocale({
       setDefault: 'Sett som standard',
       addPreset: 'Legg til forhåndsinnstilling',
       addReference: 'Legg til referansemodell',
-      aggregator: 'Aggregator'
+      aggregator: 'Aggregatør'
     },
     providers: {
       connectAccount: 'Koble til en konto',

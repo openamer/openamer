@@ -506,7 +506,7 @@ export const th = defineLocale({
         installedTag: 'ติดตั้งแล้ว',
         generatedTag: 'สร้างขึ้น',
         countCapped: (cap, total) => `แสดง ${cap} จาก ${total} — พิมพ์เพื่อกรอง`,
-        count: n => `${n} ${n === 1 ? 'สัตว์เลี้ยง' : 'สัตว์เลี้ยง'}.`,
+        count: n => `${n} สัตว์เลี้ยง ${n === 1 ? 'สัตว์เลี้ยง' : 'สัตว์เลี้ยง'}.`,
         uninstall: name => `ถอนการติดตั้ง ${name}`,
         delete: name => `ลบ ${name}`,
         deleteTitle: name => `ลบ ${name}?`,
@@ -555,7 +555,7 @@ export const th = defineLocale({
       cantReach: 'เข้าถึงเซิร์ฟเวอร์อัปเดตไม่ได้',
       tapCheck: 'แตะ "ตรวจสอบตอนนี้" เพื่อค้นหาการอัปเดต',
       updateReady: count =>
-        `มีอัปเดตใหม่พร้อมใช้งาน (รวม ${count} ${count === 1 ? 'การเปลี่ยนแปลง' : 'การเปลี่ยนแปลง'}).`,
+        `มีอัปเดตใหม่พร้อมใช้งาน (รวม ${count} การเปลี่ยนแปลง ${count === 1 ? 'การเปลี่ยนแปลง' : 'การเปลี่ยนแปลง'}).`,
       lastChecked: age => `ตรวจสอบล่าสุด ${age}`,
       justNowSuffix: ' · เมื่อสักครู่',
       automaticUpdates: 'การอัปเดตอัตโนมัติ',
@@ -778,7 +778,7 @@ export const th = defineLocale({
       test: 'ทดสอบการเชื่อมต่อ',
       testing: 'กำลังทดสอบ...',
       testOk: count =>
-        `เชื่อมต่อแล้ว — มี ${count} ${count === 1 ? 'เครื่องมือ' : 'เครื่องมือ'} พร้อมใช้งาน`,
+        `เชื่อมต่อแล้ว — มี ${count} เครื่องมือ ${count === 1 ? 'เครื่องมือ' : 'เครื่องมือ'} พร้อมใช้งาน`,
       testFailed: 'เชื่อมต่อไม่สำเร็จ',
       enableServer: name => `เปิดใช้งาน ${name}`,
       disableServer: name => `ปิดใช้งาน ${name}`,
@@ -872,7 +872,7 @@ export const th = defineLocale({
       moaDesc:
         'ตั้งค่าพรีเซ็ตที่ตั้งชื่อไว้ ซึ่งจะแสดงเป็นโมเดลภายใต้ผู้ให้บริการ Mixture of Agents ตัวรวมคือโมเดลที่ทำงานจริง - เป็นผู้ดำเนินทุกขั้นตอนของวงรอบเครื่องมือ และค่าใช้จ่ายส่วนใหญ่ของการรันจะถูกคิดบัญชีกับผู้ให้บริการของมัน',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} งานเสริม${count === 1 ? '' : 's'} (${names}) ยังทำงานบน ${provider} ไม่ใช่โมเดลหลักของคุณ`,
       otherProviders: 'ผู้ให้บริการอื่น',
       setDefault: 'ตั้งเป็นค่าเริ่มต้น',
       addPreset: 'เพิ่มพรีเซ็ต',
@@ -1071,12 +1071,12 @@ export const th = defineLocale({
       tryAgain: 'ลองอีกครั้ง'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `โหลดการตั้งค่าผู้ให้บริการหน่วยความจำไม่สำเร็จ: ${error}`,
       retry: 'ลองใหม่',
       loading: 'กำลังโหลดการตั้งค่าผู้ให้บริการหน่วยความจำ...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `การตั้งค่า ${label}`,
+      pillSet: label => `${label} ตั้งค่าแล้ว`,
+      pillUnset: label => `${label} ยังไม่ได้ตั้งค่า`,
       fullConfig: 'การกำหนดค่าเต็มรูปแบบ…'
     }
   },
@@ -1146,7 +1146,7 @@ export const th = defineLocale({
       landingHint: 'ค้นหาฮับเพื่อเรียกดูสกิลที่ติดตั้งได้จากดัชนีทางการ GitHub และแหล่งชุมชน',
       noResults: 'ไม่พบสกิลที่ตรงกันในฮับ',
       resultCount: (count, ms) =>
-        `${count} ${count === 1 ? 'ผลลัพธ์' : 'ผลลัพธ์'}${ms !== null ? ` in ${ms}ms` : ''}`,
+        `${count} ผลลัพธ์ ${count === 1 ? 'ผลลัพธ์' : 'ผลลัพธ์'}${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `หมดเวลา: ${sources}`,
       installed: 'ติดตั้งแล้ว',
       install: 'ติดตั้ง',
@@ -1172,7 +1172,7 @@ export const th = defineLocale({
       policyAllow: 'อนุญาตให้ติดตั้ง',
       policyAsk: 'ตรวจสอบก่อนติดตั้ง',
       policyBlock: 'การติดตั้งถูกบล็อกตามนโยบาย',
-      findings: count => `${count} ${count === 1 ? 'ข้อค้นพบ' : 'ข้อค้นพบ'}`,
+      findings: count => `${count} ข้อค้นพบ ${count === 1 ? 'ข้อค้นพบ' : 'ข้อค้นพบ'}`,
       noFindings: 'ไม่พบปัญหาด้านความปลอดภัย',
       installStarted: name => `กำลังติดตั้ง ${name}...`,
       uninstallStarted: name => `กำลังถอนการติดตั้ง ${name}...`,
@@ -1707,9 +1707,9 @@ export const th = defineLocale({
     copy: 'คัดลอก',
     deliverOptions: {
       log: 'บันทึก',
-      telegram: 'เทเลแกรม',
-      discord: 'ดิสคอร์ด',
-      slack: 'สแล็ก',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'อีเมล',
       github_comment: 'คอมเมนต์ GitHub'
     }
@@ -1809,9 +1809,9 @@ export const th = defineLocale({
     },
     deliveryLabels: {
       local: 'เดสก์ท็อปนี้',
-      telegram: 'เทเลแกรม',
-      discord: 'ดิสคอร์ด',
-      slack: 'สแล็ก',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'อีเมล'
     },
     scheduleLabels: {
@@ -2175,7 +2175,7 @@ export const th = defineLocale({
     queuedPaused: count => `${count} เข้าคิว — หยุดชั่วคราว`,
     attachmentOnly: 'เทิร์นที่มีเฉพาะไฟล์แนบ',
     emptyTurn: 'เทิร์นว่าง',
-    attachments: count => `${count} ${count === 1 ? 'ไฟล์แนบ' : 'ไฟล์แนบ'}`,
+    attachments: count => `${count} ไฟล์แนบ ${count === 1 ? 'ไฟล์แนบ' : 'ไฟล์แนบ'}`,
     editingInComposer: 'กำลังแก้ไขในคอมโพเซอร์',
     editingQueuedInComposer: 'กำลังแก้ไขเทิร์นที่เข้าคิวในคอมโพเซอร์',
     queueEdit: 'แก้ไข',
@@ -2410,7 +2410,7 @@ export const th = defineLocale({
     error: 'ข้อผิดพลาด',
     hideOutput: 'ซ่อนเอาต์พุตตัวติดตั้ง',
     showOutput: 'แสดงเอาต์พุตตัวติดตั้ง',
-    lines: count => `${count} ${count === 1 ? 'บรรทัด' : 'บรรทัด'}`,
+    lines: count => `${count} บรรทัด ${count === 1 ? 'บรรทัด' : 'บรรทัด'}`,
     noOutput: 'ยังไม่มีเอาต์พุต',
     cancelling: 'กำลังยกเลิก...',
     cancelInstall: 'ยกเลิกการติดตั้ง',
@@ -2584,7 +2584,7 @@ export const th = defineLocale({
       restart: 'รีสตาร์ท',
       update: 'อัปเดต',
       updateInProgress: 'กำลังอัปเดต',
-      commitsBehind: (count, branch) => `${count} ${count === 1 ? 'คอมมิต' : 'คอมมิต'} อยู่หลัง ${branch}`,
+      commitsBehind: (count, branch) => `${count} คอมมิต ${count === 1 ? 'คอมมิต' : 'คอมมิต'} อยู่หลัง ${branch}`,
       desktopVersion: version => `OpenAmer เดสก์ท็อป v${version}`,
       backendVersion: version => `แบ็กเอนด์ v${version}`,
       clientLabel: version => `ไคลเอนต์ v${version}`,

@@ -623,7 +623,7 @@ export const ie = defineLocale({
       appearanceViews: {
         display: 'Avisation',
         language: 'Lingue',
-        pet: 'Companion',
+        pet: 'compañ',
         theme: 'Tema'
       },
       modelViews: {
@@ -771,7 +771,7 @@ export const ie = defineLocale({
       setDefault: 'Defini predefinit',
       addPreset: 'Adde predefinition',
       addReference: 'Adde modelo de referentia',
-      aggregator: 'Aggregator'
+      aggregator: 'Agregator'
     },
     providers: {
       connectAccount: 'Cumaisc cuntas',
@@ -2187,7 +2187,7 @@ export const ie = defineLocale({
     loadingStatus: 'Cargant statu...',
     recentLogs: 'Ultim logs',
     noLogs: 'Anc null logs cargat.',
-    days: count => `${count}d`,
+    days: count => `${count}djunter`,
     statSessions: 'Sessiones',
     statApiCalls: 'API appelles',
     statTokens: 'Tokens intr/extr',
@@ -3314,7 +3314,7 @@ Lass vacui por conservar li ${mode} standard.`,
           'Nul caso es troppo petite'
         ],
         bodies: [
-          'Dice me چه es broken. Je legera le files, cherchera le prints, e lassera un diff sur le bureau ante le matine.',
+          'Tell me what\'s broken. I\'ll read the files, dust for prints, and leave a diff on the desk by morning.',
           'Vu ha un bug. Je ha patience e un terminal. Nomina le caso e je laborara it usque quando it parla.',
           'Colla le stack trace, le suspect file, le alibi. Je lega inter le lineas e retorna con le veritate.',
           'Omne bug lassa un trace. Donne me le repo e un lead - je sequera it, patchara it, e closera le file.',

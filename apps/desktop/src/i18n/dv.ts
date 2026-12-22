@@ -891,10 +891,10 @@ export const dv = defineLocale({
         }
       },
       moaDesc:
-        'Mixture of Agents ޕްރޮވައިޑަރအಡިގަބަގަބަ މޮޑެލްތަކުގެ ގޮތުގައި ښިމަގަބަގަބަ ނަން given ޕްރިސެޓްތައް ކޮންފިގްކުރޭ. އެގްރިਗੇޓަރަކީ ހަރަކާތްކުރާ މޮޑެލް - އެއީ ޓޫލް ލޫޕްގެ ކޮންމެ ހಂತެއް ހިންގާ and ހިނގާ ചിലവުގެ ބޮޑުބަޔެއް އެ ޕްރޮވައިޑަރަށް ބިލްކުރެއެވެ.',
+        'Configure named presets that appear as models under the Mixture of Agents provider. The aggregator is the acting model - it runs every step of the tool loop and most of the run cost is billed to its provider.',
       staleAux: (count, names, provider) =>
         `${count} އެހިލީ ޓާސްކް${count === 1 ? '' : 's'} (${names}) އަދިވެސް ހިނގަނީ ${provider} ގައި، ތިޔަބޭނުންކުރާ މައި މޮޑެލްގައި ނޫނެވެ.`,
-      otherProviders: 'ሌላ ޕްރޮވައިޑަރުން',
+      otherProviders: 'other providers',
       setDefault: 'ޑިފޯލްޓް ސެޓްކުރޭ',
       addPreset: 'ޕްރިސެޓް އިތުރުކުރޭ',
       addReference: 'ރެފަރެންސް މޮޑެލް އިތުރުކުރޭ',
@@ -1053,10 +1053,10 @@ export const dv = defineLocale({
       apiKey: 'API ކީރު',
       useForNewChats: 'ނައި ޗަޓްތަށް ބުންދު',
       discover: 'މޮޑެލްތައް ހޯދާލާ',
-      newEndpoint: 'కొత్త އެންޑްޕޮއިންޓް'
+      newEndpoint: 'New endpoint'
     },
     computerUse: {
-      checking: 'Computer Use ގެ ހާލަތު ಪರಿກަހަމަ ކުރަމެވެ...',
+      checking: 'Checking Computer Use status…',
       installHint: 'މި މެޝިނަށް ބޭނުންވާ cua-driver ބެކްއެންޑް ތިރީގައި އިންސްޓޯލް ކުރޭ.',
       screenRecording: 'ސްކްރީން ރެކޯޑިންގ',
       driverHealth: 'ޑްރައިވަރުގެ ހާލަތު',
@@ -1067,15 +1067,13 @@ export const dv = defineLocale({
       confirm: 'އަނބް-އިންސްޓޯލް ކުރުން ކަށަވަރުކުރޭ',
       action: 'OpenAmer އަންބް-އިންސްޓޯލް ކުރޭ',
       guiTitle: 'Chat GUI އެކަންކަމަށް އަންބް-އިންސްޓޯލް ކުރޭ',
-      guiDesc: 'މި ޑެސްކްޓޮޕް އެޕް తొలާލާ. OpenAmer އެޖެންޓް، ކޮންފިގް، އަދި ޗެޓްތައް ހުރިގޮތުން and ހުރޭ',
+      guiDesc: 'Remove this desktop app. The OpenAmer agent, your config, and chats all stay.',
       guiConsequence: 'ޑެސްކްޓޮޕް Chat GUI (މި އެޕް އަދި އޭގެ ޑޭޓާ)',
       liteTitle: 'GUI + އެޖެންޓް އަންބް-އިންސްޓޯލް ކުރޭ، ޑޭޓާ ބަހައްޓާ',
-      liteDesc:
-        'އެޕް އަދި OpenAmer އެޖެންޓް తొలާލާ، ނަމަވެސް ފަހުން އަލުން އިންސްޓޯލްކުރުމަށްޓަކައި ކޮންފިގް، ޗެޓްތައް އަދި ސިކްރެޓްތައް ބަހައްޓާ',
+      liteDesc: 'Remove the app and the OpenAmer agent, but keep config, chats, and secrets for a future reinstall.',
       liteConsequence: 'Chat GUI އަދި OpenAmer އެޖެންޓް (ކޮންފިގް، ޗެޓްތައް އަދި ސިކްރެޓްތައް ބަހައްޓާ)',
       fullTitle: 'ހުރިހިူމọi އެއްޗެއް އަންބް-އިންސްޓޯލް ކުރޭ',
-      fullDesc:
-        'އެޕް، އެޖެންޓް އަދި ހުރިހާ ޔޫޒަރ ޑޭޓާއެއް - ކޮންފިގް، ޗެޓްތައް، ޝެޑިއުލްކޮށްފައިވާ ޖޮބްތައް، ސިކްރެޓްތައް އަދި ލޮގްތައް తొలާލާ',
+      fullDesc: 'Remove the app, the agent, and all user data - config, chats, scheduled jobs, secrets, logs.',
       fullConsequence:
         'ހުރިހިူމọi އެއްޗެއް - Chat GUI، OpenAmer އެޖެންޓް، އަދި ހުރިހާ ކޮންފިގް، ޗެޓްތައް، ސިކްރެޓްތައް އަދި ލޮގްތައް'
     },
@@ -1084,7 +1082,7 @@ export const dv = defineLocale({
       thresholdAria: 'އޮޓޯ-ރީފިލް ތިރި',
       reloadTo: 'ރީލޯޑް ކުރަން',
       reloadToAria: 'އޮޓޯ-ރީފިލް ރީލޯޑް ކުރަންޖެހޭ އަދަދު',
-      turnOffQuestion: 'އޮޓޯ-ރީފިލް ပိတ်ކުރަން?',
+      turnOffQuestion: 'Turn off auto-refill?',
       turnOff: 'ޕިޓް ކުރޭ',
       disable: 'Disable',
       openVerification: 'Open verification page',
@@ -1104,9 +1102,9 @@ export const dv = defineLocale({
       loadFailed: error => `Memory provider settings failed to load: ${error}`,
       retry: 'Retry',
       loading: 'Loading memory provider settings...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `${label} ސެޓިންސް`,
+      pillSet: label => `${label} ސެޓިން`,
+      pillUnset: label => `${label} ނުސެޓިން`,
       fullConfig: 'Full config…'
     }
   },
@@ -1744,9 +1742,9 @@ export const dv = defineLocale({
     copy: 'ކޮޕީ',
     deliverOptions: {
       log: 'ލޮގް',
-      telegram: 'ޓެލެގްރާމް',
-      discord: 'ޑިސްކޯޑް',
-      slack: 'ސްލެކް',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'އީމެއިލް',
       github_comment: 'GitHub ކޮމެންޓް'
     }
@@ -1847,9 +1845,9 @@ ${mode} ޑިފޯލްޓް ދެމެހެއްޓުމަށް ހުސްކޮށް ދޫކޮ�
     },
     deliveryLabels: {
       local: 'މި ޑެސްކްޓޮޕް',
-      telegram: 'ޓެލެގްރާމް',
-      discord: 'ޑިސްކޯޑް',
-      slack: 'ސްލެކް',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'އީމެއިލް'
     },
     scheduleLabels: {

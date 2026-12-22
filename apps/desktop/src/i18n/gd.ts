@@ -536,11 +536,11 @@ export const gd = defineLocale({
         midnight: 'Gorm-lila domhainn le cinnte fuar',
         mono: 'Liath-ìomhar glan — minimal agus air an dùn',
         openamer: 'Neutraleach glainne le cinnte gorm OpenAmer',
-        'openamer-2026': 'Neutral greys, near-black actions, pill composer — the 2026 standard',
-        slate: 'Cool slate blue — focused developer theme'
+        'openamer-2026': 'Liath neùtair, gnìomhan dubh-char, compositor pill — an standard 2026',
+        slate: 'Gorm slate fuar — ùrsa fòcasach airson prògramachdairean'
       },
-      themeSearchPlaceholder: 'Search your themes or the VS Code Marketplace…',
-      themeMarketplaceTag: 'From the VS Code Marketplace'
+      themeSearchPlaceholder: 'Rannsaich na h-ùrsannan agad no VS Code Marketplace…',
+      themeMarketplaceTag: 'O VS Code Marketplace'
     },
     about: {
       heading: 'Deasg OpenAmer',
@@ -890,14 +890,14 @@ export const gd = defineLocale({
         }
       },
       moaDesc:
-        'Configure named presets that appear as models under the Mixture of Agents provider. The aggregator is the acting model - it runs every step of the tool loop and most of the run cost is billed to its provider.',
+        'Cònaich roghainnean ainmeichte a nochdadh mar mhodalan fo sholair Mixture of Agents. Tha an t-aggregator na mhodol gnìomhach - tha e a’ ruith gach ceum de lùb an inneal agus tha a’ chosg chuid mòr de chosg an ruith air a chionn.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
-      otherProviders: 'other providers',
-      setDefault: 'Set default',
-      addPreset: 'Add preset',
-      addReference: 'Add reference model',
-      aggregator: 'Aggregator'
+        `Tha ${count} gnìomh cuideachaidh ${count === 1 ? '' : 's'} (${names}) fhathast a’ ruith air ${provider}, chan e do phrìomh mhodal.`,
+      otherProviders: 'solair eile',
+      setDefault: 'Sotain bunaidh',
+      addPreset: 'Cuir roghainn ris',
+      addReference: 'Cuir modol iomraidh ris',
+      aggregator: 'T-aggregator'
     },
     providers: {
       disconnectInTerminal: "Dì-cheangail (a' ruith àithne toirt air falbh san teirmineal)",
@@ -1108,12 +1108,12 @@ export const gd = defineLocale({
       tryAgain: 'Feuch ris a-rithist'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `Dh’fhàillig luchdadh roghainnean an luchd-obair na cuimhne: ${error}`,
       retry: 'Feuch ris a-rithist',
       loading: "A' luchdadh reiteachadh an t-solair cuimhne...",
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `Roghainnean ${label}`,
+      pillSet: label => `${label} suidhichte`,
+      pillUnset: label => `${label} gun shuidheachadh`,
       fullConfig: 'Còrrsamhla iomlan…'
     }
   },

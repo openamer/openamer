@@ -335,7 +335,7 @@ export const gl = defineLocale({
         chat: 'Chat e respostas',
         connect: 'Acceso e chaves',
         behavior: 'Comportamento',
-        surface: 'Interface',
+        surface: 'Interfaz',
         system: 'Sistema'
       },
       appearanceViews: {

@@ -718,7 +718,7 @@ export const fy = defineLocale({
       setDefault: 'As standaard ynstelle',
       addPreset: 'Foarinstelling tafoege',
       addReference: 'Referensiemodel tafoege',
-      aggregator: 'Aggregator'
+      aggregator: 'Gearfoeger'
     },
     customEndpoints: {
       title: 'Oanpaste einpunten',

@@ -883,7 +883,7 @@ export const pt = defineLocale({
       moaDesc:
         'Configure predefinições nomeadas que aparecem como modelos no provedor Mixture of Agents. O agregador é o modelo em ação — ele executa cada etapa do loop de ferramentas e a maior parte do custo da execução é faturada no seu provedor.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} tarefa auxiliar${count === 1 ? '' : 's'} (${names}) ainda é executada em ${provider}, não no seu modelo principal.`,
       otherProviders: 'outros provedores',
       setDefault: 'Definir como padrão',
       addPreset: 'Adicionar predefinição',
@@ -2114,7 +2114,7 @@ Deixe em branco para manter o padrão ${mode}.`,
       ageNow: 'agora',
       ageDay: 'd',
       ageHour: 'h',
-      ageMin: 'm'
+      ageMin: 'min'
     },
     dateDivider: {
       today: 'Hoje mais cedo',

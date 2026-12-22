@@ -96,7 +96,7 @@ Generated 2026-12-22 from the repository. RTL = right-to-left script.
 | `da` | Dansk | Danish | 92% | 74% | LTR |
 | `dv` | ދިވެހި | Divehi | 94% | 97% | RTL |
 | `nl` | Nederlands | Dutch | 91% | 86% | LTR |
-| `dz` | རྫོང་ཁ | Dzongkha | 95% | 97% | LTR |
+| `dz` | རྫོང་ཁ | Dzongkha | 95% | 96% | LTR |
 | `en` | English | English | 0% | 0% | LTR |
 | `eo` | Esperanto | Esperanto | 95% | 99% | LTR |
 | `et` | Eesti | Estonian | 94% | 98% | LTR |
@@ -140,7 +140,7 @@ Generated 2026-12-22 from the repository. RTL = right-to-left script.
 | `km` | ខ្មែរ | Khmer | 91% | 97% | LTR |
 | `ki` | Gĩkũyũ | Kikuyu | 93% | 72% | LTR |
 | `rw` | Ikinyarwanda | Kinyarwanda | 95% | 87% | LTR |
-| `rn` | Ikirundi | Kirundi | 94% | 83% | LTR |
+| `rn` | Ikirundi | Kirundi | 94% | 82% | LTR |
 | `kv` | Komi | Komi | 92% | 58% | LTR |
 | `kg` | Kikongo | Kongo | 95% | 76% | LTR |
 | `ko` | 한국어 | Korean | 94% | 99% | LTR |
@@ -160,13 +160,13 @@ Generated 2026-12-22 from the repository. RTL = right-to-left script.
 | `ms` | Bahasa Melayu | Malay | 92% | 96% | LTR |
 | `ml` | മലയാളം | Malayalam | 75% | 97% | LTR |
 | `mt` | Malti | Maltese | 95% | 80% | LTR |
-| `gv` | Manx | Manx | 93% | 79% | LTR |
+| `gv` | Manx | Manx | 93% | 78% | LTR |
 | `mi` | Te Reo Māori | Maori | 86% | 97% | LTR |
 | `mr` | मराठी | Marathi | 94% | 97% | LTR |
 | `mh` | Kajin M̧ajeļ | Marshallese | 79% | 96% | LTR |
 | `mn` | Монгол | Mongolian | 95% | 97% | LTR |
 | `na` | Dorerin Naoero | Nauru | 85% | 78% | LTR |
-| `nv` | Diné bizaad | Navajo | 64% | 90% | LTR |
+| `nv` | Diné bizaad | Navajo | 64% | 89% | LTR |
 | `ng` | Ndonga | Ndonga | 94% | 76% | LTR |
 | `ne` | नेपाली | Nepali | 94% | 97% | LTR |
 | `nd` | isiNdebele | North Ndebele | 70% | 97% | LTR |
@@ -189,7 +189,7 @@ Generated 2026-12-22 from the repository. RTL = right-to-left script.
 | `ro` | Română | Romanian | 92% | 98% | LTR |
 | `rm` | Rumantsch | Romansh | 92% | 86% | LTR |
 | `ru` | Русский | Russian | 95% | 99% | LTR |
-| `sm` | Gagana Samoa | Samoan | 94% | 85% | LTR |
+| `sm` | Gagana Samoa | Samoan | 94% | 86% | LTR |
 | `sg` | Sängö | Sango | 95% | 92% | LTR |
 | `sa` | संस्कृतम् | Sanskrit | 95% | 97% | LTR |
 | `sc` | Sardu | Sardinian | 95% | 83% | LTR |
@@ -219,7 +219,7 @@ Generated 2026-12-22 from the repository. RTL = right-to-left script.
 | `th` | ไทย | Thai | 95% | 99% | LTR |
 | `bo` | བོད་སྐད | Tibetan | 94% | 97% | LTR |
 | `ti` | ትግርኛ | Tigrinya | 95% | 97% | LTR |
-| `to` | Lea faka-Tonga | Tonga | 94% | 82% | LTR |
+| `to` | Lea faka-Tonga | Tonga | 94% | 84% | LTR |
 | `torbeski` | Torbeški | Torbeški | 95% | 97% | LTR |
 | `zh-hant` | 繁體中文 | Traditional Chinese | 96% | 99% | LTR |
 | `ts` | Xitsonga | Tsonga | 93% | 76% | LTR |
@@ -230,7 +230,7 @@ Generated 2026-12-22 from the repository. RTL = right-to-left script.
 | `uk` | Українська | Ukrainian | 95% | 76% | LTR |
 | `ur` | اردو | Urdu | 94% | 97% | RTL |
 | `ug` | ئۇيغۇرچە | Uyghur | 96% | 97% | RTL |
-| `uz` | Oʻzbekcha | Uzbek | 95% | 87% | LTR |
+| `uz` | Oʻzbekcha | Uzbek | 95% | 88% | LTR |
 | `ve` | Tshivenḓa | Venda | 96% | 75% | LTR |
 | `vi` | Tiếng Việt | Vietnamese | 95% | 99% | LTR |
 | `vo` | Volapük | Volapuk | 96% | 96% | LTR |

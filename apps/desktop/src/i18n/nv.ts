@@ -526,12 +526,12 @@ export const nv = defineLocale({
       themeProfileNote: profile => `Guardado para el perfil ${profile}: cada perfil mantiene su propio tema.`,
       installed: name => `Instalado “${name}”.`,
       themeDescriptions: {
-        cyberpunk: 'Neon green on black — matrix terminal',
-        ember: 'Warm crimson and bronze — forge vibes',
-        midnight: 'Deep blue-violet with cool accents',
-        mono: 'Clean grayscale — minimal and focused',
-        openamer: 'Glass neutrals with OpenAmer blue accents',
-        'openamer-2026': 'Neutral greys, near-black actions, pill composer — the 2026 standard',
+        cyberpunk: "Nits'į́į́s dootł'ooį́į́ dootł'ooį́į́ yéé' — matrix terminal",
+        ember: "Ł'óó' lizháníí dóó tʼááł'áą́į́ — hózhǫ́ yáʼátʼéh",
+        midnight: "Tʼááł'áą́į́ yéé' dootł'ooį́į́ dóó nits'į́į́s yáʼátʼéh",
+        mono: "Yáʼátʼéh dootł'ooį́į́ — tʼááł'áą́į́ dóó nitsáhákees",
+        openamer: "Tʼááł'áą́į́ yéé' dóó OpenAmer nits'į́į́s yáʼátʼéh",
+        'openamer-2026': "Yéé' dootł'ooį́į́, dootł'ooį́į́ yéé' yóó'ááł, tʼááł'áą́į́ naaltsoos — 2026 díí yáʼátʼéh",
         slate: 'Tʼááʼááshíʼ blue — biniiyé tʼááłáʼí'
       },
       themeSearchPlaceholder: 'Hózhóóh bee hólǫ́',
@@ -884,7 +884,7 @@ export const nv = defineLocale({
       setDefault: 'Default bee ályaa',
       addPreset: 'Preset bee ályaa',
       addReference: 'Reference model bee ályaa',
-      aggregator: 'Aggregator'
+      aggregator: "Naaltsoos yóó'ááł"
     },
     providers: {
       connectAccount: "Ałtso éí yá'áádááł",
@@ -1030,14 +1030,14 @@ export const nv = defineLocale({
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
     customEndpoints: {
-      title: 'Custom Endpoints',
+      title: "Óŋ'į́į́ł'į́į́ Bąąh Dahólónígíí",
       delete: 'Endpoint bikoʼ',
       emptyTitle: 'Tʼáá áłtsé custom endpoints',
       emptyDesc: 'OpenAI-compatible endpoint bee ályaa.',
-      providerId: 'Provider ID',
-      endpointUrl: 'Endpoint URL',
-      defaultModel: 'Default Model',
-      apiKey: 'API Key',
+      providerId: 'Íyéí ID',
+      endpointUrl: 'Bąąh Dahólónígíí URL',
+      defaultModel: 'Díí Yáʼátʼéh',
+      apiKey: 'API Kʼéí',
       useForNewChats: 'Bááʼááh bee ályaa',
       discover: 'Ályaa bee ályaa',
       newEndpoint: "Nááts'áhíí endpoint"
@@ -1073,27 +1073,27 @@ export const nv = defineLocale({
       turnOffQuestion: "Auto-refill yiił'į́į́h?",
       turnOff: "Yiił'į́į́h",
       disable: "Yiił'į́į́h",
-      openVerification: 'Open verification page',
+      openVerification: 'Yę́ędą́ą́h naaltsoos ałhąą́',
       dismiss: 'Tʼáá áłtsé',
       waiting: 'Yáʼátʼééh verification link...',
-      verifyToContinue: 'Verify to continue',
+      verifyToContinue: 'Yę́ędą́ą́h dóó nitsíníkees',
       openPortal: 'Portal open',
       currentPlan: 'Kʼad plan',
       scheduled: 'Hózhóóh',
-      downgrade: 'Downgrade',
+      downgrade: 'Nitsáhákees',
       backToBilling: 'Billing bizaad',
-      plans: 'Plans',
+      plans: 'Pláneh',
       noPlans: 'Tʼáá áłtsé plans tʼáá áłtsé',
       tryAgain: 'Ákótʼééh'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `Hozhó Naatʼáanii Nahatʼá hólaago łeh: ${error}`,
       retry: 'Ákótʼééh',
-      loading: 'Loading memory provider settings...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
-      fullConfig: 'Full config…'
+      loading: 'Íyéí naaltsoos yóóʼéłʼį́į́ yóóʼááł...',
+      settingsTitle: label => `${label} naabaha' bee haz'ą́ą́h`,
+      pillSet: label => `${label} haza'`,
+      pillUnset: label => `${label} nii haz'a'`,
+      fullConfig: 'Yóóʼéłʼį́į́ yóóʼóół…'
     }
   },
   skills: {

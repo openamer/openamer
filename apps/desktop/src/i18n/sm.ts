@@ -747,12 +747,12 @@ export const sm = defineLocale({
       sshReachable: (host, platform) => `E mafai ona fesootai: ${host} (${platform}) — ua maua le OpenAmer`
     },
     keys: {
-      loading: 'Loading API keys and credentials...',
+      loading: "O lo'o utaina ki API ma fa'amaoniga...",
       failedLoad: "E le'i manuia le loadedina o API keys",
       empty: "E le'i fa'ausa se mea i lenei categoria."
     },
     mcp: {
-      loading: 'Loading MCP servers...',
+      loading: "O lo'o utaina seva MCP...",
       failedLoad: "E le'i manuia le loadedina o MCP config",
       nameRequiredTitle: 'E manaoga le suafa',
       nameRequiredMessage: "Tu'uina le config key mo lenei MCP server.",
@@ -1164,7 +1164,7 @@ export const sm = defineLocale({
         community: 'I le kauniunisi'
       },
       verdictSafe: 'Saogal',
-      verdictCaution: "Caution",
+      verdictCaution: "Fa'aeteete",
       verdictDangerous: 'Perilous',
       policyAllow: "E fa'atalia le fa'apetina",
       policyAsk: "Si'i asiga i luma o le fa'apetina",
@@ -2136,8 +2136,8 @@ Tuu avanoa e faaaogā ai le tulaga masani o ${mode}.`,
     unmuteMic: "Tatala le fa'amupataga o le microphone",
     stopListening: 'Taofi le fono ma tamafa',
     stopShort: 'Taofi',
-    endConversation: "End voice conversation",
-    endShort: "End",
+    endConversation: "Fa'amuta le talanoaga leo",
+    endShort: "Fa'amuta",
     stopDictation: 'Taofi le taofiga',
     transcribingDictation: 'Faʻatufia dictation',
     voiceDictation: 'Faʻatufia leoga',
@@ -2477,11 +2477,11 @@ Tuu avanoa e faaaogā ai le tulaga masani o ${mode}.`,
       },
       gemini: {
         short: 'Model Gemini',
-        description: "Direct access to Google Gemini models."
+        description: "Avanoa tuusa'o i fa'ata'ita'iga Google Gemini."
       },
       xai: {
         short: 'Model Grok',
-        description: "Direct access to xAI Grok models."
+        description: "Avanoa tuusa'o i fa'ata'ita'iga xAI Grok."
       },
       local: {
         short: "fa'apea e le tagata lava",
@@ -2498,7 +2498,7 @@ Tuu avanoa e faaaogā ai le tulaga masani o ${mode}.`,
     reopenVerification: "Toe tatalo le itulau fa'amafina",
     copy: 'Kopi',
     defaultModel: 'Model taua',
-    freeTier: 'Free tier',
+    freeTier: 'Tulaga fua',
     free: 'Fiafree',
     change: 'Sui',
     startChatting: 'Amata',
@@ -3083,8 +3083,8 @@ Tuu avanoa e faaaogā ai le tulaga masani o ${mode}.`,
         actionQuoted: (action, value) => `${action} “${value}”`,
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
-        runningPrefixedTool: (prefix, action) => `Running ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Running ${action.toLowerCase()}`
+        runningPrefixedTool: (prefix, action) => `O lo'o fa'agaoioia ${prefix.toLowerCase()} ${action.toLowerCase()}`,
+        runningTool: action => `O lo'o fa'agaoioia ${action.toLowerCase()}`
       }
     }
   },

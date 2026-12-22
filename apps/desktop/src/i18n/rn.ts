@@ -1101,7 +1101,7 @@ export const rn = defineLocale({
     emptyDesc: "Ku OpenAmer akubaka ubushobozi n'ubumemo bwa akazi, byagaragara hano.",
     share: 'Gushikiranya ikarita',
     shareHint:
-      'Copy the code to share this map, or paste one to load. It only includes the layout, not your memory or skill text.',
+      "Kopa kode kugira ngo usangize iyi ikarita, canke womeke iyindi kugira ngo uyifungure. Irimwo gusa imiterere yayo, ntiririmwo ubwibuke bwawe canke inyandiko y'ubuhanga bwawe.",
     shareTitle: 'Kwinjira / k exporting ikarita',
     sharePlaceholder: "Metera kode y'ikarita…",
     copy: "Koporora kode y'ikarita",
@@ -1397,7 +1397,7 @@ export const rn = defineLocale({
       },
       SLACK_BOT_TOKEN: {
         label: "Token y'bot ya Slack",
-        help: "Use the bot token from OAuth & Permissions after installing your Slack app.",
+        help: 'Koresha tokeni ya boti iri muri OAuth & Permissions nyuma yo gushiramwo porogaramu yawe ya Slack.',
         placeholder: "Shyiramo token y'bot ya Slack"
       },
       SLACK_APP_TOKEN: {
@@ -2677,7 +2677,8 @@ Siga ubusa kugira ngo ugumane ${mode} isanzwe.`,
     nameLayoutPlaceholder: 'Eta iki vumo…',
     zoneEditorTitle: "Muhinduzi w'imizone",
     editorHintPre: 'Kanda kugabanya ·',
-    editorHintPost: ' flips the line · drag across zones to merge · drag shared edges to resize',
+    editorHintPost:
+      ' ihindura umurongo · kurura unyuze mu turere kugira ngo uhuze · kurura impande zisangiwe kugira ngo uhindure ingano',
     templateColumns: 'Amajyambu',
     templateRows: 'Imirongo',
     templateGrid: 'Imbaraga',

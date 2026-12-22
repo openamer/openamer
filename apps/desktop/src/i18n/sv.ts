@@ -880,12 +880,12 @@ export const sv = defineLocale({
       moaDesc:
         'Konfigurera namngivna förinställningar som visas som modeller under leverantören Mixture of Agents. Aggregatorn är den agerande modellen – den kör varje steg i verktygsslingan och större delen av körkostnaden faktureras hos dess leverantör.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} hjälpuppgift${count === 1 ? '' : 's'} (${names}) körs fortfarande på ${provider}, inte din huvudmodell.`,
       otherProviders: 'andra leverantörer',
       setDefault: 'Ange som standard',
       addPreset: 'Lägg till förinställning',
       addReference: 'Lägg till referensmodell',
-      aggregator: 'Aggregator'
+      aggregator: 'Aggregerare'
     },
     providers: {
       connectAccount: 'Anslut ett konto',
@@ -2436,7 +2436,7 @@ Lämna tomt för att behålla ${mode} som standard.`,
     error: 'Fel',
     hideOutput: 'Dölj installationsutdata',
     showOutput: 'Visa installationsutdata',
-    lines: count => `${count} ${count === 1 ? 'rad' : 'rader'}`,
+    lines: count => `${count} rad${count === 1 ? 'rad' : 'rader'}`,
     noOutput: 'Ingen utdata ännu.',
     cancelling: 'Avbryter...',
     cancelInstall: 'Avbryt installation',
