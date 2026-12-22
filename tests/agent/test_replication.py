@@ -70,9 +70,16 @@ def test_tampered_ciphertext_is_refused(temp_home):
     bundle, entries = rep.build_bundle([temp_home / "memory"], base=temp_home)
     envelope = json.loads(rep.seal(bundle, entries, key).decode("utf-8"))
 
-    cipher = bytearray(bytes.fromhex(envelope["ciphertext"]))
-    cipher[0] ^= 0xFF
-    envelope["ciphertext"] = cipher.hex()
+    if envelope["header"].get("encoding") == "base64":
+        import base64
+
+        cipher = bytearray(base64.b64decode(envelope["ciphertext"]))
+        cipher[0] ^= 0xFF
+        envelope["ciphertext"] = base64.b64encode(bytes(cipher)).decode("ascii")
+    else:
+        cipher = bytearray(bytes.fromhex(envelope["ciphertext"]))
+        cipher[0] ^= 0xFF
+        envelope["ciphertext"] = cipher.hex()
 
     with pytest.raises(rep.IntegrityError):
         rep.open_sealed(json.dumps(envelope).encode("utf-8"), key)

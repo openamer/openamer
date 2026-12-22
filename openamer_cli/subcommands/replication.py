@@ -159,6 +159,15 @@ def _render_status(state: dict) -> str:
     else:
         offsite = "  off-site replica  none verified yet"
     recovery = state.get("key_recovery", "absent")
+    if state.get("clone_ok"):
+        clone_line = (
+            f"  clone replica     VERIFIED {state.get('clone_age_s')}s ago"
+            f" · {state.get('clone_files')} files restored from the remote object"
+            f" · generation {state.get('clone_generation')}"
+            f" · {state.get('clone_object')}"
+        )
+    else:
+        clone_line = "  clone replica     none verified yet (skills + memory + pedigree)"
     lines = [
         "replication (DIR-01)",
         f"  module            present",
@@ -172,6 +181,7 @@ def _render_status(state: dict) -> str:
         ),
         f"  failure domains   {state.get('failure_domains', 1)} (this disk + off-site host)",
         offsite,
+        clone_line,
         f"  key recovery      {recovery}"
         + ("" if recovery == "present" else "   <-- the off-site copy cannot be opened without this disk"),
         f"  peers             {state['peers']}"
