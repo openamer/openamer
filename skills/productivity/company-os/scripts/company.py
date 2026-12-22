@@ -1,10 +1,18 @@
 #!/usr/bin/env python3
-"""company-os: roles, approval gates, tamper-evident audit ledger.\n\nUsage:\n    python company.py init <dir>\n    python company.py role <dir> <name> <limit_eur>\n    python company.py task <dir> <id> <role> <amount> <title>\n    python company.py approve <dir> <id> <approver_role>\n    python company.py task <dir> <id> <role> <amount> <title> [--due YYYY-MM-DD] [--approval]
+"""company-os: roles, approval gates, tamper-evident audit ledger.
+
+Usage:
+    python company.py init <dir>
+    python company.py role <dir> <name> <limit_eur>
+    python company.py task <dir> <id> <role> <amount> <title> [--due YYYY-MM-DD] [--approval]
+    python company.py approve <dir> <id> <approver_role>
     python company.py list <dir> [today]
-    python company.py audit <dir>\n"""
+    python company.py report <dir> [today] [--json]
+    python company.py audit <dir>
+"""
 import hashlib
 import json
-from datetime import datetime
+from datetime import date, datetime
 import os
 import sys
 
@@ -137,6 +145,113 @@ def cmd_approve(d, tid, approver):
     print("%s approved by %s" % (tid, approver))
     return 0
 
+BUCKETS = ("current", "1-14", "15-30", "31+")
+LEAVE_PREFIX = "URLAUB-"
+
+
+def _bucket(days):
+    if days <= 0:
+        return "current"
+    if days <= 14:
+        return "1-14"
+    if days <= 30:
+        return "15-30"
+    return "31+"
+
+
+def build_report(d, today=None):
+    """Read-only snapshot across all packs; never writes to the workspace."""
+    today = today or datetime.now().strftime("%Y-%m-%d")
+    ts = _load(os.path.join(d, "tasks.json"), {"tasks": {}})["tasks"]
+    leads = _load(os.path.join(d, "leads.json"), {"leads": {}})["leads"]
+    employees = _load(os.path.join(d, "employees.json"), {"employees": {}})["employees"]
+    pending, overdue = [], []
+    aging = {b: {"items": 0, "sum": 0.0} for b in BUCKETS}
+    open_items, open_sum = 0, 0.0
+    for tid, t in sorted(ts.items()):
+        status = t.get("status")
+        if status == "pending_approval":
+            pending.append(tid)
+        due = t.get("due") or ""
+        if due and due < today and status != "done":
+            overdue.append(tid)
+        amount = float(t.get("amount") or 0)
+        if amount <= 0 or status == "done":
+            continue
+        open_items += 1
+        open_sum += amount
+        if due:
+            days = (date.fromisoformat(today) - date.fromisoformat(due)).days
+            b = _bucket(days)
+            aging[b]["items"] += 1
+            aging[b]["sum"] += amount
+    stages = {}
+    for _lid, l in sorted(leads.items()):
+        s = l.get("stage") or "lead"
+        if s not in stages:
+            stages[s] = {"leads": 0, "value": 0.0}
+        stages[s]["leads"] += 1
+        stages[s]["value"] += float(l.get("value") or 0)
+    open_value = sum(stages[s]["value"] for s in ("lead", "quote") if s in stages)
+    leave_pending, on_leave = [], []
+    for tid, t in sorted(ts.items()):
+        if not tid.startswith(LEAVE_PREFIX):
+            continue
+        start = t.get("due") or ""
+        end = t.get("to") or start
+        if t.get("status") == "pending_approval":
+            leave_pending.append(tid)
+        elif start and start <= today <= end:
+            on_leave.append(tid)
+    chain_ok, events = verify_chain(d)
+    return {
+        "date": today,
+        "workspace": os.path.basename(os.path.abspath(d)),
+        "approvals": {"pending": len(pending), "ids": pending},
+        "overdue": {"count": len(overdue), "ids": overdue},
+        "accounting": {"open_items": open_items, "open_sum": round(open_sum, 2),
+                       "aging": {b: {"items": aging[b]["items"],
+                                     "sum": round(aging[b]["sum"], 2)} for b in BUCKETS}},
+        "pipeline": {"leads": len(leads), "open_value": round(open_value, 2),
+                     "stages": {s: {"leads": v["leads"], "value": round(v["value"], 2)}
+                                for s, v in sorted(stages.items())}},
+        "leave": {"pending": len(leave_pending), "pending_ids": leave_pending,
+                  "on_leave_today": on_leave, "employees": len(employees)},
+        "audit": {"events": events, "chain_ok": chain_ok},
+    }
+
+
+def cmd_report(d, today=None, as_json=False):
+    rep = build_report(d, today)
+    a = rep["accounting"]
+    if as_json:
+        print(json.dumps(rep, ensure_ascii=False, indent=1))
+    else:
+        print("COMPANY REPORT %s (%s)" % (rep["date"], rep["workspace"]))
+        ids = ", ".join(rep["approvals"]["ids"])
+        print("approvals   pending: %d%s" % (rep["approvals"]["pending"],
+                                             "  " + ids if ids else ""))
+        ids = ", ".join(rep["overdue"]["ids"])
+        print("overdue     tasks: %d%s" % (rep["overdue"]["count"], "  " + ids if ids else ""))
+        print("accounting  open items: %d, sum: %.2f" % (a["open_items"], a["open_sum"]))
+        for b in BUCKETS:
+            print("  aging %-8s %3d items %12.2f" % (b, a["aging"][b]["items"],
+                                                     a["aging"][b]["sum"]))
+        p = rep["pipeline"]
+        print("pipeline    leads: %d, open value: %.2f" % (p["leads"], p["open_value"]))
+        for s in sorted(p["stages"]):
+            print("  stage %-8s %3d leads %12.2f" % (s, p["stages"][s]["leads"],
+                                                     p["stages"][s]["value"]))
+        lv = rep["leave"]
+        ids = ", ".join(lv["on_leave_today"])
+        print("leave       pending: %d, on leave today: %d, employees: %d%s" % (
+            lv["pending"], len(lv["on_leave_today"]), lv["employees"],
+            "  " + ids if ids else ""))
+        print("audit       %d events, chain %s" % (rep["audit"]["events"],
+                                                  "OK" if rep["audit"]["chain_ok"] else "BROKEN"))
+    return 0 if rep["audit"]["chain_ok"] else 1
+
+
 def cmd_audit(d):
     ok, n = verify_chain(d)
     print("audit: %d events, chain %s" % (n, "OK" if ok else "BROKEN at line %d" % n))
@@ -167,6 +282,11 @@ def main(argv):
         return cmd_list(d, argv[3] if len(argv) > 3 else None)
     if cmd == "approve":
         return cmd_approve(d, argv[3], argv[4])
+    if cmd == "report":
+        rest = argv[3:]
+        as_json = "--json" in rest
+        day = [a for a in rest if a != "--json"]
+        return cmd_report(d, day[0] if day else None, as_json)
     if cmd == "audit":
         return cmd_audit(d)
     print(__doc__); return 2

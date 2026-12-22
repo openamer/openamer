@@ -63,11 +63,17 @@ python $C role ./firma chef 0              # 0 = unlimited
 python $C task ./firma T1 buchhaltung 4800 "Rechnung Kunde X"   # -> pending_approval
 python $C approve ./firma T1 chef          # -> approved by chef
 python $C audit ./firma                    # -> audit: N events, chain OK
+python $C report ./firma 2026-12-22       # daily report across all packs
+python $C report ./firma 2026-12-22 --json
 ```
 
 - `task` above a role's limit lands in `pending_approval`; below it, `approved`.
 - `approve` refuses the same role that owns the task (exit 3) - four-eyes rule.
 - Every command appends a hash-chained record; `audit` recomputes the chain.
+- `report` is read-only: pending approvals, overdue tasks, open items with the
+  same aging buckets `buchhaltung aging` prints, pipeline leads/value by stage,
+  leave (pending and out today) and the audit chain check. `--json` prints the
+  same numbers as one JSON object; exit 1 means the chain is BROKEN.
 
 ## verification
 
