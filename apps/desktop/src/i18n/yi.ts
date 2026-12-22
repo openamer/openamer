@@ -2886,8 +2886,8 @@ export const yi = defineLocale({
       loadingResponse: 'OpenAmer לאָדט אַן ענטפֿער',
       resumeWhenBackgroundDone: count =>
         count === 1
-          ? 'Will resume when the background task finishes'
-          : `Will resume when ${count} background tasks finish`,
+          ? 'וועט ווייטער גיין ווען די הינטערגרונט־אויפגאבע ענדיגט זיך'
+          : `וועט ווייטער גיין ווען ${count} הינטערגרונט־אויפגאבעס ענדיגן זיך`,
       thinking: 'טראַכט',
       today: time => `הײַנט, ${time}`,
       yesterday: time => `נעכטן, ${time}`,

@@ -2864,8 +2864,8 @@ export const uk = defineLocale({
       loadingResponse: 'OpenAmer завантажує відповідь',
       resumeWhenBackgroundDone: count =>
         count === 1
-          ? 'Will resume when the background task finishes'
-          : `Will resume when ${count} background tasks finish`,
+          ? 'Продовжить, коли завершиться фонове завдання'
+          : `Продовжить, коли завершаться ${count} фонових завдань`,
       thinking: 'Думає',
       today: time => `Сьогодні, ${time}`,
       yesterday: time => `Вчора, ${time}`,

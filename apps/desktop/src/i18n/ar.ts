@@ -862,7 +862,7 @@ export const ar = defineLocale({
       moaDesc:
         'اضبط إعدادات مُسبقة مُسمّاة تظهر كنماذج ضمن مزوّد Mixture of Agents. المُجمِّع هو النموذج المُنفِّذ - فهو يشغّل كل خطوة من حلقة الأدوات، ومعظم تكلفة التشغيل تُحاسَب على مزوّده.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary ${count === 1 ? 'مهمة' : 'مهام'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} ${count === 1 ? 'مهمة مساعدة' : 'مهام مساعدة'} (${names}) لا تزال تعمل على ${provider}، لا على نموذجك الرئيسي.`,  
       otherProviders: 'مزوّدون آخرون',
       setDefault: 'تعيين كافتراضي',
       addPreset: 'إضافة إعداد مُسبق',

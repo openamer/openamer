@@ -1646,8 +1646,8 @@ export const mr = defineLocale({
       loadingResponse: 'OpenAmer प्रतिसाद लोड करत आहे',
       resumeWhenBackgroundDone: count =>
         count === 1
-          ? 'Will resume when the background task finishes'
-          : `Will resume when ${count} background tasks finish`,
+          ? 'पार्श्वभूमी कार्य संपल्यावर पुन्हा सुरू होईल'
+          : `${count} पार्श्वभूमी कार्ये संपल्यावर पुन्हा सुरू होईल`,
       thinking: 'विचार करत आहे',
       today: time => `आज, ${time}`,
       yesterday: time => `काल, ${time}`,
