@@ -43,6 +43,7 @@ python $S triage ./firma ./inbox buchhaltung
 python $S slots ./firma 2026-12-23 30
 python $S book ./firma 2026-12-23 10:00 30 "Besprechung Kunde"
 python $S ics ./firma ./firma/kalender.ics
+python $S draft ./firma ./inbox a1.eml chef
 ```
 
 ## usage
@@ -50,7 +51,11 @@ python $S ics ./firma ./firma/kalender.ics
 - `triage` reads every `*.eml` in the folder, prints one line per mail
   (`file  category  amount  status|wish_date  subject`), writes `triage.json` next
   to the mails and creates one spine task per invoice (id `MAIL-<file stem>`).
-  An invoice above the role limit lands in `pending_approval`, below it `approved`.
+  An invoice above the role limit lands in `pending_approval`, below it `approved`;
+  a `zahlbar bis` / `fÃ¤llig am` date becomes the task's `due` field (see `company.py list`).
+- `draft` writes a reply draft to `<company>/drafts/<stem>.txt` and creates a
+  `MAIL-<stem>-REPLY` task with `--approval`, so it stays `pending_approval` until a
+  different role approves it. There is no `send` command - by design, never.
 - `slots` lists free 30-minute grid starts between 09:00 and 17:00 that fit
   `minutes` without overlapping a booked event.
 - `book` refuses an overlap with exit 4 and writes the booking plus an audit record.
@@ -63,6 +68,7 @@ python $S ics ./firma ./firma/kalender.ics
 - An invoice of 4800 EUR under a 500 EUR role limit must print `pending_approval`.
 - `book` twice in the same slot -> second call exit 4 and `slot busy`.
 - `ics` output must contain one `BEGIN:VEVENT` per booked event.
+- A draft for a mail the same role wrote must be refused by `approve` (exit 3).
 
 ## pitfalls
 

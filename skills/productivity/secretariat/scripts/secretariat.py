@@ -55,6 +55,21 @@ def parse_wish_date(text):
     return ""
 
 
+DUE_RE = re.compile(r"(?:zahlbar bis|f\u00e4llig am|faellig am|due(?: by| date)?)\s*([0-9]{1,2}\.[0-9]{1,2}\.[0-9]{4}|[0-9]{4}-[0-9]{2}-[0-9]{2})", re.I)
+
+
+def parse_due(text):
+    m = DUE_RE.search(text)
+    return parse_wish_date(m.group(1)) if m else ""
+
+
+TEMPLATES = {
+    "invoice": "Betreff: Re: {subject}\n\nSehr geehrte Damen und Herren,\n\nvielen Dank f\u00fcr Ihre Rechnung. Wir pr\u00fcfen sie und \u00fcberweisen den Betrag bis {due}.\nAz.: {tid}\n",
+    "appointment": "Betreff: Re: {subject}\n\nSehr geehrte Damen und Herren,\n\nvielen Dank f\u00fcr Ihre Terminanfrage. Der vorgeschlagene Termin {wish} ist vorgemerkt; das Zeitfenster best\u00e4tigen wir Ihnen gesondert.\nAz.: {tid}\n",
+    "request": "Betreff: Re: {subject}\n\nSehr geehrte Damen und Herren,\n\nvielen Dank f\u00fcr Ihre Anfrage. Wir k\u00fcmmern uns und melden uns zeitnah.\nAz.: {tid}\n",
+}
+
+
 def classify(text):
     for name, rx in CATEGORY_PATTERNS:
         if rx.search(text):
@@ -91,7 +106,7 @@ def cmd_triage(company, maildir, role="buchhaltung"):
             tid = "MAIL-" + os.path.splitext(fn)[0]
             buf = io.StringIO()
             with contextlib.redirect_stdout(buf):
-                sp.cmd_task(company, tid, role, str(amount), "Rechnung " + fn)
+                sp.cmd_task(company, tid, role, str(amount), "Rechnung " + fn, parse_due(text))
             row["task"] = tid
             row["status"] = buf.getvalue().split()[-1]
         rows.append(row)
@@ -175,11 +190,45 @@ def cmd_ics(company, out):
     return 0
 
 
+def cmd_draft(company, maildir, filename, author="chef"):
+    sp = spine()
+    co = sp._load(os.path.join(company, "company.json"), {"roles": {}})
+    if author not in co["roles"]:
+        print("unknown role " + author)
+        return 2
+    path = os.path.join(maildir, filename)
+    if not os.path.exists(path):
+        print("unknown mail " + filename)
+        return 2
+    m = read_mail(path)
+    text = m["subject"] + "\n" + m["body"]
+    cat = classify(text)
+    if cat == "newsletter":
+        print("no reply drafted for newsletter: " + filename)
+        return 0
+    stem = os.path.splitext(filename)[0]
+    tid = "MAIL-%s-REPLY" % stem
+    body = TEMPLATES[cat].format(subject=m["subject"], due=parse_due(text) or "Kurzfrist",
+                                 wish=parse_wish_date(text) or "Ihres Vorschlags", tid=tid)
+    drafts = os.path.join(company, "drafts")
+    os.makedirs(drafts, exist_ok=True)
+    out = os.path.join(drafts, stem + ".txt")
+    with open(out, "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(body)
+    buf = io.StringIO()
+    with contextlib.redirect_stdout(buf):
+        sp.cmd_task(company, tid, author, "0", "Antwort an " + m["from"], "", True)
+    sp.audit_append(company, "draft", {"id": tid, "file": stem + ".txt", "category": cat})
+    print("draft %s -> %s %s" % (out, tid, buf.getvalue().split()[-1]))
+    return 0
+
+
 USAGE = __doc__ + """
   triage <company> <maildir> [role]        classify *.eml, create gated tasks
   slots <company> <YYYY-MM-DD> <minutes>   free slots 09:00-17:00
   book <company> <YYYY-MM-DD> <HH:MM> <minutes> <title>
   ics <company> <out.ics>                  export the calendar
+  draft <company> <maildir> <file.eml> [role]  reply draft as an approval-gated task
 """
 
 
@@ -199,6 +248,11 @@ def main(argv):
         return cmd_book(company, argv[3], argv[4], argv[5], " ".join(argv[6:]))
     if cmd == "ics":
         return cmd_ics(company, argv[3])
+    if cmd == "draft":
+        if len(argv) < 5:
+            print(USAGE)
+            return 2
+        return cmd_draft(company, argv[3], argv[4], argv[5] if len(argv) > 5 else "chef")
     print(USAGE)
     return 2
 

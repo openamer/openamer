@@ -72,3 +72,23 @@ def test_unknown_role_and_no_args(tmp_path: Path) -> None:
     assert run("task", d, "T9", "praktikant", "10", "x").returncode == 2
     r = subprocess.run([sys.executable, str(CLI)], capture_output=True, text=True)
     assert r.returncode == 2 and "Usage" in r.stdout
+
+
+def test_due_and_forced_approval_flags(tmp_path: Path) -> None:
+    d = ws(tmp_path)
+    r = run("task", d, "T5", "chef", "0", "Antwort", "--approval", "--due", "2026-12-01")
+    assert r.returncode == 0 and "pending_approval" in r.stdout
+    tasks = json.loads((Path(d) / "tasks.json").read_text(encoding="utf-8"))["tasks"]
+    assert tasks["T5"]["due"] == "2026-12-01" and tasks["T5"]["amount"] == 0.0
+    assert tasks["T5"]["title"] == "Antwort"
+
+
+def test_list_marks_overdue(tmp_path: Path) -> None:
+    d = ws(tmp_path)
+    run("task", d, "T1", "buchhaltung", "120", "alt", "--due", "2026-12-01")
+    run("task", d, "T2", "chef", "0", "neu", "--due", "2026-12-30")
+    r = run("list", d, "2026-12-22")
+    assert r.returncode == 0
+    lines = [l for l in r.stdout.splitlines() if l.startswith("T1") or l.startswith("T2")]
+    assert "OVERDUE" in lines[0] and "OVERDUE" not in lines[1]
+    assert r.stdout.strip().endswith("tasks: 2, pending: 0, overdue: 1")
