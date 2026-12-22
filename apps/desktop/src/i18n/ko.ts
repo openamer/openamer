@@ -2840,8 +2840,8 @@ ${mode} 기본값을 유지하려면 비워 두세요.`,
       loadingResponse: 'OpenAmer가 응답을 불러오는 중',
       resumeWhenBackgroundDone: count =>
         count === 1
-          ? 'Will resume when the background task finishes'
-          : `Will resume when ${count} background tasks finish`,
+          ? '백그라운드 작업이 완료되면 재개합니다'
+          : `백그라운드 작업 ${count}개가 완료되면 재개합니다`,
       thinking: '생각 중',
       today: time => `오늘, ${time}`,
       yesterday: time => `어제, ${time}`,

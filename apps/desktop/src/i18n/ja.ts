@@ -2874,8 +2874,8 @@ export const ja = defineLocale({
       loadingResponse: 'OpenAmer が応答を読み込み中',
       resumeWhenBackgroundDone: count =>
         count === 1
-          ? 'Will resume when the background task finishes'
-          : `Will resume when ${count} background tasks finish`,
+          ? 'バックグラウンドタスクが完了すると再開します'
+          : `バックグラウンドタスクが ${count} 件完了すると再開します`,
       thinking: '考え中',
       today: time => `今日 ${time}`,
       yesterday: time => `昨日 ${time}`,

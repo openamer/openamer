@@ -894,7 +894,7 @@ export const el = defineLocale({
       moaDesc:
         'Ρυθμίστε προεπιλογές με ονόματα που εμφανίζονται ως μοντέλα στον πάροχο Mixture of Agents. Ο συγκεντρωτής είναι το ενεργό μοντέλο - εκτελεί κάθε βήμα του βρόχου εργαλείων και το μεγαλύτερο μέρος του κόστους χρέωσης καταλογίζεται στον πάροχό του.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary ${count === 1 ? 'εργασία' : 'εργασίες'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} ${count === 1 ? 'βοηθητική εργασία' : 'βοηθητικές εργασίες'} (${names}) εκτελούνται ακόμη στο ${provider}, όχι στο κύριο μοντέλο σας.`,  
       otherProviders: 'άλλοι πάροχοι',
       setDefault: 'Ορισμός προεπιλογής',
       addPreset: 'Προσθήκη προεπιλογής',

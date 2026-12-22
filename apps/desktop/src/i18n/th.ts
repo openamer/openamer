@@ -2835,8 +2835,8 @@ export const th = defineLocale({
       loadingResponse: 'OpenAmer กำลังโหลดคำตอบ',
       resumeWhenBackgroundDone: count =>
         count === 1
-          ? 'Will resume when the background task finishes'
-          : `Will resume when ${count} background tasks finish`,
+          ? 'จะกลับมาทำงานต่อเมื่องานเบื้องหลังเสร็จสิ้น'
+          : `จะกลับมาทำงานต่อเมื่องานเบื้องหลัง ${count} รายการเสร็จสิ้น`,
       thinking: 'กำลังคิด',
       today: time => `วันนี้, ${time}`,
       yesterday: time => `เมื่อวาน, ${time}`,

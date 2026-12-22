@@ -1966,8 +1966,8 @@ export const ps = defineLocale({
       attachingFile: 'نښلول کېږي…',
       resumeWhenBackgroundDone: count =>
         count === 1
-          ? 'Will resume when the background task finishes'
-          : `Will resume when ${count} background tasks finish`,
+          ? 'کله چې شالیدي دنده پای ته ورسېږي، بیا به دوام وکړي'
+          : `کله چې ${count} شالیدي دندې پای ته ورسېږي، بیا به دوام وکړي`,
       today: time => `نن، ${time}`,
       yesterday: time => `پرون، ${time}`
     },
