@@ -195,6 +195,12 @@ language switch.
 - Windows/Git-Bash: pass absolute script paths as `C:/...`; `/c/...` reaches the
   interpreter as `C:\c\...` and dies with "No such file".
 - Do not delete a `.part` on retry - that is the resume data.
+- **When `--continue` answers `403` right after `Resuming download at byte ...`**:
+  the partial is bound to an expired token. Delete the `.part`/`.ytdl` files and
+  start that item from zero; the resume path is dead for this item.
+- A foreground `terminal` timeout kills `yt-dlp` mid-item; the same partial then
+  trips the 403 above. Run long items as a background process, never in the
+  foreground with a short timeout.
 - `write_file` payloads above ~2.5 KB can land truncated (literal `[truncated]`
   in the file) - keep helper scripts small or write them in two pieces.
 - Field-tested recipes (whisper snippet, timing table, verified German-audio
