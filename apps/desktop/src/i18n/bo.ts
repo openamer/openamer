@@ -108,7 +108,7 @@ export const bo = defineLocale({
       identityProvider: 'ཁྱེད་ཀྱི་ངོ་བོ་སྤྲོད་མཁན།',
       remoteSignInHint: signInLabel =>
         `སྲུང་བཅས་པའི་རིམོ་ཊ་བྲའུ་ཟར་གྱི་མྱུར་བའི་གོ་གནས་ལས་ཐོན་རུང་། དེ་ནས་ ${signInLabel} ཁ་ཕྱེ་གི་རེད། བཅས་པའི་བེཀ་ཨེནཌ་ལ་འགྱུར་ཆེད་ལོཀལ་གޭޓްཝޭས། བེད་སྤྱོད་གྱིས།`,
-      signInWithProvider: provider => `Sign in with ${provider}`
+      signInWithProvider: provider => `${provider} བརྒྱུད་ནས་ནང་འཛུལ`
     },
     desktopBootFailedWithMessage: message => `མདུན་ངོས་འགོ་སློང་མ་ཐུབ། ${message}`
   },
@@ -593,7 +593,7 @@ export const bo = defineLocale({
       remove: 'བསུབ།',
       getKey: 'ལྡེ་མིག་ལེན།',
       saving: 'ཉར་བཞིན་པ།',
-      pasteLabelKey: label => `Paste ${label} key`
+      pasteLabelKey: label => `${label} གི་ལྡེ་མིག་སྦྱར`
     },
     envActions: {
       credentialActions: 'ལག་ཁྱེར་གྱི་བྱ་བ།',
@@ -747,7 +747,7 @@ export const bo = defineLocale({
       cloudOrgRole: role => ` função: ${role}`,
       cloudConnectedTo: name => `${name} དང་འབྲེལ་སོ།`,
       cloudStatusLabel: status => `གནས་སྟངས། ${status}`,
-      signInWith: provider => `Sign in with ${provider}`,
+      signInWith: provider => `${provider} བརྒྱུད་ནས་ནང་འཛུལ`,
       authNeedsOauth: provider =>
         `འཛུལ་སྒོ་འདིས་ OAuth སྤྱོད། མདུན་ངོས་ཉེར་སྤྱོད་འདིར་དབང་ཆ་སྤྲོད་པར་ ${provider} བརྒྱུད་ནས་ནང་འཛུལ་བྱེད།`,
       existingToken: value => `ཡོད་ existing ཊོ་ཀེན་ (token) ${value}`,
