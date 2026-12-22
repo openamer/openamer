@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer draait nog. Sluit alle vensters van OpenAmer en probeer de update opnieuw.",
     "help": [
       "Controleer of deze computer verbinding kan maken met internet.",
       "Voer de installatie opnieuw uit — voltooide stappen worden overgeslagen.",

@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer i stap ron yet. Klosem ol windo blong OpenAmer mo traem apdet agen.",
     "help": [
       "Jekem se kompiuta ya i save konek long intanet.",
       "Statem rere bakegen — i no ripitim ol step we oli finis.",

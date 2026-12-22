@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "Tha OpenAmer fhathast a' ruith. Dùin gach uinneag OpenAmer agus feuch ris an ùrachadh a-rithist.",
     "help": [
       "Proverite da li ova mašina može pristupiti internetu.",
       "Pokrenite instalaciju ponovo — završeni koraci se ne ponavljaju.",

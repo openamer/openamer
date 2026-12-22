@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer għadu għaddej. Agħlaq it-twieqi kollha ta' OpenAmer u erġa' pprova l-aġġornament.",
     "help": [
       "Iċċekkja li dan il-kompjuter jista' jaċċessa l-internet.",
       "Erġa' ħaddem il-konfigurazzjoni — il-passi lesti ma jiġux ripetuti.",

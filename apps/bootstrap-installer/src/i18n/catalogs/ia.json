@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer es ancora in execution. Claude tote le fenestras de OpenAmer e essaya le actualisation de novo.",
     "help": [
       "Verifica que iste machina pote acceder al internet.",
       "Reexecuta le configuration — le passos completate non es repetite.",

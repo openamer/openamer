@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer oiko gueteri. Emboty opa OpenAmer ventána ha eñeha'ã jey ñembohekopyahu.",
     "help": [
       "Comproba que esta máquina ten acceso a internet.",
       "Executa a configuración de novo — os pasos finalizados non se repiten.",

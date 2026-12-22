@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer kǝlasǝ gǝnatǝ. OpenAmer windo kǝra kǝntǝ, update jarǝbtǝ kǝlasǝ.",
     "help": [
       "I gigiui inteonet yeongyeoreul hwaginhaseyo.",
       "Seolchireul dasi silhaenghaseyo. Wanryohan dangyeneun banbokhaji anseumnida.",

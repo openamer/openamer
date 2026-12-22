@@ -26,6 +26,7 @@ export interface Capability {
 export interface Strings {
   capabilities: Capability[]
   failure: {
+    errorStillRunning: string
     help: string[]
     lead: string
     leadUpdate: string

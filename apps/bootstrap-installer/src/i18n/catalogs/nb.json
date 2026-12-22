@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer kjører fortsatt. Lukk alle OpenAmer-vinduer og prøv å oppdatere på nytt.",
     "help": [
       "Sjekk at denne maskinen har tilgang til internett.",
       "Kjør oppsettet på nytt — fullførte trinn gjentas ikke.",

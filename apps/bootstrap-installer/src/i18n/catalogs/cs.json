@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer stále běží. Zavřete všechna okna OpenAmer a zkuste aktualizaci znovu.",
     "help": [
       "Ověřte, že se tento počítač může připojit k internetu.",
       "Spusťte nastavení znovu — dokončené kroky se neopakují.",

@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer gakpɔtɔ le dɔ wɔm. Ɣla OpenAmer fesrewo katã eye nàgadze yeyeyi la ŋu ake.",
     "help": [
       "Kpɔ ɖa be mɔ̃ sia ate ŋu ado ka kple Internet.",
       "Gadze ɖoɖowɔwɔ la gɔme — womagawɔ akpa siwo wu enu la o.",

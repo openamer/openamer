@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer hè sempre in esecuzione. Chjude tutte e finestre di OpenAmer è prova torna l'aghjurnamentu.",
     "help": [
       "Verificate chì st'urdinatore possi accede à Internet.",
       "Rilanciate a cunfigurazione — e tappe compie ùn sò micca ripetute.",

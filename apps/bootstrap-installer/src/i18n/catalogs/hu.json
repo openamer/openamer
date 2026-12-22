@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "Az OpenAmer még fut. Zárja be az összes OpenAmer ablakot, és próbálja újra a frissítést.",
     "help": [
       "Ellenőrizze, hogy a gép eléri-e az internetet.",
       "Futtassa újra a beállítást — a kész lépések nem ismétlődnek meg.",

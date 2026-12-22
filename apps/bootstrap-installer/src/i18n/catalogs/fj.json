@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "Sa cakacaka tiko ga na OpenAmer. Bokona na katubaleka kece ni OpenAmer ka tovolea tale na vakavoui.",
     "help": [
       "Staðfesti, at hesi maskini kan ná internetið.",
       "Keyr setup aftur — fullførdir skref eru ikki endurteknir.",

@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer ezali kaka kosala. Kanga fenɛtɛlɛ nyonso ya OpenAmer mpe meka kobongisa lisusu.",
     "help": [
       "Talá soki masini oyo ekoki kokɔta na internet.",
       "Bandá kobongisa lisusu — matambe oyo esili ekozongelama te.",

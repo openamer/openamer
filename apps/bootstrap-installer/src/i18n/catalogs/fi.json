@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer on edelleen käynnissä. Sulje kaikki OpenAmer-ikkunat ja yritä päivitystä uudelleen.",
     "help": [
       "Tarkista, että tämä kone pääsee internetiin.",
       "Suorita käyttöönotto uudelleen — valmiita vaiheita ei toisteta.",

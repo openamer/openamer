@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer ikikita nanu. Funga mafenetere onso a OpenAmer, kete uyeseshe kubwelula lubwilo.",
     "help": [
       "Talapo su kino kyuma kibasha kufika ku internet.",
       "Endesha kutekanya monka — bitupa bipwile tabipitululwa.",

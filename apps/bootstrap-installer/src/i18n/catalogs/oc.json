@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer fonciona encara. Barretz totas las fenèstras d'OpenAmer e tornatz ensajar la mesa a jorn.",
     "help": [
       "Verificatz qu’aquesta maquina pòt accedir a Internet.",
       "Tornatz aviar la configuracion — las etapas acabadas son pas repetidas.",

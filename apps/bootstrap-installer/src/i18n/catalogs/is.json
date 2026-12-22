@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer er enn í gangi. Lokaðu öllum OpenAmer gluggum og reyndu uppfærsluna aftur.",
     "help": [
       "Athugaðu hvort þessi vél geti tengst internetinu.",
       "Keyrðu uppsetninguna aftur — lokið skref eru ekki endurtekin.",

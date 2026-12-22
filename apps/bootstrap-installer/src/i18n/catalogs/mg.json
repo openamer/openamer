@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "Mbola mandeha ny OpenAmer. Akatony ny varavarankelin'ny OpenAmer rehetra ary andramo indray ny fanavaozana.",
     "help": [
       "Hamarino fa afaka mifandray amin’ny aterineto ity solosaina ity.",
       "Avereno ny fanamboarana — tsy averina ny dingana efa vita.",

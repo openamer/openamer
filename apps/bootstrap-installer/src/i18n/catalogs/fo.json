@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer keyrir enn. Lat alla OpenAmer-gluggar aftur og royn aftur at dagføra.",
     "help": [
       "Staðfestu, at hetta maskini kan fáa internet.",
       "Keyr uppsetningina aftur — fullførdur skref eru ikki endurtekn.",

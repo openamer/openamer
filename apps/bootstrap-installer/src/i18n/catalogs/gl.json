@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer aínda está en execución. Pecha todas as ventás de OpenAmer e tenta actualizar de novo.",
     "help": [
       "Comproba que esta máquina ten acceso a internet.",
       "Executa a configuración de novo — os pasos finalizados non se repiten.",

@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer läuft noch. Schließen Sie alle OpenAmer-Fenster und versuchen Sie das Update erneut.",
     "help": [
       "Prüfe, ob dieser Rechner das Internet erreicht.",
       "Starte die Einrichtung erneut — fertige Schritte werden nicht wiederholt.",

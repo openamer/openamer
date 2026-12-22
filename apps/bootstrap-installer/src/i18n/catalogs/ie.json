@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer ancor curre. Clude omni fenestres de OpenAmer e prova li actualisation denov.",
     "help": [
       "Seiceáil go bhfuil an mhacáine seo in ann dul ar an idirlíon.",
       "Rith an socrú arís — ní shealaíonn na céimeanna críochnaithe.",

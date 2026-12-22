@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer masih berjalan. Tutup semua jendela OpenAmer dan coba perbarui lagi.",
     "help": [
       "Pastikan perangkat ini dapat mengakses internet.",
       "Jalankan penyiapan lagi — langkah yang selesai tidak akan diulang.",

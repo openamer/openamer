@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer є҆щѐ тече́тъ. Затвори́те всѧ̑ ѻ҆́кна OpenAmer и па́ки и҆скꙋси́те ѡ҆бновле́нїе.",
     "help": [
       "Zkontrolujte, že tento stroj může přistupovat k internetu.",
       "Znovu spusťte nastavení — dokončené kroky se opakují.",

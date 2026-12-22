@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer ap toujou kouri. Fèmen tout fenèt OpenAmer yo epi eseye mizajou a ankò.",
     "help": [
       "Tcheke si machin sa a ka rive sou entènèt la.",
       "Kouri rekòmansman an ankò — etap fini yo pa repete.",

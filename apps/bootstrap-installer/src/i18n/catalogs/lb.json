@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer leeft nach. Maach all OpenAmer-Fënstere zou a probéier d'Aktualiséierung nach eng Kéier.",
     "help": [
       "Kontrolléiert, ob dëse Computer op den Internet zougräife kann.",
       "Féiert d'Ariichtung nach eng Kéier aus — ofgeschlosse Schrëtt ginn net widderholl.",

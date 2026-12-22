@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "OpenAmer ankoraŭ funkcias. Fermu ĉiujn fenestrojn de OpenAmer kaj provu la ĝisdatigon denove.",
     "help": [
       "Kontrolu ke ĉi tiu maŝino povas atingi la interreton.",
       "Rulu la agordadon denove — finitaj paŝoj ne ripetiĝas.",

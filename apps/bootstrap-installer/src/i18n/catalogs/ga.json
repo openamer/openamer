@@ -18,6 +18,7 @@
     }
   ],
   "failure": {
+    "errorStillRunning": "Tá OpenAmer fós ag rith. Dún gach fuinneog OpenAmer agus bain triail as an nuashonrú arís.",
     "help": [
       "Seiceáil gur féidir leis an ríomhaire seo ceangal leis an idirlíon.",
       "Rith an socrú arís — ní dhéantar céimeanna críochnaithe arís.",
