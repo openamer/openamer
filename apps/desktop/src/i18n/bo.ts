@@ -1056,8 +1056,8 @@ export const bo = defineLocale({
       ready: 'Computer Use གྲ་སẵnཡོད། བཅས་མཁན་ལ་ app འདུ་འཛུགས་དང་ click བྱེད་པར་རེ་བཅོམ།'
     },
     uninstall: {
-      dangerZone: 'Danger zone',
-      confirm: 'Confirm uninstall',
+      dangerZone: 'ཉེན་ཁ་ཅན་གྱི་ས་ཆ།',
+      confirm: 'Uninstall གནང་བ་བཅོལ་བའི་བརྟག་པ།',
       action: 'OpenAmer སྒྲིག་འཛུགས་ཕྱིར་འཐེལ།',
       guiTitle: 'Chat GUI ཁོ་ན་སྒྲིག་འཛུགས་ཕྱིར་འཐེལ།',
       guiDesc: 'Desktop app འདི་ཕྱིར་འཐེལ། OpenAmer agent དང་, གསོ་རིམ་, མཉམ་འབྲེལ་བཅས་འདུག',

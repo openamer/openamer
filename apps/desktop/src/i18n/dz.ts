@@ -881,7 +881,7 @@ export const dz = defineLocale({
         }
       },
       moaDesc:
-        'Configure named presets that appear as models under the Mixture of Agents provider. The aggregator is the acting model - it runs every step of the tool loop and most of the run cost is billed to its provider.',
+        'མིང་བཏགས་པའི་སྔོན་འགྲོ་བཟོ་བཅོས་ཏེ་ Mixture of Agents ལྷགས་གནས་ཀྱི་མདོན་གྱི་ནང་འོན་འགྱུར་སོགས་ཀྱིས་སྣང་། མཉམ་བསྡུས་པ་ནི་ལས་ཀྱི་མདོན་ཡིན་ཏེ་—ཁོ་ཡིན་ལས་ཀྱི་འཁོར་ལོའི་ཡང་དག་སོགས་འགྲོ་བཞུགས་ཤིང་འགྲོ་གསང་གི་ཆེད་ཤོས་ལྷགས་གནས་ཀྱིས་རྒྱག་འགྲོ་བསྟན།',
       staleAux: (count, names, provider) =>
         `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
       otherProviders: 'འབྲེལ་མཐུད་གཞན་ཚུ',
@@ -1057,7 +1057,7 @@ export const dz = defineLocale({
     },
     uninstall: {
       dangerZone: 'ཉེན་ཁ་ཡོད་པའི་ས་ཁྱོམ',
-      confirm: 'Confirm uninstall',
+      confirm: 'བསྐྱོར་འབེབས་ངེས་རྟགས་བསྟན་ནས་འགྲོ་',
       action: 'OpenAmer བཀོལ་སྤྱོད་མེདཔར་བཟོ་ནི',
       guiTitle: 'Chat GUI རྐྱེན་ཅིག་བཀོལ་སྤྱོད་མེདཔར་བཟོ་ནི',
       guiDesc:

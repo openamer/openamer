@@ -900,7 +900,7 @@ export const ia = defineLocale({
       appearanceViews: {
         display: 'Visualisation',
         language: 'Lingua',
-        pet: 'Companion',
+        pet: 'Compañion',
         theme: 'Thema'
       },
       modelViews: {

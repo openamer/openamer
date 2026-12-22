@@ -888,7 +888,7 @@ export const ca = defineLocale({
       moaDesc:
         "Configura predefinits amb nom que apareixen com a models al proveïdor Mixture of Agents. L'agregador és el model en actiu - executa cada pas del bucle d'eines i la major part del cost de l'execució es factura al seu proveïdor.",
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} tasca auxiliar${count === 1 ? '' : 's'} (${names}) encara s'executa a ${provider}, no al teu model principal.`,
       otherProviders: 'altres proveïdors',
       setDefault: 'Establir per defecte',
       addPreset: 'Afegir predefinit',

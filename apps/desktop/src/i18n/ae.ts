@@ -698,7 +698,7 @@ export const ae = defineLocale({
     fieldDescriptions: FIELD_DESCRIPTIONS,
     customEndpoints: {
       title: 'Xwēš pāyānhā',
-      delete: 'Delete endpoint',
+      delete: 'Nāšā apaya-stāna',
       emptyTitle: 'Nōit xwēš pāyānhā',
       emptyDesc: 'OpenAI-hamxwāst pāyān aδairi dāidhi',
       providerId: 'Dātar ID',
