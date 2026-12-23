@@ -747,7 +747,7 @@ export const bo = defineLocale({
       cloudOrgRole: role => ` função: ${role}`,
       cloudConnectedTo: name => `${name} དང་འབྲེལ་སོ།`,
       cloudStatusLabel: status => `གནས་སྟངས། ${status}`,
-      signInWith: provider => `Sign in with ${provider}`,
+      signInWith: provider => `${provider} བརྒྱུད་ནང་འཛུལ།`,
       authNeedsOauth: provider =>
         `འཛུལ་སྒོ་འདིས་ OAuth སྤྱོད། མདུན་ངོས་ཉེར་སྤྱོད་འདིར་དབང་ཆ་སྤྲོད་པར་ ${provider} བརྒྱུད་ནས་ནང་འཛུལ་བྱེད།`,
       existingToken: value => `ཡོད་ existing ཊོ་ཀེན་ (token) ${value}`,
@@ -1039,11 +1039,11 @@ export const bo = defineLocale({
       title: 'རང་བཟོ་མཐུད་མཐུད།',
       delete: 'མཐུད་མཐུད་སྤྲོད་པ།',
       emptyTitle: 'རང་བཟོ་མཐུད་མཐུད་མེད།',
-      emptyDesc: 'Add an OpenAI-compatible endpoint below.',
+      emptyDesc: 'OpenAI དང་མཐུན་པའི་ endpoint ཞིག་གཤེས་སུ་སྣོན་དགོས།',
       providerId: 'མཁྲེས་པའི་ངོས་འཛིན།',
       endpointUrl: 'མཐུད་མཐུད་ཁ་ཕྱོགས།',
       defaultModel: 'གོ་རིམ་དཔེ་མཚུན་',
-      apiKey: 'API Key',
+      apiKey: 'API སྒྲིལ་མོ',
       useForNewChats: 'Use for new chats',
       discover: 'མਾདེལ་རིགས་རྙེད་སྤྲོད་པ།',
       newEndpoint: 'མཐའ་མཚམས་གསར་པ།'

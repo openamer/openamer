@@ -885,7 +885,7 @@ export const sv = defineLocale({
       setDefault: 'Ange som standard',
       addPreset: 'Lägg till förinställning',
       addReference: 'Lägg till referensmodell',
-      aggregator: 'Aggregerare'
+      aggregator: 'Sammanställare'
     },
     providers: {
       connectAccount: 'Anslut ett konto',

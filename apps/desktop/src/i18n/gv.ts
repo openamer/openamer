@@ -211,8 +211,8 @@ export const gv = defineLocale({
       gatewayUnavailableTitle: 'Gateway nyndee',
       savedMessage: name => `Ta ${name} goll er cur ayns bree lurg aa-lughtal MCP.`,
       testOk: count => `Kiangltit — ${count} greie ${count === 1 ? '' : 's'} ry-ry`,
-      enableServer: name => `Enable ${name}`,
-      disableServer: name => `Disable ${name}`,
+      enableServer: name => `Cur er ${name}`,
+      disableServer: name => `Cur ${name} ass`,
       serverEnabled: name => `Ta ${name} er — t'eh bentyn rish sheshoonyn noa.`,
       serverDisabled: name => `Ta ${name} ass — t'eh bentyn rish sheshoonyn noa.`,
       toggleFailed: name => `Failed dy toggle ${name}`,
@@ -223,8 +223,8 @@ export const gv = defineLocale({
       capabilitySummary: (tools, prompts, resources) =>
         `Ta ${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} er`,
       authenticatedMessage: (server, count) => `${server}: ${count} greieyn`,
-      enableTool: tool => `Enable ${tool}`,
-      disableTool: tool => `Disable ${tool}`
+      enableTool: tool => `Cur er ${tool}`,
+      disableTool: tool => `Cur ${tool} ass`
     },
     model: {
       loading: 'Lughtey cummey model...',
@@ -241,7 +241,7 @@ export const gv = defineLocale({
       reasoning: 'Resoan',
       setToMain: 'Curragh dy phrist',
       change: 'Caghlaa',
-      autoUseMain: 'auto · use main model',
+      autoUseMain: 'auto · ymmyd y moodal ard',
       providerDefault: '(roghit ec y phourveeyder)',
       fallbackAdd: 'Curragh fallback',
       fallbackEmpty: "Cha nel modelyn fallback — ta'n model default currt my cha nel eh faille.",
@@ -284,7 +284,7 @@ export const gv = defineLocale({
       moaDesc:
         "Cumraich pràsait ainmichte a fhoilshey as modellan fo sholutha Mixture of Agents. Ta'n aggregador yn modell gniomhach - eh goll troi gach lamh de'n lopp toul, agus ta'n chosht reir yn còrdarey da sholutha.",
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `Ta ${count} obby choonee${count === 1 ? '' : 's'} (${names}) foast roie er ${provider}, cha nee er dty phrìomh vodel.`,
       otherProviders: 'soluthan eile',
       setDefault: 'Cuir mar dhéann',
       addPreset: 'Cuir pràsait ann',
@@ -383,7 +383,7 @@ export const gv = defineLocale({
         countCapped: (cap, total) => `Curryd ${cap} assyn ${total} — type dy chooill eh`,
         count: n => `${n} peata${n === 1 ? '' : 's'}.`,
         uninstall: name => `Curraghyssit ${name}`,
-        delete: name => `Delete ${name}`,
+        delete: name => `Scryss ${name}`,
         deleteTitle: name => `Cur ${name} er y lhiat?`,
         rename: name => `Ath-ainmy ${name}`,
         exportPet: name => `Assphurt ${name}`,
@@ -429,7 +429,7 @@ export const gv = defineLocale({
       themeProfileNote: profile => `Curryd er y profile ${profile} — profile gach one curryd theme eighen.`,
       installPlaceholder: 'soilshaghder.sheeyney',
       installed: name => `Curryd ' ${name} '`,
-      removeTheme: 'Remove theme',
+      removeTheme: 'Gow magh y tema',
       themeDescriptions: {
         cyberpunk: 'Glas neen air du — terminal matrix',
         ember: 'Crimson taam as brons — ymrydd y forge',
@@ -891,7 +891,7 @@ export const gv = defineLocale({
     uninstall: {
       dangerZone: 'Zone da danger',
       confirm: 'Cunfoyr uninstall',
-      action: 'Uninstall OpenAmer',
+      action: 'Gow OpenAmer magh',
       guiTitle: 'Uninstall Chat GUI ynly',
       guiDesc: 'Remoove y desktop app shoh. Fag y agent OpenAmer, y config, as y chats oo dy gollagh.',
       guiConsequence: 'y desktop Chat GUI (y app shoh as y daa)',
@@ -924,12 +924,12 @@ export const gv = defineLocale({
       tryAgain: 'Feiragh again'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `Cha daink lesh soiaghyn y churraghey cooinaghtyn dy laadey: ${error}`,
       retry: 'Feiragh again',
       loading: 'Charger settigns solair ychuimne...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `Reihyssyn ${label}`,
+      pillSet: label => `${label} soit`,
+      pillUnset: label => `${label} cha nel soit`,
       fullConfig: 'Cumraht y foll…'
     }
   },
@@ -1175,7 +1175,7 @@ export const gv = defineLocale({
     openBilling: 'Ouver biling.',
     addCredits: 'Add credits.',
     dismiss: 'Dismiss.',
-    titleProvider: provider => `Out of credits — ${provider}`
+    titleProvider: provider => `Gyn credjyn — ${provider}`
   },
   titlebar: {
     hideSidebar: 'Hide sidebar.',
@@ -1248,7 +1248,8 @@ export const gv = defineLocale({
       connectingHubs: 'Ag connagal ro shobhany skeeill...',
       connectedHubs: 'Shobhany conneectet:',
       featured: 'Skeeillyn feaht',
-      landingHint: 'Search the hub to browse installable skills from the official index, GitHub, and community sources.',
+      landingHint:
+        "Ronsaghey yn hub dy ronsaghey schleiaghyn so-chur stiagh veih'n index oikoil, GitHub, as bun-vyn y phobbyl.",
       noResults: 'Chenee shkeaynt skeeill er veg y shobhan.',
       installed: 'Stowlet',
       install: 'Stowley',
@@ -2214,7 +2215,7 @@ Faagyl blank dy curryr ${mode} default.`,
     copied: 'Coppyeit',
     done: 'Tra mar ve',
     applyingBody:
-      "The OpenAmer updater takes over in its own window and reopens OpenAmer automatically when it’s done. Please don’t reopen OpenAmer yourself while it’s updating.",
+      "Ta'n updateyder OpenAmer goaill y stiurey ayns e uinnag hene as t'eh osley OpenAmer reesht dy hene-obbragh tra t'eh jeant. Ny jean OpenAmer y osley reesht oo hene choud's t'eh goaill yn update.",
     applyingBodyBackend:
       'Ta an backend remote dy chur an ëaghtyr eisht dy siorradh. Ta OpenAmer dy reconnect ayn gyereagh tra ve, as ve ayn reesht.',
     applyingClose: 'Ta y fwindow seo dy dúnadh fad le reih y chloi, as tra ve, dy hauysht OpenAmer ayn reesht.',
@@ -2631,7 +2632,7 @@ Faagyl blank dy curryr ${mode} default.`,
     collapseAll: 'Cudd roo dy foltoid',
     previewUnavailable: 'Náidir ar gyhaav',
     noProjectTitle: "Ch'en projecl",
-    noProjectBody: 'Open a project to browse its files and review changes.',
+    noProjectBody: 'Fosley project dy ronsaghey e choadyn as dy chur myn-aght er caghlaaghyn.',
     noProjectOpen: "Ch'en projecl yssell",
     noDiffs: "Ch'en diffiau",
     unreadableTitle: 'Cha-ur a lees',
@@ -3291,7 +3292,7 @@ Faagyl blank dy curryr ${mode} default.`,
       },
       kawaii: {
         headlines: [
-          'hiii! ready to help! (^_^)',
+          'Hai! aarloo dy chur cooney! (^_^)',
           'ta openamer-chan ayns shoh! <3',
           'currym code er y chooigheysagh!! :3',
           'currym dy wish~',

@@ -96,7 +96,7 @@ Generated 2026-12-23 from the repository. RTL = right-to-left script.
 | `da` | Dansk | Danish | 92% | 74% | LTR |
 | `dv` | ދިވެހި | Divehi | 94% | 97% | RTL |
 | `nl` | Nederlands | Dutch | 91% | 86% | LTR |
-| `dz` | རྫོང་ཁ | Dzongkha | 95% | 96% | LTR |
+| `dz` | རྫོང་ཁ | Dzongkha | 95% | 97% | LTR |
 | `en` | English | English | 0% | 0% | LTR |
 | `eo` | Esperanto | Esperanto | 95% | 99% | LTR |
 | `et` | Eesti | Estonian | 94% | 98% | LTR |
@@ -160,13 +160,13 @@ Generated 2026-12-23 from the repository. RTL = right-to-left script.
 | `ms` | Bahasa Melayu | Malay | 92% | 96% | LTR |
 | `ml` | മലയാളം | Malayalam | 75% | 97% | LTR |
 | `mt` | Malti | Maltese | 95% | 80% | LTR |
-| `gv` | Manx | Manx | 93% | 79% | LTR |
+| `gv` | Manx | Manx | 93% | 86% | LTR |
 | `mi` | Te Reo Māori | Maori | 86% | 97% | LTR |
 | `mr` | मराठी | Marathi | 94% | 97% | LTR |
 | `mh` | Kajin M̧ajeļ | Marshallese | 79% | 96% | LTR |
 | `mn` | Монгол | Mongolian | 95% | 97% | LTR |
 | `na` | Dorerin Naoero | Nauru | 85% | 78% | LTR |
-| `nv` | Diné bizaad | Navajo | 64% | 89% | LTR |
+| `nv` | Diné bizaad | Navajo | 64% | 90% | LTR |
 | `ng` | Ndonga | Ndonga | 94% | 76% | LTR |
 | `ne` | नेपाली | Nepali | 94% | 97% | LTR |
 | `nd` | isiNdebele | North Ndebele | 70% | 97% | LTR |

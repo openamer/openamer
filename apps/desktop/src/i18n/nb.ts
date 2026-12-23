@@ -1402,7 +1402,7 @@ export const nb = defineLocale({
       setDefault: 'Sett som standard',
       addPreset: 'Legg til forhåndsinnstilling',
       addReference: 'Legg til referansemodell',
-      aggregator: 'Aggregatør'
+      aggregator: 'Samler'
     },
     customEndpoints: {
       title: 'Egendefinerte endepunkter',
