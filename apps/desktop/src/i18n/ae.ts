@@ -911,7 +911,7 @@ export const ae = defineLocale({
     importedBadge: 'importēd kārxēr',
     resetToMine: 'apā mana map',
     subtitle: (nodes, clusters) => `${nodes} habilidades en ${clusters} categorías`,
-    importSuccess: nodes => `Loaded a map with ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`
+    importSuccess: nodes => `Māyā upa ${nodes} ${nodes === 1 ? 'nāfa' : 'nāfā'} fradātā asti.`
   },
   agents: {
     close: 'agents nidā',
