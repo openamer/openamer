@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import logging
 import os
+import re
 import threading
 import time
 from dataclasses import dataclass
@@ -101,6 +102,48 @@ def _is_transient(error: str) -> bool:
     """True when *error* reads as a busy/unreachable backend, not a bad request."""
     lowered = (error or "").lower()
     return any(marker in lowered for marker in _TRANSIENT_MARKERS)
+
+
+def _allow_metered_fallback() -> bool:
+    """Whether the failover chain is allowed to spend money. Default: never."""
+    try:
+        from openamer_cli.config import load_config_readonly
+
+        cfg = load_config_readonly()
+        block = cfg.get("pet_image") if isinstance(cfg, dict) else None
+        return bool(block.get("allow_metered_fallback")) if isinstance(block, dict) else False
+    except Exception as exc:  # noqa: BLE001 - a config hiccup must not cost money
+        logger.debug("pet image: could not read pet_image.allow_metered_fallback: %s", exc)
+        return False
+
+
+def _retry_after_seconds(error: str) -> float | None:
+    """Honor a provider's ``Retry-After`` hint when the message carries one."""
+    match = re.search(r"retry[-_ ]?after[^0-9]{0,3}(\d+(?:\.\d+)?)", (error or "").lower())
+    if not match:
+        return None
+    try:
+        return min(float(match.group(1)), _RETRY_AFTER_CAP)
+    except ValueError:
+        return None
+
+
+
+# ── money guard ────────────────────────────────────────────────────────────
+# Pay-per-call vendors: a failed-over frame there costs real cents. They stay
+# out of the automatic chain unless the operator opts in explicitly, so a 429
+# can never turn into a bill behind the user's back. An explicit ``prefer=``
+# pick still reaches them — that is a decision the human made.
+_METERED_PROVIDERS = frozenset(
+    {"openamer", "openai", "openrouter", "fal", "krea", "xai", "deepinfra"}
+)
+
+# Zero-cost retries on the backend we already hold. A 429 is usually a
+# per-minute window, so waiting beats dying; bounded to ~14 s total so the
+# call stays inside the client's RPC budget.
+_RETRY_DELAYS = (2.0, 4.0, 8.0)
+_RETRY_AFTER_CAP = 20.0
+
 
 
 def _forced_provider_from_env() -> str | None:
@@ -244,9 +287,12 @@ def _failover_candidates(sprite: SpriteProvider) -> list[SpriteProvider]:
     """
     from agent.image_gen_registry import get_provider
 
+    allow_metered = _allow_metered_fallback()
     out: list[SpriteProvider] = []
     for name in _REF_CAPABLE:
         if name == sprite.name or _cooling_down(name):
+            continue
+        if name in _METERED_PROVIDERS and not allow_metered:
             continue
         provider = get_provider(name)
         if provider is None or not provider.is_available():
@@ -343,6 +389,7 @@ def generate(
     last_error = ""
     allow_transparent = True
     exhausted = False
+    retries = 0
     for _ in range(max(1, n)):
         if exhausted:
             break
@@ -363,10 +410,27 @@ def generate(
             benched = queue.pop(0)
             _bench(benched.name)
             if not queue:
-                # Every candidate just refused. Further variants would only
-                # collect the same 429s, so stop here and surface this error.
-                exhausted = True
-                break
+                # Nothing to fail over to -- and we will not buy one. A 429 is
+                # usually a per-minute window, so wait and retry the backend we
+                # already hold: that costs nothing and heals itself.
+                queue.append(benched)
+                active[0] = benched
+                delay = _retry_after_seconds(err)
+                if delay is None and retries < len(_RETRY_DELAYS):
+                    delay = _RETRY_DELAYS[retries]
+                if delay is None:
+                    exhausted = True
+                    break
+                retries += 1
+                logger.info(
+                    "pet image: %s busy (attempt %d/%d) -- waiting %.0fs",
+                    benched.name,
+                    retries,
+                    len(_RETRY_DELAYS),
+                    delay,
+                )
+                time.sleep(delay)
+                continue
             active[0] = queue[0]
             logger.warning(
                 "pet image: %s unavailable (%s) — retrying on %s",
