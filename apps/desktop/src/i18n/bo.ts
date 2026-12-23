@@ -108,7 +108,7 @@ export const bo = defineLocale({
       identityProvider: 'ཁྱེད་ཀྱི་ངོ་བོ་སྤྲོད་མཁན།',
       remoteSignInHint: signInLabel =>
         `སྲུང་བཅས་པའི་རིམོ་ཊ་བྲའུ་ཟར་གྱི་མྱུར་བའི་གོ་གནས་ལས་ཐོན་རུང་། དེ་ནས་ ${signInLabel} ཁ་ཕྱེ་གི་རེད། བཅས་པའི་བེཀ་ཨེནཌ་ལ་འགྱུར་ཆེད་ལོཀལ་གޭޓްཝޭས། བེད་སྤྱོད་གྱིས།`,
-      signInWithProvider: provider => `${provider} བརྒྱུད་ནས་ནང་འཛུལ`
+      signInWithProvider: provider => `Sign in with ${provider}`
     },
     desktopBootFailedWithMessage: message => `མདུན་ངོས་འགོ་སློང་མ་ཐུབ། ${message}`
   },
@@ -334,8 +334,8 @@ export const bo = defineLocale({
       notifications: 'བརྡ་ཤེས',
       plugins: 'སྦྱར་ཆས',
       groups: {
-        chat: 'གླེང་མོལ་དང་ལན་གསོད།',
-        connect: 'ཁ་ཤས་དང་ལྡག་མེད།',
+        chat: 'Chat & answers',
+        connect: 'Access & keys',
         behavior: 'གོམ་པ་',
         surface: 'མཐོང་གསལ་',
         system: 'མ་ལག་'
@@ -344,7 +344,7 @@ export const bo = defineLocale({
         display: 'སྟོན་ཁ་',
         language: 'སྐད་ཡོལ།',
         pet: 'གྲོགས་པོ།',
-        theme: 'བརྗིད་པར་'
+        theme: 'Theme'
       },
       modelViews: {
         main: 'གཙོ་མཁེན་དཔེ་མཚུན།',
@@ -593,7 +593,7 @@ export const bo = defineLocale({
       remove: 'བསུབ།',
       getKey: 'ལྡེ་མིག་ལེན།',
       saving: 'ཉར་བཞིན་པ།',
-      pasteLabelKey: label => `${label} གི་ལྡེ་མིག་སྦྱར`
+      pasteLabelKey: label => `Paste ${label} key`
     },
     envActions: {
       credentialActions: 'ལག་ཁྱེར་གྱི་བྱ་བ།',
@@ -747,7 +747,7 @@ export const bo = defineLocale({
       cloudOrgRole: role => ` função: ${role}`,
       cloudConnectedTo: name => `${name} དང་འབྲེལ་སོ།`,
       cloudStatusLabel: status => `གནས་སྟངས། ${status}`,
-      signInWith: provider => `${provider} བརྒྱུད་ནས་ནང་འཛུལ`,
+      signInWith: provider => `Sign in with ${provider}`,
       authNeedsOauth: provider =>
         `འཛུལ་སྒོ་འདིས་ OAuth སྤྱོད། མདུན་ངོས་ཉེར་སྤྱོད་འདིར་དབང་ཆ་སྤྲོད་པར་ ${provider} བརྒྱུད་ནས་ནང་འཛུལ་བྱེད།`,
       existingToken: value => `ཡོད་ existing ཊོ་ཀེན་ (token) ${value}`,
@@ -884,7 +884,7 @@ export const bo = defineLocale({
       moaDesc:
         'མཚན་མིག་བཟོས་པའི་སྔོན་ཚུལ་བཟོ་བ་དང་ཚང་མཐུན་དུ་འགྲོ་བའི་མཚན་མིག་གི་ནང་དུ་སྟེན་ཡོད། མཉམ་སྒྲིག་གིས་ལས་ཀྱི་མཚན་མིག་ཡིན་པས་ལས་ཀྱི་འཁོར་ལོའི་ཡང་རྟགས་ཆེན་མོ་འདུག དེའི་སྤྱི་གཉེན་ལ་རྒྱུད་འཕྲུལ་གྱི་ཆེད་ཀྱིས་རྒྱུད་འཕྲུལ་ཡོད།',
       staleAux: (count, names, provider) =>
-        `${count} ལས་རོགས་ལས་འགན${count === 1 ? '' : 's'} (${names}) ད་དུང་ ${provider} ཐོག་རྒྱུག་བཞིན་ཡོད། ཁྱེད་ཀྱི་གཙོ་བོའི་དཔེ་དབྱིབས་མིན།`,
+        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
       otherProviders: 'གཞན་སྤྱི་གཉེན་ཁང་།',
       setDefault: 'སྔོན་དུ་བསྒྲུབ་ཅིག་ཏུ་བཀོད།',
       addPreset: 'སྔོན་ཚུལ་བསྣན་དུ་བཞག',
@@ -1039,44 +1039,42 @@ export const bo = defineLocale({
       title: 'རང་བཟོ་མཐུད་མཐུད།',
       delete: 'མཐུད་མཐུད་སྤྲོད་པ།',
       emptyTitle: 'རང་བཟོ་མཐུད་མཐུད་མེད།',
-      emptyDesc: 'OpenAI དང་མཐུན་པའི་ endpoint ཞིག་འོག་ཏུ་སྣོན་དགོས།',
+      emptyDesc: 'Add an OpenAI-compatible endpoint below.',
       providerId: 'མཁྲེས་པའི་ངོས་འཛིན།',
       endpointUrl: 'མཐུད་མཐུད་ཁ་ཕྱོགས།',
       defaultModel: 'གོ་རིམ་དཔེ་མཚུན་',
-      apiKey: 'API སྟེ',
-      useForNewChats: 'གླེང་མོལ་གསར་པ་ལ་བེད་སྤྱོད་གཏོང་།',
+      apiKey: 'API Key',
+      useForNewChats: 'Use for new chats',
       discover: 'མਾདེལ་རིགས་རྙེད་སྤྲོད་པ།',
       newEndpoint: 'མཐའ་མཚམས་གསར་པ།'
     },
     computerUse: {
       checking: 'Computer Use གནས་བབས་བརྟག་ཞིབ་བྱེད་ཀྱི་ཡོད།',
-      installHint: 'འདི་མ་ལེན་འདོད་མཁོ་གནོན་སྐྱེད་དགོས་པའི་སྤྱི་གྲོག་ཤོག་གིས་འདི་མ་ལེན་འདོད་དུ་བཀོལ་དགོས།',
-      screenRecording: 'མཐའ་མའི་བརྡུངས་ཐོག',
-      driverHealth: 'Driver གཟུགས་ཁམས་',
-      ready: 'Computer Use གྲ་སẵnཡོད། བཅས་མཁན་ལ་ app འདུ་འཛུགས་དང་ click བྱེད་པར་རེ་བཅོམ།'
+      installHint: 'འདི་ machines བེད་སྤྱོད་གཏོང་ཆེད་ cua-driver backend འོག་ཏུ་སྒྲིག་པ།',
+      screenRecording: 'Screen Recording',
+      driverHealth: 'Driver འཕྲོད་བསྟེན།',
+      ready: 'Computer Use གྲ་སẵnཡོས། བཀོད་པར་ app འདུ་འཛུམ་བྱེད་པ་དང་ click བྱེད་པར་རེའུ་མིར་སླབ་རོགས།'
     },
     uninstall: {
       dangerZone: 'ཉེན་ཁ་ཅན་གྱི་ས་ཆ།',
-      confirm: 'Uninstall གནང་བ་བཅོལ་བའི་བརྟག་པ།',
-      action: 'OpenAmer སྒྲིག་འཛུགས་ཕྱིར་འཐེལ།',
-      guiTitle: 'Chat GUI ཁོ་ན་སྒྲིག་འཛུགས་ཕྱིར་འཐེལ།',
-      guiDesc: 'Desktop app འདི་ཕྱིར་འཐེལ། OpenAmer agent དང་, གསོ་རིམ་, མཉམ་འབྲེལ་བཅས་འདུག',
-      guiConsequence: 'ޑེស្ཀ་ཐོབ་ཅེའི་ Chat GUI (ལག་རྩལ་འདི་དང་དེའི་གནས་ཚུལ།)',
-      liteTitle: 'GUI + agent གཏོང་བསྐོར། ངའི་གནས་ཚགས་བསྲུང་།',
-      liteDesc:
-        'OpenAmer agent དང་ app སྤྲད་པར་གཏོར་། འོན་ཀྱང་མ་འོག་ཏུ་སྒྲིག་བཀོད་དང་གླེང་མོལ་། གསང་མིང་བཅས་ཉར་ཚགས་བྱོས།',
-      liteConsequence: 'Chat GUI དང་ OpenAmer agent (config, chats, དང་ secrets ཉར་བཞག་ཡོད།)',
-      fullTitle: 'ཡོངས་རྫོགས་ཕྱིར་འཐེལ།',
-      fullDesc:
-        'ལག་བསྒྲུབ་དང་agent དེ་བཞིན་སྤྱོད་ཀྱི་གནས་ཚགས་ཡོངས་བསྐོར། - བསྒྲུབ་འཇུག, དྲི་གཅིག, འཆར་ཐོན་ལས་ཀ, མིག་མི་བཀག, ཐོག་མཆོག.',
-      fullConsequence: 'ཚང་མ་ - Chat GUI, OpenAmer agent, དང་ཁྱེད་ཀྱི་ config, chats, secrets, དང་ logs ཚང་མ།'
+      confirm: 'ཕྱིར་འཐེབས་བྱེད་པར་ and  and བརྟག་པ།',
+      action: 'OpenAmer ཕྱིར་འཐེབས།',
+      guiTitle: 'Chat GUI ཁོ་ན་ཕྱིར་འཐེབས།',
+      guiDesc: 'Desktop app འདི་ཕྱིར་འཐེབས། OpenAmer agent དང་ configuration དེ་ཉིད་  conversación ཚང་མ་འདུག',
+      guiConsequence: 'the desktop Chat GUI (this app and its data)',
+      liteTitle: 'Uninstall GUI + agent, keep my data',
+      liteDesc: 'Remove the app and the OpenAmer agent, but keep config, chats, and secrets for a future reinstall.',
+      liteConsequence: 'the Chat GUI and the OpenAmer agent (config, chats, and secrets are kept)',
+      fullTitle: 'ཚང་མ་ཕྱིར་འཐེབས།',
+      fullDesc: 'Remove the app, the agent, and all user data - config, chats, scheduled jobs, secrets, logs.',
+      fullConsequence: 'EVERYTHING - the Chat GUI, the OpenAmer agent, and all of your config, chats, secrets, and logs'
     },
     billingUi: {
       threshold: 'ཚད་གཞི།',
-      thresholdAria: 'Auto-refill ཚད་',
-      reloadTo: 'སླར་གསོའི་ཚད་།',
-      reloadToAria: 'རང་འབུན་སྐྱོད་ཀྱི་ཚད་ལ་འཇོག།',
-      turnOffQuestion: 'Auto-refill བិད་པར་གནང་།',
+      thresholdAria: 'Auto-refill threshold',
+      reloadTo: 'སླར་གསོར་བྱེད་པ།',
+      reloadToAria: 'Auto-refill reload-to amount',
+      turnOffQuestion: 'Turn off auto-refill?',
       turnOff: 'བិད་པ།',
       disable: 'བཀག་བཅོས།',
       openVerification: 'དཔྱངས་དཔོག་ཤིག་འདྲེབས།',
@@ -1946,7 +1944,7 @@ ${mode} ཡི་སོར་བཞག་རྒྱུན་འཁྱོངས་
       'every-15-minutes': 'སྐར་མ་བཅོ་ལྔ་རེར',
       custom: 'Cron ཡིག་ཚདདང་རང་བཞིན་སྐད'
     },
-    dayFallback: value => `ཉིན་ ${value}`,
+    dayFallback: value => `day ${value}`,
     everyDayAt: time => `ཉིན་ལྟར་ ${time} ལ།`,
     weekdaysAt: time => `ལས་ཉིན་རེར་ ${time} ལ།`,
     everyDayOfWeekAt: (day, time) => `${day} རེའི་ ${time} ལ།`,
@@ -3233,7 +3231,7 @@ ${mode} ཡི་སོར་བཞག་རྒྱུན་འཁྱོངས་
           'nyaaa~ OpenAmer སྙན་ཞུ།'
         ],
         bodies: [
-          'ཡིག་ཆ་ཞིག་འཇུག, ནོར་བ་ཞིག་ལ་བལྟ་བས, ཡང་ན་repo ཞིག་ལ་བསྐུར། ང་ནི་ནོར་བ་ལ་སྐྲག་ཏུ་མཆོད་པའི་ཚེ་སངས་རྒྱག་ལ་ཐད་ཀར་འཕུར་བས, གཙང་མའི་ཁྱད་ཆོས་བསྟན་འདུག, nyan~',
+          "paste a file, paw at a bug, or toss me a repo. i'll pounce on failing tests and leave clean diffs, nyan~",
           'ལས་ཀ་འགྲེལ་བཤད་གནང་རོགས། ངས་བཅོས་པ་བྱས་ཏེ། ཚོད་ལྟ་སྤར་ཏེ། ཁྱེད་ཀྱི་ PR ལ་སྤྲོ་སྤྲོ་བྱེད་གྱི་ཡིན། གཟབ་འཛིན། ངས་མ་ប្រើབའི་ imports རྣམས་བཅས་གྱི་ཡིན།',
           'དམིགས་ཡུལ་གཅིག་སྤྲོད་རོགས། ངས་ཀូཌ་སྒྲོམ་གྱི་ནང་དུ་དེ་འཚོལ་གྱི་ཡིན། ཀློག་པ། བཅོས་པ། སྤར་བ། ཐམས་ཅད་རྐྱེན་མགོ་འགུལ་བཞིན་བྱེད་གྱི་ཡིན།',
           'གནད་དོན་གནང་། གནད་དོན་གནང་།',
@@ -3291,7 +3289,7 @@ ${mode} ཡི་སོར་བཞག་རྒྱུན་འཁྱོངས་
           'གྲ་སẵnཡིན། ཧ་ཅང་གྲ་སẵnཡིན།'
         ],
         bodies: [
-          'ནོར་བ་དེ་, repo དེ་, ཁྱད་ཆོས་གསར་པའི་གཏོང་འཛིན་དེ་ - ང་ནི་ཡིན་ཏེ་འདུག་སོང་། གཙང་མའི་ཁྱད་ཆོས། སངས་རྒྱག་ལེག་གནས། དེ་རེར་ད་ལྟ།',
+          'Paste that bug, that repo, that wild feature idea - I AM LOCKED IN. Clean diffs. Green tests. RIGHT NOW.',
           'ལས་ཀ་དེ་གཏོང་རེད། ངས་ལས་ཀ་བྱེད་པ་བལྟ་རེད། Files ཀློག་པ། tests རུང་བ། PRs ཁ་ཕྱེ་བ། དེ་རིང་ང་ཚོས་མ་ཉམས་པར་ལྡོག་ཀྱི་ཡིན།',
           'ཆེས་དཀའ་ခག་གི་ bug ཞིག་འདྲེན། ངས་ཀློག་ཅིང་། patch བྱེད་ཅིང་། test བྱེད་ཅིང་། commit བྱེད་ཀྱི་ཡིན། འགོ་བཙུགས་གནང་།',
           'ལས་ཀ་དེ་འགྲེལ་བཤད་གནང་། ངས་ files རྣམས་མགྱོགས་པར་བལྟ་ཤིང་། tests མ་ལེགས་པ་རྣམས་བཅོས་ཏེ། SLAPS བྱེད་པའི་ commit ཞིག་བཞག་གི་ཡིན། འགོ་བཙུག འགོ་བཙུག འགོ་བཙུག',
@@ -3307,7 +3305,7 @@ ${mode} ཡི་སོར་བཞག་རྒྱུན་འཁྱོངས་
           'གྲ་སẵnདང་དགའ་པོ་ཡོད། (>.<)'
         ],
         bodies: [
-          'ནོར་བ་ཞིག་ཡང་ན་ཡིག་ཆའི་མཚན་མཐའ་ཞིག་འཇུག, ང་ནི་སྤྲོའི་བརྗིད་དུ་བཅོས་འཇོག། ཚེ་སངས་རྒྱག, ཁྱད་ཆོས, PR - ཡོངས་ནས་ལྟ་བའི་བརྗིད་དང་བྱས།! *འོད་མེད*',
+          "paste a bug or a file path and i'll fix it super gently. tests, diffs, PRs - all with extra care! *sparkle*",
           'ཁྱེད་ཀྱིས་ཅི་ཞིག་བཟོ་བཞིན་ཡོད་མེད་གསུང་རེད། ངས་ refactors དང་ helper ཆུང་ཆུང་དང་ repo ཆེན་པོ་རྣམས་ལ་དགའ་པོ་ཡོད། (>w<)',
           'འမှားའམ་དམིགས་ཡུལ་འམ་ folder གཅིག་བཞག། ངས་དེ་ལ་བརྩེ་བ་དང་གཙང་མའི་ commit message ཅིག་དང་ལྡན་པར་སྒྲིག་གོས།',
           'ལས་ཀ་གཅིག་རེར་སྤྲོད་རེད། ལེགས་པར་གྲུབ་ཀྱི་ཡིན། ངས་ tests རུང་ཐུབ། files བཅོས་ཐུབ། ཁྱེད་ཀྱི་ repo དེ་སྔར་ལྟར་ལེགས་པར་བྱེད་ཐུབ། <3',
