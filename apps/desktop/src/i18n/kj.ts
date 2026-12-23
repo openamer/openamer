@@ -1024,12 +1024,12 @@ export const kj = defineLocale({
       tryAgain: 'Sesa terobu'
     },
     memoryProvider: {
-      loadFailed: error => `Okulanda omayetwomukalo omugandji wedhano kwa hala: ${error}`,
+      loadFailed: error => `Omayetwalulo omugandjifi womemoria ina a pakulwa: ${error}`,
       retry: 'Sesa terobu',
       loading: 'Memory provideru setiti kaiheraha...',
-      settingsTitle: label => `${label} omayetwelo`,
-      pillSet: label => `${label} ya yetwa`,
-      pillUnset: label => `${label} ina ya yetwa`,
+      settingsTitle: label => `Oipindi ya ${label}`,
+      pillSet: label => `${label} ya tulwa`,
+      pillUnset: label => `${label} inai tulwa`,
       fullConfig: 'Configu yote…'
     }
   },

@@ -895,7 +895,7 @@ export const lu = defineLocale({
       moaDesc:
         'Tongama presets oyo bayembo miye balumwaku ba Mixture of Agents. Molongoli ye modèle oyo ilakanya — ilakanya etape nionso ya boucle ya outils, mokonko mbale ya coût ya run ebilling ku fournisseur wake.',
       staleAux: (count, names, provider) =>
-        `${count} mudimu wa kukwasha ${count === 1 ? '' : 's'} (${names}) ukalukila pa ${provider}, kayi pa modeli yobe nkulu.`,
+        `Mishala ya ${count} ya kuleka ${count === 1 ? '' : 's'} (${names}) iyakala kuleka ku ${provider}, nude model wenu wa munda.`,
       otherProviders: 'fournisseurs oyo bami',
       setDefault: 'Bonga par défaut',
       addPreset: 'Yongola preset',
@@ -1020,12 +1020,12 @@ export const lu = defineLocale({
       tryAgain: 'Lungula di'
     },
     memoryProvider: {
-      loadFailed: error => `Kupakisha mibadiko ya mupa wa memori kwalemwa: ${error}`,
+      loadFailed: error => `Mipango ya mupaanyi wa kumbukumbu yalema kutekwa: ${error}`,
       retry: 'Lungula di',
       loading: "Iload mipang'ilo ya mfumu wa kumbuka...",
-      settingsTitle: label => `Mipango ya ${label}`,
-      pillSet: label => `${label} yatulwa`,
-      pillUnset: label => `${label} kayi kutulwa`,
+      settingsTitle: label => `Mishala ya ${label}`,
+      pillSet: label => `${label} itumikama`,
+      pillUnset: label => `${label} itumikama nude`,
       fullConfig: "Mipang'ilo yi mpela…"
     }
   },
@@ -1463,7 +1463,7 @@ export const lu = defineLocale({
     web: {
       appFailedToBoot: 'Preview app kashindwa kutanguka',
       serverNotFound: 'Server ekafwana',
-      failedToLoad: 'Kumona kwakana kutwala',
+      failedToLoad: 'Kumona kwakana kutanga',
       tryAgain: 'Luka again',
       restarting: 'OpenAmer iko restart...',
       askRestart: 'Somba OpenAmer arestarte server',

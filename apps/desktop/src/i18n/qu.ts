@@ -569,7 +569,7 @@ export const qu = defineLocale({
       moaDesc:
         "Sutin'niyuq presets nisqata allin q'illay, chaykuna Mixture of Agents providerpa chimpayninpi models hina taqun. Aggregator nisqaq ruranakhaq model — chayqa tool looppa sapaq tinkita rurallan, chaymanta run kullqaq achka q'illqaq provider nisqaman apamusqaq.",
       staleAux: (count, names, provider) =>
-        `${count} yanapaq ruway${count === 1 ? '' : 's'} (${names}) ${provider}-pim purichkanraq, manam hatun modelniykichu.`,
+        `${count} yanapaq ruway${count === 1 ? '' : 's'} (${names}) kunanraq ${provider}pi purin, manam hatun modeloykipichu.`,
       otherProviders: 'hawa providers',
       setDefault: "Q'illu q'illay",
       addPreset: 'Preset yuyay',
@@ -776,12 +776,12 @@ export const qu = defineLocale({
       tryAgain: 'Hukmanta ruray'
     },
     memoryProvider: {
-      loadFailed: error => `Memoria qunuqpa allichayninkuna manam kargayta atirqanchu: ${error}`,
+      loadFailed: error => `Yuyay qoqpa allichayninkunaqa manam kargakuyta atirqanchu: ${error}`,
       retry: 'Musuqmanta ruray',
       loading: 'Yuyay provider-niy takyachiyq-niy kichachkan...',
       settingsTitle: label => `${label} allichaykuna`,
-      pillSet: label => `${label} allichasqa`,
-      pillUnset: label => `${label} mana allichasqa`,
+      pillSet: label => `${label} churasqa`,
+      pillUnset: label => `${label} mana churasqachu`,
       fullConfig: "Hunt'a config…"
     }
   },
@@ -1092,7 +1092,7 @@ Wayqllayta qiyarichay ${mode} default qhipaq.`,
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'WhatsApp rikuchiyuq allow',
-        help: "Yuyaychasqa. Kumawan t'aqisqa telefono yupaykuna utaq WhatsApp IDkuna."
+        help: "Recomendasqa. Comakunawan t'aqasqa telefonokuna utaq WhatsApp IDkuna."
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Wasi kanali sutin',

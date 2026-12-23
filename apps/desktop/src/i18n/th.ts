@@ -1074,9 +1074,9 @@ export const th = defineLocale({
       loadFailed: error => `โหลดการตั้งค่าผู้ให้บริการหน่วยความจำไม่สำเร็จ: ${error}`,
       retry: 'ลองใหม่',
       loading: 'กำลังโหลดการตั้งค่าผู้ให้บริการหน่วยความจำ...',
-      settingsTitle: label => `การตั้งค่า ${label}`,
-      pillSet: label => `${label} ตั้งค่าแล้ว`,
-      pillUnset: label => `${label} ยังไม่ได้ตั้งค่า`,
+      settingsTitle: label => `${label} settings`,
+      pillSet: label => `${label} set`,
+      pillUnset: label => `${label} not set`,
       fullConfig: 'การกำหนดค่าเต็มรูปแบบ…'
     }
   },
@@ -3080,7 +3080,7 @@ export const th = defineLocale({
     yoloArmed: 'YOLO พร้อมแล้วสำหรับแชทนี้',
     yoloOff: 'YOLO ปิด',
     yoloSystem: active => `YOLO ${active ? 'เปิด' : 'ปิด'} สำหรับเซสชันนี้`,
-    yoloTitle: 'YOLO',
+    yoloTitle: 'ใช้ชีวิตครั้งเดียว',
     yoloToggleFailed: 'สลับ YOLO ไม่ได้',
     profileStatus: current =>
       `โปรไฟล์: ${current} ใช้ /profile <name> หรือตัวเลือก "เซสชันใหม่" เพื่อเริ่มแชทในโปรไฟล์อื่น`,

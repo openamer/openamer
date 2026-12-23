@@ -495,7 +495,7 @@ export const gn = defineLocale({
       sshErrHostKey:
         'La clave de host cambió desde la última conexión. Verifique que sea esperado, luego ejecute ssh-keygen -R <host> y reconecte.',
       cloudOrgSelect: 'Ele',
-      cloudOrgChange: 'Emoambue organización',
+      cloudOrgChange: 'Moambue organización',
       cloudLoadingAgents: 'Cargando sus agentes…',
       signOut: 'Desloguearse',
       authTitle: 'Autenticación',
@@ -697,7 +697,7 @@ export const gn = defineLocale({
       moaDesc:
         'Configurá preajustes con nombre que aparecen como modelos bajo el proveedor Mixture of Agents. El agregador es el modelo enacting: ejecuta cada paso del bucle de herramientas y la mayor parte del costo de la ejecución se factura a su proveedor.',
       staleAux: (count, names, provider) =>
-        `${count} tembiapo pytyvõha${count === 1 ? '' : 's'} (${names}) oiko gueteri ${provider}-pe, ndaha'éi nde modelo tenondegua.`,
+        `${count} tembiapo pytyvõ${count === 1 ? '' : 's'} (${names}) ojejapo gueteri ${provider}-pe, ndaha'éi nde modelo tenondegua.`,
       otherProviders: 'otros proveedores',
       setDefault: 'Establecer como predeterminado',
       addPreset: 'Agregar preajuste',
@@ -955,7 +955,7 @@ export const gn = defineLocale({
       guiConsequence: 'ko desktop Chat GUI (ko app ha ko datos)',
       liteTitle: "Eipe'a GUI + agent, eipy so'o che datos",
       liteDesc:
-        "Eipe'a aplicación ha agente OpenAmer, ha katu eñongatu configuración, ñomongeta ha secretos peteĩ reinstalación oútava peguarã.",
+        "Eipe'a aplicación ha agente OpenAmer, ha eñongatu configuración, chat ha secretos peteĩ reinstalación tenonderã.",
       liteConsequence: 'ko Chat GUI ha OpenAmer agent (config, chats ha secrets oĩkue)',
       fullTitle: "Eipe'a opa",
       fullDesc: "Eipe'a ko app, agent ha opa usuario datos - config, chats, ñe'ẽme ñemohenda, secrets, logs.",
@@ -983,12 +983,12 @@ export const gn = defineLocale({
       tryAgain: "Eha'ãjey"
     },
     memoryProvider: {
-      loadFailed: error => `Memoria me'ẽha ñemboheraguapy ndojehupytýi ojegueraha: ${error}`,
+      loadFailed: error => `Umi memoria ome'ẽva ñemboheko ndaikatúi ojegueru: ${error}`,
       retry: "Eha'ãjey",
       loading: "Oñemoĩ eñe'ẽ ñe'ẽmemoria...",
-      settingsTitle: label => `${label} ñemboheko`,
-      pillSet: label => `${label} oñemboheko`,
-      pillUnset: label => `${label} ndoñembohekoikói`,
+      settingsTitle: label => `${label} ñemohenda`,
+      pillSet: label => `${label} oñemohenda`,
+      pillUnset: label => `${label} ndoñemohendái`,
       fullConfig: "Eñe'ẽ hovy..."
     }
   },

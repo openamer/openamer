@@ -1069,10 +1069,10 @@ export const pi = defineLocale({
       tryAgain: 'ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ'
     },
     memoryProvider: {
-      loadFailed: error => `Sati-dāyaka-saṇṭhāpanāni āropetuṃ na sakkā: ${error}`,
+      loadFailed: error => `Sati-pādakassa saṃvidhānāni āropetuṃ na sakkhiṃsu: ${error}`,
       retry: 'ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ',
       loading: 'ਮੈਮੋਰੀ ਪ੍ਰਦਾਤਾ ਸੈਟਿੰਗਾਂ ਲੋਡ ਹੋ ਰਹੀਆਂ ਹਨ...',
-      settingsTitle: label => `${label} ਠਪਨਾ`,
+      settingsTitle: label => `${label} ਸੰਵਿਧਾਨਾਨਿ`,
       pillSet: label => `${label} ਠਪਿਤ`,
       pillUnset: label => `${label} ਨ ਠਪਿਤ`,
       fullConfig: 'ਪੂਰੀ ਕੌਂਫਿਗ…'

@@ -1014,12 +1014,12 @@ export const ff = defineLocale({
       moaDesc:
         'Tey yee preset maɓɓeɗe ma fusi model dɔɔɓe teɓe Mixture of Agents. Aggregator ina eɓe model kuɗeɓe — ina run naasɓe step dɔɔɓe loop kuuɓe, ko most kos kaaɓɓe naɓɓeɓe provider dɔɔɓe.',
       staleAux: (count, names, provider) =>
-        `${count} gollal ballitngal ${count === 1 ? '' : 's'} (${names}) ina doga tawo e ${provider}, wonaa model maa mawɗo.`,
+        `${count} golle ballitooje ${count === 1 ? '' : 's'} (${names}) ina doga tawo e ${provider}, wonaa model maa mawɗo.`,
       otherProviders: 'provider dɔɔɓe',
       setDefault: 'Tey default',
       addPreset: 'Ɓeɓɓe preset',
       addReference: 'Ɓeɓɓe model manang',
-      aggregator: 'Moɓɓoowo'
+      aggregator: 'Mooftoowo'
     },
     providers: {
       connectAccount: 'Jokkondir e konte',
@@ -3088,7 +3088,7 @@ Accu ɗum meho ngam reende goowaaɗo ${mode}.`,
     yoloArmed: 'YOLO ina hiɓɓaa ngam ndewee nde',
     yoloOff: 'YOLO ñifaa',
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} e ndee naatal`,
-    yoloTitle: 'A wuuri gootel tan',
+    yoloTitle: 'YOLO',
     yoloToggleFailed: 'Waawaa waylude YOLO',
     profileStatus: current =>
       `Heftinirde: ${current}. Huutoro /profile <name> walla suɓorde "Naatal kesal" ngam fuɗɗaade yeewtere e heftinirde woɗnde.`,

@@ -1398,7 +1398,7 @@ export const vo = defineLocale({
       dismiss: 'Ignor',
       waiting: 'Awa verifikasion lenk…',
       verifyToContinue: 'Verifikir to kontinuir',
-      openPortal: 'Maifikön portali',
+      openPortal: 'Dajonön portali',
       currentPlan: 'Aktual plan',
       scheduled: 'Planad',
       downgrade: 'Nidgräd',
@@ -1412,7 +1412,7 @@ export const vo = defineLocale({
       retry: 'Repö',
       loading: 'Loadig memori providir setings...',
       settingsTitle: label => `${label} setings`,
-      pillSet: label => `${label} kolek`,
+      pillSet: label => `${label} konlet`,
       pillUnset: label => `${label} no set`,
       fullConfig: 'Full konfig…'
     }

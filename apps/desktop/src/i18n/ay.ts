@@ -873,7 +873,7 @@ export const ay = defineLocale({
       moaDesc:
         "Sutinakuy presets sutinakuy, Mixture of Agents provider ukhuri models sutinakuy. Yuq'ichiq sutinakuy, ukhuri ut'ulli — ut'ullinchiy tool loop imak'ana ut'ulli, run ch'ijini ch'ijini k'umara provider sutinakuy.",
       staleAux: (count, names, provider) =>
-        `${count} yanapiri llamk'awi${count === 1 ? '' : 's'} (${names}) ${provider} tuqin apnaqaskaki, jan jumana wakiskiri modelokiti.`,
+        `${count} yanapt'iri lurawi${count === 1 ? '' : 's'} (${names}) jichhakama ${provider} ukan apnaqasiñapawa, janiwa juman nayriri modelomäkitï.`,
       otherProviders: "k'awin providers",
       setDefault: 'Default sutinakuy',
       addPreset: "Preset yachak'ut",
@@ -1027,7 +1027,7 @@ export const ay = defineLocale({
       emptyTitle: 'Janiwa propio endpointanakas utjkiti',
       emptyDesc: "Aka qhiparu OpenAI ukampi mayacht'ata endpoint yapxam.",
       providerId: 'Proveedor ID',
-      endpointUrl: 'Tukuyiri URL',
+      endpointUrl: 'Tukuyawi URL',
       defaultModel: 'Default modelo',
       apiKey: 'API llave',
       useForNewChats: 'Machaq aruskipawinakataki apnaqam',

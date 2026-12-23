@@ -164,7 +164,7 @@ export const ts = defineLocale({
       moaDesc:
         "Lulamisa presets tika leyi a nga humeleleka eka models ta ka ha Mixture of Agents provider. Aggregator i model ya nkoka — u runa ntho hinkwato ya tool loop naswona n'hani ya mali ya run i billewa eka provider ya yena.",
       staleAux: (count, names, provider) =>
-        `${count} ntirho wo pfuneta${count === 1 ? '' : 's'} (${names}) wu ha tirha eka ${provider}, a hi model ya wena leyikulu.`,
+        `${count} ntirho lowu pfunetaka${count === 1 ? '' : 's'} (${names}) wa ha tirha eka ${provider}, a hi modelo ya wena ya masungulo.`,
       otherProviders: 'providers tika',
       setDefault: 'Beka njhongo',
       addPreset: 'Heta preset',
@@ -855,7 +855,7 @@ export const ts = defineLocale({
     uninstall: {
       dangerZone: 'Ndlala ya tika',
       confirm: 'Kongoma uninstall',
-      action: 'Susa OpenAmer',
+      action: 'Tlhorisa OpenAmer',
       guiTitle: 'Uninstall Chat GUI nkope',
       guiDesc: 'Yisi desktop app leyi. OpenAmer agent, config ya wena ni chats hinkwavo ma tshama.',
       guiConsequence: 'desktop Chat GUI (app leyi ni data ya yona)',
@@ -891,9 +891,9 @@ export const ts = defineLocale({
       loadFailed: error => `Tingana ya mfundisi wa nkondzo a hi rhendzelele: ${error}`,
       retry: 'Lula',
       loading: 'Ku titela tingana ya mfundisi wa nkondzo...',
-      settingsTitle: label => `${label} mimiselo`,
-      pillSet: label => `${label} yi vekiwe`,
-      pillUnset: label => `${label} a yi vekiwanga`,
+      settingsTitle: label => `${label} matsalelo`,
+      pillSet: label => `${label} vekiwe`,
+      pillUnset: label => `${label} a vekiwe`,
       fullConfig: 'Config ya hinkwayo…'
     }
   },
@@ -1302,7 +1302,7 @@ Siya ku nga ri na xilo leswaku u hlayisa xiyimiso xa ntolovelo xa ${mode}.`,
     createTitle: 'Cron job leyintshwa',
     editDesc: 'Cukumisa nkarhi, pfunzo, nhlangho ya ku yisa. Tintshava ta tirha loko u tlanga.',
     createDesc:
-      'Lulamisa xivutiso leswaku xi tirha hi xivonelo. Tirhisa mafambiselo ya cron kumbe xivulwa xa ntumbuluko kufana na "hi timinete ta 15 hinkwato".',
+      'Lulamisa xikombelo leswaku xi tirha hi xivono. Tirhisa xivumbeko xa cron kumbe xivulwa xa ntumbuluko xo fana na "hi timinete ta 15 hinkwato".',
     nameLabel: 'Vito',
     namePlaceholder: 'Nkombiso ya makaya',
     promptLabel: 'Pfunzo',

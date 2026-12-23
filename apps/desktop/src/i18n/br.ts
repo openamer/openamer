@@ -1085,7 +1085,7 @@ export const br = defineLocale({
       tryAgain: 'Klask en-dro'
     },
     memoryProvider: {
-      loadFailed: error => `N'eus ket bet gallet kargañ arventennoù ar pourvezer memor : ${error}`,
+      loadFailed: error => `C'hwitet da gargañ arventennoù ar pourvezer memor : ${error}`,
       retry: 'Klask en-dro',
       loading: 'O kargañ arventennoù ar pourveour memor...',
       settingsTitle: label => `Arventennoù ${label}`,

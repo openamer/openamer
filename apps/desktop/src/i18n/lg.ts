@@ -1082,7 +1082,7 @@ export const lg = defineLocale({
       tryAgain: 'Yero ko omuliro'
     },
     memoryProvider: {
-      loadFailed: error => `Entegeka z'omuweesi w'ejjukuzo ziremedde okutikka: ${error}`,
+      loadFailed: error => `Eby'obukugu by'omukulembeze bitadde okusanyizibwa: ${error}`,
       retry: 'Yero ko omuliro',
       loading: "Ttitika ennaku z'omutwala w'ekyobuko...",
       settingsTitle: label => `Enteekateeka za ${label}`,

@@ -1053,7 +1053,7 @@ export const kl = defineLocale({
       emptyTitle: 'Pilatsit endpointit puunngit',
       emptyDesc: 'OpenAI-mik iluinnarleq pilatsit endpointi niaqqummi qangi.',
       providerId: 'Tunissuisup ID',
-      endpointUrl: 'Naleqquttarfik URL',
+      endpointUrl: 'Naanngisarfik URL',
       defaultModel: 'Nammineq model',
       apiKey: 'API nøkli',
       useForNewChats: 'Oqallitsiit nutaatit atsigut',

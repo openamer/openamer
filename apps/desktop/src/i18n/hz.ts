@@ -266,7 +266,7 @@ export const hz = defineLocale({
       advanced: '高级'
     },
     searchPlaceholder: {
-      about: 'Kombanda ya OpenAmer Desktop',
+      about: 'Kutoma OpenAmer Desktop',
       config: 'Paha omatunganeno...',
       gateway: 'Okukwatakana nomuvero...',
       keys: 'Paha ozongoro za API...',
@@ -345,9 +345,9 @@ export const hz = defineLocale({
         generatedTag: 'Kupashile.',
         countCapped: (cap, total) => `Mapatururwa ${cap} womwa ${total} — tjanga okukendeparisa.`,
         count: n => `${n} onyama yonganda${n === 1 ? '' : 's'}.`,
-        uninstall: name => `Kupa ${name}`,
-        delete: name => `Hipura ${name}`,
-        deleteTitle: name => `Hipura ${name}?`,
+        uninstall: name => `Fumitha ${name}`,
+        delete: name => `Fumitha ${name}`,
+        deleteTitle: name => `Fumitha ${name}?`,
         deleteBody: 'Kupusha omwana kudhi kudhi.',
         deleteConfirm: 'Kupusha.',
         rename: name => `Rundurura ena ra ${name}`,
@@ -713,7 +713,7 @@ export const hz = defineLocale({
       moaDesc:
         'Lungisa amafungu aneembivi ava ngaka aoneka semimodeli pamusima pe-Mixture of Agents. Omufungisi ndiye modeli oshili — uutha sitende ngesitupa nokulamba hokutuma, uye iningi lemali yoku hokutuma iyaburiswa kumudangi wake.',
       staleAux: (count, names, provider) =>
-        `${count} ombereko yokuvatera ${count === 1 ? '' : 's'} (${names}) ma hingi rongo ku ${provider}, ka ri omuano woye omukuru.`,
+        `${count} ombereka yokuvatera ${count === 1 ? '' : 's'} (${names}) mai kara rukwao ko ${provider}, kape model yoye omukuru.`,
       otherProviders: 'amadangi enge',
       setDefault: 'Beka omulungu',
       addPreset: 'Ongeza ofungu',
@@ -743,7 +743,7 @@ export const hz = defineLocale({
     uninstall: {
       dangerZone: 'Ikombo lyokuhana',
       confirm: 'Kwahamba uninstall',
-      action: 'Kuna OpenAmer',
+      action: 'Kupa po OpenAmer',
       guiTitle: 'Uninstall Chat GUI kanye',
       guiDesc: 'Rambura desktop app iyi. OpenAmer agent, config yako, na chats zote zotama.',
       guiConsequence: 'desktop Chat GUI (app iyi na data yayo)',
@@ -1309,7 +1309,7 @@ export const hz = defineLocale({
     newSubscription: 'Subscription mpya',
     restarting: 'Gateway uulikolela...',
     restartNeeded:
-      'Omawebhook a yandjwa, nungaa gateway i hepa okutengwa rukuru komeho yokutja omupindisi a yenene okukara online.',
+      'Webhooks ati hana ku shangwa, mbutu gateway ohangenekwa ku restart ka receiver nga tange ku online.',
     restartGateway: 'Ulika gateway',
     restartingGateway: 'Ku ulika...',
     enabledRestarting: 'Webhooks zikutanga; gateway uulikolela...',
@@ -2323,7 +2323,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     set: 'Okuteka',
     skip: 'Kukwata kuli',
     update: 'Kukwata ulendo',
-    tryHint: term => `Karakana “${term}”`,
+    tryHint: term => `Kutha “${term}”`,
     on: 'Ye',
     off: 'Hau'
   },
@@ -2338,7 +2338,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
     delete: 'Tona',
     renameTitle: 'Kwata Nguvoto',
     renameLabel: 'Ombango Tose',
-    deleteTitle: name => `Hipura ${name}?`,
+    deleteTitle: name => `Fumitha ${name}?`,
     deleteBody: 'Ona O Kuta Trash — Oputa Okuhuta',
     pathCopied: 'Ombanga Ona Kwata'
   },

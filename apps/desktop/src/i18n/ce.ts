@@ -874,7 +874,7 @@ export const ce = defineLocale({
       moaDesc:
         'Настройте именованные пресеты, которые отображаются как модели в провайдере Mixture of Agents. Агрегатор — это действующая модель: он выполняет каждый шаг цикла инструментов, и большая часть стоимости запуска списывается на его провайдера.',
       staleAux: (count, names, provider) =>
-        `${count} гӀоьнан тӀедиллинарг${count === 1 ? '' : 's'} (${names}) хӀинца а ${provider} тӀехь болх беш ду, хьан коьрта модель тӀехь а яц.`,
+        `${count} гӀоьнна тӀедиллар${count === 1 ? '' : 's'} (${names}) кхин а ${provider} тӀехь болх бо, хьан коьрта модель тӀехь яц.`,
       otherProviders: 'другие провайдеры',
       setDefault: 'Сделать по умолчанию',
       addPreset: 'Добавить пресет',
@@ -1076,10 +1076,10 @@ export const ce = defineLocale({
       tryAgain: 'Йеса кӀехь'
     },
     memoryProvider: {
-      loadFailed: error => `Памятан провайдеран параметраш чуяха ца тарделира: ${error}`,
+      loadFailed: error => `Память провайдеран параметраш чуяха ца хилира: ${error}`,
       retry: 'Йеса кӀехь',
       loading: 'Мемори провайдера настройкаш кӀажьа...',
-      settingsTitle: label => `${label} параметраш`,
+      settingsTitle: label => `${label} нисдарш`,
       pillSet: label => `${label} хӀоттийна`,
       pillUnset: label => `${label} хӀоттийна яц`,
       fullConfig: 'Пурна настройка…'

@@ -690,7 +690,7 @@ export const ny = defineLocale({
       sshDesc:
         'OpenAmer imayendetsedwa kwa kwal mbali ndichifukwa cha SSH ndipo imatsogola kwa njira kwa app iyi — palibe zoyenera kuyamba kapena kudziona. Zofunikira kufikira kwa SSH ndiye key kwa host.',
       sshTrustHint:
-        'Kiyi yoyamba ya host yomwe yaperekedwa ndi yodalirika ndipo yakhazikitsidwa; zosintha pambuyo pake zimalephera motetezeka.',
+        'Kiyi yoyamba ya host yomwe yawonetsedwa ndi yodalirika ndipo yakhazikika; zosintha pambuyo pake zimalephera motetezeka.',
       sshHostTitle: 'Seva',
       sshHostDesc: 'user@host, kapena alias ya Host kuchokera mu `~/.ssh/config`.',
       sshHostPick: 'Seva…',
@@ -729,7 +729,7 @@ export const ny = defineLocale({
       catalogLoading: 'Kupeta katalogo ya MCP...',
       catalogLoadFailed: 'Kuloleka kwa katalogo ya MCP',
       loading: 'Tikuchinja ma server a MCP...',
-      failedLoad: 'Kasinthidwe ka MCP kalephera kutsitsa',
+      failedLoad: 'Makonzedwe a MCP alephera kutsegula',
       nameRequiredTitle: 'Dzina lalembedwa',
       nameRequiredMessage: 'Perekeyi server iyi ya MCP mphatso ya kasinthidwe.',
       objectRequired: 'Mawonekedwe a server atayenera kukhala JSON object',
@@ -737,7 +737,7 @@ export const ny = defineLocale({
       saveFailed: 'Kupanga kwasepwalwa',
       removeFailed: 'Kuchotsa kwasepwalwa',
       gatewayUnavailableTitle: 'Gateway siapezekeka',
-      gatewayUnavailableMessage: 'Lumikizaninso geti musanatsitsenso MCP.',
+      gatewayUnavailableMessage: 'Lumikizaninso chipata musanatsitsenso MCP.',
       reloadedTitle: 'Zida za MCP zauchikidwa',
       reloadedMessage: 'Malipoti atsopano a zida azagwiritsa mu nthawi zatsopano.',
       catalogEmpty: 'Palibe zinthu zokhala mukatalogi.',
@@ -775,7 +775,7 @@ export const ny = defineLocale({
     },
     keys: {
       loading: 'Tikuchinja makhithi a API ndi zidziwino...',
-      failedLoad: 'Mafungulo a API alephera kutsitsa',
+      failedLoad: 'Makiyi a API alephera kutsegula',
       empty: 'Palibe zopangika pakati pa m Category iyi.'
     },
     model: {
@@ -842,7 +842,7 @@ export const ny = defineLocale({
       setDefault: 'Yika ya default',
       addPreset: 'Ongeza preset',
       addReference: 'Ongeza model yotsogola',
-      aggregator: 'Wosonkhanitsa'
+      aggregator: 'Chosonkhanitsa'
     },
     providers: {
       disconnectInTerminal: 'Kutana',
@@ -1236,7 +1236,7 @@ export const ny = defineLocale({
     filterUsed: 'Zagwiritsidwa',
     filterLearned: 'Zaphunzitsidwa',
     viewGraph: 'Grafu',
-    loadFailed: 'Sikunatheka kutsitsa graph ya kukumbukira',
+    loadFailed: 'Sitinathe kutsegula graph ya kukumbukira',
     loading: 'Kupakia…',
     emptyTitle: 'Palibe zophunzitsidwa',
     emptyDesc: 'Momodzi OpenAmer akakamba ntchito ndi kujenga luso ndi kumbukumbu, zidzawoneka apa.',
@@ -2207,7 +2207,7 @@ Leeka okuba kwagalala okuleka ${mode} nga bwe kiri.`,
     promptSnippets: 'Ziduntside za prompt…',
     tipPre: 'Tip: lekani',
     tipPost: 'kuti m援ire mafile m’bali.',
-    snippetsTitle: 'Zidutswa za mawu otsogolera',
+    snippetsTitle: 'Zidule za malangizo',
     snippetsDesc: "Sankalako la prompt yoyamba yakuika m'chati.",
     dropFiles: 'Tsamuzani mafayilo kuwambatira',
     dropSession: 'Tsamuzani kuti mulambe chati',
@@ -2651,7 +2651,7 @@ Leeka okuba kwagalala okuleka ${mode} nga bwe kiri.`,
           mcp: 'MCP'
         },
         empty: 'Palibe data ya ntchito yetu',
-        loading: 'Kutsitsa kagawidwe…',
+        loading: 'Ikutsegula tsatanetsatane…',
         title: 'Kugwiritsa ntchito',
         percentFull: percent => `${percent}% yadzaza`,
         tokenSummary: (used, max) => `${used} / ${max} matokeni`
@@ -3190,7 +3190,7 @@ Leeka okuba kwagalala okuleka ${mode} nga bwe kiri.`,
       'OpenAmer ilikhonza lozendo la sudo kuti imbuwe amuru ya mphamvu. Imatumiridwa kwa wakati wa ndani wa kompyuta yanu.',
     sudoPlaceholder: 'Lozendo la sudo',
     secretTitle: 'Chidokotoro ch Required',
-    secretDesc: 'OpenAmer ikufuna chitsimikizo kuti ipitirize.',
+    secretDesc: 'OpenAmer ikufuna chiphaso kuti ipitirire.',
     secretPlaceholder: 'Mtengo wa chidokotoro'
   },
   remoteDisplayBanner: {

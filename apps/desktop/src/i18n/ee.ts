@@ -876,7 +876,7 @@ export const ee = defineLocale({
       setDefault: 'Ðe default',
       addPreset: 'Kpe preset',
       addReference: 'Kpe reference model',
-      aggregator: 'Nuƒoƒula'
+      aggregator: 'Ɖoɖa'
     },
     providers: {
       connectAccount: 'Te ɖe akɔnta ŋu',
@@ -1031,14 +1031,14 @@ export const ee = defineLocale({
     computerUse: {
       checking: 'Le kpɔkpɔ Computer Use status...',
       installHint: 'Kpɔ cua-driver backend le yome be naèakpɔ machine sia kpɔ.',
-      screenRecording: 'Nukpɔƒe nuŋlɔɖi',
+      screenRecording: 'Ɖoɔŋu Ɖiŋa',
       driverHealth: 'Driver dzidzedze',
       ready: 'Computer Use avɔ̃. Gbia agent wòaɖe app ɖe kpɔ eye wòakliko.'
     },
     uninstall: {
-      dangerZone: 'Afɔku nutome',
+      dangerZone: 'Aɖɔŋu me',
       confirm: 'Kpɔ uninstall kpɔ',
-      action: 'Ɖe OpenAmer ɖa',
+      action: 'Yi OpenAmer',
       guiTitle: 'Uninstall Chat GUI ɖeka',
       guiDesc: 'Kpɔ desktop app sia kpɔ. OpenAmer agent, wò config, kple chatwo nɔm.',
       guiConsequence: 'desktop Chat GUI (app sia kple eya ƒe data)',
@@ -1051,10 +1051,10 @@ export const ee = defineLocale({
       fullConsequence: 'NU KATÃ - Chat GUI, OpenAmer agent, kple wò config, chatwo, secrets, kple logs katã'
     },
     billingUi: {
-      threshold: 'Se',
-      thresholdAria: 'Eɖokuiyɔyɔ ɖe eme ƒe se',
+      threshold: 'Kpee',
+      thresholdAria: 'Ŋlɔ ɖi na wɔ eme kpee',
       reloadTo: 'Reload na',
-      reloadToAria: 'Eɖokuiyɔyɔ ɖe eme ƒe home si gbɔ woyɔe ɖe eme',
+      reloadToAria: 'Ŋlɔ ɖi na wɔ eme ɖi na wɔ',
       turnOffQuestion: 'Ðe auto-refill ɖe?',
       turnOff: 'Ðe ɖe',
       disable: 'Ðe dzo',

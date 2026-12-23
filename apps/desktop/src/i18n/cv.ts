@@ -1945,11 +1945,11 @@ Deixa en blanc per mantenir el ${mode} per defecte.`,
       tryAgain: 'Тепре тавӗр'
     },
     memoryProvider: {
-      loadFailed: error => `Астăвăм провайдерĕн настройкисене тиеймерĕç: ${error}`,
+      loadFailed: error => `Асăну провайдерĕн йĕркелĕвĕсене тиесси ăнăçмарĕ: ${error}`,
       retry: 'Тепре тавӗр',
       loading: 'Мӗмерӗсен провайдерӗн ӗнерӗвӗсем юкланӑр…',
-      settingsTitle: label => `${label} йӗркелӳсем`,
-      pillSet: label => `${label} лартнӑ`,
+      settingsTitle: label => `${label} йĕркелĕвĕсем`,
+      pillSet: label => `${label} лартнă`,
       pillUnset: label => `${label} лартман`,
       fullConfig: 'Пӗтӗр конфигураци…'
     }

@@ -178,11 +178,11 @@ export const ae = defineLocale({
         midnight: '𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀 𐬀𐬀𐬀',
         mono: '𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 — 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀',
         openamer: '𐬀𐬀𐬀 𐬀𐬀𐬀 𐬀𐬀𐬀 OpenAmer 𐬀𐬀𐬀',
-        'openamer-2026': 'Neitrali pelēkie toņi, gandrīz melnās darbības, pillu kompozitors — 2026. gada standarts',
-        slate: 'Vēsā tārkšņa zilā — fokusētā izstrādātāja tēma'
+        'openamer-2026': 'Dārmani sēyā, sēyā-čīrā kār, pill composer — 2026 standard',
+        slate: 'Slat blue — vīžākāna tāžan'
       },
-      themeSearchPlaceholder: 'Meklējiet savas tēmas vai VS Code Marketplace…',
-      themeMarketplaceTag: 'No VS Code Marketplace'
+      themeSearchPlaceholder: 'Tāžan-ēkāna yēkā anō yēkā VS Code Marketplace…',
+      themeMarketplaceTag: 'VS Code Marketplace-ēzi'
     },
     about: {
       heading: 'OpenAmer stāna',
@@ -509,14 +509,14 @@ export const ae = defineLocale({
         }
       },
       moaDesc:
-        'Konfigurējiet nosauktos presetus, kas parādās kā modeļi pie Mixture of Agents piegādātāja. Agregators ir darbībā esošais modelis — tas izpilda katru rīku cilpas soli, un lielākā daļa izmaksas tiek rēķināta tā piegādātājam.',
+        'Mazmōžani mōžan kūžak-ēži dāromi presetan dēža-ā, mōžan kērā dēža-ā. Aggregator kārākōža mōžan ast — tā tool loop-ēkā harva kārē dēža-ā, run kārē-ēkā ziyēi kārē kūžak-ēzi kūžak-ēkā bill dēža-ā.',
       staleAux: (count, names, provider) =>
-        `${count} yāvēn kār ${count === 1 ? '' : 's'} (${names}) hālā ${provider}-ē kār-ā, tōmāra mōdēl-ē nē.`,
-      otherProviders: 'citi piegādātāji',
-      setDefault: 'Iestatīt pēc noklusējuma',
-      addPreset: 'Pievienot presetu',
-      addReference: 'Pievienot atsauces modeli',
-      aggregator: 'Agregators'
+        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+      otherProviders: 'dēži kūžak',
+      setDefault: 'Dēfālt bā',
+      addPreset: 'Preset dēža',
+      addReference: 'Reference mōžan dēža',
+      aggregator: 'Jumgāhār'
     },
     providers: {
       connectAccount: 'Hamaēz ka kār',
@@ -676,7 +676,7 @@ export const ae = defineLocale({
       groups: {
         chat: 'Vāk ut̰ paitivāk',
         connect: 'Pairi.ai ut̰ kīlā',
-        behavior: 'Varštva',
+        behavior: 'Kārravišn',
         surface: 'Ham.vāk',
         system: 'Hāmōxti'
       },
@@ -689,23 +689,23 @@ export const ae = defineLocale({
       modelViews: {
         main: 'Paouruua nimūna',
         fallback: 'Apara nimūna',
-        auxiliary: 'Hamayār mōdalhā',
+        auxiliary: 'Kūžak mōžan',
         subagents: 'Upa.kartār',
-        moa: 'Ham-puxw kārdārhā'
+        moa: 'Mazmōžani mōžan'
       }
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
     customEndpoints: {
-      title: 'Xwēš pāyānhā',
-      delete: 'Nāšā apaya-stāna',
-      emptyTitle: 'Nōit xwēš pāyānhā',
-      emptyDesc: 'OpenAI-hamxwāst pāyān aδairi dāidhi',
+      title: 'Dāromi endpointan',
+      delete: 'Endpoint zaniya',
+      emptyTitle: 'Dāromi endpoint nē',
+      emptyDesc: 'OpenAI-hamkār endpoint tāči dēža-ā.',
       providerId: 'Dātar ID',
-      endpointUrl: 'Pāyān URL',
+      endpointUrl: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌',
       defaultModel: 'Pauruua nimūna',
       apiKey: 'API kīlā',
-      useForNewChats: 'Nava hamvacah rāy bara',
+      useForNewChats: 'Tāči chat-ēkā užā',
       discover: '𐬎𐬀𐬌𐬀𐬌𐬀𐬌 𐬎𐬀𐬌𐬀𐬌',
       newEndpoint: '𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
     },
@@ -911,7 +911,7 @@ export const ae = defineLocale({
     importedBadge: 'importēd kārxēr',
     resetToMine: 'apā mana map',
     subtitle: (nodes, clusters) => `${nodes} habilidades en ${clusters} categorías`,
-    importSuccess: nodes => `Māp mat ${nodes} ${nodes === 1 ? 'node' : 'nodes'} āpōxta.`
+    importSuccess: nodes => `Loaded a map with ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`
   },
   agents: {
     close: 'agents nidā',

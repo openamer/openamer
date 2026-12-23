@@ -472,7 +472,8 @@ export const ng = defineLocale({
         chooseTitle: 'Keta mudyondzili',
         chooseDesc: 'Ku keta kwa wu kutambeka, ku futulela ku ambula.',
         searchPlaceholder: 'Tala vamudyondzili…',
-        unreachable: 'Hatanga ku landula petdex gallery. Chindika eshiukwameko wuulike no mupandululo yono shikula.',
+        unreachable:
+          'Kape na okuthika ko petdex gallery. Tala okukwatagana kwoye ndele u patulule omukanda nguka vali.',
         installedTag: 'Wakambekela',
         generatedTag: 'Kendwa',
         deleteBody: 'Hi yi fuma mudyondzili wu ku kongoma — a nga ka tambekwa.',
@@ -608,7 +609,7 @@ export const ng = defineLocale({
       title: 'Ukulandana kwa kiyingeli',
       envOverride: 'Kusefula kwa siphiwo sya nambwalo',
       intro:
-        'OpenAmer Desktop yimulikula gateway yake yalimwika lwa kuwanenena. Shikula gateway ya kure wu ulikula eshi app eshiku tula ku landula OpenAmer backend eshi kambelela kwenene kwi machine yimwe kana ku shi kana trusted proxy. Chikuna profile yehina nga ku landulela host yake ya kure.',
+        'OpenAmer Desktop ota tameke gateway yayo yopamukunda paushimba. Longitha gateway yokokule ngele owa hala app ndjika yi lawule OpenAmer backend tayi longo nale momashina umwe nenge komeho lyoproxy ya inikilwa. Hoolola profile pevi opo u pe yo host yayo yokokule.',
       appliesTo: 'Ambanza ku',
       allProfiles: 'Mokulo wohi',
       defaultConnection: 'Ukulandana wa pakelo kwa mokulo wohi wina onse asinene ku sefula siphiwo sya nambwalo.',
@@ -817,7 +818,8 @@ export const ng = defineLocale({
     },
     model: {
       loading: 'Ku loadela mtulilo wa modeli...',
-      appliesDesc: 'Yimulikila kwi sesheni dinkopana. Shikula model picker mu composer ku hot-swap chat eshi active.',
+      appliesDesc:
+        'Otayi kwatela mo oosesheni yipe. Longitha oshipilwa shokuhoolola model mokomposer opo u shintule mbala chat tayi longo.',
       provider: 'Mupovideri',
       model: 'Modelo',
       applying: 'A aplicar...',
@@ -1081,12 +1083,12 @@ export const ng = defineLocale({
       tryAgain: 'Tala ko sha'
     },
     memoryProvider: {
-      loadFailed: error => `Iigandjwa yomugandji womemory oya kana okukuta: ${error}`,
+      loadFailed: error => `Iisetingi yomugandji wedhimbulukwa oya kana okutaambulwa: ${error}`,
       retry: 'Tameko hape',
       loading: 'Ku load-a settings dya memory provider...',
-      settingsTitle: label => `${label} omapangulo`,
-      pillSet: label => `${label} ya tulwa`,
-      pillUnset: label => `${label} inayi tulwa`,
+      settingsTitle: label => `Omayalulo ga ${label}`,
+      pillSet: label => `${label} yalulwa`,
+      pillUnset: label => `${label} inaayi yalulwa`,
       fullConfig: 'Config yontoko…'
     }
   },

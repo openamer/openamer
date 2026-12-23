@@ -2114,7 +2114,7 @@ Deixe em branco para manter o padrão ${mode}.`,
       ageNow: 'agora',
       ageDay: 'd',
       ageHour: 'h',
-      ageMin: 'min'
+      ageMin: 'm'
     },
     dateDivider: {
       today: 'Hoje mais cedo',
@@ -2535,7 +2535,7 @@ Deixe em branco para manter o padrão ${mode}.`,
     copy: 'Copiar',
     defaultModel: 'Modelo padrão',
     freeTier: 'Plano gratuito',
-    pro: 'Pro',
+    pro: 'Profissional',
     free: 'Gratuito',
     price: (input, output) => `${input} entrada / ${output} saída por Mtok`,
     change: 'Alterar',

@@ -1044,10 +1044,10 @@ export const ti = defineLocale({
       tryAgain: 'እንደገና ሞክር'
     },
     memoryProvider: {
-      loadFailed: error => `ቅንብራት ኣቕራቢ ተዘክሮ ክጽዓኑ ኣይተኻእሉን፡ ${error}`,
+      loadFailed: error => `ቅጥያታት ኣቕራቢ ተዘክሮ ክጽዓኑ ኣይተኻእሉን: ${error}`,
       retry: 'እንደገና ሞክር',
       loading: 'የማስታወስ አቅራቢ ቅንብሮች በመጫን ላይ...',
-      settingsTitle: label => `ቅጥዒታት ${label}`,
+      settingsTitle: label => `ቅጥያታት ${label}`,
       pillSet: label => `${label} ተቐሚጡ`,
       pillUnset: label => `${label} ኣይተቐመጠን`,
       fullConfig: 'ሙሉ ውቅር…'
@@ -1207,7 +1207,7 @@ export const ti = defineLocale({
     colTitleLink: 'ኣርእስቲ መላግቦ',
     colTitleFile: 'ስም',
     colTitleDefault: 'ኣርእስቲ / ስም',
-    colLocationLink: 'ኣድራሻ',
+    colLocationLink: 'URL',
     colLocationFile: 'መንገዲ',
     rangeOf: (start, end, total) => `${start}-${end} ካብ ${total}`,
     goToPage: (itemLabel, page) => `ናብ ${itemLabel} ገጽ ${page} ኪድ`
@@ -1452,7 +1452,7 @@ export const ti = defineLocale({
     promptSnippets: 'ቅርጽታት መምርሒâ€¦',
     tipPre: 'ምኽሪ፡ ጽሓፍ',
     tipPost: 'ፋይላት ብቐጥታ ንምዝንታው።',
-    url: 'ኣድራሻ…',
+    url: 'URL…',
     wakingProfile: profile => `${profile} ይበራበር ኣሎ…`,
     newSessionPlaceholders: [
       'እንታይ ንሃንጽ?',
@@ -3198,7 +3198,7 @@ export const ti = defineLocale({
       },
       hype: {
         headlines: [
-          'ንኺድ ደኣ! ንምስዳድ ዝተዳለና!',
+          "LET'S GOOOO! READY TO SHIP!",
           'OPENAMER ኦንላይን። LFG.',
           'ሓድሽ ክፍለ-ስርሐት፣ ዘይተዛመለ ዓወት',
           'ብምሉእነት ዝተዳለወ',

@@ -534,11 +534,11 @@ export const dv = defineLocale({
         turnOffFailed: 'ޕެޓް އޮފް ކުރެވެން ނުވިއެވެ.'
       },
       themeDescriptions: {
-        cyberpunk: 'ކަޅު ކުލައިގެ މައްޗަށް ނިއޯން ފެހި - މެޓްރިކްސް ޓާމިނަލް',
-        ember: 'ގަދަ ރަތް އަދި ބްރޮންޒް - ފޯޖް ވައިބްސް',
-        midnight: 'ގަދަ ނޫނީ-ވައިލެޓް ކުލަ',
-        mono: 'ގްރޭސްކޭލް - މިނިމަލް އަދި ފޯކަސްޑް',
-        openamer: 'Glass neutrals with OpenAmer blue accents',
+        cyberpunk: 'ކަޅުމަތީގައި ނީއޮން ފެހި — މެޓްރިކްސް ޓާމިނަލް',
+        ember: 'ހޫނު ކްރިމްސަން އަދި ބްރޯންޒް — ފޯޖް ވައިބްސް',
+        midnight: 'ފުން ނޫ-ވައިލެޓް، ފިންނަގު އެކްސެންޓްތަކާއެކު',
+        mono: 'ސާފް ގްރޭސްކޭލް — މިނިމަލް އަދި ފޯކަސްކޮށްފައި',
+        openamer: 'ގްލާސް ނިއުޓްރަލްސް، OpenAmer ނޫ އެކްސެންޓްތަކާއެކު',
         'openamer-2026': 'ނިއުޓްރަލް ރީ and ގްރޭ، ކަހަލަ ކറുނު އެކްޝަންތައް، ޕިލް ކޮމްޕޯޒަރ — 2026 ގެ စਟޭންޑާޑް',
         slate: 'ކޫލް and ސްލޭޓް ބްލޫ — ޑިވެލޮޕަރސްގެ ތީމް'
       },
@@ -894,7 +894,7 @@ export const dv = defineLocale({
         'Configure named presets that appear as models under the Mixture of Agents provider. The aggregator is the acting model - it runs every step of the tool loop and most of the run cost is billed to its provider.',
       staleAux: (count, names, provider) =>
         `${count} އެހިލީ ޓާސްކް${count === 1 ? '' : 's'} (${names}) އަދިވެސް ހިނގަނީ ${provider} ގައި، ތިޔަބޭނުންކުރާ މައި މޮޑެލްގައި ނޫނެވެ.`,
-      otherProviders: 'ሌހަ ޕްރޮވައިޑަރުން',
+      otherProviders: 'other providers',
       setDefault: 'ޑިފޯލްޓް ސެޓްކުރޭ',
       addPreset: 'ޕްރިސެޓް އިތުރުކުރޭ',
       addReference: 'ރެފަރެންސް މޮޑެލް އިތުރުކުރޭ',
@@ -1067,15 +1067,16 @@ export const dv = defineLocale({
       confirm: 'އަނބް-އިންސްޓޯލް ކުރުން ކަށަވަރުކުރޭ',
       action: 'OpenAmer އަންބް-އިންސްޓޯލް ކުރޭ',
       guiTitle: 'Chat GUI އެކަންކަމަށް އަންބް-އިންސްޓޯލް ކުރޭ',
-      guiDesc: 'މި ޑެސްކްޓޮޕް އެޕްް ރިމޫވް ކުރޭ. OpenAmer އެޖެންޓް، ކޮންފިގް، އަދި ޗެޓްތައް ހުރިގޮތުން and ހުރީ.',
+      guiDesc:
+        'މި ޑެސްކްޓޮޕް އެޕްް ރިމޫވް ކުރޭ. OpenAmer އެޖެންޓް، ކޮންފިގް، އަދި ޗެޓްތައް ހުރިގޮތުން and ހިފަހައްކާނެއެވެ.',
       guiConsequence: 'ޑެސްކްޓޮޕް Chat GUI (މި އެޕް އަދި އޭގެ ޑޭޓާ)',
       liteTitle: 'GUI + އެޖެންޓް އަންބް-އިންސްޓޯލް ކުރޭ، ޑޭޓާ ބަހައްޓާ',
       liteDesc:
-        'އެޕްް އަދި OpenAmer އެޖެންޓް ރިމޫވް ކުރޭ، ނަމަވެސް ފިއުޗަރ ރީ-އިންސްޓޯލްއަކަށްޓަކައި ކޮންފިގް، ޗެޓްތައް، އަދި ސީކްރެޓްތައް ބަހައްޓާލާށެވެ.',
+        'އެޕްް އަދި OpenAmer އެޖެންޓް ރިމޫވް ކުރޭ، ނަމަވެސް ފިއުޗަރ ރީ-އިންސްޓޯލްއަކަށްޓަކައި ކޮންފިގް، ޗެޓްތައް، އަދި ސީކްރެޓްތައް ހިފަހައްކާނެއެވެ.',
       liteConsequence: 'Chat GUI އަދި OpenAmer އެޖެންޓް (ކޮންފިގް، ޗެޓްތައް އަދި ސިކްރެޓްތައް ބަހައްޓާ)',
       fullTitle: 'ހުރިހިူމọi އެއްޗެއް އަންބް-އިންސްޓޯލް ކުރޭ',
       fullDesc:
-        'އެޕްް، އެޖެންޓް، އަދި ހުރިހާ ޔޫޒަރ ޑޭޓާ - ކޮންފިގް، ޗެޓްތައް، ޝެޑިއުލްކޮށްފައިވާ ޖޮބްތައް، ސީކްރެޓްތައް، އަދި ލޮގްތައް ރިމޫވް ކުރޭ.',
+        'އެޕްް، އެޖެންޓް، އަދި ހުރިހާ ޔޫޒަރ ޑޭޓާއެއް (ކޮންފިގް، ޗެޓްތައް، ޝެޑިއުލްކޮށްފައިވާ ޖޮބްތައް، ސީކްރެޓްތައް، ލޮގްތައް) ރިމޫވް ކުރޭ.',
       fullConsequence:
         'ހުރިހިူމọi އެއްޗެއް - Chat GUI، OpenAmer އެޖެންޓް، އަދި ހުރިހާ ކޮންފިގް، ޗެޓްތައް، ސިކްރެޓްތައް އަދި ލޮގްތައް'
     },
@@ -1084,30 +1085,30 @@ export const dv = defineLocale({
       thresholdAria: 'އޮޓޯ-ރީފިލް ތިރި',
       reloadTo: 'ރީލޯޑް ކުރަން',
       reloadToAria: 'އޮޓޯ-ރީފިލް ރީލޯޑް ކުރަންޖެހޭ އަދަދު',
-      turnOffQuestion: 'އޯޓޯ-ރީފިލް އޮފް ކުރަން vēޢި?',
+      turnOffQuestion: 'Turn off auto-refill?',
       turnOff: 'ޕިޓް ކުރޭ',
-      disable: 'ޑިސޭބަލް ކުރޭ',
-      openVerification: 'ވެރިފިކޭޝަން పేޖް ހުޅުވާލާ',
-      dismiss: 'ޑިސްމިސް',
-      waiting: 'ވެރިފިކޭޝަން ލިންކަށް and އިންތިޒާރު ކުރަމުން...',
-      verifyToContinue: 'މިނިވަންވާން ވެރިފައި ކުރޭ',
-      openPortal: 'ޕޯޓަލް ހުޅުވާލާ',
+      disable: 'ނިއްވާ',
+      openVerification: 'ވެރިފިކޭޝަން ޞަފްޙާ ހުޅުވާ',
+      dismiss: 'ބަންކުރޭ',
+      waiting: 'ވެރިފިކޭޝަން ލިންކަށް އިންތިޒާރު ކުރަނީ…',
+      verifyToContinue: 'ކުރިއަށް ދިއުމަށް ވެރިފައި ކުރޭ',
+      openPortal: 'ޕޯޓަލް ހުޅުވާ',
       currentPlan: 'މިހާރުގެ ޕްލޭން',
-      scheduled: 'ޝެޑިއުލްކޮށްފައި',
-      downgrade: 'ޑައުންގްރޭޑް ކުރޭ',
-      backToBilling: 'Back to billing',
+      scheduled: 'ޝެޑިއޫލް ކޮށްފައި',
+      downgrade: 'ޑައުންގްރޭޑް',
+      backToBilling: 'ބިލިންގަށް އެނބުރި',
       plans: 'ޕްލޭންތައް',
-      noPlans: 'No plans are available to change to right now.',
-      tryAgain: 'Try again'
+      noPlans: 'މިވަގުތު ބަދަލުކުރަން ލިބޭ ޕްލޭނެއް ނެތް.',
+      tryAgain: 'އަނެއްކަށް އުޅުން ކުރޭ'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
-      retry: 'ރީޓްރައި',
-      loading: 'މެމަރީ ޕްރޮވައިޑަރ ސެޓިންގްސް ލޯޑް ކުރަމުން...',
-      settingsTitle: label => `${label} ސެޓިންސް`,
-      pillSet: label => `${label} ސެޓިން`,
-      pillUnset: label => `${label} ނުސެޓިން`,
-      fullConfig: 'ފުލް ކޮންފިގް...'
+      loadFailed: error => `މެމަރީ ޕްރޮވައިޑަރ ސެޓިންގްސް ލޯޑްކުރުން ފެއިލްވެއްޖެ: ${error}`,
+      retry: 'އަލުން އުޅުން ކުރޭ',
+      loading: 'މެމަރީ ޕްރޮވައިޑަރ ސެޓިންގްސް ލޯޑްކުރަނީ...',
+      settingsTitle: label => `${label} settings`,
+      pillSet: label => `${label} set`,
+      pillUnset: label => `${label} not set`,
+      fullConfig: 'ފުލް ކޮންފިގް…'
     }
   },
   skills: {
@@ -2245,7 +2246,7 @@ ${mode} ޑިފޯލްޓް ދެމެހެއްޓުމަށް ހުސްކޮށް ދޫކޮ�
     folder: 'ފޮލްޑަރް…',
     images: 'އިމޭޖްސް…',
     pasteImage: 'އިމޭޖް ޖައްސައިވި',
-    url: 'URL…',
+    url: 'ޔޫއާރްއެލް…',
     promptSnippets: 'ޕްރޮމ޵ްޓް ސްނިޕެޓްސް…',
     tipPre: 'އެއްސައްޕް: ޓައިޕް',
     tipPost: 'ފައިލްގެ އިންލާއިން ރެފެރެންސް ކުރައްވައިވަސް.',

@@ -501,7 +501,7 @@ export const sg = defineLocale({
         chat: 'Lisolo & ndondo',
         connect: 'Accès & clés',
         behavior: 'Comportement',
-        surface: 'Lê tî ndo',
+        surface: 'Interfase',
         system: 'Système'
       },
       appearanceViews: {

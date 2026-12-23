@@ -602,7 +602,7 @@ export const rn = defineLocale({
       moaDesc:
         "Itegura intumbero z'amajwi abizwa n'izina zigaragara nk'imodoka muri provider ya Mixture of Agents. Ibyunzi ni imodoka ikora — ikora igice cyose cy'ijyambere ry'ibikoresho, na igiciro kinini cy'ikoresho gishyikirizwa provider yayo.",
       staleAux: (count, names, provider) =>
-        `${count} igikorwa gifasha${count === 1 ? '' : 's'} (${names}) kiracakoreshwa kuri ${provider}, atari moderi yawe nyamukuru.`,
+        `${count} umukoro w'inyongera${count === 1 ? '' : 's'} (${names}) uracyakorera kuri ${provider}, atari modeli yawe nyamukuru.`,
       otherProviders: 'abandi ba provider',
       setDefault: "Shyiramo nk'akagenzwe",
       addPreset: 'Ongero intumbero',
@@ -949,7 +949,7 @@ export const rn = defineLocale({
       tryAgain: 'Ongera ugerageze'
     },
     memoryProvider: {
-      loadFailed: error => `Igenamiterere ry'utanga memori ntiryashoboye gupakurwa: ${error}`,
+      loadFailed: error => `Igenamiterere ry'utanga uburyo bwo kwibuka ntirashoboye gupakurwa: ${error}`,
       retry: 'Ongera ugerageze',
       loading: "Ibyumetero by'umuhanda w'ububiko birakira...",
       settingsTitle: label => `Igenamiterere rya ${label}`,
@@ -1101,7 +1101,7 @@ export const rn = defineLocale({
     emptyDesc: "Ku OpenAmer akubaka ubushobozi n'ubumemo bwa akazi, byagaragara hano.",
     share: 'Gushikiranya ikarita',
     shareHint:
-      "Kopa kode kugira ngo usangize iyi ikarita, canke womeke iyindi kugira ngo uyifungure. Irimwo gusa imiterere yayo, ntiririmwo ubwibuke bwawe canke inyandiko y'ubuhanga bwawe.",
+      "Koporora kode kugira ngo usangize iyi ikarita, canke womeke iyindi kugira ngo uyikure. Irimwo gusa imiterere, si ivyo wibuka canke inyandiko y'ubuhanga.",
     shareTitle: 'Kwinjira / k exporting ikarita',
     sharePlaceholder: "Metera kode y'ikarita…",
     copy: "Koporora kode y'ikarita",
@@ -1397,7 +1397,7 @@ export const rn = defineLocale({
       },
       SLACK_BOT_TOKEN: {
         label: "Token y'bot ya Slack",
-        help: 'Koresha tokeni ya boti iri muri OAuth & Permissions nyuma yo gushiramwo porogaramu yawe ya Slack.',
+        help: 'Koresha token ya bot yo mu OAuth & Permissions nyuma yo gushiramwo porogaramu yawe ya Slack.',
         placeholder: "Shyiramo token y'bot ya Slack"
       },
       SLACK_APP_TOKEN: {
@@ -2678,7 +2678,7 @@ Siga ubusa kugira ngo ugumane ${mode} isanzwe.`,
     zoneEditorTitle: "Muhinduzi w'imizone",
     editorHintPre: 'Kanda kugabanya ·',
     editorHintPost:
-      ' ihindura umurongo · kurura unyuze mu turere kugira ngo uhuze · kurura impande zisangiwe kugira ngo uhindure ingano',
+      ' ihindura umurongo · kwegura unyuze mu duce kugira ngo uhuze · kwegura impande zisangiwe kugira ngo uhindure ingano',
     templateColumns: 'Amajyambu',
     templateRows: 'Imirongo',
     templateGrid: 'Imbaraga',

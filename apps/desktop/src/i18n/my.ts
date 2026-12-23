@@ -801,7 +801,7 @@ export const my = defineLocale({
       retry: 'ထပ်ကြိုးစားပါ',
       loading: 'မှတ်သားမှု ပေးသူဆက်တင်များ ဖွင့်နေသည်...',
       settingsTitle: label => `${label} ဆက်တင်များ`,
-      pillSet: label => `${label} သတ်မှတ်ထားသည်`,
+      pillSet: label => `${label} သတ်မှတ်ပြီး`,
       pillUnset: label => `${label} မသတ်မှတ်ထားပါ`,
       fullConfig: 'အပြည့်အစုံ ဆက်တင်များ…'
     }

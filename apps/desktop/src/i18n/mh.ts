@@ -526,7 +526,7 @@ export const mh = defineLocale({
       sshErrAuth:
         'SSH authentication emwi. Load key ke ssh-agent (ssh-add) eli IdentityFile ke ~/.ssh/config — OpenAmer aji run ssh non-interactively.',
       sshErrHostKey:
-        'Host key eo ear UJAK ālkin am̧ kar kōttar ilo iien eo lok. Lale bwe ekkar, innām kōm̧m̧an ssh-keygen -R <host> im bar kōttar.',
+        'Kien koa kajur e ja lap kajur-ko. Emlapke ko e kajur-ko, nea emwen, ka run ssh-keygen -R <host> ka emwen ko.',
       sshErrNotInstalled:
         'OpenAmer emwi install remote host. Install ke remote (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) eli set OpenAmer path.',
       sshErrPlatform:
@@ -806,9 +806,9 @@ export const mh = defineLocale({
         `${count} task auxiliary ${count === 1 ? '' : 's'} (${names}) ej run iakwe ${provider}, nat nno model main eo.`,
       otherProviders: 'provider nne nno',
       setDefault: 'Kōm̧m̧an default',
-      addPreset: 'Kōņaan preset',
-      addReference: 'Kōņaan model reference',
-      aggregator: 'Ri-kaōbōble'
+      addPreset: 'Kōmeddik preset',
+      addReference: 'Kōmeddik model in reference',
+      aggregator: 'Rikōjjo̧'
     },
     sessions: {
       archivedTitle: 'Iien ko kar kūrāāk',
@@ -1014,7 +1014,7 @@ export const mh = defineLocale({
       emptyTitle: 'Ejjeļo̧k endpoint in kōm̧m̧an',
       emptyDesc: 'Kōtōn̄e juon endpoint in jepaar OpenAI laḷ.',
       providerId: 'ID in provider',
-      endpointUrl: 'URL eo an endpoint',
+      endpointUrl: 'Jokkun URL',
       defaultModel: 'Mōdōl in default',
       apiKey: 'Kī API',
       useForNewChats: 'Kōjerbal n̄an kōnono kāāl',
@@ -1059,17 +1059,17 @@ export const mh = defineLocale({
       scheduled: 'Karon',
       downgrade: 'Kajik',
       backToBilling: 'Lok ñan kob',
-      plans: 'Peij ko',
+      plans: 'Pepe ko',
       noPlans: 'Wañe plan ñeje ñan change ñan rili.',
       tryAgain: 'Kajik tok'
     },
     memoryProvider: {
-      loadFailed: error => `Ear jab maron̄ kwaļo̧k setting ko an memory provider: ${error}`,
+      loadFailed: error => `Joñan in provider in keememej ear jab ļotak: ${error}`,
       retry: 'Kajik tok',
       loading: 'Loading settings in provider in memory...',
-      settingsTitle: label => `Setting ko an ${label}`,
-      pillSet: label => `${label} ekar kōm̧m̧an`,
-      pillUnset: label => `${label} ej jab kōm̧m̧an`,
+      settingsTitle: label => `${label} kōm̧m̧an ko`,
+      pillSet: label => `${label} kōm̧m̧an`,
+      pillUnset: label => `${label} jab kōm̧m̧an`,
       fullConfig: 'Config ñan full…'
     }
   },
@@ -1749,7 +1749,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       restartFailedMessage: 'OpenAmer eweinelaij restart server.',
       stillWorking:
         'OpenAmer emi kajiki tok, aban emi result restart emi men arrived. Server command emi men run wape.',
-      workspaceReloading: 'Ear ujak workspace, bar kōm̧m̧an preview.',
+      workspaceReloading: 'Ko workspace e ja lap, emwen ko preview.',
       moduleMimeDescription:
         'Module scripts emi served wrong MIME type. Weti emi static file server emi serve Vite/React app, tababwe emi project dev server.',
       unreachableDescription: 'Emi lap page.',
@@ -2307,7 +2307,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Style eo an jino',
-        help: 'm̧oktata, aolep, ak kōjjeek.'
+        help: 'kajur, inen, kein.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Iakwe all Discord users',
@@ -2356,7 +2356,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
         help: 'Iakwe. Komma-ik Slack user IDs.'
       },
       MATTERMOST_URL: {
-        label: 'URL eo an Server',
+        label: 'URL servers',
         placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {

@@ -623,7 +623,7 @@ export const ie = defineLocale({
       appearanceViews: {
         display: 'Avisation',
         language: 'Lingue',
-        pet: 'compañ',
+        pet: 'Compañon',
         theme: 'Tema'
       },
       modelViews: {
@@ -3314,7 +3314,7 @@ Lass vacui por conservar li ${mode} standard.`,
           'Nul caso es troppo petite'
         ],
         bodies: [
-          'Di me quo es rupt. Yo va leer li files, pulverar por printes, e lassar un diff sur li table ante li matine.',
+          'Di me quo es ruptet. Yo va leer li files, pulverisar por printas, e lassar un diff sur li table til li matine.',
           'Vu ha un bug. Je ha patience e un terminal. Nomina le caso e je laborara it usque quando it parla.',
           'Colla le stack trace, le suspect file, le alibi. Je lega inter le lineas e retorna con le veritate.',
           'Omne bug lassa un trace. Donne me le repo e un lead - je sequera it, patchara it, e closera le file.',

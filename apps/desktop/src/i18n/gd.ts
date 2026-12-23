@@ -536,11 +536,11 @@ export const gd = defineLocale({
         midnight: 'Gorm-lila domhainn le cinnte fuar',
         mono: 'Liath-ìomhar glan — minimal agus air an dùn',
         openamer: 'Neutraleach glainne le cinnte gorm OpenAmer',
-        'openamer-2026': 'Liath neùtair, gnìomhan dubh-char, compositor pill — an standard 2026',
-        slate: 'Gorm slate fuar — ùrsa fòcasach airson prògramachdairean'
+        'openamer-2026': 'Liath neodrach, gnìomhan faisg air dubh, sgrìobhaiche pill — an inbhe 2026',
+        slate: 'Gorm sglèata fionnar — cuspair luchd-leasachaidh le fòcas'
       },
-      themeSearchPlaceholder: 'Rannsaich na h-ùrsannan agad no VS Code Marketplace…',
-      themeMarketplaceTag: 'O VS Code Marketplace'
+      themeSearchPlaceholder: 'Lorg do chuspairean no VS Code Marketplace…',
+      themeMarketplaceTag: 'Bhon VS Code Marketplace'
     },
     about: {
       heading: 'Deasg OpenAmer',
@@ -890,14 +890,14 @@ export const gd = defineLocale({
         }
       },
       moaDesc:
-        'Cònaich roghainnean ainmeichte a nochdadh mar mhodalan fo sholair Mixture of Agents. Tha an t-aggregator na mhodol gnìomhach - tha e a’ ruith gach ceum de lùb an inneal agus tha a’ chosg chuid mòr de chosg an ruith air a chionn.',
+        "Dèan rèiteachadh air ro-shuidheachaidhean ainmichte a nochdas mar mhodalan fon t-solaraiche Mixture of Agents. Is e an t-agreagadair am modail gnìomhach - bidh e a' ruith gach ceum de lùb nan innealan agus tha a' mhòr-chuid de chosgais na ruith air a bileachadh don t-solaraiche aige.",
       staleAux: (count, names, provider) =>
-        `Tha ${count} gnìomh cuideachaidh ${count === 1 ? '' : 's'} (${names}) fhathast a’ ruith air ${provider}, chan e do phrìomh mhodal.`,
-      otherProviders: 'solair eile',
-      setDefault: 'Sotain bunaidh',
-      addPreset: 'Cuir roghainn ris',
-      addReference: 'Cuir modol iomraidh ris',
-      aggregator: 'T-aggregator'
+        `${count} gnìomh taice${count === 1 ? '' : 's'} (${names}) fhathast a' ruith air ${provider}, chan e am prìomh mhodail agad.`,
+      otherProviders: 'solaraichean eile',
+      setDefault: 'Suidhich mar bhun-roghainn',
+      addPreset: 'Cuir ro-shuidheachadh ris',
+      addReference: 'Cuir modail iomraidh ris',
+      aggregator: 'Agreagadair'
     },
     providers: {
       disconnectInTerminal: "Dì-cheangail (a' ruith àithne toirt air falbh san teirmineal)",
@@ -1108,12 +1108,12 @@ export const gd = defineLocale({
       tryAgain: 'Feuch ris a-rithist'
     },
     memoryProvider: {
-      loadFailed: error => `Dh’fhàillig luchdadh roghainnean an luchd-obair na cuimhne: ${error}`,
+      loadFailed: error => `Cha b' urrainn roghainnean solaraiche cuimhne a luchdadh: ${error}`,
       retry: 'Feuch ris a-rithist',
       loading: "A' luchdadh reiteachadh an t-solair cuimhne...",
-      settingsTitle: label => `Roghainnean ${label}`,
+      settingsTitle: label => `Suidheachaidhean ${label}`,
       pillSet: label => `${label} suidhichte`,
-      pillUnset: label => `${label} gun shuidheachadh`,
+      pillUnset: label => `${label} gun suidheachadh`,
       fullConfig: 'Còrrsamhla iomlan…'
     }
   },

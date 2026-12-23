@@ -696,7 +696,7 @@ export const la = defineLocale({
       modeTitle: 'Modus connexionis',
       localTitle: 'Porta localis',
       localDesc:
-        'Incipe systema posticum privatum OpenAmer in localhost. Hoc est praedefinitum et sine interrete operatur.',
+        'Incipe systema posterius OpenAmer privatum in localhost. Hoc est praedefinitum et sine rete operatur.',
       inheritTitle: 'Utere porta praedefinita',
       inheritDesc: 'Superpositionem huius profili elimina et utere connexione praedefinita.',
       remoteTitle: 'Porta remota',
@@ -2182,7 +2182,7 @@ Deixe em branco para manter o padrão do ${mode}.`,
       codeReview: {
         label: 'Recensio codicis',
         description:
-          'Recense mutationem praesentem pro regressionibus, casibus limitaneis omissis et probationibus absentibus.',
+          'Recense mutationem praesentem pro regressionibus, casibus extremis omissis, et probationibus absentibus.',
         text: 'Hanc recensionem quaeso ut regressions, errores et probationes desideratas invenias.'
       },
       implementationPlan: {

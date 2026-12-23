@@ -873,10 +873,10 @@ export const sn = defineLocale({
       tryAgain: 'Edza zvakare'
     },
     memoryProvider: {
-      loadFailed: error => `Marongero emupi wendangariro atadza kurodha: ${error}`,
+      loadFailed: error => `Kutadza kurodha marongero emupi wendangariro: ${error}`,
       retry: 'Edza zvakare',
       loading: 'Kurodha seta yememory provider...',
-      settingsTitle: label => `Marongero e${label}`,
+      settingsTitle: label => `Zvigadziriso zve ${label}`,
       pillSet: label => `${label} yakaiswa`,
       pillUnset: label => `${label} haina kuiswa`,
       fullConfig: 'Config yakakwana…'
@@ -1454,7 +1454,7 @@ export const sn = defineLocale({
       pull: 'Chikoma…',
       pydeps: 'Kupedza…',
       update: 'Kuvhura OpenAmer…',
-      rebuild: 'Kuvakazve app yedhesikopu…',
+      rebuild: 'Kuvakazve app yedesktop…',
       restart: 'Kutangazve OpenAmer…',
       done: 'Kuvhura kwapera',
       manual: 'Kuvhura mumaterminal',
@@ -3110,7 +3110,7 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
     yoloArmed: 'YOLO yagadzirira chat iyi',
     yoloOff: 'YOLO yadzimwa',
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} yesesheni ino`,
-    yoloTitle: 'Unongorarama kamwe chete',
+    yoloTitle: 'YOLO',
     yoloToggleFailed: 'Kutadza kuchinja YOLO',
     profileStatus: current =>
       `Purofaira: ${current}. Shandisa /profile <name> kana sarudzo ye"Sesheni itsva" kutanga chat mune imwe purofaira.`,

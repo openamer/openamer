@@ -1054,7 +1054,7 @@ export const am = defineLocale({
       tryAgain: 'እንደገና ሞክር'
     },
     memoryProvider: {
-      loadFailed: error => `የማስታወሻ አቅራቢ ቅንብሮች መጫን አልተቻለም፦ ${error}`,
+      loadFailed: error => `የማህደረ ትውስታ አቅራቢ ቅንብሮችን መጫን አልተቻለም፦ ${error}`,
       retry: 'እንደገና ሞክር',
       loading: 'የማስታወስ አቅራቢ ቅንብሮች በመጫን ላይ...',
       settingsTitle: label => `የ${label} ቅንብሮች`,

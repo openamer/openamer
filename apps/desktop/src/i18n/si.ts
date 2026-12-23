@@ -1077,7 +1077,7 @@ export const si = defineLocale({
       tryAgain: 'නැවත උත්සාහ කරන්න'
     },
     memoryProvider: {
-      loadFailed: error => `මතක සැපයුම්කරු සැකසුම් පූරණය කිරීම අසාර්ථක විය: ${error}`,
+      loadFailed: error => `මතක සපයන්නාගේ සැකසීම් පූරණය කිරීමට අසාර්ථක විය: ${error}`,
       retry: 'නැවත උත්සාහ කරන්න',
       loading: 'මතක සපයන්නා සැකසුම් පූර්ණය වෙමින්...',
       settingsTitle: label => `${label} සැකසුම්`,

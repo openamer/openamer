@@ -319,7 +319,7 @@ export const io = defineLocale({
       moaDesc:
         'Configurez preseti nominata qua aparas como modeli sub la provider Mixture of Agents. La agregatoro es la modelo agante — ita executa omne pašo del tool-loop e la plu multa parto del kosto del runo es fakturigata a lua provider.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliara tasko${count === 1 ? '' : 's'} (${names}) ankore exekutas sur ${provider}, ne sur vua chefa modelo.`,
+        `${count} auxiliara tasko${count === 1 ? '' : 's'} (${names}) ankore funcionas sur ${provider}, ne vua chefa modelo.`,
       otherProviders: 'altri provideri',
       setDefault: 'Fixa komo default',
       addPreset: 'Adjunge preset',
@@ -776,7 +776,7 @@ export const io = defineLocale({
       tryAgain: 'Probar di novo'
     },
     memoryProvider: {
-      loadFailed: error => `Parametri dil provizanto di memoro faliis kargar: ${error}`,
+      loadFailed: error => `Falis charjar la parametri di la provizanto di memoro: ${error}`,
       retry: 'Reprobar',
       loading: 'Loadanta la agordoj di la memoroprovizoro...',
       settingsTitle: label => `Agordi di ${label}`,
@@ -1673,7 +1673,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
       subagents: count => `${count} subagento${count === 1 ? '' : 's'}`,
       failed: count => `${count} faliis`,
       running: count => `${count} funcionanta`,
-      cron: 'Kron',
+      cron: 'Cron',
       openCron: 'Apertar cron-taski',
       webhooks: 'Ret-hokoj',
       openWebhooks: 'Apertar ret-hokoj',

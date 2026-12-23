@@ -875,12 +875,12 @@ export const sm = defineLocale({
       moaDesc:
         'Faʻatupu presets ua faʻaigoa e faʻaalia i se models i lalo o le provider Mixture of Agents. O le aggregator o le model e faʻaogolona - e faʻaogolona ia vaega uma o le tool loop ma o le tele o le tau o le run e faʻasina i lona provider.',
       staleAux: (count, names, provider) =>
-        `${count} galuega fesoasoani${count === 1 ? '' : 's'} (${names}) o lo'o tamoe pea i luga o ${provider}, ae le o lau fa'ata'ita'iga autu.`,
+        `${count} galuega fesoasoani${count === 1 ? '' : 's'} (${names}) o lo'o fa'atinoina pea i le ${provider}, ae le o lou fa'ata'ita'iga autu.`,
       otherProviders: 'providers o isi',
       setDefault: 'Faʻaoga e le aoga',
       addPreset: 'Faʻaopoʻo preset',
       addReference: 'Faʻaopoʻo model faʻamatala',
-      aggregator: "Fa'aputuga"
+      aggregator: "Fa'aputu"
     },
     providers: {
       connectAccount: 'Fesoʻai se account',
@@ -1083,12 +1083,12 @@ export const sm = defineLocale({
       tryAgain: "Fa'atau fo'i"
     },
     memoryProvider: {
-      loadFailed: error => `Ua le mafai ona uta fa'atulagaga o le tu'uina atu o le manatua: ${error}`,
+      loadFailed: error => `Ua le mafai ona uta fa'atulagaga a le tagata e tu'uina atu le manatua: ${error}`,
       retry: "Fa'atau fo'i",
       loading: "E fa'atau ana uta o fa'atonuga o le provider o le manatu...",
-      settingsTitle: label => `${label} fa'atonuga`,
-      pillSet: label => `${label} ua seti`,
-      pillUnset: label => `${label} e le'i seti`,
+      settingsTitle: label => `Fa'atulagaga ${label}`,
+      pillSet: label => `Ua seti ${label}`,
+      pillUnset: label => `E le'i seti ${label}`,
       fullConfig: "Fa'atonuga atoa…"
     }
   },
@@ -2477,11 +2477,11 @@ Tuu avanoa e faaaogā ai le tulaga masani o ${mode}.`,
       },
       gemini: {
         short: 'Model Gemini',
-        description: "Avanoa tuusa'o i fa'ata'ita'iga Google Gemini."
+        description: "Avanoa sa'o i fa'ata'ita'iga Google Gemini."
       },
       xai: {
         short: 'Model Grok',
-        description: "Avanoa tuusa'o i fa'ata'ita'iga xAI Grok."
+        description: "Avanoa sa'o i fa'ata'ita'iga xAI Grok."
       },
       local: {
         short: "fa'apea e le tagata lava",
@@ -2498,7 +2498,7 @@ Tuu avanoa e faaaogā ai le tulaga masani o ${mode}.`,
     reopenVerification: "Toe tatalo le itulau fa'amafina",
     copy: 'Kopi',
     defaultModel: 'Model taua',
-    freeTier: 'Tulaga fua',
+    freeTier: 'Tulaga e leai se totogi',
     free: 'Fiafree',
     change: 'Sui',
     startChatting: 'Amata',
@@ -3083,8 +3083,8 @@ Tuu avanoa e faaaogā ai le tulaga masani o ${mode}.`,
         actionQuoted: (action, value) => `${action} “${value}”`,
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
-        runningPrefixedTool: (prefix, action) => `O lo'o fa'agaoioia ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `O lo'o fa'agaoioia ${action.toLowerCase()}`
+        runningPrefixedTool: (prefix, action) => `O lo'o fa'agasolo ${prefix.toLowerCase()} ${action.toLowerCase()}`,
+        runningTool: action => `O lo'o fa'agasolo ${action.toLowerCase()}`
       }
     }
   },

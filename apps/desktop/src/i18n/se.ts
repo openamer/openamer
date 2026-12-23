@@ -185,7 +185,7 @@ export const se = defineLocale({
         }
       },
       moaDesc:
-        'Heaitta namahuvvon ovdalváljemiid, mat almmuhuvvojit mállelin Mixture of Agents -fálaldaga vuolde. Čoahkkanahtti lea doaibmi málle – dat jođuha juohke lávkki bargoneavvuloopas ja stuorámus oassi jođihanmáksus máksojuvvo dan fálaldahkii.',
+        'Konfigurer navnedi forhåndsinnstillinger som vises som modeller under Mixture of Agents-vevreren. Aggregatoren er handlingsmodellen – den kjører hvert trinn i verktøysløyfen, og mesteparten av kjørekostnaden faktureres til vevreren.',
       staleAux: (count, names, provider) =>
         `${count} auxiliary-task${count === 1 ? '' : 's'} (${names}) juoksuttuvvat vázálle ${provider}, eatnan gáspi modelas.`,
       otherProviders: 'bieru providerat',
@@ -2400,7 +2400,7 @@ Guđe guorus, vai ${mode} dábálašárvu geavahuvvo.`,
     soulSaved: 'SOUL.md vurkejuvvon',
     failedLoad: 'Profiillat eai lohkkon',
     failedDelete: 'Ii sáhttán sihkkot profiilla',
-    failedCopy: 'Ásahangohččuma máŋgen ii lihkostuvvan',
+    failedCopy: 'Klarte ikke å kopiere oppsettskommandoen',
     failedLoadSoul: 'Ii sáhttán lohkat SOUL.md',
     failedSaveSoul: 'Ii sáhttán vurket SOUL.md',
     failedCreate: 'Ii sáhttán ráhkadit profiilla',

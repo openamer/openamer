@@ -645,7 +645,7 @@ export const kg = defineLocale({
       moaDesc:
         "Configurez des préréglages nommés qui apparaissent comme modèles sous le fournisseur Mixture of Agents. L'agrégateur est le modèle actif - il exécute chaque étape de la boucle d'outils et la majeure partie du coût de l'exécution est facturée à son fournisseur.",
       staleAux: (count, names, provider) =>
-        `${count} kisalu ya kusadisa${count === 1 ? '' : 's'} (${names}) ke salama tii bubu na ${provider}, ve modelo na nge ya nene.`,
+        `${count} kisalu ya kusadisa${count === 1 ? '' : 's'} (${names}) ke salaka dyaka na ${provider}, ve na model ya nge ya ntete.`,
       otherProviders: "d'autres fournisseurs",
       setDefault: 'Définir par défaut',
       addPreset: 'Ajouter un préréglage',
@@ -1084,12 +1084,12 @@ export const kg = defineLocale({
       tryAgain: 'Jaribu tena'
     },
     memoryProvider: {
-      loadFailed: error => `Bituya ya mupesi ya luzabu me konda kutula: ${error}`,
+      loadFailed: error => `Kukotisa mabongisolo ya mupesi ya mazwelo kukonda kusala: ${error}`,
       retry: 'Rudia tena',
       loading: 'Inapakia mipangilio ya memory provider...',
-      settingsTitle: label => `Mabongiselo ya ${label}`,
-      pillSet: label => `${label} me tulama`,
-      pillUnset: label => `${label} me tulama ve`,
+      settingsTitle: label => `${label} mintindo`,
+      pillSet: label => `${label} yatulwa`,
+      pillUnset: label => `${label} yatulwa ve`,
       fullConfig: 'Mipangilio kamili…'
     }
   },

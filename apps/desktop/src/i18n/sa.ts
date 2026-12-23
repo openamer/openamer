@@ -729,7 +729,7 @@ export const sa = defineLocale({
         'OpenAmer दूरस्थ होस्ट पर स्थापित नहीं है। इसे वहाँ स्थापित करें (`curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh`) अथवा OpenAmer का पथ निर्धारित करें।',
       sshErrPlatform:
         'असमर्थित दूरस्थ प्लेटफ़ॉर्म। OpenAmer Desktop SSH मोड Linux, macOS और Windows दूरस्थ होस्टों का समर्थन करता है।',
-      sshErrTimeout: 'SSH-संयोजनस्य समयसीमा अतिक्रान्ता। होस्ट् अगम्यः अथवा सुप्तः स्यात्।',
+      sshErrTimeout: 'SSH connection timed out. The host may be unreachable or asleep.',
       sshErrUpdateRequired: 'Desktop SSH से संपर्क करने से पहले दूरस्थ होस्ट पर OpenAmer अद्यतन करें।',
       sshErrUnknown: 'SSH संपर्क विफल रहा।',
       profileConnection: profile =>
@@ -872,7 +872,7 @@ export const sa = defineLocale({
       moaDesc:
         'Mixture of Agents प्रदाता के अंतर्गत मॉडल के रूप में दिखने वाली नामित प्रीसेट कॉन्फ़िगर करें। एग्रीगेटर ही क्रियाशील मॉडल है — यह टूल लूप का हर चरण चलाता है और अधिकांश रन लागत उसके प्रदाता को बिल की जाती है।',
       staleAux: (count, names, provider) =>
-        `${count} सहायककार्य${count === 1 ? '' : 's'} (${names}) अद्यापि ${provider} इत्यस्मिन् चलति, न तु भवतः मुख्यमॉडल्।`,
+        `${count} सहायक-कार्यम्${count === 1 ? '' : 's'} (${names}) अद्यापि ${provider} इत्यस्मिन् चलति, न तु भवतः मुख्य-प्रतिरूपे।`,
       otherProviders: 'अन्य प्रदाता',
       setDefault: 'डिफ़ॉल्ट सेट करें',
       addPreset: 'प्रीसेट जोड़ें',
@@ -1076,12 +1076,12 @@ export const sa = defineLocale({
       tryAgain: 'पुनः प्रयास करें'
     },
     memoryProvider: {
-      loadFailed: error => `स्मृतिप्रदातृ-अभिविन्यासाः लोड् कर्तुं विफलाः: ${error}`,
+      loadFailed: error => `स्मृतिप्रदातृ-विन्यासाः लोड् कर्तुं विफलाः: ${error}`,
       retry: 'पुनः प्रयास करें',
       loading: 'मेमोरी प्रदाता सेटिंग्स लोड हो रही हैं...',
-      settingsTitle: label => `${label} सेटिङ्ग्`,
+      settingsTitle: label => `${label} विन्यासाः`,
       pillSet: label => `${label} निर्धारितम्`,
-      pillUnset: label => `${label} न निर्धारितम्`,
+      pillUnset: label => `${label} अनिर्धारितम्`,
       fullConfig: 'पूर्ण विन्यास…'
     }
   },
