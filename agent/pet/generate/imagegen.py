@@ -9,12 +9,18 @@ Reference grounding only works on providers that support it — currently OpenAI
 ``gpt-image-2`` (image edits) and Krea (style references). We resolve to one of
 those and surface a clear, actionable error otherwise rather than silently
 producing an ungrounded, drifting pet.
+
+A backend that answers 429 / 5xx / timeout does not end the run: :func:`generate`
+benches it for a short cooldown and retries the *same* call on the next healthy
+reference-capable backend. One busy vendor can stall a draft, not the pet.
 """
 
 from __future__ import annotations
 
 import logging
 import os
+import threading
+import time
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -35,6 +41,66 @@ _PROVIDER_LABELS: dict[str, str] = {
     "openai-codex": "OpenAI (Codex)",
     "krea": "Krea",
 }
+
+# ── transient-failure bench ───────────────────────────────────────────────
+# A hatch fans out up to 4 drafts and then ~8 row passes, all against whichever
+# backend ``resolve_provider`` picked. Without memory of "this one just said 429"
+# every single call pays for the same rejection before the failover kicks in. So
+# a provider that answers transiently is benched for a short window: resolution
+# and the failover chain both step around it until it expires.
+_COOLDOWN_S = 90.0
+_cooldown: dict[str, float] = {}
+_cooldown_lock = threading.Lock()
+
+# Substrings that mean "the backend is busy, not that the request is wrong". A
+# moderation refusal or a bad-parameter error must NOT fail over — another vendor
+# would refuse the same prompt, and we'd hide the real cause.
+_TRANSIENT_MARKERS = (
+    "rate limit",
+    "rate-limit",
+    "ratelimit",
+    "429",
+    "too many requests",
+    "overloaded",
+    "capacity",
+    "temporarily unavailable",
+    "internal server error",
+    "502",
+    "503",
+    "504",
+    "server error",
+    "timed out",
+    "timeout",
+    "connection reset",
+    "connection aborted",
+    "connection error",
+    "remote end closed",
+)
+
+
+def _cooling_down(name: str) -> bool:
+    """True while *name* is benched after a transient failure."""
+    with _cooldown_lock:
+        return _cooldown.get(name, 0.0) > time.monotonic()
+
+
+def _bench(name: str, seconds: float = _COOLDOWN_S) -> None:
+    """Take *name* out of rotation for *seconds*."""
+    with _cooldown_lock:
+        _cooldown[name] = time.monotonic() + max(0.0, seconds)
+
+
+def reset_cooldowns() -> None:
+    """Clear the bench. Test/QA hook — also useful after the user re-keys a
+    provider and wants it considered again without restarting the app."""
+    with _cooldown_lock:
+        _cooldown.clear()
+
+
+def _is_transient(error: str) -> bool:
+    """True when *error* reads as a busy/unreachable backend, not a bad request."""
+    lowered = (error or "").lower()
+    return any(marker in lowered for marker in _TRANSIENT_MARKERS)
 
 
 def _forced_provider_from_env() -> str | None:
@@ -105,10 +171,20 @@ def resolve_provider(*, require_references: bool = True, prefer: str | None = No
         active = None
     if active is not None:
         name = getattr(active, "name", "")
-        if name in _REF_CAPABLE and active.is_available():
+        if name in _REF_CAPABLE and active.is_available() and not _cooling_down(name):
             return SpriteProvider(name=name, provider=active, supports_references=True)
 
     # Any available reference-capable provider.
+    for name in _REF_CAPABLE:
+        if _cooling_down(name):
+            continue
+        provider = get_provider(name)
+        if provider is not None and provider.is_available():
+            return SpriteProvider(name=name, provider=provider, supports_references=True)
+
+    # Everything ref-capable is momentarily benched. A rate-limited backend is
+    # still a *configured* backend, so retry it rather than reporting a setup gap
+    # the user cannot act on.
     for name in _REF_CAPABLE:
         provider = get_provider(name)
         if provider is not None and provider.is_available():
@@ -155,6 +231,27 @@ def list_sprite_providers() -> list[dict]:
                 "default": name == default_name,
             }
         )
+    return out
+
+
+def _failover_candidates(sprite: SpriteProvider) -> list[SpriteProvider]:
+    """Healthy reference-capable backends that can stand in for *sprite*.
+
+    Every sprite row is grounded on the chosen base, so only providers from
+    :data:`_REF_CAPABLE` are eligible — a prompt-only backend would produce a
+    drifting second character rather than a stand-in. Providers inside their
+    cooldown window are skipped: they already told us to back off.
+    """
+    from agent.image_gen_registry import get_provider
+
+    out: list[SpriteProvider] = []
+    for name in _REF_CAPABLE:
+        if name == sprite.name or _cooling_down(name):
+            continue
+        provider = get_provider(name)
+        if provider is None or not provider.is_available():
+            continue
+        out.append(SpriteProvider(name=name, provider=provider, supports_references=True))
     return out
 
 
@@ -208,6 +305,17 @@ def generate(
 
     refs = [str(p) for p in (reference_images or [])]
 
+    # One busy backend must not sink the call. Keep the resolved provider first,
+    # then every other healthy reference-capable backend as a stand-in. If the
+    # head is already benched (a previous call in this hatch hit its 429), the
+    # healthy ones move ahead of it rather than paying for the rejection again.
+    queue = [sprite, *_failover_candidates(sprite)]
+    if _cooling_down(sprite.name):
+        queue = [c for c in queue if not _cooling_down(c.name)] + [
+            c for c in queue if _cooling_down(c.name)
+        ]
+    active: list[SpriteProvider] = [queue[0]]
+
     def _run(extra: dict) -> tuple[Path | None, str]:
         kwargs: dict = {"aspect_ratio": aspect_ratio, **extra}
         if refs:
@@ -217,7 +325,7 @@ def generate(
             kwargs["reference_images"] = refs
             kwargs["reference_image_urls"] = refs
         try:
-            result = sprite.provider.generate(prompt, **kwargs)
+            result = active[0].provider.generate(prompt, **kwargs)
         except Exception as exc:  # noqa: BLE001 - normalize provider crashes
             logger.debug("provider.generate crashed: %s", exc)
             return None, str(exc)
@@ -234,13 +342,38 @@ def generate(
     out: list[Path] = []
     last_error = ""
     allow_transparent = True
+    exhausted = False
     for _ in range(max(1, n)):
-        path, err = _run({"background": "transparent"} if allow_transparent else {})
-        # Model doesn't support the transparent flag → drop it for this and every
-        # remaining variant (no point re-probing a capability we just disproved).
-        if path is None and allow_transparent and _rejected_background(err):
-            allow_transparent = False
-            path, err = _run({})
+        if exhausted:
+            break
+        while True:
+            path, err = _run({"background": "transparent"} if allow_transparent else {})
+            # Model doesn't support the transparent flag → drop it for this and
+            # every remaining variant (no point re-probing a capability we just
+            # disproved).
+            if path is None and allow_transparent and _rejected_background(err):
+                allow_transparent = False
+                path, err = _run({})
+            # A bad request or a moderation refusal is NOT transient — another
+            # vendor would refuse the same prompt, so surface the real cause.
+            if path is not None or not _is_transient(err):
+                break
+            # Busy backend (429 / 5xx / timeout): bench it and retry this exact
+            # call on the next one.
+            benched = queue.pop(0)
+            _bench(benched.name)
+            if not queue:
+                # Every candidate just refused. Further variants would only
+                # collect the same 429s, so stop here and surface this error.
+                exhausted = True
+                break
+            active[0] = queue[0]
+            logger.warning(
+                "pet image: %s unavailable (%s) — retrying on %s",
+                benched.name,
+                (err or "no reason").splitlines()[0][:140],
+                queue[0].name,
+            )
         if path is not None:
             out.append(path)
         else:
