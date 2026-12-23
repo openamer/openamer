@@ -1105,9 +1105,9 @@ export const dv = defineLocale({
       loadFailed: error => `މެމަރީ ޕްރޮވައިޑަރ ސެޓިންގްސް ލޯޑްކުރުން ފެއިލްވެއްޖެ: ${error}`,
       retry: 'އަލުން އުޅުން ކުރޭ',
       loading: 'މެމަރީ ޕްރޮވައިޑަރ ސެޓިންގްސް ލޯޑްކުރަނީ...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `${label} ސެޓިންގްސް`,
+      pillSet: label => `${label} ސެޓް`,
+      pillUnset: label => `${label} ސެޓް ނޮން`,
       fullConfig: 'ފުލް ކޮންފިގް…'
     }
   },

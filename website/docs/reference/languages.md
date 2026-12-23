@@ -68,7 +68,7 @@ Generated 2026-12-23 from the repository. RTL = right-to-left script.
 | `hy` | Հայերեն | Armenian | 95% | 97% | LTR |
 | `as` | অসমীয়া | Assamese | 95% | 75% | LTR |
 | `av` | Авар | Avaric | 94% | 90% | LTR |
-| `ae` | Avesta | Avestan | 94% | 97% | LTR |
+| `ae` | Avesta | Avestan | 94% | 63% | LTR |
 | `ay` | Aymar aru | Aymara | 93% | 87% | LTR |
 | `az` | Azərbaycan | Azerbaijani | 93% | 97% | LTR |
 | `bm` | Bamanankan | Bambara | 95% | 74% | LTR |

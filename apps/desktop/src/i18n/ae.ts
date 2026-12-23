@@ -511,7 +511,7 @@ export const ae = defineLocale({
       moaDesc:
         'Mazmōžani mōžan kūžak-ēži dāromi presetan dēža-ā, mōžan kērā dēža-ā. Aggregator kārākōža mōžan ast — tā tool loop-ēkā harva kārē dēža-ā, run kārē-ēkā ziyēi kārē kūžak-ēzi kūžak-ēkā bill dēža-ā.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} pe'sek${count === 1 ? '' : 's'} (${names}) no ${provider}-rā vāžirē, na tōy mādel-rā.`,
       otherProviders: 'dēži kūžak',
       setDefault: 'Dēfālt bā',
       addPreset: 'Preset dēža',

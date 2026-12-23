@@ -344,7 +344,7 @@ export const bo = defineLocale({
         display: 'སྟོན་ཁ་',
         language: 'སྐད་ཡོལ།',
         pet: 'གྲོགས་པོ།',
-        theme: 'Theme'
+        theme: 'བརྗིད་པ།'
       },
       modelViews: {
         main: 'གཙོ་མཁེན་དཔེ་མཚུན།',
@@ -884,7 +884,7 @@ export const bo = defineLocale({
       moaDesc:
         'མཚན་མིག་བཟོས་པའི་སྔོན་ཚུལ་བཟོ་བ་དང་ཚང་མཐུན་དུ་འགྲོ་བའི་མཚན་མིག་གི་ནང་དུ་སྟེན་ཡོད། མཉམ་སྒྲིག་གིས་ལས་ཀྱི་མཚན་མིག་ཡིན་པས་ལས་ཀྱི་འཁོར་ལོའི་ཡང་རྟགས་ཆེན་མོ་འདུག དེའི་སྤྱི་གཉེན་ལ་རྒྱུད་འཕྲུལ་གྱི་ཆེད་ཀྱིས་རྒྱུད་འཕྲུལ་ཡོད།',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} འབྲེལ་ལས་${count === 1 ? '' : 's'} (${names}) ${provider} ལ་ཡང་རུང་བ་ཡོད། ཁྱོད་ཀྱི་གཙོ་མོའི་མོདེལ་ལ་མ་ཡོད།`,
       otherProviders: 'གཞན་སྤྱི་གཉེན་ཁང་།',
       setDefault: 'སྔོན་དུ་བསྒྲུབ་ཅིག་ཏུ་བཀོད།',
       addPreset: 'སྔོན་ཚུལ་བསྣན་དུ་བཞག',
@@ -1061,8 +1061,8 @@ export const bo = defineLocale({
       action: 'OpenAmer ཕྱིར་འཐེབས།',
       guiTitle: 'Chat GUI ཁོ་ན་ཕྱིར་འཐེབས།',
       guiDesc: 'Desktop app འདི་ཕྱིར་འཐེབས། OpenAmer agent དང་ configuration དེ་ཉིད་  conversación ཚང་མ་འདུག',
-      guiConsequence: 'the desktop Chat GUI (this app and its data)',
-      liteTitle: 'Uninstall GUI + agent, keep my data',
+      guiConsequence: 'Desktop Chat GUI (འདི་ app དང་དེའི་གནས་ཚུལ།)',
+      liteTitle: 'GUI + agent ཕྱིར་འཐེལ། གནས་ཚུལ་ཉར་བ།',
       liteDesc: 'Remove the app and the OpenAmer agent, but keep config, chats, and secrets for a future reinstall.',
       liteConsequence: 'the Chat GUI and the OpenAmer agent (config, chats, and secrets are kept)',
       fullTitle: 'ཚང་མ་ཕྱིར་འཐེབས།',
@@ -1944,7 +1944,7 @@ ${mode} ཡི་སོར་བཞག་རྒྱུན་འཁྱོངས་
       'every-15-minutes': 'སྐར་མ་བཅོ་ལྔ་རེར',
       custom: 'Cron ཡིག་ཚདདང་རང་བཞིན་སྐད'
     },
-    dayFallback: value => `day ${value}`,
+    dayFallback: value => `ཉིན་ ${value}`,
     everyDayAt: time => `ཉིན་ལྟར་ ${time} ལ།`,
     weekdaysAt: time => `ལས་ཉིན་རེར་ ${time} ལ།`,
     everyDayOfWeekAt: (day, time) => `${day} རེའི་ ${time} ལ།`,
