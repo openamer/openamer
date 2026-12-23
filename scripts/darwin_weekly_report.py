@@ -100,6 +100,49 @@ def build_weekly() -> str:
     return "\n".join(lines)
 
 
+TITLE_PREFIX = "🧬 Darwin Weekly Report - "
+
+
+def close_superseded(keep_number: int) -> list:
+    """Close earlier open weekly reports so the tracker shows one open issue.
+
+    Every failure is printed and swallowed: the report is already posted at
+    this point and a failed close must not turn into a failed run.
+    """
+    r = subprocess.run(
+        ["gh", "issue", "list", "--repo", "openamer/openamer",
+         "--state", "open", "--limit", "50",
+         "--search", 'in:title "Darwin Weekly Report"',
+         "--json", "number,title"],
+        capture_output=True, text=True, cwd=str(REPO))
+    if r.returncode != 0:
+        print(f"superseded lookup failed: {(r.stderr or '').strip()[:120]}")
+        return []
+    try:
+        candidates = json.loads(r.stdout or "[]")
+    except Exception:
+        return []
+    closed = []
+    for it in candidates:
+        num = it.get("number")
+        if not isinstance(num, int) or num == keep_number:
+            continue
+        if not str(it.get("title") or "").startswith(TITLE_PREFIX):
+            continue
+        c = subprocess.run(
+            ["gh", "issue", "close", str(num),
+             "--repo", "openamer/openamer",
+             "--comment",
+             f"Superseded by #{keep_number} — the weekly series keeps only "
+             f"the newest report open."],
+            capture_output=True, text=True, cwd=str(REPO))
+        if c.returncode == 0:
+            closed.append(num)
+        else:
+            print(f"could not close #{num}: {(c.stderr or '').strip()[:120]}")
+    return closed
+
+
 def main():
     report = build_weekly()
     WEEKLY_FILE.parent.mkdir(parents=True, exist_ok=True)
@@ -109,12 +152,19 @@ def main():
         r = subprocess.run(
             ["gh", "issue", "create",
              "--repo", "openamer/openamer",
-             "--title", f"🧬 Darwin Weekly Report - "
+             "--title", f"{TITLE_PREFIX}"
                         f"{datetime.now(timezone.utc).strftime('%Y-%W')}",
              "--body-file", str(WEEKLY_FILE)],
             capture_output=True, text=True, cwd=str(REPO))
         if r.returncode == 0:
-            print(f"posted: {r.stdout.strip()}")
+            url = r.stdout.strip()
+            print(f"posted: {url}")
+            tail = url.rstrip("/").rsplit("/", 1)[-1]
+            if tail.isdigit():
+                closed = close_superseded(int(tail))
+                if closed:
+                    print("closed superseded: "
+                          + ", ".join(f"#{n}" for n in closed))
             return
         # graceful fallback: gh may be missing or unauthenticated - the report
         # file itself is the artifact; queue it so nothing is lost
