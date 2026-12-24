@@ -49,7 +49,7 @@ def cmd_open(company, today=None):
     today = today or date.today().isoformat()
     rows = []
     for tid, t in sorted(_tasks(sp, company).items()):
-        if float(t.get("amount") or 0) <= 0 or t["status"] == "done":
+        if float(t.get("amount") or 0) <= 0 or t["status"] in ("done", "rejected"):
             continue
         d = _overdue(t, today)
         rows.append((tid, t, d))
@@ -66,7 +66,7 @@ def cmd_aging(company, today=None):
     sums = {b: 0.0 for b in BUCKETS}
     counts = {b: 0 for b in BUCKETS}
     for tid, t in sorted(_tasks(sp, company).items()):
-        if float(t.get("amount") or 0) <= 0 or t["status"] == "done":
+        if float(t.get("amount") or 0) <= 0 or t["status"] in ("done", "rejected"):
             continue
         d = _overdue(t, today)
         if d is None:
@@ -95,6 +95,13 @@ def cmd_dunning(company, tid, level, today=None):
     if float(t.get("amount") or 0) <= 0:
         print("task %s carries no amount - nothing to dun" % tid)
         return 2
+    if t.get("status") in ("done", "rejected"):
+        print("task %s is %s - nothing to dun" % (tid, t["status"]))
+        return 7
+    if t.get("status") != "approved":
+        print("REFUSED: task %s is %s - only an approved invoice can be dunned"
+              % (tid, t.get("status")))
+        return 7
     nid = "MAHN-%s-L%d" % (tid, level)
     if nid in ts:
         print("already drafted: " + nid)

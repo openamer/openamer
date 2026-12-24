@@ -45,7 +45,10 @@ python $B dunning ./firma MAIL-e5 2 2026-12-22
 
 ## usage
 
-- `open` lists amount-carrying tasks that are not done, with `due` or `OVERDUE Nd`.
+- `open` lists amount-carrying tasks that are neither `done` nor `rejected`, with
+  `due` or `OVERDUE Nd`. `company.py done <dir> <task> --by <role> --ref <beleg>`
+  is what removes a paid invoice from the list - a closed task leaves `open` and
+  `aging` at once.
 - `aging` puts them in `current` (not yet due), `1-14`, `15-30`, `31+` and sums
   count plus amount per bucket.
 - `dunning <task> 1` writes `dunning/MAHN-<task>-L1.txt` and creates that task with
@@ -53,12 +56,17 @@ python $B dunning ./firma MAIL-e5 2 2026-12-22
 - Level 2 refuses (exit 6) until level 1 exists for the same task; a second call
   for the same level refuses with exit 5.
 - `tasks` without an amount or without `due` are ignored by aging.
+- Only an `approved` invoice can be dunned: a `pending_approval` one has no
+  decision yet, and a `done`/`rejected` one is off the books (exit 7).
 
 ## verification
 
 - `aging` after one 21-day-overdue invoice -> `15-30  1 items`.
 - A dunning task must be `pending_approval` and approve only from another role.
 - `dunning <task> 2` before level 1 -> exit 6; repeated level 1 -> exit 5.
+- `dunning` on a `done` task or on a `pending_approval` invoice -> exit 7.
+- `aging` before and after `company.py done <dir> <task>` must lose that item's
+  amount from its bucket.
 - `company.py audit ./firma` still prints `chain OK`.
 
 ## pitfalls
@@ -77,7 +85,8 @@ python $B dunning ./firma MAIL-e5 2 2026-12-22
 | `unknown task` | typo or the task was created by another pack | `company.py list ./firma` |
 | `already drafted` (exit 5) | that level exists | approve or drop the existing one |
 | `level 2 needs MAHN-...-L1 first` | escalation out of order | run level 1 first |
-| aging empty | no `due` on the tasks | set it via triage or `company.py task --due` |
+| aging empty | no `due` on the tasks, or every item was closed with `done` | set `--due` via triage or `company.py task --due` |
+| `nothing to dun` (exit 7) | task is `done`/`rejected`, or still `pending_approval` | approve it first, or accept it is off the books |
 
 ## Exit criteria
 
