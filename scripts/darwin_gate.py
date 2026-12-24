@@ -200,6 +200,72 @@ def ask_openrouter(prompt: str, system: str = "") -> tuple[bool, str]:
         return False, str(e)[:300]
 
 
+def _load_model_config():
+    """The sibling provider chain, or ``None`` when it is not installed.
+
+    Deliberately a lazy function instead of a module-level import:
+    ``scripts/training/model_config.py`` is not present in every deployment (a
+    bare cron checkout carries only what its job needs), and a hard import
+    would turn "no chain here" into an ImportError while this module is being
+    imported -- the same silent-loss shape as the 2026-12-09 incident, only
+    louder. A caller must be able to degrade to the primary's error text.
+    """
+    try:
+        training = str(REPO / "scripts" / "training")
+        if training not in sys.path:
+            sys.path.insert(0, training)
+        import model_config
+    except Exception:
+        return None
+    return model_config
+
+
+def ask_brain(prompt: str, system: str = "") -> tuple[bool, str, str]:
+    """Ask the gate's brain; fall through to the configured chain if it dies.
+
+    Returns ``(ok, text, model)`` where ``model`` names what actually answered
+    (``provider/model`` for the chain, ``GATE_MODEL`` for the primary) so a
+    verdict is never attributed to a model that did not produce it.
+
+    Measured 2026-12-09: this gate asked OpenRouter only. The account ran out
+    of credit, every call came back "HTTP Error 402: Payment Required", and 101
+    of 101 evolution ticks completed with zero approved and zero rejected while
+    the cron row still said ``ok``. A full day of evolution was lost silently.
+    A dead primary must cascade, and when both rungs are down the caller has to
+    see BOTH errors -- otherwise one provider's text is the only evidence.
+    """
+    ok, text = ask_openrouter(prompt, system)
+    if ok:
+        return True, text, GATE_MODEL
+
+    messages = []
+    if system:
+        messages.append({"role": "system", "content": system})
+    messages.append({"role": "user", "content": prompt})
+
+    chain = _load_model_config()
+    if chain is None:
+        # No chain installed: the primary's own error is the whole truth.
+        return False, text, ""
+
+    try:
+        reply = chain.chat_default(messages, max_tokens=2000)
+    except Exception as exc:
+        return False, f"{text} | fallback failed: {exc}"[:600], ""
+    reply = (reply or "").strip()
+    if not reply:
+        return False, f"{text} | fallback returned an empty reply"[:600], ""
+
+    try:
+        meta = chain.last_call_meta() or {}
+    except Exception:
+        meta = {}
+    model = "/".join(
+        str(part) for part in (meta.get("provider"), meta.get("model")) if part
+    )
+    return True, reply, model or GATE_MODEL
+
+
 VERDICTS = ("APPROVE", "REJECT", "NEEDS_MORE_INFO")
 
 
@@ -337,7 +403,7 @@ Decision criteria:
 - REJECT if: dangerous, unnecessary, poorly described, or too broad
 - NEEDS_MORE_INFO if: the proposal has merit but lacks detail"""
 
-    ok, response = ask_openrouter(prompt, system)
+    ok, response, answered_by = ask_brain(prompt, system)
     if not ok:
         return {
             "status": "ERROR", "reason": response,
@@ -351,7 +417,7 @@ Decision criteria:
         "status": decision, "reason": reason,
         "worker": worker, "action": action,
         "description": description[:200], "when": _now(),
-        "evaluated_by": GATE_MODEL,
+        "evaluated_by": answered_by or GATE_MODEL,
     }
 
 

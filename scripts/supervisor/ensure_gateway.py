@@ -64,7 +64,57 @@ STATE = os.path.join(HOME, "gateway_state.json")
 # is why the watchdog reported "stale heartbeat, but 1 process is running" for
 # 76 minutes and then stopped acting on it at all.
 HEARTBEAT = os.path.join(HOME, "state", "gateway.heartbeat")
-VENV_PY = os.path.join(HOME, "openamer-agent", "venv", "Scripts", "python.exe")
+AGENT_ROOT = os.path.join(HOME, "openamer-agent")
+VENV_PY = os.path.join(AGENT_ROOT, "venv", "Scripts", "python.exe")
+VENV_SITE = os.path.join(AGENT_ROOT, "venv", "Lib", "site-packages")
+
+
+def _base_interpreter() -> str | None:
+    """The uv CPython this venv was built from (from pyvenv.cfg `home`).
+
+    Why (measured 2026-12-24 20:43): closing the Desktop app runs
+    killOtherOpenAmerProcesses(), which tree-kills EVERY process whose command
+    line contains the install root (`...\\openamer-agent`). A gateway started
+    through the venv shim carries that path, so a plain window close reaped the
+    cron host -- ticker froze at 20:43:48 and 102 jobs stopped firing. The base
+    interpreter's path (`...\\uv\\python\\cpython-3.11...`) does not contain the
+    install root, so a gateway started on it survives that purge. Same CPython
+    (3.11) as the venv; dependencies arrive via PYTHONPATH.
+    """
+    cfg = os.path.join(AGENT_ROOT, "venv", "pyvenv.cfg")
+    try:
+        with open(cfg, "r", encoding="utf-8", errors="replace") as fh:
+            for line in fh:
+                key, _, value = line.partition("=")
+                if key.strip() == "home":
+                    cand = os.path.join(value.strip(), "python.exe")
+                    if os.path.isfile(cand):
+                        return cand
+    except OSError:
+        return None
+    return None
+
+
+def _gateway_launch() -> tuple[list[str], dict]:
+    """Interpreter + argv + env for the gateway, purge-proof.
+
+    Prefers the base interpreter with PYTHONPATH pointing at the agent tree and
+    its site-packages, so the started process's command line is free of the
+    install root; falls back to the venv interpreter when pyvenv.cfg is
+    unreadable (better a reapable gateway than none).
+    """
+    env = dict(os.environ)
+    env["OPENAMER_HOME"] = HOME
+    env.setdefault("PYTHONIOENCODING", "utf-8")
+    base = _base_interpreter()
+    if base:
+        parts = [AGENT_ROOT, VENV_SITE] if os.path.isdir(VENV_SITE) else [AGENT_ROOT]
+        existing = env.get("PYTHONPATH")
+        if existing:
+            parts.append(existing)
+        env["PYTHONPATH"] = os.pathsep.join(parts)
+        return [base, "-m", "openamer_cli.main", "gateway", "run"], env
+    return [VENV_PY, "-m", "openamer_cli.main", "gateway", "run"], env
 HEARTBEAT_MAX_AGE = 180.0
 # The full start vector, not the loose words "gateway run": pytest workers whose
 # tests start a gateway carry the loose form and were counted as live gateways
@@ -142,13 +192,14 @@ def heartbeat_age() -> float | None:
 
 
 def start_gateway() -> int:
-    env = dict(os.environ)
-    env["OPENAMER_HOME"] = HOME
-    env.setdefault("PYTHONIOENCODING", "utf-8")
     # Driven through the module, not the console shim: the shim is exactly what
-    # breaks when the venv loses its interpreter.
+    # breaks when the venv loses its interpreter. _gateway_launch() picks an
+    # interpreter whose command line does NOT contain the install root, so the
+    # Desktop app's quit-time purge cannot reap this gateway (see
+    # _base_interpreter docstring).
+    argv, env = _gateway_launch()
     proc = subprocess.Popen(
-        [VENV_PY, "-m", "openamer_cli.main", "gateway", "run"],
+        argv,
         cwd=HOME,
         env=env,
         creationflags=getattr(subprocess, "DETACHED_PROCESS", 0)

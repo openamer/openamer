@@ -32,6 +32,40 @@ import { execFileSync } from 'node:child_process'
 export interface OpenAmerProcessInfo {
   pid: number
   parentPid: number
+  /** Full command line, when the enumerator can supply one. */
+  commandLine?: string
+}
+
+/**
+ * Processes a desktop quit must never reap.
+ *
+ * Measured 2026-12-24 20:43 local: closing the app froze the cron ticker (102
+ * active jobs stopped firing) and killed a running interactive agent session,
+ * because the purge reaps every process whose command line contains the install
+ * root and both carry that path. They are USERS of the install, not leftovers
+ * that lock it — the updater stops them itself when it needs the tree.
+ */
+const PROTECTED_COMMAND_MARKERS = ['gateway run', 'openamer_cli.main gateway']
+
+export function isProtectedOpenAmerProcess(info: OpenAmerProcessInfo): boolean {
+  const cmd = (info.commandLine || '').trim()
+
+  if (!cmd) {
+    return false
+  }
+
+  const lower = cmd.toLowerCase()
+
+  if (PROTECTED_COMMAND_MARKERS.some(marker => lower.includes(marker))) {
+    return true
+  }
+
+  // A bare launcher with no arguments is an interactive CLI agent session a
+  // human started. Measured shape on this install (2026-12-24):
+  //   "…\venv\Scripts\python.exe" "…\venv\Scripts\openamer.exe"
+  // i.e. the venv shim wrapping the console entry point, no args after it. A
+  // leftover shim always has the app as its child and cannot linger alone.
+  return /openamer\.exe"?$/i.test(cmd) && !/\s--?\w/.test(cmd.slice(cmd.toLowerCase().lastIndexOf('openamer.exe')))
 }
 
 export interface KillOpenAmerProcessesDeps {
@@ -60,7 +94,10 @@ export function listOpenAmerProcessesViaPowerShell(
 ): OpenAmerProcessInfo[] {
   const script = [
     '$root = $env:OPENAMER_KILL_ROOT',
-    'Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -and $_.CommandLine.Contains($root) } | ForEach-Object { "{0}:{1}" -f $_.ProcessId, $_.ParentProcessId }'
+    // The command line is emitted base64-encoded: it can contain spaces, quotes
+    // and colons, and the caller needs it verbatim to protect live gateway /
+    // interactive-session processes from the purge.
+    'Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -and $_.CommandLine.Contains($root) } | ForEach-Object { "{0}:{1}:{2}" -f $_.ProcessId, $_.ParentProcessId, [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($_.CommandLine)) }'
   ].join('; ')
 
   let out = ''
@@ -88,11 +125,23 @@ export function listOpenAmerProcessesViaPowerShell(
 
   for (const line of out.split(/\r?\n/)) {
     const trimmed = line.trim()
-    const match = /^(\d+):(\d+)$/.exec(trimmed)
+    const match = /^(\d+):(\d+)(?::([A-Za-z0-9+/=]*))?$/.exec(trimmed)
 
-    if (match) {
-      result.push({ pid: Number(match[1]), parentPid: Number(match[2]) })
+    if (!match) {
+      continue
     }
+
+    const info: OpenAmerProcessInfo = { pid: Number(match[1]), parentPid: Number(match[2]) }
+
+    if (match[3]) {
+      try {
+        info.commandLine = Buffer.from(match[3], 'base64').toString('utf8')
+      } catch {
+        info.commandLine = ''
+      }
+    }
+
+    result.push(info)
   }
 
   return result
@@ -171,6 +220,14 @@ export function killOtherOpenAmerProcesses(installRoot: string, deps: KillOpenAm
     // once the app quits, and tree-killing them would reap the app
     // mid-before-quit.
     if (info.pid === selfPid || ancestors.has(info.pid)) {
+      continue
+    }
+
+    // Skip live gateway / interactive-session processes: they use the install,
+    // they do not lock it against the updater. Reaping them on every window
+    // close is what froze the cron ticker and killed running sessions
+    // (measured 2026-12-24 20:43).
+    if (isProtectedOpenAmerProcess(info)) {
       continue
     }
 

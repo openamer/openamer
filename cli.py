@@ -5775,6 +5775,14 @@ class OpenAmerCLI(CLIAgentSetupMixin, CLICommandsMixin, CLIBillingMixin):
                     ("class:status-bar-dim", " │"),
                 ]
 
+            # Key hints, dim and last: they appear only where the facts leave
+            # room, so a narrow terminal loses the hints, never the model/ctx.
+            _hints = "esc · ctrl+p · ctrl+c"
+            _used = sum(self._status_bar_display_width(t) for _, t in frags)
+            if width - _used >= self._status_bar_display_width(_hints) + 3:
+                frags.append(("class:status-bar-dim", " │ "))
+                frags.append(("class:status-bar-dim", _hints))
+
             total_width = sum(self._status_bar_display_width(text) for _, text in frags)
             if total_width > width:
                 plain_text = "".join(text for _, text in frags)
@@ -6745,15 +6753,15 @@ class OpenAmerCLI(CLIAgentSetupMixin, CLICommandsMixin, CLIBillingMixin):
             cwd = os.getenv("TERMINAL_CWD", os.getcwd())
             
             # Build and display the banner
-            build_welcome_banner(
-                console=self.console,
+            from openamer_cli import splash_view
+            from openamer_cli.banner import format_banner_version_label
+            splash_view.render(
+                self.console,
                 model=self.model,
-                cwd=cwd,
-                tools=tools,
-                enabled_toolsets=self.enabled_toolsets,
-                session_id=self.session_id,
-                context_length=ctx_len,
                 provider=self.provider,
+                ctx=ctx_len,
+                tools_count=len(tools) if tools else None,
+                version=format_banner_version_label(),
             )
         
         # Tool discovery is intentionally deferred on the Termux bare prompt
@@ -9297,15 +9305,15 @@ class OpenAmerCLI(CLIAgentSetupMixin, CLICommandsMixin, CLIBillingMixin):
                     ctx_len = None
                     if hasattr(self, 'agent') and self.agent and hasattr(self.agent, 'context_compressor'):
                         ctx_len = self.agent.context_compressor.context_length
-                    build_welcome_banner(
-                        console=cc,
+                    from openamer_cli import splash_view
+                    from openamer_cli.banner import format_banner_version_label
+                    splash_view.render(
+                        cc,
                         model=self.model,
-                        cwd=cwd,
-                        tools=tools,
-                        enabled_toolsets=self.enabled_toolsets,
-                        session_id=self.session_id,
-                        context_length=ctx_len,
                         provider=self.provider,
+                        ctx=ctx_len,
+                        tools_count=len(tools) if tools else None,
+                        version=format_banner_version_label(),
                     )
                 _cprint("  ✨ (◕‿◕)✨ Fresh start! Screen cleared and conversation reset.\n")
                 # Show a random tip on new session

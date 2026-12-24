@@ -925,6 +925,13 @@ def _render_inline_unified_diff(diff: str) -> list[str]:
     rendered: list[str] = []
     from_file = None
     to_file = None
+    old_no = new_no = 0
+
+    def _gutter(old: int | None, new: int | None) -> str:
+        """Two-column gutter, Codex-style: which line moved on which side."""
+        left = f"{old:>4}" if old else "    "
+        right = f"{new:>4}" if new else "    "
+        return f"{_diff_dim()}{left} │ {right} │ {_ANSI_RESET}"
 
     for raw_line in diff.splitlines():
         if raw_line.startswith("--- "):
@@ -936,16 +943,23 @@ def _render_inline_unified_diff(diff: str) -> list[str]:
                 rendered.append(f"{_diff_file()}{from_file or 'a/?'} → {to_file or 'b/?'}{_ANSI_RESET}")
             continue
         if raw_line.startswith("@@"):
+            m = re.match(r"@@ -(\d+)(?:,\d+)? \+(\d+)(?:,\d+)? @@", raw_line)
+            if m:
+                old_no, new_no = int(m.group(1)), int(m.group(2))
             rendered.append(f"{_diff_hunk()}{raw_line}{_ANSI_RESET}")
             continue
         if raw_line.startswith("-"):
-            rendered.append(f"{_diff_minus()}{raw_line}{_ANSI_RESET}")
+            rendered.append(f"{_gutter(old_no, None)}{_diff_minus()}{raw_line[1:]}{_ANSI_RESET}")
+            old_no += 1
             continue
         if raw_line.startswith("+"):
-            rendered.append(f"{_diff_plus()}{raw_line}{_ANSI_RESET}")
+            rendered.append(f"{_gutter(None, new_no)}{_diff_plus()}{raw_line[1:]}{_ANSI_RESET}")
+            new_no += 1
             continue
         if raw_line.startswith(" "):
-            rendered.append(f"{_diff_dim()}{raw_line}{_ANSI_RESET}")
+            rendered.append(f"{_gutter(old_no, new_no)}{_diff_dim()}{raw_line[1:]}{_ANSI_RESET}")
+            old_no += 1
+            new_no += 1
             continue
         if raw_line:
             rendered.append(raw_line)
@@ -1377,7 +1391,12 @@ def _get_cute_tool_message(
         return ("..." + p[-(limit-3):]) if len(p) > limit else p
 
     def _wrap(line: str) -> str:
-        """Apply skin tool prefix and failure suffix."""
+        """Status glyph + skin prefix + failure suffix."""
+        # One glance must tell you whether the call worked. The todo/plan line
+        # carries its own task marks, so it gets no glyph.
+        glyph = "" if tool_name == "todo" else ("✗" if is_failure else "✓")
+        if glyph and line.startswith("┊"):
+            line = "┊" + glyph + line[1:]
         if skin_prefix != "┊":
             line = line.replace("┊", skin_prefix, 1)
         if not is_failure:
@@ -1509,7 +1528,10 @@ def _get_cute_tool_message(
     if tool_name == "execute_code":
         code = args.get("code", "")
         first_line = code.strip().split("\n")[0] if code.strip() else ""
-        return _wrap(f"┊ 🐍 exec      {_trunc(first_line, 35)}  {dur}")
+        # The brand mark, one cell wide. The snake and the old "OA" text made
+        # the padded verb drift (and the emoji is missing on minimal fonts);
+        # ◆ is the same mark the header carries.
+        return _wrap(f"┊ ◆ exec      {_trunc(first_line, 35)}  {dur}")
     if tool_name == "delegate_task":
         tasks = args.get("tasks")
         if tasks and isinstance(tasks, list):

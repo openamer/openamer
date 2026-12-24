@@ -534,6 +534,58 @@ def _display_toolset_name(toolset_name: str) -> str:
     )
 
 
+_AVAILABILITY_TTL_S = 600.0
+
+
+def _cached_tool_availability():
+    """Unavailable toolsets, served from cache with a background refresh.
+
+    Measured 2026-12-24: the welcome banner took 3.5 s to render, most of it in
+    ``check_tool_availability`` -- the first screen stayed black while optional
+    integrations probed the network. The verdict is display-only, so a cached
+    one renders at once and a stale one is refreshed in a daemon thread.
+    """
+    import json
+    import threading
+
+    # Resolve at call time so a patched checker (tests) is honoured, and bypass
+    # the cache whenever the checker is not the real one from model_tools.
+    import model_tools as _model_tools
+
+    check_fn = getattr(_model_tools, "check_tool_availability")
+    if getattr(check_fn, "__module__", "") != "model_tools":
+        return list(check_fn(quiet=True)[1])
+
+    path = os.path.join(get_openamer_home(), "cache", "tool_availability.json")
+
+    def _read():
+        try:
+            with open(path, encoding="utf-8") as fh:
+                data = json.load(fh)
+            return list(data.get("unavailable") or []), float(data.get("ts") or 0)
+        except Exception:
+            return None, 0.0
+
+    def _refresh():
+        try:
+            _, unavailable = check_fn(quiet=True)
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            tmp = path + ".tmp"
+            with open(tmp, "w", encoding="utf-8") as fh:
+                json.dump({"ts": time.time(), "unavailable": sorted(unavailable)}, fh)
+            os.replace(tmp, path)
+        except Exception:
+            pass
+
+    cached, ts = _read()
+    if cached is None:
+        _refresh()
+        return _read()[0] or []
+    if time.time() - ts > _AVAILABILITY_TTL_S:
+        threading.Thread(target=_refresh, daemon=True).start()
+    return cached
+
+
 def build_welcome_banner(console: "Console", model: str, cwd: str,
                          tools: List[dict] = None,
                          enabled_toolsets: List[str] = None,
@@ -557,6 +609,7 @@ def build_welcome_banner(console: "Console", model: str, cwd: str,
             bare model slug.
     """
     from model_tools import check_tool_availability, TOOLSET_REQUIREMENTS
+    from rich import box as _rich_box
     from rich.panel import Panel
     from rich.table import Table
     if get_toolset_for_tool is None:
@@ -565,7 +618,7 @@ def build_welcome_banner(console: "Console", model: str, cwd: str,
     tools = tools or []
     enabled_toolsets = enabled_toolsets or []
 
-    _, unavailable_toolsets = check_tool_availability(quiet=True)
+    unavailable_toolsets = _cached_tool_availability()
     # The availability check walks the GLOBAL toolset registry, so it includes
     # toolsets that aren't part of this agent's platform set at all (e.g.
     # `discord`, `feishu_doc` on a CLI session). Those must never surface in the
@@ -602,14 +655,24 @@ def build_welcome_banner(console: "Console", model: str, cwd: str,
     text = _skin_color("banner_text", "#E3F2FD")
     session_color = _skin_color("session_border", "#1E3A5F")
 
-    # Use skin's custom caduceus art if provided
+    # The mark is the OA monogram -- a large O enclosing a capital A -- not a
+    # borrowed glyph (identity.md: "It is not the caduceus or any other borrowed
+    # glyph"). The caduceus constant stays exported for skins that ask for it.
+    _monogram = (
+        "[#22D3EE] ██████ [/]\n"
+        "[#22D3EE]██    ██[/]\n"
+        "[#22D3EE]██ [/][bold #E3F2FD]▄▄[/][#22D3EE] ██[/]\n"
+        "[#22D3EE]██ [/][bold #E3F2FD]█A[/][#22D3EE] ██[/]\n"
+        "[#22D3EE]██ [/][bold #E3F2FD]▀▀[/][#22D3EE] ██[/]\n"
+        "[#22D3EE] ██████ [/]"
+    )
     try:
         from openamer_cli.skin_engine import get_active_skin
         _bskin = get_active_skin()
-        _hero = _bskin.banner_hero if hasattr(_bskin, 'banner_hero') and _bskin.banner_hero else OPENAMER_CADUCEUS
+        _hero = _bskin.banner_hero if hasattr(_bskin, 'banner_hero') and _bskin.banner_hero else _monogram
     except Exception:
         _bskin = None
-        _hero = OPENAMER_CADUCEUS
+        _hero = _monogram
     left_lines = ["", _hero, ""]
     if (provider or "").strip().lower() == "moa":
         # MoA virtual provider: ``model`` is a preset name. Show the preset and
@@ -861,13 +924,29 @@ def build_welcome_banner(console: "Console", model: str, cwd: str,
         layout_table,
         title=title_markup,
         border_style=border_color,
-        padding=(0, 2),
+        box=_rich_box.SIMPLE,
+        padding=(0, 1),
     )
 
     console.print()
     term_width = shutil.get_terminal_size().columns
-    if term_width >= 95:
-        _logo = _bskin.banner_logo if _bskin and hasattr(_bskin, 'banner_logo') and _bskin.banner_logo else OPENAMER_AGENT_LOGO
-        console.print(_logo)
-        console.print()
+    # One monogram, one letter-spaced wordmark, one hairline -- the six-line
+    # block logo above the panel is gone. Only the wordmark row carries the
+    # accent; the version token sits dim on the right. The panel title already
+    # holds the full label (upstream/local), so repeating it here wrapped the
+    # header onto two lines at 78 columns.
+    try:
+        _label = format_banner_version_label() or ""
+    except Exception:
+        _label = ""
+    import re as _re
+    _m = _re.search(r"v\d{4}\.\d{1,2}\.\d{1,2}", _label)
+    _ver = _m.group(0) if _m else ""
+    _brand_plain = "◆ OA  O P E N A M E R"
+    _gap = max(2, term_width - len(_brand_plain) - len(_ver) - 2)
+    console.print(
+        "[#22D3EE]◆[/] [bold]OA[/]  [bold]O P E N A M E R[/]"
+        + " " * _gap
+        + (f"[dim]{_ver}[/]" if _ver else "")
+    )
     console.print(outer_panel)
