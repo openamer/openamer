@@ -6,6 +6,8 @@ Usage:
     python company.py role <dir> <name> <limit_eur>
     python company.py task <dir> <id> <role> <amount> <title> [--due YYYY-MM-DD] [--approval]
     python company.py approve <dir> <id> <approver_role>
+    python company.py reject <dir> <id> <approver_role> --reason TEXT
+    python company.py done <dir> <id> [--by ROLE] [--ref BELEG] [--date YYYY-MM-DD]
     python company.py list <dir> [today]
     python company.py report <dir> [today] [--json]
     python company.py audit <dir>
@@ -117,11 +119,14 @@ def cmd_list(d, today=None):
     rows = sorted(ts["tasks"].items(), key=lambda kv: (kv[1].get("due") or "9999", kv[0]))
     for tid, t in rows:
         due = t.get("due") or "-"
-        late = "OVERDUE" if t.get("due") and t["due"] < today and t["status"] != "done" else ""
+        closed = t["status"] in ("done", "rejected")
+        late = "OVERDUE" if t.get("due") and t["due"] < today and not closed else ""
         print("%-14s %-16s %-10s %10.2f  %s %s" % (tid, t["status"], due, t["amount"], late, t["title"]))
-    print("tasks: %d, pending: %d, overdue: %d" % (
+    print("tasks: %d, pending: %d, overdue: %d, closed: %d" % (
         len(rows), sum(1 for _, t in rows if t["status"] == "pending_approval"),
-        sum(1 for _, t in rows if t.get("due") and t["due"] < today)))
+        sum(1 for _, t in rows if t.get("due") and t["due"] < today
+            and t["status"] not in ("done", "rejected")),
+        sum(1 for _, t in rows if t["status"] in ("done", "rejected"))))
     return 0
 
 
@@ -138,11 +143,75 @@ def cmd_approve(d, tid, approver):
     if approver == t["role"]:
         print("REFUSED: four-eyes rule - %s cannot approve its own task" % approver)
         return 3
+    if t["status"] != "pending_approval":
+        print("REFUSED: %s is %s - only pending_approval can be approved"
+              % (tid, t["status"]))
+        return 4
     t["status"] = "approved"
     t["approved_by"] = approver
     _save(os.path.join(d, "tasks.json"), ts)
     audit_append(d, "approve", {"id": tid, "by": approver})
     print("%s approved by %s" % (tid, approver))
+    return 0
+
+
+def cmd_reject(d, tid, approver, reason):
+    co = _load(os.path.join(d, "company.json"), {"roles": {}})
+    ts = _load(os.path.join(d, "tasks.json"), {"tasks": {}})
+    t = ts["tasks"].get(tid)
+    if not t:
+        print("unknown task " + tid)
+        return 2
+    if approver not in co["roles"]:
+        print("unknown approver " + approver)
+        return 2
+    if not (reason or "").strip():
+        print("reject needs --reason TEXT")
+        return 2
+    if t["status"] != "pending_approval":
+        print("REFUSED: %s is %s - only pending_approval can be rejected"
+              % (tid, t["status"]))
+        return 4
+    if approver == t["role"]:
+        print("REFUSED: four-eyes rule - %s cannot reject its own task" % approver)
+        return 3
+    on = datetime.now().strftime("%Y-%m-%d")
+    t["status"] = "rejected"
+    t["rejected_by"] = approver
+    t["rejected_on"] = on
+    t["reject_reason"] = reason
+    _save(os.path.join(d, "tasks.json"), ts)
+    audit_append(d, "reject", {"id": tid, "by": approver, "reason": reason, "on": on})
+    print("%s rejected by %s on %s: %s" % (tid, approver, on, reason))
+    return 0
+
+
+def cmd_done(d, tid, by="", ref="", on=""):
+    """Close a task: it leaves the open items, the aging buckets and the overdue list."""
+    co = _load(os.path.join(d, "company.json"), {"roles": {}})
+    ts = _load(os.path.join(d, "tasks.json"), {"tasks": {}})
+    t = ts["tasks"].get(tid)
+    if not t:
+        print("unknown task " + tid)
+        return 2
+    if by and by not in co["roles"]:
+        print("unknown role " + by)
+        return 2
+    if t["status"] == "done":
+        print("already done on %s" % t.get("done_on", "?"))
+        return 4
+    if t["status"] == "rejected":
+        print("REFUSED: %s was rejected - file a new task instead" % tid)
+        return 4
+    on = on or datetime.now().strftime("%Y-%m-%d")
+    t["status"] = "done"
+    t["done_on"] = on
+    t["done_by"] = by or "-"
+    if ref:
+        t["done_ref"] = ref
+    _save(os.path.join(d, "tasks.json"), ts)
+    audit_append(d, "done", {"id": tid, "by": by or "-", "ref": ref, "on": on})
+    print("%s done on %s%s" % (tid, on, " (ref %s)" % ref if ref else ""))
     return 0
 
 BUCKETS = ("current", "1-14", "15-30", "31+")
@@ -167,7 +236,7 @@ def build_report(d, today=None):
     employees = _load(os.path.join(d, "employees.json"), {"employees": {}})["employees"]
     pending, overdue = [], []
     aging = {b: {"items": 0, "sum": 0.0} for b in BUCKETS}
-    open_items, open_sum = 0, 0.0
+    open_items, open_sum, closed_items = 0, 0.0, 0
     for tid, t in sorted(ts.items()):
         status = t.get("status")
         if status == "pending_approval":
@@ -175,6 +244,8 @@ def build_report(d, today=None):
         due = t.get("due") or ""
         if due and due < today and status != "done":
             overdue.append(tid)
+        if status == "done":
+            closed_items += 1
         amount = float(t.get("amount") or 0)
         if amount <= 0 or status == "done":
             continue
@@ -210,6 +281,7 @@ def build_report(d, today=None):
         "approvals": {"pending": len(pending), "ids": pending},
         "overdue": {"count": len(overdue), "ids": overdue},
         "accounting": {"open_items": open_items, "open_sum": round(open_sum, 2),
+                       "closed_items": closed_items,
                        "aging": {b: {"items": aging[b]["items"],
                                      "sum": round(aging[b]["sum"], 2)} for b in BUCKETS}},
         "pipeline": {"leads": len(leads), "open_value": round(open_value, 2),
@@ -233,7 +305,8 @@ def cmd_report(d, today=None, as_json=False):
                                              "  " + ids if ids else ""))
         ids = ", ".join(rep["overdue"]["ids"])
         print("overdue     tasks: %d%s" % (rep["overdue"]["count"], "  " + ids if ids else ""))
-        print("accounting  open items: %d, sum: %.2f" % (a["open_items"], a["open_sum"]))
+        print("accounting  open items: %d, sum: %.2f, closed: %d"
+              % (a["open_items"], a["open_sum"], a["closed_items"]))
         for b in BUCKETS:
             print("  aging %-8s %3d items %12.2f" % (b, a["aging"][b]["items"],
                                                      a["aging"][b]["sum"]))
@@ -281,7 +354,31 @@ def main(argv):
     if cmd in ("list", "ls"):
         return cmd_list(d, argv[3] if len(argv) > 3 else None)
     if cmd == "approve":
+        if len(argv) < 5:
+            print(__doc__); return 2
         return cmd_approve(d, argv[3], argv[4])
+    if cmd == "reject":
+        if len(argv) < 5:
+            print(__doc__); return 2
+        reason, raw, i = "", argv[5:], 0
+        while i < len(raw):
+            if raw[i] == "--reason" and i + 1 < len(raw):
+                reason = raw[i + 1]; i += 2; continue
+            i += 1
+        return cmd_reject(d, argv[3], argv[4], reason)
+    if cmd in ("done", "close"):
+        if len(argv) < 4:
+            print(__doc__); return 2
+        by, ref, on, raw, i = "", "", "", argv[4:], 0
+        while i < len(raw):
+            if raw[i] == "--by" and i + 1 < len(raw):
+                by = raw[i + 1]; i += 2; continue
+            if raw[i] == "--ref" and i + 1 < len(raw):
+                ref = raw[i + 1]; i += 2; continue
+            if raw[i] == "--date" and i + 1 < len(raw):
+                on = raw[i + 1]; i += 2; continue
+            i += 1
+        return cmd_done(d, argv[3], by, ref, on)
     if cmd == "report":
         rest = argv[3:]
         as_json = "--json" in rest

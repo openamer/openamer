@@ -90,3 +90,23 @@ def test_dunning_refuses_amountless_and_unknown(tmp_path: Path) -> None:
     assert run(CLI, "dunning", d, "T-zero", "1", "2026-12-22").returncode == 2
     assert run(CLI, "dunning", d, "T-nope", "1", "2026-12-22").returncode == 2
     assert subprocess.run([sys.executable, str(CLI)], capture_output=True, text=True).returncode == 2
+
+
+def test_closed_task_leaves_aging_and_cannot_be_dunned(tmp_path: Path) -> None:
+    d = ws(tmp_path)
+    before = run(CLI, "aging", d, "2026-12-22")
+    assert re.search(r"aging 15-30\s+1 items\s+120\.00", before.stdout)
+    assert run(SPINE, "done", d, "T-old", "--by", "buchhaltung").returncode == 0
+    after = run(CLI, "aging", d, "2026-12-22")
+    assert re.search(r"aging 15-30\s+0 items\s+0\.00", after.stdout)
+    r = run(CLI, "dunning", d, "T-old", "1", "2026-12-22")
+    assert r.returncode == 7 and "nothing to dun" in r.stdout
+
+
+def test_dunning_refuses_an_unapproved_invoice(tmp_path: Path) -> None:
+    d = ws(tmp_path)
+    # 4800 EUR is above the 500 EUR limit -> pending_approval, not approved yet
+    assert "pending_approval" in run(SPINE, "task", d, "T-big", "buchhaltung", "4800",
+                                     "Grosse Rechnung", "--due", "2026-11-01").stdout
+    r = run(CLI, "dunning", d, "T-big", "1", "2026-12-22")
+    assert r.returncode == 7 and "only an approved invoice can be dunned" in r.stdout

@@ -50,19 +50,32 @@ python $C role ./firma buchhaltung 500     # may commit up to 500 EUR alone
 python $C role ./firma chef 0              # 0 = unlimited
 python $C task ./firma T1 buchhaltung 4800 "Rechnung Kunde X"   # -> pending_approval
 python $C approve ./firma T1 chef          # -> approved by chef
+python $C reject ./firma T2 chef --reason "Kunde zahlt nicht"   # -> rejected
+python $C done ./firma T1 --by buchhaltung --ref "Kontoauszug 12/2026"
 python $C audit ./firma                    # -> audit: N events, chain OK
 python $C task ./firma T2 chef 0 "Antwort an Kunde" --approval --due 2026-12-30
 python $C list ./firma 2026-12-22         # sorted by due date, marks OVERDUE
 python $C report ./firma 2026-12-22       # one daily report across all packs
 python $C report ./firma 2026-12-22 --json
+python skills/productivity/company-os/scripts/smoke_all.py   # whole system, 40 checks
 ```
 
 - `task` above a role's limit lands in `pending_approval`; below it, `approved`.
 - `--approval` forces `pending_approval` even at 0 EUR (for anything that leaves the
   house: replies, letters); `--due YYYY-MM-DD` stores a deadline.
-- `approve` refuses the same role that owns the task (exit 3) - four-eyes rule.
+- `approve` refuses the same role that owns the task (exit 3) - four-eyes rule; it
+  also refuses any task that is not `pending_approval` (exit 4).
+- `reject` needs `--reason`, obeys the same four-eyes rule (exit 3) and only
+  accepts a `pending_approval` task (exit 4); it leaves `status: rejected`.
+- `done` is the way out of the funnel: it sets `status: done` with `done_on`,
+  `done_by` and an optional `--ref` receipt, appends a `done` record to the ledger,
+  and the task leaves `open items`, the aging buckets and the overdue list. A task
+  can be closed once (exit 4 on a second call) and a rejected task cannot be closed.
+- Exit codes: 2 unknown task/role/bad args, 3 four-eyes, 4 wrong state,
+  5 dunning already drafted, 6 dunning level order, 7 task not dunnable.
 - `list` prints every task by due date (undated last) with an `OVERDUE` marker and a
-  summary line `tasks: N, pending: N, overdue: N`.
+  summary line `tasks: N, pending: N, overdue: N, closed: N`; closed (done or
+  rejected) tasks never count as overdue.
 - Every command appends a hash-chained record; `audit` recomputes the chain.
 - `report` is the chef's one-line-per-topic snapshot and is strictly read-only:
   pending approvals, overdue tasks, open items with aging buckets (same numbers
@@ -95,10 +108,19 @@ here with `task ... --approval --due` so the audit ledger holds the task id.
   leads: N, open value: X`, `leave pending: N, on leave today: N` and the audit
   line; `--json` prints the same numbers as a JSON object. The file bytes in the
   workspace are identical before and after the call.
+- `python scripts/smoke_all.py` -> `40/40 checks passed`, exit 0. It builds a
+  throwaway workspace and drives the spine plus all five packs once: spend gate,
+  four-eyes, approve/reject/`done` state machine, dunning L1/L2, aging buckets,
+  pipeline, leave, report and the tamper test. Run this after any change to a pack.
 - `python company.py audit <dir>` -> `chain OK` with the event count; a single
   edited byte in `audit.jsonl` -> `chain BROKEN at line N` and exit 1.
 - Self-approval must print `REFUSED: four-eyes rule` and exit 3.
 - A task under the role limit must be `approved` without any approval call.
+- `done <dir> <id>` must print `<id> done on <date>`, flip `status` to `done` and
+  drop the amount out of `report`'s `open items`; a second `done` must exit 4, and
+  `done` on a `rejected` task must exit 4.
+- `reject` without `--reason` exits 2; a self-reject exits 3; rejecting an already
+  approved task exits 4.
 
 ## pitfalls
 
@@ -122,5 +144,7 @@ here with `task ... --approval --due` so the audit ledger holds the task id.
 ## Exit criteria
 
 Company workspace exists; every money-moving task is either approved by a
-different role or visibly `pending_approval`; `audit` prints `chain OK`; the
-department skill that produced the task cites the task id in the audit ledger.
+different role or visibly `pending_approval`; every settled or refused task is
+closed with `done` or `reject`, so `open items` only holds what is really still
+open; `audit` prints `chain OK`; the department skill that produced the task
+cites the task id in the audit ledger.
