@@ -935,7 +935,7 @@ export const de = defineLocale({
       moaDesc:
         'Konfiguriere benannte Vorlagen, die als Modelle unter dem Anbieter „Mixture of Agents" erscheinen. Der Aggregator ist das handelnde Modell — er führt jeden Schritt der Tool-Schleife aus, und fast alle Kosten des Laufs werden seinem Anbieter berechnet.',
       staleAux: (count, names, provider) =>
-        `${count} ${count === 1 ? 'Aufgabe' : 'Aufgaben'} (${names}) läuft weiterhin auf ${provider}, nicht auf deinem Hauptmodell.`,
+        `${count} ${count === 1 ? 'Aufgabe' : 'Aufgaben'} (${names}) läuft weiterhin auf ${provider}, nicht auf Ihrem Hauptmodell.`,
       otherProviders: 'andere Anbieter',
       setDefault: 'Als Standard festlegen',
       addPreset: 'Vorlage hinzufügen',
