@@ -891,7 +891,7 @@ export const fr = defineLocale({
       moaDesc:
         "Configurez des préréglages nommés qui apparaissent comme des modèles sous le fournisseur Mixture of Agents. L'agrégateur est le modèle actif - il exécute chaque étape de la boucle d'outils et la majeure partie du coût d'exécution est facturée à son fournisseur.",
       staleAux: (count, names, provider) =>
-        `${count} ${count === 1 ? 'tâche' : 'tâches'} en arrière-plan (${names}) toujours en cours sur ${provider}, pas sur votre modèle principal.`,
+        `${count} tâche ${count === 1 ? 'tâche' : 'tâches'} (${names}) s'exécute encore sur ${provider}, pas sur votre modèle principal.`,
       otherProviders: 'autres fournisseurs',
       setDefault: 'Définir par défaut',
       addPreset: 'Ajouter un préréglage',
@@ -2769,7 +2769,7 @@ Laissez vide pour conserver la valeur par défaut ${mode}.`,
     sourceLineTitle: 'Cliquez pour sélectionner · Maj-clic pour étendre · glissez vers la zone de saisie',
     source: 'SOURCE',
     renderedPreview: 'APERÇU',
-    diff: 'DIFF',
+    diff: 'DIFFÉRENCES',
     unknownSize: 'taille inconnue',
     binaryTitle: 'Cela ressemble à un fichier binaire',
     binaryBody: label => `L’aperçu de ${label} peut afficher un texte illisible.`,
