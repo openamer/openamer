@@ -106,6 +106,11 @@ def main():
     check("ics export", rc == 0 and os.path.isfile(ics) and "BEGIN:VCALENDAR" in open(ics, encoding="utf-8").read(), out)
     rc, out = run(S, "draft", DIR, mail, "m1.eml", "sekretariat")
     check("reply draft gated", rc == 0 and "pending_approval" in out, out)
+    run(C, "approve", DIR, "MAIL-m1-REPLY", "chef")
+    rc, out = run(S, "triage", DIR, mail, "sekretariat")
+    tasks = json.load(open(os.path.join(DIR, "tasks.json"), encoding="utf-8"))["tasks"]
+    check("re-triage keeps the approval",
+          tasks["MAIL-m1-REPLY"]["status"] == "approved" and tasks["MAIL-m1"]["status"] == "approved", out)
 
     # --- Pack 4 personal
     P = "personal/scripts/personal.py"
