@@ -1377,7 +1377,12 @@ def _get_cute_tool_message(
         return ("..." + p[-(limit-3):]) if len(p) > limit else p
 
     def _wrap(line: str) -> str:
-        """Apply skin tool prefix and failure suffix."""
+        """Status glyph + skin prefix + failure suffix."""
+        # One glance must tell you whether the call worked. The todo/plan line
+        # carries its own task marks, so it gets no glyph.
+        glyph = "" if tool_name == "todo" else ("✗" if is_failure else "✓")
+        if glyph and line.startswith("┊"):
+            line = "┊" + glyph + line[1:]
         if skin_prefix != "┊":
             line = line.replace("┊", skin_prefix, 1)
         if not is_failure:
