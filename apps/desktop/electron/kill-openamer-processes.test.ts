@@ -4,9 +4,48 @@ import { test } from 'vitest'
 
 import {
   computeAncestorChain,
+  isProtectedOpenAmerProcess,
   killOtherOpenAmerProcesses,
   listOpenAmerProcessesViaPowerShell
 } from './kill-openamer-processes'
+
+test('isProtectedOpenAmerProcess protects the cron host and bare CLI sessions', () => {
+  const gateway = {
+    pid: 1,
+    parentPid: 0,
+    commandLine:
+      'C:\\Users\\x\\AppData\\Roaming\\uv\\python\\cpython-3.11-windows-x86_64-none\\python.exe -m openamer_cli.main gateway run'
+  }
+  const session = { pid: 2, parentPid: 0, commandLine: '"C:\\app\\openamer-agent\\venv\\Scripts\\openamer.exe"' }
+  const backend = { pid: 3, parentPid: 0, commandLine: 'python.exe openamer serve --port 4321 --token abc' }
+  const watcher = { pid: 4, parentPid: 0, commandLine: 'python.exe C:\\app\\openamer-agent\\scripts\\session_to_brain.py --watch' }
+
+  assert.equal(isProtectedOpenAmerProcess(gateway), true)
+  assert.equal(isProtectedOpenAmerProcess(session), true)
+  assert.equal(isProtectedOpenAmerProcess(backend), false)
+  assert.equal(isProtectedOpenAmerProcess(watcher), false)
+  // No command line (older enumerator) -> not protected, previous behaviour.
+  assert.equal(isProtectedOpenAmerProcess({ pid: 5, parentPid: 0 }), false)
+})
+
+test('killOtherOpenAmerProcesses spares a live gateway and CLI session', () => {
+  const killed: number[] = []
+
+  const result = killOtherOpenAmerProcesses('C:\\root', {
+    isWindows: true,
+    selfPid: 1000,
+    listOpenAmerProcesses: () => [
+      { pid: 1000, parentPid: 0, commandLine: '"C:\\app\\OpenAmer.exe"' },
+      { pid: 400, parentPid: 0, commandLine: 'python.exe -m openamer_cli.main gateway run' },
+      { pid: 401, parentPid: 0, commandLine: '"C:\\app\\openamer.exe"' },
+      { pid: 500, parentPid: 0, commandLine: 'python.exe openamer serve --port 1' }
+    ],
+    killProcessTree: (pid: number) => killed.push(pid)
+  })
+
+  assert.deepEqual(result, [500])
+  assert.deepEqual(killed, [500])
+})
 
 test('killOtherOpenAmerProcesses is a no-op off Windows', () => {
   const killed: number[] = []
@@ -106,8 +145,6 @@ test('computeAncestorChain is bounded against cycles', () => {
 })
 
 test('listOpenAmerProcessesViaPowerShell returns an array of pid/parentPid objects', () => {
-  // The real function shells out to PowerShell; on a machine without it (or
-  // with no matching processes) it returns []. Assert the shape contract.
   const result = listOpenAmerProcessesViaPowerShell('C:\\nonexistent', process.pid)
 
   assert.ok(Array.isArray(result))
@@ -115,5 +152,21 @@ test('listOpenAmerProcessesViaPowerShell returns an array of pid/parentPid objec
   for (const info of result) {
     assert.ok(Number.isInteger(info.pid))
     assert.ok(Number.isInteger(info.parentPid))
+  }
+})
+
+test('every live bare openamer.exe the enumerator returns is protected', () => {
+  // Live invariant against this machine: an interactive CLI session (cmdline is
+  // just the launcher path) must never be reaped by a desktop quit. On a host
+  // without a matching process the loop is trivially empty and still passes.
+  const installRoot = process.env.OPENAMER_SMOKE_INSTALL_ROOT || 'C:\\Users\\damir\\AppData\\Local\\openamer-laptop\\openamer-agent'
+  const result = listOpenAmerProcessesViaPowerShell(installRoot, process.pid)
+
+  for (const info of result) {
+    const cmd = (info.commandLine || '').trim()
+
+    if (/openamer\.exe"?$/i.test(cmd) && !cmd.includes('--')) {
+      assert.equal(isProtectedOpenAmerProcess(info), true, `bare launcher not protected: ${cmd}`)
+    }
   }
 })
