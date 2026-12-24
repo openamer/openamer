@@ -883,7 +883,7 @@ export const nr = defineLocale({
       moaDesc:
         'Lungisa izilungisel ezibizwe ngamagama ezivela njengamemodeli ngaphansi kwemva ye-Mixture of Agents. I-aggregator yimodeli esebenzayo — iyaseza yonke isinyathelo somjikelezo wamathooli futhi iningi lindleko lokusebenza libilliwelwa kumva wayo.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `Umsebenzi oncedile we-${count} ${count === 1 ? '' : 's'} (${names}) usabhalela ku-${provider}, hhayi emodelini yakho ephambili.`,
       otherProviders: 'amanye emva',
       setDefault: 'Seta okuziphendule',
       addPreset: 'Faka isilungisel',
@@ -1090,12 +1090,12 @@ export const nr = defineLocale({
       tryAgain: 'Zama futhi'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `Izilungiselelo zomhlinzeki wememori zehlulekile ukulayisha: ${error}`,
       retry: 'Phinda',
       loading: 'Kufakela izilungiselelo zememori yeprovayida...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `Izithombe zesi ${label}`,
+      pillSet: label => `${label} sikhethiwe`,
+      pillUnset: label => `${label} akasikhethiwe`,
       fullConfig: 'I-config ephelele…'
     }
   },

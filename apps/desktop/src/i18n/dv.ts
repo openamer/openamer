@@ -534,11 +534,11 @@ export const dv = defineLocale({
         turnOffFailed: 'ޕެޓް އޮފް ކުރެވެން ނުވިއެވެ.'
       },
       themeDescriptions: {
-        cyberpunk: 'Neon green on black — matrix terminal',
-        ember: 'Warm crimson and bronze — forge vibes',
-        midnight: 'Deep blue-violet with cool accents',
-        mono: 'Clean grayscale — minimal and focused',
-        openamer: 'Glass neutrals with OpenAmer blue accents',
+        cyberpunk: 'ކަޅުމަތީގައި ނީއޮން ފެހި — މެޓްރިކްސް ޓާމިނަލް',
+        ember: 'ހޫނު ކްރިމްސަން އަދި ބްރޯންޒް — ފޯޖް ވައިބްސް',
+        midnight: 'ފުން ނޫ-ވައިލެޓް، ފިންނަގު އެކްސެންޓްތަކާއެކު',
+        mono: 'ސާފް ގްރޭސްކޭލް — މިނިމަލް އަދި ފޯކަސްކޮށްފައި',
+        openamer: 'ގްލާސް ނިއުޓްރަލްސް، OpenAmer ނޫ އެކްސެންޓްތަކާއެކު',
         'openamer-2026': 'ނިއުޓްރަލް ރީ and ގްރޭ، ކަހަލަ ކറുނު އެކްޝަންތައް، ޕިލް ކޮމްޕޯޒަރ — 2026 ގެ စਟޭންޑާޑް',
         slate: 'ކޫލް and ސްލޭޓް ބްލޫ — ޑިވެލޮޕަރސްގެ ތީމް'
       },
@@ -891,10 +891,10 @@ export const dv = defineLocale({
         }
       },
       moaDesc:
-        'Mixture of Agents ޕްރޮވައިޑަރအಡިގަބަގަބަ މޮޑެލްތަކުގެ ގޮތުގައި ښިމަގަބަގަބަ ނަން given ޕްރިސެޓްތައް ކޮންފިގްކުރޭ. އެގްރިਗੇޓަރަކީ ހަރަކާތްކުރާ މޮޑެލް - އެއީ ޓޫލް ލޫޕްގެ ކޮންމެ ހಂತެއް ހިންގާ and ހިނގާ ചിലവުގެ ބޮޑުބަޔެއް އެ ޕްރޮވައިޑަރަށް ބިލްކުރެއެވެ.',
+        'Configure named presets that appear as models under the Mixture of Agents provider. The aggregator is the acting model - it runs every step of the tool loop and most of the run cost is billed to its provider.',
       staleAux: (count, names, provider) =>
         `${count} އެހިލީ ޓާސްކް${count === 1 ? '' : 's'} (${names}) އަދިވެސް ހިނގަނީ ${provider} ގައި، ތިޔަބޭނުންކުރާ މައި މޮޑެލްގައި ނޫނެވެ.`,
-      otherProviders: 'ሌላ ޕްރޮވައިޑަރުން',
+      otherProviders: 'other providers',
       setDefault: 'ޑިފޯލްޓް ސެޓްކުރޭ',
       addPreset: 'ޕްރިސެޓް އިތުރުކުރޭ',
       addReference: 'ރެފަރެންސް މޮޑެލް އިތުރުކުރޭ',
@@ -1053,10 +1053,10 @@ export const dv = defineLocale({
       apiKey: 'API ކީރު',
       useForNewChats: 'ނައި ޗަޓްތަށް ބުންދު',
       discover: 'މޮޑެލްތައް ހޯދާލާ',
-      newEndpoint: 'కొత్త އެންޑްޕޮއިންޓް'
+      newEndpoint: 'New endpoint'
     },
     computerUse: {
-      checking: 'Computer Use ގެ ހާލަތު ಪರಿກަހަމަ ކުރަމެވެ...',
+      checking: 'Checking Computer Use status…',
       installHint: 'މި މެޝިނަށް ބޭނުންވާ cua-driver ބެކްއެންޑް ތިރީގައި އިންސްޓޯލް ކުރޭ.',
       screenRecording: 'ސްކްރީން ރެކޯޑިންގ',
       driverHealth: 'ޑްރައިވަރުގެ ހާލަތު',
@@ -1067,15 +1067,16 @@ export const dv = defineLocale({
       confirm: 'އަނބް-އިންސްޓޯލް ކުރުން ކަށަވަރުކުރޭ',
       action: 'OpenAmer އަންބް-އިންސްޓޯލް ކުރޭ',
       guiTitle: 'Chat GUI އެކަންކަމަށް އަންބް-އިންސްޓޯލް ކުރޭ',
-      guiDesc: 'މި ޑެސްކްޓޮޕް އެޕް తొలާލާ. OpenAmer އެޖެންޓް، ކޮންފިގް، އަދި ޗެޓްތައް ހުރިގޮތުން and ހުރޭ',
+      guiDesc:
+        'މި ޑެސްކްޓޮޕް އެޕްް ރިމޫވް ކުރޭ. OpenAmer އެޖެންޓް، ކޮންފިގް، އަދި ޗެޓްތައް ހުރިގޮތުން and ހިފަހައްކާނެއެވެ.',
       guiConsequence: 'ޑެސްކްޓޮޕް Chat GUI (މި އެޕް އަދި އޭގެ ޑޭޓާ)',
       liteTitle: 'GUI + އެޖެންޓް އަންބް-އިންސްޓޯލް ކުރޭ، ޑޭޓާ ބަހައްޓާ',
       liteDesc:
-        'އެޕް އަދި OpenAmer އެޖެންޓް తొలާލާ، ނަމަވެސް ފަހުން އަލުން އިންސްޓޯލްކުރުމަށްޓަކައި ކޮންފިގް، ޗެޓްތައް އަދި ސިކްރެޓްތައް ބަހައްޓާ',
+        'އެޕްް އަދި OpenAmer އެޖެންޓް ރިމޫވް ކުރޭ، ނަމަވެސް ފިއުޗަރ ރީ-އިންސްޓޯލްއަކަށްޓަކައި ކޮންފިގް، ޗެޓްތައް، އަދި ސީކްރެޓްތައް ހިފަހައްކާނެއެވެ.',
       liteConsequence: 'Chat GUI އަދި OpenAmer އެޖެންޓް (ކޮންފިގް، ޗެޓްތައް އަދި ސިކްރެޓްތައް ބަހައްޓާ)',
       fullTitle: 'ހުރިހިူމọi އެއްޗެއް އަންބް-އިންސްޓޯލް ކުރޭ',
       fullDesc:
-        'އެޕް، އެޖެންޓް އަދި ހުރިހާ ޔޫޒަރ ޑޭޓާއެއް - ކޮންފިގް، ޗެޓްތައް، ޝެޑިއުލްކޮށްފައިވާ ޖޮބްތައް، ސިކްރެޓްތައް އަދި ލޮގްތައް తొలާލާ',
+        'އެޕްް، އެޖެންޓް، އަދި ހުރިހާ ޔޫޒަރ ޑޭޓާއެއް (ކޮންފިގް، ޗެޓްތައް، ޝެޑިއުލްކޮށްފައިވާ ޖޮބްތައް، ސީކްރެޓްތައް، ލޮގްތައް) ރިމޫވް ކުރޭ.',
       fullConsequence:
         'ހުރިހިူމọi އެއްޗެއް - Chat GUI، OpenAmer އެޖެންޓް، އަދި ހުރިހާ ކޮންފިގް، ޗެޓްތައް، ސިކްރެޓްތައް އަދި ލޮގްތައް'
     },
@@ -1084,30 +1085,30 @@ export const dv = defineLocale({
       thresholdAria: 'އޮޓޯ-ރީފިލް ތިރި',
       reloadTo: 'ރީލޯޑް ކުރަން',
       reloadToAria: 'އޮޓޯ-ރީފިލް ރީލޯޑް ކުރަންޖެހޭ އަދަދު',
-      turnOffQuestion: 'އޮޓޯ-ރީފިލް ပိတ်ކުރަން?',
+      turnOffQuestion: 'Turn off auto-refill?',
       turnOff: 'ޕިޓް ކުރޭ',
-      disable: 'Disable',
-      openVerification: 'Open verification page',
-      dismiss: 'Dismiss',
-      waiting: 'Waiting for verification link…',
-      verifyToContinue: 'Verify to continue',
-      openPortal: 'Open portal',
-      currentPlan: 'Current plan',
-      scheduled: 'Scheduled',
-      downgrade: 'Downgrade',
-      backToBilling: 'Back to billing',
-      plans: 'Plans',
-      noPlans: 'No plans are available to change to right now.',
-      tryAgain: 'Try again'
+      disable: 'ނިއްވާ',
+      openVerification: 'ވެރިފިކޭޝަން ޞަފްޙާ ހުޅުވާ',
+      dismiss: 'ބަންކުރޭ',
+      waiting: 'ވެރިފިކޭޝަން ލިންކަށް އިންތިޒާރު ކުރަނީ…',
+      verifyToContinue: 'ކުރިއަށް ދިއުމަށް ވެރިފައި ކުރޭ',
+      openPortal: 'ޕޯޓަލް ހުޅުވާ',
+      currentPlan: 'މިހާރުގެ ޕްލޭން',
+      scheduled: 'ޝެޑިއޫލް ކޮށްފައި',
+      downgrade: 'ޑައުންގްރޭޑް',
+      backToBilling: 'ބިލިންގަށް އެނބުރި',
+      plans: 'ޕްލޭންތައް',
+      noPlans: 'މިވަގުތު ބަދަލުކުރަން ލިބޭ ޕްލޭނެއް ނެތް.',
+      tryAgain: 'އަނެއްކަށް އުޅުން ކުރޭ'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
-      retry: 'Retry',
-      loading: 'Loading memory provider settings...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
-      fullConfig: 'Full config…'
+      loadFailed: error => `މެމަރީ ޕްރޮވައިޑަރ ސެޓިންގްސް ލޯޑްކުރުން ފެއިލްވެއްޖެ: ${error}`,
+      retry: 'އަލުން އުޅުން ކުރޭ',
+      loading: 'މެމަރީ ޕްރޮވައިޑަރ ސެޓިންގްސް ލޯޑްކުރަނީ...',
+      settingsTitle: label => `${label} ސެޓިންގްސް`,
+      pillSet: label => `${label} ސެޓް`,
+      pillUnset: label => `${label} ސެޓް ނޮން`,
+      fullConfig: 'ފުލް ކޮންފިގް…'
     }
   },
   skills: {
@@ -1744,9 +1745,9 @@ export const dv = defineLocale({
     copy: 'ކޮޕީ',
     deliverOptions: {
       log: 'ލޮގް',
-      telegram: 'ޓެލެގްރާމް',
-      discord: 'ޑިސްކޯޑް',
-      slack: 'ސްލެކް',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'އީމެއިލް',
       github_comment: 'GitHub ކޮމެންޓް'
     }
@@ -1847,9 +1848,9 @@ ${mode} ޑިފޯލްޓް ދެމެހެއްޓުމަށް ހުސްކޮށް ދޫކޮ�
     },
     deliveryLabels: {
       local: 'މި ޑެސްކްޓޮޕް',
-      telegram: 'ޓެލެގްރާމް',
-      discord: 'ޑިސްކޯޑް',
-      slack: 'ސްލެކް',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'އީމެއިލް'
     },
     scheduleLabels: {
@@ -2245,7 +2246,7 @@ ${mode} ޑިފޯލްޓް ދެމެހެއްޓުމަށް ހުސްކޮށް ދޫކޮ�
     folder: 'ފޮލްޑަރް…',
     images: 'އިމޭޖްސް…',
     pasteImage: 'އިމޭޖް ޖައްސައިވި',
-    url: 'URL…',
+    url: 'ޔޫއާރްއެލް…',
     promptSnippets: 'ޕްރޮމ޵ްޓް ސްނިޕެޓްސް…',
     tipPre: 'އެއްސައްޕް: ޓައިޕް',
     tipPost: 'ފައިލްގެ އިންލާއިން ރެފެރެންސް ކުރައްވައިވަސް.',

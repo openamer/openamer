@@ -873,12 +873,12 @@ export const sn = defineLocale({
       tryAgain: 'Edza zvakare'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `Kutadza kurodha marongero emupi wendangariro: ${error}`,
       retry: 'Edza zvakare',
       loading: 'Kurodha seta yememory provider...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `Zvigadziriso zve ${label}`,
+      pillSet: label => `${label} yakaiswa`,
+      pillUnset: label => `${label} haina kuiswa`,
       fullConfig: 'Config yakakwana…'
     }
   },
@@ -1454,7 +1454,7 @@ export const sn = defineLocale({
       pull: 'Chikoma…',
       pydeps: 'Kupedza…',
       update: 'Kuvhura OpenAmer…',
-      rebuild: 'Kuv重建 desktop app…',
+      rebuild: 'Kuvakazve app yedesktop…',
       restart: 'Kutangazve OpenAmer…',
       done: 'Kuvhura kwapera',
       manual: 'Kuvhura mumaterminal',

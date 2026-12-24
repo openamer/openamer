@@ -550,7 +550,7 @@ export const my = defineLocale({
       setDefault: 'ပုံသေသတ်မှတ်ရန်',
       addPreset: 'ကြိုတင်သတ်မှတ်ချက် ထည့်ရန်',
       addReference: 'ရည်ညွှန်းမော်ဒယ် ထည့်ရန်',
-      aggregator: 'Aggregator'
+      aggregator: 'စုစည်းပေးသူ'
     },
     providers: {
       connectAccount: 'အကောင့်တစ်ခု ချိတ်ဆက်ပါ',
@@ -797,12 +797,12 @@ export const my = defineLocale({
       tryAgain: 'ထပ်ကြိုးစားပါ'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `မမ်မိုရီ ပံ့ပိုးသူ ဆက်တင်များ တင်ရန် မအောင်မြင်ပါ- ${error}`,
       retry: 'ထပ်ကြိုးစားပါ',
       loading: 'မှတ်သားမှု ပေးသူဆက်တင်များ ဖွင့်နေသည်...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `${label} ဆက်တင်များ`,
+      pillSet: label => `${label} သတ်မှတ်ပြီး`,
+      pillUnset: label => `${label} မသတ်မှတ်ထားပါ`,
       fullConfig: 'အပြည့်အစုံ ဆက်တင်များ…'
     }
   },
@@ -1540,9 +1540,9 @@ export const my = defineLocale({
     deliveryLabels: {
       local: 'ဤဒက်စ်တုပ်',
       email: 'အီးမေးလ်',
-      telegram: 'တယ်လီဂရမ်',
-      discord: 'ဒစ်ကော့ဒ်',
-      slack: 'စလက်ခ်'
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'နေ့စဉ်',
@@ -1828,7 +1828,7 @@ export const my = defineLocale({
     },
     noMatch: query => `“${query}” နှင့် ကိုက်ညီသော ဆက်ရှင်များ မရှိပါ။`,
     newSessionIn: label => `${label} တွင် ဆက်ရှင်အသစ်`,
-    showMoreIn: (count, label) => `${label} တွင် ${count} ပိုပြရန်`,
+    showMoreIn: (count, label) => `${count} ကို ${label} တွင် ပိုပြပါ`,
     loadCount: step => `နောက်ထပ် ${step} ခု ဖွင့်ရန်`
   },
   composer: {

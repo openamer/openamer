@@ -88,7 +88,7 @@ export const ks = defineLocale({
       identityProvider: 'تُہند شناخت فراہم کرن وول',
       title: 'OpenAmer شروع نہیں کر سکا',
       description:
-        'پس منظر گیٹ ویے نہ آیا۔ نیچے دیے گئے recovery环节 کو کوشش کریں۔ یہاں کچھ بھی آپ کے چیٹس یا سیٹنگز کو حذف نہیں کرتا۔',
+        "The background gateway didn't come up. Try one of the recovery steps below. Nothing here deletes your chats or settings.",
       remoteTitle: 'ریموٹ گیٹ ویے سے لاگ ان کی ضرورت ہے',
       remoteDescription:
         'آپ کا ریموٹ گیٹ ویے سیشن ختم ہو گیا۔ دوبارہ رابطہ کرنے کے لیے دوبارہ لاگ ان کریں۔ یہاں کچھ بھی آپ کے چیٹس یا سیٹنگز کو حذف نہیں کرتا۔',
@@ -627,7 +627,7 @@ export const ks = defineLocale({
       moaDesc:
         'نام دیے گئے پری سیٹ ترتیب دیں جو Mixture of Agents فراہم کنندہ کے تحت ماڈلز کے طور پر ظاہر ہوتے ہیں۔ ایگریگیٹر فعال ماڈل ہے — یہ ٹول لوپ کا ہر قدم چلاتا ہے اور چلنے کی زیادہ تر لاگت اس کے فراہم کنندہ کو بیل کی جاتی ہے۔',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} معاون ٹاسک${count === 1 ? '' : 's'} (${names}) ہال تام ${provider} پؠٹھ چلان، توہند مرکزی ماڈل پؠٹھ نہ.`,
       otherProviders: 'دیگر فراہم کنندہ',
       setDefault: 'ڈیفالٹ مقرر کریں',
       addPreset: 'پری سیٹ شامل کریں',
@@ -1069,12 +1069,12 @@ export const ks = defineLocale({
       tryAgain: 'دوبارہ کوشش کرن'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `میموری پرووائیڈر کی ترتیبات لوڈ کرن میں ناکام: ${error}`,
       retry: 'دوبارہ کوشش',
       loading: 'میموری فراہم کنندہ سیٹنگز لوڈ ہو رہی ہیں...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `${label} ترتیبات`,
+      pillSet: label => `${label} سیٹ`,
+      pillUnset: label => `${label} سیٹ نہٕ`,
       fullConfig: 'مکمل ترتیب…'
     }
   },
@@ -1608,9 +1608,9 @@ export const ks = defineLocale({
     deliverOptions: {
       github_comment: 'GitHub تبصرہ',
       log: 'لاگ',
-      telegram: 'ٹیلیگرام',
-      discord: 'ڈسکارڈ',
-      slack: 'سلیک',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'ای میل'
     },
     deleting: 'حذف کرے وچ...',
@@ -1797,9 +1797,9 @@ ${mode} डिफॉल्ट रखने के लिए खाली छो�
     },
     deliveryLabels: {
       local: 'یہ ڈیسک ٹاپ',
-      telegram: 'ٹیلیگرام',
-      discord: 'ڈسکارڈ',
-      slack: 'سلیک',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'ای میل'
     },
     scheduleLabels: {

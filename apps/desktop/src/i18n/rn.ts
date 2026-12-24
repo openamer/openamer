@@ -602,7 +602,7 @@ export const rn = defineLocale({
       moaDesc:
         "Itegura intumbero z'amajwi abizwa n'izina zigaragara nk'imodoka muri provider ya Mixture of Agents. Ibyunzi ni imodoka ikora — ikora igice cyose cy'ijyambere ry'ibikoresho, na igiciro kinini cy'ikoresho gishyikirizwa provider yayo.",
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} umukoro w'inyongera${count === 1 ? '' : 's'} (${names}) uracyakorera kuri ${provider}, atari modeli yawe nyamukuru.`,
       otherProviders: 'abandi ba provider',
       setDefault: "Shyiramo nk'akagenzwe",
       addPreset: 'Ongero intumbero',
@@ -949,12 +949,12 @@ export const rn = defineLocale({
       tryAgain: 'Ongera ugerageze'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `Igenamiterere ry'utanga uburyo bwo kwibuka ntirashoboye gupakurwa: ${error}`,
       retry: 'Ongera ugerageze',
       loading: "Ibyumetero by'umuhanda w'ububiko birakira...",
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `Igenamiterere rya ${label}`,
+      pillSet: label => `${label} yashyizweho`,
+      pillUnset: label => `${label} ntiyashyizweho`,
       fullConfig: 'Igenzura ryose…'
     }
   },
@@ -1101,7 +1101,7 @@ export const rn = defineLocale({
     emptyDesc: "Ku OpenAmer akubaka ubushobozi n'ubumemo bwa akazi, byagaragara hano.",
     share: 'Gushikiranya ikarita',
     shareHint:
-      'Koporora kode kugira ngo ugushikiranye iyi karita, cyangwa umetse ikode mo kuyikora. Ibigaragariye imy布局 gusa, nta bumemo wangwa ubushobozi.',
+      "Koporora kode kugira ngo usangize iyi ikarita, canke womeke iyindi kugira ngo uyikure. Irimwo gusa imiterere, si ivyo wibuka canke inyandiko y'ubuhanga.",
     shareTitle: 'Kwinjira / k exporting ikarita',
     sharePlaceholder: "Metera kode y'ikarita…",
     copy: "Koporora kode y'ikarita",
@@ -1397,7 +1397,7 @@ export const rn = defineLocale({
       },
       SLACK_BOT_TOKEN: {
         label: "Token y'bot ya Slack",
-        help: "Koresha token y'bot yakayEse ha OAuth & Permissions wanyuma yo 安装.",
+        help: 'Koresha token ya bot yo mu OAuth & Permissions nyuma yo gushiramwo porogaramu yawe ya Slack.',
         placeholder: "Shyiramo token y'bot ya Slack"
       },
       SLACK_APP_TOKEN: {
@@ -2677,7 +2677,8 @@ Siga ubusa kugira ngo ugumane ${mode} isanzwe.`,
     nameLayoutPlaceholder: 'Eta iki vumo…',
     zoneEditorTitle: "Muhinduzi w'imizone",
     editorHintPre: 'Kanda kugabanya ·',
-    editorHintPost: 'Hindura umutongo · uzungure mu masone kugirira ahurire · uzungure inyuma z共享 kugira ngo ukure',
+    editorHintPost:
+      ' ihindura umurongo · kwegura unyuze mu duce kugira ngo uhuze · kwegura impande zisangiwe kugira ngo uhindure ingano',
     templateColumns: 'Amajyambu',
     templateRows: 'Imirongo',
     templateGrid: 'Imbaraga',

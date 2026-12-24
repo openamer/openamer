@@ -883,7 +883,7 @@ export const no = defineLocale({
       setDefault: 'Sett som standard',
       addPreset: 'Legg til forhåndsinnstilling',
       addReference: 'Legg til referansemodell',
-      aggregator: 'Aggregator'
+      aggregator: 'Aggregatør'
     },
     providers: {
       connectAccount: 'Koble til en konto',
@@ -2523,7 +2523,7 @@ La stå tom for å beholde ${mode}-standarden.`,
     copy: 'Kopier',
     defaultModel: 'Standardmodell',
     freeTier: 'Gratisnivå',
-    pro: 'Pro',
+    pro: 'Proff',
     free: 'Gratis',
     price: (input, output) => `${input} inn / ${output} ut per Mtok`,
     change: 'Endre',

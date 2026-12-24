@@ -718,7 +718,7 @@ export const nn = defineLocale({
       setDefault: 'Sett som standard',
       addPreset: 'Legg til forhåndsinnstilling',
       addReference: 'Legg til referansemodell',
-      aggregator: 'Aggregator'
+      aggregator: 'Samler'
     },
     customEndpoints: {
       title: 'Tilpassa endepunkt',

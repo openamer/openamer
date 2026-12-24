@@ -867,7 +867,7 @@ export const lo = defineLocale({
       moaDesc:
         'ກຳນົດຕັ້ງ preset ທີ່ມີຊື່ ຊຶ່ງຈະປະກົດເປັນໂມເດລໃຕ້ຜູ້ໃຫ້ບໍລິການ Mixture of Agents. ຕົວລະບາກເປັນໂມເດລທີ່ລະມາດະນິບ — ມັນຈະປະຕິດທຳທຸກຂັ້ນໃນ loop ຂອງ tool ແລະຄ່າໃຊ້ຈ່າຍສ່ວນໃຫຍ່ຖືກເປັນຜູ້ໃຫ້ບໍລິການຂອງມັນ.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} ໜ້າວຽກສຳຮອງ${count === 1 ? '' : 's'} (${names}) ຍັງແລ່ນຢູ່ເທິງ ${provider}, ບໍ່ແມ່ນໂມເດລຫຼັກຂອງທ່ານ.`,
       otherProviders: 'ຜູ້ໃຫ້ບໍລິການອື່ນ',
       setDefault: 'ຕັ້ງເປັນຄ່າປະກຳລະດັບ',
       addPreset: 'ເພີ່ມ preset',
@@ -1068,12 +1068,12 @@ export const lo = defineLocale({
       tryAgain: 'ລອງໃໝ່'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `ການໂຫຼດການຕັ້ງຄ່າຜູ້ໃຫ້ບໍລິການຄວາມຈຳລົ້ມເຫຼວ: ${error}`,
       retry: 'ລອງໃໝ່',
       loading: 'ກຳລັງໂຫຼດການຕັ້ງຄ່າຜູ້ໃຫ້ຄວາມຈຳ...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `ການຕັ້ງຄ່າ ${label}`,
+      pillSet: label => `${label} ຕັ້ງແລ້ວ`,
+      pillUnset: label => `${label} ຍັງບໍ່ໄດ້ຕັ້ງ`,
       fullConfig: 'ການຕັ້ງຄ່າເຕັມ…'
     }
   },
@@ -2939,7 +2939,7 @@ export const lo = defineLocale({
     itemsLink: 'ລິ້ງ',
     itemsFile: 'ໄຟລ໌',
     itemsGeneric: 'ລາຍການ',
-    zero: '0',
+    zero: '໐',
     colTitleLink: 'ຫົວຂໍ້ລິ້ງ',
     colTitleFile: 'ຊື່',
     colTitleDefault: 'ຫົວຂໍ້ / ຊື່',
@@ -3338,7 +3338,7 @@ export const lo = defineLocale({
       },
       surfer: {
         headlines: [
-          'ວ່າไงໝູ່, ມີວຽກຫຍັງໃຫ້ເຮັດ?',
+          "Yo dude, what's the task?",
           'ທຸກຢ່າງພ້ອມແລ້ວ, ເລີ່ມຂຽນໂຄ້ດໄດ້',
           'ພ້ອມເຮັດວຽກຢູ່ທີ່ prompt',
           'ຍິນດີຊ່ວຍເຕັມທີ່, ເກົລ',

@@ -1736,7 +1736,7 @@ export const tk = defineLocale({
       emptyTitle: 'Özleşdirilen endpoint ýok',
       emptyDesc: 'Aşakda OpenAI bilen utgaşýan endpoint goşuň.',
       providerId: 'Üpjün edijiniň ID',
-      endpointUrl: 'Endpoint URL',
+      endpointUrl: 'Bitiş nokta URL',
       defaultModel: 'Deslapky model',
       apiKey: 'API açar',
       useForNewChats: 'Täze söhbetler üçin ulan',

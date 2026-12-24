@@ -1029,12 +1029,12 @@ export const mg = defineLocale({
       tryAgain: 'Andramo indray'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `Tsy nahomby ny fampidirana ny fandrindrana ny mpamatsy fitadidiana: ${error}`,
       retry: 'Andramo indray',
       loading: 'Miampy ny fametrahana ny mpitarika fampahafantarana...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `Safidin'ny ${label}`,
+      pillSet: label => `Napetraka ${label}`,
+      pillUnset: label => `Tsy napetraka ${label}`,
       fullConfig: 'Fametrahana feno…'
     }
   },

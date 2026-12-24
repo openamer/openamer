@@ -475,16 +475,16 @@ export const oj = defineLocale({
         turnOffFailed: "Gaawiin gii-booni'igaadesinoon bwaan."
       },
       themeDescriptions: {
-        cyberpunk: 'Neon green on black — matrix terminal',
-        ember: 'Warm crimson and bronze — forge vibes',
-        midnight: 'Deep blue-violet with cool accents',
-        mono: 'Clean grayscale — minimal and focused',
-        openamer: 'Glass neutrals with OpenAmer blue accents',
-        'openamer-2026': 'Neutral greys, near-black actions, pill composer — the 2026 standard',
-        slate: 'Cool slate blue — focused developer theme'
+        cyberpunk: "Neon giizis zaaga'igan miigwanon — matrix terminal",
+        ember: 'Gichi-miswaabi ishkwaandeg — forge vibes',
+        midnight: 'Gichi-oziibi-miigwanon — cool accents',
+        mono: 'Gichi-waabishk — minimal and focused',
+        openamer: 'Glass neutrals OpenAmer miigwanon',
+        'openamer-2026': 'Neutral greys, near-black actions, pill composer — 2026 standard',
+        slate: 'Cool slate blue — developer theme'
       },
-      themeSearchPlaceholder: 'Search your themes or the VS Code Marketplace…',
-      themeMarketplaceTag: 'From the VS Code Marketplace'
+      themeSearchPlaceholder: 'Baabaa-izhi-wiidookaa-aan…',
+      themeMarketplaceTag: 'VS Code Marketplace'
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
@@ -829,12 +829,12 @@ export const oj = defineLocale({
         }
       },
       moaDesc:
-        'Configure named presets that appear as models under the Mixture of Agents provider. The aggregator is the acting model - it runs every step of the tool loop and most of the run cost is billed to its provider.',
+        "Maajidaabii'an gaa-izhinikaadeg gikendaagwadoon gaa-izhi-mookideg izhinamowinan anaamayi'ii Mixture of Agents gaa-miinang. Gaa-mamawinamowaad o'ow gaa-anokiiwaad izhinamowin - onjidaabii'ige endaso-bimosewin tool loop, miinawaa gichi-niibowa o'ow diba'amaagewin gaa-izhi-miinind gaa-miinang.",
       staleAux: (count, names, provider) =>
         `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
-      otherProviders: 'other providers',
-      setDefault: 'Set default',
-      addPreset: 'Add preset',
+      otherProviders: 'eiyandawen',
+      setDefault: 'Gikendamanen',
+      addPreset: 'Aandizewin',
       addReference: 'ᐊᑐᐣ ᐊᓂᔅᐣ ᒧᐣᐣᐣ',
       aggregator: 'ᐊᑲᐣᐣᐣ'
     },
@@ -899,8 +899,8 @@ export const oj = defineLocale({
       loading: 'ᐯᐣ-ᐯᐣ ᐯᐣ-ᐯᐣ ᐯᐣ-ᐯᐣ...',
       settingsTitle: label => `${label} ᐯᐣ-ᐯᐣ`,
       pillSet: label => `${label} ᐯᐣ-ᐯᐣ`,
-      pillUnset: label => `${label} not set`,
-      fullConfig: 'Full config…'
+      pillUnset: label => `${label} ᐊᓂᔅᐣᐣ`,
+      fullConfig: 'Gikendamanen…'
     }
   },
   commandCenter: {
@@ -1572,9 +1572,9 @@ export const oj = defineLocale({
       subagents: count => `${count}${count === 1 ? '' : 's'} subagents`,
       failed: count => `${count} gii-wanichige`,
       running: count => `${count} izhichige`,
-      cron: 'Cron',
+      cron: 'ᑯᓐ',
       openCron: "Baakoda'an cron jobs",
-      webhooks: 'Webhooks',
+      webhooks: 'ᐌᐱᐦᐅᑯᐠ',
       openWebhooks: "Baakoda'an webhooks",
       starmap: 'Gikendamowin graph',
       openStarmap: "Baakoda'an gikendamowin graph",

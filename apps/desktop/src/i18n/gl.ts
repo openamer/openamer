@@ -335,7 +335,7 @@ export const gl = defineLocale({
         chat: 'Chat e respostas',
         connect: 'Acceso e chaves',
         behavior: 'Comportamento',
-        surface: 'Interface',
+        surface: 'Interfaz',
         system: 'Sistema'
       },
       appearanceViews: {
@@ -1086,7 +1086,7 @@ export const gl = defineLocale({
       scheduled: 'Programado',
       downgrade: 'Rebaixar',
       backToBilling: 'Volver á facturación',
-      plans: 'Plans',
+      plans: 'Planos',
       noPlans: 'Non hai plans dispoñibles para cambiar neste momento.',
       tryAgain: 'Téntao de novo'
     },

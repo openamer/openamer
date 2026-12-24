@@ -850,7 +850,7 @@ export const tl = defineLocale({
       setDefault: 'Itakda bilang default',
       addPreset: 'Magdagdag ng preset',
       addReference: 'Magdagdag ng reference model',
-      aggregator: 'Aggregator'
+      aggregator: 'Tagapag-ipon'
     },
     providers: {
       connectAccount: 'Ikonekta ang account',

@@ -865,12 +865,12 @@ export const bm = defineLocale({
       moaDesc:
         'Ɲɛɲɛ ɲuman preset namɛw fɛn ye modelu dɔrɔn ye Mixture of Agents provider kɔn. Aggregator ye modelu bɛn ye bɛ kɛ — a bɛ ta tool loop bɛɛ ɲin bɛɛ lamɛn ye, ani mɔɲi run cost bɛ billed fɛn ye provider ye.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} ɲɛmɛgɛ ɲinɲana ${count === 1 ? '' : 's'} (${names}) bɛn tuma ${provider} kɔnɔ, i tɛmɛfɛn modɛli dɔɲɔni ma.`,
       otherProviders: 'provider ɲumanw',
       setDefault: 'Ɲɛ default',
       addPreset: 'Ɲa preset',
       addReference: 'Ɲa reference model',
-      aggregator: 'Aggregator'
+      aggregator: 'Jɛla'
     },
     providers: {
       connectAccount: 'Kontu jɔsi',
@@ -1014,8 +1014,8 @@ export const bm = defineLocale({
       delete: 'Endpoint bɔ',
       emptyTitle: 'Endpoint yɛrɛma tɛ',
       emptyDesc: 'OpenAI-bɛn endpoint fara duguma.',
-      providerId: 'Provider ID',
-      endpointUrl: 'Endpoint URL',
+      providerId: 'Furnisɔr ID',
+      endpointUrl: 'Bɔyɔrɔ URL',
       defaultModel: 'Modɛli fɔlɔ',
       apiKey: 'API kille',
       useForNewChats: 'A baara baro kuraw la',
@@ -1065,12 +1065,12 @@ export const bm = defineLocale({
       tryAgain: 'Segin kɛ'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `Hakili furnisɔr labɛnw ma se ka don: ${error}`,
       retry: 'Segin kɛ',
       loading: 'Mɛnɛri provider afɛnɛri na bɛn na…',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `${label} ɲinɲanaw`,
+      pillSet: label => `${label} bɛn`,
+      pillUnset: label => `${label} ma bɛn`,
       fullConfig: 'Config fɛn na…'
     }
   },
@@ -3259,7 +3259,7 @@ I k'a kura n'i b'a fɛ k'a sigi ${mode} default na.`,
           "n'ga bɛ a sɔrɔ, n'ga bɛ sεnε! (>.<)"
         ],
         bodies: [
-          "fasi bug dɔ walla fili-la-fili dɔ, n'bɛ a sεnε k'a sεnε. tests, diffs, PRs - bɛɛ n'bɛ u kε n'a sεnε! *sparkle*",
+          'Bug walima faili sira bila yan, n bɛ a labɛn ni hakɛto ye. Testiw, diffiw, PRw - bɛɛ ni ɲɛmɔgɔya tɛmɛnen ye! *dani*',
           "i bε mun kε! n'bε refactors, tɔgɔ-tɔgɔ-dεmεn, ani kɛbɛ-kɛbɛ repo-w bε n'ya kan (>w<)",
           "i fasi error dɔ, i ka sanu, walla folder kɛbɛ-dɔ. n'bε a sεnε n'a sεnε n'a fana, n'bε commit message sεnε-dɔ kε!",
           "tɔgɔ-tɔgɔ-ba dɔ k'u kε, sεnε-sεnε! n'bε se k'a tests run kε, fili-w sεnε, ani i ka repo k'a kε i ka dεmε <3",
@@ -3275,7 +3275,7 @@ I k'a kura n'i b'a fɛ k'a sigi ${mode} default na.`,
           'tɔgɔ-tɔgɔ-ba tɛ kɛ kɛbɛ'
         ],
         bodies: [
-          "i a fɔ mun bε fana. n'bε fili-w jamu, n'bε u kɔrɔsεn, n'bε diff dɔ kε taga i ka taga-ba la sɔn-tɔgɔ-ba k'a sɔrɔ.",
+          'Fɔ n ye mun ye min sɔbɛ. N bɛ failiw kalan, ka bolo taabolo ɲini, ka diffi to tabali kan sɔgɔma fɛ.',
           "i bε bug dɔ. n'bε sabari ani terminal dɔ. i tɔgɔ-tɔgɔ-ba a fɔ, n'bε a kɔrɔsεn k'a sɔrɔ.",
           "fasi stack trace, fili-kɔrɔsεn, ani alibi. n'bε u jamu n'bε ɲumanya-ba sɔrɔ.",
           "bug bɛɛ bε taga-la-fili kε. i dεmε n'ye repo ani taga-dɔ - n'bε a kɔrɔsεn, n'bε a sεnε, n'bε fili-ba kε.",
@@ -3291,7 +3291,7 @@ I k'a kura n'i b'a fɛ k'a sigi ${mode} default na.`,
           'repo-ba min tɛ jamu-ba, o tɛ kɛ kɛbɛ'
         ],
         bodies: [
-          'mun bε i yε? i a fɔ, an bε a jamu, a ka sεbε, ani a ka sεnε-ba.',
+          'Mun gɛlɛnna bɛ i ɲɛfɛ? A fɔ, an bɛ a cogo, a sababu, ani a ɲɛbɔ sɔsɔ.',
           "bug bɛɛ bε jamu-ba kε. i ka jamu-ba dεmε; n'bε jamu, n'bε sεbε, n'bε jamu-ba sɔrɔ - ani patch dɔ.",
           "i bε mun sεbε, walla mun jamu? n'bε jamu-ba kε, n'bε edit kε, n'bε tests-ma sεnε.",
           "i ka sanu-ba fɔ. n'bε fili-w, tests, ani docs-w la jamu, n'bε jamu-ba fɔ.",
@@ -3307,7 +3307,7 @@ I k'a kura n'i b'a fɛ k'a sigi ${mode} default na.`,
           "Yo ho! n'bε orders-w la"
         ],
         bodies: [
-          "i tɔgɔ-tɔgɔ-ba a fɔ - bug dɔ, feature dɔ, cursed test dɔ - n'bε a kɔrɔsεn, matey. Diffs bε sɔrɔ.",
+          'I ka bug, feature, walima test dantigɛlen fɔ - n bɛ a tugu, n teri. Diffiw ye naafolo ye.',
           "i dεmε n'ye charts-w (code-ba) la, n'bε hull-ba sεnε, n'bε cannons-w (tests) run kε, n'bε PR sεnε-dɔ kε.",
           "fasi error dɔ walla plan dɔ, ye scurvy dog. n'bε stack trace jamu n'bε treasure sɔrɔ: green tests.",
           "i a fɔ min bε X mark-ba la. n'bε jamu, n'bε edit kε, n'bε commit kε crew-ba fana, arrr.",
@@ -3316,14 +3316,14 @@ I k'a kura n'i b'a fɛ k'a sigi ${mode} default na.`,
       },
       shakespeare: {
         headlines: [
-          'i bε mun sanu-ba dεmε?',
+          "N b'i deli, mun baara le i nana ni a ye?",
           'Hark! OpenAmer bε fana',
           'mun bε i ka repository la?',
           'stage-ba bε fana, cursor bε fana-fana kε',
           "i la fɔ, n'bε a kε"
         ],
         bodies: [
-          "i la fɔ i ka bug, i ka fili, i ka weary test, n'bε a sεnε scholar-ba fana ani honest diff.",
+          'Fɔ i bug, i faili, i test sɛgɛnnin, n bɛ a labɛn ni dɔnnikɛla bolo ani diff tigilen ye.',
           "i tɔgɔ-tɔgɔ-ba code-ba min bε i vex kε. n'bε jamu, n'bε revise kε, n'bε patch sεnε-dɔ kε.",
           "i dεmε n'ye stack trace walla i ka dream. n'bε fili-w jamu, n'bε tests run kε, n'bε jamu-ba fɔ.",
           'i ka sanu-ba fɔ, good sir walla madam. i ka branches-w bε sεnε, i ka bugs-w bε taga.',
@@ -3339,7 +3339,7 @@ I k'a kura n'i b'a fɛ k'a sigi ${mode} default na.`,
           'Tide-ba bε fana, cursor bε fana-fana kε'
         ],
         bodies: [
-          "fasi fili dɔ, bug dɔ, gnarly stack trace dɔ - n'bε a sεnε. Clean diffs, green tests, no wipeouts.",
+          'Faili, bug, walima stack trace gɛlɛn bila yan - n bɛ a kun bɔ. Diffi saniw, testi binw, wipeout tɛ.',
           'fasi i ka repo path walla bug min bε i bumming kε. an bε paddle kε, a sεnε, an bε paddle kε. Easy.',
           "i la fɔ vibe-ba: feature, refactor, hotfix. n'bε tests run kε, n'bε patch ship kε, n'bε a kε mellow, brah.",
           "Big bug? Little typo? Whole rewrite? i la fɔ. n'bε code-ba kε; i bε chill kε rad commits-w ma.",

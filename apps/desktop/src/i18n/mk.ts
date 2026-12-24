@@ -436,7 +436,7 @@ export const mk = defineLocale({
         intro:
           'Усвои анимиран маскот од petdex што ќе се леви над апликацијата и ќе реагира на активностите во OpenAmer — ќе трчи додека се извршуваат алатките, ќе слави при успех и ќе се докачува при грешки.',
         restartHint:
-          'Дом磨合чињата е потребно брзо рестартирање — апликацијата е стартирана пред додавањето на оваа функција. Затвори го и отвори го повторно OpenAmer, па врати се овде.',
+          'На миленичињата им треба брзо рестартирање — апликацијата што работи е стартувана пред да се додаде оваа функција. Затворете ја и повторно отворете ја OpenAmer, потоа вратете се тука.',
         on: 'Вкл.',
         off: 'Искл.',
         scaleTitle: 'Големина',
@@ -831,7 +831,7 @@ export const mk = defineLocale({
       moaDesc:
         'Конфигурирајте именувани пресети кои се појавуваат како модели под провајдерот Mixture of Agents. Агрегаторот е активниот модел - тој го извршува секој чекор од јазот на алатките и повеќето од трошокот на извршувањето се наплатува на неговиот провајдер.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} помошна задача${count === 1 ? '' : 's'} (${names}) сѐ уште се извршува на ${provider}, а не на вашиот главен модел.`,
       otherProviders: 'други провајдери',
       setDefault: 'Постави како стандардно',
       addPreset: 'Додај пресет',
@@ -1040,12 +1040,12 @@ export const mk = defineLocale({
       tryAgain: 'Обиди се повторно'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `Не успеа вчитувањето на поставките за давателот на меморија: ${error}`,
       retry: 'Обиди се повторно',
       loading: 'Вчитување на поставките на провајдерот за меморија...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `Поставки за ${label}`,
+      pillSet: label => `${label} е поставено`,
+      pillUnset: label => `${label} не е поставено`,
       fullConfig: 'Целосна конфигурација…'
     }
   },
@@ -1770,9 +1770,9 @@ export const mk = defineLocale({
     deliveryLabels: {
       email: 'Имејл',
       local: 'Овој десктоп',
-      telegram: 'Телеграм',
-      discord: 'Дискорд',
-      slack: 'Слак'
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'Дневно',
