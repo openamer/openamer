@@ -925,6 +925,13 @@ def _render_inline_unified_diff(diff: str) -> list[str]:
     rendered: list[str] = []
     from_file = None
     to_file = None
+    old_no = new_no = 0
+
+    def _gutter(old: int | None, new: int | None) -> str:
+        """Two-column gutter, Codex-style: which line moved on which side."""
+        left = f"{old:>4}" if old else "    "
+        right = f"{new:>4}" if new else "    "
+        return f"{_diff_dim()}{left} │ {right} │ {_ANSI_RESET}"
 
     for raw_line in diff.splitlines():
         if raw_line.startswith("--- "):
@@ -936,16 +943,23 @@ def _render_inline_unified_diff(diff: str) -> list[str]:
                 rendered.append(f"{_diff_file()}{from_file or 'a/?'} → {to_file or 'b/?'}{_ANSI_RESET}")
             continue
         if raw_line.startswith("@@"):
+            m = re.match(r"@@ -(\d+)(?:,\d+)? \+(\d+)(?:,\d+)? @@", raw_line)
+            if m:
+                old_no, new_no = int(m.group(1)), int(m.group(2))
             rendered.append(f"{_diff_hunk()}{raw_line}{_ANSI_RESET}")
             continue
         if raw_line.startswith("-"):
-            rendered.append(f"{_diff_minus()}{raw_line}{_ANSI_RESET}")
+            rendered.append(f"{_gutter(old_no, None)}{_diff_minus()}{raw_line[1:]}{_ANSI_RESET}")
+            old_no += 1
             continue
         if raw_line.startswith("+"):
-            rendered.append(f"{_diff_plus()}{raw_line}{_ANSI_RESET}")
+            rendered.append(f"{_gutter(None, new_no)}{_diff_plus()}{raw_line[1:]}{_ANSI_RESET}")
+            new_no += 1
             continue
         if raw_line.startswith(" "):
-            rendered.append(f"{_diff_dim()}{raw_line}{_ANSI_RESET}")
+            rendered.append(f"{_gutter(old_no, new_no)}{_diff_dim()}{raw_line[1:]}{_ANSI_RESET}")
+            old_no += 1
+            new_no += 1
             continue
         if raw_line:
             rendered.append(raw_line)
