@@ -1284,6 +1284,14 @@ FILE_EXTS = (".py", ".json", ".md", ".db", ".yaml", ".yml", ".toml", ".lock",
              ".ini", ".cfg", ".zip", ".log", ".csv", ".txt", ".bat", ".ps1",
              ".exe", ".dll", ".whl", ".gz", ".tar")
 
+# Paths that are gone by nature: a temp file, a build cache, an archive that was
+# unpacked once. "Use when tmp/kb.json is missing" teaches nothing.
+VOLATILE_SEGMENTS = frozenset({
+    "tmp", "temp", "appdata", "node_modules", "site-packages", "__pycache__",
+    ".worktrees", "downloads", "cache",
+})
+ARCHIVE_EXTS = (".zip", ".whl", ".tar", ".gz", ".7z", ".rar", ".msi", ".iso")
+
 
 def _topic_key(subject: str) -> str:
     """Aggregation key for an error subject, truncated at a PATH BOUNDARY.
@@ -1337,6 +1345,15 @@ def _topic_reject_reason(topic: str) -> str:
     # 'nposting-to-openamer-18', 'n3-pid-restart-pr-ft-ob-ein-prozess-').
     if "/" not in t and not t.lower().endswith(FILE_EXTS):
         return "not_a_path"
+    # A missing temp file or archive was missing once, in one session, and will
+    # never be missing again in the same way. Live examples in the population:
+    # darwin-harvested-tmp-kb-json, darwin-harvested-c-users-damir-go-zip.
+    _low = t.replace(chr(92), "/").lower()
+    _parts = [p for p in _low.split("/") if p]
+    if any(p in VOLATILE_SEGMENTS for p in _parts[:-1]):
+        return "volatile_path"
+    if _low.endswith(ARCHIVE_EXTS):
+        return "archive_path"
     seg = t.replace(chr(92), "/").split("/")[-1]
     if len(re.sub(r"[^a-z0-9]", "", seg.lower())) < _TOPIC_MIN_SEG:
         return "torn_segment" if seg else "empty_segment"
