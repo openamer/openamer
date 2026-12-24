@@ -108,12 +108,20 @@ def test_genuine_capability_row_still_maps():
     assert "headline" not in r["identified_gap"].lower(), r["identified_gap"]
 
 
-def test_unmappable_non_headline_prose_still_reports_a_lexicon_gap():
-    """A long non-answer that is not a headline keeps the original wording."""
+def test_unmappable_non_headline_prose_is_named_off_subject_not_a_headline():
+    """A long non-answer that is not a headline is named off-subject (14.12.26).
+
+    This row ("Foray into the Web, Windows 95 ..." x4 under an OpenHands-agent
+    question) shares no content word with its own question and carries no
+    agent-domain vocabulary, i.e. it IS a wrong-subject join -- the fix is the
+    learner's query/source selection, not a new lexicon token. The guard this
+    test has always existed for is unchanged: a non-headline row must never be
+    labelled a headline.
+    """
     r = _run([(("Competitor intelligence: OpenHands agent architecture updates"),
                "Foray into the Web, Windows 95, Windows XP, and Xbox 1. " * 4)])
     assert "NOT mappable" in r["result"], r["result"]
-    assert "lexicon" in r["proposed_fix"], r["proposed_fix"]
+    assert "off-subject row" in r["result"], r["result"]
     assert "headline signal" not in r["result"], r["result"]
 
 
