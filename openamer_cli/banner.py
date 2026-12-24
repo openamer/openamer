@@ -534,6 +534,58 @@ def _display_toolset_name(toolset_name: str) -> str:
     )
 
 
+_AVAILABILITY_TTL_S = 600.0
+
+
+def _cached_tool_availability():
+    """Unavailable toolsets, served from cache with a background refresh.
+
+    Measured 2026-12-24: the welcome banner took 3.5 s to render, most of it in
+    ``check_tool_availability`` -- the first screen stayed black while optional
+    integrations probed the network. The verdict is display-only, so a cached
+    one renders at once and a stale one is refreshed in a daemon thread.
+    """
+    import json
+    import threading
+
+    # Resolve at call time so a patched checker (tests) is honoured, and bypass
+    # the cache whenever the checker is not the real one from model_tools.
+    import model_tools as _model_tools
+
+    check_fn = getattr(_model_tools, "check_tool_availability")
+    if getattr(check_fn, "__module__", "") != "model_tools":
+        return list(check_fn(quiet=True)[1])
+
+    path = os.path.join(get_openamer_home(), "cache", "tool_availability.json")
+
+    def _read():
+        try:
+            with open(path, encoding="utf-8") as fh:
+                data = json.load(fh)
+            return list(data.get("unavailable") or []), float(data.get("ts") or 0)
+        except Exception:
+            return None, 0.0
+
+    def _refresh():
+        try:
+            _, unavailable = check_fn(quiet=True)
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            tmp = path + ".tmp"
+            with open(tmp, "w", encoding="utf-8") as fh:
+                json.dump({"ts": time.time(), "unavailable": sorted(unavailable)}, fh)
+            os.replace(tmp, path)
+        except Exception:
+            pass
+
+    cached, ts = _read()
+    if cached is None:
+        _refresh()
+        return _read()[0] or []
+    if time.time() - ts > _AVAILABILITY_TTL_S:
+        threading.Thread(target=_refresh, daemon=True).start()
+    return cached
+
+
 def build_welcome_banner(console: "Console", model: str, cwd: str,
                          tools: List[dict] = None,
                          enabled_toolsets: List[str] = None,
@@ -566,7 +618,7 @@ def build_welcome_banner(console: "Console", model: str, cwd: str,
     tools = tools or []
     enabled_toolsets = enabled_toolsets or []
 
-    _, unavailable_toolsets = check_tool_availability(quiet=True)
+    unavailable_toolsets = _cached_tool_availability()
     # The availability check walks the GLOBAL toolset registry, so it includes
     # toolsets that aren't part of this agent's platform set at all (e.g.
     # `discord`, `feishu_doc` on a CLI session). Those must never surface in the
