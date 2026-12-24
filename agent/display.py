@@ -1528,7 +1528,10 @@ def _get_cute_tool_message(
     if tool_name == "execute_code":
         code = args.get("code", "")
         first_line = code.strip().split("\n")[0] if code.strip() else ""
-        return _wrap(f"┊ 🐍 exec      {_trunc(first_line, 35)}  {dur}")
+        # The brand mark, one cell wide. The snake and the old "OA" text made
+        # the padded verb drift (and the emoji is missing on minimal fonts);
+        # ◆ is the same mark the header carries.
+        return _wrap(f"┊ ◆ exec      {_trunc(first_line, 35)}  {dur}")
     if tool_name == "delegate_task":
         tasks = args.get("tasks")
         if tasks and isinstance(tasks, list):
