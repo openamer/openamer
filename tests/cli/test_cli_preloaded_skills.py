@@ -112,7 +112,7 @@ def test_show_banner_does_not_print_skills():
     cli_obj.preloaded_skills = ["openamer-agent-dev", "github-auth"]
     cli_obj.console = MagicMock()
 
-    with patch("cli.build_welcome_banner") as mock_banner, patch(
+    with patch("openamer_cli.splash_view.render") as mock_splash, patch(
         "shutil.get_terminal_size", return_value=os.terminal_size((120, 40))
     ):
         cli_obj.show_banner()
@@ -124,4 +124,4 @@ def test_show_banner_does_not_print_skills():
     ]
     startup_lines = [line for line in print_calls if "Activated skills:" in line]
     assert len(startup_lines) == 0
-    assert mock_banner.call_count == 1
+    assert mock_splash.call_count == 1
