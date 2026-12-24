@@ -2879,7 +2879,7 @@ Deixa-ho buit per mantenir el predeterminat de ${mode}.`,
     layoutNamePlaceholder: fallback => `Nom del disseny (${fallback})`,
     saveApply: 'Desa i aplica',
     notExpressible: "aquesta disposició s'encaixa (molineta) — encara no es pot expressar com a divisions anidades",
-    zoneCount: count => `${count} zones`
+    zoneCount: count => `Zones de ${count}`
   },
   assistant: {
     thread: {

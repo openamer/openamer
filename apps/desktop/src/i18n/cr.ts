@@ -517,11 +517,11 @@ export const cr = defineLocale({
       themeProfileNote: profile => `Spremljeno za profil ${profile} — svaki profil zadržava vlastitu temu.`,
       installed: name => `Instalirano “${name}”.`,
       themeDescriptions: {
-        cyberpunk: 'Neon green on black — matrix terminal',
-        ember: 'Warm crimson and bronze — forge vibes',
-        midnight: 'Deep blue-violet with cool accents',
-        mono: 'Clean grayscale — minimal and focused',
-        openamer: 'Glass neutrals with OpenAmer blue accents',
+        cyberpunk: 'Neon askiwiya kisewahi — matrix terminal',
+        ember: 'Misiw mehtasiw, pihkawiya — makhihk mowin',
+        midnight: 'Mihkisew manituwiya, misiw mowin',
+        mono: 'Kakwihk kisewahihk — kakwihk, pakwenihk',
+        openamer: 'Kihci kisewahihk, OpenAmer manituwiya mowin',
         'openamer-2026': 'ᓈᐣᐤᐣ ᐄᐣᐤᐣ, ᐄᐣᐤᐣ ᐄᐣᐤᐣ, ᐄᐣᐤᐣ ᐄᐣᐤᐣ — 2026 ᐋᐣᐤᐣ',
         slate: 'ᐄᐣᐤᐣ ᐄᐣᐤᐣ — ᐄᐣᐤᐣ ᐄᐣᐤᐣ'
       },
@@ -847,7 +847,7 @@ export const cr = defineLocale({
       setDefault: 'ᐄᐣᐤᐣ ᐄᐣᐤᐣ',
       addPreset: 'ᐄᐣᐤᐣ ᐄᐣᐤᐣ',
       addReference: 'ᐄᐣᐤᐣ ᐄᐣᐤᐣ ᐄᐣᐤᐣ',
-      aggregator: 'Aggregator'
+      aggregator: 'Mawiyak'
     },
     providers: {
       disconnectInTerminal: 'Kakwēcihcikē (terminal ohci kā-āyimōt command kā-pimipayihtāk)',
@@ -1047,13 +1047,13 @@ export const cr = defineLocale({
       checking: 'kî-wâpamêwâw Computer Use status…',
       installHint: 'Install cua-driver backend kî-wâpamêwâw kâ-mîcisowin kâ-mîcisowin.',
       screenRecording: 'Sîpîyâwêwin',
-      driverHealth: 'Driver health',
+      driverHealth: 'Kawinihk kawekanihtasiwin',
       ready: 'Computer Use kî-wâpamêwâw. Ask the agent to capture an app and click around.'
     },
     uninstall: {
-      dangerZone: 'Danger zone',
-      confirm: 'Confirm uninstall',
-      action: 'Uninstall OpenAmer',
+      dangerZone: 'Kisihtinihk eskwini',
+      confirm: 'Kakwichin itasinihk',
+      action: 'Itasin OpenAmer',
       guiTitle: 'ᐄᐦᐄᐄᐄ ᐄᐦᐄᐄᐄ ᐄᐦᐄᐄᐄ',
       guiDesc: 'ᐄᐦᐄᐄᐄ ᐄᐦᐄᐄᐄ. OpenAmer ᐄᐦᐄᐄᐄ, ᐄᐦᐄᐄᐄ, ᐄᐦᐄᐄᐄ ᐄᐦᐄᐄᐄ.',
       guiConsequence: 'ᐄᐦᐄᐄᐄ ᐄᐦᐄᐄᐄ (ᐄᐦᐄᐄᐄ ᐄᐦᐄᐄᐄ ᐄᐦᐄᐄᐄ)',
@@ -1080,19 +1080,19 @@ export const cr = defineLocale({
       currentPlan: 'ᐯᐯᐯᐯ ᐯᐯᐯᐯ',
       scheduled: 'ᐯᐯᐯᐯ',
       downgrade: 'ᐯᐯᐯᐯ',
-      backToBilling: 'Back to billing',
-      plans: 'Plans',
-      noPlans: 'No plans are available to change to right now.',
-      tryAgain: 'Try again'
+      backToBilling: 'Kihkiminahw manitowapin',
+      plans: 'Wahanihk',
+      noPlans: 'Kikwayin wahanihk nakisinihk ninin.',
+      tryAgain: 'Nakatihk'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
-      retry: 'Retry',
-      loading: 'Loading memory provider settings...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
-      fullConfig: 'Full config…'
+      loadFailed: error => `Kikinihk mawiyak nastawinin ninishtinihk: ${error}`,
+      retry: 'Nakatihk',
+      loading: 'Kikinihk mawiyak nastawinin ninihk...',
+      settingsTitle: label => `${label} ᐋᐧᐯᐧᐯᐧᐯᐧ`,
+      pillSet: label => `${label} ᐋᐧᐯᐧᐯᐧᐯᐧ`,
+      pillUnset: label => `${label} ᐋᐧᐯᐧᐯᐧᐯᐧ`,
+      fullConfig: 'Nastawin kikinihk…'
     }
   },
   skills: {
@@ -1978,7 +1978,7 @@ export const cr = defineLocale({
     chat: 'Kīkīwēwin',
     copyUrl: 'Māmiskōtam URL',
     copyPath: 'Māmiskōtam mēskanaw',
-    rangeOf: (start, end, total) => `${start}-${end} of ${total}`,
+    rangeOf: (start, end, total) => `${start}-${end} ᐑ ${total}`,
     goToPage: (itemLabel, page) => `ᐃᑐᐦᑌ ${itemLabel} ᐸᐦᑭᐢᑕᐦᐃᑲᐣ ${page}`
   },
   sidebar: {

@@ -891,7 +891,7 @@ export const fr = defineLocale({
       moaDesc:
         "Configurez des préréglages nommés qui apparaissent comme des modèles sous le fournisseur Mixture of Agents. L'agrégateur est le modèle actif - il exécute chaque étape de la boucle d'outils et la majeure partie du coût d'exécution est facturée à son fournisseur.",
       staleAux: (count, names, provider) =>
-        `${count} ${count === 1 ? 'tâche' : 'tâches'} d’appoint (${names}) toujours en cours sur ${provider}, pas votre modèle principal.`,
+        `${count} ${count === 1 ? 'tâche' : 'tâches'} auxiliaire (${names}) tourne encore sur ${provider}, pas votre modèle principal.`,
       otherProviders: 'autres fournisseurs',
       setDefault: 'Définir par défaut',
       addPreset: 'Ajouter un préréglage',
@@ -1104,7 +1104,7 @@ export const fr = defineLocale({
       retry: 'Réessayer',
       loading: 'Chargement des paramètres du fournisseur de mémoire...',
       settingsTitle: label => `Paramètres de ${label}`,
-      pillSet: label => `${label} défini`,
+      pillSet: label => `${label} set`,
       pillUnset: label => `${label} non défini`,
       fullConfig: 'Config complète…'
     }
@@ -1768,7 +1768,7 @@ export const fr = defineLocale({
     color: 'Couleur…',
     colorFor: name => `Couleur pour ${name}`,
     setColor: color => `Définir la couleur ${color}`,
-    autoColor: 'Auto',
+    autoColor: 'Automatique',
     noProfiles: 'Aucun profil pour l’instant.',
     selectPrompt: 'Sélectionnez un profil pour voir ses détails.',
     refresh: 'Actualiser les profils',
@@ -1995,7 +1995,7 @@ Laissez vide pour conserver la valeur par défaut ${mode}.`,
     colLocationFile: 'Chemin',
     colLocationDefault: 'Emplacement',
     colSession: 'Session',
-    kindImage: 'Image',
+    kindImage: 'image',
     kindFile: 'fichier',
     kindLink: 'lien',
     chat: 'Discussion',

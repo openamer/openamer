@@ -336,7 +336,7 @@ export const iu = defineLocale({
         connect: 'ᐊᓪᓚᕈᑎᑦ ᐊᒻᒪ ᑭᓕᑦ',
         behavior: 'ᐱᓕᕆᔾᔪᑎᒃ',
         surface: 'ᖃᐅᔨᓴᕈᑎᒃ',
-        system: 'System'
+        system: 'ᓯᔅᑕᒥ'
       },
       appearanceViews: {
         display: 'ᑕᑯᒃᓴᐅᑎᒃ',
@@ -1019,9 +1019,9 @@ export const iu = defineLocale({
       emptyTitle: 'ᑐᑭᖃᙱᑦᑐᑦ ᐊᓪᓚᕈᑎᑦ',
       emptyDesc: 'ᐊᓪᓚᕈᑎᒃ OpenAI-ᒧᑦ ᐊᑐᖅᑕᐅᔪᖅ ᐊᑕᐅᔪᖅ ᑕᑯᒃᓴᐅᑎᒃ ᐊᑕᐅᔪᖅ.',
       providerId: 'ᐱᓕᕆᔨᐅᔪᑦ ᐊᐃ ډᐃ',
-      endpointUrl: 'Endpoint URL',
+      endpointUrl: 'Endpoynt URL',
       defaultModel: 'ᐱᖁᑎ ᐱᖁᑎᒃᓴᐅᑎᒃ',
-      apiKey: 'API Key',
+      apiKey: 'API aipilaq',
       useForNewChats: 'ᐊᑐᖅᑕᐅᔪᖅ ᐅᖃᓪᓚᒃᑐᑎᒃ ᓄᑖᓄᑦ',
       discover: 'Kinaatitut model-it',
       newEndpoint: 'Nunaaqtuq nutaaq'
@@ -1029,12 +1029,12 @@ export const iu = defineLocale({
     computerUse: {
       checking: 'Computer Use status-ia qaujisarniq…',
       installHint: 'Install-it cua-driver backend-ia atuqtuq computer-ia aqqunittuq.',
-      screenRecording: 'Screen Recording',
-      driverHealth: 'Driver health',
+      screenRecording: 'Allattuk allattuksuaq',
+      driverHealth: 'Kallurik siqsuta',
       ready: 'Computer Use ready-uqqutit. Agent-ia qaujisartuq app-ia capture-it click-it.'
     },
     uninstall: {
-      dangerZone: 'Danger zone',
+      dangerZone: 'Sikuut area',
       confirm: 'ᐅᑎᓯᒋᑦ ᐊᓯᐊᓂᕈᑎ',
       action: 'OpenAmer ᐊᓯᐊᓂᕈᑎ',
       guiTitle: 'Chat GUI ᐊᓯᐊᓂᕈᑎ ᐊelwvᐃ',
@@ -1185,7 +1185,7 @@ export const iu = defineLocale({
     searchPlugins: 'ᐐᓚܓᔅᓂᒃ ᕿᒥᕐᕈᑎ...',
     pluginsCount: n => `${n} ᐐᓚܓᔅᓂᒃ`,
     pluginsEmptyTitle: 'ᐐᓚܓᔅᓂᒃ ᑐᓂᓯᓚᐅᙱᑦᑐᑦ',
-    pluginsEmptyDesc: 'Install one from a Git repository above — agent plugins stay inert until enabled.',
+    pluginsEmptyDesc: 'Git repositorii from one installerit — agent plugins enabled-uni kii tuaten inirnaqtut.',
     pluginsNoMatch: 'ᐐᓚܓᔅᓂᒃ ᕿᒥᕐᕈᑎᒧᑦ ᑐᑭᓕོᖅᑐᑦ ᓇᓂᓯᓚᐅᙱᑦᑐᑦ',
     pluginsLoadFailed: 'ᐊᓯᖅᑯᓯ ᐱᓕᖅᑕᖅ ᐱᓕᖅᑕᖅ',
     pluginsInstall: 'ᐊᓚᖏᑦ',
@@ -1200,7 +1200,7 @@ export const iu = defineLocale({
     pluginsDiscoverAction: query => `GitHub-mi search-iqquvut "${query}"`,
     pluginsDiscoverResults: (n, query) => `${n} ᑎᑎᕋᐅᓯᕐᕕᑦ ᓇᓗᓇᐃᖅᓯᒪᔪᑦ openamer-plugin ᒥᒃᓵᓄᑦ "${query}"`,
     pluginsDiscoverEmpty: query =>
-      `Nothing on GitHub for "${query}" — the search only finds repositories carrying the openamer-plugin topic, and unauthenticated GitHub search is rate limited. Install an exact owner/repo above instead.`,
+      `GitHub-mi ${query} ᖃᐅᔨራᑕᐅ질ᓚᐅᖅᑐᖅ — search-it openamer-plugin topic-mik qaujisartuq, GitHub search-it rate limited-tuq. Install-iqsiuqtuk owner/repo-mik.`,
     pluginsStatusInactive: 'ᐊᐃᑉᐱᖅᑐᖅ',
     pluginsToggleFailed: 'ᐱᓚᒍᐃᑦ ᐊᓯᐊᕈᑕᐅᔪᓐᓇᙱᑦᑐᖅ'
   },
@@ -3431,7 +3431,7 @@ export const iu = defineLocale({
     agents: 'ᐱᑎᑦᑎᔩᑦ',
     artifacts: 'ᓴᓇᐅᑎᑦ',
     keybinds: 'ᑭBoardManagerᐅᑉ ᐊᑐᐃᓐᓇᖅᑐᑦ',
-    about: 'About OpenAmer',
+    about: 'OpenAmer pillaga',
     search: 'ᕿᓂᕐᓂᖅ',
     language: 'ᐅᖃᐅᓯᖅ',
     theme: 'ᑕᑯᒃᓴᐅᑎ',

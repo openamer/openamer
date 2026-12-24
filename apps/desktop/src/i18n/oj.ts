@@ -829,7 +829,7 @@ export const oj = defineLocale({
         }
       },
       moaDesc:
-        'Configure named presets that appear as models under the Mixture of Agents provider. The aggregator is the acting model - it runs every step of the tool loop and most of the run cost is billed to its provider.',
+        "Maajidaabii'an gaa-izhinikaadeg gikendaagwadoon gaa-izhi-mookideg izhinamowinan anaamayi'ii Mixture of Agents gaa-miinang. Gaa-mamawinamowaad o'ow gaa-anokiiwaad izhinamowin - onjidaabii'ige endaso-bimosewin tool loop, miinawaa gichi-niibowa o'ow diba'amaagewin gaa-izhi-miinind gaa-miinang.",
       staleAux: (count, names, provider) =>
         `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
       otherProviders: 'eiyandawen',
