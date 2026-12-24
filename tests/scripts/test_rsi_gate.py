@@ -119,3 +119,49 @@ def test_an_explicit_score_skips_the_harness(gate, monkeypatch, capsys):
     monkeypatch.setattr(gate, "_bench_run", boom)
     monkeypatch.setattr(sys, "argv", ["rsi_gate.py", "check", "--score", "0.891"])
     assert gate.main() == 0
+
+
+def test_a_different_item_count_is_not_compared(gate, monkeypatch, capsys):
+    """23 items and 28 items are different instruments, not a capability loss."""
+    gate.STATE.write_text(json.dumps({"history": [
+        {"score": 0.89, "instrument": "local|28"},
+        {"score": 0.90, "instrument": "local|28"},
+        {"score": 0.89, "instrument": "local|28"},
+    ]}), encoding="utf-8")
+    run = {"overall_accuracy": 0.70, "harness_ok": True, "unscored": 0, "scored_items": 23}
+    code, out = _check(gate, monkeypatch, run, capsys)
+    assert code == 0, out
+
+def test_the_reference_is_the_median_not_the_peak(gate, monkeypatch, capsys):
+    """One lucky run must not raise the bar every later run is judged against."""
+    gate.STATE.write_text(json.dumps({"best_ever": 0.99, "history": [
+        {"score": 0.85, "instrument": "unknown|28"},
+        {"score": 0.86, "instrument": "unknown|28"},
+        {"score": 0.85, "instrument": "unknown|28"},
+    ]}), encoding="utf-8")
+    run = {"overall_accuracy": 0.80, "harness_ok": True, "unscored": 0, "scored_items": 28}
+    code, out = _check(gate, monkeypatch, run, capsys)
+    assert code == 0, out
+
+def test_a_median_reference_still_catches_a_real_drop(gate, monkeypatch, capsys):
+    gate.STATE.write_text(json.dumps({"history": [
+        {"score": 0.891, "instrument": "unknown|28"},
+        {"score": 0.891, "instrument": "unknown|28"},
+        {"score": 0.891, "instrument": "unknown|28"},
+    ]}), encoding="utf-8")
+    run = {"overall_accuracy": 0.700, "harness_ok": True, "unscored": 0, "scored_items": 28}
+    code, out = _check(gate, monkeypatch, run, capsys)
+    assert code == 1
+    assert out["status"] == "regression"
+    assert out["basis"] == "median"
+    assert out["samples"] == 3
+    assert out["delta"] == pytest.approx(-0.191, abs=1e-3)
+
+def test_runs_are_recorded_and_the_history_stays_bounded(gate, monkeypatch, capsys):
+    """The reference needs a history, and state.json must not grow without end."""
+    run = {"overall_accuracy": 0.85, "harness_ok": True, "unscored": 0, "scored_items": 28}
+    for _ in range(gate.HISTORY_LIMIT + 7):
+        _check(gate, monkeypatch, run, capsys)
+    history = _state(gate)["history"]
+    assert len(history) == gate.HISTORY_LIMIT
+    assert history[-1]["instrument"] == "unknown|28"

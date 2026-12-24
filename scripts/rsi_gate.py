@@ -38,6 +38,7 @@ import argparse
 import json
 import os
 import shutil
+import statistics
 import sys
 import time
 from pathlib import Path
@@ -52,6 +53,17 @@ SNAP_DIR = GATE_DIR / "snapshot"
 STATE = GATE_DIR / "state.json"
 
 DEFAULT_TOLERANCE = 0.09  # above the measured post-fix noise floor, see below
+
+# Rolling window and minimum sample count for the reference value.
+#
+# Why not a maximum: `best_ever` is the PEAK of every run ever scored, so one
+# lucky run raises the bar permanently and every ordinary run afterwards reads as
+# a regression. Measured 2026-12-24: the gate cried "0.748 -> 0.596" on a score
+# that swung 0.847 / 0.650 three minutes apart on the same host.
+# A median of the recent same-instrument runs is the noise floor, which is what a
+# new measurement should have to fall below before it counts as a loss.
+HISTORY_LIMIT = 48          # ~4 instruments x 12 runs kept in state.json
+MIN_REFERENCE_SAMPLES = 3   # a median of two values is not a measured floor
 
 # NOISE FLOOR, RE-MEASURED 2026-12-05 (second measurement; the first was wrong).
 #
@@ -151,6 +163,48 @@ def _sha(p: Path) -> str:
     return hashlib.sha256(p.read_bytes()).hexdigest()[:16]
 
 
+def _instrument(run: dict, explicit: bool) -> str:
+    """What was measured, not just how well.
+
+    A score from 23 items is not comparable to one from 28: a single question is
+    1/23 vs 1/28 of the scale, so the same model scores differently there.
+    Comparing across item counts is how a set change becomes a "capability loss".
+    """
+    if explicit:
+        return "explicit"
+    backend = str(run.get("backend") or "unknown")
+    items = int(run.get("scored_items") or 0)
+    return f"{backend}|{items}"
+
+
+def _reference(st: dict, instrument: str) -> tuple[float | None, int, str]:
+    """The value a new run must hold against, and where that value came from.
+
+    A rolling median of the same instrument once enough samples exist. Before
+    that, the legacy global ``best_ever`` keeps an existing install behaving as
+    it did. ``None`` means there is nothing to compare against yet -- a gate must
+    not invent a regression out of its first three measurements.
+    """
+    same = [h for h in (st.get("history") or []) if h.get("instrument") == instrument]
+    if len(same) >= MIN_REFERENCE_SAMPLES:
+        return statistics.median([float(h["score"]) for h in same]), len(same), "median"
+    legacy = st.get("best_ever")
+    if legacy is not None:
+        return float(legacy), len(same), "best_ever"
+    return None, len(same), "none"
+
+
+def _remember(st: dict, score: float, instrument: str) -> None:
+    """Append this run to the rolling history, keeping only the newest entries."""
+    hist = list(st.get("history") or [])
+    hist.append({
+        "score": round(score, 6),
+        "instrument": instrument,
+        "ts": time.strftime("%Y-%m-%dT%H:%M:%S"),
+    })
+    st["history"] = hist[-HISTORY_LIMIT:]
+
+
 def cmd_check(args) -> int:
     """Objective watchdog: benchmark vs. best-ever, silent while it holds.
 
@@ -161,6 +215,7 @@ def cmd_check(args) -> int:
     st = _load_state() or {}
     best = float(st.get("best_ever", 0.0))
     tolerance = float(args.tolerance if args.tolerance is not None else st.get("tolerance", DEFAULT_TOLERANCE))
+    instrument = "explicit"
     if args.score is not None:
         now = float(args.score)
     else:
@@ -183,24 +238,39 @@ def cmd_check(args) -> int:
                              ensure_ascii=False))
             return 2
         now = float(run.get("overall_accuracy", 0.0))
+        instrument = _instrument(run, explicit=False)
 
+    reference, samples, basis = _reference(st, instrument)
+
+    # Record every valid run. best_ever stays as the informational peak, but the
+    # verdict rests on the reference now, so a single lucky run can no longer
+    # raise the bar that every later run is measured against.
     if now > best:
         st["best_ever"] = now
-        _save_state(st)
+    _remember(st, now, instrument)
+    _save_state(st)
+
+    if reference is None:
         if args.verbose:
-            print(json.dumps({"ok": True, "action": "check", "status": "new_best", "now": now}, ensure_ascii=False))
+            print(json.dumps({"ok": True, "action": "check", "status": "reference_building",
+                              "now": now, "samples": samples, "instrument": instrument},
+                             ensure_ascii=False))
         return 0
 
-    if now < best - tolerance:
+    if now < reference - tolerance:
         print(json.dumps({"ok": True, "action": "check", "status": "regression",
-                          "best_ever": best, "now": now,
-                          "delta": round(now - best, 4), "tolerance": tolerance},
+                          "best_ever": best, "reference": round(reference, 6),
+                          "basis": basis, "samples": samples, "instrument": instrument,
+                          "now": now, "delta": round(now - reference, 4),
+                          "tolerance": tolerance},
                          ensure_ascii=False))
         return 1
 
     if args.verbose:
         print(json.dumps({"ok": True, "action": "check", "status": "holding",
-                          "best_ever": best, "now": now}, ensure_ascii=False))
+                          "best_ever": best, "reference": round(reference, 6),
+                          "basis": basis, "samples": samples, "now": now},
+                         ensure_ascii=False))
     return 0
 
 
