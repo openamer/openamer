@@ -16,9 +16,9 @@ describe('decideUpdateChannel', () => {
   })
 
   it('the feed wins over a staged bootstrapper on a packaged install', () => {
-    expect(
-      decideUpdateChannel(facts({ isPackaged: true, hasAppUpdateYml: true, hasStagedUpdater: true }))
-    ).toBe('gui-feed')
+    expect(decideUpdateChannel(facts({ isPackaged: true, hasAppUpdateYml: true, hasStagedUpdater: true }))).toBe(
+      'gui-feed'
+    )
   })
 
   it('a packaged install with only a staged updater uses that', () => {

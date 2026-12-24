@@ -1126,8 +1126,7 @@ export const zhHant = defineLocale({
       featured: '精選技能',
       landingHint: '搜尋中心以瀏覽來自官方索引、GitHub 與社群來源的可安裝技能。',
       noResults: '中心內找不到符合的技能。',
-      resultCount: (count, ms) =>
-        `${count} 個 ${count === 1 ? '結果' : '結果'} ${ms !== null ? ` in ${ms}ms` : ''}`,
+      resultCount: (count, ms) => `${count} 個 ${count === 1 ? '結果' : '結果'} ${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `逾時：${sources}`,
       installed: '已安裝',
       install: '安裝',

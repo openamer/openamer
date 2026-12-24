@@ -556,8 +556,7 @@ export const no = defineLocale({
       cantUpdate: 'Denne bygget kan ikke oppdatere seg selv inne fra appen.',
       cantReach: 'Vi kunne ikke nå oppdateringsserveren.',
       tapCheck: 'Trykk "Sjekk nå" for å søke etter oppdateringer.',
-      updateReady: count =>
-        `En ny oppdatering er klar (${count} ${count === 1 ? 'endring' : 'endringer'} inkludert).`,
+      updateReady: count => `En ny oppdatering er klar (${count} ${count === 1 ? 'endring' : 'endringer'} inkludert).`,
       lastChecked: age => `Sist sjekket ${age}`,
       justNowSuffix: ' · akkurat nå',
       automaticUpdates: 'Automatiske oppdateringer',

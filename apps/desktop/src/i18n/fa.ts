@@ -1159,8 +1159,7 @@ export const fa = defineLocale({
       featured: 'مهارت‌های ویژه',
       landingHint: 'هاب را جستجو کنید تا مهارت‌های قابل نصب را از فهرست رسمی، GitHub و منابع انجمن مرور کنید.',
       noResults: 'هیچ مهارت مطابقی در هاب پیدا نشد.',
-      resultCount: (count, ms) =>
-        `${count} ${count === 1 ? 'نتیجه' : 'نتیجه‌ها'}${ms !== null ? ` in ${ms}ms` : ''}`,
+      resultCount: (count, ms) => `${count} ${count === 1 ? 'نتیجه' : 'نتیجه‌ها'}${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `زمان به پایان رسید: ${sources}`,
       installed: 'نصب‌شده',
       install: 'نصب',
