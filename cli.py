@@ -5775,6 +5775,14 @@ class OpenAmerCLI(CLIAgentSetupMixin, CLICommandsMixin, CLIBillingMixin):
                     ("class:status-bar-dim", " │"),
                 ]
 
+            # Key hints, dim and last: they appear only where the facts leave
+            # room, so a narrow terminal loses the hints, never the model/ctx.
+            _hints = "esc · ctrl+p · ctrl+c"
+            _used = sum(self._status_bar_display_width(t) for _, t in frags)
+            if width - _used >= self._status_bar_display_width(_hints) + 3:
+                frags.append(("class:status-bar-dim", " │ "))
+                frags.append(("class:status-bar-dim", _hints))
+
             total_width = sum(self._status_bar_display_width(text) for _, text in frags)
             if total_width > width:
                 plain_text = "".join(text for _, text in frags)
