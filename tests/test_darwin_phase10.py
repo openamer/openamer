@@ -66,8 +66,10 @@ def test_retire_losers_after_threshold(fake_world):
     _make_species(fake_world, "loser-skill")
     _make_species(fake_world, "winner-skill")
     darwin.POPULATION_FILE.write_text(json.dumps({
-        "loser-skill": {"wins": 0, "losses": 3},
-        "winner-skill": {"wins": 2, "losses": 1},
+        # Enough matches to be judged (min_matches=12 in retire_losers): a 0:3
+        # record is a coin-flip outcome, not evidence of a bad species.
+        "loser-skill": {"wins": 0, "losses": 20},
+        "winner-skill": {"wins": 20, "losses": 5},
     }), encoding="utf-8")
     retired = darwin.retire_losers(max_losses=3)
     names = [r["name"] for r in retired]
@@ -101,7 +103,7 @@ def test_retire_below_threshold_ignored(fake_world):
 def test_retired_species_can_be_restored_via_rollback(fake_world):
     _make_species(fake_world, "doomed")
     darwin.POPULATION_FILE.write_text(json.dumps({
-        "doomed": {"wins": 0, "losses": 5}}), encoding="utf-8")
+        "doomed": {"wins": 0, "losses": 20}}), encoding="utf-8")
     darwin.retire_losers(max_losses=3)
     restored = darwin.rollback(1)
     assert restored == ["doomed"]

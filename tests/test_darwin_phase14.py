@@ -90,7 +90,7 @@ def test_retire_then_unretire_returns_to_species_dir(fake_world):
     (sp / "doomed.json").write_text(json.dumps(
         {"child": "doomed", "status": "installed"}), encoding="utf-8")
     darwin.POPULATION_FILE.write_text(json.dumps(
-        {"doomed": {"wins": 0, "losses": 4}}), encoding="utf-8")
+        {"doomed": {"wins": 0, "losses": 20}}), encoding="utf-8")
 
     retired = darwin.retire_losers(max_losses=3)
     assert [r["name"] for r in retired] == ["doomed"]
