@@ -444,7 +444,28 @@ class TestPauseJob:
                 data = await resp.json()
                 assert data["job"] == paused_job
                 assert data["job"]["enabled"] is False
-                mock_pause.assert_called_once_with(VALID_JOB_ID)
+                mock_pause.assert_called_once_with(VALID_JOB_ID, reason="paused via the API")
+
+    @pytest.mark.asyncio
+    async def test_pause_job_carries_the_callers_reason(self, adapter):
+        """A pause must record why: the audit cannot tell deliberate from accidental.
+
+        Measured 2026-12-24: OpenAmer-Autonom-Growth was paused with
+        paused_reason=None and the owner had not paused it.
+        """
+        app = _create_app(adapter)
+        paused_job = {**SAMPLE_JOB, "enabled": False}
+        mock_pause = MagicMock(return_value=paused_job)
+        async with TestClient(TestServer(app)) as cli:
+            with patch(
+                f"{_MOD}._CRON_AVAILABLE", True
+            ), patch(
+                f"{_MOD}._cron_pause", mock_pause
+            ):
+                resp = await cli.post(f"/api/jobs/{VALID_JOB_ID}/pause",
+                                      json={"reason": "rebuilding the index"})
+                assert resp.status == 200
+                mock_pause.assert_called_once_with(VALID_JOB_ID, reason="rebuilding the index")
 
 
 # ---------------------------------------------------------------------------
@@ -592,8 +613,9 @@ class TestCronUnavailable:
         app = _create_app(adapter)
         captured = {}
 
-        def _plain_pause(job_id):
+        def _plain_pause(job_id, reason=None):
             captured["job_id"] = job_id
+            captured["reason"] = reason
             return SAMPLE_JOB
 
         async with TestClient(TestServer(app)) as cli:
@@ -605,6 +627,7 @@ class TestCronUnavailable:
                 data = await resp.json()
                 assert data["job"] == SAMPLE_JOB
                 assert captured["job_id"] == VALID_JOB_ID
+                assert captured["reason"] == "paused via the API"
 
     @pytest.mark.asyncio
     async def test_list_handler_no_self_binding(self, adapter):
