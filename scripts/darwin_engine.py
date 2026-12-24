@@ -1634,11 +1634,17 @@ def species_arena(min_interval_minutes: int = 30) -> list[dict]:
              "b_exit": h2h["child_result"].get("exit_code")}]
 
 
-def retire_losers(max_losses: int = 3) -> list[dict]:
-    """Species that accumulated >= max_losses arena defeats are retired:
-    moved to quarantine (reversible), keeping the population healthy.
-    A species with a losing record blocks nothing - but it must not crowd
-    the arena forever."""
+def retire_losers(max_losses: int = 3, min_matches: int = 12, ratio: float = 2.0) -> list[dict]:
+    """Species that lost clearly and often enough are retired (reversible).
+
+    The record is cumulative and never reset, so ``losses > wins`` alone retires
+    on noise: three defeats with no win happens in 12.5% of fair three-match
+    records. Measured 2026-12-24: 312 of 312 quarantine entries were
+    ``arena-loses`` and the population fell 256 -> 52, with 24 of the 52
+    survivors already at ``losses >= 2 and losses > wins`` - one cycle from the
+    same line. A record is evidence only once ``min_matches`` have been played,
+    and only a loss rate well below even (``losses > ratio * wins``) is a loser.
+    """
     import shutil
     sp_dir = DARWIN_DIR / "species"
     if not sp_dir.exists():
@@ -1653,7 +1659,10 @@ def retire_losers(max_losses: int = 3) -> list[dict]:
         genome = population.get(name, {})
         losses = genome.get("losses", 0)
         wins = genome.get("wins", 0)
-        if losses < max_losses or losses <= wins:
+        played = wins + losses
+        if played < min_matches:
+            continue  # not enough evidence to judge a cumulative record
+        if losses < max_losses or losses <= ratio * wins:
             continue  # healthy record or not enough evidence
         q_dir = DARWIN_DIR / "quarantine"
         q_dir.mkdir(parents=True, exist_ok=True)
