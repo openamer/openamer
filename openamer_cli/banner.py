@@ -557,6 +557,7 @@ def build_welcome_banner(console: "Console", model: str, cwd: str,
             bare model slug.
     """
     from model_tools import check_tool_availability, TOOLSET_REQUIREMENTS
+    from rich import box as _rich_box
     from rich.panel import Panel
     from rich.table import Table
     if get_toolset_for_tool is None:
@@ -602,14 +603,24 @@ def build_welcome_banner(console: "Console", model: str, cwd: str,
     text = _skin_color("banner_text", "#E3F2FD")
     session_color = _skin_color("session_border", "#1E3A5F")
 
-    # Use skin's custom caduceus art if provided
+    # The mark is the OA monogram -- a large O enclosing a capital A -- not a
+    # borrowed glyph (identity.md: "It is not the caduceus or any other borrowed
+    # glyph"). The caduceus constant stays exported for skins that ask for it.
+    _monogram = (
+        "[#22D3EE] ██████ [/]\n"
+        "[#22D3EE]██    ██[/]\n"
+        "[#22D3EE]██ [/][bold #E3F2FD]▄▄[/][#22D3EE] ██[/]\n"
+        "[#22D3EE]██ [/][bold #E3F2FD]█A[/][#22D3EE] ██[/]\n"
+        "[#22D3EE]██ [/][bold #E3F2FD]▀▀[/][#22D3EE] ██[/]\n"
+        "[#22D3EE] ██████ [/]"
+    )
     try:
         from openamer_cli.skin_engine import get_active_skin
         _bskin = get_active_skin()
-        _hero = _bskin.banner_hero if hasattr(_bskin, 'banner_hero') and _bskin.banner_hero else OPENAMER_CADUCEUS
+        _hero = _bskin.banner_hero if hasattr(_bskin, 'banner_hero') and _bskin.banner_hero else _monogram
     except Exception:
         _bskin = None
-        _hero = OPENAMER_CADUCEUS
+        _hero = _monogram
     left_lines = ["", _hero, ""]
     if (provider or "").strip().lower() == "moa":
         # MoA virtual provider: ``model`` is a preset name. Show the preset and
@@ -861,13 +872,29 @@ def build_welcome_banner(console: "Console", model: str, cwd: str,
         layout_table,
         title=title_markup,
         border_style=border_color,
-        padding=(0, 2),
+        box=_rich_box.SIMPLE,
+        padding=(0, 1),
     )
 
     console.print()
     term_width = shutil.get_terminal_size().columns
-    if term_width >= 95:
-        _logo = _bskin.banner_logo if _bskin and hasattr(_bskin, 'banner_logo') and _bskin.banner_logo else OPENAMER_AGENT_LOGO
-        console.print(_logo)
-        console.print()
+    # One monogram, one letter-spaced wordmark, one hairline -- the six-line
+    # block logo above the panel is gone. Only the wordmark row carries the
+    # accent; the version token sits dim on the right. The panel title already
+    # holds the full label (upstream/local), so repeating it here wrapped the
+    # header onto two lines at 78 columns.
+    try:
+        _label = format_banner_version_label() or ""
+    except Exception:
+        _label = ""
+    import re as _re
+    _m = _re.search(r"v\d{4}\.\d{1,2}\.\d{1,2}", _label)
+    _ver = _m.group(0) if _m else ""
+    _brand_plain = "◆ OA  O P E N A M E R"
+    _gap = max(2, term_width - len(_brand_plain) - len(_ver) - 2)
+    console.print(
+        "[#22D3EE]◆[/] [bold]OA[/]  [bold]O P E N A M E R[/]"
+        + " " * _gap
+        + (f"[dim]{_ver}[/]" if _ver else "")
+    )
     console.print(outer_panel)
