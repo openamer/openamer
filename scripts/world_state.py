@@ -31,6 +31,20 @@ REPORTS = STATE / "reports"
 STRAT = STATE / "strategies.json"
 OUT = STATE / "world_state.json"
 
+# Verdict bands, calibrated to the range this model ACTUALLY produces: over 269
+# scored steps the risk never exceeded 0.315, so 0.35/0.60 made HEAL_FIRST and
+# WATCH unreachable -- every prediction read TRUST while 38.7% of those steps
+# failed. Measured fail-lift: >=0.28 -> 1.92x, >=0.18 -> 1.57x. Re-measure with
+# `workflow_immune.py predict-accuracy`; a band outside the output range is a
+# dead verdict.
+BAND_HEAL_FIRST = 0.28
+BAND_WATCH = 0.18
+
+
+def verdict_for(risk):
+    return ("HEAL_FIRST" if risk >= BAND_HEAL_FIRST else
+            "WATCH" if risk >= BAND_WATCH else "TRUST")
+
 
 def days_since(iso):
     try:
@@ -138,8 +152,7 @@ def assess():
                 "visibility": round(vi, 3),
                 "heal_churn": heal_churn(step),
                 "selector": step.get("selector", ""),
-                "verdict": ("HEAL_FIRST" if risk >= 0.6 else
-                            "WATCH" if risk >= 0.35 else "TRUST"),
+                "verdict": verdict_for(risk),
             }
         out[name] = {
             "url": wf.get("url", ""),
