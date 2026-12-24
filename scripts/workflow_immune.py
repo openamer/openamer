@@ -32,6 +32,9 @@ Step JSON fields:
   text                    text for type / assert_text
   contains                substring for assert_url
   role                    optional ARIA role hint for healing
+  wait_ready_s            seconds to wait for app-driven enablement of the
+                          target before typing (default 3); type refuses to
+                          insert while it is still disabled/readOnly
 
 Exit codes: 0 = all healthy/healed, 1 = usage error, 2 = unresolved drift.
 """

@@ -5044,6 +5044,32 @@ def is_gh_repo_header_chrome(text):
         return True
     return bool(_GH_SOCIAL_COUNT_RUN_RE.search(t))
 
+# --- our OWN agent output posing as a learning (live 24.12.26) -------------
+# Class: knowledge_to_action reads `online_buffer.jsonl` for a competitor row,
+# and one cycle found a row that was its OWN previous audit summary --
+# "only local capability gap audit for competitor adoption — ## Ergebnis:
+# <German audit text>". buffer_junk.jsonl held SIX rejections of the identical
+# row, so that write path bypasses append() and this predicate never saw it.
+# Not trainable signal: a LoRA trained on it learns to answer "what is the
+# state of our tool surface" when asked anything.
+# Marker is the welded three-word action label our own experiment emits.
+# Measured over 6 corpora / 59,804 rows: online_buffer 1/300 (that row IS the
+# signal), buffer_junk 6/52,560 (same row six times), junk_archive 0/329,
+# longterm_episodes 0/7,596, world_model 0/1,019 -> 0 real-prose false
+# positives. Rejected as too generic on the same corpora: "[kta]" (294 junk
+# hits), "## ergebnis:" (24). Not added on speculation: "identified_gap",
+# "insight_analyzed", "experiment_competitor_gap", "lexicon gap" (0 hits).
+_SELF_OUTPUT_MARKERS = (
+    "capability gap audit",
+)
+
+
+def is_own_output(text):
+    """True when the text is this agent's own audit/experiment output."""
+    low = (text or "").lower()
+    return any(m in low for m in _SELF_OUTPUT_MARKERS)
+
+
 def is_junk(text):
     """True when a completion is not trainable signal.
 
@@ -5063,6 +5089,9 @@ def is_junk(text):
     if is_ordinal_stub(s):
         return True
     if any(m in low for m in _JUNK_MARKERS):
+        return True
+    # our own audit/experiment text is not learnable signal (24.12.26)
+    if is_own_output(s):
         return True
     if _TRACE_OPENER.match(s):
         return True
