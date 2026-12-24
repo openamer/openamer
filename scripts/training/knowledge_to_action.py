@@ -565,7 +565,20 @@ def experiment_competitor_gap():
             src = _fh1.read()
         stats["lines"] = src.count("\n") + 1
         stats["tool_funcs"] = len(re.findall(r"^def t_\w+\(", src, re.M))
-        stats["has_tools_pkg"] = os.path.isdir(os.path.join(T, "tools"))
+        # A bare `tools/` dir is NOT a package: T/tools holds the vendored
+        # llama.cpp converter (convert_hf_to_gguf.py, llama-convert) and made
+        # this probe report "tools/ package: yes" while the same verdict said
+        # "no per-tool module boundary" -- a false positive from an unrelated
+        # directory. Require a real package (__init__.py) plus at least one
+        # Python module that is not the vendored converter.
+        _tp = os.path.join(T, "tools")
+        _tp_files = set(os.listdir(_tp)) if os.path.isdir(_tp) else set()
+        stats["has_tools_pkg"] = (
+            "__init__.py" in _tp_files
+            and bool({f for f in _tp_files
+                      if f.endswith(".py")
+                      and f not in ("__init__.py", "convert_hf_to_gguf.py")})
+        )
     measured = (f"our tool surface: {stats['tool_funcs']} tool funcs in "
                 f"{stats['lines']} lines, tools/ package: "
                 f"{'yes' if stats['has_tools_pkg'] else 'no'}")

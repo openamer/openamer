@@ -15,7 +15,15 @@ import { PAGE_INSET_X } from '../layout-constants'
 export function SettingsContent({ children, bare = false }: { children: ReactNode; bare?: boolean }) {
   return (
     <section className="min-h-0 overflow-hidden">
-      <div className={cn('h-full min-h-0 overflow-y-auto', bare ? 'px-5 pb-6' : cn('pb-20', PAGE_INSET_X))}>
+      {/* overflow-x-hidden is deliberate: overflow-y-auto makes the browser compute
+          overflow-x as auto too, so one too-wide row lets the page scroll sideways
+          and the content slides under the nav rail (left gutter collapses). */}
+      <div
+        className={cn(
+          'h-full min-h-0 overflow-x-hidden overflow-y-auto',
+          bare ? 'px-5 pb-6' : cn('pb-20', PAGE_INSET_X)
+        )}
+      >
         {children}
       </div>
     </section>
