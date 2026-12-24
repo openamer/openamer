@@ -862,7 +862,7 @@ export const ar = defineLocale({
       moaDesc:
         'اضبط إعدادات مُسبقة مُسمّاة تظهر كنماذج ضمن مزوّد Mixture of Agents. المُجمِّع هو النموذج المُنفِّذ - فهو يشغّل كل خطوة من حلقة الأدوات، ومعظم تكلفة التشغيل تُحاسَب على مزوّده.',
       staleAux: (count, names, provider) =>
-        `${count} ${count === 1 ? 'مهمة مساعدة' : 'مهام مساعدة'} (${names}) لا تزال تعمل على ${provider}، لا على نموذجك الرئيسي.`,  
+        `${count} ${count === 1 ? 'مهمة مساعدة' : 'مهام مساعدة'} (${names}) لا تزال تعمل على ${provider}، لا على نموذجك الرئيسي.`,
       otherProviders: 'مزوّدون آخرون',
       setDefault: 'تعيين كافتراضي',
       addPreset: 'إضافة إعداد مُسبق',
@@ -1133,8 +1133,7 @@ export const ar = defineLocale({
       featured: 'المهارات المميزة',
       landingHint: 'ابحث في المركز لاستعراض المهارات القابلة للتثبيت من الفهرس الرسمي، وGitHub، ومصادر المجتمع.',
       noResults: 'لم يتم العثور على مهارات مطابقة في المركز.',
-      resultCount: (count, ms) =>
-        `${count} ${count === 1 ? 'نتيجة' : 'نتائج'}${ms !== null ? ` in ${ms}ms` : ''}`,
+      resultCount: (count, ms) => `${count} ${count === 1 ? 'نتيجة' : 'نتائج'}${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `انتهت المهلة: ${sources}`,
       installed: 'مثبت',
       install: 'تثبيت',

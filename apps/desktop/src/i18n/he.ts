@@ -1864,9 +1864,7 @@ export const he = defineLocale({
       showEarlier: 'הצג הודעות קודמות',
       loadingResponse: 'OpenAmer טוען תשובה',
       resumeWhenBackgroundDone: count =>
-        count === 1
-          ? 'יתחדש כשמשימת הרקע תסתיים'
-          : `יתחדש כשיסתיימו ${count} משימות רקע`,
+        count === 1 ? 'יתחדש כשמשימת הרקע תסתיים' : `יתחדש כשיסתיימו ${count} משימות רקע`,
       thinking: 'חושב',
       today: time => `היום, ${time}`,
       yesterday: time => `אתמול, ${time}`,

@@ -127,8 +127,7 @@ export const fr = defineLocale({
     installMethodUnsupportedTitle: 'Méthode d’installation non prise en charge',
     updateOpenAmer: 'Mettre à jour OpenAmer',
     updateReadyTitle: 'Mise à jour prête',
-    updateReadyMessage: count =>
-      `${count} nouvelle ${count === 1 ? 'modification' : 'modifications'} disponible.`,
+    updateReadyMessage: count => `${count} nouvelle ${count === 1 ? 'modification' : 'modifications'} disponible.`,
     seeWhatsNew: 'Voir les nouveautés',
     errors: {
       elevenLabsNeedsKey: 'ElevenLabs STT nécessite ELEVENLABS_API_KEY.',

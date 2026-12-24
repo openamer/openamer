@@ -1145,8 +1145,7 @@ export const ko = defineLocale({
       featured: '추천 스킬',
       landingHint: '허브를 검색하여 공식 인덱스, GitHub 및 커뮤니티 소스에서 설치 가능한 스킬을 살펴보세요.',
       noResults: '허브에서 일치하는 스킬을 찾을 수 없습니다.',
-      resultCount: (count, ms) =>
-        `${count}개 ${count === 1 ? '결과' : '결과'} ${ms !== null ? ` in ${ms}ms` : ''}`,
+      resultCount: (count, ms) => `${count}개 ${count === 1 ? '결과' : '결과'} ${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `시간 초과: ${sources}`,
       installed: '설치됨',
       install: '설치',
@@ -2839,9 +2838,7 @@ ${mode} 기본값을 유지하려면 비워 두세요.`,
       showEarlier: '이전 메시지 표시',
       loadingResponse: 'OpenAmer가 응답을 불러오는 중',
       resumeWhenBackgroundDone: count =>
-        count === 1
-          ? '백그라운드 작업이 완료되면 재개합니다'
-          : `백그라운드 작업 ${count}개가 완료되면 재개합니다`,
+        count === 1 ? '백그라운드 작업이 완료되면 재개합니다' : `백그라운드 작업 ${count}개가 완료되면 재개합니다`,
       thinking: '생각 중',
       today: time => `오늘, ${time}`,
       yesterday: time => `어제, ${time}`,

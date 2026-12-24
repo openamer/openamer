@@ -74,7 +74,11 @@ function paletteFrom(colors: SkinColors): DesktopThemeColors {
   // No background given: bucket by foreground luminance (light text ⇒ dark app).
   const background = seededBg ?? (foregroundSeed && luminance(foregroundSeed) > 0.5 ? '#141414' : '#f7f7f8')
   const dark = luminance(background) < 0.4
-  const foreground = ensureContrast(foregroundSeed ?? (dark ? '#e6e6e6' : '#161616'), background, FOREGROUND_MIN_CONTRAST)
+  const foreground = ensureContrast(
+    foregroundSeed ?? (dark ? '#e6e6e6' : '#161616'),
+    background,
+    FOREGROUND_MIN_CONTRAST
+  )
 
   const accentSeed =
     pick(colors, ['ui_accent', 'banner_accent', 'banner_title'], background) ?? mix(foreground, background, 0.55)
