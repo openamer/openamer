@@ -530,9 +530,9 @@ Deixa en blanc per mantenir el ${mode} per defecte.`,
     },
     deliveryLabels: {
       local: "Цей комп'ютер",
-      telegram: 'Телеграм',
-      discord: 'Дискорд',
-      slack: 'Слэк',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'Ел. пошта'
     },
     scheduleLabels: {
@@ -1945,12 +1945,12 @@ Deixa en blanc per mantenir el ${mode} per defecte.`,
       tryAgain: 'Тепре тавӗр'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `Асăну провайдерĕн йĕркелĕвĕсене тиесси ăнăçмарĕ: ${error}`,
       retry: 'Тепре тавӗр',
       loading: 'Мӗмерӗсен провайдерӗн ӗнерӗвӗсем юкланӑр…',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `${label} йĕркелĕвĕсем`,
+      pillSet: label => `${label} лартнă`,
+      pillUnset: label => `${label} лартман`,
       fullConfig: 'Пӗтӗр конфигураци…'
     }
   },

@@ -356,7 +356,7 @@ export const wo = defineLocale({
     plugins: {
       title: 'Li plugin desktop',
       blurb:
-        'Li extension UI nga laaj ci barrage bi — i nb packaged bu build bi, walla i dugg ci fii desktop-plugins (ci mi 包括 OpenAmer yi xiwrites). Nël bi unloads plugin diay te di teg tekk to Ingl, te di dëmb gal bu tambali.',
+        'Extensions UI loaded ci app bi — pack ci build bi, wala dugg ci dossier desktop-plugins (y compris those OpenAmer y writes). Disabling unloads a plugin live and survives restarts.',
       openFolder: 'Sàgg li fii plugins',
       rescan: 'Sëkanaat',
       reveal: 'Dugg ci manajë fii',
@@ -384,7 +384,7 @@ export const wo = defineLocale({
         },
         input: {
           label: 'Tidjité kan',
-          description: 'OpenAmer soxla question bi wala kàd密码 wala secret.'
+          description: 'OpenAmer soxlaaat një question wala kàrdefa password wala secret.'
         },
         turnDone: {
           label: 'Jaawale raxas',
@@ -830,7 +830,7 @@ export const wo = defineLocale({
       change: 'Sos',
       autoUseMain: 'auto · chocket modèl principal',
       providerDefault: '(defaut fournisseur)',
-      fallbackAdd: '添加 modèl backup',
+      fallbackAdd: 'Ɓàkk fallback',
       fallbackEmpty: 'Amul modèl backup — modèl defalu lay chi dokhal.',
       notInCatalog: 'dokhal ci liste modèl fournisseur bi — lay fallback ci modèl backup.',
       tasks: {
@@ -904,7 +904,7 @@ export const wo = defineLocale({
       restored: 'Restauré',
       autoArchiveTitle: 'Archivé automatique chats inveter',
       autoArchiveDesc:
-        'Archivé automatiquement chats ou ngi touchi te yore waas. Chats épinglés档案k denna archivé, nothing bi deleté — seans archivé dëgg dóbbi ci kàt.',
+        "Automatically archive les chats que tu n'as pas touchés depuis longtemps. Les chats épinglés ne sont jamais archivés, et rien n'est supprimé — les chats archivés se déplacent juste ici.",
       autoArchiveDaysLabel: 'Archivé après',
       autoArchiveDaysUnit: 'Bës bu lexer',
       messages: count => `${count} ${count === 1 ? 'message' : 'messages'}`,
@@ -920,7 +920,7 @@ export const wo = defineLocale({
       selectedTitle: 'Fournisseur sélectionné',
       failedLoad: 'Échec du chargement de la configuration des outils',
       noProviderOptions: 'Toolset bi amul provider options — aktive ko te dina dox ak li nga am',
-      noProviders: 'Nоgg fournisseur nоğ disponible pour boorceen-ci pour l’instant.',
+      noProviders: "Aucun provider n'est disponible pour ce toolset pour le moment.",
       ready: 'Niooy',
       needsSignIn: 'Sos dugg',
       needsSetup: 'Sos konfigurasi',
@@ -1040,7 +1040,7 @@ export const wo = defineLocale({
     uninstall: {
       dangerZone: 'Zone danger',
       confirm: 'Konfirme uninstall',
-      action: 'Uninstall OpenAmer',
+      action: 'Dindi OpenAmer',
       guiTitle: 'Uninstall Chat GUI kanak',
       guiDesc: 'Kata yi desktop app bi. Agent OpenAmer, config yi, chats yi di gëm wér.',
       guiConsequence: 'Chat GUI desktop bi (app bi mooy data bi)',
@@ -1159,8 +1159,8 @@ export const wo = defineLocale({
       policyAllow: 'Install biTracking',
       policyAsk: 'Seeka-ci bëy tekki Install',
       policyBlock: 'Install buTracking bu politika',
-      noFindings: 'Kotë tek 发现 sécurité.',
-      updateStarted: 'Ndi正在 update sëkill yi di Install...',
+      noFindings: 'Aucune constatation de sécurité.',
+      updateStarted: 'Mise à jour des skills installées...',
       actionFailed: 'Aksion sëkill bi dox',
       actionLog: 'Nitali aksion',
       loadFailed: 'Skill hub bi dox tek chwii',
@@ -1435,7 +1435,7 @@ export const wo = defineLocale({
       backup: 'Sos backup',
       backupDesc: 'Kompress konfigurasiyon, souvenirs, habiletés ak sesyon',
       debugShare: 'Partage débogage',
-      debugShareDesc: 'Déposer rapport caviyaré ak logs,拿到 liens à partager (effacé automatiquement après 6h)',
+      debugShareDesc: 'Chargez un rapport expurgé + logs, obtenez des liens partageables (suppression auto dans 6h)',
       debugShareRunning: 'Dépozit rapport débogage...',
       debugShareLinks: 'Liens de partage',
       debugShareFailed: 'Partage débogage échoué',
@@ -3122,7 +3122,7 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
     restore: 'Restor',
     closeRunningTitle: 'Ferme tab li di kene run?',
     closeRunningBody:
-      'Chat li di kene travay (wala di wait录入 input nga). Faram tab bu rax — session bu keep progress nga, kene rax ci sidebar.',
+      "Ce chat travaille encore (ou attend votre entrée). Fermer l'onglet le cache — la session conserve sa progression et peut être rouverte depuis la barre latérale.",
     closeRunningConfirm: 'Ferme tab',
     closeOthers: 'Ferme yi lay',
     closeToRight: 'Ferme ci dirok',

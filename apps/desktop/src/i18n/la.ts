@@ -488,7 +488,7 @@ export const la = defineLocale({
         countCapped: (cap, total) => `Monens ${cap} ex ${total} — tange ad restringendum.`,
         count: n => `${n} animal domesticum${n === 1 ? '' : 's'}.`,
         uninstall: name => `Deinstallare ${name}`,
-        delete: name => `ลบ ${name}`,
+        delete: name => `Dele ${name}`,
         deleteTitle: name => `Delere ${name}?`,
         rename: name => `Renominare ${name}`,
         exportPet: name => `Exportare ${name}`,
@@ -695,7 +695,8 @@ export const la = defineLocale({
         'Clavis hospitis MUTATA est ex quo novissime coniunctus es. Confirma hoc exspectatum esse, deinde ssh-keygen -R <host> exsequere et rursus coniunge.',
       modeTitle: 'Modus connexionis',
       localTitle: 'Porta localis',
-      localDesc: 'Inicia backend privatum OpenAmer in localhost. Hoc est praedefinitum et离线 non dependet.',
+      localDesc:
+        'Incipe systema posterius OpenAmer privatum in localhost. Hoc est praedefinitum et sine rete operatur.',
       inheritTitle: 'Utere porta praedefinita',
       inheritDesc: 'Superpositionem huius profili elimina et utere connexione praedefinita.',
       remoteTitle: 'Porta remota',
@@ -1017,7 +1018,7 @@ export const la = defineLocale({
       setDefault: 'Fac predefinitum',
       addPreset: 'Adde praescriptum',
       addReference: 'Adde exemplar referentiale',
-      aggregator: 'Aggregator'
+      aggregator: 'Congregator'
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
@@ -2181,7 +2182,7 @@ Deixe em branco para manter o padrão do ${mode}.`,
       codeReview: {
         label: 'Recensio codicis',
         description:
-          'Recognosce mutationem currentem ut regressions, casus边缘 omissos et probationes desideratas invenias.',
+          'Recense mutationem praesentem pro regressionibus, casibus extremis omissis, et probationibus absentibus.',
         text: 'Hanc recensionem quaeso ut regressions, errores et probationes desideratas invenias.'
       },
       implementationPlan: {

@@ -883,12 +883,12 @@ export const lb = defineLocale({
       moaDesc:
         'Konfiguriert benannt Presets, déi als Modeller ënner dem Mixture of Agents-Provider appeared. De Aggregator ass dat handelnd Modell – hien leeft all Schritt vum Tool-Loop aus a de meeschte vun de Run-Käschte gëtt op säin Provider berechent.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} Hëllefsaufgab ${count === 1 ? '' : 's'} (${names}) gëtt nach op ${provider} ausgefouert, net op Ärem Haaptmodell.`,
       otherProviders: 'anere Provider',
       setDefault: 'Als Standard setzen',
       addPreset: 'Preset bäisetzen',
       addReference: 'Referenzmodell bäisetzen',
-      aggregator: 'Aggregator'
+      aggregator: 'Sammler'
     },
     providers: {
       connectAccount: 'Kont verbannen',

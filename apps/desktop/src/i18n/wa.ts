@@ -1086,17 +1086,17 @@ export const wa = defineLocale({
       scheduled: 'Planifié',
       downgrade: 'Rétrograder',
       backToBilling: 'Tourne a la facturåcion',
-      plans: 'Plans',
+      plans: 'Formules',
       noPlans: "Nou plan n'est disponiblo a on-z todi.",
       tryAgain: 'Råsséyî'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `Les parametes do fournisseu d' memwere n' ont nén polou s' tchårdjî : ${error}`,
       retry: 'Råsséyî',
       loading: 'Chargement des paramètrès di provider de mémoire...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `Règladjes ${label}`,
+      pillSet: label => `${label} metou`,
+      pillUnset: label => `${label} nén metou`,
       fullConfig: 'Configuration complète…'
     }
   },

@@ -1084,7 +1084,7 @@ export const an = defineLocale({
       scheduled: 'Programau',
       downgrade: 'Baixar de plan',
       backToBilling: 'Tornar a facturación',
-      plans: 'Plans',
+      plans: 'Planes',
       noPlans: 'No i hai plans disponibles pa cambiar agora.',
       tryAgain: 'Tornar a intentar'
     },

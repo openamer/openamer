@@ -946,10 +946,10 @@ export const za = defineLocale({
       staleAux: (count, names, provider) =>
         `${count} task auxiliary${count === 1 ? '' : 's'} (${names}) gvng run on ${provider}, maug model main.`,
       otherProviders: 'provider gvng',
-      setDefault: 'Set default',
-      addPreset: 'Add preset',
-      addReference: 'Add reference model',
-      aggregator: 'Aggregator'
+      setDefault: 'Cingj default',
+      addPreset: 'Cingj preset',
+      addReference: 'Cingj moz canz',
+      aggregator: 'Cungjmo'
     },
     providers: {
       connectAccount: 'Xhumana ne-akhawunti',
@@ -1024,37 +1024,37 @@ export const za = defineLocale({
       defaultModel: 'Moxhingz moqdingh',
       apiKey: 'API yaek',
       useForNewChats: 'Yungh youq doxlwnh moq',
-      discover: 'Discover models',
-      newEndpoint: 'New endpoint'
+      discover: 'Tsoem moz',
+      newEndpoint: 'Koz nda'
     },
     computerUse: {
-      checking: 'Checking Computer Use status…',
-      installHint: 'Install the cua-driver backend below to drive this machine.',
-      screenRecording: 'Screen Recording',
-      driverHealth: 'Driver health',
-      ready: 'Computer Use is ready. Ask the agent to capture an app and click around.'
+      checking: 'Hauj Computer Use zhuangtai…',
+      installHint: 'Cunghgoz cua-driver hauj lienz nde loz hawj cawz nde.',
+      screenRecording: 'Cungj lianh',
+      driverHealth: 'Driver aen',
+      ready: 'Computer Use cungj gwnz. Cingj boux cungj app, caeuq gwnz.'
     },
     uninstall: {
-      dangerZone: 'Danger zone',
-      confirm: 'Confirm uninstall',
-      action: 'Uninstall OpenAmer',
-      guiTitle: 'Uninstall Chat GUI only',
-      guiDesc: 'Remove this desktop app. The OpenAmer agent, your config, and chats all stay.',
-      guiConsequence: 'the desktop Chat GUI (this app and its data)',
-      liteTitle: 'Uninstall GUI + agent, keep my data',
-      liteDesc: 'Remove the app and the OpenAmer agent, but keep config, chats, and secrets for a future reinstall.',
-      liteConsequence: 'the Chat GUI and the OpenAmer agent (config, chats, and secrets are kept)',
-      fullTitle: 'Uninstall everything',
-      fullDesc: 'Remove the app, the agent, and all user data - config, chats, scheduled jobs, secrets, logs.',
-      fullConsequence: 'EVERYTHING - the Chat GUI, the OpenAmer agent, and all of your config, chats, secrets, and logs'
+      dangerZone: 'Weiq danger fwenj',
+      confirm: 'Gwnz cungyez',
+      action: 'Cungyez OpenAmer',
+      guiTitle: 'Cungyez Chat GUI cungz nde',
+      guiDesc: 'Cawz lienz desktop app nde. OpenAmer boux, config ndei, chat ndei cungz cawz.',
+      guiConsequence: 'desktop Chat GUI nde (app nde, data ndei)',
+      liteTitle: 'Cungyez GUI + boux, cungz data ndei',
+      liteDesc: 'Cawz app nde, OpenAmer boux nde, haeuj cungz config, chat, secrets ndei, cunghgoz weij lai.',
+      liteConsequence: 'Chat GUI nde, OpenAmer boux nde (config, chat, secrets cungz cawz)',
+      fullTitle: 'Cungyez cungz nde',
+      fullDesc: 'Cawz app nde, boux nde, yongh data cungz nde - config, chat, job ndei, secrets, logs.',
+      fullConsequence: 'CUNGZ NDE - Chat GUI, OpenAmer boux, config, chat, secrets, logs ndei cungz nde'
     },
     billingUi: {
-      threshold: 'Threshold',
-      thresholdAria: 'Auto-refill threshold',
-      reloadTo: 'Reload to',
-      reloadToAria: 'Auto-refill reload-to amount',
-      turnOffQuestion: 'Turn off auto-refill?',
-      turnOff: 'Turn off',
+      threshold: 'Kaej',
+      thresholdAria: 'Cunghgoz zauh kaej',
+      reloadTo: 'Cunghgoz baenz',
+      reloadToAria: 'Cunghgoz zauh cunghgoz baenz ci',
+      turnOffQuestion: 'Cauj cunghgoz zauh?',
+      turnOff: 'Cauj',
       disable: 'Gvangjaz',
       openVerification: 'Daj yenzvang lienz',
       dismiss: 'Hauj',
@@ -2132,7 +2132,7 @@ export const za = defineLocale({
       },
       WHATSAPP_ENABLED: {
         label: 'Hai gij gyaeujlienz WhatsApp',
-        help: 'Gij nút ndwn neix caeuq dingh eng. Yaek gaij 除非 mwngz rox aeu yungh.'
+        help: 'Aen cuenqgi baihlaj neix cizdung cawz. Gaej guh gijmaz, cijseiz mwngz rox mwngz aeu de.'
       },
       WHATSAPP_MODE: {
         label: 'Yiengh gyaeujlienz'
@@ -2216,7 +2216,7 @@ export const za = defineLocale({
       discord: 'Discord',
       slack: 'Slack',
       email: 'Yinli',
-      github_comment: 'GitHub 评论'
+      github_comment: 'Gij gangj GitHub'
     },
     search: 'Saeu gij gou lienjvangj...',
     loading: 'Cingq doeg gij gou lienjvangj...',
@@ -2309,7 +2309,7 @@ export const za = defineLocale({
     soulPlaceholder: mode => `Nih cwz system prompt / persona gyaj profile.
 Liu kongh baez ${mode} moengzcingz.`,
     soulPlaceholderCloned: 'Fuzhi',
-    saveSoul: '保存 SOUL.md',
+    saveSoul: 'Baujcinz SOUL.md',
     invalidName: hint => `Mingz bouxdwk. ${hint}`,
     renameTitle: 'Mboujmingz profile',
     renameDescPrefix: 'Mboujmingz gengsin profile directory cwz naek wrapper scripts gyaj ',
@@ -3194,7 +3194,7 @@ Liu kongh baez ${mode} moengzcingz.`,
     agents: 'Daihlij',
     artifacts: 'Doxgaiq',
     keybinds: 'Banqim duanhdau',
-    about: '关于 OpenAmer',
+    about: 'Gvendaengz OpenAmer',
     search: 'Caz',
     language: '语言',
     theme: '主题',

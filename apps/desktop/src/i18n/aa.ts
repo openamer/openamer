@@ -864,12 +864,12 @@ export const aa = defineLocale({
       moaDesc:
         'Presets magac leh u samee, Mixture of Agents provider hoosta ku models yahoo u muuqdo. Aggregator waa model-ka fudud — wuxuu run karaa qayb kasta oo tool loop, run cost-ka badankiisa wuxuu lacag buugaa provider-kiisa.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} caagi tuma${count === 1 ? '' : 's'} (${names}) wadir ${provider} bagul taabuke, ku massah model bagul hinna.`,
       otherProviders: 'Providers kale',
       setDefault: 'Default u dhig',
       addPreset: 'Preset ku dar',
       addReference: 'Reference model ku dar',
-      aggregator: 'Aggregator'
+      aggregator: 'Qimbisa'
     },
     providers: {
       connectAccount: 'Akaawunti xagnis',
@@ -1046,7 +1046,7 @@ export const aa = defineLocale({
       fullConsequence: 'HEDDA - Chat GUI-ka, OpenAmer agent-ka, config, chats, secrets, logs hedda'
     },
     billingUi: {
-      threshold: 'Threshold',
+      threshold: 'Xagar',
       thresholdAria: 'Auto-refill threshold-ka',
       reloadTo: 'Reload nii',
       reloadToAria: 'Auto-refill reload-ka amount',
@@ -1062,17 +1062,17 @@ export const aa = defineLocale({
       scheduled: 'Qofto',
       downgrade: 'Hoorsa',
       backToBilling: 'Billing ta eeg',
-      plans: 'Plans',
+      plans: 'Qorshe',
       noPlans: 'Plans yoo hinno yiila yiin yookaa.',
       tryAgain: 'Wanqii de mula'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `Xusuusta provider settings ximbisem manngelina: ${error}`,
       retry: 'Wanqii de mula',
       loading: 'Memory provider settings load yaa...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `${label} xelta`,
+      pillSet: label => `${label} tabse`,
+      pillUnset: label => `${label} matabse`,
       fullConfig: 'Config full…'
     }
   },

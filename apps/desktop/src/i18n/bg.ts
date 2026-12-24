@@ -556,8 +556,7 @@ export const bg = defineLocale({
       cantUpdate: 'Тази сборка не може да се актуализира сама отвътре в приложението.',
       cantReach: 'Не успяхме да достигнем сървъра за актуализации.',
       tapCheck: 'Докоснете „Провери сега“, за да търсите актуализации.',
-      updateReady: count =>
-        `Готова е нова актуализация (${count} ${count === 1 ? 'промяна' : 'промени'}).`,
+      updateReady: count => `Готова е нова актуализация (${count} включена ${count === 1 ? 'промяна' : 'промени'}).`,
       lastChecked: age => `Последна проверка ${age}`,
       justNowSuffix: ' · току що',
       automaticUpdates: 'Автоматични актуализации',
@@ -1086,12 +1085,12 @@ export const bg = defineLocale({
       tryAgain: 'Опитайте отново'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `Настройките на доставчика на памет не можаха да се заредят: ${error}`,
       retry: 'Опитайте отново',
       loading: 'Зареждане на настройките на доставчика на памет...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `Настройки на ${label}`,
+      pillSet: label => `${label} зададено`,
+      pillUnset: label => `${label} не е зададено`,
       fullConfig: 'Пълна конфигурация…'
     }
   },

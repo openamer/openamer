@@ -1077,12 +1077,12 @@ export const si = defineLocale({
       tryAgain: 'නැවත උත්සාහ කරන්න'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `මතක සපයන්නාගේ සැකසීම් පූරණය කිරීමට අසාර්ථක විය: ${error}`,
       retry: 'නැවත උත්සාහ කරන්න',
       loading: 'මතක සපයන්නා සැකසුම් පූර්ණය වෙමින්...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `${label} සැකසුම්`,
+      pillSet: label => `${label} සකසා ඇත`,
+      pillUnset: label => `${label} සකසා නැත`,
       fullConfig: 'සම්පූර්ණ සැකසුම…'
     }
   },
@@ -1758,9 +1758,9 @@ ${mode} පෙරනිමිය තබා ගැනීමට හිස්ව �
     },
     deliveryLabels: {
       local: 'මෙම ඩෙස්ක්ටොපය',
-      telegram: 'ටෙලිග්‍රෑම්',
-      discord: 'ඩිස්කෝඩ්',
-      slack: 'ස්ලැක්',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'ඊමේල්'
     },
     scheduleLabels: {

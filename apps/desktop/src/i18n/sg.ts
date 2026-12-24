@@ -192,7 +192,7 @@ export const sg = defineLocale({
       automaticUpdatesDesc: 'OpenAmer a yeke bâa lëndë otomatik na yâ ndâ, a yeke fa na mo tango môlengê a yeke lâko.',
       never: 'pëpe',
       justNow: 'fadë',
-      version: value => `版本 ${value}`,
+      version: value => `Version ${value}`,
       updateReady: count => `Lëkëngö ya sï a yeke lëngbi (${count} sanzängö${count === 1 ? '' : 's'} a yeke na yâ).`,
       lastChecked: age => `A bâ nî ${age}`,
       branchCommit: (branch, commit) => `Lêgë ${branch} · Sû ${commit}`,
@@ -501,7 +501,7 @@ export const sg = defineLocale({
         chat: 'Lisolo & ndondo',
         connect: 'Accès & clés',
         behavior: 'Comportement',
-        surface: 'Interface',
+        surface: 'Interfase',
         system: 'Système'
       },
       appearanceViews: {
@@ -2148,8 +2148,8 @@ export const sg = defineLocale({
     ageHours: hours => `${hours}h a hön`,
     ageDays: days => `${days}d a hön`,
     durationSeconds: seconds => `${seconds}个`,
-    durationMinutes: (minutes, seconds) => `${minutes}分 ${seconds}秒`,
-    tokens: value => `${value} 令牌`
+    durationMinutes: (minutes, seconds) => `${minutes}m ${seconds}s`,
+    tokens: value => `${value} tok`
   },
   commandCenter: {
     close: 'Kânga centre tî commande',

@@ -1014,12 +1014,12 @@ export const ff = defineLocale({
       moaDesc:
         'Tey yee preset maɓɓeɗe ma fusi model dɔɔɓe teɓe Mixture of Agents. Aggregator ina eɓe model kuɗeɓe — ina run naasɓe step dɔɔɓe loop kuuɓe, ko most kos kaaɓɓe naɓɓeɓe provider dɔɔɓe.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} golle ballitooje ${count === 1 ? '' : 's'} (${names}) ina doga tawo e ${provider}, wonaa model maa mawɗo.`,
       otherProviders: 'provider dɔɔɓe',
       setDefault: 'Tey default',
       addPreset: 'Ɓeɓɓe preset',
       addReference: 'Ɓeɓɓe model manang',
-      aggregator: 'Aggregator'
+      aggregator: 'Mooftoowo'
     },
     providers: {
       connectAccount: 'Jokkondir e konte',
@@ -1183,7 +1183,7 @@ export const ff = defineLocale({
     uninstall: {
       dangerZone: 'Zone danger',
       confirm: 'Jaɗɗɗe uninstall',
-      action: 'Uninstall OpenAmer',
+      action: 'Ittu OpenAmer',
       guiTitle: 'Uninstall Chat GUI ndi tan',
       guiDesc: 'Ɓiɲɲe app desktop hii. Agent OpenAmer, config maa, e chats maa diɲɲi.',
       guiConsequence: 'Chat GUI desktop (app hii e data maa)',

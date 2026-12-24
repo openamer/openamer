@@ -868,12 +868,12 @@ export const ug = defineLocale({
         }
       },
       moaDesc:
-        'Mixture of Agents تەمىنەتكۈچى ئاستىدا مودېل سۈرىتىدە كۆرۈنۈدىغان ئاتلانغان ئالдын بەكىتىلغان سىتتامالارنى كونپىگۈرالىڭ. ئاگىرەگاتور ھەرىكەتلىگىچ مودېل — ئۇ قورال لۇپىنىڭ ھەر بىر قادەمىنى ئىشگە سالىدۇ ۋە ئىشلەتىش تېگىنىڭ كۆپى ئۇنىڭ تەمىنەتكۈچىدىن ئېلىنىدۇ.',
+        'Mixture of Agents تەمىنلىگۈچىسى ئاستىدا مودېل سۈپىتىدە كۆرۈنىدىغان ئىسىملىك ئالدىن بېكىتىلگەن تەڭشەكلەرنى سەپلاڭ. بىرلەشتۈرگۈچى ھەرىكەت قىلغۇچى مودېل بولۇپ — ئۇ قورال ئايلانمىسىنىڭ ھەر بىر قەدىمىنى ئىجرا قىلىدۇ ۋە يۈرگۈزۈش چىقىمىنىڭ كۆپ قىسمى ئۇنىڭ تەمىنلىگۈچىسىگە ھېسابلىنىدۇ.',
       staleAux: (count, names, provider) =>
         `${count} كۆمەكچى ۋەزىپە${count === 1 ? '' : 's'} (${names}) ھالىەندا ${provider} دا ئىشلىيۋاتىدۇ، سىزنىڭ ئاساسلىق مودېلىڭىزدا ئەمەس.`,
       otherProviders: 'باشقا تەمىنەتكۈچىلەر',
       setDefault: 'ئاساسلىق قىلۇش',
-      addPreset: 'ئالдын بەكىتىلگەننى قوشۇش',
+      addPreset: 'ئالدىن بېكىتىلگەن تەڭشەك قوشۇش',
       addReference: 'ئاساسلىق مودېل قوشۇش',
       aggregator: 'ئاگىرەگاتور'
     },
@@ -1186,7 +1186,7 @@ export const ug = defineLocale({
     },
     tabMcp: 'MCP',
     toolsetsEnabled: (enabled, total) => `${enabled}/${total} قورال توپلىمى قوزغىتىلدى`,
-    configureToolset: label => `${label} كونپىگۈرացىيا قىلىش`,
+    configureToolset: label => `${label} نى سەپلاڭ`,
     toggleToolset: label => `${label} قوراللار توپىنى ئالماشتۇرۇش`,
     appliesToNewSessions: name => `${name} يېڭى سۆھبەتلەرگە قوللىنىلىدۇ.`,
     failedToUpdate: name => `${name} نى يېڭىلاش مەغلۇپ بولدى`,
@@ -1298,7 +1298,7 @@ export const ug = defineLocale({
       loading: 'petdex گەلەرىنى يۈكلىەۋاتىدۇ…',
       error: 'petdex گەلەرىگە يېتەلمىدى.',
       staleBackend: 'ئاياغلارنى ئىشلىتىش ئۈچۈن OpenAmer نى قايتا باشلاڭ — ئارقا سۇپا بۇ ئىقتىداردىن بۇرۇن.',
-      empty: 'مۇναپىئەتلىك ئاياغ يوق.',
+      empty: 'ماس كېلىدىغان ئۆي ھايۋانلىرى يوق.',
       turnOff: 'تاقاش',
       turnOn: 'ئېچىش',
       installed: 'ئورنىتىلدى',
@@ -1823,9 +1823,9 @@ ${mode} نىڭ ئاسىلىش تېمىنى ساقلاش ئۈچۈن بوش قال
     },
     deliveryLabels: {
       local: 'بۇ ئۈسكۈنە',
-      telegram: 'تېلېگرام',
-      discord: 'دىسكورد',
-      slack: 'سلاك',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'ئېمەيل'
     },
     scheduleLabels: {
@@ -1962,7 +1962,7 @@ ${mode} نىڭ ئاسىلىش تېمىنى ساقلاش ئۈچۈن بوش قال
     colTitleLink: 'ئۇلنىڭ ماۋزۇسى',
     colTitleFile: 'نامى',
     colTitleDefault: 'ماۋزۇ / نامى',
-    colLocationLink: 'URL',
+    colLocationLink: 'تۇر',
     colLocationFile: 'يولى',
     search: 'نەتىجىلەرنى ئىزدەش...',
     refresh: 'نەتىجىلەرنى يېڭىلاش',
@@ -2225,7 +2225,7 @@ ${mode} نىڭ ئاسىلىش تېمىنى ساقلاش ئۈچۈن بوش قال
     previewLabel: label => `${label} نى ئالدىن كۆرۈش`,
     couldNotPreview: label => `${label} نى ئالدىن كۆرگىلى بولمىدى`,
     removeAttachment: label => `${label} نى چىقىرىۋېتىش`,
-    url: 'URL…',
+    url: 'تۇر…',
     snippetsTitle: 'كۆرسەتمە پارچىلىرى',
     snippetsDesc: 'يېزىش رامكىسىغا قىستۇرۇش ئۈچۈن باشلانغۇچ كۆرسەتمىنى تاللاڭ.',
     dropFiles: 'ھۆججەتلەرنى قوشۇش ئۈچۈن بۇ يەرگە تاشلاڭ',
@@ -2440,7 +2440,7 @@ ${mode} نىڭ ئاسىلىش تېمىنى ساقلاش ئۈچۈن بوش قال
       `ئوتوماتىك بىرىنچى قېتىم ئورنىتىش ${platform} دا ھالىچە بار ئەمەس. تېرمىنالنى ئاچىپ تۆۋەندىكى بۇيروقنى ئىشلىتىڭ، كېيىن بۇ ئاپپلىكاتسىوننى قايتا باشلاڭ. كېيىنكى قېتىم باشلىغاندا بۇ قەدەم تاشلىنىدۇ.`,
     authNeedsOauth: provider => `بۇ شتۇزنى سىناپ كۆرۈشتىن ئالدىن ${provider} بىلەن كىرىڭ.`,
     signInWith: provider => `${provider} بىلەن كىرىش`,
-    testSucceeded: (baseUrl, version) => `${baseUrl} بىلەن بىيىلانды${version ? ` (${version})` : ''}.`,
+    testSucceeded: (baseUrl, version) => `${baseUrl}${version ? ` (${version})` : ''} غا ئۇلاندى.`,
     progress: (completed, total) => `${completed} / ${total} قەدەم تاماملاندى`,
     currentStage: stage => ` -- ھازىر: ${stage}`,
     lines: count => `${count} قۇر${count === 1 ? '' : 's'}`

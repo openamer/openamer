@@ -1082,12 +1082,12 @@ export const lg = defineLocale({
       tryAgain: 'Yero ko omuliro'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `Eby'obukugu by'omukulembeze bitadde okusanyizibwa: ${error}`,
       retry: 'Yero ko omuliro',
       loading: "Ttitika ennaku z'omutwala w'ekyobuko...",
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `Enteekateeka za ${label}`,
+      pillSet: label => `${label} kiteekeddwa`,
+      pillUnset: label => `${label} tekiteekeddwa`,
       fullConfig: 'Ennaku yonna…'
     }
   },

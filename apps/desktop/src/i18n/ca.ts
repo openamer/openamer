@@ -888,7 +888,7 @@ export const ca = defineLocale({
       moaDesc:
         "Configura predefinits amb nom que apareixen com a models al proveïdor Mixture of Agents. L'agregador és el model en actiu - executa cada pas del bucle d'eines i la major part del cost de l'execució es factura al seu proveïdor.",
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} tasca auxiliar${count === 1 ? '' : 's'} (${names}) encara s'executa a ${provider}, no al teu model principal.`,
       otherProviders: 'altres proveïdors',
       setDefault: 'Establir per defecte',
       addPreset: 'Afegir predefinit',
@@ -2879,7 +2879,7 @@ Deixa-ho buit per mantenir el predeterminat de ${mode}.`,
     layoutNamePlaceholder: fallback => `Nom del disseny (${fallback})`,
     saveApply: 'Desa i aplica',
     notExpressible: "aquesta disposició s'encaixa (molineta) — encara no es pot expressar com a divisions anidades",
-    zoneCount: count => `${count} zones`
+    zoneCount: count => `Zones de ${count}`
   },
   assistant: {
     thread: {

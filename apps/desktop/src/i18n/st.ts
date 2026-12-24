@@ -166,7 +166,7 @@ export const st = defineLocale({
     gateway: {
       loading: 'Ho loading litlhopheng tsa seteishen...',
       unavailableTitle: 'Litlhopheng tsa seteishen li a fumaneha',
-      unavailableDesc: 'Bridge ea IPC ea desktop ha e f暴露 litlhopheng tsa seteishen.',
+      unavailableDesc: 'Borokho ba IPC ba desktop ha bo hlahise dipeakanyo tsa gateway.',
       title: 'Kopano ea seteishen',
       envOverride: 'Tlhabelo ya env',
       intro:
@@ -354,8 +354,8 @@ export const st = defineLocale({
           label: 'MCP'
         },
         title_generation: {
-          label: 'Henna lith标题',
-          hint: 'Ditlh标题 tsa sesomo'
+          label: 'Tlhahiso ea sehlooho',
+          hint: 'Lihlooho tsa diseshene'
         },
         curator: {
           label: 'Tlhokomedi',
@@ -787,12 +787,12 @@ export const st = defineLocale({
       tryAgain: 'Leka hape'
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `Ho hlolehile ho loda litlhophiso tsa mofani oa memori: ${error}`,
       retry: 'Leka hape',
       loading: 'Ho loading litsetting tsa mofutsi wa khopori...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `Litlhophiso tsa ${label}`,
+      pillSet: label => `${label} e behiloe`,
+      pillUnset: label => `${label} ha e so behoe`,
       fullConfig: 'Config kaofolo...'
     }
   },

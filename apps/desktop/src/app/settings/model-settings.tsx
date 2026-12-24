@@ -33,6 +33,7 @@ import { startManualLocalEndpoint, startManualOnboarding, startManualProviderOAu
 
 import { invalidateOpenAmerConfig, setOpenAmerConfigCache, useOpenAmerConfigRecord } from '../hooks/use-config-record'
 import { useOnProfileSwitch } from '../hooks/use-on-profile-switch'
+import { PAGE_INSET_X } from '../layout-constants'
 
 import { CONTROL_TEXT } from './constants'
 import { getNested, setNested } from './helpers'
@@ -738,7 +739,7 @@ export function ModelSettings({ onMainModelChanged, view = 'all' }: ModelSetting
   const shows = (block: ModelSettingsView) => view === 'all' || view === block
 
   return (
-    <div className="grid gap-6">
+    <div className={cn('grid gap-6', PAGE_INSET_X)}>
       {shows('main') && <section>
         <p className="mb-3 text-xs text-muted-foreground">{m.appliesDesc}</p>
         <div className="flex flex-wrap items-center gap-2">

@@ -884,7 +884,7 @@ export const ty = defineLocale({
       moaDesc:
         "Configurez des préréglages nommés qui apparaissent comme modèles sous le fournisseur Mixture of Agents. L'agrégateur est le modèle actif - il exécute chaque étape de la boucle d'outils et la majeure partie du coût d'exécution est facturée à son fournisseur.",
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} ohipa tauturu${count === 1 ? '' : 's'} (${names}) e haere noa i ni'a i ${provider}, eiaha i to oe model tumu.`,
       otherProviders: 'autres fournisseurs',
       setDefault: 'Définir par défaut',
       addPreset: 'Ajouter un préréglage',
@@ -1093,12 +1093,12 @@ export const ty = defineLocale({
       tryAgain: "Nānea tā'ō"
     },
     memoryProvider: {
-      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      loadFailed: error => `Aita i manuïa te uta i te mau fa'anahoraa o te rāve'a e horo'a i te ha'amana'o: ${error}`,
       retry: "Nānea tā'ō",
       loading: 'Te uta i ngā tātā o te kaiti memory...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `${label} mau faanahoraa`,
+      pillSet: label => `${label} ua faanahohia`,
+      pillUnset: label => `${label} aita i faanahohia`,
       fullConfig: 'Te tātā pū...'
     }
   },

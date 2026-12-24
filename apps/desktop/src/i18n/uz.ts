@@ -803,7 +803,7 @@ export const uz = defineLocale({
       emptyTitle: 'Maxsus endpointlar yo‘q',
       emptyDesc: 'Quyida OpenAI bilan mos endpoint qo‘shing.',
       providerId: 'Provayder ID',
-      endpointUrl: 'Endpoint URL',
+      endpointUrl: 'So‘nggi nuqta URL manzili',
       defaultModel: 'Standart model',
       apiKey: 'API kaliti',
       useForNewChats: 'Yangi suhbatlar uchun ishlatish',
