@@ -5354,7 +5354,18 @@ class APIServerAdapter(BasePlatformAdapter):
         if id_err:
             return id_err
         try:
-            job = _cron_pause(job_id)
+            # A pause must record why. Without it the next audit cannot tell a
+            # deliberate pause from an accidental one (measured 2026-12-24:
+            # OpenAmer-Autonom-Growth sat with paused_reason=None and the owner
+            # had not paused it).
+            body = {}
+            if request.can_read_body:
+                try:
+                    body = await request.json()
+                except Exception:
+                    body = {}
+            reason = str((body or {}).get("reason") or "paused via the API")[:200]
+            job = _cron_pause(job_id, reason=reason)
             if not job:
                 return web.json_response({"error": "Job not found"}, status=404)
             _notify_cron_provider_jobs_changed()
