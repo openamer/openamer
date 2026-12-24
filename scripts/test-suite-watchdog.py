@@ -667,6 +667,64 @@ def _lower_own_priority() -> str:
         return f"normal (could not lower priority: {exc})"
 
 
+def _memory_headroom(min_free_mb=None):
+    """Is there room to start a 2600-file suite right now?
+
+    Measured 2026-12-24 20:13: the nightly suite started while this box was
+    already at its commit ceiling, and the agent session sharing the machine
+    was terminated 26s later -- no crash event, no shutdown log, the process
+    simply vanished. 21.8 GiB of RAM, no dedicated VRAM, three pytest workers:
+    commit peak has been measured at 55.1 GiB against a 45.7 GiB limit. A run
+    started in that state does not measure the tree, it kills what else lives.
+    """
+    if min_free_mb is None:
+        min_free_mb = int(os.environ.get("OPENAMER_WATCHDOG_MIN_FREE_MB", "4000"))
+    info = {"min_free_mb": min_free_mb, "avail_mb": None, "commit_free_mb": None,
+            "ok": True, "why": ""}
+    try:
+        import psutil
+        info["avail_mb"] = int(psutil.virtual_memory().available / 1048576)
+    except Exception as exc:
+        info["why"] = "could not read available memory (%s)" % exc
+        return info
+    try:
+        import ctypes
+        from ctypes import wintypes
+
+        class _PerfInfo(ctypes.Structure):
+            _fields_ = [("cb", wintypes.DWORD),
+                        ("CommitTotal", ctypes.c_size_t),
+                        ("CommitLimit", ctypes.c_size_t),
+                        ("CommitPeak", ctypes.c_size_t),
+                        ("PhysicalTotal", ctypes.c_size_t),
+                        ("PhysicalAvailable", ctypes.c_size_t),
+                        ("SystemCache", ctypes.c_size_t),
+                        ("KernelTotal", ctypes.c_size_t),
+                        ("KernelPaged", ctypes.c_size_t),
+                        ("KernelNonpaged", ctypes.c_size_t),
+                        ("PageSize", ctypes.c_size_t),
+                        ("HandleCount", wintypes.DWORD),
+                        ("ProcessCount", wintypes.DWORD),
+                        ("ThreadCount", wintypes.DWORD)]
+
+        pi = _PerfInfo()
+        pi.cb = ctypes.sizeof(pi)
+        if ctypes.windll.psapi.GetPerformanceInfo(ctypes.byref(pi), pi.cb):
+            free = (pi.CommitLimit - pi.CommitTotal) * pi.PageSize
+            info["commit_free_mb"] = int(free / 1048576)
+    except Exception:
+        pass
+    short = []
+    if info["avail_mb"] is not None and info["avail_mb"] < min_free_mb:
+        short.append("available %d MB < %d MB" % (info["avail_mb"], min_free_mb))
+    if info["commit_free_mb"] is not None and info["commit_free_mb"] < min_free_mb:
+        short.append("commit headroom %d MB < %d MB" % (info["commit_free_mb"], min_free_mb))
+    if short:
+        info["ok"] = False
+        info["why"] = " and ".join(short)
+    return info
+
+
 def main() -> int:
     state_path = _env_override("STATE", STATE)
     log_path = _env_override("LOG", LOG)
@@ -687,6 +745,16 @@ def main() -> int:
     _budget_warning = _cron_budget_warning()
     if _budget_warning:
         _log(log_path, f"BUDGET CHAIN BROKEN -> {_budget_warning}")
+
+    # Do not start a suite that would starve the machine it is measuring.
+    # Measured 2026-12-24: a run began at a commit ceiling and the agent
+    # session on the same box died 26s later with no crash event.
+    head = _memory_headroom()
+    if not head["ok"]:
+        _log(log_path, "SKIP: no memory headroom -> " + head["why"])
+        print("TEST-WATCHDOG: not starting the suite -- " + head["why"])
+        print("  free memory, or set OPENAMER_WATCHDOG_MIN_FREE_MB to override")
+        return 0
 
     if not RUNNER.exists() or not PYTHON.exists():
         print("TEST-WATCHDOG: runner or venv python missing")
@@ -782,8 +850,15 @@ def main() -> int:
     # So the red was a phantom of a moving tree, not a palette defect. Name the
     # mutated files and label the verdict "unstable" instead of "red":
     # trustworthy failures still stay red, phantom ones get attributed.
-    moved = _tracked_files_touched_since(started)
-    if moved and status == "red":
+    # Only a FAILING file that itself moved can make the verdict
+    # unattributable. This checkout is rewritten continuously by the Darwin/RSI
+    # crons, so "some watched file moved" is its normal state: measured
+    # 2026-12-24 the nightly named 8 moved files, none of them the failing test,
+    # and the red was relabelled "unstable" instead of being re-checked alone.
+    moved = _tracked_files_touched_since(started, must_include=list(counts))
+    blamed = {str(item).replace("\\", "/") for item in counts}
+    moved_failing = [m for m in moved if m.replace("\\", "/") in blamed]
+    if status == "red" and moved_failing:
         status = "unstable"
     state_path.parent.mkdir(parents=True, exist_ok=True)
     state_path.write_text(
@@ -794,6 +869,7 @@ def main() -> int:
             "returncode": proc.returncode, "no_verdict_files": no_verdict,
             "failing_files": counts, "output_path": str(output_path),
             "tree_changed_during_run": moved,
+            "tree_changed_failing": moved_failing,
             "slices": slices, "slices_resumed": resumed, "budget_s": total_budget,
         }, indent=1), encoding="utf-8",
     )
@@ -809,13 +885,16 @@ def main() -> int:
         _log(log_path, f"NO SUMMARY rc={proc.returncode} in {elapsed}s")
         print("TEST-WATCHDOG: could not read a summary from the runner output")
     elif status == "unstable":
-        _log(log_path, f"UNSTABLE tree moved during run: {len(moved)} file(s) in {elapsed}s")
-        print(f"TEST-WATCHDOG: {n_failed} failure(s) in a tree that CHANGED DURING THE RUN — "
-              f"{len(moved)} tracked file(s) were modified after the run started:")
-        for path in moved:
+        _log(log_path, f"UNSTABLE failing file moved during run: "
+                       f"{', '.join(moved_failing)} in {elapsed}s")
+        print(f"TEST-WATCHDOG: {n_failed} failure(s), and the failing file itself was "
+              f"rewritten while the suite ran:")
+        for path in moved_failing:
             print(f"  {path}")
-        print("  These failures are not proven regressions: re-run against a frozen tree "
-              "(git worktree at a fixed sha) before treating them as one.")
+        print("  Not a proven regression -- the suite read a half-written tree. The "
+              "next run re-measures a settled tree; verdict stays 'unstable' in "
+              f"{state_path.name}, exit stays 0 so this cannot pose as a red.")
+        return 0
     elif status == "incomplete" or (n_failed == 0 and proc.returncode != 0):
         _log(log_path, f"INCOMPLETE exit={proc.returncode} no_verdict={len(no_verdict)} in {elapsed}s")
         print(f"TEST-WATCHDOG: incomplete run; {len(no_verdict)} file(s) produced NO verdict")
@@ -841,7 +920,8 @@ _WATCH_ROOTS = (
 )
 
 
-def _tracked_files_touched_since(started: float, limit: int = 8) -> list[str]:
+def _tracked_files_touched_since(started: float, limit: int = 8,
+                                 must_include=()) -> list[str]:
     """Tracked code files whose mtime falls inside the run window (max ``limit``).
 
     The suite reads the live checkout, so a file rewritten while it runs turns
@@ -867,7 +947,9 @@ def _tracked_files_touched_since(started: float, limit: int = 8) -> list[str]:
         return []
     if listing.returncode != 0:
         return []
+    wanted = {str(item).replace("\\", "/") for item in must_include}
     touched: list[str] = []
+    forced: list[str] = []
     for raw in listing.stdout.split(b"\0"):
         if not raw:
             continue
@@ -875,13 +957,17 @@ def _tracked_files_touched_since(started: float, limit: int = 8) -> list[str]:
         if not rel.startswith(_WATCH_ROOTS):
             continue
         try:
-            if (REPO / rel).stat().st_mtime >= started - 2:
-                touched.append(rel)
-                if len(touched) >= limit:
-                    break
+            if (REPO / rel).stat().st_mtime < started - 2:
+                continue
         except OSError:
             continue
-    return touched
+        if rel in wanted:
+            # A failing file that moved is the one entry the caller must see;
+            # `limit` must never truncate it away.
+            forced.append(rel)
+        elif len(touched) < limit:
+            touched.append(rel)
+    return forced + touched
 
 
 def _recheck_failing_files(counts, env, limit=8):

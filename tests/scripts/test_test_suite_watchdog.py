@@ -51,8 +51,14 @@ def wd():
 
 @pytest.fixture(autouse=True)
 def _single_slice_by_default(monkeypatch):
-    """These tests describe the unsliced path; slicing has its own tests."""
+    """These tests describe the unsliced path; slicing has its own tests.
+
+    The memory-headroom pre-flight is switched off here so the outcome does not
+    depend on how much RAM the machine running the tests happens to have; its
+    own test sets the threshold explicitly.
+    """
     monkeypatch.setenv("OPENAMER_WATCHDOG_SLICES", "1")
+    monkeypatch.setenv("OPENAMER_WATCHDOG_MIN_FREE_MB", "0")
 
 
 # --- real runner output shapes ---------------------------------------------
@@ -169,6 +175,44 @@ def _run_main(wd, monkeypatch, tmp_path, stdout, *, prior=None, returncode=0):
     monkeypatch.setattr(wd, "PYTHON", Path(sys.executable))
     monkeypatch.setattr(wd, "_run_suite", lambda *a, **k: _Proc(stdout, returncode))
     return wd.main(), state, log
+
+
+# --- property 4: the run must not starve the machine it measures -------------
+# Measured 2026-12-24 20:13: the suite started on a box already at its commit
+# ceiling; the agent session sharing the machine was terminated 26s later with
+# no crash event and no shutdown log. The watchdog now refuses to start unless
+# it can name free memory, and it says the numbers instead of a verdict.
+
+def test_no_headroom_skips_without_starting_a_run(wd, monkeypatch, tmp_path, capsys):
+    state = tmp_path / "state.json"
+    log = tmp_path / "wd.log"
+    monkeypatch.setenv("TEST_WATCHDOG_STATE", str(state))
+    monkeypatch.setenv("TEST_WATCHDOG_LOG", str(log))
+    monkeypatch.setenv("OPENAMER_WATCHDOG_MIN_FREE_MB", "1000000")
+
+    def _must_not_run(*a, **k):
+        raise AssertionError("the suite was started with no memory headroom")
+
+    monkeypatch.setattr(wd, "_run_suite", _must_not_run)
+
+    rc = wd.main()
+
+    out = capsys.readouterr().out
+    assert rc == 0, "a skipped run is not a red run"
+    assert "not starting the suite" in out
+    assert "MB <" in out, "the message must carry the measured numbers"
+    assert not state.exists(), "no in-flight marker may be left behind"
+    assert "no memory headroom" in log.read_text(encoding="utf-8")
+
+
+def test_headroom_reports_both_signals(wd):
+    strict = wd._memory_headroom(min_free_mb=10 ** 9)
+    assert strict["ok"] is False
+    assert strict["avail_mb"] is not None and strict["avail_mb"] > 0
+    assert "available" in strict["why"]
+
+    real = wd._memory_headroom(min_free_mb=0)
+    assert real["ok"] is True and real["why"] == ""
 
 
 def test_green_with_no_history_is_silent(wd, monkeypatch, tmp_path, capsys):
@@ -809,3 +853,66 @@ def test_mutation_detector_survives_a_missing_checkout(wd, tmp_path, monkeypatch
 
     assert wd._tracked_files_touched_since(0) == []
 
+
+# --- attribution: only a failing file that moved makes a verdict unattributable
+# Measured 2026-12-24: the nightly reported 2 failures and the state file said
+# "unstable" because 8 unrelated files (i18n catalogs, scripts/darwin_engine.py,
+# scripts/rsi_gate.py -- all rewritten by the Darwin/RSI crons) had moved during
+# the run. The failing file itself never moved, the per-file recheck that proves
+# load artifacts was skipped, and the operator got a message that named the wrong
+# culprit. Movement is only evidence when it touches what failed.
+
+
+def test_unrelated_tree_movement_does_not_mask_a_red(wd, monkeypatch, tmp_path, capsys):
+    """A cron rewriting other files must not turn a red into "not proven"."""
+    monkeypatch.setattr(
+        wd, "_tracked_files_touched_since",
+        lambda started, limit=8, must_include=(): ["scripts/darwin_engine.py"],
+    )
+
+    rc, state, _log = _run_main(wd, monkeypatch, tmp_path, LIVE_RED)
+
+    out = capsys.readouterr().out
+    assert rc == 1
+    assert "in the canonical suite" in out
+    assert json.loads(state.read_text(encoding="utf-8"))["status"] == "red"
+
+
+def test_movement_of_the_failing_file_is_unstable_and_not_a_red(wd, monkeypatch, tmp_path, capsys):
+    """A half-written failing file is not a proven regression: exit 0, status stays."""
+    failing = "tests/acp/test_session.py"
+    monkeypatch.setattr(
+        wd, "_tracked_files_touched_since",
+        lambda started, limit=8, must_include=(): [failing],
+    )
+
+    rc, state, _log = _run_main(wd, monkeypatch, tmp_path, LIVE_RED)
+
+    out = capsys.readouterr().out
+    assert rc == 0                      # "not proven" must not pose as "broken"
+    assert "rewritten while the suite ran" in out
+    assert failing in out
+    saved = json.loads(state.read_text(encoding="utf-8"))
+    assert saved["status"] == "unstable"
+    assert saved["tree_changed_failing"] == [failing]
+
+
+def test_must_include_is_never_truncated_by_the_limit(wd, tmp_path, monkeypatch):
+    """The failing file must survive the cap that bounds the rest of the list."""
+    import subprocess as _sp
+    import time
+
+    repo = _git_repo(tmp_path)
+    for name in ("test_a.py", "test_b.py"):
+        (repo / "tests" / name).write_text("def test_x():\n    assert True\n", encoding="utf-8")
+    for args in (("add", "-A"),
+                 ("-c", "user.email=t@example.com", "-c", "user.name=t", "commit", "-qm", "two")):
+        _sp.run(["git", "-C", str(repo), *args], capture_output=True, timeout=120, check=False)
+    monkeypatch.setattr(wd, "REPO", repo)
+
+    touched = wd._tracked_files_touched_since(
+        time.time() - 1.0, limit=1, must_include={"tests/test_b.py"},
+    )
+
+    assert "tests/test_b.py" in touched, touched
+    assert len(touched) <= 2, touched
