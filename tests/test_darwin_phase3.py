@@ -16,7 +16,7 @@ spec.loader.exec_module(darwin)
 
 
 @pytest.fixture
-def fake_world(tmp_path, monkeypatch):
+def fake_world(tmp_path, monkeypatch, darwin_sandbox):
     skills = tmp_path / "skills"
     d = skills / "alpha"
     d.mkdir(parents=True)
@@ -50,6 +50,7 @@ def fake_world(tmp_path, monkeypatch):
     monkeypatch.setattr(darwin, "REPORT_FILE", home / "reports" / "darwin-report.md")
     monkeypatch.setattr(darwin, "PROBE_FILE", home / "reports" / "darwin-probe.json")
     monkeypatch.setattr(darwin, "TUNING_FILE", home / "darwin" / "tuning.json")
+    darwin_sandbox(darwin, tmp_path, monkeypatch)
     return {"skills": skills, "cron": cron, "home": home}
 
 
