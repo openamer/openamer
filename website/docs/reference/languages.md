@@ -53,7 +53,7 @@ A new language is done when its catalog differs from English, the desktop
 
 ## The full list
 
-Generated 2026-12-23 from the repository. RTL = right-to-left script.
+Generated 2026-12-24 from the repository. RTL = right-to-left script.
 
 | Code | Language | English | CLI | Desktop | Dir |
 |---|---|---|---|---|---|
@@ -90,7 +90,7 @@ Generated 2026-12-23 from the repository. RTL = right-to-left script.
 | `cv` | Чӑвашла | Chuvash | 94% | 63% | LTR |
 | `kw` | Cornish | Cornish | 92% | 84% | LTR |
 | `co` | Corsu | Corsican | 94% | 78% | LTR |
-| `cr` | Cree | Cree | 90% | 71% | LTR |
+| `cr` | Cree | Cree | 90% | 70% | LTR |
 | `hr` | Hrvatski | Croatian | 93% | 98% | LTR |
 | `cs` | Čeština | Czech | 93% | 98% | LTR |
 | `da` | Dansk | Danish | 92% | 74% | LTR |
@@ -175,7 +175,7 @@ Generated 2026-12-23 from the repository. RTL = right-to-left script.
 | `nb` | Norwegian Bokmal | Norwegian Bokmal | 94% | 96% | LTR |
 | `nn` | Norwegian Nynorsk | Norwegian Nynorsk | 93% | 96% | LTR |
 | `oc` | Occitan | Occitan | 94% | 84% | LTR |
-| `oj` | Anishinaabemowin | Ojibwa | 91% | 86% | LTR |
+| `oj` | Anishinaabemowin | Ojibwa | 91% | 84% | LTR |
 | `or` | ଓଡ଼ିଆ | Oriya | 94% | 86% | LTR |
 | `om` | Afaan Oromoo | Oromo | 94% | 79% | LTR |
 | `os` | Ирон | Ossetian | 95% | 96% | LTR |

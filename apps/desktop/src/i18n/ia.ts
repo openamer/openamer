@@ -725,7 +725,7 @@ export const ia = defineLocale({
       setDefault: 'Definir como predefinite',
       addPreset: 'Adder preset',
       addReference: 'Adder modelo de reference',
-      aggregator: 'Aggregator'
+      aggregator: 'aggregator'
     },
     providers: {
       connectAccount: 'Connecter un conto',
@@ -900,7 +900,7 @@ export const ia = defineLocale({
       appearanceViews: {
         display: 'Visualisation',
         language: 'Lingua',
-        pet: 'Compañion',
+        pet: 'companhion',
         theme: 'Thema'
       },
       modelViews: {

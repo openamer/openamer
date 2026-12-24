@@ -209,7 +209,7 @@ export const dz = defineLocale({
   },
   keybinds: {
     title: 'ཀྱི་རྟག་མཐའ་ཐད་ལུག།',
-    subtitle: open => `Click a shortcut to rebind it · ${open} reopens this panel.`,
+    subtitle: open => `བསྐྱར་སྒྲིག་འབད་ནིའི་དོན་ལུ་མགྱོགས་ཐབས་ཅིག་ལ་མནན། · ${open} གིས་པེ་ནེལ་འདི་ལོག་ཁ་ཕྱེ་འོང་།`,
     search: 'ཐད་ལུག་ཙལ་དྲགས…',
     rebind: 'བསྡི་རྟག་བསྐྱོད།',
     reset: 'དར་མ་དང་བསྲེག་ཐབས།',
@@ -881,7 +881,7 @@ export const dz = defineLocale({
         }
       },
       moaDesc:
-        'Configure named presets that appear as models under the Mixture of Agents provider. The aggregator is the acting model - it runs every step of the tool loop and most of the run cost is billed to its provider.',
+        'Mixture of Agents བྱིན་མིའི་འོག་ཏུ་དཔེ་ཚུ་གི་སྒོ་ནས་མངོན་པའི་མིང་བཏགས་པའི་སྔོན་སྒྲིག་ཚུ་སྒྲིག་འབད། བསྡུ་མི་དེ་འགན་འཁུར་དཔེ་ཨིན། དེ་གིས་ལག་ཆས་ཀྱི་འཁོར་སྐྱོད་གི་རིམ་པ་རེ་རེ་བཏང་ཞིང་། འཁོར་སྐྱོད་གི་གྲོན་དངུལ་མང་ཤོས་དེ་དེའི་བྱིན་མི་ལུ་བཏང་འོང་།',
       staleAux: (count, names, provider) =>
         `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
       otherProviders: 'འབྲེལ་མཐུད་གཞན་ཚུ',
@@ -1057,7 +1057,7 @@ export const dz = defineLocale({
     },
     uninstall: {
       dangerZone: 'ཉེན་ཁ་ཡོད་པའི་ས་ཁྱོམ',
-      confirm: 'Confirm uninstall',
+      confirm: 'བཤུད་འདོན་ངེས་བདེན',
       action: 'OpenAmer བཀོལ་སྤྱོད་མེདཔར་བཟོ་ནི',
       guiTitle: 'Chat GUI རྐྱེན་ཅིག་བཀོལ་སྤྱོད་མེདཔར་བཟོ་ནི',
       guiDesc:
@@ -1074,9 +1074,9 @@ export const dz = defineLocale({
     },
     billingUi: {
       threshold: 'ཚད་གཞི',
-      thresholdAria: 'Auto-refill threshold',
+      thresholdAria: 'རང་འགུལ་བསྐྱར་ཁ་སྐོང་གི་ཚད་གཞི',
       reloadTo: 'བསྐྱར་བཀོམ་ནིའི་དོན་ལུ་',
-      reloadToAria: 'Auto-refill reload-to amount',
+      reloadToAria: 'རང་འགུལ་བསྐྱར་ཁ་སྐོང་གི་བསྐྱར་འཇུག་ཚད',
       turnOffQuestion: 'auto-refill བཀག་ནི་ ཨིན་ན? ',
       turnOff: 'བཀག་འགོག་འབད་',
       disable: 'བཀག་འཇུག',
@@ -1732,9 +1732,9 @@ export const dz = defineLocale({
     copy: 'འཕྲུ་བ།',
     deliverOptions: {
       log: 'རྟག་ཐོ།',
-      telegram: 'Telegram',
-      discord: 'Discord',
-      slack: 'Slack',
+      telegram: 'ཏེ་ལི་གྲམ',
+      discord: 'ཌིས་ཀོརཌ',
+      slack: 'སི་ལེཀ',
       email: 'དཔར་འབྲིན།',
       github_comment: 'GitHub བསྡུས་འཕྲིན།'
     }
@@ -1834,9 +1834,9 @@ ${mode} གི་སྔོན་སྒྲིག་བཞག་ནི་ལུ་
     },
     deliveryLabels: {
       local: 'དེསཀཏོཔ་འདི',
-      telegram: 'Telegram',
-      discord: 'Discord',
-      slack: 'Slack',
+      telegram: 'ཏེ་ལི་གྲམ',
+      discord: 'ཌིས་ཀོརཌ',
+      slack: 'སླེཀ',
       email: 'ཡི་མེལ'
     },
     scheduleLabels: {

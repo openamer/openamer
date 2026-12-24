@@ -517,11 +517,11 @@ export const cr = defineLocale({
       themeProfileNote: profile => `Spremljeno za profil ${profile} — svaki profil zadržava vlastitu temu.`,
       installed: name => `Instalirano “${name}”.`,
       themeDescriptions: {
-        cyberpunk: 'Niyon kiski kīhkway āhk — matrix terminal',
-        ember: 'ᒥᐑᐠ ᐯᐠᐠ ᑲᐑᐠᐠ — ᐯᐠᐠ ᐯᐠᐠ',
-        midnight: 'ᐯᐠᐠ ᐯᐠᐠ ᐯᐠᐠ — ᐯᐠᐠ ᐯᐠᐠ',
-        mono: 'ᐯᐠᐠ ᐯᐠᐠ — ᐯᐠᐠ ᐯᐠᐠ',
-        openamer: 'ᐯᐠᐠ ᐯᐠᐠ ᐯᐠᐠ OpenAmer ᐯᐠᐠ',
+        cyberpunk: 'Neon green on black — matrix terminal',
+        ember: 'Warm crimson and bronze — forge vibes',
+        midnight: 'Deep blue-violet with cool accents',
+        mono: 'Clean grayscale — minimal and focused',
+        openamer: 'Glass neutrals with OpenAmer blue accents',
         'openamer-2026': 'ᓈᐣᐤᐣ ᐄᐣᐤᐣ, ᐄᐣᐤᐣ ᐄᐣᐤᐣ, ᐄᐣᐤᐣ ᐄᐣᐤᐣ — 2026 ᐋᐣᐤᐣ',
         slate: 'ᐄᐣᐤᐣ ᐄᐣᐤᐣ — ᐄᐣᐤᐣ ᐄᐣᐤᐣ'
       },
@@ -847,7 +847,7 @@ export const cr = defineLocale({
       setDefault: 'ᐄᐣᐤᐣ ᐄᐣᐤᐣ',
       addPreset: 'ᐄᐣᐤᐣ ᐄᐣᐤᐣ',
       addReference: 'ᐄᐣᐤᐣ ᐄᐣᐤᐣ ᐄᐣᐤᐣ',
-      aggregator: 'ᐯᐠᐠᐠᐠᐠ'
+      aggregator: 'Aggregator'
     },
     providers: {
       disconnectInTerminal: 'Kakwēcihcikē (terminal ohci kā-āyimōt command kā-pimipayihtāk)',
@@ -1040,20 +1040,20 @@ export const cr = defineLocale({
       defaultModel: 'ᐄᐑᐑ ᐄᐑ',
       apiKey: 'ᐄᐑᐑ ᐄᐑ',
       useForNewChats: 'ᐄᐑᐑ ᐄᐑ',
-      discover: 'ᒫᓂᑐᐤ ᒫᓂᑐᐤ',
-      newEndpoint: 'ᒫᓂᑐᐤ ᒫᓂᑐᐤ'
+      discover: 'mîcisowin kî-wâpamê',
+      newEndpoint: 'wâpahtâwêwin'
     },
     computerUse: {
-      checking: 'ᐄᐤᐤ ᐄᐤᐤ',
-      installHint: 'ᐄᐤᐤ ᐄᐤᐤ',
-      screenRecording: 'ᐄᐤᐤ ᐄᐤᐤ',
-      driverHealth: 'ᐄᐤᐤ ᐄᐤᐤ',
-      ready: 'ᐄᐤᐤ ᐄᐤᐤ'
+      checking: 'kî-wâpamêwâw Computer Use status…',
+      installHint: 'Install cua-driver backend kî-wâpamêwâw kâ-mîcisowin kâ-mîcisowin.',
+      screenRecording: 'Sîpîyâwêwin',
+      driverHealth: 'Driver health',
+      ready: 'Computer Use kî-wâpamêwâw. Ask the agent to capture an app and click around.'
     },
     uninstall: {
-      dangerZone: 'ᐄᐤᐤ ᐄᐤᐤ',
-      confirm: 'ᐄᐤᐤ ᐄᐤᐤ',
-      action: 'OpenAmer ᐄᐤᐤ',
+      dangerZone: 'Danger zone',
+      confirm: 'Confirm uninstall',
+      action: 'Uninstall OpenAmer',
       guiTitle: 'ᐄᐦᐄᐄᐄ ᐄᐦᐄᐄᐄ ᐄᐦᐄᐄᐄ',
       guiDesc: 'ᐄᐦᐄᐄᐄ ᐄᐦᐄᐄᐄ. OpenAmer ᐄᐦᐄᐄᐄ, ᐄᐦᐄᐄᐄ, ᐄᐦᐄᐄᐄ ᐄᐦᐄᐄᐄ.',
       guiConsequence: 'ᐄᐦᐄᐄᐄ ᐄᐦᐄᐄᐄ (ᐄᐦᐄᐄᐄ ᐄᐦᐄᐄᐄ ᐄᐦᐄᐄᐄ)',
@@ -1067,32 +1067,32 @@ export const cr = defineLocale({
     billingUi: {
       threshold: 'ᐄᐦᐄᐄᐄ',
       thresholdAria: 'ᐄᐦᐄᐄᐄ ᐄᐦᐄᐄᐄ',
-      reloadTo: 'ᐄᐦᐄᐄᐄ',
-      reloadToAria: 'ᐊᐅᑌ-ᐱᒋᐦᑖᑲᐣ ᐱᒋᐦᑖᑲᐣ-ᑕ ᐊᒪᐤᓇᐣ',
-      turnOffQuestion: 'ᑲᔦ ᐊᐅᑌ-ᐱᒋᐦᑖᑲᐣ?',
-      turnOff: 'ᑲᔦ',
-      disable: 'ᑲᔦ ᐱᒋᐦᑖᑲᐣ',
-      openVerification: 'ᐅᐸᐦᑕᐣ ᐊᔭᐦᑕᐦᑕᒧᐦᐃᑲᐣ ᐸᐨᑲᐦᐃᑲᐣ',
-      dismiss: 'ᐊᐦᐸᒋᑲᓂᐦᐃ',
-      waiting: 'ᐸᐦᑕᐦᐃ ᐊᔭᐦᑕᐦᑕᒧᐦᐃᑲᐣ ᓕᐊᕐᒃ…',
-      verifyToContinue: 'ᐊᔭᐦᑕᐦᑕᒧᐦᐃᑲᐣ ᐱᒫᑎᓱᐎᓂᐦᐃ',
-      openPortal: 'ᐅᐸᐦᑕᐣ ᐸᐅᑖᐦᑲᐣ',
-      currentPlan: 'ᐅᑕᒼᐦᐃ ᐸᓕᓂᐦᐃᑲᐣ',
-      scheduled: 'ᐸᓕᓂᐦᐃᑲᐣ',
-      downgrade: 'ᐊᒪᐦᑕᐦᐃᑲᐣ',
-      backToBilling: 'Kihciwiniy kāwiniy',
-      plans: 'Nisowinak',
-      noPlans: 'Kinochik nisowinak āskaw nākwāw nisowinak ohin.',
-      tryAgain: 'Tākwan kahkway'
+      reloadTo: 'ᐄᐦᐄᐄᐄ ᐄᐦᐄᐄᐄ',
+      reloadToAria: 'ᐋᑐ-ᐯᐯᐯᐯᐯ ᒫᓂ ᒫᓂ',
+      turnOffQuestion: 'ᐋᑐ-ᐯᐯᐯᐯᐯ ᐯᐯᐯᐯ?',
+      turnOff: 'ᐯᐯᐯᐯ',
+      disable: 'ᐯᐯᐯᐯ',
+      openVerification: 'ᐯᐯᐯᐯ ᐯᐯᐯᐯ',
+      dismiss: 'ᐯᐯᐯᐯ',
+      waiting: 'ᐯᐯᐯᐯ ᐯᐯᐯᐯ…',
+      verifyToContinue: 'ᐯᐯᐯᐯ ᐯᐯᐯᐯ',
+      openPortal: 'ᐯᐯᐯᐯ ᐯᐯᐯᐯ',
+      currentPlan: 'ᐯᐯᐯᐯ ᐯᐯᐯᐯ',
+      scheduled: 'ᐯᐯᐯᐯ',
+      downgrade: 'ᐯᐯᐯᐯ',
+      backToBilling: 'Back to billing',
+      plans: 'Plans',
+      noPlans: 'No plans are available to change to right now.',
+      tryAgain: 'Try again'
     },
     memoryProvider: {
-      loadFailed: error => `Kiskim māyawi nastawinak nākwan kāhkway: ${error}`,
-      retry: 'Tākwan kahkway',
-      loading: 'Kiskim māyawi nastawinak āhk kāhkway...',
-      settingsTitle: label => `${label} nastawinak`,
-      pillSet: label => `${label} nētaw`,
-      pillUnset: label => `${label} nākwan nētaw`,
-      fullConfig: 'Nitāw nēnaw…'
+      loadFailed: error => `Memory provider settings failed to load: ${error}`,
+      retry: 'Retry',
+      loading: 'Loading memory provider settings...',
+      settingsTitle: label => `${label} settings`,
+      pillSet: label => `${label} set`,
+      pillUnset: label => `${label} not set`,
+      fullConfig: 'Full config…'
     }
   },
   skills: {

@@ -363,7 +363,7 @@ export const de = defineLocale({
         fallback: 'Fallback-Modelle',
         auxiliary: 'Hilfsmodelle',
         subagents: 'Subagenten',
-        moa: 'Agentenmischung'
+        moa: 'Mischung von Agenten'
       },
       providers: 'Anbieter',
       providerAccounts: 'Konten',
@@ -2146,7 +2146,7 @@ Leer lassen, um die ${mode}-Voreinstellung zu behalten.`,
       ageNow: 'jetzt',
       ageDay: 'T',
       ageHour: 'Std',
-      ageMin: 'Min.'
+      ageMin: 'm'
     },
     dateDivider: {
       today: 'Heute früher',

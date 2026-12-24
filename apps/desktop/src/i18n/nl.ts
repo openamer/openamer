@@ -888,7 +888,7 @@ export const nl = defineLocale({
       moaDesc:
         'Configureer benoemde presets die verschijnen als modellen onder de Mixture of Agents-provider. De aggregator is het actieve model - hij voert elke stap van de tool-loop uit en het meeste van de runkosten wordt aan zijn provider gefactureerd.',
       staleAux: (count, names, provider) =>
-        `${count} hulptaak${count === 1 ? '' : 's'} (${names}) draait nog steeds op ${provider}, niet op je hoofdmodel.`,
+        `${count} hulptaak${count === 1 ? '' : 's'} (${names}) draait nog steeds op ${provider}, niet je hoofdmodel.`,
       otherProviders: 'andere providers',
       setDefault: 'Standaard instellen',
       addPreset: 'Preset toevoegen',
@@ -1148,7 +1148,7 @@ export const nl = defineLocale({
     provenance: {
       agent: 'Geleerd',
       bundled: 'Ingebouwd',
-      hub: 'Knooppunt'
+      hub: 'Hub'
     },
     emptyNoneFound: noun => `Geen ${noun} gevonden`,
     emptyNothingMatches: query => `Niets komt overeen met “${query}”.`,
@@ -2537,7 +2537,7 @@ Laat dit leeg om de ${mode}-standaard te behouden.`,
     copy: 'Kopiëren',
     defaultModel: 'Standaardmodel',
     freeTier: 'Gratis niveau',
-    pro: 'Pro',
+    pro: 'Professioneel',
     free: 'Gratis',
     price: (input, output) => `${input} in / ${output} uit per Mtok`,
     change: 'Wijzigen',
@@ -2553,7 +2553,7 @@ Laat dit leeg om de ${mode}-standaard te behouden.`,
     addProvider: 'Provider toevoegen',
     loadFailed: 'Kan modellen niet laden',
     noAuthenticatedProviders: 'Geen geauthenticeerde providers.',
-    pro: 'Pro',
+    pro: 'Professioneel',
     proNeedsSubscription: 'Pro-modellen vereisen een betaald OpenAmer-abonnement.',
     free: 'Gratis',
     freeTier: 'Gratis niveau',
