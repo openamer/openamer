@@ -1,0 +1,7 @@
+name: memory-pressure-guard
+version: 1.0.0
+description: "Pre-tool-call veto: refuses to launch a heavy test-suite run (pytest, npm run test, run_research_tests.sh, ...) when this machine has no memory headroom. Measures free commit and free physical memory at call time. Exists because an unbounded pytest run exhausted Windows commit and got the desktop renderer OOM-killed (blank white window) on 2026-12-24."
+author: "openamer"
+kind: standalone
+hooks:
+  - pre_tool_call
