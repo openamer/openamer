@@ -1072,6 +1072,7 @@ let poolIdleReaper = null
 const RENDERER_RELOAD_WINDOW_MS = 60_000
 const RENDERER_RELOAD_MAX = 3
 let rendererReloadTimes = []
+let rendererRecoveryDialogOpen = false
 // Latched bootstrap failure: when the first-launch install fails, we hold
 // onto the error so subsequent startOpenAmer() calls (e.g. the renderer's
 // ensureGatewayOpen retrying after the WS won't open) return the same error
@@ -8969,6 +8970,15 @@ function createWindow() {
   mainWindow.webContents.on('render-process-gone', (_event, details) => {
     rememberLog(`[renderer] render-process-gone reason=${details?.reason} exitCode=${details?.exitCode}`)
 
+    if (details?.reason === 'launch-failed') {
+      // No renderer process could be started at all — typically exhausted
+      // commit/RAM. A reload would fail exactly the same way, so skip the
+      // reload ladder and go straight to the recovery affordance.
+      void offerRendererRecovery('launch-failed', details?.exitCode ?? 0)
+
+      return
+    }
+
     if (details?.reason === 'crashed' || details?.reason === 'oom') {
       const now = Date.now()
       rendererReloadTimes = rendererReloadTimes.filter(t => now - t < RENDERER_RELOAD_WINDOW_MS)
@@ -9011,6 +9021,10 @@ function createWindow() {
             rememberLog(`[renderer] --no-sandbox relaunch failed: ${err?.message || err}`)
           }
         }
+
+        // No reload attempt left in this window. Surface the state instead of
+        // leaving a blank white frame that looks like a dead app.
+        void offerRendererRecovery(details?.reason || 'crashed', details?.exitCode ?? 0)
 
         return
       }
@@ -11346,3 +11360,64 @@ app.on('window-all-closed', () => {
     app.quit()
   }
 })
+
+/**
+ * A renderer that cannot be brought back must not leave a blank white frame.
+ * The reload path is bounded (RENDERER_RELOAD_MAX per window) and `launch-failed`
+ * never reloads at all, so without this the window stays empty and the app looks
+ * dead instead of saying what happened. Measured values only: the free memory
+ * shown is read when the dialog opens, never remembered from earlier.
+ */
+async function offerRendererRecovery(reason: string, exitCode: number): Promise<void> {
+  if (rendererRecoveryDialogOpen) {
+    return
+  }
+
+  rendererRecoveryDialogOpen = true
+
+  const german = ((app.getLocale && app.getLocale()) || '').toLowerCase().startsWith('de')
+  const totalMb = Math.round(os.totalmem() / (1024 * 1024))
+  const freeMb = Math.round(os.freemem() / (1024 * 1024))
+  const cause = german
+    ? reason === 'oom'
+      ? 'Windows hat den Anzeige-Prozess wegen Speichermangel beendet.'
+      : `Der Anzeige-Prozess wurde beendet (${reason}, Code ${exitCode}).`
+    : reason === 'oom'
+      ? 'Windows terminated the renderer for lack of memory.'
+      : `The renderer stopped (${reason}, code ${exitCode}).`
+
+  const options = {
+    type: 'error' as const,
+    title: 'OpenAmer',
+    message: german ? 'Die Anzeige ist abgestürzt' : 'The display crashed',
+    detail: german
+      ? `${cause}\n\nFreier Arbeitsspeicher jetzt: ${freeMb} MB von ${totalMb} MB.`
+      : `${cause}\n\nFree memory right now: ${freeMb} MB of ${totalMb} MB.`,
+    buttons: german ? ['Jetzt neu laden', 'Beenden'] : ['Reload now', 'Quit'],
+    defaultId: 0,
+    cancelId: 1,
+    noLink: true
+  }
+
+  try {
+    const result =
+      mainWindow && !mainWindow.isDestroyed()
+        ? await dialog.showMessageBox(mainWindow, options)
+        : await dialog.showMessageBox(options)
+
+    if (result.response === 0) {
+      rendererReloadTimes = []
+
+      if (mainWindow && !mainWindow.isDestroyed()) {
+        rememberLog('[renderer] manual recovery: reloading after user confirmation')
+        mainWindow.webContents.reload()
+      }
+    } else {
+      app.quit()
+    }
+  } catch (error) {
+    rememberLog(`[renderer] recovery dialog failed: ${error?.message || error}`)
+  } finally {
+    rendererRecoveryDialogOpen = false
+  }
+}
