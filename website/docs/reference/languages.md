@@ -104,7 +104,7 @@ Generated 2026-12-24 from the repository. RTL = right-to-left script.
 | `fo` | Føroyskt | Faroese | 94% | 96% | LTR |
 | `fj` | Na Vosa Vakaviti | Fijian | 95% | 75% | LTR |
 | `fi` | Suomi | Finnish | 95% | 99% | LTR |
-| `fr` | Français | French | 96% | 78% | LTR |
+| `fr` | Français | French | 96% | 74% | LTR |
 | `ff` | Fulfulde | Fulah | 94% | 92% | LTR |
 | `gl` | Galego | Galician | 93% | 97% | LTR |
 | `lg` | Luganda | Ganda | 74% | 81% | LTR |
