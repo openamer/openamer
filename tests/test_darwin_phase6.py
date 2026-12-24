@@ -17,7 +17,7 @@ spec.loader.exec_module(darwin)
 
 
 @pytest.fixture
-def fake_world(tmp_path, monkeypatch):
+def fake_world(tmp_path, monkeypatch, darwin_sandbox):
     skills = tmp_path / "skills"
     good = skills / "good-skill"
     good.mkdir(parents=True)
@@ -44,6 +44,7 @@ def fake_world(tmp_path, monkeypatch):
     monkeypatch.setattr(darwin, "POPULATION_FILE", home / "darwin" / "population.json")
     monkeypatch.setattr(darwin, "LINEAGE_FILE", home / "darwin" / "lineage.json")
     monkeypatch.setattr(darwin, "CRON_JOBS_FILE", cron / "jobs.json")
+    darwin_sandbox(darwin, tmp_path, monkeypatch)
     return {"skills": skills, "cron": cron, "home": home}
 
 

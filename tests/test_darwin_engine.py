@@ -15,7 +15,7 @@ spec.loader.exec_module(darwin)
 
 
 @pytest.fixture
-def fake_skills(tmp_path, monkeypatch):
+def fake_skills(tmp_path, monkeypatch, darwin_sandbox):
     skills = tmp_path / "skills"
     for name in ("alpha", "beta"):
         d = skills / name
@@ -31,6 +31,7 @@ def fake_skills(tmp_path, monkeypatch):
     monkeypatch.setattr(darwin, "REPORT_FILE", tmp_path / "reports" / "darwin-report.md")
     monkeypatch.setattr(darwin, "PROBE_FILE", tmp_path / "reports" / "darwin-probe.json")
     monkeypatch.setattr(darwin, "TUNING_FILE", tmp_path / "darwin" / "tuning.json")
+    darwin_sandbox(darwin, tmp_path, monkeypatch)
     return skills
 
 
@@ -150,3 +151,17 @@ def test_run_skill_check_expands_env_var_block(tmp_path, monkeypatch):
     assert res["exit_code"] == 0, res
     assert "No such file" not in (res.get("stderr_tail") or "")
 
+
+
+def test_the_fixture_leaves_no_artifact_on_the_live_install(fake_skills):
+    """Nine of nineteen patched paths was the bug: the rest wrote production.
+
+    Measured 2026-12-24: fake_skills covered 9 constants, so crossover(apply=True)
+    reached the live darwin/lineage.json and the engine's own guard aborted a
+    test that was green when run alone.
+    """
+    live = Path(darwin._LIVE_DARWIN_DIR)
+    leaked = [n for n in ("LINEAGE_FILE", "OP_STATS_FILE", "ARENA_FILE",
+                          "HARVESTED_FILE", "PREDATION_LOG", "TRIAL_STATE_FILE")
+              if live == Path(getattr(darwin, n)) or live in Path(getattr(darwin, n)).parents]
+    assert leaked == [], f"fixture left these pointing at the live install: {leaked}"
