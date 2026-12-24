@@ -276,3 +276,6 @@ os/target/
 # Rust hot-path islands (rust/): build output and shared libraries
 rust/target/
 rust/lib/
+
+# append-only Darwin run log: 80 MB and growing, belongs on disk, not in git
+reports/darwin-history.jsonl
