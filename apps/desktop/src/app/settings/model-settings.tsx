@@ -10,7 +10,6 @@ import { useI18n } from '@/i18n'
 import { AlertTriangle, Cpu } from '@/lib/icons'
 import { DEFAULT_REASONING_EFFORT, REASONING_EFFORT_VALUES } from '@/lib/reasoning-effort'
 import { cn } from '@/lib/utils'
-import { PAGE_INSET_X } from '../layout-constants'
 import {
   getAuxiliaryModels,
   getGlobalModelInfo,
@@ -34,6 +33,7 @@ import { startManualLocalEndpoint, startManualOnboarding, startManualProviderOAu
 
 import { invalidateOpenAmerConfig, setOpenAmerConfigCache, useOpenAmerConfigRecord } from '../hooks/use-config-record'
 import { useOnProfileSwitch } from '../hooks/use-on-profile-switch'
+import { PAGE_INSET_X } from '../layout-constants'
 
 import { CONTROL_TEXT } from './constants'
 import { getNested, setNested } from './helpers'
