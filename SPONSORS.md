@@ -8,7 +8,7 @@ But building a world-class AI agent platform costs time, infrastructure, and cof
 ### 💳 PayPal (One-time / Custom Amount)
 Support OpenAmer directly via PayPal. Choose your own amount — every contribution counts.
 
-[**→ Pay via PayPal**](https://www.paypal.com/ncp/payment/3HMBFYC9CQTMS)
+[**→ Pay via PayPal**](https://www.paypal.com/paypalme/AmerSacirovic)
 
 > **Recurring sponsorship is not set up yet.** GitHub Sponsors was never
 > configured (its URL 302-redirects to the plain profile), Ko-fi and Buy Me a

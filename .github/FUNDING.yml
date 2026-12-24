@@ -1,7 +1,12 @@
 # GitHub Sponsors — Support OpenAmer
 # Funding platforms we actually accept.
 # Re-verified 2026-09-14 by RENDERED PAGE, not by status code (a 200 is not proof):
-#   LIVE  paypal hosted button (ncp/payment/3HMBFYC9CQTMS)
+#   DEAD  paypal hosted button (ncp/payment/3HMBFYC9CQTMS) — re-measured 2026-12-18 in a
+#         real Chrome 159 session: it 302s to ncp/notfound and renders
+#         "Etwas ist schiefgelaufen. Wenden Sie sich an den Haendler". The earlier
+#         "LIVE" note here was inherited, not re-measured. Replaced with paypal.me below.
+#   LIVE  paypal.me/AmerSacirovic — measured 2026-12-18 in a real browser: renders
+#         "Amer Sacirovic @AmerSacirovic ZUERICH, ZH" with the currency selector and Senden.
 #   DEAD  issuehunt -> soft-404 (200 + "404" body) — an earlier "verified live
 #         (200)" note here read the status code, not the page; removed.
 #   DEAD  ko-fi (redirects to homepage), buymeacoffee (404),
@@ -16,4 +21,4 @@ tidelift: # Replace with Tidelift platform
 community_bridge: # Replace with Community Bridge project
 liberapay: # Replace with Liberapay username
 otechie: # Replace with Otechie username
-custom: ['https://www.paypal.com/ncp/payment/3HMBFYC9CQTMS']
+custom: ['https://www.paypal.com/paypalme/AmerSacirovic']

@@ -10,6 +10,7 @@ import { useI18n } from '@/i18n'
 import { AlertTriangle, Cpu } from '@/lib/icons'
 import { DEFAULT_REASONING_EFFORT, REASONING_EFFORT_VALUES } from '@/lib/reasoning-effort'
 import { cn } from '@/lib/utils'
+import { PAGE_INSET_X } from '../layout-constants'
 import {
   getAuxiliaryModels,
   getGlobalModelInfo,
@@ -725,7 +726,7 @@ export function ModelSettings({ onMainModelChanged }: ModelSettingsProps) {
   }
 
   return (
-    <div className="grid gap-6">
+    <div className={cn('grid gap-6', PAGE_INSET_X)}>
       <section>
         <p className="mb-3 text-xs text-muted-foreground">{m.appliesDesc}</p>
         <div className="flex flex-wrap items-center gap-2">
