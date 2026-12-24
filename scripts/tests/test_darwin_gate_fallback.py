@@ -95,3 +95,35 @@ def test_missing_model_config_does_not_crash(monkeypatch):
     assert ok is False
     assert text == "no API key"
     assert model == ""
+
+
+# --- the fallback must be reachable from the production entry point ----------
+# ``ask_brain`` being correct is not enough: the gate acts on
+# ``evaluate_proposal``. If that call site keeps asking the primary directly,
+# the chain is dead code and the 2026-12-09 loss comes straight back.
+
+def test_evaluate_proposal_uses_the_chain_and_names_who_answered(monkeypatch, chain):
+    monkeypatch.setattr(darwin_gate, "ask_openrouter", lambda p, s="": PRIMARY_DOWN)
+
+    verdict = darwin_gate.evaluate_proposal(
+        "swarm-worker-1", "edit_file", "add a missing docstring",
+    )
+
+    assert chain.calls == 1, "the gate did not reach the configured chain"
+    assert verdict["status"] == "APPROVE"
+    assert verdict["evaluated_by"] == "fallback-provider/fallback-model", \
+        "the verdict names a model that did not produce it"
+
+
+def test_evaluate_proposal_errors_only_when_both_rungs_are_down(monkeypatch, chain):
+    monkeypatch.setattr(darwin_gate, "ask_openrouter", lambda p, s="": PRIMARY_DOWN)
+
+    def _boom(*a, **k):
+        raise RuntimeError("fallback also down")
+
+    monkeypatch.setattr(chain, "chat_default", _boom)
+
+    verdict = darwin_gate.evaluate_proposal("swarm-worker-1", "edit_file", "x")
+
+    assert verdict["status"] == "ERROR"
+    assert "402" in verdict["reason"] and "fallback also down" in verdict["reason"]
