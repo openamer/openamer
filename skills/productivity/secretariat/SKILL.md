@@ -55,6 +55,8 @@ IMAP_HOST=imap.example.com IMAP_USER=u IMAP_PASS=... python $S import-imap ./fir
   to the mails and creates one spine task per invoice (id `MAIL-<file stem>`).
   An invoice above the role limit lands in `pending_approval`, below it `approved`;
   a `zahlbar bis` / `fÃ¤llig am` date becomes the task's `due` field (see `company.py list`).
+  Re-running `triage` over the same folder is idempotent: an existing `MAIL-*` task
+  keeps its state, so a repeated run never re-opens an approved or closed invoice.
 - `draft` writes a reply draft to `<company>/drafts/<stem>.txt` and creates a
   `MAIL-<stem>-REPLY` task with `--approval`, so it stays `pending_approval` until a
   different role approves it. There is no `send` command - by design, never.

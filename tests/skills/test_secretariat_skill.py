@@ -170,3 +170,19 @@ def test_import_imap_writes_eml_with_fake_server(tmp_path: Path, monkeypatch) ->
     assert run(CLI, "triage", comp, str(out), "buchhaltung").returncode == 0
     assert run(CLI, "draft", comp, str(out), "imap-1.eml", "chef").returncode == 0
     assert "chain OK" in run(SPINE, "audit", comp).stdout
+
+
+def test_retriage_never_reopens_a_gate(tmp_path: Path) -> None:
+    """A second triage run must not reset an approval or a closed task."""
+    comp, inbox = ws(tmp_path)
+    assert run(CLI, "triage", comp, inbox, "buchhaltung").returncode == 0
+    assert run(SPINE, "approve", comp, "MAIL-a1", "chef").returncode == 0
+    assert run(CLI, "triage", comp, inbox, "buchhaltung").returncode == 0
+    tasks = json.loads((Path(comp) / "tasks.json").read_text(encoding="utf-8"))["tasks"]
+    assert tasks["MAIL-a1"]["status"] == "approved"
+    assert tasks["MAIL-a1"]["approved_by"] == "chef"
+    assert run(SPINE, "done", comp, "MAIL-a1", "--by", "chef").returncode == 0
+    assert run(CLI, "triage", comp, inbox, "buchhaltung").returncode == 0
+    tasks = json.loads((Path(comp) / "tasks.json").read_text(encoding="utf-8"))["tasks"]
+    assert tasks["MAIL-a1"]["status"] == "done"
+    assert run(SPINE, "audit", comp).returncode == 0

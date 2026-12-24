@@ -91,6 +91,7 @@ def cmd_triage(company, maildir, role="buchhaltung"):
     if role not in co["roles"]:
         print("unknown role " + role)
         return 2
+    ts = sp._load(os.path.join(company, "tasks.json"), {"tasks": {}})["tasks"]
     rows = []
     for fn in sorted(os.listdir(maildir)):
         if not fn.lower().endswith(".eml"):
@@ -104,11 +105,15 @@ def cmd_triage(company, maildir, role="buchhaltung"):
                "from": m["from"], "subject": m["subject"], "task": "", "status": ""}
         if cat == "invoice" and amount > 0:
             tid = "MAIL-" + os.path.splitext(fn)[0]
-            buf = io.StringIO()
-            with contextlib.redirect_stdout(buf):
-                sp.cmd_task(company, tid, role, str(amount), "Rechnung " + fn, parse_due(text))
             row["task"] = tid
-            row["status"] = buf.getvalue().split()[-1]
+            if tid in ts:
+                row["status"] = ts[tid]["status"]      # re-triage never re-opens a gate
+            else:
+                buf = io.StringIO()
+                with contextlib.redirect_stdout(buf):
+                    sp.cmd_task(company, tid, role, str(amount), "Rechnung " + fn, parse_due(text))
+                row["status"] = buf.getvalue().split()[-1]
+                ts[tid] = {"status": row["status"]}
         rows.append(row)
         print("%-14s %-11s %9.2f %-16s %s" % (fn, cat, amount, row["status"] or wish, m["subject"]))
     sp._save(os.path.join(maildir, "triage.json"), {"mails": rows})
