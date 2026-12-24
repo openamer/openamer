@@ -173,6 +173,21 @@ def _median(xs):
     return s[n // 2] if n % 2 else (s[n // 2 - 1] + s[n // 2]) / 2.0
 
 
+def _instrument(run: dict, explicit: bool) -> str:
+    """What was measured, not just how well it scored.
+
+    A median over mixed item counts is still wrong: one question is 1/23 of the
+    scale in one run and 1/28 in the next, so a set change alone moves the score.
+    Measured 2026-12-22: best_ever 0.748 was a 23-item set, the current runs were
+    38 items -- the gate called that gap a regression.
+    """
+    if explicit:
+        return "explicit"
+    backend = str(run.get("backend") or "unknown")
+    items = int(run.get("scored_items") or 0)
+    return f"{backend}|{items}"
+
+
 def cmd_check(args) -> int:
     """Objective watchdog: benchmark vs. record, silent while it holds.
 
@@ -190,6 +205,7 @@ def cmd_check(args) -> int:
     # has been recorded.
     best_median = float(st.get("best_median", best))
     tolerance = float(args.tolerance if args.tolerance is not None else st.get("tolerance", DEFAULT_TOLERANCE))
+    instrument = "explicit"
     if args.score is not None:
         now = float(args.score)
     else:
@@ -212,15 +228,40 @@ def cmd_check(args) -> int:
                              ensure_ascii=False))
             return 2
         now = float(run.get("overall_accuracy", 0.0))
+        instrument = _instrument(run, explicit=False)
 
-    history = [float(x) for x in (st.get("history") or [])]
+    # A median over mixed instruments is still wrong: 23-item and 28-item runs do
+    # not share a scale. Keep one rolling history at a time and start it over when
+    # the instrument changes; the records stay per instrument, so returning to an
+    # older set does not start from nothing.
+    previous_instrument = st.get("history_instrument")
+    if previous_instrument not in (None, instrument):
+        history: list[float] = []
+    else:
+        history = [float(x) for x in (st.get("history") or [])]
     history = (history + [now])[-HISTORY_LEN:]
     median = _median(history)
     st["history"] = history
+    st["history_instrument"] = instrument
     st["last_now"] = now
 
+    records = dict(st.get("best_median_by_instrument") or {})
+    if instrument in records:
+        best_median = float(records[instrument])
+    elif not records and previous_instrument in (None, instrument):
+        # Legacy state: one global record and no instrument tags. It is the only
+        # record that exists, so it stays the reference until this instrument has
+        # a median of its own.
+        best_median = float(st.get("best_median", best_median))
+    else:
+        # A set we have never measured against. Inheriting another set's record
+        # is exactly the bug this scoping exists to prevent.
+        best_median = 0.0
+
     if median > best_median:
-        st["best_median"] = median
+        records[instrument] = median
+        st["best_median_by_instrument"] = records
+        st["best_median"] = max(float(st.get("best_median", 0.0)), median)
         st["best_ever"] = max(best, median)  # never from a single sample
         _save_state(st)
         if args.verbose:

@@ -175,3 +175,53 @@ def test_history_keeps_only_the_last_three_runs(gate, monkeypatch, capsys):
     for score in (0.61, 0.62, 0.63, 0.64):
         _check(gate, monkeypatch, {}, capsys, score=score)
     assert _state(gate)["history"] == [0.62, 0.63, 0.64]
+
+
+def test_a_different_item_count_is_a_different_instrument(gate, monkeypatch, capsys):
+    """23 items and 28 items do not share a scale, so they share no verdict."""
+    gate.STATE.write_text(json.dumps({
+        "best_median": 0.89, "history": [0.89, 0.90, 0.89],
+        "history_instrument": "local|28",
+    }), encoding="utf-8")
+    run = {"overall_accuracy": 0.70, "harness_ok": True, "unscored": 0,
+           "scored_items": 23, "backend": "local"}
+    code, out = _check(gate, monkeypatch, run, capsys)
+    assert code == 0, out
+    st = _state(gate)
+    assert st["history"] == [0.70]
+    assert st["history_instrument"] == "local|23"
+
+
+def test_each_instrument_keeps_its_own_record(gate, monkeypatch, capsys):
+    """Switching sets must not erase the record the other set earned."""
+    gate.STATE.write_text(json.dumps({
+        "best_median": 0.90, "history": [0.90, 0.90, 0.90],
+        "history_instrument": "local|38",
+        "best_median_by_instrument": {"local|38": 0.90},
+    }), encoding="utf-8")
+    run = {"overall_accuracy": 0.70, "harness_ok": True, "unscored": 0,
+           "scored_items": 23, "backend": "local"}
+    code, out = _check(gate, monkeypatch, run, capsys)
+    assert code == 0, out
+    st = _state(gate)
+    assert st["best_median_by_instrument"]["local|38"] == pytest.approx(0.90)
+
+
+def test_returning_to_a_set_still_owes_its_record(gate, monkeypatch, capsys):
+    """A fresh history is not a wiped record: the old set is judged again."""
+    gate.STATE.write_text(json.dumps({
+        "best_median": 0.90, "history": [0.70], "history_instrument": "local|23",
+        "best_median_by_instrument": {"local|38": 0.90, "local|23": 0.70},
+    }), encoding="utf-8")
+    for score in (0.89, 0.90):
+        run = {"overall_accuracy": score, "harness_ok": True, "unscored": 0,
+               "scored_items": 38, "backend": "local"}
+        code, _ = _check(gate, monkeypatch, run, capsys)
+    assert code == 0
+    # One low run is absorbed by the median of three; two of them are a regression.
+    for score in (0.60, 0.60):
+        run = {"overall_accuracy": score, "harness_ok": True, "unscored": 0,
+               "scored_items": 38, "backend": "local"}
+        code, out = _check(gate, monkeypatch, run, capsys)
+    assert code == 1
+    assert out["status"] == "regression"
