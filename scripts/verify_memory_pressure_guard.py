@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import importlib.util
 import logging
+import os
 import sys
 from pathlib import Path
 
@@ -48,6 +49,11 @@ def load():
 
 
 def main() -> int:
+    # The guard stands down inside CI on purpose (an ephemeral runner has no
+    # desktop session to protect). This script verifies the DESKTOP behaviour, so
+    # it must evaluate the guard in that mode no matter where it is invoked.
+    for var in ("CI", "GITHUB_ACTIONS"):
+        os.environ.pop(var, None)
     logging.disable(logging.CRITICAL)  # the guard logs each veto; keep output readable
     mod = load()
     failures = []
