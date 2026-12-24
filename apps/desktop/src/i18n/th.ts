@@ -777,8 +777,7 @@ export const th = defineLocale({
       saveServer: 'บันทึกเซิร์ฟเวอร์',
       test: 'ทดสอบการเชื่อมต่อ',
       testing: 'กำลังทดสอบ...',
-      testOk: count =>
-        `เชื่อมต่อแล้ว — มี ${count} ${count === 1 ? 'เครื่องมือ' : 'เครื่องมือ'} พร้อมใช้งาน`,
+      testOk: count => `เชื่อมต่อแล้ว — มี ${count} ${count === 1 ? 'เครื่องมือ' : 'เครื่องมือ'} พร้อมใช้งาน`,
       testFailed: 'เชื่อมต่อไม่สำเร็จ',
       enableServer: name => `เปิดใช้งาน ${name}`,
       disableServer: name => `ปิดใช้งาน ${name}`,
@@ -1145,8 +1144,7 @@ export const th = defineLocale({
       featured: 'สกิลแนะนำ',
       landingHint: 'ค้นหาฮับเพื่อเรียกดูสกิลที่ติดตั้งได้จากดัชนีทางการ GitHub และแหล่งชุมชน',
       noResults: 'ไม่พบสกิลที่ตรงกันในฮับ',
-      resultCount: (count, ms) =>
-        `${count} ${count === 1 ? 'ผลลัพธ์' : 'ผลลัพธ์'}${ms !== null ? ` in ${ms}ms` : ''}`,
+      resultCount: (count, ms) => `${count} ${count === 1 ? 'ผลลัพธ์' : 'ผลลัพธ์'}${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `หมดเวลา: ${sources}`,
       installed: 'ติดตั้งแล้ว',
       install: 'ติดตั้ง',

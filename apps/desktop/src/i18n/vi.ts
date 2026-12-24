@@ -556,8 +556,7 @@ export const vi = defineLocale({
       cantUpdate: 'Bản dựng này không thể tự cập nhật từ trong ứng dụng.',
       cantReach: 'Không thể truy cập máy chủ cập nhật.',
       tapCheck: 'Nhấn "Kiểm tra ngay" để tìm bản cập nhật.',
-      updateReady: count =>
-        `Bản cập nhật mới đã sẵn sàng (gồm ${count} ${count === 1 ? 'Thay đổi' : 'Thay đổi'}).`,
+      updateReady: count => `Bản cập nhật mới đã sẵn sàng (gồm ${count} ${count === 1 ? 'Thay đổi' : 'Thay đổi'}).`,
       lastChecked: age => `Kiểm tra lần cuối ${age}`,
       justNowSuffix: ' · vừa xong',
       automaticUpdates: 'Tự động cập nhật',
@@ -1156,8 +1155,7 @@ export const vi = defineLocale({
       landingHint:
         'Tìm kiếm trong trung tâm để duyệt các kỹ năng có thể cài đặt từ chỉ mục chính thức, GitHub và các nguồn cộng đồng.',
       noResults: 'Không tìm thấy kỹ năng phù hợp trong trung tâm.',
-      resultCount: (count, ms) =>
-        `${count} ${count === 1 ? 'Kết quả' : 'Kết quả'}${ms !== null ? ` in ${ms}ms` : ''}`,
+      resultCount: (count, ms) => `${count} ${count === 1 ? 'Kết quả' : 'Kết quả'}${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `Hết thời gian chờ: ${sources}`,
       installed: 'Đã cài đặt',
       install: 'Cài đặt',

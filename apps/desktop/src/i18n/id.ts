@@ -555,8 +555,7 @@ export const id = defineLocale({
       cantUpdate: 'Build ini tidak bisa memperbarui dirinya dari dalam aplikasi.',
       cantReach: 'Kami tidak bisa menjangkau server pembaruan.',
       tapCheck: 'Ketuk "Periksa sekarang" untuk mencari pembaruan.',
-      updateReady: count =>
-        `Pembaruan baru siap (${count} ${count === 1 ? 'perubahan' : 'perubahan'} disertakan).`,
+      updateReady: count => `Pembaruan baru siap (${count} ${count === 1 ? 'perubahan' : 'perubahan'} disertakan).`,
       lastChecked: age => `Terakhir diperiksa ${age}`,
       justNowSuffix: ' · baru saja',
       automaticUpdates: 'Pembaruan otomatis',

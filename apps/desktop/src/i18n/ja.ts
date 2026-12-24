@@ -1167,8 +1167,7 @@ export const ja = defineLocale({
       landingHint:
         'ハブを検索して、公式インデックス、GitHub、コミュニティのソースからインストール可能なスキルを閲覧します。',
       noResults: 'ハブに一致するスキルが見つかりません。',
-      resultCount: (count, ms) =>
-        `${count} 件の ${count === 1 ? '結果' : '結果'} ${ms !== null ? ` in ${ms}ms` : ''}`,
+      resultCount: (count, ms) => `${count} 件の ${count === 1 ? '結果' : '結果'} ${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `タイムアウト: ${sources}`,
       installed: 'インストール済み',
       install: 'インストール',

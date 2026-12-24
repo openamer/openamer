@@ -2877,9 +2877,7 @@ export const ne = defineLocale({
       sendEdited: 'सम्पादित सन्देश पठाउनुहोस्',
       attachingFile: 'संलग्न गर्दै…',
       resumeWhenBackgroundDone: count =>
-        count === 1
-          ? 'पृष्ठभूमि कार्य सकिएपछि पुनः सुरु हुनेछ'
-          : `${count} पृष्ठभूमि कार्यहरू सकिएपछि पुनः सुरु हुनेछ`,
+        count === 1 ? 'पृष्ठभूमि कार्य सकिएपछि पुनः सुरु हुनेछ' : `${count} पृष्ठभूमि कार्यहरू सकिएपछि पुनः सुरु हुनेछ`,
       today: time => `आज, ${time}`,
       yesterday: time => `हिजो, ${time}`
     },

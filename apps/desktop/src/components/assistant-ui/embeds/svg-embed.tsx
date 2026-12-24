@@ -13,8 +13,7 @@ import type { RichFenceProps } from './types'
 const SVG_PROFILE = { USE_PROFILES: { svg: true, svgFilters: true } } as const
 
 /** Large intrinsic SVGs scale down instead of filling the column. */
-const FRAME_CLASS =
-  'my-2 [&_svg]:block [&_svg]:h-auto [&_svg]:w-auto [&_svg]:max-h-[33dvh] [&_svg]:max-w-full'
+const FRAME_CLASS = 'my-2 [&_svg]:block [&_svg]:h-auto [&_svg]:w-auto [&_svg]:max-h-[33dvh] [&_svg]:max-w-full'
 
 // Lazy chunk (pulls in DOMPurify) behind a ```svg fence.
 export default function SvgRenderer({ code }: RichFenceProps) {

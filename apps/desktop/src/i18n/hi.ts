@@ -1152,8 +1152,7 @@ export const hi = defineLocale({
       landingHint:
         'आधिकारिक इंडेक्स, GitHub और कम्युनिटी स्रोतों से इंस्टॉल करने योग्य स्किल ब्राउज़ करने के लिए हब में खोजें।',
       noResults: 'हब में कोई मेल खाती स्किल नहीं मिली।',
-      resultCount: (count, ms) =>
-        `${count} ${count === 1 ? 'परिणाम' : 'परिणाम'}${ms !== null ? ` in ${ms}ms` : ''}`,
+      resultCount: (count, ms) => `${count} ${count === 1 ? 'परिणाम' : 'परिणाम'}${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `समय समाप्त: ${sources}`,
       installed: 'स्थापित',
       install: 'स्थापित करें',
