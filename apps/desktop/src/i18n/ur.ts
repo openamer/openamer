@@ -562,7 +562,7 @@ export const ur = defineLocale({
       cloudConnect: 'جڑیں',
       cloudConnecting: 'جڑ رہا ہے…',
       cloudDiscoverFailed: 'آپ کے OpenAmer Cloud ایجنٹس لوڈ نہیں ہو سکے',
-      cloudConnectFailed: 'اس ایجنٹ سے连接 نہیں ہو سکا',
+      cloudConnectFailed: 'Could not connect to that agent',
       cloudSignInFailed: 'OpenAmer Cloud میں سائن ان ناکام',
       cloudSignedOutTitle: 'OpenAmer Cloud سے سائن آؤٹ ہو گیا',
       cloudSignedOutMessage: 'OpenAmer Cloud سیشن صاف کر دیا گیا۔',
@@ -720,7 +720,7 @@ export const ur = defineLocale({
       authenticatedTitle: 'تصدیق شدہ',
       waitingForBrowser: 'براؤزر کا انتظار ہے…',
       authenticate: 'تصدیق کریں',
-      unsavedConnect: 'محفوظ نہیں — 연결 کے لیے mcp.json محفوظ کریں۔',
+      unsavedConnect: 'Unsaved — save mcp.json to connect.',
       noOutput: 'ابھی کوئی نتیجہ نہیں۔',
       savedMessage: name => `${name} MCP دوبارہ لوڈ ہونے کے بعد لاگو ہوتا ہے۔`,
       testOk: count => `منسلک — ${count} ٹول${count === 1 ? '' : 's'} دستیاب`,
@@ -1658,9 +1658,9 @@ export const ur = defineLocale({
       log: 'لاگ',
       email: 'ای میل',
       github_comment: 'GitHub تبصرہ',
-      telegram: 'ٹیلیگرام',
-      discord: 'ڈسکارڈ',
-      slack: 'سلیک'
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack'
     },
     subscriptions: (count: number) => `سبسکرپشنز (${count})`,
     enabled: (name: string) => `فعال: "${name}"`,
@@ -1766,9 +1766,9 @@ ${mode} ڈیفالٹ رکھنے کے لیے خالی چھوڑ دیں۔`,
     deliveryLabels: {
       local: 'یہ ڈیسک ٹاپ',
       email: 'ای میل',
-      telegram: 'ٹیلی گرام',
-      discord: 'ڈسکارڈ',
-      slack: 'سلیک'
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'روزانہ',
@@ -2187,6 +2187,33 @@ ${mode} ڈیفالٹ رکھنے کے لیے خالی چھوڑ دیں۔`,
         description: 'منتخب کردہ کوڈ کیسے کام کرتا ہے اس کی وضاحت کریں اور اہم فائلوں کے لنکس دیں۔',
         text: 'براہ کرم وضاحت کریں کہ یہ کیسے کام کرتا ہے اور مجھے اہم فائلوں کی نشاندہی کریں۔'
       }
+    },
+    promptLab: {
+      title: 'پرامپٹ لیب',
+      description:
+        'کمپوزر کے لیے شروع کرنے کا پرامپٹ منتخب کریں: اسے تلاش کریں، موضوع کے لحاظ سے دیکھیں، یا اپنا محفوظ کریں۔',
+      searchPlaceholder: 'پرامپٹس تلاش کریں',
+      saved: 'محفوظ پرامپٹس',
+      savedEmpty: 'ابھی تک کوئی محفوظ پرامپٹ نہیں',
+      topics: 'موضوعات',
+      showLess: 'کم دکھائیں',
+      showMore: 'مزید دکھائیں',
+      filterAll: 'سب',
+      filterCore: 'OpenAmer',
+      filterOwn: 'میرے',
+      empty: 'کوئی پرامپٹ نہیں ملا',
+      emptyHint: 'دوسرا موضوع منتخب کریں یا تلاش صاف کریں۔',
+      newPrompt: 'نیا پرامپٹ',
+      newPromptTitle: 'عنوان',
+      newPromptBody: '[پلیس ہولڈرز] کے ساتھ پرامپٹ متن',
+      savePrompt: 'پرامپٹ محفوظ کریں',
+      cancelPrompt: 'منسوخ کریں',
+      bookmark: 'پرامپٹ بک مارک کریں',
+      unsavePrompt: 'بک مارک ہٹائیں',
+      removePrompt: 'پرامپٹ حذف کریں',
+      suggestedByCore: 'OpenAmer کی تجویز کردہ',
+      createdByYou: 'آپ نے بنایا',
+      insertHint: 'کسی پرامپٹ پر یہ اسے کمپوزر میں داخل کرتا ہے'
     }
   },
   statusStack: {
@@ -2338,7 +2365,7 @@ ${mode} ڈیفالٹ رکھنے کے لیے خالی چھوڑ دیں۔`,
     settingUpTitle: 'OpenAmer Agent سیٹ اپ ہو رہا ہے',
     finishingTitle: 'آخری مراحل مکمل کیے جا رہے ہیں',
     failedDesc:
-      'نصب کا ایک مرحلہ ناکام ہوا۔ Windows پر ایسا تب ہو سکتا ہے جب OpenAmer CLI یا ڈیسک ٹاپ کا کوئی اور 实例 چل رہا ہو۔ جاری OpenAmer instances بند کریں، پھر دوبارہ کوشش کریں۔ مکمل ریکارڈ کے لیے تفصیلات یا ڈیسک ٹاپ لاگ دیکھیں۔',
+      'One of the install steps failed. On Windows, this can happen if another OpenAmer CLI or desktop instance is running. Stop any running OpenAmer instances, then retry. Check the details below or the desktop log for the full transcript.',
     activeDesc:
       'یہ ایک بار کا سیٹ اپ ہے۔ OpenAmer installer ڈپنڈنسیز downloading اور آپ کی مشین کو ترتیب دے رہا ہے۔ آئندہ launches اس مرحلے کو چھوڑ دیں گے۔',
     fetchingManifest: 'Installer manifest حاصل کیا جا رہا ہے...',

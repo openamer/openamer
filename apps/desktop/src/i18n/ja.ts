@@ -127,7 +127,7 @@ export const ja = defineLocale({
     installMethodUnsupportedTitle: 'サポート対象外のインストール方法',
     updateOpenAmer: 'OpenAmer を更新',
     updateReadyTitle: '更新の準備ができました',
-    updateReadyMessage: count => `${count} 件の新しい ${count === 1 ? '変更' : '変更'} が利用可能です。`,
+    updateReadyMessage: count => `${count} 件の新しい変更 ${count === 1 ? '変更' : '変更'} が利用可能です。`,
     seeWhatsNew: '新機能を見る',
     errors: {
       elevenLabsNeedsKey: 'ElevenLabs STT には ELEVENLABS_API_KEY が必要です。',
@@ -509,7 +509,7 @@ export const ja = defineLocale({
         installedTag: 'インストール済み',
         generatedTag: '生成',
         countCapped: (cap, total) => `${cap} / ${total} 件を表示中 — 入力して絞り込みます。`,
-        count: n => `${n} 匹の ${n === 1 ? 'ペット' : 'ペット'}。`,
+        count: n => `${n} 匹のペット ${n === 1 ? 'ペット' : 'ペット'}。`,
         uninstall: name => `${name} をアンインストール`,
         delete: name => `${name} を削除`,
         deleteTitle: name => `${name} を削除しますか？`,
@@ -558,7 +558,7 @@ export const ja = defineLocale({
       cantReach: '更新サーバーに接続できませんでした。',
       tapCheck: '更新を探すには「今すぐ確認」を押してください。',
       updateReady: count =>
-        `新しいアップデートが準備できました (${count} 件の ${count === 1 ? '変更' : '変更'} を含む)。`,
+        `新しいアップデートが準備できました (${count} 件の変更 ${count === 1 ? '変更' : '変更'} を含む)。`,
       lastChecked: age => `前回確認: ${age}`,
       justNowSuffix: ' · たった今',
       automaticUpdates: '自動更新',
@@ -788,7 +788,7 @@ export const ja = defineLocale({
       saveServer: 'サーバーを保存',
       test: '接続をテスト',
       testing: 'テスト中...',
-      testOk: count => `接続済み — ${count} 個の ${count === 1 ? 'ツール' : 'ツール'} が利用可能です`,
+      testOk: count => `接続済み — ${count} 個のツール ${count === 1 ? 'ツール' : 'ツール'} が利用可能です`,
       testFailed: '接続に失敗しました',
       enableServer: name => `${name} を有効化`,
       disableServer: name => `${name} を無効化`,
@@ -885,7 +885,7 @@ export const ja = defineLocale({
       moaDesc:
         'Mixture of Agentsプロバイダーの下にモデルとして表示される名前付きプリセットを設定します。アグリゲーターが実行モデルです。ツールループの各ステップを実行し、実行コストの大部分はそのプロバイダーに請求されます。',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count}の補助タスク${count === 1 ? '' : 's'}（${names}）は引き続き${provider}で実行され、メインモデルではありません。`,
       otherProviders: 'その他のプロバイダー',
       setDefault: 'デフォルトに設定',
       addPreset: 'プリセットを追加',
@@ -1012,7 +1012,7 @@ export const ja = defineLocale({
       failedSelectCapability: provider => `${provider} の設定に失敗しました`,
       loadingModels: 'モデルカタログを読み込み中...',
       modelSectionTitle: 'モデル',
-      modelCount: count => `${count} ${count === 1 ? 'モデル' : 'モデル'}`,
+      modelCount: count => `${count} モデル ${count === 1 ? 'モデル' : 'モデル'}`,
       modelInUse: '使用中',
       modelDefault: 'デフォルト',
       modelInactiveHint: 'モデルを変更するには、先にこのバックエンドを選択してください。',
@@ -1168,7 +1168,7 @@ export const ja = defineLocale({
         'ハブを検索して、公式インデックス、GitHub、コミュニティのソースからインストール可能なスキルを閲覧します。',
       noResults: 'ハブに一致するスキルが見つかりません。',
       resultCount: (count, ms) =>
-        `${count} 件の ${count === 1 ? '結果' : '結果'} ${ms !== null ? ` in ${ms}ms` : ''}`,
+        `${count} 件の結果 ${count === 1 ? '結果' : '結果'} ${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `タイムアウト: ${sources}`,
       installed: 'インストール済み',
       install: 'インストール',
@@ -2202,7 +2202,7 @@ export const ja = defineLocale({
     queuedPaused: count => `${count} 件キュー済み — 一時停止中`,
     attachmentOnly: '添付のみのターン',
     emptyTurn: '空のターン',
-    attachments: count => `${count} 件の ${count === 1 ? '添付ファイル' : '添付ファイル'}`,
+    attachments: count => `${count} 件の添付ファイル ${count === 1 ? '添付ファイル' : '添付ファイル'}`,
     editingInComposer: 'コンポーザーで編集中',
     editingQueuedInComposer: 'コンポーザーでキュー済みターンを編集中',
     queueEdit: '編集',
@@ -2255,6 +2255,32 @@ export const ja = defineLocale({
         description: '選択したコードがどのように機能するかを説明し、主要なファイルにリンクします。',
         text: 'これがどのように機能するか説明し、主要なファイルを教えてください。'
       }
+    },
+    promptLab: {
+      title: 'プロンプト ラボ',
+      description: '検索、トピック別の閲覧、自分のプロンプトの保存ができます。',
+      searchPlaceholder: 'プロンプトを探す',
+      saved: '保存したプロンプト',
+      savedEmpty: '保存したプロンプトはまだありません',
+      topics: 'トピック',
+      showLess: '表示を減らす',
+      showMore: 'さらに表示',
+      filterAll: 'すべて',
+      filterCore: 'OpenAmer',
+      filterOwn: '自分のもの',
+      empty: '一致するプロンプトがありません',
+      emptyHint: '別のトピックを選ぶか、検索をクリアしてください。',
+      newPrompt: '新規プロンプト',
+      newPromptTitle: 'タイトル',
+      newPromptBody: 'プロンプト本文（[プレースホルダー]可）',
+      savePrompt: 'プロンプトを保存',
+      cancelPrompt: 'キャンセル',
+      bookmark: 'プロンプトをブックマーク',
+      unsavePrompt: 'ブックマークを解除',
+      removePrompt: 'プロンプトを削除',
+      suggestedByCore: 'OpenAmer のおすすめ',
+      createdByYou: 'あなたが作成',
+      insertHint: 'プロンプトを選択するとコンポーザーに挿入されます'
     }
   },
   statusStack: {
@@ -2344,7 +2370,7 @@ export const ja = defineLocale({
       '新しいバージョンを利用できます。このインストール形式ではリリースノートは表示できません。',
     updateNow: '今すぐ更新',
     maybeLater: '後で',
-    moreChanges: count => `+ ${count} 件の追加 ${count === 1 ? '変更' : '変更'} を含みます。`,
+    moreChanges: count => `+ ${count} 件の追加変更 ${count === 1 ? '変更' : '変更'} を含みます。`,
     manualTitle: 'ターミナルから更新',
     manualBody:
       'OpenAmer をコマンドラインからインストールしたため、更新もそこで実行されます。これをターミナルに貼り付けてください:',
@@ -2620,7 +2646,7 @@ export const ja = defineLocale({
       update: '更新',
       updateInProgress: '更新中',
       commitsBehind: (count, branch) =>
-        `${count} 件の ${count === 1 ? 'コミット' : 'コミット'} が ${branch} コミット分遅れています`,
+        `${count} 件のコミット ${count === 1 ? 'コミット' : 'コミット'} が ${branch} コミット分遅れています`,
       desktopVersion: version => `OpenAmer デスクトップ v${version}`,
       backendVersion: version => `バックエンド v${version}`,
       clientLabel: version => `クライアント v${version}`,

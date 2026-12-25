@@ -1726,9 +1726,9 @@ export const ba = defineLocale({
     copy: 'Күсәмәлеү',
     deliverOptions: {
       log: 'Журнал',
-      telegram: 'Телеграм',
-      discord: 'Дискорд',
-      slack: 'Слак',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'Электрон почта',
       github_comment: 'GitHub комментарий'
     }
@@ -1828,8 +1828,8 @@ export const ba = defineLocale({
     },
     deliveryLabels: {
       local: 'Этот рабочий стол',
-      telegram: 'Телеграм',
-      discord: 'Дискорд',
+      telegram: 'Telegram',
+      discord: 'Discord',
       slack: 'Slack',
       email: 'Электрон почта'
     },
@@ -2250,6 +2250,32 @@ export const ba = defineLocale({
         description: 'Покажите, как работает выбранный код, и укажите ключевые файлы.',
         text: 'Пожалуйста, объясните, как это работает, и укажите ключевые файлы.'
       }
+    },
+    promptLab: {
+      title: 'Промпт лабораторияһы',
+      description: 'Үҙеңде, тема буйынса ҡараҙ, йәки үҙ промпттарыңды һаҡла.',
+      searchPlaceholder: 'Промпттар табыу',
+      saved: 'Һаҡланған промпттар',
+      savedEmpty: 'Һаҡланған промпттар әһә юҡ',
+      topics: 'Темалар',
+      showLess: 'Аҙыр күрһәт',
+      showMore: 'Күбрәк күрһәт',
+      filterAll: 'Барлыҡы',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Миндә',
+      empty: 'Промпт тапҡан юҡ',
+      emptyHint: 'Башҡа тема һуҡлаһыңыз йәки һәҙирҙе таҡла.',
+      newPrompt: 'Яңы промпт',
+      newPromptTitle: 'Тағыл',
+      newPromptBody: '[Урын-алмаштар] менән промпт тексты',
+      savePrompt: 'Промптты һаҡла',
+      cancelPrompt: 'Баш тарт',
+      bookmark: 'Промптты бейҙеккә алыу',
+      unsavePrompt: 'Бейҙекте алып ташла',
+      removePrompt: 'Промптты юҡ ит',
+      suggestedByCore: 'OpenAmer тарапынан тәкдим ителгән',
+      createdByYou: 'Һеҙ тарапынан яҙылған',
+      insertHint: 'промптҙа баҫҡыҙ — уны яҙу редакторына өстәй'
     }
   },
   statusStack: {
@@ -2388,14 +2414,14 @@ export const ba = defineLocale({
     retryAfterRun: 'Мин ишләттем — кайта урынбаҡса',
     setupChoiceTitle: 'OpenAmer Desktop-ны һөйләштерү',
     setupChoiceDesc:
-      'Бу приложение-ны һазерге ишләтеп яткан OpenAmer шлюзына уланыу, яки OpenAmer-ны бу компьютерға мәحلләштерәсе урынлаштырыу.',
+      'Connect this app to a OpenAmer gateway you already run, or install OpenAmer locally on this computer.',
     connectExistingTitle: 'Мавжут OpenAmer-га уланыу',
     connectExistingShort: 'Мавжутны уланыу',
     connectExistingDesc:
       'Сессия токены яки браузер арҡалы киреү билен узак backend-ны колдону. Маҡал урынлаштыру башламас.',
-    installLocalTitle: 'OpenAmer-ны мәحلләштерәсе урынлаштыру',
+    installLocalTitle: 'Install OpenAmer locally',
     installLocalDesc: 'OpenAmer-ны юклау, аның Python мөһите-н ясау, һәм backend-ны бу компьютерда ишләтеү.',
-    localStartUnavailable: 'Мәحلләштерәсе урынлаштыру башлай алмады. OpenAmer Desktop-ны кайта ишләтеп, яна урынбак.',
+    localStartUnavailable: 'Local installation could not start. Restart OpenAmer Desktop and try again.',
     remoteSetupTitle: 'Мавжут OpenAmer-га уланыу',
     remoteSetupDesc:
       'Шлюз URL-ыңызыны кирәтегез. OpenAmer Desktop токен яки браузер арҡалы киреү керекме яки юкын аныҡлай.',

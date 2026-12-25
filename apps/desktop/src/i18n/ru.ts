@@ -557,8 +557,7 @@ export const ru = defineLocale({
       cantUpdate: 'Эта сборка не может обновить себя из приложения.',
       cantReach: 'Не удалось связаться с сервером обновлений.',
       tapCheck: 'Нажмите «Проверить сейчас», чтобы искать обновления.',
-      updateReady: count =>
-        `Готово новое обновление (включено ${count} ${count === 1 ? 'изменение' : 'изменения'}).`,
+      updateReady: count => `Готово новое обновление (включено ${count} ${count === 1 ? 'изменение' : 'изменения'}).`,
       lastChecked: age => `Последняя проверка ${age}`,
       justNowSuffix: ' · только что',
       automaticUpdates: 'Автоматические обновления',
@@ -1726,9 +1725,9 @@ export const ru = defineLocale({
     copy: 'Копировать',
     deliverOptions: {
       log: 'Журнал',
-      telegram: 'Телеграм',
-      discord: 'Дискорд',
-      slack: 'Слак',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'Эл. почта',
       github_comment: 'Комментарий GitHub'
     }
@@ -1828,9 +1827,9 @@ export const ru = defineLocale({
     },
     deliveryLabels: {
       local: 'Этот компьютер',
-      telegram: 'Телеграм',
-      discord: 'Дискорд',
-      slack: 'Слак',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'Эл. почта'
     },
     scheduleLabels: {
@@ -2250,6 +2249,32 @@ export const ru = defineLocale({
         description: 'Разберите, как работает выбранный код, и дайте ссылки на ключевые файлы.',
         text: 'Пожалуйста, объясните, как это работает, и укажите ключевые файлы.'
       }
+    },
+    promptLab: {
+      title: 'Лаборатория промптов',
+      description: 'Ищите, просматривайте по темам или сохраняйте свои промпты.',
+      searchPlaceholder: 'Найти промпты',
+      saved: 'Сохранённые промпты',
+      savedEmpty: 'Сохранённых промптов пока нет',
+      topics: 'Темы',
+      showLess: 'Свернуть',
+      showMore: 'Показать ещё',
+      filterAll: 'Все',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Мои',
+      empty: 'Нет подходящих промптов',
+      emptyHint: 'Выберите другую тему или очистите поиск.',
+      newPrompt: 'Новый промпт',
+      newPromptTitle: 'Название',
+      newPromptBody: 'Текст промпта с [плейсхолдерами]',
+      savePrompt: 'Сохранить промпт',
+      cancelPrompt: 'Отмена',
+      bookmark: 'Добавить промпт в закладки',
+      unsavePrompt: 'Удалить закладку',
+      removePrompt: 'Удалить промпт',
+      suggestedByCore: 'Предложено OpenAmer',
+      createdByYou: 'Создано вами',
+      insertHint: 'нажатие на промпт вставляет его в поле ввода'
     }
   },
   statusStack: {

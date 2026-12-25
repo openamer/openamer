@@ -101,9 +101,9 @@ export const ps = defineLocale({
     deliveryLabels: {
       local: 'دا ډیسټاپ',
       email: 'ایمیل',
-      telegram: 'ټیلیګرام',
-      discord: 'ډیسکارډ',
-      slack: 'سلیک'
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'ورځنۍ',
@@ -434,7 +434,7 @@ export const ps = defineLocale({
       title: 'د ډیټا وېښې اتصال',
       envOverride: 'د چندمحیطی له مخې بدلون',
       intro:
-        'OpenAmer Desktop په 默认 کې خپله ځایي ډیټا وېښه پیلوي. وروسته OpenAmer backend د بلې ماشین یا د یوې بېورته شوی proxy له مخې کارولو لپاره ریمټ ډیټا وېښه وکاروئ. له لاندې یو پروفایل غوره کړئ ترڅو خپله ریمټ میزبان ولري.',
+        'OpenAmer Desktop starts its own local gateway by default. Use a remote gateway when you want this app to control an already-running OpenAmer backend on another machine or behind a trusted proxy. Pick a profile below to give it its own remote host.',
       appliesTo: 'پلی کېږي',
       allProfiles: 'ټول پروفایلونه',
       defaultConnection: 'د هرې دې پروفایل د percept ډیفالټ اتصال چې د خپلې بدلون نه لري.',
@@ -804,7 +804,7 @@ export const ps = defineLocale({
       moaDesc:
         'نومیږي پریسیټونه تنظیم کړئ چې د Mixture of Agents provider لاندې مدلونه ښکاره شي. ګټونکی (aggregator) فعال مدل دی — د وسایلو پېټ هر ګام یې اجراوي او د چلند ډېره برخه لګړتیا د هغه provider ته حساب شي.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} مرستندویه دنده ${count === 1 ? '' : 's'} (${names}) لا هم پر ${provider} چلیږي، نه ستاسو په اصلي ماډل.`,
       otherProviders: 'نور providerونه',
       setDefault: 'دیفالټ ټاکل کړئ',
       addPreset: 'پریسیټ اضافه کړئ',
@@ -1013,7 +1013,7 @@ export const ps = defineLocale({
       modelDefault: 'پیش فرض',
       modelInactiveHint: 'د نمونہ بدلون لپاره یوه مخکې بیک اینډ انتخاب کړئ.',
       modelSelectedTitle: 'نمونہ انتخاب شوی',
-      modelSelectedMessage: model => `${model} نوي نشستونو ته लागو کیږي.`,
+      modelSelectedMessage: model => `${model} applies to new sessions.`,
       failedSelectModel: model => `${model} انتخاب کول ناکام`,
       terminalBackend: {
         sectionTitle: 'اجرا بیک اینډ',
@@ -1024,7 +1024,7 @@ export const ps = defineLocale({
         unavailable: 'د لاسرسی لوري',
         inUse: 'کارول کې',
         selectedTitle: 'بیک اینډ انتخاب شوی',
-        selectedMessage: backend => `ټرمینل اوامر اوس په ${backend} واسطه چلند. نوي نشستونو ته लागو کیږي.`,
+        selectedMessage: backend => `Terminal commands now run via ${backend}. Applies to new sessions.`,
         failedSelect: backend => `${backend} انتخاب کول ناکام`,
         needsSetupHint: 'تاسو اوس دې بیک اینډ انتخاب کولی شئ — اوامر ناکام شي تايمه چې تنظیم کامل نه شي.'
       }
@@ -1187,7 +1187,7 @@ export const ps = defineLocale({
     toolsetsEnabled: (enabled, total) => `${enabled}/${total} تولسیټ فعال شوي`,
     configureToolset: label => `${label} کنفیګر کړئ`,
     toggleToolset: label => `${label} تولسیټ تګل کړئ`,
-    appliesToNewSessions: name => `${name} نوي نشستونو ته लागو کیږي.`,
+    appliesToNewSessions: name => `${name} applies to new sessions.`,
     failedToUpdate: name => `${name} اپډیټ کول ناکام`,
     sortAlpha: 'الف–ی',
     bulkUpdated: count => `${count} ${count === 1 ? 'item' : 'items'} نوي نشستونو لپاره اپډیټ شوی.`,
@@ -1520,7 +1520,7 @@ export const ps = defineLocale({
       },
       QQBOT_HOME_CHANNEL: {
         label: 'د QQ کور کانال',
-        help: 'د cron پایلو لپاره 默认 کانال یا ډله.'
+        help: 'Default channel or group for cron delivery.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
         label: 'د QQ کور کانال نوم'
@@ -1725,7 +1725,7 @@ export const ps = defineLocale({
       enter: label => `وکرئ ${label}`,
       reorder: label => `نوي ترتیب ${label}`,
       toggle: label => `${label} سشنونه بدلون/پاکول`,
-      back: 'ټول лоښې'
+      back: 'All projects'
     },
     noMatch: query => `هیچ سیشنونه „${query}“ سره سم نه دي.`,
     newSessionIn: label => `نوی سشن په ${label} کې`,
@@ -2318,9 +2318,9 @@ export const ps = defineLocale({
     copy: 'کاپی کړئ',
     deliverOptions: {
       log: 'لاګ',
-      telegram: 'ټیلیګرام',
-      discord: 'ډسکارډ',
-      slack: 'سلاک',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'برېښنالیک',
       github_comment: 'GitHub تبصره'
     }
@@ -2514,7 +2514,33 @@ export const ps = defineLocale({
     snippetsTitle: 'د پرامپټ تودې',
     snippetsDesc: 'يو شروع پرامپټ انتخاب کړئ چې په کمپوزر کې ودراپ کړئ.',
     dropFiles: 'فایلونه ودراپ کړئ د منسلکولو لپاره',
-    dropSession: 'ودراپ کړئ د دې چاټ لینکولو لپاره'
+    dropSession: 'ودراپ کړئ د دې چاټ لینکولو لپاره',
+    promptLab: {
+      title: 'پرامپټ لاب',
+      description: 'لټون وکړئ، د موضوع له مخې وګورئ، یا خپل پرامپټونه خوندي کړئ.',
+      searchPlaceholder: 'پرامپټونه ومومئ',
+      saved: 'خوندي شوي پرامپټونه',
+      savedEmpty: 'لا تر اوسه کوم خوندي شوي پرامپټونه نشته',
+      topics: 'موضوعات',
+      showLess: 'لږ وښایئ',
+      showMore: 'نور وښایئ',
+      filterAll: 'ټول',
+      filterCore: 'OpenAmer',
+      filterOwn: 'زما',
+      empty: 'هیڅ پرامپټ سمون نه لري',
+      emptyHint: 'بل موضوع وټاکئ یا لټون پاک کړئ.',
+      newPrompt: 'نوی پرامپټ',
+      newPromptTitle: 'سرلیک',
+      newPromptBody: 'د پرامپټ متن د [ځای نیونکو] سره',
+      savePrompt: 'پرامپټ خوندي کړئ',
+      cancelPrompt: 'لغوه',
+      bookmark: 'پرامپټ نښه کړئ',
+      unsavePrompt: 'نښه لرې کړئ',
+      removePrompt: 'پرامپټ حذف کړئ',
+      suggestedByCore: 'د OpenAmer لخوا وړاندیز شوی',
+      createdByYou: 'ستاسو لخوا جوړ شوی',
+      insertHint: 'پر یوه پرامپټ کلیک کول هغه په کمپوزر کې دننه کوي'
+    }
   },
   statusStack: {
     agents: 'ایجینټونه',

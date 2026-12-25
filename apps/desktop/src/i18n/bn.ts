@@ -1706,9 +1706,9 @@ export const bn = defineLocale({
     copy: 'কপি',
     deliverOptions: {
       log: 'লগ',
-      telegram: 'টেলিগ্রাম',
-      discord: 'ডিসকর্ড',
-      slack: 'স্ল্যাক',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'ইমেল',
       github_comment: 'GitHub মন্তব্য'
     },
@@ -1814,9 +1814,9 @@ export const bn = defineLocale({
     },
     deliveryLabels: {
       local: 'এই ডেস্কটপ',
-      telegram: 'টেলিগ্রাম',
-      discord: 'ডিসকর্ড',
-      slack: 'স্ল্যাক',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'ইমেইল'
     },
     scheduleLabels: {
@@ -2235,7 +2235,33 @@ export const bn = defineLocale({
     previewLabel: label => `প্রিভিউ ${label}`,
     couldNotPreview: label => `${label} প্রিভিউ করা যায়নি`,
     removeAttachment: label => `${label} সরান`,
-    url: 'ইউআরএল…'
+    url: 'ইউআরএল…',
+    promptLab: {
+      title: 'প্রম্পট ল্যাব',
+      description: 'প্রম্পট অনুসন্ধান করুন, বিষয় অনুযায়ী ব্রাউজ করুন বা আপনার নিজের প্রম্পট সংরক্ষণ করুন।',
+      searchPlaceholder: 'প্রম্পট খুঁজুন',
+      saved: 'সংরক্ষিত প্রম্পট',
+      savedEmpty: 'এখনও কোনো সংরক্ষিত প্রম্পট নেই',
+      topics: 'বিষয়সমূহ',
+      showLess: 'কম দেখান',
+      showMore: 'আরও দেখান',
+      filterAll: 'সব',
+      filterCore: 'OpenAmer',
+      filterOwn: 'আমার',
+      empty: 'কোনো প্রম্পট মেলেনি',
+      emptyHint: 'অন্য একটি বিষয় বেছে নিন বা অনুসন্ধান মুছে ফেলুন।',
+      newPrompt: 'নতুন প্রম্পট',
+      newPromptTitle: 'শিরোনাম',
+      newPromptBody: '[প্লেসহোল্ডার] সহ প্রম্পট পাঠ',
+      savePrompt: 'প্রম্পট সংরক্ষণ করুন',
+      cancelPrompt: 'বাতিল',
+      bookmark: 'প্রম্পট বুকমার্ক করুন',
+      unsavePrompt: 'বুকমার্ক সরান',
+      removePrompt: 'প্রম্পট মুছুন',
+      suggestedByCore: 'OpenAmer দ্বারা প্রস্তাবিত',
+      createdByYou: 'আপনার তৈরি',
+      insertHint: 'প্রম্পটে এটি কম্পোজারে সন্নিবেশ করে'
+    }
   },
   statusStack: {
     coding: {

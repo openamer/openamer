@@ -507,7 +507,7 @@ export const fa = defineLocale({
         installedTag: 'نصب‌شده',
         generatedTag: 'تولیدشده',
         countCapped: (cap, total) => `نمایش ${cap} از ${total} — برای محدود کردن تایپ کنید.`,
-        count: n => `${n} ${n === 1 ? 'حیوان خانگی' : 'حیوانات خانگی'}.`,
+        count: n => `${n} حیوان خانگی ${n === 1 ? 'حیوان خانگی' : 'حیوانات خانگی'}.`,
         uninstall: name => `حذف نصب ${name}`,
         delete: name => `حذف ${name}`,
         deleteTitle: name => `حذف ${name}؟`,
@@ -880,7 +880,7 @@ export const fa = defineLocale({
       moaDesc:
         'پیش‌تنظیم‌های نام‌دار را پیکربندی کنید که به‌عنوان مدل‌ها زیر ارائه‌دهندهٔ Mixture of Agents ظاهر می‌شوند. تجمیع‌کننده مدل کنش‌گر است - هر مرحله از حلقهٔ ابزار را اجرا می‌کند و بیشتر هزینهٔ اجرا به ارائه‌دهندهٔ آن صورت‌حساب می‌شود.',
       staleAux: (count, names, provider) =>
-        `${count} وظیفهٔ ${count === 1 ? 'وظیفه' : 'وظایف'} (${names}) هنوز روی ${provider} اجرا می‌شوند، نه مدل اصلی شما.`,
+        `${count} ${count === 1 ? 'وظیفه' : 'وظایف'} (${names}) هنوز روی ${provider} اجرا می‌شود، نه مدل اصلی شما.`,
       otherProviders: 'ارائه‌دهندگان دیگر',
       setDefault: 'تنظیم پیش‌فرض',
       addPreset: 'افزودن پیش‌تنظیم',
@@ -1005,7 +1005,7 @@ export const fa = defineLocale({
       failedSelectCapability: provider => `تنظیم ${provider} ناموفق بود`,
       loadingModels: 'در حال بارگذاری کاتالوگ مدل...',
       modelSectionTitle: 'مدل',
-      modelCount: count => `${count} ${count === 1 ? 'مدل' : 'مدل‌ها'}`,
+      modelCount: count => `${count} مدل ${count === 1 ? 'مدل' : 'مدل‌ها'}`,
       modelInUse: 'در حال استفاده',
       modelDefault: 'پیش‌فرض',
       modelInactiveHint: 'برای تغییر مدل آن، ابتدا این بک‌اند را انتخاب کنید.',
@@ -1159,8 +1159,7 @@ export const fa = defineLocale({
       featured: 'مهارت‌های ویژه',
       landingHint: 'هاب را جستجو کنید تا مهارت‌های قابل نصب را از فهرست رسمی، GitHub و منابع انجمن مرور کنید.',
       noResults: 'هیچ مهارت مطابقی در هاب پیدا نشد.',
-      resultCount: (count, ms) =>
-        `${count} ${count === 1 ? 'نتیجه' : 'نتیجه‌ها'}${ms !== null ? ` in ${ms}ms` : ''}`,
+      resultCount: (count, ms) => `${count} ${count === 1 ? 'نتیجه' : 'نتیجه‌ها'}${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `زمان به پایان رسید: ${sources}`,
       installed: 'نصب‌شده',
       install: 'نصب',
@@ -1723,9 +1722,9 @@ export const fa = defineLocale({
     copy: 'کپی',
     deliverOptions: {
       log: 'گزارش',
-      telegram: 'تلگرام',
-      discord: 'دیسکورد',
-      slack: 'اسلک',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'ایمیل',
       github_comment: 'نظر گیت‌هاب'
     }
@@ -1825,9 +1824,9 @@ export const fa = defineLocale({
     },
     deliveryLabels: {
       local: 'این دسکتاپ',
-      telegram: 'تلگرام',
-      discord: 'دیسکورد',
-      slack: 'اسلک',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'ایمیل'
     },
     scheduleLabels: {
@@ -2246,6 +2245,32 @@ export const fa = defineLocale({
         description: 'نحوه عملکرد کد انتخاب شده را شرح داده و به فایل‌های کلیدی لینک دهید.',
         text: 'لطفاً توضیح دهید این چگونه کار می‌کند و مرا به فایل‌های کلیدی راهنمایی کنید.'
       }
+    },
+    promptLab: {
+      title: 'آزمایشگاه پرامپت',
+      description: 'جستجو کنید، بر اساس موضوع مرور کنید، یا پرامپت‌های خودتان را ذخیره کنید.',
+      searchPlaceholder: 'یافتن پرامپت‌ها',
+      saved: 'پرامپت‌های ذخیره‌شده',
+      savedEmpty: 'هنوز پرامپت ذخیره‌شده‌ای ندارید',
+      topics: 'موضوعات',
+      showLess: 'نمایش کمتر',
+      showMore: 'نمایش بیشتر',
+      filterAll: 'همه',
+      filterCore: 'OpenAmer',
+      filterOwn: 'مال من',
+      empty: 'هیچ پرامپتی مطابقت ندارد',
+      emptyHint: 'موضوع دیگری انتخاب کنید یا جستجو را پاک کنید.',
+      newPrompt: 'پرامپت جدید',
+      newPromptTitle: 'عنوان',
+      newPromptBody: 'متن پرامپت با [جای‌نگهدارها]',
+      savePrompt: 'ذخیره پرامپت',
+      cancelPrompt: 'لغو',
+      bookmark: 'نشانک پرامپت',
+      unsavePrompt: 'حذف نشانک',
+      removePrompt: 'حذف پرامپت',
+      suggestedByCore: 'پیشنهادشده توسط OpenAmer',
+      createdByYou: 'ساخته‌شده توسط شما',
+      insertHint: 'روی یک پرامپت آن را در کادر نوشتن درج می‌کند'
     }
   },
   statusStack: {
@@ -2431,7 +2456,7 @@ export const fa = defineLocale({
     error: 'خطا',
     hideOutput: 'پنهان کردن خروجی نصب‌کننده',
     showOutput: 'نمایش خروجی نصب‌کننده',
-    lines: count => `${count} ${count === 1 ? 'خط' : 'خط‌ها'}`,
+    lines: count => `${count} خط ${count === 1 ? 'خط' : 'خط‌ها'}`,
     noOutput: 'هنوز خروجی‌ای نیست.',
     cancelling: 'در حال لغو...',
     cancelInstall: 'لغو نصب',

@@ -53,7 +53,7 @@ A new language is done when its catalog differs from English, the desktop
 
 ## The full list
 
-Generated 2026-12-24 from the repository. RTL = right-to-left script.
+Generated 2026-12-25 from the repository. RTL = right-to-left script.
 
 | Code | Language | English | CLI | Desktop | Dir |
 |---|---|---|---|---|---|
@@ -66,13 +66,13 @@ Generated 2026-12-24 from the repository. RTL = right-to-left script.
 | `ar` | العربية | Arabic | 96% | 99% | RTL |
 | `an` | Aragonés | Aragonese | 91% | 84% | LTR |
 | `hy` | Հայերեն | Armenian | 95% | 97% | LTR |
-| `as` | অসমীয়া | Assamese | 95% | 75% | LTR |
+| `as` | অসমীয়া | Assamese | 95% | 74% | LTR |
 | `av` | Авар | Avaric | 94% | 90% | LTR |
 | `ae` | Avesta | Avestan | 94% | 63% | LTR |
 | `ay` | Aymar aru | Aymara | 93% | 87% | LTR |
 | `az` | Azərbaycan | Azerbaijani | 93% | 97% | LTR |
 | `bm` | Bamanankan | Bambara | 95% | 74% | LTR |
-| `ba` | Башҡортса | Bashkir | 94% | 97% | LTR |
+| `ba` | Башҡортса | Bashkir | 94% | 96% | LTR |
 | `eu` | Euskara | Basque | 93% | 97% | LTR |
 | `be` | Беларуская | Belarusian | 94% | 86% | LTR |
 | `bn` | বাংলা | Bengali | 94% | 97% | LTR |

@@ -883,7 +883,7 @@ export const dz = defineLocale({
       moaDesc:
         'Mixture of Agents བྱིན་མིའི་འོག་ཏུ་དཔེ་ཚུ་གི་སྒོ་ནས་མངོན་པའི་མིང་བཏགས་པའི་སྔོན་སྒྲིག་ཚུ་སྒྲིག་འབད། བསྡུ་མི་དེ་འགན་འཁུར་དཔེ་ཨིན། དེ་གིས་ལག་ཆས་ཀྱི་འཁོར་སྐྱོད་གི་རིམ་པ་རེ་རེ་བཏང་ཞིང་། འཁོར་སྐྱོད་གི་གྲོན་དངུལ་མང་ཤོས་དེ་དེའི་བྱིན་མི་ལུ་བཏང་འོང་།',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} ཟུར་ལས་འགན${count === 1 ? '' : 's'} (${names}) ད་དུང་ ${provider} ལ་འཁོར་བཞིན་ཡོད། ཁྱོད་ཀྱི་གཙོ་བོའི་མོ་ཌེལ་ལ་མིན།`,
       otherProviders: 'འབྲེལ་མཐུད་གཞན་ཚུ',
       setDefault: 'གཞི་རྟེན་བཟོ་',
       addPreset: 'སྔོན་བཀོད་སྣོན་',
@@ -1732,9 +1732,9 @@ export const dz = defineLocale({
     copy: 'འཕྲུ་བ།',
     deliverOptions: {
       log: 'རྟག་ཐོ།',
-      telegram: 'ཏེ་ལི་གྲམ',
-      discord: 'ཌིས་ཀོརཌ',
-      slack: 'སི་ལེཀ',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'དཔར་འབྲིན།',
       github_comment: 'GitHub བསྡུས་འཕྲིན།'
     }
@@ -1834,9 +1834,9 @@ ${mode} གི་སྔོན་སྒྲིག་བཞག་ནི་ལུ་
     },
     deliveryLabels: {
       local: 'དེསཀཏོཔ་འདི',
-      telegram: 'ཏེ་ལི་གྲམ',
-      discord: 'ཌིས་ཀོརཌ',
-      slack: 'སླེཀ',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'ཡི་མེལ'
     },
     scheduleLabels: {
@@ -2258,6 +2258,32 @@ ${mode} གི་སྔོན་སྒྲིག་བཞག་ནི་ལུ་
           'སེལ་འཐུ་འབད་ཡོད་པའི་ཀོཌ་ ག་དེ་སྦེ་ ལཱ་འབད་ནི་ཨིན་ན་ གསལ་བཤད་འབད་ཞིནམ་ གཙོ་བོའི་ཡིག་ཆ་ཚུ་ལུ་ འབྲེལ་མཐུད་འབད།',
         text: 'འདི་ག་ཅི་ལྟར་ལཱ་འབདཝ་ཨིན་གསལ་བཤད་འབད་ཞིནམ་ད་གནད་དོན་གྱི་ཡིག་སྣོད་ཚུ་ང་ལུ་སྟོན་དགོ།'
       }
+    },
+    promptLab: {
+      title: 'སྐར་བསྟན་ལས་ཁང་',
+      description: 'བས࿟ེན་ཚོགས་བྱེད་ནས་ཡུལ་དང་བཞག་ཅན་གྱིས་ཁྱེད་ཀྱི་སྐར་བསྟན་ཉིད་རང་བཞག་ཐུབ།',
+      searchPlaceholder: 'སྐར་བསྟན་བསྟེན་ཐུབ།',
+      saved: 'བཞག་ཟིན་སྐར་བསྟན།',
+      savedEmpty: 'བཞག་ཟིན་སྐར་བསྟན་ཀ་མེད།',
+      topics: 'ཡུལ་ཚོགས།',
+      showLess: 'ཉུང་བསྐྱེད་བཀོད།',
+      showMore: 'མང་བསྐྱེད་བཀོད།',
+      filterAll: 'ཀུན།',
+      filterCore: 'OpenAmer',
+      filterOwn: 'ངའི།',
+      empty: 'སྐར་བསྟན་མཐུན་མེད།',
+      emptyHint: 'ཡུལ་གཞན་ཞིག་བདེན་ནས་བསྟེན་ཚོགས་སེལ་བཤགས།',
+      newPrompt: 'སྐར་བསྟན་གསར་པ།',
+      newPromptTitle: 'མིང་།',
+      newPromptBody: 'སྐར་བསྟན་ཡིག་གཟུགས་ [འཇུགས་སྟེངས་བཅུ]',
+      savePrompt: 'སྐར་བསྟན་བཞག་ཐུབ།',
+      cancelPrompt: 'བཤགས་སྟོན།',
+      bookmark: 'སྐར་བསྟན་དངོས་རྟེན་བཟུང་ཐུབ།',
+      unsavePrompt: 'དངོས་རྟེན་བཟུང་བ་འཇོམ་ཐུབ།',
+      removePrompt: 'སྐར་བསྟན་འཇོམ་ཐུབ།',
+      suggestedByCore: 'OpenAmer ནས་བསྟན་བཅོས་བསྟན་གྱིས་བསྐལ་བ།',
+      createdByYou: 'ཁྱེད་ཀྱིས་བསྐྲུན་པ།',
+      insertHint: 'སྐར་བསྟན་གྱི་ནང་ལ་བསྟེན་ཚོགས་བྱས་ན་འབྲེལ་བ་ལ་ཞུགས་ཐུབ།'
     }
   },
   statusStack: {

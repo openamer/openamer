@@ -873,7 +873,7 @@ export const km = defineLocale({
       moaDesc:
         'រៀបចំប្រភពដែលមានឈ្មោះ ដែលបង្ហាញជាម៉ូឌល្បងក្រោមផ្លាំង Mixture of Agents។ អ្នកបង្រួមគឺជាម៉ូឌល្បងដែលធ្វើការ — វាដំណើរការជាដំណើរការនៃរង្វែលឧបករណ៍ ហើយថ្លាក់ចំណាយភាគធំបំផុតត្រូវបានគិតទៅផ្លាំងរបស់វា។',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} កិច្ចការជំនួយ${count === 1 ? '' : 's'} (${names}) នៅតែដំណើរការនៅលើ ${provider} មិនមែនជាម៉ូដែលមេរបស់អ្នកទេ។`,
       otherProviders: 'ផ្លាំងផ្សេងទៀត',
       setDefault: 'កំណត់ជាលំនាំដើម',
       addPreset: 'បន្ថែមប្រភព',
@@ -1797,8 +1797,8 @@ export const km = defineLocale({
     colorFor: name => `ពណ៌សម្រាប់ ${name}`,
     setColor: color => `កំណត់ពណ៌ ${color}`,
     skills: count => `${count} ${count === 1 ? 'skill' : 'skills'}`,
-    soulPlaceholder: mode => `System prompt / persona សម្រាប់ profile នេះ។
-ទុកឱ្យនៅទំនេរដើម្បីរក្សាទុកค่าដើមរបស់ ${mode}។`,
+    soulPlaceholder: mode => `The system prompt / persona for this profile.
+Leave blank to keep the ${mode} default.`,
     invalidName: hint => `ឈ្មោះមិនត្រឹមត្រូវ។ ${hint}`
   },
   cron: {
@@ -1817,9 +1817,9 @@ export const km = defineLocale({
     },
     deliveryLabels: {
       local: 'ដេស់ធ្យូនេះ',
-      telegram: 'តេឡេក្រាម',
-      discord: 'ឌីស្កដ',
-      slack: 'ស្លេក',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'អ៊ីមែល'
     },
     scheduleLabels: {
@@ -2237,7 +2237,33 @@ export const km = defineLocale({
     previewLabel: label => `មើលជាមុន ${label}`,
     couldNotPreview: label => `មិនអាចមើលជាមុន ${label} បាន`,
     removeAttachment: label => `លុប ${label}`,
-    url: 'អាសយដ្ឋាន…'
+    url: 'អាសយដ្ឋាន…',
+    promptLab: {
+      title: 'មន្ទីរពិសោធន៍ព្រីម',
+      description: 'ស្វែងរក រកមើលតាមប្រធានបទ ឬរក្សាទុកព្រីមផ្ទាល់ខ្លួនរបស់អ្នក។',
+      searchPlaceholder: 'ស្វែងរកព្រីម',
+      saved: 'ព្រីមដែលបានរក្សាទុក',
+      savedEmpty: 'មិនទាន់មានព្រីមដែលបានរក្សាទុក',
+      topics: 'ប្រធានបទ',
+      showLess: 'បង្ហាញតិច',
+      showMore: 'បង្ហាញច្រើន',
+      filterAll: 'ទាំងអស់',
+      filterCore: 'OpenAmer',
+      filterOwn: 'របស់ខ្ញុំ',
+      empty: 'គ្មានព្រីមដែលត្រូវគ្នា',
+      emptyHint: 'ជ្រើសរើសប្រធានបទផ្សេង ឬសម្អាតការស្វែងរក។',
+      newPrompt: 'ព្រីមថ្មី',
+      newPromptTitle: 'ចំណងជើង',
+      newPromptBody: 'អត្ថបទព្រីមជាមួយ [កន្លែងជំនួស]',
+      savePrompt: 'រក្សាទុកព្រីម',
+      cancelPrompt: 'បោះបង់',
+      bookmark: 'ដាក់ចំណាំព្រីម',
+      unsavePrompt: 'ដកចំណាំ',
+      removePrompt: 'លុបព្រីម',
+      suggestedByCore: 'បានស្នើដោយ OpenAmer',
+      createdByYou: 'បង្កើតដោយអ្នក',
+      insertHint: 'លើព្រីម បញ្ចូលវាទៅក្នុងប្រអប់សរសេរ'
+    }
   },
   statusStack: {
     agents: 'ភ្នៀបរិក្ឌា',
@@ -3144,7 +3170,7 @@ export const km = defineLocale({
     zoneCount: count => `${count} តំបន់`
   },
   prompts: {
-    gatewayDisconnected: 'OpenAmer ភីដូเวីត់ មិនត្រូវការស្រម្រើ',
+    gatewayDisconnected: 'OpenAmer gateway is not connected',
     sudoSendFailed: 'មិនត្រូវការសូមសេរការ sudo',
     secretSendFailed: 'មិនអាចផ្ញើ secret បានទេ',
     sudoTitle: 'ពាក្យសម្ងាត់អ្នកគ្រប់គ្រង',

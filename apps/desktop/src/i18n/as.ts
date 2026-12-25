@@ -136,7 +136,7 @@ export const as = defineLocale({
       microphonePermission: "মাইক্ৰ'ফোনৰ অনুমতি নাকচ কৰা হৈছে।",
       openaiRejectedApiKey: 'OpenAI-এ API key নাকচ কৰিছে।',
       openaiTtsNeedsKey: 'OpenAI TTS-ৰ বাবে VOICE_TOOLS_OPENAI_KEY বা OPENAI_API_KEY প্ৰয়োজন।',
-      openaiRejectedApiKeyWithStatus: status => `OpenAI API কী अस্বীকাৰ কৰিছে (${status} invalid_api_key)।`
+      openaiRejectedApiKeyWithStatus: status => `OpenAI rejected the API key (${status} invalid_api_key).`
     },
     voice: {
       configureSpeechToText: "ভইচ ম'ড ব্যৱহাৰ কৰিবলৈ speech-to-text কনফিগাৰ কৰক।",
@@ -2237,7 +2237,33 @@ export const as = defineLocale({
     attachments: count => `${count} সংযুক্তি${count === 1 ? '' : 's'}`,
     previewLabel: label => `প্ৰিভিউ ${label}`,
     couldNotPreview: label => `${label} প্ৰিভিউ কৰিব নোৱাৰে`,
-    removeAttachment: label => `${label} অপসাৰণ কৰা`
+    removeAttachment: label => `${label} অপসাৰণ কৰা`,
+    promptLab: {
+      title: 'প্ৰম্পট লেব',
+      description: 'বিষয় অনুসৰি সন্ধান কৰক, চাওক, বা নিজৰ প্ৰম্পট সংৰক্ষণ কৰক।',
+      searchPlaceholder: 'প্ৰম্পট বিচাৰক',
+      saved: 'সংৰক্ষিত প্ৰম্পট',
+      savedEmpty: 'এতিয়ালৈকে কোনো সংৰক্ষিত প্ৰম্পট নাই',
+      topics: 'বিষয়সমূহ',
+      showLess: 'কম দেখুৱাওক',
+      showMore: 'অধিক দেখুৱাওক',
+      filterAll: 'সকলো',
+      filterCore: 'OpenAmer',
+      filterOwn: 'মোৰ',
+      empty: 'কোনো প্ৰম্পট মিল নাই',
+      emptyHint: 'আন এটা বিষয় বাছক বা সন্ধান পৰিষ্কাৰ কৰক।',
+      newPrompt: 'নতুন প্ৰম্পট',
+      newPromptTitle: 'শিৰোনাম',
+      newPromptBody: "প্লে'চহোল্ডাৰৰ সৈতে প্ৰম্পট পাঠ",
+      savePrompt: 'প্ৰম্পট সংৰক্ষণ কৰক',
+      cancelPrompt: 'বাতিল কৰক',
+      bookmark: 'প্ৰম্পট বুকমাৰ্ক কৰক',
+      unsavePrompt: 'বুকমাৰ্ক আঁতৰাওক',
+      removePrompt: 'প্ৰম্পট মচক',
+      suggestedByCore: 'OpenAmer-এ প্ৰস্তাৱ কৰা',
+      createdByYou: 'আপুনি সৃষ্টি কৰা',
+      insertHint: 'প্ৰম্পটত ইয়াক কম্পোজাৰত সোমাই দিয়ে'
+    }
   },
   statusStack: {
     agents: 'এজেণ্টসমূহ',

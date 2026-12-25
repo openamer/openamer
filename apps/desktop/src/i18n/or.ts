@@ -1583,9 +1583,9 @@ export const or = defineLocale({
     copy: 'କପି କରନ୍ତୁ',
     deliverOptions: {
       log: 'ଲଗ୍',
-      telegram: 'ଟେଲିଗ୍ରାମ',
-      discord: 'ଡିସକର୍ଡ',
-      slack: 'ସ୍ଲାକ୍',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'ଇମେଲ୍',
       github_comment: 'GitHub କମେଣ୍ଟ'
     }
@@ -1700,9 +1700,9 @@ export const or = defineLocale({
     },
     deliveryLabels: {
       local: 'ଏହି ଡେସ୍କଟପ',
-      telegram: 'ଟେଲିଗ୍ରାମ',
-      discord: 'ଡିସକର୍ଡ',
-      slack: 'ସ୍ଲାକ୍',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'ଇମେଲ'
     },
     scheduleLabels: {
@@ -1892,6 +1892,32 @@ export const or = defineLocale({
         description: 'ଚୟନିତ କୋଡ୍ କିପରି କାମ କରେ ତାହା ବୁଝାନ୍ତୁ ଏବଂ ମୁଖ୍ୟ ଫାଇଲ୍‌ଗୁଡ଼ିକର ଲିଙ୍କ୍ ଦିଅନ୍ତୁ।',
         text: 'ଏହା କିପରି କାମ କରେ ଦୟାକରି ବୁଝାନ୍ତୁ ଏବଂ ମୁଖ୍ୟ ଫାଇଲ୍‌ଗୁଡ଼ିକ ଦେଖାନ୍ତୁ।'
       }
+    },
+    promptLab: {
+      title: 'ପ୍ରମ୍ପ୍ଟ ଲ୍ୟାବ',
+      description: 'ଖୋଜନ୍ତୁ, ବିଷୟ ଅନୁସାରେ ବ୍ରାଉଜ୍ କରନ୍ତୁ, କିମ୍ବା ଆପଣଙ୍କର ନିଜ ପ୍ରମ୍ପ୍ଟ ସଞ୍ଚୟ କରନ୍ତୁ।',
+      searchPlaceholder: 'ପ୍ରମ୍ପ୍ଟ ଖୋଜନ୍ତୁ',
+      saved: 'ସଞ୍ଚିତ ପ୍ରମ୍ପ୍ଟ',
+      savedEmpty: 'ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ସଞ୍ଚିତ ପ୍ରମ୍ପ୍ଟ ନାହିଁ',
+      topics: 'ବିଷୟଗୁଡ଼ିକ',
+      showLess: 'କମ୍ ଦେଖାନ୍ତୁ',
+      showMore: 'ଅଧିକ ଦେଖାନ୍ତୁ',
+      filterAll: 'ସମସ୍ତ',
+      filterCore: 'OpenAmer',
+      filterOwn: 'ମୋର',
+      empty: 'କୌଣସି ପ୍ରମ୍ପ୍ଟ ମେଳ ଖାଉ ନାହିଁ',
+      emptyHint: 'ଅନ୍ୟ ଏକ ବିଷୟ ଚୟନ କରନ୍ତୁ କିମ୍ବା ସନ୍ଧାନ ଖାଲି କରନ୍ତୁ।',
+      newPrompt: 'ନୂଆ ପ୍ରମ୍ପ୍ଟ',
+      newPromptTitle: 'ଶୀର୍ଷକ',
+      newPromptBody: '[ପ୍ଲେସହୋଲ୍ଡର] ସହିତ ପ୍ରମ୍ପ୍ଟ ଟେକ୍ସଟ୍',
+      savePrompt: 'ପ୍ରମ୍ପ୍ଟ ସଞ୍ଚୟ କରନ୍ତୁ',
+      cancelPrompt: 'ବାତିଲ୍ କରନ୍ତୁ',
+      bookmark: 'ପ୍ରମ୍ପ୍ଟ ବୁକମାର୍କ କରନ୍ତୁ',
+      unsavePrompt: 'ବୁକମାର୍କ ହଟାନ୍ତୁ',
+      removePrompt: 'ପ୍ରମ୍ପ୍ଟ ଡିଲିଟ୍ କରନ୍ତୁ',
+      suggestedByCore: 'OpenAmer ଦ୍ୱାରା ସୁପାରିଶ କରାଯାଇଛି',
+      createdByYou: 'ଆପଣଙ୍କ ଦ୍ୱାରା ସୃଷ୍ଟ',
+      insertHint: 'ପ୍ରମ୍ପ୍ଟ ଉପରେ ଏହା କମ୍ପୋଜରରେ ସନ୍ନିବେଶ କରେ'
     }
   },
   modelPicker: {
@@ -2567,7 +2593,7 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
     createAction: 'ପ୍ରୋଫାଇଲ୍ ତିଆରି କରନ୍ତୁ',
     renameTitle: 'ପ୍ରୋଫାଇଲ୍‌ର ନାମ ବଦଳାନ୍ତୁ',
     renameDescPrefix: 'ନାମ ବଦଳାଇଲେ ପ୍ରୋଫାଇଲ୍ ଡିରେକ୍ଟୋରୀ ଏବଂ ଏଥିରେ ଥିବା ରାପର୍ ସ୍କ୍ରିପ୍ଟଗୁଡ଼ିକ ଅପଡେଟ୍ ହୁଏ: ',
-    renameDescSuffix: '.',
+    renameDescSuffix: '।',
     newNameLabel: 'ନୂଆ ନାମ',
     renaming: 'ନାମ ବଦଳାଉଛି...',
     created: 'ପ୍ରୋଫାଇଲ୍ ସୃଷ୍ଟି ହେଲା'
@@ -2663,7 +2689,7 @@ ${mode} ଡିଫଲ୍ଟ ରଖିବା ପାଇଁ ଖାଲି ଛାଡ�
     },
     noMatch: query => `“${query}” ର ମେଳ ହେଉଥିବା ଅଧିବେଶନ ନାହିଁ।`,
     newSessionIn: label => `${label} ରେ ନୂଆ ସେସନ୍`,
-    showMoreIn: (count, label) => `${label} ରେ ${count} ଅଧିକ ଦେଖାନ୍ତୁ`,
+    showMoreIn: (count, label) => `${count} ଅଧିକ ${label} ରେ ଦେଖାନ୍ତୁ`,
     loading: 'ଲୋଡ୍ ହେଉଛି…',
     loadMore: 'ଅଧିକ ଲୋଡ୍ କରନ୍ତୁ',
     loadCount: step => `${step} ଅଧିକ ଲୋଡ୍ କରନ୍ତୁ`,

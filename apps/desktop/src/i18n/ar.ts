@@ -500,7 +500,7 @@ export const ar = defineLocale({
         installedTag: 'مثبّت',
         generatedTag: 'مُولّد',
         countCapped: (cap, total) => `عرض ${cap} من ${total} — اكتب لتضييق النتائج.`,
-        count: n => `${n} ${n === 1 ? 'حيوان أليف' : 'حيوانات أليفة'}.`,
+        count: n => `${n} حيوان أليف ${n === 1 ? 'حيوان أليف' : 'حيوانات أليفة'}.`,
         uninstall: name => `إلغاء تثبيت ${name}`,
         delete: name => `حذف ${name}`,
         deleteTitle: name => `حذف ${name}؟`,
@@ -862,7 +862,7 @@ export const ar = defineLocale({
       moaDesc:
         'اضبط إعدادات مُسبقة مُسمّاة تظهر كنماذج ضمن مزوّد Mixture of Agents. المُجمِّع هو النموذج المُنفِّذ - فهو يشغّل كل خطوة من حلقة الأدوات، ومعظم تكلفة التشغيل تُحاسَب على مزوّده.',
       staleAux: (count, names, provider) =>
-        `${count} ${count === 1 ? 'مهمة مساعدة' : 'مهام مساعدة'} (${names}) لا تزال تعمل على ${provider}، لا على نموذجك الرئيسي.`,  
+        `${count} ${count === 1 ? 'مهمة' : 'مهام'} (${names}) لا تزال تعمل على ${provider}، وليس نموذجك الرئيسي.`,
       otherProviders: 'مزوّدون آخرون',
       setDefault: 'تعيين كافتراضي',
       addPreset: 'إضافة إعداد مُسبق',
@@ -1133,8 +1133,7 @@ export const ar = defineLocale({
       featured: 'المهارات المميزة',
       landingHint: 'ابحث في المركز لاستعراض المهارات القابلة للتثبيت من الفهرس الرسمي، وGitHub، ومصادر المجتمع.',
       noResults: 'لم يتم العثور على مهارات مطابقة في المركز.',
-      resultCount: (count, ms) =>
-        `${count} ${count === 1 ? 'نتيجة' : 'نتائج'}${ms !== null ? ` in ${ms}ms` : ''}`,
+      resultCount: (count, ms) => `${count} ${count === 1 ? 'نتيجة' : 'نتائج'}${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `انتهت المهلة: ${sources}`,
       installed: 'مثبت',
       install: 'تثبيت',
@@ -1695,9 +1694,9 @@ export const ar = defineLocale({
     copy: 'نسخ',
     deliverOptions: {
       log: 'سجل',
-      telegram: 'تيليجرام',
-      discord: 'ديسكورد',
-      slack: 'سلاك',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'بريد إلكتروني',
       github_comment: 'تعليق GitHub'
     }
@@ -1797,9 +1796,9 @@ export const ar = defineLocale({
     },
     deliveryLabels: {
       local: 'سطح المكتب هذا',
-      telegram: 'تيليجرام',
-      discord: 'ديسكورد',
-      slack: 'سلاك',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'البريد الإلكتروني'
     },
     scheduleLabels: {
@@ -2215,12 +2214,38 @@ export const ar = defineLocale({
         description: 'اشرح كيفية عمل الكود المحدد واربطه بالملفات الرئيسية.',
         text: 'يرجى شرح كيفية عمل هذا وإرشادي إلى الملفات الرئيسية.'
       }
+    },
+    promptLab: {
+      title: 'مختبر المطالبات',
+      description: 'اختر مطالبة بداية للمحرر: ابحث عنها، أو تصفّح حسب الموضوع، أو احفظ مطالبتك الخاصة.',
+      searchPlaceholder: 'ابحث عن المطالبات',
+      saved: 'المطالبات المحفوظة',
+      savedEmpty: 'لا توجد مطالبات محفوظة بعد',
+      topics: 'الموضوعات',
+      showLess: 'عرض أقل',
+      showMore: 'عرض المزيد',
+      filterAll: 'الكل',
+      filterCore: 'OpenAmer',
+      filterOwn: 'الخاصة بي',
+      empty: 'لا توجد مطالبة مطابقة',
+      emptyHint: 'اختر موضوعًا آخر أو امسح البحث.',
+      newPrompt: 'مطالبة جديدة',
+      newPromptTitle: 'العنوان',
+      newPromptBody: 'نص المطالبة مع [العناصر النائبة]',
+      savePrompt: 'حفظ المطالبة',
+      cancelPrompt: 'إلغاء',
+      bookmark: 'إضافة المطالبة إلى الإشارات المرجعية',
+      unsavePrompt: 'إزالة الإشارة المرجعية',
+      removePrompt: 'حذف المطالبة',
+      suggestedByCore: 'مقترحة من OpenAmer',
+      createdByYou: 'أنشأتها أنت',
+      insertHint: 'على مطالبة لإدراجها في المحرر'
     }
   },
   statusStack: {
     agents: 'الوكلاء',
     background: count => `${count} في الخلفية`,
-    subagents: count => `${count} ${count === 1 ? 'وكيل فرعي' : 'وكلاء فرعيون'}`,
+    subagents: count => `${count} وكيل فرعي ${count === 1 ? 'وكيل فرعي' : 'وكلاء فرعيون'}`,
     todos: (done, total) => `المهام ${done}/${total}`,
     running: 'قيد التشغيل',
     stop: 'إيقاف',
@@ -2398,7 +2423,7 @@ export const ar = defineLocale({
     error: 'خطأ',
     hideOutput: 'إخفاء مخرجات المثبّت',
     showOutput: 'إظهار مخرجات المثبّت',
-    lines: count => `${count} ${count === 1 ? 'سطر' : 'أسطر'}`,
+    lines: count => `${count} سطر ${count === 1 ? 'سطر' : 'أسطر'}`,
     noOutput: 'لا توجد مخرجات بعد.',
     cancelling: 'جار الإلغاء...',
     cancelInstall: 'إلغاء التثبيت',
@@ -2600,7 +2625,7 @@ export const ar = defineLocale({
       agents: 'الوكلاء',
       closeAgents: 'إغلاق الوكلاء',
       openAgents: 'فتح الوكلاء',
-      subagents: count => `${count} ${count === 1 ? 'وكيل فرعي' : 'وكلاء فرعيون'}`,
+      subagents: count => `${count} وكيل فرعي ${count === 1 ? 'وكيل فرعي' : 'وكلاء فرعيون'}`,
       failed: count => `${count} فشل`,
       running: count => `${count} يعمل`,
       cron: 'المهام',
