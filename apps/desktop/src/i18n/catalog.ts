@@ -51,6 +51,7 @@ import { ga } from './ga'
 import { gd } from './gd'
 import { gl } from './gl'
 import { gn } from './gn'
+import { goranski } from './goranski'
 import { gu } from './gu'
 import { gv } from './gv'
 import { ha } from './ha'
@@ -372,5 +373,6 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
   'zh': zh,
   'zh-hant': zhHant,
   'zu': zu,
-  'torbeski': torbeski
+  'torbeski': torbeski,
+  'goranski': goranski
 }

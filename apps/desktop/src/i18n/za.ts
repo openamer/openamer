@@ -1862,7 +1862,7 @@ export const za = defineLocale({
         ask: 'Genz',
         assist: 'Zonz',
         followUp: 'Genz-da',
-        code: 'Code',
+        code: 'Daiqmeh',
         create: 'Genz-caiz',
         edit: 'Gau-caiz',
         learn: 'Hau-caiz',
@@ -1886,7 +1886,7 @@ export const za = defineLocale({
         },
         'summarize-differences': {
           body: 'Summarize hanz key differences vaiz [tool 1] gvng [tool 2] vaiz [use case] vaiz hanz table: capability, cost, effort, risk.',
-          title: 'Summarize tool differences'
+          title: 'Gyoebgangj gij mbouj doengz gonghgei'
         },
         'root-cause': {
           body: 'Analyze [symptom] gvng separate root cause gvng side effect. Vaiz hanz hypothesis name hanz check tiaz would falsify it.',
@@ -1894,27 +1894,27 @@ export const za = defineLocale({
         },
         'measure-claim': {
           body: 'My claim is [claim]. Define hanz exact measurement tiaz would prove or disprove it, gvng run it gvng report hanz number.',
-          title: 'Turn a claim into a measurement'
+          title: 'Bienq aen vah gangj baenz aen caz'
         },
         'clarify-scope': {
           body: 'Before you implement [task], ask me hanz five questions tiaz answers would most change hanz design.',
-          title: 'Clarify before building'
+          title: 'Gangj mingz gonq caux'
         },
         'challenge-assumptions': {
           body: 'List every assumption hanz plan makes vaiz [area]. Mark hanz ones tiaz are verified gvng hanz ones tiaz are guesses.',
-          title: 'Expose hidden assumptions'
+          title: 'Loh gij vah nyiemh ndoj'
         },
         'whats-missing': {
           body: 'What is missing here to call [goal] done? Name gaps vaiz evidence, tests, docs gvng error handling separately.',
-          title: 'What is still missing'
+          title: 'Gijmaz lij siuj'
         },
         'decision-record': {
           body: 'Write a short decision record vaiz [decision]: context, options considered, choice, consequences, gvng what would reverse it.',
-          title: 'Write a decision record'
+          title: 'Sij aen geiqloeg gietdingh'
         },
         'second-opinion': {
           body: 'Act as a skeptical reviewer vaiz [plan or code]. Where would you bet it breaks first, gvng what is hanz cheapest guard against that?',
-          title: 'Get a second opinion'
+          title: 'Aeu aen yigen daihngeih'
         },
         'plan-my-day': {
           body: 'Sort hanz open work vaiz hanz project by impact gvng pick hanz three things I should do today, gvng hanz reason vaiz each.',

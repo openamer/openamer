@@ -317,7 +317,32 @@ LANGUAGE_NAMES = {
     "tl": "Tagalog",
     "tn": "Tswana",
     "to": "Tonga",
-    "torbeski": "Torbeski",
+    # Owner-supplied codes: neither is an ISO 639-1 language, so no bare name
+    # exists that a model would resolve correctly. Both are South Slavic Torlak
+    # dialects around Prizren, written in the Latin alphabet by their speakers
+    # (the Nasinski word list from the Prizren region is entirely Latin). The
+    # profile has to name the script explicitly, otherwise the model answers in
+    # Cyrillic or falls back to standard Serbian.
+    "torbeski": (
+        "Torbeski (also called Nasinski), the South Slavic Torlak dialect spoken "
+        "by the Torbesh community in the Zupa area around Prizren, Kosovo. "
+        "Write it ONLY in the Latin alphabet (a b c c c d dz d e f g h i j k l "
+        "lj m n nj o p r s s t u v z z with the diacritics c-caron, c-acute, "
+        "d-stroke, s-caron, z-caron), NEVER in Cyrillic. It is close to Serbian "
+        "and Macedonian but has its own everyday words (e.g. 'aber' = message, "
+        "'adet' = custom, 'akal' = reason, 'aferim' = well done, 'doma' = house, "
+        "'so' = with, 'som' = I am, 'trebe' = it is needed). Prefer those words "
+        "over standard Serbian ones."
+    ),
+    "goranski": (
+        "Goranski (also called Nasinski), the South Slavic Torlak dialect spoken "
+        "by the Gorani community in the Gora region near Prizren, Kosovo. Write "
+        "it ONLY in the Latin alphabet (a b c c c d dz d e f g h i j k l lj m n "
+        "nj o p r s s t u v z z with the diacritics c-caron, c-acute, d-stroke, "
+        "s-caron, z-caron), NEVER in Cyrillic. Grammar markers seen in the "
+        "dialect: 'som' = I am, 'so' = with, 'trebe' = it is needed, 'ubava' = "
+        "good/fine, and the past tense drops the final -l ('nacrtau' = he drew)."
+    ),
     "tr": "Turkish",
     "ts": "Tsonga",
     "tt": "Tatar",

@@ -276,7 +276,7 @@ export const kw = defineLocale({
         connect: 'Afordyans & alhwedhow',
         behavior: 'Omdhegyans',
         surface: 'Ynterfas',
-        system: 'System'
+        system: 'Kevreyth'
       },
       appearanceViews: {
         display: 'Diskwedh',
@@ -572,7 +572,7 @@ export const kw = defineLocale({
       signIn: 'Synsa yn',
       signInWith: provider => `Sign in gans ${provider}`,
       authNeedsOauth: provider =>
-        `Yth yw an gathway此 OAuth. Sign in gans ${provider} rag authorize-ya an app desktop此.`,
+        `This gateway uses OAuth. Sign in with ${provider} to authorize this desktop app.`,
       existingToken: value => `Token dhiskythys ${value}`,
       enterUrlFirst: 'Skriv an URL remota first.',
       restartingTitle: 'Koneksyoun gathway restartya',
@@ -651,9 +651,9 @@ export const kw = defineLocale({
       serverJson: 'JSON servyer',
       remove: 'Dilemel',
       saveServer: 'Teuk servyer',
-      test: 'Pryvenn an 连接',
+      test: 'Test connection',
       testing: 'O pryv...',
-      testFailed: 'K 连接 a fylys',
+      testFailed: 'Connection failed',
       tabServers: 'Servyery',
       tabCatalog: 'Katalag',
       catalogLoading: 'O karg katalag MCP...',
@@ -748,7 +748,7 @@ export const kw = defineLocale({
       moaDesc:
         "Konfiguri rhagosodau anvet a appear a modeli o dan y proffydwr Mixture of Agents. Yn yr agybiadydd yw'r model sy'n gweithredu — eichyd yn rhedeg pob cam o'r olwg offer a chyfrir rhan mwyaf o gost y rhediad i'w proffydwr.",
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} oberen weres${count === 1 ? '' : 's'} (${names}) a res hwath war ${provider}, a-der dha vosel pennaf.`,
       otherProviders: 'proffydwyr eraill',
       setDefault: 'Sefos y ddefault',
       addPreset: 'Ychwanegu rhagosod',
@@ -824,7 +824,7 @@ export const kw = defineLocale({
       selectedTitle: 'Darprov a ve selet',
       failedLoad: "Nepas yw' karga konfigurasy an alwat",
       noProviderOptions: 'Nid eus dewisiow gorth war an reanjek — enaou hi hag hi a gweithio gans an stum kludhog.',
-      noProviders: 'Nid eus gorthi kementek evit an reanjek war-g，控制 now.',
+      noProviders: 'No providers are available for this toolset right now.',
       ready: 'Par',
       needsSignIn: 'Ymaosodenn dewis',
       needsSetup: 'Ymaosodenn stum',
@@ -1283,7 +1283,7 @@ export const kw = defineLocale({
       backup: 'Krewdh backup',
       backupDesc: 'Zip konfig, memorynii, skills ha sessynn',
       debugShare: 'Rann debug',
-      debugShareDesc: 'Pudlew report diobscurret + logon, g获取 prenn rann (dihedh automawek avel 6e)',
+      debugShareDesc: 'Upload a redacted report + logs, get shareable links (auto-deletes in 6h)',
       debugShareRunning: 'Pudlew report debug...',
       debugShareLinks: 'Prenn rann',
       debugShareFailed: 'Cudda rann debug',
@@ -2171,7 +2171,7 @@ Gortha blank rag kemma an default ${mode}.`,
           title: 'Sammerya differensow tool'
         },
         'root-cause': {
-          body: 'Analyza [symptom] ha kroug an root cause rag an side effect. Rag peسة hypothesis, hanwna an check a vynn falsifyya an.',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'Kroug an cause rag an symptom'
         },
         'measure-claim': {
@@ -2200,7 +2200,7 @@ Gortha blank rag kemma an default ${mode}.`,
         },
         'plan-my-day': {
           body: 'Sort an work open yn project ma rag impact ha pick an tri thing I should do today, gant an reason rag peys.',
-          title: 'Plan my day'
+          title: 'Plannya ow dydh'
         },
         'summarize-thread': {
           body: 'Summarize an conversation ma: decisions made, open questions, ha pyth a happens next. Keep it under 150 words.',
@@ -2220,11 +2220,11 @@ Gortha blank rag kemma an default ${mode}.`,
         },
         'resume-work': {
           body: 'Read an state current rag an project ma ha tell me exactly where we stopped, pyth a bos verifyys, ha an single next step.',
-          title: 'Resume where we stopped'
+          title: 'Daskemeres le may hwrussyn hedhi'
         },
         'find-open-todos': {
           body: 'Search an project ma rag TODO, FIXME ha half-finished code paths, then rank them rag risk if left alone.',
-          title: 'Find open ends'
+          title: 'Kavos pennnow ygor'
         },
         'recap-session': {
           body: 'Recap an session last rag [topic]: pyth a changed on disk, pyth a bos only claimed, ha pyth a still needs proof.',
@@ -3181,7 +3181,7 @@ Gortha blank rag kemma an default ${mode}.`,
     sudoDesc: 'Eus password sudo an OpenAmer evit redi kement a vras. Nia eus dan oly yn agent leokal hepken.',
     sudoPlaceholder: 'Password sudo',
     secretTitle: 'Gozh ret',
-    secretDesc: 'Eus kredans an OpenAmer evit肯續.',
+    secretDesc: 'OpenAmer needs a credential to continue.',
     secretPlaceholder: 'Niver an gozh'
   },
   desktop: {

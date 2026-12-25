@@ -1,8 +1,9 @@
 {
   "summary": {
-    "locales_total": 186,
+    "locales_total": 187,
     "iso_639_1_two_letter": 184,
     "non_iso_locales": [
+      "goranski",
       "torbeski",
       "zh-hant"
     ],
@@ -18,13 +19,13 @@
       "ur",
       "yi"
     ],
-    "desktop_registered": 186,
-    "desktop_catalogs": 186,
-    "cli_catalogs": 186,
+    "desktop_registered": 187,
+    "desktop_catalogs": 187,
+    "cli_catalogs": 187,
     "cli_keys": 330,
     "cli_at_least_90pct": 185,
     "cli_at_least_50pct": 185,
-    "desktop_at_least_50pct": 185,
+    "desktop_at_least_50pct": 186,
     "fully_english_locales": []
   },
   "languages": [
@@ -569,7 +570,7 @@
         "catalog": true,
         "registered": true,
         "strings": 2830,
-        "translated_share": 0.8042
+        "translated_share": 0.8035
       }
     },
     {
@@ -807,7 +808,7 @@
         "catalog": true,
         "registered": true,
         "strings": 2871,
-        "translated_share": 0.7726
+        "translated_share": 0.7732
       }
     },
     {
@@ -927,6 +928,23 @@
         "registered": true,
         "strings": 2909,
         "translated_share": 0.9708
+      }
+    },
+    {
+      "code": "goranski",
+      "english_name": "Goranski",
+      "native_name": "Goranski",
+      "rtl": false,
+      "cli": {
+        "catalog": true,
+        "keys": 330,
+        "translated_share": 0.0
+      },
+      "desktop": {
+        "catalog": true,
+        "registered": true,
+        "strings": 2910,
+        "translated_share": 0.9591
       }
     },
     {
@@ -1640,7 +1658,7 @@
         "catalog": true,
         "registered": true,
         "strings": 2901,
-        "translated_share": 0.7291
+        "translated_share": 0.7301
       }
     },
     {
@@ -2812,8 +2830,8 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 2912,
-        "translated_share": 0.9715
+        "strings": 2911,
+        "translated_share": 0.9574
       }
     },
     {
