@@ -641,20 +641,32 @@ def _cron_referenced_skills() -> set[str]:
     return protected
 
 
-def quarantine(fitness: dict, threshold: int = 0, dry_run: bool = True) -> list[dict]:
+def quarantine(fitness: dict, threshold: int = 0, dry_run: bool = True,
+               max_per_run: int = 25) -> list[dict]:
     """Move zero-signal skills to quarantine (reversible, not deleted).
 
-    A skill is quarantined when fitness <= threshold AND usage == 0 AND it
-    has no active cron job. Quarantine dir keeps them out of the population
-    scan while remaining fully recoverable via --rollback.
+    A skill is quarantined when fitness < threshold AND usage == 0 AND it
+    has no active cron job. The comparison is strictly below, because a score
+    of exactly 0 means "no measured contribution", not "measured and unfit" -
+    most of the population sits there by definition once only achievements are
+    credited. Only a negative score is a verdict. Quarantine dir keeps them out
+    of the population scan while remaining recoverable via --rollback.
     """
     import shutil
     protected = _cron_referenced_skills()
     q_dir = DARWIN_DIR / "quarantine"
     q_dir.mkdir(parents=True, exist_ok=True)
     moved = []
-    for name, s in fitness.items():
-        if s["fitness"] > threshold or s["usage"] > 0:
+    # Worst first, and bounded per run. Measured 2026-12-25: the honest formula
+    # leaves 150 skills negative (127 dead references, 7 failing checks, the
+    # rest cron failures). Draining all of them in a single autopilot tick is a
+    # formula change emptying the library, not a selection - the backlog is
+    # worked off across runs and every move stays reversible via --rollback.
+    ranked = sorted(fitness.items(), key=lambda kv: kv[1].get("fitness", 0))
+    for name, s in ranked:
+        if len(moved) >= max_per_run:
+            break
+        if s["fitness"] >= threshold or s["usage"] > 0:
             continue
         # fitness <= 0 has two very different causes: measured and failed, or
         # never measured at all. Only the first is a verdict. Before the
@@ -663,6 +675,14 @@ def quarantine(fitness: dict, threshold: int = 0, dry_run: bool = True) -> list[
         # untouched skills into quarantine at once. Unknowns are not unfit -
         # they belong in the probe queue, not the graveyard.
         if not s.get("measured", True):
+            continue
+        # A dead reference is a repair order, not a death sentence: probe=0.0
+        # means a path named in the SKILL.md no longer resolves, which is often
+        # a renamed file in an otherwise sound skill (127 such skills measured
+        # 2026-12-25). It costs rank (-5) but does not by itself move a skill
+        # out of the library. Only a defect the skill itself declares - its own
+        # check failing, or a cron job of it failing - convicts.
+        if not s.get("defect", s.get("fitness", 0) < 0):
             continue
         if name in protected:
             continue  # skill referenced by a job -> never quarantine blindly
@@ -1907,11 +1927,7 @@ def compute_fitness() -> dict:
         health_entry = cron_status.get(name)
         probe_entry = probe_scores.get(name)
         verify_entry = verify_scores.get(name)
-        health = 5 if health_entry == "ok" else 0
-        probe = float(probe_entry.get("score", 0.0)) * 5 if isinstance(
-            probe_entry, dict) else 0.0
-        verify = float(verify_entry.get("score", 0.0)) * 3 if isinstance(
-            verify_entry, dict) else 0.0
+        health = 1 if health_entry == "ok" else 0
         try:
             age_days = (NOW - datetime.fromtimestamp(
                 skill_md.stat().st_mtime, tz=timezone.utc)).days
@@ -1942,12 +1958,31 @@ def compute_fitness() -> dict:
         # Fitness is CREDIT only: what this skill measurably contributed.
         # Age and declared structure are recorded above but never scored, so a
         # skill nobody touched cannot outrank one that demonstrably worked.
+        # A term may only ADD credit when it states an achievement. probe=1.0
+        # ("the files I name exist") and health=ok ("none of my cron jobs
+        # fails") are the ABSENCE of a defect - 1441/1598 skills score probe
+        # 1.0 and 1576/1598 are never measured by verify at all - so they can
+        # subtract but never add. verify is the one outcome term that states an
+        # achievement (the skill's own declared check passes); a declared check
+        # that FAILS is a measured defect. Measured live 2026-12-25 before the
+        # change: 1598/1598 skills > 0, 35 used, unused median 12.3 - the 1441
+        # intact-but-unused skills collected a positive score for existing.
+        probe_score = float(probe_entry.get("score", 0.0)) if isinstance(
+            probe_entry, dict) else None
+        verify_passed = verify_entry.get("passed") if isinstance(
+            verify_entry, dict) else None
+        verify_bonus = 5 if verify_passed is True else 0
+        verify_defect = 3 if verify_passed is False else 0
+        probe_defect = 5 if probe_score == 0.0 else 0
+        health_defect = 5 if health_entry not in (None, "ok") else 0
+
         fitness = round(
             usage * 1
-            + health
-            + probe
-            + verify
             + mutation_bonus
+            + verify_bonus
+            - verify_defect
+            - probe_defect
+            - health_defect
         , 2)
 
         scores[name] = {
@@ -1955,6 +1990,9 @@ def compute_fitness() -> dict:
             "usage": usage,
             "health": health,
             "measured": measured,
+            "defect": bool(verify_defect or health_defect),
+            "verify_failed": verify_passed is False,
+            "health_failed": health_entry not in (None, "ok"),
             "structure": structure,
             "age_penalty": round(age_penalty, 2),
             "age_days": age_days,
