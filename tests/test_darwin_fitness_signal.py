@@ -73,21 +73,49 @@ def test_declared_structure_is_recorded_but_not_credited(sandbox):
     assert s["fitness"] == 0
 
 
-def test_measured_probe_earns_credit(sandbox):
+def test_a_passing_probe_earns_no_credit(sandbox):
+    """probe=1.0 means "the files I name exist" - the absence of a defect.
+
+    Measured live 2026-12-25: 1441 of 1598 skills score exactly 1.0 on the
+    probe. A term every member passes cannot pay a member for passing it.
+    """
     _write(darwin.PROBE_FILE, {"skills": {"probed": {"score": 1.0}}})
-    _write(darwin.VERIFY_FILE, {"skills": {"verified": {"score": 1.0}}})
     fit = darwin.compute_fitness()
     assert fit["probed"]["measured"] is True
-    assert fit["probed"]["fitness"] == 5
-    assert fit["verified"]["fitness"] == 3
+    assert fit["probed"]["fitness"] == 0
+
+
+def test_a_passing_declared_check_earns_credit(sandbox):
+    """verify passed=True is an achievement: the skill's own check ran green."""
+    _write(darwin.VERIFY_FILE, {"skills": {"verified": {"passed": True}}})
+    fit = darwin.compute_fitness()
+    assert fit["verified"]["measured"] is True
+    assert fit["verified"]["fitness"] == 5
     # a measured neighbour must not lift an unmeasured one
     assert fit["dead-skill"]["fitness"] == 0
+
+
+def test_a_failing_declared_check_costs_fitness(sandbox):
+    _write(darwin.VERIFY_FILE, {"skills": {"failed": {"passed": False}}})
+    fit = darwin.compute_fitness()
+    assert fit["failed"]["fitness"] == -3
+    moved = darwin.quarantine(fit, threshold=0, dry_run=True)
+    assert [m["skill"] for m in moved] == ["failed"]
+
+
+def test_an_undeclared_check_is_not_a_failure(sandbox):
+    """passed=None (nothing declared) must neither pay nor punish."""
+    _write(darwin.VERIFY_FILE, {"skills": {"probed": {"passed": None,
+                                                     "score": 1.0}}})
+    fit = darwin.compute_fitness()
+    assert fit["probed"]["fitness"] == 0
+    assert darwin.quarantine(fit, threshold=0, dry_run=True) == []
 
 
 def test_failed_probe_is_measurable_and_quarantinable(sandbox):
     _write(darwin.PROBE_FILE, {"skills": {"failed": {"score": 0.0}}})
     fit = darwin.compute_fitness()
-    assert fit["failed"]["fitness"] == 0
+    assert fit["failed"]["fitness"] == -5
     assert fit["failed"]["measured"] is True
     moved = darwin.quarantine(fit, threshold=0, dry_run=True)
     assert [m["skill"] for m in moved] == ["failed"]
@@ -114,3 +142,17 @@ def test_trend_ignores_snapshots_from_an_older_formula(tmp_path, monkeypatch):
     t = darwin.fitness_trend()
     assert t["skills"]["dead-skill"]["trend"] == "flat"
     assert t["population_delta"] == 0
+
+def test_quarantine_is_bounded_per_run(sandbox):
+    """A formula change must not drain the library in one autopilot tick."""
+    names = []
+    for i in range(30):
+        d = sandbox / f"dead-{i:02d}"
+        d.mkdir()
+        (d / "SKILL.md").write_text("# dead\n", encoding="utf-8")
+        names.append(d.name)
+    _write(darwin.PROBE_FILE, {"skills": {n: {"score": 0.0} for n in names}})
+    fit = darwin.compute_fitness()
+    assert all(fit[n]["fitness"] == -5 for n in names)
+    moved = darwin.quarantine(fit, threshold=0, dry_run=True, max_per_run=25)
+    assert len(moved) == 25
