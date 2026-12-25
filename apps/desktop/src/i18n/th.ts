@@ -994,7 +994,7 @@ export const th = defineLocale({
       failedSelectCapability: provider => `ตั้งค่า ${provider} ไม่สำเร็จ`,
       loadingModels: 'กำลังโหลดแค็ตตาล็อกโมเดล...',
       modelSectionTitle: 'โมเดล',
-      modelCount: count => `${count} โมเดล ${count === 1 ? 'โมเดล' : 'โมเดล'}`,
+      modelCount: count => `${count} ${count === 1 ? 'โมเดล' : 'โมเดล'}`,
       modelInUse: 'กำลังใช้งาน',
       modelDefault: 'ค่าเริ่มต้น',
       modelInactiveHint: 'เลือกแบ็กเอนด์นี้ก่อนเพื่อเปลี่ยนโมเดล',
@@ -2605,8 +2605,7 @@ export const th = defineLocale({
     availableBodyNoChangelog: 'เวอร์ชันใหม่พร้อมแล้ว ไม่มีบันทึกประจำรุ่นสำหรับการติดตั้งประเภทนี้',
     updateNow: 'อัปเดตตอนนี้',
     maybeLater: 'ไว้ทีหลัง',
-    moreChanges: count =>
-      `+ รวมการเปลี่ยนแปลงเพิ่มอีก ${count} รายการ ${count === 1 ? 'การเปลี่ยนแปลง' : 'การเปลี่ยนแปลง'}.`,
+    moreChanges: count => `+ รวมการเปลี่ยนแปลงเพิ่มอีก ${count} รายการ.`,
     manualTitle: 'อัปเดตจากเทอร์มินัลของคุณ',
     manualBody: 'คุณติดตั้ง OpenAmer จากบรรทัดคำสั่ง การอัปเดตจึงทำจากที่นั่นด้วย วางสิ่งนี้ในเทอร์มินัลของคุณ:',
     manualPickedUp: 'OpenAmer จะใช้เวอร์ชันใหม่เมื่อคุณเปิดแอปครั้งถัดไป',
