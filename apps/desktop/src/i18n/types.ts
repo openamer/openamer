@@ -1814,6 +1814,34 @@ export interface Translations {
     snippetsTitle: string
     snippetsDesc: string
     snippets: Record<string, { label: string; description: string; text: string }>
+    promptLab: {
+      title: string
+      description: string
+      searchPlaceholder: string
+      saved: string
+      savedEmpty: string
+      topicsTitle: string
+      topics: Record<string, string>
+      prompts: Record<string, { title: string; body: string }>
+      showLess: string
+      showMore: string
+      filterAll: string
+      filterCore: string
+      filterOwn: string
+      empty: string
+      emptyHint: string
+      newPrompt: string
+      newPromptTitle: string
+      newPromptBody: string
+      savePrompt: string
+      cancelPrompt: string
+      bookmark: string
+      unsavePrompt: string
+      removePrompt: string
+      suggestedByCore: string
+      createdByYou: string
+      insertHint: string
+    }
     dropFiles: string
     dropSession: string
   }
