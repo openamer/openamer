@@ -2061,7 +2061,297 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     previewLabel: label => `Horudhac ${label}`,
     couldNotPreview: label => `Lama horudhaci karin ${label}`,
     removeAttachment: label => `Ka saar ${label}`,
-    url: 'URL…'
+    url: 'URL…',
+    promptLab: {
+      title: 'Shaybaarka tilmaamaha',
+      description: 'Raadi, baadh mawduuca, ama keydi tilmaamahaaga.',
+      searchPlaceholder: 'Raadi tilmaamo',
+      saved: 'Tilmaamo la keydiyay',
+      savedEmpty: 'Weli ma jiraan tilmaamo la keydiyay',
+      topicsTitle: 'Mawduucyo',
+      showLess: 'Muuji wax yar',
+      showMore: 'Muuji wax badan',
+      filterAll: 'Dhammaan',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Kayga',
+      empty: 'Ma jiro tilmaam u dhigma',
+      emptyHint: 'Dooro mawduuc kale ama nadiifi raadinta.',
+      newPrompt: 'Tilmaam cusub',
+      newPromptTitle: 'Cinwaan',
+      newPromptBody: 'Qoraalka tilmaamka oo leh [meelo bannaan]',
+      savePrompt: 'Keydi tilmaamka',
+      cancelPrompt: 'Jooji',
+      bookmark: 'Calaamadee tilmaamka',
+      unsavePrompt: 'Ka saar calaamadda',
+      removePrompt: 'Tirtir tilmaamka',
+      suggestedByCore: 'Waxaa soo jeediyay OpenAmer',
+      createdByYou: 'Adigaa abuuray',
+      insertHint: 'tilmaam la doorto wuxuu geliyaa sanduuqa qoraalka',
+      topics: {
+        analyze: 'Falanqee',
+        ask: 'Weydii',
+        assist: 'Caawi',
+        followUp: 'Raaco',
+        code: 'Kood',
+        create: 'Samee',
+        edit: 'Hagaaji',
+        learn: 'Baro',
+        optimize: 'Wanaaji',
+        personalize: 'U shaqee',
+        prepare: 'Diyaar',
+        troubleshoot: 'Xal dhibi'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Isbarbardhig falanqaynta AI-ka iyo falanqaynta gacanta ee [purpose]: xoogagga, dhibco aan la arki karin, iyo habka guu wanaagsan ee xaalad kasta.',
+          title: 'Isbarbardhig AI-ka iyo falanqaynta gacanta'
+        },
+        'compare-options': {
+          body: 'Liis faafo iyo faafo dhexe ee [Option A] iyo [Option B] ee [project] isku xigaan criteria, kadibna kula talin mid mid oo sababta la sheegay.',
+          title: 'Miisaan doorashooyinka A iyo B'
+        },
+        'compare-history': {
+          body: 'Isbarbardhig sida [projects or approaches] u uu yimid muddada [time range] oo soo saar casharka hadda ee weli khuseeya.',
+          title: 'Isbarbardhig waxqabadkii hore'
+        },
+        'summarize-differences': {
+          body: 'Soo koobid farqiga muhiim ee [tool 1] iyo [tool 2] ee [use case] miis ah: awood, kharasho, shaqo, khatar.',
+          title: 'Soo koobid farqiga qalabka'
+        },
+        'root-cause': {
+          body: 'Falanqey [symptom] oo ka sooco sababta asaalka ah iyo cawaaqibka. Hypothesis kasta, magacaab hubinta joojinta uu ka burin lahaa.',
+          title: 'Ka sooco sababta iyo astaanta'
+        },
+        'measure-claim': {
+          body: 'Waxaan sheegay [claim]. Qeex cabbirka saxda ah ee doodi la xaqiijin ama loo been-deeyo, kadibna samee oo sheeg tiro.',
+          title: 'Cabbir ka dhig claim'
+        },
+        'clarify-scope': {
+          body: "Ka horree dhammaan [task], i weydii shan su'aalood oo jawaabtoodu ugu dhaqso badan uu beddeliyo qaab dhismeedka.",
+          title: 'Caddayn ka hor dhismeedka'
+        },
+        'challenge-assumptions': {
+          body: 'Liis suurtiigin dhammaan eel-sheegimista qorshahaan wuxuu ka qaado [area]. Calaamadi kuwa la xaqiijiyay iyo kuwa aan la malayn.',
+          title: 'Muuji eel-sheegimista qarsoon'
+        },
+        'whats-missing': {
+          body: 'Maxaa ma uusan qaadan si loo yidhaado [goal] waa dhammaatay? Magacaab nuqullooyinka cad, imtixaannada, dukumiintiga iyo fududaynta khaladka si gooni gooni ah.',
+          title: 'Maxaa hadda weli ma uusan qaadan'
+        },
+        'decision-record': {
+          body: "Qor diiwaan gaaban oo go'aanka [decision]: xaaladda, doorashooyinka la tixraacay, doorashada, cawaaqibaha, iyo waxa ka beddeli doona.",
+          title: "Qor diiwaan go'aan"
+        },
+        'second-opinion': {
+          body: 'U ekaal dib u eegis qarsoon oo [plan or code]. Halkee aad malayn laagaa inuu markii hore u jabi doono, oo waa tay ah ilaalinada ugu jaban?',
+          title: 'Hel fikrad labaad'
+        },
+        'plan-my-day': {
+          body: 'Kala sooji shaqada oo weli qoran mashruccan saar muuqda, oo ka dooro saddexda shay ee aan maanta wataanno, sabab kasta.',
+          title: 'Qorsheey maalintay'
+        },
+        'summarize-thread': {
+          body: "Soo koob wada hadalkan: go'aammada la sameeyay, su'aalooyinka weli qoran, iyo waxa xiga. Ka kooban 150 eray.",
+          title: 'Soo koob wada silsayda'
+        },
+        'draft-reply': {
+          body: 'Qor jawaab [message] oo ku qoran codkay: gaaban, xaqiiqo ku salaysan, oo aan wax la sheegin. Magacaab shayga aan weli ka baahan yahay.',
+          title: 'Qor jawaab'
+        },
+        checklist: {
+          body: "U beddel [goal] liis hubo oo kala horreysan, oo kasta ha lagu xaqiijiyay, si aan waxba loo sheegi karin dhammaan iyadoo cad la'aan.",
+          title: 'U beddel tani liis hubo'
+        },
+        'meeting-notes': {
+          body: "U beddel qoraalladani shaqooyin leh mas'uul iyo talla-tad, kadibna liis garee waxa weli aan go'aan la gaarin.",
+          title: 'Qoraallada u beddel shaqooyin'
+        },
+        'resume-work': {
+          body: 'Akhriso xaaladda hadda ee mashruccan, oo si sax ah u sheeg halka aan ku joojey, waxa la xaqiijiyay, iyo talla-tadka xiga ee keliya.',
+          title: 'Sii wad halka aan ku joojey'
+        },
+        'find-open-todos': {
+          body: 'Raadi mashruccan TODO, FIXME iyo koodh dhalf-dhammaan, kadibna kala sooji x riskhadda haddaan la xageeyo.',
+          title: 'Hel dhammaan oo qabteen'
+        },
+        'recap-session': {
+          body: 'Soo koob kii halkii uu dabacay [topic]: waxa ku beddelmay diskhiga, waxa kaliya lagu sheegay, iyo waxa weli u baahan yahay cad.',
+          title: 'Soo koob kii halkii uu dabacay'
+        },
+        'catch-up-changes': {
+          body: 'I tusi waxa ku beddelmay repo-kan tan iyo [date or commit], oo kala sooji isbeddelka dabeecadda iyo dib-u-habaynta iyo qaabaynta.',
+          title: 'Ku soo dhawaada isbeddellada'
+        },
+        'restore-context': {
+          body: 'Dib u dhis macnaha aan u leeyahay [task] ka kaydka iyo qoraalada: waxa ay qabataa, sida loo tijaabiyo, iyo meesha caadi ahaan jabto',
+          title: 'Soo celi macnaha aan u leeyahay'
+        },
+        'code-review': {
+          body: 'Dib u eeg isbeddelka hadda ee ku saabsan dib u dhac, kiisaska geeska ee la dhigay iyo tijaabooyinka la waayay. Warbixi natiijooyinka iyadoo la kala saarayo heerka halista, oo leh faylka iyo khadka',
+          title: 'Dib u eeg koodhka'
+        },
+        'implementation-plan': {
+          body: 'Qor qorshe gaaban oo hirgelin ah ka hor inta aan la taaban koodhka: faylasha, nidaamka isbeddellada, khataraha, iyo sida loo xaqiijiyo tallaabo kasta',
+          title: 'Qorshaha hirgelinta'
+        },
+        'explain-this': {
+          body: 'Sharax sida ay u shaqeyso oo ii tus faylasha muhiimka ah: dhibcaha galka, socodka xogta, iyo qaybta aan muuqan',
+          title: 'Sharax koodhkan'
+        },
+        'write-tests': {
+          body: 'Qor tijaabooyinka isbeddelkan ka maqan, oo ay ku jiraan mid ka fashilma ka hor hagaajinta. Ku socodsii oo muuji natiijada',
+          title: 'Qor tijaabooyinka maqan'
+        },
+        'find-bug': {
+          body: 'Ogow sababta [symptom] ay dhacdo. Samee hal fikrad hal mar, caddee ama jooji iyada oo la cabbirayo, oo kaliya markaas beddel koodhka',
+          title: 'Ogow ciladda'
+        },
+        'tighten-diff': {
+          body: 'Yaree isbeddelkan ilaa farqiga ugu yar ee xalliya dhibaatada. Liiska waxa aad ka tagi lahayd iyo sababta',
+          title: 'Ka dhig farqiga yar'
+        },
+        'scaffold-feature': {
+          body: 'Samee qaab dhismeedka [feature] dhammaad ilaa dhammaad: qaabka xogta, dhibcaha galka, tijaabooyinka iyo dukumiintiyada. Magacaabi dhammaan faylasha aad abuurto',
+          title: 'Samee qaab dhismeedka astaanta'
+        },
+        'write-readme': {
+          body: 'Qor README mashruucan: waxa uu qabtaa, sida loo socodsiiyo, sida loo xaqiijiyo inuu shaqeynayo, iyo xadidaadaha la yaqaan',
+          title: 'Qor README'
+        },
+        'api-endpoint': {
+          body: 'Ku dar dhammaan [resource]: waddada, xaqiijinta, kiisaska qaladka iyo tijaabo hal kiis kasta. Raac qaababka jira',
+          title: 'Ku dar dhammaan'
+        },
+        'ui-component': {
+          body: 'Dhiso [component] adigoo adeegsanaya aasaasiga jira: xaaladaha soo dejinta, madhan, qalad iyo buuxa, iyo sidoo kale gelitaanka keyboard',
+          title: 'Dhiso qayb UI'
+        },
+        'sample-data': {
+          body: 'Abuur xog muunad dhab ah oo loogu talagalay [entity]: 20 saf oo muujinaya kiisaska geeska UI-ga ay tahay inay ka gudubto',
+          title: 'Abuur xog muunad'
+        },
+        'rename-across': {
+          body: 'Magacaw [old name] ugu beddesho [new name] meel kasta oo la isticmaalo, oo ay ku jiraan tijaabooyinka, dukumiintiga iyo qaabaynta. Tus liiska ka hor waxa hagaajinta.',
+          title: 'Magacaw codebase-ka guud'
+        },
+        'extract-function': {
+          body: 'Soo qaado [block] oo ka samee hal shay oo magac leh oo leh tijaabo. Dhaqan ka mid ah ka horreynto, oo sheeg sababta magacu sax yahay.',
+          title: 'Soo qaado shay'
+        },
+        'migrate-api': {
+          body: 'U beddesho [call site] [new API]. Liis garee farq kasta oo dhaqan ku jira oo tijaabo kasta oo si dabacan ugu qaado.',
+          title: 'U beddesho API-ga cusub'
+        },
+        'update-deps': {
+          body: 'Cusubeyso [dependency] nooca ugu dambeeyay ee la barbardhigo, samee hubinta, oo sheeg waxa jabay oo ku dar diff-ka wax ka hagaajiyay.',
+          title: 'Cusubeyso xiriirrada'
+        },
+        'format-pass': {
+          body: 'Samee qaabaynta [path] oo ka samee commit gaar ah si waxa xiga ee dhab ahaan la fikri karo. In ka dhiganayn in diff-ku qaabayn kaliya yahay.',
+          title: 'Mar qaabayn oo kaliya'
+        },
+        'tour-codebase': {
+          body: 'I sii daawooyin akhrinta codebase-kan: shan fayl oo muhiimadda u sharxaya, si sax ah u kala hor mar, mid walbaaba hal weedh.',
+          title: 'Daawo codebase-ka'
+        },
+        'teach-concept': {
+          body: 'I baro [concept] adigoo ka bilaabmaya waxa aad hore u taqaan [related thing], oo leh hal tusaale oo la shaqeeyay iyo hal khiyaano.',
+          title: 'I baro fikradda'
+        },
+        'trace-dataflow': {
+          body: 'Raadi [value] halka uu nasha system-ka ka galiyo ilaa halka loo keydiyo oo la render-gareeyo. Magacaw talla kasta oo fayl iyo shay.',
+          title: 'Raadi socodka xogta'
+        },
+        'quiz-me': {
+          body: "I su'aalo [topic] oo leh shan su'aal oo sii adag u eg, kadibna sharax su'aalaha aan ka qaadan.",
+          title: "I su'aalo"
+        },
+        'reading-list': {
+          body: 'I sii liis akhrin oo gaaban oo [topic] ku saabsan: marka hore ilo hore, mid walbaaba waxa uu jawaabo iyo waxa uusan jawaabin.',
+          title: 'Samee liis akhrin'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] oo magacaw saddexda kharashka ugu sarreeya oo tirooyin la socodsiyo. Waxba ha beddelin ilaa cabbirku la celiyo.',
+          title: 'Profile waddada xiga'
+        },
+        'reduce-tokens': {
+          body: 'Hoosee kharashka token-ka ee [prompt or request] boqolkiiba halkii uu yahay iyada oo aan qaybaha jawaabta beddelayaa la lumin. Tus hore iyo dib.',
+          title: 'Hoosee kharashka token-ka'
+        },
+        'cache-plan': {
+          body: 'Qaabayn cache-ka [call]: furaha, invalid-ka, khatarta xogta duugoobaysa iyo tijaabada oo muujinaysa in akhrin duugoobaysi uusan dhici karin.',
+          title: 'Ku dar kayd'
+        },
+        'query-tuning': {
+          body: 'Ka dhig [query] mid degdeg ah oo tus qorshaha ka hor iyo ka dib. Haddii qorshuhu aanu isbeddelin, sheeg sidaas oo jooji.',
+          title: 'Hagaaji query-ga'
+        },
+        'bundle-size': {
+          body: 'Sharax waxa [bundle] u kordhiyay [size] oo ka saar iyada oo aan hab-dhaqanku isbeddelin. Caddee farqiga cabbirka.',
+          title: 'Yaree bundle-ka'
+        },
+        'set-tone': {
+          body: 'Laga bilaabo hadda u jawaab [tone, tusaale: qallafsan oo gaaban]. Koodhka iyo commit-yada ku hay Ingiriisi.',
+          title: 'Deji tonka'
+        },
+        'set-format': {
+          body: 'Jawaab natiijada marka hore, kadibna ugu badnaan saddex sadar oo taageero ah. Hordhac ma jiro, dhammaadkana soo koobid ma jiro.',
+          title: 'Deji qaabka jawaabta'
+        },
+        'define-boundaries': {
+          body: 'Xusuuso sharciyadan mashruucan: had iyo jeer [do this], marnaba [do that]. Ku dhaqan iyaga adigoon mar kale weydiin.',
+          title: 'Qeex waxa la sameeyo iyo waxa aan la samayn'
+        },
+        'remember-context': {
+          body: 'Kaydi tan sida xog taagan oo waara: [fact]. Isticmaal fadhiyada mustaqbalka adigoon weydiin.',
+          title: 'Xusuuso xogtan'
+        },
+        'explain-my-style': {
+          body: 'Akhri fariimahaygii ugu dambeeyay oo ku sharax qaabkayga shaqo shan qodob, kadibna ii sheeg waxa aad beddelan lahayd si aad ula jaanqaaddo.',
+          title: 'Akhri qaabkayga'
+        },
+        'release-checklist': {
+          body: 'Qor liiska hubinta sii-deynta [version]: waxa la hubiyay, waxa la dirayo, waxa la shaacinayo, iyo waxa kiciya dib-u-celinta.',
+          title: 'Liiska hubinta sii-deynta'
+        },
+        'migration-plan': {
+          body: 'Qor qorshaha guuritaanka [change]: nidaamka tallaabooyinka, waxa laba jeer si ammaan ah u socda, iyo sida loo hubiyo marxalad kasta.',
+          title: 'Qorshaha guuritaanka'
+        },
+        'test-plan': {
+          body: 'Qor qorshaha imtixaanka [feature]: kiisaska muhiimka ah, hal imtixaan mid kasta, iyo kaas aad marka hore qori lahayd.',
+          title: 'Qorshaha imtixaanka'
+        },
+        'risk-register': {
+          body: 'Tax khataraha [plan] iyada oo la muujinayo suurtagalnimada, saameynta iyo calaamadda hore ee ugu jaban mid kasta.',
+          title: 'Diiwaanka khatarta'
+        },
+        'rollback-plan': {
+          body: 'Qor qorshaha dib-u-celinta [change]: tallaabooyinka saxda ah ee dib loogu noqdo, xogta ay tahay in la ilaaliyo, iyo sida loo caddeeyo in dib-u-celintu shaqeysay.',
+          title: 'Qorshaha dib-u-celinta'
+        },
+        'debug-repro': {
+          body: 'Dhis dib-u-soo-saarka ugu yar ee [bug] oo muuji inuu fashilmayo. Wax hagaajin ah ha sameeyin ilaa dib-u-soo-saarku kalsoonaan leh yahay.',
+          title: 'Dhis dib-u-soo-saar'
+        },
+        'read-stacktrace': {
+          body: 'Akhri raad-raaca stack-kan, magacow fareemka ugu horreeya ee naga mid ah, oo sheeg xaaladda koodku ku jiray bartaas.',
+          title: 'Akhri raad-raaca stack-ka'
+        },
+        'flaky-test': {
+          body: 'Baadh sababta [test] u tahay mid aan degganayn: ma wakhti baa, xaalad la wadaagaa, mise deegaan? Soo bandhig caddaynta, ka dib hagaaji sababta.',
+          title: 'Xakamee tijaabin aan degganayn'
+        },
+        'env-diff': {
+          body: 'Isbarbardhig deegaanka [thing] ku shaqeeyo iyo kan uu ku fashilmo: noocyada, waddooyinka, doorsoomayaasha deegaanka, ogolaanshaha.',
+          title: 'Isbarbardhig deegaannada'
+        },
+        'recover-state': {
+          body: "Xaaladdan waa jaban: [symptom]. Go'aanso waxa weli sugan, kaydi, ka dibna ku hagaaji hal tallaabo oo la xaqiijin karo markiiba.",
+          title: 'Soo kabaac xaalad jaban'
+        }
+      }
+    }
   },
   updates: {
     applyStatus: {

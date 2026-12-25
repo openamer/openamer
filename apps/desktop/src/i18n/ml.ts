@@ -467,7 +467,7 @@ export const ml = defineLocale({
       sshOpenAmerPathTitle: 'OpenAmer പാത്ത് (ഓപ്ഷണൽ)',
       sshOpenAmerPathDesc: 'റിമോട്ട് openamer ബൈനറിയുടെ പൂർണ്ണ പാത്ത്. ശൂന്യമായി വിട്ടാൽ = ഓട്ടോ-ഡിറ്റക്റ്റ്.',
       sshOpenAmerPathPlaceholder: 'ഓട്ടോ-ഡിറ്റക്റ്റ്',
-      sshTestConnection: 'SSH சோதி',
+      sshTestConnection: 'Test SSH',
       sshConnect: 'இணை',
       sshButtonsHint: 'സേവ് ചെയ്താൽ അടുത്ത തവണ ലോഞ്ച് ചെയ്യുമ്പോൾ ബാധകമാകും. Connect ഇപ്പോൾ തന്നെ പുനഃബന്ധിപ്പിക്കും.',
       sshReachable: (host, platform) => `ലഭ്യമാണ്: ${host} (${platform}) — OpenAmer കണ്ടെത്തി`,
@@ -671,7 +671,7 @@ export const ml = defineLocale({
     keys: {
       loading: 'API കീകളും ക്രെഡൻഷ്യലുകളും ലോഡ് ചെയ്യുന്നു...',
       failedLoad: 'API കീകൾ ലോഡ് ചെയ്യാൻ പരാജയപ്പെട്ടു',
-      empty: 'ഈ വിഭാഗത്തിൽ ഇതുവരെ ഒന്നും കോൺഫითർ ചെയ്തിട്ടില്ല.'
+      empty: 'Nothing configured in this category yet.'
     },
     mcp: {
       loading: 'MCP സെർവറുകൾ ലോഡ് ചെയ്യുന്നു...',
@@ -1363,7 +1363,7 @@ export const ml = defineLocale({
         followUp: 'പിന്നീട് ചോദിക്കുക',
         code: 'കോഡ്',
         create: 'സൃഷ്ടിക്കുക',
-        edit: 'Edit',
+        edit: 'തിരുത്തുക',
         learn: 'ഓളം കേൾക്കുക',
         optimize: 'ഓപ്റ്റിമൈസ്',
         personalize: 'വ്യക്തിഗതീകരിക്കുക',
@@ -1377,7 +1377,7 @@ export const ml = defineLocale({
         },
         'compare-options': {
           body: '[Option A] and [Option B] [project] എതിരേ [ക്രീറ്റീരിയ] അടിസ്ഥാനമാക്കി പ്രോസും കോൺസും പട്ടികപ്പെടുത്തി, അതിനുശേഷം ഏതെങ്കിലും ഒരു പ്രോഫ recommender one with the reason.',
-          title: 'Weigh options A and B'
+          title: 'A, B ഓപ്ഷനുകൾ തൂക്കിനോക്കുക'
         },
         'compare-history': {
           body: '[projects or approaches] [time range] മുൻപ് നടന്ന പ്രവർത്തനങ്ങൾ എങ്ങനെ താരതമ്യം ചെയ്യുകയും ഇപ്പോഴും പ്രയോഗിക്കാവുന്ന പാഠങ്ങൾ ഏറ്റെടുക്കുക',
@@ -1392,7 +1392,7 @@ export const ml = defineLocale({
           title: 'ലക്ഷണം ലക്ഷണമേയും വിഭജിക്കുക'
         },
         'measure-claim': {
-          body: '[claim] എന്റെ കേൾക്കൽ. അത് തെളിയിക്കും അല്ലെങ്കിൽ തെളിയില്ലെന്ന് പ്രൂഫ് ചെയ്യാൻ ഏറ്റവും വ്യക്തമായ đoاس്ചൻ എന്ന് നിർവചിക്കുക, അത് നടത്തി, ഫലം റിപ്പോർട്ട് ചെയ്യുക',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'കേൾക്കൽ മേറ്റർ മാറ്റം'
         },
         'clarify-scope': {
@@ -2295,9 +2295,9 @@ export const ml = defineLocale({
     },
     deliveryLabels: {
       local: 'ഈ ഡെസ്ക്ടോപ്പ്',
-      telegram: 'ടെലിഗ്രാം',
-      discord: 'ഡിസ്കോർഡ്',
-      slack: 'സ്ലാക്ക്',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'ഇമെയിൽ'
     },
     scheduleLabels: {

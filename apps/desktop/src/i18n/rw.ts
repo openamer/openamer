@@ -2254,7 +2254,297 @@ Ireke icuze kugira ngo ugume ${mode} isanzwe.`,
     attachments: count => `${count} umugereka${count === 1 ? '' : 's'}`,
     previewLabel: label => `Reba mbere ${label}`,
     couldNotPreview: label => `Ntibyashobotse kureba mbere ${label}`,
-    removeAttachment: label => `Kuraho ${label}`
+    removeAttachment: label => `Kuraho ${label}`,
+    promptLab: {
+      title: "Laboratori y'ibibazo",
+      description: 'Shakisha, urebe hakurikijwe iganiro, cyangwa ubike ibibazo byawe.',
+      searchPlaceholder: 'Shakisha ibibazo',
+      saved: 'Ibibazo byabitswe',
+      savedEmpty: 'Nta bibibazo byabitswe kugeza ubu',
+      topicsTitle: 'Ibiganiro',
+      showLess: 'Garagaza mike',
+      showMore: 'Garagaza byinshi',
+      filterAll: 'Byose',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Byanjye',
+      empty: 'Nta ikibazo gihuye',
+      emptyHint: 'Hitamo ikindi giganiro cyangwa ubure ubushakushatsi.',
+      newPrompt: 'Ikibazo gishya',
+      newPromptTitle: 'Umutitwe',
+      newPromptBody: "Umwandiko w'ikibazo ufite [imyakahe]",
+      savePrompt: 'Bika ikibazo',
+      cancelPrompt: 'Hagarika',
+      bookmark: 'Shyira ikibazo mu kiganza',
+      unsavePrompt: 'Kuramo mu kiganza',
+      removePrompt: 'Futa ikibazo',
+      suggestedByCore: 'Byasuggestiwe na OpenAmer',
+      createdByYou: 'Byakozwe na wowe',
+      insertHint: 'Kuhitamo ikibazo kugira ngo gishyirwe mu mwandikora',
+      topics: {
+        analyze: 'Isesengura',
+        ask: 'Baza',
+        assist: 'Gufasha',
+        followUp: 'Kurikira',
+        code: 'Kwandika',
+        create: 'Kubungoza',
+        edit: 'Guhindura',
+        learn: 'Kwiga',
+        optimize: 'Kunoza',
+        personalize: 'Guhindura ku buryo bwanjye',
+        prepare: 'Gutegura',
+        troubleshoot: 'Gutatanya ibibazo'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: "Compareza isesengura ryifasho AI n'isesengura ry'umugongo kuri [purpose]: ingufu, ibibazo bidatuwe, no uburyo butwaye ku buryo bw'akazu.",
+          title: "Compareza AI n'isesengura ry'umugongo"
+        },
+        'compare-options': {
+          body: "Sobanura inyunguranyiriro n'ibibi bya [Option A] na [Option B] ku [project] hakoreshejwe ibyifasho bimwe gusa, hanyuma umburagareza kimwe w'umwuka w'impamake.",
+          title: 'Gereranya ibitangwa A na B'
+        },
+        'compare-history': {
+          body: 'Compareza uko [projects or approaches] byari bikoranye mu [time range] hanyuma ukure am lessons zikoreshwa kandi.',
+          title: 'Compareza ibyari byashize'
+        },
+        'summarize-differences': {
+          body: "Mu ikigero, garagaza ibintu bitandukanye by'ingenzi hagati [tool 1] na [tool 2] kuri [use case]: ubushobozi, ikiguzi, ikigero gukora, ibyago.",
+          title: "Garagaza ibintu bitandukanye by'ibikoresho"
+        },
+        'root-cause': {
+          body: "Isesengura [symptom] usepararize urwego rw'umubarendanga n'ibikora ku buryo. Kuri buri hypothesis, withe icyo kugenzura gishobora guhakana.",
+          title: "Separaza urwego n'ikimenyetso"
+        },
+        'measure-claim': {
+          body: 'Utekereza kwa [claim] ni [claim]. Define igipimo nyakuri gishobora kugirango cyangwa gukubana, hanyuma ugishyire kandi wandike umubare.',
+          title: 'Hindura igitekerezo kigipimo'
+        },
+        'clarify-scope': {
+          body: "Mbere yo gushyira [task] mu bikorwa, baza ibibazo bitandatu by'amahumwe y'ibisobanuro byuzuye guhindura imyunguranyiriro.",
+          title: 'Sobanura mbere yo kubaka'
+        },
+        'challenge-assumptions': {
+          body: "Shyiramo ku rutonde rw'ibyo iki gahinga gishinja ku [area]. Shyira ibimweho ibyo byemezwe n'ibyo byaba impungenge.",
+          title: 'Eza ibisobanuro byihishe'
+        },
+        'whats-missing': {
+          body: 'Ni iki gisobanura hano kugira ngo [goal] yarangije? Tanga ibibazo mu bishinga, ibizamiso, ibinyamakuru no gucunga amakosa, ukayibandanya.',
+          title: 'Ni iki gisobanura kugezaho'
+        },
+        'decision-record': {
+          body: "Andika inyandiko y'icyemezo igufi ku [decision]: umusanzu, amahitamo yasharuganywe, icyemezo, ingaruka, n'icyakemura gishobora guhindura.",
+          title: "Andika inyandiko y'icyemezo"
+        },
+        'second-opinion': {
+          body: "Kora nk'umuharuzi w'ibibazo ku [plan or code]. Ni heho ubona ko byakemura mbere, kandi ni ubuhe bwirinzi bwa kaga bwakora?",
+          title: 'Shaka igitekerezo cya kabiri'
+        },
+        'plan-my-day': {
+          body: 'Tanga imirimo idataranzwe muri uyu mushinga ukurikijwe ingaruka, maze ushyire ibintu bitatu byakagera uyu munsi, buri kimwe gifite impamvu.',
+          title: 'Tegura umunsi wanjye'
+        },
+        'summarize-thread': {
+          body: "Finya iyi miganira: ibyemezwe, ibibazo bibigira igisobanuro, n'ibizabera. Uburyo munsi 150 ibisobanuro.",
+          title: 'Finya iyi nkoresho'
+        },
+        'draft-reply': {
+          body: 'Andika igisubizo ku [message] mu ndimi yanjye: igifshort, gikora, nta bujiji. Shyira ikintu kimwe gikigomba gukibona.',
+          title: 'Andika igisubizo'
+        },
+        checklist: {
+          body: "Hindura [goal] ubu ni ikigendegendo cy'ibintu, buri kimwe gifite igipimo cy'kugenzura, kugira ngo nta gintu cyashyirwa ku byarangiye ibiho.",
+          title: 'Hindura iki kuba ikigendegendo'
+        },
+        'meeting-notes': {
+          body: "Hindura aya makuru ibintu gukora, buri kimwe gifite nyir'ubugendereza n'igipimo gikurikira, hanyuma ushyire ku rutonde ibisobanura.",
+          title: 'Imakuru ibintu gukora'
+        },
+        'resume-work': {
+          body: "Soma imiterere y'ubu mushinga wandu ubu ubwire ukuri aho twahagarara, ibyo byemezwe, n'igipimo gikurikira kimwe.",
+          title: 'Komeza aho twahagarara'
+        },
+        'find-open-todos': {
+          body: "Shakisha muri uyu mushinga TODO, FIXME n'inzira za code zitaragare, hanyuma ubwite urwego rw'akaga.",
+          title: 'Shakisha ibintu bitagara'
+        },
+        'recap-session': {
+          body: "Subiriza ikiganiro cya nyuma kuri [topic]: ibyahindutse ku disiki, ibyo byari gusa byasubijwe, n'ibyo bigomba ikimenyetso.",
+          title: 'Subiriza ikiganiro cya nyuma'
+        },
+        'catch-up-changes': {
+          body: "Nyereka ibyahindutse muri uyu repo kuva [date or commit], ukayandika ibintu byahindutse imyitwarire, ibihinduriro by'uburyo bwo kwandika code, n'ihinduriro ry'inyandiko.",
+          title: 'Kureba impinduka'
+        },
+        'restore-context': {
+          body: "Ongera kubaka imiterere yanjye ya [task] ukoresheje repo n'ibika: icyo ikora, uko igeragezwa, n'aho ikunze kugira ibibazo.",
+          title: 'Subiza imiterere yanjye'
+        },
+        'code-review': {
+          body: "Sura impinduka zigeze hano urebe niba hari ibyari byakemutse bikongera kuboneka, ibyitwa edge cases byibagiwe, n'ibigeragezwa bibura. Tangiza raporo ukurikije uburemere bw'ikibazo, uvuga ifayiri n'umurongo.",
+          title: 'Gusuzuma kode'
+        },
+        'implementation-plan': {
+          body: "Andika gahunda ngufi y'uko bizashyirwa mu bikorwa mbere yo gukora kode: ifayiri, uruturukiro rw'impinduka, ibyago, n'uko intambwe imwe n'imwe izageragezwa.",
+          title: "Gahunda y'ishyirwa mu bikorwa"
+        },
+        'explain-this': {
+          body: "Sobanura uko ibi bikora unyereke ifayiri z'ingenzi: aho itangirira, uko amakuru atambuka, n'ibice bitoroshye gusobanukirwa.",
+          title: 'Sobanura iyi kode'
+        },
+        'write-tests': {
+          body: "Andika ibigeragezwa (tests) bibura muri iyi mpinduka, harimo n'icyo cyatsindwa mbere yo gukosora. Bishyire mu bikorwa unyereke ibyavuyemo.",
+          title: 'Andika ibigeragezwa bibura'
+        },
+        'find-bug': {
+          body: 'Shaka impamvu [symptom] ibaho. Gira igitekerezo kimwe icyo ari cyo cyose, gishakire ibimenyetso cyangwa ukireke, hanyuma gusa uhindure kode.',
+          title: 'Shaka ikosa (bug)'
+        },
+        'tighten-diff': {
+          body: "Gabanya iyi mpinduka ukoresheje diff ntoya ishobora gukemura ikibazo. Garagaza ibyo waba wavuye n'impamvu.",
+          title: 'Gira diff ntoya'
+        },
+        'scaffold-feature': {
+          body: "Tegura [feature] ku buryo bwuzuye: imiterere y'amakuru, aho itangirira, ibigeragezwa n'inyandiko. Vita ifayiri yose uremye.",
+          title: 'Tegura feature'
+        },
+        'write-readme': {
+          body: "Andika README y'uyu mushinga: icyo ikora, uko bayikoresha, uko bagerageza niba ikora, n'imipaka yizwi.",
+          title: 'Andika README'
+        },
+        'api-endpoint': {
+          body: "Ongera endpoint ya [resource]: inzira (route), kwemeza amakuru, ibyago by'amakosa n'igigeragezwa kuri buri kintu. Kurikiza uburyo bumeze.",
+          title: 'Ongera endpoint'
+        },
+        'ui-component': {
+          body: "Kora [component] ukoresheje ibyari bisanzwe: imiterere yo gutegereza, iy'ubusa, iy'ikosa n'iyuzuye, hamwe n'ukoresha keyboard.",
+          title: 'Kora UI component'
+        },
+        'sample-data': {
+          body: "Kora amakuru y'icyitegererezo ya [entity]: imirongo 20 yerekana ibyago byose UI igomba kwihanganira.",
+          title: "Kora amakuru y'icyitegererezo"
+        },
+        'rename-across': {
+          body: 'Hindura [old name] ube [new name] aho hose ikoreshwa, harimo ibizamini, inyandiko na config. Erekana urutonde mbere yo guhindura.',
+          title: 'Hindura izina muri codebase yose'
+        },
+        'extract-function': {
+          body: "Sohora [block] uyishyire mu function ifite izina n'ikizamini. Komeza imyitwarire imeze kimwe kandi uvuge impamvu izina ari ryo.",
+          title: 'Sohora function'
+        },
+        'migrate-api': {
+          body: "Imura [call site] ujye kuri [new API]. Tanga urutonde rwa buri tandukaniro mu myitwarire kandi utorere buri rimwe n'ikizamini.",
+          title: 'Imura kuri API nshya'
+        },
+        'update-deps': {
+          body: "Vugurura [dependency] ujye kuri verisiyo nshya ihuye, kora ibigenzura, kandi utange raporo y'ibyacitse n'iyo diff yabikosoye.",
+          title: 'Vugurura dependencies'
+        },
+        'format-pass': {
+          body: "Koresha formatter kuri [path] nka commit yihariye kugira ngo impinduka nyayo ikurikira isomeke. Erekana ko diff ari iy'imitunganyirize gusa.",
+          title: 'Gutunganya na formatter gusa'
+        },
+        'tour-codebase': {
+          body: "Mpa urugendo rwo gusoma iyi codebase: dosiye eshanu zisobanura byinshi, mu rutonde rwiza, buri imwe n'interuro imwe.",
+          title: 'Zenguruka codebase'
+        },
+        'teach-concept': {
+          body: "Nyigisha [concept] uhereye ku byo nzi kuri [related thing], n'urugero rumwe rwakozwe n'umutego umwe.",
+          title: 'Nyigisha igitekerezo'
+        },
+        'trace-dataflow': {
+          body: 'Kurikirana [value] kuva aho yinjira muri sisitemu kugera aho ibikwa kandi igaragazwa. Vuga buri ntambwe ku dosiye na function.',
+          title: "Kurikirana inzira y'amakuru"
+        },
+        'quiz-me': {
+          body: "Mpa ikizamini kuri [topic] n'ibibazo bitanu bigenda bikomera, hanyuma usobanure ibyo natsinzwe.",
+          title: 'Mpa ikizamini'
+        },
+        'reading-list': {
+          body: "Mpa urutonde rugufi rwo gusoma kuri [topic]: amasoko y'ibanze mbere, kuri buri rimwe icyo asubiza n'icyo adasubiza.",
+          title: 'Hitamo urutonde rwo gusoma'
+        },
+        'profile-hotpath': {
+          body: "Kora profili ya [path or function] kandi uvuge ibiciro bitatu by'ibanze n'imibare. Ntuhindure kintu kugeza ibipimo byasubukuwe.",
+          title: "Kora profili y'inzira ikoreshwa cyane"
+        },
+        'reduce-tokens': {
+          body: 'Gabanya igiciro cya token cya [prompt or request] mo kabiri utatakaje ibice bihindura igisubizo. Erekana mbere na nyuma.',
+          title: 'Gabanya igiciro cya token'
+        },
+        'cache-plan': {
+          body: "Tegura cache ya [call]: urufunguzo, invalidation, ingorabahizi y'ibishaje, n'ikizamini kigaragaza ko gusoma ibishaje bidashobora kubaho.",
+          title: 'Ongeraho cache'
+        },
+        'query-tuning': {
+          body: 'Bika [query] byihuta kandi werekane gahunda mbere na nyuma. Niba gahunda ntibihinduka, byivuga maze ukareke.',
+          title: 'Tuneza query'
+        },
+        'bundle-size': {
+          body: "Sobanura icyatuma [bundle] yagura na [size] uyirimo ukabikora impamvu zihindutse. Urikore. Uratike icyo butandukanirwa ry'ubunyangamwezi.",
+          title: 'Bika bundle'
+        },
+        'set-tone': {
+          body: 'Kukira ubu ihereganye mu [tone, e.g. blunt and short]. Erega code na commits mu Icyongereza.',
+          title: 'Shyiraho tone'
+        },
+        'set-format': {
+          body: "Jibere n'ibisubizo mbere, hanyuma ibirango byitatu byo kwifasha. Nta giceguza, nta isesengura ry'umwaro.",
+          title: "Shyiraho uburyo bw'ibisubizo"
+        },
+        'define-boundaries': {
+          body: 'Iibukize aya mabwiriza kuri uyu mushinga: buri gihoraho [do this], ntihoze [do that]. Urukore nta kugira ubu.',
+          title: 'Sobanura kora na ntukore'
+        },
+        'remember-context': {
+          body: "Bika ibi nk'umusoburo wihariye: [fact]. Urikore mu maseshatura y'umusanzwe utagomba kubazwa.",
+          title: 'Iibukize iki gisoburo'
+        },
+        'explain-my-style': {
+          body: 'Soma ubutumwa bwanjye bwa nyuma wandike uburyo nkora mu ibintu byfive, hanyuma ubwire icyo wategerezwa guhindura kugira ngo bikwize.',
+          title: 'Soma uburyo nkora'
+        },
+        'release-checklist': {
+          body: "Andika urutonde rw'okureleasinga rw'[version]: icyo byaragenzwe, icyo cyashyirwa mu izina, icyo byatangazijwe, n'ihinduriro rikubikira rollback.",
+          title: "Urutonde rw'okureleasinga"
+        },
+        'migration-plan': {
+          body: "Andika gahunda y'ihinduriro rya [change]: urubanza rw'ibintu, icyo gishobora gukora kabiri k'umutekano, n'uburyo bwo kugenzura buri stage.",
+          title: "Gahunda y'ihinduriro"
+        },
+        'test-plan': {
+          body: "Andika gahunda y'ikigisha kya [feature]: ibintu bigaragaza, ikigisha kimwe kuri buri, n'iki wategerezwa kwandika mbere.",
+          title: "Gahunda y'ikigisha"
+        },
+        'risk-register': {
+          body: "Urandanye ibibazo byo mu [plan] ukoresheje akaga k'ibyo byakabije, ingaruka, n'ikimenyetso gikuru cy'inyuma cyane kuri buri.",
+          title: "Urutonde rw'ibibazo"
+        },
+        'rollback-plan': {
+          body: "Andika gahunda ya rollback ya [change]: ibintu byose byo kugaruka, amakuru agomba gukirwa, n'uburyo bwo kugaragaza ko rollback yabaye.",
+          title: 'Gahunda ya rollback'
+        },
+        'debug-repro': {
+          body: 'Kora uburyo buto bwo kwerekana [bug] kandi werekane ko bushidikanya. Nta gukosora mbere y’uko uburyo bwo kwerekana bwizewe.',
+          title: 'Kora uburyo bwo kwerekana'
+        },
+        'read-stacktrace': {
+          body: 'Soma iyi stack trace, vuga frame ya mbere ari iyacu, kandi uvuge uko kode yari imeze icyo gihe.',
+          title: 'Soma stack trace'
+        },
+        'flaky-test': {
+          body: 'Menya impamvu [test] idahoraho: ni igihe, imiterere isangiwe, cyangwa ibidukikije? Tanga ibimenyetso, hanyuma ukosore impamvu.',
+          title: 'Tunganya test idahoraho'
+        },
+        'env-diff': {
+          body: 'Gereranya ibidukikije aho [thing] ikora n’aho inanirwa: verisiyo, inzira, variables z’ibidukikije, uburenganzira.',
+          title: 'Gereranya ibidukikije'
+        },
+        'recover-state': {
+          body: 'Iyi miterere yarangijwe: [symptom]. Menya ibikiri byiza, bishyire mu bubiko, hanyuma utunganye intambwe imwe yagenzuwe icyarimwe.',
+          title: 'Garura imiterere yarangijwe'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Abakozi',

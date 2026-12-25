@@ -1954,7 +1954,7 @@ export const or = defineLocale({
           title: 'କାରଣକୁ ଲକ୍ଷଣରୁ ଅଲଗା କରନ୍ତୁ'
         },
         'measure-claim': {
-          body: 'ମୋର ଦାବି ହେଉଛି [ଦାବି]। ସେହି ସଠିକ୍ ମାପକୁ നിർଦ୍ଧାରିତ କରନ୍ତୁ ଯାହା ଏହାକୁ ପ୍ରମାଣ କିମ୍ବା ଅପ୍ରମାଣିତ କରିବ, ତା’ପରେ ଏହାକୁ ଚଲାନ୍ତୁ ଏବଂ ସଂଖ୍ୟା ରିପୋର୍ଟ କରନ୍ତୁ।',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'ଦାବିକୁ ଏକ ମାପରେ ପରିବର୍ତ୍ତନ କରନ୍ତୁ'
         },
         'clarify-scope': {
@@ -2134,7 +2134,7 @@ export const or = defineLocale({
           title: 'କ’ଣ କରିବେ ଏବଂ କ’ଣ କରିବେ ନାହିଁ ତାହା ସ୍ଥିର କରନ୍ତୁ'
         },
         'remember-context': {
-          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
+          body: 'ଏହାକୁ ସ୍ଥାୟୀ ସନ୍ଦର୍ଭ ଭାବରେ ସଂରକ୍ଷଣ କରନ୍ତୁ: [fact]। ଭବିଷ୍ୟତ ସେସନ୍‌ରେ ନ ପଚାରି ଏହାକୁ ବ୍ୟବହାର କରନ୍ତୁ।',
           title: 'ଏହି ପ୍ରସଙ୍ଗ ମନେ ରଖନ୍ତୁ'
         },
         'explain-my-style': {

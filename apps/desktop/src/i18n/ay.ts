@@ -2369,7 +2369,7 @@ Deja en blanco para mantener el predeterminado de ${mode}.`,
         },
         'implementation-plan': {
           body: "Código uñt'añäniyäxa jach'a plan uñt'añäni: archinakax, cambyachäwinakax, riskonakax, ukatxa kunasa uñt'añäni.",
-          title: 'Implementation plan'
+          title: 'Phuqhachañ amtawi'
         },
         'explain-this': {
           body: "Kunsat utjï uñt'añäni ukatxa archinakax uñt'añäni: entry point, data flow, ukatxa kunasa jach'a jach'añäni.",
@@ -2389,7 +2389,7 @@ Deja en blanco para mantener el predeterminado de ${mode}.`,
         },
         'scaffold-feature': {
           body: "Scaffold [feature] uñt'añäni: data model, entry point, testonakax ukatxa docs. Archinakax uñt'añäni.",
-          title: 'Scaffold a feature'
+          title: 'Feature scaffold'
         },
         'write-readme': {
           body: "README uñt'añäni: kunasa utjï, kunsat run, kunsat uñt'añäni, ukatxa kunasa jach'a jach'añäni.",
@@ -2421,11 +2421,11 @@ Deja en blanco para mantener el predeterminado de ${mode}.`,
         },
         'update-deps': {
           body: "Update [dependency] uka juk'amp compatible version-man, check-naka run-asit, report-asit kawkiruw juk'amp broken-wa diff-ampi.",
-          title: 'Update dependencies'
+          title: 'Wakisiwinak machaqar tukuy'
         },
         'format-pass': {
           body: "Run formatter [path]-na separate commit-man, juk'amp readable-aki. Prove-asit diff-wa formatting-akiwa.",
-          title: 'Formatter-only pass'
+          title: 'Formateador ukaki sarawi'
         },
         'tour-codebase': {
           body: "Codebase-na reading tour-na: juk'amp five files-na, right order-na, maynïki sentence-ampi.",
@@ -2441,7 +2441,7 @@ Deja en blanco para mantener el predeterminado de ${mode}.`,
         },
         'quiz-me': {
           body: "Quiz me [topic]-na five questions-ampi, juk'amp hard-aki, explain-asit kawkiruw miss-wa.",
-          title: 'Quiz me'
+          title: "Jiskt'am"
         },
         'reading-list': {
           body: 'Short reading list [topic]-na: primary sources-na, maynïki answers-ampi, kawkiruw janiw answers-wa.',
@@ -2453,7 +2453,7 @@ Deja en blanco para mantener el predeterminado de ${mode}.`,
         },
         'reduce-tokens': {
           body: 'Cut token cost [prompt or request]-na half-man, janiw losing-wa parts-na. Show-asit before-ampi after-ampi.',
-          title: 'Reduce token cost'
+          title: "Token chanincha jisk'achay"
         },
         'cache-plan': {
           body: 'Design cache [call]-na: key, invalidation, staleness risk, test-ampi prove-asit stale read janiw happen-wa.',
@@ -2493,11 +2493,11 @@ Deja en blanco para mantener el predeterminado de ${mode}.`,
         },
         'migration-plan': {
           body: "[change] uta migration plan qillayaña: paqaritakuna, imarayku iskay k'ayllapi kullaw, imarayku sapaq taklla ch'iqt'ayaña.",
-          title: 'Migration plan'
+          title: 'Jaqukipawi amtawi'
         },
         'test-plan': {
           body: "[feature] uta test plan qillayaña: wataqillata imayna, sapaq k'ayllata sapaq test, imarayku qayllapi qillayaña.",
-          title: 'Test plan'
+          title: "Yant'awi amtawi"
         },
         'risk-register': {
           body: "[plan] uta riesgo qillayaña: k'ayllata, ch'iqt'ayata, sapaq yuraqinchi signal.",
@@ -2505,7 +2505,7 @@ Deja en blanco para mantener el predeterminado de ${mode}.`,
         },
         'rollback-plan': {
           body: "[change] uta rollback plan qillayaña: qayllapa paqaritakuna, imarayku datos wataq kuman, imarayku rollback kullay saphi ch'iqt'ayaña.",
-          title: 'Rollback plan'
+          title: "Kutt'ayiwi amtawi"
         },
         'debug-repro': {
           body: "Uñstayam [bug] jisk'acha uñacht'ayawi, ukat jan wakisiña uñacht'ayam. Jan allichamti uñacht'ayawi chiqapañkama.",

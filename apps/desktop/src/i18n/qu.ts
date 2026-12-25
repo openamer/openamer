@@ -2845,6 +2845,296 @@ Wayqllayta qiyarichay ${mode} default qhipaq.`,
         description: "Akllasqa code imayna llamk'asqanta willay, chaymanta sut'i willakuykunaman t'inkiy.",
         text: "Ama hina kaspa, kay imayna llamk'asqanta willay, chaymanta sut'i willakuykunaman rikuchiy."
       }
+    },
+    promptLab: {
+      title: 'Laboratorio de prompts',
+      description: "Maskana, tema-wasinpi llamk'a, utaq owninguna prompts nisqata waqaychay.",
+      searchPlaceholder: 'Prompts maskana',
+      saved: 'Waqaychasqa prompts',
+      savedEmpty: 'Hastaraq waqaychasqa promptkuna mana kanchu',
+      topicsTitle: 'Temakuna',
+      showLess: 'Pisiyta rikuy',
+      showMore: 'Aswanta rikuy',
+      filterAll: 'Llapan',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Nisqakuna',
+      empty: 'Mana prompt tarisqachu',
+      emptyHint: 'Huk tema akllay utaq maskanata pichay.',
+      newPrompt: 'Huk prompt',
+      newPromptTitle: 'Suti',
+      newPromptBody: 'Prompt nisqan [placeholders] nisqawan',
+      savePrompt: 'Prompt waqaychay',
+      cancelPrompt: 'Saqiy',
+      bookmark: 'Prompt-ta bookmark nisqawan markay',
+      unsavePrompt: 'Bookmark nisqata hurquy',
+      removePrompt: 'Prompt nisqata pichay',
+      suggestedByCore: 'OpenAmer-manta suyapisqa',
+      createdByYou: 'Qam qawasqan',
+      insertHint: 'prompt-pi llaqtaqchasqa kanmi composer-man',
+      topics: {
+        analyze: 'Qhaway',
+        ask: 'Ask',
+        assist: 'Assist',
+        followUp: 'Follow-up',
+        code: 'Code',
+        create: 'Create',
+        edit: 'Edit',
+        learn: 'Learn',
+        optimize: 'Optimize',
+        personalize: 'Personalize',
+        prepare: 'Prepare',
+        troubleshoot: 'Troubleshoot'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Compare AI-assisted analysis with manual analysis for [purpose]: strengths, blind spots, and which method wins for which case.',
+          title: 'Compare AI with manual analysis'
+        },
+        'compare-options': {
+          body: 'List pros and cons of [Option A] and [Option B] for [project] against the same criteria, then recommend one with the reason.',
+          title: 'Weigh options A and B'
+        },
+        'compare-history': {
+          body: 'Compare how [projects or approaches] performed over [time range] and extract the lessons that still apply.',
+          title: 'Compare past performance'
+        },
+        'summarize-differences': {
+          body: 'Summarize the key differences between [tool 1] and [tool 2] for [use case] in a table: capability, cost, effort, risk.',
+          title: 'Summarize tool differences'
+        },
+        'root-cause': {
+          body: 'Analyze [symptom] and separate root cause from side effect. For each hypothesis name the check that would falsify it.',
+          title: 'Separate cause from symptom'
+        },
+        'measure-claim': {
+          body: 'My claim is [claim]. Define the exact measurement that would prove or disprove it, then run it and report the number.',
+          title: 'Turn a claim into a measurement'
+        },
+        'clarify-scope': {
+          body: 'Before you implement [task], ask me the five questions whose answers would most change the design.',
+          title: 'Clarify before building'
+        },
+        'challenge-assumptions': {
+          body: 'Lista chayta sapinanchik qhaway kananta [area] kanpi. Chaymanta huk iskay chinkayqa chulluchisqa, chayqa yuyasqa.',
+          title: 'Pakasqa yuyaykunata qhaway'
+        },
+        'whats-missing': {
+          body: 'Chaypi imayna manaq kananta [goal] tupaq riniqpaq? Chulluchisqata, llasaqta, qillqayta, error handlingta sapinanchik manaq llapan.',
+          title: 'Imayna manaq kan'
+        },
+        'decision-record': {
+          body: 'Qillqa pisiy decision record [decision] kanpaq: yachaynin, chulluchisqa options, akllaynin, chaymanta lluqin, chaymanta imayna kutin.',
+          title: 'Qillqa decision record'
+        },
+        'second-opinion': {
+          body: 'Chinkayqapasqa reviewer hina [plan or code] qhaway. Chaypi maypi piñakman, chaymanta imayna allin waqaychan?',
+          title: "Huk mawk'a qhaway"
+        },
+        'plan-my-day': {
+          body: "Kay proyecto kanpi manaq llamk'ayta chaymanta allin nisqawan uraray, chaymanta kunan pisiq ruranaq kanpaq.",
+          title: 'Qillqa pisiy pisiy'
+        },
+        'summarize-thread': {
+          body: 'Kay rimanata pisiy: ruraykuq decisions, manaq tapuys, chaymanta imayna kan. 150 words yuyasqaraq.',
+          title: 'Kay threadta pisiy'
+        },
+        'draft-reply': {
+          body: 'Qillqa [message] nisqanpaq kunan rimaykipa: pisiy, chiqap, mana nisqachu. Chaymanta imayna kananta nisqanpaq.',
+          title: 'Qillqa kunan'
+        },
+        checklist: {
+          body: '[goal] checklistta ruray, sapa itempi chulluchisqa rurayniyuq, chaykama manaq imayna mana riniqchu.',
+          title: 'Kayta checklistta ruray'
+        },
+        'meeting-notes': {
+          body: 'Kay qillqaykunata action items ruray, sapaqmi owner yuyayninwan, chaymanta huk ñiqi rurayniyuqwan, chaymanta mana akllasqa imakunamanta listay.',
+          title: 'Qillqaykunata actions ruray'
+        },
+        'resume-work': {
+          body: 'Kay proyecto kanpi kunan estado qhaway, maypi samusqanchikta, imayna chulluchisqa, chaymanta huk ñiqi ruray.',
+          title: 'Maypi samusqanchikta chaymanta qhaway'
+        },
+        'find-open-todos': {
+          body: 'Kay proyecto kanpi TODO, FIXME, pisiq rurayta maskay, chaymanta mana rurayqa risk nisqawan uraray.',
+          title: 'Manaq tutaqta maskay'
+        },
+        'recap-session': {
+          body: '[topic] kanpi qhipa qhaway: diskpi imayna tikrakqan, imayna manaq riniq, imayna manaq chulluchisqa.',
+          title: 'Qhipa qhaway'
+        },
+        'catch-up-changes': {
+          body: 'Chay repo kanpi [date or commit] chaymanta imayna tikrakqanta qhaway, chaymanta behavior tikrayta refactors, formattingmanta sapinanchik.',
+          title: 'Chinkaykunata kullariy'
+        },
+        'restore-context': {
+          body: '[task] chaqrayni ruki willakunamanta qhawayta kutichiy: imayna ruray, imayna testiy, maypi pisillan.',
+          title: 'Chakrayni yachayta kutichiy'
+        },
+        'code-review': {
+          body: 'Kunan chinkayta qhaway: regresiyunakuna, chinkasqa edge casekuna, yisqan testikuna. Hallqayta uchuy hina qhaway, willaywan chinkaywan.',
+          title: 'Kodni qhaway'
+        },
+        'implementation-plan': {
+          body: 'Kodni sapichiyllaqta mana qhawasqaraq, pisiyllaq planita qillay: willakuna, chinkay order, chigakuy, imayna cada paso verifikan.',
+          title: 'Pisiyllaq plan'
+        },
+        'explain-this': {
+          body: "Imayna ruranpa willay, willaykunata rikunay: entry point, data flow, mana sut'i part.",
+          title: 'Kodta willay'
+        },
+        'write-tests': {
+          body: 'Kay chinkay yisqan testikunata qillay, mana allichiyllaqta rinan testwan. Run qichiy, outputta rikunay.',
+          title: 'Yisqan testikunata qillay'
+        },
+        'find-bug': {
+          body: 'Imayna [symptom] ruranpa maskay. Sapa kuti hypothesis qillay, tupuypaq chinkayta qillay, chaymanta ruraq kodta chinkay.',
+          title: 'Waqayta maskay'
+        },
+        'tighten-diff': {
+          body: 'Kay chinkayta problema solveqan pisiñin diffman chinkay. Mana chinkayta qillay imayna chaypaq.',
+          title: 'Pisiñin diffta churay'
+        },
+        'scaffold-feature': {
+          body: "[feature]ta wata wata sut'i qillay: data model, entry point, testikuna, willakuna. Qillaykuna willay.",
+          title: "Sut'i qillay"
+        },
+        'write-readme': {
+          body: 'Kay proyectopa READMEta qillay: imayna ruray, imayna runiy, imayna allichiyllaqta ruray, yachasqa limits.',
+          title: 'READMEta qillay'
+        },
+        'api-endpoint': {
+          body: '[resource]pa endpointta yachay: ruta, validasyon, waqay casokuna, sapa casopa testi. Kunan patronkunata qatipay.',
+          title: 'Endpointta yachay'
+        },
+        'ui-component': {
+          body: "[component]ta kunan primitivokunawan qhaway: cargando, vacio, error, hunt'a statokuna, tecladoyman accesspas.",
+          title: 'UI componentta qhaway'
+        },
+        'sample-data': {
+          body: '[entity]pa realistic sample datata qillay: 20 filawan edge casekunata rikuchin, UI mana pisillanpaq.',
+          title: 'Sample datata qillay'
+        },
+        'rename-across': {
+          body: "Suti qillqay [old name] nisqata [new name] nisqay, maypi llamk'achisqa, test, doc, config willakuyta qillqarispa. Qillqay chaymanta ñawpaqta rikuy.",
+          title: 'Suti qillqay codigo maypipas'
+        },
+        'extract-function': {
+          body: '[block] nisqata sutisqa funsion nisqayman hurquy, test nisqawan. Ruray imaynauncha chinkasqa, sutin llapanamanta imayna rayku nispa.',
+          title: 'Funsion nisqayman hurquy'
+        },
+        'migrate-api': {
+          body: '[call site] nisqata [new API] nisqayman migrar. Ruray tawaqkuna llapanata qillqay, sapaqta test nisqawan qhaway.',
+          title: 'Migrar musuq API nisqayman'
+        },
+        'update-deps': {
+          body: '[dependency] nisqata musuq compatiblishimi version nisqayman qillqay, chekakuyta ruray, imayna chinkasqata diff nisqawan willay.',
+          title: 'Dependensiyakunata qillqay'
+        },
+        'format-pass': {
+          body: 'Formatador nisqata [path] nisqapi ruray, separadocommit nisqa, chaymanta chay qhaway ruray imayna. Diff nisqa formatillayllamanta nispa churay.',
+          title: 'Formatillayllapa pas'
+        },
+        'tour-codebase': {
+          body: 'Codigo maypi reading tour nisqay: maypi aswan yachachisqan pachak files, ñawpaqta, sapaqrimanta rimay.',
+          title: 'Codigo maypi tour'
+        },
+        'teach-concept': {
+          body: '[concept] nisqay yachachiyta yachay, [related thing] nisqamanta qanchapipas yachashqanta qallarin, ruray example nisqawan, trapi nisqawan.',
+          title: 'Yachachiyta yachay'
+        },
+        'trace-dataflow': {
+          body: '[value] nisqata qatipaymanta chinkasqaraq chinkasqakama qatipay, sapaq hop nisqata file, funsion nisqawan suti qillqay.',
+          title: 'Data qatiy willay'
+        },
+        'quiz-me': {
+          body: '[topic] nisqapi quiz nisqay, wakin pachak ñawpaq, chaymanta sapaq yachayta yachachiy.',
+          title: 'Quiz nisqay'
+        },
+        'reading-list': {
+          body: '[topic] nisqapi yachay willay qillqay: ñawpaqta primariyu pukyukuna, sapaqrimanta imayna chinkasqan, imayna chinkasqan mana nispa.',
+          title: 'Yachay willay qillqay'
+        },
+        'profile-hotpath': {
+          body: '[path or function] nisqata perfil nisqay, ñawpaq kimsa chinkaynin numeru nisqawan suti qillqay. Measurement nisqa kutikipas rurariqmi chinkayta ama qillqaychu.',
+          title: 'Hot path nisqata perfil nisqay'
+        },
+        'reduce-tokens': {
+          body: '[prompt or request] nisqata token chinkaynin half nisqawan pisiyachiy, chinkayta tikrayan patakunata ama chinkaychu. Ñawpaqta, chaymanta rikuy.',
+          title: 'Token chinkayni pisiyachiy'
+        },
+        'cache-plan': {
+          body: "[call] nisqapi cache nisqata disañay: key, invalidación, chhakrachiy willay, chhakrachiy llamk'a mana kanmanpa churay test nisqa.",
+          title: 'Cache-ta qillay'
+        },
+        'query-tuning': {
+          body: '[query]-ta kuyuriyachiyta rikuy, plan-ta qayna yachayta rikuy. Chay plan mana churayqachu, chayta willay, ush.',
+          title: 'Query-ta allichay'
+        },
+        'bundle-size': {
+          body: 'Imayna [bundle] [size]-wan huraqchiriq chayta yachay, mana rikuchispa ushay. Huraqta churaychayta rikuy.',
+          title: "Bundle-ta huch'uyachiy"
+        },
+        'set-tone': {
+          body: 'Kunanmanta qayna [tone, e.g. blunt and short]-pi contestay. Code-ta, commit-ta-kama Inglish-pi kachay.',
+          title: 'Tone-ta qillay'
+        },
+        'set-format': {
+          body: 'Qayna contestay, chaymanta qayna kimsa yachayta qillay. Mana qillaypaq qallariy, mana tukuy qillay.',
+          title: 'Contestaypa format-ta qillay'
+        },
+        'define-boundaries': {
+          body: "Kay project's rules-ta yachay: mana kawsay [do this], mana kawsaychu [do that]. Mana yachaykama, kunan ruray.",
+          title: 'Kayta ruway, mana ruwayta qillay'
+        },
+        'remember-context': {
+          body: "Kayta mana tukuy context-niypaq qillay: [fact]. Kunanmanta qayna session-kama mana yachaykama llamk'ay.",
+          title: 'Kay context-ta yachay'
+        },
+        'explain-my-style': {
+          body: 'Qayna willaykuna-ta yachay, llapan rurayniyta pichq points-pi qillay, chaymanta imata tikrayman chayman hinaq kayta willay.',
+          title: 'Rurayniyta yachay'
+        },
+        'release-checklist': {
+          body: '[version]-pa release checklist-ta qillay: imayna tikrayqan, imayna purichin, imayna willayqan, chaymanta rollback trigger.',
+          title: 'Purichiy checklist-a'
+        },
+        'migration-plan': {
+          body: '[change]-pa migracion plan-ta qillay: ruraykuna-pa ñiqin, imayna iskay kuti mana khirin, chaymanta imayna cada etapa tikray.',
+          title: 'Migracion plan-a'
+        },
+        'test-plan': {
+          body: '[feature]-pa test plan-ta qillay: munay case-kuna, sapa case-pa un test, chaymanta may qayna test-ta qillayman.',
+          title: 'Test plan-a'
+        },
+        'risk-register': {
+          body: '[plan]-pa riesgos-ta qillay, sapa riesgo-pa: atiynin, chimpaynin, pisi ñawpa rikuchiqnin.',
+          title: 'Riesgo registr-a'
+        },
+        'rollback-plan': {
+          body: "[change]-pa rollback plan-ta qillay: exact qayna ruraykuna, imayna data mana hichuyman, chaymanta imayna rollback llamk'isqan rikuy.",
+          title: 'Rollback plan-a'
+        },
+        'debug-repro': {
+          body: 'Build the smallest reproduction of [bug] and show it failing. No fix before the repro is reliable.',
+          title: 'Build a reproduction'
+        },
+        'read-stacktrace': {
+          body: 'Read this stack trace, name the first frame that belongs to us, and say what state the code was in at that point.',
+          title: 'Read the stack trace'
+        },
+        'flaky-test': {
+          body: 'Find out why [test] is flaky: is it timing, shared state or the environment? Report the evidence, then fix the cause.',
+          title: 'Tame a flaky test'
+        },
+        'env-diff': {
+          body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
+          title: 'Compare environments'
+        },
+        'recover-state': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Recover a broken state'
+        }
+      }
     }
   },
   statusStack: {

@@ -2215,7 +2215,7 @@ export const my = defineLocale({
         },
         'release-checklist': {
           body: '[version] အတွက် release checklist ကို ရေးပါ- ဘာကိုစစ်ဆေးပြီးပြီ၊ ဘာတွေပါဝင်မည်၊ ဘာတွေကိုကြေညာမည် နှင့် rollback ပြုလုပ်ရမည့် အချက်များ။',
-          title: 'Release checklist'
+          title: 'ထုတ်လွှတ်ရန် စစ်ဆေးစာရင်း'
         },
         'migration-plan': {
           body: '[change] အတွက် migration အစီအစဉ်ကို ရေးပါ- အဆင့်များ၏ အစီအစဉ်၊ ဘာကိုနှစ်ကြိမ် ဘေးကင်းစွာ လုပ်ဆောင်နိုင်သည် နှင့် အဆင့်တစ်ခုချင်းစီကို မည်သို့စစ်ဆေးမည်။',

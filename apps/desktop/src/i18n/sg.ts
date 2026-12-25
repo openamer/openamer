@@ -1089,7 +1089,297 @@ export const sg = defineLocale({
     previewLabel: label => `Tara ${label}`,
     couldNotPreview: label => `A lingbi tî tara ${label} pepe`,
     removeAttachment: label => `Zî ${label}`,
-    url: 'URL…'
+    url: 'URL…',
+    promptLab: {
+      title: 'Laboratoire ya mbembi',
+      description: 'Tala, tala ndapta, wala bomba mbembi ya yé mbuma.',
+      searchPlaceholder: 'Tala mbembi',
+      saved: 'Mbembi zamboni',
+      savedEmpty: 'Teyi mbembi zamboni',
+      topicsTitle: 'Ndapta',
+      showLess: 'Sala pete',
+      showMore: 'Sala mingi',
+      filterAll: 'Yé',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Ya ngai',
+      empty: 'Teyi mbembi ekota',
+      emptyHint: 'Pota ndapta mosusu wala seza tala.',
+      newPrompt: 'Mbembi ya sika',
+      newPromptTitle: 'Nzembo',
+      newPromptBody: 'Mbembi ya [ndapta]',
+      savePrompt: 'Bomba mbembi',
+      cancelPrompt: 'Hoya',
+      bookmark: 'Tia mbembi',
+      unsavePrompt: 'Kati mbembi',
+      removePrompt: 'Fani mbembi',
+      suggestedByCore: 'Ambwete na OpenAmer',
+      createdByYou: 'Sala na ngai',
+      insertHint: 'Na mbembi, ekota mbembi koto na komposer',
+      topics: {
+        analyze: 'Yuka',
+        ask: 'Roba',
+        assist: 'Yamba',
+        followUp: 'Koya',
+        code: 'Kode',
+        create: 'Sala',
+        edit: 'Kota',
+        learn: 'Yekola',
+        optimize: 'Amba',
+        personalize: 'Sala mosala',
+        prepare: 'Yambuka',
+        troubleshoot: 'Sambela'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: "Compare l'analyse assistée par AI avec l'analyse manuelle pour [but] : forces, angles morts, et quelle méthode gagne dans quel cas.",
+          title: "Compare AI avec l'analyse manuelle"
+        },
+        'compare-options': {
+          body: 'Liste les avantages et inconvénients de [Option A] et [Option B] pour [projet] selon les mêmes critères, puis conseille-en un avec la raison.',
+          title: 'Pèse les options A et B'
+        },
+        'compare-history': {
+          body: 'Compare les résultats de [projets ou approches] sur [période] et tire les leçons qui restent valables.',
+          title: 'Compare les performances passées'
+        },
+        'summarize-differences': {
+          body: "Résume les différences clés entre [outil 1] et [outil 2] pour [cas d'usage] dans un tableau : capacité, coût, effort, risque.",
+          title: 'Résume les différences entre outils'
+        },
+        'root-cause': {
+          body: "Analyse [symptôme] et sépare la cause racine de l'effet secondaire. Pour chaque hypothèse, nomme le test qui la réfuterait.",
+          title: 'Sépare la cause du symptôme'
+        },
+        'measure-claim': {
+          body: 'Mon affirmation est [affirmation]. Définis la mesure exacte qui la prouverait ou la réfuterait, puis exécute-la et rapporte le chiffre.',
+          title: 'Transforme une affirmation en mesure'
+        },
+        'clarify-scope': {
+          body: "Avant d'implémenter [tâche], pose-moi les cinq questions dont les réponses changeraient le plus la conception.",
+          title: 'Clarifie avant de construire'
+        },
+        'challenge-assumptions': {
+          body: 'List every assumption this plan makes about [area]. Mark which ones are verified and which are guesses.',
+          title: 'Expose hidden assumptions'
+        },
+        'whats-missing': {
+          body: 'What is missing here to call [goal] done? Name gaps in evidence, tests, docs and error handling separately.',
+          title: 'What is still missing'
+        },
+        'decision-record': {
+          body: 'Write a short decision record for [decision]: context, options considered, choice, consequences, and what would reverse it.',
+          title: 'Write a decision record'
+        },
+        'second-opinion': {
+          body: 'Act as a skeptical reviewer of [plan or code]. Where would you bet it breaks first, and what is the cheapest guard against that?',
+          title: 'Get a second opinion'
+        },
+        'plan-my-day': {
+          body: 'Sort the open work in this project by impact and pick the three things I should do today, with the reason for each.',
+          title: 'Plan my day'
+        },
+        'summarize-thread': {
+          body: 'Summarize this conversation: decisions made, open questions, and what happens next. Keep it under 150 words.',
+          title: 'Summarize this thread'
+        },
+        'draft-reply': {
+          body: 'Draft a reply to [message] in my voice: short, factual, no filler. Name the one thing I still need from them.',
+          title: 'Draft a reply'
+        },
+        checklist: {
+          body: 'Turn [goal] into an ordered checklist with a verification step per item, so nothing can be marked done without evidence.',
+          title: 'Turn this into a checklist'
+        },
+        'meeting-notes': {
+          body: 'Turn these notes into action items with owner and next step, then list what is still undecided.',
+          title: 'Notes into actions'
+        },
+        'resume-work': {
+          body: 'Read the current state of this project and tell me exactly where we stopped, what is verified, and the single next step.',
+          title: 'Resume where we stopped'
+        },
+        'find-open-todos': {
+          body: 'Search this project for TODO, FIXME and half-finished code paths, then rank them by risk if left alone.',
+          title: 'Find open ends'
+        },
+        'recap-session': {
+          body: 'Recap the last session on [topic]: what changed on disk, what was only claimed, and what still needs proof.',
+          title: 'Recap the last session'
+        },
+        'catch-up-changes': {
+          body: 'Show me what changed in this repo since [date or commit] and separate behaviour changes from refactors and formatting.',
+          title: 'Honi na kue'
+        },
+        'restore-context': {
+          body: 'Sali context ti ma na [task] sara na repo na note: kue ti ye, nzoni ti test ti ye, na kue ti ye ti kpa.',
+          title: 'Sali context ti ma na kue'
+        },
+        'code-review': {
+          body: 'Tene kue ti changé ti kpa, kue ti edge case ti kpa na test ti kpa. Sali rapport na severity, na fichier na ligne.',
+          title: 'Review ti code'
+        },
+        'implementation-plan': {
+          body: 'Sali plan ti implementation ti kete na kue: fichier, ordre ti changé, risque, na nzoni ti verify kue na kue.',
+          title: 'Plan ti implementation'
+        },
+        'explain-this': {
+          body: 'Expliquer nzoni ti ye na tene ma na fichier ti kpa: entry point, data flow, na kue ti kpa ti tene.',
+          title: 'Expliquer code aso'
+        },
+        'write-tests': {
+          body: 'Sali test ti kpa, na kue ti kpa na kue ti kpa. Sali ye na montré output ti ye.',
+          title: 'Sali test ti kpa'
+        },
+        'find-bug': {
+          body: 'Honi nzoni ti [symptom]. Sali hypothesis kue na kue, prove ye na measurement, na kue ti ye changé code.',
+          title: 'Honi bug'
+        },
+        'tighten-diff': {
+          body: 'Sali changé aso na kete diff ti solve problème. List kue ti kpa na nzoni ti ye.',
+          title: 'Sali diff ti kete'
+        },
+        'scaffold-feature': {
+          body: 'Sali scaffold ti [feature] na kue: data model, entry point, test na docs. Tene na kue ti fichier ti sali.',
+          title: 'Sali scaffold ti feature'
+        },
+        'write-readme': {
+          body: 'Sali README ti projet aso: kue ti ye, nzoni ti run ye, nzoni ti verify ye, na limite ti ye.',
+          title: 'Sali README'
+        },
+        'api-endpoint': {
+          body: 'Sali endpoint ti [resource]: route, validation, error case na test ti kue. Sali na pattern ti kpa.',
+          title: 'Sali endpoint'
+        },
+        'ui-component': {
+          body: 'Sali [component] na primitive ti kpa: state ti loading, empty, error na full, na keyboard access.',
+          title: 'Sali UI component'
+        },
+        'sample-data': {
+          body: 'Sali sample data ti [entity]: 20 row ti montré edge case ti UI.',
+          title: 'Sali sample data'
+        },
+        'rename-across': {
+          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
+          title: 'Rename across the codebase'
+        },
+        'extract-function': {
+          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
+          title: 'Extract a function'
+        },
+        'migrate-api': {
+          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
+          title: 'Migrate to the new API'
+        },
+        'update-deps': {
+          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
+          title: 'Update dependencies'
+        },
+        'format-pass': {
+          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
+          title: 'Formatter-only pass'
+        },
+        'tour-codebase': {
+          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
+          title: 'Tour the codebase'
+        },
+        'teach-concept': {
+          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
+          title: 'Teach me the concept'
+        },
+        'trace-dataflow': {
+          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
+          title: 'Trace the data flow'
+        },
+        'quiz-me': {
+          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
+          title: 'Quiz me'
+        },
+        'reading-list': {
+          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
+          title: 'Curate a reading list'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
+          title: 'Profile the hot path'
+        },
+        'reduce-tokens': {
+          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
+          title: 'Reduce token cost'
+        },
+        'cache-plan': {
+          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
+          title: 'Yékéta cache'
+        },
+        'query-tuning': {
+          body: 'Kambéta [query] mbondé, monsóni plan ya mboté na ya mbó. Bôla plan éa ká tsyobé, bóla mô éa ká kóngwa.',
+          title: 'Yatúné query'
+        },
+        'bundle-size': {
+          body: 'Explika ndé [bundle] éyambwé [size], monsóni yimbóla éa ká tsyobé kondá. Yéka prouve ya différence ya taille.',
+          title: 'Yéka bundle nkí'
+        },
+        'set-tone': {
+          body: 'Náka yáka, yékisa na [tone, e.g. direct na kúkú]. Bátá code na commits na Englési.',
+          title: 'Yéka tone'
+        },
+        'set-format': {
+          body: 'Yékisa na résultat ya mboté, sísí yá mbumba tétsé mokó mé. Tsy préambule, tsy résumé na nsím.',
+          title: 'Yéka format ya réponse'
+        },
+        'define-boundaries': {
+          body: 'Yéka méi règles ya projet éi: bálá [do this], tsy [do that] mokó mé. Yékéta yô tsy asking mbó.',
+          title: 'Yéka ce ya ká sí na ce ya ká tsy'
+        },
+        'remember-context': {
+          body: 'Bátá éi na contexte ya tángué: [fact]. Yékéta yô na sessions ya mbó tsy asking.',
+          title: 'Yéka méi contexte'
+        },
+        'explain-my-style': {
+          body: 'Read messages ma ya mbó, monsóni style ya mosala ma na points ya mitán, sísí yéla ndé ya ká tayéta mboté na yatúné.',
+          title: 'Read style ma'
+        },
+        'release-checklist': {
+          body: 'Yandika checklist ya release ya [version]: ndé ya vérifié, ndé ya sortí, ndé ya annoncé, na trigger ya rollback.',
+          title: 'Checklist ya release'
+        },
+        'migration-plan': {
+          body: 'Yandika plan ya migration ya [change]: ordre ya étapes, ndé ya ká rúné mbá mbó tsy danger, na ndé ya vérifier chaque étape.',
+          title: 'Plan ya migration'
+        },
+        'test-plan': {
+          body: 'Yandika plan ya test ya [feature]: cas ya matín, test mokó mé par cas, na ndé ya ká tayéta mboté.',
+          title: 'Plan ya test'
+        },
+        'risk-register': {
+          body: 'Yandika risks ya [plan] na probabilité, impact na signal ya mbó ya tchéi par mokó mé.',
+          title: 'Registre ya risks'
+        },
+        'rollback-plan': {
+          body: 'Yandika plan ya rollback ya [change]: étapes ya ká sega tso, données ya ká bátá, na ndé ya ká prouver rollback éyambwé.',
+          title: 'Plan ya rollback'
+        },
+        'debug-repro': {
+          body: 'Sala mbeni kete ndoni ti [bug] ti hone azo azo azo. Kue ti koti azo koti koti kaba na ndoni ni.',
+          title: 'Sala mbeni ndoni'
+        },
+        'read-stacktrace': {
+          body: 'Senge stack trace ti ndo ayu, tene frame ti nzoni ti e, na tene code ni ayeke na nyen ndo na kota ni.',
+          title: 'Senge stack trace ni'
+        },
+        'flaky-test': {
+          body: 'Hutî ntali ni [test] ayeke flaki: ayeke timing, shared state wala environment? Senge ndoni ni, na koti cause ni.',
+          title: 'Koti mbeni test flaki'
+        },
+        'env-diff': {
+          body: 'Compare environment ni na ndo [thing] ayeke woula na ndo ni ayeke koti: version, path, env vars, permission.',
+          title: 'Compare environment'
+        },
+        'recover-state': {
+          body: 'Sate ni ayeke koti: [symptom]. Hutî nyen ni ayeke nzoni, save ni, na koti ni na mbeni kete koti ti nzoni.',
+          title: 'Recover mbeni sate koti'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'A wasara',
