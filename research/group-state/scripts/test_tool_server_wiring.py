@@ -114,6 +114,18 @@ def main():
     check("every declared tool has an executor",
           all(d in wired for d in declared),
           "missing: " + ", ".join(d for d in declared if d not in wired))
+    # Every tool needs an example, not just group_state: the model learns the
+    # parameter shape from EXAMPLES, and group_state proved what a missing one
+    # costs - it answered with {"group": "moves"} because the prompt never
+    # showed {group, moves}. Measured 2026-12-25: 5 of 12 repo tools had none.
+    examples = re.search(r"EXAMPLES:(.*?)\"\"\"", src, re.S)
+    illustrated = set(re.findall(r'"tool":\s*"([a-z_0-9]+)"',
+                                 examples.group(1))) if examples else set()
+    check("EXAMPLES block lists tool calls", bool(illustrated))
+    missing_examples = [d for d in declared if d not in illustrated]
+    check("every declared tool has an example", not missing_examples,
+          "missing: " + ", ".join(missing_examples))
+
     check("every executor is declared",
           all(w in declared for w in wired),
           "undeclared: " + ", ".join(w for w in wired if w not in declared))
