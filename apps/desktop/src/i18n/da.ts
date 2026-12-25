@@ -2538,7 +2538,7 @@ Lad stå tomt for at beholde ${mode} standarden.`,
   statusStack: {
     agents: 'Agenter',
     background: count => `${count} Baggrund`,
-    subagents: count => `${count} underagent${count === 1 ? 'Underagent' : 'Underagenter'}`,
+    subagents: count => `${count} ${count === 1 ? 'Underagent' : 'Underagenter'}`,
     todos: (done, total) => `Opgaver ${done}/${total}`,
     running: 'Kører',
     stop: 'Stands',

@@ -2308,7 +2308,7 @@ ${mode} ཡི་སོར་བཞག་རྒྱུན་འཁྱོངས་
           title: 'གདམ་ཅ་ A དང་ B བསྡུར་བྭ་'
         },
         'compare-history': {
-          body: '[དུས་ཡུན་] གྱི་ནང་ [ལས་འཆར་འམ་ཐབས་ལམ་] ཚའི་ལག་ལེན་གྱི་གནས་སྟངས་བསྡུར་བྭ་ དེ་ནས་ད་ལྟ་ཡང་ལག་ལེན་བཅས་ හැකිསློབ་སྦྱོང་འདོན་བྭ་',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'སྔོན་གྱི་ལག་ལེན་བསྡུར་བྭ་'
         },
         'summarize-differences': {
@@ -2324,11 +2324,11 @@ ${mode} ཡི་སོར་བཞག་རྒྱུན་འཁྱོངས་
           title: 'བརྗོད་པ་ཞིག་ pengukuranལ་སྒྱུར་བྭ་'
         },
         'clarify-scope': {
-          body: '[ལས་ཀ་] ལག་ལེན་བཅས་པའི་སྔོན་တွင် ཇུས་འགྱུར་ལ་ཤུགས་རྐྱེན་ཆེར་ཤེས་པའི་དྲི་བ་ ༥ དྲིས་བྭ་',
-          title: 'Clarify before building'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'གོ་སྒྲིག་མ་བྱས་གོང་གསལ་པོ་གྱིས།'
         },
         'challenge-assumptions': {
-          body: 'འཆར་གཞི་འདིས་ [area] ཐོག་གི་རྟེན་འབྲེལ་གྱི་བསམ་བློ་ཡོངས་རྫོགས་ཐོ་འགོད་གནང་། དེའི་ནང་ནས་གཏར་འབྲེལ་བྱས་ཡོད་པ་དང་བསམ་བློ་ཙམ་ཡིན་པ་ད区分གནང་།',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'གསང་བའི་རྟེན་འབྲེལ་བསམ་བློ་གསལ་བཟོ་གནང་།'
         },
         'whats-missing': {
@@ -2408,7 +2408,7 @@ ${mode} ཡི་སོར་བཞག་རྒྱུན་འཁྱོངས་
           title: 'འགྱུར་ལྡོག་ཆུང་ཀུ་བཟོས།'
         },
         'scaffold-feature': {
-          body: '[feature] གྱི་གཞི་རིམ་གོ་རིམ་ལྟར་བཟོས། གནད་འགོག་མডেল། འཛུག་གནས། བརྟག་དཔྱད། ལམ་སྟོན། བཟོས་པའི་ཡིག་ཆ་རེའི་མིང་བྲིས།',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'ལས་བསྟུན་གཞི་རིམ་བཟོས།'
         },
         'write-readme': {
@@ -2420,7 +2420,7 @@ ${mode} ཡི་སོར་བཞག་རྒྱུན་འཁྱོངས་
           title: 'endpoint སྣོན་བྱེད།'
         },
         'ui-component': {
-          body: 'ཡོད་པའི་གཞི་རིམ་ནས་ [component] བཟོས། མགྱོགས་པོར་འཚོལ་བ། སྟོང་པ། ནོར་འགྱུར། གང་གསལ་བའི་གནས་སྟངས། 键盘ལག་ལེན་བྱེད་སྟངས།',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'UI component བཟོས།'
         },
         'sample-data': {
@@ -2428,11 +2428,11 @@ ${mode} ཡི་སོར་བཞག་རྒྱུན་འཁྱོངས་
           title: 'དཔེར་མོ་གནད་འགོག་བཟོས།'
         },
         'rename-across': {
-          body: '[old name] ནས་ [new name] ལ་བརྗེས་ནས་ བརྟག་བརྟ检验དང་ ཡིག་ཆ་ སྒྲིག་གསོའི་ཚང་མ་བརྗོས། བརྗེ་བརྗེས་མ་བྱས་གོང་ཐོ་དེ་སྟོན་ནོ།',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'ཆ་གསུམ་གྱི་ཀូཌ་ཚང་མ་བརྗོས།'
         },
         'extract-function': {
-          body: '[block] ནས་མིང་ཅན་གྱི་ལས་ག funzione ཞིག་དང་བརྟག་བརྟ检验ཅིག་ཕྱིར་འདོན་གྱིས། བྱེད་ལས་འདྲ་བར་ཉར་ཅིག',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'ལས་ག funzione ཕྱིར་འདོན་གྱིས།'
         },
         'migrate-api': {
@@ -2441,7 +2441,7 @@ ${mode} ཡི་སོར་བཞག་རྒྱུན་འཁྱོངས་
         },
         'update-deps': {
           body: '[dependency] ལ་ཆར་མཐུན་གྱི་ལེབ་གསར་ཤོག་གི་འགྱུར་བ་བརྒྱབ་ཅིག',
-          title: 'Update dependencies'
+          title: 'Dependencies དགོངས་གསོ།'
         },
         'format-pass': {
           body: '[path] ཐོག་ཏུ་ formatter བཀོལ་ནས་ commit  különཔོ་ཞིག་གྱིས།',
@@ -2457,27 +2457,27 @@ ${mode} ཡི་སོར་བཞག་རྒྱུན་འཁྱོངས་
         },
         'trace-dataflow': {
           body: '[value] མ་ལེན་པ་ནས་ཉར་ཚེར་བར་བརྒྱུད་པ་རྣམས་བཟུང་གྱིས།',
-          title: 'Trace the data flow'
+          title: 'Data flow བརྒྱུད་རིམ་བཟུང་།'
         },
         'quiz-me': {
-          body: '[topic] སྐོར་ལ་དྲི་བ་ ༥ བརྒྱུད་ནས་བརྟག་བརྟ检验གྱིས།',
-          title: 'བརྟག་བརྟ检验གྱིས།'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Recover a broken state'
         },
         'reading-list': {
           body: '[topic] སྐོར་ལ་ཀློག་དགོས་ཡིག་ཆའི་ཐོ་ཞིག་སྤྲོད་གྱིས།',
           title: 'ཀློག་ཡིག་ཐོ་བཟོས།'
         },
         'profile-hotpath': {
-          body: '[path or function] ၏效能བརྟག་པ་དང་ གྲོན་ཆེའི་གནད་ ༣ སྟོན་ནོ།',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'Hot path བརྟག་པ།'
         },
         'reduce-tokens': {
-          body: '[prompt or request] གྱི་ token གྲོན་ཆ་ 절반 ལ་བཅག་གྱིས།',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'Token གྲོན་ཆ་བཅག་པ།'
         },
         'cache-plan': {
           body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
-          title: '缓存སྣོན་'
+          title: 'Recover a broken state'
         },
         'query-tuning': {
           body: '[query] མabilisསུ་གཏོང་ཞིང་འགོ་མ་དང་མཇུག་གི་འཆར་གཞི་སྟོན་ནས། གལ་ཏེ་འཆར་གཞི་འགྱུར་བ་མེད་ན། དེ་ལྟར་བརྗོད་ནས་མཚམས་འཇོག་གྱིས།',
@@ -2492,24 +2492,24 @@ ${mode} ཡི་སོར་བཞག་རྒྱུན་འཁྱོངས་
           title: 'လေགོ་བཟོ་བཅོས།'
         },
         'set-format': {
-          body: 'ལទ្ធོག་སྔོན་དུ་སྟོན་ཅིང་། དེའི་རྗེས་སུ་རྒྱབ་སྐྱོར་གྱི་རིག་རྩའི་གཅིག་གམ་གསུམ་སྟོན། སྔོན་འགྲོའི་གཏམ་དང་མཇུག་གི་སྡོམ་པ་མི་དགོས།',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'ལན་གྱི་མ་ལེབ་བཟོ་བཅོས།'
         },
         'define-boundaries': {
           body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
-          title: 'Define do and do not'
+          title: 'བྱེད་དགོས་པ་དང་མ་བྱེད་དགོས་པ་གཏན་འགོག་གྱིས།'
         },
         'remember-context': {
           body: 'འདི་ [fact] རྟག་པའི་རྒྱབ་ལྗོངས་སུ་ཉར་ནས། མ་འོངས་པའི་ལས་ session ནང་དྲི་བ་མེད་པར་བེད་སྤྱོད་བྱེད།',
           title: 'རྒྱབ་ལྗོངས་འདི་དྲན་ནས།'
         },
         'explain-my-style': {
-          body: 'ངའི་གཏམ་གྱི་མཇུག་མ་རྣམས་ཀློག་ནས་ངའི་ལས་ཀ་བྱེད་སྟངས་སྐོར་ལ་ ነጥར་ལྔ་ཡོད། དེ་ནས་དེའི་དང་མཐུན་པར་ཁྱོད་ཀྱིས་ཅི་ཞིག་བཅོས་དགོས་པ་བརྗོད།',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'ངའི་སྟངས་ཀློག་ནས།'
         },
         'release-checklist': {
-          body: '[version] གི་ထုတ်སྤེལ་རྣམ་གྱུར་རེའུ་མིག་བྲིས། ཅི་ཞིག་བདེན་པར་བརྟག་ནུས་པ། ཅི་ཞིག་འགྲེལ། ཅི་ཞིག་གསལ་བསྒྲགས་བྱེད། དང་ rollback བྱེད་པའི་གatil ཅི་ཡིན་པ་བྲིས།',
-          title: 'ထုတ်སྤེལ་རྣམ་གྱུར་རེའུ་མིག'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Recover a broken state'
         },
         'migration-plan': {
           body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
@@ -2524,7 +2524,7 @@ ${mode} ཡི་སོར་བཞག་རྒྱུན་འཁྱོངས་
           title: 'ཉེན་ཁ་ཐོ་རེའུ།'
         },
         'rollback-plan': {
-          body: '[change] གི་ rollback འཆར་གཞི་བྲིས། ཕྱིར་འགྱུར་གྱི་གོ་རིམ་གསལ་པོ། གནས་资料ཅི་ཞིག་ཉར་དགོས་པ། དང་ rollback ལེགས་པར་བྱུང་བ་ཇི་ལྟར་དཔང་རྟགས་སྟོན་པ་བྲིས།',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'Rollback འཆར་གཞི།'
         },
         'debug-repro': {

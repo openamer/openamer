@@ -133,7 +133,7 @@ export const fj = defineLocale({
       elevenLabsRejectedKey: 'ElevenLabs e salaga ki na tavutini API (401).',
       gatewayAuthFailed: 'Auta i vakarorogo i tuilevaka — tio ki na API_SERVER_KEY.',
       methodNotAllowed:
-        'The desktop backend rejected that request (405 Method Not Allowed). Try restarting OpenAmer Desktop.',
+        'Na irawa ni desktop e sega ni talia na kerekere oya (405 Method Not Allowed). Tovolea mo tekivu tale na OpenAmer Desktop.',
       microphonePermission: 'E salaga na vakataleka o mikrofoni.',
       openaiRejectedApiKey: 'OpenAI e salaga ki na tavutini API.',
       openaiTtsNeedsKey: 'OpenAI TTS e needi na VOICE_TOOLS_OPENAI_KEY na OPENAI_API_KEY.',
@@ -680,7 +680,7 @@ export const fj = defineLocale({
       sshTrustHint: 'Na ki noni na ki ni te host e trust ka pin — na gaga e mua na vakalutu.',
       sshHostTitle: 'Srua',
       sshHostDesc: '`user@host`, se na irini Host mai na `~/.ssh/config`.',
-      sshHostPick: 'Select a host…',
+      sshHostPick: 'Digitaka e dua na host…',
       sshHostPickTitle: 'Hosita',
       sshHostPickDesc: 'E ia na hosita aliasi mai `~/.ssh/config`, na Toa mo vakatauraga e kina.',
       sshHostCustom: 'Toa (vakatauraga)…',
@@ -818,7 +818,7 @@ export const fj = defineLocale({
     model: {
       loading: 'E loa na konfigurasi ni modeli...',
       appliesDesc:
-        'Applies to new sessions. Use the model picker in the composer to hot-swap the active chat.',
+        'E yaco ki na veitalanoa vou. Vakayagataka na digidigi ni model ena composer me veisautaki vakatotolo na veitalanoa sa oqo tiko.',
       provider: 'Kamuniaga',
       model: 'Tauka',
       applying: 'E lolotu...',
@@ -894,7 +894,8 @@ export const fj = defineLocale({
       loading: 'E loloi na provider...',
       connectAccount: 'Soro na account',
       haveApiKey: 'E ia na API key se?',
-      intro: 'Sign in with a subscription — no API key to copy. OpenAmer runs the browser sign-in for you, right here in the app.',
+      intro:
+        'Curu yani ena dua na subscription — e sega ni API key mo kopitaka. OpenAmer e vakayacora na curu yani ena browser vei iko, eke ga ena app.',
       connected: 'I soro',
       collapse: 'Cudra',
       connectAnother: 'Soro na provider tale',
@@ -1531,7 +1532,7 @@ export const fj = defineLocale({
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Vavaka ni oni i home',
-        help: 'Display name for the home channel in logs and status output.'
+        help: 'Yaca ni vakaraitaki ni home channel ena logs kei na status output.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Vakalevu cei grog a iMessage',
@@ -1555,7 +1556,7 @@ export const fj = defineLocale({
       },
       SLACK_BOT_TOKEN: {
         label: 'Token ni bot ni Slack',
-        help: 'Use the bot token from OAuth & Permissions after installing your Slack app.',
+        help: 'Vakayagataka na token ni bot mai na OAuth & Permissions ni oti na nomu vakaisovaki na app ni Slack.',
         placeholder: 'Makena na token ni bot ni Slack'
       },
       SLACK_APP_TOKEN: {
@@ -2048,7 +2049,7 @@ Biutaka ga me tiko na ${mode} default.`,
       renamed: 'I su ni vakacake',
       renameFailed: 'I otri na su ni vakacake',
       renameTitle: 'Vakacake na karo',
-      renameDesc: 'Give this chat a memorable title. Leave empty to clear.',
+      renameDesc: 'Solova e dua na yaca ni veitalanoa oqo e daunanumi. Biuta ga me lala me vakasavi.',
       untitledPlaceholder: 'Karo e se titi',
       ageNow: 'nisoo',
       actionsFor: title => `Cakacaka me baleti ${title}`,
@@ -2579,7 +2580,8 @@ Biutaka ga me tiko na ${mode} default.`,
     },
     maybeLater: 'Muri kama',
     manualTitle: 'Whakawhaka mai i terminali',
-    manualBody: 'You installed OpenAmer from the command line, so updates run there too. Paste this into your terminal:',
+    manualBody:
+      'O vakaisovaki OpenAmer mai na command line, o koya e rawa talega ni vakayacori na updates ikea. Vakapipita oqo ena nomu terminal:',
     manualPickedUp: 'Ka picking mai OpenAmer i te vershioni nui inaigi āku kā whakatuwhera.',
     guiSkewTitle: 'Whakawhaka mai i desktop app',
     guiSkewBody:
@@ -2588,7 +2590,7 @@ Biutaka ga me tiko na ${mode} default.`,
     copied: 'Ua tākopi',
     done: 'Ua vaka',
     applyingBody:
-      'The OpenAmer updater takes over in its own window and reopens OpenAmer automatically when it’s done. Please don’t reopen OpenAmer yourself while it’s updating.',
+      'Na updater ni OpenAmer ena cakacaka ena kena wini, ka na vakadomora tale vakamatata na OpenAmer ni oti. Kakua ni vakadomora tale na OpenAmer ena gauna e vakaraitaka tiko.',
     applyingBodyBackend:
       'Kei te whakamahi te remote backend i te whakawhaka mai, ka restart vulei. Ka reconnect vulei i OpenAmer āku ko hoki mai.',
     applyingClose: 'Ka close tēnei window āku e rere ana te whakawhaka mai, ka reopen vulei i OpenAmer iā ia.',
@@ -2985,7 +2987,7 @@ Biutaka ga me tiko na ${mode} default.`,
     hide: 'Tago',
     openPreview: 'Vakatoka i-vakachapula',
     openInBrowser: 'Vakatoka ki te browser',
-    sourceLineTitle: 'Click to select · shift-click to extend · drag to composer',
+    sourceLineTitle: 'Klik me digitaka · shift-klik me vakabalavu · dreta ki na composer',
     source: 'ITUKU',
     renderedPreview: 'VAKACHAPULA',
     diff: 'TE DIFFERENCE',
@@ -3032,7 +3034,8 @@ Biutaka ga me tiko na ${mode} default.`,
       restarting: 'OpenAmer ke toe restart...',
       askRestart: 'Vakauta OpenAmer ena restart te server',
       restartingTitle: 'Te restart o te preview server',
-      restartingMessage: 'OpenAmer is working in the background. Watch the preview console for progress.',
+      restartingMessage:
+        'E cakacaka tiko na OpenAmer ena background. Raica na preview console me mo raica na kena yaco.',
       restartFailed: 'E fail te restart o te server',
       hideConsole: 'Hide te preview console',
       showConsole: 'Show te preview console',
@@ -3296,8 +3299,8 @@ Biutaka ga me tiko na ${mode} default.`,
           pendingAction: 'Dusi'
         },
         session_search_recall: {
-          done: 'Searched session history',
-          pending: 'Searching session history',
+          done: 'Sa vaqaqai na itukutuku ni veitalanoa',
+          pending: 'Sa vaqaqai tiko na itukutuku ni veitalanoa',
           pendingAction: 'E daru'
         },
         terminal: {
@@ -3311,8 +3314,8 @@ Biutaka ga me tiko na ${mode} default.`,
           pendingAction: 'E vakauveki'
         },
         vision_analyze: {
-          done: 'Analyzed image',
-          pending: 'Analyzing image',
+          done: 'Sa vakadikevi na iyaloyalo',
+          pending: 'Sa vakadikevi tiko na iyaloyalo',
           pendingAction: 'E vakasaqau'
         },
         web_extract: {

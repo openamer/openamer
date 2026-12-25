@@ -220,7 +220,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `bo` | བོད་སྐད | Tibetan | 94% | 97% | LTR |
 | `ti` | ትግርኛ | Tigrinya | 95% | 96% | LTR |
 | `to` | Lea faka-Tonga | Tonga | 94% | 90% | LTR |
-| `torbeski` | Torbeški | Torbeški | 95% | 97% | LTR |
+| `torbeski` | Torbeški | Torbeški | 95% | 96% | LTR |
 | `zh-hant` | 繁體中文 | Traditional Chinese | 96% | 99% | LTR |
 | `ts` | Xitsonga | Tsonga | 93% | 77% | LTR |
 | `tn` | Setswana | Tswana | 92% | 97% | LTR |
