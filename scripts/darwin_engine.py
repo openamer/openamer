@@ -676,6 +676,14 @@ def quarantine(fitness: dict, threshold: int = 0, dry_run: bool = True,
         # they belong in the probe queue, not the graveyard.
         if not s.get("measured", True):
             continue
+        # A dead reference is a repair order, not a death sentence: probe=0.0
+        # means a path named in the SKILL.md no longer resolves, which is often
+        # a renamed file in an otherwise sound skill (127 such skills measured
+        # 2026-12-25). It costs rank (-5) but does not by itself move a skill
+        # out of the library. Only a defect the skill itself declares - its own
+        # check failing, or a cron job of it failing - convicts.
+        if not (s.get("verify_failed") or s.get("health_failed")):
+            continue
         if name in protected:
             continue  # skill referenced by a job -> never quarantine blindly
         src = SKILLS_DIR / name
@@ -1982,6 +1990,8 @@ def compute_fitness() -> dict:
             "usage": usage,
             "health": health,
             "measured": measured,
+            "verify_failed": verify_passed is False,
+            "health_failed": health_entry not in (None, "ok"),
             "structure": structure,
             "age_penalty": round(age_penalty, 2),
             "age_days": age_days,

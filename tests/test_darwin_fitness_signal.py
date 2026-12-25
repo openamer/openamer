@@ -112,13 +112,30 @@ def test_an_undeclared_check_is_not_a_failure(sandbox):
     assert darwin.quarantine(fit, threshold=0, dry_run=True) == []
 
 
-def test_failed_probe_is_measurable_and_quarantinable(sandbox):
-    _write(darwin.PROBE_FILE, {"skills": {"failed": {"score": 0.0}}})
+def test_a_dead_reference_costs_rank_but_does_not_convict(sandbox):
+    """probe=0.0 = a named path no longer resolves: repair order, not verdict.
+
+    Measured 2026-12-25: 127 skills carry exactly this. Moving all of them out
+    of the library because a formula changed would delete capabilities that
+    still work, so the penalty is rank (-5) and nothing else.
+    """
+    _write(darwin.PROBE_FILE, {"skills": {"probed": {"score": 0.0}}})
     fit = darwin.compute_fitness()
-    assert fit["failed"]["fitness"] == -5
-    assert fit["failed"]["measured"] is True
+    assert fit["probed"]["fitness"] == -5
+    assert fit["probed"]["measured"] is True
+    assert fit["probed"]["verify_failed"] is False
+    assert darwin.quarantine(fit, threshold=0, dry_run=True) == []
+
+
+def test_a_cron_failure_convicts(sandbox, monkeypatch):
+    """A skill whose own job fails is a defect it declares itself."""
+    monkeypatch.setattr(darwin, "_cron_skill_status",
+                        lambda: {"probed": "error"})
+    fit = darwin.compute_fitness()
+    assert fit["probed"]["fitness"] == -5
+    assert fit["probed"]["health_failed"] is True
     moved = darwin.quarantine(fit, threshold=0, dry_run=True)
-    assert [m["skill"] for m in moved] == ["failed"]
+    assert [m["skill"] for m in moved] == ["probed"]
 
 
 def test_quarantine_never_convicts_an_unmeasured_skill(sandbox):
@@ -151,8 +168,8 @@ def test_quarantine_is_bounded_per_run(sandbox):
         d.mkdir()
         (d / "SKILL.md").write_text("# dead\n", encoding="utf-8")
         names.append(d.name)
-    _write(darwin.PROBE_FILE, {"skills": {n: {"score": 0.0} for n in names}})
+    _write(darwin.VERIFY_FILE, {"skills": {n: {"passed": False} for n in names}})
     fit = darwin.compute_fitness()
-    assert all(fit[n]["fitness"] == -5 for n in names)
+    assert all(fit[n]["fitness"] == -3 for n in names)
     moved = darwin.quarantine(fit, threshold=0, dry_run=True, max_per_run=25)
     assert len(moved) == 25
