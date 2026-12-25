@@ -7,14 +7,13 @@ from pathlib import Path
 import numpy as np
 import pytest
 
-# oa_studio renders with scipy.signal, and scipy is deliberately NOT a core
-# dependency (pyproject.toml: "only packages used by EVERY session belong in
-# dependencies"). Without this guard the import below raises ModuleNotFoundError
-# during collection, which kills the whole CI slice instead of skipping one
-# file. Locally, where scipy is installed, every test below really runs.
-pytest.importorskip("scipy", reason="oa_studio needs scipy.signal; optional dep")
-
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
+# oa_studio imports scipy at module load. scipy is a dev/test dependency (see
+# pyproject [dev]) so CI runs these tests for real; a contributor without it gets
+# a clean skip instead of a collection error that takes the whole pytest slice
+# down with it (measured 2026-12-25: `ERROR tests/scripts/test_oa_studio.py`
+# failed 4041 passed / 0 failed and left main red).
+pytest.importorskip("scipy", reason="oa_studio imports scipy.signal at module load")
 import oa_studio as S
 
 
