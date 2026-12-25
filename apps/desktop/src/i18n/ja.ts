@@ -2486,63 +2486,63 @@ export const ja = defineLocale({
         },
         'set-tone': {
           body: '今後は[口調、例：率直で簡潔]で回答してください。コードとコミットは英語のままにしてください。',
-          title: 'Set the tone'
+          title: 'トーンを設定'
         },
         'set-format': {
-          body: 'Answer with the result first, then at most three supporting lines. No preamble, no summary at the end.',
-          title: 'Set the answer format'
+          body: '最初に結果を示し、その後は補足を最大3行。前置きも末尾の要約も不要。',
+          title: '回答形式を設定'
         },
         'define-boundaries': {
-          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
-          title: 'Define do and do not'
+          body: 'このプロジェクトのルールとして記憶: 常に[これを行う]、決して[これはしない]。以後、確認なしで適用。',
+          title: 'すべきことと禁止事項を定義'
         },
         'remember-context': {
-          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
-          title: 'Remember this context'
+          body: 'これを永続コンテキストとして保存: [事実]。今後のセッションで確認なしに使用。',
+          title: 'このコンテキストを記憶'
         },
         'explain-my-style': {
-          body: 'Read my last messages and describe my working style in five points, then tell me what you should change to fit it.',
-          title: 'Read my style'
+          body: '最近のメッセージを読み、私の仕事スタイルを5点で説明し、合わせるために変更すべきことを教えて。',
+          title: '私のスタイルを読み取る'
         },
         'release-checklist': {
-          body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
-          title: 'Release checklist'
+          body: '[バージョン]のリリースチェックリストを作成: 検証済みの項目、出荷物、告知内容、ロールバックのトリガー。',
+          title: 'リリースチェックリスト'
         },
         'migration-plan': {
-          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
-          title: 'Migration plan'
+          body: '[変更]の移行計画を作成: 手順の順序、二重実行しても安全なもの、各段階の検証方法。',
+          title: '移行計画'
         },
         'test-plan': {
-          body: 'Write the test plan for [feature]: the cases that matter, one test each, and which one you would write first.',
-          title: 'Test plan'
+          body: '[機能]のテスト計画を作成: 重要なケース、各1テスト、最初に書くならどれか。',
+          title: 'テスト計画'
         },
         'risk-register': {
-          body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
-          title: 'Risk register'
+          body: '[計画]のリスクを、発生可能性、影響、各リスクの最も安価な早期シグナルとともに列挙。',
+          title: 'リスク登録簿'
         },
         'rollback-plan': {
-          body: 'Write the rollback plan for [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
-          title: 'Rollback plan'
+          body: '[変更]のロールバック計画を作成: 正確な戻し手順、保持すべきデータ、ロールバック成功の証明方法。',
+          title: 'ロールバック計画'
         },
         'debug-repro': {
-          body: 'Build the smallest reproduction of [bug] and show it failing. No fix before the repro is reliable.',
-          title: 'Build a reproduction'
+          body: '[バグ]の最小再現を作成し、失敗することを示す。再現が信頼できるまで修正しない。',
+          title: '再現を作成'
         },
         'read-stacktrace': {
-          body: 'Read this stack trace, name the first frame that belongs to us, and say what state the code was in at that point.',
-          title: 'Read the stack trace'
+          body: 'このスタックトレースを読み、自チームの最初のフレームを特定し、その時点のコードの状態を説明。',
+          title: 'スタックトレースを読む'
         },
         'flaky-test': {
-          body: 'Find out why [test] is flaky: is it timing, shared state or the environment? Report the evidence, then fix the cause.',
-          title: 'Tame a flaky test'
+          body: '[テスト]が不安定な理由を特定: タイミング、共有状態、環境のどれか。証拠を報告してから原因を修正。',
+          title: '不安定なテストを安定させる'
         },
         'env-diff': {
-          body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
-          title: 'Compare environments'
+          body: '[もの]が動作する環境と失敗する環境を比較: バージョン、パス、環境変数、権限。',
+          title: '環境を比較'
         },
         'recover-state': {
-          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
-          title: 'Recover a broken state'
+          body: 'この状態は壊れている: [症状]。まだ無事なものを特定してバックアップし、検証可能な手順を1つずつ実行して修復。',
+          title: '壊れた状態を復旧'
         }
       }
     }

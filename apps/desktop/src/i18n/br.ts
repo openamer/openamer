@@ -2248,7 +2248,297 @@ Lezit goullo evit mirout dre ziouer ${mode}.`,
     attachments: count => `${count} pezh stag${count === 1 ? '' : 's'}`,
     previewLabel: label => `Alberz ${label}`,
     couldNotPreview: label => `Não foi possível visualizar ${label}`,
-    removeAttachment: label => `Remover ${label}`
+    removeAttachment: label => `Remover ${label}`,
+    promptLab: {
+      title: 'Labourva ar promptoù',
+      description: "Klaskit, furchit dre sujed, pe savit ho promptoù hoc'h-unan.",
+      searchPlaceholder: 'Kavout promptoù',
+      saved: 'Promptoù saveteet',
+      savedEmpty: "Prompt saveteet ebet c'hoazh",
+      topicsTitle: 'Sujedoù',
+      showLess: "Diskouez nebeutoc'h",
+      showMore: "Diskouez muioc'h",
+      filterAll: 'Holl',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Ma re',
+      empty: 'Prompt ebet ne glot',
+      emptyHint: "Dibabit ur sujed all pe skarzit ar c'hlask.",
+      newPrompt: 'Prompt nevez',
+      newPromptTitle: 'Titl',
+      newPromptBody: "Testenn ar prompt gant [lec'hioù-goulloù]",
+      savePrompt: 'Saveteiñ ar prompt',
+      cancelPrompt: 'Nullañ',
+      bookmark: 'Sinediñ ar prompt',
+      unsavePrompt: 'Dilemel ar sined',
+      removePrompt: 'Dilemel ar prompt',
+      suggestedByCore: 'Kinniget gant OpenAmer',
+      createdByYou: "Krouet ganeoc'h",
+      insertHint: 'war ur prompt e lakaer anezhañ er skridaozer',
+      topics: {
+        analyze: 'Dielfennañ',
+        ask: 'Ask',
+        assist: 'Skoazell',
+        followUp: "Kenderc'h",
+        code: 'Kod',
+        create: 'Krouiñ',
+        edit: 'Kemmañ',
+        learn: 'Desket',
+        optimize: 'Optimizat',
+        personalize: 'Personnalizat',
+        prepare: 'Dibennat',
+        troubleshoot: 'Drepañ ar gud'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Compare an analyse spered gant skoazellat gant an analyse manual evit [purpose]: perak, taouezioù kamm, ha piv method eo ar gwinner evit pep kez.',
+          title: 'Compare an analyse spered gant an analyse manual'
+        },
+        'compare-options': {
+          body: 'Roll anavezoù hag ezavezoù [Option A] ha [Option B] evit [project] ouzhpenn ar memm kriterioù, ha reommdez unan gant an abeg.',
+          title: 'Balanse an dibouroù A ha B'
+        },
+        'compare-history': {
+          body: "Compare penaos [projects or approaches] en doa en [time range] ha tennou al leskony eo c'hoazh aplik.",
+          title: 'Compare an disamzer kent'
+        },
+        'summarize-differences': {
+          body: "Summarize an diforc'hioù penn-dou [tool 1] ha [tool 2] evit [use case] en ur taolenn: barregezh, koust, striv, risk.",
+          title: "Summarize diforc'hioù an ardivi"
+        },
+        'root-cause': {
+          body: 'Analyze [symptom] ha digouez an abeg diañ ouzhpenn an efekt kent. Evit pep hipotez, anvann ar gwiver a vankañ anezhi.',
+          title: 'Digouez an abeg ouzhpenn ar symptom'
+        },
+        'measure-claim': {
+          body: 'Va bremañ eo [claim]. Termit ar vuziañ rañj a prennek anezhi peurlañ, gourveit anezhi ha danevellit an niver.',
+          title: 'Treuzit ur bremañ en ur vuziañ'
+        },
+        'clarify-scope': {
+          body: 'Araok ma implementit [task], askit pemp kevenn a chom da gemm an arlod.',
+          title: "Sklaerit a-raok d'ober"
+        },
+        'challenge-assumptions': {
+          body: "Roll eus an holl amañezioù en ema an arventennañ a ra an arventennañ a ra d'ar [area]. Merkit anezhoù bet verifiet hag anezhoù kozh.",
+          title: 'Diskouez an amañezioù kuzh'
+        },
+        'whats-missing': {
+          body: 'Petra a vank amañ evit_calls [goal] bet graet? Anvit an toull en prennañ, an arventennoù, an teoù hag an drein dre zifreñ dre vras.',
+          title: "Petra a vank c'hoazh"
+        },
+        'decision-record': {
+          body: "Skrivit ur enrolladur kozh a dec'hazh evit [decision]: ar gontest, an dibarrioù considered, an dibab, an konsevoù, hag ar pe a vefe en eilenn.",
+          title: "Skrivit un enrolladur dec'hazh"
+        },
+        'second-opinion': {
+          body: "Unvit evel ur gwritour Douetusus eus [plan or code]. E pelec'h e c'hallit c'hoazh mont en daou, hag eus pelec'h eo ar gwarch kentañ?",
+          title: 'Kaout ur vel eil'
+        },
+        'plan-my-day': {
+          body: "Urzhiañ an labourioù digor eus ar projekt dre gwerz an tredan, ha dibabit an tri trawalc'h a rankec'h ober hiziv, gant ar reasun evit pep unan.",
+          title: 'Planit ma deiz'
+        },
+        'summarize-thread': {
+          body: "Summarit ar gaozeadenn-ma: dec'hazhoù graet, kwestioù digor, hag ar pe a vo da-heul. Chomit dindan 150 ger.",
+          title: 'Summarit ar filadenn-ma'
+        },
+        'draft-reply': {
+          body: "Kavit ur repons evit [message] em moj: kozh, rañv, hep kempenn. Anvit an trawalc'h unan a c'hoazh eus daou eo da goulout.",
+          title: 'Kavit ur repons'
+        },
+        checklist: {
+          body: "Tremuit [goal] en ur roll klont urzhiañ gant ur pas verifiet dre bep trawalc'h, evit ne c'hall ket bezañ merket graet hep prenn.",
+          title: 'Tremuit anezhi en ur roll klont'
+        },
+        'meeting-notes': {
+          body: "Tremuit an notennoù-ma en trawalc'hioù ober gant an oberiant hag ar pas da-heul, goude neuzeu roll an pe a n'eo ket c'hoazh desamet.",
+          title: 'Notennoù en oberiant'
+        },
+        'resume-work': {
+          body: "Lennit stad arret ar projekt-ma ha kementit din kalz eus pelec'h hor stopas, petra a zo verifiet, hag ar pas da-heul unan.",
+          title: "Adlakaat e pelec'h hor stopas"
+        },
+        'find-open-todos': {
+          body: "Searchit ar projekt-ma evit TODO, FIXME hag hentelloù kodoù en dem, goude urzhiañ anezhoù dre ar risk bras ma vezon lec'het.",
+          title: 'Kavit an eoù kuzh'
+        },
+        'recap-session': {
+          body: "Tremuit ar sezenn diwezhat war [topic]: petra a ch'eoñ bet cheñchet an disk, petra a voa nebeut lakaat, hag petra a c'hoazh eo da prenn.",
+          title: 'Tremuit ar sezenn diwezhat'
+        },
+        'catch-up-changes': {
+          body: "Diskouit din petra a ch'eoñ bet cheñchet er [date or commit] abaoe, ha tregouez an cheñchimoù oberiant diouzh an adkempennioù hag an urzhiañ.",
+          title: "Kavout ar c'hemmoù"
+        },
+        'restore-context': {
+          body: "Adkrouiñ ma kontest evit [task] diouzh ar repo ha an notennoù: petra a zo, penaos a testet, ha penaos e c'hall bezañ brudet.",
+          title: 'Adkrouiñ ma kontest'
+        },
+        'code-review': {
+          body: "Adwelet ar c'hemmoù evit ar regrizion, ar c'heñvelioù lezet ha testoù lezet. Diskouez ar c'heñvelioù gant an nebeud, ar restr ha al linenn.",
+          title: "Adwelet ar c'heñvelioù"
+        },
+        'implementation-plan': {
+          body: "Skrivit ur pleg implijadur berr a-raok tapout ar c'heñvelioù: restroù, urzh ar c'hemmoù, riskoù, ha penaos bezañ gwiriet pep fazenn.",
+          title: 'Pleg implijadur'
+        },
+        'explain-this': {
+          body: "Diskouez penaos e ober ha lakaat ac'hanomp d'ar restroù pennañ: an dibarzh, ar c'hweletad roadennoù, ha ar rann n'eo ket sklaer.",
+          title: "Diskouez ar c'heñvel-mañ"
+        },
+        'write-tests': {
+          body: "Skrivit ar testoù a zo bet lezet gant ar c'hemmoù, en ur lakaat unan a c'hwint a-raok ar c'heñvel. Lakaat anezho da zont ha diskouez an disoc'h.",
+          title: 'Skrivit ar testoù lezet'
+        },
+        'find-bug': {
+          body: "Kavout petra a c'hall [symptom] bezañ. Ouzhpennañ ur c'hypoteseur un nebeud, aotren pe lezet e gant ur meziad, ha hepken e vo kemeret ar c'heñvel.",
+          title: 'Kavout ar bug'
+        },
+        'tighten-diff': {
+          body: "Dizout ar c'hemmoù da difar ar diff leun a c'hall reizhañ ar c'heñvel. Listit petra e vo lezet diouzh ha petra.",
+          title: 'Mirout ar diff reizh'
+        },
+        'scaffold-feature': {
+          body: "Krouiñ [feature] diouzh an hini d'ar fin: model roadennoù, dibarzh, testoù ha teuliadoù. Anavit pep restr a zo krouet.",
+          title: 'Krouiñ ur ziskouez'
+        },
+        'write-readme': {
+          body: 'Skrivit ur README evit ar strollad-mañ: petra a zo, penaos e vez o klask, penaos e vez gwiriet, ha limitoù a zo klevet.',
+          title: 'Skrivit ar README'
+        },
+        'api-endpoint': {
+          body: 'Ouzhpennañ ur finell evit [resource]: route, gwirion, kasioù a-zhomm, ha test evit pep kas. Heuliañ ar patromoù a zo anezho.',
+          title: 'Ouzhpennañ ur finell'
+        },
+        'ui-component': {
+          body: 'Krouiñ [component] gant ar primitivoù a zo anezho: stadoù evit kargañ, goullo, fazi, ha klok, ouzhpenn an dornad.',
+          title: 'Krouiñ ur ziskouez UI'
+        },
+        'sample-data': {
+          body: "Krouiñ roadennoù skouer realistek evit [entity]: 20 llinenn a ziskouez ar c'heñvelioù a rank bezañ bet krouet gant ar UI.",
+          title: 'Krouiñ roadennoù skouer'
+        },
+        'rename-across': {
+          body: "Adenvel [old name] da [new name] e pep lec'h, testoù, teulioù, kefl. Diskouez ar listenn a-raok.",
+          title: "Adenvel e-barzh ar c'heñvel kod"
+        },
+        'extract-function': {
+          body: "Tremen [block] e-barzh fennad anvet gant test. Gwiriañ ar c'heñvel hag izel sikour war an anv.",
+          title: 'Tremen fennad'
+        },
+        'migrate-api': {
+          body: "Migelezh [call site] d'ar [new API]. Listañ pep difar c'heñvel ha tapout test evit pep hini.",
+          title: "Migelezh d'ar [new API]"
+        },
+        'update-deps': {
+          body: "Hizivaat [dependency] d'ar stumm neves a c'hellfe, laouen ar gwirioù, ha diskouez petra a zo bet tennet gant ar diff a zo gwellit.",
+          title: 'Hizivaat an daskouezioù'
+        },
+        'format-pass': {
+          body: "Laouen ar formatour war [path] e-barzh ur c'hemm disheñvel. Diskouez ar diff a zo hepken formatour.",
+          title: 'Pass hepken formatour'
+        },
+        'tour-codebase': {
+          body: "Diskouez maez readañ eus ar c'heñvel kod: pennadoù c'hennañ a zo an hini a zegas an hini, e urzh reizh, gant ur frazenn evit pep hini.",
+          title: "Maez readañ ar c'heñvel kod"
+        },
+        'teach-concept': {
+          body: "Stafadit [concept] en ur stumm a zo o c'houzout diwar [related thing], gant un skouer hag un trap.",
+          title: 'Stafadit an kavenn'
+        },
+        'trace-dataflow': {
+          body: 'Tremen [value] eus an hent e-barzh ar reizhiad betek enrollet ha lakaet. Anavezet pep hop gant restr ha fennad.',
+          title: "Tremen ar c'heñvel roadennoù"
+        },
+        'quiz-me': {
+          body: 'Koulennit ma e-unan war [topic] gant penbeveñ a goulenn a zo klevet, ha diskouez an hini ma vefe bet leusket.',
+          title: 'Koulennit ma'
+        },
+        'reading-list': {
+          body: 'Diskouez ur roll readañ berr war [topic]: an tarzhioù pennañ, evit pep hini an respont hag an nebeut a zo.',
+          title: 'Krouiñ ur roll readañ'
+        },
+        'profile-hotpath': {
+          body: "Profil [path or function] ha anvout ar c'hostoù uhelañ a c'hellfe gant niveroù. Cheñch netra ebet betek ma vo adkavet ar c'heñvel.",
+          title: "Profil ar c'heñvel tro"
+        },
+        'reduce-tokens': {
+          body: "Tremen ar kost token [prompt or request] d'ar c'hadenn hep leusket an dres a c'hellfe cheñch an respont. Diskouez an hini a-raok ha goude.",
+          title: 'Diminiezañ ar kost token'
+        },
+        'cache-plan': {
+          body: "Krouiñ ar cache evit [call]: alc'hwez, invalidadur, risk staleness ha test a ziskouez ne c'hell ket bezañ lennet stalen.",
+          title: 'Ajoutout un cache'
+        },
+        'query-tuning': {
+          body: 'Rendre [query] plouezh ha show ar plan arake hag efis. Ma ne change ket ar plan, kompozout ha stop.',
+          title: 'Ajusta ar query'
+        },
+        'bundle-size': {
+          body: 'Esplika pentao [bundle] e zo vraset gant [size] ha dileit evit ne change ket ar comportement. Prouez ar differens a size.',
+          title: 'Kouezhat ar bundle'
+        },
+        'set-tone': {
+          body: 'Kaoz bremañ, petañ e [tone, e.g. blunt and short]. Gardez ar kod ha ar commits e saozneg.',
+          title: 'Seta ar ton'
+        },
+        'set-format': {
+          body: "Deuet gant ar resultad kuit, ha c'hwi tri linnoù support. Na eus ket preambul, na summary e fin.",
+          title: 'Seta ar format an answer'
+        },
+        'define-boundaries': {
+          body: "Kouezhat ar riles these project: bezañ [do this], n'ouez ket [do that]. Aplikaout evit ne rakiz ket.",
+          title: 'Define do ha do not'
+        },
+        'remember-context': {
+          body: 'Stokaout honañ e context durable: [fact]. Deuzet gant e sessions future evit ne rakiz ket.',
+          title: 'Kouezhat ar context'
+        },
+        'explain-my-style': {
+          body: 'Lennou mo last messages ha deskriva mo working style e pemp point, ha lennout panbed e vezañ change evit fit.',
+          title: 'Lennou mo style'
+        },
+        'release-checklist': {
+          body: 'Skriva ar release checklist evit [version]: panbed e zo verified, panbed e ship, panbed e zo announced, ha ar rollback trigger.',
+          title: 'Release checklist'
+        },
+        'migration-plan': {
+          body: 'Skriva ar migration plan evit [change]: order a steps, panbed e run twice safely, ha panbed e verifyar poch stage.',
+          title: 'Migration plan'
+        },
+        'test-plan': {
+          body: 'Skriva ar test plan evit [feature]: ar cases a matter, un test poch, ha panbed e skrivaout kuit.',
+          title: 'Test plan'
+        },
+        'risk-register': {
+          body: 'Listet ar risks a [plan] gant likelihood, impact ha ar cheapest early signal poch.',
+          title: 'Risk register'
+        },
+        'rollback-plan': {
+          body: 'Skriva ar rollback plan evit [change]: steps back exact, panbed a data must be preserved, ha panbed e prouez ar rollback e feat.',
+          title: 'Rollback plan'
+        },
+        'debug-repro': {
+          body: "Kreuñit ar reproduk시ounn sleezest evit [bug] ha tudennit e fall. N'eo ket evit kemmañ ken ne veze ket ar reproduk시ounn reliable.",
+          title: 'Kreuñit ur reproduk시ounn'
+        },
+        'read-stacktrace': {
+          body: "Lennit ar stack trace-mañ, namedit ar c'hama kuit a zo honne, ha digiteit penaolet e oa ar kod war an noktañ.",
+          title: 'Lennit ar stack trace'
+        },
+        'flaky-test': {
+          body: 'Skarzit pentireg pe ar pezh a ra [test] flaky: timing, state partaget pe an environnemnt? Reportit an traezhou, ha kemmañ an achistr.',
+          title: 'Tameit ur test flaky'
+        },
+        'env-diff': {
+          body: 'Komparezit an environnemnt penaos [thing] functioning gant hini penaos e fall: versions, paths, env vars, permissions.',
+          title: 'Komparezit environnemnts'
+        },
+        'recover-state': {
+          body: 'Ar state-mañ eñezet eo: [symptom]. Determinit pe zo eus ket ket ket, back-up it, ha repairit gant un step verifiable war unwe.',
+          title: 'Recoverit ur state eñezet'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Ajantoù',

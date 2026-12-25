@@ -2257,7 +2257,7 @@ export const ba = defineLocale({
       searchPlaceholder: 'Промпттар табыу',
       saved: 'Һаҡланған промпттар',
       savedEmpty: 'Һаҡланған промпттар әһә юҡ',
-      topics: 'Темалар',
+      topicsTitle: 'Темалар',
       showLess: 'Аҙыр күрһәт',
       showMore: 'Күбрәк күрһәт',
       filterAll: 'Барлыҡы',
@@ -2275,7 +2275,271 @@ export const ba = defineLocale({
       removePrompt: 'Промптты юҡ ит',
       suggestedByCore: 'OpenAmer тарапынан тәкдим ителгән',
       createdByYou: 'Һеҙ тарапынан яҙылған',
-      insertHint: 'промптҙа баҫҡыҙ — уны яҙу редакторына өстәй'
+      insertHint: 'промптҙа баҫҡыҙ — уны яҙу редакторына өстәй',
+      topics: {
+        analyze: 'Талдау',
+        ask: 'Үҙеү',
+        assist: 'Ярҙамлыу',
+        followUp: 'Эслеш',
+        code: 'Код',
+        create: 'Яҙыу',
+        edit: 'Төҙәмәләү',
+        learn: 'Өҙөнөү',
+        optimize: 'Оптимизациялау',
+        personalize: 'Шәхсиләштереү',
+        prepare: 'Әҙерләү',
+        troubleshoot: 'Мәселеләрҙе хәл итеү'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: '[purpose] өсөн AI ярҙамлы талдауҙы ҡул менән талдау менән салыштыр: көсөндөр, күҙһөмдөр һәм ҡайҙан мөмкинлек өҫтөнөш өсөн өстөн өтөр.',
+          title: 'AI-ты ҡул менән талдау менән салыштыр'
+        },
+        'compare-options': {
+          body: '[Option A] һәм [Option B] варианттарының [project] өсөн бер уҡ та критерий буйынса өстөн һәм кеменеклерегән тәкшер, һуң берәүһен сөнөбе менән тәҡдим ит.',
+          title: 'A һәм B варианттарын салыштыр'
+        },
+        'compare-history': {
+          body: '[projects or approaches] [time range] даурында нисек эшләгәнен салыштыр һәм һәр ҡашан ҡулланыла торған һөҙүмдәр алы.',
+          title: 'Үткән эшләмде салыштыр'
+        },
+        'summarize-differences': {
+          body: '[tool 1] һәм [tool 2] ҡоралының [use case] өсөн төп айырмаларын таблицада ҡыҙартып һәм: мөмкинлек, хараҡат, көрәш, ҡурҡ.',
+          title: 'Ҡоралдар айырмаларын ҡыҙартып һәм'
+        },
+        'root-cause': {
+          body: '[symptom] талда, таңып сөнөн яуып эффекттан айыр. Һәр гипотеза өсөн уны һөҙөткән тикшереүҙе ата.',
+          title: 'Сөнөн таңыптан айыр'
+        },
+        'measure-claim': {
+          body: 'Менең телгәмем — [claim]. Уны икеләү йәки йоқ итеүсе өсөн төп үлчәүне билгелә, һуң үлчәп, һөҙөмдә һәрбит күрсәт.',
+          title: 'Телгәмәне үлчәүгә әйләндер'
+        },
+        'clarify-scope': {
+          body: '[task] ғамҙдәргән алдында миңгә үҙҙеңде дизайнды иң күп үҙгәртә торған биш күрәтле төшөрмә һөйлә.',
+          title: 'Төҙөргән алдында аныҡла'
+        },
+        'challenge-assumptions': {
+          body: 'Был план [area] ҡағыҙында үткән һәр бөтө һөкүмде исемлеккә индер. Ҡайҙары ҙаңланған, Ҡайҙары ҡараһан икәнлеген билләр.',
+          title: 'Йәшерен һөкүмдәр асыл'
+        },
+        'whats-missing': {
+          body: '[goal] уңылған итеп әйтү өсөн бында нимә етмәй? Дәлилдәр, тестар, документация һәм хаталарды эшләү бушлығын айырып һәр итеп.',
+          title: 'Әләһидә нимә етмәй'
+        },
+        'decision-record': {
+          body: '[decision] өсөн ҡыҫҡа қырҙан ҡарар ҡабул ҡағыҙында яҙ: шарт, ҡаралған варианттар, һуңар, эҙелмәләр һәм уны йылмаштырырға нимә керек.',
+          title: 'Ҡарар ҡабул ҡағыҙында яҙ'
+        },
+        'second-opinion': {
+          body: '[plan or code] ҡара һөкүмите менән сынғыс рецензент кеү эшлә. Уның иң беренсе ҡайҙа ватылғанын һәм уға иң арзан ҡағыҙ һәрт һуңарды әйт.',
+          title: 'Икенсе фекер алы'
+        },
+        'plan-my-day': {
+          body: 'Был проекттағы ашыҡ эштәрҙе төкөмдәр буйынса йәйлә һәм бүгөн миңгә өлдө көндө өсөн өсө һәр итеп һәм уның сәбәбен айт.',
+          title: 'Көндөм бүлә'
+        },
+        'summarize-thread': {
+          body: 'Был әңгәмәне ҡыҫҡарла: ҡабул ителгән ҡарарлар, асыҡ һөрҙөрҙәр һәм алдағы күрәләк. 150 һүҙҙең аҫтында ҡалдыр.',
+          title: 'Был тарипты ҡыҫҡарла'
+        },
+        'draft-reply': {
+          body: '[message] ға миндәм тауышымда яуап яҙ: ҡыҫҡа, фактик, артыҡ сөйләүҙеҙ. Уларҙан миңгә әләһидә бер нәмә керек икән әйт.',
+          title: 'Яуап яҙ'
+        },
+        checklist: {
+          body: '[goal] һәр элемент өсөн тикшерү аҡымдары булған тартиплы бәҙелгә әйләндер, шундаҡы дәлилдәрҙең бөтәнөсөн бүгелгән итеп белгеләнмәһен.',
+          title: 'Былды бәҙелгә әйләндер'
+        },
+        'meeting-notes': {
+          body: 'Был яҙмаларҙы эш һөрҙәргә әйләндер, һуңарҙы һәм күрәк аҡымдарын күрсәт, һуңар алдағы тартипты бәҙелгә.',
+          title: 'Яҙмаларҙы эшкә әйләндер'
+        },
+        'resume-work': {
+          body: 'Был проекттың хәҙерки хәләтен уҡып, ҡайҙа туҡтағаныбыҙҙы, нимә тикшергән һәм күрәк күрәк аҡымды айт.',
+          title: 'Туҡтаған урындан дауам ит'
+        },
+        'find-open-todos': {
+          body: 'Был проектта TODO, FIXME һәм ярым өткән код юлдарын тап, уларҙы ялғыз ҡалдырылған хәлдә хәвдәр буйынса йәйлә.',
+          title: 'Асыҡ үрән тап'
+        },
+        'recap-session': {
+          body: '[topic] буйынса һуңғы сеансты ҡыҫҡарла: дискта нимә үҙгәргән, нимә тик әйтелгән һәм әләһидә дәлилдәр керек.',
+          title: 'Recap the last session'
+        },
+        'catch-up-changes': {
+          body: 'Show me what changed in this repo since [date or commit] and separate behaviour changes from refactors and formatting.',
+          title: 'Catch up on changes'
+        },
+        'restore-context': {
+          body: 'Rebuild my context for [task] from the repo and the notes: what it does, how it is tested, and where it usually breaks.',
+          title: 'Restore my context'
+        },
+        'code-review': {
+          body: 'Review the current change for regressions, dropped edge cases and missing tests. Report findings by severity, with the file and line.',
+          title: 'Code review'
+        },
+        'implementation-plan': {
+          body: 'Write a short implementation plan before touching code: files, order of changes, risks, and how each step is verified.',
+          title: 'Implementation plan'
+        },
+        'explain-this': {
+          body: 'Explain how this works and point me to the key files: entry point, data flow, and the non-obvious part.',
+          title: 'Explain this code'
+        },
+        'write-tests': {
+          body: 'Write the tests this change is missing, including one that fails before the fix. Run them and show the output.',
+          title: 'Write the missing tests'
+        },
+        'find-bug': {
+          body: 'Find why [symptom] happens. Form one hypothesis at a time, prove or kill it with a measurement, and only then change code.',
+          title: 'Find the bug'
+        },
+        'tighten-diff': {
+          body: 'Reduce this change to the smallest diff that solves the problem. List what you would leave out and why.',
+          title: 'Keep the diff small'
+        },
+        'scaffold-feature': {
+          body: 'Scaffold [feature] end to end: data model, entry point, tests and docs. Name every file you create.',
+          title: 'Scaffold a feature'
+        },
+        'write-readme': {
+          body: 'Write a README for this project: what it does, how to run it, how to verify it works, and the known limits.',
+          title: 'Write the README'
+        },
+        'api-endpoint': {
+          body: 'Add an endpoint for [resource]: route, validation, error cases and a test per case. Follow the existing patterns.',
+          title: 'Add an endpoint'
+        },
+        'ui-component': {
+          body: 'Build [component] with the existing primitives: states for loading, empty, error and full, plus keyboard access.',
+          title: 'Build a UI component'
+        },
+        'sample-data': {
+          body: 'Реалистик мисал мәғлүмәттәрен [entity] өсөн булдырырға: UI үтеп үтүе кәрәкле 20 юл, чикле хәлдәрҙе аҫтында күрһәтә.',
+          title: 'Мисал мәғлүмәттәрен булдырырға'
+        },
+        'rename-across': {
+          body: '[old name]-ны [new name]-ға ауыстырырға, тесттар, документтар, конфигурация да. Төзәтмәләрдән элек исемлек күрһәтегеҙ.',
+          title: 'Код нигеҙендә ауыстырырға'
+        },
+        'extract-function': {
+          body: '[block]-ты исемле функцияға алмаштырырға, тест менән. Хәрәкәт бердәй, исем дөрөҫлөгөн аңлатығыҙ.',
+          title: 'Функцияны алмаштырырға'
+        },
+        'migrate-api': {
+          body: '[call site]-ны [new API]-ға күсергә. Һәр айырманы исемләп, һәрберен тест менән тәьмин итегеҙ.',
+          title: 'Яңы API-ға күсерергә'
+        },
+        'update-deps': {
+          body: '[dependency]-ны иң яңа ярашлы версияға яңыртырга, тикшеренеүҙәрҙе башҡарығыҙ, һәм ниндидер хата булғандығын дифф менән билдәләйтегеҙ.',
+          title: 'Кушымталарҙы яңыртырга'
+        },
+        'format-pass': {
+          body: '[path]-та форматировканы аерым коммит итеп башҡарығыҙ, шунан һуңғы үҙгәреш аңлаешлы булһын. Дифф форматлау гына икәнлеген дәлилләгез.',
+          title: 'Форматировканы гына үтек'
+        },
+        'tour-codebase': {
+          body: 'Код нигеҙен 5 файл менән таныштырырға: иң мөһиме, дөрес тәртиптә, һәрберендә бер җөмлә.',
+          title: 'Код нигеҙен ҡарарға'
+        },
+        'teach-concept': {
+          body: '[concept]-ны [related thing] тураһында белгәнемә нигеҙләнеп өйрәтегеҙ, бер эшләнгән мисал һәм бер кыҫҡарма менән.',
+          title: 'Концептты өйрәтегеҙ'
+        },
+        'trace-dataflow': {
+          body: '[value]-ны системаға кергәндән башлап, һаҡланған һәм күрсәтелгәнгә тиклем йолаһын изәгез. Һәр аттап файл һәм функция исемен билдәләйтегеҙ.',
+          title: 'Мәғлүмәт йолаһын изәгез'
+        },
+        'quiz-me': {
+          body: '[topic] буйынса 5 һорау бирегеҙ, һәрберсе ауырраҡ, һәм мин дөрөҫ булмағандарын аңлатығыҙ.',
+          title: 'Сорау бирегеҙ'
+        },
+        'reading-list': {
+          body: '[topic] буйынса кыска уҡыу исемлеген бирегеҙ: беренсе төп чыганактар, һәрберенең ни яуап бирә, ни бирә алмағанын күрһәтегеҙ.',
+          title: 'Уҡыу исемлеген тәртипкә сал'
+        },
+        'profile-hotpath': {
+          body: '[path or function]-ны профиллағыҙ, иң ҙур өстәлгән 3 хыялны сандар менән билдәләйтегеҙ. Тикшеренеү яңынан башталмасына тиклем берни дә үҙгәртмәгез.',
+          title: 'Ырыҫ йолаһын профилла'
+        },
+        'reduce-tokens': {
+          body: '[prompt or request]-тың токен хыялын яртыга кыскартығыҙ, ләкин җавапны үҙгәртмәгән өлештәрҙе югалтмағыҙ. Алдан-алтыра күрсәтегеҙ.',
+          title: 'Токен ҡыҙырын кеҫәйт'
+        },
+        'cache-plan': {
+          body: '[call] өсөн кэш төҙөм: аҡтар, инвалидация, күскәнлек хәвфи һәм күскән уҡыу мөмкин булмауын дәлиләйҙәнгән тест.',
+          title: 'Кэш өҫтө'
+        },
+        'query-tuning': {
+          body: '[query] тиҙерәк ҡыл һәм планды элек һәм һуң күрсәт. План үҙгәрмәһә, шулай итеп әйт һәм туҡта.',
+          title: '[query]-ны яхшырт'
+        },
+        'bundle-size': {
+          body: '[bundle] [size] бәйенә өсөүгә нисек күрәк булғанын һәм эш-хәрәләте үҙгәрмәйенсә әҙәр өҙөн. Күләм айырмаһын дәлилә.',
+          title: 'Бандлды кеҫәйт'
+        },
+        'set-tone': {
+          body: 'Хәҙер алдан [tone, e.g. blunt and short] жауап бир. Кодты һәм коммиттар инглиз телендә ҡал.',
+          title: 'Тонды белгилә'
+        },
+        'set-format': {
+          body: 'Жауапты ҡөҙөр менән башла, аҫтан күрәнән артыҡ өҙөн юҡ. Кереш һәм аҙында йомоҡ юҡ.',
+          title: 'Жауап формаһын белгилә'
+        },
+        'define-boundaries': {
+          body: 'Осы проект өсөн ҡағиҙаларды иҙе: һәр ваҡыт [do this], һәр ваҡыт [do that] ҡылма. Һәрҙа тағыҙып үтмәйсә ҡулланы.',
+          title: 'Ҡағиҙаны һәм ҡыйылманы билгелә'
+        },
+        'remember-context': {
+          body: 'Оны тоҙоҡло контекст итеп һәрлә: [fact]. Киләсә сеанстарҙа һәрҙа тағыҙып ҡулланы.',
+          title: 'Осы контекстты иҙе'
+        },
+        'explain-my-style': {
+          body: 'Һуңғы хәбәрҙәрҙе уҡып, эш стилемде биш пунктта һәрлә, һуң минем уныңға ярашыу өсөн нимә үҙгәртәһен әйт.',
+          title: 'Стилемде уҡы'
+        },
+        'release-checklist': {
+          body: '[version] өсөн релиз текшерү исемлеген яҙ: нимә тикшәргән, нимә тапшырыла, нимә иглан ҡылған, ҡайтарыу шарты.',
+          title: 'Релиз текшерү исемлеге'
+        },
+        'migration-plan': {
+          body: '[change] өсөн миграция планын яҙ: аҡымдар тәртибе, ике тапҡын хәвфһеҙ икән икән, һәр этапты нисек тикшәрә.',
+          title: 'Миграция планы'
+        },
+        'test-plan': {
+          body: '[feature] өсөн тест планын яҙ: мөһим һөртөргөләр, һәр һөртөргөлгә бер тест, һәм ҡайһыны беренсе итеп яҙасаң.',
+          title: 'Тест планы'
+        },
+        'risk-register': {
+          body: '[plan] хәвфтәрен ихтималлығы, тәьсире һәм һәр һөртөргөлгә иң арзан иртә билгеләүе менән исемлә.',
+          title: 'Хәвф регистры'
+        },
+        'rollback-plan': {
+          body: '[change] үчен кертіү планын языҙ: тереңгә ҡайтыуҙың аныҡ ҡадамдары, һәр ниндәй мәҙлумәт һуҙылыу керек, һәм кертіү уңышлы булғанын нисек дәлиләргә күрсәтәм.',
+          title: 'Кертіү планы'
+        },
+        'debug-repro': {
+          body: '[bug] бүгендәргә иң бәләкәй воспроизведение һөкүмите һөкүмите һәм уның уңыҡҙыны күрсәтегез. Воспроизведение тағы тикшән булмағанса төҙәтүгә кермәй.',
+          title: 'Воспроизведение һөкүмите'
+        },
+        'read-stacktrace': {
+          body: 'Ошбу стек эҙеүен уҡығыҙ, безгә ҡараған иң беренсе кадрҙы атап үткәр, һәм шул ваҡытта кодтың хәлен айтып бир.',
+          title: 'Стек эҙеүен уҡығыҙ'
+        },
+        'flaky-test': {
+          body: '[test] нисек һәр уҡым тикшәрләнгән икән: ваҡыт, уртаҡ бүләк һәм төшөнмә сәүәбендәме? Дәлилдәрҙе һөкүмите, һәм сәүәбен төҙәт.',
+          title: 'Һәр уҡым тикшәрләнгән тестты тышта'
+        },
+        'env-diff': {
+          body: '[thing] эшләгән төшөнмәне уның уңыҙмаған төшөнмәһе менән салыштырығыҙ: версиялар, юлдар, төшөнмә үҙгәндәре, хоҡуҙлар.',
+          title: 'Төшөнмәләрҙе салыштырығыҙ'
+        },
+        'recover-state': {
+          body: 'Ошбу хәл бүргән: [symptom]. Нисек әҙер саҡлалғанын билдәрегез, һәр күнмәле өҫтөп һуҙығыҙ, һәм бер һәр тикшәрләнә торған ҡадам менән төҙәтегез.',
+          title: 'Бүргән хәлде асылығыҙ'
+        }
+      }
     }
   },
   statusStack: {

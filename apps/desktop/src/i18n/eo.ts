@@ -786,7 +786,7 @@ export const eo = defineLocale({
       saveServer: 'Savi servilokon',
       test: 'Testi konekton',
       testing: 'Testante...',
-      testOk: count => `Konektita — ${count} ${count === 1 ? 'ilo' : 'iloj'} disponeblas`,
+      testOk: count => `Konektita — ${count} ilo${count === 1 ? 'ilo' : 'iloj'} disponeblas`,
       testFailed: 'Konekto malsukcesis',
       enableServer: name => `Ŝalti ${name}`,
       disableServer: name => `Malŝalti ${name}`,
@@ -2250,6 +2250,296 @@ Lasu malplena por konservi la ${mode} defaŭltan.`,
         label: 'Klarigu ĉi tion',
         description: 'Trairu kiel funkcias la elektita kodo kaj ligilu al la ŝlosilaj dosieroj.',
         text: 'Bonvolu klarigi kiel ĉi tio funkcias kaj montri al mi la ŝlosilajn dosierojn.'
+      }
+    },
+    promptLab: {
+      title: 'Prompta laboratorio',
+      description: 'Serĉu, foliumu laŭ temo aŭ konservu viajn proprajn promptojn.',
+      searchPlaceholder: 'Trovi promptojn',
+      saved: 'Konservitaj promptoj',
+      savedEmpty: 'Ankoraŭ neniuj konservitaj promptoj',
+      topicsTitle: 'Temoj',
+      showLess: 'Montri malpli',
+      showMore: 'Montri pli',
+      filterAll: 'Ĉiuj',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Miaj',
+      empty: 'Neniu prompto kongruas',
+      emptyHint: 'Elektu alian temon aŭ malplenigu la serĉon.',
+      newPrompt: 'Nova prompto',
+      newPromptTitle: 'Titolo',
+      newPromptBody: 'Prompta teksto kun [lokokupiloj]',
+      savePrompt: 'Konservi prompton',
+      cancelPrompt: 'Nuligi',
+      bookmark: 'Legosigni prompton',
+      unsavePrompt: 'Forigi legosignon',
+      removePrompt: 'Forigi prompton',
+      suggestedByCore: 'Sugestita de OpenAmer',
+      createdByYou: 'Kreita de vi',
+      insertHint: 'sur prompto enmetas ĝin en la redaktilon',
+      topics: {
+        analyze: 'Analizi',
+        ask: 'Peti',
+        assist: 'Asisti',
+        followUp: 'Sekva paŝo',
+        code: 'Kodo',
+        create: 'Krei',
+        edit: 'Redakti',
+        learn: 'Lerni',
+        optimize: 'Optimumigi',
+        personalize: 'Personigi',
+        prepare: 'Prepari',
+        troubleshoot: 'Solvi problemojn'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Komparu AI-asistan analizon kun mana analizo por [celo]: fortajĵojn, blindaj punktojn, kaj kiu metodo gajnas en kiu kazo.',
+          title: 'Komparu AI kun mana analizo'
+        },
+        'compare-options': {
+          body: 'Listu avantaĝojn kaj malavantaĝojn de [Opcio A] kaj [Opcio B] por [projekto] laŭ la samaj kriterioj, poste rekomendu unu kun la kialo.',
+          title: 'Pesu opciojn A kaj B'
+        },
+        'compare-history': {
+          body: 'Komparu, kiel [projektoj aŭ aliroj] rezultis dum [tempo-periodo], kaj eltiru la lecionojn, kiuj ankoraŭ validas.',
+          title: 'Komparu pasintan efikadon'
+        },
+        'summarize-differences': {
+          body: 'Resumu la ŝlosilajn diferencojn inter [ilo 1] kaj [ilo 2] por [uzokazo] en tabelo: kapablo, kosto, peneso, risko.',
+          title: 'Resumu diferencojn inter iloj'
+        },
+        'root-cause': {
+          body: 'Analizu [simptomon] kaj separu la ĉefan kaŭzon de la flankefiko. Por ĉiu hipotezo nomu la kontrolon, kiu falsus ĝin.',
+          title: 'Separu kaŭzon de simptomo'
+        },
+        'measure-claim': {
+          body: 'Mia aserto estas [aserto]. Definu la precizan mezuron, kiu pruvus aŭ malpruvus ĝin, poste rulu ĝin kaj raportu la nombron.',
+          title: 'Turnu aserton en mezuron'
+        },
+        'clarify-scope': {
+          body: 'Antaŭ ol implementi [taskon], demandu al mi la kvin demandoj, kies respondoj plej ŝanĝus la dezajnon.',
+          title: 'Klarigu antaŭ ol konstrui'
+        },
+        'challenge-assumptions': {
+          body: 'Listu ĉiun supozon pri [area] en ĉi tiu plano. Marku verifitajn kaj supozitajn.',
+          title: 'Malkovru kaŝitajn supozojn.'
+        },
+        'whats-missing': {
+          body: 'Kio mankas por diri [goal] plenumita? Nomo deficitojn en evidenco, testoj, dokumentoj, erar-traktado.',
+          title: 'Kio ankoraŭ mankas'
+        },
+        'decision-record': {
+          body: 'Skribu mallongan decidan registron por [decision]: kunteksto, konsideritaj opcioj, elekto, konsekvencoj, kaj kio reverŝos ĝin.',
+          title: 'Skribu decidan registron'
+        },
+        'second-opinion': {
+          body: 'Agxu kiel skeptika revizoro de [plan or code]. Kie vi kredus, ke ĝi rompiĝas unue, kaj kio estas la plej malmultekosta protekto kontraŭ tio?',
+          title: 'Ricevu alian opinion'
+        },
+        'plan-my-day': {
+          body: 'Ordigu la malfermajn taskojn laŭ efiko kaj elektu la tri aferojn, kiujn mi devus fari hodiaŭ, kun la kialo por ĉiu.',
+          title: 'Planu mian tagon'
+        },
+        'summarize-thread': {
+          body: 'Resume ĉi tiun konversacion: decidoj, malfermaj demandoj, kaj kio sekvas. Tenu sub 150 vortoj.',
+          title: 'Resume ĉi tiun fadenon'
+        },
+        'draft-reply': {
+          body: 'Redaktu respondon al [message] en mia voĉo: mallonga, fakta, sen plenplenaĵo. Nomo la unu aferon, kiun mi ankoraŭ bezonas de ili.',
+          title: 'Redaktu respondon'
+        },
+        checklist: {
+          body: 'Transformu [goal] en ordigitan kontrolliston kun verifika paŝo por ĉiu, tiel neniu povas marki plenumita sen evidenco.',
+          title: 'Transformu ĉi tion en kontrolliston'
+        },
+        'meeting-notes': {
+          body: 'Transformu ĉi tiujn notojn en agojn kun responsa persono kaj sekva paŝo, poste listu kio ankoraŭ ne decidita.',
+          title: 'Notoj en agoj'
+        },
+        'resume-work': {
+          body: 'Legu la aktualan staton de ĉi tiu projekto kaj diru al mi precize kie ni haltis, kio estas verifita, kaj la unu sekva paŝo.',
+          title: 'Resume kie ni haltis'
+        },
+        'find-open-todos': {
+          body: 'Serĉu en ĉi tiu projekto TODO, FIXME kaj duon-finitajn kodvojojn, poste ordigu ilin laŭ risko se lasita sola.',
+          title: 'Trovu malfermajn finojn'
+        },
+        'recap-session': {
+          body: 'Resume la lastan seancion pri [topic]: kio ŝanĝiĝis sur disko, kio estis nur asertita, kaj kio ankoraŭ bezonas prucon.',
+          title: 'Resume la lastan seancion'
+        },
+        'catch-up-changes': {
+          body: 'Montru al mi kio ŝanĝiĝis en ĉi tiu repo ekde [date or commit] kaj apartigu kondiĉajn ŝanĝojn de refaktorizoj kaj formatado.',
+          title: 'Kapti la ŝanĝojn'
+        },
+        'restore-context': {
+          body: 'Restarigi mian kontexton por [task] el la repo kaj la notoj: kion ĝi faras, kiel ĝi estas testata, kie ĝi kutime rompiĝas.',
+          title: 'Restarigi mian kontexton'
+        },
+        'code-review': {
+          body: 'Revizii la nunan ŝanĝon por regresioj, preterlasitaj randskazoj kaj mankantaj testoj. Raporti la rezultojn laŭ graveco, kun la dosiero kaj la linio.',
+          title: 'Kodrevizio'
+        },
+        'implementation-plan': {
+          body: 'Skribi mallongan implementoplanon antaŭ tuŝi kodon: dosieroj, ordo de ŝanĝoj, riskoj kaj kiel ĉiu paŝo estas kontrolata.',
+          title: 'Implementoplano'
+        },
+        'explain-this': {
+          body: 'Espliki kiel ĉi tio funkcias kaj indiki al mi la ŝlosilajn dosierojn: enirejo, datofluo kaj la neevidenta parto.',
+          title: 'Espliki ĉi tiun kodon'
+        },
+        'write-tests': {
+          body: 'Skribi la testojn kiujn mankas por ĉi tiu ŝanĝo, inkluzive unu kiu malsukcesas antaŭ la riparo. Ruli ilin kaj montri la eligon.',
+          title: 'Skribi la mankantajn testojn'
+        },
+        'find-bug': {
+          body: 'Trovi kial [symptom] okazas. Formuli unu hipotezon samtempe, pruvi aŭ malpruvi ĝin per mezuro, kaj nur tiam ŝanĝi kodon.',
+          title: 'Trovi la cimron'
+        },
+        'tighten-diff': {
+          body: 'Redukti ĉi tiun ŝanĝon al la plej malgranda diferenco kiu solvas la problemon. Listigi kion vi lasus for kaj kial.',
+          title: 'Teni la diferencon malgranda'
+        },
+        'scaffold-feature': {
+          body: 'Skafoldi [feature] de la fino al la fino: datomodelo, enirejo, testoj kaj dokumentado. Nomigi ĉiun dosieron kiun vi kreas.',
+          title: 'Skafoldi funkcion'
+        },
+        'write-readme': {
+          body: 'Skribi README por ĉi tiu projekto: kion ĝi faras, kiel ruli ĝin, kiel kontroli ke ĝi funkcias, kaj la konatajn limojn.',
+          title: 'Skribi la README'
+        },
+        'api-endpoint': {
+          body: 'Aldoni finpunkton por [resource]: ruta, validado, erarokazoj kaj po unu testo por kazo. Sekvi la ekzistantajn ŝablonojn.',
+          title: 'Aldoni finpunkton'
+        },
+        'ui-component': {
+          body: 'Konstrui [component] per la ekzistantaj primitivaj: statoj por ŝargado, malplena, eraro kaj plena, plus aliro per klavaro.',
+          title: 'Konstrui UI-komponenton'
+        },
+        'sample-data': {
+          body: 'Generi realismajn specimenajn datumojn por [entity]: 20 vicoj kiuj elmontras la randskazojn kiujn la UI devas elstari.',
+          title: 'Generi specimenajn datumojn'
+        },
+        'rename-across': {
+          body: 'Renomu [old name] al [new name] ĉie kie ĝi estas uzata, inkluzive de testoj, dokumentoj kaj agordoj. Montru la liston antaŭ redaktado.',
+          title: 'Renomu tra la kodbazo'
+        },
+        'extract-function': {
+          body: 'Elprenu [block] en nomitan funkcion kun test. Konservu la konduton identan kaj diru kial la nomo ĝusta.',
+          title: 'Elprenu funkcion'
+        },
+        'migrate-api': {
+          body: 'Migri [call site] al [new API]. Listu ĉiun kondutdiferencon kaj kovru ĉiun per test.',
+          title: 'Migri al la nova API'
+        },
+        'update-deps': {
+          body: 'Ĝisdatigu [dependency] al la plej nova kongrua versio, rulu la kontrolojn, kaj raportu kio rompita kun la diferenco kiu riparigis ĝin.',
+          title: 'Ĝisdatigu dependencojn'
+        },
+        'format-pass': {
+          body: 'Rulu la formatigilon sur [path] kiel aparta submeto tiel ke la sekva vera ŝanĝo estu legebla. Provu ke la diferenco estas nur formatigo.',
+          title: 'Nur formatigo'
+        },
+        'tour-codebase': {
+          body: 'Donu al mi legadon de ĉi tiu kodbazo: la kvin dosieroj kiuj plej bone klarigas ĝin, en la ĝusta ordo, kun unu frazo ĉiu.',
+          title: 'Videu la kodbazon'
+        },
+        'teach-concept': {
+          body: 'Instrui min [concept] ekde tio, kion mi jam scias pri [related thing], kun unu laborata ekzemplo kaj unu kaptrapaĵo.',
+          title: 'Instrui min la koncepton'
+        },
+        'trace-dataflow': {
+          body: 'Spurigu [value] de kie ĝi eniras la sistemon ĝis kie ĝi estas stokita kaj montrata. Nomo ĉiun salton laŭ dosiero kaj funkcio.',
+          title: 'Spurigu la datumfluon'
+        },
+        'quiz-me': {
+          body: 'Testu min pri [topic] per kvin demandoj, kiuj pli malfacilas, poste klarigu la demandojn, kiujn mi maltrafis.',
+          title: 'Testu min'
+        },
+        'reading-list': {
+          body: 'Donu al mi mallongan legliston pri [topic]: ĉefaj fontoj unue, por ĉiu kion ĝi respondu kaj kion ĝi ne.',
+          title: 'Kureti legliston'
+        },
+        'profile-hotpath': {
+          body: 'Profilu [path or function] kaj nomu la supraj tre tri kostoj kun nombroj. Ne ŝanĝu io ĝis la mezuro ripetita.',
+          title: 'Profilu la varma vojo'
+        },
+        'reduce-tokens': {
+          body: 'Malpligrandigu la tokenkoston de [prompt or request] je duonon sen perdi la partojn kiuj ŝanĝas la respondon. Montru la antaŭon kaj la poston.',
+          title: 'Malpligrandigu tokenkoston'
+        },
+        'cache-plan': {
+          body: 'Desegnu la kaŝmemoron por [call]: ŝlosilo, malvalidigo, risko de malfrueco kaj la test kiu pruvas ke malfrua legado ne povas okazi.',
+          title: 'Aldonu kaŝmemoron'
+        },
+        'query-tuning': {
+          body: 'Rapidigi [query] kaj montri la planon antaŭ kaj poste. Se la plano ne ŝanĝiĝas, diru tion kaj haltu.',
+          title: 'Agordi la demandon'
+        },
+        'bundle-size': {
+          body: 'Klarigi kio igis [bundle] kreski je [size] kaj forigi tion sen ŝanĝi la konduton. Pruvi la diferencon de grandeco.',
+          title: 'Malgrandigi la pakaĵon'
+        },
+        'set-tone': {
+          body: 'De nun respondu en [tone, e.g. blunt and short]. Kodo kaj commitaj mesaĝoj restu en angla.',
+          title: 'Agordi la tonon'
+        },
+        'set-format': {
+          body: 'Respondi unue per la rezulto, poste per maksimum tri apogaj linioj. Neniu enkonduko, neniu resumo ĉe la fino.',
+          title: 'Agordi la formaton de la respondo'
+        },
+        'define-boundaries': {
+          body: 'Memoru ĉi tiujn regulojn por ĉi tiu projekto: ĉiam [do this], neniam [do that]. Apliku ilin sen demandi denove.',
+          title: 'Defini kion fari kaj kion ne fari'
+        },
+        'remember-context': {
+          body: 'Konservi ĉi tion kiel dureman kontexton: [fact]. Uzu ĝin en estontaj sesioj sen demandi.',
+          title: 'Memoru ĉi tiun kontexton'
+        },
+        'explain-my-style': {
+          body: 'Legu miajn lastajn mesaĝojn kaj priskribu mian laborstilon en kvin punktoj, poste diru al mi kion vi devus ŝanĝi por adapti ĝin.',
+          title: 'Legu mian stilon'
+        },
+        'release-checklist': {
+          body: 'Skribi la eldontroliston por [version]: kio estas kontrolita, kio eldonas, kio estas anoncata, kaj la ŝaltilo por reverto.',
+          title: 'Eldontrolista listo'
+        },
+        'migration-plan': {
+          body: 'Skribi la migradoplanon por [change]: ordo de la paŝoj, kio povas ruli dufoje senprobleme, kaj kiel kontroli ĉiun etapon.',
+          title: 'Migradoplano'
+        },
+        'test-plan': {
+          body: 'Skribi la testoplanon por [feature]: la kazoj kiuj gravas, po unu testo por kiu, kaj kiun vi skribus unue.',
+          title: 'Testoplano'
+        },
+        'risk-register': {
+          body: 'Listigi la riskojn de [plan] kun probablo, efiko kaj la plej malmultekosta frua signo por ĉiu.',
+          title: 'Riskregistro'
+        },
+        'rollback-plan': {
+          body: 'Skribi la reverteplanon por [change]: precizaj paŝoj reen, kiaj datumoj devas esti konservataj, kaj kiel pruvi ke la reverto funkciis.',
+          title: 'Reverteplano'
+        },
+        'debug-repro': {
+          body: 'Konstruu la plej malgrandan reprodukton de [bug] kaj montru ĝian malsukceson. Neniu riparo antaŭ ol la reprodukto estas fidinda.',
+          title: 'Konstrui reprodukton'
+        },
+        'read-stacktrace': {
+          body: 'Legu ĉi tiun stakspuron, nomu la unuan kadron, kiu apartenas al ni, kaj diru, en kiu stato la kodo estis je tiu punkto.',
+          title: 'Legu la stakspuron'
+        },
+        'flaky-test': {
+          body: 'Malkovru, kial [test] estas malstabila: ĉu temas pri tempigo, komuna stato aŭ la medio? Raportu la pruvojn, poste riparu la kaŭzon.',
+          title: 'Bridu malstabilan teston'
+        },
+        'env-diff': {
+          body: 'Komparu la medion, en kiu [thing] funkcias, kun tiu, en kiu ĝi malsukcesas: versioj, vojoj, medivariabloj, permesoj.',
+          title: 'Komparu mediojn'
+        },
+        'recover-state': {
+          body: 'Ĉi tiu stato estas rompita: [symptom]. Determinu, kio ankoraŭ estas sendifekta, savkopiu ĝin, poste riparu po unu kontrolebla paŝo.',
+          title: 'Rekuperu rompitan staton'
+        }
       }
     }
   },

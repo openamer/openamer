@@ -2250,7 +2250,297 @@ export const cr = defineLocale({
     attachments: count => `${count} príloha${count === 1 ? '' : 's'}`,
     previewLabel: label => `Náhľad ${label}`,
     couldNotPreview: label => `Náhľad ${label} sa nepodaril`,
-    removeAttachment: label => `Odstrániť ${label}`
+    removeAttachment: label => `Odstrániť ${label}`,
+    promptLab: {
+      title: 'ᐄᐯᐤᐣ ᒫᐯᐣ',
+      description: 'ᐯᐤᐣᐯᐤᐣ, ᒫᐯᐣ ᐄᐯᐤᐣ, ᐄᐯᐤᐣ ᐄᐯᐤᐣ ᐄᐯᐤᐣ.',
+      searchPlaceholder: 'ᐯᐤᐣ ᐄᐯᐤᐣ',
+      saved: 'ᐄᐯᐤᐣ ᐄᐯᐤᐣ',
+      savedEmpty: 'ᐄᐯᐤᐣ ᐄᐯᐤᐣ ᐄᐯᐤᐣ',
+      topicsTitle: 'ᒫᐯᐣ',
+      showLess: 'ᐄᐯᐤᐣ ᐄᐯᐤᐣ',
+      showMore: 'ᐄᐯᐤᐣ ᐄᐯᐤᐣ',
+      filterAll: 'ᒫᐯᐣ',
+      filterCore: 'OpenAmer',
+      filterOwn: 'ᓂᐣ',
+      empty: 'ᐄᐯᐤᐣ ᐄᐯᐤᐣ',
+      emptyHint: 'ᒫᐯᐣ ᒫᐯᐣ ᐄᐯᐤᐣ.',
+      newPrompt: 'ᐄᐯᐤᐣ ᐄᐯᐤᐣ',
+      newPromptTitle: 'ᐄᐯᐤᐣ',
+      newPromptBody: 'ᐄᐯᐤᐣ ᐄᐯᐤᐣ',
+      savePrompt: 'ᐄᐯᐤᐣ ᐄᐯᐤᐣ',
+      cancelPrompt: 'ᐄᐯᐤᐣ',
+      bookmark: 'ᐄᐯᐤᐣ ᐄᐯᐤᐣ',
+      unsavePrompt: 'ᐄᐯᐤᐣ ᐄᐯᐤᐣ',
+      removePrompt: 'ᐄᐯᐤᐣ ᐄᐯᐤᐣ',
+      suggestedByCore: 'OpenAmer ᐄᐯᐤᐣ',
+      createdByYou: 'ᓂᐣ ᐄᐯᐤᐣ',
+      insertHint: 'ᐄᐯᐤᐣ ᐄᐯᐤᐣ',
+      topics: {
+        analyze: 'ᐄᐯᐤᐣ',
+        ask: 'Ask',
+        assist: 'Assist',
+        followUp: 'Follow-up',
+        code: 'Code',
+        create: 'Create',
+        edit: 'Edit',
+        learn: 'Learn',
+        optimize: 'Optimize',
+        personalize: 'Personalize',
+        prepare: 'Prepare',
+        troubleshoot: 'Troubleshoot'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Compare AI-assisted analysis with manual analysis for [purpose]: strengths, blind spots, and which method wins for which case.',
+          title: 'Compare AI with manual analysis'
+        },
+        'compare-options': {
+          body: 'List pros and cons of [Option A] and [Option B] for [project] against the same criteria, then recommend one with the reason.',
+          title: 'Weigh options A and B'
+        },
+        'compare-history': {
+          body: 'Compare how [projects or approaches] performed over [time range] and extract the lessons that still apply.',
+          title: 'Compare past performance'
+        },
+        'summarize-differences': {
+          body: 'Summarize the key differences between [tool 1] and [tool 2] for [use case] in a table: capability, cost, effort, risk.',
+          title: 'Summarize tool differences'
+        },
+        'root-cause': {
+          body: 'Analyze [symptom] and separate root cause from side effect. For each hypothesis name the check that would falsify it.',
+          title: 'Separate cause from symptom'
+        },
+        'measure-claim': {
+          body: 'My claim is [claim]. Define the exact measurement that would prove or disprove it, then run it and report the number.',
+          title: 'Turn a claim into a measurement'
+        },
+        'clarify-scope': {
+          body: 'Before you implement [task], ask me the five questions whose answers would most change the design.',
+          title: 'Clarify before building'
+        },
+        'challenge-assumptions': {
+          body: 'ᐄᐑᐠ ᒫᐑᐠ ᐋᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ [area]. ᒫᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ.',
+          title: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐋᐑᐠᐠ'
+        },
+        'whats-missing': {
+          body: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ [goal] ᐄᐑᐠᐠ? ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ.',
+          title: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ'
+        },
+        'decision-record': {
+          body: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ [decision]: ᐄᐑᐠᐠ, ᐄᐑᐠᐠ, ᐄᐑᐠᐠ, ᐄᐑᐠᐠ, ᐄᐑᐠᐠ.',
+          title: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ'
+        },
+        'second-opinion': {
+          body: 'ᐄᐑᐠ ᐄᐑᐠᐠ [plan or code]. ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ, ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ?',
+          title: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ'
+        },
+        'plan-my-day': {
+          body: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ.',
+          title: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ'
+        },
+        'summarize-thread': {
+          body: 'ᐄᐑᐠ ᐄᐑᐠᐠ: ᐄᐑᐠᐠ, ᐄᐑᐠᐠ, ᐄᐑᐠᐠ. ᐄᐑᐠᐠ 150 ᐄᐑᐠᐠ.',
+          title: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ'
+        },
+        'draft-reply': {
+          body: 'ᐄᐑᐠ ᐄᐑᐠᐠ [message]: ᐄᐑᐠᐠ, ᐄᐑᐠᐠ, ᐄᐑᐠᐠ. ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ.',
+          title: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ'
+        },
+        checklist: {
+          body: 'ᐄᐑᐠ [goal] ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ.',
+          title: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ'
+        },
+        'meeting-notes': {
+          body: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ, ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ.',
+          title: 'ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ'
+        },
+        'resume-work': {
+          body: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ, ᐄᐑᐠᐠ ᐄᐑᐠᐠ, ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ.',
+          title: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ'
+        },
+        'find-open-todos': {
+          body: 'ᐄᐑᐠ ᐄᐑᐠᐠ TODO, FIXME ᐄᐑᐠᐠ, ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ.',
+          title: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ'
+        },
+        'recap-session': {
+          body: 'ᐄᐑᐠ ᐄᐑᐠᐠ [topic]: ᐄᐑᐠᐠ, ᐄᐑᐠᐠ, ᐄᐑᐠᐠ.',
+          title: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ'
+        },
+        'catch-up-changes': {
+          body: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ [date or commit] ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ.',
+          title: 'ᒫᒫᐯ ᒫᒫᐯᐣ'
+        },
+        'restore-context': {
+          body: 'ᐄᐣᐣᐣ ᒫᒫᐯᐣ [task] ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ: ᐄᐣᐣᐣ ᐄᐣᐣᐣ, ᐄᐣᐣᐣ ᐄᐣᐣᐣ, ᐄᐣᐣᐣ ᐄᐣᐣᐣ.',
+          title: 'ᐄᐣᐣᐣ ᒫᒫᐯᐣ'
+        },
+        'code-review': {
+          body: 'ᐄᐣᐣᐣ ᒫᒫᐯᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ. ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ.',
+          title: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ'
+        },
+        'implementation-plan': {
+          body: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ: ᐄᐣᐣᐣ, ᐄᐣᐣᐣ, ᐄᐣᐣᐣ, ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ.',
+          title: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ'
+        },
+        'explain-this': {
+          body: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ: ᐄᐣᐣᐣ, ᐄᐣᐣᐣ, ᐄᐣᐣᐣ ᐄᐣᐣᐣ.',
+          title: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ'
+        },
+        'write-tests': {
+          body: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ, ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ. ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ.',
+          title: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ'
+        },
+        'find-bug': {
+          body: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ [symptom]. ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ, ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ, ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ.',
+          title: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ'
+        },
+        'tighten-diff': {
+          body: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ. ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ.',
+          title: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ'
+        },
+        'scaffold-feature': {
+          body: 'ᐄᐣᐣᐣ [feature] ᐄᐣᐣᐣ: ᐄᐣᐣᐣ, ᐄᐣᐣᐣ, ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ. ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ.',
+          title: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ'
+        },
+        'write-readme': {
+          body: 'ᐄᐣᐣᐣ README ᐄᐣᐣᐣ: ᐄᐣᐣᐣ, ᐄᐣᐣᐣ, ᐄᐣᐣᐣ, ᐄᐣᐣᐣ ᐄᐣᐣᐣ.',
+          title: 'ᐄᐣᐣᐣ README'
+        },
+        'api-endpoint': {
+          body: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ [resource]: ᐄᐣᐣᐣ, ᐄᐣᐣᐣ, ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ. ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ.',
+          title: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ'
+        },
+        'ui-component': {
+          body: 'ᐄᐣᐣᐣ [component] ᐄᐣᐣᐣ: ᐄᐣᐣᐣ, ᐄᐣᐣᐣ, ᐄᐣᐣᐣ ᐄᐣᐣᐣ, ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ.',
+          title: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ'
+        },
+        'sample-data': {
+          body: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ [entity]: ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ.',
+          title: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ'
+        },
+        'rename-across': {
+          body: '[old name] ᒫᓂ [new name] ᐄᐄᐄ ᐄᐄᐄ, ᐄᐄᐄ ᐄᐄᐄ ᐄᐄᐄ. ᐄᐄᐄ ᐄᐄᐄ ᐄᐄᐄ.',
+          title: 'ᐄᐄᐄ ᐄᐄᐄ ᐄᐄᐄ'
+        },
+        'extract-function': {
+          body: '[block] ᐄᐄᐄ ᐄᐄᐄ ᐄᐄᐄ. ᐄᐄᐄ ᐄᐄᐄ ᐄᐄᐄ ᐄᐄᐄ.',
+          title: 'ᐄᐄᐄ ᐄᐄᐄ'
+        },
+        'migrate-api': {
+          body: '[call site] ᐄᐄᐄ [new API]. ᐄᐄᐄ ᐄᐄᐄ ᐄᐄᐄ ᐄᐄᐄ.',
+          title: 'ᐄᐄᐄ ᐄᐄᐄ API'
+        },
+        'update-deps': {
+          body: '[dependency] ᐄᐄᐄ ᐄᐄᐄ, ᐄᐄᐄ ᐄᐄᐄ, ᐄᐄᐄ ᐄᐄᐄ.',
+          title: 'ᐄᐄᐄ ᐄᐄᐄ'
+        },
+        'format-pass': {
+          body: '[path] ᐄᐄᐄ ᐄᐄᐄ ᐄᐄᐄ. ᐄᐄᐄ ᐄᐄᐄ ᐄᐄᐄ.',
+          title: 'ᐄᐄᐄ ᐄᐄᐄ'
+        },
+        'tour-codebase': {
+          body: 'ᐄᐄᐄ ᐄᐄᐄ: ᐄᐄᐄ ᐄᐄᐄ, ᐄᐄᐄ ᐄᐄᐄ.',
+          title: 'ᐄᐄᐄ ᐄᐄᐄ'
+        },
+        'teach-concept': {
+          body: '[concept] ᐄᐄᐄ [related thing], ᐄᐄᐄ ᐄᐄᐄ ᐄᐄᐄ.',
+          title: 'ᐄᐄᐄ ᐄᐄᐄ'
+        },
+        'trace-dataflow': {
+          body: '[value] ᐄᐄᐄ ᐄᐄᐄ. ᐄᐄᐄ ᐄᐄᐄ ᐄᐄᐄ.',
+          title: 'ᐄᐄᐄ ᐄᐄᐄ'
+        },
+        'quiz-me': {
+          body: '[topic] ᐄᐄᐄ ᐄᐄᐄ, ᐄᐄᐄ ᐄᐄᐄ.',
+          title: 'ᐄᐄᐄ ᐄᐄᐄ'
+        },
+        'reading-list': {
+          body: '[topic] ᐄᐄᐄ: ᐄᐄᐄ ᐄᐄᐄ, ᐄᐄᐄ ᐄᐄᐄ.',
+          title: 'ᐄᐄᐄ ᐄᐄᐄ'
+        },
+        'profile-hotpath': {
+          body: '[path or function] ᐄᐄᐄ ᐄᐄᐄ. ᐄᐄᐄ ᐄᐄᐄ ᐄᐄᐄ.',
+          title: 'ᐄᐄᐄ ᐄᐄᐄ'
+        },
+        'reduce-tokens': {
+          body: '[prompt or request] ᐄᐄᐄ ᐄᐄᐄ. ᐄᐄᐄ ᐄᐄᐄ ᐄᐄᐄ.',
+          title: 'ᐄᐄᐄ ᐄᐄᐄ'
+        },
+        'cache-plan': {
+          body: '[call] ᐄᐄᐄ: ᐄᐄᐄ, ᐄᐄᐄ, ᐄᐄᐄ ᐄᐄᐄ.',
+          title: 'Add a cache'
+        },
+        'query-tuning': {
+          body: 'Make [query] faster and show the plan before and after. If the plan does not change, say so and stop.',
+          title: 'Tune the query'
+        },
+        'bundle-size': {
+          body: 'Explain what made [bundle] grow by [size] and remove it without changing behaviour. Prove the size difference.',
+          title: 'Shrink the bundle'
+        },
+        'set-tone': {
+          body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
+          title: 'Set the tone'
+        },
+        'set-format': {
+          body: 'Answer with the result first, then at most three supporting lines. No preamble, no summary at the end.',
+          title: 'Set the answer format'
+        },
+        'define-boundaries': {
+          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
+          title: 'Define do and do not'
+        },
+        'remember-context': {
+          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
+          title: 'Remember this context'
+        },
+        'explain-my-style': {
+          body: 'Read my last messages and describe my working style in five points, then tell me what you should change to fit it.',
+          title: 'Read my style'
+        },
+        'release-checklist': {
+          body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
+          title: 'Release checklist'
+        },
+        'migration-plan': {
+          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
+          title: 'Migration plan'
+        },
+        'test-plan': {
+          body: 'Write the test plan for [feature]: the cases that matter, one test each, and which one you would write first.',
+          title: 'Test plan'
+        },
+        'risk-register': {
+          body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
+          title: 'Risk register'
+        },
+        'rollback-plan': {
+          body: 'Write the rollback plan for [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
+          title: 'Rollback plan'
+        },
+        'debug-repro': {
+          body: 'ᐋᐱᐣ ᒫᓂᐣ ᐋᐱᐣᐣᐣ ᒫᐣ [bug] ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ. ᐄᐣᐣ ᐄᐣᐣ ᐋᐱᐣ ᒫᓂᐣ ᐋᐱᐣᐣᐣ ᒫᐣ.',
+          title: 'ᐋᐱᐣ ᐋᐱᐣᐣᐣ'
+        },
+        'read-stacktrace': {
+          body: 'ᐄᐣᐣ ᐄᐣᐣ ᐄᐣᐣ, ᐋᐱᐣ ᒫᓂᐣ ᐋᐱᐣᐣᐣ ᒫᐣ, ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ ᐄᐣᐣ.',
+          title: 'ᐄᐣᐣ ᐄᐣᐣ ᐄᐣᐣ'
+        },
+        'flaky-test': {
+          body: 'ᐋᐱᐣ ᒫᓂᐣ [test] ᐄᐣᐣ: ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ, ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ? ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ, ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ.',
+          title: 'ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ'
+        },
+        'env-diff': {
+          body: 'ᐋᐱᐣ ᒫᓂᐣ [thing] ᐄᐣᐣ ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ: ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ, ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ, ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ, ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ.',
+          title: 'ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ'
+        },
+        'recover-state': {
+          body: 'ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ: [symptom]. ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ, ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ, ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ.',
+          title: 'ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Atoskêwak',

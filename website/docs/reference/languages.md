@@ -57,49 +57,49 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 
 | Code | Language | English | CLI | Desktop | Dir |
 |---|---|---|---|---|---|
-| `ab` | Аҧсуа | Abkhazian | 94% | 96% | LTR |
-| `aa` | Afaraf | Afar | 95% | 84% | LTR |
-| `af` | Afrikaans | Afrikaans | 95% | 81% | LTR |
-| `ak` | Akan | Akan | 93% | 83% | LTR |
+| `ab` | Аҧсуа | Abkhazian | 94% | 97% | LTR |
+| `aa` | Afaraf | Afar | 95% | 85% | LTR |
+| `af` | Afrikaans | Afrikaans | 95% | 82% | LTR |
+| `ak` | Akan | Akan | 93% | 84% | LTR |
 | `sq` | Shqip | Albanian | 93% | 82% | LTR |
 | `am` | አማርኛ | Amharic | 94% | 97% | LTR |
 | `ar` | العربية | Arabic | 96% | 99% | RTL |
-| `an` | Aragonés | Aragonese | 91% | 84% | LTR |
+| `an` | Aragonés | Aragonese | 91% | 89% | LTR |
 | `hy` | Հայերեն | Armenian | 95% | 97% | LTR |
 | `as` | অসমীয়া | Assamese | 95% | 77% | LTR |
 | `av` | Авар | Avaric | 94% | 90% | LTR |
-| `ae` | Avesta | Avestan | 94% | 63% | LTR |
-| `ay` | Aymar aru | Aymara | 93% | 87% | LTR |
+| `ae` | Avesta | Avestan | 94% | 66% | LTR |
+| `ay` | Aymar aru | Aymara | 93% | 88% | LTR |
 | `az` | Azərbaycan | Azerbaijani | 93% | 97% | LTR |
-| `bm` | Bamanankan | Bambara | 95% | 74% | LTR |
-| `ba` | Башҡортса | Bashkir | 94% | 96% | LTR |
+| `bm` | Bamanankan | Bambara | 95% | 81% | LTR |
+| `ba` | Башҡортса | Bashkir | 94% | 97% | LTR |
 | `eu` | Euskara | Basque | 93% | 97% | LTR |
-| `be` | Беларуская | Belarusian | 94% | 86% | LTR |
+| `be` | Беларуская | Belarusian | 94% | 87% | LTR |
 | `bn` | বাংলা | Bengali | 94% | 97% | LTR |
 | `bh` | भोजपुरी | Bihari | 94% | 97% | LTR |
 | `bi` | Bislama | Bislama | 91% | 97% | LTR |
 | `bs` | Bosanski | Bosnian | 93% | 98% | LTR |
-| `br` | Brezhoneg | Breton | 94% | 84% | LTR |
+| `br` | Brezhoneg | Breton | 94% | 85% | LTR |
 | `bg` | Български | Bulgarian | 94% | 98% | LTR |
 | `my` | မြန်မာ | Burmese | 95% | 97% | LTR |
 | `ca` | Català | Catalan | 91% | 87% | LTR |
-| `ch` | Chamoru | Chamorro | 93% | 83% | LTR |
-| `ce` | Нохчийн | Chechen | 94% | 96% | LTR |
+| `ch` | Chamoru | Chamorro | 93% | 84% | LTR |
+| `ce` | Нохчийн | Chechen | 94% | 97% | LTR |
 | `ny` | Chichewa | Chichewa | 95% | 84% | LTR |
 | `cu` | Словѣньскъ | Church Slavic | 94% | 97% | LTR |
-| `cv` | Чӑвашла | Chuvash | 94% | 63% | LTR |
+| `cv` | Чӑвашла | Chuvash | 94% | 66% | LTR |
 | `kw` | Cornish | Cornish | 92% | 84% | LTR |
-| `co` | Corsu | Corsican | 94% | 78% | LTR |
-| `cr` | Cree | Cree | 90% | 71% | LTR |
+| `co` | Corsu | Corsican | 94% | 80% | LTR |
+| `cr` | Cree | Cree | 90% | 73% | LTR |
 | `hr` | Hrvatski | Croatian | 93% | 98% | LTR |
 | `cs` | Čeština | Czech | 93% | 98% | LTR |
-| `da` | Dansk | Danish | 92% | 74% | LTR |
+| `da` | Dansk | Danish | 92% | 76% | LTR |
 | `dv` | ދިވެހި | Divehi | 94% | 97% | RTL |
 | `nl` | Nederlands | Dutch | 91% | 86% | LTR |
 | `dz` | རྫོང་ཁ | Dzongkha | 95% | 97% | LTR |
 | `en` | English | English | 0% | 0% | LTR |
 | `eo` | Esperanto | Esperanto | 95% | 99% | LTR |
-| `et` | Eesti | Estonian | 94% | 98% | LTR |
+| `et` | Eesti | Estonian | 94% | 86% | LTR |
 | `ee` | Eʋegbe | Ewe | 95% | 97% | LTR |
 | `fo` | Føroyskt | Faroese | 94% | 96% | LTR |
 | `fj` | Na Vosa Vakaviti | Fijian | 95% | 75% | LTR |

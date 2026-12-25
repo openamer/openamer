@@ -2242,6 +2242,296 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
         description: 'Projděte, jak vybraný kód funguje, a odkažte na klíčové soubory.',
         text: 'Prosím, vysvětlete, jak to funguje, a ukažte mi klíčové soubory.'
       }
+    },
+    promptLab: {
+      title: 'Laboratoř promptů',
+      description: 'Hledejte, procházejte podle témat nebo ukládejte vlastní prompty.',
+      searchPlaceholder: 'Najít prompty',
+      saved: 'Uložené prompty',
+      savedEmpty: 'Zatím žádné uložené prompty',
+      topicsTitle: 'Témata',
+      showLess: 'Zobrazit méně',
+      showMore: 'Zobrazit více',
+      filterAll: 'Vše',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Moje',
+      empty: 'Žádný prompt neodpovídá',
+      emptyHint: 'Vyberte jiné téma nebo vymažte hledání.',
+      newPrompt: 'Nový prompt',
+      newPromptTitle: 'Název',
+      newPromptBody: 'Text promptu se [zástupnými symboly]',
+      savePrompt: 'Uložit prompt',
+      cancelPrompt: 'Zrušit',
+      bookmark: 'Přidat prompt do záložek',
+      unsavePrompt: 'Odebrat záložku',
+      removePrompt: 'Smazat prompt',
+      suggestedByCore: 'Doporučeno OpenAmerem',
+      createdByYou: 'Vytvořeno vámi',
+      insertHint: 'kliknutí na prompt jej vloží do editoru',
+      topics: {
+        analyze: 'Analyzovat',
+        ask: 'Zeptat se',
+        assist: 'Pomoci',
+        followUp: 'Navazující dotaz',
+        code: 'Kód',
+        create: 'Vytvořit',
+        edit: 'Upravit',
+        learn: 'Naučit se',
+        optimize: 'Optimalizovat',
+        personalize: 'Přizpůsobit',
+        prepare: 'Připravit',
+        troubleshoot: 'Řešit problémy'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Porovnej analýzu s podporou AI s ruční analýzou pro [purpose]: silné stránky, slepá místa a která metoda vyhovuje kterému případu.',
+          title: 'Porovnat AI s ruční analýzou'
+        },
+        'compare-options': {
+          body: 'Uveď výhody a nevýhody [Option A] a [Option B] pro [project] podle stejných kritérií, poté doporuči jednu s odůvodněním.',
+          title: 'Zvážit možnosti A a B'
+        },
+        'compare-history': {
+          body: 'Porovnej, jak si [projects or approaches] vedly za [time range], a vytáhni poučení, která stále platí.',
+          title: 'Porovnat minulý výkon'
+        },
+        'summarize-differences': {
+          body: 'Shrňte klíčové rozdíly mezi [tool 1] a [tool 2] pro [use case] do tabulky: schopnosti, cena, úsilí, riziko.',
+          title: 'Shrnout rozdíly nástrojů'
+        },
+        'root-cause': {
+          body: 'Analyzuj [symptom] a odděl kořenovou příčinu od vedlejšího účinku. Pro každou hypotézu uveď kontrolu, která by ji vyvrátila.',
+          title: 'Oddělit příčinu od příznaku'
+        },
+        'measure-claim': {
+          body: 'Moje tvrzení je [claim]. Definuj přesné měření, které by ho dokázalo dokázat nebo vyvrátit, pak ho proveď a uveď číslo.',
+          title: 'Převést tvrzení na měření'
+        },
+        'clarify-scope': {
+          body: 'Než implementuješ [task], zeptej se mě na pět otázek, jejichž odpovědi by návrh nejvíce změnily.',
+          title: 'Ujasnit před implementací'
+        },
+        'challenge-assumptions': {
+          body: 'Vyjmenuj všechny předpoklady tohoto plánu o [area]. Označ, které jsou ověřené a které jsou dohady.',
+          title: 'Odhal skryté předpoklady'
+        },
+        'whats-missing': {
+          body: 'Co tu chybí, aby se [goal] dalo považovat za hotové? Vyjmenuj zvlášť mezery v důkazech, testech, dokumentaci a zpracování chyb.',
+          title: 'Co stále chybí'
+        },
+        'decision-record': {
+          body: 'Napiš krátký rozhodovací záznam k [decision]: kontext, zvažované možnosti, volba, důsledky a co by jej zvrátilo.',
+          title: 'Napiš rozhodovací záznam'
+        },
+        'second-opinion': {
+          body: 'Vystup jako skeptický recenzent [plan or code]. Kde bys vsadil, že se to nejdřív rozbije, a jaká je nejlevnější pojistka proti tomu?',
+          title: 'Získej druhý názor'
+        },
+        'plan-my-day': {
+          body: 'Seřaď otevřenou práci v tomto projektu podle dopadu a vyber tři věci, které bych měl dnes udělat, s důvodem u každé.',
+          title: 'Naplánuj mi den'
+        },
+        'summarize-thread': {
+          body: 'Shrň tuto konverzaci: učiněná rozhodnutí, otevřené otázky a co bude následovat. Drž se pod 150 slovy.',
+          title: 'Shrň toto vlákno'
+        },
+        'draft-reply': {
+          body: 'Napiš návrh odpovědi na [message] mým stylem: krátce, věcně, bez výplně. Uveď jednu věc, kterou od nich ještě potřebuji.',
+          title: 'Napiš návrh odpovědi'
+        },
+        checklist: {
+          body: 'Převeď [goal] na seřazený kontrolní seznam s ověřovacím krokem u každé položky, aby nic nemohlo být označeno jako hotové bez důkazu.',
+          title: 'Převeď to na kontrolní seznam'
+        },
+        'meeting-notes': {
+          body: 'Převeď tyto poznámky na úkoly s vlastníkem a dalším krokem, pak vypiš, co je stále nerozhodnuté.',
+          title: 'Poznámky do úkolů'
+        },
+        'resume-work': {
+          body: 'Přečti aktuální stav tohoto projektu a řekni mi přesně, kde jsme skončili, co je ověřené a jaký je jediný další krok.',
+          title: 'Pokračuj tam, kde jsme skončili'
+        },
+        'find-open-todos': {
+          body: 'Prohledej tento projekt na TODO, FIXME a nedokončené cesty kódu a seřaď je podle rizika, pokud by zůstaly bez zásahu.',
+          title: 'Najdi nedodělky'
+        },
+        'recap-session': {
+          body: 'Shrň poslední sezení k [topic]: co se změnilo na disku, co bylo jen tvrzeno a co ještě potřebuje důkaz.',
+          title: 'Shrň poslední sezení'
+        },
+        'catch-up-changes': {
+          body: 'Ukaž mi, co se v tomto repu změnilo od [date or commit], a odděl změny chování od refaktorů a formátování.',
+          title: 'Zorientovat se ve změnách'
+        },
+        'restore-context': {
+          body: 'Obnovit kontext pro [task] z repozitáře a poznámek: co dělá, jak se testuje a kde obvykle selhává.',
+          title: 'Obnovit kontext'
+        },
+        'code-review': {
+          body: 'Zkontrolovat aktuální změnu na regrese, vynechané hraniční případy a chybějící testy. Nálezu seznam podle závažnosti s uvedením souboru a řádku.',
+          title: 'Kontrola kódu'
+        },
+        'implementation-plan': {
+          body: 'Napsat krátký plán implementace před zásahem do kódu: soubory, pořadí změn, rizika a jak se každý krok ověří.',
+          title: 'Plán implementace'
+        },
+        'explain-this': {
+          body: 'Vysvětlit, jak to funguje, a ukázat klíčové soubory: vstupní bod, tok dat a nejsložitější část.',
+          title: 'Vysvětlit tento kód'
+        },
+        'write-tests': {
+          body: 'Napsat testy, které této změně chybějí, včetně jednoho, který před opravou selže. Spustit je a ukázat výstup.',
+          title: 'Napsat chybějící testy'
+        },
+        'find-bug': {
+          body: 'Zjistit, proč se [symptom] děje. Formulovat jednu hypotézu za druhou, ověřit nebo vyvrátit ji měřením a teprve potom měnit kód.',
+          title: 'Najít chybu'
+        },
+        'tighten-diff': {
+          body: 'Zredukovat změnu na nejmenší diff, který vyřeší problém. Vyjmenovat, co byste vynechali a proč.',
+          title: 'Udržet diff malý'
+        },
+        'scaffold-feature': {
+          body: 'Vytvořit kostru [feature] od začátku do konce: datový model, vstupní bod, testy a dokumentaci. Názvy všech vytvořených souborů.',
+          title: 'Vytvořit kostru funkce'
+        },
+        'write-readme': {
+          body: 'Napsat README pro tento projekt: co dělá, jak ho spustit, jak ověřit, že funguje, a jaké má známé limity.',
+          title: 'Napsat README'
+        },
+        'api-endpoint': {
+          body: 'Přidat endpoint pro [resource]: route, validaci, chybové případy a test na každý případ. Držet se existujících vzorů.',
+          title: 'Přidat endpoint'
+        },
+        'ui-component': {
+          body: 'Postavit [component] s existujícími primitivy: stavy načítání, prázdno, chyba a plné zobrazení, plus přístup z klávesnice.',
+          title: 'Postavit UI komponentu'
+        },
+        'sample-data': {
+          body: 'Generovat realistická vzorová data pro [entity]: 20 řádků, které odhalí hraniční případy, kterým musí UI odolat.',
+          title: 'Generovat vzorová data'
+        },
+        'rename-across': {
+          body: 'Přejmenujte [old name] na [new name] všude, kde se to používá, včetně testů, dokumentace a konfigurace. Před úpravou ukažte seznam.',
+          title: 'Přejmenování v celém kódu'
+        },
+        'extract-function': {
+          body: 'Vytáhněte [block] do pojmenované funkce s testem. Zachovejte chování a řekněte, proč je název správný.',
+          title: 'Vytažení funkce'
+        },
+        'migrate-api': {
+          body: 'Migrujte [call site] na [new API]. Vyjmenujte každý rozdíl v chování a každý pokryjte testem.',
+          title: 'Migrace na nové API'
+        },
+        'update-deps': {
+          body: 'Aktualizujte [dependency] na nejnovější kompatibilní verzi, spusťte kontroly a napište, co se rozbilo, i s diffem, který to opravil.',
+          title: 'Aktualizace závislostí'
+        },
+        'format-pass': {
+          body: 'Spusťte formátovač na [path] jako samostatný commit, aby byla další skutečná změna čitelná. Doložte, že diff obsahuje jen formátování.',
+          title: 'Pouze formátování'
+        },
+        'tour-codebase': {
+          body: 'Dejte mi čtecí prohlídku tohoto kódu: pět souborů, které ho vysvětlují nejvíce, ve správném pořadí, každý s jednou větou.',
+          title: 'Prohlídka kódu'
+        },
+        'teach-concept': {
+          body: 'Naučte mě [concept] od toho, co už vím o [related thing], s jedním rozpracovaným příkladem a jednou pastí.',
+          title: 'Výuka konceptu'
+        },
+        'trace-dataflow': {
+          body: 'Sledujte [value] od vstupu do systému až po uložení a vykreslení. Každý přechod pojmenujte podle souboru a funkce.',
+          title: 'Sledování datového toku'
+        },
+        'quiz-me': {
+          body: 'Zahrajte si se mnou kvíz na [topic] s pěti otázkami, které se postupně ztěžují, a pak vysvětlete ty, které mine.',
+          title: 'Kvíz'
+        },
+        'reading-list': {
+          body: 'Dejte mi krátký seznam četby na [topic]: nejdřív primární zdroje, u každého co odpovídá a na co neodpovídá.',
+          title: 'Výběr četby'
+        },
+        'profile-hotpath': {
+          body: 'Profilujte [path or function] a pojmenujte tři největší náklady s čísly. Nic neměňte, dokud se měření nezopakuje.',
+          title: 'Profilování horké cesty'
+        },
+        'reduce-tokens': {
+          body: 'Snižte tokenový náklad [prompt or request] na polovinu bez ztráty částí, které mění odpověď. Ukažte stav před a po.',
+          title: 'Snížení tokenového nákladu'
+        },
+        'cache-plan': {
+          body: 'Navrhněte cache pro [call]: klíč, invalidaci, riziko zastaralých dat a test, který dokazuje, že zastaralé čtení nemůže nastat.',
+          title: 'Přidat cache'
+        },
+        'query-tuning': {
+          body: 'Zrychlit [query] a ukaž plán před i po. Pokud se plán nezmění, řekni to a skonči.',
+          title: 'Vyladit dotaz'
+        },
+        'bundle-size': {
+          body: 'Vysvětli, co zvětšilo [bundle] o [size], a odstraň to beze změny chování. Dokaž rozdíl velikosti.',
+          title: 'Zmenšit bundle'
+        },
+        'set-tone': {
+          body: 'Od teď odpovídej v tónu [tone, např. přímo a krátce]. Kód a commity nech v angličtině.',
+          title: 'Nastavit tón'
+        },
+        'set-format': {
+          body: 'Odpověz nejdřív výsledkem, potom maximálně třemi podpůrnými řádky. Žádný úvod, žádné shrnutí na konci.',
+          title: 'Nastavit formát odpovědi'
+        },
+        'define-boundaries': {
+          body: 'Zapamatuj si tato pravidla pro tento projekt: vždy [do this], nikdy [do that]. Používej je bez dalšího dotazování.',
+          title: 'Definovat, co dělat a co ne'
+        },
+        'remember-context': {
+          body: 'Ulož to jako trvalý kontext: [fact]. Používej to v budoucích relacích bez dotazování.',
+          title: 'Zapamatovat si tento kontext'
+        },
+        'explain-my-style': {
+          body: 'Přečti mé poslední zprávy a popiš můj pracovní styl v pěti bodech, pak řekni, co bys měl změnit, abys mu odpovídal.',
+          title: 'Přečíst můj styl'
+        },
+        'release-checklist': {
+          body: 'Napiš kontrolní seznam vydání pro [version]: co je ověřeno, co se vydává, co se oznamuje a co spouští rollback.',
+          title: 'Kontrolní seznam vydání'
+        },
+        'migration-plan': {
+          body: 'Napiš plán migrace pro [change]: pořadí kroků, co lze bezpečně spustit dvakrát a jak ověřit každou fázi.',
+          title: 'Plán migrace'
+        },
+        'test-plan': {
+          body: 'Napiš testovací plán pro [feature]: důležité případy, jeden test na každý a který bys napsal první.',
+          title: 'Testovací plán'
+        },
+        'risk-register': {
+          body: 'Vypiš rizika [plan] s pravděpodobností, dopadem a nejlevnějším včasným signálem pro každé.',
+          title: 'Registr rizik'
+        },
+        'rollback-plan': {
+          body: 'Napiš plán rollbacku pro [change]: přesné kroky zpět, jaká data musí být zachována a jak prokázat, že rollback fungoval.',
+          title: 'Plán rollbacku'
+        },
+        'debug-repro': {
+          body: 'Vytvoř nejmenší reprodukci [bug] a ukaž, jak selhává. Žádná oprava, dokud není reprodukce spolehlivá.',
+          title: 'Vytvoř reprodukci'
+        },
+        'read-stacktrace': {
+          body: 'Přečti tento stack trace, pojmenuj první rámec, který patří nám, a řekni, v jakém stavu byl v tu chvíli kód.',
+          title: 'Přečti stack trace'
+        },
+        'flaky-test': {
+          body: 'Zjisti, proč je [test] nespolehlivý: je to časování, sdílený stav, nebo prostředí? Uveď důkazy a pak oprav příčinu.',
+          title: 'Zkroť nespolehlivý test'
+        },
+        'env-diff': {
+          body: 'Porovnej prostředí, kde [thing] funguje, s tím, kde selhává: verze, cesty, proměnné prostředí, oprávnění.',
+          title: 'Porovnej prostředí'
+        },
+        'recover-state': {
+          body: 'Tento stav je poškozený: [symptom]. Zjisti, co je ještě v pořádku, zazálohuj to a pak opravuj po jednom ověřitelném kroku.',
+          title: 'Obnov poškozený stav'
+        }
+      }
     }
   },
   statusStack: {

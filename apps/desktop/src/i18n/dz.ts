@@ -2456,28 +2456,28 @@ ${mode} གི་སྔོན་སྒྲིག་བཞག་ནི་ལུ་
           title: 'གནད་དོན་ འདི་ བསླབ་ནོ།'
         },
         'trace-dataflow': {
-          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
-          title: 'Trace the data flow'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'གནད་སྙན་གྱི་ འབབ་རིམ་བལྟ་ལེགས།'
         },
         'quiz-me': {
-          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
-          title: 'Quiz me'
+          body: '[topic] གློག་རིམ་ནང་ལས་ དྲི་བ་ ༥ ལེགས་སྦེ་ དཀའ་རིམ་སྦེ་ དྲི་བ་དྲི། དེ་ལས་ ངས་མ་ལེགས་པར་ ལན་སྤྲོད་མི་ཚུ་ འགྲེལ་བཤད་འབད།',
+          title: 'དྲི་བ་དྲི།'
         },
         'reading-list': {
-          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
-          title: 'Curate a reading list'
+          body: '[topic] གློག་རིམ་ནང་ལས་ ཀློག་དགོས་པའི་ ཡིག་ཆ་ཐུང་ཀུ་ ཐོ་གཅིག་བཟོ། གཙོ་བོ་ འབྱུང་ཁུངས་ལས་ འགོ་བཙུགས། ཡིག་ཆ་རེ་རེ་ལས་ ག་ཅི་ལན་ཐོབ་ནི་དང་ ག་ཅི་མ་ཐོབ་ནི་ཨིན་ན་ སྟོན།',
+          title: 'ཀློག་དགོས་པའི་ ཡིག་ཆ་ཐོ་བཟོ།'
         },
         'profile-hotpath': {
           body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
-          title: 'Profile the hot path'
+          title: 'Hot path བལྟ་ལེགས།'
         },
         'reduce-tokens': {
-          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
-          title: 'Reduce token cost'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Token cost བབས་བཅུག།'
         },
         'cache-plan': {
-          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
-          title: 'Add a cache'
+          body: '[call] གློག་རིམ་གྱི་ cache བཟོ་རིམ་བཟོ། key, invalidation, staleness risk དང་ stale read མི་འབྱུང་ནིའི་ བརྟག་དཔྱད་རིམ་བཟོ།',
+          title: 'Cache བརྐྱབ།'
         },
         'query-tuning': {
           body: '[query] ཡུལ་བསྐྱེད་བྱེད་དང་འདོད་སྡོང་སྔོན་དུ་དང་རྗེས་མཉམ་གསལ་བཤད། སྔོན་དུ་མི་འགྱུར་བསམ་ན་དེ་བཞག་ནས་བཅས།',
