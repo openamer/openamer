@@ -682,7 +682,7 @@ def quarantine(fitness: dict, threshold: int = 0, dry_run: bool = True,
         # 2026-12-25). It costs rank (-5) but does not by itself move a skill
         # out of the library. Only a defect the skill itself declares - its own
         # check failing, or a cron job of it failing - convicts.
-        if not (s.get("verify_failed") or s.get("health_failed")):
+        if not s.get("defect", s.get("fitness", 0) < 0):
             continue
         if name in protected:
             continue  # skill referenced by a job -> never quarantine blindly
@@ -1990,6 +1990,7 @@ def compute_fitness() -> dict:
             "usage": usage,
             "health": health,
             "measured": measured,
+            "defect": bool(verify_defect or health_defect),
             "verify_failed": verify_passed is False,
             "health_failed": health_entry not in (None, "ok"),
             "structure": structure,
