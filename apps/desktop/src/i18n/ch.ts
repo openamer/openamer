@@ -850,7 +850,7 @@ export const ch = defineLocale({
       moaDesc:
         'Configura presets con nombre ku appear como models bajo el provider Mixture of Agents. El aggregador es el model aktibu — ejecuta cada paso del tool loop i mashora kosto del run se faktuara gi su provider.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} che'cho' yanaf ${count === 1 ? '' : 's'} (${names}) mafa'ta' ha' gi ${provider}, ti i model-mu na prinsipal.`,
       otherProviders: 'otru providers',
       setDefault: 'Håge default',
       addPreset: 'Agrega preset',
@@ -2403,55 +2403,55 @@ Na'suha para u ma'usa i ${mode} yanggen tåya' pinili.`,
           title: 'Genera datos de muestra'
         },
         'rename-across': {
-          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
-          title: 'Rename across the codebase'
+          body: 'Renombra [old name] como [new name] en todos los lugares donde se usa, incluyendo pruebas, documentación y configuración. Muestra la lista antes de editar.',
+          title: 'Renombra en todo el código'
         },
         'extract-function': {
-          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
-          title: 'Extract a function'
+          body: 'Extrae [block] en una función con nombre y una prueba. Mantén el comportamiento igual y explica por qué el nombre es correcto.',
+          title: 'Extrae una función'
         },
         'migrate-api': {
-          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
-          title: 'Migrate to the new API'
+          body: 'Migra [call site] a [new API]. Enumera cada diferencia de comportamiento y cubre cada una con una prueba.',
+          title: 'Migra a la nueva API'
         },
         'update-deps': {
-          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
-          title: 'Update dependencies'
+          body: 'Actualiza [dependency] a la versión compatible más reciente, ejecuta las verificaciones e informa qué se rompió con el diff que lo corrigió.',
+          title: 'Actualiza las dependencias'
         },
         'format-pass': {
-          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
-          title: 'Formatter-only pass'
+          body: 'Ejecuta el formateador en [path] como un commit separado para que el próximo cambio real sea legible. Demuestra que el diff es solo de formato.',
+          title: 'Pasada solo de formato'
         },
         'tour-codebase': {
-          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
-          title: 'Tour the codebase'
+          body: 'Hazme un recorrido de lectura de este código: los cinco archivos que lo explican mejor, en el orden correcto, con una frase cada uno.',
+          title: 'Recorre el código'
         },
         'teach-concept': {
-          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
-          title: 'Teach me the concept'
+          body: 'Enséñame [concept] empezando por lo que ya sé de [related thing], con un ejemplo resuelto y una trampa.',
+          title: 'Enséñame el concepto'
         },
         'trace-dataflow': {
-          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
-          title: 'Trace the data flow'
+          body: 'Rastrea [value] desde donde entra al sistema hasta donde se almacena y se muestra. Nombra cada salto por archivo y función.',
+          title: 'Rastrea el flujo de datos'
         },
         'quiz-me': {
-          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
-          title: 'Quiz me'
+          body: 'Examíname sobre [topic] con cinco preguntas cada vez más difíciles, y luego explica las que falle.',
+          title: 'Examíname'
         },
         'reading-list': {
-          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
-          title: 'Curate a reading list'
+          body: 'Dame una lista de lectura breve sobre [topic]: primero las fuentes primarias, y para cada una qué responde y qué no.',
+          title: 'Prepara una lista de lectura'
         },
         'profile-hotpath': {
-          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
-          title: 'Profile the hot path'
+          body: 'Perfila [path or function] y nombra los tres mayores costos con números. No cambies nada hasta que se repita la medición.',
+          title: 'Perfila la ruta caliente'
         },
         'reduce-tokens': {
-          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
-          title: 'Reduce token cost'
+          body: 'Reduce a la mitad el costo de tokens de [prompt or request] sin perder las partes que cambian la respuesta. Muestra el antes y el después.',
+          title: 'Reduce el costo de tokens'
         },
         'cache-plan': {
-          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
+          body: 'Diseña la caché para [call]: clave, invalidación, riesgo de obsolescencia y la prueba que demuestra que no puede ocurrir una lectura obsoleta.',
           title: 'Håfa un cache'
         },
         'query-tuning': {

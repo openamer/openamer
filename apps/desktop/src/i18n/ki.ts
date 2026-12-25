@@ -883,7 +883,7 @@ export const ki = defineLocale({
       moaDesc:
         'Panga mapreseti yenye majina ambayo huonekana kama mifano chini ya mtoaji wa Mixture of Agents. Mkusanyiko ndiye mfano unaotumika - huendesha kila hatua ya mzunguko wa zana na mengi ya gharama ya uendeshaji hulipiwa kwa mtoaji wake.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} wĩra wa gũteithia${count === 1 ? '' : 's'} (${names}) nĩ ũkĩruta wĩra ${provider} o na rĩu, ti model yaku mũnene.`,
       otherProviders: 'watoaji wengine',
       setDefault: 'Weka chaguo-msingi',
       addPreset: 'Ongeza preseti',
@@ -2315,55 +2315,55 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
           title: 'Fafanua kabla ya kujenga'
         },
         'challenge-assumptions': {
-          body: 'List every assumption this plan makes about [area]. Mark which ones are verified and which are guesses.',
-          title: 'Expose hidden assumptions'
+          body: 'Orodha uragambiro wote urio rucagana ruceto kuona [area]. Eka cia kuona kuona kana cia kucece.',
+          title: 'Eka uragambiro ucuki'
         },
         'whats-missing': {
-          body: 'What is missing here to call [goal] done? Name gaps in evidence, tests, docs and error handling separately.',
-          title: 'What is still missing'
+          body: 'Cii cimurikire hii kucema [goal] ithi rikagambana? Eka cia kuuma kuona, maboko, macdocu na utaratibu wa errors kila mooto.',
+          title: 'Cii cimurikire kigi'
         },
         'decision-record': {
-          body: 'Write a short decision record for [decision]: context, options considered, choice, consequences, and what would reverse it.',
-          title: 'Write a decision record'
+          body: 'Andika rwandiko rufu rwa maamuzi kwa [decision]: mũtuko, njia zilizotaragwa, uamuzi, matokeo, na cia kuuhindura.',
+          title: 'Andika rwandiko rwa maamuzi'
         },
         'second-opinion': {
-          body: 'Act as a skeptical reviewer of [plan or code]. Where would you bet it breaks first, and what is the cheapest guard against that?',
-          title: 'Get a second opinion'
+          body: 'Ũka wa mũtũ wa kũnyirũra [plan or code]. Kĩrĩ kĩhĩ gĩcagĩa kĩa kũhĩrĩkĩra kũa, na kĩrĩ kĩa kũrĩa kũgĩrĩa?',
+          title: 'Ruta oparwa oya mwengine'
         },
         'plan-my-day': {
-          body: 'Sort the open work in this project by impact and pick the three things I should do today, with the reason for each.',
-          title: 'Plan my day'
+          body: 'Panga ũrithi wa mũritho uyu kwa mũhitho, kĩrĩ gĩcagĩa kĩa mũritho wa maathu uũkũ wa kũhĩrĩkĩra, na sababu ya kĩrĩ kĩa.',
+          title: 'Handika mũthenya wakwa'
         },
         'summarize-thread': {
-          body: 'Summarize this conversation: decisions made, open questions, and what happens next. Keep it under 150 words.',
-          title: 'Summarize this thread'
+          body: 'Hũmbũra rũrĩrĩ rũrũ: maũndũ marĩa mwarĩire, ciajũrĩro cia kũigana, na kĩrĩa gĩkuumĩka. Tũma rũrĩrĩ rũtũũre rũrũmũ gũkĩra ciugo 150.',
+          title: 'Hũmbũra rũrĩrĩ rũrũ'
         },
         'draft-reply': {
-          body: 'Draft a reply to [message] in my voice: short, factual, no filler. Name the one thing I still need from them.',
-          title: 'Draft a reply'
+          body: 'Andĩka mũyũryo wa [message] na mũgambo wakwa: mũrũmũ, wa ma, hatarĩ ciugo cia kũnyũga. Taura kĩndũ kĩmwe kĩrĩa ndĩrĩ uumĩte kũrĩ mao.',
+          title: 'Andĩka mũyũryo'
         },
         checklist: {
-          body: 'Turn [goal] into an ordered checklist with a verification step per item, so nothing can be marked done without evidence.',
-          title: 'Turn this into a checklist'
+          body: 'Gũcũrũra [goal] gĩtuĩke rũrutĩ rwa kũrũmbũya na kĩmenyithia gĩa kũmenya kĩrĩa kĩonwo, nĩguo gĩkĩndũ gĩtũũre gĩtari kũmenyithio ta kĩonwo hatarĩ ũira.',
+          title: 'Gũcũrũra gĩtũĩke rũrutĩ rwa kũrũmbũya'
         },
         'meeting-notes': {
-          body: 'Turn these notes into action items with owner and next step, then list what is still undecided.',
-          title: 'Notes into actions'
+          body: 'Gũcũrũra mwandĩko ũyũ gĩtuĩke maũndũ ma gwĩka na mũndũ ũrĩa ũkũguĩrĩra na kĩrĩa gĩkuumĩka, na uandĩke maũndũ marĩa matari kũmenyithio.',
+          title: 'Mwandĩko kũrĩ maũndũ ma gwĩka'
         },
         'resume-work': {
-          body: 'Read the current state of this project and tell me exactly where we stopped, what is verified, and the single next step.',
-          title: 'Resume where we stopped'
+          body: 'Soma ũrĩa wĩra ũyũ ũrĩ naguo na ũndage kũrĩa twatigire, kĩrĩa kĩmenyo, na kĩndũ kĩmwe gĩa kũmbatĩra.',
+          title: 'Tũmĩrĩre kũrĩa twatigire'
         },
         'find-open-todos': {
-          body: 'Search this project for TODO, FIXME and half-finished code paths, then rank them by risk if left alone.',
-          title: 'Find open ends'
+          body: 'Rata wĩra ũyũ nĩguo uone TODO, FIXME na mĩtũũrĩre ya kōdu ĩtarĩ kũrĩkia, na uciage kũringana na kĩrĩa gĩkũrehe thĩna angĩtigwo.',
+          title: 'Rĩta mĩthia ĩthirĩte'
         },
         'recap-session': {
-          body: 'Recap the last session on [topic]: what changed on disk, what was only claimed, and what still needs proof.',
-          title: 'Recap the last session'
+          body: 'Eciria mũcemanio wa mũthiru wĩgiĩ [topic]: nĩ kĩĩ kĩahindũkire thĩinĩ wa diski, nĩ kĩĩ kĩaagerirwo o, na nĩ kĩĩ kĩgĩtĩĩrĩire ũira.',
+          title: 'Eciria mũcemanio wa mũthiru'
         },
         'catch-up-changes': {
-          body: 'Show me what changed in this repo since [date or commit] and separate behaviour changes from refactors and formatting.',
+          body: 'Nyonyora thingarĩa cĩrĩ ũrĩ wa code ũrĩ wa mbere [date or commit], kĩ rũgana mĩrĩra wa kĩrĩa, mĩrĩra wa code, na mĩrĩra wa mũrĩ.',
           title: 'Kĩrĩra kĩa maũndũ marĩa mahindũka'
         },
         'restore-context': {
@@ -2515,24 +2515,24 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
           title: 'Mpango wa kurejesha'
         },
         'debug-repro': {
-          body: 'Build the smallest reproduction of [bug] and show it failing. No fix before the repro is reliable.',
-          title: 'Build a reproduction'
+          body: 'Ũkenga mũrĩ wa bug ũrĩ wa mũrĩ, ũnyonyora akĩrĩa. Ūtũ kĩrĩa mũrĩ wa bug ũrĩ wa mũrĩ.',
+          title: 'Ũkenga mũrĩ wa bug'
         },
         'read-stacktrace': {
-          body: 'Read this stack trace, name the first frame that belongs to us, and say what state the code was in at that point.',
-          title: 'Read the stack trace'
+          body: 'Soma stack trace ũyu, amba frame ya mũrĩ wa mbere ĩtũ wa gĩcĩ, kĩ uba mũrĩ wa code ũrĩ wa gĩcĩ.',
+          title: 'Soma stack trace'
         },
         'flaky-test': {
-          body: 'Find out why [test] is flaky: is it timing, shared state or the environment? Report the evidence, then fix the cause.',
-          title: 'Tame a flaky test'
+          body: 'Chĩrĩ kĩrĩa [test] ĩrĩ na mũrĩ: nĩ kĩrĩa wa thogora, nĩ mũrĩ wa kĩrĩa, nĩ kĩrĩa wa environment? Rũnga evidence, kĩrĩa kĩrĩa.',
+          title: 'Taminga test ya mũrĩ'
         },
         'env-diff': {
-          body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
-          title: 'Compare environments'
+          body: 'Rũgana environment ĩrĩ [thing] ĩrĩ na kĩrĩa na environment ĩrĩ ĩrĩ na kĩrĩa: versions, paths, env vars, permissions.',
+          title: 'Mũrĩ ũyu ũrĩ na mũrĩ: [symptom]. Chĩrĩ kĩrĩa ĩrĩ na kĩrĩa, rũkũa, kĩrĩa mũrĩ na mũrĩ.'
         },
         'recover-state': {
-          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
-          title: 'Recover a broken state'
+          body: 'Recovera mũrĩ ũrĩ na mũrĩ',
+          title: 'Rũgana environments'
         }
       }
     }

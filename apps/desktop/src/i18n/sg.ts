@@ -192,7 +192,7 @@ export const sg = defineLocale({
       automaticUpdatesDesc: 'OpenAmer a yeke bâa lëndë otomatik na yâ ndâ, a yeke fa na mo tango môlengê a yeke lâko.',
       never: 'pëpe',
       justNow: 'fadë',
-      version: value => `Version ${value}`,
+      version: value => `Lïngbïngö ${value}`,
       updateReady: count => `Lëkëngö ya sï a yeke lëngbi (${count} sanzängö${count === 1 ? '' : 's'} a yeke na yâ).`,
       lastChecked: age => `A bâ nî ${age}`,
       branchCommit: (branch, commit) => `Lêgë ${branch} · Sû ${commit}`,
@@ -1159,55 +1159,55 @@ export const sg = defineLocale({
           title: 'Clarifie avant de construire'
         },
         'challenge-assumptions': {
-          body: 'List every assumption this plan makes about [area]. Mark which ones are verified and which are guesses.',
-          title: 'Expose hidden assumptions'
+          body: 'Tara nzembo oyo plan oyo esala na [area]. Yana nzembo oyo esala na tara, na nzembo oyo esala na guess.',
+          title: 'Mbo nzembo oyo mbi tikala'
         },
         'whats-missing': {
-          body: 'What is missing here to call [goal] done? Name gaps in evidence, tests, docs and error handling separately.',
-          title: 'What is still missing'
+          body: 'Keto nini esala na kanga hapa kona [goal] esala? Yana nzembo oyo tara na mbembo, test, dokumani na error handling na kanda.',
+          title: 'Keto nini esala na kanga'
         },
         'decision-record': {
-          body: 'Write a short decision record for [decision]: context, options considered, choice, consequences, and what would reverse it.',
-          title: 'Write a decision record'
+          body: 'Sala decision record mokolo na [decision]: situation, choix oyo tara, choix, conséquence, na nini oyo kana sabana.',
+          title: 'Sala decision record'
         },
         'second-opinion': {
-          body: 'Act as a skeptical reviewer of [plan or code]. Where would you bet it breaks first, and what is the cheapest guard against that?',
-          title: 'Get a second opinion'
+          body: 'Sala ndondo reviewer mokolo na [plan or code]. Koto nini oyo kana boma mbale na nzete, na nini oyo kana kanda mbale na yango?',
+          title: 'Sala keto nyingi'
         },
         'plan-my-day': {
-          body: 'Sort the open work in this project by impact and pick the three things I should do today, with the reason for each.',
-          title: 'Plan my day'
+          body: 'Yongoro yombo oyo esala na kanga na projet oyo na impact, na yongoro nzembo tara oyo amu yei salla na tara, na sabana na kanda.',
+          title: 'Sala plan na mokolo'
         },
         'summarize-thread': {
-          body: 'Summarize this conversation: decisions made, open questions, and what happens next. Keep it under 150 words.',
-          title: 'Summarize this thread'
+          body: 'Fanga nzondo oyo: décision oyo sala, keto oyo esala na kanga, na nini oyo kana salla. Yana na 150 mots.',
+          title: 'Fanga nzondo oyo'
         },
         'draft-reply': {
-          body: 'Draft a reply to [message] in my voice: short, factual, no filler. Name the one thing I still need from them.',
-          title: 'Draft a reply'
+          body: 'Sala réponse na [message] na mali ma: mokolo, vrai, sans remplissage. Yana nzembo yoko oyo amu yei kana na kanga na yé.',
+          title: 'Sala réponse'
         },
         checklist: {
-          body: 'Turn [goal] into an ordered checklist with a verification step per item, so nothing can be marked done without evidence.',
-          title: 'Turn this into a checklist'
+          body: 'Sala [goal] na checklist oyo esala na nzete, na verification step na kanda nzembo, kama nzembo te kana salla na tara sans preuve.',
+          title: 'Sala nzondo oyo na checklist'
         },
         'meeting-notes': {
-          body: 'Turn these notes into action items with owner and next step, then list what is still undecided.',
-          title: 'Notes into actions'
+          body: 'Sala note oyo na action items na owner na pas suivant, na yongoro nzembo oyo esala na kanga na décision.',
+          title: 'Note na action'
         },
         'resume-work': {
-          body: 'Read the current state of this project and tell me exactly where we stopped, what is verified, and the single next step.',
-          title: 'Resume where we stopped'
+          body: 'Sala projet oyo na nzete oyo esala na tara, na yana mbote koto nini oyo to fanda, na nzembo oyo esala na tara, na pas suivant yoko.',
+          title: 'Fanda na nzete oyo to banda'
         },
         'find-open-todos': {
-          body: 'Search this project for TODO, FIXME and half-finished code paths, then rank them by risk if left alone.',
-          title: 'Find open ends'
+          body: 'Sala projet oyo na TODO, FIXME na code oyo esala na half, na yongoro yé na risque.',
+          title: 'Sala nzembo oyo esala na kanga'
         },
         'recap-session': {
-          body: 'Recap the last session on [topic]: what changed on disk, what was only claimed, and what still needs proof.',
-          title: 'Recap the last session'
+          body: 'Fanga session oyo esala na [topic]: nini oyo mbɔ na disque, nini oyo kaka yé, na nini oyo kana kanda mbembo.',
+          title: 'Fanga session oyo esala'
         },
         'catch-up-changes': {
-          body: 'Show me what changed in this repo since [date or commit] and separate behaviour changes from refactors and formatting.',
+          body: 'Móni mo wé nga mbom na ndani yé sélé ya [date or commit], móni mo wé nga sóngoba nzete ya mbom ya mbumba na nzete ya refactoring mpé ya bob formatting.',
           title: 'Honi na kue'
         },
         'restore-context': {
@@ -1259,55 +1259,55 @@ export const sg = defineLocale({
           title: 'Sali sample data'
         },
         'rename-across': {
-          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
-          title: 'Rename across the codebase'
+          body: 'Chóngola [old name] kó [new name] ká ndani yé tótó, sóngoba ndako ya test, ya dokumanti mpé ya konfigirasyon. Móni mo la liste oyo móni mwa bob.',
+          title: 'Chóngola ká kode yé tótó'
         },
         'extract-function': {
-          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
-          title: 'Extract a function'
+          body: 'Óyo [block] na fonksyoni ya nkóto mpé na test. Bóka mbom ya mbumba ká nkóto, móni mo wé nga mbom na nkóto yé ká to.',
+          title: 'Óyo fonksyoni'
         },
         'migrate-api': {
-          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
-          title: 'Migrate to the new API'
+          body: 'Óyo [call site] kó [new API]. Sóngoba liste ya mbom ya mbumba, móni test na kóloso ya bopé.',
+          title: 'Óyo kó API ya sóngoba'
         },
         'update-deps': {
-          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
-          title: 'Update dependencies'
+          body: 'Óyo [dependency] kó versyoni ya sóngoba ya kompatibélite, ran ndako ya kóréksyon, móni mo wé nga sóngoba na diff ya bob.',
+          title: 'Óyo dependansi'
         },
         'format-pass': {
-          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
-          title: 'Formatter-only pass'
+          body: 'Bob [path] na komiti ya sóngoba, bóka mbom ya sóngoba ya komité yé mbumba. Prove diff yé bob fó.',
+          title: 'Bob fó'
         },
         'tour-codebase': {
-          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
-          title: 'Tour the codebase'
+          body: 'Óyo ndani yé kode yé sélé: faíli ya minkóto ya vîyi mpé ya sóngoba nzete, na ordre ya ká to, na fraze ya mokó só.',
+          title: 'Óyo ndani yé kode'
         },
         'teach-concept': {
-          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
-          title: 'Teach me the concept'
+          body: 'Óyo [concept] na [related thing] ya koyébana, na exemple ya mbom mpé na kórék ya mokó.',
+          title: 'Óyo konsepyoni'
         },
         'trace-dataflow': {
-          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
-          title: 'Trace the data flow'
+          body: 'Sóngoba [value] na kóto ya koyébana ká sistémi kó kóto ya koyébana ká stokáji mpé ya bob. Tóngola nzete ya mbom na faíli mpé na fonksyoni.',
+          title: 'Sóngoba nzete ya data'
         },
         'quiz-me': {
-          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
-          title: 'Quiz me'
+          body: 'Óyo [topic] na mitángo ya minkóto ya koyébana, sóngoba mitángo ya koyébana, sóngoba mitángo ya koyébana.',
+          title: 'Óyo mitángo'
         },
         'reading-list': {
-          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
-          title: 'Curate a reading list'
+          body: 'Óyo liste ya dokumanti ya [topic]: sousi ya mbom, na kóloso ya bopé, móni mo wé nga ánswera mpé mo wé nga ánswera te.',
+          title: 'Óyo liste ya dokumanti'
         },
         'profile-hotpath': {
-          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
-          title: 'Profile the hot path'
+          body: 'Óyo profil ya [path or function], tóngola mbom ya koyébana ya kóloso, bóka mbom ya mokó oyo mwa koyébana te.',
+          title: 'Óyo profil ya nzete ya mbom'
         },
         'reduce-tokens': {
-          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
-          title: 'Reduce token cost'
+          body: 'Óyo mbom ya token ya [prompt or request] na mitángo, bóka mbom ya koyébana te. Móni mo mbom ya mbom mpé ya sóngoba.',
+          title: 'Óyo mbom ya token'
         },
         'cache-plan': {
-          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
+          body: 'Lêngö ndo tî bata tî [call]: kê, zö nî na ndo tî bata, ngangü tî ngoi sô ahon, na kökö tî fa fadësô lëkëngö tî ngoi sô ahon alîngbi pëpë.',
           title: 'Yékéta cache'
         },
         'query-tuning': {
@@ -2438,8 +2438,8 @@ export const sg = defineLocale({
     ageHours: hours => `${hours}h a hön`,
     ageDays: days => `${days}d a hön`,
     durationSeconds: seconds => `${seconds}个`,
-    durationMinutes: (minutes, seconds) => `${minutes}m ${seconds}s`,
-    tokens: value => `${value} tok`
+    durationMinutes: (minutes, seconds) => `${minutes} minit ${seconds} sëkond`,
+    tokens: value => `${value} tokëni`
   },
   commandCenter: {
     close: 'Kânga centre tî commande',

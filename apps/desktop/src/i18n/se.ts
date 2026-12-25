@@ -1342,7 +1342,7 @@ export const se = defineLocale({
           title: 'Erotta syy symptom-id ealla'
         },
         'measure-claim': {
-          body: 'Mu 나의 väitteen lea [claim]. Määritat dálkkut mii čuovvat dánan, juohtit dánan ja raportat luvvu.',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'Muuta väite mittaukseksi'
         },
         'clarify-scope': {
@@ -1399,55 +1399,55 @@ export const se = defineLocale({
         },
         'catch-up-changes': {
           body: 'Čállo mii muovvui dálá repo [date or commit] mielde ja separate behaviour changes refactors ja formatting.',
-          title: 'Catch up on changes'
+          title: 'Čuovu muovvahat'
         },
         'restore-context': {
-          body: 'Rebuild my context for [task] from the repo and the notes: what it does, how it is tested, and where it usually breaks.',
-          title: 'Restore my context'
+          body: 'Hárrekontekstii [task] repo-st ja muistihtus: mii dat lea, mii lea testáduvvon ja masa dat dálkkas rávvut.',
+          title: 'Gállo kontekstii'
         },
         'code-review': {
-          body: 'Review the current change for regressions, dropped edge cases and missing tests. Report findings by severity, with the file and line.',
-          title: 'Code review'
+          body: 'Sárre dálássas muovvahat regresiunnoit, gáidnu reahkkas-tillet ja puhttu testat. Rádiho vuigŋŋamušat sevirevvon, fáillu ja rivvi.',
+          title: 'Kooda-sárre'
         },
         'implementation-plan': {
-          body: 'Write a short implementation plan before touching code: files, order of changes, risks, and how each step is verified.',
-          title: 'Implementation plan'
+          body: 'Čála čoikkát implementašuvna-suhtalaš mielde mielde koodas: fáilut, muovvahat, risku-t ja masa ovttá stepat verifyvvon.',
+          title: 'Implementašuvna-suhtalaš'
         },
         'explain-this': {
-          body: 'Explain how this works and point me to the key files: entry point, data flow, and the non-obvious part.',
-          title: 'Explain this code'
+          body: 'Selit mii dat lea ja oivá mii lea várrut fáilut: entry point, data-flow ja dat mii eatnan ovttas lea.',
+          title: 'Selit dán koodas'
         },
         'write-tests': {
-          body: 'Write the tests this change is missing, including one that fails before the fix. Run them and show the output.',
-          title: 'Write the missing tests'
+          body: 'Čála testat mii puhttut dán muovvahat, inkluudeahk ovttá mii failá mielde fixat. Juolgu dat ja oivá output.',
+          title: 'Čála puhttu testat'
         },
         'find-bug': {
-          body: 'Find why [symptom] happens. Form one hypothesis at a time, prove or kill it with a measurement, and only then change code.',
-          title: 'Find the bug'
+          body: 'Áidne masa [symptom] happens. Muohkka ovttá hypoteesa kerras, prove ja kill dat measurement-in, ja dálkkas muovva koodas.',
+          title: 'Áidne bugga'
         },
         'tighten-diff': {
-          body: 'Reduce this change to the smallest diff that solves the problem. List what you would leave out and why.',
-          title: 'Keep the diff small'
+          body: 'Ráidnu dán muovvahat málle smallest diff mii solveá problem. List mii don gállo ovttas ja masa.',
+          title: 'Kieppa diffa čuovu'
         },
         'scaffold-feature': {
-          body: 'Scaffold [feature] end to end: data model, entry point, tests and docs. Name every file you create.',
-          title: 'Scaffold a feature'
+          body: 'Scaffold [feature] end to end: data model, entry point, testat ja docs. Namma ovttá fáillu mii don createat.',
+          title: 'Scaffold feature'
         },
         'write-readme': {
-          body: 'Write a README for this project: what it does, how to run it, how to verify it works, and the known limits.',
-          title: 'Write the README'
+          body: 'Čála README dán projektas: mii dat lea, masa run-at, masa verify-at ja mii lea known limits.',
+          title: 'Čála README'
         },
         'api-endpoint': {
-          body: 'Add an endpoint for [resource]: route, validation, error cases and a test per case. Follow the existing patterns.',
-          title: 'Add an endpoint'
+          body: 'Lisá endpoint [resource]-as: route, validation, error cases ja test ovttá case-as. Čuovu existing patterns.',
+          title: 'Lisá endpoint'
         },
         'ui-component': {
-          body: 'Build [component] with the existing primitives: states for loading, empty, error and full, plus keyboard access.',
-          title: 'Build a UI component'
+          body: 'Ráidnu [component] existing primitives-in: states loading, empty, error ja full, plus keyboard access.',
+          title: 'Ráidnu UI-komponent'
         },
         'sample-data': {
-          body: 'Generate realistic sample data for [entity]: 20 rows that expose the edge cases the UI must survive.',
-          title: 'Generate sample data'
+          body: 'Generate realistic sample data [entity]-as: 20 rivvi mii exposeat edge cases mii UI must survive.',
+          title: 'Ráhkat ovdamearkadáhta'
         },
         'rename-across': {
           body: 'Golla [old name] [new name]-na ovttáidálaš, mieldebiidá testhit, dokumentáshuvnut ja konfigurasuvnut. Näo llista eaippa muohtut.',

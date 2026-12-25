@@ -154,7 +154,7 @@ export const ku = defineLocale({
       sshHostCustom: 'Taybet (bi destan binivîse)…',
       sshUserTitle: 'Bikarhêner',
       sshUserDesc: 'Vala = ~/.ssh/config an jî bikarhênerê te yê niha.',
-      sshUserPlaceholder: 'از ~/.ssh/config',
+      sshUserPlaceholder: 'from ~/.ssh/config',
       sshPortTitle: 'Dergeh',
       sshPortDesc: 'Vala = 22 an dergeha ~/.ssh/config.',
       sshKeyTitle: 'Pelê nasnameyê',
