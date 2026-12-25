@@ -752,7 +752,7 @@ export const goranski = defineLocale({
       cloudConnectedPill: 'Povezano',
       cloudConnectedTo: name => `Povezano s ${name}.`,
       cloudAgentProvisioning: 'Opremanje…',
-      cloudStatusLabel: status => `Status: ${status}`,
+      cloudStatusLabel: status => `Stanje: ${status}`,
       remoteUrlTitle: 'Udaljeni URL',
       remoteUrlDesc:
         'Osnovni URL za udaljenu pozadinu nadzorne ploče. Podržani su prefiksi putanja, na primjer /openamer.',
