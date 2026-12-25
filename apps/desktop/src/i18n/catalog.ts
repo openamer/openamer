@@ -163,6 +163,7 @@ import { tl } from './tl'
 import { tn } from './tn'
 import { to } from './to'
 import { torbeski } from './torbeski'
+import { goranski } from './goranski'
 import { tr } from './tr'
 import { ts } from './ts'
 import { tt } from './tt'
@@ -372,5 +373,6 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
   'zh': zh,
   'zh-hant': zhHant,
   'zu': zu,
-  'torbeski': torbeski
+  'torbeski': torbeski,
+  'goranski': goranski
 }
