@@ -911,7 +911,7 @@ export const ae = defineLocale({
     importedBadge: 'importēd kārxēr',
     resetToMine: 'apā mana map',
     subtitle: (nodes, clusters) => `${nodes} habilidades en ${clusters} categorías`,
-    importSuccess: nodes => `Māyā upa ${nodes} ${nodes === 1 ? 'nāfa' : 'nāfā'} fradātā asti.`
+    importSuccess: nodes => `Kartē ${nodes} ${nodes === 1 ? 'node' : 'nodes'} bārēd.`
   },
   agents: {
     close: 'agents nidā',
@@ -1919,7 +1919,7 @@ export const ae = defineLocale({
       filterCore: 'OpenAmer',
       filterOwn: 'Toi-ast',
       empty: 'Šāidhyā mēm hāmanāiti nē',
-      emptyHint: 'Astairiya aēθa-ast pāiti, aēθa srōdā apāiti.',
+      emptyHint: 'Pick another topic or clear the search.',
       newPrompt: 'Šāidhya naviya',
       newPromptTitle: 'Nāman',
       newPromptBody: 'Šāidhya frashnō [placeholders]-astairiyā',
@@ -1929,8 +1929,8 @@ export const ae = defineLocale({
       unsavePrompt: 'Nišāiti-nāman apāiti',
       removePrompt: 'Šāidhya nibarāiti',
       suggestedByCore: 'OpenAmer-ast hāvaēna',
-      createdByYou: 'Toi-ast kərāna',
-      insertHint: 'šāidhyā-ast mānō-kərāya-iti frādaiti',
+      createdByYou: 'Created by you',
+      insertHint: 'on a prompt inserts it into the composer',
       topics: {
         analyze: 'Pārsāiti',
         ask: '𐬀𐬀𐬌',
@@ -2023,51 +2023,51 @@ export const ae = defineLocale({
           title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
         },
         'catch-up-changes': {
-          body: 'Show me what changed in this repo since [date or commit] and separate behaviour changes from refactors and formatting.',
-          title: 'Catch up on changes'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Recover a broken state'
         },
         'restore-context': {
-          body: 'Rebuild my context for [task] from the repo and the notes: what it does, how it is tested, and where it usually breaks.',
-          title: 'Restore my context'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Peyvê xo binevîstê'
         },
         'code-review': {
-          body: 'Review the current change for regressions, dropped edge cases and missing tests. Report findings by severity, with the file and line.',
-          title: 'Code review'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Bêzî kode'
         },
         'implementation-plan': {
-          body: 'Write a short implementation plan before touching code: files, order of changes, risks, and how each step is verified.',
-          title: 'Implementation plan'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Peyvekê hunda'
         },
         'explain-this': {
-          body: 'Explain how this works and point me to the key files: entry point, data flow, and the non-obvious part.',
-          title: 'Explain this code'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Vîrê kode bêvî bihêzê'
         },
         'write-tests': {
-          body: 'Write the tests this change is missing, including one that fails before the fix. Run them and show the output.',
-          title: 'Write the missing tests'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
         },
         'find-bug': {
-          body: 'Find why [symptom] happens. Form one hypothesis at a time, prove or kill it with a measurement, and only then change code.',
-          title: 'Find the bug'
+          body: '𐬀𐬌𐬀𐬌 [symptom] 𐬀𐬌𐬀𐬌. 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
         },
         'tighten-diff': {
-          body: 'Reduce this change to the smallest diff that solves the problem. List what you would leave out and why.',
-          title: 'Keep the diff small'
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌. 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
         },
         'scaffold-feature': {
-          body: 'Scaffold [feature] end to end: data model, entry point, tests and docs. Name every file you create.',
-          title: 'Scaffold a feature'
+          body: '𐬀𐬌𐬀𐬌 [feature] 𐬀𐬌𐬀𐬌: 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌. 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
         },
         'write-readme': {
-          body: 'Write a README for this project: what it does, how to run it, how to verify it works, and the known limits.',
-          title: 'Write the README'
+          body: '𐬀𐬌𐬀𐬌 README 𐬀𐬌𐬀𐬌: 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 README'
         },
         'api-endpoint': {
-          body: 'Add an endpoint for [resource]: route, validation, error cases and a test per case. Follow the existing patterns.',
-          title: 'Add an endpoint'
+          body: '𐬀𐬌𐬀𐬌 [resource] 𐬀𐬌𐬀𐬌: 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌. 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
         },
         'ui-component': {
-          body: 'Build [component] with the existing primitives: states for loading, empty, error and full, plus keyboard access.',
+          body: '𐬀𐬌𐬀𐬌 [component] 𐬀𐬌𐬀𐬌: 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
           title: 'Build a UI component'
         },
         'sample-data': {
@@ -2087,7 +2087,7 @@ export const ae = defineLocale({
           title: 'Kōšēš ba API nōwē'
         },
         'update-deps': {
-          body: '[dependency] ba bərəθ nōwē-ē hamēzōdē kart, pāzēšē kārt o rāyēš kā čē šōdērēst, pātāy-ē ke šōdērēst ham.',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'Bāvar-ē kart'
         },
         'format-pass': {
@@ -2095,7 +2095,7 @@ export const ae = defineLocale({
           title: 'Tanē rāzēš'
         },
         'tour-codebase': {
-          body: 'Kōd-bā nōwē wāžmēš dēdēš: panč kərə ke ziyādēt rāyēš kōdē dēkənd, bā ōrēmē, har yekē jāyē.',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'Kōd-bā wāžm'
         },
         'teach-concept': {
@@ -2103,7 +2103,7 @@ export const ae = defineLocale({
           title: 'Bān mān ākōš'
         },
         'trace-dataflow': {
-          body: '[value] az kōdē ke ba kārīšōm āyōd tā kōdē ke ūrīyēš o dēsāriyēš. Har pālē nōman ba kərə o kārē rāyēš kā.',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'Dāta vāžm'
         },
         'quiz-me': {
@@ -2119,7 +2119,7 @@ export const ae = defineLocale({
           title: 'Vāžmē dōšānē pāl'
         },
         'reduce-tokens': {
-          body: '[prompt or request] tōkēn kārē rāyēš niyāftē nērəvē, bē pālē ke pārsē vāžirē kart. Peitān o pasē rāyēš kā.',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'Tōkēn kārē niyāftē'
         },
         'cache-plan': {
