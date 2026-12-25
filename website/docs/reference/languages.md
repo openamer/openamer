@@ -2,26 +2,26 @@
 title: Languages
 sidebar_label: Languages
 description: >-
-  Every language OpenAmer ships: 186 locales, measured from the locale data, not advertised.
+  Every language OpenAmer ships: 187 locales, measured from the locale data, not advertised.
 ---
 
 # Languages
 
-OpenAmer ships **186 locales**. Every one of them has a real
+OpenAmer ships **187 locales**. Every one of them has a real
 catalog in the repository — this page is generated from those files, so the
 numbers below are measurements, not marketing.
 
 | Measured fact | Value |
 |---|---|
-| Locales with a CLI/gateway catalog | 186 |
-| Locales registered in the desktop app | 186 |
-| Locales with a desktop catalog file | 186 |
+| Locales with a CLI/gateway catalog | 187 |
+| Locales registered in the desktop app | 187 |
+| Locales with a desktop catalog file | 187 |
 | ISO 639-1 two-letter codes covered | 184 |
-| Locales outside ISO 639-1 | `torbeski`, `zh-hant` |
+| Locales outside ISO 639-1 | `goranski`, `torbeski`, `zh-hant` |
 | Right-to-left locales | `ar`, `dv`, `fa`, `he`, `ku`, `ps`, `sd`, `ug`, `ur`, `yi` |
-| CLI catalogs at ≥90% translated | 185 of 186 |
-| CLI catalogs at ≥50% translated | 185 of 186 |
-| Desktop catalogs at ≥50% translated | 185 of 186 |
+| CLI catalogs at ≥90% translated | 185 of 187 |
+| CLI catalogs at ≥50% translated | 185 of 187 |
+| Desktop catalogs at ≥50% translated | 186 of 187 |
 
 Translation share means: the fraction of values that differ from the English
 catalog. A catalog that exists but was never translated counts as 0% here —
@@ -110,6 +110,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `lg` | Luganda | Ganda | 95% | 82% | LTR |
 | `ka` | ქართული | Georgian | 95% | 97% | LTR |
 | `de` | Deutsch | German | 95% | 97% | LTR |
+| `goranski` | Goranski | Goranski | 0% | 96% | LTR |
 | `el` | Ελληνικά | Greek | 95% | 92% | LTR |
 | `gn` | Avañe\'ẽ | Guarani | 94% | 87% | LTR |
 | `gu` | ગુજરાતી | Gujarati | 95% | 97% | LTR |
