@@ -911,7 +911,7 @@ export const ae = defineLocale({
     importedBadge: 'importēd kārxēr',
     resetToMine: 'apā mana map',
     subtitle: (nodes, clusters) => `${nodes} habilidades en ${clusters} categorías`,
-    importSuccess: nodes => `Māyā upa ${nodes} ${nodes === 1 ? 'nāfa' : 'nāfā'} fradātā asti.`
+    importSuccess: nodes => `Kartē ${nodes} ${nodes === 1 ? 'node' : 'nodes'} bārēd.`
   },
   agents: {
     close: 'agents nidā',
@@ -1919,7 +1919,7 @@ export const ae = defineLocale({
       filterCore: 'OpenAmer',
       filterOwn: 'Toi-ast',
       empty: 'Šāidhyā mēm hāmanāiti nē',
-      emptyHint: 'Astairiya aēθa-ast pāiti, aēθa srōdā apāiti.',
+      emptyHint: "Yek mowud-e ke na jome' rā ki, na ke žīrē kār.",
       newPrompt: 'Šāidhya naviya',
       newPromptTitle: 'Nāman',
       newPromptBody: 'Šāidhya frashnō [placeholders]-astairiyā',
@@ -1929,8 +1929,8 @@ export const ae = defineLocale({
       unsavePrompt: 'Nišāiti-nāman apāiti',
       removePrompt: 'Šāidhya nibarāiti',
       suggestedByCore: 'OpenAmer-ast hāvaēna',
-      createdByYou: 'Toi-ast kərāna',
-      insertHint: 'šāidhyā-ast mānō-kərāya-iti frādaiti',
+      createdByYou: 'To karda',
+      insertHint: 'rā ke prompt, ū rā composer wē zīwēk',
       topics: {
         analyze: 'Pārsāiti',
         ask: '𐬀𐬀𐬌',
@@ -2023,56 +2023,56 @@ export const ae = defineLocale({
           title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
         },
         'catch-up-changes': {
-          body: 'Show me what changed in this repo since [date or commit] and separate behaviour changes from refactors and formatting.',
-          title: 'Catch up on changes'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Recover a broken state'
         },
         'restore-context': {
-          body: 'Rebuild my context for [task] from the repo and the notes: what it does, how it is tested, and where it usually breaks.',
-          title: 'Restore my context'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Peyvê xo binevîstê'
         },
         'code-review': {
-          body: 'Review the current change for regressions, dropped edge cases and missing tests. Report findings by severity, with the file and line.',
-          title: 'Code review'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Bêzî kode'
         },
         'implementation-plan': {
-          body: 'Write a short implementation plan before touching code: files, order of changes, risks, and how each step is verified.',
-          title: 'Implementation plan'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Peyvekê hunda'
         },
         'explain-this': {
-          body: 'Explain how this works and point me to the key files: entry point, data flow, and the non-obvious part.',
-          title: 'Explain this code'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Vîrê kode bêvî bihêzê'
         },
         'write-tests': {
-          body: 'Write the tests this change is missing, including one that fails before the fix. Run them and show the output.',
-          title: 'Write the missing tests'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
         },
         'find-bug': {
-          body: 'Find why [symptom] happens. Form one hypothesis at a time, prove or kill it with a measurement, and only then change code.',
-          title: 'Find the bug'
+          body: '𐬀𐬌𐬀𐬌 [symptom] 𐬀𐬌𐬀𐬌. 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
         },
         'tighten-diff': {
-          body: 'Reduce this change to the smallest diff that solves the problem. List what you would leave out and why.',
-          title: 'Keep the diff small'
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌. 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
         },
         'scaffold-feature': {
-          body: 'Scaffold [feature] end to end: data model, entry point, tests and docs. Name every file you create.',
-          title: 'Scaffold a feature'
+          body: '𐬀𐬌𐬀𐬌 [feature] 𐬀𐬌𐬀𐬌: 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌. 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
         },
         'write-readme': {
-          body: 'Write a README for this project: what it does, how to run it, how to verify it works, and the known limits.',
-          title: 'Write the README'
+          body: '𐬀𐬌𐬀𐬌 README 𐬀𐬌𐬀𐬌: 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 README'
         },
         'api-endpoint': {
-          body: 'Add an endpoint for [resource]: route, validation, error cases and a test per case. Follow the existing patterns.',
-          title: 'Add an endpoint'
+          body: '𐬀𐬌𐬀𐬌 [resource] 𐬀𐬌𐬀𐬌: 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌. 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
         },
         'ui-component': {
-          body: 'Build [component] with the existing primitives: states for loading, empty, error and full, plus keyboard access.',
-          title: 'Build a UI component'
+          body: '𐬀𐬌𐬀𐬌 [component] 𐬀𐬌𐬀𐬌: 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: 'Yek UI component bana'
         },
         'sample-data': {
-          body: 'Generate realistic sample data for [entity]: 20 rows that expose the edge cases the UI must survive.',
-          title: 'Generate sample data'
+          body: 'Bā [entity] wē 20 sātun namāzāṁ dāde kāwēk, ke UI wē žīrē kārēk tā bāžōn.',
+          title: 'Namāzāṁ dāde kāwēk'
         },
         'rename-across': {
           body: 'Nōman [old name] ba [new name] kart har kōdē ke kōd šāyad, āzāy-ē, wēzār-ē o pāband-ē ham. Peitān kōdē rāyēš kā kart.',
@@ -2087,7 +2087,7 @@ export const ae = defineLocale({
           title: 'Kōšēš ba API nōwē'
         },
         'update-deps': {
-          body: '[dependency] ba bərəθ nōwē-ē hamēzōdē kart, pāzēšē kārt o rāyēš kā čē šōdērēst, pātāy-ē ke šōdērēst ham.',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'Bāvar-ē kart'
         },
         'format-pass': {
@@ -2095,7 +2095,7 @@ export const ae = defineLocale({
           title: 'Tanē rāzēš'
         },
         'tour-codebase': {
-          body: 'Kōd-bā nōwē wāžmēš dēdēš: panč kərə ke ziyādēt rāyēš kōdē dēkənd, bā ōrēmē, har yekē jāyē.',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'Kōd-bā wāžm'
         },
         'teach-concept': {
@@ -2103,7 +2103,7 @@ export const ae = defineLocale({
           title: 'Bān mān ākōš'
         },
         'trace-dataflow': {
-          body: '[value] az kōdē ke ba kārīšōm āyōd tā kōdē ke ūrīyēš o dēsāriyēš. Har pālē nōman ba kərə o kārē rāyēš kā.',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'Dāta vāžm'
         },
         'quiz-me': {
@@ -2119,23 +2119,23 @@ export const ae = defineLocale({
           title: 'Vāžmē dōšānē pāl'
         },
         'reduce-tokens': {
-          body: '[prompt or request] tōkēn kārē rāyēš niyāftē nērəvē, bē pālē ke pārsē vāžirē kart. Peitān o pasē rāyēš kā.',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'Tōkēn kārē niyāftē'
         },
         'cache-plan': {
           body: '[call] pālē kārēš kā: kīl, nēkōrī, kōhē pāl o āzāyē ke rāyēš kā kōhē wāžirē na šāyad.',
-          title: 'Add a cache'
+          title: 'Yek cache afzēda'
         },
         'query-tuning': {
-          body: 'Make [query] faster and show the plan before and after. If the plan does not change, say so and stop.',
-          title: 'Tune the query'
+          body: '[query] tāzig kāwēk, plan rā ke pādež wē pasādi kāwēk. Āg plan na wērē, awa rāžēk, tā zi kāwēk.',
+          title: 'Query rā kār kāwēk'
         },
         'bundle-size': {
-          body: 'Explain what made [bundle] grow by [size] and remove it without changing behaviour. Prove the size difference.',
-          title: 'Shrink the bundle'
+          body: 'Rāžēk ke [bundle] [size] pādež waxšē, tā ū rā bidāde kāwēk, kārē na wērē. Size farq rā sabr kāwēk.',
+          title: 'Bundle rā kōhēk'
         },
         'set-tone': {
-          body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
+          body: 'Az xānāndāgēmāl, [tone] pādež rāžēk, mērēm ke code wē commit wē draye manē.',
           title: 'Set the tone'
         },
         'set-format': {
@@ -2184,15 +2184,15 @@ export const ae = defineLocale({
         },
         'flaky-test': {
           body: 'Find out why [test] is flaky: is it timing, shared state or the environment? Report the evidence, then fix the cause.',
-          title: 'Tame a flaky test'
+          title: 'āzēnō lāyiwya zēbān'
         },
         'env-diff': {
-          body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
-          title: 'Compare environments'
+          body: 'Hāwand sārāyō kē [thing] kārēža ast bē kē šudēža ast: wēzā, rada, niyān, razm.',
+          title: 'Hāwand sārāyō'
         },
         'recover-state': {
-          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
-          title: 'Recover a broken state'
+          body: 'Hōn wizārīda ast: [symptom]. Wizān mānō nē šudā ast, pasāwēz hāwand, pas-ē hālā wizānag gāwē hālā hālā wizārēža.',
+          title: 'Wizār mānō wizārīda'
         }
       }
     }

@@ -68,7 +68,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `hy` | Հայերեն | Armenian | 95% | 97% | LTR |
 | `as` | অসমীয়া | Assamese | 95% | 77% | LTR |
 | `av` | Авар | Avaric | 94% | 90% | LTR |
-| `ae` | Avesta | Avestan | 94% | 66% | LTR |
+| `ae` | Avesta | Avestan | 94% | 87% | LTR |
 | `ay` | Aymar aru | Aymara | 93% | 88% | LTR |
 | `az` | Azərbaycan | Azerbaijani | 93% | 97% | LTR |
 | `bm` | Bamanankan | Bambara | 95% | 81% | LTR |
@@ -116,7 +116,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `ht` | Kreyòl ayisyen | Haitian Creole | 93% | 77% | LTR |
 | `ha` | Hausa | Hausa | 93% | 86% | LTR |
 | `he` | עברית | Hebrew | 94% | 75% | RTL |
-| `hz` | Otjiherero | Herero | 93% | 82% | LTR |
+| `hz` | Otjiherero | Herero | 93% | 89% | LTR |
 | `hi` | हिन्दी | Hindi | 95% | 99% | LTR |
 | `ho` | Hiri Motu | Hiri Motu | 91% | 91% | LTR |
 | `hu` | Magyar | Hungarian | 95% | 99% | LTR |
@@ -220,7 +220,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `bo` | བོད་སྐད | Tibetan | 94% | 97% | LTR |
 | `ti` | ትግርኛ | Tigrinya | 95% | 96% | LTR |
 | `to` | Lea faka-Tonga | Tonga | 94% | 89% | LTR |
-| `torbeski` | Torbeški | Torbeški | 95% | 96% | LTR |
+| `torbeski` | Torbeški | Torbeški | 95% | 84% | LTR |
 | `zh-hant` | 繁體中文 | Traditional Chinese | 96% | 99% | LTR |
 | `ts` | Xitsonga | Tsonga | 93% | 76% | LTR |
 | `tn` | Setswana | Tswana | 92% | 97% | LTR |
