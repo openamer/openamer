@@ -2553,11 +2553,11 @@ ${mode} ޑިފޯލްޓް ދެމެހެއްޓުމަށް ހުސްކޮށް ދޫކޮ�
         },
         'env-diff': {
           body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
-          title: 'Compare environments'
+          title: 'ތިމާވެށިތައް އަޅާކިޔާ'
         },
         'recover-state': {
-          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
-          title: 'Recover a broken state'
+          body: 'މި ހާލަތަކީ ގެއްލިފައިވާ ހާލަތެކެވެ: [އަލާމަތް]. އަދިވެސް ސަލާމަތުން އޮތް ކަންތައް ދެނެގެން، އެއަށް ބެކަޕް ހަދައި، ދެން އެއް ފަހަރަކު އެއް ކަށަވަރުކުރެވޭ ފިޔަވަޅަކުން ރަނގަޅުކުރޭ.',
+          title: 'ގެއްލިފައިވާ ހާލަތެއް އަލުން ހޯދާ'
         }
       }
     }

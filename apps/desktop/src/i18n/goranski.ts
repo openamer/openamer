@@ -2883,7 +2883,7 @@ Ostavi prazno da se zadrži ${mode} osnovno.`,
       high: 'Visoko',
       xhigh: 'Vrlo visoko',
       max: 'Maksimalno',
-      ultra: 'Ultra',
+      ultra: 'Najviše',
       updateFailed: 'Ažuriranje opcije modela ne uspe',
       fastFailed: 'Ažuriranje brzog režima ne uspe'
     },
