@@ -2306,21 +2306,21 @@ ${mode} ޑިފޯލްޓް ދެމެހެއްޓުމަށް ހުސްކޮށް ދޫކޮ�
         edit: 'އެޑިޓް',
         learn: 'ދަސްކުރޭ',
         optimize: 'އޮޕްޓިމައިޒް',
-        personalize: 'Personalize',
-        prepare: 'Prepare',
-        troubleshoot: 'Troubleshoot'
+        personalize: 'ޕަސޯނަލިޔާއިން',
+        prepare: 'ޕްރޭޕޭރް',
+        troubleshoot: 'ބަވްލޫސްޓްރޫއުން'
       },
       prompts: {
         'compare-ai-vs-manual': {
-          body: 'Compare AI-assisted analysis with manual analysis for [purpose]: strengths, blind spots, and which method wins for which case.',
-          title: 'Compare AI with manual analysis'
+          body: 'AI ދަވުން އެކުރްކަން ބަވުން އެކުރްކަން ބާރާރު [purpose] ނަނެއިން ބަވުން އެކުރްކަން ބާރާރު: ޖުންތަކު، ނަނެއިން ނުމަނެއިން، އަނަނަން މަށް ބާރާރު ކޮށްނަނެއިން ބަވުން އެކުރްކަން ބާރާރު.',
+          title: 'AI އެކުރްކަން ބަވުން އެކުރްކަން ބާރާރު'
         },
         'compare-options': {
-          body: 'List pros and cons of [Option A] and [Option B] for [project] against the same criteria, then recommend one with the reason.',
-          title: 'Weigh options A and B'
+          body: '[Option A] އަނަނަން [Option B] އަނަނަން [project] ނަނެއިން ޖުންތަކު އަނަނަން ބަވުން އެކުރްކަން ބާރާރު، ފަހުން އެކުރްކަން ބާރާރު އަނަނަން އެއްނަނެއިން ސަރިނަން ބަވުން އެކުރްކަން ބާރާރު.',
+          title: 'A އަނަނަން B އަނަނަން ބަވުން އެކުރްކަން ބާރާރު'
         },
         'compare-history': {
-          body: 'Compare how [projects or approaches] performed over [time range] and extract the lessons that still apply.',
+          body: '[projects or approaches] [time range] ދަނަން ބަވުން އެކުރްކަން ބާރާރު، އަނަނަން އެއްނަނެއިން ސަރިނަން ބަވުން އެކުރްކަން ބާރާރު.',
           title: 'Compare past performance'
         },
         'summarize-differences': {
@@ -2465,54 +2465,54 @@ ${mode} ޑިފޯލްޓް ދެމެހެއްޓުމަށް ހުސްކޮށް ދޫކޮ�
         },
         'teach-concept': {
           body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
-          title: 'Teach me the concept'
+          title: 'މަގްޒޫލް ހަދާލާ'
         },
         'trace-dataflow': {
-          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
-          title: 'Trace the data flow'
+          body: '[value] ސިސްޓަމަށް ވަދެގެން ސްޓޯރުވެ، ރެންޑަރްވާނިކަމުގެ ތަފްސީލު ދީލާ. ކޮންމެ ހިސާބެއްގައިވާ ފައިލާއި ފަންކްޝަންގެ ނަން ހިމަނާލާ',
+          title: 'ޑޭޓާ ފްލޯޓް ޓްރޭސް ކުރާ'
         },
         'quiz-me': {
-          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
-          title: 'Quiz me'
+          body: '[topic] އަށް ބިނާކޮށް، އުނިވާ ސުވާލުތަކަށް ޖަވާބު ދީފަހު ތަފްސީލު ކިޔައިދޭ ފަދަ، އުނިވާން އުނިވާ ފަސް ސުވާލެއްގެ ކުއިޒެއް ހަދާ',
+          title: 'ކުއިޒެއް ހަދާ'
         },
         'reading-list': {
-          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
-          title: 'Curate a reading list'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'ލިސްޓެއް ތައްޔާރުކުރާ'
         },
         'profile-hotpath': {
-          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
-          title: 'Profile the hot path'
+          body: '[path or function] ޕްރޮފައިލްކޮށް، އެންމެ ބޮޑަށް ހޭދަވާ ތިލަ ކަންތައް ނަންބަރުތަކާއެކު ދީލާ. މިންވަލު ހަމަވާން ހިމަނާލާ',
+          title: 'ހޮޓް ޕޭތް ޕްރޮފައިލްކުރާ'
         },
         'reduce-tokens': {
-          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
-          title: 'Reduce token cost'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'ޓޯކަން ހޭދަ လျຸດްކުރާ'
         },
         'cache-plan': {
-          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
-          title: 'Add a cache'
+          body: '[call] އަށް ކޭޝް ޑިޒައިންކުރާ: ކީ، އިންވެލިޑޭޝަން، ސްޓޭލްނެސް ރިސްކާއި، ސްޓޭލް ރީޑް ނުވާނެކަން ސާބިތުކުރާ ޓެސްޓް ހަދާ',
+          title: 'ކޭޝ އަވައު ބަން'
         },
         'query-tuning': {
-          body: 'Make [query] faster and show the plan before and after. If the plan does not change, say so and stop.',
-          title: 'Tune the query'
+          body: '[query] ނުވައި ބޭނުގެ ބަން، ޕްލެން އަށް ފައި ޕައި ބަން. ޕްލެން ބަން ނުވައިނުން ބަން، އެއް ބާރުވާއި މަށް.',
+          title: 'ޕްލެން ވައިމުން'
         },
         'bundle-size': {
-          body: 'Explain what made [bundle] grow by [size] and remove it without changing behaviour. Prove the size difference.',
-          title: 'Shrink the bundle'
+          body: '[bundle] ނަން [size] ބަން ކުރައިނުން ބަން އެއް ބާރުވާއި ބަން، ބަން އަށް އެއް ނުވައިނުން ހަންކުރާއި ބަން. ސައިމުން ބަން ދައުން ބަން.',
+          title: 'ބަން ހުރުވާއި ބަން'
         },
         'set-tone': {
-          body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
-          title: 'Set the tone'
+          body: 'މަށް އަށް [tone, e.g. blunt and short] މުން ޖައި ބަން. ކޯޑް އަށް ކޮމްމިޓް އެކްރެއިން ބަން.',
+          title: 'ތޯނ ބަން'
         },
         'set-format': {
-          body: 'Answer with the result first, then at most three supporting lines. No preamble, no summary at the end.',
-          title: 'Set the answer format'
+          body: 'ޖައި ނަން އަށް ދައުން ބަން، ދައުން ތަކެއި ތިން ލިނެއި ބަން. މަށް ބަން، އެކުރާއި ސައިމުން ނުވައިނުން.',
+          title: 'ޖައި ކޮމްމިޓް ބަން'
         },
         'define-boundaries': {
-          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
-          title: 'Define do and do not'
+          body: 'މިއް ޕްރޯޖެކް ޗަށް މިއް ނަން ބަން: ހުރިން [do this]، ހަކުރިން [do that] ނުވައިނުން. އެއް އަށް އެއް ނުވައިނުން ބަން.',
+          title: 'ބަން ބަން ނުވައިނުން ބަން ނަން ބަން'
         },
         'remember-context': {
-          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
+          body: 'މިއް ދައުން ޕްރީކްޓް ކޮންޓެޕް ކޮޓްކަން: [fact]. އެއް އަށް ދައުން ސެޝިއްން ބަން، ނުވައިނުން.',
           title: 'Remember this context'
         },
         'explain-my-style': {

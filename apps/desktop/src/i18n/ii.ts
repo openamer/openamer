@@ -2263,14 +2263,14 @@ ${mode} ꄓꈋꌠ ꉘꐨꄉꇬꆀ，ꍈꀋꁱ。`,
       prompts: {
         'compare-ai-vs-manual': {
           body: 'Compare AI-assisted analysis with manual analysis for [purpose]: strengths, blind spots, and which method wins for which case.',
-          title: 'Compare AI with manual analysis'
+          title: 'ꌠꌠꌠ ꌠꌠꌠ ꌠꌠꌠ'
         },
         'compare-options': {
-          body: 'List pros and cons of [Option A] and [Option B] for [project] against the same criteria, then recommend one with the reason.',
-          title: 'Weigh options A and B'
+          body: 'ꌠꌠꌠ ꌠꌠꌠ ꌠꌠꌠ ꌠꌠꌠ ꌠꌠꌠ',
+          title: 'ꌠꌠꌠ ꌠꌠꌠ ꌠꌠꌠ'
         },
         'compare-history': {
-          body: 'Compare how [projects or approaches] performed over [time range] and extract the lessons that still apply.',
+          body: 'ꌠꌠꌠ ꌠꌠꌠ ꌠꌠꌠ ꌠꌠꌠ',
           title: 'Compare past performance'
         },
         'summarize-differences': {
