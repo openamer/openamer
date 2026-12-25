@@ -336,7 +336,7 @@ export const ii = defineLocale({
         connect: 'Access & keys',
         behavior: '行为',
         surface: '界面',
-        system: 'System'
+        system: 'ꆹꊿ'
       },
       appearanceViews: {
         display: '显示',
@@ -2251,13 +2251,13 @@ ${mode} ꄓꈋꌠ ꉘꐨꄉꇬꆀ，ꍈꀋꁱ。`,
         ask: '询问',
         assist: '协助',
         followUp: '跟进',
-        code: 'Code',
+        code: 'ꈿꃀ',
         create: '创建',
         edit: '编辑',
-        learn: 'Learn',
-        optimize: 'Optimize',
-        personalize: 'Personalize',
-        prepare: 'Prepare',
+        learn: '学习',
+        optimize: '优化',
+        personalize: 'ꊿꃅ',
+        prepare: 'ꇁꌠ',
         troubleshoot: 'Troubleshoot'
       },
       prompts: {
