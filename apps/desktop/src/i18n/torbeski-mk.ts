@@ -1374,7 +1374,7 @@ export const torbeski = defineLocale({
       install: 'Instaliraj',
       installing: 'Se instalira...',
       installed: 'Instalirano',
-      installs: count => `${count} ${count === 1 ? 'instalacija' : 'instalacii'}`
+      installs: count => `${count} ${Number(count) === 1 ? 'instalacija' : 'instalacii'}`
     },
     settingsFields: 'Polinja za postavki',
     mcpServers: 'MCP serveri',
@@ -1467,7 +1467,7 @@ export const torbeski = defineLocale({
     noModelUsage: 'Ušte nema koristenje na modeli.',
     topSkills: 'Top veštini',
     noSkillActivity: 'Ušte nema aktivnost na veštini.',
-    actions: count => `${count} ${count === 1 ? 'akcija' : 'akcii'}`,
+    actions: count => `${count} ${Number(count) === 1 ? 'akcija' : 'akcii'}`,
     logFile: 'Log datoteka',
     logLevel: 'Nivo',
     logSearchPlaceholder: 'Filtriraj redovi od logot...',
