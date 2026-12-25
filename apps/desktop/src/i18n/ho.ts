@@ -2564,6 +2564,296 @@ Marigi empiti long senim ${mode} defolt.`,
         description: 'Seleksen kode be ede e karaia, oi herevalaia, bona fail badadia dekenai oi link.',
         text: 'Bokoma ina be ede e karaia oi herevalaia, bona fail badadia oi hadibaia.'
       }
+    },
+    promptLab: {
+      title: 'Laboratori prompt',
+      description: "Saka, lava topic, ia save'a prompts bilong you.",
+      searchPlaceholder: 'Lava prompts',
+      saved: 'Prompt i save',
+      savedEmpty: 'Savaed prompts be sika',
+      topicsTitle: 'Topik',
+      showLess: 'Lava likitu',
+      showMore: 'Lava moa',
+      filterAll: 'Heda',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Bilong au',
+      empty: 'Sika prompt be lava',
+      emptyHint: "Lava topic be sika ia klia'a search.",
+      newPrompt: 'Prompt ngiu',
+      newPromptTitle: 'Taituru',
+      newPromptBody: 'Prompt teks be [placeholders]',
+      savePrompt: 'Save prompt',
+      cancelPrompt: 'Kansela',
+      bookmark: 'Bookmark prompt',
+      unsavePrompt: "Klia'a bookmark",
+      removePrompt: 'Delete prompt',
+      suggestedByCore: 'OpenAmer be suggest',
+      createdByYou: 'You be create',
+      insertHint: 'Long prompt i putim i go long composer',
+      topics: {
+        analyze: 'Analiz',
+        ask: 'Keresere',
+        assist: 'Helpim',
+        followUp: 'Follow-up',
+        code: 'Kod',
+        create: 'Hadia',
+        edit: 'Sere',
+        learn: 'Learn',
+        optimize: 'Optimiz',
+        personalize: 'Personaliz',
+        prepare: 'Prepare',
+        troubleshoot: 'Troubleshoot'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Compare analysis i gat AI helpim long analysis bilong man long [purpose]: strong point, blind spot, na wanemethod i win long wanem case.',
+          title: 'Compare AI long analysis bilong man'
+        },
+        'compare-options': {
+          body: 'Yu list pro na contra bilong [Option A] na [Option B] long [project] long same kritaria, na yu recommend wan na tok bilong em.',
+          title: 'Weigh option A na B'
+        },
+        'compare-history': {
+          body: 'Compare [projects or approaches] i wok long [time range], na yu kisim lesen i tru yet.',
+          title: 'Compare wok bilong past'
+        },
+        'summarize-differences': {
+          body: 'Yu summarize differens key bilong [tool 1] na [tool 2] long [use case] long tabel: kapasiti, kos, effort, risk.',
+          title: 'Summarize differens bilong tool'
+        },
+        'root-cause': {
+          body: 'Analyze [symptom], na yu separate root cause long side effect. Long each hypothesis, yu tok nem bilong check i bai falsify em.',
+          title: 'Serep kaus from simptom'
+        },
+        'measure-claim': {
+          body: 'Mi klaim i [claim]. Defini exact measurement i wud prov or disprov i, run i, report number.',
+          title: 'Turn klaim i measurement'
+        },
+        'clarify-scope': {
+          body: 'Before you implement [task], ask me five questions that most change design.',
+          title: 'Clarify before build'
+        },
+        'challenge-assumptions': {
+          body: 'Lisia itaia be eguana plani ia hitoia be [area] longa. Markia aita be itaiia be true na aita be guess be.',
+          title: 'Hidaia aita be hidden assumptions'
+        },
+        'whats-missing': {
+          body: 'Aita be missing be [goal] be done? Name-ia gap longa evidence, tests, docs na error handling.',
+          title: 'Aita be missing yet'
+        },
+        'decision-record': {
+          body: 'Raita short decision record longa [decision]: context, options, choice, consequences, na aita be reverse-ia.',
+          title: 'Raita decision record'
+        },
+        'second-opinion': {
+          body: 'Act be skeptical reviewer longa [plan or code]. Aita be break first, na aita be cheapest guard?',
+          title: 'Get second opinion'
+        },
+        'plan-my-day': {
+          body: 'Sort open work longa project be impact na pick three aita be lau doa today, na reason longa aita.',
+          title: 'Plan lau day'
+        },
+        'summarize-thread': {
+          body: 'Summarize eguana conversation: decisions, open questions, na aita be happen next. Under 150 words.',
+          title: 'Summarize eguana thread'
+        },
+        'draft-reply': {
+          body: 'Draft reply longa [message] longa lau voice: short, factual, no filler. Name-ia one aita lau need yet.',
+          title: 'Draft reply'
+        },
+        checklist: {
+          body: 'Turn [goal] be ordered checklist with verification step longa item, na aita be mark done with evidence.',
+          title: 'Turn eguana be checklist'
+        },
+        'meeting-notes': {
+          body: 'Turn eguana notes be action items with owner na next step, na lisia aita be undecided yet.',
+          title: 'Notes be actions'
+        },
+        'resume-work': {
+          body: 'Read current state longa project na tell lau exactly aita be stop, aita be verified, na one next step.',
+          title: 'Resume aita be stop'
+        },
+        'find-open-todos': {
+          body: 'Search project longa TODO, FIXME na half-finished code, na rank-ia by risk.',
+          title: 'Find open ends'
+        },
+        'recap-session': {
+          body: 'Recap last session longa [topic]: aita be change longa disk, aita be claim only, na aita be need proof.',
+          title: 'Recap last session'
+        },
+        'catch-up-changes': {
+          body: 'Show lau aita be change longa repo since [date or commit] na separate behaviour changes from refactors na formatting.',
+          title: 'Change namuna iaia'
+        },
+        'restore-context': {
+          body: 'Repo na nota ituna ena [task] context namuna iaia: itaia itaia, test namuna, na eona eguana ia vara.',
+          title: 'Context namuna namuna iaia'
+        },
+        'code-review': {
+          body: 'Change namuna iaia regression, edge case na test namuna iaia. Report namuna severity, file na line ituna.',
+          title: 'Code review'
+        },
+        'implementation-plan': {
+          body: 'Code namuna iaia implementation plan namuna: file, change order, risk, na verify namuna.',
+          title: 'Implementation plan'
+        },
+        'explain-this': {
+          body: 'Itaia eona iaia na file namuna: entry point, data flow, na eona ia vara.',
+          title: 'Code namuna explain namuna'
+        },
+        'write-tests': {
+          body: 'Test namuna iaia, one fail namuna fix namuna. Run namuna na output namuna iaia.',
+          title: 'Test namuna write namuna'
+        },
+        'find-bug': {
+          body: 'Itaia ahuna [symptom] ia vara. One hypothesis namuna, prove namuna, na code namuna change namuna.',
+          title: 'Bug namuna find namuna'
+        },
+        'tighten-diff': {
+          body: 'Change namuna small diff namuna. List namuna eona ia vara.',
+          title: 'Diff namuna small namuna'
+        },
+        'scaffold-feature': {
+          body: 'Scaffold [feature] end to end: data model, entry point, test na docs. File namuna name namuna iaia.',
+          title: 'Feature scaffold namuna'
+        },
+        'write-readme': {
+          body: 'README namuna write namuna: itaia itaia, run namuna, verify namuna, na limit namuna.',
+          title: 'README write namuna'
+        },
+        'api-endpoint': {
+          body: 'Endpoint namuna [resource] ituna: route, validation, error na test namuna. Pattern namuna follow namuna.',
+          title: 'Endpoint add namuna'
+        },
+        'ui-component': {
+          body: 'Build [component] primitive namuna: loading, empty, error na full state, na keyboard access.',
+          title: 'UI component build namuna'
+        },
+        'sample-data': {
+          body: 'Sample data namuna [entity] ituna: 20 rows edge case namuna.',
+          title: 'Sample data generate namuna'
+        },
+        'rename-across': {
+          body: 'Rename [old name] to [new name] everywhere used, including tests, docs, config. Show list before edit.',
+          title: 'Rename across codebase'
+        },
+        'extract-function': {
+          body: 'Extract [block] into named function with test. Keep behaviour same, say why name right.',
+          title: 'Extract function'
+        },
+        'migrate-api': {
+          body: 'Migrate [call site] to [new API]. List behaviour differences, cover each with test.',
+          title: 'Migrate to new API'
+        },
+        'update-deps': {
+          body: 'Update [dependency] to newest compatible version, run checks, report what broke with diff that fixed it.',
+          title: 'Update dependencies'
+        },
+        'format-pass': {
+          body: 'Run formatter on [path] as separate commit so next real change readable. Prove diff formatting only.',
+          title: 'Formatter-only pass'
+        },
+        'tour-codebase': {
+          body: 'Give me reading tour of codebase: five files that explain most, in order, one sentence each.',
+          title: 'Tour codebase'
+        },
+        'teach-concept': {
+          body: 'Teach me [concept] from what I know about [related thing], with one example and one trap.',
+          title: 'Teach me concept'
+        },
+        'trace-dataflow': {
+          body: 'Trace [value] from entry to storage and render. Name each hop by file and function.',
+          title: 'Trace data flow'
+        },
+        'quiz-me': {
+          body: 'Quiz me on [topic] with five harder questions, then explain ones I miss.',
+          title: 'Heheni lau'
+        },
+        'reading-list': {
+          body: 'Heni lau [topic] ena lista duahia kwadogi: primary sources guna, ta ta dekenai dahaka ia haere bona dahaka ia haere lasi.',
+          title: 'Hidi lista duahia'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] bona toi kosto badadia namba danu ba hamaoroa. Measurement ia vara lou lasi neganai dahaka ta ba haidaua lasi.',
+          title: 'Profile hot path'
+        },
+        'reduce-tokens': {
+          body: 'Token kosto [prompt or request] ena kahana ba utua, answer ia haidaua gabudia ba lusi lasi. Guna bona murinai ba hedinaraia.',
+          title: 'Token kosto ba maragi'
+        },
+        'cache-plan': {
+          body: 'Cache [call] ena ba karaia: key, invalidation, staleness risk bona test ia hahedinaraia stale read ia vara diba lasi.',
+          title: 'Cache itatana'
+        },
+        'query-tuning': {
+          body: 'Meika [query] moa moa be plan be itatana. Plan be itatana be, itatana be be stop.',
+          title: 'Query tune meika'
+        },
+        'bundle-size': {
+          body: 'Explain [bundle] be [size] grow be, remove it be behavior be itatana. Size difference itatana.',
+          title: 'Bundle shrink meika'
+        },
+        'set-tone': {
+          body: 'Now on [tone, e.g. blunt and short] be answer. Code be commits be English.',
+          title: 'Tone set meika'
+        },
+        'set-format': {
+          body: 'Result first be answer, then three lines. Preamble be summary be no.',
+          title: 'Answer format set meika'
+        },
+        'define-boundaries': {
+          body: 'Project rules remember: always [do this], never [do that]. No ask, apply.',
+          title: 'Do be do not define meika'
+        },
+        'remember-context': {
+          body: 'Durable context store: [fact]. Future sessions use, no ask.',
+          title: 'Context remember meika'
+        },
+        'explain-my-style': {
+          body: 'Last messages read be working style five points itatana, then change itatana.',
+          title: 'Style read meika'
+        },
+        'release-checklist': {
+          body: 'Release checklist write [version]: verify, ship, announce, rollback trigger.',
+          title: 'Release cheklista'
+        },
+        'migration-plan': {
+          body: 'Migration plan write [change]: steps order, safe run twice, verify stage.',
+          title: 'Migration palani'
+        },
+        'test-plan': {
+          body: 'Test plan write [feature]: cases, one test, first write.',
+          title: 'Test palani'
+        },
+        'risk-register': {
+          body: 'Risks list [plan] be likelihood, impact, early signal.',
+          title: 'Risk rejista'
+        },
+        'rollback-plan': {
+          body: 'Rollback plan write [change]: steps back, data preserve, prove rollback.',
+          title: 'Rollback palani'
+        },
+        'debug-repro': {
+          body: 'Tang i smallest reproduction bilong [bug] na tingim i fail. No fix bifo i repro i reliable.',
+          title: 'Tang i reproduction'
+        },
+        'read-stacktrace': {
+          body: 'Read stack trace, name first frame bilong us, na tingim state code i i.',
+          title: 'Read stack trace'
+        },
+        'flaky-test': {
+          body: 'Find out why [test] i flaky: timing, shared state, or environment? Report evidence, then fix cause.',
+          title: 'Tame flaky test'
+        },
+        'env-diff': {
+          body: 'Compare environment bilong [thing] i wok, na environment i fail: versions, paths, env vars, permissions.',
+          title: 'Environment idia ba hahegere'
+        },
+        'recover-state': {
+          body: 'State i broken: [symptom]. Determine still intact, back up, then repair with one verifiable step at a time.',
+          title: 'Recover broken state'
+        }
+      }
     }
   },
   statusStack: {

@@ -2244,6 +2244,296 @@ Leka nga njeru okusiga ya butongole ${mode}.`,
         description: "Nnyonnyola engeri code eyalondeddwa gy'ekola era ondage ebiwandiiko ebikulu.",
         text: 'Nnyonnyola engeri kino gye kikola era ondage ebiwandiiko ebikulu.'
       }
+    },
+    promptLab: {
+      title: "Labu y'ebiragiro",
+      description: 'Noonya, tunula ku nsonga, oba tereka ebiragiro byo.',
+      searchPlaceholder: 'Noonya ebiragiro',
+      saved: 'Ebiragiro ebiterekeddwa',
+      savedEmpty: 'Tewali biragiro biterekeddwa',
+      topicsTitle: 'Ensonga',
+      showLess: 'Laga ebitono',
+      showMore: 'Laga ebisingawo',
+      filterAll: 'Byonna',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Ebyange',
+      empty: 'Tewali kiragiro kikwatagana',
+      emptyHint: 'Londa ensonga endala oba jjako okunoonya.',
+      newPrompt: 'Ekiragiro ekiggya',
+      newPromptTitle: 'Omutwe',
+      newPromptBody: "Ekiwandiiko ky'ekiragiro n'[ebifo eby'okujjuza]",
+      savePrompt: 'Tereka ekiragiro',
+      cancelPrompt: 'Sazaamu',
+      bookmark: 'Teeka ekiragiro ku bookmarks',
+      unsavePrompt: 'Jjako bookmark',
+      removePrompt: 'Sangula ekiragiro',
+      suggestedByCore: 'Kiteesebwa OpenAmer',
+      createdByYou: 'Kikolebwa ggwe',
+      insertHint: 'ku kiragiro kikiteeka mu kiwandiiko',
+      topics: {
+        analyze: 'Kwekenneenya',
+        ask: 'Buza',
+        assist: 'Yamba',
+        followUp: 'Okukwataganya',
+        code: 'Koodi',
+        create: 'Yonga',
+        edit: 'Kola',
+        learn: 'Yiga',
+        optimize: 'Ggyazo',
+        personalize: 'Kola okusaasaana',
+        prepare: 'Tegeka',
+        troubleshoot: 'Kola okukolawo'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Compare AI-assisted analysis with manual analysis for [purpose]: strengths, blind spots, and which method wins for which case.',
+          title: 'Compare AI with manual analysis'
+        },
+        'compare-options': {
+          body: 'List pros and cons of [Option A] and [Option B] for [project] against the same criteria, then recommend one with the reason.',
+          title: 'Weigh options A and B'
+        },
+        'compare-history': {
+          body: 'Compare how [projects or approaches] performed over [time range] and extract the lessons that still apply.',
+          title: 'Compare past performance'
+        },
+        'summarize-differences': {
+          body: 'Summarize the key differences between [tool 1] and [tool 2] for [use case] in a table: capability, cost, effort, risk.',
+          title: 'Summarize tool differences'
+        },
+        'root-cause': {
+          body: 'Analyze [symptom] and separate root cause from side effect. For each hypothesis name the check that would falsify it.',
+          title: 'Separate cause from symptom'
+        },
+        'measure-claim': {
+          body: 'My claim is [claim]. Define the exact measurement that would prove or disprove it, then run it and report the number.',
+          title: 'Turn a claim into a measurement'
+        },
+        'clarify-scope': {
+          body: 'Before you implement [task], ask me the five questions whose answers would most change the design.',
+          title: 'Nnyonnyola nga tonyaakuzimba'
+        },
+        'challenge-assumptions': {
+          body: 'Soroba buli kye kitondo ekigendererwa [area]. Waakaza ebyaweredde ddala nga bwe bali ebya kateekateekwa.',
+          title: "Waakaza emitendere y'ekigendererwa"
+        },
+        'whats-missing': {
+          body: "Ekiwongo oku here k'okumaliriza [goal]? Waakaza ebyaweredde mu bisinga, mu kizibuza, mu ebyandikwa n'okutwala ebizibuza nga bwe bali.",
+          title: 'Ekiwongo okusobola'
+        },
+        'decision-record': {
+          body: "Wandika ebbaluwa y'okusala nga mpe [decision]: ebyaaliwo, ebyaaliwo bwe bakaakateekwa, ekisajja, ebizibuza, n'ekikwata ku kikolo.",
+          title: "Wandika ebbaluwa y'okusala"
+        },
+        'second-opinion': {
+          body: 'Kola nga mukakuzza wa [plan or code]. Wa kukola kuzza ku koma? Era ekikwata ekisobola okuzza?',
+          title: 'Funa opinion ya kabiri'
+        },
+        'plan-my-day': {
+          body: "Panga emirimu egisobola mu kikino kikino nga oku kuuka ekikwata, era ong'ola ebintu bibiri by'okukola leero, n'ebizibuza kwa kila kintu.",
+          title: 'Teekateeka lunaku lwange'
+        },
+        'summarize-thread': {
+          body: "Summarize enggamba yino: ebyaasala, ebibuzibu, n'ekigenda okulondoba. Kanga okuba munsi wa magwanga 150.",
+          title: 'Summarize enggamba yino'
+        },
+        'draft-reply': {
+          body: 'Yandika okuddiba ku [message] nga nkaze: mpigufu, nga bwe bali ebyaaliwo, nga kifo. Waakaza ekintu ekisobola kukyaba okuva kubo.',
+          title: 'Yandika okuddiba'
+        },
+        checklist: {
+          body: "Gya [goal] mu lusaali lw'okulondoba nga buli kintu kirina kisesenguse ky'okuteekateeka, nga kino kitakukirizibwa okuba kumalirizidde nga kina bwe bali ebizibuza.",
+          title: 'Gya kino mu lusaali'
+        },
+        'meeting-notes': {
+          body: "Gya ebyaandikwa bino mu bintu by'okukola nga buli kintu kirina munyereza n'ekisobola okulondoba, era oluuza ebikwata okusobola.",
+          title: "Ebyaandikwa mu bintu by'okukola"
+        },
+        'resume-work': {
+          body: "Soma ekisobola kya kikino kikino era ndobe nga bwe twaliwo, ekiwalyo, n'ekisobola okulondoba.",
+          title: 'Koomera awo twaliwo'
+        },
+        'find-open-todos': {
+          body: "Nooza mu kikino kikino amagambo TODO, FIXME n'emyala eng'ekikolo ekitakikwata, era oluuza nga oku kuuka obuzibu bwa bwe bali.",
+          title: 'Funa emiryango egisobola'
+        },
+        'recap-session': {
+          body: "Summarize sessa ya nkumbera ku [topic]: ekyaliindiruka ku disiki, ekyali gye kikomo, n'ekisobola okukyabazako.",
+          title: 'Summarize sessa ya nkumbera'
+        },
+        'catch-up-changes': {
+          body: "Nnyonnyola ekyaliindiruka mu kino repo okuva ku [date or commit], era wawula ebikyaliindiruka mu bimiru ebikola n'ebikola nga kino nga bwe bali ebyaandikwa.",
+          title: 'Teeberera enkyukakyuka'
+        },
+        'restore-context': {
+          body: "Zzaawo omusingi gwange ku [task] okuva mu repo n'ebiwandiiko: kye kikola, kigerezebwa kitya, era gye kitera okulema.",
+          title: 'Zzaawo omusingi gwange'
+        },
+        'code-review': {
+          body: "Kebera enkyukakyuka eziriwo ku regressions, edge cases ezagiddwawo ne tests ezibulwa. Tegeeza ebizuuliddwa okusinziira ku buzito, n'failo ne layini.",
+          title: 'Okukebera code'
+        },
+        'implementation-plan': {
+          body: "Wandiika pulani ennyimpi ey'okukola nga tonnakwatako code: failo, enteekateeka y'enkyukakyuka, obulabe, n'engeri buli mutendera gye kukakasibwa.",
+          title: "Pulani y'okukola"
+        },
+        'explain-this': {
+          body: "Nnyonnyola engeri kino gye kikola era onjulize failo ezikulu: we kuyingira, entambula ya data, n'ekitakirabika mangu.",
+          title: 'Nnyonnyola code eno'
+        },
+        'write-tests': {
+          body: "Wandiika tests ezibulwa mu nkyukakyuka eno, mw'otwalidde n'emu elema nga tennategeezebwa. Zikwase era olage ebivaamu.",
+          title: 'Wandiika tests ezibulwa'
+        },
+        'find-bug': {
+          body: "Zuula leeka [symptom] gye kibaawo. Kola endowooza emu ku mulundi, kakasa oba komeka eyo n'okupima, era oluvannyuma kyokka kyusa code.",
+          title: 'Zuula ekizibu'
+        },
+        'tighten-diff': {
+          body: "Kendeeza enkyukakyuka eno ku diff esinga obutono etuukana n'ekizibu. Wandiika kye wandirekeddeko ne kyewava.",
+          title: 'Kuuma diff nga ntono'
+        },
+        'scaffold-feature': {
+          body: "Kola scaffold ya [feature] okuva ku ntandikwa okutuuka ku nkomerero: model ya data, we kuyingira, tests ne docs. Yita buli failo gy'otonda.",
+          title: 'Kola scaffold ya feature'
+        },
+        'write-readme': {
+          body: "Wandiika README ya pulojekiti eno: kye ekola, engeri y'okugitandika, engeri y'okukakasa nti kikola, n'ensalo ezimanyiddwa.",
+          title: 'Wandiika README'
+        },
+        'api-endpoint': {
+          body: "Yongera endpoint ya [resource]: route, validation, embeera z'ebisobyo ne test ku buli mbeera. Goberera enkola eziriwo.",
+          title: 'Yongera endpoint'
+        },
+        'ui-component': {
+          body: "Kola [component] n'ebintu ebiriwo: embeera za loading, empty, error ne full, awamu n'okukozesa keyboard.",
+          title: 'Kola component ya UI'
+        },
+        'sample-data': {
+          body: "Kola data ey'okulabirako ey'amazima ku [entity]: rows 20 eziraga edge cases UI gy'eteekwa okugumira.",
+          title: "Kola data ey'okulabirako"
+        },
+        'rename-across': {
+          body: 'Kyala [old name] okuba [new name] buli wano, mu tests, docs ne config. Lowesa olukutu okusaasira.',
+          title: 'Kyala mu codebase yonna'
+        },
+        'extract-function': {
+          body: "Gaanula [block] mu function ey'ekisa n'okugerizibwa. Kuuma enkolere nga gye n'ogamba lwaki erinnya eryo lirungi.",
+          title: 'Gaanula function'
+        },
+        'migrate-api': {
+          body: "Kuukiza [call site] okugenda ku [new API]. Lowesa buli nkyukakyuka y'enkolere era ogereze buli eyonna.",
+          title: 'Kuukiza ku API empya'
+        },
+        'update-deps': {
+          body: "Kukiza [dependency] okuba version esinga okuganda, kola okugerizibwa, era gaba byonna ebikadde n'enkyukakyuka ezizikize.",
+          title: 'Kukiza dependencies'
+        },
+        'format-pass': {
+          body: "Kola formatter ku [path] nga commit ey'enjawulo okusobola okusoma enkyukakyuka ezijja. Laga nti enkyukakyuka eri ku formatting kyokka.",
+          title: 'Okukola formatting kyokka'
+        },
+        'tour-codebase': {
+          body: "Nnyonnyola codebase ino: fayiro ttaano ezinyonnyola ebintu bingi, mu ntegeka ennungi, n'olugero lumu ku buli eyonna.",
+          title: 'Okulaba codebase'
+        },
+        'teach-concept': {
+          body: "Nyigiriza [concept] okugenda ku ky'omanyi ku [related thing], n'okulaga ekirungi kumala n'eky'okulaba.",
+          title: 'Nyigiriza concept'
+        },
+        'trace-dataflow': {
+          body: "Kola [value] okuva weyinjira mu system okutuusa wegyowereka era wegyonnyolwa. G'ana buli kkubo nga g'ana fayiro ne function.",
+          title: "Kola okugenda kw'edata"
+        },
+        'quiz-me': {
+          body: "Nfumbiriza ku [topic] n'ebibuuzo ttaano ebizikiza, oluvanyuma onnyonnyola bye nnyise.",
+          title: 'Nfumbiriza'
+        },
+        'reading-list': {
+          body: "Mpa olukutu lw'ebitabo ebifupi ku [topic]: ebikulu okusooka, era ku buli lumu g'onnyonnyola ky'itaba ne ky'etaba.",
+          title: "Kutegeka olukutu lw'ebitabo"
+        },
+        'profile-hotpath': {
+          body: "Profile [path or function] era g'ana ebintu bisatu ebikola emirimu mingi n'omuwalo. Tokyusa kyonna okutuusa lwaki okugerizibwa kwakola kabise.",
+          title: 'Profile okugenda okusinga okukola'
+        },
+        'reduce-tokens': {
+          body: "Kukiza omugalo gw'etoken ku [prompt or request] okuba hafu okusaasira ebintu ebikyusa ekijudde. Laga ebikadde n'ebikyuse.",
+          title: "Kukiza omugalo gw'etoken"
+        },
+        'cache-plan': {
+          body: "Tegera cache ya [call]: key, okukola invalidation, obuzibu bw'okuba stale ne test eyilaga nti okusoma okuba stale tekisoboka.",
+          title: 'Ongera cache'
+        },
+        'query-tuning': {
+          body: "Yongera amaani ga [query] era olongele plan okugenda mu maaso n'okudda emmotoka. Bwe plan etaganyi, gyamba era weyimirize.",
+          title: 'Tuna query'
+        },
+        'bundle-size': {
+          body: "Sondeka ekireeta okukula kwa [bundle] mu [size] era gikuleke okutakyusa ngeri gy'okukola. Laga enkyukakyuka y'obunene.",
+          title: 'Ggya bundle'
+        },
+        'set-tone': {
+          body: "Okuva kati yonda mu [tone, e.g. blunt and short]. Code n'okukomaamu (commits) bigume mu Lungereza.",
+          title: 'Teeka tone'
+        },
+        'set-format': {
+          body: "Yonda n'ekifaananyi ky'ekiggya okusooka, oluvannyuma olongele emirongo gy'okuggya okutuusa ku ssatu. Twekola nnyanjula, era twekola okufundikira.",
+          title: "Teeka format y'okuyonda"
+        },
+        'define-boundaries': {
+          body: "Jjukira emirimo gino ku projekiti eno: bulijjo [kola kino], tewali lwase [tokola kino]. Gikole okutali kw'okubuuza nate.",
+          title: "Teeka ebikolwa n'ebitakolwa"
+        },
+        'remember-context': {
+          body: "Sula kino nga context etaganyi: [fact]. Gikole mu biwandiiko ebijja okutali kw'okubuuza.",
+          title: 'Jjukira context eno'
+        },
+        'explain-my-style': {
+          body: "Soma amakyalo gange agasooka era olongele ngeri gy'nkola mu ngeri tano, oluvannyuma onnyoleze ky'olina okukyusa okuggya nnyo.",
+          title: 'Soma style gyange'
+        },
+        'release-checklist': {
+          body: "Wandiika checklist y'okuleeta [version]: ekizikiriziddwa, ekigenda, ekitegeeziddwa, n'ekizimba okudda emmotoka.",
+          title: "Checklist y'okuleeta"
+        },
+        'migration-plan': {
+          body: "Wandiika plan y'okukyusa [change]: ennyanja y'ebikolwa, ekikola kabiri mu bwete, n'engeri gy'okukola okukola okukola buli kigalo.",
+          title: "Plan y'okukyusa"
+        },
+        'test-plan': {
+          body: "Wandiika plan y'okugeriza [feature]: ebikolwa ebikulu, ekigeriza kimu buli kimu, n'eky'okutandika okukola okusooka.",
+          title: "Plan y'okugeriza"
+        },
+        'risk-register': {
+          body: "Longele obulabe bwa [plan] n'obukulu bwawo, ekikola n'engeri eyampula okumanya okusooka.",
+          title: "Register y'obulabe"
+        },
+        'rollback-plan': {
+          body: "Wandiika plan y'okudda emmotoka ku [change]: ebikolwa eby'okudda, ebintu ebikwete okukuuma, n'engeri gy'okulaga nti okudda emmotoka kukoledde.",
+          title: "Plan y'okudda emmotoka"
+        },
+        'debug-repro': {
+          body: 'Yonga ekikubiriza ekitono ky’ [bug] era olongeere nti tekikolaga. Tewali kusinga okuggya okusooka okukola ekikubiriza eky’amaanyi.',
+          title: 'Yonga ekikubiriza'
+        },
+        'read-stacktrace': {
+          body: 'Soma stack trace eno, yita frame ey’okusooka ey’ewaffe, era ogambe nti code yali mu mbeera ki mu kaseera ako.',
+          title: 'Soma stack trace'
+        },
+        'flaky-test': {
+          body: 'Yiga lwaki [test] etali ya bulungi: kya timing, state esangiddwa, oba environment? Tegeza obukakafu, oluvanyuma gyala ekikola.',
+          title: 'Ggya test etali ya bulungi'
+        },
+        'env-diff': {
+          body: 'Compare environment gy’ [thing] ekolagamu n’ey’okukuba: versions, paths, env vars, permissions.',
+          title: 'Geraageranya embeera'
+        },
+        'recover-state': {
+          body: 'State eno eyononeka: [symptom]. Ggya ekikyakola, kiggyeko, oluvanyuma gyala mu ngeri ey’okukakanya okutono okutono.',
+          title: 'Ggya state eyononeka'
+        }
+      }
     }
   },
   statusStack: {

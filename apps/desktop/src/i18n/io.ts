@@ -2741,6 +2741,296 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
         description: 'Trairez quale la selektita kodo funcionas e liguez a la chefa arkivi.',
         text: 'Voluntez explikar quale ico funcionas e indiktez a me la chefa arkivi.'
       }
+    },
+    promptLab: {
+      title: 'Prompt-laboratorio',
+      description: 'Serchez, navigez segun temo, o salvez vua propra prompti.',
+      searchPlaceholder: 'Trovez prompti',
+      saved: 'Salvita prompti',
+      savedEmpty: 'Ankore nula salvita prompti',
+      topicsTitle: 'Temi',
+      showLess: 'Montrez min',
+      showMore: 'Montrez plu',
+      filterAll: 'Omna',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Mea',
+      empty: 'Nula prompto korespondas',
+      emptyHint: 'Selektez altra temo o vakuigez la sercho.',
+      newPrompt: 'Nova prompto',
+      newPromptTitle: 'Titulo',
+      newPromptBody: 'Texto di prompto kun [variabli]',
+      savePrompt: 'Salvez prompto',
+      cancelPrompt: 'Nuligez',
+      bookmark: 'Markizez prompto',
+      unsavePrompt: 'Desmarkizez',
+      removePrompt: 'Efacez prompto',
+      suggestedByCore: 'Sugestita da OpenAmer',
+      createdByYou: 'Kreita da vu',
+      insertHint: 'sur prompto insertas ol en la kompozilo',
+      topics: {
+        analyze: 'Analizez',
+        ask: 'Questionar',
+        assist: 'Assistar',
+        followUp: 'Sequo',
+        code: 'Codar',
+        create: 'Crear',
+        edit: 'Editar',
+        learn: 'Lernar',
+        optimize: 'Optimizar',
+        personalize: 'Personalizar',
+        prepare: 'Preparar',
+        troubleshoot: 'Diagnostikar'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Komparar analizo assistata da AI kun analizo manuala por [purpose]: forci, puncti vak, e quale metodo wins per quale caso.',
+          title: 'Komparar AI kun analizo manuala'
+        },
+        'compare-options': {
+          body: 'Listar avantaji e malavantaji di [Option A] e [Option B] por [project] selon la sama kritieri, epo recomendar un con la rezon.',
+          title: 'Ponderar opcioni A e B'
+        },
+        'compare-history': {
+          body: 'Komparar como [projects or approaches] performis durante [time range] e extraher le lessoni ke ankore validas.',
+          title: 'Komparar pasinta rendimento'
+        },
+        'summarize-differences': {
+          body: 'Summarizar la diferencas clave inter [tool 1] e [tool 2] por [use case] en tabelo: kapableto, costo, eforto, risko.',
+          title: 'Summarizar diferencas de instrumenti'
+        },
+        'root-cause': {
+          body: 'Analizar [symptom] e separar la causa radika del efekto sekundara. Por cada ipoteze nomar la kontrolo che falsifikus it.',
+          title: 'Separar causa de symptomo'
+        },
+        'measure-claim': {
+          body: 'Mea asertion es [claim]. Definir la exacta mesurajo che provus o refutus it, epo execute e reportar la numero.',
+          title: 'Konsertar asertion en mesurajo'
+        },
+        'clarify-scope': {
+          body: 'Ante ke tu implementas [task], questionar me la kinque questioni di ke la responsi maxim alterus la disigno.',
+          title: 'Klarifikar ante konstruo'
+        },
+        'challenge-assumptions': {
+          body: 'Lista omne suppozoy di questo plan pri [area]. Marka qua di ke esas verifikita e qua di ke esas nur konjekturi.',
+          title: 'Monstra kašita suppozoy'
+        },
+        'whats-missing': {
+          body: 'Co mankas hike por nomar [goal] finita? Nomina separata manki in evidenso, testi, dokumenti e traktado di erori.',
+          title: 'Co ankore mankas'
+        },
+        'decision-record': {
+          body: 'Skribez curta registro di decido pri [decision]: konteksto, konsiderata opzioni, elekto, konsekvenci, e quo inversar it.',
+          title: 'Skribez registro di decido'
+        },
+        'second-opinion': {
+          body: 'Agis kom skeptika revizoro di [plan o kode]. Ube vu betas ke it rompis primeiro, e quo esas la plej mal-kosta gardo kontre it?',
+          title: 'Obtenez dua opiniono'
+        },
+        'plan-my-day': {
+          body: 'Ordina la nekompletata taski di this project la impakto e selekez la tri aferi ke vu devas far hodie, kun la raso por cada.',
+          title: 'Plana mea dia'
+        },
+        'summarize-thread': {
+          body: 'Resuma this konversacion: facita decidi, libera questioni, e quo pos sequa. Mantene it sub 150 vorti.',
+          title: 'Resuma this filamento'
+        },
+        'draft-reply': {
+          body: 'Redaktez respondo a [message] en mea voze: curta, fakta, sen plen. Nomina la unu afero ke vu ankore bezonas de lia.',
+          title: 'Redaktez respondo'
+        },
+        checklist: {
+          body: 'Konvert [goal] en ordinata kontrol-listo kun verifik-paso por cada itemo, tale ke nulo povas esar markita finita sen evidenso.',
+          title: 'Konvert this en kontrol-listo'
+        },
+        'meeting-notes': {
+          body: 'Konvert these noti en taski kun posedanto e sekvante paso, epo lista quo ankore ne decidita.',
+          title: 'Noti en taski'
+        },
+        'resume-work': {
+          body: 'Legi la aktuala stato di this project e disezme eksakte ube ni stopis, quo esas verifikita, e la unika sekvante paso.',
+          title: 'Continua ube ni stopis'
+        },
+        'find-open-todos': {
+          body: 'Serchez this project por TODO, FIXME e duon-finita kode-via, epo rankig ilu per risko se lasata.',
+          title: 'Trova nekompletata aferi'
+        },
+        'recap-session': {
+          body: 'Recapa la lasta sesio pri [topic]: quo changis en disco, quo nur esas affirmita, e quo ankore bezonas pruvo.',
+          title: 'Recapa la lasta sesio'
+        },
+        'catch-up-changes': {
+          body: 'Mostrez me quo changis en this repo depos [date o commit] e separata comportament-changi de refaktorizadi e formatadi.',
+          title: 'Kaptar mutaciones'
+        },
+        'restore-context': {
+          body: 'Rekonstruir mea konteksto por [task] ex la repo e la noto: quo ila facas, kifla ila es testita, e ube ila ordinare fallas.',
+          title: 'Restaurar mea konteksto'
+        },
+        'code-review': {
+          body: 'Revizor la nuna mutacion por regresiones, perdita limkasos e mankanta testi. Reportar trovi per severitas, kun la arquivo e lineo.',
+          title: 'Kodo-revizo'
+        },
+        'implementation-plan': {
+          body: 'Skribir korta implementacion-plano ante tukar kodo: arkivoi, ordo di mutaciones, riski, e kifla chaka etapo es verificata.',
+          title: 'Implementacion-plano'
+        },
+        'explain-this': {
+          body: 'Explikar kifla iste funktenas e indikar me a la klevora arkivoi: entry-ponto, dato-fluo, e la ne-evidenta parto.',
+          title: 'Explikar iste kodo'
+        },
+        'write-tests': {
+          body: 'Skribir la testi ke iste mutacion mankas, inkluzante un ke fallas ante la fixo. Kurisar li e mostrar la output.',
+          title: 'Skribir la mankanta testi'
+        },
+        'find-bug': {
+          body: 'Trovir quo pro [symptom] okuras. Formar un hipotezo po un foyo, provar o negar la per mensuro, e somente tunc mutar kodo.',
+          title: 'Trovir la bugo'
+        },
+        'tighten-diff': {
+          body: 'Redukir iste mutacion a la minora diff ke solvas la problemo. Listar quo vu lasaris ekster e quo pro.',
+          title: 'Tenir la diff minora'
+        },
+        'scaffold-feature': {
+          body: 'Skalfodar [feature] de começo til fino: dato-modelo, entry-ponto, testi e dokumanti. Nominar chaka arkivo ke vu kreas.',
+          title: 'Skalfodar feature'
+        },
+        'write-readme': {
+          body: 'Skribir README por iste projekto: quo ila facas, kifla kurisar la, kifla verificar ke ila funktenas, e la konukta limiti.',
+          title: 'Skribir la README'
+        },
+        'api-endpoint': {
+          body: 'Adodar endpoint por [resource]: ruto, validacion, eroro-kasos e un testo por chaka kaso. Sekvar la existanta patroni.',
+          title: 'Adodar endpoint'
+        },
+        'ui-component': {
+          body: 'Konstruir [component] kun la existanta primitivi: stati por chargado, vido, eroro e plena, plus klavbord-acesso.',
+          title: 'Konstruir UI-komponento'
+        },
+        'sample-data': {
+          body: 'Generar realista ekzempla-dato por [entity]: 20 rigoi ke exponas la limkasos ke la UI deve survivar.',
+          title: 'Generar ekzempla-dato'
+        },
+        'rename-across': {
+          body: 'Rename [old name] al [new name] ceveru, inklude test, docs e config. Monstra la lista ante edition.',
+          title: 'Rename ceveru in le codebase'
+        },
+        'extract-function': {
+          body: 'Extract [block] in a nome function con un test. Retine le behavior identic e dicte pro quo le nome es recte.',
+          title: 'Extract a function'
+        },
+        'migrate-api': {
+          body: 'Migrate [call site] al [new API]. Liste ebehavior difference e cover eache un con un test.',
+          title: 'Migrate al the new API'
+        },
+        'update-deps': {
+          body: 'Update [dependency] al le newest compatible version, run le checks, e report ebreke boke con le diff e que fixate it.',
+          title: 'Update dependencies'
+        },
+        'format-pass': {
+          body: 'Run le formatter al [path] como un aparte commit pro que le prochaine real change es lectible. Preve le diff es formatting only.',
+          title: 'Formatter-only pass'
+        },
+        'tour-codebase': {
+          body: 'Give me a reading tour al le codebase: le cinque files que monstra le plus de it, in le recte ordine, con un phrase cada.',
+          title: 'Tour le codebase'
+        },
+        'teach-concept': {
+          body: 'Teach me [concept] a partir de que tu ja save al [related thing], con un worked example e un trap.',
+          title: 'Teach me le concept'
+        },
+        'trace-dataflow': {
+          body: 'Trace [value] a partir de que it entra le system e a que it es store e render. Nome cada hop al file e function.',
+          title: 'Trace le data flow'
+        },
+        'quiz-me': {
+          body: 'Quiz me al [topic] con quinque questions que se harde, e then explain le ones I miss.',
+          title: 'Quiz me'
+        },
+        'reading-list': {
+          body: 'Give me un short reading list al [topic]: primary sources ante, pro cada un que it responde e que it non.',
+          title: 'Curate le reading list'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path e function] e nome le top three costs con numbers. Change non ante que le measurement es repeated.',
+          title: 'Profile le hot path'
+        },
+        'reduce-tokens': {
+          body: 'Cut le token cost al [prompt o request] al half sin leke le parts que change le answer. Monstra le before e after.',
+          title: 'Reduce token cost'
+        },
+        'cache-plan': {
+          body: 'Design le cache al [call]: key, invalidation, staleness risk e le test que proove un stale read non non pote happen.',
+          title: 'Adjuntez cache'
+        },
+        'query-tuning': {
+          body: 'Rapidigez [query] e monstrar la plano ante e pos. Se la plano ne chanjas, dicez to e haltigez.',
+          title: 'Agordez la inquero'
+        },
+        'bundle-size': {
+          body: 'Explikez quo igis [bundle] kreskar per [size] e forigez ol sen chanjar la konduto. Pruvez la difero di grandeso.',
+          title: 'Mikrigez la fasko'
+        },
+        'set-tone': {
+          body: 'De nun respondez en [tono, ex. bruska e kurta]. Tenez kodo e komiti en la Angla.',
+          title: 'Fiksez la tono'
+        },
+        'set-format': {
+          body: 'Respondez kun la rezulto unesme, pose maxime tri suportanta linei. Nula preamblo, nula rezumo ye la fino.',
+          title: 'Fiksez la formato di la respondo'
+        },
+        'define-boundaries': {
+          body: 'Memorez ica reguli por ica projeto: sempre [facez to], nultempe [facez ito]. Aplikez li sen questionar itere.',
+          title: "Definez 'facez' e 'ne facez'"
+        },
+        'remember-context': {
+          body: 'Registrez ico kom durabla kontexto: [fact]. Uzez ol en futura sesioni sen questionar.',
+          title: 'Memorez ica kontexto'
+        },
+        'explain-my-style': {
+          body: 'Lektez mea lasta mesaji e deskriptez mea labor-stilo en kin punti, pose dicez a me quo tu devas chanjar por adaptar a lu.',
+          title: 'Lektez mea stilo'
+        },
+        'release-checklist': {
+          body: 'Skribez la kontrol-listo di lanso por [version]: quo verifikesas, quo livreas, quo anuncesas, e la tritiko por retroveno.',
+          title: 'Kontrol-listo di lanso'
+        },
+        'migration-plan': {
+          body: 'Skribez la plano di migro por [change]: ordino di etapi, quo povas eventar dufoye sen danjero, e quale verifikar singla fazo.',
+          title: 'Plano di migro'
+        },
+        'test-plan': {
+          body: 'Skribez la probo-plano por [feature]: la kazi qui importas, un probo singla, e qua tu skribus unesme.',
+          title: 'Probo-plano'
+        },
+        'risk-register': {
+          body: 'Listigez la riski di [plan] kun probableso, impacto e la maxim chipa frua signalo por singla.',
+          title: 'Registro di riski'
+        },
+        'rollback-plan': {
+          body: 'Skribez la plano di retroveno por [change]: exakta etapi retro, qua datumi mustas konservesar, e quale pruvar ke la retroveno funcionis.',
+          title: 'Plano di retroveno'
+        },
+        'debug-repro': {
+          body: 'Konstruktez la minim reprodukto di [bug] e monstratez olu faliante. Nula reparo ante ke la reprodukto esas fidinda.',
+          title: 'Konstruktez reprodukto'
+        },
+        'read-stacktrace': {
+          body: 'Legez ica stack trace, nomez la unesma framo qua apartenas a ni, e dicez en qua stando la kodo esis ye ta punto.',
+          title: 'Legez la stack trace'
+        },
+        'flaky-test': {
+          body: 'Esplorez pro quo [test] esas nestabila: kad la kauzo esas temporizado, partigata stando o la ambiento? Raportez la evidenteso, lore reparez la kauzo.',
+          title: 'Domtez nestabila testo'
+        },
+        'env-diff': {
+          body: 'Komparez la ambiento ube [thing] funcionas kun ta ube olu falias: versioni, voyi, varianti di ambiento, permisi.',
+          title: 'Komparez ambienti'
+        },
+        'recover-state': {
+          body: 'Ica stando esas ruptita: [symptom]. Determinez quo esas ankore intacta, facez rezervokopio di ol, lore reparez per un verifikebla pazo ye unfoye.',
+          title: 'Rikuperez ruptita stando'
+        }
+      }
     }
   },
   statusStack: {

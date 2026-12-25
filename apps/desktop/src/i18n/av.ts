@@ -370,7 +370,7 @@ export const av = defineLocale({
         runtime: 'ишгъу'
       },
       count: n => `${n} лъун буго`,
-      manage: 'Агент-плагиналъав管理 гьабизе'
+      manage: 'Manage agent plugins'
     },
     notifications: {
       kinds: {
@@ -875,7 +875,7 @@ export const av = defineLocale({
       moaDesc:
         'Настройте именованные пресеты, которые отображаются как модели в провайдере Mixture of Agents. Агрегатор — это действующая модель: он выполняет каждый шаг цикла инструментов, и большая часть стоимости запуска списывается с его провайдера.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} кумекалъулаб тӀугьдул${count === 1 ? '' : 's'} (${names}) гӀицӀго ${provider} тӀад хӀалтӀула, дур аслияб модель гуреб.`,
       otherProviders: 'другие провайдеры',
       setDefault: 'Сделать по умолчанию',
       addPreset: 'Добавить пресет',
@@ -1822,9 +1822,9 @@ Lascia vuoto per mantenere il predefinito di ${mode}.`,
     deliveryLabels: {
       local: 'Гьаб десктоп',
       email: 'Эл. почта',
-      telegram: 'Телеграм',
-      discord: 'Дискорд',
-      slack: 'Слак'
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'Къо-къоялъ',
@@ -2243,7 +2243,297 @@ Lascia vuoto per mantenere il predefinito di ${mode}.`,
     previewLabel: label => `Цебеккун бихьи ${label}`,
     couldNotPreview: label => `Ma setax juri preview ta' ${label}`,
     removeAttachment: label => `Neħħi ${label}`,
-    url: 'URL…'
+    url: 'URL…',
+    promptLab: {
+      title: 'Промпт лаборатория',
+      description: 'ЦIебель, хьан темал, йикьа сад промпт хьу.',
+      searchPlaceholder: 'Промпт цIебель',
+      saved: 'Сохташ промпт',
+      savedEmpty: 'Сохташ промпт хъегъу',
+      topicsTitle: 'Темала',
+      showLess: 'ЦIокъиза хьан',
+      showMore: 'Зибагъ хьан',
+      filterAll: 'Бархь',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Сад',
+      empty: 'Промпт хьа мос',
+      emptyHint: 'ЦIкьа тема хьан йикьа цIебел тIегъу.',
+      newPrompt: 'Зорав промпт',
+      newPromptTitle: 'Сертификат',
+      newPromptBody: 'Промпт текст [шаблон]',
+      savePrompt: 'Промпт сохта',
+      cancelPrompt: 'Йикьа',
+      bookmark: 'Промпт закладка',
+      unsavePrompt: 'Закладка щегъ',
+      removePrompt: 'Промпт щегъ',
+      suggestedByCore: 'OpenAmer хьа хьу',
+      createdByYou: 'Сар дахьда хьу',
+      insertHint: 'промпт тIегъу хьан, редактор тIегъу',
+      topics: {
+        analyze: 'Анализ',
+        ask: 'Спросить',
+        assist: 'Помочь',
+        followUp: 'Уточнение',
+        code: 'Код',
+        create: 'Создать',
+        edit: 'Редактировать',
+        learn: 'Учиться',
+        optimize: 'Оптимизировать',
+        personalize: 'Персонализировать',
+        prepare: 'Подготовить',
+        troubleshoot: 'Диагностика'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Сравни анализ с помощью ИИ и ручной анализ для [purpose]: сильные стороны, слепые зоны и какой метод лучше в каком случае.',
+          title: 'Сравнить ИИ с ручным анализом'
+        },
+        'compare-options': {
+          body: 'Перечисли плюсы и минусы [Option A] и [Option B] для [project] по одним и тем же критериям, затем порекомендуй один с обоснованием.',
+          title: 'Взвесить варианты A и B'
+        },
+        'compare-history': {
+          body: 'Сравни, как [projects or approaches] показали себя за [time range], и извлеки уроки, которые применимы до сих пор.',
+          title: 'Сравнить прошлые результаты'
+        },
+        'summarize-differences': {
+          body: 'Сведи ключевые различия между [tool 1] и [tool 2] для [use case] в таблицу: возможности, стоимость, усилия, риск.',
+          title: 'Свести различия инструментов'
+        },
+        'root-cause': {
+          body: 'Проанализируй [symptom] и отдели корневую причину от побочного эффекта. Для каждой гипотезы назови проверку, которая бы её опровергла.',
+          title: 'Отделить причину от симптома'
+        },
+        'measure-claim': {
+          body: 'Моё утверждение: [claim]. Определи точное измерение, которое докажет или опровергнет его, затем проведи его и сообщи число.',
+          title: 'Превратить утверждение в измерение'
+        },
+        'clarify-scope': {
+          body: 'Прежде чем выполнять [task], задай мне пять вопросов, ответы на которые сильнее всего изменят решение.',
+          title: 'Уточнить перед разработкой'
+        },
+        'challenge-assumptions': {
+          body: 'Lista tote le presuposiciones que iste plan face circa [area]. Marka qua le es verificat e qua le es solmente presuposiciones.',
+          title: 'Monstra le presuposiciones ocult'
+        },
+        'whats-missing': {
+          body: 'Que manca hic pro nominar [goal] complet? Nombra separatemente le lacunas in evidencia, tests, documentation e tractamento de errores.',
+          title: 'Que manca ancora'
+        },
+        'decision-record': {
+          body: 'Scribe un breve registro de decision pro [decision]: contexto, opciones considerate, election, consequentias, e que lo reverteria.',
+          title: 'Scribe un registro de decision'
+        },
+        'second-opinion': {
+          body: 'Actua como revisor sceptic de [plan or code]. Ubi tu apostares que il falla prime, e que es le guarda plus economic contra illo?',
+          title: 'Obtine un secunda opinion'
+        },
+        'plan-my-day': {
+          body: 'Ordina le labor aperte in iste projecto per impacto e selige tres cosas que io debo face hodie, con le ration de cata uno.',
+          title: 'Planifica mi die'
+        },
+        'summarize-thread': {
+          body: 'Resume iste conversation: decisiones facite, questiones aperte, e que occurre postea. Tene illo sub 150 parolas.',
+          title: 'Resume iste filo'
+        },
+        'draft-reply': {
+          body: 'Redacta un responsa a [message] in mi voce: breve, factual, sin filler. Nombra le un cosa que io ancora debe de illes.',
+          title: 'Redacta un responsa'
+        },
+        checklist: {
+          body: 'Converte [goal] in un lista de verification ordinat con un passo de verification per cata item, pro que nihil pote esser marcate complet sin evidencia.',
+          title: 'Converte iste in un lista de verification'
+        },
+        'meeting-notes': {
+          body: 'Converte iste notas in actiones con proprietario e proximo passo, deinde lista que es ancora indecis.',
+          title: 'Notas in actiones'
+        },
+        'resume-work': {
+          body: 'Lege le stato actual de iste projecto e di me exactamente ubi nos stoppava, que es verificat, e le unico proximo passo.',
+          title: 'Retorna ubi nos stoppava'
+        },
+        'find-open-todos': {
+          body: 'Cerca in iste projecto TODO, FIXME e Caminos de codice semi-complet, deinde ordina illos per risco si lasciate sol.',
+          title: 'Trova le fines aperte'
+        },
+        'recap-session': {
+          body: 'Resume le ultime session super [topic]: que changiate in disco, que era solmente assertate, e que ancora necessita prova.',
+          title: 'Resume le ultime session'
+        },
+        'catch-up-changes': {
+          body: 'Monstra me que changiate in iste repo depost [date or commit] e separa le cambios de comportamento de le refactors e le formatation.',
+          title: 'Догнать изменения'
+        },
+        'restore-context': {
+          body: 'Восстановить мой контекст по [task] из репозитория и заметок: что он делает, как его тестируют и где он обычно ломается.',
+          title: 'Восстановить мой контекст'
+        },
+        'code-review': {
+          body: 'Проверить текущее изменение на регрессии, упущенные крайние случаи и недостающие тесты. Доложить находки по серьёзности, с указанием файла и строки.',
+          title: 'Проверка кода'
+        },
+        'implementation-plan': {
+          body: 'Написать краткий план внедрения прежде чем трогать код: файлы, порядок изменений, риски и как проверяется каждый шаг.',
+          title: 'План внедрения'
+        },
+        'explain-this': {
+          body: 'Объяснить, как это работает, и указать на ключевые файлы: точка входа, поток данных и неочевидная часть.',
+          title: 'Объяснить этот код'
+        },
+        'write-tests': {
+          body: 'Написать недостающие тесты для этого изменения, включая один, что падает до исправления. Запустить их и показать вывод.',
+          title: 'Написать недостающие тесты'
+        },
+        'find-bug': {
+          body: 'Найти, почему случается [symptom]. Формулировать по одной гипотезе, доказывать или отвергать её измерением и только потом менять код.',
+          title: 'Найти ошибку'
+        },
+        'tighten-diff': {
+          body: 'Свести это изменение к наименьшей разнице, что решает задачу. Перечислить, что оставил бы вне и почему.',
+          title: 'Держать разницу малой'
+        },
+        'scaffold-feature': {
+          body: 'Собрать каркас [feature] от начала до конца: модель данных, точка входа, тесты и документация. Назвать каждый созданный файл.',
+          title: 'Собрать каркас функции'
+        },
+        'write-readme': {
+          body: 'Написать README для этого проекта: что он делает, как его запустить, как проверить, что он работает, и какие у него известные пределы.',
+          title: 'Написать README'
+        },
+        'api-endpoint': {
+          body: 'Добавить эндпоинт для [resource]: маршрут, проверка, случаи ошибок и тест на каждый случай. Следовать прежним образцам.',
+          title: 'Добавить эндпоинт'
+        },
+        'ui-component': {
+          body: 'Собрать [component] из имеющихся примитивов: состояния загрузки, пустоты, ошибки и полноты, плюс доступ с клавиатуры.',
+          title: 'Собрать компонент интерфейса'
+        },
+        'sample-data': {
+          body: 'Сгенерировать правдоподобные образцы данных для [entity]: 20 строк, что вскрывают крайние случаи, которым должен выстоять интерфейс.',
+          title: 'Сгенерировать образцы данных'
+        },
+        'rename-across': {
+          body: 'Переименуй [old name] в [new name] везде, где он используется, включая тесты, документацию и конфигурацию. Покажи список до внесения правок.',
+          title: 'Переименование по всему коду'
+        },
+        'extract-function': {
+          body: 'Вынеси [block] в именованную функцию вместе с тестом. Сохрани поведение и объясни, почему выбрано именно это имя.',
+          title: 'Вынести функцию'
+        },
+        'migrate-api': {
+          body: 'Переведи [call site] на [new API]. Перечисли все различия в поведении и покрой каждое тестом.',
+          title: 'Переход на новый API'
+        },
+        'update-deps': {
+          body: 'Обнови [dependency] до новейшей совместимой версии, запусти проверки и сообщи, что сломалось, вместе с диффом, который это исправил.',
+          title: 'Обновить зависимости'
+        },
+        'format-pass': {
+          body: 'Запусти форматтер на [path] отдельным коммитом, чтобы следующее настоящее изменение оставалось читаемым. Докажи, что дифф затрагивает только форматирование.',
+          title: 'Проход только по форматированию'
+        },
+        'tour-codebase': {
+          body: 'Проведи меня по этому коду: пять файлов, которые объясняют больше всего, в правильном порядке, по одному предложению на каждый.',
+          title: 'Обзор кодовой базы'
+        },
+        'teach-concept': {
+          body: 'Объясни мне [concept], начиная с того, что я уже знаю о [related thing], с одним разобранным примером и одной ловушкой.',
+          title: 'Объяснить понятие'
+        },
+        'trace-dataflow': {
+          body: 'Проследи за [value] от момента входа в систему до места хранения и вывода. Назови каждый переход по файлу и функции.',
+          title: 'Проследить поток данных'
+        },
+        'quiz-me': {
+          body: 'Устрой мне викторину по [topic] из пяти вопросов с нарастающей сложностью, а затем объясни те, где я ошибся.',
+          title: 'Викторина'
+        },
+        'reading-list': {
+          body: 'Дай короткий список литературы по [topic]: сначала первоисточники, по каждому — что он отвечает и чего не отвечает.',
+          title: 'Подобрать список литературы'
+        },
+        'profile-hotpath': {
+          body: 'Профилируй [path or function] и назови три главные затраты с числами. Ничего не меняй, пока измерение не будет повторено.',
+          title: 'Профилировать горячий путь'
+        },
+        'reduce-tokens': {
+          body: 'Сократи расход токенов на [prompt or request] вдвое, не потеряв части, влияющие на ответ. Покажи результат до и после.',
+          title: 'Снизить расход токенов'
+        },
+        'cache-plan': {
+          body: 'Спроектируй кэш для [call]: ключ, инвалидация, риск устаревания и тест, доказывающий, что устаревшее чтение невозможно.',
+          title: 'Добавить кэш'
+        },
+        'query-tuning': {
+          body: 'Ускорить [query] и показать план до и после. Если план не изменился, сказать об этом и остановиться.',
+          title: 'Настроить запрос'
+        },
+        'bundle-size': {
+          body: 'Объяснить, из-за чего [bundle] вырос на [size], и убрать это без изменения поведения. Доказать разницу в размере.',
+          title: 'Уменьшить бандл'
+        },
+        'set-tone': {
+          body: 'С этого момента отвечать в [tone, e.g. blunt and short]. Код и коммиты оставлять на английском.',
+          title: 'Задать тон'
+        },
+        'set-format': {
+          body: 'Сначала давать результат, затем не более трёх подтверждающих строк. Без вступления и без итога в конце.',
+          title: 'Задать формат ответа'
+        },
+        'define-boundaries': {
+          body: 'Запомнить эти правила для этого проекта: всегда [do this], никогда [do that]. Применять их, не спрашивая снова.',
+          title: 'Определить, что делать и чего не делать'
+        },
+        'remember-context': {
+          body: 'Сохранить это как постоянный контекст: [fact]. Использовать в будущих сессиях, не спрашивая.',
+          title: 'Запомнить этот контекст'
+        },
+        'explain-my-style': {
+          body: 'Прочитать мои последние сообщения, описать мой стиль работы в пяти пунктах, затем сказать, что тебе следует изменить, чтобы ему соответствовать.',
+          title: 'Изучить мой стиль'
+        },
+        'release-checklist': {
+          body: 'Написать чек-лист релиза для [version]: что проверено, что выпускается, что объявляется и что запускает откат.',
+          title: 'Чек-лист релиза'
+        },
+        'migration-plan': {
+          body: 'Написать план миграции для [change]: порядок шагов, что безопасно выполнять дважды и как проверить каждый этап.',
+          title: 'План миграции'
+        },
+        'test-plan': {
+          body: 'Написать план тестирования для [feature]: важные случаи, по одному тесту на каждый, и какой ты бы написал первым.',
+          title: 'План тестирования'
+        },
+        'risk-register': {
+          body: 'Перечислить риски [plan] с вероятностью, влиянием и самым дешёвым ранним сигналом для каждого.',
+          title: 'Реестр рисков'
+        },
+        'rollback-plan': {
+          body: 'Написать план отката для [change]: точные шаги назад, какие данные нужно сохранить и как доказать, что откат сработал.',
+          title: 'План отката'
+        },
+        'debug-repro': {
+          body: 'Билди ми най-малкото воспроизводимо [bug] и покажи, че той провалява. Не правий фикс преди репродукцията е надеждена.',
+          title: 'Билди воспроизводимо'
+        },
+        'read-stacktrace': {
+          body: 'Прочитай този стек-трейс, наиминай първия фрейм, който принадлежи на нас, и кажи какво състояние кодът беше в този момент.',
+          title: 'Прочитай стек-трейс'
+        },
+        'flaky-test': {
+          body: 'Увери се, защо [test] е нестабилен: е ли време, споделената състояние или средата? Изведи доказателства, след което поправ причината.',
+          title: 'Таймирани тест'
+        },
+        'env-diff': {
+          body: 'Сравни средата, където [thing] работи, с тази, където провалява: версии, пътища, променливи на средата, разрешения.',
+          title: 'Сравни среди'
+        },
+        'recover-state': {
+          body: 'Това състояние е поръчено: [symptom]. Определи, което още е цял, запази го, след това поправ с една верифицираема стъпка по един.',
+          title: 'Възползване от поръчена състояние'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Агентал',

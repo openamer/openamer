@@ -427,7 +427,7 @@ export const oj = defineLocale({
       installTitle: "Aabida' iwidi VS Code",
       installDesc:
         "Aabida' Marketplace extension id (dracula-theme.theme-dracula) ji-aanjitooyin color theme iwidi desktop palette.",
-      installPlaceholder: 'publisher.extension',
+      installPlaceholder: 'ᐱᐱᐣᐣᐣᐣᐣᐣ',
       installButton: "Aabida'",
       installing: "Aabida'ang…",
       installError: 'Gaawiin gii-aabidaadesinoon iwidi theme.',
@@ -489,8 +489,8 @@ export const oj = defineLocale({
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
     about: {
-      heading: 'OpenAmer Desktop',
-      version: value => `Version ${value}`,
+      heading: 'OpenAmer ᐄᐣᐣᐣᐣᐣᐣ',
+      version: value => `ᐄᐣᐣᐣᐣᐣᐣ ${value}`,
       versionUnavailable: 'Gaawiin aabidesinoon version',
       updates: 'Oshkitoonsowinan',
       checkNow: 'Nandodan noongom',
@@ -579,10 +579,10 @@ export const oj = defineLocale({
       remoteDesc: "Mamawizhi' onowe desktop shell iwidi remote OpenAmer backend.",
       remoteAuthHint:
         "Hosted gateways aabida' OAuth odoon username miinawaa password; self-hosted daa-aabida' session token.",
-      cloudTitle: 'OpenAmer Cloud',
+      cloudTitle: 'OpenAmer ᐄᐣᐣᐣᐣᐣᐣ',
       cloudDesc:
         "Mazinaakize bezhig apii iwidi OpenAmer Cloud, miinawaa onadin agents iwidi giin account — gaawiin URL ji-aabida'ang.",
-      cloudSignInTitle: 'OpenAmer Cloud',
+      cloudSignInTitle: 'OpenAmer ᐄᐣᐣᐣᐣᐣᐣ',
       cloudSignIn: 'Mazinaakize iwidi OpenAmer Cloud',
       cloudSignedIn: 'Gii-mazinaakize iwidi OpenAmer Cloud',
       cloudNeedsSignIn: 'Mazinaakize iwidi OpenAmer Cloud ji-mikamang agents iwidi giin account.',
@@ -666,16 +666,16 @@ export const oj = defineLocale({
         'OpenAmer maajii-izhichigaade iwidi remote iwidi SSH, miinawaa tunneled iwidi onowe app — gaawiin gegoo ji-maajii-izhitoojin. Aabide key-based SSH access iwidi host.',
       sshTrustHint:
         "Host key gii-waabanda'igaade iwidi, gii-naaskawaadizid miinawaa gii-pinned; aanji-izhichigewin iwidi naago da-gaawiin naaskawaadizisinoon.",
-      sshHostTitle: 'Host',
+      sshHostTitle: 'ᐄᐣᐣᐣᐣᐣᐣ',
       sshHostDesc: 'user@host, odoon Host alias iwidi ~/.ssh/config.',
       sshHostPick: 'Onadin bezhig host…',
-      sshHostPickTitle: 'Host',
+      sshHostPickTitle: 'ᐄᐣᐣᐣᐣᐣᐣ',
       sshHostPickDesc: "Host alias iwidi ~/.ssh/config, odoon Custom ji-ozhibii'ang bezhig.",
       sshHostCustom: "Custom (ozhibii'an giin)…",
       sshUserTitle: 'Aabajitod',
       sshUserDesc: 'Blank = ~/.ssh/config odoon giin noongom aabajitod.',
       sshUserPlaceholder: 'iwidi ~/.ssh/config',
-      sshPortTitle: 'Port',
+      sshPortTitle: 'ᐄᐣᐣᐣᐣᐣᐣ',
       sshPortDesc: 'Blank = 22 odoon ~/.ssh/config port.',
       sshKeyTitle: "Mazina'igan identity",
       sshKeyDesc: 'Izhiwin private key. Blank = ssh-agent odoon ~/.ssh/config.',
@@ -763,7 +763,7 @@ export const oj = defineLocale({
       statusOff: 'Aabidesinoon',
       allServers: 'Gakina servers',
       authenticatedTitle: 'Gii-mazinaakize',
-      authenticatedMessage: (server, count) => `${server}: ${count} tools`,
+      authenticatedMessage: (server, count) => `${server}: ${count} ᐊᓂᐣᐣᐣᐣᐣᐣ`,
       waitingForBrowser: 'Babaamendan browser…',
       authenticate: 'Mazinaakize',
       unsavedConnect: "Gaawiin gii-ganawendamasinoon — ganawendan mcp.json iwidi mamawizhi'ang.",
@@ -831,7 +831,7 @@ export const oj = defineLocale({
       moaDesc:
         "Maajidaabii'an gaa-izhinikaadeg gikendaagwadoon gaa-izhi-mookideg izhinamowinan anaamayi'ii Mixture of Agents gaa-miinang. Gaa-mamawinamowaad o'ow gaa-anokiiwaad izhinamowin - onjidaabii'ige endaso-bimosewin tool loop, miinawaa gichi-niibowa o'ow diba'amaagewin gaa-izhi-miinind gaa-miinang.",
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} ᐊᓂᐣᐣᐣᐣᐣᐣ ${count === 1 ? '' : 's'} (${names}) ᐄᐣᐣᐣᐣᐣᐣ ${provider}, ᐊᓂᐣᐣᐣᐣᐣᐣ.`,
       otherProviders: 'eiyandawen',
       setDefault: 'Gikendamanen',
       addPreset: 'Aandizewin',
@@ -1383,7 +1383,297 @@ export const oj = defineLocale({
     previewLabel: label => `Waabandan ${label} iwidi`,
     couldNotPreview: label => `Gaawiin gii-waabanda'igaadesinoon ${label}`,
     removeAttachment: label => `Mamoona' ${label}`,
-    url: 'URL…'
+    url: 'URL…',
+    promptLab: {
+      title: 'ᐊᐱᐣᓯᒧᐣ ᒫᑲᐣ',
+      description: 'ᐄᐣᓯᒧᐣ, ᐊᐱᐣᓯᒧᐣ ᐊᑐᐣ, ᐄᐣᓯᒧᐣ ᐊᐱᐣᓯᒧᐣ ᐊᐣᐣᐣ',
+      searchPlaceholder: 'ᐊᐱᐣᓯᒧᐣ ᐄᐣᓯᒧᐣ',
+      saved: 'ᐄᐣᓯᒧᐣ ᐊᐱᐣᓯᒧᐣ',
+      savedEmpty: 'ᐊᐣᐣᐣ ᐄᐣᓯᒧᐣ ᐊᐱᐣᓯᒧᐣ',
+      topicsTitle: 'ᐊᐱᐣᓯᒧᐣ ᐊᑐᐣ',
+      showLess: 'ᐊᑲᐣ ᐄᐣᓯᒧᐣ',
+      showMore: 'ᐊᑲᐣ ᐊᐱᐣᓯᒧᐣ',
+      filterAll: 'ᐊᐣᐣᐣ',
+      filterCore: 'OpenAmer',
+      filterOwn: 'ᐊᓂᐣ',
+      empty: 'ᐊᐣᐣᐣ ᐊᐱᐣᓯᒧᐣ',
+      emptyHint: 'ᐊᐱᐣᓯᒧᐣ ᐊᑐᐣ ᐄᐣᓯᒧᐣ',
+      newPrompt: 'ᐊᐱᐣᓯᒧᐣ ᐄᐣᓯᒧᐣ',
+      newPromptTitle: 'ᐊᐱᐣᓯᒧᐣ ᐊᐣᐣᐣ',
+      newPromptBody: 'ᐊᐱᐣᓯᒧᐣ ᐄᐣᓯᒧᐣ [ᐊᐣᐣᐣ]',
+      savePrompt: 'ᐄᐣᓯᒧᐣ ᐊᐱᐣᓯᒧᐣ',
+      cancelPrompt: 'ᐊᑲᐣ',
+      bookmark: 'ᐊᐱᐣᓯᒧᐣ ᐄᐣᓯᒧᐣ',
+      unsavePrompt: 'ᐊᑲᐣ ᐊᐱᐣᓯᒧᐣ',
+      removePrompt: 'ᐊᐱᐣᓯᒧᐣ ᐊᑲᐣ',
+      suggestedByCore: 'OpenAmer ᐊᐱᐣᓯᒧᐣ',
+      createdByYou: 'ᐊᓂᐣ ᐊᐱᐣᓯᒧᐣ',
+      insertHint: 'ᐊᐱᐣᓯᒧᐣ ᐊᑐᐣ ᐊᐣᐣᐣ',
+      topics: {
+        analyze: 'ᐊᐱᐣᓯᒧᐣ ᐊᑐᐣ',
+        ask: 'ᒫᒫᐄ',
+        assist: 'ᐃᑲᐄᐣ',
+        followUp: 'ᐄᐣᐄᐣ',
+        code: 'ᐄᐣᐄᐣ',
+        create: 'ᒫᒫᐄ',
+        edit: 'ᒫᒫᐄ',
+        learn: 'ᒫᒫᐄ',
+        optimize: 'ᒫᒫᐄ',
+        personalize: 'ᒫᒫᐄ',
+        prepare: 'ᒫᒫᐄ',
+        troubleshoot: 'ᒫᒫᐄ'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'AI-assisted analysis ᐊᓂᐄ manual analysis [purpose]: ᒫᒫᐄ, ᒫᒫᐄ, ᐊᓂᐄ ᒫᒫᐄ.',
+          title: 'AI ᐊᓂᐄ manual analysis'
+        },
+        'compare-options': {
+          body: '[Option A] ᐊᓂᐄ [Option B] [project]: ᒫᒫᐄ, ᒫᒫᐄ, ᐊᓂᐄ ᒫᒫᐄ.',
+          title: 'Option A ᐊᓂᐄ B'
+        },
+        'compare-history': {
+          body: '[projects or approaches] [time range]: ᒫᒫᐄ, ᒫᒫᐄ.',
+          title: 'ᒫᒫᐄ'
+        },
+        'summarize-differences': {
+          body: '[tool 1] ᐊᓂᐄ [tool 2] [use case]: ᒫᒫᐄ, ᒫᒫᐄ, ᒫᒫᐄ, ᒫᒫᐄ.',
+          title: 'ᒫᒫᐄ'
+        },
+        'root-cause': {
+          body: '[symptom]: ᒫᒫᐄ, ᒫᒫᐄ.',
+          title: 'ᒫᒫᐄ'
+        },
+        'measure-claim': {
+          body: '[claim]: ᒫᒫᐄ, ᒫᒫᐄ.',
+          title: 'ᒫᒫᐄ'
+        },
+        'clarify-scope': {
+          body: '[task]: ᒫᒫᐄ.',
+          title: 'ᒫᒫᐄ'
+        },
+        'challenge-assumptions': {
+          body: 'ᐊᓂᔑᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐣᐣ ᐣᐣ [area]. ᐊᓂᔑᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ.',
+          title: 'ᐊᐣᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ'
+        },
+        'whats-missing': {
+          body: 'ᐊᓂᔑᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ [goal]? ᐊᐣᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ.',
+          title: 'ᐊᓂᔑᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ'
+        },
+        'decision-record': {
+          body: 'ᐊᐣᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ [decision]: ᐊᐣᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ.',
+          title: 'ᐊᐣᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ'
+        },
+        'second-opinion': {
+          body: 'ᐊᐣᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ [plan or code]. ᐊᐣᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ.',
+          title: 'ᐊᐣᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ'
+        },
+        'plan-my-day': {
+          body: 'ᐊᐣᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ.',
+          title: 'ᐊᐣᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ'
+        },
+        'summarize-thread': {
+          body: 'ᐊᐣᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ: ᐊᐣᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ.',
+          title: 'ᐊᐣᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ'
+        },
+        'draft-reply': {
+          body: 'ᐊᐣᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ [message]: ᐊᐣᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ.',
+          title: 'ᐊᐣᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ'
+        },
+        checklist: {
+          body: 'ᐊᐣᐣ [goal] ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ.',
+          title: 'ᐊᐣᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ'
+        },
+        'meeting-notes': {
+          body: 'ᐊᐣᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ.',
+          title: 'ᐊᐣᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ'
+        },
+        'resume-work': {
+          body: 'ᐊᐣᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ.',
+          title: 'ᐊᐣᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ'
+        },
+        'find-open-todos': {
+          body: 'ᐊᐣᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ TODO, FIXME ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ.',
+          title: 'ᐊᐣᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ'
+        },
+        'recap-session': {
+          body: 'ᐊᐣᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ [topic]: ᐊᐣᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ.',
+          title: 'ᐊᐣᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ'
+        },
+        'catch-up-changes': {
+          body: 'ᐊᐣᐣ ᐊᑲᐣᐣ ᐊᐣᐣ ᐊᐣᐣ [date or commit] ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ ᐊᐣᐣ.',
+          title: 'ᐊᓂᔑᐣ ᐊᓯᔮᐣ'
+        },
+        'restore-context': {
+          body: 'ᐊᓂᔑᐣ ᐣᐣᐣ [task] ᐣᐣᐣ ᐣᐣᐣ: ᐊᓂᔑᐣ ᐣᐣᐣ, ᐊᓂᔑᐣ ᐣᐣᐣ, ᐊᓂᔑᐣ ᐣᐣᐣ.',
+          title: 'ᐊᓂᔑᐣ ᐣᐣᐣ'
+        },
+        'code-review': {
+          body: 'ᐊᓂᔑᐣ ᐣᐣᐣ ᐣᐣᐣ ᐣᐣᐣ. ᐊᓂᔑᐣ ᐣᐣᐣ ᐣᐣᐣ ᐣᐣᐣ.',
+          title: 'ᐣᐣᐣ ᐣᐣᐣ'
+        },
+        'implementation-plan': {
+          body: 'ᐊᓂᔑᐣ ᐣᐣᐣ ᐣᐣᐣ: ᐣᐣᐣ, ᐣᐣᐣ, ᐣᐣᐣ, ᐊᓂᔑᐣ ᐣᐣᐣ.',
+          title: 'ᐣᐣᐣ ᐣᐣᐣ'
+        },
+        'explain-this': {
+          body: 'ᐊᓂᔑᐣ ᐣᐣᐣ ᐣᐣᐣ: ᐣᐣᐣ, ᐣᐣᐣ, ᐊᓂᔑᐣ ᐣᐣᐣ.',
+          title: 'ᐊᓂᔑᐣ ᐣᐣᐣ ᐣᐣᐣ'
+        },
+        'write-tests': {
+          body: 'ᐊᓂᔑᐣ ᐣᐣᐣ ᐣᐣᐣ. ᐊᓂᔑᐣ ᐣᐣᐣ ᐣᐣᐣ.',
+          title: 'ᐊᓂᔑᐣ ᐣᐣᐣ ᐣᐣᐣ'
+        },
+        'find-bug': {
+          body: 'ᐊᓂᔑᐣ ᐣᐣᐣ [symptom]. ᐊᓂᔑᐣ ᐣᐣᐣ ᐣᐣᐣ, ᐊᓂᔑᐣ ᐣᐣᐣ, ᐊᓂᔑᐣ ᐣᐣᐣ.',
+          title: 'ᐊᓂᔑᐣ ᐣᐣᐣ ᐣᐣᐣ'
+        },
+        'tighten-diff': {
+          body: 'ᐊᓂᔑᐣ ᐣᐣᐣ ᐣᐣᐣ. ᐊᓂᔑᐣ ᐣᐣᐣ ᐣᐣᐣ.',
+          title: 'ᐊᓂᔑᐣ ᐣᐣᐣ ᐣᐣᐣ'
+        },
+        'scaffold-feature': {
+          body: 'ᐊᓂᔑᐣ [feature] ᐣᐣᐣ: ᐣᐣᐣ, ᐣᐣᐣ, ᐣᐣᐣ ᐊᓂᔑᐣ ᐣᐣᐣ. ᐊᓂᔑᐣ ᐣᐣᐣ ᐣᐣᐣ.',
+          title: 'ᐊᓂᔑᐣ ᐣᐣᐣ ᐣᐣᐣ'
+        },
+        'write-readme': {
+          body: 'ᐊᓂᔑᐣ README ᐣᐣᐣ: ᐣᐣᐣ, ᐣᐣᐣ, ᐣᐣᐣ, ᐊᓂᔑᐣ ᐣᐣᐣ.',
+          title: 'ᐊᓂᔑᐣ README'
+        },
+        'api-endpoint': {
+          body: 'ᐊᓂᔑᐣ ᐣᐣᐣ [resource]: ᐣᐣᐣ, ᐣᐣᐣ, ᐣᐣᐣ ᐊᓂᔑᐣ ᐣᐣᐣ. ᐊᓂᔑᐣ ᐣᐣᐣ ᐣᐣᐣ.',
+          title: 'ᐊᓂᔑᐣ ᐣᐣᐣ ᐣᐣᐣ'
+        },
+        'ui-component': {
+          body: 'ᐊᓂᔑᐣ [component] ᐣᐣᐣ: ᐣᐣᐣ, ᐣᐣᐣ, ᐣᐣᐣ ᐊᓂᔑᐣ ᐣᐣᐣ.',
+          title: 'ᐊᓂᔑᐣ UI ᐣᐣᐣ'
+        },
+        'sample-data': {
+          body: 'ᐊᓂᔑᐣ ᐣᐣᐣ [entity]: ᐣᐣᐣ ᐣᐣᐣ ᐣᐣᐣ.',
+          title: 'ᐊᓂᔑᐣ ᐣᐣᐣ ᐣᐣᐣ'
+        },
+        'rename-across': {
+          body: '[old name] ᐊᓂᔥᐣ [new name] ᐊᐣᐄ ᐊᐣᐄ ᐊᐣᐄ, ᑕᐱᔥᐣ ᑕᐣᐄ, ᐣᐄᐣᐄ ᐣᐄᐣᐄ ᐣᐄᐣᐄ. ᐣᐄᐣᐄ ᐣᐄᐣᐄ ᐣᐄᐣᐄ.',
+          title: 'ᐊᐣᐄ ᐊᐣᐄ ᐊᐣᐄ ᐊᐣᐄ'
+        },
+        'extract-function': {
+          body: '[block] ᐣᐄᐣᐄ ᐣᐄᐣᐄ ᐣᐄᐣᐄ. ᐣᐄᐣᐄ ᐣᐄᐣᐄ ᐣᐄᐣᐄ.',
+          title: 'ᐣᐄᐣᐄ ᐣᐄᐣᐄ'
+        },
+        'migrate-api': {
+          body: '[call site] ᐣᐄᐣᐄ [new API]. ᐣᐄᐣᐄ ᐣᐄᐣᐄ ᐣᐄᐣᐄ.',
+          title: 'ᐣᐄᐣᐄ ᐣᐄᐣᐄ ᐣᐄᐣᐄ'
+        },
+        'update-deps': {
+          body: '[dependency] ᐣᐄᐣᐄ ᐣᐄᐣᐄ, ᐣᐄᐣᐄ ᐣᐄᐣᐄ, ᐣᐄᐣᐄ ᐣᐄᐣᐄ.',
+          title: 'ᐣᐄᐣᐄ ᐣᐄᐣᐄ'
+        },
+        'format-pass': {
+          body: '[path] ᐣᐄᐣᐄ ᐣᐄᐣᐄ ᐣᐄᐣᐄ. ᐣᐄᐣᐄ ᐣᐄᐣᐄ ᐣᐄᐣᐄ.',
+          title: 'ᐣᐄᐣᐄ ᐣᐄᐣᐄ'
+        },
+        'tour-codebase': {
+          body: 'ᐣᐄᐣᐄ ᐣᐄᐣᐄ: ᐣᐄᐣᐄ ᐣᐄᐣᐄ ᐣᐄᐣᐄ, ᐣᐄᐣᐄ ᐣᐄᐣᐄ.',
+          title: 'ᐣᐄᐣᐄ ᐣᐄᐣᐄ'
+        },
+        'teach-concept': {
+          body: '[concept] ᐣᐄᐣᐄ [related thing], ᐣᐄᐣᐄ ᐣᐄᐣᐄ ᐣᐄᐣᐄ.',
+          title: 'ᐣᐄᐣᐄ ᐣᐄᐣᐄ'
+        },
+        'trace-dataflow': {
+          body: '[value] ᐣᐄᐣᐄ ᐣᐄᐣᐄ ᐣᐄᐣᐄ. ᐣᐄᐣᐄ ᐣᐄᐣᐄ ᐣᐄᐣᐄ.',
+          title: 'ᐣᐄᐣᐄ ᐣᐄᐣᐄ'
+        },
+        'quiz-me': {
+          body: '[topic] ᐣᐄᐣᐄ ᐣᐄᐣᐄ, ᐣᐄᐣᐄ ᐣᐄᐣᐄ.',
+          title: 'ᐣᐄᐣᐄ ᐣᐄᐣᐄ'
+        },
+        'reading-list': {
+          body: '[topic] ᐣᐄᐣᐄ ᐣᐄᐣᐄ: ᐣᐄᐣᐄ ᐣᐄᐣᐄ ᐣᐄᐣᐄ.',
+          title: 'ᐣᐄᐣᐄ ᐣᐄᐣᐄ'
+        },
+        'profile-hotpath': {
+          body: '[path or function] ᐣᐄᐣᐄ ᐣᐄᐣᐄ. ᐣᐄᐣᐄ ᐣᐄᐣᐄ ᐣᐄᐣᐄ.',
+          title: 'ᐣᐄᐣᐄ ᐣᐄᐣᐄ'
+        },
+        'reduce-tokens': {
+          body: '[prompt or request] ᐣᐄᐣᐄ ᐣᐄᐣᐄ. ᐣᐄᐣᐄ ᐣᐄᐣᐄ.',
+          title: 'ᐣᐄᐣᐄ ᐣᐄᐣᐄ'
+        },
+        'cache-plan': {
+          body: '[call] ᐣᐄᐣᐄ: ᐣᐄᐣᐄ, ᐣᐄᐣᐄ, ᐣᐄᐣᐄ ᐣᐄᐣᐄ.',
+          title: 'Recover a broken state'
+        },
+        'query-tuning': {
+          body: 'ᒫᑲᐣ [query] ᐊᓂᐣ ᐊᑲᐣ. ᐊᓂᐣ ᐊᑲᐣ ᐊᓂᐣ ᐊᑲᐣ. ᐊᓂᐣ ᐊᑲᐣ ᐊᓂᐣ ᐊᑲᐣ.',
+          title: 'ᐣᐣᐣ [query]'
+        },
+        'bundle-size': {
+          body: 'ᐊᓂᐣ ᐊᑲᐣ [bundle] ᐊᓂᐣ ᐊᑲᐣ [size] ᐊᓂᐣ ᐊᑲᐣ. ᐊᓂᐣ ᐊᑲᐣ ᐊᓂᐣ ᐊᑲᐣ.',
+          title: 'ᐊᓂᐣ ᐊᑲᐣ ᐊᓂᐣ ᐊᑲᐣ'
+        },
+        'set-tone': {
+          body: 'ᐊᓂᐣ ᐊᑲᐣ [tone, e.g. blunt and short]. ᐊᓂᐣ ᐊᑲᐣ English.',
+          title: 'ᐊᓂᐣ ᐊᑲᐣ ᐊᓂᐣ ᐊᑲᐣ'
+        },
+        'set-format': {
+          body: 'ᐊᓂᐣ ᐊᑲᐣ ᐊᓂᐣ ᐊᑲᐣ, ᐊᓂᐣ ᐊᑲᐣ ᐊᓂᐣ ᐊᑲᐣ. ᐊᓂᐣ ᐊᑲᐣ ᐊᓂᐣ ᐊᑲᐣ.',
+          title: 'ᐊᓂᐣ ᐊᑲᐣ ᐊᓂᐣ ᐊᑲᐣ'
+        },
+        'define-boundaries': {
+          body: 'ᐊᓂᐣ ᐊᑲᐣ: ᐊᓂᐣ ᐊᑲᐣ [do this], ᐊᓂᐣ ᐊᑲᐣ [do that]. ᐊᓂᐣ ᐊᑲᐣ ᐊᓂᐣ ᐊᑲᐣ.',
+          title: 'ᐊᓂᐣ ᐊᑲᐣ ᐊᓂᐣ ᐊᑲᐣ'
+        },
+        'remember-context': {
+          body: 'ᐊᓂᐣ ᐊᑲᐣ: [fact]. ᐊᓂᐣ ᐊᑲᐣ ᐊᓂᐣ ᐊᑲᐣ.',
+          title: 'ᐊᓂᐣ ᐊᑲᐣ ᐊᓂᐣ ᐊᑲᐣ'
+        },
+        'explain-my-style': {
+          body: 'ᐊᓂᐣ ᐊᑲᐣ ᐊᓂᐣ ᐊᑲᐣ ᐊᓂᐣ ᐊᑲᐣ, ᐊᓂᐣ ᐊᑲᐣ ᐊᓂᐣ ᐊᑲᐣ.',
+          title: 'ᐊᓂᐣ ᐊᑲᐣ ᐊᓂᐣ ᐊᑲᐣ'
+        },
+        'release-checklist': {
+          body: 'ᐊᓂᐣ ᐊᑲᐣ [version]: ᐊᓂᐣ ᐊᑲᐣ, ᐊᓂᐣ ᐊᑲᐣ, ᐊᓂᐣ ᐊᑲᐣ, ᐊᓂᐣ ᐊᑲᐣ.',
+          title: 'ᐊᓂᐣ ᐊᑲᐣ ᐊᓂᐣ ᐊᑲᐣ'
+        },
+        'migration-plan': {
+          body: 'ᐊᓂᐣ ᐊᑲᐣ [change]: ᐊᓂᐣ ᐊᑲᐣ, ᐊᓂᐣ ᐊᑲᐣ, ᐊᓂᐣ ᐊᑲᐣ.',
+          title: 'ᐊᓂᐣ ᐊᑲᐣ ᐊᓂᐣ ᐊᑲᐣ'
+        },
+        'test-plan': {
+          body: 'ᐊᓂᐣ ᐊᑲᐣ [feature]: ᐊᓂᐣ ᐊᑲᐣ, ᐊᓂᐣ ᐊᑲᐣ, ᐊᓂᐣ ᐊᑲᐣ.',
+          title: 'ᐊᓂᐣ ᐊᑲᐣ ᐊᓂᐣ ᐊᑲᐣ'
+        },
+        'risk-register': {
+          body: 'ᐊᓂᐣ ᐊᑲᐣ [plan] ᐊᓂᐣ ᐊᑲᐣ, ᐊᓂᐣ ᐊᑲᐣ ᐊᓂᐣ ᐊᑲᐣ.',
+          title: 'ᐊᓂᐣ ᐊᑲᐣ ᐊᓂᐣ ᐊᑲᐣ'
+        },
+        'rollback-plan': {
+          body: 'ᐊᓂᐣ ᐊᑲᐣ [change]: ᐊᓂᐣ ᐊᑲᐣ, ᐊᓂᐣ ᐊᑲᐣ, ᐊᓂᐣ ᐊᑲᐣ.',
+          title: 'ᐊᓂᐣ ᐊᑲᐣ ᐊᓂᐣ ᐊᑲᐣ'
+        },
+        'debug-repro': {
+          body: 'Wawaamigizhi [bug] gichi-apiitig ane-gikendamigwad. Gikendamigwad gichi-apiitig nindaa-apiitig.',
+          title: 'Wawaamigizhi apiitig'
+        },
+        'read-stacktrace': {
+          body: 'Wawaamigizhi stack trace, aazhaawag gichi-apiitig, nindaa-apiitig gichi-apiitig.',
+          title: 'Wawaamigizhi stack trace'
+        },
+        'flaky-test': {
+          body: 'Gikendamigwad [test] waasa-apiitig: timing, shared state, aaniishii environment? Gikendamigwad, nindaa-apiitig.',
+          title: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ'
+        },
+        'env-diff': {
+          body: 'Wawaamigizhi [thing] aaniishii environment: versions, paths, env vars, permissions.',
+          title: 'Wawaamigizhi environments'
+        },
+        'recover-state': {
+          body: 'Aaniishii state: [symptom]. Gikendamigwad aaniishii intact, back it up, nindaa-apiitig.',
+          title: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Izhichigewininiwag',

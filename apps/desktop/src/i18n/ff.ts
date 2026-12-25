@@ -1821,7 +1821,297 @@ Accu ɗum meho ngam reende goowaaɗo ${mode}.`,
     previewLabel: label => `Yiytindo ${label}`,
     couldNotPreview: label => `Vorschau für ${label} konnte nicht geladen werden`,
     removeAttachment: label => `${label} entfernen`,
-    url: 'URL…'
+    url: 'URL…',
+    promptLab: {
+      title: 'Ɓaaɗo prompt',
+      description: 'Ƭeɓɓe, wɗeeƃe topic, walla kaɓɓe ngaɗɓe prompt maaɗo.',
+      searchPlaceholder: 'Ƭop prompt',
+      saved: 'Prompt maaɗe',
+      savedEmpty: 'Prompt maaɗe baɗo kɔn',
+      topicsTitle: 'Topic',
+      showLess: 'Ɓeeg kɔrɗe',
+      showMore: 'Ɓeeg kɔnɗe',
+      filterAll: 'Hepte',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Ngaɗɓe',
+      empty: 'Prompt baɗo fere',
+      emptyHint: 'Ƃaaɗo topic kalɓe walla ɓeɓɓe ɬeɓɓe.',
+      newPrompt: 'Prompt keset',
+      newPromptTitle: 'Ɓiɓɓe',
+      newPromptBody: 'Ndaw prompt eɓɓe [placeholders]',
+      savePrompt: 'Kaɓɓe prompt',
+      cancelPrompt: 'Aɓɓe',
+      bookmark: 'Ɓiɓɓe prompt',
+      unsavePrompt: 'Ɓeɓɓe ɓiɓɓe',
+      removePrompt: 'Ɓeɓɓe prompt',
+      suggestedByCore: 'Aɓɓude OpenAmer',
+      createdByYou: 'Aɓɓude nga',
+      insertHint: 'Ɓoɓɓeɓe prompt ɓeɓɓe ngaɗɓe eɓɓe composer',
+      topics: {
+        analyze: 'Ɲamɗe',
+        ask: 'Enjam',
+        assist: 'Wallu',
+        followUp: 'Tawaaturo',
+        code: 'Koodu',
+        create: 'Mbinndu',
+        edit: 'Sukkure',
+        learn: 'Janngu',
+        optimize: 'Yimmi',
+        personalize: 'Sukkure ma',
+        prepare: 'Yari',
+        troubleshoot: 'Yarude'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Comparison analysis AI e analysis gooto e gooto ngam [purpose]: mbeelu, ko nani, e nde mo woni mbeelu ngam kadi.',
+          title: 'Comparison AI e analysis gooto e gooto'
+        },
+        'compare-options': {
+          body: 'List mbeelu e kadi [Option A] e [Option B] ngam [project] e criteria gooto, nde a mbinndu nde mo woni mbeelu e sebbe',
+          title: 'Comparison Option A e B'
+        },
+        'compare-history': {
+          body: 'Comparison [projects or approaches] e [time range] e janngu nde woni mbeelu',
+          title: 'Comparison performance kadi'
+        },
+        'summarize-differences': {
+          body: 'Summarize difference [tool 1] e [tool 2] ngam [use case] e table: capability, cost, effort, risk.',
+          title: 'Summarize difference tool'
+        },
+        'root-cause': {
+          body: 'Analyze [symptom] e separate root cause e side effect. Ngam hypothesis man, mbinndu check nde mbeelu mo.',
+          title: 'Separate cause e symptom'
+        },
+        'measure-claim': {
+          body: 'Claim am woni [claim]. Define measurement nde mbeelu mo, nde a run mo e report number',
+          title: 'Turn claim into measurement'
+        },
+        'clarify-scope': {
+          body: 'Sana a implement [task], enjam am five questions nde answer man mbeelu design',
+          title: 'Clarify sana a build'
+        },
+        'challenge-assumptions': {
+          body: 'Liistee onnaa njaatittoo ngool plan ɗon e [area]. Maarkee onnaa ngaki onnaa ngaki njaatittoo.',
+          title: 'Fasittoo njaatittoo ngaki'
+        },
+        'whats-missing': {
+          body: "Ko honno mbeelu ngool [goal] ngam wonde 'done'? Liistee mbeelu e evidence, tests, docs e error handling onnaa onnaa.",
+          title: 'Ko honno mbeelu'
+        },
+        'decision-record': {
+          body: 'Woode decision record goni [decision]: context, options, choice, consequences, e ko foti fofte mbeelu.',
+          title: 'Woode decision record'
+        },
+        'second-opinion': {
+          body: 'Wonde reviewer ngaki [plan or code]. Honno foti fofte, e ko foti wonde guard ngaki?',
+          title: 'Heɓu second opinion'
+        },
+        'plan-my-day': {
+          body: 'Sortee open work e project ɗon e impact, e pickee three things ko njiɗaa wonde today, e reason ngaki.',
+          title: 'Planee day am'
+        },
+        'summarize-thread': {
+          body: 'Summarizee conversation ɗon: decisions, open questions, e ko foti wonde next. Keep it under 150 words.',
+          title: 'Summarizee thread ɗon'
+        },
+        'draft-reply': {
+          body: 'Draftee reply ngaki [message] e voice am: short, factual, no filler. Liistee one thing ko njiɗaa heɓu',
+          title: 'Draftee reply'
+        },
+        checklist: {
+          body: "Turnee [goal] into ordered checklist e verification step per item, ngam onnaa wonde 'done' so a heɓi evidence.",
+          title: 'Turnee ɗum into checklist'
+        },
+        'meeting-notes': {
+          body: 'Turnee notes ɗen into action items e owner e next step, then liistee ko foti wonde undecided.',
+          title: 'Notes into actions'
+        },
+        'resume-work': {
+          body: 'Readee current state e project ɗon e tell am honno en stopii, ko honno verified, e single next step.',
+          title: 'Resumee honno en stopii'
+        },
+        'find-open-todos': {
+          body: 'Searchee project ɗon ngam TODO, FIXME e half-finished code paths, then rankee ɗen e risk.',
+          title: 'Findee open ends'
+        },
+        'recap-session': {
+          body: 'Recapee last session e [topic]: ko honno changeii e disk, ko honno claimed, e ko foti heɓu proof.',
+          title: 'Recapee last session'
+        },
+        'catch-up-changes': {
+          body: 'Show am ko changeii e repo ɗon since [date or commit] e separateee behaviour changes from refactors e formatting.',
+          title: 'Hala mbeela'
+        },
+        'restore-context': {
+          body: 'Sabaama context am ngam [task] haa repo e notes: ko woni, no mbeela, e honto woni ko mbeela.',
+          title: 'Werndu context am'
+        },
+        'code-review': {
+          body: 'Njaanu mbeela ngam njaanu ko mbeela, ko mbeela, e ko mbeela. Inyala mbeela haa file e line.',
+          title: 'Njaanu code'
+        },
+        'implementation-plan': {
+          body: 'Write mbeela plan ngam code: files, order mbeela, risks, e no mbeela.',
+          title: 'Implementation plan'
+        },
+        'explain-this': {
+          body: 'Fassu no mbeela e honto files: entry point, data flow, e ko mbeela.',
+          title: 'Fassu code on'
+        },
+        'write-tests': {
+          body: 'Write tests ko mbeela, including ko mbeela. Run mbeela e show output.',
+          title: 'Write tests ko mbeela'
+        },
+        'find-bug': {
+          body: 'Honto [symptom] mbeela. Form hypothesis, prove e kill mbeela, e then change code.',
+          title: 'Honto bug on'
+        },
+        'tighten-diff': {
+          body: 'Reduce mbeela haa smallest diff ko mbeela. List ko mbeela e why.',
+          title: 'Keep diff small'
+        },
+        'scaffold-feature': {
+          body: 'Scaffold [feature] end to end: data model, entry point, tests e docs. Name every file.',
+          title: 'Scaffold feature'
+        },
+        'write-readme': {
+          body: 'Write README ngam project on: ko woni, no run mbeela, no verify mbeela, e limits.',
+          title: 'Write README'
+        },
+        'api-endpoint': {
+          body: 'Add endpoint ngam [resource]: route, validation, error cases e test. Follow patterns.',
+          title: 'Add endpoint'
+        },
+        'ui-component': {
+          body: 'Build [component] with primitives: states loading, empty, error e full, plus keyboard access.',
+          title: 'Build UI component'
+        },
+        'sample-data': {
+          body: 'Generate sample data ngam [entity]: 20 rows ko mbeela edge cases UI.',
+          title: 'Generate sample data'
+        },
+        'rename-across': {
+          body: 'Ɓaatikal [old name] woy [new name] nderreɓe kulluɗe, soɗa e tees, dokuɗe ena konfig. Wannde listu nder lection eɓɓe.',
+          title: 'Ɓaatikal nder kɔd bɛɛɓe'
+        },
+        'extract-function': {
+          body: 'Ɓaatikal [block] eɓɓe funksɔn nde ɗaɗe, eɗaɗe test. Taa mbirndiɓe saɗa koola, kaɗa kamba ko woniɗi nde ɗaɗe.',
+          title: 'Ɓaatikal funksɔn'
+        },
+        'migrate-api': {
+          body: 'Ɓaatikal [call site] woy [new API]. Wannde liisa difereŋs mbirndiɓe, eɗaɗe test eɓɓe.',
+          title: 'Ɓaatikal woy API mawaɗe'
+        },
+        'update-deps': {
+          body: 'Ɓaatikal [dependency] woy wersiyon mawaɗe nde ɗaɗe, eɓɓe kontɓɔl, kaɗa kamba ko fiiɓe eɗaɗe difi nde ɗaɗe.',
+          title: 'Ɓaatikal dipɛndansi'
+        },
+        'format-pass': {
+          body: 'Eɓɓe formatir nder [path] eɓɓe komit mbeddɓe, soɗa mbarmuddiɓe mawaɗe ndiɓeɓe. Wannde difi ndiɓeɓe formatir laɓo.',
+          title: 'Formatir laɓo'
+        },
+        'tour-codebase': {
+          body: 'Emmoɗe nduro kɔd bɛɛɓe: file jiɓe ɓoƴɓe nde mbiɓeɓe koola, nder teere maɓɓe, eɗaɗe kɔɓe kula tokkɔ.',
+          title: 'Nduro kɔd bɛɛɓe'
+        },
+        'teach-concept': {
+          body: 'Waanɗe ɓe [concept] eɓɓe ko [related thing] nde mi don kaɗa, eɗaɗe misali eɓɓe eɗaɗe ɓoƴɓe.',
+          title: 'Waanɗe ɓe konsepta'
+        },
+        'trace-dataflow': {
+          body: 'Siiɗi [value] eɓɓe ko wande ndiɓe kaɓe siistɛm nder, ko wande ndiɓe eɓɓe mbinndɛ eɗaɗe ndiɓeɓe. Ɓaatikal nafanko kula eɗaɗe file eɗaɗe funksɔn.',
+          title: 'Siiɗi mbudɓi data'
+        },
+        'quiz-me': {
+          body: 'Ɓaatikal suɓe [topic] eɗaɗe biɣɣiɗe tabula ɓoƴɓe, mbarmudɓeɓe kamba toɓeɓe mi mbini.',
+          title: 'Ɓaatikal suɓe'
+        },
+        'reading-list': {
+          body: 'Emmoɗe nduro jooɓe nder [topic]: aseɓe mbiɓeɓe koola, eɓɓe kula ko mbiɓeɓe wannde faydɓe eɗaɗe ko wannde faydɓe.',
+          title: 'Ɓaatikal nduro jooɓe'
+        },
+        'profile-hotpath': {
+          body: 'Ɓaatikal profil [path or function], kaɗa kamba kɔnkan koola eɗaɗe lɔɔn. Taa fiiɓe mbarmudɓeɓe kaɗaɗeɓe.',
+          title: 'Ɓaatikal profil paati ndiɓeɓe'
+        },
+        'reduce-tokens': {
+          body: 'Ɓaatikal kɔnkan token nder [prompt or request] eɓɓe teere, soɗa mbarmudɓeɓe toɓeɓe jaɓɓe. Wannde kɔnkan eɗaɗe kɔnkan mbaɗe.',
+          title: 'Ɓaatikal kɔnkan token'
+        },
+        'cache-plan': {
+          body: 'Ɓaatikal kaɓe kaɓɓe [call]: ki, invalidasiyon, ɓoƴɓeɓe mbudɓi wula, eɗaɗe test nde wiɓeɓe ndiɓeɓe wula.',
+          title: 'Wata cache'
+        },
+        'query-tuning': {
+          body: 'Yaltire [query] e wonna plan ɗum foti e ɗum. So plan ɗum hebi, wolli e nattinu.',
+          title: 'Yaltire query ɗum'
+        },
+        'bundle-size': {
+          body: 'Wolu ko yaltini [bundle] ɗum [size] e jawu ɗum so a natti hebi. Wolli difference size ɗum.',
+          title: 'Yaltire bundle ɗum'
+        },
+        'set-tone': {
+          body: 'Haaba nattinu e [tone, e.g. blunt and short]. Hebi code e commits e English.',
+          title: 'Setti tone ɗum'
+        },
+        'set-format': {
+          body: 'Jawu e result ɗum foti, nde ɗum hebi lines tati. Haba preamble, haba summary e ɗum.',
+          title: 'Setti format jawu ɗum'
+        },
+        'define-boundaries': {
+          body: 'Haba rules ɗee e project ɗum: always [do this], never [do that]. Jawu ɗum so a natti hebi.',
+          title: 'Setti do e do not'
+        },
+        'remember-context': {
+          body: 'Setti ɗum e context: [fact]. Jawu ɗum e sessions ɗee so a natti hebi.',
+          title: 'Haba context ɗum'
+        },
+        'explain-my-style': {
+          body: 'Yannde messages am e wolli style jam am e points tati, nde ɗum wolli ko a natti setti.',
+          title: 'Yannde style am'
+        },
+        'release-checklist': {
+          body: 'Wolu release checklist [version]: ko verified, ko ships, ko announced, e rollback trigger.',
+          title: 'Release checklist'
+        },
+        'migration-plan': {
+          body: 'Wolu migration plan [change]: order steps, ko runs twice safely, e how to verify stage beede.',
+          title: 'Migration plan'
+        },
+        'test-plan': {
+          body: 'Wolu test plan [feature]: cases ɗee, one test beede, e ko a natti wolu foti.',
+          title: 'Test plan'
+        },
+        'risk-register': {
+          body: 'List risks [plan] e likelihood, impact e cheapest early signal beede.',
+          title: 'Risk register'
+        },
+        'rollback-plan': {
+          body: 'Wolu rollback plan [change]: steps back, ko data must be preserved, e how to prove rollback ɗum worked.',
+          title: 'Rollback plan'
+        },
+        'debug-repro': {
+          body: 'Hinnu mawnnde mawnnde [bug] nde wari, hootu nde. Kemu mawnnde nde haa e mawnnde nde wari woni mawnnde.',
+          title: 'Hinnu mawnnde'
+        },
+        'read-stacktrace': {
+          body: 'Yannee stack trace on, hootu frame nde wari nde enon woni, hootu kadi mawnnde nde code on woni e jam on.',
+          title: 'Yannee stack trace'
+        },
+        'flaky-test': {
+          body: 'Hootu ko hanti [test] on wari: on timing woni, shared state walla environment? Hootu evidence on, kemu kadi ko hanti on.',
+          title: 'Kemu test nde wari'
+        },
+        'env-diff': {
+          body: 'Compare environment nde [thing] on wari e nde wari: versions, paths, env vars, permissions.',
+          title: 'Compare environments'
+        },
+        'recover-state': {
+          body: 'State on wari: [symptom]. Hootu ko woni mawnnde, hootu backup on, kemu kadi e mawnnde mawnnde nde enen hootu.',
+          title: 'Kemu state nde wari'
+        }
+      }
+    }
   },
   onboarding: {
     haveApiKey: 'Mi jogii sapoo API',

@@ -1879,6 +1879,296 @@ Sala ovahe ku landa ${mode} yomurongo.`,
         description: 'Tja oku okode nda soro okutjita na tja koma faila omanene.',
         text: 'Arikana honga oku ku tjita na tja koma faila omanene.'
       }
+    },
+    promptLab: {
+      title: 'Ovitumbeko vokuprompt',
+      description: 'Tindjara, ongoye orutjevo, kana uikambe emaprompt enawe.',
+      searchPlaceholder: 'Tindjara emaprompt',
+      saved: 'Emaprompt ekamberekwa',
+      savedEmpty: 'Hana emaprompt ekamberekwa ko',
+      topicsTitle: 'Amahito',
+      showLess: 'Tumbuka ombise',
+      showMore: 'Tumbuka ombire',
+      filterAll: 'Hike',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Enda',
+      empty: 'Hana omuprompt ufanekela',
+      emptyHint: 'Kana omhito omu dje, kana uyise indjara.',
+      newPrompt: 'Omuprompt omutjeva',
+      newPromptTitle: 'Ororo',
+      newPromptBody: 'Ororo voprompt omukwa [placeholders]',
+      savePrompt: 'Ikambe omuprompt',
+      cancelPrompt: 'Hana',
+      bookmark: 'Tanga omuprompt',
+      unsavePrompt: 'Rema omuprompt',
+      removePrompt: 'Turo omuprompt',
+      suggestedByCore: 'Opendjisilwe nOpenAmer',
+      createdByYou: 'Okavarawe nenawe',
+      insertHint: 'kuprompt kutjengere omuprompt mokupanga',
+      topics: {
+        analyze: 'Ondura',
+        ask: 'Pura',
+        assist: 'Kwatatira',
+        followUp: 'Opuatira',
+        code: 'Koda',
+        create: 'Yenda',
+        edit: 'Longisa',
+        learn: 'Ilonga',
+        optimize: 'Ondjengeka',
+        personalize: 'Ondjengere',
+        prepare: 'Yandja',
+        troubleshoot: 'Ondjengere omauviko'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Compare AI-assisted analysis with manual analysis for [purpose]: strengths, blind spots, and which method wins for which case.',
+          title: 'Compare AI with manual analysis'
+        },
+        'compare-options': {
+          body: 'List pros and cons of [Option A] and [Option B] for [project] against the same criteria, then recommend one with the reason.',
+          title: 'Weigh options A and B'
+        },
+        'compare-history': {
+          body: 'Compare how [projects or approaches] performed over [time range] and extract the lessons that still apply.',
+          title: 'Compare past performance'
+        },
+        'summarize-differences': {
+          body: 'Summarize the key differences between [tool 1] and [tool 2] for [use case] in a table: capability, cost, effort, risk.',
+          title: 'Summarize tool differences'
+        },
+        'root-cause': {
+          body: 'Analyze [symptom] and separate root cause from side effect. For each hypothesis name the check that would falsify it.',
+          title: 'Separate cause from symptom'
+        },
+        'measure-claim': {
+          body: 'My claim is [claim]. Define the exact measurement that would prove or disprove it, then run it and report the number.',
+          title: 'Turn a claim into a measurement'
+        },
+        'clarify-scope': {
+          body: 'Before you implement [task], ask me the five questions whose answers would most change the design.',
+          title: 'Clarify before building'
+        },
+        'challenge-assumptions': {
+          body: 'Londeha konke ukatambula uyu mpande unabwela [area]. Lemu ukatambula twa ku bwepwa ukwemene, ukatambula twa kuti ba bwepwa.',
+          title: 'Bulya ukatambula twa kufumbwa'
+        },
+        'whats-missing': {
+          body: "Chintu chani chitachipula here kuti [goal] yatumbuka? Landa utundu mu zilondola, mu zing'undu, mu mbuyatata na mu kulunganya makosa.",
+          title: 'Chintu chani chitachipula'
+        },
+        'decision-record': {
+          body: 'Andika ubalilisho fupi wa kuamua [decision]: mazinga, njila zikatambula, kuamua, mbuyato, nchintu chingachitulula.',
+          title: 'Andika ubalilisho wa kuamua'
+        },
+        'second-opinion': {
+          body: "Soma onyene [plan or code] wena wa mucilazulo. Uchimwe ukachibuka kwa ubupi, nchintu nshi chitung'ulukira?",
+          title: 'Kumbana oyo mwine'
+        },
+        'plan-my-day': {
+          body: "Panga mulung'u mu mulung'u uyu mulambo mutinkula, usele zintu zitatu nzi nzimbe ukulaba lero, ndi mulandulo wa kila yimwe.",
+          title: 'Panga munsiku wangu'
+        },
+        'summarize-thread': {
+          body: 'Finya ulozi luno: kuamua kwakachitwa, mituotu ishikulu, nchintu chinguachitika. Ule munsiku wa 150 amwi.',
+          title: 'Finya ulozi luno'
+        },
+        'draft-reply': {
+          body: 'Yanda mwayana wa [message] mu lulimi lwangu: fupi, ya bwantu, ndi mwayana wamuyanda. Landa chinangwa chinatambula nchi nchimfwa.',
+          title: 'Yanda mwayana'
+        },
+        checklist: {
+          body: 'Sika [goal] mu ndandanda ya kulonganika, ukongola kwa kila kintu, kuti chintu chitachipuka kuti chitumbukwe bila zilondola.',
+          title: 'Sika ici mu ndandanda'
+        },
+        'meeting-notes': {
+          body: "Sika izi zilondola mu zintu zing'ondo, ukongola umwine n'zintu zinguza wa kila kintu, hanyima landa zintu zisakala.",
+          title: "Zilondola mu zing'ondo"
+        },
+        'resume-work': {
+          body: "Sima mulambo uyu mu hali yake ya zuba, unampe nchintu twatwampela, twa ku bwepwa, n'zintu zinguza zimo.",
+          title: 'Kula uko twatwampela'
+        },
+        'find-open-todos': {
+          body: "Tshama mulambo uyu kwa TODO, FIXME n' njila za code zisala, hanyima ranka zilongo n'chobadi.",
+          title: 'Tanda zintu zisala'
+        },
+        'recap-session': {
+          body: 'Finya uluseso lwa [topic]: chintu chichangele ku disk, chintu chingachidwa kwa amai, nchintu chichikusanyika.',
+          title: 'Finya uluseso lwa [topic]'
+        },
+        'catch-up-changes': {
+          body: 'Nshowa chintu chichangele mu repo iyi tangu [date or commit], ndi kutandika njila za kusebenza na zintu zingachangele.',
+          title: 'Kutya omaukuva'
+        },
+        'restore-context': {
+          body: 'Tonga omuhoko wange wa [task] okuza mokurepo neetoto: kutya otyi li, kutya otatestirwa, nokutya otya punda',
+          title: 'Tonga omuhoko wange'
+        },
+        'code-review': {
+          body: 'Tala omaukuva omauu omuu kutya omambo otya punda, omize otya punda nokutya oteetesto otayi punda. Paa omaukuva omauu, omutumbu nomutari',
+          title: 'Kutala okode'
+        },
+        'implementation-plan': {
+          body: 'Nyonga ondjanda ondjanda yokuimplementira ondjanda ondjanda: omatumbu, omutari womaukuva, omize nokutya ondjanda ondjanda otayi verifyirwa',
+          title: 'Ondjanda yokuimplementira'
+        },
+        'explain-this': {
+          body: 'Kutya otyi li nokutya omatumbu omatumbu: entry point, data flow, nokutya otyi li',
+          title: 'Kutya okode otyi li'
+        },
+        'write-tests': {
+          body: 'Nyonga oetesto omauu omaukuva omauu, okutya omutumbu otya punda. Run oetesto nokutya otyi li',
+          title: 'Nyonga oetesto omauu'
+        },
+        'find-bug': {
+          body: 'Tala kutya [symptom] otyi li. Tonga ondjanda ondjanda, prove ondjanda ondjanda, nokutya otyi li',
+          title: 'Tala obug'
+        },
+        'tighten-diff': {
+          body: 'Tonga omaukuva omauu omauu kutya otyi li. Paa omatumbu omauu nokutya otyi li',
+          title: 'Tonga odiff ondjanda'
+        },
+        'scaffold-feature': {
+          body: 'Scaffold [feature] end to end: data model, entry point, oetesto neetoto. Paa omatumbu omauu',
+          title: 'Scaffold feature'
+        },
+        'write-readme': {
+          body: 'Nyonga README ondjanda: kutya otyi li, kutya otayi runirwa, kutya otayi verifyirwa, nokutya omize otyi li',
+          title: 'Nyonga README'
+        },
+        'api-endpoint': {
+          body: 'Add endpoint ondjanda [resource]: route, validation, error cases nokutya oetesto otayi li. Longa omutari',
+          title: 'Add endpoint'
+        },
+        'ui-component': {
+          body: 'Build [component] nokutya otyi li: states for loading, empty, error nokutya otyi li, plus keyboard access',
+          title: 'Build UI component'
+        },
+        'sample-data': {
+          body: 'Generate sample data ondjanda [entity]: 20 rows omauu omaukuva',
+          title: 'Generate sample data'
+        },
+        'rename-across': {
+          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
+          title: 'Rename across the codebase'
+        },
+        'extract-function': {
+          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
+          title: 'Extract a function'
+        },
+        'migrate-api': {
+          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
+          title: 'Migrate to the new API'
+        },
+        'update-deps': {
+          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
+          title: 'Update dependencies'
+        },
+        'format-pass': {
+          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
+          title: 'Formatter-only pass'
+        },
+        'tour-codebase': {
+          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
+          title: 'Tour the codebase'
+        },
+        'teach-concept': {
+          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
+          title: 'Teach me the concept'
+        },
+        'trace-dataflow': {
+          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
+          title: 'Trace the data flow'
+        },
+        'quiz-me': {
+          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
+          title: 'Quiz me'
+        },
+        'reading-list': {
+          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
+          title: 'Curate a reading list'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
+          title: 'Profile the hot path'
+        },
+        'reduce-tokens': {
+          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
+          title: 'Reduce token cost'
+        },
+        'cache-plan': {
+          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
+          title: 'Add a cache'
+        },
+        'query-tuning': {
+          body: 'Make [query] faster and show the plan before and after. If the plan does not change, say so and stop.',
+          title: 'Tune the query'
+        },
+        'bundle-size': {
+          body: 'Explain what made [bundle] grow by [size] and remove it without changing behaviour. Prove the size difference.',
+          title: 'Shrink the bundle'
+        },
+        'set-tone': {
+          body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
+          title: 'Set the tone'
+        },
+        'set-format': {
+          body: 'Answer with the result first, then at most three supporting lines. No preamble, no summary at the end.',
+          title: 'Set the answer format'
+        },
+        'define-boundaries': {
+          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
+          title: 'Define do and do not'
+        },
+        'remember-context': {
+          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
+          title: 'Remember this context'
+        },
+        'explain-my-style': {
+          body: 'Read my last messages and describe my working style in five points, then tell me what you should change to fit it.',
+          title: 'Read my style'
+        },
+        'release-checklist': {
+          body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
+          title: 'Release checklist'
+        },
+        'migration-plan': {
+          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
+          title: 'Migration plan'
+        },
+        'test-plan': {
+          body: 'Write the test plan for [feature]: the cases that matter, one test each, and which one you would write first.',
+          title: 'Test plan'
+        },
+        'risk-register': {
+          body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
+          title: 'Risk register'
+        },
+        'rollback-plan': {
+          body: 'Write the rollback plan for [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
+          title: 'Rollback plan'
+        },
+        'debug-repro': {
+          body: 'Build the smallest reproduction of [bug] and show it failing. No fix before the repro is reliable.',
+          title: 'Build a reproduction'
+        },
+        'read-stacktrace': {
+          body: 'Read this stack trace, name the first frame that belongs to us, and say what state the code was in at that point.',
+          title: 'Read the stack trace'
+        },
+        'flaky-test': {
+          body: 'Find out why [test] is flaky: is it timing, shared state or the environment? Report the evidence, then fix the cause.',
+          title: 'Tame a flaky test'
+        },
+        'env-diff': {
+          body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
+          title: 'Compare environments'
+        },
+        'recover-state': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Recover a broken state'
+        }
+      }
     }
   },
   statusStack: {

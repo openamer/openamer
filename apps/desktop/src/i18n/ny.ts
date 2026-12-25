@@ -2253,7 +2253,297 @@ Leeka okuba kwagalala okuleka ${mode} nga bwe kiri.`,
     attachments: count => `${count} cholumikizidwa${count === 1 ? '' : 's'}`,
     previewLabel: label => `Onani mwachidule ${label}`,
     couldNotPreview: label => `Kulekugwa okulaba ${label}`,
-    removeAttachment: label => `Ggya ${label}`
+    removeAttachment: label => `Ggya ${label}`,
+    promptLab: {
+      title: 'Labu ya malangizo',
+      description: "Sakani, fufuzani m'mitu, kapena sungani malangizo anu.",
+      searchPlaceholder: 'Pezani malangizo',
+      saved: 'Malangizo osungidwa',
+      savedEmpty: 'Palibe malangizo osungidwa mpaka pano',
+      topicsTitle: 'Mitu',
+      showLess: 'Onetsani zochepa',
+      showMore: 'Onetsani zambiri',
+      filterAll: 'Zonse',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Zanga',
+      empty: 'Palibe malangizo ofanana',
+      emptyHint: 'Sankhani mutu wina kapena chotsani kusaka.',
+      newPrompt: 'Malangizo atsopano',
+      newPromptTitle: 'Mutu',
+      newPromptBody: 'Zolemba za malangizo ndi [malo osungira]',
+      savePrompt: 'Sungani malangizo',
+      cancelPrompt: 'Lekani',
+      bookmark: 'Yikani chizindikiro pa malangizo',
+      unsavePrompt: 'Chotsani chizindikiro',
+      removePrompt: 'Chotsani malangizo',
+      suggestedByCore: 'Yoperekedwa ndi OpenAmer',
+      createdByYou: 'Yopangidwa ndi inu',
+      insertHint: 'pa malangizo imalowetsa mu komposa',
+      topics: {
+        analyze: 'Santhulani',
+        ask: 'Funsani',
+        assist: 'Thandizani',
+        followUp: 'Tsatirani',
+        code: 'Khodi',
+        create: 'Pangani',
+        edit: 'Sinthani',
+        learn: 'Phunzirani',
+        optimize: 'Konzani',
+        personalize: 'Sinthani kuti zikhale zanu',
+        prepare: 'Konzani',
+        troubleshoot: 'Kuthetsa Mavuto'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: "Yiyananizani kusanthula kwa AI ndi kusanthula kwa m'manja kwa [purpose]: mphamvu, zinthu zosaiwala, ndi njira yomwe imapambana pa chilichonse.",
+          title: "Yiyananizani AI ndi kusanthula kwa m'manja"
+        },
+        'compare-options': {
+          body: 'Tchulani ubwino ndi zoipa za [Option A] ndi [Option B] pa [project] pogwiritsa ntchito mfundo zomwezo, kenako pangani malangizo a imodzi ndi chifukwa chake.',
+          title: 'Yiyananizani zosankha A ndi B'
+        },
+        'compare-history': {
+          body: 'Yiyananizani momwe [projects or approaches] zagwirira ntchito pa [time range] ndipo tsegulani maphunziro omwe akugwirabe ntchito.',
+          title: 'Yiyananizani kagwiridwe ka ntchito kakale'
+        },
+        'summarize-differences': {
+          body: 'Chulukitsani kusiyana kwakukulu pakati pa [tool 1] ndi [tool 2] pa [use case] mu tebulo: mphamvu, mtengo, khama, ndi chiopsezo.',
+          title: 'Chulukitsani kusiyana kwa zida'
+        },
+        'root-cause': {
+          body: 'Santhulani [symptom] ndipo pawulitsani chifukwa chenicheni ku zotsatira zake. Pa hypothesis iliyonse, tchulani njira yoyezera yomwe ingatsimikize kapena kuphika.',
+          title: 'Pawulitsani chifukwa ku symptom'
+        },
+        'measure-claim': {
+          body: 'Maganizo anga ndi [claim]. Fotokozani mayeso enieni omwe angatsimikize kapena kuphika izi, kenako chitani ndipo lipotsani chiwerengero.',
+          title: 'Sinthani maganizo kukhala mayeso'
+        },
+        'clarify-scope': {
+          body: 'Kisanayambe kukhazikitsa [task], andikirani mafunso asanu omwe mayankho awo angasinthe kwambiri kapangidwe kake.',
+          title: 'Yambitsani kufotokoza kusanayambe kupanga'
+        },
+        'challenge-assumptions': {
+          body: "Listani zonse zotsimira izomwe plani iyi ipanga pa [area]. Markani zomwe zathanditsidwa ndi zomwe zake ndizong'oma.",
+          title: 'Onetsani zotsimira zotsindika'
+        },
+        'whats-missing': {
+          body: 'Chakuchengedwa here kuti [goal] ichikome? Ntchani zoperekana pa evidence, tests, docs ndi error handling.',
+          title: 'Chakuchengedwa'
+        },
+        'decision-record': {
+          body: 'Sikilani decision record yaifupi ya [decision]: context, njira zomwe zinengedwa, kusankha, zotsatizana, ndi zomwe zingabweruzira.',
+          title: 'Sikilani decision record'
+        },
+        'second-opinion': {
+          body: 'Khumbani monga wotsimira wa [plan or code]. Kumwe mukulu womwe mukuchuluka, ndi chotani chotche? Ndipo ndi chani chotche chokwanirana ndi kuchiteteza?',
+          title: 'Pezani malingaliro a chiwiri'
+        },
+        'plan-my-day': {
+          body: 'Pangirani ntchito zotsogola mu project iyi malinga ndi zotsatizana, ndipo sankhani zinthu zitatu zomwe ndiye ndiichone lero, ndi chifukwa cha iliyonse.',
+          title: 'Pangirani tsiku langa'
+        },
+        'summarize-thread': {
+          body: "Perekani mukupangula wa mkupangula uwu: decisions zomwe zapangwa, mafunso otseguka, ndi zomwe zidzachitika tsopano. Mukhale m'words 150.",
+          title: 'Perekani mukupangula wa thread iyi'
+        },
+        'draft-reply': {
+          body: 'Sikilani impendulo ya [message] mu liliyoni langa: yifupi, ya zotsimika, palibe filler. Ntchani imodzi yomwe ndiyifunira kwa iwo.',
+          title: 'Sikilani impendulo'
+        },
+        checklist: {
+          body: 'Sinthani [goal] kukhala checklist ya ndime yake, ndi verification step pa chinthu chinse, kuti palibe chomwe chingamchedwe kuti chachita popanda evidence.',
+          title: 'Sinthani izi kukhala checklist'
+        },
+        'meeting-notes': {
+          body: 'Sinthani ma notes awa kukhala action items ndi owner ndi next step, ndipo ndizani zomwe zisati zinengedwa.',
+          title: 'Ma notes kukhala actions'
+        },
+        'resume-work': {
+          body: 'Werengani momwe project iyi ilili ndi kulandila mwera womwe tasiima, zomwe zathanditsidwa, ndi step imodzi yotsogola.',
+          title: 'Yambirani kpomwe tasiima'
+        },
+        'find-open-todos': {
+          body: 'Tseyani project iyi kwa TODO, FIXME ndi code paths zotsala, ndipo muyangeni malinga ndi chiopa.',
+          title: 'Pezani zotsala'
+        },
+        'recap-session': {
+          body: 'Perekani mukupangula wa session yapita pa [topic]: zomwe zinasintha pa disk, zomwe zinangoudzwa, ndi zomwe zisati zina proof.',
+          title: 'Perekani mukupangula wa session yapita'
+        },
+        'catch-up-changes': {
+          body: 'Onetsani zomwe zinasintha mu repo iyi kuyambira [date or commit], ndipo muzitse zosintha za behaviour ndi refactors ndi formatting.',
+          title: 'Onjezesani kusintha'
+        },
+        'restore-context': {
+          body: 'Bweruzani ndikhale langwa [task] kuchokera mu repo ndi zolemba: chimachikita, chimachikhalidwa, ndi chokuti nthawi zake nthawi zake.',
+          title: 'Bweruzani ndikhale langwa'
+        },
+        'code-review': {
+          body: 'Ongani kusintha kwathawali kwa zotsi zatsopano, edge cases zotsaika ndi zotsatila zopanda. Pembedzani zotsatila zake ndipo mu dzale mafayilo ndi nambala.',
+          title: 'Kuwunika khodi'
+        },
+        'implementation-plan': {
+          body: 'Lembani plan ya kuchita khodi yoyera: mafayilo, dongelo la kusintha, zotsopano, ndi momwe gawo lililonse lingavalidiridwa.',
+          title: 'Plan ya kuchita khodi'
+        },
+        'explain-this': {
+          body: 'Fotokozani momwe izi zimagwirira ndipo ndiuzule kufayilo key: entry point, data flow, ndi gawo losoboneka.',
+          title: 'Fotokozani khodi iyi'
+        },
+        'write-tests': {
+          body: 'Lembani zotsatila zopanda mu kusintha uku, kuphatikapo imodzi imangwa failire isanayambe kukonza. Zinthunzire ndipo ndikhonze zake.',
+          title: 'Lembani zotsatila zopanda'
+        },
+        'find-bug': {
+          body: 'Pezani chifukwa chomwe [symptom] zichitika. Formani hypothesis imodzi nthawi imodzi, ithone kapena iphelule ndi kuyesa, ndiyeno nthawi yake mutha kusintha khodi.',
+          title: 'Pezani tseroko'
+        },
+        'tighten-diff': {
+          body: 'Chekeretsani kusintha uku kukhala diff yoyera yothandula nkhalakale. Lembani zomwe mungakhale ndi chifukwa chake.',
+          title: 'Chekeretsani diff kukhala yoyera'
+        },
+        'scaffold-feature': {
+          body: 'Scaffold [feature] yonse: data model, entry point, zotsatila ndi zolemba. Ntchite mafayilo onse omwe muwamanga.',
+          title: 'Scaffold yamphatso'
+        },
+        'write-readme': {
+          body: 'Lembani README ya projekiti iyi: chimachikita, momwe mungayendere, momwe mungayerekeza kuti zigwira, ndi malire ake.',
+          title: 'Lembani README'
+        },
+        'api-endpoint': {
+          body: 'Ongezerani endpoint ya [resource]: route, kuyesa, zotsopana ndi zotsatila pazotsopana zake. Tsatirani njira zilipo.',
+          title: 'Ongezerani endpoint'
+        },
+        'ui-component': {
+          body: 'Zengeni [component] ndi zinthu zilipo: zinthu za loading, empty, error ndi full, ndi kufikira ndi keyboard.',
+          title: 'Zengeni UI component'
+        },
+        'sample-data': {
+          body: 'Pangani data ya sampuli ya [entity]: mizana 20 yotsaika edge cases omwe UI yoyenera kupirana.',
+          title: 'Pangani data ya sampuli'
+        },
+        'rename-across': {
+          body: 'Sinthani dzina [old name] kukhala [new name] kulikonse komwe kuli, kuphatikiza mayeso, zolemba ndi config. Onetsani mndandanda asanachitike kusintha.',
+          title: "Sinthani dzina m'code yonse"
+        },
+        'extract-function': {
+          body: 'Tulutsani [block] kukhala function yodziwika ndi dzina pamodzi ndi yerezo. Sungani khalidwe lomwemo ndipo fotokozani chifukwa chake dzinalo ndi loyenera.',
+          title: 'Tulutsani function'
+        },
+        'migrate-api': {
+          body: 'Samutsani [call site] kupita ku [new API]. Tchulani kusiyana kwa khalidwe lililonse ndipo pezani yerezo la lililonse.',
+          title: 'Samutsani ku API yatsopano'
+        },
+        'update-deps': {
+          body: 'Sinthani [dependency] kukhala version yatsopano yomwe ikugwirizana, chitani mayeso, ndipo lipotsani zomwe zasokoneza pamodzi ndi diff yomwe yakuconeza.',
+          title: 'Sinthani dependencies'
+        },
+        'format-pass': {
+          body: 'Chitani formatter pa [path] monga commit yapadera kuti kusintha kwatsopano kukhale kosavuta kuwerenga. Povetsani kuti diff ndi ya formatting yokha.',
+          title: 'Kusintha formatting kokha'
+        },
+        'tour-codebase': {
+          body: "Nditsogolereni kuwerenga code iyi: mafayilo asanu omwe akufotokoza zambiri, m'ndondomeko yolondola, ndi chiganizo chimodzi chilichonse.",
+          title: 'Ulendo wa codebase'
+        },
+        'teach-concept': {
+          body: 'Ndiphunzitse [concept] kuyambira pa zomwe ndidziwa kale za [related thing], ndi chitsanzo chimodzi chomwe chachitika ndi chigomwe chimodzi.',
+          title: 'Ndiphunzitse concept'
+        },
+        'trace-dataflow': {
+          body: 'Tsatirani [value] kuyambira pomwe imalowera mu system mpaka pomwe imasungidwa ndi kuonekera. Tchulani gawo lililonse ndi fayilo ndi function.',
+          title: 'Tsatirani kuyenda kwa data'
+        },
+        'quiz-me': {
+          body: 'Ndifunseni mafunso pa [topic] asanu omwe akupita kukula, kenako fotokozani omwe ndalephera kuyankha.',
+          title: 'Ndifunseni'
+        },
+        'reading-list': {
+          body: 'Ndipatseni mndandanda wa zolemba zazifupi pa [topic]: zoyamba zikhale izinsinsi, ndipo pa imodzi imodzi fotokozani zomwe imayankha ndi zomwe sikutankha.',
+          title: 'Konzani mndandanda wa zolemba'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] ndipo tchulani zinthu zitatu zomwe zikudya zambiri ndi manambala. Musasinthe chilichonse mpaka kuyerekeza kudzachitidwanso.',
+          title: 'Profile hot path'
+        },
+        'reduce-tokens': {
+          body: 'Chepetsani mtengo wa token wa [prompt or request] ndi haphu popanda kutaya zigawo zomwe zimasintha yankho. Onetsani zomwe zinali poyamba ndi zomwe zakhala.',
+          title: 'Chepetsani mtengo wa token'
+        },
+        'cache-plan': {
+          body: 'Konzani cache ya [call]: key, kuchotsa kukhala wovomerezeka, chiopsezo cha zinthu zakale ndiponso yerezo lomwe limaproveza kuti kulemba zinthu zakale sikutheka.',
+          title: 'Onjezera cache'
+        },
+        'query-tuning': {
+          body: 'Changuza [query] kukhala ndiyangu komanso wonyezera dongosolo pakati ndi pambere. Ngati dongosolo sichingi, nganu ndiyime.',
+          title: 'Yungula query'
+        },
+        'bundle-size': {
+          body: 'Fotokezani zomwe zopanga [bundle] kukhala ndi [size] muchipukulu, ndiyichulire popanda kusintha kayese. Onetsani kuti [size] yasintha.',
+          title: 'Chekerani bundle'
+        },
+        'set-tone': {
+          body: 'Kuchokera pano yankhani mu [tone, e.g. blunt and short]. Keep code ndi commits mu Chingerezi.',
+          title: 'Panga tone'
+        },
+        'set-format': {
+          body: 'Yankhani ndi zotsatza poyamba, ndiyime ndi mitatu ya zothandiza. Palibe preamble, palibe summary pambire.',
+          title: 'Panga mtundu wa yankho'
+        },
+        'define-boundaries': {
+          body: 'Kumbuka mawu awa a projekitiyi: nthawi zonse [do this], nthawi zonse osati [do that]. Gwiritsani popanda kufunsa.',
+          title: 'Tanani zomwe muyenera ndi zomwe simuyenera'
+        },
+        'remember-context': {
+          body: 'Sungani izi ngati context yol lasting: [fact]. Gwiritsani mu mikuto yotsogira popanda kufunsa.',
+          title: 'Kumbuka context iyi'
+        },
+        'explain-my-style': {
+          body: 'Werengani malembo anga otsala ndi mulandile momwe ndili ndi ntchito mu mitatu ya zopita, ndiyankhieni ndi zomwe muyenera kusintha kuti ndi fit.',
+          title: 'Werengani mtundu wanga'
+        },
+        'release-checklist': {
+          body: 'Lembani checklist ya release ya [version]: zomwe zachekezwa, zomwe zopambana, zomwe zolembedza, ndi chofukwa chobwerera.',
+          title: 'Checklist ya release'
+        },
+        'migration-plan': {
+          body: 'Lembani dongosolo la migration ya [change]: dongosolo la zotsogila, zomwe zina nthawi yaulere, ndi momwe onyezera gawo lililonse.',
+          title: 'Dongosolo la migration'
+        },
+        'test-plan': {
+          body: 'Lembani dongosolo la test ya [feature]: maye omwe ali of importance, test imodzi ya iliyonse, ndi imodzi oyenera kulembela.',
+          title: 'Dongosolo la test'
+        },
+        'risk-register': {
+          body: 'Lengani ngozi za [plan] ndi kutheka, kukhudza, ndi chizindikiro cha earliest chachipa cha iliyonse.',
+          title: 'Rejista ya ngozi'
+        },
+        'rollback-plan': {
+          body: 'Lembani dongosolo la rollback ya [change]: zotsogila zenene zobwerera, data zomwe zimuyenera kusungwa, ndi momwe onyezera kuti rollback yagwira.',
+          title: 'Dongosolo la rollback'
+        },
+        'debug-repro': {
+          body: 'Jenga reproduction yoyambwa kwambiri ya [bug] ndipo onyesani kuti imangwa. Kusintha kulibe panzati reproduction ikakhala ndiye yodalikira.',
+          title: 'Jenga reproduction'
+        },
+        'read-stacktrace': {
+          body: 'Werenga stack trace iyi, ndiye frame yoyamba yomwe ndizathu, ndipo ndiye kuti code inali mu state wanji nthawi imeneyo.',
+          title: 'Werenga stack trace'
+        },
+        'flaky-test': {
+          body: 'Pezesani chifukwa [test] imakhala osintha: ndiye nthawi, state yogawana kapena environment? Raportani uthumber, ndipo kuthetsa chifukwa.',
+          title: 'Bweretsa test yosintha'
+        },
+        'env-diff': {
+          body: 'Thoanani environment pomwe [thing] imagwira ndiye pomwe imangwa: versions, paths, env vars, permissions.',
+          title: 'Thoanani environments'
+        },
+        'recover-state': {
+          body: 'State iyi yonseka: [symptom]. Pézani zomwe zake zopanda, panga backup yake, ndipo kukonza pangwa pangwa limodzi lomwe lino.',
+          title: 'Bweretsa state yonseka'
+        }
+      }
+    }
   },
   statusStack: {
     coding: {
@@ -3150,7 +3440,7 @@ Leeka okuba kwagalala okuleka ${mode} nga bwe kiri.`,
     skillCommandsAvailable: count => `Malamulo a luso ${count} alipo.`,
     warningLine: message => `chenjezo: ${message}`,
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} pa gawoli`,
-    yoloTitle: 'YOLO',
+    yoloTitle: 'Ukhala ndi moyo kamodzi',
     profileStatus: current =>
       `Mbiri: ${current}. Gwiritsani ntchito /profile <dzina> kapena chosankhira cha "Gawo latsopano" kuti muyambe kucheza mu mbiri ina.`,
     noProfileNamed: (target, available) => `Palibe mbiri yotchedwa "${target}". Zomwe zilipo: ${available}`,

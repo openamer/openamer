@@ -2221,7 +2221,297 @@ I k'a kura n'i b'a fɛ k'a sigi ${mode} default na.`,
     snippetsTitle: 'Cikan fitiniw',
     snippetsDesc: 'A daminɛcikan dɔ sugandi ka a don sɛbɛnɛyɔrɔ la.',
     dropFiles: 'A dosiyew bila yan ka u nɔrɔ',
-    dropSession: 'A bila yan ka nin baro siri'
+    dropSession: 'A bila yan ka nin baro siri',
+    promptLab: {
+      title: 'Baara promptu',
+      description: 'Ɲini, kɛnɛw kɔnɔ, walima wɛnɛ promptu dɔɔn mara.',
+      searchPlaceholder: 'Promptu Ɲini',
+      saved: 'Promptu dɔɔn',
+      savedEmpty: 'Promptu dɔɔn fɔrɔntɔ yɛrɛ',
+      topicsTitle: 'Kɛnɛw',
+      showLess: 'A yɛrɛ cɔnɔ fɔlɔ',
+      showMore: 'A yɛrɛ dɔɔ fɔlɔ',
+      filterAll: 'Bɛɛ',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Nɔn',
+      empty: 'Promptu si fɛn ni',
+      emptyHint: 'Kɛnɛ wɛrɛ ta wulilen walima Ɲini dɔɔn bɔ.',
+      newPrompt: 'Promptu wɛrɛ',
+      newPromptTitle: 'Ɲɔgɔma',
+      newPromptBody: 'Promptu cɛmɛnti [placeholders] fara',
+      savePrompt: 'Promptu mara',
+      cancelPrompt: 'A bɔ',
+      bookmark: 'Promptu sɛmɛntɛ',
+      unsavePrompt: 'Sɛmɛntɛ bɔ',
+      removePrompt: 'Promptu bɔ',
+      suggestedByCore: 'OpenAmer bɛn na sɔgɔma',
+      createdByYou: 'I ni dɔɔn',
+      insertHint: 'Promptu kan bɛn na, a kɛnɛna kompozitɔri la.',
+      topics: {
+        analyze: 'Sɛnɛkɛ',
+        ask: 'Nyinyë',
+        assist: 'Démé',
+        followUp: 'Sôrô-kuma',
+        code: 'Kôdi',
+        create: 'Yɛlɛma',
+        edit: 'Waari',
+        learn: 'Yaniman',
+        optimize: 'Yɛlɛman',
+        personalize: 'Sigi-kuma',
+        prepare: 'Sabu',
+        troubleshoot: 'Kunu-yɛlɛma'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'AI dɛmɛn kuman ni kuman-kuman taga [purpose] kan: fanga, kunu-yɛlɛma, ani munu bɛ se ka kɛ kuman-kuman taga k’a sôrô.',
+          title: 'AI ni kuman-kuman taga kuman'
+        },
+        'compare-options': {
+          body: '[Option A] ni [Option B] fanga ni kunu-yɛlɛma taga [project] kan, o k’a sôrô munu bɛ kɛ ka sôrô ni sabu.',
+          title: 'Option A ni B kuman'
+        },
+        'compare-history': {
+          body: '[projects or approaches] kuman taga [time range] kan ani yɛlɛma munu bɛ se ka kɛ kuman-kuman taga.',
+          title: 'Sabu-kuman taga'
+        },
+        'summarize-differences': {
+          body: '[tool 1] ni [tool 2] kuman taga [use case] kan tabulon na: fanga, sôrô, kuman, kunu-yɛlɛma.',
+          title: 'Tool kuman taga'
+        },
+        'root-cause': {
+          body: '[symptom] kuman ani sabu ni kunu-yɛlɛma taga. K’a sôrô munu bɛ se ka kɛ kuman-kuman taga.',
+          title: 'Sabu ni symptom kuman'
+        },
+        'measure-claim': {
+          body: 'N kuman ye [claim] ye. Sôrô munu bɛ se ka k’a sôrô, o k’a sôrô ani k’a kuman.',
+          title: 'Kuman taga sôrô-kuman na'
+        },
+        'clarify-scope': {
+          body: 'Sabu [task] k’a sôrô, nyinyë n ye kuman nuu (5) munu bɛ se ka yɛlɛma k’a sôrô.',
+          title: 'Kuman sôrô sôrô-kuman sôrô'
+        },
+        'challenge-assumptions': {
+          body: 'List every assumption this plan makes about [area]. Mark which ones are verified and which are guesses.',
+          title: 'Expose hidden assumptions'
+        },
+        'whats-missing': {
+          body: 'What is missing here to call [goal] done? Name gaps in evidence, tests, docs and error handling separately.',
+          title: 'What is still missing'
+        },
+        'decision-record': {
+          body: 'Write a short decision record for [decision]: context, options considered, choice, consequences, and what would reverse it.',
+          title: 'Write a decision record'
+        },
+        'second-opinion': {
+          body: 'Act as a skeptical reviewer of [plan or code]. Where would you bet it breaks first, and what is the cheapest guard against that?',
+          title: 'Get a second opinion'
+        },
+        'plan-my-day': {
+          body: 'Sort the open work in this project by impact and pick the three things I should do today, with the reason for each.',
+          title: 'Plan my day'
+        },
+        'summarize-thread': {
+          body: 'Summarize this conversation: decisions made, open questions, and what happens next. Keep it under 150 words.',
+          title: 'Summarize this thread'
+        },
+        'draft-reply': {
+          body: 'Draft a reply to [message] in my voice: short, factual, no filler. Name the one thing I still need from them.',
+          title: 'Draft a reply'
+        },
+        checklist: {
+          body: 'Turn [goal] into an ordered checklist with a verification step per item, so nothing can be marked done without evidence.',
+          title: 'Turn this into a checklist'
+        },
+        'meeting-notes': {
+          body: 'Turn these notes into action items with owner and next step, then list what is still undecided.',
+          title: 'Notes into actions'
+        },
+        'resume-work': {
+          body: 'Read the current state of this project and tell me exactly where we stopped, what is verified, and the single next step.',
+          title: 'Resume where we stopped'
+        },
+        'find-open-todos': {
+          body: 'Search this project for TODO, FIXME and half-finished code paths, then rank them by risk if left alone.',
+          title: 'Find open ends'
+        },
+        'recap-session': {
+          body: 'Recap the last session on [topic]: what changed on disk, what was only claimed, and what still needs proof.',
+          title: 'Recap the last session'
+        },
+        'catch-up-changes': {
+          body: 'Show me what changed in this repo since [date or commit] and separate behaviour changes from refactors and formatting.',
+          title: 'Yiriwa nyininyala'
+        },
+        'restore-context': {
+          body: "Ben n'ka contextu fura [task] ma repo ani notes kuma: mun be kɛ, cogo di ka a taga, ani minnu be kɛ k'a kaba.",
+          title: 'Contextu fura'
+        },
+        'code-review': {
+          body: "Yiriwa nyininyala k'a kura k'a kura k'a kura: minnu be kɛ, minnu t'a la, ani tests minnu t'a la. I bɛnna k'a fɔ cogo di, file ani line ma.",
+          title: 'Code review'
+        },
+        'implementation-plan': {
+          body: "Implementation plan kura k'a kura k'a kura sani k'a kɛ: files, yiriwa cogo, risks, ani cogo di ka k'a kura.",
+          title: 'Implementation plan'
+        },
+        'explain-this': {
+          body: "I fɔ cogo di ka mun kɛ ani i yila key files ma: entry point, data flow, ani minnu t'a kura.",
+          title: 'Code innu fɔ'
+        },
+        'write-tests': {
+          body: "Tests minnu t'a la kura, n'a fana be kɛ sani k'a fura. I kɛ a ani i yila output ma.",
+          title: "Tests minnu t'a la kura"
+        },
+        'find-bug': {
+          body: "I yila minnu be [symptom] kɛ. I kura hypothesis kelen kelen, i fura a, ani o kuma k'a kura.",
+          title: 'Bug yila'
+        },
+        'tighten-diff': {
+          body: "Yiriwa nyininyala k'a kura k'a kura k'a kura k'a kura. I fɔ minnu i bɛ bɔ ani cogo di.",
+          title: "Diff kura k'a kura"
+        },
+        'scaffold-feature': {
+          body: 'Scaffold [feature] end to end: data model, entry point, tests ani docs. I fɔ file kelen kelen minnu i bɛ kura.',
+          title: 'Feature scaffold kura'
+        },
+        'write-readme': {
+          body: 'README kura project in ma: mun be kɛ, cogo di ka a kɛ, cogo di ka a fura, ani limits minnu be.',
+          title: 'README kura'
+        },
+        'api-endpoint': {
+          body: 'Endpoint kura [resource] ma: route, validation, error cases ani test kelen kelen. I kura patterns minnu be.',
+          title: 'Endpoint kura'
+        },
+        'ui-component': {
+          body: 'Build [component] primitives minnu be: states loading, empty, error ani full, ani keyboard access.',
+          title: 'UI component build kura'
+        },
+        'sample-data': {
+          body: 'Sample data kura [entity] ma: 20 rows minnu be edge cases yila minnu UI bɛ fura.',
+          title: 'Sample data kura'
+        },
+        'rename-across': {
+          body: "Banyi [old name] k'a kɛ [new name] ye yen fana a bɛ, tests, docs k'a kɛ config ma. A ɲumanya dɔn sate a banyi.",
+          title: 'Banyi kɔrɔmakan bɛɛ la'
+        },
+        'extract-function': {
+          body: "Jɛ [block] k'a kɛ function sumaya ye test ma. A kuma kɛnɛya k'a fɔ mun na sumaya nin ka ɲuman",
+          title: 'Extract function'
+        },
+        'migrate-api': {
+          body: "Yɛlɛma [call site] ka kɛ [new API] ye. A fɔ mun na a kɛra kuman, k'a kɛ test ma",
+          title: 'Yɛlɛma API kura kan'
+        },
+        'update-deps': {
+          body: "Update [dependency] ka kɛ version kura ye, a kɛ checks, k'a fɔ mun na a kɛra kuman",
+          title: 'Update dependencies'
+        },
+        'format-pass': {
+          body: "Kɛ formatter [path] kan k'a kɛ commit kelen ye. A dɔn ko formatting dɔn don",
+          title: 'Formatter-only pass'
+        },
+        'tour-codebase': {
+          body: "N'a dɔn k'a fɔ mun na codebase in bɛ kɛ: file duuta (5) min bɛ a dɔn, a kɛ a kɛnɛya la, sentence kelen kelen",
+          title: 'Tour the codebase'
+        },
+        'teach-concept': {
+          body: "N'a dɔn [concept] kan, k'a kɛ [related thing] kɔfɛ, example kelen na k'a fɔ mun na a bɛ kɛ",
+          title: 'Teach me the concept'
+        },
+        'trace-dataflow': {
+          body: "A dɔn [value] k'a fɔ mun na a bɛ bɔ, yɛrɛ k'a fɔ mun na a bɛ kɛ. A fɔ file k'a fɔ function",
+          title: 'Trace the data flow'
+        },
+        'quiz-me': {
+          body: "N'a kɛ quiz [topic] kan, question duuta (5) min bɛ kɛ kuman, k'a fɔ mun na n'ma",
+          title: 'Quiz me'
+        },
+        'reading-list': {
+          body: "N'a fɔ reading list [topic] kan: primary sources dɔn, k'a fɔ mun na a bɛ fɔ",
+          title: 'Curate a reading list'
+        },
+        'profile-hotpath': {
+          body: "Profile [path or function] k'a fɔ top three costs. A kɛ mɔgɔ k'a dɔn k'a fɔ mun na a bɛ kɛ",
+          title: 'Profile the hot path'
+        },
+        'reduce-tokens': {
+          body: "Kɛ [prompt or request] token cost k'a kɛ a kuman ye, nka a kuman k'a fɔ. A dɔn sate a banyi",
+          title: 'Reduce token cost'
+        },
+        'cache-plan': {
+          body: "Design cache [call]: key, invalidation, staleness risk k'a fɔ test min bɛ a dɔn",
+          title: 'Add a cache'
+        },
+        'query-tuning': {
+          body: 'Make [query] faster and show the plan before and after. If the plan does not change, say so and stop.',
+          title: 'Tune the query'
+        },
+        'bundle-size': {
+          body: 'Explain what made [bundle] grow by [size] and remove it without changing behaviour. Prove the size difference.',
+          title: 'Shrink the bundle'
+        },
+        'set-tone': {
+          body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
+          title: 'Set the tone'
+        },
+        'set-format': {
+          body: 'Answer with the result first, then at most three supporting lines. No preamble, no summary at the end.',
+          title: 'Set the answer format'
+        },
+        'define-boundaries': {
+          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
+          title: 'Define do and do not'
+        },
+        'remember-context': {
+          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
+          title: 'Remember this context'
+        },
+        'explain-my-style': {
+          body: 'Read my last messages and describe my working style in five points, then tell me what you should change to fit it.',
+          title: 'Read my style'
+        },
+        'release-checklist': {
+          body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
+          title: 'Release checklist'
+        },
+        'migration-plan': {
+          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
+          title: 'Migration plan'
+        },
+        'test-plan': {
+          body: 'Write the test plan for [feature]: the cases that matter, one test each, and which one you would write first.',
+          title: 'Test plan'
+        },
+        'risk-register': {
+          body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
+          title: 'Risk register'
+        },
+        'rollback-plan': {
+          body: 'Write the rollback plan for [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
+          title: 'Rollback plan'
+        },
+        'debug-repro': {
+          body: 'Kɛ [bug] minnu ka kuman kuman kɛ, ani sumunu ko a tɛ kɛ. Tɛ kɛnɛya kɛ sisan k’a sɔrɔ ko repro in ka bɛn.',
+          title: 'Kɛ repro in'
+        },
+        'read-stacktrace': {
+          body: 'Xanu stack trace in, hakili kɛ k’a sɔrɔ frame dɔrɔn min bɛ an na, ani hakili kɛ k’a sɔrɔ ko code in bɛ mun na sisan.',
+          title: 'Xanu stack trace in'
+        },
+        'flaky-test': {
+          body: 'A sɔrɔ mun na [test] in tɛ bɛn: timing don, shared state don, walima environment don? A fɔ, ani k’a kɛnɛya.',
+          title: 'Kɛnɛya test min tɛ bɛn'
+        },
+        'env-diff': {
+          body: 'Compare environment min na [thing] bɛ kɛ, ani environment min na a tɛ kɛ: versions, paths, env vars, permissions.',
+          title: 'Compare environments'
+        },
+        'recover-state': {
+          body: 'State in bɛ kɛnɛya tɛ: [symptom]. A sɔrɔ mun na ka bɛn, a kɛ backup, ani k’a kɛnɛya dɔrɔn dɔrɔn.',
+          title: 'Kɛnɛya state min bɛ kɛnɛya tɛ'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Ajanw',

@@ -2246,7 +2246,297 @@ Los dit leeg om die ${mode}-standaard te behou.`,
     attachments: count => `${count} aanhegsel${count === 1 ? '' : 's'}`,
     previewLabel: label => `Voorbeskou ${label}`,
     couldNotPreview: label => `Kon nie ${label} voorskou nie`,
-    removeAttachment: label => `Verwyder ${label}`
+    removeAttachment: label => `Verwyder ${label}`,
+    promptLab: {
+      title: 'Promplab',
+      description: 'Soek, blaai volgens onderwerp of stoor jou eie prompts.',
+      searchPlaceholder: 'Vind prompts',
+      saved: 'Gestoorde prompts',
+      savedEmpty: 'Nog geen gestoorde prompts nie',
+      topicsTitle: 'Onderwerpe',
+      showLess: 'Wys minder',
+      showMore: 'Wys meer',
+      filterAll: 'Alles',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Myne',
+      empty: 'Geen ooreenstemmende prompt nie',
+      emptyHint: "Kies 'n ander onderwerp of wis die soektog.",
+      newPrompt: 'Nuwe prompt',
+      newPromptTitle: 'Titel',
+      newPromptBody: 'Promptteks met [plekhouers]',
+      savePrompt: 'Stoor prompt',
+      cancelPrompt: 'Kanselleer',
+      bookmark: 'Boekmerk prompt',
+      unsavePrompt: 'Verwyder boekmerk',
+      removePrompt: 'Skrap prompt',
+      suggestedByCore: 'Voorgestel deur OpenAmer',
+      createdByYou: 'Deur jou geskep',
+      insertHint: "op 'n prompt voeg dit by die samesteller in",
+      topics: {
+        analyze: 'Ontleed',
+        ask: 'Vra',
+        assist: 'Bystaan',
+        followUp: 'Opvolg',
+        code: 'Kode',
+        create: 'Skep',
+        edit: 'Wysig',
+        learn: 'Leer',
+        optimize: 'Optimaliseer',
+        personalize: 'Personaliseer',
+        prepare: 'Voorberei',
+        troubleshoot: 'Foutspoor'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Vergelyk AI-gesteunde analise met handmatige analise vir [purpose]: sterkpunte, blindekolle, en watter metode wen in watter geval.',
+          title: 'Vergelyk AI met handmatige analise'
+        },
+        'compare-options': {
+          body: 'Lys die voor- en nadele van [Option A] en [Option B] vir [project] teen dieselfde kriteria, en beveel dan een aan met die rede.',
+          title: 'Weeg opsies A en B'
+        },
+        'compare-history': {
+          body: 'Vergelyk hoe [projects or approaches] oor [time range] presteer het en haal die lesse uit wat steeds geld.',
+          title: 'Vergelyk vorige prestasie'
+        },
+        'summarize-differences': {
+          body: "Som die belangrikste verskille tussen [tool 1] en [tool 2] vir [use case] op in 'n tabel: vermoë, koste, inspanning, risiko.",
+          title: 'Som gereedskapverskille op'
+        },
+        'root-cause': {
+          body: 'Ontleed [symptom] en skei die grondoorsaak van die newe-effek. Noem vir elke hipotese die toets wat dit sou weerlê.',
+          title: 'Skei oorsaak van simptoom'
+        },
+        'measure-claim': {
+          body: 'My bewering is [claim]. Definieer die presiese meting wat dit sou bewys of weerlê, voer dit dan uit en rapporteer die getal.',
+          title: "Verander 'n bewering in 'n meting"
+        },
+        'clarify-scope': {
+          body: 'Voordat jy [task] implementeer, vra my die vyf vrae waarvan die antwoorde die ontwerp die meeste sou verander.',
+          title: 'Maak duidelik voor jy bou'
+        },
+        'challenge-assumptions': {
+          body: 'Lys elke aanname wat hierdie plan oor [area] maak. Merk watter geverifieer is en watter vermoedens is.',
+          title: 'Ontbloot verborge aannames'
+        },
+        'whats-missing': {
+          body: 'Wat ontbreek hier om [goal] as voltooid te beskou? Noem leemtes in bewyse, toetse, dokumentasie en fouthantering afsonderlik.',
+          title: 'Wat ontbreek nog'
+        },
+        'decision-record': {
+          body: "Skryf 'n kort besluitverslag vir [decision]: konteks, oorweegde opsies, keuse, gevolge, en wat dit sou omkeer.",
+          title: "Skryf 'n besluitverslag"
+        },
+        'second-opinion': {
+          body: "Tree op as 'n skeptiese resensent van [plan or code]. Waar sou jy wed dat dit eerste sal breek, en wat is die goedkoopste beskerming daarteen?",
+          title: "Kry 'n tweede mening"
+        },
+        'plan-my-day': {
+          body: 'Sorteer die oop werk in hierdie projek volgens impak en kies die drie dinge wat ek vandag moet doen, met die rede vir elkeen.',
+          title: 'Beplan my dag'
+        },
+        'summarize-thread': {
+          body: 'Som hierdie gesprek op: besluite wat geneem is, oop vrae, en wat volgende gebeur. Hou dit onder 150 woorde.',
+          title: 'Som hierdie draad op'
+        },
+        'draft-reply': {
+          body: "Stel 'n antwoord aan [message] in my eie stem op: kort, feitelik, geen vulsel nie. Noem die een ding wat ek nog van hulle nodig het.",
+          title: "Stel 'n antwoord op"
+        },
+        checklist: {
+          body: "Verander [goal] in 'n geordende kontrolelys met 'n verifikasiestap per item, sodat niks as voltooi gemerk kan word sonder bewyse nie.",
+          title: "Verander dit in 'n kontrolelys"
+        },
+        'meeting-notes': {
+          body: 'Verander hierdie notas in aksiepunte met eienaar en volgende stap, en lys dan wat nog onbeslis is.',
+          title: 'Notas na aksies'
+        },
+        'resume-work': {
+          body: 'Lees die huidige toestand van hierdie projek en vertel my presies waar ons gestop het, wat geverifieer is, en die enkele volgende stap.',
+          title: 'Hervat waar ons gestop het'
+        },
+        'find-open-todos': {
+          body: 'Soek hierdie projek vir TODO, FIXME en halfvoltooide koodpaaie, en rangskik hulle dan volgens risiko as dit alleen gelaat word.',
+          title: 'Vind los ente'
+        },
+        'recap-session': {
+          body: 'Vat die laaste sessie oor [topic] saam: wat op skyf verander het, wat net beweer is, en wat nog bewys nodig het.',
+          title: 'Vat die laaste sessie saam'
+        },
+        'catch-up-changes': {
+          body: 'Wys my wat in hierdie repo verander het sedert [date or commit] en skei gedragsveranderinge van refaktoriserings en formatering.',
+          title: 'Bly op hoogte van veranderinge'
+        },
+        'restore-context': {
+          body: 'Herbou my konteks vir [task] uit die repo en die notas: wat dit doen, hoe dit getoets word, en waar dit gewoonlik breek.',
+          title: 'Herstel my konteks'
+        },
+        'code-review': {
+          body: 'Hersien die huidige verandering vir regressies, weggevalle randgevalle en ontbrekende toetse. Rapporteer bevindinge volgens erns, met die lêer en reël.',
+          title: 'Kode-hersiening'
+        },
+        'implementation-plan': {
+          body: "Skryf 'n kort implementeringsplan voordat jy aan kode raak: lêers, volgorde van veranderinge, risiko's, en hoe elke stap geverifieer word.",
+          title: 'Implementeringsplan'
+        },
+        'explain-this': {
+          body: 'Verduidelik hoe dit werk en wys my na die sleutellêers: intreepunt, datavloei, en die nie-voor-die-hand-liggende deel.',
+          title: 'Verduidelik hierdie kode'
+        },
+        'write-tests': {
+          body: 'Skryf die toetse wat hierdie verandering kort, insluitend een wat voor die regstelling misluk. Voer hulle uit en wys die uitset.',
+          title: 'Skryf die ontbrekende toetse'
+        },
+        'find-bug': {
+          body: "Vind waarom [symptom] gebeur. Vorm een hipotese op 'n slag, bewys of weerlê dit met 'n meting, en verander eers daarna kode.",
+          title: 'Vind die fout'
+        },
+        'tighten-diff': {
+          body: 'Verklein hierdie verandering tot die kleinste diff wat die probleem oplos. Lys wat jy sou weglaat en hoekom.',
+          title: 'Hou die diff klein'
+        },
+        'scaffold-feature': {
+          body: 'Skep [feature] van begin tot einde: datamodel, intreepunt, toetse en dokumentasie. Noem elke lêer wat jy skep.',
+          title: "Skep 'n kenmerk"
+        },
+        'write-readme': {
+          body: "Skryf 'n README vir hierdie projek: wat dit doen, hoe om dit te hardloop, hoe om te verifieer dat dit werk, en die bekende beperkings.",
+          title: 'Skryf die README'
+        },
+        'api-endpoint': {
+          body: "Voeg 'n eindpunt vir [resource] by: roete, validering, foutgevalle en 'n toets per geval. Volg die bestaande patrone.",
+          title: "Voeg 'n eindpunt by"
+        },
+        'ui-component': {
+          body: 'Bou [component] met die bestaande primitiewe: toestande vir laai, leeg, fout en vol, plus sleutelbordtoegang.',
+          title: "Bou 'n UI-komponent"
+        },
+        'sample-data': {
+          body: 'Genereer realistiese voorbeelddata vir [entity]: 20 rye wat die randgevalle blootlê wat die UI moet oorleef.',
+          title: 'Genereer voorbeelddata'
+        },
+        'rename-across': {
+          body: 'Hernoem [old name] na [new name] waar dit ook gebruik word, insluitend toetse, dokumentasie en konfigurasie. Wys die lys voordat jy wysig.',
+          title: 'Hernoem deur die hele kodebasis'
+        },
+        'extract-function': {
+          body: "Onttrek [block] na 'n benoemde funksie met 'n toets. Hou gedrag identies en sê waarom die naam reg is.",
+          title: "Onttrek 'n funksie"
+        },
+        'migrate-api': {
+          body: "Migreer [call site] na [new API]. Lys elke gedragsverskil en dek elkeen met 'n toets.",
+          title: 'Migreer na die nuwe API'
+        },
+        'update-deps': {
+          body: 'Dateer [dependency] op na die nuutste versoenbare weergawe, voer die kontroles uit, en rapporteer wat gebreek het met die diff wat dit reggemaak het.',
+          title: 'Dateer afhanklikhede op'
+        },
+        'format-pass': {
+          body: "Voer die formateerder uit op [path] as 'n aparte commit sodat die volgende werklike verandering leesbaar is. Bewys dat die diff slegs formatering is.",
+          title: 'Slegs-formatering-deurloop'
+        },
+        'tour-codebase': {
+          body: "Gee my 'n leestoer van hierdie kodebasis: die vyf lêers wat die meeste daarvan verduidelik, in die regte volgorde, met een sin per een.",
+          title: 'Toer die kodebasis'
+        },
+        'teach-concept': {
+          body: 'Leer vir my [concept] begin vanaf wat ek reeds van [related thing] weet, met een uitgewerkte voorbeeld en een slaggie.',
+          title: 'Leer vir my die konsep'
+        },
+        'trace-dataflow': {
+          body: 'Volg [value] vanaf waar dit die stelsel binnekom tot waar dit gestoor en weergegee word. Noem elke sprong met lêer en funksie.',
+          title: 'Volg die datavloei'
+        },
+        'quiz-me': {
+          body: 'Vra vir my vyf vrae oor [topic] wat altyd moeiliker word, en verduidelik dan dié wat ek mis.',
+          title: 'Vra vir my'
+        },
+        'reading-list': {
+          body: "Gee my 'n kort leeslys oor [topic]: primêre bronne eerste, en vir elke bron wat dit beantwoord en wat dit nie beantwoord nie.",
+          title: "Kurater 'n leeslys"
+        },
+        'profile-hotpath': {
+          body: 'Profiel [path or function] en noem die top drie koste met syfers. Verander niks voordat die meting herhaal is nie.',
+          title: 'Profiel die warm pad'
+        },
+        'reduce-tokens': {
+          body: 'Halveer die tokenkoste van [prompt or request] sonder om die dele wat die antwoord verander te verloor. Wys die voor en na.',
+          title: 'Verminder tokenkoste'
+        },
+        'cache-plan': {
+          body: "Ontwerp die geheuekas vir [call]: sleutel, ongeldigmaking, verouderingsrisiko en die toets wat bewys dat 'n verouderde lees nie kan gebeur nie.",
+          title: "Voeg 'n cache by"
+        },
+        'query-tuning': {
+          body: 'Maak [query] vinniger en wys die plan voor en na. As die plan nie verander nie, sê so en stop.',
+          title: 'Optimaliseer die navraag'
+        },
+        'bundle-size': {
+          body: 'Verduidelik wat [bundle] met [size] laat groei en verwyder dit sonder om gedrag te verander. Bewys die grootteverskil.',
+          title: 'Verklein die bondel'
+        },
+        'set-tone': {
+          body: 'Antwoord vanaf nou in [tone, e.g. blunt and short]. Hou kode en commits in Engels.',
+          title: 'Stel die toon vas'
+        },
+        'set-format': {
+          body: 'Antwoord eers met die resultaat, dan hoogstens drie ondersteunende reëls. Geen inleiding, geen opsomming aan die einde.',
+          title: 'Stel die antwoordformaat vas'
+        },
+        'define-boundaries': {
+          body: 'Onthou hierdie reëls vir hierdie projek: altyd [do this], nooit [do that]. Pas dit toe sonder om weer te vra.',
+          title: 'Definieer doen en nie doen nie'
+        },
+        'remember-context': {
+          body: 'Bewaar dit as duursame konteks: [fact]. Gebruik dit in toekomstige sessies sonder om te vra.',
+          title: 'Onthou hierdie konteks'
+        },
+        'explain-my-style': {
+          body: 'Lees my laaste boodskappe en beskryf my werkstyl in vyf punte, en sê dan vir my wat jy moet verander om by my styl te pas.',
+          title: 'Lees my styl'
+        },
+        'release-checklist': {
+          body: 'Skryf die vrystellingslys vir [version]: wat is geverifieer, wat word verskep, wat word aangekondig, en die terugrol-trigger.',
+          title: 'Vrystellingslys'
+        },
+        'migration-plan': {
+          body: 'Skryf die migrasieplan vir [change]: volgorde van stappe, wat tweemaal veilig loop, en hoe om elke stadium te verifieer.',
+          title: 'Migrasieplan'
+        },
+        'test-plan': {
+          body: 'Skryf die toetsplan vir [feature]: die gevalle wat saak maak, een toets elk, en watter een jy eerste sou skryf.',
+          title: 'Toetsplan'
+        },
+        'risk-register': {
+          body: "Lys die risiko's van [plan] met waarskynlikheid, impak en die goedkoopste vroeë sein vir elk.",
+          title: 'Risikoregister'
+        },
+        'rollback-plan': {
+          body: 'Skryf die terugrolplan vir [change]: presiese stappe terug, watter data behou moet word, en hoe om te bewys dat die terugrol gewerk het.',
+          title: 'Terugrolplan'
+        },
+        'debug-repro': {
+          body: 'Bou die kleinste reproduksie van [bug] en wys dat dit faal. Geen regstelling voordat die repro betroubaar is nie.',
+          title: "Bou 'n reproduksie"
+        },
+        'read-stacktrace': {
+          body: 'Lees hierdie stapelspoor, noem die eerste raam wat aan ons behoort, en sê in watter toestand die kode op daardie punt was.',
+          title: 'Lees die stapelspoor'
+        },
+        'flaky-test': {
+          body: 'Vind uit hoekom [test] wisselvallig is: is dit tydsberekening, gedeelde toestand of die omgewing? Rapporteer die bewyse en regstel dan die oorsaak.',
+          title: "Tem 'n wisselvallige toets"
+        },
+        'env-diff': {
+          body: 'Vergelyk die omgewing waar [thing] werk met dié waar dit faal: weergawes, paaie, omgewingsveranderlikes, toestemmings.',
+          title: 'Vergelyk omgewings'
+        },
+        'recover-state': {
+          body: "Hierdie toestand is stukkend: [symptom]. Bepaal wat nog ongeskonde is, maak 'n rugsteun, en herstel dit dan met een verifieerbare stap op 'n slag.",
+          title: "Herstel 'n stukkende toestand"
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Agente',

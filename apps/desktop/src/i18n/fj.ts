@@ -133,7 +133,7 @@ export const fj = defineLocale({
       elevenLabsRejectedKey: 'ElevenLabs e salaga ki na tavutini API (401).',
       gatewayAuthFailed: 'Auta i vakarorogo i tuilevaka — tio ki na API_SERVER_KEY.',
       methodNotAllowed:
-        'Na backend o OpenAmer Desktop e salaga ki na request (405 Method E求得ataleka). Vakataurau na OpenAmer Desktop.',
+        'The desktop backend rejected that request (405 Method Not Allowed). Try restarting OpenAmer Desktop.',
       microphonePermission: 'E salaga na vakataleka o mikrofoni.',
       openaiRejectedApiKey: 'OpenAI e salaga ki na tavutini API.',
       openaiTtsNeedsKey: 'OpenAI TTS e needi na VOICE_TOOLS_OPENAI_KEY na OPENAI_API_KEY.',
@@ -680,7 +680,7 @@ export const fj = defineLocale({
       sshTrustHint: 'Na ki noni na ki ni te host e trust ka pin — na gaga e mua na vakalutu.',
       sshHostTitle: 'Srua',
       sshHostDesc: '`user@host`, se na irini Host mai na `~/.ssh/config`.',
-      sshHostPick: '选择 e srua…',
+      sshHostPick: 'Select a host…',
       sshHostPickTitle: 'Hosita',
       sshHostPickDesc: 'E ia na hosita aliasi mai `~/.ssh/config`, na Toa mo vakatauraga e kina.',
       sshHostCustom: 'Toa (vakatauraga)…',
@@ -818,7 +818,7 @@ export const fj = defineLocale({
     model: {
       loading: 'E loa na konfigurasi ni modeli...',
       appliesDesc:
-        'E a tau vakawai na seshen vaovau. Vakayaua na fakachoose ni modeli e lalai na fakawai o koe o vakavaitokani na chat e t机箱.',
+        'Applies to new sessions. Use the model picker in the composer to hot-swap the active chat.',
       provider: 'Kamuniaga',
       model: 'Tauka',
       applying: 'E lolotu...',
@@ -894,7 +894,7 @@ export const fj = defineLocale({
       loading: 'E loloi na provider...',
       connectAccount: 'Soro na account',
       haveApiKey: 'E ia na API key se?',
-      intro: 'Cusi na subscription — tina API key o sa拷贝. `OpenAmer` e vakayamicina na browser sign-in mo na o app.',
+      intro: 'Sign in with a subscription — no API key to copy. OpenAmer runs the browser sign-in for you, right here in the app.',
       connected: 'I soro',
       collapse: 'Cudra',
       connectAnother: 'Soro na provider tale',
@@ -1531,7 +1531,7 @@ export const fj = defineLocale({
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Vavaka ni oni i home',
-        help: 'Vavaka ni oni i home e lomau ki na logi na k台的.'
+        help: 'Display name for the home channel in logs and status output.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Vakalevu cei grog a iMessage',
@@ -1555,7 +1555,7 @@ export const fj = defineLocale({
       },
       SLACK_BOT_TOKEN: {
         label: 'Token ni bot ni Slack',
-        help: 'Vakayaga na token ni bot mai na OAuth & Permissions ni muri ni安装 na Slack app.',
+        help: 'Use the bot token from OAuth & Permissions after installing your Slack app.',
         placeholder: 'Makena na token ni bot ni Slack'
       },
       SLACK_APP_TOKEN: {
@@ -2048,7 +2048,7 @@ Biutaka ga me tiko na ${mode} default.`,
       renamed: 'I su ni vakacake',
       renameFailed: 'I otri na su ni vakacake',
       renameTitle: 'Vakacake na karo',
-      renameDesc: 'Vakacake na 聊天 e dui na yoron. E koto lali kae vak-clear.',
+      renameDesc: 'Give this chat a memorable title. Leave empty to clear.',
       untitledPlaceholder: 'Karo e se titi',
       ageNow: 'nisoo',
       actionsFor: title => `Cakacaka me baleti ${title}`,
@@ -2214,7 +2214,297 @@ Biutaka ga me tiko na ${mode} default.`,
     attachments: count => `${count} ivakabiri${count === 1 ? '' : 's'}`,
     previewLabel: label => `Raica taumada ${label}`,
     couldNotPreview: label => `Sega ni rawa ni raici taumada ${label}`,
-    removeAttachment: label => `Kauta laivi ${label}`
+    removeAttachment: label => `Kauta laivi ${label}`,
+    promptLab: {
+      title: 'Vale ni ivakaroti',
+      description: 'Vakasaqara, raica na veimataqali, se maroroi na ivakaroti nomu.',
+      searchPlaceholder: 'Kunea na ivakaroti',
+      saved: 'Ivakaroti sa maroroi',
+      savedEmpty: 'Sega ni ivakaroti sa maroroi',
+      topicsTitle: 'Veimataqali',
+      showLess: 'Vakaraitaka vakalailai',
+      showMore: 'Vakaraitaka vakalevu',
+      filterAll: 'Kece',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Noqu',
+      empty: 'Sega ni ivakaroti e veiganiti',
+      emptyHint: 'Digitaka e dua tale na veimataqali se vakavacua na vakasaqara.',
+      newPrompt: 'Ivakaroti vou',
+      newPromptTitle: 'Iulutaga',
+      newPromptBody: 'Itukutuku ni ivakaroti kei [veivanua ni veisosomi]',
+      savePrompt: 'Maroroi na ivakaroti',
+      cancelPrompt: 'Vakavacua',
+      bookmark: 'Vakailoga na ivakaroti',
+      unsavePrompt: 'Vakavacua na vakailoga',
+      removePrompt: 'Vakarusa na ivakaroti',
+      suggestedByCore: 'Ivakasala mai vei OpenAmer',
+      createdByYou: 'Buli mai vei iko',
+      insertHint: 'e na dua na ivakaroti e vakacuruma ki na ivolavola',
+      topics: {
+        analyze: 'Vakadikeva',
+        ask: 'Torrutaka',
+        assist: 'Tautaua',
+        followUp: 'Tosega',
+        code: 'Kodo',
+        create: 'Vakarorogo',
+        edit: 'Vakayori',
+        learn: 'Opi',
+        optimize: 'Vakawelawela',
+        personalize: 'Vakatau',
+        prepare: 'Vakama',
+        troubleshoot: 'Vakasaqata'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Vakatautau i vakasaqata vakarorogo vakawase AI mai na vakasaqata vakatawa na [purpose]: na koto vakawinikina, na koto e saqata, na i method e rere ga kina.',
+          title: 'Vakatautau AI mai na vakasaqata vakatawa'
+        },
+        'compare-options': {
+          body: 'Vakasaqata na koto vakawinikina na koto e saqata o [Option A] mai [Option B] na [project] vakayabati na i vakatawa e duadua, ka gadeki na i e tawa na kohia.',
+          title: 'Vakabuka na fili A mai B'
+        },
+        'compare-history': {
+          body: 'Vakatautau na kako o [projects or approaches] na [time range], ka sori na i lesoni e sa raiti.',
+          title: 'Vakatautau na kako o na ga'
+        },
+        'summarize-differences': {
+          body: 'Vakayau na i differensi vakawinikina o [tool 1] mai [tool 2] na [use case] na i tebali: vakasaqata, vakabuka, kato, risk.',
+          title: 'Vakayau na i differensi o na i tool'
+        },
+        'root-cause': {
+          body: 'Vakasaqata [symptom] ka vakabuka na kaukau e vakararama mai na i fakatupuga. Na i hypothesis ta du na i check e vakararama na kaukau.',
+          title: 'Vakabuka na kaukau mai na i fakatupuga'
+        },
+        'measure-claim': {
+          body: 'Na kodoqu o [claim]. Vakadefina na i measurement tafadua e vakarorogo na kaukau, ka vakayori ka vakasaqata na i nombu.',
+          title: 'Vakarorogo na kodoqu ki na i measurement'
+        },
+        'clarify-scope': {
+          body: 'I nao gase vakayori [task], torrutaka mai na i galo lima e na i vakayali e vakabuka na i design.',
+          title: 'Vakamaqoma mudi na i vakarorogo'
+        },
+        'challenge-assumptions': {
+          body: 'Soli vakavulici na veika e vakasamataki tiko ena plan oqo me baleta na [area]. Vakavulici vakacava era sa vakadewavaki ka vakacava era vakatovotovo ga.',
+          title: 'Vakavulici na veika e vakasamataki tiko'
+        },
+        'whats-missing': {
+          body: 'Na cava e yali tikoga me vaka me sa oti na [goal]? Solia vakavulici na veika e yali ena vakode, test, docs kei na error handling.',
+          title: 'Na cava e yali tikoga'
+        },
+        'decision-record': {
+          body: 'Soli vakavulici na rekoda ni veisau me baleta na [decision]: ituvaki, na veisau e vakasamataki, na veisau e vakayagataki, na kena ibalebale, kei na cava e rawa ni vukutaka.',
+          title: 'Soli na rekoda ni veisau'
+        },
+        'second-opinion': {
+          body: 'Vakayagataka na nomu vakasama me vaka na dua e sega ni vakabauta na [plan or code]. Na cava e rawa ni vuna na kena sivi, kei na cava na sala yava me taqomaki kina?',
+          title: 'Kua na dua tale na vakasama'
+        },
+        'plan-my-day': {
+          body: 'Soli vakavulici na cakacaka e sega ni oti ena project oqo ena kena ibalebale ka vakavulici na tolu na ka me cakava eda eda siga, vaka na kena vuna.',
+          title: 'Plan-a na noqu siga'
+        },
+        'summarize-thread': {
+          body: 'Soli vakavulici na veitalanoa oqo: na veisau e sa vakadewavaki, na veitursiga e sega ni sa vakasautaki, kei na cava e rawa ni yaco tuadega. Me vakusa na 150 na vosa.',
+          title: 'Soli vakavulici na veitalanoa oqo'
+        },
+        'draft-reply': {
+          body: 'Soli na vakasama ni sauma me baleta na [message] ena noqu vosa: vakalailai, vakadewavaki, sega ni tiko na vosa vaka-vakatovotovo. Solia na dua na ka e sega ni sa vakaivakarau mai vei ira.',
+          title: 'Soli na vakasama ni sauma'
+        },
+        checklist: {
+          body: 'Vakasautaka na [goal] me vaka na checklist e tiko na kena iyalayala ni vakadewavaki ena veika kece, me kua ni vakavulici me oti me sega na vakode.',
+          title: 'Vakasautaka me vaka na checklist'
+        },
+        'meeting-notes': {
+          body: 'Vakasautaka na notes oqo me vaka na cakacaka e tiko na kena dau-cakacaka kei na ituvaki ni tuadega, sakataposa solia na veika e sega ni vakadewavaki.',
+          title: 'Notes ki na cakacaka'
+        },
+        'resume-work': {
+          body: 'Waqaa na ituvaki ni project oqo ka vakavulici vakadewavaki na vanua eda sa tucake kina, na cava e sa vakadewavaki, kei na dua na ituvaki ni tuadega.',
+          title: 'Kua na vanua eda sa tucake kina'
+        },
+        'find-open-todos': {
+          body: 'Search-a na project oqo me baleta na TODO, FIXME kei na code e sega ni oti, sakataposa vakavulici na kena risk kevaka e vakayali.',
+          title: 'Kua na veika e sega ni oti'
+        },
+        'recap-session': {
+          body: 'Soli vakavulici na session makawa me baleta na [topic]: na cava e veisau ena disk, na cava e vakatovotovo ga, kei na cava e sega ni tiko na vakode.',
+          title: 'Soli vakavulici na session makawa'
+        },
+        'catch-up-changes': {
+          body: 'Vakavulici na veika e veisau ena repo oqo mai na [date or commit] ka vakavulici na veisau ni cakacaka mai na refactors kei na formatting.',
+          title: 'Kau taura na gaussa'
+        },
+        'restore-context': {
+          body: 'Vakadusi na vakarorogo vaku ena [task] mai na repo kei na basisa: na ga e vakayagani, na ga e testi kina, kei na ga e usu mavo.',
+          title: 'Vakadusi na vakarorogo vaku'
+        },
+        'code-review': {
+          body: 'Vakatawa na ga e tudei ena vakayagani vakayaga kei na ga e loloma: na vakayagani vakayaga, na edge case e sa loloma, kei na test e sa tu vakayaga. Vakasa na vakadidigo vakayaga, kei na file kei na laini.',
+          title: 'Vakatawa na code'
+        },
+        'implementation-plan': {
+          body: 'Vakayaga na vakaoti vakayagani e tawa kei na code: na file, na vakarorogo, na vakayali, kei na ga e vakama kina na kooti e soa.',
+          title: 'Vakaoti vakayagani'
+        },
+        'explain-this': {
+          body: 'Vakamacau na ga e vakayagani kina kei na file vakarorogo: na vakasa e vakatokani, na vakayagani data, kei na ga e sa levu.',
+          title: 'Vakamacau na code'
+        },
+        'write-tests': {
+          body: 'Vakayaga na test e sa tu vakayaga ena ga e tudei, kei na e tawa e sa yago kina na ga e sa oti. Vakayaga kei na vakaraita na ga e tudei.',
+          title: 'Vakayaga na test e sa tu vakayaga'
+        },
+        'find-bug': {
+          body: 'Vakasa na ga e vakayagani kina [symptom]. Vakayaga na vakasa e tawa, vakadodo kina na vakarorogo vakayaga, kei na ga e sa oti na code.',
+          title: 'Vakasa na bug'
+        },
+        'tighten-diff': {
+          body: 'Vakadidimo na ga e tudei ki na diff e tiniest e vakayagani na problema. Vakayaga na ga e sa leva kei na ga e vakayagani kina.',
+          title: 'Vakadidimo na diff'
+        },
+        'scaffold-feature': {
+          body: 'Vakayaga [feature] mai na vakasa ki na vakasa: na vakarorogo data, na vakasa e vakatokani, na test kei na base. Vakayaga na file e soa e vakayagani.',
+          title: 'Vakayaga na feature'
+        },
+        'write-readme': {
+          body: 'Vakayaga na README ena vokovoko: na ga e vakayagani, na ga e vakayagani kina, na ga e vakama kina e vakayagani, kei na ga e sa vakatawa.',
+          title: 'Vakayaga na README'
+        },
+        'api-endpoint': {
+          body: 'Vakayaga na endpoint ena [resource]: na route, na vakayali, na ga e yago kina, kei na test e tawa ki na ga e soa. Vakadusi na vakarorogo e tudei.',
+          title: 'Vakayaga na endpoint'
+        },
+        'ui-component': {
+          body: 'Vakayaga [component] mai na vakayagani e tudei: na vakasa e tawa, e tu vakayaga, e yago, kei e tu vakayaga, kei na ga e vakayagani na keyboard.',
+          title: 'Vakayaga na UI component'
+        },
+        'sample-data': {
+          body: 'Vakayaga na data vakarorogo ena [entity]: na laini 20 e vakayagani na edge case e sa tu vakayaga na UI.',
+          title: 'Vakayaga na data vakarorogo'
+        },
+        'rename-across': {
+          body: 'Veisaui [old name] ki [new name] ena veisiga kece e vakayagataki kina, vakaitauvata kei na tests, docs kei na config. Vakalauyala na lisiti ni bera ni veisautaki.',
+          title: 'Veisaui ena codebase taucoko'
+        },
+        'extract-function': {
+          body: 'Vakavulici [block] ki na function e vakataki vakataki kei na test. Me vakaoti ga na kena cakacaka ka vakamacalataka na vuna e dodonu kina na yaca.',
+          title: 'Vakavulici e dua na function'
+        },
+        'migrate-api': {
+          body: 'Veisautaka [call site] ki na [new API]. Sोत्aka na veisauga kece ni cakacaka ka vakavulici vakaitauvata kei na test.',
+          title: 'Veisautaka ki na API vou'
+        },
+        'update-deps': {
+          body: 'Update-aka [dependency] ki na version vou duadua e rawa ni vakayagataki, vakayacora na checks, ka vakaraitaka na ka e sa rui vakaivakavaki kei na diff e vakadodonutaka.',
+          title: 'Update-aka na dependencies'
+        },
+        'format-pass': {
+          body: 'Vakayacora na formatter ena [path] me vaka e dua na commit vakataki, me rawa ni vunitaki vinaka na veisauga vou. Vakaraitaka ni na formatting wale ga na diff.',
+          title: 'Vakayavora formatter taso'
+        },
+        'tour-codebase': {
+          body: 'Vakavulici au ena codebase oqo: na lima na faila era vakamacalataka na levu ni cakacaka, ena iyalayala dodonu, kei na dua na sentence me na dua vei ira.',
+          title: 'Tour na codebase'
+        },
+        'teach-concept': {
+          body: 'Vakavulici au ena [concept] me tekivutaka mai na ka au sa kila me baleta na [related thing], kei na dua na ivakaraitaki vakataki kei na dua na cala e rawa ni yaco.',
+          title: 'Vakavulici au ena concept'
+        },
+        'trace-dataflow': {
+          body: 'Vakayacora na trace ni [value] mai na vanua e tekivutaka ena system ki na vanua e vakavulici kina ka vakaraitaki. Yacava na veisiga kece ena faila kei na function.',
+          title: 'Trace na data flow'
+        },
+        'quiz-me': {
+          body: 'Vakavulici au ena [topic] kei na lima na taro era sa qase tiko, na kena tiko na vakamacala ena taro au cala kina.',
+          title: 'Quiz au'
+        },
+        'reading-list': {
+          body: 'Yaca na lisiti ni vutuni ni [topic]: na primary sources e tekivutaki, na ka e vakamacalataka kei na ka e sega ni vakamacalataka.',
+          title: 'Curate e dua na reading list'
+        },
+        'profile-hotpath': {
+          body: 'Profile-aka [path or function] ka yaca na tolu na costs levu duadua kei na numera. Me kua ni veisautaki e dua na ka me bera ni vakayacori tale na measurement.',
+          title: 'Profile na hot path'
+        },
+        'reduce-tokens': {
+          body: 'Lutuva na token cost ni [prompt or request] me rua na kena isau me kua ni sivi na veisauga e veisautaka na Sautu. Vakaraitaka na bera ni veisau kei na oti ni veisau.',
+          title: 'Lutuva na token cost'
+        },
+        'cache-plan': {
+          body: 'Design-aka na cache ni [call]: key, invalidation, staleness risk kei na test e vakaraitaka ni sega ni rawa ni yaco na stale read.',
+          title: 'Walu cake cache'
+        },
+        'query-tuning': {
+          body: 'Me vakavulavula [query] ka vakaraitaka na plan sa oti. Ke sega ni veisau na plan, vakaraitaka ka tinia.',
+          title: 'Vakavinikina na query'
+        },
+        'bundle-size': {
+          body: 'Vakamacalataka na vuna e tubu kina na [bundle] ena [size] ka kauta tani me kua ni veisau na cakacaka. Vakaraitaka na veisau ni size.',
+          title: 'Vakalailai na bundle'
+        },
+        'set-tone': {
+          body: 'Mai oqo, saumaki ena [tone, e.g. blunt and short]. Me tiko na code kei na commits ena vosa Vaklish.',
+          title: 'Vakatutua na tone'
+        },
+        'set-format': {
+          body: 'Saumaki vakasama na iyalayala e liu, sa vacu e tolu na laini vakaivakarau. Me kua ni tiko na itekivu kei na iotioti.',
+          title: 'Vakatutua na iyalayala ni saumaki'
+        },
+        'define-boundaries': {
+          body: 'Nanuma na ruluna oqo ni projeki: saumaki ena [do this], me kua ni [do that]. Vakayagataka me kua ni vakersau',
+          title: 'Vakatutua na cakacaka kei na sega ni cakacaka'
+        },
+        'remember-context': {
+          body: 'Vakavulavula oqo me tiko tudei: [fact]. Vakayagataka ena veisiga mai oqo me kua ni vakersau',
+          title: 'Nanuma na context oqo'
+        },
+        'explain-my-style': {
+          body: 'Waqa na noqu iyalayala e liu ka vakamacalataka na noqu cakacaka ena lima na point, sa vacu vakaraitaka na veisau e dodonu mo cakava.',
+          title: 'Waqa na noqu style'
+        },
+        'release-checklist': {
+          body: 'Sereka na checklist ni release ni [version]: na ka sa vakadinadinataki, na ka e sivi, na ka e vakaraitaki, kei na trigger ni rollback.',
+          title: 'Checklist ni release'
+        },
+        'migration-plan': {
+          body: 'Sereka na plan ni migration ni [change]: na iyalayala ni veisiga, na ka e rawa ni cakava rua, kei na sala ni vakadinadinataki na veisiga.',
+          title: 'Plan ni migration'
+        },
+        'test-plan': {
+          body: 'Sereka na plan ni test ni [feature]: na veika e bibi, dua na test me baleta na dua, kei na test e liu mo vola.',
+          title: 'Plan ni test'
+        },
+        'risk-register': {
+          body: 'Sereka na risiki ni [plan] vata kei na kena rawa, na kena vakavuna, kei na signal e yava me rairai tu',
+          title: 'Register ni risiki'
+        },
+        'rollback-plan': {
+          body: 'Sereka na plan ni rollback ni [change]: na iyalayala ni veisiga me suti tale, na data e dodonu me tiko, kei na sala ni vakadinadinataki ni sa sautu na rollback.',
+          title: 'Plan ni rollback'
+        },
+        'debug-repro': {
+          body: 'Tara na ivakaraitaki lailai duadua ni [bug] ka vakaraitaka ni sega ni cakacaka. Kakua ni vakavoui ni se bera ni vakadeitaki na ivakaraitaki.',
+          title: 'Tara e dua na ivakaraitaki'
+        },
+        'read-stacktrace': {
+          body: 'Wilika na stack trace oqo, vakatokara na frame imatai e nei keimami, ka tukuna na ituvaki ni code ena gauna yacova yani.',
+          title: 'Wilika na stack trace'
+        },
+        'flaky-test': {
+          body: 'Vakasaqara na vuna e sega ni vakadeitaki kina na [test]: e baleta na gauna, na ituvaki veiwasei, se na itovaki ni vanua? Ripota na ivakaraitaki, qai vakavoui na vu ni leqa.',
+          title: 'Vakadeitaka na test sega ni vakadeitaki'
+        },
+        'env-diff': {
+          body: 'Vakatautaurataka na itovaki ni vanua e cakacaka kina na [thing] kei na vanua e cala kina: veitabagauna, sala, veivakadidike ni itovaki, kei na veivakadonui.',
+          title: 'Vakatautaurataka na itovaki ni vanua'
+        },
+        'recover-state': {
+          body: 'Sa cala na ituvaki oqo: [symptom]. Vakadeitaka na ka e se vinaka tiko, vakamaroroi, qai vakavoui ena dua na kalawa e vakadeitaki ena dua na gauna.',
+          title: 'Vakavouya na ituvaki sa cala'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Vakamateki',
@@ -2289,7 +2579,7 @@ Biutaka ga me tiko na ${mode} default.`,
     },
     maybeLater: 'Muri kama',
     manualTitle: 'Whakawhaka mai i terminali',
-    manualBody: 'Ua安装 OpenAmer mai i terminali, ka atu ai ko whakawhaka mai kiina. Tākopi tēnei ki to terminali:',
+    manualBody: 'You installed OpenAmer from the command line, so updates run there too. Paste this into your terminal:',
     manualPickedUp: 'Ka picking mai OpenAmer i te vershioni nui inaigi āku kā whakatuwhera.',
     guiSkewTitle: 'Whakawhaka mai i desktop app',
     guiSkewBody:
@@ -2298,7 +2588,7 @@ Biutaka ga me tiko na ${mode} default.`,
     copied: 'Ua tākopi',
     done: 'Ua vaka',
     applyingBody:
-      'Ka接管 te OpenAmer updater i tana own window, ka reopen vulei i OpenAmer āku oti. Āfio koe e reopen i OpenAmer i te wā e whakawhaka mai ana.',
+      'The OpenAmer updater takes over in its own window and reopens OpenAmer automatically when it’s done. Please don’t reopen OpenAmer yourself while it’s updating.',
     applyingBodyBackend:
       'Kei te whakamahi te remote backend i te whakawhaka mai, ka restart vulei. Ka reconnect vulei i OpenAmer āku ko hoki mai.',
     applyingClose: 'Ka close tēnei window āku e rere ana te whakawhaka mai, ka reopen vulei i OpenAmer iā ia.',
@@ -2695,7 +2985,7 @@ Biutaka ga me tiko na ${mode} default.`,
     hide: 'Tago',
     openPreview: 'Vakatoka i-vakachapula',
     openInBrowser: 'Vakatoka ki te browser',
-    sourceLineTitle: 'Kliki mo k 选择 · shift-kliki mo holata · tauka ki te composer',
+    sourceLineTitle: 'Click to select · shift-click to extend · drag to composer',
     source: 'ITUKU',
     renderedPreview: 'VAKACHAPULA',
     diff: 'TE DIFFERENCE',
@@ -2742,7 +3032,7 @@ Biutaka ga me tiko na ${mode} default.`,
       restarting: 'OpenAmer ke toe restart...',
       askRestart: 'Vakauta OpenAmer ena restart te server',
       restartingTitle: 'Te restart o te preview server',
-      restartingMessage: 'OpenAmer e 계속 works i te background. Tarawa te preview console ena progress.',
+      restartingMessage: 'OpenAmer is working in the background. Watch the preview console for progress.',
       restartFailed: 'E fail te restart o te server',
       hideConsole: 'Hide te preview console',
       showConsole: 'Show te preview console',
@@ -3006,8 +3296,8 @@ Biutaka ga me tiko na ${mode} default.`,
           pendingAction: 'Dusi'
         },
         session_search_recall: {
-          done: 'Daru i l历史 oqo',
-          pending: 'E daru i l历史 oqo',
+          done: 'Searched session history',
+          pending: 'Searching session history',
           pendingAction: 'E daru'
         },
         terminal: {
@@ -3021,8 +3311,8 @@ Biutaka ga me tiko na ${mode} default.`,
           pendingAction: 'E vakauveki'
         },
         vision_analyze: {
-          done: 'Vakasaqau i l图片',
-          pending: 'E vakasaqau i l图片',
+          done: 'Analyzed image',
+          pending: 'Analyzing image',
           pendingAction: 'E vakasaqau'
         },
         web_extract: {

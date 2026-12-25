@@ -2266,6 +2266,296 @@ Fág bán é chun réamhshocrú ${mode} a choinneáil.`,
         description: 'Téigh trí conas a oibríonn an cód roghnaithe agus déan nasc chuig na príomhchomhaid.',
         text: 'Mínigh conas a oibríonn seo agus treoraigh mé chuig na príomhchomhaid, le do thoil.'
       }
+    },
+    promptLab: {
+      title: 'Saotharlann leideanna',
+      description: 'Cuardaigh, brabhsáil de réir ábhair, nó sábháil do chuid leideanna féin.',
+      searchPlaceholder: 'Aimsigh leideanna',
+      saved: 'Leideanna sábháilte',
+      savedEmpty: 'Níl aon leid sábháilte fós',
+      topicsTitle: 'Ábhair',
+      showLess: 'Taispeáin níos lú',
+      showMore: 'Taispeáin níos mó',
+      filterAll: 'Uile',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Liomsa',
+      empty: 'Níl aon leid ag teacht',
+      emptyHint: 'Roghnaigh ábhar eile nó glan an cuardach.',
+      newPrompt: 'Leid nua',
+      newPromptTitle: 'Teideal',
+      newPromptBody: 'Téacs na leide le [ionadaithe]',
+      savePrompt: 'Sábháil an leid',
+      cancelPrompt: 'Cealaigh',
+      bookmark: 'Cuir leabharmharc ar an leid',
+      unsavePrompt: 'Bain an leabharmharc',
+      removePrompt: 'Scrios an leid',
+      suggestedByCore: 'Moltha ag OpenAmer',
+      createdByYou: 'Cruthaithe agat',
+      insertHint: 'ar leid cuireann sé isteach sa chumadóir é',
+      topics: {
+        analyze: 'Anailísigh',
+        ask: 'Iarr',
+        assist: 'Cuir i gcabh',
+        followUp: 'Leanbh',
+        code: 'Cód',
+        create: 'Cruthaigh',
+        edit: 'Cuir in eagar',
+        learn: 'Foghlaim',
+        optimize: 'Optamaigh',
+        personalize: 'Pearsonaigh',
+        prepare: 'Ullmhúigh',
+        troubleshoot: 'Déan diagnóid ar fhadhb'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Déan compáid idir anailis chúntaíte ag AI agus anailis láthairtheoraí le haghaidh [purpose]: neartuithe, pointí dall, agus cathain a bhuaíonn an mhodh é seo.',
+          title: 'Déan compáid idir AI agus anailis láthairtheoraí'
+        },
+        'compare-options': {
+          body: 'Liostaigh na buntáiste agus na míbhuantaí de [Option A] agus [Option B] do [project] de réir na gcritéirí céanna, ansin moladh aon cheann acu le cúis.',
+          title: 'Déan meá ar roghanna A agus B'
+        },
+        'compare-history': {
+          body: 'Déan compáid ar fhoilíocht [projects or approaches] thar [time range] agus bain na ceachtaí a bhfuil feidhm leo fós.',
+          title: 'Déan compáid ar fhoilíocht ó bhí'
+        },
+        'summarize-differences': {
+          body: 'Táblaigh na difríochtaí móra idir [tool 1] agus [tool 2] do [use case]: cumas, costais, iarracht, agus risk.',
+          title: 'Táblaigh difríochtaí na n-uirliseí'
+        },
+        'root-cause': {
+          body: 'Anailísigh [symptom] agus dealaigh an cúis bhunathar ón iarmheall. Ainmigh do gach hipitéis an seiceáil a chuirfí i gcoinne.',
+          title: 'Dealaigh cúis ó symptom'
+        },
+        'measure-claim': {
+          body: 'Is é mo chuidim [claim]. Sainmhínigh an tomhas beacht a chruthaíonn nó a chuirfí i gcoinne é, ansin déan é agus tuairiscigh an uimhir.',
+          title: 'Déan claim ina thomhas'
+        },
+        'clarify-scope': {
+          body: "Sula gcuirtear [task] i bhfeidhm, cuir ceisteanna cúig orm a d'fhreagraí a chuirfí an t-eagar is mó a athrú.",
+          title: 'Déan soiléiriú sula dtógann tú'
+        },
+        'challenge-assumptions': {
+          body: 'Liosta gach supóint a dhéanann an plean seo faoi [area]. Cuir marc ar na supóintí fíoraithe agus ar na supóintí speisialta.',
+          title: 'Sínigh supóintí fola'
+        },
+        'whats-missing': {
+          body: 'Cad atá ar iarraidh chun [goal] a chríochnú? Ainmnigh na leacáin i bhfianaise, tástálacha, doiciméid agus bainistiú earráidí go roinnte.',
+          title: 'Cad atá fós ar iarraidh'
+        },
+        'decision-record': {
+          body: "Scríobh taifead réamhchúrsáide gearr don [decision]: comhthéacs, roghanna, rogha, conas, agus cad a d'athraíonn sé.",
+          title: 'Scríobh taifead réamhchúrsáide'
+        },
+        'second-opinion': {
+          body: 'Glac le bheith mar athbhreithnóir cásúil de [plan or code]. Cá bhfuil an t-aistriú is tosaigh, agus cad é an cosaint is íos-aischur?',
+          title: 'Faigh tuairim eile'
+        },
+        'plan-my-day': {
+          body: 'Sórtáil an obair oscailte de réir tionchar agus roghnaigh na trí n-ábhar is gá a dhéanamh inniu, le chúis gach ceann.',
+          title: 'Pleanáil mo lá'
+        },
+        'summarize-thread': {
+          body: 'Achoimre an conclaice seo: cinntí, ceisteanna oscailte, agus cad a tharlaíonn a thuilleadh. Coinnigh faoi 150 focal.',
+          title: 'Achoimre an snámh seo'
+        },
+        'draft-reply': {
+          body: 'Dréagadh freagra do [message] i mo ghuth: gearr, fíor, gan líon. Ainmnigh an aon rud atá fós ag teastáil uainn.',
+          title: 'Dréagadh freagra'
+        },
+        checklist: {
+          body: 'Téigh [goal] i gclár seiceála ordaithe le céim fíorú do gach mír, ionas nach féidir aon rud a chomharcadh go críochnaithe gan fhianaise.',
+          title: 'Téigh seo i gclár seiceála'
+        },
+        'meeting-notes': {
+          body: 'Téigh na nótaí seo i gníomhachtaí le úinéir agus céim eile, ansin liostaigh cad atá fós gan cinneadh.',
+          title: 'Nótaí i gníomhachtaí'
+        },
+        'resume-work': {
+          body: 'Léigh stádas reatha an tionscadail agus abair dom go díreach cá bhfuilimid stop, cad atá fíoraithe, agus an céim seochta.',
+          title: 'Lean ort ó áit a stop'
+        },
+        'find-open-todos': {
+          body: 'Cuardaigh an tionscadal seo le TODO, FIXME agus conairí cód leighte, ansin rangáil iad de réir riosca mura bhfuil sé in ann.',
+          title: 'Aimsigh críche oscailte'
+        },
+        'recap-session': {
+          body: "Achoimre an seisiún is déanaí ar [topic]: cad a athraigh ar an diosca, cad a d'athraigh ach a d'athraigh, agus cad atá fós ag teastáil le fíorú.",
+          title: 'Achoimre an seisiún is déanaí'
+        },
+        'catch-up-changes': {
+          body: 'Taispeáin cad a athraigh sa stór seo ó [date or commit] agus scag na h-athruithe gníomhaíochta ó na hathróga agus formáite.',
+          title: 'Léiriú ar na hathruithe'
+        },
+        'restore-context': {
+          body: 'Athchunraigh mo chomhthéacs le haghaidh [task] ón bhailiúchán agus na nótaí: cad a dhéanann sé, conas a thástáiltear, agus cá bhfuil sé ag briseadh go minic.',
+          title: 'Athchóirigh mo chomhthéacs'
+        },
+        'code-review': {
+          body: 'Athbhreithnigh an athrú reatha le haghaidh athruithe, cásanna teicniúla caillte agus tástálacha ar iarraidh. Tuairiscigh na fionnachtain de réir an mhéid, le comhad agus líne.',
+          title: 'Athbhreithniú cód'
+        },
+        'implementation-plan': {
+          body: 'Scríobh plean iomaíocht roimh ghníomhú ar an gcód: comhaid, ord na hathruithe, rioscaí, agus conas a sheiceáil gach céim.',
+          title: 'Plean iomaíocht'
+        },
+        'explain-this': {
+          body: 'Míniú conas a oibríonn sé agus léirigh na comhaid tábhachtacha: point iontrála, sruth sonraí, agus an chuid neamhshonrach.',
+          title: 'Míniú ar an gcód seo'
+        },
+        'write-tests': {
+          body: 'Scríobh na tástálacha atá ar iarraidh sa hathrú seo, lena n-áirítear ceann a teipíonn roimh an bhreiseán. Rith iad agus taispeáin an t-aistriúchán.',
+          title: 'Scríobh na tástálacha ar iarraidh'
+        },
+        'find-bug': {
+          body: 'Faigh cén fáth a tharlaíonn [symptom]. Cruthaigh iarratas amháin ag am, críochnaigh nó briseadh le measúnú, agus ansin athraigh an cód.',
+          title: 'Faigh an botún'
+        },
+        'tighten-diff': {
+          body: 'Laghdaigh an athrú seo go dtí an difrín is lú a réitíonn an fhadhb. Liostaigh cad a fheadhann tú a fhágáil agus cén fáth.',
+          title: 'Coinnigh an difrín beag'
+        },
+        'scaffold-feature': {
+          body: 'Scafáil [feature] ó thosú go deireadh: modh sonraí, point iontrála, tástálacha agus doiciméid. Ainmnigh gach comhad a chruthaíonn tú.',
+          title: 'Scafáil gné'
+        },
+        'write-readme': {
+          body: 'Scríobh README don tionscadal seo: cad a dhéanann sé, conas é a rith, conas a sheiceáil go bhfuil sé ag obair, agus na teorainneacha atá ar eolas.',
+          title: 'Scríobh an README'
+        },
+        'api-endpoint': {
+          body: 'Cuir leagan amach le haghaidh [resource]: seoladh, bailíochtú, cásanna earráide agus tástáil i gcaidreamh le gach cás. Lean na patrúin atá ann.',
+          title: 'Cuir leagan amach'
+        },
+        'ui-component': {
+          body: 'Bain úsáid as na prímítí atá ann chun [component] a thógáil: stádas luchtú, folamh, earráid agus lán, chomh maith le rochtain cláirbhóird.',
+          title: 'Tóg comhbhrú UI'
+        },
+        'sample-data': {
+          body: 'Giniúint sonraí samplach réaltaí do [entity]: 20 radhán a léiríonn na cásanna teicniúla a bhfuil an UI ag teastáil a shárú.',
+          title: 'Giniúint sonraí samplach'
+        },
+        'rename-across': {
+          body: 'Athraigh [old name] go [new name] i ngach áit a úsáidtear, lena n-áirítear tástálacha, doiciméid agus cumraíocht. Taispeáin an liosta roimh mhodhnú.',
+          title: 'Athraigh ar fud an bhunachar chód.'
+        },
+        'extract-function': {
+          body: 'Bain [block] amach i fheidhm ainmneach le tástáil. Coinnigh gníomhacht cothrom agus dúirt cén fáth go bhfuil an t-ainm ceart.',
+          title: 'Bain fheidhm amach.'
+        },
+        'migrate-api': {
+          body: 'Athraigh [call site] go [new API]. Liostaigh gach difríocht gníomhachta agus dún gach ceann le tástáil.',
+          title: 'Athraigh go dtí an API nua.'
+        },
+        'update-deps': {
+          body: 'Nuashonraigh [dependency] go dtí an leagan is nua atá comhoiriúnach, rith na seiceálacha, agus tabhair tuairisc ar cad a bhris le dif a shábháil.',
+          title: 'Nuashonraigh caidreamhanna.'
+        },
+        'format-pass': {
+          body: 'Rith an formáiteoir ar [path] mar comitseparáideach ionas go bhfuil an athrú seo a leanas léite. Thabhair go bhfuil an dif amháin formáite.',
+          title: 'Rith amháin formáiteoir.'
+        },
+        'tour-codebase': {
+          body: 'Tabhair turas léitheoireachta den bhunachar chód: na cúig comhaid a mhíníonn an chuid is mó, i dteannta ceart, le abairt amháin gach ceann.',
+          title: 'Turas ar an bhunachar chód.'
+        },
+        'teach-concept': {
+          body: 'Foghlaim [concept] ó na sonraí atá agam faoi [related thing], le sampla oibrí amháin agus bráth amháin.',
+          title: 'Foghlaim an t-ábhar.'
+        },
+        'trace-dataflow': {
+          body: 'Tréigh [value] ó áit a chuireann isteach sa chóras go dtí áit a stórálann agus a thaispeánann. Ainmnigh gach léim le comhad agus fheidhm.',
+          title: 'Tréigh an sruth sonraí.'
+        },
+        'quiz-me': {
+          body: "Cuir ceist ar [topic] le cúig cheist atá níos deacra, ansin míniú a thabhairt ar na ceisteanna a d'fhág mé.",
+          title: 'Cuir ceist orm.'
+        },
+        'reading-list': {
+          body: 'Tabhair liosta léitheoireachta gearr ar [topic]: foinsí príomha ar dtús, le do gach ceann, cad a fhreagraíonn sé agus cad nach bhfuil sé.',
+          title: 'Curraigh liosta léitheoireachta.'
+        },
+        'profile-hotpath': {
+          body: 'Próifíligh [path or function] agus ainmigh na trí chúis is mó le huimhreacha. Ná athraigh ach go dtí go n-athraítear an measúnú.',
+          title: 'Próifíligh an t-aistriú te.'
+        },
+        'reduce-tokens': {
+          body: 'Laghdaigh cóst na guthanna de [prompt or request] le haon mhéid gan na chuid a athraíonn an freagra a chailleadh. Taispeáin an roimh agus an tar éis.',
+          title: 'Laghdaigh cóst na guthanna.'
+        },
+        'cache-plan': {
+          body: 'Dearbhaigh an taisce le haghaidh [call]: eochair, neamhbhailí, riosca stálaithe agus an tástáil a thaispeánann nach féidir léamh stálaithe a bheith ann.',
+          title: 'Cuir cuisc ar fáil'
+        },
+        'query-tuning': {
+          body: 'Déan [query] níos tapa agus taispeáin an plean roimhe agus tar éis. Mura athraíonn an plean, abair é sin agus stop.',
+          title: 'Tiúnáil an cheist'
+        },
+        'bundle-size': {
+          body: 'Mínigh cad a fhág [bundle] fásadh [size] agus bain é gan an t-iompar a athrú. Cruthúnigh an difríocht mhéide.',
+          title: 'Cúisigh an buncás'
+        },
+        'set-tone': {
+          body: 'Freisin amach, freagair i [tone, e.g. blunt and short]. Coinnigh an chód agus na coimisiúin i mBéarla.',
+          title: 'Socraigh an tón'
+        },
+        'set-format': {
+          body: 'Freagair leis an toradh ar dtús, ansin ar a mhéad triúr líne tacaíochta. Níl réamhfhocail, níl achoimre ag an deireadh.',
+          title: 'Socraigh formáid an freagra'
+        },
+        'define-boundaries': {
+          body: 'Cuimhnigh na rialacha seo don tionscadal seo: i gcónaí [do this], i gcónaí ná [do that]. Cuir iad i bhfeidhm gan ceann arís a fhiafail.',
+          title: 'Sainmhínigh na déan agus ná déan'
+        },
+        'remember-context': {
+          body: 'Sábháil é seo mar chomhthéacs buan: [fact]. Bain úsáid as i seisiúin amach anseo gan fiafail.',
+          title: 'Cuimhnigh an comhthéacs seo'
+        },
+        'explain-my-style': {
+          body: 'Léigh mo chuid dealthais deireanach agus cuir síos ar mo stíl oibre i gcúig phointe, ansin telligh mé cad ba cheart duit a athrú chun é a dhéanamh.',
+          title: 'Léigh mo stíl'
+        },
+        'release-checklist': {
+          body: 'Scríobh an liosta scaoilte do [version]: cad atá deimhnithe, cad a sheoladh, cad a fógairtear, agus an túsra rollála.',
+          title: 'Liosta scaoilte'
+        },
+        'migration-plan': {
+          body: 'Scríobh an plean imirce do [change]: ord na céimeanna, cad a rithíonn faoi dhó go saobhálach, agus conas a chomhchuireadh gach stáge.',
+          title: 'Plean imirce'
+        },
+        'test-plan': {
+          body: 'Scríobh an plean tástála do [feature]: na gcásanna a chomhaireamh, tástáil amháin do gach ceann, agus cén tástáil a scríobhfaí tú ar dtús.',
+          title: 'Plean tástála'
+        },
+        'risk-register': {
+          body: 'Liostaigh na hriscaí a bhaineann le [plan] le dóchúlacht, tionchar agus an comhartha is saoire go luath do gach ceann.',
+          title: 'Clárú na hriscaí'
+        },
+        'rollback-plan': {
+          body: 'Scríobh an plean rollála do [change]: na céimeanna beachta chun filleadh, na sonraí ba cheart a chaomhnú, agus conas a chruthaíonn go bhfuil an rolláil déanta.',
+          title: 'Plean rollála'
+        },
+        'debug-repro': {
+          body: 'Tóg an t-atáirgeadh is lú de [bug] agus taispeáin go dteipeann air. Ná deisigh é sula bhfuil an t-atáirgeadh iontaofa.',
+          title: 'Tóg atáirgeadh'
+        },
+        'read-stacktrace': {
+          body: 'Léigh an rian cruachta seo, ainmnigh an chéad fhráma is linne, agus abair cén staid a bhí sa chód ag an bpointe sin.',
+          title: 'Léigh an rian cruachta'
+        },
+        'flaky-test': {
+          body: 'Faigh amach cén fáth a bhfuil [test] luaineach: an é an t-am, staid chomhroinnte nó an timpeallacht? Tuairiscigh an fhianaise, ansin deisigh an chúis.',
+          title: 'Ceansaigh tástáil luaineach'
+        },
+        'env-diff': {
+          body: 'Cuir an timpeallacht ina n-oibríonn [thing] i gcomparáid leis an gceann ina dteipeann sé: leaganacha, cosáin, athróga timpeallachta, ceadanna.',
+          title: 'Cuir timpeallachtaí i gcomparáid'
+        },
+        'recover-state': {
+          body: 'Tá an staid seo briste: [symptom]. Aimsigh cad atá slán fós, déan cúltaca de, ansin deisigh é céim amháin in-fhíoraithe ag an am.',
+          title: 'Aisghabh staid bhriste'
+        }
+      }
     }
   },
   statusStack: {

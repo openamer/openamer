@@ -3086,6 +3086,296 @@ Sima na moke mpo na kolinga ${mode} ya moke.`,
         description: 'Tala ndenge code yayi esala mpe tambisa na fila ya ntina.',
         text: 'Tambisa ndenge yayi esala mpe talisa ngai fila ya ntina.'
       }
+    },
+    promptLab: {
+      title: 'Labu ya bandongisila',
+      description: 'Sosa, tala na mintu-dyambu, to bumba bandongisila na nge mosi.',
+      searchPlaceholder: 'Sosa bandongisila',
+      saved: 'Bandongisila ya kubumbwa',
+      savedEmpty: 'Bandongisila ya kubumbwa kele ve.',
+      topicsTitle: 'Mintu-dyambu',
+      showLess: 'Songa fyoti',
+      showMore: 'Songa mingi',
+      filterAll: 'Yonso',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Ya mono',
+      empty: 'Ndongisila mosi ve me wakana.',
+      emptyHint: 'Sola ntu-dyambu yankaka to katula sosa.',
+      newPrompt: 'Ndongisila ya mpa',
+      newPromptTitle: 'Zina',
+      newPromptBody: 'Mambu ya ndongisila ti [bisika ya kusonika]',
+      savePrompt: 'Bumba ndongisila',
+      cancelPrompt: 'Leka',
+      bookmark: 'Yika kidimbu',
+      unsavePrompt: 'Katula kidimbu',
+      removePrompt: 'Katula ndongisila',
+      suggestedByCore: 'Yina OpenAmer me pesa',
+      createdByYou: 'Yina nge me sala',
+      insertHint: 'Kubula ndongisila ke kotisa yo na nkundu ya kusonika.',
+      topics: {
+        analyze: 'Tala',
+        ask: 'Buka',
+        assist: 'Sala nkasa',
+        followUp: 'Kwelekele',
+        code: 'Kode',
+        create: 'Sala',
+        edit: 'Bongola',
+        learn: 'Yekola',
+        optimize: 'Kongola',
+        personalize: 'Kokula na muntu',
+        prepare: 'Bopona',
+        troubleshoot: 'Sala malabo'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Compare nzembo ya AI nini na nzembo ya ntadi mpe ya [purpose]: nguvu, mabundu, na mboko oyo nkembo na mboko oyo nkembo.',
+          title: 'Compare AI na nzembo ya ntadi mpe'
+        },
+        'compare-options': {
+          body: 'Tanga nkembo na nkembo ya [Option A] na [Option B] ya [project] na mikanda mitoba, dia basika ya moko na mbanda.',
+          title: 'Pimisa mikanda A na B'
+        },
+        'compare-history': {
+          body: 'Compare ndenge [projects or approaches] ebali na [time range] dia tula mabongo mayingi.',
+          title: 'Compare mbembo ya ntoki'
+        },
+        'summarize-differences': {
+          body: 'Fungula mbembo ya ntembo kati ya [tool 1] na [tool 2] ya [use case] na tabele: nguvu, mbongo, mosala, mboko.',
+          title: 'Fungula mbembo ya ntembo'
+        },
+        'root-cause': {
+          body: 'Yekola [symptom] dia sepula ntembo ya ntembo na mbembo ya mboko. Ya hypothesis yiyo yiyo, yaya bomoko bokwisa nga yimbi.',
+          title: 'Sepula ntembo na mbembo'
+        },
+        'measure-claim': {
+          body: 'Mbembo na ngai ya [claim]. Bongola bomoko ya mbembo oyo bokwisa kana bokaboloka, dia boza mbembo yanga.',
+          title: 'Bongola mbembo na mbembo'
+        },
+        'clarify-scope': {
+          body: 'Kota [task] koyekola, buka mbali mitoba mitano oyo mayingi ebakisa dizayni.',
+          title: 'Buka mbali koyekola'
+        },
+        'challenge-assumptions': {
+          body: 'Nanga bondoki nyonso oyo planí oyo eyi na [area]. Yekusá ezotambwisa (verified) na ezo oyo ekosepela (guesses).',
+          title: 'Ebola bondoki oyo ekisobano'
+        },
+        'whats-missing': {
+          body: 'Nini ekotunguki naoyo koko [goal] ekotamala? Nanga bopotó na malembé, ba test, ba document, na bobongisi boya error na separately.',
+          title: 'Nini ekotunguki kifika'
+        },
+        'decision-record': {
+          body: 'Sala decision record moke na [decision]: contexte, options oyo eyekotambwisa, choix, conséquences, na nini oyo ekokonza yango.',
+          title: 'Sala decision record'
+        },
+        'second-opinion': {
+          body: 'Sala lokó ya mwene oyo ekotambwisa [plan or code]. Esika oyo ekobwanga ekobuka koka, na nini oyo ekotunguki malembe?',
+          title: 'Sala opinion ya mboya'
+        },
+        'plan-my-day': {
+          body: 'Panga mosala oyo ekotunguki na projetí oyo na impact. Sala mitatá oyo tokotó kosala tawa, na mbango na yango.',
+          title: 'Planá mbó'
+        },
+        'summarize-thread': {
+          body: 'Funga masolo oyo: decisions oyo esalamo, mitoto oyo ekotunguki, na nini ekosala simu. Yekota ezali malembe ya 150 mots.',
+          title: 'Funga thread oyo'
+        },
+        'draft-reply': {
+          body: 'Sala réponse na [message] na malembé ya ngambo: moke, ya fait, sans remplissage. Nanga ekotunguki ekokó na bango.',
+          title: 'Sala réponse'
+        },
+        checklist: {
+          body: 'Salá [goal] checklist oyo ebutelemi, na étape ya vérification na kila eloko, koko tawa ekotunguki marké 完成 sans preuve.',
+          title: 'Salá oyo checklist'
+        },
+        'meeting-notes': {
+          body: 'Salá bano oyo ba action items na owner na étape oyo ekotambwisa, sika nanga nini ekotunguki ekotamala.',
+          title: 'Bano oyo ba actions'
+        },
+        'resume-work': {
+          body: 'Readá etatú oyo ya projetí oyo, mbola yebula nini toto oyo twimisimis, nini ekotambwisa, na étape ekokó oyo ekotambwisa.',
+          title: 'Kwendá esika oyo twimisimis'
+        },
+        'find-open-todos': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Searchá masolo oyo ekotunguki'
+        },
+        'recap-session': {
+          body: 'Funga session oyo ya malembe na [topic]: nini oyo echangi na disque, nini oyo ekotambwisa kaka, na nini ekotunguki preuve.',
+          title: 'Funga session oyo ya malembe'
+        },
+        'catch-up-changes': {
+          body: 'Showá nini oyo echangi na repo oyo since [date or commit], mbola separate les changements de comportement na refactors na formatage.',
+          title: 'Yeboka masusu mosusu'
+        },
+        'restore-context': {
+          body: 'Zala moninga yango na [task] esusami na dépôt pe na bino: eloko eyi eyo, koyeba tester, pe wapi eimbuka mbale.',
+          title: 'Zala moninga yango'
+        },
+        'code-review': {
+          body: 'Tala mosusu oyo ezwami po eloko ekotambwisa, cas limites ekotambwisa, pe tester ekotambwisa. Melisa maloboo na niveau, eloko file pe ligne.',
+          title: 'Tala code'
+        },
+        'implementation-plan': {
+          body: "Sala plan d'implémentation moke kote before kosala code: fichiers, ordre des changements, risques, pe koyeba chaque étape.",
+          title: "Plan d'implémentation"
+        },
+        'explain-this': {
+          body: "Explain comment oyo eyo et pointer les fichiers clés: point d'entrée, flux de données, pe partie oyo eclair.",
+          title: 'Explain ce code'
+        },
+        'write-tests': {
+          body: 'Sala tester mosusu oyo mosusu ekotambwisa, pe moko oyo efail kote before fix. Run tester pe show output.',
+          title: 'Sala tester ekotambwisa'
+        },
+        'find-bug': {
+          body: 'Poka ndenge [symptom] ezwami. Sala hypothèse moko na mboko, prove wala kill na mesure, pe seulement alors change code.',
+          title: 'Poka bug'
+        },
+        'tighten-diff': {
+          body: 'Reduce mosusu oyo na diff moke oyo ekabolisalo problème. Boloba eloko oyo olingi koloba pe ndenge.',
+          title: 'Banda diff moke'
+        },
+        'scaffold-feature': {
+          body: "Sala [feature] ende en ende: modèle de données, point d'entrée, tests pe docs. Boloba chaque fichier oyo osala.",
+          title: 'Sala fonctionnalité'
+        },
+        'write-readme': {
+          body: 'Sala README na projet oyo: eloko eyi eyo, koyeba run, koyeba vérifier, pe limites oyo ezwami.',
+          title: 'Sala README'
+        },
+        'api-endpoint': {
+          body: "Yekola endpoint na [resource]: route, validation, cas d'erreur pe test na chaque cas. Suivre patterns oyo ezwami.",
+          title: 'Yekola endpoint'
+        },
+        'ui-component': {
+          body: 'Sala [component] na primitives oyo ezwami: états pour chargement, vide, erreur pe plein, plus accès clavier.',
+          title: 'Sala composant UI'
+        },
+        'sample-data': {
+          body: "Sala données d'exemple réalistes na [entity]: 20 lignes oyo ezali cas limites oyo UI esoboler.",
+          title: "Sala données d'exemple"
+        },
+        'rename-across': {
+          body: 'Bongola [old name] na [new name] kote oyo ebandi, pe na ba tests, docs na config. Show listi mbola kosala.',
+          title: 'Bongola kote codebase'
+        },
+        'extract-function': {
+          body: 'Bongola [block] na function ya motina pe na test. Keep behaviour yangi same na tambula nokwa why name ya right.',
+          title: 'Bongola function'
+        },
+        'migrate-api': {
+          body: 'Migrate [call site] na [new API]. List every difference ya behaviour na cover each with test.',
+          title: 'Migrate na API ya mopya'
+        },
+        'update-deps': {
+          body: 'Update [dependency] na version ya mopya compatible, run checks, na report what broke with diff that fixed it.',
+          title: 'Yidika bima ya kutadila'
+        },
+        'format-pass': {
+          body: 'Run formatter na [path] as commit ya separately bongo next change ya solo e readable. Prove diff yangi formatting kaka.',
+          title: 'Pass ya formatter kaka'
+        },
+        'tour-codebase': {
+          body: 'Give me tour ya codebase oyo: ba files mitano oyo explika mingi, molili order ya right, na sentence ya koyeke oyo.',
+          title: 'Tour codebase'
+        },
+        'teach-concept': {
+          body: 'Teach me [concept] starting from what I already know about [related thing], na example ya mosala na trap ya koyeke.',
+          title: 'Teach me concept'
+        },
+        'trace-dataflow': {
+          body: 'Trace [value] from where it enters system to where it is stored na rendered. Name each hop by file na function.',
+          title: 'Trace data flow'
+        },
+        'quiz-me': {
+          body: 'Quiz me na [topic] mitano questions oyo ekokoka, then explain those I miss.',
+          title: 'Mekisa mono'
+        },
+        'reading-list': {
+          body: 'Give me short reading list na [topic]: primary sources first, for each one what it answers na what it does not.',
+          title: 'Prepare reading list'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] na name top three costs with numbers. Change nothing until measurement repeated.',
+          title: 'Profile hot path'
+        },
+        'reduce-tokens': {
+          body: 'Cut token cost ya [prompt or request] by half without losing parts oyo change answer. Show before na after.',
+          title: 'Kitusa ntalu ya token'
+        },
+        'cache-plan': {
+          body: 'Design cache ya [call]: key, invalidation, staleness risk na test oyo proves stale read ekotambula.',
+          title: 'Yungisa cache'
+        },
+        'query-tuning': {
+          body: 'Banga [query] kaisa mpe mona plan ya mbale na ya sima. Nsoke plan ezadimbana, ndelo na kima.',
+          title: 'Yungisa query'
+        },
+        'bundle-size': {
+          body: 'Sobota nzembo eyobola [bundle] eyongola [size] mpe yibimisa bila ko mona mwa ntembo. Sala difference ya bonge.',
+          title: 'Yungisa bundle'
+        },
+        'set-tone': {
+          body: 'Kutoma bazi, seza na [tone, e.g. blunt na moke]. Banda code na commits na English.',
+          title: 'Banda tone'
+        },
+        'set-format': {
+          body: 'Seza na mbale, nsima mpe mosala mitatu ya kosalisa. Nsoke ntembo ya mbale, nsoke resume na nsima.',
+          title: 'Banda format ya seza'
+        },
+        'define-boundaries': {
+          body: 'Yika maboko ma project oyo: ntawiso [do this], ntawiso moko [do that]. Yebisa bila kuloba lisusu.',
+          title: 'Banda moko na ko yeba'
+        },
+        'remember-context': {
+          body: 'Bika oyo comme contexte ya kuduruka: [fact]. Yebisa na boka yaoyo bila kuloba.',
+          title: 'Yika contexte oyo'
+        },
+        'explain-my-style': {
+          body: 'Yaya maboko ma nkembo mpe describe style ya mosala ya ngoma na mitano points, nsima loba nzembo oyo nandala ko yungisa.',
+          title: 'Yaya style ya ngoma'
+        },
+        'release-checklist': {
+          body: 'Soma checklist ya sortie pour [version]: nzembo ya kosalisa, nzembo ya kokoma, nzembo ya koyebisa, mpe condition ya rollback.',
+          title: 'Checklist ya sortie'
+        },
+        'migration-plan': {
+          body: 'Soma plan ya migration pour [change]: ordre ya etapes, nzembo ya kokoma mbale, mpe nzembo ya kosalisa chaque etape.',
+          title: 'Plan ya migration'
+        },
+        'test-plan': {
+          body: 'Soma plan ya test pour [feature]: cas ya importance, test moko na moko, mpe oyo nandala ko soma.',
+          title: 'Plan ya test'
+        },
+        'risk-register': {
+          body: 'Tanga risks ya [plan] na probabilite, impact mpe signal ya bomwami ya poko.',
+          title: 'Registre ya risks'
+        },
+        'rollback-plan': {
+          body: 'Soma plan ya rollback pour [change]: etapes ya kozongera, donnees oyo esengeli ko bika, mpe nzembo ya kosalisa rollback.',
+          title: 'Plan ya rollback'
+        },
+        'debug-repro': {
+          body: 'Sala reproduction ya mbamba ya [bug] mpe monya bolimbali. Bofunguza te kati repro ya moninga te.',
+          title: 'Sala reproduction'
+        },
+        'read-stacktrace': {
+          body: 'Soma stack trace oyo, tanga frame ya ntawaso ya boye, mpe say state ya code na yango.',
+          title: 'Soma stack trace'
+        },
+        'flaky-test': {
+          body: 'Yeba nini [test] ezalaki na mabuke: timing, state ya bomwami, to environment? Report evidence, mpe bofunza cause.',
+          title: 'Kanga test ya mabuke'
+        },
+        'env-diff': {
+          body: 'Compare environment wapi [thing] esalaka na wapi ekokoka: versions, paths, variables ya environment, permissions.',
+          title: 'Fwanisa mazinga'
+        },
+        'recover-state': {
+          body: 'State oyo ekweka: [symptom]. Determine what is still intact, back it up, mpe bofunza step by step, step oyo ekotangamisi.',
+          title: 'Recover a state ya ekweka'
+        }
+      }
     }
   },
   modelVisibility: {

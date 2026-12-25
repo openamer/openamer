@@ -779,7 +779,7 @@ export const ko = defineLocale({
       saveServer: '서버 저장',
       test: '연결 테스트',
       testing: '테스트 중...',
-      testOk: count => `연결됨 — ${count}개 ${count === 1 ? '도구' : '도구'} 사용 가능`,
+      testOk: count => `연결됨 — ${count}개 도구 ${count === 1 ? '도구' : '도구'} 사용 가능`,
       testFailed: '연결 실패',
       enableServer: name => `${name} 활성화`,
       disableServer: name => `${name} 비활성화`,
@@ -994,7 +994,7 @@ export const ko = defineLocale({
       failedSelectCapability: provider => `${provider} 설정 실패`,
       loadingModels: '모델 카탈로그 로드 중…',
       modelSectionTitle: '모델',
-      modelCount: count => `${count} ${count === 1 ? '모델' : '모델'}`,
+      modelCount: count => `${count} 모델 ${count === 1 ? '모델' : '모델'}`,
       modelInUse: '사용 중',
       modelDefault: '기본',
       modelInactiveHint: '모델을 변경하려면 먼저 이 백엔드를 선택하세요.',
@@ -1146,7 +1146,7 @@ export const ko = defineLocale({
       landingHint: '허브를 검색하여 공식 인덱스, GitHub 및 커뮤니티 소스에서 설치 가능한 스킬을 살펴보세요.',
       noResults: '허브에서 일치하는 스킬을 찾을 수 없습니다.',
       resultCount: (count, ms) =>
-        `${count}개 ${count === 1 ? '결과' : '결과'} ${ms !== null ? ` in ${ms}ms` : ''}`,
+        `${count}개 결과 ${count === 1 ? '결과' : '결과'} ${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `시간 초과: ${sources}`,
       installed: '설치됨',
       install: '설치',
@@ -1172,7 +1172,7 @@ export const ko = defineLocale({
       policyAllow: '설치 허용됨',
       policyAsk: '설치 전 검토',
       policyBlock: '정책에 의해 설치 차단됨',
-      findings: count => `${count}개 ${count === 1 ? '발견 사항' : '발견 사항'}`,
+      findings: count => `${count}개 발견 사항 ${count === 1 ? '발견 사항' : '발견 사항'}`,
       noFindings: '보안 문제가 없습니다.',
       installStarted: name => `${name} 설치 중...`,
       uninstallStarted: name => `${name} 제거 중...`,
@@ -2177,7 +2177,7 @@ ${mode} 기본값을 유지하려면 비워 두세요.`,
     queuedPaused: count => `${count} 대기 중 — 일시정지됨`,
     attachmentOnly: '첨부만 있는 턴',
     emptyTurn: '빈 턴',
-    attachments: count => `${count}개 ${count === 1 ? '첨부 파일' : '첨부 파일'}`,
+    attachments: count => `${count}개 첨부 파일 ${count === 1 ? '첨부 파일' : '첨부 파일'}`,
     editingInComposer: '작성창에서 편집 중',
     editingQueuedInComposer: '작성창에서 대기 턴 편집 중',
     queueEdit: '편집',
@@ -2228,6 +2228,296 @@ ${mode} 기본값을 유지하려면 비워 두세요.`,
         label: '이것 설명',
         description: '선택한 코드의 동작을 단계별로 설명하고 주요 파일을 연결합니다.',
         text: '이것이 어떻게 동작하는지 설명하고 주요 파일을 알려 주세요.'
+      }
+    },
+    promptLab: {
+      title: '프롬프트 랩',
+      description: '검색하거나 주제별로 둘러보고, 나만의 프롬프트를 저장하세요.',
+      searchPlaceholder: '프롬프트 찾기',
+      saved: '저장된 프롬프트',
+      savedEmpty: '저장된 프롬프트가 없습니다',
+      topicsTitle: '주제',
+      showLess: '간단히 보기',
+      showMore: '더 보기',
+      filterAll: '전체',
+      filterCore: 'OpenAmer',
+      filterOwn: '내 것',
+      empty: '일치하는 프롬프트 없음',
+      emptyHint: '다른 주제를 선택하거나 검색을 지우세요.',
+      newPrompt: '새 프롬프트',
+      newPromptTitle: '제목',
+      newPromptBody: '[자리표시자]가 포함된 프롬프트 텍스트',
+      savePrompt: '프롬프트 저장',
+      cancelPrompt: '취소',
+      bookmark: '프롬프트 북마크',
+      unsavePrompt: '북마크 삭제',
+      removePrompt: '프롬프트 삭제',
+      suggestedByCore: 'OpenAmer 추천',
+      createdByYou: '내가 만든 프롬프트',
+      insertHint: '프롬프트에서 누르면 작성창에 삽입됩니다',
+      topics: {
+        analyze: '분석',
+        ask: '질문',
+        assist: '지원',
+        followUp: '후속',
+        code: '코드',
+        create: '생성',
+        edit: '편집',
+        learn: '학습',
+        optimize: '최적화',
+        personalize: '개인화',
+        prepare: '준비',
+        troubleshoot: '문제 해결'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: '[목적]에 대해 인공지능 지원 분석과 수동 분석을 비교: 강점, 사각지대, 어떤 경우에 어느 방법이 더 나은지.',
+          title: '인공지능과 수동 분석 비교'
+        },
+        'compare-options': {
+          body: '[프로젝트]에 대해 [옵션 가]와 [옵션 나]의 장단점을 같은 기준으로 나열한 뒤 이유와 함께 하나를 추천하세요.',
+          title: '옵션 가와 나 비교 검토'
+        },
+        'compare-history': {
+          body: '[프로젝트 또는 접근법]이 [시간 범위] 동안 어떻게 수행됐는지 비교하고 여전히 적용되는 교훈을 추출하세요.',
+          title: '과거 성과 비교'
+        },
+        'summarize-differences': {
+          body: '[사용 사례]에 대해 [도구 1]과 [도구 2]의 핵심 차이를 표로 요약: 기능, 비용, 노력, 위험.',
+          title: '도구 차이 요약'
+        },
+        'root-cause': {
+          body: '[증상]을 분석하고 근본 원인을 부수 효과와 분리하세요. 각 가설마다 이를 반증할 검사를 명시하세요.',
+          title: '원인과 증상 분리'
+        },
+        'measure-claim': {
+          body: '내 주장은 [주장]입니다. 이를 입증하거나 반증할 정확한 측정을 정의한 뒤 실행하고 수치를 보고하세요.',
+          title: '주장을 측정으로 전환'
+        },
+        'clarify-scope': {
+          body: '[작업]을 구현하기 전에 답변이 설계를 가장 크게 바꿀 다섯 가지 질문을 저에게 물으세요.',
+          title: '구축 전 명확화'
+        },
+        'challenge-assumptions': {
+          body: '이 계획이 [영역]에 대해 전제하는 모든 가정을 나열해. 검증된 것과 추측인 것을 표시해.',
+          title: '숨은 가정 드러내기'
+        },
+        'whats-missing': {
+          body: '여기서 [목표]를 완료라고 하려면 무엇이 빠졌어? 증거, 테스트, 문서, 오류 처리의 공백을 각각 따로 말해.',
+          title: '아직 빠진 것'
+        },
+        'decision-record': {
+          body: '[결정]에 대한 짧은 결정 기록을 써 줘: 맥락, 검토한 선택지, 선택, 결과, 그리고 이를 뒤집을 조건.',
+          title: '결정 기록 작성'
+        },
+        'second-opinion': {
+          body: '[계획 또는 코드]의 회의적인 검토자로 행동해. 어디서 가장 먼저 깨질 것 같고, 그에 대한 가장 저렴한 방어책은 뭐야?',
+          title: '두 번째 의견 구하기'
+        },
+        'plan-my-day': {
+          body: '이 프로젝트의 미완료 작업을 영향도순으로 정렬하고, 오늘 해야 할 세 가지를 각각의 이유와 함께 골라 줘.',
+          title: '내 하루 계획'
+        },
+        'summarize-thread': {
+          body: '이 대화를 요약해: 내린 결정, 열린 질문, 다음에 일어날 일. 150단어 이내로 유지해.',
+          title: '이 스레드 요약'
+        },
+        'draft-reply': {
+          body: '[메시지]에 대한 답장을 내 말투로 초안 작성해: 짧고 사실만, 군더더기 없이. 그들에게서 내가 아직 필요한 한 가지를 꼽아.',
+          title: '답장 초안'
+        },
+        checklist: {
+          body: '[목표]를 항목별 검증 단계가 있는 순서형 체크리스트로 바꿔, 증거 없이는 완료 표시할 수 없게 해.',
+          title: '체크리스트로 바꾸기'
+        },
+        'meeting-notes': {
+          body: '이 메모를 담당자와 다음 단계가 있는 실행 항목으로 바꾸고, 아직 정해지지 않은 것을 나열해.',
+          title: '메모를 실행 항목으로'
+        },
+        'resume-work': {
+          body: '이 프로젝트의 현재 상태를 읽고, 우리가 정확히 어디서 멈췄는지, 무엇이 검증됐는지, 단 하나의 다음 단계를 말해.',
+          title: '멈춘 곳에서 이어가기'
+        },
+        'find-open-todos': {
+          body: '이 프로젝트에서 TODO, FIXME, 절반만 끝난 코드 경로를 찾고, 방치할 경우 위험도순으로 순위를 매겨.',
+          title: '미완료 지점 찾기'
+        },
+        'recap-session': {
+          body: '[주제]에 대한 지난 세션을 다시 정리해: 디스크에서 무엇이 바뀌었는지, 무엇이 주장만 됐는지, 무엇이 아직 증명이 필요한지.',
+          title: '지난 세션 다시 정리'
+        },
+        'catch-up-changes': {
+          body: '[날짜 또는 커밋] 이후 이 저장소에서 무엇이 바뀌었는지 보여 주고, 동작 변경과 리팩터링 및 포맷팅을 분리해.',
+          title: '변경 사항 파악하기'
+        },
+        'restore-context': {
+          body: '[task]에 대한 컨텍스트를 저장소와 노트를 바탕으로 다시 구성: 무엇을 하는지, 어떻게 테스트되는지, 어디에서 주로 깨지는지.',
+          title: '컨텍스트 복원하기'
+        },
+        'code-review': {
+          body: '현재 변경 사항을 회귀, 빠진 엣지 케이스, 누락된 테스트 관점에서 리뷰. 심각도별로 파일과 라인 번호와 함께 결과 보고.',
+          title: '코드 리뷰'
+        },
+        'implementation-plan': {
+          body: '코드를 건드리기 전에 짧은 구현 계획 작성: 파일, 변경 순서, 위험 요소, 각 단계 검증 방법.',
+          title: '구현 계획'
+        },
+        'explain-this': {
+          body: '이것이 어떻게 동작하는지 설명하고 핵심 파일 안내: 진입점, 데이터 흐름, 눈에 잘 띄지 않는 부분.',
+          title: '이 코드 설명하기'
+        },
+        'write-tests': {
+          body: '이 변경 사항에 빠진 테스트 작성. 수정 전에는 실패하는 테스트 하나 포함. 실행하고 결과 출력.',
+          title: '빠진 테스트 작성하기'
+        },
+        'find-bug': {
+          body: '[symptom]이 왜 발생하는지 찾기. 한 번에 하나의 가설을 세우고 측정으로 증명하거나 기각한 뒤에야 코드 변경.',
+          title: '버그 찾기'
+        },
+        'tighten-diff': {
+          body: '이 변경 사항을 문제를 해결하는 최소 diff로 축소. 제외할 항목과 그 이유를 나열.',
+          title: 'diff 최소화하기'
+        },
+        'scaffold-feature': {
+          body: '[feature]을 엔드투엔드로 스캐폴딩: 데이터 모델, 진입점, 테스트, 문서. 생성하는 모든 파일명 명시.',
+          title: '기능 스캐폴딩하기'
+        },
+        'write-readme': {
+          body: '이 프로젝트의 README 작성: 무엇을 하는지, 실행 방법, 동작 검증 방법, 알려진 한계.',
+          title: 'README 작성하기'
+        },
+        'api-endpoint': {
+          body: '[resource]용 엔드포인트 추가: 라우트, 검증, 오류 케이스, 케이스별 테스트. 기존 패턴 따르기.',
+          title: '엔드포인트 추가하기'
+        },
+        'ui-component': {
+          body: '[component]을 기존 프리미티브로 구현: 로딩, 빈 상태, 오류, 전체 상태와 키보드 접근성 포함.',
+          title: 'UI 컴포넌트 만들기'
+        },
+        'sample-data': {
+          body: '[entity]용 현실적인 샘플 데이터 생성: UI가 견뎌야 할 엣지 케이스를 드러내는 20개 행.',
+          title: '샘플 데이터 생성하기'
+        },
+        'rename-across': {
+          body: '테스트, 문서, 설정을 포함해 [old name]이(가) 쓰이는 모든 곳을 [new name](으)로 바꿔라. 수정 전에 목록을 먼저 보여줘.',
+          title: '코드베이스 전체 이름 변경'
+        },
+        'extract-function': {
+          body: '[block]을(를) 테스트가 있는 이름 있는 함수로 추출해라. 동작은 그대로 유지하고 그 이름이 맞는 이유를 말해라.',
+          title: '함수 추출'
+        },
+        'migrate-api': {
+          body: '[call site]을(를) [new API](으)로 마이그레이션해라. 모든 동작 차이를 나열하고 각각을 테스트로 덮어라.',
+          title: '새 API로 마이그레이션'
+        },
+        'update-deps': {
+          body: '[dependency]을(를) 최신 호환 버전으로 업데이트하고 검사를 실행한 뒤, 무엇이 깨졌는지와 이를 고친 변경 내용을 보고해라.',
+          title: '의존성 업데이트'
+        },
+        'format-pass': {
+          body: '[path]에 포매터를 별도 커밋으로 실행해 다음 실제 변경을 읽기 쉽게 해라. 변경 내용이 포맷팅뿐임을 증명해라.',
+          title: '포맷만 적용'
+        },
+        'tour-codebase': {
+          body: '이 코드베이스 읽기 투어를 해줘: 전체를 가장 잘 설명하는 다섯 파일을 올바른 순서로, 각각 한 문장으로.',
+          title: '코드베이스 투어'
+        },
+        'teach-concept': {
+          body: '[related thing]에 대해 내가 아는 것에서 시작해 [concept]을(를) 가르쳐줘. 예제 하나와 함정 하나를 포함해서.',
+          title: '개념을 가르쳐줘'
+        },
+        'trace-dataflow': {
+          body: '[value]이(가) 시스템에 들어오는 곳부터 저장되고 렌더링되는 곳까지 추적해라. 각 단계를 파일과 함수로 밝혀라.',
+          title: '데이터 흐름 추적'
+        },
+        'quiz-me': {
+          body: '[topic]에 대해 점점 어려워지는 다섯 문제로 퀴즈를 내고, 내가 틀린 문제를 설명해줘.',
+          title: '퀴즈 내줘'
+        },
+        'reading-list': {
+          body: '[topic]에 대한 짧은 읽기 목록을 줘: 1차 자료를 먼저, 각각 무엇을 답하고 무엇을 답하지 않는지.',
+          title: '읽기 목록 큐레이션'
+        },
+        'profile-hotpath': {
+          body: '[path or function]을(를) 프로파일링하고 상위 세 비용을 숫자로 밝혀라. 측정이 반복될 때까지 아무것도 바꾸지 마라.',
+          title: '핫 패스 프로파일링'
+        },
+        'reduce-tokens': {
+          body: '답을 바꾸는 부분은 잃지 않고 [prompt or request]의 토큰 비용을 절반으로 줄여라. 전후를 보여줘.',
+          title: '토큰 비용 줄이기'
+        },
+        'cache-plan': {
+          body: '[call]의 캐시를 설계해라: 키, 무효화, 오래된 데이터 위험, 그리고 오래된 읽기가 발생할 수 없음을 증명하는 테스트.',
+          title: '캐시 추가'
+        },
+        'query-tuning': {
+          body: '[query]를 더 빠르게 만들고 전후 실행 계획을 보여줘. 계획이 바뀌지 않으면 그 사실을 알리고 멈춰.',
+          title: '쿼리 튜닝'
+        },
+        'bundle-size': {
+          body: '[bundle]이 [size]만큼 커진 원인을 설명하고 동작을 바꾸지 않고 제거해. 크기 차이를 증명해.',
+          title: '번들 크기 줄이기'
+        },
+        'set-tone': {
+          body: '이제부터 [tone, e.g. blunt and short] 스타일로 답해. 코드와 커밋은 영어로 유지해.',
+          title: '말투 설정'
+        },
+        'set-format': {
+          body: '결론을 먼저 답하고, 보조 설명은 최대 세 줄로. 도입 설명 없이, 마지막에 요약도 없이.',
+          title: '답변 형식 설정'
+        },
+        'define-boundaries': {
+          body: '이 프로젝트에 다음 규칙을 기억해: 항상 [do this], 절대 [do that]. 다시 묻지 말고 적용해.',
+          title: '해야 할 것과 하지 않을 것 정의'
+        },
+        'remember-context': {
+          body: '이것을 지속 컨텍스트로 저장해: [fact]. 다시 묻지 않고 앞으로의 세션에서 사용해.',
+          title: '이 컨텍스트 기억하기'
+        },
+        'explain-my-style': {
+          body: '내 최근 메시지를 읽고 작업 스타일을 다섯 가지로 요약한 뒤, 그에 맞추기 위해 무엇을 바꿔야 하는지 알려줘.',
+          title: '내 스타일 읽기'
+        },
+        'release-checklist': {
+          body: '[version]의 릴리스 체크리스트를 작성해: 무엇을 검증했는지, 무엇을 배포하는지, 무엇을 공지하는지, 롤백 트리거는 무엇인지.',
+          title: '릴리스 체크리스트'
+        },
+        'migration-plan': {
+          body: '[change]의 마이그레이션 계획을 작성해: 단계 순서, 두 번 실행해도 안전한 것, 각 단계를 검증하는 방법.',
+          title: '마이그레이션 계획'
+        },
+        'test-plan': {
+          body: '[feature]의 테스트 계획을 작성해: 중요한 케이스, 각 케이스당 테스트 하나, 무엇을 먼저 작성할지.',
+          title: '테스트 계획'
+        },
+        'risk-register': {
+          body: '[plan]의 위험 요소를 발생 가능성, 영향도, 가장 저렴한 조기 신호와 함께 나열해.',
+          title: '위험 목록'
+        },
+        'rollback-plan': {
+          body: '[change]의 롤백 계획을 작성해: 정확한 복구 단계, 보존해야 할 데이터, 롤백 성공을 증명하는 방법.',
+          title: '롤백 계획'
+        },
+        'debug-repro': {
+          body: '[버그]의 최소 재현을 만들고 실패하는 모습을 보여 주세요. 재현이 안정적이기 전에는 수정하지 마세요.',
+          title: '재현 만들기'
+        },
+        'read-stacktrace': {
+          body: '이 스택 트레이스를 읽고, 우리 코드에 속한 첫 프레임을 지목한 뒤, 그 시점의 코드 상태를 말하세요.',
+          title: '스택 트레이스 읽기'
+        },
+        'flaky-test': {
+          body: '[테스트]가 불안정한 이유를 찾으세요: 타이밍, 공유 상태, 환경 중 무엇인가요? 증거를 보고한 뒤 원인을 고치세요.',
+          title: '불안정한 테스트 다루기'
+        },
+        'env-diff': {
+          body: '[대상]이 작동하는 환경과 실패하는 환경을 비교하세요: 버전, 경로, 환경 변수, 권한.',
+          title: '환경 비교'
+        },
+        'recover-state': {
+          body: '이 상태는 손상되었습니다: [증상]. 무엇이 아직 온전한지 확인하고 백업한 뒤, 검증 가능한 단계를 하나씩 밟아 복구하세요.',
+          title: '손상된 상태 복구'
+        }
       }
     }
   },
@@ -2586,7 +2876,7 @@ ${mode} 기본값을 유지하려면 비워 두세요.`,
       restart: '재시작',
       update: '업데이트',
       updateInProgress: '업데이트 진행 중',
-      commitsBehind: (count, branch) => `${count}개 ${count === 1 ? '커밋' : '커밋'}이 ${branch}만큼 뒤처져 있음`,
+      commitsBehind: (count, branch) => `${count}개 커밋 ${count === 1 ? '커밋' : '커밋'}이 ${branch}만큼 뒤처져 있음`,
       desktopVersion: version => `OpenAmer 데스크톱 v${version}`,
       backendVersion: version => `백엔드 v${version}`,
       clientLabel: version => `클라이언트 v${version}`,
@@ -2839,9 +3129,7 @@ ${mode} 기본값을 유지하려면 비워 두세요.`,
       showEarlier: '이전 메시지 표시',
       loadingResponse: 'OpenAmer가 응답을 불러오는 중',
       resumeWhenBackgroundDone: count =>
-        count === 1
-          ? '백그라운드 작업이 완료되면 재개합니다'
-          : `백그라운드 작업 ${count}개가 완료되면 재개합니다`,
+        count === 1 ? '백그라운드 작업이 완료되면 재개합니다' : `백그라운드 작업 ${count}개가 완료되면 재개합니다`,
       thinking: '생각 중',
       today: time => `오늘, ${time}`,
       yesterday: time => `어제, ${time}`,

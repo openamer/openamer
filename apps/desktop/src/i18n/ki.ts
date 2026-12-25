@@ -2245,6 +2245,296 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
         description: 'Taonania ũrĩa code ĩno ĩrĩkũrũka na onania maandĩko ma kũrĩ.',
         text: 'Taonania ũrĩa ĩno ĩrĩkũrũka na onania maandĩko ma kũrĩ.'
       }
+    },
+    promptLab: {
+      title: 'Lab ya cĩũria',
+      description: 'Thiĩaria, rora kũringana na mũtaratara, kana igĩra cĩũria ciaku.',
+      searchPlaceholder: 'Thiĩaria cĩũria',
+      saved: 'Cĩũria cĩigĩrĩte',
+      savedEmpty: 'Gũtirĩ cĩũria cĩigĩrĩte rĩu',
+      topicsTitle: 'Mĩtaratara',
+      showLess: 'Onania hanini',
+      showMore: 'Onania hingĩ',
+      filterAll: 'Ciothe',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Ciakwa',
+      empty: 'Gũtirĩ kĩũria kĩringana',
+      emptyHint: 'Thuura mũtaratara ũngĩ kana thima rĩaria.',
+      newPrompt: 'Kĩũria kĩerũ',
+      newPromptTitle: 'Rĩĩtwa',
+      newPromptBody: 'Mũandĩkĩre wa kĩũria na [mĩhaka]',
+      savePrompt: 'Igĩra kĩũria',
+      cancelPrompt: 'Tiga',
+      bookmark: 'Menya kĩũria',
+      unsavePrompt: 'Ethia kĩmenyithia',
+      removePrompt: 'Thima kĩũria',
+      suggestedByCore: 'Kĩhunjĩrio nĩ OpenAmer',
+      createdByYou: 'Kĩthondeketwo nĩ we',
+      insertHint: 'Kĩũria kĩmwe gĩikĩrĩrĩra mũandĩki',
+      topics: {
+        analyze: 'Cũrĩria',
+        ask: 'Kikia',
+        assist: 'Thamutha',
+        followUp: 'Kufuatilia',
+        code: 'Kandika',
+        create: 'Thungika',
+        edit: 'Hariri',
+        learn: 'Kigia',
+        optimize: 'Kubora',
+        personalize: 'Githia',
+        prepare: 'Yandaika',
+        troubleshoot: 'Sagua matatizo'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Linganisha uchambuzi wa AI uliotumika na uchambuzi wa mkono kwa [purpose]: nguvu, mapengo, na njia ipi inashinda kwa kila hali.',
+          title: 'Linganisha AI na uchambuzi wa mkono'
+        },
+        'compare-options': {
+          body: 'Orodhesha manufaa na hasara za [Option A] na [Option B] kwa [project] kwa kutumia vigezo vile vile, kisha pendekeza moja pamoja na sababu yake.',
+          title: 'Pima chaguo A na B'
+        },
+        'compare-history': {
+          body: 'Linganisha jinsi [projects or approaches] zilivyofanya kwa [time range] na toa mafunzo yanayotumika bado.',
+          title: 'Linganisha utendaji wa zamani'
+        },
+        'summarize-differences': {
+          body: 'Muhtasari tofauti kuu kati ya [tool 1] na [tool 2] kwa [use case] katika jedwali: uwezo, gharama, juhudi, hatari.',
+          title: 'Muhtasari wa tofauti za zana'
+        },
+        'root-cause': {
+          body: 'Chambua [symptom] na utengee chanzo kikuu na athari ya pembeni. Kwa kila nadharia, taja ukaguzi ambao ungeithibitisha kuwa si kweli.',
+          title: 'Tenga chanzo na dalili'
+        },
+        'measure-claim': {
+          body: 'Hoja yangu ni [claim]. Fafanua kipimo hasisi kinachothibitisha au kuthibitisha kuwa si kweli, kisha kikite na ueleze namba.',
+          title: 'Badilisha hoja kuwa kipimo'
+        },
+        'clarify-scope': {
+          body: 'Kabla ya kutekeleza [task], niulize maswali matano ambayo majibu yake yatabadilisha muundo zaidi.',
+          title: 'Fafanua kabla ya kujenga'
+        },
+        'challenge-assumptions': {
+          body: 'List every assumption this plan makes about [area]. Mark which ones are verified and which are guesses.',
+          title: 'Expose hidden assumptions'
+        },
+        'whats-missing': {
+          body: 'What is missing here to call [goal] done? Name gaps in evidence, tests, docs and error handling separately.',
+          title: 'What is still missing'
+        },
+        'decision-record': {
+          body: 'Write a short decision record for [decision]: context, options considered, choice, consequences, and what would reverse it.',
+          title: 'Write a decision record'
+        },
+        'second-opinion': {
+          body: 'Act as a skeptical reviewer of [plan or code]. Where would you bet it breaks first, and what is the cheapest guard against that?',
+          title: 'Get a second opinion'
+        },
+        'plan-my-day': {
+          body: 'Sort the open work in this project by impact and pick the three things I should do today, with the reason for each.',
+          title: 'Plan my day'
+        },
+        'summarize-thread': {
+          body: 'Summarize this conversation: decisions made, open questions, and what happens next. Keep it under 150 words.',
+          title: 'Summarize this thread'
+        },
+        'draft-reply': {
+          body: 'Draft a reply to [message] in my voice: short, factual, no filler. Name the one thing I still need from them.',
+          title: 'Draft a reply'
+        },
+        checklist: {
+          body: 'Turn [goal] into an ordered checklist with a verification step per item, so nothing can be marked done without evidence.',
+          title: 'Turn this into a checklist'
+        },
+        'meeting-notes': {
+          body: 'Turn these notes into action items with owner and next step, then list what is still undecided.',
+          title: 'Notes into actions'
+        },
+        'resume-work': {
+          body: 'Read the current state of this project and tell me exactly where we stopped, what is verified, and the single next step.',
+          title: 'Resume where we stopped'
+        },
+        'find-open-todos': {
+          body: 'Search this project for TODO, FIXME and half-finished code paths, then rank them by risk if left alone.',
+          title: 'Find open ends'
+        },
+        'recap-session': {
+          body: 'Recap the last session on [topic]: what changed on disk, what was only claimed, and what still needs proof.',
+          title: 'Recap the last session'
+        },
+        'catch-up-changes': {
+          body: 'Show me what changed in this repo since [date or commit] and separate behaviour changes from refactors and formatting.',
+          title: 'Kĩrĩra kĩa maũndũ marĩa mahindũka'
+        },
+        'restore-context': {
+          body: 'Reke nĩndake kĩmenyo gĩakwa kĩa [task] kuma kũrĩ repo na noti: kĩrĩa kĩrĩkũrĩka, ũrĩa kĩgerigwo, na handũ harĩa kĩnyaraga.',
+          title: 'Gũca kĩmenyo gĩakwa'
+        },
+        'code-review': {
+          body: 'Thuthuria maũndũ marĩa mahindũka nĩguo ũone kũrĩa kũna, maũndũ marĩa matigwo, na thigirĩro cia kũndũ. Heana ripoti kũringana na ũritũ, na ũtũũre ũtũũra failyi na mũrari.',
+          title: 'Kũthuthuria kōdu'
+        },
+        'implementation-plan': {
+          body: 'Andĩka mũbango mũkũrũ wa kũreka kōdu: failyi, ũrĩa maũndũ makĩndũka, kĩrĩa gĩtũũraga kĩrĩ kĩhatara, na ũrĩa gũkĩgerigwo.',
+          title: 'Mũbango wa kũreka kōdu'
+        },
+        'explain-this': {
+          body: 'Taalũra ũrĩa ũyũ ũrĩkũrĩka na njĩra ya kũndĩra failyi cia kũrĩ: handũ ha kũambĩrĩria, ũrĩa data ĩthiĩ, na maũndũ marĩa matari mĩhaka.',
+          title: 'Taalũra kōdu ĩno'
+        },
+        'write-tests': {
+          body: 'Andĩka thigirĩro cia kũndũ cia maũndũ marĩa matigwo, na ũtũũre ũandĩka ĩmwe ĩrĩa ĩgaaga mbere ya kũreka kũrĩ. Ciakie na ũone kĩrĩa kĩumĩra.',
+          title: 'Andĩka thigirĩro cia kũndũ cia kũndũ'
+        },
+        'find-bug': {
+          body: 'Rũmĩrĩra nĩkĩ [symptom] gĩkĩkoragwo. Heana wĩra ũmwe na ũmwe, ũmenye kana nĩ wa ma na kĩgerigĩro, na hinda-hinda ũhindũre kōdu.',
+          title: 'Rũmĩrĩra bug'
+        },
+        'tighten-diff': {
+          body: 'Hindũra maũndũ maya nĩguo makuoneke ma nini na mathire thĩna. Andĩka kĩrĩa ũkũtigĩra na nĩkĩ.',
+          title: 'Tũma diff ĩkorwo nini'
+        },
+        'scaffold-feature': {
+          body: 'Haka [feature] kuuma kũambĩrĩria nginya kũrĩkia: data model, handũ ha kũambĩrĩria, thigirĩro na docs. Taĩtĩra failyi ciothe ĩrĩa ũkũũmbĩ',
+          title: 'Haka feature'
+        },
+        'write-readme': {
+          body: 'Andĩka README ya prōjekiti ĩno: kĩrĩa ĩrĩkũrĩka, ũrĩa ĩkũrũrũka, ũrĩa ũkũmenya atĩ nĩ ĩrĩkũrĩka, na mĩhaka ya rĩu.',
+          title: 'Andĩka README'
+        },
+        'api-endpoint': {
+          body: 'Ongeka endpoint ya [resource]: route, validation, maũndũ ma phũtũ na thigirĩro ya kũndũ. Rũmĩrĩra mĩatũ ĩrĩa ya rĩu.',
+          title: 'Ongeka endpoint'
+        },
+        'ui-component': {
+          body: 'Umbĩka [component] na mĩatũ ĩrĩa ya rĩu: states cia loading, empty, error na full, pamwe na keyboard access.',
+          title: 'Umbĩka UI component'
+        },
+        'sample-data': {
+          body: 'Umbĩka data ya mĩhaka ya [entity]: mĩrari 20 ĩrĩa ĩonania maũndũ marĩa UI yaigĩrĩire kũmenya.',
+          title: 'Umbĩka sample data'
+        },
+        'rename-across': {
+          body: 'Gūcūra [old name] rīta [new name] kũndũ guothe kũrĩa kũhũthīrĩtwo, kũrūmīra na thigūku, maandīko na mīatīro. Onania mīanda mbere ya gūcūra.',
+          title: 'Gūcūra rīta thīinī wa codebase'
+        },
+        'extract-function': {
+          body: 'Gūthura [block] ūīke function ĩrĩ rīta na thigūku. Tīgīra mīatīro ta arĩa marī na ūgīre kīonereria kīrīta kīrī kīega.',
+          title: 'Gūthura function'
+        },
+        'migrate-api': {
+          body: 'Gūthutha [call site] kũndũ [new API]. Andīka mīatīro yothe ĩrĩa ĩgarūrĩte na ūīke thigūku ya oga.',
+          title: 'Gūthutha kũndũ API njerū'
+        },
+        'update-deps': {
+          body: 'Gūthutha [dependency] kũndũ version njerū ĩrĩa ĩrutaga wīra, rũgama thigūku, na ūhe ripoti ya kīrĩa kīathire hamwe na diff ĩrĩa ĩrīrīrīire.',
+          title: 'Gūthutha dependencies'
+        },
+        'format-pass': {
+          body: 'Kũhũthīra formatter kũndũ [path] ta commit ĩmwe nīguo gūcūra kũrĩa kũrũmīra gūthomeke wega. Onania atī diff nī ya formatter tū.',
+          title: 'Kũhũthīra formatter tū'
+        },
+        'tour-codebase': {
+          body: 'Nīhereke ūhoro wa codebase ĩno: mīanda ĩtano ĩrĩa ĩtaūrigīra mīatīro mīingī, na mũrūmīro ũrĩa wīega, na kīo kīmwe kīa kīo.',
+          title: 'Gūthoma codebase'
+        },
+        'teach-concept': {
+          body: 'Nīrutīre [concept] kũambīrīria na kīrĩa nīmenye tū kũrĩ [related thing], na ngīrīro ĩmwe na kīonereria kīmwe kĩa kīonereria.',
+          title: 'Nīrutīre concept'
+        },
+        'trace-dataflow': {
+          body: 'Rũmīrīra [value] kũambīrīria kũndũ kũingīra thīinī wa system nginya kũndũ kũhīkanīrĩtwo na kũonanīrio. Twa rīta rīa kũndũ guothe na file na function.',
+          title: 'Rũmīrīra mīatīro ya data'
+        },
+        'quiz-me': {
+          body: 'Nīniūre [topic] na mathūko mathano marĩa marutaga ũhoro mũrũmīru, na ūndīrīre marĩa ndīmenyaga.',
+          title: 'Nīniūre'
+        },
+        'reading-list': {
+          body: 'Nīhereke mīanda mīkū ya gūthoma kũrĩ [topic]: mīanda ya mbere, na kīo kīmwe kīa kīo kīrĩa kīītaūrigīra na kīrĩa gītikītaūrigīra.',
+          title: 'Gūthura mīanda ya gūthoma'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] na ūteithie mīatīro ĩtatū ĩrĩa ĩhũthīraga hinda mīngī na namba. Ndūgarūre kīndū o na kīmwe nginya measurement ĩrīkīrĩtwo.',
+          title: 'Profile hot path'
+        },
+        'reduce-tokens': {
+          body: 'Hūrīra mīatīro ya token ya [prompt or request] nī kīga kīmwe tū tūtikūthire mīatīro ĩrĩa ĩgarūrania mīatīro. Onania mbere na thutha.',
+          title: 'Hūrīra mīatīro ya token'
+        },
+        'cache-plan': {
+          body: 'Design cache ya [call]: key, invalidation, staleness risk na thigūku ĩrĩa ĩonania atī stale read ndīkanīke.',
+          title: 'Ongeza cache'
+        },
+        'query-tuning': {
+          body: 'Hindika [query] na uonyeshe mpango mbele na nyuma. Kama mpango hautengenezwi, sema hivyo na usimame.',
+          title: 'Lenga query'
+        },
+        'bundle-size': {
+          body: 'Eleza kinachofanya [bundle] kukua kwa [size] na ukiondoe bila kubadilisha tabia. Onyesha uthibitisho wa tofauti ya ukubwa.',
+          title: 'Punguza bundle'
+        },
+        'set-tone': {
+          body: 'Kuanzia sasa jibu kwa [tone, kwa mfano mkali na mfupi]. Weka msimbo na commits kwa Kiingereza.',
+          title: 'Weka toni'
+        },
+        'set-format': {
+          body: 'Jibu kwa matokeo kwanza, kisha mistari mitatu ya kusaidia. Hakuna utangulizi, hakuna muhtasari mwishoni.',
+          title: 'Weka muundo wa jibu'
+        },
+        'define-boundaries': {
+          body: 'Kumbuka sheria hizi za mradi huu: kila wakati [fanya hii], kamwe [fanya hiyo]. Tumia bila kuuliza tena.',
+          title: 'Fafanua zilizofanywa na zisizofanywa'
+        },
+        'remember-context': {
+          body: 'Hifadhi hii kama muktadha wa kudumu: [fact]. Tumia katika mazungumzo yajayo bila kuuliza.',
+          title: 'Kumbuka muktadha huu'
+        },
+        'explain-my-style': {
+          body: 'Soma ujumbe wangu wa mwisho na ueleze mtindo wangu wa kazi kwa makpointi matano, kisha niambie unapaswa kubadilisha nini ili kukufaa.',
+          title: 'Soma mtindo wangu'
+        },
+        'release-checklist': {
+          body: 'Andika orodha ya ukaguzi wa kutolewa kwa [version]: nini kilichothibitishwa, nini kinachotolewa, nini kinachotangazwa, na kituo cha kurejesha.',
+          title: 'Orodha ya ukaguzi wa kutolewa'
+        },
+        'migration-plan': {
+          body: 'Andika mpango wa uhamisho kwa [change]: mpangilio wa hatua, kile kinachoweza kuendeshwa mara mbili kwa usalama, na jinsi ya kuthibitisha kila hatua.',
+          title: 'Mpango wa uhamisho'
+        },
+        'test-plan': {
+          body: 'Andika mpango wa majaribio kwa [feature]: kesi zinazohusu, kila moja test moja, na ile ungeandika kwanza.',
+          title: 'Mpango wa majaribio'
+        },
+        'risk-register': {
+          body: 'Orodhesha hatari za [plan] pamoja na uwezekano, athari na ishara ya awali ya bei rahisi kwa kila moja.',
+          title: 'Kadi ya hatari'
+        },
+        'rollback-plan': {
+          body: 'Andika mpango wa kurejesha kwa [change]: hatua sahihi za kurudi nyuma, data inayopaswa kuhifadhiwa, na jinsi ya kuthibitisha kurejesha kulifanya kazi.',
+          title: 'Mpango wa kurejesha'
+        },
+        'debug-repro': {
+          body: 'Build the smallest reproduction of [bug] and show it failing. No fix before the repro is reliable.',
+          title: 'Build a reproduction'
+        },
+        'read-stacktrace': {
+          body: 'Read this stack trace, name the first frame that belongs to us, and say what state the code was in at that point.',
+          title: 'Read the stack trace'
+        },
+        'flaky-test': {
+          body: 'Find out why [test] is flaky: is it timing, shared state or the environment? Report the evidence, then fix the cause.',
+          title: 'Tame a flaky test'
+        },
+        'env-diff': {
+          body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
+          title: 'Compare environments'
+        },
+        'recover-state': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Recover a broken state'
+        }
+      }
     }
   },
   statusStack: {

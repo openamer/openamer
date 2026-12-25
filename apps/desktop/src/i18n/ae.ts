@@ -1905,7 +1905,297 @@ export const ae = defineLocale({
     previewLabel: label => `𐬀𐬀𐬌𐬀𐬌 ${label}`,
     couldNotPreview: label => `𐬀𐬀𐬌𐬀𐬌 ${label}`,
     removeAttachment: label => `vīspā ${label}`,
-    url: 'URL…'
+    url: 'URL…',
+    promptLab: {
+      title: 'Šāidhya-izāra',
+      description: 'Srōdāiti, astairiyā-šāiti pāiti, aēθa-šāidhyā-šāiti nišāiti.',
+      searchPlaceholder: 'Šāidhyā srōdāiti',
+      saved: 'Nišāiti-yeiti šāidhyā',
+      savedEmpty: 'Nišāiti-yeiti šāidhyā aēvam nē',
+      topicsTitle: 'Astairiyā',
+      showLess: 'Frādaiti kam',
+      showMore: 'Frādaiti mōža',
+      filterAll: 'Mēm',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Toi-ast',
+      empty: 'Šāidhyā mēm hāmanāiti nē',
+      emptyHint: 'Astairiya aēθa-ast pāiti, aēθa srōdā apāiti.',
+      newPrompt: 'Šāidhya naviya',
+      newPromptTitle: 'Nāman',
+      newPromptBody: 'Šāidhya frashnō [placeholders]-astairiyā',
+      savePrompt: 'Šāidhya nišāiti',
+      cancelPrompt: 'Apāiti',
+      bookmark: 'Šāidhya nišāiti-nāman',
+      unsavePrompt: 'Nišāiti-nāman apāiti',
+      removePrompt: 'Šāidhya nibarāiti',
+      suggestedByCore: 'OpenAmer-ast hāvaēna',
+      createdByYou: 'Toi-ast kərāna',
+      insertHint: 'šāidhyā-ast mānō-kərāya-iti frādaiti',
+      topics: {
+        analyze: 'Pārsāiti',
+        ask: '𐬀𐬀𐬌',
+        assist: '𐬌𐬀𐬌𐬌',
+        followUp: '𐬀𐬌𐬀𐬌',
+        code: '𐬌𐬀𐬌',
+        create: '𐬀𐬌𐬀',
+        edit: '𐬀𐬌𐬀𐬌',
+        learn: '𐬀𐬌𐬀',
+        optimize: '𐬀𐬌𐬀𐬌',
+        personalize: '𐬀𐬌𐬀𐬌',
+        prepare: '𐬀𐬌𐬀',
+        troubleshoot: '𐬀𐬌𐬀𐬌'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 [purpose]: 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
+        },
+        'compare-options': {
+          body: '𐬀𐬌𐬀𐬌 [Option A] 𐬀𐬌𐬀𐬌 [Option B] [project] 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 A 𐬀𐬌𐬀𐬌 B'
+        },
+        'compare-history': {
+          body: '𐬀𐬌𐬀𐬌 [projects or approaches] [time range] 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
+        },
+        'summarize-differences': {
+          body: '𐬀𐬌𐬀𐬌 [tool 1] 𐬀𐬌𐬀𐬌 [tool 2] [use case]: 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
+        },
+        'root-cause': {
+          body: '𐬀𐬌𐬀𐬌 [symptom] 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌. 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
+        },
+        'measure-claim': {
+          body: '𐬀𐬌𐬀𐬌 [claim]. 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
+        },
+        'clarify-scope': {
+          body: '𐬀𐬌𐬀𐬌 [task], 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
+        },
+        'challenge-assumptions': {
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 [area] 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
+        },
+        'whats-missing': {
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 [goal] 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
+        },
+        'decision-record': {
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 [decision] 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
+        },
+        'second-opinion': {
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 [plan or code] 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
+        },
+        'plan-my-day': {
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
+        },
+        'summarize-thread': {
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
+        },
+        'draft-reply': {
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 [message] 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
+        },
+        checklist: {
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 [goal] 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
+        },
+        'meeting-notes': {
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
+        },
+        'resume-work': {
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
+        },
+        'find-open-todos': {
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
+        },
+        'recap-session': {
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 [topic] 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
+        },
+        'catch-up-changes': {
+          body: 'Show me what changed in this repo since [date or commit] and separate behaviour changes from refactors and formatting.',
+          title: 'Catch up on changes'
+        },
+        'restore-context': {
+          body: 'Rebuild my context for [task] from the repo and the notes: what it does, how it is tested, and where it usually breaks.',
+          title: 'Restore my context'
+        },
+        'code-review': {
+          body: 'Review the current change for regressions, dropped edge cases and missing tests. Report findings by severity, with the file and line.',
+          title: 'Code review'
+        },
+        'implementation-plan': {
+          body: 'Write a short implementation plan before touching code: files, order of changes, risks, and how each step is verified.',
+          title: 'Implementation plan'
+        },
+        'explain-this': {
+          body: 'Explain how this works and point me to the key files: entry point, data flow, and the non-obvious part.',
+          title: 'Explain this code'
+        },
+        'write-tests': {
+          body: 'Write the tests this change is missing, including one that fails before the fix. Run them and show the output.',
+          title: 'Write the missing tests'
+        },
+        'find-bug': {
+          body: 'Find why [symptom] happens. Form one hypothesis at a time, prove or kill it with a measurement, and only then change code.',
+          title: 'Find the bug'
+        },
+        'tighten-diff': {
+          body: 'Reduce this change to the smallest diff that solves the problem. List what you would leave out and why.',
+          title: 'Keep the diff small'
+        },
+        'scaffold-feature': {
+          body: 'Scaffold [feature] end to end: data model, entry point, tests and docs. Name every file you create.',
+          title: 'Scaffold a feature'
+        },
+        'write-readme': {
+          body: 'Write a README for this project: what it does, how to run it, how to verify it works, and the known limits.',
+          title: 'Write the README'
+        },
+        'api-endpoint': {
+          body: 'Add an endpoint for [resource]: route, validation, error cases and a test per case. Follow the existing patterns.',
+          title: 'Add an endpoint'
+        },
+        'ui-component': {
+          body: 'Build [component] with the existing primitives: states for loading, empty, error and full, plus keyboard access.',
+          title: 'Build a UI component'
+        },
+        'sample-data': {
+          body: 'Generate realistic sample data for [entity]: 20 rows that expose the edge cases the UI must survive.',
+          title: 'Generate sample data'
+        },
+        'rename-across': {
+          body: 'Nōman [old name] ba [new name] kart har kōdē ke kōd šāyad, āzāy-ē, wēzār-ē o pāband-ē ham. Peitān kōdē rāyēš kā kart.',
+          title: 'Nōman kart har kōd-bā sarvō'
+        },
+        'extract-function': {
+          body: '[block] ba nōmand kārē dārayēš āzāy ham. Kārē vāžirē nēhē o rāyēš kā nōman čē rāst.',
+          title: 'Kārē dārayēš'
+        },
+        'migrate-api': {
+          body: '[call site] ba [new API] kōšēš. Har kārē vāžirē rāyēš kā o har yek āzāy ham.',
+          title: 'Kōšēš ba API nōwē'
+        },
+        'update-deps': {
+          body: '[dependency] ba bərəθ nōwē-ē hamēzōdē kart, pāzēšē kārt o rāyēš kā čē šōdērēst, pātāy-ē ke šōdērēst ham.',
+          title: 'Bāvar-ē kart'
+        },
+        'format-pass': {
+          body: 'Rāzēšē [path] sarvō kārt, ke yek nižbārē dārayēš, ta kārē nōwē wēzānē bāš. Pātāy rāyēš kā rāzēšē tanē.',
+          title: 'Tanē rāzēš'
+        },
+        'tour-codebase': {
+          body: 'Kōd-bā nōwē wāžmēš dēdēš: panč kərə ke ziyādēt rāyēš kōdē dēkənd, bā ōrēmē, har yekē jāyē.',
+          title: 'Kōd-bā wāžm'
+        },
+        'teach-concept': {
+          body: '[concept] mān ākōšēš az mān dānistē [related thing] kōpē, yek nāmag-ē kārd o yek pāl.',
+          title: 'Bān mān ākōš'
+        },
+        'trace-dataflow': {
+          body: '[value] az kōdē ke ba kārīšōm āyōd tā kōdē ke ūrīyēš o dēsāriyēš. Har pālē nōman ba kərə o kārē rāyēš kā.',
+          title: 'Dāta vāžm'
+        },
+        'quiz-me': {
+          body: '[topic] mān panč pārsē pārs, ke ziyādēt dōšānē, pasē pārsē ke na dēzēm rāyēš kā.',
+          title: 'Mān pārs'
+        },
+        'reading-list': {
+          body: '[topic] sarvō wēzār-ē kūtāhē dēdēš: bun kārwār-ē aškōdē, har yekē rāyēš kā čē pārsē o čē na pārsē.',
+          title: 'Wēzār-ē kūtāhē'
+        },
+        'profile-hotpath': {
+          body: '[path or function] pālē kā o se kārē ziyādēt rāyēš nōman ba ādamē. Tā pālē dōrē kārē na kart.',
+          title: 'Vāžmē dōšānē pāl'
+        },
+        'reduce-tokens': {
+          body: '[prompt or request] tōkēn kārē rāyēš niyāftē nērəvē, bē pālē ke pārsē vāžirē kart. Peitān o pasē rāyēš kā.',
+          title: 'Tōkēn kārē niyāftē'
+        },
+        'cache-plan': {
+          body: '[call] pālē kārēš kā: kīl, nēkōrī, kōhē pāl o āzāyē ke rāyēš kā kōhē wāžirē na šāyad.',
+          title: 'Add a cache'
+        },
+        'query-tuning': {
+          body: 'Make [query] faster and show the plan before and after. If the plan does not change, say so and stop.',
+          title: 'Tune the query'
+        },
+        'bundle-size': {
+          body: 'Explain what made [bundle] grow by [size] and remove it without changing behaviour. Prove the size difference.',
+          title: 'Shrink the bundle'
+        },
+        'set-tone': {
+          body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
+          title: 'Set the tone'
+        },
+        'set-format': {
+          body: 'Answer with the result first, then at most three supporting lines. No preamble, no summary at the end.',
+          title: 'Set the answer format'
+        },
+        'define-boundaries': {
+          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
+          title: 'Define do and do not'
+        },
+        'remember-context': {
+          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
+          title: 'Remember this context'
+        },
+        'explain-my-style': {
+          body: 'Read my last messages and describe my working style in five points, then tell me what you should change to fit it.',
+          title: 'Read my style'
+        },
+        'release-checklist': {
+          body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
+          title: 'Release checklist'
+        },
+        'migration-plan': {
+          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
+          title: 'Migration plan'
+        },
+        'test-plan': {
+          body: 'Write the test plan for [feature]: the cases that matter, one test each, and which one you would write first.',
+          title: 'Test plan'
+        },
+        'risk-register': {
+          body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
+          title: 'Risk register'
+        },
+        'rollback-plan': {
+          body: 'Write the rollback plan for [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
+          title: 'Rollback plan'
+        },
+        'debug-repro': {
+          body: 'Build the smallest reproduction of [bug] and show it failing. No fix before the repro is reliable.',
+          title: 'Build a reproduction'
+        },
+        'read-stacktrace': {
+          body: 'Read this stack trace, name the first frame that belongs to us, and say what state the code was in at that point.',
+          title: 'Read the stack trace'
+        },
+        'flaky-test': {
+          body: 'Find out why [test] is flaky: is it timing, shared state or the environment? Report the evidence, then fix the cause.',
+          title: 'Tame a flaky test'
+        },
+        'env-diff': {
+          body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
+          title: 'Compare environments'
+        },
+        'recover-state': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Recover a broken state'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Kārīyē',
