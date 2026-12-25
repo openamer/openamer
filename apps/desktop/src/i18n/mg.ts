@@ -2195,6 +2195,296 @@ Avelao ho foana mba hitazonana ny fanaovana mahazatra ${mode}.`,
         description: "Hazavao tsikelikely ny fiasan'ny kaody voafidy ary asio rohy mankany amin'ny rakitra fototra.",
         text: "Azafady, hazavao ny fomba fiasan'ity ary tondroy ahy ny rakitra fototra."
       }
+    },
+    promptLab: {
+      title: 'Laboratiora prompt',
+      description: 'Karohy, jereo araka ny lohahevitra, na tehirizo ny prompt anao manokana.',
+      searchPlaceholder: 'Tadiavo ny prompt',
+      saved: 'Prompt tehirizana',
+      savedEmpty: 'Tsy mbola misy prompt tehirizana',
+      topicsTitle: 'Lohahevitra',
+      showLess: 'Hatrehano kely',
+      showMore: 'Hatrehano betsaka',
+      filterAll: 'Rehetra',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Anako',
+      empty: 'Tsy misy prompt mifanaraka',
+      emptyHint: 'Safidio lohahevitra hafa na fadio ny karohy.',
+      newPrompt: 'Prompt vaovao',
+      newPromptTitle: 'Lohateny',
+      newPromptBody: 'Text prompt misy [placeholders]',
+      savePrompt: 'Tehirizo ny prompt',
+      cancelPrompt: 'Hanafoana',
+      bookmark: "Manoratra ny prompt amin'ny bookmark",
+      unsavePrompt: 'Esory ny bookmark',
+      removePrompt: 'Hamafa ny prompt',
+      suggestedByCore: "Atolotra an'OpenAmer",
+      createdByYou: 'Nataonao',
+      insertHint: "amin'ny prompt dia mametraka azy ao amin'ny mpandrafana",
+      topics: {
+        analyze: 'Tataro',
+        ask: 'Fanontaniana',
+        assist: 'Mpanampy',
+        followUp: 'Fanaraha-maso',
+        code: 'Kaody',
+        create: 'Hamorona',
+        edit: 'Hanitsiana',
+        learn: 'Hianatra',
+        optimize: 'Hampitao',
+        personalize: 'Mameno ny manokana',
+        prepare: 'Manomana',
+        troubleshoot: 'Mamaly ny olana'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: "Ampitahao ny famakiana miaraka amin'ny AI sy ny famakiana tanteraka ho an'ny [tanjona]: ny hery, ny toerana tsy hita, ary ny fomba tsara indrindra ho an'ny toe-tsitrapy tsirairay.",
+          title: 'Ampitahao ny AI sy ny famakiana tanteraka'
+        },
+        'compare-options': {
+          body: "Lazao ny tombontsoa sy ny fomba ratsy amin'ny [Safidy A] sy [Safidy B] ho an'ny [tetikasa] amin'ny ireo fepetra mitovy, dia asehoy ny iray miaraka amin'ny antony.",
+          title: 'Ampitahao ny safidy A sy B'
+        },
+        'compare-history': {
+          body: "Ampitahao ny fomba niasan'ny [tetikasa na fomba] tao anatin'ny [fotoana] ary alao ny lesona mbola ampiharana.",
+          title: 'Ampitahao ny fahombiazana teo aloha'
+        },
+        'summarize-differences': {
+          body: "Fintino ao anaty tabilao ny fahasamihana efa manan-danja eo amin'ny [fitaovana 1] sy [fitaovana 2] ho an'ny [tranga fampiasana]: ny fahafahana, ny vidiny, ny fanaintainana, ny loza.",
+          title: "Fintino ny fahasamihana eo amin'ny fitaovana"
+        },
+        'root-cause': {
+          body: "Anilizio ny [symptoma] ary saraho ny antony fototra sy ny fiantraikra manan-danja. Ho an'ny tsapana tsirairay, anontanio ny fanamarinana hanafoanana azy.",
+          title: 'Saraho ny antony sy ny symptoma'
+        },
+        'measure-claim': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Ovay ny fino ho fandrefesana'
+        },
+        'clarify-scope': {
+          body: "Alohan'ny hampiharanao ny [dity], anontanio ny dimy fanontaniana ny valiny no tena hanova ny endrika.",
+          title: 'Mazava aloha ny fanomanana'
+        },
+        'challenge-assumptions': {
+          body: 'Tanisa ny fiheverana rehetra ataoni ity drafitra ity momba ny [area]. Mariho izay voamarina sy izay tombantombana.',
+          title: 'Asehoy ny fiheverana miafina'
+        },
+        'whats-missing': {
+          body: "Inona no tsy ampy eto mba hilazana fa vita ny [goal]? Lazao misaraka ny banga amin'ny porofo, fitsapana, antontan-taratasy ary fikirakirana hadisoana.",
+          title: 'Inona no mbola tsy ampy'
+        },
+        'decision-record': {
+          body: "Soraty fanambarana fanapahan-kevitra fohy ho an'ny [decision]: ny toe-javatra, ny safidy nodinihina, ny safidy natao, ny vokany, ary ny mety hamadika izany.",
+          title: 'Soraty ny fanambarana fanapahan-kevitra'
+        },
+        'second-opinion': {
+          body: "Miasà toy ny mpandinika mitsikera ny [plan or code]. Aiza ianao no haminavina fa hitsambikina aloha, ary inona no fiarovana mora indrindra amin'izany?",
+          title: 'Makà hevitra faharoa'
+        },
+        'plan-my-day': {
+          body: "Alaharo amin'ny fiantraikany ny asa misokatra amin'ity tetikasa ity ary safidio ny telo tokony hataoko anio, miaraka amin'ny antony tsirairay.",
+          title: 'Drafito ny androko'
+        },
+        'summarize-thread': {
+          body: 'Fintino ity resadresaka ity: fanapahan-kevitra noraisina, fanontaniana misokatra, ary izay hitranga manaraka. Ataovy latsaky ny 150 teny.',
+          title: 'Fintino ity fifampiresahana ity'
+        },
+        'draft-reply': {
+          body: "Drafito valiny ho an'ny [message] amin'ny feoko: fohy, mifototra amin'ny zava-misy, tsy misy fanampiny. Lazao ilay zavatra iray mbola ilaiko aminy.",
+          title: 'Drafito valiny'
+        },
+        checklist: {
+          body: "Avadiho ho lisitra voalahatra ny [goal], miaraka amin'ny dingana fanamarinana isaky ny singa, mba tsy hisy zavatra azo lazaina ho vita raha tsy misy porofo.",
+          title: 'Avadiho ho lisitra fanamarinana ity'
+        },
+        'meeting-notes': {
+          body: "Avadiho ho asa tokony hatao ireo naoty ireo miaraka amin'ny tompon'andraikitra sy ny dingana manaraka, avy eo lazao izay mbola tsy voafaritra.",
+          title: 'Naoty ho asa'
+        },
+        'resume-work': {
+          body: "Vakio ny toe-javatra misy amin'ity tetikasa ity ary lazao mazava izay niatoantsika, izay voamarina, ary ny dingana iray manaraka.",
+          title: "Hanohy avy teo amin'izay niatoantsika"
+        },
+        'find-open-todos': {
+          body: "Karohy ao amin'ity tetikasa ity ny TODO, FIXME ary ny lalana kaody tsy vita, dia alaharo amin'ny risika raha avela irery izy ireo.",
+          title: 'Tadiavo ny zavatra tsy vita'
+        },
+        'recap-session': {
+          body: "Fintino ny fotoam-piasana farany momba ny [topic]: izay niova teo amin'ny kapila, izay notononina fotsiny, ary izay mbola mila porofo.",
+          title: 'Fintino ny fotoam-piasana farany'
+        },
+        'catch-up-changes': {
+          body: "Asehoy ahy izay niova tao amin'ity repo ity hatramin'ny [date or commit] ary saraho ny fiovan'ny fitondran-tena amin'ny fanavaozana sy ny fandrafetana.",
+          title: "Hampiditra amin'ny fanovana"
+        },
+        'restore-context': {
+          body: "Avereno ny context-ko ho an'ny [task] avy amin'ny repo sy ny fanamarihana: inona no ataony, ahoana no fitsapanana, ary aiza no matetika manitsana.",
+          title: 'Avereno ny context-ko'
+        },
+        'code-review': {
+          body: "Fanaraha-maso ny fanovana ankehitriny ho an'ny regressions, edge case lasa tsy nisy ary tests tsy nisy. Ampio ny valiny araka ny faharetan'ny olana, miaraka amin'ny rakitra sy ny andalana.",
+          title: 'Fanaraha-maso ny kaody'
+        },
+        'implementation-plan': {
+          body: "Soraty ny planin'ny fampiharana fohy alohan'ny hanitsiana kaody: rakitra, filaharan'ny fanovana, loza, ary ny fomba hanamarinana ny dingana tsirairay.",
+          title: "Planin'ny fampiharana"
+        },
+        'explain-this': {
+          body: "Fanazavana ny fomba fiasan'ity sy asio anao ireo rakitra manan-danja: toerana fidirana, ny filahan'ny angona, ary ny tsy mora hitantarana.",
+          title: 'Fanazavana ity kaody ity'
+        },
+        'write-tests': {
+          body: "Soraty ny tests tsy nisy amin'ity fanovana ity, mampitohy ny iray fa tsy mandeha alohan'ny fanamboarana. Alefaso ary asehoy ny valiny.",
+          title: 'Soraty ny tests tsy nisy'
+        },
+        'find-bug': {
+          body: "Tadiavo ny antony mahatonga ny [symptom]. Manoratra hipotesy iray isaky ny ora, porofo na rarano amin'ny fan measurements, dia vao ovay ny kaody.",
+          title: 'Tadiavo ny bug'
+        },
+        'tighten-diff': {
+          body: 'Ampitsoho ity fanovana ity ho diff kely indrindra maha manaha ny olana. Lisio ny tsy hampidirinao sy ny antony.',
+          title: 'Hampitsoha ny diff'
+        },
+        'scaffold-feature': {
+          body: "Amboary ny [feature] manontolo: modely ny angona, toerana fidirana, tests ary antontan-taratasy. Anontanio ny anaran'ny rakitra tsirairay ao am-bo.",
+          title: 'Amboary ny feature'
+        },
+        'write-readme': {
+          body: "Soraty ny README ho an'ity tetik'asa ity: inona no ataony, ahoana no ampiasaina, ahoana no hanamarinana ny fiasany, ary ny fetra fantatra.",
+          title: 'Soraty ny README'
+        },
+        'api-endpoint': {
+          body: "Ampio ny endpoint ho an'ny [resource]: lalana, fanamarinana, tranga diso ary test isaky ny tranga. Ara ny lojika efa misy.",
+          title: 'Ampio ny endpoint'
+        },
+        'ui-component': {
+          body: "Amboary ny [component] amin'ny primitives efa misy: toeja loading, tsy misy, diso ary feno, miaraka amin'ny fampidirana amin'ny lakile.",
+          title: 'Amboary ny singa UI'
+        },
+        'sample-data': {
+          body: "Generao ny angona santion manan-k reality ho an'ny [entity]: 20 andalana mampiseho ny edge case tsy maintsy tratran'ny UI.",
+          title: 'Generao ny angona santion'
+        },
+        'rename-across': {
+          body: "Renameza [old name] ho [new name] amin'ny toerana rehetra ampiasaina, ka hatramin'ny tests, docs ary config. Asehoy ny lisitra alohan'ny fanovana.",
+          title: 'Fanovana anarana manerana ny codebase'
+        },
+        'extract-function': {
+          body: "Esory [block] ho function manana anarana miaraka amin'ny test. Ataovy mitovy ny fomba miasa ary lazaino ny antony mahafinaritra ny anarana.",
+          title: 'Fanesorana function'
+        },
+        'migrate-api': {
+          body: "Migrate [call site] ho [new API]. Lisitry ny fomba miasa samihafa ary sakafy tsirairay amin'ny test.",
+          title: "Fampidirana amin'ny API vaovao"
+        },
+        'update-deps': {
+          body: "Ampahafantaro [dependency] ho ny version compatibile vaovao indrindra, ataovy ny fanamarinana, ary tataho ny nandratana azy miaraka amin'ny diff nampitsara azy.",
+          title: 'Fanampahafantarana ny dependancies'
+        },
+        'format-pass': {
+          body: "Ampiharo ny formatter amin'ny [path] amin'ny commit manokana mba ho mora vakiana ny fanovana tena izy manaraka. Porofoy fa ny diff dia formatage ihany.",
+          title: 'Pass formatage ihany'
+        },
+        'tour-codebase': {
+          body: "Omeo ahy ny fitsapana famakiana ny codebase: ny dimy ireo file manazava azy indrindra, amin'ny filahana mety, misy fehezanteny iray isaky.",
+          title: 'Fitsapana ny codebase'
+        },
+        'teach-concept': {
+          body: "Ampianaro ahy ny [concept] manomboka amin'ny efa fantatro momba ny [related thing], misy ohatra iray voafohy sy loza iray.",
+          title: 'Ampianaro ahy ny concept'
+        },
+        'trace-dataflow': {
+          body: "Suivo ny [value] hatramin'ny toerana hidirany amin'ny sistema ka hatramin'ny toerana tehirizina sy asehona azy. Anontanio ny toerana tsirairay amin'ny anarana ny file sy ny function.",
+          title: "Fanaraha-maso ny fiovan'ny angon-drindrina"
+        },
+        'quiz-me': {
+          body: "Fanontaniana ahy momba ny [topic] amin'ny fanontaniana dimy mifarana mafy, dia hazavao ireo tsy hitanako.",
+          title: 'Fanontaniana ahy'
+        },
+        'reading-list': {
+          body: "Omeo ahy ny lisitry boky fohy momba ny [topic]: ny loharano voalohany aloha, ary ho an'ny iraky ny valin'ny fanontaniana azy sy ny tsy valiny.",
+          title: 'Fanomanana lisitry boky vakiana'
+        },
+        'profile-hotpath': {
+          body: "Manoratra profil ny [path or function] ary anontanio ny telo costs lehibe misy isa. Aza manova na inona na inona hatramin'ny averina atao ny fan measurements.",
+          title: 'Manoratra profil ny lalana mafana'
+        },
+        'reduce-tokens': {
+          body: "Hampitoha ny token cost ny [prompt or request] amin'ny half tsy very ny ireo faritra miova ny valiny. Asehoy ny taloha sy ny aorian'ny.",
+          title: 'Hampitohana ny token cost'
+        },
+        'cache-plan': {
+          body: "Designed ny cache ho an'ny [call]: ny key, ny invalidation, ny loza ho latsaka ny angon-drindrina ary ny test porofoy fa tsy mety misy read latsaka.",
+          title: 'Manampy cache'
+        },
+        'query-tuning': {
+          body: 'Ampio [query] haingana kokoa ary asehoy ny plan aloha sy aoriany. Raha tsy miova ny plan, lazao izany ary mijoro.',
+          title: 'Amboary ny query'
+        },
+        'bundle-size': {
+          body: "Fanazavana ny nahatonga [bundle] hivoatra hatramin'ny [size] ary esory izany nefa tsy miova ny fomba fiasana. Porofo ny fahasamihana ny haben'ny.",
+          title: 'Ampitso ny bundle'
+        },
+        'set-tone': {
+          body: "Manomboka izao, valio amin'ny [tone, ohatra: mafy fohy]. Ny code sy ny commits nohitana amin'ny teny anglisy.",
+          title: 'Apetra ny fomba fiteny'
+        },
+        'set-format': {
+          body: 'Valio ny valiny aloha, dia tsy mihoatra ny telo ny andalana fanampiana. Tsy misy fampidirana, tsy misy famintinana aoriany.',
+          title: 'Apetra ny endrika famaliana'
+        },
+        'define-boundaries': {
+          body: "Tadidio ireo fitsipika ireo ho an'ity tetik'asa ity: mandrakariva [atao izany], mihitsy [azao izany]. Ampiharo izany nefa tsy manontany intsony.",
+          title: 'Faritra ny atao sy tsy atao'
+        },
+        'remember-context': {
+          body: "Tehirizo izany ho toy ny tontolon-dalana maharitra: [zava-dehibe]. Ampiasao amin'ny sesa manaraka nefa tsy manontany.",
+          title: 'Tadidio ity tontolon-dalana ity'
+        },
+        'explain-my-style': {
+          body: "Readio ny hafatra farany atolotro ary describio ny fomba fiasako amin'ny dimy teboka, dia lazao amiko ny tokony ho ovaina hanaraka izany.",
+          title: 'Readio ny fomba fiainako'
+        },
+        'release-checklist': {
+          body: "Soraty ny lisitry ny fandefasana ho an'ny [version]: ny voamarina, ny alefa, ny an announcement, ary ny fanombohan'ny rollback.",
+          title: 'Lisitry ny fandefasana'
+        },
+        'migration-plan': {
+          body: "Soraty ny plan migadra ho an'ny [fiovana]: ny filaharana ny dingana, izay azo atao indrofa tsy mananery, ary ny fomba hanamarana ny dingana tsirairay.",
+          title: 'Plan migadra'
+        },
+        'test-plan': {
+          body: "Soraty ny plan fitsapana ho an'ny [feature]: ny tranga manan-danja, test iray isaky ny iray, ary izay soratianao voalohany.",
+          title: 'Plan fitsapana'
+        },
+        'risk-register': {
+          body: "Lisitry ny loza manan'ny [plan] miaraka amin'ny fahafahana, ny fiantraikan'ny, ary ny famantarana haingana mora indrindra ho an'ny tsirairay.",
+          title: 'Lisitry ny loza'
+        },
+        'rollback-plan': {
+          body: "Soraty ny plan rollback ho an'ny [fiovana]: ny dingana marina miverina, ny angona tsy maintsy voatahiry, ary ny fomba hanaporofana fa nahomby ny rollback.",
+          title: 'Plan rollback'
+        },
+        'debug-repro': {
+          body: "Baina reproduction aminy ho an'ny [bug] ho an'ny hoavy. Tsy mivantaka fix ho an'ny reproduction aminy ho an'ny hoavy.",
+          title: 'Baina reproduction'
+        },
+        'read-stacktrace': {
+          body: "Miala ho an'ny trace stack, nomina premier frame ho an'ny hoavy, ary momba ho an'ny etat hoavy ho an'ny fandrosoana ho an'ny fandrosoana ho.",
+          title: "Miala ho an'ny trace stack"
+        },
+        'flaky-test': {
+          body: "Mety ho an'ny test flaky: ho an'ny timing, ho an'ny state partahao aminy ho an'ny environment? Momba ho an'ny evidances, tsy hita fixa ho an'ny ka.",
+          title: 'Mifehy fitsapana tsy azo antoka'
+        },
+        'env-diff': {
+          body: "Mety ho an'ny envirina ho an'ny [thing] manam-poilala ho an'ny hoavy ho an'ny ho an'ny hoavy: versions, paths, env vars, permissions.",
+          title: "Mifanohitra amin'ny tontolo iainana"
+        },
+        'recover-state': {
+          body: "Etat ho an'ny hoavy: [symptom]. Mety ho an'ny ho an'ny ho an'ny hoavy, momba ho an'ny ho an'ny ho an'ny hoavy, back it up, tsy hita repair ho an'ny ho an'ny ho an'ny hoavy ho an'ny ho an'ny hoavy ho an'ny ho an'ny hoavy.",
+          title: 'Mamerina toe-javatra simba'
+        }
+      }
     }
   },
   modelPicker: {

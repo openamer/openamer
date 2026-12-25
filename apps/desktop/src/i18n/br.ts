@@ -2276,7 +2276,7 @@ Lezit goullo evit mirout dre ziouer ${mode}.`,
       insertHint: 'war ur prompt e lakaer anezhañ er skridaozer',
       topics: {
         analyze: 'Dielfennañ',
-        ask: 'Ask',
+        ask: 'Goulenn',
         assist: 'Skoazell',
         followUp: "Kenderc'h",
         code: 'Kod',
@@ -2499,26 +2499,26 @@ Lezit goullo evit mirout dre ziouer ${mode}.`,
         },
         'release-checklist': {
           body: 'Skriva ar release checklist evit [version]: panbed e zo verified, panbed e ship, panbed e zo announced, ha ar rollback trigger.',
-          title: 'Release checklist'
+          title: 'Roll-gwiriañ an embannadur'
         },
         'migration-plan': {
           body: 'Skriva ar migration plan evit [change]: order a steps, panbed e run twice safely, ha panbed e verifyar poch stage.',
-          title: 'Migration plan'
+          title: 'Steuñv treuzlojañ'
         },
         'test-plan': {
           body: 'Skriva ar test plan evit [feature]: ar cases a matter, un test poch, ha panbed e skrivaout kuit.',
-          title: 'Test plan'
+          title: 'Steuñv amprouiñ'
         },
         'risk-register': {
           body: 'Listet ar risks a [plan] gant likelihood, impact ha ar cheapest early signal poch.',
-          title: 'Risk register'
+          title: 'Renabl ar riskloù'
         },
         'rollback-plan': {
           body: 'Skriva ar rollback plan evit [change]: steps back exact, panbed a data must be preserved, ha panbed e prouez ar rollback e feat.',
-          title: 'Rollback plan'
+          title: 'Steuñv adlakaat'
         },
         'debug-repro': {
-          body: "Kreuñit ar reproduk시ounn sleezest evit [bug] ha tudennit e fall. N'eo ket evit kemmañ ken ne veze ket ar reproduk시ounn reliable.",
+          body: "This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.",
           title: 'Kreuñit ur reproduk시ounn'
         },
         'read-stacktrace': {

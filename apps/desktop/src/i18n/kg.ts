@@ -3196,7 +3196,7 @@ Sima na moke mpo na kolinga ${mode} ya moke.`,
           title: 'Kwendá esika oyo twimisimis'
         },
         'find-open-todos': {
-          body: 'Searchá projetí oyo na TODO, FIXME na code paths oyo ekotunguki 完成, sika panga bango na risque oyo ekotunguki kosala.',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'Searchá masolo oyo ekotunguki'
         },
         'recap-session': {
@@ -3269,7 +3269,7 @@ Sima na moke mpo na kolinga ${mode} ya moke.`,
         },
         'update-deps': {
           body: 'Update [dependency] na version ya mopya compatible, run checks, na report what broke with diff that fixed it.',
-          title: 'Update dependencies'
+          title: 'Yidika bima ya kutadila'
         },
         'format-pass': {
           body: 'Run formatter na [path] as commit ya separately bongo next change ya solo e readable. Prove diff yangi formatting kaka.',
@@ -3289,7 +3289,7 @@ Sima na moke mpo na kolinga ${mode} ya moke.`,
         },
         'quiz-me': {
           body: 'Quiz me na [topic] mitano questions oyo ekokoka, then explain those I miss.',
-          title: 'Quiz me'
+          title: 'Mekisa mono'
         },
         'reading-list': {
           body: 'Give me short reading list na [topic]: primary sources first, for each one what it answers na what it does not.',
@@ -3301,7 +3301,7 @@ Sima na moke mpo na kolinga ${mode} ya moke.`,
         },
         'reduce-tokens': {
           body: 'Cut token cost ya [prompt or request] by half without losing parts oyo change answer. Show before na after.',
-          title: 'Reduce token cost'
+          title: 'Kitusa ntalu ya token'
         },
         'cache-plan': {
           body: 'Design cache ya [call]: key, invalidation, staleness risk na test oyo proves stale read ekotambula.',
@@ -3369,7 +3369,7 @@ Sima na moke mpo na kolinga ${mode} ya moke.`,
         },
         'env-diff': {
           body: 'Compare environment wapi [thing] esalaka na wapi ekokoka: versions, paths, variables ya environment, permissions.',
-          title: 'Compare environments'
+          title: 'Fwanisa mazinga'
         },
         'recover-state': {
           body: 'State oyo ekweka: [symptom]. Determine what is still intact, back it up, mpe bofunza step by step, step oyo ekotangamisi.',

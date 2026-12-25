@@ -2238,7 +2238,7 @@ export const iu = defineLocale({
       showMore: 'ᐱᐅᒥᒃ ᑕᑯᒃᓴᐃᓗᒍ',
       filterAll: 'ᑕᒪᐃᓐᓂᒃ',
       filterCore: 'OpenAmer',
-      filterOwn: 'Mine',
+      filterOwn: 'Piga',
       empty: 'ᐱ prompting ᑦᑎᓐᓂᒃ ᓇᓂᒍᑎᑦ ᐊᑕᐅᓯᒪᔪᑦ',
       emptyHint: 'ᐱ prompting ᑦᑎᓐᓂᒃ ᐱᒋᐊᖅᓗᒍ ᐅᕝᕙᓘᓐᓃᑦ ᐄᕈᑎᑐᐃᓐᓇᖅᑐᓂᒃ ᓴᐳᑎᑦᑎᓗᒍ.',
       newPrompt: 'ᐱ prompting ᑦᑎᓐᓂᒃ ᐱᒋᐊᖅᓗᒍ',

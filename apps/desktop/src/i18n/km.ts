@@ -1797,8 +1797,8 @@ export const km = defineLocale({
     colorFor: name => `ពណ៌សម្រាប់ ${name}`,
     setColor: color => `កំណត់ពណ៌ ${color}`,
     skills: count => `${count} ${count === 1 ? 'skill' : 'skills'}`,
-    soulPlaceholder: mode => `The system prompt / persona for this profile.
-Leave blank to keep the ${mode} default.`,
+    soulPlaceholder: mode => `ការណែនាំប្រព័ន្ធ / បុគ្គលិកលក្ខណៈសម្រាប់ប្រវត្តិរូបនេះ។
+ទុកឱ្យទទេ ដើម្បីរក្សាតម្លៃលំនាំដើមរបស់ ${mode}។`,
     invalidName: hint => `ឈ្មោះមិនត្រឹមត្រូវ។ ${hint}`
   },
   cron: {
@@ -2411,7 +2411,7 @@ Leave blank to keep the ${mode} default.`,
           title: 'ប្តូរឈ្មោះទូទាំងកូដ'
         },
         'extract-function': {
-          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
+          body: 'ដកស្រង់ [block] ទៅជាអនុគមន៍ដែលមានឈ្មោះ ជាមួយការសាកល្បង។ រក្សាឥរិយាបថឱ្យដូចគ្នា ហើយពន្យល់ថាហេតុអ្វីឈ្មោះនេះត្រឹមត្រូវ។',
           title: 'ដកមុខងារ'
         },
         'migrate-api': {
@@ -2479,8 +2479,8 @@ Leave blank to keep the ${mode} default.`,
           title: 'កំណត់អ្វីដែលធ្វើ និងអ្វីដែលមិនធ្វើ'
         },
         'remember-context': {
-          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
-          title: 'Remember this context'
+          body: 'រក្សាទុកនេះជាបរិបទឋិតថេរ៖ [fact]។ ប្រើវាក្នុងវគ្គសន្ទនាអនាគតដោយមិនចាំបាច់សួរ។',
+          title: 'ចងចាំបរិបទនេះ'
         },
         'explain-my-style': {
           body: 'អានសារ\u200Bចុងក្រោយរបស់ខ្ញុំ ហើយពិពណ៌នាបែបបទការងាររបស់ខ្ញុំជាចំនួនប្រាំចំណុច បន្ទាប់មកប្រាប់ខ្ញុំថាតើអ្នកគួរតែប្តូរអ្វីដើម្បីសម្របសម្រួល។',
@@ -3434,7 +3434,7 @@ Leave blank to keep the ${mode} default.`,
     zoneCount: count => `${count} តំបន់`
   },
   prompts: {
-    gatewayDisconnected: 'OpenAmer gateway is not connected',
+    gatewayDisconnected: 'ច្រកផ្លូវ OpenAmer មិនបានភ្ជាប់ទេ',
     sudoSendFailed: 'មិនត្រូវការសូមសេរការ sudo',
     secretSendFailed: 'មិនអាចផ្ញើ secret បានទេ',
     sudoTitle: 'ពាក្យសម្ងាត់អ្នកគ្រប់គ្រង',
