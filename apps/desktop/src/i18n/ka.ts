@@ -1520,42 +1520,42 @@ export const ka = defineLocale({
         },
         'second-opinion': {
           body: 'ტაკეთეთ სკეტკი [plan ან code]-ზე. სადაც იქნება, რომ ვთქვათ, რომ ის დაწყდება, და რა არის ყველაზე-cheapest guard-ი?',
-          title: 'Get a second opinion'
+          title: 'მიიღეთ მეორე მოსაზრება'
         },
         'plan-my-day': {
-          body: 'Sort the open work in this project by impact and pick the three things I should do today, with the reason for each.',
+          body: 'დალაგეთ ამ პროექტში ღია სამუშაოები ზემოქმედების მიხედვით და აირჩიეთ სამი რამ, რაც უნდა გავაკეთო დღეს, თითოეული მიზეზით',
           title: 'დღის პლანირება'
         },
         'summarize-thread': {
-          body: 'Summarize this conversation: decisions made, open questions, and what happens next. Keep it under 150 words.',
-          title: 'Summarize this thread'
+          body: 'შეჯამეთ ეს საუბარი: მიღებული გადაწყვეტილებები, ღია კითხვები და მომდევნო ნაბიჯები. შეინარჩუნეთ 150 სიტყვის ფარგლებში',
+          title: 'შეჯამეთ ეს ნაკადი'
         },
         'draft-reply': {
-          body: 'Draft a reply to [message] in my voice: short, factual, no filler. Name the one thing I still need from them.',
-          title: 'Draft a reply'
+          body: 'მოგვწერეთ პასუხის მონახაზი [message]-სთვის ჩემს ხმის მიხედვით: მოკლე, ფაქტობრივი, ზედმეტი არ იყოს. მიუთითეთ ერთი რამ, რაც ჯერ კიდევ მჭირდება მათგან',
+          title: 'მოგვწერეთ პასუხის მონახაზი'
         },
         checklist: {
-          body: 'Turn [goal] into an ordered checklist with a verification step per item, so nothing can be marked done without evidence.',
-          title: 'Turn this into a checklist'
+          body: 'გადაიყვანეთ [goal] დალაგებულ შემოწმების სიად თითოეული ელემენტისთვის გადამოწმების ნაბიჯით, რათა არაფერი ჩაინიშნოს დასრულებულად, თუ არ არის მტკიცებულება',
+          title: 'გადაიყვანეთ ეს შემოწმების სიად'
         },
         'meeting-notes': {
-          body: 'Turn these notes into action items with owner and next step, then list what is still undecided.',
-          title: 'Notes into actions'
+          body: 'გადაიყვანეთ ეს შენიშვნები მოქმედებებად მფლობელით და შემდეგ ნაბიჯით, შემდეგ ჩამოთვალეთ, რაც ჯერ კიდევ არ არის გადაწყვეტილი',
+          title: 'შენიშვნები მოქმედებებად'
         },
         'resume-work': {
-          body: 'Read the current state of this project and tell me exactly where we stopped, what is verified, and the single next step.',
-          title: 'Resume where we stopped'
+          body: 'კითხულეთ ამ პროექტის მიმდინარე მდგომარეობა და მომაწოდეთ ზუსტად, სად შევაჩერეთ, რა არის გადამოწმებული და შემდეგი ერთი ნაბიჯი',
+          title: 'გაგრძელეთ, სადაც შევაჩერეთ'
         },
         'find-open-todos': {
-          body: 'Search this project for TODO, FIXME and half-finished code paths, then rank them by risk if left alone.',
-          title: 'Find open ends'
+          body: 'ძებნეთ ამ პროექტში TODO, FIXME და ნახევრად დასრულებული კოდის გზები, შემდეგ დააფასეთ რისკის მიხედვით, თუ დატოვებთ მათ მარტო',
+          title: 'იპოვეთ ღია დასასრულები'
         },
         'recap-session': {
-          body: 'Recap the last session on [topic]: what changed on disk, what was only claimed, and what still needs proof.',
-          title: 'Recap the last session'
+          body: 'შეჯამეთ ბოლო სესია [topic]-ზე: რა შეიცვალა დისკზე, რა მხოლოდ მოითხოვდა და რა ჯერ კიდევ საჭიროებს დამტკიცებას',
+          title: 'შეჯამეთ ბოლო სესია'
         },
         'catch-up-changes': {
-          body: 'Show me what changed in this repo since [date or commit] and separate behaviour changes from refactors and formatting.',
+          body: 'აჩვენეთ, რა შეიცვალა ამ რეპოში [date or commit]-ის შემდეგ და გამოარჩევთ ქცევის ცვლილებებს რეფაქტორებიდან და ფორმატირებიდან',
           title: 'ცვლილებების გადახედვა'
         },
         'restore-context': {
@@ -1568,7 +1568,7 @@ export const ka = defineLocale({
         },
         'implementation-plan': {
           body: 'წერე მოკლე განხორციელების გეგმა, სანამ კოდს შეწვდები: ფაილები, ცვლილებების მიმდევრობა, რისკები და თითოეული ნაბიჯის შემოწმება',
-          title: 'Implementation plan'
+          title: 'შესრულების გეგმა'
         },
         'explain-this': {
           body: 'განმარტე, როგორ მუშაობს და მიუთითე ძირითადი ფაილები: შესვლის წერტილი, მონაცემთა ნაკადი და არაოჩნეველი ნაწილი',
@@ -1651,7 +1651,7 @@ export const ka = defineLocale({
           title: 'ცხელი გზის პროფაილირება'
         },
         'reduce-tokens': {
-          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'ტოკენების ღირებულების შემცირება'
         },
         'cache-plan': {
@@ -1667,7 +1667,7 @@ export const ka = defineLocale({
           title: 'ბანდლის შემცირება'
         },
         'set-tone': {
-          body: 'ამიერიდან მიპასუხეთ [tone, მაგ. პირდაპირ და მოკლედ]. კოდი და కమిტები დატოვეთ ინგლისურად.',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'ტონალობის განსაზღვრა'
         },
         'set-format': {
@@ -1687,7 +1687,7 @@ export const ka = defineLocale({
           title: 'სტილის გაანალიზება'
         },
         'release-checklist': {
-          body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
+          body: 'წერეთ გამოშვების შემოწმების სია [version]-ისთვის: რა არის გადამოწმებული, რა გამოაქვეყნდება, რა არის გამოცხადებული და როლბექის ტრიგერი',
           title: 'რელიზის ჩეკლისტი'
         },
         'migration-plan': {
@@ -3074,9 +3074,9 @@ export const ka = defineLocale({
     },
     deliveryLabels: {
       local: 'ეს დესკტოპი',
-      telegram: 'ტელეგრამი',
-      discord: 'დისკორდი',
-      slack: 'სლეკი',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'ელფოსტა'
     },
     scheduleLabels: {

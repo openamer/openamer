@@ -1773,7 +1773,7 @@ export const bi = defineLocale({
     failedCreate: 'Yu fail long create profile',
     failedRename: 'Yu fail long rename profile',
     close: 'Klosem profael',
-    nameHint: 'Smal leta, digit, haifen, mo andasコア. Mas stat wetem wan leta o digit.',
+    nameHint: 'Lowercase letters, digits, hyphens, and underscores. Must start with a letter or digit.',
     title: 'Ol profail',
     count: count => `${count} ${count === 1 ? 'profile' : 'profiles'}`,
     search: 'Sersem profael...',
@@ -2177,7 +2177,7 @@ Litim i emti blong kipim ${mode} difolt.`,
       'Jenjem o gohed'
     ],
     attachUrlTitle: 'Atachim wan URL',
-    attachUrlDesc: 'OpenAmer ba i go fensim পেজ ia mo putum i olsem kontekst blong taem ia.',
+    attachUrlDesc: 'OpenAmer will fetch the page and include it as context for this turn.',
     urlPlaceholder: 'https://example.com/post',
     urlHintPre: 'Putum ful URL, olsem ',
     attach: 'Atach',
@@ -2408,51 +2408,51 @@ Litim i emti blong kipim ${mode} difolt.`,
         },
         'rename-across': {
           body: 'Rename [old name] to [new name] everywhere i go used, incl. tests, docs and config. Show the list before editing.',
-          title: 'Rename across the codebase'
+          title: 'Rinema long ful kodbeis'
         },
         'extract-function': {
           body: 'Extract [block] i go a named function i go a test. Keep behaviour identical i go say why the name i right.',
-          title: 'Extract a function'
+          title: 'Extractim wan fankisen'
         },
         'migrate-api': {
           body: 'Migrate [call site] i [new API]. List every behaviour difference i go cover each one i go a test.',
-          title: 'Migrate to the new API'
+          title: 'Migratim i go long niu API'
         },
         'update-deps': {
           body: 'Update [dependency] i the newest compatible version, run the checks, i report what broke i go the diff i fix it.',
-          title: 'Update dependencies'
+          title: 'Aptetim ol dependensi'
         },
         'format-pass': {
           body: 'Run the formatter i [path] i a separate commit i go the next real change i readable. Prove the diff i formatting only.',
-          title: 'Formatter-only pass'
+          title: 'Pas blong fomata nomo'
         },
         'tour-codebase': {
           body: 'Give me a reading tour i this codebase: the five files i go explain most of it, i the right order, i one sentence each.',
-          title: 'Tour the codebase'
+          title: 'Go raon long kodbeis'
         },
         'teach-concept': {
           body: 'Teach me [concept] i go from i go i go already know i go [related thing], i one worked example i i go trap.',
-          title: 'Teach me the concept'
+          title: 'Tijim mi long konsep'
         },
         'trace-dataflow': {
           body: 'Trace [value] i go where i go enters the system i go where i go i stored i rendered. Name each hop i file i function.',
-          title: 'Trace the data flow'
+          title: 'Tresem flo blong data'
         },
         'quiz-me': {
           body: 'Quiz me i go [topic] i five questions i go get harder, i go explain i go miss.',
-          title: 'Quiz me'
+          title: 'Kuisim mi'
         },
         'reading-list': {
           body: 'Give me a short reading list i [topic]: primary sources first, i go each one i go answers i go what i do not.',
-          title: 'Curate a reading list'
+          title: 'Kuratem wan lis blong rid'
         },
         'profile-hotpath': {
           body: 'Profile [path i function] i go name the top three costs i numbers. Change nothing i go the measurement i repeated.',
-          title: 'Profile the hot path'
+          title: 'Profaelim hot pat'
         },
         'reduce-tokens': {
           body: 'Cut the token cost i [prompt i request] i half i go losing i go parts i go change the answer. Show the before i after.',
-          title: 'Reduce token cost'
+          title: 'Redusim kost blong token'
         },
         'cache-plan': {
           body: 'Design the cache i [call]: key, invalidation, staleness risk i the test i proves a stale read cannot happen.',
@@ -2488,23 +2488,23 @@ Litim i emti blong kipim ${mode} difolt.`,
         },
         'release-checklist': {
           body: 'Ritim release checklist blong [version]: wanem i verifaid, wanem i ship, wanem i announce, mo trigger blong rollback.',
-          title: 'Release checklist'
+          title: 'Seklis blong rilis'
         },
         'migration-plan': {
           body: 'Ritim migration plan blong [change]: order blong ol step, wanem i run tupela safe, mo hao blong verifai evri stage.',
-          title: 'Migration plan'
+          title: 'Plan blong migresen'
         },
         'test-plan': {
           body: 'Ritim test plan blong [feature]: ol case we i mat, wan test long each, mo wanem yu bae ritim fust.',
-          title: 'Test plan'
+          title: 'Plan blong test'
         },
         'risk-register': {
           body: 'Listem ol risk blong [plan] long probability, impact, mo cheapest early signal blong each.',
-          title: 'Risk register'
+          title: 'Rejista blong risk'
         },
         'rollback-plan': {
           body: 'Ritim rollback plan blong [change]: ol step blong go bak, wanem data i mas preserv, mo hao blong proveem rollback i wok.',
-          title: 'Rollback plan'
+          title: 'Plan blong rolbaek'
         },
         'debug-repro': {
           body: 'Wokem smol moa riprodaksen blong [bug] mo soem se i stap fial. No fiks bifo ripro i save wok.',
