@@ -88,7 +88,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `ny` | Chichewa | Chichewa | 95% | 83% | LTR |
 | `cu` | Словѣньскъ | Church Slavic | 94% | 97% | LTR |
 | `cv` | Чӑвашла | Chuvash | 94% | 65% | LTR |
-| `kw` | Cornish | Cornish | 92% | 85% | LTR |
+| `kw` | Cornish | Cornish | 92% | 80% | LTR |
 | `co` | Corsu | Corsican | 94% | 79% | LTR |
 | `cr` | Cree | Cree | 90% | 72% | LTR |
 | `hr` | Hrvatski | Croatian | 93% | 98% | LTR |
@@ -107,7 +107,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `fr` | Français | French | 96% | 79% | LTR |
 | `ff` | Fulfulde | Fulah | 94% | 93% | LTR |
 | `gl` | Galego | Galician | 93% | 97% | LTR |
-| `lg` | Luganda | Ganda | 95% | 81% | LTR |
+| `lg` | Luganda | Ganda | 95% | 82% | LTR |
 | `ka` | ქართული | Georgian | 95% | 97% | LTR |
 | `de` | Deutsch | German | 95% | 97% | LTR |
 | `el` | Ελληνικά | Greek | 95% | 92% | LTR |
@@ -116,7 +116,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `ht` | Kreyòl ayisyen | Haitian Creole | 93% | 76% | LTR |
 | `ha` | Hausa | Hausa | 93% | 85% | LTR |
 | `he` | עברית | Hebrew | 94% | 74% | RTL |
-| `hz` | Otjiherero | Herero | 93% | 82% | LTR |
+| `hz` | Otjiherero | Herero | 93% | 89% | LTR |
 | `hi` | हिन्दी | Hindi | 95% | 99% | LTR |
 | `ho` | Hiri Motu | Hiri Motu | 91% | 90% | LTR |
 | `hu` | Magyar | Hungarian | 95% | 99% | LTR |
@@ -160,7 +160,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `ms` | Bahasa Melayu | Malay | 92% | 96% | LTR |
 | `ml` | മലയാളം | Malayalam | 96% | 97% | LTR |
 | `mt` | Malti | Maltese | 95% | 81% | LTR |
-| `gv` | Manx | Manx | 93% | 83% | LTR |
+| `gv` | Manx | Manx | 93% | 87% | LTR |
 | `mi` | Te Reo Māori | Maori | 95% | 97% | LTR |
 | `mr` | मराठी | Marathi | 94% | 97% | LTR |
 | `mh` | Kajin M̧ajeļ | Marshallese | 95% | 97% | LTR |
