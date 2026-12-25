@@ -66,7 +66,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `ar` | العربية | Arabic | 96% | 99% | RTL |
 | `an` | Aragonés | Aragonese | 91% | 84% | LTR |
 | `hy` | Հայերեն | Armenian | 95% | 97% | LTR |
-| `as` | অসমীয়া | Assamese | 95% | 74% | LTR |
+| `as` | অসমীয়া | Assamese | 95% | 77% | LTR |
 | `av` | Авар | Avaric | 94% | 90% | LTR |
 | `ae` | Avesta | Avestan | 94% | 63% | LTR |
 | `ay` | Aymar aru | Aymara | 93% | 87% | LTR |
@@ -110,7 +110,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `lg` | Luganda | Ganda | 95% | 81% | LTR |
 | `ka` | ქართული | Georgian | 95% | 97% | LTR |
 | `de` | Deutsch | German | 95% | 97% | LTR |
-| `el` | Ελληνικά | Greek | 95% | 91% | LTR |
+| `el` | Ελληνικά | Greek | 95% | 92% | LTR |
 | `gn` | Avañe\'ẽ | Guarani | 94% | 86% | LTR |
 | `gu` | ગુજરાતી | Gujarati | 95% | 97% | LTR |
 | `ht` | Kreyòl ayisyen | Haitian Creole | 93% | 75% | LTR |

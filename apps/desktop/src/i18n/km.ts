@@ -2244,7 +2244,7 @@ Leave blank to keep the ${mode} default.`,
       searchPlaceholder: 'ស្វែងរកព្រីម',
       saved: 'ព្រីមដែលបានរក្សាទុក',
       savedEmpty: 'មិនទាន់មានព្រីមដែលបានរក្សាទុក',
-      topics: 'ប្រធានបទ',
+      topicsTitle: 'ប្រធានបទ',
       showLess: 'បង្ហាញតិច',
       showMore: 'បង្ហាញច្រើន',
       filterAll: 'ទាំងអស់',
@@ -2262,7 +2262,271 @@ Leave blank to keep the ${mode} default.`,
       removePrompt: 'លុបព្រីម',
       suggestedByCore: 'បានស្នើដោយ OpenAmer',
       createdByYou: 'បង្កើតដោយអ្នក',
-      insertHint: 'លើព្រីម បញ្ចូលវាទៅក្នុងប្រអប់សរសេរ'
+      insertHint: 'លើព្រីម បញ្ចូលវាទៅក្នុងប្រអប់សរសេរ',
+      topics: {
+        analyze: 'វិភាគ',
+        ask: 'សួរ',
+        assist: 'ជួយ',
+        followUp: 'តាមដាន',
+        code: 'កូដ',
+        create: 'បង្កើត',
+        edit: 'កែសម្រួល',
+        learn: 'សិក្សា',
+        optimize: 'បង្កើនប្រសិទ្ធភាព',
+        personalize: 'កំណត់ផ្ទាល់ខ្លួន',
+        prepare: 'រៀបចំ',
+        troubleshoot: 'ដោះស្រាយបញ្ហា'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'ប្រៀបធៀបការវិភាគដែលជួយដោយ AI ជាមួយនឹងការវិភាគដោយដៃសម្រាប់ [គោលបំណង]៖ ចំណុចខ្លាំង, ចំណុចខ្វះខាត និងវិធីសាស្ត្រមួយណាដែលឈ្នះសម្រាប់ករណីនីមួយៗ។',
+          title: 'ប្រៀបធៀប AI ជាមួយនឹងការវិភាគដោយដៃ'
+        },
+        'compare-options': {
+          body: 'រាយបញ្ជីគុណសម្បត្តិ និងគុណវិបត្តិនៃ [ជម្រើស A] និង [ជម្រើស B] សម្រាប់ [គម្រោង] ធៀបនឹងលក្ខណៈវិនិច្ឆ័យដូចគ្នា រួចណែនាំជម្រើសមួយជាមួយនឹងហេតុផល។',
+          title: 'ថ្លឹងជម្រើស A និង B'
+        },
+        'compare-history': {
+          body: 'ប្រៀបធៀបពីរបៀបដែល [គម្រោង ឬវិធីសាស្ត្រ] ដំណើរការក្នុងអំឡុងពេល [ចន្លោះពេល] និងដកស្រង់មេរៀនដែលនៅតែអាចយកមកប្រើប្រាស់បាន។',
+          title: 'ប្រៀបធៀបលទ្ធផលកន្លងមក'
+        },
+        'summarize-differences': {
+          body: 'សង្ខេបភាពខុសគ្នាគន្លឹះរវាង [ឧបករណ៍ 1] និង [ឧបករណ៍ 2] សម្រាប់ [ករណីប្រើប្រាស់] ក្នុងតារាង៖ សមត្ថភាព, តម្លៃ, ការខិតខំប្រឹងប្រែង, ហានិភ័យ។',
+          title: 'សង្ខេបភាពខុសគ្នានៃឧបករណ៍'
+        },
+        'root-cause': {
+          body: 'វិភាគ [រោគសញ្ញា] និងបែងចែកមូលហេតុចម្បងចេញពីផលប៉ះពាល់បន្ទាប់បន្សំ។ សម្រាប់សម្មតិកម្មនីមួយៗ ចូរប្រាប់ពីការត្រួតពិនិត្យដែលនឹងបញ្ជាក់ថាវាខុស។',
+          title: 'បែងចែកមូលហេតុចេញពីរោគសញ្ញា'
+        },
+        'measure-claim': {
+          body: 'ការអះអាងរបស់ខ្ញុំគឺ [ការអះអាង]។ កំណត់ការវាស់វែងច្បាស់លាស់ដែលនឹងបញ្ជាក់ថាវាត្រូវ ឬខុស រួចដំណើរការវា និងរាយការណ៍លេខលទ្ធផល។',
+          title: 'បំប្លែងការអះអាងទៅជាការវាស់វែង'
+        },
+        'clarify-scope': {
+          body: 'មុនពេលអ្នកអនុវត្ត [ភារកិច្ច] ចូរសួរខ្ញុំនូវសំណួរចំនួនប្រាំ ដែលចម្លើយនឹងផ្លាស់ប្តូរការរចនាបំផុត។',
+          title: 'បញ្ជាក់ឱ្យច្បាស់មុនពេលបង្កើត'
+        },
+        'challenge-assumptions': {
+          body: 'រាយបញ្ជីរាល់សម្មតិកម្មដែលផែនការនេះធ្វើឡើងអំពី [ផ្នែក]។ កំណត់ថាចំណុចណាដែលត្រូវបានផ្ទៀងផ្ទាត់ និងចំណុចណាដែលគ្រាន់តែជាការស្មាន។',
+          title: 'បង្ហាញសម្មតិកម្មដែលលាក់កំបាំង'
+        },
+        'whats-missing': {
+          body: 'តើមានអ្វីបាត់នៅទីនេះដើម្បីហៅថា [គោលដៅ] ត្រូវបានបញ្ចប់? បែងចែកចន្លោះប្រហោងនៃភស្តុតាង, ការធ្វើតេស្ត, ឯកសារ និងការគ្រប់គ្រងកំហុសឱ្យដាច់ពីគ្នា។',
+          title: 'តើមានអ្វីដែលនៅតែបាត់'
+        },
+        'decision-record': {
+          body: 'សរសេរកំណត់ត្រាសម្រេចចិត្តខ្លីមួយសម្រាប់ [ការសម្រេចចិត្ត]៖ បរិបទ, ជម្រើសដែលបានពិចារណា, ការជ្រើសរើស, ផលវិបាក និងអ្វីដែលនឹងធ្វើឱ្យការសម្រេចចិត្តនេះត្រូវប្តូរវិញ។',
+          title: 'សរសេរកំណត់ត្រាសម្រេចចិត្ត'
+        },
+        'second-opinion': {
+          body: 'ដើរតួជាអ្នកត្រួតពិនិត្យដែលសង្ស័យលើ [ផែនការ ឬកូដ]។ តើអ្នកគិតថាវាជួបបញ្ហានៅត្រង់ណាដំបូងគេ ហើយតើវិធីការពារដែលថោកបំផុតសម្រាប់បញ្ហានោះគឺជាអ្វី?',
+          title: 'សុំមតិយោបល់ទីពីរ'
+        },
+        'plan-my-day': {
+          body: 'តម្រៀបការងារដែលនៅសេសសល់ក្នុងគម្រោងនេះតាមឥទ្ធិពល និងជ្រើសរើសបីយ៉ាងដែលខ្ញុំគួរធ្វើនៅថ្ងៃនេះ ជាមួយនឹងហេតុផលសម្រាប់ចំណុចនីមួយៗ។',
+          title: 'រៀបចំផែនការថ្ងៃរបស់ខ្ញុំ'
+        },
+        'summarize-thread': {
+          body: 'សង្ខេបការសន្ទនានេះ៖ ការសម្រេចចិត្តដែលបានធ្វើ, សំណួរដែលនៅសេសសល់ និងអ្វីដែលនឹងកើតឡើងបន្ទាប់។ រក្សាវាឱ្យតិចជាង ១៥០ ពាក្យ។',
+          title: 'សង្ខេបខ្សែសន្ទនានេះ'
+        },
+        'draft-reply': {
+          body: 'ព្រាងការឆ្លើយតបទៅ [សារ] តាមបែបសំឡេងរបស់ខ្ញុំ៖ ខ្លី, ផ្អែកលើការពិត, គ្មានពាក្យឥតប្រយោជន៍។ ប្រាប់ពីអ្វីមួយដែលខ្ញុំនៅតែត្រូវការពីពួកគេ។',
+          title: 'ព្រាងការឆ្លើយតប'
+        },
+        checklist: {
+          body: 'បំប្លែង [គោលដៅ] ទៅជាបញ្ជីត្រួតពិនិត្យដែលមានលំដាប់លំដោយ ជាមួយនឹងជំហានផ្ទៀងផ្ទាត់សម្រាប់ធាតុនីមួយៗ ដើម្បីកុំឱ្យមានអ្វីត្រូវបានកត់សម្គាល់ថាបញ្ចប់ដោយគ្មានភស្តុតាង។',
+          title: 'បំប្លែងនេះទៅជាបញ្ជីត្រួតពិនិត្យ'
+        },
+        'meeting-notes': {
+          body: 'បំប្លែងកំណត់ត្រាទាំងនេះទៅជាធាតុសកម្មភាព ជាមួយនឹងអ្នកទទួលខុសត្រូវ និងជំហានបន្ទាប់ រួចរាយបញ្ជីអ្វីដែលនៅមិនទាន់សម្រេចចិត្ត។',
+          title: 'បំប្លែងកំណត់ត្រាទៅជាសកម្មភាព'
+        },
+        'resume-work': {
+          body: 'អានស្ថានភាពបច្ចុប្បន្ននៃគម្រោងនេះ ហើយប្រាប់ខ្ញុំឱ្យច្បាស់ថា យើងបានឈប់ត្រង់ណា, អ្វីដែលត្រូវបានផ្ទៀងផ្ទាត់ និងជំហានបន្ទាប់តែមួយគត់។',
+          title: 'បន្តពីកន្លែងដែលយើងបានឈប់'
+        },
+        'find-open-todos': {
+          body: 'ស្វែងរក TODO, FIXME និងផ្លូវកូដដែលមិនទាន់បញ្ចប់ក្នុងគម្រោងនេះ រួចតម្រៀបវាទៅតាមហានិភ័យប្រសិនបើទុកចោល។',
+          title: 'ស្វែងរកចំណុចដែលមិនទាន់បញ្ចប់'
+        },
+        'recap-session': {
+          body: 'សង្ខេបវគ្គចុងក្រោយលើ [ប្រធានបទ]៖ អ្វីដែលបានផ្លាស់ប្តូរក្នុង disk, អ្វីដែលគ្រាន់តែជាការអះអាង និងអ្វីដែលនៅតែត្រូវការភស្តុតាង។',
+          title: 'សង្ខេបវគ្គចុងក្រោយ'
+        },
+        'catch-up-changes': {
+          body: 'បង្ហាញខ្ញុំនូវអ្វីដែលបានផ្លាស់ប្តូរក្នុង repo នេះចាប់តាំងពី [កាលបរិច្ឆេទ ឬ commit] និងបែងចែកការផ្លាស់ប្តូរឥរិយាបថចេញពីការកែសម្រួលរចនាសម្ព័ន្ធ (refactors) និងការរៀបចំទម្រង់ (formatting)។',
+          title: 'តាមដានការផ្លាស់ប្តូរ'
+        },
+        'restore-context': {
+          body: 'បង្កើតបរិបទរបស់ខ្ញុំឡើងវិញសម្រាប់ [ភារកិច្ច] ពី repo និងកំណត់ត្រា៖ តើវាធ្វើអ្វី, របៀបដែលវាត្រូវបានធ្វើតេស្ត និងកន្លែងដែលវាច្រើនតែមានបញ្ហា។',
+          title: 'ស្តារបរិបទរបស់ខ្ញុំ'
+        },
+        'code-review': {
+          body: 'ត្រួតពិនិត្យការផ្លាស់ប្តូរបច្ចុប្បន្នសម្រាប់ regression, ករណីពិសេសដែលត្រូវបានបោះបង់ និងការធ្វើតេស្តដែលបាត់។ រាយការណ៍ការរកឃើញតាមកម្រិតធ្ងន់ធ្ងរ ជាមួយនឹងឯកសារ និងជួរដេក។',
+          title: 'ត្រួតពិនិត្យកូដ'
+        },
+        'implementation-plan': {
+          body: 'សរសេរផែនការអនុវត្តខ្លីមួយមុនពេលប៉ះកូដ៖ ឯកសារ, លំដាប់នៃការផ្លាស់ប្តូរ, ហានិភ័យ និងរបៀបដែលជំហាននីមួយៗត្រូវបានផ្ទៀងផ្ទាត់។',
+          title: 'ផែនការអនុវត្ត'
+        },
+        'explain-this': {
+          body: 'ពន្យល់ពីរបៀបដែលវាដំណើរការ និងបង្ហាញខ្ញុំនូវឯកសារគន្លឹះ៖ ចំណុចចាប់ផ្តើម, លំហូរទិន្នន័យ និងផ្នែកដែលមិនសូវច្បាស់។',
+          title: 'ពន្យល់កូដនេះ'
+        },
+        'write-tests': {
+          body: 'Write the tests this change is missing, including one that fails before the fix. Run them and show the output.',
+          title: 'Write the missing tests'
+        },
+        'find-bug': {
+          body: 'Find why [symptom] happens. Form one hypothesis at a time, prove or kill it with a measurement, and only then change code.',
+          title: 'Find the bug'
+        },
+        'tighten-diff': {
+          body: 'Reduce this change to the smallest diff that solves the problem. List what you would leave out and why.',
+          title: 'Keep the diff small'
+        },
+        'scaffold-feature': {
+          body: 'Scaffold [feature] end to end: data model, entry point, tests and docs. Name every file you create.',
+          title: 'Scaffold a feature'
+        },
+        'write-readme': {
+          body: 'Write a README for this project: what it does, how to run it, how to verify it works, and the known limits.',
+          title: 'Write the README'
+        },
+        'api-endpoint': {
+          body: 'Add an endpoint for [resource]: route, validation, error cases and a test per case. Follow the existing patterns.',
+          title: 'Add an endpoint'
+        },
+        'ui-component': {
+          body: 'Build [component] with the existing primitives: states for loading, empty, error and full, plus keyboard access.',
+          title: 'Build a UI component'
+        },
+        'sample-data': {
+          body: 'Generate realistic sample data for [entity]: 20 rows that expose the edge cases the UI must survive.',
+          title: 'Generate sample data'
+        },
+        'rename-across': {
+          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
+          title: 'Rename across the codebase'
+        },
+        'extract-function': {
+          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
+          title: 'Extract a function'
+        },
+        'migrate-api': {
+          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
+          title: 'Migrate to the new API'
+        },
+        'update-deps': {
+          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
+          title: 'Update dependencies'
+        },
+        'format-pass': {
+          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
+          title: 'Formatter-only pass'
+        },
+        'tour-codebase': {
+          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
+          title: 'Tour the codebase'
+        },
+        'teach-concept': {
+          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
+          title: 'Teach me the concept'
+        },
+        'trace-dataflow': {
+          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
+          title: 'Trace the data flow'
+        },
+        'quiz-me': {
+          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
+          title: 'Quiz me'
+        },
+        'reading-list': {
+          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
+          title: 'Curate a reading list'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
+          title: 'Profile the hot path'
+        },
+        'reduce-tokens': {
+          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
+          title: 'Reduce token cost'
+        },
+        'cache-plan': {
+          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
+          title: 'Add a cache'
+        },
+        'query-tuning': {
+          body: 'Make [query] faster and show the plan before and after. If the plan does not change, say so and stop.',
+          title: 'Tune the query'
+        },
+        'bundle-size': {
+          body: 'Explain what made [bundle] grow by [size] and remove it without changing behaviour. Prove the size difference.',
+          title: 'Shrink the bundle'
+        },
+        'set-tone': {
+          body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
+          title: 'Set the tone'
+        },
+        'set-format': {
+          body: 'Answer with the result first, then at most three supporting lines. No preamble, no summary at the end.',
+          title: 'Set the answer format'
+        },
+        'define-boundaries': {
+          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
+          title: 'Define do and do not'
+        },
+        'remember-context': {
+          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
+          title: 'Remember this context'
+        },
+        'explain-my-style': {
+          body: 'Read my last messages and describe my working style in five points, then tell me what you should change to fit it.',
+          title: 'Read my style'
+        },
+        'release-checklist': {
+          body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
+          title: 'Release checklist'
+        },
+        'migration-plan': {
+          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
+          title: 'Migration plan'
+        },
+        'test-plan': {
+          body: 'Write the test plan for [feature]: the cases that matter, one test each, and which one you would write first.',
+          title: 'Test plan'
+        },
+        'risk-register': {
+          body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
+          title: 'Risk register'
+        },
+        'rollback-plan': {
+          body: 'Write the rollback plan for [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
+          title: 'Rollback plan'
+        },
+        'debug-repro': {
+          body: 'Build the smallest reproduction of [bug] and show it failing. No fix before the repro is reliable.',
+          title: 'Build a reproduction'
+        },
+        'read-stacktrace': {
+          body: 'Read this stack trace, name the first frame that belongs to us, and say what state the code was in at that point.',
+          title: 'Read the stack trace'
+        },
+        'flaky-test': {
+          body: 'Find out why [test] is flaky: is it timing, shared state or the environment? Report the evidence, then fix the cause.',
+          title: 'Tame a flaky test'
+        },
+        'env-diff': {
+          body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
+          title: 'Compare environments'
+        },
+        'recover-state': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Recover a broken state'
+        }
+      }
     }
   },
   statusStack: {
