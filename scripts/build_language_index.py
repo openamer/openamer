@@ -298,6 +298,18 @@ def _readme_locale_section(text: str) -> str:
     return re.sub(r"\s+", " ", section)
 
 
+def _membership_drift(listed: set[str], summary: dict) -> list[str]:
+    """Compare a page's named non-ISO code list against the declared set.
+
+    Shared by both pages on purpose: duplicated drift logic is the same defect
+    this module exists to catch.
+    """
+    want = set(summary.get("non_iso_locales") or [])
+    missing, extra = sorted(want - listed), sorted(listed - want)
+    out = [f"omits declared locale(s): {', '.join(missing)}"] if missing else []
+    return out + ([f"names undeclared locale(s): {', '.join(extra)}"] if extra else [])
+
+
 def readme_drift(summary: dict) -> list[str]:
     """Compare the locale numbers in README.md against the measured summary.
 
@@ -353,12 +365,7 @@ def readme_drift(summary: dict) -> list[str]:
         problems.append("body no longer lists the non-ISO codes before the right-to-left count")
     else:
         listed = set(re.findall(r"`([^`]+)`", named.group(1)))
-        want = set(summary.get("non_iso_locales") or [])
-        missing, extra = sorted(want - listed), sorted(listed - want)
-        if missing:
-            problems.append("body omits declared locale(s): " + ", ".join(missing))
-        if extra:
-            problems.append("body names undeclared locale(s): " + ", ".join(extra))
+        problems.extend("body " + p for p in _membership_drift(listed, summary))
 
     for threshold, key, label in (
         (90, "cli_at_least_90pct", r"(\d+) of the (\d+) CLI catalogs are at least 90% translated"),
@@ -434,12 +441,9 @@ def landing_drift(summary: dict) -> list[str]:
         return problems
 
     listed = set(re.findall(r"<code>([^<]+)</code>", named.group(1)))
-    want = set(summary.get("non_iso_locales") or [])
-    missing, extra = sorted(want - listed), sorted(listed - want)
-    if missing:
-        problems.append("the languages card omits: " + ", ".join(missing))
-    if extra:
-        problems.append("the languages card names undeclared: " + ", ".join(extra))
+    problems.extend(
+        "the languages card " + p for p in _membership_drift(listed, summary)
+    )
 
     want_rtl = len(summary.get("rtl_locales") or [])
     if int(named.group(2)) != want_rtl:

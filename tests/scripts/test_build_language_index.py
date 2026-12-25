@@ -214,4 +214,4 @@ def test_landing_drift_catches_the_old_landing_card(monkeypatch, tmp_path) -> No
 
     assert "metric says 186" in joined
     assert "card says 186" in joined
-    assert "omits: goranski" in joined
+    assert "omits declared locale(s): goranski" in joined
