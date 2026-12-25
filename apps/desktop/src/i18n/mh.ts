@@ -1423,7 +1423,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       empty: 'Wata prompt e match',
       emptyHint: 'Choose topic ije ke, ke clear search.',
       newPrompt: 'Prompt ap',
-      newPromptTitle: 'Title',
+      newPromptTitle: 'Taitel',
       newPromptBody: 'Text ke prompt kuno [placeholders]',
       savePrompt: 'Save prompt',
       cancelPrompt: 'Kati',
@@ -1434,7 +1434,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       createdByYou: 'E createi nan ke',
       insertHint: 'Rik a prompt, e bedi ilo composer',
       topics: {
-        analyze: 'Analyze',
+        analyze: 'Analeze',
         ask: 'Abe',
         assist: 'Boke',
         followUp: 'Bujab',
@@ -1598,83 +1598,83 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
         },
         'tour-codebase': {
           body: 'Kue ina tour codebase nan reading: files five eo explain most, nan order ñe, mõõt sentence tokõr mõõm.',
-          title: 'Tour the codebase'
+          title: 'Tour codebase'
         },
         'teach-concept': {
           body: 'Kue ina teach [concept] nan start nan [related thing] mõõt know, mõõt example worked mõõt trap tokõr.',
-          title: 'Teach me the concept'
+          title: 'Kajōkōkō concept'
         },
         'trace-dataflow': {
           body: 'Kue trace [value] nan start eo enter system ki eo store mõõt render. Kue kajõrõk hop totoe nan file mõõt function.',
-          title: 'Trace the data flow'
+          title: 'Trace data flow'
         },
         'quiz-me': {
           body: 'Kue ina quiz nan [topic] mõõt questions five eo harder kõtõk, kajõrõk mõõt mõõt miss.',
-          title: 'Quiz me'
+          title: 'Kwijōkōkō'
         },
         'reading-list': {
           body: 'Kue ina reading list mõõt [topic]: sources primary ñe, mõõm mõõt answers mõõt mõõt does not.',
-          title: 'Curate a reading list'
+          title: 'Kajōmāne reading list'
         },
         'profile-hotpath': {
           body: 'Kue profile [path or function] kajõrõk costs three ñe upe mõõt numbers. Kue change tokõr mõõt measurement repeat.',
-          title: 'Profile the hot path'
+          title: 'Profile hot path'
         },
         'reduce-tokens': {
           body: 'Kue reduce token cost nan [prompt or request] mõõt half, mõõt kõrõk mõõt parts eo change answer. Emlõñ before mõõt after.',
-          title: 'Reduce token cost'
+          title: 'Kajōmāne token cost'
         },
         'cache-plan': {
           body: 'Kue design cache nan [call]: key, invalidation, staleness risk mõõt test eo prove read stale em lõñ.',
-          title: 'Add a cache'
+          title: 'Add cache'
         },
         'query-tuning': {
-          body: 'Make [query] faster and show the plan before and after. If the plan does not change, say so and stop.',
-          title: 'Tune the query'
+          body: 'Kajōmāne [query] ippāj kōmmanen plan. Kwōj kōmmanen change, kōmmanen kōmmanen.',
+          title: 'Tune query'
         },
         'bundle-size': {
-          body: 'Explain what made [bundle] grow by [size] and remove it without changing behaviour. Prove the size difference.',
-          title: 'Shrink the bundle'
+          body: 'Kajōmāne [bundle] kōmmanen grow [size] ippāj remove. Prove size difference.',
+          title: 'Shrink bundle'
         },
         'set-tone': {
-          body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
-          title: 'Set the tone'
+          body: 'Kōmmanen answer i [tone]. Keep code ippāj commits in English.',
+          title: 'Set tone'
         },
         'set-format': {
-          body: 'Answer with the result first, then at most three supporting lines. No preamble, no summary at the end.',
-          title: 'Set the answer format'
+          body: 'Answer result first, ippāj three lines. No preamble, no summary.',
+          title: 'Set answer format'
         },
         'define-boundaries': {
-          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
+          body: 'Remember rules: always [do this], never [do that]. Apply without asking.',
           title: 'Define do and do not'
         },
         'remember-context': {
-          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
-          title: 'Remember this context'
+          body: 'Store durable context: [fact]. Use in future sessions.',
+          title: 'Remember context'
         },
         'explain-my-style': {
-          body: 'Read my last messages and describe my working style in five points, then tell me what you should change to fit it.',
-          title: 'Read my style'
+          body: 'Read last messages ippāj describe working style in five points, ippāj tell me what to change.',
+          title: 'Rej emi style'
         },
         'release-checklist': {
-          body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
-          title: 'Release checklist'
+          body: 'Kwejõk e release checklist ñap [version]: e-kemij kaminjõk, e-ñe drit, e-ñe kõnõk, imij e rollback trigger.',
+          title: 'E release checklist'
         },
         'migration-plan': {
-          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
-          title: 'Migration plan'
+          body: 'Kwejõk e migration plan ñap [change]: e-ñe rõk e step, e-ñe run ru tilõk kõk, imij diden e-ñe verify stage kõkij.',
+          title: 'E migration plan'
         },
         'test-plan': {
-          body: 'Write the test plan for [feature]: the cases that matter, one test each, and which one you would write first.',
-          title: 'Test plan'
+          body: 'Kwejõk e test plan ñap [feature]: e-ñe case e-ñe-ka important, õt test õt kõk, imij õt-ka kwejõk ie kõrõm.',
+          title: 'E test plan'
         },
         'risk-register': {
-          body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
-          title: 'Risk register'
+          body: 'List e risk ñap [plan] kõk likelihood, impact, imij e signal kõrõm e-ñe-ka cheap ñap kõk.',
+          title: 'E register e risk'
         },
         'rollback-plan': {
-          body: 'Write the rollback plan for [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
-          title: 'Rollback plan'
+          body: 'Kwejõk e rollback plan ñap [change]: e step kõrõm ñe dik, e-ñe data aet preserve, imij diden e-ñe-ka prove e rollback kõj.',
+          title: 'E rollback plan'
         },
         'debug-repro': {
           body: 'Kōm̧m̧an smallest reproduction ne [bug] im kōm̧m̧an eōkōk. Iloj̧ kōm̧m̧an repro eōkōk, ejjābar kōm̧m̧an fix.',
@@ -1690,7 +1690,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
         },
         'env-diff': {
           body: 'Compare environment [thing] ej work im environment ej fail: versions, paths, env vars, permissions.',
-          title: 'Compare environments'
+          title: 'Compare e environment'
         },
         'recover-state': {
           body: 'State nī ej broken: [symptom]. Find out what ej intact, back it up, im repair wāne step at a time.',

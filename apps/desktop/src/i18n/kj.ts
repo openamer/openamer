@@ -2307,52 +2307,52 @@ Shiyele shiku okukala ${mode} sha default.`,
           title: 'Kupenda ku changa'
         },
         'restore-context': {
-          body: 'Rebuild my context for [task] from the repo and the notes: what it does, how it is tested, and where it usually breaks.',
-          title: 'Restore my context'
+          body: 'Yandula ekutululiko lyandye lyopashika [task] okuza moku repo nokutala omanyolo: eyi i longita shike, i testwa ngana, nokutala hapo ha pwa.',
+          title: 'Yandula ekutululiko lyandye'
         },
         'code-review': {
-          body: 'Review the current change for regressions, dropped edge cases and missing tests. Report findings by severity, with the file and line.',
-          title: 'Code review'
+          body: 'Tala oshinima sha longwa nokutala ngele oi na omalunduluko, omashongo ga shala, noshike sha shala okutestwa. Pa omanyolo gopashika, nokutala efailu noshinyangala.',
+          title: 'Okutala kode'
         },
         'implementation-plan': {
-          body: 'Write a short implementation plan before touching code: files, order of changes, risks, and how each step is verified.',
-          title: 'Implementation plan'
+          body: 'Nyola opano ya kufila okulongela kode: amafailu, omulongo gomalundululiko, omashongo, nokutala ngana oshinima sha longwa nawa.',
+          title: 'Opano ya kufila okulongela'
         },
         'explain-this': {
-          body: 'Explain how this works and point me to the key files: entry point, data flow, and the non-obvious part.',
-          title: 'Explain this code'
+          body: 'Ulukula ngana eyi i longita shike nokutala amafailu a simana: hapo ha tila, omulongo gokulonga, noshike sha shala okutala.',
+          title: 'Ulukula kode eyi'
         },
         'write-tests': {
-          body: 'Write the tests this change is missing, including one that fails before the fix. Run them and show the output.',
-          title: 'Write the missing tests'
+          body: 'Nyola omapyalo (tests) ngoka ga shala, nokutala ngele oshinima sha pwa. Longita omapyalo ngoka nokutala omanyolo.',
+          title: 'Nyola omapyalo ngoka ga shala'
         },
         'find-bug': {
-          body: 'Find why [symptom] happens. Form one hypothesis at a time, prove or kill it with a measurement, and only then change code.',
-          title: 'Find the bug'
+          body: 'Tala kutya fupi [symptom] i tula. Longita omukalo gumwe gokutala, pumba ngele osho shika, nokutala omanyolo, ngele osho shika ndoka ndulula kode.',
+          title: 'Tala oshikongwa'
         },
         'tighten-diff': {
-          body: 'Reduce this change to the smallest diff that solves the problem. List what you would leave out and why.',
-          title: 'Keep the diff small'
+          body: 'Lundulula oshinima sha longwa okutala ngele oshi li shipala shoka sha pumba okutala. Pa omanyolo gopashika shoka wa shala nokutala fupi.',
+          title: 'Kala oshinima sha lundululwa shipala'
         },
         'scaffold-feature': {
-          body: 'Scaffold [feature] end to end: data model, entry point, tests and docs. Name every file you create.',
-          title: 'Scaffold a feature'
+          body: 'Longita [feature] okuza kutya i tila hapo ha pwa: omukalo gokutala, hapo ha tila, omapyalo nomanyolo. Pa edina lya efailu lyoye lyonye.',
+          title: 'Longita feature'
         },
         'write-readme': {
-          body: 'Write a README for this project: what it does, how to run it, how to verify it works, and the known limits.',
-          title: 'Write the README'
+          body: 'Nyola README yopashika: eyi i longita shike, i longitwa ngana, i testwa ngana, nomashongo ga shala.',
+          title: 'Nyola README'
         },
         'api-endpoint': {
-          body: 'Add an endpoint for [resource]: route, validation, error cases and a test per case. Follow the existing patterns.',
-          title: 'Add an endpoint'
+          body: 'Yandula endpoint yopashika [resource]: route, validation, omashongo nokutala omapyalo. Longita omukalo wa longwa kale.',
+          title: 'Yandula endpoint'
         },
         'ui-component': {
-          body: 'Build [component] with the existing primitives: states for loading, empty, error and full, plus keyboard access.',
-          title: 'Build a UI component'
+          body: 'Longita [component] nokutala omukalo wa longwa kale: states yokuloda, oshikongwa, omashongo nokutala keyboard access.',
+          title: 'Longita UI component'
         },
         'sample-data': {
-          body: 'Generate realistic sample data for [entity]: 20 rows that expose the edge cases the UI must survive.',
-          title: 'Generate sample data'
+          body: 'Longita omanyolo ga sample data gopashika [entity]: omulongo gwa 20 okutala omashongo ngoka UI i pumba okutala.',
+          title: 'Longita sample data'
         },
         'rename-across': {
           body: 'Vambula [old name] ku [new name] kwo ku shingekanya ku shikisha, mbuyevo, ndocu na config. Shonanda mbuyevo oyo ku mbele ya kukonza.',
@@ -2448,7 +2448,7 @@ Shiyele shiku okukala ${mode} sha default.`,
         },
         'risk-register': {
           body: 'Yangele omikalo ya risk ya [plan] nokutya likelihood, impact nokutya early signal ya punda.',
-          title: 'Risk register'
+          title: 'Omulongo gomasongo'
         },
         'rollback-plan': {
           body: 'Nyola onandjila ya rollback ya [change]: steps ya punda, data ya punda, nokutya ulongishe kutya rollback ya longoka.',

@@ -1933,94 +1933,94 @@ export const ae = defineLocale({
       insertHint: 'šāidhyā-ast mānō-kərāya-iti frādaiti',
       topics: {
         analyze: 'Pārsāiti',
-        ask: 'Ask',
-        assist: 'Assist',
-        followUp: 'Follow-up',
-        code: 'Code',
-        create: 'Create',
-        edit: 'Edit',
-        learn: 'Learn',
-        optimize: 'Optimize',
-        personalize: 'Personalize',
-        prepare: 'Prepare',
-        troubleshoot: 'Troubleshoot'
+        ask: '𐬀𐬀𐬌',
+        assist: '𐬌𐬀𐬌𐬌',
+        followUp: '𐬀𐬌𐬀𐬌',
+        code: '𐬌𐬀𐬌',
+        create: '𐬀𐬌𐬀',
+        edit: '𐬀𐬌𐬀𐬌',
+        learn: '𐬀𐬌𐬀',
+        optimize: '𐬀𐬌𐬀𐬌',
+        personalize: '𐬀𐬌𐬀𐬌',
+        prepare: '𐬀𐬌𐬀',
+        troubleshoot: '𐬀𐬌𐬀𐬌'
       },
       prompts: {
         'compare-ai-vs-manual': {
-          body: 'Compare AI-assisted analysis with manual analysis for [purpose]: strengths, blind spots, and which method wins for which case.',
-          title: 'Compare AI with manual analysis'
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 [purpose]: 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
         },
         'compare-options': {
-          body: 'List pros and cons of [Option A] and [Option B] for [project] against the same criteria, then recommend one with the reason.',
-          title: 'Weigh options A and B'
+          body: '𐬀𐬌𐬀𐬌 [Option A] 𐬀𐬌𐬀𐬌 [Option B] [project] 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 A 𐬀𐬌𐬀𐬌 B'
         },
         'compare-history': {
-          body: 'Compare how [projects or approaches] performed over [time range] and extract the lessons that still apply.',
-          title: 'Compare past performance'
+          body: '𐬀𐬌𐬀𐬌 [projects or approaches] [time range] 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
         },
         'summarize-differences': {
-          body: 'Summarize the key differences between [tool 1] and [tool 2] for [use case] in a table: capability, cost, effort, risk.',
-          title: 'Summarize tool differences'
+          body: '𐬀𐬌𐬀𐬌 [tool 1] 𐬀𐬌𐬀𐬌 [tool 2] [use case]: 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
         },
         'root-cause': {
-          body: 'Analyze [symptom] and separate root cause from side effect. For each hypothesis name the check that would falsify it.',
-          title: 'Separate cause from symptom'
+          body: '𐬀𐬌𐬀𐬌 [symptom] 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌. 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
         },
         'measure-claim': {
-          body: 'My claim is [claim]. Define the exact measurement that would prove or disprove it, then run it and report the number.',
-          title: 'Turn a claim into a measurement'
+          body: '𐬀𐬌𐬀𐬌 [claim]. 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
         },
         'clarify-scope': {
-          body: 'Before you implement [task], ask me the five questions whose answers would most change the design.',
-          title: 'Clarify before building'
+          body: '𐬀𐬌𐬀𐬌 [task], 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
         },
         'challenge-assumptions': {
-          body: 'List every assumption this plan makes about [area]. Mark which ones are verified and which are guesses.',
-          title: 'Expose hidden assumptions'
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 [area] 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
         },
         'whats-missing': {
-          body: 'What is missing here to call [goal] done? Name gaps in evidence, tests, docs and error handling separately.',
-          title: 'What is still missing'
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 [goal] 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
         },
         'decision-record': {
-          body: 'Write a short decision record for [decision]: context, options considered, choice, consequences, and what would reverse it.',
-          title: 'Write a decision record'
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 [decision] 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
         },
         'second-opinion': {
-          body: 'Act as a skeptical reviewer of [plan or code]. Where would you bet it breaks first, and what is the cheapest guard against that?',
-          title: 'Get a second opinion'
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 [plan or code] 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
         },
         'plan-my-day': {
-          body: 'Sort the open work in this project by impact and pick the three things I should do today, with the reason for each.',
-          title: 'Plan my day'
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
         },
         'summarize-thread': {
-          body: 'Summarize this conversation: decisions made, open questions, and what happens next. Keep it under 150 words.',
-          title: 'Summarize this thread'
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
         },
         'draft-reply': {
-          body: 'Draft a reply to [message] in my voice: short, factual, no filler. Name the one thing I still need from them.',
-          title: 'Draft a reply'
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 [message] 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
         },
         checklist: {
-          body: 'Turn [goal] into an ordered checklist with a verification step per item, so nothing can be marked done without evidence.',
-          title: 'Turn this into a checklist'
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 [goal] 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
         },
         'meeting-notes': {
-          body: 'Turn these notes into action items with owner and next step, then list what is still undecided.',
-          title: 'Notes into actions'
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
         },
         'resume-work': {
-          body: 'Read the current state of this project and tell me exactly where we stopped, what is verified, and the single next step.',
-          title: 'Resume where we stopped'
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
         },
         'find-open-todos': {
-          body: 'Search this project for TODO, FIXME and half-finished code paths, then rank them by risk if left alone.',
-          title: 'Find open ends'
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
         },
         'recap-session': {
-          body: 'Recap the last session on [topic]: what changed on disk, what was only claimed, and what still needs proof.',
-          title: 'Recap the last session'
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 [topic] 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
         },
         'catch-up-changes': {
           body: 'Show me what changed in this repo since [date or commit] and separate behaviour changes from refactors and formatting.',

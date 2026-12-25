@@ -881,7 +881,7 @@ export const tt = defineLocale({
       aggregator: 'Агрегатор'
     },
     providers: {
-      disconnectInTerminal: 'Disconnect (runs the removal command in the terminal)',
+      disconnectInTerminal: 'Тоташтыруны өзү (терминалда юк итү командасын башкара)',
       removedTitle: 'Аккаунт алынды',
       noProviderKeys: 'Провайдерләрнең API ачкылары юк.',
       searchKeys: 'Провайдерләрне эзләү…',
@@ -1363,7 +1363,7 @@ export const tt = defineLocale({
       },
       settings: {
         title: 'Көйләүләр',
-        detail: 'Configure OpenAmer desktop'
+        detail: 'OpenAmer эш өстәлен көйләү'
       },
       skills: {
         title: 'Мөмкинлекләр',
@@ -3528,7 +3528,7 @@ export const tt = defineLocale({
           'Муза патчланды'
         ],
         bodies: [
-          "What shall we build? Paste an idea, a half-broken function, or a dream. I'll sketch it into shape.",
+          'Нәрсә төзиябез? Идея, яртылай ватык функция яки хыял куеп җибәрегез. Мин аны эскизлап формага китерәм.',
           'Искра бирегез — фича, рефакторинг, яки диварь прототип — ә мин аны эшлип була торган кодка әйләндерәм.',
           'Тагын да юк булган нәрсәне тасвирлагыз. Мин тестларны, файлларны һәм API-ларны эшле черновикка җямәем.',
           'Спецификация түгел, намерет китергез. Без тиз прототип ясый алабыз, соңрак төзәтебез һәм дөньяны яңадан язабыз.',

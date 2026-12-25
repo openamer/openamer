@@ -2873,46 +2873,46 @@ Wayqllayta qiyarichay ${mode} default qhipaq.`,
       insertHint: 'prompt-pi llaqtaqchasqa kanmi composer-man',
       topics: {
         analyze: 'Qhaway',
-        ask: 'Ask',
-        assist: 'Assist',
-        followUp: 'Follow-up',
-        code: 'Code',
-        create: 'Create',
-        edit: 'Edit',
-        learn: 'Learn',
-        optimize: 'Optimize',
-        personalize: 'Personalize',
-        prepare: 'Prepare',
-        troubleshoot: 'Troubleshoot'
+        ask: 'Tapuy',
+        assist: 'Yanay',
+        followUp: 'Qatipay',
+        code: 'Kodi',
+        create: 'Kamaq',
+        edit: 'Rikchay',
+        learn: 'Yachaq',
+        optimize: 'Allinay',
+        personalize: 'Kullay',
+        prepare: 'Qaray',
+        troubleshoot: 'Hallmay'
       },
       prompts: {
         'compare-ai-vs-manual': {
-          body: 'Compare AI-assisted analysis with manual analysis for [purpose]: strengths, blind spots, and which method wins for which case.',
-          title: 'Compare AI with manual analysis'
+          body: 'Comparar [purpose] paq AI-wan yanarayninchiy willayninchiy analysis-ta mana willayninchiy analysis-ta: strengths, blind spots, imayna method imayna case-paq kanchis.',
+          title: 'Comparar AI-ta mana willayninchiy analysis-ta'
         },
         'compare-options': {
-          body: 'List pros and cons of [Option A] and [Option B] for [project] against the same criteria, then recommend one with the reason.',
-          title: 'Weigh options A and B'
+          body: 'Willay [Option A] [Option B] [project] paq allinmanta mamallaymanta, chaymanta maypas, kunan criteria-sama, chayta, imayna pi mayta rikuy.',
+          title: 'Tupay A B allinakuyuta'
         },
         'compare-history': {
-          body: 'Compare how [projects or approaches] performed over [time range] and extract the lessons that still apply.',
-          title: 'Compare past performance'
+          body: 'Comparar [projects or approaches] [time range] pi maypi rikurqan, chaymanta lessons-ta kunanpipas vales.',
+          title: 'Comparar past performance-ta'
         },
         'summarize-differences': {
-          body: 'Summarize the key differences between [tool 1] and [tool 2] for [use case] in a table: capability, cost, effort, risk.',
-          title: 'Summarize tool differences'
+          body: "Pisiyachay [tool 1] [tool 2] [use case] paq tawak'ayninchiy difference-ta tabla-pi: capability, cost, effort, risk.",
+          title: 'Pisiyachay tool difference-ninta'
         },
         'root-cause': {
-          body: 'Analyze [symptom] and separate root cause from side effect. For each hypothesis name the check that would falsify it.',
-          title: 'Separate cause from symptom'
+          body: "Analizay [symptom], hunt'a cause-ta chayllamanta aside-ta separay. Cada hypothesis-paq falsificayninchiy check-ta sutin.",
+          title: 'Separay cause-ta symptom-manta'
         },
         'measure-claim': {
-          body: 'My claim is [claim]. Define the exact measurement that would prove or disprove it, then run it and report the number.',
-          title: 'Turn a claim into a measurement'
+          body: 'Huy claim-niy [claim]. Exact measurement-ta definey prove/disprove-ninpaq, chayta run-y, number-ta report-y.',
+          title: 'Claim-ta measurement-ta ruray'
         },
         'clarify-scope': {
-          body: 'Before you implement [task], ask me the five questions whose answers would most change the design.',
-          title: 'Clarify before building'
+          body: 'Chayta implementay [task] manaraq, pichqa tapuyta tapuy — may answers design-ta most change-nin.',
+          title: 'Rukanaqay ruwaykurqan'
         },
         'challenge-assumptions': {
           body: 'Lista chayta sapinanchik qhaway kananta [area] kanpi. Chaymanta huk iskay chinkayqa chulluchisqa, chayqa yuyasqa.',
@@ -3115,24 +3115,24 @@ Wayqllayta qiyarichay ${mode} default qhipaq.`,
           title: 'Rollback plan-a'
         },
         'debug-repro': {
-          body: 'Build the smallest reproduction of [bug] and show it failing. No fix before the repro is reliable.',
-          title: 'Build a reproduction'
+          body: 'Ruway [bug] nisqapa chiqsayta hinaspa rikuchiy. Ama allichaychu chay chiqsay reliable kaspa',
+          title: 'Ruway huk chiqsayta'
         },
         'read-stacktrace': {
-          body: 'Read this stack trace, name the first frame that belongs to us, and say what state the code was in at that point.',
-          title: 'Read the stack trace'
+          body: 'Kallpay kay stack trace-ta, sutichay ñawpaq frame-ta ñuqaykuypaq kasqanta, hinaspa nimuy imayna kasqanta',
+          title: 'Ñawiy stack trace-ta'
         },
         'flaky-test': {
-          body: 'Find out why [test] is flaky: is it timing, shared state or the environment? Report the evidence, then fix the cause.',
-          title: 'Tame a flaky test'
+          body: 'Rikuy imarayku [test] flaky kan: ¿tiempoychu, shared state-chu icha environment-chu? Willay imata rikurqanki, hinaspa allichay',
+          title: 'Allichay flaky test-ta'
         },
         'env-diff': {
-          body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
-          title: 'Compare environments'
+          body: "Rikuy imayna [thing] llank'an hinaspa imayna mana llank'anchu: version-kuna, path-kuna, env vars, permission-kuna",
+          title: 'Rikuy environment-kuna'
         },
         'recover-state': {
-          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
-          title: 'Recover a broken state'
+          body: "Kay state p'aki sasa: [symptom]. Rikuy imata allichasqa kashan, guarday, hinaspa allichay hukchaymanta",
+          title: "Allichay p'aki state-ta"
         }
       }
     }

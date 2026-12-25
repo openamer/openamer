@@ -133,7 +133,7 @@ export const fj = defineLocale({
       elevenLabsRejectedKey: 'ElevenLabs e salaga ki na tavutini API (401).',
       gatewayAuthFailed: 'Auta i vakarorogo i tuilevaka — tio ki na API_SERVER_KEY.',
       methodNotAllowed:
-        'Na backend o OpenAmer Desktop e salaga ki na request (405 Method E求得ataleka). Vakataurau na OpenAmer Desktop.',
+        'The desktop backend rejected that request (405 Method Not Allowed). Try restarting OpenAmer Desktop.',
       microphonePermission: 'E salaga na vakataleka o mikrofoni.',
       openaiRejectedApiKey: 'OpenAI e salaga ki na tavutini API.',
       openaiTtsNeedsKey: 'OpenAI TTS e needi na VOICE_TOOLS_OPENAI_KEY na OPENAI_API_KEY.',
@@ -680,7 +680,7 @@ export const fj = defineLocale({
       sshTrustHint: 'Na ki noni na ki ni te host e trust ka pin — na gaga e mua na vakalutu.',
       sshHostTitle: 'Srua',
       sshHostDesc: '`user@host`, se na irini Host mai na `~/.ssh/config`.',
-      sshHostPick: '选择 e srua…',
+      sshHostPick: 'Select a host…',
       sshHostPickTitle: 'Hosita',
       sshHostPickDesc: 'E ia na hosita aliasi mai `~/.ssh/config`, na Toa mo vakatauraga e kina.',
       sshHostCustom: 'Toa (vakatauraga)…',
@@ -818,7 +818,7 @@ export const fj = defineLocale({
     model: {
       loading: 'E loa na konfigurasi ni modeli...',
       appliesDesc:
-        'E a tau vakawai na seshen vaovau. Vakayaua na fakachoose ni modeli e lalai na fakawai o koe o vakavaitokani na chat e t机箱.',
+        'Applies to new sessions. Use the model picker in the composer to hot-swap the active chat.',
       provider: 'Kamuniaga',
       model: 'Tauka',
       applying: 'E lolotu...',
@@ -894,7 +894,7 @@ export const fj = defineLocale({
       loading: 'E loloi na provider...',
       connectAccount: 'Soro na account',
       haveApiKey: 'E ia na API key se?',
-      intro: 'Cusi na subscription — tina API key o sa拷贝. `OpenAmer` e vakayamicina na browser sign-in mo na o app.',
+      intro: 'Sign in with a subscription — no API key to copy. OpenAmer runs the browser sign-in for you, right here in the app.',
       connected: 'I soro',
       collapse: 'Cudra',
       connectAnother: 'Soro na provider tale',
@@ -1531,7 +1531,7 @@ export const fj = defineLocale({
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Vavaka ni oni i home',
-        help: 'Vavaka ni oni i home e lomau ki na logi na k台的.'
+        help: 'Display name for the home channel in logs and status output.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Vakalevu cei grog a iMessage',
@@ -1555,7 +1555,7 @@ export const fj = defineLocale({
       },
       SLACK_BOT_TOKEN: {
         label: 'Token ni bot ni Slack',
-        help: 'Vakayaga na token ni bot mai na OAuth & Permissions ni muri ni安装 na Slack app.',
+        help: 'Use the bot token from OAuth & Permissions after installing your Slack app.',
         placeholder: 'Makena na token ni bot ni Slack'
       },
       SLACK_APP_TOKEN: {
@@ -2048,7 +2048,7 @@ Biutaka ga me tiko na ${mode} default.`,
       renamed: 'I su ni vakacake',
       renameFailed: 'I otri na su ni vakacake',
       renameTitle: 'Vakacake na karo',
-      renameDesc: 'Vakacake na 聊天 e dui na yoron. E koto lali kae vak-clear.',
+      renameDesc: 'Give this chat a memorable title. Leave empty to clear.',
       untitledPlaceholder: 'Karo e se titi',
       ageNow: 'nisoo',
       actionsFor: title => `Cakacaka me baleti ${title}`,
@@ -2384,55 +2384,55 @@ Biutaka ga me tiko na ${mode} default.`,
           title: 'Vakayaga na data vakarorogo'
         },
         'rename-across': {
-          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
-          title: 'Rename across the codebase'
+          body: 'Veisaui [old name] ki [new name] ena veisiga kece e vakayagataki kina, vakaitauvata kei na tests, docs kei na config. Vakalauyala na lisiti ni bera ni veisautaki.',
+          title: 'Veisaui ena codebase taucoko'
         },
         'extract-function': {
-          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
-          title: 'Extract a function'
+          body: 'Vakavulici [block] ki na function e vakataki vakataki kei na test. Me vakaoti ga na kena cakacaka ka vakamacalataka na vuna e dodonu kina na yaca.',
+          title: 'Vakavulici e dua na function'
         },
         'migrate-api': {
-          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
-          title: 'Migrate to the new API'
+          body: 'Veisautaka [call site] ki na [new API]. Sोत्aka na veisauga kece ni cakacaka ka vakavulici vakaitauvata kei na test.',
+          title: 'Veisautaka ki na API vou'
         },
         'update-deps': {
-          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
-          title: 'Update dependencies'
+          body: 'Update-aka [dependency] ki na version vou duadua e rawa ni vakayagataki, vakayacora na checks, ka vakaraitaka na ka e sa rui vakaivakavaki kei na diff e vakadodonutaka.',
+          title: 'Update-aka na dependencies'
         },
         'format-pass': {
-          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
-          title: 'Formatter-only pass'
+          body: 'Vakayacora na formatter ena [path] me vaka e dua na commit vakataki, me rawa ni vunitaki vinaka na veisauga vou. Vakaraitaka ni na formatting wale ga na diff.',
+          title: 'Vakayavora formatter taso'
         },
         'tour-codebase': {
-          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
-          title: 'Tour the codebase'
+          body: 'Vakavulici au ena codebase oqo: na lima na faila era vakamacalataka na levu ni cakacaka, ena iyalayala dodonu, kei na dua na sentence me na dua vei ira.',
+          title: 'Tour na codebase'
         },
         'teach-concept': {
-          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
-          title: 'Teach me the concept'
+          body: 'Vakavulici au ena [concept] me tekivutaka mai na ka au sa kila me baleta na [related thing], kei na dua na ivakaraitaki vakataki kei na dua na cala e rawa ni yaco.',
+          title: 'Vakavulici au ena concept'
         },
         'trace-dataflow': {
-          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
-          title: 'Trace the data flow'
+          body: 'Vakayacora na trace ni [value] mai na vanua e tekivutaka ena system ki na vanua e vakavulici kina ka vakaraitaki. Yacava na veisiga kece ena faila kei na function.',
+          title: 'Trace na data flow'
         },
         'quiz-me': {
-          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
-          title: 'Quiz me'
+          body: 'Vakavulici au ena [topic] kei na lima na taro era sa qase tiko, na kena tiko na vakamacala ena taro au cala kina.',
+          title: 'Quiz au'
         },
         'reading-list': {
-          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
-          title: 'Curate a reading list'
+          body: 'Yaca na lisiti ni vutuni ni [topic]: na primary sources e tekivutaki, na ka e vakamacalataka kei na ka e sega ni vakamacalataka.',
+          title: 'Curate e dua na reading list'
         },
         'profile-hotpath': {
-          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
-          title: 'Profile the hot path'
+          body: 'Profile-aka [path or function] ka yaca na tolu na costs levu duadua kei na numera. Me kua ni veisautaki e dua na ka me bera ni vakayacori tale na measurement.',
+          title: 'Profile na hot path'
         },
         'reduce-tokens': {
-          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
-          title: 'Reduce token cost'
+          body: 'Lutuva na token cost ni [prompt or request] me rua na kena isau me kua ni sivi na veisauga e veisautaka na Sautu. Vakaraitaka na bera ni veisau kei na oti ni veisau.',
+          title: 'Lutuva na token cost'
         },
         'cache-plan': {
-          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
+          body: 'Design-aka na cache ni [call]: key, invalidation, staleness risk kei na test e vakaraitaka ni sega ni rawa ni yaco na stale read.',
           title: 'Walu cake cache'
         },
         'query-tuning': {
@@ -2579,7 +2579,7 @@ Biutaka ga me tiko na ${mode} default.`,
     },
     maybeLater: 'Muri kama',
     manualTitle: 'Whakawhaka mai i terminali',
-    manualBody: 'Ua安装 OpenAmer mai i terminali, ka atu ai ko whakawhaka mai kiina. Tākopi tēnei ki to terminali:',
+    manualBody: 'You installed OpenAmer from the command line, so updates run there too. Paste this into your terminal:',
     manualPickedUp: 'Ka picking mai OpenAmer i te vershioni nui inaigi āku kā whakatuwhera.',
     guiSkewTitle: 'Whakawhaka mai i desktop app',
     guiSkewBody:
@@ -2588,7 +2588,7 @@ Biutaka ga me tiko na ${mode} default.`,
     copied: 'Ua tākopi',
     done: 'Ua vaka',
     applyingBody:
-      'Ka接管 te OpenAmer updater i tana own window, ka reopen vulei i OpenAmer āku oti. Āfio koe e reopen i OpenAmer i te wā e whakawhaka mai ana.',
+      'The OpenAmer updater takes over in its own window and reopens OpenAmer automatically when it’s done. Please don’t reopen OpenAmer yourself while it’s updating.',
     applyingBodyBackend:
       'Kei te whakamahi te remote backend i te whakawhaka mai, ka restart vulei. Ka reconnect vulei i OpenAmer āku ko hoki mai.',
     applyingClose: 'Ka close tēnei window āku e rere ana te whakawhaka mai, ka reopen vulei i OpenAmer iā ia.',
@@ -2985,7 +2985,7 @@ Biutaka ga me tiko na ${mode} default.`,
     hide: 'Tago',
     openPreview: 'Vakatoka i-vakachapula',
     openInBrowser: 'Vakatoka ki te browser',
-    sourceLineTitle: 'Kliki mo k 选择 · shift-kliki mo holata · tauka ki te composer',
+    sourceLineTitle: 'Click to select · shift-click to extend · drag to composer',
     source: 'ITUKU',
     renderedPreview: 'VAKACHAPULA',
     diff: 'TE DIFFERENCE',
@@ -3032,7 +3032,7 @@ Biutaka ga me tiko na ${mode} default.`,
       restarting: 'OpenAmer ke toe restart...',
       askRestart: 'Vakauta OpenAmer ena restart te server',
       restartingTitle: 'Te restart o te preview server',
-      restartingMessage: 'OpenAmer e 계속 works i te background. Tarawa te preview console ena progress.',
+      restartingMessage: 'OpenAmer is working in the background. Watch the preview console for progress.',
       restartFailed: 'E fail te restart o te server',
       hideConsole: 'Hide te preview console',
       showConsole: 'Show te preview console',
@@ -3296,8 +3296,8 @@ Biutaka ga me tiko na ${mode} default.`,
           pendingAction: 'Dusi'
         },
         session_search_recall: {
-          done: 'Daru i l历史 oqo',
-          pending: 'E daru i l历史 oqo',
+          done: 'Searched session history',
+          pending: 'Searching session history',
           pendingAction: 'E daru'
         },
         terminal: {
@@ -3311,8 +3311,8 @@ Biutaka ga me tiko na ${mode} default.`,
           pendingAction: 'E vakauveki'
         },
         vision_analyze: {
-          done: 'Vakasaqau i l图片',
-          pending: 'E vakasaqau i l图片',
+          done: 'Analyzed image',
+          pending: 'Analyzing image',
           pendingAction: 'E vakasaqau'
         },
         web_extract: {

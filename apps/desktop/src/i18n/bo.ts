@@ -2286,45 +2286,45 @@ ${mode} ཡི་སོར་བཞག་རྒྱུན་འཁྱོངས་
       insertHint: 'དོན་མིང་གི་ཐོག་ནས་བསྟན་ནས་ཡིག་ཆ་བཟོ་བའི་ནང་དུ་འཇུག་སྟེང་བ།',
       topics: {
         analyze: 'ཞིབ་འཇུག།',
-        ask: 'Ask',
-        assist: 'Assist',
-        followUp: 'Follow-up',
-        code: 'Code',
-        create: 'Create',
-        edit: 'Edit',
-        learn: 'Learn',
-        optimize: 'Optimize',
-        personalize: 'Personalize',
-        prepare: 'Prepare',
-        troubleshoot: 'Troubleshoot'
+        ask: 'དྲི་བྭ་',
+        assist: 'རོགས་རམ་',
+        followUp: 'རྒྱུན་སྐྱོང་',
+        code: 'ཀོཌ་',
+        create: 'གསར་བཟོ་',
+        edit: 'དག་བཅོས་',
+        learn: 'སློབ་སྦྱོང་',
+        optimize: 'ཡར་རྒྱས་',
+        personalize: 'རང་བཞིན་བཟོ་',
+        prepare: 'གྲ་སྒྲིག་',
+        troubleshoot: 'དཀའ་ངལ་སེལ་བྭ་'
       },
       prompts: {
         'compare-ai-vs-manual': {
           body: 'Compare AI-assisted analysis with manual analysis for [purpose]: strengths, blind spots, and which method wins for which case.',
-          title: 'Compare AI with manual analysis'
+          title: 'AI དང་ལག་རྩལ་དཔྱད་ཞིབ་བསྡུར་བྭ་'
         },
         'compare-options': {
-          body: 'List pros and cons of [Option A] and [Option B] for [project] against the same criteria, then recommend one with the reason.',
-          title: 'Weigh options A and B'
+          body: '[ལས་འཆར་] གྱི་ཆེད་དུ་ [གདམ་ཅ་ A] དང་ [གདམ་ཅ་ B] གྱི་ཕན་ oppure གནོར་གྱི་རེའུ་མིག་གཅིག་པ་ལྟར་ཐོ་རེའུ་བཟོ་བྭ་ དེ་后རྒྱུ་མཚན་དང་བཅས་ཏེ་གཅིག་གདམ་ཅ་བསྟན་བྭ་',
+          title: 'གདམ་ཅ་ A དང་ B བསྡུར་བྭ་'
         },
         'compare-history': {
-          body: 'Compare how [projects or approaches] performed over [time range] and extract the lessons that still apply.',
-          title: 'Compare past performance'
+          body: '[དུས་ཡུན་] གྱི་ནང་ [ལས་འཆར་འམ་ཐབས་ལམ་] ཚའི་ལག་ལེན་གྱི་གནས་སྟངས་བསྡུར་བྭ་ དེ་ནས་ད་ལྟ་ཡང་ལག་ལེན་བཅས་ හැකිསློབ་སྦྱོང་འདོན་བྭ་',
+          title: 'སྔོན་གྱི་ལག་ལེན་བསྡུར་བྭ་'
         },
         'summarize-differences': {
-          body: 'Summarize the key differences between [tool 1] and [tool 2] for [use case] in a table: capability, cost, effort, risk.',
-          title: 'Summarize tool differences'
+          body: '[ལག་ཆ་ ༡] དང་ [ལག་ཆ་ ༢] གྱི་ [ལག་ལེན་གནས་སྟངས་] ཀྱི་ཁྱད་པར་གཙོ་བོ་རེའུ་མིག་ཅིག་ཏུ་བསྡུ་བྭ་ ནུས་པ་དང་གོང་ཚད་དང་ལཱ་འབད་རྩོལ་དང་ཉེན་ཁ་བཅས་བསྡུ་བྭ་',
+          title: 'ལག་ཆའི་ཁྱད་པར་བསྡུ་བྭ་'
         },
         'root-cause': {
-          body: 'Analyze [symptom] and separate root cause from side effect. For each hypothesis name the check that would falsify it.',
-          title: 'Separate cause from symptom'
+          body: '[རྟགས་མཚན་] དཔྱད་ཞིབ་བྱས་ཏེ་རྩ་བ་དང་ཕྱོགས་རིས་སུ་བཀྲོད་པྭ་ རྟེན་འབྲེལ་རེའི་ཆེད་དུ་དེ་ལྡོག་པའི་བརྟག་དཔྱད་ཐབས་བསྟན་བྭ་',
+          title: 'རྩ་བ་དང་རྟགས་མཚན་ခွဲབྭ་'
         },
         'measure-claim': {
           body: 'My claim is [claim]. Define the exact measurement that would prove or disprove it, then run it and report the number.',
-          title: 'Turn a claim into a measurement'
+          title: 'བརྗོད་པ་ཞིག་ pengukuranལ་སྒྱུར་བྭ་'
         },
         'clarify-scope': {
-          body: 'Before you implement [task], ask me the five questions whose answers would most change the design.',
+          body: '[ལས་ཀ་] ལག་ལེན་བཅས་པའི་སྔོན་တွင် ཇུས་འགྱུར་ལ་ཤུགས་རྐྱེན་ཆེར་ཤེས་པའི་དྲི་བ་ ༥ དྲིས་བྭ་',
           title: 'Clarify before building'
         },
         'challenge-assumptions': {

@@ -21,6 +21,7 @@ function renderLab(overrides: Partial<React.ComponentProps<typeof PromptLabDialo
 }
 
 const copyDe = deCatalog.composer.promptLab.prompts
+const copyTopics = deCatalog.composer.promptLab.topics
 const firstAnalyze = PROMPT_LIBRARY.find(entry => entry.topic === 'analyze')!
 const textOf = (id: string) => copyDe[id]
 
@@ -44,7 +45,7 @@ describe('PromptLabDialog', () => {
     // Rail previews the first eight topics; "Analysieren" is active by default.
     expect(within(rail).getByText('Analysieren')).toBeTruthy()
     expect(within(rail).getByText('Erstellen')).toBeTruthy()
-    expect(within(rail).queryByText('Troubleshoot')).toBeNull()
+    expect(within(rail).queryByText(copyTopics.troubleshoot)).toBeNull()
   })
 
   it('lists only the active topic and inserts a prompt on click', () => {
@@ -64,7 +65,7 @@ describe('PromptLabDialog', () => {
   it('switches topic from the rail', () => {
     renderLab()
 
-    fireEvent.click(screen.getByText('Code'))
+    fireEvent.click(screen.getByText(copyTopics.code))
 
     const codeEntry = PROMPT_LIBRARY.find(entry => entry.topic === 'code')!
 
@@ -102,11 +103,11 @@ describe('PromptLabDialog', () => {
 
     const rail = screen.getByRole('navigation')
 
-    expect(within(rail).queryByText('Troubleshoot')).toBeNull()
+    expect(within(rail).queryByText(copyTopics.troubleshoot)).toBeNull()
 
     fireEvent.click(screen.getByText('Mehr anzeigen'))
 
-    expect(within(rail).getByText('Troubleshoot')).toBeTruthy()
+    expect(within(rail).getByText(copyTopics.troubleshoot)).toBeTruthy()
     expect(PROMPT_TOPICS.length).toBeGreaterThan(8)
   })
 

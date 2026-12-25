@@ -2823,7 +2823,7 @@ export const pi = defineLocale({
       },
       prompts: {
         'compare-ai-vs-manual': {
-          body: '[ਉਦੇਸ਼] ਲਈ ਮੈਨੂਅਲ ਵਿਸ਼ਲੇਸ਼ਣ ਨਾਲ AI-ਸਹਾਇਤ ਵਿਸ਼ਲੇਸ਼ਣ ਦੀ ਤੁਲਨਾ ਕਰੋ: ਸ਼ਕਤੀਆਂ, ਅੰਨ੍ਹੇ נקਤੇ, ਅਤੇ ਕਿਹੜਾ ਤਰੀਕਾ ਕਿਸ ਮਾਮਲੇ ਲਈ ਜਿੱਤਦਾ ਹੈ।',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'ਮੈਨੂਅਲ ਵਿਸ਼ਲੇਸ਼ਣ ਨਾਲ AI ਦੀ ਤੁਲਨਾ ਕਰੋ'
         },
         'compare-options': {
@@ -2851,55 +2851,55 @@ export const pi = defineLocale({
           title: 'ਬਣਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਸਪੱਸ਼ਟ ਕਰੋ'
         },
         'challenge-assumptions': {
-          body: 'List every assumption this plan makes about [area]. Mark which ones are verified and which are guesses.',
-          title: 'Expose hidden assumptions'
+          body: '[area] piṭhiye imā sabbe maññanāyāni vārayatu. Yaṃ sādhaṃ vutāni yaṃ anumānanīti taṃ nishidhatu.',
+          title: 'Gupta maññanāyāni pahaṭṭhamatu'
         },
         'whats-missing': {
-          body: 'What is missing here to call [goal] done? Name gaps in evidence, tests, docs and error handling separately.',
-          title: 'What is still missing'
+          body: '[goal] sampannanti vadanṭhu kiṃ atthi na? Sākkhye, parīkkhāsu, lekhanesu ca aparādha-saṃvāra-paddhatisu ca vāri-thānaṃ vārayatu.',
+          title: 'Kiṃ ajja pi na atthi'
         },
         'decision-record': {
-          body: 'Write a short decision record for [decision]: context, options considered, choice, consequences, and what would reverse it.',
-          title: 'Write a decision record'
+          body: '[decision] nimittaṃ khaṇika-niṇṇaya-lekhanaṃ likhatu: sandarbho, vicāritā vikalpā, varṇitaṃ, phalaṃ, ca kiṃ taṃ parivarteti.',
+          title: 'Niṇṇaya-lekhanaṃ likhatu'
         },
         'second-opinion': {
-          body: 'Act as a skeptical reviewer of [plan or code]. Where would you bet it breaks first, and what is the cheapest guard against that?',
-          title: 'Get a second opinion'
+          body: '[plan or code] bhanti sandahe-vattaka-parīkkhaka bhava. Kutthaṃ taṃ prathamaṃ bhangissati, ca taṃ nivārayituṃ sasta-maññanā kiṃ atthi?',
+          title: 'Dutiya-maṭṭhaṃ gāhatu'
         },
         'plan-my-day': {
-          body: 'Sort the open work in this project by impact and pick the three things I should do today, with the reason for each.',
-          title: 'Plan my day'
+          body: 'Imasmiṃ pariyoge khula-kamma-kāre phala-māgena caṇṇatu, ca adaivasaṃ karaniyaṃ tinnīni vārayatu, sateka-kāraṇena saha.',
+          title: 'Mama divasaṃ niyojatu'
         },
         'summarize-thread': {
-          body: 'Summarize this conversation: decisions made, open questions, and what happens next. Keep it under 150 words.',
-          title: 'Summarize this thread'
+          body: 'Imāṃ saṃbhāsanaṃ saṅkhepatu: kata-niṇṇayā, khula-pucchā, ca phalaṃ. 150 padānaṃ adhiko mā hove.',
+          title: 'Imāṃ sūtaṃ saṅkhepatu'
         },
         'draft-reply': {
-          body: 'Draft a reply to [message] in my voice: short, factual, no filler. Name the one thing I still need from them.',
-          title: 'Draft a reply'
+          body: '[message] nimittaṃ mama vācāya uttaranaṃ likhatu: khaṇikaṃ, saca-vattaṃ, anavāsara-padāni vinītaṃ. Tehi kiṃ ekkaṃ mama ajja pi icchāmīti vārayatu.',
+          title: 'Uttaraṇaṃ likhatu'
         },
         checklist: {
-          body: 'Turn [goal] into an ordered checklist with a verification step per item, so nothing can be marked done without evidence.',
-          title: 'Turn this into a checklist'
+          body: '[goal] ekānu-krama-sūciṃ karatu, ekaka-parīkkhā-soppaṇṇena saha, yathā sākkhā vinā na sampannanti vadanṭhu.',
+          title: 'Imāṃ sūciṃ karatu'
         },
         'meeting-notes': {
-          body: 'Turn these notes into action items with owner and next step, then list what is still undecided.',
-          title: 'Notes into actions'
+          body: 'Imāni lekhanīni kamma-kāre karatu, svāmīna ca agami-paddhatina ca saha, tato kiṃ ajja pi anirṇitaṃ vārayatu.',
+          title: 'Lekhanīni kammāni karatu'
         },
         'resume-work': {
-          body: 'Read the current state of this project and tell me exactly where we stopped, what is verified, and the single next step.',
-          title: 'Resume where we stopped'
+          body: 'Imassa pariyogassa vartamāna-avasthāṃ paṭhātū, kutthaṃ mayaṃ thitā, kiṃ sādhaṃ vutā, ca ekkaṃ agami-paddhatiṃ vārayatu.',
+          title: 'Thitā-ṭhāne punarāramatu'
         },
         'find-open-todos': {
-          body: 'Search this project for TODO, FIXME and half-finished code paths, then rank them by risk if left alone.',
-          title: 'Find open ends'
+          body: 'Imasmiṃ pariyoge TODO, FIXME ca ardha-sampanna-mārge anveshatu, tato taṃ bhaya-māgena caṇṇatu.',
+          title: 'Khula-antāni anveshatu'
         },
         'recap-session': {
-          body: 'Recap the last session on [topic]: what changed on disk, what was only claimed, and what still needs proof.',
-          title: 'Recap the last session'
+          body: '[topic] nimittaṃ antimā-sabhaṃ saṅkhepatu: diskasmiṃ kiṃ vinirūḍhaṃ, kiṃ kevalaṃ vutā, ca kiṃ sākkhā avasikati.',
+          title: 'Antimā-sabhaṃ saṅkhepatu'
         },
         'catch-up-changes': {
-          body: 'Show me what changed in this repo since [date or commit] and separate behaviour changes from refactors and formatting.',
+          body: 'Imasmiṃ repo [date or commit] tasmā pachā kiṃ vinirūḍhaṃ vārayatu, ca vīriya-vinirūḍhaṃ refactors ca formatting ca vārayatu.',
           title: 'ਪਰਿਵਰਤਨਾਂ ਨੂੰ ਸਮਝੋ'
         },
         'restore-context': {
@@ -2963,7 +2963,7 @@ export const pi = defineLocale({
           title: 'ਨਵੀਂ API ਵਿੱਚ ਤਬਦੀਲ ਕਰੋ'
         },
         'update-deps': {
-          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
+          body: '[dependency] navatama-anukūla-rupena vārayatu, parīkkhāṃ karatu, ca kiṃ bhangissaṃ diff-ena saha vārayatu.',
           title: 'ਡਿਪੈਂਡੈਂਸੀਜ਼ ਅਪਡੇਟ ਕਰੋ'
         },
         'format-pass': {
@@ -3031,11 +3031,11 @@ export const pi = defineLocale({
           title: 'ਮੇਰੀ ਸ਼ੈਲੀ ਪੜ੍ਹੋ'
         },
         'release-checklist': {
-          body: '[version] ਲਈ ਰਿਲੀਜ਼ ਚੈੱਕਲਿਸਟ ਲਿਖੋ: ਕੀ ਸत्याਪਿਤ ਹੈ, ਕੀ ਭੇਜਿਆ ਜਾ ਰਿਹਾ ਹੈ, ਕੀ ਘੋਸ਼ਿਤ ਕੀਤਾ ਗਿਆ ਹੈ, ਅਤੇ ਰੋਲਬੈਕ ਟ੍ਰਿਗਰ।',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'ਰਿਲੀਜ਼ ਚੈੱਕਲਿਸਟ'
         },
         'migration-plan': {
-          body: '[change] ਲਈ ਮਾਈਗ੍ਰੇਸ਼ਨ ਪਲਾਨ ਲਿਖੋ: ਕਦਮਾਂ ਦਾ ਕ੍ਰਮ, ਕੀ ਦੋ ਵਾਰ ਸੁਰੱਖਿਅਤ ਚੱਲਦਾ ਹੈ, ਅਤੇ ਹਰੇਕ ਪੜਾਅ ਨੂੰ ਕਿਵੇਂ ਸत्याਪਿਤ ਕਰਨਾ ਹੈ।',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'ਮਾਈਗ੍ਰੇਸ਼ਨ ਪਲਾਨ'
         },
         'test-plan': {

@@ -2557,46 +2557,46 @@ Lit it leeg om de standert fan ${mode} te behâlden.`,
       insertHint: 'op in prompt wurdt it yn de komponist ynfoege',
       topics: {
         analyze: 'Analysearje',
-        ask: 'Ask',
-        assist: 'Assist',
-        followUp: 'Follow-up',
-        code: 'Code',
-        create: 'Create',
-        edit: 'Edit',
-        learn: 'Learn',
-        optimize: 'Optimize',
-        personalize: 'Personalize',
-        prepare: 'Prepare',
-        troubleshoot: 'Troubleshoot'
+        ask: 'Freegje',
+        assist: 'Assistearje',
+        followUp: 'Opfolging',
+        code: 'Koade',
+        create: 'Oanmeitsje',
+        edit: 'Bewurkje',
+        learn: 'Learne',
+        optimize: 'Optimalisearje',
+        personalize: 'Personalisearje',
+        prepare: 'Preparearje',
+        troubleshoot: 'Problemen oplosse'
       },
       prompts: {
         'compare-ai-vs-manual': {
-          body: 'Compare AI-assisted analysis with manual analysis for [purpose]: strengths, blind spots, and which method wins for which case.',
-          title: 'Compare AI with manual analysis'
+          body: 'Ferlikje AI-ûnderstipe analyze mei hânmatige analyze foar [doel]: sterktes, blinde feiten, en hokker metoade wint foar hokker saak.',
+          title: 'Ferlikje AI mei hânmatige analyze'
         },
         'compare-options': {
-          body: 'List pros and cons of [Option A] and [Option B] for [project] against the same criteria, then recommend one with the reason.',
-          title: 'Weigh options A and B'
+          body: 'List de foar- en neffertels fan [Opsje A] en [Opsje B] foar [projekt] tsjin de same kritear, en recommendearje dan ien mei de reden.',
+          title: 'Weeg opsjes A en B tsjin elkaar'
         },
         'compare-history': {
-          body: 'Compare how [projects or approaches] performed over [time range] and extract the lessons that still apply.',
-          title: 'Compare past performance'
+          body: "Ferlikje hoe [projekten of oanpakken] prestearden oer [tiidsrek], en helder de leardingen dy't noch jildich binne.",
+          title: 'Ferlikje eardere prestaties'
         },
         'summarize-differences': {
-          body: 'Summarize the key differences between [tool 1] and [tool 2] for [use case] in a table: capability, cost, effort, risk.',
-          title: 'Summarize tool differences'
+          body: 'Gearfje de kernferskillen tusken [tsjil 1] en [tsjil 2] foar [brûksgefall] yn in tabel: mooglikheid, kosten, ynspanning, risiko.',
+          title: 'Gearfje ferskillen tusken tsjilen'
         },
         'root-cause': {
-          body: 'Analyze [symptom] and separate root cause from side effect. For each hypothesis name the check that would falsify it.',
-          title: 'Separate cause from symptom'
+          body: "Analyzearje [symptoom] en skeid de basisoarsaak fan de efekten. Noem foar elk hypoteze de kontrole dy't it tsprûkslizings foar soe.",
+          title: 'Skeid oarsaak fan symptoom'
         },
         'measure-claim': {
-          body: 'My claim is [claim]. Define the exact measurement that would prove or disprove it, then run it and report the number.',
-          title: 'Turn a claim into a measurement'
+          body: "Myn claim is [claim]. Definiear de presize mjitting dy't it bewize of tsprûkslizings foar soe, foer it út en rapportearje it getal.",
+          title: 'Turn claim yn mjitting'
         },
         'clarify-scope': {
-          body: 'Before you implement [task], ask me the five questions whose answers would most change the design.',
-          title: 'Clarify before building'
+          body: 'Foar dat jo [taak] útfierje, freeg mij de fiif fragen wêrder antwurden it ontwerp it meast sille ferwizigje.',
+          title: 'Ferklearje foar it bouwen'
         },
         'challenge-assumptions': {
           body: "List alle aannames dy't dit plan makket oer [area]. Markearre hokker ferifiearre binne en hokker speculatyts.",

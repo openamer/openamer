@@ -2566,12 +2566,12 @@ Marigi empiti long senim ${mode} defolt.`,
       }
     },
     promptLab: {
-      title: 'Prompt lab',
+      title: 'Laboratori prompt',
       description: "Saka, lava topic, ia save'a prompts bilong you.",
       searchPlaceholder: 'Lava prompts',
-      saved: 'Saved prompts',
+      saved: 'Prompt i save',
       savedEmpty: 'Savaed prompts be sika',
-      topicsTitle: 'Topics',
+      topicsTitle: 'Topik',
       showLess: 'Lava likitu',
       showMore: 'Lava moa',
       filterAll: 'Heda',
@@ -2579,7 +2579,7 @@ Marigi empiti long senim ${mode} defolt.`,
       filterOwn: 'Bilong au',
       empty: 'Sika prompt be lava',
       emptyHint: "Lava topic be sika ia klia'a search.",
-      newPrompt: 'New prompt',
+      newPrompt: 'Prompt ngiu',
       newPromptTitle: 'Taituru',
       newPromptBody: 'Prompt teks be [placeholders]',
       savePrompt: 'Save prompt',
@@ -2589,9 +2589,9 @@ Marigi empiti long senim ${mode} defolt.`,
       removePrompt: 'Delete prompt',
       suggestedByCore: 'OpenAmer be suggest',
       createdByYou: 'You be create',
-      insertHint: 'on a prompt inserts it into the composer',
+      insertHint: 'Long prompt i putim i go long composer',
       topics: {
-        analyze: 'Analyze',
+        analyze: 'Analiz',
         ask: 'Keresere',
         assist: 'Helpim',
         followUp: 'Follow-up',
@@ -2599,39 +2599,39 @@ Marigi empiti long senim ${mode} defolt.`,
         create: 'Hadia',
         edit: 'Sere',
         learn: 'Learn',
-        optimize: 'Optimize',
-        personalize: 'Personalize',
+        optimize: 'Optimiz',
+        personalize: 'Personaliz',
         prepare: 'Prepare',
         troubleshoot: 'Troubleshoot'
       },
       prompts: {
         'compare-ai-vs-manual': {
-          body: 'Compare AI-assisted analysis with manual analysis for [purpose]: strengths, blind spots, and which method wins for which case.',
-          title: 'Compare AI with manual analysis'
+          body: 'Compare analysis i gat AI helpim long analysis bilong man long [purpose]: strong point, blind spot, na wanemethod i win long wanem case.',
+          title: 'Compare AI long analysis bilong man'
         },
         'compare-options': {
-          body: 'List pros and cons of [Option A] and [Option B] for [project] against the same criteria, then recommend one with the reason.',
-          title: 'Weigh options A and B'
+          body: 'Yu list pro na contra bilong [Option A] na [Option B] long [project] long same kritaria, na yu recommend wan na tok bilong em.',
+          title: 'Weigh option A na B'
         },
         'compare-history': {
-          body: 'Compare how [projects or approaches] performed over [time range] and extract the lessons that still apply.',
-          title: 'Compare past performance'
+          body: 'Compare [projects or approaches] i wok long [time range], na yu kisim lesen i tru yet.',
+          title: 'Compare wok bilong past'
         },
         'summarize-differences': {
-          body: 'Summarize the key differences between [tool 1] and [tool 2] for [use case] in a table: capability, cost, effort, risk.',
-          title: 'Summarize tool differences'
+          body: 'Yu summarize differens key bilong [tool 1] na [tool 2] long [use case] long tabel: kapasiti, kos, effort, risk.',
+          title: 'Summarize differens bilong tool'
         },
         'root-cause': {
-          body: 'Analyze [symptom] and separate root cause from side effect. For each hypothesis name the check that would falsify it.',
-          title: 'Separate cause from symptom'
+          body: 'Analyze [symptom], na yu separate root cause long side effect. Long each hypothesis, yu tok nem bilong check i bai falsify em.',
+          title: 'Serep kaus from simptom'
         },
         'measure-claim': {
-          body: 'My claim is [claim]. Define the exact measurement that would prove or disprove it, then run it and report the number.',
-          title: 'Turn a claim into a measurement'
+          body: 'Mi klaim i [claim]. Defini exact measurement i wud prov or disprov i, run i, report number.',
+          title: 'Turn klaim i measurement'
         },
         'clarify-scope': {
-          body: 'Before you implement [task], ask me the five questions whose answers would most change the design.',
-          title: 'Clarify before building'
+          body: 'Before you implement [task], ask me five questions that most change design.',
+          title: 'Clarify before build'
         },
         'challenge-assumptions': {
           body: 'Lisia itaia be eguana plani ia hitoia be [area] longa. Markia aita be itaiia be true na aita be guess be.',
@@ -2734,55 +2734,55 @@ Marigi empiti long senim ${mode} defolt.`,
           title: 'Sample data generate namuna'
         },
         'rename-across': {
-          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
-          title: 'Rename across the codebase'
+          body: 'Rename [old name] to [new name] everywhere used, including tests, docs, config. Show list before edit.',
+          title: 'Rename across codebase'
         },
         'extract-function': {
-          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
-          title: 'Extract a function'
+          body: 'Extract [block] into named function with test. Keep behaviour same, say why name right.',
+          title: 'Extract function'
         },
         'migrate-api': {
-          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
-          title: 'Migrate to the new API'
+          body: 'Migrate [call site] to [new API]. List behaviour differences, cover each with test.',
+          title: 'Migrate to new API'
         },
         'update-deps': {
-          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
+          body: 'Update [dependency] to newest compatible version, run checks, report what broke with diff that fixed it.',
           title: 'Update dependencies'
         },
         'format-pass': {
-          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
+          body: 'Run formatter on [path] as separate commit so next real change readable. Prove diff formatting only.',
           title: 'Formatter-only pass'
         },
         'tour-codebase': {
-          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
-          title: 'Tour the codebase'
+          body: 'Give me reading tour of codebase: five files that explain most, in order, one sentence each.',
+          title: 'Tour codebase'
         },
         'teach-concept': {
-          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
-          title: 'Teach me the concept'
+          body: 'Teach me [concept] from what I know about [related thing], with one example and one trap.',
+          title: 'Teach me concept'
         },
         'trace-dataflow': {
-          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
-          title: 'Trace the data flow'
+          body: 'Trace [value] from entry to storage and render. Name each hop by file and function.',
+          title: 'Trace data flow'
         },
         'quiz-me': {
-          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
-          title: 'Quiz me'
+          body: 'Quiz me on [topic] with five harder questions, then explain ones I miss.',
+          title: 'Heheni lau'
         },
         'reading-list': {
-          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
-          title: 'Curate a reading list'
+          body: 'Heni lau [topic] ena lista duahia kwadogi: primary sources guna, ta ta dekenai dahaka ia haere bona dahaka ia haere lasi.',
+          title: 'Hidi lista duahia'
         },
         'profile-hotpath': {
-          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
-          title: 'Profile the hot path'
+          body: 'Profile [path or function] bona toi kosto badadia namba danu ba hamaoroa. Measurement ia vara lou lasi neganai dahaka ta ba haidaua lasi.',
+          title: 'Profile hot path'
         },
         'reduce-tokens': {
-          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
-          title: 'Reduce token cost'
+          body: 'Token kosto [prompt or request] ena kahana ba utua, answer ia haidaua gabudia ba lusi lasi. Guna bona murinai ba hedinaraia.',
+          title: 'Token kosto ba maragi'
         },
         'cache-plan': {
-          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
+          body: 'Cache [call] ena ba karaia: key, invalidation, staleness risk bona test ia hahedinaraia stale read ia vara diba lasi.',
           title: 'Cache itatana'
         },
         'query-tuning': {
@@ -2815,23 +2815,23 @@ Marigi empiti long senim ${mode} defolt.`,
         },
         'release-checklist': {
           body: 'Release checklist write [version]: verify, ship, announce, rollback trigger.',
-          title: 'Release checklist'
+          title: 'Release cheklista'
         },
         'migration-plan': {
           body: 'Migration plan write [change]: steps order, safe run twice, verify stage.',
-          title: 'Migration plan'
+          title: 'Migration palani'
         },
         'test-plan': {
           body: 'Test plan write [feature]: cases, one test, first write.',
-          title: 'Test plan'
+          title: 'Test palani'
         },
         'risk-register': {
           body: 'Risks list [plan] be likelihood, impact, early signal.',
-          title: 'Risk register'
+          title: 'Risk rejista'
         },
         'rollback-plan': {
           body: 'Rollback plan write [change]: steps back, data preserve, prove rollback.',
-          title: 'Rollback plan'
+          title: 'Rollback palani'
         },
         'debug-repro': {
           body: 'Tang i smallest reproduction bilong [bug] na tingim i fail. No fix bifo i repro i reliable.',
@@ -2847,7 +2847,7 @@ Marigi empiti long senim ${mode} defolt.`,
         },
         'env-diff': {
           body: 'Compare environment bilong [thing] i wok, na environment i fail: versions, paths, env vars, permissions.',
-          title: 'Compare environments'
+          title: 'Environment idia ba hahegere'
         },
         'recover-state': {
           body: 'State i broken: [symptom]. Determine still intact, back up, then repair with one verifiable step at a time.',
