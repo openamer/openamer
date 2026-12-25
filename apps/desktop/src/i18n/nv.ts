@@ -1998,97 +1998,97 @@ export const nv = defineLocale({
       insertHint: "Prompt doo nitsékees yee' yíkáá' dootł'izh",
       topics: {
         analyze: 'Dííshjįį́',
-        ask: 'Ask',
-        assist: 'Assist',
-        followUp: 'Follow-up',
-        code: 'Code',
-        create: 'Create',
-        edit: 'Edit',
-        learn: 'Learn',
-        optimize: 'Optimize',
-        personalize: 'Personalize',
-        prepare: 'Prepare',
-        troubleshoot: 'Troubleshoot'
+        ask: 'Aʼaaní',
+        assist: 'Kʼadʼahá',
+        followUp: 'Tʼááʼááłáʼí',
+        code: 'Bikááʼ',
+        create: 'Házhóóh',
+        edit: 'Baʼajįʼ bizaad',
+        learn: 'Yee naashá',
+        optimize: 'Báʼáshʼááł',
+        personalize: 'Hózhóóh',
+        prepare: 'Hózhóóh',
+        troubleshoot: 'Báʼáshʼááł'
       },
       prompts: {
         'compare-ai-vs-manual': {
-          body: 'Compare AI-assisted analysis with manual analysis for [purpose]: strengths, blind spots, and which method wins for which case.',
-          title: 'Compare AI with manual analysis'
+          body: 'AI-áshʼááł bizaad dóó hózhóóh bizaad bee ályaa [purpose]: tʼáá áko, tʼáá áko, dóó tʼáá áko',
+          title: 'AI dóó hózhóóh bee ályaa'
         },
         'compare-options': {
-          body: 'List pros and cons of [Option A] and [Option B] for [project] against the same criteria, then recommend one with the reason.',
-          title: 'Weigh options A and B'
+          body: '[Option A] dóó [Option B] bee ályaa [project] tʼáá áko, dóó tʼáá áko, dóó tʼáá áko',
+          title: 'Option A dóó B bee ályaa'
         },
         'compare-history': {
-          body: 'Compare how [projects or approaches] performed over [time range] and extract the lessons that still apply.',
-          title: 'Compare past performance'
+          body: '[projects or approaches] bee ályaa [time range] dóó tʼáá áko',
+          title: 'Hózhóóh bee ályaa'
         },
         'summarize-differences': {
-          body: 'Summarize the key differences between [tool 1] and [tool 2] for [use case] in a table: capability, cost, effort, risk.',
-          title: 'Summarize tool differences'
+          body: '[tool 1] dóó [tool 2] bee ályaa [use case] tʼáá áko: bizaad, tʼáá áko, tʼáá áko, tʼáá áko',
+          title: 'Tool bizaad bee ályaa'
         },
         'root-cause': {
-          body: 'Analyze [symptom] and separate root cause from side effect. For each hypothesis name the check that would falsify it.',
-          title: 'Separate cause from symptom'
+          body: '[symptom] bee ályaa dóó tʼáá áko',
+          title: 'Bizaad dóó symptom bee ályaa'
         },
         'measure-claim': {
-          body: 'My claim is [claim]. Define the exact measurement that would prove or disprove it, then run it and report the number.',
-          title: 'Turn a claim into a measurement'
+          body: 'Shíʼááł [claim]. Tʼáá áko bizaad bee ályaa',
+          title: 'Claim bee ályaa'
         },
         'clarify-scope': {
-          body: 'Before you implement [task], ask me the five questions whose answers would most change the design.',
-          title: 'Clarify before building'
+          body: '[task] bee ályaa, tʼáá áko aʼaaní',
+          title: 'Ałtse bizaad tʼáá áko kʼad'
         },
         'challenge-assumptions': {
-          body: 'List every assumption this plan makes about [area]. Mark which ones are verified and which are guesses.',
-          title: 'Expose hidden assumptions'
+          body: 'Hózhǫ́ą́ágo bee ályaa [area] bitsʼą́ą́dóó. Áníyáásh tʼáá áko kʼad, áníyáásh tʼáá áko kʼad.',
+          title: 'Hózhǫ́ą́ágo bee ályaa'
         },
         'whats-missing': {
-          body: 'What is missing here to call [goal] done? Name gaps in evidence, tests, docs and error handling separately.',
-          title: 'What is still missing'
+          body: '[goal] bee ályaa. Bee ályaa, bee ályaa, bee ályaa, bee ályaa.',
+          title: 'Tʼáá áko kʼad'
         },
         'decision-record': {
-          body: 'Write a short decision record for [decision]: context, options considered, choice, consequences, and what would reverse it.',
-          title: 'Write a decision record'
+          body: '[decision] bee ályaa: bee ályaa, bee ályaa, bee ályaa, bee ályaa, bee ályaa.',
+          title: 'Bee ályaa'
         },
         'second-opinion': {
-          body: 'Act as a skeptical reviewer of [plan or code]. Where would you bet it breaks first, and what is the cheapest guard against that?',
-          title: 'Get a second opinion'
+          body: '[plan or code] bee ályaa. Bee ályaa, bee ályaa.',
+          title: 'Bee ályaa'
         },
         'plan-my-day': {
-          body: 'Sort the open work in this project by impact and pick the three things I should do today, with the reason for each.',
-          title: 'Plan my day'
+          body: 'Bee ályaa, bee ályaa, bee ályaa.',
+          title: 'Béésh tʼáá áko kʼad'
         },
         'summarize-thread': {
-          body: 'Summarize this conversation: decisions made, open questions, and what happens next. Keep it under 150 words.',
-          title: 'Summarize this thread'
+          body: 'Bee ályaa: bee ályaa, bee ályaa, bee ályaa. 150 ádooltʼééh.',
+          title: 'Bee ályaa'
         },
         'draft-reply': {
-          body: 'Draft a reply to [message] in my voice: short, factual, no filler. Name the one thing I still need from them.',
-          title: 'Draft a reply'
+          body: '[message] bee ályaa: bee ályaa, bee ályaa, bee ályaa. Bee ályaa.',
+          title: 'Bee ályaa'
         },
         checklist: {
-          body: 'Turn [goal] into an ordered checklist with a verification step per item, so nothing can be marked done without evidence.',
-          title: 'Turn this into a checklist'
+          body: '[goal] bee ályaa, bee ályaa, bee ályaa.',
+          title: 'Bee ályaa'
         },
         'meeting-notes': {
-          body: 'Turn these notes into action items with owner and next step, then list what is still undecided.',
-          title: 'Notes into actions'
+          body: 'Bee ályaa, bee ályaa, bee ályaa.',
+          title: 'Bee ályaa'
         },
         'resume-work': {
-          body: 'Read the current state of this project and tell me exactly where we stopped, what is verified, and the single next step.',
-          title: 'Resume where we stopped'
+          body: 'Bee ályaa, bee ályaa, bee ályaa.',
+          title: 'Bee ályaa'
         },
         'find-open-todos': {
-          body: 'Search this project for TODO, FIXME and half-finished code paths, then rank them by risk if left alone.',
-          title: 'Find open ends'
+          body: 'Bee ályaa, bee ályaa, bee ályaa.',
+          title: 'Bee ályaa'
         },
         'recap-session': {
-          body: 'Recap the last session on [topic]: what changed on disk, what was only claimed, and what still needs proof.',
-          title: 'Recap the last session'
+          body: '[topic] bee ályaa: bee ályaa, bee ályaa, bee ályaa.',
+          title: 'Bee ályaa'
         },
         'catch-up-changes': {
-          body: 'Show me what changed in this repo since [date or commit] and separate behaviour changes from refactors and formatting.',
+          body: 'Kʼad [date or commit] tʼáá áłtségo bee ályaa doo OpenAmer repo íígo bee ályaa doo, ádóó bee ályaa doo tʼáá áłtségo bee ályaa doo tʼáá áłtségo bee ályaa doo.',
           title: 'Bááʼááhgo bee hólǫ́'
         },
         'restore-context': {
@@ -2189,7 +2189,7 @@ export const nv = defineLocale({
         },
         'cache-plan': {
           body: 'Design cache [call]: key, invalidation, staleness risk, tʼáá ákótʼééʼ.',
-          title: 'Add a cache'
+          title: 'Cache bee ályaa'
         },
         'query-tuning': {
           body: 'Make [query] faster and show the plan before and after. If the plan does not change, say so and stop.',
@@ -2233,11 +2233,11 @@ export const nv = defineLocale({
         },
         'risk-register': {
           body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
-          title: 'Risk register'
+          title: 'Nahodzid bee akʼeʼalchí'
         },
         'rollback-plan': {
-          body: 'Write the rollback plan for [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
-          title: 'Rollback plan'
+          body: '[change] bá náánáájááh bee hazʼą́ą́ʼ ákʼeʼalchí: tʼáá ákótʼéego náánáájááh bee íʼíníłʼįįh, haʼátʼíí haneʼ bee yisdáhodoozįįł, dóó haa shį́į́ bee hóóʼįįd doo náánáájááh yáʼátʼéhígíí.',
+          title: 'Náánáájááh bee hazʼą́ą́ʼ'
         },
         'debug-repro': {
           body: '[bug] tʼáá áánígo bee ádaatʼééh bee łáʼígo ályaa, tʼáá áánígo bee łéʼéh bee ályaa. Repro tʼáá áánígo ályaa łáʼígo hólǫ́ǫ́ʼ tʼáá áánígo ályaa.',

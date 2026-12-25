@@ -107,7 +107,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `fr` | Français | French | 96% | 79% | LTR |
 | `ff` | Fulfulde | Fulah | 94% | 93% | LTR |
 | `gl` | Galego | Galician | 93% | 97% | LTR |
-| `lg` | Luganda | Ganda | 95% | 81% | LTR |
+| `lg` | Luganda | Ganda | 95% | 82% | LTR |
 | `ka` | ქართული | Georgian | 95% | 97% | LTR |
 | `de` | Deutsch | German | 95% | 97% | LTR |
 | `el` | Ελληνικά | Greek | 95% | 92% | LTR |
@@ -185,7 +185,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `pl` | Polski | Polish | 93% | 98% | LTR |
 | `pt` | Português | Portuguese | 95% | 98% | LTR |
 | `pa` | ਪੰਜਾਬੀ | Punjabi | 91% | 80% | LTR |
-| `qu` | Runa Simi | Quechua | 95% | 82% | LTR |
+| `qu` | Runa Simi | Quechua | 95% | 83% | LTR |
 | `ro` | Română | Romanian | 92% | 98% | LTR |
 | `rm` | Rumantsch | Romansh | 92% | 84% | LTR |
 | `ru` | Русский | Russian | 95% | 99% | LTR |
@@ -198,7 +198,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `sn` | chiShona | Shona | 92% | 97% | LTR |
 | `ii` | Sichuan Yi | Sichuan Yi | 94% | 97% | LTR |
 | `zh` | 简体中文 | Simplified Chinese | 96% | 99% | LTR |
-| `sd` | سنڌي | Sindhi | 91% | 92% | RTL |
+| `sd` | سنڌي | Sindhi | 91% | 97% | RTL |
 | `si` | සිංහල | Sinhala | 95% | 97% | LTR |
 | `sk` | Slovenčina | Slovak | 93% | 98% | LTR |
 | `sl` | Slovenščina | Slovenian | 95% | 98% | LTR |
@@ -231,12 +231,12 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `ur` | اردو | Urdu | 94% | 97% | RTL |
 | `ug` | ئۇيغۇرچە | Uyghur | 96% | 97% | RTL |
 | `uz` | Oʻzbekcha | Uzbek | 95% | 87% | LTR |
-| `ve` | Tshivenḓa | Venda | 96% | 75% | LTR |
+| `ve` | Tshivenḓa | Venda | 96% | 77% | LTR |
 | `vi` | Tiếng Việt | Vietnamese | 95% | 99% | LTR |
 | `vo` | Volapük | Volapuk | 96% | 96% | LTR |
 | `wa` | Walon | Walloon | 96% | 85% | LTR |
 | `cy` | Cymraeg | Welsh | 93% | 83% | LTR |
-| `fy` | Frysk | Western Frisian | 93% | 80% | LTR |
+| `fy` | Frysk | Western Frisian | 93% | 75% | LTR |
 | `wo` | Wolof | Wolof | 96% | 71% | LTR |
 | `xh` | isiXhosa | Xhosa | 95% | 97% | LTR |
 | `yi` | ייִדיש | Yiddish | 96% | 73% | RTL |

@@ -2278,46 +2278,46 @@ export const cr = defineLocale({
       insertHint: 'ᐄᐯᐤᐣ ᐄᐯᐤᐣ',
       topics: {
         analyze: 'ᐄᐯᐤᐣ',
-        ask: 'Ask',
-        assist: 'Assist',
-        followUp: 'Follow-up',
-        code: 'Code',
-        create: 'Create',
-        edit: 'Edit',
-        learn: 'Learn',
-        optimize: 'Optimize',
-        personalize: 'Personalize',
-        prepare: 'Prepare',
-        troubleshoot: 'Troubleshoot'
+        ask: 'ᒫᒫᐄᐑ',
+        assist: 'ᐃᑲᐑᐑ',
+        followUp: 'ᒫᒫᐄᐑ-ᐑᐑ',
+        code: 'ᑳᐑᐑ',
+        create: 'ᐋᐱᐑᐑ',
+        edit: 'ᒫᒫᐄᐑ',
+        learn: 'ᒫᒫᐄᐑ',
+        optimize: 'ᒫᒫᐄᐑ',
+        personalize: 'ᒫᒫᐄᐑ',
+        prepare: 'ᒫᒫᐄᐑ',
+        troubleshoot: 'ᒫᒫᐄᐑ'
       },
       prompts: {
         'compare-ai-vs-manual': {
-          body: 'Compare AI-assisted analysis with manual analysis for [purpose]: strengths, blind spots, and which method wins for which case.',
-          title: 'Compare AI with manual analysis'
+          body: 'ᒫᒫᐄᐑ AI ᒫᒫᐄᐑ ᒫᒫᐄᐑ [purpose]: ᒫᒫᐄᐑ, ᒫᒫᐄᐑ, ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ.',
+          title: 'ᒫᒫᐄᐑ AI ᒫᒫᐄᐑ ᒫᒫᐄᐑ'
         },
         'compare-options': {
-          body: 'List pros and cons of [Option A] and [Option B] for [project] against the same criteria, then recommend one with the reason.',
-          title: 'Weigh options A and B'
+          body: 'ᒫᒫᐄᐑ [Option A] ᒫᒫᐄᐑ [Option B] ᒫᒫᐄᐑ [project] ᒫᒫᐄᐑ, ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ.',
+          title: 'ᒫᒫᐄᐑ A ᒫᒫᐄᐑ B'
         },
         'compare-history': {
-          body: 'Compare how [projects or approaches] performed over [time range] and extract the lessons that still apply.',
-          title: 'Compare past performance'
+          body: 'ᒫᒫᐄᐑ [projects or approaches] ᒫᒫᐄᐑ [time range] ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ.',
+          title: 'ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ'
         },
         'summarize-differences': {
-          body: 'Summarize the key differences between [tool 1] and [tool 2] for [use case] in a table: capability, cost, effort, risk.',
-          title: 'Summarize tool differences'
+          body: 'ᒫᒫᐄᐑ [tool 1] ᒫᒫᐄᐑ [tool 2] ᒫᒫᐄᐑ [use case] ᒫᒫᐄᐑ: ᒫᒫᐄᐑ, ᒫᒫᐄᐑ, ᒫᒫᐄᐑ, ᒫᒫᐄᐑ.',
+          title: 'ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ'
         },
         'root-cause': {
-          body: 'Analyze [symptom] and separate root cause from side effect. For each hypothesis name the check that would falsify it.',
-          title: 'Separate cause from symptom'
+          body: 'ᒫᒫᐄᐑ [symptom] ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ. ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ.',
+          title: 'ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ'
         },
         'measure-claim': {
-          body: 'My claim is [claim]. Define the exact measurement that would prove or disprove it, then run it and report the number.',
-          title: 'Turn a claim into a measurement'
+          body: 'ᒫᒫᐄᐑ [claim]. ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ, ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ.',
+          title: 'ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ'
         },
         'clarify-scope': {
-          body: 'Before you implement [task], ask me the five questions whose answers would most change the design.',
-          title: 'Clarify before building'
+          body: 'ᒫᒫᐄᐑ [task], ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ.',
+          title: 'ᐋᑭᓇᐤᐤᐤ ᒫᑲᐤᐤ ᐋᐱᐤᐤᐤ'
         },
         'challenge-assumptions': {
           body: 'ᐄᐑᐠ ᒫᐑᐠ ᐋᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ [area]. ᒫᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ.',
@@ -2469,55 +2469,55 @@ export const cr = defineLocale({
         },
         'cache-plan': {
           body: '[call] ᐄᐄᐄ: ᐄᐄᐄ, ᐄᐄᐄ, ᐄᐄᐄ ᐄᐄᐄ.',
-          title: 'Add a cache'
+          title: 'ᐋᑎᐤᐤ ᑳᐤᐤ'
         },
         'query-tuning': {
-          body: 'Make [query] faster and show the plan before and after. If the plan does not change, say so and stop.',
-          title: 'Tune the query'
+          body: 'ᐋᐱᐤᐤᐤ [query] ᒫᑲᐤᐤ ᐤᐤᐤ ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐋᐱᐤᐤᐤ. ᐤᐤᐤ ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐋᐱᐤᐤᐤ, ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐋᐱᐤᐤᐤ.',
+          title: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ'
         },
         'bundle-size': {
-          body: 'Explain what made [bundle] grow by [size] and remove it without changing behaviour. Prove the size difference.',
-          title: 'Shrink the bundle'
+          body: 'ᐋᐱᐤᐤᐤ [bundle] ᐤᐤᐤ [size] ᐤᐤᐤ ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐋᐱᐤᐤᐤ. ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐋᐱᐤᐤᐤ.',
+          title: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ'
         },
         'set-tone': {
-          body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
-          title: 'Set the tone'
+          body: 'ᐋᐱᐤᐤᐤ [tone, e.g. blunt and short]. ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ.',
+          title: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ'
         },
         'set-format': {
-          body: 'Answer with the result first, then at most three supporting lines. No preamble, no summary at the end.',
-          title: 'Set the answer format'
+          body: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ, ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ. ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ, ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ.',
+          title: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ'
         },
         'define-boundaries': {
-          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
-          title: 'Define do and do not'
+          body: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ: ᐋᐱᐤᐤᐤ [do this], ᐋᐱᐤᐤᐤ [do that]. ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ.',
+          title: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ'
         },
         'remember-context': {
-          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
-          title: 'Remember this context'
+          body: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ: [fact]. ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ.',
+          title: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ'
         },
         'explain-my-style': {
-          body: 'Read my last messages and describe my working style in five points, then tell me what you should change to fit it.',
-          title: 'Read my style'
+          body: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ, ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ.',
+          title: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ'
         },
         'release-checklist': {
-          body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
-          title: 'Release checklist'
+          body: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ [version]: ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ, ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ, ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ, ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ.',
+          title: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ'
         },
         'migration-plan': {
-          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
-          title: 'Migration plan'
+          body: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ [change]: ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ, ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ, ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ.',
+          title: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ'
         },
         'test-plan': {
-          body: 'Write the test plan for [feature]: the cases that matter, one test each, and which one you would write first.',
-          title: 'Test plan'
+          body: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ [feature]: ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ, ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ, ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ.',
+          title: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ'
         },
         'risk-register': {
-          body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
-          title: 'Risk register'
+          body: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ [plan] ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ, ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ.',
+          title: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ'
         },
         'rollback-plan': {
-          body: 'Write the rollback plan for [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
-          title: 'Rollback plan'
+          body: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ [change]: ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ, ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ, ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ.',
+          title: 'ᑮᐧᐁᐦᑖᐧᐃᓐ ᐃᑕᐧᐃᓐ'
         },
         'debug-repro': {
           body: 'ᐋᐱᐣ ᒫᓂᐣ ᐋᐱᐣᐣᐣ ᒫᐣ [bug] ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ. ᐄᐣᐣ ᐄᐣᐣ ᐋᐱᐣ ᒫᓂᐣ ᐋᐱᐣᐣᐣ ᒫᐣ.',

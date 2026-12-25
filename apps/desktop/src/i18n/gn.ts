@@ -2118,55 +2118,55 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
           title: 'Aclará antes de construir'
         },
         'challenge-assumptions': {
-          body: 'List every assumption this plan makes about [area]. Mark which ones are verified and which are guesses.',
-          title: 'Expose hidden assumptions'
+          body: "Emoirũ opaite pe tembiapo ko'ápe ojejehecha va'ekue [area] rehegua. Emarka mba'épa ojehechaukue haguã ha mba'épa ha'e peteĩ jehecha",
+          title: 'Ehechauka tembiapo ndojehecháiva'
         },
         'whats-missing': {
-          body: 'What is missing here to call [goal] done? Name gaps in evidence, tests, docs and error handling separately.',
-          title: 'What is still missing'
+          body: "Mba'épa ojehecha'ỹva ko'ápe ikatu haguã [goal] oje'éva opa? Emoirũ pe ojehecha'ỹva evidence, tests, docs ha error handling-pe",
+          title: "Mba'épa ojehecha'ỹva"
         },
         'decision-record': {
-          body: 'Write a short decision record for [decision]: context, options considered, choice, consequences, and what would reverse it.',
-          title: 'Write a decision record'
+          body: "Emymbapy peteĩ decision record [decision] rehegua: context, options considered, choice, consequences, ha mba'épa ikatu omoambue",
+          title: 'Emymbapy peteĩ decision record'
         },
         'second-opinion': {
-          body: 'Act as a skeptical reviewer of [plan or code]. Where would you bet it breaks first, and what is the cheapest guard against that?',
-          title: 'Get a second opinion'
+          body: "Reikatu ha'e peteĩ reviewer skeptik [plan or code] rehegua. Moõpa rehecha ikatu oñembyai ha mba'épa hína pe guard ipy'aguapyvéva",
+          title: 'Ejerure peteĩ opinion'
         },
         'plan-my-day': {
-          body: 'Sort the open work in this project by impact and pick the three things I should do today, with the reason for each.',
-          title: 'Plan my day'
+          body: "Emoirũ pe tembiapo open ko project-pe impact-pe ha eiporũ mbohapy mba'e apyta haguã ko árape, ha imba'épa",
+          title: 'Eplaniza che ára'
         },
         'summarize-thread': {
-          body: 'Summarize this conversation: decisions made, open questions, and what happens next. Keep it under 150 words.',
-          title: 'Summarize this thread'
+          body: "Esumariza ko conversation: decisions made, open questions, ha mba'épa oiko upéi. Epyta 150 words guasápe",
+          title: 'Esumariza ko thread'
         },
         'draft-reply': {
-          body: 'Draft a reply to [message] in my voice: short, factual, no filler. Name the one thing I still need from them.',
-          title: 'Draft a reply'
+          body: "Emymbapy peteĩ reply [message]-pe che voice-pe: short, factual, no filler. Emoirũ pe peteĩ mba'e apyta haguã",
+          title: 'Emymbapy peteĩ reply'
         },
         checklist: {
-          body: 'Turn [goal] into an ordered checklist with a verification step per item, so nothing can be marked done without evidence.',
-          title: 'Turn this into a checklist'
+          body: "Emoirũ [goal] peteĩ ordered checklist-pe verification step-ndive, ikatu haguã mba'eve oje'éva opa evidence-ndive",
+          title: "Emoirũ ko'ápe peteĩ checklist"
         },
         'meeting-notes': {
-          body: 'Turn these notes into action items with owner and next step, then list what is still undecided.',
-          title: 'Notes into actions'
+          body: "Emoirũ ko'ã notes action items-pe owner ha next step-ndive, upéi emoirũ mba'épa ndoje'éiva",
+          title: 'Notes action items-pe'
         },
         'resume-work': {
-          body: 'Read the current state of this project and tell me exactly where we stopped, what is verified, and the single next step.',
-          title: 'Resume where we stopped'
+          body: "Ekenẽ pe current state ko project-pe ha echeme moõpa ñaoñembyaty, mba'épa ojehechauka ha pe single next step",
+          title: 'Epyta moõ jepýpe'
         },
         'find-open-todos': {
-          body: 'Search this project for TODO, FIXME and half-finished code paths, then rank them by risk if left alone.',
-          title: 'Find open ends'
+          body: 'Esearch ko project-pe TODO, FIXME ha half-finished code paths, upéi e-rank risk-pe',
+          title: 'Eheká open ends'
         },
         'recap-session': {
-          body: 'Recap the last session on [topic]: what changed on disk, what was only claimed, and what still needs proof.',
-          title: 'Recap the last session'
+          body: "Erecap pe last session [topic] rehegua: mba'épa oñemoambue disk-pe, mba'épa oje'éiva ha mba'épa oikotevẽ proof",
+          title: 'Erecap pe last session'
         },
         'catch-up-changes': {
-          body: 'Show me what changed in this repo since [date or commit] and separate behaviour changes from refactors and formatting.',
+          body: "Ehechauka che mba'épa oñemoambue ko repo-pe [date or commit]-gui ha e-separate behaviour changes refactors ha formatting-gui",
           title: 'Ehecha los cambios'
         },
         'restore-context': {

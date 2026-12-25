@@ -2454,55 +2454,55 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
         },
         'cache-plan': {
           body: 'Спроектируй кэш для [вызов]: ключ, инвалидация, риск устаревания и тест, доказывающий, что устаревшее чтение невозможно.',
-          title: 'Add a cache'
+          title: 'Добавить кэш'
         },
         'query-tuning': {
-          body: 'Make [query] faster and show the plan before and after. If the plan does not change, say so and stop.',
-          title: 'Tune the query'
+          body: '[query]-иза хьӀезал татту та де, план дар а йа ара хьӀежь. Ер план Ӏатту билъял, дар а йе и хьӀежь.',
+          title: 'Запрос тӀегуш татту'
         },
         'bundle-size': {
-          body: 'Explain what made [bundle] grow by [size] and remove it without changing behaviour. Prove the size difference.',
-          title: 'Shrink the bundle'
+          body: 'Къобал «[bundle]» билъял «[size]» зизара хуьса йиш Ӏатту хьӀежь, хьӀезал Ӏатту хьӀегӀа йе. Размер бахьӀа бахара дар а йе.',
+          title: 'Къобал цӀегӀатту'
         },
         'set-tone': {
-          body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
-          title: 'Set the tone'
+          body: 'Ӏанчала кӀезал «[tone, e.g. blunt and short]» йезал жъе. Код а коммит инглизийш.',
+          title: 'Тон Ӏатту'
         },
         'set-format': {
-          body: 'Answer with the result first, then at most three supporting lines. No preamble, no summary at the end.',
-          title: 'Set the answer format'
+          body: 'Дар а жъуьгъу зизара, а йизара кӀезал ертту сапал цхьапл. Вступление да, а хъунзара цхьапл да.',
+          title: 'Дар а формат Ӏатту'
         },
         'define-boundaries': {
-          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
-          title: 'Define do and do not'
+          body: 'Дар проектир ду шъапла хьӀегӀа йе: даим [do this], хьӀезал [do that]. ХьӀегӀа йе, а хьӀезал арихьаре.',
+          title: 'Йезал а йезал Ӏатту'
         },
         'remember-context': {
-          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
-          title: 'Remember this context'
+          body: 'Дар а хӀезал контекст йезал хьӀегӀа йе: [fact]. КӀезал сессийш хьӀегӀа йе, а хьӀезал арихьаре.',
+          title: 'Дар а контекст хьӀегӀа йе'
         },
         'explain-my-style': {
-          body: 'Read my last messages and describe my working style in five points, then tell me what you should change to fit it.',
-          title: 'Read my style'
+          body: 'СӀезал хьӀезал хьӀегъуй а манзал хьӀегъуй урӀал пять пункт ала хьӀежь, а йизара дар аз хьӀежь кӀезал Ӏатту хьӀезал Ӏатту.',
+          title: 'СӀезал стиль хьӀегъуй'
         },
         'release-checklist': {
-          body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
-          title: 'Release checklist'
+          body: 'Релизир чеклист [version] йезал кӀезал хьӀежь: мӀахъу хьӀегъуй, мӀахъу къобал, мӀахъу объявлени, а откат триггер.',
+          title: 'Релизир чеклист'
         },
         'migration-plan': {
-          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
-          title: 'Migration plan'
+          body: 'Миграцир план [change] йезал кӀезал хьӀежь: шагӀар багъа, мӀахъу икӀаза хьӀегъуй хьӀезал, а ер этап хьӀегъуй хьӀежь.',
+          title: 'Миграцир план'
         },
         'test-plan': {
-          body: 'Write the test plan for [feature]: the cases that matter, one test each, and which one you would write first.',
-          title: 'Test plan'
+          body: 'Тест план [feature] йезал кӀезал хьӀежь: мӀахъу кейсӀар, ер тест ер кейс, а кӀезал тест ахьызкӀе хьӀежь.',
+          title: 'Тест план'
         },
         'risk-register': {
-          body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
-          title: 'Risk register'
+          body: '[plan] рискӀар сийли, йизара татту а йизара арзар, а ер риск йизара хьӀезал арзар сигнал.',
+          title: 'РискӀар регистр'
         },
         'rollback-plan': {
-          body: 'Write the rollback plan for [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
-          title: 'Rollback plan'
+          body: 'Откат план [change] йезал кӀезал хьӀежь: нахьа шагӀар, мӀахъу дата хьӀегъуй хьӀезал, а откат хьӀегъуй хьӀежь.',
+          title: 'Откат план'
         },
         'debug-repro': {
           body: 'Создай наименьшее воспроизведение [bug] и покажи, что оно падает. Никаких исправлений, пока воспроизведение не станет надёжным.',

@@ -26,9 +26,9 @@ export const ln = defineLocale({
       sshIncompleteHost: 'Banga hôte SSH oyo koyikola.',
       sshErrUnreachable: 'Ekotambwisa teyo hôte kati ya SSH. Checkiya hôte, porti, na réseau woyoko.',
       sshErrAuth:
-        'Échec de l’authentification SSH. Charge kiyungi yo yo dans ssh-agent (ssh-add) au设置 IdentityFile na `~/.ssh/config` — OpenAmer exécute ssh sans interaction.',
+        'SSH authentication failed. Load your key into the ssh-agent (ssh-add) or set an IdentityFile in ~/.ssh/config — OpenAmer runs ssh non-interactively.',
       sshErrHostKey:
-        'Clé ya hôte esala CHANGED since you last connected. Verifyiya que cela est attendu, paka就跑 ssh-keygen -R <host> woyoka reconnecte.',
+        'The host key has CHANGED since you last connected. Verify this is expected, then run ssh-keygen -R <host> and reconnect.',
       sshErrNotInstalled:
         'OpenAmer etali te na remote host. Tiela yango (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) to tiela yango nzela ya OpenAmer.',
       sshErrPlatform:
@@ -59,7 +59,7 @@ export const ln = defineLocale({
       remoteAuthHint:
         'Ba gateway ya hosted basalelaka OAuth to kombo mpe password; ba self-hosted bakoki kosalela session token.',
       cloudDesc:
-        'Kɔngɛla na OpenAmer Cloud mbala ya moleka na ponɲoma agɛnti oyo kati na kɔnti na yo —无需 URL ya kopya.',
+        'Sign in once to OpenAmer Cloud and pick from the agents on your account — no URL to paste.',
       cloudSignIn: 'Kɔngɛla na OpenAmer Cloud',
       cloudSignedIn: 'Oko kɔngɛlaki na OpenAmer Cloud',
       cloudNeedsSignIn: 'Kɔngɛla na OpenAmer Cloud mba komona agɛnti oyo kati na kɔnti na yo.',
@@ -374,7 +374,7 @@ export const ln = defineLocale({
       backdropDesc: 'Eloko ya statwè oyo ile eye mbande ya maloba.',
       embedsTitle: 'Embèdè li an lînda',
       embedsDesc:
-        'Awambe d，过去 esoload tokei siti ya bitatu (YouTube, X, …). Kibali dikotisa placeholder kuntil oyo allowi kekasa; Mbala esoload yango automatiki; Bofunda esepoza bolingo.',
+        'Rich previews load from third-party sites (YouTube, X, …). Ask shows a placeholder until you allow each one; Always loads them automatically; Off keeps plain links.',
       embedsAsk: 'Kibali',
       embedsAlways: 'Mbala',
       embedsOff: 'Bofunda',
@@ -397,7 +397,7 @@ export const ln = defineLocale({
         intro:
           'Zwa mwa moke ya animated petdex oyo ekotambola na OpenAmer — ekoluka soki tools ezali kosala, ekosepela soki esali malamu, mpe ekokitisa motema soki ezali na erreur.',
         restartHint:
-          'Mbwawa esangi restart mw mopanga — aplika oyo ekoba maloba esalaki na libota oyo feature baddingaki. Funga OpenAmer, songa kofungu, mpe bo归来 kuna.',
+          'Pets need a quick restart — the running app started before this feature was added. Quit and reopen OpenAmer, then come back here.',
         on: 'Bongo',
         off: 'Bofunda',
         scaleTitle: 'Bocale',
@@ -1442,51 +1442,51 @@ export const ln = defineLocale({
         },
         'query-tuning': {
           body: 'Makasi [query] yebi na ngai na tebela ngai na ba. Nzambe na ngai, if the plan does not change, say so and stop.',
-          title: 'Tune the query'
+          title: 'Ajuste la requête'
         },
         'bundle-size': {
-          body: 'Explain what made [bundle] grow by [size] and remove it without changing behaviour. Prove the size difference.',
-          title: 'Shrink the bundle'
+          body: 'Explique ce qui a fait grossir [bundle] de [size] et supprime-le sans changer le comportement. Prouve la différence de taille.',
+          title: 'Rétrécis le bundle'
         },
         'set-tone': {
-          body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
-          title: 'Set the tone'
+          body: 'À partir de maintenant, réponds dans [ton, ex. direct et court]. Garde le code et les commits en anglais.',
+          title: 'Défis le ton'
         },
         'set-format': {
-          body: 'Answer with the result first, then at most three supporting lines. No preamble, no summary at the end.',
-          title: 'Set the answer format'
+          body: "Réponds d'abord avec le résultat, puis au plus trois lignes d'appui. Pas de préambule, pas de résumé à la fin.",
+          title: 'Défis le format de la réponse'
         },
         'define-boundaries': {
-          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
-          title: 'Define do and do not'
+          body: 'Souviens-toi de ces règles pour ce projet : toujours [kota oyo], jamais [kota yango]. Applique-les sans redemander.',
+          title: "Définis ce qu'il faut faire et ce qu'il ne faut pas faire"
         },
         'remember-context': {
-          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
-          title: 'Remember this context'
+          body: 'Enregistre ceci comme contexte durable : [fait]. Utilise-le dans les sessions futures sans demander.',
+          title: 'Souviens-toi de ce contexte'
         },
         'explain-my-style': {
-          body: 'Read my last messages and describe my working style in five points, then tell me what you should change to fit it.',
-          title: 'Read my style'
+          body: "Lis mes derniers messages et décris ma façon de travailler en cinq points, puis dis-moi ce que tu devrais changer pour t'y adapter.",
+          title: 'Lis mon style'
         },
         'release-checklist': {
-          body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
-          title: 'Release checklist'
+          body: 'Écris la liste de contrôle de la sortie pour [version] : ce qui est vérifié, ce qui est livré, ce qui est annoncé, et le déclencheur de retour arrière.',
+          title: 'Liste de contrôle de la sortie'
         },
         'migration-plan': {
-          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
-          title: 'Migration plan'
+          body: "Écris le plan de migration pour [change] : l'ordre des étapes, ce qui peut s'exécuter deux fois sans risque, et comment vérifier chaque étape.",
+          title: 'Plan de migration'
         },
         'test-plan': {
-          body: 'Write the test plan for [feature]: the cases that matter, one test each, and which one you would write first.',
-          title: 'Test plan'
+          body: 'Écris le plan de test pour [feature] : les cas qui comptent, un test par cas, et celui que tu écrirais en premier.',
+          title: 'Plan de test'
         },
         'risk-register': {
-          body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
-          title: 'Risk register'
+          body: "Liste les risques de [plan] avec la probabilité, l'impact et le signal le moins cher pour chacun.",
+          title: 'Registre des risques'
         },
         'rollback-plan': {
-          body: 'Write the rollback plan for [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
-          title: 'Rollback plan'
+          body: 'Écris le plan de retour arrière pour [change] : les étapes exactes pour revenir en arrière, les données à préserver, et comment prouver que le retour arrière a fonctionné.',
+          title: 'Plan de retour arrière'
         },
         'debug-repro': {
           body: 'Salá reproduction moke koleka ya [bug] mpe lakisa ete ezali kokweya. Kobongisa liboso te kino reproduction ekozala ya kokoka.',
@@ -1659,7 +1659,7 @@ export const ln = defineLocale({
     search: 'Filitra motambwisi na modèle...',
     noModels: 'Modèle teyimbu.',
     addProvider: 'Yongeza motambwisi',
-    loadFailed: 'Ekokisala加载 modèle',
+    loadFailed: 'Could not load models',
     noAuthenticatedProviders: 'Motambwisi teyimbu moko ya kondwisa.',
     proNeedsSubscription: 'Modèle Pro ezingala OpenAmer ya mboka.',
     free: 'Mboka',
@@ -1820,7 +1820,7 @@ export const ln = defineLocale({
       error: 'Kota esimbi'
     },
     checking: 'Talala kota…',
-    checkFailedTitle: 'Ndal未能 komona kota',
+    checkFailedTitle: 'Couldn’t check for updates',
     tryAgain: 'Koba lisusu',
     notAvailableTitle: 'Kota ezali',
     unsupportedMessage: 'Version oyo ya OpenAmer ekotaki esala kota na mosala na app.',
@@ -1942,7 +1942,7 @@ export const ln = defineLocale({
   errors: {
     genericFailure: 'Kosa moninga',
     boundaryTitle: 'Koba moninga na interface',
-    boundaryDesc: 'Vue moninga erreur inattendue. Discussions na paramètres na yo te 安全.',
+    boundaryDesc: 'The view hit an unexpected error. Your chats and settings are safe.',
     reloadWindow: 'Recharger fenêtre',
     openLogs: 'Zamba ba journal'
   },

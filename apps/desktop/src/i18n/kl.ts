@@ -2305,46 +2305,46 @@ ${mode}-p nalinginnaasumik inissitaa atorumallugu imaqartinnagu qimallugu.`,
       insertHint: 'on prompt-ijut composer-ijut ilaliutigut',
       topics: {
         analyze: 'Analisigut',
-        ask: 'Ask',
-        assist: 'Assist',
-        followUp: 'Follow-up',
-        code: 'Code',
-        create: 'Create',
-        edit: 'Edit',
-        learn: 'Learn',
-        optimize: 'Optimize',
-        personalize: 'Personalize',
-        prepare: 'Prepare',
-        troubleshoot: 'Troubleshoot'
+        ask: 'Apaja',
+        assist: 'Aalajange',
+        followUp: 'Malegga',
+        code: 'Kode',
+        create: 'Pikior',
+        edit: 'Alliitu',
+        learn: 'Tigga',
+        optimize: 'Optimeere',
+        personalize: 'Personaliseere',
+        prepare: 'Najammat',
+        troubleshoot: 'Nappaallugu'
       },
       prompts: {
         'compare-ai-vs-manual': {
-          body: 'Compare AI-assisted analysis with manual analysis for [purpose]: strengths, blind spots, and which method wins for which case.',
-          title: 'Compare AI with manual analysis'
+          body: 'Qeqqerlugu AI-imi atassuut analysis-imi manual analysis-imi [purpose]-mi: piffik, tunngasussuat ilaatiginnartoq, qangaq atassuut nallunartoq.',
+          title: 'Qeqqerlugu AI-imi manual analysis-imi'
         },
         'compare-options': {
-          body: 'List pros and cons of [Option A] and [Option B] for [project] against the same criteria, then recommend one with the reason.',
-          title: 'Weigh options A and B'
+          body: 'Piffik hittuut [Option A]-mi [Option B]-mi [project]-mi kina kriterium-mi, kingorna siunnersuteq sume sapersuaat.',
+          title: 'A-mit B-mit qeqqerlugu'
         },
         'compare-history': {
-          body: 'Compare how [projects or approaches] performed over [time range] and extract the lessons that still apply.',
-          title: 'Compare past performance'
+          body: 'Qeqqerlugu [projects or approaches]-mi [time range]-mi qangaq ilisimasaat, kingorna tamarmik ilisimasaat atassuut.',
+          title: 'Qeqqerlugu ilisimasaat kingornat'
         },
         'summarize-differences': {
-          body: 'Summarize the key differences between [tool 1] and [tool 2] for [use case] in a table: capability, cost, effort, risk.',
-          title: 'Summarize tool differences'
+          body: 'Nassuarlugu [tool 1]-mi [tool 2]-mi [use case]-mi nallunaiut aleqqut tabel-imi: qeqqarsuaq, kiisami, soqutigi, sapiit.',
+          title: 'Nassuarlugu atassuut nallunaiut'
         },
         'root-cause': {
-          body: 'Analyze [symptom] and separate root cause from side effect. For each hypothesis name the check that would falsify it.',
-          title: 'Separate cause from symptom'
+          body: 'Qeqqar [symptom]-mi kingorna aleqqut asapiit-imit. Tamarmik hypothesis-imi siunnersuteq check-imi allattuut nallunartoq.',
+          title: 'Aleqqut asapiit-imit'
         },
         'measure-claim': {
-          body: 'My claim is [claim]. Define the exact measurement that would prove or disprove it, then run it and report the number.',
-          title: 'Turn a claim into a measurement'
+          body: 'Naaq [claim]. Kingorna measurement-imi siunnersuteq allattuut nallunartoq, kingorna run-igi number-imi takulugu.',
+          title: 'Claim-imi measurement-imi allattuut'
         },
         'clarify-scope': {
-          body: 'Before you implement [task], ask me the five questions whose answers would most change the design.',
-          title: 'Clarify before building'
+          body: 'Implementere [task]-mi sume kingorna, apaja nunan uuttut design-imi nallunaiut nallunartoq apajai.',
+          title: 'Pisussat pisussat'
         },
         'challenge-assumptions': {
           body: "List alle aamassat, mattaani plaani [area] pillugu taasisarpoq. Kina markker, soqqiit tamarmik ila'pput, aamassat kina aamassat.",
@@ -2408,7 +2408,7 @@ ${mode}-p nalinginnaasumik inissitaa atorumallugu imaqartinnagu qimallugu.`,
         },
         'implementation-plan': {
           body: 'Allattukut implementation plan-imik aamma kode-nerit aallajangiinnartoq: filit, allanguinarneri ordine, risit, aamma sooq skrid-imik verifiginneq.',
-          title: 'Implementation plan'
+          title: 'Aammassuseq plan'
         },
         'explain-this': {
           body: 'Explainer sooq uanga, aamma nangaqsiut filit: entry point, data flow, aamma sooq ilisimasaq.',
@@ -2460,110 +2460,110 @@ ${mode}-p nalinginnaasumik inissitaa atorumallugu imaqartinnagu qimallugu.`,
         },
         'update-deps': {
           body: 'Update [dependency] nutaamik version-imut, checks-it atorluarit, allanneqatigiit tamatuma diff-imik aapputit.',
-          title: 'Update dependencies'
+          title: 'Aammassuseq qallunaat'
         },
         'format-pass': {
           body: 'Formatter [path]-mi commit-imik atorsillugu, allanneqatigiit nutaat liorluarneqarutikku. Diff-it formatting-imik takulettissutit.',
-          title: 'Formatter-only pass'
+          title: 'Formatter-illu pass'
         },
         'tour-codebase': {
           body: 'Codebase-imi aapputit: 5 file-it tamatuma qullissatut atorlugit, order-imik, oqutit aapputit.',
-          title: 'Tour the codebase'
+          title: 'Codebase-illu qallunaat'
         },
         'teach-concept': {
           body: 'Aliisut [concept] ilinniartut [related thing]-mik atorsillugu, example-imik imaluunniit trap-imik.',
-          title: 'Teach me the concept'
+          title: 'Concept-illu allami'
         },
         'trace-dataflow': {
           body: 'Trace [value] system-imi atorlugit, qullissatut atorlugit. File-it function-it aapputit.',
-          title: 'Trace the data flow'
+          title: 'Data flow-illu allami'
         },
         'quiz-me': {
           body: 'Quiz [topic]-mik 5 spurgutik, allanneqatigiit tamatuma oqilugu.',
-          title: 'Quiz me'
+          title: 'Quiz-illu allami'
         },
         'reading-list': {
           body: 'Reading list [topic]-mik: primary sources-it, qanoq atorlugit aapputit.',
-          title: 'Curate a reading list'
+          title: 'Reading list-illu allami'
         },
         'profile-hotpath': {
           body: 'Profile [path or function] 3 costs-it numbers-imik aapputit. Allanneqatigiit tamatuma measurement-imik.',
-          title: 'Profile the hot path'
+          title: 'Hot path-illu allami'
         },
         'reduce-tokens': {
           body: 'Token cost [prompt or request]-mi 50%-mut allanneqatigiit. Before imaluunniit after-it aapputit.',
-          title: 'Reduce token cost'
+          title: 'Token cost-illu allami'
         },
         'cache-plan': {
           body: 'Design cache [call]-mut: key, invalidation, staleness risk imaluunniit test-it aapputit.',
-          title: 'Add a cache'
+          title: 'Cache-illu allami'
         },
         'query-tuning': {
-          body: 'Make [query] faster and show the plan before and after. If the plan does not change, say so and stop.',
-          title: 'Tune the query'
+          body: '[query] allami, plan-illu pisussat pisussat allami. Plan-illu allami, allami.',
+          title: 'Query-illu allami'
         },
         'bundle-size': {
-          body: 'Explain what made [bundle] grow by [size] and remove it without changing behaviour. Prove the size difference.',
-          title: 'Shrink the bundle'
+          body: '[bundle] allami [size] allami, allami. Size difference-illu allami.',
+          title: 'Bundle-illu allami'
         },
         'set-tone': {
-          body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
-          title: 'Set the tone'
+          body: 'Ilinniartoq allami [tone, e.g. blunt and short]. Code-illu commits-illu English-illu allami.',
+          title: 'Tone-illu allami'
         },
         'set-format': {
-          body: 'Answer with the result first, then at most three supporting lines. No preamble, no summary at the end.',
-          title: 'Set the answer format'
+          body: 'Result-illu allami, three supporting lines-illu allami. No preamble, no summary-illu allami.',
+          title: 'Answer format-illu allami'
         },
         'define-boundaries': {
-          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
-          title: 'Define do and do not'
+          body: 'Rules-illu allami, always [do this], never [do that]. Apply them without asking again.',
+          title: 'Do-illu do not-illu allami'
         },
         'remember-context': {
-          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
-          title: 'Remember this context'
+          body: 'Durable context-illu allami: [fact]. Use it in future sessions without asking.',
+          title: 'Context-illu allami'
         },
         'explain-my-style': {
-          body: 'Read my last messages and describe my working style in five points, then tell me what you should change to fit it.',
-          title: 'Read my style'
+          body: 'Last messages-illu allami, working style-illu five points-illu allami, then tell me what you should change to fit it.',
+          title: 'Naalaki style-ut'
         },
         'release-checklist': {
-          body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
+          body: '[version]-mi release-mik checklist-imik atuarsillugu: imaluarpoq, imaluarpoq, imaluarpoq, imaluarpoq.',
           title: 'Release checklist'
         },
         'migration-plan': {
-          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
+          body: '[change]-mi migration-mik plan-imik atuarsillugu: pisutit, imaluarpoq, imaluarpoq.',
           title: 'Migration plan'
         },
         'test-plan': {
-          body: 'Write the test plan for [feature]: the cases that matter, one test each, and which one you would write first.',
+          body: '[feature]-mi test-mik plan-imik atuarsillugu: imaluarpoq, imaluarpoq, imaluarpoq.',
           title: 'Test plan'
         },
         'risk-register': {
-          body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
+          body: '[plan]-mi risk-it: imaluarpoq, imaluarpoq, imaluarpoq.',
           title: 'Risk register'
         },
         'rollback-plan': {
-          body: 'Write the rollback plan for [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
+          body: '[change]-mi rollback-mik plan-imik atuarsillugu: imaluarpoq, imaluarpoq, imaluarpoq.',
           title: 'Rollback plan'
         },
         'debug-repro': {
-          body: 'Build the smallest reproduction of [bug] and show it failing. No fix before the repro is reliable.',
+          body: '[bug]-mik reproduction-imik imaluarpoq.',
           title: 'Build a reproduction'
         },
         'read-stacktrace': {
-          body: 'Read this stack trace, name the first frame that belongs to us, and say what state the code was in at that point.',
+          body: 'Stack trace-imik atuarsillugu, imaluarpoq, imaluarpoq.',
           title: 'Read the stack trace'
         },
         'flaky-test': {
-          body: 'Find out why [test] is flaky: is it timing, shared state or the environment? Report the evidence, then fix the cause.',
+          body: '[test]-mi flaky-mik imaluarpoq: imaluarpoq, imaluarpoq, imaluarpoq.',
           title: 'Tame a flaky test'
         },
         'env-diff': {
-          body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
+          body: '[thing]-mi environment-it imaluarpoq: imaluarpoq, imaluarpoq, imaluarpoq, imaluarpoq.',
           title: 'Compare environments'
         },
         'recover-state': {
-          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          body: 'State-imik imaluarpoq: [symptom]. Imaluarpoq, imaluarpoq, imaluarpoq.',
           title: 'Recover a broken state'
         }
       }

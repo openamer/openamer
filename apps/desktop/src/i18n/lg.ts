@@ -2272,17 +2272,17 @@ Leka nga njeru okusiga ya butongole ${mode}.`,
       insertHint: 'ku kiragiro kikiteeka mu kiwandiiko',
       topics: {
         analyze: 'Kwekenneenya',
-        ask: 'Ask',
-        assist: 'Assist',
-        followUp: 'Follow-up',
-        code: 'Code',
-        create: 'Create',
-        edit: 'Edit',
-        learn: 'Learn',
-        optimize: 'Optimize',
-        personalize: 'Personalize',
-        prepare: 'Prepare',
-        troubleshoot: 'Troubleshoot'
+        ask: 'Buza',
+        assist: 'Yamba',
+        followUp: 'Okukwataganya',
+        code: 'Koodi',
+        create: 'Yonga',
+        edit: 'Kola',
+        learn: 'Yiga',
+        optimize: 'Ggyazo',
+        personalize: 'Kola okusaasaana',
+        prepare: 'Tegeka',
+        troubleshoot: 'Kola okukolawo'
       },
       prompts: {
         'compare-ai-vs-manual': {
@@ -2311,7 +2311,7 @@ Leka nga njeru okusiga ya butongole ${mode}.`,
         },
         'clarify-scope': {
           body: 'Before you implement [task], ask me the five questions whose answers would most change the design.',
-          title: 'Clarify before building'
+          title: 'Nnyonnyola nga tonyaakuzimba'
         },
         'challenge-assumptions': {
           body: 'Soroba buli kye kitondo ekigendererwa [area]. Waakaza ebyaweredde ddala nga bwe bali ebya kateekateekwa.',
@@ -2527,7 +2527,7 @@ Leka nga njeru okusiga ya butongole ${mode}.`,
         },
         'env-diff': {
           body: 'Compare environment gy’ [thing] ekolagamu n’ey’okukuba: versions, paths, env vars, permissions.',
-          title: 'Compare environments'
+          title: 'Geraageranya embeera'
         },
         'recover-state': {
           body: 'State eno eyononeka: [symptom]. Ggya ekikyakola, kiggyeko, oluvanyuma gyala mu ngeri ey’okukakanya okutono okutono.',

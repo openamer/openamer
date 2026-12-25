@@ -2231,32 +2231,32 @@ Jäta tühjaks, et hoida ${mode} vaikimisi.`,
     removeAttachment: label => `Eemalda ${label}`,
     url: 'URL…',
     promptLab: {
-      title: 'Prompt lab',
-      description: 'Search, browse by topic, or save your own prompts.',
-      searchPlaceholder: 'Find prompts',
-      saved: 'Saved prompts',
-      savedEmpty: 'No saved prompts yet',
-      topicsTitle: 'Topics',
-      showLess: 'Show less',
-      showMore: 'Show more',
-      filterAll: 'All',
+      title: 'Bibia dɔwɔƒe',
+      description: 'Di, dzro tanyawo me, alo dzra wò bibiawo ɖo.',
+      searchPlaceholder: 'Di bibiawo',
+      saved: 'Bibia siwo wodzra ɖo',
+      savedEmpty: 'Womedzra bibia aɖeke ɖo haɖe o',
+      topicsTitle: 'Tanyawo',
+      showLess: 'Fia ʋɛ',
+      showMore: 'Fia geɖe',
+      filterAll: 'Katã',
       filterCore: 'OpenAmer',
-      filterOwn: 'Mine',
-      empty: 'No prompt matches',
-      emptyHint: 'Pick another topic or clear the search.',
-      newPrompt: 'New prompt',
-      newPromptTitle: 'Title',
-      newPromptBody: 'Prompt text with [placeholders]',
-      savePrompt: 'Save prompt',
-      cancelPrompt: 'Cancel',
-      bookmark: 'Bookmark prompt',
-      unsavePrompt: 'Remove bookmark',
-      removePrompt: 'Delete prompt',
-      suggestedByCore: 'Suggested by OpenAmer',
-      createdByYou: 'Created by you',
-      insertHint: 'on a prompt inserts it into the composer',
+      filterOwn: 'Tɔnye',
+      empty: 'Bibia aɖeke mesɔ o',
+      emptyHint: 'Tia tanya bubu alo tutu didia.',
+      newPrompt: 'Bibia yeye',
+      newPromptTitle: 'Tanya',
+      newPromptBody: 'Bibia ƒe nuŋlɔɖi kple [teƒe siwo wotsɔ ɖo ɖa]',
+      savePrompt: 'Dzra bibia ɖo',
+      cancelPrompt: 'Ɖe asi le',
+      bookmark: 'Ɖo bibia ɖe dzesi',
+      unsavePrompt: 'Ɖe dzesi ɖa',
+      removePrompt: 'Tsrɔ̃ bibia',
+      suggestedByCore: 'OpenAmer ɖoe vɛ',
+      createdByYou: 'Wò ŋutɔe wɔe',
+      insertHint: 'le bibia dzi etsɔe de nuŋlɔƒe me',
       topics: {
-        analyze: 'Analyze',
+        analyze: 'Dzro nu me',
         ask: 'Bia',
         assist: 'Kpe ɖe eŋu',
         followUp: 'Ƒo nu ɖe eŋu',
@@ -2299,55 +2299,55 @@ Jäta tühjaks, et hoida ${mode} vaikimisi.`,
           title: 'Ɖe nu gɔme hafi nàwɔe'
         },
         'challenge-assumptions': {
-          body: 'List every assumption this plan makes about [area]. Mark which ones are verified and which are guesses.',
-          title: 'Expose hidden assumptions'
+          body: 'Liist susuwo katã si plan sia wɔna tso [area] ŋu. own nene si woɖo nu be wonye nyatso na nene siwo nye susuwo.',
+          title: 'Fofon susuwo siwo mivaɖe'
         },
         'whats-missing': {
-          body: 'What is missing here to call [goal] done? Name gaps in evidence, tests, docs and error handling separately.',
-          title: 'What is still missing'
+          body: 'Nu ka gbeɖe le sia me be woawoa [goal] be wòvɔ? Liist nu siwo hia le nyatso, tests, docs kple error handling me ɖeka ɖeka.',
+          title: 'Nu ka gbeɖe'
         },
         'decision-record': {
-          body: 'Write a short decision record for [decision]: context, options considered, choice, consequences, and what would reverse it.',
-          title: 'Write a decision record'
+          body: 'Wra decision record kpuiɖe na [decision]: context, options si woɖɔ nu nɛ, choice, consequences, kple nu si akabu e.',
+          title: 'Wra decision record'
         },
         'second-opinion': {
-          body: 'Act as a skeptical reviewer of [plan or code]. Where would you bet it breaks first, and what is the cheapest guard against that?',
-          title: 'Get a second opinion'
+          body: 'Wɔ nu hlobia tso [plan or code] ŋu. Afi ka nye afi si wòagblẽ first, eye nu ka nye guard si kpuiɖe tso esi me?',
+          title: 'Nya nu bubu'
         },
         'plan-my-day': {
-          body: 'Sort the open work in this project by impact and pick the three things I should do today, with the reason for each.',
-          title: 'Plan my day'
+          body: 'Sort dɔwɔwɔ siwo gbeɖe le project sia me ayi kple impact eye kpɔ nu etɔ̃ si menye be maewɔ egbe, kple reason na ɖeka ɖeka.',
+          title: 'Plan nye ŋkeke'
         },
         'summarize-thread': {
-          body: 'Summarize this conversation: decisions made, open questions, and what happens next. Keep it under 150 words.',
-          title: 'Summarize this thread'
+          body: 'Summarize nyigba sia: decisions si woɖo, nyigba siwo gbeɖe, kple nu si akpɔ ɖe eye. Maewɔ wòle words 150 sia me.',
+          title: 'Summarize nyigba sia'
         },
         'draft-reply': {
-          body: 'Draft a reply to [message] in my voice: short, factual, no filler. Name the one thing I still need from them.',
-          title: 'Draft a reply'
+          body: 'Wra reply na [message] le nye voice me: kpuiɖe, factual, eye mave nu si meɖe nu be nu ka. Liist nu ɖeka si mehia tso wo dome.',
+          title: 'Wra reply'
         },
         checklist: {
-          body: 'Turn [goal] into an ordered checklist with a verification step per item, so nothing can be marked done without evidence.',
-          title: 'Turn this into a checklist'
+          body: 'Trɔ [goal] wònye ordered checklist kple verification step na nu ɖeka ɖeka, be nu ka mavaɖe be wòvɔ be nyatso mele eme o.',
+          title: 'Trɔ sia wònye checklist'
         },
         'meeting-notes': {
-          body: 'Turn these notes into action items with owner and next step, then list what is still undecided.',
-          title: 'Notes into actions'
+          body: 'Trɔ notes siawo wònye action items kple owner eye next step, eye liist nu siwo mavaɖo decision nɛ o.',
+          title: 'Notes wònye actions'
         },
         'resume-work': {
-          body: 'Read the current state of this project and tell me exactly where we stopped, what is verified, and the single next step.',
-          title: 'Resume where we stopped'
+          body: 'Xlẽ state si le project sia me eye ɖe nye nu kpuiɖe afi si mivɔ, nu si woɖo nu be nye nyatso, kple next step ɖeka.',
+          title: 'Resume afi si mivɔ'
         },
         'find-open-todos': {
-          body: 'Search this project for TODO, FIXME and half-finished code paths, then rank them by risk if left alone.',
-          title: 'Find open ends'
+          body: 'Search project sia na TODO, FIXME kple code paths si mevɔ o, eye rank wo ayi kple risk ne mivɔ wo o.',
+          title: 'Kpɔ nu siwo gbeɖe'
         },
         'recap-session': {
-          body: 'Recap the last session on [topic]: what changed on disk, what was only claimed, and what still needs proof.',
-          title: 'Recap the last session'
+          body: 'Recap session si vɔ tso [topic] ŋu: nu ka trɔ le disk me, nu ka nye nu si woɖo nu nɛ ko, eye nu ka hia proof.',
+          title: 'Recap session si vɔ'
         },
         'catch-up-changes': {
-          body: 'Show me what changed in this repo since [date or commit] and separate behaviour changes from refactors and formatting.',
+          body: 'Fofon nu si trɔ le repo sia me tso [date or commit] eye separate behaviour changes tso refactors kple formatting.',
           title: 'Kuku nu nyanyanyawo'
         },
         'restore-context': {
@@ -2356,11 +2356,11 @@ Jäta tühjaks, et hoida ${mode} vaikimisi.`,
         },
         'code-review': {
           body: 'Kpɔ nu nyanyanya siwo le dzi mi eye wòkpɔ be nuɖuɖu vovovowo le eme alevi. Gblɔ nu si wòkpɔ tso nu gblẽ ƒe gbegbe, kple file kple line si me wòle.',
-          title: 'Code review'
+          title: 'Nyo kodewo'
         },
         'implementation-plan': {
           body: 'Ŋlɔ nuwɔwɔ ƒe plan gbeɖe tsɔtse be nàɖe asi le code dzi: filewo, nu nyanyanyawo ƒe gɔmeɖoɖo, akpa siwo ƒe nu gblẽna, kple nu si wòkpɔ be wòɖo.',
-          title: 'Implementation plan'
+          title: 'Nuwo si wòawoa'
         },
         'explain-this': {
           body: 'Kpɔtɔ nu si wòwɔna eye wòkpe nye asi ɖe file siwo le nu dzi: entry point, data flow, kple akpa siwo me nu gblẽna',
@@ -2448,55 +2448,55 @@ Jäta tühjaks, et hoida ${mode} vaikimisi.`,
         },
         'cache-plan': {
           body: 'Design cache na [call]: key, invalidation, staleness risk kple test si kpe ŋu aɖo be stale read meɖe nu.',
-          title: 'Add a cache'
+          title: 'Kabu cache'
         },
         'query-tuning': {
-          body: 'Make [query] faster and show the plan before and after. If the plan does not change, say so and stop.',
-          title: 'Tune the query'
+          body: 'Ma [query] ayé kaba, eye wòaɖe plan sia tso gbɔme kple emegbe. Ne plan sia meɖɔ o, gblɔ eyé dzo.',
+          title: 'Tɔtrɔ query sia'
         },
         'bundle-size': {
-          body: 'Explain what made [bundle] grow by [size] and remove it without changing behaviour. Prove the size difference.',
-          title: 'Shrink the bundle'
+          body: 'Ɖe nudidi tso nu si kpɔ [bundle] ƒe gbegbe ɖe [size] eye kpɔtɔ e ɖe le agbagba me be nu meaɖɔ o. Gblɔ gbegbe sia ƒe nkekẽ.',
+          title: 'Kpɔtɔ bundle sia'
         },
         'set-tone': {
-          body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
-          title: 'Set the tone'
+          body: 'Tso fiá, ɖo nu me le [tone, e.g. blunt and short]. Kpɔtɔ kodewo kple commit-wo le English me.',
+          title: 'Ɖo nu gblɔmewo'
         },
         'set-format': {
-          body: 'Answer with the result first, then at most three supporting lines. No preamble, no summary at the end.',
-          title: 'Set the answer format'
+          body: 'Ɖe eyiatɔ gbã, eye ɖe nuɖiɖi etɔxɔ nu eve alo etɔ̃. Meɖe nu gbeɖe tso gbɔme o, eye meɖe nu gblɔmewo le nuwuwu o.',
+          title: 'Ɖo eyiatɔ ƒe nuwɔwɔ'
         },
         'define-boundaries': {
-          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
-          title: 'Define do and do not'
+          body: 'Kpɔ nuwo siawo ŋu le project sia me: wòawoa [do this] egbeegbe, eye meawɔ [do that] alakoe. Wɔ wo be mègblɔ nu ɖe nu o.',
+          title: 'Ɖe nu si wòawɔ kple si meawɔ o'
         },
         'remember-context': {
-          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
-          title: 'Remember this context'
+          body: 'Kpɔ nu siawo wo le context me: [fact]. Wɔ wòle nuwɔwɔwo me emegbe be mègblɔ nu o.',
+          title: 'Kpɔ context sia ŋu'
         },
         'explain-my-style': {
-          body: 'Read my last messages and describe my working style in five points, then tell me what you should change to fit it.',
-          title: 'Read my style'
+          body: 'Xlẽ nu gblɔmewo si dziɖe eye ɖe nu tso nu si meawɔna le dɔwɔwɔ me le nuɖiɖi itɔ̃ me, eye gblɔ nu si wòaɖɔ be wòagblɔ nu le emegbe.',
+          title: 'Xlẽ nuwɔwɔ-style-li'
         },
         'release-checklist': {
-          body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
+          body: 'Wra release checklist na [version]: nu si wònyo, nu si wòaɖo, nu si wòagblɔ, kple nu si wòawɔ ne nu meyi nyuie o.',
           title: 'Release checklist'
         },
         'migration-plan': {
-          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
+          body: 'Wra migration plan na [change]: nuwɔwɔwo ƒe gɔmeɖoɖo, nu si wòawɔ dvẽ dvẽ be wòayi nyuie, kple nu si wòawɔ be wòanyo nuwɔwɔ ɖeka ɖeka.',
           title: 'Migration plan'
         },
         'test-plan': {
-          body: 'Write the test plan for [feature]: the cases that matter, one test each, and which one you would write first.',
+          body: 'Wra test plan na [feature]: nuwo si dziɖe, test ɖeka na ɖeka, kple eye wòawɔ eyiatɔ gbã.',
           title: 'Test plan'
         },
         'risk-register': {
-          body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
+          body: 'Li nu gbeɖe si dziɖe le [plan] me kple nu si wòawɔ, nu si wòagblɔ, kple nu gblɔmewo si dziɖe tso gbɔme.',
           title: 'Risk register'
         },
         'rollback-plan': {
-          body: 'Write the rollback plan for [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
-          title: 'Rollback plan'
+          body: 'Ŋlɔ trɔyi ƒe ɖoɖo na [change]: mɔɖeɖe pɛpɛwɔwɔ le megbe, nyatakaka kawo la woakpɔ wo ɖo, kple ale si woatsɔ aɖe kpe le be trɔyi la wɔ dɔ.',
+          title: 'Trɔyi ƒe ɖoɖo'
         },
         'debug-repro': {
           body: 'Wɔ nɔnɔme si sue wu tso [bug] ŋu eye fia be e kuna. Mègaɖɔe ɖo o hafi nɔnɔmea nanyo.',

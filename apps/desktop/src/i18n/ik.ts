@@ -2665,46 +2665,46 @@ Blank aullaq ${mode} default-mun.`,
       insertHint: 'prompt ilaliyqaqtun composer-nun ilaliyqtun',
       topics: {
         analyze: 'Ilaliyqtun',
-        ask: 'Ask',
-        assist: 'Assist',
-        followUp: 'Follow-up',
-        code: 'Code',
-        create: 'Create',
-        edit: 'Edit',
-        learn: 'Learn',
-        optimize: 'Optimize',
-        personalize: 'Personalize',
-        prepare: 'Prepare',
-        troubleshoot: 'Troubleshoot'
+        ask: 'Apuviaq',
+        assist: 'Igiuqi',
+        followUp: 'Aputiaq',
+        code: 'Koodi',
+        create: 'Pilalii',
+        edit: 'Aallariuq',
+        learn: 'Iliuq',
+        optimize: 'Sikuq',
+        personalize: 'Inuuniq',
+        prepare: 'Sikuq',
+        troubleshoot: 'Aaqqiuraq'
       },
       prompts: {
         'compare-ai-vs-manual': {
-          body: 'Compare AI-assisted analysis with manual analysis for [purpose]: strengths, blind spots, and which method wins for which case.',
-          title: 'Compare AI with manual analysis'
+          body: 'AI-giuqiutik aaqqiuraqutik aallariuqutik [purpose]: piniqutik, qitutik, imaluq aaqqiuraqutik qanuq piniqutik.',
+          title: 'AI-giuqiutik aaqqiuraqutik aallariuqutik'
         },
         'compare-options': {
-          body: 'List pros and cons of [Option A] and [Option B] for [project] against the same criteria, then recommend one with the reason.',
-          title: 'Weigh options A and B'
+          body: '[Option A] imaluq [Option B] [project] piniqutik qitutik aaqqiuraqutik, imaluq qanuq piniqutik.',
+          title: 'Option A imaluq B aaqqiuraqutik'
         },
         'compare-history': {
-          body: 'Compare how [projects or approaches] performed over [time range] and extract the lessons that still apply.',
-          title: 'Compare past performance'
+          body: '[projects or approaches] [time range] qanuq piniqutik aaqqiuraqutik, imaluq qanuq piniqutik.',
+          title: 'Aallariuqutik aaqqiuraqutik'
         },
         'summarize-differences': {
-          body: 'Summarize the key differences between [tool 1] and [tool 2] for [use case] in a table: capability, cost, effort, risk.',
-          title: 'Summarize tool differences'
+          body: '[tool 1] imaluq [tool 2] [use case] aaqqiuraqutik: piniqutik, akutik, qitutik, risk.',
+          title: 'Tool-giuqiutik aaqqiuraqutik'
         },
         'root-cause': {
-          body: 'Analyze [symptom] and separate root cause from side effect. For each hypothesis name the check that would falsify it.',
-          title: 'Separate cause from symptom'
+          body: '[symptom] aaqqiuraqutik, root cause imaluq side effect aaqqiuraqutik.',
+          title: 'Cause imaluq symptom aaqqiuraqutik'
         },
         'measure-claim': {
-          body: 'My claim is [claim]. Define the exact measurement that would prove or disprove it, then run it and report the number.',
-          title: 'Turn a claim into a measurement'
+          body: 'Claim-giuqiutik [claim]. Measurement aaqqiuraqutik, imaluq qanuq piniqutik.',
+          title: 'Claim-giuqiutik measurement-giuqiutik'
         },
         'clarify-scope': {
-          body: 'Before you implement [task], ask me the five questions whose answers would most change the design.',
-          title: 'Clarify before building'
+          body: '[task] aallariuqutik, 5 apuviaq aaqqiuraqutik.',
+          title: 'Sunaaqtuqutik ittuqutik'
         },
         'challenge-assumptions': {
           body: '[area] qavalliaqtaqtuq qavalliaqtuq. Qanulliq qanulliq qanulliq qanulliq.',
@@ -2764,47 +2764,47 @@ Blank aullaq ${mode} default-mun.`,
         },
         'code-review': {
           body: 'Qaujisarniq qaujisarniq, qaujisarniq qaujisarniq, imaluu qaujisarniq qaujisarniq. Qaujisarniq qaujisarniq, file-mik line-mik.',
-          title: 'Code review'
+          title: 'Koodit qaujisarniq'
         },
         'implementation-plan': {
           body: 'Implementation plan qaujisarniq: files, order of changes, risks, imaluu qaujisarniq qaujisarniq.',
-          title: 'Implementation plan'
+          title: 'Sunaaqtuqutik pilarutik'
         },
         'explain-this': {
           body: 'Qaujisarniq qaujisarniq: entry point, data flow, imaluu qaujisarniq qaujisarniq.',
-          title: 'Explain this code'
+          title: 'Koodit qaujisarniq'
         },
         'write-tests': {
           body: 'Qaujisarniq qaujisarniq, imaluu qaujisarniq qaujisarniq. Qaujisarniq qaujisarniq.',
-          title: 'Write the missing tests'
+          title: 'Testit pilarutik'
         },
         'find-bug': {
           body: 'Qaujisarniq [symptom]. Hypothesis qaujisarniq, qaujisarniq qaujisarniq, imaluu qaujisarniq qaujisarniq.',
-          title: 'Find the bug'
+          title: 'Bugit qaujisarniq'
         },
         'tighten-diff': {
           body: 'Diff qaujisarniq qaujisarniq. Qaujisarniq qaujisarniq.',
-          title: 'Keep the diff small'
+          title: 'Diffit qanilluqtut'
         },
         'scaffold-feature': {
           body: 'Scaffold [feature]: data model, entry point, tests imaluu docs. File-mik qaujisarniq.',
-          title: 'Scaffold a feature'
+          title: 'Feature pilarutik'
         },
         'write-readme': {
           body: 'README qaujisarniq: qaujisarniq, qaujisarniq, qaujisarniq, imaluu qaujisarniq.',
-          title: 'Write the README'
+          title: 'README pilarutik'
         },
         'api-endpoint': {
           body: 'Endpoint qaujisarniq [resource]: route, validation, error cases imaluu qaujisarniq. Qaujisarniq qaujisarniq.',
-          title: 'Add an endpoint'
+          title: 'Endpoint pilarutik'
         },
         'ui-component': {
           body: 'Build [component]: states for loading, empty, error imaluu full, imaluu keyboard access.',
-          title: 'Build a UI component'
+          title: 'UI component pilarutik'
         },
         'sample-data': {
           body: 'Sample data qaujisarniq [entity]: 20 rows qaujisarniq.',
-          title: 'Generate sample data'
+          title: 'Sample data pilarutik'
         },
         'rename-across': {
           body: 'Qalliq [old name] [new name] allami, test, doc, config-llu. List-llu unuaq.',
@@ -2907,24 +2907,24 @@ Blank aullaq ${mode} default-mun.`,
           title: 'Rollback plan'
         },
         'debug-repro': {
-          body: 'Build the smallest reproduction of [bug] and show it failing. No fix before the repro is reliable.',
-          title: 'Build a reproduction'
+          body: 'Bugit reproduction pilarutik. Repro reliable ittuqutik fix pilarutik.',
+          title: 'Reproduction pilarutik'
         },
         'read-stacktrace': {
-          body: 'Read this stack trace, name the first frame that belongs to us, and say what state the code was in at that point.',
-          title: 'Read the stack trace'
+          body: 'Stack trace qaujisarniq, first frame qaujisarniq, state qaujisarniq.',
+          title: 'Stack trace qaujisarniq'
         },
         'flaky-test': {
-          body: 'Find out why [test] is flaky: is it timing, shared state or the environment? Report the evidence, then fix the cause.',
-          title: 'Tame a flaky test'
+          body: 'Testit flaky qaujisarniq: timing, shared state, environment? Evidence qaujisarniq, cause fix pilarutik.',
+          title: 'Flaky test fix pilarutik'
         },
         'env-diff': {
-          body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
-          title: 'Compare environments'
+          body: 'Environment qaujisarniq: versions, paths, env vars, permissions.',
+          title: 'Environments qaujisarniq'
         },
         'recover-state': {
-          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
-          title: 'Recover a broken state'
+          body: 'Una qanuq itpaq naqinniqtuq: [symptom]. Suna suli atuqtaq ilitchiġi, quliaqtuġi, aatqitqi aatausiq tautunnaqtuq tummaq ataani.',
+          title: 'Naqinniqtuq qanuq itpaq aatqitqi'
         }
       }
     }
