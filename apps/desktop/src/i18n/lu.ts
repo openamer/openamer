@@ -2978,55 +2978,55 @@ Sha kutupu pa kulama mafunde a kubangila a ${mode}.`,
           title: 'Longesha sample data'
         },
         'rename-across': {
-          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
-          title: 'Rename across the codebase'
+          body: 'Pambula [old name] ku [new name] ahantu hoshi hohambwa, ku matest, madocs na config. Tshimbulisha lopangu mbele ya kukonbola.',
+          title: 'Pambula mu codebase yote'
         },
         'extract-function': {
-          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
-          title: 'Extract a function'
+          body: 'Buka [block] mu mutende (function) ena lina, ukitupa test. Sala maboko atala, ubuze kwa nini lina likalungile.',
+          title: 'Buka mutende'
         },
         'migrate-api': {
-          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
-          title: 'Migrate to the new API'
+          body: 'Tambula [call site] ku [new API]. Andika mbalekyo yose ya maboko, ukakwate test kila mbalekyo.',
+          title: 'Tambula ku API mpya'
         },
         'update-deps': {
-          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
-          title: 'Update dependencies'
+          body: 'Kangula [dependency] ku version mpya iyoenderana, ubuke mas checks, ubuze kilichobuka ukitupa diff ilikonbola.',
+          title: 'Kangula dependencies'
         },
         'format-pass': {
-          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
-          title: 'Formatter-only pass'
+          body: 'Buka formatter ku [path] mu commit yakayibwele, muntu mabadiliko mashasha atoma kubaleka. Kana diff ilyo buli kuyi formatter konyi.',
+          title: 'Kuyi formatter konyi'
         },
         'tour-codebase': {
-          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
-          title: 'Tour the codebase'
+          body: 'Nipa tour ya kusoma codebase oyo: mafile matano aya matambula menshi, mu mulondo ulungile, mu kiumishi mo kwa mo.',
+          title: 'Tambula codebase'
         },
         'teach-concept': {
-          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
-          title: 'Teach me the concept'
+          body: 'Fundisha [concept] ukibuka ku kii ninish know [related thing], ukitupa mbalekyo mo yakibwele na trap mo.',
+          title: 'Fundisha concept'
         },
         'trace-dataflow': {
-          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
-          title: 'Trace the data flow'
+          body: 'Tambula [value] ku hohambwa hokw enters system kukwila hohambwa hokw bikirwa na kutambulwa. Taja kila hop na file na function.',
+          title: 'Tambula mflow ya data'
         },
         'quiz-me': {
-          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
-          title: 'Quiz me'
+          body: 'Ni quiz ku [topic] ku mibuzo mitano iyo mizakale, hanyima tambula izi nijikwase.',
+          title: 'Ni quiz'
         },
         'reading-list': {
-          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
-          title: 'Curate a reading list'
+          body: 'Nipa lopangu fupi ya kusoma ku [topic]: masource aya ya kwanza, kwa kila mo kiakibwa nake na kiakibwa nasho.',
+          title: 'Tunganya lopangu ya kusoma'
         },
         'profile-hotpath': {
-          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
-          title: 'Profile the hot path'
+          body: 'Profile [path or function] utaje mitatu ya costs namanumbers. Chinja tsakwe hadi measurement is repeated.',
+          title: 'Profile hot path'
         },
         'reduce-tokens': {
-          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
-          title: 'Reduce token cost'
+          body: 'Kengesa token cost ya [prompt or request] mu nusenge, utakinye mas parts aya mabadilisha answer. Tshimbulisha mbele na nyuma.',
+          title: 'Kengesa token cost'
         },
         'cache-plan': {
-          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
+          body: 'Zola cache ya [call]: key, invalidation, staleness risk na test ikwasha stale read isambwe.',
           title: 'Tshibila cache'
         },
         'query-tuning': {
@@ -3039,43 +3039,43 @@ Sha kutupu pa kulama mafunde a kubangila a ${mode}.`,
         },
         'set-tone': {
           body: 'Mona [tone, e.g. blunt and short] kuma. Tshibila code na commits kuma English.',
-          title: 'Set the tone'
+          title: 'Lungisa tone'
         },
         'set-format': {
           body: 'Tshibila result kuma, kuma kuma kadi ya three line ya supporting. No preamble, no summary kuma.',
-          title: 'Set the answer format'
+          title: 'Lungisa format ya answer'
         },
         'define-boundaries': {
           body: 'Tshibila rules kuma [do this], never [do that]. Tshibila kuma kadi kadi kadi kadi.',
-          title: 'Define do and do not'
+          title: 'Lungisa ku enda na ku enda nshatu'
         },
         'remember-context': {
           body: 'Store [fact] kuma kadi kadi context: durable. Tshibila kuma kadi kadi kadi kadi kadi.',
-          title: 'Remember this context'
+          title: 'Ikana context oyo'
         },
         'explain-my-style': {
           body: 'Tshibila style kuma kadi kadi five point, kuma kadi kadi kadi kadi kadi kadi kadi kadi.',
-          title: 'Read my style'
+          title: 'Soma style yangu'
         },
         'release-checklist': {
           body: 'Write the release checklist kuma [version]: what is verified, what ships, what is announced, and the rollback trigger.',
-          title: 'Release checklist'
+          title: 'Checklist ya release'
         },
         'migration-plan': {
           body: 'Write the migration plan kuma [change]: order of steps, what runs twice safely, and how to verify each stage.',
-          title: 'Migration plan'
+          title: 'Plan ya migration'
         },
         'test-plan': {
           body: 'Write the test plan kuma [feature]: the cases that matter, one test each, and which one you would write first.',
-          title: 'Test plan'
+          title: 'Plan ya test'
         },
         'risk-register': {
           body: 'List the risks kuma [plan] with likelihood, impact and the cheapest early signal for each.',
-          title: 'Risk register'
+          title: 'Register ya risks'
         },
         'rollback-plan': {
           body: 'Write the rollback plan kuma [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
-          title: 'Rollback plan'
+          title: 'Plan ya rollback'
         },
         'debug-repro': {
           body: 'Sala nzemba ya [bug] oyo ekotobanga moke mpe osalisa eko kobanga. Boye mbanda oyo ekotobanga ekotoba mokonkabemba te.',

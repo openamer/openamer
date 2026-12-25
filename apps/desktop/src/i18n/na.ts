@@ -748,7 +748,7 @@ export const na = defineLocale({
       moaDesc:
         'Configure nga preset ma i choo go model kei ka Mixture of Agents provider. Ka aggregator, ka model ma i act, i run every step kei ka tool loop, ar ka majority kei ka run cost i bill go i provider.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} iwi aru ${count === 1 ? '' : 's'} (${names}) ea nōōrā rūn i ${provider}, eab model main am.`,
       otherProviders: 'providers kei ke',
       setDefault: 'Set ka default',
       addPreset: 'Opi preset',
@@ -1306,7 +1306,7 @@ export const na = defineLocale({
       subagents: count => `${count} agent kanki${count === 1 ? '' : 's'}`,
       failed: count => `${count} fail`,
       running: count => `${count} run`,
-      modelTitle: (provider, model) => `Model · ${provider}: ${model}`,
+      modelTitle: (provider, model) => `Moadel · ${provider}: ${model}`,
       providerModelTitle: (provider, model) => `${provider} · ${model}`
     },
     approvalMode: {
@@ -2882,11 +2882,11 @@ Muri i addressi long keke ${mode} defalt.`,
           title: 'Finda open ends'
         },
         'recap-session': {
-          body: 'Recap the last session on [topic]: what changed on disk, what was only claimed, and what still needs proof.',
-          title: 'Recap the last session'
+          body: 'Recap nao session on [topic]: eta e change on disk, eta e claim only, ani eta e need proof.',
+          title: 'Recap nao session'
         },
         'catch-up-changes': {
-          body: 'Show me what changed in this repo since [date or commit] and separate behaviour changes from refactors and formatting.',
+          body: 'Show me eta e change in repo ni since [date or commit] ani separate behaviour changes from refactors ani formatting.',
           title: 'Kao nao nao am change'
         },
         'restore-context': {
@@ -2895,11 +2895,11 @@ Muri i addressi long keke ${mode} defalt.`,
         },
         'code-review': {
           body: 'Review change nao regression, edge cases mo test nao missing. Report severity, file mo line.',
-          title: 'Code review'
+          title: 'Review i code'
         },
         'implementation-plan': {
           body: 'Write short plan nao implementation: files, order change, risks, mo etai verify.',
-          title: 'Implementation plan'
+          title: 'Plan i implementation'
         },
         'explain-this': {
           body: 'Explain etai nao mo point key files: entry point, data flow, mo non-obvious part.',
@@ -2938,43 +2938,43 @@ Muri i addressi long keke ${mode} defalt.`,
           title: 'Generate sample data'
         },
         'rename-across': {
-          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
-          title: 'Rename across the codebase'
+          body: 'Rename [old name] to [new name] everywhere e used, including tests, docs ani config. Show list before editing.',
+          title: 'Rename across codebase'
         },
         'extract-function': {
-          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
-          title: 'Extract a function'
+          body: 'Extract [block] into named function with test. Keep behaviour identical ani say why name e right.',
+          title: 'Extract function'
         },
         'migrate-api': {
-          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
-          title: 'Migrate to the new API'
+          body: 'Migrate [call site] to [new API]. List every behaviour difference ani cover each one with test.',
+          title: 'Migrate to new API'
         },
         'update-deps': {
-          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
+          body: 'Update [dependency] to newest compatible version, run checks, ani report eta e broke with diff eta e fix.',
           title: 'Update dependencies'
         },
         'format-pass': {
-          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
-          title: 'Formatter-only pass'
+          body: 'Run formatter on [path] as separate commit so next real change e readable. Prove diff e formatting only.',
+          title: 'Pass ko formatter tas only'
         },
         'tour-codebase': {
-          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
-          title: 'Tour the codebase'
+          body: 'Give me reading tour of codebase ni: five files eta e explain most of it, in right order, with one sentence each.',
+          title: 'Tour codebase'
         },
         'teach-concept': {
-          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
-          title: 'Teach me the concept'
+          body: 'Teach me [concept] starting from eta I already know about [related thing], with one worked example ani one trap.',
+          title: 'Teach me concept'
         },
         'trace-dataflow': {
-          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
-          title: 'Trace the data flow'
+          body: 'Trace [value] from where e enter system to where e stored ani rendered. Name each hop by file ani function.',
+          title: 'Trace data flow'
         },
         'quiz-me': {
-          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
-          title: 'Quiz me'
+          body: 'Quiz me on [topic] with five questions eta e get harder, then explain ones I miss.',
+          title: 'Koa ai question'
         },
         'reading-list': {
-          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
+          body: 'Give me short reading list on [topic]: primary sources first, for each one eta e answer ani eta e no answer.',
           title: 'Orakon reading list'
         },
         'profile-hotpath': {
@@ -2983,7 +2983,7 @@ Muri i addressi long keke ${mode} defalt.`,
         },
         'reduce-tokens': {
           body: 'Kut token cost ni [prompt or request] half without losing parts that change answer. Show before mo after.',
-          title: 'Reduce token cost'
+          title: 'Kutu token cost'
         },
         'cache-plan': {
           body: 'Design cache for [call]: key, invalidation, staleness risk mo test that prove stale read cannot happen.',
@@ -3019,23 +3019,23 @@ Muri i addressi long keke ${mode} defalt.`,
         },
         'release-checklist': {
           body: 'O write release checklist long [version]: ma verified, ma ship, ma announce, an rollback trigger.',
-          title: 'Release checklist'
+          title: 'Checklist ri release'
         },
         'migration-plan': {
           body: 'O write migration plan long [change]: order kei steps, ma runs twice safe, an ma verify stage kei.',
-          title: 'Migration plan'
+          title: 'Plan ri migration'
         },
         'test-plan': {
           body: 'O write test plan long [feature]: cases kei ma matter, test wan each, an test kei ma write first.',
-          title: 'Test plan'
+          title: 'Plan ri test'
         },
         'risk-register': {
           body: 'O list risks kei [plan] long likelihood, impact, an signal early cheapest kei each.',
-          title: 'Risk register'
+          title: 'Register ri risk'
         },
         'rollback-plan': {
           body: 'O write rollback plan long [change]: steps back exact, data kei ma preserve, an ma prove rollback works.',
-          title: 'Rollback plan'
+          title: 'Plan ri rollback'
         },
         'debug-repro': {
           body: 'Build smallest reproduction ni [bug] mo show it failing. No fix before repro reliable.',
@@ -3051,7 +3051,7 @@ Muri i addressi long keke ${mode} defalt.`,
         },
         'env-diff': {
           body: 'Compare environment where [thing] works with one where it fails: versions, paths, env vars, permissions.',
-          title: 'Compare environments'
+          title: 'Kau environment'
         },
         'recover-state': {
           body: 'State this broken: [symptom]. Determine what intact, back it up, then repair with one verifiable step at a time.',

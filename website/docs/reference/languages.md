@@ -83,7 +83,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `bg` | Български | Bulgarian | 94% | 98% | LTR |
 | `my` | မြန်မာ | Burmese | 95% | 97% | LTR |
 | `ca` | Català | Catalan | 91% | 87% | LTR |
-| `ch` | Chamoru | Chamorro | 93% | 84% | LTR |
+| `ch` | Chamoru | Chamorro | 93% | 85% | LTR |
 | `ce` | Нохчийн | Chechen | 94% | 97% | LTR |
 | `ny` | Chichewa | Chichewa | 95% | 83% | LTR |
 | `cu` | Словѣньскъ | Church Slavic | 94% | 97% | LTR |

@@ -2364,52 +2364,52 @@ export const ng = defineLocale({
           title: 'Kupenda okuhongwa'
         },
         'restore-context': {
-          body: 'Rebuild my context for [task] from the repo and the notes: what it does, how it is tested, and where it usually breaks.',
-          title: 'Restore my context'
+          body: 'Yungula onkwanje ka [task] esimweshineni nokutanga: esikwepo, okutokota nokulandela.',
+          title: 'Yungula onkwanje ka mine'
         },
         'code-review': {
-          body: 'Review the current change for regressions, dropped edge cases and missing tests. Report findings by severity, with the file and line.',
-          title: 'Code review'
+          body: 'Tala eshikweshikulo eshili shili: esikwepo, esitokotwa esishili nokuhulisa. Shikula eshili nokulandela, uyise emafile nomulongo.',
+          title: 'Tala eshikweshikulo'
         },
         'implementation-plan': {
-          body: 'Write a short implementation plan before touching code: files, order of changes, risks, and how each step is verified.',
-          title: 'Implementation plan'
+          body: 'Shika shikulo shokutanga shikweshikulo: emafile, onkwanje woshikweshikulo, oshipotiko nokulandela kwesinye step.',
+          title: 'Shikulo shokutanga'
         },
         'explain-this': {
-          body: 'Explain how this works and point me to the key files: entry point, data flow, and the non-obvious part.',
-          title: 'Explain this code'
+          body: 'Tshike nokulandela, uyise emafile: esisise, okulandela kwedata nokushuna.',
+          title: 'Tshike eshikweshikulo'
         },
         'write-tests': {
-          body: 'Write the tests this change is missing, including one that fails before the fix. Run them and show the output.',
-          title: 'Write the missing tests'
+          body: 'Shika esitokotwa esishili, ushili omwe uulandela nokuhulisa. Zimba nokutumbulwa.',
+          title: 'Shika esitokotwa esishili'
         },
         'find-bug': {
-          body: 'Find why [symptom] happens. Form one hypothesis at a time, prove or kill it with a measurement, and only then change code.',
-          title: 'Find the bug'
+          body: 'Tala onkwanje ka [symptom]. Shika oshikwanje omwe nokweshine, uyise nokukala, ongandjene fika ndunge eshikweshikulo.',
+          title: 'Tala eshili'
         },
         'tighten-diff': {
-          body: 'Reduce this change to the smallest diff that solves the problem. List what you would leave out and why.',
-          title: 'Keep the diff small'
+          body: 'Kana eshikweshikulo eshili eshikwepo. Shika eshika unga landela nokulandela.',
+          title: 'Kana eshikweshikulo'
         },
         'scaffold-feature': {
-          body: 'Scaffold [feature] end to end: data model, entry point, tests and docs. Name every file you create.',
-          title: 'Scaffold a feature'
+          body: 'Yungula [feature] yepotulo: emodelo yedata, esisise, esitokotwa nokutanga. Shika emafile oyise.',
+          title: 'Yungula eshili'
         },
         'write-readme': {
-          body: 'Write a README for this project: what it does, how to run it, how to verify it works, and the known limits.',
-          title: 'Write the README'
+          body: 'Shika README ye projekiti: esikwepo, okutumbula, okulandela nokuyuna.',
+          title: 'Shika README'
         },
         'api-endpoint': {
-          body: 'Add an endpoint for [resource]: route, validation, error cases and a test per case. Follow the existing patterns.',
-          title: 'Add an endpoint'
+          body: 'Yeke enduupoint ya [resource]: indiriro, okulandela, esitokota eshili nokutokota omwe keshili. Landela emitodolwa eshikwepo.',
+          title: 'Yeke enduupoint'
         },
         'ui-component': {
-          body: 'Build [component] with the existing primitives: states for loading, empty, error and full, plus keyboard access.',
-          title: 'Build a UI component'
+          body: 'Yungula [component] nemitodolwa eshikwepo: emitilulo yokuikama, esitanga, eshili nokupumbuka, nokutshikama kwenomfumbomba.',
+          title: 'Yungula eshikweshikulo'
         },
         'sample-data': {
-          body: 'Generate realistic sample data for [entity]: 20 rows that expose the edge cases the UI must survive.',
-          title: 'Generate sample data'
+          body: 'Yungula data ya [entity] eyambidike: 20 emilongo eshiitandula eshili eshikweshikulo eshikwepo.',
+          title: 'Yungula data'
         },
         'rename-across': {
           body: 'Londulula edina [old name] li kale [new name] opeke moku li longithwa, okutala miiyalo, omishandiko nokukonfigura. Shila olisiti shendunge shelongwa.',
@@ -2425,15 +2425,15 @@ export const ng = defineLocale({
         },
         'update-deps': {
           body: 'Update [dependency] ku version yashitukulwa, longitha iiyalo, nokulombwela shoka sha pwa na diff ya londa.',
-          title: 'Update dependencies'
+          title: 'Yeke emitodolwa'
         },
         'format-pass': {
           body: 'Longitha formatter ku [path] komitutulo dhi na commit yashitukulwa opo oshilongwa shashitukulwa shi shale shitelele. Shila kutya diff oyi formatting tuu.',
-          title: 'Formatter-only pass'
+          title: 'Kana eshikweshikulo fika'
         },
         'tour-codebase': {
           body: 'Longitha okulesha oshandiko shika: oifailu tananu dhi na omalondweloko, moshitukulwa shashitukulwa, naashitukulwa shimwe shomutse.',
-          title: 'Tour the codebase'
+          title: 'Zimba eshikweshikulo'
         },
         'teach-concept': {
           body: 'Longitha [concept] okuza moshitukulwa shoka nda shiya [related thing], naashitukulwa shimwe shokulonga noshitukulwa shimwe shokupitila.',
@@ -2441,23 +2441,23 @@ export const ng = defineLocale({
         },
         'trace-dataflow': {
           body: 'Tala [value] okuza moshitukulwa shoka sha piti moshandiko okuza moshitukulwa shoka sha tula po. Longitha edina lyoifailu nofunkshon.',
-          title: 'Trace the data flow'
+          title: 'Landela data'
         },
         'quiz-me': {
           body: 'Nangele ndje [topic] naashitukulwa tananu tashi pitile moshitukulwa shashitukulwa, ndele longitha omalondweloko moshitukulwa shoka nda pwa.',
-          title: 'Quiz me'
+          title: 'Yimbu'
         },
         'reading-list': {
           body: 'Pa ndje olisiti yokulesha [topic]: omishandiko dhashitukulwa tatekela, naashitukulwa shimwe shoka sha hambulula noshoka sha pwa.',
-          title: 'Curate a reading list'
+          title: 'Yungula emilongo yokutanga'
         },
         'profile-hotpath': {
           body: 'Profile [path or function] nokutula po omitukulwa tananu dhashitukulwa naashitukulwa. Inga shoka sha pwa sase londa measurement.',
-          title: 'Profile the hot path'
+          title: 'Tala indiriro eshili'
         },
         'reduce-tokens': {
           body: 'Kutha token cost ya [prompt or request] ku halfu tashi pitile moshitukulwa shoka sha hambulula omalondweloko. Shila shoka sha li noshoka sha pwa.',
-          title: 'Reduce token cost'
+          title: 'Kana uyeke'
         },
         'cache-plan': {
           body: 'Design cache ya [call]: key, invalidation, staleness risk naayiyalo shoka sha pwa kutya stale read itayi pitile.',

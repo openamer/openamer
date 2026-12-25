@@ -2375,55 +2375,55 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
         },
         'catch-up-changes': {
           body: 'Ngitshele okushintshile kulokhu kurepo kusukela [date or commit], wahlukanise izinguquko zokuziphatha nemibandello yekhodi nokuhleleka kwefomathi.',
-          title: 'Catch up on changes'
+          title: 'Bona tingucuko'
         },
         'restore-context': {
-          body: 'Rebuild my context for [task] from the repo and the notes: what it does, how it is tested, and where it usually breaks.',
-          title: 'Restore my context'
+          body: 'Akha kabusha umongo wami we-[task] kusuka ku-repo naku-manothi: kutsi wenzani, kutsi uhlolwa kanjani, nalapho uvame ukuphuka khona.',
+          title: 'Buyisela umongo wami'
         },
         'code-review': {
-          body: 'Review the current change for regressions, dropped edge cases and missing tests. Report findings by severity, with the file and line.',
-          title: 'Code review'
+          body: 'Hlola lushintjo lwamanje ngekubuyela emuva, emacala emikhawulo lalahliwe, netivivinyo letingekho. Bika lokutfolakele ngezinga lobucayi, kanye nefayela nelayini.',
+          title: 'Hlolo lwekhodi'
         },
         'implementation-plan': {
-          body: 'Write a short implementation plan before touching code: files, order of changes, risks, and how each step is verified.',
-          title: 'Implementation plan'
+          body: 'Bhala luhlelo lolufishane lwekufezekisa ngaphambi kwekutusa ikhodi: amafayela, ukuhleleka kwetingucuko, tingoti, nendlela lekucinisekiswa ngayo ligatja ngalinye.',
+          title: 'Luhlelo lwekufezekisa'
         },
         'explain-this': {
-          body: 'Explain how this works and point me to the key files: entry point, data flow, and the non-obvious part.',
-          title: 'Explain this code'
+          body: 'Chaza kutsi lokhu kusebenta kanjani bese ungikhomba emafayela labalulekile: indzawo yekungena, kuhamba kwedatha, nengxenye lengasibonakali.',
+          title: 'Chaza le khodi'
         },
         'write-tests': {
-          body: 'Write the tests this change is missing, including one that fails before the fix. Run them and show the output.',
-          title: 'Write the missing tests'
+          body: 'Bhala tihlolo letiswele kulolushintjo, kufaka ekhatsi leyo lehlulekako ngaphambi kwekutakelwa. Tisebentise bese ukhombisa umphumela.',
+          title: 'Bhala tihlolo letiswele'
         },
         'find-bug': {
-          body: 'Find why [symptom] happens. Form one hypothesis at a time, prove or kill it with a measurement, and only then change code.',
-          title: 'Find the bug'
+          body: 'Thola kutsi [symptom] kwenteka ngani. Yakha umbono munye ngesikhatsi, wufakazele noma wubulale ngekulinganisa, bese kube ngikho kuphela lokushintsha ikhodi.',
+          title: 'Thola iphutsa'
         },
         'tighten-diff': {
-          body: 'Reduce this change to the smallest diff that solves the problem. List what you would leave out and why.',
-          title: 'Keep the diff small'
+          body: 'Nciphisa lolushintjo kube idiff lenshane lekuxazulula inkinga. Bhala lokungakufaki nekutsi kungani.',
+          title: 'Gcina idiff incane'
         },
         'scaffold-feature': {
-          body: 'Scaffold [feature] end to end: data model, entry point, tests and docs. Name every file you create.',
-          title: 'Scaffold a feature'
+          body: 'Yakha [feature] kusuka ekucaleni kuya ekugcineni: imodeli yedatha, indzawo yekungena, tihlolo nemadokhumenti. Bhala yonkhe imifayela loyidalako.',
+          title: 'Yakha isakhiwo sesici'
         },
         'write-readme': {
-          body: 'Write a README for this project: what it does, how to run it, how to verify it works, and the known limits.',
-          title: 'Write the README'
+          body: 'Bhala i-README yalolu hlelo: kwenta ini, kuyisebentisa njani, kucinisekisa njani kutsi iyasebenta, nemikhawulo leyo yatiwako.',
+          title: 'Bhala i-README'
         },
         'api-endpoint': {
-          body: 'Add an endpoint for [resource]: route, validation, error cases and a test per case. Follow the existing patterns.',
-          title: 'Add an endpoint'
+          body: 'Engeta i-endpoint ye-[resource]: i-route, kucinisekisa, emacala emaphutsa kanye nesihlolo ngasinye. Landela emaphethini lakhona.',
+          title: 'Engeza iphoyinti lokuphela'
         },
         'ui-component': {
-          body: 'Build [component] with the existing primitives: states for loading, empty, error and full, plus keyboard access.',
-          title: 'Build a UI component'
+          body: 'Yakha [component] ngezinto eziyisisekelo ezikhona: izimo zokulayisha, kungenalutho, iphutha nokugcwele, kanye nokufinyelela ngekhibhodi.',
+          title: 'Yakha ikhomponenti ye-UI'
         },
         'sample-data': {
-          body: 'Generate realistic sample data for [entity]: 20 rows that expose the edge cases the UI must survive.',
-          title: 'Generate sample data'
+          body: 'Khiqiza idatha yesampula yangempela ye-[entity]: imigqa engu-20 eveza izimo eziyimikhawulo i-UI okufanele ihlale ibhekene nazo.',
+          title: 'Khiqiza idatha yesampula'
         },
         'rename-across': {
           body: 'Shintsha [old name] kube [new name] sonkhethu, kufaka kuhlola, imibhalo kanye nesilungiselelo. Bonisa uhlu ngaphambi kokushintsha.',

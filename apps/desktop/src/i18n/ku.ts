@@ -154,7 +154,7 @@ export const ku = defineLocale({
       sshHostCustom: 'Taybet (bi destan binivîse)…',
       sshUserTitle: 'Bikarhêner',
       sshUserDesc: 'Vala = ~/.ssh/config an jî bikarhênerê te yê niha.',
-      sshUserPlaceholder: 'از ~/.ssh/config',
+      sshUserPlaceholder: 'ji ~/.ssh/config',
       sshPortTitle: 'Dergeh',
       sshPortDesc: 'Vala = 22 an dergeha ~/.ssh/config.',
       sshKeyTitle: 'Pelê nasnameyê',
@@ -603,7 +603,7 @@ export const ku = defineLocale({
       completionSoundPreview: 'Pêşdîtin'
     },
     sections: {
-      model: 'Model',
+      model: 'Cure',
       chat: 'Gotûbêj',
       appearance: 'Xuyabûn',
       workspace: 'Cihê xebatê',
@@ -2330,7 +2330,7 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
         },
         'catch-up-changes': {
           body: "Nîşanê min bide çi di vê repo'ya de ji [date or commit] ve guhat, û guhartinên tewandinê ji nûçemandin û formata daye bihêz.",
-          title: 'Catch up on changes'
+          title: 'Li ser guherandinê re xweş bikin'
         },
         'restore-context': {
           body: 'Konteksa min ji bo [task] ji repo û tîpan ava bike: çi dike, çawa tê testkirin, û li ku bi gelemperî tê şikandin.',
@@ -2381,55 +2381,55 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
           title: 'Daneyên mînak çêbike'
         },
         'rename-across': {
-          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
-          title: 'Rename across the codebase'
+          body: 'Navê [old name] biguherîne bo [new name] li her cih ku tê bikar anîn, di testan, belgeyan û konfigûrasyonê de. Lîsteya berê nîşan bidin.',
+          title: 'Navê di hemberê kodê de biguherîne'
         },
         'extract-function': {
-          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
-          title: 'Extract a function'
+          body: 'Bloka [block] bi fonksiyona navdar û testê ve derxîne. Xebatê wekhev biguhezê û diyar bike çima navê rast e.',
+          title: 'Fonksiyonek derxîne'
         },
         'migrate-api': {
-          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
-          title: 'Migrate to the new API'
+          body: 'Mijarê [call site] bo [new API] veguherîne. Hemû cuda xebatên nîşan bidin û her yekê bi testê ve temam bikin.',
+          title: 'Bo APIya nû veguherîne'
         },
         'update-deps': {
-          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
-          title: 'Update dependencies'
+          body: 'Pêvajoya [dependency] bo vîrsiya herî nû yê hevpeyvînê biguherîne, kontrolan bixwe, û rapor bike çi têk çû bi diffê ku wisa çêkir.',
+          title: 'Pêvajoyên pêşkeftinê biguherîne'
         },
         'format-pass': {
-          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
-          title: 'Formatter-only pass'
+          body: 'Formatterê li [path] wekî commitê cûda bixwe da ku guherandina rastînê hêsan be. Daxwaz bike ku diff tenê formatkirin e.',
+          title: 'Passê tenê formatter'
         },
         'tour-codebase': {
-          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
-          title: 'Tour the codebase'
+          body: 'Ji min re sernavê xwendinê ya vê kodê bidin: pênc pelên ku pir zêde têne şirove kirin, di rêza rast de, bi yek gotinê her yekê.',
+          title: 'Serlêdana kodê'
         },
         'teach-concept': {
-          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
-          title: 'Teach me the concept'
+          body: 'Min fêr bike [concept] destpêkê ji ku ez jixwe dizanim li ser [related thing], bi nimûneke karî û şikêkek.',
+          title: 'Min fêr bike koncep'
         },
         'trace-dataflow': {
-          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
-          title: 'Trace the data flow'
+          body: 'Bikêşîne [value] ji ku tê dîtinê heta ku tê hilanîn û nîşandan. Navê her şûna bi pel û fonksiyona.',
+          title: 'Bikêşîne rêya daneyê'
         },
         'quiz-me': {
-          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
-          title: 'Quiz me'
+          body: 'Ji min re li ser [topic] çarçoveya pirsên pêncê bikin ku zêde qelew e, paşê diyar bike yên ku ez têk çû.',
+          title: 'Pirsê min bike'
         },
         'reading-list': {
-          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
-          title: 'Curate a reading list'
+          body: 'Ji min re lîsteya xwendinê ya kurt li ser [topic]: çavkaniyên sereke yê pêşîn, bo her yekê çi bersiv dide û çi ne dide.',
+          title: 'Lîsteya xwendinê çêke'
         },
         'profile-hotpath': {
-          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
-          title: 'Profile the hot path'
+          body: 'Profîla [path or function] bikin û sê xercên herî zêde bi hejmaran nîşan bidin. Tu tiştê ne biguherîn heta ku ölçûnê dîsa were.',
+          title: 'Profîla rêya germ'
         },
         'reduce-tokens': {
-          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
-          title: 'Reduce token cost'
+          body: 'Nêzîkîya tokenê ya [prompt or request] bi nîvê kêm bike bê ku beşên ku bersivê guherandinê ne winda bikin. Berê û paşê nîşan bidin.',
+          title: 'Kêmkirina nêzîkîya tokenê'
         },
         'cache-plan': {
-          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
+          body: 'Cache-ê bo [call] dizayn bike: key, invalidation, riskê staleness û testê ku diyarkir ku xwendina stare ne dikare bibe.',
           title: 'Cache lê zêde bike'
         },
         'query-tuning': {

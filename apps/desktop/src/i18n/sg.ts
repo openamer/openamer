@@ -192,7 +192,7 @@ export const sg = defineLocale({
       automaticUpdatesDesc: 'OpenAmer a yeke bâa lëndë otomatik na yâ ndâ, a yeke fa na mo tango môlengê a yeke lâko.',
       never: 'pëpe',
       justNow: 'fadë',
-      version: value => `Version ${value}`,
+      version: value => `Lïngbïngö ${value}`,
       updateReady: count => `Lëkëngö ya sï a yeke lëngbi (${count} sanzängö${count === 1 ? '' : 's'} a yeke na yâ).`,
       lastChecked: age => `A bâ nî ${age}`,
       branchCommit: (branch, commit) => `Lêgë ${branch} · Sû ${commit}`,
@@ -1159,52 +1159,52 @@ export const sg = defineLocale({
           title: 'Clarifie avant de construire'
         },
         'challenge-assumptions': {
-          body: 'List every assumption this plan makes about [area]. Mark which ones are verified and which are guesses.',
-          title: 'Expose hidden assumptions'
+          body: 'Tara nzembo oyo plan oyo esala na [area]. Yana nzembo oyo esala na tara, na nzembo oyo esala na guess.',
+          title: 'Mbo nzembo oyo mbi tikala'
         },
         'whats-missing': {
-          body: 'What is missing here to call [goal] done? Name gaps in evidence, tests, docs and error handling separately.',
-          title: 'What is still missing'
+          body: 'Keto nini esala na kanga hapa kona [goal] esala? Yana nzembo oyo tara na mbembo, test, dokumani na error handling na kanda.',
+          title: 'Keto nini esala na kanga'
         },
         'decision-record': {
-          body: 'Write a short decision record for [decision]: context, options considered, choice, consequences, and what would reverse it.',
-          title: 'Write a decision record'
+          body: 'Sala decision record mokolo na [decision]: situation, choix oyo tara, choix, conséquence, na nini oyo kana sabana.',
+          title: 'Sala decision record'
         },
         'second-opinion': {
-          body: 'Act as a skeptical reviewer of [plan or code]. Where would you bet it breaks first, and what is the cheapest guard against that?',
-          title: 'Get a second opinion'
+          body: 'Sala ndondo reviewer mokolo na [plan or code]. Koto nini oyo kana boma mbale na nzete, na nini oyo kana kanda mbale na yango?',
+          title: 'Sala keto nyingi'
         },
         'plan-my-day': {
-          body: 'Sort the open work in this project by impact and pick the three things I should do today, with the reason for each.',
-          title: 'Plan my day'
+          body: 'Yongoro yombo oyo esala na kanga na projet oyo na impact, na yongoro nzembo tara oyo amu yei salla na tara, na sabana na kanda.',
+          title: 'Sala plan na mokolo'
         },
         'summarize-thread': {
-          body: 'Summarize this conversation: decisions made, open questions, and what happens next. Keep it under 150 words.',
-          title: 'Summarize this thread'
+          body: 'Fanga nzondo oyo: décision oyo sala, keto oyo esala na kanga, na nini oyo kana salla. Yana na 150 mots.',
+          title: 'Fanga nzondo oyo'
         },
         'draft-reply': {
-          body: 'Draft a reply to [message] in my voice: short, factual, no filler. Name the one thing I still need from them.',
-          title: 'Draft a reply'
+          body: 'Sala réponse na [message] na mali ma: mokolo, vrai, sans remplissage. Yana nzembo yoko oyo amu yei kana na kanga na yé.',
+          title: 'Sala réponse'
         },
         checklist: {
-          body: 'Turn [goal] into an ordered checklist with a verification step per item, so nothing can be marked done without evidence.',
-          title: 'Turn this into a checklist'
+          body: 'Sala [goal] na checklist oyo esala na nzete, na verification step na kanda nzembo, kama nzembo te kana salla na tara sans preuve.',
+          title: 'Sala nzondo oyo na checklist'
         },
         'meeting-notes': {
-          body: 'Turn these notes into action items with owner and next step, then list what is still undecided.',
-          title: 'Notes into actions'
+          body: 'Sala note oyo na action items na owner na pas suivant, na yongoro nzembo oyo esala na kanga na décision.',
+          title: 'Note na action'
         },
         'resume-work': {
-          body: 'Read the current state of this project and tell me exactly where we stopped, what is verified, and the single next step.',
-          title: 'Resume where we stopped'
+          body: 'Sala projet oyo na nzete oyo esala na tara, na yana mbote koto nini oyo to fanda, na nzembo oyo esala na tara, na pas suivant yoko.',
+          title: 'Fanda na nzete oyo to banda'
         },
         'find-open-todos': {
-          body: 'Search this project for TODO, FIXME and half-finished code paths, then rank them by risk if left alone.',
-          title: 'Find open ends'
+          body: 'Sala projet oyo na TODO, FIXME na code oyo esala na half, na yongoro yé na risque.',
+          title: 'Sala nzembo oyo esala na kanga'
         },
         'recap-session': {
-          body: 'Recap the last session on [topic]: what changed on disk, what was only claimed, and what still needs proof.',
-          title: 'Recap the last session'
+          body: 'Fanga session oyo esala na [topic]: nini oyo mbɔ na disque, nini oyo kaka yé, na nini oyo kana kanda mbembo.',
+          title: 'Fanga session oyo esala'
         },
         'catch-up-changes': {
           body: 'Móni mo wé nga mbom na ndani yé sélé ya [date or commit], móni mo wé nga sóngoba nzete ya mbom ya mbumba na nzete ya refactoring mpé ya bob formatting.',
@@ -2438,8 +2438,8 @@ export const sg = defineLocale({
     ageHours: hours => `${hours}h a hön`,
     ageDays: days => `${days}d a hön`,
     durationSeconds: seconds => `${seconds}个`,
-    durationMinutes: (minutes, seconds) => `${minutes}m ${seconds}s`,
-    tokens: value => `${value} tok`
+    durationMinutes: (minutes, seconds) => `${minutes} minit ${seconds} sëkond`,
+    tokens: value => `${value} tokëni`
   },
   commandCenter: {
     close: 'Kânga centre tî commande',

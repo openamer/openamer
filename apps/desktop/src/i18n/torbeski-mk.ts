@@ -2,9 +2,10 @@ import { FIELD_DESCRIPTIONS, FIELD_LABELS } from '@/app/settings/constants'
 
 import { defineLocale } from './define-locale'
 
-// torbeski — generated from en.ts by scripts/i18n_write_locale.mjs.
-// Every section of en.ts is present.
-export const torbeski = defineLocale({
+// torbeski-mk — generated from en.ts by scripts/i18n_write_locale.mjs.
+// Every section of en.ts is present. Strings not yet translated keep their
+// English text so the file stays type-correct and the UI never breaks.
+export const torbeskiMk = defineLocale({
   menu: {
     file: 'Datoteka',
     view: 'Prikaz',
@@ -121,7 +122,8 @@ export const torbeski = defineLocale({
       remoteSignInHint: signInLabel =>
         `Odjavuva od začuvanata oddalečena brauzer sesija, pa otvora ${signInLabel}. Koristi lokalen gejtvej za da se prefrliš na vgradeniot bekend.`,
       signOutAndSignIn: 'Odjavi se i najavi se',
-      remoteFailureHint: 'Proveri go URL-to na gejtvejot i najavata vo postavkite za gejtvej, ili prefrli se na lokalen gejtvej.',
+      remoteFailureHint:
+        'Proveri go URL-to na gejtvejot i najavata vo postavkite za gejtvej, ili prefrli se na lokalen gejtvej.',
       hideRecentLogs: 'Skrij skorešni logovi',
       showRecentLogs: 'Pokaži skorešni logovi',
       signedInTitle: 'Najaven',
@@ -501,7 +503,8 @@ export const torbeski = defineLocale({
       guiDesc: 'Otstrani ja ovaa desktop aplikacija. OpenAmer agentot, tvojot konfig i razgovorite ostanuvaat.',
       guiConsequence: 'desktop Čat GUI (ovaa aplikacija i nejzinite podatoci)',
       liteTitle: 'Otstrani GUI + agent, začuvaj moi podatoci',
-      liteDesc: 'Otstrani ja aplikacijata i OpenAmer agentot, no začuvaj gi konfigot, razgovorite i tajnite za idno instaliranje.',
+      liteDesc:
+        'Otstrani ja aplikacijata i OpenAmer agentot, no začuvaj gi konfigot, razgovorite i tajnite za idno instaliranje.',
       liteConsequence: 'Čat GUI i OpenAmer agentot (konfigot, razgovorite i tajnite se čuvaat)',
       fullTitle: 'Otstrani sè',
       fullDesc:
@@ -645,7 +648,8 @@ export const torbeski = defineLocale({
       cantUpdate: 'Ovaa verzija ne može da se ažurira od vnatre vo aplikacijata.',
       cantReach: 'Ne možeše da se pristapi do serverot za ažuriranja.',
       tapCheck: 'Klikni „Proveri sega“ za da baraš ažuriranja.',
-      updateReady: count => `Novo ažuriranje e spremno (${count} ${count === 1 ? 'promena e vklučena' : 'promeni se vklučeni'}).`,
+      updateReady: count =>
+        `Novo ažuriranje e spremno (${count} ${count === 1 ? 'promena e vklučena' : 'promeni se vklučeni'}).`,
       lastChecked: age => `Posleden pat provereno ${age}`,
       justNowSuffix: ' · tukšto',
       automaticUpdates: 'Avtomatski ažuriranja',
@@ -671,7 +675,8 @@ export const torbeski = defineLocale({
       imported: 'Konfiguracijata e uvezena',
       invalidJson: 'Nevaliden konfig JSON',
       keepAwakeTitle: 'Drži go kompjuterot buden',
-      keepAwakeDesc: 'Spreči ja ovaa mašina da zaspie pri dolgi ili preku noćni raboti. Ekranot može sepak da se zatemni.'
+      keepAwakeDesc:
+        'Spreči ja ovaa mašina da zaspie pri dolgi ili preku noćni raboti. Ekranot može sepak da se zatemni.'
     },
     credentials: {
       pasteKey: 'Zalepi kluč',
@@ -914,7 +919,8 @@ export const torbeski = defineLocale({
     },
     model: {
       loading: 'Se včituva konfiguracijata na modelot...',
-      appliesDesc: 'Se primenuva na novi sesii. Koristi go biračot na modeli vo sostavuvačot za da go smeniš aktivniot razgovor.',
+      appliesDesc:
+        'Se primenuva na novi sesii. Koristi go biračot na modeli vo sostavuvačot za da go smeniš aktivniot razgovor.',
       provider: 'Dobavuvač',
       model: 'Model',
       applying: 'Se primenuva...',
@@ -1114,7 +1120,8 @@ export const torbeski = defineLocale({
         selectedTitle: 'Bekendot e izbran',
         selectedMessage: backend => `Komandite vo terminalot sega se izvršuvaat preku ${backend}. Važi za novi sesii.`,
         failedSelect: backend => `Ne uspea da se izbere ${backend}`,
-        needsSetupHint: 'Možeš sega da go izbereš ovoj bekend — komandite nema da rabotat dodeka ne završi postavuvanjeto.'
+        needsSetupHint:
+          'Možeš sega da go izbereš ovoj bekend — komandite nema da rabotat dodeka ne završi postavuvanjeto.'
       }
     }
   },
@@ -1144,7 +1151,8 @@ export const torbeski = defineLocale({
     pluginsStatusEnabled: 'vklučeno',
     pluginsSearchFailed: 'Baranjeto na GitHub ne uspea',
     pluginsDiscoverAction: query => `Baraj na GitHub za „${query}“`,
-    pluginsDiscoverResults: (n, query) => `${n} ${n === 1 ? 'repozitorium označen' : 'repozitoriumi označeni'} so openamer-plugin za „${query}“`,
+    pluginsDiscoverResults: (n, query) =>
+      `${n} ${n === 1 ? 'repozitorium označen' : 'repozitoriumi označeni'} so openamer-plugin za „${query}“`,
     pluginsDiscoverEmpty: query =>
       `Ništo na GitHub za „${query}“ — baranjeto naođa samo repozitoriumi koi ja nosat temata openamer-plugin, a neavtenticiranoto baranje na GitHub e ograničeno po broj na baranja. Instaliraj točen owner/repo gore namesto toa.`,
     pluginsStatusInactive: 'neaktivno',
@@ -1748,8 +1756,8 @@ export const torbeski = defineLocale({
     deliverOptions: {
       log: 'Zapis',
       telegram: 'Telegram',
-      discord: 'Diskord',
-      slack: 'Slak',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'E-pošta',
       github_comment: 'Komentar na GitHub'
     }
@@ -1850,8 +1858,8 @@ Ostavi prazno za da se zadrži osnovnoto ${mode}.`,
     deliveryLabels: {
       local: 'Ovoj desktop',
       telegram: 'Telegram',
-      discord: 'Diskord',
-      slack: 'Slak',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'E-pošta'
     },
     scheduleLabels: {
@@ -2129,7 +2137,7 @@ Ostavi prazno za da se zadrži osnovnoto ${mode}.`,
       ageNow: 'sega',
       ageDay: 'd',
       ageHour: 'č',
-      ageMin: 'm'
+      ageMin: 'м'
     },
     dateDivider: {
       today: 'Porano deneska',
@@ -3085,7 +3093,8 @@ Ostavi prazno za da se zadrži osnovnoto ${mode}.`,
       empty: 'Za sega nema abere od konzolata.',
       promptHeader: 'Pregledna konzola:',
       sentTitle: 'Prateno vo razgovor',
-      sentMessage: count => `${count} ${count === 1 ? 'zapis od logot e dodaden' : 'zapisi od logot se dodadeni'} vo sostavuvačot`
+      sentMessage: count =>
+        `${count} ${count === 1 ? 'zapis od logot e dodaden' : 'zapisi od logot se dodadeni'} vo sostavuvačot`
     },
     web: {
       appFailedToBoot: 'Preglednata aplikacija ne se pokrena',
@@ -3103,7 +3112,8 @@ Ostavi prazno za da se zadrži osnovnoto ${mode}.`,
       showConsole: 'Pokaži pregledna konzola',
       hideDevTools: 'Skrij pregledni DevTools',
       openDevTools: 'Otvori pregledni DevTools',
-      finishedRestarting: message => `OpenAmer završi so restartiranjeto na serverot za pregled${message ? `: ${message}` : ''}`,
+      finishedRestarting: message =>
+        `OpenAmer završi so restartiranjeto na serverot za pregled${message ? `: ${message}` : ''}`,
       failedRestarting: message => `Restartot na serverot ne uspea: ${message}`,
       unknownError: 'Nepoznata greška',
       restartedTitle: 'Serverot za pregled e restartiran',
@@ -3417,7 +3427,8 @@ Ostavi prazno za da se zadrži osnovnoto ${mode}.`,
     providerCredentialRequired: 'Dodaj akreditiv za dobavuvač pred da go pratiš prviot aber.',
     emptySlashCommand: 'prazna komanda so kosa crta',
     desktopCommands: 'Desktop komandi',
-    skillCommandsAvailable: count => `${count} ${count === 1 ? 'komanda na veština e dostapna' : 'komandi na veštini se dostapni'}.`,
+    skillCommandsAvailable: count =>
+      `${count} ${count === 1 ? 'komanda na veština e dostapna' : 'komandi na veštini se dostapni'}.`,
     warningLine: message => `predupreduvanje: ${message}`,
     yoloArmed: 'YOLO e vooružen za ovoj razgovor',
     yoloOff: 'YOLO e isklučeno',

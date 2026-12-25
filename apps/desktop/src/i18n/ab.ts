@@ -679,7 +679,7 @@ export const ab = defineLocale({
       authTitle: 'Аԥс афак',
       authSignedInPassword: 'Аԥсшәа акъан амамза иқәабы. Кӏанӏа дызгалаза; сессиа анапхьакӏа ыԥтәа.',
       authSignedInOauth: 'Аԥсшәа OAuth иқәабы. Кӏанӏа дызгалаза; сессиа анапхьакӏа ыԥтәа.',
-      authNeedsPassword: 'This gateway uses a username and password. Sign in to authorize this desktop app.',
+      authNeedsPassword: 'Ари ашлюз ахархәаҩы ихьӡи ажәамаӡи ахархәоит. Ари адасктоптә аппликациа азиншьҭразы шәҭала.',
       tokenTitle: 'Сессиа токен',
       tokenDesc: 'REST ана WebSocket анапхьашәа аиҳьабы ахъап сессиа токен. Ҭыԥ токен кӏа зыҭ иткӏа.',
       savedToken: 'Ҭыԥ',
@@ -2490,55 +2490,55 @@ export const ab = defineLocale({
           title: 'Иахьыцәажәоит аданны аданны'
         },
         'rename-across': {
-          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
-          title: 'Rename across the codebase'
+          body: '[астаҳы ацәажәра] [ацәажәра ацәажәра] рҿыцәыцәажәра, атестқәа, адокументация дҿыцәыцәажәра. Аизменить ахыцәажәра ахыцәажәра.',
+          title: 'Код ахыцәажәра'
         },
         'extract-function': {
-          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
-          title: 'Extract a function'
+          body: '[блок] ацәажәра ацәажәра, атестқәа рҿы. Аиашара аиашара аиашара.',
+          title: 'Функциа ацәажәра'
         },
         'migrate-api': {
-          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
-          title: 'Migrate to the new API'
+          body: '[call site] [new API] рҿы аиашара. Аиашара аиашара аиашара.',
+          title: 'Ацәажәра аиашара'
         },
         'update-deps': {
-          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
-          title: 'Update dependencies'
+          body: '[dependency] ацәажәра аиашара, атестқәа аиашара, аиашара аиашара.',
+          title: 'Зависимости аиашара'
         },
         'format-pass': {
-          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
-          title: 'Formatter-only pass'
+          body: '[path] рҿы форматтер аиашара, аиашара аиашара.',
+          title: 'Форматтер аиашара'
         },
         'tour-codebase': {
-          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
-          title: 'Tour the codebase'
+          body: 'Код аиашара: ахыцәажәра ахыцәажәра, аиашара аиашара, аиашара аиашара.',
+          title: 'Апкъыпщ кодовой базы'
         },
         'teach-concept': {
-          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
-          title: 'Teach me the concept'
+          body: 'Научи меня [concept], начиная с того, что я уже знаю о [related thing], с одним разобранным примером и одним подводным камнем.',
+          title: 'Научи меня этой теме'
         },
         'trace-dataflow': {
-          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
-          title: 'Trace the data flow'
+          body: 'Проследи [value] от того, где он входит в систему, до того, где он хранится и отображается. Назови каждый переход по файлу и функции.',
+          title: 'Проследи поток данных'
         },
         'quiz-me': {
-          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
-          title: 'Quiz me'
+          body: 'Проверь меня по [topic] пятью вопросами, которые становятся сложнее, а затем объясни те, на которые я не ответил.',
+          title: 'Проверь меня вопросами'
         },
         'reading-list': {
-          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
-          title: 'Curate a reading list'
+          body: 'Дай мне короткий список литературы по [topic]: сначала первоисточники, а по каждому — на какой вопрос он отвечает и на какой нет.',
+          title: 'Составь список литературы'
         },
         'profile-hotpath': {
-          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
-          title: 'Profile the hot path'
+          body: 'Профилируй [path or function] и назови три главные затраты с числами. Ничего не меняй, пока измерение не будет повторено.',
+          title: 'Профилируй горячий путь'
         },
         'reduce-tokens': {
-          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
-          title: 'Reduce token cost'
+          body: 'Сократи расход токенов на [prompt or request] вдвое, не потеряв части, которые меняют ответ. Покажи, как было и как стало.',
+          title: 'Кәаԥш токен аҭыԥ'
         },
         'cache-plan': {
-          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
+          body: 'Проект [call] кэш: ключ, инвалидация, устаревание хару зы и тест, зытеизаахуа устаревший чтение зыхьаӡ ира зиӡ.',
           title: 'Кэш-ды қосу'
         },
         'query-tuning': {
@@ -2590,24 +2590,24 @@ export const ab = defineLocale({
           title: 'Қайтару жоспары'
         },
         'debug-repro': {
-          body: 'Build the smallest reproduction of [bug] and show it failing. No fix before the repro is reliable.',
-          title: 'Build a reproduction'
+          body: 'Создай [bug] ицҳауеит ыҟоуп репродукция и покажи, зытеизаахуа зыфэгъу. Ремонт ира зиӡ, пока репродукция ишъхьэкӏа зегьыпш.',
+          title: 'Создай репродукция'
         },
         'read-stacktrace': {
-          body: 'Read this stack trace, name the first frame that belongs to us, and say what state the code was in at that point.',
-          title: 'Read the stack trace'
+          body: 'Прочти стек трассе, назови первый кадр, зытеи зыбла ира зыпыт, и скажи, зытеи код зыхэыпш уаҩ.',
+          title: 'Прочти стек трассе'
         },
         'flaky-test': {
-          body: 'Find out why [test] is flaky: is it timing, shared state or the environment? Report the evidence, then fix the cause.',
-          title: 'Tame a flaky test'
+          body: 'Выясни, зытеи [test] хаоса ира зыпыт: тайминг и, общий уаҩ и, среда и? Сообщи доказательства, затем исправь причину.',
+          title: 'Укроти хаоса тест'
         },
         'env-diff': {
-          body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
-          title: 'Compare environments'
+          body: 'Сравни среда, зытеи [thing] ихагъу, с зытеи зыфэгъу: версии, пути, переменные среды, права.',
+          title: 'Сравни среды'
         },
         'recover-state': {
-          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
-          title: 'Recover a broken state'
+          body: 'Этот уаҩ сломан: [symptom]. Определи, зытеи еще цел, сделай резервную копию, затем исправляй по одному проверяемому шагу.',
+          title: 'Восстанови сломанный уаҩ'
         }
       }
     }

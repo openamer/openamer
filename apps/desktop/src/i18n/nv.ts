@@ -2157,7 +2157,7 @@ export const nv = defineLocale({
         },
         'format-pass': {
           body: 'Run formatter [path] commit, tʼáá ákótʼééʼ.',
-          title: 'Formatter-only pass'
+          title: 'Tʼáá ádíníłʼį́į́h tʼéiyá naʼałkaah'
         },
         'tour-codebase': {
           body: 'Codebase tʼáá ákótʼééʼ: 5 files, tʼáá ákótʼééʼ, tʼáá ákótʼééʼ.',
@@ -2173,7 +2173,7 @@ export const nv = defineLocale({
         },
         'quiz-me': {
           body: 'Quiz me [topic] 5 questions, tʼáá ákótʼééʼ.',
-          title: 'Quiz me'
+          title: 'Shí naʼídíníłkid'
         },
         'reading-list': {
           body: 'Reading list [topic]: tʼáá ákótʼééʼ, tʼáá ákótʼééʼ.',
@@ -2192,47 +2192,47 @@ export const nv = defineLocale({
           title: 'Cache bee ályaa'
         },
         'query-tuning': {
-          body: 'Make [query] faster and show the plan before and after. If the plan does not change, say so and stop.',
-          title: 'Tune the query'
+          body: '[query] tʼáá áko hólǫ́ǫ́ʼ chʼééh kʼad tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ. Tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ.',
+          title: 'Naʼídíkid bee ádíníłʼį́į́h'
         },
         'bundle-size': {
-          body: 'Explain what made [bundle] grow by [size] and remove it without changing behaviour. Prove the size difference.',
-          title: 'Shrink the bundle'
+          body: 'Haneʼą́ą́ʼ [bundle] [size] tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ. Tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ.',
+          title: 'Ałʼąą ádaʼalyaaʼii áłtsʼíísígo ádíníłʼį́į́h'
         },
         'set-tone': {
-          body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
-          title: 'Set the tone'
+          body: 'Tʼáá áko hólǫ́ǫ́ʼ [tone, e.g. blunt and short]. Code tʼáá áko hólǫ́ǫ́ʼ English.',
+          title: 'Haneʼ bee ádíníłʼį́į́h'
         },
         'set-format': {
-          body: 'Answer with the result first, then at most three supporting lines. No preamble, no summary at the end.',
-          title: 'Set the answer format'
+          body: 'Tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ. Tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ.',
+          title: 'Binaʼ ádaʼalyaii bee ádíníłʼį́į́h'
         },
         'define-boundaries': {
-          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
-          title: 'Define do and do not'
+          body: 'Tʼáá áko hólǫ́ǫ́ʼ [do this], tʼáá áko hólǫ́ǫ́ʼ [do that]. Tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ.',
+          title: 'Do éí tʼáá áko'
         },
         'remember-context': {
-          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
-          title: 'Remember this context'
+          body: 'Tʼáá áko hólǫ́ǫ́ʼ [fact]. Tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ.',
+          title: 'Hózhóą́ą́ą́ nihínííłtah'
         },
         'explain-my-style': {
-          body: 'Read my last messages and describe my working style in five points, then tell me what you should change to fit it.',
-          title: 'Read my style'
+          body: 'Tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ.',
+          title: 'Níyááł tʼáá áko'
         },
         'release-checklist': {
-          body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
-          title: 'Release checklist'
+          body: 'Tʼáá áko hólǫ́ǫ́ʼ [version]: tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ.',
+          title: 'Yóóʼaʼníłʼį́į́h baa naʼídíkid'
         },
         'migration-plan': {
-          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
-          title: 'Migration plan'
+          body: 'Tʼáá áko hólǫ́ǫ́ʼ [change]: tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ.',
+          title: 'Ałnááʼ nilį́į́h bee hazʼą́'
         },
         'test-plan': {
-          body: 'Write the test plan for [feature]: the cases that matter, one test each, and which one you would write first.',
-          title: 'Test plan'
+          body: 'Tʼáá áko hólǫ́ǫ́ʼ [feature]: tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ.',
+          title: 'Ałkʼidíʼníłtą́ bee hazʼą́'
         },
         'risk-register': {
-          body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
+          body: 'Tʼáá áko hólǫ́ǫ́ʼ [plan] tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ.',
           title: 'Nahodzid bee akʼeʼalchí'
         },
         'rollback-plan': {

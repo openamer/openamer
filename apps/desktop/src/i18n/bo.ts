@@ -2320,7 +2320,7 @@ ${mode} ཡི་སོར་བཞག་རྒྱུན་འཁྱོངས་
           title: 'རྩ་བ་དང་རྟགས་མཚན་ခွဲབྭ་'
         },
         'measure-claim': {
-          body: 'My claim is [claim]. Define the exact measurement that would prove or disprove it, then run it and report the number.',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'བརྗོད་པ་ཞིག་ pengukuranལ་སྒྱུར་བྭ་'
         },
         'clarify-scope': {

@@ -2317,7 +2317,7 @@ ${mode} نىڭ ئاسىلىش تېمىنى ساقلاش ئۈچۈن بوش قال
           title: 'قۇرۇشتىن بۇرۇن ئېنىقلىتىش'
         },
         'challenge-assumptions': {
-          body: 'بۇ رە পৰىنىڭ [area] ھەققىدە قىلغان ھەر بىر پائىزىنى تىزملىڭ. قايسىلارى تەسدىقلانغان ۋە قايسىلارى تخمىن ئىكەنلىكىنى بەلگىلەڭ.',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'ياشىرىلغان پائىزىلارنى ئاشكارىيڭ'
         },
         'whats-missing': {
@@ -2330,14 +2330,14 @@ ${mode} نىڭ ئاسىلىش تېمىنى ساقلاش ئۈچۈن بوش قال
         },
         'second-opinion': {
           body: '[plan or code] نىڭ شىككىلىنىش رەويىيدىكى سەرىيىچىسى بولۇڭ. سىزنىڭ پىكىرىڭىزچە قايسى يەردە بىرىنچى بولۇپ بۇزۇلۇش مۇمكىن ۋە بۇنىڭ ئەڭ ئارزانقا ساقىناش چارىسى نېمە?',
-          title: 'Get a second opinion'
+          title: 'يەنە بىر پىكىر ئېلىڭ'
         },
         'plan-my-day': {
-          body: 'بۇ پڕۆيىكتىكى ئېчыق ئىشلەرنى تەسىرىگە قاراپ تىزملىڭ ۋە بۈگۈن قىلىدىغان ئۈچتا خىل ئىشنى سەۋەبى بىلەن تاللاڭ.',
-          title: 'كۈنۈم نى رە পৰىلاڭ'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Recover a broken state'
         },
         'summarize-thread': {
-          body: 'بۇ سۆھبەتنى خۇلاسەلاڭ: قىلىنغان قرارلار، ئېчыق سوئاللار ۋە كېيىنكى قادەملەر. 150 سۆزدىن ئاشماسىن.',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'بۇ زەنجىرنى خۇلاسەلاڭ'
         },
         'draft-reply': {
@@ -2358,7 +2358,7 @@ ${mode} نىڭ ئاسىلىش تېمىنى ساقلاش ئۈچۈن بوش قال
         },
         'find-open-todos': {
           body: 'بۇ پڕۆيىكتىدىن TODO, FIXME ۋە يېرىمچە تاماملانغان كود يوللىرىنى ئىزدىڭ، كېيىن ئۇلارنى توختىتالمىسا كېيىن كېيىنكە كەيىنكە خەتەرلىكلىكىگە قاراپ رەتتەلاڭ.',
-          title: 'ئېчыق ئۇچلارنى تېپىڭ'
+          title: 'Recover a broken state'
         },
         'recap-session': {
           body: '[topic] ھەققىدىكى ئاخىرقى سېسىيىنى خۇلاسەلاڭ: دىسكتا نېمىلەر ئۆزگەرگەن، نېمىلەر پەقەت دഎيلىگەن ۋە نېمىلەر ھەلى دليل تەلەپ قىلىدۇ.',
@@ -2417,59 +2417,59 @@ ${mode} نىڭ ئاسىلىش تېمىنى ساقلاش ئۈچۈن بوش قال
           title: 'سىناق مەلۇماتلىرىنى ياراتىش'
         },
         'rename-across': {
-          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
-          title: 'Rename across the codebase'
+          body: '[ئەسكى نومەن]نى [يېڭى نومەن]گە ھەر يەردە، شۇندىغچە تېستلار، ھۆججەتلەر ۋە كونپىگوراسىيىدە ئالماشتۇرۇڭ. تahrىرلەپ باشلاشتىن ئالدىن تىزىملىنىشنى كۆرسەتڭ.',
+          title: 'كود بازاسىدا نومەننى ئالماشتۇرۇڭ'
         },
         'extract-function': {
-          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
-          title: 'Extract a function'
+          body: '[block] نى سىناق بىلەن بىرگە ئاتالغان فۇنكسىيەگە ئايرىڭ. ھەرىكىتىنى ئوخشاش ساقلاڭ ۋە ئىسمنىڭ نېمە ئۈچۈن ماس كېلىدىغانلىقىنى ئېيتىڭ.',
+          title: 'فۇنكسىيىنى ئايرىڭ'
         },
         'migrate-api': {
-          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
-          title: 'Migrate to the new API'
+          body: '[چاقىرىش ئورنى]نى [يېڭى API]گە كۆچۈرۈڭ. ھەر بىر خۇسۇسىيىتنىڭ پەرقىنى تىزىملىكە قىلىڭ ۋە ھەر بىرىنى تېست بىلەن قاپلاڭ.',
+          title: 'يېڭى APIگە كۆچۈرۈڭ'
         },
         'update-deps': {
-          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
-          title: 'Update dependencies'
+          body: '[تاسىپىيىيىت]نى ئەڭ يېڭى ماس كېلگەن wersىيىگە يېڭىلاڭ، تەكسۈرۈشلەرنى ئىشلىتىڭ ۋە نېمىلەر بۇزۇلغانلىقىنى ۋە ئۇنىتۇش ئۈچۈن قېلىنغان ئالماشتۇرۇشلارنى خەۋەر قىلىڭ.',
+          title: 'تاسىپىيىيىتلەرنى يېڭىلاڭ'
         },
         'format-pass': {
-          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
-          title: 'Formatter-only pass'
+          body: '[يول]دا فورماتتۇرغۇچىنى ئالدىن ئايرىلما كۆمىت (commit) سۈپىتتە ئىشلىتىڭ، تاكى كېيىنكى ھەقىقىي ئالماشتۇرۇش ئوقۇشقا ئاسان بولسۇن. بۇنىڭ پەقەت فورماتتۇرۇش ئىكەنلىكىنى ئىسپاتلاڭ.',
+          title: 'پەقەت فورماتتۇرۇش باسقۇچى'
         },
         'tour-codebase': {
-          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
-          title: 'Tour the codebase'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'كود بازاسىنى كۆزەتڭ'
         },
         'teach-concept': {
-          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
-          title: 'Teach me the concept'
+          body: 'مەڭگە [تۇشۇنچى]نى ئۆگەتڭ، بۇنى [بىيىيىتلىك نەرسە] ھەققىدە بىلگەنلەرىمدىن باشلاڭ، بىرتا ئىشلىپ چىقىلغان مىسال ۋە بىرتا خەتانىڭ ئالدىدا ئۆگەتڭ.',
+          title: 'تۇشۇنچىنى ئۆگەتڭ'
         },
         'trace-dataflow': {
-          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
-          title: 'Trace the data flow'
+          body: '[قىيمەت]نىڭ سىستېمىگە كىرگەن ئورنىدىن باشلاپ، ساقلانغان ۋە كۆرسەتىلغان ئورنىقىچە ئىزىنى تەكشۈرۈڭ. ھەر بىر ئۆتۈش نۇقتىسىنى فایل ۋە فۇنكسىيىيىت بىلەن ئاتلاڭ.',
+          title: 'Recover a broken state'
         },
         'quiz-me': {
-          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
-          title: 'Quiz me'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'مەڭنى سىناڭ'
         },
         'reading-list': {
-          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
-          title: 'Curate a reading list'
+          body: 'مەڭگە [مەۋزۇ] ھەققىدە قىسقا ئوقۇش تىزىملىكىنى بېرىڭ: ئالدىن ئاساسلىق مەنبەلەرنى، ھەر بىرىنىڭ نېمەگە جاۋاب بېرگەنلىكىنى ۋە نېمەگە جاۋاب بېرمىگەنلىكىنى كۆرسەتڭ.',
+          title: 'ئوقۇش تىزىملىكىنى تەرتىپلەڭ'
         },
         'profile-hotpath': {
-          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
-          title: 'Profile the hot path'
+          body: '[يول ياكى فۇنكسىيىيىت]نى پڕۆفىللەڭ (profile) ۋە ئەڭ كۆپ ۋاقىت/رېسۇرسس تېگىدىغان ئۈچ نۇقتىنى سانلار بىلەن ئاتلاڭ. Ўلچەش تەكرارلانىپ تەكشۈرۈلمەگىچە ھېچ نەرسىنى ئالماشتۇرماڭ.',
+          title: 'ئىسسىق يولنى پڕۆفىللەڭ'
         },
         'reduce-tokens': {
-          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
-          title: 'Reduce token cost'
+          body: '[پڕۆمپت ياكى سوراغ]نىڭ توكېن (token) تېگىدىغان چىغىملىرىنى، جاۋابنى ئۆزگәرتىدىغان قىسملارنى يوقىتمىسلىك، يېرىمىغا تۆۋۈشۈرۈڭ. ئالدىنقى ۋە كېيىنكى ھالەتنى كۆرسەتڭ.',
+          title: 'توكېن چىغىملىرىنى تۆۋۈشۈرۈڭ'
         },
         'cache-plan': {
-          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
+          body: '[call] ئۈچۈن كېشنى لايىھەلەڭ: ئاچقۇچ، ئىناۋەتسىزلىنىش، كونىرىش خەۋپى ۋە كونىراپ قالغان ئوقۇشنىڭ يۈز بېرەلمەيدىغانلىقىنى ئىسپاتلايدىغان سىناق.',
           title: 'كەش قوشۇش'
         },
         'query-tuning': {
-          body: 'Make [query] faster and show the plan before and after. If the plan does not change, say so and stop.',
+          body: '[سوراغ]نى تېزلاڭ ۋە ئالدىنقى ۋە كېيىنكى رەئىيىتلىك پلاننى كۆرسەتڭ. ئەگەر پلان ئۆزگәرمەسە، شۇنى ئاچىقلاڭ ۋە توختىڭ.',
           title: 'سۇراؤنى تەڭشەش'
         },
         'bundle-size': {
@@ -2478,11 +2478,11 @@ ${mode} نىڭ ئاسىلىش تېمىنى ساقلاش ئۈچۈن بوش قال
         },
         'set-tone': {
           body: 'مۇندىن كېيىن [tone, مەسىلەن: قىسقا ۋە ئېچىق] ئۇسلوبىدا جاۋاب بېرىڭ. كود ۋە كۆمىتلەرنى ئىنگلىز تىلىدا ساقلاڭ.',
-          title: 'Set the tone'
+          title: 'ئاھاڭنى بەلگىلەڭ'
         },
         'set-format': {
           body: 'ئەۋۋەل نىجاتىنى، كېيىن ئەڭ كۆپ ئۈچ سەتەر قوللاپ بەرگۈچى سۆز بېرىڭ. كىرىش سۆز ۋە خۇلاسە قىلمىڭ.',
-          title: 'Set the answer format'
+          title: 'جاۋاب فورماتىنى بەلگىلەڭ'
         },
         'define-boundaries': {
           body: 'بۇ پڕۆيېكت ئۈچۈن بۇ قايدىلەرنى ئەسلىمەڭ: ھەمىشە [مۇنى قىلىڭ], ھېچقانداق ۋاقىت [مۇنى قىلماڭ]. يەنە سورايدىغانسىز، شۇلارنى قوللىڭ.',
@@ -2517,11 +2517,11 @@ ${mode} نىڭ ئاسىلىش تېمىنى ساقلاش ئۈچۈن بوش قال
           title: 'ئارتىغا قايتۇش رەپى'
         },
         'debug-repro': {
-          body: '[bug] نىڭ ئەڭ كىچىك تى끌ىنىشىنى تەييارلاڭ ۋە خاتالىقىنى كۆرسەتڭ. تى끌ىنىش ئىشەنچلۇك بولماسە، ھېچقانداق ھەل قىلىش يولىنى قوللىماڭ.',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'تى끌ىنىشنى تەييارلاش'
         },
         'read-stacktrace': {
-          body: 'Read this stack trace, name the first frame that belongs to us, and say what state the code was in at that point.',
+          body: 'بۇ ستېك ئىزىنى ئوقۇڭ، بىزگە تەۋە بولغان بىرىنچى رامكىنىڭ ئىسمىنى ئېيتىڭ ۋە شۇ پەيتتە كودنىڭ قانداق ھالەتتە ئىكەنلىكىنى ئېيتىڭ.',
           title: 'ستەك تىزىملىنىشنى ئوقۇش'
         },
         'flaky-test': {
