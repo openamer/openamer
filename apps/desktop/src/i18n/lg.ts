@@ -2286,31 +2286,31 @@ Leka nga njeru okusiga ya butongole ${mode}.`,
       },
       prompts: {
         'compare-ai-vs-manual': {
-          body: 'Compare AI-assisted analysis with manual analysis for [purpose]: strengths, blind spots, and which method wins for which case.',
-          title: 'Compare AI with manual analysis'
+          body: "Geraageranya okwekenneenya okukozesebwa AI n'okwekenneenya okw'omukono ku [purpose]: obusobozi, ebifo ebikkutirwa, n'engeri ki esinga mu mbeera ki.",
+          title: "Geraageranya AI n'okwekenneenya okw'omukono"
         },
         'compare-options': {
-          body: 'List pros and cons of [Option A] and [Option B] for [project] against the same criteria, then recommend one with the reason.',
-          title: 'Weigh options A and B'
+          body: "Teeka ku lukalala ebirungi n'ebibi bya [Option A] ne [Option B] ku [project] ku bipimo kye kimu, oluvannyuma laga kimu n'ensonga.",
+          title: 'Pima ebirondobwa A ne B'
         },
         'compare-history': {
-          body: 'Compare how [projects or approaches] performed over [time range] and extract the lessons that still apply.',
-          title: 'Compare past performance'
+          body: 'Geraageranya engeri [projects or approaches] gye zaakolamu mu [time range] era oggyeemu ebisomo ebikyali mu nkola.',
+          title: 'Geraageranya engeri gye byakolamu emabega'
         },
         'summarize-differences': {
-          body: 'Summarize the key differences between [tool 1] and [tool 2] for [use case] in a table: capability, cost, effort, risk.',
-          title: 'Summarize tool differences'
+          body: "Nnyonnyola mu bumpi enjawulo ezikulu wakati wa [tool 1] ne [tool 2] ku [use case] mu tebbulo: obusobozi, ssente, amaanyi, n'obulabe.",
+          title: "Nnyonnyola mu bumpi enjawulo z'ebikozesebwa"
         },
         'root-cause': {
-          body: 'Analyze [symptom] and separate root cause from side effect. For each hypothesis name the check that would falsify it.',
-          title: 'Separate cause from symptom'
+          body: "Kenneenya [symptom] era wawule ensibuko y'ekizibu n'ebivaamu ebitagendereddwa. Ku buli ndowooza, teeka okukebera okunaakikakasa nti si kituufu.",
+          title: 'Wawula ensibuko ku kabonero'
         },
         'measure-claim': {
-          body: 'My claim is [claim]. Define the exact measurement that would prove or disprove it, then run it and report the number.',
-          title: 'Turn a claim into a measurement'
+          body: 'Okwogera kwange kwe kuno: [claim]. Nnyonnyola ekipimo ekituufu ekyandikakasizza oba ekyandikikyoleka nti si kituufu, oluvannyuma kikole era otegeeze omuwendo.',
+          title: 'Fuula okwogera kibe kipimo'
         },
         'clarify-scope': {
-          body: 'Before you implement [task], ask me the five questions whose answers would most change the design.',
+          body: 'Nga tonnatandika [task], mbuuza ebibuuzo ttaano ebiryasinga okukyusa enteekateeka.',
           title: 'Nnyonnyola nga tonyaakuzimba'
         },
         'challenge-assumptions': {

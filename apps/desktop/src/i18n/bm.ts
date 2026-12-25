@@ -2467,28 +2467,28 @@ I k'a kura n'i b'a fɛ k'a sigi ${mode} default na.`,
           title: 'Remember this context'
         },
         'explain-my-style': {
-          body: 'Read my last messages and describe my working style in five points, then tell me what you should change to fit it.',
-          title: 'Read my style'
+          body: 'Kalan n ka mensaji labanw, ka n ka baarakɛcogo ɲɛfɔ ni kɔnɔmɔgɔ duuru ye, o kɔ, ka fɔ n ye i ka mun falen walisa a ka bɛn a ma.',
+          title: 'Kalan n ka baarakɛcogo.'
         },
         'release-checklist': {
-          body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
-          title: 'Release checklist'
+          body: 'Sɛbɛn bɔli sɛgɛsɛgɛli lisiti [version] ye: mun bɛ sɛgɛsɛgɛ, mun bɛ bɔ, mun bɛ jira, ani seginkɔli daminɛ.',
+          title: 'Bɔli sɛgɛsɛgɛli lisiti'
         },
         'migration-plan': {
-          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
-          title: 'Migration plan'
+          body: 'Sɛbɛn migirasiyɔn ɲɛna [change] ye: taabolo ɲɔgɔn kɔ, mun bɛ kɛ siɲɛ fila la ka kisi, ani cogo min na i bɛ kɔnɔmɔgɔ sɛgɛsɛgɛ.',
+          title: 'Migirasiyɔn ɲɛna'
         },
         'test-plan': {
-          body: 'Write the test plan for [feature]: the cases that matter, one test each, and which one you would write first.',
-          title: 'Test plan'
+          body: 'Sɛbɛn sɛgɛsɛgɛli ɲɛna [feature] ye: kɛsɛw minnu nafa bɛ, sɛgɛsɛgɛli kelen kelen, ani min na i bɛ sɛbɛn fɔlɔ.',
+          title: 'Sɛgɛsɛgɛli ɲɛna'
         },
         'risk-register': {
-          body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
-          title: 'Risk register'
+          body: 'Lisiti faratiw [plan] la: a bɛ se ka kɛ cogo, a nɔgɔndili, ani jira fɔlɔ min sɔngɔ ka dɔgɔ kosɛbɛ, bɛɛ ye.',
+          title: 'Faratiw sɛbɛn'
         },
         'rollback-plan': {
-          body: 'Write the rollback plan for [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
-          title: 'Rollback plan'
+          body: 'Sɛbɛn seginkɔli ɲɛna [change] ye: seginkɔli taabolo tigitigi, data mun bɛ kan ka mara, ani cogo min na i bɛ jira seginkɔli baara kɛla.',
+          title: 'Seginkɔli ɲɛna'
         },
         'debug-repro': {
           body: 'Kɛ [bug] minnu ka kuman kuman kɛ, ani sumunu ko a tɛ kɛ. Tɛ kɛnɛya kɛ sisan k’a sɔrɔ ko repro in ka bɛn.',
@@ -2504,7 +2504,7 @@ I k'a kura n'i b'a fɛ k'a sigi ${mode} default na.`,
         },
         'env-diff': {
           body: 'Compare environment min na [thing] bɛ kɛ, ani environment min na a tɛ kɛ: versions, paths, env vars, permissions.',
-          title: 'Compare environments'
+          title: 'Sɛgɛnsiyɔnw ɲɔgɔn sɛgɛ'
         },
         'recover-state': {
           body: 'State in bɛ kɛnɛya tɛ: [symptom]. A sɔrɔ mun na ka bɛn, a kɛ backup, ani k’a kɛnɛya dɔrɔn dɔrɔn.',

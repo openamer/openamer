@@ -2363,7 +2363,7 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
           title: 'Recap the last session'
         },
         'catch-up-changes': {
-          body: 'Show me what changed in this repo since [date or commit] and separate behaviour changes from refactors and formatting.',
+          body: 'Nyonyora thingarĩa cĩrĩ ũrĩ wa code ũrĩ wa mbere [date or commit], kĩ rũgana mĩrĩra wa kĩrĩa, mĩrĩra wa code, na mĩrĩra wa mũrĩ.',
           title: 'Kĩrĩra kĩa maũndũ marĩa mahindũka'
         },
         'restore-context': {
@@ -2515,24 +2515,24 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
           title: 'Mpango wa kurejesha'
         },
         'debug-repro': {
-          body: 'Build the smallest reproduction of [bug] and show it failing. No fix before the repro is reliable.',
-          title: 'Build a reproduction'
+          body: 'Ũkenga mũrĩ wa bug ũrĩ wa mũrĩ, ũnyonyora akĩrĩa. Ūtũ kĩrĩa mũrĩ wa bug ũrĩ wa mũrĩ.',
+          title: 'Ũkenga mũrĩ wa bug'
         },
         'read-stacktrace': {
-          body: 'Read this stack trace, name the first frame that belongs to us, and say what state the code was in at that point.',
-          title: 'Read the stack trace'
+          body: 'Soma stack trace ũyu, amba frame ya mũrĩ wa mbere ĩtũ wa gĩcĩ, kĩ uba mũrĩ wa code ũrĩ wa gĩcĩ.',
+          title: 'Soma stack trace'
         },
         'flaky-test': {
-          body: 'Find out why [test] is flaky: is it timing, shared state or the environment? Report the evidence, then fix the cause.',
-          title: 'Tame a flaky test'
+          body: 'Chĩrĩ kĩrĩa [test] ĩrĩ na mũrĩ: nĩ kĩrĩa wa thogora, nĩ mũrĩ wa kĩrĩa, nĩ kĩrĩa wa environment? Rũnga evidence, kĩrĩa kĩrĩa.',
+          title: 'Taminga test ya mũrĩ'
         },
         'env-diff': {
-          body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
-          title: 'Compare environments'
+          body: 'Rũgana environment ĩrĩ [thing] ĩrĩ na kĩrĩa na environment ĩrĩ ĩrĩ na kĩrĩa: versions, paths, env vars, permissions.',
+          title: 'Mũrĩ ũyu ũrĩ na mũrĩ: [symptom]. Chĩrĩ kĩrĩa ĩrĩ na kĩrĩa, rũkũa, kĩrĩa mũrĩ na mũrĩ.'
         },
         'recover-state': {
-          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
-          title: 'Recover a broken state'
+          body: 'Recovera mũrĩ ũrĩ na mũrĩ',
+          title: 'Rũgana environments'
         }
       }
     }

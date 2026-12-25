@@ -1818,7 +1818,7 @@ export const kr = defineLocale({
         ask: 'Unyu',
         assist: 'Madaki',
         followUp: 'Unyu-u-kunda',
-        code: 'Code',
+        code: 'Kod',
         create: 'Yanda',
         edit: 'Yandawa',
         learn: 'Koyao',
@@ -1833,28 +1833,28 @@ export const kr = defineLocale({
           title: 'Yandao AI kunda manual analysis'
         },
         'compare-options': {
-          body: 'List pros and cons of [Option A] and [Option B] for [project] against the same criteria, then recommend one with the reason.',
+          body: "Jiyu fa'idai da mummuna na [Option A] da [Option B] na [project] a cikin irin ka'idodin, sannan bada shawara daya tare da dalili.",
           title: 'Yandao options A and B'
         },
         'compare-history': {
-          body: 'Compare how [projects or approaches] performed over [time range] and extract the lessons that still apply.',
+          body: 'Kwatanta yadda [projects or approaches] suka yi a cikin [time range] kuma fitar da darussan da har yanzu ke aiki.',
           title: 'Yandao past performance'
         },
         'summarize-differences': {
-          body: 'Summarize the key differences between [tool 1] and [tool 2] for [use case] in a table: capability, cost, effort, risk.',
-          title: 'Summarize tool differences'
+          body: 'Taƙaita bambance-bambancen [tool 1] da [tool 2] don [use case] a tebur: ikon, kuɗi, ƙoƙari, haɗari.',
+          title: 'Taƙaita bambance-bambancen kayan aiki'
         },
         'root-cause': {
-          body: 'Analyze [symptom] and separate root cause from side effect. For each hypothesis name the check that would falsify it.',
+          body: 'Bincika [symptom] kuma raba tushen matsala daga tasirin gefe. Don kowanne shakku, ambaci gwajin da zai karya shi.',
           title: 'Yandao cause kunda symptom'
         },
         'measure-claim': {
-          body: 'My claim is [claim]. Define the exact measurement that would prove or disprove it, then run it and report the number.',
-          title: 'Turn a claim into a measurement'
+          body: "Ƙididdigar ta [claim]. Ɗefine ma'auni da zai tabbatar ko ya musanta, sannan gudanar da shi da bayar da lamba.",
+          title: "Canza ƙididdigar zuwa ma'auni"
         },
         'clarify-scope': {
-          body: 'Before you implement [task], ask me the five questions whose answers would most change the design.',
-          title: 'Clarify before building'
+          body: 'Kafin aiwatar da [task], tambaye ni tambayoyi biyar da amsoshinsu za su fi canza zane.',
+          title: 'Bayyana kafin gini'
         },
         'challenge-assumptions': {
           body: 'Kure kwayen kwayen nani plan nni kure [area]. Kure nani kwayen nani kure kwayen, nani kwayen nani kwayen.',
@@ -1890,15 +1890,15 @@ export const kr = defineLocale({
         },
         'meeting-notes': {
           body: 'Kure notes nni action items nani owner nani next step, nani kure nani undecided.',
-          title: 'Notes into actions'
+          title: 'Lura zuwa ayyuka'
         },
         'resume-work': {
           body: 'Read current state nani project nni nani kure where we stopped, nani kure verified, nani single next step.',
-          title: 'Resume where we stopped'
+          title: 'Ci gaba daga inda muka tsaya'
         },
         'find-open-todos': {
           body: 'Search project nni for TODO, FIXME nani half-finished code paths, nani rank them by risk.',
-          title: 'Find open ends'
+          title: 'Nemo ƙarewar buɗe'
         },
         'recap-session': {
           body: 'Recap last session nani [topic]: nani kure changed on disk, nani kure claimed, nani nani kure proof.',
@@ -1957,55 +1957,55 @@ export const kr = defineLocale({
           title: 'Haɗa bayanai'
         },
         'rename-across': {
-          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
-          title: 'Rename across the codebase'
+          body: "Canja [old name] zuwa [new name] a ko'ina inda ake amfani da shi, ciki har da gwaje-gwaje, takardu da saituna. Nuna jerin kafin gyara.",
+          title: 'Canja a dukkanin lambar'
         },
         'extract-function': {
-          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
-          title: 'Extract a function'
+          body: 'Fitar da [block] zuwa aikin da aka ba da suna tare da gwaji. Ci gaba da halayen daidai kuma bayyana dalilin sunan.',
+          title: 'Fitar da aiki'
         },
         'migrate-api': {
-          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
-          title: 'Migrate to the new API'
+          body: 'Matsar da [call site] zuwa [new API]. Jera bambanci na halayya kuma rufe kowannensu da gwaji.',
+          title: 'Matsar zuwa sabon API'
         },
         'update-deps': {
-          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
-          title: 'Update dependencies'
+          body: 'Sabunta [dependency] zuwa sabon sigar da ta dace, gudanar da gwaje-gwaje, kuma bayar da abin da ya lalace tare da bambanci da ya gyara.',
+          title: 'Sabunta dogaro'
         },
         'format-pass': {
-          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
-          title: 'Formatter-only pass'
+          body: 'Gudanar da mai tsara a [path] a matsayin canji daban don canji na gaba ya zama mai karantawa. Nuna cewa bambanci ne kawai na tsara.',
+          title: 'Gudanar da mai tsara kawai'
         },
         'tour-codebase': {
-          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
-          title: 'Tour the codebase'
+          body: 'Bada mini zagaye na karanta wannan lambar: fayilolin biyar da suka fi bayyana, a tsari daidai, tare da jimla guda ɗaya kowanne.',
+          title: 'Gudun kod baz'
         },
         'teach-concept': {
-          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
-          title: 'Teach me the concept'
+          body: 'Koyar da ni [concept] daga abin da na sani game da [related thing], tare da misali da fashi',
+          title: "Koyar da ni ma'ana"
         },
         'trace-dataflow': {
-          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
-          title: 'Trace the data flow'
+          body: 'Bin [value] daga shiga tsari zuwa ajiye da fitar. Saka kowanne mataki ta fayil da aiki',
+          title: 'Bin tura bayanai'
         },
         'quiz-me': {
-          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
-          title: 'Quiz me'
+          body: 'Tambayi ni game da [topic] da tambayoyi biyar masu tsanani, sannan fadi waɗanda ban gane ba',
+          title: 'Tambayi ni'
         },
         'reading-list': {
-          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
-          title: 'Curate a reading list'
+          body: 'Bada jerin karatu mai gajeren kan [topic]: asalin tushe farko, abin da yake amsa da abin da ba ya amsa',
+          title: 'Kirkiri jerin karatu'
         },
         'profile-hotpath': {
-          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
-          title: 'Profile the hot path'
+          body: 'Bincika [path or function] da saka uku na sama da lambobi. Ba canza komai har sai an maimaita auna',
+          title: 'Bincika hanyar zafi'
         },
         'reduce-tokens': {
-          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
-          title: 'Reduce token cost'
+          body: 'Raba kudin token na [prompt or request] da rabi ba tare da rasa bangarorin da ke canza amsa ba. Nuna kafin da bayan',
+          title: 'Rage kudin token'
         },
         'cache-plan': {
-          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
+          body: 'Zayyana cache na [call]: maɓalli, karya, hadari, da gwaji da ke tabbatar da ba zai faru ba',
           title: 'Kure cache'
         },
         'query-tuning': {
@@ -2038,23 +2038,23 @@ export const kr = defineLocale({
         },
         'release-checklist': {
           body: 'Kure release checklist [version]: verified, ships, announced, rollback trigger.',
-          title: 'Release checklist'
+          title: 'Jerin binciken sakin'
         },
         'migration-plan': {
           body: 'Kure migration plan [change]: steps, runs twice, verify stage.',
-          title: 'Migration plan'
+          title: 'Shirin canji'
         },
         'test-plan': {
           body: 'Kure test plan [feature]: cases, one test, first write.',
-          title: 'Test plan'
+          title: 'Shirin gwaji'
         },
         'risk-register': {
           body: 'Kure risks [plan] likelihood, impact, early signal.',
-          title: 'Risk register'
+          title: 'Rajistar hadari'
         },
         'rollback-plan': {
           body: 'Kure rollback plan [change]: steps back, data preserved, prove rollback.',
-          title: 'Rollback plan'
+          title: 'Shirin dawowa'
         },
         'debug-repro': {
           body: 'Yidun kanyen nji nji [bug] kani kanda kani, kanda kani kanda. Adu kanda kanda kanda kanda.',

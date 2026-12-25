@@ -1921,32 +1921,32 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       },
       prompts: {
         'compare-ai-vs-manual': {
-          body: 'Compare AI-assisted analysis with manual analysis for [purpose]: strengths, blind spots, and which method wins for which case.',
-          title: 'Compare AI with manual analysis'
+          body: "Randisa omakongorero womayakuriro w'AI nomakongorero womake omurwa [purpose]: omasa, omahandja, nomukuma nguri mau vanga mo mukurandu kehe.",
+          title: 'Randisa AI nomakongorero womake'
         },
         'compare-options': {
-          body: 'List pros and cons of [Option A] and [Option B] for [project] against the same criteria, then recommend one with the reason.',
-          title: 'Weigh options A and B'
+          body: 'Tjangurura ouwa nouvi w [Option A] na [Option B] omurwa [project] komazikamisiro kumwe, nu zikamisa imwe nomuano.',
+          title: 'Pima omukuma A na B'
         },
         'compare-history': {
-          body: 'Compare how [projects or approaches] performed over [time range] and extract the lessons that still apply.',
-          title: 'Compare past performance'
+          body: 'Randisa oku [projects or approaches] za yenda mo [time range], nu kupa omakongorero mbu ma kara ko.',
+          title: 'Randisa omayendero wa kapita'
         },
         'summarize-differences': {
-          body: 'Summarize the key differences between [tool 1] and [tool 2] for [use case] in a table: capability, cost, effort, risk.',
-          title: 'Summarize tool differences'
+          body: 'Honga omapukisiro omakuma pokati [tool 1] na [tool 2] omurwa [use case] motavela: omasa, ondjo, omakongorero, ondjara.',
+          title: 'Honga omapukisiro womatoola'
         },
         'root-cause': {
-          body: 'Analyze [symptom] and separate root cause from side effect. For each hypothesis name the check that would falsify it.',
-          title: 'Separate cause from symptom'
+          body: 'Pingurura [symptom] nu uparura omukuma womuhaka ku omukuma womurandu. Kombukurisiro kehe, ronga omakona mbu ma yanisa.',
+          title: 'Panga omukuma ku omurandu'
         },
         'measure-claim': {
-          body: 'My claim is [claim]. Define the exact measurement that would prove or disprove it, then run it and report the number.',
-          title: 'Turn a claim into a measurement'
+          body: 'Ondandaandiro yandje i [claim]. Ronga omupimo uwa mbu mau ungurisa poo mau yanisa, nu u ungurise nu u heve omunomora.',
+          title: 'Zikamisa ondandaandiro ku omupimo'
         },
         'clarify-scope': {
-          body: 'Before you implement [task], ask me the five questions whose answers would most change the design.',
-          title: 'Clarify before building'
+          body: 'Kombunda ove karaisa [task], pura aami omapuriro hatano mbu maa pitisa omakoro womazikamisiro.',
+          title: 'Ronga omandja kombunda yokutunga'
         },
         'challenge-assumptions': {
           body: 'Londeha konke ukatambula uyu mpande unabwela [area]. Lemu ukatambula twa ku bwepwa ukwemene, ukatambula twa kuti ba bwepwa.',
@@ -2046,26 +2046,26 @@ Sala ovahe ku landa ${mode} yomurongo.`,
         },
         'sample-data': {
           body: 'Generate sample data ondjanda [entity]: 20 rows omauu omaukuva',
-          title: 'Generate sample data'
+          title: 'Hanga omadata womahorera'
         },
         'rename-across': {
-          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
-          title: 'Rename across the codebase'
+          body: 'Hindura [old name] ku [new name] kumwe na kumwe mbu ma ungurwa, ndo omayekero, omadokumente nomazikamisiro. Ronga omukuma kombunda yokuhindura.',
+          title: 'Hindura mo codebase ayohe'
         },
         'extract-function': {
-          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
-          title: 'Extract a function'
+          body: 'Kupa [block] ku orufunkisiro rwomazina nokuyekera. Karaisa omayendero kumwe nu heve kuna nguri ezina rawa.',
+          title: 'Kupa orufunkisiro'
         },
         'migrate-api': {
-          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
-          title: 'Migrate to the new API'
+          body: 'Yenda [call site] ku [new API]. Tjangurura omapukisiro womayendero ayehe nu u vare kehe omwe nokuyekera.',
+          title: 'Yenda ku API omupe'
         },
         'update-deps': {
-          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
-          title: 'Update dependencies'
+          body: 'Hindura [dependency] ku omukuma omupe mbu mau kara kumwe, ungurisa omakona, nu heve omukuma mwa handja na diff mbu wa yarura.',
+          title: 'Hindura omadependency'
         },
         'format-pass': {
-          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
+          body: 'Ungurisa formatter mo [path] ku commit yomurandu kokukara omahindura omanene a lese. Heve kutja diff i yomahindura wokuronga ayuhe.',
           title: 'Formatter-only pass'
         },
         'tour-codebase': {
@@ -2166,7 +2166,7 @@ Sala ovahe ku landa ${mode} yomurongo.`,
         },
         'recover-state': {
           body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
-          title: 'Recover a broken state'
+          title: 'Garurisa omurungu omutjandjuke'
         }
       }
     }

@@ -2786,9 +2786,9 @@ Muri i addressi long keke ${mode} defalt.`,
       newPrompt: 'Prompt kei',
       newPromptTitle: 'Biu',
       newPromptBody: 'Biu prompt i mok [placeholders]',
-      savePrompt: 'Save prompt',
+      savePrompt: 'Ketia prompt',
       cancelPrompt: 'Kansela',
-      bookmark: 'Bookmark prompt',
+      bookmark: 'Bookmar prompt',
       unsavePrompt: 'Kai bookmark',
       removePrompt: 'Kai prompt',
       suggestedByCore: 'OpenAmer a propose',
@@ -2838,48 +2838,48 @@ Muri i addressi long keke ${mode} defalt.`,
           title: 'Clarify mwa build'
         },
         'challenge-assumptions': {
-          body: 'List every assumption this plan makes about [area]. Mark which ones are verified and which are guesses.',
-          title: 'Expose hidden assumptions'
+          body: 'Listoa kei [area] plan kei bua koni. Marka kei verified ma kei guess.',
+          title: 'Showa kei bua koni hided'
         },
         'whats-missing': {
-          body: 'What is missing here to call [goal] done? Name gaps in evidence, tests, docs and error handling separately.',
-          title: 'What is still missing'
+          body: 'Bai doke [goal] kei done? Nemia gap kei evidence, test, documentation ma error handling, kei kei.',
+          title: 'Bai doke'
         },
         'decision-record': {
-          body: 'Write a short decision record for [decision]: context, options considered, choice, consequences, and what would reverse it.',
-          title: 'Write a decision record'
+          body: 'Writia decision record kei [decision]: context, options, choice, consequences, ma kei ka reverse.',
+          title: 'Writia decision record'
         },
         'second-opinion': {
-          body: 'Act as a skeptical reviewer of [plan or code]. Where would you bet it breaks first, and what is the cheapest guard against that?',
-          title: 'Get a second opinion'
+          body: 'Akti kei skeptical reviewer kei [plan or code]. Doko ko bete it break first, ma kei cheapest guard?',
+          title: 'Geta second opinion'
         },
         'plan-my-day': {
-          body: 'Sort the open work in this project by impact and pick the three things I should do today, with the reason for each.',
-          title: 'Plan my day'
+          body: 'Sorta open work kei project kei by impact, picka kei telu mar kei I do aban, ma reason kei koe.',
+          title: 'Plana ai de'
         },
         'summarize-thread': {
-          body: 'Summarize this conversation: decisions made, open questions, and what happens next. Keep it under 150 words.',
-          title: 'Summarize this thread'
+          body: 'Summariza conversation kei: decisions, open questions, ma kei happens next. Keepa ko under 150 words.',
+          title: 'Summariza kei thread'
         },
         'draft-reply': {
-          body: 'Draft a reply to [message] in my voice: short, factual, no filler. Name the one thing I still need from them.',
-          title: 'Draft a reply'
+          body: 'Draftoa reply kei [message] kei ai voice: short, factual, no filler. Nemia kei ka I still need from ko.',
+          title: 'Draftoa reply'
         },
         checklist: {
-          body: 'Turn [goal] into an ordered checklist with a verification step per item, so nothing can be marked done without evidence.',
-          title: 'Turn this into a checklist'
+          body: 'Kokoa [goal] kei ordered checklist, kei verification step kei koe item, bwan ma koe mark done without evidence.',
+          title: 'Kokoa kei checklist'
         },
         'meeting-notes': {
-          body: 'Turn these notes into action items with owner and next step, then list what is still undecided.',
-          title: 'Notes into actions'
+          body: 'Kokoa notes kei action items, kei owner ma next step, than listea kei undecided.',
+          title: 'Notes kei actions'
         },
         'resume-work': {
-          body: 'Read the current state of this project and tell me exactly where we stopped, what is verified, and the single next step.',
-          title: 'Resume where we stopped'
+          body: 'Readia project kei state aban, tella ai exactly dodo ima stop, kei verified, ma kei ka next step.',
+          title: 'Resumea dodo ima stop'
         },
         'find-open-todos': {
-          body: 'Search this project for TODO, FIXME and half-finished code paths, then rank them by risk if left alone.',
-          title: 'Find open ends'
+          body: 'Searcha project kei TODO, FIXME ma half-finished code paths, than ranka ko by risk ka left alone.',
+          title: 'Finda open ends'
         },
         'recap-session': {
           body: 'Recap the last session on [topic]: what changed on disk, what was only claimed, and what still needs proof.',
@@ -2975,18 +2975,18 @@ Muri i addressi long keke ${mode} defalt.`,
         },
         'reading-list': {
           body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
-          title: 'Curate a reading list'
+          title: 'Orakon reading list'
         },
         'profile-hotpath': {
-          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
-          title: 'Profile the hot path'
+          body: 'Profile [path or function] mo nane top three costs mo numbers. Ekano niting until measurement repeat.',
+          title: 'Profile hot path'
         },
         'reduce-tokens': {
-          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
+          body: 'Kut token cost ni [prompt or request] half without losing parts that change answer. Show before mo after.',
           title: 'Reduce token cost'
         },
         'cache-plan': {
-          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
+          body: 'Design cache for [call]: key, invalidation, staleness risk mo test that prove stale read cannot happen.',
           title: 'O add cache'
         },
         'query-tuning': {

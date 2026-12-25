@@ -2155,7 +2155,7 @@ Gortha blank rag kemma an default ${mode}.`,
       },
       prompts: {
         'compare-ai-vs-manual': {
-          body: 'Compare AI-assisted analysis with manual analysis for [purpose]: strengths, blind spots, and which method wins for which case.',
+          body: 'Komparya analiza gant a AI rag analiza manuell rag [purpose]: nerow, poythow dhyll, ha peys methodya a vinn rag peys kaseg.',
           title: 'Komparya AI rag analiza manuell'
         },
         'compare-options': {
@@ -2183,55 +2183,55 @@ Gortha blank rag kemma an default ${mode}.`,
           title: 'Klarifya rag kroug'
         },
         'challenge-assumptions': {
-          body: 'List every assumption this plan makes about [area]. Mark which ones are verified and which are guesses.',
-          title: 'Expose hidden assumptions'
+          body: 'Ranna paw assumption a bos a plan ma rag [area]. Mark peys a bos verifyys ha peys a bos gwestyow.',
+          title: 'Esponn assumptionen dhyll'
         },
         'whats-missing': {
-          body: 'What is missing here to call [goal] done? Name gaps in evidence, tests, docs and error handling separately.',
-          title: 'What is still missing'
+          body: 'Pyth a bos missing ma rag call [goal] done? Hanna gapen yn evidence, testow, docs ha error handling separately.',
+          title: 'Pyth a bos missing yet'
         },
         'decision-record': {
-          body: 'Write a short decision record for [decision]: context, options considered, choice, consequences, and what would reverse it.',
-          title: 'Write a decision record'
+          body: 'Skrif record decision bisk rag [decision]: context, options considered, choice, consequences, ha pyth a reverse it.',
+          title: 'Skrif record decision'
         },
         'second-opinion': {
-          body: 'Act as a skeptical reviewer of [plan or code]. Where would you bet it breaks first, and what is the cheapest guard against that?',
-          title: 'Get a second opinion'
+          body: 'Act as reviewer skeptical rag [plan or code]. Pyth a bos bet it breaks first, ha pyth yw an guard cheapest rag that?',
+          title: 'Kevynk opinion ebon'
         },
         'plan-my-day': {
-          body: 'Sort the open work in this project by impact and pick the three things I should do today, with the reason for each.',
+          body: 'Sort an work open yn project ma rag impact ha pick an tri thing I should do today, gant an reason rag peys.',
           title: 'Plan my day'
         },
         'summarize-thread': {
-          body: 'Summarize this conversation: decisions made, open questions, and what happens next. Keep it under 150 words.',
-          title: 'Summarize this thread'
+          body: 'Summarize an conversation ma: decisions made, open questions, ha pyth a happens next. Keep it under 150 words.',
+          title: 'Summarize an thread ma'
         },
         'draft-reply': {
-          body: 'Draft a reply to [message] in my voice: short, factual, no filler. Name the one thing I still need from them.',
-          title: 'Draft a reply'
+          body: 'Draft reply rag [message] yn my voice: short, factual, no filler. Hanna an one thing I still need from them.',
+          title: 'Draft reply'
         },
         checklist: {
-          body: 'Turn [goal] into an ordered checklist with a verification step per item, so nothing can be marked done without evidence.',
-          title: 'Turn this into a checklist'
+          body: 'Turn [goal] yn checklist ordered gant verification step per item, so nothing can be marked done without evidence.',
+          title: 'Turn this yn checklist'
         },
         'meeting-notes': {
-          body: 'Turn these notes into action items with owner and next step, then list what is still undecided.',
-          title: 'Notes into actions'
+          body: 'Turn an notes ma yn action items gant owner ha next step, then list pyth a bos undecided yet.',
+          title: 'Notes yn actions'
         },
         'resume-work': {
-          body: 'Read the current state of this project and tell me exactly where we stopped, what is verified, and the single next step.',
+          body: 'Read an state current rag an project ma ha tell me exactly where we stopped, pyth a bos verifyys, ha an single next step.',
           title: 'Resume where we stopped'
         },
         'find-open-todos': {
-          body: 'Search this project for TODO, FIXME and half-finished code paths, then rank them by risk if left alone.',
+          body: 'Search an project ma rag TODO, FIXME ha half-finished code paths, then rank them rag risk if left alone.',
           title: 'Find open ends'
         },
         'recap-session': {
-          body: 'Recap the last session on [topic]: what changed on disk, what was only claimed, and what still needs proof.',
-          title: 'Recap the last session'
+          body: 'Recap an session last rag [topic]: pyth a changed on disk, pyth a bos only claimed, ha pyth a still needs proof.',
+          title: 'Daskompassya an seshyon diwettha'
         },
         'catch-up-changes': {
-          body: 'Show me what changed in this repo since [date or commit] and separate behaviour changes from refactors and formatting.',
+          body: "Diskwedh dhymm pyth re janjas y'n repo ma a-dhia [dydh po kommit] ha diberth chanjyow omdhegyans dhyworth dasfurvyansow ha furvya.",
           title: 'Kevregh an noveltyon'
         },
         'restore-context': {
@@ -2280,7 +2280,7 @@ Gortha blank rag kemma an default ${mode}.`,
         },
         'sample-data': {
           body: 'Generate sample data realistic rag [entity]: 20 rows a expose an edge cases an UI must survive',
-          title: 'Generate sample data'
+          title: 'Dinyth data sampel'
         },
         'rename-across': {
           body: "Anv-rewia [old name] ha [new name] yn holl le a ystow, a'yd test, an levr hag an reth. Diskwedh an list a-raok ow kompili.",
@@ -2364,23 +2364,23 @@ Gortha blank rag kemma an default ${mode}.`,
         },
         'release-checklist': {
           body: 'Skriva an release checklist rag [version]: pini a yw verified, pini a ships, pini a yw announced, ha an rollback trigger.',
-          title: 'Release checklist'
+          title: 'Rol checkya delyans'
         },
         'migration-plan': {
           body: 'Skriva an migration plan rag [change]: order an steps, pini a runya twice yn safe, ha pini a verifyya burh stage.',
-          title: 'Migration plan'
+          title: 'Plen treusva'
         },
         'test-plan': {
           body: 'Skriva an test plan rag [feature]: an cases a matter, one test rag burh, ha pini a skriva first.',
-          title: 'Test plan'
+          title: 'Plen prova'
         },
         'risk-register': {
           body: 'Listya an risks rag [plan] gant likelihood, impact ha an cheapest early signal rag burh.',
-          title: 'Risk register'
+          title: 'Kovskrif risk'
         },
         'rollback-plan': {
           body: 'Skriva an rollback plan rag [change]: steps exact back, pini a data a yw preserved, ha pini a proveya an rollback warks.',
-          title: 'Rollback plan'
+          title: 'Plen daskworra'
         },
         'debug-repro': {
           body: 'Drehev an daswrians lyha a [bug] ha diskwedh ev ow fyllel. Ny wrer ewnheans kyns may fo an daswrians fydhyadow.',

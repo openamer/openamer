@@ -198,7 +198,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `sn` | chiShona | Shona | 92% | 97% | LTR |
 | `ii` | Sichuan Yi | Sichuan Yi | 94% | 97% | LTR |
 | `zh` | 简体中文 | Simplified Chinese | 96% | 99% | LTR |
-| `sd` | سنڌي | Sindhi | 91% | 92% | RTL |
+| `sd` | سنڌي | Sindhi | 91% | 97% | RTL |
 | `si` | සිංහල | Sinhala | 95% | 97% | LTR |
 | `sk` | Slovenčina | Slovak | 93% | 98% | LTR |
 | `sl` | Slovenščina | Slovenian | 95% | 98% | LTR |
@@ -214,7 +214,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `ty` | Reo Tahiti | Tahitian | 96% | 92% | LTR |
 | `tg` | Тоҷикӣ | Tajik | 94% | 97% | LTR |
 | `ta` | தமிழ் | Tamil | 94% | 97% | LTR |
-| `tt` | Татарча | Tatar | 95% | 96% | LTR |
+| `tt` | Татарча | Tatar | 95% | 97% | LTR |
 | `te` | తెలుగు | Telugu | 95% | 97% | LTR |
 | `th` | ไทย | Thai | 95% | 99% | LTR |
 | `bo` | བོད་སྐད | Tibetan | 94% | 97% | LTR |
@@ -236,7 +236,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `vo` | Volapük | Volapuk | 96% | 97% | LTR |
 | `wa` | Walon | Walloon | 96% | 87% | LTR |
 | `cy` | Cymraeg | Welsh | 93% | 84% | LTR |
-| `fy` | Frysk | Western Frisian | 93% | 80% | LTR |
+| `fy` | Frysk | Western Frisian | 93% | 75% | LTR |
 | `wo` | Wolof | Wolof | 96% | 79% | LTR |
 | `xh` | isiXhosa | Xhosa | 95% | 97% | LTR |
 | `yi` | ייִדיש | Yiddish | 96% | 74% | RTL |

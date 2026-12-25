@@ -1207,7 +1207,7 @@ export const sg = defineLocale({
           title: 'Recap the last session'
         },
         'catch-up-changes': {
-          body: 'Show me what changed in this repo since [date or commit] and separate behaviour changes from refactors and formatting.',
+          body: 'Móni mo wé nga mbom na ndani yé sélé ya [date or commit], móni mo wé nga sóngoba nzete ya mbom ya mbumba na nzete ya refactoring mpé ya bob formatting.',
           title: 'Honi na kue'
         },
         'restore-context': {
@@ -1259,55 +1259,55 @@ export const sg = defineLocale({
           title: 'Sali sample data'
         },
         'rename-across': {
-          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
-          title: 'Rename across the codebase'
+          body: 'Chóngola [old name] kó [new name] ká ndani yé tótó, sóngoba ndako ya test, ya dokumanti mpé ya konfigirasyon. Móni mo la liste oyo móni mwa bob.',
+          title: 'Chóngola ká kode yé tótó'
         },
         'extract-function': {
-          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
-          title: 'Extract a function'
+          body: 'Óyo [block] na fonksyoni ya nkóto mpé na test. Bóka mbom ya mbumba ká nkóto, móni mo wé nga mbom na nkóto yé ká to.',
+          title: 'Óyo fonksyoni'
         },
         'migrate-api': {
-          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
-          title: 'Migrate to the new API'
+          body: 'Óyo [call site] kó [new API]. Sóngoba liste ya mbom ya mbumba, móni test na kóloso ya bopé.',
+          title: 'Óyo kó API ya sóngoba'
         },
         'update-deps': {
-          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
-          title: 'Update dependencies'
+          body: 'Óyo [dependency] kó versyoni ya sóngoba ya kompatibélite, ran ndako ya kóréksyon, móni mo wé nga sóngoba na diff ya bob.',
+          title: 'Óyo dependansi'
         },
         'format-pass': {
-          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
-          title: 'Formatter-only pass'
+          body: 'Bob [path] na komiti ya sóngoba, bóka mbom ya sóngoba ya komité yé mbumba. Prove diff yé bob fó.',
+          title: 'Bob fó'
         },
         'tour-codebase': {
-          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
-          title: 'Tour the codebase'
+          body: 'Óyo ndani yé kode yé sélé: faíli ya minkóto ya vîyi mpé ya sóngoba nzete, na ordre ya ká to, na fraze ya mokó só.',
+          title: 'Óyo ndani yé kode'
         },
         'teach-concept': {
-          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
-          title: 'Teach me the concept'
+          body: 'Óyo [concept] na [related thing] ya koyébana, na exemple ya mbom mpé na kórék ya mokó.',
+          title: 'Óyo konsepyoni'
         },
         'trace-dataflow': {
-          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
-          title: 'Trace the data flow'
+          body: 'Sóngoba [value] na kóto ya koyébana ká sistémi kó kóto ya koyébana ká stokáji mpé ya bob. Tóngola nzete ya mbom na faíli mpé na fonksyoni.',
+          title: 'Sóngoba nzete ya data'
         },
         'quiz-me': {
-          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
-          title: 'Quiz me'
+          body: 'Óyo [topic] na mitángo ya minkóto ya koyébana, sóngoba mitángo ya koyébana, sóngoba mitángo ya koyébana.',
+          title: 'Óyo mitángo'
         },
         'reading-list': {
-          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
-          title: 'Curate a reading list'
+          body: 'Óyo liste ya dokumanti ya [topic]: sousi ya mbom, na kóloso ya bopé, móni mo wé nga ánswera mpé mo wé nga ánswera te.',
+          title: 'Óyo liste ya dokumanti'
         },
         'profile-hotpath': {
-          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
-          title: 'Profile the hot path'
+          body: 'Óyo profil ya [path or function], tóngola mbom ya koyébana ya kóloso, bóka mbom ya mokó oyo mwa koyébana te.',
+          title: 'Óyo profil ya nzete ya mbom'
         },
         'reduce-tokens': {
-          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
-          title: 'Reduce token cost'
+          body: 'Óyo mbom ya token ya [prompt or request] na mitángo, bóka mbom ya koyébana te. Móni mo mbom ya mbom mpé ya sóngoba.',
+          title: 'Óyo mbom ya token'
         },
         'cache-plan': {
-          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
+          body: 'Lêngö ndo tî bata tî [call]: kê, zö nî na ndo tî bata, ngangü tî ngoi sô ahon, na kökö tî fa fadësô lëkëngö tî ngoi sô ahon alîngbi pëpë.',
           title: 'Yékéta cache'
         },
         'query-tuning': {

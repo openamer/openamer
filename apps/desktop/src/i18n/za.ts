@@ -1873,83 +1873,83 @@ export const za = defineLocale({
       },
       prompts: {
         'compare-ai-vs-manual': {
-          body: 'Compare AI-assisted analysis with manual analysis for [purpose]: strengths, blind spots, and which method wins for which case.',
-          title: 'Compare AI with manual analysis'
+          body: 'Genzing AI-assisted analysis gvng manual analysis vaiz [purpose]: strengths, blind spots, gvng hanz method win vaiz hanz case.',
+          title: 'Genzing AI gvng manual analysis'
         },
         'compare-options': {
-          body: 'List pros and cons of [Option A] and [Option B] for [project] against the same criteria, then recommend one with the reason.',
-          title: 'Weigh options A and B'
+          body: 'List pros gvng cons vaiz [Option A] gvng [Option B] vaiz [project] gvng hanz criteria, gvng recommend hanz gvng hanz reason.',
+          title: 'Genzing options A gvng B'
         },
         'compare-history': {
-          body: 'Compare how [projects or approaches] performed over [time range] and extract the lessons that still apply.',
-          title: 'Compare past performance'
+          body: 'Genzing hanz [projects or approaches] performed vaiz [time range] gvng extract hanz lessons tiaz still apply.',
+          title: 'Genzing past performance'
         },
         'summarize-differences': {
-          body: 'Summarize the key differences between [tool 1] and [tool 2] for [use case] in a table: capability, cost, effort, risk.',
+          body: 'Summarize hanz key differences vaiz [tool 1] gvng [tool 2] vaiz [use case] vaiz hanz table: capability, cost, effort, risk.',
           title: 'Summarize tool differences'
         },
         'root-cause': {
-          body: 'Analyze [symptom] and separate root cause from side effect. For each hypothesis name the check that would falsify it.',
-          title: 'Separate cause from symptom'
+          body: 'Analyze [symptom] gvng separate root cause gvng side effect. Vaiz hanz hypothesis name hanz check tiaz would falsify it.',
+          title: 'Separate cause gvng symptom'
         },
         'measure-claim': {
-          body: 'My claim is [claim]. Define the exact measurement that would prove or disprove it, then run it and report the number.',
+          body: 'My claim is [claim]. Define hanz exact measurement tiaz would prove or disprove it, gvng run it gvng report hanz number.',
           title: 'Turn a claim into a measurement'
         },
         'clarify-scope': {
-          body: 'Before you implement [task], ask me the five questions whose answers would most change the design.',
+          body: 'Before you implement [task], ask me hanz five questions tiaz answers would most change hanz design.',
           title: 'Clarify before building'
         },
         'challenge-assumptions': {
-          body: 'List every assumption this plan makes about [area]. Mark which ones are verified and which are guesses.',
+          body: 'List every assumption hanz plan makes vaiz [area]. Mark hanz ones tiaz are verified gvng hanz ones tiaz are guesses.',
           title: 'Expose hidden assumptions'
         },
         'whats-missing': {
-          body: 'What is missing here to call [goal] done? Name gaps in evidence, tests, docs and error handling separately.',
+          body: 'What is missing here to call [goal] done? Name gaps vaiz evidence, tests, docs gvng error handling separately.',
           title: 'What is still missing'
         },
         'decision-record': {
-          body: 'Write a short decision record for [decision]: context, options considered, choice, consequences, and what would reverse it.',
+          body: 'Write a short decision record vaiz [decision]: context, options considered, choice, consequences, gvng what would reverse it.',
           title: 'Write a decision record'
         },
         'second-opinion': {
-          body: 'Act as a skeptical reviewer of [plan or code]. Where would you bet it breaks first, and what is the cheapest guard against that?',
+          body: 'Act as a skeptical reviewer vaiz [plan or code]. Where would you bet it breaks first, gvng what is hanz cheapest guard against that?',
           title: 'Get a second opinion'
         },
         'plan-my-day': {
-          body: 'Sort the open work in this project by impact and pick the three things I should do today, with the reason for each.',
-          title: 'Plan my day'
+          body: 'Sort hanz open work vaiz hanz project by impact gvng pick hanz three things I should do today, gvng hanz reason vaiz each.',
+          title: 'Gaez gvun gvun'
         },
         'summarize-thread': {
-          body: 'Summarize this conversation: decisions made, open questions, and what happens next. Keep it under 150 words.',
-          title: 'Summarize this thread'
+          body: 'Gvun gvun gvun: gvun gvun, gvun gvun, gvun gvun. Gvun gvun 150 gvun.',
+          title: 'Gvun gvun gvun'
         },
         'draft-reply': {
-          body: 'Draft a reply to [message] in my voice: short, factual, no filler. Name the one thing I still need from them.',
-          title: 'Draft a reply'
+          body: 'Gvun gvun [message] gvun: gvun, gvun, gvun. Gvun gvun gvun.',
+          title: 'Gvun gvun'
         },
         checklist: {
-          body: 'Turn [goal] into an ordered checklist with a verification step per item, so nothing can be marked done without evidence.',
-          title: 'Turn this into a checklist'
+          body: 'Gvun [goal] gvun gvun gvun, gvun gvun gvun.',
+          title: 'Gvun gvun gvun'
         },
         'meeting-notes': {
-          body: 'Turn these notes into action items with owner and next step, then list what is still undecided.',
-          title: 'Notes into actions'
+          body: 'Gvun gvun gvun gvun gvun, gvun gvun gvun.',
+          title: 'Gvun gvun gvun'
         },
         'resume-work': {
-          body: 'Read the current state of this project and tell me exactly where we stopped, what is verified, and the single next step.',
-          title: 'Resume where we stopped'
+          body: 'Gvun gvun gvun gvun gvun, gvun gvun, gvun gvun.',
+          title: 'Gvun gvun gvun'
         },
         'find-open-todos': {
-          body: 'Search this project for TODO, FIXME and half-finished code paths, then rank them by risk if left alone.',
-          title: 'Find open ends'
+          body: 'Gvun gvun TODO, FIXME gvun, gvun gvun.',
+          title: 'Gvun gvun gvun'
         },
         'recap-session': {
-          body: 'Recap the last session on [topic]: what changed on disk, what was only claimed, and what still needs proof.',
-          title: 'Recap the last session'
+          body: 'Gvun gvun [topic]: gvun gvun, gvun gvun, gvun gvun.',
+          title: 'Gvun gvun gvun'
         },
         'catch-up-changes': {
-          body: 'Show me what changed in this repo since [date or commit] and separate behaviour changes from refactors and formatting.',
+          body: 'Gvun gvun gvun [date or commit] gvun gvun gvun.',
           title: 'Genzing gaez'
         },
         'restore-context': {
@@ -2070,7 +2070,7 @@ export const za = defineLocale({
         },
         'define-boundaries': {
           body: 'Gvax rules: always [do this], never [do that]. Gvax gvax.',
-          title: 'Define do and do not'
+          title: 'Gvun gvun gvun'
         },
         'remember-context': {
           body: 'Store context: [fact]. Gvax gvax.',
@@ -2082,23 +2082,23 @@ export const za = defineLocale({
         },
         'release-checklist': {
           body: 'Gvax release checklist [version]: verified, ships, announced, rollback trigger.',
-          title: 'Release checklist'
+          title: 'Gvun gvun gvun'
         },
         'migration-plan': {
           body: 'Gvax migration plan [change]: steps, safe runs, verify stage.',
-          title: 'Migration plan'
+          title: 'Gvun gvun gvun'
         },
         'test-plan': {
           body: 'Gvax test plan [feature]: cases, one test, first write.',
-          title: 'Test plan'
+          title: 'Gvun gvun gvun'
         },
         'risk-register': {
           body: 'Gvax risks [plan]: likelihood, impact, early signal.',
-          title: 'Risk register'
+          title: 'Gvun gvun gvun'
         },
         'rollback-plan': {
           body: 'Gvax rollback plan [change]: steps back, data preserved, prove rollback.',
-          title: 'Rollback plan'
+          title: 'Gvun gvun gvun'
         },
         'debug-repro': {
           body: 'Bauj [bug] yiengh ndei fangz, sawj ndei baenz cuengh. Yungh fangz baenz ndei ndei cingj vih yungh ndei ndei.',
