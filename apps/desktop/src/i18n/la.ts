@@ -2241,7 +2241,297 @@ Deixe em branco para manter o padrão do ${mode}.`,
     attachments: count => `${count} adiunctum${count === 1 ? '' : 's'}`,
     previewLabel: label => `Praevisio ${label}`,
     couldNotPreview: label => `Praevisio ${label} fieri non potuit`,
-    removeAttachment: label => `Removere ${label}`
+    removeAttachment: label => `Removere ${label}`,
+    promptLab: {
+      title: 'Laboratorium invitamentorum',
+      description: 'Quaere, per argumenta explora, aut serva invitamenta tua.',
+      searchPlaceholder: 'Inveni invitamenta',
+      saved: 'Invitamenta servata',
+      savedEmpty: 'Nulla invitamenta servata adhuc',
+      topicsTitle: 'Argumenta',
+      showLess: 'Minus ostende',
+      showMore: 'Plus ostende',
+      filterAll: 'Omnia',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Mea',
+      empty: 'Nullum invitamentum congruit',
+      emptyHint: 'Elige aliud argumentum aut purga quaesitum.',
+      newPrompt: 'Novum invitamentum',
+      newPromptTitle: 'Titulus',
+      newPromptBody: 'Textus invitamenti cum [locis substituendis]',
+      savePrompt: 'Serva invitamentum',
+      cancelPrompt: 'Abrogare',
+      bookmark: 'Signa invitamentum',
+      unsavePrompt: 'Tolle signum',
+      removePrompt: 'Dele invitamentum',
+      suggestedByCore: 'Suasum ab OpenAmer',
+      createdByYou: 'A te creatum',
+      insertHint: 'super invitamentum id in compositorem inserit',
+      topics: {
+        analyze: 'Analysa',
+        ask: 'Roga',
+        assist: 'Adiuva',
+        followUp: 'Insequere',
+        code: 'Codex',
+        create: 'Crea',
+        edit: 'Recense',
+        learn: 'Disce',
+        optimize: 'Optima fac',
+        personalize: 'Adapta',
+        prepare: 'Para',
+        troubleshoot: 'Diagnosce'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Comparate AI-assistata analysis cum analysise manuali pro [scopo]: fortitudo, caecitates, et qua methodus vincit pro quo casu.',
+          title: 'Comparate AI cum analysise manuali'
+        },
+        'compare-options': {
+          body: 'Enarrate pro et contra [Option A] et [Option B] pro [project] contra eadem critica, deinde unam recommende causam.',
+          title: 'Graves optiones A et B'
+        },
+        'compare-history': {
+          body: 'Comparate quam [proiecta aut approbationes] performaverunt pro [tempus spatio] et extrahe lectiones quae adhuc applicant.',
+          title: 'Comparate performancea praeterita'
+        },
+        'summarize-differences': {
+          body: 'Enarrate differentias claves inter [tool 1] et [tool 2] pro [casu usus] in tabula: potestas, pretium, labor, periculum.',
+          title: 'Enarrate differentia toolarum'
+        },
+        'root-cause': {
+          body: 'Analyze [symptom] et separe causam principalem a effectu accessorio. Pro quaecumque hypothesis nomen est check qui eam falset.',
+          title: 'Separe causam a symptomo'
+        },
+        'measure-claim': {
+          body: 'Claimio mea est [claim]. Definite exactam mensurationem quae probare aut refellere eam possit, deinde eam age et numerum reporta.',
+          title: 'Turna claim in mensurationem'
+        },
+        'clarify-scope': {
+          body: 'Ante quam impleres [task], quaere me quinque quaestiones quorum respondeo magis mutationem designi mutare possit.',
+          title: 'Clarifica ante aedificationem'
+        },
+        'challenge-assumptions': {
+          body: 'Enumera omnes suppositiones quas hoc consilium de [area] facit. Designa quae probatae sint et quae coniecturae.',
+          title: 'Patefac suppositiones occultas'
+        },
+        'whats-missing': {
+          body: 'Quid hic deest ut [goal] confectum dicatur? Nomina seorsum lacunas in testimoniis, probationibus, documentis et tractatione errorum.',
+          title: 'Quid adhuc deest'
+        },
+        'decision-record': {
+          body: 'Scribe breve recordum decisionis de [decision]: contextus, optiones consideratae, electio, consequentiae, et quid eam rescindat.',
+          title: 'Scribe recordum decisionis'
+        },
+        'second-opinion': {
+          body: 'Esto censor scepticus [plan or code]. Ubi primum id fracturum esse putaveris, et quae est vilissima custodia contra id?',
+          title: 'Pete alteram sententiam'
+        },
+        'plan-my-day': {
+          body: 'Ordina opera aperta huius incepti secundum momentum et elige tria quae hodie agam, cum ratione cuiusque.',
+          title: 'Plana diem meum'
+        },
+        'summarize-thread': {
+          body: 'Summa huius colloquii: decisiones factae, quaestiones apertae, et quid deinde fiat. Serva sub 150 verbis.',
+          title: 'Summa huius fili'
+        },
+        'draft-reply': {
+          body: 'Concipe responsum ad [message] voce mea: breve, veritati innixum, sine verbis inanibus. Nomina unam rem quam adhuc ab eis desidero.',
+          title: 'Concipe responsum'
+        },
+        checklist: {
+          body: 'Converte [goal] in indicem ordinatum cum gradu probationis pro singulis, ut nihil sine testimonio confectum notari possit.',
+          title: 'Converte hoc in indicem'
+        },
+        'meeting-notes': {
+          body: 'Converte has notas in res agendas cum responsali et proximo gradu, deinde enumera quid adhuc indeterminatum sit.',
+          title: 'Notae in actiones'
+        },
+        'resume-work': {
+          body: 'Lege statum praesentem huius incepti et dic mihi exacte ubi substitimus, quid probatum sit, et unicum gradum proximum.',
+          title: 'Perge ubi substitimus'
+        },
+        'find-open-todos': {
+          body: 'Quaere in hoc incepto TODO, FIXME et semifactas vias codicis, deinde ordina eas secundum periculum si relictae erunt.',
+          title: 'Inveni fines apertos'
+        },
+        'recap-session': {
+          body: 'Recole ultimam sessionem de [topic]: quid in disco mutatum sit, quid tantum affirmatum sit, et quid adhuc probatione egeat.',
+          title: 'Recole ultimam sessionem'
+        },
+        'catch-up-changes': {
+          body: 'Monstra mihi quid in hoc repositorio mutatum sit post [date or commit] et separa mutationes agendi a refactorizationibus et a forma.',
+          title: 'Mutationes percurre'
+        },
+        'restore-context': {
+          body: 'Contextum meum pro [task] ex repositorio et notis reconstruere: quid facit, quomodo probetur, et ubi solito frangitur.',
+          title: 'Contextum restituere'
+        },
+        'code-review': {
+          body: 'Mutationem currentem pro regressibus, casibus extremis omissis et probationibus deest recensum. Invenientia secundum severitatem, cum tabula et linea, refer.',
+          title: 'Recensio codicis'
+        },
+        'implementation-plan': {
+          body: 'Planum breve executionis ante codicem tangendum scribere: tabulae, ordo mutationum, pericula, et quomodo gradus quisque probetur.',
+          title: 'Planum executionis'
+        },
+        'explain-this': {
+          body: 'Explica quomodo hoc operetur et ad tabulas clavis me duc: punctum initii, fluxus datorum, et partem non manifestam.',
+          title: 'Hunc codicem explica'
+        },
+        'write-tests': {
+          body: 'Probationes quas haec mutatio caret scribere, una inclusa quae ante correctionem deficit. Eas curre et exitum ostende.',
+          title: 'Probationes omissas scribere'
+        },
+        'find-bug': {
+          body: 'Inveni cur [symptom] fiat. Unam hypothesim vice unica forma, eam mensura proba aut nega, et modo tunc codicem muta.',
+          title: 'Errorem inveni'
+        },
+        'tighten-diff': {
+          body: 'Hanc mutationem ad minimam differentiam quae problemate solvit redige. Rationem scribe quid omittas et cur.',
+          title: 'Differentiam minimam serva'
+        },
+        'scaffold-feature': {
+          body: 'Structuram [feature] ab initio ad finem crea: exemplar datorum, punctum initii, probationes et documenta. Omnem tabulam quam creas nomina.',
+          title: 'Structuram feature crea'
+        },
+        'write-readme': {
+          body: 'README hoc proiecto scribere: quid facit, quomodo currat, quomodo probetur, et limites cogniti.',
+          title: 'README scribe'
+        },
+        'api-endpoint': {
+          body: 'Endpoint pro [resource] adde: via, validatio, casus errorum et probatio per casum. Exemplis existentibus sequere.',
+          title: 'Endpoint adde'
+        },
+        'ui-component': {
+          body: 'Componentem [component] primis existentibus aedifica: status pro onere, vacuitate, errore et plenitudine, necnon accessum clavieris.',
+          title: 'Componentem UI aedifica'
+        },
+        'sample-data': {
+          body: 'Data exemplaria realia pro [entity] genera: viginti series quae casus extremos ostendunt quos UI sustinere debet.',
+          title: 'Data exemplaria genera'
+        },
+        'rename-across': {
+          body: 'Renomina [old name] in [new name] ubique ubi adhibetur, inclusis probationibus, documentis et configuratione. Ostende indicem ante mutationem.',
+          title: 'Renomina per codicem'
+        },
+        'extract-function': {
+          body: 'Extrahe [block] in functionem nominatam cum probatione. Conserve mores identicos et dic cur nomen rectum sit.',
+          title: 'Extrahe functionem'
+        },
+        'migrate-api': {
+          body: 'Migra [call site] ad [new API]. Indica omnes diversitates morum et singulas probatione tege.',
+          title: 'Migra ad novam API'
+        },
+        'update-deps': {
+          body: 'Actualiza [dependency] ad novissimam versionem compatibilem, exple checks, et nuntia quid fractum sit cum diff quae id refixit.',
+          title: 'Actualiza dependentias'
+        },
+        'format-pass': {
+          body: 'Curre formatorem in [path] ut commit separatum ut proxima mutatio vera legibilis sit. Probate diff solum formam tangere.',
+          title: 'Iter formatoris'
+        },
+        'tour-codebase': {
+          body: 'Da mihi iterationem huius codicis: quinque tabulas quae maximum exponunt, ordine recto, una sententia singulatim.',
+          title: 'Iter per codicem'
+        },
+        'teach-concept': {
+          body: 'Doce me [concept] incipiendo ex eo quod iam scio de [related thing], cum uno exemplo et una insidiae.',
+          title: 'Doce me conceptum'
+        },
+        'trace-dataflow': {
+          body: 'Sequere [value] a loco ubi in systema intrat usque ad ubi servatur et redditur. Nomina singulos saltus per tabulam et functionem.',
+          title: 'Sequere fluxum datorum'
+        },
+        'quiz-me': {
+          body: 'Interroga me de [topic] quinque quaestionibus quae difficiliores fiunt, deinde explica eas quas non solvero.',
+          title: 'Interroga me'
+        },
+        'reading-list': {
+          body: 'Da mihi brevem indicem lectorum de [topic]: primum fontes primarios, pro singulo quid respondeat et quid non.',
+          title: 'Cura indicem lectorum'
+        },
+        'profile-hotpath': {
+          body: 'Profila [path or function] et nomina tres summas impensas numeris. Nihil muta donec mensura repetatur.',
+          title: 'Profila viam calidam'
+        },
+        'reduce-tokens': {
+          body: 'Dimidia impensam token [prompt or request] sine partibus amittendis quae responsum mutant. Ostende ante et post.',
+          title: 'Reduce impensam token'
+        },
+        'cache-plan': {
+          body: 'Designa cache pro [call]: clavis, invalidatio, periculum vetustatis et probatio quae probet lecturam vetustam non posse accidere.',
+          title: 'Addite cache'
+        },
+        'query-tuning': {
+          body: 'Fac [query] velociorem et ostende consilium ante et post. Si consilium non mutatur, dic et desiste.',
+          title: 'Corrige query'
+        },
+        'bundle-size': {
+          body: 'Explica quid [bundle] per [size] auxit et remove id sine mutatione actionis. Probate differentiam magnitudinis.',
+          title: 'Minue bundle'
+        },
+        'set-tone': {
+          body: 'Ex hoc tempore responde in [tone, e.g. blunt and short]. Codicem et commits Anglice serve.',
+          title: 'Constitue tonum'
+        },
+        'set-format': {
+          body: 'Responde cum eventu primo, deinde summo tres lineis supportantibus. Sine praefatione, sine summa in fine.',
+          title: 'Constitue formam responsi'
+        },
+        'define-boundaries': {
+          body: 'Memento harum regularum pro hoc consilio: semper [do this], numquam [do that]. Applica eas sine iterum rogando.',
+          title: 'Define fac et ne fac'
+        },
+        'remember-context': {
+          body: 'Serva hoc ut contextum durum: [fact]. Utere eo in sessionibus futuris sine rogando.',
+          title: 'Memento hunc contextum'
+        },
+        'explain-my-style': {
+          body: 'Lege nuntios meos ultimos et describe stilum meum operandi in quinque punctis, deinde dic quid mutare debeas ut congruat.',
+          title: 'Lege stilum meum'
+        },
+        'release-checklist': {
+          body: 'Scribe indicem liberationis pro [version]: quid verificatum sit, quid mittatur, quid nuntietur, et trigger regressionis.',
+          title: 'Index liberationis'
+        },
+        'migration-plan': {
+          body: 'Scribe consilium migrationis pro [change]: ordo graduum, quid bis tuto currat, et quomodo singula stadium verificetur.',
+          title: 'Consilium migrationis'
+        },
+        'test-plan': {
+          body: 'Scribe consilium probationis pro [feature]: casus maximi momenti, unum testum singulis, et quem primum scriberes.',
+          title: 'Consilium probationis'
+        },
+        'risk-register': {
+          body: 'Enumerate pericula [plan] cum probabilitate, impacto et signo minimo praecoci pro singulis.',
+          title: 'Registrum periculorum'
+        },
+        'rollback-plan': {
+          body: 'Scribe consilium regressionis pro [change]: gradus exacti retro, quae data servanda sint, et quomodo probetur regressio successisse.',
+          title: 'Consilium regressionis'
+        },
+        'debug-repro': {
+          body: 'Construe minimam reproductionem [bug] et ostende eam deficere. Nulla emendatio antequam reproductio fida sit.',
+          title: 'Construe reproductionem'
+        },
+        'read-stacktrace': {
+          body: 'Lege hoc vestigium acervi, nomina primum membrum quod ad nos pertinet, et dic in quo statu codex tum esset.',
+          title: 'Lege vestigium acervi'
+        },
+        'flaky-test': {
+          body: 'Inveni cur [test] instabilis sit: utrum tempus, status communis an ambitus causa sit? Refer indicia, deinde causam emenda.',
+          title: 'Doma probationem instabilem'
+        },
+        'env-diff': {
+          body: 'Compara ambitum in quo [thing] operatur cum eo in quo deficit: versiones, semitas, variabiles ambitus, permissiones.',
+          title: 'Compara ambitus'
+        },
+        'recover-state': {
+          body: 'Hic status fractus est: [symptom]. Determina quid adhuc integrum sit, eius copiam serva, deinde repara uno gradu verificabili post alium.',
+          title: 'Recupera statum fractum'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Agentes',

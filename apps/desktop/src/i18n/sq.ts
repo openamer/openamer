@@ -2255,6 +2255,296 @@ Lëre bosh për të mbajtur parazgjedhjen ${mode}.`,
         description: 'Shpjego hap pas hapi si funksionon kodi i zgjedhur dhe jep lidhje për skedarët kryesorë.',
         text: 'Shpjego si funksionon kjo dhe më trego skedarët kryesorë.'
       }
+    },
+    promptLab: {
+      title: 'Laboratori i prompteve',
+      description: 'Kërko, shfleto sipas temës ose ruaj promptet e tua.',
+      searchPlaceholder: 'Gjej prompte',
+      saved: 'Promptet e ruajtura',
+      savedEmpty: 'Ende pa prompte të ruajtura',
+      topicsTitle: 'Tema',
+      showLess: 'Shfaq më pak',
+      showMore: 'Shfaq më shumë',
+      filterAll: 'Të gjitha',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Të miat',
+      empty: 'Asnjë prompt nuk përputhet',
+      emptyHint: 'Zgjidh një temë tjetër ose pastro kërkimin.',
+      newPrompt: 'Prompt i ri',
+      newPromptTitle: 'Titulli',
+      newPromptBody: 'Teksti i promptit me [vendmbajtëse]',
+      savePrompt: 'Ruaj promptin',
+      cancelPrompt: 'Anulo',
+      bookmark: 'Shënoje promptin',
+      unsavePrompt: 'Hiq shënimin',
+      removePrompt: 'Fshi promptin',
+      suggestedByCore: 'Sugjeruar nga OpenAmer',
+      createdByYou: 'Krijuar nga ti',
+      insertHint: 'mbi një prompt e fut në kompozitor',
+      topics: {
+        analyze: 'Analizo',
+        ask: 'Pyet',
+        assist: 'Ndihmo',
+        followUp: 'Ndjekje',
+        code: 'Kodo',
+        create: 'Krijo',
+        edit: 'Ndrysho',
+        learn: 'Mëso',
+        optimize: 'Optimizo',
+        personalize: 'Personalizo',
+        prepare: 'Përgatit',
+        troubleshoot: 'Zgjidh probleme'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Krahaso analizën e ndihmuar nga AI me analizën manuale për [purpose]: pikat e forta, pikat e verbëra dhe cila metodë fiton në cilën rast.',
+          title: 'Krahaso AI me analizën manuale'
+        },
+        'compare-options': {
+          body: 'Rendit të mirat dhe të këqijat e [Option A] dhe [Option B] për [project] sipas të njëjtave kritere, pastaj rekomando një me arsyen.',
+          title: 'Pesho opsionet A dhe B'
+        },
+        'compare-history': {
+          body: 'Krahaso si kanë ecur [projects or approaches] gjatë [time range] dhe nxirr mësimet që vlejnë ende.',
+          title: 'Krahaso performancën e kaluar'
+        },
+        'summarize-differences': {
+          body: 'Përmblidh ndryshimet kryesore midis [tool 1] dhe [tool 2] për [use case] në një tabelë: aftësi, kosto, përpjekje, rrezik.',
+          title: 'Përmblidh dallimet e mjeteve'
+        },
+        'root-cause': {
+          body: 'Analizo [symptom] dhe ndaj shkakun rrënjësor nga efekti anësor. Për çdo hipotezë emërto kontrollin që do ta falsifikonte.',
+          title: 'Ndaj shkakun nga simptoma'
+        },
+        'measure-claim': {
+          body: 'Pretendimi im është [claim]. Përcakto matjen e saktë që do ta vërtetonte ose do ta hidhte poshtë, pastaj kryeje dhe raporto numrin.',
+          title: 'Kthe një pretendim në matje'
+        },
+        'clarify-scope': {
+          body: 'Përpara se të zbatosh [task], më bëj pesë pyetjet, përgjigjet e të cilave do ta ndryshonin më shumë dizajnin.',
+          title: 'Qartëso përpara se të ndërtosh'
+        },
+        'challenge-assumptions': {
+          body: 'Listo çdo supozim që ky plan bën për [area]. Shëno cilat janë të verifikuara dhe cilat janë hamendje.',
+          title: 'Zbulo supozime të fshehura'
+        },
+        'whats-missing': {
+          body: 'Çfarë mungon këtu që [goal] të konsiderohet i përfunduar? Emërto mungesat në prova, teste, dokumentacion dhe trajtim të gabimeve veç e veç.',
+          title: 'Çfarë mungon ende'
+        },
+        'decision-record': {
+          body: 'Shkruaj një regjistrim të shkurtër vendimi për [decision]: konteksti, opsionet e shqyrtuara, zgjedhja, pasojat dhe çfarë do ta kundërtonte.',
+          title: 'Shkruaj një regjistrim vendimi'
+        },
+        'second-opinion': {
+          body: 'Vizo si një vlerësues skeptik i [plan or code]. Ku do të betoje se thyhet së pari dhe cili është mbrojtja më e lirë kundër asaj?',
+          title: 'Merr një mendim të dytë'
+        },
+        'plan-my-day': {
+          body: "Rendit punën e hapur në këtë projekt sipas ndikimit dhe zgjidh tri gjërat që duhet t'i bëj sot, me arsyen për secilën.",
+          title: 'Planifiko ditën time'
+        },
+        'summarize-thread': {
+          body: 'Përmbledh këtë bisedë: vendimet e marra, pyetjet e hapura dhe çfarë ndodh më pas. Mbaj nën 150 fjalë.',
+          title: 'Përmbledh këtë temë'
+        },
+        'draft-reply': {
+          body: 'Përgatit një përgjigje për [message] në tonin tim: e shkurtër, faktike, pa mbushje. Emërto gjënën e vetme që më duhet ende prej tyre.',
+          title: 'Përgatit një përgjigje'
+        },
+        checklist: {
+          body: 'Kthe [goal] në një listë kontrolli të renditur me një hap verifikimi për çdo pikë, që asgjë të mos shënohet e përfunduar pa prova.',
+          title: 'Kthe këtë në listë kontrolli'
+        },
+        'meeting-notes': {
+          body: 'Kthe këto shënime në detyra me përgjegjës dhe hap tjetër, pastaj listo çfarë mbetet e papërcaktuar.',
+          title: 'Shënime në veprime'
+        },
+        'resume-work': {
+          body: 'Lexo gjendjen aktuale të këtij projekti dhe më thuaj saktësisht ku ndalëm, çfarë është e verifikuar dhe hapi i vetëm tjetër.',
+          title: 'Vazhdo ku ndalëm'
+        },
+        'find-open-todos': {
+          body: 'Kërko në këtë projekt për TODO, FIXME dhe rrugë kodi të pashkruara, pastaj renditi sipas rrezikut nëse lëhen të paprekë.',
+          title: 'Gjej fundet e hapura'
+        },
+        'recap-session': {
+          body: 'Përmbledh sesionin e fundit mbi [topic]: çfarë ndryshoi në disk, çfarë u pretendua vetëm dhe çfarë ende kërkon provë.',
+          title: 'Përmbledh sesionin e fundit'
+        },
+        'catch-up-changes': {
+          body: 'Më trego çfarë ndryshoi në këtë repo që nga [date or commit] dhe ndaji ndryshimet e sjelljes nga riorganizimet dhe formatimi.',
+          title: 'Përditëso me ndryshimet'
+        },
+        'restore-context': {
+          body: 'Rindërto kontekstin tim për [task] nga repoja dhe shënimet: çfarë bën, si testohet dhe ku zakonisht prishet.',
+          title: 'Rikthe kontekstin tim'
+        },
+        'code-review': {
+          body: 'Shqyrto ndryshimin aktual për regresione, raste kufitare të humbura dhe teste që mungojnë. Raporto gjetjet sipas ashpërsisë, me skedarin dhe rreshtin.',
+          title: 'Rishikim i kodit'
+        },
+        'implementation-plan': {
+          body: 'Shkruaj një plan të shkurtër implementimi përpara se të prekësh kodin: skedarët, radhën e ndryshimeve, rreziqet dhe si verifikohet çdo hap.',
+          title: 'Plan implementimi'
+        },
+        'explain-this': {
+          body: 'Shpjego si funksionon kjo dhe më trego skedarët kyç: pika e hyrjes, rrjedha e të dhënave dhe pjesa jo e dukshme.',
+          title: 'Shpjego këtë kod'
+        },
+        'write-tests': {
+          body: 'Shkruaj testet që i mungojnë këtij ndryshimi, përfshirë një që dështon përpara rregullimit. Ekzekutoji dhe shfaq daljen.',
+          title: 'Shkruaj testet që mungojnë'
+        },
+        'find-bug': {
+          body: 'Gjej pse ndodh [symptom]. Formulo një hipotezë në një kohë, vërtetoje ose hidhe poshtë me një matje dhe vetëm atëherë ndrysho kodin.',
+          title: 'Gjej gabimin'
+        },
+        'tighten-diff': {
+          body: 'Zvogëloje këtë ndryshim në diff-in më të vogël që zgjidh problemin. Listo çfarë do të lije jashtë dhe pse.',
+          title: 'Mbaje diff-in të vogël'
+        },
+        'scaffold-feature': {
+          body: 'Ndërto [feature] nga fillimi në fund: modeli i të dhënave, pika e hyrjes, testet dhe dokumentacioni. Emërto çdo skedar që krijon.',
+          title: 'Ndërto një veçori'
+        },
+        'write-readme': {
+          body: 'Shkruaj një README për këtë projekt: çfarë bën, si ekzekutohet, si verifikohet që funksionon dhe kufijtë e njohur.',
+          title: 'Shkruaj README'
+        },
+        'api-endpoint': {
+          body: 'Shto një pikë fundore për [resource]: rrugën, validimin, rastet e gabimit dhe një test për çdo rast. Ndiq modelet ekzistuese.',
+          title: 'Shto një pikë fundore'
+        },
+        'ui-component': {
+          body: 'Ndërto [component] me primitivët ekzistues: gjendjet për ngarkim, bosh, gabim dhe plot, plus akses përmes tastierës.',
+          title: 'Ndërto një komponent UI'
+        },
+        'sample-data': {
+          body: "Gjenero të dhëna mostër realiste për [entity]: 20 rreshta që zbulojnë rastet kufitare që UI duhet t'i përballojë.",
+          title: 'Gjenero të dhëna mostër'
+        },
+        'rename-across': {
+          body: 'Riemërto [old name] në [new name] kudo që përdoret, përfshirë testet, dokumentacionin dhe konfigurimin. Shfaq listën përpara se të redaktosh.',
+          title: 'Riemërto në të gjithë kodin'
+        },
+        'extract-function': {
+          body: 'Nxirr [block] në një funksion të emërtuar me test. Mbaj sjelljen identike dhe thuaj pse emri është i duhuri.',
+          title: 'Nxirr një funksion'
+        },
+        'migrate-api': {
+          body: 'Migro [call site] në [new API]. Listo çdo ndryshim sjelljeje dhe mbulo secilin me një test.',
+          title: 'Migro në API-në e re'
+        },
+        'update-deps': {
+          body: 'Përditëso [dependency] në versionin më të ri të përputhshëm, ekzekuto kontrollet dhe raporto çfarë u prish me diff-in që e rregulloi.',
+          title: 'Përditëso varësitë'
+        },
+        'format-pass': {
+          body: 'Ekzekuto formatuesin në [path] si commit të veçantë, që ndryshimi real i radhës të jetë i lexueshëm. Vërteto që diff-i është vetëm formatim.',
+          title: 'Kalim vetëm me formatues'
+        },
+        'tour-codebase': {
+          body: 'Më jep një tur leximi të këtij kodi: pesë skedarët që shpjegojnë pjesën më të madhe, në rendin e duhur, me nga një fjali secili.',
+          title: 'Tur në bazën e kodit'
+        },
+        'teach-concept': {
+          body: 'Më mëso [concept] duke nisur nga ajo që di tashmë për [related thing], me një shembull të zgjidhur dhe një grackë.',
+          title: 'Më mëso konceptin'
+        },
+        'trace-dataflow': {
+          body: 'Gjurmo [value] nga ku hyn në sistem deri ku ruhet dhe paraqitet. Emërto çdo hap me skedar dhe funksion.',
+          title: 'Gjurmo rrjedhën e të dhënave'
+        },
+        'quiz-me': {
+          body: 'Më testo për [topic] me pesë pyetje që vështirësohen gradualisht, pastaj shpjego ato që nuk i përgjigjem saktë.',
+          title: 'Më testo'
+        },
+        'reading-list': {
+          body: 'Më jep një listë të shkurtër leximi për [topic]: burimet parësore së pari, për secilën çfarë përgjigjet dhe çfarë jo.',
+          title: 'Përgatit një listë leximi'
+        },
+        'profile-hotpath': {
+          body: 'Profilo [path or function] dhe emërto tre kostot kryesore me numra. Mos ndrysho asgjë derisa matja të përsëritet.',
+          title: 'Profilo rrugën e nxehtë'
+        },
+        'reduce-tokens': {
+          body: 'Përgjysmo koston e tokenëve të [prompt or request] pa humbur pjesët që ndryshojnë përgjigjen. Shfaq para dhe pas.',
+          title: 'Ul koston e tokenëve'
+        },
+        'cache-plan': {
+          body: 'Dizajno cache-in për [call]: çelësi, invalidimi, rreziku i vjetërimit dhe testi që vërteton se një lexim i vjetëruar nuk mund të ndodhë.',
+          title: 'Shto një cache'
+        },
+        'query-tuning': {
+          body: 'Bëj [query] më të shpejtë dhe shfaq planin para dhe pas. Nëse plani nuk ndryshon, thuaje dhe ndal.',
+          title: 'Optimizo query-në'
+        },
+        'bundle-size': {
+          body: 'Shpjego çfarë e bëri [bundle] të rritet me [size] dhe hiqe pa ndryshuar sjelljen. Dëshmo ndryshimin e madhësisë.',
+          title: 'Shrinko bundle-n'
+        },
+        'set-tone': {
+          body: 'Nga tani përgjigju në [tone, p.sh. i shkurt dhe i thjeshtë]. Mbaj kodin dhe commit-et në anglisht.',
+          title: 'Cakto tonin'
+        },
+        'set-format': {
+          body: 'Përgjigju me rezultatin e parë, pastaj me shumë tre rreshta mbështetës. Pa hyrje, pa përmbledhje në fund.',
+          title: 'Cakto formatin e përgjigjes'
+        },
+        'define-boundaries': {
+          body: 'Mbaj mend këto rregulla për këtë projekt: gjithmonë [bëj këtë], kurrë [bëj atë]. Aplikoji pa pyetur përsëri.',
+          title: 'Përcakto çfarë bëhet dhe çfarë nuk bëhet'
+        },
+        'remember-context': {
+          body: 'Ruaje këtë si kontekst të qëndrueshëm: [fakt]. Përdore në sesionet e ardhshme pa pyetur.',
+          title: 'Mbaj mend këtë kontekst'
+        },
+        'explain-my-style': {
+          body: "Lexo mesazhet e mia të fundit dhe përshkruaj stilin tim të punës në pesë pika, pastaj më thuaj çfarë duhet të ndryshoj për t'u përshtatur.",
+          title: 'Lexo stilin tim'
+        },
+        'release-checklist': {
+          body: 'Shkruaj listën e kontrollit të lëshimit për [version]: çfarë verifikohet, çfarë lëshohet, çfarë shpallet dhe çfarë nxit rikthimin.',
+          title: 'Lista e kontrollit të lëshimit'
+        },
+        'migration-plan': {
+          body: 'Shkruaj planin e migrimit për [change]: rendi i hapa, çfarë mund të ekzekutohet dy herë pa rrezik dhe si të verifikohet çdo fazë.',
+          title: 'Plani i migrimit'
+        },
+        'test-plan': {
+          body: 'Shkruaj planin e testimit për [feature]: rastet që kanë rëndësi, një test për secilin dhe cilin do të shkruaje i pari.',
+          title: 'Plani i testimit'
+        },
+        'risk-register': {
+          body: 'Listo rreziqet e [plan] me probabilitet, ndikim dhe sinjalin më të lirë të hershëm për secilin.',
+          title: 'Regjistri i rreziqeve'
+        },
+        'rollback-plan': {
+          body: 'Shkruaj planin e rikthimit për [change]: hapat e saktë prapa, çfarë të dhënash duhet të ruhen dhe si të dëshmohet se rikthimi funksionoi.',
+          title: 'Plani i rikthimit'
+        },
+        'debug-repro': {
+          body: 'Ndërto riprodhimin më të vogël të [bug] dhe trego se si dështon. Asnjë rregullim përpara se riprodhimi të jetë i besueshëm.',
+          title: 'Ndërto një riprodhim'
+        },
+        'read-stacktrace': {
+          body: 'Lexo këtë gjurmë stack-u, emërto kornizën e parë që na përket dhe thuaj në çfarë gjendjeje ishte kodi në atë pikë.',
+          title: 'Lexo gjurmën e stack-ut'
+        },
+        'flaky-test': {
+          body: 'Zbulo pse [test] është i paqëndrueshëm: është kohëzimi, gjendja e përbashkët apo mjedisi? Raporto provat, pastaj rregullo shkakun.',
+          title: 'Zbut një test të paqëndrueshëm'
+        },
+        'env-diff': {
+          body: 'Krahaso mjedisin ku [thing] funksionon me atë ku dështon: versionet, shtigjet, variablat e mjedisit, lejet.',
+          title: 'Krahaso mjediset'
+        },
+        'recover-state': {
+          body: 'Kjo gjendje është e prishur: [symptom]. Përcakto çfarë është ende e paprekur, bëj kopje rezervë të saj, pastaj riparo me nga një hap të verifikueshëm në çdo herë.',
+          title: 'Rikupero një gjendje të prishur'
+        }
+      }
     }
   },
   statusStack: {

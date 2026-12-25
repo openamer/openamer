@@ -1280,6 +1280,296 @@ export const se = defineLocale({
         description: 'Čilge mo válljejuvvon koda doaimma ja čuju deháleamos fiillaide.',
         text: 'Čilge mo dát doaimma ja čuju munnje deháleamos fiillaide.'
       }
+    },
+    promptLab: {
+      title: 'Prompt-laboratoria',
+      description: 'Oza, geahča fáttáid mielde dahje vurke iežat prompttaid.',
+      searchPlaceholder: 'Gávdna prompttaid',
+      saved: 'Vurkejuvvon prompttat',
+      savedEmpty: 'Eai leat vurkejuvvon prompttat vel',
+      topicsTitle: 'Fáttát',
+      showLess: 'Čájet unnit',
+      showMore: 'Čájet eanet',
+      filterAll: 'Buot',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Mu',
+      empty: 'Ii oktage prompta heive',
+      emptyHint: 'Vállje eará fáttá dahje sihkut ohcama.',
+      newPrompt: 'Ođđa prompta',
+      newPromptTitle: 'Bajilčálus',
+      newPromptBody: 'Promptateaksta [plássačujuhusaiguin]',
+      savePrompt: 'Vurke promptta',
+      cancelPrompt: 'Gaskkal',
+      bookmark: 'Merke promptta',
+      unsavePrompt: 'Sihko merke',
+      removePrompt: 'Sihko promptta',
+      suggestedByCore: 'OpenAmer evttohii',
+      createdByYou: 'Don leat ráhkadan',
+      insertHint: 'promptta deaddilin lasiha dan čállinbáikái',
+      topics: {
+        analyze: 'Dulkot',
+        ask: 'Gaskat',
+        assist: 'Avodat',
+        followUp: 'Juohtit',
+        code: 'Koodit',
+        create: 'Ruohtat',
+        edit: 'Muokat',
+        learn: 'Oahppat',
+        optimize: 'Optimisearrut',
+        personalize: 'Persoonaliserut',
+        prepare: 'Valmistat',
+        troubleshoot: 'Viisat viarrat'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Vertta AI-avkkeas analyysi manuála analyysivuođdun [purpose]: vahvuodat, sokeat dálkkut ja káid metoda voahppá káid tillegu.',
+          title: 'Vertta AI manuála analyysivuođdun'
+        },
+        'compare-options': {
+          body: 'Listat [Option A] ja [Option B] árvvu ja heabbásevuotat [project]-ii samid kriteharijjen, ja suohkka gáid mas syyvuođdun.',
+          title: 'Vertta optioita A ja B'
+        },
+        'compare-history': {
+          body: 'Vertta masa [projects or approaches] leat vuoigŋan [time range] ja nuvvat oahppamušat mii vel geljjet.',
+          title: 'Vertta guovččat vuoigŋadusat'
+        },
+        'summarize-differences': {
+          body: 'Summarise [tool 1] ja [tool 2] gaskas olevušat [use case]-ii tabellassa: dálkkut, gáldu, lihkku, risku.',
+          title: 'Summarise tool-differenssat'
+        },
+        'root-cause': {
+          body: 'Analyysat [symptom] ja erotta root cause side effect-id ealla. Namma gáid čájelem mii falsifisearuovutlaš hypoteesat.',
+          title: 'Erotta syy symptom-id ealla'
+        },
+        'measure-claim': {
+          body: 'Mu 나의 väitteen lea [claim]. Määritat dálkkut mii čuovvat dánan, juohtit dánan ja raportat luvvu.',
+          title: 'Muuta väite mittaukseksi'
+        },
+        'clarify-scope': {
+          body: ' manne don implementat [task], gaskat muo five questions mii muovvat design-id]',
+          title: 'Klarifisearut manna don ruohtat'
+        },
+        'challenge-assumptions': {
+          body: 'Listi mii ođđasat dálá planja oiváivuođui [area]. Merka mii lea čuovvun ja mii lea árvstta.',
+          title: 'Oiváivuođui árvstta'
+        },
+        'whats-missing': {
+          body: 'Mii uvvan dálá [goal] mielde? Listi mii uvvan dostošuvvun, testin, dokumentášuvvun ja virhehallu.',
+          title: 'Mii uvvan'
+        },
+        'decision-record': {
+          body: 'Čárre gaskievutna [decision]: konteksta, options, valitna, seuradukset ja mii muovvat dan čalleduvvan.',
+          title: 'Čárre gaskievutna'
+        },
+        'second-opinion': {
+          body: 'Agi skeptiska árvsttá [plan or code]. Dovva mii hárvvoasestu fárru, ja mii lea nuovvun cheapest suojelus?',
+          title: 'Nástte oaiváivuođui'
+        },
+        'plan-my-day': {
+          body: 'Sordá dálá prošektas open work impact mielde ja valit kolme goaba mii don artnait dálá, ja mii lea syvva.',
+          title: 'Planja beaivvi'
+        },
+        'summarize-thread': {
+          body: 'Summarise dálá konversášuvna: gaskievvutna, open questions ja mii happens next. Vuoie 150 sánnat.',
+          title: 'Summarise dálá thread'
+        },
+        'draft-reply': {
+          body: 'Čárre vastaus [message] munen: gaskie, faktat, eará gaskie. Listi mii don nuovvun dálá.',
+          title: 'Čárre vastaus'
+        },
+        checklist: {
+          body: 'Muovva [goal] checklistah, mii lea verification step per item, nuovvun mii eai leat done vuođutten.',
+          title: 'Muovva checklistah'
+        },
+        'meeting-notes': {
+          body: 'Muovva dálá notes action itemsah, mii lea owner ja next step, ja listi mii eai leat valitna.',
+          title: 'Notes action itemsah'
+        },
+        'resume-work': {
+          body: 'Luohtá dálá prošektas ja čállo mii leat stopat, mii lea verified, ja mii lea single next step.',
+          title: 'Johka dálá stopat'
+        },
+        'find-open-todos': {
+          body: 'Search dálá prošektas TODO, FIXME ja half-finished code paths, ja ranka risk mielde.',
+          title: 'Árre open ends'
+        },
+        'recap-session': {
+          body: 'Recap dálá session [topic]: mii muovvui diskas, mii leat claimat, ja mii uvvan proof.',
+          title: 'Recap dálá session'
+        },
+        'catch-up-changes': {
+          body: 'Čállo mii muovvui dálá repo [date or commit] mielde ja separate behaviour changes refactors ja formatting.',
+          title: 'Catch up on changes'
+        },
+        'restore-context': {
+          body: 'Rebuild my context for [task] from the repo and the notes: what it does, how it is tested, and where it usually breaks.',
+          title: 'Restore my context'
+        },
+        'code-review': {
+          body: 'Review the current change for regressions, dropped edge cases and missing tests. Report findings by severity, with the file and line.',
+          title: 'Code review'
+        },
+        'implementation-plan': {
+          body: 'Write a short implementation plan before touching code: files, order of changes, risks, and how each step is verified.',
+          title: 'Implementation plan'
+        },
+        'explain-this': {
+          body: 'Explain how this works and point me to the key files: entry point, data flow, and the non-obvious part.',
+          title: 'Explain this code'
+        },
+        'write-tests': {
+          body: 'Write the tests this change is missing, including one that fails before the fix. Run them and show the output.',
+          title: 'Write the missing tests'
+        },
+        'find-bug': {
+          body: 'Find why [symptom] happens. Form one hypothesis at a time, prove or kill it with a measurement, and only then change code.',
+          title: 'Find the bug'
+        },
+        'tighten-diff': {
+          body: 'Reduce this change to the smallest diff that solves the problem. List what you would leave out and why.',
+          title: 'Keep the diff small'
+        },
+        'scaffold-feature': {
+          body: 'Scaffold [feature] end to end: data model, entry point, tests and docs. Name every file you create.',
+          title: 'Scaffold a feature'
+        },
+        'write-readme': {
+          body: 'Write a README for this project: what it does, how to run it, how to verify it works, and the known limits.',
+          title: 'Write the README'
+        },
+        'api-endpoint': {
+          body: 'Add an endpoint for [resource]: route, validation, error cases and a test per case. Follow the existing patterns.',
+          title: 'Add an endpoint'
+        },
+        'ui-component': {
+          body: 'Build [component] with the existing primitives: states for loading, empty, error and full, plus keyboard access.',
+          title: 'Build a UI component'
+        },
+        'sample-data': {
+          body: 'Generate realistic sample data for [entity]: 20 rows that expose the edge cases the UI must survive.',
+          title: 'Generate sample data'
+        },
+        'rename-across': {
+          body: 'Golla [old name] [new name]-na ovttáidálaš, mieldebiidá testhit, dokumentáshuvnut ja konfigurasuvnut. Näo llista eaippa muohtut.',
+          title: 'Golla ovttáidálaš koodibáshuvnas'
+        },
+        'extract-function': {
+          body: 'Hárre [block] nammajuvvon funksuvnana testin mielde. Dene dálkkas mii lea dálkkas ja čáhá mii namma lea čođđas.',
+          title: 'Hárre funksuvna'
+        },
+        'migrate-api': {
+          body: 'Siidat [call site] [new API]-na. Listá mielde mii muotku lea muuttun ja testá ovttáidálaš.',
+          title: 'Siidat nuoppa API-na'
+        },
+        'update-deps': {
+          body: 'Aktualiseara [dependency] nuoppa kompatibilis versuvnana, juoksut čáhkkehusit ja raporteara mii burtu ja mii korrigivvui.',
+          title: 'Aktualiseara rihkuvvášut'
+        },
+        'format-pass': {
+          body: 'Juoksut formatter [path]-na eaippa commit-na dat nuovtá nuoppa muuttut leat luoktavuođas. Čáhá dat dat lea duđi formatter-muuttut.',
+          title: 'Duđi formatter-pass'
+        },
+        'tour-codebase': {
+          body: 'Näo maná koodibáshuvna: viidá failá mii selituvvat dálkkas, čođđas ræhkkáduvvon, ovttá sentence-na',
+          title: 'Koodibáshuvna-tour'
+        },
+        'teach-concept': {
+          body: 'Oahppamu [concept] dat mii mun ráju dálkkas [related thing]-na, ovttá esimerkkanna ja ovttá varu-vuođas',
+          title: 'Oahppamu konseptta'
+        },
+        'trace-dataflow': {
+          body: 'Juvkká [value] dat mii eajea systéman ja dat mii muitalit ja renderit. Namma ovttá hop failá ja funksuvnana',
+          title: 'Juvkká dátavuođas'
+        },
+        'quiz-me': {
+          body: 'Kysse mun [topic]-na viidá kyssimus mii leat vaigámmá, ja selituvvat dat mii mun eai vástnán',
+          title: 'Kysse mun'
+        },
+        'reading-list': {
+          body: 'An mun lykke llista [topic]-na: primárá lágat vuođđas, ja mii dat vástná ja mii dat eai vástná',
+          title: 'Ráđjo llista'
+        },
+        'profile-hotpath': {
+          body: 'Profilá [path or function] ja namma kolme goahppá kostuvna númerain. Muotta nane mii measurement lea repeattu',
+          title: 'Profilá hot path'
+        },
+        'reduce-tokens': {
+          body: 'Heaba token-kostuvna [prompt or request]-na puolehka dat mii eai muotta vástnása. Näo eaippa ja nuoppa',
+          title: 'Heaba token-kostuvna'
+        },
+        'cache-plan': {
+          body: 'Designá cache [call]-na: key, invalidation, staleness-risku ja test mii čáhá dat stale read eai vuođas',
+          title: 'Laste cáhce'
+        },
+        'query-tuning': {
+          body: 'Dálkka [query] ja čáje plána ovdal ja gávdal. Jos plána ii málmu, soját ja gáddagáldit.',
+          title: 'Jusda [query]'
+        },
+        'bundle-size': {
+          body: 'Čáje maid [bundle] vázzeddi [size] ja gáddage dan ii málmu behtárvuođa. Čáje erohusa.',
+          title: 'Sahpa [bundle]'
+        },
+        'set-tone': {
+          body: 'Dál eahpke válde dát [tone, e.g. blunt and short]. Go ádde koda ja commit-ii English.',
+          title: 'Aske ton'
+        },
+        'set-format': {
+          body: 'Válde bođus guovdda, de eana guovtti golbma lanja. Ii ovdage, ii gihtá áhkká.',
+          title: 'Aske válde háksa'
+        },
+        'define-boundaries': {
+          body: 'Muitte dát rámat dálš projekta: aina [do this], aina [do that] ii. Adde dát dakká ii gaša eahpke.',
+          title: 'Mierce da ja ii do'
+        },
+        'remember-context': {
+          body: 'Buhtte dát kesttán kontekstan: [fact]. Adde dát oahpahuvvon sánádat dakká ii gaša eahpke.',
+          title: 'Muitte dát kontekstus'
+        },
+        'explain-my-style': {
+          body: 'Lođe mođi boađažat ja mierce mođe bargostáyla guovtti čuđi, de válde dan, maid don galvvat muđu.',
+          title: 'Lođe mođe stáyla'
+        },
+        'release-checklist': {
+          body: 'Čáje release-gáldan [version]: mii lea oččálas, mii lea boahtán, mii lea almmus, ja rollback-trigger.',
+          title: 'Release-gáldan'
+        },
+        'migration-plan': {
+          body: 'Čáje migraššunplána [change]: fárta jahkebáđi, mii lea sähttá dušše geasset, ja movt oččádat jahke stáža.',
+          title: 'Migraššunplána'
+        },
+        'test-plan': {
+          body: 'Čáje testplána [feature]: ođđat mat lea dehá, okti test jieđat, ja movt don čáješi vuolde.',
+          title: 'Testplána'
+        },
+        'risk-register': {
+          body: 'Listje riskat [plan] sohkkudallojgi, ádjádat ja okti oahppalaččat oahpu signála jieđat.',
+          title: 'Riskaregister'
+        },
+        'rollback-plan': {
+          body: 'Čáje rollback-plána [change]: tähtit jahkebáđi dušše, mii data lea sähttá gáddagáldit, ja movt oččádat rollback bargá.',
+          title: 'Rollback-plána'
+        },
+        'debug-repro': {
+          body: 'Ráhkat unnimus reprodukšuvnna [bug] ja čájehit dan feailamin. Ii čoavddus ovdalgo reprodukšuvdna lea luohtehahtton.',
+          title: 'Ráhkat reprodukšuvnna'
+        },
+        'read-stacktrace': {
+          body: 'Loga dán stákkalávža, namut vuosttaš rámma mii gullá midjiide, ja muital mii dilis koda lei dan botta.',
+          title: 'Loga stákkalávža'
+        },
+        'flaky-test': {
+          body: 'Gávdna manin [test] lea eahpolaš: lea go sivas áigi, juogaduvvon dilli vai biras? Muital duođaštusat, de divut siva.',
+          title: 'Dápma eahpolaš testa'
+        },
+        'env-diff': {
+          body: 'Vearddá birasa gos [thing] doaibmá dan birrasii gos dat feailla: veršuvnnat, bálggit, birasvariáblat, lohkosat.',
+          title: 'Vearddá birasiid'
+        },
+        'recover-state': {
+          body: 'Dát dilli lea rikkojun: [symptom]. Gávdna mii lea ain ollis, vurke dan, de divut ovtta duođaštuvvon lávkki hávil.',
+          title: 'Rievdat rikkojun dilli'
+        }
+      }
     }
   },
   install: {

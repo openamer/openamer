@@ -2259,6 +2259,296 @@ Déjalo en blanco para mantener el valor predeterminado de ${mode}.`,
         description: 'Analiza cómo funciona el código seleccionado y vincula los archivos clave.',
         text: 'Por favor, explica cómo funciona esto e indícame los archivos clave.'
       }
+    },
+    promptLab: {
+      title: 'Laboratorio de prompts',
+      description: 'Busca, explora por tema o guarda tus propios prompts.',
+      searchPlaceholder: 'Buscar prompts',
+      saved: 'Prompts guardados',
+      savedEmpty: 'Aún no hay prompts guardados',
+      topicsTitle: 'Temas',
+      showLess: 'Mostrar menos',
+      showMore: 'Mostrar más',
+      filterAll: 'Todos',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Míos',
+      empty: 'Ningún prompt coincide',
+      emptyHint: 'Elige otro tema o borra la búsqueda.',
+      newPrompt: 'Nuevo prompt',
+      newPromptTitle: 'Título',
+      newPromptBody: 'Texto del prompt con [marcadores de posición]',
+      savePrompt: 'Guardar prompt',
+      cancelPrompt: 'Cancelar',
+      bookmark: 'Marcar prompt',
+      unsavePrompt: 'Quitar marcador',
+      removePrompt: 'Eliminar prompt',
+      suggestedByCore: 'Sugerido por OpenAmer',
+      createdByYou: 'Creado por ti',
+      insertHint: 'en un prompt lo inserta en el compositor',
+      topics: {
+        analyze: 'Analizar',
+        ask: 'Preguntar',
+        assist: 'Asistir',
+        followUp: 'Seguimiento',
+        code: 'Código',
+        create: 'Crear',
+        edit: 'Editar',
+        learn: 'Aprender',
+        optimize: 'Optimizar',
+        personalize: 'Personalizar',
+        prepare: 'Preparar',
+        troubleshoot: 'Diagnosticar'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Compara el análisis asistido por IA con el análisis manual para [propósito]: fortalezas, puntos ciegos y qué método gana en cada caso.',
+          title: 'Comparar IA con análisis manual'
+        },
+        'compare-options': {
+          body: 'Enumera pros y contras de [Opción A] y [Opción B] para [proyecto] con los mismos criterios y recomienda una con el motivo.',
+          title: 'Sopesar opciones A y B'
+        },
+        'compare-history': {
+          body: 'Compara cómo rindieron [proyectos o enfoques] durante [rango de tiempo] y extrae las lecciones que aún aplican.',
+          title: 'Comparar rendimiento pasado'
+        },
+        'summarize-differences': {
+          body: 'Resume en una tabla las diferencias clave entre [herramienta 1] y [herramienta 2] para [caso de uso]: capacidad, costo, esfuerzo, riesgo.',
+          title: 'Resumir diferencias entre herramientas'
+        },
+        'root-cause': {
+          body: 'Analiza [síntoma] y separa la causa raíz del efecto secundario. Para cada hipótesis, indica la comprobación que la refutaría.',
+          title: 'Separar causa de síntoma'
+        },
+        'measure-claim': {
+          body: 'Mi afirmación es [afirmación]. Define la medición exacta que la probaría o refutaría, luego ejecútala e informa el número.',
+          title: 'Convertir una afirmación en medición'
+        },
+        'clarify-scope': {
+          body: 'Antes de implementar [tarea], hazme las cinco preguntas cuyas respuestas cambiarían más el diseño.',
+          title: 'Aclarar antes de construir'
+        },
+        'challenge-assumptions': {
+          body: 'Enumera cada suposición que este plan hace sobre [area]. Marca cuáles están verificadas y cuáles son suposiciones.',
+          title: 'Revela las suposiciones ocultas'
+        },
+        'whats-missing': {
+          body: '¿Qué falta aquí para dar [goal] por terminado? Nombra por separado las carencias de evidencia, pruebas, documentación y manejo de errores.',
+          title: 'Qué falta aún'
+        },
+        'decision-record': {
+          body: 'Escribe un registro de decisión breve para [decision]: contexto, opciones consideradas, elección, consecuencias y qué la revertiría.',
+          title: 'Escribe un registro de decisión'
+        },
+        'second-opinion': {
+          body: 'Actúa como revisor escéptico de [plan or code]. ¿Dónde apostarías a que se rompe primero y cuál es la protección más barata contra eso?',
+          title: 'Pide una segunda opinión'
+        },
+        'plan-my-day': {
+          body: 'Ordena el trabajo pendiente de este proyecto por impacto y elige las tres cosas que debería hacer hoy, con el motivo de cada una.',
+          title: 'Planifica mi día'
+        },
+        'summarize-thread': {
+          body: 'Resume esta conversación: decisiones tomadas, preguntas abiertas y qué sigue. Máximo 150 palabras.',
+          title: 'Resume este hilo'
+        },
+        'draft-reply': {
+          body: 'Redacta una respuesta a [message] en mi tono: breve, factual, sin relleno. Nombra lo único que aún necesito de ellos.',
+          title: 'Redacta una respuesta'
+        },
+        checklist: {
+          body: 'Convierte [goal] en una lista de pasos ordenada con una verificación por cada punto, para que nada pueda marcarse como hecho sin evidencia.',
+          title: 'Convierte esto en una lista de verificación'
+        },
+        'meeting-notes': {
+          body: 'Convierte estas notas en tareas con responsable y siguiente paso, y luego enumera lo que sigue sin decidir.',
+          title: 'Notas en acciones'
+        },
+        'resume-work': {
+          body: 'Lee el estado actual de este proyecto y dime exactamente dónde nos quedamos, qué está verificado y cuál es el siguiente paso.',
+          title: 'Retoma donde lo dejamos'
+        },
+        'find-open-todos': {
+          body: 'Busca en este proyecto TODO, FIXME y rutas de código a medio terminar, y ordénalas por riesgo si se dejan sin tocar.',
+          title: 'Encuentra cabos sueltos'
+        },
+        'recap-session': {
+          body: 'Haz un resumen de la última sesión sobre [topic]: qué cambió en disco, qué solo se afirmó y qué aún necesita pruebas.',
+          title: 'Resume la última sesión'
+        },
+        'catch-up-changes': {
+          body: 'Muéstrame qué cambió en este repositorio desde [date or commit] y separa los cambios de comportamiento de las refactorizaciones y el formato.',
+          title: 'Ponte al día con los cambios'
+        },
+        'restore-context': {
+          body: 'Reconstruye mi contexto para [task] a partir del repositorio y las notas: qué hace, cómo se prueba y dónde suele fallar.',
+          title: 'Restaura mi contexto'
+        },
+        'code-review': {
+          body: 'Revisa el cambio actual en busca de regresiones, casos límite omitidos y pruebas faltantes. Informa los hallazgos por gravedad, con el archivo y la línea.',
+          title: 'Revisión de código'
+        },
+        'implementation-plan': {
+          body: 'Escribe un plan de implementación breve antes de tocar el código: archivos, orden de cambios, riesgos y cómo se verifica cada paso.',
+          title: 'Plan de implementación'
+        },
+        'explain-this': {
+          body: 'Explica cómo funciona esto y señálame los archivos clave: punto de entrada, flujo de datos y la parte no obvia.',
+          title: 'Explica este código'
+        },
+        'write-tests': {
+          body: 'Escribe las pruebas que le faltan a este cambio, incluida una que falle antes de la corrección. Ejecútalas y muestra la salida.',
+          title: 'Escribe las pruebas faltantes'
+        },
+        'find-bug': {
+          body: 'Averigua por qué ocurre [symptom]. Formula una hipótesis a la vez, confírmala o descártala con una medición y solo entonces cambia el código.',
+          title: 'Encuentra el error'
+        },
+        'tighten-diff': {
+          body: 'Reduce este cambio a la diferencia más pequeña que resuelva el problema. Enumera qué dejarías fuera y por qué.',
+          title: 'Mantén la diferencia pequeña'
+        },
+        'scaffold-feature': {
+          body: 'Prepara [feature] de principio a fin: modelo de datos, punto de entrada, pruebas y documentación. Nombra cada archivo que crees.',
+          title: 'Prepara una funcionalidad'
+        },
+        'write-readme': {
+          body: 'Escribe un README para este proyecto: qué hace, cómo ejecutarlo, cómo verificar que funciona y los límites conocidos.',
+          title: 'Escribe el README'
+        },
+        'api-endpoint': {
+          body: 'Añade un endpoint para [resource]: ruta, validación, casos de error y una prueba por caso. Sigue los patrones existentes.',
+          title: 'Añade un endpoint'
+        },
+        'ui-component': {
+          body: 'Construye [component] con las primitivas existentes: estados de carga, vacío, error y completo, además de acceso por teclado.',
+          title: 'Construye un componente de UI'
+        },
+        'sample-data': {
+          body: 'Genera datos de muestra realistas para [entity]: 20 filas que expongan los casos límite que la UI debe soportar.',
+          title: 'Genera datos de muestra'
+        },
+        'rename-across': {
+          body: 'Renombra [old name] a [new name] en todos los lugares donde se usa, incluidos tests, docs y configuración. Muestra la lista antes de editar.',
+          title: 'Renombrar en todo el código'
+        },
+        'extract-function': {
+          body: 'Extrae [block] a una función con nombre y un test. Mantén el comportamiento idéntico y explica por qué el nombre es el adecuado.',
+          title: 'Extraer una función'
+        },
+        'migrate-api': {
+          body: 'Migra [call site] a [new API]. Enumera todas las diferencias de comportamiento y cubre cada una con un test.',
+          title: 'Migrar a la nueva API'
+        },
+        'update-deps': {
+          body: 'Actualiza [dependency] a la versión compatible más reciente, ejecuta las comprobaciones e informa de qué se rompió junto con el diff que lo arregló.',
+          title: 'Actualizar dependencias'
+        },
+        'format-pass': {
+          body: 'Ejecuta el formateador en [path] como un commit aparte para que el próximo cambio real sea legible. Demuestra que el diff es solo de formato.',
+          title: 'Pasada solo de formato'
+        },
+        'tour-codebase': {
+          body: 'Hazme una visita guiada de lectura de este código: los cinco archivos que mejor lo explican, en el orden correcto, con una frase cada uno.',
+          title: 'Recorrer el código'
+        },
+        'teach-concept': {
+          body: 'Enséñame [concept] empezando por lo que ya sé de [related thing], con un ejemplo resuelto y una trampa.',
+          title: 'Enséñame el concepto'
+        },
+        'trace-dataflow': {
+          body: 'Rastrea [value] desde donde entra al sistema hasta donde se almacena y se renderiza. Nombra cada salto por archivo y función.',
+          title: 'Rastrear el flujo de datos'
+        },
+        'quiz-me': {
+          body: 'Hazme un cuestionario sobre [topic] con cinco preguntas de dificultad creciente y luego explica las que falle.',
+          title: 'Cuestionario'
+        },
+        'reading-list': {
+          body: 'Dame una lista breve de lectura sobre [topic]: primero las fuentes primarias y, para cada una, qué responde y qué no.',
+          title: 'Curar una lista de lectura'
+        },
+        'profile-hotpath': {
+          body: 'Perfila [path or function] y señala los tres mayores costes con números. No cambies nada hasta repetir la medición.',
+          title: 'Perfilar la ruta crítica'
+        },
+        'reduce-tokens': {
+          body: 'Reduce a la mitad el coste de tokens de [prompt or request] sin perder las partes que cambian la respuesta. Muestra el antes y el después.',
+          title: 'Reducir el coste de tokens'
+        },
+        'cache-plan': {
+          body: 'Diseña la caché para [call]: clave, invalidación, riesgo de obsolescencia y el test que demuestra que no puede ocurrir una lectura obsoleta.',
+          title: 'Añadir una caché'
+        },
+        'query-tuning': {
+          body: 'Haz que [query] sea más rápido y muestra el plan antes y después. Si el plan no cambia, dilo y detente.',
+          title: 'Ajustar la consulta'
+        },
+        'bundle-size': {
+          body: 'Explica qué hizo que [bundle] creciera [size] y elimínalo sin cambiar el comportamiento. Demuestra la diferencia de tamaño.',
+          title: 'Reducir el bundle'
+        },
+        'set-tone': {
+          body: 'A partir de ahora responde en [tone, e.g. blunt and short]. Mantén el código y los commits en inglés.',
+          title: 'Fijar el tono'
+        },
+        'set-format': {
+          body: 'Responde con el resultado primero y luego como máximo tres líneas de apoyo. Sin preámbulo ni resumen al final.',
+          title: 'Fijar el formato de respuesta'
+        },
+        'define-boundaries': {
+          body: 'Recuerda estas reglas para este proyecto: siempre [do this], nunca [do that]. Aplícalas sin volver a preguntar.',
+          title: 'Definir qué hacer y qué no'
+        },
+        'remember-context': {
+          body: 'Guarda esto como contexto permanente: [fact]. Úsalo en sesiones futuras sin preguntar.',
+          title: 'Recordar este contexto'
+        },
+        'explain-my-style': {
+          body: 'Lee mis últimos mensajes y describe mi estilo de trabajo en cinco puntos, luego dime qué deberías cambiar para ajustarte a él.',
+          title: 'Leer mi estilo'
+        },
+        'release-checklist': {
+          body: 'Escribe la lista de verificación de la versión [version]: qué se verifica, qué se lanza, qué se anuncia y el disparador de reversión.',
+          title: 'Lista de verificación de la versión'
+        },
+        'migration-plan': {
+          body: 'Escribe el plan de migración para [change]: orden de los pasos, qué se puede ejecutar dos veces de forma segura y cómo verificar cada etapa.',
+          title: 'Plan de migración'
+        },
+        'test-plan': {
+          body: 'Escribe el plan de pruebas para [feature]: los casos que importan, una prueba por caso y cuál escribirías primero.',
+          title: 'Plan de pruebas'
+        },
+        'risk-register': {
+          body: 'Enumera los riesgos de [plan] con probabilidad, impacto y la señal temprana más barata para cada uno.',
+          title: 'Registro de riesgos'
+        },
+        'rollback-plan': {
+          body: 'Escribe el plan de reversión para [change]: pasos exactos para volver atrás, qué datos deben conservarse y cómo demostrar que la reversión funcionó.',
+          title: 'Plan de reversión'
+        },
+        'debug-repro': {
+          body: 'Crea la reproducción más pequeña de [bug] y muéstrala fallando. No arregles nada hasta que la reproducción sea fiable.',
+          title: 'Crea una reproducción'
+        },
+        'read-stacktrace': {
+          body: 'Lee este stack trace, nombra el primer frame que es nuestro y di en qué estado estaba el código en ese punto.',
+          title: 'Lee el stack trace'
+        },
+        'flaky-test': {
+          body: 'Averigua por qué [test] es inestable: ¿es el timing, el estado compartido o el entorno? Reporta las pruebas y luego corrige la causa.',
+          title: 'Controla un test inestable'
+        },
+        'env-diff': {
+          body: 'Compara el entorno donde [thing] funciona con el que falla: versiones, rutas, variables de entorno, permisos.',
+          title: 'Compara entornos'
+        },
+        'recover-state': {
+          body: 'Este estado está roto: [symptom]. Determina qué sigue intacto, haz una copia de seguridad y repara con un paso verificable a la vez.',
+          title: 'Recupera un estado roto'
+        }
+      }
     }
   },
   statusStack: {

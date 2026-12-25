@@ -1098,6 +1098,8 @@ def main() -> int:
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--limit", type=int, default=0, help="max batches (0 = all)")
     ap.add_argument("--model", default="", help="force one backend by name")
+    ap.add_argument("--only-prefix", default="",
+                    help="translate only paths starting with this prefix (e.g. composer.promptLab)")
     args = ap.parse_args()
 
     locale = args.locale
@@ -1158,11 +1160,22 @@ def main() -> int:
         if is_broken(p, tgt_text[p]):
             print(f"  re-translating {p} (broken placeholders)", file=sys.stderr)
             missing.append(p)
+    if args.only_prefix:
+        # Focused passes (one section at a time) so a section can be landed
+        # in every locale without waiting for the whole catalog gap.
+        missing = [p for p in missing if p.startswith(args.only_prefix)]
+
     print(f"{locale}: {len(en_text)} English strings, {len(missing)} to translate")
     if args.dry_run:
         for p in missing[:30]:
             print(f"  {p}: {en_text[p][:70]}")
         return 0
+
+    if args.only_prefix:
+        # Focused passes (one section at a time) so a section can be landed
+        # in every locale without waiting for the whole catalog gap.
+        missing = [p for p in missing if p.startswith(args.only_prefix)]
+        print(f"{locale}: {len(missing)} strings under {args.only_prefix}")
 
     # keep only translatable kinds
     todo = [p for p in missing if en_text[p].strip()]

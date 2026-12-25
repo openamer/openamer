@@ -1416,7 +1416,297 @@ export const sc = defineLocale({
     couldNotPreview: label => `Non si podet previsualizare ${label}`,
     removeAttachment: label => `Elimina ${label}`,
     themeTryPre: 'Prova ',
-    url: 'URL…'
+    url: 'URL…',
+    promptLab: {
+      title: 'Laboratoriu de prompt',
+      description: 'Cherca, naviga per topicu, o salva sos tuos prompts.',
+      searchPlaceholder: 'Cherca prompts',
+      saved: 'Prompts salbados',
+      savedEmpty: 'Non hay ancora prompts salbados',
+      topicsTitle: 'Topicus',
+      showLess: 'Muestra menos',
+      showMore: 'Muestra más',
+      filterAll: 'Todus',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Meus',
+      empty: 'Nun hay nessun prompt',
+      emptyHint: 'Scodiga unu atru topicu o acontza sa ricerca.',
+      newPrompt: 'Prompt nou',
+      newPromptTitle: 'Títulu',
+      newPromptBody: 'Testu de prompt cun [placeholders]',
+      savePrompt: 'Salva prompt',
+      cancelPrompt: 'Annulla',
+      bookmark: 'Agiunge prompt a sos preferidos',
+      unsavePrompt: 'Biffa prompt de sos preferidos',
+      removePrompt: 'Elìmina prompt',
+      suggestedByCore: 'Sugeridu de OpenAmer',
+      createdByYou: 'Creadu de te',
+      insertHint: 'Unu cliccu in unu prompt lo insert in su compositori',
+      topics: {
+        analyze: 'Analiza',
+        ask: 'Dimanda',
+        assist: 'Assiste',
+        followUp: 'Seguitu',
+        code: 'Còdighe',
+        create: 'Crea',
+        edit: 'Modifica',
+        learn: 'Impara',
+        optimize: 'Otimiza',
+        personalize: 'Personaliza',
+        prepare: 'Prepara',
+        troubleshoot: 'Trubbulla'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: "Compara s'anàlisi assistida da AI cun s'anàlisi manuale pro [obietivu]: forturas, puntos ciechi e cale mètodu vince in cale casu.",
+          title: 'Compara AI cun anàlisi manuale'
+        },
+        'compare-options': {
+          body: 'Faki unu elencu de prò e contras de [Opzione A] e [Opzione B] pro [progettu] cun los mismos critèrios, e appoi cussigia unu cun sa rason.',
+          title: "Pesa s'opzioni A e B"
+        },
+        'compare-history': {
+          body: 'Compara comente [progettos o arreldos] ant fint [perìodu] e tira a sa manu sas leziones chi valint ancora.',
+          title: 'Compara su rendimentu passadu'
+        },
+        'summarize-differences': {
+          body: "Faki unu resùmenu de sas diferéncias clave entre [utensile 1] e [utensile 2] pro [casu d'uso] in una taula: capatzità, costu, isforzu, rischiu.",
+          title: 'Faki unu resùmenu de sas diferéncias de sos utensiles'
+        },
+        'root-cause': {
+          body: "Analiza [sintomu] e separa sa causa originale de s'efectu secundariu. Pro cada ipotesi nomina su cuntrrollu chi la falsificaria.",
+          title: 'Separa causa de sintomu'
+        },
+        'measure-claim': {
+          body: 'Mia afirmatzione est [afirmatzione]. Defini sa misuratzione esatta chi la dimostraret o la refutaret, e poe la fati e dimostra su nùmeru.',
+          title: 'Converte sa afirmatzione in una misuratzione'
+        },
+        'clarify-scope': {
+          body: 'In antis de implementare [compitu], dimandami sas cinco dimandas cussas rispostas cambiarìant de prus su disegnu.',
+          title: 'Clarifica in antis de costruere'
+        },
+        'challenge-assumptions': {
+          body: 'Elencu cada ipotesi de custu planu subra [area]. Marca sas chinas verificadas e sas chinas sunt mere intuitsiones.',
+          title: 'Espone sas ipotesi occulte'
+        },
+        'whats-missing': {
+          body: 'Chiddu manca inie pro dè [goal] fatu? Nómena sos lacunos in sa evidénzia, in sos testes, in sa documentatzione e in su trattamentu de sos errores, cadaunu a parte.',
+          title: 'Chiddu manca ancora'
+        },
+        'decision-record': {
+          body: "Scrie un registru de decisiones curtu pro [decision]: contestu, opzioniunas cunsideradas, scelta, consequéntzias e chiddu l'converteria.",
+          title: 'Scrie un registru de decisiones'
+        },
+        'second-opinion': {
+          body: 'Agi comu unu revisore escépticu de [plan or code]. Inue apustares custu siat a bruttare primu, e custu est su guardu prus baratu contra de iddu?',
+          title: 'Obtén una segunda opinión'
+        },
+        'plan-my-day': {
+          body: 'Ordina su traballu ancora apertu de custu progetu pro impattu e piglia sas tres cosas chi depessu fàghere oe, cun sa rason de cada una.',
+          title: 'Planifica sa mea dies'
+        },
+        'summarize-thread': {
+          body: 'Resume custu cunversu: decisiones fattas, preguntas abertas e chiddu happenet a pustis. Manteneilu suta de 150 parolas.',
+          title: 'Resume custu filu'
+        },
+        'draft-reply': {
+          body: 'Prepara una risposta a [message] in sa mea boche: curta, fattuale, senza pì. Nómena sa cosa una chi manca ancora de issos.',
+          title: 'Prepara una risposta'
+        },
+        checklist: {
+          body: 'Converte [goal] in una lista de còmpidos ordinada cun unu passu de verificatzione pro cada elementu, pro chi niente siat marcadu fatu senza evidénzia.',
+          title: 'Converte custu in una lista de còmpidos'
+        },
+        'meeting-notes': {
+          body: 'Converte custas notas in còmpidos de azione cun responsabile e passu uguiente, e a pustis elenca chiddu chi est ancora indezisu.',
+          title: 'Notas in aziones'
+        },
+        'resume-work': {
+          body: 'Leghe su statu atual de custu progetu e dimmi inie esattamentu inue semus zastados, chiddu est verificadu e su passu uguiente unicu.',
+          title: 'Resume inue semus zastados'
+        },
+        'find-open-todos': {
+          body: 'Busca in custu progetu TODO, FIXME e camins de còdigus a mezu fintziados, e a pustis ordina los pro riscu si los lassias in pace.',
+          title: 'Trova sos finales aperti'
+        },
+        'recap-session': {
+          body: "Fà unu ricapitulu de s'última sesione subra [topic]: chiddu est cambiadu in discu, chiddu est stàidu solo fattu a parolu e chiddu est ancora da dimostrare.",
+          title: "Fà unu ricapitulu de s'última sesione"
+        },
+        'catch-up-changes': {
+          body: 'Dimmi chiddu est cambiadu in custu repositoriu de [date or commit] e separa sos càmbios de cumpurtamentu de sa refactoritzatzione e de sa formattatzione.',
+          title: 'Cattare a sos cambiamenti'
+        },
+        'restore-context': {
+          body: 'Rebuildi mi contextu per [task] de sa repo e de sa notari: qué fa, coméntestu e dove si rompe di solito.',
+          title: 'Restore mi contextu'
+        },
+        'code-review': {
+          body: 'Revísi sa cambiamenti attuali per regressos, casi caíde e teste mancanti. Reporta os resultas per severitá, con o fiche e a línia.',
+          title: 'Revisión de codi'
+        },
+        'implementation-plan': {
+          body: "Scríbi un planu d'implementación curt abans de toccare codi: fiche, orde de cambis, riscos, e com cada pas é verificáu.",
+          title: "Planu d'implementación"
+        },
+        'explain-this': {
+          body: "Explica com funziona e indícami os fiche chiave: punto d'entrada, fluxu de datos, e a part non obvia.",
+          title: 'Explica codi'
+        },
+        'write-tests': {
+          body: 'Scríbi teste chi mancan a ista cambiamento, incluíndu unu che falla avant de fixare. Eseguili e mostra o outu.',
+          title: 'Scríbi teste mancați'
+        },
+        'find-bug': {
+          body: "Trova per qué [sintomma] accade. Forma un'ipotesi a un temps, prova o ammazza cuns medichis, e sópoi poi cambia codi.",
+          title: 'Trova a buggía'
+        },
+        'tighten-diff': {
+          body: "Ridu cchiù a diff chistu cambiamento ch'e risolve o problema. Liscia o cosa ti lasceri fora e per qué.",
+          title: 'Mantén a diff curt'
+        },
+        'scaffold-feature': {
+          body: "Scafòldi [feature] de fin a fin: modelu de datos, punto d'entrada, teste e documenta. Nomi o fiche chi crei.",
+          title: 'Scafòldi una feature'
+        },
+        'write-readme': {
+          body: 'Scríbi un README pro ista progettu: qué fa, coméntestu a runnare, coméntestu a verificare chi funziona, e os lìmits chi sappia.',
+          title: 'Scríbi un README'
+        },
+        'api-endpoint': {
+          body: "Addi un endpoint pro [resource]: route, validation, casi d'errore e un test per cada casu. Segui os patróns chi esistén.",
+          title: 'Addi un endpoint'
+        },
+        'ui-component': {
+          body: 'Buildi [component] cun ista primitives esistén: states pro loading, empty, error e full, plus accessu de tecladu.',
+          title: 'Buildi un componentu UI'
+        },
+        'sample-data': {
+          body: "Genera datos de mostra realisti pro [entity]: 20 file che esponen os casos límite ch'e deve sopravvivere a ista UI.",
+          title: 'Genera datos de mostra'
+        },
+        'rename-across': {
+          body: 'Rinomina [old name] in [new name] in cadae tzetu de su usu, includende sos test, sa documentatzione e sa configuratzione. Amostra sa lista antes de modificare.',
+          title: 'Rinomina in totu su còdeice'
+        },
+        'extract-function': {
+          body: 'Extrae [block] in una funzione nominada cun unu test. Mantene su comportamentu identicu e dimonstra per chi su nomenu est giustu.',
+          title: 'Extrae una funzione'
+        },
+        'migrate-api': {
+          body: 'Migra [call site] a [new API]. Elencu cada diferentzia de comportamentu e coperrit una cun unu test.',
+          title: 'Migra a sa nova API'
+        },
+        'update-deps': {
+          body: "Actualiza [dependency] a sa versione compatibile prena più recente, fura sos controllos, e dimonstra sas cosas chi sunt rutadas cun su diff chi l'at fixada.",
+          title: 'Actualiza sas dependéntzias'
+        },
+        'format-pass': {
+          body: 'Fura su formatatore in [path] comente unu commit separatu, pro chi su mudatzione vera chi venit siat leghjibile. Dimonstra chi su diff est solo de formatatzione.',
+          title: 'Passu solo de formatatzione'
+        },
+        'tour-codebase': {
+          body: 'Fatzmi unu turu de letura de custu còdeice: sos cinque archivos chi isplicant su prus de elu, in su ordine giustu, cun una frase cadaunu.',
+          title: 'Fatzi unu turu de su còdeice'
+        },
+        'teach-concept': {
+          body: 'Insegna mi [concept] partende da sas cosa chi so già de [related thing], cun unu esempiu resoltu e una trappula.',
+          title: 'Insegna mi su cuncettu'
+        },
+        'trace-dataflow': {
+          body: "Segui [value] da ind'e cussu intrat in su sistema a ind'e cussu est memorizadu e renderizadu. Nòmina cada passu cun su archivo e sa funzione.",
+          title: 'Segui su flussu de sos datos'
+        },
+        'quiz-me': {
+          body: 'Fatzmi unu quiz in [topic] cun cinco domandas chi devenint prì difecili, e po cospetta mi sas chi fallu.',
+          title: 'Fatzmi unu quiz'
+        },
+        'reading-list': {
+          body: 'Fatzmi una lista de letura curtia in [topic]: primu sas fontes primàrias, e pro cadauna sas cosa chi rispondet e sas chi no.',
+          title: 'Prepara una lista de letura'
+        },
+        'profile-hotpath': {
+          body: 'Profila [path or function] e nòmina sos tres custos prì mannos cun nùmerus. No mudare nudda finché sa misuratzione no est repetida.',
+          title: 'Profila su passu calente'
+        },
+        'reduce-tokens': {
+          body: 'Ridù su costu de tokens de [prompt or request] a sa metade chene perdere sas partes chi mudant sa risposta. Amostra su prima e su dopu.',
+          title: 'Ridù su costu de tokens'
+        },
+        'cache-plan': {
+          body: 'Disena sa cache de [call]: sa chave, sa invalidatzione, su rischiu de vetustumèntu e su test chi dimonstra chi no si pò leghere una dati vetusta.',
+          title: 'Agiungi una cache'
+        },
+        'query-tuning': {
+          body: 'Rendi [query] più rapida e mostra su plan prima e dopo. Se su plan non cambiat, dillo e fermati.',
+          title: 'Ottimiza sa query'
+        },
+        'bundle-size': {
+          body: 'Spiega cosa ha fatto crèscere [bundle] de [size] e rimuovilo senza cambiare su comportamentu. Dimostra sa differenza de dimensione.',
+          title: 'Riduci su bundle'
+        },
+        'set-tone': {
+          body: 'Da custu momentu in poi rispondi in [tone, e.g. blunt and short]. Manteni su còdigu e sos commit in inglese.',
+          title: 'Imposta su tonu'
+        },
+        'set-format': {
+          body: 'Rispondi primu cun su resultadu, poi cun custu massimu tres linies de supportu. Semu preambolu, semu riassuntu a sa fine.',
+          title: 'Imposta su formatu de sa risposta'
+        },
+        'define-boundaries': {
+          body: 'Rimanere custas regulas pro custu progettu: semper [fai custu], mai [fai custu]. Aplicalas senza domandare a novu.',
+          title: 'Defini custu e custu no'
+        },
+        'remember-context': {
+          body: 'Custodia custu comu contestu durabile: [fact]. Usalo in sessiones futuras senza domandare.',
+          title: 'Rimanere custu contestu'
+        },
+        'explain-my-style': {
+          body: 'Lìgi sos meus ùltimos messajos e descrivi su meu modu de traballare in cincu puntos, poi dimmi cosa dies cambiare pro adattare.',
+          title: 'Lìgi su meu stile'
+        },
+        'release-checklist': {
+          body: 'Scrivi sa checklist de release pro [version]: cosa est verificadu, cosa partit, cosa est annunziadu, e su trigger de rollback.',
+          title: 'Checklist de release'
+        },
+        'migration-plan': {
+          body: 'Scrivi su plan de migratzione pro [change]: ordine de sos passos, cosa curret duas burtzes in seguridade, e comente verificare cada etapa.',
+          title: 'Plan de migratzione'
+        },
+        'test-plan': {
+          body: 'Scrivi su plan de test pro [feature]: sos casos chi contant, unu test pro cada unu, e quale scriverias primu.',
+          title: 'Plan de test'
+        },
+        'risk-register': {
+          body: 'Lista sos riscos de [plan] cun probabilidade, impactu e su segnale primu più economicu pro cada unu.',
+          title: 'Registru de riscos'
+        },
+        'rollback-plan': {
+          body: 'Scrivi su plan de rollback pro [change]: passos esattos a retrocedere, cale dato detet essere conservadu, e comente dimostrare chi su rollback ha funzionadu.',
+          title: 'Plan de rollback'
+        },
+        'debug-repro': {
+          body: 'Crea sa repra minimma de [bug] e ammustra chi fallat. Nulla correzione in antis de chi sa repra siat fidedda.',
+          title: 'Crea sa repra'
+        },
+        'read-stacktrace': {
+          body: 'Lei custu stack trace, nomina su primu frame chi est nostru, e di sas nois in sas nois in custu momentu.',
+          title: 'Lei su stack trace'
+        },
+        'flaky-test': {
+          body: "Iscuberchi pro ite [test] est inestable: est tempus, istadu cumpartidu o s'ambiente? Reporta sas evidenzias, poi corregi sa causa.",
+          title: 'Domina unu test inestable'
+        },
+        'env-diff': {
+          body: "Compara s'ambiente inue [thing] funzionat cun chellu inue fallat: versions, paths, variables d'ambiente, permessus.",
+          title: 'Compara ambientes'
+        },
+        'recover-state': {
+          body: 'Custu istadu est rutzu: [sintoma]. Determinai sas cosas chi sunt ancora intretas, fedi una copia di seguretat, poi repara a passu unu a unu, cadaunu verificabile.',
+          title: 'Recupera unu istadu rutzu'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Agentes',

@@ -3,7 +3,6 @@ import { useState } from 'react'
 import { composerPanelCard } from '@/components/chat/composer-dock'
 import { Button } from '@/components/ui/button'
 import { Codicon } from '@/components/ui/codicon'
-import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from '@/components/ui/dialog'
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -20,9 +19,8 @@ import { cn } from '@/lib/utils'
 
 import { useComposerAttachmentProviders } from './contrib'
 import { GHOST_ICON_BTN } from './controls'
+import { PromptLabDialog } from './prompt-lab'
 import type { ChatBarState } from './types'
-
-const SNIPPET_KEYS = ['codeReview', 'implementationPlan', 'explainThis']
 
 export function ContextMenu({
   state,
@@ -39,7 +37,7 @@ export function ContextMenu({
   // reliably when the parent menu was positioned at the bottom of the
   // window (composer "+" anchor), so we promoted it to a real Dialog —
   // easier to grow with search / descriptions, and no positioning math.
-  const [snippetsOpen, setSnippetsOpen] = useState(false)
+  const [labOpen, setLabOpen] = useState(false)
   // `composer.attachments` contributions — plugin/core-registered rows that
   // extend this menu through the same registry as every other surface.
   const attachmentProviders = useComposerAttachmentProviders()
@@ -90,7 +88,7 @@ export function ContextMenu({
 
           <DropdownMenuSeparator />
 
-          <ContextMenuItem icon={MessageSquareText} onSelect={() => setSnippetsOpen(true)}>
+          <ContextMenuItem icon={MessageSquareText} onSelect={() => setLabOpen(true)}>
             {c.promptSnippets}
           </ContextMenuItem>
 
@@ -116,50 +114,8 @@ export function ContextMenu({
         </DropdownMenuContent>
       </DropdownMenu>
 
-      <PromptSnippetsDialog onInsertText={onInsertText} onOpenChange={setSnippetsOpen} open={snippetsOpen} />
+      <PromptLabDialog onInsertText={onInsertText} onOpenChange={setLabOpen} open={labOpen} />
     </>
-  )
-}
-
-function PromptSnippetsDialog({ onInsertText, onOpenChange, open }: PromptSnippetsDialogProps) {
-  const { t } = useI18n()
-  const c = t.composer
-
-  return (
-    <Dialog onOpenChange={onOpenChange} open={open}>
-      <DialogContent className="max-w-md gap-3">
-        <DialogHeader>
-          <DialogTitle>{c.snippetsTitle}</DialogTitle>
-          <DialogDescription>{c.snippetsDesc}</DialogDescription>
-        </DialogHeader>
-        <ul className="grid gap-1">
-          {SNIPPET_KEYS.map(key => {
-            const snippet = c.snippets[key]
-
-            return (
-              <li key={key}>
-                <button
-                  className="group/snippet flex w-full cursor-pointer items-start gap-2.5 rounded-md border border-transparent px-2.5 py-2 text-left transition-colors hover:border-(--ui-stroke-tertiary) hover:bg-(--ui-control-hover-background) focus-visible:border-(--ui-stroke-tertiary) focus-visible:bg-(--ui-control-hover-background) focus-visible:outline-none"
-                  onClick={() => {
-                    onInsertText(snippet.text)
-                    onOpenChange(false)
-                  }}
-                  type="button"
-                >
-                  <MessageSquareText className="mt-0.5 size-3.5 shrink-0 text-(--ui-text-tertiary) group-hover/snippet:text-foreground" />
-                  <span className="grid min-w-0 gap-0.5">
-                    <span className="text-sm font-medium text-foreground">{snippet.label}</span>
-                    <span className="text-[length:var(--conversation-caption-font-size)] text-(--ui-text-tertiary)">
-                      {snippet.description}
-                    </span>
-                  </span>
-                </button>
-              </li>
-            )
-          })}
-        </ul>
-      </DialogContent>
-    </Dialog>
   )
 }
 
@@ -192,10 +148,4 @@ interface ContextMenuProps {
   onPickFolders?: () => void
   onPickImages?: () => void
   state: ChatBarState
-}
-
-interface PromptSnippetsDialogProps {
-  onInsertText: (text: string) => void
-  onOpenChange: (open: boolean) => void
-  open: boolean
 }

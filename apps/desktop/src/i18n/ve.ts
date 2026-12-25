@@ -3211,6 +3211,296 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
         description: 'Sumbedza ndila ye khodo yo khethiwaho i shuma ngayo nahone u sumbedza failasi dza ndeme.',
         text: 'Nga vhuenzeli vhu vhalele ndila ye hezwi ha shuma ngayo nahone u sumbedza failasi dza ndeme.'
       }
+    },
+    promptLab: {
+      title: 'Labora ya Prompt',
+      description: 'Tindzela, tula nga ha mavundu, kana isa prompt dzi nga wena.',
+      searchPlaceholder: 'Tula prompt',
+      saved: 'Prompt dzi a tshiḱangwa',
+      savedEmpty: 'A ku na prompt dzi a tshiḱangwa hafi',
+      topicsTitle: 'Mavundu',
+      showLess: 'Tombisa ntsongo',
+      showMore: 'Tombisa nḓungu',
+      filterAll: 'Hinkwwo',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Ya mina',
+      empty: 'A ku na prompt o tshwanelana',
+      emptyHint: 'Kha uta topic oṋa kana u hlaye tindzela.',
+      newPrompt: 'Prompt ntshwa',
+      newPromptTitle: 'Musoro',
+      newPromptBody: 'Text ya prompt i na [placeholders]',
+      savePrompt: 'Sika prompt',
+      cancelPrompt: 'Hetsa',
+      bookmark: 'Bukumu prompt',
+      unsavePrompt: 'Sesula bukumu',
+      removePrompt: 'Dela prompt',
+      suggestedByCore: 'Yo khutshwa nga OpenAmer',
+      createdByYou: 'Yo ṱangiwa nga wena',
+      insertHint: 'Klikha prompt u isa kana composer',
+      topics: {
+        analyze: 'Anayaza',
+        ask: 'Vbudisa',
+        assist: 'Ṋaidisa',
+        followUp: 'Tambela',
+        code: 'Khoda',
+        create: 'ṱanga',
+        edit: 'Lalisa',
+        learn: 'Dzhuda',
+        optimize: 'Kagoma',
+        personalize: 'Ipersona',
+        prepare: 'Lulamisela',
+        troubleshoot: 'Kopola'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Dzudza nkato yo AI na nkato ya vhuene [purpose]: matimba, maḓuvha a hovhela, na hure method e ḽangi hokwa case.',
+          title: 'Dzudza AI na nkato ya vhuene'
+        },
+        'compare-options': {
+          body: 'Bula matimba na maḓuvha a [Option A] na [Option B] ya [project] hofhela milangana, u vhika hokwa e yi ṱangisela.',
+          title: 'Timbula makhato A na B'
+        },
+        'compare-history': {
+          body: 'Dzudza hure [projects or approaches] a tshila [time range], u humula mali a a raha a swika namuntlha.',
+          title: 'Dzudza ntsefu ya kale'
+        },
+        'summarize-differences': {
+          body: 'Kopana maḓuvha o key a [tool 1] na [tool 2] ya [use case] tshitaḽo: nḓila, nkho, tshimo, vhaka.',
+          title: 'Kopana maḓuvha a tholodo'
+        },
+        'root-cause': {
+          body: 'Kopola [symptom] u agana muthangwa na maḓuvha a sekhafu. U tshi tshila ndzila, ṱangisa nḓila yo tika hokwa e ka ḽangi.',
+          title: 'Agana muthangwa na tanda'
+        },
+        'measure-claim': {
+          body: 'Nthembo ya mine ndi [claim]. ṱangisa ndila yo tima hokwa e ka tika kana e ka pfumela, u tima hiqe u ṱanga noma.',
+          title: 'Sundula nthembo ku ndila'
+        },
+        'clarify-scope': {
+          body: 'Uya u tshila [task], ndi vbudise milongo ya vhumbeli hinkwato leyi a nga swichela nyandla.',
+          title: 'Hlamusa u le haka'
+        },
+        'challenge-assumptions': {
+          body: 'Tsaya makhonavho ote hula ote a hulela nga [area]. Marka hune ho ya vhuthwiha na hune ho nga ntho nga so.',
+          title: 'Tombelela makhonavho a a funengwa'
+        },
+        'whats-missing': {
+          body: 'Hiki ho tshi hovha hiku [goal] ya hula? Nanga luvhiki lwa vhutshila, lwa vhuthwiha, lwa maḓaka na lwa ku funa lipho nga ndwandho.',
+          title: 'Hiki ho tshi hovha'
+        },
+        'decision-record': {
+          body: 'Sika kambodo kotshili ka [decision]: mafuno, makhonavho a a hulwa, ote a hulwa, maḓara, na hiku ho ka hafana.',
+          title: 'Sika kambodo'
+        },
+        'second-opinion': {
+          body: 'Tshimbela u na mufuni yo hana ya [plan or code]. U ka ha tika hiku ho tshi hafana, na hiku ho nga ntse ho hana?',
+          title: 'Wana mufuni yo wa ntho'
+        },
+        'plan-my-day': {
+          body: 'Hulisa vhiko o ho shuma kha projekithi hili hi ya vhaḓaka, u hula maṋwe a maṋwe a ndi tika vhiki hili, na mbila yotodwa.',
+          title: 'Hula vhiki yami'
+        },
+        'summarize-thread': {
+          body: 'Hula pfumelela hili: makhonavho a a hulwa, mivvula ho tshi kavha, na hiku ho tshi nga ha. Ika hili ka hauḓa ya maḓaka a 150.',
+          title: 'Hula mutheki hili'
+        },
+        'draft-reply': {
+          body: 'Sika karabo ya [message] hi ya lizwi lami: kotshili, ya vhuthwiha, ho nga na titho. Nanga ntho ntho o ndi tshi kefula kwa vhone.',
+          title: 'Sika karabo'
+        },
+        checklist: {
+          body: 'Hula [goal] u ya vha leni la mabodo, u na nga nḓila yo vhuthwiha ntho ntho, hiku ho nga na ntho e ya vhuthwihwa.',
+          title: 'Hula hili u vha leni la mabodo'
+        },
+        'meeting-notes': {
+          body: 'Hula maḓaka a hili u vha mabodo a tika, u na mutangi na nḓila, u hula hiku ho tshi nga ha.',
+          title: 'Maḓaka u vha tika'
+        },
+        'resume-work': {
+          body: 'Vha boimo bya projekithi hili u ndombele ndi hiku hini ra tima, hiku ho ya vhuthwiha, na nḓila ntho.',
+          title: 'Tima hokwalaho ra tima'
+        },
+        'find-open-todos': {
+          body: 'Tshimbela projekithi hili u funa TODO, FIXME na magede a code a o sa feta, u hulisa hi ya vhunduka nga a tshi bviswa.',
+          title: 'Funa mafuno a o sa feta'
+        },
+        'recap-session': {
+          body: 'Hula ntho ya maḓaka a [topic]: hiku ho tshi chinja, hiku ho nga ho tshi riwa fuku, na hiku ho tshi kefula vhutshila.',
+          title: 'Hula ntho ya maḓaka'
+        },
+        'catch-up-changes': {
+          body: 'Ndi honyela hiku ho tshi chinja kha repo hili tshimo [date or commit], u hula maḓara a ku tika na a ku hula code na a ku ruluka.',
+          title: 'Landelela ndiwo'
+        },
+        'restore-context': {
+          body: 'Haka kontext ya mine ya [task] u bava na maodha: hana i do, i tshi kundwa, na hini i nga tika.',
+          title: 'Tsikena kontext ya mine'
+        },
+        'code-review': {
+          body: 'Hleka ndiko yo tshi haka swakha ya tika, maedge a o tshimbulwa na maedza a o nga si kundwa. Reporta u tika hana i humbela, u tika na fayili na mutheme.',
+          title: 'Hleka ya code'
+        },
+        'implementation-plan': {
+          body: 'Wanda phambili ya u haka code: mafayili, ndlela ya ndiko, tshikama, na hana nthu ilu ilu i kundwa.',
+          title: 'Phambili ya u haka'
+        },
+        'explain-this': {
+          body: 'Hlamusa hana i shaka u tika na mafayili a ma key: entry point, data flow, na tshemu tshi sa tsongo.',
+          title: 'Hlamusa code iyi'
+        },
+        'write-tests': {
+          body: 'Wanda maedza a o nga si kundwa, u kaha na o tshi fa hafu. Runa awo u tika na u ponetsa.',
+          title: 'Wanda maedza o nga si kundwa'
+        },
+        'find-bug': {
+          body: 'Wana hini [symptom] i humbela. Haka mbono wa tshila, u tika kana u laya nga ndila yo kundwa, u fana nga hao u shaka code.',
+          title: 'Wana bug'
+        },
+        'tighten-diff': {
+          body: 'Nganetela ndiko iyi kana ya muthe wa ma diff a o nga lulama. Wanda hana o nga tika u sa shaka na hini.',
+          title: 'Tana diff i nga na muthe'
+        },
+        'scaffold-feature': {
+          body: 'Haka [feature] u tika u fika: data model, entry point, maedza na ma docs. Bolelela fayili ilu ilu u haka.',
+          title: 'Haka tshimo'
+        },
+        'write-readme': {
+          body: 'Wanda README ya projeki iyi: hana i do, hana u runa, hana u kundwa hana i shaka, na mawu a i tshi ka.',
+          title: 'Wanda README'
+        },
+        'api-endpoint': {
+          body: 'Laya endpoint ya [resource]: route, validation, ma case a error na edza kwa case. Landelela ma patterns a o tshi nga.',
+          title: 'Laya endpoint'
+        },
+        'ui-component': {
+          body: 'Haka [component] u tika na primitives a o tshi nga: ma state a loading, empty, error na full, na keyboard access.',
+          title: 'Haka UI component'
+        },
+        'sample-data': {
+          body: 'Haka data ya mfanakato ya [entity]: mitaladza 20 e i ponetsa ma edge case a UI e fanele u tika.',
+          title: 'Kamba datha ya tshembidzo'
+        },
+        'rename-across': {
+          body: 'Thintha [old name] iye [new name] hinkwonyo yei yi shumiswa, ku na tests, docs na config. Tshi nyika liodzi phanda kana u edit.',
+          title: 'Thintha kana codebase hinkwonyo'
+        },
+        'extract-function': {
+          body: 'Kuma [block] kana mutlango o tshi nganzwidzo, u na test. Bula mafuno a nga te hana, u ndise mpfhumulo wa ha yi.',
+          title: 'Kuma mutlango'
+        },
+        'migrate-api': {
+          body: 'Verha [call site] kana [new API]. Nyika mafuno o a hana a re na ma difere nthi, u funengutya o a nga te hana.',
+          title: 'Verha kana API ntshwa'
+        },
+        'update-deps': {
+          body: 'Kunika [dependency] kana version ntshwa o i funengutya, kombela checks, u ndise o ho bira na diff o ho lulamisile.',
+          title: 'Kunika dependencies'
+        },
+        'format-pass': {
+          body: 'Kombela formatter kana [path] kana commit nga ha ri, hiku xo tika tshi nga ha te hana dzi nga te hana. Pfumula ha diff ndi formatter furi.',
+          title: 'Kushumisa formatter furi'
+        },
+        'tour-codebase': {
+          body: 'Ndi nika kaya ya u tala codebase iyi: mafile a ma nga ta nga e na ma ita a ma funengutya, hi ya nga ha yi, u na muthe wa nthi.',
+          title: 'Kaya codebase'
+        },
+        'teach-concept': {
+          body: 'Kundisa [concept] u ya eka na [related thing] o ndzi tshi n know, u na nk example yo shumiswa na trap yo nga.',
+          title: 'Kundisa concept'
+        },
+        'trace-dataflow': {
+          body: 'Landela [value] u ya eka hokwa yi nga ta eka kona yi tshi beulwa. Nda ha nthi hinkwonyo hi file na mutlango.',
+          title: 'Landela kana datha'
+        },
+        'quiz-me': {
+          body: 'Kundavha [topic] u na mibvunzo ya nga ha raha, mawana a nga ha tambula, u ndise o ndzi nga ha yi.',
+          title: 'Kundavha'
+        },
+        'reading-list': {
+          body: 'Ndi nika liodzi dya u tala [topic]: dithuthi dya ha nga eka, hi ya nga ha yi, u na ha i funengutya na ha i nga funengutyi.',
+          title: 'Kutana liodzi dya u tala'
+        },
+        'profile-hotpath': {
+          body: 'Kuprofaila [path or function] u na nda ha mafo a ma nga eka a ma nga ha raha, hi ya nga ha yi. U nga tsakele hiku kana kudziva.',
+          title: 'Kuprofaila path ya hisa'
+        },
+        'reduce-tokens': {
+          body: 'Dudula mali ya token ya [prompt or request] ha ya nga ha eka, u nga latelangi mafunyo a ma nga eka a ma funengutya. Tshi nyika ya nga eka na ya ndzhila.',
+          title: 'Kudzula mali ya token'
+        },
+        'cache-plan': {
+          body: 'Disainelani kheshe ya [call]: khi, u fheliswa, khombo ya data yo fhelaho tshifhinga na muteo une wa sumbedza uri mubulo wa data yo fhelaho tshifhinga a u koni u bvelela.',
+          title: 'Vusa cache'
+        },
+        'query-tuning': {
+          body: 'Ita [query] vhukati nahone sumbedza plan phanda na murahu. Arali plan i sa shanduke, amba hone vha tshirele.',
+          title: 'Lungisa query'
+        },
+        'bundle-size': {
+          body: 'Tlutshelela zwo ita uri [bundle] i gole nga [size] nahone u i bvisela shango u sa shandulusa mashando. Sumbedza phinyano ya size.',
+          title: 'Fhungudza bundle'
+        },
+        'set-tone': {
+          body: 'U bva zwino pfula nga [tone, tsumbo: u vha na vhuuphi nahone u vha muvhutshelani]. Kodhi na commits zwi shale nga English.',
+          title: 'Setta tone'
+        },
+        'set-format': {
+          body: 'Pfula nga phindulo phanda, nahone u landisela nga mitshe miraru ya u thusa. Hu nga vhe na u thoma, hu nga vhe na u phetha.',
+          title: 'Setta fomu ya phindulo'
+        },
+        'define-boundaries': {
+          body: 'Hulutshelwa milayo iyi ra projekiti iyi: vha [ita izwi], vha sa [ite izwi]. I shumisani u sa vhudzise hafhu.',
+          title: 'Define-a zwo tea na zwo sa teayi'
+        },
+        'remember-context': {
+          body: 'Vhumbulula izwi sa context: [fact]. I shumisani kha seshoni dza vhumatshelo u sa vhudzise.',
+          title: 'Hulutshelwa context iyi'
+        },
+        'explain-my-style': {
+          body: 'Vhalani mela dza vhumatshelo nahone vha vhavha nḓila ine nda shuma ngayo nga phointhi tshi five, nahone vha ambe zwo tea u shandula u itela u vha na nḓila iyi.',
+          title: 'Vhalani style yanga'
+        },
+        'release-checklist': {
+          body: 'Ngalani checklist ya release ya [version]: zwo vhumbululwa, zwo thumelwa, zwo tshetshelwa, na trigger ya rollback.',
+          title: 'Checklist ya release'
+        },
+        'migration-plan': {
+          body: 'Ngalani plan ya migration ya [change]: thulungo ya dzikondo, zwo shuma kavhili nga vhukati, na nḓila ya u vhumbulula tshiphiri tshiṅwe na tshiṅwe.',
+          title: 'Plan ya migration'
+        },
+        'test-plan': {
+          body: 'Ngalani plan ya test ya [feature]: mikhwa ine ya vha na ndeme, test imuṅwe kha imuṅwe, na ine na vha na u ngala phanda.',
+          title: 'Plan ya test'
+        },
+        'risk-register': {
+          body: 'Litshelani mirisiko ya [plan] nga u vha na vhukati, impact na signal ya u thoma ine ya vha i phala.',
+          title: 'Register ya mirisiko'
+        },
+        'rollback-plan': {
+          body: 'Ngalani plan ya rollback ya [change]: dzikondo dzo teaho dza u vhuya, data ine ya tea u vhulungwa, na nḓila ya u sumbedza uri rollback yo shuma.',
+          title: 'Plan ya rollback'
+        },
+        'debug-repro': {
+          body: 'Vha visa ndilawo nṋithi ya [bug] u tombonise gore e a tika. Ha ku vuli kulamula nyika e si nga si tshembelela.',
+          title: 'Vha visa ndilawo'
+        },
+        'read-stacktrace': {
+          body: 'Vha wala ndilawo ya stack, vha bulula furemu ya u thoma e ya rina, u vha bulula gore nyika ya code e a ri ki e byeni.',
+          title: 'Vha wala ndilawo ya stack'
+        },
+        'flaky-test': {
+          body: 'Vha wana hafuna [test] e hlangahlanga: ndi nḽo, nyika yo gundidzika kana mafuno? Vha rapula tombodoro, vha lamula mfuno.',
+          title: 'Vha tame ndingo e hlangahlanga'
+        },
+        'env-diff': {
+          body: 'Kotana mafuno e [thing] e a shuma na eo e a tika: makhonotso, masede, maribodo, dumiswa.',
+          title: 'Kotana mafuno'
+        },
+        'recover-state': {
+          body: 'Nyika iyi ya bvhapukana: [symptom]. Vha lava gore na ho tshelwa, vha yi kopolola, vha lamula nga nḽo ṱaḽo nga ṱaḽo e o te humbula.',
+          title: 'Vha lava nyika e ya bvhapukana'
+        }
+      }
     }
   },
   menu: {

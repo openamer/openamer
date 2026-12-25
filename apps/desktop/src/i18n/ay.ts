@@ -2238,7 +2238,297 @@ Deja en blanco para mantener el predeterminado de ${mode}.`,
     previewLabel: label => `Uñt'ayaña ${label}`,
     couldNotPreview: label => `Mana vista previa ${label}`,
     removeAttachment: label => `Qhipawi ${label}`,
-    url: 'URL…'
+    url: 'URL…',
+    promptLab: {
+      title: 'Laboratorio de prompts',
+      description: 'Busca, navega por temas o guarda tus propios prompts.',
+      searchPlaceholder: 'Buscar prompts',
+      saved: 'Prompts guardados',
+      savedEmpty: 'Todavía no hay prompts guardados',
+      topicsTitle: 'Temas',
+      showLess: 'Mostrar menos',
+      showMore: 'Mostrar más',
+      filterAll: 'Todos',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Míos',
+      empty: 'Ningún prompt coincide',
+      emptyHint: 'Elige otro tema o borra la búsqueda.',
+      newPrompt: 'Nuevo prompt',
+      newPromptTitle: 'Título',
+      newPromptBody: 'Texto del prompt con [marcadores]',
+      savePrompt: 'Guardar prompt',
+      cancelPrompt: 'Cancelar',
+      bookmark: 'Añadir a marcadores',
+      unsavePrompt: 'Quitar marcador',
+      removePrompt: 'Eliminar prompt',
+      suggestedByCore: 'Sugerido por OpenAmer',
+      createdByYou: 'Creado por ti',
+      insertHint: 'en un prompt lo inserta en el compositor',
+      topics: {
+        analyze: 'Analizar',
+        ask: 'Kikich',
+        assist: 'Yanapa',
+        followUp: 'Qullara',
+        code: 'Kodo',
+        create: 'Kamay',
+        edit: 'Wiri',
+        learn: 'Yachay',
+        optimize: 'Allinyar',
+        personalize: 'Kullakay',
+        prepare: 'Qayna',
+        troubleshoot: 'Manta'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: "Kullanta AI-yanapa análisis manu análisis [purpose] ukhuri: kamañchaki, yatiri q'ama, may método graq k'ay caso ukhuri.",
+          title: 'Kullanta AI manu análisis'
+        },
+        'compare-options': {
+          body: "Willa [Option A] may [Option B] pro y cons [project] ukhuri kamañchaki kullaka, chaymanta wich'ana may sapaq sïta.",
+          title: 'Kullanta A y B opciones'
+        },
+        'compare-history': {
+          body: "Kullanta [projects or approaches] [time range] ukhuri kamañchaki, chaymanta wich'ana lessons may wich'aqta.",
+          title: 'Kullanta kullaka kamañchaki'
+        },
+        'summarize-differences': {
+          body: "Willa may q'illqa [tool 1] may [tool 2] [use case] ukhuri kamañchaki tabla: capacidad, costo, esfuerzo, riesgo.",
+          title: "Willa may q'illqa herramientas kamañchaki"
+        },
+        'root-cause': {
+          body: "Analiza [symptom] chaymanta apu causa q'ama sïta churay. Kama hipótesis ukhuri sïta q'illqa may falsificana.",
+          title: "Apu causa q'ama sïta churay"
+        },
+        'measure-claim': {
+          body: "Naya [claim]. Q'illqa medición exacta may prueba o refuta, chaymanta ejecutar chay número willa.",
+          title: 'Afirmación ukhuri medición ukhuri mayru churay'
+        },
+        'clarify-scope': {
+          body: "Qama [task] ruwachayta, kikichme kimsa questions may respuestas diseño ukhuri más k'ayta.",
+          title: "Qama q'illqayta q'illqa"
+        },
+        'challenge-assumptions': {
+          body: 'Lista kullakuy sata [area] maymasi. Marka chaymanta qhawayasqa, chaymanta yuyasqa.',
+          title: 'Pakasqa maymasikuna quriy'
+        },
+        'whats-missing': {
+          body: "Imayna kulluni [goal] ruwayasqa nispa? Chaymanta wakiichiy, test, doc, error handling k'ayk'akunata apachiy.",
+          title: 'Imayna kulluni'
+        },
+        'decision-record': {
+          body: 'Qillqa [decision] sata: marana, samasqa opciones, akllay, chaymanta watiqan, imayna kulluni.',
+          title: 'Qillqa akllay qillqata'
+        },
+        'second-opinion': {
+          body: "Qullay manq' qhawaycha sarta kachay [plan or code]. Imaypi mayna khipa llaqtaq, imayna allin q'illu chaymanta?",
+          title: 'Maya qhawayta apachiy'
+        },
+        'plan-my-day': {
+          body: "Kay proyecto k'ayk'a llamk'ayta yachayta apachiy, k'ayk'a llamk'ayta kunan.",
+          title: "Kunanmanta llamk'ayta qillqa"
+        },
+        'summarize-thread': {
+          body: "Kay rimasqa willay: akllay, k'ayk'a tapuya, imayna watiqan. 150 simi ukh qillqa.",
+          title: 'Kay rimasqa willayta willay'
+        },
+        'draft-reply': {
+          body: '[message] sata kullay willayta qillqa: pisi, chiqap, yuyay mana. Paykunamanta imayna kulluni apachiy.',
+          title: 'Kullay willayta qillqa'
+        },
+        checklist: {
+          body: '[goal] sata ñiqi checklistta ruway: sapa item sata chuqanchi qhaway, mana wakiichiy mana ruwayasqachu.',
+          title: 'Kayta checklistta ruway'
+        },
+        'meeting-notes': {
+          body: "Kay qillqakunata llamk'ayta ruway: llamk'ayta qhaway, watiqan, chaymanta kulluni mana akllayta apachiy.",
+          title: "Qillqakunata llamk'ayta ruway"
+        },
+        'resume-work': {
+          body: 'Kay proyecto kunan estado qhaway, imaypi mayna samay, imayna chaymanta qhawayasqa, imayna watiqan apachiy.',
+          title: 'Maypi samay chaymanta kachay'
+        },
+        'find-open-todos': {
+          body: "Kay proyecto TODO, FIXME, pisi ruwayasqa codepathkuna huntay, chaymanta k'ayk'a churay riskman k'aykipa rankeay.",
+          title: "K'ayk'a quriy"
+        },
+        'recap-session': {
+          body: '[topic] sata qhipa kullaku willay: diskpi imayna tikray, imayna yuyasqa, imayna wakiichiy.',
+          title: 'Qhipa kullaku willay'
+        },
+        'catch-up-changes': {
+          body: 'Kay repositorio [date or commit] qhipa imayna tikrayta quriy, chaymanta comportamiento tikrayta refactoring, formatimanta apartay.',
+          title: "Cambyachäwinakax uñt'añäni"
+        },
+        'restore-context': {
+          body: "Nayrax [task] ukhampiw repo uñt'añäni ukatxa notanaka: kunasa utjï, kunsat t'aqt'añäni, ukatxa kunasa jach'a jach'añäni.",
+          title: "Nayrax uñt'añäni"
+        },
+        'code-review': {
+          body: "Kunanakax jach'añäni, kunakax jach'añäni ukatxa kunakax jach'añäni uñt'añäni. Jach'añäwinakax uñt'añäni, archiw ukatxa linia.",
+          title: "Código uñt'añäni"
+        },
+        'implementation-plan': {
+          body: "Código uñt'añäniyäxa jach'a plan uñt'añäni: archinakax, cambyachäwinakax, riskonakax, ukatxa kunasa uñt'añäni.",
+          title: 'Phuqhachañ amtawi'
+        },
+        'explain-this': {
+          body: "Kunsat utjï uñt'añäni ukatxa archinakax uñt'añäni: entry point, data flow, ukatxa kunasa jach'a jach'añäni.",
+          title: "Código uñt'añäni"
+        },
+        'write-tests': {
+          body: "Testonakax uñt'añäni, ukatxa jach'a jach'añäni. Run ukatxa output uñt'añäni.",
+          title: "Testonakax uñt'añäni"
+        },
+        'find-bug': {
+          body: "Kunsat [symptom] utjï uñt'añäni. Hypothesis uñt'añäni, ukatxa measurement uñt'añäni, ukatxa código cambyachañäni.",
+          title: "Bug uñt'añäni"
+        },
+        'tighten-diff': {
+          body: "Cambyachäwinakax jach'a jach'añäni. Kunakax jach'a jach'añäni ukatxa kunasa uñt'añäni.",
+          title: "Diff jach'a jach'añäni"
+        },
+        'scaffold-feature': {
+          body: "Scaffold [feature] uñt'añäni: data model, entry point, testonakax ukatxa docs. Archinakax uñt'añäni.",
+          title: 'Feature scaffold'
+        },
+        'write-readme': {
+          body: "README uñt'añäni: kunasa utjï, kunsat run, kunsat uñt'añäni, ukatxa kunasa jach'a jach'añäni.",
+          title: "README uñt'añäni"
+        },
+        'api-endpoint': {
+          body: "Endpoint uñt'añäni [resource]: route, validation, error cases ukatxa testonakax. Pattern uñt'añäni.",
+          title: "Endpoint uñt'añäni"
+        },
+        'ui-component': {
+          body: "Build [component] uñt'añäni: states loading, empty, error ukatxa full, ukatxa keyboard access.",
+          title: 'UI component build'
+        },
+        'sample-data': {
+          body: "Sample data uñt'añäni [entity]: 20 rows ukatxa edge cases uñt'añäni.",
+          title: "Sample data uñt'añäni"
+        },
+        'rename-across': {
+          body: "[old name] uka sutit [new name] sutitkamut juk'ampiw maynïki, jach'a t'antanakapampi, qillqatawipampi, config-ampi. Maynïki uka listat sutit yanapaxa.",
+          title: 'Sutit maynïki codebase-na'
+        },
+        'extract-function': {
+          body: "Extract [block] uka sutit function-man, jach'a t'antanakampi. Maynïkiwa uka suti kawkiruw",
+          title: 'Extract function'
+        },
+        'migrate-api': {
+          body: "Migrate [call site] uka [new API]-man. Maynïkiwa uka behaviour difference-na, jach'a t'antanakampi.",
+          title: 'Migrate new API-man'
+        },
+        'update-deps': {
+          body: "Update [dependency] uka juk'amp compatible version-man, check-naka run-asit, report-asit kawkiruw juk'amp broken-wa diff-ampi.",
+          title: 'Wakisiwinak machaqar tukuy'
+        },
+        'format-pass': {
+          body: "Run formatter [path]-na separate commit-man, juk'amp readable-aki. Prove-asit diff-wa formatting-akiwa.",
+          title: 'Formateador ukaki sarawi'
+        },
+        'tour-codebase': {
+          body: "Codebase-na reading tour-na: juk'amp five files-na, right order-na, maynïki sentence-ampi.",
+          title: 'Tour codebase'
+        },
+        'teach-concept': {
+          body: 'Teach me [concept] uka [related thing]-ampi, maynïki worked example-ampi, maynïki trap-ampi.',
+          title: 'Teach me concept'
+        },
+        'trace-dataflow': {
+          body: 'Trace [value] uka kawkiruw enters system-na, kawkiruw stored-wa rendered-wa. Name-asit file-ampi function-ampi.',
+          title: 'Trace data flow'
+        },
+        'quiz-me': {
+          body: "Quiz me [topic]-na five questions-ampi, juk'amp hard-aki, explain-asit kawkiruw miss-wa.",
+          title: "Jiskt'am"
+        },
+        'reading-list': {
+          body: 'Short reading list [topic]-na: primary sources-na, maynïki answers-ampi, kawkiruw janiw answers-wa.',
+          title: 'Curate reading list'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] uka top three costs-na numbers-ampi. Change-asit janiw measurement-wa repeated-wa.',
+          title: 'Profile hot path'
+        },
+        'reduce-tokens': {
+          body: 'Cut token cost [prompt or request]-na half-man, janiw losing-wa parts-na. Show-asit before-ampi after-ampi.',
+          title: "Token chanincha jisk'achay"
+        },
+        'cache-plan': {
+          body: 'Design cache [call]-na: key, invalidation, staleness risk, test-ampi prove-asit stale read janiw happen-wa.',
+          title: 'Cache yapatayaña'
+        },
+        'query-tuning': {
+          body: "[query] yurañta kullayaña, plan yapaqanchi yapaqinchi kullayaña. Arí plan mana k'unchay, kullayaña uta qillayaña.",
+          title: "Query k'aytayaña"
+        },
+        'bundle-size': {
+          body: "Yachayaña imarayku [bundle] [size] yuraqinchita wuchiyaña, k'uncha watañ mana k'unchay. Ch'iqt'a t'inkita ch'iqt'ayaña.",
+          title: "Bundle ch'iqt'ayaña"
+        },
+        'set-tone': {
+          body: 'Kaymanta qayna paya [tone, e.g. blunt and short] saphi kullayaña. Code y commit Inglishchi kullayaña.',
+          title: 'Saphi kullayaña'
+        },
+        'set-format': {
+          body: "Qillayaña qhipa qayllapi, wataqillata k'ayllata sapaq k'ayllata. Mana qayllapa, mana qhipa suma.",
+          title: 'Qillayaña forma kullayaña'
+        },
+        'define-boundaries': {
+          body: "Kay wank'ana kay proyecto uta yatayaña: wataqillata [do this], mana qillay [do that]. Wank'ana mana yichapayaña.",
+          title: "Yapayaña y mana yapayaña k'aytayaña"
+        },
+        'remember-context': {
+          body: "Kayta wataq yatayaña: [fact]. Kayta qayna kullk'ana uta kullayaña mana yichapayaña.",
+          title: 'Kay wataq yatayaña'
+        },
+        'explain-my-style': {
+          body: "Nit'a qillakunata yatqayaña, llapan kunkatanki pacha ch'awt'ayaña, ch'awt'aqkama llapan imayna k'aytayaña.",
+          title: "Nit'a kunkatayna yatqayaña"
+        },
+        'release-checklist': {
+          body: "[version] uta willay checklist qillayaña: imarayku ch'iqt'asqa, imarayku apachisqa, imarayku willayqa, rollback trigger.",
+          title: 'Willay checklist'
+        },
+        'migration-plan': {
+          body: "[change] uta migration plan qillayaña: paqaritakuna, imarayku iskay k'ayllapi kullaw, imarayku sapaq taklla ch'iqt'ayaña.",
+          title: 'Jaqukipawi amtawi'
+        },
+        'test-plan': {
+          body: "[feature] uta test plan qillayaña: wataqillata imayna, sapaq k'ayllata sapaq test, imarayku qayllapi qillayaña.",
+          title: "Yant'awi amtawi"
+        },
+        'risk-register': {
+          body: "[plan] uta riesgo qillayaña: k'ayllata, ch'iqt'ayata, sapaq yuraqinchi signal.",
+          title: 'Riesgo registro'
+        },
+        'rollback-plan': {
+          body: "[change] uta rollback plan qillayaña: qayllapa paqaritakuna, imarayku datos wataq kuman, imarayku rollback kullay saphi ch'iqt'ayaña.",
+          title: "Kutt'ayiwi amtawi"
+        },
+        'debug-repro': {
+          body: "Uñstayam [bug] jisk'acha uñacht'ayawi, ukat jan wakisiña uñacht'ayam. Jan allichamti uñacht'ayawi chiqapañkama.",
+          title: "Uñacht'ayawi uñstayam"
+        },
+        'read-stacktrace': {
+          body: 'Aka stack trace ullam, jiwasanki nayrïr frame suticham, ukat uka pachana code kunjamsa estado jikxatasi uka arsum.',
+          title: 'Stack trace ullam'
+        },
+        'flaky-test': {
+          body: "[test] kunats jan chiqapa uka yatxatam: ¿pachasa, estado compartido, jan ukax ambiente? Uñacht'ayawi qillqam, ukat kunats utji uka allicham.",
+          title: 'Jan chiqapa test allicham'
+        },
+        'env-diff': {
+          body: '[thing] wakisiña ambiente, ukat jan wakisiña ambiente uñakipam: versiones, thakhinaka, ambient variable, permisos.',
+          title: 'Ambientenaka uñakipam'
+        },
+        'recover-state': {
+          body: "Aka estado jan wakisi: [symptom]. Kuna kunas juk'ampi chiqapa uka yatxatam, imant'am, ukat maya maya uñakipañ thakhi allicham.",
+          title: "Jan wakisi estado kutt'ayam"
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Agentes',

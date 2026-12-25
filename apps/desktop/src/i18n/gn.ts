@@ -2048,6 +2048,296 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
         description: "Emombe'u mba'éichapa oiko kódigo ojeiporavóva ha embojoaju umi kuatiañe'ẽ tee ndive.",
         text: "Emohesakã mba'éichapa oiko ko mba'e ha ehechauka chéve umi kuatiañe'ẽ tee."
       }
+    },
+    promptLab: {
+      title: 'Laboratorio de prompts',
+      description: 'Eheka, eheka por tema, térã ñehesakỹ che prompts.',
+      searchPlaceholder: 'Eheka prompts',
+      saved: 'Prompts ñehesakỹ',
+      savedEmpty: 'Ndaipóri prompt ñehesakỹ',
+      topicsTitle: 'Temakỹ',
+      showLess: 'Ehecha menos',
+      showMore: 'Ehecha mbyve',
+      filterAll: 'Opavavé',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Che añe',
+      empty: 'Ndaipóri prompt oĩ',
+      emptyHint: 'Eiporavo tema ambue térã emopotĩe eheka.',
+      newPrompt: 'Prompt pyahu',
+      newPromptTitle: 'Ñeisatyrý',
+      newPromptBody: 'Texto prompt con [placeholders]',
+      savePrompt: 'Ñehesakỹ prompt',
+      cancelPrompt: 'Eheja',
+      bookmark: 'Eñemoatĩ prompt',
+      unsavePrompt: "Eipe'a moatĩ",
+      removePrompt: "Eipe'a prompt",
+      suggestedByCore: "OpenAmer oñemoñe'ẽ",
+      createdByYou: "Che oñemohu'ã",
+      insertHint: 'prompt je ojoguáva o compositor-pe',
+      topics: {
+        analyze: 'Eanalisá',
+        ask: 'Preguntá',
+        assist: 'Asistí',
+        followUp: 'Seguimiento',
+        code: 'Código',
+        create: 'Creá',
+        edit: 'Editá',
+        learn: 'Aprendé',
+        optimize: 'Optimizá',
+        personalize: 'Personalizá',
+        prepare: 'Prepará',
+        troubleshoot: 'Diagnosticá'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Compará el análisis asistido por IA con el análisis manual para [purpose]: fortalezas, puntos ciegos y qué método gana en cada caso.',
+          title: 'Compará la IA con el análisis manual'
+        },
+        'compare-options': {
+          body: 'Listá las ventajas y desventajas de [Option A] y [Option B] para [project] con los mismos criterios, y recomendá una con la razón.',
+          title: 'Pesá las opciones A y B'
+        },
+        'compare-history': {
+          body: 'Compará cómo se comportaron [projects or approaches] durante [time range] y extraé las lecciones que todavía aplican.',
+          title: 'Compará el rendimiento pasado'
+        },
+        'summarize-differences': {
+          body: 'Resumí las diferencias clave entre [tool 1] y [tool 2] para [use case] en una tabla: capacidad, costo, esfuerzo, riesgo.',
+          title: 'Resumí las diferencias entre herramientas'
+        },
+        'root-cause': {
+          body: 'Analizá [symptom] y separá la causa raíz del efecto secundario. Para cada hipótesis, nombrá la comprobación que la refutaría.',
+          title: 'Separá la causa del síntoma'
+        },
+        'measure-claim': {
+          body: 'Mi afirmación es [claim]. Definí la medición exacta que la probaría o refutaría, luego ejecutala y reportá el número.',
+          title: 'Convertí una afirmación en una medición'
+        },
+        'clarify-scope': {
+          body: 'Antes de implementar [task], preguntame las cinco preguntas cuyas respuestas cambiarían más el diseño.',
+          title: 'Aclará antes de construir'
+        },
+        'challenge-assumptions': {
+          body: "Emoirũ opaite pe tembiapo ko'ápe ojejehecha va'ekue [area] rehegua. Emarka mba'épa ojehechaukue haguã ha mba'épa ha'e peteĩ jehecha",
+          title: 'Ehechauka tembiapo ndojehecháiva'
+        },
+        'whats-missing': {
+          body: "Mba'épa ojehecha'ỹva ko'ápe ikatu haguã [goal] oje'éva opa? Emoirũ pe ojehecha'ỹva evidence, tests, docs ha error handling-pe",
+          title: "Mba'épa ojehecha'ỹva"
+        },
+        'decision-record': {
+          body: "Emymbapy peteĩ decision record [decision] rehegua: context, options considered, choice, consequences, ha mba'épa ikatu omoambue",
+          title: 'Emymbapy peteĩ decision record'
+        },
+        'second-opinion': {
+          body: "Reikatu ha'e peteĩ reviewer skeptik [plan or code] rehegua. Moõpa rehecha ikatu oñembyai ha mba'épa hína pe guard ipy'aguapyvéva",
+          title: 'Ejerure peteĩ opinion'
+        },
+        'plan-my-day': {
+          body: "Emoirũ pe tembiapo open ko project-pe impact-pe ha eiporũ mbohapy mba'e apyta haguã ko árape, ha imba'épa",
+          title: 'Eplaniza che ára'
+        },
+        'summarize-thread': {
+          body: "Esumariza ko conversation: decisions made, open questions, ha mba'épa oiko upéi. Epyta 150 words guasápe",
+          title: 'Esumariza ko thread'
+        },
+        'draft-reply': {
+          body: "Emymbapy peteĩ reply [message]-pe che voice-pe: short, factual, no filler. Emoirũ pe peteĩ mba'e apyta haguã",
+          title: 'Emymbapy peteĩ reply'
+        },
+        checklist: {
+          body: "Emoirũ [goal] peteĩ ordered checklist-pe verification step-ndive, ikatu haguã mba'eve oje'éva opa evidence-ndive",
+          title: "Emoirũ ko'ápe peteĩ checklist"
+        },
+        'meeting-notes': {
+          body: "Emoirũ ko'ã notes action items-pe owner ha next step-ndive, upéi emoirũ mba'épa ndoje'éiva",
+          title: 'Notes action items-pe'
+        },
+        'resume-work': {
+          body: "Ekenẽ pe current state ko project-pe ha echeme moõpa ñaoñembyaty, mba'épa ojehechauka ha pe single next step",
+          title: 'Epyta moõ jepýpe'
+        },
+        'find-open-todos': {
+          body: 'Esearch ko project-pe TODO, FIXME ha half-finished code paths, upéi e-rank risk-pe',
+          title: 'Eheká open ends'
+        },
+        'recap-session': {
+          body: "Erecap pe last session [topic] rehegua: mba'épa oñemoambue disk-pe, mba'épa oje'éiva ha mba'épa oikotevẽ proof",
+          title: 'Erecap pe last session'
+        },
+        'catch-up-changes': {
+          body: "Ehechauka che mba'épa oñemoambue ko repo-pe [date or commit]-gui ha e-separate behaviour changes refactors ha formatting-gui",
+          title: 'Ehecha los cambios'
+        },
+        'restore-context': {
+          body: 'Reconstruí mi contexto para [task] a partir del repo y las notas: qué hace, cómo se prueba y dónde suele romperse.',
+          title: 'Restaurá mi contexto'
+        },
+        'code-review': {
+          body: 'Revisá el cambio actual buscando regresiones, casos límite perdidos y tests faltantes. Informá los hallazgos por severidad, con el archivo y la línea.',
+          title: 'Revisión de código'
+        },
+        'implementation-plan': {
+          body: 'Escribí un plan de implementación breve antes de tocar el código: archivos, orden de los cambios, riesgos y cómo se verifica cada paso.',
+          title: 'Plan de implementación'
+        },
+        'explain-this': {
+          body: 'Explicame cómo funciona esto y señalame los archivos clave: punto de entrada, flujo de datos y la parte no obvia.',
+          title: 'Explicame este código'
+        },
+        'write-tests': {
+          body: 'Escribí los tests que le faltan a este cambio, incluido uno que falle antes de la corrección. Ejecutalos y mostrame la salida.',
+          title: 'Escribí los tests que faltan'
+        },
+        'find-bug': {
+          body: 'Descubrí por qué pasa [symptom]. Formulá una hipótesis a la vez, probala o refutala con una medición y solo después cambiá el código.',
+          title: 'Encontrá el error'
+        },
+        'tighten-diff': {
+          body: 'Reducí este cambio al diff más pequeño que resuelve el problema. Listá lo que dejarías afuera y por qué.',
+          title: 'Mantené el diff pequeño'
+        },
+        'scaffold-feature': {
+          body: 'Armá [feature] de punta a punta: modelo de datos, punto de entrada, tests y documentación. Nombrá cada archivo que creás.',
+          title: 'Armá una funcionalidad'
+        },
+        'write-readme': {
+          body: 'Escribí un README para este proyecto: qué hace, cómo se ejecuta, cómo se verifica que funciona y los límites conocidos.',
+          title: 'Escribí el README'
+        },
+        'api-endpoint': {
+          body: 'Agregá un endpoint para [resource]: ruta, validación, casos de error y un test por caso. Seguí los patrones existentes.',
+          title: 'Agregá un endpoint'
+        },
+        'ui-component': {
+          body: 'Construí [component] con los primitivos existentes: estados de carga, vacío, error y lleno, más acceso por teclado.',
+          title: 'Construí un componente de UI'
+        },
+        'sample-data': {
+          body: 'Generá datos de muestra realistas para [entity]: 20 filas que expongan los casos límite que la UI debe soportar.',
+          title: 'Generá datos de muestra'
+        },
+        'rename-across': {
+          body: "Emoambue [old name] ko [new name] opa ohova'erãme, oĩva'erã testyrã, dokumentyrã ha configuración-pe. Ehecha lista oĩva'erã mboyve emoambue.",
+          title: 'Emoambue ko kódigo opavóme'
+        },
+        'extract-function': {
+          body: "Eipe'a [block] ha ehai funzione jepegua, oĩ test. Eipyvy ko behaviour ogueregua, ha ehai mba'e reko che ñe'ẽ rrécha.",
+          title: "Eipe'a ha ehai funzione"
+        },
+        'migrate-api': {
+          body: "Eiguerove [call site] ko [new API]-g̃uarã. Ehai opa behaviour-diferencia, ha oĩ test ohova'erãme peteĩrã.",
+          title: 'Eiguerove ko API nuevág̃uarã'
+        },
+        'update-deps': {
+          body: "Emoambue [dependency] ko versión compatible nuevapy, eñe'ẽ chek-rã, ha ehai mba'e que broke ha diff que omy.",
+          title: 'Emoambue dependénci-arã'
+        },
+        'format-pass': {
+          body: "Eñe'ẽ formatter [path]-pe ko commit ipekua, ko che mba'e real oúva va'ekue oje reads hag̃ua. Ehai prueba diff formato añónte.",
+          title: 'Formato-pase añónte'
+        },
+        'tour-codebase': {
+          body: "Che ñe'ẽ tour de lectura ko kódigo añeteguáre: cinco archivos que oexplika opavóme, orden che rrécha, peteĩ frase peteĩrã.",
+          title: "Eñe'ẽ tour ko kódigo añeteguáre"
+        },
+        'teach-concept': {
+          body: "Eñe'ẽ che [concept] ha'e añetegua, ema'épa che [related thing] reko ñe'ẽmba'e, peteĩ ejemplo resuelto ha peteĩ trampa.",
+          title: "Eñe'ẽ che añetegua"
+        },
+        'trace-dataflow': {
+          body: "Eseguí [value] emi sistema-pe oje enters ha'e oñeñaty ha oje render. Emoambue peteĩ salto je archivo ha función.",
+          title: "Eseguí datos ñe'ẽmba'e"
+        },
+        'quiz-me': {
+          body: 'Ehasá che [topic] reko cinco pregunta que oikovéva, ha ehai ko ohayhuva che.',
+          title: 'Ehasá che'
+        },
+        'reading-list': {
+          body: "Che ñe'ẽ lista de lectura mbyky [topic] reko: fuente priméra oúva mboyve, peteĩrã je mba'e opa'ỹva ha mba'e no opa'ỹva.",
+          title: 'Ehai lista de lectura'
+        },
+        'profile-hotpath': {
+          body: "Eñe'ẽ perfil [path or function] ha ehai top tres kosto númerorã. Eimomba'ẽve mba'e hasta que medición oje repiti.",
+          title: "Eñe'ẽ perfil ko path caliente"
+        },
+        'reduce-tokens': {
+          body: "Eipyvy [prompt or request] token kosto mbohapy ha eipyvy mba'e oikovéva mba'e opa'ỹva. Ehecha oĩva mboyve ha oĩva oúva.",
+          title: 'Eipyvy token kosto'
+        },
+        'cache-plan': {
+          body: "Ehai ñe'ẽ cache [call] reko: clave, invalidación, vevýi riesgo ha test que ohecha'ẽve lectura vevýi no oiko.",
+          title: 'Emoji caché'
+        },
+        'query-tuning': {
+          body: 'Hacé [query] más rápido y mostrá el plan antes y después. Si el plan no cambia, decilo y pará.',
+          title: 'Ajustá la consulta'
+        },
+        'bundle-size': {
+          body: 'Explicá qué hizo crecer [bundle] en [size] y quitalo sin cambiar el comportamiento. Probá la diferencia de tamaño.',
+          title: 'Achicá el bundle'
+        },
+        'set-tone': {
+          body: 'De ahora en más respondé en [tone, p. ej. directo y corto]. Mantené el código y los commits en inglés.',
+          title: 'Fijá el tono'
+        },
+        'set-format': {
+          body: 'Respondé con el resultado primero, después como máximo tres líneas de apoyo. Sin preámbulo, sin resumen al final.',
+          title: 'Fijá el formato de la respuesta'
+        },
+        'define-boundaries': {
+          body: 'Acordate estas reglas para este proyecto: siempre [hacé esto], nunca [hacé aquello]. Aplicalas sin volver a preguntar.',
+          title: 'Definí lo que sí y lo que no'
+        },
+        'remember-context': {
+          body: 'Guardá esto como contexto permanente: [fact]. Usalo en sesiones futuras sin preguntar.',
+          title: 'Acordate este contexto'
+        },
+        'explain-my-style': {
+          body: 'Leé mis últimos mensajes y describí mi estilo de trabajo en cinco puntos, después decime qué deberías cambiar para ajustarme a él.',
+          title: 'Leé mi estilo'
+        },
+        'release-checklist': {
+          body: 'Escribí la lista de verificación de la versión [version]: qué está verificado, qué se lanza, qué se anuncia y cuál es el disparador de la reversión.',
+          title: 'Lista de verificación de la versión'
+        },
+        'migration-plan': {
+          body: 'Escribí el plan de migración para [change]: orden de los pasos, qué se puede ejecutar dos veces sin problema y cómo verificar cada etapa.',
+          title: 'Plan de migración'
+        },
+        'test-plan': {
+          body: 'Escribí el plan de pruebas para [feature]: los casos que importan, una prueba cada uno y cuál escribirías primero.',
+          title: 'Plan de pruebas'
+        },
+        'risk-register': {
+          body: 'Enumerá los riesgos de [plan] con probabilidad, impacto y la señal temprana más barata para cada uno.',
+          title: 'Registro de riesgos'
+        },
+        'rollback-plan': {
+          body: 'Escribí el plan de reversión para [change]: pasos exactos para volver atrás, qué datos hay que preservar y cómo probar que la reversión funcionó.',
+          title: 'Plan de reversión'
+        },
+        'debug-repro': {
+          body: 'Construí la reproducción más pequeña de [bug] y mostrala fallando. Nada de corrección antes de que la reproducción sea confiable.',
+          title: 'Construí una reproducción'
+        },
+        'read-stacktrace': {
+          body: 'Leé esta traza de la pila, nombrá el primer marco que nos pertenece y decí en qué estado estaba el código en ese momento.',
+          title: 'Leé la traza de la pila'
+        },
+        'flaky-test': {
+          body: 'Descubrí por qué [test] es inestable: ¿es por tiempo, estado compartido o el entorno? Reportá la evidencia y después corregí la causa.',
+          title: 'Domestiká un test inestable'
+        },
+        'env-diff': {
+          body: 'Compará el entorno donde [thing] funciona con el que falla: versiones, rutas, variables de entorno, permisos.',
+          title: 'Compará entornos'
+        },
+        'recover-state': {
+          body: 'Este estado está roto: [symptom]. Determiná qué sigue intacto, hacé una copia de seguridad y después reparalo con un paso verificable a la vez.',
+          title: 'Recuperá un estado roto'
+        }
+      }
     }
   },
   statusStack: {

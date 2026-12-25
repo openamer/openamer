@@ -2247,6 +2247,296 @@ ${mode} نىڭ ئاسىلىش تېمىنى ساقلاش ئۈچۈن بوش قال
         description: 'تاللانغان كودنىڭ قانداق ئىشلەيدىغانلىقىنى چۈشەندۈرۈڭ ۋە مۇھىم ھۆججەتلەرگە ئۇلانما بېرىڭ.',
         text: 'بۇنىڭ قانداق ئىشلەيدىغانلىقىنى چۈشەندۈرۈپ، مۇھىم ھۆججەتلەرنى كۆرسىتىپ بېرىڭ.'
       }
+    },
+    promptLab: {
+      title: 'كۆرسەتمە تەجرىبىخانىسى',
+      description: 'ئىزدەڭ، تېما بويىچە كۆرۈڭ ياكى ئۆز كۆرسەتمىلىرىڭىزنى ساقلاڭ.',
+      searchPlaceholder: 'كۆرسەتمىلەرنى ئىزدە',
+      saved: 'ساقلانغان كۆرسەتمىلەر',
+      savedEmpty: 'تېخى ساقلانغان كۆرسەتمە يوق',
+      topicsTitle: 'تېمىلار',
+      showLess: 'ئاز كۆرسەت',
+      showMore: 'كۆپرەك كۆرسەت',
+      filterAll: 'ھەممىسى',
+      filterCore: 'OpenAmer',
+      filterOwn: 'مېنىڭكى',
+      empty: 'ماس كېلىدىغان كۆرسەتمە يوق',
+      emptyHint: 'باشقا تېما تاللاڭ ياكى ئىزدەشنى تازىلاڭ.',
+      newPrompt: 'يېڭى كۆرسەتمە',
+      newPromptTitle: 'ماۋزۇ',
+      newPromptBody: 'ئورۇن بەلگىلىرى بار كۆرسەتمە تېكىستى',
+      savePrompt: 'كۆرسەتمىنى ساقلا',
+      cancelPrompt: 'بىكار قىل',
+      bookmark: 'كۆرسەتمىنى خەتكە ئال',
+      unsavePrompt: 'خەت بەلگىسىنى ئۆچۈر',
+      removePrompt: 'كۆرسەتمىنى ئۆچۈر',
+      suggestedByCore: 'OpenAmer تەۋسىيە قىلغان',
+      createdByYou: 'سىز ياراتقان',
+      insertHint: 'كۆرسەتمە ئۈستىدە ئۇنى كىرگۈزۈش مەيدانىغا قىستۇرىدۇ',
+      topics: {
+        analyze: 'تەھلىل قىل',
+        ask: 'سۇراش',
+        assist: 'ياردەم قىلىش',
+        followUp: 'ئەگەشتۈرۈش',
+        code: 'كود يېزىش',
+        create: 'ياساش',
+        edit: 'تەھرىرلەش',
+        learn: 'ئۆگىنىش',
+        optimize: 'مۇلازىملىتىش',
+        personalize: 'شەخسىيەلەشتۈرۈش',
+        prepare: 'تەييارلاش',
+        troubleshoot: 'مەسىلە ھەل قىلىش'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: '[purpose] ئۈچۈن AI ياردەملىك تەھلىل بىلەن قولدا تەھلىلنى سېلىشتۇرۇڭ: كۈچلۈكلىرى، كۆرۈلمەيدىغان نۇقتىلىرى، ھەر بىر ھالەتتا قايسى ئۇسۇل ئەۭزەل.',
+          title: 'AI بىلەن قولدا تەھلىلنى سېلىشتۇرۇش'
+        },
+        'compare-options': {
+          body: '[project] ئۈچۈن [Option A] ۋە [Option B] نىڭ ئەۋزەللىك ۋە ئەسۋابلىرىنى ئوخشاش ئۆلچەم بويىچە تىزىپ، ئاندىن سەۋەبى بىلەن بىرىنى تەۋسىيە قىلىڭ.',
+          title: 'A ۋە B خىيارلىرىنى سېلىشتۇرۇپ ئۆلچەش'
+        },
+        'compare-history': {
+          body: '[time range] ئىچىدە [projects or approaches] نىڭ ئىجادىيەتلىرىنى سېلىشتۇرۇپ، ھازىرغىچە ئەپ ئەتكۈزۈشكە بولىدىغان ئەگەلىكلەرنى ئېلىڭ.',
+          title: 'ئىلگىرىكى ئىجادىيەتنى سېلىشتۇرۇش'
+        },
+        'summarize-differences': {
+          body: '[use case] ئۈچۈن [tool 1] ۋە [tool 2] نىڭ ئاساسىي پەرقلىرىنى جەدەل ھەيدە خەتەرلىك: قۇدرەت، تەننەر، زېھىن، خەتەر.',
+          title: 'قۇرۇلمالار پەرقلىرىنى خەتەرلىك'
+        },
+        'root-cause': {
+          body: '[symptom] نى تەھلىل قىلىپ، ئاساسىي سەۋەب بىلەن يان تەسىرنى ئايرىڭ. ھەر بىر گۇرەنىش ئۈچۈن ئۇنى يالغان قىلىدىغان تەكشۈرۈشنى ئاتلاڭ.',
+          title: 'سەۋەب بىلەن ئالامەتنى ئايرىش'
+        },
+        'measure-claim': {
+          body: 'مېنىڭ تەمىنەمدەم [claim]. ئۇنى ئىسپاتلايدىغان ياكى يالغان قىلىدىغان ئېنىق ئۆلچەمنى بېكىتىڭ، ئاندىن ئۇنى ئىجرا قىلىپ ساننى دوكلات قىلىڭ.',
+          title: 'تەمىنەمنى ئۆلچەمگە ئايلاندۇرۇش'
+        },
+        'clarify-scope': {
+          body: '[task] نى ئىجرا قىلىشتىن بۇرۇن، جاۋابلىرى لايىپنى ئەڭ كۆپ ئۆزگەرتەيدىغان بەش سۇرالنى ماڭا سورىڭ.',
+          title: 'قۇرۇشتىن بۇرۇن ئېنىقلىتىش'
+        },
+        'challenge-assumptions': {
+          body: 'بۇ رە পৰىنىڭ [area] ھەققىدە قىلغان ھەر بىر پائىزىنى تىزملىڭ. قايسىلارى تەسدىقلانغان ۋە قايسىلارى تخمىن ئىكەنلىكىنى بەلگىلەڭ.',
+          title: 'ياشىرىلغان پائىزىلارنى ئاشكارىيڭ'
+        },
+        'whats-missing': {
+          body: '[goal] نى تاماملانغان دەپ ئاتاش ئۈچۈن بۇ يەردە نېمىلەر يوق?',
+          title: 'نېمىلەر ھەلى يوق'
+        },
+        'decision-record': {
+          body: '[decision] ئۈچۈن قىسقا qarار يازماسىنى تەييارلاڭ: كۆڭۈل، كۆرىلگەن تاللاڭلار، تاللاڭ، نەتىجىلەر ۋە ئۇنى قانداق يۆكەتىش مۇمكىن.',
+          title: 'قرار يازماسىنى يازىڭ'
+        },
+        'second-opinion': {
+          body: '[plan or code] نىڭ شىككىلىنىش رەويىيدىكى سەرىيىچىسى بولۇڭ. سىزنىڭ پىكىرىڭىزچە قايسى يەردە بىرىنچى بولۇپ بۇزۇلۇش مۇمكىن ۋە بۇنىڭ ئەڭ ئارزانقا ساقىناش چارىسى نېمە?',
+          title: 'Get a second opinion'
+        },
+        'plan-my-day': {
+          body: 'بۇ پڕۆيىكتىكى ئېчыق ئىشلەرنى تەسىرىگە قاراپ تىزملىڭ ۋە بۈگۈن قىلىدىغان ئۈچتا خىل ئىشنى سەۋەبى بىلەن تاللاڭ.',
+          title: 'كۈنۈم نى رە পৰىلاڭ'
+        },
+        'summarize-thread': {
+          body: 'بۇ سۆھبەتنى خۇلاسەلاڭ: قىلىنغان قرارلار، ئېчыق سوئاللار ۋە كېيىنكى قادەملەر. 150 سۆزدىن ئاشماسىن.',
+          title: 'بۇ زەنجىرنى خۇلاسەلاڭ'
+        },
+        'draft-reply': {
+          body: '[message] گە مېنىڭ ئۇسلۇبىمدا جاۋاب تەييارلاڭ: قىسقا، ھەقىقىي، ئارتىق سۆزسىز. ئۇلارىدىن ھەلى تەلەپ قىلىدىغان بىر نارسىنى ئاتىڭ.',
+          title: 'جاۋاب تەييارلاڭ'
+        },
+        checklist: {
+          body: '[goal] نى تەرتىپلىك تەكسۈرۈش تىزىمىغا ئايلىتىڭ، ھەر بىر بəndىگە تەسدىق قادەمىنى قوشۇڭ، شۇنداق قىلسا ھەقىقىي دليلسىز ھېچ بىر بənd تاماملانغان دەپ بەلگىلەلمەيدۇ.',
+          title: 'بۇنى تەكسۈرۈش تىزىمىغا ئايلىتىڭ'
+        },
+        'meeting-notes': {
+          body: 'بۇ قەيدىيەتلەرنى مەسئۇل ۋە كېيىنكى قادەمى بىلەن ئىش ھەرىكەتلىرىگە ئايلىتىڭ، كېيىن ھەلى ھەل قىلىنmagانلارنى تىزملىڭ.',
+          title: 'قەيدىيەتلەرنى ھەرىكەتلەرگە ئايلىتىڭ'
+        },
+        'resume-work': {
+          body: 'بۇ پڕۆيىكتىنىڭ ھازىرقى ئەھۋالىنى ئوقۇپ، تىپىق قايسى يەردە توختىغانلىقىمىزنى، نېمىلەر تەسدىقلانغانلىقىنى ۋە كېيىنكى بىر قادەم نېمە ئىكەنلىكىنى ئايلىتىڭ.',
+          title: 'توختىغان يەردىن داۋاملاڭ'
+        },
+        'find-open-todos': {
+          body: 'بۇ پڕۆيىكتىدىن TODO, FIXME ۋە يېرىمچە تاماملانغان كود يوللىرىنى ئىزدىڭ، كېيىن ئۇلارنى توختىتالمىسا كېيىن كېيىنكە كەيىنكە خەتەرلىكلىكىگە قاراپ رەتتەلاڭ.',
+          title: 'ئېчыق ئۇچلارنى تېپىڭ'
+        },
+        'recap-session': {
+          body: '[topic] ھەققىدىكى ئاخىرقى سېسىيىنى خۇلاسەلاڭ: دىسكتا نېمىلەر ئۆزگەرگەن، نېمىلەر پەقەت دഎيلىگەن ۋە نېمىلەر ھەلى دليل تەلەپ قىلىدۇ.',
+          title: 'ئاخىرقى سېسىيىنى خۇلاسەلاڭ'
+        },
+        'catch-up-changes': {
+          body: '[date or commit] دىن بۇيان بۇ رېپودا نېمىلەر ئۆزگەرگەنلىكىنى كۆرسەتىڭ ۋە خۇسۇسىيەت ئۆزگىرىشىنى رېفاکتۆر ۋە فورماتلاش ئۆزگىرىشىدىن ئايرىڭ.',
+          title: 'ئۆزگىرىشلەرنى ئاڭلاش'
+        },
+        'restore-context': {
+          body: 'رېپوزىتېورىيى ۋە بەلگىلەر ئارقىلىق [task] ئۈچۈن كونتېكستنى قايتا قۇرۇش: ئۇنىڭ نېمىنى قىلىدىغانلىقى، قانداق سىناق قىلىنىدىغانلىقى ۋە ئادەتتە قايسى جايلىرىدا خاتالىق يېتىشىدىغانلىقى.',
+          title: 'كونتېكستنى قايتۇرۇش'
+        },
+        'code-review': {
+          body: 'ھالھازىرقى ئۆزگىرىشنى رېگرېسىيى، تاشلاپ كېتىلگەن چەتكى سېتۇتسىيىلار ۋە يېتەلمىگەن سىناقلار ئۈچۈن سەرەستلەش. تېپىلغانلارنى خىطىملىقىغا قاراپ، fayl ۋە سەتتە نۇمۇرى بىلەن ھېساپ بېرىش.',
+          title: 'كودنى سەرەستلەش'
+        },
+        'implementation-plan': {
+          body: 'كودنى ئۆزگəرتىشتىن ئالدىن قىسقا ئەمالىيەت رېژىمىنى يازыش: fayllار, ئۆزگىرىش تەرتىپى, خەتەرلەر ۋە ھەر بىر قەدەمنىڭ قانداق تەسدىقلىنىدىغانلىقى.',
+          title: 'ئەمالىيەت رېژىمى'
+        },
+        'explain-this': {
+          body: 'بۇنىڭ قانداق ئىشلىدىغانلىقىنى چۈشەندۈرۈش ۋە ئاساسلىق fayllارغا ئاشارة قىلىش: كىرىش نۇقتىسى, سانلىق مەلۇمات ئېقىمى ۋە ئاچىق ئەمەس بولغان قىسىملىرى.',
+          title: 'بۇ كودنى چۈشەندۈرۈش'
+        },
+        'write-tests': {
+          body: 'بۇ ئۆزگىرىشتە يېتەلمىگەن سىناقلارنى يازىش، شۇنداقلا تۈزىتىشتىن ئالدىن ئۈچىگەن بىر سىناقنى قوشۇش. ئۇلارنى ئىشلىتىپ نىجاتىنى كۆرسىتىش.',
+          title: 'يېتەلمىگەن سىناقلارنى يازىش'
+        },
+        'find-bug': {
+          body: '[symptom] نېمىگە يۈز بەرگەنلىكىنى تېپىش. بىر ۋاقىتتا بىر گېمانى قۇرۇش، ئۇنى ئۆلچەش ئارقىلىق ئىسباتلاش ياكى ئىنكارىتۇش، شۇنداقلا كودنى ئۆزگəرتىش.',
+          title: 'خاتالىقنى تېپىش'
+        },
+        'tighten-diff': {
+          body: 'بۇ ئۆزگىرىشنى مەسىلەنى ھەل قىلىدىغان ئەڭ كىچىك diff كى چۈشۈرۈش. نېمىلەرنى نېمىگە تاشلايدىغانلىقىڭىزنى تىزملىش.',
+          title: 'diff نى كىچىك تۇتۇش'
+        },
+        'scaffold-feature': {
+          body: '[feature] نى باشىدىن ئاخىرىگىچە قۇرۇش: سانلىق مەلۇمات مودېلى, كىرىش نۇقتىسى, سىناقلار ۋە ھۇججەتلەر. ياراتقان ھەر بىر fayl نىڭ نومۇرىنى يازىش.',
+          title: 'فېچۇر قۇرۇش'
+        },
+        'write-readme': {
+          body: 'بۇ پراجېكت ئۈچۈن README يازىش: ئۇنىڭ نېمىنى قىلىدىغانلىقى, قانداق ئىشلىتىلىدىغانلىقى, قانداق تەسدىقلىنىدىغانلىقى ۋە بىلىنىدىغان چەكلىمىلەر.',
+          title: 'README يازىش'
+        },
+        'api-endpoint': {
+          body: '[resource] ئۈچۈن endpoint قوشۇش: يول, تەسدىقلەش, خاتالىق ھالەتلىرى ۋە ھەر بىر ھالەت ئۈچۈن بىر سىناق. مەۋجۇت نۇمۇنەلارغا ئەمەل قىلىش.',
+          title: 'endpoint قوشۇش'
+        },
+        'ui-component': {
+          body: 'مەۋجۇت ئاساسلىق قۇرۇلمىلار بىلەن [component] نى قۇرۇش: يۈكلەيىش, بوش, خاتالىق ۋە تولۇق ھالەتلەر, شۇنداقلا كىبوردىكە كىرىش.',
+          title: 'UI كۆمپونېنتىنى قۇرۇش'
+        },
+        'sample-data': {
+          body: '[entity] ئۈچۈن ھەقىقىي سىپىتىدىكى سىناق مەلۇماتلىرىنى ياراتىش: UI تۇرلىغان بولۇشى كېرەك بولغان چەتكى سېتۇتسىيىلارنى كۆرسىتىدىغان 20 سەتتە مەلۇمات.',
+          title: 'سىناق مەلۇماتلىرىنى ياراتىش'
+        },
+        'rename-across': {
+          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
+          title: 'Rename across the codebase'
+        },
+        'extract-function': {
+          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
+          title: 'Extract a function'
+        },
+        'migrate-api': {
+          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
+          title: 'Migrate to the new API'
+        },
+        'update-deps': {
+          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
+          title: 'Update dependencies'
+        },
+        'format-pass': {
+          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
+          title: 'Formatter-only pass'
+        },
+        'tour-codebase': {
+          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
+          title: 'Tour the codebase'
+        },
+        'teach-concept': {
+          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
+          title: 'Teach me the concept'
+        },
+        'trace-dataflow': {
+          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
+          title: 'Trace the data flow'
+        },
+        'quiz-me': {
+          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
+          title: 'Quiz me'
+        },
+        'reading-list': {
+          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
+          title: 'Curate a reading list'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
+          title: 'Profile the hot path'
+        },
+        'reduce-tokens': {
+          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
+          title: 'Reduce token cost'
+        },
+        'cache-plan': {
+          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
+          title: 'كەش قوشۇش'
+        },
+        'query-tuning': {
+          body: 'Make [query] faster and show the plan before and after. If the plan does not change, say so and stop.',
+          title: 'سۇراؤنى تەڭشەش'
+        },
+        'bundle-size': {
+          body: '[bundle] نىڭ نېمى سەۋەبىتىن [size] چەڭلىگەنلىكىنى چۈشەندۈرۈش ۋە ئىشلىشىگە تەسىر قىلماسلىق سۇراتتا ئۇنى ئېلىپ تاشلاش. ئەگىملىك تېگىشلىك پەرقىنى ئىسپاتلاش.',
+          title: 'باندەلنى كىچىكْرىتىش'
+        },
+        'set-tone': {
+          body: 'مۇندىن كېيىن [tone, مەسىلەن: قىسقا ۋە ئېچىق] ئۇسلوبىدا جاۋاب بېرىڭ. كود ۋە كۆمىتلەرنى ئىنگلىز تىلىدا ساقلاڭ.',
+          title: 'Set the tone'
+        },
+        'set-format': {
+          body: 'ئەۋۋەل نىجاتىنى، كېيىن ئەڭ كۆپ ئۈچ سەتەر قوللاپ بەرگۈچى سۆز بېرىڭ. كىرىش سۆز ۋە خۇلاسە قىلمىڭ.',
+          title: 'Set the answer format'
+        },
+        'define-boundaries': {
+          body: 'بۇ پڕۆيېكت ئۈچۈن بۇ قايدىلەرنى ئەسلىمەڭ: ھەمىشە [مۇنى قىلىڭ], ھېچقانداق ۋاقىت [مۇنى قىلماڭ]. يەنە سورايدىغانسىز، شۇلارنى قوللىڭ.',
+          title: 'قىلىنىدىغان ۋە قىلىنمايدىغانلارنى بەلگىلەش'
+        },
+        'remember-context': {
+          body: 'مۇنى تۇراتقىز كۆڭۈل سىزىمى سۈپىتتە ساقلاڭ: [fact]. كېيىنكى سېسىيەلەردە سورايدىغانسىز، شۇنى ئىشلىتىڭ.',
+          title: 'بۇ كۆڭۈل سىزىمىنى ئەسلىمەش'
+        },
+        'explain-my-style': {
+          body: 'سوڭقى سۆزلىرىمكە قارىغاندا، ئىشلىش ئۇسلوبۇمنى بەش نۇقتىدا تەۋسىپ بېرىڭ، كېيىن ئۇنىڭغا ماس كېلىش ئۈچۈن نېمىنى ئۆزگəرتىش كېرەكلىكىنى ئاېيتىڭ.',
+          title: 'ئۇسلوبۇمنى ئوقۇش'
+        },
+        'release-checklist': {
+          body: '[version] ئۈچۈن چىقىش تەكسىرۇش تىزىملىكىنى يازىڭ: نېمىلەر تەسدىقلاندى، نېمىلەر چىقىدۇ، نېمىلەر ئاچقۇچلىق بېيان قىلىنىدۇ ۋە ئارتىغا قايتۇش تريگگىرى.',
+          title: 'چىقىش تەكسىرۇش تىزىملىكى'
+        },
+        'migration-plan': {
+          body: '[change] ئۈچۈن مىگراسىيە رەپىنى يازىڭ: قadamلار تىزىملىكى، قايسى قىسمىق ئىككى مەرتەبە بىخەتەر ئىشلەيدۇ ۋە ھەر بىر باسقۇچنى قانداق تەسدىقلىش كېرەك.',
+          title: 'مىگراسىيە رەپى'
+        },
+        'test-plan': {
+          body: '[feature] ئۈچۈن سىناق رەپىنى يازىڭ: مۇھىم سىناقلار، ھەر بىرى ئۈچۈن بىر سىناق ۋە ئەۋۋەل قايسىنى يازىدىغانلىقىڭىز.',
+          title: 'سىناق رەپى'
+        },
+        'risk-register': {
+          body: '[plan] نىڭ خەتەرلىرىنى ئېيقتىلىشى، تەسىرى ۋە ھەر بىرى ئۈچۈن ئەڭ ئارزان بىلەن ئىلگىرى سىگناللار بىللە تىزىملىڭ.',
+          title: 'خەتەر رېيسترى'
+        },
+        'rollback-plan': {
+          body: '[change] ئۈچۈن ئارتىغا قايتۇش رەپىنى يازىڭ: ئارتىغا قايتۇش قadamلىرى، قايسى سانالار ساقلىنىشى كېرەك ۋە ئارتىغا قايتۇش مۇۋەپپەقىيەتلىگەنلىكىنى قانداق ئىسپاتلاش كېرەك.',
+          title: 'ئارتىغا قايتۇش رەپى'
+        },
+        'debug-repro': {
+          body: '[bug] نىڭ ئەڭ كىچىك تى끌ىنىشىنى تەييارلاڭ ۋە خاتالىقىنى كۆرسەتڭ. تى끌ىنىش ئىشەنچلۇك بولماسە، ھېچقانداق ھەل قىلىش يولىنى قوللىماڭ.',
+          title: 'تى끌ىنىشنى تەييارلاش'
+        },
+        'read-stacktrace': {
+          body: 'Read this stack trace, name the first frame that belongs to us, and say what state the code was in at that point.',
+          title: 'ستەك تىزىملىنىشنى ئوقۇش'
+        },
+        'flaky-test': {
+          body: '[test] نىڭ نېمە ئۈچۈن تۇرمىسىزلىك بىلەن ئىشلىىدىغانلىقىنى تەتقىق قىلىڭ: ۋاقىت، ئورتاق ھالەت ياكى مۇھىت؟ دالىللەرنى ھېساپلاڭ، ئاندىن سەۋەبنى ھەل قىلىڭ.',
+          title: 'تۇرمىسىز تېستنى تۆگىرىتەك'
+        },
+        'env-diff': {
+          body: '[thing] ئىشلەيدىغان مۇھىت بىلەن ئىشلەمەيدىغان مۇھىتنى سىلاڭ: نۇسخىلار، يوللار، مۇھىت ئۆزگەرچىچىلىرى، ھوقۇقلار.',
+          title: 'مۇھىتلەرنى سىلاشتۇرۇش'
+        },
+        'recover-state': {
+          body: 'بۇ ھالەت بۇزۇلغان: [symptom]. نېمىلەرنىڭ ھالەن ساق بىلەن قالغانلىقىنى تەتقىق قىلىڭ، ئۇلارنى ساقلاڭ، ئاندىن ھەر بىر تەستىكلەنگەن قەدەم بىلەنتەكتە تۇزارتۇڭ.',
+          title: 'بۇزۇلغان ھالەتنى ئەسلىگە كەلتىرىش'
+        }
+      }
     }
   },
   statusStack: {

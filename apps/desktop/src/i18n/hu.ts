@@ -2264,6 +2264,296 @@ Hagyja üresen a ${mode} alapértelmezés megtartásához.`,
         description: 'Mutasd be a kijelölt kód működését, és hivatkozz a kulcsfájlokra.',
         text: 'Magyarázd el, hogyan működik ez, és mutasd meg a kulcsfájlokat.'
       }
+    },
+    promptLab: {
+      title: 'Prompt labor',
+      description: 'Keress, böngéssz témák szerint, vagy mentsd el saját promptjaidat.',
+      searchPlaceholder: 'Promptok keresése',
+      saved: 'Mentett promptok',
+      savedEmpty: 'Még nincsenek mentett promptok',
+      topicsTitle: 'Témák',
+      showLess: 'Kevesebb',
+      showMore: 'Több',
+      filterAll: 'Összes',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Sajátjaim',
+      empty: 'Nincs találat',
+      emptyHint: 'Válassz másik témát, vagy töröld a keresést.',
+      newPrompt: 'Új prompt',
+      newPromptTitle: 'Cím',
+      newPromptBody: 'Prompt szövege [helyőrzőkkel]',
+      savePrompt: 'Prompt mentése',
+      cancelPrompt: 'Mégse',
+      bookmark: 'Prompt könyvjelzőzése',
+      unsavePrompt: 'Könyvjelző eltávolítása',
+      removePrompt: 'Prompt törlése',
+      suggestedByCore: 'OpenAmer javasolta',
+      createdByYou: 'Általad létrehozva',
+      insertHint: 'egy promptra kattintva beilleszti a szerkesztőbe',
+      topics: {
+        analyze: 'Elemzés',
+        ask: 'Kérdezés',
+        assist: 'Segítség',
+        followUp: 'Utánkövetés',
+        code: 'Kódolás',
+        create: 'Létrehozás',
+        edit: 'Szerkesztés',
+        learn: 'Tanulás',
+        optimize: 'Optimalizálás',
+        personalize: 'Személyre szabás',
+        prepare: 'Előkészítés',
+        troubleshoot: 'Hibaelhárítás'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Hasonlítsd össze az AI-támogatott elemzést a manuális elemzéssel [cél] esetén: erősségek, vakfoltok, és melyik módszer nyer melyik esetben.',
+          title: 'AI és manuális elemzés összehasonlítása'
+        },
+        'compare-options': {
+          body: 'Sorold fel [A lehetőség] és [B lehetőség] előnyeit és hátrányait [projekt] esetén ugyanazon kritériumok mentén, majd indoklással javasolj egyet.',
+          title: 'A és B lehetőség mérlegelése'
+        },
+        'compare-history': {
+          body: 'Hasonlítsd össze, hogyan teljesítettek [projektek vagy megközelítések] [időszak] alatt, és vond ki a még érvényes tanulságokat.',
+          title: 'Korábbi teljesítmény összehasonlítása'
+        },
+        'summarize-differences': {
+          body: 'Foglald össze táblázatban [1. eszköz] és [2. eszköz] fő különbségeit [felhasználási eset] esetén: képesség, költség, ráfordítás, kockázat.',
+          title: 'Eszközkülönbségek összefoglalása'
+        },
+        'root-cause': {
+          body: 'Elemezd a [tünet] jelenséget, és válaszd szét a kiváltó okot a mellékhatástól. Minden hipotézisnél nevezd meg azt az ellenőrzést, amely megcáfolná.',
+          title: 'Ok és tünet szétválasztása'
+        },
+        'measure-claim': {
+          body: 'Az állításom: [állítás]. Határozd meg a pontos mérést, amely bizonyítaná vagy cáfolná, majd hajtsd végre, és add meg a számot.',
+          title: 'Állítás méréssé alakítása'
+        },
+        'clarify-scope': {
+          body: 'Mielőtt megvalósítod a [feladat] feladatot, tedd fel nekem az öt kérdést, amelyek válaszai a leginkább befolyásolnák a tervezést.',
+          title: 'Tisztázás építés előtt'
+        },
+        'challenge-assumptions': {
+          body: 'Sorold fel az összes feltételezést, amelyet ez a terv [area] területre vonatkoztat. Jelöld, melyek ellenőrzöttek és melyek találgatások.',
+          title: 'Tedd láthatóvá a rejtett feltételezéseket'
+        },
+        'whats-missing': {
+          body: 'Mi hiányzik itt ahhoz, hogy [goal] késznek tekintse? Nevezd meg külön a bizonyítékok, a tesztek, a dokumentáció és a hibakezelés hiányosságait.',
+          title: 'Mi hiányzik még'
+        },
+        'decision-record': {
+          body: 'Írj rövid döntési jegyzőkönyvet a [decision] döntéshez: kontextus, mérlegelt lehetőségek, választás, következmények és ami visszafordítaná.',
+          title: 'Írj döntési jegyzőkönyvet'
+        },
+        'second-opinion': {
+          body: 'Legyél szkeptikus bírálója a [plan or code] elemnek. Hol fogadnál rá, hogy elsőként elhasal, és mi a legolcsóbb védelem ellene?',
+          title: 'Kérj második véleményt'
+        },
+        'plan-my-day': {
+          body: 'Rendezd a nyitott munkákat ebben a projektben hatás szerint, és válassz ki három dolgot, amit ma meg kell tennem, mindegyikhez az indoklással.',
+          title: 'Tervezd meg a napomat'
+        },
+        'summarize-thread': {
+          body: 'Foglald össze ezt a beszélgetést: meghozott döntések, nyitott kérdések és mi következik. Legfeljebb 150 szó.',
+          title: 'Foglald össze ezt a szálat'
+        },
+        'draft-reply': {
+          body: 'Fogalmazz választ a [message] üzenetre a saját hangomban: rövid, tényszerű, töltelék nélkül. Nevezd meg az egyetlen dolgot, amit még tőlük várok.',
+          title: 'Fogalmazz választ'
+        },
+        checklist: {
+          body: 'Alakítsd a [goal] célt sorrendbe rendezett ellenőrzőlistává, elemenként egy ellenőrző lépéssel, hogy semmit ne lehessen bizonyíték nélkül késznek jelölni.',
+          title: 'Alakítsd ezt ellenőrzőlistává'
+        },
+        'meeting-notes': {
+          body: 'Alakítsd ezeket a jegyzeteket teendőkké tulajdonossal és következő lépéssel, majd sorold fel, ami még nyitott.',
+          title: 'Jegyzetekből teendők'
+        },
+        'resume-work': {
+          body: 'Olvasd el a projekt jelenlegi állapotát, és mondd meg pontosan, hol álltunk meg, mi ellenőrzött, és mi a következő egyetlen lépés.',
+          title: 'Folytasd ott, ahol abbahagytuk'
+        },
+        'find-open-todos': {
+          body: 'Keresd meg a projektben a TODO, FIXME és félbevágott kódútvonalakat, majd rangsorold őket a kockázatuk szerint, ha magukra hagyjuk.',
+          title: 'Találd meg a nyitott szálakat'
+        },
+        'recap-session': {
+          body: 'Foglald össze az utolsó munkamenetet a [topic] témában: mi változott a lemezen, mi csak állítás volt, és mi még bizonyítékot igényel.',
+          title: 'Foglald össze az utolsó munkamenetet'
+        },
+        'catch-up-changes': {
+          body: 'Mutasd meg, mi változott ebben a repóban [date or commit] óta, és válaszd el a működési változásokat az átalakításoktól és a formázástól.',
+          title: 'Változások áttekintése'
+        },
+        'restore-context': {
+          body: 'Építsd újra a [task] kontextusát a repóból és a jegyzetekből: mit csinál, hogyan tesztelik, és hol szokott elromlani.',
+          title: 'Kontextusom visszaállítása'
+        },
+        'code-review': {
+          body: 'Vizsgáld át az aktuális változást regressziók, kihagyott szélső esetek és hiányzó tesztek szempontjából. Jelentsd a megállapításokat súlyosság szerint, fájllal és sorral.',
+          title: 'Kódellenőrzés'
+        },
+        'implementation-plan': {
+          body: 'Írj rövid implementációs tervet a kód módosítása előtt: fájlok, változtatások sorrendje, kockázatok, és hogyan ellenőrzöl minden lépést.',
+          title: 'Implementációs terv'
+        },
+        'explain-this': {
+          body: 'Magyarázd el, hogyan működik, és mutasd a kulcsfájlokat: belépési pont, adatfolyam, és a nem nyilvánvaló rész.',
+          title: 'Magyarázd el ezt a kódot'
+        },
+        'write-tests': {
+          body: 'Írd meg a hiányzó teszteket ehhez a változáshoz, beleértve egy olyat, amely a javítás előtt elbukik. Futtasd őket, és mutasd a kimenetet.',
+          title: 'A hiányzó tesztek megírása'
+        },
+        'find-bug': {
+          body: 'Találd meg, miért fordul elő [symptom]. Egyszerre egy hipotézist alkoss, méréssel bizonyítsd vagy cáfold, és csak utána módosítsd a kódot.',
+          title: 'A hiba megtalálása'
+        },
+        'tighten-diff': {
+          body: 'Csökkentsd ezt a változást a legkisebb diffre, amely megoldja a problémát. Sorold fel, mit hagynál ki, és miért.',
+          title: 'Tartsd kicsinek a diffet'
+        },
+        'scaffold-feature': {
+          body: 'Vázolj fel egy [feature] funkciót végig: adatmodell, belépési pont, tesztek és dokumentáció. Nevezd meg minden létrehozott fájlt.',
+          title: 'Funkció vázolása'
+        },
+        'write-readme': {
+          body: 'Írj README-t ehhez a projekthez: mit csinál, hogyan futtatod, hogyan ellenőrzöd, hogy működik, és az ismert korlátok.',
+          title: 'A README megírása'
+        },
+        'api-endpoint': {
+          body: 'Adj hozzá egy végpontot a [resource] erőforráshoz: útvonal, validáció, hibás esetek és egy teszt minden esethez. Kövesd a meglévő mintákat.',
+          title: 'Végpont hozzáadása'
+        },
+        'ui-component': {
+          body: 'Építsd meg a [component] komponenst a meglévő primitívekkel: betöltési, üres, hiba- és teljes állapot, valamint billentyűzetes elérés.',
+          title: 'UI komponens létrehozása'
+        },
+        'sample-data': {
+          body: 'Generálj valósághű mintaadatokat a [entity] entitáshoz: 20 sor, amelyek feltárják azokat a szélső eseteket, amelyeknek a UI-nak el kell viselnie.',
+          title: 'Mintaadatok generálása'
+        },
+        'rename-across': {
+          body: 'Nevezd át [old name]-et [new name]-re mindenütt, ahol előfordul, a tesztekben, a dokumentációban és a konfigurációban is. Szerkesztés előtt mutasd a listát.',
+          title: 'Átnevezés a kódalapban'
+        },
+        'extract-function': {
+          body: 'Vond ki a [block] blokkot egy elnevezett függvénybe, teszttel együtt. Tartsd változatlanul a viselkedést, és indokold, miért jó a név.',
+          title: 'Függvény kivonása'
+        },
+        'migrate-api': {
+          body: 'Migráld a [call site] hívási helyet az [new API]-ra. Sorold fel az összes viselkedésbeli különbséget, és fedj le mindegyiket egy teszttel.',
+          title: 'Migrálás az új API-ra'
+        },
+        'update-deps': {
+          body: 'Frissítsd a [dependency] függőséget a legújabb kompatibilis verzióra, futtasd le az ellenőrzéseket, és jelentsd, mi tört el, a javító diff-fel.',
+          title: 'Függőségek frissítése'
+        },
+        'format-pass': {
+          body: 'Futtasd le a formázót a [path] útvonalon külön commitként, hogy a következő valódi változtatás olvasható legyen. Bizonyítsd, hogy a diff kizárólag formázási.',
+          title: 'Csak formázási kör'
+        },
+        'tour-codebase': {
+          body: 'Adj egy olvasási túrát ehhez a kódalaphoz: az öt fájlt, amelyek a legtöbbet elmagyarázzák, megfelelő sorrendben, mindegyikhez egy mondattal.',
+          title: 'Kódalap bejárása'
+        },
+        'teach-concept': {
+          body: 'Taníts meg a [concept] fogalmat abból kiindulva, amit már tudsz a [related thing] kapcsán, egy kidolgozott példával és egy csapdával.',
+          title: 'A fogalom megtanítása'
+        },
+        'trace-dataflow': {
+          body: 'Kövesd végig a [value] értékét attól, hol belép a rendszerbe, addig, ahol tárolják és megjelenítik. Nevezd meg minden ugrást fájl és függvény szerint.',
+          title: 'Adatfolyam végigkövetése'
+        },
+        'quiz-me': {
+          body: 'Kérdezz rólam öt kérdést a [topic] témában, egyre nehezebbekkel, majd magyarázd el, amelyeket elrontottam.',
+          title: 'Kérdezz rólam'
+        },
+        'reading-list': {
+          body: 'Adj egy rövid olvasólistát a [topic] témához: először az elsődleges források, mindegyiknél, hogy mit válaszol meg, és mit nem.',
+          title: 'Olvasólista összeállítása'
+        },
+        'profile-hotpath': {
+          body: 'Profilozd a [path or function] útvonalat vagy függvényt, és nevezd meg a három legnagyobb költséget számokkal. Ne változtass semmit, amíg a mérés nem ismétlődik meg.',
+          title: 'A forró útvonal profilozása'
+        },
+        'reduce-tokens': {
+          body: 'Feleadd a [prompt or request] tokenköltségét anélkül, hogy elveszítenéd azokat a részeket, amelyek megváltoztatják a választ. Mutasd az előtte és utána állapotot.',
+          title: 'Tokenköltség csökkentése'
+        },
+        'cache-plan': {
+          body: 'Tervezd meg a [call] gyorsítótárát: kulcs, érvénytelenítés, elavulási kockázat és az a teszt, amely bizonyítja, hogy elavult olvasás nem fordulhat elő.',
+          title: 'Gyorsítótár hozzáadása'
+        },
+        'query-tuning': {
+          body: 'Tedd gyorsabbá a [query] lekérdezést, és mutasd meg a tervet előtte és utána. Ha a terv nem változik, mondd meg, és állj le.',
+          title: 'Lekérdezés hangolása'
+        },
+        'bundle-size': {
+          body: 'Magyarázd el, mitől nőtt a [bundle] [size]-tal, és távolítsd el viselkedésváltozás nélkül. Bizonyítsd a méretkülönbséget.',
+          title: 'Csomag méretének csökkentése'
+        },
+        'set-tone': {
+          body: 'Mostantól [hangnem, pl. nyers és rövid] stílusban válaszolj. A kód és a commitok maradjanak angolul.',
+          title: 'Hangnem beállítása'
+        },
+        'set-format': {
+          body: 'Először az eredménnyel válaszolj, majd legfeljebb három kiegészítő sorral. Se bevezetés, se összefoglaló a végén.',
+          title: 'Válaszformátum beállítása'
+        },
+        'define-boundaries': {
+          body: 'Jegyezd meg ezeket a szabályokat ehhez a projekthez: mindig [do this], soha [do that]. Alkalmazd őket újra kérdezés nélkül.',
+          title: 'Tennivalók és tiltások meghatározása'
+        },
+        'remember-context': {
+          body: 'Tárold tartós kontextusként: [fact]. Használd a jövőbeli munkamenetekben kérdezés nélkül.',
+          title: 'Kontextus megjegyzése'
+        },
+        'explain-my-style': {
+          body: 'Olvasd el az utolsó üzeneteimet, és írd le a munkastílusomat öt pontban, majd mondd meg, min kellene változtatnod, hogy illeszkedj hozzá.',
+          title: 'Stílusom kiolvasása'
+        },
+        'release-checklist': {
+          body: 'Írd meg a [version] kiadási ellenőrzőlistáját: mi van ellenőrizve, mi kerül kiadásra, mit hirdetnek meg, és mi a visszaállítási feltétel.',
+          title: 'Kiadási ellenőrzőlista'
+        },
+        'migration-plan': {
+          body: 'Írd meg a [change] migrációs tervét: a lépések sorrendje, mi fut le biztonságosan kétszer, és hogyan ellenőrizd az egyes szakaszokat.',
+          title: 'Migrációs terv'
+        },
+        'test-plan': {
+          body: 'Írd meg a [feature] teszttervét: a lényeges esetek, egy-egy teszt mindegyikhez, és melyiket írnád meg először.',
+          title: 'Tesztterv'
+        },
+        'risk-register': {
+          body: 'Sorold fel a [plan] kockázatait valószínűséggel, hatással és mindegyikhez a legolcsóbb korai jelzéssel.',
+          title: 'Kockázati nyilvántartás'
+        },
+        'rollback-plan': {
+          body: 'Írd meg a [change] visszaállítási tervét: a pontos visszalépések, milyen adatokat kell megőrizni, és hogyan bizonyítsd, hogy a visszaállítás működött.',
+          title: 'Visszaállítási terv'
+        },
+        'debug-repro': {
+          body: 'Építsd fel a [bug] legkisebb reprodukcióját, és mutasd meg, hogy elbukik. Javítás csak megbízható repro után.',
+          title: 'Reprodukció készítése'
+        },
+        'read-stacktrace': {
+          body: 'Olvasd el ezt a stack trace-t, nevezd meg az első hozzánk tartozó frame-et, és mondd meg, milyen állapotban volt a kód akkor.',
+          title: 'Stack trace olvasása'
+        },
+        'flaky-test': {
+          body: 'Derítsd ki, miért flaky a [test]: időzítés, megosztott állapot vagy a környezet? Jelentsd a bizonyítékokat, aztán javítsd az okot.',
+          title: 'Flaky teszt megzabolázása'
+        },
+        'env-diff': {
+          body: 'Hasonlítsd össze a környezetet, ahol a [thing] működik, azzal, ahol elbukik: verziók, útvonalak, env változók, jogosultságok.',
+          title: 'Környezetek összehasonlítása'
+        },
+        'recover-state': {
+          body: 'Ez az állapot sérült: [symptom]. Állapítsd meg, mi van még épen, mentsd biztonságba, majd javítsd egy-egy ellenőrizhető lépéssel.',
+          title: 'Sérült állapot helyreállítása'
+        }
+      }
     }
   },
   statusStack: {

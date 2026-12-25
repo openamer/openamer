@@ -2247,6 +2247,296 @@ Jäta tühjaks, et säilitada ${mode} vaikeväärtus.`,
         description: 'Selgita, kuidas valitud kood töötab, ja viita võtmefailidele.',
         text: 'Palun selgita, kuidas see töötab, ja osuta võtmefailidele.'
       }
+    },
+    promptLab: {
+      title: 'Viipade labor',
+      description: 'Otsi, sirvi teemade kaupa või salvesta oma viibid.',
+      searchPlaceholder: 'Leia viibid',
+      saved: 'Salvestatud viibid',
+      savedEmpty: 'Salvestatud viipu veel pole',
+      topicsTitle: 'Teemad',
+      showLess: 'Näita vähem',
+      showMore: 'Näita rohkem',
+      filterAll: 'Kõik',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Minu omad',
+      empty: 'Sobivaid viipu pole',
+      emptyHint: 'Vali teine teema või tühjenda otsing.',
+      newPrompt: 'Uus viip',
+      newPromptTitle: 'Pealkiri',
+      newPromptBody: 'Viiba tekst [kohatäidetega]',
+      savePrompt: 'Salvesta viip',
+      cancelPrompt: 'Tühista',
+      bookmark: 'Lisa viip järjehoidjatesse',
+      unsavePrompt: 'Eemalda järjehoidja',
+      removePrompt: 'Kustuta viip',
+      suggestedByCore: 'Soovitas OpenAmer',
+      createdByYou: 'Sinu loodud',
+      insertHint: 'viibal klõpsamine lisab selle sisestusväljale',
+      topics: {
+        analyze: 'Analüüsi',
+        ask: 'Küsi',
+        assist: 'Abista',
+        followUp: 'Järelkontroll',
+        code: 'Kood',
+        create: 'Loo',
+        edit: 'Muuda',
+        learn: 'Õpi',
+        optimize: 'Optimeeri',
+        personalize: 'Personaliseeri',
+        prepare: 'Valmista ette',
+        troubleshoot: 'Tõrkeotsing'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Võrdle [purpose] puhul AI-abi analüüsi käsitsi analüüsiga: tugevused, pimedad punktid ja kumb meetod sobib millisele juhule.',
+          title: 'Võrdle AI-d käsitsi analüüsiga'
+        },
+        'compare-options': {
+          body: 'Võrdle [Option A] ja [Option B] eeliseid ning puudusi [project] puhul samade kriteeriumide järgi, seejärel soovita üks koos põhjendusega.',
+          title: 'Kaalu varianti A ja B'
+        },
+        'compare-history': {
+          body: 'Võrdle, kuidas [projects or approaches] sooritasid [time range] jooksul, ning välja õppetunnid, mis endiselt kehtivad.',
+          title: 'Võrdle varasemat tulemuslikkust'
+        },
+        'summarize-differences': {
+          body: 'Koonda [tool 1] ja [tool 2] peamised erinevused [use case] jaoks tabelisse: võimekus, maksumus, pingutus, risk.',
+          title: 'Koonda tööriistade erinevused'
+        },
+        'root-cause': {
+          body: 'Analüüsi [symptom] ning erista põhjus ja kõrvalmõju. Iga hüpoteesi puhul nimeti kontroll, mis selle ümber lükkaks.',
+          title: 'Erista põhjus sümptomist'
+        },
+        'measure-claim': {
+          body: ' minu väide on [claim]. Määra täpne mõõtmine, mis selle tõestaks või ümber lükkaks, seejärel käivita see ja esita arv.',
+          title: 'Muuda väide mõõtmiseks'
+        },
+        'clarify-scope': {
+          body: 'Enne [task] rakendamist küsi minult viis küsimust, mille vastused muudaksid kujundust kõige rohkem.',
+          title: 'Täpsusta enne ehitamist'
+        },
+        'challenge-assumptions': {
+          body: 'Loetle kõik eeldused, mida see plaan [area] kohta teeb. Märgi, millised on kontrollitud ja millised on oletused.',
+          title: 'Paljasta varjatud eeldused'
+        },
+        'whats-missing': {
+          body: 'Mis on puudu, et [goal] saaks lugeda tehtuks? Nimetage puudujäägid tõendites, testides, dokumentatsioonis ja veakäitluses eraldi.',
+          title: 'Mis on veel puudu'
+        },
+        'decision-record': {
+          body: 'Kirjuta lühike otsuse kohtik [decision] kohta: kontekst, kaalutud variandid, valik, tagajärjed ja mis selle ümber pööraks.',
+          title: 'Kirjuta otsuse kohtik'
+        },
+        'second-opinion': {
+          body: 'Esine skeptilise kriitikuna [plan or code] puhul. Kus panustaksid, et see esimesena katki mineb, ja mis on odavaim kaitse selle vastu?',
+          title: 'Hangi teine arvamus'
+        },
+        'plan-my-day': {
+          body: 'Järjesta selle projekti avatud tööd mõju järgi ja vali kolm asja, mida ma peaks täna tegema, koos põhjendusega igaühe jaoks.',
+          title: 'Planeeri minu päev'
+        },
+        'summarize-thread': {
+          body: 'Kokkuvõta see vestlus: tehtud otsused, avatud küsimused ja mis toimub edasi. Hoia alla 150 sõna.',
+          title: 'Kokkuvõta see lõik'
+        },
+        'draft-reply': {
+          body: 'Koosta vastus [message] kohta minu hääles: lühike, faktipõhine, ilma täiteta. Nimetage üks asi, mida ma neilt endiselt vajan.',
+          title: 'Koosta vastus'
+        },
+        checklist: {
+          body: 'Muuda [goal] järjestatud kontrollnimekirjaks, iga punkti kohta kinnitussammuga, et midagi ei saaks tõendita märgitud tehtuks.',
+          title: 'Muuda see kontrollnimekirjaks'
+        },
+        'meeting-notes': {
+          body: 'Muuda need märkmed tegevusülesanneteks koos vastutava ja järgmise sammuga, seejärel loetle, mis on veel otsustamata.',
+          title: 'Märkmed tegevusteks'
+        },
+        'resume-work': {
+          body: 'Loe selle projekti praegune seis ja ütle täpselt, kus me peatunesime, mis on kontrollitud ja mis on järgmine üksik samm.',
+          title: 'Jätka, kus me peatunesime'
+        },
+        'find-open-todos': {
+          body: 'Otsi selles projektis TODO, FIXME ja poolikud koodirajad ning järjestusta need riski järgi, kui neile ei puututa.',
+          title: 'Leia pooleli jäetud kohad'
+        },
+        'recap-session': {
+          body: 'Võta kokku viimane sessioon [topic] kohta: mis muutus kettal, mis oli ainult väidetud ja mis vajab endiselt tõendit.',
+          title: 'Võta kokku viimane sessioon'
+        },
+        'catch-up-changes': {
+          body: 'Näita, mis on selles repos muutunud alates [date or commit] ning eralda käitumise muutused refaktorimisest ja vormindamisest.',
+          title: 'Tagaotsi muudatused'
+        },
+        'restore-context': {
+          body: 'Taasta minu kontekst [task] jaoks repos ja märkmetest: mida see teeb, kuidas seda testitakse ja kus see tavaliselt katki läheb.',
+          title: 'Taasta minu kontekst'
+        },
+        'code-review': {
+          body: 'Vaata praegune muutus üle tagasilanguste, välja jäänud erijuhtude ja puuduvate testide suhtes. Esita leiud raskusastme järgi koos faili ja reaga.',
+          title: 'Koodiülevaatus'
+        },
+        'implementation-plan': {
+          body: 'Kirjuta enne koodi muutmist lühike teostusplaan: failid, muudatuste järjekord, riskid ja kuidas iga samm verifitseeritakse.',
+          title: 'Teostusplaan'
+        },
+        'explain-this': {
+          body: 'Selgita, kuidas see töötab, ja osuta võtmefailidele: sisestuspunkt, andmevoog ja mitterahuldav osa.',
+          title: 'Selgita seda koodi'
+        },
+        'write-tests': {
+          body: 'Kirjuta testid, mis sellest muutusest puuduvad, sealhulgas üks, mis enne parandust ebaõnnestub. Käivita need ja näita väljundit.',
+          title: 'Kirjuta puuduvad testid'
+        },
+        'find-bug': {
+          body: 'Leia, miks [symptom] toimub. Sõnastage üks hüpotees korraga, tõesta või kummuta see mõõtmisega ning muuda koodi alles siis.',
+          title: 'Leia viga'
+        },
+        'tighten-diff': {
+          body: 'Taanda see muutus väikseimaks diffiks, mis probleemi lahendab. Loetelu, mida sa välja jätaksid, ja põhjused.',
+          title: 'Hoia diff väike'
+        },
+        'scaffold-feature': {
+          body: 'Koosta [feature] skelett otsast lõpuni: andmemudel, sisestuspunkt, testid ja dokumentatsioon. Nimeta iga loodud fail.',
+          title: 'Koosta funktsiooni skelett'
+        },
+        'write-readme': {
+          body: 'Kirjuta sellele projektile README: mida see teeb, kuidas seda käivitada, kuidas töökindlust kontrollida ja millised on teadaolevad piirangud.',
+          title: 'Kirjuta README'
+        },
+        'api-endpoint': {
+          body: 'Lisa [resource] jaoks lõpp-punkt: marsruut, valideerimine, veajuhtumid ja iga juhtumi kohta test. Järgi olemasolevaid mustreid.',
+          title: 'Lisa lõpp-punkt'
+        },
+        'ui-component': {
+          body: 'Ehita [component] olemasolevate primitiividega: laadimise, tühja, vea ja täisoleku seisundid ning klaviatuuriga kättesaadavus.',
+          title: 'Ehita UI-komponent'
+        },
+        'sample-data': {
+          body: 'Genereeri [entity] jaoks realistlikud näidisandmed: 20 rida, mis toovad välja servajuhtumid, millest UI peab vastu pidama.',
+          title: 'Genereeri näidisandmed'
+        },
+        'rename-across': {
+          body: 'Nimeta [old name] ümber [new name]-ks kõikjal, kus seda kasutatakse, sealhulgas testides, dokumentatsioonis ja konfiguratsioonis. Näita loendit enne muutmist.',
+          title: 'Nimeta ümber kogu koodibaasis'
+        },
+        'extract-function': {
+          body: 'Eralda [block] nimetatud funktsiooniks koos testiga. Säilita käitumine ja põhjenda, miks see nimi on õige.',
+          title: 'Eralda funktsioon'
+        },
+        'migrate-api': {
+          body: 'Migreeri [call site] uuele API-le [new API]. Loetle iga käitumiserinevus ja katta igaüks testiga.',
+          title: 'Migreeri uuele API-le'
+        },
+        'update-deps': {
+          body: 'Uuenda [dependency] uusima sobiva versioonini, käivita kontrollid ja raporteeri, mis läks katki, koos paranduse diffiga.',
+          title: 'Uuenda sõltuvusi'
+        },
+        'format-pass': {
+          body: 'Käivita vormindaja [path] juures eraldi commitina, et järgmine päris muutus oleks loetav. Tõesta, et diff on ainult vormindus.',
+          title: 'Ainult vorminduse läbimine'
+        },
+        'tour-codebase': {
+          body: 'Anna mulle lugemistuur sellest koodibaasist: viis faili, mis seda kõige paremini selgitavad, õiges järjekorras, igaühe kohta üks lause.',
+          title: 'Tuur koodibaasi'
+        },
+        'teach-concept': {
+          body: 'Õpeta mulle [concept], alustades sellest, mida ma juba tean [related thing] kohta, ühe läbitöötatud näite ja ühe lollusega.',
+          title: 'Õpeta kontsepti'
+        },
+        'trace-dataflow': {
+          body: 'Jälgi [value] teekonda süsteemi sisenemisest kuni salvestamise ja kuvamiseni. Nimetage iga hüpe faili ja funktsiooni järgi.',
+          title: 'Jälgi andmevoogu'
+        },
+        'quiz-me': {
+          body: 'Küsi minult [topic] kohta viis küsimust, mis muutuvad järjest keerulisemaks, ja seejärel selgita need, milles eksisin.',
+          title: 'Küsi minult'
+        },
+        'reading-list': {
+          body: 'Anna mulle lühike lugemislista [topic] kohta: esmalt esmased allikad, igaühe puhul, millele see vastab ja millele mitte.',
+          title: 'Koosta lugemislista'
+        },
+        'profile-hotpath': {
+          body: 'Profileeri [path or function] ja nimeta arvudega kolm suurimat kulu. Ära muuda midagi, kuni mõõtmist ei korrata.',
+          title: 'Profileeri kuuma raja'
+        },
+        'reduce-tokens': {
+          body: 'Lahenda [prompt or request] tokenikulu poole võrra, kaotamata neid osi, mis vastust mõjutavad. Näita enne ja pärast.',
+          title: 'Vähenda tokenikulu'
+        },
+        'cache-plan': {
+          body: 'Kujunda [call] vahemälu: võti, aegumine, vananenud andmete risk ja test, mis tõestab, et vananenud lugemine pole võimalik.',
+          title: 'Lisa puhver'
+        },
+        'query-tuning': {
+          body: 'Muuda [query] kiiremaks ja näita plaani enne ja pärast. Kui plaan ei muutu, ütle seda ja peatu.',
+          title: 'Seadista päring'
+        },
+        'bundle-size': {
+          body: 'Selgita, mis põhjustas [bundle] kasvu [size] võrra, ja eemalda see käitumist muutmata. Tõesta suuruse erinevus.',
+          title: "Vähenda bundle'i suurust"
+        },
+        'set-tone': {
+          body: 'Alates nüüdest vasta stiilis [tone, e.g. blunt and short]. Hoia kood ja commitid inglise keeles.',
+          title: 'Määra toon'
+        },
+        'set-format': {
+          body: 'Vasta esmalt tulemusega, seejärel kõige rohkem kolme toetava reaga. Eelisseadistust ei ole, lõpus kokkuvõtet ei ole.',
+          title: 'Määra vastuse vorming'
+        },
+        'define-boundaries': {
+          body: 'Mälesta need reeglid selle projekti jaoks: alati [do this], mitte kunagi [do that]. Rakenda neid ilma uuesti küsides.',
+          title: 'Määra, mida teha ja mida mitte'
+        },
+        'remember-context': {
+          body: 'Salvesta see püsiva kontekstina: [fact]. Kasuta seda tulevates sessioonides küsimata.',
+          title: 'Mälesta see kontekst'
+        },
+        'explain-my-style': {
+          body: 'Loe minu viimased sõnumid ja kirjelda minu tööviisi viies punktis, seejärel ütle, mida peaksid muutma, et sellele vastata.',
+          title: 'Loe minu stiil'
+        },
+        'release-checklist': {
+          body: 'Kirjuta väljalaske kontrollnimekiri versiooni [version] jaoks: mis on kontrollitud, mis läheb välja, mis kuulutatakse ja mis käivitab tagasipööramise.',
+          title: 'Väljalaske kontrollnimekiri'
+        },
+        'migration-plan': {
+          body: 'Kirjuta migratsiooniplan muudatuse [change] jaoks: sammude järjekord, mis töötab turvaliselt kaks korda ja kuidas iga etappi kontrollida.',
+          title: 'Migratsiooniplan'
+        },
+        'test-plan': {
+          body: 'Kirjuta testiplaan funktsiooni [feature] jaoks: olulised juhud, igaühe jaoks üks test, ja millise testi kirjutaksid esimesena.',
+          title: 'Testiplaan'
+        },
+        'risk-register': {
+          body: 'Loetelu plaani [plan] riskid koos tõenäosuse, mõju ja odavama varase signaaliga igaühe kohta.',
+          title: 'Riskide register'
+        },
+        'rollback-plan': {
+          body: 'Kirjuta tagasipööramise plan muudatuse [change] jaoks: täpsed tagasipööramise sammud, millised andmed tuleb säilitada ja kuidas tõestada, et tagasipööramine õnnestus.',
+          title: 'Tagasipööramise plan'
+        },
+        'debug-repro': {
+          body: 'Koosta [bug] väikseim taasesitus ja näita selle ebaõnnestumist. Ära paranda enne, kui taasesitus on usaldusväärne.',
+          title: 'Koosta taasesitus'
+        },
+        'read-stacktrace': {
+          body: 'Loe see pinu jälg, nimeta esimene meile kuuluv kaader ja ütle, mis olekus kood selles punktis oli.',
+          title: 'Loe pinu jälg'
+        },
+        'flaky-test': {
+          body: 'Selgita välja, miks [test] on ebastabiilne: kas ajastus, jagatud olek või keskkond? Esita tõendid ja paranda seejärel põhjus.',
+          title: 'Taltsuta ebastabiilne test'
+        },
+        'env-diff': {
+          body: 'Võrdle keskkonda, kus [thing] töötab, keskkonnaga, kus see ebaõnnestub: versioonid, teed, keskkonnamuutujad, õigused.',
+          title: 'Võrdle keskkondi'
+        },
+        'recover-state': {
+          body: 'See olek on rikkis: [symptom]. Tee kindlaks, mis on veel terve, varunda see, seejärel paranda ühe kontrollitava sammu kaupa.',
+          title: 'Taasta rikutud olek'
+        }
+      }
     }
   },
   statusStack: {

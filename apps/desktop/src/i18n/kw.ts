@@ -2113,6 +2113,296 @@ Gortha blank rag kemma an default ${mode}.`,
         description: 'Sowla pepinnag kod ha kerya fyllovyon yn klever.',
         text: 'Gorth a vynn esplika pepinnag ma ha tiskas fyllovyon yn klever.'
       }
+    },
+    promptLab: {
+      title: 'Arbrovji promptys',
+      description: 'Hwilas, peuri war-dro tem, po gwitha dha bromptyow dha honan.',
+      searchPlaceholder: 'Kavos promptys',
+      saved: 'Promptys gwithys',
+      savedEmpty: 'Nyns eus promptys gwithys hwath',
+      topicsTitle: 'Temys',
+      showLess: 'Diskwedhes le',
+      showMore: 'Diskwedhes moy',
+      filterAll: 'Oll',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Ow re',
+      empty: 'Nyns eus prompt ow klotya',
+      emptyHint: 'Dewis tem arall po klerha an hwilas.',
+      newPrompt: 'Prompt nowydh',
+      newPromptTitle: 'Titel',
+      newPromptBody: 'Tekst prompt gans [leow gwitha]',
+      savePrompt: 'Gwitha prompt',
+      cancelPrompt: 'Hedhi',
+      bookmark: 'Nosya prompt',
+      unsavePrompt: 'Dilea nosya',
+      removePrompt: 'Dilea prompt',
+      suggestedByCore: 'Kynigys gans OpenAmer',
+      createdByYou: 'Gwruthys genes',
+      insertHint: "war prompt a'n ynworra y'n komposydh",
+      topics: {
+        analyze: 'Analysya',
+        ask: 'Kouda',
+        assist: 'Kouspes',
+        followUp: 'Kouda-dihygh',
+        code: 'Kod',
+        create: 'Kreu',
+        edit: 'Amendyas',
+        learn: 'Dysgytha',
+        optimize: 'Opthymysya',
+        personalize: 'Personalyza',
+        prepare: 'Parasa',
+        troubleshoot: 'Serega'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Komparya analiza gant a AI rag analiza manuell rag [purpose]: nerow, poythow dhyll, ha peys methodya a vinn rag peys kaseg.',
+          title: 'Komparya AI rag analiza manuell'
+        },
+        'compare-options': {
+          body: 'Ranna prosw ha kontrow [Option A] ha [Option B] rag [project] yn keus criteria, ha kemma an rannow rag un.',
+          title: 'Pesa an opsiynow A ha B'
+        },
+        'compare-history': {
+          body: 'Komparya pema [projects or approaches] a gorthas dres [time range] ha kroug an dresow a yw delyas.',
+          title: 'Komparya performans pas'
+        },
+        'summarize-differences': {
+          body: 'Sammerya an differensow kynsa mester [tool 1] ha [tool 2] rag [use case] yn tabl: kapabilite, gost, efors, risk.',
+          title: 'Sammerya differensow tool'
+        },
+        'root-cause': {
+          body: 'Analyza [symptom] ha kroug an root cause rag an side effect. Rag peسة hypothesis, hanwna an check a vynn falsifyya an.',
+          title: 'Kroug an cause rag an symptom'
+        },
+        'measure-claim': {
+          body: 'Ow klem yw [claim]. Define an measurement kynsa a vynn proveya ha disproveya an, ha kemma an ha reportya an niver.',
+          title: 'Kroug klem yn measurement'
+        },
+        'clarify-scope': {
+          body: 'Kyk an [task], kouda an pymp kowen a vynn amendya an design.',
+          title: 'Klarifya rag kroug'
+        },
+        'challenge-assumptions': {
+          body: 'Ranna paw assumption a bos a plan ma rag [area]. Mark peys a bos verifyys ha peys a bos gwestyow.',
+          title: 'Esponn assumptionen dhyll'
+        },
+        'whats-missing': {
+          body: 'Pyth a bos missing ma rag call [goal] done? Hanna gapen yn evidence, testow, docs ha error handling separately.',
+          title: 'Pyth a bos missing yet'
+        },
+        'decision-record': {
+          body: 'Skrif record decision bisk rag [decision]: context, options considered, choice, consequences, ha pyth a reverse it.',
+          title: 'Skrif record decision'
+        },
+        'second-opinion': {
+          body: 'Act as reviewer skeptical rag [plan or code]. Pyth a bos bet it breaks first, ha pyth yw an guard cheapest rag that?',
+          title: 'Kevynk opinion ebon'
+        },
+        'plan-my-day': {
+          body: 'Sort an work open yn project ma rag impact ha pick an tri thing I should do today, gant an reason rag peys.',
+          title: 'Plan my day'
+        },
+        'summarize-thread': {
+          body: 'Summarize an conversation ma: decisions made, open questions, ha pyth a happens next. Keep it under 150 words.',
+          title: 'Summarize an thread ma'
+        },
+        'draft-reply': {
+          body: 'Draft reply rag [message] yn my voice: short, factual, no filler. Hanna an one thing I still need from them.',
+          title: 'Draft reply'
+        },
+        checklist: {
+          body: 'Turn [goal] yn checklist ordered gant verification step per item, so nothing can be marked done without evidence.',
+          title: 'Turn this yn checklist'
+        },
+        'meeting-notes': {
+          body: 'Turn an notes ma yn action items gant owner ha next step, then list pyth a bos undecided yet.',
+          title: 'Notes yn actions'
+        },
+        'resume-work': {
+          body: 'Read an state current rag an project ma ha tell me exactly where we stopped, pyth a bos verifyys, ha an single next step.',
+          title: 'Resume where we stopped'
+        },
+        'find-open-todos': {
+          body: 'Search an project ma rag TODO, FIXME ha half-finished code paths, then rank them rag risk if left alone.',
+          title: 'Find open ends'
+        },
+        'recap-session': {
+          body: 'Recap an session last rag [topic]: pyth a changed on disk, pyth a bos only claimed, ha pyth a still needs proof.',
+          title: 'Daskompassya an seshyon diwettha'
+        },
+        'catch-up-changes': {
+          body: "Diskwedh dhymm pyth re janjas y'n repo ma a-dhia [dydh po kommit] ha diberth chanjyow omdhegyans dhyworth dasfurvyansow ha furvya.",
+          title: 'Kevregh an noveltyon'
+        },
+        'restore-context': {
+          body: "Adsav my kontekst rag [task] dhy'n repo ha an notyon: pyth a gwel, pyna y'n testhya, ha ble a vres",
+          title: 'Adsav my kontekst'
+        },
+        'code-review': {
+          body: 'Adrew an noveltyon current rag regresyonyon, kasegyon edge ha testhyon missing. Report an findings rag severity, gans an fil ha an lin',
+          title: 'Adrew kod'
+        },
+        'implementation-plan': {
+          body: "Skrif plan implementasyon biskos rag kod: filyon, order noveltyon, riskyon, ha pyna y'n verify pemyth step",
+          title: 'Plan implementasyon'
+        },
+        'explain-this': {
+          body: 'Esplut pyna ema this a gorthya ha point me rag an filyon key: entry point, data flow, ha an part non-obvious',
+          title: 'Esplut an kod this'
+        },
+        'write-tests': {
+          body: 'Skrif an testhyon missing rag an noveltyon this, inkludyn on an fail before an fix. Run hemma ha show an output',
+          title: 'Skrif an testhyon missing'
+        },
+        'find-bug': {
+          body: 'Find pyna [symptom] a happens. Form on hypothesis pemyth time, prove po kill it gans measurement, ha only then change kod',
+          title: 'Find an bug'
+        },
+        'tighten-diff': {
+          body: 'Reduce an noveltyon this rag an smallest diff a solve an problem. List pyth a wyl you leave out ha pyna',
+          title: 'Keep an diff small'
+        },
+        'scaffold-feature': {
+          body: 'Scaffold [feature] end to end: data model, entry point, testhyon ha docs. Name pemyth fil a create you',
+          title: 'Scaffold feature'
+        },
+        'write-readme': {
+          body: 'Skrif README rag an project this: pyth a gwel, pyna run it, pyna verify it works, ha an known limits',
+          title: 'Skrif an README'
+        },
+        'api-endpoint': {
+          body: 'Add endpoint rag [resource]: route, validation, error cases ha test pemyth case. Follow an existing patterns',
+          title: 'Add endpoint'
+        },
+        'ui-component': {
+          body: 'Build [component] gans an existing primitives: states rag loading, empty, error ha full, plus keyboard access',
+          title: 'Build UI component'
+        },
+        'sample-data': {
+          body: 'Generate sample data realistic rag [entity]: 20 rows a expose an edge cases an UI must survive',
+          title: 'Dinyth data sampel'
+        },
+        'rename-across': {
+          body: "Anv-rewia [old name] ha [new name] yn holl le a ystow, a'yd test, an levr hag an reth. Diskwedh an list a-raok ow kompili.",
+          title: 'Anv-rewia a-dros an kod'
+        },
+        'extract-function': {
+          body: "Teg [block] yn funksyon a hanow, gamm a test. Ret an omes a'v yn un ha diskwedh pegh an hanow a zo e.",
+          title: 'Teg a funksyon'
+        },
+        'migrate-api': {
+          body: 'Dass [call site] yn [new API]. List an holl w differans yn omes, a gamm pep un gamm a test.',
+          title: 'Dass yn an API new'
+        },
+        'update-deps': {
+          body: "Kewas [dependency] yn an versyon a'v gollobry dhymp, run an check, ha danevell pet a v broken gamm an diff a wrug agi.",
+          title: 'Kewas an dewplek'
+        },
+        'format-pass': {
+          body: "Run an formater war [path] avel un commit a-separat, ma'z an chanj a vreder a'v da e hael. Proof an diff a zo formatiow anken.",
+          title: 'Pass formatiow anken'
+        },
+        'tour-codebase': {
+          body: "Ro dhene'm tur lenn a'w kod: an pymp file a diskwedh an niver a'v, a'v ordh a prop, gamm un fraenk o each.",
+          title: 'Turi an kod'
+        },
+        'teach-concept': {
+          body: "Teach [concept] ow o what a gollus a'w [related thing], gamm un egzampl a vrug ha un trapp.",
+          title: 'Teach an konshept'
+        },
+        'trace-dataflow': {
+          body: "Dilo [value] a dremow yn diles yn an reth, a dremow yn storaj ha rendr. Anv-anv pep lamm a'v dre [file] ha [function].",
+          title: 'Dilo an flow data'
+        },
+        'quiz-me': {
+          body: 'Peth mi war [topic] gamm pymp gompes a dremow yn kalet, ha diskwedh an re a v gra.',
+          title: 'Peth mi'
+        },
+        'reading-list': {
+          body: "Ro dhene'm list lenn short war [topic]: an tredan da benn a benn, ha pep un, pet a ev answer a ha pet nynt.",
+          title: 'Kurra an list lenn'
+        },
+        'profile-hotpath': {
+          body: "Profil [path or function] ha anv-anv an tri kost a v uffer, gamm niver. Chanj nepp war c'ho an mesur a zo repeated.",
+          title: 'Profil an path tomm'
+        },
+        'reduce-tokens': {
+          body: 'Teg an kost token a [prompt or request] a dremow, hep lost an perth a chanj an answer. Diskwedh an kyns hag an afterwards.',
+          title: 'Lossa an kost token'
+        },
+        'cache-plan': {
+          body: "Design an cache war [call]: an key, an dilas, an risk a v hen, hag an test a proof nyns a lesk a v hen c'ho.",
+          title: 'Yplega cache'
+        },
+        'query-tuning': {
+          body: 'Rensa [query] yn rapas ha showya an plan yn rag ha yma. Ef na vyth an plan, dyt ha stopya.',
+          title: 'Tuna an query'
+        },
+        'bundle-size': {
+          body: 'Esplika pini a ra [bundle] growya gant [size] ha removeya hini heb delyas an behaviour. Proveya an differens size.',
+          title: 'Shrinkya an bundle'
+        },
+        'set-tone': {
+          body: 'Densa an now an answer yn [tone, e.g. blunt and short]. Keepya code ha commits yn Sowsnek.',
+          title: 'Seta an tone'
+        },
+        'set-format': {
+          body: 'Answerya gant an result yn kyn, ha an own three lines supportya. Na preambula, na summary yn an kynnet.',
+          title: 'Seta an format answer'
+        },
+        'define-boundaries': {
+          body: 'Kofya an rilesmares-ma rag an project-ma: always [do this], never [do that]. Applyya hini heb askya etyll.',
+          title: 'Defineya do ha do not'
+        },
+        'remember-context': {
+          body: 'Storeya honna yn context durable: [fact]. Useya hini yn sessions future heb askya.',
+          title: 'Kofya an context-ma'
+        },
+        'explain-my-style': {
+          body: 'Lennna an messages kynnet ha describeya an style gwerth yn pymp point, ha dyt pini a dhywres rag fitya hini.',
+          title: 'Lennna an style'
+        },
+        'release-checklist': {
+          body: 'Skriva an release checklist rag [version]: pini a yw verified, pini a ships, pini a yw announced, ha an rollback trigger.',
+          title: 'Rol checkya delyans'
+        },
+        'migration-plan': {
+          body: 'Skriva an migration plan rag [change]: order an steps, pini a runya twice yn safe, ha pini a verifyya burh stage.',
+          title: 'Plen treusva'
+        },
+        'test-plan': {
+          body: 'Skriva an test plan rag [feature]: an cases a matter, one test rag burh, ha pini a skriva first.',
+          title: 'Plen prova'
+        },
+        'risk-register': {
+          body: 'Listya an risks rag [plan] gant likelihood, impact ha an cheapest early signal rag burh.',
+          title: 'Kovskrif risk'
+        },
+        'rollback-plan': {
+          body: 'Skriva an rollback plan rag [change]: steps exact back, pini a data a yw preserved, ha pini a proveya an rollback warks.',
+          title: 'Plen daskworra'
+        },
+        'debug-repro': {
+          body: 'Drehev an daswrians lyha a [bug] ha diskwedh ev ow fyllel. Ny wrer ewnheans kyns may fo an daswrians fydhyadow.',
+          title: 'Drehev daswrians'
+        },
+        'read-stacktrace': {
+          body: "Red an trayl bern ma, henw an kynsa fram usi dhen, ha lavar py studh esa an kod ynno y'n poynt na.",
+          title: 'Red an trayl bern'
+        },
+        'flaky-test': {
+          body: 'Diskudh prag yw [test] brottel: yw prysyans, studh kevrennek po an kerghynnedh? Derivas an dustuni, ena ewnha an acheson.',
+          title: 'Dotha test brottel'
+        },
+        'env-diff': {
+          body: 'Komparya an kerghynnedh may hwra [thing] oberi gans an huni may fyll: versyons, hynsow, varyablis kerghynnedh, kummyasow.',
+          title: 'Komparya kerghynnedhow'
+        },
+        'recover-state': {
+          body: 'An studh ma yw terrys: [symptom]. Determya an pyth usi hwath kowal, gwra backup anodho, ena ewnha gans udn kamm gwiryadow yn unn tro.',
+          title: 'Daskavos studh terrys'
+        }
+      }
     }
   },
   updates: {

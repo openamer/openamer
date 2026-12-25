@@ -2250,7 +2250,297 @@ export const cr = defineLocale({
     attachments: count => `${count} príloha${count === 1 ? '' : 's'}`,
     previewLabel: label => `Náhľad ${label}`,
     couldNotPreview: label => `Náhľad ${label} sa nepodaril`,
-    removeAttachment: label => `Odstrániť ${label}`
+    removeAttachment: label => `Odstrániť ${label}`,
+    promptLab: {
+      title: 'ᐄᐯᐤᐣ ᒫᐯᐣ',
+      description: 'ᐯᐤᐣᐯᐤᐣ, ᒫᐯᐣ ᐄᐯᐤᐣ, ᐄᐯᐤᐣ ᐄᐯᐤᐣ ᐄᐯᐤᐣ.',
+      searchPlaceholder: 'ᐯᐤᐣ ᐄᐯᐤᐣ',
+      saved: 'ᐄᐯᐤᐣ ᐄᐯᐤᐣ',
+      savedEmpty: 'ᐄᐯᐤᐣ ᐄᐯᐤᐣ ᐄᐯᐤᐣ',
+      topicsTitle: 'ᒫᐯᐣ',
+      showLess: 'ᐄᐯᐤᐣ ᐄᐯᐤᐣ',
+      showMore: 'ᐄᐯᐤᐣ ᐄᐯᐤᐣ',
+      filterAll: 'ᒫᐯᐣ',
+      filterCore: 'OpenAmer',
+      filterOwn: 'ᓂᐣ',
+      empty: 'ᐄᐯᐤᐣ ᐄᐯᐤᐣ',
+      emptyHint: 'ᒫᐯᐣ ᒫᐯᐣ ᐄᐯᐤᐣ.',
+      newPrompt: 'ᐄᐯᐤᐣ ᐄᐯᐤᐣ',
+      newPromptTitle: 'ᐄᐯᐤᐣ',
+      newPromptBody: 'ᐄᐯᐤᐣ ᐄᐯᐤᐣ',
+      savePrompt: 'ᐄᐯᐤᐣ ᐄᐯᐤᐣ',
+      cancelPrompt: 'ᐄᐯᐤᐣ',
+      bookmark: 'ᐄᐯᐤᐣ ᐄᐯᐤᐣ',
+      unsavePrompt: 'ᐄᐯᐤᐣ ᐄᐯᐤᐣ',
+      removePrompt: 'ᐄᐯᐤᐣ ᐄᐯᐤᐣ',
+      suggestedByCore: 'OpenAmer ᐄᐯᐤᐣ',
+      createdByYou: 'ᓂᐣ ᐄᐯᐤᐣ',
+      insertHint: 'ᐄᐯᐤᐣ ᐄᐯᐤᐣ',
+      topics: {
+        analyze: 'ᐄᐯᐤᐣ',
+        ask: 'ᒫᒫᐄᐑ',
+        assist: 'ᐃᑲᐑᐑ',
+        followUp: 'ᒫᒫᐄᐑ-ᐑᐑ',
+        code: 'ᑳᐑᐑ',
+        create: 'ᐋᐱᐑᐑ',
+        edit: 'ᒫᒫᐄᐑ',
+        learn: 'ᒫᒫᐄᐑ',
+        optimize: 'ᒫᒫᐄᐑ',
+        personalize: 'ᒫᒫᐄᐑ',
+        prepare: 'ᒫᒫᐄᐑ',
+        troubleshoot: 'ᒫᒫᐄᐑ'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'ᒫᒫᐄᐑ AI ᒫᒫᐄᐑ ᒫᒫᐄᐑ [purpose]: ᒫᒫᐄᐑ, ᒫᒫᐄᐑ, ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ.',
+          title: 'ᒫᒫᐄᐑ AI ᒫᒫᐄᐑ ᒫᒫᐄᐑ'
+        },
+        'compare-options': {
+          body: 'ᒫᒫᐄᐑ [Option A] ᒫᒫᐄᐑ [Option B] ᒫᒫᐄᐑ [project] ᒫᒫᐄᐑ, ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ.',
+          title: 'ᒫᒫᐄᐑ A ᒫᒫᐄᐑ B'
+        },
+        'compare-history': {
+          body: 'ᒫᒫᐄᐑ [projects or approaches] ᒫᒫᐄᐑ [time range] ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ.',
+          title: 'ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ'
+        },
+        'summarize-differences': {
+          body: 'ᒫᒫᐄᐑ [tool 1] ᒫᒫᐄᐑ [tool 2] ᒫᒫᐄᐑ [use case] ᒫᒫᐄᐑ: ᒫᒫᐄᐑ, ᒫᒫᐄᐑ, ᒫᒫᐄᐑ, ᒫᒫᐄᐑ.',
+          title: 'ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ'
+        },
+        'root-cause': {
+          body: 'ᒫᒫᐄᐑ [symptom] ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ. ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ.',
+          title: 'ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ'
+        },
+        'measure-claim': {
+          body: 'ᒫᒫᐄᐑ [claim]. ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ, ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ.',
+          title: 'ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ'
+        },
+        'clarify-scope': {
+          body: 'ᒫᒫᐄᐑ [task], ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ ᒫᒫᐄᐑ.',
+          title: 'ᐋᑭᓇᐤᐤᐤ ᒫᑲᐤᐤ ᐋᐱᐤᐤᐤ'
+        },
+        'challenge-assumptions': {
+          body: 'ᐄᐑᐠ ᒫᐑᐠ ᐋᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ [area]. ᒫᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ.',
+          title: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐋᐑᐠᐠ'
+        },
+        'whats-missing': {
+          body: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ [goal] ᐄᐑᐠᐠ? ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ.',
+          title: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ'
+        },
+        'decision-record': {
+          body: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ [decision]: ᐄᐑᐠᐠ, ᐄᐑᐠᐠ, ᐄᐑᐠᐠ, ᐄᐑᐠᐠ, ᐄᐑᐠᐠ.',
+          title: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ'
+        },
+        'second-opinion': {
+          body: 'ᐄᐑᐠ ᐄᐑᐠᐠ [plan or code]. ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ, ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ?',
+          title: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ'
+        },
+        'plan-my-day': {
+          body: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ.',
+          title: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ'
+        },
+        'summarize-thread': {
+          body: 'ᐄᐑᐠ ᐄᐑᐠᐠ: ᐄᐑᐠᐠ, ᐄᐑᐠᐠ, ᐄᐑᐠᐠ. ᐄᐑᐠᐠ 150 ᐄᐑᐠᐠ.',
+          title: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ'
+        },
+        'draft-reply': {
+          body: 'ᐄᐑᐠ ᐄᐑᐠᐠ [message]: ᐄᐑᐠᐠ, ᐄᐑᐠᐠ, ᐄᐑᐠᐠ. ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ.',
+          title: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ'
+        },
+        checklist: {
+          body: 'ᐄᐑᐠ [goal] ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ.',
+          title: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ'
+        },
+        'meeting-notes': {
+          body: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ, ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ.',
+          title: 'ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ'
+        },
+        'resume-work': {
+          body: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ, ᐄᐑᐠᐠ ᐄᐑᐠᐠ, ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ.',
+          title: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ'
+        },
+        'find-open-todos': {
+          body: 'ᐄᐑᐠ ᐄᐑᐠᐠ TODO, FIXME ᐄᐑᐠᐠ, ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ.',
+          title: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ'
+        },
+        'recap-session': {
+          body: 'ᐄᐑᐠ ᐄᐑᐠᐠ [topic]: ᐄᐑᐠᐠ, ᐄᐑᐠᐠ, ᐄᐑᐠᐠ.',
+          title: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ'
+        },
+        'catch-up-changes': {
+          body: 'ᐄᐑᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ [date or commit] ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ ᐄᐑᐠᐠ.',
+          title: 'ᒫᒫᐯ ᒫᒫᐯᐣ'
+        },
+        'restore-context': {
+          body: 'ᐄᐣᐣᐣ ᒫᒫᐯᐣ [task] ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ: ᐄᐣᐣᐣ ᐄᐣᐣᐣ, ᐄᐣᐣᐣ ᐄᐣᐣᐣ, ᐄᐣᐣᐣ ᐄᐣᐣᐣ.',
+          title: 'ᐄᐣᐣᐣ ᒫᒫᐯᐣ'
+        },
+        'code-review': {
+          body: 'ᐄᐣᐣᐣ ᒫᒫᐯᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ. ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ.',
+          title: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ'
+        },
+        'implementation-plan': {
+          body: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ: ᐄᐣᐣᐣ, ᐄᐣᐣᐣ, ᐄᐣᐣᐣ, ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ.',
+          title: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ'
+        },
+        'explain-this': {
+          body: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ: ᐄᐣᐣᐣ, ᐄᐣᐣᐣ, ᐄᐣᐣᐣ ᐄᐣᐣᐣ.',
+          title: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ'
+        },
+        'write-tests': {
+          body: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ, ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ. ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ.',
+          title: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ'
+        },
+        'find-bug': {
+          body: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ [symptom]. ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ, ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ, ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ.',
+          title: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ'
+        },
+        'tighten-diff': {
+          body: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ. ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ.',
+          title: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ'
+        },
+        'scaffold-feature': {
+          body: 'ᐄᐣᐣᐣ [feature] ᐄᐣᐣᐣ: ᐄᐣᐣᐣ, ᐄᐣᐣᐣ, ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ. ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ.',
+          title: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ'
+        },
+        'write-readme': {
+          body: 'ᐄᐣᐣᐣ README ᐄᐣᐣᐣ: ᐄᐣᐣᐣ, ᐄᐣᐣᐣ, ᐄᐣᐣᐣ, ᐄᐣᐣᐣ ᐄᐣᐣᐣ.',
+          title: 'ᐄᐣᐣᐣ README'
+        },
+        'api-endpoint': {
+          body: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ [resource]: ᐄᐣᐣᐣ, ᐄᐣᐣᐣ, ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ. ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ.',
+          title: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ'
+        },
+        'ui-component': {
+          body: 'ᐄᐣᐣᐣ [component] ᐄᐣᐣᐣ: ᐄᐣᐣᐣ, ᐄᐣᐣᐣ, ᐄᐣᐣᐣ ᐄᐣᐣᐣ, ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ.',
+          title: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ'
+        },
+        'sample-data': {
+          body: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ [entity]: ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ.',
+          title: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ'
+        },
+        'rename-across': {
+          body: '[old name] ᒫᓂ [new name] ᐄᐄᐄ ᐄᐄᐄ, ᐄᐄᐄ ᐄᐄᐄ ᐄᐄᐄ. ᐄᐄᐄ ᐄᐄᐄ ᐄᐄᐄ.',
+          title: 'ᐄᐄᐄ ᐄᐄᐄ ᐄᐄᐄ'
+        },
+        'extract-function': {
+          body: '[block] ᐄᐄᐄ ᐄᐄᐄ ᐄᐄᐄ. ᐄᐄᐄ ᐄᐄᐄ ᐄᐄᐄ ᐄᐄᐄ.',
+          title: 'ᐄᐄᐄ ᐄᐄᐄ'
+        },
+        'migrate-api': {
+          body: '[call site] ᐄᐄᐄ [new API]. ᐄᐄᐄ ᐄᐄᐄ ᐄᐄᐄ ᐄᐄᐄ.',
+          title: 'ᐄᐄᐄ ᐄᐄᐄ API'
+        },
+        'update-deps': {
+          body: '[dependency] ᐄᐄᐄ ᐄᐄᐄ, ᐄᐄᐄ ᐄᐄᐄ, ᐄᐄᐄ ᐄᐄᐄ.',
+          title: 'ᐄᐄᐄ ᐄᐄᐄ'
+        },
+        'format-pass': {
+          body: '[path] ᐄᐄᐄ ᐄᐄᐄ ᐄᐄᐄ. ᐄᐄᐄ ᐄᐄᐄ ᐄᐄᐄ.',
+          title: 'ᐄᐄᐄ ᐄᐄᐄ'
+        },
+        'tour-codebase': {
+          body: 'ᐄᐄᐄ ᐄᐄᐄ: ᐄᐄᐄ ᐄᐄᐄ, ᐄᐄᐄ ᐄᐄᐄ.',
+          title: 'ᐄᐄᐄ ᐄᐄᐄ'
+        },
+        'teach-concept': {
+          body: '[concept] ᐄᐄᐄ [related thing], ᐄᐄᐄ ᐄᐄᐄ ᐄᐄᐄ.',
+          title: 'ᐄᐄᐄ ᐄᐄᐄ'
+        },
+        'trace-dataflow': {
+          body: '[value] ᐄᐄᐄ ᐄᐄᐄ. ᐄᐄᐄ ᐄᐄᐄ ᐄᐄᐄ.',
+          title: 'ᐄᐄᐄ ᐄᐄᐄ'
+        },
+        'quiz-me': {
+          body: '[topic] ᐄᐄᐄ ᐄᐄᐄ, ᐄᐄᐄ ᐄᐄᐄ.',
+          title: 'ᐄᐄᐄ ᐄᐄᐄ'
+        },
+        'reading-list': {
+          body: '[topic] ᐄᐄᐄ: ᐄᐄᐄ ᐄᐄᐄ, ᐄᐄᐄ ᐄᐄᐄ.',
+          title: 'ᐄᐄᐄ ᐄᐄᐄ'
+        },
+        'profile-hotpath': {
+          body: '[path or function] ᐄᐄᐄ ᐄᐄᐄ. ᐄᐄᐄ ᐄᐄᐄ ᐄᐄᐄ.',
+          title: 'ᐄᐄᐄ ᐄᐄᐄ'
+        },
+        'reduce-tokens': {
+          body: '[prompt or request] ᐄᐄᐄ ᐄᐄᐄ. ᐄᐄᐄ ᐄᐄᐄ ᐄᐄᐄ.',
+          title: 'ᐄᐄᐄ ᐄᐄᐄ'
+        },
+        'cache-plan': {
+          body: '[call] ᐄᐄᐄ: ᐄᐄᐄ, ᐄᐄᐄ, ᐄᐄᐄ ᐄᐄᐄ.',
+          title: 'ᐋᑎᐤᐤ ᑳᐤᐤ'
+        },
+        'query-tuning': {
+          body: 'ᐋᐱᐤᐤᐤ [query] ᒫᑲᐤᐤ ᐤᐤᐤ ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐋᐱᐤᐤᐤ. ᐤᐤᐤ ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐋᐱᐤᐤᐤ, ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐋᐱᐤᐤᐤ.',
+          title: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ'
+        },
+        'bundle-size': {
+          body: 'ᐋᐱᐤᐤᐤ [bundle] ᐤᐤᐤ [size] ᐤᐤᐤ ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐋᐱᐤᐤᐤ. ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐋᐱᐤᐤᐤ.',
+          title: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ'
+        },
+        'set-tone': {
+          body: 'ᐋᐱᐤᐤᐤ [tone, e.g. blunt and short]. ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ.',
+          title: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ'
+        },
+        'set-format': {
+          body: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ, ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ. ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ, ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ.',
+          title: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ'
+        },
+        'define-boundaries': {
+          body: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ: ᐋᐱᐤᐤᐤ [do this], ᐋᐱᐤᐤᐤ [do that]. ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ.',
+          title: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ'
+        },
+        'remember-context': {
+          body: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ: [fact]. ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ.',
+          title: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ'
+        },
+        'explain-my-style': {
+          body: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ, ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ.',
+          title: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ'
+        },
+        'release-checklist': {
+          body: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ [version]: ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ, ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ, ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ, ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ.',
+          title: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ'
+        },
+        'migration-plan': {
+          body: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ [change]: ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ, ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ, ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ.',
+          title: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ'
+        },
+        'test-plan': {
+          body: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ [feature]: ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ, ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ, ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ.',
+          title: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ'
+        },
+        'risk-register': {
+          body: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ [plan] ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ, ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ.',
+          title: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ'
+        },
+        'rollback-plan': {
+          body: 'ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ [change]: ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ, ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ, ᐋᐱᐤᐤᐤ ᐤᐤᐤ ᐤᐤᐤ.',
+          title: 'ᑮᐧᐁᐦᑖᐧᐃᓐ ᐃᑕᐧᐃᓐ'
+        },
+        'debug-repro': {
+          body: 'ᐋᐱᐣ ᒫᓂᐣ ᐋᐱᐣᐣᐣ ᒫᐣ [bug] ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ. ᐄᐣᐣ ᐄᐣᐣ ᐋᐱᐣ ᒫᓂᐣ ᐋᐱᐣᐣᐣ ᒫᐣ.',
+          title: 'ᐋᐱᐣ ᐋᐱᐣᐣᐣ'
+        },
+        'read-stacktrace': {
+          body: 'ᐄᐣᐣ ᐄᐣᐣ ᐄᐣᐣ, ᐋᐱᐣ ᒫᓂᐣ ᐋᐱᐣᐣᐣ ᒫᐣ, ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ ᐄᐣᐣ.',
+          title: 'ᐄᐣᐣ ᐄᐣᐣ ᐄᐣᐣ'
+        },
+        'flaky-test': {
+          body: 'ᐋᐱᐣ ᒫᓂᐣ [test] ᐄᐣᐣ: ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ, ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ? ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ, ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ.',
+          title: 'ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ'
+        },
+        'env-diff': {
+          body: 'ᐋᐱᐣ ᒫᓂᐣ [thing] ᐄᐣᐣ ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ: ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ, ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ, ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ, ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ.',
+          title: 'ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ'
+        },
+        'recover-state': {
+          body: 'ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ: [symptom]. ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ, ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ, ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ.',
+          title: 'ᐋᐱᐣ ᒫᓂᐣ ᐄᐣᐣ'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Atoskêwak',

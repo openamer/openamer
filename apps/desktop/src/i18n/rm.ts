@@ -2242,7 +2242,297 @@ Lassa vid l'espazi per gardar il default da ${mode}.`,
     previewLabel: label => `Previsualisar ${label}`,
     couldNotPreview: label => `Impussibel da previsualisar ${label}`,
     removeAttachment: label => `Allontanar ${label}`,
-    url: 'URL…'
+    url: 'URL…',
+    promptLab: {
+      title: 'Laboratori da prompts',
+      description: 'Tschertga, navighescha tenor temas u salva tes agens prompts.',
+      searchPlaceholder: 'Tschertgar prompts',
+      saved: 'Prompts salvads',
+      savedEmpty: 'Anc nagins prompts salvads',
+      topicsTitle: 'Temas',
+      showLess: 'Mussar main',
+      showMore: 'Mussar dapli',
+      filterAll: 'Tut',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Mes',
+      empty: 'Nagins prompts correspundents',
+      emptyHint: 'Tscherna in auter tema u svida la tschertga.',
+      newPrompt: 'Nov prompt',
+      newPromptTitle: 'Titel',
+      newPromptBody: 'Text dal prompt cun [plazzas da remplazzar]',
+      savePrompt: 'Salvar il prompt',
+      cancelPrompt: 'Annullar',
+      bookmark: 'Marcar il prompt',
+      unsavePrompt: 'Allontanar la marcaziun',
+      removePrompt: 'Stizzar il prompt',
+      suggestedByCore: 'Proponì da OpenAmer',
+      createdByYou: 'Creà da tai',
+      insertHint: "sin in prompt l'inserescha en il champ da scriver",
+      topics: {
+        analyze: 'Analisar',
+        ask: 'Dumandar',
+        assist: 'Gidar',
+        followUp: 'Suandant',
+        code: 'Programmar',
+        create: 'Crear',
+        edit: 'Modifitgar',
+        learn: 'Emparar',
+        optimize: 'Optimar',
+        personalize: 'Persunaliser',
+        prepare: 'Preparar',
+        troubleshoot: 'Diagnosticar'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: "Cumparar l'analisa assistida dad AI cun l'analisa manuala per [purpose]: forzas, puncts orvs e tge metod che gudogna en tge cas.",
+          title: "Cumparar AI cun l'analisa manuala"
+        },
+        'compare-options': {
+          body: 'Elencar avantatgs e disavantatgs da [Option A] e [Option B] per [project] tenor ils medems criteris, e suenter recumandar in cun la motivaziun.',
+          title: 'Ponderar las opziuns A e B'
+        },
+        'compare-history': {
+          body: 'Cumparar ils resultats da [projects or approaches] durant [time range] ed extrair las leziuns che valan anc.',
+          title: 'Cumparar las prestaziuns passadas'
+        },
+        'summarize-differences': {
+          body: 'Resumar las differenzas centralas tranter [tool 1] e [tool 2] per [use case] en ina tabla: capacitad, custs, sforz, ristg.',
+          title: 'Resumar differenzas tranter utensils'
+        },
+        'root-cause': {
+          body: "Analisar [symptom] e separar la causa radischala da l'effect collateral. Per mintga ipotesa, numnar la prova che la pudess refutar.",
+          title: 'Separar causa da simptom'
+        },
+        'measure-claim': {
+          body: "Mes asserziun è [claim]. Definir la mesira exacta che la pudess cumprovar u refutar, lura l'executar e rappurtar il numer.",
+          title: "Transformar in'asserziun en ina mesira"
+        },
+        'clarify-scope': {
+          body: 'Avant che ti realiseschas [task], dumonda a mai las tschintg dumondas las qualas respostas midassan il pli fitg il design.',
+          title: 'Clarir avant construir'
+        },
+        'challenge-assumptions': {
+          body: 'Listà tut las supposiziun da quest plan davart [area]. Marcà quels verifit e quels supposiziun.',
+          title: 'Exponer supposiziun naschidas'
+        },
+        'whats-missing': {
+          body: "Che manca per dir che [goal] è cumplett? Nominà lacunas en evidenza, tests, docs e gestiun d'error separat.",
+          title: 'Che manca anc'
+        },
+        'decision-record': {
+          body: "Scriver in registr d'decisiun curt per [decision]: context, opziuns consideradas, decisiun, consequenza, e che reverterait.",
+          title: "Scriver in registr d'decisiun"
+        },
+        'second-opinion': {
+          body: "Actar sco in revisur sceptic da [plan or code]. Unda t'betteress che s'romp per la prima, e che è la guardia pli barca per quela?",
+          title: 'Prender in segund avis'
+        },
+        'plan-my-day': {
+          body: 'Ordinar il lavur apert en quest proget per impatt e tscherner ils tres che jau duai far coeu, cun la ragiun per tut.',
+          title: 'Planar il me di'
+        },
+        'summarize-thread': {
+          body: 'Resumir questa conversaziun: decisiuns fatas, dumondas apertas, e che succed la segonda. Tenir sot 150 paraulas.',
+          title: 'Resumir questa thread'
+        },
+        'draft-reply': {
+          body: 'Redir in risposta a [message] en ma voes: curt, factual, senza plaz. Nominà la singla roba che jau mussa anc da lur.',
+          title: 'Redir in risposta'
+        },
+        checklist: {
+          body: 'Trasformar [goal] en ina lista de verificaziun ordnada cun in pass de verificaziun per element, per che nagi po vegnir marcat realisà sens evidenza.',
+          title: 'Trasformar quai en ina lista de verificaziun'
+        },
+        'meeting-notes': {
+          body: "Trasformar quellas notas en items d'action cun proprietar e pass seguent, e pu listà che anc resta indecisi.",
+          title: 'Notas en actions'
+        },
+        'resume-work': {
+          body: "Legger il stat actual dal proget e dir exactamain nua s'has stau, che è verificà, e il pass seguent univoc.",
+          title: "Reprendre nua s'has stau"
+        },
+        'find-open-todos': {
+          body: 'Cercar en quest proget per TODO, FIXME e percurs de cod che èn mitg-finit, e pu classar per risch se las lascha.',
+          title: 'Trovà finas apertas'
+        },
+        'recap-session': {
+          body: "Recapitulaziun da l'ultima session su [topic]: che è cambià su disc, che è solu affirmen, e che anc mussa prova.",
+          title: "Recapitulaziun da l'ultima session"
+        },
+        'catch-up-changes': {
+          body: 'Mostra mi che è cambià en quest repo sin [date or commit] e separa cambiaments da comportament da refactors e formataziun.',
+          title: 'Agiornar las midas'
+        },
+        'restore-context': {
+          body: 'Regenerar il moin context per [task] a partir dal repo e da las notas: che cosa el fa, co vegn testà e onde el sbaglia di sol.',
+          title: 'Restaurar il moin context'
+        },
+        'code-review': {
+          body: 'Revisar la mida actuala per regressions, cas limite perduts e tests mancants. Raportar las constaziuns ordonadas per gravità, cun il file e la linea.',
+          title: 'Revisiun dal code'
+        },
+        'implementation-plan': {
+          body: "Scriver in plan d'implementaziun curt avant da toccar il code: files, ordine da las midas, ristschs e co vegn verifcada cada pass.",
+          title: "Plan d'implementaziun"
+        },
+        'explain-this': {
+          body: "Explagar co funziona quest e indicar mi ils files-clé: punct d'entrada, flux da datas e la part nun evidenta.",
+          title: 'Explagar quest code'
+        },
+        'write-tests': {
+          body: "Scriver ils tests che questa mida manca, incl. in test che faila avant la correzziun. Runar ils e mussar l'output.",
+          title: 'Scriver ils tests mancants'
+        },
+        'find-bug': {
+          body: 'Discuvrir per che [symptom] succede. Formular ina ipotesi per volta, provarla o refutarla cun ina mesiraziun, e bepè alura midar il code.',
+          title: 'Discuvrir il bug'
+        },
+        'tighten-diff': {
+          body: 'Reducir questa mida al diff minimal che solve il problem. Listar che cosa vegnias lontà e per che.',
+          title: 'Tenir il diff pitschn'
+        },
+        'scaffold-feature': {
+          body: "Scaffolding [feature] da fin a fin: model da datas, punct d'entrada, tests e documentaziun. Nomenar ils files che vegn creats.",
+          title: "Scaffolding d'una funziun"
+        },
+        'write-readme': {
+          body: "Scriver in README per quest project: che cosa el fa, co l'executar, co verificiar che el funziona e ils limits conosciuts.",
+          title: 'Scriver il README'
+        },
+        'api-endpoint': {
+          body: "Agiuntar in endpoint per [resource]: route, validaziun, cas d'errore e in test per cas. Seguir ils patterns existents.",
+          title: 'Agiuntar in endpoint'
+        },
+        'ui-component': {
+          body: 'Construir [component] cun las primitivas existents: stadis da loading, void, error e plen, plus access da tastiera.',
+          title: "Construir in component d'UI"
+        },
+        'sample-data': {
+          body: "Generar datas d'exempel realistics per [entity]: 20 righe che exponan ils cas limite che l'UI sto surviver.",
+          title: "Generar datas d'exempel"
+        },
+        'rename-across': {
+          body: "Renombrar [old name] en [new name] là che vegn è usà, inclusiv tests, docs e configuraziun. Mustra la lista avant d'editar.",
+          title: 'Renombrar en tut il code base'
+        },
+        'extract-function': {
+          body: 'Estrai [block] en ina funziun nominada cun in test. Mantenì il comportament identic e di che il num è giust.',
+          title: 'Estrai ina funziun'
+        },
+        'migrate-api': {
+          body: 'Migriar [call site] a [new API]. Listna tut las differenzas da comportament e cuvertta cada una cun in test.',
+          title: 'Migriar a la nova API'
+        },
+        'update-deps': {
+          body: "Actualisar [dependency] a la versiun compatibla la più nova, runna ils checks e raporta che cosa è sbreakà cun il diff che l'ha fixà.",
+          title: 'Actualisar las dependenzas'
+        },
+        'format-pass': {
+          body: 'Runna il formatter sin [path] separà sco commit, uschè la proxima veramaina modifichiàna saja legibla. Provva che il diff è be da furmaziun.',
+          title: 'Passagem da furmaziun mo'
+        },
+        'tour-codebase': {
+          body: "Fà mi in tour da lectura da quest code base: ils cinq files che l'explicitan il pli, en l'order giust, cun ina frasa cada.",
+          title: 'Tour dal code base'
+        },
+        'teach-concept': {
+          body: 'Ensinja mi [concept] a partî da ce che gia sai da [related thing], cun in exempel resolut e ina trappa.',
+          title: 'Ensinja mi il concept'
+        },
+        'trace-dataflow': {
+          body: 'Ség [value] da là che vegn en il sistem fin là che vegn memorizà e representà. Nomna ogni pass per file e funziun.',
+          title: 'Ség il flux da datas'
+        },
+        'quiz-me': {
+          body: 'Interroga mi sus [topic] cun cinq dumandas che deven difficultà, e poi expliqua las che fail.',
+          title: 'Interroga mi'
+        },
+        'reading-list': {
+          body: 'Fà mi ina curta lista da lectura sus [topic]: las fontes primaras avant, per cadauna che cosa respunda e che cosa na respunda.',
+          title: 'Prepara ina lista da lectura'
+        },
+        'profile-hotpath': {
+          body: 'Profila [path or function] e nomna ils trei costs principals cun zifferas. Na modifiques nagut fin che la mesiraziun vegn repetida.',
+          title: 'Profila il hot path'
+        },
+        'reduce-tokens': {
+          body: "Reduce il cost da tokens da [prompt or request] a la mità senza perder las parts che modifiquan la risposta. Mustra l'avant e l'après.",
+          title: 'Reduce il cost da tokens'
+        },
+        'cache-plan': {
+          body: "Desegna la cache per [call]: la clau, l'invalidaziun, il risch d'obsolescenza e il test che prova che na pudeva gnir mai ina lectura veglia.",
+          title: 'Agiuntar ina cache'
+        },
+        'query-tuning': {
+          body: 'Fascer [query] pli veloce e mussar il plan avant e suenter. Sche il plan na muda, di che e stop.',
+          title: 'Ajustar la query'
+        },
+        'bundle-size': {
+          body: 'Explagar che cosa ha fatg [bundle] crèer da [size] e removair el senza cambiar il comportament. Provà la differenza da grondezza.',
+          title: 'Empitschnar il bundle'
+        },
+        'set-tone': {
+          body: 'Da ora enavant respund en [tone, p. ex. direct e curt]. Mantener code e commits en englisc.',
+          title: 'Fixar il ton'
+        },
+        'set-format': {
+          body: 'Respondar cun il resultat avant, almainz tres lines da sustegn. Nagin preambel, nagin resumen a la fin.',
+          title: 'Fixar il format da la resposta'
+        },
+        'define-boundaries': {
+          body: 'Recordar questas reglas per quest project: semper [fai quest], mai [fai quella]. Applicalas senza damondar danovamain.',
+          title: 'Definir che far e che na far'
+        },
+        'remember-context': {
+          body: 'Guardar quest sco context durabil: [fact]. Utilisar el en sessions futures senza damondar.',
+          title: 'Recordar quest context'
+        },
+        'explain-my-style': {
+          body: 'Leger mes ultimas messadis e descriver il mi stil da lavur en cinq puncts, alura mi di che tu duvessas mudar per adattar al mi stil.',
+          title: 'Leger il mi stil'
+        },
+        'release-checklist': {
+          body: 'Scriver la checklist da release per [version]: che è verificà, che part, che è annunzià e la declench da rollback.',
+          title: 'Checklist da release'
+        },
+        'migration-plan': {
+          body: "Scriver il plan da migraziun per [change]: l'order da las etappas, che gira duas vitas senza problems e co verifies cada stadi.",
+          title: 'Plan da migraziun'
+        },
+        'test-plan': {
+          body: 'Scriver il plan da test per [feature]: ils cases che importan, in test per cas, e qual tu scrivessis avant.',
+          title: 'Plan da test'
+        },
+        'risk-register': {
+          body: 'Enumerar ils risks da [plan] cun probabilitad, impact e il signal da pli economic e tarì per cada risk.',
+          title: 'Register da risks'
+        },
+        'rollback-plan': {
+          body: 'Scriver il plan da rollback per [change]: las etappas exactas da retour, che data duvess esser preservà e co proves che il rollback funczionava.',
+          title: 'Plan da rollback'
+        },
+        'debug-repro': {
+          body: 'Construescha la pli pitschna reproducziun da [bug] e mussa che ella falla. Nagina reparaziun avant che la reproducziun saja fidaivla.',
+          title: 'Construescha ina reproducziun'
+        },
+        'read-stacktrace': {
+          body: "Leia questa tracza da stack, numna l'emprim frame che appartegna a nus e di en tge stadi ch'il code era en quel mument.",
+          title: 'Leia la tracza da stack'
+        },
+        'flaky-test': {
+          body: "Scuvra pertge che [test] è instabil: èsi il timing, in stadi cundivis u l'ambient? Raporta las provas, lura repara la causa.",
+          title: 'Stabilisescha in test instabil'
+        },
+        'env-diff': {
+          body: "Cumpareglia l'ambient nua che [thing] funcziuna cun quel nua che [thing] falla: versiuns, percurs, variablas d'ambient, permissiuns.",
+          title: 'Cumpareglia ils ambients'
+        },
+        'recover-state': {
+          body: 'Quest stadi è rut: [symptom]. Determinescha tge che è anc intact, fa in backup, lura repara cun in pass verificabel a la giada.',
+          title: 'Recuperescha in stadi rut'
+        }
+      }
+    }
   },
   statusStack: {
     running: 'En execuziun',

@@ -2496,7 +2496,297 @@ Siya ku nga ri na xilo leswaku u hlayisa xiyimiso xa ntolovelo xa ${mode}.`,
     attachments: count => `${count} xiengetelwa${count === 1 ? '' : 's'}`,
     previewLabel: label => `Languta ${label} ka ha ri mahlweni`,
     couldNotPreview: label => `A swi kotekanga ku languta ${label} ka ha ri mahlweni`,
-    removeAttachment: label => `Susa ${label}`
+    removeAttachment: label => `Susa ${label}`,
+    promptLab: {
+      title: 'Lab ya prompt',
+      description: 'Tindzika, tsala hi ya nkoka, kumbe hlayisa wena emisebenzi yakho.',
+      searchPlaceholder: 'Tindzika emisebenzi',
+      saved: 'Emisebenzi leyi hlayisweke',
+      savedEmpty: 'A ku na emisebenzi leyi hlayisweke',
+      topicsTitle: 'Minyana',
+      showLess: 'Tisa ka kancane',
+      showMore: 'Tisa ka tala',
+      filterAll: 'Hinkwabyo',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Ya mina',
+      empty: 'A ku na prompt leyi humana',
+      emptyHint: 'Kuma nkoka leyi nga ta kumbe hlayisa tindziki.',
+      newPrompt: 'Prompt leyintshwa',
+      newPromptTitle: 'Nhlangano',
+      newPromptBody: 'Text ya prompt ni [placeholders]',
+      savePrompt: 'Hlayisa prompt',
+      cancelPrompt: 'Tika',
+      bookmark: 'Bukumela prompt',
+      unsavePrompt: 'Susa bukumela',
+      removePrompt: 'Susa prompt',
+      suggestedByCore: 'Yi kongonyana hi OpenAmer',
+      createdByYou: 'Yi hlayiswe hi wena',
+      insertHint: 'loko u tika prompt, yi fakiwa eka composer',
+      topics: {
+        analyze: 'Anayiza',
+        ask: 'Vutisa',
+        assist: 'Pfuna',
+        followUp: 'Landzelela',
+        code: 'Kody',
+        create: 'Anha',
+        edit: 'Lulama',
+        learn: 'Dyondzo',
+        optimize: 'Kokota',
+        personalize: 'Endlaka',
+        prepare: 'Lulamela',
+        troubleshoot: 'Lulamela swirongo'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Hlayeha ndzondzoko leyi hlpaniwaka hi AI na ndzondzoko yo hlayiswa hi vhu hi [purpose]: matimba, swirongo leswi nga twanani, na ku loko ndlela leyi nga wina eka ndlela leyi.',
+          title: 'Hlayeha AI na ndzondzoko yo hlayiswa hi vhu'
+        },
+        'compare-options': {
+          body: 'Tsala mahu positives na negatives ta [Option A] na [Option B] hi [project] hi ku kongoma milawu leyi nga yini, kutani u bika kuhayiswa ka ndlela leyi.',
+          title: 'Bika milawu A na B'
+        },
+        'compare-history': {
+          body: 'Hlayeha leswi [projects or approaches] a swi hlayiswile hi [time range] u rhwalu leswi nga swi ta swa nkoka.',
+          title: 'Hlayeha matimba ya khale'
+        },
+        'summarize-differences': {
+          body: 'Kongoma mahu differences ya key ya [tool 1] na [tool 2] hi [use case] hi tafula: nkoka, nhlengheto, matimba, nkangala.',
+          title: 'Kongoma mahu differences ta switool'
+        },
+        'root-cause': {
+          body: 'Kondlula [symptom] u hlahluva nkangala wa nkoka u rhwalu na ku vuyela. Hi ya ka hypothesis engi, ndzi nga vula nkondlo leyi nga ta hlahluva leswaku ndi si nga.',
+          title: 'Hlahluva nkangala u rhwalu na symptom'
+        },
+        'measure-claim': {
+          body: 'Ndi ehleketi [claim]. Ndzi ta hlahluva nkondlo yo ku kongoma leswaku ndi ta pfumelisa ku pfumelisa ku disprova, kutani ndzi ta yi rhendzela u rhwalu nhlangano.',
+          title: 'Hika nhlekanhi ku nkondlo'
+        },
+        'clarify-scope': {
+          body: "U nga ta sungula [task], vutisa minhlangano ya ntsevu leyi tin'wini tona ta nga tika nhlekanhi ya nhlekanhi.",
+          title: 'Hlahluva u nga ta anha'
+        },
+        'challenge-assumptions': {
+          body: 'Hlista dyondzisiwo hinkwaswo leti pulani leyi yi endlaka hi [area]. Markha lava lavuriweke ni lava nga mavutiso.',
+          title: 'Hlulukisa dyondzisiwo leti fihliweke'
+        },
+        'whats-missing': {
+          body: 'Ku pfala yini leswi tsaleriweke kona leswi endlaka leswaku [goal] yi vuriwe yi herile? Vula swilo swo tshamela eka voko, swivumehi, maphepha ni ku hlayisa mavonelo ya vutlhari hi ndlela yo riperanyana.',
+          title: 'Ku tshamela yini leswi nga riki kona'
+        },
+        'decision-record': {
+          body: 'Tsala xirukutyo xa xiboho xo tshamela [decision]: vutshila, tinyembxelo leti hlayisiweke, xiboho, vuyelo, ni leswi nga yi hundzulaka.',
+          title: 'Tsala xirukutyo xa xiboho'
+        },
+        'second-opinion': {
+          body: 'Tshamela ku va muhloloxana loyi a nga tshembi [plan or code]. U nga vula yini leswi nga ongeka ku sungula, naswona xitshuki xo tshamela ku xivika i xana?',
+          title: 'Nyika vumunhu bya vutlhari'
+        },
+        'plan-my-day': {
+          body: 'Hlela ntirho lowu nga heriki eka projekti leyi hi ku landza vuyelo naswona hlawula swilo swintlha leswi nkarhi wa mina wa namuntlha wu fanele ku endla, ni xivutiso xa xana.',
+          title: 'Hlela siku ra mina'
+        },
+        'summarize-thread': {
+          body: 'Pfumalanya xinyoriso lexi: xiboho leti endliweke, swivutiso swo tshamela, ni leswi nga landza. Yi va ni marito yo tlula 150.',
+          title: 'Pfumalanya xinyoriso lexi'
+        },
+        'draft-reply': {
+          body: 'Tsala xiphindulo xa [message] hi ririmi ra mina: xi va xik’wana, xa ntiyiso, ku nga ri na swilo swo tshamela. Vula xilo xin’we lexi ndzi swi lavaka eka vona.',
+          title: 'Tsala xiphindulo'
+        },
+        checklist: {
+          body: 'Hundzuluxa [goal] ku va xilista xa swilo swo landzana ni ndlela yo vutisa xilo xin’we ni xin’we, leswaku ku nga ri na xilo xo vuriwa xi herile handle ka voko.',
+          title: 'Hundzuluxa lexi ku va xilista'
+        },
+        'meeting-notes': {
+          body: 'Hundzuluxa switsalwana leswi ku va ntirho wo endla ni munhu loyi a faneleke ku swi endla ni nkarhi lowu lowu landzaka, ube u hlista leswi nga riki na xiboho.',
+          title: 'Switsalwana ku va ntirho'
+        },
+        'resume-work': {
+          body: 'Hlawula vutshila bya projekti leyi naswona ndzi byelele hi ku tshamela lahi hi yimeke, leswi lavuriweke, ni nkarhi lowu lowu landzaka.',
+          title: 'Sungula lahi hi yimeke'
+        },
+        'find-open-todos': {
+          body: 'Hlela projekti leyi ku lava TODO, FIXME ni ntirho lowu nga heriki, ube u va hlawula hi ku landza vutlhari loko swi salisela.',
+          title: 'Humelela swilo swo tshamela'
+        },
+        'recap-session': {
+          body: 'Pfumalanya xinyoriso xa nkarhi lowu lowu hundzuleke eka [topic]: xana ku hundzuleka yini eka disk, xana i yini lexi vuriweke ntsena, ni leswi swi lavaka voko.',
+          title: 'Pfumalanya xinyoriso xa nkarhi lowu lowu hundzuleke'
+        },
+        'catch-up-changes': {
+          body: 'N’awisa leswi hundzuleke eka repo leyi ku sukela [date or commit] naswona u hlawula ku hundzuka ka vutshila eka ku hundzuluxa ni ku hlela.',
+          title: 'Landa ku cinca'
+        },
+        'restore-context': {
+          body: 'Hlanganisa context ya mina ya [task] kuHuma e-repo ni e-notes: leswi yi endlaka, xana yi tivisiwa njhani, na laha yi tlhelaka yi hlundzukaka.',
+          title: 'Vuxongela context ya mina'
+        },
+        'code-review': {
+          body: 'Hlolisa ku cinca loku ku rhula leswi nga tsalekiweke, mikhaka leyi salikiye na tests leti nga riki kona. Rhula swivumehi hi ku ya hi vutlhari, hi fayila na layini.',
+          title: 'Hlolisa code'
+        },
+        'implementation-plan': {
+          body: "Tsala plan yo vumba yo vutshila ku tlhela u kota ku khumba code: fayila, ndlela yo cinca, risk, na ndlela leyi n'wana un'wana wu tivisiwaka ngona.",
+          title: 'Plan yo vumba'
+        },
+        'explain-this': {
+          body: 'Hlamusela ndlela leyi yi tirhaka ngona u ndzi kombise fayila leti ririkiweke: entry point, ndlela yo famba ka data, na xiyenge lexi nga riki byari.',
+          title: 'Hlamusela code leyi'
+        },
+        'write-tests': {
+          body: 'Tsala tests leti ku cincaka loku ku salikiye, ku katsa leyi nga tivisiwaka ku tlhela ku lulamisiwa. Ti hlayise u kombise swivumehi.',
+          title: 'Tsala tests leti salikiye'
+        },
+        'find-bug': {
+          body: "Humele laha [symptom] yi humaka. Vumba hypothesis yin'we hi n'wana, yi tivise kumbe yi vuleni hi ku pima, kutani u cinca code.",
+          title: 'Humele bug'
+        },
+        'tighten-diff': {
+          body: 'Hlantswa ku cincaka loku ku va diff yo vutshila leyi lulamisaka xiphiqo. Rhula leswi u nga swi salisaka na xana hikwalahala yini.',
+          title: 'Hlayisa diff yi va yo vutshila'
+        },
+        'scaffold-feature': {
+          body: "Vumba [feature] ku sukela eku sunguleni ku fika eku maheleni: data model, entry point, tests na docs. Pfa fayila yin'wana na yin'wana leyi u yi vumbaka.",
+          title: 'Vumba feature'
+        },
+        'write-readme': {
+          body: 'Tsala README ya projekti leyi: leswi yi endlaka, ndlela yo yi hlayisa, ndlela yo tivisa leswi yi tirhaka, na vutlhari byobyari.',
+          title: 'Tsala README'
+        },
+        'api-endpoint': {
+          body: "Engetela endpoint ya [resource]: route, validation, mikhaka ya error na test yin'we hi n'wana. Landzela ndlela leyi khomekeke.",
+          title: 'Engetela endpoint'
+        },
+        'ui-component': {
+          body: 'Vumba [component] hi ku tirhisa primitives leti khomekeke: states yo load-a, yo va empty, error na full, ku katsa na keyboard access.',
+          title: 'Vumba UI component'
+        },
+        'sample-data': {
+          body: 'Vumba sample data yo vutshila ya [entity]: rows 20 leti kombisaka mikhaka leyi UI yi fanele ku tiyisela kona.',
+          title: 'Vumba sample data'
+        },
+        'rename-across': {
+          body: 'Hlela [old name] ku [new name] ehenhla loko li tirhisiwa, kuhlanganisa miwonga, swihlawuri na config. Hamba hi vhuya hi vhuya.',
+          title: 'Hlela hi codebase'
+        },
+        'extract-function': {
+          body: 'Tirhisa [block] hi function leyi nga ri na vito na test. Hlala hi ndlela leyi yi fanaka, u vuyisa leswaku vito ri kahle.',
+          title: 'Tirhisa function'
+        },
+        'migrate-api': {
+          body: 'Hlela [call site] ku [new API]. Hlela vhuya hi vhuya hi vhuya.',
+          title: 'Hlela ku new API'
+        },
+        'update-deps': {
+          body: 'Hlela [dependency] hi version leyi yi fanaka, run checks, u vuyisa leswi swi khathiwile hi diff leyi yi khathiwile.',
+          title: 'Hlela dependencies'
+        },
+        'format-pass': {
+          body: 'Run formatter hi [path] hi commit hi vhuya hi vhuya. Vuyisa diff yi yi fanaka hi formatting.',
+          title: 'Phasi ya formatter ntsena'
+        },
+        'tour-codebase': {
+          body: 'Hamba hi reading tour hi codebase: file hi file, hi vhuya hi vhuya.',
+          title: 'Endzela khodi hinkwayo'
+        },
+        'teach-concept': {
+          body: 'Fundzisa [concept] hi ku sungula hi leswi ndzi swi khoma hi [related thing], hi example yi khoma na trap.',
+          title: 'Nidyondzise mianakanyo'
+        },
+        'trace-dataflow': {
+          body: 'Trace [value] hi vhuya hi vhuya hi vhuya. Hlala hi file na function.',
+          title: 'Landzelela ku famba ka data'
+        },
+        'quiz-me': {
+          body: 'Quiz me on [topic] hi vhuya hi vhuya hi vhuya. Vuyisa leswi ndzi swi khoma.',
+          title: 'Nivutise'
+        },
+        'reading-list': {
+          body: 'Hamba hi reading list hi [topic]: primary sources hi vhuya hi vhuya.',
+          title: 'Lulamisa nongonoko wa ku hlaya'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] hi vhuya hi vhuya hi vhuya. Hlala hi top three costs hi numbers.',
+          title: 'Profayila ndlela leyi tirhisiwaka ngopfu'
+        },
+        'reduce-tokens': {
+          body: 'Cut token cost hi [prompt or request] hi vhuya hi vhuya. Vuyisa before and after.',
+          title: 'Hunguta ndhlando wa token'
+        },
+        'cache-plan': {
+          body: 'Design cache hi [call]: key, invalidation, staleness risk, test hi vhuya hi vhuya.',
+          title: 'Hundzu cache'
+        },
+        'query-tuning': {
+          body: 'Heta [query] ehleketaka u ku hlayisa plan nga tlhela naswona emixhakeni. Efundzweni plan nga si tshama, u vula leswaku u yima.',
+          title: 'Lulamisa query'
+        },
+        'bundle-size': {
+          body: 'Hlamusa leswi hlangaleleleke [bundle] u grow ka [size] u susa hi ku nga tsakele. Hlaya leswi huhambeleke.',
+          title: 'Kulisa bundle'
+        },
+        'set-tone': {
+          body: 'Kusukela namuntlha, hlamusa hi [tone, e.g. blunt and short]. Kuma code na commits hi English.',
+          title: 'Lulamisa tone'
+        },
+        'set-format': {
+          body: "Hlamusa hi result leri sungula, emini kambe tin'wana leti tharu. A ku na preamble, a ku na summary end.",
+          title: 'Lulamisa format ya hlamusa'
+        },
+        'define-boundaries': {
+          body: "Tandzika tin'wana tino lawu hi project leyi: ntirho [do this], un'anga [do that]. Ma tirhise handle wa ku vula again.",
+          title: 'Hlamusa leswi endlaka na leswi nga endlaka'
+        },
+        'remember-context': {
+          body: 'Hlayisa leswaku hi context leyi nga tika: [fact]. Yi tirhisa hi sessions tintsongo handle wa ku vula.',
+          title: 'Tandzika context leyi'
+        },
+        'explain-my-style': {
+          body: "Hlaya emilayeni ya mine ya heti, u hlamusa style ya mine ya tirha hi n'wana tintaru, kutani u ndzi vula leswi u nga ta swika.",
+          title: 'Hlaya style ya mine'
+        },
+        'release-checklist': {
+          body: 'Yika checklist ya release ya [version]: leswi hlangaleleleke, leswi huma, leswi ku vula, na trigger ya rollback.',
+          title: 'Checklist ya release'
+        },
+        'migration-plan': {
+          body: 'Yika plan ya migration ya [change]: nhlanhlo ya steps, leswi huma twice hi ku kongoma, na ku hlangalela stage leyi nga leyi.',
+          title: 'Plan ya migration'
+        },
+        'test-plan': {
+          body: 'Yika plan ya test ya [feature]: cases leti dlhiki, test leyi nga leyi, na leyi u nga ta yika sungula.',
+          title: 'Plan ya test'
+        },
+        'risk-register': {
+          body: 'Hana risks ta [plan] na probability, impact na signal ya xopana leyi antswa ngopfu.',
+          title: 'Register ya risks'
+        },
+        'rollback-plan': {
+          body: 'Yika plan ya rollback ya [change]: steps ya ku tika, data leyi fanele ku hlayisiwa, na ku hlangalela leswaku rollback yi tirhile.',
+          title: 'Plan ya rollback'
+        },
+        'debug-repro': {
+          body: 'Akha xikombiso xitsongo swinene xa ku endla nakambe xa [bug] ivi u kombisa loko xi tsandzeka. U nga endli ndzulamiso ku nga si va na xikombiso xa ku endla nakambe lexi tiyisekeke.',
+          title: 'Akha xikombiso xa ku endla nakambe'
+        },
+        'read-stacktrace': {
+          body: 'Hlaya xihlayi xa stack lexi, u boxa fureme yo sungula leyi nga ya hina, naswona u vula leswaku khodi a yi ri eka xiyimo xihi eka ndhawu yoleyo.',
+          title: 'Hlaya xihlayi xa stack'
+        },
+        'flaky-test': {
+          body: 'Kuma leswaku i yini lexi endlaka leswaku [test] yi nga tiyiseki: xana i nkarhi, xiyimo lexi avelaneke kumbe mbango? Vika vumbhoni, kutani u lulamisa xivangelo.',
+          title: 'Lawula test leyi nga tiyisekangiki'
+        },
+        'env-diff': {
+          body: 'Pimanyisa mbango laha [thing] yi tirhaka kona ni laha yi tsandzekaka kona: mavhexini, tindlela, swihlawulekisi swa mbango, timfanelo.',
+          title: 'Pimanyisa mimbango'
+        },
+        'recover-state': {
+          body: "Xiyimo lexi xi thyohile: [symptom]. Kuma leswi ha ri kahle, u endla kopi ya swona, kutani u lulamisa hi xiphemu xin'we lexi tiyisekekeke hi nkarhi.",
+          title: 'Vuyisa xiyimo lexi thyohile'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Hawutana',

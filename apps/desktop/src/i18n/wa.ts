@@ -2256,6 +2256,296 @@ Leyîz vude po wåde l' adroet ${mode}.`,
         description: "Espliker comint l' code tchoezi boute et loyî ås fitchîs clés.",
         text: "Esplikîz m' comint çou cial boute et mostrez m' les fitchîs clés."
       }
+    },
+    promptLab: {
+      title: 'Lab di prompts',
+      description: 'Cweri, fougnî pa sudjet, ou schaper vos prôpes prompts.',
+      searchPlaceholder: 'Trover des prompts',
+      saved: 'Prompts schapés',
+      savedEmpty: 'Co nou prompt schapé',
+      topicsTitle: 'Sudjets',
+      showLess: 'Mostrer moens',
+      showMore: 'Mostrer pus',
+      filterAll: 'Tos',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Mes',
+      empty: 'Nou prompt ki correspond',
+      emptyHint: "Tchoezi èn ôte sudjet ou vudî l' cweraedje.",
+      newPrompt: 'Novea prompt',
+      newPromptTitle: 'Tite',
+      newPromptBody: 'Texte do prompt avou [plaeces di rimplaedje]',
+      savePrompt: "Schaper l' prompt",
+      cancelPrompt: 'Rinoncî',
+      bookmark: "Mete l' prompt e favoris",
+      unsavePrompt: "Oster l' favori",
+      removePrompt: "Disfacer l' prompt",
+      suggestedByCore: 'Sugeré pa OpenAmer',
+      createdByYou: 'Fwait pa vos',
+      insertHint: "so on prompt l' mete dins l' compôzeu",
+      topics: {
+        analyze: 'Analijhî',
+        ask: 'Dmandî',
+        assist: 'Aidî',
+        followUp: 'Suivi',
+        code: 'Code',
+        create: 'Féî',
+        edit: 'Modifî',
+        learn: 'Aprî',
+        optimize: 'Optimizî',
+        personalize: 'Personnalizî',
+        prepare: 'Prépôrî',
+        troubleshoot: 'Diagnostiquer'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: "Compare l'analyse aidîe par l'IA et l'analyse manuale po [but] : les fôrces, les angles morts, et qué methode l'avece pol cas.",
+          title: "Compare l'IA et l'analyse manuale"
+        },
+        'compare-options': {
+          body: 'Lijst les avantaiges et les désavantaiges de [Option A] et [Option B] po [projet] sur les mêmes critères, puis enOwete ene avec la råzon.',
+          title: 'Pèse les options A et B'
+        },
+        'compare-history': {
+          body: "Compare comment [projets ou approches] ont performé sur [période] et tire les leçons qui s'appliquent encore.",
+          title: 'Compare les performances passéyes'
+        },
+        'summarize-differences': {
+          body: "Fais on résumé des diffrences clés entre [outil 1] et [outil 2] po [cas d'usage] dins on tablå : capacité, coût, effôrt, risque.",
+          title: 'Résume les diffrences des outils'
+        },
+        'root-cause': {
+          body: 'Analyse [symptôme] et sépare la cause racine des effets de bord. Po chaque hypothèse, nome le test qui la rendrait fausse.',
+          title: 'Sépare la cause et le symptôme'
+        },
+        'measure-claim': {
+          body: 'Mô assertion est [assertion]. Défini la mesure exacte qui la prouverait ou la réfuterait, puis lance-la et rapporte le nombre.',
+          title: 'Transforme une assertion en mesure'
+        },
+        'clarify-scope': {
+          body: "Avant d'implémenter [tâche], dmandî-m' les cinq questions dont les réponses changeraient le plå design.",
+          title: 'Clarifie avant de batî'
+        },
+        'challenge-assumptions': {
+          body: 'Lijst totes les supôzitions que ce plan fai sus [area]. Marque cels qui sont vérifiés et cels qui sont de simples supôzitions.',
+          title: 'Expose les supôzitions cachées'
+        },
+        'whats-missing': {
+          body: "Qu'este ki manque ici pour dire que [goal] est fait ? Nomme séparément les manques de preuves, de tests, de docs et de gestion des erreurs.",
+          title: "Qu'este ki manque encore"
+        },
+        'decision-record': {
+          body: "Écris ene note de décision courte pour [decision] : contexte, options considérées, choix, conséquences et ce qui l'inverserait.",
+          title: 'Écris ene note de décision'
+        },
+        'second-opinion': {
+          body: "Agis comme ene rewalisatrice sceptique de [plan or code]. Où est-ce que tu paries qu'il cassera en premier, et qu'este que c'est la protection la moins coûteuse ?",
+          title: 'Prends ene deuxième avis'
+        },
+        'plan-my-day': {
+          body: "Trie les travaux en cours dans ce projet par impact et prends les trois choses que j'dois faire aujourd'hui, avec la raison de chacune.",
+          title: 'Planifie ma journée'
+        },
+        'summarize-thread': {
+          body: 'Fais ene résumé de cete conversation : décisions prises, questions en cours et ce qui arrive après. Reste en dessous de 150 mots.',
+          title: 'Fais ene résumé de ce fil'
+        },
+        'draft-reply': {
+          body: "Prépare ene réponse à [message] dins mon style : courte, factuelle, sans remplissage. Nomme la seule chose qu'il me faut encore d'eux.",
+          title: 'Prépare ene réponse'
+        },
+        checklist: {
+          body: 'Transforme [goal] en ene liste ordonnée avec ene étape de vérification par point, afin que rien ne puisse être marqué fait sans preuve.',
+          title: 'Transforme ça en ene liste'
+        },
+        'meeting-notes': {
+          body: 'Transforme ces notes en actions avec un responsable et une étape suivante, puis liste ce qui est encore indécidé.',
+          title: 'Notes en actions'
+        },
+        'resume-work': {
+          body: "Lis l'état actuel de ce projet et dis-m'i exactement où on s'est arrêtés, ce qui est vérifié et la seule étape suivante.",
+          title: "Reprends où on s'est arrêtés"
+        },
+        'find-open-todos': {
+          body: 'Cherche dans ce projet TODO, FIXME et des chemins de code à moitié faits, puis classe-les par risque si on les laisse de côté.',
+          title: 'Trouve les fins en suspens'
+        },
+        'recap-session': {
+          body: 'Fais le récap de la dernière session sur [topic] : ce qui a changé sur le disque, ce qui a seulement été affirmé et ce qui demande encore une preuve.',
+          title: 'Fais le récap de la dernière session'
+        },
+        'catch-up-changes': {
+          body: "Montre-m'i ce qui a changé dans ce dépôt depuis [date or commit] et sépare les changements de comportement des refactorisations et du formatage.",
+          title: 'Rattraper LES chanjemens'
+        },
+        'restore-context': {
+          body: "Reconstruire mo contexte pou [task] d'après l'repo et LES notes : tcha qu'i fwait, komen on l'teste, et ont qu'i plante d'habitude.",
+          title: 'Restorer mo contexte'
+        },
+        'code-review': {
+          body: "Révîzer l'chanjement actuel pou LES régressions, LES cas limites oublîs et LES tests manquants. Rapportî LES rèsultats par sévérité, avek l'fichî et LA lînje.",
+          title: 'Révîzion di code'
+        },
+        'implementation-plan': {
+          body: "Ecrîre on plan d'implémentation court avant di touchî au code : fichîs, ordr di LES chanjements, risques, et komen on vérîfe tchaque étape.",
+          title: "Plan d'implémentation"
+        },
+        'explain-this': {
+          body: "Explîquer komen tcha fwait et m'indîquer LES fichîs clés : point d'entrée, flux di données, et LA partie pa ovîye.",
+          title: "Explîquer tcha l'code"
+        },
+        'write-tests': {
+          body: "Ecrîre LES tests qu'i manquent pou tcha l'chanjement, incluss on test qui faille avant l'correcion. LES lâncer et m'moustrer l'rèsultat.",
+          title: 'Ecrîre LES tests manquants'
+        },
+        'find-bug': {
+          body: "Trover poukî [symptom] arrive. Formî on seule ypothèse a la fwa, LA prouver ou LA tuer avek on mèsure, et sélon tcha chanjî l'code.",
+          title: "Trover l'bug"
+        },
+        'tighten-diff': {
+          body: "Réduîre tcha l'chanjement au mînme diff qui rèsout l'probleme. Lister tcha qu'on lèsse d'fôre et poukî.",
+          title: "Gardî l'diff pti"
+        },
+        'scaffold-feature': {
+          body: "Scaffolder [feature] di bout en bout : modele di données, point d'entrée, tests et docs. Nommer tchaque fichî créé.",
+          title: 'Scaffolder on feature'
+        },
+        'write-readme': {
+          body: "Ecrîre on README pou tcha l'projet : tcha qu'i fwait, komen l'lâncer, komen vérîfe qu'i fwait, et LES limites connues.",
+          title: "Ecrîre l'README"
+        },
+        'api-endpoint': {
+          body: "Ajouter on endpoint pou [resource] : route, validation, cas d'erreur et on test par cas. Suivî LES patterns existants.",
+          title: 'Ajouter on endpoint'
+        },
+        'ui-component': {
+          body: "Construîre [component] avek LES primitives existantes : états pou l'chargement, vîd, erreur et plîn, plus l'accès clavier.",
+          title: 'Construîre on composant UI'
+        },
+        'sample-data': {
+          body: "Générer des données d'échantillon réalistes pou [entity] : 20 lîgnes qui moustrent LES cas limites qu'LA UI dolt survîvre.",
+          title: "Générer des données d'échantillon"
+        },
+        'rename-across': {
+          body: "Rinommer [old name] en [new name] partout oú i est uzé, inclous tests, docs et config. Mostrer la liste avant d'éditer.",
+          title: "Rinommer dins tout l'code"
+        },
+        'extract-function': {
+          body: "Estrayre [block] dins one fonksyon nommée ave on test. Garder l'comportement idêntik et spliker pofquoi l'nom est bon.",
+          title: 'Estrayre one fonksyon'
+        },
+        'migrate-api': {
+          body: 'Migrer [call site] vers [new API]. Lister tchaque diférence di comportement et covrer each one ave on test.',
+          title: "Migrer vers l'nouvele API"
+        },
+        'update-deps': {
+          body: "Mettre [dependency] a jour vers la version compatible la pus résene, courre les checks, et raporter tchaque breakage ave l'diff ki l'a réparé.",
+          title: 'Mettre les dépendances a jour'
+        },
+        'format-pass': {
+          body: "Courre l'formateur su [path] com on commit séparé pofkoi l'prochain vrai tchanjement soye lisible. Prouver ki l'diff n'est k' d'formating.",
+          title: "Passage d'formateur sélon"
+        },
+        'tour-codebase': {
+          body: "Donner-me on tour di l'code : les cinc fiches ki l'splikent l'pus, dins l'bon ordure, ave one phrase tchaque.",
+          title: "Tour di l'code"
+        },
+        'teach-concept': {
+          body: 'Enseignez-me [concept] a partir di tchaque ki dja säy di [related thing], ave on exemple pratik et on piége.',
+          title: "Enseignez-me l'concept"
+        },
+        'trace-dataflow': {
+          body: "Tracer [value] depwè ki l'entre dins l'système djusqu'oú i est storé et rendû. Nommer tchaque saut par fiche et fonksyon.",
+          title: "Tracer l'flux di données"
+        },
+        'quiz-me': {
+          body: "Faire-me on quiz su [topic] ave cinc questions ki divinént pus dificiles, pu spliker cells ki j'ai ratées.",
+          title: 'Quiz-me'
+        },
+        'reading-list': {
+          body: "Donner-me one courte liste di l'lecture su [topic] : sources primaires d'abord, pofkoi tchaque one splike et tchaque one n'splike pas.",
+          title: "Curater one liste di l'lecture"
+        },
+        'profile-hotpath': {
+          body: "Profiler [path or function] et nommer les trwa costs l'pus tos ave des tchimbers. N'tchanjer rîen djusqu'a tchaque mesure est repitée.",
+          title: "Profiler l'chemin tchaud"
+        },
+        'reduce-tokens': {
+          body: "Diminuer l'cost di tokens di [prompt or request] di moité sans perdr les parties ki tchanjent l'réponse. Mostrer l'avant et l'apres.",
+          title: "Réduire l'cost di tokens"
+        },
+        'cache-plan': {
+          body: "Desiner l'cache pof [call] : clé, invalidation, riske di staleness et l'test ki prouve k'one lecture stale n'pout pas arrive.",
+          title: 'Ajout ey on cache'
+        },
+        'query-tuning': {
+          body: "Fait [query] pus vite et montre li plan d'ovant et d'après. Si li plan ne chane nén, dis le et arrête-toi.",
+          title: 'Régl ey li requête'
+        },
+        'bundle-size': {
+          body: 'Explique çou qui a fait grossi [bundle] di [size] et ote le sans changer li comportement. Prouve li différence de taille.',
+          title: 'Réduss li bundle'
+        },
+        'set-tone': {
+          body: "Ci n' est pus on, réponds en [tone, p. ex. blunt et court]. Laisse li code et li commits en anglais.",
+          title: 'Mette li ton'
+        },
+        'set-format': {
+          body: "Réponds avec li résultat d'abord, puis troes lignes d'appuiat max. Pas d' préambule, pas de résumé a la fin.",
+          title: 'Mette li format de réponse'
+        },
+        'define-boundaries': {
+          body: "Souviens toi de ces règles pour ce projet-ci : tosut [do this], jamays [do that]. Applique-les sans d'mander encore.",
+          title: "Définie ce qu'il faut faire et ce qu'il faut nén faire"
+        },
+        'remember-context': {
+          body: "Sauve ce-ci comme contnu permanent : [fact]. Utilise-le dans les sessions futures sans d'mander.",
+          title: 'Souviens toi de ce contnu'
+        },
+        'explain-my-style': {
+          body: "Lis mes derniers messages et décris mon style de travail en cinq points, puis dis moi ce que tu devrais changer pour m'adapter.",
+          title: 'Lis mon style'
+        },
+        'release-checklist': {
+          body: 'Écris li check-list de la sortie pour [version] : ce qui est vérifié, ce qui sort, ce qui est annoncé, et le déclencheur de retour en arrière.',
+          title: 'Check-list de la sortie'
+        },
+        'migration-plan': {
+          body: "Écris li plan de migration pour [change] : l'ordre des étapes, ce qui peut tourner deux fois sans problème, et comment vérifier chaque étape.",
+          title: 'Plan de migration'
+        },
+        'test-plan': {
+          body: 'Écris li plan de test pour [feature] : les cas qui comptent, un test par cas, et celui que tu écrirais en premier.',
+          title: 'Plan de test'
+        },
+        'risk-register': {
+          body: "Liste les risques de [plan] avec la probabilité, l'impact et le signal le pus bon marché pour chaque.",
+          title: 'Registre des risques'
+        },
+        'rollback-plan': {
+          body: 'Écris li plan de retour en arrière pour [change] : les étapes exactes pour revenir, les données à garder, et comment prouver que li retour a marché.',
+          title: 'Plan de retour en arrière'
+        },
+        'debug-repro': {
+          body: "Bastixhoz l' pus ptite riproduccion di [bug] et mostrez k' ele fwait dfåt. Nén d' coridjaedje divant k' li riproduccion soeye fiyåve.",
+          title: 'Bastixhoz ene riproduccion'
+        },
+        'read-stacktrace': {
+          body: "Lijhoz cisse trace di pîle ci, dinez l' no do prumî cåde ki nos apårte, et dijhoz dins ké etat ki l' code esteut adon.",
+          title: "Lijhoz l' trace di pîle"
+        },
+        'flaky-test': {
+          body: "Cweroxhoz pocwè [test] est nén fiyåve: est ç' li timigne, on etat comon ou l' evironmint? Dinez les prouves, pu coridjîz l' cåze.",
+          title: 'Domtez on test nén fiyåve'
+        },
+        'env-diff': {
+          body: "Comparez l' evironmint la k' [thing] boute avou l' ci la k' i fwait dfåt: versions, tchmins, variåves d' evironmint, droets d' accès.",
+          title: 'Comparez les evironmints'
+        },
+        'recover-state': {
+          body: "Cist etat ci est cassé: [symptom]. Determinez çou ki dmeure co etir, fijhoz endè ene såvrité, pu reparez avou on pas verificåve après l' ôte.",
+          title: 'Rapexhîz on etat cassé'
+        }
+      }
     }
   },
   statusStack: {

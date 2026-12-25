@@ -2259,6 +2259,296 @@ Gadewch yn wag i gadw'r ${mode} diofyn.`,
         description: "Ewch drwy sut mae'r cod dethol yn gweithio a chysylltwch â'r prif ffeiliau.",
         text: 'Esboniwch sut mae hyn yn gweithio a phwyntiwch fi at y prif ffeiliau.'
       }
+    },
+    promptLab: {
+      title: 'Labordy promptiau',
+      description: 'Chwiliwch, porwch yn ôl pwnc, neu gadwch eich promptiau eich hunain.',
+      searchPlaceholder: 'Darganfod promptiau',
+      saved: "Promptiau wedi'u cadw",
+      savedEmpty: "Dim promptiau wedi'u cadw eto",
+      topicsTitle: 'Pynciau',
+      showLess: 'Dangos llai',
+      showMore: 'Dangos mwy',
+      filterAll: 'Pob un',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Fy rhai i',
+      empty: 'Dim prompt yn cyfateb',
+      emptyHint: 'Dewiswch bwnc arall neu gliriwch y chwiliad.',
+      newPrompt: 'Prompt newydd',
+      newPromptTitle: 'Teitl',
+      newPromptBody: 'Testun prompt gyda [deiliaid lle]',
+      savePrompt: 'Cadw prompt',
+      cancelPrompt: 'Canslo',
+      bookmark: 'Nodnodi prompt',
+      unsavePrompt: 'Tynnu nodnod',
+      removePrompt: 'Dileu prompt',
+      suggestedByCore: 'Awgrymwyd gan OpenAmer',
+      createdByYou: 'Crëwyd gennych chi',
+      insertHint: 'ar brompt yn ei fewnosod yn y cyfansoddwr',
+      topics: {
+        analyze: 'Dadansoddi',
+        ask: 'Gofyn',
+        assist: 'Cynorthwyo',
+        followUp: 'Dilynol',
+        code: 'Cod',
+        create: 'Creu',
+        edit: 'Golygu',
+        learn: 'Dysgu',
+        optimize: 'Optimeiddio',
+        personalize: 'Personoli',
+        prepare: 'Paratoi',
+        troubleshoot: 'Achosodi'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: "Cymharu'r dadansoddiad â chynorthwy AI â'r dadansoddiad man ar gyfer [purpose]: cryfderau, pethau a gwelir, a pha fethod sy'n gorau ar gyfer pa achos.",
+          title: 'Cymharu AI â dadansoddiad man ar gyfer'
+        },
+        'compare-options': {
+          body: "Rhestrwch rhinweddau a anfanteision [Option A] a [Option B] ar gyfer [project] yn erbyn yr un meiniadau, yna argymhellwch un gyda'r rheswm.",
+          title: 'Pwysau dewisiadau A a B'
+        },
+        'compare-history': {
+          body: "Cymharu sut y perfformiodd [projects or approaches] dros [time range] a thynnu'r gwersi sy'n dal i berthyn.",
+          title: 'Cymharu perfformiad y gorffennol'
+        },
+        'summarize-differences': {
+          body: "Crynodeb o'r gwahaniaeth allweddol rhwng [tool 1] a [tool 2] ar gyfer [use case] mewn tabl: gallu, cost, ymdrech, risg.",
+          title: 'Crynodeb o wahaniaeth yr offer'
+        },
+        'root-cause': {
+          body: "Dadansoddwch [symptom] a gwahanwch yr achos gwreiddiol oddi wrth yr effeithiau ochr. Enwch ar gyfer pob damwaith y prawf a fyddai'n ei ddadymuno.",
+          title: "Gwahanu'r achos oddi wrth y symptom"
+        },
+        'measure-claim': {
+          body: "Mwyn fy hafwl yw [claim]. Diffiniwch y mesur man union a fyddai'n ei brofi neu ei ddadymuno, yna rhedwch ef ac adroddwch y rhif.",
+          title: 'Trosi hafwl yn mesur'
+        },
+        'clarify-scope': {
+          body: "Cyn i chi roi [task] ar waith, gofynnwch y pum cwestiwn y byddai eu hatebau'n newid y dylun fwyaf.",
+          title: 'Eglurwch cyn adeiladu'
+        },
+        'challenge-assumptions': {
+          body: "Rhestrwch bob tybiaeth y mae'r cynllun hwn yn ei gwneud am [area]. Nodwch pa rai sydd wedi'u gwirio a pha rai sy'n ddyfalu.",
+          title: 'Datgelwch dybiaethau cudd'
+        },
+        'whats-missing': {
+          body: 'Beth sydd ar goll yma i alw [goal] yn gyflawn? Enwch fylchau mewn tystiolaeth, profion, dogfennau a thrin gwallau ar wahân.',
+          title: 'Beth sydd dal ar goll'
+        },
+        'decision-record': {
+          body: "Ysgrifennwch gofnod penderfyniad byr ar gyfer [decision]: cyd-destun, opsiynau a ystyriwyd, y dewis, canlyniadau, a beth fyddai'n ei wrthdroi.",
+          title: 'Ysgrifennwch gofnod penderfyniad'
+        },
+        'second-opinion': {
+          body: "Gweithredwch fel adolygydd amheugar o [plan or code]. Ble byddech chi'n betio y bydd yn torri gyntaf, a beth yw'r amddiffyniad rhataf yn erbyn hynny?",
+          title: 'Cael ail farn'
+        },
+        'plan-my-day': {
+          body: "Trefnwch y gwaith agored yn y prosiect hwn yn ôl effaith a dewiswch y tri pheth y dylwn eu gwneud heddiw, gyda'r rheswm dros bob un.",
+          title: 'Cynllunio fy niwrnod'
+        },
+        'summarize-thread': {
+          body: "Crynhowch y sgwrs hon: penderfyniadau a wnaed, cwestiynau agored, a'r hyn sy'n digwydd nesaf. Cadwch o dan 150 gair.",
+          title: 'Crynhowch yr edefyn hwn'
+        },
+        'draft-reply': {
+          body: "Drafftiwch ateb i [message] yn fy llais: byr, ffeithiol, dim llenwi. Enwch yr un peth rwy'n dal ei angen ganddynt.",
+          title: 'Drafftio ateb'
+        },
+        checklist: {
+          body: 'Trowch [goal] yn rhestr wirio â threfn gyda cham gwirio ar gyfer pob eitem, fel na ellir nodi dim byd yn gyflawn heb dystiolaeth.',
+          title: 'Trowch hwn yn rhestr wirio'
+        },
+        'meeting-notes': {
+          body: "Trowch y nodiadau hyn yn eitemau gweithredu gyda pherchennog a'r cam nesaf, yna rhestrwch yr hyn sydd heb ei benderfynu o hyd.",
+          title: "Nodiadau'n weithredoedd"
+        },
+        'resume-work': {
+          body: "Darllenwch gyflwr presennol y prosiect hwn a dweud wrthyf yn union ble wnaethom stopio, beth sydd wedi'i wirio, a'r un cam nesaf.",
+          title: 'Ailgydio ble wnaethom stopio'
+        },
+        'find-open-todos': {
+          body: 'Chwiliwch y prosiect hwn am TODO, FIXME a llwybrau cod hanner gorffenedig, yna graddiwch nhw yn ôl risg os cânt eu gadael.',
+          title: 'Dod o hyd i bethau heb eu cwblhau'
+        },
+        'recap-session': {
+          body: 'Arolygwch y sesiwn ddiwethaf ar [topic]: beth newidiodd ar y ddisg, beth oedd dim ond yn honiad, a beth sydd angen prawf o hyd.',
+          title: "Arolwg o'r sesiwn ddiwethaf"
+        },
+        'catch-up-changes': {
+          body: 'Dangoswch i mi beth newidiodd yn y repo hwn ers [date or commit] a gwahanu newidiadau ymddygiad oddi wrth ailstrwythuro a fformatio.',
+          title: 'Diweddarwch ar y newidiadau'
+        },
+        'restore-context': {
+          body: "Ailadeiladwch fy nghyd-destun ar gyfer [task] o'r repo a'r nodiadau: beth mae'n wneud, sut mae'n cael ei brofi, a ble mae'n torri fel arfer.",
+          title: 'Adfer fy nghyd-destun'
+        },
+        'code-review': {
+          body: "Adolygwch y newid presennol am gwyroiadau, achosion cyferbyniol wedi'u gadael a phrofiadau coll. Adroddwch y canfyddiadau yn ôl disgreif, gyda'r ffeil a'r llinell.",
+          title: 'Adolygiad cod'
+        },
+        'implementation-plan': {
+          body: 'Ysgrifennwch gynllun gweithredu byr cyn cyffwrdd y cod: ffeiliau, trefn y newidiadau, risgiau, a sut mae pob cam yn cael ei wirio.',
+          title: 'Cynllun gweithredu'
+        },
+        'explain-this': {
+          body: "Esboniwch sut mae hyn yn gweithio a phwyswch fi at y ffeiliau allweddol: pwynt mynd, llwybr data, a'r rhan nad yw'n amlwg.",
+          title: 'Esboniwch y cod hwn'
+        },
+        'write-tests': {
+          body: "Ysgrifennwch y profiadau sydd ar goll i'r newid hwn, gan gynnwys un sy'n methu cyn y gwaith. Rhowch nhw a dangoswch yr allbwn.",
+          title: 'Ysgrifennwch y profiadau coll'
+        },
+        'find-bug': {
+          body: 'Canfynnwch pam mae [symptom] yn digwydd. Ffurfiwch un amrybiol ar y tro, profwch neu laddwch ef gyda mesur, a dim ond wedyn newidwch y cod.',
+          title: 'Canfynnwch y gwall'
+        },
+        'tighten-diff': {
+          body: "Gwynebwch y newid hwn yn y diff lleiaf sy'n datrys y broblem. Rhestrwch beth y byddech yn ei adael ymlaen a pham.",
+          title: 'Cadwch y diff yn fach'
+        },
+        'scaffold-feature': {
+          body: 'Adeiladwch [feature] o ben i ben: model data, pwynt mynd, profiadau a dogfennau. Enwch bob ffeil yr ydych yn creu.',
+          title: 'Adeiladwch nodwedd'
+        },
+        'write-readme': {
+          body: "Ysgrifennwch README ar gyfer y prosiect hwn: beth mae'n wneud, sut i'w redeg, sut i wirio ei fod yn gweithio, a'r terfynau hysbys.",
+          title: 'Ysgrifennwch y README'
+        },
+        'api-endpoint': {
+          body: 'Ychwanegwch pwynt terfyn ar gyfer [resource]: llwybr, dilysu, achosion gwall a phrofiad ar gyfer pob achos. Dilynwch y patrymau presennol.',
+          title: 'Ychwanegwch pwynt terfyn'
+        },
+        'ui-component': {
+          body: "Adeiladwch [component] gyda'r rhannau sylfaenol presennol: cyflynnau ar gyfer llwytho, gwag, gwall a llawn, ynghyd â mynediad byfysell.",
+          title: 'Adeiladwch gydran UI'
+        },
+        'sample-data': {
+          body: "Cynhyrwch data enghraifft realistig ar gyfer [entity]: 20 rhes sy'n amlygu'r achosion cyferbyniol y mae'r UI'n rhaid eu goroesi.",
+          title: 'Cynhyrwch data enghraifft'
+        },
+        'rename-across': {
+          body: 'Ai enw [old name] yn [new name] ym mhob man y caiff ei ddefnyddio, gan gynnwys tests, docs a config. Dangoswch y rhestr cyn golygu.',
+          title: 'Ai enw ar draws y codebase'
+        },
+        'extract-function': {
+          body: "Estyn [block] i mewn i swyddogaeth enwedig gyda thest. Cadwch ymddygiad yr un fath a dywedwch pam mae'r enw'n gywir.",
+          title: 'Estyn swyddogaeth'
+        },
+        'migrate-api': {
+          body: 'Migreiddio [call site] i [new API]. Rhestriwch bob gwahaniaeth ymddygiad a choverwch bob un gyda thest.',
+          title: "Migreiddio i'r API newydd"
+        },
+        'update-deps': {
+          body: "Diweddaru [dependency] i'r fersiwn compatible newest, rhedeg y gwirio, a rhoi adroddiad ar beth a dymchwelodd gyda'r diff a gywiriodd ef.",
+          title: 'Diweddaru dependencies'
+        },
+        'format-pass': {
+          body: "Rhedeg y fformatwr ar [path] fel commit ar wahân felly mae'r newid real nesaf yn ddarnodol. Profiwch bod y diff yn fformatiad yn unig.",
+          title: 'Pas fformatiad yn unig'
+        },
+        'tour-codebase': {
+          body: "Rhowch tour darllen o'r codebase hwn i mi: y pum ffail sy'n esbonio'r rhan fwyaf ohono, yn yr order cywir, gyda sentence un ar gyfer pob un.",
+          title: "Tour o'r codebase"
+        },
+        'teach-concept': {
+          body: "Dysgwch [concept] i mi gan ddechrau o beth rwy'n ei wybod eisoes am [related thing], gyda huni enghraifft weithredol a huni trap.",
+          title: "Dysgu'r concept"
+        },
+        'trace-dataflow': {
+          body: "Olrhain [value] o ble mae'n dyngu'r system i ble mae'n cael ei storio a'i renderio. Enwch bob cam yn ôl ffail a swyddogaeth.",
+          title: 'Olrhain llif y data'
+        },
+        'quiz-me': {
+          body: "Quizwch fi ar [topic] gyda phum cwestiwn sy'n mynd yn hergyrbaid, yna esboniwch y rhai rwy'n methu eu hateb.",
+          title: 'Quizwch fi'
+        },
+        'reading-list': {
+          body: "Rhowch restr darllen fer i mi ar [topic]: ffynnonau primary yn gyntaf, ar gyfer pob un beth mae'n ei ateb a beth nid yw'n ei ateb.",
+          title: 'Curate rhestr darllen'
+        },
+        'profile-hotpath': {
+          body: "Profile [path or function] a henwiwch y tair cost uchaf gyda rhifau. Na newidwch ddim nes bod y mesuriad wedi'i ailadrodd.",
+          title: "Profile'r hot path"
+        },
+        'reduce-tokens': {
+          body: "Dattai cost tokenau [prompt or request] hanner ffordd heb golli'r rhannau sy'n newid yr ateb. Dangoswch y cyn a'r efail.",
+          title: 'Lleihau cost tokenau'
+        },
+        'cache-plan': {
+          body: "Dylunio'r cache ar gyfer [call]: allwedd, invalidation, risg staleness a'r test sy'n profi na all darllen stale ddigwydd.",
+          title: 'Ychwaneg cache'
+        },
+        'query-tuning': {
+          body: "Gwneud [query] yn gyflymach a dangos y cynllun cyn ac ar ôl. Os nad yw'r cynllun yn newid, dywed hynny a stopio.",
+          title: "Tuneio'r ymholiad"
+        },
+        'bundle-size': {
+          body: "Esboniwch beth wnaeth [bundle] dyfu [size] a'i dynnu heb newid ymddwyniad. Prawf y gwahaniaeth maint.",
+          title: "Contractio'r bundle"
+        },
+        'set-tone': {
+          body: "O'r amser ymlaen, ateb yn [tone, e.g. blunt and short]. Cadw'r cod a'r commitiau yn Saesneg.",
+          title: "Sefyddu'r llais"
+        },
+        'set-format': {
+          body: "Ateb gyda'r canlyniad yn gyntaf, yna dim mwy na thri llinell ategol. Dim rhagflor, dim crynodeb ar ddiwedd.",
+          title: "Sefydlu'r fformat ateb"
+        },
+        'define-boundaries': {
+          body: 'Cofrestrwch y rheolau hyn ar gyfer y prosiect hwn: bob amser [do this], byth [do that]. Cewch eu cymhwyso heb ofyn eto.',
+          title: "Diffinio'r hyn i'w wneud a'r hyn i'w beidio"
+        },
+        'remember-context': {
+          body: "Storiwch hyn fel cyd-destun parhaol: [fact]. Defnyddiwch ef mewn sesiynau'r dyfodol heb ofyn.",
+          title: 'Cofrestrwch y cyd-destun hwn'
+        },
+        'explain-my-style': {
+          body: "Darllenwch fy negesedd diweddaf a disgrifiwch fy ffordd o weithio mewn pum pwynt, yna dywedwch i mi beth y dylech newid i'w addio.",
+          title: 'Darllenwch fy ffordd o weithio'
+        },
+        'release-checklist': {
+          body: "Ysgrifennwch rhestr gwirio'r rhyddhau ar gyfer [version]: beth sydd wedi'i wirio, beth sy'n cael ei ryddhau, beth sy'n cael ei gyhoeddi, a'r cychwyn ymchwyth.",
+          title: "Rhestr gwirio'r rhyddhau"
+        },
+        'migration-plan': {
+          body: "Ysgrifennwch cynllun mudo ar gyfer [change]: trefn y camau, beth sy'n rhedeg ddwywaith yn ddiogel, a sut i wirio pob cam.",
+          title: 'Cynllun mudo'
+        },
+        'test-plan': {
+          body: "Ysgrifennwch cynllun profi ar gyfer [feature]: yr achosion sy'n bwysig, un prawf yr un, a phrawf yr un fyddai'n ei ysgrifennu yn gyntaf.",
+          title: 'Cynllun profi'
+        },
+        'risk-register': {
+          body: "Rhestrwch risgiau [plan] gyda tebygoldeb, effaith a'r signal cychwynnos rhad ar gyfer pob un.",
+          title: 'Cofrestr risgiau'
+        },
+        'rollback-plan': {
+          body: "Ysgrifennwch cynllun ymchwyth ar gyfer [change]: camau manwl yn ôl, pa ddata sy'n rhaid ei gadw, a sut i brawf bod yr ymchwyth wedi gweithio.",
+          title: 'Cynllun ymchwyth'
+        },
+        'debug-repro': {
+          body: 'Adeiladwch yr atgynhyrchiad lleiaf o [bug] a dangoswch ei fod yn methu. Dim trwsio nes bod yr atgynhyrchiad yn ddibynadwy.',
+          title: 'Adeiladwch atgynhyrchiad'
+        },
+        'read-stacktrace': {
+          body: "Darllenwch yr olyniad stac hwn, enwch y ffrâm gyntaf sy'n perthyn i ni, a dywedwch ym mha gyflwr yr oedd y cod ar y pwynt hwnnw.",
+          title: 'Darllenwch yr olyniad stac'
+        },
+        'flaky-test': {
+          body: "Darganfyddwch pam mae [test] yn ansad: ai amseru, cyflwr a rennir, neu'r amgylchedd? Adroddwch y dystiolaeth, yna trwsiwch yr achos.",
+          title: 'Dofiwch brawf ansad'
+        },
+        'env-diff': {
+          body: "Cymharwch yr amgylchedd lle mae [thing] yn gweithio â'r un lle mae'n methu: fersiynau, llwybrau, newidynnau amgylchedd, caniatadau.",
+          title: 'Cymharwch amgylcheddau'
+        },
+        'recover-state': {
+          body: "Mae'r cyflwr hwn wedi torri: [symptom]. Pennwch beth sy'n dal yn gyfan, gwnewch gopi wrth gefn, yna trwsiwch gydag un cam gwiriadwy ar y tro.",
+          title: 'Adferwch gyflwr sydd wedi torri'
+        }
+      }
     }
   },
   statusStack: {
