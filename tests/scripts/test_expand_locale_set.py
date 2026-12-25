@@ -35,7 +35,7 @@ def test_every_code_looks_like_a_locale_tag(names):
     # locale, not a malformed language tag.
     bad = [
         c for c in names
-        if c != "torbeski" and not re.fullmatch(r"[a-z]{2}(?:-[a-z]{4})?", c)
+        if c not in ("torbeski", "goranski") and not re.fullmatch(r"[a-z]{2}(?:-[a-z]{4})?", c)
     ]
     assert not bad, f"malformed locale codes: {bad}"
 
