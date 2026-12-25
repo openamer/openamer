@@ -2185,7 +2185,297 @@ Shiyele shiku okukala ${mode} sha default.`,
     previewLabel: label => `Tala ko tango ${label}`,
     couldNotPreview: label => `Oka kala mona ngoso ${label}`,
     removeAttachment: label => `Sita ${label}`,
-    url: 'URL…'
+    url: 'URL…',
+    promptLab: {
+      title: 'Kamboka labora',
+      description: 'Tafuta, tafuta mu mata, ko sava ewe kamboka pe.',
+      searchPlaceholder: 'Tafuta kamboka',
+      saved: 'Kamboka save',
+      savedEmpty: 'Tena kamboka save',
+      topicsTitle: 'Mata',
+      showLess: 'Tafuta vitsi',
+      showMore: 'Tafuta motsi',
+      filterAll: 'Vose',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Yangu',
+      empty: 'Tena kamboka match',
+      emptyHint: 'Sala mata vakwe ko clear ewe tafuta.',
+      newPrompt: 'Kamboka vitsi',
+      newPromptTitle: 'Nene',
+      newPromptBody: 'Kamboka teni ewe [placeholders]',
+      savePrompt: 'Sava kamboka',
+      cancelPrompt: 'Hafu',
+      bookmark: 'Bukuma kamboka',
+      unsavePrompt: 'Kana bukuma',
+      removePrompt: 'Kana kamboka',
+      suggestedByCore: 'OpenAmer ewe suggest',
+      createdByYou: 'Wekwe ewe create',
+      insertHint: 'kliku kamboka e inu ewe kamboka yuvu',
+      topics: {
+        analyze: 'Analiza',
+        ask: 'Funsa',
+        assist: 'Thandilira',
+        followUp: 'Chatshita',
+        code: 'Lembitsa',
+        create: 'Panga',
+        edit: 'Chinthusa',
+        learn: 'Phunza',
+        optimize: 'Bwino',
+        personalize: 'Kuchita',
+        prepare: 'Konzekha',
+        troubleshoot: 'Kuthetsa'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Yerekanisa kusanthula kwa AI ndi kusanthula kwa anthu pa [purpose]: mphamvu, zinthu zosagwirizika, ndi njira imbwino pa mtundu uli onse.',
+          title: 'Yerekanisa AI ndi kusanthula kwa anthu'
+        },
+        'compare-options': {
+          body: 'Tanthuliza zopanda ndi zotshabwa za [Option A] ndi [Option B] pa [project] ndipo zofanana, ndiye upendule imodzi ndi chifukwa chake.',
+          title: 'Linganiza njira A ndi B'
+        },
+        'compare-history': {
+          body: 'Yerekanisa momwe [projects or approaches] zinalimbikira mu [time range] ndipo toseru zomwe zomwe zinalingana.',
+          title: 'Yerekanisa zotsatira zapast'
+        },
+        'summarize-differences': {
+          body: 'Sunganiza zosiyana zofunikira pakati pa [tool 1] ndi [tool 2] pa [use case] mu tebulo: kutha, mtengo, khazi, ndi chiopanzo.',
+          title: 'Sunganiza zosiyana za zida'
+        },
+        'root-cause': {
+          body: 'Kusanthula [symptom] ndipo wotenga nthawi yoyambirira ndi zotsatira. Pa hypothesis iliyonse, dzina la kuyesa komwe lingakumangalitse.',
+          title: 'Tenga nthawi yoyambirira ndi zizangalino'
+        },
+        'measure-claim': {
+          body: 'Matuza anga ndi [claim]. Tchula kuyesa komwe kwenyewu komwe kukalula ndi kutsimphira, ndiye kuyesa ndi kuwa nambala.',
+          title: 'Sunganiza matuza kukhala kuyesa'
+        },
+        'clarify-scope': {
+          body: 'Musananje wopanga [task], funsa mafunzo atanu omwe mayerekeza mpang wa ntchito.',
+          title: 'Fukula kale musanange'
+        },
+        'challenge-assumptions': {
+          body: 'Lista koe asumia que iste plania fakia de [area]. Marka kwe es verifita e kwe es spekula.',
+          title: 'Ekspona okulta asumia'
+        },
+        'whats-missing': {
+          body: 'Kio manka he pro nombra [goal] fakta? Nombra hiatum en evidentia, testa, dokumenta e trata de erra separata.',
+          title: 'Kio ankora manka'
+        },
+        'decision-record': {
+          body: 'Skriba breva decidia pro [decision]: kontexta, opzia konsiderata, elekta, konsekventia, e kio reverteret ea.',
+          title: 'Skriba decidia'
+        },
+        'second-opinion': {
+          body: 'Agira kiel skeptika revisora de [plan or code]. Ubi tu apostet ke fraktura prima, e kio minima guardia kontra ea?',
+          title: 'Akire secunda opinia'
+        },
+        'plan-my-day': {
+          body: 'Sorta la labora aperta en iste projekta per impactoo e elekta la tria kosa ke tu debe fakia hodie, kun razoa pro kako.',
+          title: 'Plania mea dia'
+        },
+        'summarize-thread': {
+          body: 'Summa iste konversatia: decidia fakia, questia aperta, e kio okure. Konserva ea sub 150 verba.',
+          title: 'Summa iste filum'
+        },
+        'draft-reply': {
+          body: 'Redakta responsa a [message] en mea voka: breva, faktika, sin plenika. Nombra la unika kosa ke mi ankora necesa de illi.',
+          title: 'Redakta responsa'
+        },
+        checklist: {
+          body: 'Konverta [goal] en ordina kontrolista kun pasa verifikatio per ero, tal ke nihil pote es markata fakta sin evidentia.',
+          title: 'Konverta iste en kontrolista'
+        },
+        'meeting-notes': {
+          body: 'Konverta iste nota en aktia ero kun posedora e proxima pasa, poste lista kio ankora nedecidia.',
+          title: 'Nota en aktia'
+        },
+        'resume-work': {
+          body: 'Lega la aktuala stato de iste projekta e dika mi precise ubi nos halta, kio es verifita, e la unika proxima pasa.',
+          title: 'Rezuma ubi nos halta'
+        },
+        'find-open-todos': {
+          body: 'Serka iste projekta pro TODO, FIXME e semifinita kodo pasa, poste ordina illi per risco si lasita sola.',
+          title: 'Trova aperta finia'
+        },
+        'recap-session': {
+          body: 'Rekapa la ultima sessia de [topic]: kio muta en disko, kio nur afirmata, e kio ankora prova necesa.',
+          title: 'Rekapa la ultima sessia'
+        },
+        'catch-up-changes': {
+          body: 'Monstra mi kio muta en iste repo desde [date or commit] e separa komportamenta muta de refaktoria e formata.',
+          title: 'Kupenda ku changa'
+        },
+        'restore-context': {
+          body: 'Rebuild my context for [task] from the repo and the notes: what it does, how it is tested, and where it usually breaks.',
+          title: 'Restore my context'
+        },
+        'code-review': {
+          body: 'Review the current change for regressions, dropped edge cases and missing tests. Report findings by severity, with the file and line.',
+          title: 'Code review'
+        },
+        'implementation-plan': {
+          body: 'Write a short implementation plan before touching code: files, order of changes, risks, and how each step is verified.',
+          title: 'Implementation plan'
+        },
+        'explain-this': {
+          body: 'Explain how this works and point me to the key files: entry point, data flow, and the non-obvious part.',
+          title: 'Explain this code'
+        },
+        'write-tests': {
+          body: 'Write the tests this change is missing, including one that fails before the fix. Run them and show the output.',
+          title: 'Write the missing tests'
+        },
+        'find-bug': {
+          body: 'Find why [symptom] happens. Form one hypothesis at a time, prove or kill it with a measurement, and only then change code.',
+          title: 'Find the bug'
+        },
+        'tighten-diff': {
+          body: 'Reduce this change to the smallest diff that solves the problem. List what you would leave out and why.',
+          title: 'Keep the diff small'
+        },
+        'scaffold-feature': {
+          body: 'Scaffold [feature] end to end: data model, entry point, tests and docs. Name every file you create.',
+          title: 'Scaffold a feature'
+        },
+        'write-readme': {
+          body: 'Write a README for this project: what it does, how to run it, how to verify it works, and the known limits.',
+          title: 'Write the README'
+        },
+        'api-endpoint': {
+          body: 'Add an endpoint for [resource]: route, validation, error cases and a test per case. Follow the existing patterns.',
+          title: 'Add an endpoint'
+        },
+        'ui-component': {
+          body: 'Build [component] with the existing primitives: states for loading, empty, error and full, plus keyboard access.',
+          title: 'Build a UI component'
+        },
+        'sample-data': {
+          body: 'Generate realistic sample data for [entity]: 20 rows that expose the edge cases the UI must survive.',
+          title: 'Generate sample data'
+        },
+        'rename-across': {
+          body: 'Vambula [old name] ku [new name] kwo ku shingekanya ku shikisha, mbuyevo, ndocu na config. Shonanda mbuyevo oyo ku mbele ya kukonza.',
+          title: 'Vambula mu codebase yonse'
+        },
+        'extract-function': {
+          body: 'Tambula [block] mu function ya zina, ono mbuyevo. Tambula mabanga, kisha tondya ngana ya kuti zina li bwino.',
+          title: 'Tambula function'
+        },
+        'migrate-api': {
+          body: 'Chinda [call site] ku [new API]. Tondya mabanga alula oyo atandika, funila mbuyevo oyo.',
+          title: 'Chinda ku API mpya'
+        },
+        'update-deps': {
+          body: 'Yesa [dependency] ku version mpya ino inoendana, shikisha mbuyevo, kisha tondya oyo vabuka ku diff oyo ya kukonza.',
+          title: 'Yesa dependencies'
+        },
+        'format-pass': {
+          body: 'Shikisha formatter ku [path] mu commit ya wukwelu, mba oyo shanduko ino ya kusoma. Tondya ku diff iyo ni ku formatu faka.',
+          title: 'Pass ya formatter faka'
+        },
+        'tour-codebase': {
+          body: 'Nipale tour ya kusoma ya codebase onu: file mitano ino tondya zimwe zake, mu order ino, na sentensi imwe kwa file.',
+          title: 'Nipale tour ya codebase'
+        },
+        'teach-concept': {
+          body: 'Fundisha [concept] eka ku eyo oyo nkoyo ku [related thing], na example imwe ya kushikisha na mbu imwe.',
+          title: 'Fundisha concept'
+        },
+        'trace-dataflow': {
+          body: 'Landa [value] eka aho yinga mu system kuye ku ayo stored na ku painted. Tondya nzila zonsa mu file na function.',
+          title: 'Landa data flow'
+        },
+        'quiz-me': {
+          body: 'Funza ku [topic] na mibuzo mitano inoanda, kisha tondya ezi oyo nashindwa.',
+          title: 'Funza'
+        },
+        'reading-list': {
+          body: 'Nipale mbuyevo fupi ya kusoma ku [topic]: masources ashinga, kwa source imwe tondya oyo i answered na oyo ishindi.',
+          title: 'Yonanga mbuyevo ya kusoma'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] kisha tondya mitatu ya vocha za ntopo ku numbers. Kosola chintu hadi measurement is repeated.',
+          title: 'Profile nzela ya ku shikisha'
+        },
+        'reduce-tokens': {
+          body: 'Fyela token cost ya [prompt or request] ku nusu kosola ezi zingaba zino zikwata nsanswer. Shonanda oyo ku mbele na oyo ku mumwe.',
+          title: 'Fyela token cost'
+        },
+        'cache-plan': {
+          body: 'Design cache ya [call]: key, invalidation, danger ya ku kubana, na mbuyevo oyo tondya ku kuti read ya kubana ishiwe ku happen.',
+          title: 'Yangele cache'
+        },
+        'query-tuning': {
+          body: 'Kola [query] ya yila, kuta onga onandjila ya punda konima nokonima. Nge onandjila itayi longoka, lombwele nokupitila.',
+          title: 'Longola query'
+        },
+        'bundle-size': {
+          body: 'Hulila kutya eyali li [bundle] lya kuta [size] nokuli lya, ohayi longoka ongalye. Longishe kutya size ya lungwa.',
+          title: 'Kutula bundle'
+        },
+        'set-tone': {
+          body: 'Kutya nena hamba mwa [tone, e.g. blunt and short]. Code nokomit commit kuta mEnglish.',
+          title: 'Yangele tone'
+        },
+        'set-format': {
+          body: 'Hamba mwa result konima, nokutya mivila itatu ya punda. Inga mwa preamble, nokutya summary konima.',
+          title: 'Yangele format ya hamba'
+        },
+        'define-boundaries': {
+          body: 'Ilongela omilandu ndika mprojekt ndika: hamba hila [do this], inga hila [do that]. Longishe inga uyi pula.',
+          title: 'Yangele eyilo nokutya inga'
+        },
+        'remember-context': {
+          body: 'Yangele ndika onga context: [fact]. Longishe mivila ya punda inga uyi pula.',
+          title: 'Ilongela context ndika'
+        },
+        'explain-my-style': {
+          body: 'Lesha omivila yange ya punda nokulombela onga nda longa mivila yaanana, nokutya ulongola kutya ulongishe onga.',
+          title: 'Lesha style yange'
+        },
+        'release-checklist': {
+          body: 'Nyola checklist ya release ya [version]: eyali li lya verify-wa, eyali li ya ship-wa, eyali li ya announce-wa, nokutya rollback trigger.',
+          title: 'Checklist ya release'
+        },
+        'migration-plan': {
+          body: 'Nyola onandjila ya migration ya [change]: onandjila ya steps, eyali li ya run-wa kaali, nokutya uverify-la stage yila.',
+          title: 'Onandjila ya migration'
+        },
+        'test-plan': {
+          body: 'Nyola onandjila ya test ya [feature]: omikalo ya punda, test yila moka, nokutya ulongola konima.',
+          title: 'Onandjila ya test'
+        },
+        'risk-register': {
+          body: 'Yangele omikalo ya risk ya [plan] nokutya likelihood, impact nokutya early signal ya punda.',
+          title: 'Risk register'
+        },
+        'rollback-plan': {
+          body: 'Nyola onandjila ya rollback ya [change]: steps ya punda, data ya punda, nokutya ulongishe kutya rollback ya longoka.',
+          title: 'Onandjila ya rollback'
+        },
+        'debug-repro': {
+          body: 'Jenga reproduksi ndogo zaidi ya [bug] na onyesha ikishindwa. Hakuna ukingozi kabla ya reproduksi kuwa imaminika.',
+          title: 'Jenga reproduksi'
+        },
+        'read-stacktrace': {
+          body: 'Soma rufano hii ya stack, taja frame ya kwanza inayotumika yetu, na sema hali ya msimbo ilikuwa wakati huo.',
+          title: 'Soma rufano ya stack'
+        },
+        'flaky-test': {
+          body: 'Pata sabini [test] ni ya kutoweka: ni muda, hali iliyoshirikiwa, au mazingira? Ripoti ushahidi, kisha rekebisha chanzo.',
+          title: 'Dhibiti testi ya kutoweka'
+        },
+        'env-diff': {
+          body: 'Linganisha mazingira ambapo [thing] inafanya kazi na ile inayoshindwa: toleo, njia, env vars, ruhusa.',
+          title: 'Linganisha mazingira'
+        },
+        'recover-state': {
+          body: 'Hali hii imeharibika: [symptom]. Onyesha kile kinachobaki kikiwa sawa, kifanyie backup, kisha rekebisha hatua moja inayothibitishwa kwa wakati.',
+          title: 'Rejesha hali iliyoharibika'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Aakwati',

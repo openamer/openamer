@@ -2231,7 +2231,297 @@ Kpeghee ya ka ọ nọrọ na ${mode} default.`,
     attachments: count => `${count} mgbakwunye${count === 1 ? '' : 's'}`,
     previewLabel: label => `Nlele ${label}`,
     couldNotPreview: label => `Enweghị ike ịlele ${label}`,
-    removeAttachment: label => `Wepu ${label}`
+    removeAttachment: label => `Wepu ${label}`,
+    promptLab: {
+      title: 'Ụlọ nyocha ntụziaka',
+      description: "Chọọ, gagharịa n'isiokwu, ma ọ bụ chekwaa ntụziaka gị.",
+      searchPlaceholder: 'Chọta ntụziaka',
+      saved: 'Ntụziaka echekwara',
+      savedEmpty: 'Enweghị ntụziaka echekwara ka',
+      topicsTitle: 'Isiokwu',
+      showLess: 'Gosi ntakịrị',
+      showMore: 'Gosi karịa',
+      filterAll: 'Niile',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Nke m',
+      empty: 'Enweghị ntụziaka dabara',
+      emptyHint: 'Họrọ isiokwu ọzọ ma ọ bụ kpochapụ ọchụchọ.',
+      newPrompt: 'Ntụziaka ọhụrụ',
+      newPromptTitle: 'Aha',
+      newPromptBody: 'Ederede ntụziaka nwere [ebe nnọchi]',
+      savePrompt: 'Chekwaa ntụziaka',
+      cancelPrompt: 'Kagbuo',
+      bookmark: 'Debe akara ntụziaka',
+      unsavePrompt: 'Wepụ akara',
+      removePrompt: 'Hichapụ ntụziaka',
+      suggestedByCore: 'OpenAmer tụrụ aro',
+      createdByYou: 'Ị mepụtara ya',
+      insertHint: "na ntụziaka na-etinye ya n'ime ebe ide ihe",
+      topics: {
+        analyze: 'Nyochaa',
+        ask: 'Jụọ',
+        assist: 'Nyere aka',
+        followUp: 'Soro ya',
+        code: 'Koodu',
+        create: 'Mepụta',
+        edit: 'Dezie',
+        learn: 'Mụta',
+        optimize: 'Meziwanye',
+        personalize: 'Hazie nkeonwe',
+        prepare: 'Kwadebe',
+        troubleshoot: 'Chọpụta nsogbu'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: "Tụnyere nyocha AI na-enyere aka na nyocha aka maka [purpose]: ike, ebe ọ na-ahụghị, na usoro nke na-emeri n'ọnọdụ nke ọ bụla.",
+          title: 'Tụnyere AI na nyocha aka'
+        },
+        'compare-options': {
+          body: "Depụta uru na ọghọm nke [Option A] na [Option B] maka [project] n'otu ụkpụrụ, wee tụọ aro otu ya na ihe mere.",
+          title: 'Tụlee nhọrọ A na B'
+        },
+        'compare-history': {
+          body: "Tụnyere otú [projects or approaches] siri rụọ ọrụ n'ime [time range], wepụta ihe mmụta ndị ka bara uru.",
+          title: 'Tụnyere arụmọrụ gara aga'
+        },
+        'summarize-differences': {
+          body: "Chịkọta isi ọdịiche dị n'etiti [tool 1] na [tool 2] maka [use case] na tebụl: ike, ụgwọ, mgbalị, ihe egwu.",
+          title: 'Chịkọta ọdịiche ngwá ọrụ'
+        },
+        'root-cause': {
+          body: 'Nyochaa [symptom] wee kewaa isi ihe kpatara ya na mmetụta ya. Maka echiche ọ bụla, kpọọ nlele ga-egosi na ọ bụghị eziokwu.',
+          title: 'Kewaa ihe kpatara na mgbaàmà'
+        },
+        'measure-claim': {
+          body: 'Nkwupụta m bụ [claim]. Kọwaa kpọmkwem ihe nlele ga-egosi na ọ bụ eziokwu ma ọ bụ ụgha, wee mee ya ma kọọ ọnụọgụgụ.',
+          title: 'Gbanwee nkwupụta ka ọ bụrụ ihe nlele'
+        },
+        'clarify-scope': {
+          body: 'Tupu i mejuputa [task], jụọ m ajụjụ ise ndị azịza ha ga-agbanwe imewe ahụ kacha.',
+          title: 'Kọwaa nke ọma tupu i wuo'
+        },
+        'challenge-assumptions': {
+          body: 'Kwuocha mkpa ọtụla onye ọ anyị na-eme maka [area]. Markee nke a anyị na-emeka ihe aka na nke a bụ atamata.',
+          title: 'Kpọta mkpa ọtụla ezoro'
+        },
+        'whats-missing': {
+          body: "Kedu ihe na-efu ebe a ka a ga-akpọ [goal] ka emesịrị? Kwuocha oghiri n'ime ihe aka, ulemma, akwụkwọ na njikọ njehie nke ọ dị iche.",
+          title: 'Kedu ihe na-akọrụghị'
+        },
+        'decision-record': {
+          body: "Dee akụkọ mkpechi dị mkpa n'ime [decision]: ihe mere, nhọrọ tụọrị, nhọrọ, ihe si n'ime ya, na ihe ga-atụghata ya.",
+          title: 'Dee akụkọ mkpechi'
+        },
+        'second-opinion': {
+          body: "Jiri ọ dị ka onye na-enweghị ntụkọrọ na-eme [plan or code]. Ebee ka ị ga-atụ akụkụ na-agbadata ebe ahụ, na kedu ihe bụ ọkpụrụ nchekwa dị ọtụtụ n'ihu n'ya?",
+          title: 'Nweta ebe ọzọ'
+        },
+        'plan-my-day': {
+          body: "Hazighị ọrụ na-emeghe n'ime ọrụ a site na mba ụfọdụ, wee họrọ atọ ọtụtụ ihe ọ ga-eme taa, na ihe mere maka nke ọ bụ ọ dị.",
+          title: 'Dee atụ ụbọchị m'
+        },
+        'summarize-thread': {
+          body: "Nkechi okwu a: mkpechi emere, ajụjụ na-emeghe, na ihe ga-eme ọzọ. Jiri n'okpuru 150 okwu.",
+          title: 'Nkechi ọzọ okwu a'
+        },
+        'draft-reply': {
+          body: 'Dee nzaghị dị [message] na ọnụdụ m: dị mkpa, dị ezi, enweghị ihe ọtụrụ. Kwuocha ihe ọ dị otu ọ ga-achọrụ m na ha.',
+          title: 'Dee nzaghị'
+        },
+        checklist: {
+          body: "Họta [goal] ka ọ bụrụ nke dọrị edo na nwere ọzọ nlaka n'ime ihe ọ bụla, ka ọ dị ọtụtụ ike ị ga-akpọ emesịrị na-enweghị ihe aka.",
+          title: 'Họta nke a ka ọ bụrụ nke dọrị edo'
+        },
+        'meeting-notes': {
+          body: 'Họta nkezi a ka ọ bụrụ ihe ọ ga-eme, nwere onye ọ nwere na nzọ ọzọ, wee kwuocha ihe na-atụghị ọzọ.',
+          title: 'Nkezi ka ihe ọ ga-eme'
+        },
+        'resume-work': {
+          body: 'Readela ọnọdụ ugbu a nke ọrụ a, gwa m kpọrụ ebe anyị kwụsịrị, ihe a na-emeka ihe aka, na nzọ ọzọ otu.',
+          title: 'Laghata ebe anyị kwụsịrị'
+        },
+        'find-open-todos': {
+          body: "Chọta n'ime ọrụ a maka TODO, FIXME na ụzọ koodu na-agbụghị, wee ha rank ha site na ihe ọ ga-eme ma ọ bụrụ na a hapụ ha.",
+          title: 'Chọta ndị na-emeghe'
+        },
+        'recap-session': {
+          body: "Nkechi nnọkọ nke ọzọ n'elu [topic]: ihe gbanweere na diski, ihe na-akpọrụrụ naanị, na ihe na-achọrụrụ ihe aka ọzọ.",
+          title: 'Nkechi nnọkọ nke ọzọ'
+        },
+        'catch-up-changes': {
+          body: "Gwa m ihe gbanweere n'ime repo a mgbe [date or commit], wee hapụ mgbanwe n'ime ọrụ site na mgbanwe koodu n'akụkụ na nhọrọ edo.",
+          title: 'Catch up on changes'
+        },
+        'restore-context': {
+          body: 'Rebuild my context for [task] from the repo and the notes: what it does, how it is tested, and where it usually breaks.',
+          title: 'Restore my context'
+        },
+        'code-review': {
+          body: 'Review the current change for regressions, dropped edge cases and missing tests. Report findings by severity, with the file and line.',
+          title: 'Code review'
+        },
+        'implementation-plan': {
+          body: 'Write a short implementation plan before touching code: files, order of changes, risks, and how each step is verified.',
+          title: 'Implementation plan'
+        },
+        'explain-this': {
+          body: 'Explain how this works and point me to the key files: entry point, data flow, and the non-obvious part.',
+          title: 'Explain this code'
+        },
+        'write-tests': {
+          body: 'Write the tests this change is missing, including one that fails before the fix. Run them and show the output.',
+          title: 'Write the missing tests'
+        },
+        'find-bug': {
+          body: 'Find why [symptom] happens. Form one hypothesis at a time, prove or kill it with a measurement, and only then change code.',
+          title: 'Find the bug'
+        },
+        'tighten-diff': {
+          body: 'Reduce this change to the smallest diff that solves the problem. List what you would leave out and why.',
+          title: 'Keep the diff small'
+        },
+        'scaffold-feature': {
+          body: 'Scaffold [feature] end to end: data model, entry point, tests and docs. Name every file you create.',
+          title: 'Scaffold a feature'
+        },
+        'write-readme': {
+          body: 'Write a README for this project: what it does, how to run it, how to verify it works, and the known limits.',
+          title: 'Write the README'
+        },
+        'api-endpoint': {
+          body: 'Add an endpoint for [resource]: route, validation, error cases and a test per case. Follow the existing patterns.',
+          title: 'Add an endpoint'
+        },
+        'ui-component': {
+          body: 'Build [component] with the existing primitives: states for loading, empty, error and full, plus keyboard access.',
+          title: 'Build a UI component'
+        },
+        'sample-data': {
+          body: 'Generate realistic sample data for [entity]: 20 rows that expose the edge cases the UI must survive.',
+          title: 'Generate sample data'
+        },
+        'rename-across': {
+          body: 'Jọọ [old name] ka [new name] ebe ọ bụ ebe a na-akpọ ya, gụnyere nchọpụta, akwụkwọ na nhọọ. Gịnị nchọpụta tupu ịgbanwe.',
+          title: 'Jọọ na koodu niile'
+        },
+        'extract-function': {
+          body: 'Wụọ [block] ka ọ bụrụ ọrụ nke were aha nwere nchọpụta. Nọọ mma dịka ọ dị ma kọọ ihe mere nke aha kọọrụ.',
+          title: 'Wụọ ọrụ'
+        },
+        'migrate-api': {
+          body: 'Ịbanye [call site] gaa na [new API]. Nọọ niile dị ọrụ dị ọtụtụ ma nwoke ha niile nwere nchọpụta.',
+          title: 'Ịbanye na API ọhụrụ'
+        },
+        'update-deps': {
+          body: 'Melite [dependency] ka ọ bụrụ ụdị ọhụrụ dịka ya, gbaa nchọpụta, ma gịnị ihe mere na nke a mere ya.',
+          title: 'Melite nchọọdụ'
+        },
+        'format-pass': {
+          body: 'Gbaa nhọrọ ahụ na [path] dịka ọrụ dị ọtụtụ ka mgbanwe ọzọ dị ọhụrụ dịka ọ dịrị ọgụgụ. Gịnị ihe mere na nke a naanị nhọrọ ahụ.',
+          title: 'Ịgụọ ahụ naanị'
+        },
+        'tour-codebase': {
+          body: "Nye m ọkọ ntọaka akwụkwọ nke koodu a: ise faịlụ ase explains ya kama, n'ime ọrụ dị mma, otu ahụrụ maka onye ọ bụla.",
+          title: 'Ịgbaa ntọaka koodu'
+        },
+        'teach-concept': {
+          body: 'Kụọ m [concept] site na ihe m na-akọ banyere [related thing], nwere otu atụ anya na otu ọgbọ.',
+          title: 'Kụọ m echere'
+        },
+        'trace-dataflow': {
+          body: 'Soro [value] site ebe ọ banye na sistemu ruo ebe a na-echekwa ya na igbu ya. Kpọta ọzọ ọ bụla site na faịlụ na ọrụ.',
+          title: 'Soro mmempe data'
+        },
+        'quiz-me': {
+          body: 'Kpọtụ m ajụjụ [topic] ise ajụjụ na-eme ka anyị dị ike, mgbe ahụ kọọ ihe m na-aghaghị.',
+          title: 'Kpọtụ m ajụjụ'
+        },
+        'reading-list': {
+          body: 'Nye m nchọpụta akwụkwọ dị mkpa na [topic]: ebe mmadụnke mbụ, maka onye ọ bụla ihe ọ na-anya na ihe ọ na-aghaghị ịnya.',
+          title: 'Ịrụ nchọpụta akwụkwọ'
+        },
+        'profile-hotpath': {
+          body: 'Bụrụ [path or function] ma kpọta atọọ ọtụtụ atọ na nke ukwuu na nọọrụ. Agbanwe ihe ọ bụla ruo mgbe a na-eme nchọpụta ọzọ.',
+          title: "Bụrụ ọzọ na-akpọ n'ime"
+        },
+        'reduce-tokens': {
+          body: "Belata ọnụgụ token nke [prompt or request] site n'ime ọzọ na-aghaghị ịtọghata ihe na-agbanwe answere. Gịnị ihe dị mbụ na ihe dị mgbe.",
+          title: 'Belata ọnụgụ token'
+        },
+        'cache-plan': {
+          body: 'Tọghata cache nke [call]: key, invalidation, ihe ọrụ na ọ bụrụ ochie, na nchọpụta na-eme ka ọ gịnị ọ bụla ọhụrụ ochie.',
+          title: 'Add a cache'
+        },
+        'query-tuning': {
+          body: 'Make [query] faster and show the plan before and after. If the plan does not change, say so and stop.',
+          title: 'Tune the query'
+        },
+        'bundle-size': {
+          body: 'Explain what made [bundle] grow by [size] and remove it without changing behaviour. Prove the size difference.',
+          title: 'Shrink the bundle'
+        },
+        'set-tone': {
+          body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
+          title: 'Set the tone'
+        },
+        'set-format': {
+          body: 'Answer with the result first, then at most three supporting lines. No preamble, no summary at the end.',
+          title: 'Set the answer format'
+        },
+        'define-boundaries': {
+          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
+          title: 'Define do and do not'
+        },
+        'remember-context': {
+          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
+          title: 'Remember this context'
+        },
+        'explain-my-style': {
+          body: 'Read my last messages and describe my working style in five points, then tell me what you should change to fit it.',
+          title: 'Read my style'
+        },
+        'release-checklist': {
+          body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
+          title: 'Release checklist'
+        },
+        'migration-plan': {
+          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
+          title: 'Migration plan'
+        },
+        'test-plan': {
+          body: 'Write the test plan for [feature]: the cases that matter, one test each, and which one you would write first.',
+          title: 'Test plan'
+        },
+        'risk-register': {
+          body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
+          title: 'Risk register'
+        },
+        'rollback-plan': {
+          body: 'Write the rollback plan for [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
+          title: 'Rollback plan'
+        },
+        'debug-repro': {
+          body: 'Wuo ihe nlere kacha nta nke [bug] ma gosi na ọ na-ada. Enweghị ndozi tupu ihe nlere ahụ aghọọ ihe a pụrụ ịtụkwasị obi.',
+          title: 'Wuo ihe nlere'
+        },
+        'read-stacktrace': {
+          body: "Gụọ usoro stack a, kpọọ aha freemu mbụ nke anyị, ma kwuo ọnọdụ koodu nọ na ya n'oge ahụ.",
+          title: 'Gụọ usoro stack'
+        },
+        'flaky-test': {
+          body: 'Chọpụta ihe mere [test] ji agbanwe agbanwe: oge, ọnọdụ nkekọrịta ka ọ bụ gburugburu? Kọọ ihe akaebe, mezie ihe kpatara ya.',
+          title: 'Dọọ ule na-agbanwe agbanwe'
+        },
+        'env-diff': {
+          body: 'Tụnyere gburugburu ebe [thing] na-arụ ọrụ na nke ọ na-ada: nsụgharị, ụzọ, mgbanwe gburugburu, ikike.',
+          title: 'Tụnyere gburugburu'
+        },
+        'recover-state': {
+          body: "Ọnọdụ a mebiri emebi: [symptom]. Chọpụta ihe ka dị mma, chekwaa ya, wee dozie ya n'otu nzọụkwụ a pụrụ ịnwapụta n'otu oge.",
+          title: 'Weghachi ọnọdụ mebiri emebi'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Ndị ọrụ',

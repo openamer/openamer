@@ -1787,6 +1787,296 @@ export const kr = defineLocale({
         description: 'Karuwa kani code kani work kani link kani fayiluni.',
         text: 'Karuwa kani work kani kura kani fayiluni.'
       }
+    },
+    promptLab: {
+      title: 'Kusudɤnɤm lab',
+      description: 'Ɲura, bɤri bɤrɤ mbaso wallo, nɤy own kusudɤnɤm sava.',
+      searchPlaceholder: 'Kusudɤnɤm Ɲura',
+      saved: 'Kusudɤnɤm sava',
+      savedEmpty: 'Kusudɤnɤm sava tsɤnɤma',
+      topicsTitle: 'Mbaso',
+      showLess: 'Kamɤ ɤnɤ',
+      showMore: 'Duɤ ɤnɤ',
+      filterAll: 'Doo',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Nɤy',
+      empty: 'Kusudɤnɤm tsɤnɤ ɤnɤ',
+      emptyHint: 'Mbaso bɤrɤ ɨri nɤy, nɤy Ɲura ɣɤ.',
+      newPrompt: 'Kusudɤnɤm Ənɤ',
+      newPromptTitle: 'Ɓɤnɤ',
+      newPromptBody: 'Kusudɤnɤm kalakɤ [placeholders] walo',
+      savePrompt: 'Kusudɤnɤm sava',
+      cancelPrompt: 'Wɤsɤ',
+      bookmark: 'Kusudɤnɤm bookmark ɨnɤ',
+      unsavePrompt: 'Bookmark ɣɤ',
+      removePrompt: 'Kusudɤnɤm ɣɤ',
+      suggestedByCore: 'OpenAmer wallɤ ɨnɤ',
+      createdByYou: 'Nɤy ɨnɤ',
+      insertHint: 'Kusudɤnɤm ɨnɤ, ɤnɤ composer wallo ɨri.',
+      topics: {
+        analyze: 'Ɲura ɨɣɤ',
+        ask: 'Unyu',
+        assist: 'Madaki',
+        followUp: 'Unyu-u-kunda',
+        code: 'Code',
+        create: 'Yanda',
+        edit: 'Yandawa',
+        learn: 'Koyao',
+        optimize: 'Yandao-kunda',
+        personalize: 'Yandao-kunda-na-kunda',
+        prepare: 'Yandao-kunda-na-kunda',
+        troubleshoot: 'Yandao-kunda-na-kunda'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Yandao AI-assisted analysis kunda manual analysis for [purpose]: strengths, blind spots, and which method wins for which case.',
+          title: 'Yandao AI kunda manual analysis'
+        },
+        'compare-options': {
+          body: 'List pros and cons of [Option A] and [Option B] for [project] against the same criteria, then recommend one with the reason.',
+          title: 'Yandao options A and B'
+        },
+        'compare-history': {
+          body: 'Compare how [projects or approaches] performed over [time range] and extract the lessons that still apply.',
+          title: 'Yandao past performance'
+        },
+        'summarize-differences': {
+          body: 'Summarize the key differences between [tool 1] and [tool 2] for [use case] in a table: capability, cost, effort, risk.',
+          title: 'Summarize tool differences'
+        },
+        'root-cause': {
+          body: 'Analyze [symptom] and separate root cause from side effect. For each hypothesis name the check that would falsify it.',
+          title: 'Yandao cause kunda symptom'
+        },
+        'measure-claim': {
+          body: 'My claim is [claim]. Define the exact measurement that would prove or disprove it, then run it and report the number.',
+          title: 'Turn a claim into a measurement'
+        },
+        'clarify-scope': {
+          body: 'Before you implement [task], ask me the five questions whose answers would most change the design.',
+          title: 'Clarify before building'
+        },
+        'challenge-assumptions': {
+          body: 'Kure kwayen kwayen nani plan nni kure [area]. Kure nani kwayen nani kure kwayen, nani kwayen nani kwayen.',
+          title: 'Kure kwayen nani kure'
+        },
+        'whats-missing': {
+          body: 'Nani kure nani [goal] kure? Kure nani kwayen nani kwayen, tests, docs, nani error handling kure.',
+          title: 'Nani kure nani kure'
+        },
+        'decision-record': {
+          body: 'Kure decision record kure [decision]: context, options, choice, consequences, nani nani kure reverse.',
+          title: 'Kure decision record'
+        },
+        'second-opinion': {
+          body: 'Kure skeptical reviewer nani [plan or code]. Nani kure kure break, nani kure guard nani kure?',
+          title: 'Kure second opinion'
+        },
+        'plan-my-day': {
+          body: 'Kure open work nani project nni kure impact, nani kure three things nani kure today, nani reason.',
+          title: 'Plan day nni'
+        },
+        'summarize-thread': {
+          body: 'Summarize conversation nni: decisions, open questions, nani nani kure next. Kure under 150 words.',
+          title: 'Summarize thread nni'
+        },
+        'draft-reply': {
+          body: 'Draft reply nani [message] nani voice nni: short, factual, no filler. Kure one thing nani kure from them.',
+          title: 'Draft reply'
+        },
+        checklist: {
+          body: 'Kure [goal] nani ordered checklist nani verification step per item, nani nothing kure done without evidence.',
+          title: 'Kure checklist'
+        },
+        'meeting-notes': {
+          body: 'Kure notes nni action items nani owner nani next step, nani kure nani undecided.',
+          title: 'Notes into actions'
+        },
+        'resume-work': {
+          body: 'Read current state nani project nni nani kure where we stopped, nani kure verified, nani single next step.',
+          title: 'Resume where we stopped'
+        },
+        'find-open-todos': {
+          body: 'Search project nni for TODO, FIXME nani half-finished code paths, nani rank them by risk.',
+          title: 'Find open ends'
+        },
+        'recap-session': {
+          body: 'Recap last session nani [topic]: nani kure changed on disk, nani kure claimed, nani nani kure proof.',
+          title: 'Recap last session'
+        },
+        'catch-up-changes': {
+          body: 'Show me nani kure changed nani repo nni since [date or commit] nani separate behaviour changes from refactors nani formatting.',
+          title: 'Samu canje-canje'
+        },
+        'restore-context': {
+          body: 'Sake gina yanayin nawa don [task] daga repo da bayanai: abin da yake yi, yadda ake gwada shi, da inda yakan fadi.',
+          title: 'Mayar da yanayin nawa'
+        },
+        'code-review': {
+          body: 'Bincika canjin yanzu don koma baya, yanayi marasa, da gwaje-gwaje da suka bace. Bayyana sakamako da tsanani, tare da fayil da layi.',
+          title: 'Binciken lamba'
+        },
+        'implementation-plan': {
+          body: 'Rubuta shirin aiwatarwa mai gajeren lokaci kafin ka yi aiki da lamba: fayiloli, tsari, haɗari, da tabbatar da kowane mataki.',
+          title: 'Shirin aiwatarwa'
+        },
+        'explain-this': {
+          body: 'Bayanin yadda yake aiki da nuna mahimman fayiloli: maki, gudun bayanai, da ɓangaren da ba a fahimta ba.',
+          title: 'Bayanin wannan lamba'
+        },
+        'write-tests': {
+          body: 'Rubuta gwaje-gwaje da canjin ya bace, ciki har da daya da ya kasa kafin gyara. Gudanar da su da nuna sakamako.',
+          title: 'Rubuta gwaje-gwaje da suka bace'
+        },
+        'find-bug': {
+          body: 'Nemo dalilin [symptom] ya faru. Gina hasashe, tabbatar ko kashe ta da auna, sai ka canza lamba.',
+          title: 'Nemo kuskure'
+        },
+        'tighten-diff': {
+          body: 'Rage canjin zuwa mafi karancin bambanci da ke warware matsala. Jerin abin da za ka bar da dalili.',
+          title: 'Riƙe bambanci ƙanana'
+        },
+        'scaffold-feature': {
+          body: 'Gina [feature] daga farko zuwa ƙarshe: samfurin bayanai, maki, gwaje-gwaje da takardu. Saka sunan kowane fayil da ka ƙirƙira.',
+          title: 'Gina fasali'
+        },
+        'write-readme': {
+          body: 'Rubuta README don wannan aikin: abin da yake yi, yadda ake gudanar da shi, yadda ake tabbatar da aiki, da iyakokin da aka sani.',
+          title: 'Rubuta README'
+        },
+        'api-endpoint': {
+          body: 'Ƙara hanyar shiga don [resource]: hanya, tantancewa, yanayi na kuskure da gwaji kowane yanayi. Bi tsarin da ke akwai.',
+          title: 'Ƙara hanyar shiga'
+        },
+        'ui-component': {
+          body: 'Gina [component] da kayan aiki na yanzu: yanayi na lodawa, babu, kuskure da cikakke, da damar keyboard.',
+          title: 'Gina wani bangare na UI'
+        },
+        'sample-data': {
+          body: 'Haɗa bayanai na gaske don [entity]: layi 20 da ke nuna yanayi marasa da UI dole ta tsira.',
+          title: 'Haɗa bayanai'
+        },
+        'rename-across': {
+          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
+          title: 'Rename across the codebase'
+        },
+        'extract-function': {
+          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
+          title: 'Extract a function'
+        },
+        'migrate-api': {
+          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
+          title: 'Migrate to the new API'
+        },
+        'update-deps': {
+          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
+          title: 'Update dependencies'
+        },
+        'format-pass': {
+          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
+          title: 'Formatter-only pass'
+        },
+        'tour-codebase': {
+          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
+          title: 'Tour the codebase'
+        },
+        'teach-concept': {
+          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
+          title: 'Teach me the concept'
+        },
+        'trace-dataflow': {
+          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
+          title: 'Trace the data flow'
+        },
+        'quiz-me': {
+          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
+          title: 'Quiz me'
+        },
+        'reading-list': {
+          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
+          title: 'Curate a reading list'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
+          title: 'Profile the hot path'
+        },
+        'reduce-tokens': {
+          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
+          title: 'Reduce token cost'
+        },
+        'cache-plan': {
+          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
+          title: 'Kure cache'
+        },
+        'query-tuning': {
+          body: 'Yat [query] kure, kure plan nji nji. Idon plan kure kure, kure nji kure.',
+          title: 'Yat query'
+        },
+        'bundle-size': {
+          body: 'Kure nji [bundle] kure [size] nji, kure nji kure. Kure size nji.',
+          title: 'Kure bundle'
+        },
+        'set-tone': {
+          body: 'Kure nji [tone, e.g. blunt and short]. Kure code nji commits English.',
+          title: 'Kure tone'
+        },
+        'set-format': {
+          body: 'Kure result nji, kure nji three lines. No preamble, no summary.',
+          title: 'Kure answer format'
+        },
+        'define-boundaries': {
+          body: 'Kure rules project: always [do this], never [do that]. Kure nji.',
+          title: 'Kure do nji do not'
+        },
+        'remember-context': {
+          body: 'Kure context: [fact]. Kure nji future sessions.',
+          title: 'Kure context'
+        },
+        'explain-my-style': {
+          body: 'Kure messages nji describe working style five points, kure nji change.',
+          title: 'Kure style'
+        },
+        'release-checklist': {
+          body: 'Kure release checklist [version]: verified, ships, announced, rollback trigger.',
+          title: 'Release checklist'
+        },
+        'migration-plan': {
+          body: 'Kure migration plan [change]: steps, runs twice, verify stage.',
+          title: 'Migration plan'
+        },
+        'test-plan': {
+          body: 'Kure test plan [feature]: cases, one test, first write.',
+          title: 'Test plan'
+        },
+        'risk-register': {
+          body: 'Kure risks [plan] likelihood, impact, early signal.',
+          title: 'Risk register'
+        },
+        'rollback-plan': {
+          body: 'Kure rollback plan [change]: steps back, data preserved, prove rollback.',
+          title: 'Rollback plan'
+        },
+        'debug-repro': {
+          body: 'Yidun kanyen nji nji [bug] kani kanda kani, kanda kani kanda. Adu kanda kanda kanda kanda.',
+          title: 'Yidun kanyen nji'
+        },
+        'read-stacktrace': {
+          body: 'Yidun stack trace nji, kanda kanda kanda, kanda kanda kanda.',
+          title: 'Yidun stack trace nji'
+        },
+        'flaky-test': {
+          body: 'Yidun kanda [test] kani: kanda kanda kanda? Yidun kanda, kanda kanda.',
+          title: 'Yidun kanda test'
+        },
+        'env-diff': {
+          body: 'Yidun kanda [thing] kani kanda kanda: versions, paths, env vars, permissions.',
+          title: 'Yidun kanda environments'
+        },
+        'recover-state': {
+          body: 'Kanda nji: [symptom]. Yidun kanda, kanda, kanda kanda.',
+          title: 'Yidun kanda state'
+        }
+      }
     }
   },
   shell: {

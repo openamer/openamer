@@ -1219,7 +1219,297 @@ export const ln = defineLocale({
     folder: 'Dosiye…',
     images: 'Bifoto…',
     pasteImage: 'Kobaka foto',
-    url: 'URL…'
+    url: 'URL…',
+    promptLab: {
+      title: 'Labo ya ba prompt',
+      description: 'Luká, talá na ba sujet, to bumbá ba prompt na yo moko.',
+      searchPlaceholder: 'Zwá ba prompt',
+      saved: 'Ba prompt oyo ebumbami',
+      savedEmpty: 'Ba prompt oyo ebumbami ezali naino te',
+      topicsTitle: 'Ba sujet',
+      showLess: 'Lakisa moke',
+      showMore: 'Lakisa mingi',
+      filterAll: 'Nyonso',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Ya ngai',
+      empty: 'Prompt moko ekokani te',
+      emptyHint: 'Poná sujet mosusu to longolá boluki.',
+      newPrompt: 'Prompt ya sika',
+      newPromptTitle: 'Nkombo',
+      newPromptBody: 'Makomi ya prompt na [bisika ya kotya]',
+      savePrompt: 'Bumbá prompt',
+      cancelPrompt: 'Tika',
+      bookmark: 'Tyá prompt na bookmark',
+      unsavePrompt: 'Longolá bookmark',
+      removePrompt: 'Longolá prompt',
+      suggestedByCore: 'Ekanisami na OpenAmer',
+      createdByYou: 'Esalemi na yo',
+      insertHint: 'na prompt moko ekotisa yango na esika ya kokoma',
+      topics: {
+        analyze: 'Talá ntina',
+        ask: 'Banga',
+        assist: 'Assister',
+        followUp: 'Suivi',
+        code: 'Kode',
+        create: 'Kréer',
+        edit: 'Edite',
+        learn: 'Yekola',
+        optimize: 'Optimise',
+        personalize: 'Personnalise',
+        prepare: 'Préparer',
+        troubleshoot: 'Yakala mboka'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: "Compare l'analyse assistée par IA avec l'analyse manuelle pour [purpose] : forces, angles morts, et quelle méthode gagne dans quel cas.",
+          title: "Compare l'IA avec l'analyse manuelle"
+        },
+        'compare-options': {
+          body: 'Liste les avantages et inconvénients de [Option A] et [Option B] pour [project] selon les mêmes critères, puis recommande-en un avec la raison.',
+          title: 'Pèse les options A et B'
+        },
+        'compare-history': {
+          body: 'Compare les résultats de [projects or approaches] sur [time range] et tire les leçons qui restent valables.',
+          title: 'Compare les performances passées'
+        },
+        'summarize-differences': {
+          body: 'Résume les différences clés entre [tool 1] et [tool 2] pour [use case] dans un tableau : capacité, coût, effort, risque.',
+          title: 'Résume les différences entre outils'
+        },
+        'root-cause': {
+          body: "Analyse [symptom] et sépare la cause racine de l'effet secondaire. Pour chaque hypothèse, nomme le test qui la réfuterait.",
+          title: 'Sépare la cause du symptôme'
+        },
+        'measure-claim': {
+          body: 'Mon affirmation est [claim]. Définis la mesure exacte qui la prouverait ou la réfuterait, puis exécute-la et rapporte le chiffre.',
+          title: 'Transforme une affirmation en mesure'
+        },
+        'clarify-scope': {
+          body: "Avant d'implémenter [task], pose-moi les cinq questions dont les réponses changeraient le plus la conception.",
+          title: 'Clarifie avant de construire'
+        },
+        'challenge-assumptions': {
+          body: 'Lis moti nsima oyo plani oyo eza ntina [area]. Marke ezoneshemwanga nini ezomakombanga na nini ezopredikani.',
+          title: 'Eza nsima zokutoma'
+        },
+        'whats-missing': {
+          body: 'Nini ekotombwanga hapa kuti [goal] ekokisama? Bolanga bopoto bolimbwisi, mikano, dokumanti na kosalamu mosusu p separat.',
+          title: 'Nini ekotombwanga hatoya'
+        },
+        'decision-record': {
+          body: 'Scriba lisambu lisoke lya [decision]: mokandamo, mwaoptions oyo tshilambwanga, choice, matatso, na nini ekokoka.',
+          title: 'Scriba lisambu lya decision'
+        },
+        'second-opinion': {
+          body: 'Sala mpande wa skeptiki ya [plan or code]. Esika nokobeta ekobuka konyoka, mokandamo nini ekozala mokoke?',
+          title: 'Pota opinion ya yaoyo'
+        },
+        'plan-my-day': {
+          body: 'Panga mosala mosusu oyo mokoteya na impact, mpe bolanga misatu oyo nene asili ezoba ezomakombanga na mokandamo ya nionso.',
+          title: 'Planifia mokolo wami'
+        },
+        'summarize-thread': {
+          body: 'Fungula mok conversation oyo: decisions oyo ekosala, mitoto ezotombwanga, na nini ekosala sima. Yei ka moto 150.',
+          title: 'Fungula thread oyo'
+        },
+        'draft-reply': {
+          body: 'Yanda lisusu lya [message] na lolokisi lami: mokoke, ya solo, sans remplissage. Bolanga ekotombwanga koko oyo nene esenga na bango.',
+          title: 'Yanda lisusu'
+        },
+        checklist: {
+          body: 'Hika [goal] na checklist ya molandela, na verification step ya moto nionso, balingi te ekosokoma te asila sans evidence.',
+          title: 'Hika oyo na checklist'
+        },
+        'meeting-notes': {
+          body: 'Hika b-notes oyo na action items na owner na pasi oyo elanda, mpe lisusu nini ekotombwanga hatoya.',
+          title: 'Notes na actions'
+        },
+        'resume-work': {
+          body: 'Soma ezwiko ya sika ya projeti oyo mpe yelela nini exactly esimbi twatoma, nini ekomakombanga, na pasi oyo elanda.',
+          title: 'Kamelola esimbi twatoma'
+        },
+        'find-open-todos': {
+          body: 'Samba projeti oyo na TODO, FIXME na code paths oyo ekotanga, mpe ranke by risk if left alone.',
+          title: 'Samba nsima ezotombwanga'
+        },
+        'recap-session': {
+          body: 'Fungula session ya malembe na [topic]: nini ekotambula na disque, nini ekotambula kaka, na nini esengeli proof.',
+          title: 'Fungula session ya malembe'
+        },
+        'catch-up-changes': {
+          body: 'Yelela nini ekotambula na repo oyo kutoma [date or commit] mpe separate behaviour changes na refactors na formatting.',
+          title: 'Yeba esimbi'
+        },
+        'restore-context': {
+          body: 'Zongisa ntungu ya [task] na repo na bambale: eloko oyo ekosala, ndenge ya koyeba tester, na esika oyo ebeba mosala.',
+          title: 'Zongisa ntungu yangi'
+        },
+        'code-review': {
+          body: 'Tala mbongolo oyo ezali sikoyo: regressions, cas particuliers oyo babimisi, na tester oyo elimisi. Bana malingo oyo omoni, na file na ligne.',
+          title: 'Tala code'
+        },
+        'implementation-plan': {
+          body: 'Sala plan ya implémentation oyo mokuse oyo uchangi code: fichiers, ordre ya matombi, risques, na ndenge nini esika ya kosala.',
+          title: 'Plan ya implémentation'
+        },
+        'explain-this': {
+          body: "Explain ndenge oyo ekosala mpe tambisa na fichiers important: point d'entrée, flux ya données, na partie oyo ezali pas évidente.",
+          title: 'Explain code oyo'
+        },
+        'write-tests': {
+          body: 'Sala tester oyo mbongolo oyo ezali sikoyo elimisi, na oyo moko oyo ekobwa avant le correctif. Sala mpe show résultat.',
+          title: 'Sala tester oyo elimisi'
+        },
+        'find-bug': {
+          body: 'Yeba ndenge [symptom] ekokisala. Sala hypothèse moko sima, kakwisa na mesure, mpe sika ndio kosala code.',
+          title: 'Yeba bug'
+        },
+        'tighten-diff': {
+          body: 'Manga mbongolo oyo ezali sikoyo na diff oyo moke oyo ekosala problème. List eloko oyo okotambwisa nayo mpe ndenge.',
+          title: 'Bamba diff moke'
+        },
+        'scaffold-feature': {
+          body: "Sala [feature] ende to ende: modèle ya données, point d'entrée, tester na docs. Mention chaque fichier oyo osala.",
+          title: 'Sala feature moko'
+        },
+        'write-readme': {
+          body: 'Sala README ya projet oyo: eloko oyo ekosala, ndenge ya kosala, ndenge ya koyeba nini ekosala, na limites oyo bayebana.',
+          title: 'Sala README'
+        },
+        'api-endpoint': {
+          body: "Yekola endpoint ya [resource]: route, validation, cas d'erreur na tester moko ya kasekas. Suivre patterns oyo ezali.",
+          title: 'Yekola endpoint'
+        },
+        'ui-component': {
+          body: 'Sala [component] na primitives oyo ezali: états ya chargement, ya empty, ya erreur na ya full, mpe accès clavier.',
+          title: 'Sala composant UI moko'
+        },
+        'sample-data': {
+          body: "Sala données d'exemple réalistes ya [entity]: 20 lignes oyo ezali cas particuliers oyo UI esobelaka.",
+          title: "Sala données d'exemple"
+        },
+        'rename-across': {
+          body: 'Renommer [old name] en [new name] partout où il est utilisé, y compris les tests, la documentation et la configuration. Montre la liste avant de modifier.',
+          title: 'Renommer dans tout le code'
+        },
+        'extract-function': {
+          body: 'Extrais [block] dans une fonction nommée avec un test. Garde le comportement identique et explique pourquoi le nom est correct.',
+          title: 'Extraire une fonction'
+        },
+        'migrate-api': {
+          body: 'Migre [call site] vers [new API]. Liste chaque différence de comportement et couvre chacune avec un test.',
+          title: 'Migrer vers la nouvelle API'
+        },
+        'update-deps': {
+          body: "Mets à jour [dependency] vers la version compatible la plus récente, lance les vérifications et rapporte ce qui a cassé avec le diff qui l'a corrigé.",
+          title: 'Mettre à jour les dépendances'
+        },
+        'format-pass': {
+          body: 'Lance le formateur sur [path] dans un commit séparé pour que la prochaine vraie modification reste lisible. Prouve que le diff ne contient que du formatage.',
+          title: 'Passage de formatage uniquement'
+        },
+        'tour-codebase': {
+          body: "Fais-moi une visite guidée de ce code : les cinq fichiers qui l'expliquent le mieux, dans le bon ordre, avec une phrase chacun.",
+          title: 'Faire une visite du code'
+        },
+        'teach-concept': {
+          body: 'Apprends-moi [concept] en partant de ce que je sais déjà sur [related thing], avec un exemple résolu et un piège.',
+          title: 'Apprendre le concept'
+        },
+        'trace-dataflow': {
+          body: "Suis [value] depuis son entrée dans le système jusqu'à son stockage et son affichage. Nomme chaque étape par fichier et par fonction.",
+          title: 'Suivre le flux de données'
+        },
+        'quiz-me': {
+          body: 'Interroge-moi sur [topic] avec cinq questions de difficulté croissante, puis explique celles que je rate.',
+          title: 'Me tester avec un quiz'
+        },
+        'reading-list': {
+          body: "Donne-moi une courte liste de lectures sur [topic] : les sources primaires d'abord, et pour chacune ce qu'elle répond et ce qu'elle ne répond pas.",
+          title: 'Préparer une liste de lectures'
+        },
+        'profile-hotpath': {
+          body: "Profile [path or function] et nomme les trois premiers coûts avec des chiffres. Ne change rien avant d'avoir répété la mesure.",
+          title: 'Profiler le chemin critique'
+        },
+        'reduce-tokens': {
+          body: "Réduis de moitié le coût en tokens de [prompt or request] sans perdre les parties qui changent la réponse. Montre l'avant et l'après.",
+          title: 'Réduire le coût en tokens'
+        },
+        'cache-plan': {
+          body: "Conçois le cache pour [call] : clé, invalidation, risque de péremption et le test qui prouve qu'une lecture périmée est impossible.",
+          title: 'Kaka cache'
+        },
+        'query-tuning': {
+          body: 'Makasi [query] yebi na ngai na tebela ngai na ba. Nzambe na ngai, if the plan does not change, say so and stop.',
+          title: 'Tune the query'
+        },
+        'bundle-size': {
+          body: 'Explain what made [bundle] grow by [size] and remove it without changing behaviour. Prove the size difference.',
+          title: 'Shrink the bundle'
+        },
+        'set-tone': {
+          body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
+          title: 'Set the tone'
+        },
+        'set-format': {
+          body: 'Answer with the result first, then at most three supporting lines. No preamble, no summary at the end.',
+          title: 'Set the answer format'
+        },
+        'define-boundaries': {
+          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
+          title: 'Define do and do not'
+        },
+        'remember-context': {
+          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
+          title: 'Remember this context'
+        },
+        'explain-my-style': {
+          body: 'Read my last messages and describe my working style in five points, then tell me what you should change to fit it.',
+          title: 'Read my style'
+        },
+        'release-checklist': {
+          body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
+          title: 'Release checklist'
+        },
+        'migration-plan': {
+          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
+          title: 'Migration plan'
+        },
+        'test-plan': {
+          body: 'Write the test plan for [feature]: the cases that matter, one test each, and which one you would write first.',
+          title: 'Test plan'
+        },
+        'risk-register': {
+          body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
+          title: 'Risk register'
+        },
+        'rollback-plan': {
+          body: 'Write the rollback plan for [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
+          title: 'Rollback plan'
+        },
+        'debug-repro': {
+          body: 'Salá reproduction moke koleka ya [bug] mpe lakisa ete ezali kokweya. Kobongisa liboso te kino reproduction ekozala ya kokoka.',
+          title: 'Salá reproduction.'
+        },
+        'read-stacktrace': {
+          body: 'Tángá stack trace oyo, pésá nkombo ya frame ya liboso oyo ezali ya biso, mpe loba état ya code ezalaki na yango na tango wana.',
+          title: 'Tángá stack trace.'
+        },
+        'flaky-test': {
+          body: 'Zwa ntina oyo [test] ezali flaky: ezali tango, état oyo bakabolaka to environnement? Pésá preuve, sima bongisá ntina.',
+          title: 'Bongisá test flaky.'
+        },
+        'env-diff': {
+          body: 'Kokánisa environnement oyo [thing] esalaka malamu na oyo ekweyaka: ba version, ba nzela, ba variable ya environnement, ba pemiti.',
+          title: 'Kokánisa ba environnement.'
+        },
+        'recover-state': {
+          body: 'État oyo ebukani: [symptom]. Yeba nini ezali naino malamu, bomba yango, sima bongisá na étape moko ya kokokisa moko moko.',
+          title: 'Zongisá état oyo ebukani.'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Mote',

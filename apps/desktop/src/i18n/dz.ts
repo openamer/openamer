@@ -2468,7 +2468,7 @@ ${mode} གི་སྔོན་སྒྲིག་བཞག་ནི་ལུ་
           title: 'ཀློག་དགོས་པའི་ ཡིག་ཆ་ཐོ་བཟོ།'
         },
         'profile-hotpath': {
-          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
+          body: 'ལམ་ཡང་ན་ལས་འགན་གྱི་དཔྱད་ཞིབ་བྱས་ཏེ་འགྲོ་ཟད་མཐོ་ཤོས་གསུམ་གྱི་མིང་དང་ཨང་གྲངས་བཀོད། ཚད་འཇལ་བསྐྱར་མ་བྱས་པའི་བར་གང་ཡང་མི་བསྒྱུར།',
           title: 'Hot path བལྟ་ལེགས།'
         },
         'reduce-tokens': {

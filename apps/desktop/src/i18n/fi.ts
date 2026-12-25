@@ -2252,6 +2252,296 @@ Jätä tyhjäksi, jos haluat säilyttää ${mode} oletusarvon.`,
         description: 'Käy läpi, miten valittu koodi toimii, ja linkitä keskeisiin tiedostoihin.',
         text: 'Selitä, miten tämä toimii, ja osoita keskeiset tiedostot.'
       }
+    },
+    promptLab: {
+      title: 'Kehotelaboratorio',
+      description: 'Hae, selaa aiheittain tai tallenna omia kehotteitasi.',
+      searchPlaceholder: 'Etsi kehotteita',
+      saved: 'Tallennetut kehotteet',
+      savedEmpty: 'Ei vielä tallennettuja kehotteita',
+      topicsTitle: 'Aiheet',
+      showLess: 'Näytä vähemmän',
+      showMore: 'Näytä lisää',
+      filterAll: 'Kaikki',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Omat',
+      empty: 'Ei vastaavia kehotteita',
+      emptyHint: 'Valitse toinen aihe tai tyhjennä haku.',
+      newPrompt: 'Uusi kehotte',
+      newPromptTitle: 'Otsikko',
+      newPromptBody: 'Kehoteteksti [paikkamerkeillä]',
+      savePrompt: 'Tallenna kehotte',
+      cancelPrompt: 'Peruuta',
+      bookmark: 'Kirjanmerkki',
+      unsavePrompt: 'Poista kirjanmerkki',
+      removePrompt: 'Poista kehotte',
+      suggestedByCore: 'OpenAmerin ehdotukset',
+      createdByYou: 'Omasi',
+      insertHint: 'kehotteessa lisää sen kirjoittimeen',
+      topics: {
+        analyze: 'Analysoi',
+        ask: 'Kysy',
+        assist: 'Avusta',
+        followUp: 'Seuranta',
+        code: 'Koodaa',
+        create: 'Luo',
+        edit: 'Muokkaa',
+        learn: 'Opi',
+        optimize: 'Optimoi',
+        personalize: 'Personoi',
+        prepare: 'Valmistele',
+        troubleshoot: 'Vianmääritys'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Vertaa AI-avusteista analyysia manuaaliseen analyysiin tarkoitukseen [purpose]: vahvuudet, katvealueet ja mikä menetelmä voittaa missäkin tapauksessa.',
+          title: 'Vertaa AI:ta manuaaliseen analyysiin'
+        },
+        'compare-options': {
+          body: 'Listaa [Option A]:n ja [Option B]:n hyödyt ja haitat projektille [project] samoilla kriteereillä ja suosittele sitten yhtä perusteluineen.',
+          title: 'Punnitse vaihtoehtoja A ja B'
+        },
+        'compare-history': {
+          body: 'Vertaa, miten [projects or approaches] suoriutuivat ajanjaksolla [time range], ja poimi opit, jotka pätevät edelleen.',
+          title: 'Vertaa aiempaa suoriutumista'
+        },
+        'summarize-differences': {
+          body: 'Tiivistä [tool 1]:n ja [tool 2]:n keskeiset erot käyttötapaukselle [use case] taulukkoon: kyvykkyys, kustannus, työmäärä, riski.',
+          title: 'Tiivistä työkalujen erot'
+        },
+        'root-cause': {
+          body: 'Analysoi [symptom] ja erota juurisyy sivuilmiöstä. Nimeä jokaiselle hypoteesille tarkistus, joka kumoaisi sen.',
+          title: 'Erota syy oireesta'
+        },
+        'measure-claim': {
+          body: 'Väitteeni on [claim]. Määritä täsmällinen mittaus, joka todistaisi tai kumoaisi sen, suorita se ja raportoi luku.',
+          title: 'Muuta väite mittaukseksi'
+        },
+        'clarify-scope': {
+          body: 'Ennen kuin toteutat [task], kysy minulta viisi kysymystä, joiden vastaukset muuttaisivat suunnittelua eniten.',
+          title: 'Selvennä ennen rakentamista'
+        },
+        'challenge-assumptions': {
+          body: 'Listaa kaikki oletukset, joita tämä suunnitelma tekee aiheesta [alue]. Merkitse, mitkä on vahvistettu ja mitkä ovat arvauksia.',
+          title: 'Paljasta piilevät oletukset'
+        },
+        'whats-missing': {
+          body: 'Mitä tästä puuttuu, jotta [tavoite] olisi valmis? Nimeä puutteet erikseen todisteissa, testeissä, dokumentaatiossa ja virheenkäsittelyssä.',
+          title: 'Mitä vielä puuttuu'
+        },
+        'decision-record': {
+          body: 'Kirjoita lyhyt päätösmerkintä päätöksestä [päätös]: konteksti, harkitut vaihtoehdot, valinta, seuraukset ja mikä sen kumoaisi.',
+          title: 'Kirjoita päätösmerkintä'
+        },
+        'second-opinion': {
+          body: 'Toimi skeptisenä arvioijana kohteelle [suunnitelma tai koodi]. Mihin arvioisit sen hajoavan ensin, ja mikä on halvin suoja sitä vastaan?',
+          title: 'Hanki toinen mielipide'
+        },
+        'plan-my-day': {
+          body: 'Järjestä tämän projektin avoimet työt vaikutuksen mukaan ja valitse kolme asiaa, jotka minun pitäisi tehdä tänään, perusteluineen.',
+          title: 'Suunnittele päiväni'
+        },
+        'summarize-thread': {
+          body: 'Tiivistä tämä keskustelu: tehdyt päätökset, avoimet kysymykset ja mitä seuraavaksi. Pidä alle 150 sanassa.',
+          title: 'Tiivistä tämä ketju'
+        },
+        'draft-reply': {
+          body: 'Laadi vastaus viestiin [viesti] minun tyylilläni: lyhyt, asiallinen, ilman täytettä. Nimeä yksi asia, jonka vielä tarvitsen heiltä.',
+          title: 'Laadi vastaus'
+        },
+        checklist: {
+          body: 'Muunna [tavoite] järjestetyksi tarkistuslistaksi, jossa jokaisella kohdalla on varmistusvaihe, jotta mitään ei voi merkitä valmiiksi ilman todisteita.',
+          title: 'Muunna tämä tarkistuslistaksi'
+        },
+        'meeting-notes': {
+          body: 'Muunna nämä muistiinpanot toimenpiteiksi, joissa on omistaja ja seuraava vaihe, ja listaa sitten vielä avoimet asiat.',
+          title: 'Muistiinpanot toimenpiteiksi'
+        },
+        'resume-work': {
+          body: 'Lue tämän projektin nykytila ja kerro tarkalleen, mihin jäimme, mikä on vahvistettu ja mikä on seuraava yksittäinen askel.',
+          title: 'Jatka siitä, mihin jäimme'
+        },
+        'find-open-todos': {
+          body: 'Etsi tästä projektista TODO-, FIXME- ja puoliksi valmiit koodipolut ja järjestä ne riskin mukaan, jos ne jätetään ennalleen.',
+          title: 'Etsi avoimet päät'
+        },
+        'recap-session': {
+          body: 'Kertaa viime istunto aiheesta [aihe]: mikä muuttui levyllä, mikä oli vain väitetty ja mikä vaatii vielä todisteita.',
+          title: 'Kertaa viime istunto'
+        },
+        'catch-up-changes': {
+          body: 'Näytä, mikä tässä repossa on muuttunut [päivämäärä tai commit] jälkeen, ja erottele toimintamuutokset refaktoroinnista ja muotoilusta.',
+          title: 'Ota kiinni muutoksista'
+        },
+        'restore-context': {
+          body: 'Rakenna kontekstini tehtävälle [task] uudelleen reposta ja muistiinpanoista: mitä se tekee, miten sitä testataan ja missä se yleensä rikkoo.',
+          title: 'Palauta kontekstini'
+        },
+        'code-review': {
+          body: 'Tarkista nykyinen muutos regressioiden, pudonneiden erikoistapauksien ja puuttuvien testien varalta. Raportoi löydöt vakavuusasteen mukaan tiedoston ja rivin kanssa.',
+          title: 'Koodikatselmus'
+        },
+        'implementation-plan': {
+          body: 'Kirjoita lyhyt toteutussuunnitelma ennen koodin muokkaamista: tiedostot, muutosten järjestys, riskit ja miten jokainen vaihe varmennetaan.',
+          title: 'Toteutussuunnitelma'
+        },
+        'explain-this': {
+          body: 'Selitä, miten tämä toimii, ja osoita tärkeät tiedostot: aloituspiste, datavirta ja se vaikeasti ymmärrettävä osa.',
+          title: 'Selitä tämä koodi'
+        },
+        'write-tests': {
+          body: 'Kirjoita tämän muutoksen puuttuvat testit, mukaan lukien yksi, joka epäonnistuu ennen korjausta. Suorita ne ja näytä tuloste.',
+          title: 'Kirjoita puuttuvat testit'
+        },
+        'find-bug': {
+          body: 'Etsi, miksi [symptom] tapahtuu. Muodosta yksi hypoteesi kerrallaan, todista tai kaadu se mittauksella ja muuta koodia vasta sitten.',
+          title: 'Etsi virhe'
+        },
+        'tighten-diff': {
+          body: 'Pienennä tämä muutos pienimmäksi diffiksi, joka ratkaisee ongelman. Luettele, mitä jätät pois ja miksi.',
+          title: 'Pidä diffi pienenä'
+        },
+        'scaffold-feature': {
+          body: 'Rakenna [feature] alusta loppuun: datamalli, aloituspiste, testit ja dokumentaatio. Nimeä jokainen luomasi tiedosto.',
+          title: 'Rakenna ominaisuus'
+        },
+        'write-readme': {
+          body: 'Kirjoita tälle projektille README: mitä se tekee, miten se suoritetaan, miten toimivuus varmennetaan ja mitkä ovat tunnetut rajoitteet.',
+          title: 'Kirjoita README'
+        },
+        'api-endpoint': {
+          body: 'Lisää päätepiste resurssille [resource]: reitti, validointi, virhetapaukset ja testi jokaista tapausta kohti. Noudata olemassa olevia käytänteitä.',
+          title: 'Lisää päätepiste'
+        },
+        'ui-component': {
+          body: 'Rakenna [component] olemassa olevilla peruskomponenteilla: lataus-, tyhjä-, virhe- ja täysi-tilat sekä näppäimistösyöte.',
+          title: 'Rakenna käyttöliittymäkomponentti'
+        },
+        'sample-data': {
+          body: 'Luo realistista esimerkkidataa kohteelle [entity]: 20 riviä, jotka paljastavat käyttöliittymän erikoistapaukset.',
+          title: 'Luo esimerkkidataa'
+        },
+        'rename-across': {
+          body: 'Nimeä [old name] uudelleen [new name] -nimiseksi kaikkialla, missä sitä käytetään, mukaan lukien testit, dokumentaatio ja konfiguraatio. Näytä lista ennen muokkausta.',
+          title: 'Nimeä koko koodipohjassa uudelleen'
+        },
+        'extract-function': {
+          body: 'Nosta [block] omaksi nimetyksi funktioksi ja lisää sille testi. Pidä toiminta ennallaan ja perustele nimi.',
+          title: 'Nosta funktioksi'
+        },
+        'migrate-api': {
+          body: 'Siirrä [call site] käyttämään [new API]. Luettele kaikki toimintaerot ja peitä jokainen testillä.',
+          title: 'Siirrä uuteen API-rajapintaan'
+        },
+        'update-deps': {
+          body: 'Päivitä [dependency] uusimpaan yhteensopivaan versioon, aja tarkistukset ja raportoi, mikä rikkoutui, sekä esitä korjaava diff.',
+          title: 'Päivitä riippuvuudet'
+        },
+        'format-pass': {
+          body: 'Aja formaatti [path] erillisenä committina, jotta seuraava oikea muutos pysyy luettavana. Todista, että diff on pelkkää formaattia.',
+          title: 'Pelkkä formaattiaj'
+        },
+        'tour-codebase': {
+          body: 'Anna minulle lukukierros tähän koodipohjaan: viisi tiedostoa, jotka selittävät suurimman osan siitä, oikeassa järjestyksessä, yksi lause kullekin.',
+          title: 'Lukukierros koodipohjassa'
+        },
+        'teach-concept': {
+          body: 'Opeta minulle [concept] alkaen siitä, mitä jo tiedän [related thing]-aiheesta, yhdellä lasketulla esimerkillä ja yhdellä ansalla.',
+          title: 'Opeta käsite'
+        },
+        'trace-dataflow': {
+          body: 'Jäljitä [value] siitä, missä se tulee järjestelmään, siihen, missä se tallennetaan ja renderöidään. Nimeä jokainen hyppy tiedostolla ja funktiolla.',
+          title: 'Jäljitä datan kulku'
+        },
+        'quiz-me': {
+          body: 'Kysy minulta [topic]-aiheeseen viisi kysymystä, jotka vaikeutuvat, ja selitä sitten ne, jotka jään väliin.',
+          title: 'Kysy minulta'
+        },
+        'reading-list': {
+          body: 'Anna minulle lyhyt lukulista aiheesta [topic]: ensimmäisinä alkuperäiset lähteet, ja kullekin mitä se vastaa ja mitä se ei vastaa.',
+          title: 'Kokoa lukulista'
+        },
+        'profile-hotpath': {
+          body: 'Profiloi [path or function] ja nimeä kolme suurinta kustannusta lukuineen. Älä muuta mitään, ennen kuin mittaus on toistettu.',
+          title: 'Profiloi kuuma polku'
+        },
+        'reduce-tokens': {
+          body: 'Puolita [prompt or request]-tokenkustannus menettämättä niitä osia, jotka vaikuttavat vastaukseen. Näytä ennen ja jälkeen.',
+          title: 'Pienennä tokenkustannusta'
+        },
+        'cache-plan': {
+          body: 'Suunnittele välimuisti [call]-kutsulle: avain, mitätöinti, vanhentumisriski ja testi, joka todistaa, ettei vanhaa lukua voi tapahtua.',
+          title: 'Lisää välimuisti'
+        },
+        'query-tuning': {
+          body: 'Nopeuta [query]-kyselyä ja näytä suunnitelma ennen ja jälkeen. Jos suunnitelma ei muutu, kerro se ja lopeta.',
+          title: 'Optimoi kysely'
+        },
+        'bundle-size': {
+          body: 'Selitä miksi [bundle] kasvoi [size] verran ja poista kasvu muuttamatta toimintaa. Todista kokeroikkuusero.',
+          title: 'Pienennä bundlea'
+        },
+        'set-tone': {
+          body: 'Tästä lähtien vastaa [tone, e.g. blunt and short] -tyylillä. Pidä koodi ja commitit englanniksi.',
+          title: 'Aseta sävy'
+        },
+        'set-format': {
+          body: 'Vastaa ensin tuloksella, sitten enintään kolmella tukevalla rivillä. Ei esipuheita eikä yhteenvetoa lopussa.',
+          title: 'Aseta vastausmuoto'
+        },
+        'define-boundaries': {
+          body: 'Muista nämä säännöt tälle projektille: aina [do this], koskaan [do that]. Sovella niitä kysymättä uudelleen.',
+          title: 'Määritä, mitä tehdä ja mitä ei tehdä'
+        },
+        'remember-context': {
+          body: 'Tallenna tämä pysyvänä kontekstina: [fact]. Käytä sitä tulevissa istunnoissa kysymättä.',
+          title: 'Muista tämä konteksti'
+        },
+        'explain-my-style': {
+          body: 'Lue viimeisimmät viestini ja kuvaile työskentelytyylini viidessä kohdassa, sitten kerro mitä sinun pitäisi muuttaa siihen sopivaksi.',
+          title: 'Lue työskentelytyylini'
+        },
+        'release-checklist': {
+          body: 'Kirjoita julkaisun tarkistuslista versiolle [version]: mitä on varmennettu, mitä julkaistaan, mitä tiedotetaan ja mikä on palautuksen käynnistin.',
+          title: 'Julkaisun tarkistuslista'
+        },
+        'migration-plan': {
+          body: 'Kirjoita siirtymäsuunnitelma muutokselle [change]: vaiheiden järjestys, mitä voidaan suorittaa turvallisesti kahdesti ja miten jokainen vaihe varmennetaan.',
+          title: 'Siirtymäsuunnitelma'
+        },
+        'test-plan': {
+          body: 'Kirjoita testisuunnitelma ominaisuudelle [feature]: olennaiset tapaukset, yksi testi kullekin, ja mikä testi kirjoittaisit ensimmäisenä.',
+          title: 'Testisuunnitelma'
+        },
+        'risk-register': {
+          body: 'Luettele suunnitelman [plan] riskit todennäköisyyden, vaikutuksen ja halvimman varhaisen signaalin perusteella.',
+          title: 'Riskirekisteri'
+        },
+        'rollback-plan': {
+          body: 'Kirjoita palautussuunnitelma muutokselle [change]: tarkat vaiheet takaisin, mitä dataa on säilytettävä ja miten palautuksen toimivuus todistetaan.',
+          title: 'Palautussuunnitelma'
+        },
+        'debug-repro': {
+          body: 'Rakenna [bug]:sta pienin toisto ja näytä sen epäonnistuvan. Älä korjaa ennen kuin toisto on luotettava.',
+          title: 'Rakenna toisto'
+        },
+        'read-stacktrace': {
+          body: 'Lue tämä pinojäljitys, nimeä ensimmäinen kehys, joka kuuluu meille, ja kerro, missä tilassa koodi oli siinä kohdassa.',
+          title: 'Lue pinojäljitys'
+        },
+        'flaky-test': {
+          body: 'Selvitä, miksi [test] on epävakaa: johtuuko se ajoituksesta, jaetusta tilasta vai ympäristöstä? Raportoi todisteet ja korjaa sitten syy.',
+          title: 'Kesytä epävakaa testi'
+        },
+        'env-diff': {
+          body: 'Vertaa ympäristöä, jossa [thing] toimii, siihen, jossa se epäonnistuu: versiot, polut, ympäristömuuttujat, käyttöoikeudet.',
+          title: 'Vertaa ympäristöjä'
+        },
+        'recover-state': {
+          body: 'Tämä tila on rikki: [symptom]. Selvitä, mikä on vielä ehjää, varmuuskopioi se ja korjaa sitten yksi todennettava vaihe kerrallaan.',
+          title: 'Palauta rikkoutunut tila'
+        }
+      }
     }
   },
   statusStack: {

@@ -126,7 +126,7 @@ export const lt = defineLocale({
     installMethodUnsupportedTitle: 'Įdiegimo būdas nepalaikomas',
     updateOpenAmer: 'Atnaujinti OpenAmer',
     updateReadyTitle: 'Atnaujinimas paruoštas',
-    updateReadyMessage: count => `${count} naujas ${count === 1 ? 'pakeitimas' : 'pakeitimai'} prieinamas.`,
+    updateReadyMessage: count => `${count} naujas pakeitimas${count === 1 ? 'pakeitimas' : 'pakeitimai'} prieinamas.`,
     seeWhatsNew: 'Peržiūrėti naujienas',
     errors: {
       elevenLabsNeedsKey: 'ElevenLabs STT reikia ELEVENLABS_API_KEY.',
@@ -509,7 +509,7 @@ export const lt = defineLocale({
         installedTag: 'įdiegta',
         generatedTag: 'Sugeneruota',
         countCapped: (cap, total) => `Rodoma ${cap} iš ${total} — įveskite, kad susiaurintumėte.`,
-        count: n => `${n} ${n === 1 ? 'augintinis' : 'augintiniai'}.`,
+        count: n => `${n} augintinis${n === 1 ? 'augintinis' : 'augintiniai'}.`,
         uninstall: name => `Pašalinti ${name}`,
         delete: name => `Ištrinti ${name}`,
         deleteTitle: name => `Ištrinti ${name}?`,
@@ -559,7 +559,7 @@ export const lt = defineLocale({
       cantReach: 'Nepavyko pasiekti atnaujinimų serverio.',
       tapCheck: 'Bakstelėkite „Tikrinti dabar“, kad ieškotumėte atnaujinimų.',
       updateReady: count =>
-        `Naujas atnaujinimas paruoštas (įskaitant ${count} ${count === 1 ? 'pakeitimas' : 'pakeitimai'}).`,
+        `Naujas atnaujinimas paruoštas (įskaitant ${count} pakeitimą${count === 1 ? 'pakeitimas' : 'pakeitimai'}).`,
       lastChecked: age => `Paskutinį kartą tikrinta ${age}`,
       justNowSuffix: ' · dabar',
       automaticUpdates: 'Automatiniai atnaujinimai',
@@ -790,7 +790,7 @@ export const lt = defineLocale({
       saveServer: 'Išsaugoti serverį',
       test: 'Tikrinti ryšį',
       testing: 'Tikrinama...',
-      testOk: count => `Prisijungta — prieinami ${count} ${count === 1 ? 'įrankis' : 'įrankiai'}`,
+      testOk: count => `Prisijungta — prieinami ${count} įrankiai${count === 1 ? 'įrankis' : 'įrankiai'}`,
       testFailed: 'Nepavyko prisijungti',
       enableServer: name => `Įjungti ${name}`,
       disableServer: name => `Išjungti ${name}`,
@@ -1013,7 +1013,7 @@ export const lt = defineLocale({
       failedSelectCapability: provider => `Nepavyko nustatyti ${provider}`,
       loadingModels: 'Įkeliamas modelių katalogas...',
       modelSectionTitle: 'Modelis',
-      modelCount: count => `${count} ${count === 1 ? 'modelis' : 'modeliai'}`,
+      modelCount: count => `${count} modelis${count === 1 ? 'modelis' : 'modeliai'}`,
       modelInUse: 'Naudojamas',
       modelDefault: 'numatytasis',
       modelInactiveHint: 'Pirmiausia pasirinkite šį vykdymo komponentą, kad pakeistumėte jo modelį.',
@@ -1169,7 +1169,7 @@ export const lt = defineLocale({
         'Ieškokite centre, kad peržiūrėtumėte įdiegiamus įgūdžius iš oficialaus indekso, GitHub ir bendruomenės šaltinių.',
       noResults: 'Centre nerasta atitinkančių įgūdžių.',
       resultCount: (count, ms) =>
-        `${count} ${count === 1 ? 'rezultatas' : 'rezultatai'}${ms !== null ? ` in ${ms}ms` : ''}`,
+        `${count} rezultatai${count === 1 ? 'rezultatas' : 'rezultatai'}${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `Baigėsi laikas: ${sources}`,
       installed: 'Įdiegta',
       install: 'Įdiegti',
@@ -1195,7 +1195,7 @@ export const lt = defineLocale({
       policyAllow: 'Leidžiama įdiegti',
       policyAsk: 'Peržiūrėti prieš įdiegiant',
       policyBlock: 'Įdiegimas užblokuotas pagal politiką',
-      findings: count => `${count} ${count === 1 ? 'radinys' : 'radiniai'}`,
+      findings: count => `${count} radinys${count === 1 ? 'radinys' : 'radiniai'}`,
       noFindings: 'Saugumo problemų nerasta.',
       installStarted: name => `Įdiegiama ${name}...`,
       uninstallStarted: name => `Šalinama ${name}...`,
@@ -2207,7 +2207,7 @@ Palikite tuščią, kad išliktų ${mode} numatytasis.`,
     queuedPaused: count => `${count} Eilėje — pristabdyta`,
     attachmentOnly: 'Kartas tik su priedu',
     emptyTurn: 'Tuščias kartas',
-    attachments: count => `${count} ${count === 1 ? 'priedas' : 'priedai'}`,
+    attachments: count => `${count} priedas${count === 1 ? 'priedas' : 'priedai'}`,
     editingInComposer: 'Redaguojama rašymo lauke',
     editingQueuedInComposer: 'Redaguojamas eilėje esantis kartas rašymo lauke',
     queueEdit: 'Redaguoti',
@@ -2259,6 +2259,296 @@ Palikite tuščią, kad išliktų ${mode} numatytasis.`,
         label: 'Paaiškinkite tai',
         description: 'Paaiškinkite, kaip veikia pasirinktas kodas, ir pateikite nuorodas į pagrindinius failus.',
         text: 'Paaiškinkite, kaip tai veikia, ir nurodykite pagrindinius failus.'
+      }
+    },
+    promptLab: {
+      title: 'Promptų laboratorija',
+      description: 'Ieškokite, naršykite pagal temas arba išsaugokite savo promptus.',
+      searchPlaceholder: 'Rasti promptus',
+      saved: 'Išsaugoti promptai',
+      savedEmpty: 'Kol kas nėra išsaugotų promptų',
+      topicsTitle: 'Temos',
+      showLess: 'Rodyti mažiau',
+      showMore: 'Rodyti daugiau',
+      filterAll: 'Visos',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Mano',
+      empty: 'Nėra atitinkančių promptų',
+      emptyHint: 'Pasirinkite kitą temą arba išvalykite paiešką.',
+      newPrompt: 'Naujas promptas',
+      newPromptTitle: 'Pavadinimas',
+      newPromptBody: 'Prompto tekstas su [vietos žymenomis]',
+      savePrompt: 'Išsaugoti promptą',
+      cancelPrompt: 'Atšaukti',
+      bookmark: 'Įrašyti promptą į adresynę',
+      unsavePrompt: 'Pašalinti iš adresynės',
+      removePrompt: 'Ištrinti promptą',
+      suggestedByCore: 'Siūlė OpenAmer',
+      createdByYou: 'Sukūrėte jūs',
+      insertHint: 'pasirinkus promptą, jis įterpiamas į kūrimo lauką',
+      topics: {
+        analyze: 'Analizuoti',
+        ask: 'Klausti',
+        assist: 'Padėti',
+        followUp: 'Tęsti',
+        code: 'Koduoti',
+        create: 'Kurti',
+        edit: 'Redaguoti',
+        learn: 'Mokytis',
+        optimize: 'Optimizuoti',
+        personalize: 'Personalizuoti',
+        prepare: 'Paruošti',
+        troubleshoot: 'Šalinti triktis'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Palyginkite AI palaikomą analizę su rankine analize, skirtą [purpose]: stiprybės, aklosios zonos ir kuris metodas laimi kuriuo atveju.',
+          title: 'Palyginti AI su rankine analize'
+        },
+        'compare-options': {
+          body: 'Išvardykite [Option A] ir [Option B] privalumus ir trūkumus projektui [project] pagal tuos pačius kriterijus, tada rekomenduokite vieną su priežastimi.',
+          title: 'Pasverti A ir B variantus'
+        },
+        'compare-history': {
+          body: 'Palyginkite, kaip [projects or approaches] pasirodė per [time range], ir išgaukite pamokas, kurios vis dar aktualios.',
+          title: 'Palyginti ankstesnius rezultatus'
+        },
+        'summarize-differences': {
+          body: 'Apibendrinkite pagrindinius [tool 1] ir [tool 2] skirtumus, skirtus [use case], lentelėje: galimybės, kaina, pastangos, rizika.',
+          title: 'Apibendrinti įrankių skirtumus'
+        },
+        'root-cause': {
+          body: 'Išanalizuokite [symptom] ir atskirkite pagrindinę priežastį nuo šalutinio poveikio. Kiekvienai hipotezei nurodykite patikrinimą, kuris ją paneigtų.',
+          title: 'Atskirti priežastį nuo simptomo'
+        },
+        'measure-claim': {
+          body: 'Mano teiginys: [claim]. Apibrėžkite tikslų matavimą, kuris jį įrodytų arba paneigtų, tada atlikite jį ir praneškite skaičių.',
+          title: 'Paversti teiginį matavimu'
+        },
+        'clarify-scope': {
+          body: 'Prieš įgyvendindamas [task], užduok man penkis klausimus, kurių atsakymai labiausiai pakeistų dizainą.',
+          title: 'Išsiaiškinti prieš kuriant'
+        },
+        'challenge-assumptions': {
+          body: 'Išvardykite visas prielaidas, kurias šis planas daro apie [area]. Pažymėkite, kurios yra patikrintos, o kurios – spėjimai.',
+          title: 'Atidenkite paslėptas prielaidas'
+        },
+        'whats-missing': {
+          body: 'Ko trūksta čia, kad [goal] būtų galima laikyti atlikta? Atskira nurodykite trūkstamus įrodymus, testus, dokumentaciją ir klaidų apdorojimą.',
+          title: 'Ko dar trūksta'
+        },
+        'decision-record': {
+          body: 'Parašykite trumpą sprendimo įrašą apie [decision]: kontekstas, svarstyti variantai, pasirinkimas, pasekmės ir kas jį atšauktų.',
+          title: 'Parašykite sprendimo įrašą'
+        },
+        'second-opinion': {
+          body: 'Vykdykite skeptiko vaidmenį, peržiūrėdamas [plan or code]. Kur jis, jūsų manymu, pirmiausia sulūš ir kokia yra pigiausia apsauga nuo to?',
+          title: 'Gaukite antrą nuomonę'
+        },
+        'plan-my-day': {
+          body: 'Surūšiuokite neužbaigtus šio projekto darbus pagal poveikį ir pasirinkite tris dalykus, kuriuos turėčiau atlikti šiandien, su priežastimi kiekvienam.',
+          title: 'Suplanuokite mano dieną'
+        },
+        'summarize-thread': {
+          body: 'Apibendrinkite šį pokalbį: priimti sprendimai, atviri klausimai ir kas bus daroma toliau. Ne ilgiau nei 150 žodžių.',
+          title: 'Apibendrinkite šią giją'
+        },
+        'draft-reply': {
+          body: 'Paruoškite atsakymą į [message] mano balsu: trumpas, faktinis, be nereikalingų žodžių. Nurodykite vieną dalyką, kurio man dar reikia iš jų.',
+          title: 'Paruoškite atsakymą'
+        },
+        checklist: {
+          body: 'Paverstite [goal] į surūšiuotą kontrolinį sąrašą su patikros žingsniu kiekvienam punktui, kad nieko nebūtų galima pažymėti kaip atlikta be įrodymų.',
+          title: 'Paverstite tai į kontrolinį sąrašą'
+        },
+        'meeting-notes': {
+          body: 'Paverstite šias pastabas į veiksmų punktus su atsakingu asmeniu ir kitu žingsniu, tada nurodykite, kas dar nėra nuspręsta.',
+          title: 'Pastabos į veiksmus'
+        },
+        'resume-work': {
+          body: 'Perskaitykite šio projekto dabartinę būklę ir tiksliai pasakykite, kur sustojome, kas yra patikrinta ir koks yra vienas kitas žingsnis.',
+          title: 'Tęskite nuo vietos, kur sustojome'
+        },
+        'find-open-todos': {
+          body: 'Ieškokite šiame projekte TODO, FIXME ir nebaigtų kodų kelių, tada surūšiuokite juos pagal riziką, jei palikti nesutvarkytus.',
+          title: 'Raskite neužbaigtus galus'
+        },
+        'recap-session': {
+          body: 'Apžvelkite paskutinę sesiją apie [topic]: kas pasikeitė diske, kas buvo tik pareiškta ir kas dar reikia įrodyti.',
+          title: 'Apžvelkite paskutinę sesiją'
+        },
+        'catch-up-changes': {
+          body: 'Rodykite, kas pasikeitė šiame repoje nuo [date or commit], ir atskirkite elgsenos pokyčius nuo refaktoringo ir formatavimo.',
+          title: 'Sužinokite apie pokyčius'
+        },
+        'restore-context': {
+          body: 'Iš naujo sukurkite savo kontekstą [task] iš saugyklos ir pastabų: ką jis daro, kaip testuojamas ir kur dažniausiai klaidinga.',
+          title: 'Atkurti savo kontekstą'
+        },
+        'code-review': {
+          body: 'Peržiūrėkite dabartinį pakeitimą dėl regresijų, praleistų kraštinių atvejų ir trūkstamų testų. Praneškite rezultatus pagal rimtumą, su failu ir eilute.',
+          title: 'Kodo peržiūra'
+        },
+        'implementation-plan': {
+          body: 'Parašykite trumpą įgyvendinimo planą prieš keisdami kodą: failai, pakeitimų tvarka, rizikos ir kaip kiekvienas žingsnis patikrintas.',
+          title: 'Įgyvendinimo planas'
+        },
+        'explain-this': {
+          body: 'Paaiškinkite, kaip tai veikia, ir nurodykite pagrindinius failus: įėjimo tašką, duomenų srautą ir neaiškų dalį.',
+          title: 'Paaiškinkite šį kodą'
+        },
+        'write-tests': {
+          body: 'Parašykite trūkstamus testus, įskaitant vieną, kuris nepraeina prieš pataisymą. Paleiskite juos ir parodykite rezultatą.',
+          title: 'Parašykite trūkstamus testus'
+        },
+        'find-bug': {
+          body: 'Sužinokite, kodėl [symptom] įvyksta. Kiekvieną kartą suformuokite vieną hipotezę, patvirtinkite arba atmokite ją matavimu, ir tik tuomet keiskite kodą.',
+          title: 'Raskite klaidą'
+        },
+        'tighten-diff': {
+          body: 'Sumažinkite šį pakeitimą iki mažiausio diff, kuris išsprendžia problemą. Išvardinkite, ką paliktumėte ir kodėl.',
+          title: 'Laikyti diff mažą'
+        },
+        'scaffold-feature': {
+          body: 'Sukurkite [feature] nuo pradžios iki pabaigos: duomenų modelį, įėjimo tašką, testus ir dokumentus. Pavadinkite kiekvieną sukurtą failą.',
+          title: 'Sukurkite funkciją'
+        },
+        'write-readme': {
+          body: 'Parašykite README šiam projektui: ką jis daro, kaip jį paleisti, kaip patikrinti, kad veikia, ir žinomos ribos.',
+          title: 'Parašykite README'
+        },
+        'api-endpoint': {
+          body: 'Pridėkite galutinį tašką [resource]: maršrutą, patikrinimą, klaidų atvejus ir po vieną testą kiekvienam atvejui. Sekite esamus modelius.',
+          title: 'Pridėkite galutinį tašką'
+        },
+        'ui-component': {
+          body: 'Sukurkite [component] naudojant esamus primityvus: būsenas įkėlimui, tuščiui, klaidai ir pilnam, taip pat klaviatūros prieigą.',
+          title: 'Sukurkite UI komponentą'
+        },
+        'sample-data': {
+          body: 'Generuokite realistiškus pavyzdinius duomenis [entity]: 20 eilučių, kurios atskleidžia kraštinius atvejus, kuriuos UI turi išgyventi.',
+          title: 'Generuokite pavyzdinius duomenis'
+        },
+        'rename-across': {
+          body: 'Pervadink [old name] į [new name] visur, kur jis naudojamas, įskaitant testus, dokumentaciją ir konfigūraciją. Parodyk sąrašą prieš redaguojant.',
+          title: 'Pervadink visoje kodo bazėje'
+        },
+        'extract-function': {
+          body: 'Iškelk [block] į pavadintą funkciją su testu. Elgesys lieka tas pats, paaiškink, kodėl toks pavadinimas tinkamas.',
+          title: 'Iškelk funkciją'
+        },
+        'migrate-api': {
+          body: 'Perkelk [call site] į [new API]. Išvardyk visus elgesio skirtumus ir kiekvieną padengk testu.',
+          title: 'Perkelk į naują API'
+        },
+        'update-deps': {
+          body: "Atnaujink [dependency] į naujausią suderinamą versiją, paleisk patikras ir pranešk, kas sugedo, su diff'u, kuris tai ištaisė.",
+          title: 'Atnaujink priklausomybes'
+        },
+        'format-pass': {
+          body: "Paleisk formatavimą [path] kaip atskirą commit'ą, kad kitas realus pakeitimas būtų įskaitomas. Įrodyk, kad diff'as tik formatavimas.",
+          title: 'Tik formatavimo praėjimas'
+        },
+        'tour-codebase': {
+          body: 'Padaryk man šioje kodo bazėje skaitymo turą: penki failai, kurie paaiškina daugiausiai, tinkama tvarka, po vieną sakinį kiekvienam.',
+          title: 'Tūras po kodo bazę'
+        },
+        'teach-concept': {
+          body: 'Išmokyk mane [concept], pradedant nuo to, ką jau žinau apie [related thing], su vienu išspręstu pavyzdžiu ir viena spąsa.',
+          title: 'Išmokyk mane koncepto'
+        },
+        'trace-dataflow': {
+          body: 'Atsekti [value] nuo to, kur jis įeinama į sistemą, iki to, kur saugomas ir atvaizduojamas. Pavadink kiekvieną žingsnį pagal failą ir funkciją.',
+          title: 'Atsekti duomenų srautą'
+        },
+        'quiz-me': {
+          body: 'Paklausk manęs penkiais klausimais apie [topic], sunkėjančiais, tada paaiškink tuos, kuriuos praleisiu.',
+          title: 'Paklausk manęs'
+        },
+        'reading-list': {
+          body: 'Duok man trumpą skaitymo sąrašą apie [topic]: pirmiausia pirminiai šaltiniai, kiekvienam pasakyk, į ką atsako ir ko neatsako.',
+          title: 'Kurk skaitymo sąrašą'
+        },
+        'profile-hotpath': {
+          body: 'Profiluok [path or function] ir pavadink tris didžiausias kainas su skaičiais. Niekada nekeisk, kol matavimas nebus pakartotas.',
+          title: 'Profiluok karštąjį kelią'
+        },
+        'reduce-tokens': {
+          body: 'Sumažink [prompt arba užklausos] žetonų kainą perpusę, neprarandant dalių, kurios keičia atsakymą. Parodyk prieš ir po.',
+          title: 'Sumažink žetonų kainą'
+        },
+        'cache-plan': {
+          body: 'Suprojektuok [call] talpinimą: raktas, atšaukimas, senumo rizika ir testas, įrodantis, kad senas įskaitimas negali įvykti.',
+          title: 'Pridėti talpyklą'
+        },
+        'query-tuning': {
+          body: 'Padaryti [query] greitesnį ir rodyti planą prieš ir po. Jei planas nepasikeičia, pasakyk tai ir sustok.',
+          title: 'Optimizuoti užklausą'
+        },
+        'bundle-size': {
+          body: 'Paaiškinti, kas vertė [bundle] augti [size] ir pašalinti tai nepakeičiant veikimo. Įrodyti dydžio skirtumą.',
+          title: 'Sumažinti paketą'
+        },
+        'set-tone': {
+          body: "Nuo dabar atsakyti [tone, e.g. blunt and short]. Laikyti kodą ir commit'ų žinutes anglų kalba.",
+          title: 'Nustatyti toną'
+        },
+        'set-format': {
+          body: 'Pradėti nuo rezultato, tada ne daugiau kaip trys palaikymo eilutės. Be įvadinių, be santraukos pabaigoje.',
+          title: 'Nustatyti atsakymo formatą'
+        },
+        'define-boundaries': {
+          body: 'Prisiminti šias taisykles šiam projektui: visada [do this], niekada [do that]. Taikyti joms neprašant dar kartą.',
+          title: 'Apibrėžti, ką daryti ir ko nedaryti'
+        },
+        'remember-context': {
+          body: 'Išsaugoti tai kaip ilgalaikį kontekstą: [fact]. Naudoti ateities sesijose neprašant.',
+          title: 'Prisiminti šį kontekstą'
+        },
+        'explain-my-style': {
+          body: 'Perskaityti mano paskutines žinutes ir aprašyti mano darbo stilių penkiais punktais, tada pasakyti, ką turėtumėte pakeisti, kad atitiktų mano stilių.',
+          title: 'Perskaityti mano stilių'
+        },
+        'release-checklist': {
+          body: 'Parašyti išleidimo kontrolinį sąrašą [version]: kas patikrinta, kas leidžiama, kas skelbiama ir kas yra atšaukimo priežastis.',
+          title: 'Išleidimo kontrolinis sąrašas'
+        },
+        'migration-plan': {
+          body: 'Parašyti migracijos planą [change]: veiksmų eilė, kas gali saugiai veikti du kartus ir kaip patikrinti kiekvieną etapą.',
+          title: 'Migracijos planas'
+        },
+        'test-plan': {
+          body: 'Parašyti testų planą [feature]: svarbiausi atvejai, po vieną testą kiekvienam ir kurį parašytumėte pirmiausia.',
+          title: 'Testų planas'
+        },
+        'risk-register': {
+          body: 'Išvardinti [plan] rizikas: tikimybė, poveikis ir pigiausias ankstyvas signalas kiekvienai.',
+          title: 'Rizikų registras'
+        },
+        'rollback-plan': {
+          body: 'Parašyti atšaukimo planą [change]: tikslūs atgaliniai veiksmai, kokie duomenys turi būti išsaugoti ir kaip įrodyti, kad atšaukimas pavyko.',
+          title: 'Atšaukimo planas'
+        },
+        'debug-repro': {
+          body: 'Sukurk mažiausią [bug] reprodukciją ir parodyk, kad ji nepavyksta. Netaisyk, kol reprodukcija nebus patikima.',
+          title: 'Sukurk reprodukciją'
+        },
+        'read-stacktrace': {
+          body: 'Perskaityk šią steko išklotinę, įvardyk pirmą mums priklausantį kadrą ir pasakyk, kokia buvo kodo būsena tuo metu.',
+          title: 'Perskaityk steko išklotinę'
+        },
+        'flaky-test': {
+          body: 'Išsiaiškink, kodėl [test] nestabilus: ar tai laiko, bendros būsenos, ar aplinkos problema? Pateik įrodymus, tada ištaisyk priežastį.',
+          title: 'Sutramdyk nestabilų testą'
+        },
+        'env-diff': {
+          body: 'Palygink aplinką, kurioje [thing] veikia, su ta, kurioje nepavyksta: versijos, keliai, aplinkos kintamieji, leidimai.',
+          title: 'Palygink aplinkas'
+        },
+        'recover-state': {
+          body: 'Ši būsena sugedusi: [symptom]. Nustatyk, kas dar nepažeista, padaryk atsarginę kopiją, tada taisyk po vieną patikrinamą žingsnį.',
+          title: 'Atkurk sugedusią būseną'
+        }
       }
     }
   },
@@ -2348,7 +2638,7 @@ Palikite tuščią, kad išliktų ${mode} numatytasis.`,
     availableBodyNoChangelog: 'Nauja versija paruošta. Releiso aprašymai šio įdiegimo tipui nepasiekiami.',
     updateNow: 'Atnaujinti dabar',
     maybeLater: 'Galbūt vėliau',
-    moreChanges: count => `+ įskaitant dar ${count} ${count === 1 ? 'pakeitimas' : 'pakeitimai'}.`,
+    moreChanges: count => `+ įskaitant dar ${count} pakeitimą${count === 1 ? 'pakeitimas' : 'pakeitimai'}.`,
     manualTitle: 'Atnaujinti per terminalą',
     manualBody: 'Įdiegėte OpenAmer per komandinę eilutę, todėl atnaujinimai vyksta ten. Įklijuokite šį į terminalą:',
     manualPickedUp: 'OpenAmer naudos naują versiją, kai kitą kartą jį paleisite.',
@@ -2446,7 +2736,7 @@ Palikite tuščią, kad išliktų ${mode} numatytasis.`,
     error: 'Klaida',
     hideOutput: 'Slėpti diegimo išvestį',
     showOutput: 'Rodyti diegimo išvestį',
-    lines: count => `${count} ${count === 1 ? 'eilutė' : 'eilutės'}`,
+    lines: count => `${count} eilutė${count === 1 ? 'eilutė' : 'eilutės'}`,
     noOutput: 'Išvesties dar nėra.',
     cancelling: 'Atšaukiama...',
     cancelInstall: 'Atšaukti diegimą',

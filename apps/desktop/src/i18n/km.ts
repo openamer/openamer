@@ -2375,156 +2375,156 @@ Leave blank to keep the ${mode} default.`,
           title: 'ពន្យល់កូដនេះ'
         },
         'write-tests': {
-          body: 'Write the tests this change is missing, including one that fails before the fix. Run them and show the output.',
-          title: 'Write the missing tests'
+          body: 'សរសេរ\u200B ការធ្វើតេស្តដែលខ្វះ, រួមមានមួយដែលបរាជ័យមុនជួសជុល។ រត់ហើយបង្ហាញលទ្ធផល។',
+          title: 'សរសេរ\u200B ការធ្វើតេស្តខ្វះ'
         },
         'find-bug': {
-          body: 'Find why [symptom] happens. Form one hypothesis at a time, prove or kill it with a measurement, and only then change code.',
-          title: 'Find the bug'
+          body: 'ស្វែងរកហេតុផលនៃ [symptom]។ បង្កើតសំណើមួយៗ, បញ្ជាក់ឬបដិសេធដោយវាស់, បន្ទាប់មកប្តូរកូដ។',
+          title: 'ស្វែងរកកំហុស'
         },
         'tighten-diff': {
-          body: 'Reduce this change to the smallest diff that solves the problem. List what you would leave out and why.',
-          title: 'Keep the diff small'
+          body: 'កាត់បន្ថយការផ្លាស់ប្តូរនេះទៅកំណែតូចបំផុតដែលដោះស្រាយបញ្ហា។ បញ្ជីអ្វីដែលអ្នកនឹងលុប និងហេតុផល។',
+          title: 'រក្សាកំណែតូច'
         },
         'scaffold-feature': {
-          body: 'Scaffold [feature] end to end: data model, entry point, tests and docs. Name every file you create.',
-          title: 'Scaffold a feature'
+          body: 'រៀបចំ [feature] ពីចុងដល់ចុង: ម៉ូដែលទិន្នន័យ, ចំណុចចូល, តេស្ត និងឯកសារ។ ឈ្មោះឯកសារ\u200Bទាំងអស់ដែលអ្នកបង្កើត។',
+          title: 'រៀបចំមុខងារ'
         },
         'write-readme': {
-          body: 'Write a README for this project: what it does, how to run it, how to verify it works, and the known limits.',
-          title: 'Write the README'
+          body: 'សរសេរ README សម្រាប់គម្រោងនេះ: អ្វីដែលវាធ្វើ, របៀបដំណើរការ, របៀបបញ្ជាក់ថាអាចដំណើរការ, និងកំណត់ដែនដែលបានដឹង។',
+          title: 'សរសេរ README'
         },
         'api-endpoint': {
-          body: 'Add an endpoint for [resource]: route, validation, error cases and a test per case. Follow the existing patterns.',
-          title: 'Add an endpoint'
+          body: 'បន្ថែមចំណុចចុងសម្រាប់ [resource]: ផ្លូវ, ការត្រួតពិនិត្យ, ករណីកំហុស និងតេស្តមួយសម្រាប់ករណី។ តាមរយៈលំនាំដែលមាន។',
+          title: 'បន្ថែមចំណុចចុង'
         },
         'ui-component': {
-          body: 'Build [component] with the existing primitives: states for loading, empty, error and full, plus keyboard access.',
-          title: 'Build a UI component'
+          body: 'សាងសង់ [component] ជាមួយឧបករណ៍មានស្រាប់: ស្ថានភាពសម្រាប់ផ្ទុក, ទទេ, កំហុស និងពេញ, បន្ថែមការចូលប្រើក្តារចុច។',
+          title: 'សាងសង់មុខងារ UI'
         },
         'sample-data': {
-          body: 'Generate realistic sample data for [entity]: 20 rows that expose the edge cases the UI must survive.',
-          title: 'Generate sample data'
+          body: 'បង្កើតទិន្នន័យគំរូពិតប្រាកដសម្រាប់ [entity]: 20 ជួរដែលបង្ហាញករណីកម្រិតដែល UI ត្រូវតែរស់រាន។',
+          title: 'បង្កើតទិន្នន័យគំរូ'
         },
         'rename-across': {
-          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
-          title: 'Rename across the codebase'
+          body: 'ប្តូរឈ្មោះ [old name] ទៅ [new name] នៅគ្រប់ទីកន្លែងដែលប្រើ, រួមមានតេស្ត,ឯកសារ និងកំណត់ត្រា។ បង្ហាញបញ្ជីមុនកែប្រែ។',
+          title: 'ប្តូរឈ្មោះទូទាំងកូដ'
         },
         'extract-function': {
           body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
-          title: 'Extract a function'
+          title: 'ដកមុខងារ'
         },
         'migrate-api': {
-          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
-          title: 'Migrate to the new API'
+          body: 'ផ្លាស់ទី [call site] ទៅ [new API]។ បញ្ជីភាពខុសគ្នា និងគ្រប់គ្រងមួយៗជាមួយតេស្ត។',
+          title: 'ផ្លាស់ទីទៅ API ថ្មី'
         },
         'update-deps': {
-          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
-          title: 'Update dependencies'
+          body: 'ធ្វើបច្ចុប្បន្នភាព [dependency] ទៅកំណែថ្មីបំផុតដែលអាចប្រើបាន, រត់ការត្រួតពិនិត្យ, ហើយរាយការណ៍អ្វីដែលខូចជាមួយ diff ដែលជួសជុល។',
+          title: 'ធ្វើបច្ចុប្បន្នភាពអាស្រ័យ'
         },
         'format-pass': {
-          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
-          title: 'Formatter-only pass'
+          body: 'ដំណើរការ formatter នៅលើ [path] ជា commit ដាច់ដោយឡែក ដើម្បីឱ្យការផ្លាស់ប្តូរពិតប្រាកដបន្ទាប់អាចអានបាន។ បញ្ជាក់ថា diff គឺជាការកំណត់ទម្រង់តែប៉ុណ្ណោះ។',
+          title: 'ការត្រួតពិនិត្យតែ formatter'
         },
         'tour-codebase': {
-          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
-          title: 'Tour the codebase'
+          body: 'នាំខ្ញុំដើរមើល codebase នេះ៖ ឯកសារចំនួនប្រាំដែលពន្យល់ពីវាបានច្រើនបំផុត តាមលំដាប់លំដោយត្រឹមត្រូវ ដោយមានមួយប្រយោគសម្រាប់ឯកសារនីមួយៗ។',
+          title: 'ដើរមើល codebase'
         },
         'teach-concept': {
-          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
-          title: 'Teach me the concept'
+          body: 'បង្រៀនខ្ញុំអំពី [concept] ដោយចាប់ផ្តើមពីអ្វីដែលខ្ញុំបានដឹងរួចហើយអំពី [related thing] ជាមួយនឹងឧទាហរណ៍អនុវត្តមួយ និងចំណុចគួរប្រយ័ត្នមួយ។',
+          title: 'បង្រៀនខ្ញុំអំពី concept'
         },
         'trace-dataflow': {
-          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
-          title: 'Trace the data flow'
+          body: 'តាមដាន [value] ចាប់ពីកន្លែងដែលវាចូលក្នុងប្រព័ន្ធ រហូតដល់កន្លែងដែលវាត្រូវបានរក្សាទុក និងបង្ហាញ។ ដាក់ឈ្មោះជំហាននីមួយៗតាមឯកសារ និង function។',
+          title: 'តាមដានលំហូរទិន្នន័យ'
         },
         'quiz-me': {
-          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
-          title: 'Quiz me'
+          body: 'សាកសួរខ្ញុំអំពី [topic] ជាមួយនឹងសំណួរចំនួនប្រាំដែលកាន់តែពិបាក រួចពន្យល់សំណួរដែលខ្ញុំឆ្លើយខុស។',
+          title: 'សាកសួរខ្ញុំ'
         },
         'reading-list': {
-          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
-          title: 'Curate a reading list'
+          body: 'ផ្តល់បញ្ជីអានខ្លីៗអំពី [topic]៖ ប្រភពចម្បងជាមុន សម្រាប់នីមួយៗបញ្ជាក់ពីអ្វីដែលវាឆ្លើយ និងអ្វីដែលវាមិនបានឆ្លើយ។',
+          title: 'រៀបចំបញ្ជីអាន'
         },
         'profile-hotpath': {
-          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
-          title: 'Profile the hot path'
+          body: 'វិភាគ Profile [path or function] និងដាក់ឈ្មោះចំណាយខ្ពស់បំផុតបីជាមួយនឹងលេខ។ កុំផ្លាស់ប្តូរអ្វីទាំងអស់ រហូតដល់ការវាស់វែងត្រូវបានធ្វើឡើងម្តងទៀត។',
+          title: 'វិភាគ hot path'
         },
         'reduce-tokens': {
-          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
-          title: 'Reduce token cost'
+          body: 'កាត់បន្ថយថ្លៃ token នៃ [prompt or request] ឱ្យនៅពាក់កណ្តាល ដោយមិនបាត់បង់ផ្នែកដែលផ្លាស់ប្តូរចម្លើយ។ បង្ហាញលទ្ធផលមុន និងក្រោយ។',
+          title: 'កាត់បន្ថយថ្លៃ token'
         },
         'cache-plan': {
-          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
-          title: 'Add a cache'
+          body: 'រចនា cache សម្រាប់ [call]៖ key, ការលុបចោល (invalidation),ហានិភ័យនៃទិន្នន័យហួសកំណត់ (staleness) និងការធ្វើតេស្តដែលបញ្ជាក់ថាការអានទិន្នន័យហួសកំណត់មិនអាចកើតឡើង។',
+          title: 'បន្ថែម cache'
         },
         'query-tuning': {
-          body: 'Make [query] faster and show the plan before and after. If the plan does not change, say so and stop.',
-          title: 'Tune the query'
+          body: 'ធ្វើឱ្យ [query] លឿនជាងមុន និងបង្ហាញគម្រោង (plan) មុន និងក្រោយ។ ប្រសិនបើគម្រោងមិនផ្លាស់ប្តូរ សូមប្រាប់ និងបញ្ឈប់។',
+          title: 'កែសម្រួល query'
         },
         'bundle-size': {
-          body: 'Explain what made [bundle] grow by [size] and remove it without changing behaviour. Prove the size difference.',
-          title: 'Shrink the bundle'
+          body: 'ពន្យល់ពីអ្វីដែលធ្វើឱ្យ [bundle] កើនឡើង [size] និងលុបវាចេញដោយមិនផ្លាស់ប្តូរឥរិយាបថ។ បញ្ជាក់ពីភាពខុសគ្នានៃទំហំ។',
+          title: 'បង្រួម bundle'
         },
         'set-tone': {
-          body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
-          title: 'Set the tone'
+          body: 'ចាប់ពីពេលនេះតទៅ សូមឆ្លើយក្នុង [tone, e.g. blunt and short]។ រក្សាកូដ និង commit ជាភាសាអង់គ្លេស។',
+          title: 'កំណត់សម្លេងនៃការឆ្លើយ'
         },
         'set-format': {
-          body: 'Answer with the result first, then at most three supporting lines. No preamble, no summary at the end.',
-          title: 'Set the answer format'
+          body: 'ឆ្លើយដោយលទ្ធផលមុនគេ រួចបន្ទាប់មកមានបន្ទាត់គាំទ្រយ៉ាងច្រើនបំផុតបី។ មិនបាច់មានសេចក្តីផ្តើម និងមិនបាច់មានសេចក្តីសង្ខេបនៅខាងចុង។',
+          title: 'កំណត់ទ្រង់ទ្រាយចម្លើយ'
         },
         'define-boundaries': {
-          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
-          title: 'Define do and do not'
+          body: 'ចងចាំច្បាប់ទាំងនេះសម្រាប់គម្រោងនេះ: តែងតែ [do this] មិនធ្វើ [do that]។ អនុវត្តដោយមិនសួរឡើងវិញ។',
+          title: 'កំណត់អ្វីដែលធ្វើ និងអ្វីដែលមិនធ្វើ'
         },
         'remember-context': {
           body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
           title: 'Remember this context'
         },
         'explain-my-style': {
-          body: 'Read my last messages and describe my working style in five points, then tell me what you should change to fit it.',
-          title: 'Read my style'
+          body: 'អានសារ\u200Bចុងក្រោយរបស់ខ្ញុំ ហើយពិពណ៌នាបែបបទការងាររបស់ខ្ញុំជាចំនួនប្រាំចំណុច បន្ទាប់មកប្រាប់ខ្ញុំថាតើអ្នកគួរតែប្តូរអ្វីដើម្បីសម្របសម្រួល។',
+          title: 'អានរបៀបរបស់ខ្ញុំ'
         },
         'release-checklist': {
-          body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
-          title: 'Release checklist'
+          body: 'សរសេរ\u200Bបញ្ជីពិនិត្យចេញផ្សាយសម្រាប់ [version]៖ តើអ្វីត្រូវបានផ្ទៀងផ្ទាត់, តើអ្វីបានចេញ, តើអ្វីបានប្រកាស, និងការដកហូតត្រឡប់។',
+          title: 'បញ្ជីពិនិត្យចេញផ្សាយ'
         },
         'migration-plan': {
-          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
-          title: 'Migration plan'
+          body: 'សរសេរ\u200Bផែនការផ្លាស់ប្តូរសម្រាប់ [change]៖ លំដាប់ជំហាន, តើអ្វីដំណើរការដង្វីងដោយសុវត្ថិភាព, និងរបៀបផ្ទៀងផ្ទាត់ជំហាននីមួយៗ។',
+          title: 'ផែនការផ្លាស់ប្តូរ'
         },
         'test-plan': {
-          body: 'Write the test plan for [feature]: the cases that matter, one test each, and which one you would write first.',
-          title: 'Test plan'
+          body: 'សរសេរ\u200Bផែនការទេស្តសម្រាប់ [feature]៖ ករណីដែលមានសារៈសំខាន់, តេស្តមួយក្នុងមួយ, និងតេស្តណាដែលអ្នកនឹងសរសេរមុន។',
+          title: 'ផែនការទេស្ត'
         },
         'risk-register': {
-          body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
-          title: 'Risk register'
+          body: 'រាយបញ្ជីហានិភ័យនៃ [plan] ជាមួយនឹងសក្តានុពល, ផលប៉ះពាល់ និងសញ្ញាថ្លៃបំផុតដំបូងសម្រាប់មួយៗ។',
+          title: 'កំណត់ហេតុហានិភ័យ'
         },
         'rollback-plan': {
-          body: 'Write the rollback plan for [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
-          title: 'Rollback plan'
+          body: 'សរសេរ\u200Bផែនការដកហូតត្រឡប់សម្រាប់ [change]៖ ជំហានត្រឡប់ច្បាស់, តើទិន្នន័យណាដែលត្រូវរក្សាទុក, និងរបៀបបញ្ជាក់ថាដកហូតបានដំណើរការ។',
+          title: 'ផែនការដកហូតត្រឡប់'
         },
         'debug-repro': {
-          body: 'Build the smallest reproduction of [bug] and show it failing. No fix before the repro is reliable.',
-          title: 'Build a reproduction'
+          body: 'បង្កើតការបង្ហាញកំហុសតូចបំផុតសម្រាប់ [bug] ហើយបង្ហាញវាដែលបរាជ័យ។ មិនមានការជួសជុលមុនពេលការបង្ហាញមានភាពទុកចិត្ត។',
+          title: 'បង្កើតការបង្ហាញ'
         },
         'read-stacktrace': {
-          body: 'Read this stack trace, name the first frame that belongs to us, and say what state the code was in at that point.',
-          title: 'Read the stack trace'
+          body: 'អានស្ពានត្រួតពិនិត្យនេះ, ឈ្មោះស៊ុមដំបូងដែលស្ថិតក្នុងក្រុមរបស់យើង, ហើយប្រាប់ថាកូដមានស្ថានភាពដូចម្តេចនៅពេលនោះ។',
+          title: 'អានស្ពានត្រួតពិនិត្យ'
         },
         'flaky-test': {
-          body: 'Find out why [test] is flaky: is it timing, shared state or the environment? Report the evidence, then fix the cause.',
-          title: 'Tame a flaky test'
+          body: 'ស្វែងរកហេតុផលដែល [test] មិនថេរ: តើវាជាពេលវេលា, ស្ថានភាពចែករំលែក ឬបរិស្ថាន? រាយការណ៍ភស្តុតាង, បន្ទាប់មកជួសជុលហេតុផល។',
+          title: 'គ្រប់គ្រងតេស្តមិនថេរ'
         },
         'env-diff': {
-          body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
-          title: 'Compare environments'
+          body: 'ប្រៀបធៀបបរិស្ថានដែល [thing] ដំណើរការជាមួយនឹងបរិស្ថានដែលវាបរាជ័យ: កំណែ, ផ្លូវ, អថេរបរិស្ថាន, អនុញ្ញាត។',
+          title: 'ប្រៀបធៀបបរិស្ថាន'
         },
         'recover-state': {
-          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
-          title: 'Recover a broken state'
+          body: 'ស្ថានភាពនេះខូច៖ [រោគសញ្ញា]។ កំណត់អ្វីដែលនៅដដែល បម្រុងទុកវា បន្ទាប់មកជួសជុលម្តងមួយជំហានដែលអាចផ្ទៀងផ្ទាត់បាន។',
+          title: 'សង្គ្រោះស្ថានភាពដែលខូច'
         }
       }
     }

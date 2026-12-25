@@ -1975,6 +1975,296 @@ Barin fanko don adana ${mode} tsoho.`,
         description: 'Ka nuna yadda code da aka zaɓa ke aiki da kuma haɗa manyan fayiloli.',
         text: 'Da fatan ka bayyana yadda wannan ke aiki da nuna mini manyan fayiloli.'
       }
+    },
+    promptLab: {
+      title: "Ma'askarin saƙo",
+      description: 'Nemo, bincike ta batun, ko kaɗi saƙo ninka.',
+      searchPlaceholder: 'Nemo saƙo',
+      saved: 'Saƙo da aka adana',
+      savedEmpty: 'Babu saƙo da aka adana tukuna',
+      topicsTitle: 'Batuna',
+      showLess: 'Nuna kaɗai',
+      showMore: 'Nuna ƙari',
+      filterAll: 'Duka',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Na',
+      empty: 'Babu saƙo da ya yi daidai',
+      emptyHint: 'Zaɓi wata batun ko a share neman.',
+      newPrompt: 'Sabin saƙo',
+      newPromptTitle: 'Take',
+      newPromptBody: 'Rubutun saƙo tare da [maye]',
+      savePrompt: 'Adana saƙo',
+      cancelPrompt: 'Soke',
+      bookmark: 'Yi alamar saƙo',
+      unsavePrompt: 'Cire alamar',
+      removePrompt: 'Rufe saƙo',
+      suggestedByCore: 'An ba da shawara ta OpenAmer',
+      createdByYou: 'An ƙirƙiri da kai',
+      insertHint: 'danna saƙo yana sanya shi cikin maimaitawa',
+      topics: {
+        analyze: 'Nazari',
+        ask: 'Tambaya',
+        assist: 'Taimaka',
+        followUp: 'Bibiya',
+        code: 'Lamba',
+        create: 'Ƙirƙira',
+        edit: 'Gyara',
+        learn: 'Koyi',
+        optimize: 'Inganta',
+        personalize: 'Keɓance',
+        prepare: 'Shirya',
+        troubleshoot: 'Gano matsala'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Kwatanta bincike da taimakon AI da bincike na hannu don [purpose]: ƙarfi, wuraren da ba a gani, da wace hanyar ta fi a wace yanayi.',
+          title: 'Kwatanta AI da bincike na hannu'
+        },
+        'compare-options': {
+          body: "Lissafa fa'idodi da rashin amfanin [Option A] da [Option B] don [project] bisa ma'auni ɗaya, sannan ba da shawara ɗaya tare da dalili.",
+          title: 'Auna zaɓi A da B'
+        },
+        'compare-history': {
+          body: 'Kwatanta yadda [projects or approaches] suka yi a [time range] kuma fitar da darussan da har yanzu suka dace.',
+          title: 'Kwatanta aikin da ya gabata'
+        },
+        'summarize-differences': {
+          body: 'Taƙaita manyan bambance-bambance tsakanin [tool 1] da [tool 2] don [use case] a tebur: iyawa, kuɗi, ƙoƙari, haɗari.',
+          title: 'Taƙaita bambance-bambancen kayan aiki'
+        },
+        'root-cause': {
+          body: 'Bincika [symptom] ka raba ainihin sanadi da tasirin gefe. Ga kowane zato, ambaci gwajin da zai karyata shi.',
+          title: 'Raba sanadi da alama'
+        },
+        'measure-claim': {
+          body: "Da'awata ita ce [claim]. Ayyana ainihin ma'aunin da zai tabbatar ko karyata ta, sannan gudanar da shi ka bayar da lambar.",
+          title: "Maida da'awa zuwa ma'auni"
+        },
+        'clarify-scope': {
+          body: 'Kafin ka aiwatar da [task], tambaye ni tambayoyi biyar da amsoshinsu za su fi canza ƙira.',
+          title: 'Fayyace kafin ginawa'
+        },
+        'challenge-assumptions': {
+          body: 'Ƙirga duk hasashe da wannan tsari ke yi game da [area]. Ka yi alamar ko an tabbatar da su ko kuma kuma gaskiya ne kawai.',
+          title: 'Bayyana hasashe da aka ɓoye'
+        },
+        'whats-missing': {
+          body: 'Me ya rage a nan don a kira [goal] an kammala? Ka yi sunan babuwa cikin tabbaci, gwaji, takardarai da sarrafa kuskure kowane a cikin su.',
+          title: 'Me ya rage yanzu'
+        },
+        'decision-record': {
+          body: "Ƙirga taƙaitaccen bayanin shawara don [decision]: mahalli, zaɓo da aka yi la'akari da su, shawara, sakamako, da abin da zai janye shi.",
+          title: 'Ƙirga bayanin shawara'
+        },
+        'second-opinion': {
+          body: 'Yi aiki mai skepticismu a matsayin mai bita na [plan or code]. Ina ka zarge zai karya farko, kuma me shi ne mafi arfi tsaro a kagainst haka?',
+          title: 'Samu wata shawara ta biyu'
+        },
+        'plan-my-day': {
+          body: 'Tsara aikin da yake buɗe a wannan aiki ta hanyar tasiri, ka zaɓi abin da guda da yake buƙatar yi a yau, tare da dalilin kowane.',
+          title: 'Tsara yawa'
+        },
+        'summarize-thread': {
+          body: 'Taƙaƙa wannan tattaunawa: shawara da aka yi, tambayoyi da ke buɗe, da abin da zai faru na gaba. Ka tsayayin karkashin kalmomi 150.',
+          title: 'Taƙaƙa wannan zance'
+        },
+        'draft-reply': {
+          body: 'Ƙirga amsa ga [message] a cikin muryar ta: gajeren, gaskiya, babu mai cike. Ka yi sunan abin da guda na yi buƙatar daga su.',
+          title: 'Ƙirga amsa'
+        },
+        checklist: {
+          body: 'Juya [goal] cikin lissafin bita da aka tsara, tare da mataki na tabbaci ga kowane abu, don babu wani abu da za a iya nuna an kammala ba tare da tabbaci.',
+          title: 'Juya wannan cikin lissafin bita'
+        },
+        'meeting-notes': {
+          body: 'Juya waɗannan bayanai cikin ayyuka tare da mai mallake da mataki na gaba, sannan ka yi lissafin abin da har yanzu ba a shawara ba.',
+          title: 'Bayanai zuwa ayyuka'
+        },
+        'resume-work': {
+          body: 'Karanta yanayin wannan aiki a yanzu ka kuma gaya mini cikin gaskiya inda muka tsaya, abin da aka tabbatar da shi, da mataki na gaba.',
+          title: 'Ci gaba daga inda muka tsaya'
+        },
+        'find-open-todos': {
+          body: 'Bincike wannan aiki don TODO, FIXME da kogaye da lambar da ba a kammala ba, sannan ka ranka su ta hanyar hatsari idan an bar su.',
+          title: 'Nemo ƙarƙashin aiki'
+        },
+        'recap-session': {
+          body: 'Bayaƙa wannan taron karshe a kan [topic]: me ya canza a diski, me aka yi shawara kawai, da abin da har yanzu yana buƙatar tabbaci.',
+          title: 'Bayaƙa wannan taron karshe'
+        },
+        'catch-up-changes': {
+          body: 'Nuna mini abin da ya canza a wannan repo tun [date or commit] ka kuma bambanta canje-jin ayyawa da sake ginawa da tsarin kalmomi.',
+          title: 'Bita kan canzawa'
+        },
+        'restore-context': {
+          body: "Ƙirgina yanayin na don [task] daga ma'aji da bayanan: abin da yake yi, yadda ake gwada shi, da inda yake sauƙaƙe.",
+          title: 'Sau da yanayin na'
+        },
+        'code-review': {
+          body: 'Bita canza na yanzu don regressions, edge cases da aka manta da su, da kuma gwaje da suka manta. Ka ba da rahotanni ta tsayin da aka bambanta, tare da fayil da layin.',
+          title: 'Bita lambar'
+        },
+        'implementation-plan': {
+          body: 'Rubuta wata short plan na shigar hannu kafin ka taba lambar: fayilo, tsari na canzawa, hadari, da yadda ake tabbatar da kowane mataki.',
+          title: 'Plan na shigar hannu'
+        },
+        'explain-this': {
+          body: 'Bayyana yadda wannan ke aiki ka kuma nuna mini fayilo mabuya: mabuɗin shiga, tafiyar bayanai, da wannan da ba a gani ba.',
+          title: 'Bayyana wannan lambar'
+        },
+        'write-tests': {
+          body: 'Rubuta gwaje da wannan canza yake manta da su, ciki da wanda yake gaza kafin gyara. Ka gude su ka nuna fitar.',
+          title: 'Rubuta gwaje da suka manta'
+        },
+        'find-bug': {
+          body: 'Nemo dalilin [symptom]. Ka tsayar da wata hasashe a kowane lokaci, ka tabbatar ko ka kama ta da measurement, sannan ka canza lambar.',
+          title: 'Nemo kuskure'
+        },
+        'tighten-diff': {
+          body: 'Ka rage wannan canza zuwa mafi karamin diff da ke warar da matsayi. Ka lissabi abin da za ka bar shi da dalili.',
+          title: 'Ka sami diff aƙaƙa'
+        },
+        'scaffold-feature': {
+          body: 'Ƙirgina [feature] daga karkashin zuwa sama: tsarin bayanai, mabuɗin shiga, gwaje da takardar. Ka ambata kowane fayil da ka ƙirgiri.',
+          title: 'Ƙirgina wata sabuwa'
+        },
+        'write-readme': {
+          body: 'Rubuta README don wannan aiki: abin da yake yi, yadda ake gude shi, yadda ake tabbatar da yake aiki, da iyakar da aka sani.',
+          title: 'Rubuta README'
+        },
+        'api-endpoint': {
+          body: 'Ƙara endpoint don [resource]: hanya, tabbatarwa, yanayi na kuskure da gwaje kowane hali. Ka bi tsaro da yake.',
+          title: 'Ƙara endpoint'
+        },
+        'ui-component': {
+          body: 'Ƙirgina [component] da abubuwa da ke akwai: yanayi na loading, babu komai, kuskure da cike, tare da damar keyboard.',
+          title: 'Ƙirgina UI component'
+        },
+        'sample-data': {
+          body: 'Ƙirgina bayanan gwaji don [entity]: 20 shafi da ke nuna edge cases da UI do ta tsare.',
+          title: 'Ƙirgina bayanan gwaji'
+        },
+        'rename-across': {
+          body: 'Canja [old name] zuwa [new name] a kowane wuri da ake amfani da shi, ciki har da gwaje-gwaje, takardu da saituna. Nuna jerin kafin gyara.',
+          title: 'Canja a dukkan lambar'
+        },
+        'extract-function': {
+          body: 'Fitar da [block] zuwa aikin da aka ba da suna tare da gwaji. Riƙe halayen daidai kuma bayyana dalilin sunan.',
+          title: 'Fitar da aiki'
+        },
+        'migrate-api': {
+          body: 'Motsa [call site] zuwa [new API]. Jerin duk bambance-bambancen halaye da kuma rufe kowannensu da gwaji.',
+          title: 'Motsa zuwa sabon API'
+        },
+        'update-deps': {
+          body: 'Sabunta [dependency] zuwa sabon sigar da ta dace, gudanar da gwaje-gwaje, kuma bayar da rahoto abin da ya lalace tare da bambanci da ya gyara.',
+          title: 'Sabunta dependencies'
+        },
+        'format-pass': {
+          body: 'Gudanar da mai tsara kan [path] a matsayin canji daban don canji na gaba ya zama mai karantawa. Nuna cewa bambanci ne kawai na tsara.',
+          title: 'Gudanar da mai tsara kawai'
+        },
+        'tour-codebase': {
+          body: 'Bada mini tafiya ta karanta wannan lambar: fayilolin biyar da suka fi bayyana, a tsari daidai, da jimla guda ɗaya kowanne.',
+          title: 'Bincika lambar'
+        },
+        'teach-concept': {
+          body: 'Ilimi [concept] daga abin da na sani game da [related thing], tare da misali guda da kuma fargaba.',
+          title: "Ilimi ma'anar"
+        },
+        'trace-dataflow': {
+          body: 'Bin [value] daga inda ya shiga tsarin zuwa inda aka adana da nuna. Saka sunan kowanne mataki ta fayil da aiki.',
+          title: 'Bin jigilar bayanai'
+        },
+        'quiz-me': {
+          body: 'Tambaye ni game da [topic] da tambayoyi biyar masu tsanani, sannan bayyana waɗanda ban gane ba.',
+          title: 'Tambaye ni'
+        },
+        'reading-list': {
+          body: 'Bada mini jerin karatu mai gajeren kan [topic]: tushen farko, ga kowanne abin da yake amsa da abin da ba ya amsa.',
+          title: 'Kirkiri jerin karatu'
+        },
+        'profile-hotpath': {
+          body: 'Bincika [path or function] da saka sunayen uku mafi tsada tare da lambobi. Kada ka canza komai har sai an maimaita auna.',
+          title: 'Bincika hanyar zafi'
+        },
+        'reduce-tokens': {
+          body: 'Rage kudin token na [prompt or request] da rabi ba tare da rasa bangarorin da ke canza amsa ba. Nuna kafin da bayan.',
+          title: 'Rage kudin token'
+        },
+        'cache-plan': {
+          body: 'Zana cache don [call]: maɓalli, kawarwa, haɗarin tsufa da gwaji da ke tabbatar da ba a iya karanta tsoho ba.',
+          title: 'Ƙara cache'
+        },
+        'query-tuning': {
+          body: 'Ƙa [query] sauri ka nuna tsarin da kuma bayan. Idan tsarin bai canza ba, faɗa haka ka tsaya.',
+          title: 'Gyara query'
+        },
+        'bundle-size': {
+          body: 'Bayyana abin da ya sa [bundle] ya girma da [size] ka kuma yaɗe shi ba tare da canza hankali. Ka tabbatar bambancin size.',
+          title: 'Ƙaƙƙara bundle'
+        },
+        'set-tone': {
+          body: 'Daga yanzu ka amsa cikin [tone, e.g. blunt and short]. Ka riƙe lambobi da commits a cikin Turanci.',
+          title: 'Seta ton'
+        },
+        'set-format': {
+          body: 'Amsa da sakamako da farko, sannan aƙalla layin tallafi uku. Babu preamble, babu taƙaitaccen bayan.',
+          title: 'Seta tsarin amsa'
+        },
+        'define-boundaries': {
+          body: 'Ka tuna wannan doka don wannan aiki: koyaushe [do this], kada taɓa [do that]. Ka yi amfani da su ba tare da sake tambaya ba.',
+          title: 'Ƙayyade abin da za ka yi da abin da ba za ka yi ba'
+        },
+        'remember-context': {
+          body: "Ka adana wannan a matsayin bayanan da ke tsaye: [fact]. Ka yi amfani da shi a sa'oƙin da ke zuwa ba tare da tambaya ba.",
+          title: 'Ka tuna wannan bayanai'
+        },
+        'explain-my-style': {
+          body: 'Karanta saƙoƙina na ƙarshe ka bayyana salon aiki na cikin maki 5, sannan ka faɗa abin da kake buƙatar canza don ya dace da shi.',
+          title: 'Karanta salon aiki na'
+        },
+        'release-checklist': {
+          body: 'Rubuta checklist na sanya [version]: abin da aka tabbatar, abin da za a fita da shi, abin da za a sanar, da mai kunna rollback.',
+          title: 'Checklist na sanya'
+        },
+        'migration-plan': {
+          body: 'Rubuta tsarin hijira [change]: tsayin mataki, abin da za a iya gudu sau biyu cikin lafiya, da yadda za ka tabbatar kowane mataki.',
+          title: 'Tsarin hijira'
+        },
+        'test-plan': {
+          body: 'Rubuta tsarin gwaji [feature]: shakawata da ke da muhimmanci, gwaji daya kowane, da wanda za ka fara da shi.',
+          title: 'Tsarin gwaji'
+        },
+        'risk-register': {
+          body: 'Ƙayyade risk [plan] tare da yiwuwa, tasiri da mafi ƙananin alamar gaggawa kowane.',
+          title: 'Bayanin risk'
+        },
+        'rollback-plan': {
+          body: 'Rubuta tsarin rollback [change]: mataki na daidai na komawa, bayanan da doke yaƙe, da yadda za ka tabbatar rollback ya yi nasara.',
+          title: 'Tsarin rollback'
+        },
+        'debug-repro': {
+          body: 'Gina mafi ƙanƙanin sake haifuwar [bug] kuma nuna yana gazawa. Babu gyara kafin sake haifuwar ta zama abin dogaro.',
+          title: 'Gina sake haifuwa'
+        },
+        'read-stacktrace': {
+          body: 'Karanta wannan bin diddigin tari, ambaci firam ta farko da ta namu, kuma faɗi yanayin da lambar take a wannan lokacin.',
+          title: 'Karanta bin diddigin tari'
+        },
+        'flaky-test': {
+          body: 'Gano dalilin da [test] yake rashin daidaito: lokaci ne, yanayin da aka raba ne ko muhalli? Bayar da shaida, sannan gyara tushen.',
+          title: 'Daidaita gwajin da ba shi da daidaito'
+        },
+        'env-diff': {
+          body: 'Kwatanta muhallin da [thing] ke aiki da wanda yake gazawa: sigogi, hanyoyi, masu canjin muhalli, izini.',
+          title: 'Kwatanta muhallai'
+        },
+        'recover-state': {
+          body: 'Wannan yanayin ya lalace: [symptom]. Gano abin da har yanzu yake lafiya, yi masa ajiya, sannan gyara da mataki ɗaya mai iya tabbatarwa a lokaci ɗaya.',
+          title: 'Maido da yanayin da ya lalace'
+        }
+      }
     }
   },
   install: {
