@@ -234,9 +234,36 @@ def running_pid() -> int:
     return pid if _pid_alive(pid) else 0
 
 
+def _looks_like_install_home(home: Path) -> bool:
+    """True when ``home`` is a real OpenAmer home, not a scratch/test home.
+
+    Why (measured 2026-12-25 02:56 on a live install): ``run_gateway`` arms the
+    guard on *every* start, and the test suite drives that path with
+    ``OPENAMER_HOME`` pointed at a pytest ``tmp_path``. The singleton check is
+    ``<home>/logs/console-guard.pid``, so a scratch home never sees the real
+    install's guard and every such start spawned a *permanent* detached guard:
+    42 of the 50 live ``console_guard`` processes on this box belonged to pytest
+    tmp homes, and they kept 30.6 MB of temp trees alive that pytest could no
+    longer delete.
+
+    A real home carries the agent tree or a config file. A scratch home carries
+    neither, and there is nothing for a guard to hide there anyway - the hiding
+    rule keys off process ancestry, not off the home.
+    """
+    return (home / "openamer-agent").is_dir() or (home / "config.yaml").is_file()
+
+
 def ensure_running() -> int:
-    """Start the guard detached and windowless unless it is already running."""
+    """Start the guard detached and windowless unless it is already running.
+
+    Refuses a home that is not an install (scratch/test home): each such home has
+    its own pidfile, so it would bypass the singleton and leak a permanent guard
+    - measured 2026-12-25, 42 of 50 live guards were pytest leftovers.
+    """
     if not IS_WINDOWS:
+        return 0
+    home = openamer_home()
+    if not _looks_like_install_home(home):
         return 0
     alive = running_pid()
     if alive:
@@ -261,7 +288,7 @@ def ensure_running() -> int:
         with open(log, "a", encoding="utf-8") as sink:
             subprocess.Popen(
                 [exe, "-m", "openamer_cli.console_guard"],
-                cwd=str(openamer_home()),
+                cwd=str(home),
                 stdin=subprocess.DEVNULL,
                 stdout=sink,
                 stderr=sink,
@@ -426,12 +453,20 @@ def run() -> int:
                 return 0
     except (OSError, ValueError):
         pass
+    home = openamer_home()
     _pid_path().parent.mkdir(parents=True, exist_ok=True)
     _pid_path().write_text(str(os.getpid()), encoding="utf-8")
     _log(f"console guard started pid={os.getpid()}")
 
     hidden: set[int] = set()
     while True:
+        # A guard whose home was deleted has nothing left to guard: a pytest
+        # tmp home is removed at session end while the guard it spawned keeps
+        # looping forever (measured 2026-12-25: 50 live guards, 42 of them from
+        # pytest tmp homes). Retire instead of holding the tree hostage.
+        if not home.exists():
+            _log("home gone - guard retires")
+            return 0
         try:
             hide_once(hidden)
             if len(hidden) > 500:  # PIDs get recycled; re-examine eventually
