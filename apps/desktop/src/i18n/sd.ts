@@ -230,7 +230,7 @@ export const sd = defineLocale({
       referenceImageTooLarge: 'حواله تصوير ڪجهه وڏي آهي. 16 MB کان smaller هڪ استعمال ڪريو.',
       referenceImageInvalid: 'ايو حواله تصوير نه ڪري سگهيو. PNG، JPG، WebP يا GIF آزمايو.',
       adopt: 'ختيار ڪريو',
-      startOver: '从头 شروع ڪريو',
+      startOver: 'Start over',
       title: 'هڪ پيٽ جنريٽ ڪريو',
       placeholder: 'هڪ پيٽ جو وضاحت ڪريو جنريٽ ڪرڻ لاءِ…',
       promptHint: 'وضاحت لکيو، پهرين انٽر دبايو تاڪي چار نظرين مسودو تیار ڪريو.',
@@ -240,8 +240,8 @@ export const sd = defineLocale({
       retry: 'دوباره ڪوشش ڪريو',
       hatch: 'بچو ڪريو',
       spawning: 'شروعات ٿي رهي آهي…',
-      hatching: 'توهان جو پيٽ بچو رهي आहे…',
-      hatchingSub: 'اهو جي زندگی ڏئي رهي आहे…',
+      hatching: 'Hatching your pet…',
+      hatchingSub: 'Bringing it to life…',
       hatched: 'اهو بچو ٿو!',
       hatchRow: (_state, done, total) => `فريم ${done} جو خاکو ${total} جو...`,
       hatchComposing: 'انھن کي جوڙي رهيون آهي...',
@@ -369,7 +369,7 @@ export const sd = defineLocale({
     pinSession: 'سيشن پن ڪريو',
     unpinSession: 'سيشن اَن پن ڪريو',
     exportSession: 'سيشن برآمد ڪريو',
-    deleteSession: 'سيthon 删除 ڪريو',
+    deleteSession: 'Delete session',
     noSessions: 'اڃا تائين ڪو سيشن نٿو آهي.',
     gatewayRunning: 'ميسينج گيٽوي هل چل رهيو آهي',
     gatewayStopped: 'ميسينج گيٽوي بند آهي',
@@ -410,9 +410,9 @@ export const sd = defineLocale({
     pets: {
       title: 'پيٽس',
       placeholder: 'پيٽس ڳول…',
-      loading: 'پيٽڊيڪس گيلري لوڊ ڪيو ويو आहे…',
+      loading: 'Loading petdex gallery…',
       error: 'پيٽڊيڪس گيلري تي نه پوهچي سگهی.',
-      staleBackend: 'OpenAmer کي ريستارٽ ڪريو تاڪي پيٽس استعمال ڪري سگهو — باڪ اينڊ يي فيچر کان پهرين आहे.',
+      staleBackend: 'Restart OpenAmer to use pets — the backend predates this feature.',
       empty: 'ڪو مطابق پيٽس نه.',
       turnOff: 'بند ڪريو',
       turnOn: 'چالو ڪريو',
@@ -695,9 +695,9 @@ export const sd = defineLocale({
     },
     deliveryLabels: {
       local: 'هي ڊيسڪ ٽاپ',
-      telegram: 'ٽيليگرام',
-      discord: 'ڊسڪورڊ',
-      slack: 'سليڪ',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'ايميل'
     },
     scheduleLabels: {
@@ -1294,47 +1294,47 @@ export const sd = defineLocale({
           title: 'ڪڪ ڪڪ'
         },
         'migrate-api': {
-          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
-          title: 'Migrate to the new API'
+          body: '[call site] کي [new API] ڀاڻيو. هر رڳن جو فرق ڪريو ۽ هر اڱي کي ٽيسٽ سان ڍپيو.',
+          title: 'نئين API ڀاڻيو'
         },
         'update-deps': {
           body: 'Update [dependency] ۾ newest compatible version ۾، checks چڪ، ۽ diff ۾ ڪيئنڪ ڪيئنڪ ڪيئنڪ.',
-          title: 'Update dependencies'
+          title: 'Dependencies اپڊيٽ ڪريو'
         },
         'format-pass': {
           body: 'Run the formatter on [path] ۾ separate commit ۾، next real change readable ۾. Diff formatting-only ڪيئنڪ.',
-          title: 'Formatter-only pass'
+          title: 'صرف فارميٽر جي پاس'
         },
         'tour-codebase': {
-          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
-          title: 'Tour the codebase'
+          body: 'هن codebase جو پڙهڻ جو ٽور ڏيو: پنج فائلز جيڪي گهڻو explain ڪن، درست ترتيب ۾، هر اڱي لاءِ هڪ جمله.',
+          title: 'Codebase جو ٽور'
         },
         'teach-concept': {
-          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
-          title: 'Teach me the concept'
+          body: 'مجھ کي [concept] سيکڻيو، [related thing] بابت جيڪو مجھ کي اڳيٺ ڄاڻو آهي اُهي کان شروع ڪريو، هڪ worked example ۽ هڪ trap سان.',
+          title: 'مجھ کي concept سيکڻيو'
         },
         'trace-dataflow': {
-          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
-          title: 'Trace the data flow'
+          body: '[value] کي system ۾ داخل ٿيندڙ جاي کان ذخيره ۽ rendering تائين trace ڪريو. هر hop کي file ۽ function جي نام سان ڄاڻيو.',
+          title: 'Data flow کي trace ڪريو'
         },
         'quiz-me': {
-          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
-          title: 'Quiz me'
+          body: '[topic] تي مجھ کي پنج سوال ڪريو جيڪي وڌيڪ ڀوٿي، پوءِ جيڪي miss ڪيم اُنهن جي وضاحت ڪريو.',
+          title: 'مجھ کي quiz ڪريو'
         },
         'reading-list': {
-          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
-          title: 'Curate a reading list'
+          body: '[topic] بابت مختصر پڙهڻ جي فهرست ڏيو: پهلا primary sources، هر اڱي لاءِ اهو ڇا جواب ڏي ۽ اهو ڇا نه ڏي.',
+          title: 'پڙهڻ جي فهرست تيار ڪريو'
         },
         'profile-hotpath': {
-          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
-          title: 'Profile the hot path'
+          body: '[path or function] کي profile ڪريو ۽ ٽوپ ٽي costs کي انگن سان نام ڏيو. Measurement کي repeat ٿيڻ تائين ڪجهه به نه بدلڻو.',
+          title: 'Hot path کي profile ڪريو'
         },
         'reduce-tokens': {
-          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
-          title: 'Reduce token cost'
+          body: '[prompt or request] جو token cost اڀو ڪريو، جواب بدلڻ واري حصن کي lose ڪرڻ کان بغير. پوءِ ۽ پاٺ ڏيکارو.',
+          title: 'Token cost گھٽايو'
         },
         'cache-plan': {
-          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
+          body: '[call] لاءِ cache ڊيزاين ڪريو: key، invalidation، staleness جو خطرو ۽ اهو ٽيسٽ جيڪو ثابت ڪري ٿي ته stale read نٿو ٿي سگهي.',
           title: 'ڪيشي شامل ڪريو'
         },
         'query-tuning': {
@@ -1532,7 +1532,7 @@ export const sd = defineLocale({
       manual: 'دستي',
       manualDescription: 'منظوري وٺندڙ اڳ/action ask?',
       smart: 'سمارٽ',
-      smartDescription: 'اڳالن جو خودकार طور تي جائزو ٿيڪر ضرورت کيڀي پوڇيو',
+      smartDescription: 'Automatically assess actions and ask when needed',
       off: 'بند',
       offDescription: 'منظوري جي پوڇ کان بي کلائي هلائو',
       ariaLabel: mode => `منظوري موڊ: ${mode}`
@@ -1805,7 +1805,7 @@ export const sd = defineLocale({
       preparingAudio: 'آڃيو تيار ڪري رهيا آهن...',
       stopReading: 'پڙهنا بند ڪريو',
       readAloud: 'آواز ۾ پڙهو',
-      editMessage: 'پيغام 编辑 ڪريو',
+      editMessage: 'Edit message',
       expandMessage: 'پيغام وڏا ڪريو',
       scrollToBottom: 'ٻورو تائ پيغام ڏانهن وڃو',
       stop: 'روڪو',
@@ -2034,7 +2034,7 @@ export const sd = defineLocale({
     sessionUnavailable: 'سيشن دستياب نه آهي',
     createSessionFailed: 'نئو سيشن نه ٺاهي سگهي',
     promptFailed: 'پرامپٽ ناکام راهيو',
-    providerCredentialRequired: 'پهٻواهو message ڏيڻ قبل پرو바이ڊر ڪريڊينشل شامل ڪريو.',
+    providerCredentialRequired: 'Add a provider credential before sending your first message.',
     emptySlashCommand: 'خالي سلیش ڪمانڊ',
     desktopCommands: 'ڊيسڪٽاپ ڪمانڊ',
     yoloArmed: 'هن چيٽ لاء YOLO تيار آهي',
@@ -2410,7 +2410,7 @@ export const sd = defineLocale({
     searchPlaceholder: {
       about: 'OpenAmer ڊيسڪٽاپ جو بارے ۾',
       config: 'سيٽنگز ڳوليو...',
-      gateway: 'جيٽوي ڪनेकشن...',
+      gateway: 'Gateway connection...',
       keys: 'API ڪيڊ ڳوليو...',
       mcp: 'MCP سرور ڳوليو...',
       sessions: 'آرڪائيو سیشنز ڳوليو...'
@@ -2448,7 +2448,7 @@ export const sd = defineLocale({
       embedsDesc:
         'ريچ پريويو ٿرڊ پارٽي سائٽن کان لوڊ ٿيندا آهن (YouTube, X, …). آسک پليس هولڊر ڏکائي آهي جاب تک توهان هڪ هڪ کي اجازت نه ڏيندا; اولويز آتونوماتڪلي لوڊ ڪري آهي; آف سادو لنڪ رکو آهي.',
       embedsAsk: 'پوڇو',
-      embedsAlways: 'هرदम',
+      embedsAlways: 'Always',
       embedsOff: 'بند',
       embedsReset: (count: number) => `ريسيٽ ${count} اجازت ${count === 1 ? 'service' : 'services'}`,
       product: 'پروڊڪٽ',
@@ -2478,8 +2478,8 @@ export const sd = defineLocale({
         off: 'بند',
         scaleTitle: 'سائيز',
         scaleDesc: 'اُڌندو ماسڪٽ رائيز ڪريو. هڪلڙي فوري لاگو ٿيندو آهي.',
-        roamTitle: 'آوارہ फिरڻ',
-        roamDesc: 'پالتو جانور کي فارغ وقت ۾ ونڊو ۾ آوارہ फिरڻ ڏيو.',
+        roamTitle: 'Roam',
+        roamDesc: 'Let the pet wander the window on its own while idle.',
         chooseTitle: 'پالتو جانور ڇڏو',
         chooseDesc: 'هڪ ڇڏڻ انسٽال ڪري آهي (جي ضرورت ڏسي) ۽ اس کي فعال ڪري آهي.',
         searchPlaceholder: 'پالتو جانورون کي ڳوليو…',
@@ -2738,7 +2738,7 @@ export const sd = defineLocale({
       nameRequiredMessage: 'اھو MCP سرور ڪنفیگ ڪي ڏيو.',
       objectRequired: 'سرور ڪنفیگ JSON آبجڪٽ هوو پڇو.',
       invalidJson: 'غلط MCP JSON',
-      saveFailed: 'سигٽ ناکام',
+      saveFailed: 'Save failed',
       removeFailed: 'ٿيڻ ناکام',
       gatewayUnavailableTitle: 'جيٽ وي ناهي',
       gatewayUnavailableMessage: 'MCP ري لوڊ ڪرڻ سي پهرين جيٽ واپس جوڙو.',
@@ -2855,7 +2855,7 @@ export const sd = defineLocale({
       moaDesc:
         'Mixture of Agents پروائائڊر تحت ماڊلز طور تي ڏيکارندڙ نامدار پري سيٽ ٺاهيو. اگريگيٽر اڳواڊ مدل آهي - اهو ٽول لوپ جو هر قدم چلاتو آهي ۽ ڊنگ جو گهڻو حصو ان جي پروائائڊر کي بيل ٿيندو آهي.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} مددي ڪم${count === 1 ? '' : 's'} (${names}) اڃا تائين ${provider} تي هلي ٿو، نه توهان جو مکيه ماڊل.`,
       otherProviders: 'ٻيا پروائائڊر',
       setDefault: 'ڊيفالٽ طور تي مقرر ڪريو',
       addPreset: 'پري سيٽ شامل ڪريو',
@@ -3010,7 +3010,8 @@ export const sd = defineLocale({
     },
     failure: {
       title: 'OpenAmer شروع نه ٿو سکو',
-      description: 'پس منظر گیٹ وي نه اٿي. نٽهن وڃا ريكवरी قدم ڏسو. هتي ڪجهه توهان جي چيٽ يا سيٽنگز مٽا نه ڪري.',
+      description:
+        "The background gateway didn't come up. Try one of the recovery steps below. Nothing here deletes your chats or settings.",
       remoteTitle: 'ريموٽ گیٹ وي سائن ان درکار آهي',
       remoteDescription:
         'توهان جي ريموٽ گیٹ وي سیشن منقضي होئي آهي. واپس جوڙڻ لاءِ دوبارو سائن ان ڪريو. هتي ڪجهه توهان جي چيٽ يا سيٽنگز مٽا نه ڪري.',

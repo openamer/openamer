@@ -88,7 +88,7 @@ export const ks = defineLocale({
       identityProvider: 'تُہند شناخت فراہم کرن وول',
       title: 'OpenAmer شروع نہیں کر سکا',
       description:
-        "The background gateway didn't come up. Try one of the recovery steps below. Nothing here deletes your chats or settings.",
+        'پس‌تہ گیٹوے نہیں چلی آئی۔ ہنٹنے کا کوئی بھی مرحلہ آزمائیں۔ یہاں کچھ بھی آپ کی چیٹس یا سیٹنگز نہیں ڈیلیٹ کرتا۔',
       remoteTitle: 'ریموٹ گیٹ ویے سے لاگ ان کی ضرورت ہے',
       remoteDescription:
         'آپ کا ریموٹ گیٹ ویے سیشن ختم ہو گیا۔ دوبارہ رابطہ کرنے کے لیے دوبارہ لاگ ان کریں۔ یہاں کچھ بھی آپ کے چیٹس یا سیٹنگز کو حذف نہیں کرتا۔',
@@ -2417,55 +2417,55 @@ ${mode} डिफॉल्ट रखने के लिए खाली छो�
           title: 'نمونہ ڈیٹا تیار کریں'
         },
         'rename-across': {
-          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
-          title: 'Rename across the codebase'
+          body: '[old name] کو [new name] میں ہر جگہ نام بدلیں، جس میں ٹیسٹس، دستاویزات اور کنفیگ شامل ہیں۔ تبدیلی سے پہلے فہرست دکھائیں۔',
+          title: 'پورے کوڈ بیس میں نام بدلیں'
         },
         'extract-function': {
-          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
-          title: 'Extract a function'
+          body: '[block] کو ایک مقررہ نام والی فنکشن میں نکالیں اور اس کا ٹیسٹ لکھیں۔ رویہ یکساں رکھیں اور بتائیں کہ نام کیوں درست ہے۔',
+          title: 'ایک فنکشن نکالیں'
         },
         'migrate-api': {
-          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
-          title: 'Migrate to the new API'
+          body: '[call site] کو [new API] پر منتقل کریں۔ رویے کا ہر فرق درج کریں اور ہر ایک کا ٹیسٹ لکھ کر احاطہ کریں۔',
+          title: 'نئی API پر منتقلی'
         },
         'update-deps': {
-          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
-          title: 'Update dependencies'
+          body: '[dependency] کو تازہ ترین مطابقت پسند کرنے والے ورژن پر اپ ڈیٹ کریں، چیکس چلائیں، اور بتائیں کہ کیا ٹوٹا اور اسے درست کرنے والا ڈِف دکھائیں۔',
+          title: 'واجبات اپ ڈیٹ کریں'
         },
         'format-pass': {
-          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
-          title: 'Formatter-only pass'
+          body: '[path] پر فارمیٹر چلائیں اور الگ کمِٹ میں رکھیں تاکہ اگلا اصل تبدیلی پڑھنے کے قابل ہو۔ ثابت کریں کہ ڈِف صرف فارمیٹنگ کا ہے۔',
+          title: 'صرف فارمیٹنگ کا پاس'
         },
         'tour-codebase': {
-          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
-          title: 'Tour the codebase'
+          body: 'مجھے اس کوڈ بیس کا مطالعہی دور دیں: وہ پانچ فائلیں جو اس کا زیادہ تر حصہ سمجھاتی ہیں، درست ترتیب میں، ہر ایک کے ساتھ ایک جملہ۔',
+          title: 'کوڈ بیس کا دور'
         },
         'teach-concept': {
-          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
-          title: 'Teach me the concept'
+          body: 'مجھے [concept] سکھائیں، [related thing] کے بارے میں میری موجودہ معلومات سے شروع کرتے ہوئے، ایک حل شدہ مثال اور ایک جال کے ساتھ۔',
+          title: 'مجھے تصور سکھائیں'
         },
         'trace-dataflow': {
-          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
-          title: 'Trace the data flow'
+          body: '[value] کا اس جگہ سے جو یہ سسٹم میں داخل ہوتا ہے اس جگہ تک پیچھا کر جائیں جہاں یہ محفوظ اور دکھایا جاتا ہے۔ ہر مرحلے کو فائل اور فنکشن کے نام سے بتائیں۔',
+          title: 'ڈیٹا کے بہاؤ کا پیچھا کر جائیں'
         },
         'quiz-me': {
-          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
-          title: 'Quiz me'
+          body: '[topic] پر مجھے پانچ سوالوں سے امتحان لیں جو کہ کم از کم مشکل ہوتے جائیں، پھر جو میں چھوڑوں انہیں سمجھائیں۔',
+          title: 'مجھے امتحان لیں'
         },
         'reading-list': {
-          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
-          title: 'Curate a reading list'
+          body: '[topic] پر مختصر مطالعہ کی فہرست دیں: پہلے بنیادی ذرائع، ہر ایک کے لیے بتائیں کہ وہ کیا جواب دیتا ہے اور کیا نہیں۔',
+          title: 'مطالعہ کی فہرست تیار کریں'
         },
         'profile-hotpath': {
-          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
-          title: 'Profile the hot path'
+          body: '[path or function] کا پروفائل بنائیں اور سب سے اوپر کے تین اخراجات اعداد کے ساتھ بتائیں۔ جب تک پیمائش دہرائی نہ جائے، کچھ بھی تبدیل نہ کریں۔',
+          title: 'گرم راستے کا پروفائل بنائیں'
         },
         'reduce-tokens': {
-          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
-          title: 'Reduce token cost'
+          body: '[prompt or request] کے ٹوکن خرچ کو آدھا کریں، بغیر اُن حصوں کے جو جواب بدلتے ہیں۔ پہلے اور بعد کا فرق دکھائیں۔',
+          title: 'ٹوکن خرچ کم کریں'
         },
         'cache-plan': {
-          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
+          body: '[call] کے لیے کیش کا ڈیزائن کریں: کلید، باطل کرنے کا طریقہ، پرانے ڈیٹا کا خطرہ، اور وہ ٹیسٹ جو ثابت کرتا ہے کہ کوئی پرانا ریڈ نہیں ہو سکتا۔',
           title: 'کیش اضافہ کریوٺ'
         },
         'query-tuning': {

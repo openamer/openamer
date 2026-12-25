@@ -2365,55 +2365,55 @@ export const ba = defineLocale({
         },
         'recap-session': {
           body: '[topic] буйынса һуңғы сеансты ҡыҫҡарла: дискта нимә үҙгәргән, нимә тик әйтелгән һәм әләһидә дәлилдәр керек.',
-          title: 'Recap the last session'
+          title: 'Соңғы сессияны қысқаша жынау'
         },
         'catch-up-changes': {
-          body: 'Show me what changed in this repo since [date or commit] and separate behaviour changes from refactors and formatting.',
-          title: 'Catch up on changes'
+          body: '[дата немесе коммит] бұрыннан бері бұл репозиторийде не өзгергенін көрсетіңіз және мінез-құлық өзгерістерін рефакторинг пен форматтаудан бөліңіз.',
+          title: 'Өзгерістерді жынақтау'
         },
         'restore-context': {
-          body: 'Rebuild my context for [task] from the repo and the notes: what it does, how it is tested, and where it usually breaks.',
-          title: 'Restore my context'
+          body: '[тапсырма] бойынша контекстімді репозиторий мен ескертпелерден қалпына келтіріңіз: не істейді, қалай сыналады, қайда әдетте бұзылады.',
+          title: 'Контекстімді қалпына келтіру'
         },
         'code-review': {
-          body: 'Review the current change for regressions, dropped edge cases and missing tests. Report findings by severity, with the file and line.',
-          title: 'Code review'
+          body: 'Ағымдағы өзгерісді регрессиялар, жіберіп қалған шеткі жағдайлар және жоқ сынақтар үшін қараңыз. Нәтижелерді ауырлығы бойынша, файл және жолымен бірге хабарлаңыз.',
+          title: 'Кодты қарау'
         },
         'implementation-plan': {
-          body: 'Write a short implementation plan before touching code: files, order of changes, risks, and how each step is verified.',
-          title: 'Implementation plan'
+          body: 'Кодқа қол тигізуден бұрын қысқа іске асыру жоспары жазыңыз: файлдар, өзгерістер реті, тәуекелдер және әр қадам қалай тексеріледі.',
+          title: 'Іске асыру жоспары'
         },
         'explain-this': {
-          body: 'Explain how this works and point me to the key files: entry point, data flow, and the non-obvious part.',
-          title: 'Explain this code'
+          body: 'Бұл қалай жұмыс істейтінін түсіндіріңіз және маңызды файлдарға сілтеме жасаңыз: кіру нүктесі, деректер ағыны және бірден байқалмайтын бөлік.',
+          title: 'Бұл кодты түсіндіру'
         },
         'write-tests': {
-          body: 'Write the tests this change is missing, including one that fails before the fix. Run them and show the output.',
-          title: 'Write the missing tests'
+          body: 'Бұл өзгеріске жетіспейтін сынақтарды жазыңыз, оның ішінде түзетуден бұрын сәтсіз болатын біреуі. Оларды іске қосып, нәтижені көрсетіңіз.',
+          title: 'Жоқ сынақтарды жазу'
         },
         'find-bug': {
-          body: 'Find why [symptom] happens. Form one hypothesis at a time, prove or kill it with a measurement, and only then change code.',
-          title: 'Find the bug'
+          body: '[симптом] неге болатынын табыңыз. Бір меңзірде бір гипотеза құрыңыз, оны өлшеумен дәлелдеңіз немесе жоққа шығарыңыз, содан кейін ғана кодты өзгертіңіз.',
+          title: 'Қатені табу'
         },
         'tighten-diff': {
-          body: 'Reduce this change to the smallest diff that solves the problem. List what you would leave out and why.',
-          title: 'Keep the diff small'
+          body: 'Бұл өзгерісті мәселені шешетін ең аз diff-ке дейін қысқартыңыз. Недені қалдырмақ екеніңізді және неге қалдыратыныңызды тізімдеңіз.',
+          title: 'Diff-ті шағын ұстау'
         },
         'scaffold-feature': {
-          body: 'Scaffold [feature] end to end: data model, entry point, tests and docs. Name every file you create.',
-          title: 'Scaffold a feature'
+          body: '[мүмкіндік]ті бастан-аяқ сүйектеңіз: деректер моделі, кіру нүктесі, сынақтар және құжаттама. Жасаған әр файлдың атын атаңыз.',
+          title: 'Мүмкіндікті сүйектеу'
         },
         'write-readme': {
-          body: 'Write a README for this project: what it does, how to run it, how to verify it works, and the known limits.',
-          title: 'Write the README'
+          body: 'Осы жобаға README жазыңыз: не істейді, қалай іске қосады, жұмысы қалай тексеріледі және белгілі шектеулер.',
+          title: 'README жазу'
         },
         'api-endpoint': {
-          body: 'Add an endpoint for [resource]: route, validation, error cases and a test per case. Follow the existing patterns.',
-          title: 'Add an endpoint'
+          body: '[ресурс] үшін endpoint қосыңыз: маршрут, валидация, қате жағдайлары және әр жағдайға бір сынақ. Бар үлгілерді ұстаңыз.',
+          title: 'Endpoint қосу'
         },
         'ui-component': {
-          body: 'Build [component] with the existing primitives: states for loading, empty, error and full, plus keyboard access.',
-          title: 'Build a UI component'
+          body: '[компонент]ті бар примитивтермен жасаңыз: жүктелу, бос, қате және толық күйлер, сондай-ақ пернетақта арқылы басқару.',
+          title: 'UI компонент жасау'
         },
         'sample-data': {
           body: 'Реалистик мисал мәғлүмәттәрен [entity] өсөн булдырырға: UI үтеп үтүе кәрәкле 20 юл, чикле хәлдәрҙе аҫтында күрһәтә.',
@@ -2678,14 +2678,14 @@ export const ba = defineLocale({
     retryAfterRun: 'Мин ишләттем — кайта урынбаҡса',
     setupChoiceTitle: 'OpenAmer Desktop-ны һөйләштерү',
     setupChoiceDesc:
-      'Connect this app to a OpenAmer gateway you already run, or install OpenAmer locally on this computer.',
+      'Осы қолданбаны сіздің әлдеқада іске қосып жүрген OpenAmer шлюзіне қосыңыз немесе OpenAmer-ды осы компьютерге жергілікті орнатыңыз.',
     connectExistingTitle: 'Мавжут OpenAmer-га уланыу',
     connectExistingShort: 'Мавжутны уланыу',
     connectExistingDesc:
       'Сессия токены яки браузер арҡалы киреү билен узак backend-ны колдону. Маҡал урынлаштыру башламас.',
-    installLocalTitle: 'Install OpenAmer locally',
+    installLocalTitle: 'OpenAmer-ды жергілікті орнату',
     installLocalDesc: 'OpenAmer-ны юклау, аның Python мөһите-н ясау, һәм backend-ны бу компьютерда ишләтеү.',
-    localStartUnavailable: 'Local installation could not start. Restart OpenAmer Desktop and try again.',
+    localStartUnavailable: 'Жергілікті орнату басталмады. OpenAmer Desktop-ты қайта іске қосып, қайта көріңіз.',
     remoteSetupTitle: 'Мавжут OpenAmer-га уланыу',
     remoteSetupDesc:
       'Шлюз URL-ыңызыны кирәтегез. OpenAmer Desktop токен яки браузер арҡалы киреү керекме яки юкын аныҡлай.',

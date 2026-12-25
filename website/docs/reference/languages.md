@@ -135,7 +135,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `kl` | Kalaallisut | Kalaallisut | 94% | 77% | LTR |
 | `kn` | ಕನ್ನಡ | Kannada | 95% | 97% | LTR |
 | `kr` | Kanuri | Kanuri | 92% | 86% | LTR |
-| `ks` | کٲشُر | Kashmiri | 95% | 60% | LTR |
+| `ks` | کٲشُر | Kashmiri | 95% | 97% | LTR |
 | `kk` | Қазақша | Kazakh | 94% | 97% | LTR |
 | `km` | ខ្មែរ | Khmer | 91% | 97% | LTR |
 | `ki` | Gĩkũyũ | Kikuyu | 93% | 74% | LTR |
@@ -198,7 +198,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `sn` | chiShona | Shona | 92% | 97% | LTR |
 | `ii` | Sichuan Yi | Sichuan Yi | 94% | 97% | LTR |
 | `zh` | 简体中文 | Simplified Chinese | 96% | 99% | LTR |
-| `sd` | سنڌي | Sindhi | 91% | 97% | RTL |
+| `sd` | سنڌي | Sindhi | 91% | 92% | RTL |
 | `si` | සිංහල | Sinhala | 95% | 97% | LTR |
 | `sk` | Slovenčina | Slovak | 93% | 98% | LTR |
 | `sl` | Slovenščina | Slovenian | 95% | 98% | LTR |
@@ -210,36 +210,36 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `sw` | Kiswahili | Swahili | 94% | 71% | LTR |
 | `ss` | siSwati | Swati | 94% | 97% | LTR |
 | `sv` | Svenska | Swedish | 94% | 98% | LTR |
-| `tl` | Tagalog | Tagalog | 91% | 96% | LTR |
+| `tl` | Tagalog | Tagalog | 91% | 84% | LTR |
 | `ty` | Reo Tahiti | Tahitian | 96% | 92% | LTR |
 | `tg` | Тоҷикӣ | Tajik | 94% | 97% | LTR |
 | `ta` | தமிழ் | Tamil | 94% | 97% | LTR |
-| `tt` | Татарча | Tatar | 95% | 97% | LTR |
+| `tt` | Татарча | Tatar | 95% | 96% | LTR |
 | `te` | తెలుగు | Telugu | 95% | 97% | LTR |
 | `th` | ไทย | Thai | 95% | 99% | LTR |
 | `bo` | བོད་སྐད | Tibetan | 94% | 97% | LTR |
 | `ti` | ትግርኛ | Tigrinya | 95% | 96% | LTR |
-| `to` | Lea faka-Tonga | Tonga | 94% | 89% | LTR |
+| `to` | Lea faka-Tonga | Tonga | 94% | 90% | LTR |
 | `torbeski` | Torbeški | Torbeški | 95% | 97% | LTR |
 | `zh-hant` | 繁體中文 | Traditional Chinese | 96% | 99% | LTR |
-| `ts` | Xitsonga | Tsonga | 93% | 76% | LTR |
+| `ts` | Xitsonga | Tsonga | 93% | 77% | LTR |
 | `tn` | Setswana | Tswana | 92% | 97% | LTR |
-| `tr` | Türkçe | Turkish | 93% | 76% | LTR |
+| `tr` | Türkçe | Turkish | 93% | 77% | LTR |
 | `tk` | Türkmençe | Turkmen | 94% | 77% | LTR |
-| `tw` | Twi | Twi | 96% | 86% | LTR |
-| `uk` | Українська | Ukrainian | 95% | 76% | LTR |
+| `tw` | Twi | Twi | 96% | 92% | LTR |
+| `uk` | Українська | Ukrainian | 95% | 89% | LTR |
 | `ur` | اردو | Urdu | 94% | 97% | RTL |
 | `ug` | ئۇيغۇرچە | Uyghur | 96% | 97% | RTL |
-| `uz` | Oʻzbekcha | Uzbek | 95% | 87% | LTR |
-| `ve` | Tshivenḓa | Venda | 96% | 75% | LTR |
+| `uz` | Oʻzbekcha | Uzbek | 95% | 88% | LTR |
+| `ve` | Tshivenḓa | Venda | 96% | 76% | LTR |
 | `vi` | Tiếng Việt | Vietnamese | 95% | 99% | LTR |
-| `vo` | Volapük | Volapuk | 96% | 96% | LTR |
-| `wa` | Walon | Walloon | 96% | 85% | LTR |
+| `vo` | Volapük | Volapuk | 96% | 97% | LTR |
+| `wa` | Walon | Walloon | 96% | 87% | LTR |
 | `cy` | Cymraeg | Welsh | 93% | 84% | LTR |
 | `fy` | Frysk | Western Frisian | 93% | 80% | LTR |
-| `wo` | Wolof | Wolof | 96% | 70% | LTR |
+| `wo` | Wolof | Wolof | 96% | 79% | LTR |
 | `xh` | isiXhosa | Xhosa | 95% | 97% | LTR |
-| `yi` | ייִדיש | Yiddish | 96% | 73% | RTL |
+| `yi` | ייִדיש | Yiddish | 96% | 74% | RTL |
 | `yo` | Yorùbá | Yoruba | 96% | 80% | LTR |
-| `za` | Vahcuengh | Zhuang | 96% | 74% | LTR |
+| `za` | Vahcuengh | Zhuang | 96% | 76% | LTR |
 | `zu` | isiZulu | Zulu | 95% | 97% | LTR |
