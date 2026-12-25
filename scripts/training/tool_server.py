@@ -553,6 +553,13 @@ User: "Open the website example.com" -> {"tool": "browser_action", "params": {"a
 User: "What is 15% of 847?" -> {"tool": "run_python", "params": {"code": "print(847 * 0.15)"}}
 User: "What do you know about X?" -> {"tool": "read_memory", "params": {"query": "X"}}
 User: "Track state through these S5 moves: 0 1 2 3 0" -> {"tool": "group_state", "params": {"group": "S5", "moves": [0, 1, 2, 3, 0]}}
+User: "Remember that the tool server now has 12 tools" -> {"tool": "remember", "params": {"text": "the tool server now has 12 tools", "kind": "note", "source": "chat"}}
+User: "Which of your own skills handles a python service restart?" -> {"tool": "find_skill", "params": {"query": "python service restart", "k": 3}}
+User: "Click the Save button" -> {"tool": "pc_action", "params": {"action": "click", "target": "Save"}}
+User: "Say that out loud" -> {"tool": "speak", "params": {"text": "Hello"}}
+User: "What is on my screen right now?" -> {"tool": "see", "params": {}}
+User: "Listen to me for a moment" -> {"tool": "listen", "params": {}}
+User: "Think hard: why did the cron fail?" -> {"tool": "reason_deep", "params": {"question": "why did the cron fail?"}}
 
 If the question needs NO tool (e.g. a simple question about yourself), reply normally.
 For tasks needing internet/browser/calculation/memory: ALWAYS call the tool first."""
