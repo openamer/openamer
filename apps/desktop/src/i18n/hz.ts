@@ -2066,23 +2066,23 @@ Sala ovahe ku landa ${mode} yomurongo.`,
         },
         'format-pass': {
           body: 'Ungurisa formatter mo [path] ku commit yomurandu kokukara omahindura omanene a lese. Heve kutja diff i yomahindura wokuronga ayuhe.',
-          title: 'Formatter-only pass'
+          title: 'Okupita kwomorongisi peke'
         },
         'tour-codebase': {
-          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
-          title: 'Tour the codebase'
+          body: 'Ndji yandja okurondora okulesa kwomukuma wokode: oifaila ndano mbi ma tjivisa otjinene tjawo, momuano mbu uzamo, nomuhandjo umwe ku imwe.',
+          title: 'Rondora omukuma wokode'
         },
         'teach-concept': {
-          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
-          title: 'Teach me the concept'
+          body: 'Ndji honga [concept] okuzamba kwozondjivisiro ndji hiya kwaazo kwo[related thing], nombereko imwe yokuronga nomapukiro umwe.',
+          title: 'Ndji honga omuhimise'
         },
         'trace-dataflow': {
-          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
-          title: 'Trace the data flow'
+          body: 'Ronda [value] okuza ku ma iya mo mokukuma nga ku ma horekwa noku yerekwa. Tja okuhinga arihe kwoifaila nokomurimo.',
+          title: 'Ronda omukuma womadata'
         },
         'quiz-me': {
-          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
-          title: 'Quiz me'
+          body: 'Pura ndje ko[topic] nomapuro ndano nga ma karee omatoto, nu tjivisa nga hi kwaatja.',
+          title: 'Pura ndje'
         },
         'reading-list': {
           body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
@@ -2109,28 +2109,28 @@ Sala ovahe ku landa ${mode} yomurongo.`,
           title: 'Shrink the bundle'
         },
         'set-tone': {
-          body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
-          title: 'Set the tone'
+          body: 'Kutja mbe, hara mbe [tone, e.g. blunt and short]. Kode na commits tja mbe mEenglish.',
+          title: 'Tura omutuara'
         },
         'set-format': {
-          body: 'Answer with the result first, then at most three supporting lines. No preamble, no summary at the end.',
-          title: 'Set the answer format'
+          body: 'Hara omupandulo mbe, opo tja mbe omutuara uatatu. Kaari omutuara omutitari, kaari omupandulo mbe.',
+          title: 'Tura omutuara womupandulo'
         },
         'define-boundaries': {
-          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
-          title: 'Define do and do not'
+          body: 'Riririre omirambo mbe moprojeku mbe: hara [do this], kaari [do that]. Tura mbe kaari okuutura.',
+          title: 'Tura omirambo'
         },
         'remember-context': {
-          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
-          title: 'Remember this context'
+          body: 'Tura mbe omutuara omutitari: [fact]. Tura mbe mokuutura mbe.',
+          title: 'Riririre omutuara mbe'
         },
         'explain-my-style': {
-          body: 'Read my last messages and describe my working style in five points, then tell me what you should change to fit it.',
-          title: 'Read my style'
+          body: 'Lesa omutuara mbe opo uuture omutuara wange momepo matano, opo uuture omutuara uatara.',
+          title: 'Lesa omutuara wange'
         },
         'release-checklist': {
-          body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
-          title: 'Release checklist'
+          body: 'Nyola omutuara womupandulo wa [version]: tja mbe omutuara, tja mbe omutuara, tja mbe omutuara, na omutuara womupandulo.',
+          title: 'Omutuara womupandulo'
         },
         'migration-plan': {
           body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',

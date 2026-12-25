@@ -2350,55 +2350,55 @@ Kpeghee ya ka ọ nọrọ na ${mode} default.`,
         },
         'catch-up-changes': {
           body: "Gwa m ihe gbanweere n'ime repo a mgbe [date or commit], wee hapụ mgbanwe n'ime ọrụ site na mgbanwe koodu n'akụkụ na nhọrọ edo.",
-          title: 'Catch up on changes'
+          title: 'Legharị mgbanwe ndị ahụ'
         },
         'restore-context': {
-          body: 'Rebuild my context for [task] from the repo and the notes: what it does, how it is tested, and where it usually breaks.',
-          title: 'Restore my context'
+          body: 'Rụọ okwu m maka [task] site na repo na ntụgharị: ihe ọ na-eme, otu e si eyere ya ntụle, na ebe ọ na-akpọ mgbe niile.',
+          title: 'Wezigha okwu m'
         },
         'code-review': {
-          body: 'Review the current change for regressions, dropped edge cases and missing tests. Report findings by severity, with the file and line.',
-          title: 'Code review'
+          body: 'Nyochaa mgbanwe ugbu a maka regressions, edge cases ndị efu na ụdị ntụle ndị na-enweghị. Report ihe ị chọpụtara site na severity, na faịlụ na ahịrị ya.',
+          title: 'Nyocha koodu'
         },
         'implementation-plan': {
-          body: 'Write a short implementation plan before touching code: files, order of changes, risks, and how each step is verified.',
-          title: 'Implementation plan'
+          body: 'Dee usoro mmepe mkpirikpi tupu ị metụ koodu aka: faịlụ, usoro mgbanwe, ihe egwu, na otu e si nyochaa nke each step.',
+          title: 'Usoro mmepe'
         },
         'explain-this': {
-          body: 'Explain how this works and point me to the key files: entry point, data flow, and the non-obvious part.',
-          title: 'Explain this code'
+          body: 'Kọwaa otu nke a si arụ ọrụ ma gosie m faịlụ ndị dị mkpa: entry point, data flow, na akụkụ na-enweghị mmetụta.',
+          title: 'Kọwaa koodu a'
         },
         'write-tests': {
-          body: 'Write the tests this change is missing, including one that fails before the fix. Run them and show the output.',
-          title: 'Write the missing tests'
+          body: 'Dee ntụle ndị mgbanwe a na-enweghị, gụnyere otu na-anaghị arụ ọrụ tupu nrume. Mea ha ma gosie nsonaazụ ya.',
+          title: 'Dee ntụle ndị na-enweghị'
         },
         'find-bug': {
-          body: 'Find why [symptom] happens. Form one hypothesis at a time, prove or kill it with a measurement, and only then change code.',
-          title: 'Find the bug'
+          body: "Chọpụta ihe kpatara [symptom] ji mee. Mepee otu hypothesis n'otu oge, gbaa ya ume ma ọ bụ gbuo ya site na nyocha, mgbe ahụ ka ị gbanwee koodu.",
+          title: 'Chọpụta bug ahụ'
         },
         'tighten-diff': {
-          body: 'Reduce this change to the smallest diff that solves the problem. List what you would leave out and why.',
-          title: 'Keep the diff small'
+          body: 'Belata mgbanwe a ka ọ bụrụ diff kacha nta nke na-enye ntuziaka maka nsogbu ahụ. Dee ihe ị ga-ewepụ na ihe kpatara ya.',
+          title: 'Kee diff ahụ obere'
         },
         'scaffold-feature': {
-          body: 'Scaffold [feature] end to end: data model, entry point, tests and docs. Name every file you create.',
-          title: 'Scaffold a feature'
+          body: 'Rụọ [feature] site na njem: data model, entry point, ntụle na akwụkwọ nduzi. Gụnyere aha faịlụ ọ bụla ị mepụtara.',
+          title: 'Rụọ feature'
         },
         'write-readme': {
-          body: 'Write a README for this project: what it does, how to run it, how to verify it works, and the known limits.',
-          title: 'Write the README'
+          body: 'Dee README maka project a: ihe ọ na-eme, otu e si agba ya, otu e si nyochaa na ọ na-arụ ọrụ, na oke ndị a maara.',
+          title: 'Dee README'
         },
         'api-endpoint': {
-          body: 'Add an endpoint for [resource]: route, validation, error cases and a test per case. Follow the existing patterns.',
-          title: 'Add an endpoint'
+          body: 'Tinye endpoint maka [resource]: route, validation, error cases na ntụle maka nke each case. Soro usoro ndị dị',
+          title: 'Tinye endpoint'
         },
         'ui-component': {
-          body: 'Build [component] with the existing primitives: states for loading, empty, error and full, plus keyboard access.',
-          title: 'Build a UI component'
+          body: 'Rụọ [component] site na primitives ndị dị: states maka loading, empty, error na full, na njem keyboard.',
+          title: 'Rụọ UI component'
         },
         'sample-data': {
-          body: 'Generate realistic sample data for [entity]: 20 rows that expose the edge cases the UI must survive.',
-          title: 'Generate sample data'
+          body: 'Meputa data sample nke kwesịrị ekwesị maka [entity]: 20 rows nke na-egosi edge cases UI ga-agba mbọ ịdị.',
+          title: 'Meputa data sample'
         },
         'rename-across': {
           body: 'Jọọ [old name] ka [new name] ebe ọ bụ ebe a na-akpọ ya, gụnyere nchọpụta, akwụkwọ na nhọọ. Gịnị nchọpụta tupu ịgbanwe.',
@@ -2450,55 +2450,55 @@ Kpeghee ya ka ọ nọrọ na ${mode} default.`,
         },
         'cache-plan': {
           body: 'Tọghata cache nke [call]: key, invalidation, ihe ọrụ na ọ bụrụ ochie, na nchọpụta na-eme ka ọ gịnị ọ bụla ọhụrụ ochie.',
-          title: 'Add a cache'
+          title: 'Tinye cache'
         },
         'query-tuning': {
-          body: 'Make [query] faster and show the plan before and after. If the plan does not change, say so and stop.',
-          title: 'Tune the query'
+          body: 'Mee ka [query] gbaa ọsọ ọsọ ma gosie usoro tupu na mgbe e mechara. Ọ bụrụ na usoro ahụ agbanweghị, kwuo ya ma kwụsị.',
+          title: 'Hapụ query ahụ'
         },
         'bundle-size': {
-          body: 'Explain what made [bundle] grow by [size] and remove it without changing behaviour. Prove the size difference.',
-          title: 'Shrink the bundle'
+          body: "Kọwaa ihe mere [bundle] ji baa ukwu site na [size] ma wepụ ya n'enweghị mgbanwe na omume. Gosi difference size ahụ.",
+          title: 'Belata bundle ahụ'
         },
         'set-tone': {
-          body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
-          title: 'Set the tone'
+          body: "Site ugbu a zaa na [tone, e.g. blunt and short]. Debe koodu na commits n'asụsụ Bekee.",
+          title: 'Hapụ tone ahụ'
         },
         'set-format': {
-          body: 'Answer with the result first, then at most three supporting lines. No preamble, no summary at the end.',
-          title: 'Set the answer format'
+          body: "Zaa site na nsonaazụ mbụ, mgbe ahụ dee aha atụleghị karịrị ahịrị atọ. Enweghị preamble, enweghị nchịkọta n'ikpeazụ.",
+          title: 'Hapụ usoro nzaghachi'
         },
         'define-boundaries': {
-          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
-          title: 'Define do and do not'
+          body: "Cheta ụkpụrụ ndị a maka project a: mgbe niile [mee nke a], ọtọghị mgbe niile [mee nke ahụ]. Jiri ha mee ihe n'enweghị ịjụjụ ọzọ.",
+          title: 'Kọwaa ihe a ga-eme na ihe a gaghị eme'
         },
         'remember-context': {
-          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
-          title: 'Remember this context'
+          body: "Debe nke a dịka okwu na-adịgide: [fact]. Jiri ya mee ihe na session ndị na-abịa n'enweghị ịjụjụ.",
+          title: 'Cheta okwu a'
         },
         'explain-my-style': {
-          body: 'Read my last messages and describe my working style in five points, then tell me what you should change to fit it.',
-          title: 'Read my style'
+          body: 'Gụọ ozi m nke ikpeazụ ma kọwaa usoro ọrụ m na isi ise, mgbe ahụ gwa m ihe ị ga-agbanwe iji dabere na ya.',
+          title: 'Gụọ style m'
         },
         'release-checklist': {
-          body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
-          title: 'Release checklist'
+          body: 'Dee checklist release maka [version]: ihe a nyocharala, ihe ga-apụ, ihe a kwupụtara, na rollback trigger.',
+          title: 'Checklist release'
         },
         'migration-plan': {
-          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
-          title: 'Migration plan'
+          body: "Dee usoro migration maka [change]: usoro steps, ihe na-agba ugboro abụọ n'udo, na otu e si nyochaa stage each.",
+          title: 'Usoro migration'
         },
         'test-plan': {
-          body: 'Write the test plan for [feature]: the cases that matter, one test each, and which one you would write first.',
-          title: 'Test plan'
+          body: 'Dee usoro ntụle maka [feature]: cases ndị dị mkpa, otu ntụle maka each, na nke ị ga-ede mbụ.',
+          title: 'Usoro ntụle'
         },
         'risk-register': {
-          body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
-          title: 'Risk register'
+          body: 'Dee ihe egwu nke [plan] na likelihood, impact na signal kacha ọnụ ala maka each.',
+          title: 'Register ihe egwu'
         },
         'rollback-plan': {
-          body: 'Write the rollback plan for [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
-          title: 'Rollback plan'
+          body: 'Dee usoro rollback maka [change]: steps kpọrọ nkpọrọ laghachi, data ndị ga-adị, na otu e si gosi na rollback ahụ rụrụ ọrụ.',
+          title: 'Usoro rollback'
         },
         'debug-repro': {
           body: 'Wuo ihe nlere kacha nta nke [bug] ma gosi na ọ na-ada. Enweghị ndozi tupu ihe nlere ahụ aghọọ ihe a pụrụ ịtụkwasị obi.',
