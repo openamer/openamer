@@ -40,6 +40,7 @@ I18N_DIR = REPO / "apps" / "desktop" / "src" / "i18n"
 LANGUAGES_TS = I18N_DIR / "languages.ts"
 OUT_JSON = REPO / "website" / "static" / "api" / "languages.json"
 OUT_MD = REPO / "website" / "docs" / "reference" / "languages.md"
+README = REPO / "README.md"
 
 # Right-to-left scripts. Measured from the locale set, not guessed: these are
 # the codes whose primary script is RTL.
@@ -276,6 +277,106 @@ def _freeze_date(existing: str, rendered: str) -> str:
     return rendered
 
 
+_LANG_HEADING = re.compile(r"^## (\d+) languages\b", re.M)
+_LANG_SECTION = re.compile(r"^## [^\n]*languages[^\n]*measured[^\n]*$", re.M | re.I)
+
+
+def _readme_locale_section(text: str) -> str:
+    """Return the README paragraph that states the locale headline, whitespace-collapsed.
+
+    Collapsed because the numbers are re-wrapped by hand: a check that keys on
+    line breaks breaks every time someone reflows the paragraph, and a check that
+    nobody trusts gets deleted.
+    """
+    match = _LANG_SECTION.search(text)
+    if not match:
+        return ""
+    rest = text[match.end():]
+    nxt = re.search(r"^## ", rest, re.M)
+    section = rest[: nxt.start()] if nxt else rest
+    return re.sub(r"\s+", " ", section)
+
+
+def readme_drift(summary: dict) -> list[str]:
+    """Compare the locale numbers in README.md against the measured summary.
+
+    ``--check`` guarded the two generated artifacts but not the README, and that
+    is the page a stranger actually reads. Measured 2026-12-25 it advertised
+    "186 locales ... zh-hant and torbeski ... 174 of the 186 at least 90%"
+    while the data held 187 locales (``goranski`` had been added), the same
+    185 of 187 at 90% and 50%, and ten RTL codes. The identical drift was
+    recorded on 2026-11-27 (188 advertised, 186 real) -- the generated page was
+    fixed then, the paragraph was not. So the paragraph is checked here.
+
+    Returns one readable message per disagreement, empty when the README agrees.
+    """
+    total = summary.get("locales_total") or 0
+    if not total:
+        return []  # nothing measured to compare against; not a verdict
+    try:
+        text = README.read_text(encoding="utf-8")
+    except OSError as exc:
+        return [f"README.md unreadable: {exc}"]
+
+    problems: list[str] = []
+    section = _readme_locale_section(text)
+    if not section:
+        return ["README.md: the locale section ('## N languages — measured, not advertised') is gone"]
+
+    heading = _LANG_HEADING.search(text)
+    if not heading or int(heading.group(1)) != total:
+        got = heading.group(1) if heading else "no number"
+        problems.append(f"heading says {got} languages, measured {total}")
+
+    bold = re.search(r"\*\*(\d+) locales\*\*", section)
+    if not bold or int(bold.group(1)) != total:
+        got = bold.group(1) if bold else "no number"
+        problems.append(f"body says '**{got} locales**', measured {total}")
+
+    iso = re.search(r"all (\d+) ISO 639-1 codes", section)
+    want_iso = summary.get("iso_639_1_two_letter")
+    if not iso or int(iso.group(1)) != want_iso:
+        got = iso.group(1) if iso else "no number"
+        problems.append(f"body says {got} ISO 639-1 codes, measured {want_iso}")
+
+    rtl = re.search(r"(\d+) of them right-to-left", section)
+    want_rtl = len(summary.get("rtl_locales") or [])
+    if not rtl or int(rtl.group(1)) != want_rtl:
+        got = rtl.group(1) if rtl else "no number"
+        problems.append(f"body says {got} right-to-left locales, measured {want_rtl}")
+
+    # The non-ISO codes are named individually because that is what went stale:
+    # a locale was added and the "plus a and b" list kept its old membership.
+    named = re.search(r"ISO 639-1 codes plus (.*?) (\d+) of them right-to-left", section)
+    if not named:
+        problems.append("body no longer lists the non-ISO codes before the right-to-left count")
+    else:
+        listed = set(re.findall(r"`([^`]+)`", named.group(1)))
+        want = set(summary.get("non_iso_locales") or [])
+        missing, extra = sorted(want - listed), sorted(listed - want)
+        if missing:
+            problems.append("body omits declared locale(s): " + ", ".join(missing))
+        if extra:
+            problems.append("body names undeclared locale(s): " + ", ".join(extra))
+
+    for threshold, key, label in (
+        (90, "cli_at_least_90pct", r"(\d+) of the (\d+) CLI catalogs are at least 90% translated"),
+        (50, "cli_at_least_50pct", r"(\d+) of (\d+) at least 50%"),
+    ):
+        match = re.search(label, section)
+        want = summary.get(key)
+        if not match:
+            problems.append(f"body no longer states the 'at least {threshold}%' count")
+            continue
+        if int(match.group(1)) != want or int(match.group(2)) != total:
+            problems.append(
+                f"body says {match.group(1)} of {match.group(2)} at least {threshold}%, "
+                f"measured {want} of {total}"
+            )
+
+    return problems
+
+
 def _inputs_dirty() -> bool:
     """True when the catalogs this index is derived from differ from HEAD.
 
@@ -323,6 +424,9 @@ def main() -> int:
             stale.append(str(OUT_JSON.relative_to(REPO)))
         if not OUT_MD.exists() or _read_raw(OUT_MD) != markdown:
             stale.append(str(OUT_MD.relative_to(REPO)))
+        drift = readme_drift(index["summary"])
+        if drift:
+            stale.extend("README.md: " + p for p in drift)
         if stale:
             if _inputs_dirty():
                 print(

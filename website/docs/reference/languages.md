@@ -71,7 +71,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `ae` | Avesta | Avestan | 94% | 65% | LTR |
 | `ay` | Aymar aru | Aymara | 93% | 87% | LTR |
 | `az` | Azərbaycan | Azerbaijani | 93% | 97% | LTR |
-| `bm` | Bamanankan | Bambara | 95% | 80% | LTR |
+| `bm` | Bamanankan | Bambara | 95% | 75% | LTR |
 | `ba` | Башҡортса | Bashkir | 94% | 97% | LTR |
 | `eu` | Euskara | Basque | 93% | 97% | LTR |
 | `be` | Беларуская | Belarusian | 94% | 87% | LTR |
@@ -123,7 +123,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `hu` | Magyar | Hungarian | 95% | 99% | LTR |
 | `is` | Íslenska | Icelandic | 94% | 97% | LTR |
 | `io` | Ido | Ido | 95% | 90% | LTR |
-| `ig` | Igbo | Igbo | 95% | 85% | LTR |
+| `ig` | Igbo | Igbo | 95% | 86% | LTR |
 | `id` | Bahasa Indonesia | Indonesian | 92% | 98% | LTR |
 | `ia` | Interlingua | Interlingua | 93% | 75% | LTR |
 | `ie` | Interlingue | Interlingue | 92% | 74% | LTR |

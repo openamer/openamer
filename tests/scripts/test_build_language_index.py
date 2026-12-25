@@ -119,3 +119,65 @@ def test_a_half_finished_cron_pass_is_not_a_stale_verdict(monkeypatch) -> None:
 def test_a_clean_tree_still_fails_on_a_stale_index(monkeypatch) -> None:
     """With the catalogs clean the verdict stays strict -- that is the shipped pair."""
     assert _stale_run(monkeypatch, dirty=False) == 1
+
+
+def test_the_readme_locale_numbers_match_the_index() -> None:
+    """The README is the first string a stranger reads, so --check now guards it.
+
+    Measured 2026-12-25: the README advertised "186 locales", two non-ISO codes
+    and "174 of the 186 ... at least 90%" while the data held 187 locales
+    (`goranski` had been added), three non-ISO codes and 185 of 187. The
+    generated page has been guarded since 2026-11-27; the paragraph never was,
+    which is why the same drift recurred.
+    """
+    module = _generator()
+
+    assert module.readme_drift(_index()["summary"]) == []
+
+
+def test_readme_drift_reports_an_old_locale_count(monkeypatch, tmp_path) -> None:
+    """The exact paragraph measured on 2026-12-25 must not pass the gate."""
+    module = _generator()
+    stale = tmp_path / "README.md"
+    stale.write_text(
+        "## 186 languages — measured, not advertised\n"
+        "\n"
+        "**186 locales** — all 184 ISO 639-1 codes plus `zh-hant` and `torbeski`, ten of\n"
+        "them right-to-left.\n"
+        "\n"
+        "Measured 2026-12-25: 174 of the 186 CLI catalogs are at least 90% translated,\n"
+        "185 of 186 at least 50%.\n"
+        "\n"
+        "## Install\n"
+        "\n"
+        "Nothing about languages below this heading is read.\n",
+        encoding="utf-8",
+    )
+    monkeypatch.setattr(module, "README", stale)
+
+    joined = " | ".join(module.readme_drift(_index()["summary"]))
+
+    assert "186 languages" in joined
+    assert "**186 locales**" in joined
+    assert "174 of 186" in joined
+    assert "185 of 186" in joined
+
+
+def test_readme_drift_names_an_omitted_non_iso_locale(monkeypatch, tmp_path) -> None:
+    """Adding a locale to `_languages.json` must force the named list to move.
+
+    Measured 2026-12-25: `goranski` was declared and registered on the desktop
+    while the README still named only `zh-hant` and `torbeski` -- the totals
+    alone would not have caught it, the membership has to be checked.
+    """
+    module = _generator()
+    text = (REPO / "README.md").read_text(encoding="utf-8")
+    assert "`goranski`" in text, "fixture precondition: the README names goranski"
+
+    stale = tmp_path / "README.md"
+    stale.write_text(text.replace("`goranski`, ", "", 1), encoding="utf-8")
+    monkeypatch.setattr(module, "README", stale)
+
+    problems = module.readme_drift(_index()["summary"])
+
+    assert any("omits declared locale" in p and "goranski" in p for p in problems), problems
