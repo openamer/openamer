@@ -5,6 +5,14 @@ import wave
 from pathlib import Path
 
 import numpy as np
+import pytest
+
+# oa_studio renders with scipy.signal, and scipy is deliberately NOT a core
+# dependency (pyproject.toml: "only packages used by EVERY session belong in
+# dependencies"). Without this guard the import below raises ModuleNotFoundError
+# during collection, which kills the whole CI slice instead of skipping one
+# file. Locally, where scipy is installed, every test below really runs.
+pytest.importorskip("scipy", reason="oa_studio needs scipy.signal; optional dep")
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 import oa_studio as S
