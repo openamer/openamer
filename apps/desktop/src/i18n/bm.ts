@@ -2291,55 +2291,55 @@ I k'a kura n'i b'a fɛ k'a sigi ${mode} default na.`,
           title: 'Kuman sôrô sôrô-kuman sôrô'
         },
         'challenge-assumptions': {
-          body: 'List every assumption this plan makes about [area]. Mark which ones are verified and which are guesses.',
-          title: 'Expose hidden assumptions'
+          body: 'Nin ɲɛtaa bɛ danfara minnu jate [area] la, i bɛ u bɛɛ lisɛ. I bɛ minnu dafara ni minnu ye fili ye, u jira.',
+          title: 'Danfara gundonw jira'
         },
         'whats-missing': {
-          body: 'What is missing here to call [goal] done? Name gaps in evidence, tests, docs and error handling separately.',
-          title: 'What is still missing'
+          body: 'Mun bɛ yen walisa ka [goal] wele ka ba? I bɛ farali jira dalilu, sɛgɛsɛgɛli, gafew ni filiw kɔlɔsili la, u danfara.',
+          title: 'Mun bɛ yen fɔlɔ'
         },
         'decision-record': {
-          body: 'Write a short decision record for [decision]: context, options considered, choice, consequences, and what would reverse it.',
-          title: 'Write a decision record'
+          body: 'Sɛbɛn sabatidɔn gafe surun [decision] ye: kɔnɔkow, lajɛlen sugandiw, sugandi, kɔfɛta, ani mun bɛ se ka a dan.',
+          title: 'Sɛbɛn sabatidɔn gafe'
         },
         'second-opinion': {
-          body: 'Act as a skeptical reviewer of [plan or code]. Where would you bet it breaks first, and what is the cheapest guard against that?',
-          title: 'Get a second opinion'
+          body: 'Kɛ [ɲɛtaa walima koodi] lajɛbaga fili-fili ye. I bɛ a jate a bɛ tɛmɛ yɔrɔ jumɛn fɔlɔ, ani a kɔlɔsili min liwɛrɛ tɛmɛnen?',
+          title: 'Ka hakili fila ta'
         },
         'plan-my-day': {
-          body: 'Sort the open work in this project by impact and pick the three things I should do today, with the reason for each.',
-          title: 'Plan my day'
+          body: 'Ka ba minnu bɛ yen nin porojɛti la, i bɛ u danfara nɔgɔya la, ka fɛn saba sugandi minnu n bɛ kɛ bi, ni u dalilu fɔɔ.',
+          title: 'N ka don ɲɛtaa'
         },
         'summarize-thread': {
-          body: 'Summarize this conversation: decisions made, open questions, and what happens next. Keep it under 150 words.',
-          title: 'Summarize this thread'
+          body: 'Ka nin baro surun: sabatidɔnw minnu kɛra, nyinɛgɛli minnu bɛ yen, ani mun bɛ na a kɔ. Ka a kɛ kuma 150 kɔnɔ.',
+          title: 'Sɔrɔmali ɲɛ sɛbɛn na'
         },
         'draft-reply': {
-          body: 'Draft a reply to [message] in my voice: short, factual, no filler. Name the one thing I still need from them.',
-          title: 'Draft a reply'
+          body: 'Sɛbɛn kɛmɛ ɲɛ [message] na, bɛ nɲɔn ka fanga: makamugu, kɛfɛ, niɲɛn bɛrɛ. Wɛrɛ kelen ye bɛ fɔlɔ aw bɛ mɔgɔ ye.',
+          title: 'Sɛbɛn kɛmɛ'
         },
         checklist: {
-          body: 'Turn [goal] into an ordered checklist with a verification step per item, so nothing can be marked done without evidence.',
-          title: 'Turn this into a checklist'
+          body: "Ɯasi [goal] bɛ ka ɲuman listɛ, bɛnkan kɛnɛ dɔɔn kɛfɛyɛrɛ fɔlɔ, ka k'a sɛn dɔɔn bila fɔlɔ.",
+          title: 'Ɯasi ɲɛ na bɛ ka listɛ'
         },
         'meeting-notes': {
-          body: 'Turn these notes into action items with owner and next step, then list what is still undecided.',
-          title: 'Notes into actions'
+          body: 'Ɯasi ɲɛ note ɲɛw bɛ ka kɛnɛ dɔɔn, bɛnkan kɛnɛ dɔɔn ka mɔgɔ sɛbɛn, o bɛna aw bɛ ka mɔgɔ bɛ minɛ sɛbɛn.',
+          title: 'Note ɲɛw bɛ ka kɛnɛ dɔɔn'
         },
         'resume-work': {
-          body: 'Read the current state of this project and tell me exactly where we stopped, what is verified, and the single next step.',
-          title: 'Resume where we stopped'
+          body: "Ɲɛ ɲɛ projet na ɲuman ɲɛw sɔrɔ, o bɛna fanga kɛnɛ wa n'an sɔrɔ, minɛ kɛfɛyɛrɛ la, o bɛna kɛnɛ kelen ye.",
+          title: "Kontinwɛ ka wa n'an sɔrɔ"
         },
         'find-open-todos': {
-          body: 'Search this project for TODO, FIXME and half-finished code paths, then rank them by risk if left alone.',
-          title: 'Find open ends'
+          body: 'Ɲɛ ɲɛ projet na ɲɛw sɔrɔ TODO, FIXME ni code minɛ tɛmɛna, o bɛna minɛ ɲuman na fanga ka ɲɛnɲɛ.',
+          title: 'Ɲɛ aw bɛ ka bɛ minɛ tɛmɛ'
         },
         'recap-session': {
-          body: 'Recap the last session on [topic]: what changed on disk, what was only claimed, and what still needs proof.',
-          title: 'Recap the last session'
+          body: 'Sɔrɔmali ɲɛ sɛnsɛn kɛnɛna ɲɛ [topic]: minɛ bɛna fanga ɲɛ diski la, minɛ bɛna kɛmɛ dɔɔn dɔrɔn, o bɛna minɛ bɛ ka fɔlɔ kɛfɛyɛrɛ.',
+          title: 'Ka session laban kɔsɛbɛn'
         },
         'catch-up-changes': {
-          body: 'Show me what changed in this repo since [date or commit] and separate behaviour changes from refactors and formatting.',
+          body: 'Ka jira n ye mun yɛlɛma nin repo kɔnɔ bɔ [donni wala commit] la, ka jɔyɔrɔ yɛlɛmaw ni koodi labɛnni ni sɛbɛnnikɛcogo yɛlɛmaw ka danfara.',
           title: 'Yiriwa nyininyala'
         },
         'restore-context': {
@@ -2348,11 +2348,11 @@ I k'a kura n'i b'a fɛ k'a sigi ${mode} default na.`,
         },
         'code-review': {
           body: "Yiriwa nyininyala k'a kura k'a kura k'a kura: minnu be kɛ, minnu t'a la, ani tests minnu t'a la. I bɛnna k'a fɔ cogo di, file ani line ma.",
-          title: 'Code review'
+          title: 'Koodi sɛgɛsɛgɛli'
         },
         'implementation-plan': {
           body: "Implementation plan kura k'a kura k'a kura sani k'a kɛ: files, yiriwa cogo, risks, ani cogo di ka k'a kura.",
-          title: 'Implementation plan'
+          title: 'Kɛcogo ɲɛnabɔ'
         },
         'explain-this': {
           body: "I fɔ cogo di ka mun kɛ ani i yila key files ma: entry point, data flow, ani minnu t'a kura.",
@@ -2404,67 +2404,67 @@ I k'a kura n'i b'a fɛ k'a sigi ${mode} default na.`,
         },
         'update-deps': {
           body: "Update [dependency] ka kɛ version kura ye, a kɛ checks, k'a fɔ mun na a kɛra kuman",
-          title: 'Update dependencies'
+          title: 'Ka dɛpandansiw yɛlɛma'
         },
         'format-pass': {
           body: "Kɛ formatter [path] kan k'a kɛ commit kelen ye. A dɔn ko formatting dɔn don",
-          title: 'Formatter-only pass'
+          title: 'Ka sɛbɛnnikɛcogo dɔrɔn kɛ'
         },
         'tour-codebase': {
           body: "N'a dɔn k'a fɔ mun na codebase in bɛ kɛ: file duuta (5) min bɛ a dɔn, a kɛ a kɛnɛya la, sentence kelen kelen",
-          title: 'Tour the codebase'
+          title: 'Ka koodi kɔnɔ taama'
         },
         'teach-concept': {
           body: "N'a dɔn [concept] kan, k'a kɛ [related thing] kɔfɛ, example kelen na k'a fɔ mun na a bɛ kɛ",
-          title: 'Teach me the concept'
+          title: 'Ka n kalan kɔnɔkow la'
         },
         'trace-dataflow': {
           body: "A dɔn [value] k'a fɔ mun na a bɛ bɔ, yɛrɛ k'a fɔ mun na a bɛ kɛ. A fɔ file k'a fɔ function",
-          title: 'Trace the data flow'
+          title: 'Ka data bɔcogo nɔɔ ta'
         },
         'quiz-me': {
           body: "N'a kɛ quiz [topic] kan, question duuta (5) min bɛ kɛ kuman, k'a fɔ mun na n'ma",
-          title: 'Quiz me'
+          title: 'Ka n ɲininka'
         },
         'reading-list': {
           body: "N'a fɔ reading list [topic] kan: primary sources dɔn, k'a fɔ mun na a bɛ fɔ",
-          title: 'Curate a reading list'
+          title: 'Ka kalan listi labɛn'
         },
         'profile-hotpath': {
           body: "Profile [path or function] k'a fɔ top three costs. A kɛ mɔgɔ k'a dɔn k'a fɔ mun na a bɛ kɛ",
-          title: 'Profile the hot path'
+          title: 'Ka sira teli profili'
         },
         'reduce-tokens': {
           body: "Kɛ [prompt or request] token cost k'a kɛ a kuman ye, nka a kuman k'a fɔ. A dɔn sate a banyi",
-          title: 'Reduce token cost'
+          title: 'Jaabi token kɛra'
         },
         'cache-plan': {
           body: "Design cache [call]: key, invalidation, staleness risk k'a fɔ test min bɛ a dɔn",
-          title: 'Add a cache'
+          title: 'Ɲɛn cache dɔɔ'
         },
         'query-tuning': {
-          body: 'Make [query] faster and show the plan before and after. If the plan does not change, say so and stop.',
-          title: 'Tune the query'
+          body: 'Ɲɛn [query] ka fana nɔgɔ, o wa plan bɛɛ fɔ ni kɛn ɲɛ. Ni plan ma sɛmɛntɛ, i fo kɛn o dɔɔ ka stop.',
+          title: 'Lajɛ query'
         },
         'bundle-size': {
-          body: 'Explain what made [bundle] grow by [size] and remove it without changing behaviour. Prove the size difference.',
-          title: 'Shrink the bundle'
+          body: 'Kɛn [bundle] ka bon [size] la, o dɔn kɛn ye? O dɔn bɔ, ka comportement ma sɛmɛntɛ. Ka [size] difɛrɛnsi prove.',
+          title: 'Jaabi bundle bon'
         },
         'set-tone': {
-          body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
-          title: 'Set the tone'
+          body: 'Dɔɔnin ɲɛ, i na so jaabi [tone, e.g. blunt and short] la. Ka code ni commits kɛ English la.',
+          title: 'Lajɛ ton'
         },
         'set-format': {
-          body: 'Answer with the result first, then at most three supporting lines. No preamble, no summary at the end.',
-          title: 'Set the answer format'
+          body: 'So jaabi bɛɛ fɔ ni kɛn ɲɛ, o bɛɛ kɛn ɲɛw mɛn kɛn sɔbɔ ni tɛmɛnen. Ka preamble ni ka summary kɛn fin na.',
+          title: 'Lajɛ jaabi format'
         },
         'define-boundaries': {
-          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
-          title: 'Define do and do not'
+          body: 'Ɲɛn ka remember ye rules fɔ projeti sɔfɛma: [do this] bɛɛ bɛ, [do that] ma bɛ. O kɛ fɔ ka kɛn ɲɛntɛya.',
+          title: 'Lajɛ ka bɛ ni ka ma bɛ'
         },
         'remember-context': {
-          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
-          title: 'Remember this context'
+          body: 'Nin mara kunnafoni bɛ jɛ la: [fact]. A baara don sesɔn nataw la, i kana ɲininka.',
+          title: 'Nin kunnafoni hakili la'
         },
         'explain-my-style': {
           body: 'Kalan n ka mensaji labanw, ka n ka baarakɛcogo ɲɛfɔ ni kɔnɔmɔgɔ duuru ye, o kɔ, ka fɔ n ye i ka mun falen walisa a ka bɛn a ma.',
