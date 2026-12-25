@@ -88,7 +88,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `ny` | Chichewa | Chichewa | 95% | 83% | LTR |
 | `cu` | Словѣньскъ | Church Slavic | 94% | 97% | LTR |
 | `cv` | Чӑвашла | Chuvash | 94% | 66% | LTR |
-| `kw` | Cornish | Cornish | 92% | 85% | LTR |
+| `kw` | Cornish | Cornish | 92% | 80% | LTR |
 | `co` | Corsu | Corsican | 94% | 80% | LTR |
 | `cr` | Cree | Cree | 90% | 73% | LTR |
 | `hr` | Hrvatski | Croatian | 93% | 98% | LTR |
@@ -160,7 +160,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `ms` | Bahasa Melayu | Malay | 92% | 96% | LTR |
 | `ml` | മലയാളം | Malayalam | 96% | 97% | LTR |
 | `mt` | Malti | Maltese | 95% | 81% | LTR |
-| `gv` | Manx | Manx | 93% | 84% | LTR |
+| `gv` | Manx | Manx | 93% | 87% | LTR |
 | `mi` | Te Reo Māori | Maori | 95% | 97% | LTR |
 | `mr` | मराठी | Marathi | 94% | 97% | LTR |
 | `mh` | Kajin M̧ajeļ | Marshallese | 95% | 97% | LTR |
@@ -220,7 +220,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `bo` | བོད་སྐད | Tibetan | 94% | 97% | LTR |
 | `ti` | ትግርኛ | Tigrinya | 95% | 96% | LTR |
 | `to` | Lea faka-Tonga | Tonga | 94% | 89% | LTR |
-| `torbeski` | Torbeški | Torbeški | 95% | 97% | LTR |
+| `torbeski` | Torbeški | Torbeški | 95% | 96% | LTR |
 | `zh-hant` | 繁體中文 | Traditional Chinese | 96% | 99% | LTR |
 | `ts` | Xitsonga | Tsonga | 93% | 76% | LTR |
 | `tn` | Setswana | Tswana | 92% | 97% | LTR |
@@ -241,5 +241,5 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `xh` | isiXhosa | Xhosa | 95% | 97% | LTR |
 | `yi` | ייִדיש | Yiddish | 96% | 73% | RTL |
 | `yo` | Yorùbá | Yoruba | 96% | 80% | LTR |
-| `za` | Vahcuengh | Zhuang | 96% | 74% | LTR |
+| `za` | Vahcuengh | Zhuang | 96% | 76% | LTR |
 | `zu` | isiZulu | Zulu | 95% | 97% | LTR |

@@ -2143,10 +2143,10 @@ Faagyl blank dy curryr ${mode} default.`,
       insertHint: 'air prompt, cur e ayn y composaid',
       topics: {
         analyze: 'Anallyze',
-        ask: 'Ask',
+        ask: 'Fenee',
         assist: 'Kione',
         followUp: 'Yn-curragh',
-        code: 'Code',
+        code: 'Cood',
         create: 'Curragh',
         edit: 'Skeeal',
         learn: 'Ynnsagh',
@@ -2234,106 +2234,106 @@ Faagyl blank dy curryr ${mode} default.`,
         },
         'catch-up-changes': {
           body: "Taak dy chooilley cad ta chynkyn ayns y repo shoh er [date or commit], as taak yn c'hang separate etree dy chynkyn behaviour as refactors as formating.",
-          title: 'Catch up on changes'
+          title: 'Curragh y chanyshen'
         },
         'restore-context': {
-          body: 'Rebuild my context for [task] from the repo and the notes: what it does, how it is tested, and where it usually breaks.',
-          title: 'Restore my context'
+          body: "Asleegh my choontestagh son [task] ass y repo as y nooten: cree ny obbyr, kia chovvaa eh cur er-test, as crai t'eh cur lhiat.",
+          title: 'Asleegh my choontestagh'
         },
         'code-review': {
-          body: 'Review the current change for regressions, dropped edge cases and missing tests. Report findings by severity, with the file and line.',
-          title: 'Code review'
+          body: 'Review y chanyshen current son regressions, edge cases curred as testyn curred. Cur report dy severity, lessee y file as y lynn.',
+          title: 'Review code'
         },
         'implementation-plan': {
-          body: 'Write a short implementation plan before touching code: files, order of changes, risks, and how each step is verified.',
-          title: 'Implementation plan'
+          body: 'Screeu plan curail bwaagh raish ny code: fileyn, orrylaa ny chanyshen, risgan, as kia cur er-verifyt gach step.',
+          title: 'Plan curail'
         },
         'explain-this': {
-          body: 'Explain how this works and point me to the key files: entry point, data flow, and the non-obvious part.',
-          title: 'Explain this code'
+          body: 'Explain kia dree eh shoh as cur curragh dy y fileyn kione: entry point, data flow, as y part ny nish-obbyr.',
+          title: 'Explain y code shoh'
         },
         'write-tests': {
-          body: 'Write the tests this change is missing, including one that fails before the fix. Run them and show the output.',
-          title: 'Write the missing tests'
+          body: "Screeu y testyn t'eh curred, lhiat yn ynnyne t'eh failly raish y fix. Cur ad er-run as cur y output dy ve lhiat.",
+          title: 'Screeu y testyn curred'
         },
         'find-bug': {
-          body: 'Find why [symptom] happens. Form one hypothesis at a time, prove or kill it with a measurement, and only then change code.',
-          title: 'Find the bug'
+          body: 'Find kia vel [symptom] happen. Cur hypothesis aynnyne, prove ny kill eh lessee measurement, as ny shoh cur chanyshen dy y code.',
+          title: 'Find y bug'
         },
         'tighten-diff': {
-          body: 'Reduce this change to the smallest diff that solves the problem. List what you would leave out and why.',
-          title: 'Keep the diff small'
+          body: "Cur y chanyshen shoh dy y smallest diff t'eh solve y problem. List kia vel oo cur curred as kia why.",
+          title: 'Cur y diff beg'
         },
         'scaffold-feature': {
-          body: 'Scaffold [feature] end to end: data model, entry point, tests and docs. Name every file you create.',
-          title: 'Scaffold a feature'
+          body: "Scaffold [feature] end to end: data model, entry point, testyn as docs. Cur ennym dy gach file t'oo screeu.",
+          title: 'Scaffold feature'
         },
         'write-readme': {
-          body: 'Write a README for this project: what it does, how to run it, how to verify it works, and the known limits.',
-          title: 'Write the README'
+          body: 'Screeu README son project shoh: cree ny obbyr, kia cur eh er-run, kia cur er-verifyt, as y limits curred.',
+          title: 'Screeu y README'
         },
         'api-endpoint': {
-          body: 'Add an endpoint for [resource]: route, validation, error cases and a test per case. Follow the existing patterns.',
-          title: 'Add an endpoint'
+          body: 'Cur endpoint son [resource]: route, validation, error cases as test son gach case. Cur patterns existing.',
+          title: 'Cur endpoint'
         },
         'ui-component': {
-          body: 'Build [component] with the existing primitives: states for loading, empty, error and full, plus keyboard access.',
-          title: 'Build a UI component'
+          body: 'Build [component] lessee primitives existing: states son loading, empty, error as full, as keyboard access.',
+          title: 'Troyd y component UI'
         },
         'sample-data': {
-          body: 'Generate realistic sample data for [entity]: 20 rows that expose the edge cases the UI must survive.',
-          title: 'Generate sample data'
+          body: 'Crou data sample realistic son [entity]: 20 raeney a choudley ny casedan oar a chaar da y UI survive.',
+          title: 'Crou data sample'
         },
         'rename-across': {
-          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
-          title: 'Rename across the codebase'
+          body: 'Reyrn [old name] dys [new name] aynt dy goll eh, ag includey tests, docs as config. Taal y leistyr a roaibh editing.',
+          title: 'Reyrn myrslane y codebase'
         },
         'extract-function': {
-          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
-          title: 'Extract a function'
+          body: "Tar [block] ayns feanction a chur nenn ayn, les y test. Coinn y clystaghyr ynydd as cur taal c'reagh y nenn.",
+          title: 'Tar feanction'
         },
         'migrate-api': {
-          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
-          title: 'Migrate to the new API'
+          body: 'Imreir [call site] dys [new API]. Coinn y leistyr dy goll clystaghyr as claar goll dy goll les y test.',
+          title: 'Imreir dys y API noa'
         },
         'update-deps': {
-          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
-          title: 'Update dependencies'
+          body: 'Soorrey [dependency] dys y version compatibyl noa, cur y checks, as cur shilley creaghaneaght ayns y diff a chreagh eh.',
+          title: 'Soorrey dependencies'
         },
         'format-pass': {
-          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
-          title: 'Formatter-only pass'
+          body: 'Cur y formateyr er [path] myr a commit separate dy choghy yn troyd as yn gleann. Preev y diff dy ben format only.',
+          title: 'Pass format only'
         },
         'tour-codebase': {
-          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
-          title: 'Tour the codebase'
+          body: "Cur my dy goll tour linnagh y codebase shoh: y five feilan a dreills da y most d'e, myr y royr myrraid, les y un vrynnagh each.",
+          title: 'Tour y codebase'
         },
         'teach-concept': {
-          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
-          title: 'Teach me the concept'
+          body: 'Cur my dy goll [concept] ayns taa dy goll a dy goll dy [related thing], les y un shampley oolit as y un trap.',
+          title: 'Cur my dy goll y concept'
         },
         'trace-dataflow': {
-          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
-          title: 'Trace the data flow'
+          body: "Track [value] o shen taa da d'enter y system dys taa da ve storit as renderit. Ainm each hop les y feil as y feanction.",
+          title: 'Track y flow data'
         },
         'quiz-me': {
-          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
-          title: 'Quiz me'
+          body: "Ceist my er [topic] les five ceistyn a chreaghyn dy hyndey, as cur myrys dy cheshtyn a v'n miss.",
+          title: 'Ceist my'
         },
         'reading-list': {
-          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
-          title: 'Curate a reading list'
+          body: 'Cur my dy goll leistyr linn ghooer er [topic]: y prenn-choonceys a roaibh, son each un creagh da freh as creagh da nyn.',
+          title: 'Cur leistyr linn'
         },
         'profile-hotpath': {
-          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
-          title: 'Profile the hot path'
+          body: 'Profile [path or function] as ainm y three costs as ooish ayns coinn ooissyn. Cur neen nea chyn daa gys y measurement a ve troyd mar gys ayd.',
+          title: 'Profile y path teth'
         },
         'reduce-tokens': {
-          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
-          title: 'Reduce token cost'
+          body: 'Giare letheh cost token [greimmey ny aghin] gyn coayl ny ayrnyn ta caghlaa yn ansoor. Taishbyr y roish as y lurg.',
+          title: 'Cur sheese cost token'
         },
         'cache-plan': {
-          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
+          body: 'Kiarail y cache son [eam]: yn ogher, neuvalidaghey, gaue shennid as y trial ta prowal nagh vod lhaih shenn taghyrt.',
           title: 'Currygloo cache'
         },
         'query-tuning': {
@@ -2366,23 +2366,23 @@ Faagyl blank dy curryr ${mode} default.`,
         },
         'release-checklist': {
           body: 'Curryloo y release checklist son [version]: curryloo dy vel verified, curryloo dy vel ships, curryloo dy vel announced, as y rollback trigger.',
-          title: 'Release checklist'
+          title: 'Rolley sheckal son lhieggan'
         },
         'migration-plan': {
           body: 'Curryloo y migration plan son [change]: order dy steps, curryloo dy vel runs twice safely, as curryloo dy vel verify each stage.',
-          title: 'Migration plan'
+          title: 'Plean arraghey'
         },
         'test-plan': {
           body: 'Curryloo y test plan son [feature]: y cases dy vel matter, one test each, as curryloo dy vel write first.',
-          title: 'Test plan'
+          title: 'Plean trial'
         },
         'risk-register': {
           body: 'Curryloo y risks dy [plan] with likelihood, impact as y cheapest early signal son each.',
-          title: 'Risk register'
+          title: 'Reggish gaue'
         },
         'rollback-plan': {
           body: 'Curryloo y rollback plan son [change]: exact steps back, curryloo dy vel data must be preserved, as curryloo dy vel prove y rollback worked.',
-          title: 'Rollback plan'
+          title: 'Plean aachass'
         },
         'debug-repro': {
           body: 'Curr y choillishyn jeughey dy [bug] as cur eh dy sheylynn. Cha nel y chlooddyr dy goll dy lhiat tra dy vel y choillishyn reliable.',

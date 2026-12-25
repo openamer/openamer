@@ -26,9 +26,9 @@ export const ln = defineLocale({
       sshIncompleteHost: 'Banga hôte SSH oyo koyikola.',
       sshErrUnreachable: 'Ekotambwisa teyo hôte kati ya SSH. Checkiya hôte, porti, na réseau woyoko.',
       sshErrAuth:
-        'SSH authentication failed. Load your key into the ssh-agent (ssh-add) or set an IdentityFile in ~/.ssh/config — OpenAmer runs ssh non-interactively.',
+        'Kozwa nzela ya SSH elongaki. Tyá clé na yo na ssh-agent (ssh-add) to tyá IdentityFile na ~/.ssh/config — OpenAmer esalaka ssh na ndenge ya kozanga kosolisa moto.',
       sshErrHostKey:
-        'The host key has CHANGED since you last connected. Verify this is expected, then run ssh-keygen -R <host> and reconnect.',
+        'Clé ya host EBONGWANI banda connexion na yo ya suka. Talá ete yango ezali normal, sima salá ssh-keygen -R <host> mpe kangana lisusu.',
       sshErrNotInstalled:
         'OpenAmer etali te na remote host. Tiela yango (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) to tiela yango nzela ya OpenAmer.',
       sshErrPlatform:
@@ -59,7 +59,7 @@ export const ln = defineLocale({
       remoteAuthHint:
         'Ba gateway ya hosted basalelaka OAuth to kombo mpe password; ba self-hosted bakoki kosalela session token.',
       cloudDesc:
-        'Sign in once to OpenAmer Cloud and pick from the agents on your account — no URL to paste.',
+        'Kokota mbala moko na OpenAmer Cloud mpe pona ba agents oyo ezali na compte na yo — URL ya kopaste ezali te.',
       cloudSignIn: 'Kɔngɛla na OpenAmer Cloud',
       cloudSignedIn: 'Oko kɔngɛlaki na OpenAmer Cloud',
       cloudNeedsSignIn: 'Kɔngɛla na OpenAmer Cloud mba komona agɛnti oyo kati na kɔnti na yo.',
@@ -374,7 +374,7 @@ export const ln = defineLocale({
       backdropDesc: 'Eloko ya statwè oyo ile eye mbande ya maloba.',
       embedsTitle: 'Embèdè li an lînda',
       embedsDesc:
-        'Rich previews load from third-party sites (YouTube, X, …). Ask shows a placeholder until you allow each one; Always loads them automatically; Off keeps plain links.',
+        'Ba previews ya kitoko ekɔtaka uta na ba sites ya bato misusu (YouTube, X, …). Tuna elakisaka esika ya kokutana tii okopesa nzela na moko moko; Ntango nyonso ekɔtisaka yango automatiquement; Kokanga etikaka ba liens ya pete.',
       embedsAsk: 'Kibali',
       embedsAlways: 'Mbala',
       embedsOff: 'Bofunda',
@@ -397,7 +397,7 @@ export const ln = defineLocale({
         intro:
           'Zwa mwa moke ya animated petdex oyo ekotambola na OpenAmer — ekoluka soki tools ezali kosala, ekosepela soki esali malamu, mpe ekokitisa motema soki ezali na erreur.',
         restartHint:
-          'Pets need a quick restart — the running app started before this feature was added. Quit and reopen OpenAmer, then come back here.',
+          'Ba Pets esengeli restart ya noki — app oyo ezali kotambola ebandaki liboso ya feature oyo ebakisamaki. Kobima mpe kofungola OpenAmer lisusu, sima zonga awa.',
         on: 'Bongo',
         off: 'Bofunda',
         scaleTitle: 'Bocale',
@@ -1659,7 +1659,7 @@ export const ln = defineLocale({
     search: 'Filitra motambwisi na modèle...',
     noModels: 'Modèle teyimbu.',
     addProvider: 'Yongeza motambwisi',
-    loadFailed: 'Could not load models',
+    loadFailed: 'Tokokaki te kokɔtisa ba modèles',
     noAuthenticatedProviders: 'Motambwisi teyimbu moko ya kondwisa.',
     proNeedsSubscription: 'Modèle Pro ezingala OpenAmer ya mboka.',
     free: 'Mboka',
@@ -1820,7 +1820,7 @@ export const ln = defineLocale({
       error: 'Kota esimbi'
     },
     checking: 'Talala kota…',
-    checkFailedTitle: 'Couldn’t check for updates',
+    checkFailedTitle: 'Tokokaki te kontrôlé ba mises à jour',
     tryAgain: 'Koba lisusu',
     notAvailableTitle: 'Kota ezali',
     unsupportedMessage: 'Version oyo ya OpenAmer ekotaki esala kota na mosala na app.',
@@ -1942,7 +1942,7 @@ export const ln = defineLocale({
   errors: {
     genericFailure: 'Kosa moninga',
     boundaryTitle: 'Koba moninga na interface',
-    boundaryDesc: 'The view hit an unexpected error. Your chats and settings are safe.',
+    boundaryDesc: 'Vue ekutani na erreur oyo ekanamaki te. Ba chats mpe ba paramètres na yo ezali na libateli.',
     reloadWindow: 'Recharger fenêtre',
     openLogs: 'Zamba ba journal'
   },

@@ -2247,7 +2247,7 @@ Lad stå tomt for at beholde ${mode} standarden.`,
     promptLab: {
       title: 'Promptlab',
       description: 'Søg, gennemse efter emne, eller gem dine egne prompts.',
-      searchPlaceholder: 'Find prompts',
+      searchPlaceholder: 'Find prompter',
       saved: 'Gemte prompts',
       savedEmpty: 'Ingen gemte prompts endnu',
       topicsTitle: 'Emner',

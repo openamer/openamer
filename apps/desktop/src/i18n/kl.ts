@@ -2528,43 +2528,43 @@ ${mode}-p nalinginnaasumik inissitaa atorumallugu imaqartinnagu qimallugu.`,
         },
         'release-checklist': {
           body: '[version]-mi release-mik checklist-imik atuarsillugu: imaluarpoq, imaluarpoq, imaluarpoq, imaluarpoq.',
-          title: 'Release checklist'
+          title: 'Utaqqissutit checklist'
         },
         'migration-plan': {
           body: '[change]-mi migration-mik plan-imik atuarsillugu: pisutit, imaluarpoq, imaluarpoq.',
-          title: 'Migration plan'
+          title: 'Nuutaanneq plan'
         },
         'test-plan': {
           body: '[feature]-mi test-mik plan-imik atuarsillugu: imaluarpoq, imaluarpoq, imaluarpoq.',
-          title: 'Test plan'
+          title: 'Pingartuttuunneq plan'
         },
         'risk-register': {
           body: '[plan]-mi risk-it: imaluarpoq, imaluarpoq, imaluarpoq.',
-          title: 'Risk register'
+          title: 'Risiko-rubrett'
         },
         'rollback-plan': {
           body: '[change]-mi rollback-mik plan-imik atuarsillugu: imaluarpoq, imaluarpoq, imaluarpoq.',
-          title: 'Rollback plan'
+          title: 'Atuarsimanneq plan'
         },
         'debug-repro': {
           body: '[bug]-mik reproduction-imik imaluarpoq.',
-          title: 'Build a reproduction'
+          title: 'Reproduction build'
         },
         'read-stacktrace': {
           body: 'Stack trace-imik atuarsillugu, imaluarpoq, imaluarpoq.',
-          title: 'Read the stack trace'
+          title: 'Stack trace atuarsigut'
         },
         'flaky-test': {
           body: '[test]-mi flaky-mik imaluarpoq: imaluarpoq, imaluarpoq, imaluarpoq.',
-          title: 'Tame a flaky test'
+          title: 'Flaky test qaqqut'
         },
         'env-diff': {
           body: '[thing]-mi environment-it imaluarpoq: imaluarpoq, imaluarpoq, imaluarpoq, imaluarpoq.',
-          title: 'Compare environments'
+          title: 'Environments takuuttut'
         },
         'recover-state': {
           body: 'State-imik imaluarpoq: [symptom]. Imaluarpoq, imaluarpoq, imaluarpoq.',
-          title: 'Recover a broken state'
+          title: 'Broken state nuussut'
         }
       }
     }

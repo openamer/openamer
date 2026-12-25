@@ -1425,7 +1425,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       newPrompt: 'Prompt ap',
       newPromptTitle: 'Taitel',
       newPromptBody: 'Text ke prompt kuno [placeholders]',
-      savePrompt: 'Save prompt',
+      savePrompt: 'Kōjparok kōnono in kōm̧m̧an',
       cancelPrompt: 'Kati',
       bookmark: 'Bookmark ke prompt',
       unsavePrompt: 'Kati bookmark',
@@ -1646,7 +1646,7 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
         },
         'define-boundaries': {
           body: 'Remember rules: always [do this], never [do that]. Apply without asking.',
-          title: 'Define do and do not'
+          title: 'Kōmeļeļe kōm̧m̧an im jab kōm̧m̧an'
         },
         'remember-context': {
           body: 'Store durable context: [fact]. Use in future sessions.',

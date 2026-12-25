@@ -2480,19 +2480,19 @@ Jäta tühjaks, et hoida ${mode} vaikimisi.`,
         },
         'release-checklist': {
           body: 'Wra release checklist na [version]: nu si wònyo, nu si wòaɖo, nu si wòagblɔ, kple nu si wòawɔ ne nu meyi nyuie o.',
-          title: 'Release checklist'
+          title: 'Ŋuɖeɖe ƒe kpɔkpɔŋkɔ'
         },
         'migration-plan': {
           body: 'Wra migration plan na [change]: nuwɔwɔwo ƒe gɔmeɖoɖo, nu si wòawɔ dvẽ dvẽ be wòayi nyuie, kple nu si wòawɔ be wòanyo nuwɔwɔ ɖeka ɖeka.',
-          title: 'Migration plan'
+          title: 'Ʋuʋu ƒe ɖoɖo'
         },
         'test-plan': {
           body: 'Wra test plan na [feature]: nuwo si dziɖe, test ɖeka na ɖeka, kple eye wòawɔ eyiatɔ gbã.',
-          title: 'Test plan'
+          title: 'Dodokpɔ ƒe ɖoɖo'
         },
         'risk-register': {
           body: 'Li nu gbeɖe si dziɖe le [plan] me kple nu si wòawɔ, nu si wòagblɔ, kple nu gblɔmewo si dziɖe tso gbɔme.',
-          title: 'Risk register'
+          title: 'Afɔku ƒe ŋkɔŋlɔ'
         },
         'rollback-plan': {
           body: 'Ŋlɔ trɔyi ƒe ɖoɖo na [change]: mɔɖeɖe pɛpɛwɔwɔ le megbe, nyatakaka kawo la woakpɔ wo ɖo, kple ale si woatsɔ aɖe kpe le be trɔyi la wɔ dɔ.',

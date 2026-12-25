@@ -2888,23 +2888,23 @@ Blank aullaq ${mode} default-mun.`,
         },
         'release-checklist': {
           body: 'Release checklist [version]: verified, ships, announced, rollback trigger.',
-          title: 'Release checklist'
+          title: 'Qaimmaksran qauyisaut'
         },
         'migration-plan': {
           body: 'Migration plan [change]: steps, runs twice safely, verify stage.',
-          title: 'Migration plan'
+          title: 'Nuuttitaasran naunaitkut'
         },
         'test-plan': {
           body: 'Test plan [feature]: cases, one test, first write.',
-          title: 'Test plan'
+          title: 'Mimisaut naunaitkut'
         },
         'risk-register': {
           body: 'Risks [plan]: likelihood, impact, early signal.',
-          title: 'Risk register'
+          title: 'Aqtuqsinnaktut qauyisaut'
         },
         'rollback-plan': {
           body: 'Rollback plan [change]: steps back, data preserved, prove rollback.',
-          title: 'Rollback plan'
+          title: 'Utiqtittitaasran naunaitkut'
         },
         'debug-repro': {
           body: 'Bugit reproduction pilarutik. Repro reliable ittuqutik fix pilarutik.',
