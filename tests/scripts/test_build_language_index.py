@@ -181,3 +181,37 @@ def test_readme_drift_names_an_omitted_non_iso_locale(monkeypatch, tmp_path) -> 
     problems = module.readme_drift(_index()["summary"])
 
     assert any("omits declared locale" in p and "goranski" in p for p in problems), problems
+
+
+def test_the_landing_page_locale_numbers_match_the_index() -> None:
+    """docs/CNAME is openamer.com, so this is the page a stranger lands on.
+
+    Measured 2026-12-25: the hero metric and the languages card both said 186
+    with "zh-hant and torbeski", while the card linked to a generated page that
+    said 187 with three non-ISO codes.
+    """
+    module = _generator()
+
+    assert module.landing_drift(_index()["summary"]) == []
+
+
+def test_landing_drift_catches_the_old_landing_card(monkeypatch, tmp_path) -> None:
+    """The 2026-12-25 landing page must not pass the gate."""
+    module = _generator()
+    text = (REPO / "docs" / "index.html").read_text(encoding="utf-8")
+    stale = (
+        text.replace('data-count="187">187', 'data-count="186">186')
+        .replace("<h3>187 languages — measured</h3>", "<h3>186 languages — measured</h3>")
+        .replace("<code>goranski</code>, ", "")
+    )
+    assert stale != text, "fixture precondition: the landing page was edited"
+
+    page = tmp_path / "index.html"
+    page.write_text(stale, encoding="utf-8")
+    monkeypatch.setattr(module, "LANDING", page)
+
+    joined = " | ".join(module.landing_drift(_index()["summary"]))
+
+    assert "metric says 186" in joined
+    assert "card says 186" in joined
+    assert "omits: goranski" in joined

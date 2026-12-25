@@ -41,6 +41,7 @@ LANGUAGES_TS = I18N_DIR / "languages.ts"
 OUT_JSON = REPO / "website" / "static" / "api" / "languages.json"
 OUT_MD = REPO / "website" / "docs" / "reference" / "languages.md"
 README = REPO / "README.md"
+LANDING = REPO / "docs" / "index.html"
 
 # Right-to-left scripts. Measured from the locale set, not guessed: these are
 # the codes whose primary script is RTL.
@@ -377,6 +378,78 @@ def readme_drift(summary: dict) -> list[str]:
     return problems
 
 
+_LANDING_METRIC = re.compile(
+    r'<div class="num" data-count="(\d+)">\d+</div>\s*<div class="lbl">UI locales</div>'
+)
+
+
+def landing_drift(summary: dict) -> list[str]:
+    """Compare the locale numbers on the openamer.com landing page (docs/index.html).
+
+    `docs/CNAME` is `openamer.com` and the canonical link is `https://openamer.com/`,
+    so this file is the page a stranger lands on -- and its locale card linked to
+    the generated per-catalog page while advertising a different total. Measured
+    2026-12-25: the hero metric and the card both said 186 with "zh-hant and
+    torbeski", against 187 with three non-ISO codes.
+
+    Returns one readable message per disagreement, empty when the page agrees.
+    """
+    total = summary.get("locales_total") or 0
+    if not total:
+        return []  # nothing measured to compare against; not a verdict
+    try:
+        text = LANDING.read_text(encoding="utf-8")
+    except OSError as exc:
+        return [f"docs/index.html unreadable: {exc}"]
+
+    problems: list[str] = []
+
+    metric = _LANDING_METRIC.search(text)
+    if not metric:
+        problems.append("the 'UI locales' metric block is gone")
+    elif int(metric.group(1)) != total:
+        problems.append(f"the 'UI locales' metric says {metric.group(1)}, measured {total}")
+
+    card = re.search(r"<h3>(\d+) languages — measured</h3>(.*?)</p>", text, re.S)
+    if not card:
+        problems.append("the 'N languages — measured' card is gone")
+        return problems
+
+    if int(card.group(1)) != total:
+        problems.append(f"the languages card says {card.group(1)}, measured {total}")
+
+    body = re.sub(r"\s+", " ", card.group(2))
+
+    iso = re.search(r"all (\d+) ISO(?:&nbsp;| )639-1 codes", body)
+    want_iso = summary.get("iso_639_1_two_letter")
+    if not iso or int(iso.group(1)) != want_iso:
+        got = iso.group(1) if iso else "no number"
+        problems.append(f"the languages card says {got} ISO 639-1 codes, measured {want_iso}")
+
+    named = re.search(
+        r"ISO(?:&nbsp;| )639-1 codes plus (.*?) (\d+) of them right-to-left", body
+    )
+    if not named:
+        problems.append("the languages card no longer names the non-ISO codes")
+        return problems
+
+    listed = set(re.findall(r"<code>([^<]+)</code>", named.group(1)))
+    want = set(summary.get("non_iso_locales") or [])
+    missing, extra = sorted(want - listed), sorted(listed - want)
+    if missing:
+        problems.append("the languages card omits: " + ", ".join(missing))
+    if extra:
+        problems.append("the languages card names undeclared: " + ", ".join(extra))
+
+    want_rtl = len(summary.get("rtl_locales") or [])
+    if int(named.group(2)) != want_rtl:
+        problems.append(
+            f"the languages card says {named.group(2)} right-to-left, measured {want_rtl}"
+        )
+
+    return problems
+
+
 def _inputs_dirty() -> bool:
     """True when the catalogs this index is derived from differ from HEAD.
 
@@ -427,6 +500,9 @@ def main() -> int:
         drift = readme_drift(index["summary"])
         if drift:
             stale.extend("README.md: " + p for p in drift)
+        drift = landing_drift(index["summary"])
+        if drift:
+            stale.extend("docs/index.html: " + p for p in drift)
         if stale:
             if _inputs_dirty():
                 print(
