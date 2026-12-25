@@ -2105,7 +2105,7 @@ La stå tom for å beholde ${mode}-standarden.`,
       ageNow: 'nå',
       ageDay: 'd',
       ageHour: 't',
-      ageMin: 'm'
+      ageMin: 'min'
     },
     dateDivider: {
       today: 'Tidligere i dag',

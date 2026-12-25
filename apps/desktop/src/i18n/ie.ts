@@ -1142,7 +1142,7 @@ export const ie = defineLocale({
         ask: 'Demandar',
         assist: 'Assister',
         followUp: 'Sequi',
-        code: 'Code',
+        code: 'Codice',
         create: 'Crear',
         edit: 'Editar',
         learn: 'Apprender',
@@ -1238,11 +1238,11 @@ export const ie = defineLocale({
         },
         'code-review': {
           body: 'Revisar le current mutation pro regressiones, perdite edge cases e mancante tests. Reportar findings per severitate, con le file e le linea.',
-          title: 'Code review'
+          title: 'Revision de codice'
         },
         'implementation-plan': {
           body: 'Scriber un breve implementation plan ante tocar le code: files, ordine de mutationes, riscos, e how each step is verified.',
-          title: 'Implementation plan'
+          title: 'Plan de implementation'
         },
         'explain-this': {
           body: 'Explicar how this works e indicar me le key files: entry point, data flow, e le non-obvious part.',
@@ -1293,7 +1293,7 @@ export const ie = defineLocale({
           title: 'Migrara al nove API'
         },
         'update-deps': {
-          body: 'Actualisa [dependency] al nove compatible version, executa le checks, e reporta چه broke con le diff que lo fixava.',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'Actualisa dependencies'
         },
         'format-pass': {
@@ -1314,7 +1314,7 @@ export const ie = defineLocale({
         },
         'quiz-me': {
           body: 'Quiz me sur [topic] con cinque questiones que deveni plus difficile, e postea explica le ones que je miss.',
-          title: 'Quiz me'
+          title: 'Interroga me'
         },
         'reading-list': {
           body: 'Da me un cort reading list sur [topic]: primare sources prime, pro cada un ce que illo responde e ce que illo non responde.',
@@ -1326,7 +1326,7 @@ export const ie = defineLocale({
         },
         'reduce-tokens': {
           body: 'Cut le token cost de [prompt or request] per metade sin perdi le partes que change le response. Mostra le ante e post.',
-          title: 'Reduce token cost'
+          title: 'Reducer cost de tokenes'
         },
         'cache-plan': {
           body: 'Designa le cache pro [call]: key, invalidation, staleness risk e le teste que prova que un stale read non pote happen.',
@@ -1362,23 +1362,23 @@ export const ie = defineLocale({
         },
         'release-checklist': {
           body: 'Scribe le release checklist pro [version]: cosa es verificate, cosa shipa, cosa es annonciate, e le rollback trigger.',
-          title: 'Release checklist'
+          title: 'List de control de publication'
         },
         'migration-plan': {
           body: 'Scribe le migration plan pro [change]: ordine de steps, cosa runa duo fote safe, e como verificate cada stage.',
-          title: 'Migration plan'
+          title: 'Plan de migration'
         },
         'test-plan': {
           body: 'Scribe le test plan pro [feature]: le cases que importa, un test pro cada, e quale tu scribe prime.',
-          title: 'Test plan'
+          title: 'Plan de test'
         },
         'risk-register': {
           body: 'Lista le riscos de [plan] con probabilitate, impact e le plus cheap early signal pro cada.',
-          title: 'Risk register'
+          title: 'Registre de riscos'
         },
         'rollback-plan': {
           body: 'Scribe le rollback plan pro [change]: exacte steps retro, quale data deve esser preserve, e como prova que le rollback functionava.',
-          title: 'Rollback plan'
+          title: 'Plan de reversion'
         },
         'debug-repro': {
           body: 'Constructe li minu grand reproduction de [bug] e monstra it fallient. Null correction ante que li repro es fidedign.',

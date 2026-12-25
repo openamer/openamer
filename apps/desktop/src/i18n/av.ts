@@ -370,7 +370,7 @@ export const av = defineLocale({
         runtime: 'ишгъу'
       },
       count: n => `${n} лъун буго`,
-      manage: 'Агент-плагиналъав管理 гьабизе'
+      manage: 'Manage agent plugins'
     },
     notifications: {
       kinds: {
@@ -875,7 +875,7 @@ export const av = defineLocale({
       moaDesc:
         'Настройте именованные пресеты, которые отображаются как модели в провайдере Mixture of Agents. Агрегатор — это действующая модель: он выполняет каждый шаг цикла инструментов, и большая часть стоимости запуска списывается с его провайдера.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} кумекалъулаб тӀугьдул${count === 1 ? '' : 's'} (${names}) гӀицӀго ${provider} тӀад хӀалтӀула, дур аслияб модель гуреб.`,
       otherProviders: 'другие провайдеры',
       setDefault: 'Сделать по умолчанию',
       addPreset: 'Добавить пресет',
@@ -1822,9 +1822,9 @@ Lascia vuoto per mantenere il predefinito di ${mode}.`,
     deliveryLabels: {
       local: 'Гьаб десктоп',
       email: 'Эл. почта',
-      telegram: 'Телеграм',
-      discord: 'Дискорд',
-      slack: 'Слак'
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'Къо-къоялъ',
@@ -2313,55 +2313,55 @@ Lascia vuoto per mantenere il predefinito di ${mode}.`,
           title: 'Уточнить перед разработкой'
         },
         'challenge-assumptions': {
-          body: 'List every assumption this plan makes about [area]. Mark which ones are verified and which are guesses.',
-          title: 'Expose hidden assumptions'
+          body: 'Lista tote le presuposiciones que iste plan face circa [area]. Marka qua le es verificat e qua le es solmente presuposiciones.',
+          title: 'Monstra le presuposiciones ocult'
         },
         'whats-missing': {
-          body: 'What is missing here to call [goal] done? Name gaps in evidence, tests, docs and error handling separately.',
-          title: 'What is still missing'
+          body: 'Que manca hic pro nominar [goal] complet? Nombra separatemente le lacunas in evidencia, tests, documentation e tractamento de errores.',
+          title: 'Que manca ancora'
         },
         'decision-record': {
-          body: 'Write a short decision record for [decision]: context, options considered, choice, consequences, and what would reverse it.',
-          title: 'Write a decision record'
+          body: 'Scribe un breve registro de decision pro [decision]: contexto, opciones considerate, election, consequentias, e que lo reverteria.',
+          title: 'Scribe un registro de decision'
         },
         'second-opinion': {
-          body: 'Act as a skeptical reviewer of [plan or code]. Where would you bet it breaks first, and what is the cheapest guard against that?',
-          title: 'Get a second opinion'
+          body: 'Actua como revisor sceptic de [plan or code]. Ubi tu apostares que il falla prime, e que es le guarda plus economic contra illo?',
+          title: 'Obtine un secunda opinion'
         },
         'plan-my-day': {
-          body: 'Sort the open work in this project by impact and pick the three things I should do today, with the reason for each.',
-          title: 'Plan my day'
+          body: 'Ordina le labor aperte in iste projecto per impacto e selige tres cosas que io debo face hodie, con le ration de cata uno.',
+          title: 'Planifica mi die'
         },
         'summarize-thread': {
-          body: 'Summarize this conversation: decisions made, open questions, and what happens next. Keep it under 150 words.',
-          title: 'Summarize this thread'
+          body: 'Resume iste conversation: decisiones facite, questiones aperte, e que occurre postea. Tene illo sub 150 parolas.',
+          title: 'Resume iste filo'
         },
         'draft-reply': {
-          body: 'Draft a reply to [message] in my voice: short, factual, no filler. Name the one thing I still need from them.',
-          title: 'Draft a reply'
+          body: 'Redacta un responsa a [message] in mi voce: breve, factual, sin filler. Nombra le un cosa que io ancora debe de illes.',
+          title: 'Redacta un responsa'
         },
         checklist: {
-          body: 'Turn [goal] into an ordered checklist with a verification step per item, so nothing can be marked done without evidence.',
-          title: 'Turn this into a checklist'
+          body: 'Converte [goal] in un lista de verification ordinat con un passo de verification per cata item, pro que nihil pote esser marcate complet sin evidencia.',
+          title: 'Converte iste in un lista de verification'
         },
         'meeting-notes': {
-          body: 'Turn these notes into action items with owner and next step, then list what is still undecided.',
-          title: 'Notes into actions'
+          body: 'Converte iste notas in actiones con proprietario e proximo passo, deinde lista que es ancora indecis.',
+          title: 'Notas in actiones'
         },
         'resume-work': {
-          body: 'Read the current state of this project and tell me exactly where we stopped, what is verified, and the single next step.',
-          title: 'Resume where we stopped'
+          body: 'Lege le stato actual de iste projecto e di me exactamente ubi nos stoppava, que es verificat, e le unico proximo passo.',
+          title: 'Retorna ubi nos stoppava'
         },
         'find-open-todos': {
-          body: 'Search this project for TODO, FIXME and half-finished code paths, then rank them by risk if left alone.',
-          title: 'Find open ends'
+          body: 'Cerca in iste projecto TODO, FIXME e Caminos de codice semi-complet, deinde ordina illos per risco si lasciate sol.',
+          title: 'Trova le fines aperte'
         },
         'recap-session': {
-          body: 'Recap the last session on [topic]: what changed on disk, what was only claimed, and what still needs proof.',
-          title: 'Recap the last session'
+          body: 'Resume le ultime session super [topic]: que changiate in disco, que era solmente assertate, e que ancora necessita prova.',
+          title: 'Resume le ultime session'
         },
         'catch-up-changes': {
-          body: 'Show me what changed in this repo since [date or commit] and separate behaviour changes from refactors and formatting.',
+          body: 'Monstra me que changiate in iste repo depost [date or commit] e separa le cambios de comportamento de le refactors e le formatation.',
           title: 'Догнать изменения'
         },
         'restore-context': {

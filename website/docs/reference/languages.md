@@ -135,7 +135,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `kl` | Kalaallisut | Kalaallisut | 94% | 78% | LTR |
 | `kn` | ಕನ್ನಡ | Kannada | 95% | 97% | LTR |
 | `kr` | Kanuri | Kanuri | 92% | 86% | LTR |
-| `ks` | کٲشُر | Kashmiri | 95% | 61% | LTR |
+| `ks` | کٲشُر | Kashmiri | 95% | 97% | LTR |
 | `kk` | Қазақша | Kazakh | 94% | 97% | LTR |
 | `km` | ខ្មែរ | Khmer | 91% | 97% | LTR |
 | `ki` | Gĩkũyũ | Kikuyu | 93% | 74% | LTR |
@@ -198,7 +198,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `sn` | chiShona | Shona | 92% | 97% | LTR |
 | `ii` | Sichuan Yi | Sichuan Yi | 94% | 97% | LTR |
 | `zh` | 简体中文 | Simplified Chinese | 96% | 99% | LTR |
-| `sd` | سنڌي | Sindhi | 91% | 97% | RTL |
+| `sd` | سنڌي | Sindhi | 91% | 92% | RTL |
 | `si` | සිංහල | Sinhala | 95% | 97% | LTR |
 | `sk` | Slovenčina | Slovak | 93% | 98% | LTR |
 | `sl` | Slovenščina | Slovenian | 95% | 98% | LTR |

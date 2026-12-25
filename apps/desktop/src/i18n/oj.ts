@@ -427,7 +427,7 @@ export const oj = defineLocale({
       installTitle: "Aabida' iwidi VS Code",
       installDesc:
         "Aabida' Marketplace extension id (dracula-theme.theme-dracula) ji-aanjitooyin color theme iwidi desktop palette.",
-      installPlaceholder: 'publisher.extension',
+      installPlaceholder: 'ᐱᐱᐣᐣᐣᐣᐣᐣ',
       installButton: "Aabida'",
       installing: "Aabida'ang…",
       installError: 'Gaawiin gii-aabidaadesinoon iwidi theme.',
@@ -489,8 +489,8 @@ export const oj = defineLocale({
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
     about: {
-      heading: 'OpenAmer Desktop',
-      version: value => `Version ${value}`,
+      heading: 'OpenAmer ᐄᐣᐣᐣᐣᐣᐣ',
+      version: value => `ᐄᐣᐣᐣᐣᐣᐣ ${value}`,
       versionUnavailable: 'Gaawiin aabidesinoon version',
       updates: 'Oshkitoonsowinan',
       checkNow: 'Nandodan noongom',
@@ -579,10 +579,10 @@ export const oj = defineLocale({
       remoteDesc: "Mamawizhi' onowe desktop shell iwidi remote OpenAmer backend.",
       remoteAuthHint:
         "Hosted gateways aabida' OAuth odoon username miinawaa password; self-hosted daa-aabida' session token.",
-      cloudTitle: 'OpenAmer Cloud',
+      cloudTitle: 'OpenAmer ᐄᐣᐣᐣᐣᐣᐣ',
       cloudDesc:
         "Mazinaakize bezhig apii iwidi OpenAmer Cloud, miinawaa onadin agents iwidi giin account — gaawiin URL ji-aabida'ang.",
-      cloudSignInTitle: 'OpenAmer Cloud',
+      cloudSignInTitle: 'OpenAmer ᐄᐣᐣᐣᐣᐣᐣ',
       cloudSignIn: 'Mazinaakize iwidi OpenAmer Cloud',
       cloudSignedIn: 'Gii-mazinaakize iwidi OpenAmer Cloud',
       cloudNeedsSignIn: 'Mazinaakize iwidi OpenAmer Cloud ji-mikamang agents iwidi giin account.',
@@ -666,16 +666,16 @@ export const oj = defineLocale({
         'OpenAmer maajii-izhichigaade iwidi remote iwidi SSH, miinawaa tunneled iwidi onowe app — gaawiin gegoo ji-maajii-izhitoojin. Aabide key-based SSH access iwidi host.',
       sshTrustHint:
         "Host key gii-waabanda'igaade iwidi, gii-naaskawaadizid miinawaa gii-pinned; aanji-izhichigewin iwidi naago da-gaawiin naaskawaadizisinoon.",
-      sshHostTitle: 'Host',
+      sshHostTitle: 'ᐄᐣᐣᐣᐣᐣᐣ',
       sshHostDesc: 'user@host, odoon Host alias iwidi ~/.ssh/config.',
       sshHostPick: 'Onadin bezhig host…',
-      sshHostPickTitle: 'Host',
+      sshHostPickTitle: 'ᐄᐣᐣᐣᐣᐣᐣ',
       sshHostPickDesc: "Host alias iwidi ~/.ssh/config, odoon Custom ji-ozhibii'ang bezhig.",
       sshHostCustom: "Custom (ozhibii'an giin)…",
       sshUserTitle: 'Aabajitod',
       sshUserDesc: 'Blank = ~/.ssh/config odoon giin noongom aabajitod.',
       sshUserPlaceholder: 'iwidi ~/.ssh/config',
-      sshPortTitle: 'Port',
+      sshPortTitle: 'ᐄᐣᐣᐣᐣᐣᐣ',
       sshPortDesc: 'Blank = 22 odoon ~/.ssh/config port.',
       sshKeyTitle: "Mazina'igan identity",
       sshKeyDesc: 'Izhiwin private key. Blank = ssh-agent odoon ~/.ssh/config.',
@@ -763,7 +763,7 @@ export const oj = defineLocale({
       statusOff: 'Aabidesinoon',
       allServers: 'Gakina servers',
       authenticatedTitle: 'Gii-mazinaakize',
-      authenticatedMessage: (server, count) => `${server}: ${count} tools`,
+      authenticatedMessage: (server, count) => `${server}: ${count} ᐊᓂᐣᐣᐣᐣᐣᐣ`,
       waitingForBrowser: 'Babaamendan browser…',
       authenticate: 'Mazinaakize',
       unsavedConnect: "Gaawiin gii-ganawendamasinoon — ganawendan mcp.json iwidi mamawizhi'ang.",
@@ -831,7 +831,7 @@ export const oj = defineLocale({
       moaDesc:
         "Maajidaabii'an gaa-izhinikaadeg gikendaagwadoon gaa-izhi-mookideg izhinamowinan anaamayi'ii Mixture of Agents gaa-miinang. Gaa-mamawinamowaad o'ow gaa-anokiiwaad izhinamowin - onjidaabii'ige endaso-bimosewin tool loop, miinawaa gichi-niibowa o'ow diba'amaagewin gaa-izhi-miinind gaa-miinang.",
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} ᐊᓂᐣᐣᐣᐣᐣᐣ ${count === 1 ? '' : 's'} (${names}) ᐄᐣᐣᐣᐣᐣᐣ ${provider}, ᐊᓂᐣᐣᐣᐣᐣᐣ.`,
       otherProviders: 'eiyandawen',
       setDefault: 'Gikendamanen',
       addPreset: 'Aandizewin',
@@ -1602,7 +1602,7 @@ export const oj = defineLocale({
         },
         'cache-plan': {
           body: '[call] ᐣᐄᐣᐄ: ᐣᐄᐣᐄ, ᐣᐄᐣᐄ, ᐣᐄᐣᐄ ᐣᐄᐣᐄ.',
-          title: '缓存 ᐊᑎᐣ'
+          title: 'Recover a broken state'
         },
         'query-tuning': {
           body: 'ᒫᑲᐣ [query] ᐊᓂᐣ ᐊᑲᐣ. ᐊᓂᐣ ᐊᑲᐣ ᐊᓂᐣ ᐊᑲᐣ. ᐊᓂᐣ ᐊᑲᐣ ᐊᓂᐣ ᐊᑲᐣ.',
@@ -1653,24 +1653,24 @@ export const oj = defineLocale({
           title: 'ᐊᓂᐣ ᐊᑲᐣ ᐊᓂᐣ ᐊᑲᐣ'
         },
         'debug-repro': {
-          body: 'Build the smallest reproduction of [bug] and show it failing. No fix before the repro is reliable.',
-          title: 'Build a reproduction'
+          body: 'Wawaamigizhi [bug] gichi-apiitig ane-gikendamigwad. Gikendamigwad gichi-apiitig nindaa-apiitig.',
+          title: 'Wawaamigizhi apiitig'
         },
         'read-stacktrace': {
-          body: 'Read this stack trace, name the first frame that belongs to us, and say what state the code was in at that point.',
-          title: 'Read the stack trace'
+          body: 'Wawaamigizhi stack trace, aazhaawag gichi-apiitig, nindaa-apiitig gichi-apiitig.',
+          title: 'Wawaamigizhi stack trace'
         },
         'flaky-test': {
-          body: 'Find out why [test] is flaky: is it timing, shared state or the environment? Report the evidence, then fix the cause.',
-          title: 'Tame a flaky test'
+          body: 'Gikendamigwad [test] waasa-apiitig: timing, shared state, aaniishii environment? Gikendamigwad, nindaa-apiitig.',
+          title: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ ᐄᐣᐣᐣ'
         },
         'env-diff': {
-          body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
-          title: 'Compare environments'
+          body: 'Wawaamigizhi [thing] aaniishii environment: versions, paths, env vars, permissions.',
+          title: 'Wawaamigizhi environments'
         },
         'recover-state': {
-          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
-          title: 'Recover a broken state'
+          body: 'Aaniishii state: [symptom]. Gikendamigwad aaniishii intact, back it up, nindaa-apiitig.',
+          title: 'ᐄᐣᐣᐣ ᐄᐣᐣᐣ'
         }
       }
     }

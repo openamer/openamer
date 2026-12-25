@@ -2178,11 +2178,11 @@ Laot leeg um de ${mode} standaard te behawen.`,
         },
         'restore-context': {
           body: 'Rebuild my context for [task] van de repo en de aantekeningen: wat het doet, hoe het getest wordt, en waar het meestal stuk gaat.',
-          title: 'Restore my context'
+          title: 'Herstel mien context'
         },
         'code-review': {
           body: 'Review de huidige verandering op regressies, gemiste randvoorwaarden en ontbrekende tests. Rapporteer de bevindingen naar ernst, met bestand en regel.',
-          title: 'Code review'
+          title: 'Codebeoordeling'
         },
         'implementation-plan': {
           body: "Schrijf een korte implementatieplanning voordat je code aanraakt: bestanden, volgorde van veranderingen, risico's, en hoe elke stap getest wordt.",

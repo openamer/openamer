@@ -1106,7 +1106,7 @@ export const nn = defineLocale({
     loadingStatus: 'Lastar status …',
     recentLogs: 'Siste loggar',
     noLogs: 'Ingen loggar er lasta enno.',
-    days: count => `${count}d`,
+    days: count => `${count}nnonse`,
     statSessions: 'Økter',
     statApiCalls: 'API-kall',
     statTokens: 'Token inn/ut',
@@ -2038,7 +2038,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       showMore: 'Vis meir',
       filterAll: 'Alle',
       filterCore: 'OpenAmer',
-      filterOwn: 'Mine',
+      filterOwn: 'Finn',
       empty: 'Ingen ledetekstar passar',
       emptyHint: 'Vel eit anna emne eller tøm søket.',
       newPrompt: 'Ny ledetekst',
@@ -2224,11 +2224,11 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
           title: 'Lær meg begrepet'
         },
         'trace-dataflow': {
-          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
+          body: 'Spor [value] frå der ho kjem inn i systemet til der ho blir lagra og vist. Namngje kvart hopp med fil og funksjon.',
           title: 'Trace dataflyten'
         },
         'quiz-me': {
-          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
+          body: 'Gi meg ein quiz om [topic] med fem spørsmål som blir vanskelegare, og forklar dei eg svarar feil på.',
           title: 'Quiz meg'
         },
         'reading-list': {
