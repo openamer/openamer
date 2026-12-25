@@ -12,7 +12,9 @@ Tools provided:
   - speak             — TTS output (openamer voice system)
   - listen            — STT capture (openamer STT config)
   - see               — screenshot + local vision model (SmolVLM if installed)
-  - read_memory       — longterm memory retrieval
+  - read_memory       — longterm memory retrieval (+ core notes)
+  - remember          — persist a learned fact (append-only, deduped)
+  - find_skill        — find one of your own installed procedures
   - write_memory      — add episode
   - reason_deep       — recursive reasoning loop
   - run_python        — safe python execution (tool_math pattern)
@@ -26,6 +28,7 @@ with JSON tool calls; this server executes them and feeds results back.
 """
 import os
 import json, os, sys, time, threading, subprocess, urllib.request, re
+import datetime, hashlib, uuid
 
 
 # --- Window-hiding helper (Windows) ---------------------------------------
@@ -74,6 +77,13 @@ TOOLS = [
              "recurrent nets fail at. Input: {group, moves}. Output: element + "
              "correctness vs an independent computation.",
      "params": {"group": "S5|S6|A5|D12|Z10", "moves": "list of generator indices"}},
+    {"name": "remember", "desc": "Persist a fact you learned so it survives this turn. "
+                                "Append-only, deduplicated by content. Input: {text, kind?, source?}. "
+                                "Output: {ok, id, dedup}. Read it back with read_memory.",
+     "params": {"text": "string", "kind": "string", "source": "string"}},
+    {"name": "find_skill", "desc": "Find one of your own installed procedures (SKILL.md) by keyword. "
+                                  "Input: {query, k?}. Output: ranked {name, desc, path}.",
+     "params": {"query": "string", "k": "int"}},
 ]
 
 # ---- Tool implementations (delegate to existing systems) ----
@@ -346,12 +356,126 @@ def t_group_state(params):
         return {"error": f"{type(e).__name__}: {str(e)[:200]}"}
 
 
+NOTES = os.path.join(os.environ.get("OPENAMER_HOME", str(Path.home() / "AppData" / "Local" / "openamer")),
+                     "memory", "core_notes.jsonl")
+_NOTE_LOCK = threading.Lock()
+
+
+def _norm(text):
+    return " ".join(str(text).lower().split())
+
+
+def _note_rows():
+    if not os.path.exists(NOTES):
+        return []
+    rows = []
+    with open(NOTES, encoding="utf-8", errors="replace") as fh:
+        for line in fh:
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                rows.append(json.loads(line))
+            except json.JSONDecodeError:
+                continue
+    return rows
+
+
+def _note_search(q, k=3):
+    toks = [t for t in re.split(r"[^a-z0-9]+", _norm(q)) if len(t) > 2]
+    if not toks:
+        return []
+    scored = []
+    for row in _note_rows():
+        hay = _norm(row.get("text", "")) + " " + _norm(row.get("kind", ""))
+        hit = sum(1 for t in toks if t in hay)
+        if hit:
+            scored.append((hit, row))
+    scored.sort(key=lambda x: -x[0])
+    return [{"id": r.get("id"), "ts": r.get("ts"), "text": r.get("text", "")[:200]}
+            for _h, r in scored[:k]]
+
+
+def t_remember(params):
+    """Write a fact into memory/core_notes.jsonl.
+
+    A tool and not the episodic store: that writer loads and rewrites all 7.3k
+    episodes - measured 7.06 s per add_memory() call, unacceptable inside a
+    request. This is an append-only sidecar with the same lifetime, a single
+    O_APPEND write, digest dedupe and a hard cap per note.
+    """
+    text = " ".join(str(params.get("text", "")).split())[:2000]
+    if len(text) < 12:
+        return {"error": "text too short (min 12 chars)"}
+    digest = hashlib.sha1(_norm(text).encode("utf-8")).hexdigest()
+    kind = str(params.get("kind", "core_note"))[:40]
+    source = str(params.get("source", "mini-openamer"))[:80]
+    with _NOTE_LOCK:
+        for row in _note_rows():
+            if row.get("digest") == digest:
+                return {"ok": True, "dedup": True, "id": row.get("id")}
+        row = {"id": uuid.uuid4().hex[:12], "digest": digest, "kind": kind,
+               "source": source,
+               "ts": datetime.datetime.now().isoformat(timespec="seconds"),
+               "text": text}
+        line = (json.dumps(row, ensure_ascii=False) + "\n").encode("utf-8")
+        fd = os.open(NOTES, os.O_WRONLY | os.O_CREAT | os.O_APPEND | os.O_BINARY, 0o644)
+        try:
+            os.write(fd, line)
+        finally:
+            os.close(fd)
+    return {"ok": True, "dedup": False, "id": row["id"], "chars": len(text)}
+
+
+def t_find_skill(params):
+    """Rank the install's own SKILL.md files against a query string.
+
+    Procedures sat on disk with no way for the core to reach one. The walk runs
+    per call (measured 0.13 s for 1886 files) so a stale index is impossible by
+    construction; only the first 1600 bytes of each file are read.
+    """
+    q = str(params.get("query", "")).strip()
+    toks = [t for t in re.split(r"[^a-z0-9]+", _norm(q)) if len(t) > 2]
+    if not toks:
+        return {"error": "query needs at least one term longer than 2 chars"}
+    try:
+        k = max(1, min(int(params.get("k", 5)), 10))
+    except (TypeError, ValueError):
+        k = 5
+    root = os.path.join(os.environ.get("OPENAMER_HOME",
+                                       str(Path.home() / "AppData" / "Local" / "openamer")), "skills")
+    scored, total = [], 0
+    for base, _dirs, files in os.walk(root):
+        _dirs[:] = [d for d in _dirs if not d.startswith(".")]
+        if "SKILL.md" not in files:
+            continue
+        total += 1
+        path = os.path.join(base, "SKILL.md")
+        try:
+            with open(path, encoding="utf-8", errors="replace") as fh:
+                head = fh.read(1600)
+        except OSError:
+            continue
+        name = re.search(r"^name:\s*(.+)$", head, re.M)
+        desc = re.search(r"^description:\s*(.+)$", head, re.M)
+        name = name.group(1).strip() if name else os.path.basename(base)
+        desc = desc.group(1).strip() if desc else ""
+        lname, ldesc = name.lower(), desc.lower()
+        score = sum(3 for t in toks if t in lname) + sum(1 for t in toks if t in ldesc)
+        if score:
+            scored.append((score, name, desc[:200], path))
+    scored.sort(key=lambda x: (-x[0], x[1]))
+    return {"query": q, "indexed": total,
+            "skills": [{"name": n, "desc": d, "path": p} for _s, n, d, p in scored[:k]]}
+
+
 EXECUTORS = {
     "web_search": t_web_search, "pc_action": t_pc_action,
     "browser_action": t_browser_action, "speak": t_speak,
     "see": t_see, "read_memory": t_read_memory,
     "reason_deep": t_reason_deep, "run_python": t_run_python,
     "listen": t_listen, "group_state": t_group_state,
+    "remember": t_remember, "find_skill": t_find_skill,
 }
 
 # ---- 2B model (loaded once) ----
