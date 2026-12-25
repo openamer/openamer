@@ -2277,7 +2277,297 @@ ${mode}-p nalinginnaasumik inissitaa atorumallugu imaqartinnagu qimallugu.`,
     previewLabel: label => `Takussutissiaq ${label}`,
     couldNotPreview: label => `${label} takunneqarsinnaanngilaq`,
     removeAttachment: label => `Fjeruk ${label}`,
-    url: 'URL…'
+    url: 'URL…',
+    promptLab: {
+      title: 'Prompt-kaallortoq',
+      description: 'Sooruj, temaq malik takornagu, imaluunniit nammineq prompt-ijat nallitigut.',
+      searchPlaceholder: 'Prompt-it sooruj',
+      saved: 'Nallita prompt-it',
+      savedEmpty: 'Taamaannami nallita prompt-it aamma tassa',
+      topicsTitle: 'Temat',
+      showLess: 'Aqqiinnerit aallatigut',
+      showMore: 'Wajjettenni aallatigut',
+      filterAll: 'Tamarmik',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Nammineq',
+      empty: 'Prompt-ijat takornatigut',
+      emptyHint: 'Allat temaq aallatigut imaluunniit sooruj eritigut.',
+      newPrompt: 'Prompt nutaaq',
+      newPromptTitle: 'Niqinneq',
+      newPromptBody: 'Prompt-ijut teksti [placeholders]-inik',
+      savePrompt: 'Prompt nallitigut',
+      cancelPrompt: 'Atsiinnarigut',
+      bookmark: 'Prompt-ijut bookmark-igut',
+      unsavePrompt: 'Bookmark-igut aigigut',
+      removePrompt: 'Prompt qaartigut',
+      suggestedByCore: 'OpenAmer-imit innersuggeqta',
+      createdByYou: 'Nammineq pilatigut',
+      insertHint: 'on prompt-ijut composer-ijut ilaliutigut',
+      topics: {
+        analyze: 'Analisigut',
+        ask: 'Ask',
+        assist: 'Assist',
+        followUp: 'Follow-up',
+        code: 'Code',
+        create: 'Create',
+        edit: 'Edit',
+        learn: 'Learn',
+        optimize: 'Optimize',
+        personalize: 'Personalize',
+        prepare: 'Prepare',
+        troubleshoot: 'Troubleshoot'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Compare AI-assisted analysis with manual analysis for [purpose]: strengths, blind spots, and which method wins for which case.',
+          title: 'Compare AI with manual analysis'
+        },
+        'compare-options': {
+          body: 'List pros and cons of [Option A] and [Option B] for [project] against the same criteria, then recommend one with the reason.',
+          title: 'Weigh options A and B'
+        },
+        'compare-history': {
+          body: 'Compare how [projects or approaches] performed over [time range] and extract the lessons that still apply.',
+          title: 'Compare past performance'
+        },
+        'summarize-differences': {
+          body: 'Summarize the key differences between [tool 1] and [tool 2] for [use case] in a table: capability, cost, effort, risk.',
+          title: 'Summarize tool differences'
+        },
+        'root-cause': {
+          body: 'Analyze [symptom] and separate root cause from side effect. For each hypothesis name the check that would falsify it.',
+          title: 'Separate cause from symptom'
+        },
+        'measure-claim': {
+          body: 'My claim is [claim]. Define the exact measurement that would prove or disprove it, then run it and report the number.',
+          title: 'Turn a claim into a measurement'
+        },
+        'clarify-scope': {
+          body: 'Before you implement [task], ask me the five questions whose answers would most change the design.',
+          title: 'Clarify before building'
+        },
+        'challenge-assumptions': {
+          body: "List alle aamassat, mattaani plaani [area] pillugu taasisarpoq. Kina markker, soqqiit tamarmik ila'pput, aamassat kina aamassat.",
+          title: 'Qanittut aamassat saqqummik saqqutigikkat'
+        },
+        'whats-missing': {
+          body: 'Manna piumasaa, [goal] pialat nungatussa? Takussut, testit, dokumentatsioni kina kinaallitsinermi piumasaat nallunakka.',
+          title: 'Manna piumasaa'
+        },
+        'decision-record': {
+          body: 'Allatujugut decisioni takussut [decision] pillugu: konteksti, siunnersuisut, vali, kingornat, allattuqut.',
+          title: 'Allatujugut decisioni takussut'
+        },
+        'second-opinion': {
+          body: 'Skeptisk reviewer-utut [plan or code] pillugu takusar. Sumi nalluusut sumigutsoq, aamma qangiqsiut qangaqsaq?',
+          title: 'Nallunakka oqaaseq'
+        },
+        'plan-my-day': {
+          body: 'Suliissut arbejd projukti kina kingornat sorterlutik, una taamaattut pingasut, mat uanga una ulluusima pialasugut, sallunni.',
+          title: 'Planer min ulluaq'
+        },
+        'summarize-thread': {
+          body: 'Oqaaseq takusar: decisionit, suliissut, sooq una. 150 orsii ataani.',
+          title: 'Oqaaseq takusar'
+        },
+        'draft-reply': {
+          body: 'Allattuqut [message] pillugu min oqaasit: nangneq, takussut, filler puuluun. Nallunakka taamaattut, mat uanga ilissi.',
+          title: 'Allattuqut'
+        },
+        checklist: {
+          body: 'Ilaliusugut [goal] sorteret checklistimut, takussinermi kullat kullami, taamaattun takussut puuluun pialat markkerlunneq.',
+          title: 'Ilaliusugut kina checklistimut'
+        },
+        'meeting-notes': {
+          body: 'Ilaliusugut takussat actionitut, pigaliussaq kina kingmanneruaq, sooq suliissut.',
+          title: 'Takussat actionitut'
+        },
+        'resume-work': {
+          body: "Projukti present state takusar, qangaqerlugu sumi stoppai, mat ila'pput, aamma kingmanneruaq.",
+          title: 'Sumi stoppai kingmanneruaq'
+        },
+        'find-open-todos': {
+          body: 'Projukti sujuk TODO, FIXME kina halvdel code paths, sooq riski sorterlutik.',
+          title: 'Suliissut nallunakka'
+        },
+        'recap-session': {
+          body: 'Naammasit [topic] pillugu takusar: mat diskimi allattuqut, mat kalluunniit, mat proof taamaattun.',
+          title: 'Naammasit takusar'
+        },
+        'catch-up-changes': {
+          body: 'Repo kina mat [date or commit] mat allattuqut, performatsoq refaktorit formatering kinaallitsinermi.',
+          title: 'Nangussap allanguinat'
+        },
+        'restore-context': {
+          body: 'Nangaqqiit nassiissusaa [task]-mi repo-nerit aamma allattumi: sooq uanga, sooq testiginneq, aamma sumi nangussalluni.',
+          title: 'Nangaqqiit nassiissusaa'
+        },
+        'code-review': {
+          body: 'Naligai allannguineq regressiunit, iggut allatigiissat aamma testiginneqat. Nassiussat nassiutaiqat sooq annertut, filimi aamma line-mi.',
+          title: 'Kode review'
+        },
+        'implementation-plan': {
+          body: 'Allattukut implementation plan-imik aamma kode-nerit aallajangiinnartoq: filit, allanguinarneri ordine, risit, aamma sooq skrid-imik verifiginneq.',
+          title: 'Implementation plan'
+        },
+        'explain-this': {
+          body: 'Explainer sooq uanga, aamma nangaqsiut filit: entry point, data flow, aamma sooq ilisimasaq.',
+          title: 'Explainer kode'
+        },
+        'write-tests': {
+          body: 'Allattukut testiginneqat allannguineq-nerit missing, aamma ilaat testi sooq ajornartoq fix-neruput. Runnerit aamma output-nerit nassiutigik.',
+          title: 'Allattukut missing testiginneqat'
+        },
+        'find-bug': {
+          body: 'Nangiit sooq [symptom] happens. Hypotesis-imik ataani at a time, sooq proof- or kill-imik measurement-imik, aamma code-nerit allannguinissut aamma taamaattut.',
+          title: 'Nangiit bug'
+        },
+        'tighten-diff': {
+          body: 'Allannguineq-nerit diff-imik minnerpaaq sooq problem-nerit solves. Nassiutigik sooq ilangiinnartoq aamma sooq.',
+          title: 'Diff minnerpaaq'
+        },
+        'scaffold-feature': {
+          body: 'Scaffold [feature] end to end: data model, entry point, testiginneqat aamma dokumentit. Nioqteq filit tamarmik.',
+          title: 'Scaffold feature'
+        },
+        'write-readme': {
+          body: 'Allattukut README project-nerut: sooq uanga, sooq run-it, sooq verifiginneq uanga, aamma limitit.',
+          title: 'Allattukut README'
+        },
+        'api-endpoint': {
+          body: 'Endpoint-imik add [resource]-mi: route, validering, error case-it aamma testi case-imik. Erualait follow.',
+          title: 'Endpoint add'
+        },
+        'ui-component': {
+          body: '[component] build existing primitives-imik: loading, empty, error aamma full states, aamma keyboard access.',
+          title: 'UI component build'
+        },
+        'sample-data': {
+          body: 'Sample data realistic [entity]-mi: 20 row-it sooq edge case-it UI-nerit ajornartoq.',
+          title: 'Sample data generate'
+        },
+        'rename-across': {
+          body: 'Aammaatigut [old name] [new name]-mut tamatuma qullissatut atorlugit, pitsiginnittut, ataqqutitut imaluunniit config-itut. Allanersoq listia aapputit.',
+          title: 'Aammaatigut codebase-imi'
+        },
+        'extract-function': {
+          body: 'Extract [block] function-imik ateqartumik pitsiginnittumik. Atorluarneq aammaatigut imaluunniit atoraatigut, ateqarfik qanoq piummat oqilugu.',
+          title: 'Extract function'
+        },
+        'migrate-api': {
+          body: 'Migrate [call site] [new API]-mut. Allanneqatigiit tamatuma listia aapputit pitsiginnittumik.',
+          title: 'Migrate nutaaq API-mut'
+        },
+        'update-deps': {
+          body: 'Update [dependency] nutaamik version-imut, checks-it atorluarit, allanneqatigiit tamatuma diff-imik aapputit.',
+          title: 'Update dependencies'
+        },
+        'format-pass': {
+          body: 'Formatter [path]-mi commit-imik atorsillugu, allanneqatigiit nutaat liorluarneqarutikku. Diff-it formatting-imik takulettissutit.',
+          title: 'Formatter-only pass'
+        },
+        'tour-codebase': {
+          body: 'Codebase-imi aapputit: 5 file-it tamatuma qullissatut atorlugit, order-imik, oqutit aapputit.',
+          title: 'Tour the codebase'
+        },
+        'teach-concept': {
+          body: 'Aliisut [concept] ilinniartut [related thing]-mik atorsillugu, example-imik imaluunniit trap-imik.',
+          title: 'Teach me the concept'
+        },
+        'trace-dataflow': {
+          body: 'Trace [value] system-imi atorlugit, qullissatut atorlugit. File-it function-it aapputit.',
+          title: 'Trace the data flow'
+        },
+        'quiz-me': {
+          body: 'Quiz [topic]-mik 5 spurgutik, allanneqatigiit tamatuma oqilugu.',
+          title: 'Quiz me'
+        },
+        'reading-list': {
+          body: 'Reading list [topic]-mik: primary sources-it, qanoq atorlugit aapputit.',
+          title: 'Curate a reading list'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] 3 costs-it numbers-imik aapputit. Allanneqatigiit tamatuma measurement-imik.',
+          title: 'Profile the hot path'
+        },
+        'reduce-tokens': {
+          body: 'Token cost [prompt or request]-mi 50%-mut allanneqatigiit. Before imaluunniit after-it aapputit.',
+          title: 'Reduce token cost'
+        },
+        'cache-plan': {
+          body: 'Design cache [call]-mut: key, invalidation, staleness risk imaluunniit test-it aapputit.',
+          title: 'Add a cache'
+        },
+        'query-tuning': {
+          body: 'Make [query] faster and show the plan before and after. If the plan does not change, say so and stop.',
+          title: 'Tune the query'
+        },
+        'bundle-size': {
+          body: 'Explain what made [bundle] grow by [size] and remove it without changing behaviour. Prove the size difference.',
+          title: 'Shrink the bundle'
+        },
+        'set-tone': {
+          body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
+          title: 'Set the tone'
+        },
+        'set-format': {
+          body: 'Answer with the result first, then at most three supporting lines. No preamble, no summary at the end.',
+          title: 'Set the answer format'
+        },
+        'define-boundaries': {
+          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
+          title: 'Define do and do not'
+        },
+        'remember-context': {
+          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
+          title: 'Remember this context'
+        },
+        'explain-my-style': {
+          body: 'Read my last messages and describe my working style in five points, then tell me what you should change to fit it.',
+          title: 'Read my style'
+        },
+        'release-checklist': {
+          body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
+          title: 'Release checklist'
+        },
+        'migration-plan': {
+          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
+          title: 'Migration plan'
+        },
+        'test-plan': {
+          body: 'Write the test plan for [feature]: the cases that matter, one test each, and which one you would write first.',
+          title: 'Test plan'
+        },
+        'risk-register': {
+          body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
+          title: 'Risk register'
+        },
+        'rollback-plan': {
+          body: 'Write the rollback plan for [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
+          title: 'Rollback plan'
+        },
+        'debug-repro': {
+          body: 'Build the smallest reproduction of [bug] and show it failing. No fix before the repro is reliable.',
+          title: 'Build a reproduction'
+        },
+        'read-stacktrace': {
+          body: 'Read this stack trace, name the first frame that belongs to us, and say what state the code was in at that point.',
+          title: 'Read the stack trace'
+        },
+        'flaky-test': {
+          body: 'Find out why [test] is flaky: is it timing, shared state or the environment? Report the evidence, then fix the cause.',
+          title: 'Tame a flaky test'
+        },
+        'env-diff': {
+          body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
+          title: 'Compare environments'
+        },
+        'recover-state': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Recover a broken state'
+        }
+      }
+    }
   },
   statusStack: {
     coding: {

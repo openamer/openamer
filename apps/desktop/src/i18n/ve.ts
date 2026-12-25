@@ -3211,6 +3211,296 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
         description: 'Sumbedza ndila ye khodo yo khethiwaho i shuma ngayo nahone u sumbedza failasi dza ndeme.',
         text: 'Nga vhuenzeli vhu vhalele ndila ye hezwi ha shuma ngayo nahone u sumbedza failasi dza ndeme.'
       }
+    },
+    promptLab: {
+      title: 'Labora ya Prompt',
+      description: 'Tindzela, tula nga ha mavundu, kana isa prompt dzi nga wena.',
+      searchPlaceholder: 'Tula prompt',
+      saved: 'Prompt dzi a tshiḱangwa',
+      savedEmpty: 'A ku na prompt dzi a tshiḱangwa hafi',
+      topicsTitle: 'Mavundu',
+      showLess: 'Tombisa ntsongo',
+      showMore: 'Tombisa nḓungu',
+      filterAll: 'Hinkwwo',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Ya mina',
+      empty: 'A ku na prompt o tshwanelana',
+      emptyHint: 'Kha uta topic oṋa kana u hlaye tindzela.',
+      newPrompt: 'Prompt ntshwa',
+      newPromptTitle: 'Musoro',
+      newPromptBody: 'Text ya prompt i na [placeholders]',
+      savePrompt: 'Sika prompt',
+      cancelPrompt: 'Hetsa',
+      bookmark: 'Bukumu prompt',
+      unsavePrompt: 'Sesula bukumu',
+      removePrompt: 'Dela prompt',
+      suggestedByCore: 'Yo khutshwa nga OpenAmer',
+      createdByYou: 'Yo ṱangiwa nga wena',
+      insertHint: 'Klikha prompt u isa kana composer',
+      topics: {
+        analyze: 'Anayaza',
+        ask: 'Ask',
+        assist: 'Assist',
+        followUp: 'Follow-up',
+        code: 'Code',
+        create: 'Create',
+        edit: 'Edit',
+        learn: 'Learn',
+        optimize: 'Optimize',
+        personalize: 'Personalize',
+        prepare: 'Prepare',
+        troubleshoot: 'Troubleshoot'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Compare AI-assisted analysis with manual analysis for [purpose]: strengths, blind spots, and which method wins for which case.',
+          title: 'Compare AI with manual analysis'
+        },
+        'compare-options': {
+          body: 'List pros and cons of [Option A] and [Option B] for [project] against the same criteria, then recommend one with the reason.',
+          title: 'Weigh options A and B'
+        },
+        'compare-history': {
+          body: 'Compare how [projects or approaches] performed over [time range] and extract the lessons that still apply.',
+          title: 'Compare past performance'
+        },
+        'summarize-differences': {
+          body: 'Summarize the key differences between [tool 1] and [tool 2] for [use case] in a table: capability, cost, effort, risk.',
+          title: 'Summarize tool differences'
+        },
+        'root-cause': {
+          body: 'Analyze [symptom] and separate root cause from side effect. For each hypothesis name the check that would falsify it.',
+          title: 'Separate cause from symptom'
+        },
+        'measure-claim': {
+          body: 'My claim is [claim]. Define the exact measurement that would prove or disprove it, then run it and report the number.',
+          title: 'Turn a claim into a measurement'
+        },
+        'clarify-scope': {
+          body: 'Before you implement [task], ask me the five questions whose answers would most change the design.',
+          title: 'Clarify before building'
+        },
+        'challenge-assumptions': {
+          body: 'Tsaya makhonavho ote hula ote a hulela nga [area]. Marka hune ho ya vhuthwiha na hune ho nga ntho nga so.',
+          title: 'Tombelela makhonavho a a funengwa'
+        },
+        'whats-missing': {
+          body: 'Hiki ho tshi hovha hiku [goal] ya hula? Nanga luvhiki lwa vhutshila, lwa vhuthwiha, lwa maḓaka na lwa ku funa lipho nga ndwandho.',
+          title: 'Hiki ho tshi hovha'
+        },
+        'decision-record': {
+          body: 'Sika kambodo kotshili ka [decision]: mafuno, makhonavho a a hulwa, ote a hulwa, maḓara, na hiku ho ka hafana.',
+          title: 'Sika kambodo'
+        },
+        'second-opinion': {
+          body: 'Tshimbela u na mufuni yo hana ya [plan or code]. U ka ha tika hiku ho tshi hafana, na hiku ho nga ntse ho hana?',
+          title: 'Wana mufuni yo wa ntho'
+        },
+        'plan-my-day': {
+          body: 'Hulisa vhiko o ho shuma kha projekithi hili hi ya vhaḓaka, u hula maṋwe a maṋwe a ndi tika vhiki hili, na mbila yotodwa.',
+          title: 'Hula vhiki yami'
+        },
+        'summarize-thread': {
+          body: 'Hula pfumelela hili: makhonavho a a hulwa, mivvula ho tshi kavha, na hiku ho tshi nga ha. Ika hili ka hauḓa ya maḓaka a 150.',
+          title: 'Hula mutheki hili'
+        },
+        'draft-reply': {
+          body: 'Sika karabo ya [message] hi ya lizwi lami: kotshili, ya vhuthwiha, ho nga na titho. Nanga ntho ntho o ndi tshi kefula kwa vhone.',
+          title: 'Sika karabo'
+        },
+        checklist: {
+          body: 'Hula [goal] u ya vha leni la mabodo, u na nga nḓila yo vhuthwiha ntho ntho, hiku ho nga na ntho e ya vhuthwihwa.',
+          title: 'Hula hili u vha leni la mabodo'
+        },
+        'meeting-notes': {
+          body: 'Hula maḓaka a hili u vha mabodo a tika, u na mutangi na nḓila, u hula hiku ho tshi nga ha.',
+          title: 'Maḓaka u vha tika'
+        },
+        'resume-work': {
+          body: 'Vha boimo bya projekithi hili u ndombele ndi hiku hini ra tima, hiku ho ya vhuthwiha, na nḓila ntho.',
+          title: 'Tima hokwalaho ra tima'
+        },
+        'find-open-todos': {
+          body: 'Tshimbela projekithi hili u funa TODO, FIXME na magede a code a o sa feta, u hulisa hi ya vhunduka nga a tshi bviswa.',
+          title: 'Funa mafuno a o sa feta'
+        },
+        'recap-session': {
+          body: 'Hula ntho ya maḓaka a [topic]: hiku ho tshi chinja, hiku ho nga ho tshi riwa fuku, na hiku ho tshi kefula vhutshila.',
+          title: 'Hula ntho ya maḓaka'
+        },
+        'catch-up-changes': {
+          body: 'Ndi honyela hiku ho tshi chinja kha repo hili tshimo [date or commit], u hula maḓara a ku tika na a ku hula code na a ku ruluka.',
+          title: 'Catch up on changes'
+        },
+        'restore-context': {
+          body: 'Rebuild my context for [task] from the repo and the notes: what it does, how it is tested, and where it usually breaks.',
+          title: 'Restore my context'
+        },
+        'code-review': {
+          body: 'Review the current change for regressions, dropped edge cases and missing tests. Report findings by severity, with the file and line.',
+          title: 'Code review'
+        },
+        'implementation-plan': {
+          body: 'Write a short implementation plan before touching code: files, order of changes, risks, and how each step is verified.',
+          title: 'Implementation plan'
+        },
+        'explain-this': {
+          body: 'Explain how this works and point me to the key files: entry point, data flow, and the non-obvious part.',
+          title: 'Explain this code'
+        },
+        'write-tests': {
+          body: 'Write the tests this change is missing, including one that fails before the fix. Run them and show the output.',
+          title: 'Write the missing tests'
+        },
+        'find-bug': {
+          body: 'Find why [symptom] happens. Form one hypothesis at a time, prove or kill it with a measurement, and only then change code.',
+          title: 'Find the bug'
+        },
+        'tighten-diff': {
+          body: 'Reduce this change to the smallest diff that solves the problem. List what you would leave out and why.',
+          title: 'Keep the diff small'
+        },
+        'scaffold-feature': {
+          body: 'Scaffold [feature] end to end: data model, entry point, tests and docs. Name every file you create.',
+          title: 'Scaffold a feature'
+        },
+        'write-readme': {
+          body: 'Write a README for this project: what it does, how to run it, how to verify it works, and the known limits.',
+          title: 'Write the README'
+        },
+        'api-endpoint': {
+          body: 'Add an endpoint for [resource]: route, validation, error cases and a test per case. Follow the existing patterns.',
+          title: 'Add an endpoint'
+        },
+        'ui-component': {
+          body: 'Build [component] with the existing primitives: states for loading, empty, error and full, plus keyboard access.',
+          title: 'Build a UI component'
+        },
+        'sample-data': {
+          body: 'Generate realistic sample data for [entity]: 20 rows that expose the edge cases the UI must survive.',
+          title: 'Generate sample data'
+        },
+        'rename-across': {
+          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
+          title: 'Rename across the codebase'
+        },
+        'extract-function': {
+          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
+          title: 'Extract a function'
+        },
+        'migrate-api': {
+          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
+          title: 'Migrate to the new API'
+        },
+        'update-deps': {
+          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
+          title: 'Update dependencies'
+        },
+        'format-pass': {
+          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
+          title: 'Formatter-only pass'
+        },
+        'tour-codebase': {
+          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
+          title: 'Tour the codebase'
+        },
+        'teach-concept': {
+          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
+          title: 'Teach me the concept'
+        },
+        'trace-dataflow': {
+          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
+          title: 'Trace the data flow'
+        },
+        'quiz-me': {
+          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
+          title: 'Quiz me'
+        },
+        'reading-list': {
+          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
+          title: 'Curate a reading list'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
+          title: 'Profile the hot path'
+        },
+        'reduce-tokens': {
+          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
+          title: 'Reduce token cost'
+        },
+        'cache-plan': {
+          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
+          title: 'Vusa cache'
+        },
+        'query-tuning': {
+          body: 'Ita [query] vhukati nahone sumbedza plan phanda na murahu. Arali plan i sa shanduke, amba hone vha tshirele.',
+          title: 'Lungisa query'
+        },
+        'bundle-size': {
+          body: 'Tlutshelela zwo ita uri [bundle] i gole nga [size] nahone u i bvisela shango u sa shandulusa mashando. Sumbedza phinyano ya size.',
+          title: 'Fhungudza bundle'
+        },
+        'set-tone': {
+          body: 'U bva zwino pfula nga [tone, tsumbo: u vha na vhuuphi nahone u vha muvhutshelani]. Kodhi na commits zwi shale nga English.',
+          title: 'Setta tone'
+        },
+        'set-format': {
+          body: 'Pfula nga phindulo phanda, nahone u landisela nga mitshe miraru ya u thusa. Hu nga vhe na u thoma, hu nga vhe na u phetha.',
+          title: 'Setta fomu ya phindulo'
+        },
+        'define-boundaries': {
+          body: 'Hulutshelwa milayo iyi ra projekiti iyi: vha [ita izwi], vha sa [ite izwi]. I shumisani u sa vhudzise hafhu.',
+          title: 'Define-a zwo tea na zwo sa teayi'
+        },
+        'remember-context': {
+          body: 'Vhumbulula izwi sa context: [fact]. I shumisani kha seshoni dza vhumatshelo u sa vhudzise.',
+          title: 'Hulutshelwa context iyi'
+        },
+        'explain-my-style': {
+          body: 'Vhalani mela dza vhumatshelo nahone vha vhavha nḓila ine nda shuma ngayo nga phointhi tshi five, nahone vha ambe zwo tea u shandula u itela u vha na nḓila iyi.',
+          title: 'Vhalani style yanga'
+        },
+        'release-checklist': {
+          body: 'Ngalani checklist ya release ya [version]: zwo vhumbululwa, zwo thumelwa, zwo tshetshelwa, na trigger ya rollback.',
+          title: 'Checklist ya release'
+        },
+        'migration-plan': {
+          body: 'Ngalani plan ya migration ya [change]: thulungo ya dzikondo, zwo shuma kavhili nga vhukati, na nḓila ya u vhumbulula tshiphiri tshiṅwe na tshiṅwe.',
+          title: 'Plan ya migration'
+        },
+        'test-plan': {
+          body: 'Ngalani plan ya test ya [feature]: mikhwa ine ya vha na ndeme, test imuṅwe kha imuṅwe, na ine na vha na u ngala phanda.',
+          title: 'Plan ya test'
+        },
+        'risk-register': {
+          body: 'Litshelani mirisiko ya [plan] nga u vha na vhukati, impact na signal ya u thoma ine ya vha i phala.',
+          title: 'Register ya mirisiko'
+        },
+        'rollback-plan': {
+          body: 'Ngalani plan ya rollback ya [change]: dzikondo dzo teaho dza u vhuya, data ine ya tea u vhulungwa, na nḓila ya u sumbedza uri rollback yo shuma.',
+          title: 'Plan ya rollback'
+        },
+        'debug-repro': {
+          body: 'Vha visa ndilawo nṋithi ya [bug] u tombonise gore e a tika. Ha ku vuli kulamula nyika e si nga si tshembelela.',
+          title: 'Vha visa ndilawo'
+        },
+        'read-stacktrace': {
+          body: 'Vha wala ndilawo ya stack, vha bulula furemu ya u thoma e ya rina, u vha bulula gore nyika ya code e a ri ki e byeni.',
+          title: 'Vha wala ndilawo ya stack'
+        },
+        'flaky-test': {
+          body: 'Vha wana hafuna [test] e hlangahlanga: ndi nḽo, nyika yo gundidzika kana mafuno? Vha rapula tombodoro, vha lamula mfuno.',
+          title: 'Vha tame ndingo e hlangahlanga'
+        },
+        'env-diff': {
+          body: 'Kotana mafuno e [thing] e a shuma na eo e a tika: makhonotso, masede, maribodo, dumiswa.',
+          title: 'Kotana mafuno'
+        },
+        'recover-state': {
+          body: 'Nyika iyi ya bvhapukana: [symptom]. Vha lava gore na ho tshelwa, vha yi kopolola, vha lamula nga nḽo ṱaḽo nga ṱaḽo e o te humbula.',
+          title: 'Vha lava nyika e ya bvhapukana'
+        }
+      }
     }
   },
   menu: {

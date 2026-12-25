@@ -2258,6 +2258,296 @@ Lasciate vodu per guardà u predefinitu ${mode}.`,
         description: 'Spiegà cumu funziona u codice sceltu è ligà à i fugliali chjave.',
         text: 'Spiegatemi cumu funziona questu è indicatemi i fugliali chjave.'
       }
+    },
+    promptLab: {
+      title: 'Laboratoriu di prompt',
+      description: 'Circà, navigà per tema, o salvà i vostri prompt.',
+      searchPlaceholder: 'Truvà prompt',
+      saved: 'Prompt salvati',
+      savedEmpty: 'Nisun prompt salvatu per avà',
+      topicsTitle: 'Temi',
+      showLess: 'Mustrà menu',
+      showMore: 'Mustrà più',
+      filterAll: 'Tutti',
+      filterCore: 'OpenAmer',
+      filterOwn: 'I mei',
+      empty: 'Nisun prompt currisponde',
+      emptyHint: 'Sceglite un altru tema o sguassate a ricerca.',
+      newPrompt: 'Novu prompt',
+      newPromptTitle: 'Titulu',
+      newPromptBody: 'Testu di prompt cù [segnaposti]',
+      savePrompt: 'Salvà prompt',
+      cancelPrompt: 'Annullà',
+      bookmark: 'Marcà prompt',
+      unsavePrompt: 'Supprimà u marcatore',
+      removePrompt: 'Supprimà prompt',
+      suggestedByCore: 'Suggeritu da OpenAmer',
+      createdByYou: 'Creatu da voi',
+      insertHint: "nantu à un prompt l'inserisce in u compositore",
+      topics: {
+        analyze: 'Analizà',
+        ask: 'Dumandà',
+        assist: 'Assiste',
+        followUp: 'Seguitu',
+        code: 'Codice',
+        create: 'Crea',
+        edit: 'Modificà',
+        learn: 'Amparà',
+        optimize: 'Ottimizà',
+        personalize: 'Personalizà',
+        prepare: 'Preparà',
+        troubleshoot: 'Diagnosticà'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: "Paragona l'analisi assistita da l'IA cù l'analisi manuale per [purpose]: punti forti, punti cecu, è quale metudu hè megliu per quale casu.",
+          title: "Paragona l'IA cù l'analisi manuale"
+        },
+        'compare-options': {
+          body: 'Elenca i pro è i contra di [Option A] è [Option B] per [project] secondu i listessi criteri, poi ricumanda unu cù u mutivu.',
+          title: "Pesa l'opzioni A è B"
+        },
+        'compare-history': {
+          body: 'Paragona cumu [projects or approaches] sò andati in [time range] è estrai e lezioni chì valenu sempre.',
+          title: 'Paragona e prestazioni passate'
+        },
+        'summarize-differences': {
+          body: 'Riassume e differenze chjave trà [tool 1] è [tool 2] per [use case] in una tabella: capacità, costu, sforzu, risicu.',
+          title: "Riassume e differenze trà l'arnesi"
+        },
+        'root-cause': {
+          body: "Analizza [symptom] è separa a causa radicale da l'effettu secundariu. Per ogni ipotesi, indica a verifica chì a falsificherebbe.",
+          title: 'Separa a causa da u sintumu'
+        },
+        'measure-claim': {
+          body: 'A mo affermazione hè [claim]. Definisci a misura esatta chì a pruvaria o a smentaria, poi eseguila è riporta u numeru.',
+          title: "Trasforma un'affermazione in una misura"
+        },
+        'clarify-scope': {
+          body: 'Prima di implementà [task], dumandami e cinque dumande chì e so risposte cambierebbenu u più u disignu.',
+          title: 'Chjarisci prima di custruì'
+        },
+        'challenge-assumptions': {
+          body: "Elencu ogni ipotesi ch'è stu pianu face nantu à [area]. Marcà chì sò verificate è chì sò supposti.",
+          title: "Mustrà l'ipotesi nascoste"
+        },
+        'whats-missing': {
+          body: "Chì manca quì per dì [goal] finitu? Numinà separatamente i lacune in prove, test, documentazione è trattamentu di l'errori.",
+          title: 'Chì manca ancora'
+        },
+        'decision-record': {
+          body: "Scrive un breve registru di decisione per [decision]: contestu, opzioni cunsiderate, scelta, cunsiquenze, è ciò chì l'annullerebbe.",
+          title: 'Scrive un registru di decisione'
+        },
+        'second-opinion': {
+          body: "Agisce cum'è un rivisore scetticu di [plan or code]. Induve scommetteresti chì si rompe per primu, è chì hè a più bassu custu contr'à quessu?",
+          title: 'Piglià un secondu parè'
+        },
+        'plan-my-day': {
+          body: "Ordina u travagliu ancu apertu in stu prugettu per impattu è scegli e trè cose ch'eu duveria fà oghji, cù a ragione per ognuna.",
+          title: 'Pianificà a mea ghjornata'
+        },
+        'summarize-thread': {
+          body: 'Riassume sta cunversazione: decisioni prese, dumande aperte, è ciò chì succede dopu. Tienila sottu à 150 parole.',
+          title: 'Riassume stu filu'
+        },
+        'draft-reply': {
+          body: "Scrivi una risposta à [message] in a mea voce: curta, fattuale, senza imbottitura. Numinà l'unica cosa ch'eu ancoru aghju bisognu da elli.",
+          title: 'Scrivi una risposta'
+        },
+        checklist: {
+          body: 'Trasforma [goal] in una lista di cuntrullu ordinata cù un passu di verificazione per elementu, cusì nunda pò esse marcatu finitu senza prove.',
+          title: 'Trasforma questu in una lista di cuntrullu'
+        },
+        'meeting-notes': {
+          body: 'Trasforma ste note in azioni cù un assignatariu è un passu prossimu, poi elenca ciò chì hè ancora indecisu.',
+          title: 'Note in azioni'
+        },
+        'resume-work': {
+          body: 'Leggi u statu attuale di stu prugettu è dì mi esattamente induve ci sòmmu fermati, ciò chì hè verificatu, è u prossimu passu unicu.',
+          title: 'Riprendi induve ci sòmmu fermati'
+        },
+        'find-open-todos': {
+          body: "Cerca in stu prugettu TODO, FIXME è i cammini di codice à mezza strada, poi ordinali per rischiu s'elli sò lasciati cusì.",
+          title: 'Trova i capi aperti'
+        },
+        'recap-session': {
+          body: "Fà u ricap di l'ultima sessione nantu à [topic]: ciò chì hè cambiatu ndiscu, ciò chì hè statu solu affermatu, è ciò chì hè ancora da pruvà.",
+          title: "Ricap di l'ultima sessione"
+        },
+        'catch-up-changes': {
+          body: 'Mustrami ciò chì hè cambiatu in stu repositoriu dapoi [date or commit] è separa i cambiamenti di cumportamentu da i rifattori è a furmatura.',
+          title: "Mettersi à jour cull'à i cambiamenti"
+        },
+        'restore-context': {
+          body: 'Ricostruisce u mo contestu per [task] à partir di u repositoriu è di e note: cosa face, comu hè testatu, è indu so di solitu si rompe.',
+          title: 'Ristabilisce u mo contestu'
+        },
+        'code-review': {
+          body: 'Rivedi u cambiamentu attuale per regressions, casi limite persi è testi mancanti. Presenta i risultati per gravità, cù u file è a linea.',
+          title: 'Revisione di u codici'
+        },
+        'implementation-plan': {
+          body: "Scrivi un pianu d'implementazione brevu prima di toccà u codici: i file, l'ordine di i cambiamenti, i rischi, è comu hè verificatu ogni passu.",
+          title: "Pianu d'implementazione"
+        },
+        'explain-this': {
+          body: "Spiega cumu funziona questu è indicami i file chjave: u puntu d'entrata, u flussu di i dati, è a parte micca ovvia.",
+          title: 'Spiega stu codici'
+        },
+        'write-tests': {
+          body: "Scrivi i testi chì mancano à stu cambiamentu, inchiusu unu chì falla prima di a correzione. Eseguili è mustra l'output.",
+          title: 'Scrivi i testi mancanti'
+        },
+        'find-bug': {
+          body: 'Trova u mutivu di [symptom]. Formulate una ipotesi à volta, pruova o refuta cù una misurazione, è solu tandu cambia u codici.',
+          title: 'Trova u bug'
+        },
+        'tighten-diff': {
+          body: 'Riduci stu cambiamentu à u diff più chjucu chì risolve u prublema. Elenca ciò chì lasceresti fora è perchè.',
+          title: 'Mantieni u diff chjucu'
+        },
+        'scaffold-feature': {
+          body: "Genera [feature] da capu à capu: mudellu di dati, puntu d'entrata, testi è documentazione. Nomi ogni file chì crei.",
+          title: 'Genera una funzionalità'
+        },
+        'write-readme': {
+          body: "Scrivi un README per stu prugettu: cosa face, comu l'esegue, comu verificà chì funziona, è i limiti cunnisciuti.",
+          title: 'Scrivi u README'
+        },
+        'api-endpoint': {
+          body: "Aghjungi un endpoint per [resource]: a rotta, a validazione, i casi d'errore è un testu per casu. Segui i schemi esistenti.",
+          title: 'Aghjungi un endpoint'
+        },
+        'ui-component': {
+          body: "Costruisci [component] cù i primitivi esistenti: stadi per caricamentu, vacu, errore è pienu, più l'accessu cù a tastiera.",
+          title: 'Costruisci un componentu UI'
+        },
+        'sample-data': {
+          body: "Genera dati d'esempi realistici per [entity]: 20 righe chì mettonu à prova i casi limite chì a UI deve sopravvive.",
+          title: "Genera dati d'esempi"
+        },
+        'rename-across': {
+          body: 'Rinnumina [old name] in [new name] in ogni locu indu hè usatu, compresi i testi, a documentazione è a cunfigurazione. Mostra a lista prima di edità.',
+          title: 'Rinnumina in tuttu u codice'
+        },
+        'extract-function': {
+          body: 'Estrai [block] in una funzione cù un nome è un test. Mantieni u cumportamentu identicu è spiega perchè u nome hè giustu.',
+          title: 'Estrai una funzione'
+        },
+        'migrate-api': {
+          body: 'Migra [call site] versu [new API]. Elencu ogni differenza di cumportamentu è copre ciascuna cù un test.',
+          title: 'Migra versu a nova API'
+        },
+        'update-deps': {
+          body: "Aghjorna [dependency] à a versione compatibile più recente, esegue i controlli, è referma ciò chì hè rotto cù u diff chì l'hà riparatu.",
+          title: 'Aghjorna e dipendenze'
+        },
+        'format-pass': {
+          body: "Esegue u furmatore nantu à [path] cum'è un commit separatu, cusì chì a prossima modifica vera sia leggibile. Pruvà chì u diff hè solu furmattazione.",
+          title: 'Passata di solu furmattazione'
+        },
+        'tour-codebase': {
+          body: 'Fà mi un turu di lettura di stu codice: i cinque file chì u spieganu u più, in u ordine giustu, cù una frasa per ognunu.',
+          title: 'Fà un turu di u codice'
+        },
+        'teach-concept': {
+          body: 'Insegna mi [concept] partendu da ciò chì sò digjà à sapè nantu à [related thing], cù un esempiu travagliatu è una trappula.',
+          title: 'Insegna mi u cuncettu'
+        },
+        'trace-dataflow': {
+          body: 'Segui [value] da indu entra in u sistema finindu indu hè memorizatu è visualizatu. Nomi ogni passu cù u file è a funzione.',
+          title: 'Segui u flussu di i dati'
+        },
+        'quiz-me': {
+          body: 'Interroga mi nantu à [topic] cù cinque dumande chì divintanu più difficulti, poi spiega quelli chì sbagliu.',
+          title: 'Interroga mi'
+        },
+        'reading-list': {
+          body: 'Dà mi una lista di lettura breve nantu à [topic]: e fonti primarie prima, per ognuna ciò chì risponde è ciò chì ùn risponde micca.',
+          title: 'Prepara una lista di lettura'
+        },
+        'profile-hotpath': {
+          body: "Profila [path or function] è nomi i tre costi più alti cù i numeri. Ùn cambià nunda fin'à chì a misura ùn hè ripetuta.",
+          title: 'Profila u percorsu caldu'
+        },
+        'reduce-tokens': {
+          body: 'Riduci u costu in token di [prompt or request] à a mità senza perde e parti chì cambianu a risposta. Mostra u prima è u dopu.',
+          title: 'Riduci u costu in token'
+        },
+        'cache-plan': {
+          body: "Progetta a cache per [call]: a chiave, l'invalidazione, u rischiu di dati vecchi è u test chì pruova chì una lettura vecchia ùn pò accade micca.",
+          title: 'Aghjunghe una cache'
+        },
+        'query-tuning': {
+          body: "Rende [query] più veloce è mostra u pianu prima è dopu. S'ellu u pianu ùn cambia micca, dillo è fermate.",
+          title: 'Affina a query'
+        },
+        'bundle-size': {
+          body: "Spiega ciò ch'hà fattu [bundle] cresce di [size] è eliminallu senza cambià u cumportamentu. Pruva a differenza di dimensione.",
+          title: 'Riduci u bundle'
+        },
+        'set-tone': {
+          body: 'Da quì in poi rispondi in [tone, p.es. direttu è curtu]. Mantieni u codice è i commit in inglese.',
+          title: 'Imposta u tonu'
+        },
+        'set-format': {
+          body: "Rispondi cù u risultatu prima, poi à u più trè linee d'appoghju. Nunda preambulu, nunda riassuntu à a fine.",
+          title: 'Imposta u furmatu di a risposta'
+        },
+        'define-boundaries': {
+          body: 'Ricorda queste regule per stu prugettu: sempre [fà questu], mai [fà quellu]. Applicale senza richiedere di novu.',
+          title: 'Definisci u fà è u non fà'
+        },
+        'remember-context': {
+          body: "Guarda stu cum'è contestu durabile: [fattu]. Usalu in sessioni future senza richiedere.",
+          title: 'Ricorda stu contestu'
+        },
+        'explain-my-style': {
+          body: 'Leggi i mei ultimi missaghji è descrivi u mo stile di travaglio in cinque punti, poi dimmi ciò chì devi cambià per adattàrcilu.',
+          title: 'Leggi u mo stile'
+        },
+        'release-checklist': {
+          body: "Scrivi a lista di verifiche di a publicazione per [version]: ciò ch'è verificatu, ciò ch'esce, ciò ch'è annunziatu è u trigger di rollback.",
+          title: 'Lista di verifiche di a publicazione'
+        },
+        'migration-plan': {
+          body: "Scrivi u pianu di migrazione per [change]: ordine di i passi, ciò ch'è pò eseguitu dò volte in sicurezza è cumu verificà ogni stadiu.",
+          title: 'Pianu di migrazione'
+        },
+        'test-plan': {
+          body: "Scrivi u pianu di test per [feature]: i casi ch'importanu, un test per casu, è quale scriveresti prima.",
+          title: 'Pianu di test'
+        },
+        'risk-register': {
+          body: 'Elenca i rischi di [plan] cù probabilità, impattu è u segnale più bonu è più prestu per ognunu.',
+          title: 'Registru di i rischi'
+        },
+        'rollback-plan': {
+          body: "Scrivi u pianu di rollback per [change]: i passi esatti per rinnvià, i dati da cunservà è cumu pruvà ch'u rollback hà funzionatu.",
+          title: 'Pianu di rollback'
+        },
+        'debug-repro': {
+          body: "Custruisci a più chjuca riproduzione di [bug] è mustra ch'ella fallisce. Nisuna correzione prima ch'è a riproduzione ùn sia affidabile.",
+          title: 'Custruisci una riproduzione'
+        },
+        'read-stacktrace': {
+          body: 'Leghji sta traccia di pila, noma u primu quadru chì hè nostru, è dì in quale statu era u codice in quellu mumentu.',
+          title: 'Leghji a traccia di pila'
+        },
+        'flaky-test': {
+          body: "Scupri perchè [test] hè instabile: hè u tempu, u statu spartutu o l'ambiente? Raporta e prove, po correggi a causa.",
+          title: 'Duma un test instabile'
+        },
+        'env-diff': {
+          body: "Paraguna l'ambiente induve [thing] funziona cù quellu induve fallisce: versioni, cammini, variabili d'ambiente, permessi.",
+          title: "Paraguna l'ambienti"
+        },
+        'recover-state': {
+          body: 'Stu statu hè ruttu: [symptom]. Determina ciò chì hè sempre intactu, fanne una copia, po ripara cù un passu verificabile à a volta.',
+          title: 'Ricupera un statu ruttu'
+        }
+      }
     }
   },
   statusStack: {

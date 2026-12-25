@@ -1782,6 +1782,296 @@ export const wo = defineLocale({
         description: 'Parcourir kood bu bees bi di tegne ay fichier yi ndaw yi.',
         text: 'Please explainte ci bi di tambali mooy ci ay fichier yi ndaw yi.'
       }
+    },
+    promptLab: {
+      title: 'Laboratoire de prompts',
+      description: 'Search, balaa ci tématic, wala savea prompts yi lay.',
+      searchPlaceholder: 'Soxla prompts',
+      saved: 'Prompts yi saves',
+      savedEmpty: 'Fii laay prompts bi saves',
+      topicsTitle: 'Tématic',
+      showLess: 'Waxa ci seen',
+      showMore: 'Waxa ci raw',
+      filterAll: 'Yépp',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Yi lay',
+      empty: 'Prompt bi topp ci seen',
+      emptyHint: 'Teyali tématic bu bees wala efface search bu.',
+      newPrompt: 'Prompt bu bees',
+      newPromptTitle: 'Titile',
+      newPromptBody: 'Text prompt ci [placeholders]',
+      savePrompt: 'Savea prompt',
+      cancelPrompt: 'Taw',
+      bookmark: 'Mett bookmark ci prompt',
+      unsavePrompt: 'Dëpp bookmark',
+      removePrompt: 'Supprime prompt',
+      suggestedByCore: 'OpenAmer mooy teg',
+      createdByYou: 'Yaa mooy dal',
+      insertHint: 'Ci prompt bi, dug ko ci composer bi',
+      topics: {
+        analyze: 'Analysee',
+        ask: 'Jéem',
+        assist: 'Mënë',
+        followUp: 'Dëggaat',
+        code: 'Kóde',
+        create: 'Sos',
+        edit: 'Fal',
+        learn: 'Jàng',
+        optimize: 'Amel',
+        personalize: 'Bu bees',
+        prepare: 'Waxtaan',
+        troubleshoot: 'Sëf probleem'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: "Compare l'analyse assistée par AI et l'analyse manual pour [purpose] : les forces, les angles morts, et quelle méthode l'emporte dans quel cas.",
+          title: "Compare AI et l'analyse manual"
+        },
+        'compare-options': {
+          body: 'Liste les avantages et les inconvénients de [Option A] et [Option B] pour [project] selon les mêmes critères, puis recommande-en un avec la raison.',
+          title: 'Pèse les options A et B'
+        },
+        'compare-history': {
+          body: "Compare les résultats de [projects or approaches] sur [time range] et tire les leçons qui s'appliquent encore.",
+          title: 'Compare les résultats passés'
+        },
+        'summarize-differences': {
+          body: 'Résume les différences clés entre [tool 1] et [tool 2] pour [use case] dans un tableau : capacité, coût, effort, risque.',
+          title: 'Résume les différences entre les outils'
+        },
+        'root-cause': {
+          body: "Analyse [symptom] et sépare la cause racine de l'effet secondaire. Pour chaque hypothèse, nomme le test qui la réfuterait.",
+          title: 'Sépare la cause du symptôme'
+        },
+        'measure-claim': {
+          body: 'Mon affirmation est [claim]. Définis la mesure exacte qui la prouverait ou la réfuterait, puis exécute-la et rapporte le chiffre.',
+          title: 'Transforme une affirmation en mesure'
+        },
+        'clarify-scope': {
+          body: "Avant d'implémenter [task], pose-moi les cinq questions dont les réponses changeraient le plus la conception.",
+          title: 'Clarifie avant de construire'
+        },
+        'challenge-assumptions': {
+          body: 'Lisit assomption bu plan bii ci [area]. Marcal ci seen bi verifiy bi tey dox.',
+          title: 'Dugg assomption dalal'
+        },
+        'whats-missing': {
+          body: "Mun def ci here ba [goal] yecc? Wonoy gaps ci preuves, tests, docs ak gestion d'erreur.",
+          title: 'Mun def ci tey'
+        },
+        'decision-record': {
+          body: 'Bindi rekord dëccision bu gaaw pour [decision]: kontekst, options considered, choix, conséquences, ak mun lay dëgg bu sa aaju.',
+          title: 'Bindi rekord dëccision'
+        },
+        'second-opinion': {
+          body: 'Sër ak skeptik reviewer bu [plan or code]. Fan lay yeu nga bësseet tey yi nga dëgg, ak mun lay nga wacci?',
+          title: 'Jot ra opinion'
+        },
+        'plan-my-day': {
+          body: 'Classify li.tra travail àccaraat ci projet bii par impact, te yebbu nn def rekk bu bëcc kuy, ak soxla bu kàdd.',
+          title: 'Planifie bi bëcc'
+        },
+        'summarize-thread': {
+          body: 'Fëss li yeu ci conversation bii: décisions prises, questions ouvertes, ak mun lay yeu xéy. Fëss la ci 150 mots.',
+          title: 'Fëss thread bii'
+        },
+        'draft-reply': {
+          body: 'Draft réponse bu [message] ci woyr bu may: korte, factuel, na filler. Wonoy mun lay sor fi seen.',
+          title: 'Draft réponse'
+        },
+        checklist: {
+          body: 'Turn [goal] ci checklist ordonné, step bu verifcation bu kàdd, ba kenn def mark as done sans preuve.',
+          title: 'Turn li ci checklist'
+        },
+        'meeting-notes': {
+          body: 'Turn notes yi ci actions items, owner ak step li tocc, te lisit mun def àdd.',
+          title: 'Notes ci actions'
+        },
+        'resume-work': {
+          body: 'Read etat actuel bu projet bii, di may kon ngay nga dëgg, mun lay verifiy bi, ak step li tocc.',
+          title: 'Kontinu ci fan lay nga dëgg'
+        },
+        'find-open-todos': {
+          body: 'Search projet bii pour TODO, FIXME ak code paths mi nga tëmmin, te classe par risque si kenn tocc.',
+          title: 'Find li ubab'
+        },
+        'recap-session': {
+          body: 'Récap dernière session ci [topic]: mun lay ubbu disk, mun lay dëgg dëgg, ak mun lay soxla preuve.',
+          title: 'Récap dernière session'
+        },
+        'catch-up-changes': {
+          body: 'Show may mun lay ubbu repo bii depuis [date or commit], te separe changements comportement refactors ak format.',
+          title: 'Sàggaat ci biɱ woy'
+        },
+        'restore-context': {
+          body: 'Sos kontekstam ci [task] na ci repo bi ak ci tësër: kine lay teg, kine lanu dëgg, ak ndox lay biɱ woy di bëkke.',
+          title: 'Sos kontekstam'
+        },
+        'code-review': {
+          body: 'Sii biɱ woy bi lay teg ci mooy regression, edge case biɱu tësërteey, ak tësër biɱu mbir. Raporte li ngay def teŋ, ak fichier bi ak layeen.',
+          title: 'Sii code'
+        },
+        'implementation-plan': {
+          body: "Seysa plan d'implémentation bu gaaw ci kinaa nga touches code: fichiers, lëmbu biɱ woy, risque, ak kine nga verifiyé bu bees.",
+          title: "Plan d'implémentation"
+        },
+        'explain-this': {
+          body: "Explique kine lay di yeel, ak tambali mooy fichiers clés: point d'entrée, flux de données, ak parti bi lay xam.",
+          title: 'Explique code bi'
+        },
+        'write-tests': {
+          body: 'Seysa tësër bi biɱ woy bi lay def, diŋg ci biɱu fails ci kinaa nga fix. Run bu, demis output bi.',
+          title: 'Seysa tësër biɱu mbir'
+        },
+        'find-bug': {
+          body: 'Find nga kine [symptom] di xéey. Formel hypotees bu yenn, soxlaa wala koom bu, ci mesure, dëgg teŋ nga sopp code.',
+          title: 'Find bug bi'
+        },
+        'tighten-diff': {
+          body: 'Minimize biɱ woy bi ci diff bu gaaw ci yéem probleem bi. Lëmm biɱ lay def nga tëkk, ak nga kine.',
+          title: 'Mbir diff bi bu gaaw'
+        },
+        'scaffold-feature': {
+          body: "Scaffol [feature] bu bees: modèle de données, point d'entrée, tësër ak documentation. Won nom bu bees fichier bi nga créy.",
+          title: 'Scaffol yéem fonctionnalité'
+        },
+        'write-readme': {
+          body: 'Seysa README bu project bi: kine lay teg, kine lanu run, kine lanu verifiyé li teg, ak limite biɱu yéem.',
+          title: 'Seysa README bi'
+        },
+        'api-endpoint': {
+          body: "Add yéem endpoint bu [resource]: route, validation, cas d'erreur ak yenn tësër bu bees cas. Suivre les patterns biɱu bi.",
+          title: 'Add yéem endpoint'
+        },
+        'ui-component': {
+          body: 'Build [component] ci primitives biɱu bi: états bu loading, vide, erreur ak plein, ak accès clavier.',
+          title: 'Build yéem composant UI'
+        },
+        'sample-data': {
+          body: "Génère données d'exemple réalistes bu [entity]: 20 ligne bi di gune edge case bi UI bi doit encaisser.",
+          title: "Génère données d'exemple"
+        },
+        'rename-across': {
+          body: 'Soppi [old name] nekk [new name] fépp fo mu toolu, including tests, docs ak config. Wonal ma li nga soppi before editing.',
+          title: 'Soppi ci codebase bi yépp'
+        },
+        'extract-function': {
+          body: 'Jël [block] boppam ba def ko ci function bu am tur ak test. Taxawu mu liggéey ni mu liggéeyoon te wax lu tax tur bi baax.',
+          title: 'Jël function'
+        },
+        'migrate-api': {
+          body: 'Yékkati [call site] ba mu nekk [new API]. Listal li ci soppi yépp te defal lu ko test.',
+          title: 'Yékkati ci API bu bees bi'
+        },
+        'update-deps': {
+          body: 'Update [dependency] ba mu nekk version bi gën a bees te compatible, run checks yi, te wax li xàtt ci diff bi fix ko.',
+          title: 'Update dependencies'
+        },
+        'format-pass': {
+          body: 'Run formatter ci [path] ci commit bu boppam ngir li ci gën a leer. Wonne ne formatting rekk la.',
+          title: 'Pass formatter rekk'
+        },
+        'tour-codebase': {
+          body: 'Jox ma tour ci codebase bi: fildé yu bees yi ñu gën a explain li ci nekk, ci order bi baax, ak benn sentence ci benn.',
+          title: 'Tour codebase bi'
+        },
+        'teach-concept': {
+          body: 'Jàngal ma [concept] te tàmbali ci li ma xam ci [related thing], ak benn example ak benn trap.',
+          title: 'Jàngal ma concept bi'
+        },
+        'trace-dataflow': {
+          body: 'Sutural [value] ba mu tàmbali fo mu dugg ci system bi ba fo mu storage ak render. Waxal fildé ak function fo mu jàll.',
+          title: 'Sutural data flow bi'
+        },
+        'quiz-me': {
+          body: 'Quiz ma ci [topic] ak jàngu yu bees yi gën a jafe, te explain li ma xàtt.',
+          title: 'Quiz ma'
+        },
+        'reading-list': {
+          body: 'Jox ma listu jàngu ci [topic]: primary sources yi first, te wax li benn-benn di answer ak li mu dul answer.',
+          title: 'Curate listu jàngu'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] te wax top three costs yi ak numbers. Bul soppi lu nekk ba measurement bi repeat.',
+          title: 'Profile hot path bi'
+        },
+        'reduce-tokens': {
+          body: 'Wàññi token cost [prompt or request] ba mu nekk half without losing li ci change answer bi. Wonne li mu doon ak li mu nekk.',
+          title: 'Wàññi token cost'
+        },
+        'cache-plan': {
+          body: 'Design cache [call]: key, invalidation, staleness risk ak test bi wonne ne stale read mënul am.',
+          title: 'Dugg ci cache'
+        },
+        'query-tuning': {
+          body: 'Jàm [query] di móó teg dëgg seen plan bi nekk fii ci seen bi. Suuf plan bi topp woypp, wax ko kàddu nga doy stop.',
+          title: 'Sos query bi'
+        },
+        'bundle-size': {
+          body: 'Explain kàddu [bundle] mooy teg [size] mbaa dem ci seen bi topp woypp. Waxtaan soxla yiiw [size] bi.',
+          title: 'Minis bundle bi'
+        },
+        'set-tone': {
+          body: 'Ci suuf dëgg bi, jaaw ci [tone, e.g. blunt and short]. Defar code ak commits ci English.',
+          title: 'Buɱ ton bi'
+        },
+        'set-format': {
+          body: 'Jaaw ci soxla bi lépp, di naat seen kàddu ci teŋteŋ. Ndaw preamble, ndaw yecc mbir bi.',
+          title: 'Buɱ format jaaw bi'
+        },
+        'define-boundaries': {
+          body: 'Ràmm nàk seen règle bi ci projet bi: bés [do this], dàgg [do that]. Apply ci seen bi ci kàddu nga soxla.',
+          title: 'Define kàddu nga dëgg ak kàddu nga dàgg'
+        },
+        'remember-context': {
+          body: 'Dab this ci context bi teŋ seen bi: [fact]. Ndaw it ci session yi yër yi ci kàddu nga soxla.',
+          title: 'Ràmm context bi'
+        },
+        'explain-my-style': {
+          body: 'Li my messages yi yër yi, describe my style bi ci faar buñ, di naat wax nga yeel nga sopp ci nga soxla.',
+          title: 'Li my style bi'
+        },
+        'release-checklist': {
+          body: 'Sép checklist release bi ci [version]: kàddu bi di verify, kàddu bi di ship, kàddu bi di annonce, ak seen rollback trigger.',
+          title: 'Checklist release bi'
+        },
+        'migration-plan': {
+          body: 'Sép plan migration bi ci [change]: lëm buñ bi, kàddu bi di run yi góó ci seen bi, ak kàddu nga verify chaque étape.',
+          title: 'Plan migration bi'
+        },
+        'test-plan': {
+          body: 'Sép plan test bi ci [feature]: cas bi amu seen xam, test buñ kër, ak kàddu nga bi nga sàb nga lépp.',
+          title: 'Plan test bi'
+        },
+        'risk-register': {
+          body: 'Li les risques bu [plan] ak probabilité, impact, ak signal buñ kër teŋ bi ci kër yi.',
+          title: 'Registre des risques bi'
+        },
+        'rollback-plan': {
+          body: 'Sép plan rollback bi ci [change]: pas yi yër yi di seen bi, données bi di dugg, ak kàddu nga waxtaan soxla rollback bi mooy doŋ.',
+          title: 'Plan rollback bi'
+        },
+        'debug-repro': {
+          body: 'Defar li gën a ndaw ngir wone [bug] bi ak ni muy doxul. Bul def solution ba repro bi dëgër.',
+          title: 'Defar reproduction'
+        },
+        'read-stacktrace': {
+          body: 'Jàngal stack trace bi, waxal frame bi gën a wàllu sunu kood, ak ni kood bi doxoon ci jamono jooxe.',
+          title: 'Jàngal stack trace bi'
+        },
+        'flaky-test': {
+          body: 'Xool lu tax [test] bi nekku flaky: ndax timing la, shared state walla environment bi? Joxé xéewal yi, nga def solution bi.',
+          title: 'Dëgëral test flaky'
+        },
+        'env-diff': {
+          body: 'Compare environment bi [thing] bi doxul ak environment bi mu dox: version yi, path yi, env vars yi, ak permission yi.',
+          title: 'Compare environment yi'
+        },
+        'recover-state': {
+          body: 'État bi broken la: [symptom]. Xool li fi nekk ci place, backup ko, nga def repair bi ci ay étape yu gën a leer.',
+          title: 'Recover état broken'
+        }
+      }
     }
   },
   onboarding: {

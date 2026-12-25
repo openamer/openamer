@@ -126,7 +126,7 @@ export const tr = defineLocale({
     installMethodUnsupportedTitle: 'Desteklenmeyen kurulum yöntemi',
     updateOpenAmer: 'OpenAmer’ı güncelle',
     updateReadyTitle: 'Güncelleme hazır',
-    updateReadyMessage: count => `${count} yeni ${count === 1 ? 'değişiklik' : 'değişiklikler'} mevcut.`,
+    updateReadyMessage: count => `${count} yeni değişiklik${count === 1 ? 'değişiklik' : 'değişiklikler'} mevcut.`,
     seeWhatsNew: 'Yenilikleri görün',
     errors: {
       elevenLabsNeedsKey: 'ElevenLabs STT, ELEVENLABS_API_KEY gerektirir.',
@@ -508,7 +508,7 @@ export const tr = defineLocale({
         installedTag: 'kurulu',
         generatedTag: 'Oluşturuldu',
         countCapped: (cap, total) => `${cap} / ${total} gösteriliyor — daraltmak için yaz.`,
-        count: n => `${n} ${n === 1 ? 'evcil hayvan' : 'evcil hayvanlar'}.`,
+        count: n => `${n} evcil hayvan${n === 1 ? 'evcil hayvan' : 'evcil hayvanlar'}.`,
         uninstall: name => `${name} kaldır`,
         delete: name => `${name} sil`,
         deleteTitle: name => `${name} silinsin mi?`,
@@ -557,7 +557,7 @@ export const tr = defineLocale({
       cantReach: 'Güncelleme sunucusuna ulaşılamadı.',
       tapCheck: 'Güncellemeleri aramak için "Şimdi kontrol et"e dokunun.',
       updateReady: count =>
-        `Yeni bir güncelleme hazır (${count} ${count === 1 ? 'değişiklik' : 'değişiklikler'} dahil).`,
+        `Yeni bir güncelleme hazır (${count} değişiklik${count === 1 ? 'değişiklik' : 'değişiklikler'} dahil).`,
       lastChecked: age => `Son kontrol: ${age}`,
       justNowSuffix: ' · şu anda',
       automaticUpdates: 'Otomatik güncellemeler',
@@ -787,7 +787,7 @@ export const tr = defineLocale({
       saveServer: 'Sunucuyu kaydet',
       test: 'Bağlantıyı test et',
       testing: 'Test ediliyor...',
-      testOk: count => `Bağlandı — ${count} ${count === 1 ? 'araç' : 'araçlar'} kullanılabilir`,
+      testOk: count => `Bağlandı — ${count} araç${count === 1 ? 'araç' : 'araçlar'} kullanılabilir`,
       testFailed: 'Bağlantı başarısız',
       enableServer: name => `${name} etkinleştir`,
       disableServer: name => `${name} devre dışı bırak`,
@@ -1164,7 +1164,7 @@ export const tr = defineLocale({
         'Resmi dizin, GitHub ve topluluk kaynaklarından yüklenebilir becerilere göz atmak için merkezde arayın.',
       noResults: 'Merkezde eşleşen beceri bulunamadı.',
       resultCount: (count, ms) =>
-        `${count} ${count === 1 ? 'sonuç' : 'sonuçlar'}${ms !== null ? ` in ${ms}ms` : ''}`,
+        `${count} sonuç${count === 1 ? 'sonuç' : 'sonuçlar'}${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `Zaman aşımı: ${sources}`,
       installed: 'Kurulu',
       install: 'Kur',
@@ -1190,7 +1190,7 @@ export const tr = defineLocale({
       policyAllow: 'Yüklemeye izin var',
       policyAsk: 'Yüklemeden önce gözden geçir',
       policyBlock: 'Yükleme politikayla engellendi',
-      findings: count => `${count} ${count === 1 ? 'bulgu' : 'bulgular'}`,
+      findings: count => `${count} bulgu${count === 1 ? 'bulgu' : 'bulgular'}`,
       noFindings: 'Güvenlik bulgusu yok.',
       installStarted: name => `${name} yükleniyor...`,
       uninstallStarted: name => `${name} kaldırılıyor...`,
@@ -2200,7 +2200,7 @@ ${mode} varsayılanını korumak için boş bırakın.`,
     queuedPaused: count => `${count} Sırada — duraklatıldı`,
     attachmentOnly: 'Sadece ek içeren tur',
     emptyTurn: 'Boş tur',
-    attachments: count => `${count} ${count === 1 ? 'ek' : 'ekler'}`,
+    attachments: count => `${count} ek${count === 1 ? 'ek' : 'ekler'}`,
     editingInComposer: "Composer'da düzenleniyor",
     editingQueuedInComposer: "Sıradaki tur Composer'da düzenleniyor",
     queueEdit: 'Düzenle',
@@ -2252,12 +2252,302 @@ ${mode} varsayılanını korumak için boş bırakın.`,
         description: 'Seçili kodun nasıl çalıştığını adım adım anlatın ve temel dosyalara bağlantı verin.',
         text: 'Lütfen bunun nasıl çalıştığını açıklayın ve temel dosyaları gösterin.'
       }
+    },
+    promptLab: {
+      title: 'İstem laboratuvarı',
+      description: 'İstemlerde arama yapın, konuya göre göz atın veya kendi istemlerinizi kaydedin.',
+      searchPlaceholder: 'İstem bul',
+      saved: 'Kayıtlı istemler',
+      savedEmpty: 'Henüz kayıtlı istem yok',
+      topicsTitle: 'Konular',
+      showLess: 'Daha az göster',
+      showMore: 'Daha fazla göster',
+      filterAll: 'Tümü',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Benimkiler',
+      empty: 'Eşleşen istem yok',
+      emptyHint: 'Başka bir konu seçin veya aramayı temizleyin.',
+      newPrompt: 'Yeni istem',
+      newPromptTitle: 'Başlık',
+      newPromptBody: '[Yer tutucular] içeren istem metni',
+      savePrompt: 'İstemi kaydet',
+      cancelPrompt: 'İptal',
+      bookmark: 'İstemi yer imlerine ekle',
+      unsavePrompt: 'Yer imini kaldır',
+      removePrompt: 'İstemi sil',
+      suggestedByCore: 'OpenAmer tarafından önerildi',
+      createdByYou: 'Sizin oluşturduğunuz',
+      insertHint: 'bir istemde, onu oluşturucuya ekler',
+      topics: {
+        analyze: 'Analiz et',
+        ask: 'Sor',
+        assist: 'Yardım et',
+        followUp: 'Takip',
+        code: 'Kod',
+        create: 'Oluştur',
+        edit: 'Düzenle',
+        learn: 'Öğren',
+        optimize: 'Optimize et',
+        personalize: 'Kişiselleştir',
+        prepare: 'Hazırla',
+        troubleshoot: 'Sorun gider'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: '[amaç] için yapay zeka destekli analizi manuel analizle karşılaştır: güçlü yönler, kör noktalar ve hangi durumda hangi yöntemin kazandığı.',
+          title: 'Yapay zekayı manuel analizle karşılaştır'
+        },
+        'compare-options': {
+          body: "[proje] için [A Seçeneği] ve [B Seçeneği]'nin aynı ölçütlere göre artı ve eksilerini listele, sonra gerekçesiyle birini öner.",
+          title: 'A ve B seçeneklerini tart'
+        },
+        'compare-history': {
+          body: '[projeler veya yaklaşımlar]ın [zaman aralığı] boyunca nasıl performans gösterdiğini karşılaştır ve hâlâ geçerli dersleri çıkar.',
+          title: 'Geçmiş performansı karşılaştır'
+        },
+        'summarize-differences': {
+          body: '[kullanım durumu] için [araç 1] ile [araç 2] arasındaki temel farkları tabloda özetle: yetenek, maliyet, emek, risk.',
+          title: 'Araç farklarını özetle'
+        },
+        'root-cause': {
+          body: '[belirti]yi analiz et ve kök nedeni yan etkiden ayır. Her hipotez için onu çürütecek kontrolü adlandır.',
+          title: 'Nedeni belirtiden ayır'
+        },
+        'measure-claim': {
+          body: 'İddiam şu: [iddia]. Onu kanıtlayacak veya çürütecek kesin ölçümü tanımla, sonra uygula ve sayıyı bildir.',
+          title: 'Bir iddiayı ölçüme dönüştür'
+        },
+        'clarify-scope': {
+          body: '[görev]i uygulamadan önce, yanıtları tasarımı en çok değiştirecek beş soruyu bana sor.',
+          title: 'İnşa etmeden önce netleştir'
+        },
+        'challenge-assumptions': {
+          body: '[area] hakkında bu planın yaptığı her varsayımı listele. Hangilerinin doğrulandığını, hangilerinin tahmin olduğunu belirt.',
+          title: 'Gizli varsayımları ortaya çıkar'
+        },
+        'whats-missing': {
+          body: '[goal] tamamlandı demek için burada ne eksik? Kanıt, test, dokümantasyon ve hata yönetimindeki eksikleri ayrı ayrı belirt.',
+          title: 'Hâlâ ne eksik'
+        },
+        'decision-record': {
+          body: '[decision] için kısa bir karar kaydı yaz: bağlam, değerlendirilen seçenekler, seçim, sonuçlar ve neyin bunu tersine çevireceği.',
+          title: 'Karar kaydı yaz'
+        },
+        'second-opinion': {
+          body: '[plan or code] için şüpheci bir gözden geçirici gibi davran. İlk nerede kırılacağına bahse girerdin ve buna karşı en ucuz koruma ne?',
+          title: 'İkinci bir görüş al'
+        },
+        'plan-my-day': {
+          body: 'Bu projedeki açık işleri etkiye göre sırala ve bugün yapmam gereken üç şeyi, her biri için gerekçesiyle birlikte seç.',
+          title: 'Günümü planla'
+        },
+        'summarize-thread': {
+          body: 'Bu konuşmayı özetle: alınan kararlar, açık sorular ve sırada ne var. 150 kelimeyi geçmesin.',
+          title: 'Bu başlığı özetle'
+        },
+        'draft-reply': {
+          body: '[message] için benim sesimde bir yanıt taslağı yaz: kısa, olgusal, dolgu yok. Hâlâ onlardan ihtiyacım olan tek şeyi belirt.',
+          title: 'Yanıt taslağı yaz'
+        },
+        checklist: {
+          body: '[goal] hedefini, her madde için bir doğrulama adımı içeren sıralı bir kontrol listesine dönüştür; böylece hiçbir şey kanıt olmadan tamamlandı işaretlenemez.',
+          title: 'Bunu bir kontrol listesine dönüştür'
+        },
+        'meeting-notes': {
+          body: 'Bu notları sahibi ve sonraki adımıyla eylem maddelerine dönüştür, sonra hâlâ karar verilmemiş olanları listele.',
+          title: 'Notları eylemlere dönüştür'
+        },
+        'resume-work': {
+          body: 'Bu projenin mevcut durumunu oku ve nerede durduğumuzu, neyin doğrulandığını ve tek sonraki adımı tam olarak bana söyle.',
+          title: 'Kaldığımız yerden devam et'
+        },
+        'find-open-todos': {
+          body: 'Bu projede TODO, FIXME ve yarım kalmış kod yollarını ara, sonra bırakılırsa risklerine göre sırala.',
+          title: 'Açık uçları bul'
+        },
+        'recap-session': {
+          body: '[topic] üzerine son oturumu özetle: diskte ne değişti, yalnızca iddia edilen ne, hâlâ kanıt gerektiren ne.',
+          title: 'Son oturumu özetle'
+        },
+        'catch-up-changes': {
+          body: 'Bu depoda [date or commit] tarihinden beri neyin değiştiğini göster ve davranış değişikliklerini yeniden düzenlemelerden ve biçimlendirmeden ayır.',
+          title: 'Değişiklikleri takip et'
+        },
+        'restore-context': {
+          body: 'Depo ve notlardan [task] için bağlamımı yeniden oluştur: ne yaptığını, nasıl test edildiğini ve genellikle nerede bozulduğunu.',
+          title: 'Bağlamımı geri yükle'
+        },
+        'code-review': {
+          body: 'Mevcut değişikliği regresyonlar, atlanan uç durumlar ve eksik testler açısından incele. Bulguları önem derecesine göre, dosya ve satır bilgisiyle raporla.',
+          title: 'Kod incelemesi'
+        },
+        'implementation-plan': {
+          body: 'Koda dokunmadan önce kısa bir uygulama planı yaz: dosyalar, değişiklik sırası, riskler ve her adımın nasıl doğrulanacağı.',
+          title: 'Uygulama planı'
+        },
+        'explain-this': {
+          body: 'Bu kodun nasıl çalıştığını açıkla ve beni ana dosyalara yönlendir: giriş noktası, veri akışı ve anlaşılması zor kısım.',
+          title: 'Bu kodu açıkla'
+        },
+        'write-tests': {
+          body: 'Bu değişikliğin eksik testlerini yaz; düzeltmeden önce başarısız olan bir test de dahil. Çalıştır ve çıktıyı göster.',
+          title: 'Eksik testleri yaz'
+        },
+        'find-bug': {
+          body: '[symptom] neden oluyor bul. Her seferinde tek bir hipotez kur, ölçümle kanıtla veya çürüt, ancak ondan sonra kodu değiştir.',
+          title: 'Hatayı bul'
+        },
+        'tighten-diff': {
+          body: 'Bu değişikliği sorunu çözen en küçük farka indir. Neyi dışarıda bırakacağını ve nedenini listele.',
+          title: 'Farkı küçük tut'
+        },
+        'scaffold-feature': {
+          body: '[feature] bileşenini uçtan uca iskeletlendir: veri modeli, giriş noktası, testler ve belgeler. Oluşturduğun her dosyayı adlandır.',
+          title: 'Bir özellik iskeleti oluştur'
+        },
+        'write-readme': {
+          body: 'Bu proje için README yaz: ne yaptığını, nasıl çalıştırılacağını, çalıştığının nasıl doğrulanacağını ve bilinen sınırları.',
+          title: 'README yaz'
+        },
+        'api-endpoint': {
+          body: '[resource] için bir uç nokta ekle: rota, doğrulama, hata durumları ve her durum için bir test. Mevcut kalıpları izle.',
+          title: 'Bir uç nokta ekle'
+        },
+        'ui-component': {
+          body: '[component] bileşenini mevcut temel bileşenlerle oluştur: yükleniyor, boş, hata ve dolu durumları ile klavye erişimi.',
+          title: 'Bir arayüz bileşeni oluştur'
+        },
+        'sample-data': {
+          body: '[entity] için gerçekçi örnek veri üret: arayüzün dayanması gereken uç durumları ortaya çıkaran 20 satır.',
+          title: 'Örnek veri üret'
+        },
+        'rename-across': {
+          body: '[Eski adı] kullanıldığı her yerde, testler, belgeler ve yapılandırma dahil, [yeni ad] olarak yeniden adlandır. Düzenlemeden önce listeyi göster.',
+          title: 'Kod tabanında yeniden adlandır'
+        },
+        'extract-function': {
+          body: '[blok] bölümünü testiyle birlikte adlandırılmış bir fonksiyona çıkar. Davranışı aynı tut ve adın neden doğru olduğunu söyle.',
+          title: 'Fonksiyon çıkar'
+        },
+        'migrate-api': {
+          body: "[çağrı noktası] kısmını [yeni API]'ye taşı. Her davranış farkını listele ve her birini bir testle kapsa.",
+          title: "Yeni API'ye taşı"
+        },
+        'update-deps': {
+          body: '[bağımlılık] en yeni uyumlu sürüme güncelle, kontrolleri çalıştır ve neyin bozulduğunu düzelten diff ile birlikte bildir.',
+          title: 'Bağımlılıkları güncelle'
+        },
+        'format-pass': {
+          body: "[yol] üzerinde biçimlendiriciyi ayrı bir commit olarak çalıştır, böylece sonraki gerçek değişiklik okunabilir olsun. Diff'in yalnızca biçimlendirme olduğunu kanıtla.",
+          title: 'Yalnızca biçimlendirici geçişi'
+        },
+        'tour-codebase': {
+          body: 'Bana bu kod tabanında bir okuma turu yaptır: çoğunu açıklayan beş dosya, doğru sırayla, her biri tek cümleyle.',
+          title: 'Kod tabanında tur'
+        },
+        'teach-concept': {
+          body: '[kavram] konusunu [ilgili şey] hakkında zaten bildiklerimden başlayarak öğret; bir çözümlü örnek ve bir tuzakla.',
+          title: 'Kavramı öğret'
+        },
+        'trace-dataflow': {
+          body: '[değer] değerini sisteme girdiği yerden depolandığı ve işlendiği yere kadar izle. Her adımı dosya ve fonksiyonla adlandır.',
+          title: 'Veri akışını izle'
+        },
+        'quiz-me': {
+          body: '[konu] hakkında giderek zorlaşan beş soruyla beni sına, sonra kaçırdıklarımı açıkla.',
+          title: 'Beni sına'
+        },
+        'reading-list': {
+          body: '[konu] hakkında kısa bir okuma listesi ver: önce birincil kaynaklar, her biri neyi yanıtlar neyi yanıtlamaz.',
+          title: 'Okuma listesi hazırla'
+        },
+        'profile-hotpath': {
+          body: '[yol veya fonksiyon] profilini çıkar ve en yüksek üç maliyeti sayılarla adlandır. Ölçüm tekrarlanana kadar hiçbir şeyi değiştirme.',
+          title: 'Sıcak yolu profille'
+        },
+        'reduce-tokens': {
+          body: '[komut veya istek] token maliyetini, yanıtı değiştiren kısımları kaybetmeden yarıya indir. Öncesini ve sonrasını göster.',
+          title: 'Token maliyetini azalt'
+        },
+        'cache-plan': {
+          body: '[çağrı] için önbelleği tasarla: anahtar, geçersizleştirme, bayatlama riski ve bayat okumanın olamayacağını kanıtlayan test.',
+          title: 'Önbellek ekle'
+        },
+        'query-tuning': {
+          body: '[query] sorgusunu hızlandır ve planı önce ve sonra göster. Plan değişmezse bunu söyle ve dur.',
+          title: 'Sorguyu iyileştir'
+        },
+        'bundle-size': {
+          body: '[bundle] paketinin [size] boyutuna çıkmasının nedenini açıkla ve davranışı değiştirmeden kaldır. Boyut farkını kanıtla.',
+          title: 'Paketi küçült'
+        },
+        'set-tone': {
+          body: 'Bundan sonra [tone, e.g. blunt and short] tonunda yanıt ver. Kod ve commit mesajları İngilizce kalsın.',
+          title: 'Tonu ayarla'
+        },
+        'set-format': {
+          body: 'Önce sonucu ver, ardından en fazla üç destek satırı. Ön giriş yok, son özet yok.',
+          title: 'Yanıt biçimini ayarla'
+        },
+        'define-boundaries': {
+          body: 'Bu kuralları bu proje için hatırla: her zaman [do this], asla [do that]. Tekrar sormadan uygula.',
+          title: 'Yapılacakları ve yapılmayacakları tanımla'
+        },
+        'remember-context': {
+          body: 'Bunu kalıcı bağlam olarak sakla: [fact]. Sormadan gelecek oturumlarda kullan.',
+          title: 'Bu bağlamı hatırla'
+        },
+        'explain-my-style': {
+          body: 'Son mesajlarımı oku ve çalışma tarzımı beş maddede tanımla, ardından buna uyum sağlamak için neyi değiştirmem gerektiğini söyle.',
+          title: 'Tarzımı oku'
+        },
+        'release-checklist': {
+          body: '[version] sürümü için yayın kontrol listesini yaz: neler doğrulandı, neler yayınlanıyor, neler duyuruluyor ve geri alma tetiği ne.',
+          title: 'Yayın kontrol listesi'
+        },
+        'migration-plan': {
+          body: '[change] değişikliği için taşıma planını yaz: adım sırası, nelerin iki kez güvenle çalıştığı ve her aşamanın nasıl doğrulanacağı.',
+          title: 'Taşıma planı'
+        },
+        'test-plan': {
+          body: '[feature] özelliği için test planını yaz: önemli durumlar, her biri için bir test ve hangisini önce yazardın.',
+          title: 'Test planı'
+        },
+        'risk-register': {
+          body: '[plan] planının risklerini olasılık, etki ve her biri için en ucuz erken sinyal ile listele.',
+          title: 'Risk kaydı'
+        },
+        'rollback-plan': {
+          body: '[change] değişikliği için geri alma planını yaz: geri dönüş adımları, hangi verinin korunması gerektiği ve geri almanın çalıştığının nasıl kanıtlanacağı.',
+          title: 'Geri alma planı'
+        },
+        'debug-repro': {
+          body: '[bug] için en küçük yeniden üretimi oluştur ve başarısız olduğunu göster. Yeniden üretim güvenilir olmadan düzeltme yapma.',
+          title: 'Yeniden üretim oluştur'
+        },
+        'read-stacktrace': {
+          body: 'Bu yığın izini oku, bize ait ilk çerçeveyi adlandır ve kodun o noktadaki durumunu söyle.',
+          title: 'Yığın izini oku'
+        },
+        'flaky-test': {
+          body: '[test] neden kararsız: zamanlama, paylaşılan durum mu yoksa ortam mı? Kanıtları raporla, sonra nedeni düzelt.',
+          title: 'Kararsız testi dizginle'
+        },
+        'env-diff': {
+          body: '[thing] çalıştığı ortamla başarısız olduğu ortamı karşılaştır: sürümler, yollar, ortam değişkenleri, izinler.',
+          title: 'Ortamları karşılaştır'
+        },
+        'recover-state': {
+          body: 'Bu durum bozuk: [symptom]. Neyin hâlâ sağlam olduğunu belirle, yedekle, sonra her seferinde doğrulanabilir tek adımla onar.',
+          title: 'Bozuk bir durumu kurtar'
+        }
+      }
     }
   },
   statusStack: {
     agents: 'Ajanlar',
     background: count => `${count} Arka plan`,
-    subagents: count => `${count} ${count === 1 ? 'Alt ajan' : 'Alt ajanlar'}`,
+    subagents: count => `${count} Alt ajan${count === 1 ? 'Alt ajan' : 'Alt ajanlar'}`,
     todos: (done, total) => `Görevler ${done}/${total}`,
     running: 'Çalışıyor',
     stop: 'Durdur',
@@ -2341,7 +2631,7 @@ ${mode} varsayılanını korumak için boş bırakın.`,
     availableBodyNoChangelog: 'Daha yeni bir sürüm hazır. Bu yükleme türü için sürüm notları mevcut değil.',
     updateNow: 'Şimdi güncelle',
     maybeLater: 'Belki daha sonra',
-    moreChanges: count => `+ ${count} daha fazla ${count === 1 ? 'değişiklik' : 'değişiklikler'} dahil.`,
+    moreChanges: count => `+ ${count} daha fazla değişiklik${count === 1 ? 'değişiklik' : 'değişiklikler'} dahil.`,
     manualTitle: 'Terminalinizden güncelleyin',
     manualBody:
       "OpenAmer'ı komut satırından yüklediniz, bu yüzden güncellemeler de orada çalışır. Bunu terminalinize yapıştırın:",
@@ -2439,7 +2729,7 @@ ${mode} varsayılanını korumak için boş bırakın.`,
     error: 'Hata',
     hideOutput: 'Yükleyici çıktısını gizle',
     showOutput: 'Yükleyici çıktısını göster',
-    lines: count => `${count} ${count === 1 ? 'satır' : 'satırlar'}`,
+    lines: count => `${count} satır${count === 1 ? 'satır' : 'satırlar'}`,
     noOutput: 'Henüz çıktı yok.',
     cancelling: 'İptal ediliyor...',
     cancelInstall: 'Kurulumu iptal et',
@@ -2613,7 +2903,7 @@ ${mode} varsayılanını korumak için boş bırakın.`,
       restart: 'yeniden başlat',
       update: 'güncelle',
       updateInProgress: 'Güncelleme sürüyor',
-      commitsBehind: (count, branch) => `${count} ${count === 1 ? 'işleme' : 'işlemeler'} ${branch} geride`,
+      commitsBehind: (count, branch) => `${count} işleme${count === 1 ? 'işleme' : 'işlemeler'} ${branch} geride`,
       desktopVersion: version => `OpenAmer Masaüstü v${version}`,
       backendVersion: version => `Arka uç v${version}`,
       clientLabel: version => `istemci v${version}`,
@@ -2641,7 +2931,7 @@ ${mode} varsayılanını korumak için boş bırakın.`,
       agents: 'Ajanlar',
       closeAgents: 'Ajanları kapat',
       openAgents: 'Ajanları aç',
-      subagents: count => `${count} ${count === 1 ? 'alt ajan' : 'alt ajanlar'}`,
+      subagents: count => `${count} alt ajan${count === 1 ? 'alt ajan' : 'alt ajanlar'}`,
       failed: count => `${count} başarısız`,
       running: count => `${count} çalışıyor`,
       cron: 'Zamanlayıcı',

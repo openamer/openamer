@@ -127,7 +127,7 @@ export const ja = defineLocale({
     installMethodUnsupportedTitle: 'サポート対象外のインストール方法',
     updateOpenAmer: 'OpenAmer を更新',
     updateReadyTitle: '更新の準備ができました',
-    updateReadyMessage: count => `${count} 件の新しい ${count === 1 ? '変更' : '変更'} が利用可能です。`,
+    updateReadyMessage: count => `${count} 件の新しい変更 ${count === 1 ? '変更' : '変更'} が利用可能です。`,
     seeWhatsNew: '新機能を見る',
     errors: {
       elevenLabsNeedsKey: 'ElevenLabs STT には ELEVENLABS_API_KEY が必要です。',
@@ -509,7 +509,7 @@ export const ja = defineLocale({
         installedTag: 'インストール済み',
         generatedTag: '生成',
         countCapped: (cap, total) => `${cap} / ${total} 件を表示中 — 入力して絞り込みます。`,
-        count: n => `${n} 匹の ${n === 1 ? 'ペット' : 'ペット'}。`,
+        count: n => `${n} 匹のペット ${n === 1 ? 'ペット' : 'ペット'}。`,
         uninstall: name => `${name} をアンインストール`,
         delete: name => `${name} を削除`,
         deleteTitle: name => `${name} を削除しますか？`,
@@ -558,7 +558,7 @@ export const ja = defineLocale({
       cantReach: '更新サーバーに接続できませんでした。',
       tapCheck: '更新を探すには「今すぐ確認」を押してください。',
       updateReady: count =>
-        `新しいアップデートが準備できました (${count} 件の ${count === 1 ? '変更' : '変更'} を含む)。`,
+        `新しいアップデートが準備できました (${count} 件の変更 ${count === 1 ? '変更' : '変更'} を含む)。`,
       lastChecked: age => `前回確認: ${age}`,
       justNowSuffix: ' · たった今',
       automaticUpdates: '自動更新',
@@ -788,7 +788,7 @@ export const ja = defineLocale({
       saveServer: 'サーバーを保存',
       test: '接続をテスト',
       testing: 'テスト中...',
-      testOk: count => `接続済み — ${count} 個の ${count === 1 ? 'ツール' : 'ツール'} が利用可能です`,
+      testOk: count => `接続済み — ${count} 個のツール ${count === 1 ? 'ツール' : 'ツール'} が利用可能です`,
       testFailed: '接続に失敗しました',
       enableServer: name => `${name} を有効化`,
       disableServer: name => `${name} を無効化`,
@@ -885,7 +885,7 @@ export const ja = defineLocale({
       moaDesc:
         'Mixture of Agentsプロバイダーの下にモデルとして表示される名前付きプリセットを設定します。アグリゲーターが実行モデルです。ツールループの各ステップを実行し、実行コストの大部分はそのプロバイダーに請求されます。',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count}の補助タスク${count === 1 ? '' : 's'}（${names}）は引き続き${provider}で実行され、メインモデルではありません。`,
       otherProviders: 'その他のプロバイダー',
       setDefault: 'デフォルトに設定',
       addPreset: 'プリセットを追加',
@@ -1012,7 +1012,7 @@ export const ja = defineLocale({
       failedSelectCapability: provider => `${provider} の設定に失敗しました`,
       loadingModels: 'モデルカタログを読み込み中...',
       modelSectionTitle: 'モデル',
-      modelCount: count => `${count} ${count === 1 ? 'モデル' : 'モデル'}`,
+      modelCount: count => `${count} モデル ${count === 1 ? 'モデル' : 'モデル'}`,
       modelInUse: '使用中',
       modelDefault: 'デフォルト',
       modelInactiveHint: 'モデルを変更するには、先にこのバックエンドを選択してください。',
@@ -1168,7 +1168,7 @@ export const ja = defineLocale({
         'ハブを検索して、公式インデックス、GitHub、コミュニティのソースからインストール可能なスキルを閲覧します。',
       noResults: 'ハブに一致するスキルが見つかりません。',
       resultCount: (count, ms) =>
-        `${count} 件の ${count === 1 ? '結果' : '結果'} ${ms !== null ? ` in ${ms}ms` : ''}`,
+        `${count} 件の結果 ${count === 1 ? '結果' : '結果'} ${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `タイムアウト: ${sources}`,
       installed: 'インストール済み',
       install: 'インストール',
@@ -2202,7 +2202,7 @@ export const ja = defineLocale({
     queuedPaused: count => `${count} 件キュー済み — 一時停止中`,
     attachmentOnly: '添付のみのターン',
     emptyTurn: '空のターン',
-    attachments: count => `${count} 件の ${count === 1 ? '添付ファイル' : '添付ファイル'}`,
+    attachments: count => `${count} 件の添付ファイル ${count === 1 ? '添付ファイル' : '添付ファイル'}`,
     editingInComposer: 'コンポーザーで編集中',
     editingQueuedInComposer: 'コンポーザーでキュー済みターンを編集中',
     queueEdit: '編集',
@@ -2254,6 +2254,296 @@ export const ja = defineLocale({
         label: 'これを説明する',
         description: '選択したコードがどのように機能するかを説明し、主要なファイルにリンクします。',
         text: 'これがどのように機能するか説明し、主要なファイルを教えてください。'
+      }
+    },
+    promptLab: {
+      title: 'プロンプト ラボ',
+      description: '検索、トピック別の閲覧、自分のプロンプトの保存ができます。',
+      searchPlaceholder: 'プロンプトを探す',
+      saved: '保存したプロンプト',
+      savedEmpty: '保存したプロンプトはまだありません',
+      topicsTitle: 'トピック',
+      showLess: '表示を減らす',
+      showMore: 'さらに表示',
+      filterAll: 'すべて',
+      filterCore: 'OpenAmer',
+      filterOwn: '自分のもの',
+      empty: '一致するプロンプトがありません',
+      emptyHint: '別のトピックを選ぶか、検索をクリアしてください。',
+      newPrompt: '新規プロンプト',
+      newPromptTitle: 'タイトル',
+      newPromptBody: 'プロンプト本文（[プレースホルダー]可）',
+      savePrompt: 'プロンプトを保存',
+      cancelPrompt: 'キャンセル',
+      bookmark: 'プロンプトをブックマーク',
+      unsavePrompt: 'ブックマークを解除',
+      removePrompt: 'プロンプトを削除',
+      suggestedByCore: 'OpenAmer のおすすめ',
+      createdByYou: 'あなたが作成',
+      insertHint: 'プロンプトを選択するとコンポーザーに挿入されます',
+      topics: {
+        analyze: '分析する',
+        ask: '質問する',
+        assist: '支援する',
+        followUp: 'フォローアップ',
+        code: 'コード',
+        create: '作成する',
+        edit: '編集する',
+        learn: '学ぶ',
+        optimize: '最適化する',
+        personalize: 'パーソナライズする',
+        prepare: '準備する',
+        troubleshoot: 'トラブルシュートする'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: '[purpose]についてAI支援分析と手動分析を比較し、強み・盲点・どの場合にどちらが勝つかを整理する。',
+          title: 'AIと手動分析を比較する'
+        },
+        'compare-options': {
+          body: '同じ基準で[project]における[Option A]と[Option B]の長所と短所を列挙し、理由付きで一方を推奨する。',
+          title: '選択肢AとBを比較検討する'
+        },
+        'compare-history': {
+          body: '[time range]における[projects or approaches]の成果を比較し、今も通用する教訓を抽出する。',
+          title: '過去の実績を比較する'
+        },
+        'summarize-differences': {
+          body: '[use case]における[tool 1]と[tool 2]の主な差分を、能力・コスト・手間・リスクの表でまとめる。',
+          title: 'ツールの差分をまとめる'
+        },
+        'root-cause': {
+          body: '[symptom]を分析し、根本原因と副作用を切り分ける。各仮説について、それを反証する確認項目を示す。',
+          title: '原因と症状を切り分ける'
+        },
+        'measure-claim': {
+          body: '私の主張は[claim]です。証明または反証できる具体的な測定方法を定義し、実行して数値を報告する。',
+          title: '主張を測定に変える'
+        },
+        'clarify-scope': {
+          body: '[task]を実装する前に、設計を最も大きく変える5つの質問をする。',
+          title: '着手前に確認する'
+        },
+        'challenge-assumptions': {
+          body: 'この計画が[area]について置いている前提をすべて列挙し、検証済みと推測を区別する。',
+          title: '隠れた前提を洗い出す'
+        },
+        'whats-missing': {
+          body: '[goal]を完了とするには何が不足しているか。エビデンス・テスト・ドキュメント・エラー処理の不足をそれぞれ挙げる。',
+          title: 'まだ不足している点'
+        },
+        'decision-record': {
+          body: '[decision]について短い意思決定記録を書く。背景、検討した選択肢、選択、影響、そして何をすれば覆るかを記す。',
+          title: '意思決定記録を書く'
+        },
+        'second-opinion': {
+          body: '[plan or code]の懐疑的なレビュー者として振る舞う。最初にどこが壊れると思うか、そしてそれを防ぐ最も安価なガードは何か。',
+          title: '第二の意見を得る'
+        },
+        'plan-my-day': {
+          body: 'このプロジェクトの未完了タスクを影響度で並べ、今日やるべき3つを理由付きで選ぶ。',
+          title: '今日の方針を決める'
+        },
+        'summarize-thread': {
+          body: 'この会話を要約する。決定事項、未解決の質問、次のステップ。150語以内に収める。',
+          title: 'このスレッドを要約する'
+        },
+        'draft-reply': {
+          body: '[message]への返信を私の文体で下書きする。短く、事実に基づき、飾らない。彼らからまだ必要なものを1つ挙げる。',
+          title: '返信の下書き'
+        },
+        checklist: {
+          body: '[goal]を順序付きのチェックリストにし、各項目に確認手順を付ける。エビデンスなしでは完了にできないようにする。',
+          title: 'チェックリストにする'
+        },
+        'meeting-notes': {
+          body: 'これらのメモを担当者と次のステップ付きのアクションアイテムに変換し、まだ決まっていないことを挙げる。',
+          title: 'メモをアクションに変換する'
+        },
+        'resume-work': {
+          body: 'このプロジェクトの現在の状態を読み、どこで止まったか、何が検証済みか、次のステップは何かを正確に伝える。',
+          title: '中断箇所から再開する'
+        },
+        'find-open-todos': {
+          body: 'このプロジェクトからTODO、FIXME、未完成のコードパスを探し、放っておいた場合のリスク順に並べ替える。',
+          title: '未完了部分を探す'
+        },
+        'recap-session': {
+          body: '[topic]に関する前回のセッションを総括する。ディスク上で変更された点、主張されただけのこと、まだ証明が必要なことを挙げる。',
+          title: '前回のセッションを総括する'
+        },
+        'catch-up-changes': {
+          body: '[date or commit]以降、このリポジトリで変更された点を示し、挙動変更とリファクタリング・整形を区別する。',
+          title: '変更点を把握する'
+        },
+        'restore-context': {
+          body: 'リポジトリとメモから[task]のコンテキストを復元する。何をするものか、どのようにテストされるか、通常どこで壊れるか。',
+          title: 'コンテキストを復元する'
+        },
+        'code-review': {
+          body: '現在の変更をレビューし、リグレッション、落としわれたエッジケース、不足しているテストを確認する。重大度ごとにファイル名と行番号付きで報告する。',
+          title: 'コードレビュー'
+        },
+        'implementation-plan': {
+          body: 'コードに触れる前に短い実装計画を書く。対象ファイル、変更順序、リスク、各ステップの確認方法を記す。',
+          title: '実装計画'
+        },
+        'explain-this': {
+          body: 'これがどう動作するかを説明し、重要なファイルを指し示す。エントリポイント、データフロー、分かりにくい部分。',
+          title: 'このコードを説明する'
+        },
+        'write-tests': {
+          body: 'この変更に不足しているテストを書く。修正前に失敗するテストも1つ含める。実行して出力を示す。',
+          title: '不足しているテストを書く'
+        },
+        'find-bug': {
+          body: '[symptom] が起きる理由を特定する。仮説を1つずつ立て、計測で証明または棄却し、その後でのみコードを変更する。',
+          title: 'バグを特定する'
+        },
+        'tighten-diff': {
+          body: 'この変更を問題を解決する最小の差分に縮める。除外する内容と理由を列挙する。',
+          title: '差分を小さく保つ'
+        },
+        'scaffold-feature': {
+          body: '[feature] をエンドツーエンドでスキャフォールドする: データモデル、エントリポイント、テスト、ドキュメント。作成する全ファイルを列挙する。',
+          title: '機能をスキャフォールドする'
+        },
+        'write-readme': {
+          body: 'このプロジェクトの README を書く: 何をするか、実行方法、動作確認方法、既知の制限。',
+          title: 'README を書く'
+        },
+        'api-endpoint': {
+          body: '[resource] のエンドポイントを追加する: ルート、検証、エラーケース、各ケースのテスト。既存のパターンに従う。',
+          title: 'エンドポイントを追加'
+        },
+        'ui-component': {
+          body: '[component] を既存のプリミティブで構築する。読み込み中、空、エラー、完了の状態に加え、キーボード操作にも対応する。',
+          title: 'UI コンポーネントを構築'
+        },
+        'sample-data': {
+          body: '[entity] の現実的なサンプルデータを生成する。UI が耐えるべきエッジケースを明らかにする 20 行を含める。',
+          title: 'サンプルデータを生成'
+        },
+        'rename-across': {
+          body: '[old name] を [new name] に、テスト、ドキュメント、設定を含む使用箇所すべてで名前変更する。編集前に一覧を表示する。',
+          title: 'コードベース全体でリネーム'
+        },
+        'extract-function': {
+          body: '[block] をテスト付きの名前付き関数に抽出する。動作は同一に保ち、その名前が適切な理由を説明する。',
+          title: '関数を抽出'
+        },
+        'migrate-api': {
+          body: '[call site] を [new API] に移行する。すべての動作の違いを列挙し、それぞれをテストでカバーする。',
+          title: '新しい API に移行'
+        },
+        'update-deps': {
+          body: '[dependency] を互換性のある最新バージョンに更新し、チェックを実行し、壊れた箇所を修正した差分とともに報告する。',
+          title: '依存関係を更新'
+        },
+        'format-pass': {
+          body: '[パス]でフォーマッタを別コミットとして実行し、次の実際の変更を読みやすくする。差分が書式設定のみであることを証明する。',
+          title: 'フォーマッタのみの適用'
+        },
+        'tour-codebase': {
+          body: 'このコードベースの読解ツアーをしてほしい。全体を最もよく説明する5つのファイルを、適切な順に、それぞれ1文で示して。',
+          title: 'コードベースを案内'
+        },
+        'teach-concept': {
+          body: '[概念]を教えて。[関連する事柄]について既に知っていることから始め、実例を1つと落とし穴を1つ示して。',
+          title: '概念を教えて'
+        },
+        'trace-dataflow': {
+          body: '[値]がシステムに入るところから保存され描画されるところまで追跡して。各段階をファイルと関数の名前で示して。',
+          title: 'データフローを追跡'
+        },
+        'quiz-me': {
+          body: '[トピック]について5問のクイズを出して。難易度は徐々に上げ、間違えた問題は解説して。',
+          title: 'クイズを出して'
+        },
+        'reading-list': {
+          body: '[トピック]の短い読書リストを出して。一次資料を先に、それぞれが答えることと答えないことを示して。',
+          title: '読書リストを厳選'
+        },
+        'profile-hotpath': {
+          body: '[パスまたは関数]をプロファイルし、上位3つのコストを数値付きで特定してください。測定を再実行するまで何も変更しないでください。',
+          title: 'ホットパスをプロファイル'
+        },
+        'reduce-tokens': {
+          body: '[プロンプトまたはリクエスト]のトークンコストを半分にしつつ、回答を変える部分は失わないでください。変更前と変更後を示してください。',
+          title: 'トークンコストを削減'
+        },
+        'cache-plan': {
+          body: '[呼び出し]のキャッシュを設計してください。キー、無効化、古さのリスク、古い読み取りが起きないことを証明するテストを含めてください。',
+          title: 'キャッシュを追加'
+        },
+        'query-tuning': {
+          body: '[クエリ]を高速化し、実行計画の変更前後を示してください。計画が変わらない場合は、そう伝えて停止してください。',
+          title: 'クエリを調整'
+        },
+        'bundle-size': {
+          body: '[バンドル]が[サイズ]増えた原因を説明し、動作を変えずにそれを取り除いてください。サイズ差を証明してください。',
+          title: 'バンドルを縮小'
+        },
+        'set-tone': {
+          body: '今後は[口調、例：率直で簡潔]で回答してください。コードとコミットは英語のままにしてください。',
+          title: 'トーンを設定'
+        },
+        'set-format': {
+          body: '最初に結果を示し、その後は補足を最大3行。前置きも末尾の要約も不要。',
+          title: '回答形式を設定'
+        },
+        'define-boundaries': {
+          body: 'このプロジェクトのルールとして記憶: 常に[これを行う]、決して[これはしない]。以後、確認なしで適用。',
+          title: 'すべきことと禁止事項を定義'
+        },
+        'remember-context': {
+          body: 'これを永続コンテキストとして保存: [事実]。今後のセッションで確認なしに使用。',
+          title: 'このコンテキストを記憶'
+        },
+        'explain-my-style': {
+          body: '最近のメッセージを読み、私の仕事スタイルを5点で説明し、合わせるために変更すべきことを教えて。',
+          title: '私のスタイルを読み取る'
+        },
+        'release-checklist': {
+          body: '[バージョン]のリリースチェックリストを作成: 検証済みの項目、出荷物、告知内容、ロールバックのトリガー。',
+          title: 'リリースチェックリスト'
+        },
+        'migration-plan': {
+          body: '[変更]の移行計画を作成: 手順の順序、二重実行しても安全なもの、各段階の検証方法。',
+          title: '移行計画'
+        },
+        'test-plan': {
+          body: '[機能]のテスト計画を作成: 重要なケース、各1テスト、最初に書くならどれか。',
+          title: 'テスト計画'
+        },
+        'risk-register': {
+          body: '[計画]のリスクを、発生可能性、影響、各リスクの最も安価な早期シグナルとともに列挙。',
+          title: 'リスク登録簿'
+        },
+        'rollback-plan': {
+          body: '[変更]のロールバック計画を作成: 正確な戻し手順、保持すべきデータ、ロールバック成功の証明方法。',
+          title: 'ロールバック計画'
+        },
+        'debug-repro': {
+          body: '[バグ]の最小再現を作成し、失敗することを示す。再現が信頼できるまで修正しない。',
+          title: '再現を作成'
+        },
+        'read-stacktrace': {
+          body: 'このスタックトレースを読み、自チームの最初のフレームを特定し、その時点のコードの状態を説明。',
+          title: 'スタックトレースを読む'
+        },
+        'flaky-test': {
+          body: '[テスト]が不安定な理由を特定: タイミング、共有状態、環境のどれか。証拠を報告してから原因を修正。',
+          title: '不安定なテストを安定させる'
+        },
+        'env-diff': {
+          body: '[もの]が動作する環境と失敗する環境を比較: バージョン、パス、環境変数、権限。',
+          title: '環境を比較'
+        },
+        'recover-state': {
+          body: 'この状態は壊れている: [症状]。まだ無事なものを特定してバックアップし、検証可能な手順を1つずつ実行して修復。',
+          title: '壊れた状態を復旧'
+        }
       }
     }
   },
@@ -2344,7 +2634,7 @@ export const ja = defineLocale({
       '新しいバージョンを利用できます。このインストール形式ではリリースノートは表示できません。',
     updateNow: '今すぐ更新',
     maybeLater: '後で',
-    moreChanges: count => `+ ${count} 件の追加 ${count === 1 ? '変更' : '変更'} を含みます。`,
+    moreChanges: count => `+ ${count} 件の追加変更 ${count === 1 ? '変更' : '変更'} を含みます。`,
     manualTitle: 'ターミナルから更新',
     manualBody:
       'OpenAmer をコマンドラインからインストールしたため、更新もそこで実行されます。これをターミナルに貼り付けてください:',
@@ -2620,7 +2910,7 @@ export const ja = defineLocale({
       update: '更新',
       updateInProgress: '更新中',
       commitsBehind: (count, branch) =>
-        `${count} 件の ${count === 1 ? 'コミット' : 'コミット'} が ${branch} コミット分遅れています`,
+        `${count} 件のコミット ${count === 1 ? 'コミット' : 'コミット'} が ${branch} コミット分遅れています`,
       desktopVersion: version => `OpenAmer デスクトップ v${version}`,
       backendVersion: version => `バックエンド v${version}`,
       clientLabel: version => `クライアント v${version}`,

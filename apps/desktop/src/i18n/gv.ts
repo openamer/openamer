@@ -2115,7 +2115,297 @@ Faagyl blank dy curryr ${mode} default.`,
     couldNotPreview: label => `Cha nel preview ${label} available`,
     removeAttachment: label => `Cur ${label} dy ystop`,
     url: 'URL…',
-    tipPost: ' dy cur reference dy phapyryn inline.'
+    tipPost: ' dy cur reference dy phapyryn inline.',
+    promptLab: {
+      title: 'Laboratoir prompt',
+      description: 'Shyrrey, fureed dy topick, or shav adde prompts.',
+      searchPlaceholder: 'Shoh prompts',
+      saved: 'Prompts shav',
+      savedEmpty: 'Prompts shav as yiagh',
+      topicsTitle: 'Topicks',
+      showLess: 'Cur leih',
+      showMore: 'Cur mie',
+      filterAll: 'Oll',
+      filterCore: 'OpenAmer',
+      filterOwn: 'My',
+      empty: "Cha'r prompt dy goll",
+      emptyHint: 'Toghee topick aragh ort, or glenn y shyrrey.',
+      newPrompt: 'Prompt noa',
+      newPromptTitle: 'Teitl',
+      newPromptBody: 'Text prompt myr [placeholders]',
+      savePrompt: 'Shav prompt',
+      cancelPrompt: 'Cuir as leeh',
+      bookmark: 'Cuer prompt',
+      unsavePrompt: 'Shoh cueir',
+      removePrompt: 'Duffic prompt',
+      suggestedByCore: 'Mollt vun ryht OpenAmer',
+      createdByYou: 'Chreayt liat',
+      insertHint: 'air prompt, cur e ayn y composaid',
+      topics: {
+        analyze: 'Anallyze',
+        ask: 'Ask',
+        assist: 'Kione',
+        followUp: 'Yn-curragh',
+        code: 'Code',
+        create: 'Curragh',
+        edit: 'Skeeal',
+        learn: 'Ynnsagh',
+        optimize: 'Optymize',
+        personalize: 'Persoonalyze',
+        prepare: 'Shaghtey',
+        troubleshoot: 'Skeeal'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Curragh AI-assistee analysis dy lhiat manual analysis son [purpose]: taighey, brishtyn, as bee yn curragh vel winner son cree.',
+          title: "Curragh AI d'manual analysis"
+        },
+        'compare-options': {
+          body: 'List pros as cons dy [Option A] as [Option B] son [project] er yn criteria, as cur recommendation as yn reason.',
+          title: 'Curragh options A as B'
+        },
+        'compare-history': {
+          body: 'Curragh cooish [projects or approaches] er [time range] as cur yn leshyn',
+          title: 'Curragh performance shenn'
+        },
+        'summarize-differences': {
+          body: 'Summarize yn differencean key rhyn [tool 1] as [tool 2] son [use case] ayns table: capability, cost, effort, risk.',
+          title: 'Summarize differencean tool'
+        },
+        'root-cause': {
+          body: 'Analyze [symptom] as cur root cause dy lhiat side effect. Son hypothesis, cur yn check dy falsify it.',
+          title: 'Cur cause dy lhiat symptom'
+        },
+        'measure-claim': {
+          body: 'My claim is [claim]. Define yn measurement dy prove or disprove it, as cur yn number.',
+          title: 'Cur claim dy measurement'
+        },
+        'clarify-scope': {
+          body: 'Raish shoh [task], kione mysse five questions dy change yn design.',
+          title: 'Clarify raish curragh'
+        },
+        'challenge-assumptions': {
+          body: 'List goll dy ghooilley ech ayns [area]. Cur sonnrey er cooilley ayns ta yn lhiathey as er cooilley ayns ta yn goll dy ghooilley.',
+          title: 'Nooill ghooilley cheimnigh'
+        },
+        'whats-missing': {
+          body: 'Cad ta missie ayns y shoh dy cred [goal] yn complete? Ainm gollan ayns lhiathey, tesh, doca agus keemyn arragh dy fe separate.',
+          title: "Cad ta c'yr missie cudda"
+        },
+        'decision-record': {
+          body: "Scrud decishoon gorr dy [decision]: c'oontext, optionyn yn consideret, decish, consequenceyn, agus cad a chuir e aynt y comhair.",
+          title: 'Scrud decishoon'
+        },
+        'second-opinion': {
+          body: "Goll as scrudyer skeptic ayns [plan or code]. C'ait a choudagh shoh dy bragh, agus cad ta yn guard shoh as cost e naa aynt er?",
+          title: 'Hole opinion ayns lhaa'
+        },
+        'plan-my-day': {
+          body: 'Sort obyr yn fosheet ayns y phroject shoh dy goll as impact, as taak yn tree redan ayd shou shol shem, as yn laa er goll dy ghooilley.',
+          title: 'Plan my laa'
+        },
+        'summarize-thread': {
+          body: "Goll shoh conv'ersaishoun: decishoon yn tynney, cwestiynyn fosheet, agus cad a dy happen nesht. Coinnit fo 150 focal.",
+          title: 'Goll shoh chuan'
+        },
+        'draft-reply': {
+          body: "Drafta freagey ayns [message] ayns my laa: gorr, feal, gyn filler. Ainm y redane ayd ta mee c'yr goll dy goll roo.",
+          title: 'Drafta freagey'
+        },
+        checklist: {
+          body: 'Cur [goal] ayns checklist ayns oard, as ta step lhiathey ayns goll dy ghooilley, chammah nagh marroo redan dy goll dy ghooilley.',
+          title: 'Cur shoh ayns checklist'
+        },
+        'meeting-notes': {
+          body: "Cur shoh nota as obyr goll, as taak leshyn as leshyn nesht, as taak shoh ta c'yr c'urrys.",
+          title: 'Nota as obyr'
+        },
+        'resume-work': {
+          body: "Lagh stait y phroject shoh as innsaa dy chooilley c'ait a stop again, cad ta lhiathey, as yn aon leshyn nesht.",
+          title: "Poursh c'ait a stop again"
+        },
+        'find-open-todos': {
+          body: 'Shirrh y phroject shoh son TODO, FIXME as còda lhalf-ynney, as taak shoh as risk dy fagail ayd.',
+          title: 'Findshee fosheityn'
+        },
+        'recap-session': {
+          body: "Goll y shoh leshyn dy [topic]: cad ta chynkyn er disc, cad ta claimet ynly, agus cad ta c'yr goll dy lhiathey.",
+          title: 'Goll y shoh leshyn'
+        },
+        'catch-up-changes': {
+          body: "Taak dy chooilley cad ta chynkyn ayns y repo shoh er [date or commit], as taak yn c'hang separate etree dy chynkyn behaviour as refactors as formating.",
+          title: 'Catch up on changes'
+        },
+        'restore-context': {
+          body: 'Rebuild my context for [task] from the repo and the notes: what it does, how it is tested, and where it usually breaks.',
+          title: 'Restore my context'
+        },
+        'code-review': {
+          body: 'Review the current change for regressions, dropped edge cases and missing tests. Report findings by severity, with the file and line.',
+          title: 'Code review'
+        },
+        'implementation-plan': {
+          body: 'Write a short implementation plan before touching code: files, order of changes, risks, and how each step is verified.',
+          title: 'Implementation plan'
+        },
+        'explain-this': {
+          body: 'Explain how this works and point me to the key files: entry point, data flow, and the non-obvious part.',
+          title: 'Explain this code'
+        },
+        'write-tests': {
+          body: 'Write the tests this change is missing, including one that fails before the fix. Run them and show the output.',
+          title: 'Write the missing tests'
+        },
+        'find-bug': {
+          body: 'Find why [symptom] happens. Form one hypothesis at a time, prove or kill it with a measurement, and only then change code.',
+          title: 'Find the bug'
+        },
+        'tighten-diff': {
+          body: 'Reduce this change to the smallest diff that solves the problem. List what you would leave out and why.',
+          title: 'Keep the diff small'
+        },
+        'scaffold-feature': {
+          body: 'Scaffold [feature] end to end: data model, entry point, tests and docs. Name every file you create.',
+          title: 'Scaffold a feature'
+        },
+        'write-readme': {
+          body: 'Write a README for this project: what it does, how to run it, how to verify it works, and the known limits.',
+          title: 'Write the README'
+        },
+        'api-endpoint': {
+          body: 'Add an endpoint for [resource]: route, validation, error cases and a test per case. Follow the existing patterns.',
+          title: 'Add an endpoint'
+        },
+        'ui-component': {
+          body: 'Build [component] with the existing primitives: states for loading, empty, error and full, plus keyboard access.',
+          title: 'Build a UI component'
+        },
+        'sample-data': {
+          body: 'Generate realistic sample data for [entity]: 20 rows that expose the edge cases the UI must survive.',
+          title: 'Generate sample data'
+        },
+        'rename-across': {
+          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
+          title: 'Rename across the codebase'
+        },
+        'extract-function': {
+          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
+          title: 'Extract a function'
+        },
+        'migrate-api': {
+          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
+          title: 'Migrate to the new API'
+        },
+        'update-deps': {
+          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
+          title: 'Update dependencies'
+        },
+        'format-pass': {
+          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
+          title: 'Formatter-only pass'
+        },
+        'tour-codebase': {
+          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
+          title: 'Tour the codebase'
+        },
+        'teach-concept': {
+          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
+          title: 'Teach me the concept'
+        },
+        'trace-dataflow': {
+          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
+          title: 'Trace the data flow'
+        },
+        'quiz-me': {
+          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
+          title: 'Quiz me'
+        },
+        'reading-list': {
+          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
+          title: 'Curate a reading list'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
+          title: 'Profile the hot path'
+        },
+        'reduce-tokens': {
+          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
+          title: 'Reduce token cost'
+        },
+        'cache-plan': {
+          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
+          title: 'Currygloo cache'
+        },
+        'query-tuning': {
+          body: 'Currygloo [query] ny sheynee as curryloo y phlan raad as ny lhiatie. My cha nel y phlan ec y change, yllagh shen as stop.',
+          title: 'Skeeal y query'
+        },
+        'bundle-size': {
+          body: 'Curryloo dy vel [bundle] currylooe by [size] as curryloo eh shen cha nel y gionnaghey ec y change. Curryloo y differen size.',
+          title: 'Curryloo y bundle'
+        },
+        'set-tone': {
+          body: 'As shen ny lhiatie, curryloo y faraght ayns [tone, e.g. blunt and short]. Curryloo code as commits ayns English.',
+          title: 'Curryloo y tone'
+        },
+        'set-format': {
+          body: 'Curryloo y result ny shenny, as curryloo triey lhiatie currylooe. Cha nel preamble, cha nel summary ec y vone.',
+          title: 'Curryloo y format faraght'
+        },
+        'define-boundaries': {
+          body: 'Curryloo y rishaghtyn shoh son project shen: curryloo [do this] ny sheynee, cha nel [do that] ny sheynee. Curryloo ad cha nel askyn currylooe.',
+          title: 'Curryloo do as do not'
+        },
+        'remember-context': {
+          body: 'Curryloo shen as durable context: [fact]. Curryloo eh ayns future sessions cha nel askyn.',
+          title: 'Curryloo y context shen'
+        },
+        'explain-my-style': {
+          body: 'Lhig my last messages as curryloo my working style ayns five points, as curryloo dy vel shoh dy change dy fit eh.',
+          title: 'Lhig my style'
+        },
+        'release-checklist': {
+          body: 'Curryloo y release checklist son [version]: curryloo dy vel verified, curryloo dy vel ships, curryloo dy vel announced, as y rollback trigger.',
+          title: 'Release checklist'
+        },
+        'migration-plan': {
+          body: 'Curryloo y migration plan son [change]: order dy steps, curryloo dy vel runs twice safely, as curryloo dy vel verify each stage.',
+          title: 'Migration plan'
+        },
+        'test-plan': {
+          body: 'Curryloo y test plan son [feature]: y cases dy vel matter, one test each, as curryloo dy vel write first.',
+          title: 'Test plan'
+        },
+        'risk-register': {
+          body: 'Curryloo y risks dy [plan] with likelihood, impact as y cheapest early signal son each.',
+          title: 'Risk register'
+        },
+        'rollback-plan': {
+          body: 'Curryloo y rollback plan son [change]: exact steps back, curryloo dy vel data must be preserved, as curryloo dy vel prove y rollback worked.',
+          title: 'Rollback plan'
+        },
+        'debug-repro': {
+          body: 'Curr y choillishyn jeughey dy [bug] as cur eh dy sheylynn. Cha nel y chlooddyr dy goll dy lhiat tra dy vel y choillishyn reliable.',
+          title: 'Curr choillishyn'
+        },
+        'read-stacktrace': {
+          body: 'Lhig y stack trace shoh, cur ennym dy y phrammagh shennagh dy vel eh ynane, as cur dy lhiat tra vel y cod ynay.',
+          title: 'Lhig y stack trace'
+        },
+        'flaky-test': {
+          body: 'Curdyr y fadyn dy vel [test] flaky: vel eh timing, state shared ny y thalloo? Cur y feylaa, as shennagh cur y chlooddyr.',
+          title: 'Curdyr test flaky'
+        },
+        'env-diff': {
+          body: 'Cur y thalloo tra dy vel [thing] nyrtagh er y thalloo tra dy vel eh faillynn: versions, paths, env vars, permissions.',
+          title: 'Curdyr thallooyn'
+        },
+        'recover-state': {
+          body: 'Ta y state shoh brisht: [symptom]. Curdyr tra dy vel shennagh, cur eh dy backup, as shennagh cur y chlooddyr lendyrt.',
+          title: 'Curdyr state brisht'
+        }
+      }
+    }
   },
   statusStack: {
     dismiss: 'Dìor',

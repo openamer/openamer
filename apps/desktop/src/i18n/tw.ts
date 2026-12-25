@@ -2235,7 +2235,297 @@ Gyae mu hɔ na fa ${mode} de a wɔahyɛ ato hɔ no di dwuma.`,
     previewLabel: label => `Hwɛ ${label} ansa`,
     couldNotPreview: label => `Antumi anhwɛ ${label} ansa`,
     removeAttachment: label => `Yi ${label} fi hɔ`,
-    url: 'URL…'
+    url: 'URL…',
+    promptLab: {
+      title: 'Nhyɛsoɔ adwumayɛbea',
+      description: 'Hwehwɛ, hwɛ asɛmti so, anaasɛ sie wo nhyɛsoɔ ankasa.',
+      searchPlaceholder: 'Hwehwɛ nhyɛsoɔ',
+      saved: 'Nhyɛsoɔ a wasie',
+      savedEmpty: 'Nhyɛsoɔ a wasie biara nni hɔ',
+      topicsTitle: 'Asɛmti',
+      showLess: 'Kyerɛ kakra',
+      showMore: 'Kyerɛ pii',
+      filterAll: 'Nyinaa',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Me deɛ',
+      empty: 'Nhyɛsoɔ biara nhyia',
+      emptyHint: 'Paw asɛmti foforo anaasɛ popa hwehwɛ no.',
+      newPrompt: 'Nhyɛsoɔ foforo',
+      newPromptTitle: 'Ti',
+      newPromptBody: 'Nhyɛsoɔ nsɛm a [placeholders] wɔ mu',
+      savePrompt: 'Sie nhyɛsoɔ',
+      cancelPrompt: 'Twa mu',
+      bookmark: 'Hyɛ nhyɛsoɔ nkae',
+      unsavePrompt: 'Yi nhyɛsoɔ nkae',
+      removePrompt: 'Popa nhyɛsoɔ',
+      suggestedByCore: 'OpenAmer na ɛkyerɛ',
+      createdByYou: 'Wo na woyɛe',
+      insertHint: 'wɔ nhyɛsoɔ so de no hyɛ nsɛm kyerɛwbea mu',
+      topics: {
+        analyze: 'Hwehwɛ mu',
+        ask: 'Bisa',
+        assist: 'Boa',
+        followUp: 'Asɔre',
+        code: 'Koodu',
+        create: 'Yɛ',
+        edit: 'Sesa',
+        learn: 'Sua',
+        optimize: 'Yɛ ma ɛyɛ',
+        personalize: 'Yɛ ma ɛyɛ wo ara de',
+        prepare: 'Saa',
+        troubleshoot: 'Sɔre mmoa'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Kyerɛ AI mmoa ne nsa mmoa nsonsonoeɛ ma [purpose]: ne dɛm, ne baabi a ɛnyɛ, ne nea ɛyɛ yie ma hwee.',
+          title: 'Kyerɛ AI ne nsa mmoa nsonsonoeɛ'
+        },
+        'compare-options': {
+          body: 'Tɔ [Option A] ne [Option B] ho nneɛma a ɛyɛ yie ne a ɛnyɛ yie ma [project] wɔ asɛm baako so, na kyerɛ nea ɛyɛ yie ne nea nti.',
+          title: 'Twerɛ Option A ne B ho nsonsonoeɛ'
+        },
+        'compare-history': {
+          body: 'Kyerɛ sɛnea [projects or approaches] yɛɛ adwuma wɔ [time range] mu na fa nsɛm a yɛbɛsua afiri mu.',
+          title: 'Kyerɛ amanehane a ɛyɛyɛɛ'
+        },
+        'summarize-differences': {
+          body: 'Kyerɛ [tool 1] ne [tool 2] nsonsonoeɛ titiriw ma [use case] wɔ table mu: adwuma, sika, mmerɛ, ne nsɔhwɛ.',
+          title: 'Kyerɛ tool nsonsonoeɛ'
+        },
+        'root-cause': {
+          body: 'Hwehwɛ [symptom] na kyerɛ neade a ɛde ba ne nea ɛyɛ nea ɛba akyi. Ma hypothesis biara no kyerɛ sɛnea yɛbɛhu sɛ ɛnyɛ nokware.',
+          title: 'Kyerɛ nea de ba ne nea ɛba akyi'
+        },
+        'measure-claim': {
+          body: 'Me asɛm ne [claim]. Kyerɛ nea yɛbɛka ho asɛm a ɛbɛkyerɛ sɛ ɛyɛ nokware anaa ɛnyɛ, na yɛ adwuma no na ka namba no.',
+          title: 'Sesa asɛm ma ɛyɛ namba'
+        },
+        'clarify-scope': {
+          body: 'Ansa na wode [task] no ayɛ, bisa me nsɛm ansã a ne gyae bɛsesa nea yɛreka no.',
+          title: 'Hwehwɛ asɛm no mu ansa na woyɛ adwuma no'
+        },
+        'challenge-assumptions': {
+          body: 'Twa nneɛma a plan yi dwene ho fa [area] ho. Kyerɛ nea ayɛ adeɛ ne nea ɛyɛ dwene.',
+          title: 'Kyerɛ nneɛma a wɔahwehwɛ'
+        },
+        'whats-missing': {
+          body: 'Dɛn na ɛnni ha na [goal] ayɛ fɛ? Kyerɛ nneɛma a ɛnni ho nyinasoɔ, tests, docs ne error handling.',
+          title: 'Nea ɛda so nni ha'
+        },
+        'decision-record': {
+          body: 'Twerɛ decision record tiawa fa [decision] ho: context, options, choice, consequences, ne nea bɛsesa no.',
+          title: 'Twerɛ decision record'
+        },
+        'second-opinion': {
+          body: 'Yɛ obi a ɔhwɛ [plan or code] mu yie. Dɛn na wode bɛka sɛ ɛbɛsɛe ansa na wode dɛn abɔ ho ban?',
+          title: 'Hwehwɛ obi foforo adwene'
+        },
+        'plan-my-day': {
+          body: 'Susu dwuma a ɛda so wɔ project yi mu na paa nea ɛho hia kɛse, na paa nneɛma mmiɛnsa a mɛyɛ nnɛ ne nea nti.',
+          title: 'Plan me da'
+        },
+        'summarize-thread': {
+          body: 'Yɛ saa nkɔmɔ yi summary: decisions, nsonsom a ɛda so, ne nea ɛbɛba akyi. Ma no nnyɛ mmiensa 150 words.',
+          title: 'Yɛ saa thread yi summary'
+        },
+        'draft-reply': {
+          body: 'Twerɛ mmuae ma [message] wɔ me kasa mu: tiawa, nokware, na amma nneɛma a ɛnni honyɛ mmuae. Kyerɛ nea mɛpɛ firi wɔn hɔ.',
+          title: 'Twerɛ mmuae'
+        },
+        checklist: {
+          body: "Sesa [goal] ma ɛnyɛ checklist a ɛwɔ order ne verification step, na ama adeɛ biara annyɛ 'done' gye sɛ wode nneɛma kyerɛ.",
+          title: 'Sesa yi ma ɛnyɛ checklist'
+        },
+        'meeting-notes': {
+          body: 'Sesa saa notes yi ma ɛnyɛ action items a obi wɔ ho ne next step, na kyerɛ nea yɛannya decision ho.',
+          title: 'Sesa notes ma ɛnyɛ actions'
+        },
+        'resume-work': {
+          body: 'Kenkan project yi state seesei na ka kyerɛ me baabi a yɛgyina, nea ayɛ adeɛ, ne next step baako.',
+          title: 'Kɔ so baabi a yɛgyina'
+        },
+        'find-open-todos': {
+          body: 'Hwehwɛ TODO, FIXME ne code a ɛnnyɛ complete wɔ project yi mu, na rank wɔn sɛnea wɔyɛ risk.',
+          title: 'Hwehwɛ nneɛma a ɛda so'
+        },
+        'recap-session': {
+          body: 'Ka nea ɛsii wɔ session a ɛtwa anim fa [topic] ho: nea ɔsesa wɔ disk so, nea wɔkae kɛkɛ, ne nea ɛhia proof.',
+          title: 'Ka session a ɛtwa anim ho'
+        },
+        'catch-up-changes': {
+          body: 'Kyerɛ me nea ɔsesa wɔ repo yi mu firi [date or commit] na sesa behaviour changes firi refactors ne formatting.',
+          title: 'Fa nsɛnnennen ho'
+        },
+        'restore-context': {
+          body: 'Bɔ me ho adwene foforo ma [task] fi repo ne nsɛm no mu: dɛn na ɛyɛ, dɛn na ɛyɛ adwene, ne baabi a ɛyɛ den.',
+          title: 'San ma me ho adwene'
+        },
+        'code-review': {
+          body: 'Hwɛ nsakrae no ho ma regressions, edge cases a wosii ne tests a wosii. Ka ho asɛm ma severity, ne file ne line.',
+          title: 'Code hwɛ'
+        },
+        'implementation-plan': {
+          body: 'Twerɛ krataa a ɛfa implementation ho kakra ansa na wo de code no bɛtɔ: files, order of changes, risks, ne sɛnea step biara bɛyɛ verification.',
+          title: 'Implementation krataa'
+        },
+        'explain-this': {
+          body: 'Kyerɛ me sɛnea ɛyɛ adwuma na ma me kyerɛ key files: entry point, data flow, ne non-obvious part.',
+          title: 'Kyerɛ code no'
+        },
+        'write-tests': {
+          body: 'Twerɛ tests a nsakrae no mfa ho, fa bi a ɛtɔ wo ho ansa na fix no. Tɔ wɔn na ma output no.',
+          title: 'Twerɛ missing tests'
+        },
+        'find-bug': {
+          body: 'Hwehwɛ adɛn nti [symptom] ba. Fa hypothesis biako biara, di ho adwene, ma measurement, na ɛno akyi de code no bɛtɔ.',
+          title: 'Hwehwɛ bug no'
+        },
+        'tighten-diff': {
+          body: 'Sesa nsakrae no kɔ smallest diff a ɛma problem no gye. Kyerɛ nea wo bɛma wo ne adɛn.',
+          title: 'Sesa diff no kɔ small'
+        },
+        'scaffold-feature': {
+          body: 'Bɔ scaffold [feature] end to end: data model, entry point, tests ne docs. Twerɛ din ma file biara a wo bɛyɛ.',
+          title: 'Bɔ scaffold feature'
+        },
+        'write-readme': {
+          body: 'Twerɛ README ma project no: dɛn na ɛyɛ, dɛn na wo de bɛyɛ, dɛn na wo de bɛhwɛ ne adwuma, ne limits a ɛwɔ.',
+          title: 'Twerɛ README'
+        },
+        'api-endpoint': {
+          body: 'Add endpoint ma [resource]: route, validation, error cases ne test biara ma case. Di existing patterns no.',
+          title: 'Add endpoint'
+        },
+        'ui-component': {
+          body: 'Build [component] ma existing primitives: states ma loading, empty, error ne full, plus keyboard access.',
+          title: 'Build UI component'
+        },
+        'sample-data': {
+          body: 'Generate realistic sample data ma [entity]: 20 rows a ɛma edge cases UI no bɛsurvive.',
+          title: 'Generate sample data'
+        },
+        'rename-across': {
+          body: 'Sesa [old name] kɔ [new name] baabiara a wɔde adi dwuma, efisɛ tests, docs ne config. Kyere asɛm no ansa na woasesa.',
+          title: 'Sesa din wɔ codebase no nyinaa'
+        },
+        'extract-function': {
+          body: 'Yi [block] firi mu na ma no din sɛ function a ɛwɔ test. Ma ne nyansa mma mu nsesa na ka nea nti a din no yɛ pɛ.',
+          title: 'Yi function firi mu'
+        },
+        'migrate-api': {
+          body: 'Sesa [call site] kɔ [new API]. Kyere nyansa a ɛsesa nyinaa na ma test bi ma biara.',
+          title: 'Sesa kɔ API foforo no'
+        },
+        'update-deps': {
+          body: 'Sesa [dependency] kɔ version a ɛyɛ foforo na ɛyɛ pɛ, yɛ checks no, na ka nea ɛyɛɛ yaw ne diff a siesieɛ no yɛɛ.',
+          title: 'Sesa dependencies'
+        },
+        'format-pass': {
+          body: 'Yɛ formatter wɔ [path] so sɛ commit koro na nea ɛreba a ɛyɛ nsesa pa no ayɛ kɛse. Kyere sɛ diff no yɛ formatting nkoaa.',
+          title: 'Yɛ formatter nkoaa'
+        },
+        'tour-codebase': {
+          body: 'Kyerɛ me codebase yi: nkyerɛwee nsusuansusuo mmienu a ɛkyerɛ nea ɛwɔ mu, wɔ ne nyinaa mu, ne asɛm baako ma biara.',
+          title: 'Hwɛ codebase no'
+        },
+        'teach-concept': {
+          body: 'Kyerɛ me [concept] firi nea mehu mpo wɔ [related thing] ho, ma nhwɛso baako ne nea ɛtumi yɛ ayie.',
+          title: 'Kyerɛ me concept no'
+        },
+        'trace-dataflow': {
+          body: 'Hwe [value] firi baabi a ɛba system no mu kɔ baabi a wɔde sie na wɔkyerɛ. Ma file ne function a ɛfa ho din.',
+          title: 'Hwɛ data flow no'
+        },
+        'quiz-me': {
+          body: 'Bisa me nsɛm mmienu wɔ [topic] ho a ɛyɛ den, na akyire no kyerɛ me nea mampaw.',
+          title: 'Bisa me nsɛm'
+        },
+        'reading-list': {
+          body: 'Ma me nkyerɛwee nkyekyɛm tiawa wɔ [topic] ho: nea ɛyɛ titiriw ansa, na ma biara nea ɛkyerɛ ne nea ɛnkyerɛ.',
+          title: 'Yɛ nkyerɛwee nkyekyɛm'
+        },
+        'profile-hotpath': {
+          body: 'Hwɛ [path or function] na kyere nea ɛde mmerɛ pii mmienu ne nnombo. Mmsesa hwee kosi sɛ woahwɛ no bio.',
+          title: 'Hwɛ hot path no'
+        },
+        'reduce-tokens': {
+          body: 'Tia [prompt or request] token cost no kɔ mma mmienu a ɛrensesa mmuae no. Kyere nea ɛyɛɛ ansa ne akyire.',
+          title: 'Tia token cost'
+        },
+        'cache-plan': {
+          body: 'Yɛ cache design ma [call]: key, invalidation, staleness risk ne test a ɛkyerɛ sɛ stale read ntumi nsi.',
+          title: 'Fa ka cache'
+        },
+        'query-tuning': {
+          body: 'Fa [query] yɛ mmra, na ɛkyerɛ plan no so nhyɛ ne nnansa. Sɛ plan no bɛkyerɛ, ka won so na gyae.',
+          title: 'Tune query no'
+        },
+        'bundle-size': {
+          body: 'Kyerɛ deɛ na fa [bundle] hu kɛ [size] na yi a ɛma no ansa na ɛyɛ nneɛma bɛkyerɛ. Fa aban ne nyasa a ɛkyerɛ.',
+          title: 'Sɔ bundle no nhyɛ'
+        },
+        'set-tone': {
+          body: 'Ama nyɛ se, bɛka ase w [tone, e.g. blunt and short] mu. Fa code ne commits sie w English.',
+          title: 'Bɛ tone no'
+        },
+        'set-format': {
+          body: 'Bɛka ne nsɛm a ɛfiri ase, na ɛyɛ nkyerɛmma nna nnansa. Nnyɛ nsɛm a ɛdi ase, nnyɛ nkontihuru a ɛdi nhyɛ.',
+          title: 'Bɛ ase no nhwehwɛm'
+        },
+        'define-boundaries': {
+          body: 'Memorialise nnansa mmɔndeɛn yi adesua no: daa [do this], daa [do that] mmɔ. Tumi no ansa na wɔbisa.',
+          title: 'Kyerɛ deɛ a ɛsɛ ye na ɛsɛ ye nnyɛ'
+        },
+        'remember-context': {
+          body: 'Fa yi sie w nnansa a ɛbɛ aban: [fact]. Deɛ a ɛfa yi w mmɔndeɛn a ɛbɛ yi ase ansa na wɔbisa.',
+          title: 'Memorialise yi ase no'
+        },
+        'explain-my-style': {
+          body: 'Read mmɛ messages a ɛfa me nkyerɛ, na kyerɛ deɛ a ɛfa me bɛka ase kwan in nnansa, na ka me deɛ a ɛsɛ sɛ ɛbɛkyerɛ no.',
+          title: 'Read me bɛka ase kwan no'
+        },
+        'release-checklist': {
+          body: 'Kyerɛw checklist a ɛfa release a ɛfa [version]: deɛ a ɛgyina, deɛ a ɛkɔ, deɛ a ɛda kasa, ne rollback trigger.',
+          title: 'Checklist a ɛfa release'
+        },
+        'migration-plan': {
+          body: 'Kyerɛw plan a ɛfa migration a ɛfa [change]: nnansa nhyehwɛm, deɛ a ɛbɛ sɛ ɛyɛ nna mmɔndeɛn, ne deɛ a ɛfa ɛkyerɛ nnansa bi.',
+          title: 'Plan a ɛfa migration'
+        },
+        'test-plan': {
+          body: 'Kyerɛw plan a ɛfa test a ɛfa [feature]: akwan a ɛfa nnansa, test bi da each, ne deɛ a ɛfa ɛkyerɛw dada.',
+          title: 'Plan a ɛfa test'
+        },
+        'risk-register': {
+          body: 'Kyerɛw adesua a ɛfa [plan] ne nnansa: deɛ a ɛbɛ sɛ yɛ, deɛ a ɛbɛ sɛ ɛde, ne nnyɛnsa a ɛbɛ kwan a ɛfa nnansa bi.',
+          title: 'Nkyerɛɛn a ɛfa adesua'
+        },
+        'rollback-plan': {
+          body: 'Kyerɛw plan a ɛfa rollback a ɛfa [change]: nnansa a ɛbɛ kwan yi, deɛ a ɛsɛ sɛ ɛgyina, ne deɛ a ɛfa ɛkyerɛ sɛ rollback no aye.',
+          title: 'Plan a ɛfa rollback'
+        },
+        'debug-repro': {
+          body: "Yɛ [bug] no ketewaa a ɛkyerɛ nea ɛresen ansa na w'akyerɛ sɛ ɛnyɛ yie. Mma fix biara mma ansa na repro no ayɛ den.",
+          title: 'Yɛ reproduction'
+        },
+        'read-stacktrace': {
+          body: 'Kenkan stack trace yi, ma frame a ɛdi kan a ɛyɛ yɛn dea din, na ka nea code no gyina so wɔ saa berɛ no.',
+          title: 'Kenkan stack trace no'
+        },
+        'flaky-test': {
+          body: "Hwehwɛ nea ma [test] no reyɛ 'flaky': ɛyɛ timing, shared state anaa environment? Ka ntease no, na faa mu yɛ fix.",
+          title: 'Siesie flaky test'
+        },
+        'env-diff': {
+          body: 'Twa environment a [thing] no nyɛ yie mu ne baa a ɛyɛ yie mu: versions, paths, env vars, permissions.',
+          title: 'Twa environments'
+        },
+        'recover-state': {
+          body: 'Saa state yi asɛe: [symptom]. Hwehwɛ nea ɛda so, fa kyɛw, na siesie mu mpoa mpoa a yɛbetumi ahwɛ mu.',
+          title: 'Siesie asɛe state'
+        }
+      }
+    }
   },
   statusStack: {
     coding: {

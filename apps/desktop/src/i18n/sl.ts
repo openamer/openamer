@@ -2249,6 +2249,296 @@ Pustite prazno za ohranitev privzete vrednosti ${mode}.`,
         description: 'Pokažite, kako deluje izbrana koda, in povežite ključne datoteke.',
         text: 'Prosimo, pojasnite, kako to deluje, in me usmerite na ključne datoteke.'
       }
+    },
+    promptLab: {
+      title: 'Laboratorij pozivov',
+      description: 'Iskajte, brskajte po temah ali shranite svoje pozive.',
+      searchPlaceholder: 'Poišči pozive',
+      saved: 'Shranjeni pozivi',
+      savedEmpty: 'Ni še shranjenih pozivov',
+      topicsTitle: 'Teme',
+      showLess: 'Pokaži manj',
+      showMore: 'Pokaži več',
+      filterAll: 'Vse',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Moji',
+      empty: 'Ni ujemajočih se pozivov',
+      emptyHint: 'Izberite drugo temo ali počistite iskanje.',
+      newPrompt: 'Nov poziv',
+      newPromptTitle: 'Naslov',
+      newPromptBody: 'Besedilo poziva z [nadomestnimi mesti]',
+      savePrompt: 'Shrani poziv',
+      cancelPrompt: 'Prekliči',
+      bookmark: 'Dodaj zaznamek',
+      unsavePrompt: 'Odstrani zaznamek',
+      removePrompt: 'Izbriši poziv',
+      suggestedByCore: 'Predlagal OpenAmer',
+      createdByYou: 'Ustvarili vi',
+      insertHint: 'na pozivu ga vstavi v urejevalnik sporočila',
+      topics: {
+        analyze: 'Analiziraj',
+        ask: 'Vprašaj',
+        assist: 'Pomagaj',
+        followUp: 'Nadaljuj',
+        code: 'Kodiraj',
+        create: 'Ustvari',
+        edit: 'Uredi',
+        learn: 'Uči se',
+        optimize: 'Optimiziraj',
+        personalize: 'Prilagodi',
+        prepare: 'Pripravi',
+        troubleshoot: 'Odpravi težave'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Primerjaj analizo s pomočjo AI z ročno analizo za [namen]: prednosti, slepe pege in katera metoda zmaga v katerem primeru.',
+          title: 'Primerjaj AI z ročno analizo'
+        },
+        'compare-options': {
+          body: 'Naštej prednosti in slabosti [Možnost A] in [Možnost B] za [projekt] po istih merilih, nato priporoči eno z razlogom.',
+          title: 'Pretehtaj možnosti A in B'
+        },
+        'compare-history': {
+          body: 'Primerjaj, kako so se [projekti ali pristopi] odrezali v [časovno obdobje], in izlušči nauke, ki še veljajo.',
+          title: 'Primerjaj preteklo uspešnost'
+        },
+        'summarize-differences': {
+          body: 'Povzemi ključne razlike med [orodje 1] in [orodje 2] za [primer uporabe] v tabeli: zmogljivost, stroški, trud, tveganje.',
+          title: 'Povzemi razlike med orodji'
+        },
+        'root-cause': {
+          body: 'Analiziraj [simptom] in loči temeljni vzrok od stranskega učinka. Za vsako hipotezo navedi preverjanje, ki bi jo ovrglo.',
+          title: 'Loči vzrok od simptoma'
+        },
+        'measure-claim': {
+          body: 'Moja trditev je [trditev]. Določi natančno meritev, ki bi jo potrdila ali ovrgla, jo izvedi in sporoči številko.',
+          title: 'Spremeni trditev v meritev'
+        },
+        'clarify-scope': {
+          body: 'Preden izvedeš [nalogo], mi postavi pet vprašanj, katerih odgovori bi najbolj spremenili zasnovo.',
+          title: 'Razjasni pred gradnjo'
+        },
+        'challenge-assumptions': {
+          body: 'Navedite vsako predpostavko, ki jo ta načrt dela glede na [area]. Označite, katere so preverjene in katere so ugibanja.',
+          title: 'Razkrij skrite predpostavke'
+        },
+        'whats-missing': {
+          body: 'Kaj manjka, da lahko [goal] označimo kot končano? Ločeno navedite pomanjkljivosti v dokazih, testih, dokumentaciji in obravnavi napak.',
+          title: 'Kaj še manjka'
+        },
+        'decision-record': {
+          body: 'Napišite kratek zapis odločitve za [decision]: kontekst, obravnavane možnosti, izbira, posledice in kaj bi jo obrnilo.',
+          title: 'Napišite zapis odločitve'
+        },
+        'second-opinion': {
+          body: 'Vzemite si vlogo skeptičnega pregledovalca [plan or code]. Kje bi stavili, da se bo najprej zlomilo, in kaj je najcenejši zaščitni ukrep proti temu?',
+          title: 'Pridobite drugo mnenje'
+        },
+        'plan-my-day': {
+          body: 'Razvrstite odprta dela v tem projektu glede na vpliv in izberite tri stvari, ki bi jih danes morali narediti, z razlogom za vsako.',
+          title: 'Načrtujte moj dan'
+        },
+        'summarize-thread': {
+          body: 'Povzemite ta pogovor: sprejete odločitve, odprta vprašanja in kaj sledi. Naj bo krajše od 150 besed.',
+          title: 'Povzemite to nit'
+        },
+        'draft-reply': {
+          body: 'Osnutek odgovora na [message] v mojem slogu: kratko, dejansko, brez ohlapnih besed. Navedite eno stvar, ki jo še potrebujem od njih.',
+          title: 'Osnutek odgovora'
+        },
+        checklist: {
+          body: 'Spremenite [goal] v urejen kontrolni seznam s korakom preverjanja za vsak element, da nič ne more biti označeno kot končano brez dokazov.',
+          title: 'Spremenite to v kontrolni seznam'
+        },
+        'meeting-notes': {
+          body: 'Spremenite te zapiske v ukrepe z lastnikom in naslednjim korakom, nato navedite, kaj še ni odločeno.',
+          title: 'Zapisi v ukrepe'
+        },
+        'resume-work': {
+          body: 'Preberite trenutno stanje tega projekta in natančno mi povejte, kje smo se ustavili, kaj je preverjeno in kaj je naslednji korak.',
+          title: 'Nadaljujte tam, kjer smo se ustavili'
+        },
+        'find-open-todos': {
+          body: 'V tem projektu poiščite TODO, FIXME in nedokončane poti kode, nato jih razvrstite glede na tveganje, če jih pustimo.',
+          title: 'Poiščite odprte konce'
+        },
+        'recap-session': {
+          body: 'Povzemite zadnjo sejo o [topic]: kaj se je spremenilo na disku, kaj je bilo le trditev in kaj še potrebuje dokaz.',
+          title: 'Povzemite zadnjo sejo'
+        },
+        'catch-up-changes': {
+          body: 'Pokažite mi, kaj se je v tem repozitoriju spremenilo od [date or commit], in ločite spremembe v obnašanju od refaktorizacije in oblikovanja.',
+          title: 'Preglej spremembe'
+        },
+        'restore-context': {
+          body: 'Obnovi moj kontekst za [task] iz repozitorija in zapiskov: kaj naredi, kako se testira in kje se običajno pokvari.',
+          title: 'Obnovi moj kontekst'
+        },
+        'code-review': {
+          body: 'Preglej trenutno spremembo glede na regresije, izpuščene robne primere in manjkajoče teste. Poročaj ugotovitve po resnosti, z datoteko in vrstico.',
+          title: 'Pregled kode'
+        },
+        'implementation-plan': {
+          body: 'Pred pisanjem kode napiši kratek načrt izvedbe: datoteke, vrstni red sprememb, tveganja in kako se vsak korak preveri.',
+          title: 'Načrt izvedbe'
+        },
+        'explain-this': {
+          body: 'Pojasni, kako to deluje, in me usmeri na ključne datoteke: vstopna točka, pretok podatkov in neobčasni del.',
+          title: 'Pojasni to kodo'
+        },
+        'write-tests': {
+          body: 'Napiši teste, ki jih ta sprememba potrebuje, vključno z enim, ki pred popravkom ne uspe. Zaženi jih in prikaži izhod.',
+          title: 'Napiši manjkajoče teste'
+        },
+        'find-bug': {
+          body: 'Najdi, zakaj se [symptom] pojavi. Oblikuj eno hipotezo naenkrat, jo dokaži ali ovrni z meritvijo in šele nato spremeni kodo.',
+          title: 'Najdi napako'
+        },
+        'tighten-diff': {
+          body: 'Zmanjšaj to spremembo na najmanjši diff, ki reši problem. Naštej, kaj bi izpustil in zakaj.',
+          title: 'Naj bo diff čim manjši'
+        },
+        'scaffold-feature': {
+          body: 'Ustvari ogrodje za [feature] od konca do konca: podatkovni model, vstopna točka, testi in dokumentacija. Navedi vsako datoteko, ki jo ustvariš.',
+          title: 'Ustvari ogrodje funkcije'
+        },
+        'write-readme': {
+          body: 'Napiši README za ta projekt: kaj naredi, kako ga zaženeš, kako preveriš, da deluje, in znane omejitve.',
+          title: 'Napiši README'
+        },
+        'api-endpoint': {
+          body: 'Dodaj endpoint za [resource]: pot, validacija, primeri napak in test za vsak primer. Sledi obstoječim vzorcem.',
+          title: 'Dodaj endpoint'
+        },
+        'ui-component': {
+          body: 'Zgradi [component] z obstoječimi gradniki: stanja nalaganja, prazno, napaka in napolnjeno, plus dostop s tipkovnico.',
+          title: 'Zgradi UI komponento'
+        },
+        'sample-data': {
+          body: 'Ustvari realistične vzorčne podatke za [entity]: 20 vrstic, ki razkrijejo robne primere, ki jih mora UI preživeti.',
+          title: 'Ustvari vzorčne podatke'
+        },
+        'rename-across': {
+          body: 'Preimenuj [old name] v [new name] povsod, kjer se uporablja, vključno s testi, dokumentacijo in konfiguracijo. Pred urejanjem pokaži seznam.',
+          title: 'Preimenuj po celotni kodni bazi'
+        },
+        'extract-function': {
+          body: 'Izvleči [block] v poimenovano funkcijo s testom. Obnašanje naj ostane enako, povej pa, zakaj je ime ustrezno.',
+          title: 'Izvleči funkcijo'
+        },
+        'migrate-api': {
+          body: 'Migriraj [call site] na [new API]. Naštej vsako razliko v obnašanju in vsako pokrij s testom.',
+          title: 'Migriraj na nov API'
+        },
+        'update-deps': {
+          body: 'Posodobi [dependency] na najnovejšo združljivo različico, zaženi preverjanja in poročaj, kaj se je zlomilo, skupaj z diffom, ki je to popravil.',
+          title: 'Posodobi odvisnosti'
+        },
+        'format-pass': {
+          body: 'Zaženi oblikovalnik na [path] kot ločen commit, da bo naslednja resnična sprememba berljiva. Dokaži, da je diff samo oblikovanje.',
+          title: 'Samo oblikovanje'
+        },
+        'tour-codebase': {
+          body: 'Naredi mi bralni sprehod po tej kodni bazi: pet datotek, ki razložijo največ, v pravem vrstnem redu, z enim stavkom za vsako.',
+          title: 'Sprehod po kodni bazi'
+        },
+        'teach-concept': {
+          body: 'Nauči me [concept], izhajajoč iz tega, kar že vem o [related thing], z enim rešenim primerom in eno pastjo.',
+          title: 'Razloži mi koncept'
+        },
+        'trace-dataflow': {
+          body: 'Sledi [value] od vstopa v sistem do mesta, kjer se shrani in izriše. Vsak korak poimenuj z datoteko in funkcijo.',
+          title: 'Sledi pretoku podatkov'
+        },
+        'quiz-me': {
+          body: 'Preizkusi me na temo [topic] s petimi vprašanji, ki postajajo težja, nato razloži tista, ki jih zgrešim.',
+          title: 'Preizkusi me'
+        },
+        'reading-list': {
+          body: 'Daj mi kratek seznam branja o [topic]: najprej primarni viri, za vsakega pa, na kaj odgovori in na kaj ne.',
+          title: 'Pripravi bralni seznam'
+        },
+        'profile-hotpath': {
+          body: 'Profilaj [path or function] in poimenuj tri največje stroške s številkami. Ne spreminjaj ničesar, dokler meritev ni ponovljena.',
+          title: 'Profilaj kritično pot'
+        },
+        'reduce-tokens': {
+          body: 'Zmanjšaj strošek žetonov za [prompt or request] na polovico, ne da bi izgubil dele, ki spremenijo odgovor. Pokaži prej in potem.',
+          title: 'Zmanjšaj strošek žetonov'
+        },
+        'cache-plan': {
+          body: 'Zasnuj predpomnilnik za [call]: ključ, invalidacijo, tveganje zastarelosti in test, ki dokaže, da se zastarelo branje ne more zgoditi.',
+          title: 'Dodaj predpomnilnik'
+        },
+        'query-tuning': {
+          body: 'Naredi [query] hitrejši in prikaži načrt pred in po. Če se načrt ne spremeni, to povej in ustavi.',
+          title: 'Prilagodi poizvedbo'
+        },
+        'bundle-size': {
+          body: 'Razloži, kaj je povzročilo rast [bundle] za [size], in to odstrani brez spremembe vedenja. Dokaži razliko v velikosti.',
+          title: 'Zmanjšaj bundle'
+        },
+        'set-tone': {
+          body: 'Od zdaj naprej odgovarjaj v [tone, e.g. blunt and short]. Kodo in commitov ohranjaj v angleščini.',
+          title: 'Nastavi ton'
+        },
+        'set-format': {
+          body: 'Najprej navedi rezultat, nato največ tri podporne vrstice. Brez uvoda in brez povzetka na koncu.',
+          title: 'Nastavi format odgovora'
+        },
+        'define-boundaries': {
+          body: 'Zapomni si teh pravil za ta projekt: vedno [do this], nikoli [do that]. Uporabljaj jih brez ponovnega spraševanja.',
+          title: 'Določi, kaj delati in česa ne'
+        },
+        'remember-context': {
+          body: 'Shrani to kot trajni kontekst: [fact]. Uporabljaj ga v prihodnjih sejah brez spraševanja.',
+          title: 'Zapomni si tega konteksta'
+        },
+        'explain-my-style': {
+          body: 'Preberi moja zadnja sporočila in opiši moj delovni slog v petih točkah, nato mi povej, kaj bi moral spremeniti, da se mu prilagodim.',
+          title: 'Preberi moj slog'
+        },
+        'release-checklist': {
+          body: 'Napiši kontrolni seznam za izdajo [version]: kaj je preverjeno, kaj se pošilja, kaj se objavi in kaj sproži rollback.',
+          title: 'Kontrolni seznam izdaje'
+        },
+        'migration-plan': {
+          body: 'Napiši načrt migracije za [change]: vrstni red korakov, kaj se lahko varno izvede dvakrat in kako preveriti vsako fazo.',
+          title: 'Načrt migracije'
+        },
+        'test-plan': {
+          body: 'Napiši načrt testiranja za [feature]: primeri, ki štejejo, en test za vsakega, in katerega bi napisal najprej.',
+          title: 'Načrt testiranja'
+        },
+        'risk-register': {
+          body: 'Navedi tveganja [plan] z verjetnostjo, vplivom in najcenejšim zgodnjim signalom za vsako.',
+          title: 'Register tveganj'
+        },
+        'rollback-plan': {
+          body: 'Napiši načrt rollbacka za [change]: natančni koraki nazaj, kateri podatki se morajo ohraniti in kako dokazati, da je rollback uspel.',
+          title: 'Načrt rollbacka'
+        },
+        'debug-repro': {
+          body: 'Zgradi najmanjšo reprodukcijo [bug] in pokaži, da ne uspe. Brez popravka, dokler reprodukcija ni zanesljiva.',
+          title: 'Zgradi reprodukcijo'
+        },
+        'read-stacktrace': {
+          body: 'Preberi to sled sklada, poimenuj prvi okvir, ki pripada nam, in povej, v kakšnem stanju je bila koda takrat.',
+          title: 'Preberi sled sklada'
+        },
+        'flaky-test': {
+          body: 'Ugotovi, zakaj je [test] nestabilen: je krivo časovno usklajevanje, deljeno stanje ali okolje? Poročaj o dokazih, nato odpravi vzrok.',
+          title: 'Ukroti nestabilen test'
+        },
+        'env-diff': {
+          body: 'Primerjaj okolje, kjer [thing] deluje, z okoljem, kjer ne uspe: različice, poti, okoljske spremenljivke, dovoljenja.',
+          title: 'Primerjaj okolja'
+        },
+        'recover-state': {
+          body: 'To stanje je pokvarjeno: [symptom]. Ugotovi, kaj je še nedotaknjeno, naredi varnostno kopijo in nato popravi po enem preverljivem koraku naenkrat.',
+          title: 'Obnovi pokvarjeno stanje'
+        }
+      }
     }
   },
   statusStack: {

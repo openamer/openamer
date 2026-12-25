@@ -2864,6 +2864,296 @@ Fi sílẹ̀ ní òfìfo láti pa àǹfàní ${mode} tì.`,
         description: 'Kọ́́rí bí kọ́dù tí a yan ṣe ṣíṣe àti tún àwọn fáilì múlẹ̀ sí',
         text: 'Jọwọ́ ṣàlàyé bí yìí ṣe ṣíṣe àti hàn mí sí àwọn fáilì múlẹ̀'
       }
+    },
+    promptLab: {
+      title: 'Ìṣàfilọ́lẹ̀ ìyẹ̀n',
+      description: 'Wá, kọ́kọ́rọ̀ nípa koko, tàbí fi ìyẹ̀n tìrẹ̀ pamọ́.',
+      searchPlaceholder: 'Wá ìyẹ̀n',
+      saved: 'Ìyẹ̀n tí a fi pamọ́',
+      savedEmpty: 'Kò sí ìyẹ̀n tí a fi pamọ́ sí i yìí',
+      topicsTitle: 'Koko',
+      showLess: 'Fi kúkúrú hàn',
+      showMore: 'Fi púpọ̀ hàn',
+      filterAll: 'Gbogbo',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Tìrẹ̀',
+      empty: 'Kò sí ìyẹ̀n tí ó bá wá',
+      emptyHint: 'Yan koko mìíràn tàbí pa ìwájú rẹ̀.',
+      newPrompt: 'Ìyẹ̀n tuntun',
+      newPromptTitle: 'Àkọ́lé',
+      newPromptBody: 'Ọ̀rọ̀ ìyẹ̀n pẹ̀lú [àwọn àyẹ̀wò]',
+      savePrompt: 'Fi ìyẹ̀n pamọ́',
+      cancelPrompt: 'Fagilé',
+      bookmark: 'Fi àmì sí ìyẹ̀n',
+      unsavePrompt: 'Yí àmì kúrọ̀',
+      removePrompt: 'Pa ìyẹ̀n rẹ̀',
+      suggestedByCore: 'A ṣe àbáṣẹ́ pẹ̀lú OpenAmer',
+      createdByYou: 'Tí o ṣẹ̀',
+      insertHint: 'títẹ̀ sí ìyẹ̀n kan ó fi sí ojú ìṣàtúnṣe',
+      topics: {
+        analyze: 'Ṣàyẹ̀wò',
+        ask: 'Béèrè',
+        assist: 'Rànwọ́',
+        followUp: 'Ìtẹ̀lé',
+        code: 'Kóòdù',
+        create: 'Dá',
+        edit: 'Ṣàtúnṣe',
+        learn: 'Kọ́',
+        optimize: 'Mú dára jù',
+        personalize: 'Ṣe àkànṣe',
+        prepare: 'Mura',
+        troubleshoot: 'Yanjú ìṣòro'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Fi ìtúpalẹ̀ tí AI ṣe ìrànwọ́ wé ìtúpalẹ̀ àfọwọ́ṣe fún [purpose]: àwọn agbára, àwọn ibi tí a kò lè rí, àti ọ̀nà wo ló yẹ fún irú ọ̀ràn wo.',
+          title: 'Fi AI wé ìtúpalẹ̀ àfọwọ́ṣe'
+        },
+        'compare-options': {
+          body: 'Ṣe àkójọ àwọn àǹfààní àti àìlera [Option A] àti [Option B] fún [project] lórí àwọn ìpìlẹ̀ kan náà, kí o sì dábàá ọ̀kan pẹ̀lú ìdí.',
+          title: 'Wọn àṣàyàn A àti B'
+        },
+        'compare-history': {
+          body: 'Fi bí [projects or approaches] ṣe ṣiṣẹ́ ní [time range] wé ara wọn, kí o sì yọ àwọn ẹ̀kọ́ tí ó ṣì wúlò jáde.',
+          title: 'Fi iṣẹ́ àtẹ̀yìnwá wé ara wọn'
+        },
+        'summarize-differences': {
+          body: 'Ṣe àkópọ̀ àwọn ìyàtọ̀ pàtàkì láàrín [tool 1] àti [tool 2] fún [use case] nínú tábìlì: agbára, iye owó, ìsapá, ewu.',
+          title: 'Ṣe àkópọ̀ ìyàtọ̀ àwọn irinṣẹ́'
+        },
+        'root-cause': {
+          body: 'Ṣàyẹ̀wò [symptom] kí o sì ya ìdí pàtàkì sọ́tọ̀ kúrò nínú ipa ẹ̀gbẹ́. Fún àrófín kọ̀ọ̀kan, dárúkọ ìdánwò tí yóò fi í hàn pé kò tọ́.',
+          title: 'Ya ìdí sọ́tọ̀ kúrò nínú àmì'
+        },
+        'measure-claim': {
+          body: 'Ìdánilójú mi ni [claim]. Ṣàlàyé ìwọ̀n gbáà tí yóò fi í hàn pé ó tọ́ tàbí pé kò tọ́, lẹ́yìn náà ṣe é kí o sì ròyìn nọ́mbà náà.',
+          title: 'Sọ ìdánilójú di ìwọ̀n'
+        },
+        'clarify-scope': {
+          body: 'Kí o tó ṣe [task], béèrè àwọn ìbéèrè márùn-ún tí àwọn ìdáhùn wọn yóò yí àpẹẹrẹ padà jùlọ.',
+          title: 'Ṣàlàyé kí o tó kọ́'
+        },
+        'challenge-assumptions': {
+          body: 'Jẹ́gbo gbogbo ìgbéyèlé tí ètàn yí dá lórí [area]. Tọ́ka èyí tí a fọwọ́sí dájú àti èyí tí à ń ṣe àmì.',
+          title: 'Fi ìgbéyèlé ìpamọ́ kúkúrú'
+        },
+        'whats-missing': {
+          body: 'Kini tí ó fẹ́ níbí yí láti pe [goal] pé? Tọ́ka àwọn àìṣe àti àwọn ìdánwòlé, ìwé ati àwọn ìṣàlàyé àṣìṣe níta ọ̀kọ̀ọ̀kan.',
+          title: 'Kini tí ó kù sí i'
+        },
+        'decision-record': {
+          body: 'Kọ ìsọ ẹ̀tàn kúkúrú fún [decision]: ìtọ́sọ́nà, àwọn àṣàyẹ̀wò tí a gbà̀gbà, àṣàyẹ̀wò, àwọn ìtọ́pa, àti ohun tí yóò mú padà.',
+          title: 'Kọ ìsọ ẹ̀tàn'
+        },
+        'second-opinion': {
+          body: 'Gbé ìwà ẹ̀tàn ìgbàyẹ̀ jẹ́ òṣìṣẹ́fúnni àti àyẹ̀wò [plan or code]. Ibi tí o bó ṣe àlàáṣe nígbà àkọ́kọ́, àti ohun tí ó ṣe ìrọ̀rùn jùlọ lórí?',
+          title: 'Gba ìmọ̀ lẹ́ẹ̀kansí'
+        },
+        'plan-my-day': {
+          body: 'Tópa ìṣẹ́ tí ó ṣẹ́ ṣíṣẹ́ nínú ètàn yí nípa ìtọ́pa, kí o sì yàn àwọn ọ̀kan mẹ́ta tí emi kò gbọ́ ọjọ́ ìwọ, pẹ̀lú ìdí àlàáṣe fún ọ̀kọ̀ọ̀kan.',
+          title: 'Ṣètò ìwọ̀ ọjọ́'
+        },
+        'summarize-thread': {
+          body: 'Ṣumárí ìjíròrò yí: àwọn ẹ̀tàn tí a ṣe, àwọn ìbéèrè tí ó ṣẹ́ ṣíṣẹ́, àti ohun tí yóò ṣẹ̀lẹ̀. Rí ó wà nísàlẹ̀ ọ̀rọ̀ 150.',
+          title: 'Ṣumárí ìlà yí'
+        },
+        'draft-reply': {
+          body: 'Kọ ìdáhùn sí [message] ní ọ̀rọ̀ mi: kúkúrú, òsun rẹ̀, kò sí àfikún. Tọ́ka ọ̀kan tí mo kò tíì gba lọ́wọ́ wọn.',
+          title: 'Kọ ìdáhùn kúkúrú'
+        },
+        checklist: {
+          body: 'Yí [goal] padà sí ìtòjú ìṣàyẹ̀wò tí a tẹ̀lé pẹ̀lú ìgbéyèlé ìfẹ̀rí fún ọ̀kọ̀ọ̀kan, nítorí kò sí ohun tí a lè mà ṣe pé ó ti parí láìsí ìdánwòlé.',
+          title: 'Yí èyí padà sí ìtòjú ìṣàyẹ̀wò'
+        },
+        'meeting-notes': {
+          body: 'Yí àwọn àkíyèsí yí padà sí àwọn ìṣẹ́ ìṣàyẹ̀wò pẹ̀lú ẹni tó ní àti ìgbà ìtọ́pa, kí o sì tọ́ka ohun tí ó kù tí a kò tíì pinnu.',
+          title: 'Àwọn àkíyèsí sí àwọn ìṣẹ́'
+        },
+        'resume-work': {
+          body: 'Kà ìwà lọ́wọ́lọ́wọ́ ti ètàn yí, kí o sì sọ fún mi ní kedere ibi tí a dúró, ohun tí a fọwọ́sí dájú, àti ìgbà ìtọ́pa kan.',
+          title: 'Tẹ̀síwájú ibi tí a dúró'
+        },
+        'find-open-todos': {
+          body: 'Wá ètàn yí fún TODO, FIXME àti àwọn ọ̀nà kóòdù tí ó parí àbẹ́, kí o sì toọ́ wọn nípa ewu tí wọn yóò ní ìwọ́ láìsí ìṣàyẹ̀wò.',
+          title: 'Wá àwọn ìparí tí ó ṣẹ́ ṣíṣẹ́'
+        },
+        'recap-session': {
+          body: 'Tún ìjíròrò ìgbà ẹ̀yìn lórí [topic] ní àkíyèsí: ohun tí ó yípadà lórí disiki, ohun tí a sùgbọ́n nìkan, àti ohun tí ó kù tí ó nílò ìdánwòlé.',
+          title: 'Tún ìjíròrò ìgbà ẹ̀yìn ní àkíyèsí'
+        },
+        'catch-up-changes': {
+          body: 'Fi ìwà àyípadà tí ó ṣẹ́ nínú ìsọ ayé yí láti [date or commit] hàn fún mi, kí o sì ya àwọn àyípadà ìhùwàsí sọ́tọ̀ àti àwọn àtúnṣe kóòdù àti ìfọ́n níta ọ̀kọ̀ọ̀kan.',
+          title: 'Tẹle awọn iyipada'
+        },
+        'restore-context': {
+          body: 'Tún context mi ṣe fun [task] lati repo ati awọn akọsilẹ: ohun ti o n ṣe, bi wọn ṣe n ṣe ayẹwo rẹ, ati nibi ti o nigbagbogbo ti n ba jẹ.',
+          title: 'Mu context mi pada'
+        },
+        'code-review': {
+          body: 'Yẹ iyipada lọwọlọwọ wo fun awọn asisoro, awọn ọna ti a gbàgbé, ati awọn ayẹwo ti o kù. Jabo awọn ohun ti o ri gẹgẹbi ipele egbin, pẹlu faili ati laini.',
+          title: 'Ayẹwo koodu'
+        },
+        'implementation-plan': {
+          body: 'Kọ etilẹyìn imuse kukuru ki o to fọwọkan koodu: awọn faili, eto awọn iyipada, awọn ewu, ati bi a ṣe n ṣii iṣẹyẹwo fun gbogbo igbesẹ.',
+          title: 'Etilẹyìn imuse'
+        },
+        'explain-this': {
+          body: 'Ṣalaye bi eyi ṣe n ṣiṣẹ ki o si tọ mi si awọn faili pataki: oko-isun, isun-data, ati apakan ti koi ṣe kedere.',
+          title: 'Ṣalaye koodu yii'
+        },
+        'write-tests': {
+          body: 'Kọ awọn ayẹwo ti iyipada yii n ṣe ami, pẹlu eyi ti o n kù ki a to ṣe atunṣe. Sise wọn ki o si fi esi han.',
+          title: 'Kọ awọn ayẹwo ti o kù'
+        },
+        'find-bug': {
+          body: 'Wa idi ti [symptom] fi n ṣẹlẹ. Gbe imọran kan lẹkan naa, pari tabi paa rẹ pẹlu iwọn, lẹhinna ki o tun koodu ṣe.',
+          title: 'Wa asisoro'
+        },
+        'tighten-diff': {
+          body: 'Dinku iyipada yii si diff kekere julọ ti o yanju iṣoro naa. Tò ohun ti o yoo fi silẹ ati idi.',
+          title: 'Mu ki diff naa kekere'
+        },
+        'scaffold-feature': {
+          body: 'Ṣẹda ipilẹ [feature] lati ibẹrẹ de opin: model data, oko-isun, awọn ayẹwo ati awọn iwe itọsọna. Sọ orukọ gbogbo faili ti o ṣẹda.',
+          title: 'Ṣẹda ipilẹ feature'
+        },
+        'write-readme': {
+          body: 'Kọ README fun iṣẹ yii: ohun ti o n ṣe, bi a ṣe n ṣiṣẹ rẹ, bi a ṣe n ṣii iṣẹyẹwo pe o n ṣiṣẹ, ati awọn alafo ti a mọ.',
+          title: 'Kọ README'
+        },
+        'api-endpoint': {
+          body: 'Fi endpoint kun fun [resource]: route, idaniloju, awọn ọna asisoro ati ayẹwo kan fun gbogbo ọna. Tẹle awọn eto ti o wa.',
+          title: 'Fi endpoint kun'
+        },
+        'ui-component': {
+          body: 'Kọ [component] pẹlu awọn ohun elo ti o wa: awọn ipo fun loading, asan, asisoro ati funnu, pẹlu irisiri keyboard.',
+          title: 'Kọ UI component'
+        },
+        'sample-data': {
+          body: 'Ṣẹda data apẹẹre gidi fun [entity]: 20 rows ti o n han awọn ọna ti UI gbọdọ le farada.',
+          title: 'Ṣẹda data apẹẹre'
+        },
+        'rename-across': {
+          body: 'Yipada orukọ [old name] si [new name] ni gbogbo ibi ti a lo, pẹlu idanwo, iwe, ati iṣeto. Fi atokọ han ṣaaju atunṣe.',
+          title: 'Yipada orukọ ni gbogbo koodu'
+        },
+        'extract-function': {
+          body: 'Yọ [block] sinu iṣẹ ti a npè ni, pẹlu idanwo. Pa ihuwasi mọ́ra, sọ idi ti orukọ naa tọ.',
+          title: 'Yọ iṣẹ kan'
+        },
+        'migrate-api': {
+          body: 'Gbe [call site] lọ si [new API]. Jẹ́ ki a ṣe atokọ gbogbo iyatọ ihuwasi, ki a si bo kọọkan pẹlu idanwo.',
+          title: 'Gbe lọ si API tuntun'
+        },
+        'update-deps': {
+          body: 'Ṣe imudojuiwọn [dependency] si ẹya tuntun to baamu, ṣiṣe awọn ayẹwo, ki o si ṣe ijabọ ohun ti fọ pẹlu iyatọ ti o ṣatunṣe.',
+          title: 'Ṣe imudojuiwọn awọn adirẹsi'
+        },
+        'format-pass': {
+          body: 'Ṣiṣe onigbọwọ lori [path] gẹgẹ bi iforukọsilẹ aladani ki ayipada gidi to nbọ le ka. Fi ẹri pe iyatọ jẹ onigbọwọ nikan.',
+          title: 'Igbesẹ onigbọwọ nikan'
+        },
+        'tour-codebase': {
+          body: 'Fihan mi irin-ajo kika ti koodu yii: awọn faili marun ti o ṣalaye pupọ julọ, ni aṣẹ to tọ, pẹlu gbolohun kan kọọkan.',
+          title: 'Ṣe irin-ajo koodu'
+        },
+        'teach-concept': {
+          body: 'Kọ mi [concept] lati ohun ti mo mọ tẹlẹ nipa [related thing], pẹlu apẹẹrẹ kan ti a ṣe, ati ikọlu kan.',
+          title: 'Kọ mi imọran'
+        },
+        'trace-dataflow': {
+          body: 'Tẹle [value] lati ibiti o wọle si eto si ibiti a fipamọ ati ṣe afihan. Sọ orukọ kọọkan nipasẹ faili ati iṣẹ.',
+          title: 'Tẹle ṣiṣan data'
+        },
+        'quiz-me': {
+          body: 'Ṣe idanwo mi lori [topic] pẹlu awọn ibeere marun ti o nira sii, lẹhinna ṣalaye awọn ti emi ko dahun.',
+          title: 'Ṣe idanwo mi'
+        },
+        'reading-list': {
+          body: 'Fihan mi atokọ kika kukuru lori [topic]: awọn orisun akọkọ ni akọkọ, fun kọọkan kini o dahun ati kini ko dahun.',
+          title: 'Ṣẹda atokọ kika'
+        },
+        'profile-hotpath': {
+          body: 'Ṣe profaili [path or function] ki o si darukọ awọn idiyele mẹta ti o ga julọ pẹlu awọn nọmba. Ma ṣe ayipada ohunkohun titi a o ṣe iwọn lẹẹkansi.',
+          title: 'Ṣe profaili ọna gbigbona'
+        },
+        'reduce-tokens': {
+          body: 'Din iye owo token ti [prompt or request] silẹ ni idaji lai padanu awọn apakan ti o yipada idahun. Fihan ṣaaju ati lẹhin.',
+          title: 'Din iye owo token'
+        },
+        'cache-plan': {
+          body: 'Ṣe apẹrẹ kaṣe fun [call]: bọtini, iparun, ewu idaduro, ati idanwo ti o fihan pe kika ti o ti parí ko le ṣẹlẹ.',
+          title: 'Fi ìpamọ́ kóòkọ́ kún un'
+        },
+        'query-tuning': {
+          body: 'Jẹ́ [query] kí ó sọ̀rù, kí o sì fi ètò náà hàn nípaa àti lẹ́yìn. Bí ètò náà kò bá yípadé, sọ ọ́ sì dúró.',
+          title: 'Ṣàtúnṣe ìbéèrè náà'
+        },
+        'bundle-size': {
+          body: 'Ṣàlàyé ohun tí ó mú [bundle] gbinú sí i ní [size], kí o sì yí i kúrò láìsí àyípadé ìhùwàsí. Fọwọ́sí ìyí iwọ̀n náà.',
+          title: 'Kékeré ìwọ̀n [bundle] náà'
+        },
+        'set-tone': {
+          body: 'Láti báyìí ṣe àdá ní [tone, e.g. blunt and short]. Máa fi kóòdù àti ìfìrì ní Gẹ̀ẹ́sì.',
+          title: 'Ṣètò ọ̀nà ìdáhùn'
+        },
+        'set-format': {
+          body: 'Dá àbá àtúnṣe pẹ̀lú ìlàmarkì, lẹ́yìn náà kí o sì fi ààyè mẹ́ta tàbí kí ó dù. Kò sí ìsàlẹ̀, kò sí àkójọ ní ìparí.',
+          title: 'Ṣètò fọ́rmàt ìdáhùn'
+        },
+        'define-boundaries': {
+          body: 'Rántí àwọn ètò wọ̀nyí fún iṣẹ́ yìí: ní gbogbo ìgbà [do this], kí ó má ṣe [do that]. Ṣe àwọn wọ̀nyí láìsí wí kí a béèrè lẹ́ẹ̀kansí.',
+          title: 'Ṣàlàyé ohun tí a ṣe àti ohun tí a kò ṣe'
+        },
+        'remember-context': {
+          body: 'Fi èyí pamọ́ gẹ́gẹ́ bí ìtọ́sọ́nà tó tùró: [fact]. Lo àwọn ìjókòó tì í wà lẹ́yìn láìsí wí kí a béèrè.',
+          title: 'Rántí ìtọ́sọ́nà yìí'
+        },
+        'explain-my-style': {
+          body: 'Ka àwọn ìránṣẹ́ mi tí ó kẹ́yìn, kí o sì ṣàlàyé ọ̀nà ìṣẹ́ mi ní àkójọ márùn-ún, lẹ́yìn náà sọ fún mi ohun tí o gbọ́dọ̀ yípadé láti bá mu pẹ̀lú rẹ̀.',
+          title: 'Ka ọ̀nà ìṣẹ́ mi'
+        },
+        'release-checklist': {
+          body: 'Kọ àkójọ ìtàn ìṣe fún [version]: ohun tí a fọwọ́sí, ohun tí a fi tẹ̀, ohun tí a kékọ̀, àti ìdá ẹ̀yà ìpadà.',
+          title: 'Àkójọ ìtàn ìṣe'
+        },
+        'migration-plan': {
+          body: 'Kọ ètò ìgbéyè fún [change]: ètò àwọn àtúnṣe, ohun tí ó lè ṣe ẹ́jì láìsí ìṣekúṣe, àti bí a ṣe fọwọ́sí ìpele kọ̀ọ̀kan.',
+          title: 'Ètò ìgbéyè'
+        },
+        'test-plan': {
+          body: 'Kọ ètò ìdánwò fún [feature]: àwọn àpò tí ó ṣe pàtàkì, ìdánwò kan kọ̀ọ̀kan, àti èyí tí o bá kọ̀kọ́.',
+          title: 'Ètò ìdánwò'
+        },
+        'risk-register': {
+          body: 'Kọ àwọn ewu [plan] pẹ̀lú ìyíí ṣẹ́lẹ̀, ìyíí àyù, àti ìtọ́ni ìkẹ́kẹ̀ ó sọ̀rù fún kọ̀ọ̀kan.',
+          title: 'Àkójọ ewu'
+        },
+        'rollback-plan': {
+          body: 'Kọ ètò ìpadà fún [change]: àwọn àtúnṣe padà ní gbogbo, àwọn dátà tí a gbọ́dọ̀ dá, àti bí a ṣe fọwọ́sí ìpadà ṣe.',
+          title: 'Ètò ìpadà'
+        },
+        'debug-repro': {
+          body: 'Ṣe ẹ̀dà tó kéré jùlọ ti [bug] kí o sì fi hàn pé ó ń kùnà. Kò sí àtúnṣe kí ẹ̀dà náà tó dájú.',
+          title: 'Ṣe ẹ̀dà'
+        },
+        'read-stacktrace': {
+          body: 'Ka ìtọ́lé ìṣàn yìí, dárúkọ férémù àkọ́kọ́ tí ó jẹ́ tiwa, kí o sì sọ ipò tí kóòdù wà ní àkókò yẹn.',
+          title: 'Ka ìtọ́lé ìṣàn'
+        },
+        'flaky-test': {
+          body: 'Wá ìdí tí [test] fi ń ṣe àìdúróṣinṣin: ṣé àkókò, ipò àjọpín tàbí àyíká ni? Sọ ẹ̀rí náà, kí o sì tún ìdí náà ṣe.',
+          title: 'Mú ìdánwò àìdúróṣinṣin bá ọ̀rọ̀'
+        },
+        'env-diff': {
+          body: 'Fi àyíká tí [thing] ń ṣiṣẹ́ wé èyí tí ó ń kùnà: àwọn ẹ̀dà, àwọn ọ̀nà, àwọn àyíká oníyipada, àwọn ẹ̀tọ́.',
+          title: 'Fi àwọn àyíká wé'
+        },
+        'recover-state': {
+          body: 'Ipò yìí ti bajẹ́: [symptom]. Wádìí ohun tí ó ṣì wà ní àìfarapa, ṣe àpamọ́ rẹ̀, kí o sì tún ṣe pẹ̀lú ìgbésẹ̀ kan tí a lè rí dájú ní ọ̀kan-ọ̀kan.',
+          title: 'Gba ipò tí ó bajẹ́ padà'
+        }
+      }
     }
   },
   modelPicker: {

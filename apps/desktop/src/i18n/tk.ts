@@ -2380,7 +2380,297 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
     attachments: count => `${count} goşmaça${count === 1 ? '' : 's'}`,
     previewLabel: label => `Deslapdan görüş ${label}`,
     couldNotPreview: label => `Deslapdan görkezip bolmady ${label}`,
-    removeAttachment: label => `Aýyr ${label}`
+    removeAttachment: label => `Aýyr ${label}`,
+    promptLab: {
+      title: 'Prompt laboratoriýasy',
+      description: 'Gözleg ediň, tema boýunça gözden geçiriň ýa-da öz promptlaryňyzy ýatda saklaň.',
+      searchPlaceholder: 'Promptlary tap',
+      saved: 'Ýatda saklanan promptlar',
+      savedEmpty: 'Heniz ýatda saklanan prompt ýok',
+      topicsTitle: 'Temalar',
+      showLess: 'Has az görkez',
+      showMore: 'Has köp görkez',
+      filterAll: 'Hemmesi',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Menim',
+      empty: 'Prompt gabat gelmedi',
+      emptyHint: 'Başga tema saýlaň ýa-da gözlegi arassalaň.',
+      newPrompt: 'Täze prompt',
+      newPromptTitle: 'At',
+      newPromptBody: 'Placeholderlary bolan prompt teksti',
+      savePrompt: 'Prompty ýatda sakla',
+      cancelPrompt: 'Ýatyr',
+      bookmark: 'Prompty bookmark et',
+      unsavePrompt: 'Bookmarky aýyr',
+      removePrompt: 'Prompty öçür',
+      suggestedByCore: 'OpenAmer tarapyndan maslahat berilýär',
+      createdByYou: 'Siz tarapynyzdan döredildi',
+      insertHint: 'Prompta basylanda ol kompozitora goşulýar',
+      topics: {
+        analyze: 'Seljer',
+        ask: 'Sor',
+        assist: 'Ýardam ber',
+        followUp: 'Yzarlamak',
+        code: 'Kod',
+        create: 'Döret',
+        edit: 'Redaktirle',
+        learn: 'Öwren',
+        optimize: 'Optimallaşdyr',
+        personalize: 'Şahsy taýýarla',
+        prepare: 'Taýýarla',
+        troubleshoot: 'Näsazlygy çöz'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: '[purpose] üçin AI kömekli seljermegi el bilen seljerme bilen deňeşdir: artykmaçlyklar, kor nokatlar we haýsy usul haýsy ýagdaýda üstünlik gazanýar.',
+          title: 'AI-ny el bilen seljerme bilen deňeşdir'
+        },
+        'compare-options': {
+          body: '[Option A] we [Option B] üçin [project] aňladyn pros we konslary birmeýeň meýilnamalar boýunça sanap, soňra sebäbi bilen birini maslahat ber.',
+          title: 'A we B wariantlaryny deňeşdir'
+        },
+        'compare-history': {
+          body: '[projects or approaches] [time range] dowamynda nähili netije berendigini deňeşdir we häzirki wagtda degişli ähliýetleri çykaryp al.',
+          title: 'Geçmiş netijeleri deňeşdir'
+        },
+        'summarize-differences': {
+          body: '[use case] üçin [tool 1] we [tool 2] arasyndaky esasy tapawutlary tablisa jemle: mümkinçilik, maliýet, zähmet, howp.',
+          title: 'Gural tapawutlaryny jemle'
+        },
+        'root-cause': {
+          body: '[symptom] seljermek we esasy sebäbi goşmaça netijeden bölüp aýyr. Her hipoteza üçin ony ýalanlaýan barlagy ady.',
+          title: 'Sebäbi simptomdan bölüp aýyr'
+        },
+        'measure-claim': {
+          body: 'Meniň iddiam [claim]. Ony tassyklaýan ýa-da ýalanlaýan takyk ölçegi kesgitle, soňra ony geçir we sanyny habar ber.',
+          title: 'Iddiany ölçe öwür'
+        },
+        'clarify-scope': {
+          body: '[task] ýykgermezden öň, jogaplary taslama iň köp üýtgedýän bäş soragy sor.',
+          title: 'Gurmazdan öň aýdyňlaşdyr'
+        },
+        'challenge-assumptions': {
+          body: 'Bu meýilnamanyň [area] barada edýän ähli çaklamalaryny sanap çyk. Haýsysynyň tassyklanandygy we haýsysynyň çaklama bolandygyny bellä.',
+          title: 'Gizlin çaklamalary ýüze çykar'
+        },
+        'whats-missing': {
+          body: '[goal] tamamlandy diýip hasaplamak üçin bu ýerde näme ýetmeýär? Subutnamalar, testler, resminamalar we ýalňyşlyklary dolandyryşdaky boşluklary aýratyn aýt.',
+          title: 'Henizem näme ýetmeýär'
+        },
+        'decision-record': {
+          body: '[decision] üçin gysga karar ýazgysyny ýaz: kontekst, seredilen wariantlar, saýlaw, netijeler we ony yzyna öwrerjek zat.',
+          title: 'Karar ýazgysyny ýaz'
+        },
+        'second-opinion': {
+          body: '[plan or code] boýunça şübheli gözden geçiriji bol. Ilkinji nobatda nirede döwülmegine çak ederdiň we oňa garşy iň arzan gorag näme?',
+          title: 'Ikinji pikiri al'
+        },
+        'plan-my-day': {
+          body: 'Bu taslamadaky açyk işleri täsirine görä tertiple we şu gün etmeli üç zadymy saýla, her biriniň sebäbini görkez.',
+          title: 'Günümi meýilleşdir'
+        },
+        'summarize-thread': {
+          body: 'Bu söhbetdeşligi jemle: kabul edilen kararlar, açyk soraglar we indiki näme bolar. 150 sözden az sakla.',
+          title: 'Bu söhbeti jemle'
+        },
+        'draft-reply': {
+          body: '[message] üçin meniň äheňimde jogap taýýarla: gysga, faktlara esaslanan, biderek sözler ýok. Olardan henizem gerek bolan bir zady aýt.',
+          title: 'Jogap taýýarla'
+        },
+        checklist: {
+          body: '[goal] ny tertipli barlag sanawyna öwür, her madda tassyklaýyş ädimi goş, subutsyz hiç zat tamamlandy diýilip bilinmez ýaly bolsun.',
+          title: 'Buny barlag sanawyna öwür'
+        },
+        'meeting-notes': {
+          body: 'Bu bellikleri eýesi we indiki ädimi bilen hereket maddalaryna öwür, soňra henizem çözülmedik zatlary sanap çyk.',
+          title: 'Bellikleri hereketlere öwür'
+        },
+        'resume-work': {
+          body: 'Bu taslamanyň häzirki ýagdaýyny oka we nirede durandygymyzy, nämäniň tassyklanandygyny we ýekeje indiki ädimi anyk aýt.',
+          title: 'Durýan ýerimizden dowam et'
+        },
+        'find-open-todos': {
+          body: 'Bu taslamadan TODO, FIXME we ýarym galan kod ýollaryny gözle, soňra üns berilmese töwekgelçiligi boýunça tertiple.',
+          title: 'Açyk uçlary tap'
+        },
+        'recap-session': {
+          body: '[topic] boýunça soňky sessiýany gysga jemle: diskde näme üýtgedi, näme diňe aýdylan we nämä henizem subutnama gerek.',
+          title: 'Soňky sessiýany jemle'
+        },
+        'catch-up-changes': {
+          body: 'Bu kod ammarynda [date or commit] bäri nämäniň üýtgendigini görkez we özüni alyp barşyň üýtgeşmelerini refaktoringden we formatlamadan aýra aýyr.',
+          title: 'Üýtgemelere gabat gelmek'
+        },
+        'restore-context': {
+          body: '[task] wezipesini repo we belliklerden gaytadan gurmak: ol näme edýär, nähili barlanýar we haýsy ýerde köplençlik döwülýär.',
+          title: 'Kontekstimi dikeltmek'
+        },
+        'code-review': {
+          body: 'Häzirki üýtgemäni regresiýalar, ýitirilen çäk ýagdaýlary we ýoklan testsler boýunça barlamak. Tapawutlary möhümlilik derejesi boýunça, faýl we setir bilen habar bermek.',
+          title: 'Kod barlagy'
+        },
+        'implementation-plan': {
+          body: 'Koda degmezden öň gysga implementasiýa meýdanasyny ýazmak: faýllar, üýtgemeleriň tertibi, howplar we her ädimiň nähili barlanyşy.',
+          title: 'Implementasiýa meýdanasy'
+        },
+        'explain-this': {
+          body: 'Bu nähili işleýändigini düşündirmek we esasy faýllara görkezmek: giriş nokady, maglumat akymy we aňsat bolmadyk bölek.',
+          title: 'Bu kody düşündirmek'
+        },
+        'write-tests': {
+          body: 'Bu üýtgemäniň ýitirdiği testleri ýazmak, düzedişden öň ýaglyşan bir testi hem goşmak. Olary ýygnamak we netijäni görkezip bermek.',
+          title: 'Ýoklan testleri ýazmak'
+        },
+        'find-bug': {
+          body: '[symptom] nähili bolýandygyny tapmak. Her gezek bir çak etmek, ony ölçeg bilen tassyklamak ýa-da ýok etmek we diňe soň kody üýtgetmek.',
+          title: 'Näsazlygy tapmak'
+        },
+        'tighten-diff': {
+          body: 'Bu üýtgemäni meseläni çözýän iň kiçi diff-e çenli azaltmak. Nämäni goýberjek we näme üçin goýberjekligini sanap bermek.',
+          title: 'Diff-i kiçi saklamak'
+        },
+        'scaffold-feature': {
+          body: '[feature] aşakdan ýokary çenli skeletini gurmak: maglumat modeli, giriş nokady, testler we resminamalar. Dörediň ähli faýllaryny ady bilen görkezmek.',
+          title: 'Funksiýanyň skeletini gurmak'
+        },
+        'write-readme': {
+          body: 'Bu taslama üçin README ýazmak: ol näme edýär, nähili işledilýär, işleýändigi nähili barlanýar we mälim çäkler.',
+          title: 'README ýazmak'
+        },
+        'api-endpoint': {
+          body: '[resource] üçin endpoint goşmak: ýol, barlag, ýalňyş ýagdaýlary we her ýagdaýa bir test. Bar bolan ýagdaýlara laýyk gelmek.',
+          title: 'Endpoint goşmak'
+        },
+        'ui-component': {
+          body: '[component] bar bolan primitiwler bilen gurmak: ýüklenme, boş, ýalňyş we dolulyk ýagdaýlary, şeýle hem klawaturala elýeterlilik.',
+          title: 'UI komponenti gurmak'
+        },
+        'sample-data': {
+          body: '[entity] üçin hakyky nusga maglumatlary döretmek: UI-niň çydamaly bolmaly çäk ýagdaýlaryny görkezip bilýän 20 setir.',
+          title: 'Nusga maglumatlary döretmek'
+        },
+        'rename-across': {
+          body: 'Häzirki [old name] adyny [new name] ga öwrüň, testler, dokumentlar we sazlamalarda hem. Redaktirlemədən öň sanawyny görkez.',
+          title: 'Kod bazasynda öwür'
+        },
+        'extract-function': {
+          body: '[block] blokuny adyny berilen funksiýa çeýdir, test bilen. Davranışı deň tutuň we adyň nädip dogry bolandygyny aýdyň.',
+          title: 'Funksiýa çeýdir'
+        },
+        'migrate-api': {
+          body: '[call site] ni [new API] ga köçür, her bir davranış farkyny sanap, her birini test bilen ört.',
+          title: 'Täze API ga köçür'
+        },
+        'update-deps': {
+          body: '[dependency] ni iň täze laýyk sürüme güncelle, teklipleri işläp, näme ýalňyşdy we düzediş diffini bildiriň.',
+          title: 'Bagyşlamalary güncelle'
+        },
+        'format-pass': {
+          body: '[path] e formatter işläp, aýratyn commit hökmünde işläp, soňrak hakykatdanam üýtgeşiklik okylyp biljek. Diff diňe formatlama bolandygyny süýt.',
+          title: 'Formatlama diňe geçiş'
+        },
+        'tour-codebase': {
+          body: 'Bu kod bazasy üçin okamak gürleşmesi beriň: iň köp düşündirýän beş faýl, dogry tertipde, her biri üçin bir cümlä.',
+          title: 'Kod bazasyny gez'
+        },
+        'teach-concept': {
+          body: '[concept] ni, [related thing] bilen bilýän zatlarymdan başlap, bir işlenmiş mysal we bir tuzba bilen öwret.',
+          title: 'Meniň konseptimi öwret'
+        },
+        'trace-dataflow': {
+          body: '[value] ni sistemaga giren ýerden saklanýan we görkezilen ýerine çenli izle. Her bir geçişi faýl we funksiýa bilen at.',
+          title: 'Märgesini izle'
+        },
+        'quiz-me': {
+          body: '[topic] barada beş kyn sorag bilen test et, soňra ýitirilenleri açıklad.',
+          title: 'Test et'
+        },
+        'reading-list': {
+          body: '[topic] üçin gysga okamak sanawy beriň: ilkinji başlyk çeşmeler, her biri üçin näme jogap berýär we näme bermäýändigini.',
+          title: 'Okamak sanawy düz'
+        },
+        'profile-hotpath': {
+          body: '[path or function] ni profil ediň we iň ýokary üç çykdajyny sanaw bilen at. Ölçüm takyklandygyna çenli hiç hili üýtgeşiklik etmeyin.',
+          title: 'Gowuk ýol profil ediň'
+        },
+        'reduce-tokens': {
+          body: '[prompt or request] token çykdajysyny ýaryna düşür, jogap üýtgeýän bölümleri ýitirmäň. Öňünden soňundan görkez.',
+          title: 'Token çykdajysyny azald'
+        },
+        'cache-plan': {
+          body: '[call] üçin keşi dizaýn et: açar, geçersizleşme, köneleşme risk we köne okamak mümkin bolmaýandygyny süýt eden test.',
+          title: 'Cache goş'
+        },
+        'query-tuning': {
+          body: '[query]-ni çaltlaşdyr we plany öňünden hem, soň hem görkez. Eger plan üýtgemeýän bolsa, şony aýt we togtap dur.',
+          title: 'Sorgyny sazla'
+        },
+        'bundle-size': {
+          body: '[bundle]-ni [size] çalt artdyran nämesi düşündir we ony hereket edişe üýtgetmezden aýyr. Ölçeg tapawudyny subut et.',
+          title: 'Bundle-i kiçeld'
+        },
+        'set-tone': {
+          body: 'Indiden bileräk [tone, e.g. blunt and short] stilinde jogap beri. Kody we commitleri iňlis dilinde sakla.',
+          title: 'Stili kesgitle'
+        },
+        'set-format': {
+          body: 'Jogaby önce netijä bilen beri, soňra iň köp üç goldaný setir. Giriş ýok, soňunda jem ýok.',
+          title: 'Jogap formatyny kesgitle'
+        },
+        'define-boundaries': {
+          body: 'Bu ýönekeý üçin şu düzgünleri ýatla: hemişe [do this], hiç haçan [do that]. Olary gaýtadan sormazdan ulan.',
+          title: 'Edil we edilmesi düzgünlerini kesgitle'
+        },
+        'remember-context': {
+          body: 'Muny ýokary durýan kontekst hökmünde sakla: [fact]. Ony geljekki seanslarda sormazdan ulan.',
+          title: 'Bu konteksti ýatla'
+        },
+        'explain-my-style': {
+          body: 'Soňky mesajlarymy oka we iş stilimi bäş nokatda beýan et, soňra onu laýyklykda näme üýtgetmeligimi aýt.',
+          title: 'Stilimi oka'
+        },
+        'release-checklist': {
+          body: '[version] üçin release barlag sanawyny ýaz: näme barlanyldy, näme iberilýär, näme yglan edilýär we rollbackiň şerti.',
+          title: 'Release barlag sanawy'
+        },
+        'migration-plan': {
+          body: '[change] üçin migrasiýa meýilnamasyny ýaz: ädimleriň tertibi, iki gezek howpsuz çalýan zatlar we her tapgyry barlamak usuly.',
+          title: 'Migrasiýa meýilnamasy'
+        },
+        'test-plan': {
+          body: '[feature] üçin test meýilnamasyny ýaz: möhüm bolan ýagdaýlar, her birine bir test we haýsy testi öň ýazardyň.',
+          title: 'Test meýilnamasy'
+        },
+        'risk-register': {
+          body: '[plan]-niň risklerini boluplyk, täsir we her biri üçin iň arzan öňki signal bilen sanap.',
+          title: 'Risk hasaby'
+        },
+        'rollback-plan': {
+          body: '[change] üçin rollback meýilnamasyny ýaz: yzyna dolanmak üçin takyk ädimler, haýsy maglumat goralmaly we rollbackiň işledigini nähili subut etmeli.',
+          title: 'Rollback meýilnamasy'
+        },
+        'debug-repro': {
+          body: '[bug]-iň iň kiçi reproduksiýasyny gurlap, onuň şeýle işleýändigini görkeziň. Reproduksiýa durnukly bolmasa, düzediş ýok.',
+          title: 'Reproduksiýa gurlap'
+        },
+        'read-stacktrace': {
+          body: 'Bu stek yzarlamyny okaň, bize degişli ilkinji kadrany aýdyň we şu pursatda kodanyň haýsy ýagdaýda bolandygyny aýdyň.',
+          title: 'Stek yzarlamyny okaň'
+        },
+        'flaky-test': {
+          body: '[test]-iň näme üçin durnuksyz bolýandygyny tapyň: bu wagt, umumy ýagdaý ýa-da gurşaw meselesi? Subutnamany habar beriň, soň sebäbini düzediň.',
+          title: 'Durnuksyz testi saklaň'
+        },
+        'env-diff': {
+          body: '[thing] işleýän gurşawy, onuň şeýle işleýän gurşawy bilen deňeşdiriň: wersiýalar, ýollar, gurşaw üýtgeşgenleri, rugsatlar.',
+          title: 'Gurşawlary deňeşdiriň'
+        },
+        'recover-state': {
+          body: 'Bu ýagdaý zaýlanan: [symptom]. Nämesi heniz bitewi bolanyny anyklaň, ätiýatlyk göterip, soň bir wagtda barlanyp bilinýän bir ädim bilen bejeriň.',
+          title: 'Zaýlanan ýagdaýy dikeltiň'
+        }
+      }
+    }
   },
   install: {
     authSignedIn: 'Brauzer arkaly girizmek tamamlandy.',

@@ -2249,7 +2249,297 @@ Tuu avanoa e faaaogā ai le tulaga masani o ${mode}.`,
     previewLabel: label => `Vaai muamua ${label}`,
     couldNotPreview: label => `E le mafai ona vaai muamua i le ${label}`,
     removeAttachment: label => `Aveese ${label}`,
-    url: 'URL…'
+    url: 'URL…',
+    promptLab: {
+      title: "Fale su'esu'e fa'atonuga",
+      description: "Su'e, va'ava'ai i autu, pe fa'asao au lava fa'atonuga.",
+      searchPlaceholder: "Su'e fa'atonuga",
+      saved: "Fa'atonuga fa'asaoina",
+      savedEmpty: "E leai ni fa'atonuga ua fa'asaoina",
+      topicsTitle: 'Autu',
+      showLess: "Fa'aali itiiti",
+      showMore: "Fa'aali atili",
+      filterAll: 'Uma',
+      filterCore: 'OpenAmer',
+      filterOwn: "A'u",
+      empty: "E leai se fa'atonuga e fetaui",
+      emptyHint: "Filifili se isi autu pe fa'amama le su'ega.",
+      newPrompt: "Fa'atonuga fou",
+      newPromptTitle: 'Ulutala',
+      newPromptBody: "Tusitusiga fa'atonuga ma [fa'ailoga nofoaga]",
+      savePrompt: "Fa'asao fa'atonuga",
+      cancelPrompt: "Fa'aleaogaina",
+      bookmark: "Fa'ailoga fa'atonuga",
+      unsavePrompt: "Aveese fa'ailoga",
+      removePrompt: "Tape fa'atonuga",
+      suggestedByCore: 'Fautuaina e OpenAmer',
+      createdByYou: 'Na e faia',
+      insertHint: "i luga o se fa'atonuga e fa'aofi ai i le mea e tusi ai",
+      topics: {
+        analyze: 'Iloilo',
+        ask: 'Fesili',
+        assist: 'Fesoasoani',
+        followUp: 'Tulitatao',
+        code: 'Kote',
+        create: 'Fausia',
+        edit: "Fa'atonutonu",
+        learn: "A'oa'o",
+        optimize: "Fa'alelei",
+        personalize: "Fa'apitoa",
+        prepare: 'Sauni',
+        troubleshoot: "Fofo fa'afitauli"
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: "Fa'atusatusa le su'esu'ega fesoasoani a AI ma le su'esu'ega a le tagata mo [purpose]: malosiaga, vaega lilo, ma po'o lefea auala e sili mo lefea tulaga.",
+          title: "Fa'atusatusa AI ma su'esu'ega a le tagata"
+        },
+        'compare-options': {
+          body: "Lisi le lelei ma le leaga o [Option A] ma [Option B] mo [project] i tulaga tutusa, ona fautuaina lea o le tasi ma le mafua'aga.",
+          title: 'Fua filifiliga A ma le B'
+        },
+        'compare-history': {
+          body: "Fa'atusatusa le fa'atinoga o [projects or approaches] i [time range] ma aumai ai lesona o lo'o aoga pea.",
+          title: "Fa'atusatusa fa'atinoga ua tuana'i"
+        },
+        'summarize-differences': {
+          body: 'Aotelega o eseesega autu i le va o [tool 1] ma [tool 2] mo [use case] i se laulau: gafatia, tau, taumafaiga, tulaga lamatia.',
+          title: 'Aotelega o eseesega o meafaigaluega'
+        },
+        'root-cause': {
+          body: "Su'esu'e [symptom] ma vavae'ese le mafua'aga autu mai le a'afiaga. Mo manatu ta'itasi, ta'u le siaki o le a fa'aseseina ai.",
+          title: "Vavae'ese le mafua'aga mai le fa'ailoga"
+        },
+        'measure-claim': {
+          body: "O la'u manatu o [claim]. Fa'amatala le fua sa'o o le a fa'amaonia pe fa'afitia ai, ona fai lea ma lipoti le numera.",
+          title: 'Suia se manatu i se fua'
+        },
+        'clarify-scope': {
+          body: "A'o le'i fa'atinoina [task], fesili mai ia te a'u i fesili e lima o latou tali e sili ona suia ai le mamanu.",
+          title: "Fa'amanino a'o le'i fausia"
+        },
+        'challenge-assumptions': {
+          body: "Fa'amatala so'o fa'apa'apa o loo faia e lenei fuafuaga e uiga i [area]. Fa'amanuina o ia e fa'ama'ina ma o ia e fa'apepopo.",
+          title: "Fa'aiga fa'apa'apa fufi"
+        },
+        'whats-missing': {
+          body: "O le a le mea e tetee iinei e ai ona fa'ama'ina [goal]? Fa'amanuina le ava i fa'ama'ina, su'ega, tusi, ma taiga e taua ai.",
+          title: 'O le a le mea e toe tetei'
+        },
+        'decision-record': {
+          body: "Tusi se rekoti fa'aiuga puipui mo [decision]: tulaga, filifiga na faia'ina, filifiga, oloa, ma le mea e fa'amai ai.",
+          title: "Tusi se rekoti fa'aiuga"
+        },
+        'second-opinion': {
+          body: "Tuu e se fa'amatala skeptiki o [plan or code]. O fea e fa'apepopo ai e tetee ai, ma o le a le puipui sili ona taugata e puipui ai?",
+          title: 'Mau se manatu lona lua'
+        },
+        'plan-my-day': {
+          body: "Fa'atonu le galuega tatala o lenei fa'atonu e tusa ma le a'afi, ma filifia le mea e toru e fa'atau ona faia i le aso nei, ma se mafua'aga mo ia.",
+          title: "Fa'atonu lau aso"
+        },
+        'summarize-thread': {
+          body: "Fa'ata'ina lenei talanoa: fa'aiuga na faia, fesili tatala, ma le mea e sosoo ai. Fa'amutu i lalo o le 150 se upu.",
+          title: "Fa'ata'ina lenei atu"
+        },
+        'draft-reply': {
+          body: "Tusi se tali atu i [message] i lau leo: puipui, moni, e leai se mea fa'afoligo. E fa'amanuina le mea e tasi e toe mana'omia e latou.",
+          title: 'Tusi se tali atu'
+        },
+        checklist: {
+          body: "Liliu [goal] i se lisi fa'atonu o fa'ama'ina, ma se faiga fa'ama'ina mo ia po'o itema, ia e leai se mea e fa'amanuina e fa'atutuina e aunoa ma fa'ama'ina.",
+          title: "Liliu lenei i se lisi fa'ama'ina"
+        },
+        'meeting-notes': {
+          body: "Liliu lenei fua'aga i galuega fa'atino e ia ai se tagata e nafa ma le lau e sosoo ai, ona fa'amanuina ai o ia e tetei e le'i fa'aiuga.",
+          title: "Fua'aga i galuega"
+        },
+        'resume-work': {
+          body: "Faitau le tulaga o lenei fa'atonu ma fa'amanuina mai ia aua o fea na matou taofia, o le a le fa'ama'ina, ma le lau e sosoo ai.",
+          title: "Toe fa'amina o fea na matou taofia"
+        },
+        'find-open-todos': {
+          body: "Su'e lenei fa'atonu mo TODO, FIXME, ma ala koodi e le'i fa'auma, ona fa'atonu ia e tusa ma le lamaga pe a e tetee ai.",
+          title: "Su'e oloa tatala"
+        },
+        'recap-session': {
+          body: "Fa'ata'ina se fa'amanatu o le sesibe talu ai i [topic]: o le a na suia i le diski, o le a na fa'ama'ina fa'apea, ma o le a e toe mana'omia fa'ama'ina.",
+          title: "Fa'ata'ina se fa'amanatu o le sesibe talu ai"
+        },
+        'catch-up-changes': {
+          body: "Fa'aiga mai ia o le a na suia i lenei repo talu i [date or commit], ma vaelu suiga o amoga mai suiga toe fa'atonuina ma fa'afomala.",
+          title: 'Faa i ga suʻiga'
+        },
+        'restore-context': {
+          body: 'Foafoi loʻoku mo [task] mai le repo ma na mana: o le a e faia, po o le a e suʻina, ma o fea e masi ona male.',
+          title: 'Foafoi loʻoku'
+        },
+        'code-review': {
+          body: 'Siaki le suʻiga o ia nei mo mole, edge cases e faʻaigoa, ma suʻiga e toʻa. Lipoti na maua i le mamafa, ma le faila ma laina.',
+          title: 'Siaki le code'
+        },
+        'implementation-plan': {
+          body: 'Tusi se fuafuaga puʻipui o le faʻatinana ae oʻo i le code: faila, faasopoga o suʻiga, lamaga, ma pe faapefea e faamaonia ia vaʻiga taitasi.',
+          title: 'Fuafuaga o le faʻatinana'
+        },
+        'explain-this': {
+          body: 'Faamatala pe faapefea ona galue lenei, ma faasina mai ia au i na faila taua: puni amata, vasa o faamatalaga, ma le vaega e le mārama ai.',
+          title: 'Faamatala lenei code'
+        },
+        'write-tests': {
+          body: 'Tusi na suʻiga o ia nei e toʻa, e aofia se tasi e faila ae oʻo i le taʻiga. Faʻaoga ia, ma faasina atu i le faʻatupu.',
+          title: 'Tusi na suʻiga e toʻa'
+        },
+        'find-bug': {
+          body: 'O le a le mafua o [symptom]. Faia se faʻatupu i le taimi, faamaonia pe mate i ia ma se fua, ma toe suʻi le code.',
+          title: 'O le bug'
+        },
+        'tighten-diff': {
+          body: 'Faaititi lenei suʻiga i le diff itiiti e foai ai le faʻafita. Lisi mea e te faʻaigoa ai ma le mafua.',
+          title: 'Faasa ia te diff iti'
+        },
+        'scaffold-feature': {
+          body: 'Scaffold [feature] mai i le mua i le muli: ata o faamatalaga, puni amata, suʻiga ma pepa. Faʻaigoa ia faila uma e te faia.',
+          title: 'Scaffold se feature'
+        },
+        'write-readme': {
+          body: 'Tusi se README mo lenei poloketi: o le a e faia, pe faapefea ona faʻaogaina, pe faapefea e faamaonia, ma na faʻamatau e iai.',
+          title: 'Tusi le README'
+        },
+        'api-endpoint': {
+          body: 'Faʻaau se endpoint mo [resource]: ala, siʻiliga, tulaga o mea sesē, ma se suʻiga mo ia tulaga. Mulimuli i na ata e iai.',
+          title: 'Faʻaau se endpoint'
+        },
+        'ui-component': {
+          body: 'Faia [component] ma na mea e iai: tulaga o le loading, tuʻi, mea sesē, ma ato, ma le keyboard.',
+          title: 'Faia se UI component'
+        },
+        'sample-data': {
+          body: 'Foafoi faamatalaga faʻataʻitaʻiga moni mo [entity]: 20 laina e faasina atu i na edge cases e manaʻia e ono taufi ai le UI.',
+          title: 'Foafoi faamatalaga faʻataʻitaʻiga'
+        },
+        'rename-across': {
+          body: "Toe faaigoa [old name] i [new name] i soo se mea e faaaogaina ai, e aofia ai suega, pepa ma fetuutuunaiga. Faaali le lisi ae le'i suia.",
+          title: 'Toe faaigoa i le codebase atoa'
+        },
+        'extract-function': {
+          body: "Aveese [block] i se galuega ua faaigoa ma se suega. Tausia le amio tutusa ma tau mai pe aisea e sa'o ai le igoa.",
+          title: 'Aveese se galuega'
+        },
+        'migrate-api': {
+          body: 'Faasolo [call site] i [new API]. Lisi uma eseesega o amio ma ufiufi taitasi i se suega.',
+          title: 'Faasolo i le API fou'
+        },
+        'update-deps': {
+          body: 'Faafou [dependency] i le lomiga fou e fetaui, fai siaki, ma lipoti mai mea na malepe ma le diff na faaleleia ai.',
+          title: 'Faafou mea faalagolago'
+        },
+        'format-pass': {
+          body: 'Fai le formatter i [path] o se commit ese ina ia mafai ona faitau le isi suiga moni. Faaali o le diff ua na o le formatting.',
+          title: "Na'o le formatter"
+        },
+        'tour-codebase': {
+          body: "Tuu mai se taamilosaga faitau i lenei codebase: lima faila e faamatala ai le tele, i le faasologa sa'o, ma se fuaiupu tasi mo faila taitasi.",
+          title: 'Taamilo i le codebase'
+        },
+        'teach-concept': {
+          body: "Aoa'i mai [concept] amata mai mea ua ou iloa e uiga i [related thing], ma se faataitaiga faatino e tasi ma se mailei e tasi.",
+          title: "Aoa'i mai le manatu"
+        },
+        'trace-dataflow': {
+          body: "Su'e [value] mai le mea e ulu ai i le faiga e oo i le mea e teu ai ma faaali ai. Faaigoa laa taitasi i le faila ma le galuega.",
+          title: "Su'e le tafe o faamatalaga"
+        },
+        'quiz-me': {
+          body: "Fesili mai ia te a'u i [topic] i fesili e lima e faafaigata, ona faamatala ai lea o mea ou te misia.",
+          title: 'Fesili mai'
+        },
+        'reading-list': {
+          body: 'Tuu mai se lisi faitau puupuu i [topic]: muamua punaoa autu, mo taitasi mea e taliina ma mea e le taliina.',
+          title: 'Saunia se lisi faitau'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] ma faaigoa tau e tolu pito i luga ma numera. Aua e te suia se mea seia toe fai le fua.',
+          title: 'Profile le ala vevela'
+        },
+        'reduce-tokens': {
+          body: 'Faaitiitia le tau o token o [prompt or request] i le afa e aunoa ma le leiloa o vaega e suia ai le tali. Faaali le muamua ma le mulimuli.',
+          title: 'Faaitiitia le tau o token'
+        },
+        'cache-plan': {
+          body: 'Mamanu le cache mo [call]: ki, faaleaogaina, lamatiaga o le tuai ma le suega e faamaonia ai e le mafai ona tupu se faitauga tuai.',
+          title: 'Faa se cache'
+        },
+        'query-tuning': {
+          body: 'Faa [query] e vave ai, ma faaia le plan i mua ma muli. Afai e le suia le plan, fia mai ma taofi.',
+          title: 'Sautune le query'
+        },
+        'bundle-size': {
+          body: "Faamatala mea na tupu ai [bundle] e [size], ma avea ae suia le amioiga. Faa'oti le esesega o le tele.",
+          title: "Faa'ititi le bundle"
+        },
+        'set-tone': {
+          body: 'Mai iai ona mai i [tone, e.g. blunt and short]. Faaauau le code ma le commits i le Peretania.',
+          title: "Fa'atonu le tone"
+        },
+        'set-format': {
+          body: "Tali ma le taasiga muamua, ona e tolu lava e lagā e fa'ama'ōlōina ai. Aua le mua'apa'apa, aua le aoteara i le mutiuga.",
+          title: "Fa'atonu le ata o le tali"
+        },
+        'define-boundaries': {
+          body: "Manatu ia rula nei mo lēnei fa'akātoga: faapea [do this], aua lava [do that]. Fa'apena ia e aunoa ai toe fesili.",
+          title: "Fa'atau le mea e fai ma le mea e aua fai"
+        },
+        'remember-context': {
+          body: "Teu i le anoanoa mautū: [fact]. Fa'aaoga i sesega i lumu ae aunoa ai fesili.",
+          title: 'Manatu lēnei anoanoa'
+        },
+        'explain-my-style': {
+          body: "Read au fe'otuli muli, ma fa'amatala la'u aiga o galue i lima e lima, ona ia mai ia au mea e suia e fetaui ai.",
+          title: "Read la'u aiga"
+        },
+        'release-checklist': {
+          body: "Tusi le lisi o fa'amafana o [version]: o mea ua fa'ama'ōlōina, o mea e fa'asoa, o mea e fa' announces, ma le fa' trigger o le rollback.",
+          title: "Lisi o fa'amafana"
+        },
+        'migration-plan': {
+          body: "Tusi le plan o le migration mo [change]: o le fa'atonutonu o iai, o mea e fa'afua fa'afua lelei, ma pe fa'a'ina e fa'ama'ōlōina ia vaega taitasi.",
+          title: 'Plan o le migration'
+        },
+        'test-plan': {
+          body: "Tusi le plan o le su'ega mo [feature]: o fa'ata'aga e taua, ia su'e taitasi, ma o ia e tusi muamua.",
+          title: "Plan o le su'ega"
+        },
+        'risk-register': {
+          body: "Lisi o fa'apopolega o [plan] ma le mālōlō, o a'afi, ma le fa'ailoga sili e ta'ofa fa'asea mo ia.",
+          title: "Lisi o fa'apopolega"
+        },
+        'rollback-plan': {
+          body: "Tusi le plan o le rollback mo [change]: ia sa'o e toe ai, o fa'ama'ōlōina e fa'atau ona fa'atauina, ma pe fa'a'ina e fa'ama'ōlōina ua sosoa le rollback.",
+          title: 'Plan o le rollback'
+        },
+        'debug-repro': {
+          body: "Fausia le fa'ata'ita'iga aupito la'ititi o [bug] ma fa'aali o lo'o toilalo. Aua le fa'aleleia a'o le'i mautu le fa'ata'ita'iga.",
+          title: "Fausia se fa'ata'ita'iga"
+        },
+        'read-stacktrace': {
+          body: "Faitau le fa'asologa o le fa'aputuga lea, ta'u le fa'avaa muamua e a tatou, ma ta'u le tulaga o le code i lena taimi.",
+          title: "Faitau le fa'asologa o le fa'aputuga"
+        },
+        'flaky-test': {
+          body: "Su'e pe aisea ua le mautu ai [test]: o le taimi, tulaga fefa'asoaa'i po'o le si'osi'omaga? Lipoti mai fa'amaoniga, ona fa'aleleia lea o le mafua'aga.",
+          title: "Fa'afilemu se su'ega le mautu"
+        },
+        'env-diff': {
+          body: "Fa'atusatusa le si'osi'omaga o lo'o galue ai [thing] ma le mea o lo'o toilalo ai: lomiga, ala, suiga o le si'osi'omaga, fa'atagaga.",
+          title: "Fa'atusatusa si'osi'omaga"
+        },
+        'recover-state': {
+          body: "Ua malepe lenei tulaga: [symptom]. Su'e po'o le a le mea o lo'o lelei pea, teu fa'asao, ona toe fa'aleleia lea i lea la'asaga e mafai ona fa'amaonia.",
+          title: "Toe fa'aleleia se tulaga malepe"
+        }
+      }
+    }
   },
   statusStack: {
     agents: "Fa'atonuina",

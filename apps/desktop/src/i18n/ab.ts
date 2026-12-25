@@ -679,7 +679,7 @@ export const ab = defineLocale({
       authTitle: 'Аԥс афак',
       authSignedInPassword: 'Аԥсшәа акъан амамза иқәабы. Кӏанӏа дызгалаза; сессиа анапхьакӏа ыԥтәа.',
       authSignedInOauth: 'Аԥсшәа OAuth иқәабы. Кӏанӏа дызгалаза; сессиа анапхьакӏа ыԥтәа.',
-      authNeedsPassword: 'Аԥсшәа акъан амамза иқәабы. Аԥс афак, абыр дэ桌面 апп-и ажәыла афак кӏа.',
+      authNeedsPassword: 'This gateway uses a username and password. Sign in to authorize this desktop app.',
       tokenTitle: 'Сессиа токен',
       tokenDesc: 'REST ана WebSocket анапхьашәа аиҳьабы ахъап сессиа токен. Ҭыԥ токен кӏа зыҭ иткӏа.',
       savedToken: 'Ҭыԥ',
@@ -867,7 +867,7 @@ export const ab = defineLocale({
       moaDesc:
         'Настройте именованные пресеты, которые отображаются как модели в провайдере Mixture of Agents. Агрегатор — это действующая модель: он выполняет каждый шаг цикла инструментов, и большая часть стоимости запуска выставляется его провайдеру.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} аҧхыҵратә ус${count === 1 ? '' : 's'} (${names}) аҳа ${provider} аҿы аусуеит, иухатә модель иҟам.`,
       otherProviders: 'другие провайдеры',
       setDefault: 'Сделать по умолчанию',
       addPreset: 'Добавить пресет',
@@ -2006,8 +2006,8 @@ export const ab = defineLocale({
     deliveryLabels: {
       local: 'Ауаҩы маҭ',
       telegram: 'Telegram',
-      discord: 'Дискорд',
-      slack: 'Слак',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'Электрон почта'
     },
     count: count => `${count} ${count === 1 ? 'job' : 'jobs'}`,
@@ -2319,6 +2319,296 @@ export const ab = defineLocale({
         label: 'Ари аҳәа',
         description: 'Иалху акод иарбоу аԥҟара шәаҳәа, нас ахаҭалатәи фаилқәа рзы аинк шәҭ.',
         text: 'Шәаҳәа ари иарбоу аԥҟара, нас ахаҭалатәи фаилқәа шәзыԥхьаӡа.'
+      }
+    },
+    promptLab: {
+      title: 'Лаборатория промптов',
+      description: 'Аԥсуа, иԥхьаӆ по темам, илхь ишъхьуэ ӏыцӏафэ промптхэр.',
+      searchPlaceholder: 'Промптхэр аԥсы',
+      saved: 'Ӕшъхьуэ промптхэр',
+      savedEmpty: 'Аҵакә Ӕшъхьуэ промптхэр мари щара',
+      topicsTitle: 'Темахэр',
+      showLess: 'Иуитэ цӕа',
+      showMore: 'Иуитэ зикӕ',
+      filterAll: 'Апхуа',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Си',
+      empty: 'Промптхэр мари зимызгәеи',
+      emptyHint: 'Аԥсы икӕ тема илхь аԥсуа ӄәыгъуеит.',
+      newPrompt: 'Промпт ижь',
+      newPromptTitle: 'Таза',
+      newPromptBody: 'Промпт текст [хэыгъэхэр] аԥшъа',
+      savePrompt: 'Промпт Ӕшъхь',
+      cancelPrompt: 'Аԥшъа',
+      bookmark: 'Промпт хэыгъэ ӄыгъэ',
+      unsavePrompt: 'Хэыгъэ ыргъэ',
+      removePrompt: 'Промпт ыргъэ',
+      suggestedByCore: 'OpenAmer аԥсуа',
+      createdByYou: 'Шъо ажьы',
+      insertHint: 'промпт аԥсыр композитор икӕ иуитэ',
+      topics: {
+        analyze: 'Анализ ӄыгъэ',
+        ask: 'Джәаара',
+        assist: 'Джәаартәи',
+        followUp: 'Ацәажәара',
+        code: 'Код',
+        create: 'Аҟыртә',
+        edit: 'Аҳәыцәара',
+        learn: 'Аҵара',
+        optimize: 'Аоптимизация',
+        personalize: 'Аперсонализация',
+        prepare: 'Амыҳәыцәара',
+        troubleshoot: 'Аҵара'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'АИ-аҵара аиааира аиааира аиааира [амшәара] аиааира: аиҭахуа, аҵара, аиааира аиааира аиааира.',
+          title: 'АИ аиааира аиааира'
+        },
+        'compare-options': {
+          body: '[Аопция А] аиааира [Аопция Б] аиааира [апроект] аиааира, аиааира аиааира, аиааира аиааира.',
+          title: 'Аопция А аиааира Б аиааира'
+        },
+        'compare-history': {
+          body: '[Апроектқәа] аиааира [аамҭа] аиааира аиааира аиааира.',
+          title: 'Аиааира аиааира'
+        },
+        'summarize-differences': {
+          body: '[Аинструмент 1] аиааира [Аинструмент 2] аиааира [аиааира] аиааира: аиааира, аҵара, аиааира, ариск.',
+          title: 'Аинструментқәа аиааира'
+        },
+        'root-cause': {
+          body: '[Асимптом] аиааира аиааира аиааира. Аиааира аиааира аиааира.',
+          title: 'Аиааира асимптом аиааира'
+        },
+        'measure-claim': {
+          body: 'Сара аиааира [аиааира]. Аиааира аиааира аиааира, аиааира аиааира.',
+          title: 'Аиааира аиааира аиааира'
+        },
+        'clarify-scope': {
+          body: '[Азада] аиааира, сара аиааира аиааира аиааира.',
+          title: 'Аиааира аиааира'
+        },
+        'challenge-assumptions': {
+          body: 'Список всех предположений плана о [area]. Отметьте подтверждённые и догадки.',
+          title: 'Аԥсуа ахьыԥс хазаара'
+        },
+        'whats-missing': {
+          body: 'ШъхьэкIо дыдзэрысфыкIа [goal] зыфэгъэтэу щыкIынцIа? Ахьыԥс зыбжьара зыщыгъуа, тестхэр, документациа, аусэбжьы хэмэ зыбжьар зыхэо.',
+          title: 'ШъхьэкIо дыдзэрысфыкIа зыщыгъуа?'
+        },
+        'decision-record': {
+          body: '[decision] зыфэгъэтэу къыдокIа: жысакъ, зыбжьар зыхэмыхэр, къыдокI, қэзаара, зыфэщIа зыдэбгъэ зыпкъыдокI.',
+          title: 'КъыдокI зыфэщIа зыхэо'
+        },
+        'second-opinion': {
+          body: '[plan or code] зыфэщIа скептик зыпкъыдокIуа. Ауеит зыхэбгъэ зыпкъыдокI, зыбжьар зыдэбгъэ зыпкъыдокI?',
+          title: 'Зыбжьар зыпкъыдокI'
+        },
+        'plan-my-day': {
+          body: 'Апроект ашъхьэ дыдзэрысфыкIа зыбжьар зыхэмыхэр зэрыфэдэу зыпкъыдокIуа, еиу аибашьра зыфэщIа зыщызгъэтэу зыпкъыдокI, зыфэщIа зыщызгъуа.',
+          title: 'МыкIэ зыфэщIа зыплан'
+        },
+        'summarize-thread': {
+          body: 'Абесхаба зыфэщIа зыщызгъэтэу: къыдокIхэр зыфэгъэтэу, зыбжьар зыхэмыхэр, зыфэщIа зыщызгъуа. 150 зыпэщIэм ашъхьэ дыдзэрысфыкIа.',
+          title: 'Атред зыфэщIа зыщызгъэтэу'
+        },
+        'draft-reply': {
+          body: '[message] зыфэщIа жыуап зыдокIа, мыкIэ зыхэмэу: ашъхьэ, зыфэдэу, зыбжьар зыщыгъуа. Ахьыԥс зыфэщIа зыщызгъуа аибашьра зыфэщIа зыпкъыдокI.',
+          title: 'Ответ черновик'
+        },
+        checklist: {
+          body: 'Преобразуй [goal] в чеклист с проверкой каждого пункта, чтобы ничего не отмечалось без доказательств.',
+          title: 'Преобразуй это в чеклист'
+        },
+        'meeting-notes': {
+          body: 'Преобразуй заметки в действия с ответственным и следующим шагом, затем перечисли нерешённые пункты.',
+          title: 'Заметки в действия'
+        },
+        'resume-work': {
+          body: 'Прочитай текущее состояние проекта и сообщи, где остановились, что проверено и следующий шаг.',
+          title: 'Продолжи с места остановки'
+        },
+        'find-open-todos': {
+          body: 'Найди TODO, FIXME и незавершённые пути кода, затем ранжируй по риску при оставлении.',
+          title: 'Найди открытые вопросы'
+        },
+        'recap-session': {
+          body: 'Подведи итоги последней сессии по [topic]: что изменилось, что заявлено и что требует доказательств.',
+          title: 'Итоги последней сессии'
+        },
+        'catch-up-changes': {
+          body: 'Покажи изменения в репозитории с [date or commit] и раздели поведенческие изменения от рефакторинга и форматирования.',
+          title: 'Иизхыцәажәра заартәи'
+        },
+        'restore-context': {
+          body: 'Иарааҵа [task] аиааира азы репозитоиан аҧыла аҩыцәартәи: иарбан иуааиҵоит, иарбан иахьыцәажәоит, иарбан иахьыцәажәоит.',
+          title: 'Иарааҵа сара аконтекст'
+        },
+        'code-review': {
+          body: 'Иахьыцәажәа иахьыцәажәоит регрессион азы, аҧыла аҩыцәартәи азы, иахьыцәажәоит азы. Иахьыцәажәа иахьыцәажәоит афайл иахьыцәажәоит азы.',
+          title: 'Код ревью'
+        },
+        'implementation-plan': {
+          body: 'Иахьыцәажәа иахьыцәажәоит аплан: афайлқәа, иахьыцәажәоит азы, арискқәа, иахьыцәажәоит азы.',
+          title: 'Иахьыцәажәоит аплан'
+        },
+        'explain-this': {
+          body: 'Иахьыцәажәа иахьыцәажәоит иахьыцәажәоит: аиааира, аданны аиааира, иахьыцәажәоит азы.',
+          title: 'Иахьыцәажәоит акод'
+        },
+        'write-tests': {
+          body: 'Иахьыцәажәа иахьыцәажәоит атестқәа, иахьыцәажәоит азы. Иахьыцәажәа иахьыцәажәоит азы.',
+          title: 'Иахьыцәажәоит атестқәа'
+        },
+        'find-bug': {
+          body: 'Иахьыцәажәа иахьыцәажәоит [symptom] азы. Иахьыцәажәоит агипотеза, иахьыцәажәоит азы, иахьыцәажәоит акод.',
+          title: 'Иахьыцәажәоит абаг'
+        },
+        'tighten-diff': {
+          body: 'Иахьыцәажәоит адифф азы. Иахьыцәажәоит иахьыцәажәоит азы.',
+          title: 'Иахьыцәажәоит адифф азы'
+        },
+        'scaffold-feature': {
+          body: 'Иахьыцәажәоит [feature] азы: аданны амодель, аиааира, атестқәа, адокументаци. Иахьыцәажәоит афайлқәа.',
+          title: 'Иахьыцәажәоит афича'
+        },
+        'write-readme': {
+          body: 'Иахьыцәажәоит README азы: иарбан иуааиҵоит, иарбан иахьыцәажәоит, иарбан иахьыцәажәоит, иахьыцәажәоит азы.',
+          title: 'Иахьыцәажәоит README'
+        },
+        'api-endpoint': {
+          body: 'Иахьыцәажәоит аэндпоинт [resource] азы: амаршрут, авалидаци, аошибкақәа, атестқәа. Иахьыцәажәоит апаттернқәа.',
+          title: 'Иахьыцәажәоит аэндпоинт'
+        },
+        'ui-component': {
+          body: 'Иахьыцәажәоит [component] азы: астатқәа, аклавиатура азы.',
+          title: 'Иахьыцәажәоит UI компонент'
+        },
+        'sample-data': {
+          body: 'Иахьыцәажәоит аданны аданны [entity] азы: 20 ариг азы.',
+          title: 'Иахьыцәажәоит аданны аданны'
+        },
+        'rename-across': {
+          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
+          title: 'Rename across the codebase'
+        },
+        'extract-function': {
+          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
+          title: 'Extract a function'
+        },
+        'migrate-api': {
+          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
+          title: 'Migrate to the new API'
+        },
+        'update-deps': {
+          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
+          title: 'Update dependencies'
+        },
+        'format-pass': {
+          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
+          title: 'Formatter-only pass'
+        },
+        'tour-codebase': {
+          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
+          title: 'Tour the codebase'
+        },
+        'teach-concept': {
+          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
+          title: 'Teach me the concept'
+        },
+        'trace-dataflow': {
+          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
+          title: 'Trace the data flow'
+        },
+        'quiz-me': {
+          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
+          title: 'Quiz me'
+        },
+        'reading-list': {
+          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
+          title: 'Curate a reading list'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
+          title: 'Profile the hot path'
+        },
+        'reduce-tokens': {
+          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
+          title: 'Reduce token cost'
+        },
+        'cache-plan': {
+          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
+          title: 'Кэш-ды қосу'
+        },
+        'query-tuning': {
+          body: ' [query]-ды тезирәк етіп, жоспарды алдын-ала и кейін көрсет. Жоспар өзгермәсә, айтыңыз и тоқтатыңыз.',
+          title: 'Сұрауды баптау'
+        },
+        'bundle-size': {
+          body: ' [bundle]-ды [size] өсірген нәрсені түсіндіріп, мінез-құлықты өзгертпей өшір. Өлшем айырмашылығын дәлелде.',
+          title: 'Бандлды кішірейтіңіз'
+        },
+        'set-tone': {
+          body: 'Бұдан бастап [tone, мысалы, тікелей и қысқа] тілінде жауап бер. Код и коммиттерді ағылшынша сақта.',
+          title: 'Тоны орнатыңыз'
+        },
+        'set-format': {
+          body: 'Алдымен нәтиже, содан кейін максимум үш қолдау жолы. Алдын-ала кіріспе, соңында қорытынды жоқ.',
+          title: 'Жауап форматын орнатыңыз'
+        },
+        'define-boundaries': {
+          body: 'Бұл ережелерді осы жоба үшін есте сақтаңыз: әрқашан [do this], ешқашан [do that] жасамаңыз. Қайта сұрамаңыз.',
+          title: 'Do и do not анықтаңыз'
+        },
+        'remember-context': {
+          body: 'Бұлты тұрақты контекст ретінде сақтаңыз: [fact]. Болашақ сессияларда сұрамаусыз пайдаланыңыз.',
+          title: 'Бұл контекстті есте сақтаңыз'
+        },
+        'explain-my-style': {
+          body: 'Менің соңғы хабарламамды оқып, жұмыс стилімді бес пунктте сипаттап, содан кейін оған сәйкес өзгерту керек нәрсені айтыңыз.',
+          title: 'Менің стилімді оқыңыз'
+        },
+        'release-checklist': {
+          body: ' [version] үшін релиз чеклистін жазыңыз: не тексерілген, не жеткізілген, не жарияланған, и қайтару триггері.',
+          title: 'Релиз чеклисті'
+        },
+        'migration-plan': {
+          body: ' [change] үшін миграция жоспарын жазыңыз: қадамдар тәртібі, қайсысы екі рет қауіпсіз орындалады, и әр кезеңді қалай тексеру керек.',
+          title: 'Миграция жоспары'
+        },
+        'test-plan': {
+          body: ' [feature] үшін тест жоспарын жазыңыз: ең маңызды жағдайлар, әрқайсысына бір тест, и қайсысын бірінші жазар едіңіз.',
+          title: 'Тест жоспары'
+        },
+        'risk-register': {
+          body: ' [plan] тәуекелдерін ықтималдық, әсер и ең арзан ерте сигналмен тізімдеңіз.',
+          title: 'Тәуекел тіркеуі'
+        },
+        'rollback-plan': {
+          body: ' [change] үшін қайтару жоспарын жазыңыз: нақты қадамдар, қандай деректер сақталуы керек, и қайтару қалай жұмыс істегенін дәлелде.',
+          title: 'Қайтару жоспары'
+        },
+        'debug-repro': {
+          body: 'Build the smallest reproduction of [bug] and show it failing. No fix before the repro is reliable.',
+          title: 'Build a reproduction'
+        },
+        'read-stacktrace': {
+          body: 'Read this stack trace, name the first frame that belongs to us, and say what state the code was in at that point.',
+          title: 'Read the stack trace'
+        },
+        'flaky-test': {
+          body: 'Find out why [test] is flaky: is it timing, shared state or the environment? Report the evidence, then fix the cause.',
+          title: 'Tame a flaky test'
+        },
+        'env-diff': {
+          body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
+          title: 'Compare environments'
+        },
+        'recover-state': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Recover a broken state'
+        }
       }
     }
   },

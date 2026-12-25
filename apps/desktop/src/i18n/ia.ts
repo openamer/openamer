@@ -2481,6 +2481,296 @@ Lassa vacu pro conservar le default de ${mode}.`,
         description: 'Describe como le codigo selectate functiona e referi a le archivos principal.',
         text: 'Per favore explica como isto functiona e monstra me le archivos principal.'
       }
+    },
+    promptLab: {
+      title: 'Laboratorio de instructiones',
+      description: 'Cerca, explora per topico, o salveguarda tu proprie instructiones.',
+      searchPlaceholder: 'Cercar instructiones',
+      saved: 'Instructiones salveguardate',
+      savedEmpty: 'Necun instructiones salveguardate ancora',
+      topicsTitle: 'Topicos',
+      showLess: 'Monstrar minus',
+      showMore: 'Monstrar plus',
+      filterAll: 'Totes',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Mie',
+      empty: 'Necun instruction corresponde',
+      emptyHint: 'Selige un altere topico o vacua le recerca.',
+      newPrompt: 'Nove instruction',
+      newPromptTitle: 'Titulo',
+      newPromptBody: 'Texto del instruction con [marcatores de position]',
+      savePrompt: 'Salveguardar instruction',
+      cancelPrompt: 'Cancellar',
+      bookmark: 'Marcar instruction',
+      unsavePrompt: 'Remover marca',
+      removePrompt: 'Deler instruction',
+      suggestedByCore: 'Suggestite per OpenAmer',
+      createdByYou: 'Create per te',
+      insertHint: 'Sur un instruction, lo insere in le compositor',
+      topics: {
+        analyze: 'Analisar',
+        ask: 'Demandar',
+        assist: 'Assister',
+        followUp: 'Sequimento',
+        code: 'Codigo',
+        create: 'Crear',
+        edit: 'Editar',
+        learn: 'Apprender',
+        optimize: 'Optimizar',
+        personalize: 'Personalizar',
+        prepare: 'Preparar',
+        troubleshoot: 'Solutionar'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Comparar analysa assistite per AI con analysa manual pro [purpose]: fortitudes, punctos cecos, e qual methodo vence pro qual caso.',
+          title: 'Comparar AI con analysa manual'
+        },
+        'compare-options': {
+          body: 'Listar pros e contras de [Option A] e [Option B] pro [project] contra le mesmo criterios, postea recomendar uno con le ration.',
+          title: 'Ponderar optiones A e B'
+        },
+        'compare-history': {
+          body: 'Comparar como [projects or approaches] performava super [time range] e extraher le lectiones que ancora applica.',
+          title: 'Comparar performantia passate'
+        },
+        'summarize-differences': {
+          body: 'Summarisar le differentias clave inter [tool 1] e [tool 2] pro [use case] in un tabulla: capacitate, costo, efforto, risco.',
+          title: 'Summarisar differentias de instrumento'
+        },
+        'root-cause': {
+          body: 'Analyser [symptom] e separar causa radical de effecto lateral. Pro cada hypothesi nominar le verification que lo falsificava.',
+          title: 'Separar causa de symptoma'
+        },
+        'measure-claim': {
+          body: 'Me claim es [claim]. Definir le mensuration exacte que lo probrava o disprobrava, postea executar lo e reportar le numero.',
+          title: 'Converter un claim in un mensuration'
+        },
+        'clarify-scope': {
+          body: 'Ante que tu implementar [task], demandar a me le cinque questiones whose responsas alterava le design le plus.',
+          title: 'Clarificar ante construir'
+        },
+        'challenge-assumptions': {
+          body: 'Lista tote le assumptiones que iste plano face re [area]. Marca le que es verificate e le que es supposite.',
+          title: 'Expose le assumptiones occultate.'
+        },
+        'whats-missing': {
+          body: 'Que manca hic pro appellar [goal] complet? Nomina lacunas in evidenti, testes, documentos e tractamento de errores separate.',
+          title: 'Que ancora manca.'
+        },
+        'decision-record': {
+          body: 'Scrive un registro de decision breve pro [decision]: contexto, optiones considerate, electio, consequentes, e que revertir lo.',
+          title: 'Scrive un registro de decision.'
+        },
+        'second-opinion': {
+          body: 'Agite como un recensore sceptico de [plan or code]. Ubi tu suppone que illo falle prime, e qual es le protectio le plus economiose contra illo?',
+          title: 'Obtene un secunde opinion.'
+        },
+        'plan-my-day': {
+          body: 'Ordina le labor aperte in iste projecto per impacto e selige le tres cosas que io debe facer hodie, con le ration pro cata.',
+          title: 'Planifica mi die.'
+        },
+        'summarize-thread': {
+          body: 'Resume iste conversation: decisiones facite, questiones aperte, e que succede sequente. Mantene lo sub 150 parolas.',
+          title: 'Resume iste filo.'
+        },
+        'draft-reply': {
+          body: 'Redige un responsa a [message] in mi voce: breve, factual, sin relleno. Nomina le un cosa que io ancora necessita de illes.',
+          title: 'Redige un responsa.'
+        },
+        checklist: {
+          body: 'Transforma [goal] in un lista de verifications ordinate con un passo de verification pro cata elemento, assi nulle pote esser marcate complet sin evidenti.',
+          title: 'Transforma isto in un lista de verifications.'
+        },
+        'meeting-notes': {
+          body: 'Transforma iste notas in items de action con proprietario e proxime passo, e postea lista le que ancora es indecide.',
+          title: 'Notas in actiones.'
+        },
+        'resume-work': {
+          body: 'Legite le stato currente de iste projecto e dice me exacte ubi nos arrestava, que es verificate, e le unico proxime passo.',
+          title: 'Resume ubi nos arrestava.'
+        },
+        'find-open-todos': {
+          body: 'Cerca in iste projecto pro TODO, FIXME e vias de codice semi-finit, e postea ordina illos per risco si lassate sol.',
+          title: 'Trova fines aperte.'
+        },
+        'recap-session': {
+          body: 'Resume le ultime session super [topic]: que cambie in disco, que era solmente claimate, e que ancora necessita prova.',
+          title: 'Resume le ultime session.'
+        },
+        'catch-up-changes': {
+          body: 'Monstra me que cambie in iste repo ex [date or commit] e separa le cambiamentos de comportamento de refactorizationes e formatationes.',
+          title: 'Actualisa te sur le cambiamentos'
+        },
+        'restore-context': {
+          body: 'Reconstrui mi contexto pro [task] a partir del repositorio e del notas: que illo face, como illo es testate, e ubi illo usualmente se rumpe.',
+          title: 'Restaura mi contexto'
+        },
+        'code-review': {
+          body: 'Revisa le cambiamento currente pro regressions, casos limite perdite e tests mancante. Reporta le resultatos per severitate, con le file e le linea.',
+          title: 'Revision de codice'
+        },
+        'implementation-plan': {
+          body: 'Scribe un breve plano de implementation ante de toccar le codice: files, ordine del cambiamentos, riscos, e como cata passo es verificate.',
+          title: 'Plano de implementation'
+        },
+        'explain-this': {
+          body: 'Explica como isto functiona e indica me le files clave: puncto de entrata, fluxo de datos, e le parte non evidente.',
+          title: 'Explica iste codice'
+        },
+        'write-tests': {
+          body: 'Scribe le tests que falta a iste cambiamento, includente un que falli ante le correction. Executa los e monstra le resultato.',
+          title: 'Scribe le tests mancante'
+        },
+        'find-bug': {
+          body: 'Trova porque [symptom] occurre. Forma un hypothese a un vice, proba lo o refuta lo con un mesura, e solmente alora cambia le codice.',
+          title: 'Trova le error'
+        },
+        'tighten-diff': {
+          body: 'Reduce iste cambiamento al differentia le plus parve que resolve le problema. Lista lo que tu omitterea e proque.',
+          title: 'Mantene le differentia parve'
+        },
+        'scaffold-feature': {
+          body: 'Structura [feature] de principio a fin: modello de datos, puncto de entrata, tests e documentation. Nomina cata file que tu crea.',
+          title: 'Structura un function'
+        },
+        'write-readme': {
+          body: 'Scribe un README pro iste projecto: que illo face, como executar lo, como verificar que illo functiona, e le limites cognoscite.',
+          title: 'Scribe le README'
+        },
+        'api-endpoint': {
+          body: 'Adde un puncto de accesso pro [resource]: ruta, validation, casos de error e un test per caso. Seque le patronos existente.',
+          title: 'Adde un puncto de accesso'
+        },
+        'ui-component': {
+          body: 'Construe [component] con le primitivas existente: estados pro carga, vacue, error e plen, plus accesso per claviero.',
+          title: 'Construe un componente de UI'
+        },
+        'sample-data': {
+          body: 'Genera datos de exemplo realistic pro [entity]: 20 lineas que expone le casos limite que le UI debe supportar.',
+          title: 'Genera datos de exemplo'
+        },
+        'rename-across': {
+          body: 'Renommer [old name] a [new name] ubique ubi illo es usate, includite tests, documentation e configuration. Monstrar le lista ante de editar.',
+          title: 'Renommer in tote le codebase'
+        },
+        'extract-function': {
+          body: 'Extraher [block] in un function nominate con un test. Mantener le comportamento identic e dicer proque le nomine es juste.',
+          title: 'Extraher un function'
+        },
+        'migrate-api': {
+          body: 'Migrar [call site] a [new API]. Listar tote le differentias de comportamento e coperir cata un con un test.',
+          title: 'Migrar al nove API'
+        },
+        'update-deps': {
+          body: 'Actualisar [dependency] al version plus nove compatibile, executar le comprobationes, e reportar lo que se rupeva con le diff que lo reparava.',
+          title: 'Actualisar le dependencias'
+        },
+        'format-pass': {
+          body: 'Executar le formatador super [path] como un commit separate pro que le proxime cambio real es legibile. Provar que le diff es solmente de formatation.',
+          title: 'Solmente formatation'
+        },
+        'tour-codebase': {
+          body: 'Donar me un tour de lectura de iste codebase: le cinque files que lo explica le plus, in le juste ordine, con un sentence cata un.',
+          title: 'Facer un tour del codebase'
+        },
+        'teach-concept': {
+          body: 'Enseñar me [concept] comenciando ab lo que io ja sape de [related thing], con un exemplo resolvite e un trappa.',
+          title: 'Enseñar me le concepto'
+        },
+        'trace-dataflow': {
+          body: 'Sequer [value] ab ubi illo entra in le systema usque ubi illo es memorate e rendite. Nominar cata salto per file e function.',
+          title: 'Sequer le fluxo de datos'
+        },
+        'quiz-me': {
+          body: 'Interrogar me super [topic] con cinque questiones que deven plus difficile, pois explicar le que io manca.',
+          title: 'Interrogar me'
+        },
+        'reading-list': {
+          body: 'Donar me un breve lista de lectura super [topic]: fontes primarie primeiro, pro cata un lo que illo responde e lo que illo non fa.',
+          title: 'Curar un lista de lectura'
+        },
+        'profile-hotpath': {
+          body: 'Profilatar [path or function] e nominar le tres custos principal con numeros. Non cambiar nada usque le mesura es repetite.',
+          title: 'Profilatar le via calide'
+        },
+        'reduce-tokens': {
+          body: 'Reducer le costo de tokens de [prompt or request] a la mitate sin perder le partes que cambia le responsa. Monstrar le ante e le post.',
+          title: 'Reducer le costo de tokens'
+        },
+        'cache-plan': {
+          body: 'Disegnar le cache pro [call]: clave, invalidation, risco de obsolescentia e le test que prova que un lectura obsolete non pote evenir.',
+          title: 'Adde un cache'
+        },
+        'query-tuning': {
+          body: 'Fange [query] plus rapid e monstra le plan ante e post. Si le plan non cambia, dice lo e stoppa.',
+          title: 'Ajusta le query'
+        },
+        'bundle-size': {
+          body: 'Explica que ha facite crescere [bundle] de [size] e remove lo sin cambiar le comportamento. Prova le differentia de dimension.',
+          title: 'Reduce le bundle'
+        },
+        'set-tone': {
+          body: 'De ora in avanti responde in [tone, p.ex. directe e breve]. Mantene le code e le commits in Angles.',
+          title: 'Define le tono'
+        },
+        'set-format': {
+          body: 'Responde con le resultato primeiro, poi al maximo tres lineas de supporto. Sin preambulo, sin sumario al fin.',
+          title: 'Define le formato del resposta'
+        },
+        'define-boundaries': {
+          body: 'Recorda iste regulas pro iste project: sempre [face iste], nunquam [face illo]. Applica illos sin questionar de novo.',
+          title: 'Define que facer e que non facer'
+        },
+        'remember-context': {
+          body: 'Guarda iste como contexto durabile: [facto]. Usa lo in sessiones future sin questionar.',
+          title: 'Recorda iste contexto'
+        },
+        'explain-my-style': {
+          body: 'Lege mi ultime messages e describe mi stilo de labor in cinque punctos, poi dice mi ce que tu debet cambiar pro adapter se.',
+          title: 'Lege mi stilo'
+        },
+        'release-checklist': {
+          body: 'Scribe le checklist de publication pro [version]: que es verificate, que es dispedite, que es annunciate, e le disparador de rollback.',
+          title: 'Checklist de publication'
+        },
+        'migration-plan': {
+          body: 'Scribe le plan de migration pro [change]: ordine del passos, que pote currer duple sin problema, e como verificar cada stadio.',
+          title: 'Plan de migration'
+        },
+        'test-plan': {
+          body: 'Scribe le plan de test pro [feature]: le casos que importa, un test cata un, e qual tu scriberea primeiro.',
+          title: 'Plan de test'
+        },
+        'risk-register': {
+          body: 'Lista le riscos de [plan] con probabilitate, impacto e le signal anticipate le plus economic.',
+          title: 'Registro de riscos'
+        },
+        'rollback-plan': {
+          body: 'Scribe le plan de rollback pro [change]: passos exacte de retorno, que datos debe esser preservate, e como provar que le rollback ha functionate.',
+          title: 'Plan de rollback'
+        },
+        'debug-repro': {
+          body: 'Construer le plus parve reproduction de [bug] e monstrar que illo falli. Nulle correction ante que le repro sia reliabile.',
+          title: 'Construer un reproduction'
+        },
+        'read-stacktrace': {
+          body: 'Lege iste tracia de pila, nomina le prime quadro que es nostre, e dice in qual stato esseva le codice in ille puncto.',
+          title: 'Lege le tracia de pila'
+        },
+        'flaky-test': {
+          body: 'Deteger proque [test] es instabile: es le tempore, le stato compartite o le ambiente? Reporta le evidentia, pois corrige le causa.',
+          title: 'Doma un test instabile'
+        },
+        'env-diff': {
+          body: 'Compara le ambiente ubi [thing] functiona con illo ubi illo falli: versiones, camminos, variabiles de ambiente, permissiones.',
+          title: 'Compara ambientes'
+        },
+        'recover-state': {
+          body: 'Iste stato es rupte: [symptom]. Determina lo que ancora es intacte, face un copia de securitate, pois repara con un passo verificabile a un vice.',
+          title: 'Recupera un stato rupte'
+        }
+      }
     }
   },
   statusStack: {

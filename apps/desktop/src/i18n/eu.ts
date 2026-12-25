@@ -2254,7 +2254,297 @@ Utzi hutsik ${mode} lehenestekoa mantentzeko.`,
     previewLabel: label => `Aurreikusi ${label}`,
     couldNotPreview: label => `Ezin izan da ${label} aurreikustea`,
     removeAttachment: label => `Kendu ${label}`,
-    url: 'URL…'
+    url: 'URL…',
+    promptLab: {
+      title: 'Prompt laborategia',
+      description: 'Bilatu, arakatu gaiaren arabera edo gorde zure promptak.',
+      searchPlaceholder: 'Aurkitu promptak',
+      saved: 'Gordetako promptak',
+      savedEmpty: 'Oraindik ez dago gordetako promptik',
+      topicsTitle: 'Gaiak',
+      showLess: 'Erakutsi gutxiago',
+      showMore: 'Erakutsi gehiago',
+      filterAll: 'Guztiak',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Nireak',
+      empty: 'Ez dago bat datorren promptik',
+      emptyHint: 'Aukeratu beste gai bat edo garbitu bilaketa.',
+      newPrompt: 'Prompt berria',
+      newPromptTitle: 'Izenburua',
+      newPromptBody: 'Prompt testua [leku-markekin]',
+      savePrompt: 'Gorde prompta',
+      cancelPrompt: 'Utzi',
+      bookmark: 'Markatu prompta',
+      unsavePrompt: 'Kendu laster-marka',
+      removePrompt: 'Ezabatu prompta',
+      suggestedByCore: 'OpenAmer-ek iradokita',
+      createdByYou: 'Zuk sortua',
+      insertHint: 'prompt batean, konposatzailean txertatzen du',
+      topics: {
+        analyze: 'Aztertu',
+        ask: 'Galdetu',
+        assist: 'Lagundu',
+        followUp: 'Jarraipena',
+        code: 'Kodea',
+        create: 'Sortu',
+        edit: 'Editatu',
+        learn: 'Ikasi',
+        optimize: 'Optimizatu',
+        personalize: 'Pertsonalizatu',
+        prepare: 'Prestatu',
+        troubleshoot: 'Arazoak konpondu'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Konparatu AI bidezko analisia eskuzko analisiarekin [purpose] helbururako: indarguneak, itsu-puntuak eta zein metodo nagusitzen den kasu bakoitzean.',
+          title: 'Konparatu AI eta eskuzko analisia'
+        },
+        'compare-options': {
+          body: 'Zerrendatu [Option A] eta [Option B] aukeren abantailak eta eragozpenak [project] proiekturako irizpide berberen arabera, eta gomendatu bat arrazoiarekin.',
+          title: 'Pisatu A eta B aukerak'
+        },
+        'compare-history': {
+          body: 'Konparatu [projects or approaches] nola funtzionatu zuten [time range] tartean eta atera oraindik balio duten ikasgaiak.',
+          title: 'Konparatu iraganeko errendimendua'
+        },
+        'summarize-differences': {
+          body: 'Laburbildu [tool 1] eta [tool 2] tresnen arteko desberdintasun nagusiak [use case] erabilerarako taula batean: gaitasuna, kostua, ahalegina, arriskua.',
+          title: 'Laburbildu tresnen desberdintasunak'
+        },
+        'root-cause': {
+          body: 'Analizatu [symptom] eta bereizi erro-kausa albo-ondoriotik. Hipotesi bakoitzerako, aipatu hura faltsutuko lukeen egiaztapena.',
+          title: 'Bereizi kausa sintomagandik'
+        },
+        'measure-claim': {
+          body: 'Nire aldarrikapena [claim] da. Zehaztu hura frogatu edo ezeztatuko lukeen neurketa zehatza, gero exekutatu eta eman kopurua.',
+          title: 'Bihurtu aldarrikapena neurketa'
+        },
+        'clarify-scope': {
+          body: 'Inplementatu [task] baino lehen, galdetu niri erantzunek diseinua gehien aldatuko luketen bost galderak.',
+          title: 'Argitu eraiki aurretik'
+        },
+        'challenge-assumptions': {
+          body: 'Zerrenda plan honek [area] gaiari buruz egiten dituen suposizio guztiak. Markatu zein dauden egiaztatuta eta zein diren susmoak.',
+          title: 'Erakutsi ezkutatutako suposizioak'
+        },
+        'whats-missing': {
+          body: 'Zer falta da hemen [goal] amaitutzat joteko? Izendatu banaka zein diren hutsuneak frogetan, probetan, dokumentazioan eta erroreen kudeaketan.',
+          title: 'Zer falta da oraindik'
+        },
+        'decision-record': {
+          body: 'Idatzi [decision] erabaki txosten laburra: testuingurua, kontsideratutako aukerak, aukera, ondorioak eta zer aldatuko lukea.',
+          title: 'Idatzi erabaki txostena'
+        },
+        'second-opinion': {
+          body: 'Jutza ezagutu gisa arit zaitez [plan or code] berrikusiz. Non apurtuko litzateke lehenik, eta zein da horren aurkako babes merkeena?',
+          title: 'Eman bigarren iritzia'
+        },
+        'plan-my-day': {
+          body: 'Ordenatu lan irekia eraginkortasunaren arabera eta hautatu hiru gauza egun egin beharko dituzunak, bakoitzeko arrazoiarekin.',
+          title: 'Planifikatu nire eguna'
+        },
+        'summarize-thread': {
+          body: 'Laburtatu elkarrizketa hau: hartutako erabakiak, irekiko galderak eta hurrengoa. 150 hitz baino gutxiago.',
+          title: 'Laburtatu hari hau'
+        },
+        'draft-reply': {
+          body: 'Idatzi erantzun bat [message] mezuaren arabera nire ahotsarekin: laburra, faktuala, betelekirik gabe. Izendatu oraindik beraiek eskatzen didaten gauza bakarra.',
+          title: 'Idatzi erantzun bat'
+        },
+        checklist: {
+          body: 'Bihurtu [goal] zerrenda ordenatu batean, elementu bakoitzeko egiaztapen urrats batekin, ezer amaitutzat marka ez daiteke frogarik gabe.',
+          title: 'Bihurtu hau zerrenda bat'
+        },
+        'meeting-notes': {
+          body: 'Bihurtu ohar hauek ekintza-elementuetan, erantzukizunekoa eta hurrengo urratsa adierazita, eta zerrendatu oraindik erabakitu gabe dagoena.',
+          title: 'Oharak ekintzetan'
+        },
+        'resume-work': {
+          body: 'Irakurri projektu honen uneko egoera eta esan iezadazu zehazki non gelditu ginen, zer dagoen egiaztatuta eta hurrengo urrats bakarra.',
+          title: 'Berresuma non gelditu ginen'
+        },
+        'find-open-todos': {
+          body: 'Bilatu projektu honetan TODO, FIXME eta erdiz amaitutako kodigo bideak, eta sailkatu arriskuaren arabera utzi gabe.',
+          title: 'Aurkitu amaierik gabeko lanak'
+        },
+        'recap-session': {
+          body: 'Laburtatu azken saioa [topic] gaiari buruz: zer aldatu den diskoan, zer izan den soilik aipatuta, eta zerrek oraindik froga behar duen.',
+          title: 'Laburtatu azken saioa'
+        },
+        'catch-up-changes': {
+          body: 'Erakutsi zer aldatu den repo honetan [date or commit] datatik, eta bereiztu portaera aldaketak birantzeekin eta formatu aldaketekin.',
+          title: 'Jarri haria aldaketen berri'
+        },
+        'restore-context': {
+          body: 'Berrezarri nire testuingurua [task] biltegitik eta oharrak: zer egiten du, nola probatzen da, eta non hausten da normalean.',
+          title: 'Berrezarri nire testuingurua'
+        },
+        'code-review': {
+          body: 'Berrikusi uneko aldaketa erregresio, bazterik galdu eta proba falta bilatzeko. Aurkituak larritasunaren arabera biltzen, fitxategia eta lerroa adierazita.',
+          title: 'Kode berrikuspena'
+        },
+        'implementation-plan': {
+          body: 'Idatzi inplementazio plan laburra kodea ukitu aurretik: fitxategiak, aldaketen hurruntza, arriskuak eta nola egiaztatzen den pauso bakoitza.',
+          title: 'Inplementazio plana'
+        },
+        'explain-this': {
+          body: 'Azaldu nola funtzionatzen duen eta erakutsi gako fitxategiak: sarrera puntua, datu fluxua eta ez-argia dena.',
+          title: 'Azaldu kode hau'
+        },
+        'write-tests': {
+          body: 'Idatzi aldaketa honi falta zaizkion probak, konponketa aurretik huts egiten duen bat barne. Exekutatu eta erakutsi emaitza.',
+          title: 'Idatzi falta diren probak'
+        },
+        'find-bug': {
+          body: 'Aurkitu zergatik gertatzen den [symptom]. Formatu hipotesi bat aldi bakoitzean, frogatu edo hildu neurketa baten bidez, eta soilik ondoren aldatu kodea.',
+          title: 'Aurkitu akatsa'
+        },
+        'tighten-diff': {
+          body: 'Murriztu aldaketa hau arazoa konpontzen duen txikiesten differa. Zerrendatu zer utziko zukezun eta zergatik.',
+          title: 'Mantendu diffa txikia'
+        },
+        'scaffold-feature': {
+          body: 'Eman egitura [feature] funtzioan: datu eredua, sarrera puntua, probak eta dokumentazioa. Aipatu sortzen duzun fitxategi bakoitza.',
+          title: 'Eman egitura funtzio bati'
+        },
+        'write-readme': {
+          body: 'Idatzi README bat honetarako: zer egiten du, nola exekutatzen den, nola egiaztatzen den funtzionatzen duela, eta zein muga ezagun dituen.',
+          title: 'Idatzi READMEa'
+        },
+        'api-endpoint': {
+          body: 'Gehitu [resource] baliabidearen endpointa: ibilbidea, balidazioa, errore kasuak eta kasu bakoitzeko proba. Jarraitu dauden patronei.',
+          title: 'Gehitu endpoint bat'
+        },
+        'ui-component': {
+          body: 'Eraiki [component] dauden primitibekin: kargatzen, hutsik, errore eta bete egoerak, plus teklatuaren bidezko sarbidea.',
+          title: 'Eraiki UI osagai bat'
+        },
+        'sample-data': {
+          body: 'Sortu lagun datu errealistikoak [entity] entitatearentzat: 20 errenkada UIak bizirik egin beharreko bazter kasuak agerian uzten dituztenak.',
+          title: 'Sortu lagun datuak'
+        },
+        'rename-across': {
+          body: 'Aldatu [old name] [new name] -ra, erabilitako non den, testak, dokumentazioa eta konfigurazioa barne. Erakutsi zerrenda editatu aurretik.',
+          title: 'Aldatu kodean zehar'
+        },
+        'extract-function': {
+          body: 'Aukeratu [block] funtzio izendaturiko testarekin. Mantendu portaera berdina eta azaldu izenaren egokia.',
+          title: 'Aukeratu funtzioa'
+        },
+        'migrate-api': {
+          body: 'Migraitu [call site] [new API]ra. Zerrendatu portaera desberdintasun guztiak eta testekin beti.',
+          title: 'Migraitu API berrira'
+        },
+        'update-deps': {
+          body: 'Eguneratu [dependency] bertsio berrien bateragarriagoa, egiaztapenak exekutatu eta zer huts egin du eta konpondu duen diff-a jakinarazi.',
+          title: 'Eguneratu dependentziak'
+        },
+        'format-pass': {
+          body: 'Exekutatu formatzailea [path]en banakako commit batean, hurrengo aldaketa irakurgarria izateko. Egiaztatu diff-a soilik formatzea dela.',
+          title: 'Formatzailea bakarrik'
+        },
+        'tour-codebase': {
+          body: 'Eman irakurketa bidaia kode honen: bost fitxategi, ordena egokia, esaldi bakar batekin.',
+          title: 'Bidaia kodean'
+        },
+        'teach-concept': {
+          body: 'Elaburatu [concept] nire [related thing] ezagutza hasierako, adibide bat eta harrapaldia.',
+          title: 'Elaburatu kontzeptua'
+        },
+        'trace-dataflow': {
+          body: 'Jarraitu [value] sarrera-tik biltegiratze eta errendatze arte. Izenbatu salto bakoitza fitxategi eta funtzio bidez.',
+          title: 'Jarraitu datu-fluxua'
+        },
+        'quiz-me': {
+          body: 'Galdera bost [topic]z, hurrenekoak zailagoak, eta azaldu erronkatuak.',
+          title: 'Galdu'
+        },
+        'reading-list': {
+          body: 'Eman zerrenda labur [topic]rako: iturburu nagusiak lehen, bakoitzaren erantzuna eta ez duena.',
+          title: 'Kudeatu irakurketa zerrenda'
+        },
+        'profile-hotpath': {
+          body: 'Profilatu [path or function] eta izenbatu hiru kostu nagusiak zenbakiekin. Ez aldatu ezer erabakiz.',
+          title: 'Profilatu bide beroa'
+        },
+        'reduce-tokens': {
+          body: 'Erantsi [prompt or request] token-kostua erdira, erantzuna aldatzen duten zatia galtzen ezik. Erakutsi aurre eta ondorengo.',
+          title: 'Murriztu token-kostua'
+        },
+        'cache-plan': {
+          body: 'Diseinatu cachea [call]rako: gakoa, baliogabetzea, zaharpen arriskua eta test bat, zahar irakurketa ez daitekeela adierazteko.',
+          title: 'Gehitu cachea'
+        },
+        'query-tuning': {
+          body: 'Egin [query] azkarrago eta erakutsi plana aurretik eta ondoren. Plana ez bada aldatzen, esan eta gelditu.',
+          title: 'Ajustatu kontsulta'
+        },
+        'bundle-size': {
+          body: 'Azaldu zer bultzatu [bundle] [size] handiz haztea eta kendu jarrera aldatu gabe. Froga tamainaren diferentzia.',
+          title: 'Txikotu bundlea'
+        },
+        'set-tone': {
+          body: 'Hemendik aurrera erantzun [tone, e.g. blunt and short] moduan. Mantendu kodea eta commitak ingeleraz.',
+          title: 'Ezarri tonua'
+        },
+        'set-format': {
+          body: 'Eman emaitza lehenik, gero gehienez hiru leru laguntzaile. Aurreko hitzik ez, laburpena ez amaieran.',
+          title: 'Ezarri erantzunaren formatua'
+        },
+        'define-boundaries': {
+          body: 'Gorde arau hauek projektu honetarako: beti [do this], inoiz ez [do that]. Aplikatu berriro galdeteko gabe.',
+          title: 'Definitu egin eta ez egin'
+        },
+        'remember-context': {
+          body: 'Gorde hau testuinguru iraunkor gisa: [fact]. Erabili itxaroak gabe etorkizuneko saioetan.',
+          title: 'Gorde testuinguru hau'
+        },
+        'explain-my-style': {
+          body: 'Irakurri nire azken mezuak eta deskribatu nire lan-estiloa bost puntuan, gero esan zer aldatu beharko den horra egokitzeko.',
+          title: 'Irakurri nire estiloa'
+        },
+        'release-checklist': {
+          body: 'Idatzi [version] berrikuntzaren zerrenda: zer egiaztatu den, zer bidaliko den, zer iragarri den eta zein den atzera egiteko abiarazlea.',
+          title: 'Berrikuntzaren zerrenda'
+        },
+        'migration-plan': {
+          body: 'Idatzi [change] migrazio-plana: pausuaren hurrenkera, zer dagoen segurki bi aldiz exekutatzeko, eta nola egiaztatu etapa bakoitza.',
+          title: 'Migrazio-plana'
+        },
+        'test-plan': {
+          body: 'Idatzi [feature] proba-plana: garrantzitsuak diren kasuak, test bat kasu bakoitzeko, eta zein idatziko zuke lehenik.',
+          title: 'Proba-plana'
+        },
+        'risk-register': {
+          body: 'Zerrendatu [plan] arriskuak, probabilitatearekin, eraginarekin eta seinale goiztiarren merkeena bakoitzeko.',
+          title: 'Arriskuen erregistroa'
+        },
+        'rollback-plan': {
+          body: 'Idatzi [change] atzera-egiteko plana: zein urrats zehatz, zer datu gorde behar den, eta nola frogarazi atzera-egitea funtzionatu duen.',
+          title: 'Atzera-egiteko plana'
+        },
+        'debug-repro': {
+          body: 'Sortu [bug] akatsaren erreprodukzio txikiena eta erakutsi huts egiten duela. Ez konpondu erreprodukzioa fidagarria izan arte.',
+          title: 'Sortu erreprodukzio bat'
+        },
+        'read-stacktrace': {
+          body: 'Irakurri pila-arrasto hau, izendatu gurea den lehen markoa eta esan kodea zer egoeratan zegoen une horretan.',
+          title: 'Irakurri pila-arrastoa'
+        },
+        'flaky-test': {
+          body: 'Aurkitu zergatik den [test] ezegonkorra: denborazkoa, egoera partekatua ala ingurunea da? Eman frogak eta gero konpondu kausa.',
+          title: 'Menderatu proba ezegonkor bat'
+        },
+        'env-diff': {
+          body: 'Konparatu [thing] funtzionatzen duen ingurunea huts egiten duenarekin: bertsioak, bideak, ingurune-aldagaiak, baimenak.',
+          title: 'Konparatu inguruneak'
+        },
+        'recover-state': {
+          body: 'Egoera hau hondatuta dago: [symptom]. Zehaztu zer dagoen oraindik osorik, egin babeskopia, eta gero konpondu urrats egiaztagarri bat aldi bakoitzean.',
+          title: 'Berreskuratu hondatutako egoera bat'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'AgentEAK',

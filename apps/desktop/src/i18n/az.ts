@@ -2248,7 +2248,297 @@ ${mode} standartını saxlamaq üçün boş qoy.`,
     previewLabel: label => `${label} önizləməsi`,
     couldNotPreview: label => `${label} önizlənə bilmədi`,
     removeAttachment: label => `${label} sil`,
-    url: 'URL…'
+    url: 'URL…',
+    promptLab: {
+      title: 'Prompt laboratoriyası',
+      description: 'Axtarın, mövzular üzrə baxın və ya öz promptlarınızı yadda saxlayın.',
+      searchPlaceholder: 'Promptları tap',
+      saved: 'Yadda saxlanılan promptlar',
+      savedEmpty: 'Hələ yadda saxlanılan prompt yoxdur',
+      topicsTitle: 'Mövzular',
+      showLess: 'Daha az göstər',
+      showMore: 'Daha çox göstər',
+      filterAll: 'Hamısı',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Mənimkilər',
+      empty: 'Uyğun prompt tapılmadı',
+      emptyHint: 'Başqa mövzu seçin və ya axtarışı təmizləyin.',
+      newPrompt: 'Yeni prompt',
+      newPromptTitle: 'Başlıq',
+      newPromptBody: '[yer tutuculu] prompt mətni',
+      savePrompt: 'Promptu yadda saxla',
+      cancelPrompt: 'Ləğv et',
+      bookmark: 'Promptu nişanla',
+      unsavePrompt: 'Nişanı sil',
+      removePrompt: 'Promptu sil',
+      suggestedByCore: 'OpenAmer tərəfindən təklif olunub',
+      createdByYou: 'Sizin tərəfinizdən yaradılıb',
+      insertHint: 'promptun üzərinə klikləmək onu redaktora əlavə edir',
+      topics: {
+        analyze: 'Analiz et',
+        ask: 'Soruş',
+        assist: 'Yardım et',
+        followUp: 'İzləmə',
+        code: 'Kodlaşdır',
+        create: 'Yarat',
+        edit: 'Düzəlt',
+        learn: 'Öyrən',
+        optimize: 'Optimallaşdır',
+        personalize: 'Şəxsiləşdir',
+        prepare: 'Hazırla',
+        troubleshoot: 'Problem həll et'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'AI dəstəklənən təhlili əl təhlili ilə [purpose] müqayisə edin: güclü tərəflər, qaranlıq nöqtələr, və hansı metodun üstünlük təşkil etdiyini müəyyənləşdirin.',
+          title: 'AI ilə əl təhlilini müqayisə edin'
+        },
+        'compare-options': {
+          body: '[Option A] və [Option B] üçün [project] pros və cons-larını eyni meyarlar əsasında siyahıya alın, sonra səbəblə birini tövsiyə edin.',
+          title: 'A və B variantlarını müqayisə edin'
+        },
+        'compare-history': {
+          body: '[projects or approaches] [time range] ərzində performansını müqayisə edin və hələ də tətbiq olunan dərsləri çıxarın.',
+          title: 'Keçmiş performansı müqayisə edin'
+        },
+        'summarize-differences': {
+          body: '[tool 1] və [tool 2] arasındakı əsas fərqləri [use case] üçün cədvəldə xülasə edin: qabiliyyət, xərc, səy, risk.',
+          title: 'Alət fərqlərini xülasə edin'
+        },
+        'root-cause': {
+          body: '[symptom] analiz edin və əsas səbəbi yan təsirdən ayırın. Hər hipotez üçün onu yanlış edən yoxlama adını verin.',
+          title: 'Səbəbi simptomdan ayırın'
+        },
+        'measure-claim': {
+          body: 'Mənim idməm [claim]dir. Onu sübut edən və ya çürütən dəqiq ölçümü təyin edin, sonra icra edin və nəticəni bildirin.',
+          title: 'İddianı ölçücü ölçüyə çevirin'
+        },
+        'clarify-scope': {
+          body: '[task] tətbiq etməzdən əvvəl, dizaynı ən çox dəyişdirəcək beş sualı mənə soruşun.',
+          title: 'Yaratmadan əvvəl aydınlaşdırın'
+        },
+        'challenge-assumptions': {
+          body: 'Bu planın [area] haqqında etdiyi bütün fərziyyələri sadalayın. Hansılar təsdiqlənmiş, hansılar isə fərziyyə olduğunu işarələyin.',
+          title: 'Gizli fərziyyələri ortaya çıxarın'
+        },
+        'whats-missing': {
+          body: '[goal] tamamlanmış saymaq üçün burada nə çatışmır? Sübut, test, sənəd və xəta idarəetmə boşluqlarını ayrı-ayrı göstərin.',
+          title: 'Hələ nə çatışır'
+        },
+        'decision-record': {
+          body: '[decision] üçün qısa qərar qeydi yazın: kontekst, nəzərdə tutulan seçimlər, seçim, nəticələr və nə onu geri qaytarardı.',
+          title: 'Qərar qeydi yazın'
+        },
+        'second-opinion': {
+          body: '[plan or code] üçün skeptik tənqidçi kimi çıxış edin. İlk harada qırılacağını düşünürsünüz və buna qarşı ən ucuz müdafiə nədir?',
+          title: 'İkinci rəy alın'
+        },
+        'plan-my-day': {
+          body: 'Bu layihədə açıq işləri təsirə görə sıralayın və bu gün etməli olduğum üç şeyi, hər birinin səbəbi ilə birlikdə seçin.',
+          title: 'Günümü planlaşdırın'
+        },
+        'summarize-thread': {
+          body: 'Bu söhbəti xülasə edin: qəbul edilmiş qərarlar, açıq suallar və nə baş verəcək. 150 sözün altında saxlayın.',
+          title: 'Bu axını xülasə edin'
+        },
+        'draft-reply': {
+          body: '[message] üçün mənim səsimdə cavab layihələndirin: qısa, faktiki, doldurucu mətn olmadan. Onlardan hələ bir şeyə ehtiyacım olduğunu qeyd edin.',
+          title: 'Cavab layihələndirin'
+        },
+        checklist: {
+          body: '[goal] hər bir elementi üçün yoxlama addımı olan sıralı yoxlama siyahısına çevirin, belə də heç biri sübut olmadan tamamlanmış işarələnə bilməsin.',
+          title: 'Bunu yoxlama siyahısına çevirin'
+        },
+        'meeting-notes': {
+          body: 'Bu qeydləri sahibi və növbəti addımı olan fəaliyyət maddələrinə çevirin, sonra hələ qərar verilməmiş olanları sadalayın.',
+          title: 'Qeydləri fəaliyyətlərə çevirin'
+        },
+        'resume-work': {
+          body: 'Bu layihənin cari vəziyyətini oxuyun və harada dayandığımızı, nəyin təsdiqləndiyini və vahid növbəti addımı dəqiq şəkildə bildirin.',
+          title: 'Harada dayandıqdan davam edin'
+        },
+        'find-open-todos': {
+          body: 'Bu layihədə TODO, FIXME və yarımçıq kod yollarını axtarın, sonra təkbaşına buraxıldıqda riskə görə sıralayın.',
+          title: 'Açıq ucları tapın'
+        },
+        'recap-session': {
+          body: '[topic] mövzusunda son sessiyanı xülasə edin: diskdə nə dəyişdi, nə yalnız iddia edildi və hələ sübut tələb edir.',
+          title: 'Son sessiyanı xülasə edin'
+        },
+        'catch-up-changes': {
+          body: 'Bu repoda [date or commit] tarixindən bəri nəyin dəyişdiyini göstərin və davarış dəyişikliklərini refaktorinq və formatlamadan ayırın.',
+          title: 'Dəyişiklikləri tut'
+        },
+        'restore-context': {
+          body: '[task] üçün kontekstimi repo və qeydlərdən yenidən qur: nə etdi, necə test olunur və adətən harada pozulur.',
+          title: 'Kontekstimi bərpa et'
+        },
+        'code-review': {
+          body: 'Cari dəyişikliyi reqresiya, itmiş kənar hallar və çatışmayan testlərə görə yoxla. Tapıntıları ciddilik dərəcəsinə görə, fayl və sətirlə birlikdə bildir.',
+          title: 'Kod bəhisi'
+        },
+        'implementation-plan': {
+          body: 'Koda toxunmadan əvvəl qısa icra planı yaz: fayllar, dəyişikliklərin ardıcıllığı, risklər və hər addımın necə yoxlanacağı.',
+          title: 'İcra planı'
+        },
+        'explain-this': {
+          body: 'Bunun necə işlədiyini izah et və məni əsas fayllara yönləndir: giriş nöqtəsi, məlumat axını və çətin hissə.',
+          title: 'Bu kodu izah et'
+        },
+        'write-tests': {
+          body: 'Bu dəyişikliyin üçün çatışan testləri yaz, düzəlişdən əvvəl fail olan bir test daxil. Onları icra et və nəticəni göstər.',
+          title: 'Çatışan testləri yaz'
+        },
+        'find-bug': {
+          body: '[symptom] niyə baş verdiyini tap. Hər dəfə bir fərziyyə qur, ölçmə ilə sübut et və ya dəf et, yalnız sonra kodu dəyiş.',
+          title: 'Xətanı tap'
+        },
+        'tighten-diff': {
+          body: 'Bu dəyişikliyi problemi həll edən ən kiçik fərə qədər azalt. Nəyi buraxacağını və niyə siyahıya al.',
+          title: 'Fərqi kiçik saxla'
+        },
+        'scaffold-feature': {
+          body: '[feature] funksiyasını başdan sona qur: məlumat modeli, giriş nöqtəsi, testlər və sənədlər. Yaratdığın hər faylın adını qeyd et.',
+          title: 'Funksiyanı qur'
+        },
+        'write-readme': {
+          body: 'Bu layihə üçün README yaz: nə etdi, necə işə salınır, işlədiyini necə yoxlamaq olar və bilinen məhdudiyyətlər.',
+          title: 'README yaz'
+        },
+        'api-endpoint': {
+          body: '[resource] üçün endpoint əlavə et: marşrut, doğrulama, xəta halları və hər hal üçün test. Mövcud şablonlara uyğunlaş.',
+          title: 'Endpoint əlavə et'
+        },
+        'ui-component': {
+          body: '[component] mövcud primitivlərlə qur: yüklənmə, boş, xəta və dolu vəziyyətlər, həmçinin klaviatura ilə idarəetmə.',
+          title: 'UI komponenti qur'
+        },
+        'sample-data': {
+          body: '[entity] üçün realist nümunə məlumat yarat: UI-nin dəstəmələməliyi 20 sətir.',
+          title: 'Nümunə məlumat yarat'
+        },
+        'rename-across': {
+          body: 'Bütün yerlərdə [old name] adlı şeyi [new name] olaraq yenilə, testlər, sənədlər və konfiqurasiya daxil olmaqla. Düzəlişdən əvvəl siyahını göstər.',
+          title: 'Bütün kod bazasında yenilə'
+        },
+        'extract-function': {
+          body: ' [block] blokunu adlandırılmış funksiyaya çıxar, testlə. Davranışı eyni saxla və adın niyə doğru olduğunu izah et.',
+          title: 'Funksiya çıxar'
+        },
+        'migrate-api': {
+          body: '[call site] çağırışını [new API]yə köçür. Hər bir davranış fərqini siyahıya al və hər birini testlə əhatə et.',
+          title: 'Yeni API-yə köçür'
+        },
+        'update-deps': {
+          body: '[dependency] asılılığını ən son uyğun versiyaya yenilə, yoxlamaları çalıştır və nə qırıldı, onu düzəldən fərqi bildir.',
+          title: 'Asılılıqları yenilə'
+        },
+        'format-pass': {
+          body: '[path] üzərində formatlayıcı çalıştır, bunu ayrıca commit olaraq et ki, növbəti real dəyişiklik oxuna bilsin. Diffin yalnız formatlama olduğunu sübut et.',
+          title: 'Yalnız formatlama keçidi'
+        },
+        'tour-codebase': {
+          body: 'Bu kod bazasına oxuma turu ver: ən çoxunu izah edən beş fayl, düzgün ardıcıllıqla, hər biri üçün bir cümlə.',
+          title: 'Kod bazasını gəz'
+        },
+        'teach-concept': {
+          body: '[concept] öyrədir, [related thing] haqqında biliklərimdən başlayaraq, bir işlənmiş nümunə və bir fəsadla.',
+          title: 'Konsepti öyrədir'
+        },
+        'trace-dataflow': {
+          body: '[value] dəyərini sistemə daxil olmasından, saxlanılmasına və göstərilməsinə qədər izlə. Hər bir addımı fayl və funksiya ilə adlandır.',
+          title: 'Məlumat axınını izlə'
+        },
+        'quiz-me': {
+          body: '[topic] haqqında məni beş sualla sın, hər biri daha çətin olsun, sonra mənim cavab verə bilmədiyim sualları izah et.',
+          title: 'Sınav et'
+        },
+        'reading-list': {
+          body: '[topic] haqqında qısa oxuma siyahısı ver: əsas mənbələr əvvəl, hər biri üçün nə cavab verir və nə vermir.',
+          title: 'Oxuma siyahısı tərtib et'
+        },
+        'profile-hotpath': {
+          body: '[path or function] profilini çıxar və ən yüksək üç xərci ədədlərlə adlandır. Ölçüm təkrarlanana qədər heç bir şeyi dəyişdir.',
+          title: 'İsti yolu profil et'
+        },
+        'reduce-tokens': {
+          body: '[prompt or request] token xərclərini yarıya endir, cavabı dəyişdirən hissələri itirmədən. Əvvəl və sonra göstər.',
+          title: 'Token xərclərini azald'
+        },
+        'cache-plan': {
+          body: '[call] üçün keşi dizayn et: açar, keçərsizləşdirmə, köhnəlmə riski və köhnəlmiş oxunuşun baş verməyəcəyini sübut edən test.',
+          title: 'Keş əlavə et'
+        },
+        'query-tuning': {
+          body: '[query]-i sürətləndir və planı əvvəl və sonra göstər. Əgər plan dəyişmirsə, bunu de və dayan.',
+          title: 'Sorğunu tənzimlə'
+        },
+        'bundle-size': {
+          body: '[bundle]-in [size] qədər böyüməsinə nə səbəb olduğunu izah et və davranışı dəyişmədən onu sil. Ölçü fərqini sübut et.',
+          title: 'Paketi kiçilt'
+        },
+        'set-tone': {
+          body: 'Bundan sonra [tone, e.g. blunt and short] stilində cavab ver. Kod və commit-ləri ingilis dilində saxla.',
+          title: 'Stili təyin et'
+        },
+        'set-format': {
+          body: 'Əvvəlcə nəticəni ver, sonra ən çoxu üç dəstəkləyici sətir. Giriş yoxdur, sonunda xülasə yoxdur.',
+          title: 'Cavab formatını təyin et'
+        },
+        'define-boundaries': {
+          body: 'Bu layihə üçün bu qaydaları yadda saxla: həmişə [do this], heç vaxt [do that]. Onları yenidən soruşmadan tətbiq et.',
+          title: 'Etməli və etməməli qaydaları müəyyən et'
+        },
+        'remember-context': {
+          body: 'Bunu davamlı kontekst kimi saxla: [fact]. Gələcək sessiyalarda soruşmadan istifadə et.',
+          title: 'Bu konteksti yadda saxla'
+        },
+        'explain-my-style': {
+          body: 'Son mesajlarımı oxu və iş stilimi beş nöqtədə təsvir et, sonra onu uyğunlaşdırmaq üçün nəyi dəyişməli olduğunu de.',
+          title: 'Stilimi oxu'
+        },
+        'release-checklist': {
+          body: '[version] üçün buraxma yoxlaması yaz: nə yoxlanılıb, nə göndərilir, nə elan olunur və geri qaytarma tetikleyicisi.',
+          title: 'Buraxma yoxlaması'
+        },
+        'migration-plan': {
+          body: '[change] üçün miqrasiya planı yaz: addımların sırası, iki dəfə təhlükəsiz icra olunan hissələr və hər mərhələni necə yoxlamaq olar.',
+          title: 'Miqrasiya planı'
+        },
+        'test-plan': {
+          body: '[feature] üçün test planı yaz: əhəmiyyətli olan hallar, hər biri üçün bir test və hansını birinci yazardın.',
+          title: 'Test planı'
+        },
+        'risk-register': {
+          body: '[plan] risklərini ehtimal, təsir və hər biri üçün ən ucuz erkən siqnal ilə sadala.',
+          title: 'Risk reyestri'
+        },
+        'rollback-plan': {
+          body: '[change] üçün geri qaytarma planı yaz: dəqiq geri addımlar, hansı məlumatın saxlanmalı olduğu və geri qaytarmanın işlədiyini necə sübut etmək olar.',
+          title: 'Geri qaytarma planı'
+        },
+        'debug-repro': {
+          body: 'Ən kiçik [bug] replikasiyasını yaradın və onun uğursuzluğunu göstərin. Repro etibarlı olana qədər heç bir düzəliş etməyin.',
+          title: 'Replikasiya yaradın'
+        },
+        'read-stacktrace': {
+          body: 'Bu stack trace-i oxuyun, bizim ilk çərçivəni adlandırın və kodun o anda hansı vəziyyətdə olduğunu deyin.',
+          title: 'Stack trace-i oxuyun'
+        },
+        'flaky-test': {
+          body: 'Niyə [test] qeyri-sabitdir? Zamanlama, paylaşılan vəziyyət və ya mühitdən mi? Dəlilləri bildirin, sonra səbəbi düzəldin.',
+          title: 'Qeyri-sabit testi düzəldin'
+        },
+        'env-diff': {
+          body: 'Hansı mühitdə [thing] işləyir, hansında isə uğursuz olur: versiyalar, yollar, mühit dəyişənləri, icazələr.',
+          title: 'Mühitləri müqayisə edin'
+        },
+        'recover-state': {
+          body: 'Bu vəziyyət pozulub: [symptom]. Hələ də nəyin sağlam olduğunu müəyyən edin, onu ehtiyatlayın, sonra bir addımla təsdiqlənə bilən şəkildə təmir edin.',
+          title: 'Pozulmuş vəziyyəti bərpa edin'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Agentlər',

@@ -2244,6 +2244,296 @@ Biarkan kosong untuk mempertahankan default ${mode}.`,
         description: 'Uraikan cara kerja kode yang dipilih dan tautkan ke file kunci.',
         text: 'Harap jelaskan cara kerjanya dan tunjukkan file kunci.'
       }
+    },
+    promptLab: {
+      title: 'Lab prompt',
+      description: 'Cari, jelajahi berdasarkan topik, atau simpan prompt Anda sendiri.',
+      searchPlaceholder: 'Cari prompt',
+      saved: 'Prompt tersimpan',
+      savedEmpty: 'Belum ada prompt tersimpan',
+      topicsTitle: 'Topik',
+      showLess: 'Tampilkan lebih sedikit',
+      showMore: 'Tampilkan lebih banyak',
+      filterAll: 'Semua',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Milik saya',
+      empty: 'Tidak ada prompt yang cocok',
+      emptyHint: 'Pilih topik lain atau hapus pencarian.',
+      newPrompt: 'Prompt baru',
+      newPromptTitle: 'Judul',
+      newPromptBody: 'Teks prompt dengan [placeholder]',
+      savePrompt: 'Simpan prompt',
+      cancelPrompt: 'Batal',
+      bookmark: 'Tandai prompt',
+      unsavePrompt: 'Hapus tanda',
+      removePrompt: 'Hapus prompt',
+      suggestedByCore: 'Disarankan oleh OpenAmer',
+      createdByYou: 'Dibuat oleh Anda',
+      insertHint: 'pada prompt menyisipkannya ke komposer',
+      topics: {
+        analyze: 'Analisis',
+        ask: 'Tanya',
+        assist: 'Bantu',
+        followUp: 'Tindak lanjut',
+        code: 'Kode',
+        create: 'Buat',
+        edit: 'Edit',
+        learn: 'Pelajari',
+        optimize: 'Optimalkan',
+        personalize: 'Personalisasi',
+        prepare: 'Siapkan',
+        troubleshoot: 'Pemecahan masalah'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Bandingkan analisis berbantuan AI dengan analisis manual untuk [purpose]: kekuatan, titik buta, dan metode mana yang unggul untuk kasus apa.',
+          title: 'Bandingkan AI dengan analisis manual'
+        },
+        'compare-options': {
+          body: 'Daftar pro dan kontra [Option A] dan [Option B] untuk [project] berdasarkan kriteria yang sama, lalu rekomendasikan satu beserta alasannya.',
+          title: 'Timbang opsi A dan B'
+        },
+        'compare-history': {
+          body: 'Bandingkan kinerja [projects or approaches] selama [time range] dan ambil pelajaran yang masih berlaku.',
+          title: 'Bandingkan kinerja masa lalu'
+        },
+        'summarize-differences': {
+          body: 'Ringkas perbedaan utama antara [tool 1] dan [tool 2] untuk [use case] dalam tabel: kapabilitas, biaya, usaha, risiko.',
+          title: 'Ringkas perbedaan alat'
+        },
+        'root-cause': {
+          body: 'Analisis [symptom] dan pisahkan akar masalah dari efek samping. Untuk setiap hipotesis, sebutkan pemeriksaan yang akan mematahkannya.',
+          title: 'Pisahkan sebab dari gejala'
+        },
+        'measure-claim': {
+          body: 'Klaim saya adalah [claim]. Tentukan pengukuran tepat yang akan membuktikan atau menyangkalnya, lalu jalankan dan laporkan angkanya.',
+          title: 'Ubah klaim menjadi pengukuran'
+        },
+        'clarify-scope': {
+          body: 'Sebelum menerapkan [task], ajukan lima pertanyaan yang jawabannya paling mengubah desain.',
+          title: 'Klarifikasi sebelum membangun'
+        },
+        'challenge-assumptions': {
+          body: 'Daftar setiap asumsi yang dibuat rencana ini tentang [area]. Tandai mana yang terverifikasi dan mana yang masih dugaan.',
+          title: 'Ungkap asumsi tersembunyi'
+        },
+        'whats-missing': {
+          body: 'Apa yang kurang di sini agar [goal] dianggap selesai? Sebutkan celah dalam bukti, pengujian, dokumen, dan penanganan error secara terpisah.',
+          title: 'Apa yang masih kurang'
+        },
+        'decision-record': {
+          body: 'Tulis catatan keputusan singkat untuk [decision]: konteks, opsi yang dipertimbangkan, pilihan, konsekuensi, dan apa yang akan membalikkannya.',
+          title: 'Tulis catatan keputusan'
+        },
+        'second-opinion': {
+          body: 'Bertindaklah sebagai peninjau skeptis terhadap [plan or code]. Di mana Anda akan bertaruh itu rusak lebih dulu, dan apa pengaman termurah untuk mencegahnya?',
+          title: 'Minta pendapat kedua'
+        },
+        'plan-my-day': {
+          body: 'Urutkan pekerjaan terbuka di proyek ini berdasarkan dampak dan pilih tiga hal yang harus saya lakukan hari ini, beserta alasan masing-masing.',
+          title: 'Rencanakan hari saya'
+        },
+        'summarize-thread': {
+          body: 'Ringkas percakapan ini: keputusan yang dibuat, pertanyaan terbuka, dan apa yang terjadi selanjutnya. Jaga agar kurang dari 150 kata.',
+          title: 'Ringkas utas ini'
+        },
+        'draft-reply': {
+          body: 'Buat draf balasan untuk [message] dengan gaya saya: singkat, faktual, tanpa basa-basi. Sebutkan satu hal yang masih saya butuhkan dari mereka.',
+          title: 'Buat draf balasan'
+        },
+        checklist: {
+          body: 'Ubah [goal] menjadi daftar periksa berurutan dengan langkah verifikasi per item, sehingga tidak ada yang bisa ditandai selesai tanpa bukti.',
+          title: 'Ubah ini menjadi daftar periksa'
+        },
+        'meeting-notes': {
+          body: 'Ubah catatan ini menjadi item tindakan dengan pemilik dan langkah berikutnya, lalu daftar apa yang masih belum diputuskan.',
+          title: 'Catatan menjadi tindakan'
+        },
+        'resume-work': {
+          body: 'Baca keadaan proyek ini saat ini dan beri tahu saya tepat di mana kami berhenti, apa yang terverifikasi, dan satu langkah berikutnya.',
+          title: 'Lanjutkan dari tempat kami berhenti'
+        },
+        'find-open-todos': {
+          body: 'Cari di proyek ini TODO, FIXME, dan jalur kode setengah jadi, lalu beri peringkat berdasarkan risiko jika dibiarkan.',
+          title: 'Temukan hal yang belum tuntas'
+        },
+        'recap-session': {
+          body: 'Rekap sesi terakhir tentang [topic]: apa yang berubah di disk, apa yang hanya diklaim, dan apa yang masih perlu bukti.',
+          title: 'Rekap sesi terakhir'
+        },
+        'catch-up-changes': {
+          body: 'Tunjukkan apa yang berubah di repo ini sejak [date or commit] dan pisahkan perubahan perilaku dari refactor dan pemformatan.',
+          title: 'Ikuti perubahan terbaru'
+        },
+        'restore-context': {
+          body: 'Bangun ulang konteks saya untuk [task] dari repo dan catatan: apa fungsinya, bagaimana diuji, dan di mana biasanya rusak.',
+          title: 'Pulihkan konteks saya'
+        },
+        'code-review': {
+          body: 'Tinjau perubahan saat ini untuk regresi, kasus tepi yang terlewat, dan tes yang hilang. Laporkan temuan berdasarkan tingkat keparahan, beserta file dan barisnya.',
+          title: 'Tinjauan kode'
+        },
+        'implementation-plan': {
+          body: 'Tulis rencana implementasi singkat sebelum menyentuh kode: file, urutan perubahan, risiko, dan cara memverifikasi tiap langkah.',
+          title: 'Rencana implementasi'
+        },
+        'explain-this': {
+          body: 'Jelaskan cara kerjanya dan tunjukkan file kuncinya: titik masuk, alur data, dan bagian yang tidak jelas.',
+          title: 'Jelaskan kode ini'
+        },
+        'write-tests': {
+          body: 'Tulis tes yang hilang dari perubahan ini, termasuk satu tes yang gagal sebelum perbaikan. Jalankan dan tunjukkan outputnya.',
+          title: 'Tulis tes yang hilang'
+        },
+        'find-bug': {
+          body: 'Cari penyebab [symptom] terjadi. Buat satu hipotesis setiap kali, buktikan atau bantah dengan pengukuran, baru ubah kode.',
+          title: 'Temukan bug'
+        },
+        'tighten-diff': {
+          body: 'Kecilkan perubahan ini ke diff terkecil yang menyelesaikan masalah. Sebutkan apa yang akan dihilangkan dan alasannya.',
+          title: 'Jaga diff tetap kecil'
+        },
+        'scaffold-feature': {
+          body: 'Rancang [feature] dari awal sampai akhir: model data, titik masuk, tes, dan dokumentasi. Sebutkan setiap file yang kamu buat.',
+          title: 'Rancang sebuah fitur'
+        },
+        'write-readme': {
+          body: 'Tulis README untuk proyek ini: apa fungsinya, cara menjalankannya, cara memverifikasi bahwa itu berfungsi, dan batasan yang diketahui.',
+          title: 'Tulis README'
+        },
+        'api-endpoint': {
+          body: 'Tambahkan endpoint untuk [resource]: rute, validasi, kasus error, dan satu tes per kasus. Ikuti pola yang sudah ada.',
+          title: 'Tambahkan endpoint'
+        },
+        'ui-component': {
+          body: 'Bangun [component] dengan primitif yang ada: status memuat, kosong, error, dan penuh, plus akses keyboard.',
+          title: 'Bangun komponen UI'
+        },
+        'sample-data': {
+          body: 'Hasilkan data contoh yang realistis untuk [entity]: 20 baris yang menampilkan kasus tepi yang harus ditangani UI.',
+          title: 'Hasilkan data contoh'
+        },
+        'rename-across': {
+          body: 'Ganti nama [old name] menjadi [new name] di semua tempat pemakaiannya, termasuk tes, dokumentasi, dan konfigurasi. Tampilkan daftarnya sebelum mengedit.',
+          title: 'Ganti nama di seluruh basis kode'
+        },
+        'extract-function': {
+          body: 'Ekstrak [block] menjadi fungsi bernama beserta tes. Jaga perilaku tetap identik dan jelaskan alasan namanya tepat.',
+          title: 'Ekstrak fungsi'
+        },
+        'migrate-api': {
+          body: 'Migrasikan [call site] ke [new API]. Daftar setiap perbedaan perilaku dan cakup semuanya dengan tes.',
+          title: 'Migrasikan ke API baru'
+        },
+        'update-deps': {
+          body: 'Perbarui [dependency] ke versi kompatibel terbaru, jalankan pemeriksaan, dan laporkan apa yang rusak beserta diff yang memperbaikinya.',
+          title: 'Perbarui dependensi'
+        },
+        'format-pass': {
+          body: 'Jalankan formatter pada [path] sebagai commit terpisah agar perubahan nyata berikutnya mudah dibaca. Buktikan diff-nya hanya format.',
+          title: 'Sesi khusus formatter'
+        },
+        'tour-codebase': {
+          body: 'Beri saya tur bacaan basis kode ini: lima file yang paling menjelaskannya, dalam urutan yang tepat, satu kalimat untuk masing-masing.',
+          title: 'Tur basis kode'
+        },
+        'teach-concept': {
+          body: 'Ajari saya [concept] mulai dari yang sudah saya tahu tentang [related thing], dengan satu contoh kerja dan satu jebakan.',
+          title: 'Ajari saya konsepnya'
+        },
+        'trace-dataflow': {
+          body: 'Lacak [value] dari tempat masuknya ke sistem hingga tempat penyimpanan dan perenderannya. Sebutkan setiap lompatan dengan file dan fungsi.',
+          title: 'Lacak alur data'
+        },
+        'quiz-me': {
+          body: 'Uji saya tentang [topic] dengan lima pertanyaan yang makin sulit, lalu jelaskan yang saya salah.',
+          title: 'Uji saya'
+        },
+        'reading-list': {
+          body: 'Beri saya daftar bacaan singkat tentang [topic]: sumber primer dulu, untuk masing-masing apa yang dijawab dan apa yang tidak.',
+          title: 'Susun daftar bacaan'
+        },
+        'profile-hotpath': {
+          body: 'Profil [path or function] dan sebutkan tiga biaya teratas dengan angka. Jangan ubah apa pun sampai pengukuran diulang.',
+          title: 'Profil jalur panas'
+        },
+        'reduce-tokens': {
+          body: 'Pangkas biaya token [prompt or request] hingga setengah tanpa kehilangan bagian yang mengubah jawaban. Tampilkan sebelum dan sesudahnya.',
+          title: 'Kurangi biaya token'
+        },
+        'cache-plan': {
+          body: 'Rancang cache untuk [call]: key, invalidasi, risiko data basi, dan tes yang membuktikan pembacaan basi tidak mungkin terjadi.',
+          title: 'Tambahkan cache'
+        },
+        'query-tuning': {
+          body: 'Buat [query] lebih cepat dan tampilkan rencana sebelum dan sesudah. Jika rencana tidak berubah, katakan begitu dan berhenti.',
+          title: 'Optimalkan query'
+        },
+        'bundle-size': {
+          body: 'Jelaskan apa yang membuat [bundle] membesar sebesar [size] dan hapus tanpa mengubah perilaku. Buktikan perbedaan ukuran.',
+          title: 'Perkecil bundle'
+        },
+        'set-tone': {
+          body: 'Mulai sekarang jawab dengan [tone, e.g. blunt and short]. Pertahankan kode dan commit dalam bahasa Inggris.',
+          title: 'Atur nada'
+        },
+        'set-format': {
+          body: 'Jawab dengan hasil terlebih dahulu, lalu maksimal tiga baris pendukung. Tanpa pembuka, tanpa ringkasan di akhir.',
+          title: 'Atur format jawaban'
+        },
+        'define-boundaries': {
+          body: 'Ingat aturan ini untuk proyek ini: selalu [do this], jangan pernah [do that]. Terapkan tanpa bertanya lagi.',
+          title: 'Tentukan boleh dan dilarang'
+        },
+        'remember-context': {
+          body: 'Simpan ini sebagai konteks permanen: [fact]. Gunakan di sesi berikutnya tanpa bertanya.',
+          title: 'Ingat konteks ini'
+        },
+        'explain-my-style': {
+          body: 'Baca pesan terakhir saya dan jelaskan gaya kerja saya dalam lima poin, lalu beri tahu apa yang perlu Anda ubah untuk menyesuaikan.',
+          title: 'Baca gaya saya'
+        },
+        'release-checklist': {
+          body: 'Tulis daftar periksa rilis untuk [version]: apa yang diverifikasi, apa yang dirilis, apa yang diumumkan, dan pemicu rollback.',
+          title: 'Daftar periksa rilis'
+        },
+        'migration-plan': {
+          body: 'Tulis rencana migrasi untuk [change]: urutan langkah, apa yang bisa dijalankan dua kali dengan aman, dan cara memverifikasi tiap tahap.',
+          title: 'Rencana migrasi'
+        },
+        'test-plan': {
+          body: 'Tulis rencana pengujian untuk [feature]: kasus yang penting, satu pengujian untuk masing-masing, dan mana yang akan Anda tulis lebih dulu.',
+          title: 'Rencana pengujian'
+        },
+        'risk-register': {
+          body: 'Daftarkan risiko [plan] dengan kemungkinan, dampak, dan sinyal awal termurah untuk masing-masing.',
+          title: 'Daftar risiko'
+        },
+        'rollback-plan': {
+          body: 'Tulis rencana rollback untuk [change]: langkah tepat untuk kembali, data yang harus dipertahankan, dan cara membuktikan rollback berhasil.',
+          title: 'Rencana rollback'
+        },
+        'debug-repro': {
+          body: 'Buat reproduksi terkecil dari [bug] dan tunjukkan kegagalannya. Jangan perbaiki sebelum reproduksinya andal.',
+          title: 'Buat reproduksi'
+        },
+        'read-stacktrace': {
+          body: 'Baca stack trace ini, sebutkan frame pertama milik kita, dan jelaskan kondisi kode pada titik itu.',
+          title: 'Baca stack trace'
+        },
+        'flaky-test': {
+          body: 'Cari tahu mengapa [test] tidak stabil: apakah karena waktu, state bersama, atau lingkungan? Laporkan buktinya, lalu perbaiki penyebabnya.',
+          title: 'Atasi tes yang tidak stabil'
+        },
+        'env-diff': {
+          body: 'Bandingkan lingkungan tempat [thing] berfungsi dengan lingkungan tempat ia gagal: versi, jalur, variabel lingkungan, izin.',
+          title: 'Bandingkan lingkungan'
+        },
+        'recover-state': {
+          body: 'Keadaan ini rusak: [symptom]. Tentukan apa yang masih utuh, cadangkan, lalu perbaiki dengan satu langkah yang dapat diverifikasi pada satu waktu.',
+          title: 'Pulihkan keadaan yang rusak'
+        }
+      }
     }
   },
   statusStack: {

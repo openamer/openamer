@@ -123,7 +123,7 @@ export const zhHant = defineLocale({
     installMethodUnsupportedTitle: '不受支援的安裝方式',
     updateOpenAmer: '更新 OpenAmer',
     updateReadyTitle: '有可用更新',
-    updateReadyMessage: count => `有 ${count} 個新 ${count === 1 ? '變更' : '變更'}。`,
+    updateReadyMessage: count => `有 ${count} 個新變更 ${count === 1 ? '變更' : '變更'}。`,
     seeWhatsNew: '查看新增內容',
     errors: {
       elevenLabsNeedsKey: 'ElevenLabs STT 需要 ELEVENLABS_API_KEY。',
@@ -499,7 +499,7 @@ export const zhHant = defineLocale({
         installedTag: '已安裝',
         generatedTag: '生成',
         countCapped: (cap, total) => `顯示 ${cap} / ${total} — 輸入以縮小範圍。`,
-        count: n => `${n} ${n === 1 ? '寵物' : '寵物'}。`,
+        count: n => `${n} 寵物 ${n === 1 ? '寵物' : '寵物'}。`,
         uninstall: name => `解除安裝 ${name}`,
         delete: name => `刪除 ${name}`,
         deleteTitle: name => `刪除 ${name}？`,
@@ -547,7 +547,7 @@ export const zhHant = defineLocale({
       cantUpdate: '此版本無法從應用程式內自行更新。',
       cantReach: '無法連線到更新伺服器。',
       tapCheck: '點選「立即檢查」以尋找更新。',
-      updateReady: count => `新更新已就緒（包含 ${count} 個 ${count === 1 ? '變更' : '變更'}）。`,
+      updateReady: count => `新更新已就緒（包含 ${count} 個變更 ${count === 1 ? '變更' : '變更'}）。`,
       lastChecked: age => `上次檢查：${age}`,
       justNowSuffix: ' · 剛剛',
       automaticUpdates: '自動更新',
@@ -765,7 +765,7 @@ export const zhHant = defineLocale({
       saveServer: '儲存伺服器',
       test: '測試連線',
       testing: '測試中...',
-      testOk: count => `已連線 — 可用 ${count} 個 ${count === 1 ? '工具' : '工具'}`,
+      testOk: count => `已連線 — 可用 ${count} 個工具 ${count === 1 ? '工具' : '工具'}`,
       testFailed: '連線失敗',
       enableServer: name => `啟用 ${name}`,
       disableServer: name => `停用 ${name}`,
@@ -976,7 +976,7 @@ export const zhHant = defineLocale({
       failedSelectCapability: provider => `無法設定 ${provider}`,
       loadingModels: '正在載入模型目錄…',
       modelSectionTitle: '模型',
-      modelCount: count => `${count} ${count === 1 ? '模型' : '模型'}`,
+      modelCount: count => `${count} 模型 ${count === 1 ? '模型' : '模型'}`,
       modelInUse: '使用中',
       modelDefault: '預設',
       modelInactiveHint: '請先選取此後端，才能變更其模型。',
@@ -1127,7 +1127,7 @@ export const zhHant = defineLocale({
       landingHint: '搜尋中心以瀏覽來自官方索引、GitHub 與社群來源的可安裝技能。',
       noResults: '中心內找不到符合的技能。',
       resultCount: (count, ms) =>
-        `${count} 個 ${count === 1 ? '結果' : '結果'} ${ms !== null ? ` in ${ms}ms` : ''}`,
+        `${count} 個結果 ${count === 1 ? '結果' : '結果'} ${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `逾時：${sources}`,
       installed: '已安裝',
       install: '安裝',
@@ -1153,7 +1153,7 @@ export const zhHant = defineLocale({
       policyAllow: '允許安裝',
       policyAsk: '安裝前請檢閱',
       policyBlock: '安裝已遭原則封鎖',
-      findings: count => `${count} 個 ${count === 1 ? '發現' : '發現'}`,
+      findings: count => `${count} 個發現 ${count === 1 ? '發現' : '發現'}`,
       noFindings: '沒有安全發現。',
       installStarted: name => `正在安裝 ${name}...`,
       uninstallStarted: name => `正在解除安裝 ${name}...`,
@@ -2153,7 +2153,7 @@ export const zhHant = defineLocale({
     queuedPaused: count => `${count} 個排隊中 — 已暫停`,
     attachmentOnly: '僅附件回合',
     emptyTurn: '空回合',
-    attachments: count => `${count} 個 ${count === 1 ? '附件' : '附件'}`,
+    attachments: count => `${count} 個附件 ${count === 1 ? '附件' : '附件'}`,
     editingInComposer: '在輸入框中編輯',
     editingQueuedInComposer: '在輸入框中編輯排隊回合',
     queueEdit: '編輯',
@@ -2205,12 +2205,302 @@ export const zhHant = defineLocale({
         description: '說明所選程式碼的運作方式，並連結到關鍵檔案。',
         text: '請解釋這是如何運作的，並告訴我關鍵檔案在哪裡。'
       }
+    },
+    promptLab: {
+      title: '提示詞實驗室',
+      description: '搜尋、依主題瀏覽，或儲存你自己的提示詞。',
+      searchPlaceholder: '尋找提示詞',
+      saved: '已儲存的提示詞',
+      savedEmpty: '尚無已儲存的提示詞',
+      topicsTitle: '主題',
+      showLess: '顯示較少',
+      showMore: '顯示更多',
+      filterAll: '全部',
+      filterCore: 'OpenAmer',
+      filterOwn: '我的',
+      empty: '沒有符合的提示詞',
+      emptyHint: '選擇其他主題或清除搜尋。',
+      newPrompt: '新增提示詞',
+      newPromptTitle: '標題',
+      newPromptBody: '含 [預留位置] 的提示詞文字',
+      savePrompt: '儲存提示詞',
+      cancelPrompt: '取消',
+      bookmark: '收藏提示詞',
+      unsavePrompt: '移除收藏',
+      removePrompt: '刪除提示詞',
+      suggestedByCore: '由 OpenAmer 推薦',
+      createdByYou: '由你建立',
+      insertHint: '在提示詞上會將其插入輸入區',
+      topics: {
+        analyze: '分析',
+        ask: '詢問',
+        assist: '協助',
+        followUp: '後續追蹤',
+        code: '程式碼',
+        create: '建立',
+        edit: '編輯',
+        learn: '學習',
+        optimize: '最佳化',
+        personalize: '個人化',
+        prepare: '準備',
+        troubleshoot: '疑難排解'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: '比較 AI 輔助分析與人工分析在 [purpose] 上的表現：優勢、盲點，以及哪種方法適合哪些情境。',
+          title: '比較 AI 與人工分析'
+        },
+        'compare-options': {
+          body: '列出 [選項 A] 與 [選項 B] 在 [專案] 中依相同標準的優缺點，然後推薦一個並說明理由。',
+          title: '權衡選項 A 與 B'
+        },
+        'compare-history': {
+          body: '比較 [專案或做法] 在 [時間範圍] 的表現，並萃取仍適用的經驗教訓。',
+          title: '比較過去表現'
+        },
+        'summarize-differences': {
+          body: '以表格總結 [工具 1] 與 [工具 2] 在 [使用情境] 的關鍵差異：能力、成本、投入、風險。',
+          title: '總結工具差異'
+        },
+        'root-cause': {
+          body: '分析 [症狀] 並區分根本原因與副作用。對每個假設指出可推翻它的檢查。',
+          title: '區分原因與症狀'
+        },
+        'measure-claim': {
+          body: '我的主張是 [主張]。定義能證明或推翻它的精確量測，然後執行並回報數值。',
+          title: '將主張轉化為量測'
+        },
+        'clarify-scope': {
+          body: '在實作 [任務] 前，問我最能改變設計的五個問題。',
+          title: '建立前先釐清'
+        },
+        'challenge-assumptions': {
+          body: '列出這份計畫對 [area] 的每一項假設，並標明哪些已經驗證、哪些只是猜測。',
+          title: '揭露隱藏的假設'
+        },
+        'whats-missing': {
+          body: '要把 [goal] 稱為完成，還缺什麼？分別指出證據、測試、文件和錯誤處理的缺口。',
+          title: '還缺什麼'
+        },
+        'decision-record': {
+          body: '為 [decision] 寫一份簡短的決策紀錄：背景、考慮過的選項、選擇、後果，以及什麼情況會讓決策轉向。',
+          title: '寫一份決策紀錄'
+        },
+        'second-opinion': {
+          body: '以懷疑的審閱者身分檢視 [plan or code]。你認為它最先會在哪裡出錯？最便宜的防範方法是什麼？',
+          title: '取得第二意見'
+        },
+        'plan-my-day': {
+          body: '把這個專案中未完成的工作按影響力排序，挑出我今天該做的三件事，並說明每件事的理由。',
+          title: '規劃我的一天'
+        },
+        'summarize-thread': {
+          body: '總結這段對話：已做的決定、未解的問題，以及接下來會發生什麼。控制在 150 字以內。',
+          title: '總結此討論串'
+        },
+        'draft-reply': {
+          body: '以我的語氣草擬對 [message] 的回覆：簡短、有事實依據、不廢話。指出我還需要對方提供的那唯一一件事。',
+          title: '草擬回覆'
+        },
+        checklist: {
+          body: '將 [goal] 轉為有序檢查清單，每項附驗證步驟，沒有證據就不能標記為完成。',
+          title: '將此轉為檢查清單'
+        },
+        'meeting-notes': {
+          body: '將這些筆記轉成待辦事項，註明負責人與下一步，然後列出仍未決定的事項。',
+          title: '筆記轉待辦'
+        },
+        'resume-work': {
+          body: '讀取此專案的目前狀態，確切告訴我我們停在哪裡、哪些已驗證，以及唯一的下一個步驟。',
+          title: '從中斷處繼續'
+        },
+        'find-open-todos': {
+          body: '搜尋此專案中的 TODO、FIXME 和半完成的程式碼路徑，再依置之不理的風險排序。',
+          title: '找出未了事項'
+        },
+        'recap-session': {
+          body: '回顧上次關於 [topic] 的工作階段：磁碟上實際變更了什麼、哪些只是口頭聲稱、哪些仍待證明。',
+          title: '回顧上次工作階段'
+        },
+        'catch-up-changes': {
+          body: '顯示此儲存庫自 [日期或提交] 以來的變更，並將行為變更與重構、格式調整分開。',
+          title: '掌握最新變更'
+        },
+        'restore-context': {
+          body: '從儲存庫與筆記重建我對 [task] 的脈絡：它做什麼、如何測試，以及通常在哪裡出錯。',
+          title: '還原我的脈絡'
+        },
+        'code-review': {
+          body: '審查目前變更是否有迴歸、遺漏的邊界情況與缺少的測試。依嚴重程度報告發現，並附上檔案與行號。',
+          title: '程式碼審查'
+        },
+        'implementation-plan': {
+          body: '在動程式碼前寫一份簡短的實作計畫：檔案、變更順序、風險，以及每個步驟如何驗證。',
+          title: '實作計畫'
+        },
+        'explain-this': {
+          body: '說明這如何運作，並指出關鍵檔案：進入點、資料流，以及不明顯的部分。',
+          title: '解釋這段程式碼'
+        },
+        'write-tests': {
+          body: '為這項變更補寫缺少的測試，包括一個在修正前會失敗的測試。執行它們並顯示輸出。',
+          title: '補上缺少的測試'
+        },
+        'find-bug': {
+          body: '找出[symptom]發生的原因。一次只提出一個假設，用測量證明或推翻它，然後才改程式碼。',
+          title: '找出錯誤'
+        },
+        'tighten-diff': {
+          body: '把這項變更縮減到能解決問題的最小差異。列出你會省略的內容及原因。',
+          title: '讓差異保持精簡'
+        },
+        'scaffold-feature': {
+          body: '端到端搭建[feature]骨架：資料模型、進入點、測試與文件。列出你建立的每個檔案名稱。',
+          title: '搭建功能骨架'
+        },
+        'write-readme': {
+          body: '為這個專案撰寫 README：它做什麼、如何執行、如何驗證正常運作，以及已知限制。',
+          title: '撰寫 README'
+        },
+        'api-endpoint': {
+          body: '為[resource]新增端點：路由、驗證、錯誤情況，並為每種情況寫一個測試。遵循現有模式。',
+          title: '新增端點'
+        },
+        'ui-component': {
+          body: '用現有基礎元件建構[component]：載入、空白、錯誤與完整狀態，以及鍵盤操作。',
+          title: '建置 UI 元件'
+        },
+        'sample-data': {
+          body: '為 [entity] 產生逼真的範例資料：20 筆資料，涵蓋 UI 必須能承受的邊緣案例。',
+          title: '產生範例資料'
+        },
+        'rename-across': {
+          body: '將 [old name] 重新命名為 [new name]，套用到所有使用處，包括測試、文件與設定。編輯前先顯示清單。',
+          title: '在整個程式碼庫中重新命名'
+        },
+        'extract-function': {
+          body: '將 [block] 擷取為具名函式並加上測試。保持行為不變，並說明名稱為何恰當。',
+          title: '擷取函式'
+        },
+        'migrate-api': {
+          body: '將 [call site] 遷移至 [new API]。列出所有行為差異，並為每項差異加上測試。',
+          title: '遷移至新的 API'
+        },
+        'update-deps': {
+          body: '將 [dependency] 更新至最新相容版本，執行檢查，並回報哪些地方出錯以及修正它們的差異。',
+          title: '更新相依套件'
+        },
+        'format-pass': {
+          body: '在 [path] 上執行格式化工具，並獨立成一次提交，讓下一次真正的變更易於閱讀。證明差異僅涉及格式。',
+          title: '僅格式整理'
+        },
+        'tour-codebase': {
+          body: '帶我導覽這個程式碼庫：最能說明整體的五個檔案，依正確順序，每個檔案一句話。',
+          title: '導覽程式碼庫'
+        },
+        'teach-concept': {
+          body: '教我[概念]，從我已經了解的[相關事物]開始，附一個實作範例和一個陷阱。',
+          title: '教我這個概念'
+        },
+        'trace-dataflow': {
+          body: '追蹤[值]從進入系統到被儲存與呈現的過程。每個環節都要指出檔案和函式。',
+          title: '追蹤資料流'
+        },
+        'quiz-me': {
+          body: '用五個難度漸增的問題測驗我[主題]，再解釋我答錯的題目。',
+          title: '測驗我'
+        },
+        'reading-list': {
+          body: '給我一份關於[主題]的簡短閱讀清單：先列第一手資料，並說明每項能回答什麼、不能回答什麼。',
+          title: '精選閱讀清單'
+        },
+        'profile-hotpath': {
+          body: '剖析[路徑或函式]，列出前三項成本並附上數字。在重複測量前不要變更任何內容。',
+          title: '剖析熱路徑'
+        },
+        'reduce-tokens': {
+          body: '將 [提示或請求] 的詞元成本減半，同時不失去會改變答案的部分。顯示前後對照。',
+          title: '降低詞元成本'
+        },
+        'cache-plan': {
+          body: '為 [呼叫] 設計快取：鍵、失效、過期風險，以及證明不會發生讀取過期資料的測試。',
+          title: '加入快取'
+        },
+        'query-tuning': {
+          body: '讓 [查詢] 更快，並顯示前後執行計畫。若計畫未變，說明並停止。',
+          title: '調校查詢'
+        },
+        'bundle-size': {
+          body: '說明是什麼讓 [打包檔] 增加了 [大小]，並在不改變行為的前提下移除它。證明大小差異。',
+          title: '縮小打包檔'
+        },
+        'set-tone': {
+          body: '從現在起用 [語氣，例如直接簡短] 回答。程式碼與提交訊息保留英文。',
+          title: '設定語氣'
+        },
+        'set-format': {
+          body: '先回答結果，再最多三行佐證。不要開場白，結尾也不要摘要。',
+          title: '設定回答格式'
+        },
+        'define-boundaries': {
+          body: '記住這個專案的規則：永遠[這樣做]，絕不[那樣做]。之後直接套用，不必再問。',
+          title: '定義該做與不該做'
+        },
+        'remember-context': {
+          body: '將此存為長期脈絡：[事實]。在未來工作階段直接使用，無須再問。',
+          title: '記住此脈絡'
+        },
+        'explain-my-style': {
+          body: '閱讀我最近的訊息，用五點描述我的工作風格，再告訴我你該改變什麼來配合。',
+          title: '讀取我的風格'
+        },
+        'release-checklist': {
+          body: '為[版本]撰寫發行檢查清單：哪些已驗證、哪些要交付、哪些要公告，以及復原觸發條件。',
+          title: '發行檢查清單'
+        },
+        'migration-plan': {
+          body: '為[變更]撰寫移轉計畫：步驟順序、哪些可安全重複執行，以及如何驗證每個階段。',
+          title: '移轉計畫'
+        },
+        'test-plan': {
+          body: '為[功能]撰寫測試計畫：重要案例、每個案例各一個測試，以及你會先寫哪一個。',
+          title: '測試計畫'
+        },
+        'risk-register': {
+          body: '列出 [plan] 的風險，並為每項風險說明可能性、影響與成本最低的早期訊號。',
+          title: '風險登錄表'
+        },
+        'rollback-plan': {
+          body: '為 [change] 撰寫復原計畫：確切的復原步驟、必須保留的資料，以及如何證明復原成功。',
+          title: '復原計畫'
+        },
+        'debug-repro': {
+          body: '建立 [bug] 的最小重現案例並展示其失敗。重現案例可靠之前不要修正。',
+          title: '建立重現案例'
+        },
+        'read-stacktrace': {
+          body: '閱讀此堆疊追蹤，指出第一個屬於我們的堆疊幀，並說明當時程式碼處於什麼狀態。',
+          title: '閱讀堆疊追蹤'
+        },
+        'flaky-test': {
+          body: '找出 [test] 為何不穩定：是時序、共用狀態還是環境問題？回報證據，然後修正根本原因。',
+          title: '處理不穩定測試'
+        },
+        'env-diff': {
+          body: '比較 [thing] 可運作與失敗的環境：版本、路徑、環境變數、權限。',
+          title: '比較環境'
+        },
+        'recover-state': {
+          body: '此狀態損壞：[symptom]。確定哪些仍然完好，先備份，然後一步一步可驗證地修復。',
+          title: '恢復損壞的狀態'
+        }
+      }
     }
   },
   statusStack: {
     agents: '代理',
     background: count => `${count} 個背景任務`,
-    subagents: count => `${count} 個 ${count === 1 ? '子代理' : '子代理'}`,
+    subagents: count => `${count} 個子代理 ${count === 1 ? '子代理' : '子代理'}`,
     todos: (done, total) => `任務 ${done}/${total}`,
     running: '執行中',
     stop: '停止',
@@ -2292,7 +2582,7 @@ export const zhHant = defineLocale({
     availableBodyNoChangelog: '已有新版本可用。此安裝方式無法顯示更新日誌。',
     updateNow: '立即更新',
     maybeLater: '稍後再說',
-    moreChanges: count => `+ 包含更多 ${count} 個 ${count === 1 ? '變更' : '變更'}。`,
+    moreChanges: count => `+ 包含更多 ${count} 個變更 ${count === 1 ? '變更' : '變更'}。`,
     manualTitle: '從終端機更新',
     manualBody: '您是從命令列安裝的 OpenAmer，因此更新也需要在那裡執行。請將此指令貼到終端機：',
     manualPickedUp: '下次啟動 OpenAmer 時會使用新版本。',
@@ -2554,7 +2844,7 @@ export const zhHant = defineLocale({
       restart: '重新啟動',
       update: '更新',
       updateInProgress: '更新中',
-      commitsBehind: (count, branch) => `${count} ${count === 1 ? '提交' : '提交'} 落後於 ${branch}`,
+      commitsBehind: (count, branch) => `${count} 提交${count === 1 ? '提交' : '提交'} 落後 ${branch}`,
       desktopVersion: version => `OpenAmer 桌面版 v${version}`,
       backendVersion: version => `後端 v${version}`,
       clientLabel: version => `用戶端 v${version}`,
@@ -2582,7 +2872,7 @@ export const zhHant = defineLocale({
       agents: '代理',
       closeAgents: '關閉代理',
       openAgents: '開啟代理',
-      subagents: count => `${count} 個 ${count === 1 ? '子代理' : '子代理'}`,
+      subagents: count => `${count} 個子代理 ${count === 1 ? '子代理' : '子代理'}`,
       failed: count => `${count} 個失敗`,
       running: count => `${count} 個執行中`,
       cron: '排程',
@@ -3217,7 +3507,7 @@ export const zhHant = defineLocale({
       },
       kawaii: {
         headlines: [
-          '嗨يي！準備好幫忙了！(^_^)',
+          '嗨！隨時為你效勞！(^_^)',
           'openamer-chan 在這裡！<3',
           '讓我們一起寫代碼吧！！:3',
           '等待你的願望~',

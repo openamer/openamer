@@ -2129,7 +2129,297 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
     previewLabel: label => `Forskoða ${label}`,
     couldNotPreview: label => `Kundi ikki forskoða ${label}`,
     removeAttachment: label => `Strika ${label}`,
-    url: 'URL…'
+    url: 'URL…',
+    promptLab: {
+      title: 'Promptlaboratorium',
+      description: 'Søg, browse eftir emni, ellað løgdu tínar eignar promptir.',
+      searchPlaceholder: 'Finn promptir',
+      saved: 'Løgdu promptir',
+      savedEmpty: 'Ongin løgdu promptir enn',
+      topicsTitle: 'Emni',
+      showLess: 'Vís minna',
+      showMore: 'Vís meira',
+      filterAll: 'Øll',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Mínar',
+      empty: 'Ongin promptir passa',
+      emptyHint: 'Vel eitt annað emni ellað tøm leitingina.',
+      newPrompt: 'Nýggja prompt',
+      newPromptTitle: 'Heiti',
+      newPromptBody: 'Prompttekstur við [placeholders]',
+      savePrompt: 'Løg prompt',
+      cancelPrompt: 'Avbryt',
+      bookmark: 'Bókamerkja prompt',
+      unsavePrompt: 'Tak bókamerki burt',
+      removePrompt: 'Sletta prompt',
+      suggestedByCore: 'Mælt av OpenAmer',
+      createdByYou: 'Stofnad av tí',
+      insertHint: 'á eini prompt setur honina í skrivaranum',
+      topics: {
+        analyze: 'Greina',
+        ask: 'Spyr',
+        assist: 'Hjálp',
+        followUp: 'Fylg upp',
+        code: 'Kóði',
+        create: 'Skapa',
+        edit: 'Rætta',
+        learn: 'Lær',
+        optimize: 'Betra',
+        personalize: 'Ger persónligt',
+        prepare: 'Fyrireika',
+        troubleshoot: 'Feilgreina'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Samanber AI-stuðlaða greining við handgreining fyri [purpose]: styrkir, blindir blettir, og hvørja hátt er best í hvørjum føri.',
+          title: 'Samanber AI við handgreining'
+        },
+        'compare-options': {
+          body: 'Set upp fyrimunir og vansar við [Option A] og [Option B] fyri [project] ímóti somu kriterium, og mæl so ein við orsøk.',
+          title: 'Viga møguleika A og B'
+        },
+        'compare-history': {
+          body: 'Samanber hvussu [projects or approaches] hava gingið yvir [time range] og tak út lærdomarnar, sum enn eiga við.',
+          title: 'Samanber fyrri frammistøðu'
+        },
+        'summarize-differences': {
+          body: 'Greið frá høvuðsmuninum millum [tool 1] og [tool 2] fyri [use case] í eini töflu: førleiki, kostnaður, arbeiði, vandi.',
+          title: 'Greið frá tólsmuni'
+        },
+        'root-cause': {
+          body: 'Greina [symptom] og skil grundorsøk frá fylgifyri. Nevn fyri hvørja tilgátu tað eftirlitið, sum kundi avsannað hana.',
+          title: 'Skil orsøk frá symptomi'
+        },
+        'measure-claim': {
+          body: 'Mín ítøka er [claim]. Ásett ta nágreiniligu mátingina, sum kundi prógvað ella avsannað hana, koyr hana so og greið frá talinum.',
+          title: 'Ger ítøku til máting'
+        },
+        'clarify-scope': {
+          body: 'Áðrenn tú setur [task] í verk, spyr meg teir fimm spurningarnar, sum svarini á teimum broyta sniðið mest.',
+          title: 'Greið frá áðrenn tú byggir'
+        },
+        'challenge-assumptions': {
+          body: 'List øllar fortreyðingar, sum henda planurin gør um [area]. Mark hvørjar eru verifiseraðar, og hvørjar eru gisk.',
+          title: 'Leggja skjuldar fortreyðingar fram'
+        },
+        'whats-missing': {
+          body: 'Hvat manglar her for at [goal] skal kunna kallast gjørt? Nevn manglin í sönnan, prófum, skjøllum og feilvirkjun hvør um seg.',
+          title: 'Hvat manglar enn'
+        },
+        'decision-record': {
+          body: 'Skriv eitt stutt skjøl um [decision]: samvør, møguleikar við skuldið, val, avleiðingar og hvat føri hana.',
+          title: 'Skriv eitt skjøl'
+        },
+        'second-opinion': {
+          body: 'Verð sum skeptiskur gjøgvi av [plan or code]. Hvar vilt tú halda, at tað brýt fyrist, og hvat er billigasta varningin móti tí?',
+          title: 'Fá eina aðra opinions'
+        },
+        'plan-my-day': {
+          body: 'Raða opna arbeiðinum í hesum projekti eftir ávirking og vel tey trý tingini, sum eg skulu gera í dag, við orsøk fyri hvørja.',
+          title: 'Planlegg dagin mína'
+        },
+        'summarize-thread': {
+          body: 'Sam summarar samtaluna: avgørdir, opnar spurningar og hvat hendir næst. Halda undir 150 orðum.',
+          title: 'Sam summarar tráðin'
+        },
+        'draft-reply': {
+          body: 'Skriv svar til [message] í míni rødd: stutt, sannfrótt, ongin fylling. Nevn eitt ting, sum eg enn týni frá teimum.',
+          title: 'Skriv eitt svar'
+        },
+        checklist: {
+          body: 'Gera [goal] til eina raðaða punktalista við einum verifiseringarsteppi fyri hvørt punkt, so eingin kann merkjast gjørdan uttan sönnan.',
+          title: 'Gera hetta til eina lista'
+        },
+        'meeting-notes': {
+          body: 'Gera hesar notatir til arbeiðspunktum við eigara og næsta skref, og list síðan hvat enn er uavgjørt.',
+          title: 'Notatir til arbeið'
+        },
+        'resume-work': {
+          body: 'Les núverandi støðu hesum projekti og fortel mær nákvægt hvar við støðdu, hvat er verifisert, og hvat eitt næsta skref er.',
+          title: 'Fara fram har við støðdu'
+        },
+        'find-open-todos': {
+          body: 'Leita í hesum projekti eftir TODO, FIXME og hálvgjørdum kóðavegum, og raða teimum síðan eftir áhættu, um tey verða eftirlatin.',
+          title: 'Finn opnar endar'
+        },
+        'recap-session': {
+          body: 'Gera sam yvirfaring um seinstu setan um [topic]: hvat broyttist á diskinum, hvat varð bara helst sagt, og hvat enn eigir at verða próvað.',
+          title: 'Yvirfaring um seinstu setan'
+        },
+        'catch-up-changes': {
+          body: 'Vís mær hvat broyttist í hesum repo síðan [date or commit] og skilja broytingar í atferð frá refaktorering og formáting.',
+          title: 'Far í takt við broytingar'
+        },
+        'restore-context': {
+          body: 'Endurreis mítt samhengi fyri [task] úr repo-inum og notunum: hvat tað ger, hvussu tað verður testað, og hvar tað vanliga brestur.',
+          title: 'Endurreis mítt samhengi'
+        },
+        'code-review': {
+          body: 'Far gjøgnum verandi broyting fyri regressionir, gloymda jaðartilfelli og manglandi testir. Rapportera funn eftir álvara, við fílu og linju.',
+          title: 'Kotugjáning'
+        },
+        'implementation-plan': {
+          body: 'Skriva eina stutta implementeringarætlan áðrenn tú rørur við kotuni: fílur, røð av broytingum, vandamøguleikar, og hvussu hvørt stig verður staðfest.',
+          title: 'Implementeringarætlan'
+        },
+        'explain-this': {
+          body: 'Forklára hvussu hetta virkar og vís mær á týdningarmiklu fílurnar: inngangspunkt, dátaflæði og tann ósjónleika partin.',
+          title: 'Forklára hesa kotuna'
+        },
+        'write-tests': {
+          body: 'Skriva tær testir, sum henda broytingin manglar, harundir eina sum fellur áðrenn rættingina. Koyr tær og vís útskrivingina.',
+          title: 'Skriva tær manglandi testirnar'
+        },
+        'find-bug': {
+          body: 'Finn út hví [symptom] hendir. Set eina hypotesu fram í senn, prógva hana ella avdraga við máting, og broyt fyrst tá kotuna.',
+          title: 'Finn feilin'
+        },
+        'tighten-diff': {
+          body: 'Minka hesa broytingina til minsta diff, sum loysir trupulleikan. Lista hvat tú vildi sleppt og hví.',
+          title: 'Halt diffið lítið'
+        },
+        'scaffold-feature': {
+          body: 'Skapa [feature] frá enda til enda: dátamodell, inngangspunkt, testir og dokumentatión. Nevn hvørja fílu tú skapar.',
+          title: 'Skapa eina funksjón'
+        },
+        'write-readme': {
+          body: 'Skriva eina README fyri hetta verkætlan: hvat tað ger, hvussu tað verður koyrt, hvussu tú vísir at tað virkar, og kendar avmarkingar.',
+          title: 'Skriva README'
+        },
+        'api-endpoint': {
+          body: 'Legg ein endapunkt aftrat fyri [resource]: ruta, váttan, feilstilfelli og ein test fyri hvørt tilfelli. Fylg verandi mynstur.',
+          title: 'Legg ein endapunkt aftrat'
+        },
+        'ui-component': {
+          body: 'Bygg [component] við verandi grundstøðum: støður fyri innlesing, tóm, feil og full, umframt atgongd við knappaborði.',
+          title: 'Bygg ein UI-komponent'
+        },
+        'sample-data': {
+          body: 'Ger realistiska sýnidáta fyri [entity]: 20 raðir, sum avdúka jaðartilfellini, sum UI má klára.',
+          title: 'Ger sýnidáta'
+        },
+        'rename-across': {
+          body: 'Endra [old name] til [new name] øllst, inkl. test, skjal og stilling. Vís lista før útskift.',
+          title: 'Endra í heildar kóðabúð'
+        },
+        'extract-function': {
+          body: 'Flyt [block] til einna heitað funksjón við test. Halda atferli jónt og segja, kvoyð heitið er rætt.',
+          title: 'Flyt einna funksjón'
+        },
+        'migrate-api': {
+          body: 'Migrera [call site] til [new API]. Listi allar atferlisbeygjur og testir hvørja.',
+          title: 'Migrera til ný API'
+        },
+        'update-deps': {
+          body: 'Oppdater [dependency] til nýsta samhæmdu útgávu, keyrra tjekk, og skrá, hvussu tað broytist við diff, ið lagaði tað.',
+          title: 'Oppdater avhengingar'
+        },
+        'format-pass': {
+          body: 'Keyr formatter á [path] sum ein særvísur commit, so næstu veruliga broyting er lesanlig. Sýna, at diff er bara formattering.',
+          title: 'Formatter-berøgt pass'
+        },
+        'tour-codebase': {
+          body: 'Gev mær lesingstur av hesi kóðabúð: fimm skrár, sum útskýrir størst, í rett rækk, ein setning hvørur.',
+          title: 'Tur kóðabúð'
+        },
+        'teach-concept': {
+          body: 'Lær meg [concept] frá, hvussu eg nú veit um [related thing], við ein arbeiðs dømi og ein fæl.',
+          title: 'Lær meg konseptið'
+        },
+        'trace-dataflow': {
+          body: 'Spor [value] frá innleiðing til lagring og framleiðing. Nøma hvør hop eftir skrá og funksjón.',
+          title: 'Spor gøð'
+        },
+        'quiz-me': {
+          body: 'Prøv meg á [topic] við fimm spurningar, økandi erfiðleika, og útskýr, hvussu eg mis.',
+          title: 'Prøv meg'
+        },
+        'reading-list': {
+          body: 'Gev mær kort lesinglista á [topic]: fyrst primærkeldur, hvørur svarar og hvørur ikki.',
+          title: 'Kurera lesinglista'
+        },
+        'profile-hotpath': {
+          body: 'Profilera [path or function] og næma topp tre kostnaðir við tal. Endra eingin, før mæling er endurtøkuð.',
+          title: 'Profilera hette stíga'
+        },
+        'reduce-tokens': {
+          body: 'Skera tokenkostnað av [prompt or request] til hald, utan at missa partur, sum broytir svar. Sýna før og eftir.',
+          title: 'Skera tokenkostnað'
+        },
+        'cache-plan': {
+          body: 'Designa cache fyri [call]: nøkkel, ugyldiggjøring, úreiðs risku og test, sum beint, at úreiður lesing ikki ger.',
+          title: 'Legg ein cache inn'
+        },
+        'query-tuning': {
+          body: 'Gera [query] skjótari og sýn planen áðrenn og eftir. Um planen ikki breytist, siggja so og stoppa.',
+          title: 'Finstilla spyringina'
+        },
+        'bundle-size': {
+          body: 'Forklár hvør gjørdi [bundle] voksi um [size] og fjerna hetta uttan at breyta atferð. Vís tann mun á stærðina.',
+          title: 'Minska bundlein'
+        },
+        'set-tone': {
+          body: 'Frá nú av svara í [tone, t.d. bein og stutt]. Halt kóða og commits á enskt.',
+          title: 'Set tónin'
+        },
+        'set-format': {
+          body: 'Svara við úrslitinum fyrst, síðan í mestað trí stuðarlínur. Ongin formáli, ongin samandragt at enda.',
+          title: 'Set svarsformátið'
+        },
+        'define-boundaries': {
+          body: 'Minstis reglarnar fyri hetta prosjekt: alltað [do this], aldri [do that]. Nýtt tey uttan at spyrja aftur.',
+          title: 'Defina hvat skal og hvat skal ikki'
+        },
+        'remember-context': {
+          body: 'Goymi hetta sum varanlegan samhengi: [fact]. Brúka tað í framtíðar setum uttan at spyrja.',
+          title: 'Minstis samhengið'
+        },
+        'explain-my-style': {
+          body: 'Les boðini mín síðani og lýst arbeðisstíl mínum í fimm punktum, og siga mér so hvørju tú eig at broyta til at passa hann.',
+          title: 'Les stíl mín'
+        },
+        'release-checklist': {
+          body: 'Skriva útgáguchecklistan fyri [version]: hvat er verifisert, hvat fer út, hvat er kunngjort, og hvat útløysir rollback.',
+          title: 'Útgáguchecklisti'
+        },
+        'migration-plan': {
+          body: 'Skriva flýtingarplanin fyri [change]: røða stiganna, hvat kann tryggja tveygildis keypt, og hvussu verðað hvør stigið.',
+          title: 'Flýtingarplanur'
+        },
+        'test-plan': {
+          body: 'Skriva testplanin fyri [feature]: tey tilfelli sum málta, eitt test fyri hvørt, og hvørja tú hevði skrivað fyst.',
+          title: 'Testplanur'
+        },
+        'risk-register': {
+          body: 'Listar vandatøkin fyri [plan] við sansi, ávirk og tann billigasti fyribyggjandi signal fyri hvørt.',
+          title: 'Vandatøkaregister'
+        },
+        'rollback-plan': {
+          body: 'Skriva rollbackplanin fyri [change]: nøggv stig til baka, hvør data skal varðveita, og hvussu á at próva at rollback virkaði.',
+          title: 'Rollbackplanur'
+        },
+        'debug-repro': {
+          body: 'Bygg ta minstu endurgerð av [bug] og vís at hon feilar. Eingin rætting fyrr enn endurgerðin er álítandi.',
+          title: 'Bygg eina endurgerð'
+        },
+        'read-stacktrace': {
+          body: 'Les hetta stakksporið, nevn fyrstu rammuna ið hoyrir okkum, og sig hvørja støðu kóðin var í á tí punkti.',
+          title: 'Les stakksporið'
+        },
+        'flaky-test': {
+          body: 'Finn út hví [test] er óstøðug: er tað tíð, deild støða ella umhvørvið? Greina frá prógvunum, og rætta so orsøkina.',
+          title: 'Temj eina óstøðuga roynd'
+        },
+        'env-diff': {
+          body: 'Ber saman umhvørvið har [thing] virkar við tað har tað feilar: versjónir, slóðir, umhvørvisbreytur, rættindi.',
+          title: 'Ber umhvørvi saman'
+        },
+        'recover-state': {
+          body: 'Henda støðan er brotin: [symptom]. Finn út hvat enn er heilt, tak eftirrit av tí, og rætta so við einum stigi ið kann sannpróvast í senn.',
+          title: 'Endurheimta eina brotna støðu'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Aðilar',

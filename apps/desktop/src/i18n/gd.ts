@@ -2281,7 +2281,297 @@ Fàg falamh airson a chumail a' bhun-roghainn ${mode}`,
     attachments: count => `${count} ceanglachan${count === 1 ? '' : 's'}`,
     previewLabel: label => `Ro-sheall ${label}`,
     couldNotPreview: label => `Cha b' urrainn dhuinn ro-shealladh ${label}`,
-    removeAttachment: label => `Thoir air falbh ${label}`
+    removeAttachment: label => `Thoir air falbh ${label}`,
+    promptLab: {
+      title: 'Labairt pròmpt',
+      description: 'Rùn lorg, brobhail le cùis, no sàbhail do phròmptan fhèin.',
+      searchPlaceholder: 'Lorg pròmptan',
+      saved: 'Pròmptan air a shàbhaladh',
+      savedEmpty: 'Chan eil pròmptan air a shàbhaladh fhathast',
+      topicsTitle: 'Cùisean',
+      showLess: 'Seall nas lugha',
+      showMore: 'Seall barrachd',
+      filterAll: 'Uile',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Mo',
+      empty: "Chan eil pròmpt a' freagairt",
+      emptyHint: 'Tagh cùis eile no glan an lorgadh.',
+      newPrompt: 'Pròmpt ùr',
+      newPromptTitle: 'Tiotal',
+      newPromptBody: 'Text pròmpt le [àiteachan]',
+      savePrompt: 'Sàbhail an pròmpt',
+      cancelPrompt: 'Cuir àite',
+      bookmark: 'Cuir an pròmpt ann an leabhair-màrc',
+      unsavePrompt: 'Thoir an leabhair-màrc air faladh',
+      removePrompt: 'Sguap an pròmpt',
+      suggestedByCore: 'Mholta le OpenAmer',
+      createdByYou: 'Chrèata leat',
+      insertHint: 'air pròmpt, chuir e ann an t-ùghairr',
+      topics: {
+        analyze: 'Anailis',
+        ask: 'Cuir ceist',
+        assist: 'Cuidich',
+        followUp: 'Leantain',
+        code: 'Còd',
+        create: 'Cruthaich',
+        edit: 'Deasaich',
+        learn: 'Ionn',
+        optimize: 'Optamaiz',
+        personalize: 'Pearsonaich',
+        prepare: 'Uirich',
+        troubleshoot: 'Carachdadh'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Compareadh anailis airson taic AI ri anailis làthaireach airson [purpose]: neartan, lèirsheallan, agus dè an dòigh a bhuannas ann an gach cùis.',
+          title: 'Compareadh AI ri anailis làthaireach'
+        },
+        'compare-options': {
+          body: 'Liostaidh soill agus mi-chùisean [Option A] agus [Option B] airson [project] an aon critèir, an uair sin moladh aon agus an adhbhar.',
+          title: 'Cuir roghainnean A agus B an cuideam'
+        },
+        'compare-history': {
+          body: "Compareadh mar a tha [projects or approaches] a' coileanadh thairis [time range], agus thoir na ceithlean a tha fhathast a' buntainn.",
+          title: 'Compareadh an coileanadh bho chionn'
+        },
+        'summarize-differences': {
+          body: 'Summarizeadh na h-ath-dhiflean mòra eadar [tool 1] agus [tool 2] airson [use case] ann an clàr: comas, cosg, saothair, cunnart.',
+          title: 'Summarizeadh ath-dhiflean nan inneach'
+        },
+        'root-cause': {
+          body: 'Anailisich [symptom] agus dealachadh an adhbhair bho na h-ath-effeachd. Airson gach tomhas, ainmich an dearbhadh a chuir an àite.',
+          title: 'Dealachadh an adhbhair bhon symptom'
+        },
+        'measure-claim': {
+          body: 'Mo chùis is [claim]. Mìnich an tomhas chruinn a chòir a chruthachadh no a chur an àite, an uair sin ruith e agus aithris an àireamh.',
+          title: 'Cuir cùis gu tomhas'
+        },
+        'clarify-scope': {
+          body: 'Mus a chuir thu [task] an gnìomh, cuir na còig ceistean dhomh a chuir an atharrachadh as motha air an dealbhadh.',
+          title: "Soilleirich mus a bhith a' togail"
+        },
+        'challenge-assumptions': {
+          body: 'Liostaich gach uimhneamh a bheir an cuidheann seo mu [area]. Comharraich dè tha dearbhte agus dè tha tomhas.',
+          title: 'Foillsich uimhneamhan folaichte'
+        },
+        'whats-missing': {
+          body: 'Dè tha a dhìth an seo gus an còir [goal] a chruthachadh? Ainmich bearnaichean ann an fianais, deuchainn, sgrìobhainne agus lànaireachd air leth.',
+          title: 'Dè tha fhathast a dhìth'
+        },
+        'decision-record': {
+          body: 'Scrìobh clàr co-dhùnnaich goirid air [decision]: co-theamh, roghainnean a thúradh, roghnadh, buidhighean, agus dè a chuir e air a chùl.',
+          title: 'Scrìobh clàr co-dhùnnaich'
+        },
+        'second-opinion': {
+          body: 'Dèan aithrisiche skeptical air [plan or code]. Àite càite a bhriste e an toiseach, agus dè an t-èidim as motha a chumadh sin?',
+          title: 'Faigh beachd eile'
+        },
+        'plan-my-day': {
+          body: 'Cuir an obair fosgailte ann an am pròisekt seo ann òrdeim buaidh, agus tagh na trì rùgan a bu chòir mi a dhèanamh an-diugh, le an adhbhar airson gach aon.',
+          title: 'Planadh mo latha'
+        },
+        'summarize-thread': {
+          body: 'Geàrrachdum an choinneachais seo: co-dhùnnaichean a rinneadh, ceistean fosgailte, agus an ath rud. Cuir e fo 150 facal.',
+          title: 'Geàrrachdum an t-snàthain seo'
+        },
+        'draft-reply': {
+          body: 'Ceap freagairt gu [message] ann am mo guth: goirid, fìrinneach, gun fhill. Ainmich an aon rud a tha mi fhathast a riaghaint uathu.',
+          title: 'Ceap freagairt'
+        },
+        checklist: {
+          body: 'Cuir [goal] ann an liosta riaghaireachd air òrdeim, le ceum dearbhaidh air gach nì, airson nach urrain aon rud a mharcadh mar chrìochnaichte gun fianais.',
+          title: 'Cuir seo ann an liosta riaghaireachd'
+        },
+        'meeting-notes': {
+          body: 'Cuir na notaichean seo ann an gairmean gnìomh le uachdarach agus an ath cheum, agus an uair sin liostaich dè tha fhathast gun chinntich.',
+          title: 'Notaichean gu gnìomhan'
+        },
+        'resume-work': {
+          body: 'Leugh staid an am pròisekt seo agus innis dhom gu cunbheach a stadadh sinn, dè tha dearbhte, agus an aon ath cheum.',
+          title: 'Lean air oir far an stadadh sinn'
+        },
+        'find-open-todos': {
+          body: 'Rùraich am pròisekt seo airson TODO, FIXME agus slighean còd leth-shìthte, agus cuir an òrdeadh ann an rèiteachadh air an dèanann iad.',
+          title: 'Find dreuchdan fosgailte'
+        },
+        'recap-session': {
+          body: 'Ath-thusaich an uair mu dheireadh air [topic]: dè a chuir athair air an diall, dè a chàraidh ann an cànan a-mhàin, agus dè a tha fhathast a riaghaint pròif.',
+          title: 'Ath-thusaich an uair mu dheireadh'
+        },
+        'catch-up-changes': {
+          body: 'Seòr dhom na tha a chuir athair ann an stòr seo bho [date or commit], agus dealachadh athruithe giùlan bho ath-sgrìobhadh agus cruthachadh.',
+          title: 'Cuir an eis air atharrachaidhean'
+        },
+        'restore-context': {
+          body: "Ath-thog mo chùis airson [task] bho na repositoraidh agus na notaichean: dè a tha e a' dèanamh, mar a thèar am fòghlam ann, agus càite a bhriseas e as a' chionn.",
+          title: 'Ath-thog mo chùis'
+        },
+        'code-review': {
+          body: "Thoir sùil air an atharrachadh reatha airson regressions, cùisean iomaill air a' leigheasadh agus deuchtaichean a chionn. Aithris na lèirinn air a' chionn, le am faidhle agus an loine.",
+          title: 'Sùil air an còd'
+        },
+        'implementation-plan': {
+          body: "Sgrìobh plan goirid de thalachadh mus lean thu an còd: faidhlean, òrdugh nan atharrachaidhean, cùisean, agus mar a thèar gach ceum a' chruthachadh.",
+          title: 'Plan thalachadh'
+        },
+        'explain-this': {
+          body: 'Mìnich mar a tha seo ag obair agus thoir orra na faidhlean chud: puirt ionntrigidh, sruth dàta, agus an pàirt nach eil furasta a chleachdadh.',
+          title: 'Mìnich an còd seo'
+        },
+        'write-tests': {
+          body: "Sgrìobh na deuchtaichean a tha a chionn air an atharrachadh seo, a' gabhail aon a' chrionn roimh an leigheas. Ruith iad agus thoir na h-àiteachadh.",
+          title: 'Sgrìobh na deuchtaichean a chionn'
+        },
+        'find-bug': {
+          body: 'Find cò dè as a thig [symptom]. Foirmich aon bhochdachd aig aon am, cruthach no cuir às e le tomhais, agus atharraich an còd a-mhàin an uair sin.',
+          title: 'Find am mearachd'
+        },
+        'tighten-diff': {
+          body: "Lùghdaich an atharrachadh seo chun an eadar-dhealachadh as lugha a tha a' fuireachadh an duilgheadas. Liostaich na tha a chuir thu às agus carson.",
+          title: 'Fàigh an eadar-dhealachadh beag'
+        },
+        'scaffold-feature': {
+          body: 'Tog [feature] bho cheann gu cuideachd: môrail dàta, puirt ionntrigidh, deuchtaichean agus sgrìobhainn. Ainmich gach faidhle a chruthachadh.',
+          title: 'Tog feart'
+        },
+        'write-readme': {
+          body: "Sgrìobh README airson a' phròject seo: dè a tha e a' dèanamh, mar a ruith thu e, mar a chruthaich thu gu bheil e ag obair, agus na crìochan aithnichte.",
+          title: 'Sgrìobh an README'
+        },
+        'api-endpoint': {
+          body: 'Cuir crìoch-air-beinn ris airson [resource]: slighe, dearbhadh, cùisean mhearachd agus deuchtaich airson gach cùis. Lean na patairnean a tha ann.',
+          title: 'Cuir crìoch-air-beinn ris'
+        },
+        'ui-component': {
+          body: "Tog [component] leis na bun-stuthan a tha ann: stàitean airson luchdadh, falamh, mearachd agus làn, a thuilleadh ruigsin a' mheàin-lurach.",
+          title: 'Tog pàirt de eadar-obair'
+        },
+        'sample-data': {
+          body: "Cruthaich dàta sampadh fìor-ghàidh airson [entity]: 20 sreath a tha a' foillseachadh na cùisean iomaill a tha an t-eadar-obair a' gabhail ris.",
+          title: 'Cruthaich dàta sampadh'
+        },
+        'rename-across': {
+          body: 'Athsain [old name] gu [new name] anns a h-uile àite far an annsaidh e, a’ a şekilde tests, sgrìobhainnean agus config. Seall an liosta mus dèanadh atharrachadh.',
+          title: 'Athsain thar a’ chòda-bhasis'
+        },
+        'extract-function': {
+          body: 'Tarraing [block] a-mach gu bhith na fhunsan ainmeil le test. Cùm an giùlan an aon agus innis carson a tha an ainm ceart.',
+          title: 'Tarraing funsan a-mach'
+        },
+        'migrate-api': {
+          body: 'Lùthaich [call site] gu [new API]. Liosta gach eadar-dhealachas giùilain agus cùm gach aneam le test.',
+          title: 'Lùthaich gu an API ùr'
+        },
+        'update-deps': {
+          body: 'Ùirnich [dependency] gu an t-sionead is ùire a tha coimhereach, ruith na sgrùdaidhean, agus innis dè a bhris còmhla ris an diff a chaidh a shocrachadh.',
+          title: 'Ùirnich dependencies'
+        },
+        'format-pass': {
+          body: 'Ruith an formatter air [path] mar commit sònraichte gus am bi an atharrachadh fìor earbsa inleigible. Pròbaigh gu bheil an diff a’ buntainn ri formatting amhach.',
+          title: 'Pass formatter-amhach'
+        },
+        'tour-codebase': {
+          body: 'Thoir turnas leughaidh dhomh den chòda-bhasis seo: na còig faìlean a mhìnicheas a’ mhòr-chuid dhi, san òrder ceart, le aon sentence gach aneam.',
+          title: 'Turnas an chòda-bhasis'
+        },
+        'teach-concept': {
+          body: 'Tèig [concept] dhomh a’ tòiseachadh bho na tha fios agam mu [related thing], le aon eisimpleir obrachail agus aon traip.',
+          title: 'Tèig an bun-bheachd dhomh'
+        },
+        'trace-dataflow': {
+          body: 'Lorg [value] bho an àite far an tòisich e anns an t-siostam gu an àite far an tèid e a sàbhaladh agus a thaisbeanadh. Ainmich gach leap air faìle agus funsan.',
+          title: 'Lorg sruth an dàta'
+        },
+        'quiz-me': {
+          body: 'Cuir ceist dhomh air [topic] le còig ceistean a tha a’ fàs nas dùisighe, an uair sin mìnich na ceistean a chaidh an cailleadh.',
+          title: 'Cuir ceist dhomh'
+        },
+        'reading-list': {
+          body: 'Thoir liosta leughaidh goirid dhomh air [topic]: stòran primary an toiseach, agus airson gach aneam, dè a tha e a’ freagairt agus dè nach eil e a’ freagairt.',
+          title: 'Curate liosta leughaidh'
+        },
+        'profile-hotpath': {
+          body: 'Pròifile [path or function] agus ainmich na trì cosgaisean as motha le àireamhan. Na atharraich dad gus am tèid an tomhas ath-aithris.',
+          title: 'Pròifile an t-slighe teth'
+        },
+        'reduce-tokens': {
+          body: 'Lugaich cosgais token [prompt or request] gu leth gun caill an t-àitean a tha a’ gluasad an freagairt. Seall an t-àite mus dèanadh agus an dèidh.',
+          title: 'Lugaich cosgais token'
+        },
+        'cache-plan': {
+          body: 'Dealbhnaich an cache airson [call]: iuchair, invalidation, cunnart staleness agus an test a phròbaigheas nach urrainn le leughadh stale tachairt.',
+          title: 'Cuir cache ris'
+        },
+        'query-tuning': {
+          body: 'Dèan [query] nas luatha agus seòrn an plan roimhe agus às dèidh. Mura atharraich an plan, innis sin agus stad.',
+          title: 'Tuna an ceist'
+        },
+        'bundle-size': {
+          body: 'Mìnich dè thug [bundle] air fhaobhadh le [size] agus thoir e air gun atharrachadh ann an giomnach. Dearbhadh an ùidhe eadar-dhealachaidh.',
+          title: 'Lùghdaich an pasgan'
+        },
+        'set-tone': {
+          body: 'O seo bho nis air an fhreagairt ann an [tone, e.g. blunt and short]. Thoir còd agus commits ann an Beurla.',
+          title: 'Suidhich an tone'
+        },
+        'set-format': {
+          body: 'Freagair leis an toradh an toiseach, uair nach còrr na trì loidhean taic. Gun bhriseadh-tòiseach, gun cho-dhùnadh aig an deireadh.',
+          title: 'Suidhich cruth na freagairt'
+        },
+        'define-boundaries': {
+          body: 'Cuimhnich na rioglan sin airson an pròjecta: an-còir [do this], a-riochdach [do that]. Cuir iad an gnìomh gun fhaighneachadh a-rithist.',
+          title: 'Sòrhaich na tha agus na nach eil'
+        },
+        'remember-context': {
+          body: 'Suidhich seo mar thèam-pàrta: [fact]. Cleachd e ann an seachdan ri teachdach gun fhaighneachadh.',
+          title: 'Cuimhnich an tèam-pàrta seo'
+        },
+        'explain-my-style': {
+          body: 'Leugh na teachdan mu dheireadh agus mìnich an stiùl obair agam ann an còig puing, an uair sin innis dè bu chòir dhuit atharrachadh airson freagairt ri.',
+          title: 'Leugh an stiùl agam'
+        },
+        'release-checklist': {
+          body: "Sgrìobh an liosta-sgrùdadh eisidh airson [version]: dè tha air a dhèarbhadh, dè tha a' faladh, dè tha air a chur an comhair, agus an tros-sguabhadh air a thionn.",
+          title: 'Liosta-sgrùdadh eisidh'
+        },
+        'migration-plan': {
+          body: "Sgrìobh a' phlan imirce airson [change]: òrdugh nan ceuman, dè a' ruith gu math dà thuras, agus mar a chuir thu gach athairheachd air a dhèarbhadh.",
+          title: 'Plan imirce'
+        },
+        'test-plan': {
+          body: "Sgrìobh a' phlan deuchainn airson [feature]: na cùisean a tha càramh, deuchainn air leth dhaibh, agus an tè a sgrìobh thu an toiseach.",
+          title: 'Plan deuchainn'
+        },
+        'risk-register': {
+          body: 'Liostaich na cunnartan aig [plan] le dèanadas, buaidh agus an comharra as lugha a tha air a chrath as tù.',
+          title: 'Clàr nan cunnartan'
+        },
+        'rollback-plan': {
+          body: "Sgrìobh a' phlan tros-sguabhadh airson [change]: na ceuman ceart air a chùl, dè dàta a tha air a chumail, agus mar a chuir thu an uilleadh air a dhèarbhadh.",
+          title: 'Plan tros-sguabhadh'
+        },
+        'debug-repro': {
+          body: 'Cruthaich an ath-atharrang as lugha de [bug] agus seòr e mar a dh’fhàillig. Chan eil ath-chuinge mus an ath-atharrang a bhith cinnteach.',
+          title: 'Cruthaich ath-atharrang'
+        },
+        'read-stacktrace': {
+          body: 'Leugh an stac-trace seo, ainmich a’ chiad frèam a tha againn, agus innis dè an staid ann an robh an còd aig an uair sin.',
+          title: 'Leugh an stac-trace'
+        },
+        'flaky-test': {
+          body: 'Faigh a-mach carson a tha [test] neo-èireannach: is e an t-ama, an staid roinnte no an àrainneachd? Aithis an t-ionadraideachd, an uair sin ceannaich an adhbhar.',
+          title: 'Cum an deuchtest neo-èireannach fo smachd'
+        },
+        'env-diff': {
+          body: 'Coimpiutair an àrainneachd ann an obraich [thing] leis an fhear ann a dh’fhàillig: na dreachdan, na slighean, na h-atharrachdan àrainneachd, na còirichean.',
+          title: 'Coimpiutair àrainneachdan'
+        },
+        'recover-state': {
+          body: 'Tha an staid seo briste: [symptom]. Sòrnaich dè a tha fhathast ann an riobachd, dèan còrsairt air, an uair sin ath-chuinge le aon cheum a ghabhas a chinntich.',
+          title: 'Ath-chuinge staid briste'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Àidseantan',

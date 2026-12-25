@@ -1970,7 +1970,297 @@ export const nv = defineLocale({
     attachments: count => `${count} naaltsoos bee sidá${count === 1 ? '' : 's'}`,
     previewLabel: label => `Áłtsé yíníłʼį́ ${label}`,
     couldNotPreview: label => `No se pudo previsualizar ${label}`,
-    removeAttachment: label => `Eliminar ${label}`
+    removeAttachment: label => `Eliminar ${label}`,
+    promptLab: {
+      title: 'Prompt gomaha',
+      description: "Dííshjįį́, naaltsoos yee' nitsékees yee' hólǫ́, doodago nitsékees níní ályaa níkéyah.",
+      searchPlaceholder: "Nitsékees yee' hólǫ́",
+      saved: 'Nitsékees níkéyah',
+      savedEmpty: "Nitsékees níkéyah doo yit'į́ yet.",
+      topicsTitle: 'Naaltsoos',
+      showLess: "Ts'éiyá'íí yilt'e' doo",
+      showMore: "Ts'éí'ał yilt'e' doo",
+      filterAll: "T'ááłádei",
+      filterCore: 'OpenAmer',
+      filterOwn: 'Shá',
+      empty: 'Prompt doo hólǫ́',
+      emptyHint: "Naaltsoos yííł'į́ yee' hodíílnih dóó dííshjįį́ yooł'į́į́ł.",
+      newPrompt: "Prompt t'ááłádei",
+      newPromptTitle: "Yá'átʼééh",
+      newPromptBody: "Prompt yá'átʼééh [placeholders] doo bąąh dahólǫ́",
+      savePrompt: 'Prompt níkéyah',
+      cancelPrompt: "Yídah doołk'ił",
+      bookmark: "Prompt yíkáá' doołk'ił",
+      unsavePrompt: "Yíkáá' yooł'į́į́ł",
+      removePrompt: "Prompt yooł'į́į́ł",
+      suggestedByCore: "OpenAmer yee' nihá bąąh yá'átʼééh",
+      createdByYou: 'Níní ályaa',
+      insertHint: "Prompt doo nitsékees yee' yíkáá' dootł'izh",
+      topics: {
+        analyze: 'Dííshjįį́',
+        ask: 'Ask',
+        assist: 'Assist',
+        followUp: 'Follow-up',
+        code: 'Code',
+        create: 'Create',
+        edit: 'Edit',
+        learn: 'Learn',
+        optimize: 'Optimize',
+        personalize: 'Personalize',
+        prepare: 'Prepare',
+        troubleshoot: 'Troubleshoot'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Compare AI-assisted analysis with manual analysis for [purpose]: strengths, blind spots, and which method wins for which case.',
+          title: 'Compare AI with manual analysis'
+        },
+        'compare-options': {
+          body: 'List pros and cons of [Option A] and [Option B] for [project] against the same criteria, then recommend one with the reason.',
+          title: 'Weigh options A and B'
+        },
+        'compare-history': {
+          body: 'Compare how [projects or approaches] performed over [time range] and extract the lessons that still apply.',
+          title: 'Compare past performance'
+        },
+        'summarize-differences': {
+          body: 'Summarize the key differences between [tool 1] and [tool 2] for [use case] in a table: capability, cost, effort, risk.',
+          title: 'Summarize tool differences'
+        },
+        'root-cause': {
+          body: 'Analyze [symptom] and separate root cause from side effect. For each hypothesis name the check that would falsify it.',
+          title: 'Separate cause from symptom'
+        },
+        'measure-claim': {
+          body: 'My claim is [claim]. Define the exact measurement that would prove or disprove it, then run it and report the number.',
+          title: 'Turn a claim into a measurement'
+        },
+        'clarify-scope': {
+          body: 'Before you implement [task], ask me the five questions whose answers would most change the design.',
+          title: 'Clarify before building'
+        },
+        'challenge-assumptions': {
+          body: 'List every assumption this plan makes about [area]. Mark which ones are verified and which are guesses.',
+          title: 'Expose hidden assumptions'
+        },
+        'whats-missing': {
+          body: 'What is missing here to call [goal] done? Name gaps in evidence, tests, docs and error handling separately.',
+          title: 'What is still missing'
+        },
+        'decision-record': {
+          body: 'Write a short decision record for [decision]: context, options considered, choice, consequences, and what would reverse it.',
+          title: 'Write a decision record'
+        },
+        'second-opinion': {
+          body: 'Act as a skeptical reviewer of [plan or code]. Where would you bet it breaks first, and what is the cheapest guard against that?',
+          title: 'Get a second opinion'
+        },
+        'plan-my-day': {
+          body: 'Sort the open work in this project by impact and pick the three things I should do today, with the reason for each.',
+          title: 'Plan my day'
+        },
+        'summarize-thread': {
+          body: 'Summarize this conversation: decisions made, open questions, and what happens next. Keep it under 150 words.',
+          title: 'Summarize this thread'
+        },
+        'draft-reply': {
+          body: 'Draft a reply to [message] in my voice: short, factual, no filler. Name the one thing I still need from them.',
+          title: 'Draft a reply'
+        },
+        checklist: {
+          body: 'Turn [goal] into an ordered checklist with a verification step per item, so nothing can be marked done without evidence.',
+          title: 'Turn this into a checklist'
+        },
+        'meeting-notes': {
+          body: 'Turn these notes into action items with owner and next step, then list what is still undecided.',
+          title: 'Notes into actions'
+        },
+        'resume-work': {
+          body: 'Read the current state of this project and tell me exactly where we stopped, what is verified, and the single next step.',
+          title: 'Resume where we stopped'
+        },
+        'find-open-todos': {
+          body: 'Search this project for TODO, FIXME and half-finished code paths, then rank them by risk if left alone.',
+          title: 'Find open ends'
+        },
+        'recap-session': {
+          body: 'Recap the last session on [topic]: what changed on disk, what was only claimed, and what still needs proof.',
+          title: 'Recap the last session'
+        },
+        'catch-up-changes': {
+          body: 'Show me what changed in this repo since [date or commit] and separate behaviour changes from refactors and formatting.',
+          title: 'Bááʼááhgo bee hólǫ́'
+        },
+        'restore-context': {
+          body: 'Hózhóóhgo bee ályaa [task] tʼáá áłtsé eí tʼáá áko: tʼáá áko bee ályaa, tʼáá áko bee hólǫ́, ádóó tʼáá áko bee hólǫ́',
+          title: 'Hózhóóhgo bee ályaa'
+        },
+        'code-review': {
+          body: 'Tʼáá áko bee hólǫ́ tʼáá áko bee hólǫ́, tʼáá áko bee hólǫ́, ádóó tʼáá áko bee hólǫ́. Tʼáá áko bee hólǫ́',
+          title: 'Kʼad bee ályaa'
+        },
+        'implementation-plan': {
+          body: 'Tʼáá áko bee ályaa tʼáá áko bee ályaa: tʼáá áko, tʼáá áko, tʼáá áko, ádóó tʼáá áko bee hólǫ́',
+          title: 'Ályaa bee hólǫ́'
+        },
+        'explain-this': {
+          body: 'Tʼáá áko bee hólǫ́ ádóó tʼáá áko bee hólǫ́: tʼáá áko, tʼáá áko, ádóó tʼáá áko bee hólǫ́',
+          title: 'Bee ályaa bee hólǫ́'
+        },
+        'write-tests': {
+          body: 'Tʼáá áko bee hólǫ́ tʼáá áko bee hólǫ́, tʼáá áko bee hólǫ́. Tʼáá áko bee hólǫ́',
+          title: 'Tʼáá áko bee hólǫ́'
+        },
+        'find-bug': {
+          body: 'Tʼáá áko bee hólǫ́ [symptom]. Tʼáá áko bee hólǫ́, tʼáá áko bee hólǫ́, ádóó tʼáá áko bee hólǫ́',
+          title: 'Bee hólǫ́ bee hólǫ́'
+        },
+        'tighten-diff': {
+          body: 'Tʼáá áko bee hólǫ́ tʼáá áko bee hólǫ́. Tʼáá áko bee hólǫ́',
+          title: 'Tʼáá áko bee hólǫ́'
+        },
+        'scaffold-feature': {
+          body: 'Tʼáá áko bee hólǫ́ [feature]: tʼáá áko, tʼáá áko, tʼáá áko, ádóó tʼáá áko. Tʼáá áko bee hólǫ́',
+          title: 'Feature bee hólǫ́'
+        },
+        'write-readme': {
+          body: 'README bee hólǫ́: tʼáá áko, tʼáá áko, tʼáá áko, ádóó tʼáá áko',
+          title: 'README bee hólǫ́'
+        },
+        'api-endpoint': {
+          body: 'Tʼáá áko bee hólǫ́ [resource]: tʼáá áko, tʼáá áko, tʼáá áko, ádóó tʼáá áko. Tʼáá áko bee hólǫ́',
+          title: 'Endpoint bee hólǫ́'
+        },
+        'ui-component': {
+          body: 'Tʼáá áko bee hólǫ́ [component]: tʼáá áko, tʼáá áko, tʼáá áko, ádóó tʼáá áko',
+          title: 'UI component bee hólǫ́'
+        },
+        'sample-data': {
+          body: 'Tʼáá áko bee hólǫ́ [entity]: 20 tʼáá áko bee hólǫ́',
+          title: 'Sample data bee hólǫ́'
+        },
+        'rename-across': {
+          body: '[old name] bee ádooltʼįįh [new name] bee ádooltʼįįh hózhóóh, tʼáá áłtsé tʼáá ákótʼééʼ dį́įh, tʼáá ákótʼééʼ tʼáá ákótʼééʼ tʼáá ákótʼééʼ. Ádooltʼįįh bitsʼą́ą́dóó tʼáá ákótʼééʼ tʼáá ákótʼééʼ.',
+          title: 'Codebase tʼáá ákótʼééʼ ádooltʼįįh'
+        },
+        'extract-function': {
+          body: 'Extract [block] bee ádooltʼįįh function tʼáá ákótʼééʼ. Tʼáá ákótʼééʼ tʼáá ákótʼééʼ tʼáá ákótʼééʼ.',
+          title: 'Function extract'
+        },
+        'migrate-api': {
+          body: 'Migrate [call site] [new API] bikooh.',
+          title: 'New API migrate'
+        },
+        'update-deps': {
+          body: 'Update [dependency] tʼáá ákótʼééʼ, check, tʼáá ákótʼééʼ.',
+          title: 'Dependencies update'
+        },
+        'format-pass': {
+          body: 'Run formatter [path] commit, tʼáá ákótʼééʼ.',
+          title: 'Formatter-only pass'
+        },
+        'tour-codebase': {
+          body: 'Codebase tʼáá ákótʼééʼ: 5 files, tʼáá ákótʼééʼ, tʼáá ákótʼééʼ.',
+          title: 'Codebase tour'
+        },
+        'teach-concept': {
+          body: 'Teach me [concept] [related thing] tʼáá ákótʼééʼ, tʼáá ákótʼééʼ.',
+          title: 'Concept teach'
+        },
+        'trace-dataflow': {
+          body: 'Trace [value] tʼáá ákótʼééʼ, tʼáá ákótʼééʼ.',
+          title: 'Data flow trace'
+        },
+        'quiz-me': {
+          body: 'Quiz me [topic] 5 questions, tʼáá ákótʼééʼ.',
+          title: 'Quiz me'
+        },
+        'reading-list': {
+          body: 'Reading list [topic]: tʼáá ákótʼééʼ, tʼáá ákótʼééʼ.',
+          title: 'Reading list curate'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] 3 costs, tʼáá ákótʼééʼ.',
+          title: 'Hot path profile'
+        },
+        'reduce-tokens': {
+          body: 'Token cost [prompt or request] tʼáá ákótʼééʼ, tʼáá ákótʼééʼ.',
+          title: 'Token cost reduce'
+        },
+        'cache-plan': {
+          body: 'Design cache [call]: key, invalidation, staleness risk, tʼáá ákótʼééʼ.',
+          title: 'Add a cache'
+        },
+        'query-tuning': {
+          body: 'Make [query] faster and show the plan before and after. If the plan does not change, say so and stop.',
+          title: 'Tune the query'
+        },
+        'bundle-size': {
+          body: 'Explain what made [bundle] grow by [size] and remove it without changing behaviour. Prove the size difference.',
+          title: 'Shrink the bundle'
+        },
+        'set-tone': {
+          body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
+          title: 'Set the tone'
+        },
+        'set-format': {
+          body: 'Answer with the result first, then at most three supporting lines. No preamble, no summary at the end.',
+          title: 'Set the answer format'
+        },
+        'define-boundaries': {
+          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
+          title: 'Define do and do not'
+        },
+        'remember-context': {
+          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
+          title: 'Remember this context'
+        },
+        'explain-my-style': {
+          body: 'Read my last messages and describe my working style in five points, then tell me what you should change to fit it.',
+          title: 'Read my style'
+        },
+        'release-checklist': {
+          body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
+          title: 'Release checklist'
+        },
+        'migration-plan': {
+          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
+          title: 'Migration plan'
+        },
+        'test-plan': {
+          body: 'Write the test plan for [feature]: the cases that matter, one test each, and which one you would write first.',
+          title: 'Test plan'
+        },
+        'risk-register': {
+          body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
+          title: 'Risk register'
+        },
+        'rollback-plan': {
+          body: 'Write the rollback plan for [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
+          title: 'Rollback plan'
+        },
+        'debug-repro': {
+          body: '[bug] tʼáá áánígo bee ádaatʼééh bee łáʼígo ályaa, tʼáá áánígo bee łéʼéh bee ályaa. Repro tʼáá áánígo ályaa łáʼígo hólǫ́ǫ́ʼ tʼáá áánígo ályaa.',
+          title: 'Reproduction ályaa'
+        },
+        'read-stacktrace': {
+          body: 'Stack trace bił náníshą́ą́ʼ, tʼáá áánígo bee ádaatʼééh bee łáʼígo ályaa, tʼáá áánígo bee łéʼéh bee ályaa.',
+          title: 'Stack trace náníshą́ą́ʼ'
+        },
+        'flaky-test': {
+          body: '[test] bee ádaatʼééh bee łáʼígo ályaa: timing, shared state, environment? Evidence bee ályaa, tʼáá áánígo bee łéʼéh bee ályaa.',
+          title: 'Flaky test bee ályaa'
+        },
+        'env-diff': {
+          body: '[thing] bee ádaatʼééh bee łáʼígo ályaa, bee łéʼéh bee ályaa: versions, paths, env vars, permissions.',
+          title: 'Environments bee ályaa'
+        },
+        'recover-state': {
+          body: 'State bee ádaatʼééh bee łáʼígo ályaa: [symptom]. Bee ádaatʼééh bee łáʼígo ályaa, back it up, tʼáá áánígo bee łéʼéh bee ályaa.',
+          title: 'Broken state bee ályaa'
+        }
+      }
+    }
   },
   updates: {
     stages: {

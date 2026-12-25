@@ -2264,6 +2264,296 @@ Deixa-ho buit per mantenir el predeterminat de ${mode}.`,
         description: 'Explica com funciona el codi seleccionat i enllaça als fitxers clau.',
         text: "Explica com funciona i indica'm els fitxers clau."
       }
+    },
+    promptLab: {
+      title: 'Laboratori de prompts',
+      description: 'Cerca, navega per tema o desa els teus propis prompts.',
+      searchPlaceholder: 'Troba prompts',
+      saved: 'Prompts desats',
+      savedEmpty: 'Encara no hi ha prompts desats',
+      topicsTitle: 'Temes',
+      showLess: "Mostra'n menys",
+      showMore: "Mostra'n més",
+      filterAll: 'Tots',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Meus',
+      empty: 'Cap prompt coincideix',
+      emptyHint: 'Tria un altre tema o esborra la cerca.',
+      newPrompt: 'Prompt nou',
+      newPromptTitle: 'Títol',
+      newPromptBody: 'Text del prompt amb [placeholders]',
+      savePrompt: 'Desa el prompt',
+      cancelPrompt: 'Cancel·la',
+      bookmark: 'Marca el prompt',
+      unsavePrompt: 'Treu el marcador',
+      removePrompt: 'Elimina el prompt',
+      suggestedByCore: 'Suggerit per OpenAmer',
+      createdByYou: 'Creat per tu',
+      insertHint: "sobre un prompt l'insereix al compositor",
+      topics: {
+        analyze: 'Analitza',
+        ask: 'Pregunta',
+        assist: 'Assisteix',
+        followUp: 'Seguiment',
+        code: 'Codi',
+        create: 'Crea',
+        edit: 'Edita',
+        learn: 'Aprèn',
+        optimize: 'Optimitza',
+        personalize: 'Personalitza',
+        prepare: 'Prepara',
+        troubleshoot: 'Diagnostica'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: "Compara l'anàlisi assistida per IA amb l'anàlisi manual per a [finalitat]: punts forts, punts cecs i quin mètode guanya en cada cas.",
+          title: "Compara la IA amb l'anàlisi manual"
+        },
+        'compare-options': {
+          body: "Llista els pros i els contres de [Opció A] i [Opció B] per a [projecte] amb els mateixos criteris i, després, recomana'n una amb el motiu.",
+          title: 'Pesa les opcions A i B'
+        },
+        'compare-history': {
+          body: 'Compara com van funcionar [projectes o enfocaments] durant [període] i extreu les lliçons que encara apliquen.',
+          title: 'Compara el rendiment passat'
+        },
+        'summarize-differences': {
+          body: "Resumeix les diferències clau entre [eina 1] i [eina 2] per a [cas d'ús] en una taula: capacitat, cost, esforç i risc.",
+          title: 'Resumeix les diferències entre eines'
+        },
+        'root-cause': {
+          body: "Analitza [símptom] i separa la causa arrel de l'efecte secundari. Per a cada hipòtesi, indica la comprovació que la refutaria.",
+          title: 'Separa la causa del síptom'
+        },
+        'measure-claim': {
+          body: 'La meva afirmació és [afirmació]. Defineix la mesura exacta que la provingui o la desmenteixi, executa-la i informa del resultat.',
+          title: 'Converteix una afirmació en una mesura'
+        },
+        'clarify-scope': {
+          body: "Abans d'implementar [tasca], em fas les cinc preguntes les respostes de les quals canviarien més el disseny.",
+          title: 'Aclareix abans de construir'
+        },
+        'challenge-assumptions': {
+          body: 'Llista cada suposició que fa aquest pla sobre [area]. Marca quines estan verificades i quines són endevinacions.',
+          title: 'Exposa les suposicions ocultes'
+        },
+        'whats-missing': {
+          body: "Què falta aquí per considerar [goal] completat? Anomena per separat les mancances en evidències, proves, documentació i gestió d'errors.",
+          title: 'Què encara falta'
+        },
+        'decision-record': {
+          body: 'Escriu un registre de decisió curt per a [decision]: context, opcions considerades, elecció, conseqüències i què la revertiria.',
+          title: 'Escriu un registre de decisió'
+        },
+        'second-opinion': {
+          body: 'Actua com a revisor escèptic de [plan or code]. On apostaries que es trenca primer i quin és el guard més barat contra això?',
+          title: 'Demana una segona opinió'
+        },
+        'plan-my-day': {
+          body: "Ordena la feina pendent d'aquest projecte per impacte i tria les tres coses que hauries de fer avui, amb el motiu de cadascuna.",
+          title: 'Planifica el meu dia'
+        },
+        'summarize-thread': {
+          body: 'Resumeix aquesta conversa: decisions preses, preguntes obertes i què passa després. Mantén-ho per sota de 150 paraules.',
+          title: 'Resumeix aquest fil'
+        },
+        'draft-reply': {
+          body: "Redacta una resposta a [message] amb el meu to: curta, factual, sense farciment. Nomena l'única cosa que encara necessito d'ells.",
+          title: 'Redacta una resposta'
+        },
+        checklist: {
+          body: 'Converteix [goal] en una llista de comprovació ordenada amb un pas de verificació per element, de manera que res es pugui marcar com a fet sense evidències.',
+          title: 'Converteix això en una llista de comprovació'
+        },
+        'meeting-notes': {
+          body: 'Converteix aquestes notes en tasques amb responsable i pas següent, i després enumera què continua sense decidir.',
+          title: 'Notes en accions'
+        },
+        'resume-work': {
+          body: "Llegeix l'estat actual d'aquest projecte i digue'm exactament on ens vam aturar, què està verificat i quin és l'únic pas següent.",
+          title: 'Continua on ens vam aturar'
+        },
+        'find-open-todos': {
+          body: "Cerca en aquest projecte TODO, FIXME i camins de codi a mitges, i ordena'ls pel risc si es deixen tal qual.",
+          title: 'Troba els fils oberts'
+        },
+        'recap-session': {
+          body: "Fes un resum de l'última sessió sobre [topic]: què va canviar al disc, què només es va afirmar i què encara necessita proves.",
+          title: "Fes un resum de l'última sessió"
+        },
+        'catch-up-changes': {
+          body: "Mostra'm què ha canviat en aquest repositori des de [date or commit] i separa els canvis de comportament dels refactors i del format.",
+          title: "Posa't al dia amb els canvis"
+        },
+        'restore-context': {
+          body: 'Reconstrueix el meu context per a [task] a partir del repositori i les notes: què fa, com es prova i on sol fallar.',
+          title: 'Restaura el meu context'
+        },
+        'code-review': {
+          body: 'Revisa el canvi actual per detectar regressions, casos límit omesos i proves que falten. Informa de les troballes per gravetat, amb el fitxer i la línia.',
+          title: 'Revisió de codi'
+        },
+        'implementation-plan': {
+          body: "Escriu un pla d'implementació breu abans de tocar el codi: fitxers, ordre dels canvis, riscos i com es verifica cada pas.",
+          title: "Pla d'implementació"
+        },
+        'explain-this': {
+          body: "Explica com funciona això i assenyala'm els fitxers clau: punt d'entrada, flux de dades i la part no òbvia.",
+          title: 'Explica aquest codi'
+        },
+        'write-tests': {
+          body: 'Escriu les proves que falten per a aquest canvi, inclosa una que falli abans de la correcció. Executa-les i mostra la sortida.',
+          title: 'Escriu les proves que falten'
+        },
+        'find-bug': {
+          body: 'Esbrina per què passa [symptom]. Formula una hipòtesi alhora, demostra-la o descarta-la amb una mesura i només després canvia el codi.',
+          title: "Troba l'error"
+        },
+        'tighten-diff': {
+          body: 'Redueix aquest canvi al diff més petit que resolgui el problema. Llista què deixaries fora i per què.',
+          title: 'Mantén el diff petit'
+        },
+        'scaffold-feature': {
+          body: "Crea l'esquelet de [feature] de cap a peus: model de dades, punt d'entrada, proves i documentació. Anomena cada fitxer que creïs.",
+          title: "Crea l'esquelet d'una funcionalitat"
+        },
+        'write-readme': {
+          body: 'Escriu un README per a aquest projecte: què fa, com executar-lo, com verificar que funciona i els límits coneguts.',
+          title: 'Escriu el README'
+        },
+        'api-endpoint': {
+          body: "Afegeix un endpoint per a [resource]: ruta, validació, casos d'error i una prova per cas. Segueix els patrons existents.",
+          title: 'Afegeix un endpoint'
+        },
+        'ui-component': {
+          body: 'Construeix [component] amb les primitives existents: estats de càrrega, buit, error i complet, més accés per teclat.',
+          title: "Construeix un component d'interfície"
+        },
+        'sample-data': {
+          body: 'Genera dades de mostra realistes per a [entity]: 20 files que exposin els casos límit que la interfície ha de suportar.',
+          title: 'Genera dades de mostra'
+        },
+        'rename-across': {
+          body: "Renameix [old name] a [new name] a tot arreu on s'utilitza, incloses les proves, la documentació i la configuració. Mostra la llista abans d'editar.",
+          title: 'Renombra a tot el codi base'
+        },
+        'extract-function': {
+          body: 'Extreu [block] a una funció amb nom i una prova. Mantén el comportament idèntic i explica per què el nom és adequat.',
+          title: 'Extreu una funció'
+        },
+        'migrate-api': {
+          body: 'Migra [call site] a [new API]. Enumera totes les diferències de comportament i cobreix-les amb una prova cadascuna.',
+          title: 'Migra a la nova API'
+        },
+        'update-deps': {
+          body: "Actualitza [dependency] a la versió compatible més recent, executa les comprovacions i informa del que s'ha trencat amb el diff que ho ha corregit.",
+          title: 'Actualitza les dependències'
+        },
+        'format-pass': {
+          body: 'Executa el formatador a [path] com a commit separat perquè el proper canvi real sigui llegible. Demostra que el diff només és de formatatge.',
+          title: 'Passada només de formatatge'
+        },
+        'tour-codebase': {
+          body: "Fes-me una visita guiada de lectura d'aquest codi base: els cinc fitxers que l'explicuen més, en l'ordre correcte, amb una frase cadascun.",
+          title: 'Visita el codi base'
+        },
+        'teach-concept': {
+          body: "Ensenya'm [concept] partint del que ja sé de [related thing], amb un exemple resolt i una trampa.",
+          title: "Ensenya'm el concepte"
+        },
+        'trace-dataflow': {
+          body: "Traça [value] des d'on entra al sistema fins on s'emmagatzema i es renderitza. Anomena cada salt pel fitxer i la funció.",
+          title: 'Traça el flux de dades'
+        },
+        'quiz-me': {
+          body: "Fes-me un qüestionari sobre [topic] amb cinc preguntes que es van fent més difícils i després explica'm les que falli.",
+          title: 'Fes-me un qüestionari'
+        },
+        'reading-list': {
+          body: "Dona'm una llista de lectura breu sobre [topic]: primer les fonts primàries i, per a cadascuna, què respon i què no.",
+          title: 'Prepara una llista de lectura'
+        },
+        'profile-hotpath': {
+          body: 'Perfila [path or function] i anomena els tres costos principals amb xifres. No canviis res fins que la mesura es repeteixi.',
+          title: 'Perfila la ruta crítica'
+        },
+        'reduce-tokens': {
+          body: "Redueix a la meitat el cost en tokens de [prompt or request] sense perdre les parts que canvien la resposta. Mostra l'abans i el després.",
+          title: 'Redueix el cost en tokens'
+        },
+        'cache-plan': {
+          body: 'Dissenya la memòria cau per a [call]: clau, invalidació, risc de dades obsoletes i la prova que demostra que no es pot llegir cap dada obsoleta.',
+          title: 'Afegeix una memòria cau'
+        },
+        'query-tuning': {
+          body: "Fes [query] més ràpida i mostra el pla abans i després. Si el pla no canvia, digues-ho i atura't.",
+          title: 'Ajusta la consulta'
+        },
+        'bundle-size': {
+          body: 'Explica què ha fet créixer [bundle] en [size] i elimina-ho sense canviar el comportament. Demostra la diferència de mida.',
+          title: 'Redueix el bundle'
+        },
+        'set-tone': {
+          body: "A partir d'ara respon en [tone, e.g. blunt and short]. Mantén el codi i els commits en anglès.",
+          title: 'Estableix el to'
+        },
+        'set-format': {
+          body: 'Respon primer amb el resultat i després com a molt tres línies de suport. Sense preàmbul ni resum al final.',
+          title: 'Estableix el format de resposta'
+        },
+        'define-boundaries': {
+          body: 'Recorda aquestes regles per a aquest projecte: sempre [do this], mai [do that]. Aplica-les sense tornar a preguntar.',
+          title: 'Defineix el què sí i el què no'
+        },
+        'remember-context': {
+          body: 'Desa això com a context durable: [fact]. Fes-lo servir en sessions futures sense preguntar.',
+          title: 'Recorda aquest context'
+        },
+        'explain-my-style': {
+          body: 'Llegeix els meus últims missatges i descriu el meu estil de treball en cinc punts, després digues què hauries de canviar per adaptar-te-hi.',
+          title: 'Llegeix el meu estil'
+        },
+        'release-checklist': {
+          body: "Escriu la llista de comprovació del llançament per a [version]: què està verificat, què s'envia, què s'anuncia i el disparador de rollback.",
+          title: 'Llista de comprovació del llançament'
+        },
+        'migration-plan': {
+          body: 'Escriu el pla de migració per a [change]: ordre dels passos, què es pot executar dues vegades de manera segura i com verificar cada etapa.',
+          title: 'Pla de migració'
+        },
+        'test-plan': {
+          body: 'Escriu el pla de proves per a [feature]: els casos que importen, una prova per cas i quin escriuries primer.',
+          title: 'Pla de proves'
+        },
+        'risk-register': {
+          body: 'Llista els riscos de [plan] amb probabilitat, impacte i el senyal primerenc més barat per a cadascun.',
+          title: 'Registre de riscos'
+        },
+        'rollback-plan': {
+          body: "Escriu el pla de rollback per a [change]: passos exactes per tirar enrere, quines dades s'han de conservar i com demostrar que el rollback ha funcionat.",
+          title: 'Pla de rollback'
+        },
+        'debug-repro': {
+          body: 'Construeix la reproducció més petita de [bug] i mostra-la fallant. Cap correcció abans que la reproducció sigui fiable.',
+          title: 'Construeix una reproducció'
+        },
+        'read-stacktrace': {
+          body: 'Llegeix aquesta traça de pila, anomena el primer marc que és nostre i digues en quin estat estava el codi en aquell punt.',
+          title: 'Llegeix la traça de pila'
+        },
+        'flaky-test': {
+          body: "Esbrina per què [test] és inestable: és el moment, l'estat compartit o l'entorn? Informa de les evidències i després corregeix la causa.",
+          title: 'Domina una prova inestable'
+        },
+        'env-diff': {
+          body: "Compara l'entorn on [thing] funciona amb aquell on falla: versions, rutes, variables d'entorn, permisos.",
+          title: 'Compara entorns'
+        },
+        'recover-state': {
+          body: "Aquest estat està trencat: [symptom]. Determina què encara és intacte, fes-ne una còpia de seguretat i després repara'l amb un pas verificable cada vegada.",
+          title: 'Recupera un estat trencat'
+        }
+      }
     }
   },
   statusStack: {

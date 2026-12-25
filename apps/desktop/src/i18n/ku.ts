@@ -2211,6 +2211,296 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
         description: 'Bi hûrgilî rave bike ka koda hilbijartî çawa dixebite û girêdanê bide dosyeyên sereke.',
         text: 'Ji kerema xwe rave bike ka ev çawa dixebite û nîşanî min bide dosyeyên sereke.'
       }
+    },
+    promptLab: {
+      title: 'Ezmûngeha promptan',
+      description: 'Bigere, li gorî mijarê binêre, an promptên xwe tomar bike.',
+      searchPlaceholder: 'Promptan bibîne',
+      saved: 'Promptên tomarkirî',
+      savedEmpty: 'Hîn promptên tomarkirî tune ne',
+      topicsTitle: 'Mijar',
+      showLess: 'Kêmtir nîşan bide',
+      showMore: 'Zêdetir nîşan bide',
+      filterAll: 'Hemû',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Yên min',
+      empty: 'Ti prompt têkildar tune',
+      emptyHint: 'Mijareke din hilbijêre an lêgerînê paqij bike.',
+      newPrompt: 'Prompta nû',
+      newPromptTitle: 'Sernav',
+      newPromptBody: 'Nivîsa promptê bi [nîşanên cih]',
+      savePrompt: 'Promptê tomar bike',
+      cancelPrompt: 'Betal bike',
+      bookmark: 'Promptê nîşank bike',
+      unsavePrompt: 'Nîşankê rake',
+      removePrompt: 'Promptê jê bibe',
+      suggestedByCore: 'Pêşniyara OpenAmer',
+      createdByYou: 'Te afirandiye',
+      insertHint: 'li ser promptekê, ew têxe nav qada nivîsê',
+      topics: {
+        analyze: 'Analîz bike',
+        ask: 'Bipirse',
+        assist: 'Alîkarî',
+        followUp: 'Şopandin',
+        code: 'Kod',
+        create: 'Çêke',
+        edit: 'Biguhêre',
+        learn: 'Fêr bibe',
+        optimize: 'Optîmîze bike',
+        personalize: 'Kesanî bike',
+        prepare: 'Amade bike',
+        troubleshoot: 'Çareser bike'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Analîza bi alîkariya AI-yê û analîza destan ji bo [purpose] berawird bike: xalên bihêz, xalên kor, û kîjan rêbaz ji bo kîjan rewşê bi ser dikeve.',
+          title: 'AI-yê bi analîza destan re berawird bike'
+        },
+        'compare-options': {
+          body: 'Başî û xirabiyên [Option A] û [Option B] ji bo [project] li gorî heman pîvanan rêz bike, paşê yekê bi sedemê pêşniyar bike.',
+          title: 'Vebijarkên A û B binirxîne'
+        },
+        'compare-history': {
+          body: 'Berawird bike ka [projects or approaches] di [time range] de çawa xebitîn û wan dersan derxe ku hîn jî bi kar tên.',
+          title: 'Performansa berê berawird bike'
+        },
+        'summarize-differences': {
+          body: 'Cudahiyên sereke yên di navbera [tool 1] û [tool 2] de ji bo [use case] di tabloyekê de kurt bike: şiyan, lêçûn, hewl, rîsk.',
+          title: 'Cudahiyên amûran kurt bike'
+        },
+        'root-cause': {
+          body: 'Analîza [symptom] bike û sedema bingehîn ji bandora aliyekî veqetîne. Ji bo her hîpotezê ew kontrolê binav bike ku wê derew bike.',
+          title: 'Sedemê ji nîşaneyê veqetîne'
+        },
+        'measure-claim': {
+          body: 'Îdiaya min [claim] e. Ew pîvana rast diyar bike ku wê îsbat bike an derew bike, paşê wê pîvanê pêk bîne û hejmarê ragihîne.',
+          title: 'Îdiayekê veguherîne pîvanekê'
+        },
+        'clarify-scope': {
+          body: 'Berî ku [task] pêk bînî, pênc pirsan ji min bipirse ku bersivên wan dê herî zêde sêwiranê biguherînin.',
+          title: 'Berî avakirinê zelal bike'
+        },
+        'challenge-assumptions': {
+          body: 'Hemû ferazên ku ev plan li ser [area] dike binivîse. Bizan ka kîjan têşkîl daye û kîjan guman in.',
+          title: 'Ferazên veştar derkeve'
+        },
+        'whats-missing': {
+          body: 'Çi tê kêm heta [goal] were qed kirî? Kêmeyên di şanoya, testan, belgeyan û birêvebirina çewtiyê yek ji yek binivîse.',
+          title: 'Çi hê kêm e'
+        },
+        'decision-record': {
+          body: 'Ji bo [decision] qeydekariyeke kurt binivîse: çem, bijartanên berawirdkirî, hilber, netîjeyên, û çi ew vegerînî.',
+          title: 'Qeydekariyek binivîse'
+        },
+        'second-opinion': {
+          body: 'Wek binêrvekerî skeptîk di [plan or code] bê. Li ku tu êdîbêtî biçûk dike hê biçûk were bihêşe, û çi parzaya herî erzan li dijî wê ye?',
+          title: 'Rayednîyek duyem bist'
+        },
+        'plan-my-day': {
+          body: 'Karên vekirî di vê projeyê bi bandora biqayet reşê û sê tiştên ku ez hûnê biaxiyim hilbijêr, bi sed her yekê.',
+          title: 'Rojana min bimeş'
+        },
+        'summarize-thread': {
+          body: 'Ev danûşandinin bi kurtî: qeydên daye, pirsarên vekirî, û çi dibe piştî. Jî bi kêmî 150 peyv.',
+          title: 'Ev danûşandinin bi kurtî'
+        },
+        'draft-reply': {
+          body: 'Ji [message] re hilatêyek bi awazê min: kurt, rast, bê bêca. Yek tiştê ku ez hê jî ji wan hewta binivîse.',
+          title: 'Hîlatêyek binivîse'
+        },
+        checklist: {
+          body: '[goal] vegerînî li lîsteyeke bihêzdar bi qademekêşkirin ji bo her tişt, ta ku hinek bê şanoya were nîşankirin wek qed kirî.',
+          title: 'Ev vegerînî li lîsteyek'
+        },
+        'meeting-notes': {
+          body: 'Ev têbînî vegerînî li tiştên karê bi xwemê û qadema paş, paşê binivîse çi hê neqeyd e.',
+          title: 'Têbînî bi karê'
+        },
+        'resume-work': {
+          body: 'Halê niha yê projeyê bixwîn û bi taybetî bê min bêbê ku li ku em rawest, çi têşkîl daye, û qadema yekta paş.',
+          title: 'Li ku em rawest berdewam'
+        },
+        'find-open-todos': {
+          body: 'Di projeyê de li ser TODO, FIXME û rêngehên kodê nîya bihêz, paşê bi xetarê reşê eger bêhelberiyê.',
+          title: 'Serên vekirî bibîne'
+        },
+        'recap-session': {
+          body: 'Hemûna daneyê dawî li ser [topic]: çi li diskê de guhat, çi tenê îlan kir, û çi hê hewta dixwaze.',
+          title: 'Hemûna daneyê dawî'
+        },
+        'catch-up-changes': {
+          body: "Nîşanê min bide çi di vê repo'ya de ji [date or commit] ve guhat, û guhartinên tewandinê ji nûçemandin û formata daye bihêz.",
+          title: 'Catch up on changes'
+        },
+        'restore-context': {
+          body: 'Konteksa min ji bo [task] ji repo û tîpan ava bike: çi dike, çawa tê testkirin, û li ku bi gelemperî tê şikandin.',
+          title: 'Konteksa min zivirîne'
+        },
+        'code-review': {
+          body: 'Guhertina niha ji bo regresyonan, dozên taybet ên winda û testên kêm review bike. Peydan bi girîngî, bi pel û xet rapor bike.',
+          title: 'Reviewkirina koda'
+        },
+        'implementation-plan': {
+          body: 'Berî destpêkirina kodê planeke kurt a bicihkandinê binivîse: pel, rêza guhertinan, rîsk, û çawa her gav tê piştrastkirin.',
+          title: 'Plana bicihkandinê'
+        },
+        'explain-this': {
+          body: 'Şirove bike ev çawa dixebite û pelên sereke nîşan bide: xala destpêkê, herikîna daneyan, û beşên ne-diyar.',
+          title: 'Vê kodê şirove bike'
+        },
+        'write-tests': {
+          body: 'Testên ku di vê guhertinê de kêm in binivîse, diyarîkî yek ku berî çareseriyê bişike. Wan bixebite û encam nîşan bide.',
+          title: 'Testên kêm binivîse'
+        },
+        'find-bug': {
+          body: 'Dîkirina sedema [symptom]. Her carê tenê yek hîpotez ava bike, bi pîvandinê îsbat bike an tune bike, û tenê piştî wê kodê biguherîne.',
+          title: 'Bug-ê bibîne'
+        },
+        'tighten-diff': {
+          body: 'Vê guhertinê kêm bike heta piçuktirîn diff ku pirsgirêkê çareser dike. Listeya tiştên ku tu dijê bihêli û çima.',
+          title: 'Diff-ê piçûk bihêle'
+        },
+        'scaffold-feature': {
+          body: 'Scaffold-a [feature] ji serêpê heta dawiyê: modela daneyan, xala destpêkê, test û dokuman. Navê her pelê ku tu çêdikî binivîse.',
+          title: 'Scaffold-a feature-ekî'
+        },
+        'write-readme': {
+          body: 'README-yek ji bo vê projeyê binivîse: çi dike, çawa tê xebitandin, çawa tê piştrastkirin, û sînorên zanîn.',
+          title: 'README-yê binivîse'
+        },
+        'api-endpoint': {
+          body: 'Endpoint-ek ji bo [resource] zêde bike: route, validation, dozên xeletiyê û testek ji bo her dozê. Şêwazên heyî bişopîne.',
+          title: 'Endpoint-ek zêde bike'
+        },
+        'ui-component': {
+          body: ' [component] bi primitifên heyî ava bike: rewşên loading, vala, xeletî û tije, zêdekarîya keyboard-ê.',
+          title: 'Component-ekî UI ava bike'
+        },
+        'sample-data': {
+          body: 'Daneyên mînak ên rastî ji bo [entity] çêbike: 20 rêz ku dozên taybet ên ku UI divê li ber wan biseve nîşan bide.',
+          title: 'Daneyên mînak çêbike'
+        },
+        'rename-across': {
+          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
+          title: 'Rename across the codebase'
+        },
+        'extract-function': {
+          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
+          title: 'Extract a function'
+        },
+        'migrate-api': {
+          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
+          title: 'Migrate to the new API'
+        },
+        'update-deps': {
+          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
+          title: 'Update dependencies'
+        },
+        'format-pass': {
+          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
+          title: 'Formatter-only pass'
+        },
+        'tour-codebase': {
+          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
+          title: 'Tour the codebase'
+        },
+        'teach-concept': {
+          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
+          title: 'Teach me the concept'
+        },
+        'trace-dataflow': {
+          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
+          title: 'Trace the data flow'
+        },
+        'quiz-me': {
+          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
+          title: 'Quiz me'
+        },
+        'reading-list': {
+          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
+          title: 'Curate a reading list'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
+          title: 'Profile the hot path'
+        },
+        'reduce-tokens': {
+          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
+          title: 'Reduce token cost'
+        },
+        'cache-plan': {
+          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
+          title: 'Cache lê zêde bike'
+        },
+        'query-tuning': {
+          body: '[query] ya xweştar bike û planê berî û piştî nîşan de. Eger planê nebiguhere, wê de û rawimine.',
+          title: 'Pirsama saz bike'
+        },
+        'bundle-size': {
+          body: 'Binîre [bundle] çi kîlo [size] zêde kir û bêyê guherkirina tevgerê jê bêje. Differentiyê mezinahiyê biqînî.',
+          title: 'Bundle biçûk bike'
+        },
+        'set-tone': {
+          body: 'Ji niha ve di [tone, e.g. blunt and short] de cewabê bide. Code û commit bi Îngilîzî bihêlm.',
+          title: 'Tone saz bike'
+        },
+        'set-format': {
+          body: 'Bi destpêkê encamê bide, paşê herî sê sêrên piştgirî. Ne serpereya destpêkê, ne jî kurtenavê di dawê.',
+          title: 'Formata cewabê saz bike'
+        },
+        'define-boundaries': {
+          body: 'Rêbazên van ji bo vê projeyê bînnas bike: herdem [do this], qet [do that]. Bêyê dîtana din bi ser de bihêl.',
+          title: "Tiştên 'bikir' û 'nebikir' define bike"
+        },
+        'remember-context': {
+          body: 'Vê wek contextê dirust bihêlm: [fact]. Di daneyên paşê de bêyê pirsê bi ser de bihêl.',
+          title: 'Vê contextê bînnas bike'
+        },
+        'explain-my-style': {
+          body: 'Çapên min ên dawî bixwîn û şêwaza karê min di pênc pênc de binîre, paşê bêjê çi divêt biguhere da biçûxere.',
+          title: 'Şêwaza min bixwîn'
+        },
+        'release-checklist': {
+          body: 'Lîsteya derfandinê ji bo [version] binivîs: çi hatî veqetandin, çi tê şandin, çi tê elandan, û kîjan trigger rollback.',
+          title: 'Lîsteya derfandinê'
+        },
+        'migration-plan': {
+          body: 'Plana migrasiyonê ji bo [change] binivîs: tertîba girtinan, çi bi awayê ewleh du caran dibihere, û çawa her qonaxê biqînî.',
+          title: 'Plana migrasiyonê'
+        },
+        'test-plan': {
+          body: 'Plana testê ji bo [feature] binivîs: rewşên ku girîngî ne, herî yek test ji bo herî, û kîja tu ya peyî binivîsand.',
+          title: 'Plana testê'
+        },
+        'risk-register': {
+          body: 'Risksên [plan] bişudê: qebûlik, bandora û herî girîng nîşana erê ya erzan ji bo her yekî.',
+          title: 'Qeydê risksan'
+        },
+        'rollback-plan': {
+          body: 'Plana rollbackê ji bo [change] binivîs: girtinên vegerê yên rast, çi daneyê divê were parast, û çawa were daye ku rollback xebekir.',
+          title: 'Plana rollbackê'
+        },
+        'debug-repro': {
+          body: 'Biçûdeya herî piçûk ya [bug]ê bihêjî û nîşanî de hata dike. Çîçek tune heta ku reproduksiyon bihaydar bibe.',
+          title: 'Yek reproduksiyon bihêjî'
+        },
+        'read-stacktrace': {
+          body: 'Ev stack trace bihwînî, framea yekem ku ya me ye binavzî, û bêje code li wan cî de di çi halet de bû.',
+          title: 'Stack trace bihwînî'
+        },
+        'flaky-test': {
+          body: 'Bibihwînî çima [test] fluctuante ye: kîjan e — wext, statûya hevpar an hawş? Şanaza bipêşînî, pa sebû biçîçekînî.',
+          title: 'Testek fluctuante bişewle'
+        },
+        'env-diff': {
+          body: 'Hawşan beribikirdin',
+          title: 'Hawşa ku [thing] di wê de baş e bi hawşa ku têk dibe beribikirdin: versiyon, rûyên, env var, destûr.'
+        },
+        'recover-state': {
+          body: 'Ev statû şikil e: [symptom]. Bibihwînî çi hê sax e, backupê bihêjî, pa bi her gavek yek piştî yek aştiyar biçîçekînî.',
+          title: 'Statûyek şikil baş bike'
+        }
+      }
     }
   },
   preview: {

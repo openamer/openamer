@@ -2214,7 +2214,297 @@ Biutaka ga me tiko na ${mode} default.`,
     attachments: count => `${count} ivakabiri${count === 1 ? '' : 's'}`,
     previewLabel: label => `Raica taumada ${label}`,
     couldNotPreview: label => `Sega ni rawa ni raici taumada ${label}`,
-    removeAttachment: label => `Kauta laivi ${label}`
+    removeAttachment: label => `Kauta laivi ${label}`,
+    promptLab: {
+      title: 'Vale ni ivakaroti',
+      description: 'Vakasaqara, raica na veimataqali, se maroroi na ivakaroti nomu.',
+      searchPlaceholder: 'Kunea na ivakaroti',
+      saved: 'Ivakaroti sa maroroi',
+      savedEmpty: 'Sega ni ivakaroti sa maroroi',
+      topicsTitle: 'Veimataqali',
+      showLess: 'Vakaraitaka vakalailai',
+      showMore: 'Vakaraitaka vakalevu',
+      filterAll: 'Kece',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Noqu',
+      empty: 'Sega ni ivakaroti e veiganiti',
+      emptyHint: 'Digitaka e dua tale na veimataqali se vakavacua na vakasaqara.',
+      newPrompt: 'Ivakaroti vou',
+      newPromptTitle: 'Iulutaga',
+      newPromptBody: 'Itukutuku ni ivakaroti kei [veivanua ni veisosomi]',
+      savePrompt: 'Maroroi na ivakaroti',
+      cancelPrompt: 'Vakavacua',
+      bookmark: 'Vakailoga na ivakaroti',
+      unsavePrompt: 'Vakavacua na vakailoga',
+      removePrompt: 'Vakarusa na ivakaroti',
+      suggestedByCore: 'Ivakasala mai vei OpenAmer',
+      createdByYou: 'Buli mai vei iko',
+      insertHint: 'e na dua na ivakaroti e vakacuruma ki na ivolavola',
+      topics: {
+        analyze: 'Vakadikeva',
+        ask: 'Torrutaka',
+        assist: 'Tautaua',
+        followUp: 'Tosega',
+        code: 'Kodo',
+        create: 'Vakarorogo',
+        edit: 'Vakayori',
+        learn: 'Opi',
+        optimize: 'Vakawelawela',
+        personalize: 'Vakatau',
+        prepare: 'Vakama',
+        troubleshoot: 'Vakasaqata'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Vakatautau i vakasaqata vakarorogo vakawase AI mai na vakasaqata vakatawa na [purpose]: na koto vakawinikina, na koto e saqata, na i method e rere ga kina.',
+          title: 'Vakatautau AI mai na vakasaqata vakatawa'
+        },
+        'compare-options': {
+          body: 'Vakasaqata na koto vakawinikina na koto e saqata o [Option A] mai [Option B] na [project] vakayabati na i vakatawa e duadua, ka gadeki na i e tawa na kohia.',
+          title: 'Vakabuka na fili A mai B'
+        },
+        'compare-history': {
+          body: 'Vakatautau na kako o [projects or approaches] na [time range], ka sori na i lesoni e sa raiti.',
+          title: 'Vakatautau na kako o na ga'
+        },
+        'summarize-differences': {
+          body: 'Vakayau na i differensi vakawinikina o [tool 1] mai [tool 2] na [use case] na i tebali: vakasaqata, vakabuka, kato, risk.',
+          title: 'Vakayau na i differensi o na i tool'
+        },
+        'root-cause': {
+          body: 'Vakasaqata [symptom] ka vakabuka na kaukau e vakararama mai na i fakatupuga. Na i hypothesis ta du na i check e vakararama na kaukau.',
+          title: 'Vakabuka na kaukau mai na i fakatupuga'
+        },
+        'measure-claim': {
+          body: 'Na kodoqu o [claim]. Vakadefina na i measurement tafadua e vakarorogo na kaukau, ka vakayori ka vakasaqata na i nombu.',
+          title: 'Vakarorogo na kodoqu ki na i measurement'
+        },
+        'clarify-scope': {
+          body: 'I nao gase vakayori [task], torrutaka mai na i galo lima e na i vakayali e vakabuka na i design.',
+          title: 'Vakamaqoma mudi na i vakarorogo'
+        },
+        'challenge-assumptions': {
+          body: 'Soli vakavulici na veika e vakasamataki tiko ena plan oqo me baleta na [area]. Vakavulici vakacava era sa vakadewavaki ka vakacava era vakatovotovo ga.',
+          title: 'Vakavulici na veika e vakasamataki tiko'
+        },
+        'whats-missing': {
+          body: 'Na cava e yali tikoga me vaka me sa oti na [goal]? Solia vakavulici na veika e yali ena vakode, test, docs kei na error handling.',
+          title: 'Na cava e yali tikoga'
+        },
+        'decision-record': {
+          body: 'Soli vakavulici na rekoda ni veisau me baleta na [decision]: ituvaki, na veisau e vakasamataki, na veisau e vakayagataki, na kena ibalebale, kei na cava e rawa ni vukutaka.',
+          title: 'Soli na rekoda ni veisau'
+        },
+        'second-opinion': {
+          body: 'Vakayagataka na nomu vakasama me vaka na dua e sega ni vakabauta na [plan or code]. Na cava e rawa ni vuna na kena sivi, kei na cava na sala yava me taqomaki kina?',
+          title: 'Kua na dua tale na vakasama'
+        },
+        'plan-my-day': {
+          body: 'Soli vakavulici na cakacaka e sega ni oti ena project oqo ena kena ibalebale ka vakavulici na tolu na ka me cakava eda eda siga, vaka na kena vuna.',
+          title: 'Plan-a na noqu siga'
+        },
+        'summarize-thread': {
+          body: 'Soli vakavulici na veitalanoa oqo: na veisau e sa vakadewavaki, na veitursiga e sega ni sa vakasautaki, kei na cava e rawa ni yaco tuadega. Me vakusa na 150 na vosa.',
+          title: 'Soli vakavulici na veitalanoa oqo'
+        },
+        'draft-reply': {
+          body: 'Soli na vakasama ni sauma me baleta na [message] ena noqu vosa: vakalailai, vakadewavaki, sega ni tiko na vosa vaka-vakatovotovo. Solia na dua na ka e sega ni sa vakaivakarau mai vei ira.',
+          title: 'Soli na vakasama ni sauma'
+        },
+        checklist: {
+          body: 'Vakasautaka na [goal] me vaka na checklist e tiko na kena iyalayala ni vakadewavaki ena veika kece, me kua ni vakavulici me oti me sega na vakode.',
+          title: 'Vakasautaka me vaka na checklist'
+        },
+        'meeting-notes': {
+          body: 'Vakasautaka na notes oqo me vaka na cakacaka e tiko na kena dau-cakacaka kei na ituvaki ni tuadega, sakataposa solia na veika e sega ni vakadewavaki.',
+          title: 'Notes ki na cakacaka'
+        },
+        'resume-work': {
+          body: 'Waqaa na ituvaki ni project oqo ka vakavulici vakadewavaki na vanua eda sa tucake kina, na cava e sa vakadewavaki, kei na dua na ituvaki ni tuadega.',
+          title: 'Kua na vanua eda sa tucake kina'
+        },
+        'find-open-todos': {
+          body: 'Search-a na project oqo me baleta na TODO, FIXME kei na code e sega ni oti, sakataposa vakavulici na kena risk kevaka e vakayali.',
+          title: 'Kua na veika e sega ni oti'
+        },
+        'recap-session': {
+          body: 'Soli vakavulici na session makawa me baleta na [topic]: na cava e veisau ena disk, na cava e vakatovotovo ga, kei na cava e sega ni tiko na vakode.',
+          title: 'Soli vakavulici na session makawa'
+        },
+        'catch-up-changes': {
+          body: 'Vakavulici na veika e veisau ena repo oqo mai na [date or commit] ka vakavulici na veisau ni cakacaka mai na refactors kei na formatting.',
+          title: 'Kau taura na gaussa'
+        },
+        'restore-context': {
+          body: 'Vakadusi na vakarorogo vaku ena [task] mai na repo kei na basisa: na ga e vakayagani, na ga e testi kina, kei na ga e usu mavo.',
+          title: 'Vakadusi na vakarorogo vaku'
+        },
+        'code-review': {
+          body: 'Vakatawa na ga e tudei ena vakayagani vakayaga kei na ga e loloma: na vakayagani vakayaga, na edge case e sa loloma, kei na test e sa tu vakayaga. Vakasa na vakadidigo vakayaga, kei na file kei na laini.',
+          title: 'Vakatawa na code'
+        },
+        'implementation-plan': {
+          body: 'Vakayaga na vakaoti vakayagani e tawa kei na code: na file, na vakarorogo, na vakayali, kei na ga e vakama kina na kooti e soa.',
+          title: 'Vakaoti vakayagani'
+        },
+        'explain-this': {
+          body: 'Vakamacau na ga e vakayagani kina kei na file vakarorogo: na vakasa e vakatokani, na vakayagani data, kei na ga e sa levu.',
+          title: 'Vakamacau na code'
+        },
+        'write-tests': {
+          body: 'Vakayaga na test e sa tu vakayaga ena ga e tudei, kei na e tawa e sa yago kina na ga e sa oti. Vakayaga kei na vakaraita na ga e tudei.',
+          title: 'Vakayaga na test e sa tu vakayaga'
+        },
+        'find-bug': {
+          body: 'Vakasa na ga e vakayagani kina [symptom]. Vakayaga na vakasa e tawa, vakadodo kina na vakarorogo vakayaga, kei na ga e sa oti na code.',
+          title: 'Vakasa na bug'
+        },
+        'tighten-diff': {
+          body: 'Vakadidimo na ga e tudei ki na diff e tiniest e vakayagani na problema. Vakayaga na ga e sa leva kei na ga e vakayagani kina.',
+          title: 'Vakadidimo na diff'
+        },
+        'scaffold-feature': {
+          body: 'Vakayaga [feature] mai na vakasa ki na vakasa: na vakarorogo data, na vakasa e vakatokani, na test kei na base. Vakayaga na file e soa e vakayagani.',
+          title: 'Vakayaga na feature'
+        },
+        'write-readme': {
+          body: 'Vakayaga na README ena vokovoko: na ga e vakayagani, na ga e vakayagani kina, na ga e vakama kina e vakayagani, kei na ga e sa vakatawa.',
+          title: 'Vakayaga na README'
+        },
+        'api-endpoint': {
+          body: 'Vakayaga na endpoint ena [resource]: na route, na vakayali, na ga e yago kina, kei na test e tawa ki na ga e soa. Vakadusi na vakarorogo e tudei.',
+          title: 'Vakayaga na endpoint'
+        },
+        'ui-component': {
+          body: 'Vakayaga [component] mai na vakayagani e tudei: na vakasa e tawa, e tu vakayaga, e yago, kei e tu vakayaga, kei na ga e vakayagani na keyboard.',
+          title: 'Vakayaga na UI component'
+        },
+        'sample-data': {
+          body: 'Vakayaga na data vakarorogo ena [entity]: na laini 20 e vakayagani na edge case e sa tu vakayaga na UI.',
+          title: 'Vakayaga na data vakarorogo'
+        },
+        'rename-across': {
+          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
+          title: 'Rename across the codebase'
+        },
+        'extract-function': {
+          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
+          title: 'Extract a function'
+        },
+        'migrate-api': {
+          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
+          title: 'Migrate to the new API'
+        },
+        'update-deps': {
+          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
+          title: 'Update dependencies'
+        },
+        'format-pass': {
+          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
+          title: 'Formatter-only pass'
+        },
+        'tour-codebase': {
+          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
+          title: 'Tour the codebase'
+        },
+        'teach-concept': {
+          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
+          title: 'Teach me the concept'
+        },
+        'trace-dataflow': {
+          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
+          title: 'Trace the data flow'
+        },
+        'quiz-me': {
+          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
+          title: 'Quiz me'
+        },
+        'reading-list': {
+          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
+          title: 'Curate a reading list'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
+          title: 'Profile the hot path'
+        },
+        'reduce-tokens': {
+          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
+          title: 'Reduce token cost'
+        },
+        'cache-plan': {
+          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
+          title: 'Walu cake cache'
+        },
+        'query-tuning': {
+          body: 'Me vakavulavula [query] ka vakaraitaka na plan sa oti. Ke sega ni veisau na plan, vakaraitaka ka tinia.',
+          title: 'Vakavinikina na query'
+        },
+        'bundle-size': {
+          body: 'Vakamacalataka na vuna e tubu kina na [bundle] ena [size] ka kauta tani me kua ni veisau na cakacaka. Vakaraitaka na veisau ni size.',
+          title: 'Vakalailai na bundle'
+        },
+        'set-tone': {
+          body: 'Mai oqo, saumaki ena [tone, e.g. blunt and short]. Me tiko na code kei na commits ena vosa Vaklish.',
+          title: 'Vakatutua na tone'
+        },
+        'set-format': {
+          body: 'Saumaki vakasama na iyalayala e liu, sa vacu e tolu na laini vakaivakarau. Me kua ni tiko na itekivu kei na iotioti.',
+          title: 'Vakatutua na iyalayala ni saumaki'
+        },
+        'define-boundaries': {
+          body: 'Nanuma na ruluna oqo ni projeki: saumaki ena [do this], me kua ni [do that]. Vakayagataka me kua ni vakersau',
+          title: 'Vakatutua na cakacaka kei na sega ni cakacaka'
+        },
+        'remember-context': {
+          body: 'Vakavulavula oqo me tiko tudei: [fact]. Vakayagataka ena veisiga mai oqo me kua ni vakersau',
+          title: 'Nanuma na context oqo'
+        },
+        'explain-my-style': {
+          body: 'Waqa na noqu iyalayala e liu ka vakamacalataka na noqu cakacaka ena lima na point, sa vacu vakaraitaka na veisau e dodonu mo cakava.',
+          title: 'Waqa na noqu style'
+        },
+        'release-checklist': {
+          body: 'Sereka na checklist ni release ni [version]: na ka sa vakadinadinataki, na ka e sivi, na ka e vakaraitaki, kei na trigger ni rollback.',
+          title: 'Checklist ni release'
+        },
+        'migration-plan': {
+          body: 'Sereka na plan ni migration ni [change]: na iyalayala ni veisiga, na ka e rawa ni cakava rua, kei na sala ni vakadinadinataki na veisiga.',
+          title: 'Plan ni migration'
+        },
+        'test-plan': {
+          body: 'Sereka na plan ni test ni [feature]: na veika e bibi, dua na test me baleta na dua, kei na test e liu mo vola.',
+          title: 'Plan ni test'
+        },
+        'risk-register': {
+          body: 'Sereka na risiki ni [plan] vata kei na kena rawa, na kena vakavuna, kei na signal e yava me rairai tu',
+          title: 'Register ni risiki'
+        },
+        'rollback-plan': {
+          body: 'Sereka na plan ni rollback ni [change]: na iyalayala ni veisiga me suti tale, na data e dodonu me tiko, kei na sala ni vakadinadinataki ni sa sautu na rollback.',
+          title: 'Plan ni rollback'
+        },
+        'debug-repro': {
+          body: 'Tara na ivakaraitaki lailai duadua ni [bug] ka vakaraitaka ni sega ni cakacaka. Kakua ni vakavoui ni se bera ni vakadeitaki na ivakaraitaki.',
+          title: 'Tara e dua na ivakaraitaki'
+        },
+        'read-stacktrace': {
+          body: 'Wilika na stack trace oqo, vakatokara na frame imatai e nei keimami, ka tukuna na ituvaki ni code ena gauna yacova yani.',
+          title: 'Wilika na stack trace'
+        },
+        'flaky-test': {
+          body: 'Vakasaqara na vuna e sega ni vakadeitaki kina na [test]: e baleta na gauna, na ituvaki veiwasei, se na itovaki ni vanua? Ripota na ivakaraitaki, qai vakavoui na vu ni leqa.',
+          title: 'Vakadeitaka na test sega ni vakadeitaki'
+        },
+        'env-diff': {
+          body: 'Vakatautaurataka na itovaki ni vanua e cakacaka kina na [thing] kei na vanua e cala kina: veitabagauna, sala, veivakadidike ni itovaki, kei na veivakadonui.',
+          title: 'Vakatautaurataka na itovaki ni vanua'
+        },
+        'recover-state': {
+          body: 'Sa cala na ituvaki oqo: [symptom]. Vakadeitaka na ka e se vinaka tiko, vakamaroroi, qai vakavoui ena dua na kalawa e vakadeitaki ena dua na gauna.',
+          title: 'Vakavouya na ituvaki sa cala'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Vakamateki',

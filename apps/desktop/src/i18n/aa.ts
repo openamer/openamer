@@ -2227,7 +2227,297 @@ ${mode} qimbô doorit dacrisuh, maro cab.`,
     attachments: count => `${count} Xayyo${count === 1 ? '' : 's'}`,
     previewLabel: label => `Naharsi mabal ${label}`,
     couldNotPreview: label => `${label} naharsi mabal mabahinna`,
-    removeAttachment: label => `${label} bayis`
+    removeAttachment: label => `${label} bayis`,
+    promptLab: {
+      title: 'Dabta bira',
+      description: 'Bar, ku mowdufo u baan, wala dabtooyinkaaga keydi.',
+      searchPlaceholder: 'Dabtooyinka bar',
+      saved: 'Dabtooyinka la keydiyay',
+      savedEmpty: 'Dabtooyin la keydiyay ma jiraan',
+      topicsTitle: 'Mowdufo',
+      showLess: 'Wax yar ka dibiya',
+      showMore: 'Wax ka badan ka dibiya',
+      filterAll: 'Waa',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Kheygani',
+      empty: 'Dabti midna ma jiraan',
+      emptyHint: 'Mowdu kale qor wala raadiinta saar.',
+      newPrompt: 'Dabti cusub',
+      newPromptTitle: 'Cinwaan',
+      newPromptBody: 'Qoraalka dabti ee [meelo madbacan]',
+      savePrompt: 'Dabti keydi',
+      cancelPrompt: 'Jooji',
+      bookmark: 'Dabti calaamadi',
+      unsavePrompt: 'Calaamada dabti ka saar',
+      removePrompt: 'Dabti tir',
+      suggestedByCore: 'OpenAmer ayaa soo jeediyay',
+      createdByYou: 'Adiga ayaa abuuray',
+      insertHint: 'Dabti la gujiyay ayaa loo geliyaa qorayaasha',
+      topics: {
+        analyze: 'Falanqee',
+        ask: 'Waga',
+        assist: 'Filla',
+        followUp: 'Dhaqaa',
+        code: 'Kood',
+        create: 'Samee',
+        edit: 'Gul',
+        learn: 'Baro',
+        optimize: 'Hag',
+        personalize: 'Fofor',
+        prepare: 'Diyaad',
+        troubleshoot: 'Filla oga'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Wix filla AI-kan iyo filla gacliga ah [purpose] ku: qof, qab, iyo ka filla method-ka ah case kasta.',
+          title: 'Wix AI-kan iyo filla gacliga ah'
+        },
+        'compare-options': {
+          body: 'Wix [Option A] iyo [Option B] [project] ku qof iyo qab, ku qara criteria-ka ah, kadibna ka soo jeedi mid mid ah sababta.',
+          title: 'Wix A iyo B'
+        },
+        'compare-history': {
+          body: 'Wix [projects or approaches] [time range] ku qara, kadibna ka soo qaado casharka hadda jira.',
+          title: 'Wix qara hore'
+        },
+        'summarize-differences': {
+          body: 'Ku soo koobee farqiga ugu muhiimka ah ee [tool 1] iyo [tool 2] [use case] ku, miis: awood, qiimaha, ku shaqaal, khatar.',
+          title: 'Ku soo koobee farqiga tool-ka'
+        },
+        'root-cause': {
+          body: 'Wix [symptom] oo kala saaro sababta asalka ah iyo cawaaqibka. Hypothesis kasta ku magacaw hubin la sheegi karo inuu been sheegiyo.',
+          title: 'Kala saaro sababta iyo calaamadaha'
+        },
+        'measure-claim': {
+          body: 'Waxaan sheegay [claim]. Qeex cabbirka saxda ah ee ka dhigi doona inuu xaqiijiyo ama been sheegiyo, kadibna fuli oo sheeg tirada.',
+          title: 'Cabbir ka dhig claim'
+        },
+        'clarify-scope': {
+          body: "Ka hor [task] fuli, i weydii su'aalo shan oo jawaabtooda ugu badan la beddelayo qaab dhismeedka.",
+          title: 'Caddayn ka hor dhisidda'
+        },
+        'challenge-assumptions': {
+          body: 'Kani plan [area] gaba’u mada’u hunda qaba’u. Gaba’u mada’u hunda qaba’u, qaba’u mada’u hunda qaba’u.',
+          title: 'Hiddan mada’u qaba’u'
+        },
+        'whats-missing': {
+          body: '[goal] tammaachitay hunda qaba’u? Evidence, tests, docs, error handling gaba’u mada’u hunda qaba’u.',
+          title: 'Maay qaba’u'
+        },
+        'decision-record': {
+          body: '[decision] gaba’u mada’u: context, options, choice, consequences, reverse mada’u.',
+          title: 'Decision record qaba’u'
+        },
+        'second-opinion': {
+          body: '[plan or code] skeptical reviewer ta’u. Maay qaba’u, maay qaba’u?',
+          title: 'Luba’u mada’u'
+        },
+        'plan-my-day': {
+          body: 'Project-i open work impact-i qaba’u, har’a qaba’u sadi mada’u, reason qaba’u.',
+          title: 'Guyyayi plan qaba’u'
+        },
+        'summarize-thread': {
+          body: 'Kani conversation summarize qaba’u: decisions, open questions, next steps. 150 words-i gaba’u.',
+          title: 'Thread summarize qaba’u'
+        },
+        'draft-reply': {
+          body: '[message] reply qaba’u: short, factual, no filler. Maay qaba’u?',
+          title: 'Reply draft qaba’u'
+        },
+        checklist: {
+          body: '[goal] ordered checklist qaba’u, verification step qaba’u, evidence qaba’u.',
+          title: 'Checklist qaba’u'
+        },
+        'meeting-notes': {
+          body: 'Notes action items qaba’u, owner, next step, undecided mada’u.',
+          title: 'Notes action qaba’u'
+        },
+        'resume-work': {
+          body: 'Project-i current state qaba’u, maay qaba’u, maay verified, next step.',
+          title: 'Stopped qaba’u resume qaba’u'
+        },
+        'find-open-todos': {
+          body: 'Project-i TODO, FIXME, half-finished code paths search qaba’u, risk rank qaba’u.',
+          title: 'Open ends qaba’u'
+        },
+        'recap-session': {
+          body: '[topic] last session recap qaba’u: disk change, claimed, proof qaba’u.',
+          title: 'Last session recap qaba’u'
+        },
+        'catch-up-changes': {
+          body: 'Repo-i [date or commit] change qaba’u, behaviour changes, refactors, formatting separate qaba’u.',
+          title: 'Bedelamo gabaay'
+        },
+        'restore-context': {
+          body: 'Repo itti notes-kaatni [task] gabaay context-koo dabu: maay gabaay, akkamit teseet gabaay, itti gabaay dabu.',
+          title: 'Context-koo dabu'
+        },
+        'code-review': {
+          body: 'Bedelamo gabaay regressions, dropped edge cases itti missing tests-kaatni review gabaay. Findings-kaatni severity, file itti line-kaatni report gabaay.',
+          title: 'Koodi dibbiir'
+        },
+        'implementation-plan': {
+          body: 'Code-kaatni bedelamo gabaay short implementation plan qora: files, bedelamo order, risks, itti step-kaatni akkamit verify gabaay.',
+          title: 'Tammin qadim'
+        },
+        'explain-this': {
+          body: 'Kani akkamit gabaay explain gabaay itti key files-kaatni point gabaay: entry point, data flow, itti non-obvious part.',
+          title: 'Code-kaatni explain gabaay'
+        },
+        'write-tests': {
+          body: 'Bedelamo missing tests-kaatni qora, fix-kaatni gabaay gabaay fail gabaay teseet-kaatni itti. Run gabaay itti output-kaatni show gabaay.',
+          title: 'Missing tests-kaatni qora'
+        },
+        'find-bug': {
+          body: '[symptom] maay gabaay find gabaay. Hypothesis-kaatni tana-tana form gabaay, measurement-kaatni prove itti kill gabaay, itti code-kaatni bedelamo.',
+          title: 'Bug-kaatni find gabaay'
+        },
+        'tighten-diff': {
+          body: 'Bedelamo-kaatni smallest diff-kaatni reduce gabaay problem-kaatni solve gabaay. Maay leave out gabaay itti maay gabaay list gabaay.',
+          title: 'Diff-kaatni small dabu'
+        },
+        'scaffold-feature': {
+          body: '[feature] end to end scaffold gabaay: data model, entry point, tests itti docs. Create gabaay file-kaatni hunda name gabaay.',
+          title: 'Feature scaffold gabaay'
+        },
+        'write-readme': {
+          body: 'Project-kaatni README qora: maay gabaay, akkamit run gabaay, akkamit verify gabaay, itti known limits.',
+          title: 'README qora'
+        },
+        'api-endpoint': {
+          body: '[resource] endpoint add gabaay: route, validation, error cases itti case-kaatni teseet. Existing patterns-kaatni follow gabaay.',
+          title: 'Endpoint add gabaay'
+        },
+        'ui-component': {
+          body: '[component] existing primitives-kaatni build gabaay: loading, empty, error itti full states, plus keyboard access.',
+          title: 'UI component build gabaay'
+        },
+        'sample-data': {
+          body: '[entity] realistic sample data generate gabaay: 20 rows edge cases-kaatni UI survive gabaay expose gabaay.',
+          title: 'Sample data generate gabaay'
+        },
+        'rename-across': {
+          body: 'Bara [old name] ka [new name] kalloo bini, kashaa, doks, konfig. Bari liistii ka hor ka beddel.',
+          title: 'Bara guud ahaan koodhka.'
+        },
+        'extract-function': {
+          body: 'Ka soo saar [block] hawl magac leh oo kashaa. Ilaali habdhaqanka isku mid ah, sheeg sababta magaca saxda.',
+          title: 'Ka soo saar hawl.'
+        },
+        'migrate-api': {
+          body: 'Ku wareeji [call site] [new API]. Liis garee farqiga habdhaqanka, kashaa.',
+          title: 'Ku wareeji API-ga cusub.'
+        },
+        'update-deps': {
+          body: 'Casriye [dependency] nooca ugu dambeeya, socodsii hubinta, soo sheeg waxa jebiyay dif.',
+          title: 'Casriye ku tiirsanaanta.'
+        },
+        'format-pass': {
+          body: 'Socodsii qaabeynta [path] sida beddelka gaarka ah, caddee dif-ga kaliya qaabeyn.',
+          title: 'Guud ahaan qaabeyn.'
+        },
+        'tour-codebase': {
+          body: 'Ku soo bandhig safar akhris ah: shan faylka ugu muhiimsan, hal jumlad midkiiba.',
+          title: 'Ku soo bandhig koodhka.'
+        },
+        'teach-concept': {
+          body: 'Baro [concept] laga bilaabo [related thing], hal tusaale shaqeynaya, hal khiyaano.',
+          title: 'Baro fikradda.'
+        },
+        'trace-dataflow': {
+          body: 'Raadi [value] laga bilaabo galo ilaa kayd, magacaa faylka iyo hawsha.',
+          title: 'Raadi socodka xogta.'
+        },
+        'quiz-me': {
+          body: "Ku tijaabi [topic] shan su'aal oo sii adag, sharax kuwa aan fahmin.",
+          title: 'Tijaabi.'
+        },
+        'reading-list': {
+          body: 'Liiska akhriska gaaban ee [topic]: ilaha ugu muhiimsan, waxa uu ka jawaabaa, waxa aan ka jawaabin.',
+          title: 'Samee liiska akhriska.'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] oo magacaabi saddexda kharash ee ugu sareeya, waxba ha beddelin ilaa cabbirka la soo celiyo.',
+          title: 'Profile wadada kulul.'
+        },
+        'reduce-tokens': {
+          body: 'Ka dhigo kharashka token-ka [prompt or request] 50%, muujiso ka hor iyo ka dib.',
+          title: 'Yaree kharashka token-ka.'
+        },
+        'cache-plan': {
+          body: "Naqshadeyso kaydka [call]: furaha, baabi'inta, khatarta daacadnimo, kashaa muujinaya in akhris daacadnimo aan dhicin.",
+          title: 'Cache yoo dar'
+        },
+        'query-tuning': {
+          body: '[query] dheere soof, plan ka fudude henna baa dubbata. Plan ma beddele, hikkaa baa ka fudude, higu.',
+          title: 'Query ka tune qab'
+        },
+        'bundle-size': {
+          body: 'Wixxige [bundle] [size] dheere yoo ma kah. Behayi ma beddelto, eele. [size] farq ka soof.',
+          title: 'Bundle ka fudude'
+        },
+        'set-tone': {
+          body: 'Heddan ka, [tone, e.g. blunt and short] deega ka fudude. Code ta commit ta Inglish ka eele.',
+          title: 'Tone ka saq'
+        },
+        'set-format': {
+          body: 'Deega ka resul ta fudude henna, higu taale gollin gollin. Fudude ma eele, gollin gollin ma eele.',
+          title: 'Deega format ka saq'
+        },
+        'define-boundaries': {
+          body: 'Heddan ta, yaadde: [do this] hunda, [do that] ma eele. Higu ta henna, ka fudude.',
+          title: 'Qabta ta qabta ma qabta qab'
+        },
+        'remember-context': {
+          body: 'Heddan context ta dheere ka saq: [fact]. Kale ta kule, higu ka fudude, ma saq.',
+          title: 'Heddan context yaadde'
+        },
+        'explain-my-style': {
+          body: 'Fudude ta ma, fool ta ma higu taale gollin gollin qab. Henna, ma kah ma beddelayo hikkaa ka fudude.',
+          title: 'Fool ta ma fude'
+        },
+        'release-checklist': {
+          body: 'Release checklist ka [version] ta qab: ma soofantay, ma sooray, ma baqiday, rollback trigger ta.',
+          title: 'Tamqise caylis'
+        },
+        'migration-plan': {
+          body: 'Migration plan ka [change] ta qab: tarkibta, ma higu taale soofantay, henna gollin gollin ma soofantay.',
+          title: 'Guddu qadim'
+        },
+        'test-plan': {
+          body: 'Test plan ka [feature] ta qab: case ta ma qof qab, test tokkon tokkon, henna ma fudude.',
+          title: 'Mokor qadim'
+        },
+        'risk-register': {
+          body: 'Risk ta [plan] ta qab: sootu ta, asar ta, henna ma qabbaqabe signal ta.',
+          title: 'Bala caylis'
+        },
+        'rollback-plan': {
+          body: 'Rollback plan ka [change] ta qab: tarkibta henna dubbata, data ma laalin, henna rollback ka soofantay.',
+          title: 'Gacissi qadim'
+        },
+        'debug-repro': {
+          body: 'Samee soo saarista ugu yar ee [bug] oo muujiso inay fashilanto. Hagaajin ka hor inta aan la hubin.',
+          title: 'Samee soo saarista'
+        },
+        'read-stacktrace': {
+          body: 'Akhriso raadka xidhka, magacaaw qaabka ugu horreeya ee naga tirsan, oo sheeg xaaladda koodhka wakhtigaas.',
+          title: 'Akhriso raadka xidhka'
+        },
+        'flaky-test': {
+          body: 'Ogow sababta [test] uu u yahay mid aan degganayn: ma yahay wakhtiga, xaaladda wadaagta ama deegaanka? Warbixi caddeynta, ka dibna hagaaji sababta.',
+          title: 'Maamul tijaabo aan degganayn'
+        },
+        'env-diff': {
+          body: 'Isbarbardhig deegaanka halka [thing] uu shaqeeyo iyo kan uu fashilmo: noocyada, waddooyinka, doorsoomayaasha deegaanka, oggolaanshaha.',
+          title: 'Isbarbardhig deegaanada'
+        },
+        'recover-state': {
+          body: "Xaaladdan waa burburay: [symptom]. Go'aanso waxa weli sax ah, kaydi, ka dibna hagaaji hal tallaabo la xaqiijin karo mar kasta.",
+          title: 'Soo celi xaalad burburay'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Aganto',

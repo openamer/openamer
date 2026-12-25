@@ -1407,6 +1407,296 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
         description: 'Walk through code ej kōmāne kōmāne link key files.',
         text: 'Please explain kōmāne ej kōmāne kōmāne point key files.'
       }
+    },
+    promptLab: {
+      title: 'Laboratorium prompt',
+      description: 'Ne searches, ilo browse na topic, ke save ke prompts ak.',
+      searchPlaceholder: 'Ne searches ke prompts',
+      saved: 'Ke prompts te save',
+      savedEmpty: 'Wata ke prompt te save',
+      topicsTitle: 'Ke topic',
+      showLess: 'Ne lapwac ke',
+      showMore: 'Ne wonpap ke',
+      filterAll: 'Doo',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Kei',
+      empty: 'Wata prompt e match',
+      emptyHint: 'Choose topic ije ke, ke clear search.',
+      newPrompt: 'Prompt ap',
+      newPromptTitle: 'Title',
+      newPromptBody: 'Text ke prompt kuno [placeholders]',
+      savePrompt: 'Save prompt',
+      cancelPrompt: 'Kati',
+      bookmark: 'Bookmark ke prompt',
+      unsavePrompt: 'Kati bookmark',
+      removePrompt: 'Kati prompt',
+      suggestedByCore: 'E suggesti nan OpenAmer',
+      createdByYou: 'E createi nan ke',
+      insertHint: 'Rik a prompt, e bedi ilo composer',
+      topics: {
+        analyze: 'Analyze',
+        ask: 'Abe',
+        assist: 'Boke',
+        followUp: 'Bujab',
+        code: 'Kode',
+        create: 'Kojel',
+        edit: 'Kadok',
+        learn: 'Sik',
+        optimize: 'Woki',
+        personalize: 'Ale',
+        prepare: 'Bok',
+        troubleshoot: 'Sik kar'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Kojel AI-assisted analysis ne manual analysis [purpose] kepe: mwinono, rona, im method eo kar ke case eo.',
+          title: 'Kojel AI ne manual analysis'
+        },
+        'compare-options': {
+          body: 'List [Option A] ne [Option B] mwinono ne rona [project] kepe, criteria eo watek, mwad recommend tok eo ne reason eo.',
+          title: 'Kajel options A ne B'
+        },
+        'compare-history': {
+          body: 'Kojel [projects or approaches] wac [time range] kepe im karon lessons eo mwijukmwij still apply.',
+          title: 'Kojel performance eo mwij'
+        },
+        'summarize-differences': {
+          body: 'Summarize [tool 1] ne [tool 2] differences eo [use case] kepe table kepe: capability, cost, effort, risk.',
+          title: 'Summarize tools eo differences'
+        },
+        'root-cause': {
+          body: 'Analyze [symptom] im kajel root cause ne side effect. Hypothesis eo neun check eo em falsify it.',
+          title: 'Kajel cause ne symptom'
+        },
+        'measure-claim': {
+          body: 'Nain claim eo [claim]. Define measurement eo em prove ne disprove it, mwad run it mwad report number eo.',
+          title: 'Kojel claim ko measurement'
+        },
+        'clarify-scope': {
+          body: 'Ka [task] implement ko, abe nain five questions eo im answers eo design eo mwijuk change.',
+          title: 'Clarify ko build'
+        },
+        'challenge-assumptions': {
+          body: 'Lister ko plan in ko [area] ej ko am lalepe. Kal mark ko ones ko verified ri aj ko ones ko guess ri.',
+          title: 'Lalepe ko lalepe ko rilok'
+        },
+        'whats-missing': {
+          body: 'Wape ko missing han ne [goal] ak done? Kal gap ko evidence, ko test, ko documentation, aj ko error handling, wekwe.',
+          title: 'Wape ko missing waten'
+        },
+        'decision-record': {
+          body: 'Writim ko decision record bu [decision]: ko context, ko options ko consideration, ko choice, ko consequence, aj ko wape ko ka reverse.',
+          title: 'Writim ko decision record'
+        },
+        'second-opinion': {
+          body: 'Dampi ko skeptical reviewer bu [plan or code]. Ko wona ko ka break malem? Aj ko wona ko guard ebilu eo kin?',
+          title: 'Ale ko opinion ektin'
+        },
+        'plan-my-day': {
+          body: 'Sortim ko open work in ko project hani ko impact, aj pilim ko tin ko I should do lolo, ko reason ko each.',
+          title: 'Plan ko rani'
+        },
+        'summarize-thread': {
+          body: 'Summarize ko conversation hani: ko decisions ko met, ko open questions, aj ko wape ko happen toki. Keep ko under 150 words.',
+          title: 'Summarize ko thread hani'
+        },
+        'draft-reply': {
+          body: 'Draft ko reply bu [message] ko lōm: short, factual, no filler. Kal ko tin ko I still need kin ri.',
+          title: 'Draft ko reply'
+        },
+        checklist: {
+          body: 'Kōlōm [goal] ko checklist ko ordered, ko verification step bu kach item, bwe ko ena ko ka mark done mwe mōt ko evidence.',
+          title: 'Kōlōm hani ko checklist'
+        },
+        'meeting-notes': {
+          body: 'Kōlōm ko notes hani ko action items, ko owner aj ko next step, mokaj kal ko wape ko undecided.',
+          title: 'Notes ko actions'
+        },
+        'resume-work': {
+          body: 'Read ko state in ko project hani, aj talōlōlō kin ko wona ko we stop, ko wape ko verified, aj ko next step ektin.',
+          title: 'Kōlōm ko wona ko we stop'
+        },
+        'find-open-todos': {
+          body: 'Search ko project hani ko TODO, FIXME, aj ko code paths ko half-finished, mokaj rankim ri ko risk ko bwe ko left alone.',
+          title: 'Find ko open ends'
+        },
+        'recap-session': {
+          body: 'Recap ko session ko latest bu [topic]: ko wape ko change on disk, ko wape ko claim waten, aj ko wape ko still need proof.',
+          title: 'Recap ko session ko latest'
+        },
+        'catch-up-changes': {
+          body: 'Show kin ko wape ko change in ko repo hani since [date or commit], aj separateim ko behaviour changes ri ko refactors aj ko formatting.',
+          title: 'Kajiri emi nan emi kakem'
+        },
+        'restore-context': {
+          body: 'Sakain akwe in [task] nan repo ke imi kajibi: emi kwalok, emi kwalok ju jar tested, imi kwalok emi pilaah.',
+          title: 'Sakain akwe inmi'
+        },
+        'code-review': {
+          body: 'Sakain emi kakem in talityar ke emi rikidok, emi kijamij edge case, imi kijamij test. Report emi lili nan severity, imi file ke line.',
+          title: 'Sakain code'
+        },
+        'implementation-plan': {
+          body: 'Kwaj emi plan in implementation mwe mokaj ju code: file, emi order nan kakem, risk, imi kwalok emi step in jar verified.',
+          title: 'Plan in implementation'
+        },
+        'explain-this': {
+          body: 'Explain kwalok ini works imi kwalj nan key file: entry point, data flow, imi part in emi kijamij kwalok.',
+          title: 'Explain code ini'
+        },
+        'write-tests': {
+          body: 'Kwaj test ini kakem in kijamij, imi kwalok ju fail mwe mokaj ju fix. Run ke show emi output.',
+          title: 'Kwaj test in kijamij'
+        },
+        'find-bug': {
+          body: 'Sakain kwalok [symptom] in happen. Saka emi hypothesis ju mwe, prove ke kill bu ke measurement, mwe mokaj ju change code.',
+          title: 'Sakain bug'
+        },
+        'tighten-diff': {
+          body: 'Sakain kakem ini ju emi diff in talityar emi lili ju solve emi man. List emi kwalok emi tito imi kwalok.',
+          title: 'Bok emi diff lili'
+        },
+        'scaffold-feature': {
+          body: 'Saka [feature] nan emi toot: data model, entry point, test ke docs. Lii file karo emi kwalaj.',
+          title: 'Saka emi feature'
+        },
+        'write-readme': {
+          body: 'Kwaj README ini project: emi kwalok, emi kwalok ju run, emi kwalok ju verify emi works, imi limit in emi mwan.',
+          title: 'Kwaj README'
+        },
+        'api-endpoint': {
+          body: 'Bwili emi endpoint in [resource]: route, validation, error case ke emi test ju mwe ju case. Follow emi pattern in kakain.',
+          title: 'Bwili emi endpoint'
+        },
+        'ui-component': {
+          body: 'Saka [component] ke emi primitive in kakain: state in loading, empty, error ke full, imi keyboard access.',
+          title: 'Saka emi UI component'
+        },
+        'sample-data': {
+          body: 'Saka sample data in mwijor nan [entity]: 20 row in mwe emi lale edge case in UI in talityar survive.',
+          title: 'Saka sample data'
+        },
+        'rename-across': {
+          body: 'Kue renoma [old name] ki [new name] nan kõr totoe, mõõt tests, docs mõõt config ko. Emlõñ list ena kõr kõr edit.',
+          title: 'Kue renoma nan codebase ko'
+        },
+        'extract-function': {
+          body: 'Kue kõr [block] ki function mõõt test. Emlõñ kõrõñ mõõt, kajõrõk mõõt name eni ñe right.',
+          title: 'Kue kõr function'
+        },
+        'migrate-api': {
+          body: 'Kue migrate [call site] ki [new API]. Emlõñ kõrõk behavior difference totoe, mõõt test mõõm mõõt.',
+          title: 'Kue migrate ki API nue'
+        },
+        'update-deps': {
+          body: 'Kue update [dependency] ki version kompatibele ñe upe, run checks, kajõrõk mõõt broke mõõt diff eo ñe fix.',
+          title: 'Kue update dependencies'
+        },
+        'format-pass': {
+          body: 'Kue run formatter nan [path] ki commit tokõr, kõrõk change ñe real eni em lõñ. Prove diff eni formatting only.',
+          title: 'Formatter only pass'
+        },
+        'tour-codebase': {
+          body: 'Kue ina tour codebase nan reading: files five eo explain most, nan order ñe, mõõt sentence tokõr mõõm.',
+          title: 'Tour the codebase'
+        },
+        'teach-concept': {
+          body: 'Kue ina teach [concept] nan start nan [related thing] mõõt know, mõõt example worked mõõt trap tokõr.',
+          title: 'Teach me the concept'
+        },
+        'trace-dataflow': {
+          body: 'Kue trace [value] nan start eo enter system ki eo store mõõt render. Kue kajõrõk hop totoe nan file mõõt function.',
+          title: 'Trace the data flow'
+        },
+        'quiz-me': {
+          body: 'Kue ina quiz nan [topic] mõõt questions five eo harder kõtõk, kajõrõk mõõt mõõt miss.',
+          title: 'Quiz me'
+        },
+        'reading-list': {
+          body: 'Kue ina reading list mõõt [topic]: sources primary ñe, mõõm mõõt answers mõõt mõõt does not.',
+          title: 'Curate a reading list'
+        },
+        'profile-hotpath': {
+          body: 'Kue profile [path or function] kajõrõk costs three ñe upe mõõt numbers. Kue change tokõr mõõt measurement repeat.',
+          title: 'Profile the hot path'
+        },
+        'reduce-tokens': {
+          body: 'Kue reduce token cost nan [prompt or request] mõõt half, mõõt kõrõk mõõt parts eo change answer. Emlõñ before mõõt after.',
+          title: 'Reduce token cost'
+        },
+        'cache-plan': {
+          body: 'Kue design cache nan [call]: key, invalidation, staleness risk mõõt test eo prove read stale em lõñ.',
+          title: 'Add a cache'
+        },
+        'query-tuning': {
+          body: 'Make [query] faster and show the plan before and after. If the plan does not change, say so and stop.',
+          title: 'Tune the query'
+        },
+        'bundle-size': {
+          body: 'Explain what made [bundle] grow by [size] and remove it without changing behaviour. Prove the size difference.',
+          title: 'Shrink the bundle'
+        },
+        'set-tone': {
+          body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
+          title: 'Set the tone'
+        },
+        'set-format': {
+          body: 'Answer with the result first, then at most three supporting lines. No preamble, no summary at the end.',
+          title: 'Set the answer format'
+        },
+        'define-boundaries': {
+          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
+          title: 'Define do and do not'
+        },
+        'remember-context': {
+          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
+          title: 'Remember this context'
+        },
+        'explain-my-style': {
+          body: 'Read my last messages and describe my working style in five points, then tell me what you should change to fit it.',
+          title: 'Read my style'
+        },
+        'release-checklist': {
+          body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
+          title: 'Release checklist'
+        },
+        'migration-plan': {
+          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
+          title: 'Migration plan'
+        },
+        'test-plan': {
+          body: 'Write the test plan for [feature]: the cases that matter, one test each, and which one you would write first.',
+          title: 'Test plan'
+        },
+        'risk-register': {
+          body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
+          title: 'Risk register'
+        },
+        'rollback-plan': {
+          body: 'Write the rollback plan for [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
+          title: 'Rollback plan'
+        },
+        'debug-repro': {
+          body: 'Kōm̧m̧an smallest reproduction ne [bug] im kōm̧m̧an eōkōk. Iloj̧ kōm̧m̧an repro eōkōk, ejjābar kōm̧m̧an fix.',
+          title: 'Kōm̧m̧an reproduction'
+        },
+        'read-stacktrace': {
+          body: 'Kōm̧m̧an read stack trace nī, kōm̧m̧an name first frame n̄an ejāñin kōm̧m̧an, im kōm̧m̧an say state n̄an code lo.',
+          title: 'Read stack trace'
+        },
+        'flaky-test': {
+          body: 'Kōm̧m̧an find out why [test] ej flaky: timing, shared state, im environment? Report evidence, im kōm̧m̧an fix cause.',
+          title: 'Tame flaky test'
+        },
+        'env-diff': {
+          body: 'Compare environment [thing] ej work im environment ej fail: versions, paths, env vars, permissions.',
+          title: 'Compare environments'
+        },
+        'recover-state': {
+          body: 'State nī ej broken: [symptom]. Find out what ej intact, back it up, im repair wāne step at a time.',
+          title: 'Recover broken state'
+        }
+      }
     }
   },
   cron: {

@@ -2637,6 +2637,296 @@ Blank aullaq ${mode} default-mun.`,
         description: 'Pisruk code-mun qanuq sivuniqsuq suli ilaak key files-mun.',
         text: 'Qanuqłuni una qanuq sivuniqsuq suli naggaq key files-mun.'
       }
+    },
+    promptLab: {
+      title: 'Prompt-nun ilaliyvik',
+      description: "Qooŋit, saim-kun nallun, wall'ŋuŋ prompt-nun ilaliyqtut.",
+      searchPlaceholder: 'Prompt-nun qooŋit',
+      saved: 'Prompt-nun waliit',
+      savedEmpty: 'Prompt-nun waliit ilaliyqaqtun',
+      topicsTitle: 'Saim-nun',
+      showLess: 'Waqłuku nallun',
+      showMore: 'Taqqun nallun',
+      filterAll: 'Tamaani',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Wanngaliq',
+      empty: "Prompt-nun mat'ŋuqtun",
+      emptyHint: "Saim aleqsagun ilaliyqtun wall'ŋuŋ qooŋit-nun qallun.",
+      newPrompt: 'Prompt nutaaq',
+      newPromptTitle: 'Waqłuku',
+      newPromptBody: 'Prompt-nun titirni [placeholders]-nun ilaliyqtun',
+      savePrompt: 'Prompt-nun waliit',
+      cancelPrompt: 'Waqłuku',
+      bookmark: 'Prompt-nun bookmark-nun ilaliyqtun',
+      unsavePrompt: 'Bookmark-nun qallun',
+      removePrompt: 'Prompt-nun qallun',
+      suggestedByCore: 'OpenAmer-nun qununat',
+      createdByYou: 'Nunan ilaliyqtun',
+      insertHint: 'prompt ilaliyqaqtun composer-nun ilaliyqtun',
+      topics: {
+        analyze: 'Ilaliyqtun',
+        ask: 'Ask',
+        assist: 'Assist',
+        followUp: 'Follow-up',
+        code: 'Code',
+        create: 'Create',
+        edit: 'Edit',
+        learn: 'Learn',
+        optimize: 'Optimize',
+        personalize: 'Personalize',
+        prepare: 'Prepare',
+        troubleshoot: 'Troubleshoot'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Compare AI-assisted analysis with manual analysis for [purpose]: strengths, blind spots, and which method wins for which case.',
+          title: 'Compare AI with manual analysis'
+        },
+        'compare-options': {
+          body: 'List pros and cons of [Option A] and [Option B] for [project] against the same criteria, then recommend one with the reason.',
+          title: 'Weigh options A and B'
+        },
+        'compare-history': {
+          body: 'Compare how [projects or approaches] performed over [time range] and extract the lessons that still apply.',
+          title: 'Compare past performance'
+        },
+        'summarize-differences': {
+          body: 'Summarize the key differences between [tool 1] and [tool 2] for [use case] in a table: capability, cost, effort, risk.',
+          title: 'Summarize tool differences'
+        },
+        'root-cause': {
+          body: 'Analyze [symptom] and separate root cause from side effect. For each hypothesis name the check that would falsify it.',
+          title: 'Separate cause from symptom'
+        },
+        'measure-claim': {
+          body: 'My claim is [claim]. Define the exact measurement that would prove or disprove it, then run it and report the number.',
+          title: 'Turn a claim into a measurement'
+        },
+        'clarify-scope': {
+          body: 'Before you implement [task], ask me the five questions whose answers would most change the design.',
+          title: 'Clarify before building'
+        },
+        'challenge-assumptions': {
+          body: '[area] qavalliaqtaqtuq qavalliaqtuq. Qanulliq qanulliq qanulliq qanulliq.',
+          title: 'Qavalliaqtuq qanulliq'
+        },
+        'whats-missing': {
+          body: '[goal] qanulliq qanulliq? Qanulliq qanulliq qanulliq.',
+          title: 'Qanulliq qanulliq'
+        },
+        'decision-record': {
+          body: '[decision] qanulliq qanulliq: qanulliq, qanulliq, qanulliq, qanulliq, qanulliq.',
+          title: 'Qanulliq qanulliq'
+        },
+        'second-opinion': {
+          body: '[plan or code] qanulliq qanulliq. Qanulliq qanulliq, qanulliq qanulliq?',
+          title: 'Qanulliq qanulliq'
+        },
+        'plan-my-day': {
+          body: 'Qanulliq qanulliq qanulliq qanulliq qanulliq.',
+          title: 'Qanulliq qanulliq'
+        },
+        'summarize-thread': {
+          body: 'Qanulliq qanulliq: qanulliq, qanulliq, qanulliq. 150 qanulliq.',
+          title: 'Qanulliq qanulliq'
+        },
+        'draft-reply': {
+          body: '[message] qanulliq qanulliq: qanulliq, qanulliq, qanulliq. Qanulliq qanulliq.',
+          title: 'Qanulliq qanulliq'
+        },
+        checklist: {
+          body: '[goal] qanulliq qanulliq qanulliq qanulliq.',
+          title: 'Qanulliq qanulliq'
+        },
+        'meeting-notes': {
+          body: 'Qanulliq qanulliq qanulliq qanulliq, qanulliq qanulliq.',
+          title: 'Qanulliq qanulliq'
+        },
+        'resume-work': {
+          body: 'Qanulliq qanulliq qanulliq qanulliq qanulliq.',
+          title: 'Qanulliq qanulliq'
+        },
+        'find-open-todos': {
+          body: 'Qanulliq qanulliq TODO, FIXME qanulliq, qanulliq qanulliq.',
+          title: 'Qanulliq qanulliq'
+        },
+        'recap-session': {
+          body: '[topic] qanulliq qanulliq: qanulliq, qanulliq, qanulliq.',
+          title: 'Qanulliq qanulliq'
+        },
+        'catch-up-changes': {
+          body: 'Qanulliq qanulliq [date or commit] qanulliq qanulliq.',
+          title: 'Alianniqtaġutik'
+        },
+        'restore-context': {
+          body: 'Aġayunniq [task] repo-mik notes-mik: qaujisarniq, qaujisarniq qaujisarniq, imaluu qanruqtaġutik.',
+          title: 'Aġayunniq qaujisarniq'
+        },
+        'code-review': {
+          body: 'Qaujisarniq qaujisarniq, qaujisarniq qaujisarniq, imaluu qaujisarniq qaujisarniq. Qaujisarniq qaujisarniq, file-mik line-mik.',
+          title: 'Code review'
+        },
+        'implementation-plan': {
+          body: 'Implementation plan qaujisarniq: files, order of changes, risks, imaluu qaujisarniq qaujisarniq.',
+          title: 'Implementation plan'
+        },
+        'explain-this': {
+          body: 'Qaujisarniq qaujisarniq: entry point, data flow, imaluu qaujisarniq qaujisarniq.',
+          title: 'Explain this code'
+        },
+        'write-tests': {
+          body: 'Qaujisarniq qaujisarniq, imaluu qaujisarniq qaujisarniq. Qaujisarniq qaujisarniq.',
+          title: 'Write the missing tests'
+        },
+        'find-bug': {
+          body: 'Qaujisarniq [symptom]. Hypothesis qaujisarniq, qaujisarniq qaujisarniq, imaluu qaujisarniq qaujisarniq.',
+          title: 'Find the bug'
+        },
+        'tighten-diff': {
+          body: 'Diff qaujisarniq qaujisarniq. Qaujisarniq qaujisarniq.',
+          title: 'Keep the diff small'
+        },
+        'scaffold-feature': {
+          body: 'Scaffold [feature]: data model, entry point, tests imaluu docs. File-mik qaujisarniq.',
+          title: 'Scaffold a feature'
+        },
+        'write-readme': {
+          body: 'README qaujisarniq: qaujisarniq, qaujisarniq, qaujisarniq, imaluu qaujisarniq.',
+          title: 'Write the README'
+        },
+        'api-endpoint': {
+          body: 'Endpoint qaujisarniq [resource]: route, validation, error cases imaluu qaujisarniq. Qaujisarniq qaujisarniq.',
+          title: 'Add an endpoint'
+        },
+        'ui-component': {
+          body: 'Build [component]: states for loading, empty, error imaluu full, imaluu keyboard access.',
+          title: 'Build a UI component'
+        },
+        'sample-data': {
+          body: 'Sample data qaujisarniq [entity]: 20 rows qaujisarniq.',
+          title: 'Generate sample data'
+        },
+        'rename-across': {
+          body: 'Qalliq [old name] [new name] allami, test, doc, config-llu. List-llu unuaq.',
+          title: 'Qalliq allami codebase-llu.'
+        },
+        'extract-function': {
+          body: 'Extract [block] a function-llu, test-llu. Behaviours-llu equal, name-llu why correct.',
+          title: 'Extract a function-llu.'
+        },
+        'migrate-api': {
+          body: 'Migrate [call site] to [new API]. List all behaviours difference, test each.',
+          title: 'Migrate to new API.'
+        },
+        'update-deps': {
+          body: 'Update [dependency] to newest compatible version, run checks, report what broke with diff that fixed.',
+          title: 'Update dependencies.'
+        },
+        'format-pass': {
+          body: 'Run formatter on [path] as separate commit, next real change readable. Prove diff formatting only.',
+          title: 'Formatter-only pass.'
+        },
+        'tour-codebase': {
+          body: 'Give me reading tour of codebase: five files explain most, right order, one sentence each.',
+          title: 'Tour codebase.'
+        },
+        'teach-concept': {
+          body: 'Teach me [concept] from what I know about [related thing], one example, one trap.',
+          title: 'Teach me concept.'
+        },
+        'trace-dataflow': {
+          body: 'Trace [value] from entry to storage and render. Name each hop file and function.',
+          title: 'Trace data flow.'
+        },
+        'quiz-me': {
+          body: 'Quiz me on [topic] five questions harder, explain missed.',
+          title: 'Quiz me.'
+        },
+        'reading-list': {
+          body: 'Give me short reading list on [topic]: primary sources first, each answer and omission.',
+          title: 'Curate reading list.'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] top three costs numbers. Change nothing until repeat.',
+          title: 'Profile hot path.'
+        },
+        'reduce-tokens': {
+          body: 'Cut token cost of [prompt or request] half, keep answer parts. Show before after.',
+          title: 'Reduce token cost.'
+        },
+        'cache-plan': {
+          body: 'Design cache for [call]: key, invalidation, staleness risk, test prove stale read impossible.',
+          title: 'Cache-illu'
+        },
+        'query-tuning': {
+          body: 'Query-m [query] qanruqtuq, plan-im qanruqtuq qanruqtuq. Plan-im qanruqtuq, qanruqtuq qanruqtuq.',
+          title: 'Query-m qanruqtuq'
+        },
+        'bundle-size': {
+          body: 'Bundle-im [bundle] [size] qanruqtuq, qanruqtuq qanruqtuq. Size-im qanruqtuq.',
+          title: 'Bundle-m qanruqtuq'
+        },
+        'set-tone': {
+          body: 'Qanruqtuq [tone, e.g. blunt and short]. Code-im commits-im English-im.',
+          title: 'Tone-m qanruqtuq'
+        },
+        'set-format': {
+          body: 'Result-im qanruqtuq, three supporting lines. Preamble-im, summary-im.',
+          title: 'Answer format-im qanruqtuq'
+        },
+        'define-boundaries': {
+          body: 'Project-im rules: [do this], [do that]. Qanruqtuq.',
+          title: 'Do and do not qanruqtuq'
+        },
+        'remember-context': {
+          body: 'Durable context: [fact]. Future sessions-im qanruqtuq.',
+          title: 'Context-im qanruqtuq'
+        },
+        'explain-my-style': {
+          body: 'Messages-im qanruqtuq, working style five points, qanruqtuq.',
+          title: 'Style-im qanruqtuq'
+        },
+        'release-checklist': {
+          body: 'Release checklist [version]: verified, ships, announced, rollback trigger.',
+          title: 'Release checklist'
+        },
+        'migration-plan': {
+          body: 'Migration plan [change]: steps, runs twice safely, verify stage.',
+          title: 'Migration plan'
+        },
+        'test-plan': {
+          body: 'Test plan [feature]: cases, one test, first write.',
+          title: 'Test plan'
+        },
+        'risk-register': {
+          body: 'Risks [plan]: likelihood, impact, early signal.',
+          title: 'Risk register'
+        },
+        'rollback-plan': {
+          body: 'Rollback plan [change]: steps back, data preserved, prove rollback.',
+          title: 'Rollback plan'
+        },
+        'debug-repro': {
+          body: 'Build the smallest reproduction of [bug] and show it failing. No fix before the repro is reliable.',
+          title: 'Build a reproduction'
+        },
+        'read-stacktrace': {
+          body: 'Read this stack trace, name the first frame that belongs to us, and say what state the code was in at that point.',
+          title: 'Read the stack trace'
+        },
+        'flaky-test': {
+          body: 'Find out why [test] is flaky: is it timing, shared state or the environment? Report the evidence, then fix the cause.',
+          title: 'Tame a flaky test'
+        },
+        'env-diff': {
+          body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
+          title: 'Compare environments'
+        },
+        'recover-state': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Recover a broken state'
+        }
+      }
     }
   },
   statusStack: {

@@ -2250,6 +2250,296 @@ Biarkan kosong untuk mengekalkan lalai ${mode}.`,
         description: 'Terangkan cara kod yang dipilih berfungsi dan pautkan ke fail utama.',
         text: 'Sila terangkan cara ini berfungsi dan tunjukkan fail utama.'
       }
+    },
+    promptLab: {
+      title: 'Makmal prompt',
+      description: 'Cari, imbas mengikut topik, atau simpan prompt anda sendiri.',
+      searchPlaceholder: 'Cari prompt',
+      saved: 'Prompt disimpan',
+      savedEmpty: 'Belum ada prompt disimpan',
+      topicsTitle: 'Topik',
+      showLess: 'Tunjuk kurang',
+      showMore: 'Tunjuk lagi',
+      filterAll: 'Semua',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Milik saya',
+      empty: 'Tiada prompt sepadan',
+      emptyHint: 'Pilih topik lain atau kosongkan carian.',
+      newPrompt: 'Prompt baharu',
+      newPromptTitle: 'Tajuk',
+      newPromptBody: 'Teks prompt dengan [placeholder]',
+      savePrompt: 'Simpan prompt',
+      cancelPrompt: 'Batal',
+      bookmark: 'Tanda buku prompt',
+      unsavePrompt: 'Buang tanda buku',
+      removePrompt: 'Padam prompt',
+      suggestedByCore: 'Dicadangkan oleh OpenAmer',
+      createdByYou: 'Dicipta oleh anda',
+      insertHint: 'pada prompt memasukkannya ke dalam komposer',
+      topics: {
+        analyze: 'Analisis',
+        ask: 'Tanya',
+        assist: 'Bantu',
+        followUp: 'Susulan',
+        code: 'Kod',
+        create: 'Cipta',
+        edit: 'Sunting',
+        learn: 'Belajar',
+        optimize: 'Optimumkan',
+        personalize: 'Peribadikan',
+        prepare: 'Sediakan',
+        troubleshoot: 'Atasi masalah'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Bandingkan analisis berbantukan AI dengan analisis manual untuk [purpose]: kekuatan, titik buta, dan kaedah mana yang menang untuk kes yang mana.',
+          title: 'Bandingkan AI dengan analisis manual'
+        },
+        'compare-options': {
+          body: 'Senaraikan kebaikan dan keburukan [Option A] dan [Option B] untuk [project] berdasarkan kriteria yang sama, kemudian syorkan satu berserta sebabnya.',
+          title: 'Timbang pilihan A dan B'
+        },
+        'compare-history': {
+          body: 'Bandingkan prestasi [projects or approaches] sepanjang [time range] dan petik pengajaran yang masih relevan.',
+          title: 'Bandingkan prestasi lalu'
+        },
+        'summarize-differences': {
+          body: 'Ringkaskan perbezaan utama antara [tool 1] dan [tool 2] untuk [use case] dalam jadual: keupayaan, kos, usaha, risiko.',
+          title: 'Ringkaskan perbezaan alat'
+        },
+        'root-cause': {
+          body: 'Analisis [symptom] dan pisahkan punca utama daripada kesan sampingan. Bagi setiap hipotesis, namakan semakan yang akan membuktikannya salah.',
+          title: 'Pisahkan punca daripada gejala'
+        },
+        'measure-claim': {
+          body: 'Dakwaan saya ialah [claim]. Takrifkan pengukuran tepat yang akan membuktikan atau menyangkalnya, kemudian jalankannya dan laporkan nombor itu.',
+          title: 'Tukar dakwaan kepada pengukuran'
+        },
+        'clarify-scope': {
+          body: 'Sebelum anda melaksanakan [task], tanya saya lima soalan yang jawapannya paling banyak mengubah reka bentuk.',
+          title: 'Jelaskan sebelum membina'
+        },
+        'challenge-assumptions': {
+          body: 'Senaraikan setiap andaian yang dibuat oleh pelan ini tentang [area]. Tandakan yang sudah disahkan dan yang masih tekaan.',
+          title: 'Dedahkan andaian tersembunyi'
+        },
+        'whats-missing': {
+          body: 'Apa yang masih kurang di sini untuk menganggap [goal] selesai? Nyatakan jurang dalam bukti, ujian, dokumen dan pengendalian ralat secara berasingan.',
+          title: 'Apa yang masih kurang'
+        },
+        'decision-record': {
+          body: 'Tulis rekod keputusan ringkas untuk [decision]: konteks, pilihan yang dipertimbangkan, keputusan, akibat, dan apa yang akan membatalkannya.',
+          title: 'Tulis rekod keputusan'
+        },
+        'second-opinion': {
+          body: 'Bertindak sebagai penyemak skeptikal terhadap [plan or code]. Di mana anda berani bertaruh ia akan mula rosak, dan apakah langkah pencegahan paling murah untuk itu?',
+          title: 'Dapatkan pendapat kedua'
+        },
+        'plan-my-day': {
+          body: 'Susun kerja terbuka dalam projek ini mengikut impak dan pilih tiga perkara yang patut saya buat hari ini, dengan sebab bagi setiap satu.',
+          title: 'Rancang hari saya'
+        },
+        'summarize-thread': {
+          body: 'Ringkaskan perbualan ini: keputusan yang dibuat, soalan terbuka, dan apa yang berlaku seterusnya. Kekalkan di bawah 150 patah perkataan.',
+          title: 'Ringkaskan urutan ini'
+        },
+        'draft-reply': {
+          body: 'Draf balasan kepada [message] dengan gaya saya: pendek, faktual, tanpa pengisi. Namakan satu perkara yang saya masih perlukan daripada mereka.',
+          title: 'Draf balasan'
+        },
+        checklist: {
+          body: 'Tukar [goal] kepada senarai semak tersusun dengan langkah pengesahan bagi setiap item, supaya tiada apa boleh ditanda selesai tanpa bukti.',
+          title: 'Tukar ini kepada senarai semak'
+        },
+        'meeting-notes': {
+          body: 'Tukar nota ini kepada item tindakan dengan pemilik dan langkah seterusnya, kemudian senaraikan apa yang masih belum diputuskan.',
+          title: 'Nota kepada tindakan'
+        },
+        'resume-work': {
+          body: 'Baca keadaan semasa projek ini dan beritahu saya dengan tepat di mana kami berhenti, apa yang telah disahkan, dan satu langkah seterusnya.',
+          title: 'Sambung dari tempat kami berhenti'
+        },
+        'find-open-todos': {
+          body: 'Cari dalam projek ini untuk TODO, FIXME dan laluan kod separuh siap, kemudian susun mengikut risiko jika dibiarkan.',
+          title: 'Cari perkara yang belum selesai'
+        },
+        'recap-session': {
+          body: 'Imbas semula sesi terakhir tentang [topic]: apa yang berubah pada cakera, apa yang hanya didakwa, dan apa yang masih memerlukan bukti.',
+          title: 'Imbas semula sesi terakhir'
+        },
+        'catch-up-changes': {
+          body: 'Tunjukkan apa yang berubah dalam repositori ini sejak [date or commit] dan asingkan perubahan tingkah laku daripada refaktor dan pemformatan.',
+          title: 'Ikuti perubahan terkini'
+        },
+        'restore-context': {
+          body: 'Bina semula konteks saya untuk [task] daripada repo dan nota: apa fungsinya, cara ia diuji, dan di mana ia biasanya rosak.',
+          title: 'Pulihkan konteks saya'
+        },
+        'code-review': {
+          body: 'Semak perubahan semasa untuk regresi, kes tepi yang tercicir dan ujian yang hilang. Laporkan penemuan mengikut keterukan, dengan fail dan baris.',
+          title: 'Semakan kod'
+        },
+        'implementation-plan': {
+          body: 'Tulis pelan pelaksanaan ringkas sebelum menyentuh kod: fail, urutan perubahan, risiko, dan cara setiap langkah disahkan.',
+          title: 'Pelan pelaksanaan'
+        },
+        'explain-this': {
+          body: 'Jelaskan cara ini berfungsi dan tunjukkan fail utama: titik masuk, aliran data, dan bahagian yang tidak ketara.',
+          title: 'Jelaskan kod ini'
+        },
+        'write-tests': {
+          body: 'Tulis ujian yang hilang untuk perubahan ini, termasuk satu yang gagal sebelum pembetulan. Jalankannya dan tunjukkan output.',
+          title: 'Tulis ujian yang hilang'
+        },
+        'find-bug': {
+          body: 'Cari sebab [symptom] berlaku. Bentuk satu hipotesis pada satu masa, buktikan atau tolak dengan ukuran, dan hanya kemudian ubah kod.',
+          title: 'Cari pepijat'
+        },
+        'tighten-diff': {
+          body: 'Kecilkan perubahan ini kepada diff terkecil yang menyelesaikan masalah. Senaraikan apa yang akan ditinggalkan dan mengapa.',
+          title: 'Kekalkan diff kecil'
+        },
+        'scaffold-feature': {
+          body: 'Bina rangka [feature] dari hujung ke hujung: model data, titik masuk, ujian dan dokumen. Namakan setiap fail yang anda cipta.',
+          title: 'Bina rangka ciri'
+        },
+        'write-readme': {
+          body: 'Tulis README untuk projek ini: apa fungsinya, cara menjalankannya, cara mengesahkan ia berfungsi, dan had yang diketahui.',
+          title: 'Tulis README'
+        },
+        'api-endpoint': {
+          body: 'Tambah endpoint untuk [resource]: laluan, pengesahan, kes ralat dan satu ujian bagi setiap kes. Ikut corak sedia ada.',
+          title: 'Tambah endpoint'
+        },
+        'ui-component': {
+          body: 'Bina [component] dengan primitif sedia ada: keadaan memuat, kosong, ralat dan penuh, serta akses papan kekunci.',
+          title: 'Bina komponen UI'
+        },
+        'sample-data': {
+          body: 'Jana data contoh realistik untuk [entity]: 20 baris yang mendedahkan kes tepi yang perlu ditangani UI.',
+          title: 'Jana data contoh'
+        },
+        'rename-across': {
+          body: 'Tukar nama [old name] kepada [new name] di semua tempat ia digunakan, termasuk ujian, dokumen dan konfigurasi. Tunjukkan senarai sebelum menyunting.',
+          title: 'Tukar nama merentas pangkalan kod'
+        },
+        'extract-function': {
+          body: 'Ekstrak [block] menjadi fungsi bernama dengan ujian. Kekalkan tingkah laku yang sama dan nyatakan sebab nama itu tepat.',
+          title: 'Ekstrak fungsi'
+        },
+        'migrate-api': {
+          body: 'Migrasikan [call site] ke [new API]. Senaraikan setiap perbezaan tingkah laku dan uji setiap satunya.',
+          title: 'Migrasi ke API baharu'
+        },
+        'update-deps': {
+          body: 'Kemas kini [dependency] ke versi serasi terbaharu, jalankan pemeriksaan, dan laporkan apa yang rosak berserta diff yang membaikinya.',
+          title: 'Kemas kini kebergantungan'
+        },
+        'format-pass': {
+          body: 'Jalankan pemformat pada [path] sebagai komit berasingan supaya perubahan sebenar seterusnya mudah dibaca. Buktikan diff itu hanya pemformatan.',
+          title: 'Pemformatan sahaja'
+        },
+        'tour-codebase': {
+          body: 'Beri saya lawatan bacaan pangkalan kod ini: lima fail yang paling banyak menerangkannya, dalam urutan yang betul, dengan satu ayat setiap satu.',
+          title: 'Lawat pangkalan kod'
+        },
+        'teach-concept': {
+          body: 'Ajarkan saya [concept] bermula daripada apa yang saya sudah tahu tentang [related thing], dengan satu contoh yang diselesaikan dan satu perangkap.',
+          title: 'Ajarkan saya konsep itu'
+        },
+        'trace-dataflow': {
+          body: 'Jejaki [value] dari tempat ia masuk ke sistem hingga tempat ia disimpan dan dipaparkan. Namakan setiap langkah mengikut fail dan fungsi.',
+          title: 'Jejaki aliran data'
+        },
+        'quiz-me': {
+          body: 'Uji saya tentang [topic] dengan lima soalan yang semakin sukar, kemudian terangkan soalan yang saya terlepas.',
+          title: 'Uji saya'
+        },
+        'reading-list': {
+          body: 'Beri saya senarai bacaan pendek tentang [topic]: sumber utama dahulu, untuk setiap satu apa yang dijawabnya dan apa yang tidak.',
+          title: 'Susun senarai bacaan'
+        },
+        'profile-hotpath': {
+          body: 'Profil [path or function] dan namakan tiga kos teratas dengan nombor. Jangan ubah apa-apa sehingga ukuran diulang.',
+          title: 'Profil laluan panas'
+        },
+        'reduce-tokens': {
+          body: 'Potong kos token [prompt or request] sebanyak separuh tanpa kehilangan bahagian yang mengubah jawapan. Tunjukkan sebelum dan selepas.',
+          title: 'Kurangkan kos token'
+        },
+        'cache-plan': {
+          body: 'Reka bentuk cache untuk [call]: kunci, invalidasi, risiko basi dan ujian yang membuktikan bacaan basi tidak boleh berlaku.',
+          title: 'Tambah cache'
+        },
+        'query-tuning': {
+          body: 'Jadikan [query] lebih pantas dan tunjukkan pelan sebelum dan selepas. Jika pelan tidak berubah, nyatakan dan berhenti.',
+          title: 'Tukar suai query'
+        },
+        'bundle-size': {
+          body: 'Terangkan apa yang menyebabkan [bundle] membesar sebanyak [size] dan buang tanpa mengubah kelakuan. Buktikan perbezaan saiz.',
+          title: 'Kecilkan bundle'
+        },
+        'set-tone': {
+          body: 'Mulai sekarang jawab dalam [tone, e.g. blunt and short]. Kekalkan kod dan commit dalam bahasa Inggeris.',
+          title: 'Tetapkan nada'
+        },
+        'set-format': {
+          body: 'Jawab dengan hasil dahulu, kemudian maksimum tiga baris sokongan. Tiada preamble, tiada ringkasan di akhir.',
+          title: 'Tetapkan format jawapan'
+        },
+        'define-boundaries': {
+          body: 'Ingat peraturan ini untuk projek ini: sentiasa [do this], jangan pernah [do that]. Guna tanpa bertanya lagi.',
+          title: 'Tentukan apa yang perlu dan tidak perlu dilakukan'
+        },
+        'remember-context': {
+          body: 'Simpan ini sebagai konteks kekal: [fact]. Guna dalam sesi akan datang tanpa bertanya.',
+          title: 'Ingat konteks ini'
+        },
+        'explain-my-style': {
+          body: 'Baca mesej terakhir saya dan terangkan gaya kerja saya dalam lima mata, kemudian beritahu apa yang perlu saya ubah untuk menyesuaikannya.',
+          title: 'Baca gaya saya'
+        },
+        'release-checklist': {
+          body: 'Tulis senarai semak keluaran untuk [version]: apa yang disahkan, apa yang dikeluarkan, apa yang diumumkan, dan pencetus rollback.',
+          title: 'Senarai semak keluaran'
+        },
+        'migration-plan': {
+          body: 'Tulis pelan migrasi untuk [change]: urutan langkah, apa yang boleh dijalankan dua kali dengan selamat, dan cara mengesahkan setiap peringkat.',
+          title: 'Pelan migrasi'
+        },
+        'test-plan': {
+          body: 'Tulis pelan ujian untuk [feature]: kes yang penting, satu ujian setiap satu, dan yang mana anda akan tulis dahulu.',
+          title: 'Pelan ujian'
+        },
+        'risk-register': {
+          body: 'Senaraikan risiko [plan] dengan kebolehannya, impak dan isyarat awal termurah bagi setiap satu.',
+          title: 'Daftar risiko'
+        },
+        'rollback-plan': {
+          body: 'Tulis pelan rollback untuk [change]: langkah tepat untuk kembali, data yang mesti dikekalkan, dan cara membuktikan rollback berjaya.',
+          title: 'Pelan rollback'
+        },
+        'debug-repro': {
+          body: 'Bina reproduksi terkecil bagi [bug] dan tunjukkan ia gagal. Tiada pembaikan sebelum reproduksi itu boleh dipercayai.',
+          title: 'Bina reproduksi'
+        },
+        'read-stacktrace': {
+          body: 'Baca jejak tindanan ini, namakan bingkai pertama milik kita, dan nyatakan keadaan kod pada titik itu.',
+          title: 'Baca jejak tindanan'
+        },
+        'flaky-test': {
+          body: 'Ketahui mengapa [test] tidak stabil: adakah ia masa, keadaan dikongsi atau persekitaran? Laporkan bukti, kemudian betulkan puncanya.',
+          title: 'Kendalikan ujian tidak stabil'
+        },
+        'env-diff': {
+          body: 'Bandingkan persekitaran tempat [thing] berfungsi dengan tempat ia gagal: versi, laluan, pemboleh ubah persekitaran, kebenaran.',
+          title: 'Bandingkan persekitaran'
+        },
+        'recover-state': {
+          body: 'Keadaan ini rosak: [symptom]. Tentukan apa yang masih utuh, sandarkannya, kemudian baiki dengan satu langkah yang boleh disahkan pada satu masa.',
+          title: 'Pulihkan keadaan rosak'
+        }
+      }
     }
   },
   statusStack: {
