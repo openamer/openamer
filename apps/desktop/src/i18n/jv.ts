@@ -1980,47 +1980,47 @@ Kosongake kanggo njaga standar ${mode}.`,
         },
         'code-review': {
           body: 'Pratiké ngubahan saiki kanggo regrasi, edge case drop, lan uji sing ngalang. Ngaluwar teme dening gravitas, dudu file lan line.',
-          title: 'Code review'
+          title: 'Tinjauan kode'
         },
         'implementation-plan': {
           body: 'Tulis plan implementasi sing pendhahe saka entuk code: file, urutan ubahane, risiko, lan cara verifikasi tiap langkah.',
-          title: 'Implementation plan'
+          title: 'Rencana implementasi'
         },
         'explain-this': {
           body: 'Explain cara kerja iki lan tunjukake file kunci: titik masuk, alir data, lan sawijining sawijining ora apik.',
-          title: 'Explain this code'
+          title: 'Jelasna kode iki'
         },
         'write-tests': {
           body: 'Tulis uji sing iki mbantu sing hilang, kalek uji sing gagal saka bagean. Run uji lan tampilake output.',
-          title: 'Write the missing tests'
+          title: 'Tulis tes sing ilang'
         },
         'find-bug': {
           body: 'Tempa [symptom] ing ngendi. Buat hipotesis siji, beneri utawa bunuh karo ujian, lan baru ganti code.',
-          title: 'Find the bug'
+          title: 'Temokna bug'
         },
         'tighten-diff': {
           body: 'Reduksi ubahane iki saka paling cilik sing ngatasi masalah. Daftar iki sing bakal ditinggal lan alasan.',
-          title: 'Keep the diff small'
+          title: 'Jaga diff tetep cilik'
         },
         'scaffold-feature': {
           body: 'Scaffold [feature] saka ujung menyang ujung: model data, titik masuk, uji, lan dok. Nami tiap file sing luwih buat.',
-          title: 'Scaffold a feature'
+          title: 'Gawe kerangka fitur'
         },
         'write-readme': {
           body: 'Tulis README saka proyek iki: apa sing bisa dadi, cara run, cara verifikasi work, lan batas sing diketahui.',
-          title: 'Write the README'
+          title: 'Tulis README'
         },
         'api-endpoint': {
           body: 'Tambah endpoint saka [resource]: route, validasi, error case lan uji per case. Ikuti pola sing ana.',
-          title: 'Add an endpoint'
+          title: 'Tambah endpoint'
         },
         'ui-component': {
           body: 'Build [component] karo primitive sing ana: state kanggo loading, empty, error lan full, plus akses keyboard.',
-          title: 'Build a UI component'
+          title: 'Gawe komponen UI'
         },
         'sample-data': {
           body: 'Generate data realistis saka [entity]: 20 row sing ekspos edge case sing UI sing harus selamat.',
-          title: 'Generate sample data'
+          title: 'Gawe data conto'
         },
         'rename-across': {
           body: 'Ganti jeneng [old name] dadi [new name] ing endi wae sing digunakake, kalebu tes, dokumen lan konfigurasi. Tampilake dhaptare sadurunge nyunting.',
@@ -3227,7 +3227,7 @@ Kosongake kanggo njaga standar ${mode}.`,
       updateInProgress: 'Update lagi mlaku',
       commitsBehind: (count, branch) => `${count} commit${count === 1 ? '' : 's'} ing mburi ${branch}`,
       desktopVersion: version => `OpenAmer Desktop v${version}`,
-      backendVersion: version => `Backend v${version}`,
+      backendVersion: version => `Perangan mburi v${version}`,
       clientLabel: version => `klien v${version}`,
       connectionSsh: host => `SSH: ${host}`,
       connectionRemote: host => `Adoh: ${host}`,
@@ -3235,7 +3235,7 @@ Kosongake kanggo njaga standar ${mode}.`,
       connectionCloudTooltip: host => `Nyambung menyang OpenAmer Cloud ing ${host} · klik kanggo ngatur`,
       connectionSshTooltip: host => `Nyambung liwat SSH menyang ${host} · klik kanggo ngatur`,
       connectionRemoteTooltip: host => `Nyambung menyang backend adoh ${host} · klik kanggo ngatur`,
-      backendLabel: version => `backend v${version}`,
+      backendLabel: version => `perangan mburi v${version}`,
       commit: sha => `komit ${sha}`,
       branch: branch => `cabang ${branch}`,
       closeCommandCenter: 'Tutup Pusat Perintah',
