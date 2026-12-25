@@ -1924,7 +1924,7 @@ Accu ɗum meho ngam reende goowaaɗo ${mode}.`,
         },
         'meeting-notes': {
           body: 'Turnee notes ɗen into action items e owner e next step, then liistee ko foti wonde undecided.',
-          title: 'Notes into actions'
+          title: 'Teskateeji waɗtee golle'
         },
         'resume-work': {
           body: 'Readee current state e project ɗon e tell am honno en stopii, ko honno verified, e single next step.',
@@ -1952,7 +1952,7 @@ Accu ɗum meho ngam reende goowaaɗo ${mode}.`,
         },
         'implementation-plan': {
           body: 'Write mbeela plan ngam code: files, order mbeela, risks, e no mbeela.',
-          title: 'Implementation plan'
+          title: 'Peewal huuɓnugol'
         },
         'explain-this': {
           body: 'Fassu no mbeela e honto files: entry point, data flow, e ko mbeela.',
@@ -1988,7 +1988,7 @@ Accu ɗum meho ngam reende goowaaɗo ${mode}.`,
         },
         'sample-data': {
           body: 'Generate sample data ngam [entity]: 20 rows ko mbeela edge cases UI.',
-          title: 'Generate sample data'
+          title: 'Sos keɓe misal'
         },
         'rename-across': {
           body: 'Ɓaatikal [old name] woy [new name] nderreɓe kulluɗe, soɗa e tees, dokuɗe ena konfig. Wannde listu nder lection eɓɓe.',
@@ -2072,23 +2072,23 @@ Accu ɗum meho ngam reende goowaaɗo ${mode}.`,
         },
         'release-checklist': {
           body: 'Wolu release checklist [version]: ko verified, ko ships, ko announced, e rollback trigger.',
-          title: 'Release checklist'
+          title: 'Doggol ƴeewndi yaltinde'
         },
         'migration-plan': {
           body: 'Wolu migration plan [change]: order steps, ko runs twice safely, e how to verify stage beede.',
-          title: 'Migration plan'
+          title: 'Peewal jijjagol'
         },
         'test-plan': {
           body: 'Wolu test plan [feature]: cases ɗee, one test beede, e ko a natti wolu foti.',
-          title: 'Test plan'
+          title: 'Peewal jarribugol'
         },
         'risk-register': {
           body: 'List risks [plan] e likelihood, impact e cheapest early signal beede.',
-          title: 'Risk register'
+          title: 'Doggol baɗte'
         },
         'rollback-plan': {
           body: 'Wolu rollback plan [change]: steps back, ko data must be preserved, e how to prove rollback ɗum worked.',
-          title: 'Rollback plan'
+          title: 'Peewal ruttagol'
         },
         'debug-repro': {
           body: 'Hinnu mawnnde mawnnde [bug] nde wari, hootu nde. Kemu mawnnde nde haa e mawnnde nde wari woni mawnnde.',
@@ -2104,7 +2104,7 @@ Accu ɗum meho ngam reende goowaaɗo ${mode}.`,
         },
         'env-diff': {
           body: 'Compare environment nde [thing] on wari e nde wari: versions, paths, env vars, permissions.',
-          title: 'Compare environments'
+          title: 'Niiɓndin nokkuuji'
         },
         'recover-state': {
           body: 'State on wari: [symptom]. Hootu ko woni mawnnde, hootu backup on, kemu kadi e mawnnde mawnnde nde enen hootu.',

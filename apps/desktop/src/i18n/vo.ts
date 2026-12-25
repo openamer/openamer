@@ -376,7 +376,7 @@ export const vo = defineLocale({
         },
         'meeting-notes': {
           body: 'Turnon notes into action items vec owner e next step, then liston süf lüf stil undecided.',
-          title: 'Notes into actions'
+          title: 'Noets ad dunots'
         },
         'resume-work': {
           body: 'Readon current state lüf project e tellon me exactly süf we stopped, süf lüf vöfifikad, e single next step.',
@@ -460,7 +460,7 @@ export const vo = defineLocale({
         },
         'format-pass': {
           body: 'Rön li formatter ob [path] as sepärit commit so li növ real change ok readabil. Provä li diff ok formatting only.',
-          title: 'Formatter-only pass'
+          title: 'Paset fomätama te'
         },
         'tour-codebase': {
           body: 'Givöf me reading tour ob kod: li fünf fileslöf explain most, in li rit ordör, pü one sentens each.',
@@ -476,7 +476,7 @@ export const vo = defineLocale({
         },
         'quiz-me': {
           body: 'Quiz me ob [topic] pü fünf questionslöf get harder, then explain li ones I miss.',
-          title: 'Quiz me'
+          title: 'Säkolöd obi'
         },
         'reading-list': {
           body: 'Givöf me short reading list ob [topic]: primär sources first, pü each one what it answärs e what it not.',
@@ -524,23 +524,23 @@ export const vo = defineLocale({
         },
         'release-checklist': {
           body: 'Writeon release checklist fül [version]: what verified, what ships, what announced, e rollback trigger.',
-          title: 'Release checklist'
+          title: 'Lised libükama'
         },
         'migration-plan': {
           body: 'Writeon migration plan fül [change]: order of steps, what runs twice safely, e how verify each stage.',
-          title: 'Migration plan'
+          title: 'Plän migama'
         },
         'test-plan': {
           body: 'Writeon test plan fül [feature]: cases that matter, one test each, e which one write first.',
-          title: 'Test plan'
+          title: 'Plän testa'
         },
         'risk-register': {
           body: 'Liston risks of [plan] with likelihood, impact e cheapest early signal fül each.',
-          title: 'Risk register'
+          title: 'Registar riskas'
         },
         'rollback-plan': {
           body: 'Writeon rollback plan fül [change]: exact steps back, what data must preserve, e how provon rollback worked.',
-          title: 'Rollback plan'
+          title: 'Plän gevega'
         },
         'debug-repro': {
           body: 'Pükon obolük reproduction li [bug] e gödön li faliön. Nu fix pükon obolük repro li reliable.',

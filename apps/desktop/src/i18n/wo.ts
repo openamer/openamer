@@ -1965,7 +1965,7 @@ export const wo = defineLocale({
         },
         'update-deps': {
           body: 'Update [dependency] ba mu nekk version bi gën a bees te compatible, run checks yi, te wax li xàtt ci diff bi fix ko.',
-          title: 'Update dependencies'
+          title: 'Yeesal dependans yi'
         },
         'format-pass': {
           body: 'Run formatter ci [path] ci commit bu boppam ngir li ci gën a leer. Wonne ne formatting rekk la.',

@@ -873,7 +873,7 @@ export const tt = defineLocale({
       moaDesc:
         'Mixture of Agents провайдеры астында модельләр булыйча исемләнгән пресетларны конфигурацияләгез. Агрегатор — эшләп торган модель: ул корал циклының һәр адымын үтити, һәм чыгымның күпчелеге аның провайдерына тарифлана.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} ярдәмче бурыч${count === 1 ? '' : 's'} (${names}) әле дә ${provider} эшли, сезнең төп моделегездә түгел.`,
       otherProviders: 'башка провайдерлар',
       setDefault: 'Үрнәүне билгән',
       addPreset: 'Пресет өстәү',
@@ -881,7 +881,7 @@ export const tt = defineLocale({
       aggregator: 'Агрегатор'
     },
     providers: {
-      disconnectInTerminal: 'Ә断开 (команданы терминалда эшләтеп, аны арытады)',
+      disconnectInTerminal: 'Disconnect (runs the removal command in the terminal)',
       removedTitle: 'Аккаунт алынды',
       noProviderKeys: 'Провайдерләрнең API ачкылары юк.',
       searchKeys: 'Провайдерләрне эзләү…',
@@ -1363,7 +1363,7 @@ export const tt = defineLocale({
       },
       settings: {
         title: 'Көйләүләр',
-        detail: '`OpenAmer`桌面ны конфигурациялә'
+        detail: 'Configure OpenAmer desktop'
       },
       skills: {
         title: 'Мөмкинлекләр',
@@ -1816,9 +1816,9 @@ export const tt = defineLocale({
     deliveryLabels: {
       local: 'Бу рабочий стол',
       email: 'Электрон почта',
-      telegram: 'Телеграм',
-      discord: 'Дискорд',
-      slack: 'Слэк'
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack'
     },
     days: {
       '0': 'Якшәмбе',
@@ -2359,7 +2359,7 @@ export const tt = defineLocale({
           title: 'Үзгәрешләр белән таныш булыгыз'
         },
         'restore-context': {
-          body: 'Rebuild my context for [task] from the repo and the notes: what it does, how it is tested, and where it usually breaks.',
+          body: '[task] өчен контекстымны репозиторийдан һәм язмалардан яңадан торгыз: ул нәрсә эшли, ничек сынала һәм гадәттә кайда ватыла.',
           title: 'Контекстны восстановить'
         },
         'code-review': {
@@ -2403,7 +2403,7 @@ export const tt = defineLocale({
           title: 'UI компонентын төзегез'
         },
         'sample-data': {
-          body: 'Generate realistic sample data for [entity]: 20 rows that expose the edge cases the UI must survive.',
+          body: '[entity] өчен чынбарлыкка туры килгән үрнәк мәгълүмат булдыр: интерфейс исән калырга тиешле кырый очракларны күрсәтүче 20 юл.',
           title: 'Нમуна даталар ясагыз'
         },
         'rename-across': {
@@ -3528,7 +3528,7 @@ export const tt = defineLocale({
           'Муза патчланды'
         ],
         bodies: [
-          'Нәрсә ясыйк? Идеяны, ярым эзләлгән функцне яки хыяلنәни ябыгыз. Мин аны формага китерәм.',
+          "What shall we build? Paste an idea, a half-broken function, or a dream. I'll sketch it into shape.",
           'Искра бирегез — фича, рефакторинг, яки диварь прототип — ә мин аны эшлип була торган кодка әйләндерәм.',
           'Тагын да юк булган нәрсәне тасвирлагыз. Мин тестларны, файлларны һәм API-ларны эшле черновикка җямәем.',
           'Спецификация түгел, намерет китергез. Без тиз прототип ясый алабыз, соңрак төзәтебез һәм дөньяны яңадан язабыз.',

@@ -2269,17 +2269,17 @@ Deixe em branco para manter o padrão do ${mode}.`,
       insertHint: 'super invitamentum id in compositorem inserit',
       topics: {
         analyze: 'Analysa',
-        ask: 'Ask',
-        assist: 'Assist',
-        followUp: 'Follow-up',
-        code: 'Code',
-        create: 'Create',
-        edit: 'Edit',
-        learn: 'Learn',
-        optimize: 'Optimize',
-        personalize: 'Personalize',
-        prepare: 'Prepare',
-        troubleshoot: 'Troubleshoot'
+        ask: 'Roga',
+        assist: 'Adiuva',
+        followUp: 'Insequere',
+        code: 'Codex',
+        create: 'Crea',
+        edit: 'Recense',
+        learn: 'Disce',
+        optimize: 'Optima fac',
+        personalize: 'Adapta',
+        prepare: 'Para',
+        troubleshoot: 'Diagnosce'
       },
       prompts: {
         'compare-ai-vs-manual': {
@@ -2443,7 +2443,7 @@ Deixe em branco para manter o padrão do ${mode}.`,
           title: 'Sequere fluxum datorum'
         },
         'quiz-me': {
-          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
+          body: 'Interroga me de [topic] quinque quaestionibus quae difficiliores fiunt, deinde explica eas quas non solvero.',
           title: 'Interroga me'
         },
         'reading-list': {

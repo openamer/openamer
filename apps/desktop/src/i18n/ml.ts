@@ -467,7 +467,7 @@ export const ml = defineLocale({
       sshOpenAmerPathTitle: 'OpenAmer പാത്ത് (ഓപ്ഷണൽ)',
       sshOpenAmerPathDesc: 'റിമോട്ട് openamer ബൈനറിയുടെ പൂർണ്ണ പാത്ത്. ശൂന്യമായി വിട്ടാൽ = ഓട്ടോ-ഡിറ്റക്റ്റ്.',
       sshOpenAmerPathPlaceholder: 'ഓട്ടോ-ഡിറ്റക്റ്റ്',
-      sshTestConnection: 'Test SSH',
+      sshTestConnection: 'SSH പരിശോധിക്കുക',
       sshConnect: 'இணை',
       sshButtonsHint: 'സേവ് ചെയ്താൽ അടുത്ത തവണ ലോഞ്ച് ചെയ്യുമ്പോൾ ബാധകമാകും. Connect ഇപ്പോൾ തന്നെ പുനഃബന്ധിപ്പിക്കും.',
       sshReachable: (host, platform) => `ലഭ്യമാണ്: ${host} (${platform}) — OpenAmer കണ്ടെത്തി`,
@@ -671,7 +671,7 @@ export const ml = defineLocale({
     keys: {
       loading: 'API കീകളും ക്രെഡൻഷ്യലുകളും ലോഡ് ചെയ്യുന്നു...',
       failedLoad: 'API കീകൾ ലോഡ് ചെയ്യാൻ പരാജയപ്പെട്ടു',
-      empty: 'Nothing configured in this category yet.'
+      empty: 'ഈ വിഭാഗത്തിൽ ഇതുവരെ ഒന്നും കോൺഫിഗർ ചെയ്തിട്ടില്ല.'
     },
     mcp: {
       loading: 'MCP സെർവറുകൾ ലോഡ് ചെയ്യുന്നു...',

@@ -2402,7 +2402,7 @@ Gyae mu hɔ na fa ${mode} de a wɔahyɛ ato hɔ no di dwuma.`,
         },
         'sample-data': {
           body: 'Generate realistic sample data ma [entity]: 20 rows a ɛma edge cases UI no bɛsurvive.',
-          title: 'Generate sample data'
+          title: 'Yɛ nhwɛso data'
         },
         'rename-across': {
           body: 'Sesa [old name] kɔ [new name] baabiara a wɔde adi dwuma, efisɛ tests, docs ne config. Kyere asɛm no ansa na woasesa.',

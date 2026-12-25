@@ -2916,7 +2916,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
         },
         'extract-function': {
           body: 'Extract [block] in a nome function con un test. Retine le behavior identic e dicte pro quo le nome es recte.',
-          title: 'Extract a function'
+          title: 'Extraktar funciono'
         },
         'migrate-api': {
           body: 'Migrate [call site] al [new API]. Liste ebehavior difference e cover eache un con un test.',
@@ -2924,11 +2924,11 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
         },
         'update-deps': {
           body: 'Update [dependency] al le newest compatible version, run le checks, e report ebreke boke con le diff e que fixate it.',
-          title: 'Update dependencies'
+          title: 'Aktualigar dependaji'
         },
         'format-pass': {
           body: 'Run le formatter al [path] como un aparte commit pro que le prochaine real change es lectible. Preve le diff es formatting only.',
-          title: 'Formatter-only pass'
+          title: 'Paso nur por formatizilo'
         },
         'tour-codebase': {
           body: 'Give me a reading tour al le codebase: le cinque files que monstra le plus de it, in le recte ordine, con un phrase cada.',
@@ -2944,7 +2944,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
         },
         'quiz-me': {
           body: 'Quiz me al [topic] con quinque questions que se harde, e then explain le ones I miss.',
-          title: 'Quiz me'
+          title: 'Questionez me'
         },
         'reading-list': {
           body: 'Give me un short reading list al [topic]: primary sources ante, pro cada un que it responde e que it non.',
@@ -2956,7 +2956,7 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
         },
         'reduce-tokens': {
           body: 'Cut le token cost al [prompt o request] al half sin leke le parts que change le answer. Monstra le before e after.',
-          title: 'Reduce token cost'
+          title: 'Reduktar kusto di tokeni'
         },
         'cache-plan': {
           body: 'Design le cache al [call]: key, invalidation, staleness risk e le test que proove un stale read non non pote happen.',

@@ -2683,35 +2683,35 @@ Siya ku nga ri na xilo leswaku u hlayisa xiyimiso xa ntolovelo xa ${mode}.`,
         },
         'format-pass': {
           body: 'Run formatter hi [path] hi commit hi vhuya hi vhuya. Vuyisa diff yi yi fanaka hi formatting.',
-          title: 'Formatter-only pass'
+          title: 'Phasi ya formatter ntsena'
         },
         'tour-codebase': {
           body: 'Hamba hi reading tour hi codebase: file hi file, hi vhuya hi vhuya.',
-          title: 'Tour the codebase'
+          title: 'Endzela khodi hinkwayo'
         },
         'teach-concept': {
           body: 'Fundzisa [concept] hi ku sungula hi leswi ndzi swi khoma hi [related thing], hi example yi khoma na trap.',
-          title: 'Teach me the concept'
+          title: 'Nidyondzise mianakanyo'
         },
         'trace-dataflow': {
           body: 'Trace [value] hi vhuya hi vhuya hi vhuya. Hlala hi file na function.',
-          title: 'Trace the data flow'
+          title: 'Landzelela ku famba ka data'
         },
         'quiz-me': {
           body: 'Quiz me on [topic] hi vhuya hi vhuya hi vhuya. Vuyisa leswi ndzi swi khoma.',
-          title: 'Quiz me'
+          title: 'Nivutise'
         },
         'reading-list': {
           body: 'Hamba hi reading list hi [topic]: primary sources hi vhuya hi vhuya.',
-          title: 'Curate a reading list'
+          title: 'Lulamisa nongonoko wa ku hlaya'
         },
         'profile-hotpath': {
           body: 'Profile [path or function] hi vhuya hi vhuya hi vhuya. Hlala hi top three costs hi numbers.',
-          title: 'Profile the hot path'
+          title: 'Profayila ndlela leyi tirhisiwaka ngopfu'
         },
         'reduce-tokens': {
           body: 'Cut token cost hi [prompt or request] hi vhuya hi vhuya. Vuyisa before and after.',
-          title: 'Reduce token cost'
+          title: 'Hunguta ndhlando wa token'
         },
         'cache-plan': {
           body: 'Design cache hi [call]: key, invalidation, staleness risk, test hi vhuya hi vhuya.',
