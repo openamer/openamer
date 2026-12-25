@@ -633,7 +633,7 @@ export const goranski = defineLocale({
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
     about: {
-      heading: 'OpenAmer Desktop',
+      heading: 'OpenAmer radna površina',
       version: value => `Verzija ${value}`,
       versionUnavailable: 'Verzija ne je dostupna',
       updates: 'Ažuriranja',

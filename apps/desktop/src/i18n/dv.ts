@@ -2433,30 +2433,30 @@ ${mode} ޑިފޯލްޓް ދެމެހެއްޓުމަށް ހުސްކޮށް ދޫކޮ�
         },
         'ui-component': {
           body: 'Build [component] with the existing primitives: states for loading, empty, error and full, plus keyboard access.',
-          title: 'Build a UI component'
+          title: 'ޔޫއައި ކޮމްޕޯނެންޓެއް ބިނާކުރޭ'
         },
         'sample-data': {
-          body: 'Generate realistic sample data for [entity]: 20 rows that expose the edge cases the UI must survive.',
-          title: 'Generate sample data'
+          body: '[entity] އަށް ޙަޤީޤީކޮށް ހީވާ ސާމްޕަލް ޑޭޓާ އުފައްދާ: ޔޫއައިއަށް ދެމިހުރެވޭނެ އެޖް ކޭސްތައް ފާޅުކުރާ 20 ރޯ.',
+          title: 'ސާމްޕަލް ޑޭޓާ އުފައްދާ'
         },
         'rename-across': {
-          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
-          title: 'Rename across the codebase'
+          body: 'ބޭނުންކުރާ ހުރިހާ ތަނެއްގައި [old name] އިން [new name] އަށް ނަން ބަދަލުކުރޭ، ޓެސްޓް، ޑޮކްސް އަދި ކޮންފިގް ހިމެނޭގޮތަށް. އެޑިޓްކުރުމުގެ ކުރިން ލިސްޓް ދައްކާ.',
+          title: 'ކޯޑްބޭސްގައި ނަން ބަދަލުކުރޭ'
         },
         'extract-function': {
-          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
-          title: 'Extract a function'
+          body: '[block] ނަންދީ ފަންކްޝަނަކަށް ނަގާ، ޓެސްޓަކާ އެކު. ސުލޫކު އެއްގޮތަށް ބަހައްޓާ އަދި ނަން ރަނގަޅީ ކީއްވެގެންކަން ބުނޭ.',
+          title: 'ފަންކްޝަނެއް ނަގާ'
         },
         'migrate-api': {
-          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
-          title: 'Migrate to the new API'
+          body: '[call site] [new API] އަށް ބަދަލުކުރޭ. ކޮންމެ ސުލޫކު ތަފާތަކެއް ލިސްޓްކުރޭ އަދި ކޮންމެ އެއްޗަކަށް ޓެސްޓަކުން ނިވަރުކުރޭ.',
+          title: 'އައު API އަށް ބަދަލުކުރޭ'
         },
         'update-deps': {
-          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
-          title: 'Update dependencies'
+          body: '[dependency] އެންމެ އައު ކޮމްޕެޓިބަލް ވަރޝަނަށް އަޕްޑޭޓްކުރޭ، ޗެކްތައް ދައުރުކުރޭ، އަދި އޭގެ ފަރުވާކުރި ޑިފް އާއެކު ކަންތައް ހަލާކުވިގޮތް ރިޕޯޓްކުރޭ.',
+          title: 'ޑިޕެންޑެންސީތައް އަޕްޑޭޓްކުރޭ'
         },
         'format-pass': {
-          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
+          body: '[path] ގައި ފޯމެޓަރ ވަކި ކޮމިޓެކްގެ ގޮތުގައި ދައުރުކުރޭ، ދެން އަންނަ ޙަޤީޤީ ބަދަލު ކިޔަން ފަސޭހަވާނެގޮތަށް. ޑިފް އެއީ ހަމައެކަނި ފޯމެޓިންގކަން ސާބިތުކުރޭ.',
           title: 'Formatter-only pass'
         },
         'tour-codebase': {
