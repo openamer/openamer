@@ -33,8 +33,8 @@ those files at
 **[openamer.com/docs/reference/languages](https://openamer.com/docs/reference/languages)**
 (machine-readable: [`api/languages.json`](https://openamer.com/docs/api/languages.json)).
 `python scripts/build_language_index.py --check` fails when the page drifts from
-the data. Measured 2026-12-22: 185 of the 186 CLI catalogs are at least 90%
-translated — the rest show up as gaps instead of being counted as done.
+the data. Measured 2026-12-25: 174 of the 186 CLI catalogs are at least 90% translated,
+185 of 186 at least 50% — the rest show up as gaps instead of being counted as done.
 
 ## Install and start
 
