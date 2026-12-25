@@ -14,7 +14,16 @@ from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
-from scipy import signal
+
+try:
+    from scipy import signal
+except ImportError as exc:  # scipy is declared in the [dev] extra, not the base install
+    raise ImportError(
+        "oa_studio needs scipy for its filters (signal.butter / sosfilt / "
+        "fftconvolve / lfilter). numpy is a core dependency, scipy is not: "
+        "install it with `pip install scipy` (or `pip install -e .[dev]` from a "
+        f"repo checkout). Original error: {exc}"
+    ) from exc
 
 SR = 44100
 
