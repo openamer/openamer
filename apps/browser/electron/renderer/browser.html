@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OpenAmer Browser</title>
+<script src="i18n.js"></script>
+<style>
+:root{--bg:#f5f5f5;--bg2:#fff;--bg3:#e8e8e8;--accent:#0088ff;--accent-dim:rgba(0,136,255,0.1);--text:#222;--text2:#666;--text3:#999;--border:#ddd;--danger:#e53935;--success:#43a047;--tab-h:32px;--nav-h:38px;--bm-h:26px;--status-h:24px;--r:6px;--font:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;--logo:#0088ff}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:var(--font);background:var(--bg);color:var(--text);overflow:hidden;height:100vh;font-size:13px;-webkit-font-smoothing:antialiased}
+#app{display:flex;flex-direction:column;height:100vh;background:var(--bg2)}
+::-webkit-scrollbar{width:5px}::-webkit-scrollbar-track{background:transparent}::-webkit-scrollbar-thumb{background:#ccc;border-radius:3px}
+button,input,select{font-family:var(--font);outline:none}
+#tab-bar{display:flex;align-items:center;height:var(--tab-h);background:var(--bg3);padding:0 4px;user-select:none;-webkit-app-region:drag;border-bottom:1px solid var(--border)}
+#tabs-container{display:flex;align-items:center;overflow-x:auto;gap:1px;padding-left:4px;min-width:0}
+#new-tab-btn{margin:0 4px}
+#brand-logo{margin-left:auto}
+.tab{display:flex;align-items:center;padding:3px 10px;background:var(--bg2);color:var(--text2);border-radius:var(--r) var(--r) 0 0;cursor:pointer;font-size:12px;min-width:60px;max-width:180px;height:26px;margin-top:4px;flex-shrink:0;border:1px solid var(--border);border-bottom:none;user-select:none}
+.tab:hover{background:#eee}
+.tab.active{background:var(--bg2);color:var(--text);border-color:var(--border);font-weight:600}
+.tab.active::after{content:'';position:absolute;bottom:-1px;left:6px;right:6px;height:2px;background:var(--accent);border-radius:1px}
+.tab-title{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:0 4px;pointer-events:none}
+.tab-close{background:none;border:none;color:#bbb;width:16px;height:16px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:9px;cursor:pointer;opacity:0;flex-shrink:0}
+.tab:hover .tab-close{opacity:.5}.tab .tab-close:hover{opacity:1;background:rgba(229,57,53,0.15);color:var(--danger)}
+.tab-loading{width:12px;height:12px;margin-right:4px;border:2px solid var(--accent);border-top-color:transparent;border-radius:50%;animation:spin .6s linear infinite;flex-shrink:0}
+@keyframes spin{to{transform:rotate(360deg)}}
+#new-tab-btn{background:none;border:none;color:var(--text3);width:24px;height:24px;border-radius:var(--r);display:flex;align-items:center;justify-content:center;font-size:16px;cursor:pointer;flex-shrink:0;-webkit-app-region:no-drag}
+#new-tab-btn:hover{background:var(--accent-dim);color:var(--accent)}
+#brand-logo{display:flex;align-items:center;justify-content:center;width:28px;height:26px;flex-shrink:0;cursor:pointer;border-radius:var(--r);-webkit-app-region:no-drag;margin-left:auto}
+#brand-logo:hover{background:var(--accent-dim)}
+#brand-logo .hex{font-size:16px;color:var(--logo)}
+#find-bar{display:none;align-items:center;height:30px;background:var(--bg3);border-bottom:1px solid var(--border);padding:0 8px;gap:6px}
+#find-bar.visible{display:flex}
+#find-input{flex:1;height:20px;background:var(--bg2);border:1px solid var(--border);color:var(--text);padding:0 8px;border-radius:4px;font-size:12px}
+#find-count{font-size:11px;color:var(--text3);min-width:30px}
+#find-prev,#find-next{background:none;border:none;color:var(--text2);width:22px;height:22px;border-radius:4px;cursor:pointer;font-size:11px}
+#find-prev:hover,#find-next:hover{background:var(--accent-dim);color:var(--accent)}
+#find-close{background:none;border:none;color:var(--text3);width:22px;height:22px;border-radius:4px;cursor:pointer;font-size:13px}
+#find-close:hover{color:var(--danger)}
+#nav-bar{display:flex;align-items:center;height:var(--nav-h);background:var(--bg2);padding:0 6px;gap:2px;border-bottom:1px solid var(--border)}
+.nav-btn{background:none;border:none;color:var(--text2);width:32px;height:32px;border-radius:var(--r);display:flex;align-items:center;justify-content:center;font-size:13px}
+.nav-btn:hover{background:var(--accent-dim);color:var(--accent)}
+.nav-btn:disabled{opacity:.2;cursor:default}.nav-btn:disabled:hover{background:none;color:var(--text2)}
+.nav-btn svg{width:20px;height:20px;fill:currentColor;display:block}
+.url-bar-wrap{position:relative;flex:1;display:flex;align-items:center;margin:0 4px}
+#url-bar{width:100%;height:30px;background:var(--bg);border:1px solid var(--border);color:var(--text);padding:0 10px;border-radius:var(--r);font-size:13px;min-width:0}
+#url-bar:focus{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent-dim)}
+#url-security{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:8px;height:8px;border-radius:50%;background:#bbb}
+#url-security.secure{background:var(--success)}
+#url-suggestions{position:absolute;top:100%;left:0;right:0;background:var(--bg2);border:1px solid var(--border);border-radius:0 0 var(--r) var(--r);max-height:250px;overflow-y:auto;display:none;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,0.1);margin-top:2px}
+#url-suggestions.visible{display:block}
+.suggestion-item{display:flex;align-items:center;padding:6px 12px;cursor:pointer;gap:6px}
+.suggestion-item:hover{background:var(--accent-dim)}
+#bookmark-btn{background:none;border:none;color:var(--text2);width:32px;height:32px;border-radius:var(--r);display:flex;align-items:center;justify-content:center}
+#bookmark-btn:hover{background:var(--accent-dim);color:var(--accent)}
+#bookmark-btn svg{width:18px;height:18px;fill:currentColor}
+#bookmark-bar{display:flex;align-items:center;height:var(--bm-h);background:var(--bg2);border-bottom:1px solid var(--border);padding:0 8px;overflow-x:auto;gap:2px}
+.bookmark-bar-item{display:flex;align-items:center;padding:2px 6px;border-radius:4px;cursor:pointer;color:var(--text2);font-size:11px;white-space:nowrap;max-width:140px;overflow:hidden;text-overflow:ellipsis;gap:3px;flex-shrink:0}
+.bookmark-bar-item:hover{background:var(--accent-dim);color:var(--accent)}
+#content-area{flex:1;position:relative;overflow:hidden;background:var(--bg2)}
+.webview-wrapper{position:absolute;top:0;left:0;width:100%;height:100%;display:none}
+.webview-wrapper.active{display:block}
+webview{width:100%;height:100%;border:none}
+#status-bar{display:flex;align-items:center;height:var(--status-h);background:var(--bg3);border-top:1px solid var(--border);padding:0 8px;font-size:11px;color:var(--text3)}
+#status-text{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#status-right{display:flex;align-items:center;gap:8px}
+.status-item{color:var(--text3);display:flex;align-items:center;gap:2px}
+.status-item.active{color:var(--accent)}
+.status-item .dot{width:5px;height:5px;border-radius:50%;display:inline-block;background:#bbb}
+#status-brand{display:flex;align-items:center;gap:3px;padding:0 4px;border-left:1px solid var(--border);margin-left:4px;height:16px;color:var(--logo);font-size:11px;cursor:pointer}
+#status-brand:hover{color:#0066cc}
+#status-brand .hex{font-size:12px}#status-brand .brand-text{font-weight:600;letter-spacing:.3px;font-size:9px}
+#download-overlay{position:fixed;bottom:var(--status-h);right:10px;width:300px;max-height:200px;overflow-y:auto;background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);box-shadow:0 2px 8px rgba(0,0,0,0.1);display:none;z-index:999}
+#download-overlay.visible{display:block}
+.download-item{padding:6px 10px;border-bottom:1px solid var(--border);font-size:12px}
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="tab-bar">
+    <div id="tabs-container"></div>
+    <button id="new-tab-btn" title="Neuer Tab">+</button>
+    <div id="brand-logo" title="OpenAmer Browser"><span class="hex">⬡</span></div>
+  </div>
+  <div id="find-bar">
+    <input id="find-input" type="text" data-i18n="findInPage" placeholder="Find in page...">
+    <span id="find-count"></span>
+    <button id="find-prev" data-i18n="previous">▲</button>
+    <button id="find-next" data-i18n="next">▼</button>
+    <button id="find-close" data-i18n="closeTab">✕</button>
+  </div>
+  <div id="nav-bar">
+    <button class="nav-btn" id="back-btn" data-i18n="back" disabled><svg viewBox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg></button>
+    <button class="nav-btn" id="forward-btn" data-i18n="forward" disabled><svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg></button>
+    <button class="nav-btn" id="reload-btn" data-i18n="reload"><svg viewBox="0 0 24 24"><path d="M17.65 6.35C16.2 4.9 14.21 4 12 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08c-.82 2.33-3.04 4-5.65 4-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/></svg></button>
+    <button class="nav-btn" id="home-btn" data-i18n="home"><svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg></button>
+    <div class="url-bar-wrap">
+      <input type="text" id="url-bar" data-i18n="searchOrEnterUrl" placeholder="Search or enter URL" spellcheck="false" autocomplete="off">
+      <span id="url-security"></span>
+      <div id="url-suggestions"></div>
+    </div>
+    <button class="nav-btn" id="bookmark-btn" data-i18n="addBookmark"><svg viewBox="0 0 24 24"><path d="M17 3H7c-1.1 0-1.99.9-1.99 2L5 21l7-3 7 3V5c0-1.1-.9-2-2-2z"/></svg></button>
+  </div>
+  <div id="bookmark-bar"></div>
+  <div id="content-area"></div>
+  <div id="status-bar">
+    <span id="status-text" data-i18n="ready">Ready</span>
+    <div id="status-right">
+      <span class="status-item" id="status-tracker" data-i18n="trackerActive"><span class="dot"></span> Tracker</span>
+      <span class="status-item status-zoom" id="status-zoom">100%</span>
+      <span class="status-item" id="status-cdp" data-i18n="cdpLabel">CDP: 9333</span>
+      <div id="status-brand"><span class="hex">⬡</span><span class="brand-text">OpenAmer</span></div>
+    </div>
+  </div>
+  <div id="download-overlay"></div>
+</div>
+<script src="browser.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-i18n="appName">OpenAmer Browser</title>
+<script src="../i18n.js"></script>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%); color: #e0e0e0; min-height: 100vh; display: flex; flex-direction: column; align-items: center; }
+.container { max-width: 800px; width: 100%; padding: 60px 20px; text-align: center; }
+.logo { font-size: 48px; color: #00d4ff; margin-bottom: 10px; letter-spacing: 2px; }
+.logo span { color: #e94560; }
+.tagline { font-size: 18px; color: #888; margin-bottom: 40px; }
+.search-box { display: flex; background: #16213e; border: 1px solid #0f3460; border-radius: 24px; padding: 4px; max-width: 600px; margin: 0 auto 30px; }
+.search-box input { flex: 1; background: none; border: none; color: #fff; padding: 14px 20px; font-size: 16px; outline: none; }
+.search-box button { background: #00d4ff; border: none; color: #1a1a2e; padding: 14px 28px; border-radius: 20px; font-size: 14px; font-weight: 600; cursor: pointer; }
+.search-box button:hover { background: #00b8e6; }
+.quick-links { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; max-width: 500px; margin: 0 auto; }
+.quick-link { background: #16213e; border: 1px solid #0f3460; border-radius: 12px; padding: 20px 10px; text-decoration: none; color: #aaa; transition: all 0.2s; }
+.quick-link:hover { border-color: #00d4ff; color: #fff; transform: translateY(-2px); }
+.quick-link .icon { font-size: 24px; margin-bottom: 8px; }
+.quick-link .name { font-size: 12px; }
+.cdp-info { margin-top: 40px; padding: 12px 20px; background: rgba(0,212,255,0.1); border: 1px solid rgba(0,212,255,0.2); border-radius: 8px; font-size: 12px; color: #666; }
+.cdp-info code { color: #00d4ff; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="logo">⬡<span>OpenAmer</span></div>
+  <div class="tagline" data-i18n="startTagline">Self-improving AI Browser</div>
+  <div class="search-box">
+    <input type="text" id="searchInput" data-i18n="searchOrEnterUrl" placeholder="Search or enter URL..." autofocus>
+    <button onclick="search()" data-i18n="startSearch">Search</button>
+  </div>
+  <div class="quick-links">
+    <a class="quick-link" href="https://github.com/openamer/openamer"><div class="icon">⌂</div><div class="name">GitHub</div></a>
+    <a class="quick-link" href="https://www.producthunt.com/posts/openamer"><div class="icon">▲</div><div class="name">Product Hunt</div></a>
+    <a class="quick-link" href="https://x.com/OpenAmer"><div class="icon">✕</div><div class="name">X / Twitter</div></a>
+    <a class="quick-link" href="#" onclick="window.location.href='file:///C:/Users/damir/AppData/Local/openamer-laptop/openamer-browser/renderer/settings.html'"><div class="icon">⚙</div><div class="name" data-i18n="settings">Settings</div></a>
+  </div>
+  <div class="cdp-info" id="cdpInfo">CDP: <code>127.0.0.1:9333</code> | Controllable by OpenAmer Agent</div>
+</div>
+<script>
+function search() {
+  const q = document.getElementById('searchInput').value.trim();
+  if (!q) return;
+  if (q.startsWith('http://') || q.startsWith('https://')) window.location.href = q;
+  else if (q.includes('.')) window.location.href = 'https://' + q;
+  else window.location.href = 'https://duckduckgo.com/?q=' + encodeURIComponent(q);
+}
+document.getElementById('searchInput').addEventListener('keydown', e => { if (e.key === 'Enter') search(); });
+
+// Initialize i18n and update CDP info dynamically
+(async function init() {
+  await init_i18n();
+  // Update CDP info with translated text — keep the <code> element intact
+  const cdpEl = document.getElementById('cdpInfo');
+  try {
+    const port = await (window.electronAPI ? window.electronAPI.getCdpPort() : Promise.resolve(9333));
+    cdpEl.innerHTML = __('startCdpInfo', { port: port });
+  } catch (e) {
+    cdpEl.innerHTML = __('startCdpInfo', { port: 9333 });
+  }
+})();
+</script>
+</body>
+</html>

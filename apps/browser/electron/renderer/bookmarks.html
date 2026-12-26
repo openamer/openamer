@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-i18n="bmTitle">Lesezeichen — OpenAmer Browser</title>
+<link rel="stylesheet" href="styles.css">
+<script src="i18n.js"></script>
+<style>
+body { overflow: auto; }
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 32px 24px;
+  height: 100vh;
+  overflow-y: auto;
+}
+h1 {
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+.subtitle { color: var(--text-secondary); margin-bottom: 24px; font-size: 14px; }
+.toolbar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+.btn {
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  font-size: 13px;
+  cursor: pointer;
+  transition: all var(--transition);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.btn:hover { background: var(--accent-dim); color: var(--accent); border-color: var(--accent); }
+.btn-primary { background: var(--accent); color: #000; border-color: var(--accent); font-weight: 600; }
+.btn-primary:hover { background: var(--accent-hover); }
+.btn-danger { color: var(--danger); }
+.btn-danger:hover { background: rgba(255,71,87,0.15); border-color: var(--danger); }
+.search-box {
+  margin-bottom: 16px;
+}
+.search-box input {
+  width: 100%;
+  padding: 8px 12px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  font-size: 13px;
+}
+.search-box input:focus { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-dim); }
+.bookmark-list { list-style: none; }
+.bookmark-item {
+  display: flex;
+  align-items: center;
+  padding: 10px 12px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  margin-bottom: 6px;
+  transition: all var(--transition);
+}
+.bookmark-item:hover { border-color: var(--accent-dim); background: var(--bg-tertiary); }
+.bookmark-icon { font-size: 18px; margin-right: 12px; flex-shrink: 0; }
+.bookmark-info { flex: 1; min-width: 0; }
+.bookmark-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.bookmark-title:hover { color: var(--accent); }
+.bookmark-url {
+  font-size: 11px;
+  color: var(--text-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin-top: 2px;
+}
+.bookmark-actions { display: flex; gap: 4px; margin-left: 8px; flex-shrink: 0; }
+.bookmark-actions button {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition);
+}
+.bookmark-actions .edit-btn:hover { background: var(--accent-dim); color: var(--accent); }
+.bookmark-actions .delete-btn:hover { background: rgba(255,71,87,0.15); color: var(--danger); }
+.empty-state {
+  text-align: center;
+  padding: 48px 24px;
+  color: var(--text-muted);
+}
+.empty-state .big-icon { font-size: 48px; margin-bottom: 16px; display: block; }
+.empty-state p { font-size: 14px; line-height: 1.6; }
+/* Edit modal */
+.modal-overlay {
+  display: none;
+  position: fixed;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+  z-index: 1000;
+  align-items: center;
+  justify-content: center;
+}
+.modal-overlay.visible { display: flex; }
+.modal {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  width: 400px;
+  max-width: 90vw;
+  box-shadow: var(--shadow);
+}
+.modal h2 { font-size: 18px; margin-bottom: 16px; color: var(--accent); }
+.modal .form-group { margin-bottom: 12px; }
+.modal .form-group label { display: block; font-size: 13px; color: var(--text-secondary); margin-bottom: 4px; }
+.modal .form-group input {
+  width: 100%;
+  padding: 8px 12px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  font-size: 13px;
+}
+.modal .modal-actions { display: flex; gap: 8px; justify-content: flex-end; margin-top: 16px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1 data-i18n="bmTitle">⭐ Lesezeichen</h1>
+  <p class="subtitle" data-i18n="bmSubtitle">Verwalte deine gespeicherten Lesezeichen.</p>
+
+  <div class="toolbar">
+    <button class="btn btn-primary" id="export-btn" data-i18n="bmExport">📤 Exportieren</button>
+    <button class="btn" id="import-btn" data-i18n="bmImport">📥 Importieren</button>
+  </div>
+
+  <div class="search-box">
+    <input type="text" id="search-input" data-i18n="bmSearch" placeholder="Lesezeichen durchsuchen…">
+  </div>
+
+  <div id="bookmark-list-container"></div>
+</div>
+
+<!-- Edit Modal -->
+<div class="modal-overlay" id="edit-modal">
+  <div class="modal">
+    <h2 data-i18n="bmEdit">✏ Lesezeichen bearbeiten</h2>
+    <div class="form-group">
+      <label data-i18n="bmTitle">Titel</label>
+      <input type="text" id="edit-title">
+    </div>
+    <div class="form-group">
+      <label data-i18n="bmUrl">URL</label>
+      <input type="text" id="edit-url">
+    </div>
+    <div class="modal-actions">
+      <button class="btn" id="modal-cancel" data-i18n="bmCancel">Abbrechen</button>
+      <button class="btn btn-primary" id="modal-save" data-i18n="bmSave">Speichern</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const { electronAPI } = window;
+let bookmarks = [];
+let editId = null;
+
+async function loadBookmarks() {
+  try { bookmarks = await electronAPI.getBookmarks(); } catch (e) { bookmarks = []; }
+  render();
+}
+
+function render(filter) {
+  const container = document.getElementById('bookmark-list-container');
+  let list = bookmarks;
+  if (filter) {
+    const q = filter.toLowerCase();
+    list = bookmarks.filter(b => b.title.toLowerCase().includes(q) || b.url.toLowerCase().includes(q));
+  }
+
+  if (list.length === 0) {
+    container.innerHTML = `
+      <div class="empty-state">
+        <span class="big-icon">📑</span>
+        <p>${filter ? __('bmNoResults') : __('bmNoBookmarks') + '<br>' + __('bmEmptyHint')}</p>
+      </div>`;
+    return;
+  }
+
+  const ul = document.createElement('div');
+  ul.className = 'bookmark-list';
+
+  list.forEach(bm => {
+    const item = document.createElement('div');
+    item.className = 'bookmark-item';
+
+    const icon = document.createElement('span');
+    icon.className = 'bookmark-icon';
+    icon.textContent = '⭐';
+
+    const info = document.createElement('div');
+    info.className = 'bookmark-info';
+
+    const title = document.createElement('div');
+    title.className = 'bookmark-title';
+    title.textContent = bm.title || bm.url;
+    title.addEventListener('click', () => {
+      window.location.href = 'browser.html?url=' + encodeURIComponent(bm.url);
+    });
+
+    const urlEl = document.createElement('div');
+    urlEl.className = 'bookmark-url';
+    urlEl.textContent = bm.url;
+
+    info.appendChild(title);
+    info.appendChild(urlEl);
+
+    const actions = document.createElement('div');
+    actions.className = 'bookmark-actions';
+
+    const editBtn = document.createElement('button');
+    editBtn.className = 'edit-btn';
+    editBtn.textContent = '✏';
+    editBtn.title = __('bmEdit');
+    editBtn.addEventListener('click', () => openEditModal(bm));
+
+    const deleteBtn = document.createElement('button');
+    deleteBtn.className = 'delete-btn';
+    deleteBtn.textContent = '🗑';
+    deleteBtn.title = __('bmDelete');
+    deleteBtn.addEventListener('click', () => deleteBookmark(bm.id));
+
+    actions.appendChild(editBtn);
+    actions.appendChild(deleteBtn);
+
+    item.appendChild(icon);
+    item.appendChild(info);
+    item.appendChild(actions);
+    ul.appendChild(item);
+  });
+
+  container.innerHTML = '';
+  container.appendChild(ul);
+}
+
+async function deleteBookmark(id) {
+  if (!confirm(__('bmDeleteConfirm'))) return;
+  try {
+    bookmarks = await electronAPI.deleteBookmark(id);
+    render(document.getElementById('search-input').value);
+  } catch (e) {
+    alert(__('bmDeleteError') + ': ' + e.message);
+  }
+}
+
+function openEditModal(bm) {
+  editId = bm.id;
+  document.getElementById('edit-title').value = bm.title || '';
+  document.getElementById('edit-url').value = bm.url || '';
+  document.getElementById('edit-modal').classList.add('visible');
+  document.getElementById('edit-title').focus();
+}
+
+document.getElementById('modal-save').addEventListener('click', async () => {
+  const title = document.getElementById('edit-title').value.trim();
+  const url = document.getElementById('edit-url').value.trim();
+  if (!url) { alert(__('bmUrlEmpty')); return; }
+  try {
+    bookmarks = await electronAPI.updateBookmark(editId, { title: title || url, url });
+    document.getElementById('edit-modal').classList.remove('visible');
+    render(document.getElementById('search-input').value);
+  } catch (e) {
+    alert(__('bmSaveError') + ': ' + e.message);
+  }
+});
+
+document.getElementById('modal-cancel').addEventListener('click', () => {
+  document.getElementById('edit-modal').classList.remove('visible');
+});
+
+// Close modal on overlay click
+document.getElementById('edit-modal').addEventListener('click', (e) => {
+  if (e.target === e.currentTarget) {
+    document.getElementById('edit-modal').classList.remove('visible');
+  }
+});
+
+// Export
+document.getElementById('export-btn').addEventListener('click', async () => {
+  try { await electronAPI.exportBookmarks(); } catch (e) { console.error('Export failed:', e); }
+});
+
+// Import
+document.getElementById('import-btn').addEventListener('click', async () => {
+  try {
+    bookmarks = await electronAPI.importBookmarks();
+    render(document.getElementById('search-input').value);
+  } catch (e) {
+    alert(__('bmImportError') + ': ' + e.message);
+  }
+});
+
+// Search filter
+document.getElementById('search-input').addEventListener('input', (e) => {
+  render(e.target.value);
+});
+
+document.addEventListener('DOMContentLoaded', async () => {
+  await init_i18n();
+  loadBookmarks();
+});
+</script>
+</body>
+</html>
