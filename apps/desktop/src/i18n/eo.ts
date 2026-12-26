@@ -1163,8 +1163,7 @@ export const eo = defineLocale({
       landingHint:
         'Serĉu en la hubo por foliumi instaleblajn kapablojn el la oficiala indekso, GitHub kaj komunumaj fontoj.',
       noResults: 'Neniuj kongruaj kapabloj troviĝis en la hubo.',
-      resultCount: (count, ms) =>
-        `${count} ${count === 1 ? 'rezulto' : 'rezultoj'}${ms !== null ? ` in ${ms}ms` : ''}`,
+      resultCount: (count, ms) => `${count} ${count === 1 ? 'rezulto' : 'rezultoj'}${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `Tempolimo: ${sources}`,
       installed: 'Instalita',
       install: 'Instali',

@@ -26,7 +26,9 @@ export function useComposerPlaceholder({ disabled, reconnecting, sessionId }: Us
   const starters = t.composer.newSessionPlaceholders
   const continuations = t.composer.followUpPlaceholders
 
-  const [restingPlaceholder, setRestingPlaceholder] = useState(() => pickPlaceholder(sessionId ? continuations : starters))
+  const [restingPlaceholder, setRestingPlaceholder] = useState(() =>
+    pickPlaceholder(sessionId ? continuations : starters)
+  )
 
   const previousSessionId = useRef(sessionId)
 

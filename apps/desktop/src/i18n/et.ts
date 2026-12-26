@@ -556,8 +556,7 @@ export const et = defineLocale({
       cantUpdate: 'Seda järgu ei saa rakenduse seest värskendada.',
       cantReach: 'Värskendusserveriga ei saanud ühendust.',
       tapCheck: 'Puuduta „Kontrolli kohe“, et otsida värskendusi.',
-      updateReady: count =>
-        `Uus uuendus on valmis (sisaldab ${count} ${count === 1 ? 'muudatus' : 'muudatused'}).`,
+      updateReady: count => `Uus uuendus on valmis (sisaldab ${count} ${count === 1 ? 'muudatus' : 'muudatused'}).`,
       lastChecked: age => `Viimati kontrollitud ${age}`,
       justNowSuffix: ' · kohe praegu',
       automaticUpdates: 'Automaatsed värskendused',
