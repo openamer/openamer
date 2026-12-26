@@ -564,6 +564,7 @@ export const en: Translations = {
         mono: 'Clean grayscale — minimal and focused',
         openamer: 'Glass neutrals with OpenAmer blue accents',
         'openamer-2026': 'Neutral greys, near-black actions, pill composer — the 2026 standard',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard',
         slate: 'Cool slate blue — focused developer theme'
       },
       themeDesc: 'Desktop palettes only. The selected mode is applied on top.',

@@ -36,6 +36,10 @@ const PROFILE_MODES_KEY = 'openamer-desktop-profile-modes-v1'
 // theme before the gateway reports which profile actually launched.
 const LAST_PROFILE_KEY = 'openamer-desktop-active-profile-v1'
 const RETIRED_SKINS = new Set(['openamer-light', 'default', 'gold', 'chatgpt'])
+// A retired name that had a successor keeps pointing at it: whoever chose
+// "chatgpt" chose that palette, and a newer default (OpenAmer 2027) must not
+// silently restyle them.
+const RETIRED_SKIN_ALIASES: Record<string, string> = { chatgpt: 'openamer-2026' }
 
 export type ThemeMode = 'light' | 'dark' | 'system'
 
@@ -44,8 +48,15 @@ const INJECTED_FONT_URLS = new Set<string>()
 const resolveMode = (mode: ThemeMode, systemDark = matchesQuery('(prefers-color-scheme: dark)')): 'light' | 'dark' =>
   mode === 'system' ? (systemDark ? 'dark' : 'light') : mode
 
-const normalizeSkin = (name: string | null): string =>
-  name && resolveTheme(name) && !RETIRED_SKINS.has(name) ? name : DEFAULT_SKIN_NAME
+const normalizeSkin = (name: string | null): string => {
+  const aliased = name ? RETIRED_SKIN_ALIASES[name] : ''
+
+  if (aliased && resolveTheme(aliased)) {
+    return aliased
+  }
+
+  return name && resolveTheme(name) && !RETIRED_SKINS.has(name) ? name : DEFAULT_SKIN_NAME
+}
 
 const normalizeMode = (value: string | null): ThemeMode =>
   value === 'light' || value === 'dark' || value === 'system' ? value : 'light'
