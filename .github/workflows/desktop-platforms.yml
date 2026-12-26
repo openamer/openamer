@@ -55,6 +55,13 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Set the homepage electron-builder requires for Linux packaging
+        # deb/rpm packaging hard-fails with "Please specify project homepage"
+        # when package.json has no homepage; the tag's manifest has none, so set
+        # it in the checkout only (never committed back).
+        working-directory: apps/desktop
+        run: npm pkg set homepage=https://openamer.com
+
       - name: Build the Linux installers
         working-directory: apps/desktop
         run: npm run dist:linux -- --x64
@@ -112,6 +119,13 @@ jobs:
 
       - name: Install dependencies
         run: npm ci
+
+      - name: Set the homepage electron-builder requires for Linux packaging
+        # deb/rpm packaging hard-fails with "Please specify project homepage"
+        # when package.json has no homepage; the tag's manifest has none, so set
+        # it in the checkout only (never committed back).
+        working-directory: apps/desktop
+        run: npm pkg set homepage=https://openamer.com
 
       - name: Build the macOS installers
         working-directory: apps/desktop
