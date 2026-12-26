@@ -4,7 +4,12 @@ import * as React from 'react'
 import { cn } from '@/lib/utils'
 
 /** A one-pixel rule between groups of content. */
-function Separator({ className, orientation = 'horizontal', decorative = true, ...props }: React.ComponentProps<typeof SeparatorPrimitive.Root>) {
+function Separator({
+  className,
+  orientation = 'horizontal',
+  decorative = true,
+  ...props
+}: React.ComponentProps<typeof SeparatorPrimitive.Root>) {
   return (
     <SeparatorPrimitive.Root
       className={cn(

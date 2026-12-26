@@ -2518,7 +2518,7 @@ Lezit goullo evit mirout dre ziouer ${mode}.`,
           title: 'Steuñv adlakaat'
         },
         'debug-repro': {
-          body: "This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.",
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'Kreuñit ur reproduk시ounn'
         },
         'read-stacktrace': {
