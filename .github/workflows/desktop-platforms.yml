@@ -41,6 +41,10 @@ jobs:
       - name: Report the commit being built
         run: echo "building $(git rev-parse HEAD) ($(git describe --tags --exact-match 2>/dev/null || echo no-tag))"
 
+      - name: Resolve the tag commit
+        id: sha
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
       - name: Set up Node
         uses: actions/setup-node@v4
         with:
@@ -67,6 +71,13 @@ jobs:
         run: npm run dist:linux -- --x64
         env:
           NODE_OPTIONS: --max-old-space-size=16384
+          # write-build-stamp.mjs prefers GITHUB_SHA / GITHUB_REF_NAME; on a
+          # workflow_dispatch those name the dispatch ref (main), not the tag
+          # checked out here — the packaged install-stamp then pinned main
+          # 173cd3a0 instead of the tag (seen in the Ubuntu launch log). Pin
+          # both to the commit that is actually built.
+          GITHUB_SHA: ${{ steps.sha.outputs.sha }}
+          GITHUB_REF_NAME: ${{ inputs.tag }}
 
       - name: List what was built
         run: ls -la apps/desktop/release/*.AppImage apps/desktop/release/*.deb apps/desktop/release/*.rpm
@@ -112,6 +123,10 @@ jobs:
       - name: Report the commit being built
         run: echo "building $(git rev-parse HEAD) ($(git describe --tags --exact-match 2>/dev/null || echo no-tag))"
 
+      - name: Resolve the tag commit
+        id: sha
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
       - name: Set up Node
         uses: actions/setup-node@v4
         with:
@@ -143,6 +158,13 @@ jobs:
           NODE_OPTIONS: --max-old-space-size=16384
           # unsigned release: do not look for a signing identity in the keychain
           CSC_IDENTITY_AUTO_DISCOVERY: false
+          # write-build-stamp.mjs prefers GITHUB_SHA / GITHUB_REF_NAME; on a
+          # workflow_dispatch those name the dispatch ref (main), not the tag
+          # checked out here — the packaged install-stamp then pinned main
+          # 173cd3a0 instead of the tag (seen in the Ubuntu launch log). Pin
+          # both to the commit that is actually built.
+          GITHUB_SHA: ${{ steps.sha.outputs.sha }}
+          GITHUB_REF_NAME: ${{ inputs.tag }}
 
       - name: List what was built
         run: ls -la apps/desktop/release/*.dmg apps/desktop/release/*.zip
@@ -194,6 +216,10 @@ jobs:
 
       - name: Report the commit being built
         run: echo "building $(git rev-parse HEAD) ($(git describe --tags --exact-match 2>/dev/null || echo no-tag))"
+
+      - name: Resolve the tag commit
+        id: sha
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
       - name: Check whether this tag carries apps/android
         id: guard
