@@ -26,7 +26,9 @@ REPO = pathlib.Path(__file__).resolve().parents[2]
 WORKFLOW = REPO / ".github" / "workflows" / "desktop-platforms.yml"
 DAILY = REPO / ".github" / "workflows" / "release-daily.yml"
 
-PLATFORMS = ("linux-installer", "mac-installer")
+PLATFORMS = ("linux-installer", "mac-installer", "android-apk")
+DESKTOP_JOBS = ("linux-installer", "mac-installer")
+ANDROID = REPO / "apps" / "android"
 
 
 def load(path: pathlib.Path) -> dict[str, Any]:
@@ -46,20 +48,21 @@ def checkout_step(name: str) -> dict[str, Any]:
     return next(s for s in job(name)["steps"] if "actions/checkout" in s.get("uses", ""))
 
 
-def test_jobs_are_the_two_platforms() -> None:
+def test_jobs_are_the_platforms() -> None:
     jobs = load(WORKFLOW)["jobs"]
     assert set(jobs) == set(PLATFORMS)
     assert jobs["linux-installer"]["runs-on"].startswith("ubuntu")
     assert jobs["mac-installer"]["runs-on"].startswith("macos")
+    assert jobs["android-apk"]["runs-on"].startswith("ubuntu")
 
 
-def test_both_jobs_check_out_the_tag_they_were_given() -> None:
+def test_every_job_checks_out_the_tag_it_was_given() -> None:
     for name in PLATFORMS:
         assert checkout_step(name)["with"]["ref"] == "${{ inputs.tag }}", name
 
 
 def test_linux_packaging_gets_the_homepage_electron_builder_demands() -> None:
-    for name in PLATFORMS:
+    for name in DESKTOP_JOBS:
         assert "npm pkg set homepage=" in runs(name), name
 
 
@@ -92,3 +95,37 @@ def test_daily_release_calls_it_after_the_gate() -> None:
     assert caller["uses"] == "./.github/workflows/desktop-platforms.yml"
     assert {"daily-release", "verify-release-source"} <= set(caller["needs"])
     assert caller["with"]["tag"] == "${{ needs.daily-release.outputs.tag }}"
+
+def test_android_job_builds_the_apk_and_publishes_checksums() -> None:
+    text = runs("android-apk")
+    assert "bash apps/android/scripts/build-apk.sh" in text
+    assert "SHA256SUMS-android.txt" in text
+    assert "sha256sum" in text
+
+
+def test_android_manifest_declares_the_termux_bridge() -> None:
+    xml = (ANDROID / "AndroidManifest.xml").read_text(encoding="utf-8")
+    assert 'package="com.openamer.openamer"' in xml
+    assert "com.termux.permission.RUN_COMMAND" in xml
+    assert "android.permission.INTERNET" in xml
+    # the dashboard is plain http on 127.0.0.1:9119
+    assert 'android:usesCleartextTraffic="true"' in xml
+
+
+def test_android_build_uses_the_sdk_tools_not_gradle() -> None:
+    script = (ANDROID / "scripts" / "build-apk.sh").read_text(encoding="utf-8")
+    for tool in ("aapt2", "d8.jar", "apksigner.jar", "zipalign", "javac", "keytool"):
+        assert tool in script, tool
+    assert "gradlew" not in script
+    # the version comes from the desktop manifest, so the APK tracks the daily release
+    assert "../desktop/package.json" in script
+
+
+def test_android_activity_is_a_termux_bridge_and_dashboard_view() -> None:
+    java = (ANDROID / "src" / "com" / "openamer" / "openamer" / "MainActivity.java").read_text(
+        encoding="utf-8"
+    )
+    assert "com.termux.RUN_COMMAND" in java
+    assert "com.termux.app.RunCommandService" in java
+    assert "http://127.0.0.1:9119" in java
+    assert "scripts/install.sh" in java

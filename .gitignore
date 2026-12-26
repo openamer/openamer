@@ -126,6 +126,8 @@ apps/desktop/release-alt/
 # firstOrDefaultFilePatterns, which excludes it from the shipped artifact).
 # Binary build output (~500MB: .exe, .blockmap, win-unpacked/) — never track.
 apps/desktop/release-verify/
+# Android APK build output (apk + dex + throwaway debug keystore) — never track.
+apps/android/build/
 *.tsbuildinfo
 
 # Web UI assets — synced from @openamer-research/ui at build time via

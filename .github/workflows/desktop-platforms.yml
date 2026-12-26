@@ -1,6 +1,6 @@
 name: Desktop platforms
 
-# Builds the Linux and macOS desktop artifacts for a release tag and attaches
+# Builds the Linux, macOS and Android artifacts for a release tag and attaches
 # them to that release. Called by release-daily.yml for every daily release,
 # and runnable by hand (workflow_dispatch) to backfill a tag whose automated
 # jobs were skipped (e.g. v261226: CI on the tag commit died on a curl 403
@@ -164,6 +164,66 @@ jobs:
           shopt -s nullglob
           cd apps/desktop/release
           files=(OpenAmer-*-mac-*.dmg OpenAmer-*-mac-*.zip SHA256SUMS-mac.txt)
+          for f in "${files[@]}"; do
+            ok=0
+            for i in 1 2 3; do
+              if gh release upload "$TAG" "$f" --repo "$GITHUB_REPOSITORY" --clobber; then ok=1; break; fi
+              echo "upload attempt $i for $f failed; what gh sees:"
+              gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json tagName,isDraft,assets || true
+              sleep 15
+            done
+            if [ "$ok" -ne 1 ]; then echo "Could not upload $f to $TAG after 3 attempts"; exit 1; fi
+          done
+
+  android-apk:
+    # OpenAmer for Android: the phone-side OpenAmer runs in Termux
+    # (website/docs/getting-started/termux.md). The APK is the shell around it —
+    # one tap hands the official Termux installer / dashboard start to Termux
+    # (RUN_COMMAND), plus a WebView on the OpenAmer web UI (default
+    # http://127.0.0.1:9119). Built without Gradle: aapt2 -> javac -> d8 ->
+    # zipalign -> apksigner (apps/android/scripts/build-apk.sh); ubuntu-latest
+    # ships the Android SDK.
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout the tagged commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.tag }}
+          fetch-depth: 0
+
+      - name: Report the commit being built
+        run: echo "building $(git rev-parse HEAD) ($(git describe --tags --exact-match 2>/dev/null || echo no-tag))"
+
+      - name: Set up JDK
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Build the Android APK
+        run: bash apps/android/scripts/build-apk.sh
+
+      - name: List what was built
+        run: ls -la apps/android/build/*.apk
+
+      - name: Write checksums
+        working-directory: apps/android/build
+        run: |
+          shopt -s nullglob
+          files=(OpenAmer-*-android.apk)
+          if [ ${#files[@]} -eq 0 ]; then echo "no Android artifact built"; exit 1; fi
+          sha256sum "${files[@]}" > SHA256SUMS-android.txt
+          cat SHA256SUMS-android.txt
+
+      - name: Upload Android asset to the release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          shopt -s nullglob
+          cd apps/android/build
+          files=(OpenAmer-*-android.apk SHA256SUMS-android.txt)
           for f in "${files[@]}"; do
             ok=0
             for i in 1 2 3; do
