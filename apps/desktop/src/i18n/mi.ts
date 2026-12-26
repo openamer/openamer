@@ -2258,7 +2258,297 @@ Waiho kia pātea hei pupuri i te taunoa o ${mode}.`,
     previewLabel: label => `Arokite ${label}`,
     couldNotPreview: label => `Kāore e taea te titiro whakamua ki a ${label}`,
     removeAttachment: label => `Tango ${label}`,
-    url: 'URL…'
+    url: 'URL…',
+    promptLab: {
+      title: 'Taiwhanga tohutohu',
+      description: 'Rapua, tirotirohia mā te kaupapa, tiakina rānei āu ake tohutohu.',
+      searchPlaceholder: 'Kimihia ngā tohutohu',
+      saved: 'Tohutohu kua tiakina',
+      savedEmpty: 'Kāore anō he tohutohu kua tiakina',
+      topicsTitle: 'Kaupapa',
+      showLess: 'Whakaaturia te iti ake',
+      showMore: 'Whakaaturia te nui ake',
+      filterAll: 'Katoa',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Āku',
+      empty: 'Kāore he tohutohu e hāngai ana',
+      emptyHint: 'Kōwhiria tētahi atu kaupapa, whakawāteatia rānei te rapunga.',
+      newPrompt: 'Tohutohu hou',
+      newPromptTitle: 'Taitara',
+      newPromptBody: 'Kuputuhi tohutohu me ngā [wāhi whakakapi]',
+      savePrompt: 'Tiaki tohutohu',
+      cancelPrompt: 'Whakakore',
+      bookmark: 'Tohua te tohutohu',
+      unsavePrompt: 'Tangohia te tohu',
+      removePrompt: 'Mukua te tohutohu',
+      suggestedByCore: 'Nā OpenAmer i tūtohu',
+      createdByYou: 'Nāu i hanga',
+      insertHint: 'Mā te pā atu ki tētahi tohutohu ka whakaurua ki te wāhi tito',
+      topics: {
+        analyze: 'Tātari',
+        ask: 'Rapua',
+        assist: 'Āwhina',
+        followUp: 'Tiroa',
+        code: 'Kōdhi',
+        create: 'Hanga',
+        edit: 'Whakatika',
+        learn: 'Ako',
+        optimize: 'Whakapai',
+        personalize: 'Tautuhia',
+        prepare: 'Tīmata',
+        troubleshoot: 'Tiro raru'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Tirohia te rangahau a AI ki te rangahau manu mō [purpose]: kaha, wāhi māmā, me pēhea te tikanga e tutuki ana mō ia take.',
+          title: 'Tirohia AI ki te rangahau manu'
+        },
+        'compare-options': {
+          body: 'Tāpirihia ngā āhuatanga pai me ngā āhuatanga kino o [Option A] me [Option B] mō [project] i runga i te rautaki, ka tūtohu i tētahi me te take.',
+          title: 'Tirohia ngā kōwhiringa A me B'
+        },
+        'compare-history': {
+          body: 'Tirohia te mahi a [projects or approaches] i roto i [time range] me tāpiri i ngā mātauranga kei te mau tonu.',
+          title: 'Tirohia te mahi o mua'
+        },
+        'summarize-differences': {
+          body: 'Tātarihia ngā rerekētanga nui o [tool 1] me [tool 2] mō [use case] i roto i te tāble: āheinga, utu, kaha, mōrearea.',
+          title: 'Tātarihia ngā rerekētanga taputapu'
+        },
+        'root-cause': {
+          body: 'Tirohia [symptom] me wehe i te take matua i te pānga. I ia hipotehi, tāpiri i te tirohi e whakakore i te hipotehi.',
+          title: 'Wehe i te take i te raru'
+        },
+        'measure-claim': {
+          body: 'Ko [claim] taku kōrero. Tāpirihia te takahanga tika e whakaatu ana i te mea, ka whakahaere i te mea, ka rapu i te tau.',
+          title: 'Tūtohu i te kōrero ki te takahanga'
+        },
+        'clarify-scope': {
+          body: 'Anei te [task], rapua ki a au te rima pātai e hāngai ana ki te huringa nui o te hoahoa.',
+          title: 'Whakatuhi i mua i te hanga'
+        },
+        'challenge-assumptions': {
+          body: 'Whakaaturua ngā whakapae katoa o tēnei mahere mō [area]. Tohutohu mai he aha i whakaoraua me he aha i kī mai.',
+          title: 'Whakaaturua ngā whakapae huna'
+        },
+        'whats-missing': {
+          body: 'He aha te mea e hapa ana i konei kia kī [goal] hei mahi? Tohutohu mai ngā hapa o te taunakitanga, ngā whakamātau, ngā tuhinga me te whakahaere hapa.',
+          title: 'He aha te mea e toe ana e hapa ana'
+        },
+        'decision-record': {
+          body: 'Tuhi tētahi reko taenga poto mō [decision]: te horopu, ngā kōwhiringa i whakaaro, te whakatau, ngā huarahi, me te mea he aha e huriho ai.',
+          title: 'Tuhi tētahi reko taenga'
+        },
+        'second-opinion': {
+          body: 'Tohu mai kōtuatanga mō [plan or code]. Kei hea koe e pūrangi ai ka tangi ai i te tuatahi, me te aha te tiaki pai rawa?',
+          title: 'Kia whai whakapono tuarua'
+        },
+        'plan-my-day': {
+          body: 'Rārangi ngā mahi e hapa ana o tēnei kaupapa mō te pānga, ka tīpako e toru ngā mea kia mahi ahau i tēnei rā, me te take o ia tātau.',
+          title: 'Whakamaheretia taku rā'
+        },
+        'summarize-thread': {
+          body: 'Whakarāpopototia tēnei kōrerotanga: ngā whakatau, ngā pātai e hapa ana, me te mea ka haere ake. Kia noho ki raro i te 150 kupu.',
+          title: 'Whakarāpopototia tēnei korero'
+        },
+        'draft-reply': {
+          body: 'Tuhi tētahi whakapono ki [message] i taku reo: poto, mō te tūturu, kore he kī. Tohutohu mai te mea kotahi e hiahia tonu ahau i rātou.',
+          title: 'Tuhi tētahi whakapono'
+        },
+        checklist: {
+          body: 'Huri [goal] hei rārangi mahi huarahi, me tētahi hoko whakapono o ia taitai, kia kore e tākaroa te mea kia hua kore he taunakitanga.',
+          title: 'Huri tēnei hei rārangi mahi'
+        },
+        'meeting-notes': {
+          body: 'Huri ēnei tuhinga hei ngā mahi me te kaikaha me te hoko muri, kātahi ka tāohutohu mai ngā mea e kore ana i whakatau.',
+          title: 'Ngā tuhinga hei mahi'
+        },
+        'resume-work': {
+          body: 'Pānuitia te āianei o tēnei kaupapa, kī mai ki ahau te tūturu o te mea i mutu ai mātou, te mea kua whakaoraua, me te hoko kotahi.',
+          title: 'Tākaro mai i te wā i mutu ai mātou'
+        },
+        'find-open-todos': {
+          body: 'Rapu tēnei kaupapa mō TODO, FIXME me ngā ara kōhākohe kua hau tahi, ka rārangi i runga i te mōreatanga ki te rārangi kia noho.',
+          title: 'Kimihia ngā mutunga e hapa ana'
+        },
+        'recap-session': {
+          body: 'Whakarāpopototia te wā hope o [topic]: te mea i huri ki te disk, te mea i kī mai anake, me te mea e hiahia tonu te taunakitanga.',
+          title: 'Whakarāpopototia te wā hope'
+        },
+        'catch-up-changes': {
+          body: 'Whakaaturua mai te mea i huri i tēnei repo mai i [date or commit], ka wehewehe i ngā huringa ā-huarahi i ngā huringa anō hoki me te whakaputa kōrero.',
+          title: 'Tiro atu ki ngā huringa'
+        },
+        'restore-context': {
+          body: 'Arotake anō i taku kōrero mō [task] mai i te repo me ngā tuhinga: aha tāna mahi, pēhea te whakamātautau, me pēhea te wā e hē ana.',
+          title: 'Whakahoki taku kōrero'
+        },
+        'code-review': {
+          body: 'Tirohia te huringa o nāianei mō ngā hē, ngā take taketake kua ngaro, me ngā whakamātautau kua ngaro. Rapu i ngā hua mā te taumaha, me te kōnae me te riki.',
+          title: 'Tirohanga kōnae'
+        },
+        'implementation-plan': {
+          body: 'Tuhia he mahere īmperatāhi poto i mua i te whakatūpato i te kōnae: kōnae, rārangi o ngā huringa, mōrearea, me pēhea i aunoa i a ia hewa.',
+          title: 'Mahere īmperatāhi'
+        },
+        'explain-this': {
+          body: 'Whakamārama i te mahi, ā, tohu mai i ngā kōnae matua: wāhi tuatahi, haere o ngā raraunga, me te wāhi kāore i te mārama.',
+          title: 'Whakamārama i tēnei kōnae'
+        },
+        'write-tests': {
+          body: 'Tuhia ngā whakamātautau kua ngaro i te huringa, tae atu ki tētahi e hē i mua i te whakatika. Tira i aua whakamātautau, ā, whakaatu i te hua.',
+          title: 'Tuhia ngā whakamātautau kua ngaro'
+        },
+        'find-bug': {
+          body: 'Tiro i te aha i te [symptom] e hāngai ana. Hangaia he hipotehi kotahi i ia wā, whakamātauria, ā, ka huri i te kōnae i muri i te whakatau.',
+          title: 'Tiro i te hapa'
+        },
+        'tighten-diff': {
+          body: 'Pūtae i te huringa ki te diff iti rawa e whakatau ana i te raruraru. Whakarārangi i ngā mea ka waiho, me te aha.',
+          title: 'Katia te diff'
+        },
+        'scaffold-feature': {
+          body: 'Tāwhāia [feature] i te mutunga ki te mutunga: tauira raraunga, wāhi tuatahi, whakamātautau, me ngā tuhinga. Tūhono i ngā kōnae katoa ka waihanga.',
+          title: 'Tāwhāia he āhuatanga'
+        },
+        'write-readme': {
+          body: 'Tuhia he README mō tēnei kaupapa: aha tāna mahi, pēhea te whakahaere, pēhea te whakamātautau, me ngā wero kua mōhio.',
+          title: 'Tuhia te README'
+        },
+        'api-endpoint': {
+          body: 'Tāpiri he wāhanga ki te [resource]: rārangi, whakapae, take hē, me te whakamātautau mō ia take. Titiro ki ngā tauira i mua.',
+          title: 'Tāpiri he wāhanga'
+        },
+        'ui-component': {
+          body: 'Tāuta [component] me ngā mea matua i mua: āhua mō te loading, wāhi huringa, hē, he nui, me te uru ki te pānui.',
+          title: 'Tāuta he wāhanga UI'
+        },
+        'sample-data': {
+          body: 'Hangaia he raraunga tauira whaihua mō te [entity]: 20 riki e whakaatu ana i ngā take taketake e hiahiatia ana e te UI.',
+          title: 'Hanga raraunga tauira'
+        },
+        'rename-across': {
+          body: 'Huri ingoa [old name] ki [new name] i ngā wā katoa e whakamahia ana, tae atu ki ngā tūtohu, ngā tuhiwhakaatu me te whakatika. Whakaaturia te rapu i mua i te huri.',
+          title: 'Huri ingoa i roto i te codebase'
+        },
+        'extract-function': {
+          body: 'Tangohia [block] hei mahi ingoa me tētahi tūtohu. Kia rite tonu te mahi, kia kī tonu he tika te ingoa.',
+          title: 'Tangohia he mahi'
+        },
+        'migrate-api': {
+          body: 'Whakawhitinga [call site] ki [new API]. Tohutuhia ngā rerekētanga katoa o te mahi, kia tūtohuia ngā mea katoa.',
+          title: 'Whakawhitinga ki te API hou'
+        },
+        'update-deps': {
+          body: 'Whakahuia [dependency] ki te putanga hou e hāngai ana, whakahaerea ngā tūtohu, kia pūrongoa ngā mea i pakaru me te rerekētanga i whakatika i atu.',
+          title: 'Whakahuia ngā pūmanawa'
+        },
+        'format-pass': {
+          body: 'Whakahaerea te formatter ki [path] hei commit motuhake kia māmā te pānui i te huringa whaiake. Whakaatua he formatting anake te rerekētanga.',
+          title: 'Pass formatter anake'
+        },
+        'tour-codebase': {
+          body: 'Hōtaka mai he haerenga pānui mō tēnei codebase: ngā rima whāiti e whakamārama ana i te nuinga, i te tūtohu tika, me tētahi rerenga kōrero mō ia.',
+          title: 'Haerenga codebase'
+        },
+        'teach-concept': {
+          body: 'Akohia ahau ki [concept] mai i te mea e mōhiotia ana e au mō [related thing], me tētahi tauira mahi me tētahi tūtohu mō te hē.',
+          title: 'Akohia te ariā'
+        },
+        'trace-dataflow': {
+          body: 'Whai i [value] mai i te wā e uru ana ki te pūnaha ki te wā e tiakina ana, e whakaaturia ana. Ingoatia ia wāhi mā te whāiti me te mahi.',
+          title: 'Whai i te rere o te raraunga'
+        },
+        'quiz-me': {
+          body: 'Pātai ahau mō [topic] me ngā pātai rima e uaua ake ana, kia whakamāramahia ngā mea i hē.',
+          title: 'Pātai ahau'
+        },
+        'reading-list': {
+          body: 'Hōtaka mai he rapu pānui poto mō [topic]: ngā puna matua i mua, mō ia tētahi, he aha tana whaiwhai me he aha tana kore e whaiwhai.',
+          title: 'Whiriwhiria he rapu pānui'
+        },
+        'profile-hotpath': {
+          body: 'Titiro ki te profile o [path or function] kia ingoatia ngā toru utu nui me ngā tau. Kaua e huri he mea i mua i te whakahere i te inanga.',
+          title: 'Profile i te ara wera'
+        },
+        'reduce-tokens': {
+          body: 'Kua whakaiti i te utu token o [prompt or request] ki te hawhe me kaua e ngaro ngā wāhanga e huri ana i te whakautu. Whakaaturia te mua me te muri.',
+          title: 'Whakaiti i te utu token'
+        },
+        'cache-plan': {
+          body: 'Hanga te cache mō [call]: te ki, te whakakore, te rerekētanga o te tawhito, me te tūtohu e whakaatu ana e kore e puta he pānui tawhito.',
+          title: 'Tāngia he keteroki'
+        },
+        'query-tuning': {
+          body: 'Whakaccelerate [pātai] ka whakaatu i te mahere i mua, i muri. Ki te kore te mahere e huringa, kī mai ka mutu.',
+          title: 'Tuninga te pātai'
+        },
+        'bundle-size': {
+          body: 'Whakamārama he aha i tīkina [pūhere] ki te tupu [rahu], ka tangohangia ia me te kore e huringa te kōtuinga. Whakaatu te rerekētanga o te rahi.',
+          title: 'Whakaiti i te pūhere'
+        },
+        'set-tone': {
+          body: 'Mai i tēnei wa, whakaponoa i [tangata, hei tauira: poto]. Kia mau te waehere me ngā commit ki te reo Pākehā.',
+          title: 'Whakatau i te tangata'
+        },
+        'set-format': {
+          body: 'Whakaponoa me te hua i te tuatahi, katoa hei ake i te toru rārangi tautoko. Kore wakatakinga, kore whakarāpopototanga i te mutunga.',
+          title: 'Whakatau i te āhua o te whakapono'
+        },
+        'define-boundaries': {
+          body: 'Memorise ngā ture enei mō tēnei kaupapa: i te ake [mahi i tēnei], i te ake kore [mahi i tērā]. Whakamahi ia me te kore e pātai anō.',
+          title: 'Whakatau te mahi me te kore mahi'
+        },
+        'remember-context': {
+          body: 'Rukua tēnei hei mōhio mau: [mōhio]. Whakamahi ia i ngā wā o muri me te kore e pātai.',
+          title: 'Memorise tēnei mōhio'
+        },
+        'explain-my-style': {
+          body: 'Pānuitia aku karere o muri, whakaahuatanga i te āhua o taku mahi i te rima ūpoko, katoa kī mai he aha koe hei huringi kia rite ki ia.',
+          title: 'Pānuitia taku āhua'
+        },
+        'release-checklist': {
+          body: 'Tuhi i te rārangi tūtuku mō [puta]: he aha kua whakamanatia, he aha ka tukua, he aha ka pānuitia, me te tohu o te hoki.',
+          title: 'Rārangi tūtuku'
+        },
+        'migration-plan': {
+          body: 'Tuhi i te mahere neke mō [huringa]: te raupapa o ngā hāhi, he aha ka rere rua me te haumaru, me te pēhea ki te whakamanatia ia tāhanga.',
+          title: 'Mahere neke'
+        },
+        'test-plan': {
+          body: 'Tuhi i te mahere whakamātau mō [āhuatanga]: ngā take hei mana, kotahi whakamātau ia, me tēhea koe hei tuhi tuatahi.',
+          title: 'Mahere whakamātau'
+        },
+        'risk-register': {
+          body: 'Tohua ngā mōrearea o [mahere] me te tupu, te pānga, me te tohu o mua taonga rawa mō ia.',
+          title: 'Rēhita mōrearea'
+        },
+        'rollback-plan': {
+          body: 'Tuhi i te mahere hoki mō [huringa]: ngā hāhi tika ki te hoki, he aha rarautanga me te pupu, me te pēhea ki te whakaatu i te hoki kua pai.',
+          title: 'Mahere hoki'
+        },
+        'debug-repro': {
+          body: 'Hangaia te whakaputa iti rawa o [bug] ka whakaatu kia hapa. Kāore he whakatika i mua i te māia o te whakaputa.',
+          title: 'Hangaia he whakaputa'
+        },
+        'read-stacktrace': {
+          body: 'Pānutia tēnei rārangi stack, tautohutia te frame tuatahi e tā mātou, ka kī mai he aha te āhua o te waea i taua wā.',
+          title: 'Pānutia te rārangi stack'
+        },
+        'flaky-test': {
+          body: 'Kimihia he aha kē [test] e huri rere: ko te wā, ko te āhua tiritiri, kō te taiao? Whakamāoria te taunakitanga, kātahi ka whakatika te take.',
+          title: 'Whakatau te whakamātau e huri rere'
+        },
+        'env-diff': {
+          body: 'Whakatauritea te taiao e mahi ai [thing] ki te taiao e hapa ai: ngā putanga, ngā ara, ngā taurangi taiao, ngā whakatau.',
+          title: 'Whakatauritea ngā taiao'
+        },
+        'recover-state': {
+          body: 'E hapa tēnei āhua: [symptom]. Whakatau he aha kei te tonu, tākopia, kātahi ka whakatika ma te haere kotahi i te wa e taea te whakamanatia.',
+          title: 'Whakaora he āhua hapa'
+        }
+      }
+    }
   },
   statusStack: {
     coding: {

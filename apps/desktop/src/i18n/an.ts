@@ -2255,7 +2255,297 @@ Dejar en blanco para mantener el valor por defecto ${mode}.`,
     previewLabel: label => `Vista previa ${label}`,
     couldNotPreview: label => `No se pudo previsualizar ${label}`,
     removeAttachment: label => `Borrar ${label}`,
-    url: 'URL…'
+    url: 'URL…',
+    promptLab: {
+      title: 'Laboratorio de prompts',
+      description: 'Busca, navega por temas u guarda os teus propios prompts.',
+      searchPlaceholder: 'Trobar prompts',
+      saved: 'Prompts guardados',
+      savedEmpty: 'Encara no hai prompts guardados',
+      topicsTitle: 'Temas',
+      showLess: 'Mostrar menos',
+      showMore: 'Mostrar más',
+      filterAll: 'Todos',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Os míos',
+      empty: 'Ningún prompt coincide',
+      emptyHint: 'Tria outro tema u limpia a busca.',
+      newPrompt: 'Nuevo prompt',
+      newPromptTitle: 'Título',
+      newPromptBody: 'Texto do prompt con [placeholders]',
+      savePrompt: 'Guardar prompt',
+      cancelPrompt: 'Cancelar',
+      bookmark: 'Marcar prompt como favorito',
+      unsavePrompt: 'Quitar marcador',
+      removePrompt: 'Eliminar prompt',
+      suggestedByCore: 'Sugerido per OpenAmer',
+      createdByYou: 'Creado per tu',
+      insertHint: 'sobre un prompt lo inserta en o compositor',
+      topics: {
+        analyze: 'Analizar',
+        ask: 'Preguntar',
+        assist: 'Asistir',
+        followUp: 'Seguimiento',
+        code: 'Codigo',
+        create: 'Crear',
+        edit: 'Editar',
+        learn: 'Aprender',
+        optimize: 'Optimizar',
+        personalize: 'Personalizar',
+        prepare: 'Preparar',
+        troubleshoot: 'Diagnosticar'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: "Compara l'analís asistiu por IA con l'analís manual pa [purpose]: fortalezas, puntos ciegos y qué metodo gana en cada caso.",
+          title: 'Comparar IA con analís manual'
+        },
+        'compare-options': {
+          body: 'Lista pros y contras de [Option A] y [Option B] pa [project] con os mesmos criterios, y dimpués recomienda uno con a razón.',
+          title: 'Sopesar as opcions A y B'
+        },
+        'compare-history': {
+          body: "Compara cómo s'han comportau [projects or approaches] mientres [time range] y saca as leccions que encara s'aplican.",
+          title: 'Comparar rendimiento pasau'
+        },
+        'summarize-differences': {
+          body: 'Resume as diferencias clau entre [tool 1] y [tool 2] pa [use case] en una tabla: capacidat, coste, esfuerzo, riesgo.',
+          title: 'Resumir diferencias entre ferramientas'
+        },
+        'root-cause': {
+          body: "Analiza [symptom] y separa a causa radiz de l'efecto secundario. Pa cada hipotesi, nombra a preba que la falsaría.",
+          title: 'Separar causa de sintoma'
+        },
+        'measure-claim': {
+          body: "A mía afirmación ye [claim]. Define a mesura exacta que la probaría u la refutaría, dimpués executa-la y informa d'o numero.",
+          title: 'Convertir una afirmación en una mesura'
+        },
+        'clarify-scope': {
+          body: "Antes d'implementar [task], pregúnta-me as cinco preguntas que más cambiarían o disenyo con as suyas respuestas.",
+          title: 'Aclarir antes de construir'
+        },
+        'challenge-assumptions': {
+          body: 'Lista todas as suposicions que este plan fa sobre [area]. Marca quais son verificadas y cuales son suposicions.',
+          title: 'Exposa as suposicions ocultas'
+        },
+        'whats-missing': {
+          body: "Qué falta aquí para dar [goal] por complet? Nombra por separado os lacunos en evidencias, pruebas, documentación y gestión d'errores.",
+          title: 'Qué falta encara'
+        },
+        'decision-record': {
+          body: 'Escribe un breu registro de decisión para [decision]: contexto, opciones consideradas, elección, consecuencias y qué lo revertiría.',
+          title: 'Escribe un registro de decisión'
+        },
+        'second-opinion': {
+          body: 'Actúa como revisor escéptico de [plan or code]. Onde apostaría que se rompe primero, y cuál es la protección más barata contra eso?',
+          title: 'Pide una segunda opinión'
+        },
+        'plan-my-day': {
+          body: "Ordena o trabajo pendiente d'este proyecto por impacto y elige as tres cosas que debería fer hui, con a razón de cada una.",
+          title: 'Planifica o mío día'
+        },
+        'summarize-thread': {
+          body: 'Resume esta conversación: decisiones tomadas, preguntas abiertas y qué pasa a continuación. Mantén-lo en menos de 150 palabras.',
+          title: 'Resume este fil'
+        },
+        'draft-reply': {
+          body: "Redacta una resposta a [message] en o mío tono: curta, factual, sin relleno. Nombra a única cosa que encara necesito d'ellos.",
+          title: 'Redacta una resposta'
+        },
+        checklist: {
+          body: 'Converte [goal] en una lista de verificación ordenada con un paso de verificación por elemento, para que nada se pueda marcar como complet sin evidencias.',
+          title: 'Converte isto en una lista de verificación'
+        },
+        'meeting-notes': {
+          body: 'Converte estas notas en tarefas con responsable y próximo paso, y luego lista o que encara está sin decidir.',
+          title: 'Notas en acciones'
+        },
+        'resume-work': {
+          body: "Lê o estado actual d'este proyecto y dime exactamente onde paramos, qué está verificado y cuál é o próximo paso.",
+          title: 'Continua onde paramos'
+        },
+        'find-open-todos': {
+          body: 'Busca en este proyecto TODO, FIXME y rutas de código a medias, y ordénalos por riesgo si se deixan así.',
+          title: 'Troba os cabos sueltos'
+        },
+        'recap-session': {
+          body: 'Resume a última sesión sobre [topic]: qué cambió en disco, qué solo se afirmó y qué encara necesita pruebas.',
+          title: 'Resume a última sesión'
+        },
+        'catch-up-changes': {
+          body: "Amuestra-me qué cambió neste repositorio dende [date or commit] y separa os cambios de comportamiento d'os refactors y o formato.",
+          title: 'Posa-te al día con os cambios'
+        },
+        'restore-context': {
+          body: 'Torna a construyir o mío contexto pa [task] dende o repositorio y as notas: qué fa, cómo se preba y dónde gosa fallar.',
+          title: 'Restaura o mío contexto'
+        },
+        'code-review': {
+          body: "Revisa o cambio actual por regresions, casos limite perdius y prebas faltants. Informa d'os resultatos por gravedat, con o fichero y a linia.",
+          title: 'Revisión de codigo'
+        },
+        'implementation-plan': {
+          body: "Escribe un plan d'implementación curto antis de tocar o codigo: fichers, orden d'os cambios, risgos y cómo se verifica cada paso.",
+          title: "Plan d'implementación"
+        },
+        'explain-this': {
+          body: "Explica cómo funciona esto y indica-me os fichers clau: punto d'entrada, fluxo de datos y a parti no evident.",
+          title: 'Explica este codigo'
+        },
+        'write-tests': {
+          body: "Escribe as prebas que le faltan a este cambio, incluindo una que falla antis d'a corrección. Executa-las y amuestra a salida.",
+          title: 'Escribe as prebas faltants'
+        },
+        'find-bug': {
+          body: 'Troba por qué ocurre [symptom]. Formula una hipotesi a la vegada, confirma-la u descarta-la con una mesura y solo alavez cambia o codigo.',
+          title: 'Troba o fallo'
+        },
+        'tighten-diff': {
+          body: 'Reduce este cambio a o diff más chicot que soluciona o problema. Lista qué deixarías fuera y por qué.',
+          title: 'Mantién o diff chicot'
+        },
+        'scaffold-feature': {
+          body: "Cria l'esqueleto de [feature] de cabo a rabo: modelo de datos, punto d'entrada, prebas y documentación. Nombra cada fichero que creyes.",
+          title: "Cria l'esqueleto d'una funcionalidat"
+        },
+        'write-readme': {
+          body: 'Escribe un README pa este prochecto: qué fa, cómo executar-lo, cómo verificar que funciona y as limitacions conoixidas.',
+          title: 'Escribe o README'
+        },
+        'api-endpoint': {
+          body: "Anyade un endpoint pa [resource]: ruta, validación, casos d'error y una preba por caso. Sigue os patrons existents.",
+          title: 'Anyade un endpoint'
+        },
+        'ui-component': {
+          body: 'Construye [component] con as primitivas existents: estaus pa cargando, vuedo, error y pleno, más acceso por teclau.',
+          title: "Construye un component d'UI"
+        },
+        'sample-data': {
+          body: 'Genera datos de muestra reals pa [entity]: 20 ringleras que amuestren os casos limite que a UI ha de sobrevivir.',
+          title: 'Genera datos de muestra'
+        },
+        'rename-across': {
+          body: "Cambia el nombre [old name] a [new name] en tot ye'l que se fa servir, inclús os tests, a documentación y a configuración. Amuestra a lista antes d'editar.",
+          title: 'Cambia o nombre en tot o codigo'
+        },
+        'extract-function': {
+          body: 'Extrae [block] a una función con nombre y un test. Mantén o comportamiento igual y explica por qué o nombre ye correcto.',
+          title: 'Extrae una función'
+        },
+        'migrate-api': {
+          body: 'Migra [call site] a [new API]. Lista cada diferencia de comportamiento y cubri cada una con un test.',
+          title: 'Migra a la nueva API'
+        },
+        'update-deps': {
+          body: "Actualiza [dependency] a la versión compatible más moderna, executa as comprobacions y informa d'o que se rompé con o diff que lo corrigió.",
+          title: 'Actualiza as dependencias'
+        },
+        'format-pass': {
+          body: 'Executa o formatador sobre [path] como un commit separado pa que o próximo cambio real sia llegible. Demuestra que o diff solo ye de formato.',
+          title: 'Pasada solo de formato'
+        },
+        'tour-codebase': {
+          body: "Dame una visita de lectura d'este codigo: os cinco archivos que lo esplican más, en o orden correcto, con una frase cada uno.",
+          title: 'Visita o codigo'
+        },
+        'teach-concept': {
+          body: "Enséñame [concept] a partir d'o que ya sé de [related thing], con un exemplo resolto y una trampa.",
+          title: 'Enséñame o concepto'
+        },
+        'trace-dataflow': {
+          body: 'Rastrea [value] dende onde entra no sistema dica onde se guarda y se renderiza. Nombra cada salto per archivo y función.',
+          title: 'Rastrea o flujo de datos'
+        },
+        'quiz-me': {
+          body: 'Pregúntame sobre [topic] con cinco preguntas que van puchando más, y luego esplica as que falle.',
+          title: 'Pregúntame'
+        },
+        'reading-list': {
+          body: 'Dame una lista corta de lectura sobre [topic]: primero as fontes primarias, pa cada una o que contesta y o que no contesta.',
+          title: 'Prepara una lista de lectura'
+        },
+        'profile-hotpath': {
+          body: 'Perfila [path or function] y nombra os tres maiores costos con números. No cambies nada dica que se repita a medición.',
+          title: 'Perfila o camino caliente'
+        },
+        'reduce-tokens': {
+          body: 'Reduce a metade o coste de tokens de [prompt or request] sin perder as partes que cambian a resposta. Amuestra o antes y o después.',
+          title: 'Reduce o coste de tokens'
+        },
+        'cache-plan': {
+          body: 'Deseña a caché pa [call]: clau, invalidación, riesgo de obsolescencia y o test que demuestra que no se puede dar una lectura obsoleta.',
+          title: 'Anyadir una caché'
+        },
+        'query-tuning': {
+          body: 'Fes que [query] vaiga más rapido y amuestra o plan antes y dimpués. Si o plan no cambia, diz-lo y para.',
+          title: 'Achusta la consulta'
+        },
+        'bundle-size': {
+          body: 'Explica qué fació creixer [bundle] en [size] y elimina-lo sin cambiar o comportamiento. Demuestra a diferencia de grandaria.',
+          title: 'Reduce o paquete'
+        },
+        'set-tone': {
+          body: 'Dende agora responde en [tone, e.g. blunt and short]. Mantién o codigo y os commits en anglés.',
+          title: 'Define o tono'
+        },
+        'set-format': {
+          body: 'Responde primero con o resultau, dimpués como muito tres líneas de refirme. Sin preambulo, sin resumen a la fin.',
+          title: "Define o formato d'a respuesta"
+        },
+        'define-boundaries': {
+          body: 'Recuerda estas reglas pa este prochecto: siempre [do this], nunca [do that]. Aplica-las sin preguntar atra vegada.',
+          title: 'Define qué fer y qué no fer'
+        },
+        'remember-context': {
+          body: 'Guarda esto como contexto durable: [fact]. Usa-lo en sesions futuras sin preguntar.',
+          title: 'Recuerda este contexto'
+        },
+        'explain-my-style': {
+          body: 'Leye os míos zaguers mensaches y describe o mío estilo de treballo en cinco puntos, dimpués dime qué deberías cambiar pa adaptar-te a él.',
+          title: 'Leye o mío estilo'
+        },
+        'release-checklist': {
+          body: "Escribe a lista de comprobación de publicación pa [version]: qué se verifica, qué se publica, qué s'anuncia y o disparador de reversión.",
+          title: 'Lista de comprobación de publicación'
+        },
+        'migration-plan': {
+          body: "Escribe o plan de migración pa [change]: orden d'os pasos, qué se executa dos vegadas de forma segura y cómo verificar cada etapa.",
+          title: 'Plan de migración'
+        },
+        'test-plan': {
+          body: 'Escribe o plan de prebas pa [feature]: os casos que importan, una preba pa cada uno y cuál escribirías primero.',
+          title: 'Plan de prebas'
+        },
+        'risk-register': {
+          body: 'Lista os riesgos de [plan] con probabilidat, impacto y a sinyal temprana más barata pa cada uno.',
+          title: 'Rechistro de riesgos'
+        },
+        'rollback-plan': {
+          body: 'Escribe o plan de reversión pa [change]: pasos exactos pa tornar enta zaga, qué datos cal conservar y cómo demostrar que a reversión funcionó.',
+          title: 'Plan de reversión'
+        },
+        'debug-repro': {
+          body: 'Construe la reproducción más chicota de [bug] y amuestra que falla. No repares dica que la reproducción sía fiable.',
+          title: 'Construe una reproducción'
+        },
+        'read-stacktrace': {
+          body: 'Leye esta traza de pila, nombra lo primer cuadro que ye nuestro y di en qué estau yera lo codigo en ixe punto.',
+          title: 'Leye la traza de pila'
+        },
+        'flaky-test': {
+          body: "Esbrina por qué [test] ye inestable: ¿ye por tiempos, por estau compartiu u por l'entorno? Informa d'a evidencia y dimpués correche la causa.",
+          title: 'Amansa un test inestable'
+        },
+        'env-diff': {
+          body: "Compara l'entorno a on [thing] funciona con l'entorno a on falla: versions, rutas, variables d'entorno, permisos.",
+          title: 'Compara entornos'
+        },
+        'recover-state': {
+          body: 'Este estau ye trencau: [symptom]. Determina qué ye encara intacto, fes-ne una copia de seguridat y dimpués repara con un paso verificable a la vegada.',
+          title: 'Recupera un estau trencau'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Achents',

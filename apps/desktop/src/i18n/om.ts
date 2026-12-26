@@ -1837,7 +1837,297 @@ Bakka bu'aa hin galchuu yoo ${mode} deebii tti jira.`,
     previewLabel: label => `Dursee ilaali ${label}`,
     couldNotPreview: label => `Dhiheessi ${label} hin argamne`,
     removeAttachment: label => `Haquu ${label}`,
-    url: 'URL…'
+    url: 'URL…',
+    promptLab: {
+      title: 'Laboora prompt',
+      description: 'Barbaadi, mata-dureen ilaali, ykn promptota kee kuusi.',
+      searchPlaceholder: 'Promptota barbaadi',
+      saved: 'Promptota kuufaman',
+      savedEmpty: 'Promptota kuufaman amma hin jiran',
+      topicsTitle: 'Mata-dureewwan',
+      showLess: 'Xiqqaa agarsiisi',
+      showMore: "Baay'ee agarsiisi",
+      filterAll: 'Hunda',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Koo',
+      empty: 'Prompt tokko illee hin walsimu',
+      emptyHint: 'Mata-duree biraa filadhu ykn barbaacha qulqulleessi.',
+      newPrompt: 'Prompt haaraa',
+      newPromptTitle: 'Mata-duree',
+      newPromptBody: "Barruu prompt [bakka bu'oota] waliin",
+      savePrompt: 'Prompt kuusi',
+      cancelPrompt: 'Dhiisi',
+      bookmark: 'Prompt mallattoo godhi',
+      unsavePrompt: 'Mallattoo haqi',
+      removePrompt: 'Prompt haqi',
+      suggestedByCore: 'OpenAmer kan dhiyeesse',
+      createdByYou: 'Ati kan uumte',
+      insertHint: 'prompt irratti gochuun isa kompoozerii keessa galcha',
+      topics: {
+        analyze: 'Xiinxali',
+        ask: 'Weeessi',
+        assist: 'Gargaarsi',
+        followUp: 'Dabarsa',
+        code: 'Koodii',
+        create: 'Uumama',
+        edit: 'Gulaalu',
+        learn: 'Baroota',
+        optimize: 'Optimizeeffama',
+        personalize: 'Personalizeeffama',
+        prepare: "Qophaa'a",
+        troubleshoot: 'Rakkoota furuu'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Qoruu AI gargaarsaa qabsaa ilaalamaa qoruu namaa [purpose] walqixxee: humna, dhibee hin argamne, hangi toojja qabsi argama qabu qofa.',
+          title: 'Qoruu AI qoruu namaa walqixxee'
+        },
+        'compare-options': {
+          body: 'Faayidaa qofa rakkoo [Option A] fi [Option B] [project] k criteriaa ilaalamaa qabuuf qabu, booda kanaan gorfidhu sababahaan.',
+          title: 'Karoora A fi B mweighii'
+        },
+        'compare-history': {
+          body: "Qoruu [projects or approaches] [time range] keessatti hojjetamuu isaanii qabu, barsiisii ammaa qofa qabu socho'aa bu'u.",
+          title: 'Qoruu hojjetama duraa'
+        },
+        'summarize-differences': {
+          body: "Qabiyyee [tool 1] fi [tool 2] [use case] keessatti kalaa qabuun faayidaa, qaqa'aa, caccabaa, riski qabuun tarreeffadhu.",
+          title: 'Tarreeffadhu kalaa qabiyyee'
+        },
+        'root-cause': {
+          body: "[symptom] qabu, sababii asaa dhalaa qabiyyee dheeraa irraa bu'u. Tilmaama kulliif qabiyyee sabaa ta'u isaa qabuuf qabu.",
+          title: "Sababii qabiyyee dhalaa irraa bu'u"
+        },
+        'measure-claim': {
+          body: "Qabiyyee koo [claim] dha. Safara qabiyyee itti ammaa ta'u sababaa isaa qabuu yoo ta'e, isaa qabu, booda lakkaawus.",
+          title: 'Qabiyyee safaraa geessadhu'
+        },
+        'clarify-scope': {
+          body: 'Yoo [task] hojjetu, gaafilee shan deebii isaanii qaqqabaa hojjaa jijjiiru qabuuf na gaafadhu.',
+          title: 'Ijaarsa dura ibsaa qabu'
+        },
+        'challenge-assumptions': {
+          body: "Waajjira kana [area] irratti qabiyyee isaa kamiyyuu tarreessi. Qabiyyee safsanii dhaqqamee dhaan qabiyyee raawataa ta'e markaaduu.",
+          title: 'Qabiyyee qaqqabe dhaabbatan qaawwinee baasi'
+        },
+        'whats-missing': {
+          body: "Hega [goal] xumuramee barbaachisee maaltu dhi'aa? Ragaa, qabiyyee, barreeffamaa, qabeenya koodu qaqqabeerratti gowwoomsuu addaaddaa tarreessi.",
+          title: "Maaltu dhi'aa"
+        },
+        'decision-record': {
+          body: "Barreeffama deegalamaa [decision] irratti ka'i: naannoo, filannoo ilaalu, filannoo, cawaaqibaa, maaltuu deegalama kana bakka bu'u.",
+          title: "Barreeffama deegalamaa ka'i"
+        },
+        'second-opinion': {
+          body: "Waa'ee [plan or code] sotti dhuguu baasi. Maal meeshaa kana tuutaa? Hanga maaltuu lafee?",
+          title: 'Yaadannoo lamaa qaawwinee barbaadhi'
+        },
+        'plan-my-day': {
+          body: "Shaakala kana keessa qabiyyee biraa ta'e dhimma isaa jijjiiri. Guyyaa kana hojii gargaa ta'e sadii filadhu, sababa isaa waliin.",
+          title: 'Guyyaa koo qabeessi'
+        },
+        'summarize-thread': {
+          body: 'Wajjira kana sochetti: deegalamaa, gaarri, maaltuu itti fufu. Jechuun 150 gadiitti qabsi.',
+          title: 'Wajjira kana sochetti'
+        },
+        'draft-reply': {
+          body: "Deebii [message] afaan koo qabeessi: gabaabaa, dhugaa, qaqqabe hin qabu. Isaa irraa maaltu dhi'aa ta'e tokko baasi.",
+          title: 'Deebii qabeessi'
+        },
+        checklist: {
+          body: "[goal] liisteeffama tureetti dhaabbataa sal'ii ta'e, kanaatti qabiyyee kamiyyuu ragaa dhuguu malee xumuramee hin dhaqqinuf.",
+          title: "Kana liisteeffama sal'ii ta'eetti dhaabbataa"
+        },
+        'meeting-notes': {
+          body: "Barreeffama kana kireessa kireessummaa ta'e, itti fufi waliin, erga deegaa maaltu qabiyyee ta'anii dhaqqamee dhaan tarreessi.",
+          title: "Barreeffama kireessa ta'eetti dhaabbataa"
+        },
+        'resume-work': {
+          body: 'Shaakala kana haala ammaa qaawwee, nagaa dhugaa natti baasi: maaltuu dhaabne, maaltuu safsanii dhaqqame, itti fufi tokko.',
+          title: 'Nagaa dhugaa itti fufi'
+        },
+        'find-open-todos': {
+          body: "Shaakala kana keessatti TODO, FIXME, koodi walqixa ta'e barbaadi, erga kaffaltii ta'e dhimma isaa tarreessi.",
+          title: 'Nagaa dhugaa barbaadi'
+        },
+        'recap-session': {
+          body: 'Nagaa dhugaa [topic] irratti sochoo: maaltuu diskketti jijjiirame, maaltuu qofa dhugaa, maaltuu ragaa dhaqqatu.',
+          title: 'Nagaa dhugaa sochoo'
+        },
+        'catch-up-changes': {
+          body: "Koonoo kana keessatti maaltuu [date or commit] irraa jijjiirame natti baasi, jijjiirama dhugaa koodi ijaa'aa ta'eewwan koodi qopheeffamaa irraa addaaddaa baasi.",
+          title: 'Waan jijjiirame beeksifadhu'
+        },
+        'restore-context': {
+          body: 'Konttekstii koo [task] irratti repoo fi qabiyyee irratti irraa dhangalaa: maay qabatu, akkuma qabiyyee testaa, eega meeshaanni itti fudhatu.',
+          title: "Konttekstii koo irraa deebi'i"
+        },
+        'code-review': {
+          body: 'Jijjiirraa ammaa miidhuun, edge case dhiifameef, testi hin jirreef qabaa. Raawwattoota cimaanin gowwoomsaani, faayilii fi tarree irratti.',
+          title: 'Koodii qabaa'
+        },
+        'implementation-plan': {
+          body: 'Qabiyyee koodii tuutaa dura barreeffadhu: faayilii, jijjiirraa tarreeffama, riski, eega tarreeffamaan tokkoon ni verifiyaa.',
+          title: 'Qabiyyee haaromsa'
+        },
+        'explain-this': {
+          body: 'Waan kanaatti ibsame naannoo faayiliiwwan muudamaa koo qabeessi: eegumsa, data flow, qabiyyee itti fudhatu.',
+          title: 'Koodii kana ibsame'
+        },
+        'write-tests': {
+          body: "Testi jijjiirraa kanaa irraa hafe barreeffadhu, isa tokko toojjiin dura faa'ee jiraa. Isaan eesfalii output isaa ni muuni.",
+          title: 'Testi hafe barreeffadhu'
+        },
+        'find-bug': {
+          body: "Sababii [symptom] ta'e barbaadhu. Eega yeroo tokkoon yaadannoo qabaa, meeshaan isa qabaa yoo ta'e ni qabaa yoo dhugne ta'e ni dhangalaa, kana booda koodii jijjiiri.",
+          title: 'Bugga barbaadhu'
+        },
+        'tighten-diff': {
+          body: "Jijjiirraa kanaa raawwataa xumuramaa ta'eetti fudhalii. Maay dhiifuu qabaa tarreeffadhu.",
+          title: 'Diff xumuramaa qabaa'
+        },
+        'scaffold-feature': {
+          body: "[feature] guutuu dhaqa'i: data model, eegumsa, testi, dokumenti. Faayilii walqixa taa hundaa maqaa.",
+          title: "Feature dhaqa'i"
+        },
+        'write-readme': {
+          body: 'README projecktii kanaa barreeffadhu: maay qabatu, akkuma eegalu, akkuma verifiyaa, eega limiti beekama.',
+          title: 'README barreeffadhu'
+        },
+        'api-endpoint': {
+          body: "Endpoint [resource] qabaa: route, validayishnii, error case, test tokko case tokkoon. Qabiyyee jiraa irratti hiri'i.",
+          title: 'Endpoint qabaa'
+        },
+        'ui-component': {
+          body: "[component] primitiivii jiraa irratti ijaa'i: state loading, empty, error, full, eega keyboard access.",
+          title: "UI component ijaa'i"
+        },
+        'sample-data': {
+          body: 'Data sample haqiiqaa [entity] qabaa: 20 tarree edge case UI itti fudhatu mulqisu.',
+          title: 'Data sample uumii'
+        },
+        'rename-across': {
+          body: 'Maqaa [old name] gara [new name] jijjiiri hunda keessatti, testota, docs fi config dabalatee. Liistii dura agarsiisi.',
+          title: 'Jijjiiruu guutuu codebase keessatti'
+        },
+        'extract-function': {
+          body: "Kutaa [block] fankshinii maqaa qabu keessatti baasii, testii waliin. Hojii wal fakkaataa tiksuu fi maaliif maqaan sirrii akka ta'e ibsi.",
+          title: 'Fankshinii baasii'
+        },
+        'migrate-api': {
+          body: 'Call site [call site] gara [new API] jijjiiri. Hojii hunda garaagarummaa tarreessi fi testii tokko tokko qopheessi.',
+          title: 'Jijjiiruu gara API haaraa'
+        },
+        'update-deps': {
+          body: "Dependency [dependency] gara version haaraa sirrii ta'eetti haaromsi, qorannoo gaggeessi, fi maal akka badii ta'e diffiin sirreessuu gabaasi.",
+          title: 'Haaromsi dependencies'
+        },
+        'format-pass': {
+          body: "Formatter [path] irratti hojiirra oolchu commit addaa ta'ee, jijjiirama dhugaa itti aanu dubbifamuuf. Diff qofa formatting akka ta'e mirkaneessi.",
+          title: 'Formatter qofa'
+        },
+        'tour-codebase': {
+          body: 'Qajeelfama dubbisuu codebase kana: faayila shan kan ibsu hedduu, sirna sirrii keessatti, jecha tokko tokko.',
+          title: 'Codebase daawwadhu'
+        },
+        'teach-concept': {
+          body: 'Barreessi [concept] jalqaba waan beekuu kootii [related thing] irraa, fakkeenya hojjatame tokko fi dogoggora tokko.',
+          title: 'Barreessi concept'
+        },
+        'trace-dataflow': {
+          body: 'Trace [value] kaayyoo gara systemitti seenu hanga kuusamu fi agarsiisamu. File fi fankshinii hundaa maqaa kenni.',
+          title: 'Trace data flow'
+        },
+        'quiz-me': {
+          body: "Quiz [topic] gaaffii shan, dhiphuu, booda kan dogongorri ta'e ibsi.",
+          title: 'Quiz'
+        },
+        'reading-list': {
+          body: 'Qabiyyee dubbisuu gabaabaa [topic]: madda jalqabaa, isa kam isa deebii fi isa kam hin deebisu ibsi.',
+          title: 'Qabiyyee dubbisuu qopheessi'
+        },
+        'profile-hotpath': {
+          body: "Profile [path or function] fi baasii sadii ol ta'an lakkoofsaan maqaa kenni. Jijjiirama hin godhin hanga madaallii irra deebi'utti.",
+          title: 'Profile hot path'
+        },
+        'reduce-tokens': {
+          body: "Token cost [prompt or request] hir'isi 50% hin dogongorin. Durii fi booda agarsiisi.",
+          title: "Token cost hir'isi"
+        },
+        'cache-plan': {
+          body: "Cache [call] qopheessi: key, invalidation, risk staleness fi testii kan dubbii dhabu hin danda'amne agarsiisu.",
+          title: 'Kuusaa dabaluu'
+        },
+        'query-tuning': {
+          body: "[query] daangeessuuf yoo taasisu, qa'aa isaa duraa fi boodaas ibsi. Hanga qa'aan hin jiraane yoo taasisu, kana ibsi dhaafii.",
+          title: "Qa'aa tuneessu"
+        },
+        'bundle-size': {
+          body: "Waa [bundle] [size] dhaqaqaa ta'e sababuu ibsuu, gowwoomsuu yoo uumamaa jijjiiru. Garaajjira isa qa'aa ragaa dhaqqabsiisi.",
+          title: 'Buundlee gowwoomsuu'
+        },
+        'set-tone': {
+          body: "Hundaa kanatti dee booda, [tone, e.g. blunt and short] qa'aa kennuu. Koodii fi commitii Inglishihaa fufi.",
+          title: 'Dheeraa qabuu'
+        },
+        'set-format': {
+          body: 'Dejjata dursee kennuu, boodaas hanga sadii line gargaa. Gidduu hin jiru, xumuramaa boodaas hin jiru.',
+          title: 'Forma dejjata qabuu'
+        },
+        'define-boundaries': {
+          body: "Qaawwii kana kireessaaf yaadannaa: yeroo hundaa [do this], yeroo hundaa [do that] hin qabsiisu. Hanga irra deebi'ee hin qabsiisu.",
+          title: 'Qabsiuu fi qabsiuu dhiiftu qabuu'
+        },
+        'remember-context': {
+          body: "Kana qa'aa itti fufaa ta'ee kuusaa qabuu: [fact]. Kana yoo kireessaaf itti fufuuf yoo fudhatetti, gaafachuu malee fayyadamaa.",
+          title: "Qa'aa kana yaadannaa"
+        },
+        'explain-my-style': {
+          body: "Erkeegee koo dubbifadhu, hojii stayilii koo shan qa'ee ibsuu, boodaas ma jijjiiru akka koo itti fufuuf ibsuu.",
+          title: 'Stayilii koo dubbifadhu'
+        },
+        'release-checklist': {
+          body: "Checklist releezaa [version] qabuu: maan qaqqabe, maan ni baa'a, maan beeffama, trigger rollbaakii.",
+          title: 'Checklist releezaa'
+        },
+        'migration-plan': {
+          body: "Qa'aa migraashoonaa [change] qabuu: tarree qabxii, maan lama safe ta'e, qa'ee kaa kaa qaqqabsuu.",
+          title: "Qa'aa migraashoonaa"
+        },
+        'test-plan': {
+          body: "Qa'aa testii [feature] qabuu: caseen raa'ee qaqqabu, test tokkoon tokkoon, hanga testii dursee qabsiiftu.",
+          title: "Qa'aa testii"
+        },
+        'risk-register': {
+          body: "Riskii [plan] ga'uun, sochii, cinaa'i, calaqqii daangaa qaqqabaa tokkoon tokkoon.",
+          title: 'Galmee riskii'
+        },
+        'rollback-plan': {
+          body: "Qa'aa rollbaakii [change] qabuu: qabxii duwwaa duwwaa duubatti, daata maan ture, akka rollbaakii hojjetu ragaa dhaqqabsuu.",
+          title: "Qa'aa rollbaakii"
+        },
+        'debug-repro': {
+          body: "Cuphaa xiqqaadha [bug] calaqqisiisu ijaarii akkamitti akka kufu agarsiisi. Repro amanamaa ta'uu dura sirreessi.",
+          title: 'Calaqqisiisummaa ijaari'
+        },
+        'read-stacktrace': {
+          body: 'Stack trace kana dubbisi, frame nuuf dhimma qabu jalqabaa waami, akkasumas haala koodichi itti ture ibsi.',
+          title: 'Stack trace dubbisi'
+        },
+        'flaky-test': {
+          body: 'Maaliif [test] kun shakkiin guute: yeroodhaa, haala wal-giraa ykn naannoo koodiiti? Ragaa ibsi, sana booda sababa isaa sirreessi.',
+          title: 'Test shakkiin guute sirreessi'
+        },
+        'env-diff': {
+          body: 'Naannoo [thing] itti hojjetu fi kan itti kufu wal bira qabi: version-oota, karaalee, env vars, fi hayyama.',
+          title: 'Naannoo wal bira qabi'
+        },
+        'recover-state': {
+          body: "Haalli kun cabee jira: [symptom]. Maaltu amma dura sirrii ta'ee jira kan jedhu addaan baasi, backup godhadhu, sana booda tarkaanfii tokko tokkoon sirreessi.",
+          title: 'Haala cabee recover godhi'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Agentoota',

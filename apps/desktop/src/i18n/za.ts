@@ -1831,6 +1831,297 @@ export const za = defineLocale({
         description: 'Baek daim gouhcingz bouh rai lienz wenjjian yiujyao.',
         text: 'Mbouh baek neix gouhcingz bouh rai gouz wenjjian yiujyao.'
       }
+    },
+    promptLab: {
+      title: 'Prompt yenzfang',
+      description: 'Sou, yiu leix, boq cangj yown prompt.',
+      searchPlaceholder: 'Souj prompt',
+      saved: 'Cangj de prompt',
+      savedEmpty: 'Cingj cangj de prompt',
+      topicsTitle: 'Leix',
+      showLess: 'Ndeu mbouj yil',
+      showMore: 'Ndeu yil doz',
+      filterAll: 'Dox',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Gueq yown',
+      empty: 'Mbouj youq prompt',
+      emptyHint: 'Cingj yil leix, boq soq sou.',
+      newPrompt: 'Moq prompt',
+      newPromptTitle: 'Biaoj',
+      newPromptBody: 'Prompt cwenj [placeholders]',
+      savePrompt: 'Cangj prompt',
+      cancelPrompt: 'Cingjdiuq',
+      bookmark: 'Biaoj prompt',
+      unsavePrompt: 'Cingq biaoj',
+      removePrompt: 'Cingq prompt',
+      suggestedByCore: 'OpenAmer genj',
+      createdByYou: 'Ndei cangj',
+      insertHint: 'Daj yil prompt, cangj dauq baenz',
+      topics: {
+        analyze: 'Fenx',
+        ask: 'Genz',
+        assist: 'Zonz',
+        followUp: 'Genz-da',
+        code: 'Daiqmeh',
+        create: 'Genz-caiz',
+        edit: 'Gau-caiz',
+        learn: 'Hau-caiz',
+        optimize: 'Gau-caiz-da',
+        personalize: 'Genz-caiz-da',
+        prepare: 'Genz-caiz-da',
+        troubleshoot: 'Gau-caiz-da'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Genzing AI-assisted analysis gvng manual analysis vaiz [purpose]: strengths, blind spots, gvng hanz method win vaiz hanz case.',
+          title: 'Genzing AI gvng manual analysis'
+        },
+        'compare-options': {
+          body: 'List pros gvng cons vaiz [Option A] gvng [Option B] vaiz [project] gvng hanz criteria, gvng recommend hanz gvng hanz reason.',
+          title: 'Genzing options A gvng B'
+        },
+        'compare-history': {
+          body: 'Genzing hanz [projects or approaches] performed vaiz [time range] gvng extract hanz lessons tiaz still apply.',
+          title: 'Genzing past performance'
+        },
+        'summarize-differences': {
+          body: 'Summarize hanz key differences vaiz [tool 1] gvng [tool 2] vaiz [use case] vaiz hanz table: capability, cost, effort, risk.',
+          title: 'Gyoebgangj gij mbouj doengz gonghgei'
+        },
+        'root-cause': {
+          body: 'Analyze [symptom] gvng separate root cause gvng side effect. Vaiz hanz hypothesis name hanz check tiaz would falsify it.',
+          title: 'Separate cause gvng symptom'
+        },
+        'measure-claim': {
+          body: 'My claim is [claim]. Define hanz exact measurement tiaz would prove or disprove it, gvng run it gvng report hanz number.',
+          title: 'Bienq aen vah gangj baenz aen caz'
+        },
+        'clarify-scope': {
+          body: 'Before you implement [task], ask me hanz five questions tiaz answers would most change hanz design.',
+          title: 'Gangj mingz gonq caux'
+        },
+        'challenge-assumptions': {
+          body: 'List every assumption hanz plan makes vaiz [area]. Mark hanz ones tiaz are verified gvng hanz ones tiaz are guesses.',
+          title: 'Loh gij vah nyiemh ndoj'
+        },
+        'whats-missing': {
+          body: 'What is missing here to call [goal] done? Name gaps vaiz evidence, tests, docs gvng error handling separately.',
+          title: 'Gijmaz lij siuj'
+        },
+        'decision-record': {
+          body: 'Write a short decision record vaiz [decision]: context, options considered, choice, consequences, gvng what would reverse it.',
+          title: 'Sij aen geiqloeg gietdingh'
+        },
+        'second-opinion': {
+          body: 'Act as a skeptical reviewer vaiz [plan or code]. Where would you bet it breaks first, gvng what is hanz cheapest guard against that?',
+          title: 'Aeu aen yigen daihngeih'
+        },
+        'plan-my-day': {
+          body: 'Sort hanz open work vaiz hanz project by impact gvng pick hanz three things I should do today, gvng hanz reason vaiz each.',
+          title: 'Gaez gvun gvun'
+        },
+        'summarize-thread': {
+          body: 'Gvun gvun gvun: gvun gvun, gvun gvun, gvun gvun. Gvun gvun 150 gvun.',
+          title: 'Gvun gvun gvun'
+        },
+        'draft-reply': {
+          body: 'Gvun gvun [message] gvun: gvun, gvun, gvun. Gvun gvun gvun.',
+          title: 'Gvun gvun'
+        },
+        checklist: {
+          body: 'Gvun [goal] gvun gvun gvun, gvun gvun gvun.',
+          title: 'Gvun gvun gvun'
+        },
+        'meeting-notes': {
+          body: 'Gvun gvun gvun gvun gvun, gvun gvun gvun.',
+          title: 'Gvun gvun gvun'
+        },
+        'resume-work': {
+          body: 'Gvun gvun gvun gvun gvun, gvun gvun, gvun gvun.',
+          title: 'Gvun gvun gvun'
+        },
+        'find-open-todos': {
+          body: 'Gvun gvun TODO, FIXME gvun, gvun gvun.',
+          title: 'Gvun gvun gvun'
+        },
+        'recap-session': {
+          body: 'Gvun gvun [topic]: gvun gvun, gvun gvun, gvun gvun.',
+          title: 'Gvun gvun gvun'
+        },
+        'catch-up-changes': {
+          body: 'Gvun gvun gvun [date or commit] gvun gvun gvun.',
+          title: 'Genzing gaez'
+        },
+        'restore-context': {
+          body: 'Gaez [task] gaez gaez repo gaez notes: gaez gaez, gaez gaez, gaez gaez.',
+          title: 'Huan gaez'
+        },
+        'code-review': {
+          body: 'Genzing gaez gaez, gaez gaez gaez gaez. Gaez gaez, gaez gaez gaez.',
+          title: 'Genzing code'
+        },
+        'implementation-plan': {
+          body: 'Gaez gaez gaez: gaez, gaez, gaez, gaez.',
+          title: 'Gaez gaez'
+        },
+        'explain-this': {
+          body: 'Gaez gaez gaez gaez: gaez, gaez, gaez.',
+          title: 'Gaez code'
+        },
+        'write-tests': {
+          body: 'Gaez gaez gaez, gaez gaez. Gaez gaez gaez.',
+          title: 'Gaez gaez'
+        },
+        'find-bug': {
+          body: 'Gaez gaez [symptom]. Gaez gaez, gaez gaez, gaez gaez.',
+          title: 'Gaez bug'
+        },
+        'tighten-diff': {
+          body: 'Gaez gaez gaez gaez. Gaez gaez gaez.',
+          title: 'Gaez diff gaez'
+        },
+        'scaffold-feature': {
+          body: 'Gaez [feature] gaez: gaez, gaez, gaez gaez. Gaez gaez.',
+          title: 'Gaez feature'
+        },
+        'write-readme': {
+          body: 'Gaez README gaez: gaez, gaez, gaez, gaez.',
+          title: 'Gaez README'
+        },
+        'api-endpoint': {
+          body: 'Gaez endpoint [resource]: gaez, gaez, gaez gaez gaez. Gaez gaez.',
+          title: 'Gaez endpoint'
+        },
+        'ui-component': {
+          body: 'Gaez [component] gaez: gaez, gaez, gaez gaez, gaez gaez.',
+          title: 'Gaez UI component'
+        },
+        'sample-data': {
+          body: 'Gaez gaez [entity]: 20 gaez gaez gaez.',
+          title: 'Gaez gaez'
+        },
+        'rename-across': {
+          body: 'Cungj [old name] henz [new name] yiengz cawx gwn, cungj gwn ceiq mung, yiengz gwn sil, yiengz gwn gwnfeiz. Ciuq gwnz lienz henz gwnz saw.',
+          title: 'Cungj yiengz gwn code'
+        },
+        'extract-function': {
+          body: 'Ciuq [block] baeuj baenz mingz haeujfun, cungj gwn ceiq mung. Ciuq gwnz yiengh, cungj gwnz saw baenz mingz cawx gwn.',
+          title: 'Ciuq baenz haeujfun'
+        },
+        'migrate-api': {
+          body: 'Ciuq [call site] baeuj [new API]. Ciuq gwnz lienz yiengz yiengh gwnz, cungj gwn ceiq mung yiengz yiengh.',
+          title: 'Ciuq baeuj API'
+        },
+        'update-deps': {
+          body: 'Cungj [dependency] baeuj baenz yenz nanz cin, ciuq gwnz ceiq mung, cungj gwnz saw cawx gwnz baenz, cungj gwnz saw gwnfeiz baeuj gwnz.',
+          title: 'Cungj gwn yiengz'
+        },
+        'format-pass': {
+          body: 'Ciuq gwnz bienzliengh [path] cungj gwnz yiengh commit, cungj gwnz yiengh gwnz cawx gwn. Ciuq gwnz saw gwnfeiz cungj gwnz.',
+          title: 'Ciuq gwnz bienzliengh yiengh'
+        },
+        'tour-codebase': {
+          body: 'Cungj kwng yiengz gwn code daeuj: haj ngeiq yiengz sij cawx gwnz yiengh, cungj gwnz lienz, yiengz yiengh yenz.',
+          title: 'Daij gwn code'
+        },
+        'teach-concept': {
+          body: 'Ciuq kwng [concept] cungj gwnz gwn kwng gwn [related thing], cungj gwnz yiengh yiengh cawx gwnz, cungj gwnz yiengh yiengh.',
+          title: 'Ciuq kwng gwn'
+        },
+        'trace-dataflow': {
+          body: 'Ciuq [value] cungj gwnz dingh baeuj gwnz, ciuq gwnz baeuj cangz gwnz cungj gwnz saw. Ciuq gwnz lienz yiengz yiengh baenz yiengz.',
+          title: 'Ciuq gwnz liu'
+        },
+        'quiz-me': {
+          body: 'Ciuq kwng [topic] cungj gwnz haj ngeiq cawx gwnz cungj gwnz cungj gwnz, ciuq gwnz saw kwng gwnz mbouj.',
+          title: 'Ciuq kwng'
+        },
+        'reading-list': {
+          body: 'Cungj kwng yiengz gwn [topic] lienz: yiengz yiengh gwnz yiengh, yiengz yiengh cawx gwnz cungj gwnz saw, cungj gwnz saw cawx gwnz mbouj.',
+          title: 'Ciuq gwnz lienz'
+        },
+        'profile-hotpath': {
+          body: 'Ciuq gwnz [path or function] cungj gwnz saw haj ngeiq cawx gwnz yiengh, cungj gwnz lienz yiengz yiengh. Ciuq gwnz mbouj gwnz baeuj gwnz, ciuq gwnz saw gwnz yiengh.',
+          title: 'Ciuq gwnz cawx gwnz'
+        },
+        'reduce-tokens': {
+          body: 'Ciuq [prompt or request] gwnz token cawx gwnz cungj gwnz cungj gwnz, ciuq gwnz mbouj cawx gwnz cungj gwnz gwnz gwnz baeuj gwnz. Ciuq gwnz saw gwnz cawx gwnz cungj gwnz.',
+          title: 'Ciuq gwnz token cawx gwnz'
+        },
+        'cache-plan': {
+          body: 'Ciuq gwnz [call] gwnz cache: gwnz yiengh, gwnz cangj, gwnz gwnz cawx gwnz, cungj gwnz ceiq mung cawx gwnz gwnz mbouj gwnz.',
+          title: 'Genzang cache'
+        },
+        'query-tuning': {
+          body: 'Genzang [query] gvax, gvax plan gvax gvax. Gvax plan mbeiz, gvax gvax gvax.',
+          title: 'Tuning query'
+        },
+        'bundle-size': {
+          body: 'Gvax [bundle] gvax [size] gvax gvax, gvax gvax. Gvax size gvax.',
+          title: 'Gvax bundle'
+        },
+        'set-tone': {
+          body: 'Gvax [tone, e.g. blunt and short]. Code gvax commits gvax English.',
+          title: 'Set tone'
+        },
+        'set-format': {
+          body: 'Gvax result gvax, gvax three lines. Gvax preamble, gvax summary.',
+          title: 'Set answer format'
+        },
+        'define-boundaries': {
+          body: 'Gvax rules: always [do this], never [do that]. Gvax gvax.',
+          title: 'Gvun gvun gvun'
+        },
+        'remember-context': {
+          body: 'Store context: [fact]. Gvax gvax.',
+          title: 'Remember context'
+        },
+        'explain-my-style': {
+          body: 'Gvax messages, gvax working style five points, gvax change.',
+          title: 'Read style'
+        },
+        'release-checklist': {
+          body: 'Gvax release checklist [version]: verified, ships, announced, rollback trigger.',
+          title: 'Gvun gvun gvun'
+        },
+        'migration-plan': {
+          body: 'Gvax migration plan [change]: steps, safe runs, verify stage.',
+          title: 'Gvun gvun gvun'
+        },
+        'test-plan': {
+          body: 'Gvax test plan [feature]: cases, one test, first write.',
+          title: 'Gvun gvun gvun'
+        },
+        'risk-register': {
+          body: 'Gvax risks [plan]: likelihood, impact, early signal.',
+          title: 'Gvun gvun gvun'
+        },
+        'rollback-plan': {
+          body: 'Gvax rollback plan [change]: steps back, data preserved, prove rollback.',
+          title: 'Gvun gvun gvun'
+        },
+        'debug-repro': {
+          body: 'Bauj [bug] yiengh ndei fangz, sawj ndei baenz cuengh. Yungh fangz baenz ndei ndei cingj vih yungh ndei ndei.',
+          title: 'Bauj yiengh fangz'
+        },
+        'read-stacktrace': {
+          body: 'Cungj ndei stack trace, cwnz ndei yiengh dik lienz gwnz ngoz, cingj cungj gwnz baenz yiengh ndei baenz.',
+          title: 'Cungj stack trace'
+        },
+        'flaky-test': {
+          body: 'Cingj [test] baenz cuengh yiengh: hae ndei yiengh, gwnz yiengh, hox hae? Cungj yiengh yienz, cingj yungh yiengh baenz ndei ndei.',
+          title: 'Yungh [test] baenz ndei ndei'
+        },
+        'env-diff': {
+          body: 'Cingj gwnz yiengh',
+          title: 'Yungh gwnz baenz cuengh ndei ndei'
+        },
+        'recover-state': {
+          body: 'Gwnz ndei baenz cuengh: [symptom]. Cingj gwnz yiengh cungj ndei, yungh yiengh yiengh, cingj yungh yiengh dik lienz baenz yienz ndei baenz yiengh.',
+          title:
+            'Cingj gwnz yiengh [thing] ndei baenz ndei ndei, gwnz yiengh ndei baenz cuengh: yungh yiengh, rox, gwnz yiengh, yienz yiengh.'
+        }
+      }
     }
   },
   modelPicker: {

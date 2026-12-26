@@ -230,7 +230,7 @@ export const sd = defineLocale({
       referenceImageTooLarge: 'حواله تصوير ڪجهه وڏي آهي. 16 MB کان smaller هڪ استعمال ڪريو.',
       referenceImageInvalid: 'ايو حواله تصوير نه ڪري سگهيو. PNG، JPG، WebP يا GIF آزمايو.',
       adopt: 'ختيار ڪريو',
-      startOver: '从头 شروع ڪريو',
+      startOver: 'ٻيهر شروع ڪريو',
       title: 'هڪ پيٽ جنريٽ ڪريو',
       placeholder: 'هڪ پيٽ جو وضاحت ڪريو جنريٽ ڪرڻ لاءِ…',
       promptHint: 'وضاحت لکيو، پهرين انٽر دبايو تاڪي چار نظرين مسودو تیار ڪريو.',
@@ -240,8 +240,8 @@ export const sd = defineLocale({
       retry: 'دوباره ڪوشش ڪريو',
       hatch: 'بچو ڪريو',
       spawning: 'شروعات ٿي رهي آهي…',
-      hatching: 'توهان جو پيٽ بچو رهي आहे…',
-      hatchingSub: 'اهو جي زندگی ڏئي رهي आहे…',
+      hatching: 'توهان جو پالتو آني مان ڦٽي رهيو آهي…',
+      hatchingSub: 'ان کي زندگيءَ ۾ آڻي رهيا آهيون…',
       hatched: 'اهو بچو ٿو!',
       hatchRow: (_state, done, total) => `فريم ${done} جو خاکو ${total} جو...`,
       hatchComposing: 'انھن کي جوڙي رهيون آهي...',
@@ -369,7 +369,7 @@ export const sd = defineLocale({
     pinSession: 'سيشن پن ڪريو',
     unpinSession: 'سيشن اَن پن ڪريو',
     exportSession: 'سيشن برآمد ڪريو',
-    deleteSession: 'سيthon 删除 ڪريو',
+    deleteSession: 'سيشن ڊاهيو',
     noSessions: 'اڃا تائين ڪو سيشن نٿو آهي.',
     gatewayRunning: 'ميسينج گيٽوي هل چل رهيو آهي',
     gatewayStopped: 'ميسينج گيٽوي بند آهي',
@@ -410,9 +410,9 @@ export const sd = defineLocale({
     pets: {
       title: 'پيٽس',
       placeholder: 'پيٽس ڳول…',
-      loading: 'پيٽڊيڪس گيلري لوڊ ڪيو ويو आहे…',
+      loading: 'petdex گيلري لوڊ ٿي رهي آهي…',
       error: 'پيٽڊيڪس گيلري تي نه پوهچي سگهی.',
-      staleBackend: 'OpenAmer کي ريستارٽ ڪريو تاڪي پيٽس استعمال ڪري سگهو — باڪ اينڊ يي فيچر کان پهرين आहे.',
+      staleBackend: 'پالتو استعمال ڪرڻ لاءِ OpenAmer ٻيهر شروع ڪريو — بئڪ اينڊ هن فيچر کان اڳ جو آهي.',
       empty: 'ڪو مطابق پيٽس نه.',
       turnOff: 'بند ڪريو',
       turnOn: 'چالو ڪريو',
@@ -695,9 +695,9 @@ export const sd = defineLocale({
     },
     deliveryLabels: {
       local: 'هي ڊيسڪ ٽاپ',
-      telegram: 'ٽيليگرام',
-      discord: 'ڊسڪورڊ',
-      slack: 'سليڪ',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'ايميل'
     },
     scheduleLabels: {
@@ -1116,7 +1116,297 @@ export const sd = defineLocale({
     removeAttachment: label => `هٽايو ${label}`,
     url: 'URL…',
     promptSnippets: 'پروپٽ ٽڪڙا…',
-    snippetsTitle: 'پروپٽ ٽڪڙا'
+    snippetsTitle: 'پروپٽ ٽڪڙا',
+    promptLab: {
+      title: 'پرامپٽ ليب',
+      description: 'ڳوليو، موضوع جي حساب سان ڏسو، يا پنهنجا پرامپٽ محفوظ ڪريو.',
+      searchPlaceholder: 'پرامپٽ ڳوليو',
+      saved: 'محفوظ ٿيل پرامپٽ',
+      savedEmpty: 'اڃا ڪو محفوظ ٿيل پرامپٽ ناهي',
+      topicsTitle: 'موضوع',
+      showLess: 'گهٽ ڏيکاريو',
+      showMore: 'وڌيڪ ڏيکاريو',
+      filterAll: 'سڀ',
+      filterCore: 'OpenAmer',
+      filterOwn: 'منهنجا',
+      empty: 'ڪو به پرامپٽ نه مليو',
+      emptyHint: 'ٻيو موضوع چونڊيو يا ڳولا صاف ڪريو.',
+      newPrompt: 'نئون پرامپٽ',
+      newPromptTitle: 'عنوان',
+      newPromptBody: 'پرامپٽ متن [پليسهولڊرن] سان',
+      savePrompt: 'پرامپٽ محفوظ ڪريو',
+      cancelPrompt: 'منسوخ ڪريو',
+      bookmark: 'پرامپٽ بُڪ مارڪ ڪريو',
+      unsavePrompt: 'بُڪ مارڪ هٽايو',
+      removePrompt: 'پرامپٽ حذف ڪريو',
+      suggestedByCore: 'OpenAmer پاران تجويز ڪيل',
+      createdByYou: 'توهان جو ٺاهيل',
+      insertHint: 'پرامپٽ تي ڪلڪ ڪرڻ سان اهو ڪمپوزر ۾ داخل ٿئي ٿو',
+      topics: {
+        analyze: 'تجزيو ڪريو',
+        ask: 'پوڪڻ',
+        assist: 'مدد ڪرڻ',
+        followUp: 'پيچھو',
+        code: 'ڪوڊ',
+        create: 'ٺاهڻ',
+        edit: 'ترميم ڪرڻ',
+        learn: 'سيکڻ',
+        optimize: 'بہتر ڪرڻ',
+        personalize: 'ناخوان ٺاهڻ',
+        prepare: 'تيار ڪرڻ',
+        troubleshoot: 'خاميان جو حل ڪرڻ'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: '[purpose] لاءِ AI جي مدد سان ٿيل تجزيع کي دستي تجزيع سان موازنه ڪريو: طاقت، ناڍا ڏيک، ۽ ڪهڙو طريقه ڪهڙي صورت ۾ بهتر آهي.',
+          title: 'AI کي دستي تجزيع سان موازنه ڪريو'
+        },
+        'compare-options': {
+          body: '[Option A] ۽ [Option B] جي فائدن ۽ نقصان [project] لاءِ ساڳيو معيارن تي ڏيکو، پوءِ سبب سان هڪ ڪي سفارش ڪريو.',
+          title: 'A ۽ B جا اختيار موازنه ڪريو'
+        },
+        'compare-history': {
+          body: '[projects or approaches] جي [time range] ۾ ڪارنائش جو موازنه ڪريو ۽ اڃا لاڳو سبق نڪريو.',
+          title: 'پوئتي ڪارنائش جو موازنه ڪريو'
+        },
+        'summarize-differences': {
+          body: '[use case] لاءِ [tool 1] ۽ [tool 2] جي اهم فرقن کي جدول ۾ خلاصه ڪريو: صلاحيت، ڪيم، محنت، خطره.',
+          title: 'ٽولن جي فرقن کي خلاصه ڪريو'
+        },
+        'root-cause': {
+          body: '[symptom] جو تجزيع ڪريو ۽ بنيادي سبب کي ضمني اثر کان الڳ ڪريو. هر فرض لاءِ اهو جانچ نامو جيڪا ان کي غلط ثابت ڪري.',
+          title: 'سبب کي علامت کان الڳ ڪريو'
+        },
+        'measure-claim': {
+          body: 'ميرا دعوا [claim] آهي. اها درست پيماڻ ٺاهو جيڪا ان کي ثابت يا ناقط ڪري، پوءِ هلايو ۽ انگ ڏيو.',
+          title: 'دعوا کي پيماڻ ۾ بدلڻ'
+        },
+        'clarify-scope': {
+          body: '[task] لاڳو ڪرڻ کان اڳ، مجه کان پنج سوال پوڙيو جنهن جوابن سان ڊيزائن سب کان وڌيڪ بدلڻو.',
+          title: 'ٺاهڻ کان اڳ واضح ڪريو'
+        },
+        'challenge-assumptions': {
+          body: 'هن پلان جي [area] بابت ٻئي سڀ اهمين لڳو. نشان لڳو ڪير ڪير تصديق شده آهن ۽ ڪير اندازا.',
+          title: 'لڪيل اهمين ظاهر ڪريو'
+        },
+        'whats-missing': {
+          body: '[goal] کي مکمل سمجهڻ لاءِ هتي ڇا کم آهي؟ ثبوتن، ٽيڊسٽ، دستاويزن ۽ ايرر هندلنگ جي کمزورين کي الگ الگ نام ڏيو.',
+          title: 'ڇا اڃا تائين کم آهي'
+        },
+        'decision-record': {
+          body: '[decision] لاءِ مختصر فيصلو رڪارڊ لکو: پس منظر، غور ڪيل خيارات، چونڊ، نتيجنہ ۽ ڇا ان کي الٽ ڪرڻ جو سبب ٿيندو.',
+          title: 'فيصلو رڪارڊ لکو'
+        },
+        'second-opinion': {
+          body: '[plan or code] جو شڪي ٻيڙهه ڪريو. ڪٿي ڪٿي توهان کي ڊڪو ٿيندو پهريان ٽڪرڻدو، ۽ ان جي خلاف سست ترين تحفظ ڇا آهي؟',
+          title: 'ٻئي رائي حاصل ڪريو'
+        },
+        'plan-my-day': {
+          body: 'هن پروجيڪٽ جو کليل ڪم اثر مطابق ترتيب ڏيو ۽ ٽي ڳالهو ڄاڻو ڪجهه آهن جيڪو ههين ڪرڻو آهي، هر اڃا جي وجہ سان.',
+          title: 'ماهن جو دن جو پلان'
+        },
+        'summarize-thread': {
+          body: 'هي گفتگو خلاصه ڪريو: ٿيل فيصل، کليل سوال، ۽ اڳتي ڇا ٿيندو. 150 لفظن کان گهٽ رکو.',
+          title: 'هي ٽريڊ خلاصه ڪريو'
+        },
+        'draft-reply': {
+          body: '[message] جو جواب هجوي لهجه ۾ ڊرافٽ ڪريو: مختصر، حقائق تي ٻڌل، بلا فالتو. ان کان اڃا تائين جنهن چيز جي ضرورت آهي نام ڏيو.',
+          title: 'جواب ڊرافٽ ڪريو'
+        },
+        checklist: {
+          body: '[goal] کي ترتيب وار چيڪ لسٽ ۾ بدلو، هر شيء لاءِ تصديق جو قدم سان، جيئن ته ثبوت کان سواءِ ڪجهه به مکمل نه ٿو سڪا.',
+          title: 'هين کي چيڪ لسٽ ۾ بدلو'
+        },
+        'meeting-notes': {
+          body: 'هي نوٽس اڪشن شيٽس ۾ بدلو، ذمويوار ۽ اڳتي قدم سان، پوءِ ڇا اڃا فيصله نه ٿيو اُهو لسٽ ڪريو.',
+          title: 'نوٽس کان اڪشنز'
+        },
+        'resume-work': {
+          body: 'هن پروجيڪٽ جي موجوده حالت پڙهو ۽ درست بتايو ته اسباق ڪٿي ڊڪا، ڇا تصديق شده آهي، ۽ اڳتي اڳلا قدم ڇا آهي.',
+          title: 'اڇتي کان جتي ڊڪا اسباق ڪريو'
+        },
+        'find-open-todos': {
+          body: 'هن پروجيڪٽ ۾ TODO، FIXME ۽ اڌا ختم ٿيل ڪوڊ پths لاءِ ڳوليو، پوءِ انهن کي خطري جي ترتيب ڏيو جيڪي ڇا ڇا پاڻ کي ڇڏي ڊھو.',
+          title: 'کليل پايان ڳوليو'
+        },
+        'recap-session': {
+          body: '[topic] تي گذريل سيشن جو خلاصه ڪريو: ڊسڪ تي ڇا بدلوايو، ڇا صرف دعوا ٿيو، ۽ ڇا اڃا ثبوت گهر ٿيو.',
+          title: 'گذريل سيشن جو خلاصه'
+        },
+        'catch-up-changes': {
+          body: 'مجھي ڏيو هن ريپو ۾ [date or commit] کان پوءِ ڇا بدلوايو، ۽ رڙن جو بدلجو ۽ ٻيهر ترتيب ۽ فارمٽنگ کي الگ ڪريو.',
+          title: 'تبديلين سان اپڊيٽ ٿيو'
+        },
+        'restore-context': {
+          body: 'ريپو ۽ نوٽس مان [task] لاءِ منهنجو ڪنٽيڪسٽ ٻيهر ٺاهيو: اهو ڇا ڪري ٿو، ڪيئن ٽيسٽ ٿئي ٿو، ۽ عام طور ڪٿي ٽٽي ٿو.',
+          title: 'منهنجو ڪنٽيڪسٽ بحال ڪريو'
+        },
+        'code-review': {
+          body: 'موجوده تبديليءَ جو ريگريشن، وسريل ايج ڪيسن ۽ گم ٿيل ٽيسٽن لاءِ جائزو وٺو. نتيجا شدت جي حساب سان، فائل ۽ لائين سان رپورٽ ڪريو.',
+          title: 'ڪوڊ جو جائزو'
+        },
+        'implementation-plan': {
+          body: 'ڪوڊ ڇهڻ کان اڳ مختصر لاڳو ڪرڻ جو منصوبو لکو: فائلون، تبديلين جو ترتيب، خطرا، ۽ هر قدم ڪيئن تصديق ٿيندو.',
+          title: 'لاڳو ڪرڻ جو منصوبو'
+        },
+        'explain-this': {
+          body: 'سمجهائو ته هي ڪيئن ڪم ڪري ٿو ۽ مکيه فائلن ڏانهن اشارو ڪريو: داخلا نقطو، ڊيٽا جو وهڪرو، ۽ غير واضح حصو.',
+          title: 'هي ڪوڊ سمجهائو'
+        },
+        'write-tests': {
+          body: 'هن تبديليءَ ۾ گم ٿيل ٽيسٽ لکو، جن ۾ هڪ اهڙو به هجي جيڪو فڪس کان اڳ فيل ٿئي. اهي هلايو ۽ آئوٽ پٽ ڏيکاريو.',
+          title: 'گم ٿيل ٽيسٽ لکو'
+        },
+        'find-bug': {
+          body: '[symptom] ڇو ٿئي ٿو ڳوليو. هڪ وقت ۾ هڪ مفروضو ٺاهيو، ماپ سان ثابت ڪريو يا رد ڪريو، ۽ ان کان پوءِ ئي ڪوڊ بدلايو.',
+          title: 'بگ ڳوليو'
+        },
+        'tighten-diff': {
+          body: 'هن تبديلي کي گهٽ ۾ گهٽ ڊف تائين گهٽايو جيڪو مسئلو حل ڪري. لکو ته ڇا ڇڏيندؤ ۽ ڇو.',
+          title: 'ڊف ننڍو رکو'
+        },
+        'scaffold-feature': {
+          body: '[feature] جو مڪمل ڍانچو ٺاهيو: ڊيٽا ماڊل، داخلا نقطو، ٽيسٽ ۽ دستاويز. هر فائل جو نالو لکو جيڪا ٺاهيو.',
+          title: 'فيچر جو ڍانچو ٺاهيو'
+        },
+        'write-readme': {
+          body: 'هن پروجيڪٽ لاءِ README لکو: اهو ڇا ڪري ٿو، ڪيئن هلائبو، ڪيئن تصديق ڪبو ته ڪم ڪري ٿو، ۽ ڄاڻايل حدون.',
+          title: 'README لکو'
+        },
+        'api-endpoint': {
+          body: '[resource] لاءِ اينڊپوائنٽ شامل ڪريو: رستو، تصديق، غلطيءَ جا ڪيس ۽ هر ڪيس لاءِ هڪ ٽيسٽ. موجوده نمونن جي پيروي ڪريو.',
+          title: 'اينڊپوائنٽ شامل ڪريو'
+        },
+        'ui-component': {
+          body: 'موجوده پرائمٽوز سان [component] ٺاهيو: لوڊنگ، خالي، غلطي ۽ مڪمل حالتون، ۽ گڏوگڏ ڪيبورڊ رسائي.',
+          title: 'UI ڪمپوننٽ ٺاهيو'
+        },
+        'sample-data': {
+          body: '[entity] لاءِ حقيقي جهڙو نمونو ڊيٽا ٺاهيو: 20 قطارون جيڪي اهي ايج ڪيس ظاهر ڪن جيڪي UI کي برداشت ڪرڻا آهن.',
+          title: 'نمونو ڊيٽا ٺاهيو'
+        },
+        'rename-across': {
+          body: '[old name] [new name] جيڪرائي ۾ ڪينار ۾ ڪينار، ڪيئنڪ، ڪونڊ، ۽ ڪونڊ ۾ ڪيئنڪ.',
+          title: 'ڪنڊ ڪنڊ ۾ ڪيئنڪ'
+        },
+        'extract-function': {
+          body: 'ڪڪ [block] ۾ ڪنڊ ۾ [name] ۾ ڪڪ ڪڪ ڪيئنڪ. ڪيئنڪ ڪيئنڪ ۾ ڪيئنڪ ۾ ڪيئنڪ.',
+          title: 'ڪڪ ڪڪ'
+        },
+        'migrate-api': {
+          body: '[call site] کي [new API] ڀاڻيو. هر رڳن جو فرق ڪريو ۽ هر اڱي کي ٽيسٽ سان ڍپيو.',
+          title: 'نئين API ڀاڻيو'
+        },
+        'update-deps': {
+          body: 'Update [dependency] ۾ newest compatible version ۾، checks چڪ، ۽ diff ۾ ڪيئنڪ ڪيئنڪ ڪيئنڪ.',
+          title: 'Dependencies اپڊيٽ ڪريو'
+        },
+        'format-pass': {
+          body: 'Run the formatter on [path] ۾ separate commit ۾، next real change readable ۾. Diff formatting-only ڪيئنڪ.',
+          title: 'صرف فارميٽر جي پاس'
+        },
+        'tour-codebase': {
+          body: 'هن codebase جو پڙهڻ جو ٽور ڏيو: پنج فائلز جيڪي گهڻو explain ڪن، درست ترتيب ۾، هر اڱي لاءِ هڪ جمله.',
+          title: 'Codebase جو ٽور'
+        },
+        'teach-concept': {
+          body: 'مجھ کي [concept] سيکڻيو، [related thing] بابت جيڪو مجھ کي اڳيٺ ڄاڻو آهي اُهي کان شروع ڪريو، هڪ worked example ۽ هڪ trap سان.',
+          title: 'مجھ کي concept سيکڻيو'
+        },
+        'trace-dataflow': {
+          body: '[value] کي system ۾ داخل ٿيندڙ جاي کان ذخيره ۽ rendering تائين trace ڪريو. هر hop کي file ۽ function جي نام سان ڄاڻيو.',
+          title: 'Data flow کي trace ڪريو'
+        },
+        'quiz-me': {
+          body: '[topic] تي مجھ کي پنج سوال ڪريو جيڪي وڌيڪ ڀوٿي، پوءِ جيڪي miss ڪيم اُنهن جي وضاحت ڪريو.',
+          title: 'مجھ کي quiz ڪريو'
+        },
+        'reading-list': {
+          body: '[topic] بابت مختصر پڙهڻ جي فهرست ڏيو: پهلا primary sources، هر اڱي لاءِ اهو ڇا جواب ڏي ۽ اهو ڇا نه ڏي.',
+          title: 'پڙهڻ جي فهرست تيار ڪريو'
+        },
+        'profile-hotpath': {
+          body: '[path or function] کي profile ڪريو ۽ ٽوپ ٽي costs کي انگن سان نام ڏيو. Measurement کي repeat ٿيڻ تائين ڪجهه به نه بدلڻو.',
+          title: 'Hot path کي profile ڪريو'
+        },
+        'reduce-tokens': {
+          body: '[prompt or request] جو token cost اڀو ڪريو، جواب بدلڻ واري حصن کي lose ڪرڻ کان بغير. پوءِ ۽ پاٺ ڏيکارو.',
+          title: 'Token cost گھٽايو'
+        },
+        'cache-plan': {
+          body: '[call] لاءِ cache ڊيزاين ڪريو: key، invalidation، staleness جو خطرو ۽ اهو ٽيسٽ جيڪو ثابت ڪري ٿي ته stale read نٿو ٿي سگهي.',
+          title: 'ڪيشي شامل ڪريو'
+        },
+        'query-tuning': {
+          body: '[query] کي تيز ڪريو ۽ پلان کي پهريون ۽ بعد ۾ ڏيکارو. جيڪڏهن پلان نه بدلجي، اهو چو ۽ رُکو.',
+          title: 'استعلام کي ٽيون ڪريو'
+        },
+        'bundle-size': {
+          body: 'وضاحت ڪريو ته [bundle] کي [size] ڪيئن وڌايو ۽ ڪم جو روڪ ڪرائ�دي هٽايو. سائز جو فرق ثابت ڪريو.',
+          title: 'بندل کي ننڍا ڪريو'
+        },
+        'set-tone': {
+          body: 'هن کان اڳتي [tone, e.g. blunt and short] ۾ جواب ڏيو. ڪوڊ ۽ ڪمٽ انگريز ۾ رکو.',
+          title: 'لہج مقرر ڪريو'
+        },
+        'set-format': {
+          body: 'پهلا نتيجو ڏيو، پوءِ وڌيڪ ٽي لائنون. نه پواميٽر، نه آخر ۾ خلاصو.',
+          title: 'جواب جو فارميٽ مقرر ڪريو'
+        },
+        'define-boundaries': {
+          body: 'هن پروجيڪٽ لاءِ اهي اصول ياد رکو: هميشه [do this]، ڪڏهن [do that] نه. پڻيو پوچڪڻ بغير لاڳو ڪريو.',
+          title: 'ڪرڻ ۽ نه ڪرڻ جو تعريف ڪريو'
+        },
+        'remember-context': {
+          body: 'هي پائتيل سياق طور پر محفوظ ڪريو: [fact]. ايندڙ سيشن ۾ پوچڪڻ بغير استعمال ڪريو.',
+          title: 'هي سياق ياد رکو'
+        },
+        'explain-my-style': {
+          body: 'ميري آخري پيغام پڙهو ۽ پنج نقطن ۾ ميري ڪم جو انداز بيان ڪريو، پوءِ چو ته ان سان مطابقت لاءِ ڇا بدلڻا گهرجن.',
+          title: 'ميرا انداز پڙهو'
+        },
+        'release-checklist': {
+          body: '[version] لاءِ رليز چيڪ لسٽ لکو: ڇا تصديق ٿيو، ڇا روانو ٿيندو، ڇا اعلان ٿيندو، ۽ رول بيڪ ڪڏهن ٽريگر ٿيندو.',
+          title: 'ريليز چيڪ لسٽ'
+        },
+        'migration-plan': {
+          body: '[change] لاءِ مائيگريشن پلان لکو: قدمن جو ترتيب، ڇا ٻه ڀيرا محفوظ چلتو، ۽ هر مرحلو ڪيئن تصديق ڪرڻ.',
+          title: 'مائيگريشن پلان'
+        },
+        'test-plan': {
+          body: '[feature] لاءِ ٽيڊ پلان لکو: اهم ڪيس، هر اڪ لاءِ ٽي ٽيڊ، ۽ پهلا ڪون سا ٽيڊ لکيو.',
+          title: 'ٽيڊ پلان'
+        },
+        'risk-register': {
+          body: '[plan] جا خطا ڪاٽي، اميد، اثر ۽ هر اڪ لاءِ سستا ابتدائي اشاره سان ڏيو.',
+          title: 'خطا رجسٽر'
+        },
+        'rollback-plan': {
+          body: '[change] لاءِ رول بيڪ پلان لکو: واپس ڏيڻ جا درست قدم، ڪهڙو ڊيٽا محفوظ رکو، ۽ رول بيڪ ڪامياب ٿيو ڪيئن ثابت ڪرڻ.',
+          title: 'رول بيڪ پلان'
+        },
+        'debug-repro': {
+          body: '[bug] جو ٿورو ٽپو ٺاڻيو ۽ اهو ناڪام ٿيڪري ڏيکو. ٽپو مضبوط ٿيڪر پوءِ ڪو به اصلاح نه ڪريو.',
+          title: 'ٽپو ٺاڻيو'
+        },
+        'read-stacktrace': {
+          body: 'هي اسٽيڪ ٽري سي پڙهو، پهريلو فريم جو نام ٻڏيو جي اسان سان تعلق ٿو، ۽ چوڪي هن پوائٽ تي ڪوڊ ڪهڙي حالت ۾ هو اهو ٻڏيو.',
+          title: 'اسٽيڪ ٽري سي پڙهو'
+        },
+        'flaky-test': {
+          body: '[test] ڇو ڪجهه ڪري ٻيڪري ٿو: اهو ٽائمنگ آهي، مشترڪه حالت آهي يا ماحول؟ ثبوت گزاريو، پوءِ سبب اصلاح ڪريو.',
+          title: 'بے قاعدو ٽيڊٽ کي ڪنٽرول ڪريو'
+        },
+        'env-diff': {
+          body: '[thing] جتي ڪم ڪري ٿي اُنهن ماحول جو موازنه ڪريو جتي اهو ناڪام ٿي ٿي: ورژن، رستا، ماحول متغير، اجازتيون.',
+          title: 'ماحولن جو موازنه ڪريو'
+        },
+        'recover-state': {
+          body: 'هي حالت ٽٽو آهي: [symptom]. ڄاڻيو ڇا اڃا تائين سالم آهي، ان کي بیک اپ ڪريو، پوءِ هڪ ئي قابل تصديق اسٽيپ جي هڪ ڪري اصلاح ڪريو.',
+          title: 'ٽٽي حالت کي بحال ڪريو'
+        }
+      }
+    }
   },
   statusStack: {
     stop: 'روڪو',
@@ -1242,7 +1532,7 @@ export const sd = defineLocale({
       manual: 'دستي',
       manualDescription: 'منظوري وٺندڙ اڳ/action ask?',
       smart: 'سمارٽ',
-      smartDescription: 'اڳالن جو خودकार طور تي جائزو ٿيڪر ضرورت کيڀي پوڇيو',
+      smartDescription: 'عملن جو خودڪار جائزو وٺو ۽ ضرورت پوڻ تي پڇو',
       off: 'بند',
       offDescription: 'منظوري جي پوڇ کان بي کلائي هلائو',
       ariaLabel: mode => `منظوري موڊ: ${mode}`
@@ -1515,7 +1805,7 @@ export const sd = defineLocale({
       preparingAudio: 'آڃيو تيار ڪري رهيا آهن...',
       stopReading: 'پڙهنا بند ڪريو',
       readAloud: 'آواز ۾ پڙهو',
-      editMessage: 'پيغام 编辑 ڪريو',
+      editMessage: 'پيغام ۾ ترميم ڪريو',
       expandMessage: 'پيغام وڏا ڪريو',
       scrollToBottom: 'ٻورو تائ پيغام ڏانهن وڃو',
       stop: 'روڪو',
@@ -1744,7 +2034,7 @@ export const sd = defineLocale({
     sessionUnavailable: 'سيشن دستياب نه آهي',
     createSessionFailed: 'نئو سيشن نه ٺاهي سگهي',
     promptFailed: 'پرامپٽ ناکام راهيو',
-    providerCredentialRequired: 'پهٻواهو message ڏيڻ قبل پرو바이ڊر ڪريڊينشل شامل ڪريو.',
+    providerCredentialRequired: 'پنهنجو پهريون پيغام موڪلڻ کان اڳ فراهم ڪندڙ جو ڪريڊينشل شامل ڪريو.',
     emptySlashCommand: 'خالي سلیش ڪمانڊ',
     desktopCommands: 'ڊيسڪٽاپ ڪمانڊ',
     yoloArmed: 'هن چيٽ لاء YOLO تيار آهي',
@@ -2120,7 +2410,7 @@ export const sd = defineLocale({
     searchPlaceholder: {
       about: 'OpenAmer ڊيسڪٽاپ جو بارے ۾',
       config: 'سيٽنگز ڳوليو...',
-      gateway: 'جيٽوي ڪनेकشن...',
+      gateway: 'گيٽ وي ڪنيڪشن...',
       keys: 'API ڪيڊ ڳوليو...',
       mcp: 'MCP سرور ڳوليو...',
       sessions: 'آرڪائيو سیشنز ڳوليو...'
@@ -2158,7 +2448,7 @@ export const sd = defineLocale({
       embedsDesc:
         'ريچ پريويو ٿرڊ پارٽي سائٽن کان لوڊ ٿيندا آهن (YouTube, X, …). آسک پليس هولڊر ڏکائي آهي جاب تک توهان هڪ هڪ کي اجازت نه ڏيندا; اولويز آتونوماتڪلي لوڊ ڪري آهي; آف سادو لنڪ رکو آهي.',
       embedsAsk: 'پوڇو',
-      embedsAlways: 'هرदम',
+      embedsAlways: 'هميشه',
       embedsOff: 'بند',
       embedsReset: (count: number) => `ريسيٽ ${count} اجازت ${count === 1 ? 'service' : 'services'}`,
       product: 'پروڊڪٽ',
@@ -2188,8 +2478,8 @@ export const sd = defineLocale({
         off: 'بند',
         scaleTitle: 'سائيز',
         scaleDesc: 'اُڌندو ماسڪٽ رائيز ڪريو. هڪلڙي فوري لاگو ٿيندو آهي.',
-        roamTitle: 'آوارہ फिरڻ',
-        roamDesc: 'پالتو جانور کي فارغ وقت ۾ ونڊو ۾ آوارہ फिरڻ ڏيو.',
+        roamTitle: 'گهمڻ',
+        roamDesc: 'پالتو کي بيڪار وقت ۾ پنهنجي مرضيءَ سان ونڊو ۾ گهمڻ ڏيو.',
         chooseTitle: 'پالتو جانور ڇڏو',
         chooseDesc: 'هڪ ڇڏڻ انسٽال ڪري آهي (جي ضرورت ڏسي) ۽ اس کي فعال ڪري آهي.',
         searchPlaceholder: 'پالتو جانورون کي ڳوليو…',
@@ -2448,7 +2738,7 @@ export const sd = defineLocale({
       nameRequiredMessage: 'اھو MCP سرور ڪنفیگ ڪي ڏيو.',
       objectRequired: 'سرور ڪنفیگ JSON آبجڪٽ هوو پڇو.',
       invalidJson: 'غلط MCP JSON',
-      saveFailed: 'سигٽ ناکام',
+      saveFailed: 'محفوظ ڪرڻ ناڪام ٿيو',
       removeFailed: 'ٿيڻ ناکام',
       gatewayUnavailableTitle: 'جيٽ وي ناهي',
       gatewayUnavailableMessage: 'MCP ري لوڊ ڪرڻ سي پهرين جيٽ واپس جوڙو.',
@@ -2565,7 +2855,7 @@ export const sd = defineLocale({
       moaDesc:
         'Mixture of Agents پروائائڊر تحت ماڊلز طور تي ڏيکارندڙ نامدار پري سيٽ ٺاهيو. اگريگيٽر اڳواڊ مدل آهي - اهو ٽول لوپ جو هر قدم چلاتو آهي ۽ ڊنگ جو گهڻو حصو ان جي پروائائڊر کي بيل ٿيندو آهي.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} مددي ڪم${count === 1 ? '' : 's'} (${names}) اڃا تائين ${provider} تي هلي ٿو، نه توهان جو مکيه ماڊل.`,
       otherProviders: 'ٻيا پروائائڊر',
       setDefault: 'ڊيفالٽ طور تي مقرر ڪريو',
       addPreset: 'پري سيٽ شامل ڪريو',
@@ -2720,7 +3010,8 @@ export const sd = defineLocale({
     },
     failure: {
       title: 'OpenAmer شروع نه ٿو سکو',
-      description: 'پس منظر گیٹ وي نه اٿي. نٽهن وڃا ريكवरी قدم ڏسو. هتي ڪجهه توهان جي چيٽ يا سيٽنگز مٽا نه ڪري.',
+      description:
+        'پس منظر گيٽ وي شروع نه ٿيو. هيٺ ڏنل بحاليءَ جا قدم آزمايو. هتي ڪجهه به توهان جون چيٽون يا سيٽنگون ڊاهي نه ٿو.',
       remoteTitle: 'ريموٽ گیٹ وي سائن ان درکار آهي',
       remoteDescription:
         'توهان جي ريموٽ گیٹ وي سیشن منقضي होئي آهي. واپس جوڙڻ لاءِ دوبارو سائن ان ڪريو. هتي ڪجهه توهان جي چيٽ يا سيٽنگز مٽا نه ڪري.',

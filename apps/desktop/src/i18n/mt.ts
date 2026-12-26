@@ -2053,7 +2053,297 @@ export const mt = defineLocale({
     previewLabel: label => `Ara minn qabel ${label}`,
     couldNotPreview: label => `Ma setax jintuża preview ta' ${label}`,
     removeAttachment: label => `Neħħi ${label}`,
-    url: 'URL…'
+    url: 'URL…',
+    promptLab: {
+      title: 'Lab tal-prompts',
+      description: 'Fittex, esplora skont is-suġġett, jew issalva l-prompts tiegħek.',
+      searchPlaceholder: 'Sib prompts',
+      saved: 'Prompts salvati',
+      savedEmpty: "Għad m'hemmx prompts salvati",
+      topicsTitle: 'Suġġetti',
+      showLess: 'Uri inqas',
+      showMore: 'Uri aktar',
+      filterAll: 'Kollha',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Tiegħi',
+      empty: 'L-ebda prompt ma jaqbel',
+      emptyHint: 'Agħżel suġġett ieħor jew neħħi t-tfittxija.',
+      newPrompt: 'Prompt ġdid',
+      newPromptTitle: 'Titlu',
+      newPromptBody: "Test tal-prompt b'[postijiet vojta]",
+      savePrompt: 'Salva l-prompt',
+      cancelPrompt: 'Ikkanċella',
+      bookmark: 'Immarka l-prompt',
+      unsavePrompt: 'Neħħi l-marka',
+      removePrompt: 'Ħassar il-prompt',
+      suggestedByCore: 'Suġġerit minn OpenAmer',
+      createdByYou: 'Maħluq minnek',
+      insertHint: 'fuq prompt jiddaħħlu fil-kompożitur',
+      topics: {
+        analyze: 'Analizza',
+        ask: 'Staqsi',
+        assist: 'Għin',
+        followUp: 'Segwitu',
+        code: 'Ikkodja',
+        create: 'Oħloq',
+        edit: 'Editja',
+        learn: 'Tgħallem',
+        optimize: 'Ottimizza',
+        personalize: 'Personalizza',
+        prepare: 'Ipprepara',
+        troubleshoot: 'Issolvi l-problemi'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: "Qabbel analiżi assistita mill-AI ma' analiżi manwali għal [purpose]: punti b'saħħithom, lakuni, u liema metodu jirbaħ għal liema każ.",
+          title: "Qabbel l-AI ma' analiżi manwali"
+        },
+        'compare-options': {
+          body: "Elenka l-vantaġġi u l-iżvantaġġi ta' [Option A] u [Option B] għal [project] skont l-istess kriterji, imbagħad irrakkomanda waħda bir-raġuni.",
+          title: 'Iżen l-għażliet A u B'
+        },
+        'compare-history': {
+          body: "Qabbel il-prestazzjoni ta' [projects or approaches] matul [time range] u oħroġ il-lezzjonijiet li għadhom japplikaw.",
+          title: 'Qabbel il-prestazzjoni passata'
+        },
+        'summarize-differences': {
+          body: "Agħmel sommarju tad-differenzi ewlenin bejn [tool 1] u [tool 2] għal [use case] f'tabella: kapaċità, spiża, sforz, riskju.",
+          title: 'Sommarju tad-differenzi tal-għodod'
+        },
+        'root-cause': {
+          body: "Analizza [symptom] u ssepara l-kawża ewlenija mill-effett sekondarju. Għal kull ipoteżi semmi l-verifika li tista' tikkonfutaha.",
+          title: 'Issepara l-kawża mis-sintomu'
+        },
+        'measure-claim': {
+          body: 'L-allegazzjoni tiegħi hija [claim]. Iddefinixxi l-kejl eżatt li jipprova jew jikkonfuta l-allegazzjoni, imbagħad wettaq il-kejl u rrapporta n-numru.',
+          title: "Biddel allegazzjoni f'kejl"
+        },
+        'clarify-scope': {
+          body: 'Qabel timplimenta [task], staqsini l-ħames mistoqsijiet li t-tweġibiet tagħhom jibdlu l-aktar id-disinn.',
+          title: 'Iċċara qabel tibni'
+        },
+        'challenge-assumptions': {
+          body: 'Elenkwa kull presuppożizzjoni li dan il-pjan jagħmel dwar [area]. Indika liema huma verifikati u liema huma ipotessi.',
+          title: 'Esponi presuppożizzjonijiet moħbija'
+        },
+        'whats-missing': {
+          body: 'X huwa niexistent hawn biex [goal] titqies lesta? Isem l-aktar fil-prova, it-testijiet, id-dokumentazzjoni u l-imħandlik tal-erruri kull waħda separatament.',
+          title: 'X huwa għalissa niexistent'
+        },
+        'decision-record': {
+          body: "Ibbaż rekord ta' deċiżjoni qasir għal [decision]: il-kuntest, l-għażeliet ikkunsidrati, il-għażla, il-konsegwenzi, u x kien jirreverti.",
+          title: "Ibbaż rekord ta' deċiżjoni"
+        },
+        'second-opinion': {
+          body: "Agħix bħala revizur skeptiku ta' [plan or code]. Fejn tenni li se jkiser l-ewwel, u x huwa l-aktar ħaġa rċa li tiprotetti minnha?",
+          title: 'Fit opinioni oħra'
+        },
+        'plan-my-day': {
+          body: "Ordna ix-xogħol miftuħ f'dan il-proġett skont l-impatt u agħżel it-tliet ħaġiet li għandek nagħmel illum, bir-raġoni għal kull waħda.",
+          title: 'Pjanifiċjoni jgħani'
+        },
+        'summarize-thread': {
+          body: 'Sommarij din il-konverżazzjoni: id-deċiżjonijiet li ttieħdu, il-mistoqijiet miftuħa, u x se jiġri wara. Żgħir taħt 150 kliem.',
+          title: 'Sommarij dan it-tem'
+        },
+        'draft-reply': {
+          body: 'Ħejja risposta għal [message] bil-mod tiegħi: qasra, fattwaċċali, bla imbutiment. Isem l-ħaġa waħda li għalissa għandek bżonn mingħandhom.',
+          title: 'Ħejja risposta'
+        },
+        checklist: {
+          body: "Agħmel [goal] lista ta' verifika ordnata b'pass ta' verifika għal kull element, biex xejn ma jingħuxxat lesta mingħajr prova.",
+          title: "Agħmel din lista ta' verifika"
+        },
+        'meeting-notes': {
+          body: "Agħmel dawn in-note azzjonijiet b'sid u pass li jmiss, u mbagħad elenkwa x huwa għalissa mhux deċiż.",
+          title: "Note f'azzjonijiet"
+        },
+        'resume-work': {
+          body: "Aqra l-istat attwali ta' dan il-proġett u għidni eżatt fejn waqafna, x huwa verifikat, u x huwa l-pass li jmiss.",
+          title: 'Kompla min fejn waqafna'
+        },
+        'find-open-todos': {
+          body: 'Fitja dan il-proġett għal TODO, FIXME u punti tal-kodi mhux mitl, u mbagħad rankihom skont ir-riskju jekk jħallu.',
+          title: 'Fitja tmiem miftuħa'
+        },
+        'recap-session': {
+          body: 'Riekuż l-aħħar sessjoni dwar [topic]: x inbidet fuq id-diska, x kien biss imħemm, u x għalissa għandhom bżonn prova.',
+          title: 'Riekuż l-aħħar sessjoni'
+        },
+        'catch-up-changes': {
+          body: "Wara li għidni x inbidet f'dan ir-repo min [date or commit], u qseparat il-bidlet fl-imħewwa min refactoring u formattjar.",
+          title: 'Kaptura bidliet'
+        },
+        'restore-context': {
+          body: "Bni l-kuntest tiegħi għal [task] mill-repo u n-noti: x'jagħmel, kif huwa ttestjat, u fejn jidher li jħassar.",
+          title: 'Ristabbilixxi l-kuntest tiegħi'
+        },
+        'code-review': {
+          body: 'Rivedi l-bidla attwali għal regresjonijiet, każijiet rari mnaqqas u tests nieqess. Irrapporta s-sejbiet skont is-severità, bil-fajl u l-linja.',
+          title: 'Rivedi l-kodiċi'
+        },
+        'implementation-plan': {
+          body: "Ikteb pjan ta' implementazzjoni qasir qabel ma titemmet il-kodiċi: fajls, ordni ta' bidliet, riski, u kif huwa vverifikat kull pass.",
+          title: "Pjan ta' implementazzjoni"
+        },
+        'explain-this': {
+          body: 'Spjega kif jaħdem dan u indikali l-fajls ewlenin: entry point, flow tad-data, u l-parti mhux ovvja.',
+          title: 'Spjega dan il-kodiċi'
+        },
+        'write-tests': {
+          body: 'Ikteb it-tests li jikunu nieqess għal din il-bidla, inkluż wieħed li jifشل qabel it-tislieħ. Eżekutahom u turi r-riżultat.',
+          title: 'Ikteb it-tests nieqess'
+        },
+        'find-bug': {
+          body: "Isib għaliex jiġri [symptom]. Forma ipoteżi waħda f'darba, prova jew ħassarha b'kejl, u għaddejja bbeżża biddel il-kodiċi.",
+          title: 'Isib il-bug'
+        },
+        'tighten-diff': {
+          body: "Ridu din il-bidla lill-aktar diff żgħira li solve l-problema. Elenka x'tħalli barra u għaliex.",
+          title: 'Żomm id-diff żgħira'
+        },
+        'scaffold-feature': {
+          body: 'Scaffold [feature] end to end: mudell tad-data, entry point, tests u dokumentazzjoni. Ismi kull fajl li toħloq.',
+          title: "Scaffold ta' feature"
+        },
+        'write-readme': {
+          body: "Ikteb README għal dan il-proġett: x'jagħmel, kif jishagħal, kif jissaħħaħ li jaħdem, u l-limiti konoxuti.",
+          title: 'Ikteb ir-README'
+        },
+        'api-endpoint': {
+          body: "Żid endpoint għal [resource]: route, validazzjoni, każijiet ta' żball u test għal kull każ. Segwi l-mudelli eżistenti.",
+          title: 'Żid endpoint'
+        },
+        'ui-component': {
+          body: "Bni [component] bil-primitivi eżistenti: stati għal loading, vojt, żball u sħiħ, flimkien b'aċċess tal-tastiera.",
+          title: 'Bni komponent UI'
+        },
+        'sample-data': {
+          body: "Ġenera data ta' kampjon realistika għal [entity]: 20 riga li jesponu l-każijiet rari li l-UI għandu jiflaħ fihom.",
+          title: "Ġenera data ta' kampjon"
+        },
+        'rename-across': {
+          body: 'Biddel isem [old name] għal [new name] kullfejn jintuża, inklużi t-testijiet, id-dokumenti u l-konfigurazzjoni. Farraġ il-lista qabel ma tbiddel.',
+          title: 'Biddel isem fil-codebase kollu'
+        },
+        'extract-function': {
+          body: "Estrai [block] f'funzjoni b'isem u test. Żomm il-biċċa identika u spjega għaliex l-isem huwa t-tajjeb.",
+          title: 'Estrai funzjoni'
+        },
+        'migrate-api': {
+          body: "Migra [call site] għal [new API]. Enumera kull differenza fil-biċċa u kopri kull waħda b'test.",
+          title: 'Migra għall-API ġdida'
+        },
+        'update-deps': {
+          body: "Aġġorna [dependency] għall-aktar verżjoni kompatibbli, exequt iċ-ċeki, u irrapporta x'inkisra flimma mad-diff li ssolveh.",
+          title: 'Aġġorna d-dipendenzi'
+        },
+        'format-pass': {
+          body: "Exequt il-formatter fuq [path] bħala commit separat sabiex it-tibdil reali li jmiss ikun sahħari. Ppruva li d-diff huwa biss ta' formatting.",
+          title: "Pass ta' formatter biss"
+        },
+        'tour-codebase': {
+          body: "Agħtini tour ta' qris ta' dan il-codebase: il-ħamsa fajls li jispjegaw l-aktar parti tiegħu, fl-ordni t-tajjba, b'sentenza waħda għal kull wieħed.",
+          title: 'Tour tal-codebase'
+        },
+        'teach-concept': {
+          body: "Għallimni [concept] billi tibda minn dak li nżommu diġà dwar [related thing], b'eżempju wieħed u trapp wieħed.",
+          title: 'Għallimni l-konċett'
+        },
+        'trace-dataflow': {
+          body: "Traccia [value] minn fejn jidħol fis-sistema sa fejn huwa maħżun u renderizzat. Ismi kull pass b'fajl u funzjoni.",
+          title: 'Traccia l-fluss tad-dejta'
+        },
+        'quiz-me': {
+          body: "Agħmilli quiz fuq [topic] b'ħamsa mistoqsijiet li jsiru aktar diffiċli, imbagħad spjega dawk li nżala'",
+          title: 'Agħmilli quiz'
+        },
+        'reading-list': {
+          body: "Agħtini lista qasira ta' qris fuq [topic]: sorsi primarji l-ewwel, u għal kull waħda x'twiġba tagħti u x'ma tgħidx.",
+          title: "Kura lista ta' qris"
+        },
+        'profile-hotpath': {
+          body: "Profila [path or function] u ismi l-tliet kostijiet l-aktar għoljin b'numri. Tibdel xejna sakemm il-kejl ikun ripetut.",
+          title: 'Profila l-hot path'
+        },
+        'reduce-tokens': {
+          body: "Naqqas il-kost tal-token ta' [prompt or request] b'nofs mingħajr ma titlaħaq il-partijiet li jbiddlu t-twieġba. Farraġ il-qabel u l-ba'd.",
+          title: 'Naqqas il-kost tat-tokens'
+        },
+        'cache-plan': {
+          body: "Iddeżinja l-cache għal [call]: siewi, invalidazzjoni, riskju ta' staleness u t-test li jippruva li qritura stale ma tistax tkun.",
+          title: 'Żid cache'
+        },
+        'query-tuning': {
+          body: 'Agħmel [query] aktar mgħaġġel u wera l-pjan qabel u wara. Jekk il-pjan ma jinbidilx, għid hekk u waqf.',
+          title: 'Agħmel tuning tal-query'
+        },
+        'bundle-size': {
+          body: "Spjeg x' żiegħ [bundle] b'[size] u neħħuha mingħajr ma tinbidil il-ħaġa. Uri l-bdifferenza fid-daqs.",
+          title: 'Imnaqqas il-bundle'
+        },
+        'set-tone': {
+          body: "Minn hawn 'il quddiem, wieġeb f'[tone, eż. qasir u qisqir]. Żomm il-kod u l-commits bl-Ingliż.",
+          title: 'Stabbil it-ton'
+        },
+        'set-format': {
+          body: "Wieġeb bil-riżultat l-ewwel, imbagħad massimu tliet linji ta' appoġġ. L-ebda preambolu, l-ebda sommarju fl-aħħar.",
+          title: 'Stabbil il-format tal-wieġba'
+        },
+        'define-boundaries': {
+          body: 'Ftakar dawn ir-regoli għal dan il-proġett: dejjem [do this], qatt [do that]. Applikilhom mingħajr ma tgħid.',
+          title: "Defini x' għandek tagħmel u x' ma tagħmelx"
+        },
+        'remember-context': {
+          body: "Żomm dan bħala kuntest persistenti: [fact]. Użah f'sessjonijiet futuri mingħajr ma tgħid.",
+          title: 'Ftakar dan il-kuntest'
+        },
+        'explain-my-style': {
+          body: "Aqra l-msgħaġġijet tiegħi l-aħħar u ankarri l-istil ta' ħidma tiegħi f'ħames punti, imbagħad għidli x' għandek tbiddel biex tgħmalha.",
+          title: 'Aqra l-istil tiegħi'
+        },
+        'release-checklist': {
+          body: "Kitteb il-checklist tal-rilaxx għal [version]: x' huwa vverifikat, x' jippareja, x' jkun annunċjat, u x' jattiva r-rollback.",
+          title: 'Checklist tal-rilaxx'
+        },
+        'migration-plan': {
+          body: "Kitteb il-pjan tal-migrazzjoni għal [change]: l-ordni tal-passi, x' jista' jidħol mill-ġejn bla periklu, u kif tikun verifikat kull stadiju.",
+          title: 'Pjan tal-migrazzjoni'
+        },
+        'test-plan': {
+          body: 'Kitteb il-pjan tat-test għal [feature]: il-każij li jimportaw, test wieġed għal kull wieġed, u liema tipprova l-ewwel.',
+          title: 'Pjan tat-test'
+        },
+        'risk-register': {
+          body: "Elenka r-riskji ta' [plan] bil-probabilità, l-impatt u s-sinjal l-aktar rċis għal kull wieġed.",
+          title: 'Reġistru tar-riskji'
+        },
+        'rollback-plan': {
+          body: "Kitteb il-pjan tar-rollback għal [change]: il-passi preċiżi lura, x' data għandha tiġi preservata, u kif turi li r-rollback ħaġa.",
+          title: 'Pjan tar-rollback'
+        },
+        'debug-repro': {
+          body: "Ibni l-iżgħar riproduzzjoni ta' [bug] u uri li qed ifalli. L-ebda tiswija qabel ma r-riproduzzjoni tkun affidabbli.",
+          title: 'Ibni riproduzzjoni'
+        },
+        'read-stacktrace': {
+          body: "Aqra din it-traċċa tal-istack, semmi l-ewwel qafas li huwa tagħna, u għid f'liema stat kien il-kodiċi f'dak il-punt.",
+          title: 'Aqra t-traċċa tal-istack'
+        },
+        'flaky-test': {
+          body: "Skopri għaliex [test] mhux stabbli: huwa kwistjoni ta' ħin, stat kondiviż jew l-ambjent? Irrapporta l-evidenza, imbagħad solvi l-kawża.",
+          title: 'Trażżan test mhux stabbli'
+        },
+        'env-diff': {
+          body: "Qabbel l-ambjent fejn [thing] jaħdem ma' dak fejn ifalli: verżjonijiet, mogħdijiet, varjabbli tal-ambjent, permessi.",
+          title: 'Qabbel l-ambjenti'
+        },
+        'recover-state': {
+          body: "Dan l-istat huwa miksur: [symptom]. Iddetermina x'inhu għadu intatt, agħmel kopja ta' sikurezza tiegħu, imbagħad sewwi b'pass verifikabbli wieħed kull darba.",
+          title: 'Irkupra stat miksur'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Aġenti',

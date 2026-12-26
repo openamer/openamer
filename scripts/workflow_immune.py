@@ -697,8 +697,26 @@ def cmd_check(name=None, heal=True):
     return overall_rc
 
 
+def _current_verdict_fn():
+    """Score history through the bands in force NOW, not the label stored when the
+    prediction was made. A calibration change only becomes visible in this report
+    if the report re-scores `risk`; trusting the stored verdict keeps a retired
+    dead band on display forever."""
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location(
+        "world_state_for_accuracy", Path(__file__).resolve().parent / "world_state.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod.verdict_for
+
+
 def cmd_predict_accuracy():
-    """Score the World State Model against real outcomes from prediction_log.jsonl."""
+    """Score the World State Model against real outcomes from prediction_log.jsonl.
+
+    Re-scores every recorded `risk` through the current bands, so the table always
+    reflects the live calibration instead of the verdict stored at predict time.
+    """
     if not PRED_LOG.exists():
         print("no predictions recorded yet -- run: workflow_immune.py check")
         return 0
@@ -711,27 +729,37 @@ def cmd_predict_accuracy():
     if not rows:
         print("prediction log empty")
         return 0
+    verdict_for = _current_verdict_fn()
     bands = {}
+    rescored = 0
     for r in rows:
-        v = r.get("verdict") or "UNSCORED"
+        risk = r.get("risk")
+        if isinstance(risk, (int, float)):
+            v = verdict_for(float(risk))
+            rescored += 1
+        else:
+            v = r.get("verdict") or "UNSCORED"
         b = bands.setdefault(v, {"n": 0, "fails": 0})
         b["n"] += 1
         if not r.get("ok"):
             b["fails"] += 1
+    total_fails = sum(b["fails"] for b in bands.values())
+    base_rate = total_fails / len(rows)
     print("WORLD STATE MODEL -- predicted vs actual (real workflow runs)")
+    print(f"re-scored {rescored}/{len(rows)} records through the current bands")
     print("=" * 68)
-    print(f"{'verdict':<12} {'n':>4} {'failed':>7} {'fail-rate':>10}")
+    print(f"{'verdict':<12} {'n':>4} {'failed':>7} {'fail-rate':>10} {'lift':>7}")
     print("-" * 68)
     for v in ("HEAL_FIRST", "WATCH", "TRUST", "UNSCORED"):
         if v in bands:
             b = bands[v]
             rate = 100.0 * b["fails"] / b["n"]
-            print(f"{v:<12} {b['n']:>4} {b['fails']:>7} {rate:>9.1f}%")
+            lift = (b["fails"] / b["n"]) / base_rate if base_rate else 0.0
+            print(f"{v:<12} {b['n']:>4} {b['fails']:>7} {rate:>9.1f}% {lift:>6.2f}x")
     print("=" * 68)
-    print(f"records: {len(rows)}")
+    print(f"records: {len(rows)}  base fail-rate: {100.0 * base_rate:.1f}%")
     print("A model is only useful if HEAL_FIRST/WATCH fail more often than TRUST.")
     return 0
-
 
 def cmd_list():
     data = load_workflows()

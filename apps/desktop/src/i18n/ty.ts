@@ -2262,7 +2262,297 @@ Vaiiho 'ore nō te fa'a'ohipa i te fa'ata'ara'a mātauhia a ${mode}.`,
     previewLabel: label => `Hi'o na mua i te ${label}`,
     couldNotPreview: label => `Aita i kite i te preview ${label}`,
     removeAttachment: label => `Faʻaere ${label}`,
-    url: 'URL…'
+    url: 'URL…',
+    promptLab: {
+      title: "Piha fa'atonu",
+      description: "A imi, a hi'o ma te tumu parau, 'aore rā a fa'asave i tā 'oe mau fa'atonu.",
+      searchPlaceholder: "A imi fa'atonu",
+      saved: "Fa'atonu i fa'asavehia",
+      savedEmpty: "Aita 'e fa'atonu i fa'asavehia",
+      topicsTitle: 'Tumu parau',
+      showLess: "Fa'a'ite i te mea poto",
+      showMore: "Fa'a'ite i te mea rahi",
+      filterAll: 'Atoa',
+      filterCore: 'OpenAmer',
+      filterOwn: "Tā'u",
+      empty: "Aita 'e fa'atonu e tano",
+      emptyHint: "A ma'iti i tētahi tumu parau 'aore rā a fa'amā i te imi.",
+      newPrompt: "Fa'atonu apī",
+      newPromptTitle: "Ti'atira'a",
+      newPromptBody: "Parau fa'atonu me te [mau vāhi]",
+      savePrompt: "Fa'asave fa'atonu",
+      cancelPrompt: "A fa'atere",
+      bookmark: "Fa'ailoga fa'atonu",
+      unsavePrompt: "Tāpe'a fa'ailoga",
+      removePrompt: "Tāpe'a fa'atonu",
+      suggestedByCore: "I fa'ata'ahia e OpenAmer",
+      createdByYou: "I hamanihia e 'oe",
+      insertHint: "i nia i te fa'atonu e tu'u i roto i te piha fa'aui",
+      topics: {
+        analyze: 'Tātari',
+        ask: 'Oruru',
+        assist: 'Aroha',
+        followUp: "Horo'a",
+        code: 'Code',
+        create: 'Hana',
+        edit: "Fa'atere",
+        learn: "A'o",
+        optimize: "Fa'atere",
+        personalize: "Fa'atere",
+        prepare: "Fa'atere",
+        troubleshoot: "Fa'atere"
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: "Fa'atere ana te analysis AI e te analysis manu'a no te [purpose]: te mau strengths, te mau blind spots, e te method e win no te case.",
+          title: "Fa'atere AI e te analysis manu'a"
+        },
+        'compare-options': {
+          body: "Fa'atere te pros e te cons no te [Option A] e te [Option B] no te [project] i te criteria, a recommended na te tahi e te reason.",
+          title: "Fa'atere te options A e B"
+        },
+        'compare-history': {
+          body: "Fa'atere e aha te [projects or approaches] i te [time range] e extract te lessons.",
+          title: "Fa'atere te performance i mua"
+        },
+        'summarize-differences': {
+          body: 'Summarize te mau differences key between [tool 1] e te [tool 2] no te [use case] i te table: capability, cost, effort, risk.',
+          title: 'Summarize te mau tool differences'
+        },
+        'root-cause': {
+          body: "Analyze [symptom] e separate te root cause na te side effect. No te hypothesis, name te check e falsify i'a.",
+          title: 'Separate te cause na te symptom'
+        },
+        'measure-claim': {
+          body: "Te claim nō vau [claim]. Define te measurement e prove a'e e disprove i'a, a run i'a e report te number.",
+          title: "Fa'atere te claim i te measurement"
+        },
+        'clarify-scope': {
+          body: 'Aori e implement [task], oruru vau i te lima questions e change te design.',
+          title: 'Clarify aori e build'
+        },
+        'challenge-assumptions': {
+          body: "Fa'atātau i te mau manihī nei no te [area]. Fa'atātau i te mau mea ua fa'atātau e te mau mea e no'ono'o nei.",
+          title: "Fa'aora i te mau manihī huna"
+        },
+        'whats-missing': {
+          body: "E aha te mau mea e kore nei i tenei no te fa'atātau i te [goal]? Fa'atātau i te mau hapa i te mau pūrua, te mau tūrua, te mau pūrua e te mau hapa.",
+          title: 'E aha te mau mea e kore nei'
+        },
+        'decision-record': {
+          body: "Tūruhi i te mau fa'ai'ai no te [decision]: te tūruhi, te mau hapa, te fa'ai'ai, te mau hua, e te mau mea e fa'aoti i te fa'ai'ai.",
+          title: "Tūruhi i te fa'ai'ai"
+        },
+        'second-opinion': {
+          body: "Tūruhi i te [plan or code]. E fea te mea e fa'aoti i te hapa, e aha te mau mea e fa'aora i te hapa?",
+          title: "A'amu i tēnei fa'ai'ai"
+        },
+        'plan-my-day': {
+          body: "Fa'atātau i te mau mahi i tēnei pūrua i te mau hua e fa'atātau i te toru mau mea e tūruhi i tēnei rā, me te fa'atātau i te mau mea.",
+          title: "Fa'atātau i tōku rā"
+        },
+        'summarize-thread': {
+          body: "Fa'atātau i tēnei parau: te mau fa'ai'ai, te mau parau e kore i fa'ai'ai, e te mau mea e tūruhi i te aho. Fa'atātau i te mau parau i raro i te 150.",
+          title: "Fa'atātau i tēnei parau"
+        },
+        'draft-reply': {
+          body: "Tūruhi i te parau no te [message] i tōku reo: poto, pūrua, aore i te parau hapa. Fa'atātau i te mea e kore nei i tēnei.",
+          title: 'Tūruhi i te parau'
+        },
+        checklist: {
+          body: "Fa'atātau i te [goal] i te mau mahi i te mau tūrua me te fa'atātau i te mau mea, i te mea e kore i te fa'ai'ai i te mau pūrua.",
+          title: "Fa'atātau i tēnei i te mau mahi"
+        },
+        'meeting-notes': {
+          body: "Fa'atātau i tēnei mau parau i te mau mahi me te mau mea e fa'ai'ai, na'e fa'atātau i te mau mea e kore i fa'ai'ai.",
+          title: 'Parau i te mau mahi'
+        },
+        'resume-work': {
+          body: "A'amu i te tūruhi o tēnei pūrua e fa'atātau i te mea e fa'ai'ai, te mau mea ua fa'atātau, e te mau mahi e tūruhi.",
+          title: "Fa'aora i te mea ua fa'ai'ai"
+        },
+        'find-open-todos': {
+          body: "A'amu i tēnei pūrua no te TODO, FIXME e te mau mahi e kore i fa'ai'ai, na'e fa'atātau i te mau hapa.",
+          title: "A'amu i te mau hapa"
+        },
+        'recap-session': {
+          body: "Fa'atātau i te mau parau i te [topic]: te mau mea ua fa'atātau, te mau mea ua parau, e te mau mea e kore i te pūrua.",
+          title: "Fa'atātau i te mau parau"
+        },
+        'catch-up-changes': {
+          body: "Fa'atātau i te mau mea ua fa'atātau i tēnei pūrua mai te [date or commit] e fa'atātau i te mau hapa i te mau fa'atātau e te mau parau.",
+          title: 'Hau i nā hōrō'
+        },
+        'restore-context': {
+          body: 'Hau i te āpōpō o [task] mai i te repo ia te nāti: tōna hana, te āpōpō o te nati, ia te wahi e pakari ai.',
+          title: 'Hoki i te āpōpō o au'
+        },
+        'code-review': {
+          body: 'Tākaro i te hōrō i nā pakari, nā pūʻā i tākaro ʻole, ia te nāti hōʻere. Faʻaite i nā hā o te ʻino, me te faila ia te laina.',
+          title: 'Tākaro i te code'
+        },
+        'implementation-plan': {
+          body: 'Tatuhi i te mahere fahi poto i mua i te hōpū i te code: nā faila, te hōʻono o nā hōrō, nā māori, ia te āpōpō o te whakaari i ia hōrō.',
+          title: 'Mahere fahi'
+        },
+        'explain-this': {
+          body: 'Faʻaite mea ā tēnei hana, ia e tautohu i nā faila matua: te wahi hoʻoko, te rere o te ʻōrara, ia te wahi i tākaro ʻole ai.',
+          title: 'Faʻaite i tēnei code'
+        },
+        'write-tests': {
+          body: 'Tatuhi i nā nati hōʻere o tēnei hōrō, me tetahi e hāʻere ʻole i mua i te pakari. Horo ia ā te faʻaite i te putuputu.',
+          title: 'Tatuhi i nā nati hōʻere'
+        },
+        'find-bug': {
+          body: 'Rapu i te hōpū i [symptom]. E hana ʻoe i te manaʻo hoʻokahi i te hōrō, e whaka tautohu ai ia me te fua, ʻaore noa te hōrō i te code.',
+          title: 'Rapu i te pakari'
+        },
+        'tighten-diff': {
+          body: 'Hoʻohiki tēnei hōrō ki te hōrō iti rawa e whakatika i te raruraru. Faʻaite i nā mea e waiho ʻoe ai, ia te hōpū.',
+          title: 'E iti te hōrō'
+        },
+        'scaffold-feature': {
+          body: 'Hau i [feature] mai ia ia: te tauira ʻōrara, te wahi hoʻoko, nā nati ia te nāti. Faʻaite i ia faila ā e hana ʻoe ai.',
+          title: 'Hau i tētahi ʻōrara'
+        },
+        'write-readme': {
+          body: 'Tatuhi i te README o tēnei papahana: tōna hana, te āpōpō o te horo, te āpōpō o te whakaari, ia nā tepenga mōhio.',
+          title: 'Tatuhi i te README'
+        },
+        'api-endpoint': {
+          body: 'Tāpoki i tētahi wahi horo no [resource]: te ara, te nātau, nā pūʻā hapa, me tetahi nati no ia pūʻā. E follow i nā ʻano hōʻē.',
+          title: 'Tāpoki i tētahi wahi horo'
+        },
+        'ui-component': {
+          body: 'Hau i [component] me nā ʻōrara hōʻē: nā ʻano no te uta, te hāʻere, te hapa, te piha, me te ʻākoʻa ki te papapihi.',
+          title: 'Hau i tētahi ʻōrara UI'
+        },
+        'sample-data': {
+          body: 'Hau i nā ʻōrara hoʻokahi no [entity]: 20 laina e whakaatu i nā pūʻā tapatapi e tāea te UI.',
+          title: 'Hau i nā ʻōrara hoʻokahi'
+        },
+        'rename-across': {
+          body: 'Hono [old name] i [new name] i roto i te mau mea katoa, e ana mau titiro, ana mau pūpū, e ana mau hō‘ē’a. Fa‘aite te papu a’o te fa‘aoti.',
+          title: 'Hono i roto i te pūpū hō‘ē’a'
+        },
+        'extract-function': {
+          body: 'Fa‘aoti [block] i roto i tahi atu hō‘ē’a i te titiro. Fa‘atere te mea e hō‘ē’a, e fa‘aite tēnei i te mea e tika tēnei iro.',
+          title: 'Fa‘aoti tahi atu hō‘ē’a'
+        },
+        'migrate-api': {
+          body: 'Fa‘aoti [call site] i [new API]. Fa‘aite te mau mea e opa, e fa‘aoti tahi atu titiro i te mau mea katoa.',
+          title: 'Fa‘aoti i te API hou'
+        },
+        'update-deps': {
+          body: 'Fa‘aoti [dependency] i te version hou e tika, fa‘atere te mau titiro, e fa‘aite te mau mea e opa i te diff e fa‘aoti i tēnei.',
+          title: 'Fa‘aoti te mau dependency'
+        },
+        'format-pass': {
+          body: 'Fa‘atere te formatter i [path] i tahi commit, ia maita’i te titiro i te change hou. Fa‘aite e te formatting noa tēnei diff.',
+          title: 'Formatter noa'
+        },
+        'tour-codebase': {
+          body: 'Fa‘aite mai te pūpū hō‘ē’a: na five file e fa‘aite te mau mea katoa, i te order e tika, i tahi sentence i te mau file.',
+          title: 'Titiro i te pūpū hō‘ē’a'
+        },
+        'teach-concept': {
+          body: 'A’o mai vau i [concept] i te mea vau e a’o e toreia [related thing], i tahi example e tahi mea e tūpuna.',
+          title: 'A’o mai te concept'
+        },
+        'trace-dataflow': {
+          body: 'Titiro [value] i te mea e hō‘ē’a i te system a’o te mea e fa‘atere e fa‘aite. Fa‘aite te mau file e te mau hō‘ē’a.',
+          title: 'Titiro i te data flow'
+        },
+        'quiz-me': {
+          body: 'Fa‘atere mai tahi quiz i [topic] i na five question e opa, a’o mai vau i te mau mea vau e opa’ē.',
+          title: 'Quiz mai'
+        },
+        'reading-list': {
+          body: 'Fa‘aite mai tahi papu a’o te reading i [topic]: na primary sources i te mua, e fa‘aite te mea e hō‘ē’a e te mea e opa’ē.',
+          title: 'Fa‘aoti tahi reading list'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] e fa‘aite na three cost e opa, i te numbers. Fa‘aoti ‘ēnei i te mea e repeat te measurement.',
+          title: 'Profile te hot path'
+        },
+        'reduce-tokens': {
+          body: 'Fa‘aoti te token cost o [prompt or request] i te half, ia ‘ē’ē tēnei i te answer. Fa‘aite te before e te after.',
+          title: 'Fa‘aoti te token cost'
+        },
+        'cache-plan': {
+          body: 'Design te cache no [call]: key, invalidation, staleness risk e te titiro e fa‘aite e ‘ē’ē tēnei i te stale read.',
+          title: 'Apoti i te hū'
+        },
+        'query-tuning': {
+          body: "Hau i te [query] e te fa'iteitei i te mahere i mua i muri. Ki te ore te mahere i te hā, i tohe e te hā, e tu.",
+          title: 'Nanonotu i te [query]'
+        },
+        'bundle-size': {
+          body: "Hau i te mea i fa'āna'ā i te [bundle] i te [size], e tapehi i te ia i te ore te hā. I tei tei i te rahi i te [size].",
+          title: 'Fiti i te [bundle]'
+        },
+        'set-tone': {
+          body: "Mai teie nei, e tautohu i te [tone, e.g. blunt and short]. E fa'apao i te code i te commit i te reo Ingari.",
+          title: "Fa'atau i te huru"
+        },
+        'set-format': {
+          body: "Tautohu i te hua i mua, a muri i tei te piti a toru i te lau tautohu. Ore i te hama mua, ore i te fa'otira i te muta.",
+          title: "Fa'atau i te ʻano o te tautohu"
+        },
+        'define-boundaries': {
+          body: "Fa'ahuru i teie nei ture no teie nei projeti: hoki [do this], ore [do that]. Apoti i teie nei, ore e farii hou.",
+          title: "Fa'atau te mea e tae e te mea e ore"
+        },
+        'remember-context': {
+          body: "Stō i teie nei hei hōpū mau: [fact]. Fa'apao i teie nei i te sesoi i muri a nei, ore e farii.",
+          title: "Fa'ahuru i teie nei hōpū"
+        },
+        'explain-my-style': {
+          body: "E rere i au i teie nei pehe, e fa'aha i te ʻano o au i te mahina i te rima, a muri i tohe i te mea e hia au e huri i te hā.",
+          title: 'E rere i te ʻano o au'
+        },
+        'release-checklist': {
+          body: "Tuk i te rārangi o te [version]: te mea i verifia, te mea e rere, te mea i fa'ahuru, me te hā i te huri mai.",
+          title: "Rārangi o te fa'ari'ari"
+        },
+        'migration-plan': {
+          body: "Tuk i te mahere o te huri mai no te [change]: te hōteʻo o te ʻāpiti, te mea e rere rua i te ha'apao, me te ʻano e verifia ai i tē tae atu.",
+          title: 'Mahere o te huri mai'
+        },
+        'test-plan': {
+          body: 'Tuk i te mahere o te [feature]: te hōpū e āpau ai, i te hōpū tē tae atu, me te hōpū tē e tuk mua ʻoe.',
+          title: 'Mahere o te nōpō'
+        },
+        'risk-register': {
+          body: 'Tuk i te rīnga o te [plan] i te ʻano e hā ai, te pōpō, me te hōpū mua rahi rahi no tē tae atu.',
+          title: 'Rēkini o te rīnga'
+        },
+        'rollback-plan': {
+          body: "Tuk i te mahere o te hoki mai no te [change]: te ʻāpiti tino i te hoki mai, te dātā e tāvai i te fa'apao, me te ʻano e pōpō ai i te hoki mai.",
+          title: 'Mahere o te hoki mai'
+        },
+        'debug-repro': {
+          body: "Huna te mea iti raa e fa'atā [bug] e fa'aora te hapa. 'Aita e fa'apuna a’a a’o te repro e tū mau.",
+          title: "Fa'atā te hapa"
+        },
+        'read-stacktrace': {
+          body: "Pāpia te stack trace nei, ho'ōra te frame mu’a e nō mātou, e parau tē tēia te state na te code i tēia ta'atara.",
+          title: 'Pāpia te stack trace'
+        },
+        'flaky-test': {
+          body: "Aroha te hapa na [test] e tū vāru: timing, shared state, a’o te environment? Fa'aora te pūna'a, na fa'apuna te hapa.",
+          title: "Fa'apuna te test vāru"
+        },
+        'env-diff': {
+          body: "Fa'atā te environment e tū [thing] i te environment e hapa: versions, paths, env vars, permissions.",
+          title: "Fa'atā te environment"
+        },
+        'recover-state': {
+          body: "Tē tēia te state e tū: [symptom]. A’oa te mea e tū mau, fa'atā iho, na fa'apuna i te hapa i te ta'atara e ta'atara.",
+          title: "Fa'aora te state hapa"
+        }
+      }
+    }
   },
   statusStack: {
     coding: {

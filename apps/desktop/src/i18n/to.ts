@@ -2057,6 +2057,297 @@ Tuku ke ʻono ke hoko ʻa e ${mode} default.`,
         description: 'Fakaʻaʻa ʻo e fokai ʻo e code fili works, link ki he ngaahi fōkiva tākoga.',
         text: 'Please fakamahino ʻo e fokai ʻo eni works, fakamahino mai ki he ngaahi fōkiva tākoga.'
       }
+    },
+    promptLab: {
+      title: 'Labi ya prompt',
+      description: "Tafio, faka'ohia ki he topic, pe kiā hoʻo prompt.",
+      searchPlaceholder: 'Tafio prompt',
+      saved: 'Prompt kuo tā',
+      savedEmpty: 'ʻOku ʻikai hē prompt kuo tā',
+      topicsTitle: 'Nga topic',
+      showLess: "Nā faka'ataʻa",
+      showMore: "Nā faka'ōlina",
+      filterAll: 'Kotoa',
+      filterCore: 'OpenAmer',
+      filterOwn: 'ʻA hoku',
+      empty: 'ʻOku ʻikai hē prompt e fakatatau',
+      emptyHint: "Tohi topic 'i he hoko pe fakamālō he tafio.",
+      newPrompt: 'Prompt foʻou',
+      newPromptTitle: 'ʻElemi',
+      newPromptBody: 'Text faka-prompt mo [placeholders]',
+      savePrompt: 'Tā prompt',
+      cancelPrompt: 'Hiki',
+      bookmark: 'Bookmark ki he prompt',
+      unsavePrompt: 'Tamaʻi he bookmark',
+      removePrompt: 'Tamaʻi prompt',
+      suggestedByCore: "Faka'atu 'e OpenAmer",
+      createdByYou: "Faka'ataʻa 'e koe",
+      insertHint: "ki he prompt 'e hoko 'o ia ki he composer",
+      topics: {
+        analyze: 'Vakayau',
+        ask: 'Pātai',
+        assist: 'Tokoni',
+        followUp: 'Fakamutomu',
+        code: 'Kode',
+        create: 'Fakatupu',
+        edit: 'Fakatikina',
+        learn: 'Fakaako',
+        optimize: 'Fakatatau',
+        personalize: 'Fakatokanga ʻi he ʻa koe',
+        prepare: 'Fakatukinga',
+        troubleshoot: 'Fakatikina ʻo e ʻuhuha'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Fakatusitu ʻo e fakamatala fakatokanga ʻe he AI mo e fakamatala fakatikina ʻa koe ʻi he [purpose]: ʻo e ʻaoga, ʻo e fakaʻotilolia, mo eniʻi ʻa e methodi ʻe tofi ʻi he kasinga ʻe.',
+          title: 'Fakatusitu ʻo e AI mo e fakamatala fakatikina ʻa koe'
+        },
+        'compare-options': {
+          body: 'Lisitā ʻo e ʻaoga mo e ʻikai ʻaoga ʻo e [Option A] mo e [Option B] ʻi he [project] ʻi he kritearia ʻe tā, ʻo hiki ke fakapule ʻo e tasi ʻa e ʻaoga.',
+          title: 'Fakatusitu ʻo e fili A mo e B'
+        },
+        'compare-history': {
+          body: 'Fakatusitu ʻo e ʻaoga ʻa e [projects or approaches] ʻi he [time range], ʻo hiki ke toʻe ʻo e ako ʻo e ʻa hiki ʻa e ʻaoga.',
+          title: 'Fakatusitu ʻo e ʻaoga ʻa muʻa'
+        },
+        'summarize-differences': {
+          body: 'Fakasumu ʻo e māʻotuʻo ʻa e ʻaoga ʻo e [tool 1] mo e [tool 2] ʻi he [use case] ʻi he tēlā: ʻo e ʻaoga, ʻo e totu, ʻo e ʻaoga ʻo e ʻa koe, ʻo e riski.',
+          title: 'Fakasumu ʻo e māʻotuʻo ʻo e fita'
+        },
+        'root-cause': {
+          body: 'Fakamatala ʻo e [symptom] ʻo hiki ke wehewehe ʻo e pōʻō fakatupo mo e fakaʻaoga ʻo e ʻaoga. ʻI he hipo ʻe ta ʻu, ua tofi ʻo e ʻaoga ʻe fakaʻauʻa e ʻa hoko.',
+          title: 'Wehewehe ʻo e pōʻō fakatupo mo e fakaʻaoga'
+        },
+        'measure-claim': {
+          body: 'ʻO e ʻa koku ʻo e [claim]. Fakatonu ʻo e fakafuʻu ʻa e ʻaoga ʻe fakaʻauʻa e fakaʻotuʻa ʻa e ʻa hoko, ʻo hiki ke fakatoko ʻi he ʻaoga ʻa e ʻa koe.',
+          title: 'Fakatupu ʻo e ʻa koku ʻo e fakafuʻu'
+        },
+        'clarify-scope': {
+          body: 'ʻI muʻa ʻi hoʻo fakatoko ʻo e [task], pātai ʻi au ʻo e fā ʻa e ʻa hoko ʻa e ʻaoga ʻe fakaʻauʻa e ʻa hiki ʻa e ʻaoga ʻo e fakanaʻinau.',
+          title: 'Fakamatala ʻi muʻa ʻi he fakatauʻatāina'
+        },
+        'challenge-assumptions': {
+          body: "Lea'i e ngaahi fakakite kotoa 'o e polokalama ko'oni ki he [area]. Faka'ilonga'i 'a e ngaahi me'a kuo fakapapau mo e ngaahi me'a 'oku faka'amu pē.",
+          title: "Fakaali'ali e ngaahi fakakite huli"
+        },
+        'whats-missing': {
+          body: "Ko e hā 'oku 'ao ki he [goal] ke hoko ko e 'iuku? Lea'i e ngaahi konga 'oku 'ao 'i he fakamo'oni, ngaahi palopalopalo, pepaha, mo e fakasa'o e koga.",
+          title: "Ko e hā 'oku 'ao toe"
+        },
+        'decision-record': {
+          body: "Tohi e rekōto poto 'o e fili ki he [decision]: kontekisiti, ngaahi fili, ko e fili ia, ngaahi consequences, mo e me'a 'e fakasala'i ai.",
+          title: "Tohi e rekōto 'o e fili"
+        },
+        'second-opinion': {
+          body: "Vaka'i faka-skeptical e [plan or code]. Ko e hā e konga 'e mavahe mu'omu'a, pea ko e hā e founga siasi taha ke puipui ai?",
+          title: "Ma'u e manatu ke ua"
+        },
+        'plan-my-day': {
+          body: "Sōtá e ngaahi ngāue 'oku ui 'i he polokalama ko'oni 'o fakatatau ki he impact, pea fili e tolu 'oku totonu ke u fa'u he 'ahó ni, mo e reason ki he taha-taha.",
+          title: "Polokalama'i hoku 'aho"
+        },
+        'summarize-thread': {
+          body: "Fakamama'i e talanoa ko'oni: ngaahi fili kuo fai, ngaahi fehu'i 'oku ui, mo e me'a 'e hoko hoko mai. Tokoni i lalo hono 'o e 150 'o e fo'i lea.",
+          title: "Fakamama'i e thread ko'oni"
+        },
+        'draft-reply': {
+          body: "Tohi e tali ki he [message] 'i hoku leo: poto, mo'oni, ta'e 'i ai ha lea ta'u. Lea'i e me'a taha 'oku ou fiema'u toe ma'u mei kimu'a.",
+          title: 'Tohi e tali'
+        },
+        checklist: {
+          body: "Liliu e [goal] ki ha checklist 'oku faka-olō, mo ha step fakapapau ki he konga taha-taha, ke 'oua na'a faka'ilonga'i ko e 'iuku ka 'oku 'ao ha fakamo'oni.",
+          title: 'Liliu ko ha checklist'
+        },
+        'meeting-notes': {
+          body: "Liliu e ngaahi notes ko'oni ki ha action items mo e tokotaha 'oku pule mo e step hoko mai, pea lea'i e me'a 'oku 'ao toe fili.",
+          title: 'Notes ki ha action'
+        },
+        'resume-work': {
+          body: " lau e state 'o e polokalama ko'oni pea fakahā mai kiate au e konga totonu na'a tau tuku, ko e hā e kuo fakapapau, mo e step taha hoko mai.",
+          title: "Hoko mai mei he konga na'a tau tuku"
+        },
+        'find-open-todos': {
+          body: "Search e polokalama ko'oni ki he TODO, FIXME mo e code 'oku 'ao fai, pea rank'i kiné 'o fakatatau ki he risk kapau 'e tuku pē.",
+          title: "Kumi e ngaahi konga 'oku ui"
+        },
+        'recap-session': {
+          body: "Faka-recap e session faka-tau ki he [topic]: ko e hā e kuo liliu 'i he disk, ko e hā e kuo lea pē, mo e hā 'oku toe fiema'u ha fakamo'oni.",
+          title: 'Recap e session faka-tau'
+        },
+        'catch-up-changes': {
+          body: "Faka'ali'ali mai e me'a kuo liliu 'i he repo ko'oni mei he [date or commit] pea vahevahe e liliu 'o e behaviour mei he refactors mo e formatting.",
+          title: "Fakafo'ou e ngaahi liliu"
+        },
+        'restore-context': {
+          body: "Fakafo'ou e context ia [task] mei he repo mo e ngaahi nota: ko e hā hono fa'afekau, fakafo'ou e fakapapau'i, mo e feitu'u ia 'oku masino ke hoko e kumi.",
+          title: "Fakafo'ou e context"
+        },
+        'code-review': {
+          body: "Review e liliu fakaofo'ou ki he ngaahi regression, edge cases ne'i li'u mo e ngaahi test 'oku 'ikai hoko. Report e ngaahi findings he'ene severity, mo e file mo e line.",
+          title: 'Review e code'
+        },
+        'implementation-plan': {
+          body: "Tohi e plan fakanuu'u'i kifika kimu'a e code: ngaahi file, hoko 'o e liliu, ngaahi risk, mo e fakafo'ou 'o e ta'aki kotoa.",
+          title: "Plan fakanuu'u'i"
+        },
+        'explain-this': {
+          body: "Fakamahino'i pe fēfē hono fa'afekau 'eni mo'u faka'ali'i mai e ngaahi file mahu'inga: entry point, data flow, mo e ngaahi konga 'oku 'ikai faka'ilonga.",
+          title: "Fakamahino'i e code 'eni"
+        },
+        'write-tests': {
+          body: "Tohi e ngaahi test 'oku 'ikai hoko, inklu'i e taha 'oku fail kimu'a e fix. Run ia mo'u faka'ali'i mai e output.",
+          title: "Tohi e ngaahi test 'oku 'ikai hoko"
+        },
+        'find-bug': {
+          body: "Kumi e hā 'oku hoko ai e [symptom]. Fakafo'ou e hypothesis taha i he taimi taha, prove pe kill ia 'aki e measurement, pea lea uike lava 'o liliu e code.",
+          title: 'Kumi e bug'
+        },
+        'tighten-diff': {
+          body: "Liliu e liliu 'eni ki he diff lahi'i 'oku solve e problem. List e ngaahi konga 'e li'u mo e hā 'oku lava ai.",
+          title: "Keep e diff si'i"
+        },
+        'scaffold-feature': {
+          body: "Scaffold e [feature] end to end: data model, entry point, tests mo e docs. Faka'ali'i e hingoa 'o e file kotoa 'oku create.",
+          title: 'Scaffold e feature'
+        },
+        'write-readme': {
+          body: "Tohi e README ki he project 'eni: ko e hā hono fa'afekau, fēfē hono run, fēfē hono verify, mo e ngaahi limit 'oku 'ilo.",
+          title: 'Tohi e README'
+        },
+        'api-endpoint': {
+          body: "Add e endpoint ki he [resource]: route, validation, error cases mo e test ki he case kotoa. Follow e ngaahi pattern 'oku 'i ai.",
+          title: 'Add e endpoint'
+        },
+        'ui-component': {
+          body: "Build e [component] 'aki e primitives 'oku 'i ai: states ki he loading, empty, error mo e full, pea mo e keyboard access.",
+          title: 'Build e UI component'
+        },
+        'sample-data': {
+          body: "Generate e sample data mo'oni ki he [entity]: 20 rows 'oku faka'ali'i e edge cases 'oku totonu ke survive e UI.",
+          title: 'Generate e sample data'
+        },
+        'rename-across': {
+          body: "Hingo atu [old name] ki [new name] ki he koto 'iloa, tae fakatatau ki nga test, nga doc mo nga config. Whakaaturanga e te rārangi o nga mea 'e hiki 'a 'o 'e hoko 'o mua 'o 'e hiki.",
+          title: 'Hingo atu ki he codebase koto'
+        },
+        'extract-function': {
+          body: "Tohu [block] ki he fokani faka'otonga 'o hoko. Taa fakatatau te hoko 'o mua, 'o fakamatala 'a 'o hoko 'a e fokani 'e taumata.",
+          title: 'Tohu fokani'
+        },
+        'migrate-api': {
+          body: "Migrate [call site] ki [new API]. Whakaaturanga e nga differensi 'o hoko 'e ono 'o hoko, 'o fakatapu 'o ono 'e tahi ki he test.",
+          title: "Migrate ki he API fo'ou"
+        },
+        'update-deps': {
+          body: "Whakahou [dependency] ki he version fo'ou 'e taumata, 'o fakatohi nga check, 'o lipooti he mea 'i hoko 'e fakamanga 'o hoko 'a e diff 'e nge 'e hoko.",
+          title: 'Whakahou nga dependency'
+        },
+        'format-pass': {
+          body: "Fakatohi te formatter ki [path] 'i he commit tu'a 'o 'a, koea 'e fa'ongofua te hoko 'e hoko. Faka'atu 'a e diff 'o hoko 'o formatter 'a e.",
+          title: "Hoko 'o formatter 'a e"
+        },
+        'tour-codebase': {
+          body: "Tuku mai he tour fakamaheni 'o he codebase ni: nga faili lima 'e fakamatala nui 'o ia, 'i he order taumata, 'o hoko 'o hoko 'e feitu'ula 'a e fekitingi.",
+          title: 'Fakamaheni he codebase'
+        },
+        'teach-concept': {
+          body: "Faka'ak'oi [concept] mai he mea 'e 'a 'e 'i [related thing], 'o hoko 'o hoko 'e fakatatau 'a e tau'anga 'e tahi mo e tau'anga 'e tahi 'e fakatamala.",
+          title: "Faka'ak'oi te concept"
+        },
+        'trace-dataflow': {
+          body: "Tohu [value] mai he 'i hoko 'o ia ki he system ki he koto 'o 'e rorogo 'o ia. Whakaaturanga e hoko 'o hoko 'e taumata 'o faili mo fokani.",
+          title: "Tohu te rerogo 'o nga data"
+        },
+        'quiz-me': {
+          body: "Fakamahi [topic] 'o hoko 'o hoko 'e fivē fakamatala 'e fa'okai, 'o hoko 'o hoko 'o fakamatala nga mea 'e hoko 'a au 'e hoko 'e.",
+          title: 'Fakamahi au'
+        },
+        'reading-list': {
+          body: "Tuku mai he rārangi fakamaheni poto 'o [topic]: nga matāpui tofi mua, 'o hoko 'o hoko 'e feitu'ula 'a e mea 'e faka'ata 'o ia mo te mea 'e 'ikai faka'ata 'o ia.",
+          title: 'Tohu rārangi fakamaheni'
+        },
+        'profile-hotpath': {
+          body: "Fakamaheni [path or function] 'o whakaaturanga e nga kōfisi matua tolu 'o hoko 'o hoko 'o hoko 'a e tau 'o hoko. 'Aua 'o hiki 'o se 'a 'o 'e fakatatau 'o fakamaheni.",
+          title: "Fakamaheni te hoko 'o ve'oola"
+        },
+        'reduce-tokens': {
+          body: "Fakapoto 'a e kōfisi token 'o [prompt or request] 'o fakatatau 'o e fa'a, 'o 'a 'o 'e hoko 'o nga mea 'e hoko 'e faka'ata 'a e pakanga. Whakaaturanga te mua mo te hoko.",
+          title: 'Fakapoto te kōfisi token'
+        },
+        'cache-plan': {
+          body: "Tā design te cache 'o [call]: te ki, te faka'ata, te fakatapu 'o te tu'ava, mo te test 'e faka'atu 'a 'e 'ikai fakahoko 'o se 'o 'e hoko 'o tu'ava.",
+          title: 'Toko hoko ha cache'
+        },
+        'query-tuning': {
+          body: "Fakafe'ike ke faka'auha [query] pea fakaahau 'a e palani ki mui pea mo mu'a. Kapau 'oku 'ikai ke fouke'ke 'a e palani, lea'i pea tuku",
+          title: "Fakafo'ou 'a e query"
+        },
+        'bundle-size': {
+          body: "Fakaahau 'a e me'a na'e fakaolele'i ai 'a e [bundle] 'aki 'a e [size] pea to'o ia kamai 'oku 'ikai ke fouke'ke 'a e ngāue. Fakamatala 'a e tokoni 'o e size",
+          title: "Faka'u'u 'a e bundle"
+        },
+        'set-tone': {
+          body: "Kuo faka'aonga'i 'a e [tone, e.g. blunt and short] he tali 'o e ngaahi taimi kotoa. Tuku 'a e code mo e commits 'i he lea faka-English",
+          title: "Fakaokalo 'a e tone"
+        },
+        'set-format': {
+          body: "Tali 'aki 'a e me'a'oku ma'u mu'a, pea toe tufa 'a e ngaahi laine tokotolu 'o e tokoni. 'Oua 'o faka'u'u ha lea faka-kamata, pe ha faka-tekiteki 'i he ngāue",
+          title: "Fakaokalo 'a e faka'ata 'o e tali"
+        },
+        'define-boundaries': {
+          body: "Manatu'i ko e ngaahi tukuga ko'eni ki he poloketi ko'oni: 'oku 'always [do this]', 'oku 'never [do that]'. Faka'aonga'i ia 'o 'ikai toe fehu'i",
+          title: "Fakaokalo 'a e me'a 'e fai mo 'a e me'a 'e 'ikai fai"
+        },
+        'remember-context': {
+          body: "Tauhi ko'oni ko ha context tumau: [fact]. Faka'aonga'i 'i he ngaahi session faka-futunu 'o 'ikai toe fehu'i",
+          title: "Manatu'i 'a e context ko'oni"
+        },
+        'explain-my-style': {
+          body: " lau 'a e ngaahi mesele faka-mu'a pea fakaahau 'a e founga ngāue 'i he poini lima, pea lea mai ki he me'a 'oku to'utonu ke fouke'ke",
+          title: "Lau 'a e founga ngāue"
+        },
+        'release-checklist': {
+          body: "Tohi 'a e checklist 'o e release ki he [version]: ko e me'a 'oku fakapapau'i, ko e me'a 'oku faka-ship, ko e me'a 'oku faka-announce, mo e trigger 'o e rollback",
+          title: "Checklist 'o e release"
+        },
+        'migration-plan': {
+          body: "Tohi 'a e palani migration ki he [change]: ko e ngaahi steps, ko e me'a 'oku lava 'o run fakataha, pea mo e founga 'o e fakapapau'i 'o e stage ta'aki",
+          title: 'Palani migration'
+        },
+        'test-plan': {
+          body: "Tohi 'a e palani test ki he [feature]: ko e ngaahi case 'oku mahu'inga, ko e test taha ki he taha, pea ko e taha 'e tohi mu'a",
+          title: 'Palani test'
+        },
+        'risk-register': {
+          body: "Lisi'i 'a e ngaahi risk 'o e [plan] 'aki 'a e likelihood, impact, mo e signal faka-kamata 'oku fouka'i taha",
+          title: "Register 'o e risk"
+        },
+        'rollback-plan': {
+          body: "Tohi 'a e palani rollback ki he [change]: ko e ngaahi steps faka-mu'a, ko e data 'oku to'utonu ke tauhi, pea mo e founga 'o e fakapapau'i na'e ngāue 'a e rollback",
+          title: 'Palani rollback'
+        },
+        'debug-repro': {
+          body: "Fakatonganga e la faiki tahi o [bug] pea fakaatu e fa'ahau. 'Oku 'ikai 'i ai fakatonganga kae 'a e hoko 'a e fakatonganga 'o e fakahoko.",
+          title: 'Fakatonganga e la faiki'
+        },
+        'read-stacktrace': {
+          body: "Lau e he stack trace 'o eni, va mai e frame 'o mua 'o e 'a e hoko 'o e kodo 'a hotau, pea fakamama e ā e ʻano e kodo 'i he tauʻatāina 'o e.",
+          title: 'Lau e he stack trace'
+        },
+        'flaky-test': {
+          body: "Vaili 'a e ʻā 'o hoko ai 'e [test] 'o fa'ahau: ko e taimi, ko e ʻano fakataha, pe ko e tu'ungā? Liputi e ʻa e fakamoʻoni, pea tofi e pō 'o e ʻā.",
+          title: "Fakamanatu e test 'o fa'ahau"
+        },
+        'env-diff': {
+          body: "Fakatau e nga tu'ungā",
+          title:
+            "Fakatau e tu'ungá 'o fa'ohi 'a [thing] mo e 'o fa'ahau: nga version, nga pathway, nga env var, nga ʻa e faka'ata."
+        },
+        'recover-state': {
+          body: "'Oku fa'ahau e ʻano 'o eni: [symptom]. Vaili 'a e me'a 'o hoko 'i he ʻano, fakapule 'a, pea fakatonganga 'i he hoko 'e hoko tahi 'o e hoko 'a e fakamōlō 'a e me'a.",
+          title: "Fakafoki e ʻano 'o fa'ahau"
+        }
+      }
     }
   },
   shell: {

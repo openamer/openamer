@@ -2221,7 +2221,297 @@ I k'a kura n'i b'a fɛ k'a sigi ${mode} default na.`,
     snippetsTitle: 'Cikan fitiniw',
     snippetsDesc: 'A daminɛcikan dɔ sugandi ka a don sɛbɛnɛyɔrɔ la.',
     dropFiles: 'A dosiyew bila yan ka u nɔrɔ',
-    dropSession: 'A bila yan ka nin baro siri'
+    dropSession: 'A bila yan ka nin baro siri',
+    promptLab: {
+      title: 'Baara promptu',
+      description: 'Ɲini, kɛnɛw kɔnɔ, walima wɛnɛ promptu dɔɔn mara.',
+      searchPlaceholder: 'Promptu Ɲini',
+      saved: 'Promptu dɔɔn',
+      savedEmpty: 'Promptu dɔɔn fɔrɔntɔ yɛrɛ',
+      topicsTitle: 'Kɛnɛw',
+      showLess: 'A yɛrɛ cɔnɔ fɔlɔ',
+      showMore: 'A yɛrɛ dɔɔ fɔlɔ',
+      filterAll: 'Bɛɛ',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Nɔn',
+      empty: 'Promptu si fɛn ni',
+      emptyHint: 'Kɛnɛ wɛrɛ ta wulilen walima Ɲini dɔɔn bɔ.',
+      newPrompt: 'Promptu wɛrɛ',
+      newPromptTitle: 'Ɲɔgɔma',
+      newPromptBody: 'Promptu cɛmɛnti [placeholders] fara',
+      savePrompt: 'Promptu mara',
+      cancelPrompt: 'A bɔ',
+      bookmark: 'Promptu sɛmɛntɛ',
+      unsavePrompt: 'Sɛmɛntɛ bɔ',
+      removePrompt: 'Promptu bɔ',
+      suggestedByCore: 'OpenAmer bɛn na sɔgɔma',
+      createdByYou: 'I ni dɔɔn',
+      insertHint: 'Promptu kan bɛn na, a kɛnɛna kompozitɔri la.',
+      topics: {
+        analyze: 'Sɛnɛkɛ',
+        ask: 'Nyinyë',
+        assist: 'Démé',
+        followUp: 'Sôrô-kuma',
+        code: 'Kôdi',
+        create: 'Yɛlɛma',
+        edit: 'Waari',
+        learn: 'Yaniman',
+        optimize: 'Yɛlɛman',
+        personalize: 'Sigi-kuma',
+        prepare: 'Sabu',
+        troubleshoot: 'Kunu-yɛlɛma'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'AI dɛmɛn kuman ni kuman-kuman taga [purpose] kan: fanga, kunu-yɛlɛma, ani munu bɛ se ka kɛ kuman-kuman taga k’a sôrô.',
+          title: 'AI ni kuman-kuman taga kuman'
+        },
+        'compare-options': {
+          body: '[Option A] ni [Option B] fanga ni kunu-yɛlɛma taga [project] kan, o k’a sôrô munu bɛ kɛ ka sôrô ni sabu.',
+          title: 'Option A ni B kuman'
+        },
+        'compare-history': {
+          body: '[projects or approaches] kuman taga [time range] kan ani yɛlɛma munu bɛ se ka kɛ kuman-kuman taga.',
+          title: 'Sabu-kuman taga'
+        },
+        'summarize-differences': {
+          body: '[tool 1] ni [tool 2] kuman taga [use case] kan tabulon na: fanga, sôrô, kuman, kunu-yɛlɛma.',
+          title: 'Tool kuman taga'
+        },
+        'root-cause': {
+          body: '[symptom] kuman ani sabu ni kunu-yɛlɛma taga. K’a sôrô munu bɛ se ka kɛ kuman-kuman taga.',
+          title: 'Sabu ni symptom kuman'
+        },
+        'measure-claim': {
+          body: 'N kuman ye [claim] ye. Sôrô munu bɛ se ka k’a sôrô, o k’a sôrô ani k’a kuman.',
+          title: 'Kuman taga sôrô-kuman na'
+        },
+        'clarify-scope': {
+          body: 'Sabu [task] k’a sôrô, nyinyë n ye kuman nuu (5) munu bɛ se ka yɛlɛma k’a sôrô.',
+          title: 'Kuman sôrô sôrô-kuman sôrô'
+        },
+        'challenge-assumptions': {
+          body: 'Nin ɲɛtaa bɛ danfara minnu jate [area] la, i bɛ u bɛɛ lisɛ. I bɛ minnu dafara ni minnu ye fili ye, u jira.',
+          title: 'Danfara gundonw jira'
+        },
+        'whats-missing': {
+          body: 'Mun bɛ yen walisa ka [goal] wele ka ba? I bɛ farali jira dalilu, sɛgɛsɛgɛli, gafew ni filiw kɔlɔsili la, u danfara.',
+          title: 'Mun bɛ yen fɔlɔ'
+        },
+        'decision-record': {
+          body: 'Sɛbɛn sabatidɔn gafe surun [decision] ye: kɔnɔkow, lajɛlen sugandiw, sugandi, kɔfɛta, ani mun bɛ se ka a dan.',
+          title: 'Sɛbɛn sabatidɔn gafe'
+        },
+        'second-opinion': {
+          body: 'Kɛ [ɲɛtaa walima koodi] lajɛbaga fili-fili ye. I bɛ a jate a bɛ tɛmɛ yɔrɔ jumɛn fɔlɔ, ani a kɔlɔsili min liwɛrɛ tɛmɛnen?',
+          title: 'Ka hakili fila ta'
+        },
+        'plan-my-day': {
+          body: 'Ka ba minnu bɛ yen nin porojɛti la, i bɛ u danfara nɔgɔya la, ka fɛn saba sugandi minnu n bɛ kɛ bi, ni u dalilu fɔɔ.',
+          title: 'N ka don ɲɛtaa'
+        },
+        'summarize-thread': {
+          body: 'Ka nin baro surun: sabatidɔnw minnu kɛra, nyinɛgɛli minnu bɛ yen, ani mun bɛ na a kɔ. Ka a kɛ kuma 150 kɔnɔ.',
+          title: 'Sɔrɔmali ɲɛ sɛbɛn na'
+        },
+        'draft-reply': {
+          body: 'Sɛbɛn kɛmɛ ɲɛ [message] na, bɛ nɲɔn ka fanga: makamugu, kɛfɛ, niɲɛn bɛrɛ. Wɛrɛ kelen ye bɛ fɔlɔ aw bɛ mɔgɔ ye.',
+          title: 'Sɛbɛn kɛmɛ'
+        },
+        checklist: {
+          body: "Ɯasi [goal] bɛ ka ɲuman listɛ, bɛnkan kɛnɛ dɔɔn kɛfɛyɛrɛ fɔlɔ, ka k'a sɛn dɔɔn bila fɔlɔ.",
+          title: 'Ɯasi ɲɛ na bɛ ka listɛ'
+        },
+        'meeting-notes': {
+          body: 'Ɯasi ɲɛ note ɲɛw bɛ ka kɛnɛ dɔɔn, bɛnkan kɛnɛ dɔɔn ka mɔgɔ sɛbɛn, o bɛna aw bɛ ka mɔgɔ bɛ minɛ sɛbɛn.',
+          title: 'Note ɲɛw bɛ ka kɛnɛ dɔɔn'
+        },
+        'resume-work': {
+          body: "Ɲɛ ɲɛ projet na ɲuman ɲɛw sɔrɔ, o bɛna fanga kɛnɛ wa n'an sɔrɔ, minɛ kɛfɛyɛrɛ la, o bɛna kɛnɛ kelen ye.",
+          title: "Kontinwɛ ka wa n'an sɔrɔ"
+        },
+        'find-open-todos': {
+          body: 'Ɲɛ ɲɛ projet na ɲɛw sɔrɔ TODO, FIXME ni code minɛ tɛmɛna, o bɛna minɛ ɲuman na fanga ka ɲɛnɲɛ.',
+          title: 'Ɲɛ aw bɛ ka bɛ minɛ tɛmɛ'
+        },
+        'recap-session': {
+          body: 'Sɔrɔmali ɲɛ sɛnsɛn kɛnɛna ɲɛ [topic]: minɛ bɛna fanga ɲɛ diski la, minɛ bɛna kɛmɛ dɔɔn dɔrɔn, o bɛna minɛ bɛ ka fɔlɔ kɛfɛyɛrɛ.',
+          title: 'Ka session laban kɔsɛbɛn'
+        },
+        'catch-up-changes': {
+          body: 'Ka jira n ye mun yɛlɛma nin repo kɔnɔ bɔ [donni wala commit] la, ka jɔyɔrɔ yɛlɛmaw ni koodi labɛnni ni sɛbɛnnikɛcogo yɛlɛmaw ka danfara.',
+          title: 'Yiriwa nyininyala'
+        },
+        'restore-context': {
+          body: "Ben n'ka contextu fura [task] ma repo ani notes kuma: mun be kɛ, cogo di ka a taga, ani minnu be kɛ k'a kaba.",
+          title: 'Contextu fura'
+        },
+        'code-review': {
+          body: "Yiriwa nyininyala k'a kura k'a kura k'a kura: minnu be kɛ, minnu t'a la, ani tests minnu t'a la. I bɛnna k'a fɔ cogo di, file ani line ma.",
+          title: 'Koodi sɛgɛsɛgɛli'
+        },
+        'implementation-plan': {
+          body: "Implementation plan kura k'a kura k'a kura sani k'a kɛ: files, yiriwa cogo, risks, ani cogo di ka k'a kura.",
+          title: 'Kɛcogo ɲɛnabɔ'
+        },
+        'explain-this': {
+          body: "I fɔ cogo di ka mun kɛ ani i yila key files ma: entry point, data flow, ani minnu t'a kura.",
+          title: 'Code innu fɔ'
+        },
+        'write-tests': {
+          body: "Tests minnu t'a la kura, n'a fana be kɛ sani k'a fura. I kɛ a ani i yila output ma.",
+          title: "Tests minnu t'a la kura"
+        },
+        'find-bug': {
+          body: "I yila minnu be [symptom] kɛ. I kura hypothesis kelen kelen, i fura a, ani o kuma k'a kura.",
+          title: 'Bug yila'
+        },
+        'tighten-diff': {
+          body: "Yiriwa nyininyala k'a kura k'a kura k'a kura k'a kura. I fɔ minnu i bɛ bɔ ani cogo di.",
+          title: "Diff kura k'a kura"
+        },
+        'scaffold-feature': {
+          body: 'Scaffold [feature] end to end: data model, entry point, tests ani docs. I fɔ file kelen kelen minnu i bɛ kura.',
+          title: 'Feature scaffold kura'
+        },
+        'write-readme': {
+          body: 'README kura project in ma: mun be kɛ, cogo di ka a kɛ, cogo di ka a fura, ani limits minnu be.',
+          title: 'README kura'
+        },
+        'api-endpoint': {
+          body: 'Endpoint kura [resource] ma: route, validation, error cases ani test kelen kelen. I kura patterns minnu be.',
+          title: 'Endpoint kura'
+        },
+        'ui-component': {
+          body: 'Build [component] primitives minnu be: states loading, empty, error ani full, ani keyboard access.',
+          title: 'UI component build kura'
+        },
+        'sample-data': {
+          body: 'Sample data kura [entity] ma: 20 rows minnu be edge cases yila minnu UI bɛ fura.',
+          title: 'Sample data kura'
+        },
+        'rename-across': {
+          body: "Banyi [old name] k'a kɛ [new name] ye yen fana a bɛ, tests, docs k'a kɛ config ma. A ɲumanya dɔn sate a banyi.",
+          title: 'Banyi kɔrɔmakan bɛɛ la'
+        },
+        'extract-function': {
+          body: "Jɛ [block] k'a kɛ function sumaya ye test ma. A kuma kɛnɛya k'a fɔ mun na sumaya nin ka ɲuman",
+          title: 'Extract function'
+        },
+        'migrate-api': {
+          body: "Yɛlɛma [call site] ka kɛ [new API] ye. A fɔ mun na a kɛra kuman, k'a kɛ test ma",
+          title: 'Yɛlɛma API kura kan'
+        },
+        'update-deps': {
+          body: "Update [dependency] ka kɛ version kura ye, a kɛ checks, k'a fɔ mun na a kɛra kuman",
+          title: 'Ka dɛpandansiw yɛlɛma'
+        },
+        'format-pass': {
+          body: "Kɛ formatter [path] kan k'a kɛ commit kelen ye. A dɔn ko formatting dɔn don",
+          title: 'Ka sɛbɛnnikɛcogo dɔrɔn kɛ'
+        },
+        'tour-codebase': {
+          body: "N'a dɔn k'a fɔ mun na codebase in bɛ kɛ: file duuta (5) min bɛ a dɔn, a kɛ a kɛnɛya la, sentence kelen kelen",
+          title: 'Ka koodi kɔnɔ taama'
+        },
+        'teach-concept': {
+          body: "N'a dɔn [concept] kan, k'a kɛ [related thing] kɔfɛ, example kelen na k'a fɔ mun na a bɛ kɛ",
+          title: 'Ka n kalan kɔnɔkow la'
+        },
+        'trace-dataflow': {
+          body: "A dɔn [value] k'a fɔ mun na a bɛ bɔ, yɛrɛ k'a fɔ mun na a bɛ kɛ. A fɔ file k'a fɔ function",
+          title: 'Ka data bɔcogo nɔɔ ta'
+        },
+        'quiz-me': {
+          body: "N'a kɛ quiz [topic] kan, question duuta (5) min bɛ kɛ kuman, k'a fɔ mun na n'ma",
+          title: 'Ka n ɲininka'
+        },
+        'reading-list': {
+          body: "N'a fɔ reading list [topic] kan: primary sources dɔn, k'a fɔ mun na a bɛ fɔ",
+          title: 'Ka kalan listi labɛn'
+        },
+        'profile-hotpath': {
+          body: "Profile [path or function] k'a fɔ top three costs. A kɛ mɔgɔ k'a dɔn k'a fɔ mun na a bɛ kɛ",
+          title: 'Ka sira teli profili'
+        },
+        'reduce-tokens': {
+          body: "Kɛ [prompt or request] token cost k'a kɛ a kuman ye, nka a kuman k'a fɔ. A dɔn sate a banyi",
+          title: 'Jaabi token kɛra'
+        },
+        'cache-plan': {
+          body: "Design cache [call]: key, invalidation, staleness risk k'a fɔ test min bɛ a dɔn",
+          title: 'Ɲɛn cache dɔɔ'
+        },
+        'query-tuning': {
+          body: 'Ɲɛn [query] ka fana nɔgɔ, o wa plan bɛɛ fɔ ni kɛn ɲɛ. Ni plan ma sɛmɛntɛ, i fo kɛn o dɔɔ ka stop.',
+          title: 'Lajɛ query'
+        },
+        'bundle-size': {
+          body: 'Kɛn [bundle] ka bon [size] la, o dɔn kɛn ye? O dɔn bɔ, ka comportement ma sɛmɛntɛ. Ka [size] difɛrɛnsi prove.',
+          title: 'Jaabi bundle bon'
+        },
+        'set-tone': {
+          body: 'Dɔɔnin ɲɛ, i na so jaabi [tone, e.g. blunt and short] la. Ka code ni commits kɛ English la.',
+          title: 'Lajɛ ton'
+        },
+        'set-format': {
+          body: 'So jaabi bɛɛ fɔ ni kɛn ɲɛ, o bɛɛ kɛn ɲɛw mɛn kɛn sɔbɔ ni tɛmɛnen. Ka preamble ni ka summary kɛn fin na.',
+          title: 'Lajɛ jaabi format'
+        },
+        'define-boundaries': {
+          body: 'Ɲɛn ka remember ye rules fɔ projeti sɔfɛma: [do this] bɛɛ bɛ, [do that] ma bɛ. O kɛ fɔ ka kɛn ɲɛntɛya.',
+          title: 'Lajɛ ka bɛ ni ka ma bɛ'
+        },
+        'remember-context': {
+          body: 'Nin mara kunnafoni bɛ jɛ la: [fact]. A baara don sesɔn nataw la, i kana ɲininka.',
+          title: 'Nin kunnafoni hakili la'
+        },
+        'explain-my-style': {
+          body: 'Kalan n ka mensaji labanw, ka n ka baarakɛcogo ɲɛfɔ ni kɔnɔmɔgɔ duuru ye, o kɔ, ka fɔ n ye i ka mun falen walisa a ka bɛn a ma.',
+          title: 'Kalan n ka baarakɛcogo.'
+        },
+        'release-checklist': {
+          body: 'Sɛbɛn bɔli sɛgɛsɛgɛli lisiti [version] ye: mun bɛ sɛgɛsɛgɛ, mun bɛ bɔ, mun bɛ jira, ani seginkɔli daminɛ.',
+          title: 'Bɔli sɛgɛsɛgɛli lisiti'
+        },
+        'migration-plan': {
+          body: 'Sɛbɛn migirasiyɔn ɲɛna [change] ye: taabolo ɲɔgɔn kɔ, mun bɛ kɛ siɲɛ fila la ka kisi, ani cogo min na i bɛ kɔnɔmɔgɔ sɛgɛsɛgɛ.',
+          title: 'Migirasiyɔn ɲɛna'
+        },
+        'test-plan': {
+          body: 'Sɛbɛn sɛgɛsɛgɛli ɲɛna [feature] ye: kɛsɛw minnu nafa bɛ, sɛgɛsɛgɛli kelen kelen, ani min na i bɛ sɛbɛn fɔlɔ.',
+          title: 'Sɛgɛsɛgɛli ɲɛna'
+        },
+        'risk-register': {
+          body: 'Lisiti faratiw [plan] la: a bɛ se ka kɛ cogo, a nɔgɔndili, ani jira fɔlɔ min sɔngɔ ka dɔgɔ kosɛbɛ, bɛɛ ye.',
+          title: 'Faratiw sɛbɛn'
+        },
+        'rollback-plan': {
+          body: 'Sɛbɛn seginkɔli ɲɛna [change] ye: seginkɔli taabolo tigitigi, data mun bɛ kan ka mara, ani cogo min na i bɛ jira seginkɔli baara kɛla.',
+          title: 'Seginkɔli ɲɛna'
+        },
+        'debug-repro': {
+          body: 'Kɛ [bug] minnu ka kuman kuman kɛ, ani sumunu ko a tɛ kɛ. Tɛ kɛnɛya kɛ sisan k’a sɔrɔ ko repro in ka bɛn.',
+          title: 'Kɛ repro in'
+        },
+        'read-stacktrace': {
+          body: 'Xanu stack trace in, hakili kɛ k’a sɔrɔ frame dɔrɔn min bɛ an na, ani hakili kɛ k’a sɔrɔ ko code in bɛ mun na sisan.',
+          title: 'Xanu stack trace in'
+        },
+        'flaky-test': {
+          body: 'A sɔrɔ mun na [test] in tɛ bɛn: timing don, shared state don, walima environment don? A fɔ, ani k’a kɛnɛya.',
+          title: 'Kɛnɛya test min tɛ bɛn'
+        },
+        'env-diff': {
+          body: 'Compare environment min na [thing] bɛ kɛ, ani environment min na a tɛ kɛ: versions, paths, env vars, permissions.',
+          title: 'Sɛgɛnsiyɔnw ɲɔgɔn sɛgɛ'
+        },
+        'recover-state': {
+          body: 'State in bɛ kɛnɛya tɛ: [symptom]. A sɔrɔ mun na ka bɛn, a kɛ backup, ani k’a kɛnɛya dɔrɔn dɔrɔn.',
+          title: 'Kɛnɛya state min bɛ kɛnɛya tɛ'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Ajanw',

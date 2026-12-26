@@ -2277,7 +2277,297 @@ ${mode}-p nalinginnaasumik inissitaa atorumallugu imaqartinnagu qimallugu.`,
     previewLabel: label => `Takussutissiaq ${label}`,
     couldNotPreview: label => `${label} takunneqarsinnaanngilaq`,
     removeAttachment: label => `Fjeruk ${label}`,
-    url: 'URL…'
+    url: 'URL…',
+    promptLab: {
+      title: 'Prompt-kaallortoq',
+      description: 'Sooruj, temaq malik takornagu, imaluunniit nammineq prompt-ijat nallitigut.',
+      searchPlaceholder: 'Prompt-it sooruj',
+      saved: 'Nallita prompt-it',
+      savedEmpty: 'Taamaannami nallita prompt-it aamma tassa',
+      topicsTitle: 'Temat',
+      showLess: 'Aqqiinnerit aallatigut',
+      showMore: 'Wajjettenni aallatigut',
+      filterAll: 'Tamarmik',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Nammineq',
+      empty: 'Prompt-ijat takornatigut',
+      emptyHint: 'Allat temaq aallatigut imaluunniit sooruj eritigut.',
+      newPrompt: 'Prompt nutaaq',
+      newPromptTitle: 'Niqinneq',
+      newPromptBody: 'Prompt-ijut teksti [placeholders]-inik',
+      savePrompt: 'Prompt nallitigut',
+      cancelPrompt: 'Atsiinnarigut',
+      bookmark: 'Prompt-ijut bookmark-igut',
+      unsavePrompt: 'Bookmark-igut aigigut',
+      removePrompt: 'Prompt qaartigut',
+      suggestedByCore: 'OpenAmer-imit innersuggeqta',
+      createdByYou: 'Nammineq pilatigut',
+      insertHint: 'on prompt-ijut composer-ijut ilaliutigut',
+      topics: {
+        analyze: 'Analisigut',
+        ask: 'Apaja',
+        assist: 'Aalajange',
+        followUp: 'Malegga',
+        code: 'Kode',
+        create: 'Pikior',
+        edit: 'Alliitu',
+        learn: 'Tigga',
+        optimize: 'Optimeere',
+        personalize: 'Personaliseere',
+        prepare: 'Najammat',
+        troubleshoot: 'Nappaallugu'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Qeqqerlugu AI-imi atassuut analysis-imi manual analysis-imi [purpose]-mi: piffik, tunngasussuat ilaatiginnartoq, qangaq atassuut nallunartoq.',
+          title: 'Qeqqerlugu AI-imi manual analysis-imi'
+        },
+        'compare-options': {
+          body: 'Piffik hittuut [Option A]-mi [Option B]-mi [project]-mi kina kriterium-mi, kingorna siunnersuteq sume sapersuaat.',
+          title: 'A-mit B-mit qeqqerlugu'
+        },
+        'compare-history': {
+          body: 'Qeqqerlugu [projects or approaches]-mi [time range]-mi qangaq ilisimasaat, kingorna tamarmik ilisimasaat atassuut.',
+          title: 'Qeqqerlugu ilisimasaat kingornat'
+        },
+        'summarize-differences': {
+          body: 'Nassuarlugu [tool 1]-mi [tool 2]-mi [use case]-mi nallunaiut aleqqut tabel-imi: qeqqarsuaq, kiisami, soqutigi, sapiit.',
+          title: 'Nassuarlugu atassuut nallunaiut'
+        },
+        'root-cause': {
+          body: 'Qeqqar [symptom]-mi kingorna aleqqut asapiit-imit. Tamarmik hypothesis-imi siunnersuteq check-imi allattuut nallunartoq.',
+          title: 'Aleqqut asapiit-imit'
+        },
+        'measure-claim': {
+          body: 'Naaq [claim]. Kingorna measurement-imi siunnersuteq allattuut nallunartoq, kingorna run-igi number-imi takulugu.',
+          title: 'Claim-imi measurement-imi allattuut'
+        },
+        'clarify-scope': {
+          body: 'Implementere [task]-mi sume kingorna, apaja nunan uuttut design-imi nallunaiut nallunartoq apajai.',
+          title: 'Pisussat pisussat'
+        },
+        'challenge-assumptions': {
+          body: "List alle aamassat, mattaani plaani [area] pillugu taasisarpoq. Kina markker, soqqiit tamarmik ila'pput, aamassat kina aamassat.",
+          title: 'Qanittut aamassat saqqummik saqqutigikkat'
+        },
+        'whats-missing': {
+          body: 'Manna piumasaa, [goal] pialat nungatussa? Takussut, testit, dokumentatsioni kina kinaallitsinermi piumasaat nallunakka.',
+          title: 'Manna piumasaa'
+        },
+        'decision-record': {
+          body: 'Allatujugut decisioni takussut [decision] pillugu: konteksti, siunnersuisut, vali, kingornat, allattuqut.',
+          title: 'Allatujugut decisioni takussut'
+        },
+        'second-opinion': {
+          body: 'Skeptisk reviewer-utut [plan or code] pillugu takusar. Sumi nalluusut sumigutsoq, aamma qangiqsiut qangaqsaq?',
+          title: 'Nallunakka oqaaseq'
+        },
+        'plan-my-day': {
+          body: 'Suliissut arbejd projukti kina kingornat sorterlutik, una taamaattut pingasut, mat uanga una ulluusima pialasugut, sallunni.',
+          title: 'Planer min ulluaq'
+        },
+        'summarize-thread': {
+          body: 'Oqaaseq takusar: decisionit, suliissut, sooq una. 150 orsii ataani.',
+          title: 'Oqaaseq takusar'
+        },
+        'draft-reply': {
+          body: 'Allattuqut [message] pillugu min oqaasit: nangneq, takussut, filler puuluun. Nallunakka taamaattut, mat uanga ilissi.',
+          title: 'Allattuqut'
+        },
+        checklist: {
+          body: 'Ilaliusugut [goal] sorteret checklistimut, takussinermi kullat kullami, taamaattun takussut puuluun pialat markkerlunneq.',
+          title: 'Ilaliusugut kina checklistimut'
+        },
+        'meeting-notes': {
+          body: 'Ilaliusugut takussat actionitut, pigaliussaq kina kingmanneruaq, sooq suliissut.',
+          title: 'Takussat actionitut'
+        },
+        'resume-work': {
+          body: "Projukti present state takusar, qangaqerlugu sumi stoppai, mat ila'pput, aamma kingmanneruaq.",
+          title: 'Sumi stoppai kingmanneruaq'
+        },
+        'find-open-todos': {
+          body: 'Projukti sujuk TODO, FIXME kina halvdel code paths, sooq riski sorterlutik.',
+          title: 'Suliissut nallunakka'
+        },
+        'recap-session': {
+          body: 'Naammasit [topic] pillugu takusar: mat diskimi allattuqut, mat kalluunniit, mat proof taamaattun.',
+          title: 'Naammasit takusar'
+        },
+        'catch-up-changes': {
+          body: 'Repo kina mat [date or commit] mat allattuqut, performatsoq refaktorit formatering kinaallitsinermi.',
+          title: 'Nangussap allanguinat'
+        },
+        'restore-context': {
+          body: 'Nangaqqiit nassiissusaa [task]-mi repo-nerit aamma allattumi: sooq uanga, sooq testiginneq, aamma sumi nangussalluni.',
+          title: 'Nangaqqiit nassiissusaa'
+        },
+        'code-review': {
+          body: 'Naligai allannguineq regressiunit, iggut allatigiissat aamma testiginneqat. Nassiussat nassiutaiqat sooq annertut, filimi aamma line-mi.',
+          title: 'Kode review'
+        },
+        'implementation-plan': {
+          body: 'Allattukut implementation plan-imik aamma kode-nerit aallajangiinnartoq: filit, allanguinarneri ordine, risit, aamma sooq skrid-imik verifiginneq.',
+          title: 'Aammassuseq plan'
+        },
+        'explain-this': {
+          body: 'Explainer sooq uanga, aamma nangaqsiut filit: entry point, data flow, aamma sooq ilisimasaq.',
+          title: 'Explainer kode'
+        },
+        'write-tests': {
+          body: 'Allattukut testiginneqat allannguineq-nerit missing, aamma ilaat testi sooq ajornartoq fix-neruput. Runnerit aamma output-nerit nassiutigik.',
+          title: 'Allattukut missing testiginneqat'
+        },
+        'find-bug': {
+          body: 'Nangiit sooq [symptom] happens. Hypotesis-imik ataani at a time, sooq proof- or kill-imik measurement-imik, aamma code-nerit allannguinissut aamma taamaattut.',
+          title: 'Nangiit bug'
+        },
+        'tighten-diff': {
+          body: 'Allannguineq-nerit diff-imik minnerpaaq sooq problem-nerit solves. Nassiutigik sooq ilangiinnartoq aamma sooq.',
+          title: 'Diff minnerpaaq'
+        },
+        'scaffold-feature': {
+          body: 'Scaffold [feature] end to end: data model, entry point, testiginneqat aamma dokumentit. Nioqteq filit tamarmik.',
+          title: 'Scaffold feature'
+        },
+        'write-readme': {
+          body: 'Allattukut README project-nerut: sooq uanga, sooq run-it, sooq verifiginneq uanga, aamma limitit.',
+          title: 'Allattukut README'
+        },
+        'api-endpoint': {
+          body: 'Endpoint-imik add [resource]-mi: route, validering, error case-it aamma testi case-imik. Erualait follow.',
+          title: 'Endpoint add'
+        },
+        'ui-component': {
+          body: '[component] build existing primitives-imik: loading, empty, error aamma full states, aamma keyboard access.',
+          title: 'UI component build'
+        },
+        'sample-data': {
+          body: 'Sample data realistic [entity]-mi: 20 row-it sooq edge case-it UI-nerit ajornartoq.',
+          title: 'Sample data generate'
+        },
+        'rename-across': {
+          body: 'Aammaatigut [old name] [new name]-mut tamatuma qullissatut atorlugit, pitsiginnittut, ataqqutitut imaluunniit config-itut. Allanersoq listia aapputit.',
+          title: 'Aammaatigut codebase-imi'
+        },
+        'extract-function': {
+          body: 'Extract [block] function-imik ateqartumik pitsiginnittumik. Atorluarneq aammaatigut imaluunniit atoraatigut, ateqarfik qanoq piummat oqilugu.',
+          title: 'Extract function'
+        },
+        'migrate-api': {
+          body: 'Migrate [call site] [new API]-mut. Allanneqatigiit tamatuma listia aapputit pitsiginnittumik.',
+          title: 'Migrate nutaaq API-mut'
+        },
+        'update-deps': {
+          body: 'Update [dependency] nutaamik version-imut, checks-it atorluarit, allanneqatigiit tamatuma diff-imik aapputit.',
+          title: 'Aammassuseq qallunaat'
+        },
+        'format-pass': {
+          body: 'Formatter [path]-mi commit-imik atorsillugu, allanneqatigiit nutaat liorluarneqarutikku. Diff-it formatting-imik takulettissutit.',
+          title: 'Formatter-illu pass'
+        },
+        'tour-codebase': {
+          body: 'Codebase-imi aapputit: 5 file-it tamatuma qullissatut atorlugit, order-imik, oqutit aapputit.',
+          title: 'Codebase-illu qallunaat'
+        },
+        'teach-concept': {
+          body: 'Aliisut [concept] ilinniartut [related thing]-mik atorsillugu, example-imik imaluunniit trap-imik.',
+          title: 'Concept-illu allami'
+        },
+        'trace-dataflow': {
+          body: 'Trace [value] system-imi atorlugit, qullissatut atorlugit. File-it function-it aapputit.',
+          title: 'Data flow-illu allami'
+        },
+        'quiz-me': {
+          body: 'Quiz [topic]-mik 5 spurgutik, allanneqatigiit tamatuma oqilugu.',
+          title: 'Quiz-illu allami'
+        },
+        'reading-list': {
+          body: 'Reading list [topic]-mik: primary sources-it, qanoq atorlugit aapputit.',
+          title: 'Reading list-illu allami'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] 3 costs-it numbers-imik aapputit. Allanneqatigiit tamatuma measurement-imik.',
+          title: 'Hot path-illu allami'
+        },
+        'reduce-tokens': {
+          body: 'Token cost [prompt or request]-mi 50%-mut allanneqatigiit. Before imaluunniit after-it aapputit.',
+          title: 'Token cost-illu allami'
+        },
+        'cache-plan': {
+          body: 'Design cache [call]-mut: key, invalidation, staleness risk imaluunniit test-it aapputit.',
+          title: 'Cache-illu allami'
+        },
+        'query-tuning': {
+          body: '[query] allami, plan-illu pisussat pisussat allami. Plan-illu allami, allami.',
+          title: 'Query-illu allami'
+        },
+        'bundle-size': {
+          body: '[bundle] allami [size] allami, allami. Size difference-illu allami.',
+          title: 'Bundle-illu allami'
+        },
+        'set-tone': {
+          body: 'Ilinniartoq allami [tone, e.g. blunt and short]. Code-illu commits-illu English-illu allami.',
+          title: 'Tone-illu allami'
+        },
+        'set-format': {
+          body: 'Result-illu allami, three supporting lines-illu allami. No preamble, no summary-illu allami.',
+          title: 'Answer format-illu allami'
+        },
+        'define-boundaries': {
+          body: 'Rules-illu allami, always [do this], never [do that]. Apply them without asking again.',
+          title: 'Do-illu do not-illu allami'
+        },
+        'remember-context': {
+          body: 'Durable context-illu allami: [fact]. Use it in future sessions without asking.',
+          title: 'Context-illu allami'
+        },
+        'explain-my-style': {
+          body: 'Last messages-illu allami, working style-illu five points-illu allami, then tell me what you should change to fit it.',
+          title: 'Naalaki style-ut'
+        },
+        'release-checklist': {
+          body: '[version]-mi release-mik checklist-imik atuarsillugu: imaluarpoq, imaluarpoq, imaluarpoq, imaluarpoq.',
+          title: 'Utaqqissutit checklist'
+        },
+        'migration-plan': {
+          body: '[change]-mi migration-mik plan-imik atuarsillugu: pisutit, imaluarpoq, imaluarpoq.',
+          title: 'Nuutaanneq plan'
+        },
+        'test-plan': {
+          body: '[feature]-mi test-mik plan-imik atuarsillugu: imaluarpoq, imaluarpoq, imaluarpoq.',
+          title: 'Pingartuttuunneq plan'
+        },
+        'risk-register': {
+          body: '[plan]-mi risk-it: imaluarpoq, imaluarpoq, imaluarpoq.',
+          title: 'Risiko-rubrett'
+        },
+        'rollback-plan': {
+          body: '[change]-mi rollback-mik plan-imik atuarsillugu: imaluarpoq, imaluarpoq, imaluarpoq.',
+          title: 'Atuarsimanneq plan'
+        },
+        'debug-repro': {
+          body: '[bug]-mik reproduction-imik imaluarpoq.',
+          title: 'Reproduction build'
+        },
+        'read-stacktrace': {
+          body: 'Stack trace-imik atuarsillugu, imaluarpoq, imaluarpoq.',
+          title: 'Stack trace atuarsigut'
+        },
+        'flaky-test': {
+          body: '[test]-mi flaky-mik imaluarpoq: imaluarpoq, imaluarpoq, imaluarpoq.',
+          title: 'Flaky test qaqqut'
+        },
+        'env-diff': {
+          body: '[thing]-mi environment-it imaluarpoq: imaluarpoq, imaluarpoq, imaluarpoq, imaluarpoq.',
+          title: 'Environments takuuttut'
+        },
+        'recover-state': {
+          body: 'State-imik imaluarpoq: [symptom]. Imaluarpoq, imaluarpoq, imaluarpoq.',
+          title: 'Broken state nuussut'
+        }
+      }
+    }
   },
   statusStack: {
     coding: {

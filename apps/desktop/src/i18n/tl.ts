@@ -1780,6 +1780,296 @@ Iwanang blangko para panatilihin ang default na ${mode}.`,
         description: 'Ipaliwanag kung paano gumagana ang piniling code at ituro ang mahahalagang file.',
         text: 'Pakipaliwanag kung paano ito gumagana at ituro sa akin ang mahahalagang file.'
       }
+    },
+    promptLab: {
+      title: 'Lab ng prompt',
+      description: 'Maghanap, mag-browse ayon sa paksa, o i-save ang sarili mong mga prompt.',
+      searchPlaceholder: 'Maghanap ng prompt',
+      saved: 'Mga naka-save na prompt',
+      savedEmpty: 'Wala pang naka-save na prompt',
+      topicsTitle: 'Mga paksa',
+      showLess: 'Ipakita ang mas kaunti',
+      showMore: 'Ipakita ang higit pa',
+      filterAll: 'Lahat',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Akin',
+      empty: 'Walang tumutugmang prompt',
+      emptyHint: 'Pumili ng ibang paksa o i-clear ang paghahanap.',
+      newPrompt: 'Bagong prompt',
+      newPromptTitle: 'Pamagat',
+      newPromptBody: 'Teksto ng prompt na may [mga placeholder]',
+      savePrompt: 'I-save ang prompt',
+      cancelPrompt: 'Kanselahin',
+      bookmark: 'I-bookmark ang prompt',
+      unsavePrompt: 'Alisin ang bookmark',
+      removePrompt: 'Burahin ang prompt',
+      suggestedByCore: 'Iminungkahi ng OpenAmer',
+      createdByYou: 'Ginawa mo',
+      insertHint: 'Ang pag-click sa isang prompt ay naglalagay nito sa composer',
+      topics: {
+        analyze: 'Suriin',
+        ask: 'Magtanong',
+        assist: 'Tumulong',
+        followUp: 'Sundan',
+        code: 'Kodiguhin',
+        create: 'Gumawa',
+        edit: 'Baguhin',
+        learn: 'Matuto',
+        optimize: 'I-optimisa',
+        personalize: 'I-personalisa',
+        prepare: 'Maghanda',
+        troubleshoot: 'Suriin ang problema'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Ihambing ang pagsusuring tinutulungan ng AI sa manwal na pagsusuri para sa [purpose]: kalakasan, hindi nakikitang puwang, at aling paraan ang nananalo sa aling kaso.',
+          title: 'Ihambing ang AI sa manwal na pagsusuri'
+        },
+        'compare-options': {
+          body: 'Ilista ang mga kalamangan at kahinaan ng [Option A] at [Option B] para sa [project] gamit ang parehong pamantayan, pagkatapos ay magrekomenda ng isa kasama ang dahilan.',
+          title: 'Timbangin ang mga opsyon A at B'
+        },
+        'compare-history': {
+          body: 'Ihambing ang pagganap ng [projects or approaches] sa [time range] at kunin ang mga aral na naaangkop pa rin.',
+          title: 'Ihambing ang nakaraang pagganap'
+        },
+        'summarize-differences': {
+          body: 'Ibuod ang mga pangunahing pagkakaiba ng [tool 1] at [tool 2] para sa [use case] sa isang talahanayan: kakayahan, gastos, pagsisikap, panganib.',
+          title: 'Ibuod ang mga pagkakaiba ng tool'
+        },
+        'root-cause': {
+          body: 'Suriin ang [symptom] at ihiwalay ang tunay na dahilan mula sa pangalawang epekto. Para sa bawat palagay, pangalanan ang pagsusuring magpapabulaan dito.',
+          title: 'Ihiwalay ang sanhi sa sintomas'
+        },
+        'measure-claim': {
+          body: 'Ang pahayag ko ay [claim]. Tukuyin ang eksaktong pagsukat na magpapatunay o magpapabulaan nito, pagkatapos ay patakbuhin ito at iulat ang numero.',
+          title: 'Gawing pagsukat ang isang pahayag'
+        },
+        'clarify-scope': {
+          body: 'Bago mo ipatupad ang [task], itanong sa akin ang limang tanong na ang mga sagot ang pinakamalaki ang maidudulot na pagbabago sa disenyo.',
+          title: 'Linawin bago bumuo'
+        },
+        'challenge-assumptions': {
+          body: 'Ilista ang lahat ng pagpapalagay na ginagawa ng planong ito tungkol sa [area]. Markahan kung alin ang beripikado at alin ang hula.',
+          title: 'Ilahad ang mga nakatagong pagpapalagay'
+        },
+        'whats-missing': {
+          body: 'Ano ang kulang dito para masabing tapos na ang [goal]? Ilahad nang hiwalay ang mga puwang sa ebidensya, pagsubok, dokumentasyon at paghawak ng error.',
+          title: 'Ano pa ang kulang'
+        },
+        'decision-record': {
+          body: 'Magsulat ng maikling talaan ng pasya para sa [decision]: konteksto, mga opsyon na isinaalang-alang, pinili, mga kahihinatnan, at ano ang magpapabaligtad nito.',
+          title: 'Magsulat ng talaan ng pasya'
+        },
+        'second-opinion': {
+          body: 'Kumilos bilang mapanuring tagasuri ng [plan or code]. Saan mo hihulaang unang bibigay ito, at ano ang pinakamurang pananggalang doon?',
+          title: 'Kumuha ng pangalawang opinyon'
+        },
+        'plan-my-day': {
+          body: 'Pagsunod-sunurin ang bukas na trabaho sa proyektong ito ayon sa epekto at piliin ang tatlong dapat kong gawin ngayon, kasama ang dahilan para sa bawat isa.',
+          title: 'Iplano ang araw ko'
+        },
+        'summarize-thread': {
+          body: 'Ibuod ang usapang ito: mga pasyang ginawa, bukas na tanong, at ano ang susunod na mangyayari. Panatilihin ito sa wala pang 150 salita.',
+          title: 'Ibuod ang thread na ito'
+        },
+        'draft-reply': {
+          body: 'Gumawa ng draft ng sagot sa [message] sa aking boses: maikli, makatotohanan, walang palamuti. Sabihin ang isang bagay na kailangan ko pa mula sa kanila.',
+          title: 'Gumawa ng draft ng sagot'
+        },
+        checklist: {
+          body: 'Gawing nakaayos na tseklist ang [goal] na may hakbang sa pagberipika para sa bawat item, para walang maisasabing tapos nang walang ebidensya.',
+          title: 'Gawing tseklist ito'
+        },
+        'meeting-notes': {
+          body: 'Gawing mga gawain na may may-ari at susunod na hakbang ang mga tala na ito, pagkatapos ilista ang hindi pa napagpapasyahan.',
+          title: 'Mga tala tungo sa gawain'
+        },
+        'resume-work': {
+          body: 'Basahin ang kasalukuyang estado ng proyektong ito at sabihin nang eksakto kung saan kami tumigil, ano ang beripikado, at ang nag-iisang susunod na hakbang.',
+          title: 'Ipagpatuloy kung saan kami tumigil'
+        },
+        'find-open-todos': {
+          body: 'Hanapin sa proyektong ito ang TODO, FIXME at mga kalahating tapos na code path, pagkatapos i-rank ang mga ito ayon sa panganib kung pabayaan.',
+          title: 'Hanapin ang mga bukas na dulo'
+        },
+        'recap-session': {
+          body: 'Ibuod ang huling session sa [topic]: ano ang nagbago sa disk, ano ang sinabi lamang, at ano pa ang nangangailangan ng patunay.',
+          title: 'Ibuod ang huling session'
+        },
+        'catch-up-changes': {
+          body: 'Ipakita sa akin ang nagbago sa repo na ito mula noong [date or commit] at ihiwalay ang mga pagbabago sa pag-uugali mula sa refactor at formatting.',
+          title: 'Catch up sa mga pagbabago'
+        },
+        'restore-context': {
+          body: 'Rebuild ang aking konteksto para sa [task] mula sa repo at mga tala: ano ang ginagawa nito, paano ito sinusuri, at saan ito karaniwang nagkabigo.',
+          title: 'Ibalik ang aking konteksto'
+        },
+        'code-review': {
+          body: 'Suriin ang kasalukuyang pagbabago para sa mga regression, nawawalang edge case, at kulang na pagsubok. Iulat ang mga natuklasan ayon sa kalubhaan, kasama ang file at linya.',
+          title: 'Pagsusuri ng code'
+        },
+        'implementation-plan': {
+          body: 'Sulat ng maikling plano ng implementasyon bago pumutol ng code: mga file, pagkakasunod ng mga pagbabago, mga panganib, at paano sinusuri ang bawat hakbang.',
+          title: 'Plano ng implementasyon'
+        },
+        'explain-this': {
+          body: 'Paliwanag kung paano ito gumagana at ituro ako sa mga pangunahing file: entry point, daloy ng data, at ang hindi halata na bahagi.',
+          title: 'Paliwanag ang code na ito'
+        },
+        'write-tests': {
+          body: 'Sulat ang mga pagsubok na kulang sa pagbabagong ito, kasama ang isa na nagpapaligo bago ang ayos. Patakbuhin ang mga ito at ipakita ang output.',
+          title: 'Sulat ang mga nawawalang pagsubok'
+        },
+        'find-bug': {
+          body: 'Hanapin kung bakit nangyayari ang [symptom]. Bumuo ng isang hipotesis sa isang beses, patunayan o patayin ito sa pamamagitan ng sukat, at saka lamang baguhin ang code.',
+          title: 'Hanapin ang bug'
+        },
+        'tighten-diff': {
+          body: 'Bawasan ang pagbabagong ito sa pinakamalaking diff na lutasin ang problema. Ilista ang mga iaalala mo at bakit.',
+          title: 'Dahilan maliit ang diff'
+        },
+        'scaffold-feature': {
+          body: 'Scaffold ng [feature] mula hanggang dulo: modelo ng data, entry point, pagsubok at docs. Pangalanan ang bawat file na gagawin mo.',
+          title: 'Scaffold ng isang feature'
+        },
+        'write-readme': {
+          body: 'Sulat ang README para sa proyektong ito: ano ang ginagawa nito, paano ito tatakbuhin, paano masusuri kung gumagana ito, at ang mga kilalang limitasyon.',
+          title: 'Sulat ang README'
+        },
+        'api-endpoint': {
+          body: 'Magdagdag ng endpoint para sa [resource]: ruta, pagpapatunay, mga sitwasyon ng error at isang pagsubok bawat sitwasyon. Sundan ang mga umiiral na pattern.',
+          title: 'Magdagdag ng endpoint'
+        },
+        'ui-component': {
+          body: 'Gumawa ng [component] gamit ang mga umiiral na primitibo: mga estado para sa loading, walang laman, error at puno, at access gamit ang keyboard.',
+          title: 'Gumawa ng UI component'
+        },
+        'sample-data': {
+          body: 'Gumawa ng makatotohanang sample data para sa [entity]: 20 row na naglalantad sa mga edge case na dapat tiyakin ng UI.',
+          title: 'Gumawa ng sample data'
+        },
+        'rename-across': {
+          body: 'Palitan ang pangalan ng [old name] sa [new name] sa lahat ng lugar na ginagamit ito, kasama ang mga test, dokumento, at config. Ipakita ang listahan bago mag-edit.',
+          title: 'Palitan ang pangalan sa buong codebase'
+        },
+        'extract-function': {
+          body: 'Ilabas ang [block] sa isang function na may pangalan at may test. Panatilih ang parehong pag-uugali at ipaliwanag kung bakit angkop ang pangalan.',
+          title: 'Ilabas ang isang function'
+        },
+        'migrate-api': {
+          body: 'Ilipat ang [call site] sa [new API]. Ilista ang lahat ng pagkakaiba sa pag-uugali at saklawin ang bawat isa sa isang test.',
+          title: 'Ilipat sa bagong API'
+        },
+        'update-deps': {
+          body: 'I-update ang [dependency] sa pinakabagong compatible na bersyon, patakbuhin ang mga pagsusuri, at iulat ang nasira kasama ang diff na naging ayos.',
+          title: 'I-update ang mga dependency'
+        },
+        'format-pass': {
+          body: 'Patakbuhin ang formatter sa [path] bilang hiwalay na commit para mabasa ang susunod na tunay na pagbabago. Ipakita na ang diff ay formatting lamang.',
+          title: 'Formatter lamang na pass'
+        },
+        'tour-codebase': {
+          body: 'Bigyan ako ng paglalakbay sa pagbasa ng codebase na ito: ang limang file na pinakamahusay na nagpapaliwanag dito, sa tamang pagkakasunod, at isang pangungusap bawat isa.',
+          title: 'Maglakbay sa codebase'
+        },
+        'teach-concept': {
+          body: 'Ituro sa akin ang [concept] mula sa alam ko na tungkol sa [related thing], kasama ang isang halimbawang naisagawa at isang bitag.',
+          title: 'Ituro sa akin ang konsepto'
+        },
+        'trace-dataflow': {
+          body: 'Sundan ang [value] mula sa pagpasok nito sa sistema hanggang sa pagtatago at pagpapakita nito. Bilangin ang bawat yugto ayon sa file at function.',
+          title: 'Sundan ang daloy ng datos'
+        },
+        'quiz-me': {
+          body: 'Bigyan ako ng pagsusulit sa [topic] na may limang tanong na lalong unti nang mahirap, pagkatapos ay ipaliwanag ang mga hindi ko naibigay.',
+          title: 'Bigyan ako ng pagsusulit'
+        },
+        'reading-list': {
+          body: 'Bigyan ako ng maikling listahan ng babasahin sa [topic]: muna ang mga primary source, at sa bawat isa kung ano ang sinasagot nito at kung ano ang hindi.',
+          title: 'Pumili ng listahan ng babasahin'
+        },
+        'profile-hotpath': {
+          body: "I-profile ang [path or function] at banggitin ang tatlong pinakamataas na gastos kasama ang mga numero. Huwag baguhin ang anuman hangga't hindi pa na-uulit ang sukat.",
+          title: 'I-profile ang hot path'
+        },
+        'reduce-tokens': {
+          body: 'Bawasan ng half ang gastos na token ng [prompt or request] nang hindi nawawala ang mga bahagi na nagbabago ng sagot. Ipakita ang bago at pagkatapos.',
+          title: 'Bawasan ang gastos na token'
+        },
+        'cache-plan': {
+          body: 'Disenyoin ang cache para sa [call]: key, invalidation, panganib ng pagiging luma, at ang test na nangangibaduhan na hindi maaaring may baseng pagbasa.',
+          title: 'Magdagdag ng cache'
+        },
+        'query-tuning': {
+          body: 'Gawing mas mabilis ang [query] at ipakita ang plano bago at pagkatapos. Kung hindi magbabago ang plano, sabihin ito at tumigil.',
+          title: 'Ayusin ang query'
+        },
+        'bundle-size': {
+          body: 'Paliwanag kung ano ang nagpaki-grow ng [bundle] ng [size] at alisin ito nang hindi binabago ang paggana. Ipakita ang pagkakaiba ng laki.',
+          title: 'Bawasan ang bundle'
+        },
+        'set-tone': {
+          body: 'Mula ngayon, sumagot sa [tone, e.g. blunt and short]. Panatilihin sa Ingles ang code at commits.',
+          title: 'Itakda ang tono'
+        },
+        'set-format': {
+          body: 'Sagotin muna ang resulta, pagkatapos ay hindi hihigit sa tatlong linya ng suporta. Walang paunang salita, walang buod sa dulo.',
+          title: 'Itakda ang format ng sagot'
+        },
+        'define-boundaries': {
+          body: 'Tandaan ang mga patakaran na ito para sa proyektong ito: laging [do this], kailanman [do that]. Isagawa ang mga ito nang hindi nagtatanong muli.',
+          title: 'Tukoyin ang dapat at hindi dapat'
+        },
+        'remember-context': {
+          body: 'Itabi ito bilang matibay na konteksto: [fact]. Gamitin sa mga susunod na session nang hindi nagtatanong.',
+          title: 'Tandaan ang kontekstong ito'
+        },
+        'explain-my-style': {
+          body: 'Basahin ang huling mga mensahe ko at ilarawan ang aking paraan ng paggawa sa limang puntos, pagkatapos ay sabihin mo kung ano ang dapat mong baguhin upang umaangkop ito.',
+          title: 'Basahin ang aking estilo'
+        },
+        'release-checklist': {
+          body: 'Isulat ang checklist ng paglabas para sa [version]: ano ang naberipika, ano ang ipinapadala, ano ang ipinapahayag, at ang trigger ng rollback.',
+          title: 'Checklist ng paglabas'
+        },
+        'migration-plan': {
+          body: 'Isulat ang plano ng migrasyon para sa [change]: pagkakasunod ng mga hakbang, ano ang ligtas na tumatakbo nang dalawang beses, at paano beripikahin ang bawat yugto.',
+          title: 'Plano ng migrasyon'
+        },
+        'test-plan': {
+          body: 'Isulat ang plano ng pagsubok para sa [feature]: ang mga kaso na mahalaga, isang test bawat isa, at alin ang isusulat mo muna.',
+          title: 'Plano ng pagsubok'
+        },
+        'risk-register': {
+          body: 'Listahan ang mga panganib ng [plan] kasama ang tsansa, ang epekto, at ang pinakamabuting maagang tanda para sa bawat isa.',
+          title: 'Talaan ng panganib'
+        },
+        'rollback-plan': {
+          body: 'Isulat ang plano ng rollback para sa [change]: eksaktong mga hakbang pabalik, anong datos ang dapat pangalagaan, at paano ipapakita na gumana ang rollback.',
+          title: 'Plano ng rollback'
+        },
+        'debug-repro': {
+          body: 'Gumawa ng pinakamaliit na reproduction ng [bug] at ipakita na bumabagsak ito. Walang fix bago maging maaasahan ang repro.',
+          title: 'Gumawa ng reproduction'
+        },
+        'read-stacktrace': {
+          body: 'Basahin ang stack trace na ito, pangalanan ang unang frame na atin, at sabihin kung anong estado ng code sa puntong iyon.',
+          title: 'Basahin ang stack trace'
+        },
+        'flaky-test': {
+          body: 'Alamin kung bakit pabagu-bago ang [test]: timing ba, shared state, o environment? Iulat ang ebidensya, pagkatapos ayusin ang sanhi.',
+          title: 'Pigilin ang pabagu-bagong test'
+        },
+        'env-diff': {
+          body: 'Ihambing ang environment kung saan gumagana ang [thing] sa kung saan ito nabibigo: versions, paths, env vars, permissions.',
+          title: 'Ihambing ang mga environment'
+        },
+        'recover-state': {
+          body: 'Sira ang estadong ito: [symptom]. Alamin kung ano ang buo pa, i-back up ito, pagkatapos ayusin nang isang hakbang na maaaring i-verify sa isang pagkakataon.',
+          title: 'I-recover ang sirang estado'
+        }
+      }
     }
   },
   desktop: {

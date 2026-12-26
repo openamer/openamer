@@ -1512,6 +1512,296 @@ export const ht = defineLocale({
         description: 'Dimen kòman kòd la travay ak lyen nan fay kèk.',
         text: 'Pliske eksplike kijan sa a travay epi bay mwen lyen nan fay kèk.'
       }
+    },
+    promptLab: {
+      title: 'Laboratwa pòmpt',
+      description: 'Chèche, gade pa sijè, oswa sove pòmpt pa w.',
+      searchPlaceholder: 'Jwenn pòmpt',
+      saved: 'Pòmpt sove',
+      savedEmpty: 'Poko gen pòmpt sove',
+      topicsTitle: 'Sijè',
+      showLess: 'Montre mwens',
+      showMore: 'Montre plis',
+      filterAll: 'Tout',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Pa m',
+      empty: 'Okenn pòmpt pa matche',
+      emptyHint: 'Chwazi yon lòt sijè oswa efase rechèch la.',
+      newPrompt: 'Nouvo pòmpt',
+      newPromptTitle: 'Tit',
+      newPromptBody: 'Tèks pòmpt ak [ranplasan]',
+      savePrompt: 'Sove pòmpt',
+      cancelPrompt: 'Anile',
+      bookmark: 'Mete pòmpt nan favori',
+      unsavePrompt: 'Retire favori',
+      removePrompt: 'Efase pòmpt',
+      suggestedByCore: 'Sijere pa OpenAmer',
+      createdByYou: 'Kreye pa ou',
+      insertHint: 'sou yon pòmpt, li mete l nan konpozitè a',
+      topics: {
+        analyze: 'Analize',
+        ask: 'Mande',
+        assist: 'Asiste',
+        followUp: 'Swivi',
+        code: 'Kòd',
+        create: 'Kreye',
+        edit: 'Modifye',
+        learn: 'Aprann',
+        optimize: 'Rann pi efikas',
+        personalize: 'Pèsonalize',
+        prepare: 'Prepare',
+        troubleshoot: 'Depanaj'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Konpare analiz ki gen asistans AI ak analiz manyèl pou [purpose]: fòs, pwen avèg, epi ki metòd ki pi bon nan ki ka.',
+          title: 'Konpare AI ak analiz manyèl'
+        },
+        'compare-options': {
+          body: 'Lis avantaj ak dezavantaj [Option A] ak [Option B] pou [project] dapre menm kritè yo, epi rekòmande youn ak rezon an.',
+          title: 'Peze opsyon A ak B'
+        },
+        'compare-history': {
+          body: 'Konpare jan [projects or approaches] te pèfòme sou [time range] epi retire leson ki toujou aplikab yo.',
+          title: 'Konpare pèfòmans pase'
+        },
+        'summarize-differences': {
+          body: 'Rezime prensipal diferans ki genyen ant [tool 1] ak [tool 2] pou [use case] nan yon tablo: kapasite, pri, efò, risk.',
+          title: 'Rezime diferans zouti yo'
+        },
+        'root-cause': {
+          body: 'Analize [symptom] epi separe kòz rasin ak efè segondè. Pou chak ipotèz, nonmen tès ki ta demanti li.',
+          title: 'Separe kòz ak sentòm'
+        },
+        'measure-claim': {
+          body: 'Afimasyon mwen se [claim]. Defini mezi egzak ki ta pwouve oswa demanti li, epi fè l epi rapòte chif la.',
+          title: 'Konvèti yon afimasyon an mezi'
+        },
+        'clarify-scope': {
+          body: 'Anvan ou mete [task] an aplikasyon, mande m senk kesyon ki repons yo ta chanje konsepsyon an pi plis.',
+          title: 'Klarifye anvan bati'
+        },
+        'challenge-assumptions': {
+          body: 'Liste tout sipozisyon plan sa a fè sou [area]. Make ki sa ki verifye ak ki sa ki sipozisyon.',
+          title: 'Devwale sipozisyon kache yo'
+        },
+        'whats-missing': {
+          body: 'Ki sa ki manke isit la pou nou di [goal] fini? Nonmen mank separeman nan prèv, tès, dokiman ak jesyon erè.',
+          title: 'Ki sa ki toujou manke'
+        },
+        'decision-record': {
+          body: 'Ekri yon kout dosye desizyon pou [decision]: kontèks, opsyon yo konsidere, chwa a, konsekans yo, ak sa ki ta fè yo chanje desizyon an.',
+          title: 'Ekri yon dosye desizyon'
+        },
+        'second-opinion': {
+          body: 'Aji kòm yon revizè skeptik sou [plan or code]. Ki kote ou ta pari l kase an premye, e ki pwoteksyon ki pi bon mache pou sa?',
+          title: 'Jwenn yon dezyèm avi'
+        },
+        'plan-my-day': {
+          body: 'Klase travay ki ouvè nan pwojè sa a selon enpak epi chwazi twa bagay mwen ta dwe fè jodi a, ak rezon pou chak.',
+          title: 'Planifye jounen mwen'
+        },
+        'summarize-thread': {
+          body: 'Rezime konvèsasyon sa a: desizyon ki pran, kesyon ki ouvè, ak sa k ap rive apre. Kenbe l anba 150 mo.',
+          title: 'Rezime fil sa a'
+        },
+        'draft-reply': {
+          body: 'Ekri yon repons pou [message] nan vwa mwen: kout, faktèl, san blabla. Nonmen yon sèl bagay mwen toujou bezwen nan men yo.',
+          title: 'Ekri yon repons'
+        },
+        checklist: {
+          body: 'Chanje [goal] an yon lis travay òdone ak yon etap verifikasyon pou chak eleman, pou anyen pa ka make fini san prèv.',
+          title: 'Chanje sa a an lis travay'
+        },
+        'meeting-notes': {
+          body: 'Chanje nòt sa yo an aksyon ak moun responsab ak pwochen etap, epi liste sa ki poko deside.',
+          title: 'Nòt an aksyon'
+        },
+        'resume-work': {
+          body: 'Li eta aktyèl pwojè sa a epi di m egzakteman kote nou rete, sa ki verifye, ak sèl pwochen etap la.',
+          title: 'Reprann kote nou rete'
+        },
+        'find-open-todos': {
+          body: 'Chèche nan pwojè sa a TODO, FIXME ak chemen kòd ki mwatye fini, epi klase yo selon risk si yo rete konsa.',
+          title: 'Jwenn pwent ouvè'
+        },
+        'recap-session': {
+          body: 'Rezime dènye sesyon sou [topic]: sa ki chanje sou disk, sa ki te sèlman di, ak sa ki toujou bezwen prèv.',
+          title: 'Rezime dènye sesyon an'
+        },
+        'catch-up-changes': {
+          body: 'Montre m sa ki chanje nan repo sa a depi [date or commit] epi separe chanjman konpòtman de refaktè ak fòmatay.',
+          title: 'Rete sou chanjman'
+        },
+        'restore-context': {
+          body: 'Rekonstrui kontèks mwen pou [task] soti nan depo a ak nòt yo: sa li fè, kijan li teste, kote li souvan echwe.',
+          title: 'Restaure kontèks mwen'
+        },
+        'code-review': {
+          body: 'Revize chanjman aktyèl la pou regresyon, ka kwen ki rate ak tès ki manke. Rapòte rezilta yo pa gravite, ak fichye ak liy.',
+          title: 'Revizyon kòd'
+        },
+        'implementation-plan': {
+          body: 'Ekri yon plan enplemantasyon kout anvan ou touche kòd la: fichye, lòd chanjman, risk, ak kijan chak etap verifye.',
+          title: 'Plan enplemantasyon'
+        },
+        'explain-this': {
+          body: 'Eksplike kijan sa mache epi montre m fichye kle yo: pwen antre, koule done, ak pati ki pa evidan.',
+          title: 'Eksplike kòd sa a'
+        },
+        'write-tests': {
+          body: 'Ekri tès ki manke pou chanjman sa a, enkli youn ki echwe anvan repare a. Kouri yo epi montre rezilta yo.',
+          title: 'Ekri tès ki manke'
+        },
+        'find-bug': {
+          body: 'Jwenn poukisa [symptom] rive. Fòme yon ipotèz a la fwa, pwouve oswa elimine li ak yon mezi, epi sèlman apre sa chanje kòd la.',
+          title: 'Jwenn bug la'
+        },
+        'tighten-diff': {
+          body: 'Redwi chanjman sa a nan pi piti diferans ki rezoud pwoblèm nan. Lis sa ou ta kite deyò ak poukisa.',
+          title: 'Kenbe diff la piti'
+        },
+        'scaffold-feature': {
+          body: 'Konstrui [feature] soti nan kòmansman rive nan fen: modèl done, pwen antre, tès ak dokimantasyon. Non tout fichye ou kreye.',
+          title: 'Konstrui yon fonksyonalite'
+        },
+        'write-readme': {
+          body: 'Ekri yon README pou pwojè sa a: sa li fè, kijan pou kouri li, kijan pou verifye li fonksyone, ak limit ki konnen.',
+          title: 'Ekri README la'
+        },
+        'api-endpoint': {
+          body: 'Ajoute yon pwen fen pou [resource]: wout, validasyon, ka erè ak yon tès pou chak ka. Swiv modèl ki egziste yo.',
+          title: 'Ajoute yon pwen fen'
+        },
+        'ui-component': {
+          body: 'Bati [component] ak prèmis ki egziste yo: eta pou chaje, vid, erè ak konplè, plis aksè klavye.',
+          title: 'Bati yon konpozan UI'
+        },
+        'sample-data': {
+          body: 'Jenere done egzanp reyalis pou [entity]: 20 ranje ki montre ka kwen UI a dwe siviv.',
+          title: 'Jenere done egzanp'
+        },
+        'rename-across': {
+          body: 'Chanje non [old name] an [new name] toupatou kote li itilize, inklu tès, dokiman ak konfigirasyon. Montre lis la anvan ou modifye.',
+          title: 'Chanje non nan tout kòd la'
+        },
+        'extract-function': {
+          body: 'Ekstrè [block] nan yon fonksyon ki gen yon non ak yon tès. Kenbe konpòtman an idantik epi esplike poukisa non an kòrèk.',
+          title: 'Ekstrè yon fonksyon'
+        },
+        'migrate-api': {
+          body: 'Migre [call site] nan [new API]. Lis chak diferans nan konpòtman an epi kouvri chak youn ak yon tès.',
+          title: 'Migre nan nouvo API a'
+        },
+        'update-deps': {
+          body: 'Mete [dependency] ajou nan vèsyon ki pi resan ki konpatib la, kouri tès yo, epi rapòte sa ki kase ak diff ki korije l la.',
+          title: 'Mete depandans yo ajou'
+        },
+        'format-pass': {
+          body: 'Kouri fòmatè a sou [path] kòm yon commit apa pou pwochen chanjman reyèl la ka lizib. Prèv ke diff la se fòmataj sèlman.',
+          title: 'Pasaj fòmatè sèlman'
+        },
+        'tour-codebase': {
+          body: 'Ban mwen yon vizit lekti nan kòd sa a: senk fichye ki esplike pifò nan li, nan lòd ki kòrèk la, ak yon sèl fraz pou chak.',
+          title: 'Vizite kòd la'
+        },
+        'teach-concept': {
+          body: 'Anseye m [concept] apati sa m konnen deja sou [related thing], ak yon egzanp pratik ak yon pyèj.',
+          title: 'Anseye m konsèp la'
+        },
+        'trace-dataflow': {
+          body: 'Suiv [value] depi kote li antre nan sistèm nan rive kote li estoke epi rann li. Non chak etap pa fichye ak fonksyon.',
+          title: 'Suiv koule done a'
+        },
+        'quiz-me': {
+          body: 'Fè m yon kwiz sou [topic] ak senk kesyon ki vin pi difisil, epi esplike sa m rate yo.',
+          title: 'Kwiz mwen'
+        },
+        'reading-list': {
+          body: 'Ban mwen yon ti lis lekti sou [topic]: sous primè yo an premye, pou chak, sa li reponn ak sa li pa reponn.',
+          title: 'Prepare yon lis lekti'
+        },
+        'profile-hotpath': {
+          body: 'Pwofile [path or function] epi nonmen twa pi gwo kout yo ak chif. Pa chanje anyen jiskaske mezi a repete.',
+          title: 'Pwofile chemen cho a'
+        },
+        'reduce-tokens': {
+          body: 'Koupe kout token [prompt or request] la an mwatye san pèdi pati ki chanje repons lan. Montre anvan ak apre.',
+          title: 'Redwi kout token'
+        },
+        'cache-plan': {
+          body: 'Konsevwa kach pou [call]: kle, invalidasyon, risk vye done ak tès ki pwouve yon lekti vye done pa ka rive.',
+          title: 'Ajoute yon cache'
+        },
+        'query-tuning': {
+          body: 'Fè [query] pi vit epi montre plan an anvan ak apre. Si plan an pa chanje, di sa epi kanpe.',
+          title: 'Ajiste la chèche'
+        },
+        'bundle-size': {
+          body: 'Explike sa ki fè [bundle] gwosi pa [size] epi retire l san chanje konpòtman an. Prouve diferans gwosè a.',
+          title: 'Fè bundle la pi piti'
+        },
+        'set-tone': {
+          body: 'Depi kounye a, reponn nan [tone, eg. frèt epi kout]. Koute kòd ak mesaj commit an anglè.',
+          title: 'Fikse ton an'
+        },
+        'set-format': {
+          body: 'Reponn ak rezilta a anvan, epi nan plis ke twa liy sipò. Pa gen prezantasyon, pa gen rezime nan fen.',
+          title: 'Fikse fòma repons lan'
+        },
+        'define-boundaries': {
+          body: 'Sonje règle sa yo pou pwojè sa a: toujou [fè sa], pa janm [fè sa]. Aplike yo san mande ankò.',
+          title: 'Defini sa w dwe fè ak sa w pa dwe fè'
+        },
+        'remember-context': {
+          body: 'Stoke sa kòm kontèks dirab: [fact]. Itilize l nan sesyon lavans san mande.',
+          title: 'Sonje kontèks sa'
+        },
+        'explain-my-style': {
+          body: 'Li mesaj dènye mwen yo epi dekri estil travay m nan nan senk pwen, epi di mwen sa ou ta dwe chanje pou adapte l.',
+          title: 'Li estil m'
+        },
+        'release-checklist': {
+          body: 'Ekri lis verifikasyon pou [version]: sa ki verifye, sa ki lanse, sa ki anonse, ak sa ki deklanche woulback la.',
+          title: 'Lis verifikasyon vèsyon an'
+        },
+        'migration-plan': {
+          body: 'Ekri plan migrasyon pou [change]: lòd etap yo, sa ki ka mache de fò san pwoblèm, epi kijan pou verifye chak etap.',
+          title: 'Plan migrasyon'
+        },
+        'test-plan': {
+          body: 'Ekri plan tès pou [feature]: ka sa ki enpòtan, yon tès pou chak, epi kijan ou ta ekri premye a.',
+          title: 'Plan tès'
+        },
+        'risk-register': {
+          body: 'Lis risk [plan] yo ak pwobabilite, enpò ak siyale bonè ki pi bon mache pou chak.',
+          title: 'Rejis risk yo'
+        },
+        'rollback-plan': {
+          body: 'Ekri plan woulback pou [change]: etap egzak pou tounen, ki done ki dwe prezève, epi kijan pou prouve woulback la mache.',
+          title: 'Plan woulback'
+        },
+        'debug-repro': {
+          body: 'Bati pi piti repwodiksyon [bug] la epi montre li echwe. Pa gen koriksyon anvan repwodiksyon an serye.',
+          title: 'Bati yon repwodiksyon'
+        },
+        'read-stacktrace': {
+          body: 'Li tras pil sa a, nonmen premye kad ki pou nou an, epi di nan ki eta kòd la te ye nan pwen sa a.',
+          title: 'Li tras pil la'
+        },
+        'flaky-test': {
+          body: 'Chèche konnen poukisa [test] instab: èske se tan, eta pataje oswa anviwònman an? Rapòte prèv yo, epi korije kòz la.',
+          title: 'Domte yon tès instab'
+        },
+        'env-diff': {
+          body: 'Konpare anviwònman kote [thing] fonksyone a ak sa kote li echwe a: vèsyon, chemen, varyab anviwònman, pèmisyon.',
+          title: 'Konpare anviwònman yo'
+        },
+        'recover-state': {
+          body: 'Eta sa a kase: [symptom]. Detèmine sa ki toujou entak, sovgade li, epi repare ak yon sèl etap verifyab alafwa.',
+          title: 'Rekupere yon eta kase'
+        }
+      }
     }
   },
   shell: {

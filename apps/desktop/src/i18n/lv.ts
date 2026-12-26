@@ -2255,6 +2255,296 @@ Atstājiet tukšu, lai saglabātu ${mode} noklusējumu.`,
         description: 'Izstāsti, kā darbojas atlasītais kods, un pievieno saites uz galvenajiem failiem.',
         text: 'Lūdzu, paskaidro, kā tas darbojas, un norādi uz galvenajiem failiem.'
       }
+    },
+    promptLab: {
+      title: 'Uzvedņu laboratorija',
+      description: 'Meklē, pārlūko pēc tēmas vai saglabā savas uzvednes.',
+      searchPlaceholder: 'Meklēt uzvednes',
+      saved: 'Saglabātās uzvednes',
+      savedEmpty: 'Vēl nav saglabātu uzvedņu',
+      topicsTitle: 'Tēmas',
+      showLess: 'Rādīt mazāk',
+      showMore: 'Rādīt vairāk',
+      filterAll: 'Visas',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Manas',
+      empty: 'Neviena uzvedne neatbilst',
+      emptyHint: 'Izvēlies citu tēmu vai notīri meklēšanu.',
+      newPrompt: 'Jauna uzvedne',
+      newPromptTitle: 'Nosaukums',
+      newPromptBody: 'Uzvednes teksts ar [vietturiem]',
+      savePrompt: 'Saglabāt uzvedni',
+      cancelPrompt: 'Atcelt',
+      bookmark: 'Pievienot uzvedni grāmatzīmēm',
+      unsavePrompt: 'Noņemt grāmatzīmi',
+      removePrompt: 'Dzēst uzvedni',
+      suggestedByCore: 'Ieteica OpenAmer',
+      createdByYou: 'Tava izveidotā',
+      insertHint: 'uzvedne tiek ievietota ievades laukā',
+      topics: {
+        analyze: 'Analizēt',
+        ask: 'Jautāt',
+        assist: 'Palīdzēt',
+        followUp: 'Papildjautājums',
+        code: 'Kodēt',
+        create: 'Veidot',
+        edit: 'Rediģēt',
+        learn: 'Mācīties',
+        optimize: 'Optimizēt',
+        personalize: 'Personalizēt',
+        prepare: 'Sagatavot',
+        troubleshoot: 'Novērst problēmas'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Salīdziniet AI atbalstītu analīzi ar manuālu analīzi [purpose]: stiprās puses, aklās zonas un kura metode uzvar kurā gadījumā.',
+          title: 'Salīdzināt AI ar manuālu analīzi'
+        },
+        'compare-options': {
+          body: 'Uzskaitiet [Option A] un [Option B] priekšrocības un trūkumus [project] gadījumā pēc vieniem un tiem pašiem kritērijiem, pēc tam iesakiet vienu ar pamatojumu.',
+          title: 'Izsvērt A un B variantus'
+        },
+        'compare-history': {
+          body: 'Salīdziniet, kā [projects or approaches] darbojās [time range] laikā, un izvelciet mācības, kas joprojām ir aktuālas.',
+          title: 'Salīdzināt iepriekšējo sniegumu'
+        },
+        'summarize-differences': {
+          body: 'Apkopojiet galvenās atšķirības starp [tool 1] un [tool 2] [use case] vajadzībām tabulā: iespējas, izmaksas, piepūle, risks.',
+          title: 'Apkopot rīku atšķirības'
+        },
+        'root-cause': {
+          body: 'Analizējiet [symptom] un atdaliet pamatcēloni no blakusefekta. Katrai hipotēzei nosauciet pārbaudi, kas to atspēkotu.',
+          title: 'Atdalīt cēloni no simptoma'
+        },
+        'measure-claim': {
+          body: 'Mans apgalvojums ir [claim]. Definējiet precīzu mērījumu, kas to pierādītu vai atspēkotu, pēc tam veiciet to un ziņojiet skaitli.',
+          title: 'Pārvērst apgalvojumu mērījumā'
+        },
+        'clarify-scope': {
+          body: 'Pirms ieviešat [task], uzdodiet man piecus jautājumus, kuru atbildes visvairāk mainītu dizainu.',
+          title: 'Noskaidrot pirms būvēšanas'
+        },
+        'challenge-assumptions': {
+          body: 'Uzskaiti visus pieņēmumus, ko šis plāns izdara par [area]. Atzīmē, kuri ir pārbaudīti un kuri ir minējumi.',
+          title: 'Atklāj slēptos pieņēmumus'
+        },
+        'whats-missing': {
+          body: 'Kas šeit trūkst, lai [goal] varētu uzskatīt par pabeigtu? Atsevišķi nosauc robus pierādījumos, testos, dokumentācijā un kļūdu apstrādē.',
+          title: 'Kas vēl trūkst'
+        },
+        'decision-record': {
+          body: 'Uzraksti īsu lēmuma ierakstu par [decision]: konteksts, apsvērtās iespējas, izvēle, sekas un kas to varētu mainīt pretējā virzienā.',
+          title: 'Uzraksti lēmuma ierakstu'
+        },
+        'second-opinion': {
+          body: 'Darbojies kā skeptisks [plan or code] recenzents. Kur tu liktu likmi, ka tas vispirms salūzīs, un kāds ir lētākais aizsargs pret to?',
+          title: 'Iegūsti otru viedokli'
+        },
+        'plan-my-day': {
+          body: 'Sakārto šī projekta atvērtos darbus pēc ietekmes un izvēlies trīs lietas, kas man šodien jādara, ar pamatojumu katrai.',
+          title: 'Ieplāno manu dienu'
+        },
+        'summarize-thread': {
+          body: 'Apkopo šo sarunu: pieņemtie lēmumi, atvērtie jautājumi un kas notiks tālāk. Turi to zem 150 vārdiem.',
+          title: 'Apkopo šo pavedienu'
+        },
+        'draft-reply': {
+          body: 'Sagatavo atbildi uz [message] manā balsī: īsi, faktiski, bez liekvārdības. Nosauc vienu lietu, kas man no viņiem vēl jāsaņem.',
+          title: 'Sagatavo atbildi'
+        },
+        checklist: {
+          body: 'Pārvērt [goal] sakārtotā kontrolsarakstā ar pārbaudes soli katram punktam, lai neko nevarētu atzīmēt kā pabeigtu bez pierādījumiem.',
+          title: 'Pārvērt to kontrolsarakstā'
+        },
+        'meeting-notes': {
+          body: 'Pārvērt šīs piezīmes darbības punktos ar atbildīgo un nākamo soli, pēc tam uzskaiti, kas vēl nav izlemts.',
+          title: 'Piezīmes darbībās'
+        },
+        'resume-work': {
+          body: 'Izlasi šī projekta pašreizējo stāvokli un precīzi pasaki, kur mēs apstājāmies, kas ir pārbaudīts un kāds ir vienīgais nākamais solis.',
+          title: 'Turpini no vietas, kur apstājāmies'
+        },
+        'find-open-todos': {
+          body: 'Meklē šajā projektā TODO, FIXME un puspabeigtus koda ceļus, pēc tam sarindo tos pēc riska, ja tos atstāj bez ievērības.',
+          title: 'Atrodi atvērtos galus'
+        },
+        'recap-session': {
+          body: 'Apkopo pēdējo sesiju par [topic]: kas mainījās diskā, kas tika tikai apgalvots un kam vēl vajadzīgs pierādījums.',
+          title: 'Apkopo pēdējo sesiju'
+        },
+        'catch-up-changes': {
+          body: 'Parādi, kas šajā repozitorijā mainījās kopš [date or commit], un atdali uzvedības izmaiņas no pārstrukturēšanas un formatējuma.',
+          title: 'Aizpildīt izmaiņas'
+        },
+        'restore-context': {
+          body: 'Atjaunot manu kontekstu [task] no repozitorija un piezīmēm: ko tas dara, kā tas tiek testēts un kur parasti tas kļūst.',
+          title: 'Atjaunot manu kontekstu'
+        },
+        'code-review': {
+          body: 'Pārskatīt pašreizējo izmaiņu par regresijām, izlaistām robežsituācijām un trūkstošiem testiem. Ziņot rezultātus pēc smaguma, ar failu un rindu.',
+          title: 'Koda pārskats'
+        },
+        'implementation-plan': {
+          body: 'Rakstīt īsu īstenošanas plānu pirms koda izmaiņām: faili, izmaiņu secība, riski un kā katrs solis tiek pārbaudīts.',
+          title: 'Ieviešanas plāns'
+        },
+        'explain-this': {
+          body: 'Izskaidrot, kā tas darbojas, un norādīt uz galvenajiem failiem: ieejas punktu, datu plūsmu un neparasto daļu.',
+          title: 'Izskaidrot šo kodu'
+        },
+        'write-tests': {
+          body: 'Rakstīt trūkstošos testus, ieskaitot vienu, kas neizdodas pirms labojuma. Izpildīt tos un parādīt rezultātus.',
+          title: 'Rakstīt trūkstošos testus'
+        },
+        'find-bug': {
+          body: 'Atrast, kāpēc [symptom] notiek. Veidot vienu hipotēzi vienlaikus, pierādīt vai iznīcināt to ar mērījumu, un tikai tad mainīt kodu.',
+          title: 'Atrast kļūdu'
+        },
+        'tighten-diff': {
+          body: 'Samazināt šo izmaiņu uz mazāko diff, kas atrisinās problēmu. Uzskaitīt, ko izlaistu un kāpēc.',
+          title: 'Paturēt diff mazāku'
+        },
+        'scaffold-feature': {
+          body: 'Izveidot [feature] no sākuma līdz beigām: datu modeli, ieejas punktu, testus un dokumentāciju. Nosaukt katru izveidoto failu',
+          title: 'Izveidot funkciju'
+        },
+        'write-readme': {
+          body: 'Rakstīt README šim projektam: ko tas dara, kā to palaist, kā pārbaudīt, ka tas darbojas, un zināmās ierobežojumus.',
+          title: 'Rakstīt README'
+        },
+        'api-endpoint': {
+          body: 'Pievienot galamērķi [resource]: maršrutu, validāciju, kļūdu gadījumus un testu katram gadījumam. Sekot esošajām paraugiem.',
+          title: 'Pievienot galamērķi'
+        },
+        'ui-component': {
+          body: 'Izveidot [component] ar esošajām primitīvām: stāvokļus uzlādei, tukšumam, kļūmai un pilnam, kā arī tastatūras piekļuvi',
+          title: 'Izveidot UI komponentu'
+        },
+        'sample-data': {
+          body: 'Ģenerēt reālistiskus parauga datus [entity]: 20 rindas, kas atklāj robežsituācijas, kuras UI jāiztur',
+          title: 'Ģenerēt parauga datus'
+        },
+        'rename-across': {
+          body: 'Pārdēvēt [old name] uz [new name] visur, kur to lieto, ieskaitot testus, dokumentāciju un konfigurāciju. Pirms rediģēšanas parādi sarakstu.',
+          title: 'Pārdēvēšana visā kodā'
+        },
+        'extract-function': {
+          body: 'Iegūst [block] atsevišķā nosaukta funkcijā ar testu. Saglabā uzvedību identisku un paskaidro, kāpēc nosaukums ir piemērots.',
+          title: 'Funkcijas izveide'
+        },
+        'migrate-api': {
+          body: 'Pārcelt [call site] uz [new API]. Saraksti visas uzvedības atšķirības un aptver katru ar testu.',
+          title: 'Pārcelšana uz jauno API'
+        },
+        'update-deps': {
+          body: 'Atjaunināt [dependency] uz jaunāko saderīgo versiju, palaist pārbaudes un ziņot, kas sabruka, ar labojuma diffu.',
+          title: 'Atjaunināt atkarības'
+        },
+        'format-pass': {
+          body: 'Palaist formatētāju uz [path] kā atsevišķu commitu, lai nākamā reālā izmaiņa būtu lasāma. Pierādi, ka diffs ir tikai formatēšana.',
+          title: 'Tikai formatēšanas cauriens'
+        },
+        'tour-codebase': {
+          body: 'Dod man lasīšanas ekskursiju pa šo kodu: piecus failus, kas to visvairāk paskaidro, pareizā secībā, pa vienam teikumam katram.',
+          title: 'Ekskursija pa kodu'
+        },
+        'teach-concept': {
+          body: 'Iemāci man [concept], sākot no tā, ko jau zinu par [related thing], ar vienu izstrādātu piemēru un vienu slazdījumu.',
+          title: 'Iemācīt konceptu'
+        },
+        'trace-dataflow': {
+          body: 'Izseko [value] no tā, kur tas nonāk sistēmā, līdz tam, kur tiek glabāts un attēlots. Nosauc katru posmu ar failu un funkciju.',
+          title: 'Datu plūsmas izsekošana'
+        },
+        'quiz-me': {
+          body: 'Uzdod man jautājumus par [topic] ar pieciem jautājumiem, kas kļūst grūtāki, tad paskaidro tos, kurus nezinu.',
+          title: 'Jautājumu viktorīna'
+        },
+        'reading-list': {
+          body: 'Dod man īsu lasīšanas sarakstu par [topic]: vispirms primārie avoti, katram — ko tas atbild un ko tas neatbild.',
+          title: 'Lasīšanas saraksta sagatavošana'
+        },
+        'profile-hotpath': {
+          body: 'Veic profilēšanu [path or function] un nosauc trīs lielākās izmaksas ar skaitļiem. Nemaini neko, kamēr mērījums netiek atkārtots.',
+          title: 'Karstā ceļa profilēšana'
+        },
+        'reduce-tokens': {
+          body: 'Samazini [prompt or request] tokenu izmaksas par pusi, nezaudējot daļas, kas maina atbildi. Parādi pirms un pēc.',
+          title: 'Tokenu izmaksu samazināšana'
+        },
+        'cache-plan': {
+          body: 'Projektē kešatmiņu [call]: atslēga, atlīdzināšana, vecuma risks un tests, kas pierāda, ka vecāku datu nolasīšana nevar notikt.',
+          title: 'Pievienot kešatmiņu'
+        },
+        'query-tuning': {
+          body: 'Padarīt [query] ātrāku un rādīt plānu pirms un pēc. Ja plāns nemainās, tā arī norunāt un apturēties.',
+          title: 'Pielāgot vaicājumu'
+        },
+        'bundle-size': {
+          body: 'Paskaidrot, kas lika [bundle] izaugt par [size], un noņemt to, nemainot uzvedību. Pierādīt izmēru atšķirību.',
+          title: 'Samazināt bundle'
+        },
+        'set-tone': {
+          body: 'No šī brīža atbildēt [tone, e.g. blunt and short] veidā. Kods un commiti angļu valodā.',
+          title: 'Iestatīt toni'
+        },
+        'set-format': {
+          body: 'Vispirms atbildēt ar rezultātu, tad ne vairāk par trim atbalsta rindām. Bez ievada, bez kopsavilkuma beigās.',
+          title: 'Iestatīt atbildes formātu'
+        },
+        'define-boundaries': {
+          body: 'Atcerēties šos noteikumus šim projektam: vienmēr [do this], nekad [do that]. Piemērot tos, vairs nevaicājot.',
+          title: 'Definēt, ko darīt un ko nedarīt'
+        },
+        'remember-context': {
+          body: 'Saglabāt to kā ilgtermiņa kontekstu: [fact]. Izmantot nākamajās sesijās, nevaicājot.',
+          title: 'Atcerēties šo kontekstu'
+        },
+        'explain-my-style': {
+          body: 'Nolasīt manas pēdējās ziņas un aprakstīt manu darba stila punktos, tad norunāt, ko man vajagētu mainīt, lai atbilstu tam.',
+          title: 'Nolasīt manu stila'
+        },
+        'release-checklist': {
+          body: 'Rakstīt izlaišanas kontrolsarakstu [version]: kas ir pārbaudīts, kas izplatās, kas tiek paziņots un kas ir atkārtotās izlaišanas punkts.',
+          title: 'Izlaišanas kontrolraksts'
+        },
+        'migration-plan': {
+          body: 'Rakstīt migrācijas plānu [change]: soļu secība, ko var droši palaist divreiz un kā pārbaudīt katru posmu.',
+          title: 'Migrācijas plāns'
+        },
+        'test-plan': {
+          body: 'Rakstīt testēšanas plānu [feature]: svarīgie gadījumi, pa vienam testam katram, un kuru tu rakstītu vispirms.',
+          title: 'Testēšanas plāns'
+        },
+        'risk-register': {
+          body: 'Uzskaitīt [plan] riskus ar iespējamību, ietekmi un lētāko agrīno signālu katram.',
+          title: 'Risku reģistrs'
+        },
+        'rollback-plan': {
+          body: 'Rakstīt atkārtotās izlaišanas plānu [change]: precīzi soļi atpakaļ, kādi dati jāsaglabā un kā pierādīt, ka atkārtotā izlaišana izdevās.',
+          title: 'Atkārtotās izlaišanas plāns'
+        },
+        'debug-repro': {
+          body: 'Izveido mazāko [bug] reproducēšanas piemēru un parādi, ka tas neizdodas. Nekādu labojumu, pirms reproducēšana ir uzticama.',
+          title: 'Izveido reprodukciju'
+        },
+        'read-stacktrace': {
+          body: 'Izlasi šo izsaukumu steku, nosauc pirmo kadru, kas pieder mums, un pasaki, kādā stāvoklī kods tajā brīdī bija.',
+          title: 'Izlasi izsaukumu steku'
+        },
+        'flaky-test': {
+          body: 'Noskaidro, kāpēc [test] ir nestabils: vai vaina ir laika noteikšanā, koplietotā stāvoklī vai vidē? Ziņo pierādījumus, pēc tam novērs cēloni.',
+          title: 'Savaldī nestabilu testu'
+        },
+        'env-diff': {
+          body: 'Salīdzini vidi, kurā [thing] darbojas, ar vidi, kurā tas neizdodas: versijas, ceļi, vides mainīgie, atļaujas.',
+          title: 'Salīdzini vides'
+        },
+        'recover-state': {
+          body: 'Šis stāvoklis ir bojāts: [symptom]. Nosaki, kas vēl ir neskarts, dublē to, pēc tam labo pa vienam pārbaudāmam solim.',
+          title: 'Atjauno bojātu stāvokli'
+        }
+      }
     }
   },
   statusStack: {

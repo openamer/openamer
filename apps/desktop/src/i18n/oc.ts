@@ -2359,6 +2359,296 @@ Daissatz void per gardar la valor per defaut de ${mode}.`,
         description: 'Explicatz pas a pas cossí fonciona lo còdi seleccionat e metètz de ligams cap als fichièrs clau.',
         text: 'Explicatz cossí fonciona aquò e indicatz-me los fichièrs clau.'
       }
+    },
+    promptLab: {
+      title: 'Laboratòri de consignas',
+      description: 'Cercar, navigar per tèma o enregistrar vòstras pròprias consignas.',
+      searchPlaceholder: 'Trobar de consignas',
+      saved: 'Consignas enregistradas',
+      savedEmpty: 'Cap de consigna enregistrada pel moment',
+      topicsTitle: 'Tèmas',
+      showLess: 'Mostrar mens',
+      showMore: 'Mostrar mai',
+      filterAll: 'Totas',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Las miás',
+      empty: 'Cap de consigna correspond pas',
+      emptyHint: 'Causir un autre tèma o escafar la recèrca.',
+      newPrompt: 'Consigna novèla',
+      newPromptTitle: 'Títol',
+      newPromptBody: 'Tèxte de la consigna amb [emplaçadors]',
+      savePrompt: 'Enregistrar la consigna',
+      cancelPrompt: 'Anullar',
+      bookmark: 'Apondre la consigna als favorits',
+      unsavePrompt: 'Levar la consigna dels favorits',
+      removePrompt: 'Suprimir la consigna',
+      suggestedByCore: 'Suggerida per OpenAmer',
+      createdByYou: 'Creada per vos',
+      insertHint: "sus una consigna, l'inserís dins lo compositor",
+      topics: {
+        analyze: 'Analisar',
+        ask: 'Demandar',
+        assist: 'Assistir',
+        followUp: 'Relançar',
+        code: 'Còde',
+        create: 'Crear',
+        edit: 'Modificar',
+        learn: 'Aprene',
+        optimize: 'Optimizar',
+        personalize: 'Personalizar',
+        prepare: 'Preparar',
+        troubleshoot: 'Diagnosticar'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Comparar l’analisi assistida per IA amb l’analisi manuala per [purpose]: fòrças, punts cècs e quin metòde ganha per cada cas.',
+          title: 'Comparar l’IA amb l’analisi manuala'
+        },
+        'compare-options': {
+          body: 'Listar los avantatges e los inconvenients de [Option A] e [Option B] per [project] segon los metesisses critèris, puèi recomandar un amb la rason.',
+          title: 'Pesar las opcions A e B'
+        },
+        'compare-history': {
+          body: 'Comparar los resultats de [projects or approaches] sus [time range] e extraire las leiçons que s’aplican encara.',
+          title: 'Comparar los resultats passats'
+        },
+        'summarize-differences': {
+          body: 'Resumir las principalas diferéncias entre [tool 1] e [tool 2] per [use case] dins un tablèu: capacitat, cost, esfòrç, risc.',
+          title: 'Resumir las diferéncias entre las aisinas'
+        },
+        'root-cause': {
+          body: 'Analisar [symptom] e separar la causa raiç de l’efièch segondari. Per cada ipotèsi, nomenar la verificacion que la falsariá.',
+          title: 'Separar la causa del simptòma'
+        },
+        'measure-claim': {
+          body: 'Ma afirmacion es [claim]. Definir la mesura exacta que la provariá o la refutariá, puèi executar-la e donar lo nombre.',
+          title: 'Transformar una afirmacion en una mesura'
+        },
+        'clarify-scope': {
+          body: 'Abans d’implementar [task], demanda-me las cinc questions que las responsas cambiarián mai lo dessenh.',
+          title: 'Esclarzir abans de bastir'
+        },
+        'challenge-assumptions': {
+          body: 'Listar totas las ipòtesis que aqueste plan fa sus [area]. Indicar qualas son verificadas e qualas son endevinacions.',
+          title: 'Exposar las ipòtesis amagadas'
+        },
+        'whats-missing': {
+          body: "Què manca aicí per dire [goal] acabat? Nomenar los lacunes en las prèvas, la documentacion e lo tractament d'errors, cadun a despart.",
+          title: 'Què manca encara'
+        },
+        'decision-record': {
+          body: 'Escribir un breu registre de decision per [decision] : lo context, las opcions consideradas, la eleccion, las consequéncias e çò que lo aniria revèrser.',
+          title: 'Escribir un registre de decision'
+        },
+        'second-opinion': {
+          body: 'Agir coma un revisor esceptic de [plan or code]. Onde apostarièria que se rompèsse en primièr, e qual es la proteccion la mai barata contra aquò?',
+          title: 'Demandar un segond avís'
+        },
+        'plan-my-day': {
+          body: 'Triar lo trabalh pendent de projècte per impacte e triar las tres cosas que deuriéi far uèi, amb la rason de cada una.',
+          title: 'Planificar ma jornada'
+        },
+        'summarize-thread': {
+          body: 'Resumir aquesta conversacion : las decisions preses, las questions pendentas e çò que passa aprèp. Mantenèr lo jos de 150 mots.',
+          title: 'Resumir aqueste fil'
+        },
+        'draft-reply': {
+          body: "Redactar una respuesta a [message] dins ma vos : curta, factuala, sense emplissar. Nomenar l'unica cosa que me cal encara de eles.",
+          title: 'Redactar una respuesta'
+        },
+        checklist: {
+          body: "Transformar [goal] en una lista de verificacion ordonada amb una etapa de verificacion per cada element, per que res pòsca èsser marcat d'acabat sens prèvas.",
+          title: 'Transformar aquò en una lista de verificacion'
+        },
+        'meeting-notes': {
+          body: "Transformar aquestas notas en tasques d'accion amb un responsable e una etapa seguenta, puèi listar çò que es pas encara decidit.",
+          title: 'De las notas a las accions'
+        },
+        'resume-work': {
+          body: "Legir l'estat actual de projècte e me dire exactament ont nos èrem arrests, çò que es verificat e la sola etapa seguenta.",
+          title: 'Reprendre ont nos èrem arrests'
+        },
+        'find-open-todos': {
+          body: 'Cercar dins projècte TODO, FIXME e los camins de codi a mitat, puèi los classar per risc se los daissam.',
+          title: 'Trobar los fins en suspens'
+        },
+        'recap-session': {
+          body: 'Far lo recap de la darrièra sesion sus [topic] : çò que a cambiat sus lo disc, çò que es èra solament afirmat e çò que encara a besonhs de prèvas.',
+          title: 'Recap de la darrièra sesion'
+        },
+        'catch-up-changes': {
+          body: 'Mostrar me çò que a cambiat dins aqueste depòsit dempuèi [date or commit] e separar los cambiaments de comportament dels refactors e de la formatacion.',
+          title: 'Actualizar los cambis'
+        },
+        'restore-context': {
+          body: 'Reconstruire mon contèxt per [task] a partir del depaus e de las nòtas: çò que fa, cossí es testat e ont se trinca abitualament.',
+          title: 'Restaurar mon contèxt'
+        },
+        'code-review': {
+          body: 'Revisar lo cambiament actual per regressions, cases limit abandonats e tests mancants. Raportar los resultats per gravetat, amb lo fichièr e la linha.',
+          title: 'Revision de còdi'
+        },
+        'implementation-plan': {
+          body: "Escriure un plan cort d'implementacion abans de tocar lo còdi: fichièrs, òrdre dels cambis, riscs e cossí se verifica cada etapa.",
+          title: "Plan d'implementacion"
+        },
+        'explain-this': {
+          body: "Explicar cossí fonciona e indicar los fichièrs clau: ponch d'intrada, flux de donadas e la part pas evidenta.",
+          title: 'Explicar aqueste còdi'
+        },
+        'write-tests': {
+          body: 'Escriure los tests que mancan a aqueste cambiament, comprés un que falle abans de la correccion. Los executar e mostrar la sortida.',
+          title: 'Escriure los tests mancants'
+        },
+        'find-bug': {
+          body: 'Trobar perqué arriba [symptom]. Formular una sola ipotèsi a cada còp, la provar o la rebutar amb una mesura, e sonque après cambiar lo còdi.',
+          title: 'Trobar lo bug'
+        },
+        'tighten-diff': {
+          body: 'Reduire aqueste cambiament al diff mai pichon que resòlv lo problèma. Listar çò que caldriá daissar de costat e perqué.',
+          title: 'Gardar lo diff pichon'
+        },
+        'scaffold-feature': {
+          body: "Bastir [feature] de cap a la fin: modèl de donadas, ponch d'intrada, tests e documentacion. Nomenar cada fichièr que creatz.",
+          title: 'Bastir una foncionalitat'
+        },
+        'write-readme': {
+          body: "Escriure un README per aqueste projècte: çò que fa, cossí l'executar, cossí verificar que fonciona e las limitas conegudas.",
+          title: 'Escriure lo README'
+        },
+        'api-endpoint': {
+          body: "Apondre un ponch d'accès per [resource]: rota, validacion, cases d'error e un test per cada cas. Seguir los patrons existents.",
+          title: "Apondre un ponch d'accès"
+        },
+        'ui-component': {
+          body: 'Bastir [component] amb los primitius existents: estats de cargament, vuege, error e plen, mai accès amb lo clavier.',
+          title: "Bastir un compausant d'interfàcia"
+        },
+        'sample-data': {
+          body: "Generar de donadas d'exemple realisticas per [entity]: 20 linhas que mòstran los cases limit que l'interfàcia deu suportar.",
+          title: "Generar de donadas d'exemple"
+        },
+        'rename-across': {
+          body: 'Tornar [old name] en [new name] dins totes los luòcs ont es utilizat, incloses los tests, la doc e la configuracion. Mostrar la lista abans de modificar.',
+          title: 'Tornar dins la base de còdi'
+        },
+        'extract-function': {
+          body: 'Extraire [block] dins una foncion nomenada amb un test. Mantener lo comportament identic e dire perque lo nom es just.',
+          title: 'Extraire una foncion'
+        },
+        'migrate-api': {
+          body: 'Migrar [call site] cap a [new API]. Enumerar totas las diferéncias de comportament e cobrir cada una amb un test.',
+          title: 'Migrar cap a la novèla API'
+        },
+        'update-deps': {
+          body: "Actualizar [dependency] a la version compatibla mai novèla, executar los controls, e raportar çò que s'es cassat amb lo diff que l'a corregit.",
+          title: 'Actualizar las dependéncias'
+        },
+        'format-pass': {
+          body: 'Executar lo formatador sus [path] dins un commit separat per que la pròxima modificacion real siegue legibla. Prouver que lo diff es solament de formatacion.',
+          title: 'Passada solament de formatacion'
+        },
+        'tour-codebase': {
+          body: "Donar me una visita de lectura dins aquesta base de còdi: los cinc fichièrs que lo expliquan mai, dins l'òrdre just, amb una frasèza per cada.",
+          title: 'Visitar la base de còdi'
+        },
+        'teach-concept': {
+          body: 'Ensenhar me [concept] a partir de çò que ja sai de [related thing], amb un exemple resolgut e una trapèla.',
+          title: 'Ensenhar me lo concèpte'
+        },
+        'trace-dataflow': {
+          body: 'Traçar [value] dempuèi ont entra dins lo sistèma fins a ont es stockat e afichat. Nomenar cada etapa pel fichièr e la foncion.',
+          title: 'Traçar lo flux de donadas'
+        },
+        'quiz-me': {
+          body: 'Questionar me sus [topic] amb cinc questions de difficultat creissenta, puè explicar las que me mancan.',
+          title: 'Questionar me'
+        },
+        'reading-list': {
+          body: 'Donar me una lista de lectura curta sus [topic]: primièr las fonts primariás, per cada una çò que respón e çò que pas.',
+          title: 'Preparar una lista de lectura'
+        },
+        'profile-hotpath': {
+          body: 'Profilar [path or function] e nomenar los tres mai grans còsts amb de números. Cambiar pas res fins a la repeticion de la mesura.',
+          title: 'Profilar lo camin crit'
+        },
+        'reduce-tokens': {
+          body: 'Reduire per la mitat lo còst de tokens de [prompt or request] sens perdre las parts que cambian la respuesta. Mostrar lo davant e lo aprèp.',
+          title: 'Reduire lo còst de tokens'
+        },
+        'cache-plan': {
+          body: "Concepbir lo cache per [call]: la clau, l'invalidacion, lo risc d'obsolètat e lo test que pròva qu'una lectura obsolèta pòt pas averne.",
+          title: 'Aponde una cache'
+        },
+        'query-tuning': {
+          body: "Fas [query] mai rapid e mostra lo plan abans e aprèp. Se lo plan non cambia, digue-o e s'escampa.",
+          title: 'Regla la consulta'
+        },
+        'bundle-size': {
+          body: 'Explica çò que fèt [bundle] créisser de [size] e retire-lo sens cambiar lo comportament. Prèva la diferéncia de talha.',
+          title: 'Reduís lo bundle'
+        },
+        'set-tone': {
+          body: "A partir d'ara respond en [tone, per ex. brusc e curt]. Tén lo còdi e los commits en anglés.",
+          title: 'Fixa lo ton'
+        },
+        'set-format': {
+          body: "Respond amb lo resultat prèmier, aprèp al maximum tres linhas d'argument. Pas de prèambule, pas de resum a la fin.",
+          title: 'Fixa lo format de la respuesta'
+        },
+        'define-boundaries': {
+          body: 'Memóra aquestas règras per aqueste projècte: totjorn [fàz aqueste], jamai [fàz aqueste]. Aplica-las sens demandar mai.',
+          title: 'Define lo que cal far e lo que cal pas far'
+        },
+        'remember-context': {
+          body: 'Enregistra aqueste còntèxt duradís: [fact]. Utiliza-lo dins las sessions futures sens demandar.',
+          title: 'Memóra aqueste còntèxt'
+        },
+        'explain-my-style': {
+          body: 'Lija mes darrièrs messatges e descriu mon estil de trabalh en cinc punts, aprèp dis-me çò que deuriès cambiar per i adapted.',
+          title: 'Lija mon estil'
+        },
+        'release-checklist': {
+          body: "Escribe la lista de control de la sortida per [version]: çò que es verificat, çò que parte, çò que s'anuncia e lo declencheur de retorn.",
+          title: 'Lista de control de la sortida'
+        },
+        'migration-plan': {
+          body: "Escribe lo plan de migracion per [change]: l'òrdre de las etapas, çò que pòt córrer dos còps en segur e coma verificar cada etapa.",
+          title: 'Plan de migracion'
+        },
+        'test-plan': {
+          body: 'Escribe lo plan de tèsts per [feature]: los cas que comptan, un tèst per cas, e qual tu escririas primièr.',
+          title: 'Plan de tèsts'
+        },
+        'risk-register': {
+          body: "Enumera los riscos de [plan] amb la probabilitat, l'impacte e lo senal mai bon mercat per cada un.",
+          title: 'Registre dels riscos'
+        },
+        'rollback-plan': {
+          body: 'Escribe lo plan de retorn per [change]: las etapas exactas de retorn, las donas que cal conservar e coma prèvar que lo retorn a foncionat.',
+          title: 'Plan de retorn'
+        },
+        'debug-repro': {
+          body: 'Construsir la reproduccion mai petita de [bug] e mostrar que fracassa. Cap de correccion abans que la reproduccion siegue fiable.',
+          title: 'Construsir una reproduccion'
+        },
+        'read-stacktrace': {
+          body: 'Legir aquesta traça de la pila, nomenar lo premier quadre que nos aparten e dire que estat avia lo codici en aquel moment.',
+          title: 'Legir la traça de la pila'
+        },
+        'flaky-test': {
+          body: "Descobrir per que [test] es instable: es lo temps, l'estat compartit o l'environament? Raportar las prèvas, puèi corregir la causa.",
+          title: 'Domar un test instable'
+        },
+        'env-diff': {
+          body: "Comparar l'environament ont [thing] fonciona amb celui ont fracassa: versions, camins, variables d'environament, permissions.",
+          title: 'Comparar los environaments'
+        },
+        'recover-state': {
+          body: 'Aqueste estat es cassat: [symptom]. Determinar çò que es totjorn intacte, far una còpia de seguretat, puèi reparar pas a pas, amb una etapa verificabla a cada còp.',
+          title: 'Recuperar un estat cassat'
+        }
+      }
     }
   },
   statusStack: {

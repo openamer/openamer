@@ -2244,6 +2244,296 @@ Skildu autt til að halda sjálfgefnu stillingunni ${mode}.`,
         description: 'Farðu yfir hvernig valdi kóðinn virkar og vísaðu í lykilskrárnar.',
         text: 'Útskýrðu hvernig þetta virkar og bentu mér á lykilskrárnar.'
       }
+    },
+    promptLab: {
+      title: 'Promptasmiðja',
+      description: 'Leitaðu, flettaðu eftir þema eða vistaðu eigin prompts.',
+      searchPlaceholder: 'Finna prompts',
+      saved: 'Vistaðir prompts',
+      savedEmpty: 'Engir vistaðir prompts enn',
+      topicsTitle: 'Þemu',
+      showLess: 'Sýna færra',
+      showMore: 'Sýna fleira',
+      filterAll: 'Allt',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Mínir',
+      empty: 'Hvor prompt passar ekki',
+      emptyHint: 'Veldu annað þema eða hreinsaðu leitina.',
+      newPrompt: 'Nýr prompt',
+      newPromptTitle: 'Titill',
+      newPromptBody: 'Promptatekstur með [staðgengum]',
+      savePrompt: 'Vista prompt',
+      cancelPrompt: 'Hætta við',
+      bookmark: 'Setja bókamerki á prompt',
+      unsavePrompt: 'Fjarlægja bókamerki',
+      removePrompt: 'Eyða prompt',
+      suggestedByCore: 'Árlað af OpenAmer',
+      createdByYou: 'Stofnáð af þér',
+      insertHint: 'á prompt setur hann inn í ritstofann',
+      topics: {
+        analyze: 'Greina',
+        ask: 'Spyrja',
+        assist: 'Aðstoð',
+        followUp: 'Eftirfylgni',
+        code: 'Kóði',
+        create: 'Skapa',
+        edit: 'Breyta',
+        learn: 'Læra',
+        optimize: 'Optimala',
+        personalize: 'Sérstaka',
+        prepare: 'Undirbúa',
+        troubleshoot: 'Greina vandamál'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Bera saman greiningu með AI-aðstoð og greiningu handvirið fyrir [purpose]: styrkleiki, blindu og hvaða aðferð er betri í hverju tilfelli.',
+          title: 'Bera saman AI og handvirið greiningu'
+        },
+        'compare-options': {
+          body: 'Listi kosti og galla [Option A] og [Option B] fyrir [project] eftir sömu viðmiðum og mæltu með öðru með ástæðu.',
+          title: 'Vega valkost A og B'
+        },
+        'compare-history': {
+          body: 'Bera saman hvernig [projects or approaches] gengu yfir [time range] og draga saman lærdóm sem enn á við.',
+          title: 'Bera saman fyrri árangur'
+        },
+        'summarize-differences': {
+          body: 'Summa helstu munurinn á [tool 1] og [tool 2] fyrir [use case] í töflu: geta, kostnaður, áhugi, áhætta.',
+          title: 'Summa mun á verktygum'
+        },
+        'root-cause': {
+          body: 'Greina [symptom] og aðgreina grunnarorsök frá aukaverkan. Fyrir hverja tilgátu tilgreina athugun sem myndi sannfæra hana.',
+          title: 'Aðgreina orsök frá einkennum'
+        },
+        'measure-claim': {
+          body: 'Fullyrðing mín er [claim]. Skilgreindu nákvæmlega mælingu sem myndi sanna eða sannfæra hana, keyrðu hana og tilgreindu töluna.',
+          title: 'Bera fullyrðingu í mælingu'
+        },
+        'clarify-scope': {
+          body: 'Áður en þú implementerar [task] biddu mig um fimm spurningar sem svörin myndu mest breyta hönnuninni.',
+          title: 'Afklarðu fyrir byggingu'
+        },
+        'challenge-assumptions': {
+          body: 'Listið allar forsendur þessarar áætlunar varðandi [area]. Merkjið hvaða eru staðfestar og hvaða eru gætningar.',
+          title: 'Afhjúpa faldar forsendur'
+        },
+        'whats-missing': {
+          body: 'Hvað vantar hér til að telja [goal] lokið? Nefnið glup í sönnum, prófunum, skjölum og villumeðhöndlun separately.',
+          title: 'Hvað vantar enn'
+        },
+        'decision-record': {
+          body: 'Ritið stutta ákvörðunarskrá fyrir [decision]: samhengi, valkostir, val, afleiðingar og hvað myndi afturkalla hana.',
+          title: 'Rita ákvörðunarskrá'
+        },
+        'second-opinion': {
+          body: 'Hagðu þér sem skeptískur umsjónarmaður [plan or code]. Hvar veðarðu að það brjótst fyrst, og hvað er ódýrasta leiðin til að koma í veg fyrir það?',
+          title: 'Fá öðru álit'
+        },
+        'plan-my-day': {
+          body: 'Röðuðu óloknum verkefnum í þessu verkefni eftir áhrifum og veldu þrjú mál sem ég ætti að gera í dag, með rökstuðning fyrir hverju.',
+          title: 'Áætla daginn minn'
+        },
+        'summarize-thread': {
+          body: 'Samlaðu þessu spjalli: ákvarðanir, ósvoruð spurningar og næstu skref. Haltu því undir 150 orðum.',
+          title: 'Samlaðu þessum þræði'
+        },
+        'draft-reply': {
+          body: 'Uppkast af svari við [message] í mínum tón: stutt, staðreyndabundið, engin óþarfa orð. Nefndu það eina sem ég þarf enn frá þeim.',
+          title: 'Uppkast af svari'
+        },
+        checklist: {
+          body: 'Breyttu [goal] í skipulagða athugaðalista með staðfestingarstigi fyrir hvern lið, svo ekkert sé merkt lokið án sanna.',
+          title: 'Breyttu þessu í athugaðalista'
+        },
+        'meeting-notes': {
+          body: 'Breyttu þessum nótum í aðgerðir með ábyrgðarmanni og næsta skrefi, og skráðu það sem er enn óákveðið.',
+          title: 'Nótum í aðgerðir'
+        },
+        'resume-work': {
+          body: 'Lestu núverandi stöðu þessa verkefnis og segðu mér nákvæmlega hvar við stöðvuðum, hvað er staðfest og eitt næsta skref.',
+          title: 'Haldtu þar sem við stöðvuðum'
+        },
+        'find-open-todos': {
+          body: 'Leitaðu að TODO, FIXME og ófullnum kóðaleiðum í þessu verkefni, og raðaðu þeim eftir áhættu ef þeim er sleppt.',
+          title: 'Finna ólokna enda'
+        },
+        'recap-session': {
+          body: 'Yfirferð á síðustu lotu um [topic]: hvað breyttist á disknum, hvað var aðeins lýst og hvað þarf enn sanna.',
+          title: 'Yfirferð á síðustu lotu'
+        },
+        'catch-up-changes': {
+          body: 'Sýndu mér hvað breyttist í þessu repo síðan [date or commit] og aðrið hegðunarbreytingar frá endurbótum og uppsetningu.',
+          title: 'Uppfylgja breytingar'
+        },
+        'restore-context': {
+          body: 'Endurbyggja samhengi mitt fyrir [task] úr repoinu og athugunum: hvað það gerir, hvernig það er prófað og hvar það brotnar oft.',
+          title: 'Endurheimta samhengi mitt'
+        },
+        'code-review': {
+          body: 'Skoða núverandi breytingu með tilliti til endurstillinga, sleppedra jaðartilfella og vantar prófa. Tilkynna niðurstöður eftir alvarleika, með skrá og línu.',
+          title: 'Kóðaskoðun'
+        },
+        'implementation-plan': {
+          body: 'Skrifa stutta framkvæmdaráætlun áður en kóða er snúið: skrár, röð breytinga, áhættur og hvernig hver skrefið er staðfest.',
+          title: 'Framkvæmdaráætlun'
+        },
+        'explain-this': {
+          body: 'Útskýra hvernig þetta virkar og visa mér í lykilskrárn: inngangsstað, gagnafljót og það sem er ekki augljóst.',
+          title: 'Útskýra þennan kóða'
+        },
+        'write-tests': {
+          body: 'Skrifa þær prófanir sem þessari breyting vantar, þar á meðal eina sem mistast fyrir lagfæringuna. Keyra þær og sýna úttakið.',
+          title: 'Skrifa vantar prófanir'
+        },
+        'find-bug': {
+          body: 'Finna hvað orsakar [symptom]. Mynda eina tilgátu í einu, reyna hana eða hraka niður með mælingu og breyta aðeins kóða eftir það.',
+          title: 'Finna galla'
+        },
+        'tighten-diff': {
+          body: 'Minnka þessa breytingu í minnsta mögulega diff sem leysir vandann. Tilgreina hvað þú myndir sleppa og hvers vegna.',
+          title: 'Halda diffinu litlu'
+        },
+        'scaffold-feature': {
+          body: 'Setja upp [feature] frá enda til enda: gagnalíkan, inngangsstað, prófanir og skjöl. Nefnir hverja skrá þú býrð.',
+          title: 'Setja upp eiginleika'
+        },
+        'write-readme': {
+          body: 'Skrifa README fyrir þetta verkefni: hvað það gerir, hvernig það er keyrt, hvernig á að staðfesta að það virki og þekktar takmarkanir.',
+          title: 'Skrifa README'
+        },
+        'api-endpoint': {
+          body: 'Bæta við endapunkti fyrir [resource]: leið, staðfesting, villutilfelli og próf fyrir hvert tilfelli. Fylgja fyrirmyndandi mynstrum.',
+          title: 'Bæta við endapunkti'
+        },
+        'ui-component': {
+          body: 'Byggja [component] með fyrirliggjandi grunneiningum: stöður fyrir hleðslu, tómt, villu og fullt, auk lyklaborðsaðgangs.',
+          title: 'Byggja UI-einingu'
+        },
+        'sample-data': {
+          body: 'Búa til raunhæft sýnigagn fyrir [entity]: 20 raðir sem sýnir jaðartilfelli sem UIð þarf að þola.',
+          title: 'Búa til sýnigagn'
+        },
+        'rename-across': {
+          body: 'Endurnefni [old name] í [new name] alls staðar þar sem það er notað, þar á meðal prófa, skjöl og stillingar. Sýndu listann áður en þú breytir.',
+          title: 'Endurnefni yfir allum kóðanum'
+        },
+        'extract-function': {
+          body: 'Extract [block] í nefnaða fall með prófi. Haltu hegðun óbreyttri og segðu hvers vegna nafnið er rétt.',
+          title: 'Extracta fall'
+        },
+        'migrate-api': {
+          body: 'Flytja [call site] yfir í [new API]. Listuðu hverja hegðarmun og hyltu hvern með prófi.',
+          title: 'Flytja yfir í nýja API-ið'
+        },
+        'update-deps': {
+          body: 'Uppfærðu [dependency] í nýjustu samhæfa útgáfuna, keyrðu athuganirnar og segðu hvað brotnaði með þeim diffi sem lagaði það.',
+          title: 'Uppfæra háðar'
+        },
+        'format-pass': {
+          body: 'Keyrðu formatterinn á [path] sem sérstaka commit svo næsta raunhverfa breyting sé læsileg. Sannreyndu að diffið sé aðeins formáting.',
+          title: 'Hrein formátingarbreyting'
+        },
+        'tour-codebase': {
+          body: 'Gefðu mér lestursferð um þetta kóðasafn: fimm skrár sem útskýra mest af því, í réttri röð, með einni setningu hver.',
+          title: 'Ferð um kóðasafnið'
+        },
+        'teach-concept': {
+          body: 'Kenndu mér [concept] byggt á því sem ég þekki þegar um [related thing], með einu útskýrðu dæmi og einum gildum.',
+          title: 'Kenndu mér hugmyndina'
+        },
+        'trace-dataflow': {
+          body: 'Rekja [value] frá því hvar það kemst inn í kerfið til þess hvar það er vistað og birt. Nefndu hver skref með skrá og falli.',
+          title: 'Rekja gagnaflæðið'
+        },
+        'quiz-me': {
+          body: 'Spyrðu mér spurningum um [topic] með fimm spurningum sem verða erfiðari, og útskýrðu síðan þær sem ég mistek.',
+          title: 'Spyrðu mér spurningum'
+        },
+        'reading-list': {
+          body: 'Gefðu mér stutta leslista á [topic]: frumheimildir fyrst, og fyrir hverja hvað hún svara og hvað hún ekki svarar.',
+          title: 'Setja saman leslista'
+        },
+        'profile-hotpath': {
+          body: 'Mældu [path or function] og nefndu þrjú helstu kostnaðarþættina með tölum. Breyttu engu fyrr en mælingin er endurtekin.',
+          title: 'Mæla á hleysta ferilinn'
+        },
+        'reduce-tokens': {
+          body: 'Skerptu tokenkostnaðinn af [prompt or request] í helming án þess að missa þá hluti sem breyta svarið. Sýndu fyrir og eftir.',
+          title: 'Skerptu tokenkostnaðinn'
+        },
+        'cache-plan': {
+          body: 'Hannaðu skemmtarann fyrir [call]: lykill, ógilding, hætta á gömlum gögnum og prófið sem sannreynir að aldrei hægt sé að lesa göml gögn.',
+          title: 'Bæta við skemmi'
+        },
+        'query-tuning': {
+          body: 'Gera [query] hraðari og sýndu áætlunina fyrir og eftir. Ef áætlunin breytist ekki, segðu það og hættu.',
+          title: 'Fínstilla fyrirspurnina'
+        },
+        'bundle-size': {
+          body: 'Útskýrðu hvað olli því að [bundle] stækkaði um [size] og fjarlægðu það án þess að breyta hegðun. Sannreyndu stærðarmuninn.',
+          title: 'Minnka bundle'
+        },
+        'set-tone': {
+          body: 'Frá þessari stundu svaraðu í [tone, e.g. blunt and short]. Halt kóða og commitum á ensku.',
+          title: 'Stilla tóninn'
+        },
+        'set-format': {
+          body: 'Svaraðu með niðurstöðunni fyrst og síðan að hámarki þremur stuðningslínum. Enginn formáli, engin samantektir í lokin.',
+          title: 'Stilla svarformið'
+        },
+        'define-boundaries': {
+          body: 'Munaðu þessar reglur fyrir þetta verkefni: alltaf [do this], aldrei [do that]. Beittu þeim án þess að spyrja aftur.',
+          title: 'Skilgreina hvað á að gera og hvað ekki'
+        },
+        'remember-context': {
+          body: 'Vistaðu þetta sem varanlegt samhengi: [fact]. Notaðu það í framtíðarsetum án þess að spyrja.',
+          title: 'Muna þetta samhengi'
+        },
+        'explain-my-style': {
+          body: 'Lestu síðustu skilaboðin mín og lýstu vinnustíl mínum í fimm punktum og segðu mér síðan hvað þú ættir að breyta til að passa hann.',
+          title: 'Lesta vinnustíl mínum'
+        },
+        'release-checklist': {
+          body: 'Skrifaðu útgáfuatlista fyrir [version]: hvað er staðfest, hvað fer í útgáfu, hvað er tilkynnt og hvað kippir niðurstuðun í bak.',
+          title: 'Útgáfuatlisti'
+        },
+        'migration-plan': {
+          body: 'Skrifaðu flutningsáætlun fyrir [change]: röð skrefa, hvað er hægt að keyra tvisvar án áhættu og hvernig á að staðfesta hvert stig.',
+          title: 'Flutningsáætlun'
+        },
+        'test-plan': {
+          body: 'Skrifaðu prófunaráætlun fyrir [feature]: tilvikkin sem skipta máli, eitt próf fyrir hvert og hvert þú myndir skrifa fyrst.',
+          title: 'Prófunaráætlun'
+        },
+        'risk-register': {
+          body: 'Settu á lista áhættur [plan] með líklegu, áhrifum og ódýrustu fyrstu merki fyrir hverja.',
+          title: 'Áhættuskrá'
+        },
+        'rollback-plan': {
+          body: 'Skrifaðu niðurstuðuáætlun fyrir [change]: nákvæm skref til baka, hvaða gögn þarf að varðveita og hvernig á að sannreyna að niðurstuðan tókst.',
+          title: 'Niðurstuðuáætlun'
+        },
+        'debug-repro': {
+          body: 'Byggðu minnstu endurtekningu af [bug] og sýndu hana bilandi. Engin lagfæring fyrr en endurtekningin er áreiðanleg.',
+          title: 'Byggja endurtekningu'
+        },
+        'read-stacktrace': {
+          body: 'Lestu þennan stakspil, nefni fyrsta ramma sem tilheyrir okkur og segðu hvaða ástand kóðinn var í á þeim stað.',
+          title: 'Lesa stakspilið'
+        },
+        'flaky-test': {
+          body: 'Finndu út hvers vegna [test] er óstöðugt: er það tímasetning, deilt ástand eða umhverfið? Taktu fram sönnunina og lagfærtu síðan orsakina.',
+          title: 'Temmið óstöðuga prófun'
+        },
+        'env-diff': {
+          body: 'Berðu saman umhverfið þar sem [thing] virkar við það þar sem það bilar: útgáfur, slóðir, umhverfisbreytur, heimildir.',
+          title: 'Bera saman umhverfi'
+        },
+        'recover-state': {
+          body: 'Þetta ástand er brotið: [symptom]. Ákvarðaðu hvað er enn óhemperað, taktu öryggisafrit af því og lagfærtu síðan eitt skref í einu sem hægt er að staðfesta.',
+          title: 'Endurheimta brotið ástand'
+        }
+      }
     }
   },
   install: {

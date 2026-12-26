@@ -665,6 +665,296 @@ export const su = defineLocale({
         description: 'Jelaskeun cara kode anu dipilih jalan jeung sambungkeun ka file konci.',
         text: 'Punten jelaskeun kumaha ieu jalan jeung tuduhkeun file konci.'
       }
+    },
+    promptLab: {
+      title: 'Lab pituduh',
+      description: 'Pilari, ngajalajah dumasar topik, atawa simpen pituduh anjeun sorangan.',
+      searchPlaceholder: 'Teangan pituduh',
+      saved: 'Pituduh disimpen',
+      savedEmpty: 'Teu acan aya pituduh disimpen',
+      topicsTitle: 'Topik',
+      showLess: 'Témbongkeun kirang',
+      showMore: 'Témbongkeun langkung',
+      filterAll: 'Sadayana',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Milik kuring',
+      empty: 'Teu aya pituduh anu cocog',
+      emptyHint: 'Pilih topik sanés atanapi hapus pilarian.',
+      newPrompt: 'Pituduh anyar',
+      newPromptTitle: 'Judul',
+      newPromptBody: 'Téks pituduh sareng [pananda tempat]',
+      savePrompt: 'Simpen pituduh',
+      cancelPrompt: 'Batal',
+      bookmark: 'Tandaan pituduh',
+      unsavePrompt: 'Hapus tandaan',
+      removePrompt: 'Hapus pituduh',
+      suggestedByCore: 'Disarankeun ku OpenAmer',
+      createdByYou: 'Dijieun ku anjeun',
+      insertHint: 'dina pituduh, lebetkeun kana komposer',
+      topics: {
+        analyze: 'Analisis',
+        ask: 'Taros',
+        assist: 'Bantuan',
+        followUp: 'Tindak lanjut',
+        code: 'Kode',
+        create: 'Jieun',
+        edit: 'Édit',
+        learn: 'Diajar',
+        optimize: 'Optimalkeun',
+        personalize: 'Personalkeun',
+        prepare: 'Siapkeun',
+        troubleshoot: 'Atasi masalah'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Bandingkeun analisis anu dibantuan AI jeung analisis manual pikeun [purpose]: kakuatan, titik buta, sarta métode mana anu unggul pikeun kaayaan anu mana.',
+          title: 'Bandingkeun AI jeung analisis manual'
+        },
+        'compare-options': {
+          body: 'Daptarkeun kaunggulan jeung kakurangan [Option A] jeung [Option B] pikeun [project] dumasar kriteria anu sarua, tuluy rekomendasikeun hiji jeung alesanna.',
+          title: 'Timbang pilihan A jeung B'
+        },
+        'compare-history': {
+          body: 'Bandingkeun kinerja [projects or approaches] salila [time range] jeung candak palajaran anu masih relevan.',
+          title: 'Bandingkeun kinerja baheula'
+        },
+        'summarize-differences': {
+          body: 'Ringkeskeun béda utama antara [tool 1] jeung [tool 2] pikeun [use case] dina tabel: kamampuan, biaya, usaha, résiko.',
+          title: 'Ringkeskeun béda alat'
+        },
+        'root-cause': {
+          body: 'Analisis [symptom] jeung pisahkeun akar masalah tina éfék samping. Pikeun unggal hipotésis, sebutkeun pamariksaan anu bakal ngabuktikeun yén éta salah.',
+          title: 'Pisahkeun sabab tina gejala'
+        },
+        'measure-claim': {
+          body: 'Klaim kuring nyaéta [claim]. Tangtukeun ukuran pasti anu bakal ngabuktikeun atawa ngabantah éta, tuluy jalankeun jeung laporkeun angkana.',
+          title: 'Robah klaim jadi ukuran'
+        },
+        'clarify-scope': {
+          body: 'Saméméh ngalaksanakeun [task], taroskeun ka kuring lima patarosan anu jawabanna paling mangaruhan desain.',
+          title: 'Jelaskeun heula saméméh ngawangun'
+        },
+        'challenge-assumptions': {
+          body: 'Daptar sadaya anggapan rencana ngeunaan [area]. Tandaan nu diverifikasi jeung nu tebakan.',
+          title: 'Ungkapkeun anggapan nu disumputkeun'
+        },
+        'whats-missing': {
+          body: 'Naon nu kurang pikeun nyebut [goal] réngsé? Sebatkeun kakurangan dina bukti, uji, dokumén jeung penanganan kasalahan sacara misah.',
+          title: 'Naon nu masih kurang'
+        },
+        'decision-record': {
+          body: 'Tuliskeun catetan kaputusan pondok pikeun [decision]: kontéks, pilihan nu dipertimbangkeun, kaputusan, akibat, jeung naon nu bisa dibalikkeun.',
+          title: 'Tuliskeun catetan kaputusan'
+        },
+        'second-opinion': {
+          body: 'Jadikeun anjeun reviewer skeptis pikeun [plan or code]. Di mana anjeun bakal tebak éta ngabalukarkeun kasalahan kahiji, jeung naon pelindung pangmurangna pikeun éta?',
+          title: 'Entongkeun pendapat kadua'
+        },
+        'plan-my-day': {
+          body: 'Urutkeun pagawean terbuka dina proyék ieu dumasar dampak jeung pilih tilu hal nu kudu dipigawé ayeuna, kalawan alesan pikeun masing-masing.',
+          title: 'Rencanakeun dinten abdi'
+        },
+        'summarize-thread': {
+          body: 'Ringkeskeun paguneman ieu: kaputusan nu dilakukeun, patarosan nu masih kabuka, jeung naon nu bakal kajadian salajengna. Tetep di handap 150 kecap.',
+          title: 'Ringkeskeun thread ieu'
+        },
+        'draft-reply': {
+          body: 'Nyusun waleran ka [message] dina sora abdi: pondok, faktual, teu aya eusina. Sebatkeun hiji hal nu masih diperlukeun ti maranéhna.',
+          title: 'Nyusun waleran'
+        },
+        checklist: {
+          body: 'Jieun [goal] jadi daptar tugas terurut kalawan léngkah verifikasi pikeun unggal item, sangkan teu aya nu tiasa ditandaan réngsé tanpa bukti.',
+          title: 'Jieun ieu jadi daptar tugas'
+        },
+        'meeting-notes': {
+          body: 'Jieun catetan ieu jadi item aksi kalawan pamilik jeung léngkah salajengna, teras daptar naon nu masih teu kaputusan.',
+          title: 'Catetan jadi aksi'
+        },
+        'resume-work': {
+          body: 'Baca kaayaan ayeuna proyék ieu jeung nyarioskeun sabenerna dimana urang eureun, naon nu diverifikasi, jeung léngkah salajengna nu tunggal.',
+          title: 'Balikan dimana urang eureun'
+        },
+        'find-open-todos': {
+          body: 'Pilarian proyék ieu pikeun TODO, FIXME jeung jalur kode setengah réngsé, teras urutkeun dumasar resiko lamun dibiara.',
+          title: 'Temukan akhir terbuka'
+        },
+        'recap-session': {
+          body: 'Ringkeskeun sesi terakhir ngeunaan [topic]: naon nu robah di disk, naon nu ngan ukur diklaim, jeung naon nu masih peryogi bukti.',
+          title: 'Ringkeskeun sesi terakhir'
+        },
+        'catch-up-changes': {
+          body: 'Tembongkeun naon nu robah di repo ieu ti [date or commit] jeung misahkeun parobahan perilaku ti refaktor jeung format.',
+          title: 'Tuturkeun parobahan'
+        },
+        'restore-context': {
+          body: 'Bangun deui konteks kuring pikeun [task] tina repo jeung catetan: naon fungsina, kumaha diuji, jeung di mana biasana pegat.',
+          title: 'Pulihkeun konteks kuring'
+        },
+        'code-review': {
+          body: 'Marios parobahan ayeuna pikeun régrési, kasus wates anu lasut, jeung tés anu leungit. Laporkeun papanggihan dumasar tingkat parahna, jeung file sarta barisna.',
+          title: 'Marios kode'
+        },
+        'implementation-plan': {
+          body: 'Tulis rencana implementasi pondok saacan nyabak kode: file, urutan parobahan, résiko, jeung kumaha unggal léngkah diverifikasi.',
+          title: 'Rencana implementasi'
+        },
+        'explain-this': {
+          body: 'Jelaskeun kumaha ieu jalanna jeung tunjukkeun file koncina: titik asup, aliran data, jeung bagian anu teu écés.',
+          title: 'Jelaskeun kode ieu'
+        },
+        'write-tests': {
+          body: 'Tulis tés anu can aya pikeun parobahan ieu, kaasup hiji anu gagal saacan perbaikan. Jalankeun jeung témbongkeun kaluaranana.',
+          title: 'Tulis tés anu leungit'
+        },
+        'find-bug': {
+          body: 'Panggihan naha [symptom] kajadian. Jieun hiji hipotésis sakali, buktikeun atawa gugurkeun ku pangukuran, baru robah kode.',
+          title: 'Panggihan bug'
+        },
+        'tighten-diff': {
+          body: 'Sederhanakeun parobahan ieu jadi diff pangleutikna anu méréskeun masalah. Daptarkeun naon anu bakal ditinggalkeun jeung kunaon.',
+          title: 'Jaga diff tetep leutik'
+        },
+        'scaffold-feature': {
+          body: 'Rarancang [feature] ti hulu nepi ka hilir: model data, titik asup, tés, jeung dokumén. Sebutkeun unggal file anu anjeun jieun.',
+          title: 'Rarancang hiji fitur'
+        },
+        'write-readme': {
+          body: 'Tulis README pikeun proyék ieu: naon fungsina, kumaha ngajalankeunana, kumaha mastikeun jalanna, jeung wates anu dipikanyaho.',
+          title: 'Tulis README'
+        },
+        'api-endpoint': {
+          body: 'Tambahkeun endpoint pikeun [resource]: rute, validasi, kasus kasalahan, jeung tés pikeun tiap kasus. Turutan pola anu geus aya.',
+          title: 'Tambahkeun endpoint'
+        },
+        'ui-component': {
+          body: 'Wangun [component] make primitif anu geus aya: kaayaan loading, kosong, kasalahan, jeung pinuh, ditambah aksés kibor.',
+          title: 'Wangun komponén UI'
+        },
+        'sample-data': {
+          body: 'Jieun data conto réalistis pikeun [entity]: 20 baris anu nembongkeun kasus wates anu kudu diatasi ku UI.',
+          title: 'Jieun data conto'
+        },
+        'rename-across': {
+          body: 'Ganti ngaran [old name] jadi [new name] di mana waé dipakéna, kaasup tés, dokumén jeung konfigurasi. Témbongkeun daptarna saméméh ngedit.',
+          title: 'Ganti ngaran sakuliah codebase'
+        },
+        'extract-function': {
+          body: 'Ékstrak [block] jadi fungsi anu boga ngaran jeung tés. Jaga paripolahna sarua jeung jelaskeun naha ngaranna pas.',
+          title: 'Ékstrak fungsi'
+        },
+        'migrate-api': {
+          body: 'Migrasi [call site] ka [new API]. Daptarkeun unggal bédana paripolah jeung uji masing-masing ku tés.',
+          title: 'Migrasi ka API anyar'
+        },
+        'update-deps': {
+          body: 'Apdet [dependency] ka vérsi kompatibel panganyarna, jalankeun pamariksaan, jeung laporkeun naon anu ruksak jeung diff anu ngalereskeunana.',
+          title: 'Apdet dependensi'
+        },
+        'format-pass': {
+          body: 'Jalankeun formatter dina [path] minangka commit misah supaya parobahan nyata satuluyna gampang dibaca. Buktikeun yén diff téh ngan format.',
+          title: 'Jalankeun formatter wungkul'
+        },
+        'tour-codebase': {
+          body: 'Béré tur bacaan codebase ieu: lima file anu paling ngajelaskeun lolobana, dina urutan anu bener, hiji kalimah unggal file.',
+          title: 'Tur codebase'
+        },
+        'teach-concept': {
+          body: 'Ajarkeun kuring [concept] dimimitian tina anu geus kuring terang ngeunaan [related thing], kalayan hiji conto anu digarap jeung hiji bubu.',
+          title: 'Ajarkeun konsépna'
+        },
+        'trace-dataflow': {
+          body: 'Lacak [value] ti tempat asupna kana sistem nepi ka tempat disimpen jeung ditampilkeun. Sebutkeun unggal lompatan ku file jeung fungsi.',
+          title: 'Lacak aliran data'
+        },
+        'quiz-me': {
+          body: 'Uji kuring ngeunaan [topic] ku lima patarosan anu beuki hésé, tuluy jelaskeun anu kuring salah.',
+          title: 'Uji kuring'
+        },
+        'reading-list': {
+          body: 'Béré daptar bacaan pondok ngeunaan [topic]: sumber utama heula, pikeun masing-masing naon anu dijawab jeung naon anu henteu.',
+          title: 'Kurasi daptar bacaan'
+        },
+        'profile-hotpath': {
+          body: 'Profil [path or function] jeung sebutkeun tilu biaya pangluhurna kalayan angka. Entong ngarobah nanaon nepi ka pangukuran diulang.',
+          title: 'Profil jalur panas'
+        },
+        'reduce-tokens': {
+          body: 'Potong satengah biaya token [prompt or request] tanpa kaleungitan bagian anu mangaruhan jawaban. Témbongkeun saméméh jeung sanggeusna.',
+          title: 'Ngurangan biaya token'
+        },
+        'cache-plan': {
+          body: 'Rancang cache pikeun [call]: key, invalidation, résiko data basi jeung tés anu ngabuktikeun bacaan basi moal kajadian.',
+          title: 'Tambahkeun cache'
+        },
+        'query-tuning': {
+          body: 'Jieun [query] leuwih gancang sarta témbongkeun rencana saméméh jeung sanggeusna. Lamun rencanana teu robah, béjakeun kitu jeung eureun.',
+          title: 'Setel query'
+        },
+        'bundle-size': {
+          body: 'Jelaskeun naon anu nyababkeun [bundle] tumuwuh ku [size] sarta piceun éta tanpa ngarobah paripolah. Buktikeun bédana ukuranana.',
+          title: 'Leutikkeun bundle'
+        },
+        'set-tone': {
+          body: 'Ti ayeuna jawab dina [tone, e.g. blunt and short]. Tetepkeun kode jeung commit dina basa Inggris.',
+          title: 'Atur nada'
+        },
+        'set-format': {
+          body: 'Jawab hasilna heula, tuluy paling loba tilu baris pangrojong. Taya bubuka, taya ringkesan di ahir.',
+          title: 'Atur format jawaban'
+        },
+        'define-boundaries': {
+          body: 'Inget aturan ieu pikeun proyék ieu: salawasna [do this], ulah [do that]. Larapkeun tanpa nanya deui.',
+          title: 'Tangtukeun anu kudu jeung anu ulah'
+        },
+        'remember-context': {
+          body: 'Simpen ieu minangka konteks anu tetep: [fact]. Paké dina sési ka hareup tanpa nanya.',
+          title: 'Inget konteks ieu'
+        },
+        'explain-my-style': {
+          body: 'Baca pesen terakhir kuring sarta jelaskeun gaya gawé kuring dina lima poin, tuluy béjakeun naon anu kudu dirobah ku anjeun pikeun nyocogkeun.',
+          title: 'Baca gaya kuring'
+        },
+        'release-checklist': {
+          body: 'Tulis daptar pariksa rilis pikeun [version]: naon anu diverifikasi, naon anu dikirim, naon anu diumumkeun, jeung pemicu rollback.',
+          title: 'Daptar pariksa rilis'
+        },
+        'migration-plan': {
+          body: 'Tulis rencana migrasi pikeun [change]: urutan léngkah, naon anu aman dijalankeun dua kali, jeung kumaha mariksa unggal tahap.',
+          title: 'Rencana migrasi'
+        },
+        'test-plan': {
+          body: 'Tulis rencana tés pikeun [feature]: kasus anu penting, hiji tés pikeun masing-masing, jeung mana anu bakal anjeun tulis heula.',
+          title: 'Rencana tés'
+        },
+        'risk-register': {
+          body: 'Daptarkeun résiko [plan] kalawan kamungkinan, dampak, jeung sinyal awal anu paling murah pikeun masing-masing.',
+          title: 'Daptar résiko'
+        },
+        'rollback-plan': {
+          body: 'Tulis rencana rollback pikeun [change]: léngkah balik anu pasti, data naon anu kudu dilestarikan, jeung kumaha ngabuktikeun yén rollback jalan.',
+          title: 'Rencana rollback'
+        },
+        'debug-repro': {
+          body: 'Jieun réproduksi pangleutikna tina [bug] jeung tunjukkeun gagalna. Ulah ngalereskeun saméméh répro dipercaya.',
+          title: 'Jieun réproduksi'
+        },
+        'read-stacktrace': {
+          body: 'Baca stack trace ieu, sebutkeun pigura munggaran nu milik urang, jeung sebutkeun kaayaan kode dina éta titik.',
+          title: 'Baca stack trace'
+        },
+        'flaky-test': {
+          body: 'Panggihan naha [test] teu stabil: naha timing, kaayaan babarengan, atawa lingkungan? Laporkeun buktina, tuluy perbaiki cukang lantaranana.',
+          title: 'Jinakeun tés anu teu stabil'
+        },
+        'env-diff': {
+          body: 'Bandingkeun lingkungan tempat [thing] jalan jeung lingkungan tempat éta gagal: vérsi, jalur, variabel env, idin.',
+          title: 'Bandingkeun lingkungan'
+        },
+        'recover-state': {
+          body: 'Kaayaan ieu rusak: [symptom]. Tangtukeun naon nu masih utuh, cadangankeun, tuluy perbaiki ku hiji léngkah nu bisa diverifikasi unggal waktos.',
+          title: 'Pulihkeun kaayaan anu rusak'
+        }
+      }
     }
   },
   zones: {

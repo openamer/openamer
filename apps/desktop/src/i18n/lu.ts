@@ -2808,6 +2808,296 @@ Sha kutupu pa kulama mafunde a kubangila a ${mode}.`,
         description: 'Longolola mmueno kodi isongololwa ne ukwatanye na mikanda ya ntambe.',
         text: 'Longolola mmueno bino bisalulwa ne unjindikile ku mikanda ya ntambe.'
       }
+    },
+    promptLab: {
+      title: 'Lab ya Prompt',
+      description: 'Sukula, lenda na nsambu, oba linga prompt ya yo.',
+      searchPlaceholder: 'Kukuta prompts',
+      saved: 'Prompts ezalengwako',
+      savedEmpty: 'Te kulengwako prompts lya lufya',
+      topicsTitle: 'Nsambu',
+      showLess: 'Bongola moke',
+      showMore: 'Bongola mingi',
+      filterAll: 'Zole',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Yangu',
+      empty: 'Te kulungisa prompt',
+      emptyHint: 'Sikila nsambu eyo to linga sukula.',
+      newPrompt: 'Prompt ya nsambu',
+      newPromptTitle: 'Tila',
+      newPromptBody: 'Text ya prompt na [placeholders]',
+      savePrompt: 'Linga prompt',
+      cancelPrompt: 'Kusala',
+      bookmark: 'Linga bookmark prompt',
+      unsavePrompt: 'Kusala bookmark',
+      removePrompt: 'Kusala prompt',
+      suggestedByCore: 'Kusangisa na OpenAmer',
+      createdByYou: 'Kukolisa na yo',
+      insertHint: 'pa prompt eya linga mu composer',
+      topics: {
+        analyze: 'Kusangisa',
+        ask: 'Landila',
+        assist: 'Kutekisa',
+        followUp: 'Kulandila',
+        code: 'Kodi',
+        create: 'Kukonka',
+        edit: 'Kulela',
+        learn: 'Kuyekola',
+        optimize: 'Kukonshila',
+        personalize: 'Kukonka munda',
+        prepare: 'Kuteleka',
+        troubleshoot: 'Kukonshila makambo'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Compare analysis ya AI ne ya muntu munda [purpose]: makasi, bintu biatala, ne muntu udi mwinyi munda munda munda.',
+          title: 'Compare AI ne analysis ya muntu'
+        },
+        'compare-options': {
+          body: 'Londa bintu bimpe ne bimbi a [Option A] ne [Option B] munda [project] munda criteria yimo, po na kuleka yimo ne tshishindu.',
+          title: 'Tala Option A ne B'
+        },
+        'compare-history': {
+          body: 'Compare ndishindamo wa [projects or approaches] munda [time range] ne londa malongesha adi akala.',
+          title: 'Compare ndishindamo wa kashidi'
+        },
+        'summarize-differences': {
+          body: 'Londa munda table muntu muntu munda [tool 1] ne [tool 2] munda [use case]: makasi, nshindu, mushindu, ne lukaku.',
+          title: 'Londa munda tool'
+        },
+        'root-cause': {
+          body: 'Analyze [symptom] ne kuleka tshishindu tshia munda ne tshishindu tshia kulela. Munda hypothesis imue, landila check ya kuleka.',
+          title: 'Kuleka tshishindu ne symptom'
+        },
+        'measure-claim': {
+          body: 'Tshishindu tshieu nshindu [claim]. Londa measurement ya kuleka ne kuleka, po na kukonka ne kulonda number.',
+          title: 'Kuleka claim munda measurement'
+        },
+        'clarify-scope': {
+          body: 'Kala udi ukonka [task], landila munda ami mitu miongo itano ya kuleka design.',
+          title: 'Kuleka munda kulela'
+        },
+        'challenge-assumptions': {
+          body: 'Tandula mitantula yote iyi plani itambula ku [area]. Yaya oyo mizwisi na oyo mipangwa.',
+          title: 'Tandula mitantula mibisanga'
+        },
+        'whats-missing': {
+          body: 'Nini cimisanga ku [goal] kukwama? Nanga awalo mu bimekelo, miboko, mibandau na kuyobola miphoso.',
+          title: 'Nini cimisanga hatu'
+        },
+        'decision-record': {
+          body: 'Yaya ikwata ya decisioni ka [decision]: mbanga, mipangwa, choice, miphoso, na nini cikayobola.',
+          title: 'Yaya ikwata ya decisioni'
+        },
+        'second-opinion': {
+          body: 'Bena mwina wa kubwima [plan or code]. Wapi ongobola kuti yeye ipashe, na nini nini cikayobola?',
+          title: 'Sanda mupandawisi wa mbali'
+        },
+        'plan-my-day': {
+          body: 'Panga bwato buvule mu projecti eyi ku nguvu. Sanda mitatu ya kukwama mwina lelo, na ilunga lya buli kimo.',
+          title: 'Panga kabanga kwa mwina'
+        },
+        'summarize-thread': {
+          body: 'Fungula mbanza eyi: decisioni zikwama, mitantula mibisanga, na nini cikasalata. Yobola ka mitondo 150.',
+          title: 'Fungula mbanza eyi'
+        },
+        'draft-reply': {
+          body: 'Yaya mupandawisi ku [message] mu lulimi lwa mwina: mifupi, ya kwe, nop filler. Nanga kimo cimisanga kukwa bo.',
+          title: 'Yaya mupandawisi'
+        },
+        checklist: {
+          body: 'Hika [goal] ku miboko ya buli kimo, mu nkembo, na verification step ya buli kimo, kuti tawulwazi kukwama bila mb proofs.',
+          title: 'Hika eyi ku miboko'
+        },
+        'meeting-notes': {
+          body: 'Hika mibandau iyi ku mabwato, na mwina ndi step ya mubuya, kisha tandula nini cisala.',
+          title: 'Mibandau ku mabwato'
+        },
+        'resume-work': {
+          body: 'Soma mbanga wa projecti eyi. Mupanga buli kasa twatambula, nini mizwisi, na step ya mubuya.',
+          title: 'Kambwisa wapi twatambula'
+        },
+        'find-open-todos': {
+          body: 'Tuta projecti eyi mu TODO, FIXME na code paths oyo mipita, kisha panga ku ngozi.',
+          title: 'Tuta mipita'
+        },
+        'recap-session': {
+          body: 'Fungula sessioni ya nsangu ku [topic]: nini cipembulwila mu disk, nini cikalumbulwa kaka, na nini cisala kukwama.',
+          title: 'Fungula sessioni ya nsangu'
+        },
+        'catch-up-changes': {
+          body: 'Tambula nini cipembulwila mu repo eyi since [date or commit], kisha sepola miphoso ya mbanga na refactors na formatting.',
+          title: 'Monka munda ku mibuabo'
+        },
+        'restore-context': {
+          body: 'Sunga munda wanyi wa [task] ku munda kwa repo ne mibuabo: bintu biuudisha, mushindu udi utestwa, ne maba mudi upela.',
+          title: 'Restaura munda wanyi'
+        },
+        'code-review': {
+          body: 'Tala mibuabo ya munda ne maba mudi upela, bintu biashala ne tests bishala. Pesha bintu kudi maba, ne file ne line.',
+          title: 'Tala code'
+        },
+        'implementation-plan': {
+          body: 'Longesha mpango ya mushindu udi udi ulonga kuleka ulonga code: file, mushindu wa mibuabo, maba, ne mushindu udi utestwa.',
+          title: 'Mpango wa kulonga'
+        },
+        'explain-this': {
+          body: 'Longesha mushindu udi ulonga ne pesha munda wa file: entry point, mushindu wa data, ne bintu bishika.',
+          title: 'Longesha code eyi'
+        },
+        'write-tests': {
+          body: 'Longesha tests bishala, ne imo idi upela kuleka kulonga. Longesha ne pesha output.',
+          title: 'Longesha tests bishala'
+        },
+        'find-bug': {
+          body: 'Tala maba mudi [symptom] ulonga. Longesha hypothesis imo, prova ne measurement, ne ulongesha code.',
+          title: 'Tala bug'
+        },
+        'tighten-diff': {
+          body: 'Kutula mibuabo kudi maba muntu muntu udi utula problem. Pesha bintu udi uleka ne maba.',
+          title: 'Leka diff ituike'
+        },
+        'scaffold-feature': {
+          body: 'Longesha [feature] kudi maba: data model, entry point, tests ne docs. Pesha zina wa file yonso udi ulonga.',
+          title: 'Longesha feature'
+        },
+        'write-readme': {
+          body: 'Longesha README wa project eyi: bintu biuudisha, mushindu wa kulonga, mushindu wa kutala ne maba.',
+          title: 'Longesha README'
+        },
+        'api-endpoint': {
+          body: 'Longesha endpoint wa [resource]: route, validation, error cases ne test ya case yonso. Longesha mushindu udi ulonga.',
+          title: 'Longesha endpoint'
+        },
+        'ui-component': {
+          body: 'Longesha [component] ne bintu biudi munda: states wa loading, empty, error ne full, ne keyboard access.',
+          title: 'Longesha UI component'
+        },
+        'sample-data': {
+          body: 'Longesha data ya sample wa [entity]: rows 20 bidi ne maba bintu biudi UI udi utala.',
+          title: 'Longesha sample data'
+        },
+        'rename-across': {
+          body: 'Pambula [old name] ku [new name] ahantu hoshi hohambwa, ku matest, madocs na config. Tshimbulisha lopangu mbele ya kukonbola.',
+          title: 'Pambula mu codebase yote'
+        },
+        'extract-function': {
+          body: 'Buka [block] mu mutende (function) ena lina, ukitupa test. Sala maboko atala, ubuze kwa nini lina likalungile.',
+          title: 'Buka mutende'
+        },
+        'migrate-api': {
+          body: 'Tambula [call site] ku [new API]. Andika mbalekyo yose ya maboko, ukakwate test kila mbalekyo.',
+          title: 'Tambula ku API mpya'
+        },
+        'update-deps': {
+          body: 'Kangula [dependency] ku version mpya iyoenderana, ubuke mas checks, ubuze kilichobuka ukitupa diff ilikonbola.',
+          title: 'Kangula dependencies'
+        },
+        'format-pass': {
+          body: 'Buka formatter ku [path] mu commit yakayibwele, muntu mabadiliko mashasha atoma kubaleka. Kana diff ilyo buli kuyi formatter konyi.',
+          title: 'Kuyi formatter konyi'
+        },
+        'tour-codebase': {
+          body: 'Nipa tour ya kusoma codebase oyo: mafile matano aya matambula menshi, mu mulondo ulungile, mu kiumishi mo kwa mo.',
+          title: 'Tambula codebase'
+        },
+        'teach-concept': {
+          body: 'Fundisha [concept] ukibuka ku kii ninish know [related thing], ukitupa mbalekyo mo yakibwele na trap mo.',
+          title: 'Fundisha concept'
+        },
+        'trace-dataflow': {
+          body: 'Tambula [value] ku hohambwa hokw enters system kukwila hohambwa hokw bikirwa na kutambulwa. Taja kila hop na file na function.',
+          title: 'Tambula mflow ya data'
+        },
+        'quiz-me': {
+          body: 'Ni quiz ku [topic] ku mibuzo mitano iyo mizakale, hanyima tambula izi nijikwase.',
+          title: 'Ni quiz'
+        },
+        'reading-list': {
+          body: 'Nipa lopangu fupi ya kusoma ku [topic]: masource aya ya kwanza, kwa kila mo kiakibwa nake na kiakibwa nasho.',
+          title: 'Tunganya lopangu ya kusoma'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] utaje mitatu ya costs namanumbers. Chinja tsakwe hadi measurement is repeated.',
+          title: 'Profile hot path'
+        },
+        'reduce-tokens': {
+          body: 'Kengesa token cost ya [prompt or request] mu nusenge, utakinye mas parts aya mabadilisha answer. Tshimbulisha mbele na nyuma.',
+          title: 'Kengesa token cost'
+        },
+        'cache-plan': {
+          body: 'Zola cache ya [call]: key, invalidation, staleness risk na test ikwasha stale read isambwe.',
+          title: 'Tshibila cache'
+        },
+        'query-tuning': {
+          body: 'Kumbu [query] mupenda na kuta plan ya kuma kuma. Ika plan lita kuma, toka na toka.',
+          title: 'Tuna query'
+        },
+        'bundle-size': {
+          body: 'Tshibila [bundle] lita [size] na kuta kuma, toka kuma. Tshibila ukwelele.',
+          title: 'Kumbu bundle'
+        },
+        'set-tone': {
+          body: 'Mona [tone, e.g. blunt and short] kuma. Tshibila code na commits kuma English.',
+          title: 'Lungisa tone'
+        },
+        'set-format': {
+          body: 'Tshibila result kuma, kuma kuma kadi ya three line ya supporting. No preamble, no summary kuma.',
+          title: 'Lungisa format ya answer'
+        },
+        'define-boundaries': {
+          body: 'Tshibila rules kuma [do this], never [do that]. Tshibila kuma kadi kadi kadi kadi.',
+          title: 'Lungisa ku enda na ku enda nshatu'
+        },
+        'remember-context': {
+          body: 'Store [fact] kuma kadi kadi context: durable. Tshibila kuma kadi kadi kadi kadi kadi.',
+          title: 'Ikana context oyo'
+        },
+        'explain-my-style': {
+          body: 'Tshibila style kuma kadi kadi five point, kuma kadi kadi kadi kadi kadi kadi kadi kadi.',
+          title: 'Soma style yangu'
+        },
+        'release-checklist': {
+          body: 'Write the release checklist kuma [version]: what is verified, what ships, what is announced, and the rollback trigger.',
+          title: 'Checklist ya release'
+        },
+        'migration-plan': {
+          body: 'Write the migration plan kuma [change]: order of steps, what runs twice safely, and how to verify each stage.',
+          title: 'Plan ya migration'
+        },
+        'test-plan': {
+          body: 'Write the test plan kuma [feature]: the cases that matter, one test each, and which one you would write first.',
+          title: 'Plan ya test'
+        },
+        'risk-register': {
+          body: 'List the risks kuma [plan] with likelihood, impact and the cheapest early signal for each.',
+          title: 'Register ya risks'
+        },
+        'rollback-plan': {
+          body: 'Write the rollback plan kuma [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
+          title: 'Plan ya rollback'
+        },
+        'debug-repro': {
+          body: 'Sala nzemba ya [bug] oyo ekotobanga moke mpe osalisa eko kobanga. Boye mbanda oyo ekotobanga ekotoba mokonkabemba te.',
+          title: 'Sala nzemba'
+        },
+        'read-stacktrace': {
+          body: 'Yaya stack trace oyo, sema frame ya ntete oyo ekotambwisa to, mpe osalisa etat ya code na ntete oyo.',
+          title: 'Yaya stack trace'
+        },
+        'flaky-test': {
+          body: 'Wuta nini [test] ekotambwisa: ntembo, etat ya bomoko, toba milongo? Salisa malanda, nsima boamba mbanda.',
+          title: 'Kongola test oyo ekotambwisa'
+        },
+        'env-diff': {
+          body: 'Compare milongo oyo [thing] ekalenga na oyo ekobanga: versions, paths, variables dya milongo, permissions.',
+          title: 'Compare milongo'
+        },
+        'recover-state': {
+          body: 'Eta etat oyo ekobanga: [symptom]. Wuta oyo ekotoba kosala, boomba nzembo yake, nsima boamba na step ya moke oyo ekotoba esalisa.',
+          title: 'Bamba etat oyo ekobanga'
+        }
+      }
     }
   },
   statusStack: {

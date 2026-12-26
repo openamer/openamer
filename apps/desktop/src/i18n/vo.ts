@@ -273,6 +273,296 @@ export const vo = defineLocale({
         description: 'Ganomträversom vi selektet kod funkcionas e ligom ki çef datans.',
         text: 'Binsitom esplikom vi dis funkcionas e montrom mi çef datans.'
       }
+    },
+    promptLab: {
+      title: 'Prompt-laboratorium',
+      description: 'Söka, bloda bi tema, ova löik prompts.',
+      searchPlaceholder: 'Hev prompts',
+      saved: 'Saval prompts',
+      savedEmpty: 'No saval prompts yet',
+      topicsTitle: 'Tems',
+      showLess: 'Displa mino',
+      showMore: 'Displa ve',
+      filterAll: 'Alik',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Mina',
+      empty: 'No prompt lebt',
+      emptyHint: 'Töik othem tema ova elidö söka.',
+      newPrompt: 'Nü prompt',
+      newPromptTitle: 'Titel',
+      newPromptBody: 'Prompt tekst ko [plaholders]',
+      savePrompt: 'Saval prompt',
+      cancelPrompt: 'Anulö',
+      bookmark: 'Bukmarka prompt',
+      unsavePrompt: 'Rovö bukmark',
+      removePrompt: 'Delet prompt',
+      suggestedByCore: 'Sugested de OpenAmer',
+      createdByYou: 'Kreata de äs',
+      insertHint: 'on prompt insera it in de komposer',
+      topics: {
+        analyze: 'Analisa',
+        ask: 'Säk',
+        assist: 'Hülp',
+        followUp: 'Folog',
+        code: 'Kod',
+        create: 'Sif',
+        edit: 'Redak',
+        learn: 'Lär',
+        optimize: 'Optimo',
+        personalize: 'Personali',
+        prepare: 'Prepar',
+        troubleshoot: 'Trublesut'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Kontrast AI-hülped analüis e manual analüis dö [bälid]: stärks, blind plis, e hvat metod binom velsi velsi käs.',
+          title: 'Kontrast AI e manual analüis'
+        },
+        'compare-options': {
+          body: 'Lisd favors e nadels [Option A] e [Option B] dö [projekt] aginst sams kriteris, eik rökom ünam dö räson.',
+          title: 'Väg opšons A e B'
+        },
+        'compare-history': {
+          body: 'Kontrast hü [projekts or apüks] prävägten dö [time range] e utnim lärpas hü no eik aplik.',
+          title: 'Kontrast löp prävägt'
+        },
+        'summarize-differences': {
+          body: 'Sumarize esend differenses [tool 1] e [tool 2] dö [use case] in tabul: kapabil, kost, mük, risk.',
+          title: 'Sumarize instrument differenses'
+        },
+        'root-cause': {
+          body: 'Analüse [symptom] e separat röt kaus e sekundär efekt. Dö ek hipotez nemek kontroll hü falsifik e.',
+          title: 'Separat kaus e symptom'
+        },
+        'measure-claim': {
+          body: 'Meno mein pos [claim]. Defino eksakt mezür hü prüf or disprüf e, eik run e e raporto num.',
+          title: 'Vänd pos in mezür'
+        },
+        'clarify-scope': {
+          body: 'Befor du implement [task], sük mi fiv questis hü repons mosti vänd disain.',
+          title: 'Klarifio befor builden'
+        },
+        'challenge-assumptions': {
+          body: 'Listik olöf asumpciunon pülanin lüf [area]. Markon lüf vöfifikad e lüf gueson.',
+          title: 'Exponon hiden asumpciunon'
+        },
+        'whats-missing': {
+          body: 'Süf lüf missin lüf [goal] don? Nemön gapon in evidencen, teston, docon e error handling sepuläli.',
+          title: 'Süf lüf stil missin'
+        },
+        'decision-record': {
+          body: 'Scribon short decision record lüf [decision]: context, options considerad, choice, consequences, e süf reverseon it.',
+          title: 'Scribon decision record'
+        },
+        'second-opinion': {
+          body: 'Acton as skeptical reviewer lüf [plan or code]. Süf lüf beton it breaks first, e süf lüf cheapest guard against that?',
+          title: 'Geton second opinion'
+        },
+        'plan-my-day': {
+          body: 'Sorton open work in project lüf impact e pickon three things I should do today, vec reason lüf each.',
+          title: 'Planon my day'
+        },
+        'summarize-thread': {
+          body: 'Summarizon conversation: decisions mad, open questions, e süf happens next. Keepon it under 150 words.',
+          title: 'Summarizon thread'
+        },
+        'draft-reply': {
+          body: 'Drafton reply lüf [message] in my voice: short, factual, no filler. Nemön one thing I stil need lüf them.',
+          title: 'Drafton reply'
+        },
+        checklist: {
+          body: 'Turnon [goal] into ordered checklist vec verification step per item, so nothing can be marked don without evidence.',
+          title: 'Turnon this into checklist'
+        },
+        'meeting-notes': {
+          body: 'Turnon notes into action items vec owner e next step, then liston süf lüf stil undecided.',
+          title: 'Noets ad dunots'
+        },
+        'resume-work': {
+          body: 'Readon current state lüf project e tellon me exactly süf we stopped, süf lüf vöfifikad, e single next step.',
+          title: 'Resumon süf we stopped'
+        },
+        'find-open-todos': {
+          body: 'Searchon project lüf TODO, FIXME e half-finished code paths, then rankon them by risk if left alone.',
+          title: 'Findon open ends'
+        },
+        'recap-session': {
+          body: 'Recapon last session on [topic]: süf changed on disk, süf lüf only claimed, e süf stil needs proof.',
+          title: 'Recapon last session'
+        },
+        'catch-up-changes': {
+          body: 'Showon me süf changed in repo since [date or commit] e separateon behaviour changes lüf refactors e formatting.',
+          title: 'Käpükolöf loföns'
+        },
+        'restore-context': {
+          body: 'Rikonolöf nükontekst pö [task] löpö repo e nütöns: nüt lüköf, nüt tistöf, e nüt büköf.',
+          title: 'Ristörölöf nükontekst'
+        },
+        'code-review': {
+          body: 'Rivevölöf lüföns pö regresiöns, lüföns lüfölöf e tistöns nüt lüköf. Raportölöf pö sevöriti, pö fil e lin.',
+          title: 'Kod-rivevöl'
+        },
+        'implementation-plan': {
+          body: 'Scribölöf korta implementöl-plan pöfön kod-tüköf: fils, ordör loföns, risköns, e nüt tistöf.',
+          title: 'Implementöl-plan'
+        },
+        'explain-this': {
+          body: 'Explikölöf nüt lüköf e pükölöf nü-fils: entri-pöint, dat-flö, e nüt nüt-obvios.',
+          title: 'Explikölöf nüt kod'
+        },
+        'write-tests': {
+          body: 'Scribölöf tistöns nüt lüköf, inkludölöf ün tist pöfön faliöf. Runölöf e sükölöf output.',
+          title: 'Scribölöf tistöns nüt lüköf'
+        },
+        'find-bug': {
+          body: 'Findölöf nüt [symptom] lüköf. Formölöf ün hipotez, pruvölöf o kilölöf pö mensuröl, e nüt loföf kod.',
+          title: 'Findölöf bug'
+        },
+        'tighten-diff': {
+          body: 'Redukölöf nüt loföns pö smallest diff pö solöv problem. Listölöf nüt lüfölöf e nüt.',
+          title: 'Kipölöf diff korta'
+        },
+        'scaffold-feature': {
+          body: 'Scaffoldölöf [feature] end-to-end: dat-model, entri-pöint, tistöns e doks. Namölöf evri fil.',
+          title: 'Scaffoldölöf feature'
+        },
+        'write-readme': {
+          body: 'Scribölöf README pö nüt projek: nüt lüköf, nüt runöl, nüt pruvöl, e nüt limitöns.',
+          title: 'Scribölöf README'
+        },
+        'api-endpoint': {
+          body: 'Adölöf endpoint pö [resource]: rut, validöl, errör-kasöns e ün tist pö kas. Folölöf existing paterns.',
+          title: 'Adölöf endpoint'
+        },
+        'ui-component': {
+          body: 'Buildölöf [component] pö existing primitivs: states pö loading, empty, errör e full, plus keyboard-akses.',
+          title: 'Buildölöf UI-komponent'
+        },
+        'sample-data': {
+          body: 'Generölöf realistic sample-dat pö [entity]: 20 rows pö edge-kasöns pö UI.',
+          title: 'Generölöf sample-dat'
+        },
+        'rename-across': {
+          body: 'Renomä [old name] ä [new name] obolöf, inklusiv tistons, dokums e konfig. Göf li listöf poföf editon.',
+          title: 'Renomä obolöf kod'
+        },
+        'extract-function': {
+          body: 'Ekstrak [block] in nömik fonksion pü tiston. Kép behaviour identik e söl why li nöm ok.',
+          title: 'Ekstrak fonksion'
+        },
+        'migrate-api': {
+          body: 'Migrat [call site] ä [new API]. Listöf obolöf behaviour difen e kovä lü pü tiston.',
+          title: 'Migrat ä növ API'
+        },
+        'update-deps': {
+          body: 'Updat [dependency] ä növ kompatibil version, rön li checks, e raportöf what brok pü li difflöf fixon.',
+          title: 'Updat dependens'
+        },
+        'format-pass': {
+          body: 'Rön li formatter ob [path] as sepärit commit so li növ real change ok readabil. Provä li diff ok formatting only.',
+          title: 'Paset fomätama te'
+        },
+        'tour-codebase': {
+          body: 'Givöf me reading tour ob kod: li fünf fileslöf explain most, in li rit ordör, pü one sentens each.',
+          title: 'Tour ob kod'
+        },
+        'teach-concept': {
+          body: 'Täc me [concept] startön pü what I already knöv ob [related thing], pü one worked example e one trap.',
+          title: 'Täc li concept'
+        },
+        'trace-dataflow': {
+          body: 'Träc [value] pü where it entärs li sistem ä where it ok storäd e renderäd. Nöm each hop pü file e fonksion.',
+          title: 'Träc li data flow'
+        },
+        'quiz-me': {
+          body: 'Quiz me ob [topic] pü fünf questionslöf get harder, then explain li ones I miss.',
+          title: 'Säkolöd obi'
+        },
+        'reading-list': {
+          body: 'Givöf me short reading list ob [topic]: primär sources first, pü each one what it answärs e what it not.',
+          title: 'Curat reading list'
+        },
+        'profile-hotpath': {
+          body: 'Profil [path or function] e nöm li top three costs pü numbers. Change nothing until li measurement ok repeatäd.',
+          title: 'Profil li hot path'
+        },
+        'reduce-tokens': {
+          body: 'Cut li token cost ob [prompt or request] pü half without losön li partslöf change li answär. Göf li before e after.',
+          title: 'Reduc token cost'
+        },
+        'cache-plan': {
+          body: 'Design li cache pü [call]: key, invalidation, staleness risk e li tiston provön stale read cannot happen.',
+          title: 'Adon kache'
+        },
+        'query-tuning': {
+          body: 'Maki [query] fasik e lofö lofö plän pöl e pos. If plän nüt pölö, lofö e stop.',
+          title: 'Tünon query'
+        },
+        'bundle-size': {
+          body: 'Explikon what maki [bundle] grow pöl [size] e removon it sin nüt change behaviour. Provon size diff.',
+          title: 'Srinkon bundle'
+        },
+        'set-tone': {
+          body: 'From now on ansüron in [tone, e.g. blunt and short]. Keep code e commits in English.',
+          title: 'Seton tone'
+        },
+        'set-format': {
+          body: 'Ansüron result first, then max üç support lin. No preamble, no summary pos.',
+          title: 'Seton ansür format'
+        },
+        'define-boundaries': {
+          body: 'Remembon rules fül project: always [do this], never [do that]. Applyon sin askon again.',
+          title: 'Definon do e do not'
+        },
+        'remember-context': {
+          body: 'Storeon as durable context: [fact]. Useon in future sessions sin askon.',
+          title: 'Remembon context'
+        },
+        'explain-my-style': {
+          body: 'Readon last messages e describeon working style in fünf points, then lofö what you should change.',
+          title: 'Readon style'
+        },
+        'release-checklist': {
+          body: 'Writeon release checklist fül [version]: what verified, what ships, what announced, e rollback trigger.',
+          title: 'Lised libükama'
+        },
+        'migration-plan': {
+          body: 'Writeon migration plan fül [change]: order of steps, what runs twice safely, e how verify each stage.',
+          title: 'Plän migama'
+        },
+        'test-plan': {
+          body: 'Writeon test plan fül [feature]: cases that matter, one test each, e which one write first.',
+          title: 'Plän testa'
+        },
+        'risk-register': {
+          body: 'Liston risks of [plan] with likelihood, impact e cheapest early signal fül each.',
+          title: 'Registar riskas'
+        },
+        'rollback-plan': {
+          body: 'Writeon rollback plan fül [change]: exact steps back, what data must preserve, e how provon rollback worked.',
+          title: 'Plän gevega'
+        },
+        'debug-repro': {
+          body: 'Pükon obolük reproduction li [bug] e gödön li faliön. Nu fix pükon obolük repro li reliable.',
+          title: 'Pükon reproduction'
+        },
+        'read-stacktrace': {
+          body: 'Löf obolük stack trace, nemön obolük first frame li our, e gödön what state li code li at that point.',
+          title: 'Löf stack trace'
+        },
+        'flaky-test': {
+          body: 'Findön why [test] li flaky: li timing, shared state o environment? Reportön evidence, then fixön cause.',
+          title: 'Tameön flaky test'
+        },
+        'env-diff': {
+          body: 'Compareön environment where [thing] works vö [thing] fails: versions, paths, env vars, permissions.',
+          title: 'Compareön environments'
+        },
+        'recover-state': {
+          body: 'State li broken: [symptom]. Determineön what li intact, back it up, then repairön vö one verifiable step at a time.',
+          title: 'Recoverön broken state'
+        }
+      }
     }
   },
   desktop: {

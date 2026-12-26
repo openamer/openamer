@@ -2242,7 +2242,297 @@ export const ng = defineLocale({
     attachments: count => `${count} oshinamathelwa${count === 1 ? '' : 's'}`,
     previewLabel: label => `Tala tango ${label}`,
     couldNotPreview: label => `Inashi vulika okutala tango ${label}`,
-    removeAttachment: label => `Kutha po ${label}`
+    removeAttachment: label => `Kutha po ${label}`,
+    promptLab: {
+      title: 'Oshakwela lya prompt',
+      description: 'Shuna, tala shikongo, osha shika prompt dho geyi.',
+      searchPlaceholder: 'Tala prompt',
+      saved: 'Prompt eshikwembo',
+      savedEmpty: 'Hakuna prompt eshikwembo yi fala',
+      topicsTitle: 'Shikongo',
+      showLess: 'Tumbuka kidi',
+      showMore: 'Tumbuka makhi',
+      filterAll: 'Hikwalaho',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Ame',
+      empty: 'Hakuna prompt ye likana',
+      emptyHint: 'Pika shikongo eshike osha kutala onkalo.',
+      newPrompt: 'Prompt oshili',
+      newPromptTitle: 'Etyambo',
+      newPromptBody: 'Eshiki lya prompt eshili na [izimiseko]',
+      savePrompt: 'Shika prompt',
+      cancelPrompt: 'Hishika',
+      bookmark: 'Shikwemba prompt',
+      unsavePrompt: 'Fikula oshikwembo',
+      removePrompt: 'Fikula prompt',
+      suggestedByCore: 'Ehumbeko lya OpenAmer',
+      createdByYou: 'Oshikwembo lya geyi',
+      insertHint: 'po nkondo ye prompt, oushikisa mo composer',
+      topics: {
+        analyze: 'Katoloka',
+        ask: 'Vula',
+        assist: 'Yima',
+        followUp: 'Shuna',
+        code: 'Kode',
+        create: 'Tumbika',
+        edit: 'Likila',
+        learn: 'Dura',
+        optimize: 'Tungula',
+        personalize: 'Personalisa',
+        prepare: 'Yumba',
+        troubleshoot: 'Vula mbuyamo'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Tala uulikulo ohuwa AI-oshikwele no uulikulo omanuali [purpose]: matundu, mbuyamo, no methoda owinengi omwanya.',
+          title: 'Tala AI no uulikulo omanuali'
+        },
+        'compare-options': {
+          body: 'Tanga matundu no mizana ya [Option A] no [Option B] [project] nga criteria zimwe, ndipo tika omwe no tshika.',
+          title: 'Tala A no B'
+        },
+        'compare-history': {
+          body: 'Tala omwanya [projects or approaches] wa [time range] no uutole emuyego eshili shikwembela.',
+          title: 'Tala ukusefekela kwalula'
+        },
+        'summarize-differences': {
+          body: 'Fupula matundu aleyu [tool 1] no [tool 2] [use case] mu tafule: uusike, uuvi, uushete, uuko.',
+          title: 'Fupula matundu aatooli'
+        },
+        'root-cause': {
+          body: 'Analyza [symptom] no uukwanye omwanya omuwanzo nombuyamo. Mo hipotesi yohi, taamba ongopho oyinene eyakutotola.',
+          title: 'Ukwanye omwanya nombuyamo'
+        },
+        'measure-claim': {
+          body: 'Oshakwata ka [claim]. Define uupimwe oluukwathile olufakaza olufakaza, ndipo usise no uutike nomunumber.',
+          title: 'Shuna oshakwata kuupimwe'
+        },
+        'clarify-scope': {
+          body: 'Moshikila wu [task], vula imilongo mitano leyitotola ukutumba upangiko.',
+          title: 'Fupula mombila wuumbile'
+        },
+        'challenge-assumptions': {
+          body: 'Lista todas as premissas que este plano faz sobre [area]. Indica quais são verificadas e quais são apenas suposições.',
+          title: 'Revela as premissas ocultas'
+        },
+        'whats-missing': {
+          body: 'O que falta aqui para considerar [goal] concluído? Indica as lacunas em evidências, testes, documentação e tratamento de erros separadamente.',
+          title: 'O que ainda falta'
+        },
+        'decision-record': {
+          body: 'Escreve um registo de decisão curto para [decision]: contexto, opções consideradas, escolha, consequências e o que a reverteria.',
+          title: 'Escreve um registo de decisão'
+        },
+        'second-opinion': {
+          body: 'Age como revisor cético de [plan or code]. Onde é que apostarias que falha primeiro, e qual é a protecção mais barata contra isso?',
+          title: 'Obtém uma segunda opinião'
+        },
+        'plan-my-day': {
+          body: 'Ordena o trabalho pendente deste projecto por impacto e escolhe as três coisas que devo fazer hoje, com a razão de cada uma.',
+          title: 'Planeia o meu dia'
+        },
+        'summarize-thread': {
+          body: 'Resume esta conversa: decisões tomadas, perguntas em aberto e o que acontece a seguir. Mantém abaixo de 150 palavras.',
+          title: 'Resume este tópico'
+        },
+        'draft-reply': {
+          body: 'Redige uma resposta a [message] no meu tom: curta, factual, sem enchimento. Indica a única coisa que ainda preciso deles.',
+          title: 'Redige uma resposta'
+        },
+        checklist: {
+          body: 'Transforma [goal] numa lista de verificação ordenada com um passo de verificação por item, para que nada possa ser marcado como concluído sem evidências.',
+          title: 'Transforma isto numa lista de verificação'
+        },
+        'meeting-notes': {
+          body: 'Transforma estas notas em tarefas com responsável e próximo passo, e depois lista o que ainda está por decidir.',
+          title: 'Notas em tarefas'
+        },
+        'resume-work': {
+          body: 'Lê o estado actual deste projecto e diz-me exactamente onde parámos, o que está verificado e o único próximo passo.',
+          title: 'Retoma onde parámos'
+        },
+        'find-open-todos': {
+          body: 'Procura neste projecto por TODO, FIXME e caminhos de código por terminar, e depois ordena-os pelo risco se ficarem por tratar.',
+          title: 'Encontra os pontos em aberto'
+        },
+        'recap-session': {
+          body: 'Resume a última sessão sobre [topic]: o que mudou em disco, o que foi apenas afirmado e o que ainda precisa de prova.',
+          title: 'Resume a última sessão'
+        },
+        'catch-up-changes': {
+          body: 'Mostra-me o que mudou neste repositório desde [date or commit] e separa as mudanças de comportamento das refatorações e da formatação.',
+          title: 'Kupenda okuhongwa'
+        },
+        'restore-context': {
+          body: 'Yungula onkwanje ka [task] esimweshineni nokutanga: esikwepo, okutokota nokulandela.',
+          title: 'Yungula onkwanje ka mine'
+        },
+        'code-review': {
+          body: 'Tala eshikweshikulo eshili shili: esikwepo, esitokotwa esishili nokuhulisa. Shikula eshili nokulandela, uyise emafile nomulongo.',
+          title: 'Tala eshikweshikulo'
+        },
+        'implementation-plan': {
+          body: 'Shika shikulo shokutanga shikweshikulo: emafile, onkwanje woshikweshikulo, oshipotiko nokulandela kwesinye step.',
+          title: 'Shikulo shokutanga'
+        },
+        'explain-this': {
+          body: 'Tshike nokulandela, uyise emafile: esisise, okulandela kwedata nokushuna.',
+          title: 'Tshike eshikweshikulo'
+        },
+        'write-tests': {
+          body: 'Shika esitokotwa esishili, ushili omwe uulandela nokuhulisa. Zimba nokutumbulwa.',
+          title: 'Shika esitokotwa esishili'
+        },
+        'find-bug': {
+          body: 'Tala onkwanje ka [symptom]. Shika oshikwanje omwe nokweshine, uyise nokukala, ongandjene fika ndunge eshikweshikulo.',
+          title: 'Tala eshili'
+        },
+        'tighten-diff': {
+          body: 'Kana eshikweshikulo eshili eshikwepo. Shika eshika unga landela nokulandela.',
+          title: 'Kana eshikweshikulo'
+        },
+        'scaffold-feature': {
+          body: 'Yungula [feature] yepotulo: emodelo yedata, esisise, esitokotwa nokutanga. Shika emafile oyise.',
+          title: 'Yungula eshili'
+        },
+        'write-readme': {
+          body: 'Shika README ye projekiti: esikwepo, okutumbula, okulandela nokuyuna.',
+          title: 'Shika README'
+        },
+        'api-endpoint': {
+          body: 'Yeke enduupoint ya [resource]: indiriro, okulandela, esitokota eshili nokutokota omwe keshili. Landela emitodolwa eshikwepo.',
+          title: 'Yeke enduupoint'
+        },
+        'ui-component': {
+          body: 'Yungula [component] nemitodolwa eshikwepo: emitilulo yokuikama, esitanga, eshili nokupumbuka, nokutshikama kwenomfumbomba.',
+          title: 'Yungula eshikweshikulo'
+        },
+        'sample-data': {
+          body: 'Yungula data ya [entity] eyambidike: 20 emilongo eshiitandula eshili eshikweshikulo eshikwepo.',
+          title: 'Yungula data'
+        },
+        'rename-across': {
+          body: 'Londulula edina [old name] li kale [new name] opeke moku li longithwa, okutala miiyalo, omishandiko nokukonfigura. Shila olisiti shendunge shelongwa.',
+          title: 'Londulula moshandiko yoshitopolwa'
+        },
+        'extract-function': {
+          body: 'Kutha [block] u li shitelele mofunkshon ya na edina naayiyalo. Ilonga ngoka gwa li nokutula po omitukulwa dhedina.',
+          title: 'Kutha funkshon'
+        },
+        'migrate-api': {
+          body: 'Utula [call site] ku [new API]. Shila omishandiko adje dhi na uupitilo nokutula po iiyalo koka.',
+          title: 'Utula ku API yashitukulwa'
+        },
+        'update-deps': {
+          body: 'Update [dependency] ku version yashitukulwa, longitha iiyalo, nokulombwela shoka sha pwa na diff ya londa.',
+          title: 'Yeke emitodolwa'
+        },
+        'format-pass': {
+          body: 'Longitha formatter ku [path] komitutulo dhi na commit yashitukulwa opo oshilongwa shashitukulwa shi shale shitelele. Shila kutya diff oyi formatting tuu.',
+          title: 'Kana eshikweshikulo fika'
+        },
+        'tour-codebase': {
+          body: 'Longitha okulesha oshandiko shika: oifailu tananu dhi na omalondweloko, moshitukulwa shashitukulwa, naashitukulwa shimwe shomutse.',
+          title: 'Zimba eshikweshikulo'
+        },
+        'teach-concept': {
+          body: 'Longitha [concept] okuza moshitukulwa shoka nda shiya [related thing], naashitukulwa shimwe shokulonga noshitukulwa shimwe shokupitila.',
+          title: 'Longitha concept'
+        },
+        'trace-dataflow': {
+          body: 'Tala [value] okuza moshitukulwa shoka sha piti moshandiko okuza moshitukulwa shoka sha tula po. Longitha edina lyoifailu nofunkshon.',
+          title: 'Landela data'
+        },
+        'quiz-me': {
+          body: 'Nangele ndje [topic] naashitukulwa tananu tashi pitile moshitukulwa shashitukulwa, ndele longitha omalondweloko moshitukulwa shoka nda pwa.',
+          title: 'Yimbu'
+        },
+        'reading-list': {
+          body: 'Pa ndje olisiti yokulesha [topic]: omishandiko dhashitukulwa tatekela, naashitukulwa shimwe shoka sha hambulula noshoka sha pwa.',
+          title: 'Yungula emilongo yokutanga'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] nokutula po omitukulwa tananu dhashitukulwa naashitukulwa. Inga shoka sha pwa sase londa measurement.',
+          title: 'Tala indiriro eshili'
+        },
+        'reduce-tokens': {
+          body: 'Kutha token cost ya [prompt or request] ku halfu tashi pitile moshitukulwa shoka sha hambulula omalondweloko. Shila shoka sha li noshoka sha pwa.',
+          title: 'Kana uyeke'
+        },
+        'cache-plan': {
+          body: 'Design cache ya [call]: key, invalidation, staleness risk naayiyalo shoka sha pwa kutya stale read itayi pitile.',
+          title: 'Ongeza omutumba'
+        },
+        'query-tuning': {
+          body: 'Shuna [query] uutike omulando ombali ongashi. Omulando omeeho ungaashitilwa, uulike woo kutanga.',
+          title: 'Yungula omulando'
+        },
+        'bundle-size': {
+          body: 'Yulandula ongeko [bundle] ekwii [size] uutike uupotokolo. Fikula omulando omeeho uutike uupotokolo.',
+          title: 'Shuna ombundle'
+        },
+        'set-tone': {
+          body: 'Tulambela unga ulandula mu [tone, e.g. blunt and short]. Sala omulando nemitima yiEnglish.',
+          title: 'Yeta omulando'
+        },
+        'set-format': {
+          body: 'Yulandula nemuuvha ombali, omwasha unga emilongo eshiku eshiku. Hamu nena, hape heshikila ombali.',
+          title: 'Yeta omulando wokulandula'
+        },
+        'define-boundaries': {
+          body: 'Iikula emilongo yiili yomulando uu: unga [do this] nande, hape [do that] nande. Shambula shii hamu yiulandula.',
+          title: "Yulandula ongeko yi 'shii' no 'shii nande'"
+        },
+        'remember-context': {
+          body: 'Sala shii omulando uu wa kokutanga: [fact]. Shambula shii mu mitima yiilongo yiilongo, hamu yiulandula.',
+          title: 'Iikula omulando uu'
+        },
+        'explain-my-style': {
+          body: 'Sala emilongo yami yoolongo uutike uulandula indaba yami yokoongu yiingi, omwasha unga ulandula ongeko uushii uutengula.',
+          title: 'Sala indaba yami'
+        },
+        'release-checklist': {
+          body: 'Yikula omulando woombo [version]: ongeko yiishikilwe, ongeko yiishuna, ongeko yiishikulwa, nomulando wookutuma ombali.',
+          title: 'Omulando woombo'
+        },
+        'migration-plan': {
+          body: 'Yikula omulando woombo [change]: omulando wemilongo, ongeko yiishuna katyolwo, no ongeko yiishikila omulando ngoka.',
+          title: 'Omulando wokutuma'
+        },
+        'test-plan': {
+          body: 'Yikula omulando wemilongo [feature]: emilongo eshili eshili, omulando mumwe ngoka, no omulando womuulandula ongashi.',
+          title: 'Omulando wemilongo'
+        },
+        'risk-register': {
+          body: 'Yulandula emilongo yoombo [plan] pamwe no kutanga, no ombali, no omulando omutango woombo.',
+          title: 'Omulando woombo'
+        },
+        'rollback-plan': {
+          body: 'Yikula omulando wokutuma ombali [change]: emilango yiilongo yookutuma, omulando uushii uupambela, no ongeko yiishikila omulando wookutuma ombali.',
+          title: 'Omulando wokutuma ombali'
+        },
+        'debug-repro': {
+          body: 'Construa a menor reprodução de [bug] e mostre-a a falhar. Nenhuma correção antes de a reprodução ser fiável.',
+          title: 'Construir uma reprodução'
+        },
+        'read-stacktrace': {
+          body: 'Leia este stack trace, indique o primeiro frame que nos pertence e diga em que estado o código estava nesse momento.',
+          title: 'Ler o stack trace'
+        },
+        'flaky-test': {
+          body: 'Descubra porque é que [test] é instável: é tempo, estado partilhado ou o ambiente? Relate as provas e depois corrija a causa.',
+          title: 'Domar um teste instável'
+        },
+        'env-diff': {
+          body: 'Compare o ambiente onde [thing] funciona com aquele onde falha: versões, caminhos, variáveis de ambiente, permissões.',
+          title: 'Comparar ambientes'
+        },
+        'recover-state': {
+          body: 'Este estado está quebrado: [symptom]. Determine o que ainda está intacto, faça cópia de segurança e depois repare com um passo verificável de cada vez.',
+          title: 'Recuperar um estado quebrado'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Ejente',

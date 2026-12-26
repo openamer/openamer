@@ -1014,6 +1014,296 @@ export const sn = defineLocale({
         description: 'Tungamira maitiro ekodhi yakasarudzwa uye bata mafaera akakosha.',
         text: 'Ndapota tsanangura maitiro aya uye ndiratidze mafaera akakosha.'
       }
+    },
+    promptLab: {
+      title: 'Lab yemirairo',
+      description: 'Tsvaga, tarisa nemusoro, kana kuchengeta mirairo yako.',
+      searchPlaceholder: 'Tsvaga mirairo',
+      saved: 'Mirairo yakachengetwa',
+      savedEmpty: 'Hapana mirairo yakachengetwa parizvino',
+      topicsTitle: 'Misoro',
+      showLess: 'Ratidza zvishoma',
+      showMore: 'Ratidza zvakawanda',
+      filterAll: 'Zvose',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Yangu',
+      empty: 'Hapana murairo unoenderana',
+      emptyHint: 'Sarudza mumwe musoro kana kudzima tsvakiridzo.',
+      newPrompt: 'Murairo mutsva',
+      newPromptTitle: 'Musoro',
+      newPromptBody: 'Chinyorwa chemurairo chine [nzvimbo dzekuzadza]',
+      savePrompt: 'Chengeta murairo',
+      cancelPrompt: 'Kanzura',
+      bookmark: 'Isa bhukimaka pamurairo',
+      unsavePrompt: 'Bvisa bhukimaka',
+      removePrompt: 'Dzima murairo',
+      suggestedByCore: 'Wakakurudzirwa naOpenAmer',
+      createdByYou: 'Wakagadzirwa newe',
+      insertHint: 'Pamurairo inoipinza mumunda wekunyora',
+      topics: {
+        analyze: 'Ongorora',
+        ask: 'Bvunza',
+        assist: 'Batsira',
+        followUp: 'Tevera',
+        code: 'Kodhi',
+        create: 'Gadzira',
+        edit: 'Chinja',
+        learn: 'Dzidza',
+        optimize: 'Natsiridza',
+        personalize: 'Gadzirira iwe',
+        prepare: 'Gadzirira',
+        troubleshoot: 'Tsvaga dambudziko'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Enzanisa ongororo inobatsirwa neAI neongororo yemaoko ye [purpose]: simba, nzvimbo dzisingaonekwi, uye ndeipi nzira inokunda pachiitiko chipi.',
+          title: 'Enzanisa AI neongororo yemaoko'
+        },
+        'compare-options': {
+          body: 'Nyora zvakanaka nezvakaipa zve [Option A] ne [Option B] zve [project] pachiyero chimwechete, wozokurudzira chimwe nechikonzero.',
+          title: 'Pima sarudzo A naB'
+        },
+        'compare-history': {
+          body: 'Enzanisa kuti [projects or approaches] dzakaita sei mu [time range] uye tora zvidzidzo zvichiri kushanda.',
+          title: 'Enzanisa mashandiro ekare'
+        },
+        'summarize-differences': {
+          body: 'Pfupisa misiyano mikuru pakati pe [tool 1] ne [tool 2] ye [use case] mutafura: kugona, mutengo, kushanda, njodzi.',
+          title: 'Pfupisa misiyano yezvishandiso'
+        },
+        'root-cause': {
+          body: 'Ongorora [symptom] uye patsanura chikonzero chikuru nemhedzisiro yacho. Pafungidziro imwe neimwe, taura cheki ingaratidza kuti ifungidziro iyi ndeyenhema.',
+          title: 'Patsanura chikonzero nechiratidzo'
+        },
+        'measure-claim': {
+          body: 'Chirevo changu ndechekuti [claim]. Tsanangura chiyero chaicho chaizoratidza kana kuramba izvi, wozochiita uye wotaura nhamba.',
+          title: 'Shandura chirevo kuita chiyero'
+        },
+        'clarify-scope': {
+          body: 'Usati waita [task], ndibvunze mibvunzo mishanu iyo mhinduro dzayo dzaizonyanya kuchinja dhizaini.',
+          title: 'Jekesa usati wavaka'
+        },
+        'challenge-assumptions': {
+          body: 'Nyora maronda ega plani inoita pamusoro [area]. Cherega izvo zvakagadziriswa uye izvo zvakagadzirwa.',
+          title: 'Cherega kuvakashinga kwakavakirwa'
+        },
+        'whats-missing': {
+          body: 'Chii chinotarwa kuti [goal] yapera? Zvai zvakakanganwa muzvidzo, muedzo, mibhurodhi ne kugadzirisa zvakakanganwa.',
+          title: 'Chii chinotarwa'
+        },
+        'decision-record': {
+          body: 'Nyora rekodi pfupi yesarudzo ye [decision]: mamiriro, sarudzo dzakafanaka, sarudzo yakaitwa, mizero, uye izvo zvingachinja sarudzo iyoyo.',
+          title: 'Nyora rekodi yesarudzo'
+        },
+        'second-opinion': {
+          body: 'Shanda semudzviti we [plan or code]. Kupi waunotarisa kuti uchatyira, uye ndiyo chengetso rinoshanda rine mutengo?',
+          title: 'Wana maonero echipiri'
+        },
+        'plan-my-day': {
+          body: 'Rongoronga basa risina kuperuka mumusoro wechirimo uye sarudza zvinhu zvitatu ndinofanira kuita nhasi, pamusoro pechikomo chekwa.',
+          title: 'Rongoronga basa rangu'
+        },
+        'summarize-thread': {
+          body: 'Pungurira iyi conversation: sarudzo dzakaitwa, mibvunzo yakavakidzwa, uye zvino zvichaitika. Ita kuti isingapfuuri mashoko 150.',
+          title: 'Pungurira iyi thread'
+        },
+        'draft-reply': {
+          body: 'Gadzira mharidzo ye [message] nemutindo wangu: pfupi, zvakakwana, hapana zvakawanda. Zvai zvandinoda kubva kwawo.',
+          title: 'Gadzira mharidzo'
+        },
+        checklist: {
+          body: 'Shandura [goal] kuita checklist yakarongorwa, ine nhanho yekugadzirisa pane chimwe chinhu chinenge, kuti hapana chinhu chingagadzirwa kuti chapera pasi remuzvidzo.',
+          title: 'Shandura izvi kuita checklist'
+        },
+        'meeting-notes': {
+          body: 'Shandura mashoko aya kuita zvekuita, uye wotora mutumi uye nhanho inotevera, uye wobva wonyora izvo zvisina kusarudzwa.',
+          title: 'Mashoko kuita zvekuita'
+        },
+        'resume-work': {
+          body: 'Verenga chimiriro chechirimo chazvino uye ndizivise chaizvo kuti takatanga kupi, zvakagadziriswa zvipi, uye nhanho inotevera.',
+          title: 'Komerera kwatakanga taimira'
+        },
+        'find-open-todos': {
+          body: 'Tsvaga chirimo chazvino che TODO, FIXME nekodha dzakapera zvisingakwanisi, uye wozvonga ngozi yavo kana vachisiwa.',
+          title: 'Tsvaga zvakapera'
+        },
+        'recap-session': {
+          body: 'Dai recap yesesini yekupedziswa pa [topic]: zvakachinja mudisk, zvakanga zvichiitwa chete, uye zvichiri zvoda kusingatisirwe.',
+          title: 'Dai recap yesesini yekupedziswa'
+        },
+        'catch-up-changes': {
+          body: 'Ndionzve zvakachinja murepo iyi kubva [date or commit], uye wosarudza shanduko dzemaitiro kubva kuzvakangorongorwa nekumisanganidza.',
+          title: 'Dzokorora shanduko'
+        },
+        'restore-context': {
+          body: 'Dzorerazve mamiriro angu e [task] kubva ku repo uye zvinyorwa: chii chinoitwa, sei chiri kuyedzwa, uye kupi kunowanzo kukanganisa',
+          title: 'Dzorerazve mamiriro angu'
+        },
+        'code-review': {
+          body: 'Ongorora shanduko iripo ye regressions, dropped edge cases uye missing tests. Rondedzera zvaunowana nezve severity, pamwe ne faira uye mutsetse',
+          title: 'Ongororo ye code'
+        },
+        'implementation-plan': {
+          body: 'Nyora hurongwa diki usati watanga code: faira, hurongwa hwekushandura, njodzi, uye maitiro ekuyedza nhanho yega yega',
+          title: 'Hurongwa hwekushandisa'
+        },
+        'explain-this': {
+          body: 'Tsanangura maitiro aya uye ndiratidze faira makuru: panzvimbo yekupinda, kutakurwa kwedata, uye chikamu chisiri pachena',
+          title: 'Tsanangura code iyi'
+        },
+        'write-tests': {
+          body: 'Nyora ma test anodiwa ne shanduko iyi, kusanganisira imwe inobudirira isati yagadziriswa. Mhanya ma test uye ratidza mhinduro',
+          title: 'Nyora ma test asiri'
+        },
+        'find-bug': {
+          body: 'Tsvaga kuti sei [symptom] ichiitika. Gadzira hypothesis imwe panguva, bvunza kana kuuraya ne measurement, uye chete ipapo shandura code',
+          title: 'Tsvaga bug'
+        },
+        'tighten-diff': {
+          body: 'Dzikisa shanduko iyi kuita diff diki inogadzirisa dambudziko. Rondedzera zvauchasiya uye nei',
+          title: 'Chengetedza diff diki'
+        },
+        'scaffold-feature': {
+          body: 'Gadzira [feature] kubva pakutanga kusvika pakupedzisira: data model, panzvimbo yekupinda, ma test uye magwaro. Zita faira rega rega raunogadzira',
+          title: 'Gadzira feature'
+        },
+        'write-readme': {
+          body: 'Nyora README yeprojekti iyi: chii chinoitwa, maitiro ekumhanya, maitiro ekuyedza kuti ishande, uye zvipingamupinyi zviripo',
+          title: 'Nyora README'
+        },
+        'api-endpoint': {
+          body: 'Wedzera endpoint ye [resource]: nzira, validation, error cases uye test imwe neimwe. Tevedzera maitiro aripo',
+          title: 'Wedzera endpoint'
+        },
+        'ui-component': {
+          body: 'Gadzira [component] uchishandisa primitives aripo: mamiriro ekurodha, kusina chinhu, kukanganisa uye zvizere, pamwe nekushandisa keyboard',
+          title: 'Gadzira UI component'
+        },
+        'sample-data': {
+          body: 'Gadzira data re sample chaiyo ye [entity]: mitsara 20 inoratidza edge cases UI inofanira kubata',
+          title: 'Gadzira data re sample'
+        },
+        'rename-across': {
+          body: 'Rename [old name] kuita [new name] kune chii chiri muhurume, kusvika panyama, madokumenta ne config. Ratidza runhumbo racho usati wachinja.',
+          title: 'Rename mukodha base'
+        },
+        'extract-function': {
+          body: 'Bura [block] muita basa rine zita, usiye test. Chengeta maitiro akachengetse ndoupa kuti chii zita chakakodzera.',
+          title: 'Bura basa'
+        },
+        'migrate-api': {
+          body: 'Chengeta [call site] ku [new API]. Nyorodza mutsara wega wega wemaitiro uye wo test ne test.',
+          title: 'Chengeta ku API idzva'
+        },
+        'update-deps': {
+          body: 'Gadzirisa [dependency] kuita vhezheni idzva inoenderana, mhanya nzvimbo, uye womirira zvakap broke uye ne diff yakagadzirisa.',
+          title: 'Gadzirisa zvinoenderana'
+        },
+        'format-pass': {
+          body: 'Mhanya formatter pa [path] semutemo wega wega kuti shanduko inotevera inoshanda zvakanyore. Chenga kuti diff chete chine formatter.',
+          title: 'Mutsara wega wega weformatter'
+        },
+        'tour-codebase': {
+          body: 'Ndipa tour yekuverenga yegodha rino: mafaive anotsanangura zvakawanda, muzvinyiriro zvakakodzera, mutsara mumwe mutsara.',
+          title: 'Tora tour yegodha'
+        },
+        'teach-concept': {
+          body: 'Ndidzidzise [concept] uchiwana pane zvinoziva nezve [related thing], uchiine muenzaniso mumwe uye trapu mumwe.',
+          title: 'Ndidzidzise concept'
+        },
+        'trace-dataflow': {
+          body: 'Tsvaga [value] kubva pane inopinda muhurume kusvika pane inochengetwa uye kuratidzwa. Zvina zve hopu zvose zvefajuru ne basa.',
+          title: 'Tsvaga kufamba kwemashoko'
+        },
+        'quiz-me': {
+          body: 'Ndibvunise [topic] nemubvunzo mitatu uye mitatu inowedzerera, ipapo ndizvirise izvo zvandakakombwa.',
+          title: 'Ndibvunise'
+        },
+        'reading-list': {
+          body: 'Ndipa runhumbo rwekuverenga rurefu pa [topic]: zvakanga zvanyika zvokutanga, kune rimwe zvese kuti rinopindura chii uye zvisingapinduri.',
+          title: 'Gadzira runhumbo rwekuverenga'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] uye zvina zvishoma zvinetatu zvakanyanya uye manhamba. Usachinja chinhu kusvika kana kuyera kwachakadzwa.',
+          title: 'Profile nzira inotamba'
+        },
+        'reduce-tokens': {
+          body: 'Cheudza mari yetoken ye [prompt or request] nehafu usakanganise zvinhu zvinoshanda mhinduro. Ratidza zvakanga uye zvakava.',
+          title: 'Cheudza mari yetoken'
+        },
+        'cache-plan': {
+          body: 'Yakata cache ye [call]: kiyi, kugadzirwa, njodzi yekusvika uye test inoratidza kuti kuverenga kwekare hakukone kuitika.',
+          title: 'Wedzera cache'
+        },
+        'query-tuning': {
+          body: 'Ita kuti [query] ikurumidze uye ratidza chirongwa isati yaitwa nemushure. Kana chirongwa chisina kuchinja, taura uye mira.',
+          title: 'Gadzirisa query'
+        },
+        'bundle-size': {
+          body: 'Tsanangura chakaita kuti [bundle] ikure ne [size] uye chibvise pasina kuchinja maitiro. Ratidza musiyano wehukuru.',
+          title: 'Deredza bundle'
+        },
+        'set-tone': {
+          body: 'Kubva zvino pindura ne [tone, e.g. blunt and short]. Chengetedza code nemacommit muChirungu.',
+          title: 'Isa matauriro'
+        },
+        'set-format': {
+          body: 'Pindura nemhedzisiro pakutanga, vozopa mitsetse inotsigira inosvika mitatu. Hapana mashoko ekutanga, hapana pfupiso yekupedzisira.',
+          title: 'Isa fomati yemhinduro'
+        },
+        'define-boundaries': {
+          body: 'Yeuka mitemo iyi yepurojekiti ino: gara uchi [do this], usamboze [do that]. Zvishandise usina kubvunza zvakare.',
+          title: 'Tsanangura zvekuita nezvokusaita'
+        },
+        'remember-context': {
+          body: 'Chengeta izvi semamiriro ekugara: [fact]. Zvishandise muzvikamu zvinouya usina kubvunza.',
+          title: 'Yeuka mamiriro aya'
+        },
+        'explain-my-style': {
+          body: 'Verenga mameseji angu ekupedzisira uye tsanangura maitiro angu ekushanda muzvinhu zvishanu, wozondiudza zvaunofanira kuchinja kuti uenderane nawo.',
+          title: 'Verenga maitiro angu'
+        },
+        'release-checklist': {
+          body: 'Nyora rondedzero yekutarisa yekuburitsa ye [version]: chii chakasimbiswa, chii chinobuda, chii chinoziviswa, uye chii chinokonzera kudzosa.',
+          title: 'Rondedzero yekuburitsa'
+        },
+        'migration-plan': {
+          body: 'Nyora chirongwa chekutama che [change]: kurongeka kwematanho, chii chinomhanya kaviri zvakachengeteka, uye sei kusimbisa nhanho imwe neimwe.',
+          title: 'Chirongwa chekutama'
+        },
+        'test-plan': {
+          body: 'Nyora chirongwa chekuyedza che [feature]: zviitiko zvinokosha, muyedzo mumwe pane chimwe nechimwe, uye ndeupi wawaizonyora kutanga.',
+          title: 'Chirongwa chekuyedza'
+        },
+        'risk-register': {
+          body: 'Rondedzera njodzi dze [plan] nemukana wekuitika, mhedzisiro, uye chiratidzo chekutanga chakachipa pane chimwe nechimwe.',
+          title: 'Rondedzero yenjodzi'
+        },
+        'rollback-plan': {
+          body: 'Nyora chirongwa chekudzosa che [change]: matanho chaiwo ekudzokera shure, ndeipi data inofanira kuchengetedzwa, uye sei kuratidza kuti kudzosa kwakashanda.',
+          title: 'Chirongwa chekudzosa'
+        },
+        'debug-repro': {
+          body: 'Vaka muedzo mudiki wekudzokorora [bug] uye ratidza uchikundikana. Hapana gadziriso kusvika muedzo wavimbika.',
+          title: 'Vaka muedzo wekudzokorora'
+        },
+        'read-stacktrace': {
+          body: 'Verenga rondedzero iyi yematanho, dudza chikamu chekutanga chiri chedu, uye taura kuti kodhi yakanga iri mumamiriro api panguva iyoyo.',
+          title: 'Verenga rondedzero yematanho'
+        },
+        'flaky-test': {
+          body: 'Wana kuti sei [test] isina kuvimbika: inguva here, mamiriro akagovanwa kana nharaunda? Taura humbowo, wobva wagadzirisa chikonzero.',
+          title: 'Dzora test isina kuvimbika'
+        },
+        'env-diff': {
+          body: 'Enzanisa nharaunda inoshanda [thing] neinokundikana: shanduro, nzira, mavari enharaunda, mvumo.',
+          title: 'Enzanisa nharaunda'
+        },
+        'recover-state': {
+          body: 'Mamiriro aya akaputsika: [symptom]. Ziva kuti chii chichiri chakachengeteka, chichengetedze, wobva wagadzirisa nedanho rimwe chete rinogona kuongororwa panguva.',
+          title: 'Dzosera mamiriro akaputsika'
+        }
+      }
     }
   },
   boot: {

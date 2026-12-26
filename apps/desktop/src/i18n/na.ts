@@ -748,7 +748,7 @@ export const na = defineLocale({
       moaDesc:
         'Configure nga preset ma i choo go model kei ka Mixture of Agents provider. Ka aggregator, ka model ma i act, i run every step kei ka tool loop, ar ka majority kei ka run cost i bill go i provider.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} iwi aru ${count === 1 ? '' : 's'} (${names}) ea nōōrā rūn i ${provider}, eab model main am.`,
       otherProviders: 'providers kei ke',
       setDefault: 'Set ka default',
       addPreset: 'Opi preset',
@@ -982,7 +982,7 @@ export const na = defineLocale({
       },
       prefixes: {
         browser: 'Browsa',
-        web: 'Web'
+        web: 'Internet'
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,
@@ -1306,7 +1306,7 @@ export const na = defineLocale({
       subagents: count => `${count} agent kanki${count === 1 ? '' : 's'}`,
       failed: count => `${count} fail`,
       running: count => `${count} run`,
-      modelTitle: (provider, model) => `Model · ${provider}: ${model}`,
+      modelTitle: (provider, model) => `Moadel · ${provider}: ${model}`,
       providerModelTitle: (provider, model) => `${provider} · ${model}`
     },
     approvalMode: {
@@ -2767,6 +2767,296 @@ Muri i addressi long keke ${mode} defalt.`,
         label: 'Explain ka',
         description: 'Walk through long code selected works, ka link long files key.',
         text: 'Please explain ka works, ka point long files key.'
+      }
+    },
+    promptLab: {
+      title: 'Naurom lab',
+      description: 'Rap, iweka i komo, ko save ngao prompt kei.',
+      searchPlaceholder: 'Rap prompt kei',
+      saved: 'Prompt kei a save',
+      savedEmpty: 'Tara prompt kei a save',
+      topicsTitle: 'Komo',
+      showLess: 'Nator',
+      showMore: 'Tor tutu',
+      filterAll: 'Dodo',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Ngao kei',
+      empty: 'Tara prompt kei a match',
+      emptyHint: 'Kau komo kei ko kai clear rap kei.',
+      newPrompt: 'Prompt kei',
+      newPromptTitle: 'Biu',
+      newPromptBody: 'Biu prompt i mok [placeholders]',
+      savePrompt: 'Ketia prompt',
+      cancelPrompt: 'Kansela',
+      bookmark: 'Bookmar prompt',
+      unsavePrompt: 'Kai bookmark',
+      removePrompt: 'Kai prompt',
+      suggestedByCore: 'OpenAmer a propose',
+      createdByYou: 'Ko kei create',
+      insertHint: 'i prompt, a insert i composer kei',
+      topics: {
+        analyze: 'Kau iweka',
+        ask: 'Aitapi',
+        assist: 'Tulapi',
+        followUp: 'Nimakin',
+        code: 'Kode',
+        create: 'Kreate',
+        edit: 'Edaiti',
+        learn: 'Aitak',
+        optimize: 'Optimise',
+        personalize: 'Personalise',
+        prepare: 'Preparae',
+        troubleshoot: 'Dokote'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Parek analysis-ti AI-ti ki analysis-ti manual-ti kei [purpose]: nao-ti, taiti-ti, ka method ka win kei kei case.',
+          title: 'Parek AI ki analysis manual'
+        },
+        'compare-options': {
+          body: 'Lisit pro ka con-ti [Option A] ka [Option B] kei [project] kei criteria mat, mwa recommendei wanu ka reason.',
+          title: 'Parek option A ka B'
+        },
+        'compare-history': {
+          body: 'Parek [projects or approaches] ka performe kei [time range], ka taka leson-ti ka apply kokah.',
+          title: 'Parek performance-ti past'
+        },
+        'summarize-differences': {
+          body: 'Summarise difference-ti key-ti [tool 1] ka [tool 2] kei [use case] kei table: capability, cost, effort, risk.',
+          title: 'Summarise difference-ti tool'
+        },
+        'root-cause': {
+          body: 'Analyse [symptom], ka separate root cause ka side effect. Kei hypothesis ta, name check ka falsify.',
+          title: 'Separate cause ka symptom'
+        },
+        'measure-claim': {
+          body: 'Claim-ti ku [claim]. Define measurement ka exact ka prove or disprove, mwa run ka report number.',
+          title: 'Kire claim measurement'
+        },
+        'clarify-scope': {
+          body: 'Mwa implement [task], aitapi nga lima question-ti ka answers-ti ka change design.',
+          title: 'Clarify mwa build'
+        },
+        'challenge-assumptions': {
+          body: 'Listoa kei [area] plan kei bua koni. Marka kei verified ma kei guess.',
+          title: 'Showa kei bua koni hided'
+        },
+        'whats-missing': {
+          body: 'Bai doke [goal] kei done? Nemia gap kei evidence, test, documentation ma error handling, kei kei.',
+          title: 'Bai doke'
+        },
+        'decision-record': {
+          body: 'Writia decision record kei [decision]: context, options, choice, consequences, ma kei ka reverse.',
+          title: 'Writia decision record'
+        },
+        'second-opinion': {
+          body: 'Akti kei skeptical reviewer kei [plan or code]. Doko ko bete it break first, ma kei cheapest guard?',
+          title: 'Geta second opinion'
+        },
+        'plan-my-day': {
+          body: 'Sorta open work kei project kei by impact, picka kei telu mar kei I do aban, ma reason kei koe.',
+          title: 'Plana ai de'
+        },
+        'summarize-thread': {
+          body: 'Summariza conversation kei: decisions, open questions, ma kei happens next. Keepa ko under 150 words.',
+          title: 'Summariza kei thread'
+        },
+        'draft-reply': {
+          body: 'Draftoa reply kei [message] kei ai voice: short, factual, no filler. Nemia kei ka I still need from ko.',
+          title: 'Draftoa reply'
+        },
+        checklist: {
+          body: 'Kokoa [goal] kei ordered checklist, kei verification step kei koe item, bwan ma koe mark done without evidence.',
+          title: 'Kokoa kei checklist'
+        },
+        'meeting-notes': {
+          body: 'Kokoa notes kei action items, kei owner ma next step, than listea kei undecided.',
+          title: 'Notes kei actions'
+        },
+        'resume-work': {
+          body: 'Readia project kei state aban, tella ai exactly dodo ima stop, kei verified, ma kei ka next step.',
+          title: 'Resumea dodo ima stop'
+        },
+        'find-open-todos': {
+          body: 'Searcha project kei TODO, FIXME ma half-finished code paths, than ranka ko by risk ka left alone.',
+          title: 'Finda open ends'
+        },
+        'recap-session': {
+          body: 'Recap nao session on [topic]: eta e change on disk, eta e claim only, ani eta e need proof.',
+          title: 'Recap nao session'
+        },
+        'catch-up-changes': {
+          body: 'Show me eta e change in repo ni since [date or commit] ani separate behaviour changes from refactors ani formatting.',
+          title: 'Kao nao nao am change'
+        },
+        'restore-context': {
+          body: 'Rebuild context na [task] nao repo mo notes: etai nao, etai test, mo etai nao break.',
+          title: 'Restore context'
+        },
+        'code-review': {
+          body: 'Review change nao regression, edge cases mo test nao missing. Report severity, file mo line.',
+          title: 'Review i code'
+        },
+        'implementation-plan': {
+          body: 'Write short plan nao implementation: files, order change, risks, mo etai verify.',
+          title: 'Plan i implementation'
+        },
+        'explain-this': {
+          body: 'Explain etai nao mo point key files: entry point, data flow, mo non-obvious part.',
+          title: 'Explain code'
+        },
+        'write-tests': {
+          body: 'Write tests nao missing, include one nao fail before fix. Run mo show output.',
+          title: 'Write missing tests'
+        },
+        'find-bug': {
+          body: 'Find etai [symptom] happen. Form one hypothesis, prove mo kill with measurement, mo then change code.',
+          title: 'Find bug'
+        },
+        'tighten-diff': {
+          body: 'Reduce change nao smallest diff nao solve problem. List etai leave out mo why.',
+          title: 'Keep diff small'
+        },
+        'scaffold-feature': {
+          body: 'Scaffold [feature] end to end: data model, entry point, tests mo docs. Name every file.',
+          title: 'Scaffold feature'
+        },
+        'write-readme': {
+          body: 'Write README nao project: etai nao, etai run, etai verify, mo known limits.',
+          title: 'Write README'
+        },
+        'api-endpoint': {
+          body: 'Add endpoint nao [resource]: route, validation, error cases mo test per case. Follow patterns.',
+          title: 'Add endpoint'
+        },
+        'ui-component': {
+          body: 'Build [component] with primitives: states loading, empty, error mo full, plus keyboard access.',
+          title: 'Build UI component'
+        },
+        'sample-data': {
+          body: 'Generate realistic sample data nao [entity]: 20 rows nao expose edge cases UI must survive.',
+          title: 'Kōmā data sample'
+        },
+        'rename-across': {
+          body: 'Rename [old name] to [new name] everywhere e used, including tests, docs ani config. Show list before editing.',
+          title: 'Rename across codebase'
+        },
+        'extract-function': {
+          body: 'Extract [block] into named function with test. Keep behaviour identical ani say why name e right.',
+          title: 'Extract function'
+        },
+        'migrate-api': {
+          body: 'Migrate [call site] to [new API]. List every behaviour difference ani cover each one with test.',
+          title: 'Migrate to new API'
+        },
+        'update-deps': {
+          body: 'Update [dependency] to newest compatible version, run checks, ani report eta e broke with diff eta e fix.',
+          title: 'Kōmā wōnō dependencies'
+        },
+        'format-pass': {
+          body: 'Run formatter on [path] as separate commit so next real change e readable. Prove diff e formatting only.',
+          title: 'Pass ko formatter tas only'
+        },
+        'tour-codebase': {
+          body: 'Give me reading tour of codebase ni: five files eta e explain most of it, in right order, with one sentence each.',
+          title: 'Tour codebase'
+        },
+        'teach-concept': {
+          body: 'Teach me [concept] starting from eta I already know about [related thing], with one worked example ani one trap.',
+          title: 'Teach me concept'
+        },
+        'trace-dataflow': {
+          body: 'Trace [value] from where e enter system to where e stored ani rendered. Name each hop by file ani function.',
+          title: 'Trace data flow'
+        },
+        'quiz-me': {
+          body: 'Quiz me on [topic] with five questions eta e get harder, then explain ones I miss.',
+          title: 'Koa ai question'
+        },
+        'reading-list': {
+          body: 'Give me short reading list on [topic]: primary sources first, for each one eta e answer ani eta e no answer.',
+          title: 'Orakon reading list'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] mo nane top three costs mo numbers. Ekano niting until measurement repeat.',
+          title: 'Profile hot path'
+        },
+        'reduce-tokens': {
+          body: 'Kut token cost ni [prompt or request] half without losing parts that change answer. Show before mo after.',
+          title: 'Kutu token cost'
+        },
+        'cache-plan': {
+          body: 'Design cache for [call]: key, invalidation, staleness risk mo test that prove stale read cannot happen.',
+          title: 'O add cache'
+        },
+        'query-tuning': {
+          body: 'O make [query] ma ita, o show plan longo longo. Ma plan no change, kalama kei o stop.',
+          title: 'O tune query'
+        },
+        'bundle-size': {
+          body: 'O explain ma [bundle] groe long [size], o removei kei ma change behaviour. O prove size difference.',
+          title: 'O shrink bundle'
+        },
+        'set-tone': {
+          body: 'Longon, o answer long [tone, e.g. blunt and short]. O keep code and commits long English.',
+          title: 'O set tone'
+        },
+        'set-format': {
+          body: 'O answer long result first, than at most three lines support. No preamble, no summary long end.',
+          title: 'O set answer format'
+        },
+        'define-boundaries': {
+          body: 'O remember rules kei long project: ol [do this], no [do that]. O apply kei ma ask again.',
+          title: 'O define do and do not'
+        },
+        'remember-context': {
+          body: 'O store as context badadan: [fact]. O use kei long sessions mai ma ask.',
+          title: 'O remember context ni'
+        },
+        'explain-my-style': {
+          body: 'O read message kei ma mutt last, o describe style kei ma mutt long five points, than o kalama kei ma changeu to fit.',
+          title: 'O read style kei ma mutt'
+        },
+        'release-checklist': {
+          body: 'O write release checklist long [version]: ma verified, ma ship, ma announce, an rollback trigger.',
+          title: 'Checklist ri release'
+        },
+        'migration-plan': {
+          body: 'O write migration plan long [change]: order kei steps, ma runs twice safe, an ma verify stage kei.',
+          title: 'Plan ri migration'
+        },
+        'test-plan': {
+          body: 'O write test plan long [feature]: cases kei ma matter, test wan each, an test kei ma write first.',
+          title: 'Plan ri test'
+        },
+        'risk-register': {
+          body: 'O list risks kei [plan] long likelihood, impact, an signal early cheapest kei each.',
+          title: 'Register ri risk'
+        },
+        'rollback-plan': {
+          body: 'O write rollback plan long [change]: steps back exact, data kei ma preserve, an ma prove rollback works.',
+          title: 'Plan ri rollback'
+        },
+        'debug-repro': {
+          body: 'Build smallest reproduction ni [bug] mo show it failing. No fix before repro reliable.',
+          title: 'Build reproduction'
+        },
+        'read-stacktrace': {
+          body: 'Read stack trace, name first frame ni us, mo say state ni code at that point.',
+          title: 'Read stack trace'
+        },
+        'flaky-test': {
+          body: 'Find out why [test] flaky: timing, shared state or environment? Report evidence, then fix cause.',
+          title: 'Tame flaky test'
+        },
+        'env-diff': {
+          body: 'Compare environment where [thing] works with one where it fails: versions, paths, env vars, permissions.',
+          title: 'Kau environment'
+        },
+        'recover-state': {
+          body: 'State this broken: [symptom]. Determine what intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Recover broken state'
+        }
       }
     }
   },

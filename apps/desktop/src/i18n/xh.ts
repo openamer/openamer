@@ -2657,6 +2657,296 @@ Shiya kungenanto ukuze ugcine okungagqibekanga kwe-${mode}.`,
         description: 'Chaza indlela esebenza ngayo ikhowudi ekhethiweyo uze udibanise kwiifayile eziphambili.',
         text: 'Nceda uchaze indlela esebenza ngayo le nto uze undibonise iifayile eziphambili.'
       }
+    },
+    promptLab: {
+      title: 'ILab yemiyalelo',
+      description: 'Khangela, jonga ngokwesihloko, okanye gcina imiyalelo yakho.',
+      searchPlaceholder: 'Fumana imiyalelo',
+      saved: 'Imiyalelo egciniweyo',
+      savedEmpty: 'Akukho miyalelo igciniweyo okwangoku',
+      topicsTitle: 'Imixholo',
+      showLess: 'Bonisa okuncinci',
+      showMore: 'Bonisa okungakumbi',
+      filterAll: 'Zonke',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Ezam',
+      empty: 'Akukho myalezo uhambelanayo',
+      emptyHint: 'Khetha omnye umxholo okanye cima ukukhangela.',
+      newPrompt: 'Umyalezo omtsha',
+      newPromptTitle: 'Isihloko',
+      newPromptBody: 'Umbhalo womyalezo oneendawo zokufaka',
+      savePrompt: 'Gcina umyalezo',
+      cancelPrompt: 'Rhoxisa',
+      bookmark: 'Phawula umyalezo',
+      unsavePrompt: 'Susa uphawu',
+      removePrompt: 'Cima umyalezo',
+      suggestedByCore: 'Kucetyiswe ngu-OpenAmer',
+      createdByYou: 'Yenziwe nguwe',
+      insertHint: 'kumyalezo kuwufaka kwindawo yokubhala',
+      topics: {
+        analyze: 'Hlalutya',
+        ask: 'Buza',
+        assist: 'Nceda',
+        followUp: 'Ukulandela',
+        code: 'Khowuda',
+        create: 'Yenza',
+        edit: 'Hlela',
+        learn: 'Funda',
+        optimize: 'Qondisa',
+        personalize: 'Yenza ngokukhethekileyo',
+        prepare: 'Yilungiselile',
+        troubleshoot: 'Sombulula iingxaki'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Thelekisa uhlal oluqhekekiswe ngu-AI nohlal lomuntu nge-[purpose]: amandla, amathuba angeziqondayo, kwaye ukuba yeyona indlela ilawulo ngokwetyekileyo.',
+          title: 'Thelekisa i-AI nohlal lomuntu'
+        },
+        'compare-options': {
+          body: 'Bhala ezintandekileyo nezingenzileyo ze-[Option A] ne-[Option B] ze-[project] ngokusebenzisa iikhriteria ezifanayo, kwaye ucebe enye kunye nesizathu sayo.',
+          title: 'Thelekisa iindidi A no B'
+        },
+        'compare-history': {
+          body: 'Thelekisa ukusebenza kwe-[projects or approaches] ngexesha [time range] kwaye ukhiphe izifundo ezisasekhona.',
+          title: 'Thelekisa ukusebenza kwangaphambili'
+        },
+        'summarize-differences': {
+          body: 'Fakisha izinto eziphambili ezahlukenayo phakathi kwe-[tool 1] ne-[tool 2] ze-[use case] kwitafile: ukukwazi, ixabiso, umzame, ingozi.',
+          title: 'Fakisha izinto ezahlukenayo zezixhobo'
+        },
+        'root-cause': {
+          body: 'Hhlaliza [symptom] kwaye ahlukanise isikhonazelo esisisiseko neziphumo ezisecela. Kwezinye izibakelethe, chaza ukuhlola okungangafakisa isiphakamiso.',
+          title: 'Ahlukanise isikhonazelo nomphuzeleko'
+        },
+        'measure-claim': {
+          body: 'Isithandiso sam [claim]. Chaza umlinganiso ochanekileyo ongokufakisa okanye ongokuphika isithandiso, kwaye uyisebenzise kwaye ubike inombolo.',
+          title: 'Guqula isithandiso sibe nomlinganiso'
+        },
+        'clarify-scope': {
+          body: 'Phambi kokuba uyisebenzise [task], buziza imibuzo emihlanu ezimpendulo zazo ezinguqula kakhulu uyilo.',
+          title: 'Cacisa phambi kokwakha'
+        },
+        'challenge-assumptions': {
+          body: 'Bhala yonke imbono eyenza le phulo malunga ne-[area]. Yenza uphawu lwemibono eqinisekisiweyo kunye neengxelo.',
+          title: 'Bonisa imbono ezifihlakeleyo'
+        },
+        'whats-missing': {
+          body: 'Yintoni eyongezelelweyo ukuthetha ukuba [goal] igqityiwe? Gama iimpahla ezingenayo kwiqinisekiso, iiptest, imibhalo kunye nokuqhathwa kwempazamo ngazinye.',
+          title: 'Yintoni isele ingenayo'
+        },
+        'decision-record': {
+          body: 'Bhala irekhodi yokhetho emfutshane ye-[decision]: umxholo, iinketho ezicwangcisiweyo, ukhetho, imiphumo, kunye nento ezoyivuyisa.',
+          title: 'Bhala irekhodi yokhetho'
+        },
+        'second-opinion': {
+          body: 'Sebenzisa njengomhloli ongakholeki we-[plan or code]. Uya kuphi ukuthemba ukuba iphelelwa yithuba lokugqibela, kwaye yintoni engcono yokuvikela?',
+          title: 'Fumana umbono wesibini'
+        },
+        'plan-my-day': {
+          body: 'Hlela umsebenzi ovulekile kwiprojekthi ngokufaka umphumo kwaye khetha izinto ezintathu ezizoyenza namhlanje, ngethuba ngalinye.',
+          title: 'Hlela usuku lwam'
+        },
+        'summarize-thread': {
+          body: 'Qwalasela lo xoxolo: izigqibo ezenziwe, imibuzo evulekile, kunye nento ezayo. Gcina ngaphantsi kwamagama ayi-150.',
+          title: 'Qwalasela lo mgca'
+        },
+        'draft-reply': {
+          body: 'Bhala impendulo kwii-[message] ngolwimi lwam: mfutshane, iqiniso, ingenanto. Gama into eyodwa eya kucelwa kubo.',
+          title: 'Bhala impendulo'
+        },
+        checklist: {
+          body: 'Guqula i-[goal] ibe uhlu oluhlelwe ngokulandelanayo kunye neenkcukacha zokuqinisekisa ngamnye, ukuze akukho nto ingabhalwa igqityiwe ngaphandle kwenkcukacha.',
+          title: 'Guqula le nto ibe uhlu'
+        },
+        'meeting-notes': {
+          body: 'Guqula ezi ngcaciso zibe imisebenzi enomnini kunye neenyathelo ezilandelayo, emva koko uluhlu lwento esele ingenayo.',
+          title: 'Ngcaciso zibe imisebenzi'
+        },
+        'resume-work': {
+          body: 'Funda isimo sangoku seprojekthi kwaye nditshele ngokuqinisekileyo apho simele khona, yintoni eqinisekisiweyo, kunye nenyathelo elilandelayo elilodwa.',
+          title: 'Qhubeka apho simele khona'
+        },
+        'find-open-todos': {
+          body: 'Khangela le projekthi i-TODO, i-FIXME kunye neendlela zokusebenza ezingaphelelanga, emva koko uhlele ngoluncedo uma zishiya zikhona.',
+          title: 'Fumana iimpahla ezivulekile'
+        },
+        'recap-session': {
+          body: 'Qwalasela iseshoni yokugqibela kwi-[topic]: yintoni eguqukile kwidiski, yintoni eyayimelwe kuphela, kwaye yintoni esele ingenayo.',
+          title: 'Qwalasela iseshoni yokugqibela'
+        },
+        'catch-up-changes': {
+          body: 'Ndibonise yintoni eguqukile kwirepo kusukela kwi-[date or commit] kwaye uhlukanise utshintsho lwemisebenzi oluvela kwii-refactors kunye neformatting.',
+          title: 'Qokelela utshintsho'
+        },
+        'restore-context': {
+          body: 'Yakha kwakhona umxholo wam we-[task] kwirepo kunye neememo: yenzani, sisatshenziselwa njani, kuphi okujwayelekile ukugqiba.',
+          title: 'Buyisela umxholo wam'
+        },
+        'code-review': {
+          body: 'Bheka utshintsho lwangoku kwi-regressions, i-edges ezilahlekileyo kunye neingxelo ezilahlekileyo. Bonisa iimpembelelo ngokubanzi, nefayile kunye neline.',
+          title: 'Uhlolo lwekhowudi'
+        },
+        'implementation-plan': {
+          body: 'Bhala uhlelo olufutshane lokusebenza phambi kokufaka ikhowudi: ifayile, uhlelo lwutshintsho, iingozi, kunye nendlela yokuhlola isinyathelo ngasinye.',
+          title: 'Uhlelo lokusebenza'
+        },
+        'explain-this': {
+          body: 'Chaza indlela esebenza ngayo kwaye ndinike iifayile ezisemqoka: indawo yokungena, ukuhamba kwedatha, kunye nengxenye engacacanga.',
+          title: 'Chaza le khowudi'
+        },
+        'write-tests': {
+          body: 'Bhala iingxelo ezilahlekileyo zovavanyo, kuquka eyodwa ehlulekile ngaphambi koxolo. Yenza kwaye ubonise umphumo.',
+          title: 'Bhala iingxelo ezilahlekileyo'
+        },
+        'find-bug': {
+          body: 'Fumana kutheni [symptom] kwenzeka. Yenza umbono owodwa ngexesha, uqinisekise okanye uyeke ngokuqikelela, kwaye emva koko utshintsha ikhowudi.',
+          title: 'Fumana iphutha'
+        },
+        'tighten-diff': {
+          body: 'Nciphisa utshintsho lwakhe kube diff encinci ekulungisa ingxaki. Bhala into ongayishiya kunye nenkcazelo.',
+          title: 'Gcina i-diff encinci'
+        },
+        'scaffold-feature': {
+          body: 'Yakha i-[feature] ukusuka ekupheleni ukuya ekupheleni: imodeli yedatha, indawo yokungena, iingxelo kunye neencwadi. Gama yonke ifayile oyenzayo.',
+          title: 'Yakha isici'
+        },
+        'write-readme': {
+          body: 'Bhala i-README yalo msebenzi: yenzani, sisatshenziselwa njani, sisatshenziselwa njani ukuhlola ukusebenza, kunye nemida eyongeziwe.',
+          title: 'Bhala i-README'
+        },
+        'api-endpoint': {
+          body: 'Yongeza i-endpoint ye-[resource]: indlela, uqinisekiso, iimeko zophazamiseko kunye nophando nganye. Landela iindlela ezikhoyo.',
+          title: 'Yongeza i-endpoint'
+        },
+        'ui-component': {
+          body: 'Yakha i-[component] usebenzisa i-primitives ezikhoyo: iimeko zokulayisha, ukungabi nakho, iphutha kunye neyonke, kunye nokufikelela kwikhompyutha.',
+          title: 'Yakha i-UI component'
+        },
+        'sample-data': {
+          body: 'Dala idatha yokuqinisekisa ye-[entity]: imigca 20 ebonisa i-edges ezisemqoka i-UI kufuneka iphile.',
+          title: 'Dala idatha yokuqinisekisa'
+        },
+        'rename-across': {
+          body: 'Yithana igama [old name] ibe [new name] kuyo yonke indawo isetyenziswa, kuquka iitest, amadokumentsi kunye ne-config. Bonisa uluhlu phambi kokuhlola.',
+          title: 'Yithana igama kuso sonke ikhowulo'
+        },
+        'extract-function': {
+          body: 'Khipha [block] njengefumula enegama kunye netest. Gcina ukusebenza ngokufanayo kwaye xa ukutheni igama lelifanayo.',
+          title: 'Khipha ifumula'
+        },
+        'migrate-api': {
+          body: 'Yithana [call site] ukuya kwi [new API]. Bhala uluhlu lwezinye ezahlukeneyo kuzo zonke ukusebenza kwaye uzigcine ngetest ngokwahlukeneyo.',
+          title: 'Yithana kwi-API entsha'
+        },
+        'update-deps': {
+          body: 'Hlaziya [dependency] kwinguqulo echanekileyo enezibuko, runa iitshekisi, kwaye ubikeze okwaphukile kunye ne-diff eyilusile.',
+          title: 'Hlaziya izixhomekiso'
+        },
+        'format-pass': {
+          body: 'Runa i-formatter kwi [path] njenge-commit eyodwa ukuze utshintsho olulandelayo lwemvelo lufundekayo. Proof ukuba i-diff yiyo formatting kuphela.',
+          title: 'Iphasi ye-formatter kuphela'
+        },
+        'tour-codebase': {
+          body: 'Ndinike indlela yokufunda yale khowulo: iifayili ezininzi ezichazayo, ngokulandelana ngokufanayo, ngamazwi amahambenye ngokufanayo.',
+          title: 'Ndinike indlela yokufunda yale khowulo'
+        },
+        'teach-concept': {
+          body: 'Fundisa [concept] ukusuka kwesi sithandaziyo [related thing], ngomzekelo omnye osebenze ngokwenene kunye nombindi omnye.',
+          title: 'Fundisa lo mqondo'
+        },
+        'trace-dataflow': {
+          body: 'Landela [value] ukusuka apho ingena kwindi system ukuya apho igcinwa kwaye iphrezentwa. Chaza isinyathelo ngasinye ngokwamafayili kunye nomsebenzi.',
+          title: 'Landela ukuhamba kwedatha'
+        },
+        'quiz-me': {
+          body: 'Ndibize nge [topic] ngemibuzo emihlanu eyanda nzima, kwaye emva koko chaza ezi ngokungasizondi.',
+          title: 'Ndibize'
+        },
+        'reading-list': {
+          body: 'Ndinike uluhlu olfutshane lokufunda nge [topic]: imithombo ephambili kuqala, kwaye ngalunye into eziyiphendayo kunye nezingaphendayo.',
+          title: 'Yenza uluhlu lokufunda'
+        },
+        'profile-hotpath': {
+          body: 'Yenza i-profile ye [path or function] kwaye ubize izindleko ezintathu eziphezulu ngamanani. Akutshintshi nanto de kube uphinde umlinganiso.',
+          title: 'Yenza i-profile yendlela eshushu'
+        },
+        'reduce-tokens': {
+          body: 'Yeqaphela i-token cost ye [prompt or request] ngokuhambisana, kodwa ungilahli izinto eziguqula impendulo. Bonisa phambi nangemva.',
+          title: 'Yeqaphela i-token cost'
+        },
+        'cache-plan': {
+          body: 'Yakha i-cache ye [call]: isitshixo, ukusebenzisa ngokungasebenzi, ingozi yokuba idala kwaye netest eproof ukuba ukufunda okudala akwenzeki.',
+          title: 'Yongeza i-cache'
+        },
+        'query-tuning': {
+          body: 'Yenza i-[query] isheshuke kwaye ubonise iqhinga phambi nasemva. Ukuba iqhinga alitshintshile, kutheni kwaye ukhumy.',
+          title: 'Hlunga i-[query]'
+        },
+        'bundle-size': {
+          body: 'Chaza into eyenza i-[bundle] ikhule ngokwesixa sika-[size] kwaye uyisuse ngaphambi kokutshintsha indlela yokusebenza. Proof ukwahlukile kwesixa.',
+          title: 'Nciphise i-[bundle]'
+        },
+        'set-tone': {
+          body: 'Ukususela ngoku, phendula ngokwemfuzekelo ye-[tone, e.g. blunt and short]. Gcina ikhowudi kunye nezibhaliso zokuzalwa ngesiNgesi.',
+          title: 'Seta imfuzekelo'
+        },
+        'set-format': {
+          body: 'Phendula ngokuba isiphumo sikuqala, kwaye emva koko unemitandilayo emithathu yokuxhasa. Akukho mangaliso, akukho isifinyezo ekupheleni.',
+          title: 'Seta uhlobo lwempendulo'
+        },
+        'define-boundaries': {
+          body: 'Khumbula le mithetho yale projekthi: ngokwesinye [do this], ngaphambili [do that]. Zisebenzise ngaphambi kokubuza.',
+          title: 'Chaza okwenzayo nokungenzayo'
+        },
+        'remember-context': {
+          body: 'Gcina oku njengongqophelo oluzinzile: [fact]. Yisebenzise kwizifutho eziphambili ngaphambi kokubuza.',
+          title: 'Khumbula lo mfuneko'
+        },
+        'explain-my-style': {
+          body: 'Funda imilayezo yam yangokugqibela kwaye uchaze indlela yokusebenza kwam ngamaphoints amafive, kwaye undixelele ukuba yint ongokufanayo ukutshintsha ukuze ilungele.',
+          title: 'Funda indlela yam yokusebenza'
+        },
+        'release-checklist': {
+          body: 'Bhala uluhlu lokuphumelwa lokukhululwa lwe-[version]: okuhlolwe, okushiphayo, okubiyelwayo, kunye nesikhuthi sokubuyela emva.',
+          title: 'Uluhlu lokuphumelwa lokukhululwa'
+        },
+        'migration-plan': {
+          body: 'Bhala iqhinga lokufudukela lwe-[change]: ulwelo lwamanyathelo, okusebenza kabili ngokuphephe, kwaye indlela yokuhlola inqanq ngayinye.',
+          title: 'Iqhinga lokufudukela'
+        },
+        'test-plan': {
+          body: 'Bhala iqhinga lovavyo lwe-[feature]: iimeko ezibalulekile, uvavyo olunye ngalinye, kunye lowo ongokubhala kuqala.',
+          title: 'Iqhinga lovavyo'
+        },
+        'risk-register': {
+          body: 'Dandanda iingozi ze-[plan] kunye neprobability, iimpembeko kunye nophhawlo oluqala olulula ngalinye.',
+          title: 'Uluhlu lwezinto eziphathiwayo'
+        },
+        'rollback-plan': {
+          body: 'Bhala iqhinga lokubuyela emva lwe-[change]: amanyathelo asemva ngqo, idata ekufuneka igcine, kunye indlela yokwenza ukusekele ukuba ukubuyela emva kwasebenza.',
+          title: 'Iqhinga lokubuyela emva'
+        },
+        'debug-repro': {
+          body: 'Yakha owona mzekelo mncinci wokuphinda [bug] kwaye ubonise ukuba uyasilela. Akukho kulungisa ngaphambi kokuba umzekelo wokuphinda uthembeke.',
+          title: 'Yakha umzekelo wokuphinda'
+        },
+        'read-stacktrace': {
+          body: 'Funda lo mkhondo wesitaki, chaza isakhelo sokuqala esesethu, kwaye uthethe ukuba ikhowudi yayikuyiphi imeko ngelo xesha.',
+          title: 'Funda umkhondo wesitaki'
+        },
+        'flaky-test': {
+          body: 'Fumanisa ukuba kutheni [test] ingazinzanga: ngaba lixesha, imeko ekwabelwana ngayo, okanye okusingqongileyo? Nika ubungqina, emva koko lungisa unobangela.',
+          title: 'Lawula uvavanyo olungazinzanga'
+        },
+        'env-diff': {
+          body: 'Thelekisa okusingqongileyo apho [thing] isebenza khona noko kusilela khona: iinguqulelo, iindlela, iinguqu zokusingqongileyo, iimvume.',
+          title: 'Thelekisa iindawo zokusingqongileyo'
+        },
+        'recover-state': {
+          body: 'Le meko yaphukile: [symptom]. Chonga into esesele ilungile, yigcine, emva koko lungisa ngenyathelo elinye eliqinisekisekayo ngexesha.',
+          title: 'Buyisela imeko eyaphukileyo'
+        }
+      }
     }
   },
   install: {

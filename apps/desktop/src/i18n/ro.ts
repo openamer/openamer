@@ -2253,6 +2253,296 @@ Lasă gol pentru a păstra valoarea implicită ${mode}.`,
         description: 'Parcurge modul în care funcționează codul selectat și indică fișierele cheie.',
         text: 'Te rugăm să explici cum funcționează și să-mi indici fișierele cheie.'
       }
+    },
+    promptLab: {
+      title: 'Laborator de prompturi',
+      description: 'Caută, explorează după temă sau salvează-ți propriile prompturi.',
+      searchPlaceholder: 'Găsește prompturi',
+      saved: 'Prompturi salvate',
+      savedEmpty: 'Încă niciun prompt salvat',
+      topicsTitle: 'Teme',
+      showLess: 'Arată mai puțin',
+      showMore: 'Arată mai mult',
+      filterAll: 'Toate',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Ale mele',
+      empty: 'Niciun prompt nu corespunde',
+      emptyHint: 'Alege altă temă sau golește căutarea.',
+      newPrompt: 'Prompt nou',
+      newPromptTitle: 'Titlu',
+      newPromptBody: 'Textul promptului cu [substituenți]',
+      savePrompt: 'Salvează promptul',
+      cancelPrompt: 'Anulează',
+      bookmark: 'Adaugă promptul la favorite',
+      unsavePrompt: 'Elimină din favorite',
+      removePrompt: 'Șterge promptul',
+      suggestedByCore: 'Sugerat de OpenAmer',
+      createdByYou: 'Creat de tine',
+      insertHint: 'pe un prompt îl inserează în editor',
+      topics: {
+        analyze: 'Analizează',
+        ask: 'Întreabă',
+        assist: 'Asistă',
+        followUp: 'Urmărire',
+        code: 'Cod',
+        create: 'Creează',
+        edit: 'Editează',
+        learn: 'Învață',
+        optimize: 'Optimizează',
+        personalize: 'Personalizează',
+        prepare: 'Pregătește',
+        troubleshoot: 'Depanează'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Compară analiza asistată de AI cu analiza manuală pentru [scop]: puncte forte, puncte oarbe și care metodă câștigă în fiecare caz.',
+          title: 'Compară AI cu analiza manuală'
+        },
+        'compare-options': {
+          body: 'Listează avantajele și dezavantajele pentru [Opțiunea A] și [Opțiunea B] la [proiect] după aceleași criterii, apoi recomandă una cu motivul.',
+          title: 'Cântărește opțiunile A și B'
+        },
+        'compare-history': {
+          body: 'Compară performanța [proiectelor sau abordărilor] în [intervalul de timp] și extrage lecțiile care încă se aplică.',
+          title: 'Compară performanța anterioară'
+        },
+        'summarize-differences': {
+          body: 'Rezumă diferențele cheie dintre [instrumentul 1] și [instrumentul 2] pentru [cazul de utilizare] într-un tabel: capabilitate, cost, efort, risc.',
+          title: 'Rezumă diferențele dintre instrumente'
+        },
+        'root-cause': {
+          body: 'Analizează [simptomul] și separă cauza rădăcină de efectul secundar. Pentru fiecare ipoteză, numește verificarea care ar infirma-o.',
+          title: 'Separă cauza de simptom'
+        },
+        'measure-claim': {
+          body: 'Afirmația mea este [afirmație]. Definește măsurarea exactă care ar demonstra sau infirma-o, apoi ruleaz-o și raportează numărul.',
+          title: 'Transformă o afirmație într-o măsurare'
+        },
+        'clarify-scope': {
+          body: 'Înainte să implementezi [sarcina], pune-mi cele cinci întrebări ale căror răspunsuri ar schimba cel mai mult designul.',
+          title: 'Clarifică înainte de a construi'
+        },
+        'challenge-assumptions': {
+          body: 'Enumeră toate presupunerile pe care acest plan le face despre [area]. Marchează care sunt verificate și care sunt presupuneri.',
+          title: 'Exposează presupunerile ascunse'
+        },
+        'whats-missing': {
+          body: 'Ce lipsește aici pentru a considera [goal] încheiat? Enunță separat lacunele în dovezi, teste, documentație și gestionarea erorilor.',
+          title: 'Ce mai lipsește'
+        },
+        'decision-record': {
+          body: 'Scrie o înregistrare scurtă a deciziei pentru [decision]: context, opțiuni analizate, alegere, consecințe și ce ar putea inversa decizia.',
+          title: 'Scrie o înregistrare a deciziei'
+        },
+        'second-opinion': {
+          body: 'Joacă rolul unui revizor sceptic al [plan or code]. Unde ai paria că se va strica primul și care e cea mai ieftină protecție împotriva asta?',
+          title: 'Cere o a doua opinie'
+        },
+        'plan-my-day': {
+          body: 'Sortează munca deschisă din acest proiect după impact și alege cele trei lucruri pe care ar trebui să le faci azi, cu motivul pentru fiecare.',
+          title: 'Îmi planifică ziua'
+        },
+        'summarize-thread': {
+          body: 'Rezuma această conversație: decizii luate, întrebări deschise și ce urmează. Maximum 150 de cuvinte.',
+          title: 'Rezuma acest fir'
+        },
+        'draft-reply': {
+          body: 'Redactează un răspuns la [message] în vocea mea: scurt, factual, fără umplutură. Numește singurul lucru care îmi mai trebuie de la ei.',
+          title: 'Redactează un răspuns'
+        },
+        checklist: {
+          body: 'Transformă [goal] într-o listă de verificare ordonată, cu un pas de verificare pentru fiecare element, ca nimic să nu poată fi marcat ca făcut fără dovezi.',
+          title: 'Transformă asta într-o listă de verificare'
+        },
+        'meeting-notes': {
+          body: 'Transformă aceste note în sarcini cu responsabil și pas următor, apoi enumeră ce a rămas nedecizat.',
+          title: 'Note în acțiuni'
+        },
+        'resume-work': {
+          body: 'Citește starea curentă a acestui proiect și spune-mi exact unde am rămas, ce este verificat și care este singurul pas următor.',
+          title: 'Continuă de unde am rămas'
+        },
+        'find-open-todos': {
+          body: 'Caută în acest proiect TODO, FIXME și căi de cod neterminate, apoi ordonează-le după risc dacă sunt lăsate așa.',
+          title: 'Găsește capetele deschise'
+        },
+        'recap-session': {
+          body: 'Rezuma ultima sesiune pe [topic]: ce s-a schimbat pe disc, ce a fost doar afirmat și ce mai are nevoie de dovezi.',
+          title: 'Rezuma ultima sesiune'
+        },
+        'catch-up-changes': {
+          body: 'Arată-mi ce s-a schimbat în acest repo de la [date or commit] și separă schimbările de comportament de refactorizări și formatare.',
+          title: 'Pune-te la curent cu modificările'
+        },
+        'restore-context': {
+          body: 'Reconstruiește-mi contextul pentru [task] din repo și note: ce face, cum este testat și unde se strică de obicei.',
+          title: 'Recuperează-mi contextul'
+        },
+        'code-review': {
+          body: 'Revizuiește modificarea curentă pentru regresii, cazuri limită omise și teste lipsă. Raportează constatările pe severități, cu fișierul și linia.',
+          title: 'Revizuire cod'
+        },
+        'implementation-plan': {
+          body: 'Scrie un plan scurt de implementare înainte de a atinge codul: fișiere, ordinea modificărilor, riscuri și cum se verifică fiecare pas.',
+          title: 'Plan de implementare'
+        },
+        'explain-this': {
+          body: 'Explică modul în care funcționează și indică-mi fișierele cheie: punctul de intrare, fluxul de date și partea neevidentă.',
+          title: 'Explică acest cod'
+        },
+        'write-tests': {
+          body: 'Scrie testele care lipsesc acestei modificări, inclusiv un test care eșuează înainte de corectură. Rulează-le și arată rezultatul.',
+          title: 'Scrie testele lipsă'
+        },
+        'find-bug': {
+          body: 'Află de ce apare [symptom]. Formulează câte o ipoteză pe rând, demonstreaz-o sau infirm-o cu o măsurătoare și abia apoi modifică codul.',
+          title: 'Găsește eroarea'
+        },
+        'tighten-diff': {
+          body: 'Redu modificarea la cel mai mic diff care rezolvă problema. Enumeră ce ai lăsa afară și de ce.',
+          title: 'Păstrează diff-ul mic'
+        },
+        'scaffold-feature': {
+          body: 'Creează scheletul pentru [feature] de la un capăt la altul: model de date, punct de intrare, teste și documentație. Numește fiecare fișier creat.',
+          title: 'Creează scheletul unei funcționalități'
+        },
+        'write-readme': {
+          body: 'Scrie un README pentru acest proiect: ce face, cum se rulează, cum se verifică funcționarea și limitele cunoscute.',
+          title: 'Scrie README-ul'
+        },
+        'api-endpoint': {
+          body: 'Adaugă un endpoint pentru [resource]: rută, validare, cazuri de eroare și un test pentru fiecare caz. Urmează modelele existente.',
+          title: 'Adaugă un endpoint'
+        },
+        'ui-component': {
+          body: 'Construiește [component] cu primitivele existente: stări pentru încărcare, gol, eroare și complet, plus acces prin tastatură.',
+          title: 'Construiește o componentă UI'
+        },
+        'sample-data': {
+          body: 'Generează date de exemplu realiste pentru [entity]: 20 de rânduri care expun cazurile limită pe care UI-ul trebuie să le suporte.',
+          title: 'Generează date de exemplu'
+        },
+        'rename-across': {
+          body: 'Redenumește [old name] în [new name] peste tot unde este folosit, inclusiv în teste, documentație și configurare. Afișează lista înainte de editare.',
+          title: 'Redenumire în tot codul'
+        },
+        'extract-function': {
+          body: 'Extrage [block] într-o funcție denumită, cu un test. Păstrează comportamentul identic și spune de ce numele este potrivit.',
+          title: 'Extrage o funcție'
+        },
+        'migrate-api': {
+          body: 'Migrează [call site] la [new API]. Enumeră fiecare diferență de comportament și acoperă fiecare cu un test.',
+          title: 'Migrează la noul API'
+        },
+        'update-deps': {
+          body: 'Actualizează [dependency] la cea mai nouă versiune compatibilă, rulează verificările și raportează ce s-a stricat și diff-ul care a rezolvat.',
+          title: 'Actualizează dependențele'
+        },
+        'format-pass': {
+          body: 'Rulează formatorul pe [path] ca un commit separat, ca următoarea modificare reală să fie lizibilă. Demonstrează că diff-ul este doar formatare.',
+          title: 'Pas doar de formatare'
+        },
+        'tour-codebase': {
+          body: 'Fă-mi un tur de lectură al acestei baze de cod: cele cinci fișiere care explică cel mai mult, în ordinea potrivită, cu o propoziție fiecare.',
+          title: 'Tur al bazei de cod'
+        },
+        'teach-concept': {
+          body: 'Învață-mă [concept] pornind de la ce știu deja despre [related thing], cu un exemplu lucrat și o capcană.',
+          title: 'Învață-mă conceptul'
+        },
+        'trace-dataflow': {
+          body: 'Urmărește [value] de unde intră în sistem până unde este stocat și redat. Numește fiecare salt după fișier și funcție.',
+          title: 'Urmărește fluxul de date'
+        },
+        'quiz-me': {
+          body: 'Testează-mă la [topic] cu cinci întrebări din ce în ce mai grele, apoi explică-le pe cele la care greșesc.',
+          title: 'Testează-mă'
+        },
+        'reading-list': {
+          body: 'Dă-mi o listă scurtă de lectură pe [topic]: sursele primare mai întâi, iar pentru fiecare ce răspunde și ce nu.',
+          title: 'Alcătuiește o listă de lectură'
+        },
+        'profile-hotpath': {
+          body: 'Profilează [path or function] și numește primele trei costuri cu cifre. Nu schimba nimic până nu se repetă măsurătoarea.',
+          title: 'Profilează calea fierbinte'
+        },
+        'reduce-tokens': {
+          body: 'Reduce la jumătate costul de tokeni al [prompt or request] fără a pierde părțile care schimbă răspunsul. Arată înainte și după.',
+          title: 'Reduce costul de tokeni'
+        },
+        'cache-plan': {
+          body: 'Proiectează cache-ul pentru [call]: cheie, invalidare, risc de date învechite și testul care demonstrează că o citire învechită nu poate apărea.',
+          title: 'Adaugă un cache'
+        },
+        'query-tuning': {
+          body: 'Accelerează [query] și arată planul înainte și după. Dacă planul nu se schimbă, spune asta și oprește-te.',
+          title: 'Reglează interogarea'
+        },
+        'bundle-size': {
+          body: 'Explică ce a făcut [bundle] să crească cu [size] și elimină asta fără a schimba comportamentul. Demonstrează diferența de dimensiune.',
+          title: 'Micșorează bundle-ul'
+        },
+        'set-tone': {
+          body: 'De acum înainte răspunde în [ton, de ex. direct și scurt]. Păstrează codul și commit-urile în engleză.',
+          title: 'Setează tonul'
+        },
+        'set-format': {
+          body: 'Răspunde mai întâi cu rezultatul, apoi cu cel mult trei rânduri de susținere. Fără preambul, fără rezumat la final.',
+          title: 'Setează formatul răspunsului'
+        },
+        'define-boundaries': {
+          body: 'Reține aceste reguli pentru acest proiect: fă mereu [do this], nu face niciodată [do that]. Aplică-le fără să mai întrebi.',
+          title: 'Definește ce se face și ce nu'
+        },
+        'remember-context': {
+          body: 'Stochează asta ca context durabil: [fact]. Folosește-l în sesiuni viitoare fără să întrebi.',
+          title: 'Reține acest context'
+        },
+        'explain-my-style': {
+          body: 'Citește-mi ultimele mesaje și descrie stilul meu de lucru în cinci puncte, apoi spune-mi ce ar trebui să schimbi ca să te adaptezi.',
+          title: 'Citește-mi stilul'
+        },
+        'release-checklist': {
+          body: 'Scrie lista de verificare pentru lansarea [version]: ce se verifică, ce se livrează, ce se anunță și declanșatorul de rollback.',
+          title: 'Checklist de lansare'
+        },
+        'migration-plan': {
+          body: 'Scrie planul de migrare pentru [change]: ordinea pașilor, ce rulează de două ori în siguranță și cum verifici fiecare etapă.',
+          title: 'Plan de migrare'
+        },
+        'test-plan': {
+          body: 'Scrie planul de testare pentru [feature]: cazurile care contează, câte un test pentru fiecare și pe care l-ai scrie primul.',
+          title: 'Plan de testare'
+        },
+        'risk-register': {
+          body: 'Listează riscurile pentru [plan] cu probabilitate, impact și cel mai ieftin semnal timpuriu pentru fiecare.',
+          title: 'Registru de riscuri'
+        },
+        'rollback-plan': {
+          body: 'Scrie planul de rollback pentru [change]: pașii exacți de revenire, ce date trebuie păstrate și cum dovedești că rollback-ul a funcționat.',
+          title: 'Plan de rollback'
+        },
+        'debug-repro': {
+          body: 'Construiește cea mai mică reproducere a lui [bug] și arată că eșuează. Nicio corectare înainte de a fi reproducerea fiabilă.',
+          title: 'Construiește o reproducere'
+        },
+        'read-stacktrace': {
+          body: 'Citește acest stack trace, indică primul frame care ne aparține și spune în ce stare se afla codul atunci.',
+          title: 'Citește stack trace-ul'
+        },
+        'flaky-test': {
+          body: 'Află de ce [test] este instabil: e vorbă de timp, de stare partajată sau de mediu? Raportează dovezile, apoi corectează cauza.',
+          title: 'Stabilizează un test instabil'
+        },
+        'env-diff': {
+          body: 'Compară mediul în care [thing] funcționează cu cel în care eșuează: versiuni, căi, variabile de mediu, permisiuni.',
+          title: 'Compară mediile'
+        },
+        'recover-state': {
+          body: 'Această stare este deteriorată: [symptom]. Determină ce mai este intact, fă o copie de rezervă, apoi repară câte un pas verificabil.',
+          title: 'Recuperează o stare deteriorată'
+        }
+      }
     }
   },
   statusStack: {

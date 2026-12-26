@@ -850,7 +850,7 @@ export const ch = defineLocale({
       moaDesc:
         'Configura presets con nombre ku appear como models bajo el provider Mixture of Agents. El aggregador es el model aktibu — ejecuta cada paso del tool loop i mashora kosto del run se faktuara gi su provider.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} che'cho' yanaf ${count === 1 ? '' : 's'} (${names}) mafa'ta' ha' gi ${provider}, ti i model-mu na prinsipal.`,
       otherProviders: 'otru providers',
       setDefault: 'Håge default',
       addPreset: 'Agrega preset',
@@ -2232,6 +2232,296 @@ Na'suha para u ma'usa i ${mode} yanggen tåya' pinili.`,
         label: 'Eksplika este',
         description: 'Lako trese manerun kodigu pinili yan link archivos importante',
         text: 'Fafaisen eksplika manerun trabahia yan apunta archivos importante'
+      }
+    },
+    promptLab: {
+      title: 'Laboråtoria de prompts',
+      description: "Biska, åso' by tema, yan så'gi i prompts-mu.",
+      searchPlaceholder: 'Diskubri prompts',
+      saved: "Prompts så'å' gi",
+      savedEmpty: "No ta prompt så'å' gi para todavia",
+      topicsTitle: 'Teman',
+      showLess: 'Månos',
+      showMore: 'Mas',
+      filterAll: 'Todo',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Guåhi',
+      empty: 'No ta match un prompt',
+      emptyHint: 'Pika un tema otro yan håga i search.',
+      newPrompt: 'Prompt nuebo',
+      newPromptTitle: 'Titulu',
+      newPromptBody: 'Teksto prompt ku [placeholders]',
+      savePrompt: "Så'gi prompt",
+      cancelPrompt: 'Kansela',
+      bookmark: "Tå'ge bookmark",
+      unsavePrompt: 'Håga bookmark',
+      removePrompt: 'Håga prompt',
+      suggestedByCore: 'Sugegido na OpenAmer',
+      createdByYou: "Crea' gi you",
+      insertHint: "i un prompt, inserta i' gi' i composer",
+      topics: {
+        analyze: 'Analisa',
+        ask: 'Tåga',
+        assist: 'Tulåka',
+        followUp: 'Sigi',
+        code: 'Kódigo',
+        create: 'Håfa',
+        edit: 'Edita',
+        learn: 'Aprende',
+        optimize: 'Optimisa',
+        personalize: 'Personalisa',
+        prepare: 'Prepara',
+        troubleshoot: 'Solve problema'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: "Kompara i análisis asistidu pa AI ku i análisis manual para [purpose]: i strengths, i blind spots, yan kåda método nina' wins para kåda kaso.",
+          title: 'Kompara AI ku análisis manual'
+        },
+        'compare-options': {
+          body: 'Lista i pros ku cons of [Option A] yan [Option B] para [project] kontra i mismo criteria, despues rekumenda uno ku i rason.',
+          title: 'Pesa i opciones A yan B'
+        },
+        'compare-history': {
+          body: "Kompara kumu [projects or approaches] performå over [time range] yan extrae i lessons nina' apply todavía.",
+          title: 'Kompara i performance gi pasado'
+        },
+        'summarize-differences': {
+          body: 'Resume i key differences entre [tool 1] yan [tool 2] para [use case] gi un tabla: capability, cost, effort, risk.',
+          title: 'Resume i differences gi entre i tools'
+        },
+        'root-cause': {
+          body: "Analiza [symptom] yan separa i root cause gi i side effect. Para cada hypothesis, nånga i check nina' falsify it.",
+          title: 'Separa i causa gi i symptom'
+        },
+        'measure-claim': {
+          body: "I claim nina' [claim]. Define i exact measurement nina' prove or disprove it, despues run it yan reporta i number.",
+          title: 'Håfa i claim komo measurement'
+        },
+        'clarify-scope': {
+          body: "Antes que you implement [task], tåga i five questions ni' answers nina' most change i design.",
+          title: 'Clarifica antes de håfa'
+        },
+        'challenge-assumptions': {
+          body: 'Lista i kada asunsion i este plan i para [area]. Indika kuåso i verifika i kuåso i gåso.',
+          title: 'Expose i asunsion i tågu'
+        },
+        'whats-missing': {
+          body: 'Kåso i falta para yåga [goal] complete? Separa i fålta i evidencia, i test, i dokumentasion, i i manhandling i error.',
+          title: 'Kåso i falta yet'
+        },
+        'decision-record': {
+          body: 'Skribi un registro breve i decision para [decision]: i kuntesto, i opsion i konsidera, i decision, i konsekuensia, i kuåso i revierte.',
+          title: 'Skribi un registro i decision'
+        },
+        'second-opinion': {
+          body: 'Aktua komo un revisor skeptiku di [plan or code]. Kåso i kumu i rompe primero, i kuåso i proteksion mas barata kontra ese?',
+          title: 'Buska un segunda opinion'
+        },
+        'plan-my-day': {
+          body: 'Ordena i trabajo abierto i este proyecto por impacto i håge i tres koså I mas tåta i hågu, ku i rason para cada uno.',
+          title: 'Planifica mi dia'
+        },
+        'summarize-thread': {
+          body: 'Resume esta conversasion: i decision i fiha, i pregunta i kåda, i kuåso i pasa despues. Mantine i menos de 150 palabra.',
+          title: 'Resume este hilo'
+        },
+        'draft-reply': {
+          body: 'Prepara un råspuesta para [message] ku mi voz: breve, faktu, sin relleno. Nåme i un koså i ainda preciso manåda i håñ.',
+          title: 'Prepara un råspuesta'
+        },
+        checklist: {
+          body: 'Konverti [goal] para un lista i chek ku un paso i verifikasion para cada koså, para tåda i marka complete sin evidencia.',
+          title: 'Konverti este para un lista i chek'
+        },
+        'meeting-notes': {
+          body: 'Konverti estas nota para koså i accion ku duenyo i siguiente paso, despues lista kuåso i ainda sin decide.',
+          title: 'Nota para accion'
+        },
+        'resume-work': {
+          body: 'Lee i estado aktual i este proyecto i dime eksaktamente kåso i detene, kuåso i verifika, i i siguiente paso uniku.',
+          title: 'Kontinuå kåso i detene'
+        },
+        'find-open-todos': {
+          body: 'Buska TODO, FIXME, i ruta i kodo a medio hågu i este proyecto, despues rankea por riesgo si manahåga.',
+          title: 'Håge i fin i kåda'
+        },
+        'recap-session': {
+          body: 'Resume i sesion i ultimu [topic]: kuåso i kambiya i disk, kuåso i solo i declara, i kuåso i ainda preciso prueba.',
+          title: 'Resume i sesion i ultimu'
+        },
+        'catch-up-changes': {
+          body: 'Muestra mi kuåso i kambiya i este repositorio desde [date or commit] i separa i kambia i comportamiento di i refaktor i i format.',
+          title: 'Para todudu i manåmlåt'
+        },
+        'restore-context': {
+          body: 'Reconstruye mi kontektop para [task] desde el repo y las notas: kosa i para, kumå i test, y kuå i ta solte brisa.',
+          title: 'Restaura mi kontektop'
+        },
+        'code-review': {
+          body: 'Revisa i manåmlåt aktuåt ta para regresiones, casos limite i tests ni fånta. Reporta i hallazgo por severidad, kuå i archivo y i linea.',
+          title: 'Revisión de kódigo'
+        },
+        'implementation-plan': {
+          body: 'Escribe un plan breve de implementasión antes de toka i kódigo: archivos, orden de los cambios, riesgos, y kumå i verifica cada paso.',
+          title: 'Plan de implementasión'
+        },
+        'explain-this': {
+          body: 'Explica kumå i para este y indika i archivos clave: punto de entrada, flujo de datos, y i parte no obvious.',
+          title: 'Explica este kódigo'
+        },
+        'write-tests': {
+          body: 'Escribe i tests ni fånta este manåmlåt, inklusive uno i ta fana antes i reparo. Ejecuta los y mustra i salida.',
+          title: 'Escribe i tests ni fånta'
+        },
+        'find-bug': {
+          body: 'Buska para kå [symptom]. Forma un hipótesis cada vez, prueba o mata kon una medisión, y solo entonses kambia i kódigo.',
+          title: 'Buska i bug'
+        },
+        'tighten-diff': {
+          body: 'Reduce este manåmlåt para i diff más pequeño i resolve i problema. Lista kosa i para i deja fuera y porke.',
+          title: 'Mantén i diff pequeño'
+        },
+        'scaffold-feature': {
+          body: 'Escaffolde [feature] de punta a punta: modelo de datos, punto de entrada, tests y dokumentasión. Nombra cada archivo i krea.',
+          title: 'Escaffolde una feature'
+        },
+        'write-readme': {
+          body: 'Escribe un README para este proyecto: kosa i para, kumå i ejecuta, kumå i verifica i para, y i límites konosidos.',
+          title: 'Escribe i README'
+        },
+        'api-endpoint': {
+          body: 'Añade un endpoint para [resource]: ruta, validación, casos de error y un test por cada caso. Sigui i patrones eksistente.',
+          title: 'Añade un endpoint'
+        },
+        'ui-component': {
+          body: 'Konstrue [component] kuå i primitivas eksistente: estados para kargando, vacío, error y lleno, más akseso kuå teclado.',
+          title: 'Konstrue un componente de UI'
+        },
+        'sample-data': {
+          body: 'Genera datos de muestra realista para [entity]: 20 filas i ekspone i casos limite i UI ta debe sopurtar.',
+          title: 'Genera datos de muestra'
+        },
+        'rename-across': {
+          body: 'Renombra [old name] como [new name] en todos los lugares donde se usa, incluyendo pruebas, documentación y configuración. Muestra la lista antes de editar.',
+          title: 'Renombra en todo el código'
+        },
+        'extract-function': {
+          body: 'Extrae [block] en una función con nombre y una prueba. Mantén el comportamiento igual y explica por qué el nombre es correcto.',
+          title: 'Extrae una función'
+        },
+        'migrate-api': {
+          body: 'Migra [call site] a [new API]. Enumera cada diferencia de comportamiento y cubre cada una con una prueba.',
+          title: 'Migra a la nueva API'
+        },
+        'update-deps': {
+          body: 'Actualiza [dependency] a la versión compatible más reciente, ejecuta las verificaciones e informa qué se rompió con el diff que lo corrigió.',
+          title: 'Actualiza las dependencias'
+        },
+        'format-pass': {
+          body: 'Ejecuta el formateador en [path] como un commit separado para que el próximo cambio real sea legible. Demuestra que el diff es solo de formato.',
+          title: 'Pasada solo de formato'
+        },
+        'tour-codebase': {
+          body: 'Hazme un recorrido de lectura de este código: los cinco archivos que lo explican mejor, en el orden correcto, con una frase cada uno.',
+          title: 'Recorre el código'
+        },
+        'teach-concept': {
+          body: 'Enséñame [concept] empezando por lo que ya sé de [related thing], con un ejemplo resuelto y una trampa.',
+          title: 'Enséñame el concepto'
+        },
+        'trace-dataflow': {
+          body: 'Rastrea [value] desde donde entra al sistema hasta donde se almacena y se muestra. Nombra cada salto por archivo y función.',
+          title: 'Rastrea el flujo de datos'
+        },
+        'quiz-me': {
+          body: 'Examíname sobre [topic] con cinco preguntas cada vez más difíciles, y luego explica las que falle.',
+          title: 'Examíname'
+        },
+        'reading-list': {
+          body: 'Dame una lista de lectura breve sobre [topic]: primero las fuentes primarias, y para cada una qué responde y qué no.',
+          title: 'Prepara una lista de lectura'
+        },
+        'profile-hotpath': {
+          body: 'Perfila [path or function] y nombra los tres mayores costos con números. No cambies nada hasta que se repita la medición.',
+          title: 'Perfila la ruta caliente'
+        },
+        'reduce-tokens': {
+          body: 'Reduce a la mitad el costo de tokens de [prompt or request] sin perder las partes que cambian la respuesta. Muestra el antes y el después.',
+          title: 'Reduce el costo de tokens'
+        },
+        'cache-plan': {
+          body: 'Diseña la caché para [call]: clave, invalidación, riesgo de obsolescencia y la prueba que demuestra que no puede ocurrir una lectura obsoleta.',
+          title: 'Håfa un cache'
+        },
+        'query-tuning': {
+          body: 'Håfa [query] mas rápido y mustra i plan antes y después. Si i plan no cambia, diña y para.',
+          title: 'Ajusta i query'
+        },
+        'bundle-size': {
+          body: 'Explica qué hizo que [bundle] creciera por [size] y remove li sin cambiar i comportamiento. Prueba i diferencia de tamaño.',
+          title: 'Reduci i bundle'
+        },
+        'set-tone': {
+          body: 'A partir de ahora kontesta en [tone, e.g. blunt and short]. Kede i code y i commits en English.',
+          title: 'Establece i tono'
+        },
+        'set-format': {
+          body: 'Kontesta con i resultado primero, después máx. tres líneas de soporte. Sin preámbulo, sin resumen al final.',
+          title: 'Establece i formato de la respuesta'
+        },
+        'define-boundaries': {
+          body: 'Recorda estas reglas para este proyecto: siempre [do this], nunca [do that]. Aplíkalas sin preguntar otra vez.',
+          title: 'Define lo que hay que hacer y lo que no'
+        },
+        'remember-context': {
+          body: 'Guarda esto como contexto durable: [fact]. Usa li en futuras sesiones sin preguntar.',
+          title: 'Recorda este contexto'
+        },
+        'explain-my-style': {
+          body: 'Lee mis últimos mensajes y describe mi estilo de trabajo en cinco puntos, después dime qué debes cambiar para ajustarte a él.',
+          title: 'Lee mi estilo'
+        },
+        'release-checklist': {
+          body: 'Escribe i checklist de release para [version]: qué está verificado, qué sale, qué se anuncia, y el disparador de rollback.',
+          title: 'Checklist de release'
+        },
+        'migration-plan': {
+          body: 'Escribe i plan de migración para [change]: orden de los pasos, qué corre dos veces sin problema, y cómo verificar cada etapa.',
+          title: 'Plan de migración'
+        },
+        'test-plan': {
+          body: 'Escribe i plan de pruebas para [feature]: los casos que importan, una prueba cada uno, y cuál escribirías primero.',
+          title: 'Plan de pruebas'
+        },
+        'risk-register': {
+          body: 'Lista los riesgos de [plan] con probabilidad, impacto y la señal más barata y temprana para cada uno.',
+          title: 'Registro de riesgos'
+        },
+        'rollback-plan': {
+          body: 'Escribe i plan de rollback para [change]: pasos exactos para volver atrás, qué datos hay que preservar, y cómo probar que el rollback funcionó.',
+          title: 'Plan de rollback'
+        },
+        'debug-repro': {
+          body: "Hågu i minisitio-nå [bug] yan i show-hågu nafå'få'it. Tåsa' i fix antes ke i repro ta reliable.",
+          title: 'Hågu i repro'
+        },
+        'read-stacktrace': {
+          body: "Lee i stack trace-nå, nangge' i frame i primeksa i belongs to lågu, yan såha i state-ku gi i code giåhan i manå'å'.",
+          title: 'Lee i stack trace'
+        },
+        'flaky-test': {
+          body: "Håga' tanå' [test] ta flaky: timing, shared state, yan i environment? Report i evidence, despues fix i root cause.",
+          title: "Domå' i test-nå i flaky"
+        },
+        'env-diff': {
+          body: "Kompara i environment-nå gi [thing] works gi manå'å' gi [thing] fails: versions, paths, env vars, permissions.",
+          title: 'Kompara i environments'
+        },
+        'recover-state': {
+          body: "I state-nå ta broken: [symptom]. Håga' kå' still intact, backup-hågu, despues repair un step verifiable gi un time.",
+          title: 'Recobera i broken state'
+        }
       }
     }
   },
