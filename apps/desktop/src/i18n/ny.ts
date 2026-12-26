@@ -518,7 +518,7 @@ export const ny = defineLocale({
         openamer: 'Mitundu ya galasi yosalowerera ndi mawonekedwe a bulu a OpenAmer',
         'openamer-2026': 'Matali otona, zinthu zopanda black, composer ya pill — standard ya 2026',
         slate: 'Buluu ya slate yozola — theme ya wopangira',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Kamwala chifukwa cha mphepo, obsidian dark, siginali yone blue — standard ya 2027'
       },
       themeSearchPlaceholder: 'Tsimba mitu yanu kapena VS Code Marketplace…',
       themeMarketplaceTag: 'Kuchokera ku VS Code Marketplace'

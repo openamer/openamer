@@ -620,7 +620,7 @@ export const kn = defineLocale({
       title: 'ಗೇಟ್ವೇಿ ಸಂಪರ್ಕ',
       envOverride: 'ವಾತಾವರಣ ಓವರ್ರೈಡ್',
       intro:
-        'OpenAmer Desktop starts its own local gateway by default. Use a remote gateway when you want this app to control an already-running OpenAmer backend on another machine or behind a trusted proxy. Pick a profile below to give it its own remote host.',
+        'OpenAmer ದೆಸ್ಕ್ಟೋಪ್ ತನ್ನ ಸ್ವಂತ ಲೋಕಲ್ ಗೇಟ್ವೇಯನ್ನು ಮೌಲ್ಯಮಾಪನದಂತೆ ಪ್ರಾರಂಭಿಸುತ್ತದೆ. ದೂರದ ಗೇಟ್ವೇಯನ್ನು ಬಳಸಿ, ಈ ಅಪ್ಲಿಕೇಶನ್ ಇತರ ಮಶೀನೆಯ ಅಥವಾ ವಿಶ್ವಾಸಾರ್ಹ ಪ್ರಾಕ್ಸಿ ನಡುವೆ ಇರುವ ಮುಂದೆ OpenAmer ಬ್ಯಾಕೆಂಡನ್ನು ನಿಯಂತ್ರಿಸಲು ಬಯಸಿದರೆ. ಪ್ರೋಫೈಲ್ ಅನ್ನು ಆಯ್ಕೆ ಮಾಡಿ ಅದರ ದೂರದ ಹೋಸ್ಟ್ ಅನ್ನು ನೀಡಿ.',
       appliesTo: 'ಯೋಗ್ಯತೆಗೆ',
       allProfiles: 'ಎಲ್ಲಾ ಪ್ರೊಫೈಲ್',
       defaultConnection: 'ಮೂಲಭೂತ ಸಂಪರ್ಕ ಪ್ರೊಫೈಲ್ ಪ್ರತಿ ತನ್ನೇಲೂ ಓವರ್ರೈಡ್ ಇಲ್ಲದಾಗ.',
