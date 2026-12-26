@@ -5,6 +5,7 @@ import {
   FALLBACK_BRANCH,
   FALLBACK_COMMIT,
   fromCI,
+  fromExplicit,
   fromFallback,
   fromLocalGit,
   isFallbackCommit,
@@ -83,4 +84,24 @@ test('resolveStamp falls back when neither CI nor git is available', () => {
     dirty: false,
     source: 'fallback'
   })
+})
+
+
+test('fromExplicit pins the commit when CI env would name another ref', () => {
+  const env = {
+    GITHUB_SHA: 'e'.repeat(40),
+    GITHUB_REF_NAME: 'main',
+    OPENAMER_BUILD_STAMP_COMMIT: 'f'.repeat(40),
+    OPENAMER_BUILD_STAMP_BRANCH: 'v261226'
+  }
+  assert.deepEqual(fromExplicit(env), {
+    commit: 'f'.repeat(40),
+    branch: 'v261226',
+    dirty: false,
+    source: 'ci'
+  })
+  assert.equal(fromExplicit({ GITHUB_SHA: 'e'.repeat(40) }), null)
+  const stamp = resolveStamp({ env, execFn: () => null })
+  assert.equal(stamp.commit, 'f'.repeat(40), 'explicit pin wins over GITHUB_SHA')
+  assert.equal(stamp.branch, 'v261226')
 })
