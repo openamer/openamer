@@ -25,9 +25,11 @@ The following is the complete skill definition that OpenAmer loads when this ski
 
 # ASI Core Integration — Native Tools, Not External Scripts
 
+> **Correction, measured 2026-12-26.** The counts in this skill are the September 2026 snapshot: `capability_inventory.json` reports **26 of 28** capabilities working (1 partial, 0 broken, 1 blocked), `memory/asi_heartbeat.json` holds **14** subsystems (not 10), and `cron/jobs.json` holds **178** jobs, **106** enabled (the heartbeat did not replace 104). The integration guidance below is unchanged.
+
 ## Purpose
 
-The ASI Core (`tools/asi_core.py`) wraps all 16 ASI capabilities as native agent tools with a unified lifecycle. Instead of calling `python scripts/training/xxx.py` as external processes, the model interacts through registered tools: `asi_status`, `asi_think`, `asi_learn`, `asi_remember`, `asi_trigger`.
+The ASI Core (`tools/asi_core.py`) wraps the audited ASI capabilities as native agent tools with a unified lifecycle. Instead of calling `python scripts/training/xxx.py` as external processes, the model interacts through registered tools: `asi_status`, `asi_think`, `asi_learn`, `asi_remember`, `asi_trigger`.
 
 ## Architecture
 
@@ -41,7 +43,7 @@ tools/asi_core.py          ← Main module: ASICore class + tool registrations
        ├── reasoning.py     ← Wraps scripts/training/reasoning_loop.py
        ├── prediction.py    ← Wraps scripts/training/predict_validate.py
        ├── improvement.py   ← Wraps scripts/training/self_improve.py
-       └── heartbeat.py     ← Central ASI Heartbeat (10 subsystems, 104 legacy jobs)
+       └── heartbeat.py     ← Central ASI Heartbeat (14 subsystems, measured 2026-12-26)
 ```
 <!-- ascii-guard-ignore-end -->
 
@@ -61,7 +63,7 @@ state = asi_self_model.gather_state()
 
 ### Layer 2: ASI Heartbeat — Unified Lifecycle
 
-Replaces 104 separate cron jobs with a single `tools/asi/heartbeat.py` module and one cron job (`asi-heartbeat-tick` every 5 min).
+Runs **14** subsystems (measured 2026-12-26) from a single `tools/asi/heartbeat.py` module and one cron job (`asi-heartbeat-tick` every 5 min). The surrounding cron fleet still runs alongside it: **178** jobs, **106** enabled.
 
 <!-- ascii-guard-ignore -->
 ```
@@ -78,6 +80,8 @@ Heartbeat ─┬─ darwin    (every 15m) — Evolution, Grid, AutoPatch, Publis
 ```
 <!-- ascii-guard-ignore-end -->
 
+This tree shows 10 of the **14** subsystems in `memory/asi_heartbeat.json` (measured 2026-12-26); the other four are `a2a_server`, `desktop`, `cognition`, `si_core`.
+
 Each subsystem stores its last-run timestamp in `memory/asi_heartbeat.json` for process-persistent state across cron ticks. The `tick()` method checks `is_due()` before executing — subsystems only run when their cadence timer has elapsed.
 
 ## Registered Tools
@@ -92,7 +96,7 @@ Each subsystem stores its last-run timestamp in `memory/asi_heartbeat.json` for 
 
 `asi_trigger` accepts a `capability` enum with 17 values (incl. `heartbeat`) and optional `params` dict. The `heartbeat` capability calls `get_heartbeat().tick(system=params.get('system'), force=params.get('force'))` to run the central ASI Heartbeat.
 
-`asi_status` now also shows the Heartbeat subsystem states (10 subsystems with their cadence and due-status).
+`asi_status` now also shows the Heartbeat subsystem states (**14** subsystems in `memory/asi_heartbeat.json` as of 2026-12-26, with their cadence and due-status).
 
 `asi_trigger` accepts a `capability` enum with 16 values and optional `params` dict. The `method_map` dict in the handler routes each capability to the correct ASICore method.
 
