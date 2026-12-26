@@ -5235,6 +5235,49 @@ async function ensureSearchEngine(): Promise<void> {
   }
 }
 
+// The in-app browser: one window of this app, start page = the local search
+// engine. Links open in the same window; Alt+Left/Right, F5 navigate.
+let amerBrowserWindow: BrowserWindow | null = null
+
+async function openAmerBrowserWindow(): Promise<void> {
+  await ensureSearchEngine()
+  if (amerBrowserWindow && !amerBrowserWindow.isDestroyed()) {
+    amerBrowserWindow.focus()
+    return
+  }
+  const win = new BrowserWindow({
+    autoHideMenuBar: true,
+    height: 900,
+    title: 'OpenAmer Browser',
+    webPreferences: { sandbox: true },
+    width: 1280
+  })
+  amerBrowserWindow = win
+  win.on('closed', () => {
+    amerBrowserWindow = null
+  })
+  win.webContents.setWindowOpenHandler(({ url }) => {
+    void win.loadURL(url)
+    return { action: 'deny' }
+  })
+  win.webContents.on('before-input-event', (event, input) => {
+    if (input.type !== 'keyDown') return
+    if (input.alt && input.key === 'Left' && win.webContents.canGoBack()) {
+      win.webContents.goBack()
+      event.preventDefault()
+    } else if (input.alt && input.key === 'Right' && win.webContents.canGoForward()) {
+      win.webContents.goForward()
+      event.preventDefault()
+    } else if (input.key === 'F5') {
+      win.webContents.reload()
+      event.preventDefault()
+    }
+  })
+  await win.loadURL(SEARCH_ENGINE_URL)
+}
+
+ipcMain.handle('openamer:browser:open', () => openAmerBrowserWindow())
+
 async function openAmerSearch(): Promise<void> {
   await ensureSearchEngine()
   openExternalUrl(SEARCH_ENGINE_URL)

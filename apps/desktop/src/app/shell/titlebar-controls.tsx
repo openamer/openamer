@@ -268,7 +268,18 @@ export function TitlebarControls({ leftTools = [], tools = [], onOpenSettings }:
         aria-label={t.shell.windowControls}
         className="fixed left-(--titlebar-controls-left) top-(--titlebar-controls-top) z-70 flex translate-y-0.5 flex-row items-center gap-x-1 pointer-events-auto select-none [-webkit-app-region:no-drag]"
       >
-        <img alt="OpenAmer" className="h-5 w-5 shrink-0 select-none" src={logoUrl} />
+        <button
+          aria-label="OpenAmer Browser"
+          className="shrink-0 rounded p-0.5 hover:bg-muted"
+          onClick={() => {
+            const api = (window as unknown as { openamerDesktop?: { openBrowser?: () => void } }).openamerDesktop
+            api?.openBrowser?.()
+          }}
+          title="OpenAmer Browser"
+          type="button"
+        >
+          <img alt="OpenAmer" className="h-5 w-5 shrink-0 select-none" src={logoUrl} />
+        </button>
 
         <LanguageSwitcher collapsed />
 

@@ -8,6 +8,7 @@ contextBridge.exposeInMainWorld('openamerDesktop', {
   openSessionWindow: (sessionId, opts) => ipcRenderer.invoke('openamer:window:openSession', sessionId, opts),
   openWindow: () => ipcRenderer.invoke('openamer:window:openInstance'),
   windowAction: action => ipcRenderer.invoke('openamer:window:action', action),
+  openBrowser: () => ipcRenderer.invoke('openamer:browser:open'),
   claimAmbientCue: key => ipcRenderer.invoke('openamer:ambient:claim', key),
   petOverlay: {
     // Main renderer → main process: window lifecycle + drag. `request` is
