@@ -46,7 +46,7 @@ If a skill is missing from this list but present in the repo, the catalog is reg
 
 | Skill | Description | Path |
 |-------|-------------|------|
-| [`asi-core`](/docs/user-guide/skills/bundled/asi-core/asi-core-asi-core) | Use for ASI Core: 5 tools, heartbeat, 12 subsystems, CLI. | `asi-core` |
+| [`asi-core`](/docs/user-guide/skills/bundled/asi-core/asi-core-asi-core) | Use for ASI Core: 5 tools, heartbeat, 14 subsystems, CLI. | `asi-core` |
 
 ## asi-identity
 

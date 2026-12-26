@@ -25,7 +25,9 @@ The following is the complete skill definition that OpenAmer loads when this ski
 
 # ASI Integration Architecture
 
-Class-level pattern for how ASI capabilities are built into OpenAmer: **native in-process tools, not standalone scripts**. All 104 cron jobs → 1 ASI Heartbeat with 10 subsystem pulses.
+> **Correction, measured 2026-12-26.** The September 2026 counts in this skill no longer match the machine: `memory/asi_heartbeat.json` holds **14** subsystems (not 10) and `cron/jobs.json` holds **178** jobs, **106** enabled (the heartbeat did not replace 104). The architecture guidance below is unchanged.
+
+Class-level pattern for how ASI capabilities are built into OpenAmer: **native in-process tools, not standalone scripts**. One ASI Heartbeat ticks **14** subsystems (`memory/asi_heartbeat.json`, measured 2026-12-26) and runs alongside the cron fleet (**178** jobs, **106** enabled).
 
 ## Core Rule
 
@@ -37,7 +39,7 @@ Class-level pattern for how ASI capabilities are built into OpenAmer: **native i
 4. Export 1-5 model-accessible tools (asi_status, asi_think, asi_learn, asi_remember, asi_trigger)
 5. Are part of the `asi` toolset in `toolsets.py`
 
-## Heartbeat Architecture (replaces 104 cron jobs)
+## Heartbeat Architecture (14 subsystems, measured 2026-12-26)
 
 Single `asi-heartbeat-tick` cron job (every 5 min) runs `scripts/asi_heartbeat.py` which calls `tools/asi/heartbeat.Heartbeat.tick()`. Each subsystem has its own cadence:
 
@@ -54,6 +56,8 @@ Single `asi-heartbeat-tick` cron job (every 5 min) runs `scripts/asi_heartbeat.p
 | infra | 30m | Browser, env-check, plugin loader, mesh daemon |
 | meta | 60m | Self-reflection, self-rewriter, metacognition, goal engine |
 
+The table lists 10 of the **14** subsystems recorded in `memory/asi_heartbeat.json`; the other four are `a2a_server`, `desktop`, `cognition`, `si_core` (measured 2026-12-26).
+
 State persisted in `memory/asi_heartbeat.json` (last_run per subsystem survives cron process restarts).
 
 ## Key Files
@@ -67,7 +71,7 @@ State persisted in `memory/asi_heartbeat.json` (last_run per subsystem survives 
 | `tools/asi/reasoning.py` | Recursive reasoning — wraps `scripts/training/reasoning_loop.py` |
 | `tools/asi/prediction.py` | Prediction validation — wraps `scripts/training/predict_validate.py` |
 | `tools/asi/improvement.py` | Self-improvement — wraps `scripts/training/self_improve.py` |
-| `tools/asi/heartbeat.py` | Zentraler Herzschlag mit 10 Subsystem-Pulsen |
+| `tools/asi/heartbeat.py` | Zentraler Herzschlag mit 14 Subsystem-Pulsen (2026-12-26) |
 | `scripts/asi_heartbeat.py` | Cron-Einstiegspunkt für den Heartbeat |
 | `toolsets.py` | `asi`-toolset registriert + Tools in `_OPENAMER_CORE_TOOLS` |
 
