@@ -46,6 +46,12 @@ jobs:
         with:
           node-version: 22
 
+      - name: Install Linux packaging tools
+        # electron-builder builds the .rpm through fpm, which needs rpmbuild;
+        # build-essential (make, g++) is already on the runner and node-pty is
+        # compiled there (no linux prebuild exists).
+        run: sudo apt-get update && sudo apt-get install -y rpm
+
       - name: Install dependencies
         run: npm ci
 
