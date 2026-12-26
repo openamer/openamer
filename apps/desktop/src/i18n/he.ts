@@ -801,7 +801,7 @@ export const he = defineLocale({
       webUseForExtract: 'להשתמש בתהליך',
       webUsedForSearch: 'מקור חיפוש',
       webUsedForExtract: 'מקור הוצאה',
-      loadingModels: 'Loading model catalog...',
+      loadingModels: 'טוען קטלוג מודל...',
       modelSectionTitle: 'מודל',
       modelInUse: 'בשימוש',
       modelDefault: 'ברירת מחדל',

@@ -2681,7 +2681,7 @@ ${mode} ಡಿಫಾಲ್ಟ್ ಅನ್ನು ಉಳಿಸಿಕೊಳ್ಳ�
     },
     oneTimeTitle: 'OpenAmer ಗೆ ಒಮ್ಮೆ ಇನ್ಸ್ಟಾಲ್ ಮಾಡಬೇಕು',
     unsupportedDesc: platform =>
-      `Automated first-launch install isn’t available on ${platform} yet. Open Terminal and run the command below, then relaunch this app. Subsequent launches will skip this step.`,
+      `ಅಳಿದು ಬರುವುದಿಲ್ಲ ${platform} ನಲ್ಲಿ. ಟರ್ಮಿನಲ್ ಅನ್ನು ತೆರೆಯಿ ಮತ್ತು ಕೆಳಗಿನ ಕಮಾಂಡ್ ಅನ್ನು ರನ್ ಮಾಡಿ, ಈ ಅಪ್‌ಲೋಡ್ ಅನ್ನು ಮತ್ತೆ ಪ್ರಾರಂಭಿಸಿ. ಮುಂದಿನ ಲೋಚನಗಳು ಈ ಹಂತವನ್ನು ತಪ್ಪಿಸುತ್ತವೆ.`,
     installCommand: 'ಇನ್ಸ್ಟಾಲ್ ಕಮಾಂಡ್',
     copyCommand: 'ಕಮಾಂಡ್ ನಕಲಿಸಿ',
     viewDocs: 'ಇನ್ಸ್ಟಾಲ್ ಡಾಕ್ಸ್ ವೀಕ್ಷಿಸಿ',

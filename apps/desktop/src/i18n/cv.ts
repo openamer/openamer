@@ -1327,7 +1327,8 @@ Deixa en blanc per mantenir el ${mode} per defecte.`,
         mono: 'Таса сӑрӑхӑл — минимум тата тӗсӗ',
         openamer: 'Стекло тӗсӗсем, OpenAmer кӑкӗн акцентсем',
         'openamer-2026': 'Сивлă тĕттĕм, тĕттĕмĕн пĕтĕм ăçташĕвсем, пĕллĕ композитор — 2026 стандарчĕ',
-        slate: 'Сивĕн кăва тăмăк — вăлт ăçĕçĕ тема'
+        slate: 'Сивĕн кăва тăмăк — вăлт ăçĕçĕ тема',
+        'openamer-2027': 'Кыçĕлĕ куçĕлĕ, оçĕнĕсĕнĕ сива, синьи сигнал — 2027 çĕçĕ'
       },
       themeSearchPlaceholder: 'Темă тăрăхĕр ăçташĕвĕрне VS Code Marketplace-та…',
       themeMarketplaceTag: 'VS Code Marketplace-тан'
