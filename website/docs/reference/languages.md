@@ -71,7 +71,7 @@ Generated 2026-12-26 from the repository. RTL = right-to-left script.
 | `ae` | Avesta | Avestan | 94% | 87% | LTR |
 | `ay` | Aymar aru | Aymara | 93% | 88% | LTR |
 | `az` | Azərbaycan | Azerbaijani | 93% | 97% | LTR |
-| `bm` | Bamanankan | Bambara | 95% | 81% | LTR |
+| `bm` | Bamanankan | Bambara | 95% | 76% | LTR |
 | `ba` | Башҡортса | Bashkir | 94% | 97% | LTR |
 | `eu` | Euskara | Basque | 93% | 97% | LTR |
 | `be` | Беларуская | Belarusian | 94% | 87% | LTR |

@@ -1189,7 +1189,7 @@ export const is = defineLocale({
     toggleToolset: label => `Kveikja/slökkva á verkfærasetti ${label}`,
     appliesToNewSessions: name => `${name} gildir fyrir nýjar lotur.`,
     failedToUpdate: name => `Ekki tókst að uppfæra ${name}`,
-    sortAlpha: 'A–Z',
+    sortAlpha: 'A–Ö',
     bulkUpdated: count => `Uppfært: ${count} ${count === 1 ? 'item' : 'items'} fyrir nýjar lotur.`,
     usageCount: count => `notað ${count}×`,
     emptyNoneFound: noun => `Engin ${noun} fundust`,
@@ -2568,7 +2568,7 @@ Skildu autt til að halda sjálfgefnu stillingunni ${mode}.`,
     settingUpTitle: 'Set upp OpenAmer Agent',
     finishingTitle: 'Kláruðum',
     failedDesc:
-      'One of the install steps failed. On Windows, this can happen if another OpenAmer CLI or desktop instance is running. Stop any running OpenAmer instances, then retry. Check the details below or the desktop log for the full transcript.',
+      'Eitt af uppsetningarskrefunum mistókst. Á Windows getur þetta gerst ef annað OpenAmer CLI-tilvik eða skjáborðstilvik er í gangi. Stöðvaðu öll OpenAmer-tilvik sem eru í gangi og reyndu aftur. Skoðaðu upplýsingarnar hér fyrir neðan eða skjáborðsloggið fyrir fulla uppskrift.',
     activeDesc:
       'Þetta er einstöð uppsetning. OpenAmer uppsetningarforritið er að hlaða niður nauðsynlegum skráum og stilla tölvunni þinni. Næstu rigningar munu sleppa þessu skrefi.',
     fetchingManifest: 'Sæki uppsetningarlysingu...',
