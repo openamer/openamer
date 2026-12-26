@@ -2374,155 +2374,155 @@ export const bn = defineLocale({
         },
         'write-tests': {
           body: 'এই পরিবর্তনের জন্য যে টেস্টগুলো অনুপস্থিত তা লিখুন, যার মধ্যে একটি ফিক্স করার আগে ফেইল করবে। সেগুলো চালান এবং আউটপুট দেখান।',
-          title: 'Write the missing tests'
+          title: 'মিসিং টেস্টগুলো লিখুন'
         },
         'find-bug': {
-          body: 'Find why [symptom] happens. Form one hypothesis at a time, prove or kill it with a measurement, and only then change code.',
-          title: 'Find the bug'
+          body: 'কেন [symptom] ঘটছে তা খুঁজে বের করুন। একবারে একটি হাইপোথিসিস তৈরি করুন, পরিমাপের মাধ্যমে তা প্রমাণ বা বাতিল করুন, এবং তারপরেই কোড পরিবর্তন করুন।',
+          title: 'বাগটি খুঁজে বের করুন'
         },
         'tighten-diff': {
-          body: 'Reduce this change to the smallest diff that solves the problem. List what you would leave out and why.',
-          title: 'Keep the diff small'
+          body: 'এই পরিবর্তনটিকে সমস্যা সমাধানের ক্ষুদ্রতম ডিফে (diff) নামিয়ে আনুন। আপনি কী বাদ দেবেন এবং কেন, তার তালিকা দিন।',
+          title: 'ডিফ ছোট রাখুন'
         },
         'scaffold-feature': {
-          body: 'Scaffold [feature] end to end: data model, entry point, tests and docs. Name every file you create.',
-          title: 'Scaffold a feature'
+          body: '[feature] এন্ড-টু-এন্ড স্ক্যাফোল্ড করুন: ডেটা মডেল, এন্ট্রি পয়েন্ট, টেস্ট এবং ডক্স। আপনার তৈরি করা প্রতিটি ফাইলের নাম লিখুন।',
+          title: 'একটি ফিচার স্ক্যাফোল্ড করুন'
         },
         'write-readme': {
-          body: 'Write a README for this project: what it does, how to run it, how to verify it works, and the known limits.',
-          title: 'Write the README'
+          body: 'এই প্রজেক্টের জন্য একটি README লিখুন: এটি কী করে, কীভাবে চালাতে হয়, কীভাবে কাজ করছে তা যাচাই করতে হয় এবং এর পরিচিত সীমাবদ্ধতাগুলো কী।',
+          title: 'README লিখুন'
         },
         'api-endpoint': {
-          body: 'Add an endpoint for [resource]: route, validation, error cases and a test per case. Follow the existing patterns.',
-          title: 'Add an endpoint'
+          body: '[resource]-এর জন্য একটি এন্ডপয়েন্ট যোগ করুন: রুট, ভ্যালিডেশন, এরর কেস এবং প্রতি কেসের জন্য একটি টেস্ট। বিদ্যমান প্যাটার্ন অনুসরণ করুন।',
+          title: 'একটি এন্ডপয়েন্ট যোগ করুন'
         },
         'ui-component': {
-          body: 'Build [component] with the existing primitives: states for loading, empty, error and full, plus keyboard access.',
-          title: 'Build a UI component'
+          body: 'বিদ্যমান প্রিমিতিভ ব্যবহার করে [component] তৈরি করুন: লোডিং, এম্পটি, এরর এবং ফুল স্টেট, সাথে কিবোর্ড অ্যাক্সেস।',
+          title: 'একটি UI কম্পোনেন্ট তৈরি করুন'
         },
         'sample-data': {
-          body: 'Generate realistic sample data for [entity]: 20 rows that expose the edge cases the UI must survive.',
-          title: 'Generate sample data'
+          body: '[entity]-এর জন্য বাস্তবসম্মত স্যাম্পল ডেটা তৈরি করুন: ২০টি রো যা সেই এজ কেসগুলোকে প্রকাশ করে যা UI-এর মোকাবিলা করতে হবে।',
+          title: 'স্যাম্পল ডেটা তৈরি করুন'
         },
         'rename-across': {
-          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
-          title: 'Rename across the codebase'
+          body: '[old name]-কে যেখানে যেখানে ব্যবহার করা হয়েছে সব জায়গায় [new name] করে রিনেম করুন, যার মধ্যে টেস্ট, ডক্স এবং কনফিগ অন্তর্ভুক্ত। এডিট করার আগে তালিকাটি দেখান।',
+          title: 'পুরো কোডবেসে রিনেম করুন'
         },
         'extract-function': {
-          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
-          title: 'Extract a function'
+          body: '[block]-কে একটি টেস্টসহ নামযুক্ত ফাংশনে এক্সট্রাক্ট করুন। আচরণ অভিন্ন রাখুন এবং নাম কেন সঠিক তা জানান।',
+          title: 'একটি ফাংশন এক্সট্রাক্ট করুন'
         },
         'migrate-api': {
-          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
-          title: 'Migrate to the new API'
+          body: '[call site]-কে [new API]-তে মাইগ্রেট করুন। আচরণের প্রতিটি পার্থক্যের তালিকা দিন এবং প্রতিটি টেস্ট দিয়ে কভার করুন।',
+          title: 'নতুন API-তে মাইগ্রেট করুন'
         },
         'update-deps': {
-          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
-          title: 'Update dependencies'
+          body: '[dependency]-কে সর্বশেষ সামঞ্জস্যপূর্ণ ভার্সনে আপডেট করুন, চেকগুলো চালান এবং কী ভেঙেছে তা জানান এবং তা ঠিক করার ডিফটি দেখান।',
+          title: 'ডিপেন্ডেন্সি আপডেট করুন'
         },
         'format-pass': {
-          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
-          title: 'Formatter-only pass'
+          body: '[path]-এ ফরম্যাটারটি একটি আলাদা কমিট হিসেবে চালান যাতে পরবর্তী আসল পরিবর্তনটি পাঠযোগ্য হয়। প্রমাণ করুন যে ডিফটি শুধুমাত্র ফরম্যাটিং সংক্রান্ত।',
+          title: 'শুধুমাত্র ফরম্যাটার পাস'
         },
         'tour-codebase': {
-          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
-          title: 'Tour the codebase'
+          body: 'আমাকে এই কোডবেসের একটি রিডিং ট্যুর দিন: পাঁচটি ফাইল যা এর বেশিরভাগ অংশ ব্যাখ্যা করে, সঠিক ক্রমে, প্রতিটির জন্য এক বাক্য করে।',
+          title: 'কোডবেস ট্যুর'
         },
         'teach-concept': {
-          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
-          title: 'Teach me the concept'
+          body: '[related thing] সম্পর্কে আমি যা জানি তা থেকে শুরু করে আমাকে [concept] শেখান, সাথে একটি বাস্তব উদাহরণ এবং একটি সম্ভাব্য ভুল (trap)।',
+          title: 'কনসেপ্টটি শেখান'
         },
         'trace-dataflow': {
-          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
-          title: 'Trace the data flow'
+          body: '[value] সিস্টেমের যেখানে প্রবেশ করে সেখান থেকে যেখানে এটি স্টোর এবং রেন্ডার হয় তা ট্রেস করুন। প্রতিটি ধাপের ফাইল এবং ফাংশনের নাম লিখুন।',
+          title: 'ডেটা ফ্লো ট্রেস করুন'
         },
         'quiz-me': {
-          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
-          title: 'Quiz me'
+          body: '[topic]-এর উপর আমাকে পাঁচটি প্রশ্ন করে কুইজ নিন যা ক্রমান্বয়ে কঠিন হবে, তারপর যেগুলোতে আমি ভুল করব সেগুলো ব্যাখ্যা করুন।',
+          title: 'আমাকে কুইজ নিন'
         },
         'reading-list': {
-          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
-          title: 'Curate a reading list'
+          body: '[topic]-এর উপর একটি সংক্ষিপ্ত রিডিং লিস্ট দিন: প্রথমে প্রাথমিক উৎসগুলো, প্রতিটির জন্য এটি কী উত্তর দেয় এবং কী দেয় না তা লিখুন।',
+          title: 'একটি রিডিং লিস্ট কিউরেট করুন'
         },
         'profile-hotpath': {
-          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
-          title: 'Profile the hot path'
+          body: '[path or function] প্রোফাইল করুন এবং সংখ্যার সাথে শীর্ষ তিনটি খরচের নাম লিখুন। পরিমাপটি পুনরাবৃত্তি না হওয়া পর্যন্ত কিছু পরিবর্তন করবেন না।',
+          title: 'হট পাথ প্রোফাইল করুন'
         },
         'reduce-tokens': {
-          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
-          title: 'Reduce token cost'
+          body: '[prompt or request]-এর টোকেন খরচ অর্ধেক করে ফেলুন যাতে উত্তরের পরিবর্তনকারী অংশগুলো হারিয়ে না যায়। আগের এবং পরের অবস্থা দেখান।',
+          title: 'টোকেন খরচ কমান'
         },
         'cache-plan': {
-          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
-          title: 'Add a cache'
+          body: '[call]-এর জন্য ক্যাশ ডিজাইন করুন: কী (key), ইনভ্যালিডেশন, স্টেলনেস রিস্ক এবং একটি টেস্ট যা প্রমাণ করে যে স্টেল রিড হতে পারে না।',
+          title: 'একটি ক্যাশ যোগ করুন'
         },
         'query-tuning': {
-          body: 'Make [query] faster and show the plan before and after. If the plan does not change, say so and stop.',
-          title: 'Tune the query'
+          body: '[query]-কে দ্রুততর করুন এবং আগের ও পরের প্ল্যান দেখান। যদি প্ল্যান পরিবর্তন না হয়, তবে তা জানান এবং থামুন।',
+          title: 'কুয়েরি টিউন করুন'
         },
         'bundle-size': {
-          body: 'Explain what made [bundle] grow by [size] and remove it without changing behaviour. Prove the size difference.',
-          title: 'Shrink the bundle'
+          body: '[bundle] কেন [size] পরিমাণ বেড়েছে তা ব্যাখ্যা করুন এবং আচরণ পরিবর্তন না করে এটি সরিয়ে ফেলুন। সাইজের পার্থক্য প্রমাণ করুন।',
+          title: 'বান্ডেল ছোট করুন'
         },
         'set-tone': {
-          body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
-          title: 'Set the tone'
+          body: 'এখন থেকে [tone, e.g. blunt and short] টোনে উত্তর দিন। কোড এবং কমিটগুলো ইংরেজিতে রাখুন।',
+          title: 'টোন সেট করুন'
         },
         'set-format': {
-          body: 'Answer with the result first, then at most three supporting lines. No preamble, no summary at the end.',
-          title: 'Set the answer format'
+          body: 'প্রথমে ফলাফল দিয়ে উত্তর দিন, তারপর সর্বোচ্চ তিনটি সাপোর্টিং লাইন। কোনো ভূমিকা বা শেষে কোনো সারসংক্ষেপ নয়।',
+          title: 'উত্তরের ফরম্যাট সেট করুন'
         },
         'define-boundaries': {
-          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
-          title: 'Define do and do not'
+          body: 'এই প্রজেক্টের জন্য এই নিয়মগুলো মনে রাখুন: সবসময় [do this], কখনোই [do that]। পুনরায় জিজ্ঞাসা না করেই এগুলো প্রয়োগ করুন।',
+          title: 'করণীয় এবং বর্জনীয় নির্ধারণ করুন'
         },
         'remember-context': {
-          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
-          title: 'Remember this context'
+          body: 'এটি স্থায়ী কনটেক্সট হিসেবে স্টোর করুন: [fact]। ভবিষ্যতে জিজ্ঞাসা না করেই এটি ব্যবহার করুন।',
+          title: 'এই কনটেক্সট মনে রাখুন'
         },
         'explain-my-style': {
-          body: 'Read my last messages and describe my working style in five points, then tell me what you should change to fit it.',
-          title: 'Read my style'
+          body: 'আমার শেষ মেসেজগুলো পড়ুন এবং আমার কাজের স্টাইল পাঁচটি পয়েন্টে বর্ণনা করুন, তারপর আমাকে জানান যে আমার সাথে খাপ খাইয়ে নিতে আপনার কী পরিবর্তন করা উচিত।',
+          title: 'আমার স্টাইল পড়ুন'
         },
         'release-checklist': {
-          body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
-          title: 'Release checklist'
+          body: '[version]-এর জন্য রিলিজ চেকলিস্ট লিখুন: কী যাচাই করা হয়েছে, কী শিপ হবে, কী ঘোষণা করা হবে এবং রোলব্যাক ট্রিগার কী।',
+          title: 'রিলিজ চেকলিস্ট'
         },
         'migration-plan': {
-          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
-          title: 'Migration plan'
+          body: '[change]-এর জন্য মাইগ্রেশন প্ল্যান লিখুন: ধাপের ক্রম, কোনটি নিরাপদে দুইবার চালানো যায় এবং প্রতিটি পর্যায় কীভাবে যাচাই করতে হয়।',
+          title: 'মাইগ্রেশন প্ল্যান'
         },
         'test-plan': {
-          body: 'Write the test plan for [feature]: the cases that matter, one test each, and which one you would write first.',
-          title: 'Test plan'
+          body: '[feature]-এর জন্য টেস্ট প্ল্যান লিখুন: গুরুত্বপূর্ণ কেসগুলো, প্রতিটির জন্য একটি টেস্ট, এবং আপনি প্রথমে কোনটি লিখবেন।',
+          title: 'টেস্ট পরিকল্পনা'
         },
         'risk-register': {
-          body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
-          title: 'Risk register'
+          body: '[plan]-এর ঝুঁকিগুলো সম্ভাবনা, প্রভাব এবং প্রতিটির জন্য সবচেয়ে কম খরচের প্রাথমিক সংকেতসহ তালিকা করুন।',
+          title: 'ঝুঁকি রেজিস্টার'
         },
         'rollback-plan': {
-          body: 'Write the rollback plan for [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
-          title: 'Rollback plan'
+          body: '[change]-এর জন্য রোলব্যাক পরিকল্পনা লিখুন: ফিরে যাওয়ার সঠিক ধাপ, কোন ডেটা সংরক্ষণ করতে হবে, এবং রোলব্যাক কাজ করেছে কীভাবে প্রমাণ করবেন।',
+          title: 'রোলব্যাক পরিকল্পনা'
         },
         'debug-repro': {
-          body: 'Build the smallest reproduction of [bug] and show it failing. No fix before the repro is reliable.',
-          title: 'Build a reproduction'
+          body: '[bug]-এর সবচেয়ে ছোট পুনরুৎপাদন তৈরি করুন এবং এটি ব্যর্থ হচ্ছে দেখান। পুনরুৎপাদন নির্ভরযোগ্য হওয়ার আগে সমাধান করবেন না।',
+          title: 'একটি পুনরুৎপাদন তৈরি করুন'
         },
         'read-stacktrace': {
-          body: 'Read this stack trace, name the first frame that belongs to us, and say what state the code was in at that point.',
-          title: 'Read the stack trace'
+          body: 'এই স্ট্যাক ট্রেসটি পড়ুন, আমাদের অন্তর্গত প্রথম ফ্রেমের নাম বলুন, এবং সেই সময়ে কোড কোন অবস্থায় ছিল বলুন।',
+          title: 'স্ট্যাক ট্রেসটি পড়ুন'
         },
         'flaky-test': {
-          body: 'Find out why [test] is flaky: is it timing, shared state or the environment? Report the evidence, then fix the cause.',
-          title: 'Tame a flaky test'
+          body: '[test] কেন ফ্লেকি তা খুঁজে বের করুন: এটি কি টাইমিং, শেয়ারড স্টেট নাকি পরিবেশ? প্রমাণ দিন, তারপর কারণ ঠিক করুন।',
+          title: 'একটি ফ্লেকি টেস্ট সামলান'
         },
         'env-diff': {
-          body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
-          title: 'Compare environments'
+          body: 'যে পরিবেশে [thing] কাজ করে এবং যে পরিবেশে এটি ব্যর্থ হয় তা তুলনা করুন: সংস্করণ, পাথ, পরিবেশ ভেরিয়েবল, অনুমতি।',
+          title: 'পরিবেশ তুলনা করুন'
         },
         'recover-state': {
-          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
-          title: 'Recover a broken state'
+          body: 'এই অবস্থাটি ভাঙা: [symptom]। কী এখনও অক্ষত আছে তা নির্ধারণ করুন, এর ব্যাকআপ নিন, তারপর একবারে একটি যাচাইযোগ্য ধাপে মেরামত করুন।',
+          title: 'ভাঙা অবস্থা পুনরুদ্ধার করুন'
         }
       }
     }

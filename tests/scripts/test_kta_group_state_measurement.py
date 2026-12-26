@@ -120,10 +120,18 @@ def test_arm_flags_a_saturated_target(tmp_path, monkeypatch):
 
 
 def test_arm_fits_the_cron_slot(tmp_path, monkeypatch):
-    """3 lengths x 3 seeds x 3 arms must stay inside one */30 cron slot."""
+    """3 lengths x 3 seeds x 3 arms must stay inside one */30 cron slot.
+
+    The slot is 1800 s. Measured 2026-12-26 on this laptop: 14.7 s isolated and
+    29 s with six copies of the same test running at once. The limit was 120 s,
+    which the nightly suite tripped once while nine workers were also running
+    16000 other tests (the whole file took 637 s that night) -- that is runner
+    contention, not an arm that outgrew the slot. 300 s keeps a 10x margin over
+    the loaded measurement and still leaves five sixths of the slot free.
+    """
     import group_state_engine as engine
 
     monkeypatch.setattr(engine, "DEFAULT_DIR", str(_models(tmp_path)))
     t0 = time.time()
     kta.experiment_group_state()
-    assert time.time() - t0 < 120
+    assert time.time() - t0 < 300

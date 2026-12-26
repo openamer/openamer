@@ -982,7 +982,7 @@ export const na = defineLocale({
       },
       prefixes: {
         browser: 'Browsa',
-        web: 'Web'
+        web: 'Internet'
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,
@@ -2935,7 +2935,7 @@ Muri i addressi long keke ${mode} defalt.`,
         },
         'sample-data': {
           body: 'Generate realistic sample data nao [entity]: 20 rows nao expose edge cases UI must survive.',
-          title: 'Generate sample data'
+          title: 'Kōmā data sample'
         },
         'rename-across': {
           body: 'Rename [old name] to [new name] everywhere e used, including tests, docs ani config. Show list before editing.',
@@ -2951,7 +2951,7 @@ Muri i addressi long keke ${mode} defalt.`,
         },
         'update-deps': {
           body: 'Update [dependency] to newest compatible version, run checks, ani report eta e broke with diff eta e fix.',
-          title: 'Update dependencies'
+          title: 'Kōmā wōnō dependencies'
         },
         'format-pass': {
           body: 'Run formatter on [path] as separate commit so next real change e readable. Prove diff e formatting only.',

@@ -71,9 +71,17 @@ def _load_yaml_flat(path: Path) -> dict[str, str]:
     return flatten(data)
 
 
+# One literal = one value. The old pattern scanned the raw file for anything
+# between two single quotes, so a multi-line template literal broke into
+# fragments such as ",\n      " that ALSO exist in en.ts -- and each fragment was
+# counted as an untranslated string. Measured 2026-12-26: 125 freshly translated
+# torbeski lines moved the reported share from 95.7% down to 75.1%.
+_LITERAL_RE = re.compile(r"`((?:[^`\\]|\\.)*)`|'((?:[^'\\]|\\.)*)'")
+
+
 def _ts_strings(path: Path) -> list[str]:
     text = path.read_text(encoding="utf-8")
-    return re.findall(r"'((?:[^'\\]|\\.)*)'", text)
+    return [tpl if tpl else sq for tpl, sq in _LITERAL_RE.findall(text)]
 
 
 def collect() -> dict:
