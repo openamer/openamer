@@ -9574,7 +9574,9 @@ ipcMain.handle('openamer:connection-config:oauth-login', async (_event, rawUrl) 
   if (strategy === 'native') {
     try {
       const tokens = await runNativeLogin(baseUrl, {
-        openExternal: url => openExternalUrl(url),
+        openExternal: async url => {
+          openExternalUrl(url)
+        },
         postJson: (url, body, opts) => postJsonNoAuth(url, body, opts),
         rememberLog
       })
