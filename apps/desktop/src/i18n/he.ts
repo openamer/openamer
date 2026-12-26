@@ -490,7 +490,8 @@ export const he = defineLocale({
         mono: 'גווני אפור נקיים — מינימלי וממוקד',
         openamer: 'גוני ניטרליים זכוכיתיים עם הדגשות כחולות של OpenAmer',
         'openamer-2026': 'גווני אפור ניטרליים, פעולות כמעט שחורות, מרכיב גלי פילים — התקן של 2026',
-        slate: 'כחול אפור קר — ערכת נושא ממוקדת למפתחים'
+        slate: 'כחול אפור קר — ערכת נושא ממוקדת למפתחים',
+        'openamer-2027': 'קנבס נייר בשכבות, שחור אובסידיאן, אות כחול אחד — הסטנדרט של 2027'
       },
       themeSearchPlaceholder: 'חפש בערכות הנושא שלך או ב-VS Code Marketplace…',
       themeMarketplaceTag: 'מ-VS Code Marketplace'
@@ -800,7 +801,7 @@ export const he = defineLocale({
       webUseForExtract: 'להשתמש בתהליך',
       webUsedForSearch: 'מקור חיפוש',
       webUsedForExtract: 'מקור הוצאה',
-      loadingModels: 'טוען פורטל 모델...',
+      loadingModels: 'Loading model catalog...',
       modelSectionTitle: 'מודל',
       modelInUse: 'בשימוש',
       modelDefault: 'ברירת מחדל',
@@ -940,7 +941,7 @@ export const he = defineLocale({
       moaDesc:
         'הגדר presets בעלי שם שיופיעו כמודלים תחת הספק Mixture of Agents. האגרגטור הוא המודל הפעיל - הוא מריץ כל שלב בלול הכלים, ורוב עלות ההרצה מחויבת לספק שלו.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} משימת עזר${count === 1 ? '' : 's'} (${names}) עדיין פועלת על ${provider}, לא המודל הראשי שלך.`,
       otherProviders: 'ספקים אחרים',
       setDefault: 'הגדר כברירת מחדל',
       addPreset: 'הוסף preset',

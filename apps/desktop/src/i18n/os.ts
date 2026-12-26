@@ -516,7 +516,8 @@ export const os = defineLocale({
         mono: 'Цӕвӕг сӕрӕгъ — минимум ӕм тӕрӕк',
         openamer: 'Стекӕлӕ сӕрӕгъ ӕм OpenAmer бӕстӕг акцентӕ',
         'openamer-2026': 'Дымышджыг сӕргъӕн, цӕгъуыг фыцӕм, таблеткӕ-композитор — 2026-ӕм стандарт',
-        slate: 'Хуи слейт кӕабдз — фокусӕм ӕм разработчики'
+        slate: 'Хуи слейт кӕабдз — фокусӕм ӕм разработчики',
+        'openamer-2027': 'Фæлтæрджын гæзæм канвас, обсидиан тар, иу цъæх сигнал — 2027 азы стандарт'
       },
       themeSearchPlaceholder: 'Ищы твои темæ-æмæй VS Code Marketplace-ы…',
       themeMarketplaceTag: 'VS Code Marketplace-æй'
@@ -871,7 +872,7 @@ export const os = defineLocale({
       moaDesc:
         'Нымайтæ пресеттæ настрани, кӕтӕрӕн моделлæ хуись у «Mixture of Agents» провайдеры асты. Агрегатор — ныббæр модел: у него иу æрвæзаг фыцӕм, иу-иуæг табухæгæй, и сӕвгъуыр хуидгӕни у биллинг ег провайдеры.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} æххуысгæнæг хæслæвæрд ${count === 1 ? '' : 's'} (${names}) ноджы архайы ${provider}-ы, нæ дæ сæйраг модель.`,
       otherProviders: 'ӕмдæ провайдертæ',
       setDefault: 'Тауиагъуы',
       addPreset: 'Пресета бадтæ',
@@ -1879,9 +1880,9 @@ export const os = defineLocale({
     },
     deliveryLabels: {
       local: 'Фыс десктоп',
-      telegram: 'Телеграм',
-      discord: 'Дискорд',
-      slack: 'Слак',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'Электрон пост'
     },
     scheduleLabels: {

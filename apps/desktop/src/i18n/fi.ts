@@ -535,7 +535,8 @@ export const fi = defineLocale({
         mono: 'Puhdas harmaasävy — minimaalinen ja keskittynyt',
         openamer: 'Lasi-tyyliset neutraalit OpenAmerin sinisillä korostuksilla',
         'openamer-2026': 'Neutraaleja harmaita, lähes mustia toimintoja, pilleriä soittaja — 2026:n standardi',
-        slate: 'Viileä lohikäärme sininen — keskittynyt kehittäjäteema'
+        slate: 'Viileä lohikäärme sininen — keskittynyt kehittäjäteema',
+        'openamer-2027': 'Kerroksittainen paperikangas, obsidiaaninmusta, yksi sininen signaali — vuoden 2027 standardi'
       },
       themeSearchPlaceholder: 'Etsi teemat tai VS Code Marketplace…',
       themeMarketplaceTag: 'VS Code Marketplace -lähteestä'
@@ -880,7 +881,7 @@ export const fi = defineLocale({
       moaDesc:
         'Määritä nimettyjä esiasetuksia, jotka näkyvät malleina Agenttien sekoituksen tarjoajan alla. Aggregaattori on toimiva malli - se suorittaa jokaisen työkalun silmukan askeleen ja suurin osa suorituskustannuksista laskutetaan tarjoajalle.',
       staleAux: (count, names, provider) =>
-        `${count} ${count === 1 ? 'tehtävä' : 'tehtävät'} (${names}) suoritetaan edelleen ${provider}:lla, ei päämallillasi.`,
+        `${count} ${count === 1 ? 'tehtävä' : 'tehtävät'} (${names}) toimii yhä kohteessa ${provider}, ei päämallissasi.`,
       otherProviders: 'muita tarjoajia',
       setDefault: 'Aseta oletus',
       addPreset: 'Lisää esiasetus',

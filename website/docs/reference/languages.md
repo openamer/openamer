@@ -53,7 +53,7 @@ A new language is done when its catalog differs from English, the desktop
 
 ## The full list
 
-Generated 2026-12-25 from the repository. RTL = right-to-left script.
+Generated 2026-12-26 from the repository. RTL = right-to-left script.
 
 | Code | Language | English | CLI | Desktop | Dir |
 |---|---|---|---|---|---|
@@ -66,7 +66,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `ar` | العربية | Arabic | 96% | 99% | RTL |
 | `an` | Aragonés | Aragonese | 91% | 89% | LTR |
 | `hy` | Հայերեն | Armenian | 95% | 97% | LTR |
-| `as` | অসমীয়া | Assamese | 95% | 77% | LTR |
+| `as` | অসমীয়া | Assamese | 95% | 76% | LTR |
 | `av` | Авар | Avaric | 94% | 90% | LTR |
 | `ae` | Avesta | Avestan | 94% | 87% | LTR |
 | `ay` | Aymar aru | Aymara | 93% | 88% | LTR |
@@ -175,7 +175,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `nb` | Norwegian Bokmal | Norwegian Bokmal | 94% | 97% | LTR |
 | `nn` | Norwegian Nynorsk | Norwegian Nynorsk | 93% | 97% | LTR |
 | `oc` | Occitan | Occitan | 94% | 85% | LTR |
-| `oj` | Anishinaabemowin | Ojibwa | 91% | 85% | LTR |
+| `oj` | Anishinaabemowin | Ojibwa | 91% | 88% | LTR |
 | `or` | ଓଡ଼ିଆ | Oriya | 94% | 87% | LTR |
 | `om` | Afaan Oromoo | Oromo | 94% | 81% | LTR |
 | `os` | Ирон | Ossetian | 95% | 97% | LTR |
@@ -184,7 +184,7 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `fa` | فارسی | Persian | 95% | 99% | RTL |
 | `pl` | Polski | Polish | 93% | 98% | LTR |
 | `pt` | Português | Portuguese | 95% | 98% | LTR |
-| `pa` | ਪੰਜਾਬੀ | Punjabi | 91% | 80% | LTR |
+| `pa` | ਪੰਜਾਬੀ | Punjabi | 91% | 79% | LTR |
 | `qu` | Runa Simi | Quechua | 95% | 83% | LTR |
 | `ro` | Română | Romanian | 92% | 98% | LTR |
 | `rm` | Rumantsch | Romansh | 92% | 84% | LTR |
@@ -212,13 +212,13 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `sv` | Svenska | Swedish | 94% | 98% | LTR |
 | `tl` | Tagalog | Tagalog | 91% | 96% | LTR |
 | `ty` | Reo Tahiti | Tahitian | 96% | 92% | LTR |
-| `tg` | Тоҷикӣ | Tajik | 94% | 97% | LTR |
+| `tg` | Тоҷикӣ | Tajik | 94% | 73% | LTR |
 | `ta` | தமிழ் | Tamil | 94% | 97% | LTR |
 | `tt` | Татарча | Tatar | 95% | 97% | LTR |
 | `te` | తెలుగు | Telugu | 95% | 97% | LTR |
 | `th` | ไทย | Thai | 95% | 99% | LTR |
 | `bo` | བོད་སྐད | Tibetan | 94% | 97% | LTR |
-| `ti` | ትግርኛ | Tigrinya | 95% | 96% | LTR |
+| `ti` | ትግርኛ | Tigrinya | 95% | 97% | LTR |
 | `to` | Lea faka-Tonga | Tonga | 94% | 89% | LTR |
 | `torbeski` | Torbeški | Torbeški | 95% | 76% | LTR |
 | `zh-hant` | 繁體中文 | Traditional Chinese | 96% | 99% | LTR |
@@ -227,19 +227,19 @@ Generated 2026-12-25 from the repository. RTL = right-to-left script.
 | `tr` | Türkçe | Turkish | 93% | 76% | LTR |
 | `tk` | Türkmençe | Turkmen | 94% | 76% | LTR |
 | `tw` | Twi | Twi | 96% | 86% | LTR |
-| `uk` | Українська | Ukrainian | 95% | 76% | LTR |
+| `uk` | Українська | Ukrainian | 95% | 90% | LTR |
 | `ur` | اردو | Urdu | 94% | 97% | RTL |
 | `ug` | ئۇيغۇرچە | Uyghur | 96% | 97% | RTL |
 | `uz` | Oʻzbekcha | Uzbek | 95% | 87% | LTR |
 | `ve` | Tshivenḓa | Venda | 96% | 77% | LTR |
 | `vi` | Tiếng Việt | Vietnamese | 95% | 99% | LTR |
-| `vo` | Volapük | Volapuk | 96% | 96% | LTR |
+| `vo` | Volapük | Volapuk | 96% | 97% | LTR |
 | `wa` | Walon | Walloon | 96% | 85% | LTR |
 | `cy` | Cymraeg | Welsh | 93% | 83% | LTR |
 | `fy` | Frysk | Western Frisian | 93% | 75% | LTR |
 | `wo` | Wolof | Wolof | 96% | 71% | LTR |
 | `xh` | isiXhosa | Xhosa | 95% | 97% | LTR |
-| `yi` | ייִדיש | Yiddish | 96% | 73% | RTL |
+| `yi` | ייִדיש | Yiddish | 96% | 75% | RTL |
 | `yo` | Yorùbá | Yoruba | 96% | 80% | LTR |
 | `za` | Vahcuengh | Zhuang | 96% | 76% | LTR |
 | `zu` | isiZulu | Zulu | 95% | 97% | LTR |

@@ -528,7 +528,8 @@ export const ab = defineLocale({
         mono: 'Ацәаҿыц ацәаҿыц — минимал',
         openamer: 'Стекло ацәаҿыц OpenAmer ацәаҿыц',
         'openamer-2026': 'Ацәаҿыц ацәаҿыц — 2026 стандарт',
-        slate: 'Холодный сланцевый синий — целеустремлённая тема для разработчиков'
+        slate: 'Холодный сланцевый синий — целеустремлённая тема для разработчиков',
+        'openamer-2027': 'Ақәаҭ аҧарҿақәа змоу аканвас, обсидиан абара, акы ажәҩа сигнал — 2027 астандарт'
       },
       themeSearchPlaceholder: 'Поиск ваших тем или в VS Code Marketplace…',
       themeMarketplaceTag: 'Из VS Code Marketplace'
@@ -2535,10 +2536,10 @@ export const ab = defineLocale({
         },
         'reduce-tokens': {
           body: 'Сократи расход токенов на [prompt or request] вдвое, не потеряв части, которые меняют ответ. Покажи, как было и как стало.',
-          title: 'Reduce token cost'
+          title: 'Кәаԥш токен аҭыԥ'
         },
         'cache-plan': {
-          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
+          body: 'Проект [call] кэш: ключ, инвалидация, устаревание хару зы и тест, зытеизаахуа устаревший чтение зыхьаӡ ира зиӡ.',
           title: 'Кэш-ды қосу'
         },
         'query-tuning': {
@@ -2590,24 +2591,24 @@ export const ab = defineLocale({
           title: 'Қайтару жоспары'
         },
         'debug-repro': {
-          body: 'Build the smallest reproduction of [bug] and show it failing. No fix before the repro is reliable.',
-          title: 'Build a reproduction'
+          body: 'Создай [bug] ицҳауеит ыҟоуп репродукция и покажи, зытеизаахуа зыфэгъу. Ремонт ира зиӡ, пока репродукция ишъхьэкӏа зегьыпш.',
+          title: 'Создай репродукция'
         },
         'read-stacktrace': {
-          body: 'Read this stack trace, name the first frame that belongs to us, and say what state the code was in at that point.',
-          title: 'Read the stack trace'
+          body: 'Прочти стек трассе, назови первый кадр, зытеи зыбла ира зыпыт, и скажи, зытеи код зыхэыпш уаҩ.',
+          title: 'Прочти стек трассе'
         },
         'flaky-test': {
-          body: 'Find out why [test] is flaky: is it timing, shared state or the environment? Report the evidence, then fix the cause.',
-          title: 'Tame a flaky test'
+          body: 'Выясни, зытеи [test] хаоса ира зыпыт: тайминг и, общий уаҩ и, среда и? Сообщи доказательства, затем исправь причину.',
+          title: 'Укроти хаоса тест'
         },
         'env-diff': {
-          body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
-          title: 'Compare environments'
+          body: 'Сравни среда, зытеи [thing] ихагъу, с зытеи зыфэгъу: версии, пути, переменные среды, права.',
+          title: 'Сравни среды'
         },
         'recover-state': {
-          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
-          title: 'Recover a broken state'
+          body: 'Этот уаҩ сломан: [symptom]. Определи, зытеи еще цел, сделай резервную копию, затем исправляй по одному проверяемому шагу.',
+          title: 'Восстанови сломанный уаҩ'
         }
       }
     }

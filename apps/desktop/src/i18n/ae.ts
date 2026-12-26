@@ -179,7 +179,8 @@ export const ae = defineLocale({
         mono: '𐬀𐬀𐬀 𐬀𐬀𐬀𐬀 — 𐬀𐬀𐬀𐬀 𐬀𐬀𐬀',
         openamer: '𐬀𐬀𐬀 𐬀𐬀𐬀 𐬀𐬀𐬀 OpenAmer 𐬀𐬀𐬀',
         'openamer-2026': 'Dārmani sēyā, sēyā-čīrā kār, pill composer — 2026 standard',
-        slate: 'Slat blue — vīžākāna tāžan'
+        slate: 'Slat blue — vīžākāna tāžan',
+        'openamer-2027': 'Papīr paiti.štāta kanvas, obsidiān təməh, aēuuō axšaēnō nišān — 2027 paiti.dāta.'
       },
       themeSearchPlaceholder: 'Tāžan-ēkāna yēkā anō yēkā VS Code Marketplace…',
       themeMarketplaceTag: 'VS Code Marketplace-ēzi'

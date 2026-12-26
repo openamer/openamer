@@ -654,7 +654,8 @@ export const cu = defineLocale({
         mono: 'Чиста сѣростъ — просто и събрано',
         openamer: 'Стекльны нейтралы съ синими украшеньми OpenAmer',
         'openamer-2026': 'Нейтральныи серыи, почти черныи действия, капсульныи составитель — стандарт 2026 года',
-        slate: 'Прохладныи сине-серыи — сосредоточенная тема разработчика'
+        slate: 'Прохладныи сине-серыи — сосредоточенная тема разработчика',
+        'openamer-2027': 'Слоисто хартиѥно платно, обсидианьска тъмнина, единъ синъ сигналъ — образьць 2027'
       },
       themeSearchPlaceholder: 'Ищите свои темы или в VS Code Marketplace…',
       themeMarketplaceTag: 'Из VS Code Marketplace'
@@ -1798,9 +1799,9 @@ export const cu = defineLocale({
     count: count => `${count} ${count === 1 ? 'job' : 'jobs'}`,
     deliveryLabels: {
       local: 'Сей стол',
-      telegram: 'Телеграмъ',
-      discord: 'Дискордъ',
-      slack: 'Слакъ',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'Електронна почта'
     },
     scheduleLabels: {
@@ -2266,7 +2267,7 @@ export const cu = defineLocale({
           title: 'Устрои мой день'
         },
         'summarize-thread': {
-          body: 'Сведи беседу сию: решения, вопросы нерешенныя, и что будет随后. Сократи до 150 слов.',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'Сведи сию нить'
         },
         'draft-reply': {

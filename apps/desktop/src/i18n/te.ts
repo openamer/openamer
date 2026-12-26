@@ -484,7 +484,8 @@ export const te = defineLocale({
         mono: 'స్వచ్ఛమైన గ్రేస్కేల్ — కనిష్టమైనది, దృష్టి పెట్టుకున్నది',
         openamer: 'గ్లాస్ న్యూట్రల్స్, OpenAmer నీలి ఆక్సెంట్లతో',
         'openamer-2026': 'న్యూట్రల్ గ్రేలు, సమీప-నల్ల చర్యలు, పిల్ కంపోజర్ — 2026 ప్రమాణం',
-        slate: 'కూల్ స్లేట్ బ్లూ — ఫోకస్ చేసిన డెవలపర్ థీమ్'
+        slate: 'కూల్ స్లేట్ బ్లూ — ఫోకస్ చేసిన డెవలపర్ థీమ్',
+        'openamer-2027': 'పొరలుగా ఉన్న కాగితపు కాన్వాస్, అబ్సిడియన్ చీకటి, ఒకే నీలి సంకేతం — 2027 ప్రమాణం'
       },
       themeSearchPlaceholder: 'మీ థీమ్‌లను లేదా VS Code Marketplace‌ను వెతకండి…',
       themeMarketplaceTag: 'VS Code Marketplace నుండి'
@@ -830,7 +831,7 @@ export const te = defineLocale({
       moaDesc:
         'Mixture of Agents ప్రైవైడర్ కింద మోడల్‌లుగా కనిపించే పేరు పెట్టిన ప్రిసెట్‌లను కాన్ఫిగర్ చేయండి. యాగ్రిగేటర్ యాక్టింగ్ మోడల్ — ఇది టూల్ లూప్‌లోని ప్రతి దశను నడిపిస్తుంది, మరియు రన్ కాస్ట్‌లో చాలా భాగం దాని ప్రైవైడర్‌కు బిల్ అవుతుంది.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} సహాయక పని${count === 1 ? '' : 's'} (${names}) ఇప్పటికీ ${provider}పై నడుస్తుంది, మీ ప్రధాన మోడల్‌పై కాదు.`,
       otherProviders: 'ఇతర ప్రైవైడర్లు',
       setDefault: 'డిఫాల్ట్‌గా సెట్ చేయండి',
       addPreset: 'ప్రిసెట్ జోడించండి',
@@ -1780,9 +1781,9 @@ ${mode} డిఫాల్ట్‌ను ఉంచడానికి ఖాళ�
     },
     deliveryLabels: {
       local: 'ఈ డెస్క్టాప్',
-      telegram: 'టెలిగ్రామ్',
-      discord: 'డిస్కార్డ్',
-      slack: 'స్లాక్',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'ఇమెయిల్'
     },
     scheduleLabels: {
@@ -3343,7 +3344,7 @@ ${mode} డిఫాల్ట్‌ను ఉంచడానికి ఖాళ�
     skillCommandsAvailable: count => `${count} నైపుణ్య ఆదేశాలు అందుబాటులో ఉన్నాయి.`,
     warningLine: message => `హెచ్చరిక: ${message}`,
     yoloSystem: active => `ఈ సెషన్‌కు YOLO ${active ? 'on' : 'off'}`,
-    yoloTitle: 'YOLO',
+    yoloTitle: 'యోలో',
     yoloToggleFailed: 'YOLO మార్చలేదు',
     profileStatus: current =>
       `ప్రొఫైల్: ${current}. మరో ప్రొఫైల్‌లో చాట్ ప్రారంభించడానికి /ప్రొఫైల్ <పేరు> లేదా "కొత్త సెషన్" ఎంపికను ఉపయోగించండి.`,

@@ -512,7 +512,8 @@ export const ky = defineLocale({
         mono: 'Таза боз түстөр — минималдуу жана көңүл топтоочу',
         openamer: 'Айнек сымал нейтралдар, OpenAmer көк акценттери менен',
         'openamer-2026': 'Бейтүш түстөр, кара жакындагы аракеттер, таблеткалуу композитор — 2026 стандарты',
-        slate: 'Салкын көк-сүр — ишчиге багытталган тема'
+        slate: 'Салкын көк-сүр — ишчиге багытталган тема',
+        'openamer-2027': 'Катмарлуу кагаз кенеп, обсидиан караңгы, бир көк сигнал — 2027 стандарты'
       },
       themeSearchPlaceholder: "Темаларыңызды же VS Code Marketplace'те издөө…",
       themeMarketplaceTag: "VS Code Marketplace'тен"
@@ -1827,9 +1828,9 @@ export const ky = defineLocale({
     deliveryLabels: {
       local: 'Бул жумушчу стол',
       email: 'Электрондук почта',
-      telegram: 'Телеграм',
-      discord: 'Дискорд',
-      slack: 'Слэк'
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack'
     },
     days: {
       '0': 'Жекшемби',

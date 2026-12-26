@@ -343,7 +343,8 @@ export const tg = defineLocale({
         mono: 'Хокистарии тоза — содда ва мутамарказ',
         openamer: 'Нейтралҳои шишагӣ бо аксентҳои кабуди OpenAmer',
         'openamer-2026': 'Хокистарии бетараф, амалҳои қариб сиёҳ, композери ҳаббӣ — стандарти 2026',
-        slate: 'Кабуди шиферии сард — мавзӯи мутамаркази барномасоз'
+        slate: 'Кабуди шиферии сард — мавзӯи мутамаркази барномасоз',
+        'openamer-2027': 'Кабаси қоғази қабатӣ, торикии обсидиан, як сигнали кабуд — стандарти 2027'
       },
       themeSearchPlaceholder: 'Мавзӯъҳои худ ё VS Code Marketplace-ро ҷустуҷӯ кунед…',
       themeMarketplaceTag: 'Аз VS Code Marketplace'
@@ -682,15 +683,15 @@ export const tg = defineLocale({
       otherProviders: 'Провайдерҳои дигар',
       disconnect: 'Ҷудокардан',
       disconnectInTerminal: 'Қатъ кардани пайваст (фармони тозакуниро дар терминал иҷро мекунад)',
-      removeConfirm: provider => `Ҳذف кардани ${provider}?`,
+      removeConfirm: provider => `Remove ${provider}?`,
       removeExternalGeneric: provider => `${provider} бо CLI-и худ идора мешавад — онро аз ҳамон ҷо нест кунед.`,
       removeKeyManaged: provider => `${provider} тавассути калиди API танзим мешавад. Онро аз Калидҳои API нест кунед.`,
       removeTerminalConfirm: (provider, command) =>
         `Пайвасти ${provider}-ро қатъ кунед? Ин фармони "${command}"-ро дар терминал барои тоза кардани маълумоти ҳувият иҷро мекунад.`,
       removeTerminalRunning: provider => `Иҷрои қатъи пайвасти ${provider} дар терминал…`,
-      removedTitle: 'Ҳисоб ҳذف шуд',
+      removedTitle: 'Account removed',
       removedMessage: provider => `${provider} нест карда шуд.`,
-      failedRemove: provider => `Натавонист ${provider}-ро ҳذف кунад`,
+      failedRemove: provider => `Could not remove ${provider}`,
       noProviderKeys: 'Калидҳои API-и провайдер мавҷуд нест.',
       searchKeys: 'Ҷустуҷӯи провайдерҳо…',
       noKeysMatch: 'Ҳеҷ як провайдер ба ҷустуҷӯи шумо мувофиқат намекунад.',
@@ -723,13 +724,13 @@ export const tg = defineLocale({
       emptyArchivedTitle: 'Ҳеҷ чиз дар архив нест',
       emptyArchivedDesc: 'Барои пинҳон кардани чат, онро ба архив фиристед.',
       unarchive: 'Баргардонидан аз архив',
-      deletePermanently: 'Ҳатмиan ҳذف кунед',
+      deletePermanently: 'Delete permanently',
       messages: count => `${count} ${count === 1 ? 'message' : 'messages'}`,
       restored: 'Барқарор шуд',
-      deleteConfirm: title => `Чат "${title}"-ро ҳамешагуна ҳذف кунед? Ин амалро бебозгашт аст.`,
+      deleteConfirm: title => `Permanently delete "${title}"? This cannot be undone.`,
       autoArchiveTitle: 'Архивкунии автоматии чатҳои беистифода',
       autoArchiveDesc:
-        'Чатҳоеро, ки муддати тӯлонӣ истифода накардаед, ба таври автоматикӣ архив кунед. Чатҳои такяшуда (pinned) ҳеҷ гоҳ архив намешаванд ва ҳеҷ чиз ҳذف намешавад — чатҳои архивӣ танҳо ба ин ҷо интиқол меёбанд.',
+        "Automatically archive chats you haven't touched in a while. Pinned chats are never archived, and nothing is deleted — archived chats just move here.",
       autoArchiveDaysLabel: 'Архив пас аз',
       autoArchiveDaysUnit: 'рӯзҳои бефаъолӣ',
       defaultsTo: label => `Қимати пешфарз ${label} аст.`
@@ -793,9 +794,9 @@ export const tg = defineLocale({
       savedMessage: key => `${key} навсозӣ шуд.`,
       removedMessage: key => `${key} хориҷ карда шуд.`,
       failedSave: key => `Захира кардани ${key} ноком шуд`,
-      failedRemove: key => `Ҳذف кардани ${key} ноком шуд`,
+      failedRemove: key => `Failed to remove ${key}`,
       failedReveal: key => `Намоиш додани ${key} ноком шуд`,
-      removeConfirm: key => `Ҳذف кардани ${key} аз .env?`,
+      removeConfirm: key => `Remove ${key} from .env?`,
       selectedMessage: provider => `${provider} ҳоло фаъол аст.`,
       failedSelect: provider => `Интихоби ${provider} ноком шуд`,
       openamerAuthNeededMessage: provider =>
@@ -1077,7 +1078,7 @@ export const tg = defineLocale({
       timedOut: sources => `Вақт ба охир расид: ${sources}`,
       findings: count => `${count} ёфта${count === 1 ? '' : 's'}`,
       installStarted: name => `Насб кардани ${name}...`,
-      uninstallStarted: name => `Ҳذف кардани ${name}...`
+      uninstallStarted: name => `Uninstalling ${name}...`
     },
     tabMcp: 'MCP',
     toolsetsEnabled: (enabled, total) => `${enabled}/${total} маҷмӯи абзор фаъол аст`,
@@ -1612,14 +1613,14 @@ export const tg = defineLocale({
       log: 'Вориш',
       email: 'Почта',
       github_comment: 'Шарҳи GitHub',
-      telegram: 'Телеграм',
-      discord: 'Дискорд',
-      slack: 'Слэк'
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack'
     },
     subscriptions: (count: number) => `Поднависиҳо (${count})`,
     enabled: (name: string) => `Фаъол: "${name}"`,
     disabled: (name: string) => `Ғайрифаъол: "${name}"`,
-    deleteFailed: (name: string) => `Ҳذف кардани "${name}" ноком шуд`,
+    deleteFailed: (name: string) => `Failed to delete "${name}"`,
     toggleFailed: (name: string) => `Навсозии "${name}" ноком шуд`,
     restartFailed: (detail: string) => `Бозоригадории шлюз ноком шуд${detail}`,
     createFailed: (detail: string) => `Эҷод кардани ${detail} ноком шуд`
@@ -1719,9 +1720,9 @@ export const tg = defineLocale({
     deliveryLabels: {
       local: 'Ин машъур',
       email: 'Почта',
-      telegram: 'Телеграм',
-      discord: 'Дискорд',
-      slack: 'Слэк'
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'Ҳар рӯз',
@@ -3233,7 +3234,7 @@ export const tg = defineLocale({
     yoloArmed: 'YOLO барои ин чат фаъол шуд',
     yoloOff: 'YOLO хомӯш',
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} барои ин сессия`,
-    yoloTitle: 'YOLO',
+    yoloTitle: 'Як бор зиндагӣ',
     yoloToggleFailed: 'Ҳолати YOLO-ро иваз карда нашуд',
     profileStatus: current =>
       `Профил: ${current}. Барои оғоз кардани чат дар профили дигар /profile <name> ё "Сессияи нав"-ро истифода баред.`,
@@ -3781,7 +3782,7 @@ export const tg = defineLocale({
     settings: 'Танзимот',
     sidebar: 'Паҳлӯ',
     fileBrowser: 'Барори файлҳо',
-    layoutEditor: 'Муҳаррири布局',
+    layoutEditor: 'Layout editor',
     skills: 'Маҳоратҳо',
     cron: 'Супоришҳои банақша',
     profiles: 'Профилҳо',

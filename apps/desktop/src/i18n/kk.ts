@@ -518,7 +518,8 @@ export const kk = defineLocale({
         openamer: 'Шыны нейтралдар OpenAmer көк акценттерімен',
         'openamer-2026':
           'Бейтарас сұр түстер, қараға жақын әрекет түймелері, пил түріндегі жазу жолағы — 2026 жылғы стандарт',
-        slate: 'Салқын көк-сұр — бағдарламашыға арналған тақырып'
+        slate: 'Салқын көк-сұр — бағдарламашыға арналған тақырып',
+        'openamer-2027': 'Қабатталған қағаз кенеп, обсидиан қараңғылығы, бір көк сигнал — 2027 жылғы стандарт'
       },
       themeSearchPlaceholder: 'Тақырыптарыңызды немесе VS Code Marketplace-ті іздеңіз…',
       themeMarketplaceTag: 'VS Code Marketplace-тен'
@@ -834,7 +835,7 @@ export const kk = defineLocale({
       moaDesc:
         'Mixture of Agents провайдері астында модельдер ретінде көрінетін ат берілген пресеттерді баптаңыз. Агрегатор — әрекет ететін модель: ол құрал циклінің әрбір қадамын орындайды, ал жүгіру құнының басым бөлігі оның провайдеріне есептелген.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} қосымша тапсырма${count === 1 ? '' : 's'} (${names}) әлі де негізгі моделіңізде емес, ${provider} жүйесінде орындалады.`,
       otherProviders: 'басқа провайдерлер',
       setDefault: 'Әдепкі етіп орнату',
       addPreset: 'Пресет қосу',
@@ -1829,9 +1830,9 @@ ${mode} әдепкі мәнін сақтау үшін бос қалдырыңы�
     deliveryLabels: {
       local: 'Бұл жұмыс үстелі',
       email: 'Электрондық пошта',
-      telegram: 'Телеграм',
-      discord: 'Дискорд',
-      slack: 'Слэк'
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'Күнде',

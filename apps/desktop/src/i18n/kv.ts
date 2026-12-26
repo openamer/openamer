@@ -530,7 +530,8 @@ export const kv = defineLocale({
         mono: 'Чиста сьӧд-еджыд — минимал да тӧдчӧм',
         openamer: 'Стекло нейтральяс, OpenAmer лӧз акцентъясӧн',
         'openamer-2026': 'Нейтральные серые, почти чёрные действия, пилюльный композер — стандарт 2026 года',
-        slate: 'Холодный сланцевый синий — тема для разработчиков'
+        slate: 'Холодный сланцевый синий — тема для разработчиков',
+        'openamer-2027': 'Слояса бумагаа холст, обсидиан сьӧд, ӧти лӧз сигнал — 2027 вося стандарт'
       },
       themeSearchPlaceholder: 'Ищите свои темы или в VS Code Marketplace…',
       themeMarketplaceTag: 'Из VS Code Marketplace'
@@ -1756,9 +1757,9 @@ export const kv = defineLocale({
     deliveryLabels: {
       local: 'Тайӧ рабочий стол',
       email: 'Электроннӧй почта',
-      telegram: 'Телеграм',
-      discord: 'Дискорд',
-      slack: 'Слэк'
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'Быд лун',

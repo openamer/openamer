@@ -437,7 +437,8 @@ export const pa = defineLocale({
         mono: 'ਸਾਫ਼ ਗ੍ਰੇਸਕੇਲ — ਘੱਟੋ-ਘੱਟ ਅਤੇ ਕੇਂਦ੍ਰਿਤ',
         openamer: 'OpenAmer ਨੀਲੇ ਲਹਿਜਿਆਂ ਵਾਲੇ ਗਲਾਸ ਨਿਊਟ੍ਰਲ',
         'openamer-2026': 'ਨਿਊਟਰਲ ਗ੍ਰੇ, ਨੇਰ-ਬਲੈਕ ਐਕਸ਼ਨ, ਪਿਲ ਕੰਪੋਜ਼ਰ — 2026 ਦਾ ਮਿਆਰੀ',
-        slate: 'ਠੰਢਾ ਸਲੇਟ ਨੀਲਾ — ਫੋਕਸਡ ਡਿਵੈਲਪਰ ਥੀਮ'
+        slate: 'ਠੰਢਾ ਸਲੇਟ ਨੀਲਾ — ਫੋਕਸਡ ਡਿਵੈਲਪਰ ਥੀਮ',
+        'openamer-2027': 'ਤਹਿਆਂ ਵਾਲਾ ਕਾਗਜ਼ੀ ਕੈਨਵਸ, ਓਬਸੀਡੀਅਨ ਗੂੜ੍ਹਾ, ਇੱਕ ਨੀਲਾ ਸੰਕੇਤ — 2027 ਦਾ ਮਿਆਰ'
       },
       themeSearchPlaceholder: 'ਆਪਣੀਆਂ ਥੀਮਾਂ ਜਾਂ VS Code Marketplace ਖੋਜੋ…',
       themeMarketplaceTag: 'VS Code Marketplace ਤੋਂ'

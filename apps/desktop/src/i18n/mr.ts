@@ -478,7 +478,7 @@ export const mr = defineLocale({
     appearance: {
       title: 'स्वरूप',
       intro:
-        'हे केवळ डेस्कटॉपसाठीचे प्रदर्शन偏好 आहेत. मोड brightness नियंत्रित करतो; थीम accent palette आणि चॅट पृष्ठभूमीचे styling नियंत्रित करते.',
+        'ही केवळ डेस्कटॉपवर उपलब्ध प्रदर्शन प्राधान्ये आहेत. मोड ब्राइटनेस नियंत्रित करतो; थीम अ‍ॅक्सेंट पॅलेट आणि चॅट सरफेस स्टाइलिंग नियंत्रित करते.',
       colorMode: 'रंग मोड',
       colorModeDesc: 'स्थिर मोड निवडा किंवा OpenAmer ला तुमच्या सिस्टमच्या सेटिंगचे अनुसरण करू द्या.',
       toolViewTitle: 'टूल कॉल प्रदर्शन',
@@ -560,7 +560,8 @@ export const mr = defineLocale({
         mono: 'स्वच्छ ग्रेस्केल — साधे आणि केंद्रित',
         openamer: 'OpenAmer निळ्या अॅक्सेंट्ससह ग्लास न्यूट्रल्स',
         'openamer-2026': 'उदासीन धूसर, जवळपास काळ्या क्रिया, पिल संपादक — 2026 ची मानक',
-        slate: 'थंड स्लेट निळा — विकासकांसाठी केंद्रित थीम'
+        slate: 'थंड स्लेट निळा — विकासकांसाठी केंद्रित थीम',
+        'openamer-2027': 'स्तरित कागदी कॅनव्हास, ऑब्सिडियन गडद, एक निळा सिग्नल — 2027 चे मानक'
       },
       themeSearchPlaceholder: 'तुमच्या थीम किंवा VS Code Marketplace मध्ये शोधा…',
       themeMarketplaceTag: 'VS Code Marketplace कडून'
@@ -760,7 +761,7 @@ export const mr = defineLocale({
       moaDesc:
         'Mixture of Agents प्रदाता अंतर्गत मॉडेल म्हणून दिसणारी नावांकित प्रीसेट कॉन्फिगर करा. एग्रीगेटर हे कार्यरत मॉडेल आहे - ते टूल लूपचे प्रत्येक पायरी चालवते आणि चालण्याच्या बहुतेक खर्च त्याच्या प्रदाताकडे बिल केला जातो.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} सहाय्यक कार्य ${count === 1 ? '' : 's'} (${names}) अजूनही ${provider} वर चालते, तुमच्या मुख्य मॉडेलवर नाही.`,
       otherProviders: 'इतर प्रदाते',
       setDefault: 'डीफॉल्ट सेट करा',
       addPreset: 'प्रीसेट जोडा',
@@ -2867,9 +2868,9 @@ export const mr = defineLocale({
     },
     deliveryLabels: {
       local: 'हा डेस्कटॉप',
-      telegram: 'टेलिग्राम',
-      discord: 'डिस्कॉर्ड',
-      slack: 'स्लॅक',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'ईमेल'
     },
     scheduleLabels: {

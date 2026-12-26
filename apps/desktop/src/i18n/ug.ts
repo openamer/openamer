@@ -533,7 +533,8 @@ export const ug = defineLocale({
         mono: 'پاكىز كۈلرەڭ — ئاددىي ۋە مەركەزلەشكەن',
         openamer: 'OpenAmer كۆك ئاكسېنتلىرى بىلەن ئەينەكسىمان نېيترال رەڭلەر',
         'openamer-2026': 'بىتەرەپ كۈل رەڭلەر، قارىق قارا ھەرىكەتلەر، پىل شەكىلدىكى تەركىبلىگىچ — 2026 ستاندارى',
-        slate: 'سۇزۇق سىلاي كۆك — پۇكۇس سەرىق تەرىپتار تېمىسى'
+        slate: 'سۇزۇق سىلاي كۆك — پۇكۇس سەرىق تەرىپتار تېمىسى',
+        'openamer-2027': 'قاتلاملىق قەغەز كانۋاسى، ئوبسىدىيان قاراڭغۇ، بىر كۆك سىگنال — 2027 ستاندارتى'
       },
       themeSearchPlaceholder: 'تېمىلىرىڭىزنى ياكى VS Code Marketplace نى قىدىرىڭ...',
       themeMarketplaceTag: 'VS Code Marketplace تىن'
@@ -2330,7 +2331,7 @@ ${mode} نىڭ ئاسىلىش تېمىنى ساقلاش ئۈچۈن بوش قال
         },
         'second-opinion': {
           body: '[plan or code] نىڭ شىككىلىنىش رەويىيدىكى سەرىيىچىسى بولۇڭ. سىزنىڭ پىكىرىڭىزچە قايسى يەردە بىرىنچى بولۇپ بۇزۇلۇش مۇمكىن ۋە بۇنىڭ ئەڭ ئارزانقا ساقىناش چارىسى نېمە?',
-          title: 'Get a second opinion'
+          title: 'يەنە بىر پىكىر ئېلىڭ'
         },
         'plan-my-day': {
           body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
@@ -2421,7 +2422,7 @@ ${mode} نىڭ ئاسىلىش تېمىنى ساقلاش ئۈچۈن بوش قال
           title: 'كود بازاسىدا نومەننى ئالماشتۇرۇڭ'
         },
         'extract-function': {
-          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
+          body: '[block] نى سىناق بىلەن بىرگە ئاتالغان فۇنكسىيەگە ئايرىڭ. ھەرىكىتىنى ئوخشاش ساقلاڭ ۋە ئىسمنىڭ نېمە ئۈچۈن ماس كېلىدىغانلىقىنى ئېيتىڭ.',
           title: 'فۇنكسىيىنى ئايرىڭ'
         },
         'migrate-api': {
@@ -2465,7 +2466,7 @@ ${mode} نىڭ ئاسىلىش تېمىنى ساقلاش ئۈچۈن بوش قال
           title: 'توكېن چىغىملىرىنى تۆۋۈشۈرۈڭ'
         },
         'cache-plan': {
-          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
+          body: '[call] ئۈچۈن كېشنى لايىھەلەڭ: ئاچقۇچ، ئىناۋەتسىزلىنىش، كونىرىش خەۋپى ۋە كونىراپ قالغان ئوقۇشنىڭ يۈز بېرەلمەيدىغانلىقىنى ئىسپاتلايدىغان سىناق.',
           title: 'كەش قوشۇش'
         },
         'query-tuning': {
@@ -2478,11 +2479,11 @@ ${mode} نىڭ ئاسىلىش تېمىنى ساقلاش ئۈچۈن بوش قال
         },
         'set-tone': {
           body: 'مۇندىن كېيىن [tone, مەسىلەن: قىسقا ۋە ئېچىق] ئۇسلوبىدا جاۋاب بېرىڭ. كود ۋە كۆمىتلەرنى ئىنگلىز تىلىدا ساقلاڭ.',
-          title: 'Set the tone'
+          title: 'ئاھاڭنى بەلگىلەڭ'
         },
         'set-format': {
           body: 'ئەۋۋەل نىجاتىنى، كېيىن ئەڭ كۆپ ئۈچ سەتەر قوللاپ بەرگۈچى سۆز بېرىڭ. كىرىش سۆز ۋە خۇلاسە قىلمىڭ.',
-          title: 'Set the answer format'
+          title: 'جاۋاب فورماتىنى بەلگىلەڭ'
         },
         'define-boundaries': {
           body: 'بۇ پڕۆيېكت ئۈچۈن بۇ قايدىلەرنى ئەسلىمەڭ: ھەمىشە [مۇنى قىلىڭ], ھېچقانداق ۋاقىت [مۇنى قىلماڭ]. يەنە سورايدىغانسىز، شۇلارنى قوللىڭ.',
@@ -2521,7 +2522,7 @@ ${mode} نىڭ ئاسىلىش تېمىنى ساقلاش ئۈچۈن بوش قال
           title: 'تى끌ىنىشنى تەييارلاش'
         },
         'read-stacktrace': {
-          body: 'Read this stack trace, name the first frame that belongs to us, and say what state the code was in at that point.',
+          body: 'بۇ ستېك ئىزىنى ئوقۇڭ، بىزگە تەۋە بولغان بىرىنچى رامكىنىڭ ئىسمىنى ئېيتىڭ ۋە شۇ پەيتتە كودنىڭ قانداق ھالەتتە ئىكەنلىكىنى ئېيتىڭ.',
           title: 'ستەك تىزىملىنىشنى ئوقۇش'
         },
         'flaky-test': {

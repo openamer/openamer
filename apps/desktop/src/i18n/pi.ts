@@ -514,7 +514,8 @@ export const pi = defineLocale({
         mono: 'ਸਾਫ਼ ਗ੍ਰੇਸਕੇਲ — ਘੱਟ ਅਤੇ ਕੇਂਦਰਿਤ',
         openamer: 'ਕੱਚ ਦੇ ਨਿਊਟਰਲ ਰੰਗ, OpenAmer ਨੀਲੇ ਠਾਂਕ',
         'openamer-2026': 'ਨਿਊਟਰਲ ਗ੍ਰੇ, ਲਗਭਗ ਕਾਲੇ ਐਕਸ਼ਨ, ਗੋਲ ਕੰਪੋਜ਼ਰ — 2026 ਦਾ ਮਿਆਰ',
-        slate: 'ਠੰਢਾ ਸਲੇਟ ਨੀਲਾ — ਸ਼ੈਂਪਣ ਵਿਕਸਕ ਥੀਮ'
+        slate: 'ਠੰਢਾ ਸਲੇਟ ਨੀਲਾ — ਸ਼ੈਂਪਣ ਵਿਕਸਕ ਥੀਮ',
+        'openamer-2027': 'Paṭalayutta kāgajapaṭa, kāḷasilā andhakāra, ekaṃ nīlasaṅketaṃ — 2027 pamāṇaṃ'
       },
       themeSearchPlaceholder: 'ਆਪਣੀਆਂ ਥੀਮਾਂ ਜਾਂ VS Code Marketplace ਖੋਜੋ…',
       themeMarketplaceTag: 'VS Code Marketplace ਤੋਂ'

@@ -332,7 +332,8 @@ export const ml = defineLocale({
         mono: 'വൃത്തിയുള്ള ഗ്രേസ്കെയിൽ — ലളിതവും കേന്ദ്രീകൃതവും',
         openamer: 'OpenAmer നീല ആക്സന്റുകളുള്ള ഗ്ലാസ് ന്യൂട്രലുകൾ',
         'openamer-2026': 'ന്യൂട്രൽ ഗ്രെയ്സ്, ഏകദേശം കറുത്ത ആക്ഷനുകൾ, പിൽ കോംപോസർ — 2026 നിലവിധാനം',
-        slate: 'തണുപ്പിന്റെ സ്ലേറ്റ് നീലം — ഫോക്കസ് ചെയ്ത ഡെവലപ്പർ തീം'
+        slate: 'തണുപ്പിന്റെ സ്ലേറ്റ് നീലം — ഫോക്കസ് ചെയ്ത ഡെവലപ്പർ തീം',
+        'openamer-2027': 'പാളികളുള്ള പേപ്പർ കാൻവാസ്, ഒബ്സിഡിയൻ ഇരുണ്ടത്, ഒരു നീല സിഗ്നൽ — 2027-ലെ മാനദണ്ഡം'
       },
       themeSearchPlaceholder: 'നിങ്ങളുടെ തീംസോ അല്ലെങ്കിൽ VS Code Marketplace എന്നിവ തിരയുക…',
       themeMarketplaceTag: 'VS Code Marketplace-ൽ നിന്ന്'
@@ -467,7 +468,7 @@ export const ml = defineLocale({
       sshOpenAmerPathTitle: 'OpenAmer പാത്ത് (ഓപ്ഷണൽ)',
       sshOpenAmerPathDesc: 'റിമോട്ട് openamer ബൈനറിയുടെ പൂർണ്ണ പാത്ത്. ശൂന്യമായി വിട്ടാൽ = ഓട്ടോ-ഡിറ്റക്റ്റ്.',
       sshOpenAmerPathPlaceholder: 'ഓട്ടോ-ഡിറ്റക്റ്റ്',
-      sshTestConnection: 'Test SSH',
+      sshTestConnection: 'SSH പരിശോധിക്കുക',
       sshConnect: 'இணை',
       sshButtonsHint: 'സേവ് ചെയ്താൽ അടുത്ത തവണ ലോഞ്ച് ചെയ്യുമ്പോൾ ബാധകമാകും. Connect ഇപ്പോൾ തന്നെ പുനഃബന്ധിപ്പിക്കും.',
       sshReachable: (host, platform) => `ലഭ്യമാണ്: ${host} (${platform}) — OpenAmer കണ്ടെത്തി`,
@@ -671,7 +672,7 @@ export const ml = defineLocale({
     keys: {
       loading: 'API കീകളും ക്രെഡൻഷ്യലുകളും ലോഡ് ചെയ്യുന്നു...',
       failedLoad: 'API കീകൾ ലോഡ് ചെയ്യാൻ പരാജയപ്പെട്ടു',
-      empty: 'Nothing configured in this category yet.'
+      empty: 'ഈ വിഭാഗത്തിൽ ഇതുവരെ ഒന്നും കോൺഫിഗർ ചെയ്തിട്ടില്ല.'
     },
     mcp: {
       loading: 'MCP സെർവറുകൾ ലോഡ് ചെയ്യുന്നു...',

@@ -536,7 +536,8 @@ export const lt = defineLocale({
         openamer: 'Stikliniai neutralūs tonai su OpenAmer mėlynais akcentais',
         'openamer-2026':
           'Neutralūs pilki tonai, beveik juodos veiksmų dalys, pill formų kūrimo laukas — 2026 m. standartas',
-        slate: 'Šaltas plytelių mėlynas — susitelusi kūrėjų tema'
+        slate: 'Šaltas plytelių mėlynas — susitelusi kūrėjų tema',
+        'openamer-2027': 'Sluoksniuota popierinė drobė, obsidiano tamsa, vienas mėlynas signalas — 2027 metų standartas'
       },
       themeSearchPlaceholder: 'Ieškokite savo temų arba VS Code Marketplace…',
       themeMarketplaceTag: 'Iš VS Code Marketplace'
@@ -886,7 +887,7 @@ export const lt = defineLocale({
       moaDesc:
         'Konfigūruokite pavadintus nustatymus, kurie rodomi kaip modeliai „Mixture of Agents“ teikėjo srityje. Agregatorius yra veikiantis modelis — jis atlieka kiekvieną įrankių ciklo žingsnį, o didžioji vykdymo dalis sąskaitojama jo teikėjui.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} pagalbinė užduotis${count === 1 ? '' : 's'} (${names}) vis dar vykdoma ${provider}, o ne jūsų pagrindiniame modelyje.`,
       otherProviders: 'kiti teikėjai',
       setDefault: 'Nustatyti pagal nutylėjimą',
       addPreset: 'Pridėti nustatymą',
@@ -1735,9 +1736,9 @@ export const lt = defineLocale({
     copy: 'Kopijuoti',
     deliverOptions: {
       log: 'Žurnalas',
-      telegram: 'Telegramas',
-      discord: 'Discordas',
-      slack: 'Slackas',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'El. paštas',
       github_comment: 'GitHub komentaras'
     }
@@ -1838,9 +1839,9 @@ Palikite tuščią, kad išliktų ${mode} numatytasis.`,
     },
     deliveryLabels: {
       local: 'Šis kompiuteris',
-      telegram: 'Telegramas',
-      discord: 'Discordas',
-      slack: 'Slackas',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'El. paštas'
     },
     scheduleLabels: {
@@ -3431,7 +3432,7 @@ Palikite tuščią, kad išliktų ${mode} numatytasis.`,
     resumeFailed: 'Atnaujinimas nepavyko',
     resumeStrandedTitle: 'Nepavyko įkrauti šios sesijos',
     resumeStrandedBody:
-      'Ryšys su šia sesija nutrūko ir automatiniai bandymai nepavyko. Patikrinkite, ar veikia šлюzas, tada pabandykite dar kartą.',
+      'The connection to this session failed and automatic retries gave up. Check that the gateway is running, then try again.',
     resumeRetry: 'Bandyti dar kartą',
     nothingToBranch: 'Nėra ko šakoti',
     branchNeedsChat: 'Prieš šakodami pradėkite arba tęskite pokalbį.',

@@ -534,7 +534,8 @@ export const eo = defineLocale({
         mono: 'Pure grayskala — minima kaj fokusata',
         openamer: 'Vitraj nuancoj kun bluaj akcentoj OpenAmer',
         'openamer-2026': 'Nuancaj grizoj, preskaŭ nigraj agoj, pilulforma kompozilo — la 2026-normo',
-        slate: 'Malvarma ardezblua — fokusata temo por programistoj'
+        slate: 'Malvarma ardezblua — fokusata temo por programistoj',
+        'openamer-2027': 'Tavoligita papera kanvaso, obsidiana malhelo, unu blua signalo — la normo de 2027'
       },
       themeSearchPlaceholder: 'Serĉu viajn temojn aŭ la VS Code Marketplace…',
       themeMarketplaceTag: 'El la VS Code Marketplace'
@@ -882,7 +883,7 @@ export const eo = defineLocale({
       moaDesc:
         'Agordu nomitajn antaŭkontrolojn, kiuj aperas kiel modeloj sub la provizanto Mixture of Agents. La agregatoro estas la aganta modelo - ĝi rulas ĉiun paŝon de la ilciklo kaj la plimulto de la kosto de la rulado estas fakturita al ĝia provizanto.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary ${count === 1 ? 'task' : 'taskoj'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} helpa ${count === 1 ? 'task' : 'taskoj'} (${names}) ankoraŭ funkcias sur ${provider}, ne via ĉefa modelo.`,
       otherProviders: 'aliaj provizantoj',
       setDefault: 'Fari defaŭltan',
       addPreset: 'Aldoni antaŭkontrolon',

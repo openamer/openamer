@@ -532,7 +532,8 @@ export const hi = defineLocale({
         mono: 'साफ़ ग्रेस्केल — न्यूनतम और केंद्रित',
         openamer: 'ग्लास न्यूट्रल रंग, OpenAmer नीले एक्सेंट के साथ',
         'openamer-2026': 'न्यूट्रल ग्रे, लगभग काली क्रियाएँ, पिल कंपोज़र — 2026 का मानक',
-        slate: 'ठंडा स्लेट नीला — डेवलपर के लिए केंद्रित थीम'
+        slate: 'ठंडा स्लेट नीला — डेवलपर के लिए केंद्रित थीम',
+        'openamer-2027': 'परतों वाला कागज़ कैनवास, ऑब्सीडियन गहरा, एक नीला संकेत — 2027 का मानक'
       },
       themeSearchPlaceholder: 'अपनी थीम या VS Code Marketplace खोजें…',
       themeMarketplaceTag: 'VS Code Marketplace से'

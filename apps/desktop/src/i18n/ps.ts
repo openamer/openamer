@@ -648,7 +648,8 @@ export const ps = defineLocale({
         mono: 'پاک خړپړ — ساده او متمرکز',
         openamer: 'شیشه ای بې طرفه رنګونه د OpenAmer نیلو ټینونو سره',
         'openamer-2026': 'خاکي خنثي رنګونه، نږې تیاره عملیات، پیل جوړونکی — د ۲۰۲۶ معیار',
-        slate: 'سړه آبي سلاټي — د ډوولګرانو لپاره تمرکزدار موضوع'
+        slate: 'سړه آبي سلاټي — د ډوولګرانو لپاره تمرکزدار موضوع',
+        'openamer-2027': 'په طبقو کې کاغذي کینوس، تور اوبسیډین، یو آبي سیګنال — د ۲۰۲۷ معیار'
       },
       themeSearchPlaceholder: 'خپلې موضوعات یا VS Code Marketplace وړاندوې…',
       themeMarketplaceTag: 'له VS Code Marketplace څخه'

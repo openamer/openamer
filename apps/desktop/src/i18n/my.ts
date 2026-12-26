@@ -191,7 +191,8 @@ export const my = defineLocale({
         openamer: 'မှုန်ပြတ်သော နာမာနိုင်အရောင်များ၊ OpenAmer အပြာရောင် အသားအပြောင်းများဖြင့်',
         'openamer-2026':
           'ကြားနေမီးခိုးရောင်များ၊ အနက်ရောင်နီးပါး လုပ်ဆောင်ချက်များ၊ ပီလ်ပုံစံ ဖန်တီးသူ — ၂၀၂၆ စံနှုန်း',
-        slate: 'အေးမြသော slate အပြာရောင် — အာရုံစိုက်ထားသော developer သီမ်'
+        slate: 'အေးမြသော slate အပြာရောင် — အာရုံစိုက်ထားသော developer သီမ်',
+        'openamer-2027': 'အလွှာလိုက် စက္ကူကင်းဗတ်၊ အော့ပ်စီဒီယမ် အမှောင်၊ အပြာရောင် အချက်ပြလျှပ်တစ်ခု — 2027 စံနှုန်း'
       },
       themeSearchPlaceholder: 'သင်၏သီမ်များ သို့မဟုတ် VS Code Marketplace တွင် ရှာဖွေပါ…',
       themeMarketplaceTag: 'VS Code Marketplace မှ'
@@ -1677,7 +1678,7 @@ export const my = defineLocale({
     itemsLink: 'လင့်များ',
     itemsFile: 'ဖိုင်များ',
     itemsGeneric: 'ပစ္စည်းများ',
-    zero: '0',
+    zero: '၀',
     colTitleLink: 'လင့်ခေါင်းစဉ်',
     colTitleFile: 'အမည်',
     colTitleDefault: 'ခေါင်းစဉ် / အမည်',

@@ -481,7 +481,9 @@ export const oj = defineLocale({
         mono: 'Gichi-waabishk — minimal and focused',
         openamer: 'Glass neutrals OpenAmer miigwanon',
         'openamer-2026': 'Neutral greys, near-black actions, pill composer — 2026 standard',
-        slate: 'Cool slate blue — developer theme'
+        slate: 'Cool slate blue — developer theme',
+        'openamer-2027':
+          "Bii'ibii'igaade mazinaakizigan, makadewaa, bezhig ozhaawashko-waabanda'iwewin — 2027 inaakonigewin"
       },
       themeSearchPlaceholder: 'Baabaa-izhi-wiidookaa-aan…',
       themeMarketplaceTag: 'VS Code Marketplace'

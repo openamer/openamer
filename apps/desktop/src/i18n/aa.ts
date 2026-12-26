@@ -527,7 +527,8 @@ export const aa = defineLocale({
         mono: 'Grayscale qabuqaa — minimal na focused',
         openamer: 'Glass neutrals na OpenAmer blue qoqa',
         'openamer-2026': 'Grey nii dheere, action qabsooy, pill composer — 2026 standard',
-        slate: 'Cool slate blue — developer theme ku qorob'
+        slate: 'Cool slate blue — developer theme ku qorob',
+        'openamer-2027': 'Warqat taban kambas, obsidian dite, inki balu signal — 2027 standarti'
       },
       themeSearchPlaceholder: 'Raadi themes yada VS Code Marketplace…',
       themeMarketplaceTag: 'VS Code Marketplace dinka'

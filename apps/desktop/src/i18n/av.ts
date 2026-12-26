@@ -370,7 +370,7 @@ export const av = defineLocale({
         runtime: 'ишгъу'
       },
       count: n => `${n} лъун буго`,
-      manage: 'Manage agent plugins'
+      manage: 'Агенталъул плагиназул нухмалъи'
     },
     notifications: {
       kinds: {
@@ -518,7 +518,8 @@ export const av = defineLocale({
         mono: 'Чист сив градиент — минимално и фокусирано',
         openamer: 'Стъклени неутрални тонове със сини акценти OpenAmer',
         'openamer-2026': 'Нейтральные серые, почти чёрные действия, пилюльный композер — стандарт 2026 года',
-        slate: 'Холодный сланцевый синий — тема для разработчиков'
+        slate: 'Холодный сланцевый синий — тема для разработчиков',
+        'openamer-2027': 'Къат-къат кагъаталъул канвас, обсидианалъул тӀегь, цо гьуинаб сигнал — 2027 соналъул стандарт'
       },
       themeSearchPlaceholder: 'Ищите свои темы или VS Code Marketplace…',
       themeMarketplaceTag: 'Из VS Code Marketplace'

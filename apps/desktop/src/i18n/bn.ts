@@ -531,7 +531,8 @@ export const bn = defineLocale({
         mono: 'পরিচ্ছন্ন গ্রেস্কেল — মিনিমাল ও মনোযোগী',
         openamer: 'OpenAmer নীল অ্যাকসেন্টসহ গ্লাস নিউট্রাল',
         'openamer-2026': 'নিরপেক্ষ ধূসর, প্রায়-কালো অ্যাকশন, পিল কম্পোজার — ২০২৬-এর মান',
-        slate: 'কুল স্লেট ব্লু — ফোকাসড ডেভেলপার থিম'
+        slate: 'কুল স্লেট ব্লু — ফোকাসড ডেভেলপার থিম',
+        'openamer-2027': 'স্তরযুক্ত কাগজের ক্যানভাস, অবসিডিয়ান-গাঢ়, একটি নীল সংকেত — ২০২৭-এর মানদণ্ড'
       },
       themeSearchPlaceholder: 'আপনার থিম বা VS Code Marketplace খুঁজুন…',
       themeMarketplaceTag: 'VS Code Marketplace থেকে'

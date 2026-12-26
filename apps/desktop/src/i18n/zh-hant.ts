@@ -525,7 +525,8 @@ export const zhHant = defineLocale({
         mono: '乾淨的灰階 — 極簡而專注',
         openamer: '玻璃質感的中性色搭配 OpenAmer 藍色點綴',
         'openamer-2026': '中性灰、近黑色操作列、藥丸式輸入框 — 2026 年標準',
-        slate: '冷調石板藍 — 專注的開發者主題'
+        slate: '冷調石板藍 — 專注的開發者主題',
+        'openamer-2027': '層疊紙張畫布，曜石黑，一道藍色訊號——2027 標準'
       },
       themeSearchPlaceholder: '搜尋你的主題或 VS Code Marketplace…',
       themeMarketplaceTag: '來自 VS Code Marketplace'
@@ -3339,7 +3340,7 @@ export const zhHant = defineLocale({
     yoloArmed: '此聊天已啟用 YOLO',
     yoloOff: 'YOLO 已關閉',
     yoloSystem: active => `此會話啟用 YOLO ${active ? '開啟' : '關閉'}`,
-    yoloTitle: 'YOLO',
+    yoloTitle: '放手一搏',
     yoloToggleFailed: '無法切換 YOLO',
     profileStatus: current => `設定檔：${current}。使用 /profile <name> 或「新工作階段」選擇器在其他設定檔中開始聊天。`,
     unknownProfile: '未知設定檔',

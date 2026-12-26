@@ -540,7 +540,8 @@ export const kn = defineLocale({
         mono: 'ಸ್ವಚ್ಛ ಗ್ರೇಸ್ಕೇಲ್ — ಸರಳ ಮತ್ತು ಕೇಂದ್ರೀಕೃತ',
         openamer: 'OpenAmer ನೀಲಿ ಒತ್ತುಬಣ್ಣಗಳೊಂದಿಗೆ ಗಾಜಿನ ತಟಸ್ಥ ಬಣ್ಣಗಳು',
         'openamer-2026': 'ತಟಸ್ಥ ಬೂದುಗಳು, ಕಪ್ಪಿನ ಹತ್ತಿರದ ಕ್ರಿಯೆಗಳು, ಪಿಲ್ ಕಂಪೋಸರ್ — 2026 ಪ್ರಮಾಣಿತ',
-        slate: 'ಸ್ಲೇಟ್ ನೀಲಿ — ಸಂಘಟಿತ ಡೆವಲಪರ್ ಥೀಮ್'
+        slate: 'ಸ್ಲೇಟ್ ನೀಲಿ — ಸಂಘಟಿತ ಡೆವಲಪರ್ ಥೀಮ್',
+        'openamer-2027': 'ಪದರಗಳ ಪೇಪರ್ ಕ್ಯಾನ್ವಾಸ್, ಅಬ್ಸಿಡಿಯನ್ ಕಪ್ಪು, ಒಂದು ನೀಲಿ ಸಂಕೇತ — 2027 ಮಾನದಂಡ'
       },
       themeSearchPlaceholder: 'ನಿಮ್ಮ ಥೀಮ್‌ಗಳನ್ನು ಅಥವಾ VS Code Marketplace ಅನ್ನು ಹುಡುಕಿ…',
       themeMarketplaceTag: 'VS Code Marketplace ನಿಂದ'
@@ -619,7 +620,7 @@ export const kn = defineLocale({
       title: 'ಗೇಟ್ವೇಿ ಸಂಪರ್ಕ',
       envOverride: 'ವಾತಾವರಣ ಓವರ್ರೈಡ್',
       intro:
-        'OpenAmer Desktop ತನ್ನೇಲೂ ಲೋಕಲ್ ಗೇಟ್ವೇಿ ಮೂಲಭೂತವಾಗಿ ಪ್ರಾರಂಭಿಸುತ್ತಿದೆ. ದೂರದ ಗೇಟ್ವೇಿ ಬಳಸಿ, ಈ ಅಪ್ಲಿಕೇಶನ್ OpenAmer ಬ್ಯಾಕೆಂಡ್ ಮ್ಯಾಷಿನ್ ಅಥವಾ ವಿಶ್ವಾಸযোগ್ಯ ಪ್ರಾಕ್ಸಿ. ಕೆಳಗಿನ ಪ್ರೊಫೈಲ್ ಆಯ್ಕೆ ಮಾಡಿ, ಅದಕ್ಕೆ ತನ್ನೇಲೂ ದೂರದ ಹೋಸ್ತನ್ನು ನೀಡಿ.',
+        'OpenAmer Desktop starts its own local gateway by default. Use a remote gateway when you want this app to control an already-running OpenAmer backend on another machine or behind a trusted proxy. Pick a profile below to give it its own remote host.',
       appliesTo: 'ಯೋಗ್ಯತೆಗೆ',
       allProfiles: 'ಎಲ್ಲಾ ಪ್ರೊಫೈಲ್',
       defaultConnection: 'ಮೂಲಭೂತ ಸಂಪರ್ಕ ಪ್ರೊಫೈಲ್ ಪ್ರತಿ ತನ್ನೇಲೂ ಓವರ್ರೈಡ್ ಇಲ್ಲದಾಗ.',
@@ -752,7 +753,8 @@ export const kn = defineLocale({
         'ಹೋಸ್ ಕೀ ಬದಲಾಯಿಸಿದೆ. ಈ ಅಪೆಕ್ಷಿತ ಎಂದು ಪರಿಶೀಲಿಸಿ, ssh-keygen -R <host> ಚಲankan ಮತ್ತು ಪುನರ್ನಿರ್ಮispose.',
       sshErrNotInstalled:
         'OpenAmer remote host-ige installed illa. Ithage install cheyyitu (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) or OpenAmer path set cheyyitu.',
-      sshErrPlatform: 'ಅನುಪರಿದ ಮרחಳಿ. OpenAmer Linux, macOS, and Windows remote hosts-ge mode supports.',
+      sshErrPlatform:
+        'Unsupported remote platform. OpenAmer Desktop SSH mode supports Linux, macOS, and Windows remote hosts.',
       sshErrTimeout: 'SSH sambandha time out agide. Host unreachable vagi koti vasa.',
       sshErrUpdateRequired: 'Remote host-ige OpenAmer update cheyyuva before Desktop SSH-ge connect agide.',
       sshErrUnknown: 'SSH sambandha failed agide.'
@@ -887,7 +889,7 @@ export const kn = defineLocale({
       moaDesc:
         'Mixture of Agents ಪ್ರೈವೈಡರ್ ಅಡಿಯಲ್ಲಿ ಮಾಡೆಲ್‌ಗಳಾಗಿ ಕಾಣುವ ಹೆಸರಿಟ್ಟ ಪ್ರಿಸೆಟ್‌ಗಳನ್ನು ಕನ್ಫಿಗರ್ ಮಾಡಿ. ಅಗ್ರೆಗೇಟರ್ ಕಾರ್ಯನಿರ್ವಹಿಸುವ ಮಾಡೆಲ್ ಆಗಿದೆ - ಇದು ಟೂಲ್ ಲೂಪ್‌ನ ಪ್ರತಿ ಹೆಜ್ಜೆಯನ್ನು ನಡೆಸುತ್ತದೆ ಮತ್ತು ರನ್ ವೆಚ್ಚದ ಬಹುಭಾಗವನ್ನು ಅದರ ಪ್ರೈವೈಡರ್‌ಗೆ ಬಿಲ್ ಮಾಡಲಾಗುತ್ತದೆ.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} ಸಹಾಯಕ ಕಾರ್ಯ${count === 1 ? '' : 's'} (${names}) ಇನ್ನೂ ${provider} ನಲ್ಲಿ ಚಲಿಸುತ್ತದೆ, ನಿಮ್ಮ ಮುಖ್ಯ ಮಾದರಿಯಲ್ಲಿ ಅಲ್ಲ.`,
       otherProviders: 'ಇತರ ಪ್ರೈವೈಡರ್‌ಗಳು',
       setDefault: 'ಡಿಫಾಲ್ಟ್ ಹೊಂದಿಸಿ',
       addPreset: 'ಪ್ರಿಸೆಟ್ ಸೇರಿಸಿ',
@@ -1836,8 +1838,8 @@ ${mode} ಡಿಫಾಲ್ಟ್ ಅನ್ನು ಉಳಿಸಿಕೊಳ್ಳ�
     deliveryLabels: {
       local: 'ಈ ಡೆಸ್ಕ್ಟಾಪ್',
       telegram: 'Telegram',
-      discord: 'ಡಿಸ್ಕಾರ್ಡ್',
-      slack: 'ಸ್ಲಾಕ್',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'ಇಮೇಲ್'
     },
     scheduleLabels: {
@@ -2679,7 +2681,7 @@ ${mode} ಡಿಫಾಲ್ಟ್ ಅನ್ನು ಉಳಿಸಿಕೊಳ್ಳ�
     },
     oneTimeTitle: 'OpenAmer ಗೆ ಒಮ್ಮೆ ಇನ್ಸ್ಟಾಲ್ ಮಾಡಬೇಕು',
     unsupportedDesc: platform =>
-      `ಸ್ವಯಂಚಾಲಿತ ಮೊದಲ-ಲಾಂಚ್ ಇನ್‌ಸ್ಟಾಲ್ ಇನ್ನೂ ${platform} ನಲ್ಲಿ ಲಭ್ಯವಿಲ್ಲ. ಟರ್ಮಿನಲ್ ತೆರೆಯಿರಿ ಮತ್ತು ಕೆಳಗಿನ ಕಮಾಂಡ್ ಅನ್ನು ರನ್ ಮಾಡಿ, ನಂತರ ಈ ಆ್ಯಪ್ ಅನ್ನು ಮರುಲಾಂಚ್ ಮಾಡಿ. ಮುಂದಿನ ಲಾಂಚ್‌ಗಳು ಈ ಹಂತವನ್ನು 건너ಸುತ್ತವೆ.`,
+      `Automated first-launch install isn’t available on ${platform} yet. Open Terminal and run the command below, then relaunch this app. Subsequent launches will skip this step.`,
     installCommand: 'ಇನ್ಸ್ಟಾಲ್ ಕಮಾಂಡ್',
     copyCommand: 'ಕಮಾಂಡ್ ನಕಲಿಸಿ',
     viewDocs: 'ಇನ್ಸ್ಟಾಲ್ ಡಾಕ್ಸ್ ವೀಕ್ಷಿಸಿ',
