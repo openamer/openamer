@@ -312,3 +312,14 @@ jobs:
             Start-Sleep -Seconds 15
           }
           if (-not $ok) { Write-Error "Could not upload $name to $tag after 3 attempts"; exit 1 }
+
+  desktop-platforms:
+    # Linux + macOS artifacts (AppImage/deb/rpm, dmg/zip for x64 and arm64)
+    # for the same tag, built by the reusable workflow. Same contract as the
+    # Windows jobs above: from the tag, never from the trigger-time main.
+    needs: [daily-release, verify-release-source]
+    uses: ./.github/workflows/desktop-platforms.yml
+    with:
+      tag: ${{ needs.daily-release.outputs.tag }}
+    permissions:
+      contents: write

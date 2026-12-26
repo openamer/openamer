@@ -1,0 +1,150 @@
+name: Desktop platforms
+
+# Builds the Linux and macOS desktop artifacts for a release tag and attaches
+# them to that release. Called by release-daily.yml for every daily release,
+# and runnable by hand (workflow_dispatch) to backfill a tag whose automated
+# jobs were skipped (e.g. v261226: CI on the tag commit died on a curl 403
+# fetching ripgrep, so verify-release-source never let the jobs start).
+#
+# Windows has its own jobs in release-daily.yml (NSIS installer + setup
+# window); this workflow completes the same app for the other two platforms.
+# Every artifact is built from the tag, never from the caller's branch.
+
+on:
+  workflow_call:
+    inputs:
+      tag:
+        description: Release tag to build from (e.g. v261226)
+        required: true
+        type: string
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag to build from (e.g. v261226)
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  linux-installer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout the tagged commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.tag }}
+          fetch-depth: 0
+
+      - name: Report the commit being built
+        run: echo "building $(git rev-parse HEAD) ($(git describe --tags --exact-match 2>/dev/null || echo no-tag))"
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build the Linux installers
+        working-directory: apps/desktop
+        run: npm run dist:linux -- --x64
+        env:
+          NODE_OPTIONS: --max-old-space-size=16384
+
+      - name: List what was built
+        run: ls -la apps/desktop/release/*.AppImage apps/desktop/release/*.deb apps/desktop/release/*.rpm
+
+      - name: Write checksums
+        working-directory: apps/desktop/release
+        run: |
+          shopt -s nullglob
+          files=(OpenAmer-*-linux-*.AppImage OpenAmer-*-linux-*.deb OpenAmer-*-linux-*.rpm)
+          if [ ${#files[@]} -eq 0 ]; then echo "no Linux artifacts built"; exit 1; fi
+          sha256sum "${files[@]}" > SHA256SUMS-linux.txt
+          cat SHA256SUMS-linux.txt
+
+      - name: Upload Linux assets to the release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          shopt -s nullglob
+          cd apps/desktop/release
+          files=(OpenAmer-*-linux-*.AppImage OpenAmer-*-linux-*.deb OpenAmer-*-linux-*.rpm SHA256SUMS-linux.txt)
+          for f in "${files[@]}"; do
+            ok=0
+            for i in 1 2 3; do
+              if gh release upload "$TAG" "$f" --repo "$GITHUB_REPOSITORY" --clobber; then ok=1; break; fi
+              echo "upload attempt $i for $f failed; what gh sees:"
+              gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json tagName,isDraft,assets || true
+              sleep 15
+            done
+            if [ "$ok" -ne 1 ]; then echo "Could not upload $f to $TAG after 3 attempts"; exit 1; fi
+          done
+
+  mac-installer:
+    runs-on: macos-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout the tagged commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.tag }}
+          fetch-depth: 0
+
+      - name: Report the commit being built
+        run: echo "building $(git rev-parse HEAD) ($(git describe --tags --exact-match 2>/dev/null || echo no-tag))"
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build the macOS installers
+        working-directory: apps/desktop
+        # both architectures in one run: the runner is arm64, the x64 slice is
+        # cross-built (electron ships both binaries; node-pty has prebuilds for
+        # darwin-x64 and darwin-arm64).
+        run: npm run dist:mac -- --x64 --arm64
+        env:
+          NODE_OPTIONS: --max-old-space-size=16384
+          # unsigned release: do not look for a signing identity in the keychain
+          CSC_IDENTITY_AUTO_DISCOVERY: false
+
+      - name: List what was built
+        run: ls -la apps/desktop/release/*.dmg apps/desktop/release/*.zip
+
+      - name: Write checksums
+        working-directory: apps/desktop/release
+        run: |
+          shopt -s nullglob
+          files=(OpenAmer-*-mac-*.dmg OpenAmer-*-mac-*.zip)
+          if [ ${#files[@]} -eq 0 ]; then echo "no macOS artifacts built"; exit 1; fi
+          shasum -a 256 "${files[@]}" > SHA256SUMS-mac.txt
+          cat SHA256SUMS-mac.txt
+
+      - name: Upload macOS assets to the release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          shopt -s nullglob
+          cd apps/desktop/release
+          files=(OpenAmer-*-mac-*.dmg OpenAmer-*-mac-*.zip SHA256SUMS-mac.txt)
+          for f in "${files[@]}"; do
+            ok=0
+            for i in 1 2 3; do
+              if gh release upload "$TAG" "$f" --repo "$GITHUB_REPOSITORY" --clobber; then ok=1; break; fi
+              echo "upload attempt $i for $f failed; what gh sees:"
+              gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json tagName,isDraft,assets || true
+              sleep 15
+            done
+            if [ "$ok" -ne 1 ]; then echo "Could not upload $f to $TAG after 3 attempts"; exit 1; fi
+          done
