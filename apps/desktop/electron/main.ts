@@ -1282,6 +1282,13 @@ function openExternalUrl(rawUrl) {
     return false
   }
 
+  // Every http(s) link OpenAmer opens lands in the in-app OpenAmer Browser
+  // (not in an external browser).
+  if (parsed.protocol === 'http:' || parsed.protocol === 'https:') {
+    void openAmerBrowserWindow(parsed.toString())
+    return true
+  }
+
   // `file://` URLs come from the artifacts panel (the renderer can't open
   // them itself because Chromium blocks file:// navigation from the app
   // origin). Hand them to `shell.openPath`, which dispatches to the OS
@@ -5249,7 +5256,7 @@ import { registerBrowserHost } from './browser-host'
 const BROWSER_UI_ROOT = path.join(OPENAMER_HOME, 'openamer-browser')
 let amerBrowserWindow: BrowserWindow | null = null
 
-async function openAmerBrowserWindow(): Promise<void> {
+async function openAmerBrowserWindow(startUrl?: string): Promise<void> {
   await ensureSearchEngine()
 
   if (amerBrowserWindow && !amerBrowserWindow.isDestroyed()) {
@@ -5276,6 +5283,12 @@ async function openAmerBrowserWindow(): Promise<void> {
     amerBrowserWindow = null
   })
   registerBrowserHost()
+  if (startUrl) {
+    win.webContents.once('did-finish-load', () => {
+      win.webContents.send('cmd', 'open-url', startUrl)
+    })
+  }
+
   await win.loadFile(path.join(BROWSER_UI_ROOT, 'renderer', 'browser.html'))
 }
 

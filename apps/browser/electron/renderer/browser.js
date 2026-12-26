@@ -90,6 +90,7 @@ async function init() {
   window.electronAPI.onCommand((cmd, ...args) => {
     switch (cmd) {
       case 'new-tab': createTab(); break;
+      case 'open-url': createTab(String(args[0] || '')); break;
       case 'open-bookmarks': openPage('bookmarks.html'); break;
       case 'open-history': openPage('history.html'); break;
       case 'open-settings': openPage('settings.html'); break;
