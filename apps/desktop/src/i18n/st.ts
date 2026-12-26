@@ -94,7 +94,7 @@ export const st = defineLocale({
         openamer: "Mebala e ts'oantseng ea khalasi e ntle ka mebala e putsoa ea OpenAmer",
         'openamer-2026': 'Mafu a neutral, hetsi ha haholo holo, komposara ya pilula — tekiso ea 2026',
         slate: 'Slate blue e pholile — theme e shebile ho bopalami',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Lapa la papadi lefapanng, obsidian dark, motsoeneng efe — standard ya 2027'
       },
       themeSearchPlaceholder: 'Batlha li-theme tsa hau kapa VS Code Marketplace…',
       themeMarketplaceTag: 'Ho VS Code Marketplace'

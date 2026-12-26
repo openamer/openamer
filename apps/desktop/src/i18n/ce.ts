@@ -534,7 +534,8 @@ export const ce = defineLocale({
         mono: 'СӀегъа сагъа кӀазам — минимум',
         openamer: 'Стекло кӀазам, OpenAmer кӀазам',
         'openamer-2026': 'Нейтральные серые, почти чёрные кнопки, пилл-композер — стандарт 2026',
-        slate: 'Холодный сланцевый синий — тема для сосредоточенной разработки'
+        slate: 'Холодный сланцевый синий — тема для сосредоточенной разработки',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Поищите свои темы или в VS Code Marketplace…',
       themeMarketplaceTag: 'Из VS Code Marketplace'
