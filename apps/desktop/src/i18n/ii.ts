@@ -334,21 +334,21 @@ export const ii = defineLocale({
       groups: {
         chat: 'Chat & answers',
         connect: 'Access & keys',
-        behavior: 'Behavior',
-        surface: 'Interface',
-        system: 'System'
+        behavior: '行为',
+        surface: '界面',
+        system: 'ꆹꊿ'
       },
       appearanceViews: {
-        display: 'Display',
-        language: 'Language',
-        pet: 'Companion',
-        theme: 'Theme'
+        display: '显示',
+        language: '语言',
+        pet: '助手',
+        theme: '主题'
       },
       modelViews: {
         main: 'Main model',
         fallback: 'Fallback models',
         auxiliary: 'Auxiliary models',
-        subagents: 'Subagents',
+        subagents: 'ꌠꌠꌠꌠ',
         moa: 'Mixture of Agents'
       }
     },
@@ -796,8 +796,8 @@ export const ii = defineLocale({
       noOutput: 'ꑌꇁꌠꏦꅉꄿꇐꏦꎭꏦꅍꌠꄿ',
       savedMessage: name => `MCP ꌋꆀ ꇇꄉꑴꆏ ${name} ꌸꐛ。`,
       testOk: count => `ꐞꇁꄉ — ꌺꇐ ${count}${count === 1 ? '' : 's'} ꀞꄎ`,
-      enableServer: name => `开启 ${name}`,
-      disableServer: name => `关闭 ${name}`,
+      enableServer: name => `Enable ${name}`,
+      disableServer: name => `Disable ${name}`,
       serverEnabled: name => `${name} ꇇꄉꀐ — ꉈꆏ ꉚꇐ ꌸꐛ。`,
       serverDisabled: name => `${name} ꄖꄉꀐ — ꉈꆏ ꉚꇐ ꌸꐛ。`,
       toggleFailed: name => `${name} ꈏꃅ ꀋꄎ`,
@@ -807,8 +807,8 @@ export const ii = defineLocale({
       capabilitySummary: (tools, prompts, resources) =>
         `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} ꀊꅰꄉꀐ`,
       authenticatedMessage: (server, count) => `${server}: ꈁꇤ ${count}`,
-      enableTool: tool => `开启 ${tool}`,
-      disableTool: tool => `关闭 ${tool}`
+      enableTool: tool => `Enable ${tool}`,
+      disableTool: tool => `Disable ${tool}`
     },
     model: {
       loading: 'ꃀꏦꐯꍏꇗꎭꄿ…',
@@ -894,7 +894,7 @@ export const ii = defineLocale({
       connectAnother: 'ꁧꌠ ꋍꌠꑘ ꐛꌦꌠ',
       otherProviders: 'ꀍꂷ ꐛꌦꌠ',
       disconnect: 'ꀍꁧꌠ',
-      removeConfirm: provider => `删除 ${provider}?`,
+      removeConfirm: provider => `Remove ${provider}?`,
       removeExternalGeneric: provider => `${provider} ꆹ ꋍꊨ CLI ꃅꏦꃅꄉꌠꉬ — ꀞꇬ ꋊꄉꄡꑟ.`,
       removeKeyManaged: provider => `${provider} ꆹ API ꑭꌠ ꐙꄉꌠꉬ. API ꑭꌠꇬ ꋊꄉꄡꑟ.`,
       removeTerminalConfirm: (provider, command) =>
@@ -1001,7 +1001,7 @@ export const ii = defineLocale({
       postSetupErrorMessage: step => `${step} ꁱꄉꌠ ꉜ。`,
       postSetupFailed: step => `${step} ꌬꇁ ꃅꀋꉆ`,
       webSearchActive: backend => `ꎹꄷ：${backend}`,
-      webExtractActive: backend => `提取: ${backend}`,
+      webExtractActive: backend => `Extract: ${backend}`,
       webCapabilitySelectedMessage: (provider, capability) => `${provider} ꌬꐛꀐꇬ ꑴꇬ ${capability} ꌬꌠꉬ。`,
       failedSelectCapability: provider => `${provider} ꌸꄉꀋꄐ`,
       modelCount: count => `${count} ꑌꄻ${count === 1 ? '' : 's'}`,
@@ -1140,7 +1140,7 @@ export const ii = defineLocale({
       scanFailed: 'ꇬꎭꄿꁧ ꌺꐚ ꃅꋮ',
       searchFailed: 'ꎭꃅ ꌺꐚ ꃅꋮ',
       resultCount: (count, ms) => `${count} ꎷꐙꌠ${count === 1 ? '' : 's'}${ms !== null ? ` in ${ms}ms` : ''}`,
-      timedOut: sources => `超时: ${sources}`,
+      timedOut: sources => `Timed out: ${sources}`,
       findings: count => `${count} ꎷꐙꌠ${count === 1 ? '' : 's'}`,
       installStarted: name => `${name} ꌸꄉꄉ...`,
       uninstallStarted: name => `${name} ꁎꄉ...`
@@ -1168,7 +1168,7 @@ export const ii = defineLocale({
     archive: 'ꀊꎭ',
     sortAlpha: 'ꁱꂷꂴꄉꉬꄿ',
     toolsetsEnabled: (enabled, total) => `${enabled}/${total} ꌤꃅꈐꏭ ꁱꅐꀐ。`,
-    configureToolset: label => `配置 ${label}`,
+    configureToolset: label => `Configure ${label}`,
     toggleToolset: label => `${label} ꃅꌸꇐꂷꏾ ꁬꇁꁬꄉ`,
     appliesToNewSessions: name => `${name} ꀊꏀꉉꇬꇬꌬꅐꄡꐛꌠꉬ。`,
     failedToUpdate: name => `${name} ꌸꆕꀋꄐ`,
@@ -1240,7 +1240,7 @@ export const ii = defineLocale({
     files: 'ꃅꈭꐚ',
     ageNow: 'ꄿ',
     moreFiles: count => `ꁱꂷ ꀉꁁ +${count}`,
-    delegation: index => `委托 ${index}`,
+    delegation: index => `Delegation ${index}`,
     workers: count => `${count} ꇐꃅꊿ`,
     workersActive: count => `${count} ꃅꐛ`,
     agentsCount: count => `${count}${count === 1 ? 'agent' : 'agents'}`,
@@ -1464,7 +1464,7 @@ export const ii = defineLocale({
     startInBranch: branch => `${branch} ꇬ ꉉꐬ ꀉꆨ`,
     openamerActiveSessions: (version, count) => `OpenAmer ${version} · ꉉꐬ ꃅꐥ ${count}`,
     days: count => `${count} ꑍ`,
-    actualCost: cost => `实际 ${cost}`,
+    actualCost: cost => `actual ${cost}`,
     noUsage: period => `ꉈꑴ ꑍ ${period} ꈬꇬ ꀋꌤꃅꀋꐥꌐ。`,
     actions: count => `${count} ꎬꄜ`
   },
@@ -1627,10 +1627,10 @@ export const ii = defineLocale({
         help: 'ꌠꂷꃅꈴꇤ signal-cli REST ꋡꏦꎭꌠ URL.'
       }
     },
-    advanced: count => `高级 (${count})`,
-    clearField: key => `清除 ${key}`,
-    enableAria: name => `开启 ${name}`,
-    disableAria: name => `关闭 ${name}`,
+    advanced: count => `Advanced (${count})`,
+    clearField: key => `Clear ${key}`,
+    enableAria: name => `Enable ${name}`,
+    disableAria: name => `Disable ${name}`,
     platformEnabled: name => `${name} ꇖꊭꀐ`,
     platformDisabled: name => `${name} ꄡꃅꀐ`,
     setupSaved: name => `${name} ꄐꄉꌠ ꁱꄉꀐ`,
@@ -1679,9 +1679,9 @@ export const ii = defineLocale({
       github_comment: 'GitHub ꀨꂷ',
       log: 'ꇁꑠ',
       email: 'ꀤꌠꏣ',
-      telegram: 'ꄻꇐꄻꆿꁧ',
-      discord: 'ꄓꌠꆿ',
-      slack: 'ꌩꇁꈌ'
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack'
     },
     fieldDescription: 'ꀻꌠꁱꂷ',
     fieldDescriptionPlaceholder: 'ꃅꉻꉻꌺ ꂷꂷꄂꌠꈧꌠꁧꌠꐯꌺ',
@@ -1801,9 +1801,9 @@ ${mode} ꄓꈋꌠ ꉘꐨꄉꇬꆀ，ꍈꀋꁱ。`,
     deliveryLabels: {
       local: 'ꃅꑠꀕ',
       email: 'ꄓꇸꌋꃀ',
-      telegram: 'ꄂꇖꄂꀋꇁꌠ',
-      discord: 'ꄂꅇꄂꅇ',
-      slack: 'ꌠꇁꀋꌠ'
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack'
     },
     days: {
       '0': 'ꆏꑍꑭ',
@@ -2227,19 +2227,19 @@ ${mode} ꄓꈋꌠ ꉘꐨꄉꇬꆀ，ꍈꀋꁱ。`,
       searchPlaceholder: 'Find prompts',
       saved: 'Saved prompts',
       savedEmpty: 'No saved prompts yet',
-      topicsTitle: 'Topics',
+      topicsTitle: '主题',
       showLess: 'Show less',
       showMore: 'Show more',
-      filterAll: 'All',
+      filterAll: '全部',
       filterCore: 'OpenAmer',
-      filterOwn: 'Mine',
+      filterOwn: '我的',
       empty: 'No prompt matches',
       emptyHint: 'Pick another topic or clear the search.',
       newPrompt: 'New prompt',
-      newPromptTitle: 'Title',
+      newPromptTitle: '标题',
       newPromptBody: 'Prompt text with [placeholders]',
       savePrompt: 'Save prompt',
-      cancelPrompt: 'Cancel',
+      cancelPrompt: '取消',
       bookmark: 'Bookmark prompt',
       unsavePrompt: 'Remove bookmark',
       removePrompt: 'Delete prompt',
@@ -2247,54 +2247,54 @@ ${mode} ꄓꈋꌠ ꉘꐨꄉꇬꆀ，ꍈꀋꁱ。`,
       createdByYou: 'Created by you',
       insertHint: 'on a prompt inserts it into the composer',
       topics: {
-        analyze: 'Analyze',
-        ask: 'Ask',
-        assist: 'Assist',
-        followUp: 'Follow-up',
-        code: 'Code',
-        create: 'Create',
-        edit: 'Edit',
-        learn: 'Learn',
-        optimize: 'Optimize',
-        personalize: 'Personalize',
-        prepare: 'Prepare',
+        analyze: '分析',
+        ask: '询问',
+        assist: '协助',
+        followUp: '跟进',
+        code: 'ꈿꃀ',
+        create: '创建',
+        edit: '编辑',
+        learn: '学习',
+        optimize: '优化',
+        personalize: 'ꊿꃅ',
+        prepare: 'ꇁꌠ',
         troubleshoot: 'Troubleshoot'
       },
       prompts: {
         'compare-ai-vs-manual': {
           body: 'Compare AI-assisted analysis with manual analysis for [purpose]: strengths, blind spots, and which method wins for which case.',
-          title: 'Compare AI with manual analysis'
+          title: 'ꌠꌠꌠ ꌠꌠꌠ ꌠꌠꌠ'
         },
         'compare-options': {
-          body: 'List pros and cons of [Option A] and [Option B] for [project] against the same criteria, then recommend one with the reason.',
-          title: 'Weigh options A and B'
+          body: 'ꌠꌠꌠ ꌠꌠꌠ ꌠꌠꌠ ꌠꌠꌠ ꌠꌠꌠ',
+          title: 'ꌠꌠꌠ ꌠꌠꌠ ꌠꌠꌠ'
         },
         'compare-history': {
-          body: 'Compare how [projects or approaches] performed over [time range] and extract the lessons that still apply.',
-          title: 'Compare past performance'
+          body: 'ꌠꌠꌠ ꌠꌠꌠ ꌠꌠꌠ ꌠꌠꌠ',
+          title: '9 ꌠꌠꌠ'
         },
         'summarize-differences': {
-          body: 'Summarize the key differences between [tool 1] and [tool 2] for [use case] in a table: capability, cost, effort, risk.',
-          title: 'Summarize tool differences'
+          body: '10 ꌠꌠꌠ',
+          title: '11 ꌠꌠꌠ'
         },
         'root-cause': {
-          body: 'Analyze [symptom] and separate root cause from side effect. For each hypothesis name the check that would falsify it.',
-          title: 'Separate cause from symptom'
+          body: '12 ꌠꌠꌠ',
+          title: 'ꌠꏝꌠꏝꌠꏝ'
         },
         'measure-claim': {
-          body: 'My claim is [claim]. Define the exact measurement that would prove or disprove it, then run it and report the number.',
-          title: 'Turn a claim into a measurement'
+          body: 'ꌠꏝꌠꏝꌠꏝ',
+          title: 'ꌠꏝꌠꏝꌠꏝ'
         },
         'clarify-scope': {
-          body: 'Before you implement [task], ask me the five questions whose answers would most change the design.',
-          title: 'Clarify before building'
+          body: 'ꌠꏝꌠꏝꌠꏝ',
+          title: 'ꌠꌠꌠ ꌠꌠꌠ'
         },
         'challenge-assumptions': {
-          body: 'List every assumption this plan makes about [area]. Mark which ones are verified and which are guesses.',
-          title: 'Expose hidden assumptions'
+          body: 'ꌠꌠꌠ [area] ꌠꌠꌠ ꌠꌠꌠ ꌠꌠꌠ',
+          title: 'ꌠꌠꌠ ꌠꌠꌠ'
         },
         'whats-missing': {
-          body: 'What is missing here to call [goal] done? Name gaps in evidence, tests, docs and error handling separately.',
+          body: 'ꌠꌠꌠ [goal] ꌠꌠꌠ ꌠꌠꌠ ꌠꌠꌠ',
           title: 'What is still missing'
         },
         'decision-record': {
@@ -2303,42 +2303,42 @@ ${mode} ꄓꈋꌠ ꉘꐨꄉꇬꆀ，ꍈꀋꁱ。`,
         },
         'second-opinion': {
           body: 'Act as a skeptical reviewer of [plan or code]. Where would you bet it breaks first, and what is the cheapest guard against that?',
-          title: 'Get a second opinion'
+          title: 'Cyp a ndo ndop su'
         },
         'plan-my-day': {
-          body: 'Sort the open work in this project by impact and pick the three things I should do today, with the reason for each.',
-          title: 'Plan my day'
+          body: 'Zzur hngop dduo ndo hni dduo bo ddo, cyp su dduo ngo ndo ndo, cyp a ndo su ga.',
+          title: 'Dduo ngo ndo'
         },
         'summarize-thread': {
-          body: 'Summarize this conversation: decisions made, open questions, and what happens next. Keep it under 150 words.',
-          title: 'Summarize this thread'
+          body: 'Zzaw hni go: cyp su zzit, hngop ndo su, cyp a ndo ndo. Ndo 150 yyp ndo hmat.',
+          title: 'Zzaw hni go'
         },
         'draft-reply': {
-          body: 'Draft a reply to [message] in my voice: short, factual, no filler. Name the one thing I still need from them.',
-          title: 'Draft a reply'
+          body: 'Dduo a [message] go ngo go: ddo, jjie, hngop yyr. Suo yi ngo hnggo cyp a ngo.',
+          title: 'Dduo a go'
         },
         checklist: {
-          body: 'Turn [goal] into an ordered checklist with a verification step per item, so nothing can be marked done without evidence.',
-          title: 'Turn this into a checklist'
+          body: 'Hnyi [goal] su zzur yyr, mu yi yyr cyp a chop dduo, hngop a ndo ga hngop jjie.',
+          title: 'ꑍꇁꑠ ꀨꎭꂷ ꑭꌠꑳ'
         },
         'meeting-notes': {
-          body: 'Turn these notes into action items with owner and next step, then list what is still undecided.',
-          title: 'Notes into actions'
+          body: 'ꑍꇁꑠ ꑘꌠꑳ ꀨꎭꂷ ꇖꌠꑳ ꑠꑳ ꀤꑠ ꃀꌠꑳ ꑠꑳ ꁧꌠꑳ ꑭꌠꑳ ꑍꇁꑠ ꁧꑘꌠꑳ ꑭꌠꑳ',
+          title: 'ꑘꌠꑳ ꀨꎭꂷ ꇖꌠꑳ'
         },
         'resume-work': {
-          body: 'Read the current state of this project and tell me exactly where we stopped, what is verified, and the single next step.',
-          title: 'Resume where we stopped'
+          body: 'ꑍꇖꌠꑳ ꀤꌠꑳ ꑍꌠꑳ ꀨꎭꂷ ꌋꑠ ꇬꌠ ꑍꇁꑠ ꃅꀉ ꁧꌠꑳ ꑍꌠꑳ ꁧꇖꌠꑳ ꑭꌠꑳ ꀨꎭꂷ ꃀꌠꑳ',
+          title: 'ꃅꀉ ꑍꌠꑳ ꁧꌠꑳ ꀨꎭꂷ ꃀꌠꑳ'
         },
         'find-open-todos': {
-          body: 'Search this project for TODO, FIXME and half-finished code paths, then rank them by risk if left alone.',
-          title: 'Find open ends'
+          body: 'ꑍꇖꌠꑳ ꀤꌠꑳ ꑍꌠꑳ ꀨꎭꂷ ꌋꑠ TODO ꑠꑳ FIXME ꑠꑳ ꁧꌠꑳ ꑭꌠꑳ ꀨꎭꂷ ꇖꌠꑳ ꑠꑳ ꇁꑠ ꑍꇁꑠ ꁧꌠꑳ ꑭꌠꑳ ꑠꑳ ꀉꌠꑳ',
+          title: 'ꌋꑠ ꁧꌠꑳ ꑭꌠꑳ'
         },
         'recap-session': {
-          body: 'Recap the last session on [topic]: what changed on disk, what was only claimed, and what still needs proof.',
-          title: 'Recap the last session'
+          body: 'ꑍꌠꑳ ꁧꌠꑳ ꀨꎭꂷ [topic] ꑠꑳ ꇁꑠ ꑍꇁꑠ ꀨꎭꂷ ꑍꌠꑳ ꑠꑳ ꇬꌠꑠ ꑍꇁꑠ ꀨꎭꂷ ꁧꌠꑳ ꑭꌠꑳ ꑠꑳ ꌋꑠ ꇖꌠꑳ',
+          title: 'ꑍꌠꑳ ꁧꌠꑳ ꀨꎭꂷ ꇁꑠ ꑍꇁꑠ'
         },
         'catch-up-changes': {
-          body: 'Show me what changed in this repo since [date or commit] and separate behaviour changes from refactors and formatting.',
+          body: 'ꀨꎭꂷ ꌋꑠ ꇁꑠ ꑍꇁꑠ [date or commit] ꑠꑳ ꑍꌠꑳ ꀨꎭꂷ ꇖꌠꑳ ꑠꑳ ꇁꑠ ꑍꇁꑠ ꑠꑳ ꁧꌠꑳ ꑭꌠꑳ ꑠꑳ ꀉꌠꑳ',
           title: 'ꌠꌶꌶꌠꌶ'
         },
         'restore-context': {
@@ -2390,16 +2390,16 @@ ${mode} ꄓꈋꌠ ꉘꐨꄉꇬꆀ，ꍈꀋꁱ。`,
           title: 'ꌠꌶꌶꌠꌶꌠꌶ'
         },
         'rename-across': {
-          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
-          title: 'Rename across the codebase'
+          body: 'ꇁꑠ [old name] ꀨꎭꂷ [new name] ꑠꑳ ꑍꌠꑳ ꀨꎭꂷ ꌋꑠ ꇖꌠꑳ ꑠꑳ ꁧꌠꑳ ꑭꌠꑳ ꑠꑳ ꀉꌠꑳ ꑠꑳ ꌋꑠ ꑭꌠꑳ ꇁꑠ ꇖꌠꑳ ꀨꎭꂷ ꑍꌠꑳ',
+          title: 'ꇁꑠ ꑍꌠꑳ ꀨꎭꂷ ꇖꌠꑳ ꑠꑳ ꑍꌠꑳ ꀨꎭꂷ ꇁꑠ ꑍꇁꑠ'
         },
         'extract-function': {
-          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
-          title: 'Extract a function'
+          body: 'Hnyi [block] su a suo yi dduo, cyp a chop dduo. Dduo hni hmat, cyp a ndo su ga.',
+          title: 'Hnyi a dduo'
         },
         'migrate-api': {
-          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
-          title: 'Migrate to the new API'
+          body: 'Hnyi [call site] su [new API]. Zzur mu su dduo hmat, mu yi cyp a chop dduo.',
+          title: 'Hnyi su ndo API'
         },
         'update-deps': {
           body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
@@ -2426,28 +2426,28 @@ ${mode} ꄓꈋꌠ ꉘꐨꄉꇬꆀ，ꍈꀋꁱ。`,
           title: 'Quiz me'
         },
         'reading-list': {
-          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
-          title: 'Curate a reading list'
+          body: 'ꀀꀁꀂ [topic] ꀃꀄ',
+          title: 'ꀅꀆꀇ'
         },
         'profile-hotpath': {
-          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
-          title: 'Profile the hot path'
+          body: 'ꀈꀉꀊ [path or function] ꀋꀌ ꀍꀎ',
+          title: 'ꀏꀐꀑ'
         },
         'reduce-tokens': {
-          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
-          title: 'Reduce token cost'
+          body: 'ꀒꀓꀔ [prompt or request] ꀕꀖ',
+          title: 'ꀗꀘꀙ'
         },
         'cache-plan': {
-          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
-          title: 'Add a cache'
+          body: 'ꀚꀛꀜ [call] ꀝꀞ ꀟꀠ',
+          title: 'ꀡꀢꀣ'
         },
         'query-tuning': {
-          body: 'Make [query] faster and show the plan before and after. If the plan does not change, say so and stop.',
-          title: 'Tune the query'
+          body: 'ꀤꀥꀦ [query] ꀧꀨ',
+          title: 'ꀩꀪꀫ'
         },
         'bundle-size': {
-          body: 'Explain what made [bundle] grow by [size] and remove it without changing behaviour. Prove the size difference.',
-          title: 'Shrink the bundle'
+          body: 'ꀬꀭꀮ [bundle] ꀯꀰ [size] ꀱꀲ',
+          title: 'ꀳꀴꀵ'
         },
         'set-tone': {
           body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
@@ -2506,8 +2506,8 @@ ${mode} ꄓꈋꌠ ꉘꐨꄉꇬꆀ，ꍈꀋꁱ。`,
           title: 'Compare environments'
         },
         'recover-state': {
-          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
-          title: 'Recover a broken state'
+          body: 'ꀋꇗꑌ ꀃꌺꂷ: [ꑘꃅꌠ]. ꀋꇗꑳ ꀑꌠꂷ ꀋꇗꑌ ꀑꁧꂷ, ꀋꇬꌠꂷ ꀑꌠꂷ, ꀑꌠꂷ ꀑꁧꂷ ꀋꇗꑳꂷ ꀑꌠꂷ ꀋꇗꑌ ꀑꁧꂷ ꀑꌠꂷ ꀋꇗꑌ ꀑꁧꂷ.',
+          title: 'ꀃꌺꂷ ꀋꇗꑌ ꀑꌠꂷ'
         }
       }
     }
@@ -3680,7 +3680,7 @@ ${mode} ꄓꈋꌠ ꉘꐨꄉꇬꆀ，ꍈꀋꁱ。`,
     agents: 'ꀉꁍ',
     artifacts: 'ꂭꃅ',
     keybinds: 'ꅇꃀꈌꁏ',
-    about: '关于 OpenAmer',
+    about: 'About OpenAmer',
     search: 'ꌠꑟ',
     language: '语言',
     theme: '主题',

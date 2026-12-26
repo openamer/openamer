@@ -2085,28 +2085,28 @@ Sala ovahe ku landa ${mode} yomurongo.`,
           title: 'Pura ndje'
         },
         'reading-list': {
-          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
-          title: 'Curate a reading list'
+          body: 'Paa ondunge onandje ondjipa kombinga ya [topic]: omambo omambo ondjipa, omambo omambo ondjipa omambo omambo ondjipa.',
+          title: 'Ongura ondunge onandje'
         },
         'profile-hotpath': {
-          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
-          title: 'Profile the hot path'
+          body: 'Profile [path or function] na pa omambo omambo ondjipa ondjipa. Kureka tjinene tjinene tjinene.',
+          title: 'Profile hot path'
         },
         'reduce-tokens': {
-          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
-          title: 'Reduce token cost'
+          body: 'Kutha omambo omambo ondjipa [prompt or request] ondjipa ondjipa. Pa ondjipa ondjipa.',
+          title: 'Kutha omambo omambo'
         },
         'cache-plan': {
-          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
-          title: 'Add a cache'
+          body: 'Design cache kombinga ya [call]: key, invalidation, staleness risk na test ondjipa.',
+          title: 'Ongura cache'
         },
         'query-tuning': {
-          body: 'Make [query] faster and show the plan before and after. If the plan does not change, say so and stop.',
-          title: 'Tune the query'
+          body: 'Make [query] ondjipa na pa plan ondjipa ondjipa. Tjinene tjinene tjinene.',
+          title: 'Longisa omutanya'
         },
         'bundle-size': {
-          body: 'Explain what made [bundle] grow by [size] and remove it without changing behaviour. Prove the size difference.',
-          title: 'Shrink the bundle'
+          body: 'Kutja omutya [bundle] oukuva okutja [size] u kure na u kure u na okutya omutya oukuva. Longisa omutya u na okutya omutya oukuva.',
+          title: 'Kureka omutya'
         },
         'set-tone': {
           body: 'Kutja mbe, hara mbe [tone, e.g. blunt and short]. Kode na commits tja mbe mEenglish.',
@@ -2133,39 +2133,39 @@ Sala ovahe ku landa ${mode} yomurongo.`,
           title: 'Omutuara womupandulo'
         },
         'migration-plan': {
-          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
-          title: 'Migration plan'
+          body: 'Nyola ondjapa yokuatjire [change]: omutya womatjire, omutya u na okutya omutya oukuva, na okutya omutya oukuva.',
+          title: 'Ondjapa yokuatjire'
         },
         'test-plan': {
-          body: 'Write the test plan for [feature]: the cases that matter, one test each, and which one you would write first.',
-          title: 'Test plan'
+          body: 'Nyola ondjapa yokuatjire [feature]: omutya u na okutya omutya oukuva, omutya u na okutya omutya oukuva, na okutya omutya oukuva.',
+          title: 'Ondjapa yokuatjire'
         },
         'risk-register': {
-          body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
-          title: 'Risk register'
+          body: 'Longisa omutya womatjire [plan] na okutya omutya oukuva, omutya u na okutya omutya oukuva na okutya omutya oukuva.',
+          title: 'Ondjapa yomutya'
         },
         'rollback-plan': {
-          body: 'Write the rollback plan for [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
-          title: 'Rollback plan'
+          body: 'Nyola ondjapa yokuatjire [change]: omutya womatjire, omutya u na okutya omutya oukuva, na okutya omutya oukuva.',
+          title: 'Ondjapa yokuatjire'
         },
         'debug-repro': {
-          body: 'Build the smallest reproduction of [bug] and show it failing. No fix before the repro is reliable.',
-          title: 'Build a reproduction'
+          body: 'Longisa omutya womatjire [bug] na okutya omutya oukuva. Ka ri na okutya omutya oukuva.',
+          title: 'Tunga okurorera vali'
         },
         'read-stacktrace': {
-          body: 'Read this stack trace, name the first frame that belongs to us, and say what state the code was in at that point.',
-          title: 'Read the stack trace'
+          body: 'Resa orupapara rwomakuma ndwi, tanga orupa rwotjitenga ndu ri rwetuye, nu hee ngunda okode i ri mu ndjira ndji.',
+          title: 'Resa orupapara rwomakuma'
         },
         'flaky-test': {
-          body: 'Find out why [test] is flaky: is it timing, shared state or the environment? Report the evidence, then fix the cause.',
-          title: 'Tame a flaky test'
+          body: 'Tjivisa kutja otest [test] i na otjipuka tjike: oondando, ombango ndji ya yarisiwa poo ombango? Hinda ouatjiri, nu panga orsuka.',
+          title: 'Hunisa otest ndji ha kara ko'
         },
         'env-diff': {
-          body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
-          title: 'Compare environments'
+          body: 'Yeranisa ombango ndji [thing] i wapa mu yo na ndji i ha wapa mu yo: oongwava, oondjira, oovariabli vyombango, oompeko.',
+          title: 'Yeranisa oombango'
         },
         'recover-state': {
-          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          body: 'Ombango ndji ya puka: [symptom]. Tjivisa kutja tjike tji tji ri tjo ndoto, tji vandeka, nu panga nomukambo umwe au haka kunwa.',
           title: 'Garurisa omurungu omutjandjuke'
         }
       }
