@@ -16,9 +16,14 @@ test('isProtectedOpenAmerProcess protects the cron host and bare CLI sessions', 
     commandLine:
       'C:\\Users\\x\\AppData\\Roaming\\uv\\python\\cpython-3.11-windows-x86_64-none\\python.exe -m openamer_cli.main gateway run'
   }
+
   const session = { pid: 2, parentPid: 0, commandLine: '"C:\\app\\openamer-agent\\venv\\Scripts\\openamer.exe"' }
   const backend = { pid: 3, parentPid: 0, commandLine: 'python.exe openamer serve --port 4321 --token abc' }
-  const watcher = { pid: 4, parentPid: 0, commandLine: 'python.exe C:\\app\\openamer-agent\\scripts\\session_to_brain.py --watch' }
+  const watcher = {
+    pid: 4,
+    parentPid: 0,
+    commandLine: 'python.exe C:\\app\\openamer-agent\\scripts\\session_to_brain.py --watch'
+  }
 
   assert.equal(isProtectedOpenAmerProcess(gateway), true)
   assert.equal(isProtectedOpenAmerProcess(session), true)
@@ -52,7 +57,10 @@ test('killOtherOpenAmerProcesses is a no-op off Windows', () => {
 
   const result = killOtherOpenAmerProcesses('C:\\root', {
     isWindows: false,
-    listOpenAmerProcesses: () => [{ pid: 1, parentPid: 0 }, { pid: 2, parentPid: 0 }],
+    listOpenAmerProcesses: () => [
+      { pid: 1, parentPid: 0 },
+      { pid: 2, parentPid: 0 }
+    ],
     killProcessTree: (pid: number) => killed.push(pid)
   })
 
@@ -159,7 +167,8 @@ test('every live bare openamer.exe the enumerator returns is protected', () => {
   // Live invariant against this machine: an interactive CLI session (cmdline is
   // just the launcher path) must never be reaped by a desktop quit. On a host
   // without a matching process the loop is trivially empty and still passes.
-  const installRoot = process.env.OPENAMER_SMOKE_INSTALL_ROOT || 'C:\\Users\\damir\\AppData\\Local\\openamer-laptop\\openamer-agent'
+  const installRoot =
+    process.env.OPENAMER_SMOKE_INSTALL_ROOT || 'C:\\Users\\damir\\AppData\\Local\\openamer-laptop\\openamer-agent'
   const result = listOpenAmerProcessesViaPowerShell(installRoot, process.pid)
 
   for (const info of result) {

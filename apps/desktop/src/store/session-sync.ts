@@ -8,8 +8,7 @@
 const CHANNEL_NAME = 'openamer:sessions'
 
 /** Null where BroadcastChannel is unavailable (older Electron, some test setups). */
-const channel =
-  typeof BroadcastChannel === 'undefined' ? null : new BroadcastChannel(CHANNEL_NAME)
+const channel = typeof BroadcastChannel === 'undefined' ? null : new BroadcastChannel(CHANNEL_NAME)
 
 /**
  * Tell the other windows that the session list changed.
