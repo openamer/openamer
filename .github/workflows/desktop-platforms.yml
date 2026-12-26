@@ -129,10 +129,16 @@ jobs:
 
       - name: Build the macOS installers
         working-directory: apps/desktop
-        # both architectures in one run: the runner is arm64, the x64 slice is
-        # cross-built (electron ships both binaries; node-pty has prebuilds for
-        # darwin-x64 and darwin-arm64).
-        run: npm run dist:mac -- --x64 --arm64
+        # arm64 is the runner's own architecture, so the wrapper's electronDist
+        # (node_modules/electron/dist) is the right Electron. For x64 it is NOT:
+        # that dist is arm64 and electron-builder reuses it verbatim, so the
+        # first dispatch shipped "x64" zip/dmg whose Electron Framework was
+        # arm64 (checked: Mach-O cputype 0x0100000c in both). The x64 build
+        # therefore calls electron-builder directly, without electronDist, and
+        # lets it fetch the darwin-x64 Electron itself.
+        run: |
+          npm run dist:mac -- --arm64
+          ../../node_modules/.bin/electron-builder --mac dmg zip --x64
         env:
           NODE_OPTIONS: --max-old-space-size=16384
           # unsigned release: do not look for a signing identity in the keychain
