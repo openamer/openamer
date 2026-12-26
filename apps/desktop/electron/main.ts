@@ -1282,6 +1282,13 @@ function openExternalUrl(rawUrl) {
     return false
   }
 
+  // Every http(s) link OpenAmer opens lands in the in-app OpenAmer Browser
+  // (not in an external browser).
+  if (parsed.protocol === 'http:' || parsed.protocol === 'https:') {
+    void openAmerBrowserWindow(parsed.toString())
+    return true
+  }
+
   // `file://` URLs come from the artifacts panel (the renderer can't open
   // them itself because Chromium blocks file:// navigation from the app
   // origin). Hand them to `shell.openPath`, which dispatches to the OS
@@ -5246,10 +5253,23 @@ async function ensureSearchEngine(): Promise<void> {
 // The in-app browser: one window of this app, start page = the local search
 // engine. Links open in the same window; Alt+Left/Right, F5 navigate.
 import { registerBrowserHost } from './browser-host'
-const BROWSER_UI_ROOT = path.join(OPENAMER_HOME, 'openamer-browser')
+// The browser UI ships inside the repo (apps/browser/electron) so every
+// OpenAmer install has it; the legacy OPENAMER_HOME/openamer-browser copy
+// is only a fallback for older installs.
+function browserUiRoot(): string {
+  for (const root of [ACTIVE_OPENAMER_ROOT, OPENAMER_HOME]) {
+    const dir = path.join(root, 'apps', 'browser', 'electron')
+    if (fileExists(path.join(dir, 'renderer', 'browser.html'))) {
+      return dir
+    }
+  }
+  return path.join(OPENAMER_HOME, 'openamer-browser')
+}
+
+const BROWSER_UI_ROOT = browserUiRoot()
 let amerBrowserWindow: BrowserWindow | null = null
 
-async function openAmerBrowserWindow(): Promise<void> {
+async function openAmerBrowserWindow(startUrl?: string): Promise<void> {
   await ensureSearchEngine()
 
   if (amerBrowserWindow && !amerBrowserWindow.isDestroyed()) {
@@ -5276,6 +5296,12 @@ async function openAmerBrowserWindow(): Promise<void> {
     amerBrowserWindow = null
   })
   registerBrowserHost()
+  if (startUrl) {
+    win.webContents.once('did-finish-load', () => {
+      win.webContents.send('cmd', 'open-url', startUrl)
+    })
+  }
+
   await win.loadFile(path.join(BROWSER_UI_ROOT, 'renderer', 'browser.html'))
 }
 
