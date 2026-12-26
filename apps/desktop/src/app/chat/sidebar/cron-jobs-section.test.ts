@@ -42,10 +42,6 @@ describe('sortCronJobs', () => {
     const errored = job({ id: 'b-error', name: 'BBB', state: 'error' })
     const zebra = job({ id: 'zebra', name: 'Zebra' })
 
-    expect(sortCronJobs([zebra, disabled, errored]).map(entry => entry.id)).toEqual([
-      'zebra',
-      'a-disabled',
-      'b-error'
-    ])
+    expect(sortCronJobs([zebra, disabled, errored]).map(entry => entry.id)).toEqual(['zebra', 'a-disabled', 'b-error'])
   })
 })

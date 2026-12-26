@@ -556,8 +556,7 @@ export const sk = defineLocale({
       cantUpdate: 'Táto zostava sa nemôže aktualizovať zvnútra aplikácie.',
       cantReach: 'Nepodarilo sa spojiť s aktualizačným serverom.',
       tapCheck: 'Klepnutím na „Skontrolovať teraz“ vyhľadáte aktualizácie.',
-      updateReady: count =>
-        `Nová aktualizácia je pripravená (${count} ${count === 1 ? 'zmena' : 'zmeny'} zahrnutá).`,
+      updateReady: count => `Nová aktualizácia je pripravená (${count} ${count === 1 ? 'zmena' : 'zmeny'} zahrnutá).`,
       lastChecked: age => `Naposledy skontrolované ${age}`,
       justNowSuffix: ' · práve teraz',
       automaticUpdates: 'Automatické aktualizácie',
