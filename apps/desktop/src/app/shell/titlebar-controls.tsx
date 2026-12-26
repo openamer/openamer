@@ -98,6 +98,14 @@ function useModifierHeld(): boolean {
   return held
 }
 
+/** Opens the local OpenAmer Search engine (it is guaranteed up by the main process). */
+const searchEngineTool: TitlebarTool = {
+  id: 'websearch',
+  label: 'OpenAmer Search',
+  icon: <Codicon name="search" />,
+  href: 'http://127.0.0.1:8090/'
+}
+
 export function TitlebarControls({ leftTools = [], tools = [], onOpenSettings }: TitlebarControlsProps) {
   const { t } = useI18n()
   const navigate = useNavigate()
@@ -168,6 +176,7 @@ export function TitlebarControls({ leftTools = [], tools = [], onOpenSettings }:
       },
       title: t.titlebar.swapSidebarSidesTitle
     },
+    searchEngineTool,
     ...leftTools
   ]
 
