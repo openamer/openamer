@@ -5204,6 +5204,7 @@ function searchEngineUp(): Promise<boolean> {
       res.resume()
       resolve(res.statusCode === 200)
     })
+
     req.on('error', () => resolve(false))
     req.setTimeout(1200, () => {
       req.destroy()
@@ -5218,18 +5219,25 @@ async function ensureSearchEngine(): Promise<void> {
   if (await searchEngineUp()) {
     return
   }
+
   for (const root of [OPENAMER_HOME, ACTIVE_OPENAMER_ROOT]) {
     const dir = path.join(root, 'apps', 'websearch')
+
     if (!fileExists(path.join(dir, 'app', 'server.py'))) {
       continue
     }
+
     const py = findPythonForRoot(root)
+
     if (!py) {
       continue
     }
+
     spawn(py, [path.join(dir, 'app', 'server.py')], { cwd: dir, detached: true, stdio: 'ignore' })
+
     break
   }
+
   for (let i = 0; i < 60 && !(await searchEngineUp()); i += 1) {
     await new Promise((r) => setTimeout(r, 250))
   }
@@ -5243,10 +5251,13 @@ let amerBrowserWindow: BrowserWindow | null = null
 
 async function openAmerBrowserWindow(): Promise<void> {
   await ensureSearchEngine()
+
   if (amerBrowserWindow && !amerBrowserWindow.isDestroyed()) {
     amerBrowserWindow.focus()
+
     return
   }
+
   const win = new BrowserWindow({
     autoHideMenuBar: true,
     height: 900,
@@ -5259,6 +5270,7 @@ async function openAmerBrowserWindow(): Promise<void> {
     },
     width: 1400
   })
+
   amerBrowserWindow = win
   win.on('closed', () => {
     amerBrowserWindow = null
@@ -11461,6 +11473,7 @@ async function offerRendererRecovery(reason: string, exitCode: number): Promise<
   const german = ((app.getLocale && app.getLocale()) || '').toLowerCase().startsWith('de')
   const totalMb = Math.round(os.totalmem() / (1024 * 1024))
   const freeMb = Math.round(os.freemem() / (1024 * 1024))
+
   const cause = german
     ? reason === 'oom'
       ? 'Windows hat den Anzeige-Prozess wegen Speichermangel beendet.'

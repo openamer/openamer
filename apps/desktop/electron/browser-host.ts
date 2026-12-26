@@ -1,9 +1,10 @@
+import fs from 'node:fs'
+import path from 'node:path'
+
 /** In-app browser host: implements the IPC contract of apps/browser/electron/preload.js
  *  so the full browser UI (tabs, address bar, bookmarks, history, 16 locales) runs
  *  inside the desktop app instead of a separate program. */
 import { app, dialog, ipcMain, shell } from 'electron'
-import fs from 'node:fs'
-import path from 'node:path'
 
 const DATA_DIR = path.join(app.getPath('appData'), 'openamer-browser', 'browser-data')
 
@@ -35,7 +36,7 @@ function writeJson(name: string, value: unknown): void {
 let registered = false
 
 export function registerBrowserHost(): void {
-  if (registered) return
+  if (registered) {return}
   registered = true
 
   const settings = (): Record<string, unknown> => ({
@@ -54,18 +55,21 @@ export function registerBrowserHost(): void {
     const item = { id: String(Date.now()), addedAt: new Date().toISOString(), ...bm }
     list.push(item)
     writeJson('bookmarks.json', list)
+
     return item
   })
   ipcMain.handle('update-bookmark', (_e, id: string, updates: Record<string, unknown>) => {
     const list = readJson('bookmarks.json', []) as Array<Record<string, unknown>>
     const next = list.map((b) => (b.id === id ? { ...b, ...updates } : b))
     writeJson('bookmarks.json', next)
+
     return next
   })
   ipcMain.handle('delete-bookmark', (_e, id: string) => {
     const list = readJson('bookmarks.json', []) as Array<Record<string, unknown>>
     const next = list.filter((b) => b.id !== id)
     writeJson('bookmarks.json', next)
+
     return next
   })
   ipcMain.handle('import-bookmarks', () => null)
@@ -75,12 +79,15 @@ export function registerBrowserHost(): void {
   ipcMain.handle('add-history', (_e, url: string, title: string) => {
     const list = readJson('history.json', []) as Array<Record<string, unknown>>
     list.push({ url, title, at: new Date().toISOString() })
-    if (list.length > 5000) list.splice(0, list.length - 5000)
+
+    if (list.length > 5000) {list.splice(0, list.length - 5000)}
     writeJson('history.json', list)
+
     return true
   })
   ipcMain.handle('clear-history', () => {
     writeJson('history.json', [])
+
     return true
   })
 
@@ -88,11 +95,14 @@ export function registerBrowserHost(): void {
   ipcMain.handle('set-settings', (_e, next: Record<string, unknown>) => {
     const merged = { ...settings(), ...next }
     writeJson('settings.json', merged)
+
     return merged
   })
   ipcMain.handle('select-download-location', async () => {
     const result = await dialog.showOpenDialog({ properties: ['openDirectory'] })
-    if (result.canceled || !result.filePaths[0]) return null
+
+    if (result.canceled || !result.filePaths[0]) {return null}
+
     return result.filePaths[0]
   })
 
