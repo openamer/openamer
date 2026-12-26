@@ -176,6 +176,7 @@ export function TitlebarControls({ leftTools = [], tools = [], onOpenSettings }:
       },
       title: t.titlebar.swapSidebarSidesTitle
     },
+    searchEngineTool,
     ...leftTools
   ]
 
@@ -314,7 +315,6 @@ export function TitlebarControls({ leftTools = [], tools = [], onOpenSettings }:
         aria-label={t.shell.appControls}
         className="fixed right-(--titlebar-tools-right) top-(--titlebar-controls-top) z-70 flex flex-row items-center justify-end gap-x-1 pointer-events-auto select-none [-webkit-app-region:no-drag]"
       >
-        <TitlebarToolButton navigate={navigate} tool={searchEngineTool} />
         {visibleSystemTools.map(tool => (
           <TitlebarToolButton key={tool.id} navigate={navigate} tool={tool} />
         ))}
