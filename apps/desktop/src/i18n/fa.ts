@@ -880,7 +880,7 @@ export const fa = defineLocale({
       moaDesc:
         'پیش‌تنظیم‌های نام‌دار را پیکربندی کنید که به‌عنوان مدل‌ها زیر ارائه‌دهندهٔ Mixture of Agents ظاهر می‌شوند. تجمیع‌کننده مدل کنش‌گر است - هر مرحله از حلقهٔ ابزار را اجرا می‌کند و بیشتر هزینهٔ اجرا به ارائه‌دهندهٔ آن صورت‌حساب می‌شود.',
       staleAux: (count, names, provider) =>
-        `${count} ${count === 1 ? 'وظیفه' : 'وظایف'} (${names}) هنوز روی ${provider} اجرا می‌شود، نه مدل اصلی شما.`,
+        `${count} وظیفهٔ ${count === 1 ? 'وظیفه' : 'وظایف'} (${names}) هنوز روی ${provider} اجرا می‌شود، نه مدل اصلی شما.`,
       otherProviders: 'ارائه‌دهندگان دیگر',
       setDefault: 'تنظیم پیش‌فرض',
       addPreset: 'افزودن پیش‌تنظیم',
@@ -2384,155 +2384,155 @@ export const fa = defineLocale({
         },
         'write-tests': {
           body: 'تست‌های مورد نیاز این تغییر را بنویسید، از جمله یک تست که قبل از رفع اشکال شکست می‌خورد. آن‌ها را اجرا کنید و خروجی را نشان دهید.',
-          title: 'Write the missing tests'
+          title: 'نوشتن تست‌های ناقص'
         },
         'find-bug': {
-          body: 'Find why [symptom] happens. Form one hypothesis at a time, prove or kill it with a measurement, and only then change code.',
-          title: 'Find the bug'
+          body: 'پیدا کردن علت رخ دادن [symptom]. هر بار یک فرضیه بسازید، آن را با اندازه‌گیری ثابت یا رد کنید و تنها پس از آن کد را تغییر دهید.',
+          title: 'پیدا کردن باگ'
         },
         'tighten-diff': {
-          body: 'Reduce this change to the smallest diff that solves the problem. List what you would leave out and why.',
-          title: 'Keep the diff small'
+          body: 'کاهش این تغییر به کوچک‌ترین diffی که مشکل را حل می‌کند. مواردی که حذف می‌کنید و دلیل آن را لیست کنید.',
+          title: 'کوچک نگه داشتن diff'
         },
         'scaffold-feature': {
-          body: 'Scaffold [feature] end to end: data model, entry point, tests and docs. Name every file you create.',
-          title: 'Scaffold a feature'
+          body: 'ساخت اسکلت (Scaffold) ویژگی [feature] از ابتدا تا انتها: مدل داده، نقطه ورود، تست‌ها و مستندات. نام هر فایلی که می‌سازید را ذکر کنید.',
+          title: 'ساخت اسکلت یک ویژگی'
         },
         'write-readme': {
-          body: 'Write a README for this project: what it does, how to run it, how to verify it works, and the known limits.',
-          title: 'Write the README'
+          body: 'نوشتن یک README برای این پروژه: کاربرد آن، نحوه اجرا، نحوه تایید عملکرد و محدودیت‌های شناخته شده.',
+          title: 'نوشتن README'
         },
         'api-endpoint': {
-          body: 'Add an endpoint for [resource]: route, validation, error cases and a test per case. Follow the existing patterns.',
-          title: 'Add an endpoint'
+          body: 'افزودن یک endpoint برای [resource]: مسیر، اعتبارسنجی، موارد خطا و یک تست برای هر مورد. از الگوهای موجود پیروی کنید.',
+          title: 'افزودن یک endpoint'
         },
         'ui-component': {
-          body: 'Build [component] with the existing primitives: states for loading, empty, error and full, plus keyboard access.',
-          title: 'Build a UI component'
+          body: 'ساخت [component] با استفاده از primitives موجود: حالت‌های در حال بارگذاری، خالی، خطا و پر، به همراه دسترسی از طریق کیبورد.',
+          title: 'ساخت یک کامپوننت UI'
         },
         'sample-data': {
-          body: 'Generate realistic sample data for [entity]: 20 rows that expose the edge cases the UI must survive.',
-          title: 'Generate sample data'
+          body: 'تولید داده‌های نمونه واقع‌گرایانه برای [entity]: ۲۰ ردیف که موارد خاص (edge cases) مورد نیاز برای بقای UI را پوشش دهد.',
+          title: 'تولید داده‌های نمونه'
         },
         'rename-across': {
-          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
-          title: 'Rename across the codebase'
+          body: 'تغییر نام [old name] به [new name] در تمام نقاط استفاده، شامل تست‌ها، مستندات و تنظیمات. لیست را قبل از ویرایش نمایش دهید.',
+          title: 'تغییر نام در کل کدبیس'
         },
         'extract-function': {
-          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
-          title: 'Extract a function'
+          body: 'استخراج [block] به یک تابع نام‌گذاری شده به همراه یک تست. رفتار را یکسان نگه دارید و دلیل مناسب بودن نام را بگویید.',
+          title: 'استخراج یک تابع'
         },
         'migrate-api': {
-          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
-          title: 'Migrate to the new API'
+          body: 'مهاجرت [call site] به [new API]. تمام تفاوت‌های رفتاری را لیست کرده و برای هر کدام یک تست بنویسید.',
+          title: 'مهاجرت به API جدید'
         },
         'update-deps': {
-          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
-          title: 'Update dependencies'
+          body: 'به‌روزرسانی [dependency] به جدیدترین نسخه سازگار، اجرای بررسی‌ها و گزارش موارد خراب شده به همراه diff اصلاح‌کننده.',
+          title: 'به‌روزرسانی وابستگی‌ها'
         },
         'format-pass': {
-          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
-          title: 'Formatter-only pass'
+          body: 'اجرای formatter روی [path] به عنوان یک commit مجزا تا تغییر واقعی بعدی خوانا باشد. ثابت کنید diff فقط مربوط به فرمت‌بندی است.',
+          title: 'اجرای صرفاً فرمت‌بندی'
         },
         'tour-codebase': {
-          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
-          title: 'Tour the codebase'
+          body: 'یک تور مطالعه از این کدبیس به من بدهید: پنج فایلی که بیشترین توضیح را می‌دهند، به ترتیب درست و هر کدام در یک جمله.',
+          title: 'تور کدبیس'
         },
         'teach-concept': {
-          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
-          title: 'Teach me the concept'
+          body: 'مفهوم [concept] را با شروع از آنچه درباره [related thing] می‌دانم، به همراه یک مثال عملی و یک تله (trap) به من بیاموزید.',
+          title: 'آموزش مفهوم'
         },
         'trace-dataflow': {
-          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
-          title: 'Trace the data flow'
+          body: 'ردیابی [value] از جایی که وارد سیستم می‌شود تا جایی که ذخیره و رندر می‌شود. هر گام را با نام فایل و تابع مشخص کنید.',
+          title: 'ردیابی جریان داده'
         },
         'quiz-me': {
-          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
-          title: 'Quiz me'
+          body: 'از من درباره [topic] با پنج سوال که به تدریج سخت‌تر می‌شوند آزمون بگیرید و سپس مواردی که اشتباه کردم را توضیح دهید.',
+          title: 'آزمون گرفتن'
         },
         'reading-list': {
-          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
-          title: 'Curate a reading list'
+          body: 'یک لیست مطالعه کوتاه درباره [topic] به من بدهید: ابتدا منابع اصلی، و برای هر کدام اینکه چه پاسخی می‌دهد و چه چیزی را پوشش نمی‌دهد.',
+          title: 'گردآوری لیست مطالعه'
         },
         'profile-hotpath': {
-          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
-          title: 'Profile the hot path'
+          body: 'پروفایل کردن [path or function] و نام بردن سه مورد پرهزینه اول با اعداد. تا زمان تکرار اندازه‌گیری، چیزی را تغییر ندهید.',
+          title: 'پروفایل کردن مسیر داغ (hot path)'
         },
         'reduce-tokens': {
-          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
-          title: 'Reduce token cost'
+          body: 'کاهش هزینه توکن‌های [prompt or request] به نصف، بدون حذف بخش‌هایی که پاسخ را تغییر می‌دهند. حالت قبل و بعد را نشان دهید.',
+          title: 'کاهش هزینه توکن'
         },
         'cache-plan': {
-          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
-          title: 'Add a cache'
+          body: 'طراحی کش برای [call]: کلید، ابطال (invalidation)، ریسک قدیمی شدن و تستی که ثابت کند خواندن داده قدیمی رخ نمی‌دهد.',
+          title: 'افزودن کش'
         },
         'query-tuning': {
-          body: 'Make [query] faster and show the plan before and after. If the plan does not change, say so and stop.',
-          title: 'Tune the query'
+          body: 'سریع‌تر کردن [query] و نمایش plan قبل و بعد. اگر plan تغییر نکرد، اعلام کنید و متوقف شوید.',
+          title: 'بهینه‌سازی کوئری'
         },
         'bundle-size': {
-          body: 'Explain what made [bundle] grow by [size] and remove it without changing behaviour. Prove the size difference.',
-          title: 'Shrink the bundle'
+          body: 'توضیح اینکه چه چیزی باعث رشد [bundle] به اندازه [size] شده است و حذف آن بدون تغییر در رفتار. تفاوت اندازه را ثابت کنید.',
+          title: 'کوچک کردن bundle'
         },
         'set-tone': {
-          body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
-          title: 'Set the tone'
+          body: 'از این به بعد با [tone, e.g. blunt and short] پاسخ دهید. کدها و کامیت‌ها را به انگلیسی نگه دارید.',
+          title: 'تنظیم لحن'
         },
         'set-format': {
-          body: 'Answer with the result first, then at most three supporting lines. No preamble, no summary at the end.',
-          title: 'Set the answer format'
+          body: 'ابتدا با نتیجه پاسخ دهید و سپس حداکثر سه خط پشتیبان. بدون مقدمه و بدون خلاصه در انتها.',
+          title: 'تنظیم فرمت پاسخ'
         },
         'define-boundaries': {
-          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
-          title: 'Define do and do not'
+          body: 'این قوانین را برای این پروژه به خاطر بسپارید: همیشه [do this]، هرگز [do that]. آن‌ها را بدون پرسش مجدد اعمال کنید.',
+          title: 'تعریف بایدها و نبایدها'
         },
         'remember-context': {
-          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
-          title: 'Remember this context'
+          body: 'این را به عنوان کانتکست دائمی ذخیره کنید: [fact]. در جلسات آینده بدون پرسش از آن استفاده کنید.',
+          title: 'به خاطر سپردن این کانتکست'
         },
         'explain-my-style': {
-          body: 'Read my last messages and describe my working style in five points, then tell me what you should change to fit it.',
-          title: 'Read my style'
+          body: 'پیام‌های اخیر من را بخوانید و سبک کاری من را در پنج مورد توصیف کنید، سپس بگویید برای سازگاری با آن چه چیزی را باید تغییر دهید.',
+          title: 'تحلیل سبک من'
         },
         'release-checklist': {
-          body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
-          title: 'Release checklist'
+          body: 'نوشتن چک‌لیست انتشار برای [version]: چه چیزی تایید شده، چه چیزی منتشر می‌شود، چه چیزی اعلام می‌گردد و محرک بازگشت (rollback).',
+          title: 'چک‌لیست انتشار'
         },
         'migration-plan': {
-          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
-          title: 'Migration plan'
+          body: 'نوشتن برنامه مهاجرت برای [change]: ترتیب مراحل، مواردی که اجرای دوبارۀ آن‌ها ایمن است و نحوه تایید هر مرحله.',
+          title: 'برنامه مهاجرت'
         },
         'test-plan': {
-          body: 'Write the test plan for [feature]: the cases that matter, one test each, and which one you would write first.',
-          title: 'Test plan'
+          body: 'نوشتن برنامه تست برای [feature]: مواردی که اهمیت دارند، برای هر کدام یک تست، و اینکه کدام یک را اول می‌نویسید.',
+          title: 'طرح آزمون'
         },
         'risk-register': {
-          body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
-          title: 'Risk register'
+          body: 'ریسک‌های [برنامه] را با احتمال، اثر و ارزان‌ترین نشانهٔ زودهنگام برای هرکدام فهرست کن.',
+          title: 'سیاههٔ ریسک'
         },
         'rollback-plan': {
-          body: 'Write the rollback plan for [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
-          title: 'Rollback plan'
+          body: 'طرح بازگشت برای [تغییر] را بنویس: گام‌های دقیق بازگشت، داده‌هایی که باید حفظ شوند، و اینکه چگونه ثابت کنیم بازگشت کار کرده است.',
+          title: 'طرح بازگشت'
         },
         'debug-repro': {
-          body: 'Build the smallest reproduction of [bug] and show it failing. No fix before the repro is reliable.',
-          title: 'Build a reproduction'
+          body: 'کوچک‌ترین بازتولید [باگ] را بساز و نشان بده که شکست می‌خورد. پیش از قابل اتکا شدن بازتولید، هیچ اصلاحی نکن.',
+          title: 'ساخت بازتولید'
         },
         'read-stacktrace': {
-          body: 'Read this stack trace, name the first frame that belongs to us, and say what state the code was in at that point.',
-          title: 'Read the stack trace'
+          body: 'این ردیابی پشته را بخوان، نخستین فریمی را که مال ماست نام ببر، و بگو کد در آن نقطه در چه وضعیتی بود.',
+          title: 'خواندن ردیابی پشته'
         },
         'flaky-test': {
-          body: 'Find out why [test] is flaky: is it timing, shared state or the environment? Report the evidence, then fix the cause.',
-          title: 'Tame a flaky test'
+          body: 'علت ناپایداری [آزمون] را پیدا کن: زمان‌بندی است، وضعیت مشترک است یا محیط؟ شواهد را گزارش کن، سپس علت را برطرف کن.',
+          title: 'رام کردن آزمون ناپایدار'
         },
         'env-diff': {
-          body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
-          title: 'Compare environments'
+          body: 'محیطی را که [thing] در آن کار می‌کند با محیطی که در آن شکست می‌خورد مقایسه کنید: نسخه‌ها، مسیرها، متغیرهای محیطی، مجوزها.',
+          title: 'مقایسه محیط‌ها'
         },
         'recover-state': {
-          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
-          title: 'Recover a broken state'
+          body: 'این وضعیت خراب است: [symptom]. مشخص کنید چه چیزی هنوز سالم است، از آن نسخه پشتیبان بگیرید، سپس با یک گام قابل‌راستی‌آزمایی در هر بار تعمیر کنید.',
+          title: 'بازیابی یک وضعیت خراب'
         }
       }
     }

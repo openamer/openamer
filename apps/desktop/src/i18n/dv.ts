@@ -2298,29 +2298,29 @@ ${mode} ޑިފޯލްޓް ދެމެހެއްޓުމަށް ހުސްކޮށް ދޫކޮ�
       insertHint: 'ޕްރޮޕްޓގެ ނުވަން ނިމްޓް ކޮމްޕުރުން އެއް ޑިވައިނުން',
       topics: {
         analyze: 'ޗެންލައިޒުން',
-        ask: 'Ask',
-        assist: 'Assist',
-        followUp: 'Follow-up',
-        code: 'Code',
-        create: 'Create',
-        edit: 'Edit',
-        learn: 'Learn',
-        optimize: 'Optimize',
-        personalize: 'Personalize',
-        prepare: 'Prepare',
-        troubleshoot: 'Troubleshoot'
+        ask: 'އެހޭ',
+        assist: 'އެހީވެދޭ',
+        followUp: 'ފޮލޯއަޕް',
+        code: 'ކޯޑް',
+        create: 'ހަދާ',
+        edit: 'އެޑިޓް',
+        learn: 'ދަސްކުރޭ',
+        optimize: 'އޮޕްޓިމައިޒް',
+        personalize: 'ޕަސޯނަލިޔާއިން',
+        prepare: 'ޕްރޭޕޭރް',
+        troubleshoot: 'ބަވްލޫސްޓްރޫއުން'
       },
       prompts: {
         'compare-ai-vs-manual': {
-          body: 'Compare AI-assisted analysis with manual analysis for [purpose]: strengths, blind spots, and which method wins for which case.',
-          title: 'Compare AI with manual analysis'
+          body: 'AI ދަވުން އެކުރްކަން ބަވުން އެކުރްކަން ބާރާރު [purpose] ނަނެއިން ބަވުން އެކުރްކަން ބާރާރު: ޖުންތަކު، ނަނެއިން ނުމަނެއިން، އަނަނަން މަށް ބާރާރު ކޮށްނަނެއިން ބަވުން އެކުރްކަން ބާރާރު.',
+          title: 'AI އެކުރްކަން ބަވުން އެކުރްކަން ބާރާރު'
         },
         'compare-options': {
-          body: 'List pros and cons of [Option A] and [Option B] for [project] against the same criteria, then recommend one with the reason.',
-          title: 'Weigh options A and B'
+          body: '[Option A] އަނަނަން [Option B] އަނަނަން [project] ނަނެއިން ޖުންތަކު އަނަނަން ބަވުން އެކުރްކަން ބާރާރު، ފަހުން އެކުރްކަން ބާރާރު އަނަނަން އެއްނަނެއިން ސަރިނަން ބަވުން އެކުރްކަން ބާރާރު.',
+          title: 'A އަނަނަން B އަނަނަން ބަވުން އެކުރްކަން ބާރާރު'
         },
         'compare-history': {
-          body: 'Compare how [projects or approaches] performed over [time range] and extract the lessons that still apply.',
+          body: '[projects or approaches] [time range] ދަނަން ބަވުން އެކުރްކަން ބާރާރު، އަނަނަން އެއްނަނެއިން ސަރިނަން ބަވުން އެކުރްކަން ބާރާރު.',
           title: 'Compare past performance'
         },
         'summarize-differences': {
@@ -2433,30 +2433,30 @@ ${mode} ޑިފޯލްޓް ދެމެހެއްޓުމަށް ހުސްކޮށް ދޫކޮ�
         },
         'ui-component': {
           body: 'Build [component] with the existing primitives: states for loading, empty, error and full, plus keyboard access.',
-          title: 'Build a UI component'
+          title: 'ޔޫއައި ކޮމްޕޯނެންޓެއް ބިނާކުރޭ'
         },
         'sample-data': {
-          body: 'Generate realistic sample data for [entity]: 20 rows that expose the edge cases the UI must survive.',
-          title: 'Generate sample data'
+          body: '[entity] އަށް ޙަޤީޤީކޮށް ހީވާ ސާމްޕަލް ޑޭޓާ އުފައްދާ: ޔޫއައިއަށް ދެމިހުރެވޭނެ އެޖް ކޭސްތައް ފާޅުކުރާ 20 ރޯ.',
+          title: 'ސާމްޕަލް ޑޭޓާ އުފައްދާ'
         },
         'rename-across': {
-          body: 'Rename [old name] to [new name] everywhere it is used, including tests, docs and config. Show the list before editing.',
-          title: 'Rename across the codebase'
+          body: 'ބޭނުންކުރާ ހުރިހާ ތަނެއްގައި [old name] އިން [new name] އަށް ނަން ބަދަލުކުރޭ، ޓެސްޓް، ޑޮކްސް އަދި ކޮންފިގް ހިމެނޭގޮތަށް. އެޑިޓްކުރުމުގެ ކުރިން ލިސްޓް ދައްކާ.',
+          title: 'ކޯޑްބޭސްގައި ނަން ބަދަލުކުރޭ'
         },
         'extract-function': {
-          body: 'Extract [block] into a named function with a test. Keep behaviour identical and say why the name is right.',
-          title: 'Extract a function'
+          body: '[block] ނަންދީ ފަންކްޝަނަކަށް ނަގާ، ޓެސްޓަކާ އެކު. ސުލޫކު އެއްގޮތަށް ބަހައްޓާ އަދި ނަން ރަނގަޅީ ކީއްވެގެންކަން ބުނޭ.',
+          title: 'ފަންކްޝަނެއް ނަގާ'
         },
         'migrate-api': {
-          body: 'Migrate [call site] to [new API]. List every behaviour difference and cover each one with a test.',
-          title: 'Migrate to the new API'
+          body: '[call site] [new API] އަށް ބަދަލުކުރޭ. ކޮންމެ ސުލޫކު ތަފާތަކެއް ލިސްޓްކުރޭ އަދި ކޮންމެ އެއްޗަކަށް ޓެސްޓަކުން ނިވަރުކުރޭ.',
+          title: 'އައު API އަށް ބަދަލުކުރޭ'
         },
         'update-deps': {
-          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
-          title: 'Update dependencies'
+          body: '[dependency] އެންމެ އައު ކޮމްޕެޓިބަލް ވަރޝަނަށް އަޕްޑޭޓްކުރޭ، ޗެކްތައް ދައުރުކުރޭ، އަދި އޭގެ ފަރުވާކުރި ޑިފް އާއެކު ކަންތައް ހަލާކުވިގޮތް ރިޕޯޓްކުރޭ.',
+          title: 'ޑިޕެންޑެންސީތައް އަޕްޑޭޓްކުރޭ'
         },
         'format-pass': {
-          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
+          body: '[path] ގައި ފޯމެޓަރ ވަކި ކޮމިޓެކްގެ ގޮތުގައި ދައުރުކުރޭ، ދެން އަންނަ ޙަޤީޤީ ބަދަލު ކިޔަން ފަސޭހަވާނެގޮތަށް. ޑިފް އެއީ ހަމައެކަނި ފޯމެޓިންގކަން ސާބިތުކުރޭ.',
           title: 'Formatter-only pass'
         },
         'tour-codebase': {
@@ -2465,54 +2465,54 @@ ${mode} ޑިފޯލްޓް ދެމެހެއްޓުމަށް ހުސްކޮށް ދޫކޮ�
         },
         'teach-concept': {
           body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
-          title: 'Teach me the concept'
+          title: 'މަގްޒޫލް ހަދާލާ'
         },
         'trace-dataflow': {
-          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
-          title: 'Trace the data flow'
+          body: '[value] ސިސްޓަމަށް ވަދެގެން ސްޓޯރުވެ، ރެންޑަރްވާނިކަމުގެ ތަފްސީލު ދީލާ. ކޮންމެ ހިސާބެއްގައިވާ ފައިލާއި ފަންކްޝަންގެ ނަން ހިމަނާލާ',
+          title: 'ޑޭޓާ ފްލޯޓް ޓްރޭސް ކުރާ'
         },
         'quiz-me': {
-          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
-          title: 'Quiz me'
+          body: '[topic] އަށް ބިނާކޮށް، އުނިވާ ސުވާލުތަކަށް ޖަވާބު ދީފަހު ތަފްސީލު ކިޔައިދޭ ފަދަ، އުނިވާން އުނިވާ ފަސް ސުވާލެއްގެ ކުއިޒެއް ހަދާ',
+          title: 'ކުއިޒެއް ހަދާ'
         },
         'reading-list': {
-          body: 'Give me a short reading list on [topic]: primary sources first, for each one what it answers and what it does not.',
-          title: 'Curate a reading list'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'ލިސްޓެއް ތައްޔާރުކުރާ'
         },
         'profile-hotpath': {
-          body: 'Profile [path or function] and name the top three costs with numbers. Change nothing until the measurement is repeated.',
-          title: 'Profile the hot path'
+          body: '[path or function] ޕްރޮފައިލްކޮށް، އެންމެ ބޮޑަށް ހޭދަވާ ތިލަ ކަންތައް ނަންބަރުތަކާއެކު ދީލާ. މިންވަލު ހަމަވާން ހިމަނާލާ',
+          title: 'ހޮޓް ޕޭތް ޕްރޮފައިލްކުރާ'
         },
         'reduce-tokens': {
-          body: 'Cut the token cost of [prompt or request] by half without losing the parts that change the answer. Show the before and after.',
-          title: 'Reduce token cost'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'ޓޯކަން ހޭދަ လျຸດްކުރާ'
         },
         'cache-plan': {
-          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
-          title: 'Add a cache'
+          body: '[call] އަށް ކޭޝް ޑިޒައިންކުރާ: ކީ، އިންވެލިޑޭޝަން، ސްޓޭލްނެސް ރިސްކާއި، ސްޓޭލް ރީޑް ނުވާނެކަން ސާބިތުކުރާ ޓެސްޓް ހަދާ',
+          title: 'ކޭޝ އަވައު ބަން'
         },
         'query-tuning': {
-          body: 'Make [query] faster and show the plan before and after. If the plan does not change, say so and stop.',
-          title: 'Tune the query'
+          body: '[query] ނުވައި ބޭނުގެ ބަން، ޕްލެން އަށް ފައި ޕައި ބަން. ޕްލެން ބަން ނުވައިނުން ބަން، އެއް ބާރުވާއި މަށް.',
+          title: 'ޕްލެން ވައިމުން'
         },
         'bundle-size': {
-          body: 'Explain what made [bundle] grow by [size] and remove it without changing behaviour. Prove the size difference.',
-          title: 'Shrink the bundle'
+          body: '[bundle] ނަން [size] ބަން ކުރައިނުން ބަން އެއް ބާރުވާއި ބަން، ބަން އަށް އެއް ނުވައިނުން ހަންކުރާއި ބަން. ސައިމުން ބަން ދައުން ބަން.',
+          title: 'ބަން ހުރުވާއި ބަން'
         },
         'set-tone': {
-          body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
-          title: 'Set the tone'
+          body: 'މަށް އަށް [tone, e.g. blunt and short] މުން ޖައި ބަން. ކޯޑް އަށް ކޮމްމިޓް އެކްރެއިން ބަން.',
+          title: 'ތޯނ ބަން'
         },
         'set-format': {
-          body: 'Answer with the result first, then at most three supporting lines. No preamble, no summary at the end.',
-          title: 'Set the answer format'
+          body: 'ޖައި ނަން އަށް ދައުން ބަން، ދައުން ތަކެއި ތިން ލިނެއި ބަން. މަށް ބަން، އެކުރާއި ސައިމުން ނުވައިނުން.',
+          title: 'ޖައި ކޮމްމިޓް ބަން'
         },
         'define-boundaries': {
-          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
-          title: 'Define do and do not'
+          body: 'މިއް ޕްރޯޖެކް ޗަށް މިއް ނަން ބަން: ހުރިން [do this]، ހަކުރިން [do that] ނުވައިނުން. އެއް އަށް އެއް ނުވައިނުން ބަން.',
+          title: 'ބަން ބަން ނުވައިނުން ބަން ނަން ބަން'
         },
         'remember-context': {
-          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
+          body: 'މިއް ދައުން ޕްރީކްޓް ކޮންޓެޕް ކޮޓްކަން: [fact]. އެއް އަށް ދައުން ސެޝިއްން ބަން، ނުވައިނުން.',
           title: 'Remember this context'
         },
         'explain-my-style': {
@@ -2553,11 +2553,11 @@ ${mode} ޑިފޯލްޓް ދެމެހެއްޓުމަށް ހުސްކޮށް ދޫކޮ�
         },
         'env-diff': {
           body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
-          title: 'Compare environments'
+          title: 'ތިމާވެށިތައް އަޅާކިޔާ'
         },
         'recover-state': {
-          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
-          title: 'Recover a broken state'
+          body: 'މި ހާލަތަކީ ގެއްލިފައިވާ ހާލަތެކެވެ: [އަލާމަތް]. އަދިވެސް ސަލާމަތުން އޮތް ކަންތައް ދެނެގެން، އެއަށް ބެކަޕް ހަދައި، ދެން އެއް ފަހަރަކު އެއް ކަށަވަރުކުރެވޭ ފިޔަވަޅަކުން ރަނގަޅުކުރޭ.',
+          title: 'ގެއްލިފައިވާ ހާލަތެއް އަލުން ހޯދާ'
         }
       }
     }

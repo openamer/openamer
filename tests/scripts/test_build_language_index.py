@@ -215,3 +215,35 @@ def test_landing_drift_catches_the_old_landing_card(monkeypatch, tmp_path) -> No
     assert "metric says 186" in joined
     assert "card says 186" in joined
     assert "omits declared locale(s): goranski" in joined
+
+
+def test_a_template_literal_is_one_value_not_fragments(tmp_path) -> None:
+    """A multi-line template literal must count as ONE value.
+
+    Measured 2026-12-26: 125 freshly translated torbeski lines moved the reported
+    desktop share from 95.7% DOWN to 75.1%. The scanner matched every pair of
+    single quotes in the raw file, so a template literal like
+
+        read: `,\n      ` // or a multi-line sentence
+
+    produced fragments (",\\n      ") that also exist in en.ts and were then
+    counted as untranslated strings. 601 such fragments came out of 125 lines.
+    """
+    module = _generator()
+
+    f = tmp_path / "xx.ts"
+    f.write_text(
+        "export const xx = defineLocale({\n"
+        "  a: `first line\n      second line`,\n"
+        "  b: (n) => `${n} new change${n === 1 ? '' : 's'} available.`,\n"
+        "  c: 'plain',\n"
+        "});\n",
+        encoding="utf-8",
+    )
+
+    values = module._ts_strings(f)
+
+    assert len(values) == 3, values
+    assert values[0].startswith("first line")
+    assert "new change" in values[1]
+    assert values[2] == "plain"

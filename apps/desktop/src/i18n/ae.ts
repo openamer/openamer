@@ -1919,7 +1919,7 @@ export const ae = defineLocale({
       filterCore: 'OpenAmer',
       filterOwn: 'Toi-ast',
       empty: 'Šāidhyā mēm hāmanāiti nē',
-      emptyHint: 'Pick another topic or clear the search.',
+      emptyHint: "Yek mowud-e ke na jome' rā ki, na ke žīrē kār.",
       newPrompt: 'Šāidhya naviya',
       newPromptTitle: 'Nāman',
       newPromptBody: 'Šāidhya frashnō [placeholders]-astairiyā',
@@ -1929,8 +1929,8 @@ export const ae = defineLocale({
       unsavePrompt: 'Nišāiti-nāman apāiti',
       removePrompt: 'Šāidhya nibarāiti',
       suggestedByCore: 'OpenAmer-ast hāvaēna',
-      createdByYou: 'Created by you',
-      insertHint: 'on a prompt inserts it into the composer',
+      createdByYou: 'To karda',
+      insertHint: 'rā ke prompt, ū rā composer wē zīwēk',
       topics: {
         analyze: 'Pārsāiti',
         ask: '𐬀𐬀𐬌',
@@ -2068,11 +2068,11 @@ export const ae = defineLocale({
         },
         'ui-component': {
           body: '𐬀𐬌𐬀𐬌 [component] 𐬀𐬌𐬀𐬌: 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
-          title: 'Build a UI component'
+          title: 'Yek UI component bana'
         },
         'sample-data': {
-          body: 'Generate realistic sample data for [entity]: 20 rows that expose the edge cases the UI must survive.',
-          title: 'Generate sample data'
+          body: 'Bā [entity] wē 20 sātun namāzāṁ dāde kāwēk, ke UI wē žīrē kārēk tā bāžōn.',
+          title: 'Namāzāṁ dāde kāwēk'
         },
         'rename-across': {
           body: 'Nōman [old name] ba [new name] kart har kōdē ke kōd šāyad, āzāy-ē, wēzār-ē o pāband-ē ham. Peitān kōdē rāyēš kā kart.',
@@ -2124,75 +2124,75 @@ export const ae = defineLocale({
         },
         'cache-plan': {
           body: '[call] pālē kārēš kā: kīl, nēkōrī, kōhē pāl o āzāyē ke rāyēš kā kōhē wāžirē na šāyad.',
-          title: 'Add a cache'
+          title: 'Yek cache afzēda'
         },
         'query-tuning': {
-          body: 'Make [query] faster and show the plan before and after. If the plan does not change, say so and stop.',
-          title: 'Tune the query'
+          body: '[query] tāzig kāwēk, plan rā ke pādež wē pasādi kāwēk. Āg plan na wērē, awa rāžēk, tā zi kāwēk.',
+          title: 'Query rā kār kāwēk'
         },
         'bundle-size': {
-          body: 'Explain what made [bundle] grow by [size] and remove it without changing behaviour. Prove the size difference.',
-          title: 'Shrink the bundle'
+          body: 'Rāžēk ke [bundle] [size] pādež waxšē, tā ū rā bidāde kāwēk, kārē na wērē. Size farq rā sabr kāwēk.',
+          title: 'Bundle rā kōhēk'
         },
         'set-tone': {
-          body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
-          title: 'Set the tone'
+          body: 'Az xānāndāgēmāl, [tone] pādež rāžēk, mērēm ke code wē commit wē draye manē.',
+          title: '𐬎𐬀𐬌𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
         },
         'set-format': {
-          body: 'Answer with the result first, then at most three supporting lines. No preamble, no summary at the end.',
-          title: 'Set the answer format'
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌. 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
         },
         'define-boundaries': {
-          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
-          title: 'Define do and do not'
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌: 𐬀𐬌𐬀𐬌 [𐬀𐬌𐬀𐬌], 𐬀𐬌𐬀𐬌 [𐬀𐬌𐬀𐬌]. 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
         },
         'remember-context': {
-          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
-          title: 'Remember this context'
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌: [𐬀𐬌𐬀𐬌]. 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
         },
         'explain-my-style': {
-          body: 'Read my last messages and describe my working style in five points, then tell me what you should change to fit it.',
-          title: 'Read my style'
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
         },
         'release-checklist': {
-          body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
-          title: 'Release checklist'
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 [𐬀𐬌𐬀𐬌]: 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
         },
         'migration-plan': {
-          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
-          title: 'Migration plan'
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 [𐬀𐬌𐬀𐬌]: 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
         },
         'test-plan': {
-          body: 'Write the test plan for [feature]: the cases that matter, one test each, and which one you would write first.',
-          title: 'Test plan'
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 [𐬀𐬌𐬀𐬌]: 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
         },
         'risk-register': {
-          body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
-          title: 'Risk register'
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 [𐬀𐬌𐬀𐬌] 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
         },
         'rollback-plan': {
-          body: 'Write the rollback plan for [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
-          title: 'Rollback plan'
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 [𐬀𐬌𐬀𐬌]: 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
         },
         'debug-repro': {
-          body: 'Build the smallest reproduction of [bug] and show it failing. No fix before the repro is reliable.',
-          title: 'Build a reproduction'
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 [𐬀𐬌𐬀𐬌] 𐬀𐬌𐬀𐬌. 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
         },
         'read-stacktrace': {
-          body: 'Read this stack trace, name the first frame that belongs to us, and say what state the code was in at that point.',
-          title: 'Read the stack trace'
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
         },
         'flaky-test': {
-          body: 'Find out why [test] is flaky: is it timing, shared state or the environment? Report the evidence, then fix the cause.',
-          title: 'Tame a flaky test'
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 [𐬀𐬌𐬀𐬌]: 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: 'āzēnō lāyiwya zēbān'
         },
         'env-diff': {
-          body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
-          title: 'Compare environments'
+          body: 'Hāwand sārāyō kē [thing] kārēža ast bē kē šudēža ast: wēzā, rada, niyān, razm.',
+          title: 'Hāwand sārāyō'
         },
         'recover-state': {
-          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
-          title: 'Recover a broken state'
+          body: 'Hōn wizārīda ast: [symptom]. Wizān mānō nē šudā ast, pasāwēz hāwand, pas-ē hālā wizānag gāwē hālā hālā wizārēža.',
+          title: 'Wizār mānō wizārīda'
         }
       }
     }
