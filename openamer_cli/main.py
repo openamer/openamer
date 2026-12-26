@@ -499,6 +499,7 @@ from openamer_cli.subcommands.lint_fix import build_lint_fix_parser
 from openamer_cli.subcommands.code_review_bot import build_review_pr_parser
 from openamer_cli.subcommands.cost import build_cost_parser
 from openamer_cli.brain_cli import build_brain_parser
+from openamer_cli.browser_cli import build_browser_parser
 from openamer_cli.search_cli import build_search_parser
 
 
@@ -16240,7 +16241,7 @@ _BUILTIN_SUBCOMMANDS = frozenset(
         # so plugin discovery can be skipped when the user targets it.
         "brain",
         # ``search`` is a built-in subcommand tree (openamer_cli/search_cli.py).
-        "search",
+        "search", "browser",
         # ``supervisor`` is a built-in subcommand tree
         # (openamer_cli/supervisor.py), so plugin discovery can be skipped when
         # the user targets it.
@@ -17628,6 +17629,7 @@ def main():
     # search command  (parser built in openamer_cli/search_cli.py)
     # =========================================================================
     build_search_parser(subparsers)
+    build_browser_parser(subparsers)
 
     # =========================================================================
     # tools command  (parser built in openamer_cli/subcommands/tools.py)

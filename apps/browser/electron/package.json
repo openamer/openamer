@@ -1,0 +1,79 @@
+{
+  "name": "openamer-browser",
+  "version": "1.0.0",
+  "description": "OpenAmer Web Browser - Der professionelle, KI-gesteuerte Webbrowser basierend auf Electron",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder",
+    "build:win": "electron-builder --win",
+    "build:portable": "electron-builder --win portable",
+    "build:nsis": "electron-builder --win nsis"
+  },
+  "build": {
+    "appId": "com.openamer.browser",
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "openamer",
+        "repo": "openamer",
+        "releaseType": "draft"
+      }
+    ],
+    "productName": "OpenAmer Browser",
+    "electronVersion": "40.10.2",
+    "copyright": "Copyright \u00a9 2026 OpenAmer",
+    "directories": {
+      "output": "build",
+      "buildResources": "assets"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer/**/*",
+      "assets/**/*",
+      "node_modules/**/*"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "assets/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "OpenAmer Browser",
+      "installerIcon": "assets/icon.ico",
+      "uninstallerIcon": "assets/icon.ico",
+      "installerHeaderIcon": "assets/icon.ico"
+    },
+    "portable": {
+      "artifactName": "OpenAmer-Browser-${version}-Portable.${ext}",
+      "splashImage": "assets/icon.png"
+    },
+    "extraMetadata": {
+      "main": "main.js"
+    }
+  },
+  "dependencies": {
+    "electron-store": "^10.0.0"
+  },
+  "devDependencies": {
+    "electron": "40.10.2",
+    "electron-builder": "^26.0.0"
+  },
+  "author": "OpenAmer <info@openamer.com>",
+  "license": "Apache-2.0",
+  "keywords": [
+    "browser",
+    "electron",
+    "web",
+    "openamer",
+    "ai-browser"
+  ]
+}

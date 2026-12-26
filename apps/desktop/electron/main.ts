@@ -5204,6 +5204,7 @@ function searchEngineUp(): Promise<boolean> {
       res.resume()
       resolve(res.statusCode === 200)
     })
+
     req.on('error', () => resolve(false))
     req.setTimeout(1200, () => {
       req.destroy()
@@ -5218,22 +5219,67 @@ async function ensureSearchEngine(): Promise<void> {
   if (await searchEngineUp()) {
     return
   }
+
   for (const root of [OPENAMER_HOME, ACTIVE_OPENAMER_ROOT]) {
     const dir = path.join(root, 'apps', 'websearch')
+
     if (!fileExists(path.join(dir, 'app', 'server.py'))) {
       continue
     }
+
     const py = findPythonForRoot(root)
+
     if (!py) {
       continue
     }
+
     spawn(py, [path.join(dir, 'app', 'server.py')], { cwd: dir, detached: true, stdio: 'ignore' })
+
     break
   }
+
   for (let i = 0; i < 60 && !(await searchEngineUp()); i += 1) {
     await new Promise((r) => setTimeout(r, 250))
   }
 }
+
+// The in-app browser: one window of this app, start page = the local search
+// engine. Links open in the same window; Alt+Left/Right, F5 navigate.
+import { registerBrowserHost } from './browser-host'
+const BROWSER_UI_ROOT = path.join(OPENAMER_HOME, 'openamer-browser')
+let amerBrowserWindow: BrowserWindow | null = null
+
+async function openAmerBrowserWindow(): Promise<void> {
+  await ensureSearchEngine()
+
+  if (amerBrowserWindow && !amerBrowserWindow.isDestroyed()) {
+    amerBrowserWindow.focus()
+
+    return
+  }
+
+  const win = new BrowserWindow({
+    autoHideMenuBar: true,
+    height: 900,
+    title: 'OpenAmer Browser',
+    webPreferences: {
+      contextIsolation: true,
+      preload: path.join(BROWSER_UI_ROOT, 'preload.js'),
+      sandbox: false,
+      webviewTag: true
+    },
+    width: 1400
+  })
+
+  amerBrowserWindow = win
+  win.on('closed', () => {
+    amerBrowserWindow = null
+  })
+  registerBrowserHost()
+  await win.loadFile(path.join(BROWSER_UI_ROOT, 'renderer', 'browser.html'))
+}
+
+ipcMain.handle('openamer:browser:open', () => openAmerBrowserWindow())
 
 async function openAmerSearch(): Promise<void> {
   await ensureSearchEngine()
@@ -11427,6 +11473,7 @@ async function offerRendererRecovery(reason: string, exitCode: number): Promise<
   const german = ((app.getLocale && app.getLocale()) || '').toLowerCase().startsWith('de')
   const totalMb = Math.round(os.totalmem() / (1024 * 1024))
   const freeMb = Math.round(os.freemem() / (1024 * 1024))
+
   const cause = german
     ? reason === 'oom'
       ? 'Windows hat den Anzeige-Prozess wegen Speichermangel beendet.'

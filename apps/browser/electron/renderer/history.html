@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-i18n="hiTitle">Verlauf — OpenAmer Browser</title>
+<link rel="stylesheet" href="styles.css">
+<script src="i18n.js"></script>
+<style>
+body { overflow: auto; }
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 32px 24px;
+  height: 100vh;
+  overflow-y: auto;
+}
+h1 {
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+.subtitle { color: var(--text-secondary); margin-bottom: 24px; font-size: 14px; }
+.toolbar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.btn {
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  font-size: 13px;
+  cursor: pointer;
+  transition: all var(--transition);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.btn:hover { background: var(--accent-dim); color: var(--accent); border-color: var(--accent); }
+.btn-danger { color: var(--danger); }
+.btn-danger:hover { background: rgba(255,71,87,0.15); border-color: var(--danger); }
+.search-box {
+  flex: 1;
+  min-width: 200px;
+}
+.search-box input {
+  width: 100%;
+  padding: 8px 12px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  font-size: 13px;
+}
+.search-box input:focus { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-dim); }
+.history-stats {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+.history-list { list-style: none; }
+.history-item {
+  display: flex;
+  align-items: flex-start;
+  padding: 8px 12px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  margin-bottom: 4px;
+  transition: all var(--transition);
+  cursor: pointer;
+}
+.history-item:hover { border-color: var(--accent-dim); background: var(--bg-tertiary); }
+.history-icon { font-size: 16px; margin-right: 10px; margin-top: 2px; flex-shrink: 0; }
+.history-info { flex: 1; min-width: 0; }
+.history-title {
+  font-size: 14px;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 500;
+}
+.history-title:hover { color: var(--accent); }
+.history-url {
+  font-size: 11px;
+  color: var(--text-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin-top: 2px;
+}
+.history-time {
+  font-size: 11px;
+  color: var(--text-muted);
+  flex-shrink: 0;
+  margin-left: 8px;
+  text-align: right;
+  min-width: 70px;
+}
+.empty-state {
+  text-align: center;
+  padding: 48px 24px;
+  color: var(--text-muted);
+}
+.empty-state .big-icon { font-size: 48px; margin-bottom: 16px; display: block; }
+.empty-state p { font-size: 14px; line-height: 1.6; }
+.loading { text-align: center; padding: 32px; color: var(--text-muted); }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1 data-i18n="hiTitle">📜 Verlauf</h1>
+  <p class="subtitle" data-i18n="hiSubtitle">Dein Browserverlauf der letzten Tage.</p>
+
+  <div class="toolbar">
+    <div class="search-box">
+      <input type="text" id="search-input" data-i18n="hiSearch" placeholder="Verlauf durchsuchen…">
+    </div>
+    <button class="btn btn-danger" id="clear-btn" data-i18n="hiClear">🗑 Verlauf löschen</button>
+  </div>
+
+  <div class="history-stats" id="history-stats"></div>
+  <div id="history-list-container"><div class="loading" data-i18n="hiLoading">Verlauf wird geladen…</div></div>
+</div>
+
+<script>
+const { electronAPI } = window;
+let history = [];
+
+function formatTime(ts) {
+  const d = new Date(ts);
+  const now = new Date();
+  const diff = now - d;
+  if (diff < 60000) return __('hiJustNow');
+  if (diff < 3600000) return __('hiMinAgo', {n: Math.floor(diff / 60000)});
+  if (diff < 86400000) return __('hiHoursAgo', {n: Math.floor(diff / 3600000)});
+  if (diff < 172800000) return __('hiYesterday');
+  if (diff < 604800000) return __('hiDaysAgo', {n: Math.floor(diff / 86400000)});
+  return d.toLocaleDateString(undefined, { day: '2-digit', month: '2-digit', year: 'numeric' });
+}
+
+function groupByDay(entries) {
+  const groups = {};
+  entries.forEach(h => {
+    const d = new Date(h.visitTime || Date.now());
+    const key = d.toLocaleDateString(undefined, { weekday: 'long', day: '2-digit', month: 'long', year: 'numeric' });
+    if (!groups[key]) groups[key] = [];
+    groups[key].push(h);
+  });
+  return groups;
+}
+
+async function loadHistory() {
+  try { history = await electronAPI.getHistory(); } catch (e) { history = []; }
+  render();
+}
+
+function render(filter) {
+  const container = document.getElementById('history-list-container');
+  let list = history;
+  if (filter) {
+    const q = filter.toLowerCase();
+    list = history.filter(h => (h.title && h.title.toLowerCase().includes(q)) || h.url.toLowerCase().includes(q));
+  }
+
+  const totalText = filter ? __('hiFiltered') : __('hiEntries', {n: list.length});
+  document.getElementById('history-stats').textContent = __('hiEntries', {n: list.length}) + totalText;
+
+  if (list.length === 0) {
+    container.innerHTML = `
+      <div class="empty-state">
+        <span class="big-icon">📜</span>
+        <p>${filter ? __('hiNoResults') : __('hiNoHistory') + '<br>' + __('hiHistoryHint')}</p>
+      </div>`;
+    return;
+  }
+
+  const groups = groupByDay(list);
+  const fragment = document.createDocumentFragment();
+
+  Object.entries(groups).forEach(([day, items]) => {
+    // Day header
+    const dayHeader = document.createElement('div');
+    dayHeader.style.cssText = 'font-size:13px;font-weight:600;color:var(--accent);padding:12px 4px 6px;margin-top:8px;border-bottom:1px solid var(--border);';
+    dayHeader.textContent = day;
+    fragment.appendChild(dayHeader);
+
+    items.forEach(h => {
+      const item = document.createElement('div');
+      item.className = 'history-item';
+
+      const icon = document.createElement('span');
+      icon.className = 'history-icon';
+      icon.textContent = '📄';
+
+      const info = document.createElement('div');
+      info.className = 'history-info';
+
+      const title = document.createElement('div');
+      title.className = 'history-title';
+      title.textContent = h.title || h.url;
+
+      const urlEl = document.createElement('div');
+      urlEl.className = 'history-url';
+      urlEl.textContent = h.url;
+
+      info.appendChild(title);
+      info.appendChild(urlEl);
+
+      const time = document.createElement('div');
+      time.className = 'history-time';
+      time.textContent = formatTime(h.visitTime || Date.now());
+
+      item.appendChild(icon);
+      item.appendChild(info);
+      item.appendChild(time);
+
+      item.addEventListener('click', () => {
+        window.location.href = 'browser.html?url=' + encodeURIComponent(h.url);
+      });
+
+      fragment.appendChild(item);
+    });
+  });
+
+  container.innerHTML = '';
+  container.appendChild(fragment);
+}
+
+// Clear history
+document.getElementById('clear-btn').addEventListener('click', async () => {
+  if (!confirm(__('hiClearConfirm'))) return;
+  try {
+    history = await electronAPI.clearHistory();
+    render();
+  } catch (e) {
+    alert(__('hiClearError') + ': ' + e.message);
+  }
+});
+
+// Search filter
+document.getElementById('search-input').addEventListener('input', (e) => {
+  render(e.target.value);
+});
+
+document.addEventListener('DOMContentLoaded', async () => {
+  await init_i18n();
+  loadHistory();
+});
+</script>
+</body>
+</html>

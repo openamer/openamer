@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-i18n="setTitle">Einstellungen — OpenAmer Browser</title>
+<link rel="stylesheet" href="styles.css">
+<script src="i18n.js"></script>
+<style>
+body { overflow: auto; }
+.settings-container {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 32px 24px;
+  height: 100vh;
+  overflow-y: auto;
+}
+h1 {
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+.subtitle {
+  color: var(--text-secondary);
+  margin-bottom: 32px;
+  font-size: 14px;
+}
+.section {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  margin-bottom: 16px;
+}
+.section h2 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.section h2 .icon { font-size: 18px; }
+.form-group {
+  margin-bottom: 16px;
+}
+.form-group:last-child { margin-bottom: 0; }
+.form-group label {
+  display: block;
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+.form-group select,
+.form-group input[type="text"] {
+  width: 100%;
+  padding: 8px 12px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  font-size: 13px;
+}
+.form-group select {
+  cursor: pointer;
+}
+.form-group select option {
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+}
+.form-group input[type="text"]:focus,
+.form-group select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent-dim);
+}
+.toggle-group {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 0;
+}
+.toggle-group label { margin-bottom: 0; cursor: pointer; }
+.toggle {
+  position: relative;
+  width: 44px;
+  height: 24px;
+  background: var(--bg-tertiary);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: 1px solid var(--border);
+}
+.toggle.active { background: var(--accent); border-color: var(--accent); }
+.toggle::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 18px;
+  height: 18px;
+  background: var(--text-primary);
+  border-radius: 50%;
+  transition: all 0.2s;
+}
+.toggle.active::after { left: 22px; }
+.btn {
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  font-size: 13px;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+.btn:hover { background: var(--accent-dim); color: var(--accent); border-color: var(--accent); }
+.btn-primary {
+  background: var(--accent);
+  color: #000;
+  border-color: var(--accent);
+  font-weight: 600;
+}
+.btn-primary:hover { background: var(--accent-hover); }
+.about-info { margin-top: 24px; text-align: center; color: var(--text-muted); font-size: 12px; line-height: 1.8; }
+.about-info strong { color: var(--accent); }
+.status-msg {
+  display: none;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  margin-top: 12px;
+}
+.status-msg.success { display: block; background: rgba(46, 213, 115, 0.15); color: var(--success); border: 1px solid rgba(46, 213, 115, 0.3); }
+.status-msg.error { display: block; background: rgba(255, 71, 87, 0.15); color: var(--danger); border: 1px solid rgba(255, 71, 87, 0.3); }
+</style>
+</head>
+<body>
+<div class="settings-container">
+  <h1 data-i18n="setTitle">⚙ Einstellungen</h1>
+  <p class="subtitle" data-i18n="setSubtitle">Passe deinen OpenAmer Browser an deine Bedürfnisse an.</p>
+
+  <!-- Language -->
+  <div class="section">
+    <h2><span class="icon">🌐</span> <span data-i18n="setLanguage">Sprache</span></h2>
+    <div class="form-group">
+      <label for="language-select" data-i18n="setLanguage">Sprache</label>
+      <select id="language-select"></select>
+    </div>
+  </div>
+
+  <!-- Search Engine -->
+  <div class="section">
+    <h2><span class="icon">🔍</span> <span data-i18n="setSearchEngine">Suchmaschine</span></h2>
+    <div class="form-group">
+      <label for="search-engine" data-i18n="setSearchEngine">Standard-Suchmaschine</label>
+      <select id="search-engine">
+        <option value="openamer">OpenAmer</option>
+            <option value="duckduckgo">DuckDuckGo</option>
+        <option value="google">Google</option>
+        <option value="bing">Bing</option>
+        <option value="startpage">StartPage</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- General -->
+  <div class="section">
+    <h2><span class="icon">🏠</span> <span data-i18n="setGeneral">Allgemein</span></h2>
+    <div class="form-group">
+      <label for="homepage-url" data-i18n="setHomepage">Startseite</label>
+      <input type="text" id="homepage-url" data-i18n="setHomepage" placeholder="https://www.google.com">
+    </div>
+    <div class="form-group">
+      <label for="download-location" data-i18n="setDownload">Download-Ordner</label>
+      <div style="display:flex;gap:8px">
+        <input type="text" id="download-location" readonly style="flex:1;cursor:pointer" onclick="selectDownloadDir()">
+        <button class="btn" onclick="selectDownloadDir()" data-i18n="setChange">📁 Durchsuchen</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Privacy -->
+  <div class="section">
+    <h2><span class="icon">🛡</span> <span data-i18n="setPrivacy">Privatsphäre</span></h2>
+    <div class="toggle-group">
+      <label for="block-trackers" data-i18n="setBlockTrackers">Tracker blockieren</label>
+      <div id="block-trackers" class="toggle"></div>
+    </div>
+    <p style="color:var(--text-muted);font-size:12px;margin-top:4px" data-i18n="setBlockTrackersDesc">Blockiert bekannte Tracker und Werbenetzwerke (DoubleClick, Google Analytics, Facebook Pixel u. v. m.)</p>
+  </div>
+
+  <!-- Actions -->
+  <div style="display:flex;gap:8px;margin-top:20px">
+    <button class="btn btn-primary" id="save-btn" data-i18n="setSaveBtn">💾 Einstellungen speichern</button>
+    <button class="btn" id="reset-btn" data-i18n="setResetBtn">↺ Zurücksetzen</button>
+  </div>
+  <div id="status-msg" class="status-msg"></div>
+
+  <!-- About -->
+  <div class="about-info">
+    <span data-i18n="setAbout"><strong data-i18n="setAbout">Über</strong></span>
+    <strong>OpenAmer Browser</strong> <span data-i18n="setVersion">Version</span> <span id="browser-version">1.0</span><br>
+    <span data-i18n="setAboutDesc">Elektron-basierter Webbrowser mit KI-Integration</span><br>
+    CDP: Port <span id="cdp-port">9333</span><br>
+    <span style="color:var(--text-muted)">© 2026 OpenAmer</span>
+  </div>
+</div>
+
+<script>
+const { electronAPI } = window;
+let currentSettings = {};
+
+async function loadSettings() {
+  try {
+    currentSettings = await electronAPI.getSettings();
+  } catch (e) {
+    console.error('Failed to load settings:', e);
+    currentSettings = { searchEngine: 'openamer', homepageUrl: 'http://127.0.0.1:8090/', downloadLocation: '', blockTrackers: true, stealthMode: false };
+  }
+  applySettings();
+}
+
+function applySettings() {
+  document.getElementById('search-engine').value = currentSettings.searchEngine || 'openamer';
+  document.getElementById('homepage-url').value = currentSettings.homepageUrl || 'http://127.0.0.1:8090/';
+  document.getElementById('download-location').value = currentSettings.downloadLocation || 'Standard';
+  const toggle = document.getElementById('block-trackers');
+  toggle.classList.toggle('active', currentSettings.blockTrackers !== false);
+}
+
+function saveSettings() {
+  const s = {
+    searchEngine: document.getElementById('search-engine').value,
+    homepageUrl: document.getElementById('homepage-url').value || 'http://127.0.0.1:8090/',
+    blockTrackers: document.getElementById('block-trackers').classList.contains('active'),
+  };
+  electronAPI.setSettings(s).then(() => {
+    showStatus(__('setSaveSuccess'), 'success');
+  }).catch((e) => {
+    showStatus(__('setSaveError') + ': ' + e.message, 'error');
+  });
+}
+
+function showStatus(msg, type) {
+  const el = document.getElementById('status-msg');
+  el.textContent = msg;
+  el.className = 'status-msg ' + type;
+  setTimeout(() => { el.className = 'status-msg'; }, 3000);
+}
+
+async function selectDownloadDir() {
+  try {
+    const dir = await electronAPI.selectDownloadLocation();
+    if (dir) document.getElementById('download-location').value = dir;
+  } catch (e) {
+    console.error('Select dir failed:', e);
+  }
+}
+
+function populateLanguageSelector() {
+  const select = document.getElementById('language-select');
+  const locales = window.i18n ? window.i18n.supportedLocales : {};
+  Object.entries(locales).forEach(([code, name]) => {
+    const opt = document.createElement('option');
+    opt.value = code;
+    opt.textContent = name;
+    select.appendChild(opt);
+  });
+  select.value = window.i18n ? window.i18n.locale() : 'en';
+}
+
+document.getElementById('language-select').addEventListener('change', async (e) => {
+  const locale = e.target.value;
+  try {
+    await loadLocale(locale);
+    window.i18n = {
+      locale: () => locale,
+      strings: () => ({}),
+      supportedLocales: window.i18n.supportedLocales,
+      applyTranslations: applyTranslations,
+    };
+    applyTranslations();
+    // Update title
+    document.title = __('setTitle') + ' — ' + __('appName');
+  } catch (err) {
+    console.error('Language switch failed:', err);
+  }
+});
+
+document.getElementById('save-btn').addEventListener('click', saveSettings);
+document.getElementById('reset-btn').addEventListener('click', () => {
+  currentSettings = { searchEngine: 'openamer', homepageUrl: 'http://127.0.0.1:8090/', downloadLocation: '', blockTrackers: true, stealthMode: false };
+  applySettings();
+  showStatus(__('setResetDone'), 'success');
+});
+
+// Tracker toggle click
+document.getElementById('block-trackers').addEventListener('click', function() {
+  this.classList.toggle('active');
+});
+
+// About info
+electronAPI.getBrowserVersion().then(v => {
+  document.getElementById('browser-version').textContent = v;
+});
+electronAPI.getCdpPort().then(p => {
+  document.getElementById('cdp-port').textContent = p;
+});
+
+document.addEventListener('DOMContentLoaded', async () => {
+  await init_i18n();
+  populateLanguageSelector();
+  loadSettings();
+});
+</script>
+</body>
+</html>
