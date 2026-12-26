@@ -98,6 +98,14 @@ function useModifierHeld(): boolean {
   return held
 }
 
+/** Opens the local OpenAmer Search engine (it is guaranteed up by the main process). */
+const searchEngineTool: TitlebarTool = {
+  id: 'websearch',
+  label: 'OpenAmer Search',
+  icon: <Codicon name="search" />,
+  href: 'http://127.0.0.1:8090/'
+}
+
 export function TitlebarControls({ leftTools = [], tools = [], onOpenSettings }: TitlebarControlsProps) {
   const { t } = useI18n()
   const navigate = useNavigate()
@@ -306,6 +314,7 @@ export function TitlebarControls({ leftTools = [], tools = [], onOpenSettings }:
         aria-label={t.shell.appControls}
         className="fixed right-(--titlebar-tools-right) top-(--titlebar-controls-top) z-70 flex flex-row items-center justify-end gap-x-1 pointer-events-auto select-none [-webkit-app-region:no-drag]"
       >
+        <TitlebarToolButton navigate={navigate} tool={searchEngineTool} />
         {visibleSystemTools.map(tool => (
           <TitlebarToolButton key={tool.id} navigate={navigate} tool={tool} />
         ))}

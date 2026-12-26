@@ -5212,26 +5212,31 @@ function searchEngineUp(): Promise<boolean> {
   })
 }
 
-// Opens the local search engine (apps/websearch). Starts it when the port is
-// still closed, then hands the URL to the system browser.
-async function openAmerSearch(): Promise<void> {
-  if (!(await searchEngineUp())) {
-    for (const root of [OPENAMER_HOME, ACTIVE_OPENAMER_ROOT]) {
-      const dir = path.join(root, 'apps', 'websearch')
-      if (!fileExists(path.join(dir, 'app', 'server.py'))) {
-        continue
-      }
-      const py = findPythonForRoot(root)
-      if (!py) {
-        continue
-      }
-      spawn(py, [path.join(dir, 'app', 'server.py')], { cwd: dir, detached: true, stdio: 'ignore' })
-      break
-    }
-    for (let i = 0; i < 60 && !(await searchEngineUp()); i += 1) {
-      await new Promise((r) => setTimeout(r, 250))
-    }
+// Starts the local search engine (apps/websearch) when its port is closed.
+// Called on app start so the titlebar button and the Help item always land.
+async function ensureSearchEngine(): Promise<void> {
+  if (await searchEngineUp()) {
+    return
   }
+  for (const root of [OPENAMER_HOME, ACTIVE_OPENAMER_ROOT]) {
+    const dir = path.join(root, 'apps', 'websearch')
+    if (!fileExists(path.join(dir, 'app', 'server.py'))) {
+      continue
+    }
+    const py = findPythonForRoot(root)
+    if (!py) {
+      continue
+    }
+    spawn(py, [path.join(dir, 'app', 'server.py')], { cwd: dir, detached: true, stdio: 'ignore' })
+    break
+  }
+  for (let i = 0; i < 60 && !(await searchEngineUp()); i += 1) {
+    await new Promise((r) => setTimeout(r, 250))
+  }
+}
+
+async function openAmerSearch(): Promise<void> {
+  await ensureSearchEngine()
   openExternalUrl(SEARCH_ENGINE_URL)
 }
 
@@ -11217,6 +11222,7 @@ app.on('open-url', (event, url) => {
 })
 
 app.whenReady().then(() => {
+  void ensureSearchEngine()
   const systemCa = installWindowsSystemCaTrust(tls)
 
   if (systemCa.applied) {
