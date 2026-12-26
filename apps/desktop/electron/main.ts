@@ -5253,7 +5253,20 @@ async function ensureSearchEngine(): Promise<void> {
 // The in-app browser: one window of this app, start page = the local search
 // engine. Links open in the same window; Alt+Left/Right, F5 navigate.
 import { registerBrowserHost } from './browser-host'
-const BROWSER_UI_ROOT = path.join(OPENAMER_HOME, 'openamer-browser')
+// The browser UI ships inside the repo (apps/browser/electron) so every
+// OpenAmer install has it; the legacy OPENAMER_HOME/openamer-browser copy
+// is only a fallback for older installs.
+function browserUiRoot(): string {
+  for (const root of [ACTIVE_OPENAMER_ROOT, OPENAMER_HOME]) {
+    const dir = path.join(root, 'apps', 'browser', 'electron')
+    if (fileExists(path.join(dir, 'renderer', 'browser.html'))) {
+      return dir
+    }
+  }
+  return path.join(OPENAMER_HOME, 'openamer-browser')
+}
+
+const BROWSER_UI_ROOT = browserUiRoot()
 let amerBrowserWindow: BrowserWindow | null = null
 
 async function openAmerBrowserWindow(startUrl?: string): Promise<void> {
