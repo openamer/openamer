@@ -96,14 +96,18 @@ PY
 # 6. align (4-byte) — required for uncompressed resources.arsc on modern Android
 "$ZIPALIGN" -f 4 "$(w "$BUILD/base.apk")" "$(w "$BUILD/aligned.apk")"
 
-# 7. sign with a throwaway debug key (installable everywhere, not Play-publishable)
-if [ ! -f "$BUILD/debug.keystore" ]; then
-  keytool -genkeypair -keystore "$(w "$BUILD/debug.keystore")" -storepass android \
+# 7. sign with the checked-in shared debug keystore: same signature on every
+#    build, so an update installs over the previous version. Public by design —
+#    not a secret, not for Play. Falls back to an ephemeral key if it is absent.
+KEYSTORE="${OPENAMER_ANDROID_KEYSTORE:-$HERE/debug.keystore}"
+if [ ! -f "$KEYSTORE" ]; then
+  KEYSTORE="$BUILD/debug.keystore"
+  keytool -genkeypair -keystore "$(w "$KEYSTORE")" -storepass android \
     -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 \
     -dname "CN=OpenAmer Android Debug,O=OpenAmer,C=DE" >/dev/null 2>&1
 fi
 java -jar "$(w "$BT/lib/apksigner.jar")" sign \
-  --ks "$(w "$BUILD/debug.keystore")" --ks-pass pass:android --key-pass pass:android \
+  --ks "$(w "$KEYSTORE")" --ks-pass pass:android --key-pass pass:android \
   --ks-key-alias androiddebugkey \
   --out "$(w "$OUT")" "$(w "$BUILD/aligned.apk")"
 

@@ -195,19 +195,35 @@ jobs:
       - name: Report the commit being built
         run: echo "building $(git rev-parse HEAD) ($(git describe --tags --exact-match 2>/dev/null || echo no-tag))"
 
+      - name: Check whether this tag carries apps/android
+        id: guard
+        # apps/android landed after v261226; a backfill dispatch of an older tag
+        # must skip the Android job instead of failing on a missing script.
+        run: |
+          if [ -f apps/android/scripts/build-apk.sh ]; then
+            echo "available=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::tag ${{ inputs.tag }} predates apps/android — skipping the Android APK"
+            echo "available=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Set up JDK
+        if: steps.guard.outputs.available == 'true'
         uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: 17
 
       - name: Build the Android APK
+        if: steps.guard.outputs.available == 'true'
         run: bash apps/android/scripts/build-apk.sh
 
       - name: List what was built
+        if: steps.guard.outputs.available == 'true'
         run: ls -la apps/android/build/*.apk
 
       - name: Write checksums
+        if: steps.guard.outputs.available == 'true'
         working-directory: apps/android/build
         run: |
           shopt -s nullglob
@@ -217,6 +233,7 @@ jobs:
           cat SHA256SUMS-android.txt
 
       - name: Upload Android asset to the release
+        if: steps.guard.outputs.available == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TAG: ${{ inputs.tag }}

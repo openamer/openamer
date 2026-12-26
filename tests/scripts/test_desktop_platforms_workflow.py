@@ -129,3 +129,21 @@ def test_android_activity_is_a_termux_bridge_and_dashboard_view() -> None:
     assert "com.termux.app.RunCommandService" in java
     assert "http://127.0.0.1:9119" in java
     assert "scripts/install.sh" in java
+
+
+def test_android_job_skips_tags_that_predate_the_app() -> None:
+    steps = job("android-apk")["steps"]
+    guard = next(s for s in steps if s.get("id") == "guard")
+    assert "apps/android/scripts/build-apk.sh" in guard["run"]
+    build = next(s for s in steps if s.get("name") == "Build the Android APK")
+    assert build["if"] == "steps.guard.outputs.available == 'true'"
+    upload = next(s for s in steps if s.get("name") == "Upload Android asset to the release")
+    assert upload["if"] == "steps.guard.outputs.available == 'true'"
+
+
+def test_android_signing_key_is_stable_across_builds() -> None:
+    # a fresh debug key per build would give every APK a different signature, so
+    # an update could not install over the previous version.
+    assert (ANDROID / "debug.keystore").exists(), "shared keystore must be checked in"
+    script = (ANDROID / "scripts" / "build-apk.sh").read_text(encoding="utf-8")
+    assert '$HERE/debug.keystore' in script
