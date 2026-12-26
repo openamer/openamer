@@ -15,6 +15,7 @@
  *   }
  *
  * Source preference order:
+ *   0. OPENAMER_BUILD_STAMP_COMMIT / _BRANCH (explicit pin, wins over all)
  *   1. CI env vars ($GITHUB_SHA / $GITHUB_REF_NAME) -- avoid edge cases with
  *      shallow clones, detached HEADs, etc. in CI.
  *   2. Local `git rev-parse` against the parent repo (../..).
@@ -48,6 +49,25 @@ function tryExec(cmd, opts) {
     return execSync(cmd, { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"], ...opts }).trim()
   } catch {
     return null
+  }
+}
+
+/**
+ * Explicit pin for builds that check out something OTHER than the ref the
+ * workflow was dispatched on (release backfills: GITHUB_SHA stays the dispatch
+ * ref — the runner re-applies the GITHUB_* defaults, a step-level env override
+ * did NOT reach the process; measured in the v261226 Linux build log, which
+ * reported GITHUB_SHA=9267e02 in the step env dump and still stamped main
+ * de3b5fa5). These variables take precedence over fromCI().
+ */
+export function fromExplicit(env = process.env) {
+  const sha = env.OPENAMER_BUILD_STAMP_COMMIT
+  if (!sha) return null
+  return {
+    commit: sha,
+    branch: env.OPENAMER_BUILD_STAMP_BRANCH || null,
+    dirty: false,
+    source: "ci"
   }
 }
 
@@ -107,7 +127,7 @@ export function resolveStamp({
   execFn = tryExec,
   fallbackBranch = FALLBACK_BRANCH
 } = {}) {
-  return fromCI(env) || fromLocalGit(repoRoot, execFn) || fromFallback(fallbackBranch)
+  return fromExplicit(env) || fromCI(env) || fromLocalGit(repoRoot, execFn) || fromFallback(fallbackBranch)
 }
 
 export function isFallbackCommit(commit) {

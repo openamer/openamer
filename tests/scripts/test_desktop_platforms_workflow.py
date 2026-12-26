@@ -150,14 +150,15 @@ def test_android_signing_key_is_stable_across_builds() -> None:
 
 
 def test_build_stamp_is_pinned_to_the_tag_commit_not_the_dispatch_ref() -> None:
-    """write-build-stamp.mjs prefers GITHUB_SHA / GITHUB_REF_NAME, and on a
-    workflow_dispatch those name the dispatch ref (main) — the Ubuntu launch of
-    the v261226 AppImage logged an install stamp of main 173cd3a0 instead of
-    the tag commit that was checked out. Both desktop builds pin them."""
+    """write-build-stamp.mjs prefers GITHUB_SHA / GITHUB_REF_NAME, which on a
+    workflow_dispatch name the dispatch ref (main) — the Ubuntu launch of the
+    v261226 AppImage logged an install stamp of main instead of the tag commit.
+    GITHUB_SHA cannot be overridden (runner re-applies it), so both desktop
+    builds pin OPENAMER_BUILD_STAMP_COMMIT / _BRANCH instead."""
     for name in DESKTOP_JOBS:
         steps = job(name)["steps"]
         assert any(step.get("id") == "sha" for step in steps), name
         build = next(step for step in steps if step.get("name", "").startswith("Build the"))
         env = build.get("env") or {}
-        assert env.get("GITHUB_SHA") == "${{ steps.sha.outputs.sha }}", name
-        assert env.get("GITHUB_REF_NAME") == "${{ inputs.tag }}", name
+        assert env.get("OPENAMER_BUILD_STAMP_COMMIT") == "${{ steps.sha.outputs.sha }}", name
+        assert env.get("OPENAMER_BUILD_STAMP_BRANCH") == "${{ inputs.tag }}", name
