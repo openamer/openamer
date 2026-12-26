@@ -28,6 +28,21 @@ def tokens(q):
     core = [x for x in t if x not in STOP]
     return core or t
 
+def parse_ops(q):
+    """Search operators, like a real engine: "exact phrase", -exclude, site:host, OR."""
+    site = None
+    m = re.search(r"site:(\S+)", q, re.I)
+    if m:
+        site = m.group(1).lower().lstrip("www.")
+        q = q[:m.start()] + q[m.end():]
+    words = q.split()
+    negs = [w[1:].strip('"') for w in words if w.startswith("-") and len(w) > 1]
+    q = " ".join(w for w in words if not (w.startswith("-") and len(w) > 1))
+    phrases = [x for x in re.findall(r'"([^"]+)"', q) if x.strip()]
+    or_mode = bool(re.search(r"(^|\s)OR(\s|$)", q))
+    return q, site, negs, phrases, or_mode
+
+
 def fts_expr(toks, mode="and"):
     # stop words only when there is something left to search for
     core = [t for t in toks if t not in STOP] or toks
@@ -81,12 +96,17 @@ def clicks_for(c, ids, q):
     return {r["page_id"]: r["n"] for r in rows}
 
 def search_index(q, page=1, per=10):
+    q, site, negs, phrases, or_mode = parse_ops(q)
     toks = tokens(q)
-    if not toks:
+    if not toks and not phrases:
         return [], 0
     c = con()
     def run(mode):
         expr = fts_expr(toks, mode)
+        for ph in phrases:
+            expr = f'({expr}) AND "{ph}"' if expr else f'"{ph}"'
+        for ng in negs:
+            expr = f'({expr}) NOT "{ng}"' if expr else expr
         try:
             return c.execute("""SELECT p.id,p.url,p.domain,p.title,p.description,p.body,p.rank,
                 bm25(pages_fts, 10.0, 4.0, 1.0) AS score
@@ -94,9 +114,11 @@ def search_index(q, page=1, per=10):
                 WHERE pages_fts MATCH ? ORDER BY score LIMIT 400""", (expr,)).fetchall()
         except sqlite3.OperationalError:
             return []
-    rows = run("and")
-    if len(rows) < 5:
+    rows = run("or") if or_mode else run("and")
+    if len(rows) < 5 and not or_mode:
         rows = run("or")
+    if site:
+        rows = [r for r in rows if site in (r["domain"] or "").lower()]
     clk = clicks_for(c, [r["id"] for r in rows], q)
     # site chrome (nav/footer) repeats a term on most pages of one host; a term
     # found only in chrome must not outrank a page that really talks about it
