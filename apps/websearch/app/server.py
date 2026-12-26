@@ -392,6 +392,9 @@ def render_home():
     <a class="btn" href="/lucky?q=openamer&amp;hl={lang}">{tr("lucky")}</a>
   </div>
   <div class="under"><a href="/stats">Index</a> &middot; {lang_pick("", "all", lang)}</div>
+  <div class="ops" style="margin-top:14px;font-size:12px;opacity:.75;line-height:1.7">
+    <code>"exakter Satz"</code> &middot; <code>-wort</code> &middot; <code>site:domain</code> &middot; <code>OR</code>
+  </div>
 </div></body></html>"""
 
 def render_stats():
