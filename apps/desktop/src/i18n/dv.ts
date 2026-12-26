@@ -2270,6 +2270,296 @@ ${mode} ޑިފޯލްޓް ދެމެހެއްޓުމަށް ހުސްކޮށް ދޫކޮ�
         description: 'ނަންގަވާފައިވާ ކޯޑް މަސައްކަތްކުރާގޮތް ބަޔާންކޮށް، މުހިންމު ފައިލްތަކަށް ލިންކްކުރައްވާ.',
         text: 'މިކަން މަސައްކަތްކުރާގޮތް ބަޔާންކޮށް، މުހިންމު ފައިލްތަކަށް އިޝާރާތްކުރައްވާ.'
       }
+    },
+    promptLab: {
+      title: 'ޕްރޮޕްޓ ލަބ',
+      description: 'ސާރޗް ކުރުން، ތާމިވަރުން ބަރޗް، ނުވަން މުން ޕްރޮޕްޓތައި ރައިނުކުރުވުން.',
+      searchPlaceholder: 'ޕްރޮޕްޓތައި ލިބާރުން',
+      saved: 'ރައިނުކުރުކުރުން ޕްރޮޕްޓތައި',
+      savedEmpty: 'އަށް ރައިނުކުރުކުރުން ޕްރޮޕްޓތައި ނުވަން',
+      topicsTitle: 'ތާމިވަރތައި',
+      showLess: 'މަށް ތަން ދުން',
+      showMore: 'އިތައި ދުން',
+      filterAll: 'ހުރުމަށް',
+      filterCore: 'OpenAmer',
+      filterOwn: 'މުން',
+      empty: 'ޕްރޮޕްޓގެ ބަރޗް ނުވަން',
+      emptyHint: 'އެއް ތާމިވަރުން ބަރޗް ނުވަން، ނުވަން ސާރޗް ސާފުން.',
+      newPrompt: 'ނުވަން ޕްރޮޕްޓ',
+      newPromptTitle: 'ޙަވިލް',
+      newPromptBody: '[ޕލްލެހޯލްސާރސާރތައި] ޕްރޮޕްޓ ނިމްޓް',
+      savePrompt: 'ޕްރޮޕްޓ ރައިނުކުރުވުން',
+      cancelPrompt: 'ބައިލް',
+      bookmark: 'ޕްރޮޕްޓ ބުމްމޯކް',
+      unsavePrompt: 'ބުމްމޯކް ނިމްނުން',
+      removePrompt: 'ޕްރޮޕްޓ ޑިލްޓުން',
+      suggestedByCore: 'OpenAmer ފައިދުން ތައިމައިން',
+      createdByYou: 'ތިޔައި ބައިނުކުރުކުރުން',
+      insertHint: 'ޕްރޮޕްޓގެ ނުވަން ނިމްޓް ކޮމްޕުރުން އެއް ޑިވައިނުން',
+      topics: {
+        analyze: 'ޗެންލައިޒުން',
+        ask: 'އެހޭ',
+        assist: 'އެހީވެދޭ',
+        followUp: 'ފޮލޯއަޕް',
+        code: 'ކޯޑް',
+        create: 'ހަދާ',
+        edit: 'އެޑިޓް',
+        learn: 'ދަސްކުރޭ',
+        optimize: 'އޮޕްޓިމައިޒް',
+        personalize: 'ޕަސޯނަލިޔާއިން',
+        prepare: 'ޕްރޭޕޭރް',
+        troubleshoot: 'ބަވްލޫސްޓްރޫއުން'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'AI ދަވުން އެކުރްކަން ބަވުން އެކުރްކަން ބާރާރު [purpose] ނަނެއިން ބަވުން އެކުރްކަން ބާރާރު: ޖުންތަކު، ނަނެއިން ނުމަނެއިން، އަނަނަން މަށް ބާރާރު ކޮށްނަނެއިން ބަވުން އެކުރްކަން ބާރާރު.',
+          title: 'AI އެކުރްކަން ބަވުން އެކުރްކަން ބާރާރު'
+        },
+        'compare-options': {
+          body: '[Option A] އަނަނަން [Option B] އަނަނަން [project] ނަނެއިން ޖުންތަކު އަނަނަން ބަވުން އެކުރްކަން ބާރާރު، ފަހުން އެކުރްކަން ބާރާރު އަނަނަން އެއްނަނެއިން ސަރިނަން ބަވުން އެކުރްކަން ބާރާރު.',
+          title: 'A އަނަނަން B އަނަނަން ބަވުން އެކުރްކަން ބާރާރު'
+        },
+        'compare-history': {
+          body: '[projects or approaches] [time range] ދަނަން ބަވުން އެކުރްކަން ބާރާރު، އަނަނަން އެއްނަނެއިން ސަރިނަން ބަވުން އެކުރްކަން ބާރާރު.',
+          title: 'Compare past performance'
+        },
+        'summarize-differences': {
+          body: 'Summarize the key differences between [tool 1] and [tool 2] for [use case] in a table: capability, cost, effort, risk.',
+          title: 'Summarize tool differences'
+        },
+        'root-cause': {
+          body: 'Analyze [symptom] and separate root cause from side effect. For each hypothesis name the check that would falsify it.',
+          title: 'Separate cause from symptom'
+        },
+        'measure-claim': {
+          body: 'My claim is [claim]. Define the exact measurement that would prove or disprove it, then run it and report the number.',
+          title: 'Turn a claim into a measurement'
+        },
+        'clarify-scope': {
+          body: 'Before you implement [task], ask me the five questions whose answers would most change the design.',
+          title: 'Clarify before building'
+        },
+        'challenge-assumptions': {
+          body: 'List every assumption this plan makes about [area]. Mark which ones are verified and which are guesses.',
+          title: 'Expose hidden assumptions'
+        },
+        'whats-missing': {
+          body: 'What is missing here to call [goal] done? Name gaps in evidence, tests, docs and error handling separately.',
+          title: 'What is still missing'
+        },
+        'decision-record': {
+          body: 'Write a short decision record for [decision]: context, options considered, choice, consequences, and what would reverse it.',
+          title: 'Write a decision record'
+        },
+        'second-opinion': {
+          body: 'Act as a skeptical reviewer of [plan or code]. Where would you bet it breaks first, and what is the cheapest guard against that?',
+          title: 'Get a second opinion'
+        },
+        'plan-my-day': {
+          body: 'Sort the open work in this project by impact and pick the three things I should do today, with the reason for each.',
+          title: 'Plan my day'
+        },
+        'summarize-thread': {
+          body: 'Summarize this conversation: decisions made, open questions, and what happens next. Keep it under 150 words.',
+          title: 'Summarize this thread'
+        },
+        'draft-reply': {
+          body: 'Draft a reply to [message] in my voice: short, factual, no filler. Name the one thing I still need from them.',
+          title: 'Draft a reply'
+        },
+        checklist: {
+          body: 'Turn [goal] into an ordered checklist with a verification step per item, so nothing can be marked done without evidence.',
+          title: 'Turn this into a checklist'
+        },
+        'meeting-notes': {
+          body: 'Turn these notes into action items with owner and next step, then list what is still undecided.',
+          title: 'Notes into actions'
+        },
+        'resume-work': {
+          body: 'Read the current state of this project and tell me exactly where we stopped, what is verified, and the single next step.',
+          title: 'Resume where we stopped'
+        },
+        'find-open-todos': {
+          body: 'Search this project for TODO, FIXME and half-finished code paths, then rank them by risk if left alone.',
+          title: 'Find open ends'
+        },
+        'recap-session': {
+          body: 'Recap the last session on [topic]: what changed on disk, what was only claimed, and what still needs proof.',
+          title: 'Recap the last session'
+        },
+        'catch-up-changes': {
+          body: 'Show me what changed in this repo since [date or commit] and separate behaviour changes from refactors and formatting.',
+          title: 'Catch up on changes'
+        },
+        'restore-context': {
+          body: 'Rebuild my context for [task] from the repo and the notes: what it does, how it is tested, and where it usually breaks.',
+          title: 'Restore my context'
+        },
+        'code-review': {
+          body: 'Review the current change for regressions, dropped edge cases and missing tests. Report findings by severity, with the file and line.',
+          title: 'Code review'
+        },
+        'implementation-plan': {
+          body: 'Write a short implementation plan before touching code: files, order of changes, risks, and how each step is verified.',
+          title: 'Implementation plan'
+        },
+        'explain-this': {
+          body: 'Explain how this works and point me to the key files: entry point, data flow, and the non-obvious part.',
+          title: 'Explain this code'
+        },
+        'write-tests': {
+          body: 'Write the tests this change is missing, including one that fails before the fix. Run them and show the output.',
+          title: 'Write the missing tests'
+        },
+        'find-bug': {
+          body: 'Find why [symptom] happens. Form one hypothesis at a time, prove or kill it with a measurement, and only then change code.',
+          title: 'Find the bug'
+        },
+        'tighten-diff': {
+          body: 'Reduce this change to the smallest diff that solves the problem. List what you would leave out and why.',
+          title: 'Keep the diff small'
+        },
+        'scaffold-feature': {
+          body: 'Scaffold [feature] end to end: data model, entry point, tests and docs. Name every file you create.',
+          title: 'Scaffold a feature'
+        },
+        'write-readme': {
+          body: 'Write a README for this project: what it does, how to run it, how to verify it works, and the known limits.',
+          title: 'Write the README'
+        },
+        'api-endpoint': {
+          body: 'Add an endpoint for [resource]: route, validation, error cases and a test per case. Follow the existing patterns.',
+          title: 'Add an endpoint'
+        },
+        'ui-component': {
+          body: 'Build [component] with the existing primitives: states for loading, empty, error and full, plus keyboard access.',
+          title: 'ޔޫއައި ކޮމްޕޯނެންޓެއް ބިނާކުރޭ'
+        },
+        'sample-data': {
+          body: '[entity] އަށް ޙަޤީޤީކޮށް ހީވާ ސާމްޕަލް ޑޭޓާ އުފައްދާ: ޔޫއައިއަށް ދެމިހުރެވޭނެ އެޖް ކޭސްތައް ފާޅުކުރާ 20 ރޯ.',
+          title: 'ސާމްޕަލް ޑޭޓާ އުފައްދާ'
+        },
+        'rename-across': {
+          body: 'ބޭނުންކުރާ ހުރިހާ ތަނެއްގައި [old name] އިން [new name] އަށް ނަން ބަދަލުކުރޭ، ޓެސްޓް، ޑޮކްސް އަދި ކޮންފިގް ހިމެނޭގޮތަށް. އެޑިޓްކުރުމުގެ ކުރިން ލިސްޓް ދައްކާ.',
+          title: 'ކޯޑްބޭސްގައި ނަން ބަދަލުކުރޭ'
+        },
+        'extract-function': {
+          body: '[block] ނަންދީ ފަންކްޝަނަކަށް ނަގާ، ޓެސްޓަކާ އެކު. ސުލޫކު އެއްގޮތަށް ބަހައްޓާ އަދި ނަން ރަނގަޅީ ކީއްވެގެންކަން ބުނޭ.',
+          title: 'ފަންކްޝަނެއް ނަގާ'
+        },
+        'migrate-api': {
+          body: '[call site] [new API] އަށް ބަދަލުކުރޭ. ކޮންމެ ސުލޫކު ތަފާތަކެއް ލިސްޓްކުރޭ އަދި ކޮންމެ އެއްޗަކަށް ޓެސްޓަކުން ނިވަރުކުރޭ.',
+          title: 'އައު API އަށް ބަދަލުކުރޭ'
+        },
+        'update-deps': {
+          body: '[dependency] އެންމެ އައު ކޮމްޕެޓިބަލް ވަރޝަނަށް އަޕްޑޭޓްކުރޭ، ޗެކްތައް ދައުރުކުރޭ، އަދި އޭގެ ފަރުވާކުރި ޑިފް އާއެކު ކަންތައް ހަލާކުވިގޮތް ރިޕޯޓްކުރޭ.',
+          title: 'ޑިޕެންޑެންސީތައް އަޕްޑޭޓްކުރޭ'
+        },
+        'format-pass': {
+          body: '[path] ގައި ފޯމެޓަރ ވަކި ކޮމިޓެކްގެ ގޮތުގައި ދައުރުކުރޭ، ދެން އަންނަ ޙަޤީޤީ ބަދަލު ކިޔަން ފަސޭހަވާނެގޮތަށް. ޑިފް އެއީ ހަމައެކަނި ފޯމެޓިންގކަން ސާބިތުކުރޭ.',
+          title: 'Formatter-only pass'
+        },
+        'tour-codebase': {
+          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
+          title: 'Tour the codebase'
+        },
+        'teach-concept': {
+          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
+          title: 'މަގްޒޫލް ހަދާލާ'
+        },
+        'trace-dataflow': {
+          body: '[value] ސިސްޓަމަށް ވަދެގެން ސްޓޯރުވެ، ރެންޑަރްވާނިކަމުގެ ތަފްސީލު ދީލާ. ކޮންމެ ހިސާބެއްގައިވާ ފައިލާއި ފަންކްޝަންގެ ނަން ހިމަނާލާ',
+          title: 'ޑޭޓާ ފްލޯޓް ޓްރޭސް ކުރާ'
+        },
+        'quiz-me': {
+          body: '[topic] އަށް ބިނާކޮށް، އުނިވާ ސުވާލުތަކަށް ޖަވާބު ދީފަހު ތަފްސީލު ކިޔައިދޭ ފަދަ، އުނިވާން އުނިވާ ފަސް ސުވާލެއްގެ ކުއިޒެއް ހަދާ',
+          title: 'ކުއިޒެއް ހަދާ'
+        },
+        'reading-list': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'ލިސްޓެއް ތައްޔާރުކުރާ'
+        },
+        'profile-hotpath': {
+          body: '[path or function] ޕްރޮފައިލްކޮށް، އެންމެ ބޮޑަށް ހޭދަވާ ތިލަ ކަންތައް ނަންބަރުތަކާއެކު ދީލާ. މިންވަލު ހަމަވާން ހިމަނާލާ',
+          title: 'ހޮޓް ޕޭތް ޕްރޮފައިލްކުރާ'
+        },
+        'reduce-tokens': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'ޓޯކަން ހޭދަ လျຸດްކުރާ'
+        },
+        'cache-plan': {
+          body: '[call] އަށް ކޭޝް ޑިޒައިންކުރާ: ކީ، އިންވެލިޑޭޝަން، ސްޓޭލްނެސް ރިސްކާއި، ސްޓޭލް ރީޑް ނުވާނެކަން ސާބިތުކުރާ ޓެސްޓް ހަދާ',
+          title: 'ކޭޝ އަވައު ބަން'
+        },
+        'query-tuning': {
+          body: '[query] ނުވައި ބޭނުގެ ބަން، ޕްލެން އަށް ފައި ޕައި ބަން. ޕްލެން ބަން ނުވައިނުން ބަން، އެއް ބާރުވާއި މަށް.',
+          title: 'ޕްލެން ވައިމުން'
+        },
+        'bundle-size': {
+          body: '[bundle] ނަން [size] ބަން ކުރައިނުން ބަން އެއް ބާރުވާއި ބަން، ބަން އަށް އެއް ނުވައިނުން ހަންކުރާއި ބަން. ސައިމުން ބަން ދައުން ބަން.',
+          title: 'ބަން ހުރުވާއި ބަން'
+        },
+        'set-tone': {
+          body: 'މަށް އަށް [tone, e.g. blunt and short] މުން ޖައި ބަން. ކޯޑް އަށް ކޮމްމިޓް އެކްރެއިން ބަން.',
+          title: 'ތޯނ ބަން'
+        },
+        'set-format': {
+          body: 'ޖައި ނަން އަށް ދައުން ބަން، ދައުން ތަކެއި ތިން ލިނެއި ބަން. މަށް ބަން، އެކުރާއި ސައިމުން ނުވައިނުން.',
+          title: 'ޖައި ކޮމްމިޓް ބަން'
+        },
+        'define-boundaries': {
+          body: 'މިއް ޕްރޯޖެކް ޗަށް މިއް ނަން ބަން: ހުރިން [do this]، ހަކުރިން [do that] ނުވައިނުން. އެއް އަށް އެއް ނުވައިނުން ބަން.',
+          title: 'ބަން ބަން ނުވައިނުން ބަން ނަން ބަން'
+        },
+        'remember-context': {
+          body: 'މިއް ދައުން ޕްރީކްޓް ކޮންޓެޕް ކޮޓްކަން: [fact]. އެއް އަށް ދައުން ސެޝިއްން ބަން، ނުވައިނުން.',
+          title: 'Remember this context'
+        },
+        'explain-my-style': {
+          body: 'Read my last messages and describe my working style in five points, then tell me what you should change to fit it.',
+          title: 'Read my style'
+        },
+        'release-checklist': {
+          body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
+          title: 'Release checklist'
+        },
+        'migration-plan': {
+          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
+          title: 'Migration plan'
+        },
+        'test-plan': {
+          body: 'Write the test plan for [feature]: the cases that matter, one test each, and which one you would write first.',
+          title: 'Test plan'
+        },
+        'risk-register': {
+          body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
+          title: 'Risk register'
+        },
+        'rollback-plan': {
+          body: 'Write the rollback plan for [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
+          title: 'Rollback plan'
+        },
+        'debug-repro': {
+          body: 'Build the smallest reproduction of [bug] and show it failing. No fix before the repro is reliable.',
+          title: 'Build a reproduction'
+        },
+        'read-stacktrace': {
+          body: 'Read this stack trace, name the first frame that belongs to us, and say what state the code was in at that point.',
+          title: 'Read the stack trace'
+        },
+        'flaky-test': {
+          body: 'Find out why [test] is flaky: is it timing, shared state or the environment? Report the evidence, then fix the cause.',
+          title: 'Tame a flaky test'
+        },
+        'env-diff': {
+          body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
+          title: 'ތިމާވެށިތައް އަޅާކިޔާ'
+        },
+        'recover-state': {
+          body: 'މި ހާލަތަކީ ގެއްލިފައިވާ ހާލަތެކެވެ: [އަލާމަތް]. އަދިވެސް ސަލާމަތުން އޮތް ކަންތައް ދެނެގެން، އެއަށް ބެކަޕް ހަދައި، ދެން އެއް ފަހަރަކު އެއް ކަށަވަރުކުރެވޭ ފިޔަވަޅަކުން ރަނގަޅުކުރޭ.',
+          title: 'ގެއްލިފައިވާ ހާލަތެއް އަލުން ހޯދާ'
+        }
+      }
     }
   },
   statusStack: {

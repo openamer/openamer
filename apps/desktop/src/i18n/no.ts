@@ -2105,7 +2105,7 @@ La stå tom for å beholde ${mode}-standarden.`,
       ageNow: 'nå',
       ageDay: 'd',
       ageHour: 't',
-      ageMin: 'm'
+      ageMin: 'min'
     },
     dateDivider: {
       today: 'Tidligere i dag',
@@ -2245,6 +2245,296 @@ La stå tom for å beholde ${mode}-standarden.`,
         label: 'Forklar dette',
         description: 'Gå gjennom hvordan den valgte koden fungerer, og lenk til nøkkelfilene.',
         text: 'Forklar hvordan dette fungerer, og pek meg til nøkkelfilene.'
+      }
+    },
+    promptLab: {
+      title: 'Promptlab',
+      description: 'Søk, bla etter tema eller lagre egne ledetekster.',
+      searchPlaceholder: 'Finn ledetekster',
+      saved: 'Lagrede ledetekster',
+      savedEmpty: 'Ingen lagrede ledetekster ennå',
+      topicsTitle: 'Temaer',
+      showLess: 'Vis mindre',
+      showMore: 'Vis mer',
+      filterAll: 'Alle',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Min',
+      empty: 'Ingen ledetekster samsvarer',
+      emptyHint: 'Velg et annet tema eller tøm søket.',
+      newPrompt: 'Ny ledetekst',
+      newPromptTitle: 'Tittel',
+      newPromptBody: 'Ledetekst med [plassholdere]',
+      savePrompt: 'Lagre ledetekst',
+      cancelPrompt: 'Avbryt',
+      bookmark: 'Bokmerk ledetekst',
+      unsavePrompt: 'Fjern bokmerke',
+      removePrompt: 'Slett ledetekst',
+      suggestedByCore: 'Foreslått av OpenAmer',
+      createdByYou: 'Opprettet av deg',
+      insertHint: 'på en ledetekst setter den inn i skrivefeltet',
+      topics: {
+        analyze: 'Analyser',
+        ask: 'Spør',
+        assist: 'Assister',
+        followUp: 'Oppfølging',
+        code: 'Kode',
+        create: 'Opprett',
+        edit: 'Rediger',
+        learn: 'Lær',
+        optimize: 'Optimaliser',
+        personalize: 'Tilpass',
+        prepare: 'Forbered',
+        troubleshoot: 'Feilsøk'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Sammenlign AI-assistert analyse med manuell analyse for [formål]: styrker, blindsoner og hvilken metode som vinner i hvilket tilfelle.',
+          title: 'Sammenlign AI med manuell analyse'
+        },
+        'compare-options': {
+          body: 'List opp fordeler og ulemper ved [Alternativ A] og [Alternativ B] for [prosjekt] etter samme kriterier, og anbefal deretter én med begrunnelse.',
+          title: 'Vei alternativ A og B'
+        },
+        'compare-history': {
+          body: 'Sammenlign hvordan [prosjekter eller tilnærminger] presterte over [tidsperiode], og trekk ut lærdommene som fortsatt gjelder.',
+          title: 'Sammenlign tidligere resultater'
+        },
+        'summarize-differences': {
+          body: 'Oppsummer hovedforskjellene mellom [verktøy 1] og [verktøy 2] for [brukstilfelle] i en tabell: funksjonalitet, kostnad, innsats, risiko.',
+          title: 'Oppsummer verktøyforskjeller'
+        },
+        'root-cause': {
+          body: 'Analyser [symptom] og skill rotårsak fra bieffekt. For hver hypotese, angi kontrollen som vil falsifisere den.',
+          title: 'Skill årsak fra symptom'
+        },
+        'measure-claim': {
+          body: 'Påstanden min er [påstand]. Definer den eksakte målingen som vil bevise eller motbevise den, kjør den deretter og rapporter tallet.',
+          title: 'Gjør en påstand om til en måling'
+        },
+        'clarify-scope': {
+          body: 'Før du implementerer [oppgave], still meg de fem spørsmålene der svarene ville endre designet mest.',
+          title: 'Avklar før du bygger'
+        },
+        'challenge-assumptions': {
+          body: 'List opp alle antakelser denne planen gjør om [area]. Merk hvilke som er verifisert og hvilke som er gjetninger.',
+          title: 'Avdekk skjulte antakelser'
+        },
+        'whats-missing': {
+          body: 'Hva mangler her for å kunne kalle [goal] ferdig? Nevn mangler i bevis, tester, dokumentasjon og feilhåndtering hver for seg.',
+          title: 'Hva mangler fortsatt'
+        },
+        'decision-record': {
+          body: 'Skriv en kort beslutningslogg for [decision]: kontekst, vurderte alternativer, valg, konsekvenser og hva som ville snu det.',
+          title: 'Skriv en beslutningslogg'
+        },
+        'second-opinion': {
+          body: 'Opptre som en skeptisk gjennomgang av [plan or code]. Hvor vil du vedde på at det ryker først, og hva er det billigste vernet mot det?',
+          title: 'Få en andremening'
+        },
+        'plan-my-day': {
+          body: 'Sorter det åpne arbeidet i dette prosjektet etter effekt og velg de tre tingene jeg bør gjøre i dag, med begrunnelse for hver.',
+          title: 'Planlegg dagen min'
+        },
+        'summarize-thread': {
+          body: 'Oppsummer denne samtalen: beslutninger tatt, åpne spørsmål og hva som skjer videre. Hold det under 150 ord.',
+          title: 'Oppsummer denne tråden'
+        },
+        'draft-reply': {
+          body: 'Lag et utkast til svar på [message] i min stil: kort, saklig, uten fyllstoff. Nevn den ene tingen jeg fortsatt trenger fra dem.',
+          title: 'Lag svarutkast'
+        },
+        checklist: {
+          body: 'Gjør [goal] om til en ordnet sjekkliste med et verifiseringstrinn per punkt, slik at ingenting kan merkes ferdig uten bevis.',
+          title: 'Gjør dette om til en sjekkliste'
+        },
+        'meeting-notes': {
+          body: 'Gjør disse notatene om til handlingselementer med eier og neste steg, og list deretter opp hva som fortsatt er uavklart.',
+          title: 'Notater til handlinger'
+        },
+        'resume-work': {
+          body: 'Les den nåværende tilstanden til dette prosjektet og fortell meg nøyaktig hvor vi stoppet, hva som er verifisert, og det ene neste steget.',
+          title: 'Fortsett der vi stoppet'
+        },
+        'find-open-todos': {
+          body: 'Søk gjennom dette prosjektet etter TODO, FIXME og halvferdige kodebaner, og ranger dem etter risiko hvis de blir liggende.',
+          title: 'Finn åpne ender'
+        },
+        'recap-session': {
+          body: 'Oppsummer forrige økt om [topic]: hva som endret seg på disk, hva som bare ble påstått, og hva som fortsatt trenger bevis.',
+          title: 'Oppsummer forrige økt'
+        },
+        'catch-up-changes': {
+          body: 'Vis meg hva som er endret i dette repoet siden [date or commit], og skill atferdsendringer fra refaktoreringer og formatering.',
+          title: 'Få oversikt over endringer'
+        },
+        'restore-context': {
+          body: 'Gjenoppbygg konteksten min for [task] fra repoet og notatene: hva den gjør, hvordan den testes, og hvor den vanligvis feiler.',
+          title: 'Gjenopprett konteksten min'
+        },
+        'code-review': {
+          body: 'Gjennomgå den gjeldende endringen for regresjoner, tapte kanttilfeller og manglende tester. Rapporter funn etter alvorlighetsgrad, med fil og linje.',
+          title: 'Kodegjennomgang'
+        },
+        'implementation-plan': {
+          body: 'Skriv en kort implementeringsplan før du rører koden: filer, rekkefølge på endringer, risikoer og hvordan hvert steg verifiseres.',
+          title: 'Implementeringsplan'
+        },
+        'explain-this': {
+          body: 'Forklar hvordan dette fungerer og vis meg nøkkelfilene: inngangspunkt, dataflyt og den ikke-åpenbare delen.',
+          title: 'Forklar denne koden'
+        },
+        'write-tests': {
+          body: 'Skriv testene denne endringen mangler, inkludert én som feiler før rettelsen. Kjør dem og vis utdataene.',
+          title: 'Skriv de manglende testene'
+        },
+        'find-bug': {
+          body: 'Finn ut hvorfor [symptom] skjer. Still én hypotese om gangen, bevis eller avvis den med en måling, og først deretter endre koden.',
+          title: 'Finn feilen'
+        },
+        'tighten-diff': {
+          body: 'Reduser denne endringen til den minste diffen som løser problemet. List opp hva du ville utelate og hvorfor.',
+          title: 'Hold diffen liten'
+        },
+        'scaffold-feature': {
+          body: 'Sett opp skjelettet for [feature] ende til ende: datamodell, inngangspunkt, tester og dokumentasjon. Navngi hver fil du oppretter.',
+          title: 'Sett opp skjelett for en funksjon'
+        },
+        'write-readme': {
+          body: 'Skriv en README for dette prosjektet: hva det gjør, hvordan det kjøres, hvordan du verifiserer at det fungerer, og de kjente begrensningene.',
+          title: 'Skriv README-en'
+        },
+        'api-endpoint': {
+          body: 'Legg til et endepunkt for [resource]: rute, validering, feiltilfeller og en test per tilfelle. Følg de eksisterende mønstrene.',
+          title: 'Legg til et endepunkt'
+        },
+        'ui-component': {
+          body: 'Bygg [component] med de eksisterende primitivene: tilstander for innlasting, tom, feil og full, pluss tastaturtilgang.',
+          title: 'Bygg en UI-komponent'
+        },
+        'sample-data': {
+          body: 'Generer realistiske eksempeldata for [entity]: 20 rader som avdekker kanttilfellene UI-en må tåle.',
+          title: 'Generer eksempeldata'
+        },
+        'rename-across': {
+          body: 'Endre [old name] til [new name] overalt det brukes, inkludert tester, dokumentasjon og konfigurasjon. Vis listen før redigering.',
+          title: 'Endre i koden'
+        },
+        'extract-function': {
+          body: 'Uttrek [blokk] til en navngitt funksjon med en test. Behold identisk oppførsel og forklar hvorfor navnet er riktig.',
+          title: 'Uttrek en funksjon'
+        },
+        'migrate-api': {
+          body: 'Migrer [kallsted] til [ny API]. Oppgi alle oppførselsskjeller og abdekke hver med en test.',
+          title: 'Migrer til ny API'
+        },
+        'update-deps': {
+          body: 'Oppdater [avhengighet] til nyeste kompatible versjon, kjør sjekkene, og rapportér hva gikk galt med diffen som rettet det.',
+          title: 'Oppdater avhengigheter'
+        },
+        'format-pass': {
+          body: 'Kjør formatteren på [sti] som en egen commit slik neste faktiske endring er lesbar. Bevis at diffen kun handler om formatering.',
+          title: 'Kun formatering'
+        },
+        'tour-codebase': {
+          body: 'Gi meg en lesetur av denne koden: de fem filene som forklart størst av den, i riktig rekkefølge, med én setning hver.',
+          title: 'Tur i koden'
+        },
+        'teach-concept': {
+          body: 'Lær meg [begrepp] ut fra det du allerede vet om [relatert ting], med et arbeidet eksempel og en felle.',
+          title: 'Lær begrepet'
+        },
+        'trace-dataflow': {
+          body: 'Trekke [verdi] fra hvor den inn i systemet kommer til hvor den lagres og presenteres. Navngiv hvert hopp ved fil og funksjon.',
+          title: 'Trekke datatilbakegang'
+        },
+        'quiz-me': {
+          body: 'Quiz meg på [emne] med fem spørsmål som blir vanskeligere, og forklar de jeg mislykkes med.',
+          title: 'Quiz meg'
+        },
+        'reading-list': {
+          body: 'Gi meg en kort leseliste på [emne]: primære kilder først, for hver hva den svarer på og hva den ikke gjør.',
+          title: 'Utarbeide en leseliste'
+        },
+        'profile-hotpath': {
+          body: 'Profil [sti eller funksjon] og navngiv de tre største kostnadene med tall. Endre ingenting før målingen gjøres om.',
+          title: 'Profil den varme stien'
+        },
+        'reduce-tokens': {
+          body: 'Reduser token-kostnaden for [prompt eller forespørsel] med halvparten uten å tape de deler som endrer svaret. Vis før og etter.',
+          title: 'Reduser token-kostnad'
+        },
+        'cache-plan': {
+          body: 'Design cache for [kall]: nøkkel, utgylding, risiko for stivnelse og testen som beviser at en stivnende les ikke kan skje.',
+          title: 'Legg til hurtigbuffer'
+        },
+        'query-tuning': {
+          body: 'Gjør [query] raskere og vis planen før og etter. Hvis planen ikke endres, si det og stopp.',
+          title: 'Juster spørringen'
+        },
+        'bundle-size': {
+          body: 'Forklar hva som gjorde at [bundle] vokste med [size], og fjern det uten å endre oppførselen. Bevis størrelsesforskjellen.',
+          title: 'Krymp pakken'
+        },
+        'set-tone': {
+          body: 'Svar i [tone, f.eks. direkte og kort] fra nå av. Hold kode og commits på engelsk.',
+          title: 'Sett tonen'
+        },
+        'set-format': {
+          body: 'Svar med resultatet først, deretter maks tre støttelinjer. Ingen innledning, ingen oppsummering til slutt.',
+          title: 'Angi svarformatet'
+        },
+        'define-boundaries': {
+          body: 'Husk disse reglene for dette prosjektet: gjør alltid [do this], aldri [do that]. Bruk dem uten å spørre igjen.',
+          title: 'Definer hva som skal og ikke skal gjøres'
+        },
+        'remember-context': {
+          body: 'Lagre dette som varig kontekst: [fact]. Bruk det i fremtidige økter uten å spørre.',
+          title: 'Husk denne konteksten'
+        },
+        'explain-my-style': {
+          body: 'Les mine siste meldinger og beskriv arbeidsstilen min i fem punkter, og si deretter hva du bør endre for å tilpasse deg den.',
+          title: 'Les arbeidsstilen min'
+        },
+        'release-checklist': {
+          body: 'Skriv utsjekkingslisten for [version]: hva som verifiseres, hva som sendes ut, hva som kunngjøres, og når rollback utløses.',
+          title: 'Utsjekkingsliste for utgivelse'
+        },
+        'migration-plan': {
+          body: 'Skriv migreringsplanen for [change]: rekkefølgen på trinnene, hva som trygt kan kjøres to ganger, og hvordan hvert trinn verifiseres.',
+          title: 'Migreringsplan'
+        },
+        'test-plan': {
+          body: 'Skriv testplanen for [feature]: casene som betyr noe, én test for hver, og hvilken du ville skrevet først.',
+          title: 'Testplan'
+        },
+        'risk-register': {
+          body: 'List opp risikoene ved [plan] med sannsynlighet, konsekvens og det billigste tidlige signalet for hver.',
+          title: 'Risikoregister'
+        },
+        'rollback-plan': {
+          body: 'Skriv rollback-planen for [change]: nøyaktige trinn tilbake, hvilke data som må bevares, og hvordan du beviser at rollbacken fungerte.',
+          title: 'Rollback-plan'
+        },
+        'debug-repro': {
+          body: 'Lag den minste reproduksjonen av [bug] og vis at den feiler. Ingen retting før reproduksjonen er pålitelig.',
+          title: 'Lag en reproduksjon'
+        },
+        'read-stacktrace': {
+          body: 'Les dette stacksporet, navngi den første rammen som tilhører oss, og si hvilken tilstand koden var i på det punktet.',
+          title: 'Les stacksporet'
+        },
+        'flaky-test': {
+          body: 'Finn ut hvorfor [test] er ustabil: er det timing, delt tilstand eller miljøet? Rapporter bevisene, og rett deretter årsaken.',
+          title: 'Tem en ustabil test'
+        },
+        'env-diff': {
+          body: 'Sammenlign miljøet der [thing] fungerer med der det feiler: versjoner, stier, miljøvariabler, tillatelser.',
+          title: 'Sammenlign miljøer'
+        },
+        'recover-state': {
+          body: 'Denne tilstanden er ødelagt: [symptom]. Finn ut hva som fortsatt er intakt, ta sikkerhetskopi, og reparer deretter med ett verifiserbart steg om gangen.',
+          title: 'Gjenopprett en ødelagt tilstand'
+        }
       }
     }
   },

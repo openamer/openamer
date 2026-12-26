@@ -508,7 +508,7 @@ export const vi = defineLocale({
         installedTag: 'đã cài đặt',
         generatedTag: 'Đã tạo',
         countCapped: (cap, total) => `Đang hiển thị ${cap} trong ${total} — nhập để thu hẹp kết quả.`,
-        count: n => `${n} ${n === 1 ? 'Thú cưng' : 'Thú cưng'}.`,
+        count: n => `${n} thú cưng ${n === 1 ? 'Thú cưng' : 'Thú cưng'}.`,
         uninstall: name => `Gỡ cài đặt ${name}`,
         delete: name => `Xóa ${name}`,
         deleteTitle: name => `Xóa ${name}?`,
@@ -557,7 +557,7 @@ export const vi = defineLocale({
       cantReach: 'Không thể truy cập máy chủ cập nhật.',
       tapCheck: 'Nhấn "Kiểm tra ngay" để tìm bản cập nhật.',
       updateReady: count =>
-        `Bản cập nhật mới đã sẵn sàng (gồm ${count} ${count === 1 ? 'Thay đổi' : 'Thay đổi'}).`,
+        `Bản cập nhật mới đã sẵn sàng (gồm ${count} thay đổi ${count === 1 ? 'Thay đổi' : 'Thay đổi'}).`,
       lastChecked: age => `Kiểm tra lần cuối ${age}`,
       justNowSuffix: ' · vừa xong',
       automaticUpdates: 'Tự động cập nhật',
@@ -781,7 +781,7 @@ export const vi = defineLocale({
       saveServer: 'Lưu máy chủ',
       test: 'Kiểm tra kết nối',
       testing: 'Đang kiểm tra...',
-      testOk: count => `Đã kết nối — có ${count} ${count === 1 ? 'Công cụ' : 'Công cụ'}`,
+      testOk: count => `Đã kết nối — có ${count} công cụ ${count === 1 ? 'Công cụ' : 'Công cụ'}`,
       testFailed: 'Kết nối thất bại',
       enableServer: name => `Bật ${name}`,
       disableServer: name => `Tắt ${name}`,
@@ -1000,7 +1000,7 @@ export const vi = defineLocale({
       failedSelectCapability: provider => `Đặt ${provider} thất bại`,
       loadingModels: 'Đang tải danh mục mô hình...',
       modelSectionTitle: 'Mô hình',
-      modelCount: count => `${count} ${count === 1 ? 'Mô hình' : 'Mô hình'}`,
+      modelCount: count => `${count} mô hình ${count === 1 ? 'Mô hình' : 'Mô hình'}`,
       modelInUse: 'Đang dùng',
       modelDefault: 'mặc định',
       modelInactiveHint: 'Chọn backend này trước để thay đổi mô hình của nó.',
@@ -1157,7 +1157,7 @@ export const vi = defineLocale({
         'Tìm kiếm trong trung tâm để duyệt các kỹ năng có thể cài đặt từ chỉ mục chính thức, GitHub và các nguồn cộng đồng.',
       noResults: 'Không tìm thấy kỹ năng phù hợp trong trung tâm.',
       resultCount: (count, ms) =>
-        `${count} ${count === 1 ? 'Kết quả' : 'Kết quả'}${ms !== null ? ` in ${ms}ms` : ''}`,
+        `${count} kết quả ${count === 1 ? 'Kết quả' : 'Kết quả'}${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `Hết thời gian chờ: ${sources}`,
       installed: 'Đã cài đặt',
       install: 'Cài đặt',
@@ -1183,7 +1183,7 @@ export const vi = defineLocale({
       policyAllow: 'Được phép cài đặt',
       policyAsk: 'Xem xét trước khi cài đặt',
       policyBlock: 'Cài đặt bị chặn bởi chính sách',
-      findings: count => `${count} ${count === 1 ? 'Phát hiện' : 'Phát hiện'}`,
+      findings: count => `${count} phát hiện ${count === 1 ? 'Phát hiện' : 'Phát hiện'}`,
       noFindings: 'Không phát hiện vấn đề bảo mật.',
       installStarted: name => `Đang cài đặt ${name}...`,
       uninstallStarted: name => `Đang gỡ cài đặt ${name}...`,
@@ -2188,7 +2188,7 @@ export const vi = defineLocale({
     queuedPaused: count => `${count} Đã xếp hàng — tạm dừng`,
     attachmentOnly: 'Lượt chỉ có tệp đính kèm',
     emptyTurn: 'Lượt trống',
-    attachments: count => `${count} ${count === 1 ? 'Tệp đính kèm' : 'Tệp đính kèm'}`,
+    attachments: count => `${count} tệp đính kèm ${count === 1 ? 'Tệp đính kèm' : 'Tệp đính kèm'}`,
     editingInComposer: 'Đang chỉnh sửa trong ô soạn',
     editingQueuedInComposer: 'Đang chỉnh sửa lượt trong hàng đợi ở ô soạn thảo',
     queueEdit: 'Chỉnh sửa',
@@ -2241,12 +2241,302 @@ export const vi = defineLocale({
         description: 'Trình bày cách mã đã chọn hoạt động và liên kết tới các tệp chính.',
         text: 'Vui lòng giải thích cách hoạt động và chỉ cho tôi các tệp chính.'
       }
+    },
+    promptLab: {
+      title: 'Phòng thử lời nhắc',
+      description: 'Tìm kiếm, duyệt theo chủ đề hoặc lưu lời nhắc của bạn.',
+      searchPlaceholder: 'Tìm lời nhắc',
+      saved: 'Lời nhắc đã lưu',
+      savedEmpty: 'Chưa có lời nhắc đã lưu',
+      topicsTitle: 'Chủ đề',
+      showLess: 'Thu gọn',
+      showMore: 'Xem thêm',
+      filterAll: 'Tất cả',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Của tôi',
+      empty: 'Không có lời nhắc phù hợp',
+      emptyHint: 'Chọn chủ đề khác hoặc xóa tìm kiếm.',
+      newPrompt: 'Lời nhắc mới',
+      newPromptTitle: 'Tiêu đề',
+      newPromptBody: 'Văn bản lời nhắc với [phần giữ chỗ]',
+      savePrompt: 'Lưu lời nhắc',
+      cancelPrompt: 'Hủy',
+      bookmark: 'Đánh dấu lời nhắc',
+      unsavePrompt: 'Bỏ đánh dấu',
+      removePrompt: 'Xóa lời nhắc',
+      suggestedByCore: 'Được OpenAmer gợi ý',
+      createdByYou: 'Do bạn tạo',
+      insertHint: 'trên một lời nhắc sẽ chèn nó vào ô soạn thảo',
+      topics: {
+        analyze: 'Phân tích',
+        ask: 'Hỏi',
+        assist: 'Hỗ trợ',
+        followUp: 'Theo dõi',
+        code: 'Lập trình',
+        create: 'Tạo',
+        edit: 'Chỉnh sửa',
+        learn: 'Học',
+        optimize: 'Tối ưu hóa',
+        personalize: 'Cá nhân hóa',
+        prepare: 'Chuẩn bị',
+        troubleshoot: 'Khắc phục sự cố'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'So sánh phân tích có AI hỗ trợ với phân tích thủ công cho [purpose]: điểm mạnh, điểm mù và phương pháp nào thắng trong trường hợp nào.',
+          title: 'So sánh AI với phân tích thủ công'
+        },
+        'compare-options': {
+          body: 'Liệt kê ưu và nhược điểm của [Option A] và [Option B] cho [project] theo cùng tiêu chí, rồi đề xuất một lựa chọn kèm lý do.',
+          title: 'Cân nhắc phương án A và B'
+        },
+        'compare-history': {
+          body: 'So sánh cách [projects or approaches] đã hoạt động trong [time range] và rút ra những bài học vẫn còn áp dụng.',
+          title: 'So sánh hiệu suất trước đây'
+        },
+        'summarize-differences': {
+          body: 'Tóm tắt khác biệt chính giữa [tool 1] và [tool 2] cho [use case] trong bảng: năng lực, chi phí, công sức, rủi ro.',
+          title: 'Tóm tắt khác biệt công cụ'
+        },
+        'root-cause': {
+          body: 'Phân tích [symptom] và tách nguyên nhân gốc khỏi tác dụng phụ. Với mỗi giả thuyết, nêu kiểm tra có thể bác bỏ giả thuyết đó.',
+          title: 'Tách nguyên nhân khỏi triệu chứng'
+        },
+        'measure-claim': {
+          body: 'Tuyên bố của tôi là [claim]. Xác định phép đo chính xác có thể chứng minh hoặc bác bỏ tuyên bố đó, rồi chạy phép đo và báo cáo con số.',
+          title: 'Biến tuyên bố thành phép đo'
+        },
+        'clarify-scope': {
+          body: 'Trước khi bạn triển khai [task], hãy hỏi tôi năm câu hỏi mà câu trả lời sẽ thay đổi thiết kế nhiều nhất.',
+          title: 'Làm rõ trước khi xây dựng'
+        },
+        'challenge-assumptions': {
+          body: 'Liệt kê mọi giả định mà kế hoạch này đưa ra về [area]. Đánh dấu giả định nào đã được xác minh và giả định nào chỉ là phỏng đoán.',
+          title: 'Phơi bày các giả định ẩn'
+        },
+        'whats-missing': {
+          body: 'Còn thiếu gì để có thể coi [goal] là xong? Nêu riêng các lỗ hổng về bằng chứng, kiểm thử, tài liệu và xử lý lỗi.',
+          title: 'Còn thiếu gì'
+        },
+        'decision-record': {
+          body: 'Viết một bản ghi quyết định ngắn cho [decision]: bối cảnh, các phương án đã cân nhắc, lựa chọn, hệ quả và điều gì sẽ khiến phải đảo ngược quyết định.',
+          title: 'Viết bản ghi quyết định'
+        },
+        'second-opinion': {
+          body: 'Hãy đóng vai người đánh giá hoài nghi đối với [plan or code]. Bạn sẽ cá cược nó vỡ ở đâu trước tiên, và biện pháp bảo vệ rẻ nhất chống lại điều đó là gì?',
+          title: 'Lấy ý kiến thứ hai'
+        },
+        'plan-my-day': {
+          body: 'Sắp xếp công việc đang mở trong dự án này theo mức tác động và chọn ba việc tôi nên làm hôm nay, kèm lý do cho từng việc.',
+          title: 'Lập kế hoạch ngày của tôi'
+        },
+        'summarize-thread': {
+          body: 'Tóm tắt cuộc trò chuyện này: các quyết định đã đưa ra, câu hỏi còn mở và việc gì xảy ra tiếp theo. Giữ dưới 150 từ.',
+          title: 'Tóm tắt luồng này'
+        },
+        'draft-reply': {
+          body: 'Soạn câu trả lời cho [message] bằng giọng của tôi: ngắn, thực tế, không sáo rỗng. Nêu đúng một thứ tôi vẫn cần từ họ.',
+          title: 'Soạn câu trả lời'
+        },
+        checklist: {
+          body: 'Biến [goal] thành danh sách kiểm tra có thứ tự, mỗi mục có bước xác minh, để không mục nào bị đánh dấu xong mà thiếu bằng chứng.',
+          title: 'Biến việc này thành danh sách kiểm tra'
+        },
+        'meeting-notes': {
+          body: 'Biến các ghi chú này thành đầu việc kèm người phụ trách và bước tiếp theo, rồi liệt kê những gì vẫn chưa được quyết định.',
+          title: 'Ghi chú thành hành động'
+        },
+        'resume-work': {
+          body: 'Đọc trạng thái hiện tại của dự án này và cho tôi biết chính xác chúng ta đã dừng ở đâu, điều gì đã được xác minh và bước tiếp theo duy nhất.',
+          title: 'Tiếp tục từ chỗ đã dừng'
+        },
+        'find-open-todos': {
+          body: 'Tìm trong dự án này các TODO, FIXME và nhánh mã làm dở, rồi xếp hạng chúng theo rủi ro nếu để nguyên.',
+          title: 'Tìm các việc còn dang dở'
+        },
+        'recap-session': {
+          body: 'Tóm tắt phiên gần nhất về [topic]: điều gì đã thay đổi trên đĩa, điều gì mới chỉ được tuyên bố và điều gì vẫn cần bằng chứng.',
+          title: 'Tóm tắt phiên gần nhất'
+        },
+        'catch-up-changes': {
+          body: 'Cho tôi xem điều gì đã thay đổi trong kho mã này kể từ [date or commit] và tách thay đổi hành vi khỏi tái cấu trúc và định dạng.',
+          title: 'Bắt kịp thay đổi'
+        },
+        'restore-context': {
+          body: 'Dựng lại ngữ cảnh của tôi cho [task] từ repo và ghi chú: nó làm gì, được kiểm thử thế nào và thường hỏng ở đâu.',
+          title: 'Khôi phục ngữ cảnh của tôi'
+        },
+        'code-review': {
+          body: 'Rà soát thay đổi hiện tại để tìm hồi quy, trường hợp biên bị bỏ sót và kiểm thử còn thiếu. Báo cáo phát hiện theo mức độ nghiêm trọng, kèm tệp và dòng.',
+          title: 'Rà soát mã'
+        },
+        'implementation-plan': {
+          body: 'Viết kế hoạch triển khai ngắn trước khi động vào mã: các tệp, thứ tự thay đổi, rủi ro và cách xác minh từng bước.',
+          title: 'Kế hoạch triển khai'
+        },
+        'explain-this': {
+          body: 'Giải thích cách hoạt động và chỉ cho tôi các tệp chính: điểm vào, luồng dữ liệu và phần không hiển nhiên.',
+          title: 'Giải thích mã này'
+        },
+        'write-tests': {
+          body: 'Viết các kiểm thử còn thiếu cho thay đổi này, gồm một kiểm thử thất bại trước khi sửa. Chạy chúng và hiển thị đầu ra.',
+          title: 'Viết kiểm thử còn thiếu'
+        },
+        'find-bug': {
+          body: 'Tìm lý do [symptom] xảy ra. Lập một giả thuyết mỗi lần, chứng minh hoặc loại bỏ bằng một phép đo, và chỉ sau đó mới sửa mã.',
+          title: 'Tìm lỗi'
+        },
+        'tighten-diff': {
+          body: 'Thu gọn thay đổi này thành diff nhỏ nhất giải quyết vấn đề. Liệt kê những gì bạn sẽ bỏ qua và lý do.',
+          title: 'Giữ diff nhỏ'
+        },
+        'scaffold-feature': {
+          body: 'Dựng khung [feature] từ đầu đến cuối: mô hình dữ liệu, điểm vào, kiểm thử và tài liệu. Ghi tên mọi tệp bạn tạo.',
+          title: 'Dựng khung tính năng'
+        },
+        'write-readme': {
+          body: 'Viết README cho dự án này: nó làm gì, cách chạy, cách xác minh nó hoạt động và các giới hạn đã biết.',
+          title: 'Viết README'
+        },
+        'api-endpoint': {
+          body: 'Thêm endpoint cho [resource]: định tuyến, xác thực, các trường hợp lỗi và một kiểm thử cho mỗi trường hợp. Tuân theo các mẫu hiện có.',
+          title: 'Thêm endpoint'
+        },
+        'ui-component': {
+          body: 'Xây dựng [component] bằng các thành phần nguyên thủy hiện có: trạng thái tải, trống, lỗi và đầy đủ, cùng khả năng truy cập bằng bàn phím.',
+          title: 'Xây dựng thành phần UI'
+        },
+        'sample-data': {
+          body: 'Tạo dữ liệu mẫu thực tế cho [entity]: 20 dòng làm lộ các trường hợp biên mà UI phải chịu được.',
+          title: 'Tạo dữ liệu mẫu'
+        },
+        'rename-across': {
+          body: 'Đổi tên [tên cũ] thành [tên mới] ở mọi nơi nó được dùng, gồm test, tài liệu và cấu hình. Hiện danh sách trước khi sửa.',
+          title: 'Đổi tên toàn mã nguồn'
+        },
+        'extract-function': {
+          body: 'Tách [khối] thành một hàm có tên kèm test. Giữ nguyên hành vi và giải thích vì sao tên đó đúng.',
+          title: 'Tách một hàm'
+        },
+        'migrate-api': {
+          body: 'Chuyển [điểm gọi] sang [API mới]. Liệt kê mọi khác biệt hành vi và phủ từng cái bằng test.',
+          title: 'Chuyển sang API mới'
+        },
+        'update-deps': {
+          body: 'Cập nhật [phụ thuộc] lên bản tương thích mới nhất, chạy kiểm tra và báo cáo cái gì hỏng kèm diff đã sửa.',
+          title: 'Cập nhật phụ thuộc'
+        },
+        'format-pass': {
+          body: 'Chạy formatter trên [đường dẫn] thành một commit riêng để thay đổi thật tiếp theo dễ đọc. Chứng minh diff chỉ là định dạng.',
+          title: 'Lượt chỉ định dạng'
+        },
+        'tour-codebase': {
+          body: 'Cho tôi một tour đọc mã nguồn này: năm tệp giải thích phần lớn nhất về nó, theo đúng thứ tự, mỗi tệp một câu.',
+          title: 'Tham quan mã nguồn'
+        },
+        'teach-concept': {
+          body: 'Dạy tôi [khái niệm] bắt đầu từ điều tôi đã biết về [thứ liên quan], kèm một ví dụ có lời giải và một cạm bẫy.',
+          title: 'Dạy tôi khái niệm'
+        },
+        'trace-dataflow': {
+          body: 'Truy vết [giá trị] từ nơi nó vào hệ thống đến nơi nó được lưu và hiển thị. Gọi tên từng chặng theo tệp và hàm.',
+          title: 'Truy vết luồng dữ liệu'
+        },
+        'quiz-me': {
+          body: 'Đố tôi về [chủ đề] bằng năm câu hỏi khó dần, rồi giải thích những câu tôi sai.',
+          title: 'Đố tôi'
+        },
+        'reading-list': {
+          body: 'Cho tôi danh sách đọc ngắn về [chủ đề]: nguồn sơ cấp trước, với mỗi nguồn, nó trả lời gì và không trả lời gì.',
+          title: 'Tuyển chọn danh sách đọc'
+        },
+        'profile-hotpath': {
+          body: 'Đo hiệu năng [đường dẫn hoặc hàm] và gọi tên ba chi phí lớn nhất kèm số liệu. Không thay đổi gì cho đến khi phép đo được lặp lại.',
+          title: 'Đo hiệu năng đường dẫn nóng'
+        },
+        'reduce-tokens': {
+          body: 'Giảm một nửa chi phí token của [prompt hoặc yêu cầu] mà không mất những phần làm thay đổi câu trả lời. Hiện trước và sau.',
+          title: 'Giảm chi phí token'
+        },
+        'cache-plan': {
+          body: 'Thiết kế cache cho [lời gọi]: khóa, vô hiệu hóa, rủi ro dữ liệu cũ và test chứng minh không thể đọc dữ liệu cũ.',
+          title: 'Thêm bộ nhớ đệm'
+        },
+        'query-tuning': {
+          body: 'Làm cho [query] nhanh hơn và hiển thị kế hoạch trước và sau. Nếu kế hoạch không thay đổi, hãy nói rõ và dừng lại.',
+          title: 'Tối ưu truy vấn'
+        },
+        'bundle-size': {
+          body: 'Giải thích điều gì làm [bundle] tăng thêm [size] và loại bỏ mà không thay đổi hành vi. Chứng minh chênh lệch kích thước.',
+          title: 'Thu gọn bundle'
+        },
+        'set-tone': {
+          body: 'Từ giờ trả lời theo [tone, e.g. blunt and short]. Giữ mã và commit bằng tiếng Anh.',
+          title: 'Đặt giọng điệu'
+        },
+        'set-format': {
+          body: 'Trả lời kết quả trước, sau đó tối đa ba dòng bổ sung. Không mở đầu, không tóm tắt ở cuối.',
+          title: 'Đặt định dạng câu trả lời'
+        },
+        'define-boundaries': {
+          body: 'Ghi nhớ các quy tắc này cho dự án này: luôn [do this], không bao giờ [do that]. Áp dụng mà không hỏi lại.',
+          title: 'Xác định điều nên và không nên'
+        },
+        'remember-context': {
+          body: 'Lưu điều này làm ngữ cảnh lâu dài: [fact]. Sử dụng trong các phiên sau mà không hỏi.',
+          title: 'Ghi nhớ ngữ cảnh này'
+        },
+        'explain-my-style': {
+          body: 'Đọc các tin nhắn gần đây của tôi và mô tả phong cách làm việc của tôi trong năm điểm, rồi cho tôi biết bạn nên thay đổi gì để phù hợp.',
+          title: 'Đọc phong cách của tôi'
+        },
+        'release-checklist': {
+          body: 'Viết danh sách kiểm tra phát hành cho [version]: điều gì đã được xác minh, điều gì được phát hành, điều gì được công bố và điều kiện kích hoạt hoàn tác.',
+          title: 'Danh sách kiểm tra phát hành'
+        },
+        'migration-plan': {
+          body: 'Viết kế hoạch di chuyển cho [change]: thứ tự các bước, phần nào có thể chạy hai lần an toàn và cách xác minh từng giai đoạn.',
+          title: 'Kế hoạch di chuyển'
+        },
+        'test-plan': {
+          body: 'Viết kế hoạch kiểm thử cho [feature]: các trường hợp quan trọng, mỗi trường hợp một kiểm thử, và bạn sẽ viết cái nào trước.',
+          title: 'Kế hoạch kiểm thử'
+        },
+        'risk-register': {
+          body: 'Liệt kê các rủi ro của [plan] kèm xác suất, mức độ ảnh hưởng và tín hiệu sớm rẻ nhất cho mỗi rủi ro.',
+          title: 'Sổ rủi ro'
+        },
+        'rollback-plan': {
+          body: 'Viết kế hoạch hoàn tác cho [change]: các bước quay lại chính xác, dữ liệu nào phải được giữ lại và cách chứng minh việc hoàn tác đã thành công.',
+          title: 'Kế hoạch hoàn tác'
+        },
+        'debug-repro': {
+          body: 'Tạo bản tái hiện tối thiểu của [bug] và cho nó thất bại. Không sửa gì trước khi bản tái hiện đã ổn định.',
+          title: 'Tạo bản tái hiện'
+        },
+        'read-stacktrace': {
+          body: 'Đọc stack trace này, chỉ ra frame đầu tiên thuộc về chúng ta và nói trạng thái của code tại thời điểm đó.',
+          title: 'Đọc stack trace'
+        },
+        'flaky-test': {
+          body: 'Tìm hiểu vì sao [test] chạy không ổn định: do thời gian, trạng thái dùng chung hay môi trường? Báo cáo bằng chứng, rồi sửa nguyên nhân.',
+          title: 'Xử lý test chạy không ổn định'
+        },
+        'env-diff': {
+          body: 'So sánh môi trường nơi [thing] hoạt động với nơi nó thất bại: phiên bản, đường dẫn, biến môi trường, quyền truy cập.',
+          title: 'So sánh môi trường'
+        },
+        'recover-state': {
+          body: 'Trạng thái này đã hỏng: [symptom]. Xác định phần nào còn nguyên, sao lưu, rồi sửa từng bước một có thể kiểm chứng.',
+          title: 'Khôi phục trạng thái hỏng'
+        }
+      }
     }
   },
   statusStack: {
     agents: 'Tác nhân',
     background: count => `${count} Chạy nền`,
-    subagents: count => `${count} ${count === 1 ? 'Tác nhân phụ' : 'Tác nhân phụ'}`,
+    subagents: count => `${count} tác nhân phụ ${count === 1 ? 'Tác nhân phụ' : 'Tác nhân phụ'}`,
     todos: (done, total) => `Tác vụ ${done}/${total}`,
     running: 'Đang chạy',
     stop: 'Dừng',
@@ -2329,7 +2619,7 @@ export const vi = defineLocale({
     availableBodyNoChangelog: 'Có phiên bản mới hơn đã sẵn sàng. Không có ghi chú phát hành cho kiểu cài đặt này.',
     updateNow: 'Cập nhật ngay',
     maybeLater: 'Để sau',
-    moreChanges: count => `+ gồm ${count} ${count === 1 ? 'Thay đổi' : 'Thay đổi'}.`,
+    moreChanges: count => `+ gồm ${count} thay đổi.`,
     manualTitle: 'Cập nhật từ terminal',
     manualBody: 'Bạn đã cài OpenAmer từ dòng lệnh, nên bản cập nhật cũng chạy ở đó. Dán lệnh này vào terminal:',
     manualPickedUp: 'OpenAmer sẽ nhận phiên bản mới vào lần khởi chạy tiếp theo.',
@@ -2629,7 +2919,7 @@ export const vi = defineLocale({
       agents: 'Tác nhân',
       closeAgents: 'Đóng tác nhân',
       openAgents: 'Mở tác nhân',
-      subagents: count => `${count} ${count === 1 ? 'Tác nhân phụ' : 'Tác nhân phụ'}`,
+      subagents: count => `${count} tác nhân phụ ${count === 1 ? 'Tác nhân phụ' : 'Tác nhân phụ'}`,
       failed: count => `${count} thất bại`,
       running: count => `${count} đang chạy`,
       cron: 'Tác vụ định kỳ',

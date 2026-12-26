@@ -911,7 +911,7 @@ export const ae = defineLocale({
     importedBadge: 'importēd kārxēr',
     resetToMine: 'apā mana map',
     subtitle: (nodes, clusters) => `${nodes} habilidades en ${clusters} categorías`,
-    importSuccess: nodes => `Māyā upa ${nodes} ${nodes === 1 ? 'nāfa' : 'nāfā'} fradātā asti.`
+    importSuccess: nodes => `Kartē ${nodes} ${nodes === 1 ? 'node' : 'nodes'} bārēd.`
   },
   agents: {
     close: 'agents nidā',
@@ -1905,7 +1905,297 @@ export const ae = defineLocale({
     previewLabel: label => `𐬀𐬀𐬌𐬀𐬌 ${label}`,
     couldNotPreview: label => `𐬀𐬀𐬌𐬀𐬌 ${label}`,
     removeAttachment: label => `vīspā ${label}`,
-    url: 'URL…'
+    url: 'URL…',
+    promptLab: {
+      title: 'Šāidhya-izāra',
+      description: 'Srōdāiti, astairiyā-šāiti pāiti, aēθa-šāidhyā-šāiti nišāiti.',
+      searchPlaceholder: 'Šāidhyā srōdāiti',
+      saved: 'Nišāiti-yeiti šāidhyā',
+      savedEmpty: 'Nišāiti-yeiti šāidhyā aēvam nē',
+      topicsTitle: 'Astairiyā',
+      showLess: 'Frādaiti kam',
+      showMore: 'Frādaiti mōža',
+      filterAll: 'Mēm',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Toi-ast',
+      empty: 'Šāidhyā mēm hāmanāiti nē',
+      emptyHint: "Yek mowud-e ke na jome' rā ki, na ke žīrē kār.",
+      newPrompt: 'Šāidhya naviya',
+      newPromptTitle: 'Nāman',
+      newPromptBody: 'Šāidhya frashnō [placeholders]-astairiyā',
+      savePrompt: 'Šāidhya nišāiti',
+      cancelPrompt: 'Apāiti',
+      bookmark: 'Šāidhya nišāiti-nāman',
+      unsavePrompt: 'Nišāiti-nāman apāiti',
+      removePrompt: 'Šāidhya nibarāiti',
+      suggestedByCore: 'OpenAmer-ast hāvaēna',
+      createdByYou: 'To karda',
+      insertHint: 'rā ke prompt, ū rā composer wē zīwēk',
+      topics: {
+        analyze: 'Pārsāiti',
+        ask: '𐬀𐬀𐬌',
+        assist: '𐬌𐬀𐬌𐬌',
+        followUp: '𐬀𐬌𐬀𐬌',
+        code: '𐬌𐬀𐬌',
+        create: '𐬀𐬌𐬀',
+        edit: '𐬀𐬌𐬀𐬌',
+        learn: '𐬀𐬌𐬀',
+        optimize: '𐬀𐬌𐬀𐬌',
+        personalize: '𐬀𐬌𐬀𐬌',
+        prepare: '𐬀𐬌𐬀',
+        troubleshoot: '𐬀𐬌𐬀𐬌'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 [purpose]: 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
+        },
+        'compare-options': {
+          body: '𐬀𐬌𐬀𐬌 [Option A] 𐬀𐬌𐬀𐬌 [Option B] [project] 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 A 𐬀𐬌𐬀𐬌 B'
+        },
+        'compare-history': {
+          body: '𐬀𐬌𐬀𐬌 [projects or approaches] [time range] 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
+        },
+        'summarize-differences': {
+          body: '𐬀𐬌𐬀𐬌 [tool 1] 𐬀𐬌𐬀𐬌 [tool 2] [use case]: 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
+        },
+        'root-cause': {
+          body: '𐬀𐬌𐬀𐬌 [symptom] 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌. 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
+        },
+        'measure-claim': {
+          body: '𐬀𐬌𐬀𐬌 [claim]. 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
+        },
+        'clarify-scope': {
+          body: '𐬀𐬌𐬀𐬌 [task], 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
+        },
+        'challenge-assumptions': {
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 [area] 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
+        },
+        'whats-missing': {
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 [goal] 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
+        },
+        'decision-record': {
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 [decision] 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
+        },
+        'second-opinion': {
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 [plan or code] 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
+        },
+        'plan-my-day': {
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
+        },
+        'summarize-thread': {
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
+        },
+        'draft-reply': {
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 [message] 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
+        },
+        checklist: {
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 [goal] 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
+        },
+        'meeting-notes': {
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
+        },
+        'resume-work': {
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
+        },
+        'find-open-todos': {
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
+        },
+        'recap-session': {
+          body: '𐬀𐬀𐬌𐬀𐬌𐬀 [topic] 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀 𐬀𐬀𐬌𐬀𐬌𐬀'
+        },
+        'catch-up-changes': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Recover a broken state'
+        },
+        'restore-context': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Peyvê xo binevîstê'
+        },
+        'code-review': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Bêzî kode'
+        },
+        'implementation-plan': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Peyvekê hunda'
+        },
+        'explain-this': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Vîrê kode bêvî bihêzê'
+        },
+        'write-tests': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: '𐬀𐬀𐬌𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
+        },
+        'find-bug': {
+          body: '𐬀𐬌𐬀𐬌 [symptom] 𐬀𐬌𐬀𐬌. 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
+        },
+        'tighten-diff': {
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌. 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
+        },
+        'scaffold-feature': {
+          body: '𐬀𐬌𐬀𐬌 [feature] 𐬀𐬌𐬀𐬌: 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌. 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
+        },
+        'write-readme': {
+          body: '𐬀𐬌𐬀𐬌 README 𐬀𐬌𐬀𐬌: 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 README'
+        },
+        'api-endpoint': {
+          body: '𐬀𐬌𐬀𐬌 [resource] 𐬀𐬌𐬀𐬌: 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌. 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
+        },
+        'ui-component': {
+          body: '𐬀𐬌𐬀𐬌 [component] 𐬀𐬌𐬀𐬌: 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: 'Yek UI component bana'
+        },
+        'sample-data': {
+          body: 'Bā [entity] wē 20 sātun namāzāṁ dāde kāwēk, ke UI wē žīrē kārēk tā bāžōn.',
+          title: 'Namāzāṁ dāde kāwēk'
+        },
+        'rename-across': {
+          body: 'Nōman [old name] ba [new name] kart har kōdē ke kōd šāyad, āzāy-ē, wēzār-ē o pāband-ē ham. Peitān kōdē rāyēš kā kart.',
+          title: 'Nōman kart har kōd-bā sarvō'
+        },
+        'extract-function': {
+          body: '[block] ba nōmand kārē dārayēš āzāy ham. Kārē vāžirē nēhē o rāyēš kā nōman čē rāst.',
+          title: 'Kārē dārayēš'
+        },
+        'migrate-api': {
+          body: '[call site] ba [new API] kōšēš. Har kārē vāžirē rāyēš kā o har yek āzāy ham.',
+          title: 'Kōšēš ba API nōwē'
+        },
+        'update-deps': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Bāvar-ē kart'
+        },
+        'format-pass': {
+          body: 'Rāzēšē [path] sarvō kārt, ke yek nižbārē dārayēš, ta kārē nōwē wēzānē bāš. Pātāy rāyēš kā rāzēšē tanē.',
+          title: 'Tanē rāzēš'
+        },
+        'tour-codebase': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Kōd-bā wāžm'
+        },
+        'teach-concept': {
+          body: '[concept] mān ākōšēš az mān dānistē [related thing] kōpē, yek nāmag-ē kārd o yek pāl.',
+          title: 'Bān mān ākōš'
+        },
+        'trace-dataflow': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Dāta vāžm'
+        },
+        'quiz-me': {
+          body: '[topic] mān panč pārsē pārs, ke ziyādēt dōšānē, pasē pārsē ke na dēzēm rāyēš kā.',
+          title: 'Mān pārs'
+        },
+        'reading-list': {
+          body: '[topic] sarvō wēzār-ē kūtāhē dēdēš: bun kārwār-ē aškōdē, har yekē rāyēš kā čē pārsē o čē na pārsē.',
+          title: 'Wēzār-ē kūtāhē'
+        },
+        'profile-hotpath': {
+          body: '[path or function] pālē kā o se kārē ziyādēt rāyēš nōman ba ādamē. Tā pālē dōrē kārē na kart.',
+          title: 'Vāžmē dōšānē pāl'
+        },
+        'reduce-tokens': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Tōkēn kārē niyāftē'
+        },
+        'cache-plan': {
+          body: '[call] pālē kārēš kā: kīl, nēkōrī, kōhē pāl o āzāyē ke rāyēš kā kōhē wāžirē na šāyad.',
+          title: 'Yek cache afzēda'
+        },
+        'query-tuning': {
+          body: '[query] tāzig kāwēk, plan rā ke pādež wē pasādi kāwēk. Āg plan na wērē, awa rāžēk, tā zi kāwēk.',
+          title: 'Query rā kār kāwēk'
+        },
+        'bundle-size': {
+          body: 'Rāžēk ke [bundle] [size] pādež waxšē, tā ū rā bidāde kāwēk, kārē na wērē. Size farq rā sabr kāwēk.',
+          title: 'Bundle rā kōhēk'
+        },
+        'set-tone': {
+          body: 'Az xānāndāgēmāl, [tone] pādež rāžēk, mērēm ke code wē commit wē draye manē.',
+          title: '𐬎𐬀𐬌𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
+        },
+        'set-format': {
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌. 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
+        },
+        'define-boundaries': {
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌: 𐬀𐬌𐬀𐬌 [𐬀𐬌𐬀𐬌], 𐬀𐬌𐬀𐬌 [𐬀𐬌𐬀𐬌]. 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
+        },
+        'remember-context': {
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌: [𐬀𐬌𐬀𐬌]. 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
+        },
+        'explain-my-style': {
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
+        },
+        'release-checklist': {
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 [𐬀𐬌𐬀𐬌]: 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
+        },
+        'migration-plan': {
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 [𐬀𐬌𐬀𐬌]: 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
+        },
+        'test-plan': {
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 [𐬀𐬌𐬀𐬌]: 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
+        },
+        'risk-register': {
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 [𐬀𐬌𐬀𐬌] 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
+        },
+        'rollback-plan': {
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 [𐬀𐬌𐬀𐬌]: 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
+        },
+        'debug-repro': {
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 [𐬀𐬌𐬀𐬌] 𐬀𐬌𐬀𐬌. 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
+        },
+        'read-stacktrace': {
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌'
+        },
+        'flaky-test': {
+          body: '𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 [𐬀𐬌𐬀𐬌]: 𐬀𐬌𐬀𐬌, 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌 𐬀𐬌𐬀𐬌.',
+          title: 'āzēnō lāyiwya zēbān'
+        },
+        'env-diff': {
+          body: 'Hāwand sārāyō kē [thing] kārēža ast bē kē šudēža ast: wēzā, rada, niyān, razm.',
+          title: 'Hāwand sārāyō'
+        },
+        'recover-state': {
+          body: 'Hōn wizārīda ast: [symptom]. Wizān mānō nē šudā ast, pasāwēz hāwand, pas-ē hālā wizānag gāwē hālā hālā wizārēža.',
+          title: 'Wizār mānō wizārīda'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Kārīyē',

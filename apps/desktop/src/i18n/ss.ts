@@ -2256,6 +2256,296 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
         description: 'Hlola kungani lesililodze lululungekile, linyake lefile emiphakatsi.',
         text: 'Tisatise kungani lolu lululungekile, tinele emiphakatsi emiphakati.'
       }
+    },
+    promptLab: {
+      title: 'Ilebhu yemikhombiso',
+      description: 'Sesha, buka ngetihloko, noma gcina imikhombiso yakho.',
+      searchPlaceholder: 'Tfola imikhombiso',
+      saved: 'Imikhombiso egciniwe',
+      savedEmpty: 'Akukho imikhombiso egciniwe okwamanje',
+      topicsTitle: 'Tihloko',
+      showLess: 'Khombisa lokuncane',
+      showMore: 'Khombisa lokungetulu',
+      filterAll: 'Konkhe',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Yami',
+      empty: 'Akukho mkhombiso lohambelanako',
+      emptyHint: 'Khetsa lesinye sihloko noma sula lusesho.',
+      newPrompt: 'Umkhombiso lomusha',
+      newPromptTitle: 'Sihloko',
+      newPromptBody: 'Umbhalo wemkhombiso nge [tindawo tekufaka]',
+      savePrompt: 'Gcina umkhombiso',
+      cancelPrompt: 'Khansela',
+      bookmark: 'Beka ibhukhmakhi kumkhombiso',
+      unsavePrompt: 'Susa ibhukhmakhi',
+      removePrompt: 'Susa umkhombiso',
+      suggestedByCore: 'Kucetyiswe ngu-OpenAmer',
+      createdByYou: 'Kwakhiwe nguwe',
+      insertHint: 'kumkhombiso kuyifaka endzaweni yekubhala',
+      topics: {
+        analyze: 'Hlatiya',
+        ask: 'Buza',
+        assist: 'Siza',
+        followUp: 'Landzelela',
+        code: 'Khodi',
+        create: 'Yenza',
+        edit: 'Bhali',
+        learn: 'Fundla',
+        optimize: 'Ngubisa',
+        personalize: 'Yenza ngokwedwa',
+        prepare: 'Lungiselela',
+        troubleshoot: 'Kulungisa izinkinga'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Qhathanisa ukuhlaziya olusiza nge-AI nokuhlaziya olwenziwa ngesandla mayelana [purpose]: amandla, izinto ezifihlakele, nokuthi ukuthi yindlela ephumelela yini.',
+          title: 'Qhathanisa AI nokuhlaziya olwenziwa ngesandla'
+        },
+        'compare-options': {
+          body: 'Bhala ubuhle nobubi be-[Option A] ne-[Option B] ye-[project] ngokusebenzisa imigomo emifanayo, bese uyakuphendula ngomhlaka.',
+          title: 'Linganisa izinketho A no-B'
+        },
+        'compare-history': {
+          body: 'Qhathanisa ukuthi [projects or approaches] bekasebenza kanjani ngesikhathi se-[time range] bese ukhipha imifundo esisabakhona.',
+          title: 'Qhathanisa ukusebenza kwangaphambili'
+        },
+        'summarize-differences': {
+          body: 'Summarize ukwehluleka okukhulu phakathi kwe-[tool 1] ne-[tool 2] ye-[use case] etafuleni: amandla, ikuphi, umzamo, ingozi.',
+          title: 'Summarize ukwehluleka kwamathooli'
+        },
+        'root-cause': {
+          body: 'Hlaziya [symptom] uhlukanise isimo esiyisisekelo neziphatho eziseceleni. Wemunye onke yehypotheses, chaza ukuhlola okuzokwenza isibe yebo.',
+          title: 'Hlukanise isimo nesizathu'
+        },
+        'measure-claim': {
+          body: 'Isitifikati sami ngu-[claim]. Chaza ukulinganisa okuqondile okuzokwenza sibe siqiniso noma singabiqiniso, bese uyakusebenzisa ubikeze inombolo.',
+          title: 'Yenza isitifikati sibe ukulinganisa'
+        },
+        'clarify-scope': {
+          body: 'Ngaphambi kokuthi ufake [task], buza imibuzo emihlanu ezimpendulo zazo ezizoshintsha kakhulu ukwakhi.',
+          title: 'Hlaziya ngaphambi kokwakha'
+        },
+        'challenge-assumptions': {
+          body: 'Listela yonke imibango leyo plani yena yenza nge-[area]. Marka leyiyo sekacisiwe neleyiyo ingumagagu.',
+          title: 'Bonisa imibango efihlakele'
+        },
+        'whats-missing': {
+          body: 'Yini ekhona lapha ukuze [goal] ithiwe isiphethile? Name izinto eziphothene eminyane, ematshebo, emadokumenti nasekuphatha amaphutha ngamahluko.',
+          title: 'Yini esengakhona nje'
+        },
+        'decision-record': {
+          body: 'Bhala incwadi yemibandello emfushane ye-[decision]: isimo, izinketho ezconsidered, isinqumo, imiphumela, nokuthi yini engabe ingakubuyisa.',
+          title: 'Bhala incwadi yemibandello'
+        },
+        'second-opinion': {
+          body: 'Yiba umhleli onesakazela ongathembeli ye-[plan or code]. Uphini lapho ungabeka ukuthi uyaphuka khona, nokuthi yini eyindlaka kakhulu engaba ingumlomo?',
+          title: 'Thola umboni wesibili'
+        },
+        'plan-my-day': {
+          body: 'Hlelela umsebenzi ovulekile walokhu kuphrojekti ngokomthelela, bese ukhetha izinto ezintathu engingenziwa namuhla, kanye nesizathu sesinye nesinye.',
+          title: 'Hlela umsuku wami'
+        },
+        'summarize-thread': {
+          body: 'Finyeza lokhu kuxoxa: imibandello eyenziwe, imibuzo evulekile, nokuthi kuzokwenzeka kanjani ngemva. Ungabi ngaphansi kwamagama angama-150.',
+          title: 'Finyeza ingxoxo le'
+        },
+        'draft-reply': {
+          body: 'Bhalisa impendulo ye-[message] ngendlela yami: emfushane, ngqo, ngaphandle kokugxila. Name into esisengisidla kuso.',
+          title: 'Bhalisa impendulo'
+        },
+        checklist: {
+          body: 'Guqula [goal] ibe yohlu olulandelanayo lwamazinga ngamunye oneminye yokuhlola, ukuze into ngayoni ibe markiwe isiphethile ngaphandle kempahla.',
+          title: 'Guqula lokhu ibe yohlu lwamazinga'
+        },
+        'meeting-notes': {
+          body: 'Guqula lezi zimiso zibe izinto ezisebenzayo ezinomphakathi nesinyathelo esilandelayo, bese ulahla loku okusengakunqunyulwa.',
+          title: 'Zimiso zibe izinto ezisebenzayo'
+        },
+        'resume-work': {
+          body: 'Funda isimo samanje salokhu kuphrojekti bese ungitshela ngqo lapho simisile, okuthi kuyini okusecisiwe, nesinyathelo esisodwa esilandelayo.',
+          title: 'Qhubeka lapho simisile'
+        },
+        'find-open-todos': {
+          body: 'Sesha lokhu kuphrojekti uthole TODO, FIXME nemindila yekhodi engaphelele, bese uhlelela ngokwezinyathelo zomsango uma zitshiywa.',
+          title: 'Thola iziphetho ezivulekile'
+        },
+        'recap-session': {
+          body: 'Bunganisa iseshini lokugcina nge-[topic]: okushintshile emdiskwini, okwakuthi kuphela, nokuthi kuyini okusengakudinga ukuprofwa.',
+          title: 'Bunganisa iseshini lokugcina'
+        },
+        'catch-up-changes': {
+          body: 'Ngitshele okushintshile kulokhu kurepo kusukela [date or commit], wahlukanise izinguquko zokuziphatha nemibandello yekhodi nokuhleleka kwefomathi.',
+          title: 'Bona tingucuko'
+        },
+        'restore-context': {
+          body: 'Akha kabusha umongo wami we-[task] kusuka ku-repo naku-manothi: kutsi wenzani, kutsi uhlolwa kanjani, nalapho uvame ukuphuka khona.',
+          title: 'Buyisela umongo wami'
+        },
+        'code-review': {
+          body: 'Hlola lushintjo lwamanje ngekubuyela emuva, emacala emikhawulo lalahliwe, netivivinyo letingekho. Bika lokutfolakele ngezinga lobucayi, kanye nefayela nelayini.',
+          title: 'Hlolo lwekhodi'
+        },
+        'implementation-plan': {
+          body: 'Bhala luhlelo lolufishane lwekufezekisa ngaphambi kwekutusa ikhodi: amafayela, ukuhleleka kwetingucuko, tingoti, nendlela lekucinisekiswa ngayo ligatja ngalinye.',
+          title: 'Luhlelo lwekufezekisa'
+        },
+        'explain-this': {
+          body: 'Chaza kutsi lokhu kusebenta kanjani bese ungikhomba emafayela labalulekile: indzawo yekungena, kuhamba kwedatha, nengxenye lengasibonakali.',
+          title: 'Chaza le khodi'
+        },
+        'write-tests': {
+          body: 'Bhala tihlolo letiswele kulolushintjo, kufaka ekhatsi leyo lehlulekako ngaphambi kwekutakelwa. Tisebentise bese ukhombisa umphumela.',
+          title: 'Bhala tihlolo letiswele'
+        },
+        'find-bug': {
+          body: 'Thola kutsi [symptom] kwenteka ngani. Yakha umbono munye ngesikhatsi, wufakazele noma wubulale ngekulinganisa, bese kube ngikho kuphela lokushintsha ikhodi.',
+          title: 'Thola iphutsa'
+        },
+        'tighten-diff': {
+          body: 'Nciphisa lolushintjo kube idiff lenshane lekuxazulula inkinga. Bhala lokungakufaki nekutsi kungani.',
+          title: 'Gcina idiff incane'
+        },
+        'scaffold-feature': {
+          body: 'Yakha [feature] kusuka ekucaleni kuya ekugcineni: imodeli yedatha, indzawo yekungena, tihlolo nemadokhumenti. Bhala yonkhe imifayela loyidalako.',
+          title: 'Yakha isakhiwo sesici'
+        },
+        'write-readme': {
+          body: 'Bhala i-README yalolu hlelo: kwenta ini, kuyisebentisa njani, kucinisekisa njani kutsi iyasebenta, nemikhawulo leyo yatiwako.',
+          title: 'Bhala i-README'
+        },
+        'api-endpoint': {
+          body: 'Engeta i-endpoint ye-[resource]: i-route, kucinisekisa, emacala emaphutsa kanye nesihlolo ngasinye. Landela emaphethini lakhona.',
+          title: 'Engeza iphoyinti lokuphela'
+        },
+        'ui-component': {
+          body: 'Yakha [component] ngezinto eziyisisekelo ezikhona: izimo zokulayisha, kungenalutho, iphutha nokugcwele, kanye nokufinyelela ngekhibhodi.',
+          title: 'Yakha ikhomponenti ye-UI'
+        },
+        'sample-data': {
+          body: 'Khiqiza idatha yesampula yangempela ye-[entity]: imigqa engu-20 eveza izimo eziyimikhawulo i-UI okufanele ihlale ibhekene nazo.',
+          title: 'Khiqiza idatha yesampula'
+        },
+        'rename-across': {
+          body: 'Shintsha [old name] kube [new name] sonkhethu, kufaka kuhlola, imibhalo kanye nesilungiselelo. Bonisa uhlu ngaphambi kokushintsha.',
+          title: 'Shintsha sonkhethu kodwe'
+        },
+        'extract-function': {
+          body: 'Thola [block] kube funshini enegama kanye nehlola. Gcina umphumela olinganayo futhi uchaze kungani igama lifanele.',
+          title: 'Thola funshini'
+        },
+        'migrate-api': {
+          body: 'Hlela [call site] ku [new API]. Bhala umehluko womphumela ngalinye bese uyakhipha ngehlola.',
+          title: 'Hlela ku API entsha'
+        },
+        'update-deps': {
+          body: 'Buyekeza [dependency] kuhlelo lwanje lokufanele, sebenzisa ukuhlola, bese ubika ukuthi yini eyayiphazamiseka nge-diff eyayilungisa.',
+          title: 'Buyekeza izidingo'
+        },
+        'format-pass': {
+          body: 'Sebenzisa umhleli ku [path] njengokuhlola kwahlukile ukuze ushintsho olulandelayo lufundeke. Bonisa ukuthi i-diff yohlobo kuphela.',
+          title: 'Ukusebenza komhleli kuphela'
+        },
+        'tour-codebase': {
+          body: 'Nginikeze uhambo lokufunda le kodwe: amafayela amahlanu achaza kakhulu, ngendlela efanele, ngomusho owodwa ngalinye.',
+          title: 'Hamba kodwe'
+        },
+        'teach-concept': {
+          body: 'Fundisa [concept] kusukela kulokho engikuzazi mayelana ne [related thing], nge-umzekelo owodwa osebenza kanye nethuba elilodwa.',
+          title: 'Fundisa umqondo'
+        },
+        'trace-dataflow': {
+          body: 'Beka [value] kusuka lapho ingena khona kuhlelo kuya lapho igcinwa khona futhi igcinwe. Gama isinyathelo ngasinye ngefayela kanye nefunshini.',
+          title: 'Beka umkhondo wedatha'
+        },
+        'quiz-me': {
+          body: 'Beka isivivinyo ng [topic] ngezimpendulo ezinhlanu ezinzima, bese uchaze ezengiyiphuthelile.',
+          title: 'Beka isivivinyo'
+        },
+        'reading-list': {
+          body: 'Nginikeze uhlu lwemibhalo emfushane ng [topic]: imithombo yokuqala, ngalinye ukuthi liyiphendula kanjani futhi ayiphenduli.',
+          title: 'Hlela uhlu lwemibhalo'
+        },
+        'profile-hotpath': {
+          body: 'Bheka [path or function] bese ubiza izindleko ezintathu eziphambili ngezinombolo. Ungashintshi lutho kuze kube sekubuyekezweni.',
+          title: 'Bheka indlela ephezulu'
+        },
+        'reduce-tokens': {
+          body: 'Susa imali yamatokeni ye [prompt or request] ngengahla ngaphandle kokulahlekelwa izingxenye eziguqula impendulo. Bonisa ngaphambi nangemva.',
+          title: 'Susa imali yamatokeni'
+        },
+        'cache-plan': {
+          body: 'Dala isikhwama se [call]: ikhi, ukungasebenzi, ingozi yokuguga kanye nehlola eliqinisekisa ukuthi ukufunda okugugile akukwazi ukwenzeka.',
+          title: 'Faka i-cache'
+        },
+        'query-tuning': {
+          body: 'Yenza [query] isheshele ubeke ulwazi lwekugcinwa ngaphambi nangemva kwaloko. Uma ulwazi alutshintshi, tsho bese uyema.',
+          title: 'Hlungisa i-query'
+        },
+        'bundle-size': {
+          body: 'Chaza loko kwenteka [bundle] kukhule ngokwesayis [size] bese uyikhipha ngaphandle kokutshintja indlela yekusebenza. Fakaza umehluko wesayiso.',
+          title: 'Nciphisa i-bundle'
+        },
+        'set-tone': {
+          body: 'Kusukela manje unguphendule ngendlela [tone, e.g. blunt and short]. Gcine ikhowode nemalathiselisi ngesiNgisi.',
+          title: 'Beka ithoni'
+        },
+        'set-format': {
+          body: 'Phendula ngempendulo kuqala, bese uyisekelela ngemigqa emibili. Akukho ukuqala, akukho isiphetho ekugcineni.',
+          title: 'Beka ifomu yempendulo'
+        },
+        'define-boundaries': {
+          body: 'Khumbula lezi mithetho yale phrojekthi: ngaso sonke [do this], hhayi [do that]. Zisebenzise ngaphandle kokubuza futhi.',
+          title: 'Chaza loko okumele kwenziwe nokungakwenziwe'
+        },
+        'remember-context': {
+          body: 'Gcina lokhu njengemilayezo eqhubekayo: [fact]. Yisebenzise emasikhatsi esizayo ngaphandle kokubuza.',
+          title: 'Khumbula leli sikhatsi'
+        },
+        'explain-my-style': {
+          body: 'Funda imilayezo yami yekugcinela bese uchaza indlela yami yokusebenza ngamaphuzu emihlanu, bese ungitshela loko kumele unguchunge ukuze ilungane.',
+          title: 'Funda indlela yami'
+        },
+        'release-checklist': {
+          body: 'Bhala uhlu lokuhlolwa lokukhululwa kwe-[version]: loko kuqinisekisile, loko lishayiswa, loko kumemezwa, nesikhuthi sokubuyela emuva.',
+          title: 'Uhlu lokuhlolwa lokukhululwa'
+        },
+        'migration-plan': {
+          body: 'Bhala uhlelo lokufudukela kwe-[change]: ulwazi lwamanyathelo, loko lusebenza kabili ngokuphepha, nendlela yokuqinisekisa isigaba ngesigaba.',
+          title: 'Uhlelo lokufudukela'
+        },
+        'test-plan': {
+          body: 'Bhala uhlelo lokuhlola kwe-[feature]: amacases abalulekile, umhlolokuphezu ngamunye, nokuthi umhlolo ongawubhala kuqala.',
+          title: 'Uhlelo lokuhlola'
+        },
+        'risk-register': {
+          body: 'Luhlu lwezinyathelo zobungozi ze-[plan] ngokwinhloko yekutheka, umthelela nesiboniso esisho esibuye esiphuthonjiwe ngasinye.',
+          title: 'Urejista yezinyathelo zobungozi'
+        },
+        'rollback-plan': {
+          body: 'Bhala uhlelo lokubuyela emuva kwe-[change]: amanyathelo aqondile emuva, idatha okumele igcine, nendlela yokufakaza ukuthi ukubuyela emuva kusebenze.',
+          title: 'Uhlelo lokubuyela emuva'
+        },
+        'debug-repro': {
+          body: 'Vula umkhiqizo omncane wokuphinda [bug] bese ubonisa ukuthi uphazamisekile. Akulungiswa ngaphambi kokuba umkhiqizo uphumelele.',
+          title: 'Vula umkhiqizo wokuphinda'
+        },
+        'read-stacktrace': {
+          body: 'Funda le stack trace, chaza iframu yokuqala elingena kithi, bese utsi ukuthi yisiphi isimo sekhodi ngaleso sikhathi.',
+          title: 'Funda le stack trace'
+        },
+        'flaky-test': {
+          body: 'Thola kungani [test] ingasebenzi kahle: yisiphi isikhathi, isimo esabelwe noma imvelo? Bika ubufakazi, bese ulungisa isizathu.',
+          title: 'Lula i-test engasebenzi kahle'
+        },
+        'env-diff': {
+          body: 'Linganisa imvelo lapho [thing] isebenza khona nalapho iphazamisekile: izinguqulo, izindlela, izinguquko zemvelo, imvume.',
+          title: 'Linganisa imvelo'
+        },
+        'recover-state': {
+          body: 'Lesi simo siphelile: [symptom]. Thola ukuthi yini esele ilungile, yigcine, bese uyilungisa ngenyathelo elilodwa eliqinisekisiwe ngasinye.',
+          title: 'Buyisela isimo esiphazamisekile'
+        }
+      }
     }
   },
   statusStack: {

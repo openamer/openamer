@@ -2378,7 +2378,297 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
     snippetsTitle: 'Dikgotlana tsa ditaelo',
     snippetsDesc: 'Tlhopha taelo ya go simolola go e tsenya mo mokwadising.',
     dropFiles: 'Latlha difaele go di kgokaganya',
-    dropSession: 'Tsenya fano go golaganya puisano eno'
+    dropSession: 'Tsenya fano go golaganya puisano eno',
+    promptLab: {
+      title: 'Laboratori ya ditaelo',
+      description: 'Batla, sekaseka ka tlhogo, kgotsa boloka ditaelo tsa gago.',
+      searchPlaceholder: 'Batla ditaelo',
+      saved: 'Ditaelo tse di bolokilweng',
+      savedEmpty: 'Ga go ise go bolokwe ditaelo',
+      topicsTitle: 'Ditlhogo',
+      showLess: 'Bontsha tse dinnye',
+      showMore: 'Bontsha tse dintsi',
+      filterAll: 'Tsotlhe',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Tsa me',
+      empty: 'Ga go na taelo e e tshwanang',
+      emptyHint: 'Tlhopha tlhogo e nngwe kgotsa phimola patlo.',
+      newPrompt: 'Taelo e ntsha',
+      newPromptTitle: 'Setlhogo',
+      newPromptBody: 'Mokwalo wa taelo o o nang le [mafelo a go tsenya]',
+      savePrompt: 'Boloka taelo',
+      cancelPrompt: 'Khansela',
+      bookmark: 'Tshwaya taelo',
+      unsavePrompt: 'Ntsha tshwayo',
+      removePrompt: 'Phimola taelo',
+      suggestedByCore: 'E e tshitshintsweng ke OpenAmer',
+      createdByYou: 'E e dirilweng ke wena',
+      insertHint: 'mo taelong go e tsenya mo mokwading',
+      topics: {
+        analyze: 'Sekaseka',
+        ask: 'Botsa',
+        assist: 'Thusa',
+        followUp: 'Latela',
+        code: 'Khoutu',
+        create: 'Bopa',
+        edit: 'Fetola',
+        learn: 'Ithuta',
+        optimize: 'Tokafatsa',
+        personalize: 'Dira ya gago',
+        prepare: 'Lokisetsa',
+        troubleshoot: 'Rarabolola mathata'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Bapisa tlhatlhobo e e thusiwang ke AI le tlhatlhobo ya seatla mo [purpose]: maatla, mafelo a a sa bonaleng, le gore ke mokgwa ofe o o fenang mo kgetsing efe.',
+          title: 'Bapisa AI le tlhatlhobo ya seatla'
+        },
+        'compare-options': {
+          body: 'Kwala melemo le ditlhaolelo tsa [Option A] le [Option B] mo [project] ka ditekanyetso tse di tshwanang, morago o gakolole e le nngwe ka lebaka.',
+          title: 'Lekanya dikgetho A le B'
+        },
+        'compare-history': {
+          body: 'Bapisa kafa [projects or approaches] di dirileng ka teng mo [time range], mme o ntshe dithuto tse di sa ntse di le maleba.',
+          title: 'Bapisa tiragatso ya nako e e fetileng'
+        },
+        'summarize-differences': {
+          body: 'Kakaretso ya diphapang tse dikgolo magareng ga [tool 1] le [tool 2] mo [use case] mo thebileng: bokgoni, ditshenyegelo, maiteko, kotsi.',
+          title: 'Kakaretso ya diphapang tsa didirisiwa'
+        },
+        'root-cause': {
+          body: 'Lekola [symptom] mme o kgaoganye sesosa sa motheo le ditlamorago. Mo kakanyong nngwe le nngwe, bolela tlhatlhobo e e ka bontshang gore kakanyo eo e le maaka.',
+          title: 'Kgaoganya sesosa le sesupo'
+        },
+        'measure-claim': {
+          body: 'Polelo ya me ke [claim]. Tlhalosa tekanyo e e nepagetseng e e ka e netefatsang kgotsa e e ka e ganang, morago e e tsamaisa mme o bege palo.',
+          title: 'Fetola polelo go nna tekanyo'
+        },
+        'clarify-scope': {
+          body: 'Pele o phethagatsa [task], mpotsa dipotso tse tlhano tseo dikarabo tsa tsona di ka fetolang thadiso go gaisa.',
+          title: 'Tlhalosa pele o bopa'
+        },
+        'challenge-assumptions': {
+          body: 'Tsweetsa moo o ka o itseng planshe eno e ka e etsa ka [area]. Lemoha gore ke go ba o ne a le tsaya mme ke go ba o ne a etsisa.',
+          title: 'Tobatsa dikakanyetso tse di patileng'
+        },
+        'whats-missing': {
+          body: 'Ke go fo fa go tlaeng go bitsa [goal] go swetswe? Bolela diphole ka bopaki, tests, ditokomane le go lakgata moo go tlaeng go etsagale ka go ikarologanya.',
+          title: 'Ke go fo fa go sa reng'
+        },
+        'decision-record': {
+          body: 'Kwala rekoto e khutshwane ya sephakanyetso sa [decision]: maitshegang, dikakanyetso tse o di ntshitshinye, kgetho, ditlamorago, le gore go ka fo go foetla.',
+          title: 'Kwala rekoto ya sephakanyetso'
+        },
+        'second-opinion': {
+          body: 'Tsaya karo ya moikgatlhogi moo o sa lumelang [plan or code]. O ka bofa go fo foetla kwa go leba kae, mme go na le dijana tse di tlhwatlhatsang go di lwatsa?',
+          title: 'Tsaya kelo ya bobedi'
+        },
+        'plan-my-day': {
+          body: 'Seka ditiro tse di sa tsweng mo porojekeng eno ka go latlhela moo di ama, mme o tsebe dilo tharo tse ke tshwanetse go di dira kajeno, o na le mabaka a go tsotlhe.',
+          title: 'Plana letsatsi la me'
+        },
+        'summarize-thread': {
+          body: 'Kakanyetsa bua eno: diphakanyetso tse di dirilweng, dipotso tse di sa tsweng, le gore go tla go etsagala jang. E nne ka motsweng wa 150.',
+          title: 'Kakanyetsa thoko eno'
+        },
+        'draft-reply': {
+          body: 'Sega karabo ya [message] ka lentswe la me: e khutshwane, e le nne ka nnete, e na le tselo. Bolela selo se le seng kwa go sa ntse ke tla se kgetswa go bona.',
+          title: 'Sega karabo'
+        },
+        checklist: {
+          body: 'O fetola [goal] go e dira lenkokeng la ditogo tse di latlhelaneng, o na le tsamaiso ya go tlhatlhoganya ya moo o ka o itseng, gore go sa lajwe go bitswa go swetswe fa go na le bopaki.',
+          title: 'O fetola eno go e dira lenkokeng la ditogo'
+        },
+        'meeting-notes': {
+          body: 'O fetola ditlhaologelo tse di go di dingwe go e dira ditiro tse tshwanetse go dirwa, o na le mong wa tsamaiso le tsamaiso e ntlha, mme o o latlhele dikarabo tse di sa phakanyetsiweng.',
+          title: 'Ditlhaologelo go di dira ditiro'
+        },
+        'resume-work': {
+          body: 'Baya seemo sa bontsi jwa porojekeng eno mme o mpolele ka tlhokomelo gore re eme kae, ke go fo fa go le tsentsheng, le tsamaiso e e tlang.',
+          title: 'Tswelela kwa re emeng'
+        },
+        'find-open-todos': {
+          body: 'Tshaya porojekeng eno ka TODO, FIXME le ditsamaiso tsa khale tse di sa fetsa, mme o di latlhela ka kotsi fa di sa lajwe.',
+          title: 'Tsaya mafetso a a sa tsweng'
+        },
+        'recap-session': {
+          body: 'Kakanyetsa seshene e e fetileng ka [topic]: gore go diragetseng mo diskeng, gore go ne go bua fela, le gore go sa ntse go tlhokomelwa.',
+          title: 'Kakanyetsa seshene e e fetileng'
+        },
+        'catch-up-changes': {
+          body: 'Ntshetshisa gore go diragetseng mo repo eno fa [date or commit], mme o tlhaologanya diphafo tsa maitshegang go tloga diphafo tse di phatlalatsweng le tshwanetso ya mofuta.',
+          title: 'Bontsha mocha o kgatlhang'
+        },
+        'restore-context': {
+          body: 'Tsoga mocha wa me wa [task] mo repository le dinotese: se o etsang, jwalo ga go testwa, le mo o bopang gore o thologa.',
+          title: 'Tsoga mocha wa me'
+        },
+        'code-review': {
+          body: 'Tlokotlela mocha o jaana o batlang regressions, mabaka a maika a a tlogileng le dite tse di neng di leka. Reportsa dintho ka boemo jwa tsotlhe, fa ya fa file le line.',
+          title: 'Tlokotlela khodo'
+        },
+        'implementation-plan': {
+          body: 'Kwala lenakotlelo le le tlhokometseng la phatlha ya go phimola khodo: difile, taelo ya mocha, bothata, le jwalo ga go netefatsa mocha o mongwe o mongwe.',
+          title: 'Lenakotlelo la phatlha'
+        },
+        'explain-this': {
+          body: 'Explaina jwalo ga eno e etsang, mme mpame fa difile tse di botlhokwa di kwa: seboka sa keno, tsela ya data, le karolo e e sa bonalang.',
+          title: 'Explaina ena khodo'
+        },
+        'write-tests': {
+          body: 'Kwala dite tse ena mocha o di neng di leka, go ya le ya e e thologang pele o phimola. Di runa mme bontsha se o se etsang.',
+          title: 'Kwala dite tse di neng di leka'
+        },
+        'find-bug': {
+          body: 'Bontsha gore ke ka reng [symptom] e etsang. Hlama hipotheese e le bangwe ka nako, e bontsha kgotsa e hana ka tekiso, mme o tlo kgatlhang o phimola khodo.',
+          title: 'Bontsha phoso'
+        },
+        'tighten-diff': {
+          body: 'Fokotlha ena mocha go ya ka diff e e neng e le mmotlana e etsang bothata. Tlhase tse o tla tlogelang le gore ke ka reng.',
+          title: 'Bega diff e ntle'
+        },
+        'scaffold-feature': {
+          body: 'Scaffold [feature] go ya ka ntlha: mokgwa wa data, seboka sa keno, dite le dinotese. Bolela difile dingwe le dingwe o o di create.',
+          title: 'Scaffold tshwanetso'
+        },
+        'write-readme': {
+          body: 'Kwala README ya ena projeke: se o etsang, jwalo ga go e runa, jwalo ga go netefatsa gore e etsang, le mabaka a a tshotsheng.',
+          title: 'Kwala README'
+        },
+        'api-endpoint': {
+          body: 'Oketsa endpoint ya [resource]: tsela, go netefatsa, mabaka a ditlhafo le test ya mocha o mongwe o mongwe. Latela mokgwa o o teng.',
+          title: 'Oketsa endpoint'
+        },
+        'ui-component': {
+          body: 'Bopa [component] ka dikarolo tse di teng: boemo jwa go loadwa, bo jwa go nna kwa ntle, bo jwa tlhla, le bo jwa go fetsa, go sa lehe ka keyboard.',
+          title: 'Bopa karolo ya UI'
+        },
+        'sample-data': {
+          body: 'Hlwetsa data ya mohlala e e kgatlhang ya [entity]: 20 tsa ditlha tse di bontsha mabaka a maika a UI e tlhokometseng go di kgone.',
+          title: 'Hlwetsa data ya mohlala'
+        },
+        'rename-across': {
+          body: 'Rename [old name] go [new name] kwa godimo mo e a diragetswa, go sa lekana le ditest, ditebago le config. Bontsha lena pele o edit.',
+          title: 'Rename mo codebase yotlhe'
+        },
+        'extract-function': {
+          body: 'Tlhoga [block] mo e itseng function e e nang le test. Boloka boitshwaro bo bo tshwanetse mme bua gore ke ka ntlha yang lebitseng le le ntse.',
+          title: 'Tlhoga function'
+        },
+        'migrate-api': {
+          body: 'Fetisa [call site] go [new API]. Tlhagisa mo e nang le boitshwaro bo bo farologaneng mme o ko tlhagise mongwe le mongwe ka test.',
+          title: 'Fetisa go API ncha'
+        },
+        'update-deps': {
+          body: 'Update [dependency] go ya ka version e ncha e e tshwanetsheng, tsweetswee ditlhankeso, mme o bula se se robokeng le diff e e phalametseng.',
+          title: 'Update ditheko'
+        },
+        'format-pass': {
+          body: 'Tsweetswee formatter mo [path] jaana commit e e ntlha, gore kgatlhang ya morago e nne e balega. Buisana gore diff ke ya formatting fela.',
+          title: 'Tlhankelo ya formatting fela'
+        },
+        'tour-codebase': {
+          body: 'Nka me tour ya go bala codebase ena: ditlhare tse nne tse di explainang bogodimo jwa yone, ka ntlha e e nepileng, ka sentence e nngwe mo e nngwe.',
+          title: 'Toursa codebase'
+        },
+        'teach-concept': {
+          body: 'Teach me [concept] go simolola mo go itseng seo ke se itseng ka [related thing], ka sekelo se se dirwetseng se le sengwe le le tshetseng.',
+          title: 'Teach me concept'
+        },
+        'trace-dataflow': {
+          body: 'Landela [value] go tloga mo e tseneng mo systemeteng go ya kwa e nnang mo e bolokwang le go bontshwatswa. Bitsa tsela e nngwe ka file le function.',
+          title: 'Landela tsela ya data'
+        },
+        'quiz-me': {
+          body: 'Ntlhatsa me ka [topic] ka dipotso tse nne tse di ntlhafatsang, mme o tlhalosele tse ke ka di ntlhatsang.',
+          title: 'Ntlhatsa me'
+        },
+        'reading-list': {
+          body: 'Nka me lenane la go bala le le kgatlhang ka [topic]: ditlhare tse nngwe tse di dingwa pele, mo e nngwe e nngwe se e arabolang le se e sa araboleng.',
+          title: 'Rulaganya lenane la go bala'
+        },
+        'profile-hotpath': {
+          body: 'Iprofile [path or function] mme o bitsa ditheko tse dintlha tse thupa ka dinomoro. O se sule go fetola selo ka morago ga go phatlhaola.',
+          title: 'Iprofile tsela e ntlha'
+        },
+        'reduce-tokens': {
+          body: 'Fokotsa theko ya token ya [prompt or request] ka bogolo mme o sa latlhegetse dikarolo tse di fetolang karabo. Bontsha pele le morago.',
+          title: 'Fokotsa theko ya token'
+        },
+        'cache-plan': {
+          body: 'Rula cache ya [call]: key, go tlhokomela, kotsi ya dintlha tse dintlha, le test e e bopang gore go bala kwa morago ga nako ga bo e sa kgoneghale.',
+          title: 'Tlatlha a cache'
+        },
+        'query-tuning': {
+          body: 'Tebisa [query] mantsiboa a bo bontsheng jwa bona pele le jwa morago. Fa jwa bona bo sa fetogole, bua jalo mme ema.',
+          title: 'Tulisa polelo'
+        },
+        'bundle-size': {
+          body: 'Tlhalosa gore go dirang eng gore [bundle] e golagaye ka [size] mme e e tlhotha ka go sa fetogole maitho. Pitsa botlha ba go fetsa morago.',
+          title: 'Fokotša bundle'
+        },
+        'set-tone': {
+          body: 'Go tloga jwale, bula ka [tone, e.g. blunt and short]. Boloka code le commits ka Seesemane.',
+          title: 'Bepa tone'
+        },
+        'set-format': {
+          body: 'Bula ka sephetho pele, mme e ka morago madi a le mane a a thuntseng a maitshegi. A go na le tlhagareto ya pele, a go na le kafetlo ya morago.',
+          title: 'Bepa mokwatlo wa karabo'
+        },
+        'define-boundaries': {
+          body: 'Tseba melao ena mo porojekeng ena: ka metlha [do this], ka bosi [do that]. Ma a dirageng ka go botsa gape.',
+          title: 'Tlhalosa tse o tshwanetseng go di dira le tse o sa tshwanetseng go di dira'
+        },
+        'remember-context': {
+          body: 'Bega ena ja moemo o o tshotlhelang: [fact]. E dirise mo ditulong tse di tlang tsa bogolo ka go botsa.',
+          title: 'Tseba moemo o'
+        },
+        'explain-my-style': {
+          body: 'Bala ditlhaare tsa maikaelelo a me ya morago, mme tlhalosa mokwalodimo wa me wa go dira mo dinthong tse di thleng, mme mpolela gore o tshwanetse go fetola go e latela.',
+          title: 'Bala mokwalodimo wa me'
+        },
+        'release-checklist': {
+          body: 'Ngwale lenaneo la kgolodiso mo [version]: gore go netiswa, gore go roma, gore go itsisiwa, le maemo a go boelela.',
+          title: 'Lenaneo la kgolodiso'
+        },
+        'migration-plan': {
+          body: 'Ngwale lenaneo la ho fudugela mo [change]: tshelo ya dintho, gore go dirwa gaboneng ka mokotofo, le gore o ka netisa jalo karolo e ntle.',
+          title: 'Lenaneo la ho fudugela'
+        },
+        'test-plan': {
+          body: 'Ngwale lenaneo la go tsaya mo [feature]: ditlhalo tse di kgatlhang, tsaya e nte mo e ntle, le e o ka ngongore go e ngwala pele.',
+          title: 'Lenaneo la go tsaya'
+        },
+        'risk-register': {
+          body: 'Letha ditshwanetso tsa [plan] le go kgonega, go ama, le tshimo e e tshotlhegang ya go tlhoka mo e ntle mo e ntle.',
+          title: 'Lethare la ditshwanetso'
+        },
+        'rollback-plan': {
+          body: 'Ngwale lenaneo la go boelela mo [change]: dintho tse di toto tsa go boela morago, data e o tshwanetseng go bolokwa, le gore o ka netisa gore go boetse.',
+          title: 'Lenaneo la go boelela'
+        },
+        'debug-repro': {
+          body: 'Dira e ntlhe e ntle e e reramo ya [bug] mme o e bontse e fo fa. Tlhokomelo pele o reramo e le fa.',
+          title: 'Dira e reramo'
+        },
+        'read-stacktrace': {
+          body: 'Baya setso ya stack ena, bitsoa fore ya ntlha e e re leng ya rona, mme o bua ka go fa gore code e ne e ka jalo ka nako eo.',
+          title: 'Baya setso ya stack'
+        },
+        'flaky-test': {
+          body: 'Botsa gore ke ka ntlha yang [test] e le a kgatlhang: ke nako, ke seemo se se abelang, ke sebetsa? Tlhagisa bopokodi, mme o jabolhe mthata.',
+          title: 'Bopolola botshelo bo bo kgatlhang'
+        },
+        'env-diff': {
+          body: 'Tshamanya sebetsa mo [thing] e sebetsa ka sona le se mo e fo fa ka sona: dipaaro, ditshega, diphuthu tsa env, ditumelo.',
+          title: 'Tshamanya mabaka'
+        },
+        'recover-state': {
+          body: 'Seemo ena se fo fo: [symptom]. Tswetsa gore go na le go sa kgatlhang, o diragadi, mme o jabolhe ka ntlha e ntlha e e verifiwabile.',
+          title: 'Tsoga seemo se se fo fo'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Diajente',

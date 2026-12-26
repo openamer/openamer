@@ -2252,6 +2252,296 @@ Pozostaw puste, aby zachować domyślne ${mode}.`,
         description: 'Omów, jak działa wybrany kod, i podaj odnośniki do kluczowych plików.',
         text: 'Wyjaśnij, jak to działa, i wskaż mi kluczowe pliki.'
       }
+    },
+    promptLab: {
+      title: 'Laboratorium promptów',
+      description: 'Wyszukaj, przeglądaj według tematów lub zapisuj własne prompty.',
+      searchPlaceholder: 'Znajdź prompty',
+      saved: 'Zapisane prompty',
+      savedEmpty: 'Brak zapisanych promptów',
+      topicsTitle: 'Tematy',
+      showLess: 'Pokaż mniej',
+      showMore: 'Pokaż więcej',
+      filterAll: 'Wszystkie',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Moje',
+      empty: 'Brak pasujących promptów',
+      emptyHint: 'Wybierz inny temat lub wyczyść wyszukiwanie.',
+      newPrompt: 'Nowy prompt',
+      newPromptTitle: 'Tytuł',
+      newPromptBody: 'Treść promptu z [placeholderami]',
+      savePrompt: 'Zapisz prompt',
+      cancelPrompt: 'Anuluj',
+      bookmark: 'Dodaj prompt do zakładek',
+      unsavePrompt: 'Usuń zakładkę',
+      removePrompt: 'Usuń prompt',
+      suggestedByCore: 'Sugerowane przez OpenAmer',
+      createdByYou: 'Utworzone przez Ciebie',
+      insertHint: 'kliknięcie promptu wstawia go do pola wpisywania',
+      topics: {
+        analyze: 'Analizuj',
+        ask: 'Zapytaj',
+        assist: 'Pomoc',
+        followUp: 'Kontynuacja',
+        code: 'Kod',
+        create: 'Twórz',
+        edit: 'Edytuj',
+        learn: 'Ucz się',
+        optimize: 'Optymalizuj',
+        personalize: 'Personalizuj',
+        prepare: 'Przygotuj',
+        troubleshoot: 'Diagnozuj'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Porównaj analizę wspieraną przez AI z analizą ręczną dla [purpose]: mocne strony, słabe punkty i to, która metoda wygrywa w jakim przypadku.',
+          title: 'Porównaj AI z analizą ręczną'
+        },
+        'compare-options': {
+          body: 'Wypisz zalety i wady [Option A] i [Option B] dla [project] według tych samych kryteriów, a potem poleć jedną opcję z uzasadnieniem.',
+          title: 'Rozważ opcje A i B'
+        },
+        'compare-history': {
+          body: 'Porównaj, jak [projects or approaches] wypadały w [time range], i wyciągnij wnioski, które nadal obowiązują.',
+          title: 'Porównaj wcześniejsze wyniki'
+        },
+        'summarize-differences': {
+          body: 'Podsumuj kluczowe różnice między [tool 1] i [tool 2] dla [use case] w tabeli: możliwości, koszt, nakład, ryzyko.',
+          title: 'Podsumuj różnice między narzędziami'
+        },
+        'root-cause': {
+          body: 'Przeanalizuj [symptom] i oddziel przyczynę źródłową od skutku. Dla każdej hipotezy wskaż test, który by ją obalił.',
+          title: 'Oddziel przyczynę od objawu'
+        },
+        'measure-claim': {
+          body: 'Moje twierdzenie to [claim]. Zdefiniuj dokładny pomiar, który by je potwierdził lub obalił, następnie go wykonaj i podaj liczbę.',
+          title: 'Zamień twierdzenie w pomiar'
+        },
+        'clarify-scope': {
+          body: 'Zanim wdrożysz [task], zadaj mi pięć pytań, których odpowiedzi najbardziej zmieniłyby projekt.',
+          title: 'Doprecyzuj przed budową'
+        },
+        'challenge-assumptions': {
+          body: 'Wypisz każde założenie, które ten plan przyjmuje w odniesieniu do [area]. Oznacz, które są zweryfikowane, a które są zgadywane.',
+          title: 'Ujawnij ukryte założenia'
+        },
+        'whats-missing': {
+          body: 'Czego brakuje, aby uznać [goal] za zrobione? Wymień osobno braki w dowodach, testach, dokumentacji i obsłudze błędów.',
+          title: 'Czego nadal brakuje'
+        },
+        'decision-record': {
+          body: 'Napisz krótki rejestr decyzji dla [decision]: kontekst, rozważone opcje, wybór, konsekwencje i co by go odwróciło.',
+          title: 'Napisz rejestr decyzji'
+        },
+        'second-opinion': {
+          body: 'Wystąp jako sceptyczny recenzent [plan or code]. Gdzie obstawiasz, że złamie się najpierw, i jakie jest najtańsze zabezpieczenie przed tym?',
+          title: 'Poproś o drugą opinię'
+        },
+        'plan-my-day': {
+          body: 'Posortuj otwartą pracę w tym projekcie według wpływu i wybierz trzy rzeczy, które powinienem zrobić dziś, wraz z powodem dla każdej.',
+          title: 'Zaplanuj mój dzień'
+        },
+        'summarize-thread': {
+          body: 'Podsumuj tę rozmowę: podjęte decyzje, otwarte pytania i co dalej. Maksymalnie 150 słów.',
+          title: 'Podsumuj ten wątek'
+        },
+        'draft-reply': {
+          body: 'Napisz wersję roboczą odpowiedzi do [message] moim głosem: krótko, rzeczowo, bez wypełniaczy. Wymień jedną rzecz, której nadal potrzebuję od nich.',
+          title: 'Napisz wersję roboczą odpowiedzi'
+        },
+        checklist: {
+          body: 'Zamień [goal] w uporządkowaną listę kontrolną z krokiem weryfikacji dla każdego punktu, aby nic nie można było oznaczyć jako zrobione bez dowodu.',
+          title: 'Zamień to w listę kontrolną'
+        },
+        'meeting-notes': {
+          body: 'Zamień te notatki w zadania z osobą odpowiedzialną i następnym krokiem, a potem wymień, co nadal jest nierozstrzygnięte.',
+          title: 'Notatki w zadania'
+        },
+        'resume-work': {
+          body: 'Przeczytaj bieżący stan tego projektu i powiedz dokładnie, gdzie zatrzymaliśmy się, co jest zweryfikowane i jaki jest jeden następny krok.',
+          title: 'Wróć tam, gdzie zatrzymaliśmy się'
+        },
+        'find-open-todos': {
+          body: 'Przeszukaj ten projekt w poszukiwaniu TODO, FIXME i niedokończonych ścieżek kodu, a potem uszereguj je według ryzyka, jeśli zostaną bez zmian.',
+          title: 'Znajdź otwarte końce'
+        },
+        'recap-session': {
+          body: 'Podsumuj ostatnią sesję na temat [topic]: co zmieniło się na dysku, co zostało tylko postawione i co nadal wymaga dowodu.',
+          title: 'Podsumuj ostatnią sesję'
+        },
+        'catch-up-changes': {
+          body: 'Pokaż, co zmieniło się w tym repozytorium od [date or commit], i oddziel zmiany w zachowaniu od refaktoryzacji i formatowania.',
+          title: 'Nadrób zaległości w zmianach'
+        },
+        'restore-context': {
+          body: 'Odbuduj mój kontekst dla [task] na podstawie repozytorium i notatek: co robi, jak jest testowane i gdzie zwykle się psuje.',
+          title: 'Przywróć mój kontekst'
+        },
+        'code-review': {
+          body: 'Przejrzyj bieżącą zmianę pod kątem regresji, pominiętych przypadków brzegowych i brakujących testów. Zgłoś wyniki według wagi, z plikiem i numerem linii.',
+          title: 'Przegląd kodu'
+        },
+        'implementation-plan': {
+          body: 'Napisz krótki plan implementacji, zanim dotkniesz kodu: pliki, kolejność zmian, ryzyka i sposób weryfikacji każdego kroku.',
+          title: 'Plan implementacji'
+        },
+        'explain-this': {
+          body: 'Wyjaśnij, jak to działa, i wskaż kluczowe pliki: punkt wejścia, przepływ danych i nieoczywisty fragment.',
+          title: 'Wyjaśnij ten kod'
+        },
+        'write-tests': {
+          body: 'Napisz testy, których brakuje tej zmianie, w tym jeden, który nie przechodzi przed poprawką. Uruchom je i pokaż wynik.',
+          title: 'Napisz brakujące testy'
+        },
+        'find-bug': {
+          body: 'Znajdź przyczynę [symptom]. Stawiaj jedną hipotezę naraz, potwierdź ją lub obal pomiarem, a dopiero potem zmieniaj kod.',
+          title: 'Znajdź błąd'
+        },
+        'tighten-diff': {
+          body: 'Zredukuj tę zmianę do najmniejszego diffu, który rozwiązuje problem. Wypisz, co byś pominął i dlaczego.',
+          title: 'Utrzymaj mały diff'
+        },
+        'scaffold-feature': {
+          body: 'Zbuduj szkielet [feature] od początku do końca: model danych, punkt wejścia, testy i dokumentacja. Podaj nazwę każdego utworzonego pliku.',
+          title: 'Zbuduj szkielet funkcji'
+        },
+        'write-readme': {
+          body: 'Napisz README dla tego projektu: co robi, jak go uruchomić, jak sprawdzić, że działa, i znane ograniczenia.',
+          title: 'Napisz README'
+        },
+        'api-endpoint': {
+          body: 'Dodaj endpoint dla [resource]: trasę, walidację, przypadki błędów i test dla każdego przypadku. Trzymaj się istniejących wzorców.',
+          title: 'Dodaj endpoint'
+        },
+        'ui-component': {
+          body: 'Zbuduj [component] z istniejących elementów bazowych: stany ładowania, pusty, błędu i pełny oraz dostęp z klawiatury.',
+          title: 'Zbuduj komponent UI'
+        },
+        'sample-data': {
+          body: 'Wygeneruj realistyczne przykładowe dane dla [entity]: 20 wierszy, które ujawnią przypadki brzegowe, jakie UI musi obsłużyć.',
+          title: 'Wygeneruj przykładowe dane'
+        },
+        'rename-across': {
+          body: 'Zmień nazwę [stara nazwa] na [nowa nazwa] wszędzie, gdzie jest używana, łącznie z testami, dokumentacją i konfiguracją. Pokaż listę przed edycją.',
+          title: 'Zmień nazwę w całym kodzie'
+        },
+        'extract-function': {
+          body: 'Wyodrębnij [blok] do nazwanej funkcji z testem. Zachowaj identyczne działanie i uzasadnij, dlaczego nazwa jest trafna.',
+          title: 'Wyodrębnij funkcję'
+        },
+        'migrate-api': {
+          body: 'Przenieś [miejsce wywołania] do [nowe API]. Wymień wszystkie różnice w działaniu i pokryj każdą testem.',
+          title: 'Przenieś do nowego API'
+        },
+        'update-deps': {
+          body: 'Zaktualizuj [zależność] do najnowszej zgodnej wersji, uruchom kontrole i zgłoś, co się zepsuło, wraz z diffem, który to naprawił.',
+          title: 'Zaktualizuj zależności'
+        },
+        'format-pass': {
+          body: 'Uruchom formater na [ścieżka] jako osobny commit, aby następna realna zmiana była czytelna. Udowodnij, że diff dotyczy tylko formatowania.',
+          title: 'Przebieg tylko z formaterem'
+        },
+        'tour-codebase': {
+          body: 'Zrób mi oprowadzanie po tym kodzie: pięć plików, które wyjaśniają najwięcej, we właściwej kolejności, po jednym zdaniu każdy.',
+          title: 'Oprowadź po kodzie'
+        },
+        'teach-concept': {
+          body: 'Naucz mnie [pojęcie], wychodząc od tego, co już wiem o [powiązana rzecz], z jednym przykładem i jedną pułapką.',
+          title: 'Naucz mnie pojęcia'
+        },
+        'trace-dataflow': {
+          body: 'Prześledź [wartość] od miejsca wejścia do systemu po miejsce, gdzie jest przechowywana i renderowana. Nazwij każdy krok plikiem i funkcją.',
+          title: 'Prześledź przepływ danych'
+        },
+        'quiz-me': {
+          body: 'Przepytaj mnie z [temat] pięcioma pytaniami o rosnącej trudności, a potem wyjaśnij te, które pomylę.',
+          title: 'Przepytaj mnie'
+        },
+        'reading-list': {
+          body: 'Daj mi krótką listę lektur na temat [temat]: najpierw źródła pierwotne, przy każdym co wyjaśnia, a czego nie.',
+          title: 'Ułóż listę lektur'
+        },
+        'profile-hotpath': {
+          body: 'Sprofiluj [ścieżka lub funkcja] i wskaż trzy największe koszty z liczbami. Nie zmieniaj nic, dopóki pomiar nie zostanie powtórzony.',
+          title: 'Sprofiluj gorącą ścieżkę'
+        },
+        'reduce-tokens': {
+          body: 'Zmniejsz o połowę koszt tokenów [prompt lub żądanie], nie tracąc części, które zmieniają odpowiedź. Pokaż stan przed i po.',
+          title: 'Zmniejsz koszt tokenów'
+        },
+        'cache-plan': {
+          body: 'Zaprojektuj pamięć podręczną dla [wywołanie]: klucz, unieważnianie, ryzyko nieświeżości i test, który dowodzi, że nieświeży odczyt nie może wystąpić.',
+          title: 'Dodaj pamięć podręczną'
+        },
+        'query-tuning': {
+          body: 'Przyspiesz [query] i pokaż plan przed i po. Jeśli plan się nie zmieni, powiedz to i zakończ.',
+          title: 'Zoptymalizuj zapytanie'
+        },
+        'bundle-size': {
+          body: 'Wyjaśnij, co spowodowało wzrost [bundle] o [size], i usuń to bez zmiany zachowania. Udowodnij różnicę rozmiaru.',
+          title: 'Zmniejsz bundle'
+        },
+        'set-tone': {
+          body: 'Od teraz odpowiadaj w [tone, e.g. blunt and short]. Kod i commity zostaw po angielsku.',
+          title: 'Ustaw ton'
+        },
+        'set-format': {
+          body: 'Najpierw podaj wynik, potem maksymalnie trzy linie uzasadnienia. Bez wstępu i bez podsumowania na końcu.',
+          title: 'Ustaw format odpowiedzi'
+        },
+        'define-boundaries': {
+          body: 'Zapamiętaj te zasady dla tego projektu: zawsze [do this], nigdy [do that]. Stosuj je bez ponownego pytania.',
+          title: 'Zdefiniuj, co robić i czego nie robić'
+        },
+        'remember-context': {
+          body: 'Zapisz to jako trwały kontekst: [fact]. Używaj go w przyszłych sesjach bez pytania.',
+          title: 'Zapamiętaj ten kontekst'
+        },
+        'explain-my-style': {
+          body: 'Przeczytaj moje ostatnie wiadomości i opisz mój styl pracy w pięciu punktach, a potem powiedz, co powinieneś zmienić, żeby mu odpowiadać.',
+          title: 'Przeczytaj mój styl'
+        },
+        'release-checklist': {
+          body: 'Napisz listę kontrolną wydania dla [version]: co jest zweryfikowane, co wychodzi, co jest ogłaszane i co wywołuje rollback.',
+          title: 'Lista kontrolna wydania'
+        },
+        'migration-plan': {
+          body: 'Napisz plan migracji dla [change]: kolejność kroków, co można bezpiecznie uruchomić dwa razy i jak zweryfikować każdy etap.',
+          title: 'Plan migracji'
+        },
+        'test-plan': {
+          body: 'Napisz plan testów dla [feature]: przypadki, które mają znaczenie, po jednym teście na każdy i który napisałbyś jako pierwszy.',
+          title: 'Plan testów'
+        },
+        'risk-register': {
+          body: 'Wypisz ryzyka [plan] wraz z prawdopodobieństwem, wpływem i najtańszym wczesnym sygnałem dla każdego.',
+          title: 'Rejestr ryzyk'
+        },
+        'rollback-plan': {
+          body: 'Napisz plan rollbacku dla [change]: dokładne kroki cofnięcia, jakie dane trzeba zachować i jak udowodnić, że rollback się udał.',
+          title: 'Plan rollbacku'
+        },
+        'debug-repro': {
+          body: 'Zbuduj najmniejszą reprodukcję [bug] i pokaż, że zawodzi. Nie poprawiaj, dopóki reprodukcja nie jest wiarygodna.',
+          title: 'Zbuduj reprodukcję'
+        },
+        'read-stacktrace': {
+          body: 'Przeczytaj ten ślad stosu, wskaż pierwszą ramkę należącą do nas i powiedz, w jakim stanie był kod w tym miejscu.',
+          title: 'Przeczytaj ślad stosu'
+        },
+        'flaky-test': {
+          body: 'Ustal, dlaczego [test] jest niestabilny: to kwestia czasu, współdzielonego stanu czy środowiska? Przedstaw dowody, potem napraw przyczynę.',
+          title: 'Opanuj niestabilny test'
+        },
+        'env-diff': {
+          body: 'Porównaj środowisko, w którym [thing] działa, z tym, w którym zawodzi: wersje, ścieżki, zmienne środowiskowe, uprawnienia.',
+          title: 'Porównaj środowiska'
+        },
+        'recover-state': {
+          body: 'Ten stan jest uszkodzony: [symptom]. Ustal, co jeszcze jest nienaruszone, zrób kopię zapasową, a potem naprawiaj po jednym weryfikowalnym kroku naraz.',
+          title: 'Odzyskaj uszkodzony stan'
+        }
+      }
     }
   },
   statusStack: {

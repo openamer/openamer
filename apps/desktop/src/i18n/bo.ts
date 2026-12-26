@@ -2257,7 +2257,298 @@ ${mode} ཡི་སོར་བཞག་རྒྱུན་འཁྱོངས་
     attachments: count => `${count} ཟུར་སྣོན་${count === 1 ? '' : 's'}`,
     previewLabel: label => `སྔོན་ལྟ་ ${label}`,
     couldNotPreview: label => `${label} སྔོན་ལྟ་བྱེད་མ་ཐུབ`,
-    removeAttachment: label => `${label} འདོར`
+    removeAttachment: label => `${label} འདོར`,
+    promptLab: {
+      title: 'དོན་མིང་ལས་རྡོ།',
+      description:
+        'དོན་མིང་བསྟེན་དང་། ཡིག་ཆའི་སྐད་ཡིག་བསྟེན་པ་ཡང་མང་བསྟེན་དང་། ཁྱེད་ཀྱིས་རང་གིས་བཟོས་པའི་དོན་མིང་ཉིད་ཀྱིས་བསྐྱེད་ཐབས་ཀྱང་ཆེན་པོ་ཡོད།',
+      searchPlaceholder: 'དོན་མིང་བསྟེན།',
+      saved: 'བསྐྱེད་ཟིན་པའི་དོན་མིང་།',
+      savedEmpty: 'བསྐྱེད་ཟིན་པའི་དོན་མིང་གང་ཡང་མེད།',
+      topicsTitle: 'ཡིག་ཆ།',
+      showLess: 'ཉུང་བསྟན།',
+      showMore: 'མང་བསྟན།',
+      filterAll: 'ཚང་མ།',
+      filterCore: 'OpenAmer',
+      filterOwn: 'ངའི་དོན་མིང་།',
+      empty: 'དོན་མིང་མང་གི་མཐུན་མེད།',
+      emptyHint: 'ཡིག་ཆ་གཞན་ཞིག་བསྟེན་ཡང་ན་བསྟེན་བྱ་བའི་གནས་སུ་གཙང་བ།',
+      newPrompt: 'དོན་མིང་གསར་པ།',
+      newPromptTitle: 'མིང་།',
+      newPromptBody: 'དོན་མིང་ཡིག་ཆ་ [འཇུག་སྟེང་བའི་སྒྲུབ་ཁང་]།',
+      savePrompt: 'དོན་མིང་བསྐྱེད།',
+      cancelPrompt: 'བསྐྱུར་བ།',
+      bookmark: 'དོན་མིང་དངོས་མཚོན་བཟོས།',
+      unsavePrompt: 'དངོས་མཚོན་བཟོས་བསྐྱུར།',
+      removePrompt: 'དོན་མིང་གསར་བཅོས།',
+      suggestedByCore: 'OpenAmer ཀྱིས་གསུང་བསྟན།',
+      createdByYou: 'ཁྱེད་ཀྱིས་བཟོས།',
+      insertHint: 'དོན་མིང་གི་ཐོག་ནས་བསྟན་ནས་ཡིག་ཆ་བཟོ་བའི་ནང་དུ་འཇུག་སྟེང་བ།',
+      topics: {
+        analyze: 'ཞིབ་འཇུག།',
+        ask: 'དྲི་བྭ་',
+        assist: 'རོགས་རམ་',
+        followUp: 'རྒྱུན་སྐྱོང་',
+        code: 'ཀོཌ་',
+        create: 'གསར་བཟོ་',
+        edit: 'དག་བཅོས་',
+        learn: 'སློབ་སྦྱོང་',
+        optimize: 'ཡར་རྒྱས་',
+        personalize: 'རང་བཞིན་བཟོ་',
+        prepare: 'གྲ་སྒྲིག་',
+        troubleshoot: 'དཀའ་ངལ་སེལ་བྭ་'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Compare AI-assisted analysis with manual analysis for [purpose]: strengths, blind spots, and which method wins for which case.',
+          title: 'AI དང་ལག་རྩལ་དཔྱད་ཞིབ་བསྡུར་བྭ་'
+        },
+        'compare-options': {
+          body: '[ལས་འཆར་] གྱི་ཆེད་དུ་ [གདམ་ཅ་ A] དང་ [གདམ་ཅ་ B] གྱི་ཕན་ oppure གནོར་གྱི་རེའུ་མིག་གཅིག་པ་ལྟར་ཐོ་རེའུ་བཟོ་བྭ་ དེ་后རྒྱུ་མཚན་དང་བཅས་ཏེ་གཅིག་གདམ་ཅ་བསྟན་བྭ་',
+          title: 'གདམ་ཅ་ A དང་ B བསྡུར་བྭ་'
+        },
+        'compare-history': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'སྔོན་གྱི་ལག་ལེན་བསྡུར་བྭ་'
+        },
+        'summarize-differences': {
+          body: '[ལག་ཆ་ ༡] དང་ [ལག་ཆ་ ༢] གྱི་ [ལག་ལེན་གནས་སྟངས་] ཀྱི་ཁྱད་པར་གཙོ་བོ་རེའུ་མིག་ཅིག་ཏུ་བསྡུ་བྭ་ ནུས་པ་དང་གོང་ཚད་དང་ལཱ་འབད་རྩོལ་དང་ཉེན་ཁ་བཅས་བསྡུ་བྭ་',
+          title: 'ལག་ཆའི་ཁྱད་པར་བསྡུ་བྭ་'
+        },
+        'root-cause': {
+          body: '[རྟགས་མཚན་] དཔྱད་ཞིབ་བྱས་ཏེ་རྩ་བ་དང་ཕྱོགས་རིས་སུ་བཀྲོད་པྭ་ རྟེན་འབྲེལ་རེའི་ཆེད་དུ་དེ་ལྡོག་པའི་བརྟག་དཔྱད་ཐབས་བསྟན་བྭ་',
+          title: 'རྩ་བ་དང་རྟགས་མཚན་ခွဲབྭ་'
+        },
+        'measure-claim': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'བརྗོད་པ་ཞིག་ pengukuranལ་སྒྱུར་བྭ་'
+        },
+        'clarify-scope': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'གོ་སྒྲིག་མ་བྱས་གོང་གསལ་པོ་གྱིས།'
+        },
+        'challenge-assumptions': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'གསང་བའི་རྟེན་འབྲེལ་བསམ་བློ་གསལ་བཟོ་གནང་།'
+        },
+        'whats-missing': {
+          body: 'What is missing here to call [goal] done? Name gaps in evidence, tests, docs and error handling separately.',
+          title: 'ཅི་ཞིག་ད་དུང་མ་གྲུབ་པར་འདུག'
+        },
+        'decision-record': {
+          body: 'Write a short decision record for [decision]: context, options considered, choice, consequences, and what would reverse it.',
+          title: 'ཐག་གཅོད་ཐོ་བྲིས།'
+        },
+        'second-opinion': {
+          body: '[plan or code] ཐོག་གི་སུས་པའི་བརྟག་དཔྱད་པ་ཞིག་གི་ função ལས་འགུལ་གནང་། གནད་མཚམས་གང་དུ་མར་གྱུར་སྲིད་པ་དང་། དེར་ལྡོག་པའི་ཐེངས་ཀྱི་རྩིས་ཆུང་ཤོས་ཀྱི་སྲུང་འགོག་ཅི་འདུག',
+          title: 'ལྟ་བ་གཉིས་པ་འདྲེན་གནང་།'
+        },
+        'plan-my-day': {
+          body: 'ལས་གཞི་འདིའི་ནང་གི་མ་གྲུབ་པའི་ལས་ཀ་རྣམས་ཤུགས་རྐྱེན་ལྟར་སྒྲིགས་གནང་། དེ་ནས་དེ་རིང་ང་གིས་བྱེད་དགོས་པའི་ལས་ཀ་གསུམ་དང་། དེའི་རྒྱུ་མཚན་སོ་སོ་འགོད་གནང་།',
+          title: 'ཉིན་མོའི་འཆར་གཞི་བཟོས།'
+        },
+        'summarize-thread': {
+          body: 'གླེང་མོལ་འདིའི་སྙིང་བསྡུས་གནང་། ཐག་གཅོད་བྱས་པ་དང་། མ་གྲུབ་པའི་དྲི་བ་། མུ་མཐུད་ཅི་བྱེད་པ་བཅས་ཚིག་ ༡༥༠ ལས་མེད་པར་བྲིས།',
+          title: 'གླེང་མོལ་འདིའི་སྙིང་བསྡུས་གནང་།'
+        },
+        'draft-reply': {
+          body: '[message] ལ་ལན་འདྲེན་ཞིག་ངའི་སྒྲ་གདངས་ཀྱིས་བྲིས། ཐུང་ངུ་དང་། གནས་ལུགས་ལྡན་པ། མཛད་རོགས་མེད་པར་བྲིས། ངས་ཁོང་ཚོ་ནས་ད་དུང་དགོས་པའི་གནད་གཅིག་གསལ་པོར་བྲིས།',
+          title: 'ལན་འདྲེན་བྲིས།'
+        },
+        checklist: {
+          body: '[goal] འདི་རིམ་པ་ལྡན་པའི་བརྟག་དཔྱད་ཐོ་ཞིག་ཏུ་བསྒྱུར་གནང་། དཔྱད་གཞིའི་མེད་པར་ལས་ཀ་གང་ཡང་གྲུབ་པར་མ་བརྩིས་པར་བརྟག་དཔྱད་ཀྱི་གོམ་པ་སོ་སོ་འགོད་གནང་།',
+          title: 'འདི་བརྟག་དཔྱད་ཐོར་བསྒྱུར་གནང་།'
+        },
+        'meeting-notes': {
+          body: ' catatan འདི་རྣམས་ལས་འགུལ་གྱི་ལས་ཀ་དང་། ལས་འགན་འཛིན་པ། གོམ་པ་རྗེས་མ་བཅས་སུ་བསྒྱུར་གནང་། དེ་ནས་ད་དུང་ཐག་གཅོད་མ་བྱས་པ་རྣམས་ཐོ་འགོད་གནང་།',
+          title: ' catatan ལས་འགུལ་དུ་བསྒྱུར་གནང་།'
+        },
+        'resume-work': {
+          body: 'ལས་གཞི་འདིའི་ད་ལྟའི་གནས་སྟངས་ཀྱི་བརྟག་དཔྱད་གནང་། ང་ཚོས་གནས་སྟངས་གང་དུ་མཚམས་བཅད་པ། ཅི་ཞིག་གཏར་འབྲེལ་བྱས་པ། དེ་ནས་གོམ་པ་གཅིག་ཅི་འདུག་པ་གསལ་པོར་བརྗོད་གནང་།',
+          title: 'མཚམས་བཅད་སར་ནས་མུ་མཐུད་གནང་།'
+        },
+        'find-open-todos': {
+          body: 'ལས་གཞི་འདིའི་ནང་ TODO དང་ FIXME དེ་བྲིགས་མ་ཚང་བའི་ code paths རྣམས་འཚོལ་གནང་། དེ་ནས་དེ་རྣམས་མ་བཅོས་ཚེའི་ཉེན་ཁ་ལྟར་རིམ་པ་བཀོད་གནང་།',
+          title: 'མ་གྲུབ་པའི་མཚམས་འཚོལ་གནང་།'
+        },
+        'recap-session': {
+          body: '[topic] ཐོག་གི་མཇུག་མའི་ཚོགས་འདུ་སྙིང་བསྡུས་གནང་། གཏེར་ཁང་ནང་ཅི་འགྱུར་བྱུང་བ། ཅི་ཞིག་བརྗོད་པ་ཙམ་བྱུང་བ། ཅི་ཞིག་ད་དུང་དཔྱད་གཞི་དགོས་པ་བཅས་འགོད་གནང་།',
+          title: 'མཇུག་མའི་ཚོགས་འདུ་སྙིང་བསྡུས་གནང་།'
+        },
+        'catch-up-changes': {
+          body: '[date or commit] ནས་བཟུང་ repo འདིའི་ནང་ཅི་འགྱུར་བྱུང་བ་སྟོན་གནང་། ལས་འགུལ་གྱི་འགྱུར་བ་དང་བཟོ་ལྟ་བཅོས་པ་དེ་རྣམས་སོ་སོ་བཀོད་གནང་།',
+          title: 'འགྱུར་ལྡོག་རྣམས་བསྡུ་རུབ།'
+        },
+        'restore-context': {
+          body: 'Rebuild my context for [task] from the repo and the notes: what it does, how it is tested, and where it usually breaks.',
+          title: 'བརྗོད་པ་སླར་གསོ།'
+        },
+        'code-review': {
+          body: 'ད་ལྟའི་འགྱུར་ལྡོག་ནས་ཕྱིར་ལྡོག་གནད་དོན་དང་། མཚམས་སྦྱོར་གྱི་ཆ་མེད་པ་དང་། བརྟག་དཔྱད་མེད་པའི་ཆ་རྣམས་བརྟག་དཔྱད། གནད་དོན་གྱི་ཚད་st དང་། ཡིག་ཆ་དང་རིམ་པའི་མཉེས་རྒྱག་སྤྲོད་པ།',
+          title: 'ཀོཌ་བརྟག་དཔྱད།'
+        },
+        'implementation-plan': {
+          body: 'ཀོཌ་ལ་ལག་ལེན་མ་བསྟར་གོང་ལག་ལེན་གྱི་འཆར་གཞི་ཐུང་ངུ་ཞིག་བྲིས། ཡིག་ཆ། འགྱུར་ལྡོག་གི་རིམ་པ། ཉེན་ཁོང་། རིམ་པ་རེའི་བརྟག་དཔྱད་བྱེད་སྟངས།',
+          title: 'ལག་ལེན་གྱི་འཆར་གཞི།'
+        },
+        'explain-this': {
+          body: 'འདི་ཇི་ལྟར་ལས་ཀ་བྱེད་ཀྱི་ཡོད་པ་འགྲེལ་བཤད་བྱེད་ཅིང་གནད་འགག་ཡིག་ཆ་རྣམས་སྟོན་པ། འཛུག་གནས་དང་། གནད་འགོག་གི་འགྲོས་འགྱུར། གསལ་པོ་མེད་པའི་ཆ་རྣམས།',
+          title: 'ཀོཌ་འདི་འགྲེལ་བཤད་བྱེད།'
+        },
+        'write-tests': {
+          body: 'འགྱུར་ལྡོག་འདིར་མེད་པའི་བརྟག་དཔྱད་རྣམས་བྲིས། དེའི་ནང་ལག་ལེན་མ་བྱས་གོང་མ་འགྲུབ་པའི་བརྟག་དཔྱད་ཅིག་འདུགས། དེ་རུ་ལག་ལེན་བསྟར་ནས་གྲུབ་འབྲས་སྟོན།',
+          title: 'མེད་པའི་བརྟག་དཔྱད་རྣམས་བྲིས།'
+        },
+        'find-bug': {
+          body: '[symptom] འབྱུང་རྒྱུའི་རྒྱུ་རྐྱེན་རྙོབ། ཐེངས་རེར་རྟེན་འབྲེལ་གཅིག་གམ་གསར་པ་གསོས། ཚད་st བརྒྱུད་ནས་དེ་དག་བདེན་པ་མིན་པ་བuktikanབྱེད། དེའི་རྗེས་སུ་ཀོཌ་འགྱུར་ལྡོག་བྱེད།',
+          title: 'ནོར་འགྱུར་རྙོབ།'
+        },
+        'tighten-diff': {
+          body: 'གནད་དོན་སེལ་ཐུབ་པའི་ཆུང་ཀུ་ཤོས་ཀྱི་འགྱུར་ལྡོག་ཏུ་བཟོས། གང་རྣམས་ཕྱིར་འདོར་བྱེད་པ་དང་དེའི་རྒྱུ་རྐྱེན་ཐོ་འགོད་བྱེད།',
+          title: 'འགྱུར་ལྡོག་ཆུང་ཀུ་བཟོས།'
+        },
+        'scaffold-feature': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'ལས་བསྟུན་གཞི་རིམ་བཟོས།'
+        },
+        'write-readme': {
+          body: 'ལས་གཞི་འདིའི་ README བྲིས། དེས་ཅི་བྱེད་ཀྱི་ཡོད་པ་དང་། ཇི་ལྟར་ལག་ལེན་བྱེད་པ་དང་། ལས་ཀ་འགྲུབ་པ་ཇི་ལྟར་བརྟག་དཔྱད་བྱེད་པ་དང་། ཤེས་པའི་མཚམས་limit རྣམས།',
+          title: 'README བྲིས།'
+        },
+        'api-endpoint': {
+          body: 'Add an endpoint for [resource]: route, validation, error cases and a test per case. Follow the existing patterns.',
+          title: 'endpoint སྣོན་བྱེད།'
+        },
+        'ui-component': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'UI component བཟོས།'
+        },
+        'sample-data': {
+          body: 'Generate realistic sample data for [entity]: 20 rows that expose the edge cases the UI must survive.',
+          title: 'དཔེར་མོ་གནད་འགོག་བཟོས།'
+        },
+        'rename-across': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'ཆ་གསུམ་གྱི་ཀូཌ་ཚང་མ་བརྗོས།'
+        },
+        'extract-function': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'ལས་ག funzione ཕྱིར་འདོན་གྱིས།'
+        },
+        'migrate-api': {
+          body: '[call site] ནས་ [new API] ལ་གཏར་གྱིས། བྱེད་ལས་ཀྱི་ཁྱད་པར་ཚང་མ་ཐོ་འགོད་གྱིས།',
+          title: 'API གསར་པ་ལ་གཏར་གྱིས།'
+        },
+        'update-deps': {
+          body: '[dependency] ལ་ཆར་མཐུན་གྱི་ལེབ་གསར་ཤོག་གི་འགྱུར་བ་བརྒྱབ་ཅིག',
+          title: 'Dependencies དགོངས་གསོ།'
+        },
+        'format-pass': {
+          body: '[path] ཐོག་ཏུ་ formatter བཀོལ་ནས་ commit  különཔོ་ཞིག་གྱིས།',
+          title: 'Formatter ཁོ་ན་བཀོལ་སྤྱོད།'
+        },
+        'tour-codebase': {
+          body: 'ཀូཌ་འདིའི་སྐོར་ལ་ལམ་སྟོན་གྱིས། གལ་ཆེའི་ཡིག་ཆ་ ༥ རིམ་སྒྲี่ยས་ཤོག་ཅིག',
+          title: 'ཀូཌ་ལམ་སྟོན་གྱིས།'
+        },
+        'teach-concept': {
+          body: '[related thing] གྱི་ཤེས་བྱ་ནས་འགོ་བཙུགས་ཏེ་ [concept] སྐོར་ལ་བསླབས།',
+          title: 'བསམ་བློ་འདིར་བསླབས།'
+        },
+        'trace-dataflow': {
+          body: '[value] མ་ལེན་པ་ནས་ཉར་ཚེར་བར་བརྒྱུད་པ་རྣམས་བཟུང་གྱིས།',
+          title: 'Data flow བརྒྱུད་རིམ་བཟུང་།'
+        },
+        'quiz-me': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Recover a broken state'
+        },
+        'reading-list': {
+          body: '[topic] སྐོར་ལ་ཀློག་དགོས་ཡིག་ཆའི་ཐོ་ཞིག་སྤྲོད་གྱིས།',
+          title: 'ཀློག་ཡིག་ཐོ་བཟོས།'
+        },
+        'profile-hotpath': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Hot path བརྟག་པ།'
+        },
+        'reduce-tokens': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Token གྲོན་ཆ་བཅག་པ།'
+        },
+        'cache-plan': {
+          body: 'Design the cache for [call]: key, invalidation, staleness risk and the test that proves a stale read cannot happen.',
+          title: 'Recover a broken state'
+        },
+        'query-tuning': {
+          body: '[query] མabilisསུ་གཏོང་ཞིང་འགོ་མ་དང་མཇུག་གི་འཆར་གཞི་སྟོན་ནས། གལ་ཏེ་འཆར་གཞི་འགྱུར་བ་མེད་ན། དེ་ལྟར་བརྗོད་ནས་མཚམས་འཇོག་གྱིས།',
+          title: 'དྲི་བ་བཟོ་བཅོས་བྱེད།'
+        },
+        'bundle-size': {
+          body: '[bundle] དེ་ [size] ཙམ་ཆེ་ར 된རྒྱུ་ཅི་ཞིག་ཡིན་པ་འགྲེལ་བཤད་བྱེད་ཅིང་། བྱེད་ལས་འགྱུར་བ་མེད་པར་དེ་ REMOVE བྱེད། ཆེ་ཆུང་གི་ཁྱད་པར་དཔང་རྟགས་སྟོན།',
+          title: 'Bundle ཆུང་གཏོང་བྱེད།'
+        },
+        'set-tone': {
+          body: 'ད་ལས་ཕར་ [tone, e.g. blunt and short] ལྟར་ལན་གྱིས། ཀོཌ་ (code) དང་ commits དག་དབྱིན་ཡིག་ནང་ཉར་རོ།',
+          title: 'လေགོ་བཟོ་བཅོས།'
+        },
+        'set-format': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'ལན་གྱི་མ་ལེབ་བཟོ་བཅོས།'
+        },
+        'define-boundaries': {
+          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
+          title: 'བྱེད་དགོས་པ་དང་མ་བྱེད་དགོས་པ་གཏན་འགོག་གྱིས།'
+        },
+        'remember-context': {
+          body: 'འདི་ [fact] རྟག་པའི་རྒྱབ་ལྗོངས་སུ་ཉར་ནས། མ་འོངས་པའི་ལས་ session ནང་དྲི་བ་མེད་པར་བེད་སྤྱོད་བྱེད།',
+          title: 'རྒྱབ་ལྗོངས་འདི་དྲན་ནས།'
+        },
+        'explain-my-style': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'ངའི་སྟངས་ཀློག་ནས།'
+        },
+        'release-checklist': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Recover a broken state'
+        },
+        'migration-plan': {
+          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
+          title: 'གནས་སྤོ་འཆར་གཞི།'
+        },
+        'test-plan': {
+          body: '[feature] གི་བརྟག་དཔྱད་འཆར་གཞི་བྲིས། གལ་ཆེའི་གནས་སྟངས་རྣམས་དང་། གཅིག་རེའི་བརྟག་དཔྱད་ཅིག དང་ཁྱོད་ཀྱིས་གཅིག་གི་སྔོན་དུ་ཅི་ཞིག་བྲིས་ནས་འགོ་བཙུགས་པར་བྱེད།',
+          title: 'བརྟག་དཔྱད་འཆར་གཞི།'
+        },
+        'risk-register': {
+          body: '[plan] གི་ཉེན་ཁ་རྣམས་དང་། དེའི་འབྲས་བུ་དང་། སྔོན་རུག་གི་རྟགས་མེད་ཆེས་ཐུམ་པ་རྣམས་ཐོ་རེའུ་བྱེད།',
+          title: 'ཉེན་ཁ་ཐོ་རེའུ།'
+        },
+        'rollback-plan': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Rollback འཆར་གཞི།'
+        },
+        'debug-repro': {
+          body: '[bug] ཀྱི་ཉེན་མཐར་གསལ་ཤོས་སུ་བཟོས་ནས་ནུས་མི་འབྱུང་བ་སྟོན། བསྐྱོད་ཐབས་ཀྱིས་བསྐྱོད་མི་ཐབས་གསལ་པོ་མི་ཡིན་པར་བྱས་ནས་བཅོས།',
+          title: 'བསྐྱོད་མཐར་གསལ་ཤོས་བཟོས།'
+        },
+        'read-stacktrace': {
+          body: 'འདིའི་སྤྱིར་ཐོབ་ཁྲིར་ལྟོས་ནས་ཁྱེད་རང་གི་ཡིན་པའི་སྤྱིར་ཐོབ་དང་པོ་གང་ཡིན་མཚན་བཏང་ནས་དེའི་སྐབས་ཀྱི་ནང་ཀུན་གང་ལ་གནས་པ་བཤད།',
+          title: 'སྤྱིར་ཐོབ་ལྟོས།'
+        },
+        'flaky-test': {
+          body: '[test] གང་ཡིན་ནུས་མི་འབྱུང་བ་གང་ཡིན་རྟགས་འཕྲུལ་བྱས། དེ་ནི་དུས་ཚོད་ཡིན་ལ་མཉམ་གཉིས་ཀྱི་གནས་ཚད་ཡིན་ལ་ཁོར་ཡུལ་ཡིན་གང་ཡིན། རྒྱུ་མཚན་བཏང་ནས་རྒྱུ་མཚན་བཅོས།',
+          title: 'ནུས་མི་འབྱུང་བའི་ནང་དོན་བདེ་ཐབས་བསྐྱོད།'
+        },
+        'env-diff': {
+          body: '[thing] འགྲོ་བ་གང་འདྲ་བའི་ཁོར་ཡུལ་དང་ནུས་མི་འབྱུང་བའི་ཁོར་ཡུལ་བསྡུར་བྱས། ནོར་ཚད། ལམ་བཟོས། ཁོར་ཡུལ་ཀྱི་རྟགས་འབྱུང་ཚད། དབང་ཕོག།',
+          title: 'ཁོར་ཡུལ་བསྡུར་བྱས།'
+        },
+        'recover-state': {
+          body: 'འདིའི་གནས་ཚད་བཅས་འདས། [symptom] ངོ་འཕྲུལ་གང་ཡིན་གཏན་འཕྲུལ་བྱས་ནས་སྟེང་བའི་གནས་ཚད་བཅོས། སྟེང་བའི་གནས་ཚད་གསལ་བརྟག་ཐབས་གཅིག་བསྟར་གྱིས་བཅོས།',
+          title: 'བཅས་འདས་པའི་གནས་ཚད་བསྐྱོད།'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'འགན་འཛིན།',

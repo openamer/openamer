@@ -2252,6 +2252,296 @@ Lassen et eidel fir den ${mode} Standard ze behalen.`,
         description: "Gitt duerch wéi de gewielte Code funktionnéiert a linkt op d'Schlësseldateien.",
         text: "Erkläert wgl. wéi dëst funktionnéiert a weist op d'Schlësseldateien."
       }
+    },
+    promptLab: {
+      title: 'Prompt-Lab',
+      description: 'Sich, no Thema sich oder Är Prompt späicheren.',
+      searchPlaceholder: 'Prompts fanne',
+      saved: 'Gespäichert Prompts',
+      savedEmpty: 'Nach keng gespäichert Prompts',
+      topicsTitle: 'Themen',
+      showLess: 'Manner weisen',
+      showMore: 'Méi weisen',
+      filterAll: 'Alles',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Mäin',
+      empty: 'Kee Prompt passt',
+      emptyHint: "Wielt en anescht Thema oder läsch d'Sichering.",
+      newPrompt: 'Neien Prompt',
+      newPromptTitle: 'Titel',
+      newPromptBody: 'Prompt-Text mat [Platzhaltern]',
+      savePrompt: 'Prompt späicheren',
+      cancelPrompt: 'Ofbriechen',
+      bookmark: 'Prompt als Lesezämmert späicheren',
+      unsavePrompt: 'Lesezämmert ewechmaachen',
+      removePrompt: 'Prompt läschen',
+      suggestedByCore: 'Vun OpenAmer virgeschloen',
+      createdByYou: 'Vun dir ugestallt',
+      insertHint: 'op eng Prompt setzt hien an de Composer',
+      topics: {
+        analyze: 'Analyséieren',
+        ask: 'Froen',
+        assist: 'Hëllefen',
+        followUp: 'Nofolleg',
+        code: 'Code',
+        create: 'Erschaffen',
+        edit: 'Beaarbeiten',
+        learn: 'Léieren',
+        optimize: 'Optiméieren',
+        personalize: 'Personaliséieren',
+        prepare: 'Virbereeden',
+        troubleshoot: 'Feeler diagnostizéieren'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Vergleicht AI-ënnerstützt Analyse mat manueller Analyse fir [purpose]: Stärken, blind Flecken a wéi eng Method wann wéi hannerneescht.',
+          title: 'AI mat manueller Analyse vergleichen'
+        },
+        'compare-options': {
+          body: 'Pro an Contra vun [Option A] an [Option B] fir [project] no dee selwechte Kriterien opzielen, dann eng Recommendatioun mat der Begrënnung ginn.',
+          title: 'Optiounen A a B ofwägen'
+        },
+        'compare-history': {
+          body: 'Vergleicht, wéi [projects or approaches] iwwer [time range] ofgespiellt huet, a zitt de Lessonen eraus, déi nach ëmmer gëlten.',
+          title: 'Viregte Leeschtung vergleichen'
+        },
+        'summarize-differences': {
+          body: 'Summéiert déi wichtegst Differenzen tëscht [tool 1] an [tool 2] fir [use case] an enger Tabell: Funktionalitéit, Käschten, Effort, Risiko.',
+          title: 'Tool-Differenzen summéieren'
+        },
+        'root-cause': {
+          body: 'Analyséiert [symptom] a trennt déi fundamental Ursach vum Nebenefekt. Nennt fir all Hypothes déi Prëfung, déi se géi falsifizéiert.',
+          title: 'Ursach vum Symptom trennen'
+        },
+        'measure-claim': {
+          body: "Meng Behaaptung ass [claim]. Definéiert déi exakt Moossnam, déi se beweist oder géi widerleegt, dann laaft se aus a bericht d'Zuel.",
+          title: 'Behaaptung an eng Moossnam ëmwandelen'
+        },
+        'clarify-scope': {
+          body: "Ier Dir [task] ëmsetzt, froet mech déi fënf Froen, déi d'Design am meeschte verännereen.",
+          title: 'Ier Dir baut, kläert'
+        },
+        'challenge-assumptions': {
+          body: 'Lëst all Annahmen, déi dëse Plang iwwer [area] mécht. Markéiert, wéini dëi verifizéiert sinn a wéini si Vermutung sinn.',
+          title: 'Verborgen Annahmen opdecken'
+        },
+        'whats-missing': {
+          body: "Wat feelt hei fir [goal] als erledigt ze bezeechnen? Nennt d'Lücken an Beleg, Tests, Dokumentatioun an Fehlerbehandlung getrennt.",
+          title: 'Wat feelt nach'
+        },
+        'decision-record': {
+          body: 'Schreiwt e kuerz Entscheidungsprotokoll fir [decision]: Kontext, consideréiert Optiounen, Entscheedung, Konsequenzen a wat et géig engem géin géi.',
+          title: 'Entscheidungsprotokoll schreiwen'
+        },
+        'second-opinion': {
+          body: 'Handelt als skeptescher Reviseur vun [plan or code]. Wou wiert Dir wëetten, datt et éischt brëcht, a wat ass déi gëschtenne Schutz dofir?',
+          title: 'Eng zweet Meining hunn'
+        },
+        'plan-my-day': {
+          body: "Sortéiert d'oppen Aarbecht an dësem Projet no Impakt a wielt déi dräi Saachen, déi ech hinn soll maachen, mam Grond fir jiddereen.",
+          title: 'Plann mäin Dag'
+        },
+        'summarize-thread': {
+          body: 'Fass dës Konversatioun zesumm: geholfene Entscheedungen, oppen Froen a wat als nächstes geschitt. Haalt et ënner 150 Wierder.',
+          title: 'Dësen Thread zesummefassen'
+        },
+        'draft-reply': {
+          body: 'Entwerft eng Äntwert op [message] a menger Stimm: kuerz, faktisch, ouni Fëllwörter. Nennt déi een Saach, déi ech nach vun hinnen brauch.',
+          title: 'Eng Äntwert entwerfen'
+        },
+        checklist: {
+          body: 'Wandelt [goal] an eng ordonnéierte Checkliste mat engem Verifikationsschritt pro Punkt, sou datt näischt ouni Beleg als erledigt markéiert ka ginn.',
+          title: 'Dëst an eng Checkliste wandelen'
+        },
+        'meeting-notes': {
+          body: 'Wandelt dës Notizen an Aktiounspunkter mat Verantwortlichem a nächste Schritt, a listet dann, wat nach unentscheed ass.',
+          title: 'Notizen an Aktiounen'
+        },
+        'resume-work': {
+          body: 'Lies de aktuellen Zoustand vun dësem Projet a soe mir genee wou mir gestopp huet, wat verifizéiert ass, a wat de een nächste Schritt ass.',
+          title: 'Wou mir gestopp huet weiderfuëren'
+        },
+        'find-open-todos': {
+          body: 'Sich dësem Projet no TODO, FIXME a hallefäerdeg Codeweeër, a rankéiert si dann no Risiko, wann si sou bleiwen.',
+          title: 'Oppen Enn fanne'
+        },
+        'recap-session': {
+          body: 'Fass déi lescht Sitzung iwwer [topic] zesumm: wat op der Disk zmouert ass, wat nëmmen behaapt gouf, a wat nach Prouf brauch.',
+          title: 'Déi lescht Sitzung zesummefassen'
+        },
+        'catch-up-changes': {
+          body: 'Weis mir, wat an dësem Repo zanter [date or commit] geännert ass, a trennt Verhaltsännerungen vun Refactorings a Formatéierung.',
+          title: 'Ännerungen nacherfassen'
+        },
+        'restore-context': {
+          body: 'Bau mäin Kontext fir [task] aus dem Repo an den Notizen op: wat et mécht, wéi et getest gëtt a wou et normalerwis brécht.',
+          title: 'Mäin Kontext erëgenes'
+        },
+        'code-review': {
+          body: 'Déi aktuell Ännerung op Regressionen, verloreene Randfälle a fehlend Tests iwwerproufen. Fonnden no Schweregrad berichten, mat Datei a Zeil.',
+          title: 'Code-Review'
+        },
+        'implementation-plan': {
+          body: 'Schrei virum Code e kuerzen Ëmsetzungsplan: Dateien, Reihenfolleg vun den Ännerungen, Risiken a wéi all Schritt verifizéiert gëtt.',
+          title: 'Ëmsetzungsplan'
+        },
+        'explain-this': {
+          body: 'Erklär, wéi dëst funktionnéiert, a weis mir op déi wichtegst Dateien: Entry-Point, Datenfluss an dee net offensichtlechen Deel.',
+          title: 'Dësen Code erklären'
+        },
+        'write-tests': {
+          body: "Schrei déi Tests, déi dëser Ännerung feelen, mat engem, dee virun der Fix feelerschlägt. Féier se aus a weis d'Output.",
+          title: 'Déi feelend Tests schreiwen'
+        },
+        'find-bug': {
+          body: 'Fonn eraus, firwat [symptom] geschitt. Formuléier eng Hypothes pro Kéier, beweis oder ëmzedéier se mat enger Moossnam, a méissert dann dee Code.',
+          title: 'De Bug fannen'
+        },
+        'tighten-diff': {
+          body: "Reduzéier dës Ännerung op dee klengsten Diff, dee d'Problem léist. List op, wat du aussloosse wëllt a firwat.",
+          title: 'De Diff kleng halen'
+        },
+        'scaffold-feature': {
+          body: 'Bau [feature] komplett op: Datenmodell, Entry-Point, Tests an Dokumentation. Nenn all Datei, déi du erstellst.',
+          title: 'Eng Feature opbauen'
+        },
+        'write-readme': {
+          body: 'Schrei e README fir dëst Projekt: wat et mécht, wéi een et start, wéi een et verifizéiert a déi bekannte Grenzen.',
+          title: "D'README schreiwen"
+        },
+        'api-endpoint': {
+          body: 'Füge en Endpoint fir [resource] bäi: Route, Validatioun, Fehlerfälle a e Test pro Fall. Hal dech un déi bestehend Muster.',
+          title: 'En Endpoint bäisetzen'
+        },
+        'ui-component': {
+          body: 'Bau [component] mat de bestehend Primitiven: Zoustänn fir Laden, eidel, Feeler a voll, plus Tastaturzougang.',
+          title: 'Eng UI-Komponent bauen'
+        },
+        'sample-data': {
+          body: "Generéier realistisch Beispillsdaten fir [entity]: 20 Zeilen, déi déi Randfälle weisen, déi d'UI muss iwwerstannen.",
+          title: 'Beispillsdaten generéieren'
+        },
+        'rename-across': {
+          body: "Benne [old name] an [new name] ëmmer, wou et benotzt gëtt, och an Tests, Dokumentatioun a Konfiguratioun. Weist d'Lëscht virun dem Änneren.",
+          title: 'Ëmbenne an der ganzer Codebasis'
+        },
+        'extract-function': {
+          body: "Zitt [block] an eng benannte Funktioun mat engem Test aus. Behuelt d'Verhalen identesch a soet, firwat de Numm richteg ass.",
+          title: 'Eng Funktioun uszitt'
+        },
+        'migrate-api': {
+          body: 'Migréier [call site] op [new API]. Lëscht all Verhalensofschiede a test each mat engem Test of.',
+          title: 'Op déi nei API migréieren'
+        },
+        'update-deps': {
+          body: "Aktualiséier [dependency] op déi neiest kompatibel Versioun, féier d'Checks aus a bericht, wat gebrochen ass, mat dem Diff, dee et gefixert huet.",
+          title: 'Dependenzen aktualiséieren'
+        },
+        'format-pass': {
+          body: 'Féier de Formatter op [path] als e separéte Commit aus, sou datt déi nächst echt Ännerung liestbar ass. Beweis, datt de Diff nëmmen Formatéierung ass.',
+          title: 'Nëmmen-Formatéierung-Duerchgang'
+        },
+        'tour-codebase': {
+          body: 'Gëtt mir eng Lëschtungstour dëser Codebasis: déi fënnef Dateien, déi dat meeschcht erklären, an der riichter Uerdnung, mat engem Saz pro Datei.',
+          title: "Tour duerch d'Codebasis"
+        },
+        'teach-concept': {
+          body: 'Leier mir [concept], ausgehend vun dem, wat ech schonn iwwer [related thing] weess, mat engem ausgearbeitete Beispill an enger Fal.',
+          title: 'Leier mir de Konzept'
+        },
+        'trace-dataflow': {
+          body: 'Verfolleg [value] vun wou et an de System kënnt bis wou et gespäichert a gerendert gëtt. Nenn all Schrëtt mat Datei a Funktioun.',
+          title: 'Verfolleg de Datenfloss'
+        },
+        'quiz-me': {
+          body: 'Quizt mech iwwer [topic] mat fënnef Froen, déi méi komplizéiert ginn, an erklär dann déi, déi ech net kannt.',
+          title: 'Quizt mech'
+        },
+        'reading-list': {
+          body: 'Gëtt mir eng kuerz Lëschtungslëscht iwwer [topic]: éischt Primärquellen, fir jiddere wat et beantworteet a wat et net beantworteet.',
+          title: 'Eng Lëschtungslëscht zesummestellen'
+        },
+        'profile-hotpath': {
+          body: "Profiléier [path or function] a nenn déi drëi gréisste Käschten mat Zuelen. Ännert näischt, bis d'Moossung widderhoolt gëtt.",
+          title: 'Profiléier de wäermste Codewee'
+        },
+        'reduce-tokens': {
+          body: "Halb d'Tokenkäschte vun [prompt or request], ouni déi Deeler ze verlieren, déi d'Äntwert änneren. Weist virun an no.",
+          title: 'Tokenkäschte halbieren'
+        },
+        'cache-plan': {
+          body: 'Designt de Cache fir [call]: Schlëssel, Invalidatioun, Risiko vun Veraltéierung an de Test, dee beweist, datt keng Veralt-Lesung stattfënnt.',
+          title: 'E Cache hinzufügen'
+        },
+        'query-tuning': {
+          body: '[query] méi schnell maachen an de Plang virun an no ëm dësen weisen. Wann de Plang sech net ännert, dat soen an stoppen.',
+          title: "D'Query optiméieren"
+        },
+        'bundle-size': {
+          body: 'Erklären, wat [bundle] ëm [size] méi grouss gemaach huet, an et ouni Verhaltsännerung ewechhuelen. Déi Gréisstendifferenz beweisen.',
+          title: "D'Bundle verklengeren"
+        },
+        'set-tone': {
+          body: 'Vun elo un an [tone, z.B. direkt a kuerz] antwoorten. Code a Commits op Englesch halen.',
+          title: 'Den Ton setzen'
+        },
+        'set-format': {
+          body: 'Zuerst mam Resultat antwoorten, dann höchstens dräi ënnerstëtzend Zeilen. Keng Virspann, keng Zesummefassung am Enn.',
+          title: "D'Antwortformat setzen"
+        },
+        'define-boundaries': {
+          body: 'Déi Regele fir dëst Projet erinnieren: ëmmer [do this], niets [do that]. Si applizéieren ouni nach eng Kéier ze fragen.',
+          title: 'Maachen a Netmaachen definéieren'
+        },
+        'remember-context': {
+          body: 'Dëst als dauerhaften Kontext späicheren: [fact]. An zukünftegt Sitzungen ouni ze fragen benotzen.',
+          title: 'Dëse Kontext erinnieren'
+        },
+        'explain-my-style': {
+          body: 'Meng lescht Message liesen a mengen Aarbechtsstyl an fënf Punkte beschreiwen, dann so mir so wat Dir sollt ännere, fir dësen ze passen.',
+          title: 'Mengen Stil liesen'
+        },
+        'release-checklist': {
+          body: "D'Release-Checklist fir [version] schreiwen: wat ass verifizéiert, wat gëtt ausgeliefert, wat gëtt ugesaggt, a wat ass de Rollback-Trigger.",
+          title: 'Release-Checklist'
+        },
+        'migration-plan': {
+          body: "De Migratiounsplan fir [change] schreiwen: d'Reihenfolg vun den Schrëtt, wat zweemol sëcher ka lafen, a wéi all Stuf verifizéieren.",
+          title: 'Migratiounsplan'
+        },
+        'test-plan': {
+          body: 'De Testplan fir [feature] schreiwen: déi wichteg Fälle, een Test pro Fall, a wéinen een Dir als éischt schreiwe wëlt.',
+          title: 'Testplan'
+        },
+        'risk-register': {
+          body: "D'Risiken vun [plan] oplisten, mat Warschînlechkeet, Impakt an dem gëschterste fréie Signal pro Risiko.",
+          title: 'Risikoregister'
+        },
+        'rollback-plan': {
+          body: 'De Rollback-Plan fir [change] schreiwen: exakt Schrëtt zréck, wat fir ze behalen ass, a wéi de Rollback funktionéiert hat beweisen.',
+          title: 'Rollback-Plan'
+        },
+        'debug-repro': {
+          body: "Baut d'klengste Reproduktioun vun [bug] a weist si d'Feeler. Keng Fix, ier d'Repro zuverlässig ass.",
+          title: 'Eng Reproduktioun bauen'
+        },
+        'read-stacktrace': {
+          body: 'Lies dësen Stack-Trace, nenn déi éischt Frame, déi zu eis gehéiert, a soen, wat fir engem Zoustand de Code war.',
+          title: 'De Stack-Trace liesen'
+        },
+        'flaky-test': {
+          body: "Fann eraus, firwat [test] onsécher ass: ass et Timing, deele Zoustand oder d'Ëmgebung? Bericht d'Beweiser, a fiert dann d'Ursaach.",
+          title: 'Een onsécheren Test bándigen'
+        },
+        'env-diff': {
+          body: "Vergleich d'Ëmgebung, wou [thing] funktionéiert, mat der, wou et feeler: Versiounen, Pather, Ëmgebungsvariablen, Berechtigungen.",
+          title: 'Ëmgebunge vergläichen'
+        },
+        'recover-state': {
+          body: 'Dësen Zoustand ass kaputt: [symptom]. Stelle fest, wat nach intakt ass, maach eng Sécherung, a reparéier dann mat engem verifizéierbare Schritt no dem aneren.',
+          title: 'Een kaputten Zoustand recoveren'
+        }
+      }
     }
   },
   statusStack: {
@@ -2618,7 +2908,7 @@ Lassen et eidel fir den ${mode} Standard ze behalen.`,
       update: 'Update',
       updateInProgress: 'Update am Prozess',
       commitsBehind: (count, branch) => `${count} Commit${count === 1 ? '' : 's'} hannert ${branch}`,
-      desktopVersion: version => `OpenAmer Desktop v${version}`,
+      desktopVersion: version => `OpenAmer Desktop Versioun ${version}`,
       backendVersion: version => `Backend v${version}`,
       clientLabel: version => `Client v${version}`,
       connectionSsh: host => `SSH: ${host}`,

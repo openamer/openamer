@@ -1773,7 +1773,7 @@ export const bi = defineLocale({
     failedCreate: 'Yu fail long create profile',
     failedRename: 'Yu fail long rename profile',
     close: 'Klosem profael',
-    nameHint: 'Smal leta, digit, haifen, mo andasコア. Mas stat wetem wan leta o digit.',
+    nameHint: 'Ol leta we i smol, ol namba, ol haifen, mo ol andaeskor. I mas stat wetem wan leta o wan namba.',
     title: 'Ol profail',
     count: count => `${count} ${count === 1 ? 'profile' : 'profiles'}`,
     search: 'Sersem profael...',
@@ -2177,7 +2177,7 @@ Litim i emti blong kipim ${mode} difolt.`,
       'Jenjem o gohed'
     ],
     attachUrlTitle: 'Atachim wan URL',
-    attachUrlDesc: 'OpenAmer ba i go fensim পেজ ia mo putum i olsem kontekst blong taem ia.',
+    attachUrlDesc: 'OpenAmer bae i go tekem peij ya mo i putum olsem kontes blong tokn ya.',
     urlPlaceholder: 'https://example.com/post',
     urlHintPre: 'Putum ful URL, olsem ',
     attach: 'Atach',
@@ -2236,6 +2236,296 @@ Litim i emti blong kipim ${mode} difolt.`,
         label: 'Eksplen ia',
         description: 'Toktok long olsem wanem kod ia i wok mo linkim ol ki fail.',
         text: 'Plis eksplen olsem wanem ia i wok mo poentem mi long ol ki fail.'
+      }
+    },
+    promptLab: {
+      title: 'Lab blong prompt',
+      description: 'Sas, lukluk long topik, o sevem ol prompt blong yu yet.',
+      searchPlaceholder: 'Faenem ol prompt',
+      saved: 'Ol prompt we yu sevem',
+      savedEmpty: 'I no gat prompt we yu sevem yet',
+      topicsTitle: 'Ol topik',
+      showLess: 'Soem smol',
+      showMore: 'Soem moa',
+      filterAll: 'Olgeta',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Blong mi',
+      empty: 'I no gat prompt i match',
+      emptyHint: 'Pikim narafala topik o kliarem sas.',
+      newPrompt: 'Niu prompt',
+      newPromptTitle: 'Taitel',
+      newPromptBody: 'Prompt tekst wetem [ol placeholder]',
+      savePrompt: 'Sevem prompt',
+      cancelPrompt: 'Kansel',
+      bookmark: 'Putum bookmark long prompt',
+      unsavePrompt: 'Tekemaot bookmark',
+      removePrompt: 'Dilitim prompt',
+      suggestedByCore: 'OpenAmer i sugosem',
+      createdByYou: 'Yu bin mekem',
+      insertHint: 'long wan prompt i insatem long komposa',
+      topics: {
+        analyze: 'Analisem',
+        ask: 'Askem',
+        assist: 'Hepem',
+        followUp: 'Folem ap',
+        code: 'Kod',
+        create: 'Krietem',
+        edit: 'Editem',
+        learn: 'Lanem',
+        optimize: 'Optimaisem',
+        personalize: 'Personalaisem',
+        prepare: 'Priperem',
+        troubleshoot: 'Faenem trabol'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Komperem analisis we AI i helpem wetem analisis we man i mekem blong [purpose]: gud pat, blain spot, mo wanem method i win long wanem keis.',
+          title: 'Komperem AI wetem analisis we man i mekem'
+        },
+        'compare-options': {
+          body: 'Lisim gud pat mo bad pat blong [Option A] mo [Option B] blong [project] long sem kriteria, afta rekomendem wan wetem risen.',
+          title: 'Skelem opsen A mo B'
+        },
+        'compare-history': {
+          body: 'Komperem olsem wanem [projects or approaches] i bin wok long [time range] mo pulum aot lesen we i save aplae yet.',
+          title: 'Komperem wok blong bifo'
+        },
+        'summarize-differences': {
+          body: 'Samarem ol big difference bitwin [tool 1] mo [tool 2] blong [use case] long wan tebol: kepabiliti, kost, wok, risk.',
+          title: 'Samarem ol difference blong tul'
+        },
+        'root-cause': {
+          body: 'Analaisem [symptom] mo separat long main risen wetem side effect. Long evri hipotesis, talem check we bae i soem se hem i no tru.',
+          title: 'Separatim risen long symptom'
+        },
+        'measure-claim': {
+          body: 'Kleim blong mi hem [claim]. Difinim exact mesamen we bae i pruvum se i tru no i no tru, afta ronem mo ripotem namba.',
+          title: 'Tanem kleim i kam mesamen'
+        },
+        'clarify-scope': {
+          body: 'Bifo yu implementem [task], askem mi ol faef kwestin we ansa blong olgeta bae i jenisim design moa.',
+          title: 'Klarifae bifo yu bildim'
+        },
+        'challenge-assumptions': {
+          body: 'Listim evri tingting we plan ia i tekem olsem tru long [area]. Makem wanem i bin verifae mo wanem i ges nomo.',
+          title: 'Soemaot ol haed tingting'
+        },
+        'whats-missing': {
+          body: 'Wanem i stap missing ya blong kolem [goal] i finis? Nemem ol gap long evidence, test, docs mo error handling long olgeta wanwan.',
+          title: 'Wanem i stap missing yet'
+        },
+        'decision-record': {
+          body: 'Raetem wan sot rekod blong desisen long [decision]: bakgraon, ol opsen we i bin lukluk, joes, ol konsekwens, mo wanem i save tanem i go bek.',
+          title: 'Raetem wan rekod blong desisen'
+        },
+        'second-opinion': {
+          body: 'Act olsem wan man we i lukluk wetem tu tingting long [plan or code]. Yu bae betem wea i bae brek fastaem, mo wanem i cheapest wei blong gaed agensem?',
+          title: 'Kasem wan narafala opinion'
+        },
+        'plan-my-day': {
+          body: 'Sortim ol wok we i stap open long projek ia long impact mo pikim tri samting we mi sud mekem tede, wetem risen blong wanwan.',
+          title: 'Planem dei blong mi'
+        },
+        'summarize-thread': {
+          body: 'Sumarim toktok ia: ol desisen we i bin mekem, ol kwestin we i stap open, mo wanem i bae hapen next. Kipim i andanit long 150 words.',
+          title: 'Sumarim thread ia'
+        },
+        'draft-reply': {
+          body: 'Draftim wan reply long [message] long voes blong mi: sot, faktual, no fila. Nemem wan samting we mi stap needim yet long olgeta.',
+          title: 'Draftim wan reply'
+        },
+        checklist: {
+          body: 'Tanem [goal] i kam wan checklist we i gat oda, wetem wan step blong verifae long wanwan item, blong noting i save kam mak olsem finis without evidence.',
+          title: 'Tanem samting ia i kam checklist'
+        },
+        'meeting-notes': {
+          body: 'Tanem ol not ia i kam ol action item wetem owner mo next step, orait listim wanem i no desida yet.',
+          title: 'Ol not i go long ol action'
+        },
+        'resume-work': {
+          body: 'Ridim state blong projek ia nao mo telim mi stret wanem ples we mifala stop, wanem i bin verifae, mo wan next step nomo.',
+          title: 'Gohed long ples we mifala stop'
+        },
+        'find-open-todos': {
+          body: 'Serchem projek ia long TODO, FIXME mo ol code path we i haf-finis, orait rankim olgeta long risk sapos i lef nomo.',
+          title: 'Faenem ol open end'
+        },
+        'recap-session': {
+          body: 'Mekem rekaps blong last session long [topic]: wanem i bin jenis long disk, wanem i bin klam nomo, mo wanem i stap needim proof yet.',
+          title: 'Mekem rekaps blong last session'
+        },
+        'catch-up-changes': {
+          body: 'Soemaot long mi wanem i bin jenis long repo ia stat long [date or commit] mo separatem ol jenis long behaviour from refactor mo formatting.',
+          title: 'Katch ap long ol chanj'
+        },
+        'restore-context': {
+          body: 'Rebuild mi kontekst blong [task] long repo mo ol nota: wetem i do, hau i teset, mo we i save breka.',
+          title: 'Restore mi kontekst'
+        },
+        'code-review': {
+          body: 'Reviu ol current chanj for regression, ol edge case i lus, mo ol test i no stap. Ripot ol finding by severity, wetem file mo line.',
+          title: 'Kod reviu'
+        },
+        'implementation-plan': {
+          body: 'Ritim ol short plan blong implementeshen bifo i toktaim kod: ol file, order blong ol chanj, risk, mo hau ol step evri step i verifai.',
+          title: 'Plan blong implementeshen'
+        },
+        'explain-this': {
+          body: 'Explen hau dispela i wok, mo point mi long ol key file: entry point, data flow, mo ol part we i no obvius.',
+          title: 'Explen dispela kod'
+        },
+        'write-tests': {
+          body: 'Ritim ol test dispela chanj i miss, inklud wan we i fail bifo fix. Run olgeta mo show ol output.',
+          title: 'Ritim ol test i miss'
+        },
+        'find-bug': {
+          body: 'Find out hau [symptom] i happen. Form wan hypothesis wan taem, pruvum or kilim i wit wan measurement, mo afta nomo toktaim kod.',
+          title: 'Find ol bug'
+        },
+        'tighten-diff': {
+          body: 'Redus dispela chanj long ol smolest diff we i solve ol problem. List olgeta we yu bae leav out mo hau.',
+          title: 'Keep ol diff smol'
+        },
+        'scaffold-feature': {
+          body: 'Scaffold [feature] end to end: data model, entry point, ol test mo ol dokumenteshen. Nem evri file yu i mekem.',
+          title: 'Scaffold wan feature'
+        },
+        'write-readme': {
+          body: 'Ritim README blong dispela project: wetem i do, hau i run, hau i verifai i wok, mo ol limit i save.',
+          title: 'Ritim ol README'
+        },
+        'api-endpoint': {
+          body: 'Add wan endpoint blong [resource]: route, valideshen, ol error case mo wan test fo evri case. Follow ol pattern i stap.',
+          title: 'Add wan endpoint'
+        },
+        'ui-component': {
+          body: 'Build [component] wit ol primitiv i stap: state blong loading, empty, error mo full, plus akses long keyboard.',
+          title: 'Build wan UI component'
+        },
+        'sample-data': {
+          body: 'Generet realistik sample data blong [entity]: 20 row we i ekspoz ol edge case UI i mas siviv.',
+          title: 'Generet sample data'
+        },
+        'rename-across': {
+          body: 'Rename [old name] to [new name] everywhere i go used, incl. tests, docs and config. Show the list before editing.',
+          title: 'Rinema long ful kodbeis'
+        },
+        'extract-function': {
+          body: 'Extract [block] i go a named function i go a test. Keep behaviour identical i go say why the name i right.',
+          title: 'Extractim wan fankisen'
+        },
+        'migrate-api': {
+          body: 'Migrate [call site] i [new API]. List every behaviour difference i go cover each one i go a test.',
+          title: 'Migratim i go long niu API'
+        },
+        'update-deps': {
+          body: 'Update [dependency] i the newest compatible version, run the checks, i report what broke i go the diff i fix it.',
+          title: 'Aptetim ol dependensi'
+        },
+        'format-pass': {
+          body: 'Run the formatter i [path] i a separate commit i go the next real change i readable. Prove the diff i formatting only.',
+          title: 'Pas blong fomata nomo'
+        },
+        'tour-codebase': {
+          body: 'Give me a reading tour i this codebase: the five files i go explain most of it, i the right order, i one sentence each.',
+          title: 'Go raon long kodbeis'
+        },
+        'teach-concept': {
+          body: 'Teach me [concept] i go from i go i go already know i go [related thing], i one worked example i i go trap.',
+          title: 'Tijim mi long konsep'
+        },
+        'trace-dataflow': {
+          body: 'Trace [value] i go where i go enters the system i go where i go i stored i rendered. Name each hop i file i function.',
+          title: 'Tresem flo blong data'
+        },
+        'quiz-me': {
+          body: 'Quiz me i go [topic] i five questions i go get harder, i go explain i go miss.',
+          title: 'Kuisim mi'
+        },
+        'reading-list': {
+          body: 'Give me a short reading list i [topic]: primary sources first, i go each one i go answers i go what i do not.',
+          title: 'Kuratem wan lis blong rid'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path i function] i go name the top three costs i numbers. Change nothing i go the measurement i repeated.',
+          title: 'Profaelim hot pat'
+        },
+        'reduce-tokens': {
+          body: 'Cut the token cost i [prompt i request] i half i go losing i go parts i go change the answer. Show the before i after.',
+          title: 'Redusim kost blong token'
+        },
+        'cache-plan': {
+          body: 'Design the cache i [call]: key, invalidation, staleness risk i the test i proves a stale read cannot happen.',
+          title: 'Addim wan cache'
+        },
+        'query-tuning': {
+          body: 'Mak [query] i kwik mo, mo showem plan bifo mo afta. If plan i no senis, tok mo nao mo stap.',
+          title: 'Tunem query'
+        },
+        'bundle-size': {
+          body: 'Explain what i mekem [bundle] i gro by [size], mo rimovem em we no senis behaviour. Proveem size difference.',
+          title: 'Smlum bundle'
+        },
+        'set-tone': {
+          body: 'From nau, ansa long [tone, e.g. blunt mo short]. Kipim code mo commits long English.',
+          title: 'Setem tone'
+        },
+        'set-format': {
+          body: 'Ansa long result fust, afta at most three lines i sapot em. No preamble, no summary long end.',
+          title: 'Setem answer format'
+        },
+        'define-boundaries': {
+          body: 'Rememberim ol rul blong disp project: evri taim [do this], never [do that]. Aplyim ol, no ask agen.',
+          title: 'Defain do mo do not'
+        },
+        'remember-context': {
+          body: 'Storem disp as context we i hole long taim: [fact]. Yusim em long ol sesion we i kam afta, no ask.',
+          title: 'Rememberim disp context'
+        },
+        'explain-my-style': {
+          body: 'Redim ol las mesijes blong mi, mo describim mi wok stail long five point, afta tokem mi wanem yu mas senis blong matchem.',
+          title: 'Redim mi stail'
+        },
+        'release-checklist': {
+          body: 'Ritim release checklist blong [version]: wanem i verifaid, wanem i ship, wanem i announce, mo trigger blong rollback.',
+          title: 'Seklis blong rilis'
+        },
+        'migration-plan': {
+          body: 'Ritim migration plan blong [change]: order blong ol step, wanem i run tupela safe, mo hao blong verifai evri stage.',
+          title: 'Plan blong migresen'
+        },
+        'test-plan': {
+          body: 'Ritim test plan blong [feature]: ol case we i mat, wan test long each, mo wanem yu bae ritim fust.',
+          title: 'Plan blong test'
+        },
+        'risk-register': {
+          body: 'Listem ol risk blong [plan] long probability, impact, mo cheapest early signal blong each.',
+          title: 'Rejista blong risk'
+        },
+        'rollback-plan': {
+          body: 'Ritim rollback plan blong [change]: ol step blong go bak, wanem data i mas preserv, mo hao blong proveem rollback i wok.',
+          title: 'Plan blong rolbaek'
+        },
+        'debug-repro': {
+          body: 'Wokem smol moa riprodaksen blong [bug] mo soem se i stap fial. No fiks bifo ripro i save wok.',
+          title: 'Wokem riprodaksen'
+        },
+        'read-stacktrace': {
+          body: 'Ridim stack trace ia, nemem fas frame we i blong yumi, mo talem wanem state kod i bin stap long taem ia.',
+          title: 'Ridim stack trace'
+        },
+        'flaky-test': {
+          body: 'Faenemaot from wanem [test] i flaky: i timing, shared state, o environment? Ripotem evidens, orait fiksem cause.',
+          title: 'Kontrolem wan flaky test'
+        },
+        'env-diff': {
+          body: 'Komparem environment we [thing] i wok long hem wetem environment we i fial long hem: versions, paths, env vars, permissions.',
+          title: 'Komparem ol environment'
+        },
+        'recover-state': {
+          body: 'State ia i brok: [symptom]. Faenemaot wanem i stap yet, backupim, orait riparem wetem wan step we i save verifai long wan taem.',
+          title: 'Rikoverim wan brok state'
+        }
       }
     }
   },

@@ -2,7 +2,7 @@
 
 [project]
 name = "openamer-agent"
-version = "2026.12.24"
+version = "2026.12.26"
 description = "The self-improving AI agent — creates skills from experience, improves them during use, and runs anywhere"
 readme = "README.md"
 # Upper bound is load-bearing, not cosmetic. uv resolves the project's
@@ -176,7 +176,7 @@ hindsight = ["hindsight-client==0.6.1"]
 # up in the hermetic runner env -- on this box it looked like a load flake for
 # an hour (measured 2026-10-25). Keep it in dev so `pip install -e .[dev]`
 # covers every optional parser the suite touches.
-dev = ["debugpy==1.8.20", "defusedxml==0.7.1", "pytest==9.0.2", "pytest-asyncio==1.3.0", "mcp==1.26.0", "starlette==1.0.1", "ty==0.0.21", "ruff==0.15.10", "setuptools==81.0.0", "lxml==6.1.3", "pypdf==6.21.4"]  # starlette: CVE-2026-48710; setuptools: latest <82 (torch >=2.11 caps setuptools<82); lxml/pypdf: the deep reader tests import them, same reason as defusedxml below
+dev = ["debugpy==1.8.20", "defusedxml==0.7.1", "pytest==9.0.2", "pytest-asyncio==1.3.0", "mcp==1.26.0", "starlette==1.0.1", "ty==0.0.21", "ruff==0.15.10", "setuptools==81.0.0", "lxml==6.1.3", "pypdf==6.21.4", "scipy==1.17.1"]  # starlette: CVE-2026-48710; setuptools: latest <82 (torch >=2.11 caps setuptools<82); lxml/pypdf: the deep reader tests import them, same reason as defusedxml below; scipy: tests/scripts/test_oa_studio.py imports scripts/oa_studio.py, which runs `from scipy import signal` at module load — without it the whole slice dies at COLLECTION (measured 2026-12-25: `ERROR tests/scripts/test_oa_studio.py`, 4041 passed / 0 failed but main still red). 1.17.1 is the last scipy line supporting the declared >=3.11 (1.18 needs >=3.12); its numpy<2.7 range is satisfied by the pinned numpy==2.4.3; 0 OSV advisories for 1.17.1
 # Deep reading (`openamer brain read <url>`, deep_learn_full): full-text
 # extraction, boilerplate removal and PDF text. Not needed for normal agent
 # runs, so it stays out of the base install — the module degrades with an

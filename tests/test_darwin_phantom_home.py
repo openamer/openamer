@@ -260,10 +260,13 @@ def test_empty_snapshots_excluded_from_trend(tmp_path, monkeypatch):
     mod = _load_fresh(monkeypatch, None)
     hist = tmp_path / "hist.jsonl"
     import json
+    # Snapshots carry the formula version that produced them; fitness_trend
+    # only compares within one definition (see FITNESS_FORMULA_VERSION).
+    ver = mod.FITNESS_FORMULA_VERSION
     rows = [
-        {"when": "t1", "skills": {"a": 10.0, "b": 5.0}},
-        {"when": "t2", "skills": {}},          # phantom-home snapshot
-        {"when": "t3", "skills": {"a": 12.0, "b": 6.0}},
+        {"when": "t1", "formula": ver, "skills": {"a": 10.0, "b": 5.0}},
+        {"when": "t2", "formula": ver, "skills": {}},   # phantom-home snapshot
+        {"when": "t3", "formula": ver, "skills": {"a": 12.0, "b": 6.0}},
     ]
     hist.write_text("\n".join(json.dumps(r) for r in rows) + "\n",
                     encoding="utf-8")

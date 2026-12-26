@@ -173,6 +173,10 @@ REPORTS_DIR = Path("reports")
 DARWIN_DIR = HOME / "darwin"
 POPULATION_FILE = DARWIN_DIR / "population.json"
 FITNESS_FILE = REPORTS_DIR / "darwin-fitness.json"
+# Bumped whenever the fitness formula changes meaning. History snapshots carry
+# the version that produced them so a redefinition cannot be misread as a
+# population collapse (see fitness_trend).
+FITNESS_FORMULA_VERSION = 2
 PROBE_FILE = REPORTS_DIR / "darwin-probe.json"
 # The EXECUTABLE outcome signal: does the check a SKILL.md declares actually
 # pass? Written by scripts/darwin_skill_verify.py. This is the only outcome term
@@ -637,20 +641,48 @@ def _cron_referenced_skills() -> set[str]:
     return protected
 
 
-def quarantine(fitness: dict, threshold: int = 0, dry_run: bool = True) -> list[dict]:
+def quarantine(fitness: dict, threshold: int = 0, dry_run: bool = True,
+               max_per_run: int = 25) -> list[dict]:
     """Move zero-signal skills to quarantine (reversible, not deleted).
 
-    A skill is quarantined when fitness <= threshold AND usage == 0 AND it
-    has no active cron job. Quarantine dir keeps them out of the population
-    scan while remaining fully recoverable via --rollback.
+    A skill is quarantined when fitness < threshold AND usage == 0 AND it
+    has no active cron job. The comparison is strictly below, because a score
+    of exactly 0 means "no measured contribution", not "measured and unfit" -
+    most of the population sits there by definition once only achievements are
+    credited. Only a negative score is a verdict. Quarantine dir keeps them out
+    of the population scan while remaining recoverable via --rollback.
     """
     import shutil
     protected = _cron_referenced_skills()
     q_dir = DARWIN_DIR / "quarantine"
     q_dir.mkdir(parents=True, exist_ok=True)
     moved = []
-    for name, s in fitness.items():
-        if s["fitness"] > threshold or s["usage"] > 0:
+    # Worst first, and bounded per run. Measured 2026-12-25: the honest formula
+    # leaves 150 skills negative (127 dead references, 7 failing checks, the
+    # rest cron failures). Draining all of them in a single autopilot tick is a
+    # formula change emptying the library, not a selection - the backlog is
+    # worked off across runs and every move stays reversible via --rollback.
+    ranked = sorted(fitness.items(), key=lambda kv: kv[1].get("fitness", 0))
+    for name, s in ranked:
+        if len(moved) >= max_per_run:
+            break
+        if s["fitness"] >= threshold or s["usage"] > 0:
+            continue
+        # fitness <= 0 has two very different causes: measured and failed, or
+        # never measured at all. Only the first is a verdict. Before the
+        # formula change every skill carried +13 of baseline so this gate was
+        # unreachable; with honest zeroes the same line would sweep 1563
+        # untouched skills into quarantine at once. Unknowns are not unfit -
+        # they belong in the probe queue, not the graveyard.
+        if not s.get("measured", True):
+            continue
+        # A dead reference is a repair order, not a death sentence: probe=0.0
+        # means a path named in the SKILL.md no longer resolves, which is often
+        # a renamed file in an otherwise sound skill (127 such skills measured
+        # 2026-12-25). It costs rank (-5) but does not by itself move a skill
+        # out of the library. Only a defect the skill itself declares - its own
+        # check failing, or a cron job of it failing - convicts.
+        if not s.get("defect", s.get("fitness", 0) < 0):
             continue
         if name in protected:
             continue  # skill referenced by a job -> never quarantine blindly
@@ -719,7 +751,11 @@ def autopilot(min_executions: int = 2) -> int:
 
     # phase: crossover — combine best skills for stronger offspring
     if len(fitness) >= 2:
-        ranked = sorted(fitness.items(), key=lambda kv: kv[1].get("score", 0), reverse=True)
+        # .get("score", 0) matched no key in the fitness dict, so every entry
+        # compared equal and this "ranking" was insertion order feeding the
+        # mutation picker. Sort on the real field.
+        ranked = sorted(fitness.items(), key=lambda kv: kv[1]["fitness"],
+                        reverse=True)
         top_two = [k for k, _ in ranked[:2]]
         if top_two[0] != top_two[1]:
             cross_result = crossover(top_two[0], top_two[1], apply=True)
@@ -1543,7 +1579,8 @@ def record_history(fitness: dict) -> int:
     """Append a fitness snapshot to the append-only history log.
     Returns the number of snapshots stored so far."""
     HISTORY_FILE.parent.mkdir(parents=True, exist_ok=True)
-    entry = {"when": _now(), "skills": {n: s["fitness"] for n, s in fitness.items()}}
+    entry = {"when": _now(), "formula": FITNESS_FORMULA_VERSION,
+             "skills": {n: s["fitness"] for n, s in fitness.items()}}
     with open(HISTORY_FILE, "a", encoding="utf-8") as f:
         f.write(json.dumps(entry, ensure_ascii=False) + "\n")
     with open(HISTORY_FILE, encoding="utf-8") as f:
@@ -1566,9 +1603,18 @@ def fitness_trend() -> dict:
     # look like it collapsed and flips auto_tune() into panic mode
     # ("declining -> exploit winners, prune faster"). Keep the ledger intact
     # but exclude empty snapshots from the trend math.
-    measured = [e for e in entries if e.get("skills")]
+    # Same trap one level deeper: a snapshot taken under an older formula
+    # measures a different quantity. Comparing across a redefinition reads the
+    # deliberate drop to honest zeroes as a population collapse and flips
+    # auto_tune() into panic mode. Only snapshots of the CURRENT formula are
+    # comparable; older ones stay in the ledger, out of the math.
+    current = [e for e in entries
+               if e.get("skills")
+               and e.get("formula", 1) == FITNESS_FORMULA_VERSION]
+    measured = current
     if len(measured) < 2:
-        return {"snapshots": len(entries), "measured": len(measured)}
+        return {"snapshots": len(entries), "measured": len(measured),
+                "formula": FITNESS_FORMULA_VERSION}
     first, last = measured[0], measured[-1]
     trends = {}
     for name, now_fit in last["skills"].items():
@@ -1829,7 +1875,9 @@ def rollback_species(name: str) -> bool:
 
 
 def compute_fitness() -> dict:
-    """Fitness pro Skill: Usage + Gesundheit - Strafen."""
+    """Fitness pro Skill: nur GEMESSENE Beitraege (usage, health, probe, verify,
+    Mutations-Bilanz). Ein Skill ohne jedes Signal steht bei 0 und traegt
+    ``measured: False`` - fehlende Messung ist keine Leistung."""
     hits = _session_skill_hits()
     cron_status = _cron_skill_status()
     population = _load_json(POPULATION_FILE, {})
@@ -1841,8 +1889,8 @@ def compute_fitness() -> dict:
     # the check the skill writes down pass when the harness runs it? A variant
     # that adds a working verification step raises this; one that adds a broken
     # step lowers it. `passed None` means unmeasurable (nothing declared, or a
-    # refused/long command) and is never punished - the report already scores
-    # that 1.0, so the default here matches by construction.
+    # refused/long command) and never rewarded: an absent entry contributes
+    # nothing, it does not contribute a perfect default.
     verify_scores = _load_json(VERIFY_FILE, {}).get("skills", {})
 
     scores = {}
@@ -1867,38 +1915,86 @@ def compute_fitness() -> dict:
             continue
 
         usage = hits.get(name, 0)
-        health = 1 if cron_status.get(name, "ok") == "ok" else 0
+        # A term earns credit only when it was actually MEASURED. Until
+        # 2026-12-24 the defaults did the opposite: absent cron status counted
+        # as "ok" (+5), absent probe as 1.0 (+5) and absent verify as 1.0
+        # (+3), so a skill nobody had ever invoked, probed or verified started
+        # at +13. Measured on the live install: 1598 of 1598 skills scored
+        # above zero while 35 carried every session hit, median of the 1563
+        # unused at 12.5. Selection cannot separate anything from that:
+        # quarantine(threshold=0) never fired and the mutation ranking was a
+        # block of ties. Missing measurement is missing evidence, not merit.
+        health_entry = cron_status.get(name)
+        probe_entry = probe_scores.get(name)
+        verify_entry = verify_scores.get(name)
+        health = 1 if health_entry == "ok" else 0
         try:
             age_days = (NOW - datetime.fromtimestamp(
                 skill_md.stat().st_mtime, tz=timezone.utc)).days
         except OSError:
             age_days = 999
-
         # Genome: past mutations improve/degrade fitness
         genome = population.get(name, {})
         mutation_bonus = genome.get("wins", 0) * 2 - genome.get("losses", 0)
         # Demand is not effect. `usage` counts sessions that mentioned this
         # skill; it carried triple weight, so a popular-but-wrong skill
         # outranked a rarely needed correct one. The probe supplies the outcome
-        # half — see scripts/darwin_skill_probe.py.
-        probe = probe_scores.get(name, {}).get("score", 1.0)
-        verify = verify_scores.get(name, {}).get("score", 1.0)
+        # half, see scripts/darwin_skill_probe.py.
+        structure = (2 if (d / "scripts").exists() else 0) \
+            + (1 if list(d.glob("references/*")) else 0)
+        age_penalty = min(age_days / 30.0, 10)
+        # Has ANY signal ever been measured for this skill? An unmeasured skill
+        # is not an unfit one, it is an unknown, and quarantine() must not
+        # convict unknowns. Ranking may still use it: fitness 0 sorts last.
+        measured = bool(
+            usage
+            or isinstance(probe_entry, dict)
+            or isinstance(verify_entry, dict)
+            or health_entry is not None
+            or genome.get("wins")
+            or genome.get("losses")
+        )
+
+        # Fitness is CREDIT only: what this skill measurably contributed.
+        # Age and declared structure are recorded above but never scored, so a
+        # skill nobody touched cannot outrank one that demonstrably worked.
+        # A term may only ADD credit when it states an achievement. probe=1.0
+        # ("the files I name exist") and health=ok ("none of my cron jobs
+        # fails") are the ABSENCE of a defect - 1441/1598 skills score probe
+        # 1.0 and 1576/1598 are never measured by verify at all - so they can
+        # subtract but never add. verify is the one outcome term that states an
+        # achievement (the skill's own declared check passes); a declared check
+        # that FAILS is a measured defect. Measured live 2026-12-25 before the
+        # change: 1598/1598 skills > 0, 35 used, unused median 12.3 - the 1441
+        # intact-but-unused skills collected a positive score for existing.
+        probe_score = float(probe_entry.get("score", 0.0)) if isinstance(
+            probe_entry, dict) else None
+        verify_passed = verify_entry.get("passed") if isinstance(
+            verify_entry, dict) else None
+        verify_bonus = 5 if verify_passed is True else 0
+        verify_defect = 3 if verify_passed is False else 0
+        probe_defect = 5 if probe_score == 0.0 else 0
+        health_defect = 5 if health_entry not in (None, "ok") else 0
 
         fitness = round(
             usage * 1
-            + health * 5
-            + probe * 5
-            + verify * 3
             + mutation_bonus
-            - min(age_days / 30.0, 10)   # 
-            + (2 if (d / "scripts").exists() else 0)
-            + (1 if list(d.glob("references/*")) else 0)
+            + verify_bonus
+            - verify_defect
+            - probe_defect
+            - health_defect
         , 2)
 
         scores[name] = {
             "fitness": fitness,
             "usage": usage,
             "health": health,
+            "measured": measured,
+            "defect": bool(verify_defect or health_defect),
+            "verify_failed": verify_passed is False,
+            "health_failed": health_entry not in (None, "ok"),
+            "structure": structure,
+            "age_penalty": round(age_penalty, 2),
             "age_days": age_days,
             "mutations_won": genome.get("wins", 0),
             "mutations_lost": genome.get("losses", 0),
@@ -2223,7 +2319,7 @@ def report(fitness: dict, offspring: list, competitions: list) -> str:
             f"| {name} | {s['fitness']} | {s['usage']} | {s['age_days']} "
             f"| {s['mutations_won']}/{s['mutations_lost']} |"
         )
-    lines += ["", "## Bottom 5 (selection candidates)", ""]
+    lines += ["", "## Bottom 5 (Fitness 0 = no measured contribution)", ""]
     for name, s in ranked[-5:]:
         lines.append(f"- **{name}** (Fitness {s['fitness']}, {s['age_days']} days old)")
     if offspring:

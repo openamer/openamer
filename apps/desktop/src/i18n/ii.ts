@@ -334,21 +334,21 @@ export const ii = defineLocale({
       groups: {
         chat: 'Chat & answers',
         connect: 'Access & keys',
-        behavior: 'Behavior',
-        surface: 'Interface',
-        system: 'System'
+        behavior: '行为',
+        surface: '界面',
+        system: 'ꆹꊿ'
       },
       appearanceViews: {
-        display: 'Display',
-        language: 'Language',
-        pet: 'Companion',
-        theme: 'Theme'
+        display: '显示',
+        language: '语言',
+        pet: '助手',
+        theme: '主题'
       },
       modelViews: {
         main: 'Main model',
         fallback: 'Fallback models',
         auxiliary: 'Auxiliary models',
-        subagents: 'Subagents',
+        subagents: 'ꌠꌠꌠꌠ',
         moa: 'Mixture of Agents'
       }
     },
@@ -796,8 +796,8 @@ export const ii = defineLocale({
       noOutput: 'ꑌꇁꌠꏦꅉꄿꇐꏦꎭꏦꅍꌠꄿ',
       savedMessage: name => `MCP ꌋꆀ ꇇꄉꑴꆏ ${name} ꌸꐛ。`,
       testOk: count => `ꐞꇁꄉ — ꌺꇐ ${count}${count === 1 ? '' : 's'} ꀞꄎ`,
-      enableServer: name => `开启 ${name}`,
-      disableServer: name => `关闭 ${name}`,
+      enableServer: name => `Enable ${name}`,
+      disableServer: name => `Disable ${name}`,
       serverEnabled: name => `${name} ꇇꄉꀐ — ꉈꆏ ꉚꇐ ꌸꐛ。`,
       serverDisabled: name => `${name} ꄖꄉꀐ — ꉈꆏ ꉚꇐ ꌸꐛ。`,
       toggleFailed: name => `${name} ꈏꃅ ꀋꄎ`,
@@ -807,8 +807,8 @@ export const ii = defineLocale({
       capabilitySummary: (tools, prompts, resources) =>
         `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} ꀊꅰꄉꀐ`,
       authenticatedMessage: (server, count) => `${server}: ꈁꇤ ${count}`,
-      enableTool: tool => `开启 ${tool}`,
-      disableTool: tool => `关闭 ${tool}`
+      enableTool: tool => `Enable ${tool}`,
+      disableTool: tool => `Disable ${tool}`
     },
     model: {
       loading: 'ꃀꏦꐯꍏꇗꎭꄿ…',
@@ -894,7 +894,7 @@ export const ii = defineLocale({
       connectAnother: 'ꁧꌠ ꋍꌠꑘ ꐛꌦꌠ',
       otherProviders: 'ꀍꂷ ꐛꌦꌠ',
       disconnect: 'ꀍꁧꌠ',
-      removeConfirm: provider => `删除 ${provider}?`,
+      removeConfirm: provider => `Remove ${provider}?`,
       removeExternalGeneric: provider => `${provider} ꆹ ꋍꊨ CLI ꃅꏦꃅꄉꌠꉬ — ꀞꇬ ꋊꄉꄡꑟ.`,
       removeKeyManaged: provider => `${provider} ꆹ API ꑭꌠ ꐙꄉꌠꉬ. API ꑭꌠꇬ ꋊꄉꄡꑟ.`,
       removeTerminalConfirm: (provider, command) =>
@@ -1001,7 +1001,7 @@ export const ii = defineLocale({
       postSetupErrorMessage: step => `${step} ꁱꄉꌠ ꉜ。`,
       postSetupFailed: step => `${step} ꌬꇁ ꃅꀋꉆ`,
       webSearchActive: backend => `ꎹꄷ：${backend}`,
-      webExtractActive: backend => `提取: ${backend}`,
+      webExtractActive: backend => `Extract: ${backend}`,
       webCapabilitySelectedMessage: (provider, capability) => `${provider} ꌬꐛꀐꇬ ꑴꇬ ${capability} ꌬꌠꉬ。`,
       failedSelectCapability: provider => `${provider} ꌸꄉꀋꄐ`,
       modelCount: count => `${count} ꑌꄻ${count === 1 ? '' : 's'}`,
@@ -1140,7 +1140,7 @@ export const ii = defineLocale({
       scanFailed: 'ꇬꎭꄿꁧ ꌺꐚ ꃅꋮ',
       searchFailed: 'ꎭꃅ ꌺꐚ ꃅꋮ',
       resultCount: (count, ms) => `${count} ꎷꐙꌠ${count === 1 ? '' : 's'}${ms !== null ? ` in ${ms}ms` : ''}`,
-      timedOut: sources => `超时: ${sources}`,
+      timedOut: sources => `Timed out: ${sources}`,
       findings: count => `${count} ꎷꐙꌠ${count === 1 ? '' : 's'}`,
       installStarted: name => `${name} ꌸꄉꄉ...`,
       uninstallStarted: name => `${name} ꁎꄉ...`
@@ -1168,7 +1168,7 @@ export const ii = defineLocale({
     archive: 'ꀊꎭ',
     sortAlpha: 'ꁱꂷꂴꄉꉬꄿ',
     toolsetsEnabled: (enabled, total) => `${enabled}/${total} ꌤꃅꈐꏭ ꁱꅐꀐ。`,
-    configureToolset: label => `配置 ${label}`,
+    configureToolset: label => `Configure ${label}`,
     toggleToolset: label => `${label} ꃅꌸꇐꂷꏾ ꁬꇁꁬꄉ`,
     appliesToNewSessions: name => `${name} ꀊꏀꉉꇬꇬꌬꅐꄡꐛꌠꉬ。`,
     failedToUpdate: name => `${name} ꌸꆕꀋꄐ`,
@@ -1240,7 +1240,7 @@ export const ii = defineLocale({
     files: 'ꃅꈭꐚ',
     ageNow: 'ꄿ',
     moreFiles: count => `ꁱꂷ ꀉꁁ +${count}`,
-    delegation: index => `委托 ${index}`,
+    delegation: index => `Delegation ${index}`,
     workers: count => `${count} ꇐꃅꊿ`,
     workersActive: count => `${count} ꃅꐛ`,
     agentsCount: count => `${count}${count === 1 ? 'agent' : 'agents'}`,
@@ -1464,7 +1464,7 @@ export const ii = defineLocale({
     startInBranch: branch => `${branch} ꇬ ꉉꐬ ꀉꆨ`,
     openamerActiveSessions: (version, count) => `OpenAmer ${version} · ꉉꐬ ꃅꐥ ${count}`,
     days: count => `${count} ꑍ`,
-    actualCost: cost => `实际 ${cost}`,
+    actualCost: cost => `actual ${cost}`,
     noUsage: period => `ꉈꑴ ꑍ ${period} ꈬꇬ ꀋꌤꃅꀋꐥꌐ。`,
     actions: count => `${count} ꎬꄜ`
   },
@@ -1627,10 +1627,10 @@ export const ii = defineLocale({
         help: 'ꌠꂷꃅꈴꇤ signal-cli REST ꋡꏦꎭꌠ URL.'
       }
     },
-    advanced: count => `高级 (${count})`,
-    clearField: key => `清除 ${key}`,
-    enableAria: name => `开启 ${name}`,
-    disableAria: name => `关闭 ${name}`,
+    advanced: count => `Advanced (${count})`,
+    clearField: key => `Clear ${key}`,
+    enableAria: name => `Enable ${name}`,
+    disableAria: name => `Disable ${name}`,
     platformEnabled: name => `${name} ꇖꊭꀐ`,
     platformDisabled: name => `${name} ꄡꃅꀐ`,
     setupSaved: name => `${name} ꄐꄉꌠ ꁱꄉꀐ`,
@@ -1679,9 +1679,9 @@ export const ii = defineLocale({
       github_comment: 'GitHub ꀨꂷ',
       log: 'ꇁꑠ',
       email: 'ꀤꌠꏣ',
-      telegram: 'ꄻꇐꄻꆿꁧ',
-      discord: 'ꄓꌠꆿ',
-      slack: 'ꌩꇁꈌ'
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack'
     },
     fieldDescription: 'ꀻꌠꁱꂷ',
     fieldDescriptionPlaceholder: 'ꃅꉻꉻꌺ ꂷꂷꄂꌠꈧꌠꁧꌠꐯꌺ',
@@ -1801,9 +1801,9 @@ ${mode} ꄓꈋꌠ ꉘꐨꄉꇬꆀ，ꍈꀋꁱ。`,
     deliveryLabels: {
       local: 'ꃅꑠꀕ',
       email: 'ꄓꇸꌋꃀ',
-      telegram: 'ꄂꇖꄂꀋꇁꌠ',
-      discord: 'ꄂꅇꄂꅇ',
-      slack: 'ꌠꇁꀋꌠ'
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack'
     },
     days: {
       '0': 'ꆏꑍꑭ',
@@ -2220,7 +2220,297 @@ ${mode} ꄓꈋꌠ ꉘꐨꄉꇬꆀ，ꍈꀋꁱ。`,
     attachments: count => `${count} ꉹꇐꁱꂷ${count === 1 ? '' : 's'}`,
     previewLabel: label => `ꋍꃅꁖ ${label}`,
     couldNotPreview: label => `${label} ꉜꎃꀋꉆ`,
-    removeAttachment: label => `${label} ꉱꃅ`
+    removeAttachment: label => `${label} ꉱꃅ`,
+    promptLab: {
+      title: 'Prompt lab',
+      description: 'Search, browse by topic, or save your own prompts.',
+      searchPlaceholder: 'Find prompts',
+      saved: 'Saved prompts',
+      savedEmpty: 'No saved prompts yet',
+      topicsTitle: '主题',
+      showLess: 'Show less',
+      showMore: 'Show more',
+      filterAll: '全部',
+      filterCore: 'OpenAmer',
+      filterOwn: '我的',
+      empty: 'No prompt matches',
+      emptyHint: 'Pick another topic or clear the search.',
+      newPrompt: 'New prompt',
+      newPromptTitle: '标题',
+      newPromptBody: 'Prompt text with [placeholders]',
+      savePrompt: 'Save prompt',
+      cancelPrompt: '取消',
+      bookmark: 'Bookmark prompt',
+      unsavePrompt: 'Remove bookmark',
+      removePrompt: 'Delete prompt',
+      suggestedByCore: 'Suggested by OpenAmer',
+      createdByYou: 'Created by you',
+      insertHint: 'on a prompt inserts it into the composer',
+      topics: {
+        analyze: '分析',
+        ask: '询问',
+        assist: '协助',
+        followUp: '跟进',
+        code: 'ꈿꃀ',
+        create: '创建',
+        edit: '编辑',
+        learn: '学习',
+        optimize: '优化',
+        personalize: 'ꊿꃅ',
+        prepare: 'ꇁꌠ',
+        troubleshoot: 'Troubleshoot'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Compare AI-assisted analysis with manual analysis for [purpose]: strengths, blind spots, and which method wins for which case.',
+          title: 'ꌠꌠꌠ ꌠꌠꌠ ꌠꌠꌠ'
+        },
+        'compare-options': {
+          body: 'ꌠꌠꌠ ꌠꌠꌠ ꌠꌠꌠ ꌠꌠꌠ ꌠꌠꌠ',
+          title: 'ꌠꌠꌠ ꌠꌠꌠ ꌠꌠꌠ'
+        },
+        'compare-history': {
+          body: 'ꌠꌠꌠ ꌠꌠꌠ ꌠꌠꌠ ꌠꌠꌠ',
+          title: '9 ꌠꌠꌠ'
+        },
+        'summarize-differences': {
+          body: '10 ꌠꌠꌠ',
+          title: '11 ꌠꌠꌠ'
+        },
+        'root-cause': {
+          body: '12 ꌠꌠꌠ',
+          title: 'ꌠꏝꌠꏝꌠꏝ'
+        },
+        'measure-claim': {
+          body: 'ꌠꏝꌠꏝꌠꏝ',
+          title: 'ꌠꏝꌠꏝꌠꏝ'
+        },
+        'clarify-scope': {
+          body: 'ꌠꏝꌠꏝꌠꏝ',
+          title: 'ꌠꌠꌠ ꌠꌠꌠ'
+        },
+        'challenge-assumptions': {
+          body: 'ꌠꌠꌠ [area] ꌠꌠꌠ ꌠꌠꌠ ꌠꌠꌠ',
+          title: 'ꌠꌠꌠ ꌠꌠꌠ'
+        },
+        'whats-missing': {
+          body: 'ꌠꌠꌠ [goal] ꌠꌠꌠ ꌠꌠꌠ ꌠꌠꌠ',
+          title: 'What is still missing'
+        },
+        'decision-record': {
+          body: 'Write a short decision record for [decision]: context, options considered, choice, consequences, and what would reverse it.',
+          title: 'Write a decision record'
+        },
+        'second-opinion': {
+          body: 'Act as a skeptical reviewer of [plan or code]. Where would you bet it breaks first, and what is the cheapest guard against that?',
+          title: 'Cyp a ndo ndop su'
+        },
+        'plan-my-day': {
+          body: 'Zzur hngop dduo ndo hni dduo bo ddo, cyp su dduo ngo ndo ndo, cyp a ndo su ga.',
+          title: 'Dduo ngo ndo'
+        },
+        'summarize-thread': {
+          body: 'Zzaw hni go: cyp su zzit, hngop ndo su, cyp a ndo ndo. Ndo 150 yyp ndo hmat.',
+          title: 'Zzaw hni go'
+        },
+        'draft-reply': {
+          body: 'Dduo a [message] go ngo go: ddo, jjie, hngop yyr. Suo yi ngo hnggo cyp a ngo.',
+          title: 'Dduo a go'
+        },
+        checklist: {
+          body: 'Hnyi [goal] su zzur yyr, mu yi yyr cyp a chop dduo, hngop a ndo ga hngop jjie.',
+          title: 'ꑍꇁꑠ ꀨꎭꂷ ꑭꌠꑳ'
+        },
+        'meeting-notes': {
+          body: 'ꑍꇁꑠ ꑘꌠꑳ ꀨꎭꂷ ꇖꌠꑳ ꑠꑳ ꀤꑠ ꃀꌠꑳ ꑠꑳ ꁧꌠꑳ ꑭꌠꑳ ꑍꇁꑠ ꁧꑘꌠꑳ ꑭꌠꑳ',
+          title: 'ꑘꌠꑳ ꀨꎭꂷ ꇖꌠꑳ'
+        },
+        'resume-work': {
+          body: 'ꑍꇖꌠꑳ ꀤꌠꑳ ꑍꌠꑳ ꀨꎭꂷ ꌋꑠ ꇬꌠ ꑍꇁꑠ ꃅꀉ ꁧꌠꑳ ꑍꌠꑳ ꁧꇖꌠꑳ ꑭꌠꑳ ꀨꎭꂷ ꃀꌠꑳ',
+          title: 'ꃅꀉ ꑍꌠꑳ ꁧꌠꑳ ꀨꎭꂷ ꃀꌠꑳ'
+        },
+        'find-open-todos': {
+          body: 'ꑍꇖꌠꑳ ꀤꌠꑳ ꑍꌠꑳ ꀨꎭꂷ ꌋꑠ TODO ꑠꑳ FIXME ꑠꑳ ꁧꌠꑳ ꑭꌠꑳ ꀨꎭꂷ ꇖꌠꑳ ꑠꑳ ꇁꑠ ꑍꇁꑠ ꁧꌠꑳ ꑭꌠꑳ ꑠꑳ ꀉꌠꑳ',
+          title: 'ꌋꑠ ꁧꌠꑳ ꑭꌠꑳ'
+        },
+        'recap-session': {
+          body: 'ꑍꌠꑳ ꁧꌠꑳ ꀨꎭꂷ [topic] ꑠꑳ ꇁꑠ ꑍꇁꑠ ꀨꎭꂷ ꑍꌠꑳ ꑠꑳ ꇬꌠꑠ ꑍꇁꑠ ꀨꎭꂷ ꁧꌠꑳ ꑭꌠꑳ ꑠꑳ ꌋꑠ ꇖꌠꑳ',
+          title: 'ꑍꌠꑳ ꁧꌠꑳ ꀨꎭꂷ ꇁꑠ ꑍꇁꑠ'
+        },
+        'catch-up-changes': {
+          body: 'ꀨꎭꂷ ꌋꑠ ꇁꑠ ꑍꇁꑠ [date or commit] ꑠꑳ ꑍꌠꑳ ꀨꎭꂷ ꇖꌠꑳ ꑠꑳ ꇁꑠ ꑍꇁꑠ ꑠꑳ ꁧꌠꑳ ꑭꌠꑳ ꑠꑳ ꀉꌠꑳ',
+          title: 'ꌠꌶꌶꌠꌶ'
+        },
+        'restore-context': {
+          body: 'ꌠꌶꌶꌠꌶꌠꌶꌶꌠꌶ',
+          title: 'ꌠꌶꌶꌠꌶꌠꌶ'
+        },
+        'code-review': {
+          body: 'ꌠꌶꌶꌠꌶꌠꌶꌶꌠꌶꌠꌶ',
+          title: 'ꌠꌶꌶꌠꌶꌠꌶ'
+        },
+        'implementation-plan': {
+          body: 'ꌠꌶꌶꌠꌶꌠꌶꌶꌠꌶꌠꌶꌠꌶ',
+          title: 'ꌠꌶꌶꌠꌶꌠꌶ'
+        },
+        'explain-this': {
+          body: 'ꌠꌶꌶꌠꌶꌠꌶꌶꌠꌶꌠꌶ',
+          title: 'ꌠꌶꌶꌠꌶꌠꌶ'
+        },
+        'write-tests': {
+          body: 'ꌠꌶꌶꌠꌶꌠꌶꌶꌠꌶꌠꌶꌠꌶ',
+          title: 'ꌠꌶꌶꌠꌶꌠꌶ'
+        },
+        'find-bug': {
+          body: 'ꌠꌶꌶꌠꌶꌠꌶꌶꌠꌶꌠꌶꌠꌶ',
+          title: 'ꌠꌶꌶꌠꌶꌠꌶ'
+        },
+        'tighten-diff': {
+          body: 'ꌠꌶꌶꌠꌶꌠꌶꌶꌠꌶꌠꌶꌠꌶ',
+          title: 'ꌠꌶꌶꌠꌶꌠꌶ'
+        },
+        'scaffold-feature': {
+          body: 'ꌠꌶꌶꌠꌶꌠꌶꌶꌠꌶꌠꌶꌠꌶ',
+          title: 'ꌠꌶꌶꌠꌶꌠꌶ'
+        },
+        'write-readme': {
+          body: 'ꌠꌶꌶꌠꌶꌠꌶꌶꌠꌶꌠꌶꌠꌶ',
+          title: 'ꌠꌶꌶꌠꌶꌠꌶ'
+        },
+        'api-endpoint': {
+          body: 'ꌠꌶꌶꌠꌶꌠꌶꌶꌠꌶꌠꌶꌠꌶ',
+          title: 'ꌠꌶꌶꌠꌶꌠꌶ'
+        },
+        'ui-component': {
+          body: 'ꌠꌶꌶꌠꌶꌠꌶꌶꌠꌶꌠꌶꌠꌶ',
+          title: 'ꌠꌶꌶꌠꌶꌠꌶ'
+        },
+        'sample-data': {
+          body: 'ꌠꌶꌶꌠꌶꌠꌶꌶꌠꌶꌠꌶꌠꌶ',
+          title: 'ꌠꌶꌶꌠꌶꌠꌶ'
+        },
+        'rename-across': {
+          body: 'ꇁꑠ [old name] ꀨꎭꂷ [new name] ꑠꑳ ꑍꌠꑳ ꀨꎭꂷ ꌋꑠ ꇖꌠꑳ ꑠꑳ ꁧꌠꑳ ꑭꌠꑳ ꑠꑳ ꀉꌠꑳ ꑠꑳ ꌋꑠ ꑭꌠꑳ ꇁꑠ ꇖꌠꑳ ꀨꎭꂷ ꑍꌠꑳ',
+          title: 'ꇁꑠ ꑍꌠꑳ ꀨꎭꂷ ꇖꌠꑳ ꑠꑳ ꑍꌠꑳ ꀨꎭꂷ ꇁꑠ ꑍꇁꑠ'
+        },
+        'extract-function': {
+          body: 'Hnyi [block] su a suo yi dduo, cyp a chop dduo. Dduo hni hmat, cyp a ndo su ga.',
+          title: 'Hnyi a dduo'
+        },
+        'migrate-api': {
+          body: 'Hnyi [call site] su [new API]. Zzur mu su dduo hmat, mu yi cyp a chop dduo.',
+          title: 'Hnyi su ndo API'
+        },
+        'update-deps': {
+          body: 'Update [dependency] to the newest compatible version, run the checks, and report what broke with the diff that fixed it.',
+          title: 'Update dependencies'
+        },
+        'format-pass': {
+          body: 'Run the formatter on [path] as a separate commit so the next real change is readable. Prove the diff is formatting only.',
+          title: 'Formatter-only pass'
+        },
+        'tour-codebase': {
+          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
+          title: 'Tour the codebase'
+        },
+        'teach-concept': {
+          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
+          title: 'Teach me the concept'
+        },
+        'trace-dataflow': {
+          body: 'Trace [value] from where it enters the system to where it is stored and rendered. Name each hop by file and function.',
+          title: 'Trace the data flow'
+        },
+        'quiz-me': {
+          body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
+          title: 'Quiz me'
+        },
+        'reading-list': {
+          body: 'ꀀꀁꀂ [topic] ꀃꀄ',
+          title: 'ꀅꀆꀇ'
+        },
+        'profile-hotpath': {
+          body: 'ꀈꀉꀊ [path or function] ꀋꀌ ꀍꀎ',
+          title: 'ꀏꀐꀑ'
+        },
+        'reduce-tokens': {
+          body: 'ꀒꀓꀔ [prompt or request] ꀕꀖ',
+          title: 'ꀗꀘꀙ'
+        },
+        'cache-plan': {
+          body: 'ꀚꀛꀜ [call] ꀝꀞ ꀟꀠ',
+          title: 'ꀡꀢꀣ'
+        },
+        'query-tuning': {
+          body: 'ꀤꀥꀦ [query] ꀧꀨ',
+          title: 'ꀩꀪꀫ'
+        },
+        'bundle-size': {
+          body: 'ꀬꀭꀮ [bundle] ꀯꀰ [size] ꀱꀲ',
+          title: 'ꀳꀴꀵ'
+        },
+        'set-tone': {
+          body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
+          title: 'Set the tone'
+        },
+        'set-format': {
+          body: 'Answer with the result first, then at most three supporting lines. No preamble, no summary at the end.',
+          title: 'Set the answer format'
+        },
+        'define-boundaries': {
+          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
+          title: 'Define do and do not'
+        },
+        'remember-context': {
+          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
+          title: 'Remember this context'
+        },
+        'explain-my-style': {
+          body: 'Read my last messages and describe my working style in five points, then tell me what you should change to fit it.',
+          title: 'Read my style'
+        },
+        'release-checklist': {
+          body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
+          title: 'Release checklist'
+        },
+        'migration-plan': {
+          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
+          title: 'Migration plan'
+        },
+        'test-plan': {
+          body: 'Write the test plan for [feature]: the cases that matter, one test each, and which one you would write first.',
+          title: 'Test plan'
+        },
+        'risk-register': {
+          body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
+          title: 'Risk register'
+        },
+        'rollback-plan': {
+          body: 'Write the rollback plan for [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
+          title: 'Rollback plan'
+        },
+        'debug-repro': {
+          body: 'Build the smallest reproduction of [bug] and show it failing. No fix before the repro is reliable.',
+          title: 'Build a reproduction'
+        },
+        'read-stacktrace': {
+          body: 'Read this stack trace, name the first frame that belongs to us, and say what state the code was in at that point.',
+          title: 'Read the stack trace'
+        },
+        'flaky-test': {
+          body: 'Find out why [test] is flaky: is it timing, shared state or the environment? Report the evidence, then fix the cause.',
+          title: 'Tame a flaky test'
+        },
+        'env-diff': {
+          body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
+          title: 'Compare environments'
+        },
+        'recover-state': {
+          body: 'ꀋꇗꑌ ꀃꌺꂷ: [ꑘꃅꌠ]. ꀋꇗꑳ ꀑꌠꂷ ꀋꇗꑌ ꀑꁧꂷ, ꀋꇬꌠꂷ ꀑꌠꂷ, ꀑꌠꂷ ꀑꁧꂷ ꀋꇗꑳꂷ ꀑꌠꂷ ꀋꇗꑌ ꀑꁧꂷ ꀑꌠꂷ ꀋꇗꑌ ꀑꁧꂷ.',
+          title: 'ꀃꌺꂷ ꀋꇗꑌ ꀑꌠꂷ'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'ꌺꏣꑘ',
@@ -3390,7 +3680,7 @@ ${mode} ꄓꈋꌠ ꉘꐨꄉꇬꆀ，ꍈꀋꁱ。`,
     agents: 'ꀉꁍ',
     artifacts: 'ꂭꃅ',
     keybinds: 'ꅇꃀꈌꁏ',
-    about: '关于 OpenAmer',
+    about: 'About OpenAmer',
     search: 'ꌠꑟ',
     language: '语言',
     theme: '主题',

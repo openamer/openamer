@@ -1778,7 +1778,297 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     attachments: count => `${count} sephutheloana${count === 1 ? '' : 's'}`,
     previewLabel: label => `Ponelopele ${label}`,
     couldNotPreview: label => `Ha ho khonehe ho sheba pele ${label}`,
-    removeAttachment: label => `Tlosa ${label}`
+    removeAttachment: label => `Tlosa ${label}`,
+    promptLab: {
+      title: 'Lab ea litšusumetso',
+      description: 'Batla, hlahloba ka sehlooho, kapa boloka litšusumetso tsa hao.',
+      searchPlaceholder: 'Fumana litšusumetso',
+      saved: 'Litšusumetso tse bolokiloeng',
+      savedEmpty: 'Ha ho litšusumetso tse bolokiloeng hajoale',
+      topicsTitle: 'Lihlooho',
+      showLess: 'Bontša tse fokolang',
+      showMore: 'Bontša tse ngata',
+      filterAll: 'Kaofela',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Tsa ka',
+      empty: 'Ha ho litšusumetso tse lumellanang',
+      emptyHint: 'Khetha sehlooho se seng kapa hlakola patlisiso.',
+      newPrompt: 'Tšusumetso e ncha',
+      newPromptTitle: 'Sehlooho',
+      newPromptBody: 'Mongolo oa tšusumetso o nang le [libaka tsa ho emela]',
+      savePrompt: 'Boloka tšusumetso',
+      cancelPrompt: 'Hlakola',
+      bookmark: 'Tšoaea tšusumetso',
+      unsavePrompt: 'Tlosa letšoao',
+      removePrompt: 'Phimola tšusumetso',
+      suggestedByCore: 'E sisintsoeng ke OpenAmer',
+      createdByYou: 'E entsoeng ke uena',
+      insertHint: 'ho tšusumetso ho e kenya sebakeng sa ho ngola',
+      topics: {
+        analyze: 'Sekaseka',
+        ask: 'Botsa',
+        assist: 'Thusa',
+        followUp: 'Latela',
+        code: 'Khoutu',
+        create: 'Theha',
+        edit: 'Fetola',
+        learn: 'Ithuta',
+        optimize: 'Ntlafatsa',
+        personalize: 'Iketsetse',
+        prepare: 'Lokisetsa',
+        troubleshoot: 'Rarolla mathata'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Bapisa tlhahlobo e thusoang ke AI le tlhahlobo ea matsoho bakeng sa [purpose]: matla, mefokolo e sa bonoeng, le hore na ke mokhoa ofe o hlolang nyeoeng efe.',
+          title: 'Bapisa AI le tlhahlobo ea matsoho'
+        },
+        'compare-options': {
+          body: "Thathamisa melemo le mathata a [Option A] le [Option B] bakeng sa [project] ka litekanyetso tse tšoanang, ebe u khothaletsa e le 'ngoe le lebaka.",
+          title: 'Lekanya likhetho A le B'
+        },
+        'compare-history': {
+          body: "Bapisa kamoo [projects or approaches] li sebelitse kateng nakong ea [time range] 'me u ntše lithuto tse ntseng li sebetsa.",
+          title: "Bapisa ts'ebetso ea nakong e fetileng"
+        },
+        'summarize-differences': {
+          body: 'Akharetsa liphapang tsa bohlokoa pakeng tsa [tool 1] le [tool 2] bakeng sa [use case] ka tafole: bokhoni, litšenyehelo, boiteko, kotsi.',
+          title: 'Akharetsa liphapang tsa lisebelisoa'
+        },
+        'root-cause': {
+          body: "Hlahloba [symptom] 'me u arole sesosa sa motheo ho phello e ka thoko. Bakeng sa khopolo e 'ngoe le e 'ngoe, bolela teko e tla e bontša e le leshano.",
+          title: 'Arola sesosa le matšoao'
+        },
+        'measure-claim': {
+          body: "Polelo ea ka ke [claim]. Hlalosa tekanyo e tobileng e tla e paka kapa e bontše hore e fosahetse, ebe u e phetha 'me u tlalehe palo.",
+          title: 'Fetola polelo hore e be tekanyo'
+        },
+        'clarify-scope': {
+          body: 'Pele u kenya [task] tšebetsong, mpotse lipotso tse hlano tseo likarabo tsa tsona li ka fetolang moralo haholo.',
+          title: 'Hlakisa pele u haha'
+        },
+        'challenge-assumptions': {
+          body: 'Thatohali ea bohle baeletsi tseo qoano e etsang ka [area]. Lebisa tse netiseng le tse e nang leheto.',
+          title: 'Bula bilekele tse patilo'
+        },
+        'whats-missing': {
+          body: 'Ke eng e sa hokeng hore re bitsa [goal] ho fetsa? Bolisa likha tsa bopaki, liteko, litokomane le ho sebetsana ha lintho tse foseng ka letsoana.',
+          title: 'Ke eng e sa hokeng'
+        },
+        'decision-record': {
+          body: 'Ngola rekoto e khutšoane ea kamefelo ea [decision]: maemo, maphato a neng a ntlhatsoa, khetho, tšusumetso, le seo se ka pholotla.',
+          title: 'Ngola rekoto ea kamefelo'
+        },
+        'second-opinion': {
+          body: "Betsa joalo ka moqeqehi o nang le skepticism ea [plan or code]. U ka etsa bet eo e ka robong teng pele, 'me e na e le mokotlo o tlhokomohali o ka ba leqhubi?",
+          title: 'Fuya khotso ea bobong'
+        },
+        'plan-my-day': {
+          body: "Hlama mosebetsi o sa pheteng mo khojeng ena ka la tšusumetso, 'me khetha lintho tse tharo tseo ke lokela ho etsa kajeno, kaLebisong la sehlare sa ka.",
+          title: 'Rala letsatsi la ka'
+        },
+        'summarize-thread': {
+          body: "Kopanya ena konversatione: lifateko tse neng tse etswe, lipotso tse sa areng, le seo se etsahalang ka mor'a. E bolele ka mantlha a 150.",
+          title: 'Kopanya ena thoko'
+        },
+        'draft-reply': {
+          body: "Ngola karabo ea [message] ka lentsoe la ka: e khutšoane, e le facts, ho na le filler. Bolisa ntho e le 'ngole eo ke sa hloke ho bona ho tsona.",
+          title: 'Ngola karabo'
+        },
+        checklist: {
+          body: "Fetola [goal] e checklist e hlamileng, ho na le step ea ho netisa ka ntho e 'ngole, hore ho letho ho sa ka bolaa ho fetsa ntle le bopaki.",
+          title: 'Fetola ena e checklist'
+        },
+        'meeting-notes': {
+          body: "Fetola lintlha tseo ena li lintho tse neng li etsoa, ho na le mong'a le step e latohang, ebe o bole seo sa sa reng sa etsoa.",
+          title: 'Lintlha tseo ena li lintho tse neng li etsoa'
+        },
+        'resume-work': {
+          body: "Bala boemo bojoale ba khojeng ena 'me mpolella hantle hore re eme kae, ho netiseng eng, le step e le 'ngole e latohang.",
+          title: 'Tsoela moo re emeng'
+        },
+        'find-open-todos': {
+          body: 'Ebatla khojeng ena TODO, FIXME le litsela tse mofutsoa tse sa pheteng, ebe o li hlama ka kotsi.',
+          title: 'Ebatla mafetso a sa pheteng'
+        },
+        'recap-session': {
+          body: 'Kopanya noka ea mafetlo a [topic]: se neng se fetohile disk, se neng se boleloa feela, le seo se sa hloke bopaki.',
+          title: 'Kopanya noka ea mafetlo'
+        },
+        'catch-up-changes': {
+          body: "Mpolella se neng se fetohile khojeng ena [repo] tsela [date or commit], 'me a phuthahale liphetoho tsa mesebetsi le tse neng li phuthahetsoa le tse neng li hlomantshitsoa.",
+          title: 'Kutlisisa liphetofo'
+        },
+        'restore-context': {
+          body: 'Hahlela taba ea ka bakeng sa [task] ho tsoa ho repo le lintlha: se etsang, tsela eo se hlahloboang ka eona, le moo se hangata se senyehang.',
+          title: 'Khutlisa taba ea ka'
+        },
+        'code-review': {
+          body: 'Hlahloba phetofo ea hona joale bakeng sa liphoso, mehlala e hlokang tlhokomelo le liteko tse hlokang. Beha liphello ka boemo ba tsona, hammoho le faila le mola.',
+          title: 'Tlhahlobo ea khoutu'
+        },
+        'implementation-plan': {
+          body: 'Ngola moralo o mokhutšane oa tšebetso pele o ama khoutu: lifaela, tatellano ea liphetofo, likotsi, le tsela eo mohato o mong le o mong o netefatsoang ka eona.',
+          title: 'Moralo oa tšebetso'
+        },
+        'explain-this': {
+          body: 'Hlalosa hore na sena se sebetsa joang mme u ntlhahise lifaela tsa bohlokoa: ntlha ea qalo, letsela la data, le karolo e sa bonahaleng habonolo.',
+          title: 'Hlalosa khoutu ena'
+        },
+        'write-tests': {
+          body: 'Ngola liteko tseo phetofo ena e li hlokang, ho kenyelletsa le eona e seng e hloleha pele ho lokisoa. Li tsamaise mme u bontše liphello.',
+          title: 'Ngola liteko tse hlokang'
+        },
+        'find-bug': {
+          body: "Fumana lebaka la hore na [symptom] le etsahala hobane'boang. Bopa tlhahlobo e le 'ngoe ka nako, e netefatse kapa e hlole ka tekolo, mme feela kamora moo u fetole khoutu.",
+          title: 'Fumana phoso'
+        },
+        'tighten-diff': {
+          body: 'Fokotsa phetofo ena ho fihlela e ba diff e nyane ka ho fetisisa e rarollang bothata. Thataletsa se nkaang hōle le lebaka la tsona.',
+          title: 'Boloka diff e nyane'
+        },
+        'scaffold-feature': {
+          body: "Hahla [feature] ho tloha qalong ho fihlela qetellong: mohlala oa data, ntlha ea qalo, liteko le litokomane. Fana ka lebitso la faila e 'ngoe le e 'ngoe eo u e hlahisang.",
+          title: 'Hahla feature'
+        },
+        'write-readme': {
+          body: 'Ngola README bakeng sa projekto ena: se etsang, tsela ea ho e tsamaisa, tsela ea ho netefatsa hore e sebetsa, le litakolo tse tsebahalang.',
+          title: 'Ngola README'
+        },
+        'api-endpoint': {
+          body: 'Eketsa endpoint bakeng sa [resource]: route, tlhahlobo, mehlala ea liphoso le tekolo ka morao ao. Latela mekhoa e seng e le teng.',
+          title: 'Eketsa endpoint'
+        },
+        'ui-component': {
+          body: 'Hahla [component] ka lisebelisoa tse seng e le teng: boemo ba ho loading, bo a khaa, phoso le bo tletseng, hammoho le phapang ea keyboard.',
+          title: 'Hahla component ea UI'
+        },
+        'sample-data': {
+          body: 'Hlahisa data ea mehlala e nang le nnete bakeng sa [entity]: mela ea 20 e bontšang mehlala e hlokang tlhokomelo eo UI e lokelang ho e mamella.',
+          title: 'Hlahisa data ea mehlala'
+        },
+        'rename-across': {
+          body: 'Fetola [old name] ho [new name] khafetsa moo e sebelisoang, ho kenyeletsoa lipatlisiso, litlhaloso le config. Bontša lelokeho pele ho lokisa.',
+          title: 'Fetola khafetsa ho codebase.'
+        },
+        'extract-function': {
+          body: "Khetha [block] ho function e lebitsoeng le lipatlisiso. Boloka boiphihlelo bo le bo le 'ngoe 'me bolele ka hobane lebitso le le nepahetseng.",
+          title: 'Khetha function.'
+        },
+        'migrate-api': {
+          body: "Hlela [call site] ho [new API]. Leka phapang eohle ea boiphihlelo 'me u e kopanye le lipatlisiso.",
+          title: 'Hlela ho API e ncha.'
+        },
+        'update-deps': {
+          body: "Nqafatsa [dependency] ho boemo bo bocha bo lebohong, phethahatsa liphetoho, 'me u ngolise seo se se lehlakileng ka diff e e lokisitsoeng.",
+          title: 'Nqafatsa dependencies.'
+        },
+        'format-pass': {
+          body: 'Phethahatsa formatter ho [path] e le commit e e fapaneng hore phetoho e latelang e be e le bonolo ho o bala. Bontša diff e le formatting feela.',
+          title: 'Pass e le formatting feela.'
+        },
+        'tour-codebase': {
+          body: "Nka leeto la ho bala le codebase: difaele tse hlano tse hlalosa haholo, ka tsela e nepahetseng, ka mola o le 'ngoe.",
+          title: 'Nka leeto la codebase.'
+        },
+        'teach-concept': {
+          body: "Fetola [concept] ho tloha seo ke se se lebohong ka [related thing], ka mohlala o le 'ngoe o o sebetsang le mohlala o le 'ngoe o o le 'ngoe.",
+          title: 'Fetola concept.'
+        },
+        'trace-dataflow': {
+          body: 'Leka [value] ho tloha moo e kenang ho sistimi ho ea moo e bolokilwego le e hlahisitsoeng. Hlalosa hop eohle ka faele le function.',
+          title: 'Leka hohala data.'
+        },
+        'quiz-me': {
+          body: "Kopa lipotso tsa [topic] ka lipotso tse hlano tse ekang, 'me u hlalose lipotso tseo ke li lehlang.",
+          title: 'Kopa lipotso.'
+        },
+        'reading-list': {
+          body: "Nka lisi e khuts'o ea ho bala ka [topic]: litaba tsa pele, e le e e araba le e e se se araba.",
+          title: 'Bua lisi ea ho bala.'
+        },
+        'profile-hotpath': {
+          body: "Phatlalatsa [path or function] 'me u hlalose litšenyehelo tse tharo tsa pele ka palo. Ha u fetole ho fihlela phetoho e e lehlakileng.",
+          title: 'Phatlalatsa hot path.'
+        },
+        'reduce-tokens': {
+          body: 'Khetha theko ea token ea [prompt or request] ka haufi ntle le ho lahleheloa karolo e e fetang karabo. Bontša pele le ka morago.',
+          title: 'Khetha theko ea token.'
+        },
+        'cache-plan': {
+          body: "Lahla cache bakeng sa [call]: phatlalatso, ho sephutha, risk ea ho se leboha le lipatlisiso tse li bonts'a hore ho se leboha ho se ke ho etsahala.",
+          title: 'Fumana kaese'
+        },
+        'query-tuning': {
+          body: "Fumana [query] ho potebela mofuta oo re o bonts'a moralo ka moro. Haeba moralo o sa fetole, bua joalo o eme.",
+          title: 'Lula query'
+        },
+        'bundle-size': {
+          body: 'Hlalosa se etseng [bundle] ho holo ka [size] ebe u e tlosa ntle le ho fetola mesebetsi. Proofa phetoho ya boholo.',
+          title: 'Fokotseha bundle'
+        },
+        'set-tone': {
+          body: 'Ho tloha hajoale araba ka [tone, e.g. blunt and short]. Boloka khodo le commits ka Seeseme.',
+          title: 'Beha tone'
+        },
+        'set-format': {
+          body: 'Araba ka sephetho pele, ebe o lateloe ke mantsheo a mang le a mangata a tšehetsang. Ha ho preamble, ha ho summary qalong.',
+          title: 'Beha sebopeho sa karabo'
+        },
+        'define-boundaries': {
+          body: 'Hopola melao ena bakeng sa moro oo: kamehla [do this], esale [do that]. Etsa tsona e sa kope.',
+          title: 'Hlalosa ua etsang le ua sa etsang'
+        },
+        'remember-context': {
+          body: 'Boloka ena e le context e tšidurudur: [fact]. E sebedise ka sesesione tsa tšebo e sa kope.',
+          title: 'Hopola context ena'
+        },
+        'explain-my-style': {
+          body: 'Bula melao ea ka morao oo mme o hlalose mokhoa oa ka o mosebetsi ka lintho tse hleng, ebe o mpolelle hore uo lokolo ho etsa joalo.',
+          title: 'Bula mokhoa oa ka'
+        },
+        'release-checklist': {
+          body: 'Ngola checklist ea release bakeng sa [version]: na ho etsahetseng, na ho romelo, na ho phatlatswa, le trigger ea rollback.',
+          title: 'Checklist ea release'
+        },
+        'migration-plan': {
+          body: 'Ngola moralo oa phallo bakeng sa [change]: taelo ea mehato, na ho etsang habeli ka mokotlo, le ho etsa joalo ho hlahlobo boemong bo bong.',
+          title: 'Moralo oa phallo'
+        },
+        'test-plan': {
+          body: 'Ngola moralo oa tlhokomelo bakeng sa [feature]: litse tse tlang, test e mong ka e mong, le eo u ka e ngola pele.',
+          title: 'Moralo oa tlhokomelo'
+        },
+        'risk-register': {
+          body: 'Lisbatho lithoto tsa [plan] le bokahol, tšusumetso le signale e tlhaseho e e tloholo ka e mong.',
+          title: 'Kopano ea lithoto'
+        },
+        'rollback-plan': {
+          body: "Ngola moralo oa rollback bakeng sa [change]: mehato e khahlisetseng ea ho boela, data eo u lokolo ho e boloka, le ho etsa joalo ho bonts'a hore rollback e atlehile.",
+          title: 'Moralo oa rollback'
+        },
+        'debug-repro': {
+          body: "Haha mohlala o monyenyane ka ho fetisisa oa ho etsisa [bug] 'me u bontše hore oa hloleha. Ha ho tokiso pele mohlala oa ketsiso o tšepahala.",
+          title: 'Haha mohlala oa ketsiso'
+        },
+        'read-stacktrace': {
+          body: "Bala mohala ona oa stack, bolela foreimi ea pele eo e leng ea rona, 'me u bolele hore na khoutu e ne e le boemong bofe ka nako eo.",
+          title: 'Bala mohala oa stack'
+        },
+        'flaky-test': {
+          body: 'Fumana hore na hobaneng [test] e sa tsitsa: na ke nako, boemo bo arolelanoang kapa tikoloho? Tlaleha bopaki, ebe u lokisa sesosa.',
+          title: 'Laola teko e sa tsitsang'
+        },
+        'env-diff': {
+          body: 'Bapisa tikoloho eo [thing] e sebetsang ho eona le eo e hlolehang ho eona: liphetolelo, litsela, mefuta ea tikoloho, litokelo.',
+          title: 'Bapisa tikoloho'
+        },
+        'recover-state': {
+          body: 'Boemo bona bo senyehile: [symptom]. Fumana se ntseng se le teng, etsa khopi ea sona, ebe u lokisa ka mohato o le mong o ka netefatsoang ka nako.',
+          title: 'Khutlisa boemo bo senyehileng'
+        }
+      }
+    }
   },
   statusStack: {
     agents: 'Linto',

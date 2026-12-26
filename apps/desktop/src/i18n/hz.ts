@@ -1879,6 +1879,296 @@ Sala ovahe ku landa ${mode} yomurongo.`,
         description: 'Tja oku okode nda soro okutjita na tja koma faila omanene.',
         text: 'Arikana honga oku ku tjita na tja koma faila omanene.'
       }
+    },
+    promptLab: {
+      title: 'Ovitumbeko vokuprompt',
+      description: 'Tindjara, ongoye orutjevo, kana uikambe emaprompt enawe.',
+      searchPlaceholder: 'Tindjara emaprompt',
+      saved: 'Emaprompt ekamberekwa',
+      savedEmpty: 'Hana emaprompt ekamberekwa ko',
+      topicsTitle: 'Amahito',
+      showLess: 'Tumbuka ombise',
+      showMore: 'Tumbuka ombire',
+      filterAll: 'Hike',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Enda',
+      empty: 'Hana omuprompt ufanekela',
+      emptyHint: 'Kana omhito omu dje, kana uyise indjara.',
+      newPrompt: 'Omuprompt omutjeva',
+      newPromptTitle: 'Ororo',
+      newPromptBody: 'Ororo voprompt omukwa [placeholders]',
+      savePrompt: 'Ikambe omuprompt',
+      cancelPrompt: 'Hana',
+      bookmark: 'Tanga omuprompt',
+      unsavePrompt: 'Rema omuprompt',
+      removePrompt: 'Turo omuprompt',
+      suggestedByCore: 'Opendjisilwe nOpenAmer',
+      createdByYou: 'Okavarawe nenawe',
+      insertHint: 'kuprompt kutjengere omuprompt mokupanga',
+      topics: {
+        analyze: 'Ondura',
+        ask: 'Pura',
+        assist: 'Kwatatira',
+        followUp: 'Opuatira',
+        code: 'Koda',
+        create: 'Yenda',
+        edit: 'Longisa',
+        learn: 'Ilonga',
+        optimize: 'Ondjengeka',
+        personalize: 'Ondjengere',
+        prepare: 'Yandja',
+        troubleshoot: 'Ondjengere omauviko'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: "Randisa omakongorero womayakuriro w'AI nomakongorero womake omurwa [purpose]: omasa, omahandja, nomukuma nguri mau vanga mo mukurandu kehe.",
+          title: 'Randisa AI nomakongorero womake'
+        },
+        'compare-options': {
+          body: 'Tjangurura ouwa nouvi w [Option A] na [Option B] omurwa [project] komazikamisiro kumwe, nu zikamisa imwe nomuano.',
+          title: 'Pima omukuma A na B'
+        },
+        'compare-history': {
+          body: 'Randisa oku [projects or approaches] za yenda mo [time range], nu kupa omakongorero mbu ma kara ko.',
+          title: 'Randisa omayendero wa kapita'
+        },
+        'summarize-differences': {
+          body: 'Honga omapukisiro omakuma pokati [tool 1] na [tool 2] omurwa [use case] motavela: omasa, ondjo, omakongorero, ondjara.',
+          title: 'Honga omapukisiro womatoola'
+        },
+        'root-cause': {
+          body: 'Pingurura [symptom] nu uparura omukuma womuhaka ku omukuma womurandu. Kombukurisiro kehe, ronga omakona mbu ma yanisa.',
+          title: 'Panga omukuma ku omurandu'
+        },
+        'measure-claim': {
+          body: 'Ondandaandiro yandje i [claim]. Ronga omupimo uwa mbu mau ungurisa poo mau yanisa, nu u ungurise nu u heve omunomora.',
+          title: 'Zikamisa ondandaandiro ku omupimo'
+        },
+        'clarify-scope': {
+          body: 'Kombunda ove karaisa [task], pura aami omapuriro hatano mbu maa pitisa omakoro womazikamisiro.',
+          title: 'Ronga omandja kombunda yokutunga'
+        },
+        'challenge-assumptions': {
+          body: 'Londeha konke ukatambula uyu mpande unabwela [area]. Lemu ukatambula twa ku bwepwa ukwemene, ukatambula twa kuti ba bwepwa.',
+          title: 'Bulya ukatambula twa kufumbwa'
+        },
+        'whats-missing': {
+          body: "Chintu chani chitachipula here kuti [goal] yatumbuka? Landa utundu mu zilondola, mu zing'undu, mu mbuyatata na mu kulunganya makosa.",
+          title: 'Chintu chani chitachipula'
+        },
+        'decision-record': {
+          body: 'Andika ubalilisho fupi wa kuamua [decision]: mazinga, njila zikatambula, kuamua, mbuyato, nchintu chingachitulula.',
+          title: 'Andika ubalilisho wa kuamua'
+        },
+        'second-opinion': {
+          body: "Soma onyene [plan or code] wena wa mucilazulo. Uchimwe ukachibuka kwa ubupi, nchintu nshi chitung'ulukira?",
+          title: 'Kumbana oyo mwine'
+        },
+        'plan-my-day': {
+          body: "Panga mulung'u mu mulung'u uyu mulambo mutinkula, usele zintu zitatu nzi nzimbe ukulaba lero, ndi mulandulo wa kila yimwe.",
+          title: 'Panga munsiku wangu'
+        },
+        'summarize-thread': {
+          body: 'Finya ulozi luno: kuamua kwakachitwa, mituotu ishikulu, nchintu chinguachitika. Ule munsiku wa 150 amwi.',
+          title: 'Finya ulozi luno'
+        },
+        'draft-reply': {
+          body: 'Yanda mwayana wa [message] mu lulimi lwangu: fupi, ya bwantu, ndi mwayana wamuyanda. Landa chinangwa chinatambula nchi nchimfwa.',
+          title: 'Yanda mwayana'
+        },
+        checklist: {
+          body: 'Sika [goal] mu ndandanda ya kulonganika, ukongola kwa kila kintu, kuti chintu chitachipuka kuti chitumbukwe bila zilondola.',
+          title: 'Sika ici mu ndandanda'
+        },
+        'meeting-notes': {
+          body: "Sika izi zilondola mu zintu zing'ondo, ukongola umwine n'zintu zinguza wa kila kintu, hanyima landa zintu zisakala.",
+          title: "Zilondola mu zing'ondo"
+        },
+        'resume-work': {
+          body: "Sima mulambo uyu mu hali yake ya zuba, unampe nchintu twatwampela, twa ku bwepwa, n'zintu zinguza zimo.",
+          title: 'Kula uko twatwampela'
+        },
+        'find-open-todos': {
+          body: "Tshama mulambo uyu kwa TODO, FIXME n' njila za code zisala, hanyima ranka zilongo n'chobadi.",
+          title: 'Tanda zintu zisala'
+        },
+        'recap-session': {
+          body: 'Finya uluseso lwa [topic]: chintu chichangele ku disk, chintu chingachidwa kwa amai, nchintu chichikusanyika.',
+          title: 'Finya uluseso lwa [topic]'
+        },
+        'catch-up-changes': {
+          body: 'Nshowa chintu chichangele mu repo iyi tangu [date or commit], ndi kutandika njila za kusebenza na zintu zingachangele.',
+          title: 'Kutya omaukuva'
+        },
+        'restore-context': {
+          body: 'Tonga omuhoko wange wa [task] okuza mokurepo neetoto: kutya otyi li, kutya otatestirwa, nokutya otya punda',
+          title: 'Tonga omuhoko wange'
+        },
+        'code-review': {
+          body: 'Tala omaukuva omauu omuu kutya omambo otya punda, omize otya punda nokutya oteetesto otayi punda. Paa omaukuva omauu, omutumbu nomutari',
+          title: 'Kutala okode'
+        },
+        'implementation-plan': {
+          body: 'Nyonga ondjanda ondjanda yokuimplementira ondjanda ondjanda: omatumbu, omutari womaukuva, omize nokutya ondjanda ondjanda otayi verifyirwa',
+          title: 'Ondjanda yokuimplementira'
+        },
+        'explain-this': {
+          body: 'Kutya otyi li nokutya omatumbu omatumbu: entry point, data flow, nokutya otyi li',
+          title: 'Kutya okode otyi li'
+        },
+        'write-tests': {
+          body: 'Nyonga oetesto omauu omaukuva omauu, okutya omutumbu otya punda. Run oetesto nokutya otyi li',
+          title: 'Nyonga oetesto omauu'
+        },
+        'find-bug': {
+          body: 'Tala kutya [symptom] otyi li. Tonga ondjanda ondjanda, prove ondjanda ondjanda, nokutya otyi li',
+          title: 'Tala obug'
+        },
+        'tighten-diff': {
+          body: 'Tonga omaukuva omauu omauu kutya otyi li. Paa omatumbu omauu nokutya otyi li',
+          title: 'Tonga odiff ondjanda'
+        },
+        'scaffold-feature': {
+          body: 'Scaffold [feature] end to end: data model, entry point, oetesto neetoto. Paa omatumbu omauu',
+          title: 'Scaffold feature'
+        },
+        'write-readme': {
+          body: 'Nyonga README ondjanda: kutya otyi li, kutya otayi runirwa, kutya otayi verifyirwa, nokutya omize otyi li',
+          title: 'Nyonga README'
+        },
+        'api-endpoint': {
+          body: 'Add endpoint ondjanda [resource]: route, validation, error cases nokutya oetesto otayi li. Longa omutari',
+          title: 'Add endpoint'
+        },
+        'ui-component': {
+          body: 'Build [component] nokutya otyi li: states for loading, empty, error nokutya otyi li, plus keyboard access',
+          title: 'Build UI component'
+        },
+        'sample-data': {
+          body: 'Generate sample data ondjanda [entity]: 20 rows omauu omaukuva',
+          title: 'Hanga omadata womahorera'
+        },
+        'rename-across': {
+          body: 'Hindura [old name] ku [new name] kumwe na kumwe mbu ma ungurwa, ndo omayekero, omadokumente nomazikamisiro. Ronga omukuma kombunda yokuhindura.',
+          title: 'Hindura mo codebase ayohe'
+        },
+        'extract-function': {
+          body: 'Kupa [block] ku orufunkisiro rwomazina nokuyekera. Karaisa omayendero kumwe nu heve kuna nguri ezina rawa.',
+          title: 'Kupa orufunkisiro'
+        },
+        'migrate-api': {
+          body: 'Yenda [call site] ku [new API]. Tjangurura omapukisiro womayendero ayehe nu u vare kehe omwe nokuyekera.',
+          title: 'Yenda ku API omupe'
+        },
+        'update-deps': {
+          body: 'Hindura [dependency] ku omukuma omupe mbu mau kara kumwe, ungurisa omakona, nu heve omukuma mwa handja na diff mbu wa yarura.',
+          title: 'Hindura omadependency'
+        },
+        'format-pass': {
+          body: 'Ungurisa formatter mo [path] ku commit yomurandu kokukara omahindura omanene a lese. Heve kutja diff i yomahindura wokuronga ayuhe.',
+          title: 'Okupita kwomorongisi peke'
+        },
+        'tour-codebase': {
+          body: 'Ndji yandja okurondora okulesa kwomukuma wokode: oifaila ndano mbi ma tjivisa otjinene tjawo, momuano mbu uzamo, nomuhandjo umwe ku imwe.',
+          title: 'Rondora omukuma wokode'
+        },
+        'teach-concept': {
+          body: 'Ndji honga [concept] okuzamba kwozondjivisiro ndji hiya kwaazo kwo[related thing], nombereko imwe yokuronga nomapukiro umwe.',
+          title: 'Ndji honga omuhimise'
+        },
+        'trace-dataflow': {
+          body: 'Ronda [value] okuza ku ma iya mo mokukuma nga ku ma horekwa noku yerekwa. Tja okuhinga arihe kwoifaila nokomurimo.',
+          title: 'Ronda omukuma womadata'
+        },
+        'quiz-me': {
+          body: 'Pura ndje ko[topic] nomapuro ndano nga ma karee omatoto, nu tjivisa nga hi kwaatja.',
+          title: 'Pura ndje'
+        },
+        'reading-list': {
+          body: 'Paa ondunge onandje ondjipa kombinga ya [topic]: omambo omambo ondjipa, omambo omambo ondjipa omambo omambo ondjipa.',
+          title: 'Ongura ondunge onandje'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] na pa omambo omambo ondjipa ondjipa. Kureka tjinene tjinene tjinene.',
+          title: 'Profile hot path'
+        },
+        'reduce-tokens': {
+          body: 'Kutha omambo omambo ondjipa [prompt or request] ondjipa ondjipa. Pa ondjipa ondjipa.',
+          title: 'Kutha omambo omambo'
+        },
+        'cache-plan': {
+          body: 'Design cache kombinga ya [call]: key, invalidation, staleness risk na test ondjipa.',
+          title: 'Ongura cache'
+        },
+        'query-tuning': {
+          body: 'Make [query] ondjipa na pa plan ondjipa ondjipa. Tjinene tjinene tjinene.',
+          title: 'Longisa omutanya'
+        },
+        'bundle-size': {
+          body: 'Kutja omutya [bundle] oukuva okutja [size] u kure na u kure u na okutya omutya oukuva. Longisa omutya u na okutya omutya oukuva.',
+          title: 'Kureka omutya'
+        },
+        'set-tone': {
+          body: 'Kutja mbe, hara mbe [tone, e.g. blunt and short]. Kode na commits tja mbe mEenglish.',
+          title: 'Tura omutuara'
+        },
+        'set-format': {
+          body: 'Hara omupandulo mbe, opo tja mbe omutuara uatatu. Kaari omutuara omutitari, kaari omupandulo mbe.',
+          title: 'Tura omutuara womupandulo'
+        },
+        'define-boundaries': {
+          body: 'Riririre omirambo mbe moprojeku mbe: hara [do this], kaari [do that]. Tura mbe kaari okuutura.',
+          title: 'Tura omirambo'
+        },
+        'remember-context': {
+          body: 'Tura mbe omutuara omutitari: [fact]. Tura mbe mokuutura mbe.',
+          title: 'Riririre omutuara mbe'
+        },
+        'explain-my-style': {
+          body: 'Lesa omutuara mbe opo uuture omutuara wange momepo matano, opo uuture omutuara uatara.',
+          title: 'Lesa omutuara wange'
+        },
+        'release-checklist': {
+          body: 'Nyola omutuara womupandulo wa [version]: tja mbe omutuara, tja mbe omutuara, tja mbe omutuara, na omutuara womupandulo.',
+          title: 'Omutuara womupandulo'
+        },
+        'migration-plan': {
+          body: 'Nyola ondjapa yokuatjire [change]: omutya womatjire, omutya u na okutya omutya oukuva, na okutya omutya oukuva.',
+          title: 'Ondjapa yokuatjire'
+        },
+        'test-plan': {
+          body: 'Nyola ondjapa yokuatjire [feature]: omutya u na okutya omutya oukuva, omutya u na okutya omutya oukuva, na okutya omutya oukuva.',
+          title: 'Ondjapa yokuatjire'
+        },
+        'risk-register': {
+          body: 'Longisa omutya womatjire [plan] na okutya omutya oukuva, omutya u na okutya omutya oukuva na okutya omutya oukuva.',
+          title: 'Ondjapa yomutya'
+        },
+        'rollback-plan': {
+          body: 'Nyola ondjapa yokuatjire [change]: omutya womatjire, omutya u na okutya omutya oukuva, na okutya omutya oukuva.',
+          title: 'Ondjapa yokuatjire'
+        },
+        'debug-repro': {
+          body: 'Longisa omutya womatjire [bug] na okutya omutya oukuva. Ka ri na okutya omutya oukuva.',
+          title: 'Tunga okurorera vali'
+        },
+        'read-stacktrace': {
+          body: 'Resa orupapara rwomakuma ndwi, tanga orupa rwotjitenga ndu ri rwetuye, nu hee ngunda okode i ri mu ndjira ndji.',
+          title: 'Resa orupapara rwomakuma'
+        },
+        'flaky-test': {
+          body: 'Tjivisa kutja otest [test] i na otjipuka tjike: oondando, ombango ndji ya yarisiwa poo ombango? Hinda ouatjiri, nu panga orsuka.',
+          title: 'Hunisa otest ndji ha kara ko'
+        },
+        'env-diff': {
+          body: 'Yeranisa ombango ndji [thing] i wapa mu yo na ndji i ha wapa mu yo: oongwava, oondjira, oovariabli vyombango, oompeko.',
+          title: 'Yeranisa oombango'
+        },
+        'recover-state': {
+          body: 'Ombango ndji ya puka: [symptom]. Tjivisa kutja tjike tji tji ri tjo ndoto, tji vandeka, nu panga nomukambo umwe au haka kunwa.',
+          title: 'Garurisa omurungu omutjandjuke'
+        }
+      }
     }
   },
   statusStack: {

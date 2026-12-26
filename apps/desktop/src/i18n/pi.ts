@@ -2781,6 +2781,296 @@ export const pi = defineLocale({
         description: 'ਚੁਣੀ ਹੋਈ ਕੋਡ ਕਿਵੇਂ ਕੰਮ ਕਰਦੀ ਹੈ ਦੱਸੋ ਅਤੇ ਮੁੱਖ ਫਾਈਲਾਂ ਨਾਲ ਲਿੰਕ ਕਰੋ।',
         text: 'ਕਿਰਪਾ ਕਰਕੇ ਦੱਸੋ ਇਹ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ ਅਤੇ ਮੈਨੂੰ ਮੁੱਖ ਫਾਈਲਾਂ ਦੇ ਬਿੰਦੂ ਦਿਓ।'
       }
+    },
+    promptLab: {
+      title: 'ਪ੍ਰੋਮਪਟ ਲੈਬ',
+      description: 'ਖੋਜੋ, ਵਿਸ਼ਿਆ ਅਨੁਸਾਰ ਬ੍ਰਾਊਜ਼ ਕਰੋ, ਜਾਂ ਆਪਣੇ ਪ੍ਰੋਮਪਟ ਸੰਭਾਲੋ।',
+      searchPlaceholder: 'ਪ੍ਰੋਮਪਟ ਲੱਭੋ',
+      saved: 'ਸੰਭਾਲੇ ਪ੍ਰੋਮਪਟ',
+      savedEmpty: 'ਹਾਲੇ ਕੋਈ ਸੰਭਾਲੇ ਪ੍ਰੋਮਪਟ ਨਹੀਂ',
+      topicsTitle: 'ਵਿਸ਼ੇ',
+      showLess: 'ਘੱਟ ਦਿਖਾਓ',
+      showMore: 'ਹੋਰ ਦਿਖਾਓ',
+      filterAll: 'ਸਭ',
+      filterCore: 'OpenAmer',
+      filterOwn: 'ਮੇਰੇ',
+      empty: 'ਕੋਈ ਪ੍ਰੋਮਪਟ ਨਹੀਂ ਮਿਲਿਆ',
+      emptyHint: 'ਹੋਰ ਵਿਸ਼ਾ ਚੁਣੋ ਜਾਂ ਖੋਜ ਸਾਫ਼ ਕਰੋ।',
+      newPrompt: 'ਨਵਾਂ ਪ੍ਰੋਮਪਟ',
+      newPromptTitle: 'ਸਿਰਲੇਖ',
+      newPromptBody: 'ਪ੍ਰੋਮਪਟ ਲਿਖਤ [placeholders] ਨਾਲ',
+      savePrompt: 'ਪ੍ਰੋਮਪਟ ਸੰਭਾਲੋ',
+      cancelPrompt: 'ਰੱਦ ਕਰੋ',
+      bookmark: 'ਪ੍ਰੋਮਪਟ ਬੁੱਕਮਾਰਕ ਬਣਾਓ',
+      unsavePrompt: 'ਬੁੱਕਮਾਰਕ ਹਟਾਓ',
+      removePrompt: 'ਪ੍ਰੋਮਪਟ ਮਿਟਾਓ',
+      suggestedByCore: 'OpenAmer ਦੁਆਰਾ ਸੁਝਾਇਆ ਗਿਆ',
+      createdByYou: 'ਤੁਹਾਡੇ ਵੱਲੋਂ ਬਣਾਇਆ',
+      insertHint: "ਪ੍ਰੋਮਪਟ 'ਤੇ ਕਲਿੱਕ ਕਰਨੇ ਨਾਲ ਇਹ ਕੰਪੋਜ਼ਰ ਵਿੱਚ ਪਾਇਆ ਜਾਂਦਾ ਹੈ",
+      topics: {
+        analyze: 'ਵਿਸ਼ਲੇਸ਼ ਕਰੋ',
+        ask: 'ਪੁੱਛੋ',
+        assist: 'ਸਹਾਇਤਾ',
+        followUp: 'ਅਨੁਸਰਣ',
+        code: 'ਕੋਡ',
+        create: 'ਬਣਾਓ',
+        edit: 'ਸੰਪਾਦਨ',
+        learn: 'ਸਿੱਖੋ',
+        optimize: 'ਅਨੁਕੂਲਿਤ',
+        personalize: 'ਵਿਅਕਤੀਗਤ',
+        prepare: 'ਤਿਆਰ ਕਰੋ',
+        troubleshoot: 'ਸਮੱਸਿਆ ਨਿਵਾਰਣ'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'ਮੈਨੂਅਲ ਵਿਸ਼ਲੇਸ਼ਣ ਨਾਲ AI ਦੀ ਤੁਲਨਾ ਕਰੋ'
+        },
+        'compare-options': {
+          body: '[ਪ੍ਰੋਜੈਕਟ] ਲਈ ਇੱਕੋ ਮਾਪਦੰਡਾਂ ਦੇ ਵਿਰੁੱਧ [ਵਿਕਲਪ A] ਅਤੇ [ਵਿਕਲਪ B] ਦੇ ਫਾਇਦੇ ਅਤੇ ਨੁਕਸਾਨਾਂ ਦੀ ਸੂਚੀ ਬਣਾਓ, ਫਿਰ ਕਾਰਨ ਦੇ ਨਾਲ ਇੱਕ ਦੀ ਸਿਫਾਰਸ਼ ਕਰੋ।',
+          title: 'ਵਿਕਲਪ A ਅਤੇ B ਦਾ ਤੁਲਨਾਤਮਕ ਮੁਲਾਂਕਣ ਕਰੋ'
+        },
+        'compare-history': {
+          body: 'ਤੁਲਨਾ ਕਰੋ ਕਿ [ਪ੍ਰੋਜੈਕਟ ਜਾਂ ਪਹੁੰਚ] ਨੇ [ਸਮੇਂ ਦੀ ਸੀਮਾ] ਵਿੱਚ ਕਿਵੇਂ ਪ੍ਰਦਰਸ਼ਨ ਕੀਤਾ ਅਤੇ ਉਨ੍ਹਾਂ ਸਬਕਾਂ ਨੂੰ ਕੱਢੋ ਜੋ ਅਜੇ ਵੀ ਲਾਗੂ ਹੁੰਦੇ ਹਨ।',
+          title: 'ਪਿਛਲੇ ਪ੍ਰਦਰਸ਼ਨ ਦੀ ਤੁਲਨਾ ਕਰੋ'
+        },
+        'summarize-differences': {
+          body: '[ਵਰਤੋਂ ਦੇ ਕੇਸ] ਲਈ [ਸੰਦ 1] ਅਤੇ [ਸੰਦ 2] ਦੇ ਵਿਚਕਾਰ ਮੁੱਖ ਅੰਤਰਾਂ ਨੂੰ ਇੱਕ ਸਾਰਣੀ ਵਿੱਚ ਸੰਖੇਪ ਕਰੋ: ਸਮਰੱਥਾ, ਲਾਗਤ, ਕੋਸ਼ਿਸ਼, ਜੋਖਮ।',
+          title: 'ਸੰਦਾਂ ਦੇ ਅੰਤਰਾਂ ਦਾ ਸਾਰ'
+        },
+        'root-cause': {
+          body: '[ਲੱਛਣ] ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰੋ ਅਤੇ ਮੂਲ ਕਾਰਨ ਨੂੰ ਸਾਈਡ ਇਫੈਕਟ ਤੋਂ ਵੱਖ ਕਰੋ। ਹਰੇਕ ਪਰਿਕਲਪਨਾ ਲਈ ਉਸ ਜਾਂਚ ਦਾ ਨਾਮ ਦੱਸੋ ਜੋ ਇਸਨੂੰ ਗਲਤ ਸਾਬਤ ਕਰੇਗੀ।',
+          title: 'ਕਾਰਨ ਨੂੰ ਲੱਛਣ ਤੋਂ ਵੱਖ ਕਰੋ'
+        },
+        'measure-claim': {
+          body: 'ਮੇਰਾ ਦਾਅਵਾ [ਦਾਅਵਾ] ਹੈ। ਉਸ ਸਹੀ ਮਾਪ ਨੂੰ ਪਰਿਭਾਸ਼ਿਤ ਕਰੋ ਜੋ ਇਸਨੂੰ ਸਾਬਤ ਜਾਂ ਅਸਵੀਕਾਰ ਕਰੇਗਾ, ਫਿਰ ਇਸਨੂੰ ਚਲਾਓ ਅਤੇ ਸੰਖਿਆ ਦੀ ਰਿਪੋਰਟ ਕਰੋ।',
+          title: 'ਦਾਅਵੇ ਨੂੰ ਮਾਪ ਵਿੱਚ ਬਦਲੋ'
+        },
+        'clarify-scope': {
+          body: 'ਤੁਹਾਡੇ [ਕੰਮ] ਨੂੰ ਲਾਗੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ, ਮੈਨੂੰ ਉਹ ਪੰਜ ਸਵਾਲ ਪੁੱਛੋ ਜਿਨ੍ਹਾਂ ਦੇ ਜਵਾਬ ਡਿਜ਼ਾਈਨ ਨੂੰ ਸਭ ਤੋਂ ਵੱਧ ਬਦਲਣਗੇ।',
+          title: 'ਬਣਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਸਪੱਸ਼ਟ ਕਰੋ'
+        },
+        'challenge-assumptions': {
+          body: '[area] piṭhiye imā sabbe maññanāyāni vārayatu. Yaṃ sādhaṃ vutāni yaṃ anumānanīti taṃ nishidhatu.',
+          title: 'Gupta maññanāyāni pahaṭṭhamatu'
+        },
+        'whats-missing': {
+          body: '[goal] sampannanti vadanṭhu kiṃ atthi na? Sākkhye, parīkkhāsu, lekhanesu ca aparādha-saṃvāra-paddhatisu ca vāri-thānaṃ vārayatu.',
+          title: 'Kiṃ ajja pi na atthi'
+        },
+        'decision-record': {
+          body: '[decision] nimittaṃ khaṇika-niṇṇaya-lekhanaṃ likhatu: sandarbho, vicāritā vikalpā, varṇitaṃ, phalaṃ, ca kiṃ taṃ parivarteti.',
+          title: 'Niṇṇaya-lekhanaṃ likhatu'
+        },
+        'second-opinion': {
+          body: '[plan or code] bhanti sandahe-vattaka-parīkkhaka bhava. Kutthaṃ taṃ prathamaṃ bhangissati, ca taṃ nivārayituṃ sasta-maññanā kiṃ atthi?',
+          title: 'Dutiya-maṭṭhaṃ gāhatu'
+        },
+        'plan-my-day': {
+          body: 'Imasmiṃ pariyoge khula-kamma-kāre phala-māgena caṇṇatu, ca adaivasaṃ karaniyaṃ tinnīni vārayatu, sateka-kāraṇena saha.',
+          title: 'Mama divasaṃ niyojatu'
+        },
+        'summarize-thread': {
+          body: 'Imāṃ saṃbhāsanaṃ saṅkhepatu: kata-niṇṇayā, khula-pucchā, ca phalaṃ. 150 padānaṃ adhiko mā hove.',
+          title: 'Imāṃ sūtaṃ saṅkhepatu'
+        },
+        'draft-reply': {
+          body: '[message] nimittaṃ mama vācāya uttaranaṃ likhatu: khaṇikaṃ, saca-vattaṃ, anavāsara-padāni vinītaṃ. Tehi kiṃ ekkaṃ mama ajja pi icchāmīti vārayatu.',
+          title: 'Uttaraṇaṃ likhatu'
+        },
+        checklist: {
+          body: '[goal] ekānu-krama-sūciṃ karatu, ekaka-parīkkhā-soppaṇṇena saha, yathā sākkhā vinā na sampannanti vadanṭhu.',
+          title: 'Imāṃ sūciṃ karatu'
+        },
+        'meeting-notes': {
+          body: 'Imāni lekhanīni kamma-kāre karatu, svāmīna ca agami-paddhatina ca saha, tato kiṃ ajja pi anirṇitaṃ vārayatu.',
+          title: 'Lekhanīni kammāni karatu'
+        },
+        'resume-work': {
+          body: 'Imassa pariyogassa vartamāna-avasthāṃ paṭhātū, kutthaṃ mayaṃ thitā, kiṃ sādhaṃ vutā, ca ekkaṃ agami-paddhatiṃ vārayatu.',
+          title: 'Thitā-ṭhāne punarāramatu'
+        },
+        'find-open-todos': {
+          body: 'Imasmiṃ pariyoge TODO, FIXME ca ardha-sampanna-mārge anveshatu, tato taṃ bhaya-māgena caṇṇatu.',
+          title: 'Khula-antāni anveshatu'
+        },
+        'recap-session': {
+          body: '[topic] nimittaṃ antimā-sabhaṃ saṅkhepatu: diskasmiṃ kiṃ vinirūḍhaṃ, kiṃ kevalaṃ vutā, ca kiṃ sākkhā avasikati.',
+          title: 'Antimā-sabhaṃ saṅkhepatu'
+        },
+        'catch-up-changes': {
+          body: 'Imasmiṃ repo [date or commit] tasmā pachā kiṃ vinirūḍhaṃ vārayatu, ca vīriya-vinirūḍhaṃ refactors ca formatting ca vārayatu.',
+          title: 'ਪਰਿਵਰਤਨਾਂ ਨੂੰ ਸਮਝੋ'
+        },
+        'restore-context': {
+          body: "ਰੈਪੋ ਅਤੇ ਨੋਟਸ ਤੋਂ [task] ਲਈ ਮੇਰਾ ਸੰਦਰਭ ਮੁੜ ਬਣਾਓ: ਇਹ ਕੀ ਕਰਦਾ ਹੈ, ਇਸਦੀ ਜਾਂਚ ਕਿਵੇਂ ਕੀਤੀ ਜਾਂਦੀ ਹੈ, ਅਤੇ ਇਹ ਆਮ ਤੌਰ 'ਤੇ ਕਿੱਥੇ ਟੁੱਟਦਾ ਹੈ।",
+          title: 'ਮੇਰਾ ਸੰਦਰਭ ਬਹਾਲ ਕਰੋ'
+        },
+        'code-review': {
+          body: 'ਰਿਗਰੈਸ਼ਨਾਂ, ਛੁੱਟੇ ਹੋਏ ਐਜ ਕੇਸਾਂ ਅਤੇ ਗੁੰਮ ਹੋਏ ਟੈਸਟਾਂ ਲਈ ਮੌਜੂਦਾ ਪਰਿਵਰਤਨ ਦੀ ਸਮੀਖਿਆ ਕਰੋ। ਲੱਭਤਾਂ ਨੂੰ ਗੰਭੀਰਤਾ, ਫਾਈਲ ਅਤੇ ਲਾਈਨ ਦੇ ਨਾਲ ਰਿਪੋਰਟ ਕਰੋ।',
+          title: 'ਕੋਡ ਸਮੀਖਿਆ'
+        },
+        'implementation-plan': {
+          body: 'ਕੋਡ ਨੂੰ ਛੂਹਣ ਤੋਂ ਪਹਿਲਾਂ ਇੱਕ ਸੰਖੇਪ ਲਾਗੂ ਕਰਨ ਦੀ ਯੋਜਨਾ ਲਿਖੋ: ਫਾਈਲਾਂ, ਪਰਿਵਰਤਨਾਂ ਦਾ ਕ੍ਰਮ, ਜੋਖਮ, ਅਤੇ ਹਰੇਕ ਕਦਮ ਦੀ ਪੁਸ਼ਟੀ ਕਿਵੇਂ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।',
+          title: 'ਲਾਗੂ ਕਰਨ ਦੀ ਯੋਜਨਾ'
+        },
+        'explain-this': {
+          body: 'ਸਮਝਾਓ ਕਿ ਇਹ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ ਅਤੇ ਮੈਨੂੰ ਮੁੱਖ ਫਾਈਲਾਂ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰੋ: ਐਂਟਰੀ ਪੁਆਇੰਟ, ਡਾਟਾ ਪ੍ਰਵਾਹ, ਅਤੇ ਗੈਰ-ਸਪੱਸ਼ਟ ਹਿੱਸਾ।',
+          title: 'ਇਸ ਕੋਡ ਨੂੰ ਸਮਝਾਓ'
+        },
+        'write-tests': {
+          body: 'ਉਹ ਟੈਸਟ ਲਿਖੋ ਜੋ ਇਸ ਪਰਿਵਰਤਨ ਵਿੱਚ ਗੁੰਮ ਹਨ, ਜਿਸ ਵਿੱਚ ਇੱਕ ਅਜਿਹਾ ਟੈਸਟ ਹੋਵੇ ਜੋ ਸੁਧਾਰ ਤੋਂ ਪਹਿਲਾਂ ਫੇਲ੍ਹ ਹੋ ਜਾਵੇ। ਉਹਨਾਂ ਨੂੰ ਚਲਾਓ ਅਤੇ ਨਤੀਜਾ ਦਿਖਾਓ।',
+          title: 'ਗੁੰਮ ਹੋਏ ਟੈਸਟ ਲਿਖੋ'
+        },
+        'find-bug': {
+          body: 'ਪਤਾ ਲਗਾਓ ਕਿ [symptom] ਕਿਉਂ ਹੁੰਦਾ ਹੈ। ਇੱਕ ਸਮੇਂ ਵਿੱਚ ਇੱਕ ਪਰਿਕਲਪਨਾ ਬਣਾਓ, ਮਾਪ ਨਾਲ ਇਸਨੂੰ ਸਾਬਤ ਕਰੋ ਜਾਂ ਖਤਮ ਕਰੋ, ਅਤੇ ਸਿਰਫ ਫਿਰ ਕੋਡ ਬਦਲੋ।',
+          title: 'ਬੱਗ ਲੱਭੋ'
+        },
+        'tighten-diff': {
+          body: 'ਇਸ ਪਰਿਵਰਤਨ ਨੂੰ ਸਭ ਤੋਂ ਛੋਟੇ ਡਿਫ (diff) ਵਿੱਚ ਘਟਾਓ ਜੋ ਸਮੱਸਿਆ ਨੂੰ ਹੱਲ ਕਰਦਾ ਹੈ। ਸੂਚੀਬੱਧ ਕਰੋ ਕਿ ਤੁਸੀਂ ਕੀ ਛੱਡੋਗੇ ਅਤੇ ਕਿਉਂ।',
+          title: 'ਡਿਫ ਨੂੰ ਛੋਟਾ ਰੱਖੋ'
+        },
+        'scaffold-feature': {
+          body: '[feature] ਨੂੰ ਅੰਤ ਤੱਕ ਬਣਾਓ: ਡਾਟਾ ਮਾਡਲ, ਐਂਟਰੀ ਪੁਆਇੰਟ, ਟੈਸਟ ਅਤੇ ਦਸਤਾਵੇਜ਼। ਤੁਹਾਡੇ ਦੁਆਰਾ ਬਣਾਈ ਗਈ ਹਰੇਕ ਫਾਈਲ ਦਾ ਨਾਮ ਰੱਖੋ।',
+          title: 'ਫੀਚਰ ਦਾ ਢਾਂਚਾ ਤਿਆਰ ਕਰੋ'
+        },
+        'write-readme': {
+          body: 'ਇਸ ਪ੍ਰੋਜੈਕਟ ਲਈ ਇੱਕ README ਲਿਖੋ: ਇਹ ਕੀ ਕਰਦਾ ਹੈ, ਇਸਨੂੰ ਕਿਵੇਂ ਚਲਾਉਣਾ ਹੈ, ਇਹ ਕਿਵੇਂ ਪੁਸ਼ਟੀ ਕਰਨੀ ਹੈ ਕਿ ਇਹ ਕੰਮ ਕਰਦਾ ਹੈ, ਅਤੇ ਜਾਣੀਆਂ ਗਈਆਂ ਸੀਮਾਵਾਂ।',
+          title: 'README ਲਿਖੋ'
+        },
+        'api-endpoint': {
+          body: '[resource] ਲਈ ਇੱਕ ਐਂਡਪੁਆਇੰਟ ਜੋੜੋ: ਰੂਟ, ਵੈਲੀਡੇਸ਼ਨ, ਗਲਤੀ ਦੇ ਕੇਸ ਅਤੇ ਪ੍ਰਤੀ ਕੇਸ ਇੱਕ ਟੈਸਟ। ਮੌਜੂਦਾ ਪੈਟਰਨਾਂ ਦੀ ਪਾਲਣਾ ਕਰੋ।',
+          title: 'ਐਂਡਪੁਆਇੰਟ ਜੋੜੋ'
+        },
+        'ui-component': {
+          body: 'ਮੌਜੂਦਾ ਪ੍ਰੀਮਿਟਿਵਸ ਨਾਲ [component] ਬਣਾਓ: ਲੋਡਿੰਗ, ਖਾਲੀ, ਗਲਤੀ ਅਤੇ ਭਰਪੂਰ ਲਈ ਸਟੇਟਸ, ਨਾਲ ਹੀ ਕੀਬੋਰਡ ਪਹੁੰਚ।',
+          title: 'UI ਕੰਪੋਨੈਂਟ ਬਣਾਓ'
+        },
+        'sample-data': {
+          body: '[entity] ਲਈ ਯਥਾਰਥਵਾਦੀ ਨਮੂਨਾ ਡਾਟਾ ਤਿਆਰ ਕਰੋ: 20 ਰੋਅ ਜੋ ਉਹਨਾਂ ਐਜ ਕੇਸਾਂ ਨੂੰ ਉਜਾਗਰ ਕਰਦੇ ਹਨ ਜਿਨ੍ਹਾਂ ਨੂੰ UI ਨੂੰ ਸਹਿਣ ਕਰਨਾ ਚਾਹੀਦਾ ਹੈ।',
+          title: 'ਨਮੂਨਾ ਡਾਟਾ ਤਿਆਰ ਕਰੋ'
+        },
+        'rename-across': {
+          body: '[old name] ਨੂੰ [new name] ਵਿੱਚ ਹਰ ਜਗ੍ਹਾ ਬਦਲੋ, ਟੈਸਟਾਂ, ਦਸਤਾਵੇਜ਼ਾਂ ਅਤੇ ਕੌਂਫਿਗ ਸਮੇਤ। ਸੋਧਣ ਤੋਂ ਪਹਿਲਾਂ ਸੂਚੀ ਦਿਖਾਓ।',
+          title: 'ਕੋਡਬੇਸ ਵਿੱਚ ਨਾਮ ਬਦਲੋ'
+        },
+        'extract-function': {
+          body: '[block] ਨੂੰ ਟੈਸਟ ਦੇ ਨਾਲ ਇੱਕ ਨਾਮਕਿਤ ਫੰਕਸ਼ਨ ਵਿੱਚ ਕੱਢੋ। ਵਿਵਹਾਰ ਨੂੰ ਇੱਕੋ ਜਿਹਾ ਰੱਖੋ ਅਤੇ ਦੱਸੋ ਕਿ ਨਾਮ ਸਹੀ ਕਿਉਂ ਹੈ।',
+          title: 'ਫੰਕਸ਼ਨ ਕੱਢੋ'
+        },
+        'migrate-api': {
+          body: '[call site] ਨੂੰ [new API] ਵਿੱਚ ਤਬਦੀਲ ਕਰੋ। ਹਰ ਵਿਵਹਾਰਕ ਅੰਤਰ ਦੀ ਸੂਚੀ ਬਣਾਓ ਅਤੇ ਹਰੇਕ ਨੂੰ ਟੈਸਟ ਨਾਲ ਕਵਰ ਕਰੋ।',
+          title: 'ਨਵੀਂ API ਵਿੱਚ ਤਬਦੀਲ ਕਰੋ'
+        },
+        'update-deps': {
+          body: '[dependency] navatama-anukūla-rupena vārayatu, parīkkhāṃ karatu, ca kiṃ bhangissaṃ diff-ena saha vārayatu.',
+          title: 'ਡਿਪੈਂਡੈਂਸੀਜ਼ ਅਪਡੇਟ ਕਰੋ'
+        },
+        'format-pass': {
+          body: "[path] 'ਤੇ ਫਾਰਮੈਟਰ ਚਲਾਓ ਤਾਂ ਜੋ ਅਗਲਾ ਅਸਲ ਬਦਲਾਅ ਪੜ੍ਹਨਯੋਗ ਹੋਵੇ। ਸਾਬਤ ਕਰੋ ਕਿ ਡਿਫ ਸਿਰਫ ਫਾਰਮੈਟਿੰਗ ਹੈ।",
+          title: 'ਸਿਰਫ ਫਾਰਮੈਟਰ ਪਾਸ'
+        },
+        'tour-codebase': {
+          body: 'ਮੈਨੂੰ ਇਸ ਕੋਡਬੇਸ ਦਾ ਪੜ੍ਹਨ ਦਾ ਦੌਰਾ ਕਰਵਾਓ: ਪੰਜ ਫਾਈਲਾਂ ਜੋ ਇਸਦਾ ਜ਼ਿਆਦਾਤਰ ਹਿੱਸਾ ਸਮਝਾਉਂਦੀਆਂ ਹਨ, ਸਹੀ ਕ੍ਰਮ ਵਿੱਚ, ਹਰੇਕ ਲਈ ਇੱਕ ਵਾਕ।',
+          title: 'ਕੋਡਬੇਸ ਦਾ ਦੌਰਾ'
+        },
+        'teach-concept': {
+          body: 'ਮੈਨੂੰ [concept] ਸਿਖਾਓ, ਉਸ ਤੋਂ ਸ਼ੁਰੂ ਕਰਕੇ ਜੋ ਮੈਂ ਪਹਿਲਾਂ ਹੀ [related thing] ਬਾਰੇ ਜਾਣਦਾ ਹਾਂ, ਇੱਕ ਕੰਮ ਕੀਤੇ ਉਦਾਹਰਣ ਅਤੇ ਇੱਕ ਜਾਲ ਦੇ ਨਾਲ।',
+          title: 'ਸੰਕਲਪ ਸਿਖਾਓ'
+        },
+        'trace-dataflow': {
+          body: '[value] ਨੂੰ ਉੱਥੋਂ ਟ੍ਰੇਸ ਕਰੋ ਜਿੱਥੇ ਇਹ ਸਿਸਟਮ ਵਿੱਚ ਦਾਖਲ ਹੁੰਦਾ ਹੈ ਅਤੇ ਜਿੱਥੇ ਇਹ ਸਟੋਰ ਅਤੇ ਰੈਂਡਰ ਹੁੰਦਾ ਹੈ। ਹਰੇਕ ਹਾਪ ਨੂੰ ਫਾਈਲ ਅਤੇ ਫੰਕਸ਼ਨ ਦੁਆਰਾ ਨਾਮ ਦਿਓ।',
+          title: 'ਡਾਟਾ ਪ੍ਰਵਾਹ ਟ੍ਰੇਸ ਕਰੋ'
+        },
+        'quiz-me': {
+          body: "ਮੈਨੂੰ [topic] 'ਤੇ ਪੰਜ ਸਵਾਲਾਂ ਨਾਲ ਕੁਇਜ਼ ਲਓ ਜੋ ਵਧੇਰੇ ਔਖੇ ਹੁੰਦੇ ਜਾਣ, ਫਿਰ ਉਹਨਾਂ ਦੀ ਵਿਆਖਿਆ ਕਰੋ ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਮੈਂ ਗਲਤੀ ਕੀਤੀ।",
+          title: 'ਮੈਨੂੰ ਕੁਇਜ਼ ਲਓ'
+        },
+        'reading-list': {
+          body: "ਮੈਨੂੰ [topic] 'ਤੇ ਇੱਕ ਛੋਟੀ ਪੜ੍ਹਨ ਦੀ ਸੂਚੀ ਦਿਓ: ਪਹਿਲਾਂ ਮੁੱਖ ਸਰੋਤ, ਹਰੇਕ ਲਈ ਇਹ ਕਿ ਉਹ ਕਿਸ ਦਾ ਜਵਾਬ ਦਿੰਦਾ ਹੈ ਅਤੇ ਕਿਸ ਦਾ ਨਹੀਂ।",
+          title: 'ਪੜ੍ਹਨ ਦੀ ਸੂਚੀ ਤਿਆਰ ਕਰੋ'
+        },
+        'profile-hotpath': {
+          body: '[path or function] ਦਾ ਪ੍ਰੋਫਾਈਲ ਬਣਾਓ ਅਤੇ ਨੰਬਰਾਂ ਦੇ ਨਾਲ ਸਿਖਰ ਦੀਆਂ ਤਿੰਨ ਲਾਗਤਾਂ ਦੇ ਨਾਮ ਦੱਸੋ। ਮਾਪ ਦੁਹਰਾਏ ਜਾਣ ਤੱਕ ਕੁਝ ਨਾ ਬਦਲੋ।',
+          title: 'ਹੌਟ ਪਾਥ ਪ੍ਰੋਫਾਈਲ ਕਰੋ'
+        },
+        'reduce-tokens': {
+          body: '[prompt or request] ਦੀ ਟੋਕਨ ਲਾਗਤ ਨੂੰ ਅੱਧਾ ਕਰੋ ਬਿਨਾਂ ਉਹਨਾਂ ਹਿੱਸਿਆਂ ਨੂੰ ਗੁਆਏ ਜੋ ਜਵਾਬ ਨੂੰ ਬਦਲਦੇ ਹਨ। ਪਹਿਲਾਂ ਅਤੇ ਬਾਅਦ ਦਾ ਦਿਖਾਓ।',
+          title: 'ਟੋਕਨ ਲਾਗਤ ਘਟਾਓ'
+        },
+        'cache-plan': {
+          body: '[call] ਲਈ ਕੈਸ਼ ਡਿਜ਼ਾਈਨ ਕਰੋ: ਕੁੰਜੀ, ਰੱਦ ਕਰਨਾ, ਪੁਰਾਣੇ ਹੋਣ ਦਾ ਜੋਖਮ ਅਤੇ ਟੈਸਟ ਜੋ ਸਾਬਤ ਕਰਦਾ ਹੈ ਕਿ ਪੁਰਾਣੀ ਪੜ੍ਹਤ ਨਹੀਂ ਹੋ ਸਕਦੀ।',
+          title: 'ਕੈਸ਼ ਜੋੜੋ'
+        },
+        'query-tuning': {
+          body: 'ਪੁੱਛਗਿੱਛ ਨੂੰ ਤੇਜ਼ ਕਰੋ ਅਤੇ ਪਲਾਨ ਪਹਿਲਾਂ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਦਿਖਾਓ। ਜੇ ਪਲਾਨ ਨਹੀਂ ਬਦਲਦਾ, ਤਾਂ ਦੱਸੋ ਅਤੇ ਰੁਕ ਜਾਓ।',
+          title: 'ਪੁੱਛਗਿੱਛ ਨੂੰ ਠੀਕ ਕਰੋ'
+        },
+        'bundle-size': {
+          body: 'ਸਮਝਾਓ ਕਿ [bundle] [size] ਤੱਕ ਕਿਉਂ ਵਧਿਆ ਅਤੇ ਵਿਵਹਾਰ ਬਦਲੇ ਬਿਨਾਂ ਇਸਨੂੰ ਹਟਾਓ। ਸਾਈਜ਼ ਦੇ ਅੰਤਰ ਨੂੰ ਸਾਬਤ ਕਰੋ।',
+          title: 'ਬੰਡਲ ਨੂੰ ਛੋਟਾ ਕਰੋ'
+        },
+        'set-tone': {
+          body: 'ਹੁਣ ਤੋਂ [tone, e.g. blunt and short] ਵਿੱਚ ਜਵਾਬ ਦਿਓ। ਕੋਡ ਅਤੇ ਕਮਿਟਸ ਨੂੰ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਰੱਖੋ।',
+          title: 'ਲਹਿਜਾ ਸੈੱਟ ਕਰੋ'
+        },
+        'set-format': {
+          body: 'ਪਹਿਲਾਂ ਨਤੀਜੇ ਨਾਲ ਜਵਾਬ ਦਿਓ, ਫਿਰ ਵੱਧ ਤੋਂ ਵੱਧ ਤਿੰਨ ਸਹਾਇਕ ਲਾਈਨਾਂ। ਕੋਈ ਭੂਮਿਕਾ ਨਹੀਂ, ਅੰਤ ਵਿੱਚ ਕੋਈ ਸਾਰ ਨਹੀਂ।',
+          title: 'ਜਵਾਬ ਦਾ ਫਾਰਮੈਟ ਸੈੱਟ ਕਰੋ'
+        },
+        'define-boundaries': {
+          body: 'ਇਸ ਪ੍ਰੋਜੈਕਟ ਲਈ ਇਹਨਾਂ ਨਿਯਮਾਂ ਨੂੰ ਯਾਦ ਰੱਖੋ: ਹਮੇਸ਼ਾ [do this], ਕਦੇ ਵੀ [do that] ਨਾ ਕਰੋ। ਦੁਬਾਰਾ ਪੁੱਛੇ ਬਿਨਾਂ ਉਹਨਾਂ ਨੂੰ ਲਾਗੂ ਕਰੋ।',
+          title: 'ਕਰੋ ਅਤੇ ਨਾ ਕਰੋ ਪਰਿਭਾਸ਼ਿਤ ਕਰੋ'
+        },
+        'remember-context': {
+          body: 'ਇਸਨੂੰ ਸਥਾਈ ਸੰਦਰਭ ਵਜੋਂ ਸਟੋਰ ਕਰੋ: [fact]। ਪੁੱਛੇ ਬਿਨਾਂ ਭਵਿੱਖ ਦੇ ਸੈਸ਼ਨਾਂ ਵਿੱਚ ਇਸਦੀ ਵਰਤੋਂ ਕਰੋ।',
+          title: 'ਇਸ ਸੰਦਰਭ ਨੂੰ ਯਾਦ ਰੱਖੋ'
+        },
+        'explain-my-style': {
+          body: 'ਮੇਰੇ ਪਿਛਲੇ ਸੰਦੇਸ਼ ਪੜ੍ਹੋ ਅਤੇ ਮੇਰੀ ਕੰਮ ਕਰਨ ਦੀ ਸ਼ੈਲੀ ਨੂੰ ਪੰਜ ਨੁਕਤਿਆਂ ਵਿੱਚ ਦੱਸੋ, ਫਿਰ ਮੈਨੂੰ ਦੱਸੋ ਕਿ ਤੁਹਾਨੂੰ ਇਸਦੇ ਅਨੁਕੂਲ ਹੋਣ ਲਈ ਕੀ ਬਦਲਣਾ ਚਾਹੀਦਾ ਹੈ।',
+          title: 'ਮੇਰੀ ਸ਼ੈਲੀ ਪੜ੍ਹੋ'
+        },
+        'release-checklist': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'ਰਿਲੀਜ਼ ਚੈੱਕਲਿਸਟ'
+        },
+        'migration-plan': {
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'ਮਾਈਗ੍ਰੇਸ਼ਨ ਪਲਾਨ'
+        },
+        'test-plan': {
+          body: '[feature] ਲਈ ਟੈਸਟ ਪਲਾਨ ਲਿਖੋ: ਮਹੱਤਵਪੂਰਨ ਕੇਸ, ਹਰੇਕ ਦਾ ਇੱਕ ਟੈਸਟ, ਅਤੇ ਤੁਸੀਂ ਪਹਿਲਾਂ ਕਿਹੜਾ ਲਿਖੋਗੇ।',
+          title: 'ਟੈਸਟ ਪਲਾਨ'
+        },
+        'risk-register': {
+          body: '[plan] ਦੇ ਜੋਖਮਾਂ ਨੂੰ ਸੰਭਾਵਨਾ, ਪ੍ਰਭਾਵ ਅਤੇ ਹਰੇਕ ਲਈ ਸਭ ਤੋਂ ਸਸਤੇ ਸ਼ੁਰੂਆਤੀ ਸੰਕੇਤ ਦੇ ਨਾਲ ਸੂਚੀਬੱਧ ਕਰੋ।',
+          title: 'ਜੋਖਮ ਰਜਿਸਟਰ'
+        },
+        'rollback-plan': {
+          body: '[change] ਲਈ ਰੋਲਬੈਕ ਪਲਾਨ ਲਿਖੋ: ਵਾਪਸ ਜਾਣ ਦੇ ਸਹੀ ਕਦਮ, ਕਿਹੜਾ ਡਾਟਾ ਸੁਰੱਖਿਅਤ ਰੱਖਿਆ ਜਾਣਾ ਚਾਹੀਦਾ ਹੈ, ਅਤੇ ਇਹ ਸਾਬਤ ਕਿਵੇਂ ਕਰਨਾ ਹੈ ਕਿ ਰੋਲਬੈਕ ਕੰਮ ਕਰ ਗਿਆ।',
+          title: 'ਰੋਲਬੈਕ ਪਲਾਨ'
+        },
+        'debug-repro': {
+          body: '[bug] ਦਾ ਸਭ ਤੋਂ ਛੋਟਾ ਪ੍ਰਤੀਕਰਨ ਬਣਾਓ ਅਤੇ ਉਸਨੂੰ ਫੇਲ ਹੁੰਦਾ ਦਿਖਾਓ। ਪ੍ਰਤੀਕਰਨ ਭਰੋਸੇਯੋਗ ਬਣਨੇ ਤੱਕ ਕੋਈ ਸੁਧਾਰ ਨਹੀਂ।',
+          title: 'ਪ੍ਰਤੀਕਰਨ ਬਣਾਓ'
+        },
+        'read-stacktrace': {
+          body: "ਇਹ ਸਟੈਕ ਟ੍ਰੇਸ ਪੜ੍ਹੋ, ਉਹ ਪਹਿਲਾ ਫ੍ਰੇਮ ਦੱਸੋ ਜੋ ਸਾਡਾ ਆਪਣਾ ਹੈ, ਅਤੇ ਦੱਸੋ ਕਿ ਉਸ ਬਿੰਦੂ 'ਤੇ ਕੋਡ ਕਿਸ ਹਾਲਤ ਵਿੱਚ ਸੀ।",
+          title: 'ਸਟੈਕ ਟ੍ਰੇਸ ਪੜ੍ਹੋ'
+        },
+        'flaky-test': {
+          body: '[test] ਅਸਥਿਰ ਕਿਉਂ ਹੈ: ਕਿ ਇਹ ਸਮਾਂ, ਸਾਂਝਾ ਹਾਲਤ ਹੈ ਜਾਂ ਵਾਤਾਵਰਣ? ਸਬੂਤ ਦੱਸੋ, ਫਿਰ ਕਾਰਨ ਠੀਕ ਕਰੋ।',
+          title: 'ਅਸਥਿਰ ਟੈਸਟ ਨੂੰ ਕਾਬੂ ਵਿੱਚ ਲਾਓ'
+        },
+        'env-diff': {
+          body: 'ਉਹ ਵਾਤਾਵਰਣ ਜਿੱਥੇ [thing] ਕੰਮ ਕਰਦਾ ਹੈ ਅਤੇ ਉਹ ਜਿੱਥੇ ਫੇਲ ਹੁੰਦਾ ਹੈ ਦੀ ਤੁਲਨਾ ਕਰੋ: ਵਰਜਨ, ਪਾਥ, ਐਨਵੀ ਵੇਰੀਏਬਲ, ਅਨੁਮਤੀਆਂ।',
+          title: 'ਵਾਤਾਵਰਣਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ'
+        },
+        'recover-state': {
+          body: 'ਇਹ ਹਾਲਤ ਟੁੱਟੀ ਹੈ: [symptom]. ਪਹਿਲਾਂ ਦੱਸੋ ਕਿ ਕੀ ਅਜੇ ਵੀ ਸਹੀ ਹੈ, ਉਸਦਾ ਬੈਕਅੱਪ ਲਓ, ਫਿਰ ਇੱਕ-ਇੱਕ ਜਾਂਚਣਯੋਗ ਕਦਮ ਨਾਲ ਠੀਕ ਕਰੋ।',
+          title: 'ਟੁੱਟੀ ਹਾਲਤ ਨੂੰ ਮੁੜ ਠੀਕ ਕਰੋ'
+        }
+      }
     }
   },
   statusStack: {

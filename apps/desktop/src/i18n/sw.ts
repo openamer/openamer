@@ -2252,6 +2252,296 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
         description: 'Pitia jinsi msimbo uliochaguliwa unavyofanya kazi na uweke viungo vya faili muhimu.',
         text: 'Tafadhali eleza jinsi hili linavyofanya kazi na unielekeze kwenye faili muhimu.'
       }
+    },
+    promptLab: {
+      title: 'Maabara ya vidokezo',
+      description: 'Tafuta, vinjari kwa mada, au hifadhi vidokezo vyako.',
+      searchPlaceholder: 'Tafuta vidokezo',
+      saved: 'Vidokezo vilivyohifadhiwa',
+      savedEmpty: 'Bado hakuna vidokezo vilivyohifadhiwa',
+      topicsTitle: 'Mada',
+      showLess: 'Onyesha kidogo',
+      showMore: 'Onyesha zaidi',
+      filterAll: 'Zote',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Vyangu',
+      empty: 'Hakuna kidokezo kinacholingana',
+      emptyHint: 'Chagua mada nyingine au futa utafutaji.',
+      newPrompt: 'Kidokezo kipya',
+      newPromptTitle: 'Kichwa',
+      newPromptBody: 'Maandishi ya kidokezo yenye [nafasi za kujaza]',
+      savePrompt: 'Hifadhi kidokezo',
+      cancelPrompt: 'Ghairi',
+      bookmark: 'Weka alamisho kwenye kidokezo',
+      unsavePrompt: 'Ondoa alamisho',
+      removePrompt: 'Futa kidokezo',
+      suggestedByCore: 'Kilipendekezwa na OpenAmer',
+      createdByYou: 'Kiliundwa na wewe',
+      insertHint: 'kwenye kidokezo hukiingiza kwenye sehemu ya kuandika',
+      topics: {
+        analyze: 'Changanua',
+        ask: 'Uliza',
+        assist: 'Saidia',
+        followUp: 'Fuatilia',
+        code: 'Msimbo',
+        create: 'Unda',
+        edit: 'Hariri',
+        learn: 'Jifunze',
+        optimize: 'Boresha',
+        personalize: 'Binafsisha',
+        prepare: 'Andaa',
+        troubleshoot: 'Tatua matatizo'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'Linganisha uchambuzi unaosaidiwa na AI na uchambuzi wa mikono kwa [purpose]: nguvu, mapengo, na ni mbinu gani inashinda kwa kesi gani.',
+          title: 'Linganisha AI na uchambuzi wa mikono'
+        },
+        'compare-options': {
+          body: 'Orodhesha faida na hasara za [Option A] na [Option B] kwa [project] kwa vigezo sawa, kisha pendekeza moja ukiwa na sababu.',
+          title: 'Pima chaguo A na B'
+        },
+        'compare-history': {
+          body: 'Linganisha jinsi [projects or approaches] zilivyofanya kazi katika [time range] na toa masomo ambayo bado yanatumika.',
+          title: 'Linganisha utendaji wa awali'
+        },
+        'summarize-differences': {
+          body: 'Fupisha tofauti kuu kati ya [tool 1] na [tool 2] kwa [use case] katika jedwali: uwezo, gharama, juhudi, hatari.',
+          title: 'Fupisha tofauti za zana'
+        },
+        'root-cause': {
+          body: 'Chambua [symptom] na tenganisha chanzo kikuu na athari ya pembeni. Kwa kila dhana, taja ukaguzi ambao ungeikanusha.',
+          title: 'Tenganisha sababu na dalili'
+        },
+        'measure-claim': {
+          body: 'Dai langu ni [claim]. Bainisha kipimo halisi ambacho kingethibitisha au kukanusha, kisha uendeshe jaribio hilo na uripoti nambari.',
+          title: 'Geuza dai kuwa kipimo'
+        },
+        'clarify-scope': {
+          body: 'Kabla ya kutekeleza [task], niulize maswali matano ambayo majibu yake yangebadilisha zaidi muundo.',
+          title: 'Fafanua kabla ya kujenga'
+        },
+        'challenge-assumptions': {
+          body: 'Orodhesha kila hojaanisi ambayo mpango huu unafanya kuhusu [area]. Onyesha ni ipi zilizothibitishwa na ni ipi zinazokadiriwa.',
+          title: 'Onyesha hojaanisi zilizofichwa'
+        },
+        'whats-missing': {
+          body: 'Ni nini hasijaji hapa ili kuitwa [goal] imekamilika? Taja mapengo ya ushahidi, majaribio, nyaraka na usimamizi wa makosa kando.',
+          title: 'Ni nini bado hasijaji'
+        },
+        'decision-record': {
+          body: 'Andika kumbukumbu fupi ya uamuzi kwa [decision]: muktadha, chaguzi zilizotathminiwa, uamuzi, matokeo, na kitu ambacho kingebeta.',
+          title: 'Andika kumbukumbu ya uamuzi'
+        },
+        'second-opinion': {
+          body: 'Jifanya kama mw-reviewer wa mashaka wa [plan or code]. Ungeweka pesa wapi itakatika kwanza, na nini kingeche kuliko nini?',
+          title: 'Pata maoni ya pili'
+        },
+        'plan-my-day': {
+          body: 'Panga kazi zilizo wazi katika mradi huu kwa athari, na chagua vitu vitatu vinavyopaswa kufanya leo, pamoja na sababu ya kila kimoja.',
+          title: 'Panga siku yangu'
+        },
+        'summarize-thread': {
+          body: 'Muhtasari mazungumzo haya: maamuzi yaliyofanywa, maswali yaliyo wazi, na yanayotokea sasa. Iwe chini ya maneno 150.',
+          title: 'Muhtasari mada hii'
+        },
+        'draft-reply': {
+          body: 'Andika majibu ya [message] kwa sauti yangu: fupi, ya ukweli, bila maneno ya kucheleza. Taja kitu kimoja ambacho bado ninahitaji kutoka kwao.',
+          title: 'Andika majibu'
+        },
+        checklist: {
+          body: 'Badilisha [goal] kuwa orodha ya vitu iliyopangwa, yenye hatua ya uthibitishaji kwa kila kipengee, ili hakuna kitu kiweze kuwekewa alama ya kumalika bila ushahidi.',
+          title: 'Badilisha hii kuwa orodha ya vitu'
+        },
+        'meeting-notes': {
+          body: 'Badilisha maelezo haya kuwa vitu vya kazi yenye mmiliki na hatua inayofuata, kisha orodhesha yaliyo bado hayajatathminiwa.',
+          title: 'Maelezo kuwa vitu vya kazi'
+        },
+        'resume-work': {
+          body: 'Soma hali ya sasa ya mradi huu na niambie hasa tulipo simama, ni nini kilichothibitishwa, na hatua moja inayofuata.',
+          title: 'Endelea tulipo simama'
+        },
+        'find-open-todos': {
+          body: 'Tafuta katika mradi huu TODO, FIXME na njia za msimbo hazijikamilika, kisha zipange kwa hatari ikiwa zitaachwa.',
+          title: 'Tafuta kazi zilizobaki'
+        },
+        'recap-session': {
+          body: 'Muhtasari wa seshi iliyopita kuhusu [topic]: kilichobadilika kwenye diski, kilichodaiwa tu, na kitu gani bado kinahitaji uthibitisho.',
+          title: 'Muhtasari wa seshi iliyopita'
+        },
+        'catch-up-changes': {
+          body: 'Onyesha ni nini kilichobadilika katika repo hii tangu [date or commit], na utengeue mabadiliko ya tabia na mabadiliko ya muundo na ya mtindo wa maandishi.',
+          title: 'Fuatilia mabadiliko'
+        },
+        'restore-context': {
+          body: 'Jenga upya muktadha wangu kwa [task] kutoka repo na maelezo: inafanya nini, inajaribiwa vipi, na wapi inashindwa kwa kawaida.',
+          title: 'Rejesha muktadha wangu'
+        },
+        'code-review': {
+          body: 'Pitia mabadiliko ya sasa kwa matatizo ya kurudi nyuma, hali za kipekee zilizoondolewa na majaribio yaliyokosekana. Ripoti matokeo kwa ukali, ukionyesha faili na mstari.',
+          title: 'Ukaguzi wa msimbo'
+        },
+        'implementation-plan': {
+          body: 'Andika mpango mfupi wa utekelezaji kabla ya kubadilisha msimbo: faili, mpangilio wa mabadiliko, hatari, na jinsi kila hatua inavyothibitishwa.',
+          title: 'Mpango wa utekelezaji'
+        },
+        'explain-this': {
+          body: 'Eleza jinsi hii inavyofanya kazi na nionyeshe faili muhimu: kuingia, mtiririko wa data, na sehemu isiyo wazi.',
+          title: 'Eleza msimbo huu'
+        },
+        'write-tests': {
+          body: 'Andika majaribio ambayo mabadiliko haya yamekosekana, pamoja na moja inayofeli kabla ya marekebisho. Yendeshe na onyesha matokeo.',
+          title: 'Andika majaribio yaliyokosekana'
+        },
+        'find-bug': {
+          body: 'Tafuta kwa nini [symptom] hutokea. Fanya dhana moja kwa wakati mmoja, ithibitisha au ikabidhi kwa kipimo, kisha tu badilisha msimbo.',
+          title: 'Tafuta hitilafu'
+        },
+        'tighten-diff': {
+          body: 'Punguza mabadiliko haya hadi diff ndogo zaidi inayotatua tatizo. Orodhesha unachopenda kuacha nini na kwa nini.',
+          title: 'Weka diff ndogo'
+        },
+        'scaffold-feature': {
+          body: 'Jenga [feature] kuanzia mwishi hadi mwisho: modeli ya data, kuingia, majaribio na nyaraka. Taja kila faili unayounda.',
+          title: 'Jenga kipengele'
+        },
+        'write-readme': {
+          body: 'Andika README ya mradi huu: unafanya nini, jinsi ya kuendesha, jinsi ya kuthibitisha inavyofanya kazi, na mipaka inayojulikana.',
+          title: 'Andika README'
+        },
+        'api-endpoint': {
+          body: 'Ongeza endpoint kwa [resource]: njia, uthibitishaji, hali za hitilafu na jaribio kwa kila hali. Fuata mifumo iliyopo.',
+          title: 'Ongeza endpoint'
+        },
+        'ui-component': {
+          body: 'Jenga [component] kwa kutumia vipengele vilivyopo: hali za kupakia, tupu, hitilafu na kamili, pamoja na ufikiaji wa klawiatura.',
+          title: 'Jenga kipengele cha UI'
+        },
+        'sample-data': {
+          body: 'Tengeneza data ya sampuli inayoaminika kwa [entity]: safi 20 zinazonyesha hali za kipekee ambazo UI lazima ishikilie.',
+          title: 'Tengeneza data ya sampuli'
+        },
+        'rename-across': {
+          body: 'Badilisha jina [old name] kuwa [new name] kila mahali inapotumika, ikiwa ni pamoja na majaribio, hati na mipangilio. Onyesha orodha kabla ya kuhariri.',
+          title: 'Badilisha majina kwenye msimbo wote'
+        },
+        'extract-function': {
+          body: 'Toa [block] uwe kitendakazi chenye jina na jaribio. Weka tabia isibadilike na eleza kwa nini jina linafaa.',
+          title: 'Toa kitendakazi'
+        },
+        'migrate-api': {
+          body: 'Hamisha [call site] hadi [new API]. Orodhesha kila tofauti ya tabia na uipe kila moja jaribio.',
+          title: 'Hamisha kwenda API mpya'
+        },
+        'update-deps': {
+          body: 'Sasisha [dependency] hadi toleo jipya linaloendana, endesha ukaguzi, na ripoti kilichovunjika na diff iliyokirekebisha.',
+          title: 'Sasisha vitegemezi'
+        },
+        'format-pass': {
+          body: 'Endesha kifomati kwenye [path] kama commit tofauti ili mabadiliko halisi yajayo yawe rahisi kusoma. Thibitisha kuwa diff ni ya uumbizaji tu.',
+          title: 'Pitio la kifomati pekee'
+        },
+        'tour-codebase': {
+          body: 'Nipe mwongozo wa kusoma msimbo huu: faili tano zinazoeleza zaidi yake, kwa mpangilio sahihi, kila moja na sentensi moja.',
+          title: 'Pitia msimbo'
+        },
+        'teach-concept': {
+          body: 'Nifundishe [concept] kuanzia kile ninachokijua kuhusu [related thing], na mfano mmoja uliotatuliwa na mtego mmoja.',
+          title: 'Nifundishe dhana'
+        },
+        'trace-dataflow': {
+          body: 'Fuatilia [value] kuanzia inapoingia kwenye mfumo hadi inapohifadhiwa na kuonyeshwa. Taja kila hatua kwa faili na kitendakazi.',
+          title: 'Fuatilia mtiririko wa data'
+        },
+        'quiz-me': {
+          body: 'Nihoji kuhusu [topic] kwa maswali matano yanayozidi kuwa magumu, kisha eleza yale ninayokosa.',
+          title: 'Nihoji'
+        },
+        'reading-list': {
+          body: 'Nipe orodha fupi ya kusoma kuhusu [topic]: vyanzo vya msingi kwanza, kwa kila kimoja inajibu nini na haijibu nini.',
+          title: 'Andaa orodha ya kusoma'
+        },
+        'profile-hotpath': {
+          body: 'Pima [path or function] na taja gharama tatu za juu kwa namba. Usibadilishe chochote hadi kipimo kirudiwe.',
+          title: 'Pima njia moto'
+        },
+        'reduce-tokens': {
+          body: 'Punguza gharama ya tokeni ya [prompt or request] kwa nusu bila kupoteza sehemu zinazobadilisha jibu. Onyesha kabla na baada.',
+          title: 'Punguza gharama ya tokeni'
+        },
+        'cache-plan': {
+          body: 'Buni akiba kwa [call]: ufunguo, ubatilishaji, hatari ya uchakavu na jaribio linalothibitisha kuwa usomaji wa kizamani hauwezi kutokea.',
+          title: 'Ongeza kache'
+        },
+        'query-tuning': {
+          body: 'Fanya [query] iwe haraka na onyesha mpango kabla ya na baada ya. Kama mpango haubadiliki, sema hivyo na usimame.',
+          title: 'Sasisha swali'
+        },
+        'bundle-size': {
+          body: 'Eleza kilichosababisha [bundle] kukua kwa [size] na kiondoe bila kubadilisha tabia. Onyesha uthibitisho wa tofauti ya ukubwa.',
+          title: 'Punguza ukubwa wa bundle'
+        },
+        'set-tone': {
+          body: 'Kuanzia sasa jibu kwa [tone, kwa mfano, mkali na fupi]. Weka msimbo na majukumu kwa Kiingereza.',
+          title: 'Weka toni'
+        },
+        'set-format': {
+          body: 'Jibu kwa kutoa kwanza, kisha hakuna zaidi ya mistari mitatu ya kusaidia. Hakuna utangulizi, hakuna muhtasari mwishoni.',
+          title: 'Weka muundo wa jibu'
+        },
+        'define-boundaries': {
+          body: 'Kumbuka sheria hizi za mradi huu: kila wakati [fanya hivi], kamwe [fanya hivyo]. Zitumie bila kuuliza tena.',
+          title: 'Fafanua unapaswa kufanya na usipafanye'
+        },
+        'remember-context': {
+          body: 'Hifadhi hili kama muktadha wa kudumu: [fact]. Tumia katika vipindi vya baadaye bila kuuliza.',
+          title: 'Kumbuka muktadha huu'
+        },
+        'explain-my-style': {
+          body: 'Soma ujumbe wangu wa mwisho na ueleze mtindo wangu wa kazi kwa pointi tano, kisha niambie unapaswa kubadilisha nini ili kukaa mtindo wake.',
+          title: 'Soma mtindo wangu'
+        },
+        'release-checklist': {
+          body: 'Andika orodha ya ukaguzi wa kutolewa kwa [version]: nini kilivyothibitishwa, nini kinachotolewa, nini kinachotangazwa, na kituo cha kurudi nyuma.',
+          title: 'Orodha ya ukaguzi wa kutolewa'
+        },
+        'migration-plan': {
+          body: 'Andika mpango wa uhamisho kwa [change]: mpangilio wa hatua, nini kinachoweza kuendeshwa mara mbili kwa usalama, na jinsi ya kuthibitisha kila hatua.',
+          title: 'Mpango wa uhamisho'
+        },
+        'test-plan': {
+          body: 'Andika mpango wa majaribio kwa [feature]: kesi zinazohusu, kila moja testi moja, na niupi ungeandika kwanza.',
+          title: 'Mpango wa majaribio'
+        },
+        'risk-register': {
+          body: 'Orodhesha hatari za [plan] pamoja na uwezekano, athari na ishara ya mapema rahisi zaidi kwa kila moja.',
+          title: 'Kumbukumbu ya hatari'
+        },
+        'rollback-plan': {
+          body: 'Andika mpango wa kurudi nyuma kwa [change]: hatua sahihi za kurudi, data gani lazima zihifadhiwe, na jinsi ya kuthibitisha kuwa kurudi nyuma kulifanya kazi.',
+          title: 'Mpango wa kurudi nyuma'
+        },
+        'debug-repro': {
+          body: 'Tengeneza mfano mdogo zaidi wa [bug] na uonyeshe ukishindwa. Usirekebishe kabla mfano wa hitilafu haujaaminika.',
+          title: 'Tengeneza mfano wa hitilafu'
+        },
+        'read-stacktrace': {
+          body: 'Soma ufuatiliaji huu wa rafu, taja fremu ya kwanza iliyo yetu, na sema msimbo ulikuwa katika hali gani wakati huo.',
+          title: 'Soma ufuatiliaji wa rafu'
+        },
+        'flaky-test': {
+          body: 'Gundua kwa nini [test] haitabiriki: ni muda, hali inayoshirikiwa au mazingira? Ripoti ushahidi, kisha rekebisha sababu.',
+          title: 'Dhibiti jaribio lisilothabiti'
+        },
+        'env-diff': {
+          body: 'Linganisha mazingira ambapo [thing] hufanya kazi na ambapo hushindwa: matoleo, njia, vigeu vya mazingira, ruhusa.',
+          title: 'Linganisha mazingira'
+        },
+        'recover-state': {
+          body: 'Hali hii imeharibika: [symptom]. Tambua kilicho bado kizima, fanya nakala rudufu, kisha rekebisha kwa hatua moja inayoweza kuthibitishwa kwa wakati mmoja.',
+          title: 'Rejesha hali iliyoharibika'
+        }
+      }
     }
   },
   statusStack: {

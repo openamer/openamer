@@ -1970,7 +1970,297 @@ export const nv = defineLocale({
     attachments: count => `${count} naaltsoos bee sidá${count === 1 ? '' : 's'}`,
     previewLabel: label => `Áłtsé yíníłʼį́ ${label}`,
     couldNotPreview: label => `No se pudo previsualizar ${label}`,
-    removeAttachment: label => `Eliminar ${label}`
+    removeAttachment: label => `Eliminar ${label}`,
+    promptLab: {
+      title: 'Prompt gomaha',
+      description: "Dííshjįį́, naaltsoos yee' nitsékees yee' hólǫ́, doodago nitsékees níní ályaa níkéyah.",
+      searchPlaceholder: "Nitsékees yee' hólǫ́",
+      saved: 'Nitsékees níkéyah',
+      savedEmpty: "Nitsékees níkéyah doo yit'į́ yet.",
+      topicsTitle: 'Naaltsoos',
+      showLess: "Ts'éiyá'íí yilt'e' doo",
+      showMore: "Ts'éí'ał yilt'e' doo",
+      filterAll: "T'ááłádei",
+      filterCore: 'OpenAmer',
+      filterOwn: 'Shá',
+      empty: 'Prompt doo hólǫ́',
+      emptyHint: "Naaltsoos yííł'į́ yee' hodíílnih dóó dííshjįį́ yooł'į́į́ł.",
+      newPrompt: "Prompt t'ááłádei",
+      newPromptTitle: "Yá'átʼééh",
+      newPromptBody: "Prompt yá'átʼééh [placeholders] doo bąąh dahólǫ́",
+      savePrompt: 'Prompt níkéyah',
+      cancelPrompt: "Yídah doołk'ił",
+      bookmark: "Prompt yíkáá' doołk'ił",
+      unsavePrompt: "Yíkáá' yooł'į́į́ł",
+      removePrompt: "Prompt yooł'į́į́ł",
+      suggestedByCore: "OpenAmer yee' nihá bąąh yá'átʼééh",
+      createdByYou: 'Níní ályaa',
+      insertHint: "Prompt doo nitsékees yee' yíkáá' dootł'izh",
+      topics: {
+        analyze: 'Dííshjįį́',
+        ask: 'Aʼaaní',
+        assist: 'Kʼadʼahá',
+        followUp: 'Tʼááʼááłáʼí',
+        code: 'Bikááʼ',
+        create: 'Házhóóh',
+        edit: 'Baʼajįʼ bizaad',
+        learn: 'Yee naashá',
+        optimize: 'Báʼáshʼááł',
+        personalize: 'Hózhóóh',
+        prepare: 'Hózhóóh',
+        troubleshoot: 'Báʼáshʼááł'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: 'AI-áshʼááł bizaad dóó hózhóóh bizaad bee ályaa [purpose]: tʼáá áko, tʼáá áko, dóó tʼáá áko',
+          title: 'AI dóó hózhóóh bee ályaa'
+        },
+        'compare-options': {
+          body: '[Option A] dóó [Option B] bee ályaa [project] tʼáá áko, dóó tʼáá áko, dóó tʼáá áko',
+          title: 'Option A dóó B bee ályaa'
+        },
+        'compare-history': {
+          body: '[projects or approaches] bee ályaa [time range] dóó tʼáá áko',
+          title: 'Hózhóóh bee ályaa'
+        },
+        'summarize-differences': {
+          body: '[tool 1] dóó [tool 2] bee ályaa [use case] tʼáá áko: bizaad, tʼáá áko, tʼáá áko, tʼáá áko',
+          title: 'Tool bizaad bee ályaa'
+        },
+        'root-cause': {
+          body: '[symptom] bee ályaa dóó tʼáá áko',
+          title: 'Bizaad dóó symptom bee ályaa'
+        },
+        'measure-claim': {
+          body: 'Shíʼááł [claim]. Tʼáá áko bizaad bee ályaa',
+          title: 'Claim bee ályaa'
+        },
+        'clarify-scope': {
+          body: '[task] bee ályaa, tʼáá áko aʼaaní',
+          title: 'Ałtse bizaad tʼáá áko kʼad'
+        },
+        'challenge-assumptions': {
+          body: 'Hózhǫ́ą́ágo bee ályaa [area] bitsʼą́ą́dóó. Áníyáásh tʼáá áko kʼad, áníyáásh tʼáá áko kʼad.',
+          title: 'Hózhǫ́ą́ágo bee ályaa'
+        },
+        'whats-missing': {
+          body: '[goal] bee ályaa. Bee ályaa, bee ályaa, bee ályaa, bee ályaa.',
+          title: 'Tʼáá áko kʼad'
+        },
+        'decision-record': {
+          body: '[decision] bee ályaa: bee ályaa, bee ályaa, bee ályaa, bee ályaa, bee ályaa.',
+          title: 'Bee ályaa'
+        },
+        'second-opinion': {
+          body: '[plan or code] bee ályaa. Bee ályaa, bee ályaa.',
+          title: 'Bee ályaa'
+        },
+        'plan-my-day': {
+          body: 'Bee ályaa, bee ályaa, bee ályaa.',
+          title: 'Béésh tʼáá áko kʼad'
+        },
+        'summarize-thread': {
+          body: 'Bee ályaa: bee ályaa, bee ályaa, bee ályaa. 150 ádooltʼééh.',
+          title: 'Bee ályaa'
+        },
+        'draft-reply': {
+          body: '[message] bee ályaa: bee ályaa, bee ályaa, bee ályaa. Bee ályaa.',
+          title: 'Bee ályaa'
+        },
+        checklist: {
+          body: '[goal] bee ályaa, bee ályaa, bee ályaa.',
+          title: 'Bee ályaa'
+        },
+        'meeting-notes': {
+          body: 'Bee ályaa, bee ályaa, bee ályaa.',
+          title: 'Bee ályaa'
+        },
+        'resume-work': {
+          body: 'Bee ályaa, bee ályaa, bee ályaa.',
+          title: 'Bee ályaa'
+        },
+        'find-open-todos': {
+          body: 'Bee ályaa, bee ályaa, bee ályaa.',
+          title: 'Bee ályaa'
+        },
+        'recap-session': {
+          body: '[topic] bee ályaa: bee ályaa, bee ályaa, bee ályaa.',
+          title: 'Bee ályaa'
+        },
+        'catch-up-changes': {
+          body: 'Kʼad [date or commit] tʼáá áłtségo bee ályaa doo OpenAmer repo íígo bee ályaa doo, ádóó bee ályaa doo tʼáá áłtségo bee ályaa doo tʼáá áłtségo bee ályaa doo.',
+          title: 'Bááʼááhgo bee hólǫ́'
+        },
+        'restore-context': {
+          body: 'Hózhóóhgo bee ályaa [task] tʼáá áłtsé eí tʼáá áko: tʼáá áko bee ályaa, tʼáá áko bee hólǫ́, ádóó tʼáá áko bee hólǫ́',
+          title: 'Hózhóóhgo bee ályaa'
+        },
+        'code-review': {
+          body: 'Tʼáá áko bee hólǫ́ tʼáá áko bee hólǫ́, tʼáá áko bee hólǫ́, ádóó tʼáá áko bee hólǫ́. Tʼáá áko bee hólǫ́',
+          title: 'Kʼad bee ályaa'
+        },
+        'implementation-plan': {
+          body: 'Tʼáá áko bee ályaa tʼáá áko bee ályaa: tʼáá áko, tʼáá áko, tʼáá áko, ádóó tʼáá áko bee hólǫ́',
+          title: 'Ályaa bee hólǫ́'
+        },
+        'explain-this': {
+          body: 'Tʼáá áko bee hólǫ́ ádóó tʼáá áko bee hólǫ́: tʼáá áko, tʼáá áko, ádóó tʼáá áko bee hólǫ́',
+          title: 'Bee ályaa bee hólǫ́'
+        },
+        'write-tests': {
+          body: 'Tʼáá áko bee hólǫ́ tʼáá áko bee hólǫ́, tʼáá áko bee hólǫ́. Tʼáá áko bee hólǫ́',
+          title: 'Tʼáá áko bee hólǫ́'
+        },
+        'find-bug': {
+          body: 'Tʼáá áko bee hólǫ́ [symptom]. Tʼáá áko bee hólǫ́, tʼáá áko bee hólǫ́, ádóó tʼáá áko bee hólǫ́',
+          title: 'Bee hólǫ́ bee hólǫ́'
+        },
+        'tighten-diff': {
+          body: 'Tʼáá áko bee hólǫ́ tʼáá áko bee hólǫ́. Tʼáá áko bee hólǫ́',
+          title: 'Tʼáá áko bee hólǫ́'
+        },
+        'scaffold-feature': {
+          body: 'Tʼáá áko bee hólǫ́ [feature]: tʼáá áko, tʼáá áko, tʼáá áko, ádóó tʼáá áko. Tʼáá áko bee hólǫ́',
+          title: 'Feature bee hólǫ́'
+        },
+        'write-readme': {
+          body: 'README bee hólǫ́: tʼáá áko, tʼáá áko, tʼáá áko, ádóó tʼáá áko',
+          title: 'README bee hólǫ́'
+        },
+        'api-endpoint': {
+          body: 'Tʼáá áko bee hólǫ́ [resource]: tʼáá áko, tʼáá áko, tʼáá áko, ádóó tʼáá áko. Tʼáá áko bee hólǫ́',
+          title: 'Endpoint bee hólǫ́'
+        },
+        'ui-component': {
+          body: 'Tʼáá áko bee hólǫ́ [component]: tʼáá áko, tʼáá áko, tʼáá áko, ádóó tʼáá áko',
+          title: 'UI component bee hólǫ́'
+        },
+        'sample-data': {
+          body: 'Tʼáá áko bee hólǫ́ [entity]: 20 tʼáá áko bee hólǫ́',
+          title: 'Sample data bee hólǫ́'
+        },
+        'rename-across': {
+          body: '[old name] bee ádooltʼįįh [new name] bee ádooltʼįįh hózhóóh, tʼáá áłtsé tʼáá ákótʼééʼ dį́įh, tʼáá ákótʼééʼ tʼáá ákótʼééʼ tʼáá ákótʼééʼ. Ádooltʼįįh bitsʼą́ą́dóó tʼáá ákótʼééʼ tʼáá ákótʼééʼ.',
+          title: 'Codebase tʼáá ákótʼééʼ ádooltʼįįh'
+        },
+        'extract-function': {
+          body: 'Extract [block] bee ádooltʼįįh function tʼáá ákótʼééʼ. Tʼáá ákótʼééʼ tʼáá ákótʼééʼ tʼáá ákótʼééʼ.',
+          title: 'Function extract'
+        },
+        'migrate-api': {
+          body: 'Migrate [call site] [new API] bikooh.',
+          title: 'New API migrate'
+        },
+        'update-deps': {
+          body: 'Update [dependency] tʼáá ákótʼééʼ, check, tʼáá ákótʼééʼ.',
+          title: 'Dependencies update'
+        },
+        'format-pass': {
+          body: 'Run formatter [path] commit, tʼáá ákótʼééʼ.',
+          title: 'Tʼáá ádíníłʼį́į́h tʼéiyá naʼałkaah'
+        },
+        'tour-codebase': {
+          body: 'Codebase tʼáá ákótʼééʼ: 5 files, tʼáá ákótʼééʼ, tʼáá ákótʼééʼ.',
+          title: 'Codebase tour'
+        },
+        'teach-concept': {
+          body: 'Teach me [concept] [related thing] tʼáá ákótʼééʼ, tʼáá ákótʼééʼ.',
+          title: 'Concept teach'
+        },
+        'trace-dataflow': {
+          body: 'Trace [value] tʼáá ákótʼééʼ, tʼáá ákótʼééʼ.',
+          title: 'Data flow trace'
+        },
+        'quiz-me': {
+          body: 'Quiz me [topic] 5 questions, tʼáá ákótʼééʼ.',
+          title: 'Shí naʼídíníłkid'
+        },
+        'reading-list': {
+          body: 'Reading list [topic]: tʼáá ákótʼééʼ, tʼáá ákótʼééʼ.',
+          title: 'Reading list curate'
+        },
+        'profile-hotpath': {
+          body: 'Profile [path or function] 3 costs, tʼáá ákótʼééʼ.',
+          title: 'Hot path profile'
+        },
+        'reduce-tokens': {
+          body: 'Token cost [prompt or request] tʼáá ákótʼééʼ, tʼáá ákótʼééʼ.',
+          title: 'Token cost reduce'
+        },
+        'cache-plan': {
+          body: 'Design cache [call]: key, invalidation, staleness risk, tʼáá ákótʼééʼ.',
+          title: 'Cache bee ályaa'
+        },
+        'query-tuning': {
+          body: '[query] tʼáá áko hólǫ́ǫ́ʼ chʼééh kʼad tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ. Tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ.',
+          title: 'Naʼídíkid bee ádíníłʼį́į́h'
+        },
+        'bundle-size': {
+          body: 'Haneʼą́ą́ʼ [bundle] [size] tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ. Tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ.',
+          title: 'Ałʼąą ádaʼalyaaʼii áłtsʼíísígo ádíníłʼį́į́h'
+        },
+        'set-tone': {
+          body: 'Tʼáá áko hólǫ́ǫ́ʼ [tone, e.g. blunt and short]. Code tʼáá áko hólǫ́ǫ́ʼ English.',
+          title: 'Haneʼ bee ádíníłʼį́į́h'
+        },
+        'set-format': {
+          body: 'Tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ. Tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ.',
+          title: 'Binaʼ ádaʼalyaii bee ádíníłʼį́į́h'
+        },
+        'define-boundaries': {
+          body: 'Tʼáá áko hólǫ́ǫ́ʼ [do this], tʼáá áko hólǫ́ǫ́ʼ [do that]. Tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ.',
+          title: 'Do éí tʼáá áko'
+        },
+        'remember-context': {
+          body: 'Tʼáá áko hólǫ́ǫ́ʼ [fact]. Tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ.',
+          title: 'Hózhóą́ą́ą́ nihínííłtah'
+        },
+        'explain-my-style': {
+          body: 'Tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ.',
+          title: 'Níyááł tʼáá áko'
+        },
+        'release-checklist': {
+          body: 'Tʼáá áko hólǫ́ǫ́ʼ [version]: tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ.',
+          title: 'Yóóʼaʼníłʼį́į́h baa naʼídíkid'
+        },
+        'migration-plan': {
+          body: 'Tʼáá áko hólǫ́ǫ́ʼ [change]: tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ.',
+          title: 'Ałnááʼ nilį́į́h bee hazʼą́'
+        },
+        'test-plan': {
+          body: 'Tʼáá áko hólǫ́ǫ́ʼ [feature]: tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ.',
+          title: 'Ałkʼidíʼníłtą́ bee hazʼą́'
+        },
+        'risk-register': {
+          body: 'Tʼáá áko hólǫ́ǫ́ʼ [plan] tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ.',
+          title: 'Nahodzid bee akʼeʼalchí'
+        },
+        'rollback-plan': {
+          body: '[change] bá náánáájááh bee hazʼą́ą́ʼ ákʼeʼalchí: tʼáá ákótʼéego náánáájááh bee íʼíníłʼįįh, haʼátʼíí haneʼ bee yisdáhodoozįįł, dóó haa shį́į́ bee hóóʼįįd doo náánáájááh yáʼátʼéhígíí.',
+          title: 'Náánáájááh bee hazʼą́ą́ʼ'
+        },
+        'debug-repro': {
+          body: '[bug] tʼáá áánígo bee ádaatʼééh bee łáʼígo ályaa, tʼáá áánígo bee łéʼéh bee ályaa. Repro tʼáá áánígo ályaa łáʼígo hólǫ́ǫ́ʼ tʼáá áánígo ályaa.',
+          title: 'Reproduction ályaa'
+        },
+        'read-stacktrace': {
+          body: 'Stack trace bił náníshą́ą́ʼ, tʼáá áánígo bee ádaatʼééh bee łáʼígo ályaa, tʼáá áánígo bee łéʼéh bee ályaa.',
+          title: 'Stack trace náníshą́ą́ʼ'
+        },
+        'flaky-test': {
+          body: '[test] bee ádaatʼééh bee łáʼígo ályaa: timing, shared state, environment? Evidence bee ályaa, tʼáá áánígo bee łéʼéh bee ályaa.',
+          title: 'Flaky test bee ályaa'
+        },
+        'env-diff': {
+          body: '[thing] bee ádaatʼééh bee łáʼígo ályaa, bee łéʼéh bee ályaa: versions, paths, env vars, permissions.',
+          title: 'Environments bee ályaa'
+        },
+        'recover-state': {
+          body: 'State bee ádaatʼééh bee łáʼígo ályaa: [symptom]. Bee ádaatʼééh bee łáʼígo ályaa, back it up, tʼáá áánígo bee łéʼéh bee ályaa.',
+          title: 'Broken state bee ályaa'
+        }
+      }
+    }
   },
   updates: {
     stages: {

@@ -2904,6 +2904,296 @@ ${mode} standartini saqlash uchun bo'sh qoldiring.`,
         description: 'Tanlangan kod qanday ishlashini tushuntiring va asosiy fayllarga havola bering.',
         text: "Iltimos, bu qanday ishlashini tushuntiring va asosiy fayllarni ko'rsating."
       }
+    },
+    promptLab: {
+      title: 'Prompt laboratoriyasi',
+      description: 'Qidiring, mavzu bo‘yicha ko‘rib chiqing yoki o‘z promptlaringizni saqlang.',
+      searchPlaceholder: 'Promptlarni topish',
+      saved: 'Saqlangan promptlar',
+      savedEmpty: 'Hali saqlangan promptlar yo‘q',
+      topicsTitle: 'Mavzular',
+      showLess: 'Kamroq ko‘rsatish',
+      showMore: 'Ko‘proq ko‘rsatish',
+      filterAll: 'Barchasi',
+      filterCore: 'OpenAmer',
+      filterOwn: 'Meniki',
+      empty: 'Mos prompt topilmadi',
+      emptyHint: 'Boshqa mavzuni tanlang yoki qidiruvni tozalang.',
+      newPrompt: 'Yangi prompt',
+      newPromptTitle: 'Sarlavha',
+      newPromptBody: 'Prompt matni [o‘rinbosarlar] bilan',
+      savePrompt: 'Promptni saqlash',
+      cancelPrompt: 'Bekor qilish',
+      bookmark: 'Promptni xatcho‘pga qo‘shish',
+      unsavePrompt: 'Xatcho‘pni olib tashlash',
+      removePrompt: 'Promptni o‘chirish',
+      suggestedByCore: 'OpenAmer taklif qilgan',
+      createdByYou: 'Siz yaratgan',
+      insertHint: 'Promptga bosish uni kompozitorga kiritadi',
+      topics: {
+        analyze: 'Tahlil qilish',
+        ask: 'Savol berish',
+        assist: 'Yordam berish',
+        followUp: 'Kuzatish',
+        code: 'Kodlash',
+        create: 'Yaratish',
+        edit: 'Tahrirlash',
+        learn: "O'rganish",
+        optimize: 'Optimallashtirish',
+        personalize: 'Shaxsiylashtirish',
+        prepare: 'Tayyorlash',
+        troubleshoot: 'Muammolarni hal qilish'
+      },
+      prompts: {
+        'compare-ai-vs-manual': {
+          body: "AI yordamida tahlilni qo'lda tahlil bilan [maqsad] uchun solishtirish: kuchli tomonlar, ko'rib chiqilmagan nuqsonlar va qaysi usul qaysi holatda afzal.",
+          title: "AI va qo'lda tahlilni solishtirish"
+        },
+        'compare-options': {
+          body: "[Variant A] va [Variant B]ning [loyiha] uchun afzallik va kamchiliklarini bir xil mezonlar bo'yicha ro'yxatga olish, so'ng sababini ko'rsatib birini tavsiya qilish.",
+          title: 'A va B variantlarini taqqoslash'
+        },
+        'compare-history': {
+          body: "[loyihalar yoki yondashuvlar]ning [vaqt oralig'i] davomida natijalarini solishtirish va hali ham tegishli bo'lgan xulosalarni ajratib olish.",
+          title: "O'tgan natijalarni solishtirish"
+        },
+        'summarize-differences': {
+          body: "[vosita 1] va [vosita 2]ning [ish holati] uchun asosiy farqlarini jadvalda qisqacha ko'rsatish: imkoniyat, narx, mehnat, xavf.",
+          title: 'Vositalar farqlarini qisqacha bayon qilish'
+        },
+        'root-cause': {
+          body: "[alomat]ni tahlil qilish va asosiy sababni yon ta'sirdan ajratish. Har bir gipoteza uchun uni yolg'on ko'rsatadigan tekshiruvni nomlash.",
+          title: 'Sababni alomatdan ajratish'
+        },
+        'measure-claim': {
+          body: "Mening da'vom: [claim]. Uni tasdiqlaydigan yoki rad etadigan aniq o'lchovni belgilang, so'ng uni o'tkazing va raqamni hisob bering.",
+          title: "Da'voni o'lchovga aylantirish"
+        },
+        'clarify-scope': {
+          body: "[vazifa]ni bajarishdan oldin, dizayni eng ko'p o'zgartiradigan beshta savolni menga bering.",
+          title: 'Qurishdan oldin aniqlashtirish'
+        },
+        'challenge-assumptions': {
+          body: 'Ushbu reja [area] bo‘yicha qanday taxminlarga tayanadi? Qaysilari tasdiqlangan, qaysilari taxmin ekanini belgilang.',
+          title: 'Yashirin taxminlarni ochib bering'
+        },
+        'whats-missing': {
+          body: '[goal] bajarilgan deb hisoblash uchun bu yerda nima yetishmayapti? Dalillar, testlar, hujjatlar va xatolarni qayta ishlash bo‘yicha bo‘shliqlarni alohida ko‘rsating.',
+          title: 'Hali nima yetishmayapti'
+        },
+        'decision-record': {
+          body: '[decision] uchun qisqa qaror yozuvi tuzing: kontekst, ko‘rib chiqilgan variantlar, tanlov, oqibatlar va uni qaytaradigan narsa.',
+          title: 'Qaror yozuvini yozing'
+        },
+        'second-opinion': {
+          body: '[plan or code] ga shubhali muharrir sifatida qarang. Qayerda birinchi bo‘lib buzilishiga qo‘yilgan bo‘lardingiz va unga qarshi eng arzon himoya nima?',
+          title: 'Ikkinchi fikr oling'
+        },
+        'plan-my-day': {
+          body: 'Bu loyihadagi ochiq ishlarni ta’sir bo‘yicha tartiblang va bugun qilishim kerak bo‘lgan uchta narsani tanlang, har biri uchun sabab bilan.',
+          title: 'Kunimni rejalashtiring'
+        },
+        'summarize-thread': {
+          body: 'Bu suhbatni qisqacha bayon qiling: qabul qilingan qarorlar, ochiq savollar va keyingi bosqich. 150 so‘zdan oshmasin.',
+          title: 'Bu mavzuni qisqacha bayon qiling'
+        },
+        'draft-reply': {
+          body: '[message] ga mening ovozimda javob yozing: qisqa, faktli, ortiqcha narsa yo‘q. Ularidan hali kerak bo‘lgan bitta narsani ayting.',
+          title: 'Javob yozing'
+        },
+        checklist: {
+          body: '[goal] ni tartiblangan ro‘yxatga aylantiring, har bir element uchun tekshiruv bosqichi bilan, shunda hech narsa dalilsiz bajarilgan deb belgilanmasin.',
+          title: 'Buni ro‘yxatga aylantiring'
+        },
+        'meeting-notes': {
+          body: 'Bu qaydlarni mas’ul va keyingi qadam bilan vazifa elementlariga aylantiring, keyin hali qaror qilinmagan narsalarni ro‘yxatlang.',
+          title: 'Qaydlarni vazifalarga aylantiring'
+        },
+        'resume-work': {
+          body: 'Bu loyihaning joriy holatini o‘qing va qayerda to‘xtaganimizni, nima tasdiqlanganini va keyingi yagona qadamni aniq ayting.',
+          title: 'To‘xtagan joyimizdan davom eting'
+        },
+        'find-open-todos': {
+          body: 'Bu loyihada TODO, FIXME va yarim tugagan kod yo‘llarini qidiring, keyin ularni yolg‘iz qoldirilsa xavf bo‘yicha tartiblang.',
+          title: 'Ochiq qolgan joylarni toping'
+        },
+        'recap-session': {
+          body: '[topic] bo‘yicha oxirgi sessiyani qisqacha eslatib bering: diskda nima o‘zgardi, faqat da’vo qilindi, nima hali isbotlanishi kerak.',
+          title: 'Oxirgi sessiyani eslatib bering'
+        },
+        'catch-up-changes': {
+          body: 'Bu repozitoriyada [date or commit] dan beri nima o‘zgarganini ko‘rsating va xatti-harakat o‘zgarishlarini refaktor va formatlashdan ajrating.',
+          title: "O'zgarishlarni aniqlash"
+        },
+        'restore-context': {
+          body: '[task] uchun kontekstimni repo va izohlar asosida qayta qurish: u nima qiladi, qanday test qilinadi va qayerda odatda buziladi.',
+          title: 'Kontekstimni tiklash'
+        },
+        'code-review': {
+          body: "Joriy o'zgarishni regressiya, tushirilgan chekka holatlar va yetishmaydigan testlar bo'yicha ko'rib chiqish. Topshiqlarni og'irlik darajasiga ko'ra, fayl va qator bilan bildirish.",
+          title: "Kod ko'rib chiqish"
+        },
+        'implementation-plan': {
+          body: "Kodga tegishdan oldin qisqa bajarish rejasi yozish: fayllar, o'zgarishlar tartibi, xavflar va har bir qadam qanday tekshiriladi.",
+          title: 'Bajarish rejasi'
+        },
+        'explain-this': {
+          body: "Bu qanday ishlaydi va meni kalit fayllarga yo'naltirish: kirish nuqtasi, ma'lumot oqimi va tushunarsiz qism.",
+          title: 'Bu kodni tushuntirish'
+        },
+        'write-tests': {
+          body: "Bu o'zgarishda yetishmayotgan testlarni yozish, shu jumladan tuzatishdan oldin muvaffaqiyatsiz bo'ladigan test. Ularni ishga tushirib, natijani ko'rsatish.",
+          title: 'Yetishmayotgan testlarni yozish'
+        },
+        'find-bug': {
+          body: "[symptom] ning sababini topish. Har safar bitta gipoteza shakllantirish, uni o'lchov bilan tasdiqlash yoki rad etish, faqat keyin kodni o'zgartirish.",
+          title: 'Xatoni topish'
+        },
+        'tighten-diff': {
+          body: "Bu o'zgarishni muammoni hal qiladigan eng kichik diffga keltirish. Nimalarni tashlab qolishini va nima uchun ro'yxat qilish.",
+          title: 'Diffni kichik saqlash'
+        },
+        'scaffold-feature': {
+          body: "[feature] ni uchdan-uchgacha qurish: ma'lumot modeli, kirish nuqtasi, testlar va hujjatlar. Yaratgan har bir faylni nomini ko'rsatish.",
+          title: 'Xususiyatni qurish'
+        },
+        'write-readme': {
+          body: "Bu loyiha uchun README yozish: u nima qiladi, qanday ishga tushiriladi, ishlashini qanday tekshirish va ma'lum cheklovlar.",
+          title: 'README yozish'
+        },
+        'api-endpoint': {
+          body: "[resource] uchun endpoint qo'shish: marshrut, validatsiya, xato holatlari va har bir holat uchun test. Mavjud andoza bo'yicha amal qilish.",
+          title: "Endpoint qo'shish"
+        },
+        'ui-component': {
+          body: "[component] ni mavjud primitivlar bilan qurish: yuklanish, bo'sh, xato va to'liq holatlar, shu bilan klaviatura orqali kirish.",
+          title: 'UI komponentini qurish'
+        },
+        'sample-data': {
+          body: "[entity] uchun haqiqiy namuna ma'lumotlarini yaratish: UI chidab olishi kerak bo'lgan chekka holatlarni ko'rsatadigan 20 qator.",
+          title: "Namuna ma'lumotlarini yaratish"
+        },
+        'rename-across': {
+          body: '[old name] nomini u ishlatilgan hamma joyda, jumladan testlar, hujjatlar va konfiguratsiyada ham [new name] ga o‘zgartir. Tahrirlashdan oldin ro‘yxatni ko‘rsat.',
+          title: 'Kod bazasi bo‘ylab nomini o‘zgartirish'
+        },
+        'extract-function': {
+          body: '[block] ni nomlangan funksiyaga test bilan ajrat. Xatti-harakat bir xil qolsin va nom nima uchun to‘g‘ri ekanini ayt.',
+          title: 'Funksiyani ajratish'
+        },
+        'migrate-api': {
+          body: '[call site] ni [new API] ga ko‘chir. Har bir xatti-harakat farqini sanab o‘t va har birini test bilan qoplab chiq.',
+          title: 'Yangi API ga ko‘chish'
+        },
+        'update-deps': {
+          body: '[dependency] ni eng yangi mos versiyaga yangila, tekshiruvlarni ishga tushir va nima buzilganini uni tuzatgan diff bilan xabar qil.',
+          title: 'Bog‘liqliklarni yangilash'
+        },
+        'format-pass': {
+          body: 'Formatterni [path] da alohida commit sifatida ishga tushir, shunda keyingi haqiqiy o‘zgarish o‘qiladigan bo‘lsin. Diff faqat formatlash ekanini isbotla.',
+          title: 'Faqat formatterdan o‘tish'
+        },
+        'tour-codebase': {
+          body: 'Menga bu kod bazasi bo‘ylab o‘qish sayohatini bering: uning katta qismini tushuntiruvchi beshta fayl, to‘g‘ri tartibda, har biriga bitta jumla.',
+          title: 'Kod bazasi bo‘ylab sayohat'
+        },
+        'teach-concept': {
+          body: 'Menga [concept] ni [related thing] haqida allaqachon bilganlarimdan boshlab o‘rgat, bitta ishlangan misol va bitta tuzoq bilan.',
+          title: 'Tushunchani o‘rgat'
+        },
+        'trace-dataflow': {
+          body: '[value] ning tizimga kirgan joyidan saqlanadigan va ko‘rsatiladigan joyigacha izini kuzat. Har bir sakrashni fayl va funksiya bilan nomla.',
+          title: 'Ma’lumot oqimini kuzat'
+        },
+        'quiz-me': {
+          body: 'Meni [topic] bo‘yicha qiyinlashib boradigan beshta savol bilan sinab ko‘r, keyin xato qilganlarimni tushuntir.',
+          title: 'Meni sinab ko‘r'
+        },
+        'reading-list': {
+          body: 'Menga [topic] bo‘yicha qisqa o‘qish ro‘yxatini ber: birinchi navbatda birlamchi manbalar, har biri nimaga javob beradi va nimaga bermaydi.',
+          title: 'O‘qish ro‘yxatini tuz'
+        },
+        'profile-hotpath': {
+          body: '[path or function] ni profilga ol va raqamlar bilan eng katta uchta xarajatni nomla. O‘lchov takrorlanmaguncha hech narsani o‘zgartirma.',
+          title: 'Issiq yo‘lni profilga ol'
+        },
+        'reduce-tokens': {
+          body: '[prompt or request] ning token xarajatini javobni o‘zgartiradigan qismlarni yo‘qotmasdan yarmiga qisqartir. Oldin va keyingisini ko‘rsat.',
+          title: 'Token xarajatini kamaytir'
+        },
+        'cache-plan': {
+          body: '[call] uchun keshni loyihala: kalit, invalidatsiya, eskirish xavfi va eskirgan o‘qish sodir bo‘lmasligini isbotlovchi test.',
+          title: "Kesh qo'shish"
+        },
+        'query-tuning': {
+          body: "[query] ni tezlashtiring va reja oldin ham, keyin ham ko'rsating. Agar reja o'zgarmasa, shuni ayting va to'xtang.",
+          title: "So'rovni sozlash"
+        },
+        'bundle-size': {
+          body: "[bundle] ni [size] ga oshishga nima sabab bo'lganini tushuntiring va xatti-harakatni o'zgartirmasdan olib tashlang. Hajm farqini isbotlang.",
+          title: 'Bundle ni kichraytirish'
+        },
+        'set-tone': {
+          body: 'Bundan keyin [tone, e.g. blunt and short] uslubida javob bering. Kod va commitlarni inglizcha qoldiring.',
+          title: 'Uslubni belgilash'
+        },
+        'set-format': {
+          body: "Avval natijani bering, keyin ko'pi bilan uch qo'llab-quvvatlovchi qator. Kirish yo'q, oxirida xulosa yo'q.",
+          title: 'Javob formatini belgilash'
+        },
+        'define-boundaries': {
+          body: "Ushbu loyiha uchun ushbu qoidalarni eslab qoling: har doim [do this], hech qachon [do that]. Ulariga yana so'ramasdan amal qiling.",
+          title: 'Qilish va qilmaslikni belgilash'
+        },
+        'remember-context': {
+          body: "Buni doimiy kontekst sifatida saqlang: [fact]. Kelgusi sessiyalarda so'ramasdan foydalaning.",
+          title: 'Ushbu kontekstni eslab qolish'
+        },
+        'explain-my-style': {
+          body: "Oxirgi xabarlarimni o'qing va ish uslubimni besh nuqtada tasvirlang, keyin menga shunga moslash uchun nimani o'zgartirishingiz kerakligini ayting.",
+          title: "Uslubimni o'qish"
+        },
+        'release-checklist': {
+          body: "[version] uchun chiqarish ro'yxatini yozing: nima tekshirilgan, nima chiqariladi, nima e'lon qilinadi va rollback triggeri.",
+          title: "Chiqarish ro'yxati"
+        },
+        'migration-plan': {
+          body: '[change] uchun migratsiya rejasini yozing: qadamlar tartibi, nima ikki marta xavfsiz ishlaydi va har bir bosqichni qanday tekshirish.',
+          title: 'Migratsiya rejasi'
+        },
+        'test-plan': {
+          body: '[feature] uchun test rejasini yozing: muhim holatlar, har biriga bitta test va qaysinisini birinchi yozardingiz.',
+          title: 'Test rejasi'
+        },
+        'risk-register': {
+          body: "[plan] ning xavflarini ehtimollik, ta'sir va har biri uchun eng arzon dastlabki signal bilan ro'yxatlang.",
+          title: "Xavflar ro'yxati"
+        },
+        'rollback-plan': {
+          body: "[change] uchun rollback rejasini yozing: aniq qaytarish qadamlari, qanday ma'lumot saqlanishi kerak va rollback ishlaganini qanday isbotlash.",
+          title: 'Rollback rejasi'
+        },
+        'debug-repro': {
+          body: "[bug] uchun eng kichik reproduksiyani yaratib, uning ishlamasligini ko'rsat. Reproduksiya ishonchli bo'lmaguncha tuzatishga kirishma.",
+          title: 'Reproduksiya yarat'
+        },
+        'read-stacktrace': {
+          body: "Ushbu stack trace'ni o'qib, bizga tegishli birinchi frameni ayt va o'sha paytda kod qanday holatda bo'lganini ayt.",
+          title: "Stack trace'ni o'qi"
+        },
+        'flaky-test': {
+          body: "[test] nima uchun beqaror ekanini aniqla: bu vaqtmi, umumiy holatmi yoki muhitmi? Dalillarni ayt, so'ng sababni tuzat.",
+          title: 'Beqaror testni jilovla'
+        },
+        'env-diff': {
+          body: "[thing] ishlaydigan muhitni ishlamaydigan muhit bilan solishtir: versiyalar, yo'llar, env o'zgaruvchilari, ruxsatlar.",
+          title: 'Muhitlarni solishtir'
+        },
+        'recover-state': {
+          body: "Bu holat buzilgan: [symptom]. Nima hali butunligini aniqla, zaxira nusxasini ol, so'ng har bir tekshirsa bo'ladigan qadam bilan tuzat.",
+          title: 'Buzilgan holatni tikla'
+        }
+      }
     }
   },
   preview: {

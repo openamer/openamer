@@ -1120,6 +1120,12 @@ export const LOCALE_OPTIONS = [
     name: 'Torbeški',
     englishName: 'Torbeski',
     configValue: 'torbeski'
+  },
+  {
+    id: 'goranski',
+    name: 'Goranski',
+    englishName: 'Goranski',
+    configValue: 'goranski'
   }
 ] as const satisfies readonly { configValue: string; englishName: string; id: Locale; name: string }[];
 

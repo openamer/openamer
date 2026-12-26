@@ -35,9 +35,13 @@ def fake_world(tmp_path, monkeypatch):
 
 
 def _write_history(home, entries):
+    # Snapshots must carry the formula version fitness_trend() compares within.
+    # Without it they read as the pre-2026-12-25 definition, get excluded, and
+    # auto_tune's ">= 3 observations" gate silently never opens.
+    v = getattr(darwin, "FITNESS_FORMULA_VERSION", 1)
     with open(darwin.HISTORY_FILE, "w", encoding="utf-8") as f:
         for e in entries:
-            f.write(json.dumps(e) + "\n")
+            f.write(json.dumps(dict(e, formula=e.get("formula", v))) + "\n")
 
 
 def test_get_tuning_defaults_when_no_file(fake_world):
