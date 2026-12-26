@@ -1,20 +1,22 @@
 ---
 name: asi-core
-description: 'Use for ASI Core: 5 tools, heartbeat, 12 subsystems, CLI.'
+description: 'Use for ASI Core: 5 tools, heartbeat, 14 subsystems, CLI.'
 ---
 
 # ASI Core System
 
-## 16/16 ASI Capabilities PROVEN ✅ (Sept 2026)
+> **Correction, measured 2026-12-26.** `capability_inventory.json` reports **26 of 28** capabilities working (1 partial, 0 broken, 1 blocked) — not "16/16 proven"; `memory/asi_heartbeat.json` holds **14** subsystems (not 13); `cron/jobs.json` holds **178** jobs, **106** enabled; and the A2A transport is a **single-node prototype** whose peer set is empty. Counts below are the September/October 2026 snapshot.
+
+## Capability audit: 26 of 28 working (measured 2026-12-26; the Sept 2026 audit said 16/16)
 
 ## Model Config (Geld sparen)
 OpenRouter: $0 Balance. Weekly Limit reached.
 **Default:** custom:openrouter → google/gemma-4-31b-it:free (FREE)
 **Fallback:** Token Harbor free → local (lfm2.5:8b)
 
-## Heartbeat — 13 Subsysteme (native Engine, Stand 2026-10-11)
+## Heartbeat — 14 subsystems (native engine, measured 2026-12-26)
 a2a_server, darwin, swarm, a2a, learning, senses, system, security,
-outreach, infra, meta, desktop, **cognition**.
+outreach, infra, meta, desktop, **cognition**, si_core.
 
 **`cognition` ist NATIV** (`Subsystem(native=True)`, kein Cron dahinter): es
 fährt den integrierten Kognitions-Zyklus `tools/asi/cognition.py` alle 30 min
@@ -55,10 +57,10 @@ Schalter, kein Nebeneffekt.
 der nie funktionierte) → tot. Registry hätte sie nur mit Marker übernommen.
 
 ## Domain Mastery — 19/19 advanced+ (2 Milestones ✅)
-1. ASI-Audit 16/16 PROVEN ✅
+1. ASI audit: 26 of 28 working (2026-12-26)
 2. Domain-Mastery 19/19 advanced ✅
 3. Benchmark-Suite — 0.0% (Free-Modell-Limit)
-4. 1000 GitHub Stars — 6/1000
+4. 1000 GitHub Stars — 13/1000 (measured 2026-12-26)
 5. Desktop-App — missing
 
 ## Tools (5, in-process)
@@ -67,20 +69,16 @@ asi_status, asi_think (reasoning), asi_learn (subprocess), asi_remember (world m
 ## CLI
 openamer asi status|think|learn|remember|trigger|heartbeat
 
-## A2A Global Mesh
-Server :8085 mit echtem ASI Reasoning.  
-Hybrid-Mode: Direkt (Port 8085, Echtzeit) + Relay (GitHub, Fallback).  
+## A2A transport — single-node prototype (measured 2026-12-26)
+Signed peer card and ask/answer transport exist; the peer set holds one node today.
 Peer-Registrierung: directory/a2a/peers/\<host>.json
-
-## Commits (14) auf Branch fix/scoreboard-stale-openamer-home
-PR #67 offen — merge auf main nötig für Sichtbarkeit.
 
 ## Wichtige Dateien
 - tools/asi_core.py — 5 Tools
-- tools/asi/heartbeat.py — 12 Subsysteme
+- tools/asi/heartbeat.py — 14 Subsysteme (2026-12-26)
 - scripts/asi_heartbeat.py — Cron (5min)
 - scripts/a2a_server.py — A2A Server
-- scripts/asi_audit.py — 16/16 PROVEN
+- scripts/asi_audit.py — capability audit (16-item list; see capability_inventory.json for the 28-item audit)
 - openamer_cli/subcommands/asi.py — CLI
 - docs/asi-core.md, docs/landing/index.html, directory/a2a/README.md
 
