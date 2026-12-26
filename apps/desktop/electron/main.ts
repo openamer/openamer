@@ -5237,6 +5237,8 @@ async function ensureSearchEngine(): Promise<void> {
 
 // The in-app browser: one window of this app, start page = the local search
 // engine. Links open in the same window; Alt+Left/Right, F5 navigate.
+import { registerBrowserHost } from './browser-host'
+const BROWSER_UI_ROOT = path.join(OPENAMER_HOME, 'openamer-browser')
 let amerBrowserWindow: BrowserWindow | null = null
 
 async function openAmerBrowserWindow(): Promise<void> {
@@ -5249,31 +5251,20 @@ async function openAmerBrowserWindow(): Promise<void> {
     autoHideMenuBar: true,
     height: 900,
     title: 'OpenAmer Browser',
-    webPreferences: { sandbox: true },
-    width: 1280
+    webPreferences: {
+      contextIsolation: true,
+      preload: path.join(BROWSER_UI_ROOT, 'preload.js'),
+      sandbox: false,
+      webviewTag: true
+    },
+    width: 1400
   })
   amerBrowserWindow = win
   win.on('closed', () => {
     amerBrowserWindow = null
   })
-  win.webContents.setWindowOpenHandler(({ url }) => {
-    void win.loadURL(url)
-    return { action: 'deny' }
-  })
-  win.webContents.on('before-input-event', (event, input) => {
-    if (input.type !== 'keyDown') return
-    if (input.alt && input.key === 'Left' && win.webContents.canGoBack()) {
-      win.webContents.goBack()
-      event.preventDefault()
-    } else if (input.alt && input.key === 'Right' && win.webContents.canGoForward()) {
-      win.webContents.goForward()
-      event.preventDefault()
-    } else if (input.key === 'F5') {
-      win.webContents.reload()
-      event.preventDefault()
-    }
-  })
-  await win.loadURL(SEARCH_ENGINE_URL)
+  registerBrowserHost()
+  await win.loadFile(path.join(BROWSER_UI_ROOT, 'renderer', 'browser.html'))
 }
 
 ipcMain.handle('openamer:browser:open', () => openAmerBrowserWindow())
