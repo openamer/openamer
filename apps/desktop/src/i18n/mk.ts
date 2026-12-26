@@ -484,7 +484,8 @@ export const mk = defineLocale({
         mono: 'Чиста сива скала — минимално и фокусирано',
         openamer: 'Стаклени неутрални тонови со сини акценти на OpenAmer',
         'openamer-2026': 'Неутрални сиви, близу-црни акции, таблет-композер — стандардот за 2026',
-        slate: 'Хладна сиво-сина — тема насочена кон развој'
+        slate: 'Хладна сиво-сина — тема насочена кон развој',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Пребарајте ги своите теми или во VS Code Marketplace…',
       themeMarketplaceTag: 'Од VS Code Marketplace'

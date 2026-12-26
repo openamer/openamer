@@ -532,7 +532,8 @@ export const nv = defineLocale({
         mono: "Tʼį́ yá'átʼéh'į́ grayscale — tʼáá ałhání dóó nitsáhákees",
         openamer: "Tʼį́ yá'átʼéh'į́ glass dóó OpenAmer blue yá'átʼéh'į́",
         'openamer-2026': "Tʼį́ yá'átʼéh'į́ grey, tʼį́ yee' nitsáhákees actions, pill composer — 2026 díí bee ííshjání",
-        slate: 'Tʼááʼááshíʼ blue — biniiyé tʼááłáʼí'
+        slate: 'Tʼááʼááshíʼ blue — biniiyé tʼááłáʼí',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Hózhóóh bee hólǫ́',
       themeMarketplaceTag: 'VS Code Marketplace łeh'
@@ -2157,7 +2158,7 @@ export const nv = defineLocale({
         },
         'format-pass': {
           body: 'Run formatter [path] commit, tʼáá ákótʼééʼ.',
-          title: 'Formatter-only pass'
+          title: 'Tʼáá ádíníłʼį́į́h tʼéiyá naʼałkaah'
         },
         'tour-codebase': {
           body: 'Codebase tʼáá ákótʼééʼ: 5 files, tʼáá ákótʼééʼ, tʼáá ákótʼééʼ.',
@@ -2173,7 +2174,7 @@ export const nv = defineLocale({
         },
         'quiz-me': {
           body: 'Quiz me [topic] 5 questions, tʼáá ákótʼééʼ.',
-          title: 'Quiz me'
+          title: 'Shí naʼídíníłkid'
         },
         'reading-list': {
           body: 'Reading list [topic]: tʼáá ákótʼééʼ, tʼáá ákótʼééʼ.',
@@ -2193,19 +2194,19 @@ export const nv = defineLocale({
         },
         'query-tuning': {
           body: '[query] tʼáá áko hólǫ́ǫ́ʼ chʼééh kʼad tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ. Tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ.',
-          title: 'Tune the query'
+          title: 'Naʼídíkid bee ádíníłʼį́į́h'
         },
         'bundle-size': {
           body: 'Haneʼą́ą́ʼ [bundle] [size] tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ. Tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ.',
-          title: 'Shrink the bundle'
+          title: 'Ałʼąą ádaʼalyaaʼii áłtsʼíísígo ádíníłʼį́į́h'
         },
         'set-tone': {
           body: 'Tʼáá áko hólǫ́ǫ́ʼ [tone, e.g. blunt and short]. Code tʼáá áko hólǫ́ǫ́ʼ English.',
-          title: 'Set the tone'
+          title: 'Haneʼ bee ádíníłʼį́į́h'
         },
         'set-format': {
           body: 'Tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ. Tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ.',
-          title: 'Set the answer format'
+          title: 'Binaʼ ádaʼalyaii bee ádíníłʼį́į́h'
         },
         'define-boundaries': {
           body: 'Tʼáá áko hólǫ́ǫ́ʼ [do this], tʼáá áko hólǫ́ǫ́ʼ [do that]. Tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ.',
@@ -2221,15 +2222,15 @@ export const nv = defineLocale({
         },
         'release-checklist': {
           body: 'Tʼáá áko hólǫ́ǫ́ʼ [version]: tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ.',
-          title: 'Release checklist'
+          title: 'Yóóʼaʼníłʼį́į́h baa naʼídíkid'
         },
         'migration-plan': {
           body: 'Tʼáá áko hólǫ́ǫ́ʼ [change]: tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ.',
-          title: 'Migration plan'
+          title: 'Ałnááʼ nilį́į́h bee hazʼą́'
         },
         'test-plan': {
           body: 'Tʼáá áko hólǫ́ǫ́ʼ [feature]: tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ.',
-          title: 'Test plan'
+          title: 'Ałkʼidíʼníłtą́ bee hazʼą́'
         },
         'risk-register': {
           body: 'Tʼáá áko hólǫ́ǫ́ʼ [plan] tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ tʼáá áko hólǫ́ǫ́ʼ.',
