@@ -5196,6 +5196,45 @@ function sendWindowStateChanged(nextIsFullscreen?: boolean, target = mainWindow)
   webContents.send('openamer:window-state-changed', state)
 }
 
+const SEARCH_ENGINE_URL = 'http://127.0.0.1:8090/'
+
+function searchEngineUp(): Promise<boolean> {
+  return new Promise((resolve) => {
+    const req = http.get(SEARCH_ENGINE_URL, (res) => {
+      res.resume()
+      resolve(res.statusCode === 200)
+    })
+    req.on('error', () => resolve(false))
+    req.setTimeout(1200, () => {
+      req.destroy()
+      resolve(false)
+    })
+  })
+}
+
+// Opens the local search engine (apps/websearch). Starts it when the port is
+// still closed, then hands the URL to the system browser.
+async function openAmerSearch(): Promise<void> {
+  if (!(await searchEngineUp())) {
+    for (const root of [OPENAMER_HOME, ACTIVE_OPENAMER_ROOT]) {
+      const dir = path.join(root, 'apps', 'websearch')
+      if (!fileExists(path.join(dir, 'app', 'server.py'))) {
+        continue
+      }
+      const py = findPythonForRoot(root)
+      if (!py) {
+        continue
+      }
+      spawn(py, [path.join(dir, 'app', 'server.py')], { cwd: dir, detached: true, stdio: 'ignore' })
+      break
+    }
+    for (let i = 0; i < 60 && !(await searchEngineUp()); i += 1) {
+      await new Promise((r) => setTimeout(r, 250))
+    }
+  }
+  openExternalUrl(SEARCH_ENGINE_URL)
+}
+
 function buildApplicationMenu() {
   const template = []
 
@@ -5302,7 +5341,11 @@ function buildApplicationMenu() {
   template.push({
     label: 'Help',
     role: 'help',
-    submenu: [checkForUpdatesItem]
+    submenu: [
+      checkForUpdatesItem,
+      { type: 'separator' },
+      { label: 'OpenAmer Search', click: () => { void openAmerSearch() } }
+    ]
   })
 
   return Menu.buildFromTemplate(template)
