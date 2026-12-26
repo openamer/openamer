@@ -532,7 +532,7 @@ export const iu = defineLocale({
         openamer: 'ᖃᐅᑕᒫᑦ ᖃᐅᑕᒫᑦ OpenAmer ᖃᐅᑕᒫᑦ',
         'openamer-2026': 'ᓴᐅᒻᒪᑎᑐᐃᓐᓇᐃᑦ ᐊᑲᐅᔪᑦ, ᖃᐅᒻᒪᙱᑦᑐᐃᑦ, ᐱᔭᐅᔪᑦ ᐋᖅᑭᒃᓯᐃᑦ — 2026 ᑐᑭᓯᐅᑎ',
         slate: 'ᖃᐅᒻᒪᙱᑦᑐᑦ ᐊᑲᐅᔪᑦ — ᐱᔪᑎᒃᓴᐃᑦ ᐋᖅᑭᒃᓯᐃᑦ',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'ᐊᓂᔮᐤ ᐸᕐᓂᖅ ᐊᕐᓂᖅᑕᐅᔭᕆᐊᖅᑎᑦ ᐊᕐᓂᖅᑕᐅᔭᕆᐊᖅᑎᑦ ᐊᕐᓂᖅᑕᐅᔭᕆᐊᖅᑎᑦ'
       },
       themeSearchPlaceholder: 'ᕿᒥᕐᕈᓗᑦ ᐋᖅᑭᒃᓯᐃᑦ ᑕᒪᐃᓐᓂᒃ ᐅᕝᕙᓘᓐᓃᑦ VS Code Marketplace…',
       themeMarketplaceTag: 'VS Code Marketplace ᐅᓂᒃᑲᐅᑎᑕᐅᔪᑦ'
