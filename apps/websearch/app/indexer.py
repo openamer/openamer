@@ -390,10 +390,11 @@ def main(argv=None):
     con = db()
     if a.cmd == "seeds":
         urls = seeds_wikipedia(a.wikipedia, a.lang)
-        open(os.path.join(HERE, "..", "data", "seeds.txt"), "w").write("\n".join(urls))
+        open(os.path.join(HERE, "..", "data", "seeds.txt"), "w", encoding="utf-8").write("\n".join(urls))
         print(f"wrote {len(urls)} seeds")
     elif a.cmd == "crawl":
-        seeds = [l.strip() for l in open(a.seeds) if l.strip() and not l.startswith("#")]
+        seeds = [l.strip() for l in open(a.seeds, encoding="utf-8")
+                 if l.strip() and not l.startswith("#")]
         if a.also_wiki:
             seeds += seeds_wikipedia(a.also_wiki)
         for u in seeds:
