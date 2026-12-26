@@ -27,7 +27,7 @@ export type IntroProps = {
 // an empty or placeholder personality still gets real copy instead of nothing.
 const PERSONALITY_ALIASES = new Set(['', 'default', 'none', 'neutral'])
 
-const WORDMARK = 'OPENAMER AGENT'
+const WORDMARK = 'OPENAMER'
 
 /** Persona keys are slugs (`warm-helper`); the copy wants them spelled `Warm Helper`. */
 function titleize(value: string): string {
@@ -106,7 +106,7 @@ export function Intro({ personality, seed }: IntroProps) {
       <div className="w-full min-w-0">
         <p
           aria-label={WORDMARK}
-          className="fit-text mx-auto mb-1 w-[calc(100%-1rem)] font-['Collapse'] font-bold uppercase leading-[0.9] tracking-[0.08em] text-midground mix-blend-plus-lighter dark:text-foreground/90"
+          className="fit-text mx-auto mb-1 w-[calc(100%-1rem)] font-['Inter_Variable'] font-extrabold uppercase leading-[0.9] tracking-[0.08em] text-midground mix-blend-plus-lighter dark:text-foreground/90"
           style={{ '--fit-min': '2.75rem' } as CSSProperties}
         >
           <span>
