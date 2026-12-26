@@ -754,7 +754,7 @@ export const kn = defineLocale({
       sshErrNotInstalled:
         'OpenAmer remote host-ige installed illa. Ithage install cheyyitu (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) or OpenAmer path set cheyyitu.',
       sshErrPlatform:
-        'Unsupported remote platform. OpenAmer Desktop SSH mode supports Linux, macOS, and Windows remote hosts.',
+        'ಅನುಪಯೋಗಿಸಲಾಗದ ದೂರದ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್. OpenAmer ದೆಸ್ಕ್ಟಾಪ್ SSH ಮೋಡ್ Linux, macOS, ಮತ್ತು Windows ದೂರದ ಹೋಸ್ಟ್‌ಗಳನ್ನು ಬೆಂಬಲಿಸುತ್ತದೆ.',
       sshErrTimeout: 'SSH sambandha time out agide. Host unreachable vagi koti vasa.',
       sshErrUpdateRequired: 'Remote host-ige OpenAmer update cheyyuva before Desktop SSH-ge connect agide.',
       sshErrUnknown: 'SSH sambandha failed agide.'

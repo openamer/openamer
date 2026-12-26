@@ -234,7 +234,7 @@ Generated 2026-12-26 from the repository. RTL = right-to-left script.
 | `ve` | Tshivenḓa | Venda | 96% | 77% | LTR |
 | `vi` | Tiếng Việt | Vietnamese | 95% | 99% | LTR |
 | `vo` | Volapük | Volapuk | 96% | 97% | LTR |
-| `wa` | Walon | Walloon | 96% | 85% | LTR |
+| `wa` | Walon | Walloon | 96% | 87% | LTR |
 | `cy` | Cymraeg | Welsh | 93% | 83% | LTR |
 | `fy` | Frysk | Western Frisian | 93% | 75% | LTR |
 | `wo` | Wolof | Wolof | 96% | 71% | LTR |
