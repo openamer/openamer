@@ -23,12 +23,13 @@ describe('Intro wordmark', () => {
     expect(mark.textContent).not.toContain('AGENT')
   })
 
-  it('sets the mark in the bundled Inter face at extrabold', () => {
+  it('sets the mark in the bundled Inter face at medium weight, openly tracked', () => {
     render(<Intro />)
 
     const mark = screen.getByLabelText('OPENAMER')
 
     expect(mark.className).toContain("font-['Inter_Variable']")
-    expect(mark.className).toContain('font-extrabold')
+    expect(mark.className).toContain('font-medium')
+    expect(mark.className).toContain('tracking-[0.14em]')
   })
 })
