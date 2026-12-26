@@ -39,10 +39,7 @@ import { isReauthRequiredError, waitForOpenAmerReady } from './backend-health'
 import { canImportOpenAmerCli, shouldTrustOpenAmerOverride, verifyOpenAmerCli } from './backend-probes'
 import { waitForDashboardPortAnnouncement } from './backend-ready'
 import { shouldLatchBackendStartFailure, shouldLatchRemoteReauthFailure } from './backend-start-failure'
-import {
-  decideBootstrapMarkerFallback,
-  mayTrustRuntimeWithoutMarker
-} from './bootstrap-marker-fallback'
+import { decideBootstrapMarkerFallback, mayTrustRuntimeWithoutMarker } from './bootstrap-marker-fallback'
 import { detectRemoteDisplay, isWindowsBinaryPathInWsl, isWslEnvironment } from './bootstrap-platform'
 import { runBootstrap } from './bootstrap-runner'
 import { applyConnectionChange, resolveTerminalConnection } from './connection-apply'
@@ -174,7 +171,13 @@ import { installStdioGuards } from './stdio-guard'
 import { nativeOverlayWidth as computeNativeOverlayWidth, macTitleBarOverlayHeight } from './titlebar-overlay-width'
 import { decideUpdateChannel } from './update-channel'
 import { resolveBehindCount, shouldCountCommits } from './update-count'
-import { claimUpdateWorkerDrain, readLiveUpdateMarker, releaseUpdateWorkerDrain, waitForUpdateRelease, writeUpdateMarker } from './update-marker'
+import {
+  claimUpdateWorkerDrain,
+  readLiveUpdateMarker,
+  releaseUpdateWorkerDrain,
+  waitForUpdateRelease,
+  writeUpdateMarker
+} from './update-marker'
 import { runRebuildWithRetry } from './update-rebuild'
 import {
   buildRelaunchScript,
@@ -501,12 +504,7 @@ function installCheckoutCandidates() {
   // checkout in dev. installHomeCandidatesFromPaths walks each one's ancestors,
   // which is how a packaged build finds `<home>/openamer-agent` above itself.
   return installHomeCandidatesFromPaths(
-    [
-      process.env.OPENAMER_DESKTOP_OPENAMER_ROOT,
-      process.execPath,
-      APP_ROOT,
-      SOURCE_REPO_ROOT
-    ],
+    [process.env.OPENAMER_DESKTOP_OPENAMER_ROOT, process.execPath, APP_ROOT, SOURCE_REPO_ROOT],
     { isDirectory: directoryExists }
   )
 }
@@ -1286,6 +1284,7 @@ function openExternalUrl(rawUrl) {
   // (not in an external browser).
   if (parsed.protocol === 'http:' || parsed.protocol === 'https:') {
     void openAmerBrowserWindow(parsed.toString())
+
     return true
   }
 
@@ -2866,11 +2865,12 @@ async function applyUpdates(opts = {}) {
       workerDrainClaimed = true
       await waitForUpdateWorkers({
         inspect: () => activeUpdateWorkers(updateRoot, windowsPowerShellPath()),
-        onWait: pids => emitUpdateProgress({
-          stage: 'restart',
-          message: `Waiting for active development workers (${pids.join(', ')}) to finish before updating.`,
-          percent: null
-        })
+        onWait: pids =>
+          emitUpdateProgress({
+            stage: 'restart',
+            message: `Waiting for active development workers (${pids.join(', ')}) to finish before updating.`,
+            percent: null
+          })
       })
     }
 
@@ -2939,7 +2939,9 @@ async function applyUpdates(opts = {}) {
 
     return { ok: true, handedOff: true, updater }
   } finally {
-    if (workerDrainClaimed) { releaseUpdateWorkerDrain(OPENAMER_HOME, process.pid) }
+    if (workerDrainClaimed) {
+      releaseUpdateWorkerDrain(OPENAMER_HOME, process.pid)
+    }
     updateInFlight = false
   }
 }
@@ -2973,7 +2975,9 @@ async function handOffWindowsBootstrapRecovery(reason) {
   // --repair (full venv recreate) and drove reinstall loops. The venv interpreter
   // and the bootstrap-complete marker are present earlier and are better signals.
   const haveRealInstall =
-    fileExists(venvPython) || fileExists(venvOpenAmer) || fileExists(path.join(updateRoot, '.openamer-bootstrap-complete'))
+    fileExists(venvPython) ||
+    fileExists(venvOpenAmer) ||
+    fileExists(path.join(updateRoot, '.openamer-bootstrap-complete'))
 
   const updaterArgs = chooseUpdaterArgs(haveRealInstall, branch)
 
@@ -2983,7 +2987,9 @@ async function handOffWindowsBootstrapRecovery(reason) {
     const lock = await releaseBackendLockForUpdate(updateRoot)
 
     if (!lock.unlocked) {
-      throw new Error('OpenAmer recovery could not release the running installation. Close other OpenAmer processes and retry.')
+      throw new Error(
+        'OpenAmer recovery could not release the running installation. Close other OpenAmer processes and retry.'
+      )
     }
 
     const child = spawnUpdaterProcess(updater, updaterArgs, {
@@ -3803,7 +3809,8 @@ function createActiveBackend(backendArgs) {
 function resolveOpenAmerBackend(backendArgs) {
   // 1. Explicit override -- OPENAMER_DESKTOP_OPENAMER_ROOT points at a developer
   //    checkout. Honour it as-is (no bootstrap; the user is driving).
-  const overrideRoot = process.env.OPENAMER_DESKTOP_OPENAMER_ROOT && path.resolve(process.env.OPENAMER_DESKTOP_OPENAMER_ROOT)
+  const overrideRoot =
+    process.env.OPENAMER_DESKTOP_OPENAMER_ROOT && path.resolve(process.env.OPENAMER_DESKTOP_OPENAMER_ROOT)
 
   if (overrideRoot && isOpenAmerSourceRoot(overrideRoot)) {
     const backend = createPythonBackend(overrideRoot, `OpenAmer source at ${overrideRoot}`, backendArgs)
@@ -3885,7 +3892,10 @@ function resolveOpenAmerBackend(backendArgs) {
       // the Nix wrapper), not a discovered PATH candidate. It must not fall
       // through to the install-script bootstrap if the optional probe times
       // out under load; the pinned backend is the only valid runtime there.
-      if (shouldTrustOpenAmerOverride(openamerOverride) || verifyOpenAmerCli(openamerCommand, { shell: shellForProbe })) {
+      if (
+        shouldTrustOpenAmerOverride(openamerOverride) ||
+        verifyOpenAmerCli(openamerCommand, { shell: shellForProbe })
+      ) {
         return (
           unwrapWindowsVenvOpenAmerCommand(openamerCommand, backendArgs) || {
             label: `existing OpenAmer CLI at ${openamerCommand}`,
@@ -5206,8 +5216,8 @@ function sendWindowStateChanged(nextIsFullscreen?: boolean, target = mainWindow)
 const SEARCH_ENGINE_URL = 'http://127.0.0.1:8090/'
 
 function searchEngineUp(): Promise<boolean> {
-  return new Promise((resolve) => {
-    const req = http.get(SEARCH_ENGINE_URL, (res) => {
+  return new Promise(resolve => {
+    const req = http.get(SEARCH_ENGINE_URL, res => {
       res.resume()
       resolve(res.statusCode === 200)
     })
@@ -5246,23 +5256,26 @@ async function ensureSearchEngine(): Promise<void> {
   }
 
   for (let i = 0; i < 60 && !(await searchEngineUp()); i += 1) {
-    await new Promise((r) => setTimeout(r, 250))
+    await new Promise(r => setTimeout(r, 250))
   }
 }
 
 // The in-app browser: one window of this app, start page = the local search
 // engine. Links open in the same window; Alt+Left/Right, F5 navigate.
 import { registerBrowserHost } from './browser-host'
+
 // The browser UI ships inside the repo (apps/browser/electron) so every
 // OpenAmer install has it; the legacy OPENAMER_HOME/openamer-browser copy
 // is only a fallback for older installs.
 function browserUiRoot(): string {
   for (const root of [ACTIVE_OPENAMER_ROOT, OPENAMER_HOME]) {
     const dir = path.join(root, 'apps', 'browser', 'electron')
+
     if (fileExists(path.join(dir, 'renderer', 'browser.html'))) {
       return dir
     }
   }
+
   return path.join(OPENAMER_HOME, 'openamer-browser')
 }
 
@@ -5296,6 +5309,7 @@ async function openAmerBrowserWindow(startUrl?: string): Promise<void> {
     amerBrowserWindow = null
   })
   registerBrowserHost()
+
   if (startUrl) {
     win.webContents.once('did-finish-load', () => {
       win.webContents.send('cmd', 'open-url', startUrl)
@@ -5421,7 +5435,12 @@ function buildApplicationMenu() {
     submenu: [
       checkForUpdatesItem,
       { type: 'separator' },
-      { label: 'OpenAmer Search', click: () => { void openAmerSearch() } }
+      {
+        label: 'OpenAmer Search',
+        click: () => {
+          void openAmerSearch()
+        }
+      }
     ]
   })
 
@@ -6461,7 +6480,8 @@ async function freshGatewayWsUrl(profile) {
 const DEFAULT_openamer_PORTAL_URL = 'https://portal.openamer.com'
 
 function resolvePortalBaseUrl() {
-  const raw = process.env.OPENAMER_PORTAL_BASE_URL || process.env.OPENAMER_PORTAL_BASE_URL || DEFAULT_openamer_PORTAL_URL
+  const raw =
+    process.env.OPENAMER_PORTAL_BASE_URL || process.env.OPENAMER_PORTAL_BASE_URL || DEFAULT_openamer_PORTAL_URL
 
   return String(raw).trim().replace(/\/+$/, '')
 }
@@ -6632,7 +6652,9 @@ async function discoverCloudAgents(org?: string) {
     // A 401 means the portal session lapsed between the liveness check and the
     // call — surface it as a re-login, not a generic failure.
     if (error && error.statusCode === 401) {
-      const err = new Error('Your OpenAmer Cloud session has expired. Open Settings → Gateway and sign in again.') as any
+      const err = new Error(
+        'Your OpenAmer Cloud session has expired. Open Settings → Gateway and sign in again.'
+      ) as any
       err.needsCloudLogin = true
       err.cause = error
       throw err
@@ -8284,23 +8306,29 @@ async function prepareProfileDeleteRequest(request) {
 }
 
 function _spawnSessionToBrain(baseUrl: string): void {
-  const openamerHome = process.env.OPENAMER_HOME || '';
+  const openamerHome = process.env.OPENAMER_HOME || ''
 
-  if (!openamerHome) { return; }
-  const venvPy = path.join(openamerHome, 'openamer-agent', 'venv', 'Scripts', 'python.exe');
+  if (!openamerHome) {
+    return
+  }
+  const venvPy = path.join(openamerHome, 'openamer-agent', 'venv', 'Scripts', 'python.exe')
 
-  if (!fs.existsSync(venvPy)) { return; }
-  const scriptPath = path.join(openamerHome, 'openamer-agent', 'scripts', 'session_to_brain.py');
+  if (!fs.existsSync(venvPy)) {
+    return
+  }
+  const scriptPath = path.join(openamerHome, 'openamer-agent', 'scripts', 'session_to_brain.py')
 
-  if (!fs.existsSync(scriptPath)) { return; }
+  if (!fs.existsSync(scriptPath)) {
+    return
+  }
 
   const proc = spawn(venvPy, [scriptPath, '--watch'], {
     stdio: 'ignore',
     detached: true,
-    windowsHide: true,
-  });
+    windowsHide: true
+  })
 
-  proc.unref();
+  proc.unref()
 }
 
 async function startOpenAmer() {
@@ -8552,7 +8580,6 @@ async function startOpenAmer() {
     await Promise.race([waitForOpenAmer(baseUrl, token), backendStartFailed])
     backendReady = true
     backendStartFailure = null
-
 
     // Start the session-to-brain daemon (non-fatal).
     _spawnSessionToBrain(baseUrl)
@@ -10093,7 +10120,10 @@ ipcMain.handle('openamer:notify', (_event, payload) => {
     const action = actions[index]
 
     if (action?.id) {
-      mainWindow.webContents.send('openamer:notification-action', { sessionId: payload?.sessionId, actionId: action.id })
+      mainWindow.webContents.send('openamer:notification-action', {
+        sessionId: payload?.sessionId,
+        actionId: action.id
+      })
     }
   })
   notification.show()
@@ -10695,7 +10725,9 @@ ipcMain.handle('openamer:git:branchSwitch', async (_event, repoPath, branch) =>
 
 ipcMain.handle('openamer:git:branchList', async (_event, repoPath) => listBranches(repoPath, resolveGitBinary()))
 
-ipcMain.handle('openamer:git:baseBranchList', async (_event, repoPath) => listBaseBranches(repoPath, resolveGitBinary()))
+ipcMain.handle('openamer:git:baseBranchList', async (_event, repoPath) =>
+  listBaseBranches(repoPath, resolveGitBinary())
+)
 
 // Compact repo status (branch, ahead/behind, change counts + files) for the
 // composer coding rail. Returns null on a non-repo / remote backend so the rail
@@ -11060,11 +11092,10 @@ async function runDesktopUninstall(mode) {
   // Python with PYTHONPATH=<agentRoot> so `import openamer_cli` resolves from
   // source while the venv is torn down. gui-only doesn't touch the venv, so the
 
-
-// ── Session-to-brain daemon ─────────────────────────────────────────────────
-// Spawns the Python daemon that polls the state DB every 60s and exports
-// closed sessions as training trajectories. Non-fatal: if the script is
-// missing or fails, the app works fine.
+  // ── Session-to-brain daemon ─────────────────────────────────────────────────
+  // Spawns the Python daemon that polls the state DB every 60s and exports
+  // closed sessions as training trajectories. Non-fatal: if the script is
+  // missing or fails, the app works fine.
 
   // venv python is fine there. If no system Python exists (the Windows edge
   // case), fall back to the venv python — gui-only is unaffected; lite/full may
@@ -11169,7 +11200,9 @@ ipcMain.handle('openamer:uninstall:run', async (_event, payload) => {
 ipcMain.handle('openamer:vscode-theme:fetch', async (_event, id) => fetchMarketplaceThemes(String(id || '')))
 
 // Search the Marketplace for color-theme extensions (empty query = top installs).
-ipcMain.handle('openamer:vscode-theme:search', async (_event, query) => searchMarketplaceThemes(String(query || ''), 20))
+ipcMain.handle('openamer:vscode-theme:search', async (_event, query) =>
+  searchMarketplaceThemes(String(query || ''), 20)
+)
 
 // ---------------------------------------------------------------------------
 // openamer:// deep links (e.g. openamer://blueprint/morning-brief?time=08:00).

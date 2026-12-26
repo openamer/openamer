@@ -88,10 +88,7 @@ export interface KillOpenAmerProcessesDeps {
  * `wmic`); the root is passed via an environment variable to avoid PowerShell
  * quoting/escaping hazards with backslash paths.
  */
-export function listOpenAmerProcessesViaPowerShell(
-  installRoot: string,
-  _selfPid: number
-): OpenAmerProcessInfo[] {
+export function listOpenAmerProcessesViaPowerShell(installRoot: string, _selfPid: number): OpenAmerProcessInfo[] {
   const script = [
     '$root = $env:OPENAMER_KILL_ROOT',
     // The command line is emitted base64-encoded: it can contain spaces, quotes
@@ -103,18 +100,14 @@ export function listOpenAmerProcessesViaPowerShell(
   let out = ''
 
   try {
-    out = execFileSync(
-      'powershell',
-      ['-NoProfile', '-NonInteractive', '-Command', script],
-      {
-        env: {
-          ...process.env,
-          OPENAMER_KILL_ROOT: installRoot
-        },
-        encoding: 'utf8',
-        windowsHide: true
-      }
-    )
+    out = execFileSync('powershell', ['-NoProfile', '-NonInteractive', '-Command', script], {
+      env: {
+        ...process.env,
+        OPENAMER_KILL_ROOT: installRoot
+      },
+      encoding: 'utf8',
+      windowsHide: true
+    })
   } catch {
     // PowerShell unavailable or the query failed — return empty and let the
     // caller's shim-unlock wait be the real gate.

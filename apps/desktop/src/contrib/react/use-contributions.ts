@@ -15,10 +15,7 @@ import type { Contribution } from '../types'
  * down and rebuild the listener on every render.
  */
 export function useContributions(area: string): readonly Contribution[] {
-  const subscribe = useCallback(
-    (onChange: () => void) => registry.subscribeArea(area, onChange),
-    [area]
-  )
+  const subscribe = useCallback((onChange: () => void) => registry.subscribeArea(area, onChange), [area])
 
   const getSnapshot = useCallback(() => registry.getArea(area), [area])
 

@@ -10,8 +10,8 @@ beforeAll(() => {
   Element.prototype.releasePointerCapture ??= () => undefined
   Element.prototype.setPointerCapture ??= () => undefined
   HTMLElement.prototype.scrollIntoView ??= () => undefined
-  window.matchMedia ??= (() =>
-    ({ addEventListener: () => undefined, matches: false, removeEventListener: () => undefined }) as never)
+  window.matchMedia ??= () =>
+    ({ addEventListener: () => undefined, matches: false, removeEventListener: () => undefined }) as never
 })
 
 const noop = vi.fn()
