@@ -170,4 +170,99 @@ def test_ownership_follows_the_ancestry_to_our_venv():
     assert console_guard.owned_by_openamer(701, user, lambda p: "") is False
 
 
+# --------------------------------------------------------------------------- #
+# Layer 3 must not leak a process per start (measured 2026-12-25)
+# --------------------------------------------------------------------------- #
 
+def test_ensure_running_refuses_a_scratch_home(tmp_path, monkeypatch):
+    """Arming the guard for a scratch home leaked one permanent process per call.
+
+    Measured 2026-12-25 02:56 on the owner's laptop: 50 live ``console_guard``
+    processes, 42 of them spawned by pytest runs whose ``OPENAMER_HOME`` was a
+    ``tmp_path``. The singleton check is ``<home>/logs/console-guard.pid``, so a
+    fresh scratch home never sees the install's guard and every test that drives
+    ``run_gateway`` left a detached loop behind (and kept 30.6 MB of temp trees
+    alive that pytest could not delete).
+    """
+    from openamer_cli import console_guard
+
+    spawned = []
+
+    monkeypatch.setattr(console_guard, "IS_WINDOWS", True)
+    monkeypatch.setattr(console_guard, "openamer_home", lambda: tmp_path)
+    monkeypatch.setattr(console_guard.subprocess, "Popen",
+                        lambda *a, **kw: spawned.append(a) or (_ for _ in ()).throw(AssertionError("spawned")))
+
+    assert console_guard._looks_like_install_home(tmp_path) is False
+    assert console_guard.ensure_running() == 0
+    assert spawned == []
+    assert not (tmp_path / "logs" / "console-guard.pid").exists()
+
+
+def test_ensure_running_still_arms_a_real_install(tmp_path, monkeypatch):
+    """The refusal must not disarm the guard on a home that IS an install."""
+    from openamer_cli import console_guard
+
+    (tmp_path / "openamer-agent").mkdir()
+    calls = []
+
+    class _Fake:
+        pid = 4242
+
+    monkeypatch.setattr(console_guard, "IS_WINDOWS", True)
+    monkeypatch.setattr(console_guard, "openamer_home", lambda: tmp_path)
+    monkeypatch.setattr(console_guard.subprocess, "Popen",
+                        lambda argv, **kw: calls.append((argv, kw)) or _Fake())
+    monkeypatch.setattr(console_guard.time, "sleep", lambda _s: None)
+
+    pids = iter([0, 0, 4242, 4242])
+    monkeypatch.setattr(console_guard, "running_pid", lambda: next(pids, 4242))
+
+    assert console_guard._looks_like_install_home(tmp_path) is True
+    assert console_guard.ensure_running() == 4242
+    assert len(calls) == 1
+    argv, kwargs = calls[0]
+    assert argv[1:] == ["-m", "openamer_cli.console_guard"]
+    assert kwargs["cwd"] == str(tmp_path)
+
+
+def test_the_guard_retires_when_its_home_disappears(tmp_path):
+    """A deleted home means there is nothing left to guard - exit, do not loop.
+
+    Without this, every pytest tmp home that spawned a guard stayed alive
+    forever because the guard held the directory and pytest could not clean up.
+    """
+    import os
+    import subprocess
+    import sys
+    import time
+    from pathlib import Path as _Path
+
+    if sys.platform != "win32":
+        return  # the guard is a no-op off Windows
+
+    home = tmp_path / "scratch_home"
+    (home / "logs").mkdir(parents=True)
+    env = dict(os.environ, OPENAMER_HOME=str(home), PYTHONPATH=str(_Path(__file__).resolve().parents[2]))
+    env.pop("OPENAMER_DELEGATED_CHILD_CONTEXT", None)
+    proc = subprocess.Popen([sys.executable, "-m", "openamer_cli.console_guard"],
+                            env=env, stdin=subprocess.DEVNULL,
+                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    try:
+        deadline = time.time() + 20
+        while time.time() < deadline and not (home / "logs" / "console-guard.pid").exists():
+            time.sleep(0.1)
+        assert (home / "logs" / "console-guard.pid").exists(), "guard never started"
+
+        import shutil
+
+        shutil.rmtree(home)
+
+        deadline = time.time() + 20
+        while time.time() < deadline and proc.poll() is None:
+            time.sleep(0.1)
+        assert proc.poll() is not None, "guard kept looping after its home was deleted"
+        assert proc.returncode == 0
+    finally:
+        if proc.poll() is None:
+            proc.kill()
