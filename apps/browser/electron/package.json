@@ -22,7 +22,7 @@
     ],
     "productName": "OpenAmer Browser",
     "electronVersion": "40.10.2",
-    "copyright": "Copyright © 2026 OpenAmer",
+    "copyright": "Copyright \u00a9 2026 OpenAmer",
     "directories": {
       "output": "build",
       "buildResources": "assets"
@@ -68,7 +68,7 @@
     "electron-builder": "^26.0.0"
   },
   "author": "OpenAmer <info@openamer.com>",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "keywords": [
     "browser",
     "electron",
