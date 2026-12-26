@@ -735,7 +735,7 @@ export const torbeski = defineLocale({
       cloudLoadingAgents: 'Učitavanje agentova…',
       cloudNoAgents: {
         before: 'Nema agentova na ovom nalogu. Napravi jedan u ',
-        linkText: 'OpenAmer portal',
+        linkText: 'OpenAmer portál',
         after: ', pa osvježi.'
       },
       cloudRefresh: 'Osvježi',
@@ -3418,7 +3418,7 @@ Ostavi prazno za da se zadrži standardnoto ${mode}.`,
     warningLine: message => `upozorenje: ${message}`,
     yoloArmed: 'YOLO naoružan za ovaj čat',
     yoloOff: 'YOLO isključen',
-    yoloSystem: active => `YOLO ${active ? 'on' : 'off'} for this session`,
+    yoloSystem: active => `YOLO ${active ? 'uključeno' : 'isključeno'} za ovu sesiju`,
     yoloTitle: 'YOLO',
     yoloToggleFailed: 'YOLO nije mogao da se promeni',
     profileStatus: current => `Profil: ${current}. Koristi /profile <ime> ili "Nova sesija" za chat vo drug profil.`,
