@@ -160,3 +160,28 @@ def test_release_uses_a_notes_file_not_a_quoted_string():
     source = SCRIPT.read_text(encoding="utf-8")
     assert '"--notes-file"' in source
     assert '"--notes",' not in source
+
+def test_notes_name_the_measured_locale_total_not_a_sample(dr):
+    """A four-language sample reads as if the app only speaks those four.
+
+    Measured 2026-12-26: the v261226 page said "all catalogs are included,
+    Bosanski, Deutsch, Shqip and English among them" while the locale data held
+    187 catalogs. The notes must state the measured total.
+    """
+    import json
+
+    index = REPO_ROOT / "locales" / "_languages.json"
+    total = len(json.loads(index.read_text(encoding="utf-8")))
+    notes = dr.release_notes("261226", "2026.12.26", "v261225", [])
+    assert f"all {total} language" in notes
+    assert "Bosanski, Deutsch" not in notes
+    assert "among them" not in notes
+
+
+def test_notes_drop_the_number_when_the_locale_index_is_unreadable(dr, monkeypatch, tmp_path):
+    """No data, no number: the notes must not invent a count."""
+    monkeypatch.setattr(dr, "REPO_ROOT", tmp_path)
+    assert dr.locale_count() == 0
+    notes = dr.release_notes("261226", "2026.12.26", "v261225", [])
+    assert "every language catalog" in notes
+    assert "0 language" not in notes

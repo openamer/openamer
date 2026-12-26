@@ -16,6 +16,7 @@ Usage:
 """
 
 import argparse
+import json
 import re
 import subprocess
 import sys
@@ -241,6 +242,23 @@ def commit_highlights(since: str, limit: int = 12) -> list[str]:
     return out
 
 
+def locale_count() -> int:
+    """How many language catalogs the app actually ships, measured from the data.
+
+    Measured 2026-12-26: the notes named four languages out of a full set of
+    187 ("Bosanski, Deutsch, Shqip and English among them"), which reads as if
+    those four were all there is. State the measured total instead of a sample.
+    Returns 0 when the index cannot be read — the notes then say "every
+    language catalog" rather than inventing a number.
+    """
+    path = REPO_ROOT / "locales" / "_languages.json"
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return 0
+    return len(data) if isinstance(data, dict) else 0
+
+
 def release_notes(vernum: str, date_str: str, since: str, highlights: list[str]) -> str:
     """The text a person sees on the release page.
 
@@ -254,6 +272,18 @@ def release_notes(vernum: str, date_str: str, since: str, highlights: list[str])
         changed = "\n".join(f"- {h}" for h in highlights)
     else:
         changed = f"- Daily build with no behavioural change since {since or 'the previous release'}."
+
+    n_locales = locale_count()
+    if n_locales:
+        language_line = (
+            f"On first start OpenAmer asks for the language — all {n_locales} language catalogs\n"
+            "ship with the app."
+        )
+    else:
+        language_line = (
+            "On first start OpenAmer asks for the language — every language catalog\n"
+            "ships with the app."
+        )
 
     return f"""## OpenAmer Agent {vernum} — Windows x64 ({date_str})
 
@@ -272,8 +302,7 @@ All three install the same application. If unsure, take `OpenAmer-Setup.exe`.
 Double-click → setup runs → the assistant opens. An API key is **optional**:
 without one OpenAmer keeps working with local models through Ollama.
 
-On first start OpenAmer asks for the language — all catalogs are included,
-Bosanski, Deutsch, Shqip and English among them.
+{language_line}
 
 ### What changed
 
