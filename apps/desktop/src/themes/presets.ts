@@ -376,9 +376,110 @@ export const openamer2026Theme: DesktopTheme = {
   }
 }
 
+/**
+ * OpenAmer 2027 — the desktop default from 2026-12-26 on.
+ *
+ * Same measured discipline as the 2026 palette above, carried into the next
+ * year's surfaces in two directions:
+ *
+ *   - light is a layered paper canvas: the chat surface is #F7F7F8, cards and
+ *     popovers sit on pure white, so elevation comes from the ramp instead of
+ *     a shadow;
+ *   - dark is a deeper obsidian stack than 2026's #212121: canvas #0F1012,
+ *     cards #17181B, popovers #1D1E22 — layers separate without grey-on-grey.
+ *
+ * One signal colour, used only where it means something (focus ring, composer
+ * focus, active row): OpenAmer blue #0B57F0 on light, lifted to #6C8CFF on
+ * dark so it clears the dark ground. Actions stay neutral — near-black on
+ * light, near-white on dark.
+ *
+ * Measured contrast (WCAG, 2026-12-26): foreground 17.9:1 light / 16.3:1 dark;
+ * muted foreground 5.85:1 light on the canvas (6.27:1 on white) and 7.29:1
+ * dark on the canvas (6.79:1 on cards); the blue ring 5.78:1 on white and
+ * 6.19:1 on the dark canvas.
+ *
+ * `mix: 100` keeps every surface exactly as authored (the glass skins would
+ * otherwise dilute the seed into a neutral wash), and `radiusScalar: 1.2`
+ * rounds cards and the composer pill a notch past 2026's 1.15.
+ */
+const OA2027_INK = '#0E0F12'
+const OA2027_BLUE = '#0B57F0'
+const OA2027_BLUE_DARK = '#6C8CFF'
+
+const oa2027Stroke = (ink: string, pct: number) => `color-mix(in srgb, ${ink} ${pct}%, transparent)`
+
+const oa2027Mix = { chrome: 100, sidebar: 100, card: 100, elevated: 100, bubble: 100 } as const
+
+export const openamer2027Theme: DesktopTheme = {
+  name: 'openamer-2027',
+  label: 'OpenAmer 2027',
+  description: 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard',
+  mix: oa2027Mix,
+  radiusScalar: 1.2,
+  colors: {
+    background: '#F7F7F8',
+    foreground: OA2027_INK,
+    card: '#FFFFFF',
+    cardForeground: OA2027_INK,
+    muted: '#F2F3F5',
+    mutedForeground: '#5B6070',
+    popover: '#FFFFFF',
+    popoverForeground: OA2027_INK,
+    primary: OA2027_INK,
+    primaryForeground: '#FFFFFF',
+    secondary: '#EFEFF2',
+    secondaryForeground: '#14151A',
+    accent: '#E9EBF0',
+    accentForeground: OA2027_INK,
+    border: oa2027Stroke(OA2027_INK, 9),
+    input: oa2027Stroke(OA2027_INK, 12),
+    ring: OA2027_BLUE,
+    midground: OA2027_BLUE,
+    composerRing: OA2027_BLUE,
+    destructive: '#D22D2D',
+    destructiveForeground: '#FFFFFF',
+    sidebarBackground: '#F1F2F4',
+    sidebarBorder: oa2027Stroke(OA2027_INK, 7),
+    userBubble: '#ECEEF2',
+    userBubbleBorder: oa2027Stroke(OA2027_INK, 7)
+  },
+  darkColors: {
+    background: '#0F1012',
+    foreground: '#ECEDF0',
+    card: '#17181B',
+    cardForeground: '#ECEDF0',
+    muted: '#1B1C20',
+    mutedForeground: '#9CA0AC',
+    popover: '#1D1E22',
+    popoverForeground: '#F2F3F6',
+    primary: '#F4F5F7',
+    primaryForeground: '#0F1012',
+    secondary: '#1E1F24',
+    secondaryForeground: '#E6E7EB',
+    accent: '#23252B',
+    accentForeground: '#F2F3F6',
+    border: oa2027Stroke('#FFFFFF', 9),
+    input: oa2027Stroke('#FFFFFF', 13),
+    ring: OA2027_BLUE_DARK,
+    midground: OA2027_BLUE_DARK,
+    composerRing: OA2027_BLUE_DARK,
+    destructive: '#FF5C55',
+    destructiveForeground: '#FFFFFF',
+    sidebarBackground: '#0B0C0E',
+    sidebarBorder: oa2027Stroke('#FFFFFF', 7),
+    userBubble: '#1C1D22',
+    userBubbleBorder: oa2027Stroke('#FFFFFF', 8)
+  },
+  typography: {
+    fontSans: `ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif, ${EMOJI_FALLBACK}`,
+    fontMono: `ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace, ${EMOJI_FALLBACK}`
+  }
+}
+
 export const BUILTIN_THEMES: Record<string, DesktopTheme> = {
   openamer: openamerTheme,
   'openamer-2026': openamer2026Theme,
+  'openamer-2027': openamer2027Theme,
   midnight: midnightTheme,
   ember: emberTheme,
   mono: monoTheme,
@@ -389,4 +490,4 @@ export const BUILTIN_THEMES: Record<string, DesktopTheme> = {
 export const BUILTIN_THEME_LIST = Object.values(BUILTIN_THEMES)
 
 /** Skin used when nothing is persisted or the persisted name is retired. */
-export const DEFAULT_SKIN_NAME = 'openamer-2026'
+export const DEFAULT_SKIN_NAME = 'openamer-2027'

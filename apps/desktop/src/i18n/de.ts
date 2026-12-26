@@ -575,6 +575,7 @@ export const de = defineLocale({
         mono: 'Klares Graustufen-Design — minimal und fokussiert',
         openamer: 'Glasneutrale Töne mit OpenAmer-Blau als Akzent',
         'openamer-2026': 'Neutrale Grautöne, fast schwarze Aktionen, Pill-Composer — der 2026-Standard',
+        'openamer-2027': 'Geschichtete Papierfläche, Obsidian-Dunkel, ein blaues Signal — der 2027-Standard',
         slate: 'Kühles Schieferblau — fokussiertes Entwickler-Theme'
       },
       themeDesc: 'Nur Desktop-Paletten. Der ausgewählte Modus wird darüber angewendet.',
