@@ -519,7 +519,8 @@ export const sm = defineLocale({
         mono: "Grayscale mama — minimali ma fa'atau",
         openamer: "Neutrals tioa mea ma fa'amatalaga lanume o OpenAmer",
         'openamer-2026': 'Greys tuʻatuli, actions e sosoo lalo, composer pill — tulaga 2026',
-        slate: 'Slate blue malulu — theme faʻatele mo faʻalautoga'
+        slate: 'Slate blue malulu — theme faʻatele mo faʻalautoga',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Search i au themes poʻo le VS Code Marketplace…',
       themeMarketplaceTag: 'Mai le VS Code Marketplace'

@@ -535,7 +535,8 @@ export const lv = defineLocale({
         mono: 'Tīrs pelēktoņu — minimāls un koncentrēts',
         openamer: 'Stikla neitralie toņi ar OpenAmer ziliem akcentiem',
         'openamer-2026': 'Neitralie pelēkie, gandrīz melnās darbības, kapsuļveida redaktors — 2026. gada standarts',
-        slate: 'Vēsi tīķļa zilā — koncentrēta izstrādātāju tēma'
+        slate: 'Vēsi tīķļa zilā — koncentrēta izstrādātāju tēma',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Meklējiet savas tēmas vai VS Code Marketplace…',
       themeMarketplaceTag: 'No VS Code Marketplace'
