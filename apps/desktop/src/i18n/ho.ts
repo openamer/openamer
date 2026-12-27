@@ -659,7 +659,7 @@ export const ho = defineLocale({
         openamer: 'Ngā neutrals karere me ngā tohu kikorangi OpenAmer',
         'openamer-2026': 'Ngā māhinara neutrals, ngā hohoko pango, te kaiwhaihere pill — te paerewa 2026',
         slate: 'Bulu-kolore slate — theme buatina developer',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Papir kapa, obsidian dark, motu blua signalo — la standarta 2027'
       },
       themeSearchPlaceholder: 'Saka themes be VS Code Marketplace...',
       themeMarketplaceTag: 'Honi VS Code Marketplace'

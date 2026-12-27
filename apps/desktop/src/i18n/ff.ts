@@ -669,7 +669,7 @@ export const ff = defineLocale({
         openamer: 'Neutrals glass e maande buluu OpenAmer',
         'openamer-2026': 'Greys neutral, aksion kuɓeƴɓe, kompoziteer pill — standard 2026',
         slate: 'Ble slate cool — tema developper kufo',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Kɓe yɗe yɓe, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Ƭeɓɓe tema dalaɖa walla VS Code Marketplace…',
       themeMarketplaceTag: 'Kaɓɓe VS Code Marketplace'

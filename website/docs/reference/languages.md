@@ -53,7 +53,7 @@ A new language is done when its catalog differs from English, the desktop
 
 ## The full list
 
-Generated 2026-12-26 from the repository. RTL = right-to-left script.
+Generated 2026-12-27 from the repository. RTL = right-to-left script.
 
 | Code | Language | English | CLI | Desktop | Dir |
 |---|---|---|---|---|---|
@@ -122,7 +122,7 @@ Generated 2026-12-26 from the repository. RTL = right-to-left script.
 | `hu` | Magyar | Hungarian | 95% | 99% | LTR |
 | `is` | Íslenska | Icelandic | 94% | 97% | LTR |
 | `io` | Ido | Ido | 95% | 90% | LTR |
-| `ig` | Igbo | Igbo | 95% | 85% | LTR |
+| `ig` | Igbo | Igbo | 95% | 86% | LTR |
 | `id` | Bahasa Indonesia | Indonesian | 92% | 98% | LTR |
 | `ia` | Interlingua | Interlingua | 93% | 76% | LTR |
 | `ie` | Interlingue | Interlingue | 92% | 74% | LTR |
