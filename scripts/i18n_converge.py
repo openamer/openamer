@@ -38,6 +38,8 @@ sys.path.insert(0, str(SCRIPTS))
 from i18n_deliver_locales import (extract, measure, strip_brand_names_in_catalog,
                                   strip_foreign_in_catalog)  # noqa: E402
 
+import i18n_policy as policy  # noqa: E402
+
 PY = sys.executable
 TARGET = 0.999
 BATCH_SIZE = 12             # models consistently return full arrays for <= 12; larger batches
@@ -174,6 +176,16 @@ def script_gap_count(locale: str) -> int:
     return len(mod.foreign_values(mod.values(text), expected))
 
 
+def eligible(locale: str, only: list[str]) -> bool:
+    """May the loop spend a slot on this locale?
+
+    A fallback-only locale (scripts/i18n_policy.py) may not: for an extinct
+    language the only way to reach 100% is to invent the strings, and that is
+    what shipped once already. An explicit --only is an operator override.
+    """
+    return bool(only) or not policy.is_fallback_only(locale)
+
+
 def needs_work(row: dict) -> bool:
     """A locale is pending when it misses strings OR speaks a foreign script."""
     return (row.get("real_gaps", 1) > 0) or (row.get("script_gaps", 0) > 0)
@@ -281,11 +293,20 @@ def main() -> int:
 
     wanted = [s for s in args.only.split(",") if s]
     rows = []
+    held_back = []
     for locale in (wanted or sorted(p.stem for p in (REPO / "apps/desktop/src/i18n").glob("*.ts")
                                     if p.stem not in {"catalog", "types", "index", "languages",
                                                       "context", "runtime", "plugin-i18n",
                                                       "define-locale", "en"}
                                     and not p.stem.endswith(".test"))):
+        # A fallback-only locale (scripts/i18n_policy.py) must never be
+        # "converged": for an extinct language the only way to reach 100% is
+        # to invent the strings. Measured 2026-12-27: ae reached 100% that way
+        # and shipped 878 random Avestan-script values. --only stays an
+        # explicit operator override.
+        if not eligible(locale, wanted):
+            held_back.append(locale)
+            continue
         row = measure(locale, en)
         if row:
             rows.append(row)
@@ -306,6 +327,9 @@ def main() -> int:
     stuck = sorted(r["locale"] for r in rows if needs_work(r) and r["locale"] in settled)
     done = len(rows) - len(pending) - len(stuck)
     parts = [f"start: {done}/{len(rows)} at target", f"{len(pending)} pending"]
+    if held_back:
+        names = ",".join(held_back)
+        parts.append(f"{len(held_back)} fallback-only ({names})")
     if stuck:
         more = "..." if len(stuck) > 8 else ""
         parts.append(f"{len(stuck)} settled (no progress in {SETTLED_AFTER} passes: "
