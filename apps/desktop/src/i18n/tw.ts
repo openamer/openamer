@@ -516,7 +516,8 @@ export const tw = defineLocale({
         mono: 'Grayscale clean — kakraa ne a ɛka',
         openamer: 'Glass neutrals ne OpenAmer blue accents',
         'openamer-2026': 'Grey akyerɛ, akoma black nkyerɛ, pill composer — 2026 standard',
-        slate: 'Slate blue akyerɛ — developer theme a nsɔhwɛfo'
+        slate: 'Slate blue akyerɛ — developer theme a nsɔhwɛfo',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Hwehwɛ wo themes anaa VS Code Marketplace…',
       themeMarketplaceTag: 'Efi VS Code Marketplace'
@@ -2235,7 +2236,7 @@ Gyae mu hɔ na fa ${mode} de a wɔahyɛ ato hɔ no di dwuma.`,
     previewLabel: label => `Hwɛ ${label} ansa`,
     couldNotPreview: label => `Antumi anhwɛ ${label} ansa`,
     removeAttachment: label => `Yi ${label} fi hɔ`,
-    url: 'URL…',
+    url: 'Ɛ́kyerɛ…',
     promptLab: {
       title: 'Nhyɛsoɔ adwumayɛbea',
       description: 'Hwehwɛ, hwɛ asɛmti so, anaasɛ sie wo nhyɛsoɔ ankasa.',

@@ -515,7 +515,8 @@ export const rw = defineLocale({
         mono: "Amabara y'ivu asukuye — bike kandi byibanze",
         openamer: "Amabara y'ikirahuri adafite ibara hamwe n'amabara y'ubururu ya OpenAmer",
         'openamer-2026': "Igrayo z'ibuye, ibintu biri kuwegerayo, mpangiro pill — ikigeragezo cya 2026",
-        slate: "Ibururu y'uburakari bw'icyuma — ishimire igatandukanye ku mushyirizaji"
+        slate: "Ibururu y'uburakari bw'icyuma — ishimire igatandukanye ku mushyirizaji",
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Shakisha imishusho yawe cyangwa iya VS Code Marketplace…',
       themeMarketplaceTag: 'Kuva kuri VS Code Marketplace'

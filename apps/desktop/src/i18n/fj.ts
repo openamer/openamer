@@ -522,7 +522,8 @@ export const fj = defineLocale({
         mono: 'Grayscale savasava — vakalailai ka vakatau',
         openamer: 'Glass neutral kei na vakaivotavota karakarawa ni OpenAmer',
         'openamer-2026': 'Grey neutral, cakacaka voleka loaloa, komposa ni pil — na ivakarau ni 2026',
-        slate: 'Bluu slate malumu — theme ni daivelopa yalova'
+        slate: 'Bluu slate malumu — theme ni daivelopa yalova',
+        'openamer-2027': 'Kanisa tiko tiko, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Vakasaqara na nomu themes se na VS Code Marketplace…',
       themeMarketplaceTag: 'Mai na VS Code Marketplace'

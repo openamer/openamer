@@ -465,7 +465,8 @@ export const mg = defineLocale({
         mono: 'Grayscale madio — tsotra ary mifantatra',
         openamer: 'Neutrale maitso kristaly misy fanamarihana manga OpenAmer',
         'openamer-2026': 'Volondavenona tsy miandany, hetsika saika mainty, mpandrafitra pilina — ny fenitra 2026',
-        slate: "Manga slate mangatsiaka — lohahevitra ho an'ny mpamorona mifantoka"
+        slate: "Manga slate mangatsiaka — lohahevitra ho an'ny mpamorona mifantoka",
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Karohy ny lohahevitrao na ny VS Code Marketplace…',
       themeMarketplaceTag: "Avy amin'ny VS Code Marketplace"

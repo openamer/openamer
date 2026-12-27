@@ -524,7 +524,8 @@ export const am = defineLocale({
         mono: 'ንጹህ ግራጫ-ግራጫ — ዝቅተኛ እና ተኮማ',
         openamer: 'የመስተዋት ጥላታዊ ብርሃን ከOpenAmer ሰማያዊ ማስገጣጸት ጋር',
         'openamer-2026': 'ጥሩ ግራጫዎች፣ ከጥቁ ጥቁ የእርምጃ አሞሌጌዎች፣ ካፕል ኮምፖዘር — የ2026 ደረጃ ደረጃ',
-        slate: 'የቀዝቃ ስልቲ ሰማያዊ — የተከተለ የዴቭሎፕር ገጽታ'
+        slate: 'የቀዝቃ ስልቲ ሰማያዊ — የተከተለ የዴቭሎፕር ገጽታ',
+        'openamer-2027': 'ባለ ንብርብር ወረቀት ሸራ፣ ኦብሲዲያን ጥቁር፣ አንድ ሰማያዊ ምልክት — የ2027 መስፈርት'
       },
       themeSearchPlaceholder: 'ገጾችዎን ወይም VS Code Marketplace ይፈልጉ…',
       themeMarketplaceTag: 'ከVS Code Marketplace'

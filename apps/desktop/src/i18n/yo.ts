@@ -453,7 +453,8 @@ export const yo = defineLocale({
         mono: 'Grayscale mímọ́ — kúrú àti kúnún',
         openamer: 'Àwọn ààlà glass pẹ̀lú àwọn àmì OpenAmer blue',
         'openamer-2026': 'Àwọ̀ àárá ọ̀tọ̀, ìṣe ọ̀nà fẹ́lẹ́, àtúnṣe pill — ìṣàlà 2026',
-        slate: 'Búlúú slate aláàárà — àkọ́kọ́ ìṣè́tòsìn fọ́kùs'
+        slate: 'Búlúú slate aláàárà — àkọ́kọ́ ìṣè́tòsìn fọ́kùs',
+        'openamer-2027': 'Iṣẹ́ àpẹ̀kọ́ àpẹ̀lẹ̀ àṣẹ́, àṣẹ́ àṣẹ́kẹ́, ọ̀kan àgbáyé 2027'
       },
       themeSearchPlaceholder: 'Wá àwọ̀ àkọ́kọ́ rẹ̀ tàbí VS Code Marketplace…',
       themeMarketplaceTag: 'Láti VS Code Marketplace'

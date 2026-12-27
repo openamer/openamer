@@ -523,7 +523,9 @@ export const cr = defineLocale({
         mono: 'Kakwihk kisewahihk — kakwihk, pakwenihk',
         openamer: 'Kihci kisewahihk, OpenAmer manituwiya mowin',
         'openamer-2026': 'ᓈᐣᐤᐣ ᐄᐣᐤᐣ, ᐄᐣᐤᐣ ᐄᐣᐤᐣ, ᐄᐣᐤᐣ ᐄᐣᐤᐣ — 2026 ᐋᐣᐤᐣ',
-        slate: 'ᐄᐣᐤᐣ ᐄᐣᐤᐣ — ᐄᐣᐤᐣ ᐄᐣᐤᐣ'
+        slate: 'ᐄᐣᐤᐣ ᐄᐣᐤᐣ — ᐄᐣᐤᐣ ᐄᐣᐤᐣ',
+        'openamer-2027':
+          'Masinahikan kānwas kā-papāskitēk, kaskitēw-asinīw kaskitēw, pēyak sīpihkwāw itācimowin — 2027 kā-pēyakwan'
       },
       themeSearchPlaceholder: 'ᐄᐣᐤᐣ ᐄᐣᐤᐣ ᐄᐣᐤᐣ VS Code Marketplace…',
       themeMarketplaceTag: 'VS Code Marketplace ᐄᐣᐤᐣ'

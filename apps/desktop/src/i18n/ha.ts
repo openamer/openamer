@@ -713,7 +713,8 @@ export const ha = defineLocale({
         mono: 'Tsaftataccen launin toka — mai sauƙi da mai da hankali',
         openamer: 'Tsaka-tsakin gilashi da launukan shuɗi na OpenAmer',
         'openamer-2026': "Kasuwanin jimayi, ayyuka mai kusan duwa, mai tsara kwaya — ƙa'ida ta 2026",
-        slate: 'Bule mai sanyi na slate — jimayi mai mayar da hankali ga masu haɓawa'
+        slate: 'Bule mai sanyi na slate — jimayi mai mayar da hankali ga masu haɓawa',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Nemo jimayinka ko VS Code Marketplace…',
       themeMarketplaceTag: 'Daga VS Code Marketplace'

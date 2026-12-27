@@ -540,7 +540,8 @@ export const yi = defineLocale({
         mono: 'ריין גרייסקייל — מינימאַל און פֿאָקוסירט',
         openamer: 'גלאָס נייטראַלען מיט OpenAmer בלויע אַקצענטען',
         'openamer-2026': 'נייטראלע גרייז, אקציעס קרוב לשחור, פיל-קאמפאזער — דער 2026 סטאנדארט',
-        slate: 'קול סלייט בלו — פוקוסט דעוועלאפער טעמא'
+        slate: 'קול סלייט בלו — פוקוסט דעוועלאפער טעמא',
+        'openamer-2027': 'שיכטיקע פּאַפּיר־לייַוואַנט, אָבסידיאַן־טונקל, איין בלויער סיגנאַל — דער 2027 סטאַנדאַרד'
       },
       themeSearchPlaceholder: 'זוכט אייערע טעמעס אדער דעם VS Code Marketplace…',
       themeMarketplaceTag: 'פון VS Code Marketplace'
@@ -890,7 +891,7 @@ export const yi = defineLocale({
       moaDesc:
         'קאנפיגורירט נאמענדע פרעסעטס וואס ערשיינען אלס מאדעלס אונטער דעם Mixture of Agents פראוויידער. דער אגרעגאטאר איז דער אקטינג מאדעל — ער רענט אלע שריטען פון דעם טול לופ און דער מערסטער טייל פון דער לאנף קאסט ווערט אפגערעכענט צו זיין פראוויידער.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} הילפּאויפֿגאַבע ${count === 1 ? '' : 's'} (${names}) לויפֿט נאָך אויף ${provider}, ניט דיין הויפּט־מאָדעל.`,
       otherProviders: 'אנדערע פראוויידערס',
       setDefault: 'צו שטעלן דעפאלט',
       addPreset: 'פרעסעט צוגעבן',
@@ -1840,9 +1841,9 @@ export const yi = defineLocale({
     },
     deliveryLabels: {
       local: 'דער Desktop',
-      telegram: 'טעלעגראם',
-      discord: 'דיסקארד',
-      slack: 'סלאק',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'עמעיל'
     },
     scheduleLabels: {
@@ -2922,7 +2923,7 @@ export const yi = defineLocale({
       update: 'דערהײַנטיקן',
       updateInProgress: 'דערהײַנטיקונג לויפֿט',
       commitsBehind: (count, branch) => `${count} commit${count === 1 ? '' : 's'} הינטער ${branch}`,
-      desktopVersion: version => `OpenAmer ꃅꏢ v${version}`,
+      desktopVersion: version => `OpenAmer Desktop v${version}`,
       backendVersion: version => `סערווירער v${version}`,
       clientLabel: version => `קליענט v${version}`,
       connectionSsh: host => `SSH: ${host}`,

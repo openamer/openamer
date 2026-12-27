@@ -531,7 +531,8 @@ export const ng = defineLocale({
         mono: 'Grayscale ya pumbukirwa — minimal na eku kondisa',
         openamer: 'Neutrals ya glass na makonde ya blue ya OpenAmer',
         'openamer-2026': 'Omputu omneutro, amashilongo akakoteka, omusungi womupilula — omuyekelo womwaka 2026',
-        slate: 'Omutala womubisi womudundo — omutala womupangululo omuyengulela'
+        slate: 'Omutala womubisi womudundo — omutala womupangululo omuyengulela',
+        'openamer-2027': "Kavango ye papiro, obsidian dark, ngege y'one blue signal — standard ye 2027"
       },
       themeSearchPlaceholder: 'Shuna omutala womwina kana i VS Code Marketplace…',
       themeMarketplaceTag: 'Eshi VS Code Marketplace'

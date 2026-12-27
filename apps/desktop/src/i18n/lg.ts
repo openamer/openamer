@@ -535,7 +535,8 @@ export const lg = defineLocale({
         openamer: "Kitambi kwa glass n'obudde bw'OpenAmer blue",
         'openamer-2026':
           'Ebirangi ebitali bya maanyi, ebikolwa ebiriraanye ebiddugavu, omuwandiisi wa pill — ekipimo kya 2026',
-        slate: 'Bulu ya slate ennyogoga — theme ya developer eyeetegereza'
+        slate: 'Bulu ya slate ennyogoga — theme ya developer eyeetegereza',
+        'openamer-2027': "Kikimu y'okusekka kagazi, obsidian dark, enyi bulu — 2027 standard"
       },
       themeSearchPlaceholder: 'Noonya theme zaako oba VS Code Marketplace…',
       themeMarketplaceTag: 'Okuva mu VS Code Marketplace'

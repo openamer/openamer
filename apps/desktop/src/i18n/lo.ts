@@ -530,7 +530,8 @@ export const lo = defineLocale({
         mono: 'ສີບໍ່ຂຽວສະອາດ — ຈຳ່ຳເຕັມແລະກໍ່ລົນ',
         openamer: 'ສີການກຳລັງກະບາດແກ້ວພ້ອມຈຸດສີບຸນ OpenAmer',
         'openamer-2026': 'ສີບໍ່ຂຽວກາງ, ປຸມບິດດຳເກືອນ, ກ່ອງພິມແບບຢາ — ມາດານຸດ 2026',
-        slate: 'ສີບໍລູ້ານ້ຳທີ່ເຢັນ — ຘີມສຳລັບນັກພັດທະນາ'
+        slate: 'ສີບໍລູ້ານ້ຳທີ່ເຢັນ — ຘີມສຳລັບນັກພັດທະນາ',
+        'openamer-2027': 'ພື້ນຜິວເຈ້ຍເປັນຊັ້ນໆ, ສີດຳອັບຊິດຽນ, ສັນຍານສີຟ້າດຽວ — ມາດຕະຖານປີ 2027'
       },
       themeSearchPlaceholder: 'ຄົ້ນຫາຘີມຂອງທ່ານ ຫຼື VS Code Marketplace…',
       themeMarketplaceTag: 'ຈາກ VS Code Marketplace'

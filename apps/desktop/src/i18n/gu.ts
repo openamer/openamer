@@ -65,7 +65,7 @@ export const gu = defineLocale({
       moaDesc:
         'નામ આપેલા પ્રીસેટ ગોઠવો જે Mixture of Agents પ્રોવાઇડર હેઠળ મોડલ તરીકે દેખાય છે. એગ્રીગેટર એ કાર્યરત મોડલ છે - તે ટૂલ લૂપનો દરેક પગલો ચલાવે છે અને રનનો મોટાભાગનો ખર્ચ તેના પ્રોવાઇડરને ચાર્જ થાય છે.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} સહાયક કાર્ય${count === 1 ? '' : 's'} (${names}) હજી પણ ${provider} પર ચાલે છે, તમારા મુખ્ય મોડેલ પર નહીં.`,
       otherProviders: 'અન્ય પ્રોવાઇડર્સ',
       setDefault: 'ડિફૉલ્ટ સેટ કરો',
       addPreset: 'પ્રીસેટ ઉમેરો',
@@ -315,7 +315,8 @@ export const gu = defineLocale({
         mono: 'સ્વચ્છ ગ્રેસ્કેલ — ન્યૂનતમ અને કેન્દ્રિત',
         openamer: 'OpenAmer બ્લુ એક્સેન્ટ સાથે ગ્લાસ ન્યુટ્રલ્સ',
         'openamer-2026': 'ન્યુટ્રલ ગ્રે, લગભગ કાળા એક્શન્સ, પિલ કમ્પોઝર — 2026નો ધોરણ',
-        slate: 'ઠંડા સ્લેટ વાદળી — વિકાસક માટે કેન્દ્રિત થીમ'
+        slate: 'ઠંડા સ્લેટ વાદળી — વિકાસક માટે કેન્દ્રિત થીમ',
+        'openamer-2027': 'સ્તરીકૃત પેપર કેનવાસ, ઓબ્સિડિયન શ્યામ, એક વાદળી સંકેત — 2027 ધોરણ'
       },
       themeSearchPlaceholder: 'તમારી થીમ અથવા VS Code Marketplace શોધો…',
       themeMarketplaceTag: 'VS Code Marketplace થી'
@@ -1181,9 +1182,9 @@ export const gu = defineLocale({
   webhooks: {
     deliverOptions: {
       log: 'લોગ',
-      telegram: 'ટેલિગ્રામ',
-      discord: 'ડિસ્કોર્ડ',
-      slack: 'સ્લેક',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'ઇમેઇલ',
       github_comment: 'GitHub ટિપ્પણી'
     },
@@ -1859,9 +1860,9 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     deliveryLabels: {
       local: 'આ ડેસ્કટોપ',
       email: 'ઈમેલ',
-      telegram: 'ટેલિગ્રામ',
-      discord: 'ડિસ્કોર્ડ',
-      slack: 'સ્લેક'
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'દૈનિક',

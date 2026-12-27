@@ -532,7 +532,8 @@ export const th = defineLocale({
         mono: 'ระดับเทาสะอาด — เรียบง่ายและกระชับ',
         openamer: 'โทนกลางแบบแก้วพร้อมสีน้ำเงิน OpenAmer',
         'openamer-2026': 'เทากลาง ปุ่มสีดำเกือบดำ ช่องพิมพ์แบบเม็ดยา — มาตรฐานปี 2026',
-        slate: 'สีน้ำเงินสไลต์เย็น — ธีมสำหรับนักพัฒนาแบบกระชับ'
+        slate: 'สีน้ำเงินสไลต์เย็น — ธีมสำหรับนักพัฒนาแบบกระชับ',
+        'openamer-2027': 'แคนวาสกระดาษแบบหลายชั้น สีดำออบซิเดียน สัญญาณสีน้ำเงินหนึ่งจุด — มาตรฐานปี 2027'
       },
       themeSearchPlaceholder: 'ค้นหาธีมของคุณหรือ VS Code Marketplace…',
       themeMarketplaceTag: 'จาก VS Code Marketplace'
@@ -1074,9 +1075,9 @@ export const th = defineLocale({
       loadFailed: error => `โหลดการตั้งค่าผู้ให้บริการหน่วยความจำไม่สำเร็จ: ${error}`,
       retry: 'ลองใหม่',
       loading: 'กำลังโหลดการตั้งค่าผู้ให้บริการหน่วยความจำ...',
-      settingsTitle: label => `${label} settings`,
-      pillSet: label => `${label} set`,
-      pillUnset: label => `${label} not set`,
+      settingsTitle: label => `${label} การตั้งค่า`,
+      pillSet: label => `${label} ตั้งไว้แล้ว`,
+      pillUnset: label => `${label} ยังไม่ได้ตั้งค่า`,
       fullConfig: 'การกำหนดค่าเต็มรูปแบบ…'
     }
   },
@@ -2605,7 +2606,8 @@ export const th = defineLocale({
     availableBodyNoChangelog: 'เวอร์ชันใหม่พร้อมแล้ว ไม่มีบันทึกประจำรุ่นสำหรับการติดตั้งประเภทนี้',
     updateNow: 'อัปเดตตอนนี้',
     maybeLater: 'ไว้ทีหลัง',
-    moreChanges: count => `+ รวมการเปลี่ยนแปลงเพิ่มอีก ${count} รายการ.`,
+    moreChanges: count =>
+      `+ รวมการเปลี่ยนแปลงเพิ่มอีก ${count} รายการ ${count === 1 ? 'การเปลี่ยนแปลง' : 'การเปลี่ยนแปลง'}.`,
     manualTitle: 'อัปเดตจากเทอร์มินัลของคุณ',
     manualBody: 'คุณติดตั้ง OpenAmer จากบรรทัดคำสั่ง การอัปเดตจึงทำจากที่นั่นด้วย วางสิ่งนี้ในเทอร์มินัลของคุณ:',
     manualPickedUp: 'OpenAmer จะใช้เวอร์ชันใหม่เมื่อคุณเปิดแอปครั้งถัดไป',

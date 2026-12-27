@@ -1162,7 +1162,8 @@ export const vo = defineLocale({
         mono: 'Klean grayskal — minimal e foküs',
         openamer: 'Glas neytral ko OpenAmer blü aktsent',
         'openamer-2026': 'Neutik gediks, dunots nilü blägik — komposan pilula, standad 2026',
-        slate: 'Külik slatik bluvik — tema foküsik pro programan'
+        slate: 'Külik slatik bluvik — tema foküsik pro programan',
+        'openamer-2027': 'Lagedik papakanvad, dagik äs obsidan, bal mal blövik — standad 2027'
       },
       themeSearchPlaceholder: 'Suk temis olik u in VS Code Marketplace…',
       themeMarketplaceTag: 'Se VS Code Marketplace'

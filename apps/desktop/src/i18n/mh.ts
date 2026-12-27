@@ -642,7 +642,8 @@ export const mh = defineLocale({
         mono: 'Grayscale clean — wañe tok and kadil',
         openamer: 'Neutrals glass ñan accents blue in OpenAmer',
         'openamer-2026': 'Greys neitral, akshon nno-black, pill composer — standard 2026',
-        slate: 'Slate blue kōl — theme nne developer'
+        slate: 'Slate blue kōl — theme nne developer',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Sērch theme nne ya VS Code Marketplace…',
       themeMarketplaceTag: 'Kōm OpenAmer VS Code Marketplace'

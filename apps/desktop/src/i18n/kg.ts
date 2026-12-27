@@ -949,7 +949,8 @@ export const kg = defineLocale({
         mono: 'Grayscale safi — rahisi na iliyolenga',
         openamer: 'Neutrals za kioo na mapambo ya OpenAmer blue',
         'openamer-2026': 'Gris neutre, actions quasi noires, compositeur en pilules — la norme 2026',
-        slate: 'Bleu ardoise froid — thème développeur ciblé'
+        slate: 'Bleu ardoise froid — thème développeur ciblé',
+        'openamer-2027': 'Kanvasi ya kagazi kichwa, obsidian goma, moja ya sinyuli ya blue — standardi ya 2027'
       },
       themeSearchPlaceholder: 'Cherchez vos thèmes ou le VS Code Marketplace…',
       themeMarketplaceTag: 'Kutoka VS Code Marketplace'

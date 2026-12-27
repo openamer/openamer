@@ -370,7 +370,8 @@ export const hz = defineLocale({
         mono: 'Ounene onene okutereka — minimal',
         openamer: 'Ounene onene okutereka OpenAmer',
         'openamer-2026': 'Oputi hokutanga, amisebenzi atiihile, omusungi wamaphilisi — ingekho ye 2026',
-        slate: 'Oputi okutanga hokulenga — mfungu yomunhu lowulikilidhi'
+        slate: 'Oputi okutanga hokulenga — mfungu yomunhu lowulikilidhi',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Eka emafini akho kana i-VS Code Marketplace…',
       themeMarketplaceTag: 'Kusuka i-VS Code Marketplace'

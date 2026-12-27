@@ -532,7 +532,8 @@ export const ay = defineLocale({
         mono: "Q'uma qhanq'a sami — jisk'a ukhamarak amuyt'ata",
         openamer: "Q'ispillu saminaka OpenAmer larama saminakampi",
         'openamer-2026': "K'ullu k'umara, ch'iqi q'illu ak'ana, pill compositor — 2026 kama",
-        slate: "Q'illu asna k'umara — developer kama"
+        slate: "Q'illu asna k'umara — developer kama",
+        'openamer-2027': 'Lapicisa de papiro apilado, obsidian xul, un signalu azul — el estandar 2027'
       },
       themeSearchPlaceholder: "Kamaxk'ay themes yachak'ut VS Code Marketplace…",
       themeMarketplaceTag: 'VS Code Marketplace mamtani'

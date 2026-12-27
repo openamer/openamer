@@ -499,7 +499,7 @@ export const zh = defineLocale({
         installedTag: '已安装',
         generatedTag: '生成',
         countCapped: (cap, total) => `显示 ${cap} / ${total} — 输入以筛选。`,
-        count: n => `${n} 宠物。`,
+        count: n => `${n} 宠物${n === 1 ? '宠物' : '宠物'}。`,
         uninstall: name => `卸载 ${name}`,
         delete: name => `删除 ${name}`,
         deleteTitle: name => `删除 ${name}？`,
@@ -525,7 +525,8 @@ export const zh = defineLocale({
         mono: '纯净灰度 — 极简而专注',
         openamer: '玻璃质感中性色，搭配 OpenAmer 蓝色点缀',
         'openamer-2026': '中性灰、近黑操作按钮、胶囊式输入框 — 2026 标准',
-        slate: '冷调石板蓝 — 专注开发者主题'
+        slate: '冷调石板蓝 — 专注开发者主题',
+        'openamer-2027': '层叠纸感画布，曜石黑，一抹蓝色信号——2027 标准'
       },
       themeSearchPlaceholder: '搜索你的主题或 VS Code Marketplace…',
       themeMarketplaceTag: '来自 VS Code Marketplace'

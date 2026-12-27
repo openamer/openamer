@@ -521,7 +521,8 @@ export const bi = defineLocale({
         mono: 'Grei skel we i klin — simpol mo fokas',
         openamer: 'Glas niutrol wetem blu akent blong OpenAmer',
         'openamer-2026': 'Grei neutral, aksen klos blak, komposa pil — standad 2026',
-        slate: 'Blu slate kol — tema divelopa we i fokus'
+        slate: 'Blu slate kol — tema divelopa we i fokus',
+        'openamer-2027': 'Kanvas papi lape, obsidian dark, wan sigal blou — standard blong 2027'
       },
       themeSearchPlaceholder: 'Sakem ol tema bilong yu o long VS Code Marketplace…',
       themeMarketplaceTag: 'Long VS Code Marketplace'

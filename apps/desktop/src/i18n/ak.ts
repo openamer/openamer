@@ -529,7 +529,8 @@ export const ak = defineLocale({
         mono: 'Grayscale clean — minimal ne focused',
         openamer: 'Neutrals a glass ne accents a OpenAmer blue',
         'openamer-2026': 'Neutral grey, aduru kusuu, pill composer — 2026 standard',
-        slate: 'Cool slate blue — developer theme a ɛfie ase'
+        slate: 'Cool slate blue — developer theme a ɛfie ase',
+        'openamer-2027': 'Ɔdɛm mu nsa, obsidian nkra, nsuo nsuo wo ho nsuo — Ɔda mu nsa 2027'
       },
       themeSearchPlaceholder: 'Hwehwɛ wo themes anaa VS Code Marketplace…',
       themeMarketplaceTag: 'Efi VS Code Marketplace'

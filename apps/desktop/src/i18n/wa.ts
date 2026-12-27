@@ -537,7 +537,8 @@ export const wa = defineLocale({
         mono: 'Gris pur — minimal et concentré',
         openamer: 'Neutres en verre avec accents bleus OpenAmer',
         'openamer-2026': 'Grises neutres, accions cazi noires, compôzeu e pîle — li standård 2026',
-        slate: 'Bleu ardwèze froed — tinme di disvelopeu cintré'
+        slate: 'Bleu ardwèze froed — tinme di disvelopeu cintré',
+        'openamer-2027': "Caneve de papier en couche, obsidyen foncé, un signal bleu — l'standard 2027"
       },
       themeSearchPlaceholder: "Cweri dins vos tinmes ou so l' VS Code Marketplace…",
       themeMarketplaceTag: "Di l' VS Code Marketplace"
