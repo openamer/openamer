@@ -2236,7 +2236,7 @@ Gyae mu hɔ na fa ${mode} de a wɔahyɛ ato hɔ no di dwuma.`,
     previewLabel: label => `Hwɛ ${label} ansa`,
     couldNotPreview: label => `Antumi anhwɛ ${label} ansa`,
     removeAttachment: label => `Yi ${label} fi hɔ`,
-    url: 'URL…',
+    url: 'Ɛ́kyerɛ…',
     promptLab: {
       title: 'Nhyɛsoɔ adwumayɛbea',
       description: 'Hwehwɛ, hwɛ asɛmti so, anaasɛ sie wo nhyɛsoɔ ankasa.',
