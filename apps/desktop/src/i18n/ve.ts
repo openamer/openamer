@@ -712,7 +712,7 @@ export const ve = defineLocale({
         openamer: 'Ma neutral a glass na maqha a blue ya OpenAmer',
         'openamer-2026': 'Grei dzine, mishumo ya vhuu, composer ya pill — phanda ya 2026',
         slate: 'Blue ya slate — theme ya vhutsila ha developer',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Litera ya vhathu, obsidian dark, u siginali ya u buli — yi 2027 standardi'
       },
       themeSearchPlaceholder: 'Tshimbila theme dzhau kana Marketplace ya VS Code…',
       themeMarketplaceTag: 'Hu bva kha Marketplace ya VS Code'

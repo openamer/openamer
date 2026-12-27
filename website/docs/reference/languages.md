@@ -240,6 +240,6 @@ Generated 2026-12-27 from the repository. RTL = right-to-left script.
 | `wo` | Wolof | Wolof | 96% | 71% | LTR |
 | `xh` | isiXhosa | Xhosa | 95% | 97% | LTR |
 | `yi` | ייִדיש | Yiddish | 96% | 75% | RTL |
-| `yo` | Yorùbá | Yoruba | 96% | 80% | LTR |
+| `yo` | Yorùbá | Yoruba | 96% | 81% | LTR |
 | `za` | Vahcuengh | Zhuang | 96% | 76% | LTR |
 | `zu` | isiZulu | Zulu | 95% | 97% | LTR |
