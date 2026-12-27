@@ -668,7 +668,8 @@ export const ik = defineLocale({
         mono: 'Clean grayscale — minimal focused-uni',
         openamer: 'Glass neutral-kaq OpenAmer blue accent-kaq-uni',
         'openamer-2026': 'Neutral greys, near-black actions, pill composer — 2026 quliqiaq',
-        slate: 'Cool slate blue — developer theme'
+        slate: 'Cool slate blue — developer theme',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Themes-ik qavaniq VS Code Marketplace-mik...',
       themeMarketplaceTag: 'VS Code Marketplace-mik'
