@@ -539,7 +539,8 @@ export const kl = defineLocale({
         mono: 'Nallak grayscale — minimal kiisimi focus',
         openamer: 'Glass neutrals kiisimi OpenAmer blue uangaatigiit',
         'openamer-2026': 'Sivisut qiviasut, tulluunneqatigut aqutsivik, pill composer — 2026-mi standart',
-        slate: 'Siku-qiviasut — developer-miut theme'
+        slate: 'Siku-qiviasut — developer-miut theme',
+        'openamer-2027': 'Kalaallit Nunaatit tupilitsit, obsidian mitted, unni qaqqatit — 2027 standard'
       },
       themeSearchPlaceholder: 'Themetit imaluunniit VS Code Marketplace-mi search...',
       themeMarketplaceTag: 'VS Code Marketplace-mit'
