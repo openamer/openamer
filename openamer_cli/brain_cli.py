@@ -551,6 +551,9 @@ def brain_train(steps: int, resume: bool) -> int:
     try:
         import torch  # noqa: F401
     except ImportError:
+        rc = _reexec_with_torch()
+        if rc is not None:
+            return rc
         print("✗ CPU brain unavailable.")
         print(_TORCH_HINT)
         return 1
@@ -572,7 +575,42 @@ def brain_train(steps: int, resume: bool) -> int:
     assert proc.stdout is not None
     for line in proc.stdout:
         print(line, end="", flush=True)
-    return proc.wait()
+    rc = proc.wait()
+    if rc == 0:
+        _snapshot_brain_checkpoint()
+    return rc
+
+
+def _snapshot_brain_checkpoint(keep: int = 3) -> None:
+    """Keep the last few trained checkpoints outside the volatile checkpoints dir.
+
+    Measured 2026-12-26: the only champion checkpoint was gone from
+    checkpoints/ (only .last_prune was left) and the NEXUS-1 A/B step failed on
+    it. A trained checkpoint is the most expensive artifact this box produces
+    (1000 steps, ~5 min CPU) and it had no copy anywhere.
+    """
+    import shutil
+
+    home = Path(
+        os.environ.get("OPENAMER_HOME")
+        or (Path.home() / "AppData" / "Local" / "openamer-laptop")
+    )
+    source = home / "checkpoints" / "openamer_brain_latest.pt"
+    if not source.is_file():
+        return
+    target_dir = home / "memory" / "models" / "brain_snapshots"
+    try:
+        target_dir.mkdir(parents=True, exist_ok=True)
+        target = target_dir / time.strftime("openamer_brain_%Y%m%d-%H%M%S.pt")
+        shutil.copy2(source, target)
+        snaps = sorted(target_dir.glob("openamer_brain_*.pt"))
+        for old in snaps[:-keep] if keep > 0 else []:
+            try:
+                old.unlink()
+            except OSError:
+                pass
+    except OSError:
+        pass  # a snapshot must never fail the training command
 
 
 def brain_read(url: str, as_json: bool = False, save: bool = False,
