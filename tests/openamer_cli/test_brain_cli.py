@@ -373,3 +373,30 @@ def test_no_torch_interpreter_still_prints_the_honest_hint(monkeypatch, capsys):
     monkeypatch.setattr(brain_cli, "_reexec_with_torch", lambda: None)
     assert brain_cli._load_brain_module("openamer_unified") is None
     assert "torch is not installed" in capsys.readouterr().out
+
+
+def test_snapshot_keeps_only_the_newest_three(tmp_path, monkeypatch):
+    (tmp_path / "checkpoints").mkdir()
+    (tmp_path / "checkpoints" / "openamer_brain_latest.pt").write_bytes(b"weights")
+    monkeypatch.setenv("OPENAMER_HOME", str(tmp_path))
+    stamps = iter([f"openamer_brain_20261227-12000{i}.pt" for i in range(5)])
+    monkeypatch.setattr(brain_cli.time, "strftime", lambda fmt: next(stamps))
+    for _ in range(5):
+        brain_cli._snapshot_brain_checkpoint(keep=3)
+    snaps = sorted((tmp_path / "memory" / "models" / "brain_snapshots").glob("*.pt"))
+    assert len(snaps) == 3
+    assert snaps[-1].name.endswith("20261227-120004.pt")
+
+
+def test_snapshot_without_a_checkpoint_does_nothing(tmp_path, monkeypatch):
+    monkeypatch.setenv("OPENAMER_HOME", str(tmp_path))
+    brain_cli._snapshot_brain_checkpoint()
+    assert not (tmp_path / "memory").exists()
+
+
+def test_brain_train_hands_off_when_torch_is_missing(monkeypatch):
+    import sys as _sys
+
+    monkeypatch.setitem(_sys.modules, "torch", None)
+    monkeypatch.setattr(brain_cli, "_reexec_with_torch", lambda: 3)
+    assert brain_cli.brain_train(10, False) == 3
