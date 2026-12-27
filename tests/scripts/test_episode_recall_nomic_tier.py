@@ -86,3 +86,35 @@ def test_archive_is_still_consulted_when_the_nomic_tier_is_short(monkeypatch):
     monkeypatch.setattr(er, "rank_archive", lambda q, k: [{"text": "alt", "source": "archive", "overlap": 1}])
     hits = er.rank_query("frage", 5)
     assert [h["text"] for h in hits] == ["einer", "alt"]
+
+
+def _hit_pair(seen, q):
+    seen.append(q)
+    return [(0.9, {"ts": "2026-12-01T00:00:00", "kind": "note", "text": "ein Treffer"})]
+
+
+def test_expansion_is_off_by_default(monkeypatch):
+    """The expansion tier costs a local LLM call - it must be opt-in."""
+    seen = []
+    fake = types.ModuleType("longterm_memory")
+    fake.query = lambda q, k=5: _hit_pair(seen, q)
+    monkeypatch.setitem(sys.modules, "longterm_memory", fake)
+    monkeypatch.delenv("OPENAMER_RECALL_EXPAND", raising=False)
+    er.rank_query("frage", 5, archive=False)
+    assert seen == ["frage"]
+
+
+def test_expansion_feeds_the_embedded_query_when_switched_on(monkeypatch):
+    seen = []
+    fake = types.ModuleType("longterm_memory")
+    fake.query = lambda q, k=5: _hit_pair(seen, q)
+    monkeypatch.setitem(sys.modules, "longterm_memory", fake)
+    monkeypatch.setenv("OPENAMER_RECALL_EXPAND", "1")
+    monkeypatch.setattr(
+        er, "_expand_query",
+        lambda q: "english: the cache is cleared on start\nkeywords: cache, start",
+    )
+    er.rank_query("warum leert sich der cache beim start", 5, archive=False)
+    assert len(seen) == 1
+    assert seen[0].startswith("warum leert sich der cache beim start\n")
+    assert "keywords: cache, start" in seen[0]
