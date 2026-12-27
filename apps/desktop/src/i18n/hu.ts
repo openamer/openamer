@@ -537,7 +537,8 @@ export const hu = defineLocale({
         mono: 'Tiszta szürkeárnyalatok — minimális és fókuszált',
         openamer: 'Üveges semleges színek OpenAmer kék akcentusokkal',
         'openamer-2026': 'Semleges szürkék, majdnem fekete műveletek, pill alakú szövegmező — a 2026-os standard',
-        slate: 'Hideg pala-kék — fókuszált fejlesztői téma'
+        slate: 'Hideg pala-kék — fókuszált fejlesztői téma',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Keresés a témáid között vagy a VS Code Marketplace-en…',
       themeMarketplaceTag: 'A VS Code Marketplace-ről'

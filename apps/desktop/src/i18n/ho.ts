@@ -658,7 +658,8 @@ export const ho = defineLocale({
         mono: 'Māhinara tītī — iti, arotake',
         openamer: 'Ngā neutrals karere me ngā tohu kikorangi OpenAmer',
         'openamer-2026': 'Ngā māhinara neutrals, ngā hohoko pango, te kaiwhaihere pill — te paerewa 2026',
-        slate: 'Bulu-kolore slate — theme buatina developer'
+        slate: 'Bulu-kolore slate — theme buatina developer',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Saka themes be VS Code Marketplace...',
       themeMarketplaceTag: 'Honi VS Code Marketplace'
@@ -2582,11 +2583,11 @@ Marigi empiti long senim ${mode} defolt.`,
       newPrompt: 'Prompt ngiu',
       newPromptTitle: 'Taituru',
       newPromptBody: 'Prompt teks be [placeholders]',
-      savePrompt: 'Save prompt',
+      savePrompt: 'Hamauria hereva',
       cancelPrompt: 'Kansela',
-      bookmark: 'Bookmark prompt',
+      bookmark: 'Bukmak hereva',
       unsavePrompt: "Klia'a bookmark",
-      removePrompt: 'Delete prompt',
+      removePrompt: 'Haorea hereva',
       suggestedByCore: 'OpenAmer be suggest',
       createdByYou: 'You be create',
       insertHint: 'Long prompt i putim i go long composer',
@@ -2594,15 +2595,15 @@ Marigi empiti long senim ${mode} defolt.`,
         analyze: 'Analiz',
         ask: 'Keresere',
         assist: 'Helpim',
-        followUp: 'Follow-up',
+        followUp: 'Murinai nanadai',
         code: 'Kod',
         create: 'Hadia',
         edit: 'Sere',
-        learn: 'Learn',
+        learn: 'Dibai',
         optimize: 'Optimiz',
         personalize: 'Personaliz',
-        prepare: 'Prepare',
-        troubleshoot: 'Troubleshoot'
+        prepare: 'Hegaegae',
+        troubleshoot: 'Dika tahua'
       },
       prompts: {
         'compare-ai-vs-manual': {
@@ -2675,7 +2676,7 @@ Marigi empiti long senim ${mode} defolt.`,
         },
         'find-open-todos': {
           body: 'Search project longa TODO, FIXME na half-finished code, na rank-ia by risk.',
-          title: 'Find open ends'
+          title: 'Tahua kehoa dokona'
         },
         'recap-session': {
           body: 'Recap last session longa [topic]: aita be change longa disk, aita be claim only, na aita be need proof.',
@@ -2691,11 +2692,11 @@ Marigi empiti long senim ${mode} defolt.`,
         },
         'code-review': {
           body: 'Change namuna iaia regression, edge case na test namuna iaia. Report namuna severity, file na line ituna.',
-          title: 'Code review'
+          title: 'Kode itaia'
         },
         'implementation-plan': {
           body: 'Code namuna iaia implementation plan namuna: file, change order, risk, na verify namuna.',
-          title: 'Implementation plan'
+          title: 'Karaia palani'
         },
         'explain-this': {
           body: 'Itaia eona iaia na file namuna: entry point, data flow, na eona ia vara.',
@@ -2747,11 +2748,11 @@ Marigi empiti long senim ${mode} defolt.`,
         },
         'update-deps': {
           body: 'Update [dependency] to newest compatible version, run checks, report what broke with diff that fixed it.',
-          title: 'Update dependencies'
+          title: 'Dipendensi hanaia matamata'
         },
         'format-pass': {
           body: 'Run formatter on [path] as separate commit so next real change readable. Prove diff formatting only.',
-          title: 'Formatter-only pass'
+          title: 'Format sibona pas'
         },
         'tour-codebase': {
           body: 'Give me reading tour of codebase: five files that explain most, in order, one sentence each.',
