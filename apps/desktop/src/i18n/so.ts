@@ -174,7 +174,8 @@ export const so = defineLocale({
         mono: 'Madow-caddaan nadiif ah — fudud oo diiradda leh',
         openamer: 'Dhalo dhexdhexaad ah oo leh qurxino buluug ah OpenAmer',
         'openamer-2026': 'Caddooyin aan mid ahayn, tallaabooyin oo aad u dhow, qoray qaab leh — heerka 2026',
-        slate: 'Buleen slate oo qabow — qaabka horumarka ee diiran'
+        slate: 'Buleen slate oo qabow — qaabka horumarka ee diiran',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Raadi qaababadaada ama VS Code Marketplace…',
       themeMarketplaceTag: 'Ka soo VS Code Marketplace'

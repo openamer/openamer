@@ -437,7 +437,8 @@ export const gv = defineLocale({
         mono: 'Liath glan — minimal as concentreed',
         openamer: 'Neutrals glasey as gloon OpenAmer',
         'openamer-2026': 'Liat neutrall, gnith ny du, composer pill — stiùrd 2026',
-        slate: 'Gloon slate fuar — thamh dhealannair air focuss'
+        slate: 'Gloon slate fuar — thamh dhealannair air focuss',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Rearchraich your thamhan no VS Code Marketplace…',
       themeMarketplaceTag: 'Vo VS Code Marketplace'

@@ -535,7 +535,8 @@ export const bo = defineLocale({
         openamer: 'ཤེས་ཀྱི་དབྱིངས་དང་OpenAmer ལྗོངས་ཀྱི་བསྣ་བ།',
         'openamer-2026':
           'དེ་བཞིན་མདོག་དང་མི་མངོན་གསང་གི་ལས་ཀྱི་སྤྱོད་ལམ། སྤར་མཛོད་སྤོད་མཛེས་སྦྱོར་ཆས། — ལོ་ ༢༠༢༦་ཀྱི་ཚད་ལྡན་ཚུལ།',
-        slate: 'དྲི་མཐའ་སྦྱར་མདོག་སེར་མདོག — ལས་རྩལ་ཞིག་གི་གཞི་རྩ་ཚད་ལྡན་གྱི་མཛེས་སྦྱོར་ཆས།'
+        slate: 'དྲི་མཐའ་སྦྱར་མདོག་སེར་མདོག — ལས་རྩལ་ཞིག་གི་གཞི་རྩ་ཚད་ལྡན་གྱི་མཛེས་སྦྱོར་ཆས།',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'ཁྱེད་ཀྱི་མཛེས་སྦྱོར་ཆས་ཡང་ཡང་ VS Code Marketplace ཀྱིས་བསྟེན་ལ།…',
       themeMarketplaceTag: 'VS Code Marketplace ནས་ཡོད།'
