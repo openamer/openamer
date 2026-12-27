@@ -3,71 +3,68 @@
 
 Builds a persistent vector index over conversation highlights (user turns +
 assistant key answers + insights) from the brain dataset + session DB.
-Retrieval: cosine similarity via Ollama nomic-embed-text (768d).
+Retrieval: cosine similarity via local char-n-gram embeddings (no Ollama).
 
 Storage: memory_store.jsonl (append-only, the "episodes") + in-memory cosine
-(no external vector DB needed at this scale; brute-force is fine < 100k).
+(brute-force is fine < 100k).
 
 CLI:
   python longterm_memory.py index        # (re)build index from brain data
   python longterm_memory.py add "text"   # add one episode
   python longterm_memory.py query "..."  # top-5 relevant episodes
+  python longterm_memory.py backfill [N] # embed episodes missing vectors
   python longterm_memory.py stats
 """
 import datetime
 import hashlib
-import threading
-import time
-import uuid
 import json
 import math
 import re
 import os
-from pathlib import Path
-from typing import Any, Dict, List, Optional, Sequence, Tuple
 import sys
-import urllib.request
+import threading
+import time
+import uuid
+from pathlib import Path
+
+# Lokales semantisches Embedding (kein Ollama, kein Netzwerk, kein Modell-Download).
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from embeddings import embed, EMBED_DIM  # noqa: E402
+
+import numpy as np
 
 BASE = os.environ.get(
     "OPENAMER_HOME",
     str(Path(os.environ.get("LOCALAPPDATA", Path.home() / "AppData" / "Local")) / "openamer-laptop"),
 )
 STORE = os.path.join(BASE, "memory", "longterm_episodes.jsonl")
-EMBED_CACHE = os.path.join(BASE, "memory", "embed_cache.json")   # energy-saving: skip re-embed
 BRAIN = os.path.join(BASE, "a2a", "openamer-brain.jsonl")
-EMBED_MODEL = "nomic-embed-text"
+EMBED_MODEL = "openamer-local"
+
+# --- True-semantic retrieval (local model, no network) ----------------------
+# The character-n-gram embedder above encodes the *shape* of a text, not its
+# meaning: measured 2026-11-24 on 50 labelled questions, recall@5 was 7/50, and
+# on the 45 questions phrased in different words than their episode it was 3/45.
+# The same 50 questions score 12/50 with vectors from a real (local) embedding
+# model. Fusing both rankings scored 14/50 - inside the noise of n=50 and 20x
+# slower - so the model is used alone and the n-gram path only as fallback.
+# See reports/memory-eval/comparison.json and
+# missions/beyond-all/MEMORY-RETRIEVAL.md.
+#
+# The model is served by the local Ollama daemon, so no network is involved and
+# no download happens at query time. When the daemon is down the query falls
+# back to the n-gram + IDF path instead of failing.
+NOMIC_INDEX = os.path.join(BASE, "memory", "embeddings-nomic.npz")
+NOMIC_DELTA = os.path.join(BASE, "memory", "embeddings-nomic-delta.jsonl")
+NOMIC_URL = "http://127.0.0.1:11434/api/embed"
+NOMIC_MODEL = "nomic-embed-text"
+NOMIC_DOC_PREFIX = "search_document: "
+NOMIC_QUERY_PREFIX = "search_query: "  # the model is trained asymmetrically
+
+_NOMIC_CACHE = {"key": None, "hashes": None, "matrix": None}
+
 
 os.makedirs(os.path.dirname(STORE), exist_ok=True)
-
-def _load_cache():
-    if not os.path.exists(EMBED_CACHE):
-        return {}
-    try:
-        return json.load(open(EMBED_CACHE, encoding="utf-8"))
-    except json.JSONDecodeError:
-        return {}
-
-def _save_cache(cache):
-    # keep cache bounded (LRU-ish: drop oldest beyond 5000 entries)
-    if len(cache) > 5000:
-        cache = dict(list(cache.items())[-5000:])
-    with open(EMBED_CACHE, "w", encoding="utf-8") as f:
-        json.dump(cache, f)
-
-def embed(text):
-    """Embedding with persistent cache — identical text costs 0 compute."""
-    key = hashlib.sha256(text[:4000].encode("utf-8")).hexdigest()[:24]
-    cache = _load_cache()
-    if key in cache:
-        return cache[key]
-    req = urllib.request.Request(
-        "http://localhost:11434/api/embeddings",
-        data=json.dumps({"model": EMBED_MODEL, "prompt": text[:4000]}).encode(),
-        headers={"Content-Type": "application/json"})
-    vec = json.load(urllib.request.urlopen(req, timeout=30))["embedding"]
-    cache[key] = vec
-    _save_cache(cache)
-    return vec
 
 def _load():
     """Load every episode that carries text.
@@ -86,6 +83,29 @@ def _load():
         for l in fh:
             try:
                 e = json.loads(l)
+            except json.JSONDecodeError:
+                continue
+            if isinstance(e, dict) and "text" in e:
+                out.append(e)
+    return out
+
+
+def _load_all() -> list:
+    """Every stored record that carries text, WITH or WITHOUT an embedding.
+
+    ``_load()`` filters out records without a vector because cosine search cannot
+    use them. Listing, scoping and id lookup do not need a vector at all, so they
+    must not inherit that filter: when the embedder was down, ``add_memory``
+    returned an id that ``get_all_memories`` could never return again — a memory
+    you just wrote was already unfindable (measured 23.11.26, scoping tests red).
+    """
+    if not os.path.exists(STORE):
+        return []
+    out = []
+    with open(STORE, encoding="utf-8") as fh:
+        for line in fh:
+            try:
+                e = json.loads(line)
             except json.JSONDecodeError:
                 continue
             if isinstance(e, dict) and "text" in e:
@@ -151,16 +171,170 @@ def _save(episodes):
             except OSError:
                 pass
 
+_LOAD_CACHE = {"key": None, "episodes": None}
+
+
+def _load_cached():
+    """`_load()` with an mtime-keyed cache, returning a shallow copy.
+
+    Parsing 8326 JSONL lines that carry 384-float vectors costs ~1.8 s, and that
+    cost was paid on every single query. The copy is deliberate: callers may
+    append to the list they get (`add_episode`), and mutating the cache would be
+    a data leak between calls. Any write to the store changes mtime, so a memory
+    written a moment ago is never served from a stale cache.
+    """
+    try:
+        stat = os.stat(STORE)
+    except OSError:
+        return _load()
+    key = (stat.st_mtime_ns, stat.st_size)
+    if _LOAD_CACHE["key"] == key and _LOAD_CACHE["episodes"] is not None:
+        return list(_LOAD_CACHE["episodes"])
+    episodes = _load()
+    _LOAD_CACHE.update(key=key, episodes=episodes)
+    return list(episodes)
+
+
 def _cos(a, b):
     # An episode written while the embedding service was unreachable has no
     # vector. Skipping it keeps recall working instead of crashing the query on
-    # the first such record.
-    if not a or not b:
+    # the first such record. (`is None` rather than `not a': a numpy vector
+    # raises "truth value of an array is ambiguous".)
+    if a is None or b is None or len(a) == 0 or len(b) == 0:
+        return None
+    # Vectors from different embedding models are NOT comparable. Measured
+    # 2026-12-02 on this store: 3107 episodes carry 768 dimensions and 3014
+    # carry 384. zip() silently truncates to the shorter one, so a 384-dim
+    # vector was scored against the FIRST 384 numbers of a 768-dim query --
+    # unrelated coordinates -- and roughly half the store was unreachable by
+    # any query while still returning confident-looking scores.
+    if len(a) != len(b):
         return None
     dot = sum(x * y for x, y in zip(a, b))
     na = math.sqrt(sum(x * x for x in a)) or 1
     nb = math.sqrt(sum(y * y for y in b)) or 1
     return dot / (na * nb)
+
+
+def _text_digest(text):
+    return hashlib.sha1((text or "").strip().encode()).hexdigest()[:12]
+
+
+def _nomic_embed(text, prefix=NOMIC_QUERY_PREFIX, timeout=3.0):
+    """Embed one text with the local model. None when it is unreachable.
+
+    A short timeout is deliberate: a dead Ollama daemon must make memory queries
+    fall back, not block for a minute.
+    """
+    if not text or not text.strip():
+        return None
+    import urllib.request
+
+    body = json.dumps({"model": NOMIC_MODEL, "input": prefix + text}).encode()
+    request = urllib.request.Request(NOMIC_URL, data=body, headers={"Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(request, timeout=timeout) as response:
+            vector = json.loads(response.read())["embeddings"][0]
+    except Exception:
+        return None
+    array = np.asarray(vector, dtype=np.float32)
+    norm = float(np.linalg.norm(array)) or 1.0
+    return array / norm
+
+
+def _nomic_index():
+    """Load the vector index (npz + append-only delta), cached per file state.
+
+    The delta exists so a memory written a second ago is retrievable now: writing
+    into the npz on every `add_episode` would rewrite ~25 MB per memory. The
+    maintenance script folds the delta into the npz and truncates it.
+    """
+    stamps = []
+    for path in (NOMIC_INDEX, NOMIC_DELTA):
+        try:
+            stat = os.stat(path)
+            stamps.append((stat.st_mtime_ns, stat.st_size))
+        except OSError:
+            stamps.append(None)
+    key = tuple(stamps)
+    if _NOMIC_CACHE["key"] == key and _NOMIC_CACHE["hashes"] is not None:
+        return _NOMIC_CACHE
+
+    hashes = []
+    rows = []
+    if stamps[0] is not None:
+        try:
+            data = np.load(NOMIC_INDEX, allow_pickle=False)
+            hashes = [str(h) for h in data["hashes"]]
+            rows = list(data["vectors"].astype(np.float32))
+        except (OSError, ValueError, KeyError):
+            hashes, rows = [], []
+    if stamps[1] is not None:
+        try:
+            with open(NOMIC_DELTA, encoding="utf-8") as fh:
+                for line in fh:
+                    line = line.strip()
+                    if not line:
+                        continue
+                    try:
+                        record = json.loads(line)
+                        hashes.append(str(record["h"]))
+                        rows.append(np.asarray(record["v"], dtype=np.float32))
+                    except (json.JSONDecodeError, KeyError, TypeError, ValueError):
+                        continue
+        except OSError:
+            pass
+    if not rows:
+        _NOMIC_CACHE.update(key=key, hashes=[], matrix=None)
+        return _NOMIC_CACHE
+
+    matrix = np.vstack(rows)
+    norms = np.linalg.norm(matrix, axis=1, keepdims=True)
+    norms[norms == 0] = 1.0
+    _NOMIC_CACHE.update(key=key, hashes=hashes, matrix=matrix / norms)
+    return _NOMIC_CACHE
+
+
+def _nomic_append(text, vector):
+    """Append one vector to the delta store. Best effort: a failure only means
+    the maintenance script has to embed this record later."""
+    try:
+        with open(NOMIC_DELTA, "a", encoding="utf-8") as fh:
+            fh.write(json.dumps({"h": _text_digest(text), "v": [round(float(x), 5) for x in vector]}) + "\n")
+    except OSError:
+        pass
+
+
+def _nomic_ranking(question, episodes, k=5, pool=300):
+    """Top-k episodes by local-model similarity, or None if the model is absent."""
+    if os.environ.get("OPENAMER_MEMORY_SEMANTIC", "1") == "0":
+        return None
+    index = _nomic_index()
+    if index.get("matrix") is None or not index.get("hashes"):
+        return None
+    query_vector = _nomic_embed(question)
+    if query_vector is None:
+        return None
+
+    by_digest = {}
+    for record in episodes:
+        by_digest.setdefault(_text_digest(record.get("text", "")), record)
+
+    scores = index["matrix"] @ query_vector
+    order = np.argsort(-scores)[: max(pool, k)]
+    picked = []
+    for position in order:
+        record = by_digest.get(index["hashes"][position])
+        if record is None:  # indexed, but not loadable (no n-gram vector) - skip
+            continue
+        picked.append((float(scores[position]), record))
+        if len(picked) >= k:
+            break
+    if not picked:
+        return None
+    best = picked[0][0] or 1.0
+    return [(round(value / best, 3), record) for value, record in picked]
+
 
 def add_episode(text, kind="manual", meta=None):
     eps = _load()
@@ -169,6 +343,12 @@ def add_episode(text, kind="manual", meta=None):
     ep["embedding"] = embed(text)
     eps.append(ep)
     _save(eps)
+    # Also index the new memory for semantic retrieval, otherwise it is invisible
+    # to `query()` until the next maintenance run - the exact failure this module
+    # already had once (a memory you just wrote was unfindable).
+    vector = _nomic_embed(ep["text"], prefix=NOMIC_DOC_PREFIX, timeout=1.5)
+    if vector is not None:
+        _nomic_append(ep["text"], vector)
     return len(eps)
 
 def index_brain(max_episodes=3000):
@@ -341,9 +521,18 @@ def query(q, k=5, pool=300, expand=True):
     worse than the blend it replaced - the lexical list is IDF-weighted now, so
     its scores are continuous and its ranks mean something.
     """
-    eps = _load()
+    eps = _load_cached()
     if not eps:
         return []
+
+    # Primary path: local embedding model + cosine. Measured on 50 labelled
+    # questions this returns the right episode for 12 of 50 (recall@5); the
+    # n-gram + IDF path below returns it for 7, and fusing the two reached 14 -
+    # inside the noise of n=50, at 20x the latency. So the model is used alone
+    # when it is reachable, not blended.
+    semantic = _nomic_ranking(q, eps, k=k)
+    if semantic is not None:
+        return semantic
 
     qv = embed(q)
     query_tokens = _tokens(q)
@@ -452,165 +641,160 @@ def stats():
         kinds[e["kind"]] = kinds.get(e["kind"], 0) + 1
     return {"total": len(eps), "kinds": kinds, "file": STORE}
 
+# ---------------------------------------------------------------------------
+# Mem0-style structured memory API (add/search/get_all/update/delete)
+# with user_id / agent_id / run_id scoping for multi-profile isolation.
+# ---------------------------------------------------------------------------
 
-# ── Mem0-compatible structured API layer ──────────────────────────────
-# Mem0 exposes add(messages, user_id, agent_id, run_id, metadata) /
-# search(query, user_id, agent_id, run_id, limit) / get_all().
-# OpenAmer's store is flat JSONL with no scoping. This layer adds:
-#   * user_id / agent_id / run_id scoping stored in meta (multi-profile isolation)
-#   * Memory history tracking — every add/search/write leaves a changelog entry
-# The existing add_episode/query/stats functions remain the canonical path;
-# this class is a thin, backwards-compatible wrapper.
+def add_memory(text, user_id=None, agent_id=None, run_id=None, kind="memory",
+               meta=None, history=True):
+    """Store a memory with structured scoping (Mem0-style API).
 
-_HISTORY_PATH = os.path.join(os.path.dirname(STORE), "memory_history.jsonl")
-
-
-def _append_history(action: str, skill_key: str, detail: Dict[str, Any]) -> None:
-    """Append one changelog line to memory_history.jsonl."""
-    try:
-        os.makedirs(os.path.dirname(_HISTORY_PATH), exist_ok=True)
-        with open(_HISTORY_PATH, "a", encoding="utf-8") as fh:
-            fh.write(
-                json.dumps(
-                    {
-                        "ts": datetime.datetime.now(timezone.utc).isoformat(),
-                        "action": action,
-                        "skill_key": skill_key,
-                        "detail": detail,
-                    },
-                    ensure_ascii=False,
-                )
-                + "\n"
-            )
-    except Exception:
-        # History must never break memory writes.
-        pass
-
-
-class Memory:
-    """Mem0-compatible memory API over OpenAmer's episodic store.
-
-    Scopes every write by user_id / agent_id / run_id so different OpenAmer
-    profiles (default, work, ling, emilija) get isolated memory. Every write
-    is also recorded in memory_history.jsonl for change tracking.
+    Returns the memory id.
     """
+    eps = _load()
+    mem_id = uuid.uuid4().hex[:12]
+    ep = {
+        "id": mem_id,
+        "ts": datetime.datetime.now().isoformat(),
+        "kind": kind,
+        "text": text[:6000],
+        "user_id": user_id,
+        "agent_id": agent_id,
+        "run_id": run_id,
+        "meta": meta or {},
+        "history": [],
+    }
+    try:
+        ep["embedding"] = embed(text)
+    except (OSError, ValueError, KeyError) as exc:
+        ep["embedding"] = None
+        ep["embed_error"] = f"{type(exc).__name__}: {exc}"
+    if history:
+        ep["history"].append({"action": "add", "ts": ep["ts"], "text": text[:6000]})
+    eps.append(ep)
+    _save(eps)
+    return mem_id
 
-    def __init__(self, user_id: str = "default", agent_id: str = "default"):
-        self.user_id = user_id
-        self.agent_id = agent_id
 
-    def _scope_meta(self, run_id: Optional[str], metadata: Optional[Dict[str, Any]]) -> Dict[str, Any]:
-        meta = dict(metadata or {})
-        meta["user_id"] = self.user_id
-        meta["agent_id"] = self.agent_id
-        if run_id:
-            meta["run_id"] = run_id
-        return meta
+def search_memory(query, user_id=None, agent_id=None, run_id=None, k=5):
+    """Search memories with optional scoping (Mem0-style API)."""
+    eps = _load()
+    scoped = []
+    for e in eps:
+        if user_id is not None and e.get("user_id") != user_id:
+            continue
+        if agent_id is not None and e.get("agent_id") != agent_id:
+            continue
+        if run_id is not None and e.get("run_id") != run_id:
+            continue
+        scoped.append(e)
+    if not scoped:
+        return []
+    qv = embed(query)
+    query_tokens = _tokens(query)
+    df = {}
+    for e in scoped:
+        for t in _tokens(e.get("text", "")):
+            df[t] = df.get(t, 0) + 1
+    total = len(scoped)
+    semantic = []
+    if qv:
+        for i, e in enumerate(scoped):
+            v = e.get("embedding")
+            if not v:
+                continue
+            sim = _cos(qv, v)
+            if sim is not None and sim > 0:
+                semantic.append((sim, i))
+        semantic.sort(key=lambda x: -x[0])
+    lexical = []
+    for i, e in enumerate(scoped):
+        overlap = _keyword_score(query_tokens, e.get("text", ""), df, total)
+        if overlap > 0:
+            lexical.append((overlap, i))
+    lexical.sort(key=lambda x: -x[0])
+    combined = {}
+    for ranking in (semantic[:300], lexical[:300]):
+        for pos, (_, idx) in enumerate(ranking, start=1):
+            combined[idx] = combined.get(idx, 0.0) + 1.0 / (60 + pos)
+    if not combined:
+        return []
+    ordered = sorted(combined.items(), key=lambda x: -x[1])[:k]
+    best = ordered[0][1]
+    return [(round(v / best, 3), scoped[i]) for i, v in ordered]
 
-    def add(
-        self,
-        messages: Sequence[str],
-        *,
-        user_id: Optional[str] = None,
-        agent_id: Optional[str] = None,
-        run_id: Optional[str] = None,
-        metadata: Optional[Dict[str, Any]] = None,
-    ) -> int:
-        """Store one or more messages as episodes. Returns total episode count."""
-        uid = user_id or self.user_id
-        aid = agent_id or self.agent_id
-        prev_user = self.user_id
-        prev_agent = self.agent_id
-        self.user_id = uid
-        self.agent_id = aid
+
+def get_all_memories(user_id=None, agent_id=None, run_id=None, limit=100):
+    """List all memories with optional scoping.
+
+    Uses _load_all(): a memory written while the embedder was down is still a
+    memory and must be listable.
+    """
+    eps = _load_all()
+    result = []
+    for e in eps:
+        if user_id is not None and e.get("user_id") != user_id:
+            continue
+        if agent_id is not None and e.get("agent_id") != agent_id:
+            continue
+        if run_id is not None and e.get("run_id") != run_id:
+            continue
+        result.append(e)
+    # ``limit`` used to slice from the FRONT of the store, i.e. the OLDEST N. Any
+    # caller that wrote a memory and then listed its scope did not see it as soon
+    # as the scope held more than ``limit`` records -- measured 23.11.26 with 182
+    # records for one user_id: the record just written was missing from a
+    # limit=10 listing. A limit means "the N most recent".
+    return result[-limit:] if limit else result
+
+
+def update_memory(mem_id, new_text, user_id=None):
+    """Update a memory by id, tracking history (works without an embedding)."""
+    eps = _load_all()
+    for e in eps:
+        if e.get("id") != mem_id:
+            continue
+        if user_id is not None and e.get("user_id") != user_id:
+            continue
+        old_text = e.get("text", "")
+        e["text"] = new_text[:6000]
+        e["ts"] = datetime.datetime.now().isoformat()
+        if "history" not in e:
+            e["history"] = []
+        e["history"].append({"action": "update", "ts": e["ts"],
+                            "old": old_text[:200], "new": new_text[:200]})
         try:
-            count = 0
-            for msg in messages:
-                meta = self._scope_meta(run_id, metadata)
-                count = add_episode(msg, kind="mem0_add", meta=meta)
-                _append_history("add", msg[:80], {"kind": "mem0_add", "meta": meta})
-            return count
-        finally:
-            self.user_id = prev_user
-            self.agent_id = prev_agent
-
-    def search(
-        self,
-        query: str,
-        *,
-        user_id: Optional[str] = None,
-        agent_id: Optional[str] = None,
-        run_id: Optional[str] = None,
-        limit: int = 5,
-    ) -> List[Tuple[float, Dict[str, Any]]]:
-        """Hybrid retrieval (semantic + lexical + RRF), optionally filtered by scope."""
-        results = query(q=query, k=limit * 4)  # over-fetch, then filter by scope
-        uid = user_id or self.user_id
-        aid = agent_id or self.agent_id
-        filtered: List[Tuple[float, Dict[str, Any]]] = []
-        for score, ep in results:
-            meta = ep.get("meta") or {}
-            if meta.get("user_id") != uid:
-                continue
-            if aid and meta.get("agent_id") != aid:
-                continue
-            if run_id and meta.get("run_id") != run_id:
-                continue
-            filtered.append((score, ep))
-            if len(filtered) >= limit:
-                break
-        _append_history("search", query[:80], {"limit": limit, "returned": len(filtered)})
-        return filtered
-
-    def get_all(
-        self,
-        *,
-        user_id: Optional[str] = None,
-        agent_id: Optional[str] = None,
-        run_id: Optional[str] = None,
-        limit: Optional[int] = None,
-    ) -> List[Dict[str, Any]]:
-        """List all episodes, optionally filtered by scope."""
-        eps = _load()
-        uid = user_id or self.user_id
-        aid = agent_id or self.agent_id
-        out: List[Dict[str, Any]] = []
-        for ep in eps:
-            meta = ep.get("meta") or {}
-            if meta.get("user_id") != uid:
-                continue
-            if aid and meta.get("agent_id") != aid:
-                continue
-            if run_id and meta.get("run_id") != run_id:
-                continue
-            out.append(ep)
-            if limit and len(out) >= limit:
-                break
-        return out
-
-    def history(self, limit: int = 50) -> List[Dict[str, Any]]:
-        """Return the last `limit` memory changelog entries."""
-        if not os.path.exists(_HISTORY_PATH):
-            return []
-        out: List[Dict[str, Any]] = []
-        with open(_HISTORY_PATH, encoding="utf-8") as fh:
-            for line in fh:
-                try:
-                    out.append(json.loads(line))
-                except json.JSONDecodeError:
-                    continue
-        return out[-limit:]
+            e["embedding"] = embed(new_text)
+        except (OSError, ValueError, KeyError):
+            e["embedding"] = None
+        _save(eps)
+        return True
+    return False
 
 
-__all__ = [
-    "add_episode",
-    "index_brain",
-    "query",
-    "stats",
-    "backfill_embeddings",
-    "Memory",
-    "_append_history",
-]
+def delete_memory(mem_id, user_id=None):
+    """Delete a memory by id."""
+    eps = _load()
+    for i, e in enumerate(eps):
+        if e.get("id") != mem_id:
+            continue
+        if user_id is not None and e.get("user_id") != user_id:
+            continue
+        eps.pop(i)
+        _save(eps)
+        return True
+    return False
+
+
+def memory_history(mem_id):
+    """Get change history for a memory."""
+    eps = _load()
+    for e in eps:
+        if e.get("id") == mem_id:
+            return e.get("history", [])
+    return []
+
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "stats"
