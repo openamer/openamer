@@ -46,6 +46,12 @@ def _localappdata(*parts: str) -> str:
 # local port is reported, never guessed at.
 LAUNCHERS = {
     11434: (
+        # The tray app first: it owns the server, starts it itself and stays as
+        # the single owner. Starting a bare `ollama serve` next to a running app
+        # produced two servers bound to 11434 on Windows (measured 2026-12-27:
+        # both listening, two models would load). Only when no app is installed
+        # does the CLI launcher run.
+        [_localappdata("Programs", "Ollama", "ollama app.exe")],
         ["ollama", "serve"],
         [_localappdata("Programs", "Ollama", "ollama.exe"), "serve"],
     ),

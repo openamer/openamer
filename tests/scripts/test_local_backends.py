@@ -130,3 +130,15 @@ def test_chat_warm_failure_does_not_hide_an_awake_rung(lb):
         sleep=lambda s: None,
     )
     assert res["ok"] is True
+
+
+def test_app_launcher_is_preferred_over_bare_serve(lb, monkeypatch):
+    """Two servers bound 11434 at once when the app and a bare `serve` coexisted
+    (measured 2026-12-27). The app must be the first launcher: it owns the
+    server it starts.
+    """
+    monkeypatch.setattr(lb.os.path, "isfile", lambda p: True)
+    monkeypatch.setattr(lb.shutil, "which", lambda name: r"C:\bin\ollama.exe")
+    launchers = lb.candidate_launchers(11434)
+    assert launchers, "expected at least one launcher for 11434"
+    assert launchers[0][-1].lower().endswith("ollama app.exe")
