@@ -395,6 +395,86 @@ def _native_rank(query: str, k: int):
         return None
 
 
+_EXPAND_CACHE = {"key": None, "map": {}}
+_EXPAND_PROMPT = (
+    "You are a search assistant. For the German question below output exactly "
+    "two lines and nothing else.\n"
+    "english: <one English sentence that says what the question asks>\n"
+    "keywords: <12 search terms, German and English, comma separated>\n\n"
+    "Frage: {q}\n"
+)
+
+
+def _expansion_cache():
+    """Return (path, {query: expansion}) for the on-disk expansion cache."""
+    path = HOME / "memory" / "recall_expansions.jsonl"
+    try:
+        st = path.stat()
+    except OSError:
+        return path, {}
+    key = (st.st_size, st.st_mtime_ns)
+    if _EXPAND_CACHE["key"] == key:
+        return path, _EXPAND_CACHE["map"]
+    found = {}
+    try:
+        with path.open(encoding="utf-8") as fh:
+            for line in fh:
+                try:
+                    row = json.loads(line)
+                except ValueError:
+                    continue
+                if row.get("q"):
+                    found[row["q"]] = row.get("exp", "")
+    except OSError:
+        pass
+    _EXPAND_CACHE["key"] = key
+    _EXPAND_CACHE["map"] = found
+    return path, found
+
+
+def _expand_query(query: str) -> str:
+    """English keywords + one-liner from the local model, cached. '' on any failure.
+
+    Measured 2026-12-27 (E1 on the 50 labelled questions, qwen3.5:2b-q4_K_M,
+    think=false): embedding question+expansion answered 21/50 recall@5 against
+    12/50 for the question alone, MRR 0.165 -> 0.253, at 1.2-2.5 s per
+    question (cached: ~0). Off by default: the switch is
+    OPENAMER_RECALL_EXPAND=1, and the model is OPENAMER_RECALL_EXPAND_MODEL.
+    """
+    if os.environ.get("OPENAMER_RECALL_EXPAND", "0") != "1":
+        return ""
+    path, cache = _expansion_cache()
+    if query in cache:
+        return cache[query]
+    import urllib.request
+
+    model = os.environ.get("OPENAMER_RECALL_EXPAND_MODEL", "qwen3.5:2b-q4_K_M")
+    payload = {
+        "model": model,
+        "prompt": _EXPAND_PROMPT.format(q=query),
+        "stream": False,
+        "think": False,
+        "options": {"temperature": 0, "num_predict": 160},
+    }
+    try:
+        request = urllib.request.Request(
+            "http://127.0.0.1:11434/api/generate",
+            data=json.dumps(payload).encode(),
+            headers={"Content-Type": "application/json"},
+        )
+        with urllib.request.urlopen(request, timeout=60) as response:
+            expansion = (json.loads(response.read()).get("response") or "").strip()
+    except Exception:
+        return ""
+    if expansion:
+        try:
+            with path.open("a", encoding="utf-8") as fh:
+                fh.write(json.dumps({"q": query, "exp": expansion}, ensure_ascii=False) + "\n")
+        except OSError:
+            pass
+    return expansion
+
+
 def _nomic_rank(query: str, k: int = 5):
     """Semantic tier over the 768-dim local embedding index, or None.
 
@@ -412,8 +492,12 @@ def _nomic_rank(query: str, k: int = 5):
         import longterm_memory as _lm
     except Exception:
         return None
+    text = query
+    expansion = _expand_query(query)
+    if expansion:
+        text = query + "\n" + expansion
     try:
-        pairs = _lm.query(query, k=k)
+        pairs = _lm.query(text, k=k)
     except Exception:
         return None
     if not pairs:
