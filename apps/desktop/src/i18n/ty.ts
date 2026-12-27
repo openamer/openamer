@@ -535,7 +535,8 @@ export const ty = defineLocale({
         mono: 'Ura ʻula māʻomi māʻomi — fōku',
         openamer: 'Ngā ʻula tiare māʻomi me ngā makatea ura OpenAmer',
         'openamer-2026': 'Gris neutre, actions quasi noires, composeur en pilules — la norme 2026',
-        slate: 'Bleu ardoise froid — thème développeur ciblé'
+        slate: 'Bleu ardoise froid — thème développeur ciblé',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Recherchez vos thèmes ou le VS Code Marketplace…',
       themeMarketplaceTag: 'Depuis le VS Code Marketplace'

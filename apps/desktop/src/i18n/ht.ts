@@ -383,7 +383,8 @@ export const ht = defineLocale({
         mono: 'Grayscale pwòp — minimal e konsantre',
         openamer: 'Neutre vè ak aksan ble OpenAmer',
         'openamer-2026': 'Gri net, aksyon prèske nwa, konpozitè an fòm pil — estanda 2026 la',
-        slate: 'Ble adwaz fre — tèm devlopè konsantre'
+        slate: 'Ble adwaz fre — tèm devlopè konsantre',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Chèche nan tèm ou yo oswa nan VS Code Marketplace…',
       themeMarketplaceTag: 'Soti nan VS Code Marketplace'

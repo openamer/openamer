@@ -528,7 +528,8 @@ export const tn = defineLocale({
         openamer: 'Neutral tsa galase le dikgabiso tsa botala tsa OpenAmer',
         'openamer-2026':
           'Maja o mantsho o a tsotlhe, ditso tse di tsotlhe ha mo, mophatisi wa pilisi — se standard sa 2026',
-        slate: 'Boi e e tsotlhe ya slate — mokwalo o kgatlha mo kgatlhang'
+        slate: 'Boi e e tsotlhe ya slate — mokwalo o kgatlha mo kgatlhang',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Tshela mokwalo wa gago kapa VS Code Marketplace…',
       themeMarketplaceTag: 'Go tswa VS Code Marketplace'

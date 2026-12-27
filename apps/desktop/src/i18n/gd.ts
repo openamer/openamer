@@ -537,7 +537,8 @@ export const gd = defineLocale({
         mono: 'Liath-ìomhar glan — minimal agus air an dùn',
         openamer: 'Neutraleach glainne le cinnte gorm OpenAmer',
         'openamer-2026': 'Liath neodrach, gnìomhan faisg air dubh, sgrìobhaiche pill — an inbhe 2026',
-        slate: 'Gorm sglèata fionnar — cuspair luchd-leasachaidh le fòcas'
+        slate: 'Gorm sglèata fionnar — cuspair luchd-leasachaidh le fòcas',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Lorg do chuspairean no VS Code Marketplace…',
       themeMarketplaceTag: 'Bhon VS Code Marketplace'

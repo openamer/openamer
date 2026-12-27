@@ -379,7 +379,8 @@ export const xh = defineLocale({
         openamer: 'Iiglasi ezingenambala ezine-accents eziluhlaza ze-OpenAmer',
         'openamer-2026':
           'Iingwevu ezingathathi hlangothi, izenzo ezikufutshane nomnyama, i-composer yepilisi — umgangatho ka-2026',
-        slate: 'I-slate eluhlaza epholileyo — itheme yomphuhlisi egxileyo'
+        slate: 'I-slate eluhlaza epholileyo — itheme yomphuhlisi egxileyo',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Khangela iithemes zakho okanye i-VS Code Marketplace…',
       themeMarketplaceTag: 'Evela kwi-VS Code Marketplace'
