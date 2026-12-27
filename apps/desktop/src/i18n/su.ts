@@ -584,7 +584,7 @@ export const su = defineLocale({
       'composer.history': 'pindahkeun antara popover / riwayat'
     },
     attachUrlTitle: 'Lampirkan URL',
-    attachUrlDesc: 'OpenAmer bakal nyokot halaman jeung ng把它 jadi konteks pikeun giliran ieu.',
+    attachUrlDesc: 'OpenAmer will fetch the page and include it as context for this turn.',
     urlPlaceholder: 'https://example.com/post',
     urlHintPre: 'Includé URL lengkep, contona',
     attach: 'Lampirkan',
@@ -1741,7 +1741,8 @@ export const su = defineLocale({
         mono: 'Skala kulawu bersih — minimal jeung fokus',
         openamer: 'Nétral kaca jeung aksen biru OpenAmer',
         'openamer-2026': 'Kulawu nétral, aksi ampir hideung, komposer pil — standar 2026',
-        slate: 'Biru slate tiis — téma pamekar fokus'
+        slate: 'Biru slate tiis — téma pamekar fokus',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Pilari téma anjeun atawa VS Code Marketplace…',
       themeMarketplaceTag: 'Ti VS Code Marketplace'
@@ -2753,7 +2754,7 @@ export const su = defineLocale({
       },
       WHATSAPP_ENABLED: {
         label: 'Aktifkeun jembatan WhatsApp',
-        help: 'Otomatis disetel ku sakelar di handap.asional teuing lamun anjeun 需要.'
+        help: 'Set automatically by the toggle below. Leave alone unless you know you need it.'
       },
       WHATSAPP_MODE: {
         label: 'Mode jembatan'
@@ -3033,7 +3034,7 @@ export const su = defineLocale({
     search: 'Saring panyedot jeung model...',
     noModels: 'Teu mingkar model.',
     addProvider: 'Tambah panyedot',
-    loadFailed: 'Teu bisa n加载 model',
+    loadFailed: 'Could not load models',
     noAuthenticatedProviders: 'Teu aya panyedot nu geus diautentikasi.',
     pro: 'Pro',
     proNeedsSubscription: 'Model Pro peryogi langganan OpenAmer anu mayar.',

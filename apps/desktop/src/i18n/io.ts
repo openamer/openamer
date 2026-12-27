@@ -114,7 +114,8 @@ export const io = defineLocale({
         mono: 'Pure graskala — minimala e fokusata',
         openamer: 'Vitra neutrali kun blu-akcenti di OpenAmer',
         'openamer-2026': 'Grises neutre, agites quasi nigre, compositor pill-forma — la standardo de 2026',
-        slate: 'Blua de ardeso — temo developatori focusata'
+        slate: 'Blua de ardeso — temo developatori focusata',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Serche vua temi o la VS Code Marketplace…',
       themeMarketplaceTag: 'De la VS Code Marketplace'
