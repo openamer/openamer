@@ -118,3 +118,43 @@ def test_expansion_feeds_the_embedded_query_when_switched_on(monkeypatch):
     assert len(seen) == 1
     assert seen[0].startswith("warum leert sich der cache beim start\n")
     assert "keywords: cache, start" in seen[0]
+
+
+def _fake_lm():
+    fake = types.ModuleType("longterm_memory")
+    fake.query = lambda q, k=5: [(0.9, {"text": "plain nomic hit", "ts": "2026-12-01", "kind": "note"})]
+    return fake
+
+
+def test_rerank_tier_wins_over_the_plain_nomic_tier(monkeypatch):
+    """Default: the rerank tier answers when it can (17/50 vs 12/50 measured)."""
+    monkeypatch.setitem(sys.modules, "longterm_memory", _fake_lm())
+    monkeypatch.delenv("OPENAMER_RECALL_RERANK", raising=False)
+    sentinel = [{"text": "reranked", "tier": "rerank", "overlap": 0, "sim": 1.0}]
+    monkeypatch.setattr(er, "_rerank_rank", lambda q, k=5: sentinel)
+    hits = er.rank_query("frage", 5, archive=False)
+    assert hits and hits[0]["tier"] == "rerank"
+
+
+def test_rerank_can_be_switched_off(monkeypatch):
+    monkeypatch.setitem(sys.modules, "longterm_memory", _fake_lm())
+    monkeypatch.setenv("OPENAMER_RECALL_RERANK", "0")
+
+    def boom(*a, **k):
+        raise AssertionError("rerank must not run when switched off")
+
+    monkeypatch.setattr(er, "_rerank_rank", boom)
+    hits = er.rank_query("frage", 5, archive=False)
+    assert hits and hits[0]["tier"] == "nomic"
+
+
+def test_rerank_failure_falls_back_to_the_nomic_tier(monkeypatch):
+    monkeypatch.setitem(sys.modules, "longterm_memory", _fake_lm())
+    monkeypatch.delenv("OPENAMER_RECALL_RERANK", raising=False)
+
+    def boom(*a, **k):
+        raise RuntimeError("frame unavailable")
+
+    monkeypatch.setattr(er, "_rerank_rank", boom)
+    hits = er.rank_query("frage", 5, archive=False)
+    assert hits and hits[0]["tier"] == "nomic"
