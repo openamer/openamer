@@ -447,10 +447,18 @@ def rank_query(query: str, k: int = 5, archive: bool = True) -> list[dict]:
     explicitly; `--no-archive` turns it off.
     """
     hits = _nomic_rank(query, k)
-    if hits is None:
+    if hits is not None:
+        # The word-overlap clause below was written for the lexical tier, where
+        # a relevant hit shares words. A semantic hit often shares none, so with
+        # the nomic tier the clause fired on almost every query and the archive
+        # lookup (0.4-0.6 s over 53k summaries) ran every turn again.
+        # Measured 2026-12-27: 0.69 s per call with the clause, 0.09 s without.
+        short = len(hits) < k
+    else:
         native = _native_rank(query, k)
         hits = native if native is not None else rank(query, load_episodes(), k)
-    if archive and (len(hits) < k or max((h["overlap"] for h in hits), default=0) < 2):
+        short = len(hits) < k or max((h["overlap"] for h in hits), default=0) < 2
+    if archive and short:
         hits = hits + rank_archive(query, k)
     return hits
 
