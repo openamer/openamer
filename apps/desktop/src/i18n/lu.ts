@@ -695,7 +695,7 @@ export const lu = defineLocale({
         openamer: 'Neutrals ya glass na mipendele ya OpenAmer ya mbulu',
         'openamer-2026': 'Gris neutres, actions quasi noires, composeur à pilules — la norme 2026',
         slate: 'Bleu ardoise froid — thème développeur concentré',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Kavala ya kaganza, obsidian dark, mota ya mwezi mwa 2027'
       },
       themeSearchPlaceholder: 'Mukalafu mithemes yenu au Marketplace ya VS Code…',
       themeMarketplaceTag: 'Kutoma Marketplace ya VS Code'

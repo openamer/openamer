@@ -1911,8 +1911,8 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 2895,
-        "translated_share": 0.7813
+        "strings": 2897,
+        "translated_share": 0.6869
       }
     },
     {
@@ -1962,7 +1962,7 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 2907,
+        "strings": 2909,
         "translated_share": 0.9656
       }
     },
@@ -2438,7 +2438,7 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 2910,
+        "strings": 2912,
         "translated_share": 0.9718
       }
     },

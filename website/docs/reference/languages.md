@@ -167,7 +167,7 @@ Generated 2026-12-27 from the repository. RTL = right-to-left script.
 | `mn` | Монгол | Mongolian | 95% | 97% | LTR |
 | `na` | Dorerin Naoero | Nauru | 93% | 80% | LTR |
 | `nv` | Diné bizaad | Navajo | 96% | 91% | LTR |
-| `ng` | Ndonga | Ndonga | 94% | 78% | LTR |
+| `ng` | Ndonga | Ndonga | 94% | 69% | LTR |
 | `ne` | नेपाली | Nepali | 94% | 97% | LTR |
 | `nd` | isiNdebele | North Ndebele | 96% | 97% | LTR |
 | `se` | Davvisámegiella | Northern Sami | 94% | 97% | LTR |

@@ -678,7 +678,8 @@ export const se = defineLocale({
         mono: 'Sebbás gráskála — minimala ja čohki',
         openamer: 'Glássa neutrálaat OpenAmer sinisá detailjit',
         'openamer-2026': 'Neidat gráat, mállo-čáhcám aktioznat, pill-komposéar — vuođđuvuohta 2026',
-        slate: 'Jielá slate-blá — fokusieruvvon utvikler-tehma'
+        slate: 'Jielá slate-blá — fokusieruvvon utvikler-tehma',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Doahttet tehmáid tai VS Code Marketplace-est…',
       themeMarketplaceTag: 'VS Code Marketplace-est'

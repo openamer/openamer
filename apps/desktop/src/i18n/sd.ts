@@ -2514,7 +2514,8 @@ export const sd = defineLocale({
         mono: 'صاف اڇو-ڪارو — سادي ۽ مرڪوز',
         openamer: 'شيشي جهڙا غيرجانبدار رنگ OpenAmer جي نيري رنگ سان',
         'openamer-2026': 'نیوٽرل گری، نیئر-بلیک ایکشنز، گولی شکل کمپوزر — 2026 جو معیار',
-        slate: 'ٻریل بلو — ڊولپلائیئر لاءِ ڊوائیپر ٿیم'
+        slate: 'ٻریل بلو — ڊولپلائیئر لاءِ ڊوائیپر ٿیم',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'پنهنجو ٿیم يا VS Code Marketplace ڳوليو…',
       themeMarketplaceTag: 'VS Code Marketplace مان'
